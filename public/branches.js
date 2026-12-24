@@ -784,6 +784,7 @@ function dossier(key,section) {
        ${key==='originesbreyer'&&i===9?dossierLink('siersthal','Découvrir les parents d’André et de Suzanne'):''}
        ${key==='originesbreyer'&&i===12?dossierLink('bonhomme','Continuer la branche Bonhomme'):''}
        ${key==='bonhomme'&&i===4?'<button class="sheet job mt wide" data-job="17">'+art(17,'Évocation d’une verrerie en Lorraine')+'<div><h3>Maître verrier</h3><small>Illustration créée par IA</small></div></button>':''}
+       ${expandKin(key,i)}
        ${iconography(key,refs)}
        <details><summary>Sources · ${refs.join(' · ')}</summary>${refs.map(ref).join('')}</details>
        ${d.paths?`<div class="line"><button class="under to-lineages" data-index>↑ Revenir aux générations</button>${passageLink(key,i)}</div>`:''}

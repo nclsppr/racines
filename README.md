@@ -4,6 +4,8 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 ## Les familles
 
+[Répertoire des proches](https://racines.pieper.fr/#proches) · [La fiche d’Alain Pister](https://racines.pieper.fr/#proche-930022) · [Celle de Juliette Breyer](https://racines.pieper.fr/#proche-920001)
+
 [Alain Pister au conseil municipal de Spicheren](https://racines.pieper.fr/#alain) · [Le mariage Huth et Persem](https://racines.pieper.fr/#huth) · [Les Sacksteder de Falck](https://racines.pieper.fr/#sacksteder)
 
 Chaque génération renvoie aux sources consultées. Les familles dont le lien reste incertain sont étudiées séparément. Aucune branche n’est mise en avant sur le site. Voici les liens directs vers les dossiers et leurs passages.

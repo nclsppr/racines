@@ -6,7 +6,7 @@ function go(n){
  $('#tree').hidden=$('#extra').hidden=!!n;$('#page').hidden=!n;
  const sky=$('#sky');sky.dataset.page=n;sky.style.setProperty('--art','url("'+banners[n]+'")');
  $('#title').textContent=titles[n];document.title=n?titles[n]+' · Racines':'Racines · L’arbre de Nicolas Pieper';
- $('#sub').innerHTML=[`<button data-act="search"><b>${people.length}</b> fiches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button>`,familyTab?'Récits de famille et pistes de recherche':'Nicolas, ses trois sœurs et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
+ $('#sub').innerHTML=[`<button data-act="search"><b>${people.length}</b> fiches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button>`,familyTab===2?kinList.length+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, ses trois sœurs et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives][n]():'';
  if(n===0){renderTree();if(!extra){extra=`<div class="trailers">
  <button class="tile" data-act="story">${img('metier-13','','loading="lazy"')}<span class="cap"><b>Les emmurés de Merlebach</b><small>Le récit d’avril 1962</small></span></button>
@@ -53,6 +53,7 @@ document.addEventListener('click',ev=>{
  }
  if(d.dossier)return dossier(d.dossier,d.section);
  if(d.kin!==undefined){familyTab=+d.kin;return go(1)}
+ if(d.relative)return relativePage(+d.relative);
  if(d.id)return pick(+d.id);
  if(d.gap)return gap(+d.gap,+d.sex);
  if(d.branch)return branchTree(+d.branch);
@@ -83,7 +84,7 @@ document.addEventListener('change',ev=>{
  if(id==='town'){town=value;tx=ty=0;mapScale=1;drawMap()}
  if(id==='when'||id==='etype'){if(id==='when')century=+value;else kind=value;go(3)}
 });
-document.addEventListener('input',ev=>{if(ev.target.id==='filter')$$('#sources .ref').forEach(r=>r.hidden=!fold(r.textContent).includes(fold(ev.target.value)))});
+document.addEventListener('input',ev=>{if(ev.target.id==='kin-query')$('#kin-results').innerHTML=relativeResults(ev.target.value);if(ev.target.id==='filter')$$('#sources .ref').forEach(r=>r.hidden=!fold(r.textContent).includes(fold(ev.target.value)))});
 document.addEventListener('keydown',ev=>{
  if(ev.target.id==='q'&&ev.key==='Enter'){ev.preventDefault();return $('#results button')?.click()}
  if(ev.target.matches('input,textarea,select'))return;
@@ -99,6 +100,11 @@ go(0);
 // Les liens vers un dossier ouvrent la bonne rubrique, y compris hors ligne.
 function openReference(){
  const key=location.hash.slice(1);
+ if(key==='proches'||(/^proche-\d+$/.test(key)&&Object.hasOwn(relatives,key.slice(7)))){
+   familyTab=2;go(1);
+   if(key!=='proches')relativePage(+key.slice(7));
+   return;
+ }
  if(key==='arbreyvette')return branchTree();
  if(key==='arbresarre')return branchTree(21);
  if(key==='arbretrunzler')return branchTree(168);

@@ -1,0 +1,69 @@
+"""Publish relatives and their family links from the validated GEDCOM records."""
+import json
+import re
+
+MONTHS = dict(zip("JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split(),
+                  "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()))
+
+def date_text(value):
+    translations = {**MONTHS, 'ABT':'vers','BEF':'avant','AFT':'après','BET':'entre','AND':'et','FROM':'de','TO':'à'}
+    return ' '.join(translations.get(token,token) for token in value.split())
+
+def event_data(rows,tag):
+    inside=False
+    data={}
+    for line in rows:
+        if line.startswith('1 '):
+            inside=line.split()[1]==tag
+        elif inside and line.startswith(('2 DATE ','2 PLAC ')):
+            data[line[2:6]]=line[7:]
+    return date_text(data.get('DATE','')),data.get('PLAC','')
+
+def field(rows,tag):
+    return next((x[len(tag)+1:] for x in rows if x.startswith(tag+' ')),'')
+
+def references(rows):
+    return list(dict.fromkeys(x.split()[-1][2:-1] for x in rows if re.match(r'^\d+ SOUR @S',x)))
+
+def publish_relatives(records,ancestors,sources,path):
+    people={}
+    families=[]
+    challenged=[]
+    for key,lines in records.items():
+        if not key.startswith('@I'):continue
+        n=int(key[2:-1])
+        if '2 STAT challenged' in lines:challenged.append(n)
+        if n in ancestors:continue
+        merged=[]
+        for line in lines:
+            if line.startswith('2 CONC '):merged[-1]+=line[7:]
+            else:merged.append(line)
+        born,bp=event_data(merged,'BIRT')
+        died,dp=event_data(merged,'DEAT')
+        # Public profiles of living relatives need no day or month of birth.
+        if '1 RESN privacy' in lines and not died:
+            born=born.split()[-1] if born else ''
+        note=' '.join(s[7:] for s in merged if s.startswith('1 NOTE '))
+        occupation=' · '.join(s[7:] for s in merged if s.startswith('1 OCCU '))
+        p=dict(id=n,given=field(merged,'2 GIVN'),surname=field(merged,'2 SURN'),
+               born=born,bp=bp,died=died,dp=dp,occupation=occupation,note=note,sources=references(lines))
+        assert p['given'] or p['surname']
+        assert set(p['sources'])<=set(sources)
+        people[n]=p
+    for key,lines in records.items():
+        if not key.startswith('@F'):continue
+        def members(tags):
+            return [int(s.split()[-1][2:-1]) for s in lines if s.startswith(tags)]
+        adults=members(('1 HUSB ','1 WIFE '))
+        children=members('1 CHIL ')
+        if not any(n in people for n in adults+children):continue
+        date,town=event_data(lines,'MARR')
+        families.append(dict(id=int(key[2:-1]),adults=adults,children=children,
+            married=any(s.startswith('1 MARR') for s in lines),wedding=' · '.join(filter(None,[date,town])),
+            sources=references(lines)))
+    covered={n for f in families for n in f['adults']+f['children']}
+    assert set(people)<=covered<=set(people)|set(ancestors)
+    # Sibling leads without assigning additional parents.
+    possible=[[5,920001],[6,930004],[6,930006]]
+    result=dict(people=people,families=families,challenged=challenged,possible=possible)
+    path.write_text('const entourage='+json.dumps(result,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf8')

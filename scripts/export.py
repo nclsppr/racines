@@ -989,3 +989,6 @@ assert CSV.read_bytes()==csv_bytes and MARKDOWN.read_bytes()==markdown_bytes
 print(f'{DEST.name} · {len(ppl)} fiches d’ascendance, Nicolas compris, et {relatives} proches · {len(links)+len(sisters)+len(pieper_families)+len(recent_families)+added_families} familles · {len(src)} sources')
 print(f'{CSV.name} et {MARKDOWN.name} · {len(src)} sources')
 print('Fiches liées à Liliane',sum(bool(p.get('hyp')) for p in ppl.values()),'Liées à Mayeten',sum(bool(p.get('fragile')) for p in ppl.values()))
+
+from proches import publish_relatives
+publish_relatives(records,ppl,src,ROOT.parent/'public'/'proches.js')

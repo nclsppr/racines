@@ -46,6 +46,7 @@ function profile(){
  ${pair.length?`<div class="group"><div class="hint">${([5,7,10,12,13,46,179,192,384].includes(selected)||p.online)?'Parents présumés':'Parents'}</div>${pair.map(i=>member(P[i])).join('')}</div>`:`<p class="sm mt">${p.father||p.mother?'Pistes masquées.':'Parents non identifiés dans les sources réunies.'}</p>`}
  ${drill?`<button class="btn wide" data-center="${selected}">${ic('center')} Explorer cette ascendance</button>`:''}
  ${dossierLinks(selected)}
+ ${kinLinks(selected)}
  ${spouses.length?`<div class="group"><div class="hint">${c.some(i=>P[i].wedding)||[6,7].includes(selected)?'Union':'Autre parent'}</div>${spouses.map(i=>member(P[i])).join('')}</div>`:''}
  ${c.length?`<div class="group"><div class="hint">Vers Nicolas</div>${c.map(i=>member(P[i])).join('')}<button class="under mt" data-act="path">Voir le chemin complet ${ic('arrow')}</button></div>`:''}
  ${p.note&&selected!==1?`<p class="sm mt">${e(p.note)}</p>`:''}
@@ -67,8 +68,9 @@ function sources(n){let p=P[n];modal(e(nameOf(p)),`<p>${e(p.note||'Les référen
 function search(){modal('Rechercher',`<label class="find">${ic('search')}<input type="search" id="q" autocomplete="off" placeholder="Nom, lieu, métier, année ou n° Sosa"></label><div id="results"></div>`);$('#q').focus();$('#q').oninput=results;results()}
 function results(){
  let q=fold($('#q').value.trim()),a=q.split(/\s+/),all=q?people.filter(p=>a.every(t=>fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.occupation,p.note,p.id===1?'ingénieur informatique manager':''].join(' ')).includes(t))||String(p.id)===q).sort((a,b)=>Number(String(b.id)===q)-Number(String(a.id)===q)||Number(fold(short(b))===q)-Number(fold(short(a))===q)||Number(fold(nameOf(b)).includes(q))-Number(fold(nameOf(a)).includes(q))):[1,2,3,4,5,6,7].map(i=>P[i]);
+ const persons=q?relativeMatches(a):[];
  const passages=q?dossierResults(a):[];
  let proches=family.map((f,i)=>[f,i]).filter(([f])=>q&&a.every(t=>fold(f.flat(Infinity).join(' ')).includes(t)));
- $('#results').innerHTML=`<div class="hint mt">${q?all.length+' fiches · '+proches.length+' foyers · '+passages.length+' passages':'Nicolas, ses parents et ses grands-parents'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${f[0]} et ${f[1]} · ${f[3].map(x=>x[0]).join(', ')}</button>`).join('')}${all.map(p=>member(p,'N° '+p.id)).join('')}${passages.join('')}${q&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essaie un nom plus court ou une autre orthographe.</p>':''}`
+ $('#results').innerHTML=`<div class="hint mt">${q?all.length+' fiches · '+persons.length+' proches · '+proches.length+' foyers · '+passages.length+' passages':'Nicolas, ses parents et ses grands-parents'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${f[0]} et ${f[1]} · ${f[3].map(x=>x[0]).join(', ')}</button>`).join('')}${all.map(p=>member(p,'N° '+p.id)).join('')}${persons.map(p=>relativeMember(p.id)).join('')}${passages.join('')}${q&&!persons.length&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essaie un nom plus court ou une autre orthographe.</p>':''}`
 }
 

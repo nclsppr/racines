@@ -113,8 +113,8 @@ function light(i,origin){
 }
 let familyTab=1;
 function familyPage(){
- const tabs=segments('kin',['Fratrie de Nicolas','Autres générations'],familyTab);
- return tabs+(familyTab?dossierGrid():`<div class="siblings"><button data-id="1">${avatar(P[1])} Nicolas Pieper</button>${family.map((f,i)=>`<button data-family="${i}">${f[0]}</button>`).join('')}</div>
+ const tabs=segments('kin',['Fratrie de Nicolas','Autres générations','Proches'],familyTab);
+ return tabs+(familyTab===2?relativesIndex():familyTab?dossierGrid():`<div class="siblings"><button data-id="1">${avatar(P[1])} Nicolas Pieper</button>${family.map((f,i)=>`<button data-family="${i}">${f[0]}</button>`).join('')}</div>
 <div class="trio fams">${family.map(([sis,other,job,ch,pic],i)=>`<article class="fam" id="fam${i}"><button data-job="${i+1}" class="wide" aria-label="Métier de ${sis}">${img('metier-'+pic,'Illustration · '+job)}</button><div class="pad"><h2>${sis}</h2><button class="under" data-job="${i+1}">${job} ${ic('next')}</button><div class="hint">Avec ${other}</div>${ch.map(([n,d])=>`<div class="child"><b>${n}</b>${d}</div>`).join('')}</div></article>`).join('')}</div><div class="nico mt">${img('metier-10','Illustration · Ingénieur en informatique')}<div><div class="eyebrow">Leur frère</div><h2>Nicolas Pieper</h2><p>Ingénieur en informatique et manager</p><button class="under mt" data-id="1">Voir sa fiche ${ic('arrow')}</button></div></div><p class="sm mt">Témoignage de Nicolas. Les tableaux Pieper–Breyer et Pieper–Muller relient les quatre enfants à Gérard et Chantal. Les noms de famille qui ne figurent pas dans ces tableaux restent à préciser. Les illustrations de métiers sont imaginaires.</p><button class="btn mt" data-kin="1">Découvrir les autres générations ${ic('arrow')}</button>`)}
 const segments=(name,labels,sel)=>`<div class="seg">${labels.map((x,i)=>`<button class="${i===sel?'active':''}" data-${name}="${i}">${x}</button>`).join('')}</div>`;
 function albumPage(){

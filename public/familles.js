@@ -1,0 +1,114 @@
+// Les fiches Sosa vivent dans P. Les autres personnes et les liens viennent de l’export.
+const relatives=entourage.people, disputed=new Set(entourage.challenged);
+const households=new Map(), kinship=new Map(), familyTrail=new Map();
+const kinName=id=>P[id]||relatives[id];
+function linkKin(a,b,role,possible=false){
+ if(a===b)return;
+ if(!kinship.has(a))kinship.set(a,new Map());
+ kinship.get(a).set(b,{id:b,role,possible});
+}
+for(const f of entourage.families){
+ for(const id of [...f.adults,...f.children]){
+  if(!households.has(id))households.set(id,[]);
+  households.get(id).push(f);
+ }
+ for(const id of f.adults){
+  for(const spouse of f.adults)linkKin(id,spouse,f.married?'Union':'Autre parent');
+  for(const child of f.children){
+   linkKin(id,child,'Enfants',disputed.has(child));
+   linkKin(child,id,'Parents',disputed.has(child));
+  }
+ }
+ for(const id of f.children)for(const sib of f.children)
+  linkKin(id,sib,'Fratrie',disputed.has(id)||disputed.has(sib));
+}
+for(const [a,b] of entourage.possible){
+ linkKin(a,b,'Fratrie',true);
+ linkKin(b,a,'Fratrie',true);
+}
+// Rejoindre la fiche d’ascendance la plus proche en privilégiant la fratrie de la personne.
+const pending=Object.keys(P).map(Number).filter(n=>kinship.has(n)).sort((a,b)=>a-b);
+for(const id of pending)familyTrail.set(id,{anchor:id,possible:uncertain(P[id])});
+for(const n of pending){
+ const trail=familyTrail.get(n);
+ for(const link of kinship.get(n).values()){
+  if(familyTrail.has(link.id))continue;
+  familyTrail.set(link.id,{anchor:trail.anchor,via:n,possible:trail.possible||link.possible});
+  pending.push(link.id);
+ }
+}
+const kinSections={
+ juliette:[920001],thisse:[920002,920003,920004,920005],patrick:[930001,930002],
+ pierrejean:[930003],pister:[930004,930005],alain:[930022,930023,930024,930025],
+ pawlak:[930006,930007,930008,930009],kupper:[930010,930011,930012],
+ julie:[930013,930014,930015,930016,930020,930021],vachs:[930017,930018,930019],
+ kieffer:[940011,940012],possert:[940015],simon:[940013],cordonnier:[940014],
+ teterchen:[940018],gaspard:[940016],heimsbrunn:[940017],mohr:[940010],
+ fratrierose:[940006,940007,940008,940009]
+};
+function expandKin(key,i){
+ const found=Object.entries(kinSections).find(([name])=>passagesDirects[name][0]===key&&passagesDirects[name][1]===i);
+ if(!found)return '';
+ return '<div class="kin-jumps">'+found[1].map(n=>`<button class="pill" data-relative="${n}">${ic('people')}${e(nameOf(relatives[n]))}</button>`).join('')+'</div>';
+}
+const kinList=Object.values(relatives).sort((a,b)=>
+ (a.surname||a.given).localeCompare(b.surname||b.given,'fr')||a.given.localeCompare(b.given,'fr')||a.id-b.id);
+function relativeMatches(terms,withKin=false){
+ return kinList.filter(p=>{
+  const names=withKin?[...kinship.get(p.id).keys()].map(n=>nameOf(kinName(n))):[];
+  const text=fold([nameOf(p),p.bp,p.born,p.dp,p.died,p.occupation,...names].join(' '));
+  return terms.every(t=>text.includes(t));
+ });
+}
+function relativeMember(id,detail){
+ const p=relatives[id],t=familyTrail.get(id),anchor=P[t.anchor],b=branches[t.anchor];
+ const title=detail===undefined?'Autour de '+short(anchor):detail;
+ const subtitle=[title,dates(p),detail===undefined&&t.possible?'Lien à vérifier':''].filter(Boolean).join(' · ');
+ return `<button class="member" data-relative="${id}"><span class="avatar" style="background:${color[b]}">${e(initials(p))}</span><span><b>${e(nameOf(p))}</b><small>${e(subtitle||'Proche')}</small></span>${ic('next')}</button>`;
+}
+function kinLinks(id){
+ const grouped=new Map();
+ for(const link of kinship.get(id)?.values()||[]){
+  if(P[id]&&P[link.id])continue;
+  if(P[id]&&!pistes&&(link.possible||familyTrail.get(link.id).possible))continue;
+  const label=link.role;
+  if(!grouped.has(label))grouped.set(label,[]);
+  const desc=link.possible?'Lien à vérifier':'';
+  grouped.get(label).push(P[link.id]?member(P[link.id],desc):relativeMember(link.id,desc));
+ }
+ return ['Parents','Fratrie','Union','Autre parent','Enfants'].filter(k=>grouped.has(k))
+  .map(k=>`<div class="group"><div class="hint">${k}</div>${grouped.get(k).join('')}</div>`).join('');
+}
+function relativePage(id){
+ const p=relatives[id];if(!p)return;
+ const t=familyTrail.get(id),anchor=P[t.anchor],families=households.get(id);
+ const refs=[...new Set([...p.sources,...families.flatMap(f=>f.sources)])];
+ const marriages=families.filter(f=>f.adults.includes(id)&&f.wedding).map(f=>fact('people','Mariage',f.wedding));
+ const story=Object.keys(kinSections).find(k=>kinSections[k].includes(id));
+ const [key,i]=story?passagesDirects[story]:[];
+ const context=story?dossierLink(key,dossiers[key].sections[i][0],i):'';
+ const clue=t.possible?`<p class="alert">Le rattachement à la famille de ${e(short(anchor))} reste à vérifier.</p>`:'';
+ modal(e(nameOf(p)),`<div class="hint">Famille · Autour de ${e(short(anchor))}</div>${clue}
+  <div class="events">
+   ${p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):''}
+   ${marriages.join('')}
+   ${p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):''}
+   ${p.occupation?fact('book','Activité',p.occupation):''}
+  </div>
+  ${p.note?`<p class="mt">${e(p.note)}</p>`:''}
+  ${id===930022?`<a class="under mt" href="${e(S.PI3.url)}" target="_blank" rel="noopener noreferrer">Voir le portrait dans le bulletin de Spicheren ${ic('external')}</a>`:''}
+  ${kinLinks(id)}${context}
+  <details class="mt"><summary>Sources (${refs.length})</summary>${refs.map(ref).join('')}</details>
+  <div class="kin-jumps"><button data-kin="2" class="under">${ic('people')} Tous les proches</button><a class="under" href="#proche-${id}">Lien vers la fiche ${ic('external')}</a></div>`);
+ A.querySelector('[data-act="close"]').focus({preventScroll:true});
+}
+function relativeResults(query=''){
+ const list=relativeMatches(fold(query.trim()).split(/\s+/),true);
+ return `<p class="hint mt" role="status">${list.length} ${list.length===1?'proche':'proches'}${!list.length?' · Essaie un prénom ou un nom plus court.':''}</p>
+ <div class="kin-list">${list.map(p=>relativeMember(p.id)).join('')}</div>`;
+}
+function relativesIndex(){
+ return `<div class="kin-tools"><div><h2>Les proches</h2><p class="sm">Retrouve les frères, sœurs, conjoints et enfants qui prolongent les branches de l’arbre. Une fiche permet de passer d’une génération à l’autre.</p></div>
+ <label class="find">${ic('search')}<input type="search" aria-label="Filtrer les proches" id="kin-query" autocomplete="off" placeholder="Nom, lieu, métier ou parent"></label></div>
+ <div id="kin-results">${relativeResults()}</div>`;
+}

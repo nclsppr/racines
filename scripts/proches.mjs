@@ -1,0 +1,54 @@
+// Exercer les fiches et les liens réciproques avec les fonctions utilisées sur le site.
+import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+import assert from 'node:assert/strict';
+const read=f=>readFileSync(new URL('../public/'+f,import.meta.url),'utf8');
+const elements={};
+const document={
+ querySelector:key=>elements[key]??={innerHTML:'',focus(){},showModal(){},querySelector:()=>({focus(){}})},
+ querySelectorAll:()=>[]
+};
+const script=['data','images','main','pages','branches','archive','proches','familles'].map(k=>read(k+'.js')).join('\n');
+const check=`
+const markup=relativesIndex();
+assert(kinList.length>100);
+assert.equal((markup.match(/data-relative=/g)||[]).length,kinList.length);
+for(const p of kinList){
+ const id=p.id;
+ assert(!P[id]&&kinship.get(id).size&&P[familyTrail.get(id).anchor],id);
+ relativePage(id);
+ const body=box.innerHTML;
+ assert(body.includes(e(nameOf(p))),id);
+ for(const [other,link] of kinship.get(id)){
+  assert(kinship.get(other).get(id).possible===link.possible,id);
+  assert(body.includes((P[other]?'data-id=':'data-relative=')+'"'+other+'"'),id);
+ }
+ assert(!body.includes('undefined'),id);
+}
+for (const key of Object.keys(kinSections)){
+ const [d,i]=passagesDirects[key];
+ assert(dossiers[d].sections[i]);
+ assert(expandKin(d,i).includes('data-relative='));
+}
+for (const p of people){
+ selected=p.id;
+ profile();
+ assert(!$('#profile').innerHTML.includes('undefined'),p.id);
+}
+assert.equal(kinship.get(930022).get(930004).role,'Parents');
+assert.equal(kinship.get(930004).get(6).possible,true);
+assert.equal(kinship.get(920001).get(5).possible,true);
+assert(!kinship.get(930008).has(930006));
+assert(!kinship.get(930024).has(930023));
+assert(!kinship.get(920001).has(11));
+assert.equal(kinship.get(930001).get(3).possible,true);
+assert(disputed.has(930003));
+assert(relativeMatches(['pister','conseiller']).some(p=>p.id===930022));
+assert(relativeMatches(['alain','pister'],true).some(p=>p.id===930004));
+assert(dossiers.fratries.sections[passagesDirects.alain[1]][0].includes('Alain'));
+assert(dossiers.originesleydinger.sections[passagesDirects.sacksteder[1]][0].includes('sœurs'));
+pistes=false;
+assert(!kinLinks(6).includes('930004'));
+assert(kinLinks(1).includes('900001'));
+kinList.length`;
+console.log(runInNewContext(script+'\n'+check,{document,assert,innerWidth:1000}),'fiches de proches vérifiées.');
