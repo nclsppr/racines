@@ -272,7 +272,9 @@ function mountSky(){
   cam.updateProjectionMatrix();half=Math.tan(19*Math.PI/180)*cam.userData.z;wide=half*w/h;banner?.resize();
   if(home){
    const far=(cam.userData.z+120)*Math.tan(19*Math.PI/180),H=Math.max(far*2+34,far*2*w/h/1.777+22);
-   home.art.scale.set(H*1.777,H,1);home.art.position.set(portrait?-H*1.777*.27:0,H/2-24,-120);
+   home.art.scale.set(H*1.777,H,1);home.art.position.set(0,H/2-24,-120);
+   // The camera starts left of the tree, so wide windows need the picture to start there too.
+   home.shift=portrait?-H*1.777*.27:Math.min(0,H*.8885-far*w/h-14-Math.min(48,wide*.34));
    const k=Math.min(1,wide/118);home.roots.scale.set(k,1,k);
    const crown=portrait?Math.min(.72,wide/70):1;for(const o of [home.oak,home.leaves]){o.scale.setScalar(crown);o.updateMatrixWorld()}
    const sw=Math.max(wide*2.9,half*2.5*1.5);home.spring.scale.set(sw,sw/1.5,1);home.spring.position.set(0,END()+sw/1.5*.5-half*1.32,-46);
@@ -286,17 +288,25 @@ function mountSky(){
   const tall=w/h<.8,taken=[],end=Math.min(1,Math.max(0,1-(y-END())/(half*.55))),down=Math.min(1,Math.max(0,(20-y)/40));hud.style.setProperty('--down',down);hud.classList.toggle('deep',down>.5);
   const nowYear=Math.round(Math.min(1992,Math.max(1410,yearAt(y))));when.firstChild.textContent=nowYear;when.lastChild.textContent='il y a '+(new Date().getFullYear()-nowYear)+' ans';needle.style.top=Math.min(100,Math.max(0,(y-START)/(deepest-START)*100))+'%';
   when.style.opacity=scale.style.opacity=down*(1-end);scale.style.visibility=down>.05&&end<.95?'visible':'hidden';finale.style.opacity=end;finale.style.visibility=end>.05?'visible':'hidden';
-  const up=Math.max(0,Math.min(1,(y-38)/18));
-  plates.forEach((el,i)=>{el.style.opacity=up;el.style.visibility=up>.05?'visible':'hidden';if(!up)return;
-   if(i<4){at.copy(home.hearts[i]);at.x+=[-13,-7,7,13][i];at.y+=tall?(i%3?1:-9):i%3?13:-5}else at.set(0,14,9);at.applyMatrix4(home.oak.matrixWorld);const p=flat(at),W=el.offsetWidth;
-   el.style.transform=`translate(${Math.max(8,Math.min(w-W-8,p[0]-W/2))}px,${p[1]-el.offsetHeight/2}px)`});
-  const offs=home.frames.map(o=>Math.abs(o.y-y));
+  const up=Math.max(0,Math.min(1,(y-4)/14));
+  const spots=plates.map((el,i)=>{el.style.opacity=up;el.style.visibility=up>.05?'visible':'hidden';if(!up)return;
+   if(i<4){at.copy(home.hearts[i]);at.x+=[-13,-7,7,13][i];at.y+=tall?(i%3?1:-9):i%3?13:-5}else at.set(0,14,9);at.applyMatrix4(home.oak.matrixWorld);const p=flat(at);
+   return {x:p[0]-el.offsetWidth/2,y:p[1]-el.offsetHeight/2,w:el.offsetWidth}});
+  if(up){
+   // Small screens: the two middle names stay apart, and all four stay below the buttons.
+   if(tall){const clash=spots[1].x+spots[1].w+8-spots[2].x,low=$('#launch').getBoundingClientRect().bottom-view.getBoundingClientRect().top+10;
+    if(clash>0){spots[1].x-=clash/2;spots[2].x+=clash/2}spots.slice(0,4).forEach((o,i)=>o.y=Math.max(o.y,low+(i%3?0:48)))}
+   spots.forEach((o,i)=>plates[i].style.transform=`translate(${Math.max(8,Math.min(w-o.w-8,o.x))}px,${o.y}px)`)}
+  // On tall screens the pictures settle above the middle, clear of the year and the buttons.
+  const offs=home.frames.map(o=>Math.abs(o.y-y-(tall?half*.16:0))),floor=tall?Math.min(when.offsetTop,$('#ride').offsetTop)-6:h;
   home.frames.forEach((o,i)=>{
    // Tall screens show one picture at a time.
    const off=offs[i],room=tall?Math.min(half*.62-off,Math.min(...offs.filter((_,j)=>j!==i))-off):half*1.25-off,on=Math.max(0,Math.min(1,room/(half*(tall?.14:.4))))*down,el=caps[i];o.f.visible=on>0;o.u.uOn.value=on;
    el.style.opacity=on;el.style.visibility=on>.05?'visible':'hidden';el.tabIndex=on>.5?0:-1;if(!on)return;
    const a=flat(at.set(-.625,-.5,0).applyMatrix4(o.f.matrixWorld)),b=flat(at.set(.625,.5,0).applyMatrix4(o.f.matrixWorld)),edge=w<620?66:14,W=Math.min(w-edge-14,Math.max(230,b[0]-a[0])),x=Math.max(14,Math.min(w-W-edge,a[0]));
-   el.style.width=W+'px';el.style.transform=`translate(${x}px,${a[1]+8}px)`;taken.push([a[0]-6,b[1]-6,b[0]+6,a[1]+el.offsetHeight+14]);
+   el.style.width=W+'px';el.style.transform=`translate(${x}px,${a[1]+8}px)`;
+   // A caption waits until it has cleared the year and the buttons.
+   if(tall){const clear=Math.max(0,Math.min(1,1+(floor-a[1]-8-el.offsetHeight)/24))*on;el.style.opacity=clear;el.style.visibility=clear>.05?'visible':'hidden'}taken.push([a[0]-6,b[1]-6,b[0]+6,a[1]+el.offsetHeight+14]);
   });
   if(w<801){taken.push([0,h-130,190,h]);taken.push([w-190,h-170,w,h])}else taken.push([w/2-160,h-215,w/2+160,h]);
   let k=0;
@@ -321,9 +331,11 @@ function mountSky(){
    aim=yFor(Math.max(0,Math.min(1,-$('#sky').getBoundingClientRect().top/Math.max(1,span()))));y+=(aim-y)*(1-Math.exp(-dt*8));if(Math.abs(aim-y)<.02)y=aim;
    const s=Math.max(0,Math.min(1,(START-y)/70)),phone=w/h<.8;
    cam.position.set((phone?0:-Math.min(48,wide*.34)*(1-s))+m.x*9,y+m.y*5,cam.userData.z-14*Math.sin(s*Math.PI));cam.lookAt(cam.position.x*.62+(phone?0:-Math.min(18,wide*.12)*(1-s)),y+m.y*1.5,0);
+   // The title leaves with the sky, at the speed of the tree.
+   view.style.setProperty('--rise',((y-START)/half*h/2).toFixed(1)+'px');view.style.setProperty('--fade',Math.max(0,1-s*1.5).toFixed(3));
    lamp.value.set(cam.position.x+m.x*wide*.95,y+m.y*half*.95,62);
    home.roots.rotation.y=.35+(START-y)*.0026+m.x*.05;home.earth.scale.set(Math.max(700,wide*5),half*4,1);home.earth.position.set(0,y,-62);home.spring.visible=y<END()+half*2.4;home.air.position.set(0,y,0);const q=home.air.geometry.attributes.position;if(!paused){for(let i=0;i<q.count;i++){let v=q.getY(i)+dt*(1.2+i%5*.5);if(v>130)v=-130;q.setY(i,v)}q.needsUpdate=true}
-   home.art.visible=home.oak.visible=home.leaves.visible=y>-half*1.3;home.frames.forEach(o=>o.f.position.y=o.y+Math.sin(time.value*.6+o.y)*.7);
+   home.art.position.x=home.shift*(phone?1:1-s);home.art.visible=home.oak.visible=home.leaves.visible=y>-half*1.3;home.frames.forEach(o=>o.f.position.y=o.y+Math.sin(time.value*.6+o.y)*.7);
    home.scene.updateMatrixWorld();cam.updateMatrixWorld();r.render(home.scene,cam);if(frames%2===0||paused)overlay();
   }else if(banner?.ready()){lamp.value.set(.5+m.x*.5,.5+m.y*.5,0);r.render(banner.scene,cam);$('#sky').classList.add('live')}
   if(!paused||Math.abs(aim-y)>.02||Math.hypot(px-m.x,py-m.y)>.002)wake();else{overlayIfHome();last=0}

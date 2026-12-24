@@ -8,7 +8,6 @@ const ic=x=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none
 // Number 1 stands for the four children: they share every ancestor.
 const FOUR='Nicolas, Elisabeth, Emilie et Magali',who=p=>p.id===1?FOUR:short(p);
 $$('[data-i]').forEach(i=>i.innerHTML=ic(i.dataset.i));
-$('#oak').innerHTML=mark;
 const menu=[['tree','Arbre'],['people','Famille'],['atlas','Atlas'],['clock','Chronologie'],['book','Album'],['file','Archives']];
 $('#nav').innerHTML=menu.map(([i,l],n)=>`<button data-nav="${n}">${ic(i)}${l}</button>`).join('');
 // Cool tones on Gérard's side, warm tones on Chantal's side. The same palette as the engravings.

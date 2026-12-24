@@ -29,6 +29,7 @@ def script(match):
 css = re.sub(r'url\((assets/[^)]+)\)',lambda f:'url('+uri(f[1])+')',read('style.css'))
 site = read('index.html')
 site = site.replace('<link rel="stylesheet" href="style.css">','<style>'+css+'</style>')
+site = re.sub(r'(<link [^>]*href=")(assets/[^"]+)"',lambda f:f[1]+uri(f[2])+'"',site)
 site = re.sub(r'<script src="([^"]+)"></script>',script,site)
 (out/'Racines.html').write_text(site,encoding='utf-8')
 with zipfile.ZipFile(out/'Racines-statique.zip','w',zipfile.ZIP_DEFLATED) as z:

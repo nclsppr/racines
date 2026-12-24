@@ -857,7 +857,9 @@ function dossier(key,section) {
     breyer:['originesbreyer','yvette','atelier'],walter:['originesleydinger','chantal','civray'],
     civray:['originesbreyer','originesleydinger'],yvette:['originesbreyer','famille','atelier'],atelier:['famille','memoire','pieper'],famille:['yvette','atelier','chantal'],memoire:['atelier','pieper','yvette'],chantal:['walter','liliane','famille'],pieper:['muller','memoire','atelier']};
   const related=neighbours[key]||Object.keys(dossiers).filter(k=>k!==key&&dossiers[k].ids.some(i=>d.ids.includes(i))).slice(0,3);
-  modal(e(d.title),`<figure class="banner">${img(covers[key]||'lorraine','')}<figcaption>${coverCredit(covers[key]||'lorraine')}</figcaption></figure>
+  // Family photographs are shown whole, on a blurred copy of themselves.
+  const cover=covers[key]||'lorraine',print=coverCredit(cover)==='Fonds familial';
+  modal(e(d.title),`<figure class="banner${print?' print':''}">${print?img(cover,'','class="haze" aria-hidden="true"'):''}${img(cover,'')}<figcaption>${coverCredit(cover)}</figcaption></figure>
    <div class="reader"><div class="aside">
     ${d.research?`<p class="alert mt">${e(d.warning||'Parentés à vérifier. Les rapprochements proposés restent distincts des liens établis.')}</p>`:''}
     ${!d.research&&d.ids.some(id=>P[id].hyp)?'<p class="alert mt">Les actes documentent ces familles. Leur rattachement à Liliane Crouvoisier reste à confirmer.</p>':''}

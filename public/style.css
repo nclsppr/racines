@@ -24,7 +24,7 @@ a{color:var(--link);text-underline-offset:3px}
 :is(button,a,select,summary,.tile):focus-visible{outline:2px solid var(--link);outline-offset:3px}
 input:focus{outline:none}
 h1,h2,h3{font-family:var(--big);font-weight:600;line-height:1.05;text-wrap:balance}
-h1,.timeline h2,.when b,.brand,.limb b,.spring h2,.mhead h2,.tile.feature .cap b,.quartet h2{font-family:var(--title)!important;font-weight:600}
+h1,.timeline h2,.when b,.limb b,.spring h2,.mhead h2,.tile.feature .cap b,.quartet h2{font-family:var(--title)!important;font-weight:600}
 h2{font-size:34px}h3{font-size:25px}
 b,strong{font-weight:600}
 small,.sm{font-size:13px;color:var(--muted);line-height:1.45}
@@ -51,8 +51,17 @@ i[data-i],.sel i{display:inline-flex}
 /* Header and page banner */
 header{position:absolute;inset:0 0 auto;z-index:5}
 .hbar{height:76px;display:flex;align-items:center;gap:14px}
-.brand{font:600 30px/1 var(--big);gap:8px}
-#oak{width:36px;height:36px;color:var(--accent)}
+.brand{padding:4px 0}
+/* Logo: the R is an oak with four leaves, and one of its two roots runs under the word. */
+.logo{display:block;height:46px;aspect-ratio:668/241}
+.logo .oak{fill:var(--accent)}.logo .word{fill:#fff}
+.logo .veins{stroke:var(--accent);stroke-width:2}
+.brand .oak{animation:grow 1.3s cubic-bezier(.3,.6,.2,1) both}.brand .word{animation:appear .8s .3s both}
+.brand:hover .oak{animation-name:regrow}
+@keyframes grow{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 -1% -1% 0)}}
+@keyframes regrow{from{clip-path:inset(0 70% 0 0)}to{clip-path:inset(0 -1% -1% 0)}}
+@keyframes appear{from{opacity:0}}
+dialog .logo{height:auto;width:min(270px,72%);margin:2px 0 14px}dialog .logo .oak{fill:#a86f0b}dialog .logo .word{fill:var(--ink)}
 nav{display:flex;height:100%;gap:clamp(16px,2.4vw,40px);margin:auto}
 nav button{font-weight:500;color:#d5e0ea;position:relative}
 nav button .icon{width:19px;height:19px;color:var(--accent)}
@@ -97,6 +106,7 @@ kbd{font:12px Barlow;padding:0 6px;border:1px solid #ffffff47;border-radius:3px;
 #sky.descent .view{position:sticky;top:0;height:100vh;height:100svh}
 #sky.descent .view:before{background-position:center 70%}
 #sky.descent .view:after{background:linear-gradient(#0a172480,#0a172400 22%)}
+#sky.descent[data-page="0"] .wrap{transform:translateY(var(--rise,0));opacity:var(--fade,1)}
 #sky.descent #hud{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none;--down:0}
 #sky.descent #ride{display:flex;gap:8px;position:absolute;z-index:1;left:50%;transform:translateX(-50%);bottom:22px}
 #sky.descent #ride>*{background:#0a1724f0;white-space:nowrap}
@@ -300,7 +310,10 @@ textarea{width:100%;padding:14px;line-height:1.5;border:1px solid var(--line);bo
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .banner{position:relative;margin:-24px -26px 26px}
 .banner img{display:block;width:100%;height:clamp(180px,34vh,350px);object-fit:cover;object-position:50% 32%}
-.banner figcaption{position:absolute;right:10px;bottom:10px;padding:2px 8px;font-size:12px;border-radius:2px;background:#0a1724cc;color:#fff}
+.banner.print{display:grid;grid-template:100%/100%;place-items:center;height:clamp(240px,46vh,460px);overflow:hidden;background:#0a1724}
+.banner.print img{width:auto;height:auto;max-width:calc(100% - 40px);max-height:calc(100% - 40px);border:7px solid #fff;box-shadow:0 14px 40px #050d1699;z-index:1}
+.banner.print .haze{position:absolute;inset:-40px;z-index:0;width:calc(100% + 80px);height:calc(100% + 80px);max-width:none;max-height:none;border:0;box-shadow:none;object-fit:cover;filter:blur(24px) brightness(.5)}
+.banner figcaption{z-index:2;position:absolute;right:10px;bottom:10px;padding:2px 8px;font-size:12px;border-radius:2px;background:#0a1724cc;color:#fff}
 .reader{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(24px,3.4vw,54px);align-items:start}
 .reader .aside{min-width:0;position:sticky;top:92px;max-height:calc(90dvh - 116px);overflow:auto;overscroll-behavior:contain;padding-right:8px}
 .contents summary,.lineages summary{font-weight:600;padding:11px 0}
@@ -363,7 +376,7 @@ body.expanded #profile{overflow:auto}
 }
 @media(max-width:800px){
  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
- header{z-index:9}.hbar{height:62px}.hbar .brand{margin-right:auto}
+ header{z-index:9}.hbar{height:62px}.brand .logo{height:40px}.hbar .brand{margin-right:auto}
  nav{position:fixed;inset:auto 0 0;z-index:11;gap:0;height:calc(62px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:#0a1724;border-top:1px solid var(--line)}
  nav button{flex:1;min-width:0;flex-direction:column;gap:3px;font-size:11px}
  nav button .icon{display:block;width:20px;height:20px}
