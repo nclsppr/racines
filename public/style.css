@@ -455,3 +455,19 @@ body.expanded #profile{overflow:auto}
  .timefilters .sel i{right:6px}
 }
 @media(max-width:380px){.timefilters{grid-template-columns:1fr}}
+
+/* Répertoires des dossiers d’évacuation de la Vienne */
+.evac-total{font:500 14px/1.45 Barlow,sans-serif;color:var(--muted);margin:14px 0 8px}
+.evac-list{max-height:min(65vh,31rem);overflow:auto;border-block:1px solid var(--line);font:16px/1.35 Barlow,sans-serif}
+.evac-list a{display:grid;grid-template-columns:minmax(0,1fr) max-content 18px;gap:12px;align-items:center;padding:11px 6px;text-decoration:none}
+.evac-list a+a{border-top:1px solid var(--line)}
+.evac-list a:hover,.evac-list a:focus-visible{background:var(--raised);outline-offset:-2px}
+.evac-list span:first-child{color:var(--ink);overflow-wrap:anywhere}
+.evac-list span+span{text-align:right;font-size:15px}
+.evac-list small{display:block;color:var(--muted);font:14px/1.4 Barlow,sans-serif;margin-top:3px}
+@media(max-width:520px){
+ .evac-list a{grid-template-columns:minmax(0,1fr) 18px;gap:4px 8px}
+ .evac-list span+span{text-align:left}
+ .evac-list span+span small{display:inline;margin-left:10px}
+ .evac-list .icon{grid-area:1/2/3/3;width:16px}
+}

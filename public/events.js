@@ -91,7 +91,7 @@ document.addEventListener('change',ev=>{
   $('#page').innerHTML=chrono();$('#'+id).focus({preventScroll:true});
  }
 });
-document.addEventListener('input',ev=>{if(ev.target.id==='kin-query')$('#kin-results').innerHTML=relativeResults(ev.target.value);if(ev.target.id==='filter')$$('#sources .ref').forEach(r=>r.hidden=!fold(r.textContent).includes(fold(ev.target.value)))});
+document.addEventListener('input',ev=>{if(ev.target.id==='evac-query')$('#evac-results').innerHTML=evacResults(ev.target.value);if(ev.target.id==='kin-query')$('#kin-results').innerHTML=relativeResults(ev.target.value);if(ev.target.id==='filter')$$('#sources .ref').forEach(r=>r.hidden=!fold(r.textContent).includes(fold(ev.target.value)))});
 document.addEventListener('keydown',ev=>{
  if(ev.target.id==='q'&&ev.key==='Enter'){ev.preventDefault();return $('#results button')?.click()}
  if(ev.target.matches('input,textarea,select'))return;

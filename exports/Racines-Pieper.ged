@@ -2667,6 +2667,7 @@
 1 FAMS @F48@
 1 NOTE Pierre, charpentier, déclare le décès de Marguerite en 1854. Le relevé de Mickael Vogt signale un second mariage avec Catherine Decker et place son décès le 7 octobre 1883 à Falck. Le registre de 1819 donne le 3 novembre pour sa n
 2 CONC aissance.
+1 SOUR @SBEX4@
 1 SOUR @SMV24@
 1 SOUR @SMV29@
 1 SOUR @SMV25@
@@ -2698,6 +2699,7 @@
 1 FAMS @F48@
 1 NOTE Née le 18 mars à quatre heures de l’après-midi. Son père Étienne la déclare le lendemain. Repasseuse à son mariage en 1848, elle meurt à 33 ans, dix-sept jours après la naissance attribuée à sa fille Anne. Son époux Pierr
 2 CONC e et un voisin déclarent le décès.
+1 SOUR @SBEX4@
 1 SOUR @SGA1@
 1 SOUR @SGA2@
 1 SOUR @SMV25@
@@ -16928,8 +16930,13 @@
 2 SURN LEIDINGER
 1 SEX F
 1 BIRT
-2 DATE SEP 1851
+2 DATE 27 SEP 1851
 2 PLAC Falck
+2 SOUR @SBEX4@
+2 SOUR @SBEX5@
+2 SOUR @SBEX6@
+2 SOUR @SBEX7@
+2 SOUR @SBEX12@
 2 SOUR @SMV24@
 2 SOUR @SMV27@
 2 SOUR @SBE1@
@@ -16937,14 +16944,24 @@
 1 DEAT
 2 DATE 25 DEC 1913
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX4@
+2 SOUR @SBEX5@
+2 SOUR @SBEX6@
+2 SOUR @SBEX7@
+2 SOUR @SBEX12@
 2 SOUR @SMV24@
 2 SOUR @SMV27@
 2 SOUR @SBE1@
 2 SOUR @SBEX3@
 1 FAMC @F48@
-2 STAT challenged
 1 FAMS @F970001@
-1 NOTE Deux relevés donnent pour jour le 25 ou le 27 septembre à Falck. Le mariage est situé le 23 décembre 1873 à Sarreguemines et le décès le 25 décembre 1913 à Beauraing.
+1 NOTE Née à une heure du matin le 27, déclarée le 28 septembre. Sa filiation est inscrite dans le registre de Falck. Le nom de la mère de Victor et Hélène est indexé Lindinger en Belgique. Le mariage est situé le 23 décembre 187
+2 CONC 3 à Sarreguemines et le décès le 25 décembre 1913 à Beauraing.
+1 SOUR @SBEX4@
+1 SOUR @SBEX5@
+1 SOUR @SBEX6@
+1 SOUR @SBEX7@
+1 SOUR @SBEX12@
 1 SOUR @SMV24@
 1 SOUR @SMV27@
 1 SOUR @SBE1@
@@ -17315,12 +17332,20 @@
 1 BIRT
 2 DATE 28 NOV 1847
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX5@
+2 SOUR @SBEX6@
+2 SOUR @SBEX7@
+2 SOUR @SBEX12@
 2 SOUR @SBE1@
 2 SOUR @SBE34@
 2 SOUR @SMV27@
 1 DEAT
 2 DATE 11 JAN 1926
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX5@
+2 SOUR @SBEX6@
+2 SOUR @SBEX7@
+2 SOUR @SBEX12@
 2 SOUR @SBE1@
 2 SOUR @SBE34@
 2 SOUR @SMV27@
@@ -17328,6 +17353,10 @@
 2 STAT challenged
 1 FAMS @F970001@
 1 NOTE Le relevé de Beauraing distingue la graphie Defeche pour son père et Defesche pour lui. Deux généalogies le donnent époux d’Élisabeth Leidinger.
+1 SOUR @SBEX5@
+1 SOUR @SBEX6@
+1 SOUR @SBEX7@
+1 SOUR @SBEX12@
 1 SOUR @SBE1@
 1 SOUR @SBE34@
 1 SOUR @SMV27@
@@ -17339,17 +17368,26 @@
 1 BIRT
 2 DATE 26 MAY 1874
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX9@
+2 SOUR @SBEX10@
+2 SOUR @SBEX11@
 2 SOUR @SBE1@
 2 SOUR @SBE2@
 1 DEAT
 2 DATE 18 MAY 1953
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX9@
+2 SOUR @SBEX10@
+2 SOUR @SBEX11@
 2 SOUR @SBE1@
 2 SOUR @SBE2@
 1 FAMC @F970001@
 2 STAT challenged
 1 FAMS @F970002@
 1 NOTE Le relevé du couple formé avec Laure Blin à Beauraing réunit dix enfants. Il meurt huit jours avant son 79ᵉ anniversaire.
+1 SOUR @SBEX9@
+1 SOUR @SBEX10@
+1 SOUR @SBEX11@
 1 SOUR @SBE1@
 1 SOUR @SBE2@
 0 @I970004@ INDI
@@ -17360,13 +17398,21 @@
 1 BIRT
 2 DATE 15 APR 1882
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX6@
+2 SOUR @SBEX7@
+2 SOUR @SBEX12@
+2 SOUR @SBEX8@
 2 SOUR @SBE1@
 2 SOUR @SBE3@
 2 SOUR @SBEX2@
 1 FAMC @F970001@
 2 STAT challenged
 1 FAMS @F970003@
-1 NOTE La table de Baronville confirme le couple et l’année 1905. Le jour du mariage est celui du relevé familial.
+1 NOTE Le couple figure le 19 novembre à Beauraing et à Baronville, puis le 29 à Baronville. Les trois entrées nomment les quatre parents. Le 29 concorde avec le relevé familial.
+1 SOUR @SBEX6@
+1 SOUR @SBEX7@
+1 SOUR @SBEX12@
+1 SOUR @SBEX8@
 1 SOUR @SBE1@
 1 SOUR @SBE3@
 1 SOUR @SBEX2@
@@ -17378,13 +17424,17 @@
 1 BIRT
 2 DATE 23 MAR 1886
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX5@
 2 SOUR @SBE1@
 1 DEAT
 2 DATE 4 MAR 1905
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX5@
 2 SOUR @SBE1@
 1 FAMC @F970001@
 2 STAT challenged
+1 NOTE Hélène dans l’index du décès. Les prénoms de ses parents et le jour concordent avec la fiche familiale. L’âge de 19 ans dans l’index est arrondi si la naissance du 23 mars est exacte.
+1 SOUR @SBEX5@
 1 SOUR @SBE1@
 0 @I970006@ INDI
 1 NAME Anna /DEFESCHE/
@@ -17410,16 +17460,25 @@
 1 BIRT
 2 DATE 27 AUG 1880
 2 PLAC Revin (Ardennes, France)
+2 SOUR @SBEX9@
+2 SOUR @SBEX10@
+2 SOUR @SBEX11@
 2 SOUR @SBE2@
 2 SOUR @SBE37@
 1 DEAT
 2 DATE 22 SEP 1956
 2 PLAC Lomprez, Belgique
+2 SOUR @SBEX9@
+2 SOUR @SBEX10@
+2 SOUR @SBEX11@
 2 SOUR @SBE2@
 2 SOUR @SBE37@
 1 FAMC @F970039@
 2 STAT challenged
 1 FAMS @F970002@
+1 SOUR @SBEX9@
+1 SOUR @SBEX10@
+1 SOUR @SBEX11@
 1 SOUR @SBE2@
 1 SOUR @SBE37@
 0 @I970008@ INDI
@@ -17453,9 +17512,12 @@
 1 BIRT
 2 DATE 16 NOV 1902
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX9@
 2 SOUR @SBE2@
 1 FAMC @F970002@
 2 STAT challenged
+1 NOTE Sa mère est indexée Justine Blein, contre Blin chez Hélène et René.
+1 SOUR @SBEX9@
 1 SOUR @SBE2@
 0 @I970010@ INDI
 1 NAME Hélène /DEFESCHE/
@@ -17465,16 +17527,20 @@
 1 BIRT
 2 DATE 18 FEB 1906
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX10@
 2 SOUR @SBE2@
 2 SOUR @SBE5@
 1 DEAT
 2 DATE 28 DEC 1963
 2 PLAC Baronville, Belgique
+2 SOUR @SBEX10@
 2 SOUR @SBE2@
 2 SOUR @SBE5@
 1 FAMC @F970002@
 2 STAT challenged
 1 FAMS @F970005@
+1 NOTE Le relevé familial indique le 18 février. L’index de l’état civil donne le 19. Il reste à comparer les jours de naissance et de déclaration.
+1 SOUR @SBEX10@
 1 SOUR @SBE2@
 1 SOUR @SBE5@
 0 @I970011@ INDI
@@ -17485,17 +17551,20 @@
 1 BIRT
 2 DATE 30 APR 1909
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX11@
 2 SOUR @SBE2@
 2 SOUR @SBE6@
 1 DEAT
 2 DATE 11 NOV 1993
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX11@
 2 SOUR @SBE2@
 2 SOUR @SBE6@
 1 FAMC @F970002@
 2 STAT challenged
 1 FAMS @F970006@
-1 NOTE Son frère a épousé la sœur de sa femme. Les deux mariages sont situés à Winenne, à quatre ans d’intervalle.
+1 NOTE Le 30 avril figure dans le relevé familial. L’index donne le 1ᵉʳ mai. Son frère a épousé la sœur de sa femme. Les deux mariages sont situés à Winenne, à quatre ans d’intervalle.
+1 SOUR @SBEX11@
 1 SOUR @SBE2@
 1 SOUR @SBE6@
 0 @I970012@ INDI
@@ -17627,19 +17696,31 @@
 1 BIRT
 2 DATE 28 JAN 1882
 2 PLAC Baronville, Belgique
+2 SOUR @SBEX6@
+2 SOUR @SBEX7@
+2 SOUR @SBEX12@
+2 SOUR @SBEX8@
 2 SOUR @SBE3@
 2 SOUR @SBE38@
 2 SOUR @SBEX2@
 1 DEAT
 2 DATE 11 MAY 1940
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX6@
+2 SOUR @SBEX7@
+2 SOUR @SBEX12@
+2 SOUR @SBEX8@
 2 SOUR @SBE3@
 2 SOUR @SBE38@
 2 SOUR @SBEX2@
 1 FAMC @F970040@
 2 STAT challenged
 1 FAMS @F970003@
-1 NOTE La table de Baronville confirme le couple et l’année 1905. Le jour du mariage est celui du relevé familial.
+1 NOTE Le couple figure le 19 novembre à Beauraing et à Baronville, puis le 29 à Baronville. Les trois entrées nomment les quatre parents. Le 29 concorde avec le relevé familial.
+1 SOUR @SBEX6@
+1 SOUR @SBEX7@
+1 SOUR @SBEX12@
+1 SOUR @SBEX8@
 1 SOUR @SBE3@
 1 SOUR @SBE38@
 1 SOUR @SBEX2@
@@ -17667,16 +17748,20 @@
 1 BIRT
 2 DATE 21 APR 1910
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX8@
 2 SOUR @SBE3@
 2 SOUR @SBE12@
 1 DEAT
 2 DATE 23 DEC 1998
 2 PLAC Bouge, Belgique
+2 SOUR @SBEX8@
 2 SOUR @SBE3@
 2 SOUR @SBE12@
 1 FAMC @F970003@
 2 STAT challenged
 1 FAMS @F970013@
+1 NOTE La date, les quatre prénoms et les noms de ses deux parents concordent avec la notice familiale.
+1 SOUR @SBEX8@
 1 SOUR @SBE3@
 1 SOUR @SBE12@
 0 @I970021@ INDI
@@ -18652,12 +18737,21 @@
 1 BIRT
 2 DATE ABT 1846
 2 PLAC Baronville, Belgique
+2 SOUR @SBEX6@
+2 SOUR @SBEX7@
+2 SOUR @SBEX12@
 2 SOUR @SBE38@
 1 DEAT
 2 DATE 23 OCT 1931
 2 PLAC Beauraing, Belgique
+2 SOUR @SBEX6@
+2 SOUR @SBEX7@
+2 SOUR @SBEX12@
 2 SOUR @SBE38@
 1 FAMS @F970040@
+1 SOUR @SBEX6@
+1 SOUR @SBEX7@
+1 SOUR @SBEX12@
 1 SOUR @SBE38@
 0 @I970105@ INDI
 1 RESN privacy
@@ -18666,6 +18760,9 @@
 2 SURN FOCANT
 1 SEX F
 1 FAMS @F970040@
+1 SOUR @SBEX6@
+1 SOUR @SBEX7@
+1 SOUR @SBEX12@
 1 SOUR @SBE38@
 0 @I970106@ INDI
 1 NAME Désiré Joseph Louis /GODEFROID/
@@ -20831,8 +20928,14 @@
 2 PLAC Baronville, Belgique
 2 SOUR @SBE3@
 2 SOUR @SBEX2@
+2 SOUR @SBEX6@
+2 SOUR @SBEX7@
+2 SOUR @SBEX12@
 1 SOUR @SBE3@
 1 SOUR @SBEX2@
+1 SOUR @SBEX6@
+1 SOUR @SBEX7@
+1 SOUR @SBEX12@
 0 @F970005@ FAM
 1 HUSB @I970023@
 1 WIFE @I970010@
@@ -21969,6 +22072,7 @@
 2 PLAC Falck
 2 SOUR @SLY30@
 2 SOUR @SLY31@
+1 SOUR @SBEX4@
 1 SOUR @SMV24@
 1 SOUR @SMV29@
 1 SOUR @SMV25@
@@ -29127,4 +29231,130 @@
 0 @SBEX3@ SOUR
 1 TITL Généalogie Demoulin et Mormont • Pierre Leidinger et Marguerite Gaudron, parents d’Élisabeth à Falck
 1 NOTE http://www.deulin.be/gen/dat1281.htm#20
+0 @SBEX4@ SOUR
+1 TITL AD Moselle • Falck, naissance d’Élisabeth Leidinger le 27 septembre 1851, n° 27 à gauche · 9 NUM /1MIE208/1, vue 655
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/655
+0 @SEV25@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 4, Albrecht
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=4
+0 @SEV26@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 50, Bonhomme
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=50
+0 @SEV27@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 51, Bonhomme
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=51
+0 @SEV28@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 72, Carreau
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=72
+0 @SEV29@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 113, Drui
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=113
+0 @SEV30@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 205, Houllé
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=205
+0 @SEV31@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 223, Kaczmarek
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=223
+0 @SEV32@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 317, Mohr
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=317
+0 @SEV33@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 322, Moser
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=322
+0 @SEV34@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 323, Muller
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=323
+0 @SEV35@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 324, Muller
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=324
+0 @SEV36@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 325, Muller
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=325
+0 @SEV37@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 326, Muller
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=326
+0 @SEV38@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 327, Muller
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=327
+0 @SEV39@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 329, Muller
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=329
+0 @SEV40@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 330, Muller
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=330
+0 @SEV41@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 331, Muller
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=331
+0 @SEV42@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 351, Pawlak
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=351
+0 @SEV43@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 358, Pfeiffer
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=358
+0 @SEV44@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 363, Pister
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=363
+0 @SEV45@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 375, Reeb
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=375
+0 @SEV46@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 395, Sacksteder
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=395
+0 @SEV47@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 409, Schmitt
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=409
+0 @SEV48@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 410, Schmitt
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=410
+0 @SEV49@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 411, Schmitt
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=411
+0 @SEV50@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 412, Schmitt
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=412
+0 @SEV51@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 413, Schmitt
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=413
+0 @SEV52@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 414, Schmitt
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=414
+0 @SEV53@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 415, Schmitt
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=415
+0 @SEV54@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1940 à 1944, p. 203, Kaczmarek
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf#page=203
+0 @SEV55@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1940 à 1944, p. 289, Muller
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf#page=289
+0 @SEV56@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1940 à 1944, p. 290, Muller
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf#page=290
+0 @SEV57@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1940 à 1944, p. 319, Pister
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf#page=319
+0 @SBEX5@ SOUR
+1 TITL Archives de l’État en Belgique • Namur, état civil, décès d’Hélène Defesche à Beauraing, 4 mars 1905, index FamilySearch 007481795_00390_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:349548cc-a4f9-f6b8-1c56-0697871a7a06?lang=fr
+0 @SBEX6@ SOUR
+1 TITL Archives de l’État en Belgique • Namur, état civil, mariage Defesche et Delisée à Baronville, 29 novembre 1905, index FamilySearch 007481793_00117 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:10c5d0b9-077b-117d-f276-2eb83581115a?lang=fr
+0 @SBEX7@ SOUR
+1 TITL Archives de l’État en Belgique • Namur, état civil, Defèsche et Delisée à Baronville, 19 novembre 1905, index FamilySearch 007481793_00112_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:2c819bfc-9212-cbd3-1d1d-6a49cb2e1f5d?lang=fr
+0 @SBEX8@ SOUR
+1 TITL Archives de l’État en Belgique • Namur, état civil, naissance d’Andrée Defesche à Beauraing, 21 avril 1910, index FamilySearch 007481796_00421_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:3382882d-236b-b959-c04a-d0b2e698378d?lang=fr
+0 @SBEX9@ SOUR
+1 TITL Archives de l’État en Belgique • Namur, état civil, naissance d’Ernest Defesche à Beauraing, 16 novembre 1902, index FamilySearch 007481795_00144_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:bc0a5020-642d-891d-8262-567d9ed1d6be?lang=fr
+0 @SBEX10@ SOUR
+1 TITL Archives de l’État en Belgique • Namur, état civil, naissance d’Hélène Defesche à Beauraing, 19 février 1906, index FamilySearch 007481796_00026_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:d42c27c4-5246-187b-2b5a-5471e3f5a4b0?lang=fr
+0 @SBEX11@ SOUR
+1 TITL Archives de l’État en Belgique • Namur, état civil, naissance de René Defesche à Beauraing, 1ᵉʳ mai 1909, index FamilySearch 007481796_00321_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:91be4b1d-58c9-9bbc-61c3-84a38eeacd8e?lang=fr
+0 @SBEX12@ SOUR
+1 TITL Archives de l’État en Belgique • Namur, état civil, Defesches et Delisée à Beauraing, 19 novembre 1905, index FamilySearch 007481795_00357_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:1694ac53-bcb5-a0be-3aa3-0a01321d0b4d?lang=fr
 0 TRLR

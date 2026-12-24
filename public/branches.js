@@ -787,11 +787,11 @@ dossiers.beauraing={
   ['Les générations suivantes',[[7,'Les Bartiaux'],[8,'Les Walravens et les Depretz'],[9,'Les deux foyers de Maria Alberte']]]
  ],
  sections:[
- ['Le jour de naissance d’Élisabeth','À Falck, le 6 mars 1848, Pierre Leidinger épouse Marguerite Gaudron. Leur fils Pierre, le futur charpentier de Stiring, naît en juillet. Deux généalogies lui donnent une sœur Élisabeth. Elles situent sa naissance à Falck en septembre 1851, Mickael Vogt le 27 et la famille Demoulin le 25. Elles s’accordent sur le nom de son mari, Henri Jean Joseph Defesche. Une autre différence invite à retourner aux registres. Le relevé belge fait naître leur mère en février 1820 alors que son acte de naissance porte le mois de mars.',['LY30','LY29','MV24','MV27','BE1','BEX3','GA1']],
- ['Le mariage de Sarreguemines','Le relevé belge situe le mariage d’Élisabeth et d’Henri le 23 décembre 1873 à Sarreguemines. On les retrouve à Beauraing, commune natale d’Henri, où quatre enfants leur sont attribués. Ernest naît en 1874, Victor en 1882, Marie Hélène en 1886 et Anna en 1889. Anna meurt avant ses deux ans. Marie Hélène disparaît en mars 1905, quelques semaines avant ses 19 ans. Élisabeth meurt le jour de Noël 1913 à Beauraing. Henri lui survit jusqu’en janvier 1926.',['BE1','MV27','BE2','BE3']],
+ ['Le jour de naissance d’Élisabeth','À Falck, le 6 mars 1848, Pierre Leidinger épouse Marguerite Gaudron. Leur fils Pierre, le futur charpentier de Stiring, naît en juillet. Trois ans plus tard, le 28 septembre 1851 à huit heures, Pierre se présente à la mairie. Il déclare que Marguerite a mis au monde Élisabeth « hier vingt sept du présent mois à une heure du matin ». Le charpentier signe avec un cultivateur et un tisserand. Le 27 donné par Mickael Vogt est donc le bon jour. Le relevé belge indiquait le 25. Pour Marguerite aussi, le registre précise la date de naissance, le 18 mars 1820.',['BEX4','LY30','LY29','MV24','MV27','BE1','BEX3','GA1']],
+ ['Le mariage de Sarreguemines','Le relevé belge situe le mariage d’Élisabeth et d’Henri le 23 décembre 1873 à Sarreguemines. On les retrouve à Beauraing, commune natale d’Henri, où quatre enfants leur sont attribués. Ernest naît en 1874, Victor en 1882, Marie Hélène en 1886 et Anna en 1889. Anna meurt avant ses deux ans. Le 4 mars 1905, l’index du décès d’Hélène nomme ses parents, Henri Defesche et Élisabeth Lindinger. Cette graphie revient chez son frère Victor. Élisabeth meurt le jour de Noël 1913 à Beauraing. Henri lui survit jusqu’en janvier 1926.',['BE1','MV27','BE2','BE3','BEX5','BEX6']],
  ['Quand le nom prend un s','À Beauraing, le fichier familial écrit Defeche pour Jacques Joseph et pour son fils François Joseph. À la génération suivante, Henri porte le nom de Defesche. Son père a épousé Marie Joseph Nicaise en janvier 1847. Les grands-parents proposés sont Jacques Joseph Defeche et Marie Victoire Gillet, Jean Pierre Nicaise et Marie Thérèse Jalet. Pour comparer les registres, il faut garder les deux graphies.',['BE1','BE34','BE35','BE36']],
- ['Les dix enfants d’Ernest et de Laure','Laure Justine Blin est née à Revin dans les Ardennes. Le 11 février 1898, elle épouse Ernest Léon Henri à Beauraing. Leurs dix enfants portent les prénoms de Joseph, Ernest, Hélène, René, Justine, Jules, Marius, Albert, Auguste et Maria Alberte. Entre la naissance de Joseph et celle de Maria Alberte s’écoulent vingt-sept ans. La notice ne donne pour Auguste qu’un lieu de naissance et la date de sa mort, en 1924.',['BE2','BE37','BE4','BE5','BE6','BE7','BE8','BE9','BE10']],
- ['Une trace indépendante à Baronville','La table des mariages de Baronville publiée par Wallonia réunit en 1905 Victor Joseph Defesche et Irma Elise Joseph Delisée. La généalogie familiale ajoute le jour, le 29 novembre. À Baronville naît Paul en janvier 1906. Deux autres enfants sont signalés à Beauraing, Andrée en avril 1910 et Jean en février 1920. En 1934, Paul épouse Madeleine Godefroid. Cinq ans plus tard, Andrée épouse Paul Lafontaine.',['BEX2','BE3','BE11','BE12','BE13','BE38','BE39','BE40']],
+ ['Les dix enfants d’Ernest et de Laure','Laure Justine Blin est née à Revin dans les Ardennes. Le 11 février 1898, elle épouse Ernest Léon Henri à Beauraing. Leurs dix enfants portent les prénoms de Joseph, Ernest, Hélène, René, Justine, Jules, Marius, Albert, Auguste et Maria Alberte. Entre la naissance de Joseph et celle de Maria Alberte s’écoulent vingt-sept ans. L’index belge nomme la mère d’Ernest Justine Blein, celle d’Hélène et de René Justine Blin. Pour Hélène et René, les jours relevés dans l’index tombent le lendemain des dates de naissance données par la famille. Seuls les actes diront si ce décalage vient du jour de déclaration.',['BEX9','BEX10','BEX11','BE2','BE37','BE4','BE5','BE6','BE7','BE8','BE9','BE10']],
+ ['Les deux dates du mariage de Victor et Irma','La table des mariages de Baronville publiée par Wallonia réunit en 1905 Victor Joseph Defesche et Irma Elise Joseph Delisée. Le 19 novembre, le couple figure dans les index de Beauraing et de Baronville. Le 29, on le retrouve à Baronville. Le 19 pourrait correspondre aux publications du mariage. Les trois entrées nomment Henri Defesche et Élisabeth Lindinger pour Victor, Léon Eugène Isidore Delisée et Léopoldine Marie Focant pour Irma. À Baronville naît Paul en janvier 1906. Deux autres enfants sont signalés à Beauraing, Andrée en avril 1910 et Jean en février 1920. En 1934, Paul épouse Madeleine Godefroid. Cinq ans plus tard, Andrée épouse Paul Lafontaine.',['BEX2','BEX7','BEX12','BEX6','BEX8','BE3','BE11','BE12','BE13','BE38','BE39','BE40']],
  ['Deux frères épousent deux sœurs','Marie et Flore Naviaux sont sœurs. Leurs parents, Adelin Isidore Naviaux et Palmyre Françoise Philippe, se sont mariés à Winenne en 1901. C’est dans ce village que Marie épouse René Defesche le 10 mars 1933, puis Flore son frère Marius le 13 mars 1937. Si ces filiations se confirment, les enfants des deux couples ont les quatre mêmes grands-parents. On retrouve le prénom Marius chez le fils aîné attribué à René, né avant le mariage.',['BE2','BE6','BE8','BE14','BE15','BE24','BE26']],
  ['Deux frères dans les Ardennes','Le relevé situe la mort de Joseph Defesche dans la Vallée de Misère, près de Rocroi, le 24 mai 1928. Pour Jules, le fichier français des décès permet de contrôler deux dates. À Vouziers, l’acte n° 107 de 2002 concerne un Jules Defesche né le 9 avril 1914 et mort le 17 août 2002. Les deux dates concordent avec celles du fils d’Ernest et Laure. Le fichier ne donne pas les noms des parents.',['BE2','BE4','BEX1']],
  ['Six générations en passant par Winenne','Dans le relevé, on passe d’Élisabeth à Ernest, puis à René, à Micheline et à Bernard. La fiche de Bernard et Patricia Duterme nomme une sixième génération. Elle ne donne aucune date pour ces enfants. Bruno, frère de Bernard, est né en 1968 à Martouzin-Neuville et mort en 2008 à Beauraing. On retrouve ainsi, plus d’un siècle après la naissance du premier enfant d’Élisabeth, le village où le couple s’était installé.',['BE1','BE2','BE6','BE16','BE17','BE18','BE19','BE20','BE21']],
@@ -799,9 +799,173 @@ dossiers.beauraing={
  ['Les deux foyers de Maria Alberte','La notice de Maria Alberte indique un mariage à Beauraing avec Joseph Jaspard en 1943. Elle décrit aussi une famille avec Gérard Joine. Parmi les enfants, la même suite de prénoms apparaît deux fois sous les noms Defesche et Joine. Le relevé ne permet pas de savoir s’il s’agit d’un seul Ernest Joseph Albert Ghislain. Les fiches de Francis, Joseph, Bernadette, Michel et Daniel restent accessibles depuis celle de Maria Alberte.',['BE10','BE27','BE28','BE43']]
  ]};
 
+// Les lignes des deux répertoires sont des mentions, sans identifiant de personne.
+// Nom, accueil, origine, carton 22 W, page de l’index, observation éventuelle.
+const evacuation = [
+  ["Albrecht Eugénie", "Civray", "Freyming-Merlebach", 32, "EV25"],
+  ["Bonhomme Anne", "Civray", "Freyming-Merlebach", 32, "EV26"],
+  ["Bonhomme Arnaud", "Civray", "Freyming-Merlebach", 32, "EV26"],
+  ["Bonhomme Barbe", "Civray", "Freyming-Merlebach", 32, "EV26"],
+  ["Bonhomme Barbe", "Saint-Pierre-d’Exideuil", "Freyming-Merlebach", 113, "EV26"],
+  ["Bonhomme Catherine", "Blanzay", "Freyming-Merlebach", 11, "EV26"],
+  ["Bonhomme Elise", "Mauprévoir", "Freyming-Merlebach", 67, "EV26"],
+  ["Bonhomme Gaspar", "Champagné-le-Sec", "Freyming-Merlebach", 20, "EV26"],
+  ["Bonhomme Marie", "Luchapt", "Freyming-Merlebach", 60, "EV26"],
+  ["Bonhomme Mathias", "Civray", "Freyming-Merlebach", 32, "EV26"],
+  ["Bonhomme Nicolas", "Blanzay", "Freyming-Merlebach", 11, "EV26"],
+  ["Bonhomme Pierre", "Blanzay", "Freyming-Merlebach", 11, "EV27"],
+  ["Bonhomme Suzanne", "Civray", "Freyming-Merlebach", 32, "EV27"],
+  ["Breyer Anne", "Saint-Romain", "Freyming-Merlebach", 116, "EV7"],
+  ["Breyer Anne", "Le Vigeant", "Freyming-Merlebach", 134, "EV7"],
+  ["Breyer Mathilde", "Pressac", "Freyming-Merlebach", 91, "EV7"],
+  ["Carreau Pierre", "Availles-Limouzine", "Freyming-Merlebach", 6, "EV28"],
+  ["Drui Frédéric", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV29"],
+  ["Houllé Marie-Louise", "Civray", "Freyming-Merlebach", 33, "EV30"],
+  ["Kaczmarek Casimir", "Saint-Savin", "Creutzwald", 120, "EV31"],
+  ["Kaczmarek Casimir", "La Trimouille", "Creutzwald", 124, "EV31"],
+  ["Kaczmarek Casimir", "Saint-Savin", "Creutzwald", 372, "EV54"],
+  ["Kaczmarek Czeslas", "Saint-Savin", "Creutzwald", 120, "EV31"],
+  ["Kaczmarek François", "Saint-Savin", "Creutzwald", 120, "EV31"],
+  ["Kaczmarek François", "Saint-Savin", "Creutzwald", 372, "EV54"],
+  ["Kupper Eugène", "Charroux", "Freyming-Merlebach", 22, "EV8"],
+  ["Kupper Joséphine", "Saint-Romain", "Freyming-Merlebach", 116, "EV8"],
+  ["Kupper Nicolas", "Civray", "Freyming-Merlebach", 33, "EV8"],
+  ["Kupper Nicolas", "Saint-Romain", "Freyming-Merlebach", 116, "EV8"],
+  ["Kupper Paul", "Blanzay", "Freyming-Merlebach", 11, "EV8"],
+  ["Kupper Paul", "Saint-Romain", "Freyming-Merlebach", 116, "EV8"],
+  ["Leidinger Charles", "La Trimouille", "Creutzwald", 124, "EV9"],
+  ["Leidinger Jean", "Thollet", "Freyming-Merlebach", 121, "EV9"],
+  ["Leidinger Mathilde", "Thollet", "Creutzwald", 121, "EV9"],
+  ["Leidinger Sophie", "Pressac", "Freyming-Merlebach", 91, "EV9"],
+  ["Mank Anny", "Joussé", "Freyming-Merlebach", 49, "EV22"],
+  ["Mank Marie", "Civray", "Freyming-Merlebach", 33, "EV22"],
+  ["Mohr Appoline", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV32"],
+  ["Mohr Iles-Marie", "Civray", "Freyming-Merlebach", 33, "EV32"],
+  ["Mohr Joseph", "Mauprévoir", "Freyming-Merlebach", 67, "EV32"],
+  ["Mohr Léon", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV32"],
+  ["Moser Jean", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV33"],
+  ["Moser Jean-Pierre", "Pressac", "Freyming-Merlebach", 91, "EV33"],
+  ["Muller Agnès", "Civray", "Freyming-Merlebach", 33, "EV40"],
+  ["Muller Albert", "Civray", "Freyming-Merlebach", 33, "EV40"],
+  ["Muller Albert", "Savigné", "Merlebach", 339, "EV55"],
+  ["Muller Albertine", "Asnois", "Freyming-Merlebach", 5, "EV34"],
+  ["Muller Aloyse", "Civray", "Freyming-Merlebach", 33, "EV40"],
+  ["Muller Alphonse", "Luchapt", "Freyming-Merlebach", 60, "EV34"],
+  ["Muller Angéle", "Saint-Savin", "Freyming-Merlebach", 120, "EV34"],
+  ["Muller Anne", "Pressac", "Freyming-Merlebach", 91, "EV35"],
+  ["Muller Anne", "Civray", "Freyming-Merlebach", 33, "EV40"],
+  ["Muller Auguste", "Civray", "Freyming-Merlebach", 33, "EV40"],
+  ["Muller Barbe", "Availles-Limouzine", "Freyming-Merlebach", 6, "EV35"],
+  ["Muller Barbe", "Civray", "Freyming-Merlebach", 33, "EV40"],
+  ["Muller Catherine", "Saint-Gaudent", "Freyming-Merlebach", 106, "EV35"],
+  ["Muller Catherine", "Le Vigeant", "Freyming-Merlebach", 134, "EV35"],
+  ["Muller Clémentine", "Luchapt", "Freyming-Merlebach", 60, "EV36"],
+  ["Muller Gabriel", "Asnières-sur-Blour", "Freyming-Merlebach", 5, "EV36"],
+  ["Muller henri", "Savigné", "Freyming-Merlebach", 101, "EV37"],
+  ["Muller Henri", "Civray", "Freyming-Merlebach", 33, "EV41"],
+  ["Muller Hélène", "Luchapt", "Freyming-Merlebach", 60, "EV37"],
+  ["Muller Ida", "La Chapelle-Bâton", "Freyming-Merlebach", 21, "EV37"],
+  ["Muller Jean", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV37"],
+  ["Muller Jean", "Savigné", "Freyming-Merlebach", 101, "EV38"],
+  ["Muller Jean-Pierre", "Saint-Romain", "Freyming-Merlebach", 116, "EV38"],
+  ["Muller Joséphine", "Asnois", "Freyming-Merlebach", 5, "EV38"],
+  ["Muller Juliette", "Genouillé", "Freyming-Merlebach", 44, "EV38"],
+  ["Muller Louis", "Civray", "Freyming-Merlebach", 33, "EV41"],
+  ["Muller Madeleine", "Civray", "Freyming-Merlebach", 33, "EV41"],
+  ["Muller Marie", "Civray", "Freyming-Merlebach", 33, "EV41"],
+  ["Muller Mathilde", "Civray", "Freyming-Merlebach", 33, "EV41"],
+  ["Muller Michel", "Châtain", "Freyming-Merlebach", 24, "EV39"],
+  ["Muller Miclel", "Le Vigeant", "Freyming-Merlebach", 134, "EV39"],
+  ["Muller Nicolas", "Savigné", "Merlebach", 339, "EV56"],
+  ["Muller Norbert", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV39"],
+  ["Muller Othon", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV39"],
+  ["Muller Paul", "Civray", "Freyming-Merlebach", 33, "EV41"],
+  ["Muller Pierre", "Château-Garnier", "Freyming-Merlebach", 24, "EV40"],
+  ["Muller Pierre", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV40"],
+  ["Muller Pierre", "Pressac", "Freyming-Merlebach", 91, "EV40", "né le 4/04/1901"],
+  ["Muller Pierre", "Pressac", "Freyming-Merlebach", 91, "EV40", "né le 24/06/1913"],
+  ["Muller Pierre", "Saint-Pierre-d’Exideuil", "Freyming-Merlebach", 113, "EV40"],
+  ["Muller Pierre", "Civray", "Freyming-Merlebach", 33, "EV41", "né le 21 septembre 1880"],
+  ["Muller Pierre", "Civray", "Freyming-Merlebach", 33, "EV41", "né le 25/08/1911"],
+  ["Muller Sophie", "Blanzay", "Freyming-Merlebach", 11, "EV40"],
+  ["Pawlak Elise", "Anché", "Freyming-Merlebach", 2, "EV42"],
+  ["Pfeiffer Angeline", "Blanzay", "Freyming-Merlebach", 11, "EV43"],
+  ["Pfeiffer Catherine", "Civray", "Freyming-Merlebach", 34, "EV43"],
+  ["Pfeiffer Georges", "Champniers", "Freyming-Merlebach", 20, "EV43"],
+  ["Pfeiffer Henriette", "Champniers", "Freyming-Merlebach", 20, "EV43"],
+  ["Pfeiffer Joseph", "Mauprévoir", "Freyming-Merlebach", 67, "EV43"],
+  ["Pfeiffer Léon", "Champniers", "Freyming-Merlebach", 20, "EV43"],
+  ["Pieper Catherine", "Payroux", "Freyming-Merlebach", 85, "EV10"],
+  ["Pieper Fréderic", "La Trimouille", "Creutzwald", 124, "EV10"],
+  ["Pister Anne", "Availles-Limouzine", "Freyming-Merlebach", 6, "EV44"],
+  ["Pister Catherine", "Châtain", "Freyming-Merlebach", 24, "EV44"],
+  ["Pister Cécile", "Availles-Limouzine", "Freyming-Merlebach", 6, "EV44"],
+  ["Pister Elise", "Availles-Limouzine", "Freyming", 148, "EV57"],
+  ["Pister Jean", "Availles-Limouzine", "Freyming-Merlebach", 6, "EV44"],
+  ["Pister Joseph", "Availles-Limouzine", "Freyming", 148, "EV57"],
+  ["Pister Joseph Nicolas", "Availles-Limouzine", "Freyming-Merlebach", 6, "EV44"],
+  ["Pister Josephine", "Availles-Limouzine", "Freyming-Merlebach", 6, "EV44"],
+  ["Pister Marguerite", "Mauprévoir", "Freyming-Merlebach", 67, "EV44"],
+  ["Pister Rose", "Availles-Limouzine", "Freyming-Merlebach", 6, "EV44"],
+  ["Reeb Charles", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV45"],
+  ["Sacksteder Jean-Baptiste", "Pressac", "Freyming-Merlebach", 91, "EV46"],
+  ["Schmitt Adélaïde", "Availles-Limouzine", "Freyming-Merlebach", 6, "EV47"],
+  ["Schmitt Alexandre", "Le Vigeant", "Freyming-Merlebach", 134, "EV47"],
+  ["Schmitt Auguste", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV48"],
+  ["Schmitt Auguste", "Luchapt", "Freyming-Merlebach", 60, "EV48"],
+  ["Schmitt Barbe", "Civray", "Freyming-Merlebach", 34, "EV48"],
+  ["Schmitt Catherine", "Civray", "Freyming-Merlebach", 34, "EV48"],
+  ["Schmitt Emilie", "Mouterre-sur-Blourde", "Freyming-Merlebach", 74, "EV53"],
+  ["Schmitt Henri", "Mauprévoir", "Freyming-Merlebach", 67, "EV49"],
+  ["Schmitt Jean", "Civray", "Freyming-Merlebach", 34, "EV49", "né le 23 janvier 1885"],
+  ["Schmitt Jean", "Civray", "Freyming-Merlebach", 34, "EV49", "né le 03/10/1916"],
+  ["Schmitt Jean", "Civray", "Freyming-Merlebach", 34, "EV49", "né le 27 mai 1898"],
+  ["Schmitt Louise", "Le Vigeant", "Freyming-Merlebach", 134, "EV50"],
+  ["Schmitt Marguerite", "Saint-Pierre-d’Exideuil", "Freyming-Merlebach", 113, "EV51"],
+  ["Schmitt Marie", "Civray", "Freyming-Merlebach", 34, "EV51"],
+  ["Schmitt Marie", "Mauprévoir", "Freyming-Merlebach", 67, "EV51"],
+  ["Schmitt Mathieu", "Mauprévoir", "Freyming-Merlebach", 67, "EV52"],
+  ["Schmitt Mathilde", "Champniers", "Freyming-Merlebach", 20, "EV52"],
+  ["Schmitt René", "Savigné", "Freyming-Merlebach", 101, "EV53"],
+  ["Schmitt Rosalie", "Millac", "Freyming-Merlebach", 68, "EV53"],
+  ["Schmitt Walpurga", "Coulombiers", "Freyming-Merlebach", 37, "EV53"],
+  ["Schmitt · prénom non précisé", "Civray", "Freyming-Merlebach", 34, "EV52"],
+  ["Walter Alfred", "Joussé", "Freyming-Merlebach", 49, "EV23"],
+  ["Walter Georges", "Joussé", "Freyming-Merlebach", 49, "EV24"],
+  ["Walter Odile", "Joussé", "Freyming-Merlebach", 49, "EV24"]
+];
+const evacPeriod=k=>S[k].url.includes('1940-1944')?'1940–1944':'1939–1940';
+const evacPage=k=>S[k].url.split('#page=')[1];
+function evacMatches(q){
+ const terms=fold(q).replace(/leydinger/g,'leidinger').trim().split(/\s+/);
+ return evacuation.filter(([who,where,from,box,k,note=''])=>{
+   const full=fold([who,where,from,'22 W '+box,evacPeriod(k),note].join(' '));
+   return terms.every(w=>/^\d+$/.test(w)?full.split(/\D+/).includes(w):full.includes(w));
+ });
+}
+function evacResults(q=''){
+ const rows=evacMatches(q);
+ const total=rows.length;
+ if(!total)return '<p role="status">Aucune mention dans cette sélection. Essaie un nom seul ou une autre orthographe.</p>';
+ return `<div class="evac-total" role="status">${total} mention${total>1?'s':''} sur ${evacuation.length} · Ouvrir la page de l’index</div>
+ <div class="evac-list" tabindex="0" role="region" aria-label="Dossiers des évacués">${rows.map(([who,where,from,box,k,note])=>
+   `<a href="${e(S[k].url)}" target="_blank" rel="noopener noreferrer">
+     <span><b>${e(who)}</b>${note?' · '+e(note):''}<small>${e(from)} → ${e(where)}</small></span>
+     <span>22 W ${box}<small>${evacPeriod(k)} · p. ${evacPage(k)}</small></span>${ic('external')}
+   </a>`).join('')}</div>`;
+}
+function evacIndex(){
+ return `<label class="find mt">${ic('search')}<input type="search" autocomplete="off" id="evac-query" placeholder="Nom, commune ou cote" aria-label="Filtrer les évacués"></label>
+ <div id="evac-results">${evacResults()}</div>`;
+}
+
 dossiers.civray={
  title:'De Merlebach à Civray en 1939',subtitle:'Où chercher les familles d’Yvette et de Lucien au moment de l’évacuation de la Moselle ?',
  ids:[5,6,12,13],side:'both',letters:[16],
+ paths:[
+  ['Dans les cartons de la Vienne',[[9,'Chercher par nom ou par lieu'],[0,'Yvette et Lucien'],[4,'Les communes d’accueil'],[1,'Les recensements'],[2,'Les cotes de Civray'],[3,'Montmorillon']]],
+  ['Les noms de la famille',[[6,'Walter, Breyer et Leidinger'],[10,'Thollet et La Trimouille'],[5,'Les Kupper'],[11,'Les Bonhomme et les Pfeiffer'],[12,'Les Pister'],[13,'Les Schmitt et les Muller'],[7,'Les Pieper'],[8,'Le retour en Moselle']]]
+ ],
  sections:[
  ['Onze ans et trois ans','Joe Rohr rapporte que le 1ᵉʳ septembre 1939, les habitants de Merlebach sont évacués vers Civray, dans la Vienne. Yvette Breyer a onze ans. Lucien Leydinger vient de fêter ses trois ans, deux jours plus tôt. Le récit retrace le déplacement de la commune. Le trajet personnel des deux enfants et de leurs parents reste inconnu.',['EV1','EV4','BR2','LY3']],
  ['Les noms des habitants','Pour retrouver les foyers, on aurait envie d’ouvrir les listes du recensement. Le Cercle généalogique de la Moselle signale une lacune dans les fonds départementaux de la série M pour 1918–1940. Des exemplaires communaux ont pu subsister. À Poitiers, le guide des Archives de la Vienne signale sous la cote 4 M 1206 un tableau des communes mosellanes évacuées avec les noms des habitants.',['EV2','EV3']],
@@ -809,9 +973,14 @@ dossiers.civray={
  ['Une seconde commune dans la Vienne','Le nom Leydinger apparaît aussi parmi les naissances de Montmorillon dans la période 1916–1940. Cette plage couvre bien plus que l’évacuation. Pour vérifier une éventuelle présence en 1939, le répertoire donne notamment les cotes 22 W 72 et 22 W 270.',['EV6','EV2']],
  ['Où sont allés les habitants de Merlebach ?','Benoît Charenton relève dans les listes de la Vienne 3 138 habitants de Merlebach, dont 1 280 à Civray. Une partie des autres familles est répartie dans le sud de l’arrondissement de Montmorillon. Il faut donc étendre la recherche à toutes les communes d’accueil. Les deux index nominatifs de la série 22 W permettent de repérer les dossiers à consulter.',['EV20','EV21','EV7','EV12']],
  ['Nicolas Kupper à deux adresses','En 1939 et 1940, le nom de Nicolas Kupper apparaît à Civray et à Saint-Romain. Dans les deux cas, le lieu d’origine est Freyming-Merlebach. Le père de Marie aurait alors 67 ou 68 ans. Un autre Nicolas Kupper, né à Merlebach le 25 décembre 1910 et mort le 27 mars 1975, aurait eu une trentaine d’années. Les dossiers 22 W 33 et 22 W 116 permettraient de vérifier s’il s’agit de lui, d’un seul homme ayant changé de commune ou d’homonymes. À Saint-Romain, on trouve aussi Joséphine et Paul Kupper et une Anne Breyer. Une autre ligne au nom d’Anne Breyer renvoie au Vigeant.',['EV7','EV8','EV13','EV14','BR14','KP2','KP11']],
- ['Jean à Thollet et Sophie à Pressac','Les deux index de 1939 à 1944 ne donnent pas Leydinger avec un y. Sous la graphie Leidinger, Jean et Sophie viennent de Freyming-Merlebach. Jean est à Thollet, Sophie à Pressac où figure aussi Mathilde Breyer. À Joussé, Alfred, Georges et Odile Walter viennent également de Freyming-Merlebach. L’index est établi au nom du chef de famille. L’absence de Lucien, d’Émile et de Rose ne permet pas de savoir où ils ont passé ces mois.',['EV9','EV11','EV12','EV17','EV18','EV7']],
+ ['Jean à Thollet et Sophie à Pressac','Les deux index de 1939 à 1944 ne donnent pas Leydinger avec un y. Sous la graphie Leidinger, Jean et Sophie viennent de Freyming-Merlebach. Jean est à Thollet, Sophie à Pressac où figure aussi Mathilde Breyer. À Joussé, Alfred, Georges et Odile Walter viennent également de Freyming-Merlebach. L’index est établi au nom du chef de famille. L’absence de Lucien, d’Émile et de Rose ne permet pas de savoir où ils ont passé ces mois.',['EV9','EV11','EV24','EV12','EV17','EV18','EV7']],
  ['Deux Pieper dans la Vienne','Catherine Pieper, originaire de Freyming-Merlebach, est inscrite à Payroux. Fréderic Pieper vient de Creutzwald et figure à La Trimouille. La liste ne fournit ni âge ni second prénom. On ne peut pas identifier cet homme à Willy sur ce seul indice.',['EV10','EV15','EV16']],
- ['En juillet 1946, le voyage en sens inverse','Maurice Bailly, maire de Civray, se rend à Merlebach pour l’inauguration de la rue de Civray. Les Archives de la Vienne décrivent trois photographies conservées dans la collection Ginette Marrant. Elles gardent la trace du lien entre les deux communes. Aucune personne de la famille n’y a été identifiée.',['EV19']]
+ ['En juillet 1946, le voyage en sens inverse','Maurice Bailly, maire de Civray, se rend à Merlebach pour l’inauguration de la rue de Civray. Les Archives de la Vienne décrivent trois photographies conservées dans la collection Ginette Marrant. Elles gardent la trace du lien entre les deux communes. Aucune personne de la famille n’y a été identifiée.',['EV19']],
+ ['Les noms retrouvés dans les deux index','Cette sélection rassemble 131 mentions de 21 noms de famille dans 30 communes d’accueil. Les deux index couvrent 1939–1940 et 1940–1944. Chaque ligne mène à la page du répertoire où figure la cote du carton. Il faut ensuite consulter le dossier pour savoir qui vivait sous le même toit. Un même nom peut revenir plusieurs fois. La présence dans cette liste ne prouve aucune parenté.',['EV21','EV7','EV12']],
+ ['Deux Leidinger à Thollet','Jean vient de Freyming-Merlebach et Mathilde de Creutzwald. Les deux lignes renvoient à Thollet, dans le carton 22 W 121. Un autre habitant de Creutzwald, Charles Leidinger, figure à La Trimouille. Charles Jacques Leydinger, époux d’Emma Houllé, y a-t-il séjourné ? Il meurt à Creutzwald en 1999. Soixante ans séparent ces mentions. Pour Sophie, inscrite à Pressac, on pourra chercher si le dossier mentionne son nom de naissance, Porta, et son mariage à Schœneck en 1927.',['EV9','EV16','EV17','EV18','LY25','MV13','LY13','CB2','MID1']],
+ ['Un carton pour Blanzay','Au même numéro, 22 W 11, on trouve Angeline Pfeiffer, Paul Kupper et trois Bonhomme, Catherine, Nicolas et Pierre. Les cinq lignes donnent Freyming-Merlebach comme commune d’origine. Paul Kupper apparaît aussi à Saint-Romain. Barbe Bonhomme figure à la fois à Civray et à Saint-Pierre-d’Exideuil. Ces doublons apparents pourraient correspondre à des déplacements ou à deux personnes portant les mêmes nom et prénom.',['EV43','EV8','EV26','EV27']],
+ ['Six Pister à Availles-Limouzine','Anne, Cécile, Jean, Joseph Nicolas, Josephine et Rose figurent tous les six au numéro 22 W 6, comme Pierre Carreau. Le répertoire suivant distingue Élise et Joseph Pister au numéro 22 W 148. Il donne Freyming pour commune d’origine, là où le premier répertoire écrivait Freyming-Merlebach. En septembre 1939, Robert Joseph Pister, futur époux d’Anne Rose Leydinger, n’avait que dix ans. Son nom est à chercher parmi les enfants rattachés à un foyer.',['EV44','EV28','EV57','EV21','LY59','PI1','PI2']],
+ ['Trois Jean Schmitt à Civray','Dans le carton 22 W 34, trois hommes portent le même nom et viennent tous de Freyming-Merlebach. Une observation les distingue. Le premier est né le 23 janvier 1885, un autre le 3 octobre 1916 et le dernier le 27 mai 1898. À Pressac, deux Pierre Muller se distinguent par leurs naissances de 1901 et 1913. Deux autres Pierre Muller, nés en 1880 et 1911, figurent à Civray.',['EV49','EV40','EV41']]
  ]};
 
 function dossierLink(key, label='', section) {
@@ -889,8 +1058,8 @@ function iconography(key,refs){
 function lineageGuide(d){
   if(!d.paths)return '';
   return `<div class="lineages" id="lineages">
-    <h3>De génération en génération</h3>
-    <p class="sm">Choisis une génération pour lire le récit et voir ses sources.</p>
+    <h3>${d===dossiers.civray?'Sur les traces des évacués':'De génération en génération'}</h3>
+    <p class="sm">${d===dossiers.civray?'Retrouve les dossiers et les communes d’accueil dans les deux index.':'Choisis une génération pour lire le récit et voir ses sources.'}</p>
     ${d.paths.map(([label,rows],i)=>`<details ${i===0||i===1&&d.ids[0]===6?'open':''}>
       <summary>${e(label)}</summary>
       <ol>${rows.map(([index,relation])=>`<li><button data-jump="${index}">
@@ -949,7 +1118,7 @@ const passagesDirects={
   thisse:['fratries',6], pister:['fratries',7], pawlak:['fratries',8], patrick:['fratries',9],
   gilbert:['fratries',10], mohr:['fratries',11], matricule:['fratries',12], charpentier:['fratries',13],
   verrier:['bonhomme',4], seingbouse:['bonhomme',10], siewiller:['originesbreyer',21],
-  refugies:['civray',4], ruecivray:['civray',8],
+  evacues:['civray',9],thollet:['civray',10],blanzay:['civray',11],availles:['civray',12],homonymescivray:['civray',13],refugies:['civray',4], ruecivray:['civray',8],
   decrets:['originesbreyer',18], juliette:['originesbreyer',19], hamborn:['originesbreyer',20],
   rose:['originesleydinger',10], irene:['originesleydinger',11], sophie:['originesleydinger',12],
   hewener:['originesleydinger',14], emilepierre:['originesleydinger',15], teterchen:['originesleydinger',16],
@@ -983,10 +1152,13 @@ function dossier(key,section) {
        ${key==='originesleydinger'&&i===40?dossierLink('fratries','Retrouver les six enfants identifiés',11):''}
        ${key==='fratries'&&i===11?dossierLink('originesleydinger','Les sept enfants au Journal officiel',40):''}
        ${key==='originesleydinger'&&passagesDirects.deuxfamilles[1]===i?dossierLink('beauraing','Retrouver Élisabeth et ses enfants en Belgique'):''}
+       ${key==='civray'&&i===passagesDirects.evacues[1]?evacIndex():''}
+       ${key==='civray'&&i===10?dossierLink('fratries','Sophie Porta, dans la marge du registre',passagesDirects.porta[1]):''}
+       ${key==='civray'&&i===12?dossierLink('fratries','La famille d’Anne Rose et Robert',passagesDirects.pister[1]):''}
        ${expandKin(key,i)}
        ${iconography(key,refs)}
        <details><summary>Sources · ${refs.join(' · ')}</summary>${refs.map(ref).join('')}</details>
-       ${d.paths?`<div class="line"><button class="under to-lineages" data-index>↑ Revenir aux générations</button>${passageLink(key,i)}</div>`:''}
+       ${d.paths?`<div class="line"><button class="under to-lineages" data-index>↑ ${key==='civray'?'Revenir au sommaire':'Revenir aux générations'}</button>${passageLink(key,i)}</div>`:''}
      </section>`).join('');
   const neighbours={
     sarre:['originesbreyer','siersthal','civray'],siersthal:['originesbreyer','bonhomme','civray'],parentsrose:['originesleydinger','fratries','civray'],

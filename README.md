@@ -34,7 +34,7 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 Chaque génération renvoie aux sources consultées. Les familles dont le lien reste incertain sont étudiées séparément. Aucune branche n’est mise en avant sur le site. Voici les liens directs vers les dossiers et leurs passages.
 
-- [Origines d’Yvette](https://racines.pieper.fr/#originesbreyer) · [Origines de Lucien](https://racines.pieper.fr/#originesleydinger) · [Les évacués de Merlebach en 1939](https://racines.pieper.fr/#civray)
+- [Origines d’Yvette](https://racines.pieper.fr/#originesbreyer) · [Origines de Lucien](https://racines.pieper.fr/#originesleydinger) · [Les évacués de Merlebach en 1939](https://racines.pieper.fr/#civray) · [Chercher dans les 131 mentions des index de la Vienne](https://racines.pieper.fr/#evacues)
 - [Une famille Breyer de la Sarre à Freyming](https://racines.pieper.fr/#truntzler) · [Émile Pierre et le nom Mohr](https://racines.pieper.fr/#emilepierre) · [Les Leidinger de Téterchen](https://racines.pieper.fr/#teterchen) · [Erick Leydinger](https://racines.pieper.fr/#erick) · [Alfred Walter](https://racines.pieper.fr/#alfred) · [La verrerie de Merlebach](https://racines.pieper.fr/#glasdell)
 
 - [L’arbre d’Yvette, générations 1 à 7](https://racines.pieper.fr/#arbreyvette) · [Générations 6 à 11](https://racines.pieper.fr/#arbrebonhomme) · [Les décrets de 1927](https://racines.pieper.fr/#decrets) · [Juliette Breyer](https://racines.pieper.fr/#juliette) · [La naissance de Guillaume à Hamborn](https://racines.pieper.fr/#hamborn)
@@ -80,7 +80,7 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 1150 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 1192 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1198 personnes, dont 871 fiches dans l’ascendance et 327 proches, réparties sur 544 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)

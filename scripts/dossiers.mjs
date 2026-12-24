@@ -5,11 +5,11 @@ import assert from 'node:assert/strict';
 
 const base = new URL('../public/', import.meta.url);
 const read = file => readFileSync(new URL(file,base),'utf8');
-const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects} = runInNewContext([
-  read('data.js'), 'const S=data.sources, people=Object.values(data.people), P=data.people, yr=s=>s?.match(/\\d{4}/)?.[0];',
+const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches} = runInNewContext([
+  read('data.js'),read('icons.js'),read('main.js'),
   read('pages.js'), read('branches.js'), read('archive.js'),
-  '({data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects})'
-].join('\n'));
+  '({data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches})'
+].join('\n'),{innerWidth:1000,document:{querySelector:()=>({}),querySelectorAll:()=>[]}});
 const {people,sources,letters}=data;
 const numbers = new Set(requests.map(r=>r[0]));
 assert.equal(numbers.size, requests.length);
@@ -84,6 +84,23 @@ for(const [key,d] of Object.entries(dossiers)){
       return source.url?'['+code+']('+source.url+')':code;
     });
     lines.push('### '+label,'',body,'','Sources · '+links.join(' · '),'');
+    if(key==='civray' && d.sections[passagesDirects.evacues[1]][0]===label){
+      assert.equal(evacMatches('Leydinger').length,4);
+      assert.equal(evacMatches('22 W 121').length,2);
+      assert.equal(evacMatches('jousse walter').length,3);
+      assert.equal(evacMatches('jean schmitt civray').length,3);
+      assert.equal(evacMatches('1944 pister').length,2);
+      assert.equal(new Set(evacuation.map(row=>row[1])).size,30);
+      assert.equal(new Set(evacuation.map(row=>row[0].split(' ')[0])).size,21);
+      assert.equal(evacuation.length,131);
+      lines.push('| Nom | Origine | Accueil | Carton | Répertoire |','| --- | --- | --- | --- | --- |');
+      for(const [who,where,from,box,k,note] of evacuation){
+        assert(sources[k].url.includes('22W_liste_') && Number(evacPage(k))>0);
+        const link='['+evacPeriod(k)+' · p. '+evacPage(k)+']('+sources[k].url+')';
+        lines.push('| '+[who+(note?' · '+note:''),from,where,'22 W '+box,link].join(' | ')+' |');
+      }
+      lines.push('');
+    }
     passages++;
   }
 }

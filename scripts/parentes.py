@@ -29,7 +29,7 @@ people=[
  (960016,24,True,'Jacques','LEIDINGER','M',('5 NOV 1876',SW),('16 AUG 1963','Moyeuvre-Grande'),'','MV23 MV1 MV20','Sa mère Marguerite est déjà domiciliée à Moyeuvre-Grande en 1904.'),
  (960017,None,False,'Jean','HOFFMANN','M',('18 APR 1850','Auersmacher (Sarre)'),None,'','MV20 MV21','Second époux de Marguerite Schmitt selon la généalogie de Mickael Vogt.'),
  (960018,48,True,'Nicolas','LEIDINGER','M',('15 NOV 1849',F),None,'','MV24 MV26','Né l’année qui suit son frère Pierre.'),
- (960019,48,True,'Élisabeth','LEIDINGER','F',('SEP 1851',F),('25 DEC 1913','Beauraing, Belgique'),'','MV24 MV27 BE1 BEX3','Deux relevés donnent pour jour le 25 ou le 27 septembre à Falck. Le mariage est situé le 23 décembre 1873 à Sarreguemines et le décès le 25 décembre 1913 à Beauraing.'),
+ (960019,48,False,'Élisabeth','LEIDINGER','F',('27 SEP 1851',F),('25 DEC 1913','Beauraing, Belgique'),'','BEX4 BEX5 BEX6 BEX7 BEX12 MV24 MV27 BE1 BEX3','Née à une heure du matin le 27, déclarée le 28 septembre. Sa filiation est inscrite dans le registre de Falck. Le nom de la mère de Victor et Hélène est indexé Lindinger en Belgique. Le mariage est situé le 23 décembre 1873 à Sarreguemines et le décès le 25 décembre 1913 à Beauraing.'),
  (960020,48,True,'Anne','LEIDINGER','F',('5 JAN 1854',F),None,'','MV24 MV28 GA2','La date de naissance donnée par le relevé précède de dix-sept jours la mort de Marguerite Gaudron.'),
  (960021,None,False,'Catherine','DECKER','F',('25 DEC 1818',F),None,'','MV29 MV24','Seconde épouse de Pierre Leidinger selon le relevé de Falck.'),
  (960022,960008,True,'Catherine','LEIDINGER','F',('1 MAR 1857',F),None,'','MV29 MV30','Première fille du second mariage de Pierre.'),
