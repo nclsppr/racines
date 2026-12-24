@@ -1632,6 +1632,12 @@ Catherine Becker, qui aurait épousé Jean Nicolas Piette en janvier 1753, serai
 
 Sources · [WX20](https://gw.geneanet.org/jjsand?lang=no&n=piette&p=jean+nicolas) · [WX21](https://gw.geneanet.org/jjsand?lang=no&n=becker&p=catherine) · [WX34](https://gw.geneanet.org/jjsand?lang=no&n=becker&p=jacob) · [WX35](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=barbe)
 
+### Deux Agnès Wecker à distinguer
+
+Le mariage d’Odile en 1737 donne pour mère Agnès Wecker et pour père Jean Pierre Klein. Le registre de Rohrbach contient un baptême au même nom, le 6 septembre 1676. Les parents sont Mathias et Reine. Le décès de 1761 attribué à cette Agnès dans un arbre est donné dans un autre relevé à une épouse de Jean Keller. Ni le jour de naissance ni celui du décès ne sont donc attribués à la mère d’Odile.
+
+Sources · [VH6](https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/161) · [VH15](https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/56) · [RW1](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/7) · [RW2](https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=agnes) · [HB1423](https://gw.geneanet.org/hbetting?lang=en&n=wecker&p=agnes)
+
 ## [Les Breyer, de la Sarre au Limbourg](https://racines.pieper.fr/#sarre)
 
 À Falck, le mineur Christian Breyer signe la naissance de Karl Johann. À Heerlen, le nom de famille devient Breijer. À Merlebach, le mariage de Guillaume met sur la piste de ses parents.

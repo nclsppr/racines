@@ -602,7 +602,7 @@ dossiers.siersthal={
  ['De Suzanne à sa grand-mère',[[4,'Les Vax de Großrosseln'],[5,'La naissance de Suzanne Wirig'],[6,'Le moulin de Seingbouse'],[7,'Matthias et Anne Marie'],[8,'Le père de la servante']]],
  ['Sur les deux rives de la Rosselle',[[31,'Le mariage Wachs et Lore'],[32,'Le vacher de Saint-Jean'],[33,'Quatre grands-parents'],[34,'Les Lohre et les Piette'],[35,'Deux Michel'],[36,'Les autres enfants'],[37,'Deux paires de jumeaux'],[38,'Les Loré'],[39,'Farébersviller']]],
  ['La famille de Gaspard Kupper',[[2,'Génération 6 depuis Yvette'],[9,'7 · Les parents du tailleur de pierres'],[10,'8 et 9 · Les bergers et leurs familles']]],
- ['La famille de Cécile Huth',[[11,'7 · À Volmunster'],[12,'8 · Les Huth et Houlard'],[13,'9 et 10 · Un soldat et un cloutier'],[14,'Les Persem de Volmunster'],[15,'La piste suisse en suspens']]],
+ ['La famille de Cécile Huth',[[11,'7 · À Volmunster'],[12,'8 · Les Huth et Houlard'],[13,'9 et 10 · Un soldat et un cloutier'],[14,'Les Persem de Volmunster'],[40,'Agnès Wecker'],[15,'La piste suisse en suspens']]],
  ['Les Meyer, une piste jusqu’à la treizième génération',[[16,'9 et 10 · D’Eschviller à Epping'],[17,'11 · Georges Meyer et Catherine Brücker'],[26,'Six baptêmes'],[28,'Le mariage d’Apolline'],[27,'Deux deuils'],[29,'Nicolas, maçon'],[30,'Le testament'],[18,'12 · Les familles de Hanviller'],[19,'13 · Deux meuniers à rechercher']]]
  ],
  sections:[
@@ -645,7 +645,8 @@ dossiers.siersthal={
  ["Les autres enfants de Großrosseln", "Elisabeth et Johann Wachs auraient épousé Nikolaus puis Barbara Kessler en 1849 et 1850 à Ludweiler. Un troisième enfant, Jean Baptiste, aurait épousé Suzanne Decker à Petite-Rosselle en avril 1850. Leurs parents présumés sont encore en vie à ces dates. Chacun de ces mariages pourrait éclairer la parenté de Nicolas, mort en 1844.", ["WX9", "WX10", "WX11", "WX12", "WX22", "WX23", "VA7"]],
  ["Treize enfants, dont deux paires de jumeaux", "Raymond Starck rapporte que Johannes Lohre et Anna Margarethe Zimmer ont eu neuf garçons et quatre filles. Leurs généalogistes s’accordent sur le mariage du 1ᵉʳ février 1740. Le jour de naissance et le jour du décès de la mariée divergent. On retient seulement 1710 et 1781. Son père aurait été Peter Zimmer, sa mère Anna Maria Loth.", ["WX18", "WX19", "WX29", "WX33"]],
  ["Les Loré à Saint-Jean", "À Sarrebruck, les tables de Saint-Jean donnent à Johann Carl Loré et Anna Christina Schmitt une fille, Anna Barbara, baptisée en avril 1724, puis un fils, Heinrich Carl, baptisé en août 1728. En mars 1774, Anna Christina est veuve. La difficulté consiste à rattacher au couple le Johannes de Großrosseln, car deux garçons portent des prénoms proches.", ["WX31", "WX32", "WX29", "WX30"]],
- ["Du côté de Farébersviller", "Catherine Becker, qui aurait épousé Jean Nicolas Piette en janvier 1753, serait fille de Jacob Becker et de Barbe Bauer. Le relevé attribue à la mère et à la fille une naissance à Farébersviller et un décès à Petite-Rosselle. Le nom de la mère et la chronologie sont encore à vérifier dans les registres.", ["WX20", "WX21", "WX34", "WX35"]]
+ ["Du côté de Farébersviller", "Catherine Becker, qui aurait épousé Jean Nicolas Piette en janvier 1753, serait fille de Jacob Becker et de Barbe Bauer. Le relevé attribue à la mère et à la fille une naissance à Farébersviller et un décès à Petite-Rosselle. Le nom de la mère et la chronologie sont encore à vérifier dans les registres.", ["WX20", "WX21", "WX34", "WX35"]],
+ ["Deux Agnès Wecker à distinguer", "Le mariage d’Odile en 1737 donne pour mère Agnès Wecker et pour père Jean Pierre Klein. Le registre de Rohrbach contient un baptême au même nom, le 6 septembre 1676. Les parents sont Mathias et Reine. Le décès de 1761 attribué à cette Agnès dans un arbre est donné dans un autre relevé à une épouse de Jean Keller. Ni le jour de naissance ni celui du décès ne sont donc attribués à la mère d’Odile.", ["VH6", "VH15", "RW1", "RW2", "HB1423"]]
  ]};
 
 dossiers.sarre={
@@ -828,7 +829,7 @@ function lineageGuide(d){
   </div>`;
 }
 const passagesDirects={
-  jumeaux:['siersthal',37], lore:['siersthal',38], far:['siersthal',39],
+  agneswecker:['siersthal',40], jumeaux:['siersthal',37], lore:['siersthal',38], far:['siersthal',39],
   nicolasschmitt:['moyeuvre',1], zelzate:['moyeuvre',2], noce:['moyeuvre',3], rosiers:['moyeuvre',4],
   autoportrait:['moyeuvre',5], trevisse:['moyeuvre',6], albumschmitt:['moyeuvre',8],
   wachs:['siersthal',31], vacher:['siersthal',32], denis:['siersthal',33],

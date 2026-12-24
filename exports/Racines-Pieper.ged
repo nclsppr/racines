@@ -9762,23 +9762,18 @@
 2 GIVN Agnès
 2 SURN WECKER
 1 SEX F
-1 BIRT
-2 DATE 6 SEP 1676
-2 PLAC Rohrbach-lès-Bitche
-2 SOUR @SHB1423@
-1 DEAT
-2 DATE 24 JAN 1761
-2 PLAC Rohrbach-lès-Bitche
-2 SOUR @SHB1423@
 1 FAMC @F1423@
 2 STAT challenged
 1 FAMS @F711@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
-1 SOUR @SVH15@
+1 NOTE Agnès Wecker est nommée au mariage de sa fille Odile avec Nicolas Persem. Une enfant de ce nom est baptisée à Rohrbach le 6 septembre 1676, fille de Mathias et de Reine. Son identité avec l’épouse de Jean Pierre Klein reste à d
+2 CONC émontrer. Un relevé du 24 janvier 1761 concerne une épouse de Jean Keller. Cette date de décès a été écartée.
 1 SOUR @SVH6@
+1 SOUR @SRW1@
+1 SOUR @SRW2@
 1 SOUR @SHB1423@
+1 SOUR @SVH15@
 1 SOUR @SHB711@
 1 SOUR @SHB2846@
 1 SOUR @SHB2847@
@@ -19917,6 +19912,8 @@
 1 SOUR @SHB711@
 1 SOUR @SHB2844@
 1 SOUR @SHB2845@
+1 SOUR @SRW1@
+1 SOUR @SRW2@
 1 SOUR @SHB1423@
 1 SOUR @SHB2846@
 1 SOUR @SHB2847@
@@ -24287,4 +24284,10 @@
 0 @SWX35@ SOUR
 1 TITL Jean Jacques Albrecht • Barbe Bauer à Farébersviller
 1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=barbe
+0 @SRW1@ SOUR
+1 TITL AD Moselle • Rohrbach-lès-Bitche, baptême d’Agnès Wecker, 6 septembre 1676 · 9 NUM /592ED1E1, vue 7
+1 NOTE https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/7
+0 @SRW2@ SOUR
+1 TITL Geneanet • Dominique Braun Courtot, décès d’une Agnès Wecker épouse de Jean Keller, relevé du Groupement des cercles généalogiques de Moselle
+1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=agnes
 0 TRLR

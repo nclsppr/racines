@@ -963,6 +963,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | WX33 | [Raymond Starck • Anna Margarethe Zimmer, comparaison des dates de 1710 et 1781](https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=anna+margarethe) | 3 |
 | WX34 | [Jean Jacques Albrecht • Jacob Becker à Petite-Rosselle](https://gw.geneanet.org/jjsand?lang=no&n=becker&p=jacob) | 2 |
 | WX35 | [Jean Jacques Albrecht • Barbe Bauer à Farébersviller](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=barbe) | 2 |
+| RW1 | [AD Moselle • Rohrbach-lès-Bitche, baptême d’Agnès Wecker, 6 septembre 1676 · 9 NUM /592ED1E1, vue 7](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/7) | 1 |
+| RW2 | [Geneanet • Dominique Braun Courtot, décès d’une Agnès Wecker épouse de Jean Keller, relevé du Groupement des cercles généalogiques de Moselle](https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=agnes) | 1 |
 
 ## Pistes annexes
 
