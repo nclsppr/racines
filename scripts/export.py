@@ -72,9 +72,14 @@ marriage_refs.update({10:['LB1','LB2'],21:['TJ42','TJ43','SF1'],42:['TJ84','TJ85
                       716:['RM14'],768:['TE5'],1344:['TJ2688','SB1','SB2']})
 for n,p in ppl.items():
     if p.get('saar'):
-        refs=[ref for ref in p['sources'] if ref.startswith(('TJ','LB','SB','SF'))]
+        refs=[ref for ref in p['sources'] if ref.startswith(('TJ','LB','SB','SF','HZ','KG'))]
         birth_refs[n]=refs
         death_refs[n]=refs
+marriage_refs.update({10:['KG7','KG8','LB1'],21:['KG9','KG10','SF1'],43:['SF2','SF7','KG11'],85:['KG16','KG17','SB4'],171:['KG19','KG20'],342:['KG21','KG22'],337:['KG30','KG31','KG32'],349:['KG40'],350:['KG41'],86:['KG1','KG2','SF6','SF7'],87:['HZ174','HZ175'],172:['SF7'],173:['KG4','KG5'],174:['HZ174','HZ348'],
+ 344:['SF7'],345:['SF9'],346:['SF12','SF13'],347:['KG28','KG29'],348:['HZ348','HZ696'],677:['TJ1354','TJ1355'],
+ 690:['SF10'],692:['SF15','SF16','KG26','KG27'],693:['SF20','SF14'],695:['KG27','KG28'],1382:['SF17','SF18'],1383:['SF28','SF19'],708:['VH10'],709:['VH12','VH13'],710:['VH11','BK1'],1355:['TJ1355','TJ2710'],
+ 2766:['SF28','SF32','SF37'],2689:['TJ5378','TJ5379'],5532:['SF29','SF33'],11065:['SF29','SF30'],22128:['SF29']})
+death_refs.update({2838:['VH12'],2832:['VH10'],2840:['VH11']})
 month = dict(zip("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
                  "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()))
 month.update(vers='ABT', avant='BEF', après='AFT', entre='BET', et='AND', **{'1er':'1'})
@@ -82,6 +87,7 @@ def datefr(value):
     return ' '.join(month.get(w,w) for w in value.split())
 
 def place(x):
+    if x.endswith(' (Saxe)'):return x[:-7]+', Saxe, Allemagne'
     if x.endswith((' (Allemagne)',' (Autriche)',' (Luxembourg)',' (Suisse)')):return x[:-1].replace(' (',', ')
     if x=='Sarrelouis (Saarlouis)':return 'Saarlouis, Sarre, Allemagne'
     if x.endswith(' (Sarre)'):return x[:-8]+', Sarre, Allemagne'
@@ -278,6 +284,9 @@ raw('0 @U1@ SUBM')
 raw('1 NAME Nicolas Pieper')
 # Additional siblings in the same register, kept apart when the given names differ.
 other_children = [
+    (940019,10,'Mathilde','BREYER','F','25 JUL 1886','Wadgassen (Sarre)','KG7 KG8 KG13',True,'Décédée deux jours après sa naissance selon le relevé de Wadgassen.'),
+    (940020,10,'Johann','BREYER','M','13 JUN 1887','Wadgassen (Sarre)','KG7 KG8 KG14',True,'Le premier Johann meurt en août 1887. Un second enfant reçoit le même prénom en 1888.'),
+    (940021,10,'Johann','BREYER','M','6 APR 1888','Wadgassen (Sarre)','KG7 KG8 KG15',True,'Second Johann dans la notice n° 4596. La naissance de Karl Johann à Falck en 1903 est distincte.'),
     (940001,10,'Karl Johann','BREYER','M','13 JUN 1903','Falck','BR29 BR30',False,'Déclaré le 19 juin. Le père Christian, mineur, signe.'),
     (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','NL1',False,'Index de la naissance n° 70. Identification avec Anne Breyer à vérifier.'),
     (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','LB1 FI24',True,'Relevé de naissance cité dans la généalogie de Luca Breyer.'),
@@ -378,6 +387,19 @@ for n in sorted(ppl):
         occupation('Mineur',['TE22','TE4'],'','Falck')
     if n==1543:event('BURI','20 AUG 1764','Falck',['TE28'])
     if n==177:event('BAPM','30 NOV 1767','Ormersviller',['VH2'])
+    if n in (708,709,710):event('BAPM',datefr(p['baptism']),p['baptismPlace'],['VH8' if n==709 else 'VH7'])
+    if n==174:event('BAPM','25 SEP 1771','Kölln (Sarre)',['HZ174'])
+    if n==344:event('BAPM','17 SEP 1736','Beeden (Sarre)',['SF7'])
+    if n==345:event('BAPM','24 MAY 1742','Völklingen (Sarre)',['SF7'])
+    if n==1419:event('BAPM','25 NOV 1688','Eschviller (Volmunster)',['VH16'])
+    if n in (173,346,347):event('BAPM',{173:'7 DEC 1777',346:'23 NOV 1747',347:'21 MAY 1752'}[n],'Völklingen (Sarre)',['SF40'])
+    if n==711:event('BAPM','MAR 1707','Ormersviller',['VH15'])
+    if n==1419:event('BURI','23 DEC 1737','Volmunster',['VH14'])
+    if n==693:event('BAPM','18 FEB 1720','Völklingen (Sarre)',['SF12'])
+    if n in (696,697):
+        event('BAPM','28 OCT 1697' if n==696 else '18 APR 1692','Kölln (Sarre)',['HZ'+str(n)])
+        event('BURI','29 NOV 1771' if n==696 else '5 APR 1769','Kölln (Sarre)',['HZ'+str(n)])
+    if p.get('saar') and p.get('occupation') and n>=174:occupation(p['occupation'],birth_refs[n])
     if n==354:event('BAPM','5 JUL 1740','Epping',['VH3'])
     if n==355:event('BAPM','3 MAY 1740','Ormersviller',['VH4'])
     if n==354:occupation('Laboureur',['VH1','VH2'],'1767','Ormersviller')
@@ -439,7 +461,7 @@ for n in sorted(ppl):
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (5,7,10,12,13,46,179,192,358,359,384,716,717,1432,4229,5029) or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
+        if n in (5,7,10,12,13,46,179,192,358,359,384,716,717,1432,4229,5029) or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
@@ -521,9 +543,29 @@ raw('1 FAMS @F930004@')
 text_line(1,'NOTE','L’avis de 2023 cite Lukas et Amélie, ses petits-enfants. Le bulletin paroissial de 2025 nomme son petit-fils Jérôme.')
 cite(['LY6','LY33','T1','T2'])
 for i,given in [(930008,'Fabrice'),(930009,'Hervé')]:
-    person(i,given,sex='M')
+    person(i,given,'PAWLAK' if i==930009 else '','M')
     raw('1 FAMC @F930004@')
+    if i==930009:
+        raw('1 FAMS @F930009@')
+        cite(['PA1','PA2'])
     cite(['LY6'])
+
+person(930026,'Angélique','AJDNIK','F')
+raw('1 FAMC @F930010@')
+raw('1 FAMS @F930009@')
+text_line(1,'NOTE','L’avis de 2023 cite Angélique comme belle-fille d’Herbert. Les avis de ses parents la nomment avec son époux Hervé.')
+cite(['PA1','PA2','LY6'])
+person(930027,'Robert','AJDNIK','M',private=False)
+event('BIRT','1 JUN 1937','Merlebach',['PA3'])
+event('DEAT','10 MAR 2018','Saint-Avold',['PA2','PA3'])
+raw('1 FAMS @F930010@')
+cite(['PA1','PA2','PA3'])
+person(930028,'Sylviane','OLCZAK','F',private=False)
+event('BIRT','15 SEP 1941','Blaye-les-Mines, Tarn, France',['PA4'])
+event('DEAT','19 DEC 2020','Saint-Avold',['PA1','PA4'])
+raw('1 FAMS @F930010@')
+text_line(1,'NOTE','Écrit Olszak en 2018. L’avis de 2020 et le fichier des décès donnent Olczak.')
+cite(['PA1','PA2','PA4'])
 
 # Fratries du relevé de Merlebach. On conserve les dates de baptême à part.
 collateral=[
@@ -558,6 +600,8 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
         event('BAPM','DEC 1754',town,['TE21'])
         occupation('Tisserand',['TE4','TE16'],'1787','Falck')
     if i==940017:event('BAPM','OCT 1698',town,['RM15'])
+    if i==940019:event('DEAT','27 JUL 1886',town,['KG13'])
+    if i==940020:event('DEAT','5 AUG 1887',town,['KG14'])
     if i==940009:event('DEAT','7 DEC 2008','Freyming-Merlebach',['WA1'])
     if i==940010:event('DEAT','24 JUL 1962','Freyming',['LY25'])
     raw(f'1 FAMC @F{f}@')
@@ -597,12 +641,16 @@ event('DEAT','16 FEB 1984','Freyming-Merlebach',['LY41'])
 raw('1 FAMS @F920002@')
 cite(['LY39','LY40','LY41'])
 person(920004,'Évelyne','HEWENER','F')
+occupation('Cogérante de la SCI ATE',['LY76'])
+text_line(1,'NOTE','La table de Freyming comporte une Évelyne Jacqueline Anne Hewener en janvier 1949. Le mois et l’année concordent avec la cogérante. Acte à contrôler.')
+cite(['LY75'])
 raw('1 FAMC @F920003@')
 raw('1 FAMS @F920004@')
-cite(['LY46'])
+cite(['LY46','LY76'])
 person(920005,'André','THISSE','M')
+occupation('Cogérant de la SCI ATE',['LY76'])
 raw('1 FAMS @F920004@')
-cite(['LY46'])
+cite(['LY46','LY76'])
 
 person(920006,'Alphonse','HÜBSCH','M',private=False)
 event('BIRT','14 APR 1886','Riedseltz (Bas-Rhin)',['CH25'])
@@ -710,16 +758,21 @@ for family,h,w,refs in [
     (930002,930005,930004,['LY51','LY9','PI1']),
     (930007,930022,930023,['PI1','LY51']),
     (930008,930022,None,['PI1','LY51']),
+    (930009,930009,930026,['PA1','PA2','LY6']),
+    (930010,930027,930028,['PA1','PA2']),
     (930003,930007,930006,['LY6']),
     (930004,930007,None,['LY6']),
     (930005,930020,930013,['KP15','KP16']),
     (930006,930014,930021,['KP17','KP18'])
 ]:
     raw(f'0 @F{family}@ FAM')
-    if family in (930001,930003,930004,930007,930008):raw('1 RESN privacy')
+    if family in (930001,930003,930004,930007,930008,930009):raw('1 RESN privacy')
     raw(f'1 HUSB @I{h}@')
     if w:raw(f'1 WIFE @I{w}@')
-    if family==930002:
+    if family==930010:
+        raw('1 CHIL @I930026@')
+        event('MARR',refs=refs)
+    elif family==930002:
         raw('1 CHIL @I930022@')
         event('MARR',refs=refs)
     elif family==930008:
@@ -900,12 +953,16 @@ for child,flag in [(12,'leydinger'),(13,'walter')]:
     assert {n for n,p in ppl.items() if p.get(flag)}==set(ancestry(child,set()))-{child}
 for child in (10,43,192,384,716):
     assert '2 STAT challenged' in records[f'@I{child}@']
-for ch in (177,354,355,708,709,710,711):assert '2 STAT challenged' not in records[f'@I{ch}@']
+for ch in (177,354,355,708,709,710,711,1421):assert '2 STAT challenged' not in records[f'@I{ch}@']
 assert '2 STAT challenged' in records['@I1542@']
 assert '1 CHIL @I930022@' in records['@F930002@']
 assert '1 WIFE @I930023@' not in records['@F930008@']
-for ch in (354,355,177,771,2,5,6,7,9,10,11,12,14,15,21,22,24,31,39,42,43,44,45,46,48,84,89,91,96,168,169,179,183,192,336,338,358,366,367,384,385,672,676,716,732,734,768,1344,1464):
-    family=records[f'@F{ch}@']
+for child in (691,692,1391):
+    assert f'1 CHIL @I{child}@' in records['@F691@']
+    assert '1 FAMC @F691@' in records[f'@I{child}@']
+assert paths.count(88512)==3 and paths.count(700)==2
+for ch in (337,349,350,85,86,87,171,172,173,174,342,344,345,346,347,348,677,690,692,693,695,708,709,710,1355,1382,1383,2689,2766,5532,11065,22128,354,355,177,771,2,5,6,7,9,10,11,12,14,15,21,22,24,31,39,42,43,44,45,46,48,84,89,91,96,168,169,179,183,192,336,338,358,366,367,384,385,672,676,716,732,734,768,1344,1464):
+    family=records[f'@F{aschild[ch]}@']
     assert family.count('1 MARR')==1
     assert '2 DATE '+datefr(ppl[ch]['wedding'].partition(' à ')[0]) in family
     assert all(f'2 SOUR @S{code}@' in family for code in marriage_refs[ch])
@@ -918,9 +975,9 @@ assert '2 STAT challenged' in records['@I920002@'] and '1 CHIL @I920002@' in rec
 assert not any(item.startswith('1 WIFE') for item in records['@F920001@'])
 added_relatives=sum(f'@I{i}@' in records for i in range(920001,920008))
 added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
-added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930026))
-added_families+=sum(f'@F{i}@' in records for i in range(930001,930009))
-assert (added_relatives,added_families)==(32,12)
+added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930029))
+added_families+=sum(f'@F{i}@' in records for i in range(930001,930011))
+assert (added_relatives,added_families)==(35,14)
 assert '2 STAT challenged' not in records['@I930019@']
 for i in [930001,930003,*[r[0] for r in collateral if r[0]!=930019]]:
     assert '2 STAT challenged' in records[f'@I{i}@']

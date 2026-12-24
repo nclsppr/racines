@@ -636,9 +636,9 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | TJ338 | [Geneanet • Édouard Jacobs, Matthias Mang](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=matthias) | 3 |
 | TJ339 | [Geneanet • Édouard Jacobs, Anna Eva Burg](https://gw.geneanet.org/ejacobs?lang=fr&n=burg&p=anna+eva) | 1 |
 | TJ676 | [Geneanet • Édouard Jacobs, Johannes Mang](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=johannes) | 3 |
-| TJ677 | [Geneanet • Édouard Jacobs, Anna Fischer](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=4&p=anna) | 1 |
+| TJ677 | [Geneanet • Édouard Jacobs, Anna Fischer](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=4&p=anna) | 3 |
 | TJ1352 | [Geneanet • Édouard Jacobs, Michael Mang](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=michael) | 4 |
-| TJ1353 | [Geneanet • Édouard Jacobs, Agnes Klein](https://gw.geneanet.org/ejacobs?lang=fr&n=klein&p=agnes) | 1 |
+| TJ1353 | [Geneanet • Édouard Jacobs, Agnes Klein](https://gw.geneanet.org/ejacobs?lang=fr&n=klein&p=agnes) | 3 |
 | SB1 | [Verein für Heimatkunde im Kreis Saarlouis • Index de Berus, six unions Truntzler, dont Johann et Anna Maria Mang, p. 176](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-berus.pdf#page=176) | 13 |
 | SB2 | [Verein für Heimatkunde im Kreis Saarlouis • Index de Bous, variantes Trunzler et Merling, p. 470](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=470) | 3 |
 | SB3 | [Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, Nikolaus Breyer et Maria Langenfeld, mariage de 1852, p. 53](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=53) | 3 |
@@ -715,7 +715,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BR32 | [AD Moselle • Freyming, décès de Chrétien Brayer le 4 mars 1919 n° 28 et de Charles Breyer le 10 décembre 1918 n° 141 · 9 NUM /8E243, vue 204](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/204) | 1 |
 | BR33 | [AD Moselle • Freyming, décès de Paul Breyer, 21 décembre 1945, n° 147 · 9 NUM /8E243, vue 505](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/505) | 1 |
 | BR34 | [AD Moselle • Merlebach, naissances Lucas, Marcel en 1947 et Jocelyne en 1949, page de gauche · 9 NUM /8E462, vue 462](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/462) | 0 |
-| PI1 | [Le Républicain Lorrain • Spicheren, deux avis pour Alain Pister, 7 janvier 2016, réf. 915995800_LRL et 915980800_LRL](https://www.libramemoria.com/defunts/pister-alain/2cc68b13f6fb4faabce0289000819d94) | 0 |
+| PI1 | [Le Républicain Lorrain • Spicheren, deux avis pour Alain Pister, 7 janvier 2016, réf. 915995800_LRL et 915980800_LRL](https://www.libramemoria.com/defunts/pister-alain/2cc68b13f6fb4faabce0289000819d94) | 1 |
 | PI2 | [Fichier des décès • Spicheren, Alain Robert Pister, 4 janvier 2016, n° 1](https://www.acte-deces.fr/acte-de-deces-spicheren-2016) | 0 |
 | PI3 | [Commune de Spicheren • Bulletin 2015–2016, portrait et hommage à Alain Pister, page 2 imprimée, vue 3 du PDF](https://www.spicheren.com/_files/ugd/e4b1a3_79c221e3d65445b19fd29b0c00419c0c.pdf#page=3) | 0 |
 | PI4 | [Ministère de l’Intérieur • Spicheren, élections municipales de 2008, section 2](https://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales_2008/057/057659SN02.php) | 0 |
@@ -726,6 +726,137 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | VH4 | [AD Moselle • Volmunster, Anne Élisabeth Persem, baptême n° 3340 du 3 mai 1740, Ormersviller · 9 NUM /735ED1E4, vue 4](https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/4) | 3 |
 | VH5 | [AD Moselle • Volmunster, Nicolas Huth et Marie Madeleine Huller, mariage n° 2742 du 8 mars 1734, en bas à gauche · 9 NUM /735ED1E3, vue 101](https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/101) | 7 |
 | VH6 | [AD Moselle • Volmunster, Nicolas Persem et Odile Klein, mariage n° 3189 du 12 février 1737, en bas à gauche · 9 NUM /735ED1E3, vue 161](https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/161) | 7 |
+| SF6 | [Rudolf Klein • Ahnen im Saarland, livre des familles Kurtz, n° 672, le mariage Forster et Kurtz, p. 81](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Kurtz%20Hans%201510-.pdf#page=81) | 4 |
+| SF7 | [Rudolf Klein • Ahnen im Saarland, livre des familles Forster, nos 63 à 69, de Beeden à Völklingen, p. 7](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Forster%20Benedikt%201570-.pdf#page=7) | 11 |
+| SF8 | [Rudolf Klein • Ahnen im Saarland, livre des familles Kurtz, n° 277, la famille Büch, p. 34](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Kurtz%20Hans%201510-.pdf#page=34) | 2 |
+| SF9 | [Rudolf Klein • Ahnen im Saarland, livre des familles Büch, n° 695, mariage de 1731, p. 87](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=87) | 6 |
+| SF10 | [Rudolf Klein • Ahnen im Saarland, livre des familles Büch, n° 684, mariage de 1700, p. 85](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=85) | 5 |
+| SF11 | [Rudolf Klein • Ahnen im Saarland, livre des familles Büch, n° 674, Matthias et Anna Eva, p. 83](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=83) | 8 |
+| SF12 | [Rudolf Klein • Ahnen im Saarland, livre des familles Karrenbauer, n° 1165, le couple Kurtz et Hubig, p. 142](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=142) | 8 |
+| SF13 | [Rudolf Klein • Ahnen im Saarland, livre des familles Karrenbauer, n° 1167, le second couple de 1740, p. 143](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143) | 2 |
+| SF14 | [Rudolf Klein • Ahnen im Saarland, livre des familles Büch, les Hubig de Niedersalbach, p. 84](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=84) | 5 |
+| SF15 | [Geneanet • Kurt Grathwohl, Johann Sebastian Kurtz, maître tailleur](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&oc=1&p=johann+sebastian) | 7 |
+| SF16 | [Geneanet • Kurt Grathwohl, Anna Angelika Reppert](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=reppert&p=anna+angelika) | 4 |
+| SF17 | [Geneanet • Kurt Grathwohl, Christoph Kurtz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=christoph) | 2 |
+| SF18 | [Geneanet • Kurt Grathwohl, Elisabeth Lützenburger](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=elisabeth) | 2 |
+| SF19 | [Geneanet • Kurt Grathwohl, Hans Georg Reppert](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=reppert&p=hans+georg) | 2 |
+| SF20 | [Geneanet • Kurt Grathwohl, Johann Theobald Hubig](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hubig&p=johann+theobald) | 4 |
+| SF21 | [Geneanet • Kurt Grathwohl, Maria Catharina Lützenburger](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=maria+catharina) | 4 |
+| SF22 | [Geneanet • Kurt Grathwohl, Christian Hubig](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hubig&p=christian) | 2 |
+| SF23 | [Geneanet • Kurt Grathwohl, Anna Maria Magdalena Büch](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=anna+maria+magdalena) | 2 |
+| SF24 | [Geneanet • Kurt Grathwohl, Hans Lorenz Lützenburger](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=hans+lorenz) | 3 |
+| SF25 | [Geneanet • Kurt Grathwohl, Anna Gertrud Karrenbauer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+gertrud) | 3 |
+| SF26 | [FamilySearch • Johann Sebastian Kurtz, 1713–1792](https://ancestors.familysearch.org/en/LHZ4-36D/johann-sebastian-kurtz-1713-1792) | 1 |
+| SF27 | [FamilySearch • Anna Margaretha Kurtz, 1716–1780](https://ancestors.familysearch.org/en/LHD2-9S2/anna-margaretha-kurtz-1716-1780) | 0 |
+| SF28 | [H. Laufer • Die Huber und Reppert, décembre 2013, section Die Familie Reppert, nos 1, 2 et 12, Heimatkundlicher Verein Gersweiler](https://www.hkv-gersweiler.de/huberreppert.htm) | 7 |
+| SF29 | [Dr H. Brandt • Ahnenliste, Reipert, nos 2828, 5656, 11312 et 22624, et Reichel, nos 2829 et 5658](https://www.brandt-krieger-r.de/Ahnen_R.htm) | 9 |
+| SF30 | [Dr H. Brandt • Ahnenliste, Brünnel, n° 5659, Magdalena](https://www.brandt-krieger-r.de/Ahnen_B.htm) | 3 |
+| SF31 | [Dr H. Brandt • Quellennachweis, notices 86 et 119, communications de Jörg Richter et Gunter May](https://www.brandt-krieger-r.de/Ahnen_Quellen.htm) | 6 |
+| SF32 | [Geneanet • Serge Wendling, Hans Conrad Reppert, sa femme et ses parents](https://gw.geneanet.org/sergewendling?lang=en&n=reppert&p=hans+conrad) | 5 |
+| SF33 | [Geneanet • vati60, David Reppert ou Reipert, baptême et mariage à Lengefeld](https://gw.geneanet.org/vati60?lang=de&n=reppert+reipert&oc=1&p=fbie+david) | 2 |
+| SF34 | [Geneanet • Serge Wendling, David Reppert, variantes du mariage et des dates](https://gw.geneanet.org/sergewendling?lang=en&n=reppert&p=david) | 2 |
+| SF35 | [Geneanet • vati60, Christoff Reipert, variantes du nom et de la date de mariage](https://gw.geneanet.org/vati60?lang=de&n=reipert+reppert&oc=1&p=christoff) | 5 |
+| SF36 | [Geneanet • vati60, Margaretha Reichel, divergences sur les parents](https://gw.geneanet.org/vati60?lang=de&n=reichel&oc=2&p=margaretha) | 1 |
+| SF37 | [Geneanet • jms1269, Johann Conrad Reppert et Katharina Susanna Schneider, autre union proposée en 1638](https://gw.geneanet.org/jms1269?lang=en&n=reppert&p=johann+conrad) | 3 |
+| SF38 | [FamilySearch • Margaretha Reichel, 1590–1623, deux parents de la génération 1560](https://ancestors.familysearch.org/en/GJMB-P2B/margaretha-reichel-1590-1623) | 3 |
+| TJ1354 | [Geneanet • Édouard Jacobs, Peter Fischer](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=1&p=peter) | 4 |
+| TJ1355 | [Geneanet • Édouard Jacobs, Catherine Elisabeth Kirch](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=catherine+elisabeth) | 4 |
+| TJ2708 | [Geneanet • Édouard Jacobs, Joes Petrus Fischer](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&p=joes+petrus) | 3 |
+| TJ2710 | [Geneanet • Édouard Jacobs, Georg Kirch](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=georg) | 3 |
+| TJ5378 | [Geneanet • Édouard Jacobs, Hans Peter Kurtz](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=hans+peter) | 2 |
+| TJ5379 | [Geneanet • Édouard Jacobs, Engel Brück](https://gw.geneanet.org/ejacobs?lang=fr&n=bruck&p=engel) | 2 |
+| HZ174 | [Geneanet • Andreas Zewe, Georg Friedrich Huppert](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=georg+friedrich) | 5 |
+| HZ175 | [Geneanet • Andreas Zewe, Katharina Elisabeth Kläs](https://gw.geneanet.org/andreaszewe?lang=en&n=klas&oc=1&p=katharina+elisabeth) | 2 |
+| HZ348 | [Geneanet • Andreas Zewe, Johann Jakob Huppert](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=johann+jakob) | 5 |
+| HZ349 | [Geneanet • Andreas Zewe, Maria Elisabeth Krebs](https://gw.geneanet.org/andreaszewe?lang=en&n=krebs&oc=1&p=maria+elisabeth) | 3 |
+| HZ696 | [Geneanet • Andreas Zewe, Johann Dietrich Huppert](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=johann+dietrich) | 2 |
+| HZ697 | [Geneanet • Andreas Zewe, Anna Katharina Schmidt](https://gw.geneanet.org/andreaszewe?lang=en&n=schmidt&oc=8&p=anna+katharina) | 2 |
+| VH7 | [AD Moselle • Volmunster, baptêmes n° 646 et n° 647 de Nicolas Huth et Nicolas Persem, mai et juin 1710 · 9 NUM /735ED1E2, vue 8](https://www.archives57.com/ark:/23948/1472837.1829556/dao/0/8) | 2 |
+| VH8 | [AD Moselle • Volmunster, baptême de Marie Madeleine Hullard, n° 831, le 17 mai 1714, en bas à gauche · 9 NUM /735ED1E2, vue 27](https://www.archives57.com/ark:/23948/1472837.1829556/dao/0/27) | 3 |
+| VH9 | [AD Moselle • Volmunster, mariages de janvier et de septembre 1712, nos 1147 et 1148 · 9 NUM /735ED1E2, vue 67](https://www.archives57.com/ark:/23948/1472837.1829556/dao/0/67) | 3 |
+| VH10 | [AD Moselle • Volmunster, mariage Huth et Leibham le 23 novembre 1706, n° 563, à droite · 9 NUM /735ED1E1, vue 86](https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/86) | 7 |
+| VH11 | [AD Moselle • Volmunster, mariage du 8 novembre 1706, n° 560 à gauche, Jacques et Catherine Thomas · 9 NUM /735ED1E1, vue 85](https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/85) | 7 |
+| LY75 | [AD Moselle • Freyming, naissance d’Évelyne Jacqueline Anne Hewener, n° 7 de janvier 1949, en haut à droite · 9 NUM /8E243, vue 428](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/428) | 1 |
+| LY76 | [Registre des entreprises • SCI ATE, André Thisse et Évelyne Thisse née Hewener, cogérants](https://www.pappers.fr/entreprise/sci-ate-453648099) | 1 |
+| PA1 | [Le Républicain Lorrain • Sylviane Ajdnik née Olczak, 22 décembre 2020, réf. 983797100_LRL_1](https://www.libramemoria.com/defunts/ajdnik-sylviane/f7dca898b7eb45aa8178da3bbc9e4dc1) | 0 |
+| PA2 | [Le Républicain Lorrain • Robert Ajdnik, 11 mars 2018, réf. 935833500_LRL_1](https://www.libramemoria.com/defunts/ajdnik-robert/1fca1d2e00f64598bc7adf366a3e5ad8) | 0 |
+| PA3 | [Fichier des décès • Robert Ajdnik à Saint-Avold le 10 mars 2018, n° 162](https://www.acte-deces.fr/recherche-deces-famille-ajdnik) | 0 |
+| PA4 | [Fichier des décès • Sylviane Olczak à Saint-Avold le 19 décembre 2020, n° 801](https://www.acte-deces.fr/recherche-deces-famille-olczak) | 0 |
+| LY77 | [Dernières Nouvelles d’Alsace • Portrait de Mariette Kaleta à 90 ans, Kaltenhouse, 10 novembre 2019](https://www.dna.fr/edition-de-haguenau/2019/11/10/mariette-kaleta-90-ans) | 0 |
+| LY78 | [Dernières Nouvelles d’Alsace • Mariette Kaleta née Leydinger, avis du 29 mars 2026](https://www.libramemoria.com/defunts/kaleta-mariette/c3186265c1224bc38832501c9b0cb0c8) | 0 |
+| LY79 | [Fichier des décès • Alexandre Kaleta, décédé le 1er mai 2001 à Kaltenhouse, n° 9](https://www.acte-deces.fr/recherche-deces-famille-kaleta) | 0 |
+| LY80 | [AD Moselle • Freyming, mariage d’Alexandre Kaleta, 28 avril 1950 n° 33 · 9 NUM /8E243, vue 474](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/474) | 0 |
+| LY81 | [AD Moselle • Freyming, mariage de Mariette Leydinger, 28 avril 1950 n° 33 · 9 NUM /8E243, vue 479](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/479) | 0 |
+| TJ2689 | [Geneanet • Édouard Jacobs, Anna Barbara Kurtz](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=anna+barbara) | 3 |
+| LY82 | [Filae • Arbre de Micka, recherche de Mariette Leydinger avec les parents François Adam Leydinger et Mathilde Bossenmeyer](https://www.filae.com/search?ln=Leydinger&fn=Mariette&ffn=Francois+Adam&fln=Leydinger&mfn=Mathilde&mln=Bossenmeyer) | 0 |
+| LY83 | [GEDBAS • Mathilde Bossenmeyer de Kaltenhouse](https://gedbas.genealogy.net/person/show/1400729738) | 0 |
+| VH12 | [AD Moselle • Volmunster, mariage de Nicolas Hullard et Marie Élisabeth Meyer le 17 mai 1713, n° 1154, en haut à gauche · 9 NUM /735ED1E2, vue 69](https://www.archives57.com/ark:/23948/1472837.1829556/dao/0/69) | 7 |
+| VH13 | [Greg Wolf • Nicolas Houlard et Marie Élisabeth Meyer, mariage de 1713](https://greg-wolf.com/ancetres/dat13.htm) | 3 |
+| TR4 | [Bistumsarchiv Trier • Répertoire de mars 2026, Wadgassen, Maria Heimsuchung, Kb 2, 6, 8 et 10, page 435](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=437) | 6 |
+| TR5 | [Bistumsarchiv Trier • Répertoire de mars 2026, Limbach, St. Willibrord, Kb 3 et 5, page 225](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=227) | 2 |
+| TR6 | [Archion • Bistumsarchiv Trier, Heusweiler, Maria Heimsuchung, registre des baptêmes 1856–1893, Kb 3](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/heusweiler-maria-heimsuchung/393255) | 1 |
+| CF20 | [Filae • Relevés associatifs du décès de Marie Thérèse Elisabeth Crouvoisier, recherche par Joseph Jean Baptiste et Élise Hubsch](https://www.filae.com/search?ln=Crouvoisier&ffn=Joseph+Jean+Baptiste&fln=Crouvoisier&mfn=Elise&mln=Hubsch&fn=Marie+Therese+Elisabeth) | 3 |
+| CF21 | [Filae • Ma généalogie, Liliane Marguerite Crouvoisier, recherche avec les deux parents proposés et Lucien Leydinger](https://www.filae.com/search?ln=Crouvoisier&ffn=Joseph+Jean+Baptiste&fln=Crouvoisier&mfn=Elise&mln=Hubsch&fn=Liliane&pln=Leydinger&pfn=Lucien) | 3 |
+| CF22 | [AD Moselle • Dieuze, table des décès de 1933 à 1942, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 647](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/647) | 0 |
+| CF23 | [AD Moselle • Dieuze, table des naissances de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 666](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/666) | 0 |
+| CF24 | [AD Moselle • Dieuze, table des décès de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 703](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/703) | 0 |
+| CF25 | [AD Moselle • Creutzwald, table des naissances de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E163, vue 518](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/518) | 0 |
+| CF26 | [AD Moselle • Creutzwald, table des décès de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E163, vue 658](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/658) | 0 |
+| CF27 | [AD Moselle • Freyming, table des décès de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E243, vue 507](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/507) | 0 |
+| CF28 | [AD Moselle • Merlebach, table des décès de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E462, vue 518](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/518) | 0 |
+| KG1 | [Geneanet • Kurt Grathwohl, Catharina Margarethe Kurtz, OFB Völklingen I, n° 403](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=catharina+margarethe) | 4 |
+| KG2 | [Geneanet • Kurt Grathwohl, Johann Georg Forster, OFB Völklingen I, n° 403](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=forster&p=johann+georg) | 3 |
+| KG3 | [Geneanet • Kurt Grathwohl, Karolina Maria Forster, 1822](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=forster&oc=1&p=karolina+maria) | 3 |
+| KG4 | [Geneanet • Kurt Grathwohl, Johann Sebastian Kurtz, OFB Völklingen I, n° 1012](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&oc=3&p=johann+sebastian) | 5 |
+| KG5 | [Geneanet • Kurt Grathwohl, Catharina Margaretha Rupprecht](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=catharina+margaretha) | 4 |
+| KG6 | [Geneanet • Kurt Grathwohl, Johann Georg Kurtz, les deux Catharina, tante et nièce](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&oc=11&p=johann+georg) | 8 |
+| KG7 | [Geneanet • Kurt Grathwohl, Christian Breyer, OFB Wadgassen III, n° 4596](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&p=christian) | 2 |
+| KG8 | [Geneanet • Kurt Grathwohl, Josephine Sabine Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=josephine+sabine) | 2 |
+| KG9 | [Geneanet • Kurt Grathwohl, Paul Truntzler, OFB Wadgassen II, n° 3966](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=paul) | 3 |
+| KG10 | [Geneanet • Kurt Grathwohl, Margaretha Karolina Forster](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=forster&p=margaretha+karolina) | 2 |
+| KG11 | [Geneanet • Kurt Grathwohl, Katharine Elisabetha Huppert](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=huppert&p=katharine+elisabetha) | 2 |
+| KG12 | [Geneanet • Kurt Grathwohl, Johann Sebastian Forster](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=forster&p=johann+sebastian) | 2 |
+| KG13 | [Geneanet • Kurt Grathwohl, Mathilde Breyer à Wadgassen](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&p=mathilde) | 0 |
+| KG14 | [Geneanet • Kurt Grathwohl, Johann Breyer à Wadgassen en 1887](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&p=johann) | 0 |
+| KG15 | [Geneanet • Kurt Grathwohl, Johann Breyer à Wadgassen en 1888](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&oc=1&p=johann) | 0 |
+| KG16 | [Geneanet • Kurt Grathwohl, Katharina Bürtin, OFB Wadgassen II, n° 3962](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burtin&p=katharina) | 2 |
+| KG17 | [Geneanet • Kurt Grathwohl, Joseph Bürtin, OFB Wadgassen I, n° 517](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burtin&p=joseph) | 5 |
+| KG18 | [Geneanet • Kurt Grathwohl, Barbara Haen](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&p=barbara) | 3 |
+| KG19 | [Geneanet • Kurt Grathwohl, Andreas Haen, OFB Wadgassen I, nos 1454 et 1630](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&p=andreas) | 5 |
+| KG20 | [Geneanet • Kurt Grathwohl, Margarethe Thiel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiel&p=margarethe) | 4 |
+| KG21 | [Geneanet • Kurt Grathwohl, Johann Haen, OFB Lisdorf n° 1277, Wadgassen n° 1453](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&oc=1&p=johann) | 3 |
+| KG22 | [Geneanet • Kurt Grathwohl, Maria Schmitt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=7&p=maria) | 3 |
+| KG23 | [Geneanet • Kurt Grathwohl, Johann Thiel, OFB Wadgassen n° 3875](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiel&p=johann) | 3 |
+| KG24 | [Geneanet • Kurt Grathwohl, Eva Fritz, OFB Wadgassen n° 1188](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&p=eva) | 3 |
+| SF39 | [Rudolf Klein • Ahnen im Saarland, livre Forster, n° 69, p. 8, note sur l’âge de la mère en 1822](https://ahnen-im-saarland.de/Familienbuecher/FB%20Forster%20Benedikt%201570-.pdf#page=8) | 3 |
+| SB4 | [Verein für Heimatkunde im Kreis Saarlouis • Index du livre de Bous, Bürtin et Haen, p. 67](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=67) | 3 |
+| VH14 | [AD Moselle • Volmunster, sépulture d’Élisabeth Mayer, femme de Nicolas Hullar, le 23 décembre 1737, n° 3297 en bas à gauche · 9 NUM /735ED1E3, vue 173](https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/173) | 2 |
+| VH15 | [AD Moselle • Volmunster, baptême d’Anne Odile Klein, n° 438 en mars 1707, page de droite · 9 NUM /735ED1E1, vue 56](https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/56) | 3 |
+| CF29 | [AD Moselle via Geneanet • Retour du Tarn-et-Garonne, convoi 55 du 21 novembre 1940, index Crouvoisier, NUM/3W70/56](https://es.geneanet.org/registros/view/2187529/15?individu_filter=56362236) | 1 |
+| CF30 | [Filae • Hubert Eugène Crouvoisier, recherche par Jean Baptiste, Marie Félicie Robert et Anne](https://www.filae.com/search?ln=Crouvoisier&ffn=Jean+Baptiste&mfn=Marie+Felicie&mln=Robert&fn=Hubert&pfn=Anne) | 1 |
+| KG25 | [Geneanet • Kurt Grathwohl, Catharina Margaretha Kurtz, 1761–1838](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=catharina+margaretha) | 1 |
+| KG26 | [Geneanet • Kurt Grathwohl, Maria Johanetta Kurtz, OFB Völklingen I, n° 187](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=maria+johanetta) | 3 |
+| KG27 | [Geneanet • Kurt Grathwohl, Anna Elisabeth Kurtz, épouse Klicker](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=anna+elisabeth) | 5 |
+| KG28 | [Geneanet • Kurt Grathwohl, Maria Catharina Klicker, OFB Völklingen I, n° 1568](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=maria+catharina) | 7 |
+| KG29 | [Geneanet • Kurt Grathwohl, Johann Nicolaus Rupprecht](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+nicolaus) | 3 |
+| CF31 | [Geneanet • hthomas, Hubert Eugène Crouvoisier](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hubert+eugene) | 0 |
+| CF32 | [Geneanet • hthomas, Anne Beringer](https://gw.geneanet.org/hthomas?lang=en&n=beringer&p=anne) | 0 |
+| CF33 | [Fichier des décès • Anne Cécile Beringer, 1996, Haguenau n° 606](https://www.acte-deces.fr/recherche-deces-famille-beringer) | 0 |
+| KG30 | [Geneanet • Kurt Grathwohl, Anna Margarethe Eberhard, Wehrden n° 1889 et Wadgassen II n° 3940](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=1&p=anna+margarethe) | 4 |
+| KG31 | [Geneanet • Kurt Grathwohl, Johann Peter Everhard, Völklingen I n° 319](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=everhard&p=johann+peter) | 3 |
+| KG32 | [Geneanet • Kurt Grathwohl, Anna Katharina Karrenbauer, Wadgassen I n° 858](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+katharina) | 3 |
+| KG33 | [Geneanet • Kurt Grathwohl, Anna Eva Burg, Wadgassen II n° 2451](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=anna+eva) | 4 |
+| KG34 | [Geneanet • Kurt Grathwohl, Paul Burg, Völklingen I n° 209](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=paul) | 3 |
+| KG35 | [Geneanet • Kurt Grathwohl, Anna Meyer, Wadgassen I n° 527](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=meyer&oc=3&p=anna) | 3 |
+| KG36 | [Geneanet • Kurt Grathwohl, Anna Fischer, Wadgassen II n° 2446](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=7&p=anna) | 1 |
+| KG37 | [Geneanet • Kurt Grathwohl, Peter Fischer, Wadgassen I n° 1055](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=4&p=peter) | 4 |
+| KG38 | [Geneanet • Kurt Grathwohl, Elisabeth Kirch](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kirch&p=elisabeth) | 3 |
+| KG39 | [Geneanet • Kurt Grathwohl, Katharina Elisabetha Kläs, piste FamilySearch](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klas&p=katharina+elisabetha) | 3 |
+| KG40 | [Geneanet • Kurt Grathwohl, Maria Elisabeth Krebs, piste FamilySearch](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=krebs&p=maria+elisabeth) | 3 |
+| KG41 | [Geneanet • Kurt Grathwohl, Hans Matthais Kläs, piste FamilySearch](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klas&p=hans+matthais) | 6 |
+| SF40 | [Rudolf Klein • Nachkommen von Cuntz Franz, p. 75, génération 8, famille Kurtz et Rupprecht](https://www.ahnen-im-saarland.de/Nachfahren/Franz%20Cuntz-1570.pdf#page=75) | 3 |
+| VH16 | [AD Moselle • Volmunster, baptême de Marie Élisabeth Mayer, n° 114 du 25 novembre 1688, fin du cahier d’Eschviller à gauche · 9 NUM /735ED1E1, vue 15](https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/15) | 3 |
+| LY84 | [Service historique de la Défense • Erich Leydinger, dossier individuel AC 21 P 226629, Alsaciens et Lorrains décédés entre 1939 et 1945](https://francearchives.gouv.fr/fr/facomponent/7f541e8c5d9de8105ef2fb15c789e795dca97583) | 1 |
 | ENT8 | [Répertoire Sirene • Société Pieper Associés, 1993–2011, SIREN 392369302](https://recherche-entreprises.api.gouv.fr/search?q=392369302) | 0 |
 | BOD1 | [Bodacc B n° 191 • Dissolution de la Société Pieper Associés SARL, 2 octobre 2011](https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:B20110191835) | 0 |
 | BOD2 | [Bodacc B n° 125 • Radiation de la Société Pieper Associés SARL, 1er juillet 2012](https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:B201201251226) | 0 |

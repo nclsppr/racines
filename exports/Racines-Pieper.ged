@@ -281,6 +281,9 @@
 2 CONC e 11 avril 1962, Lucien et René Pfeiffer retrouvent le jour au puits Reumaux. Le journal décrit Lucien comme un mineur de Freyming, marié et père de trois enfants. L’arbre d’Eric Thisse lui donne pour sœur Irène Hewener née Le
 2 CONC ydinger. Une recherche Filae aux noms des deux parents fait ressortir le décès d’Irène. Sa filiation est très probable et reste à vérifier dans l’acte n° 86 de Forbach en 2015. Pierre et René sont les deux frères que propos
 2 CONC e le même arbre. Il donne pour noms d’épouse à trois autres sœurs Carreau, Pawlak et Pister. La photo du sauvetage ne permet pas de choisir entre les deux frères.
+1 SOUR @SPI1@
+1 SOUR @SLY75@
+1 SOUR @SLY76@
 1 SOUR @SL9@
 1 SOUR @SLY3@
 1 SOUR @SMH10@
@@ -351,6 +354,10 @@
 1 FAMS @F3@
 1 NOTE La copie intégrale du décès de Lucien confirme les prénoms de Liliane et l’orthographe Crouvoisier. Trois arbres lui donnent les mêmes parents. Les actes de Joseph et d’Élisabeth confirment leur union. Il manque encore un act
 2 CONC e qui les nomme comme parents de Liliane. Nicolas se souvient de Sylvain, un frère cadet. Cette piste reste distincte des neuf noms proposés par les arbres.
+1 SOUR @SCF29@
+1 SOUR @SCF30@
+1 SOUR @SCF20@
+1 SOUR @SCF21@
 1 SOUR @SCH8@
 1 SOUR @SH8@
 1 SOUR @SCJ1@
@@ -723,6 +730,8 @@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Joseph Jean-Baptiste naît à deux heures du matin à Geistkirch, aujourd’hui Juvelize. Son père déclare la naissance le jour même. L’acte n° 6 désigne Johann Baptist Crouvoisier et Félicie Robert. En marge, le mariage avec Él
 2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10.
+1 SOUR @SCF20@
+1 SOUR @SCF21@
 1 SOUR @SCJ8@
 1 SOUR @SCJ9@
 1 SOUR @SCJ10@
@@ -757,6 +766,8 @@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Inscrite Elisabeth Hübsch à Riedseltz et Élise Hubsch dans l’index des décès (n° 190). Née à deux heures du matin au domicile familial, elle est déclarée le lendemain par son père Lorenz, cultivateur, époux de Margaretha St
 2 CONC übel. La mention de son mariage porte une date incohérente. Celle de Joseph donne le 22 mai 1923.
+1 SOUR @SCF20@
+1 SOUR @SCF21@
 1 SOUR @SCH1@
 1 SOUR @SCH25@
 1 SOUR @SCH26@
@@ -897,8 +908,10 @@
 1 BIRT
 2 DATE 31 OCT 1858
 2 PLAC Holz, Sarre, Allemagne
-2 SOUR @SLB1@
+2 SOUR @SKG7@
+2 SOUR @SKG8@
 2 SOUR @SSB3@
+2 SOUR @SLB1@
 1 OCCU Mineur
 2 DATE 19 JUN 1903
 2 PLAC Falck
@@ -908,8 +921,13 @@
 1 FAMS @F10@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le 19 juin 1903, Christian Breyer, mineur à Falck, signe la déclaration de naissance de son fils Karl Johann. Son nom est écrit Breijer en 1907 à Heerlen. Son mariage à Wadgassen et ses parents viennent de l’arbre de Luca Breyer
-2 CONC . La filiation de Guillaume reste à vérifier dans le mariage de Merlebach. Deux décès à vérifier à Freyming, Brayer en 1919 et Breyer en 1936. La table ne permet pas de choisir.
+1 NOTE Le couple figure dans la notice n° 4596 du livre des familles de Wadgassen citée par Grathwohl. Christian est aussi appelé Chrétien. À Heerlen en 1907, son nom est écrit Breijer. Vérifier son décès à Freyming et la filiation d
+2 CONC e Guillaume en 1920.
+1 SOUR @SKG7@
+1 SOUR @SKG8@
+1 SOUR @SSB3@
+1 SOUR @STR6@
+1 SOUR @STR4@
 1 SOUR @SBR31@
 1 SOUR @SBR32@
 1 SOUR @SBR33@
@@ -924,7 +942,6 @@
 1 SOUR @SFI24@
 1 SOUR @SLB1@
 1 SOUR @SFI25@
-1 SOUR @SSB3@
 0 @I21@ INDI
 1 NAME Joséphine Sabine /TRUNZLER/
 2 GIVN Joséphine Sabine
@@ -933,13 +950,18 @@
 1 BIRT
 2 DATE 28 AUG 1867
 2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG7@
+2 SOUR @SKG8@
+2 SOUR @SKG9@
 2 SOUR @SLB2@
 2 SOUR @SLB1@
 2 SOUR @STJ21@
 2 SOUR @SSF1@
 1 DEAT
 2 DATE 4 FEB 1953
-2 PLAC Emmersweiler, Sarre, Allemagne
+2 SOUR @SKG7@
+2 SOUR @SKG8@
+2 SOUR @SKG9@
 2 SOUR @SLB2@
 2 SOUR @SLB1@
 2 SOUR @STJ21@
@@ -949,8 +971,11 @@
 1 FAMS @F10@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Trunzler dans les relevés de Moselle et du Limbourg, également Truntzler dans la généalogie de Luca Breyer. Le lieu de décès Emmersweiler suit la reconstitution de Wadgassen citée par Jacobs. La désignation Emweiler figure auss
-2 CONC i dans une fiche.
+1 NOTE Le nom est écrit Trunzler dans les relevés de Moselle et du Limbourg, Truntzler dans plusieurs recueils allemands. Le lieu de décès est donné comme Emmersweiler chez Jacobs et Emweiler chez Grathwohl. Il reste à identifier.
+1 SOUR @SKG7@
+1 SOUR @SKG8@
+1 SOUR @SKG9@
+1 SOUR @STR4@
 1 SOUR @SBR29@
 1 SOUR @SBR30@
 1 SOUR @SFI26@
@@ -1041,6 +1066,7 @@
 1 FAMS @F12@
 1 NOTE Père probable d’Émile. Son père déclare la naissance de Johann à sept heures du matin et signe Leidinger. Au mariage de 1904, Jean signe avec un y. Son matricule 538 le décrit blond aux yeux bleus, mesurant 1,67 m. Un fils Johan
 2 CONC n naît en août 1904.
+1 SOUR @SLY84@
 1 SOUR @SLY26@
 1 SOUR @SLY23@
 1 SOUR @SLY24@
@@ -1428,6 +1454,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Père de Christian selon les arbres cités par Luca Breyer. L’index de Limbach donne un Nikolaus Breyer né à Sulzbach en 1821 et marié en 1852 à Maria Langenfeld. Leur identité reste à établir.
+1 SOUR @STR5@
 1 SOUR @SLB1@
 1 SOUR @SSB3@
 0 @I41@ INDI
@@ -1439,6 +1466,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mère de Christian selon la même source. Une Maria Langenfeld née à Limbach en 1822 épouse Nikolaus Breyer en 1852. Il manque la naissance du fils pour les identifier.
+1 SOUR @STR5@
 1 SOUR @SLB1@
 1 SOUR @SSB3@
 0 @I42@ INDI
@@ -1449,6 +1477,8 @@
 1 BIRT
 2 DATE 26 OCT 1836
 2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG9@
+2 SOUR @SKG10@
 2 SOUR @STJ42@
 2 SOUR @SLB3@
 2 SOUR @SSF1@
@@ -1457,6 +1487,8 @@
 1 DEAT
 2 DATE 12 FEB 1872
 2 PLAC Schaffhausen, Sarre, Allemagne
+2 SOUR @SKG9@
+2 SOUR @SKG10@
 2 SOUR @STJ42@
 2 SOUR @SLB3@
 2 SOUR @SSF1@
@@ -1468,6 +1500,9 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Josephine a quatre ans et demi à la mort de son père. Le relevé du mariage emploie la graphie Truntzler.
+1 SOUR @SKG9@
+1 SOUR @SKG10@
+1 SOUR @STR4@
 1 SOUR @STJ42@
 1 SOUR @SLB3@
 1 SOUR @SSF1@
@@ -1481,6 +1516,11 @@
 1 BIRT
 2 DATE 1839
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG9@
+2 SOUR @SKG10@
+2 SOUR @SKG11@
+2 SOUR @SKG12@
+2 SOUR @SSF7@
 2 SOUR @SSF1@
 2 SOUR @SSF2@
 2 SOUR @SSF3@
@@ -1492,6 +1532,11 @@
 1 DEAT
 2 DATE 4 MAR 1894
 2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG9@
+2 SOUR @SKG10@
+2 SOUR @SKG11@
+2 SOUR @SKG12@
+2 SOUR @SSF7@
 2 SOUR @SSF1@
 2 SOUR @SSF2@
 2 SOUR @SSF3@
@@ -1506,7 +1551,13 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le même mariage de 1862 donne lieu à deux lectures. Le livre des familles Büch propose le 12 février 1839 et Johann Sebastian comme père. Les arbres donnent le 12 avril et Luca Breyer retient Johann Peter. Les frères ont épousé d
-2 CONC eux femmes différentes à quelques mois d’intervalle. La filiation par Johann Sebastian reste une hypothèse.
+2 CONC eux femmes différentes à quelques mois d’intervalle. La filiation par Johann Sebastian reste une hypothèse. Grathwohl retient le 12 avril et Johann Sebastian. Le mariage des parents est donné le 26 ou le 27 février.
+1 SOUR @SKG9@
+1 SOUR @SKG10@
+1 SOUR @SKG11@
+1 SOUR @SKG12@
+1 SOUR @SSF7@
+1 SOUR @STR4@
 1 SOUR @SSF1@
 1 SOUR @SSF2@
 1 SOUR @SSF3@
@@ -2135,6 +2186,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Charpentier, dit Zimmermann. La naissance à Berus et le mariage de 1833 concordent dans les généalogies et l’index de Berus.
+1 SOUR @STR4@
 1 SOUR @STR3@
 1 SOUR @STJ84@
 1 SOUR @SLB5@
@@ -2148,6 +2200,10 @@
 1 BIRT
 2 DATE 1810
 2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG16@
+2 SOUR @SKG17@
+2 SOUR @SKG18@
+2 SOUR @SSB4@
 2 SOUR @STJ85@
 2 SOUR @SLB6@
 2 SOUR @SSB1@
@@ -2155,15 +2211,26 @@
 1 DEAT
 2 DATE 13 APR 1862
 2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG16@
+2 SOUR @SKG17@
+2 SOUR @SKG18@
+2 SOUR @SSB4@
 2 SOUR @STJ85@
 2 SOUR @SLB6@
 2 SOUR @SSB1@
 2 SOUR @SSF1@
+1 FAMC @F85@
+2 STAT challenged
 1 FAMS @F42@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Bürtin dans l’index de Berus. La date de naissance varie entre le 24 juin chez Jacobs et le 15 juillet dans le livre Büch.
+1 NOTE Chez Jacobs et Grathwohl, la naissance est située au 24 juin 1810. Le livre des familles Büch indique le 15 juillet. Le baptême à Wadgassen reste à relire.
+1 SOUR @SKG16@
+1 SOUR @SKG17@
+1 SOUR @SKG18@
+1 SOUR @SSB4@
 1 SOUR @STJ85@
+1 SOUR @STR4@
 1 SOUR @SLB6@
 1 SOUR @SSB1@
 1 SOUR @SSF1@
@@ -2175,6 +2242,13 @@
 1 BIRT
 2 DATE 21 OCT 1798
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG1@
+2 SOUR @SKG2@
+2 SOUR @SKG3@
+2 SOUR @SSF39@
+2 SOUR @SKG12@
+2 SOUR @SSF6@
+2 SOUR @SSF7@
 2 SOUR @SSF1@
 2 SOUR @SSF2@
 2 SOUR @SSF3@
@@ -2184,6 +2258,13 @@
 1 DEAT
 2 DATE 24 OCT 1842
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG1@
+2 SOUR @SKG2@
+2 SOUR @SKG3@
+2 SOUR @SSF39@
+2 SOUR @SKG12@
+2 SOUR @SSF6@
+2 SOUR @SSF7@
 2 SOUR @SSF1@
 2 SOUR @SSF2@
 2 SOUR @SSF3@
@@ -2196,6 +2277,13 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Père probable de Margaretha. Son frère Johann Peter a épousé Maria Katharina Kreis le 29 mai 1827 selon la table des familles Karrenbauer.
+1 SOUR @SKG1@
+1 SOUR @SKG2@
+1 SOUR @SKG3@
+1 SOUR @SSF39@
+1 SOUR @SKG12@
+1 SOUR @SSF6@
+1 SOUR @SSF7@
 1 SOUR @SSF1@
 1 SOUR @SSF2@
 1 SOUR @SSF3@
@@ -2210,23 +2298,32 @@
 1 BIRT
 2 DATE ABT 1807
 2 PLAC Güchenbach, Sarre, Allemagne
-2 SOUR @SSF1@
+2 SOUR @SKG11@
 2 SOUR @SSF2@
+2 SOUR @SHZ174@
+2 SOUR @SHZ175@
+2 SOUR @SSF1@
 2 SOUR @SLB8@
 1 DEAT
 2 DATE 27 JUL 1887
 2 PLAC Völklingen, Sarre, Allemagne
-2 SOUR @SSF1@
+2 SOUR @SKG11@
 2 SOUR @SSF2@
+2 SOUR @SHZ174@
+2 SOUR @SHZ175@
+2 SOUR @SSF1@
 2 SOUR @SLB8@
 1 FAMC @F87@
 2 STAT challenged
 1 FAMS @F43@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Née vers 1806 ou 1807. Le livre Büch donne 80 ans et sept mois au décès et propose des parents dont les dates concordent avec cette naissance.
-1 SOUR @SSF1@
+1 NOTE Le livre Büch et Grathwohl la donnent pour fille de Georg Friedrich et Katharina Elisabeth. Grathwohl propose janvier 1807. Le relevé de Zewe ne mentionne que le garçon de 1799.
+1 SOUR @SKG11@
 1 SOUR @SSF2@
+1 SOUR @SHZ174@
+1 SOUR @SHZ175@
+1 SOUR @SSF1@
 1 SOUR @SLB8@
 0 @I88@ INDI
 1 NAME Gaspard /KUPPER/
@@ -3022,6 +3119,7 @@
 1 BIRT
 2 DATE 26 MAR 1769
 2 PLAC Wehrden, Sarre, Allemagne
+2 SOUR @SKG30@
 2 SOUR @STJ336@
 2 SOUR @STJ337@
 2 SOUR @STJ168@
@@ -3030,6 +3128,7 @@
 1 DEAT
 2 DATE 25 MAR 1814
 2 PLAC Berus, Sarre, Allemagne
+2 SOUR @SKG30@
 2 SOUR @STJ336@
 2 SOUR @STJ337@
 2 SOUR @STJ168@
@@ -3043,6 +3142,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Joes dans le relevé de Jacobs. Il est maître d’école à Schwalbach puis à Berus. Il meurt la veille de ses 45 ans.
+1 SOUR @SKG30@
 1 SOUR @STR3@
 1 SOUR @STJ336@
 1 SOUR @STJ337@
@@ -3057,12 +3157,14 @@
 1 BIRT
 2 DATE 22 MAR 1771
 2 PLAC Schaffhausen, Sarre, Allemagne
+2 SOUR @SKG33@
 2 SOUR @STJ169@
 2 SOUR @STJ168@
 2 SOUR @SSB1@
 1 DEAT
 2 DATE 1 FEB 1809
 2 PLAC Berus, Sarre, Allemagne
+2 SOUR @SKG33@
 2 SOUR @STJ169@
 2 SOUR @STJ168@
 2 SOUR @SSB1@
@@ -3072,10 +3174,67 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Née à Schaffhausen en Sarre. À sa mort, son fils Johann a moins de neuf mois.
+1 SOUR @SKG33@
 1 SOUR @STR3@
 1 SOUR @STJ169@
 1 SOUR @STJ168@
 1 SOUR @SSB1@
+0 @I170@ INDI
+1 NAME Joseph /BÜRTIN/
+2 GIVN Joseph
+2 SURN BÜRTIN
+1 SEX M
+1 BIRT
+2 DATE 1773
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG17@
+2 SOUR @SKG18@
+2 SOUR @SKG16@
+2 SOUR @SSB4@
+1 DEAT
+2 DATE 3 OCT 1841
+2 SOUR @SKG17@
+2 SOUR @SKG18@
+2 SOUR @SKG16@
+2 SOUR @SSB4@
+1 FAMC @F170@
+2 STAT challenged
+1 FAMS @F85@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Joes de Wadgassen dans la table du livre de Bous.
+1 SOUR @SKG17@
+1 SOUR @SKG18@
+1 SOUR @SKG16@
+1 SOUR @SSB4@
+0 @I171@ INDI
+1 NAME Barbara /HAEN/
+2 GIVN Barbara
+2 SURN HAEN
+1 SEX F
+1 BIRT
+2 DATE 27 SEP 1779
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SKG18@
+2 SOUR @SKG17@
+2 SOUR @SKG19@
+2 SOUR @SSB4@
+1 DEAT
+2 DATE 14 NOV 1824
+2 SOUR @SKG18@
+2 SOUR @SKG17@
+2 SOUR @SKG19@
+2 SOUR @SSB4@
+1 FAMC @F171@
+2 STAT challenged
+1 FAMS @F85@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Née à Lisdorf selon le livre de familles de Wadgassen cité par Grathwohl.
+1 SOUR @SKG18@
+1 SOUR @SKG17@
+1 SOUR @SKG19@
+1 SOUR @SSB4@
 0 @I172@ INDI
 1 NAME Johann Georg /FORSTER/
 2 GIVN Johann Georg
@@ -3084,36 +3243,96 @@
 1 BIRT
 2 DATE 9 NOV 1769
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG2@
+2 SOUR @SKG3@
+2 SOUR @SSF39@
+2 SOUR @SSF7@
+2 SOUR @SSF6@
 2 SOUR @SSF2@
 2 SOUR @SSF5@
 1 DEAT
 2 DATE 20 MAR 1837
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG2@
+2 SOUR @SKG3@
+2 SOUR @SSF39@
+2 SOUR @SSF7@
+2 SOUR @SSF6@
 2 SOUR @SSF2@
 2 SOUR @SSF5@
+1 FAMC @F172@
+2 STAT challenged
 1 FAMS @F86@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE La fratrie de ses fils Johann Sebastian et Johann Peter est à l’origine de deux généalogies concurrentes.
+1 SOUR @SKG2@
+1 SOUR @SKG3@
+1 SOUR @SSF39@
+1 SOUR @SSF7@
+1 SOUR @SSF6@
 1 SOUR @SSF2@
 1 SOUR @SSF5@
 0 @I173@ INDI
-1 NAME Catharina Margaretha /KURTZ/
-2 GIVN Catharina Margaretha
+1 NAME Catharina Margarethe /KURTZ/
+2 GIVN Catharina Margarethe
 2 SURN KURTZ
 1 SEX F
 1 BIRT
-2 DATE 28 SEP 1761
+2 DATE 5 DEC 1777
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF40@
+2 SOUR @SKG25@
+2 SOUR @SKG1@
+2 SOUR @SKG2@
+2 SOUR @SKG3@
+2 SOUR @SKG4@
+2 SOUR @SKG5@
+2 SOUR @SKG6@
+2 SOUR @SSF39@
+2 SOUR @SSF6@
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SSF2@
 1 DEAT
-2 DATE 8 DEC 1838
+2 DATE 20 SEP 1864
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF40@
+2 SOUR @SKG25@
+2 SOUR @SKG1@
+2 SOUR @SKG2@
+2 SOUR @SKG3@
+2 SOUR @SKG4@
+2 SOUR @SKG5@
+2 SOUR @SKG6@
+2 SOUR @SSF39@
+2 SOUR @SSF6@
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SSF2@
+1 BAPM
+2 DATE 7 DEC 1777
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF40@
+1 FAMC @F173@
+2 STAT challenged
 1 FAMS @F86@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Baptême protestant le 4 octobre 1761. Inhumée le 11 décembre 1838, trois jours après son décès.
+1 NOTE Deux homonymes. Le livre de familles Büch propose la tante née en 1761. La notice n° 403 de Völklingen citée par Grathwohl désigne la nièce de 1777, bien plus probable au vu des naissances jusqu’en 1822. À vérifier sur le mari
+2 CONC age de 1797.
+1 SOUR @SSF40@
+1 SOUR @SKG25@
+1 SOUR @SKG1@
+1 SOUR @SKG2@
+1 SOUR @SKG3@
+1 SOUR @SKG4@
+1 SOUR @SKG5@
+1 SOUR @SKG6@
+1 SOUR @SSF39@
+1 SOUR @SSF6@
+1 SOUR @SSF12@
+1 SOUR @SSF13@
 1 SOUR @SSF2@
 0 @I174@ INDI
 1 NAME Georg Friedrich /HUPPERT/
@@ -3123,14 +3342,34 @@
 1 BIRT
 2 DATE 22 SEP 1771
 2 PLAC Güchenbach, Sarre, Allemagne
+2 SOUR @SHZ174@
+2 SOUR @SHZ348@
+2 SOUR @SHZ349@
 2 SOUR @SSF2@
 1 DEAT
 2 DATE 30 JUL 1829
+2 SOUR @SHZ174@
+2 SOUR @SHZ348@
+2 SOUR @SHZ349@
 2 SOUR @SSF2@
+1 BAPM
+2 DATE 25 SEP 1771
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SHZ174@
+1 OCCU Cultivateur
+2 SOUR @SHZ174@
+2 SOUR @SHZ348@
+2 SOUR @SHZ349@
+2 SOUR @SSF2@
+1 FAMC @F174@
+2 STAT challenged
 1 FAMS @F87@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père proposé pour Katharina Elisabeth dans la notice 1471 du livre Büch.
+1 NOTE Baptisé à Kölln le 25 septembre 1771. Veuf, il épouse Maria Margarethe Linxweiler à Kölln en décembre 1816.
+1 SOUR @SHZ174@
+1 SOUR @SHZ348@
+1 SOUR @SHZ349@
 1 SOUR @SSF2@
 0 @I175@ INDI
 1 NAME Katharina Elisabetha /KLÄS/
@@ -3140,14 +3379,28 @@
 1 BIRT
 2 DATE 23 MAR 1776
 2 PLAC Engelfangen, Sarre, Allemagne
+2 SOUR @SKG39@
+2 SOUR @SKG41@
+2 SOUR @SHZ175@
+2 SOUR @SHZ174@
 2 SOUR @SSF2@
 1 DEAT
 2 DATE 22 JUN 1813
+2 SOUR @SKG39@
+2 SOUR @SKG41@
+2 SOUR @SHZ175@
+2 SOUR @SHZ174@
 2 SOUR @SSF2@
+1 FAMC @F175@
+2 STAT challenged
 1 FAMS @F87@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE La fille porte les prénoms de la mère, née à Engelfangen.
+1 SOUR @SKG39@
+1 SOUR @SKG41@
+1 SOUR @SHZ175@
+1 SOUR @SHZ174@
 1 SOUR @SSF2@
 0 @I176@ INDI
 1 NAME Jean Gaspard /KUPPER/
@@ -4246,19 +4499,30 @@
 1 BIRT
 2 DATE 10 MAY 1731
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG30@
+2 SOUR @SKG31@
+2 SOUR @SKG32@
 2 SOUR @STJ337@
 2 SOUR @STJ336@
 2 SOUR @SSB1@
 1 DEAT
 2 DATE 15 JAN 1788
 2 PLAC Wehrden, Sarre, Allemagne
+2 SOUR @SKG30@
+2 SOUR @SKG31@
+2 SOUR @SKG32@
 2 SOUR @STJ337@
 2 SOUR @STJ336@
 2 SOUR @SSB1@
+1 FAMC @F337@
+2 STAT challenged
 1 FAMS @F168@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Son nom se lit aussi Eberhardt.
+1 SOUR @SKG30@
+1 SOUR @SKG31@
+1 SOUR @SKG32@
 1 SOUR @STJ337@
 1 SOUR @STJ336@
 1 SOUR @SSB1@
@@ -4279,6 +4543,9 @@
 2 SOUR @STJ169@
 1 OCCU Tailleur d’habits
 2 SOUR @STJ338@
+1 OCCU Tailleur d’habits
+2 SOUR @STJ338@
+2 SOUR @STJ169@
 1 FAMC @F338@
 2 STAT challenged
 1 FAMS @F169@
@@ -4295,19 +4562,339 @@
 1 BIRT
 2 DATE 16 JUN 1748
 2 PLAC Fürstenhausen, Sarre, Allemagne
+2 SOUR @SKG33@
+2 SOUR @SKG34@
+2 SOUR @SKG35@
 2 SOUR @STJ339@
 2 SOUR @STJ338@
 1 DEAT
 2 DATE 14 DEC 1816
 2 PLAC Schaffhausen, Sarre, Allemagne
+2 SOUR @SKG33@
+2 SOUR @SKG34@
+2 SOUR @SKG35@
 2 SOUR @STJ339@
 2 SOUR @STJ338@
+1 FAMC @F339@
+2 STAT challenged
 1 FAMS @F169@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Son mariage à Wadgassen en 1770 relie les familles Burg et Mang.
+1 SOUR @SKG33@
+1 SOUR @SKG34@
+1 SOUR @SKG35@
 1 SOUR @STJ339@
 1 SOUR @STJ338@
+0 @I340@ INDI
+1 NAME Johann Baptist /BÜRTIN/
+2 GIVN Johann Baptist
+2 SURN BÜRTIN
+1 SEX M
+1 FAMS @F170@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Joseph dans la reconstitution de Wadgassen.
+1 SOUR @SKG17@
+0 @I341@ INDI
+1 NAME Katharina /SATTO/
+2 GIVN Katharina
+2 SURN SATTO
+1 SEX F
+1 FAMS @F170@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Joseph dans la reconstitution de Wadgassen.
+1 SOUR @SKG17@
+0 @I342@ INDI
+1 NAME Andreas /HAEN/
+2 GIVN Andreas
+2 SURN HAEN
+1 SEX M
+1 BIRT
+2 DATE 20 DEC 1755
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SKG19@
+2 SOUR @SKG20@
+2 SOUR @SKG21@
+2 SOUR @SKG22@
+1 DEAT
+2 DATE 23 JUL 1826
+2 SOUR @SKG19@
+2 SOUR @SKG20@
+2 SOUR @SKG21@
+2 SOUR @SKG22@
+1 FAMC @F342@
+2 STAT challenged
+1 FAMS @F171@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le patronyme apparaît également sous la forme Höhn.
+1 SOUR @SKG19@
+1 SOUR @SKG20@
+1 SOUR @SKG21@
+1 SOUR @SKG22@
+0 @I343@ INDI
+1 NAME Margarethe /THIEL/
+2 GIVN Margarethe
+2 SURN THIEL
+1 SEX F
+1 BIRT
+2 DATE 1757
+2 PLAC Mettlach, Sarre, Allemagne
+2 SOUR @SKG20@
+2 SOUR @SKG19@
+2 SOUR @SKG23@
+2 SOUR @SKG24@
+1 DEAT
+2 DATE 22 APR 1822
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG20@
+2 SOUR @SKG19@
+2 SOUR @SKG23@
+2 SOUR @SKG24@
+1 FAMC @F343@
+2 STAT challenged
+1 FAMS @F171@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé situe la famille de sa mère à Mettlach.
+1 SOUR @SKG20@
+1 SOUR @SKG19@
+1 SOUR @SKG23@
+1 SOUR @SKG24@
+0 @I344@ INDI
+1 NAME Johann Christoph /FORSTER/
+2 GIVN Johann Christoph
+2 SURN FORSTER
+1 SEX M
+1 BIRT
+2 DATE 15 SEP 1736
+2 PLAC Beeden, Sarre, Allemagne
+2 SOUR @SSF7@
+2 SOUR @SSF6@
+1 DEAT
+2 DATE 23 NOV 1806
+2 SOUR @SSF7@
+2 SOUR @SSF6@
+1 BAPM
+2 DATE 17 SEP 1736
+2 PLAC Beeden, Sarre, Allemagne
+2 SOUR @SSF7@
+1 OCCU Tisserand de lin et cultivateur
+2 SOUR @SSF7@
+2 SOUR @SSF6@
+1 FAMC @F344@
+2 STAT challenged
+1 FAMS @F172@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Baptisé à Beeden le 17 septembre 1736. Après la mort d’Eva, il épouse une autre Anna Elisabeth Hubig, née en 1743, à Völklingen le 13 juillet 1773.
+1 SOUR @SSF7@
+1 SOUR @SSF6@
+0 @I345@ INDI
+1 NAME Eva Margaretha /BÜCH/
+2 GIVN Eva Margaretha
+2 SURN BÜCH
+1 SEX F
+1 BIRT
+2 DATE 21 MAY 1742
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF7@
+2 SOUR @SSF8@
+2 SOUR @SSF9@
+1 DEAT
+2 DATE 25 MAR 1772
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF7@
+2 SOUR @SSF8@
+2 SOUR @SSF9@
+1 BAPM
+2 DATE 24 MAY 1742
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF7@
+1 FAMC @F345@
+2 STAT challenged
+1 FAMS @F172@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Baptisée le 24 mai 1742. Elle meurt avant le troisième anniversaire de son fils Johann Georg.
+1 SOUR @SSF7@
+1 SOUR @SSF8@
+1 SOUR @SSF9@
+0 @I346@ INDI
+1 NAME Johann Sebastian /KURTZ/
+2 GIVN Johann Sebastian
+2 SURN KURTZ
+1 SEX M
+1 BIRT
+2 DATE 20 NOV 1747
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF40@
+2 SOUR @SKG4@
+2 SOUR @SKG1@
+2 SOUR @SKG6@
+2 SOUR @SSF12@
+1 DEAT
+2 DATE 26 AUG 1794
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF40@
+2 SOUR @SKG4@
+2 SOUR @SKG1@
+2 SOUR @SKG6@
+2 SOUR @SSF12@
+1 BAPM
+2 DATE 23 NOV 1747
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF40@
+1 FAMC @F346@
+2 STAT challenged
+1 FAMS @F173@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Fils du marié de la double noce de 1740 et frère de la Catharina née en 1761. Le relevé du foyer n° 1012 le donne pour père de celle de 1777.
+1 SOUR @SSF40@
+1 SOUR @SKG4@
+1 SOUR @SKG1@
+1 SOUR @SKG6@
+1 SOUR @SSF12@
+0 @I347@ INDI
+1 NAME Catharina Margaretha /RUPPRECHT/
+2 GIVN Catharina Margaretha
+2 SURN RUPPRECHT
+1 SEX F
+1 BIRT
+2 DATE 16 MAY 1752
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF40@
+2 SOUR @SKG28@
+2 SOUR @SKG29@
+2 SOUR @SKG4@
+2 SOUR @SKG5@
+2 SOUR @SKG1@
+2 SOUR @SKG6@
+1 DEAT
+2 DATE 17 AUG 1812
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF40@
+2 SOUR @SKG28@
+2 SOUR @SKG29@
+2 SOUR @SKG4@
+2 SOUR @SKG5@
+2 SOUR @SKG1@
+2 SOUR @SKG6@
+1 BAPM
+2 DATE 21 MAY 1752
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF40@
+1 FAMC @F347@
+2 STAT challenged
+1 FAMS @F173@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Elle se serait mariée en 1774 et aurait eu une fille du même prénom en 1777.
+1 SOUR @SSF40@
+1 SOUR @SKG28@
+1 SOUR @SKG29@
+1 SOUR @SKG4@
+1 SOUR @SKG5@
+1 SOUR @SKG1@
+1 SOUR @SKG6@
+0 @I348@ INDI
+1 NAME Johann Jakob /HUPPERT/
+2 GIVN Johann Jakob
+2 SURN HUPPERT
+1 SEX M
+1 BIRT
+2 DATE 17 OCT 1723
+2 PLAC Güchenbach, Sarre, Allemagne
+2 SOUR @SHZ348@
+2 SOUR @SHZ349@
+2 SOUR @SHZ174@
+1 DEAT
+2 DATE 30 APR 1799
+2 SOUR @SHZ348@
+2 SOUR @SHZ349@
+2 SOUR @SHZ174@
+1 FAMC @F348@
+2 STAT challenged
+1 FAMS @F174@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le mariage à Kölln fait de lui et de Maria Elisabeth les grands-parents possibles de Katharina Elisabeth.
+1 SOUR @SHZ348@
+1 SOUR @SHZ349@
+1 SOUR @SHZ174@
+0 @I349@ INDI
+1 NAME Maria Elisabeth /KREBS/
+2 GIVN Maria Elisabeth
+2 SURN KREBS
+1 SEX F
+1 BIRT
+2 DATE 5 SEP 1748
+2 PLAC Güchenbach, Sarre, Allemagne
+2 SOUR @SKG40@
+2 SOUR @SKG41@
+2 SOUR @SHZ349@
+2 SOUR @SHZ348@
+2 SOUR @SHZ174@
+1 DEAT
+2 DATE 14 DEC 1800
+2 SOUR @SKG40@
+2 SOUR @SKG41@
+2 SOUR @SHZ349@
+2 SOUR @SHZ348@
+2 SOUR @SHZ174@
+1 FAMC @F349@
+2 STAT challenged
+1 FAMS @F174@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le fils Georg Friedrich est baptisé l’année suivant le mariage.
+1 SOUR @SKG40@
+1 SOUR @SKG41@
+1 SOUR @SHZ349@
+1 SOUR @SHZ348@
+1 SOUR @SHZ174@
+0 @I350@ INDI
+1 NAME Johann Friedrich /KLAS/
+2 GIVN Johann Friedrich
+2 SURN KLAS
+1 SEX M
+1 BIRT
+2 DATE 1736
+2 PLAC Engelfangen, Sarre, Allemagne
+2 SOUR @SKG41@
+2 SOUR @SKG39@
+1 DEAT
+2 DATE 25 DEC 1787
+2 SOUR @SKG41@
+2 SOUR @SKG39@
+1 FAMC @F350@
+2 STAT challenged
+1 FAMS @F175@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Piste proposée par Grathwohl à partir de FamilySearch. Filiation et dates à vérifier sur un registre.
+1 SOUR @SKG41@
+1 SOUR @SKG39@
+0 @I351@ INDI
+1 NAME Katharina Margaretha /HUPPERT/
+2 GIVN Katharina Margaretha
+2 SURN HUPPERT
+1 SEX F
+1 BIRT
+2 DATE 1739
+2 PLAC Hilschbach, Sarre, Allemagne
+2 SOUR @SKG39@
+1 DEAT
+2 DATE 8 APR 1820
+2 SOUR @SKG39@
+1 FAMS @F175@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Piste proposée par Grathwohl à partir de FamilySearch. Filiation et dates à vérifier sur un registre.
+1 SOUR @SKG39@
 0 @I352@ INDI
 1 NAME Jean /KUPPER/
 2 GIVN Jean
@@ -5644,6 +6231,54 @@
 1 SOUR @STJ672@
 1 SOUR @SSB1@
 1 SOUR @SSB2@
+0 @I674@ INDI
+1 NAME Johann Peter /EVERHARD/
+2 GIVN Johann Peter
+2 SURN EVERHARD
+1 SEX M
+1 BIRT
+2 DATE 30 JUN 1697
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG30@
+2 SOUR @SKG31@
+2 SOUR @SKG32@
+1 DEAT
+2 DATE 6 MAY 1771
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG30@
+2 SOUR @SKG31@
+2 SOUR @SKG32@
+1 FAMS @F337@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La graphie Eberhard apparaît dans le relevé de sa fille.
+1 SOUR @SKG30@
+1 SOUR @SKG31@
+1 SOUR @SKG32@
+0 @I675@ INDI
+1 NAME Anna Katharina /KARRENBAUER/
+2 GIVN Anna Katharina
+2 SURN KARRENBAUER
+1 SEX F
+1 BIRT
+2 DATE 24 JUN 1700
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG30@
+2 SOUR @SKG31@
+2 SOUR @SKG32@
+1 DEAT
+2 DATE 28 SEP 1771
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG30@
+2 SOUR @SKG31@
+2 SOUR @SKG32@
+1 FAMS @F337@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le décès est situé la même année que celui de Johann Peter.
+1 SOUR @SKG30@
+1 SOUR @SKG31@
+1 SOUR @SKG32@
 0 @I676@ INDI
 1 NAME Johannes /MANG/
 2 GIVN Johannes
@@ -5661,6 +6296,9 @@
 2 SOUR @STJ338@
 1 OCCU Cultivateur
 2 SOUR @STJ676@
+1 OCCU Cultivateur
+2 SOUR @STJ676@
+2 SOUR @STJ338@
 1 FAMC @F676@
 2 STAT challenged
 1 FAMS @F338@
@@ -5677,18 +6315,512 @@
 1 BIRT
 2 DATE 13 FEB 1712
 2 PLAC Schaffhausen, Sarre, Allemagne
+2 SOUR @SKG36@
+2 SOUR @SKG37@
+2 SOUR @SKG38@
+2 SOUR @STJ1354@
+2 SOUR @STJ1355@
 2 SOUR @STJ677@
 2 SOUR @STJ676@
 1 DEAT
 2 DATE ABT 1750
+2 SOUR @SKG36@
+2 SOUR @SKG37@
+2 SOUR @SKG38@
+2 SOUR @STJ1354@
+2 SOUR @STJ1355@
 2 SOUR @STJ677@
 2 SOUR @STJ676@
+1 FAMC @F677@
+2 STAT challenged
 1 FAMS @F338@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Elle épouse Johannes à Wadgassen en juillet 1737 selon Jacobs.
+1 SOUR @SKG36@
+1 SOUR @SKG37@
+1 SOUR @SKG38@
+1 SOUR @STJ1354@
+1 SOUR @STJ1355@
 1 SOUR @STJ677@
 1 SOUR @STJ676@
+0 @I678@ INDI
+1 NAME Paul /BURG/
+2 GIVN Paul
+2 SURN BURG
+1 SEX M
+1 BIRT
+2 DATE 10 MAY 1695
+2 PLAC Fürstenhausen, Sarre, Allemagne
+2 SOUR @SKG33@
+2 SOUR @SKG34@
+2 SOUR @SKG35@
+1 FAMS @F339@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de la mariée de Wadgassen selon les relevés.
+1 SOUR @SKG33@
+1 SOUR @SKG34@
+1 SOUR @SKG35@
+0 @I679@ INDI
+1 NAME Anna /MEYER/
+2 GIVN Anna
+2 SURN MEYER
+1 SEX F
+1 BIRT
+2 DATE 8 NOV 1705
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG33@
+2 SOUR @SKG34@
+2 SOUR @SKG35@
+1 DEAT
+2 DATE 7 DEC 1791
+2 PLAC Fürstenhausen, Sarre, Allemagne
+2 SOUR @SKG33@
+2 SOUR @SKG34@
+2 SOUR @SKG35@
+1 FAMS @F339@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les relevés situent sa naissance à Völklingen et son décès à Fürstenhausen.
+1 SOUR @SKG33@
+1 SOUR @SKG34@
+1 SOUR @SKG35@
+0 @I684@ INDI
+1 NAME Johann /HAEN/
+2 GIVN Johann
+2 SURN HAEN
+1 SEX M
+1 BIRT
+2 DATE ABT 1727
+2 PLAC Wuschweiler, Sarre, Allemagne
+2 SOUR @SKG21@
+2 SOUR @SKG22@
+2 SOUR @SKG19@
+1 DEAT
+2 DATE 11 FEB 1787
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SKG21@
+2 SOUR @SKG22@
+2 SOUR @SKG19@
+1 FAMS @F342@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Relevés de Lisdorf et de Wadgassen cités par Grathwohl.
+1 SOUR @SKG21@
+1 SOUR @SKG22@
+1 SOUR @SKG19@
+0 @I685@ INDI
+1 NAME Maria /SCHMITT/
+2 GIVN Maria
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 DATE 11 FEB 1734
+2 SOUR @SKG22@
+2 SOUR @SKG21@
+2 SOUR @SKG19@
+1 DEAT
+2 DATE 14 OCT 1765
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SKG22@
+2 SOUR @SKG21@
+2 SOUR @SKG19@
+1 FAMS @F342@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mariage en janvier 1755, naissance du fils en décembre.
+1 SOUR @SKG22@
+1 SOUR @SKG21@
+1 SOUR @SKG19@
+0 @I686@ INDI
+1 NAME Johann /THIEL/
+2 GIVN Johann
+2 SURN THIEL
+1 SEX M
+1 FAMS @F343@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père proposé pour Margarethe selon la reconstitution de Wadgassen.
+1 SOUR @SKG23@
+1 SOUR @SKG24@
+1 SOUR @SKG20@
+0 @I687@ INDI
+1 NAME Eva /FRITZ/
+2 GIVN Eva
+2 SURN FRITZ
+1 SEX F
+1 BIRT
+2 DATE ABT 1715
+2 PLAC Mettlach, Sarre, Allemagne
+2 SOUR @SKG24@
+2 SOUR @SKG23@
+2 SOUR @SKG20@
+1 DEAT
+2 DATE 11 FEB 1790
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG24@
+2 SOUR @SKG23@
+2 SOUR @SKG20@
+1 FAMS @F343@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La notice de Wadgassen la donne comme mère de Margarethe.
+1 SOUR @SKG24@
+1 SOUR @SKG23@
+1 SOUR @SKG20@
+0 @I688@ INDI
+1 NAME Johann Nikolaus /FORSTER/
+2 GIVN Johann Nikolaus
+2 SURN FORSTER
+1 SEX M
+1 BIRT
+2 DATE 1705
+2 PLAC Welschbach, Sarre, Allemagne
+2 SOUR @SSF7@
+1 DEAT
+2 DATE 16 MAR 1772
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF7@
+1 OCCU Cultivateur et fermier
+2 SOUR @SSF7@
+1 FAMC @F688@
+2 STAT challenged
+1 FAMS @F344@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Après la mort de Christina, il aurait épousé Anna Magdalena Göttel à Homburg en 1759.
+1 SOUR @SSF7@
+0 @I689@ INDI
+1 NAME Christina Elisabetha /WINTER/
+2 GIVN Christina Elisabetha
+2 SURN WINTER
+1 SEX F
+1 BIRT
+2 DATE 1710
+2 SOUR @SSF7@
+1 DEAT
+2 DATE 20 APR 1739
+2 SOUR @SSF7@
+1 FAMC @F689@
+2 STAT challenged
+1 FAMS @F344@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé du mariage de Homburg rattache Christina à la famille Winter d’Ottweiler.
+1 SOUR @SSF7@
+0 @I690@ INDI
+1 NAME Johann Sebastian /BÜCH/
+2 GIVN Johann Sebastian
+2 SURN BÜCH
+1 SEX M
+1 BIRT
+2 DATE ABT 1705
+2 SOUR @SSF9@
+2 SOUR @SSF10@
+2 SOUR @SSF8@
+1 FAMC @F690@
+2 STAT challenged
+1 FAMS @F345@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Son père porte les mêmes prénoms. La naissance est estimée.
+1 SOUR @SSF9@
+1 SOUR @SSF10@
+1 SOUR @SSF8@
+0 @I691@ INDI
+1 NAME Maria Johannetta /KURTZ/
+2 GIVN Maria Johannetta
+2 SURN KURTZ
+1 SEX F
+1 BIRT
+2 DATE 25 MAY 1710
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG26@
+2 SOUR @SKG6@
+2 SOUR @SSF9@
+2 SOUR @SSF15@
+2 SOUR @SSF16@
+1 DEAT
+2 DATE 13 DEC 1779
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG26@
+2 SOUR @SKG6@
+2 SOUR @SSF9@
+2 SOUR @SSF15@
+2 SOUR @SSF16@
+1 FAMC @F691@
+2 STAT challenged
+1 FAMS @F345@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Fille du maître tailleur de Völklingen. On rejoint ses parents en passant aussi par son frère Johann Sebastian.
+1 SOUR @SKG26@
+1 SOUR @SKG6@
+1 SOUR @SSF9@
+1 SOUR @SSF15@
+1 SOUR @SSF16@
+0 @I692@ INDI
+1 NAME Johann Sebastian /KURTZ/
+2 GIVN Johann Sebastian
+2 SURN KURTZ
+1 SEX M
+1 BIRT
+2 DATE 22 JAN 1713
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG4@
+2 SOUR @SKG6@
+2 SOUR @SSF12@
+2 SOUR @SSF15@
+2 SOUR @SSF26@
+2 SOUR @SSF9@
+1 DEAT
+2 DATE 24 SEP 1792
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG4@
+2 SOUR @SKG6@
+2 SOUR @SSF12@
+2 SOUR @SSF15@
+2 SOUR @SSF26@
+2 SOUR @SSF9@
+1 FAMC @F691@
+2 STAT challenged
+1 FAMS @F346@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le livre de famille le donne pour frère de Maria Johannetta et d’Anna Margaretha. Il se marie le même jour que cette dernière.
+1 SOUR @SKG4@
+1 SOUR @SKG6@
+1 SOUR @SSF12@
+1 SOUR @SSF15@
+1 SOUR @SSF26@
+1 SOUR @SSF9@
+0 @I693@ INDI
+1 NAME Anna Elisabeth /HUBIG/
+2 GIVN Anna Elisabeth
+2 SURN HUBIG
+1 SEX F
+1 BIRT
+2 DATE 15 FEB 1720
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG4@
+2 SOUR @SKG6@
+2 SOUR @SSF14@
+2 SOUR @SSF12@
+2 SOUR @SSF13@
+2 SOUR @SSF20@
+2 SOUR @SSF21@
+1 DEAT
+2 DATE 16 MAR 1776
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG4@
+2 SOUR @SKG6@
+2 SOUR @SSF14@
+2 SOUR @SSF12@
+2 SOUR @SSF13@
+2 SOUR @SSF20@
+2 SOUR @SSF21@
+1 BAPM
+2 DATE 18 FEB 1720
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+1 FAMC @F693@
+2 STAT challenged
+1 FAMS @F346@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Baptisée le 18 février 1720. Ne pas la confondre avec son homonyme née en 1743.
+1 SOUR @SKG4@
+1 SOUR @SKG6@
+1 SOUR @SSF14@
+1 SOUR @SSF12@
+1 SOUR @SSF13@
+1 SOUR @SSF20@
+1 SOUR @SSF21@
+0 @I694@ INDI
+1 NAME Johann Nicolaus /RUPPRECHT/
+2 GIVN Johann Nicolaus
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 16 DEC 1725
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG29@
+2 SOUR @SKG28@
+2 SOUR @SKG5@
+2 SOUR @SKG6@
+1 DEAT
+2 DATE 22 NOV 1776
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG29@
+2 SOUR @SKG28@
+2 SOUR @SKG5@
+2 SOUR @SKG6@
+1 FAMS @F347@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les parents de Catharina Margaretha sont ceux proposés par Grathwohl.
+1 SOUR @SKG29@
+1 SOUR @SKG28@
+1 SOUR @SKG5@
+1 SOUR @SKG6@
+0 @I695@ INDI
+1 NAME Maria Catharina /KLICKER/
+2 GIVN Maria Catharina
+2 SURN KLICKER
+1 SEX F
+1 BIRT
+2 DATE 15 OCT 1728
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG28@
+2 SOUR @SKG27@
+2 SOUR @SKG29@
+2 SOUR @SKG5@
+2 SOUR @SKG6@
+1 DEAT
+2 DATE 24 OCT 1753
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG28@
+2 SOUR @SKG27@
+2 SOUR @SKG29@
+2 SOUR @SKG5@
+2 SOUR @SKG6@
+1 FAMC @F695@
+2 STAT challenged
+1 FAMS @F347@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Elle serait morte l’année suivant la naissance de sa fille.
+1 SOUR @SKG28@
+1 SOUR @SKG27@
+1 SOUR @SKG29@
+1 SOUR @SKG5@
+1 SOUR @SKG6@
+0 @I696@ INDI
+1 NAME Johann Dietrich /HUPPERT/
+2 GIVN Johann Dietrich
+2 SURN HUPPERT
+1 SEX M
+1 BIRT
+2 DATE 1697
+2 PLAC Dilsburg, Sarre, Allemagne
+2 SOUR @SHZ696@
+2 SOUR @SHZ697@
+2 SOUR @SHZ348@
+1 DEAT
+2 DATE 1771
+2 PLAC Güchenbach, Sarre, Allemagne
+2 SOUR @SHZ696@
+2 SOUR @SHZ697@
+2 SOUR @SHZ348@
+1 BAPM
+2 DATE 28 OCT 1697
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SHZ696@
+1 BURI
+2 DATE 29 NOV 1771
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SHZ696@
+1 FAMS @F348@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Baptisé le 28 octobre 1697, inhumé le 29 novembre 1771 à Kölln.
+1 SOUR @SHZ696@
+1 SOUR @SHZ697@
+1 SOUR @SHZ348@
+0 @I697@ INDI
+1 NAME Anna Katharina /SCHMIDT/
+2 GIVN Anna Katharina
+2 SURN SCHMIDT
+1 SEX F
+1 BIRT
+2 DATE 1692
+2 PLAC Dilsburg, Sarre, Allemagne
+2 SOUR @SHZ697@
+2 SOUR @SHZ696@
+2 SOUR @SHZ348@
+1 DEAT
+2 DATE 1769
+2 PLAC Güchenbach, Sarre, Allemagne
+2 SOUR @SHZ697@
+2 SOUR @SHZ696@
+2 SOUR @SHZ348@
+1 BAPM
+2 DATE 18 APR 1692
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SHZ697@
+1 BURI
+2 DATE 5 APR 1769
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SHZ697@
+1 FAMS @F348@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Baptisée le 18 avril 1692 et inhumée le 5 avril 1769 à Kölln.
+1 SOUR @SHZ697@
+1 SOUR @SHZ696@
+1 SOUR @SHZ348@
+0 @I698@ INDI
+1 NAME Johann Friedrich /KREBS/
+2 GIVN Johann Friedrich
+2 SURN KREBS
+1 SEX M
+1 BIRT
+2 DATE 1717
+2 PLAC Güchenbach, Sarre, Allemagne
+2 SOUR @SKG40@
+1 DEAT
+2 DATE 1773
+2 PLAC Güchenbach, Sarre, Allemagne
+2 SOUR @SKG40@
+1 FAMS @F349@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Piste proposée par Grathwohl à partir de FamilySearch. Filiation et dates à vérifier sur un registre.
+1 SOUR @SKG40@
+0 @I699@ INDI
+1 NAME Anna Maria /KLAS/
+2 GIVN Anna Maria
+2 SURN KLAS
+1 SEX F
+1 BIRT
+2 DATE ABT 1723
+2 PLAC Engelfangen, Sarre, Allemagne
+2 SOUR @SKG41@
+2 SOUR @SKG40@
+1 DEAT
+2 DATE 21 FEB 1779
+2 PLAC Güchenbach, Sarre, Allemagne
+2 SOUR @SKG41@
+2 SOUR @SKG40@
+1 FAMC @F350@
+2 STAT challenged
+1 FAMS @F349@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Piste proposée par Grathwohl à partir de FamilySearch. Filiation et dates à vérifier sur un registre.
+1 SOUR @SKG41@
+1 SOUR @SKG40@
+0 @I700@ INDI
+1 NAME Hans Matthias /KLÄS/
+2 GIVN Hans Matthias
+2 SURN KLÄS
+1 SEX M
+1 FAMS @F350@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Piste proposée par Grathwohl à partir de FamilySearch. Filiation et dates à vérifier sur un registre.
+1 SOUR @SKG41@
+0 @I701@ INDI
+1 NAME Margaretha Elisabeth /KRÄMER/
+2 GIVN Margaretha Elisabeth
+2 SURN KRÄMER
+1 SEX F
+1 FAMS @F350@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Piste proposée par Grathwohl à partir de FamilySearch. Filiation et dates à vérifier sur un registre.
+1 SOUR @SKG41@
 0 @I704@ INDI
 1 NAME Jean Adam /KUPPER/
 2 GIVN Jean Adam
@@ -5776,21 +6908,23 @@
 2 GIVN Nicolas
 2 SURN HUTH
 1 SEX M
-1 BIRT
-2 DATE 22 MAY 1710
-2 PLAC Epping
-2 SOUR @SHB708@
 1 DEAT
 2 DATE 2 APR 1762
 2 PLAC Epping
 2 SOUR @SHB708@
+1 BAPM
+2 DATE 22 MAY 1710
+2 PLAC Epping
+2 SOUR @SVH7@
 1 OCCU Laboureur
 2 PLAC Epping
 2 SOUR @SVH1@
 1 FAMC @F708@
 1 FAMS @F354@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Ses parents figurent dans son acte de mariage à Volmunster. Les dates de naissance et de décès sont celles du relevé de Hubert Betting.
+1 NOTE Le baptême n° 646 à Volmunster nomme ses parents Jean Michel et Marie Catherine. La famille habite à Epping.
+1 SOUR @SVH7@
+1 SOUR @SVH10@
 1 SOUR @SVH5@
 1 SOUR @SVH3@
 1 SOUR @SVH1@
@@ -5803,17 +6937,21 @@
 2 GIVN Marie Madeleine
 2 SURN HOULARD
 1 SEX F
-1 BIRT
-2 DATE 10 MAY 1714
-2 PLAC Epping
-2 SOUR @SHB709@
 1 DEAT
 2 DATE 10 MAR 1762
 2 SOUR @SHB709@
+1 BAPM
+2 DATE 17 MAY 1714
+2 PLAC Epping
+2 SOUR @SVH8@
 1 FAMC @F709@
 1 FAMS @F354@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Ses parents figurent dans son acte de mariage à Volmunster. Les dates de naissance et de décès sont celles du relevé de Hubert Betting.
+1 NOTE Deux Marie Madeleine se suivent dans le registre. Seule la seconde, baptisée le 17 mai 1714, est fille de Nicolas Hullard et Marie Élisabeth Meyer. Le 10 mai correspond au baptême précédent.
+1 SOUR @SVH12@
+1 SOUR @SVH8@
+1 SOUR @SVH13@
+1 SOUR @SVH9@
 1 SOUR @SVH5@
 1 SOUR @SVH3@
 1 SOUR @SVH1@
@@ -5826,14 +6964,14 @@
 2 GIVN Nicolas
 2 SURN PERSEM
 1 SEX M
-1 BIRT
-2 DATE 19 JUN 1710
-2 PLAC Ormersviller
-2 SOUR @SHB710@
 1 DEAT
 2 DATE 14 SEP 1763
 2 PLAC Ormersviller
 2 SOUR @SHB710@
+1 BAPM
+2 DATE 9 JUN 1710
+2 PLAC Ormersviller
+2 SOUR @SVH7@
 1 OCCU Laboureur
 2 PLAC Ormersviller
 2 SOUR @SVH1@
@@ -5842,7 +6980,10 @@
 1 FAMC @F710@
 1 FAMS @F355@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Déjà décédé au mariage de sa fille en 1763, il y est dit laboureur. Le relevé de Hubert Betting mentionne le métier de cordonnier.
+1 NOTE Déjà décédé au mariage de sa fille en 1763, il y est dit laboureur. Le relevé de Hubert Betting mentionne le métier de cordonnier. Le baptême n° 647 se lit probablement le 9 juin. Le relevé propose le 19. La naissance exacte re
+2 CONC ste à déterminer.
+1 SOUR @SVH7@
+1 SOUR @SVH11@
 1 SOUR @SVH6@
 1 SOUR @SVH4@
 1 SOUR @SVH1@
@@ -5855,18 +6996,19 @@
 2 GIVN Anne Odile
 2 SURN KLEIN
 1 SEX F
-1 BIRT
-2 DATE 10 MAR 1707
-2 PLAC Ormersviller
-2 SOUR @SHB711@
 1 DEAT
 2 DATE 10 FEB 1755
 2 PLAC Ormersviller
 2 SOUR @SHB711@
+1 BAPM
+2 DATE MAR 1707
+2 PLAC Ormersviller
+2 SOUR @SVH15@
 1 FAMC @F711@
 1 FAMS @F355@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Ses parents figurent dans son acte de mariage à Volmunster. Les dates de naissance et de décès sont celles du relevé de Hubert Betting.
+1 NOTE Le registre nomme Jean Pierre Klein et Agnès comme parents. Le 10 mars proposé par Betting s’insère entre le 6 et le 13 mars, mais le jour est difficile à lire.
+1 SOUR @SVH15@
 1 SOUR @SVH6@
 1 SOUR @SVH4@
 1 SOUR @SVH1@
@@ -7273,6 +8415,9 @@
 2 SOUR @STJ676@
 1 OCCU Cultivateur
 2 SOUR @STJ1352@
+1 OCCU Cultivateur
+2 SOUR @STJ1352@
+2 SOUR @STJ676@
 1 FAMC @F1352@
 2 STAT challenged
 1 FAMS @F676@
@@ -7296,12 +8441,367 @@
 2 PLAC Schaffhausen, Sarre, Allemagne
 2 SOUR @STJ1353@
 2 SOUR @STJ1352@
+1 FAMC @F1353@
+2 STAT challenged
 1 FAMS @F676@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le relevé situe la naissance à Hostenbach.
 1 SOUR @STJ1353@
 1 SOUR @STJ1352@
+0 @I1354@ INDI
+1 NAME Peter /FISCHER/
+2 GIVN Peter
+2 SURN FISCHER
+1 SEX M
+1 BIRT
+2 DATE ABT 1685
+2 SOUR @SKG37@
+2 SOUR @SKG38@
+2 SOUR @STJ1354@
+2 SOUR @STJ677@
+2 SOUR @STJ2708@
+1 DEAT
+2 DATE 27 FEB 1746
+2 PLAC Schaffhausen, Sarre, Allemagne
+2 SOUR @SKG37@
+2 SOUR @SKG38@
+2 SOUR @STJ1354@
+2 SOUR @STJ677@
+2 SOUR @STJ2708@
+1 FAMC @F1354@
+2 STAT challenged
+1 FAMS @F677@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de la mariée de Wadgassen en 1737 selon Jacobs.
+1 SOUR @SKG37@
+1 SOUR @SKG38@
+1 SOUR @STJ1354@
+1 SOUR @STJ677@
+1 SOUR @STJ2708@
+0 @I1355@ INDI
+1 NAME Catherine Elisabeth /KIRCH/
+2 GIVN Catherine Elisabeth
+2 SURN KIRCH
+1 SEX F
+1 BIRT
+2 DATE ABT 1687
+2 PLAC Pellingen, Allemagne
+2 SOUR @SKG37@
+2 SOUR @SKG38@
+2 SOUR @STJ1355@
+2 SOUR @STJ677@
+2 SOUR @STJ2710@
+1 DEAT
+2 DATE 20 APR 1750
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG37@
+2 SOUR @SKG38@
+2 SOUR @STJ1355@
+2 SOUR @STJ677@
+2 SOUR @STJ2710@
+1 FAMC @F1355@
+2 STAT challenged
+1 FAMS @F677@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Aussi Kirchen. Le lieu de naissance proposé est Pellingen.
+1 SOUR @SKG37@
+1 SOUR @SKG38@
+1 SOUR @STJ1355@
+1 SOUR @STJ677@
+1 SOUR @STJ2710@
+0 @I1376@ INDI
+1 NAME Lorentz /FORSTER/
+2 GIVN Lorentz
+2 SURN FORSTER
+1 SEX M
+1 BIRT
+2 DATE 1667
+2 PLAC Beeden, Sarre, Allemagne
+2 SOUR @SSF7@
+1 DEAT
+2 DATE 9 MAY 1752
+2 PLAC Beeden, Sarre, Allemagne
+2 SOUR @SSF7@
+1 FAMS @F688@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La date de 1667 précède le mariage des parents présumés en 1672. Cette génération supplémentaire reste à contrôler.
+1 SOUR @SSF7@
+0 @I1377@ INDI
+1 NAME Sidonia
+2 GIVN Sidonia
+1 SEX F
+1 BIRT
+2 DATE 1685
+2 PLAC Homburg, Sarre, Allemagne
+2 SOUR @SSF7@
+1 DEAT
+2 DATE 8 OCT 1750
+2 PLAC Beeden, Sarre, Allemagne
+2 SOUR @SSF7@
+1 FAMS @F688@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La forme Forsterin ne suffit pas à établir le nom de naissance.
+1 SOUR @SSF7@
+0 @I1378@ INDI
+1 NAME Johann Jacob /WINTER/
+2 GIVN Johann Jacob
+2 SURN WINTER
+1 SEX M
+1 BIRT
+2 DATE 1680
+2 PLAC Ottweiler, Sarre, Allemagne
+2 SOUR @SSF7@
+1 FAMS @F689@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Christina selon le livre Forster.
+1 SOUR @SSF7@
+0 @I1379@ INDI
+1 NAME Anna Maria
+2 GIVN Anna Maria
+1 SEX F
+1 BIRT
+2 DATE 1685
+2 PLAC Ottweiler, Sarre, Allemagne
+2 SOUR @SSF7@
+1 FAMS @F689@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Dite Winterin. Son nom de naissance reste à déterminer.
+1 SOUR @SSF7@
+0 @I1380@ INDI
+1 NAME Johann Sebastian /BÜCH/
+2 GIVN Johann Sebastian
+2 SURN BÜCH
+1 SEX M
+1 BIRT
+2 DATE 1676
+2 SOUR @SSF10@
+2 SOUR @SSF11@
+1 DEAT
+2 DATE 8 JUN 1757
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF10@
+2 SOUR @SSF11@
+1 FAMC @F1380@
+2 STAT challenged
+1 FAMS @F690@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Son père Matthias aurait exercé la fonction de Meyer.
+1 SOUR @SSF10@
+1 SOUR @SSF11@
+0 @I1381@ INDI
+1 NAME Margaretha /RINK/
+2 GIVN Margaretha
+2 SURN RINK
+1 SEX F
+1 BIRT
+2 DATE ABT 1670
+2 SOUR @SSF10@
+1 FAMS @F690@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Écrite Rink’in dans la reconstitution de la famille.
+1 SOUR @SSF10@
+0 @I1382@ INDI
+1 NAME Johann Sebastian /KURTZ/
+2 GIVN Johann Sebastian
+2 SURN KURTZ
+1 SEX M
+1 BIRT
+2 DATE ABT 1678
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF15@
+2 SOUR @SKG26@
+2 SOUR @SKG27@
+2 SOUR @SKG28@
+2 SOUR @SSF16@
+2 SOUR @SSF9@
+2 SOUR @SSF12@
+1 DEAT
+2 DATE 30 DEC 1739
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF15@
+2 SOUR @SKG26@
+2 SOUR @SKG27@
+2 SOUR @SKG28@
+2 SOUR @SSF16@
+2 SOUR @SSF9@
+2 SOUR @SSF12@
+1 OCCU Maître tailleur
+2 SOUR @SSF15@
+2 SOUR @SKG26@
+2 SOUR @SKG27@
+2 SOUR @SKG28@
+2 SOUR @SSF16@
+2 SOUR @SSF9@
+2 SOUR @SSF12@
+1 FAMC @F1382@
+2 STAT challenged
+1 FAMS @F691@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les relevés situent sa naissance en 1678 ou 1679. Trois de ses enfants apparaissent dans cette ascendance, Anna Elisabeth, Maria Johannetta et Johann Sebastian.
+1 SOUR @SSF15@
+1 SOUR @SKG26@
+1 SOUR @SKG27@
+1 SOUR @SKG28@
+1 SOUR @SSF16@
+1 SOUR @SSF9@
+1 SOUR @SSF12@
+0 @I1383@ INDI
+1 NAME Anna Agnes /REPPERT/
+2 GIVN Anna Agnes
+2 SURN REPPERT
+1 SEX F
+1 BIRT
+2 DATE 21 OCT 1680
+2 PLAC Klarenthal, Sarre, Allemagne
+2 SOUR @SKG26@
+2 SOUR @SKG27@
+2 SOUR @SKG28@
+2 SOUR @SSF15@
+2 SOUR @SSF16@
+2 SOUR @SSF28@
+2 SOUR @SSF9@
+2 SOUR @SSF12@
+1 DEAT
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG26@
+2 SOUR @SKG27@
+2 SOUR @SKG28@
+2 SOUR @SSF15@
+2 SOUR @SSF16@
+2 SOUR @SSF28@
+2 SOUR @SSF9@
+2 SOUR @SSF12@
+1 FAMC @F1383@
+2 STAT challenged
+1 FAMS @F691@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Également appelée Anna Angelika. La date de décès du 16 avril 1734 chez les généalogistes diverge de l’année 1735 donnée par H. Laufer.
+1 SOUR @SKG26@
+1 SOUR @SKG27@
+1 SOUR @SKG28@
+1 SOUR @SSF15@
+1 SOUR @SSF16@
+1 SOUR @SSF28@
+1 SOUR @SSF9@
+1 SOUR @SSF12@
+0 @I1386@ INDI
+1 NAME Johann Theobald /HUBIG/
+2 GIVN Johann Theobald
+2 SURN HUBIG
+1 SEX M
+1 BIRT
+2 DATE ABT 1686
+2 PLAC Niedersalbach, Sarre, Allemagne
+2 SOUR @SSF20@
+2 SOUR @SSF14@
+2 SOUR @SSF12@
+2 SOUR @SSF22@
+2 SOUR @SSF23@
+1 DEAT
+2 DATE 9 JAN 1738
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF20@
+2 SOUR @SSF14@
+2 SOUR @SSF12@
+2 SOUR @SSF22@
+2 SOUR @SSF23@
+1 OCCU Tisserand de lin
+2 SOUR @SSF20@
+2 SOUR @SSF14@
+2 SOUR @SSF12@
+2 SOUR @SSF22@
+2 SOUR @SSF23@
+1 FAMC @F1386@
+2 STAT challenged
+1 FAMS @F693@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé de Völklingen lui attribue aussi des fonctions au sein de la paroisse.
+1 SOUR @SSF20@
+1 SOUR @SSF14@
+1 SOUR @SSF12@
+1 SOUR @SSF22@
+1 SOUR @SSF23@
+0 @I1387@ INDI
+1 NAME Maria Catharina /LÜTZENBURGER/
+2 GIVN Maria Catharina
+2 SURN LÜTZENBURGER
+1 SEX F
+1 BIRT
+2 DATE ABT 1689
+2 PLAC Fürstenhausen, Sarre, Allemagne
+2 SOUR @SSF21@
+2 SOUR @SSF12@
+2 SOUR @SSF24@
+2 SOUR @SSF25@
+1 DEAT
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF21@
+2 SOUR @SSF12@
+2 SOUR @SSF24@
+2 SOUR @SSF25@
+1 FAMC @F1387@
+2 STAT challenged
+1 FAMS @F693@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les relevés situent le décès à Völklingen le 20 juin, en 1762 ou en 1763.
+1 SOUR @SSF21@
+1 SOUR @SSF12@
+1 SOUR @SSF24@
+1 SOUR @SSF25@
+0 @I1390@ INDI
+1 NAME Johann Andreas /KLICKER/
+2 GIVN Johann Andreas
+2 SURN KLICKER
+1 SEX M
+1 DEAT
+2 DATE 1778
+2 SOUR @SKG27@
+2 SOUR @SKG28@
+1 FAMS @F695@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Son mariage et sa fille sont donnés dans les relevés de Grathwohl.
+1 SOUR @SKG27@
+1 SOUR @SKG28@
+0 @I1391@ INDI
+1 NAME Anna Elisabeth /KURTZ/
+2 GIVN Anna Elisabeth
+2 SURN KURTZ
+1 SEX F
+1 BIRT
+2 DATE 12 NOV 1707
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG27@
+2 SOUR @SKG28@
+2 SOUR @SSF15@
+1 DEAT
+2 DATE 2 JAN 1785
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG27@
+2 SOUR @SKG28@
+2 SOUR @SSF15@
+1 FAMC @F691@
+2 STAT challenged
+1 FAMS @F695@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’aînée des trois enfants qui conduisent au même maître tailleur et à la même fille de verrier. Ce troisième chemin passe par sa fille Maria Catharina Klicker.
+1 SOUR @SKG27@
+1 SOUR @SKG28@
+1 SOUR @SSF15@
 0 @I1412@ INDI
 1 NAME Jean Jacques /SEGETZER/
 2 GIVN Jean Jacques
@@ -7378,7 +8878,8 @@
 1 FAMS @F708@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Fils de feu Georges Huth et de Catherine selon le mariage du 23 novembre 1706. Le patronyme Schneider vient du relevé de Hubert Betting.
+1 SOUR @SVH10@
 1 SOUR @SVH5@
 1 SOUR @SHB1416@
 1 SOUR @SHB708@
@@ -7402,7 +8903,8 @@
 1 FAMS @F708@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Fille de Jean Nicolas Leibham et d’Anne Marie selon le mariage de 1706. Le nom Schwartz reste à confirmer.
+1 SOUR @SVH10@
 1 SOUR @SVH5@
 1 SOUR @SHB1417@
 1 SOUR @SHB708@
@@ -7426,7 +8928,12 @@
 1 FAMS @F709@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Le mariage le nomme Nicolas Hullard, fils de Jean et Marie, d’Epping. Le second prénom Jean et le nom de naissance de sa mère proviennent de la généalogie de Hubert Betting.
+1 SOUR @SVH14@
+1 SOUR @SVH12@
+1 SOUR @SVH13@
+1 SOUR @SVH8@
+1 SOUR @SVH9@
 1 SOUR @SVH5@
 1 SOUR @SHB1418@
 1 SOUR @SHB709@
@@ -7437,20 +8944,31 @@
 2 GIVN Marie Élisabeth
 2 SURN MEYER
 1 SEX F
-1 BIRT
-2 DATE 25 NOV 1688
-2 PLAC Eschviller (Volmunster)
-2 SOUR @SHB1419@
 1 DEAT
 2 DATE 23 DEC 1737
 2 PLAC Epping
 2 SOUR @SHB1419@
+1 BAPM
+2 DATE 25 NOV 1688
+2 PLAC Eschviller (Volmunster)
+2 SOUR @SVH16@
+1 BURI
+2 DATE 23 DEC 1737
+2 PLAC Volmunster
+2 SOUR @SVH14@
 1 FAMC @F1419@
 2 STAT challenged
 1 FAMS @F709@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Son baptême du 25 novembre 1688 est le dernier acte du cahier d’Eschviller. Son père est Jean Adam Mayer, sa mère Marie. Son parrain est Antoine Mayer. La sépulture de décembre 1737 la dit âgée de 50 ans, un mois après son 49
+2 CONC ᵉ anniversaire.
+1 SOUR @SVH16@
+1 SOUR @SVH12@
+1 SOUR @SVH14@
+1 SOUR @SVH13@
+1 SOUR @SVH8@
+1 SOUR @SVH9@
 1 SOUR @SVH5@
 1 SOUR @SHB1419@
 1 SOUR @SHB709@
@@ -7473,8 +8991,8 @@
 1 FAMS @F710@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Jacques Persem chez Betting, Botzung (Persem) chez Braun Courtot, Berson dans la transcription du mariage. La date et le nom de sa femme permettent de comparer ces trois graphies. Le lieu de naissance reste ouvert, le relevé le dit orig
-2 CONC inaire de Weiskirch.
+1 NOTE En 1706, Jacques est dit originaire de Wittersheim, paroisse de Bebelsheim. Son nom se lit Bersom ou Berson. Le mariage de son fils en 1737 donne Persem. La mère du marié de 1706 est nommée Anne, sans patronyme.
+1 SOUR @SVH11@
 1 SOUR @SVH6@
 1 SOUR @SBK1@
 1 SOUR @SBK2@
@@ -7492,11 +9010,10 @@
 2 PLAC Volmunster
 2 SOUR @SHB1421@
 1 FAMC @F1421@
-2 STAT challenged
 1 FAMS @F710@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Anne dans le relevé du mariage, Catherine dans l’arbre Betting. Les années proposées pour ses parents posent un problème de chronologie. Ne pas s’appuyer sur ces âges pour remonter plus loin.
+1 NOTE Au mariage, les parents de Catherine sont Jean Georges Thomas et Madeleine Sigel. La famille habite à Ormersviller.
+1 SOUR @SVH11@
 1 SOUR @SVH6@
 1 SOUR @SBK1@
 1 SOUR @SHB1421@
@@ -7522,6 +9039,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SVH15@
 1 SOUR @SVH6@
 1 SOUR @SHB1422@
 1 SOUR @SHB711@
@@ -7546,6 +9064,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SVH15@
 1 SOUR @SVH6@
 1 SOUR @SHB1423@
 1 SOUR @SHB711@
@@ -8786,13 +10305,21 @@
 1 SEX F
 1 BIRT
 2 DATE 1661
+2 SOUR @STJ2689@
+2 SOUR @STJ5378@
+2 SOUR @STJ5379@
 2 SOUR @STJ2688@
 2 SOUR @SSB1@
 2 SOUR @SSB2@
+1 FAMC @F2689@
+2 STAT challenged
 1 FAMS @F1344@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le mariage est situé vers 1679, avant 1682 selon Bous.
+1 SOUR @STJ2689@
+1 SOUR @STJ5378@
+1 SOUR @STJ5379@
 1 SOUR @STJ2688@
 1 SOUR @SSB1@
 1 SOUR @SSB2@
@@ -8828,6 +10355,324 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mère de Michael selon le relevé de Jacobs.
 1 SOUR @STJ1352@
+0 @I2706@ INDI
+1 NAME Matthias /KLEIN/
+2 GIVN Matthias
+2 SURN KLEIN
+1 SEX M
+1 BIRT
+2 DATE ABT 1645
+2 SOUR @STJ1353@
+1 FAMS @F1353@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Édouard Jacobs. Les actes paroissiaux restent à consulter.
+1 SOUR @STJ1353@
+0 @I2707@ INDI
+1 NAME Eva
+2 GIVN Eva
+1 SEX F
+1 FAMS @F1353@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Édouard Jacobs. Les actes paroissiaux restent à consulter.
+1 SOUR @STJ1353@
+0 @I2708@ INDI
+1 NAME Joes Petrus /FISCHER/
+2 GIVN Joes Petrus
+2 SURN FISCHER
+1 SEX M
+1 OCCU Chasseur
+2 SOUR @SKG37@
+2 SOUR @STJ2708@
+2 SOUR @STJ1354@
+1 FAMS @F1354@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le chasseur de Schaffhausen serait né vers 1650 chez Jacobs et en 1666 chez Grathwohl. Aucune date n’est retenue.
+1 SOUR @SKG37@
+1 SOUR @STJ2708@
+1 SOUR @STJ1354@
+0 @I2709@ INDI
+1 NAME Maria /KUPFERMULLER/
+2 GIVN Maria
+2 SURN KUPFERMULLER
+1 SEX F
+1 BIRT
+2 DATE ABT 1654
+2 SOUR @STJ2708@
+2 SOUR @STJ1354@
+1 FAMS @F1354@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Édouard Jacobs. Les actes paroissiaux restent à consulter.
+1 SOUR @STJ2708@
+1 SOUR @STJ1354@
+0 @I2710@ INDI
+1 NAME Georg /KIRCH/
+2 GIVN Georg
+2 SURN KIRCH
+1 SEX M
+1 BIRT
+2 DATE BEF 1652
+2 SOUR @STJ2710@
+2 SOUR @STJ1355@
+1 DEAT
+2 DATE 17 MAY 1730
+2 PLAC Bous, Sarre, Allemagne
+2 SOUR @STJ2710@
+2 SOUR @STJ1355@
+1 OCCU Propriétaire
+2 SOUR @STJ2710@
+2 SOUR @STJ1355@
+1 FAMS @F1355@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Édouard Jacobs. Les actes paroissiaux restent à consulter.
+1 SOUR @STJ2710@
+1 SOUR @STJ1355@
+0 @I2711@ INDI
+1 NAME Gertrud /LUXENBURGER/
+2 GIVN Gertrud
+2 SURN LUXENBURGER
+1 SEX F
+1 BIRT
+2 DATE ABT 1640
+2 SOUR @STJ2710@
+2 SOUR @STJ1355@
+1 FAMS @F1355@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Édouard Jacobs. Les actes paroissiaux restent à consulter.
+1 SOUR @STJ2710@
+1 SOUR @STJ1355@
+0 @I2760@ INDI
+1 NAME Matthias /BÜCH/
+2 GIVN Matthias
+2 SURN BÜCH
+1 SEX M
+1 BIRT
+2 DATE 1640
+2 PLAC Rittenhofen, Sarre, Allemagne
+2 SOUR @SSF11@
+2 SOUR @SSF10@
+2 SOUR @SSF14@
+1 DEAT
+2 DATE 15 NOV 1719
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF11@
+2 SOUR @SSF10@
+2 SOUR @SSF14@
+1 OCCU Meyer selon le livre de familles
+2 SOUR @SSF11@
+2 SOUR @SSF10@
+2 SOUR @SSF14@
+1 FAMC @F2760@
+2 STAT challenged
+1 FAMS @F1380@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’union est donnée avant 1664. Une seconde voie pourrait le rattacher à Yvette par les Hubig.
+1 SOUR @SSF11@
+1 SOUR @SSF10@
+1 SOUR @SSF14@
+0 @I2761@ INDI
+1 NAME Anna Eva /SCHWEITZER/
+2 GIVN Anna Eva
+2 SURN SCHWEITZER
+1 SEX F
+1 BIRT
+2 DATE 1641
+2 SOUR @SSF11@
+2 SOUR @SSF10@
+1 DEAT
+2 DATE 1 DEC 1708
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF11@
+2 SOUR @SSF10@
+1 FAMC @F2761@
+2 STAT challenged
+1 FAMS @F1380@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Originaire peut-être de Niedersalbach. La filiation suit le livre Büch.
+1 SOUR @SSF11@
+1 SOUR @SSF10@
+0 @I2764@ INDI
+1 NAME Christoph /KURTZ/
+2 GIVN Christoph
+2 SURN KURTZ
+1 SEX M
+1 BIRT
+2 DATE ABT 1640
+2 PLAC Wehrden, Sarre, Allemagne
+2 SOUR @SSF17@
+2 SOUR @SSF18@
+2 SOUR @SSF15@
+1 DEAT
+2 DATE 1688
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF17@
+2 SOUR @SSF18@
+2 SOUR @SSF15@
+1 FAMS @F1382@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le mariage est situé à Völklingen en 1663.
+1 SOUR @SSF17@
+1 SOUR @SSF18@
+1 SOUR @SSF15@
+0 @I2765@ INDI
+1 NAME Elisabeth /LÜTZENBURGER/
+2 GIVN Elisabeth
+2 SURN LÜTZENBURGER
+1 SEX F
+1 BIRT
+2 DATE 1640
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF18@
+2 SOUR @SSF17@
+2 SOUR @SSF15@
+1 DEAT
+2 DATE 30 APR 1724
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF18@
+2 SOUR @SSF17@
+2 SOUR @SSF15@
+1 FAMS @F1382@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La mère du maître tailleur est citée dans le livre de familles de Völklingen.
+1 SOUR @SSF18@
+1 SOUR @SSF17@
+1 SOUR @SSF15@
+0 @I2766@ INDI
+1 NAME Hans Georg /REPPERT/
+2 GIVN Hans Georg
+2 SURN REPPERT
+1 SEX M
+1 BIRT
+2 DATE 1642
+2 PLAC Rosteig, Bas-Rhin, France
+2 SOUR @SSF37@
+2 SOUR @SSF28@
+2 SOUR @SSF19@
+2 SOUR @SSF16@
+2 SOUR @SSF32@
+1 DEAT
+2 DATE 9 JAN 1704
+2 PLAC Klarenthal, Sarre, Allemagne
+2 SOUR @SSF37@
+2 SOUR @SSF28@
+2 SOUR @SSF19@
+2 SOUR @SSF16@
+2 SOUR @SSF32@
+1 OCCU Verrier
+2 SOUR @SSF37@
+2 SOUR @SSF28@
+2 SOUR @SSF19@
+2 SOUR @SSF16@
+2 SOUR @SSF32@
+1 FAMC @F2766@
+2 STAT challenged
+1 FAMS @F1383@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Dit l’aîné. Il travaille avec son père à la fondation de la verrerie de Klarenthal en 1662. La charte de 1688 les mentionne tous les deux.
+1 SOUR @SSF37@
+1 SOUR @SSF28@
+1 SOUR @SSF19@
+1 SOUR @SSF16@
+1 SOUR @SSF32@
+0 @I2767@ INDI
+1 NAME Anna Sybilla
+2 GIVN Anna Sybilla
+1 SEX F
+1 FAMS @F1383@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La forme Reppertin ne permet pas de déduire le nom de naissance.
+1 SOUR @SSF28@
+1 SOUR @SSF19@
+0 @I2772@ INDI
+1 NAME Christian /HUBIG/
+2 GIVN Christian
+2 SURN HUBIG
+1 SEX M
+1 BIRT
+2 DATE 1657
+2 SOUR @SSF22@
+2 SOUR @SSF20@
+2 SOUR @SSF14@
+1 DEAT
+2 DATE 11 OCT 1728
+2 PLAC Niedersalbach, Sarre, Allemagne
+2 SOUR @SSF22@
+2 SOUR @SSF20@
+2 SOUR @SSF14@
+1 FAMS @F1386@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père probable du tisserand de Niedersalbach.
+1 SOUR @SSF22@
+1 SOUR @SSF20@
+1 SOUR @SSF14@
+0 @I2773@ INDI
+1 NAME Anna /BÜCH/
+2 GIVN Anna
+2 SURN BÜCH
+1 SEX F
+1 FAMS @F1386@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Anna Maria Magdalena, morte le 10 avril 1701 chez Grathwohl. Le livre Büch donne Anna Catharina et le 19 avril. Les deux la disent fille de Matthias Büch et d’Anna Eva Schweitzer. L’identité de la mère du tisserand reste incertai
+2 CONC ne.
+1 SOUR @SSF23@
+1 SOUR @SSF20@
+1 SOUR @SSF14@
+1 SOUR @SSF11@
+0 @I2774@ INDI
+1 NAME Hans Lorenz /LÜTZENBURGER/
+2 GIVN Hans Lorenz
+2 SURN LÜTZENBURGER
+1 SEX M
+1 BIRT
+2 DATE ABT 1655
+2 PLAC Fürstenhausen, Sarre, Allemagne
+2 SOUR @SSF24@
+2 SOUR @SSF25@
+2 SOUR @SSF21@
+1 DEAT
+2 DATE 18 JAN 1719
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF24@
+2 SOUR @SSF25@
+2 SOUR @SSF21@
+1 FAMS @F1387@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Marié vers 1676 à Fürstenhausen selon Grathwohl.
+1 SOUR @SSF24@
+1 SOUR @SSF25@
+1 SOUR @SSF21@
+0 @I2775@ INDI
+1 NAME Anna Gertrud /KARRENBAUER/
+2 GIVN Anna Gertrud
+2 SURN KARRENBAUER
+1 SEX F
+1 BIRT
+2 DATE ABT 1658
+2 PLAC Fürstenhausen, Sarre, Allemagne
+2 SOUR @SSF25@
+2 SOUR @SSF24@
+2 SOUR @SSF21@
+1 FAMS @F1387@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La fiche de Maria Catharina désigne ce couple.
+1 SOUR @SSF25@
+1 SOUR @SSF24@
+1 SOUR @SSF21@
 0 @I2832@ INDI
 1 NAME Georges /HUTH/
 2 GIVN Georges
@@ -8838,15 +10683,16 @@
 2 PLAC Urbach (Epping)
 2 SOUR @SHB2832@
 1 DEAT
-2 DATE NOV 1701
+2 DATE BEF 23 NOV 1706
 2 PLAC Urbach (Epping)
-2 SOUR @SHB2832@
+2 SOUR @SVH10@
 1 OCCU Soldat à la forteresse de Bitche
 2 SOUR @SHB2832@
 1 FAMS @F1416@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Georges est présenté comme soldat à la forteresse de Bitche. Le lieu indiqué pour son décès est Urbach, à Epping.
+1 SOUR @SVH10@
 1 SOUR @SHB2832@
 1 SOUR @SHB1416@
 0 @I2833@ INDI
@@ -8865,7 +10711,8 @@
 1 FAMS @F1416@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Le mariage du fils ne fournit que le prénom Catherine. Le nom Schneider vient du relevé Betting.
+1 SOUR @SVH10@
 1 SOUR @SHB2833@
 1 SOUR @SHB1416@
 0 @I2834@ INDI
@@ -8887,6 +10734,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SVH10@
 1 SOUR @SHB2834@
 1 SOUR @SHB1417@
 1 SOUR @SHB5668@
@@ -8907,7 +10755,8 @@
 1 FAMS @F1417@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Le mariage de sa fille ne donne que les prénoms Anne Marie. Le nom Schwartz vient du relevé Betting.
+1 SOUR @SVH10@
 1 SOUR @SHB2835@
 1 SOUR @SHB1417@
 1 SOUR @SHB5670@
@@ -8929,6 +10778,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SVH12@
 1 SOUR @SHB2836@
 1 SOUR @SHB1418@
 1 SOUR @SHB5672@
@@ -8948,7 +10798,8 @@
 1 FAMS @F1418@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE L’arbre d’Hubert Betting lui attribue des parents Botzung et Heinrich. La différence de patronyme avec Berton demande un acte. Ces parents ne sont pas rattachés.
+1 NOTE Le mariage de 1713 ne donne que le prénom Marie. Son nom de naissance est tiré des relevés généalogiques.
+1 SOUR @SVH12@
 1 SOUR @SHB2837@
 1 SOUR @SHB5674@
 1 SOUR @SHB5675@
@@ -8962,12 +10813,17 @@
 1 BIRT
 2 DATE ABT 1668
 2 SOUR @SHB2838@
+1 DEAT
+2 DATE BEF 17 MAY 1713
+2 SOUR @SVH12@
 1 FAMC @F2838@
 2 STAT challenged
 1 FAMS @F1419@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Le mariage de sa fille le dit déjà décédé en mai 1713. Ses propres parents sont ceux proposés par Hubert Betting.
+1 SOUR @SVH16@
+1 SOUR @SVH12@
 1 SOUR @SHB2838@
 1 SOUR @SHB1419@
 1 SOUR @SHB5676@
@@ -8985,7 +10841,9 @@
 1 FAMS @F1419@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Le mariage de 1713 ne donne que le prénom Marie. Son nom de naissance est tiré des relevés généalogiques.
+1 SOUR @SVH16@
+1 SOUR @SVH12@
 1 SOUR @SHB2839@
 1 SOUR @SHB1419@
 1 SOUR @SHB5678@
@@ -8995,10 +10853,14 @@
 2 GIVN Henri
 2 SURN BERSON
 1 SEX M
+1 DEAT
+2 DATE BEF 8 NOV 1706
+2 SOUR @SVH11@
 1 FAMS @F1420@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le relevé du mariage de son fils en 1706 donne Henri Berson, déjà mort. Le fondeur Henri Botzung que certains arbres proposent comme père serait mort en 1712. Cette identification est écartée en attendant le registre.
+1 NOTE Le prêtre indique que le père de Jacques est déjà mort le 8 novembre 1706. Cette mention écarte l’identification avec un Henri Botzung qui serait mort en 1712. La graphie du nom hésite entre Berson et Bersom.
+1 SOUR @SVH11@
 1 SOUR @SBK1@
 1 SOUR @SBK3@
 1 SOUR @SHB2840@
@@ -9010,8 +10872,8 @@
 1 FAMS @F1420@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE La transcription du mariage de son fils donne seulement Anne. L’identification avec Marguerite Heinrich est incertaine. Les deux notices Heinrich d’Hubert Betting ont le même jour de décès, mais des époux et des années de naissa
-2 CONC nce différents.
+1 NOTE Le mariage de son fils donne seulement Anne. Le nom Heinrich proposé en ligne reste à établir.
+1 SOUR @SVH11@
 1 SOUR @SBK1@
 1 SOUR @SBK2@
 1 SOUR @SBK4@
@@ -9027,6 +10889,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Les noms des parents de la mariée proviennent du relevé de 1706. Sigel est aussi écrit Siegel. Les dates de naissance proposées dans l’arbre Betting ne sont pas retenues en raison des écarts d’âge.
+1 SOUR @SVH11@
 1 SOUR @SBK1@
 1 SOUR @SHB1421@
 1 SOUR @SHB2842@
@@ -9039,6 +10902,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Les noms des parents de la mariée proviennent du relevé de 1706. Sigel est aussi écrit Siegel. Les dates de naissance proposées dans l’arbre Betting ne sont pas retenues en raison des écarts d’âge.
+1 SOUR @SVH11@
 1 SOUR @SBK1@
 1 SOUR @SHB1421@
 1 SOUR @SHB2843@
@@ -9923,6 +11787,136 @@
 1 NOTE Nom de famille inconnu.
 1 NOTE Liste Muller, numéro d’origine 7157. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I5378@ INDI
+1 NAME Hans Peter /KURTZ/
+2 GIVN Hans Peter
+2 SURN KURTZ
+1 SEX M
+1 BIRT
+2 DATE 1630
+2 PLAC Wehrden, Sarre, Allemagne
+2 SOUR @STJ5378@
+2 SOUR @STJ2689@
+1 DEAT
+2 DATE BEF 1695
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @STJ5378@
+2 SOUR @STJ2689@
+1 FAMS @F2689@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Édouard Jacobs. Les actes paroissiaux restent à consulter.
+1 SOUR @STJ5378@
+1 SOUR @STJ2689@
+0 @I5379@ INDI
+1 NAME Engel /BRÜCK/
+2 GIVN Engel
+2 SURN BRÜCK
+1 SEX F
+1 BIRT
+2 DATE ABT 1636
+2 PLAC Berschweiler, Sarre, Allemagne
+2 SOUR @STJ5379@
+2 SOUR @STJ2689@
+1 FAMS @F2689@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Édouard Jacobs. Les actes paroissiaux restent à consulter.
+1 SOUR @STJ5379@
+1 SOUR @STJ2689@
+0 @I5520@ INDI
+1 NAME Hans Velten /BÜCH/
+2 GIVN Hans Velten
+2 SURN BÜCH
+1 SEX M
+1 FAMS @F2760@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Parent proposé par le livre des familles Büch, notice n° 674. À vérifier sur un acte.
+1 SOUR @SSF11@
+0 @I5521@ INDI
+1 NAME Elisabeth /HERRMANN/
+2 GIVN Elisabeth
+2 SURN HERRMANN
+1 SEX F
+1 FAMS @F2760@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Parent proposé par le livre des familles Büch, notice n° 674. À vérifier sur un acte.
+1 SOUR @SSF11@
+0 @I5522@ INDI
+1 NAME Peter /SCHWEITZER/
+2 GIVN Peter
+2 SURN SCHWEITZER
+1 SEX M
+1 FAMS @F2761@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Parent proposé par le livre des familles Büch, notice n° 674. À vérifier sur un acte.
+1 SOUR @SSF11@
+0 @I5523@ INDI
+1 NAME Maria /WEISSGELD/
+2 GIVN Maria
+2 SURN WEISSGELD
+1 SEX F
+1 FAMS @F2761@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Parent proposé par le livre des familles Büch, notice n° 674. À vérifier sur un acte.
+1 SOUR @SSF11@
+0 @I5532@ INDI
+1 NAME Hans Conrad /REPPERT/
+2 GIVN Hans Conrad
+2 SURN REPPERT
+1 SEX M
+1 BIRT
+2 DATE ABT 1614
+2 SOUR @SSF33@
+2 SOUR @SSF34@
+2 SOUR @SSF28@
+2 SOUR @SSF32@
+2 SOUR @SSF37@
+2 SOUR @SSF29@
+1 DEAT
+2 DATE 1689
+2 PLAC Rosteig, Bas-Rhin, France
+2 SOUR @SSF33@
+2 SOUR @SSF34@
+2 SOUR @SSF28@
+2 SOUR @SSF32@
+2 SOUR @SSF37@
+2 SOUR @SSF29@
+1 OCCU Maître verrier
+2 SOUR @SSF33@
+2 SOUR @SSF34@
+2 SOUR @SSF28@
+2 SOUR @SSF32@
+2 SOUR @SSF37@
+2 SOUR @SSF29@
+1 FAMC @F5532@
+2 STAT challenged
+1 FAMS @F2766@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE H. Laufer le dit fils de David Reipert et propose Lengefeld en Saxe pour sa naissance, avec un point d’interrogation. Il serait passé par Rosteig, Wingen et Creutzwald avant de gagner Klarenthal.
+1 SOUR @SSF33@
+1 SOUR @SSF34@
+1 SOUR @SSF28@
+1 SOUR @SSF32@
+1 SOUR @SSF37@
+1 SOUR @SSF29@
+0 @I5533@ INDI
+1 NAME Catharina /SCHNEIDER/
+2 GIVN Catharina
+2 SURN SCHNEIDER
+1 SEX F
+1 FAMS @F2766@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Laufer la nomme Catharina Schneider. D’autres relevés ajoutent le prénom Susanna. Il faut relire le mariage de Mattstall.
+1 SOUR @SSF28@
+1 SOUR @SSF32@
+1 SOUR @SSF37@
 0 @I5668@ INDI
 1 NAME Gaspard /LEIBHAM/
 2 GIVN Gaspard
@@ -10585,6 +12579,68 @@
 1 NOTE Tisseur de laine.
 1 NOTE Liste Muller, numéro d’origine 14202. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I11064@ INDI
+1 NAME David /REIPERT/
+2 GIVN David
+2 SURN REIPERT
+1 SEX M
+1 BIRT
+2 DATE ABT 1581
+2 SOUR @SSF29@
+2 SOUR @SSF35@
+2 SOUR @SSF28@
+2 SOUR @SSF31@
+2 SOUR @SSF32@
+2 SOUR @SSF33@
+2 SOUR @SSF34@
+1 OCCU Vitrier selon un relevé
+2 SOUR @SSF29@
+2 SOUR @SSF35@
+2 SOUR @SSF28@
+2 SOUR @SSF31@
+2 SOUR @SSF32@
+2 SOUR @SSF33@
+2 SOUR @SSF34@
+1 FAMC @F11064@
+2 STAT challenged
+1 FAMS @F5532@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Également écrit Reppert. Le mariage à Lengefeld figure à deux endroits de la liste Brandt. Sur la ligne de David, les abréviations placées devant 1581 et 1646 sont incohérentes. Les autres relevés donnent 1581 pour la naissance e
+2 CONC t divergent sur le jour.
+1 SOUR @SSF29@
+1 SOUR @SSF35@
+1 SOUR @SSF28@
+1 SOUR @SSF31@
+1 SOUR @SSF32@
+1 SOUR @SSF33@
+1 SOUR @SSF34@
+0 @I11065@ INDI
+1 NAME Margarete /REICHEL/
+2 GIVN Margarete
+2 SURN REICHEL
+1 SEX F
+1 DEAT
+2 DATE 4 JUL 1623
+2 PLAC Lengefeld, Saxe, Allemagne
+2 SOUR @SSF29@
+2 SOUR @SSF36@
+2 SOUR @SSF30@
+2 SOUR @SSF31@
+2 SOUR @SSF32@
+2 SOUR @SSF38@
+1 FAMC @F11065@
+2 STAT challenged
+1 FAMS @F5532@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Décès donné à Lengefeld le 4 juillet 1623. Les sources divergent sur le couple de parents. La position retenue suit les numéros 5658 et 5659 de Brandt.
+1 SOUR @SSF29@
+1 SOUR @SSF36@
+1 SOUR @SSF30@
+1 SOUR @SSF31@
+1 SOUR @SSF32@
+1 SOUR @SSF38@
 0 @I11352@ INDI
 1 NAME Nicolas Frédéric /MEYER/
 2 GIVN Nicolas Frédéric
@@ -11008,6 +13064,63 @@
 1 NOTE Nom de famille inconnu.
 1 NOTE Liste Muller, numéro d’origine 28337. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I22128@ INDI
+1 NAME Christoff /REIPERT/
+2 GIVN Christoff
+2 SURN REIPERT
+1 SEX M
+1 BIRT
+2 DATE ABT 1555
+2 SOUR @SSF29@
+2 SOUR @SSF31@
+2 SOUR @SSF35@
+1 OCCU Boucher à Lengefeld
+2 SOUR @SSF29@
+2 SOUR @SSF31@
+2 SOUR @SSF35@
+1 FAMC @F22128@
+2 STAT challenged
+1 FAMS @F11064@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Également Reipricht. Les dates et les épouses divergent. L’union de 1588 serait postérieure à la naissance de David et ne suffit pas à identifier sa mère.
+1 SOUR @SSF29@
+1 SOUR @SSF31@
+1 SOUR @SSF35@
+0 @I22130@ INDI
+1 NAME Georgy /REICHEL/
+2 GIVN Georgy
+2 SURN REICHEL
+1 SEX M
+1 BIRT
+2 DATE ABT 1564
+2 SOUR @SSF29@
+2 SOUR @SSF30@
+2 SOUR @SSF38@
+1 FAMS @F11065@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Georgy ou Georg. Cette génération suit le couple proposé par Brandt. Un autre arbre retient un Georg plus âgé et Margarethe Mittelbach.
+1 SOUR @SSF29@
+1 SOUR @SSF30@
+1 SOUR @SSF38@
+0 @I22131@ INDI
+1 NAME Magdalena /BRÜNNEL/
+2 GIVN Magdalena
+2 SURN BRÜNNEL
+1 SEX F
+1 BIRT
+2 DATE ABT 1568
+2 SOUR @SSF30@
+2 SOUR @SSF29@
+2 SOUR @SSF38@
+1 FAMS @F11065@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le mariage de 1588 est inscrit sous les deux noms dans la liste de Brandt.
+1 SOUR @SSF30@
+1 SOUR @SSF29@
+1 SOUR @SSF38@
 0 @I22704@ INDI
 1 NAME Jean dit Stroh Hans /MEYER/
 2 GIVN Jean dit Stroh Hans
@@ -11327,6 +13440,41 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Piste de l’arbre Rupp à vérifier. Prénom inconnu.
 1 SOUR @SSR7@
+0 @I44256@ INDI
+1 NAME Valten /REIPERT/
+2 GIVN Valten
+2 SURN REIPERT
+1 SEX M
+1 BIRT
+2 DATE ABT 1520
+2 SOUR @SSF29@
+2 SOUR @SSF31@
+2 SOUR @SSF35@
+1 FAMC @F44256@
+2 STAT challenged
+1 FAMS @F22128@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE N° 11312 dans la liste de Brandt. La date de 1520 est indicative.
+1 SOUR @SSF29@
+1 SOUR @SSF31@
+1 SOUR @SSF35@
+0 @I44257@ INDI
+1 NAME Margarethe
+2 GIVN Margarethe
+1 SEX F
+1 BIRT
+2 DATE ABT 1532
+2 SOUR @SSF29@
+2 SOUR @SSF31@
+2 SOUR @SSF35@
+1 FAMS @F22128@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Brandt indique un mariage en 1553 et ne donne aucun nom de naissance.
+1 SOUR @SSF29@
+1 SOUR @SSF31@
+1 SOUR @SSF35@
 0 @I58016@ INDI
 1 NAME Didier /HINZELIN/
 2 GIVN Didier
@@ -11418,6 +13566,25 @@
 1 NOTE Piste fragile. Cette ascendance dépend de Mayeten Breinings. La chronologie du mariage proposé est incohérente. Aucune filiation à ce niveau n’est considérée comme établie.
 1 NOTE Piste de l’arbre Rupp à vérifier. Domicilié à Ensdorf selon Rupp. Filiation incertaine via Mayeten.
 1 SOUR @SSR12@
+0 @I88512@ INDI
+1 NAME Asmus /REIPERT/
+2 GIVN Asmus
+2 SURN REIPERT
+1 SEX M
+1 BIRT
+2 DATE ABT 1482
+2 SOUR @SSF29@
+2 SOUR @SSF31@
+2 SOUR @SSF28@
+2 SOUR @SSF35@
+1 FAMS @F44256@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Dans la liste Brandt, le n° 22624 est donné à Lengefeld en 1482 avec une union en 1507. L’épouse est inconnue. Ce repère du XVe siècle dépend de plusieurs filiations non vérifiées en Saxe.
+1 SOUR @SSF29@
+1 SOUR @SSF31@
+1 SOUR @SSF28@
+1 SOUR @SSF35@
 0 @I116032@ INDI
 1 NAME Nicolas /HINZELIN/
 2 GIVN Nicolas
@@ -11671,11 +13838,64 @@
 1 SOUR @SLY6@
 0 @I930009@ INDI
 1 RESN privacy
-1 NAME Hervé
+1 NAME Hervé /PAWLAK/
 2 GIVN Hervé
+2 SURN PAWLAK
 1 SEX M
 1 FAMC @F930004@
+1 FAMS @F930009@
+1 SOUR @SPA1@
+1 SOUR @SPA2@
 1 SOUR @SLY6@
+0 @I930026@ INDI
+1 RESN privacy
+1 NAME Angélique /AJDNIK/
+2 GIVN Angélique
+2 SURN AJDNIK
+1 SEX F
+1 FAMC @F930010@
+1 FAMS @F930009@
+1 NOTE L’avis de 2023 cite Angélique comme belle-fille d’Herbert. Les avis de ses parents la nomment avec son époux Hervé.
+1 SOUR @SPA1@
+1 SOUR @SPA2@
+1 SOUR @SLY6@
+0 @I930027@ INDI
+1 NAME Robert /AJDNIK/
+2 GIVN Robert
+2 SURN AJDNIK
+1 SEX M
+1 BIRT
+2 DATE 1 JUN 1937
+2 PLAC Merlebach
+2 SOUR @SPA3@
+1 DEAT
+2 DATE 10 MAR 2018
+2 PLAC Saint-Avold
+2 SOUR @SPA2@
+2 SOUR @SPA3@
+1 FAMS @F930010@
+1 SOUR @SPA1@
+1 SOUR @SPA2@
+1 SOUR @SPA3@
+0 @I930028@ INDI
+1 NAME Sylviane /OLCZAK/
+2 GIVN Sylviane
+2 SURN OLCZAK
+1 SEX F
+1 BIRT
+2 DATE 15 SEP 1941
+2 PLAC Blaye-les-Mines, Tarn, France
+2 SOUR @SPA4@
+1 DEAT
+2 DATE 19 DEC 2020
+2 PLAC Saint-Avold
+2 SOUR @SPA1@
+2 SOUR @SPA4@
+1 FAMS @F930010@
+1 NOTE Écrit Olszak en 2018. L’avis de 2020 et le fichier des décès donnent Olczak.
+1 SOUR @SPA1@
+1 SOUR @SPA2@
+1 SOUR @SPA4@
 0 @I930010@ INDI
 1 NAME Paul /KUPPER/
 2 GIVN Paul
@@ -11848,6 +14068,65 @@
 1 SOUR @SVA5@
 1 SOUR @SVA6@
 1 SOUR @SKP23@
+0 @I940019@ INDI
+1 NAME Mathilde /BREYER/
+2 GIVN Mathilde
+2 SURN BREYER
+1 SEX F
+1 BIRT
+2 DATE 25 JUL 1886
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG7@
+2 SOUR @SKG8@
+2 SOUR @SKG13@
+1 DEAT
+2 DATE 27 JUL 1886
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG13@
+1 FAMC @F10@
+2 STAT challenged
+1 NOTE Décédée deux jours après sa naissance selon le relevé de Wadgassen.
+1 SOUR @SKG7@
+1 SOUR @SKG8@
+1 SOUR @SKG13@
+0 @I940020@ INDI
+1 NAME Johann /BREYER/
+2 GIVN Johann
+2 SURN BREYER
+1 SEX M
+1 BIRT
+2 DATE 13 JUN 1887
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG7@
+2 SOUR @SKG8@
+2 SOUR @SKG14@
+1 DEAT
+2 DATE 5 AUG 1887
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG14@
+1 FAMC @F10@
+2 STAT challenged
+1 NOTE Le premier Johann meurt en août 1887. Un second enfant reçoit le même prénom en 1888.
+1 SOUR @SKG7@
+1 SOUR @SKG8@
+1 SOUR @SKG14@
+0 @I940021@ INDI
+1 NAME Johann /BREYER/
+2 GIVN Johann
+2 SURN BREYER
+1 SEX M
+1 BIRT
+2 DATE 6 APR 1888
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG7@
+2 SOUR @SKG8@
+2 SOUR @SKG15@
+1 FAMC @F10@
+2 STAT challenged
+1 NOTE Second Johann dans la notice n° 4596. La naissance de Karl Johann à Falck en 1903 est distincte.
+1 SOUR @SKG7@
+1 SOUR @SKG8@
+1 SOUR @SKG15@
 0 @I940001@ INDI
 1 NAME Karl Johann /BREYER/
 2 GIVN Karl Johann
@@ -12223,17 +14502,25 @@
 2 GIVN Évelyne
 2 SURN HEWENER
 1 SEX F
+1 OCCU Cogérante de la SCI ATE
+2 SOUR @SLY76@
+1 NOTE La table de Freyming comporte une Évelyne Jacqueline Anne Hewener en janvier 1949. Le mois et l’année concordent avec la cogérante. Acte à contrôler.
+1 SOUR @SLY75@
 1 FAMC @F920003@
 1 FAMS @F920004@
 1 SOUR @SLY46@
+1 SOUR @SLY76@
 0 @I920005@ INDI
 1 RESN privacy
 1 NAME André /THISSE/
 2 GIVN André
 2 SURN THISSE
 1 SEX M
+1 OCCU Cogérant de la SCI ATE
+2 SOUR @SLY76@
 1 FAMS @F920004@
 1 SOUR @SLY46@
+1 SOUR @SLY76@
 0 @I920006@ INDI
 1 NAME Alphonse /HÜBSCH/
 2 GIVN Alphonse
@@ -13215,6 +15502,26 @@
 1 CHIL @I930025@
 1 SOUR @SPI1@
 1 SOUR @SLY51@
+0 @F930009@ FAM
+1 RESN privacy
+1 HUSB @I930009@
+1 WIFE @I930026@
+1 MARR Y
+2 SOUR @SPA1@
+2 SOUR @SPA2@
+2 SOUR @SLY6@
+1 SOUR @SPA1@
+1 SOUR @SPA2@
+1 SOUR @SLY6@
+0 @F930010@ FAM
+1 HUSB @I930027@
+1 WIFE @I930028@
+1 CHIL @I930026@
+1 MARR Y
+2 SOUR @SPA1@
+2 SOUR @SPA2@
+1 SOUR @SPA1@
+1 SOUR @SPA2@
 0 @F930003@ FAM
 1 RESN privacy
 1 HUSB @I930007@
@@ -13434,6 +15741,9 @@
 0 @F10@ FAM
 1 HUSB @I20@
 1 WIFE @I21@
+1 CHIL @I940019@
+1 CHIL @I940020@
+1 CHIL @I940021@
 1 CHIL @I940001@
 1 CHIL @I940002@
 1 CHIL @I940003@
@@ -13443,8 +15753,9 @@
 1 MARR
 2 DATE 28 OCT 1885
 2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKG7@
+2 SOUR @SKG8@
 2 SOUR @SLB1@
-2 SOUR @SLB2@
 2 NOTE Date et lieu du relevé de Luca Breyer. Contrôler le lien de Guillaume avec ce couple en 1920.
 1 NOTE Guillaume est rattaché à ce couple par les filtres du mariage de 1920. Contrôler le texte de l’acte n° 39.
 1 SOUR @SBR4@
@@ -13454,6 +15765,11 @@
 1 SOUR @SFI23@
 1 SOUR @SBR29@
 1 SOUR @SNL1@
+1 SOUR @SKG7@
+1 SOUR @SKG8@
+1 SOUR @SSB3@
+1 SOUR @STR6@
+1 SOUR @STR4@
 1 SOUR @SBR31@
 1 SOUR @SBR32@
 1 SOUR @SBR33@
@@ -13468,7 +15784,7 @@
 1 SOUR @SFI24@
 1 SOUR @SLB1@
 1 SOUR @SFI25@
-1 SOUR @SSB3@
+1 SOUR @SKG9@
 1 SOUR @SFI22@
 1 SOUR @SLB2@
 1 SOUR @STJ21@
@@ -13525,6 +15841,7 @@
 1 SOUR @SFI18@
 1 SOUR @SFI19@
 1 SOUR @SFI20@
+1 SOUR @SLY84@
 1 SOUR @SLY26@
 1 SOUR @SLY23@
 1 SOUR @SLY24@
@@ -13668,6 +15985,7 @@
 1 HUSB @I40@
 1 WIFE @I41@
 1 CHIL @I20@
+1 SOUR @STR5@
 1 SOUR @SLB1@
 1 SOUR @SSB3@
 0 @F21@ FAM
@@ -13677,14 +15995,20 @@
 1 MARR
 2 DATE 13 MAR 1862
 2 PLAC Wadgassen, Sarre, Allemagne
-2 SOUR @STJ42@
-2 SOUR @STJ43@
+2 SOUR @SKG9@
+2 SOUR @SKG10@
 2 SOUR @SSF1@
+1 SOUR @SKG9@
+1 SOUR @SKG10@
+1 SOUR @STR4@
 1 SOUR @STJ42@
 1 SOUR @SLB3@
 1 SOUR @SSF1@
 1 SOUR @STJ21@
 1 SOUR @SSB1@
+1 SOUR @SKG11@
+1 SOUR @SKG12@
+1 SOUR @SSF7@
 1 SOUR @SSF2@
 1 SOUR @SSF3@
 1 SOUR @SSF4@
@@ -13910,11 +16234,16 @@
 2 SOUR @STJ84@
 2 SOUR @STJ85@
 2 SOUR @SSB1@
+1 SOUR @STR4@
 1 SOUR @STR3@
 1 SOUR @STJ84@
 1 SOUR @SLB5@
 1 SOUR @SSB1@
 1 SOUR @SSF1@
+1 SOUR @SKG16@
+1 SOUR @SKG17@
+1 SOUR @SKG18@
+1 SOUR @SSB4@
 1 SOUR @STJ85@
 1 SOUR @SLB6@
 0 @F43@ FAM
@@ -13922,17 +16251,28 @@
 1 WIFE @I87@
 1 CHIL @I43@
 1 MARR
-2 DATE 26 FEB 1827
+2 DATE FEB 1827
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SSF2@
-2 SOUR @SSF3@
-2 NOTE Rapprochement proposé par le livre des familles Büch, mariage du 27 février avec Johann Peter dans une autre source. Vérifier la naissance de Margaretha en 1839.
+2 SOUR @SSF7@
+2 SOUR @SKG11@
+2 NOTE 26 ou 27 février selon les généalogistes. La date de naissance et le père de Margaretha restent à vérifier.
+1 SOUR @SKG1@
+1 SOUR @SKG2@
+1 SOUR @SKG3@
+1 SOUR @SSF39@
+1 SOUR @SKG12@
+1 SOUR @SSF6@
+1 SOUR @SSF7@
 1 SOUR @SSF1@
 1 SOUR @SSF2@
 1 SOUR @SSF3@
 1 SOUR @SSF4@
 1 SOUR @SSF5@
 1 SOUR @SLB7@
+1 SOUR @SKG11@
+1 SOUR @SHZ174@
+1 SOUR @SHZ175@
 1 SOUR @SLB8@
 0 @F44@ FAM
 1 HUSB @I88@
@@ -14177,23 +16517,71 @@
 2 SOUR @STJ168@
 2 SOUR @STJ169@
 2 SOUR @SSB1@
+1 SOUR @SKG30@
 1 SOUR @STR3@
 1 SOUR @STJ336@
 1 SOUR @STJ337@
 1 SOUR @STJ168@
 1 SOUR @STJ169@
 1 SOUR @SSB1@
+1 SOUR @SKG33@
+0 @F85@ FAM
+1 HUSB @I170@
+1 WIFE @I171@
+1 CHIL @I85@
+1 MARR
+2 DATE 19 FEB 1798
+2 PLAC Bous, Sarre, Allemagne
+2 SOUR @SKG16@
+2 SOUR @SKG17@
+2 SOUR @SSB4@
+1 SOUR @SKG17@
+1 SOUR @SKG18@
+1 SOUR @SKG16@
+1 SOUR @SSB4@
+1 SOUR @SKG19@
 0 @F86@ FAM
 1 HUSB @I172@
 1 WIFE @I173@
 1 CHIL @I86@
+1 MARR
+2 DATE 9 JUL 1797
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG1@
+2 SOUR @SKG2@
+2 SOUR @SSF6@
+2 SOUR @SSF7@
+2 NOTE La date du mariage concorde. La mariée est probablement la Catharina de 1777, et non sa tante née en 1761. Contrôler les parents sur l’acte.
+1 SOUR @SKG2@
+1 SOUR @SKG3@
+1 SOUR @SSF39@
+1 SOUR @SSF7@
+1 SOUR @SSF6@
 1 SOUR @SSF2@
 1 SOUR @SSF5@
+1 SOUR @SSF40@
+1 SOUR @SKG25@
+1 SOUR @SKG1@
+1 SOUR @SKG4@
+1 SOUR @SKG5@
+1 SOUR @SKG6@
+1 SOUR @SSF12@
+1 SOUR @SSF13@
 0 @F87@ FAM
 1 HUSB @I174@
 1 WIFE @I175@
 1 CHIL @I87@
+1 MARR
+2 DATE 10 APR 1798
+2 SOUR @SHZ174@
+2 SOUR @SHZ175@
+1 SOUR @SHZ174@
+1 SOUR @SHZ348@
+1 SOUR @SHZ349@
 1 SOUR @SSF2@
+1 SOUR @SKG39@
+1 SOUR @SKG41@
+1 SOUR @SHZ175@
 0 @F88@ FAM
 1 HUSB @I176@
 1 WIFE @I177@
@@ -14481,14 +16869,17 @@
 1 WIFE @I337@
 1 CHIL @I168@
 1 MARR
-2 DATE 1759
+2 DATE ABT 1759
 2 SOUR @STJ336@
 2 SOUR @STJ337@
 2 SOUR @SSB1@
-2 NOTE 1759 chez Jacobs, vers 1758 dans l’index de Berus.
+2 NOTE 1759 chez Jacobs, 1758 chez Grathwohl et vers 1758 dans l’index de Berus.
 1 SOUR @STJ336@
 1 SOUR @STJ168@
 1 SOUR @SSB1@
+1 SOUR @SKG30@
+1 SOUR @SKG31@
+1 SOUR @SKG32@
 1 SOUR @STJ337@
 0 @F169@ FAM
 1 HUSB @I338@
@@ -14501,7 +16892,78 @@
 2 SOUR @STJ339@
 1 SOUR @STJ338@
 1 SOUR @STJ169@
+1 SOUR @SKG33@
+1 SOUR @SKG34@
+1 SOUR @SKG35@
 1 SOUR @STJ339@
+0 @F170@ FAM
+1 HUSB @I340@
+1 WIFE @I341@
+1 CHIL @I170@
+1 SOUR @SKG17@
+0 @F171@ FAM
+1 HUSB @I342@
+1 WIFE @I343@
+1 CHIL @I171@
+1 MARR
+2 DATE 1778
+2 SOUR @SKG19@
+2 SOUR @SKG20@
+1 SOUR @SKG19@
+1 SOUR @SKG20@
+1 SOUR @SKG21@
+1 SOUR @SKG22@
+1 SOUR @SKG23@
+1 SOUR @SKG24@
+0 @F172@ FAM
+1 HUSB @I344@
+1 WIFE @I345@
+1 CHIL @I172@
+1 MARR
+2 DATE 16 FEB 1762
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF7@
+1 SOUR @SSF7@
+1 SOUR @SSF6@
+1 SOUR @SSF8@
+1 SOUR @SSF9@
+0 @F173@ FAM
+1 HUSB @I346@
+1 WIFE @I347@
+1 CHIL @I173@
+1 MARR
+2 DATE 5 APR 1774
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG4@
+2 SOUR @SKG5@
+1 SOUR @SSF40@
+1 SOUR @SKG4@
+1 SOUR @SKG1@
+1 SOUR @SKG6@
+1 SOUR @SSF12@
+1 SOUR @SKG28@
+1 SOUR @SKG29@
+1 SOUR @SKG5@
+0 @F174@ FAM
+1 HUSB @I348@
+1 WIFE @I349@
+1 CHIL @I174@
+1 MARR
+2 DATE 4 AUG 1770
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SHZ174@
+2 SOUR @SHZ348@
+1 SOUR @SHZ348@
+1 SOUR @SHZ349@
+1 SOUR @SHZ174@
+1 SOUR @SKG40@
+1 SOUR @SKG41@
+0 @F175@ FAM
+1 HUSB @I350@
+1 WIFE @I351@
+1 CHIL @I175@
+1 SOUR @SKG41@
+1 SOUR @SKG39@
 0 @F176@ FAM
 1 HUSB @I352@
 1 WIFE @I353@
@@ -14851,6 +17313,19 @@
 1 SOUR @STJ336@
 1 SOUR @SSB1@
 1 SOUR @SSB2@
+0 @F337@ FAM
+1 HUSB @I674@
+1 WIFE @I675@
+1 CHIL @I337@
+1 MARR
+2 DATE 1723
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG30@
+2 SOUR @SKG31@
+2 SOUR @SKG32@
+1 SOUR @SKG30@
+1 SOUR @SKG31@
+1 SOUR @SKG32@
 0 @F338@ FAM
 1 HUSB @I676@
 1 WIFE @I677@
@@ -14862,7 +17337,127 @@
 2 SOUR @STJ677@
 1 SOUR @STJ676@
 1 SOUR @STJ338@
+1 SOUR @SKG36@
+1 SOUR @SKG37@
+1 SOUR @SKG38@
+1 SOUR @STJ1354@
+1 SOUR @STJ1355@
 1 SOUR @STJ677@
+0 @F339@ FAM
+1 HUSB @I678@
+1 WIFE @I679@
+1 CHIL @I339@
+1 SOUR @SKG33@
+1 SOUR @SKG34@
+1 SOUR @SKG35@
+0 @F342@ FAM
+1 HUSB @I684@
+1 WIFE @I685@
+1 CHIL @I342@
+1 MARR
+2 DATE 28 JAN 1755
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SKG21@
+2 SOUR @SKG22@
+1 SOUR @SKG21@
+1 SOUR @SKG22@
+1 SOUR @SKG19@
+0 @F343@ FAM
+1 HUSB @I686@
+1 WIFE @I687@
+1 CHIL @I343@
+1 SOUR @SKG23@
+1 SOUR @SKG24@
+1 SOUR @SKG20@
+0 @F344@ FAM
+1 HUSB @I688@
+1 WIFE @I689@
+1 CHIL @I344@
+1 MARR
+2 DATE 18 JAN 1733
+2 PLAC Homburg, Sarre, Allemagne
+2 SOUR @SSF7@
+1 SOUR @SSF7@
+0 @F345@ FAM
+1 HUSB @I690@
+1 WIFE @I691@
+1 CHIL @I345@
+1 MARR
+2 DATE 15 MAY 1731
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF9@
+1 SOUR @SSF9@
+1 SOUR @SSF10@
+1 SOUR @SSF8@
+1 SOUR @SKG26@
+1 SOUR @SKG6@
+1 SOUR @SSF15@
+1 SOUR @SSF16@
+0 @F346@ FAM
+1 HUSB @I692@
+1 WIFE @I693@
+1 CHIL @I346@
+1 MARR
+2 DATE 24 FEB 1740
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF13@
+1 SOUR @SKG4@
+1 SOUR @SKG6@
+1 SOUR @SSF12@
+1 SOUR @SSF15@
+1 SOUR @SSF26@
+1 SOUR @SSF9@
+1 SOUR @SSF14@
+1 SOUR @SSF13@
+1 SOUR @SSF20@
+1 SOUR @SSF21@
+0 @F347@ FAM
+1 HUSB @I694@
+1 WIFE @I695@
+1 CHIL @I347@
+1 MARR
+2 DATE 14 MAY 1748
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG28@
+2 SOUR @SKG29@
+1 SOUR @SKG29@
+1 SOUR @SKG28@
+1 SOUR @SKG5@
+1 SOUR @SKG6@
+1 SOUR @SKG27@
+0 @F348@ FAM
+1 HUSB @I696@
+1 WIFE @I697@
+1 CHIL @I348@
+1 MARR
+2 DATE 19 JAN 1723
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SHZ348@
+2 SOUR @SHZ696@
+1 SOUR @SHZ696@
+1 SOUR @SHZ697@
+1 SOUR @SHZ348@
+0 @F349@ FAM
+1 HUSB @I698@
+1 WIFE @I699@
+1 CHIL @I349@
+1 MARR
+2 DATE 23 NOV 1745
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SKG40@
+1 SOUR @SKG40@
+1 SOUR @SKG41@
+0 @F350@ FAM
+1 HUSB @I700@
+1 WIFE @I701@
+1 CHIL @I350@
+1 CHIL @I699@
+1 MARR
+2 DATE 21 JAN 1721
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SKG41@
+1 SOUR @SKG41@
 0 @F352@ FAM
 1 HUSB @I704@
 1 WIFE @I705@
@@ -14900,6 +17495,8 @@
 2 DATE 8 MAR 1734
 2 PLAC Volmunster
 2 SOUR @SVH5@
+1 SOUR @SVH7@
+1 SOUR @SVH10@
 1 SOUR @SVH5@
 1 SOUR @SVH3@
 1 SOUR @SVH1@
@@ -14907,6 +17504,10 @@
 1 SOUR @SHB354@
 1 SOUR @SHB1416@
 1 SOUR @SHB1417@
+1 SOUR @SVH12@
+1 SOUR @SVH8@
+1 SOUR @SVH13@
+1 SOUR @SVH9@
 1 SOUR @SHB709@
 1 SOUR @SHB1418@
 1 SOUR @SHB1419@
@@ -14918,6 +17519,8 @@
 2 DATE 12 FEB 1737
 2 PLAC Volmunster
 2 SOUR @SVH6@
+1 SOUR @SVH7@
+1 SOUR @SVH11@
 1 SOUR @SVH6@
 1 SOUR @SVH4@
 1 SOUR @SVH1@
@@ -14925,6 +17528,7 @@
 1 SOUR @SHB355@
 1 SOUR @SHB1420@
 1 SOUR @SHB1421@
+1 SOUR @SVH15@
 1 SOUR @SHB711@
 1 SOUR @SHB1422@
 1 SOUR @SHB1423@
@@ -15300,6 +17904,92 @@
 1 SOUR @STJ1352@
 1 SOUR @STJ676@
 1 SOUR @STJ1353@
+0 @F677@ FAM
+1 HUSB @I1354@
+1 WIFE @I1355@
+1 CHIL @I677@
+1 MARR
+2 DATE ABT 1708
+2 SOUR @STJ1354@
+2 SOUR @STJ1355@
+1 SOUR @SKG37@
+1 SOUR @SKG38@
+1 SOUR @STJ1354@
+1 SOUR @STJ677@
+1 SOUR @STJ2708@
+1 SOUR @STJ1355@
+1 SOUR @STJ2710@
+0 @F688@ FAM
+1 HUSB @I1376@
+1 WIFE @I1377@
+1 CHIL @I688@
+1 SOUR @SSF7@
+0 @F689@ FAM
+1 HUSB @I1378@
+1 WIFE @I1379@
+1 CHIL @I689@
+1 SOUR @SSF7@
+0 @F690@ FAM
+1 HUSB @I1380@
+1 WIFE @I1381@
+1 CHIL @I690@
+1 MARR
+2 DATE 13 JUL 1700
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF10@
+1 SOUR @SSF10@
+1 SOUR @SSF11@
+0 @F691@ FAM
+1 HUSB @I1382@
+1 WIFE @I1383@
+1 CHIL @I691@
+1 CHIL @I692@
+1 CHIL @I1391@
+1 MARR
+2 DATE 11 OCT 1704
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF15@
+2 SOUR @SSF16@
+2 SOUR @SKG26@
+2 SOUR @SKG27@
+1 SOUR @SSF15@
+1 SOUR @SKG26@
+1 SOUR @SKG27@
+1 SOUR @SKG28@
+1 SOUR @SSF16@
+1 SOUR @SSF9@
+1 SOUR @SSF12@
+1 SOUR @SSF28@
+0 @F693@ FAM
+1 HUSB @I1386@
+1 WIFE @I1387@
+1 CHIL @I693@
+1 MARR
+2 DATE 1710
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SSF20@
+2 SOUR @SSF14@
+2 NOTE Le 4 octobre ou le 4 novembre selon les relevés. Seule l’année est retenue.
+1 SOUR @SSF20@
+1 SOUR @SSF14@
+1 SOUR @SSF12@
+1 SOUR @SSF22@
+1 SOUR @SSF23@
+1 SOUR @SSF21@
+1 SOUR @SSF24@
+1 SOUR @SSF25@
+0 @F695@ FAM
+1 HUSB @I1390@
+1 WIFE @I1391@
+1 CHIL @I695@
+1 MARR
+2 DATE 22 APR 1727
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKG27@
+2 SOUR @SKG28@
+1 SOUR @SKG27@
+1 SOUR @SKG28@
+1 SOUR @SSF15@
 0 @F706@ FAM
 1 HUSB @I1412@
 1 WIFE @I1413@
@@ -15322,9 +18012,8 @@
 1 MARR
 2 DATE 23 NOV 1706
 2 PLAC Volmunster
-2 SOUR @SHB1416@
-2 SOUR @SHB1417@
-2 SOUR @SHB708@
+2 SOUR @SVH10@
+1 SOUR @SVH10@
 1 SOUR @SVH5@
 1 SOUR @SHB1416@
 1 SOUR @SHB708@
@@ -15338,16 +18027,22 @@
 1 WIFE @I1419@
 1 CHIL @I709@
 1 MARR
-2 DATE 17 MAY 1712
+2 DATE 17 MAY 1713
 2 PLAC Volmunster
-2 SOUR @SHB1418@
-2 SOUR @SHB1419@
-2 SOUR @SHB709@
+2 SOUR @SVH12@
+2 SOUR @SVH13@
+2 NOTE L’année 1713 est écrite en tête de l’acte n° 1154. Elle corrige la date du 17 mai 1712 proposée par Hubert Betting.
+1 SOUR @SVH14@
+1 SOUR @SVH12@
+1 SOUR @SVH13@
+1 SOUR @SVH8@
+1 SOUR @SVH9@
 1 SOUR @SVH5@
 1 SOUR @SHB1418@
 1 SOUR @SHB709@
 1 SOUR @SHB2836@
 1 SOUR @SHB2837@
+1 SOUR @SVH16@
 1 SOUR @SHB1419@
 1 SOUR @SHB2838@
 1 SOUR @SHB2839@
@@ -15358,8 +18053,9 @@
 1 MARR
 2 DATE 8 NOV 1706
 2 PLAC Volmunster
+2 SOUR @SVH11@
 2 SOUR @SBK1@
-2 SOUR @SHB710@
+1 SOUR @SVH11@
 1 SOUR @SVH6@
 1 SOUR @SBK1@
 1 SOUR @SBK2@
@@ -15374,6 +18070,7 @@
 1 HUSB @I1422@
 1 WIFE @I1423@
 1 CHIL @I711@
+1 SOUR @SVH15@
 1 SOUR @SVH6@
 1 SOUR @SHB1422@
 1 SOUR @SHB711@
@@ -15733,15 +18430,91 @@
 1 SOUR @STJ1344@
 1 SOUR @SSB1@
 1 SOUR @SSB2@
+1 SOUR @STJ2689@
+1 SOUR @STJ5378@
+1 SOUR @STJ5379@
 0 @F1352@ FAM
 1 HUSB @I2704@
 1 WIFE @I2705@
 1 CHIL @I1352@
 1 SOUR @STJ1352@
+0 @F1353@ FAM
+1 HUSB @I2706@
+1 WIFE @I2707@
+1 CHIL @I1353@
+1 SOUR @STJ1353@
+0 @F1354@ FAM
+1 HUSB @I2708@
+1 WIFE @I2709@
+1 CHIL @I1354@
+1 SOUR @SKG37@
+1 SOUR @STJ2708@
+1 SOUR @STJ1354@
+0 @F1355@ FAM
+1 HUSB @I2710@
+1 WIFE @I2711@
+1 CHIL @I1355@
+1 MARR
+2 DATE 1 FEB 1684
+2 PLAC Bous, Sarre, Allemagne
+2 SOUR @STJ1355@
+2 SOUR @STJ2710@
+1 SOUR @STJ2710@
+1 SOUR @STJ1355@
+0 @F1380@ FAM
+1 HUSB @I2760@
+1 WIFE @I2761@
+1 CHIL @I1380@
+1 SOUR @SSF11@
+1 SOUR @SSF10@
+1 SOUR @SSF14@
+0 @F1382@ FAM
+1 HUSB @I2764@
+1 WIFE @I2765@
+1 CHIL @I1382@
+1 MARR
+2 DATE 1663
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF17@
+2 SOUR @SSF18@
+1 SOUR @SSF17@
+1 SOUR @SSF18@
+1 SOUR @SSF15@
+0 @F1383@ FAM
+1 HUSB @I2766@
+1 WIFE @I2767@
+1 CHIL @I1383@
+1 MARR
+2 DATE 1675
+2 PLAC Rosteig, Bas-Rhin, France
+2 SOUR @SSF28@
+2 SOUR @SSF19@
+1 SOUR @SSF37@
+1 SOUR @SSF28@
+1 SOUR @SSF19@
+1 SOUR @SSF16@
+1 SOUR @SSF32@
+0 @F1386@ FAM
+1 HUSB @I2772@
+1 WIFE @I2773@
+1 CHIL @I1386@
+1 SOUR @SSF22@
+1 SOUR @SSF20@
+1 SOUR @SSF14@
+1 SOUR @SSF23@
+1 SOUR @SSF11@
+0 @F1387@ FAM
+1 HUSB @I2774@
+1 WIFE @I2775@
+1 CHIL @I1387@
+1 SOUR @SSF24@
+1 SOUR @SSF25@
+1 SOUR @SSF21@
 0 @F1416@ FAM
 1 HUSB @I2832@
 1 WIFE @I2833@
 1 CHIL @I1416@
+1 SOUR @SVH10@
 1 SOUR @SHB2832@
 1 SOUR @SHB1416@
 1 SOUR @SHB2833@
@@ -15749,6 +18522,7 @@
 1 HUSB @I2834@
 1 WIFE @I2835@
 1 CHIL @I1417@
+1 SOUR @SVH10@
 1 SOUR @SHB2834@
 1 SOUR @SHB1417@
 1 SOUR @SHB5668@
@@ -15758,6 +18532,7 @@
 1 HUSB @I2836@
 1 WIFE @I2837@
 1 CHIL @I1418@
+1 SOUR @SVH12@
 1 SOUR @SHB2836@
 1 SOUR @SHB1418@
 1 SOUR @SHB5672@
@@ -15770,6 +18545,8 @@
 1 HUSB @I2838@
 1 WIFE @I2839@
 1 CHIL @I1419@
+1 SOUR @SVH16@
+1 SOUR @SVH12@
 1 SOUR @SHB2838@
 1 SOUR @SHB1419@
 1 SOUR @SHB5676@
@@ -15781,6 +18558,7 @@
 1 HUSB @I2840@
 1 WIFE @I2841@
 1 CHIL @I1420@
+1 SOUR @SVH11@
 1 SOUR @SBK1@
 1 SOUR @SBK3@
 1 SOUR @SHB2840@
@@ -15793,6 +18571,7 @@
 1 HUSB @I2842@
 1 WIFE @I2843@
 1 CHIL @I1421@
+1 SOUR @SVH11@
 1 SOUR @SBK1@
 1 SOUR @SHB1421@
 1 SOUR @SHB2842@
@@ -16038,6 +18817,44 @@
 1 WIFE @I5109@
 1 CHIL @I2554@
 1 SOUR @SE@
+0 @F2689@ FAM
+1 HUSB @I5378@
+1 WIFE @I5379@
+1 CHIL @I2689@
+1 MARR
+2 DATE ABT 1655
+2 SOUR @STJ5378@
+2 SOUR @STJ5379@
+1 SOUR @STJ5378@
+1 SOUR @STJ2689@
+1 SOUR @STJ5379@
+0 @F2760@ FAM
+1 HUSB @I5520@
+1 WIFE @I5521@
+1 CHIL @I2760@
+1 SOUR @SSF11@
+0 @F2761@ FAM
+1 HUSB @I5522@
+1 WIFE @I5523@
+1 CHIL @I2761@
+1 SOUR @SSF11@
+0 @F2766@ FAM
+1 HUSB @I5532@
+1 WIFE @I5533@
+1 CHIL @I2766@
+1 MARR
+2 DATE 14 FEB 1642
+2 PLAC Mattstall, Bas-Rhin, France
+2 SOUR @SSF28@
+2 SOUR @SSF32@
+2 SOUR @SSF37@
+2 NOTE Date et lieu proposés par H. Laufer. Un arbre retient Lembach et un autre Sarre-Union en 1638. Acte à retrouver.
+1 SOUR @SSF33@
+1 SOUR @SSF34@
+1 SOUR @SSF28@
+1 SOUR @SSF32@
+1 SOUR @SSF37@
+1 SOUR @SSF29@
 0 @F2834@ FAM
 1 HUSB @I5668@
 1 CHIL @I2834@
@@ -16220,6 +19037,26 @@
 1 HUSB @I10106@
 1 CHIL @I5053@
 1 SOUR @SE@
+0 @F5532@ FAM
+1 HUSB @I11064@
+1 WIFE @I11065@
+1 CHIL @I5532@
+1 MARR
+2 DATE 14 JUL 1606
+2 PLAC Lengefeld, Saxe, Allemagne
+2 SOUR @SSF29@
+2 SOUR @SSF33@
+2 NOTE La liste Brandt et l’arbre vati60 donnent 1606. Serge Wendling propose 1605.
+1 SOUR @SSF29@
+1 SOUR @SSF35@
+1 SOUR @SSF28@
+1 SOUR @SSF31@
+1 SOUR @SSF32@
+1 SOUR @SSF33@
+1 SOUR @SSF34@
+1 SOUR @SSF36@
+1 SOUR @SSF30@
+1 SOUR @SSF38@
 0 @F5676@ FAM
 1 HUSB @I11352@
 1 WIFE @I11353@
@@ -16343,6 +19180,24 @@
 1 WIFE @I20145@
 1 CHIL @I10072@
 1 SOUR @SE@
+0 @F11064@ FAM
+1 HUSB @I22128@
+1 CHIL @I11064@
+1 SOUR @SSF29@
+1 SOUR @SSF31@
+1 SOUR @SSF35@
+0 @F11065@ FAM
+1 HUSB @I22130@
+1 WIFE @I22131@
+1 CHIL @I11065@
+1 MARR
+2 DATE 1 JUL 1588
+2 PLAC Lengefeld, Saxe, Allemagne
+2 SOUR @SSF29@
+2 SOUR @SSF30@
+1 SOUR @SSF29@
+1 SOUR @SSF30@
+1 SOUR @SSF38@
 0 @F11352@ FAM
 1 HUSB @I22704@
 1 WIFE @I22705@
@@ -16442,6 +19297,17 @@
 1 WIFE @I33845@
 1 CHIL @I16922@
 1 SOUR @SSR7@
+0 @F22128@ FAM
+1 HUSB @I44256@
+1 WIFE @I44257@
+1 CHIL @I22128@
+1 MARR
+2 DATE 1553
+2 PLAC Lengefeld, Saxe, Allemagne
+2 SOUR @SSF29@
+1 SOUR @SSF29@
+1 SOUR @SSF31@
+1 SOUR @SSF35@
 0 @F29008@ FAM
 1 HUSB @I58016@
 1 WIFE @I58017@
@@ -16471,6 +19337,13 @@
 1 CHIL @I33836@
 1 NOTE Filiation incertaine dans la branche de Mayeten Breinings. Vérifier la chronologie et les actes.
 1 SOUR @SSR12@
+0 @F44256@ FAM
+1 HUSB @I88512@
+1 CHIL @I44256@
+1 SOUR @SSF29@
+1 SOUR @SSF31@
+1 SOUR @SSF28@
+1 SOUR @SSF35@
 0 @F58016@ FAM
 1 HUSB @I116032@
 1 WIFE @I116033@
@@ -18807,6 +21680,399 @@
 0 @SVH6@ SOUR
 1 TITL AD Moselle • Volmunster, Nicolas Persem et Odile Klein, mariage n° 3189 du 12 février 1737, en bas à gauche · 9 NUM /735ED1E3, vue 161
 1 NOTE https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/161
+0 @SSF6@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Kurtz, n° 672, le mariage Forster et Kurtz, p. 81
+1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Kurtz%20Hans%201510-.pdf#page=81
+0 @SSF7@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Forster, nos 63 à 69, de Beeden à Völklingen, p. 7
+1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Forster%20Benedikt%201570-.pdf#page=7
+0 @SSF8@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Kurtz, n° 277, la famille Büch, p. 34
+1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Kurtz%20Hans%201510-.pdf#page=34
+0 @SSF9@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Büch, n° 695, mariage de 1731, p. 87
+1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=87
+0 @SSF10@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Büch, n° 684, mariage de 1700, p. 85
+1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=85
+0 @SSF11@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Büch, n° 674, Matthias et Anna Eva, p. 83
+1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=83
+0 @SSF12@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Karrenbauer, n° 1165, le couple Kurtz et Hubig, p. 142
+1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=142
+0 @SSF13@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Karrenbauer, n° 1167, le second couple de 1740, p. 143
+1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143
+0 @SSF14@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Büch, les Hubig de Niedersalbach, p. 84
+1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=84
+0 @SSF15@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Sebastian Kurtz, maître tailleur
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&oc=1&p=johann+sebastian
+0 @SSF16@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Angelika Reppert
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=reppert&p=anna+angelika
+0 @SSF17@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Christoph Kurtz
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=christoph
+0 @SSF18@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Elisabeth Lützenburger
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=elisabeth
+0 @SSF19@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Hans Georg Reppert
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=reppert&p=hans+georg
+0 @SSF20@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Theobald Hubig
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hubig&p=johann+theobald
+0 @SSF21@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Maria Catharina Lützenburger
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=maria+catharina
+0 @SSF22@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Christian Hubig
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hubig&p=christian
+0 @SSF23@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Maria Magdalena Büch
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=anna+maria+magdalena
+0 @SSF24@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Hans Lorenz Lützenburger
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=hans+lorenz
+0 @SSF25@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Gertrud Karrenbauer
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+gertrud
+0 @SSF26@ SOUR
+1 TITL FamilySearch • Johann Sebastian Kurtz, 1713–1792
+1 NOTE https://ancestors.familysearch.org/en/LHZ4-36D/johann-sebastian-kurtz-1713-1792
+0 @SSF27@ SOUR
+1 TITL FamilySearch • Anna Margaretha Kurtz, 1716–1780
+1 NOTE https://ancestors.familysearch.org/en/LHD2-9S2/anna-margaretha-kurtz-1716-1780
+0 @SSF28@ SOUR
+1 TITL H. Laufer • Die Huber und Reppert, décembre 2013, section Die Familie Reppert, nos 1, 2 et 12, Heimatkundlicher Verein Gersweiler
+1 NOTE https://www.hkv-gersweiler.de/huberreppert.htm
+0 @SSF29@ SOUR
+1 TITL Dr H. Brandt • Ahnenliste, Reipert, nos 2828, 5656, 11312 et 22624, et Reichel, nos 2829 et 5658
+1 NOTE https://www.brandt-krieger-r.de/Ahnen_R.htm
+0 @SSF30@ SOUR
+1 TITL Dr H. Brandt • Ahnenliste, Brünnel, n° 5659, Magdalena
+1 NOTE https://www.brandt-krieger-r.de/Ahnen_B.htm
+0 @SSF31@ SOUR
+1 TITL Dr H. Brandt • Quellennachweis, notices 86 et 119, communications de Jörg Richter et Gunter May
+1 NOTE https://www.brandt-krieger-r.de/Ahnen_Quellen.htm
+0 @SSF32@ SOUR
+1 TITL Geneanet • Serge Wendling, Hans Conrad Reppert, sa femme et ses parents
+1 NOTE https://gw.geneanet.org/sergewendling?lang=en&n=reppert&p=hans+conrad
+0 @SSF33@ SOUR
+1 TITL Geneanet • vati60, David Reppert ou Reipert, baptême et mariage à Lengefeld
+1 NOTE https://gw.geneanet.org/vati60?lang=de&n=reppert+reipert&oc=1&p=fbie+david
+0 @SSF34@ SOUR
+1 TITL Geneanet • Serge Wendling, David Reppert, variantes du mariage et des dates
+1 NOTE https://gw.geneanet.org/sergewendling?lang=en&n=reppert&p=david
+0 @SSF35@ SOUR
+1 TITL Geneanet • vati60, Christoff Reipert, variantes du nom et de la date de mariage
+1 NOTE https://gw.geneanet.org/vati60?lang=de&n=reipert+reppert&oc=1&p=christoff
+0 @SSF36@ SOUR
+1 TITL Geneanet • vati60, Margaretha Reichel, divergences sur les parents
+1 NOTE https://gw.geneanet.org/vati60?lang=de&n=reichel&oc=2&p=margaretha
+0 @SSF37@ SOUR
+1 TITL Geneanet • jms1269, Johann Conrad Reppert et Katharina Susanna Schneider, autre union proposée en 1638
+1 NOTE https://gw.geneanet.org/jms1269?lang=en&n=reppert&p=johann+conrad
+0 @SSF38@ SOUR
+1 TITL FamilySearch • Margaretha Reichel, 1590–1623, deux parents de la génération 1560
+1 NOTE https://ancestors.familysearch.org/en/GJMB-P2B/margaretha-reichel-1590-1623
+0 @STJ1354@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Peter Fischer
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=1&p=peter
+0 @STJ1355@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Catherine Elisabeth Kirch
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=catherine+elisabeth
+0 @STJ2708@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Joes Petrus Fischer
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&p=joes+petrus
+0 @STJ2710@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Georg Kirch
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=georg
+0 @STJ5378@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Hans Peter Kurtz
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=hans+peter
+0 @STJ5379@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Engel Brück
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=bruck&p=engel
+0 @SHZ174@ SOUR
+1 TITL Geneanet • Andreas Zewe, Georg Friedrich Huppert
+1 NOTE https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=georg+friedrich
+0 @SHZ175@ SOUR
+1 TITL Geneanet • Andreas Zewe, Katharina Elisabeth Kläs
+1 NOTE https://gw.geneanet.org/andreaszewe?lang=en&n=klas&oc=1&p=katharina+elisabeth
+0 @SHZ348@ SOUR
+1 TITL Geneanet • Andreas Zewe, Johann Jakob Huppert
+1 NOTE https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=johann+jakob
+0 @SHZ349@ SOUR
+1 TITL Geneanet • Andreas Zewe, Maria Elisabeth Krebs
+1 NOTE https://gw.geneanet.org/andreaszewe?lang=en&n=krebs&oc=1&p=maria+elisabeth
+0 @SHZ696@ SOUR
+1 TITL Geneanet • Andreas Zewe, Johann Dietrich Huppert
+1 NOTE https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=johann+dietrich
+0 @SHZ697@ SOUR
+1 TITL Geneanet • Andreas Zewe, Anna Katharina Schmidt
+1 NOTE https://gw.geneanet.org/andreaszewe?lang=en&n=schmidt&oc=8&p=anna+katharina
+0 @SVH7@ SOUR
+1 TITL AD Moselle • Volmunster, baptêmes n° 646 et n° 647 de Nicolas Huth et Nicolas Persem, mai et juin 1710 · 9 NUM /735ED1E2, vue 8
+1 NOTE https://www.archives57.com/ark:/23948/1472837.1829556/dao/0/8
+0 @SVH8@ SOUR
+1 TITL AD Moselle • Volmunster, baptême de Marie Madeleine Hullard, n° 831, le 17 mai 1714, en bas à gauche · 9 NUM /735ED1E2, vue 27
+1 NOTE https://www.archives57.com/ark:/23948/1472837.1829556/dao/0/27
+0 @SVH9@ SOUR
+1 TITL AD Moselle • Volmunster, mariages de janvier et de septembre 1712, nos 1147 et 1148 · 9 NUM /735ED1E2, vue 67
+1 NOTE https://www.archives57.com/ark:/23948/1472837.1829556/dao/0/67
+0 @SVH10@ SOUR
+1 TITL AD Moselle • Volmunster, mariage Huth et Leibham le 23 novembre 1706, n° 563, à droite · 9 NUM /735ED1E1, vue 86
+1 NOTE https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/86
+0 @SVH11@ SOUR
+1 TITL AD Moselle • Volmunster, mariage du 8 novembre 1706, n° 560 à gauche, Jacques et Catherine Thomas · 9 NUM /735ED1E1, vue 85
+1 NOTE https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/85
+0 @SLY75@ SOUR
+1 TITL AD Moselle • Freyming, naissance d’Évelyne Jacqueline Anne Hewener, n° 7 de janvier 1949, en haut à droite · 9 NUM /8E243, vue 428
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/428
+0 @SLY76@ SOUR
+1 TITL Registre des entreprises • SCI ATE, André Thisse et Évelyne Thisse née Hewener, cogérants
+1 NOTE https://www.pappers.fr/entreprise/sci-ate-453648099
+0 @SPA1@ SOUR
+1 TITL Le Républicain Lorrain • Sylviane Ajdnik née Olczak, 22 décembre 2020, réf. 983797100_LRL_1
+1 NOTE https://www.libramemoria.com/defunts/ajdnik-sylviane/f7dca898b7eb45aa8178da3bbc9e4dc1
+0 @SPA2@ SOUR
+1 TITL Le Républicain Lorrain • Robert Ajdnik, 11 mars 2018, réf. 935833500_LRL_1
+1 NOTE https://www.libramemoria.com/defunts/ajdnik-robert/1fca1d2e00f64598bc7adf366a3e5ad8
+0 @SPA3@ SOUR
+1 TITL Fichier des décès • Robert Ajdnik à Saint-Avold le 10 mars 2018, n° 162
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-ajdnik
+0 @SPA4@ SOUR
+1 TITL Fichier des décès • Sylviane Olczak à Saint-Avold le 19 décembre 2020, n° 801
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-olczak
+0 @SLY77@ SOUR
+1 TITL Dernières Nouvelles d’Alsace • Portrait de Mariette Kaleta à 90 ans, Kaltenhouse, 10 novembre 2019
+1 NOTE https://www.dna.fr/edition-de-haguenau/2019/11/10/mariette-kaleta-90-ans
+0 @SLY78@ SOUR
+1 TITL Dernières Nouvelles d’Alsace • Mariette Kaleta née Leydinger, avis du 29 mars 2026
+1 NOTE https://www.libramemoria.com/defunts/kaleta-mariette/c3186265c1224bc38832501c9b0cb0c8
+0 @SLY79@ SOUR
+1 TITL Fichier des décès • Alexandre Kaleta, décédé le 1er mai 2001 à Kaltenhouse, n° 9
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-kaleta
+0 @SLY80@ SOUR
+1 TITL AD Moselle • Freyming, mariage d’Alexandre Kaleta, 28 avril 1950 n° 33 · 9 NUM /8E243, vue 474
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/474
+0 @SLY81@ SOUR
+1 TITL AD Moselle • Freyming, mariage de Mariette Leydinger, 28 avril 1950 n° 33 · 9 NUM /8E243, vue 479
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/479
+0 @STJ2689@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Anna Barbara Kurtz
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=anna+barbara
+0 @SLY82@ SOUR
+1 TITL Filae • Arbre de Micka, recherche de Mariette Leydinger avec les parents François Adam Leydinger et Mathilde Bossenmeyer
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Mariette&ffn=Francois+Adam&fln=Leydinger&mfn=Mathilde&mln=Bossenmeyer
+0 @SLY83@ SOUR
+1 TITL GEDBAS • Mathilde Bossenmeyer de Kaltenhouse
+1 NOTE https://gedbas.genealogy.net/person/show/1400729738
+0 @SVH12@ SOUR
+1 TITL AD Moselle • Volmunster, mariage de Nicolas Hullard et Marie Élisabeth Meyer le 17 mai 1713, n° 1154, en haut à gauche · 9 NUM /735ED1E2, vue 69
+1 NOTE https://www.archives57.com/ark:/23948/1472837.1829556/dao/0/69
+0 @SVH13@ SOUR
+1 TITL Greg Wolf • Nicolas Houlard et Marie Élisabeth Meyer, mariage de 1713
+1 NOTE https://greg-wolf.com/ancetres/dat13.htm
+0 @STR4@ SOUR
+1 TITL Bistumsarchiv Trier • Répertoire de mars 2026, Wadgassen, Maria Heimsuchung, Kb 2, 6, 8 et 10, page 435
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=437
+0 @STR5@ SOUR
+1 TITL Bistumsarchiv Trier • Répertoire de mars 2026, Limbach, St. Willibrord, Kb 3 et 5, page 225
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=227
+0 @STR6@ SOUR
+1 TITL Archion • Bistumsarchiv Trier, Heusweiler, Maria Heimsuchung, registre des baptêmes 1856–1893, Kb 3
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/heusweiler-maria-heimsuchung/393255
+0 @SCF20@ SOUR
+1 TITL Filae • Relevés associatifs du décès de Marie Thérèse Elisabeth Crouvoisier, recherche par Joseph Jean Baptiste et Élise Hubsch
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&ffn=Joseph+Jean+Baptiste&fln=Crouvoisier&mfn=Elise&mln=Hubsch&fn=Marie+Therese+Elisabeth
+0 @SCF21@ SOUR
+1 TITL Filae • Ma généalogie, Liliane Marguerite Crouvoisier, recherche avec les deux parents proposés et Lucien Leydinger
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&ffn=Joseph+Jean+Baptiste&fln=Crouvoisier&mfn=Elise&mln=Hubsch&fn=Liliane&pln=Leydinger&pfn=Lucien
+0 @SCF22@ SOUR
+1 TITL AD Moselle • Dieuze, table des décès de 1933 à 1942, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 647
+1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/647
+0 @SCF23@ SOUR
+1 TITL AD Moselle • Dieuze, table des naissances de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 666
+1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/666
+0 @SCF24@ SOUR
+1 TITL AD Moselle • Dieuze, table des décès de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 703
+1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/703
+0 @SCF25@ SOUR
+1 TITL AD Moselle • Creutzwald, table des naissances de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E163, vue 518
+1 NOTE https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/518
+0 @SCF26@ SOUR
+1 TITL AD Moselle • Creutzwald, table des décès de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E163, vue 658
+1 NOTE https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/658
+0 @SCF27@ SOUR
+1 TITL AD Moselle • Freyming, table des décès de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E243, vue 507
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/507
+0 @SCF28@ SOUR
+1 TITL AD Moselle • Merlebach, table des décès de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E462, vue 518
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/518
+0 @SKG1@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Catharina Margarethe Kurtz, OFB Völklingen I, n° 403
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=catharina+margarethe
+0 @SKG2@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Georg Forster, OFB Völklingen I, n° 403
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=forster&p=johann+georg
+0 @SKG3@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Karolina Maria Forster, 1822
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=forster&oc=1&p=karolina+maria
+0 @SKG4@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Sebastian Kurtz, OFB Völklingen I, n° 1012
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&oc=3&p=johann+sebastian
+0 @SKG5@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Catharina Margaretha Rupprecht
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=catharina+margaretha
+0 @SKG6@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Georg Kurtz, les deux Catharina, tante et nièce
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&oc=11&p=johann+georg
+0 @SKG7@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Christian Breyer, OFB Wadgassen III, n° 4596
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&p=christian
+0 @SKG8@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Josephine Sabine Truntzler
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=josephine+sabine
+0 @SKG9@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Paul Truntzler, OFB Wadgassen II, n° 3966
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=paul
+0 @SKG10@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Margaretha Karolina Forster
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=forster&p=margaretha+karolina
+0 @SKG11@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Katharine Elisabetha Huppert
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=huppert&p=katharine+elisabetha
+0 @SKG12@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Sebastian Forster
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=forster&p=johann+sebastian
+0 @SKG13@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Mathilde Breyer à Wadgassen
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&p=mathilde
+0 @SKG14@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Breyer à Wadgassen en 1887
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&p=johann
+0 @SKG15@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Breyer à Wadgassen en 1888
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&oc=1&p=johann
+0 @SKG16@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Katharina Bürtin, OFB Wadgassen II, n° 3962
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burtin&p=katharina
+0 @SKG17@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Joseph Bürtin, OFB Wadgassen I, n° 517
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burtin&p=joseph
+0 @SKG18@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Barbara Haen
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&p=barbara
+0 @SKG19@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Andreas Haen, OFB Wadgassen I, nos 1454 et 1630
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&p=andreas
+0 @SKG20@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Margarethe Thiel
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiel&p=margarethe
+0 @SKG21@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Haen, OFB Lisdorf n° 1277, Wadgassen n° 1453
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&oc=1&p=johann
+0 @SKG22@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Maria Schmitt
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=7&p=maria
+0 @SKG23@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Thiel, OFB Wadgassen n° 3875
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiel&p=johann
+0 @SKG24@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Eva Fritz, OFB Wadgassen n° 1188
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&p=eva
+0 @SSF39@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, livre Forster, n° 69, p. 8, note sur l’âge de la mère en 1822
+1 NOTE https://ahnen-im-saarland.de/Familienbuecher/FB%20Forster%20Benedikt%201570-.pdf#page=8
+0 @SSB4@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index du livre de Bous, Bürtin et Haen, p. 67
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=67
+0 @SVH14@ SOUR
+1 TITL AD Moselle • Volmunster, sépulture d’Élisabeth Mayer, femme de Nicolas Hullar, le 23 décembre 1737, n° 3297 en bas à gauche · 9 NUM /735ED1E3, vue 173
+1 NOTE https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/173
+0 @SVH15@ SOUR
+1 TITL AD Moselle • Volmunster, baptême d’Anne Odile Klein, n° 438 en mars 1707, page de droite · 9 NUM /735ED1E1, vue 56
+1 NOTE https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/56
+0 @SCF29@ SOUR
+1 TITL AD Moselle via Geneanet • Retour du Tarn-et-Garonne, convoi 55 du 21 novembre 1940, index Crouvoisier, NUM/3W70/56
+1 NOTE https://es.geneanet.org/registros/view/2187529/15?individu_filter=56362236
+0 @SCF30@ SOUR
+1 TITL Filae • Hubert Eugène Crouvoisier, recherche par Jean Baptiste, Marie Félicie Robert et Anne
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&ffn=Jean+Baptiste&mfn=Marie+Felicie&mln=Robert&fn=Hubert&pfn=Anne
+0 @SKG25@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Catharina Margaretha Kurtz, 1761–1838
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=catharina+margaretha
+0 @SKG26@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Maria Johanetta Kurtz, OFB Völklingen I, n° 187
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=maria+johanetta
+0 @SKG27@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Elisabeth Kurtz, épouse Klicker
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=anna+elisabeth
+0 @SKG28@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Maria Catharina Klicker, OFB Völklingen I, n° 1568
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=maria+catharina
+0 @SKG29@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Nicolaus Rupprecht
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+nicolaus
+0 @SCF31@ SOUR
+1 TITL Geneanet • hthomas, Hubert Eugène Crouvoisier
+1 NOTE https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hubert+eugene
+0 @SCF32@ SOUR
+1 TITL Geneanet • hthomas, Anne Beringer
+1 NOTE https://gw.geneanet.org/hthomas?lang=en&n=beringer&p=anne
+0 @SCF33@ SOUR
+1 TITL Fichier des décès • Anne Cécile Beringer, 1996, Haguenau n° 606
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-beringer
+0 @SKG30@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Margarethe Eberhard, Wehrden n° 1889 et Wadgassen II n° 3940
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=1&p=anna+margarethe
+0 @SKG31@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Peter Everhard, Völklingen I n° 319
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=everhard&p=johann+peter
+0 @SKG32@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Katharina Karrenbauer, Wadgassen I n° 858
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+katharina
+0 @SKG33@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Eva Burg, Wadgassen II n° 2451
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=anna+eva
+0 @SKG34@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Paul Burg, Völklingen I n° 209
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=paul
+0 @SKG35@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Meyer, Wadgassen I n° 527
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=meyer&oc=3&p=anna
+0 @SKG36@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Fischer, Wadgassen II n° 2446
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=7&p=anna
+0 @SKG37@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Peter Fischer, Wadgassen I n° 1055
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=4&p=peter
+0 @SKG38@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Elisabeth Kirch
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kirch&p=elisabeth
+0 @SKG39@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Katharina Elisabetha Kläs, piste FamilySearch
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klas&p=katharina+elisabetha
+0 @SKG40@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Maria Elisabeth Krebs, piste FamilySearch
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=krebs&p=maria+elisabeth
+0 @SKG41@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Hans Matthais Kläs, piste FamilySearch
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klas&p=hans+matthais
+0 @SSF40@ SOUR
+1 TITL Rudolf Klein • Nachkommen von Cuntz Franz, p. 75, génération 8, famille Kurtz et Rupprecht
+1 NOTE https://www.ahnen-im-saarland.de/Nachfahren/Franz%20Cuntz-1570.pdf#page=75
+0 @SVH16@ SOUR
+1 TITL AD Moselle • Volmunster, baptême de Marie Élisabeth Mayer, n° 114 du 25 novembre 1688, fin du cahier d’Eschviller à gauche · 9 NUM /735ED1E1, vue 15
+1 NOTE https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/15
+0 @SLY84@ SOUR
+1 TITL Service historique de la Défense • Erich Leydinger, dossier individuel AC 21 P 226629, Alsaciens et Lorrains décédés entre 1939 et 1945
+1 NOTE https://francearchives.gouv.fr/fr/facomponent/7f541e8c5d9de8105ef2fb15c789e795dca97583
 0 @SENT8@ SOUR
 1 TITL Répertoire Sirene • Société Pieper Associés, 1993–2011, SIREN 392369302
 1 NOTE https://recherche-entreprises.api.gouv.fr/search?q=392369302

@@ -20,7 +20,7 @@ function expand(on){document.body.classList.toggle('expanded',on);$('#expand').i
 function home(){remember();root=selected=1;mode=0;fit(false);go(0)}
 // Opens the fan on another ancestor, for the links kept in the dossiers.
 function branchTree(id=5){
- remember();pistes=true;root=selected=id;mode=0;depth=({5:7,6:7,21:6,44:6,168:5,192:5,354:7})[id]||6;fit(false);go(0);
+ remember();pistes=true;root=selected=id;mode=0;depth=({5:7,6:7,21:6,44:6,86:6,1383:7,168:6,192:5,354:7})[id]||6;fit(false);go(0);
  $('#workspace').scrollIntoView({block:'start'});
 }
 function gap(id,sex){let i=({5:8,12:12,13:12,34:4,35:4,64:9,65:9})[id];modal((sex?'Mère':'Père')+' à identifier',`<p>La filiation de ${e(nameOf(P[id]))} reste à établir. ${id===5?'À Merlebach, comparer la naissance n° 24 de 1928 au mariage n° 80 de 1952, puis au décès n° 379 de Forbach.':id===12||id===13?'Lire le mariage n° 50 du 22 août 1928 à Freyming et la naissance de Lucien, n° 116 de 1936 à Merlebach.':'Chercher en priorité une naissance ou un mariage citant les deux parents.'}</p>${member(P[id])}${id===5?dossierLink('originesbreyer'):[12,13].includes(id)?dossierLink('originesleydinger'):''}<button class="btn mt" ${i!==undefined?'data-letter="'+i+'"':'data-nav="5"'}>Voir les démarches</button>`)}
@@ -111,6 +111,8 @@ function openReference(){
  }
  if(key==='arbreyvette')return branchTree();
  if(key==='arbresarre')return branchTree(21);
+ if(key==='arbreverriers')return branchTree(1383);
+ if(key==='arbreforster')return branchTree(86);
  if(key==='arbretrunzler')return branchTree(168);
  if(key==='arbrefalck')return branchTree(192);
  if(key==='arbrekupper')return branchTree(44);

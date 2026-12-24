@@ -4,6 +4,8 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 ## Les familles
 
+[Les verriers de Klarenthal](https://racines.pieper.fr/#reppert) · [L’arbre de la branche saxonne](https://racines.pieper.fr/#arbreverriers) · [Les trois chemins](https://racines.pieper.fr/#kurtz) · [Les deux Catharina](https://racines.pieper.fr/#homonymes) · [Le mariage de 1713](https://racines.pieper.fr/#meyer)
+
 [Répertoire des proches](https://racines.pieper.fr/#proches) · [La fiche d’Alain Pister](https://racines.pieper.fr/#proche-930022) · [Celle de Juliette Breyer](https://racines.pieper.fr/#proche-920001)
 
 [Alain Pister au conseil municipal de Spicheren](https://racines.pieper.fr/#alain) · [Le mariage Huth et Persem](https://racines.pieper.fr/#huth) · [Les Sacksteder de Falck](https://racines.pieper.fr/#sacksteder)
@@ -37,7 +39,7 @@ Les [vingt-deux dossiers](archives/Familles.md) regroupent les photographies, le
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 156 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 34 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 238 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 34 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -56,13 +58,13 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 720 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 849 personnes, dont 726 fiches dans l’ascendance et 123 proches, réparties sur 405 familles
+- [Index des 855 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 937 personnes, dont 808 fiches dans l’ascendance et 129 proches, réparties sur 449 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
 
-Les deux scripts Python utilisent la bibliothèque standard de Python 3.9 ou ultérieur. Depuis la racine du dépôt, `python3 scripts/hors-ligne.py` produit le fichier autonome et le ZIP statique dans `dist`. La commande `python3 scripts/export.py` régénère le GEDCOM, le CSV et le tableau de `SOURCES.md`. Avec Node.js, `node scripts/dossiers.mjs` produit `archives/Familles.md` depuis `public/branches.js` et vérifie les renvois aux sources, aux courriers et aux photographies. Ajouter `--check` pour contrôler le document sans le réécrire. En cas de mise à jour des fratries, vérifier aussi les liens familiaux dans `scripts/export.py`. Les dates issues des tableaux de famille et les filiations à confirmer sont signalées dans les notes du GEDCOM.
+Les scripts Python utilisent la bibliothèque standard de Python 3.9 ou ultérieur. Depuis la racine du dépôt, `python3 scripts/hors-ligne.py` produit le fichier autonome et le ZIP statique dans `dist`. La commande `python3 scripts/export.py` régénère le GEDCOM, le répertoire des proches dans `public/proches.js`, le CSV et le tableau de `SOURCES.md`. Avec Node.js, `node scripts/dossiers.mjs` produit `archives/Familles.md` depuis `public/branches.js` et vérifie les renvois aux sources, aux courriers et aux photographies. Ajouter `--check` pour contrôler le document sans le réécrire. La commande `node scripts/proches.mjs` vérifie les fiches et les liens réciproques à chaque mise à jour des fratries. Les dates issues des tableaux de famille et les filiations à confirmer sont signalées dans les notes du GEDCOM.
 
 ## Sources
 

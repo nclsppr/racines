@@ -24,7 +24,21 @@ const covered=new Set([...dossiers.originesbreyer.ids,...dossiers.bonhomme.ids,.
 const breyer=Object.values(people).filter(p=>p.breyer);
 assert(breyer.every(p=>covered.has(p.id)));
 assert(dossiers.originesbreyer.warning.includes(breyer.length+' fiches'));
-assert.equal(Math.max(...breyer.map(p=>p.generation))-people[5].generation+1,13);
+// An ancestor can be reached from siblings in different generations.
+function lengths(n,goal){
+ if(!n)return [];
+ if(n===goal)return [1];
+ const p=people[n];
+ return [...lengths(p.father,goal),...lengths(p.mother,goal)].map(k=>k+1);
+}
+assert.deepEqual(lengths(5,88512).sort((a,b)=>a-b),[15,15,16]);
+assert.deepEqual(lengths(5,1383).sort((a,b)=>a-b),[9,9,10]);
+assert.deepEqual(lengths(5,700).sort((a,b)=>a-b),[8,9]);
+assert.equal(people[173].birth,'5 DEC 1777');
+assert.equal(people[709].wedding,'17 mai 1713 à Volmunster');
+assert(!people[709].birth && people[709].baptism==='17 mai 1714');
+assert(!people[11064].mother);
+assert.equal(dossiers.sarre.sections[passagesDirects.lengefeld[1]][0].includes('1482'),true);
 const leydinger=Object.values(people).filter(p=>p.leydinger||p.walter);
 assert(leydinger.every(p=>dossiers.originesleydinger.ids.includes(p.id)));
 assert.equal(Math.max(...leydinger.map(p=>p.generation))-people[6].generation+1,10);

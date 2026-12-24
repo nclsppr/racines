@@ -41,7 +41,7 @@ for(const n of pending){
 const kinSections={
  juliette:[920001],thisse:[920002,920003,920004,920005],patrick:[930001,930002],
  pierrejean:[930003],pister:[930004,930005],alain:[930022,930023,930024,930025],
- pawlak:[930006,930007,930008,930009],kupper:[930010,930011,930012],
+ ajdnik:[930026,930027,930028],wadgassenbreyer:[940019,940020,940021,940001],heerlen:[940002],pawlak:[930006,930007,930008,930009],kupper:[930010,930011,930012],
  julie:[930013,930014,930015,930016,930020,930021],vachs:[930017,930018,930019],
  kieffer:[940011,940012],possert:[940015],simon:[940013],cordonnier:[940014],
  teterchen:[940018],gaspard:[940016],heimsbrunn:[940017],mohr:[940010],
@@ -52,6 +52,7 @@ function expandKin(key,i){
  if(!found)return '';
  return '<div class="kin-jumps">'+found[1].map(n=>`<button class="pill" data-relative="${n}">${ic('people')}${e(nameOf(relatives[n]))}</button>`).join('')+'</div>';
 }
+const around=p=>('Autour '+(/^[aeiouyhàéèêëîïôùü]/i.test(circle(p))?'d’':'de ')+circle(p));
 const kinList=Object.values(relatives).sort((a,b)=>
  (a.surname||a.given).localeCompare(b.surname||b.given,'fr')||a.given.localeCompare(b.given,'fr')||a.id-b.id);
 function relativeMatches(terms,withKin=false){
@@ -63,7 +64,7 @@ function relativeMatches(terms,withKin=false){
 }
 function relativeMember(id,detail){
  const p=relatives[id],t=familyTrail.get(id),anchor=P[t.anchor],b=branches[t.anchor];
- const title=detail===undefined?'Autour de '+circle(anchor):detail;
+ const title=detail===undefined?around(anchor):detail;
  const subtitle=[title,dates(p),detail===undefined&&t.possible?'Lien à vérifier':''].filter(Boolean).join(' · ');
  return `<button class="member" data-relative="${id}"><span class="avatar" style="background:${color[b]}">${e(initials(p))}</span><span><b>${e(nameOf(p))}</b><small>${e(subtitle||'Proche')}</small></span>${ic('next')}</button>`;
 }
@@ -89,7 +90,7 @@ function relativePage(id){
  const [key,i]=story?passagesDirects[story]:[];
  const context=story?dossierLink(key,dossiers[key].sections[i][0],i):'';
  const clue=t.possible?`<p class="alert">Le rattachement à la famille de ${e(circle(anchor))} reste à vérifier.</p>`:'';
- modal(e(nameOf(p)),`<div class="hint">Famille · Autour de ${e(circle(anchor))}</div>${clue}
+ modal(e(nameOf(p)),`<div class="hint">Famille · ${e(around(anchor))}</div>${clue}
   <div class="events">
    ${p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):''}
    ${marriages.join('')}
