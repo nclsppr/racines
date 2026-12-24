@@ -1,20 +1,21 @@
 let extra='';
-const titles=['L’arbre de Nicolas Pieper','Les familles','L’atlas familial','Au fil du temps','L’album de famille','Le carnet de recherche'];
+const titles=['La famille de Gérard et Chantal Pieper','Les familles','L’atlas familial','Au fil du temps','L’album de famille','Le carnet de recherche'];
 function go(n){
  tab=n;A.close();if(n)expand(false);
  $$('#nav button').forEach((el,i)=>{el.classList.toggle('active',n===i);el.setAttribute('aria-current',n===i?'page':'false')});
  $('#tree').hidden=$('#extra').hidden=!!n;$('#page').hidden=!n;
- const sky=$('#sky');sky.dataset.page=n;sky.style.setProperty('--art','url("'+banners[n]+'")');
- $('#title').textContent=titles[n];document.title=n?titles[n]+' · Racines':'Racines · L’arbre de Nicolas Pieper';
- $('#sub').innerHTML=[`<button data-act="search"><b>${people.length}</b> fiches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button>`,familyTab===2?kinList.length+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, ses trois sœurs et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
+ $('#sky').style.setProperty('--art','url("'+banners[n]+'")');
+ $('#title').textContent=titles[n];document.title=n?titles[n]+' · Racines':'Racines · La famille de Gérard et Chantal Pieper';
+ $('#sub').innerHTML=[`<span>L’arbre de</span>${kinOrder.map(i=>`<button data-family="${i}">${family[i][0]}</button>`).join('')}`,familyTab===2?kinList.length+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, Elisabeth, Emilie, Magali et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives][n]():'';
- if(n===0){renderTree();if(!extra){extra=`<div class="trailers">
+ if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${people.length}</b> fiches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button></div><div class="trailers">
  <button class="tile" data-act="story">${img('metier-13','','loading="lazy"')}<span class="cap"><b>Les emmurés de Merlebach</b><small>Le récit d’avril 1962</small></span></button>
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
  <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} tirages de famille et de lieux</small></span></button></div>
  <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Yvette Breyer, d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').innerHTML=extra}}
- if(n===2)mapInit();window.scrollTo(0,0);
+ if(n===2)mapInit();skyPage(n);window.scrollTo(0,0);
 }
+function toTree(smooth){$('#tree').scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'})}
 function expand(on){document.body.classList.toggle('expanded',on);$('#expand').innerHTML=ic(on?'x':'expand');$('#expand').ariaLabel=on?'Réduire la vue':'Plein écran';$('#expand').title=$('#expand').ariaLabel}
 function home(){remember();root=selected=1;mode=0;fit(false);go(0)}
 // Opens the fan on another ancestor, for the links kept in the dossiers.
@@ -24,7 +25,7 @@ function branchTree(id=5){
 }
 function gap(id,sex){let i=({5:8,12:12,13:12,34:4,35:4,64:9,65:9})[id];modal((sex?'Mère':'Père')+' à identifier',`<p>La filiation de ${e(nameOf(P[id]))} reste à établir. ${id===5?'À Merlebach, comparer la naissance n° 24 de 1928 au mariage n° 80 de 1952, puis au décès n° 379 de Forbach.':id===12||id===13?'Lire le mariage n° 50 du 22 août 1928 à Freyming et la naissance de Lucien, n° 116 de 1936 à Merlebach.':'Chercher en priorité une naissance ou un mariage citant les deux parents.'}</p>${member(P[id])}${id===5?dossierLink('originesbreyer'):[12,13].includes(id)?dossierLink('originesleydinger'):''}<button class="btn mt" ${i!==undefined?'data-letter="'+i+'"':'data-nav="5"'}>Voir les démarches</button>`)}
 document.addEventListener('click',ev=>{
- let b=ev.target.closest('button,[data-gap],[data-id],[data-town]');if(!b)return;
+ let b=ev.target.closest('button,[data-gap],[data-id],[data-town],[data-family]');if(!b)return;
  let d=b.dataset;
  if('home'in d)return home();
  if('index' in d){
@@ -32,7 +33,8 @@ document.addEventListener('click',ev=>{
    A.querySelector('.lineages summary').focus({preventScroll:true});
    return;
  }
- if(d.nav)return go(+d.nav);
+ if(d.nav){go(+d.nav);if(!+d.nav)toTree();return}
+ if(d.depth)return sky3.dive(+d.depth);
  if(d.jump!==undefined)return jumpToPassage(d.jump);
  if(d.side!==undefined){
    familySide=d.side;
@@ -71,7 +73,9 @@ document.addEventListener('click',ev=>{
  if(d.town){town=d.town;drawMap();return}
  if(d.map){if(+d.map===0){tx=ty=0;mapScale=1}else{let old=mapScale;mapScale=Math.min(8,Math.max(1,mapScale*+d.map));tx*=mapScale/old;ty*=mapScale/old}drawMap();return}
  switch(d.act){
- case 'dossiers':familySide='all';familyTab=1;go(1);break;case 'story':story();break;case 'path':modal('Chemin de parenté',ancestors(selected));break;case 'about':about();break;case 'search':search();break;case 'help':help();break;case 'close':A.close();break;
+ case 'dossiers':familySide='all';familyTab=1;go(1);break;case 'story':story();break;case 'tree':toTree();break;case 'descend':sky3?sky3.dive(1986):toTree();break;case 'surface':scrollTo({top:0,behavior:'smooth'});break;
+ case 'motion':{const off=!sky3.paused;sky3.pause(off);b.innerHTML=ic(off?'play':'pause');b.setAttribute('aria-pressed',off);b.ariaLabel=b.title=off?'Relancer l’animation':'Arrêter l’animation';break}
+ case 'path':modal('Chemin de parenté',ancestors(selected));break;case 'about':about();break;case 'search':search();break;case 'help':help();break;case 'close':A.close();break;
  case 'copy':{let input=$('#model');input.focus();input.select();try{b.textContent=document.execCommand('copy')?'Copié':'Copier la sélection'}catch{b.textContent='Copier la sélection'}break}
  case 'back':if(hist.length){[root,selected,mode,depth,pistes]=hist.pop();spaceDepth=18;fit(false);renderTree()}break;
  case 'in':scaleBy(1.34);break; case 'out':scaleBy(1/1.34);break;case 'fit':fit();break;case 'expand':expand(!document.body.classList.contains('expanded'));break

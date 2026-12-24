@@ -63,7 +63,7 @@ function draw3(){
   const year=medianYear(levels[i]);rings.push({at:new T.Vector3(-r,depthOf(i),0),i,text:(space.clientWidth<520?'G':'Génération ')+(P[root].generation+i)+(i&&year?' · '+year:'')});
  }
  const halo=dots.filter(d=>d.i<3||d.id===selected);
- label.innerHTML=halo.map(o=>`<button class="lbl ${o.id===selected?'current':''}" data-id="${o.id}">${e(short(P[o.id]))}</button>`).join('')+rings.map(r=>`<span class="lvl">${r.text}</span>`).join('');
+ label.innerHTML=halo.map(o=>`<button class="lbl ${o.id===selected?'current':''}" data-id="${o.id}">${e(who(P[o.id]))}</button>`).join('')+rings.map(r=>`<span class="lvl">${r.text}</span>`).join('');
  const names=[...label.querySelectorAll('.lbl')],marks=[...label.querySelectorAll('.lvl')],center=new T.Vector3(0,-HEIGHT*.6,0);
  let shown=maxI;
  function reveal(v){

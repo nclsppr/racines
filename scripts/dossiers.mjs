@@ -46,7 +46,7 @@ for(const [title,illustration,ids,,refs=[]] of jobs){
   refs.forEach(ref=>assert(sources[ref], ref));
 }
 const lines=['# Histoires et parentés', '',
-  'Ces récits complètent les fiches de l’arbre. Les numéros Sosa concernent les ascendants de Nicolas. Les frères et sœurs des ascendants sont présentés avec leur famille. Les filiations présumées sont signalées dans l’arbre et les dossiers.', '',
+  'Ces récits complètent les fiches de l’arbre. Les numéros Sosa concernent les ascendants des quatre enfants de Gérard et Chantal. Les frères et sœurs des ascendants sont présentés avec leur famille. Les filiations présumées sont signalées dans l’arbre et les dossiers.', '',
   '[Ouvrir les dossiers sur Racines](https://racines.pieper.fr/#dossiers) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien) · [Consulter l’index des sources](../SOURCES.md)', ''];
 let passages=0;
 for(const [key,d] of Object.entries(dossiers)){

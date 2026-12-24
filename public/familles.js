@@ -1,6 +1,7 @@
 // Les fiches Sosa vivent dans P. Les autres personnes et les liens viennent de l’export.
 const relatives=entourage.people, disputed=new Set(entourage.challenged);
 const households=new Map(), kinship=new Map(), familyTrail=new Map();
+const circle=p=>p.id===1?'la fratrie':short(p);
 const kinName=id=>P[id]||relatives[id];
 function linkKin(a,b,role,possible=false){
  if(a===b)return;
@@ -62,7 +63,7 @@ function relativeMatches(terms,withKin=false){
 }
 function relativeMember(id,detail){
  const p=relatives[id],t=familyTrail.get(id),anchor=P[t.anchor],b=branches[t.anchor];
- const title=detail===undefined?'Autour de '+short(anchor):detail;
+ const title=detail===undefined?'Autour de '+circle(anchor):detail;
  const subtitle=[title,dates(p),detail===undefined&&t.possible?'Lien à vérifier':''].filter(Boolean).join(' · ');
  return `<button class="member" data-relative="${id}"><span class="avatar" style="background:${color[b]}">${e(initials(p))}</span><span><b>${e(nameOf(p))}</b><small>${e(subtitle||'Proche')}</small></span>${ic('next')}</button>`;
 }
@@ -83,17 +84,17 @@ function relativePage(id){
  const p=relatives[id];if(!p)return;
  const t=familyTrail.get(id),anchor=P[t.anchor],families=households.get(id);
  const refs=[...new Set([...p.sources,...families.flatMap(f=>f.sources)])];
- const marriages=families.filter(f=>f.adults.includes(id)&&f.wedding).map(f=>fact('people','Mariage',f.wedding));
+ const marriages=families.filter(f=>f.adults.includes(id)&&f.wedding).map(f=>fact('rings','Mariage',f.wedding));
  const story=Object.keys(kinSections).find(k=>kinSections[k].includes(id));
  const [key,i]=story?passagesDirects[story]:[];
  const context=story?dossierLink(key,dossiers[key].sections[i][0],i):'';
- const clue=t.possible?`<p class="alert">Le rattachement à la famille de ${e(short(anchor))} reste à vérifier.</p>`:'';
- modal(e(nameOf(p)),`<div class="hint">Famille · Autour de ${e(short(anchor))}</div>${clue}
+ const clue=t.possible?`<p class="alert">Le rattachement à la famille de ${e(circle(anchor))} reste à vérifier.</p>`:'';
+ modal(e(nameOf(p)),`<div class="hint">Famille · Autour de ${e(circle(anchor))}</div>${clue}
   <div class="events">
    ${p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):''}
    ${marriages.join('')}
    ${p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):''}
-   ${p.occupation?fact('book','Activité',p.occupation):''}
+   ${p.occupation?fact('tool','Activité',p.occupation):''}
   </div>
   ${p.note?`<p class="mt">${e(p.note)}</p>`:''}
   ${id===930022?`<a class="under mt" href="${e(S.PI3.url)}" target="_blank" rel="noopener noreferrer">Voir le portrait dans le bulletin de Spicheren ${ic('external')}</a>`:''}

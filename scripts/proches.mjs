@@ -8,7 +8,7 @@ const document={
  querySelector:key=>elements[key]??={innerHTML:'',focus(){},showModal(){},querySelector:()=>({focus(){}})},
  querySelectorAll:()=>[]
 };
-const script=['data','images','main','pages','branches','archive','proches','familles'].map(k=>read(k+'.js')).join('\n');
+const script=['data','images','icons','main','pages','branches','archive','proches','familles'].map(k=>read(k+'.js')).join('\n');
 const check=`
 const markup=relativesIndex();
 assert(kinList.length>100);

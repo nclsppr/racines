@@ -1,6 +1,6 @@
 # Histoires et parentés
 
-Ces récits complètent les fiches de l’arbre. Les numéros Sosa concernent les ascendants de Nicolas. Les frères et sœurs des ascendants sont présentés avec leur famille. Les filiations présumées sont signalées dans l’arbre et les dossiers.
+Ces récits complètent les fiches de l’arbre. Les numéros Sosa concernent les ascendants des quatre enfants de Gérard et Chantal. Les frères et sœurs des ascendants sont présentés avec leur famille. Les filiations présumées sont signalées dans l’arbre et les dossiers.
 
 [Ouvrir les dossiers sur Racines](https://racines.pieper.fr/#dossiers) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien) · [Consulter l’index des sources](../SOURCES.md)
 
@@ -570,11 +570,29 @@ Guillaume Pieper, rue de Forbach, et Albert Pieper, rue Pasteur, ont chacun une 
 
 Sources · [ENT2](https://recherche-entreprises.api.gouv.fr/search?q=655972875) · [ENT3](https://recherche-entreprises.api.gouv.fr/search?q=655870764) · [ENT7](https://www.legifrance.gouv.fr/conv_coll/id/KALISCTA000005735937/) · [P10](https://gw.geneanet.org/anthomas?lang=fr&n=pieper&p=frederic+guillaume+dit+willy)
 
+### La grande entreprise de Willy
+
+Nicolas se souvient d’une très grande entreprise de couvreurs, avec un magasin. Dans le répertoire Sirene, elle n’a pas de nom commercial. Elle est inscrite sous « Guillaume Pieper », le prénom officiel de Willy, avec le numéro 655 972 875. Certains annuaires affichent donc seulement « Pieper » et la date du 25 décembre 1988. Cette date est celle de la fermeture, deux mois après la mort de Willy, le 25 octobre 1988. L’année d’ouverture enregistrée est 1959. Le répertoire ne donne aucun effectif. La taille de la maison reste à documenter, par exemple avec des factures, des publicités ou le registre des métiers.
+
+Sources · [ENT2](https://recherche-entreprises.api.gouv.fr/search?q=655972875) · [ENT7](https://www.legifrance.gouv.fr/conv_coll/id/KALISCTA000005735937/) · MAG3
+
 ### Le tournant de 1988
 
 Rue de Forbach, Sirene inscrit Yvette Pieper née Breyer dès le 26 octobre 1988 sous le numéro 349 922 526. L’activité de son entreprise, la couverture par éléments, est enregistrée jusqu’au 31 mars 1993. En septembre 1992, son fils Gérard est dit installateur sanitaire dans l’acte de naissance de Nicolas. Cet acte ne précise pas qui l’emploie.
 
 Sources · [ENT1](https://recherche-entreprises.api.gouv.fr/search?q=349922526) · [ENT2](https://recherche-entreprises.api.gouv.fr/search?q=655972875) · [ENT6](https://www.insee.fr/fr/statistiques/fichier/2408180/CITI_NACE_NAFrev1_2003.pdf) · [A](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+
+### Marie-Jeanne à la tête de l’entreprise
+
+Marie-Jeanne, née le 21 août 1953, est l’aînée des quatre enfants de Willy et Yvette. Nicolas raconte qu’elle a dirigé l’entreprise après la mort de son père. Il se souvient d’une grande maison de couvreurs, avec le magasin à Merlebach. Le registre Sirene inscrit l’activité au nom d’Yvette, du 26 octobre 1988 au 31 mars 1993, et ne dit pas qui la conduit au quotidien. Les deux informations peuvent donc aller ensemble. Aucun document retrouvé ne nomme encore Marie-Jeanne dans ce rôle.
+
+Sources · MAG3 · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · [ENT1](https://recherche-entreprises.api.gouv.fr/search?q=349922526)
+
+### La Société Pieper Associés
+
+Six mois après la fermeture de l’entreprise au nom d’Yvette, le 1ᵉʳ octobre 1993, le répertoire Sirene enregistre la Société Pieper Associés au 10 rue Saint-Exupéry. C’est l’adresse du terrain familial, au bout duquel Nicolas situe le magasin de Willy. Cette SARL est classée dans les travaux de couverture. Sa dissolution est publiée le 2 octobre 2011. La radiation suit le 1ᵉʳ juillet 2012.
+
+Sources · [ENT8](https://recherche-entreprises.api.gouv.fr/search?q=392369302) · [BOD1](https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:B20110191835) · [BOD2](https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:B201201251226) · MAG · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03)
 
 ### Retrouver les portraits
 
@@ -700,7 +718,7 @@ Sources · [W01](https://github.com/nclsppr/racines/blob/main/archives/fonds/Fam
 
 ### Le foyer Pieper–Leydinger
 
-Gérard et Chantal se marient le 21 juillet 1979. Sous leurs noms, le document familial réunit Nicolas, Elisabeth, Emilie et Magali. Le tableau de décembre 2014 indique déjà Sohan. Les informations recueillies ensuite sur les enfants de la fratrie figurent dans l’onglet Fratrie de Nicolas.
+Gérard et Chantal se marient le 21 juillet 1979. Sous leurs noms, le document familial réunit Nicolas, Elisabeth, Emilie et Magali. Le tableau de décembre 2014 indique déjà Sohan. Les informations recueillies ensuite sur les enfants de la fratrie figurent dans l’onglet Les quatre enfants.
 
 Sources · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · J1 · FAM
 

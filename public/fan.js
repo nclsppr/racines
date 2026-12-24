@@ -1,6 +1,6 @@
 let zoom=1,offX=0,offY=0,turn=0,tilt=0,active3=null,fanKey='';
 const fan=$('#fan'),space=$('#space'),stage=$('#stage'),tip=$('#tip'),rad=Math.PI/180;
-// The fan opens downwards: Nicolas at ground level, each generation one step deeper.
+// The fan opens downwards: the four children at ground level, each generation one step deeper.
 const pos=(a,r)=>[-Math.cos(a*rad)*r,Math.sin(a*rad)*r].map(v=>+v.toFixed(3)),arc=(a,b,r)=>`M${pos(a,r)} A${r} ${r} 0 0 0 ${pos(b,r)}`;
 const ann=(a,b,r,R)=>arc(a,b,R)+(r?`L${pos(b,r)} A${r} ${r} 0 0 1 ${pos(a,r)}Z`:'L0 0Z');
 const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
@@ -13,11 +13,17 @@ function medianYear(ids){
  return years.length?years[years.length>>1]:'';
 }
 function drawFan(){
- let rings=depth-1,r0=rings<4?123:85,step=(512-r0)/rings,slots=[[root]],code='',deco='',phone=stage.clientWidth<620;
+ let rings=depth-1,phone=stage.clientWidth<620,r0=root===1?(phone?168:rings<4?150:112):rings<4?123:85,step=(512-r0)/rings,slots=[[root]],code='',deco='';
  for(let i=1;i<=rings;i++)slots[i]=slots[i-1].flatMap(n=>n?[P[n].father,P[n].mother].map(k=>allowed(k)?k:null):[null,null]);
  for(let i=0;i<depth;i++){
  let ids=slots[i],w=180/ids.length,r=i===0?0:r0+step*(i-1),R=i===0?r0:r+step;
  code+=`<g class="ring" style="--i:${i}">`;
+ // Four equal wedges at the centre, one for each child.
+ if(!i&&root===1){
+  kinOrder.forEach((n,j)=>{const a=j*45,m=a+22.5,size=r0*.185;
+   code+=`<g class="sector" role="button" tabindex="0" data-family="${n}" aria-label="${family[n][0]}, ${e(family[n][2])}"><path d="${ann(a,a+45,0,r0)}" fill="#f3cf86" stroke="#0a1724" stroke-width="2.5"/><g class="big" fill="#081420" font-size="${size}" transform="translate(${pos(m,r0*.62)})rotate(${m>90?180-m:-m})"><text y="${size*.33}">${family[n][0]}</text></g></g>`});
+  code+='</g>';continue;
+ }
  ids.forEach((id,j)=>{
  let a=j*w,b=a+w,m=(a+b)/2,d=ann(a,b,r,R),missing=!id,par=i?slots[i-1][j>>1]:0,p=P[id],tone=missing?null:strata(color[branches[id]],i),fill=missing?(par?'#132638':'#0d1c2b'):`rgb(${tone})`,ink=tone?inkOn(tone):'',label='',s=id===selected&&i>0,click=missing?par?id||'gap':'':id;
  if(!i){let main=short(p).split(' ');label=`<g fill="#081420"><text y="${r0*.42}" class="big" font-size="${Math.min(36,r0*2.7/Math.max(7,main[0].length))}">${e(main[0])}</text><text y="${r0*.66}" font-size="${Math.min(18,r0*2/Math.max(6,main[1]?.length||1))}" font-weight="500">${e(main.slice(1).join(' '))}</text></g>`}
@@ -40,12 +46,12 @@ function drawFan(){
  deco+=`<path id="arc${j}" d="${arc(a+1,b-1,547)}" fill="none"/><path d="${arc(a+.8,b-.8,521)}" fill="none" stroke="${col}" stroke-width="2"/><text class="big" fill="${col}" font-size="${phone?30:23}"><textPath href="#arc${j}" startOffset="50%">${e(title)}</textPath></text>`
  }
  const key=[root,depth,pistes].join(),fresh=key!==fanKey&&!document.hidden;fanKey=key;
- fan.innerHTML=`<svg viewBox="-572 -46 1144 616" text-anchor="middle" aria-label="Éventail de ${e(nameOf(P[root]))}" role="group"><defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V9" stroke="#0a1724" opacity=".34" stroke-width="3"/></pattern></defs><g id="drawing" class="${fresh?'reveal':''}">${code}<path d="M-560 0H560" stroke="#f0b84a" stroke-width="1.5" pointer-events="none"/>${deco}</g></svg>`;
+ fan.innerHTML=`<svg viewBox="-572 -46 1144 616" text-anchor="middle" aria-label="Éventail de ${e(who(P[root]))}" role="group"><defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V9" stroke="#0a1724" opacity=".34" stroke-width="3"/></pattern></defs><g id="drawing" class="${fresh?'reveal':''}">${code}<path d="M-560 0H560" stroke="#f0b84a" stroke-width="1.5" pointer-events="none"/>${deco}</g></svg>`;
 }
 function renderTree(){
  $('#mode0').className=mode?'':'active';$('#mode1').className=mode?'active':'';
  $('.back').disabled=!hist.length;$('#gens').innerHTML=Array.from({length:mode?17:8},(_,i)=>`<option value="${i+2}" ${(mode?spaceDepth:depth)===i+2?'selected':''}>${i+2} générations</option>`).join('');
- let bar=$('#focusbar');bar.hidden=root===1;bar.innerHTML=`<button data-home>← Nicolas</button><span>Ascendance de ${e(nameOf(P[root]))}</span>`;
+ let bar=$('#focusbar');bar.hidden=root===1;bar.innerHTML=`<button data-home>← La fratrie</button><span>Ascendance de ${e(nameOf(P[root]))}</span>`;
  if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="183">Branche Bonhomme · 11 générations →</button>';
  if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="44">Branche Kupper · 13 générations →</button>';
  if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="21">Branche Trunzler · 10 générations →</button>';

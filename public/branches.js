@@ -337,9 +337,18 @@ dossiers.atelier = {
     ['Rue de Forbach et rue Pasteur',
      'Guillaume Pieper, rue de Forbach, et Albert Pieper, rue Pasteur, ont chacun une entreprise individuelle sous le code 55.72, couverture et plomberie. Le répertoire couvre les années 1959 à 1988 pour Guillaume et 1958 à 1991 pour Albert. Pour les anciennes inscriptions datées du 25 décembre, on ne retient ici que l’année.',
      ['ENT2','ENT3','ENT7','P10']],
+    ['La grande entreprise de Willy',
+     'Nicolas se souvient d’une très grande entreprise de couvreurs, avec un magasin. Dans le répertoire Sirene, elle n’a pas de nom commercial. Elle est inscrite sous « Guillaume Pieper », le prénom officiel de Willy, avec le numéro 655 972 875. Certains annuaires affichent donc seulement « Pieper » et la date du 25 décembre 1988. Cette date est celle de la fermeture, deux mois après la mort de Willy, le 25 octobre 1988. L’année d’ouverture enregistrée est 1959. Le répertoire ne donne aucun effectif. La taille de la maison reste à documenter, par exemple avec des factures, des publicités ou le registre des métiers.',
+     ['ENT2','ENT7','MAG3']],
     ['Le tournant de 1988',
      'Rue de Forbach, Sirene inscrit Yvette Pieper née Breyer dès le 26 octobre 1988 sous le numéro 349 922 526. L’activité de son entreprise, la couverture par éléments, est enregistrée jusqu’au 31 mars 1993. En septembre 1992, son fils Gérard est dit installateur sanitaire dans l’acte de naissance de Nicolas. Cet acte ne précise pas qui l’emploie.',
      ['ENT1','ENT2','ENT6','A']],
+    ['Marie-Jeanne à la tête de l’entreprise',
+     'Marie-Jeanne, née le 21 août 1953, est l’aînée des quatre enfants de Willy et Yvette. Nicolas raconte qu’elle a dirigé l’entreprise après la mort de son père. Il se souvient d’une grande maison de couvreurs, avec le magasin à Merlebach. Le registre Sirene inscrit l’activité au nom d’Yvette, du 26 octobre 1988 au 31 mars 1993, et ne dit pas qui la conduit au quotidien. Les deux informations peuvent donc aller ensemble. Aucun document retrouvé ne nomme encore Marie-Jeanne dans ce rôle.',
+     ['MAG3','B','ENT1']],
+    ['La Société Pieper Associés',
+     'Six mois après la fermeture de l’entreprise au nom d’Yvette, le 1ᵉʳ octobre 1993, le répertoire Sirene enregistre la Société Pieper Associés au 10 rue Saint-Exupéry. C’est l’adresse du terrain familial, au bout duquel Nicolas situe le magasin de Willy. Cette SARL est classée dans les travaux de couverture. Sa dissolution est publiée le 2 octobre 2011. La radiation suit le 1ᵉʳ juillet 2012.',
+     ['ENT8','BOD1','BOD2','MAG','B'],[11]],
     ['Retrouver les portraits',
      'Le Républicain Lorrain a publié un portrait d’Albert et un de Monique avec leurs avis de décès. Un autre portrait illustre la nécrologie de Micheline. Les trois portraits sont consultables sur le site du journal.',
      ['PP9','PP10','PP12']],
@@ -404,7 +413,7 @@ dossiers.famille={
  ['Les quatre enfants','Dans le tableau de 2014, Marie-Jeanne, née le 21 août 1953, est l’aînée. Henri naît le 21 octobre 1955, Marie-Claire le 25 septembre 1956 et Gérard le 13 août 1959. Pour Marie-Jeanne et Henri, l’absence d’autres noms dans cette source ne permet pas de conclure sur leur descendance.',['B','C']],
  ['Le foyer Mager–Pieper','Le 12 octobre 1974, Marie-Claire Pieper épouse Charles Mager, né le 12 juillet 1951. Les documents les placent à Merlebach et nomment trois enfants, Fabrice, né le 14 août 1976, Angèle, née le 10 avril 1979 et Sandrine, née le 24 novembre 1980. Ce sont les cousins germains de Nicolas du côté de Gérard.',['W01','B'],[12]],
  ['Les enfants d’Angèle et de Sandrine','Le tableau de 2014 associe Étienne et Élodie au couple Angèle et Jean-Luc Gossé. Il nomme aussi Léo auprès d’Angèle et Cédric. Ève et Rose y sont indiquées comme les filles de Sandrine et Fabrice Pierrard. Le document décrit la famille à la date de sa rédaction.',['W01','B']],
- ['Le foyer Pieper–Leydinger','Gérard et Chantal se marient le 21 juillet 1979. Sous leurs noms, le document familial réunit Nicolas, Elisabeth, Emilie et Magali. Le tableau de décembre 2014 indique déjà Sohan. Les informations recueillies ensuite sur les enfants de la fratrie figurent dans l’onglet Fratrie de Nicolas.',['B','J1','FAM']]
+ ['Le foyer Pieper–Leydinger','Gérard et Chantal se marient le 21 juillet 1979. Sous leurs noms, le document familial réunit Nicolas, Elisabeth, Emilie et Magali. Le tableau de décembre 2014 indique déjà Sohan. Les informations recueillies ensuite sur les enfants de la fratrie figurent dans l’onglet Les quatre enfants.',['B','J1','FAM']]
  ]};
 dossiers.memoire={
  title:'Autour de Micheline et Albert',subtitle:'Les descendants Pieper–Babilon, les légendes de Monique et un album de communions.',ids:[4,5,8,9],side:'father',letters:[],
@@ -767,7 +776,7 @@ const passagesDirects={
   decrets:['originesbreyer',18], juliette:['originesbreyer',19], hamborn:['originesbreyer',20],
   rose:['originesleydinger',10], irene:['originesleydinger',11], sophie:['originesleydinger',12],
   hewener:['originesleydinger',14], emilepierre:['originesleydinger',15], teterchen:['originesleydinger',16],
-  erick:['fratries',14], alfred:['fratries',16], truntzler:['originesbreyer',27], glasdell:['bonhomme',12]
+  erick:['fratries',14], alfred:['fratries',16], truntzler:['originesbreyer',27], glasdell:['bonhomme',12], mariejeanne:['atelier',8], associes:['atelier',9]
 };
 function passageLink(key,i){
   const found=Object.entries(passagesDirects).find(([,v])=>v[0]===key&&v[1]===i);

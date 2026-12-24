@@ -48,9 +48,10 @@ const lite={
 // One banner per page: tree, families, atlas, timeline, album, archives.
 const banners=[
   "assets/mine.webp",
-  "assets/v/hero-W07-05.webp",
-  "assets/lorraine.webp",
-  "assets/metier-13.webp",
-  "assets/v/hero-W07-01.webp",
-  "assets/metier-11.webp"
+  "assets/banner-famille.webp",
+  "assets/banner-atlas.webp",
+  "assets/banner-chronologie.webp",
+  "assets/banner-album.webp",
+  "assets/banner-archives.webp"
 ];
+images.source="assets/source.webp";
