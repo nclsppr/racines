@@ -64,7 +64,23 @@ const kinSections={
  baronville:[970004,970018,970019,970020,970021,970043,970044],winenne:[970011,970027,970014,970032,970048,970049,970028,970034],
  vouziers:[970008,970013,970022],bartiaux:[970029,970052,970053,970054,970055,970056,970057,970058],
  walravens:[970021,970045,970046,970047,970083,970084,970086,970087],joine:[970017,970036,970037,970038,970039,970040,970041,970042],
- bircker:[960088],dorothee:[960088],margueritekling:[960039],
+ neufpfeiffer:[960090, 960091, 960092, 960093, 960094, 960095, 960096, 960097],
+ douzereeb:[960180, 960181, 960182, 960183, 960184, 960185, 960186, 960187, 960188, 960189, 960190],
+ jacquespfeiffer:[960091, 960110, 960111, 960112, 960113, 960114, 960115, 960116, 960117, 960118, 960119, 960120, 960121, 960122, 960123],
+ clemenceparis:[960119],zingueurs:[960138,960156,960157,960168],
+ jumeauxpfeiffer:[960113, 960114, 960137, 960120, 960121, 960123],
+ josephineparis:[960115, 960138, 960156, 960157],
+ sieviller:[960115, 960091, 960110],
+ aloise:[960139, 960116, 960199, 960200],
+ schirmeck:[960123, 960143, 960112],
+ erna:[960148, 960123, 960149, 960150, 960151, 960152],
+ anniethole:[960112, 960136, 960142, 960143, 960144],
+ leonie:[960117, 960140, 960209, 960210],
+ mitius:[960094, 960124, 960125, 960126, 960127, 960128, 960154, 960129, 960141],
+ rosepfeiffer:[960125, 960145, 960146],
+ peiffer:[960167],
+ foret:[960099,960100,960101,960102],deuxtailleurs:[960098,960105,960103,960104],mittersheim:[960158,960159,960162],veuvepeifer:[960166],
+ bircker:[960088,960109,960155],dorothee:[960088,960109],margueritekling:[960039],
  houlle:[960001,960027],brambauer:[960004,960028,960029],guenviller:[960029,960030,960031,960032,960033,960034,960035],
  rene:[960038,960029],
  septenfants:[940010,960001,960002,960003,960004,960005],porta:[940010,960006,960008,960009],
@@ -147,9 +163,12 @@ function relativePage(id){
  const t=familyTrail.get(id),anchor=P[t.anchor],families=households.get(id)||[];
  const refs=[...new Set([...p.sources,...families.flatMap(f=>f.sources)])];
  const marriages=families.filter(f=>f.adults.includes(id)&&f.wedding).map(f=>fact('rings','Mariage',f.wedding));
- const story=Object.keys(kinSections).find(k=>kinSections[k].includes(id))||(id>=970001&&id<=970117?'defesche':'');
- const [key,i]=story?passagesDirects[story]:[];
- const context=story?dossierLink(key,dossiers[key].sections[i][0],i):'';
+ const stories=Object.keys(kinSections).filter(k=>kinSections[k].includes(id));
+ if(!stories.length&&id>=970001&&id<=970117)stories.push('defesche');
+ const context=stories.map(story=>{
+  const [key,i]=passagesDirects[story];
+  return dossierLink(key,dossiers[key].sections[i][0],i);
+ }).join('');
  const clue=kinWarning(t);
  modal(e(nameOf(p)),`<div class="hint">Famille · ${e(around(anchor))}</div>${clue}
   <div class="events">

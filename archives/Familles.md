@@ -1076,7 +1076,7 @@ Sources · [SIE23](https://archives67.alsace.eu/ark:/78665/2091288/img:FRAD067_0
 
 ### Deux villages, deux familles Schneider
 
-Éric Pfeiffer situe le mariage de Georges Reeb et de Marguerite Schneider à Eschwiller le 4 janvier 1846. La mère de la mariée s’appellerait Catherine Schneider, son père Antoine Schneider. Le même arbre propose pour grands-pères un tisserand de Niederstinzel du côté de Georges et un maître d’école du côté de Marguerite. La naissance de Marguerite en 1825 est à chercher au village voisin, Eywiller.
+Éric Pfeiffer situe le mariage de Georges Reeb et de Marguerite Schneider à Eschwiller le 4 janvier 1846. La mère de la mariée s’appellerait Catherine Schneider, son père Antoine Schneider. Le grand-père paternel de Georges serait tisserand à Niederstinzel. Celui de Marguerite aurait enseigné à Eywiller. La naissance de Marguerite en 1825 est à chercher au village voisin, Eywiller.
 
 Sources · [EP94](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+georges) · [EP95](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=marguerite) · [EP188](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=chretien+blaise) · [EP190](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=antoine) · [EP191](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=catherine) · [EP376](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=joseph) · [EP380](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=laurent) · [GEO67134](https://geo.api.gouv.fr/communes/67134?fields=nom,code,centre) · [GEO67136](https://geo.api.gouv.fr/communes/67136?fields=nom,code,centre)
 
@@ -2348,9 +2348,9 @@ Sources · [LY70](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/54
 
 ### Jusqu’où mènent les tables de Sarrebruck
 
-Les index de naissance consultés pour 1908 à Altenkessel, Brebach, Dudweiler et Gersweiler n’ont pas livré de Rose ou Rosa Walter. À Ensheim, le n° 28 correspond à Rosa Adelheid Walter. Le prénom supplémentaire, l’absence de parents dans la table et la fréquence du nom ne permettent pas de l’identifier à Rose. Cette naissance reste hors de l’arbre.
+Les index de naissance consultés pour 1908 à Altenkessel, Brebach, Dudweiler et Gersweiler n’ont pas livré de Rose ou Rosa Walter. À Ensheim, le n° 28 correspond à Rosa Adelheid Walter. Friedel Hary la donne pour fille de Paul Walter et Maria Elisabetha Keller et la marie à Ludwig Priester en 1949. Ces parents diffèrent de Georges et Anne, les prénoms qui ressortent des recherches sur le mariage de Rose. Cette piste est écartée pour le moment. Les index consultés ne couvrent pas le centre de Sarrebruck en 1908.
 
-Sources · [SAW3](https://scopearchiv.saarbruecken.de/Dateien/69/D349924.pdf#page=22) · [SAW4](https://scopearchiv.saarbruecken.de/Dateien/69/D349897.pdf) · [SAW5](https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf) · [SAW6](https://scopearchiv.saarbruecken.de/Dateien/69/D349948.pdf) · [SAW7](https://scopearchiv.saarbruecken.de/Dateien/69/D349930.pdf) · [SAW9](https://www.saarbruecken.de/kultur/stadtarchiv/familienforschung/personenstandsregister) · [FI8](https://www.filae.com/search?ln=Walter&pln=Leydinger)
+Sources · [SAW3](https://scopearchiv.saarbruecken.de/Dateien/69/D349924.pdf#page=22) · [SAW4](https://scopearchiv.saarbruecken.de/Dateien/69/D349897.pdf#page=73) · [SAW5](https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf#page=119) · [SAW6](https://scopearchiv.saarbruecken.de/Dateien/69/D349948.pdf#page=158) · [SAW7](https://scopearchiv.saarbruecken.de/Dateien/69/D349930.pdf#page=38) · [SAW9](https://www.saarbruecken.de/kultur/stadtarchiv/familienforschung/personenstandsregister) · [SAW10](https://gw.geneanet.org/friedelhary?lang=en&n=walter&p=rosa+adelheid) · [FI8](https://www.filae.com/search?ln=Walter&pln=Leydinger)
 
 ### Le couple Walter et Bruder reste à situer
 
@@ -2717,3 +2717,117 @@ Sources · [EV44](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffu
 Dans le carton 22 W 34, trois hommes portent le même nom et viennent tous de Freyming-Merlebach. Une observation les distingue. Le premier est né le 23 janvier 1885, un autre le 3 octobre 1916 et le dernier le 27 mai 1898. À Pressac, deux Pierre Muller se distinguent par leurs naissances de 1901 et 1913. Deux autres Pierre Muller, nés en 1880 et 1911, figurent à Civray.
 
 Sources · [EV49](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=411) · [EV40](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=330) · [EV41](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=331)
+
+## [Les Pfeiffer de Siewiller à Paris](https://racines.pieper.fr/#pfeiffer)
+
+Une famille de treize enfants, des mariages retrouvés dans les registres parisiens et des parcours entre l’Alsace, la Moselle et le Cantal.
+
+**Parenté à vérifier.** Anne Catherine Pfeiffer est la mère de Marie Kupper. Leur lien avec Yvette reste à établir. Pour les fratries, les actes complètent le relevé familial d’Éric Pfeiffer. Les liens proposés sont signalés sur les fiches.
+
+### Neuf enfants à Siewiller
+
+Quand Nicolas Pfeiffer déclare Anne Catherine en 1872, il travaille la pierre. Le relevé familial d’Éric Pfeiffer donne au couple huit autres enfants en onze ans. Deux garçons portent le prénom Léon. Le premier, né le 17 janvier 1881, meurt en avril. Le second naît le 7 mars 1882. Le relevé le fait mourir à l’hôpital de Longuyon en décembre 1916. La dernière, Cécile Catherine, naît en juillet 1883.
+
+Sources · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4) · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2) · [SIE24](https://archives67.alsace.eu/ark:/78665/2091656/img:FRAD067_0098NUM46704000_06) · [EP46](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=nicolas) · [EP47](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=marguerite) · [EP960095](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=leon) · [EP960096](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=leon) · [EP960097](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=cecile+catherine)
+
+### Douze naissances à Eschwiller
+
+Chez les Reeb, Marguerite est l’aînée des douze enfants que recense Éric Pfeiffer. Le relevé couvre seize ans, de mai 1847 à décembre 1863. Deux petits Georges se succèdent. Le premier vit seize jours en août 1862. Le second naît en décembre 1863, perd sa mère en mars et meurt en mai 1864. Il faut chercher les actes de ces enfants à Eschwiller. Leur mère, Marguerite Schneider, était née à Eywiller.
+
+Sources · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2) · [EP47](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=marguerite) · [EP94](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+georges) · [EP95](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=marguerite) · [EP960188](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=anne) · [EP960189](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=georges) · [EP960190](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=2&p=georges)
+
+### Chez Jacques et Célestine, au numéro 12
+
+Le 22 octobre 1900, le relevé situe le mariage de Jacques Pfeiffer et de Célestine Andrès à Schalbach. À Siewiller, treize enfants leur sont attribués, de Marie Anne en 1901 à Émile Lucien en 1919. Le registre parisien de leur fille Joséphine les situe tous deux à Siewiller en 1928. Jacques y est cultivateur, Célestine ménagère. Le relevé donne le même numéro de maison pour leurs deux décès, le 12.
+
+Sources · [EP960091](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=jacques) · [EP960110](https://gw.geneanet.org/pfeiffer27?lang=fr&n=andres&p=celestine) · [EP960111](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=4&p=marie+anne) · [EP960123](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=emile+lucien) · [PFD22](https://archives.paris.fr/_recherche-images/show/442995/image/320116/11/1620,1120,1510,580/1520,/0/default.jpg) · [PFD21](https://archives.paris.fr/_recherche-images/show/426914/image/304035/5/full/2300,/0/default.jpg)
+
+### Deux fois des jumeaux dans la même maison ?
+
+Le relevé donne la même date à Léon et Marthe, le 13 mai 1905. Léon meurt à trois semaines. Marthe épouse Henri Sins, maçon. En 1916, Albert et Émile seraient nés ensemble le 17 avril. Albert meurt le 19 et Émile en septembre. Trois ans plus tard, le dernier enfant reçoit les prénoms Émile Lucien. Pour Marthe, le fichier des décès conduit à Saverne en décembre 1971, dix ans avant la date du relevé.
+
+Sources · [EP960091](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=jacques) · [EP960113](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=leon) · [EP960114](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=marthe) · [EP960120](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=albert) · [EP960121](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=emile) · [EP960123](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=emile+lucien) · [EP960137](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=henri) · [PFDC](https://www.acte-deces.fr/recherche-deces-famille-pfeiffer) · [PFD11](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-182944/deces-1971.txt)
+
+### Deux signatures dans le 14ᵉ arrondissement
+
+Le 10 novembre 1928 à dix heures cinq, Joséphine Augustine Pfeiffer, domestique rue de Palestro, et André Jules Rufin, couvreur, signent leur mariage à Paris. Les parents de Joséphine ont donné leur consentement par acte authentique depuis Siewiller. Le père d’André est couvreur lui aussi. Parmi les témoins, Antoine Rufin, gardien de cimetière à Montrouge, porte la Médaille militaire et la Croix de guerre. Arthur Rufin exerce le même métier que le marié.
+
+Sources · [PFD22](https://archives.paris.fr/_recherche-images/show/442995/image/320116/11/1620,1120,1510,580/1520,/0/default.jpg) · [PFD23](https://archives.paris.fr/_recherche-images/show/407506/image/284627/30/78,179,1976,1044/1200,/0/default.jpg)
+
+### Siéviller, écrit avec un accent
+
+Le 22 février 1952, la mairie du 18ᵉ arrondissement enregistre le décès de Joséphine, morte la veille à vingt heures chez elle, rue Émile-Duployé. L’acte rappelle qu’elle est née le jour de Noël 1906 à « Siéviller ». Il donne le métier de femme de ménage, le nom de son époux André Jules Rufin et ceux de ses parents. Jacques est mort, Célestine habite toujours le village.
+
+Sources · [PFD21](https://archives.paris.fr/_recherche-images/show/426914/image/304035/5/full/2300,/0/default.jpg) · [PFD22](https://archives.paris.fr/_recherche-images/show/442995/image/320116/11/1620,1120,1510,580/1520,/0/default.jpg) · [EP960115](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=josephine+augustine)
+
+### Rue de la Rosière, à Paris
+
+Le 5 février 1905 à midi, le chaudronnier Georges Kistner signe la naissance de Georgette Anna, née la veille à une heure du matin. Vingt-huit ans plus tard, une note en marge rattache cette page parisienne à Siewiller. Le 30 janvier 1933, Georgette y épouse Aloïse Pfeiffer. Une seconde mention porte son décès à Saverne en 1981. Le relevé familial donne à Aloïse deux métiers successifs, conducteur de rouleau compresseur en 1930 puis mécanicien soudeur de 1933 à 1969.
+
+Sources · [PFD24](https://archives.paris.fr/_recherche-images/show/432494/image/309615/1/1590,1430,1490,815/1540,/0/default.jpg) · [EP960116](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=aloyse) · [EP960139](https://gw.geneanet.org/pfeiffer27?lang=fr&n=kistner&p=georgette+anna) · [EP960199](https://gw.geneanet.org/pfeiffer27?lang=fr&n=kistner&oc=1&p=georges) · [EP960200](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gerold&oc=2&p=anne+marie) · [PFD12](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183422/deces-1978.txt) · [PFD5](https://www.acte-deces.fr/recherche-deces-famille-kistner)
+
+### Deux Pfeiffer de Siewiller à Schirmeck
+
+Le Livre-Mémorial recense Émile Pfeiffer, né le 15 octobre 1919 à Siewiller, entré au camp de Schirmeck le 8 septembre 1941 et libéré le 13 novembre. Un an plus tard, le 11 novembre 1942, arrive un Alexandre Pfeiffer du même village. La liste donne le 21 mars 1924 pour sa naissance, le dossier de Caen et le fichier national le 20. Si c’est bien le même homme, sa libération est datée du 21 mai 1943. Le relevé familial ferait d’Émile le jeune oncle d’Alexandre.
+
+Sources · [PFD18](https://www.bddm.org/liv/details.php?id=II.5.) · [PFD19](https://www.bddm.org/liv/details.php?id=II.9.) · [PFD20](https://www.servicehistorique.sga.defense.gouv.fr/en/node/1303470) · [EP960091](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=jacques) · [EP960112](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=alphonse) · [EP960123](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=emile+lucien) · [EP960143](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=alexandre+camille) · [PFDC](https://www.acte-deces.fr/recherche-deces-famille-pfeiffer)
+
+### Erna, doyenne de Siewiller
+
+Erna Burkart grandit avec ses deux sœurs en Allemagne. Elle épouse le maçon Émile Pfeiffer le 22 octobre 1948. À Siewiller naissent deux foyers de plus lorsque leurs fils Marcel, né en 1949, et Jean-Jacques, né en 1952, s’y établissent à leur tour. En 2023, les Dernières Nouvelles d’Alsace comptent quatre petits-enfants et sept arrière-petits-enfants. Le 14 avril, le village se réunit en l’église Sainte-Dorothée pour les obsèques d’Erna. Elle avait 99 ans.
+
+Sources · [PFD15](https://www.dna.fr/carnet-du-jour/2023/04/29/deces-de-la-doyenne-erna-pfeiffer) · [PFD16](https://www.libramemoria.com/defunts/pfeiffer--erna/806f2750392e48e59a12f4d7aadb7840) · [PFD8](https://www.acte-deces.fr/recherche-deces-famille-burkart) · [EP960123](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=emile+lucien) · [PFDC](https://www.acte-deces.fr/recherche-deces-famille-pfeiffer)
+
+### Annie et les enfants d’Alphonse
+
+Le relevé familial cite deux garçons, Alexandre Camille en 1924 et Bernard en 1925, chez Alphonse Pfeiffer et Rosalie Georgette Untereiner. En 2019, le journal fête les 80 ans d’Annie Tholé, née Pfeiffer à Siewiller le 29 avril 1939. Le début de l’article nomme Alphonse et Rose. Le registre des décès donne les prénoms Anne Alphonsine, le même anniversaire et la même commune. Son appartenance à cette fratrie reste à confirmer.
+
+Sources · [EP960112](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=alphonse) · [EP960136](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&p=rosalie+georgette) · [EP960143](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=alexandre+camille) · [EP960144](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=bernard) · [PFD17](https://www.dna.fr/edition-de-sarre-union/2019/05/12/annie-thole-nouvelle-octogenaire) · [PFD9](https://www.acte-deces.fr/acte-de-deces-siewiller) · [PFD2](https://www.acte-deces.fr/recherche-deces-famille-untereiner)
+
+### Du Bas-Rhin au Cantal
+
+Léonie Caroline Pfeiffer naît à Siewiller le 25 novembre 1909. Le relevé d’Éric Pfeiffer l’associe à Étienne François Gaydier, cultivateur au Theil. En 1931, à Paris, deux lignes du recensement de la rue d’Orsel se suivent. Étienne Gaydier, limonadier né en 1902 dans le Cantal, puis Lina Pfeiffer, femme de ménage née en 1909 dans le Bas-Rhin. Les deux années et les deux départements concordent. Les communes manquent pour en être sûr. Le fichier national retrouve chacun à Drugeac, dans le Cantal. Léonie y meurt le 18 décembre 1981 et Étienne le 2 décembre 1985. Leurs deux décès portent fortuitement le même numéro, le 7, dans deux registres séparés de quatre ans.
+
+Sources · [PFD31](https://archives.paris.fr/_recherche-images/show/21286/image/21216/381/1660,1560,1302,475/1450,/0/default.jpg) · [EP960117](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=leonie+caroline) · [EP960140](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gaydier&p=etienne+francois) · [PFDC](https://www.acte-deces.fr/recherche-deces-famille-pfeiffer) · [PFD6](https://www.acte-deces.fr/recherche-deces-famille-gaydier)
+
+### Les deux Léon de Merlebach
+
+Chez Georges Pfeiffer et Anne Léonie Gothier, le relevé distingue Léon, secrétaire, né en 1905, et Léon Alfred, né en 1907. Le premier meurt à Cherbourg en 1991. Les recherches croisées dans l’index de Filae confortent son union avec Eugénie Heymes. La date du 3 octobre 1930 donnée par l’arbre reste à contrôler, car ce mariage est absent des tables consultées à Freyming et Merlebach. Pour le second, deux pages de la table des mariages de Merlebach portent le même numéro 53 à la date du 15 octobre 1932. Elles donnent le nom de l’épouse, Henriette Sophie Mitius. Le décès de 2001 inverse ses deux prénoms.
+
+Sources · [PFD13](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/313) · [PFD14](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/311) · [PFD7](https://www.acte-deces.fr/recherche-deces-famille-mitius) · [EP960094](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=7&p=georges) · [EP960124](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gothier&p=anne+leonie) · [EP960128](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=3&p=leon) · [EP960129](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=leon+alfred) · [PFD10](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185459/deces-1991.txt) · [PFDC](https://www.acte-deces.fr/recherche-deces-famille-pfeiffer) · [EP960154](https://gw.geneanet.org/pfeiffer27?lang=fr&n=heymes&p=eugenie+marguerite) · [PFD28](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/300) · [PFD29](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/289) · [PFD30](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/305) · [PFD34](https://www.filae.com/search?ln=Pfeiffer&pln=Heymes) · [PFD35](https://www.filae.com/search?ln=Heymes&pln=Pfeiffer)
+
+### Deux générations de Rose
+
+Éric Pfeiffer donne à Georges Frédéric Pfeiffer et Rose Pokorny une fille appelée elle aussi Rose. À Freyming, les noms de Georges Frédéric et de Rose Pokorny figurent au même n° 35 du 23 juillet 1925. La table des naissances renvoie pour Rose Pfeiffer au n° 217 du 23 septembre, deux mois jour pour jour après ce mariage. Le fichier national donne son décès le 26 août 1989 à Freyming-Merlebach. La filiation reste celle du relevé familial.
+
+Sources · [EP960125](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=georges+frederic) · [EP960145](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pokorny&p=rose) · [EP960146](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=rose) · [PFD32](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/300) · [PFD33](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/301) · [PFD27](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/262) · [PFDC](https://www.acte-deces.fr/recherche-deces-famille-pfeiffer)
+
+### La Saint-Georges à Schalbach
+
+Alors que la bénédiction nuptiale a lieu à Schalbach, le curé de Veckersviller l’inscrit dans son propre registre à la date du 23 avril 1736, fête de saint Georges. Le marié paraît se prénommer Jean Georges et la mariée s’appelle Madalena Cisson. Les actes ultérieurs emploient Georges Jacques et Sisson ou Suson. À Schalbach, la sépulture de Jean Adam Suson en 1747 et celle de sa veuve Marguerite Untereiner en février 1750 établissent le couple. Leur lien avec Madeleine reste à prouver.
+
+Sources · [VEC37](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/74) · [VEC19](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/126) · [VEC23](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/63) · [VEC17](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/70) · [VEC41](https://www.archives57.com/ark:/23948/1158682.1828354/dao/0/45) · [VEC42](https://www.archives57.com/ark:/23948/1158682.1828354/dao/0/50) · [EP736](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=georges+jacques) · [EP737](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sisson&p=anne+madeleine)
+
+### Un prénom qui revient dans les actes
+
+À Veckersviller, Anne Marguerite Peiffer, fille de Mathias et Christine, meurt à environ un an en mai 1723. Son père la suit en septembre. À la sépulture de Christine Bircker, en mai 1752, un Jörg Jacob Pfeiffer signe. Le registre ne précise pas le lien qui les unit. La petite Anne Marguerite ne doit pas être confondue avec la femme de Georges Schirman qui porte le même nom.
+
+Sources · [VEC40](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/57) · [VEC38](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/58) · [VEC39](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/122) · [VEC28](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/63) · [EP1472](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=mathias) · [EP1473](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=christine)
+
+### Le signataire de mars 1750
+
+Le 28 mars 1750, à Veckersviller, un Untereiner signe à la sépulture de Nicolas Schwartz, veuf d’Anne Marie Jost, mort la veille à environ 95 ans. L’arbre d’Éric Pfeiffer donne ce couple pour parents d’Anne Madeleine Schwartz, la mère du soldat Jean Jacques Untereiner. La signature est un indice. L’acte ne précise pas la parenté.
+
+Sources · [VEC43](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/70) · [VEC44](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/167) · [VEC20](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/165) · [VEC30](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/192) · [EP1477](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schwartz&p=anne+marie+madeleine) · [EP2954](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schwartz&p=nicolas) · [EP2955](https://gw.geneanet.org/pfeiffer27?lang=fr&n=jost&p=anne+marie)
+
+### Les trois métiers des Rufin
+
+En 1926, allée des Violettes dans le 14ᵉ arrondissement, les agents du recensement inscrivent les Rufin sur quatre lignes. Louis, le père, est ouvrier zingueur. Son fils André est garçon zingueur. Ils ont le même numéro d’employeur. Auguste, le plus jeune, est journalier. Deux ans plus tard, le registre du mariage d’André avec Joséphine appelle le père et le fils aîné couvreurs.
+
+Sources · [PFD26](https://archives.paris.fr/_recherche-images/show/20875/image/20805/726/239,204,1262,360/1160,/0/default.jpg) · [PFD22](https://archives.paris.fr/_recherche-images/show/442995/image/320116/11/1620,1120,1510,580/1520,/0/default.jpg) · [PFD23](https://archives.paris.fr/_recherche-images/show/407506/image/284627/30/78,179,1976,1044/1200,/0/default.jpg)
+
+### Clémence, boulevard Pereire ?
+
+Dans le 17ᵉ arrondissement, au n° 209 du boulevard Pereire, la ligne 732 du recensement de 1936 donne une Clémence Pfeiffer, domestique chez Lucien Pohl. La liste indique 1914 et le Bas-Rhin. Ces deux éléments correspondent à la sœur de Joséphine, née à Siewiller et morte à Pantin en 2001. La commune de naissance manque dans le recensement pour les identifier avec certitude.
+
+Sources · [PFD25](https://archives.paris.fr/_recherche-images/show/21676/image/21607/74/1710,1600,1165,479/1425,/0/default.jpg) · [EP960119](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=clemence) · [EP960091](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=jacques) · [PFDC](https://www.acte-deces.fr/recherche-deces-famille-pfeiffer)

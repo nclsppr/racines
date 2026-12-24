@@ -20,6 +20,9 @@ assert.match(letters[19],/BB\/11\/9444.*15270 X 26/);
 for(const [route,[key,i]] of Object.entries(passagesDirects)){
   assert(!Object.hasOwn(dossiers,route) && dossiers[key]?.sections[i],route);
 }
+assert.equal(Object.values(passagesDirects).filter(([key])=>key==='pfeiffer').length,dossiers.pfeiffer.sections.length);
+assert.equal(passagesDirects.jumeaux[0],'siersthal');
+assert.equal(passagesDirects.jumeauxpfeiffer[0],'pfeiffer');
 const covered=new Set([...dossiers.originesbreyer.ids,...dossiers.bonhomme.ids,...dossiers.siersthal.ids,...dossiers.sarre.ids]);
 const breyer=Object.values(people).filter(p=>p.breyer);
 assert(breyer.every(p=>covered.has(p.id)));

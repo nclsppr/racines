@@ -176,7 +176,7 @@ unions.extend([
  (960024,960086,960087,None,None,'CF59')
 ])
 people.extend([
- (960088,187,True,'Jean Nicolas','GOSSÉ','M',('8 NOV 1779','Siewiller (Bas-Rhin)'),None,'','SIE21 SIE20 SIE11','Né à six heures du matin, baptisé le même jour. Le registre nomme Jean Gossé et Anne Élisabeth Bircker. La comparaison avec le baptême d’Anne Dorothée en 1783 suggère un frère aîné.'),
+ (960088,187,True,'Jean Nicolas','GOSSÉ','M',('8 NOV 1779','Siewiller (Bas-Rhin)'),('19 JAN 1844','Siewiller (Bas-Rhin)'),'Journalier','SIE21 SIE20 SIE11 EP960088','Né à six heures du matin, baptisé le même jour. Le registre nomme Jean Gossé et Anne Élisabeth Bircker. La comparaison avec le baptême d’Anne Dorothée en 1783 suggère un frère aîné.'),
  (960089,None,False,'Monique Marie Thérèse','CROUVOISIER','F',None,None,'','CF62 CF29 CF60 CF61','La table de Riedseltz renvoie à l’acte n° 4 du 28 mars 1930. La fillette prénommée Monique dans le train n° 55 avait dix ans. Son identité et ses liens avec les six autres voyageurs restent à établir.')
 ])
 unions.append((960025,960040,960041,'4 MAY 1929',R,'CF60 CF61'))
@@ -191,6 +191,11 @@ people.extend([
  (960161,None,False,'Élisabeth','GAUDRON','F',None,('30 OCT 1837',F),'','LF8','Le mariage de sa fille Catherine en 1856 indique sa date de décès. Aucun lien avec Marguerite Gaudron, la première épouse de Pierre, n’est établi.')
 ])
 unions.append((960040,960160,960161,None,None,'LF8'))
+import siewiller
+people.extend(siewiller.people)
+unions.extend(siewiller.unions)
+relations.extend(siewiller.relations)
+
 people.extend(beauraing.people)
 unions.extend(beauraing.unions)
 relations.extend(beauraing.relations)

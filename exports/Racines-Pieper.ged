@@ -4178,6 +4178,7 @@
 2 DATE 28 SEP 1855
 2 PLAC Veckersviller
 2 SOUR @SVEC13@
+1 FAMS @F960031@
 1 BAPM
 2 DATE 4 AUG 1779
 2 PLAC Veckersviller
@@ -6452,6 +6453,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Jean naît le 15 avril et reçoit le baptême le lendemain. Le curé le dit cordonnier et milicien en 1779. Dix ans plus tard, à son décès, il est laboureur. Son frère Jacques et son beau-frère Grégoire Untereiner assistent à se
 2 CONC s funérailles.
+1 SOUR @SVEC37@
 1 SOUR @SVEC19@
 1 SOUR @SVEC15@
 1 SOUR @SVEC14@
@@ -9509,6 +9511,7 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le registre de son fils le nomme Georges Jacques. Sous les prénoms Jacques Georges il est manœuvre aux noces de Jean, buraliste à son décès. Veuf d’Anne Madeleine Sisson, il meurt vers six heures du matin et est inhumé le lendema
 2 CONC in en présence de son frère Mathias et de son fils Sébastien, laboureur à Siewiller.
+1 SOUR @SVEC37@
 1 SOUR @SVEC15@
 1 SOUR @SVEC17@
 1 SOUR @SVEC19@
@@ -9535,6 +9538,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le registre donne la graphie Suson au baptême de Jean. À son décès à dix heures et demie, Madelaine Sisson a 66 ans. Georges Jacques, son mari, et Mathias, son beau-frère, assistent à la sépulture le lendemain.
+1 SOUR @SVEC37@
 1 SOUR @SVEC23@
 1 SOUR @SVEC17@
 1 SOUR @SVEC19@
@@ -12501,7 +12505,11 @@
 1 DEAT
 2 DATE 28 SEP 1723
 2 PLAC Veckersviller
-2 SOUR @SEP1472@
+2 SOUR @SVEC38@
+1 BURI
+2 DATE 30 SEP 1723
+2 PLAC Veckersviller
+2 SOUR @SVEC38@
 1 OCCU Laboureur
 2 SOUR @SEP1472@
 1 FAMC @F1472@
@@ -12509,7 +12517,10 @@
 1 FAMS @F736@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Dans le relevé familial, Mathias et Anne Marguerite, épouse de Georges Schirmann, ont les mêmes parents. Cette parenté expliquerait une des deux dispenses nécessaires en 1778.
+1 NOTE Dans le relevé familial, Mathias et Anne Marguerite, épouse de Georges Schirmann, ont les mêmes parents. Cette parenté expliquerait une des deux dispenses nécessaires en 1778. Il meurt le 28 septembre 1723 et est inhumé le 30.
+1 SOUR @SVEC38@
+1 SOUR @SVEC39@
+1 SOUR @SVEC40@
 1 SOUR @SEP1472@
 1 SOUR @SEP2944@
 1 SOUR @SEP2945@
@@ -12525,13 +12536,20 @@
 1 DEAT
 2 DATE 22 MAY 1752
 2 PLAC Veckersviller
-2 SOUR @SEP1473@
+2 SOUR @SVEC39@
+1 BURI
+2 DATE 23 MAY 1752
+2 PLAC Veckersviller
+2 SOUR @SVEC39@
 1 FAMC @F1473@
 2 STAT challenged
 1 FAMS @F736@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer la cite comme mère de Georges Jacques Pfeiffer.
+1 NOTE Veuve de Mathias Peiffer, elle meurt le 22 mai 1752 à cinq heures du matin. Jörg Jacob Pfeiffer signe à la sépulture, sans indication de parenté. Les parents attribués à Christine viennent du relevé familial.
+1 SOUR @SVEC39@
+1 SOUR @SVEC38@
+1 SOUR @SVEC40@
 1 SOUR @SEP1473@
 1 SOUR @SEP2946@
 1 SOUR @SEP2947@
@@ -12547,13 +12565,19 @@
 1 DEAT
 2 DATE 20 MAY 1747
 2 PLAC Schalbach
-2 SOUR @SEP1474@
+2 SOUR @SVEC41@
+1 BURI
+2 DATE 21 MAY 1747
+2 PLAC Schalbach
+2 SOUR @SVEC41@
 1 FAMC @F1474@
 2 STAT challenged
 1 FAMS @F737@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer le cite comme père de Anne Madeleine Sisson.
+1 NOTE Le curé de Schalbach donne environ 72 ans à Jean Adam et écrit Suson. À l’inhumation de sa veuve il est dit bourgeois de Schalbach.
+1 SOUR @SVEC41@
+1 SOUR @SVEC42@
 1 SOUR @SEP1474@
 1 SOUR @SEP2948@
 1 SOUR @SEP2949@
@@ -12567,15 +12591,22 @@
 2 PLAC Soucht
 2 SOUR @SEP1475@
 1 DEAT
-2 DATE 17 FEB 1750
+2 DATE 12 FEB 1750
 2 PLAC Schalbach
-2 SOUR @SEP1475@
+2 SOUR @SVEC42@
+1 BURI
+2 DATE 14 FEB 1750
+2 PLAC Schalbach
+2 SOUR @SVEC42@
 1 FAMC @F1475@
 2 STAT challenged
 1 FAMS @F737@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le relevé propose un frère, Jean Mathias, qui serait le grand-père de Catherine Untereiner. Les dates de naissance de leurs parents sont approximatives.
+1 NOTE Le relevé propose un frère, Jean Mathias, qui serait le grand-père de Catherine Untereiner. Les dates de naissance de leurs parents sont approximatives. Le registre de Schalbach distingue le 12 février, jour de sa mort, et le 14, jou
+2 CONC r de son inhumation. Le 17 donné par l’arbre est écarté.
+1 SOUR @SVEC42@
+1 SOUR @SVEC41@
 1 SOUR @SEP1475@
 1 SOUR @SEP2950@
 1 SOUR @SEP2951@
@@ -15226,11 +15257,17 @@
 1 DEAT
 2 DATE 27 MAR 1750
 2 PLAC Veckersviller
-2 SOUR @SEP2954@
+2 SOUR @SVEC44@
+1 BURI
+2 DATE 28 MAR 1750
+2 PLAC Veckersviller
+2 SOUR @SVEC44@
 1 FAMS @F1477@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer le cite comme père de Anne Marie Madeleine Schwartz.
+1 NOTE Veuf d’Anne Marie Jost, il meurt à environ 95 ans. Parmi les signataires figure Jörg Jacob Untereiner. Le lien avec Anne Madeleine Schwartz vient de la généalogie d’Éric Pfeiffer.
+1 SOUR @SVEC44@
+1 SOUR @SVEC43@
 1 SOUR @SEP2954@
 0 @I2955@ INDI
 1 NAME Anne Marie /JOST/
@@ -15244,11 +15281,17 @@
 1 DEAT
 2 DATE 10 JUL 1734
 2 PLAC Veckersviller
-2 SOUR @SEP2955@
+2 SOUR @SVEC43@
+1 BURI
+2 DATE 11 JUL 1734
+2 PLAC Veckersviller
+2 SOUR @SVEC43@
 1 FAMS @F1477@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer la cite comme mère de Anne Marie Madeleine Schwartz.
+1 NOTE L’épouse de Nicolas Schwartz est inhumée le 11 juillet 1734. La filiation d’Anne Madeleine Schwartz avec ce couple reste à vérifier.
+1 SOUR @SVEC43@
+1 SOUR @SVEC44@
 1 SOUR @SEP2955@
 0 @I2956@ INDI
 1 NAME Frédéric /SCHIRMANN/
@@ -21263,16 +21306,31 @@
 2 SOUR @SSIE21@
 2 SOUR @SSIE20@
 2 SOUR @SSIE11@
+2 SOUR @SEP960088@
+1 DEAT
+2 DATE 19 JAN 1844
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE21@
+2 SOUR @SSIE20@
+2 SOUR @SSIE11@
+2 SOUR @SEP960088@
+1 OCCU Journalier
+2 SOUR @SSIE21@
+2 SOUR @SSIE20@
+2 SOUR @SSIE11@
+2 SOUR @SEP960088@
 1 BAPM
 2 DATE 8 NOV 1779
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SSIE21@
 1 FAMC @F187@
 2 STAT challenged
+1 FAMS @F960051@
 1 NOTE Né à six heures du matin, baptisé le même jour. Le registre nomme Jean Gossé et Anne Élisabeth Bircker. La comparaison avec le baptême d’Anne Dorothée en 1783 suggère un frère aîné.
 1 SOUR @SSIE21@
 1 SOUR @SSIE20@
 1 SOUR @SSIE11@
+1 SOUR @SEP960088@
 0 @I960089@ INDI
 1 RESN privacy
 1 NAME Monique Marie Thérèse /CROUVOISIER/
@@ -21350,6 +21408,2116 @@
 1 FAMS @F960040@
 1 NOTE Le mariage de sa fille Catherine en 1856 indique sa date de décès. Aucun lien avec Marguerite Gaudron, la première épouse de Pierre, n’est établi.
 1 SOUR @SLF8@
+0 @I960090@ INDI
+1 NAME Marie Anne /PFEIFFER/
+2 GIVN Marie Anne
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 19 AUG 1873
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960090@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 DEAT
+2 PLAC Saint-Avold
+2 SOUR @SEP960090@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 FAMC @F23@
+2 STAT challenged
+1 FAMS @F960029@
+1 NOTE Marie Anne et sa sœur Anne Catherine portent toutes les deux le prénom Anne. Le relevé familial situe le décès de Marie Anne à Saint-Avold.
+1 SOUR @SEP960090@
+1 SOUR @SEP46@
+1 SOUR @SEP47@
+0 @I960091@ INDI
+1 NAME Jacques /PFEIFFER/
+2 GIVN Jacques
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 16 FEB 1875
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960091@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+1 DEAT
+2 DATE 9 FEB 1949
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960091@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+1 OCCU Tailleur de pierre et cultivateur
+2 SOUR @SEP960091@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+1 FAMC @F23@
+2 STAT challenged
+1 FAMS @F960027@
+1 NOTE Le relevé familial le dit tailleur de pierre. En 1928 le registre parisien du mariage de sa fille Joséphine le dit cultivateur à Siewiller.
+1 SOUR @SEP960091@
+1 SOUR @SEP46@
+1 SOUR @SEP47@
+1 SOUR @SPFD21@
+1 SOUR @SPFD22@
+0 @I960092@ INDI
+1 NAME Alphonse /PFEIFFER/
+2 GIVN Alphonse
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 19 SEP 1876
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960092@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 DEAT
+2 DATE 22 FEB 1953
+2 PLAC Illange
+2 SOUR @SEP960092@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 OCCU Cultivateur, ouvrier d’usine
+2 SOUR @SEP960092@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 FAMC @F23@
+2 STAT challenged
+1 ASSO @I960131@
+2 RELA Compagne possible
+2 SOUR @SEP960092@
+2 SOUR @SEP960131@
+1 NOTE Il travaille la terre puis à l’usine. L’arbre le cite comme témoin en janvier 1933 au mariage de son neveu Aloyse.
+1 SOUR @SEP960092@
+1 SOUR @SEP46@
+1 SOUR @SEP47@
+0 @I960093@ INDI
+1 NAME Marie /PFEIFFER/
+2 GIVN Marie
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 5 NOV 1877
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960093@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 FAMC @F23@
+2 STAT challenged
+1 NOTE Naissance relevée à Siewiller dans la généalogie d’Éric Pfeiffer.
+1 SOUR @SEP960093@
+1 SOUR @SEP46@
+1 SOUR @SEP47@
+0 @I960094@ INDI
+1 NAME Georges /PFEIFFER/
+2 GIVN Georges
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 18 FEB 1879
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960094@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 DEAT
+2 DATE 14 MAR 1950
+2 PLAC Freyming-Merlebach
+2 SOUR @SEP960094@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 OCCU Maçon
+2 SOUR @SEP960094@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 FAMC @F23@
+2 STAT challenged
+1 FAMS @F960028@
+1 NOTE D’après le relevé familial, le maçon de Siewiller et Anne Léonie Gothier fondent une famille à Merlebach à la fin du XIXᵉ siècle.
+1 SOUR @SEP960094@
+1 SOUR @SEP46@
+1 SOUR @SEP47@
+0 @I960095@ INDI
+1 NAME Léon /PFEIFFER/
+2 GIVN Léon
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 17 JAN 1881
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960095@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 DEAT
+2 DATE 4 APR 1881
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960095@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 FAMC @F23@
+2 STAT challenged
+1 NOTE Premier enfant du couple à porter ce prénom, selon Éric Pfeiffer. Il meurt à moins de trois mois.
+1 SOUR @SEP960095@
+1 SOUR @SEP46@
+1 SOUR @SEP47@
+0 @I960096@ INDI
+1 NAME Léon /PFEIFFER/
+2 GIVN Léon
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 7 MAR 1882
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960096@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 DEAT
+2 DATE 22 DEC 1916
+2 PLAC Longuyon, Meurthe-et-Moselle, France
+2 SOUR @SEP960096@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 FAMC @F23@
+2 STAT challenged
+1 NOTE Né onze mois après la mort du premier Léon. Le relevé familial place son décès à l’hôpital de Longuyon pendant la Grande Guerre.
+1 SOUR @SEP960096@
+1 SOUR @SEP46@
+1 SOUR @SEP47@
+0 @I960097@ INDI
+1 NAME Cécile Catherine /PFEIFFER/
+2 GIVN Cécile Catherine
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 18 JUL 1883
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960097@
+2 SOUR @SEP46@
+2 SOUR @SEP47@
+1 FAMC @F23@
+2 STAT challenged
+1 NOTE Dernière des neuf naissances attribuées à Nicolas et à Marguerite par le relevé familial.
+1 SOUR @SEP960097@
+1 SOUR @SEP46@
+1 SOUR @SEP47@
+0 @I960098@ INDI
+1 NAME Jean /PFEIFFER/
+2 GIVN Jean
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 23 APR 1804
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP960098@
+2 SOUR @SEP184@
+2 SOUR @SVEC34@
+2 SOUR @SVEC35@
+2 SOUR @SVEC13@
+1 DEAT
+2 DATE 26 OCT 1885
+2 PLAC Veckersviller
+2 SOUR @SEP960098@
+2 SOUR @SEP184@
+2 SOUR @SVEC34@
+2 SOUR @SVEC35@
+2 SOUR @SVEC13@
+1 OCCU Tailleur de pierre
+2 SOUR @SEP960098@
+2 SOUR @SEP184@
+2 SOUR @SVEC34@
+2 SOUR @SVEC35@
+2 SOUR @SVEC13@
+1 FAMC @F92@
+1 FAMS @F960052@
+1 NOTE Né à Eywiller, fils de Jean et de Catherine Schneider. Son oncle Nicolas Schneider est témoin à son mariage. Jean déclare avec son demi-frère la mort de leur père en 1855.
+1 SOUR @SEP960098@
+1 SOUR @SEP184@
+1 SOUR @SVEC34@
+1 SOUR @SVEC35@
+1 SOUR @SVEC13@
+0 @I960099@ INDI
+1 NAME Marie Élisabeth /PFEIFFER/
+2 GIVN Marie Élisabeth
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1807
+2 PLAC Veckersviller
+2 SOUR @SEP960099@
+2 SOUR @SEP184@
+2 SOUR @SVEC5@
+1 DEAT
+2 DATE 18 NOV 1872
+2 PLAC Veckersviller
+2 SOUR @SEP960099@
+2 SOUR @SEP184@
+2 SOUR @SVEC5@
+1 FAMC @F92@
+1 FAMS @F960053@
+1 NOTE Née à deux heures du matin. Le menuisier Jean Pfeiffer la déclare à Veckersviller. La date de décès est proposée par Éric Pfeiffer.
+1 SOUR @SEP960099@
+1 SOUR @SEP184@
+1 SOUR @SVEC5@
+0 @I960100@ INDI
+1 NAME Catherine /PFEIFFER/
+2 GIVN Catherine
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 6 OCT 1812
+2 PLAC Veckersviller
+2 SOUR @SVEC6@
+2 SOUR @SVEC7@
+1 DEAT
+2 DATE 28 APR 1813
+2 PLAC Veckersviller
+2 SOUR @SVEC6@
+2 SOUR @SVEC7@
+1 FAMC @F92@
+1 NOTE Née à quatre heures du matin, fille du menuisier Jean et de Catherine Schneider. Son père est manœuvre à son décès.
+1 SOUR @SVEC6@
+1 SOUR @SVEC7@
+0 @I960101@ INDI
+1 NAME Henri /PFEIFFER/
+2 GIVN Henri
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 30 JUL 1814
+2 PLAC Veckersviller
+2 SOUR @SVEC8@
+2 SOUR @SVEC9@
+1 DEAT
+2 DATE 27 MAR 1815
+2 PLAC Veckersviller
+2 SOUR @SVEC8@
+2 SOUR @SVEC9@
+1 FAMC @F92@
+1 NOTE Henri à la naissance, Henry au décès. Il meurt à une heure du matin chez ses parents.
+1 SOUR @SVEC8@
+1 SOUR @SVEC9@
+0 @I960102@ INDI
+1 NAME Martin /PFEIFFER/
+2 GIVN Martin
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 22 MAR 1816
+2 PLAC Veckersviller
+2 SOUR @SVEC10@
+2 SOUR @SVEC11@
+1 DEAT
+2 DATE 8 FEB 1818
+2 PLAC Veckersviller
+2 SOUR @SVEC10@
+2 SOUR @SVEC11@
+1 FAMC @F92@
+1 NOTE Le père est garde forestier à la naissance et journalier au décès. Sa mère est déjà morte. Les deux ans et demi déclarés excèdent l’âge calculé d’après la naissance.
+1 SOUR @SVEC10@
+1 SOUR @SVEC11@
+0 @I960103@ INDI
+1 RESN privacy
+1 NAME Susanne /FEUERSTEIN/
+2 GIVN Susanne
+2 SURN FEUERSTEIN
+1 SEX F
+1 FAMS @F960031@
+1 NOTE Mère de Jean Nicolas. Veuf de Susanne en 1855, Jean a alors deux fils tailleurs de pierre parmi les déclarants de son décès.
+1 SOUR @SVEC12@
+1 SOUR @SVEC13@
+0 @I960104@ INDI
+1 NAME Jean Nicolas /PFEIFFER/
+2 GIVN Jean Nicolas
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 21 JUL 1820
+2 PLAC Veckersviller
+2 SOUR @SVEC12@
+2 SOUR @SVEC13@
+1 OCCU Tailleur de pierre
+2 SOUR @SVEC12@
+2 SOUR @SVEC13@
+1 FAMC @F960031@
+1 NOTE Fils du menuisier Jean Pfeiffer et de Susanne Feuerstein. Son demi-frère Jean et lui déclarent le décès de leur père en 1855.
+1 SOUR @SVEC12@
+1 SOUR @SVEC13@
+0 @I960105@ INDI
+1 NAME Christine /WUNDERLICH/
+2 GIVN Christine
+2 SURN WUNDERLICH
+1 SEX F
+1 BIRT
+2 PLAC Veckersviller
+2 SOUR @SEP960105@
+2 SOUR @SVEC34@
+2 SOUR @SVEC35@
+1 DEAT
+2 DATE AFT 1867
+2 SOUR @SEP960105@
+2 SOUR @SVEC34@
+2 SOUR @SVEC35@
+1 FAMC @F960054@
+1 FAMS @F960052@
+1 NOTE Elle a 29 ans à son mariage avec Jean Peiffer. La mère de Christine, Catherine Untereiner, est morte le 29 janvier 1826.
+1 SOUR @SEP960105@
+1 SOUR @SVEC34@
+1 SOUR @SVEC35@
+0 @I960106@ INDI
+1 NAME Georges /PFEIFFER/
+2 GIVN Georges
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 7 JAN 1838
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960106@
+2 SOUR @SEP46@
+2 SOUR @SESC1@
+1 DEAT
+2 DATE 18 JAN 1877
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960106@
+2 SOUR @SEP46@
+2 SOUR @SESC1@
+1 OCCU Tailleur de pierres, journalier
+2 SOUR @SEP960106@
+2 SOUR @SEP46@
+2 SOUR @SESC1@
+1 FAMC @F46@
+2 STAT challenged
+1 NOTE Le relevé le donne comme frère de Nicolas et témoin au mariage de celui-ci avec Marguerite Reeb.
+1 SOUR @SEP960106@
+1 SOUR @SEP46@
+1 SOUR @SESC1@
+0 @I960107@ INDI
+1 NAME Marie /PFEIFFER/
+2 GIVN Marie
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 6 NOV 1842
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960107@
+2 SOUR @SEP46@
+1 DEAT
+2 DATE 28 NOV 1910
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960107@
+2 SOUR @SEP46@
+1 OCCU Journalière
+2 SOUR @SEP960107@
+2 SOUR @SEP46@
+1 FAMC @F46@
+2 STAT challenged
+1 NOTE Naissance relevée à Siewiller dans la généalogie d’Éric Pfeiffer.
+1 SOUR @SEP960107@
+1 SOUR @SEP46@
+0 @I960108@ INDI
+1 NAME Jean Adam /METZGER/
+2 GIVN Jean Adam
+2 SURN METZGER
+1 SEX M
+1 BIRT
+2 DATE ABT 1786
+2 PLAC Veckersviller
+2 SOUR @SEP960108@
+1 DEAT
+2 DATE 27 OCT 1871
+2 PLAC Veckersviller
+2 SOUR @SEP960108@
+1 OCCU Journalier
+2 SOUR @SEP960108@
+1 FAMS @F960053@
+1 NOTE Journalier, époux de Marie Élisabeth Pfeiffer d’après Éric Pfeiffer.
+1 SOUR @SEP960108@
+0 @I960109@ INDI
+1 NAME Antoine /GOSSÉ/
+2 GIVN Antoine
+2 SURN GOSSÉ
+1 SEX M
+1 BIRT
+2 DATE 25 MAY 1796
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960109@
+2 SOUR @SEP187@
+1 DEAT
+2 DATE 2 DEC 1861
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960109@
+2 SOUR @SEP187@
+1 OCCU Journalier, maçon
+2 SOUR @SEP960109@
+2 SOUR @SEP187@
+1 FAMC @F187@
+2 STAT challenged
+1 NOTE Le relevé familial le rattache à Jean Gossé et Marie Élisabeth Bircker. Le prénom de la mère varie selon les actes.
+1 SOUR @SEP960109@
+1 SOUR @SEP187@
+0 @I960110@ INDI
+1 NAME Célestine /ANDRÈS/
+2 GIVN Célestine
+2 SURN ANDRÈS
+1 SEX F
+1 BIRT
+2 DATE 7 SEP 1879
+2 PLAC Schalbach
+2 SOUR @SEP960110@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+1 DEAT
+2 DATE 16 FEB 1956
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960110@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+1 OCCU Ménagère
+2 SOUR @SEP960110@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+1 FAMC @F960056@
+2 STAT challenged
+1 FAMS @F960027@
+1 NOTE Dans le décès de sa fille Joséphine, elle est veuve de Jacques et habite toujours Siewiller. Le relevé situe sa mort au n° 12, comme celle de Jacques.
+1 SOUR @SEP960110@
+1 SOUR @SPFD21@
+1 SOUR @SPFD22@
+0 @I960111@ INDI
+1 NAME Marie Anne /PFEIFFER/
+2 GIVN Marie Anne
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 25 AUG 1901
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960111@
+2 SOUR @SEP960091@
+2 SOUR @SPFDC@
+1 DEAT
+2 DATE 17 APR 1981
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960111@
+2 SOUR @SEP960091@
+2 SOUR @SPFDC@
+1 FAMC @F960027@
+2 STAT challenged
+1 FAMS @F960032@
+1 NOTE L’aînée des treize enfants recensés par Éric Pfeiffer. L’acte de décès porte le n° 2 à Siewiller.
+1 SOUR @SEP960111@
+1 SOUR @SEP960091@
+1 SOUR @SPFDC@
+0 @I960112@ INDI
+1 NAME Alphonse /PFEIFFER/
+2 GIVN Alphonse
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 11 MAY 1903
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960112@
+2 SOUR @SEP960091@
+1 DEAT
+2 PLAC Saverne, Bas-Rhin, France
+2 SOUR @SEP960112@
+2 SOUR @SEP960091@
+1 OCCU Cultivateur
+2 SOUR @SEP960112@
+2 SOUR @SEP960091@
+1 BURI
+2 DATE 15 MAR 1967
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960112@
+1 FAMC @F960027@
+2 STAT challenged
+1 FAMS @F960033@
+1 NOTE Le relevé situe sa mort à l’hôpital de Saverne. Le 15 mars 1967 correspond à son inhumation à Siewiller.
+1 SOUR @SEP960112@
+1 SOUR @SEP960091@
+0 @I960113@ INDI
+1 NAME Léon /PFEIFFER/
+2 GIVN Léon
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 13 MAY 1905
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960113@
+2 SOUR @SEP960091@
+1 DEAT
+2 DATE 3 JUN 1905
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960113@
+2 SOUR @SEP960091@
+1 FAMC @F960027@
+2 STAT challenged
+1 NOTE Le relevé indique le même jour de naissance que pour Marthe. Léon meurt à trois semaines.
+1 SOUR @SEP960113@
+1 SOUR @SEP960091@
+0 @I960114@ INDI
+1 NAME Marthe /PFEIFFER/
+2 GIVN Marthe
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 13 MAY 1905
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960114@
+2 SOUR @SEP960091@
+2 SOUR @SPFD11@
+2 SOUR @SPFDC@
+1 DEAT
+2 DATE 30 DEC 1971
+2 PLAC Saverne, Bas-Rhin, France
+2 SOUR @SEP960114@
+2 SOUR @SEP960091@
+2 SOUR @SPFD11@
+2 SOUR @SPFDC@
+1 FAMC @F960027@
+2 STAT challenged
+1 FAMS @F960034@
+1 NOTE Jumelle probable de Léon. Le décès de Saverne n° 1 est daté du 30 décembre 1971 dans le fichier national. Le relevé familial propose le 30 septembre 1981. La naissance du 13 mai 1905 et la commune concordent.
+1 SOUR @SEP960114@
+1 SOUR @SEP960091@
+1 SOUR @SPFD11@
+1 SOUR @SPFDC@
+0 @I960115@ INDI
+1 NAME Joséphine Augustine /PFEIFFER/
+2 GIVN Joséphine Augustine
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 25 DEC 1906
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960115@
+2 SOUR @SEP960091@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+2 SOUR @SPFD23@
+1 DEAT
+2 DATE 21 FEB 1952
+2 PLAC Paris 18e
+2 SOUR @SEP960115@
+2 SOUR @SEP960091@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+2 SOUR @SPFD23@
+1 OCCU Domestique puis femme de ménage
+2 SOUR @SEP960115@
+2 SOUR @SEP960091@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+2 SOUR @SPFD23@
+1 FAMC @F960027@
+1 FAMS @F960035@
+1 NOTE Née le jour de Noël. Dans son acte parisien, la commune est écrite Siéviller. Femme de ménage et épouse d’André Jules Rufin, elle meurt le 21 février 1952 à vingt heures chez elle, rue Émile-Duployé. L’acte est dressé l
+2 CONC e lendemain à 10 h 35.
+1 SOUR @SEP960115@
+1 SOUR @SEP960091@
+1 SOUR @SPFD21@
+1 SOUR @SPFD22@
+1 SOUR @SPFD23@
+0 @I960116@ INDI
+1 NAME Aloïse /PFEIFFER/
+2 GIVN Aloïse
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 21 JUN 1908
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960116@
+2 SOUR @SEP960091@
+2 SOUR @SPFD12@
+2 SOUR @SPFDC@
+2 SOUR @SPFD24@
+1 DEAT
+2 DATE 23 OCT 1978
+2 PLAC Saverne, Bas-Rhin, France
+2 SOUR @SEP960116@
+2 SOUR @SEP960091@
+2 SOUR @SPFD12@
+2 SOUR @SPFDC@
+2 SOUR @SPFD24@
+1 OCCU Conducteur de rouleau compresseur puis mécanicien soudeur
+2 SOUR @SEP960116@
+2 SOUR @SEP960091@
+2 SOUR @SPFD12@
+2 SOUR @SPFDC@
+2 SOUR @SPFD24@
+1 FAMC @F960027@
+2 STAT challenged
+1 FAMS @F960036@
+1 NOTE Le fichier des décès écrit Aloise et donne le 21 juin 1908. La généalogie écrit Aloyse et donne le 26. Elle le dit conducteur de rouleau compresseur en 1930 puis mécanicien soudeur de 1933 à 1969. Le fichier confirme la date du d
+2 CONC écès à Saverne, acte n° 349.
+1 SOUR @SEP960116@
+1 SOUR @SEP960091@
+1 SOUR @SPFD12@
+1 SOUR @SPFDC@
+1 SOUR @SPFD24@
+0 @I960117@ INDI
+1 NAME Léonie Caroline /PFEIFFER/
+2 GIVN Léonie Caroline
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 25 NOV 1909
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960117@
+2 SOUR @SEP960091@
+2 SOUR @SPFDC@
+2 SOUR @SPFD31@
+1 DEAT
+2 DATE 18 DEC 1981
+2 PLAC Drugeac, Cantal, France
+2 SOUR @SEP960117@
+2 SOUR @SEP960091@
+2 SOUR @SPFDC@
+2 SOUR @SPFD31@
+1 OCCU Femme de ménage, identification probable
+2 SOUR @SEP960117@
+2 SOUR @SEP960091@
+2 SOUR @SPFDC@
+2 SOUR @SPFD31@
+1 FAMC @F960027@
+2 STAT challenged
+1 FAMS @F960037@
+1 NOTE Le recensement de 1931 à Paris nomme Lina Pfeiffer née en 1909 dans le Bas-Rhin, chez Étienne Gaydier. Les années et départements de naissance concordent pour les deux. Les décès sont enregistrés à Drugeac dans le Cantal en 198
+2 CONC 1 et 1985.
+1 SOUR @SEP960117@
+1 SOUR @SEP960091@
+1 SOUR @SPFDC@
+1 SOUR @SPFD31@
+0 @I960118@ INDI
+1 NAME Joseph /PFEIFFER/
+2 GIVN Joseph
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 3 APR 1912
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960118@
+2 SOUR @SEP960091@
+2 SOUR @SPFDC@
+1 DEAT
+2 DATE 7 MAY 1978
+2 PLAC Vescheim
+2 SOUR @SEP960118@
+2 SOUR @SEP960091@
+2 SOUR @SPFDC@
+1 FAMC @F960027@
+2 STAT challenged
+1 NOTE Décès enregistré à Vescheim sous le n° 2. Le relevé familial ne livre que le prénom de sa compagne, Joséphine.
+1 SOUR @SEP960118@
+1 SOUR @SEP960091@
+1 SOUR @SPFDC@
+0 @I960119@ INDI
+1 NAME Clémence /PFEIFFER/
+2 GIVN Clémence
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1914
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960119@
+2 SOUR @SEP960091@
+2 SOUR @SPFDC@
+2 SOUR @SPFD25@
+1 DEAT
+2 DATE 1 NOV 2001
+2 PLAC Pantin, Seine-Saint-Denis, France
+2 SOUR @SEP960119@
+2 SOUR @SEP960091@
+2 SOUR @SPFDC@
+2 SOUR @SPFD25@
+1 OCCU Domestique à Paris, identification probable
+2 SOUR @SEP960119@
+2 SOUR @SEP960091@
+2 SOUR @SPFDC@
+2 SOUR @SPFD25@
+1 FAMC @F960027@
+2 STAT challenged
+1 NOTE Le recensement de 1936 situe une Clémence Pfeiffer née dans le Bas-Rhin en 1914 au service de Lucien Pohl, boulevard Pereire à Paris. La commune de naissance manque pour confirmer son identité. Le décès de 2001 à Pantin porte le n
+2 CONC ° 312.
+1 SOUR @SEP960119@
+1 SOUR @SEP960091@
+1 SOUR @SPFDC@
+1 SOUR @SPFD25@
+0 @I960120@ INDI
+1 NAME Albert /PFEIFFER/
+2 GIVN Albert
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 17 APR 1916
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960120@
+2 SOUR @SEP960091@
+1 DEAT
+2 DATE 19 APR 1916
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960120@
+2 SOUR @SEP960091@
+1 FAMC @F960027@
+2 STAT challenged
+1 NOTE Albert et Émile sont signalés comme nés le même jour. Albert meurt deux jours plus tard.
+1 SOUR @SEP960120@
+1 SOUR @SEP960091@
+0 @I960121@ INDI
+1 NAME Émile /PFEIFFER/
+2 GIVN Émile
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 17 APR 1916
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960121@
+2 SOUR @SEP960091@
+1 DEAT
+2 DATE 21 SEP 1916
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960121@
+2 SOUR @SEP960091@
+1 FAMC @F960027@
+2 STAT challenged
+1 NOTE Jumeau probable d’Albert. Il meurt à cinq mois. Un autre enfant du couple sera prénommé Émile Lucien en 1919.
+1 SOUR @SEP960121@
+1 SOUR @SEP960091@
+0 @I960122@ INDI
+1 NAME Hélène /PFEIFFER/
+2 GIVN Hélène
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 4 OCT 1917
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960122@
+2 SOUR @SEP960091@
+1 DEAT
+2 DATE 30 NOV 1917
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960122@
+2 SOUR @SEP960091@
+1 FAMC @F960027@
+2 STAT challenged
+1 NOTE Le relevé familial situe sa courte vie à Siewiller, entre octobre et novembre 1917.
+1 SOUR @SEP960122@
+1 SOUR @SEP960091@
+0 @I960123@ INDI
+1 NAME Émile Lucien /PFEIFFER/
+2 GIVN Émile Lucien
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 15 OCT 1919
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960123@
+2 SOUR @SEP960091@
+2 SOUR @SPFD15@
+2 SOUR @SPFD16@
+2 SOUR @SPFD18@
+2 SOUR @SPFDC@
+1 DEAT
+2 DATE 4 APR 1980
+2 PLAC Saverne, Bas-Rhin, France
+2 SOUR @SEP960123@
+2 SOUR @SEP960091@
+2 SOUR @SPFD15@
+2 SOUR @SPFD16@
+2 SOUR @SPFD18@
+2 SOUR @SPFDC@
+1 OCCU Maçon
+2 SOUR @SEP960123@
+2 SOUR @SEP960091@
+2 SOUR @SPFD15@
+2 SOUR @SPFD16@
+2 SOUR @SPFD18@
+2 SOUR @SPFDC@
+1 FAMC @F960027@
+2 STAT challenged
+1 FAMS @F960044@
+1 NOTE Le Livre-Mémorial donne son lieu et son jour de naissance et situe son passage au camp de Schirmeck du 8 septembre au 13 novembre 1941. En 1948 il épouse Erna Burkart. Maçon, il s’établit à Siewiller avec elle. Le fichier des déc
+2 CONC ès donne le n° 111 à Saverne.
+1 SOUR @SEP960123@
+1 SOUR @SEP960091@
+1 SOUR @SPFD15@
+1 SOUR @SPFD16@
+1 SOUR @SPFD18@
+1 SOUR @SPFDC@
+0 @I960124@ INDI
+1 NAME Anne Léonie /GOTHIER/
+2 GIVN Anne Léonie
+2 SURN GOTHIER
+1 SEX F
+1 BIRT
+2 DATE 28 AUG 1877
+2 PLAC Novéant-sur-Moselle
+2 SOUR @SEP960124@
+1 FAMS @F960028@
+1 NOTE L’arbre d’Éric Pfeiffer propose Novéant-sur-Moselle comme lieu de naissance. Le mariage est à rechercher dans les registres de 1899.
+1 SOUR @SEP960124@
+0 @I960125@ INDI
+1 NAME Georges Frédéric /PFEIFFER/
+2 GIVN Georges Frédéric
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 27 SEP 1899
+2 PLAC Merlebach
+2 SOUR @SEP960125@
+2 SOUR @SEP960094@
+2 SOUR @SPFDC@
+1 DEAT
+2 DATE 16 NOV 1976
+2 PLAC Freyming-Merlebach
+2 SOUR @SEP960125@
+2 SOUR @SEP960094@
+2 SOUR @SPFDC@
+1 FAMC @F960028@
+2 STAT challenged
+1 FAMS @F960038@
+1 NOTE L’acte de décès porte le n° 394. Rose Pokorny et leur fille Rose figurent dans la généalogie d’Éric Pfeiffer.
+1 SOUR @SEP960125@
+1 SOUR @SEP960094@
+1 SOUR @SPFDC@
+0 @I960126@ INDI
+1 NAME Marie Léonie /PFEIFFER/
+2 GIVN Marie Léonie
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 17 MAR 1902
+2 PLAC Freyming-Merlebach
+2 SOUR @SEP960126@
+2 SOUR @SEP960094@
+1 DEAT
+2 DATE 20 NOV 1968
+2 PLAC Freyming-Merlebach
+2 SOUR @SEP960126@
+2 SOUR @SEP960094@
+1 FAMC @F960028@
+2 STAT challenged
+1 NOTE Éric Pfeiffer cite cette fille de Georges Pfeiffer et Anne Léonie Gothier dans le secteur de Merlebach.
+1 SOUR @SEP960126@
+1 SOUR @SEP960094@
+0 @I960127@ INDI
+1 NAME Barbe Lucie /PFEIFFER/
+2 GIVN Barbe Lucie
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 6 JAN 1904
+2 PLAC Freyming-Merlebach
+2 SOUR @SEP960127@
+2 SOUR @SEP960094@
+1 DEAT
+2 DATE 8 MAR 1904
+2 PLAC Freyming-Merlebach
+2 SOUR @SEP960127@
+2 SOUR @SEP960094@
+1 FAMC @F960028@
+2 STAT challenged
+1 NOTE Éric Pfeiffer cite cette fille de Georges Pfeiffer et Anne Léonie Gothier dans le secteur de Merlebach.
+1 SOUR @SEP960127@
+1 SOUR @SEP960094@
+0 @I960128@ INDI
+1 NAME Léon /PFEIFFER/
+2 GIVN Léon
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 29 MAR 1905
+2 PLAC Merlebach
+2 SOUR @SEP960128@
+2 SOUR @SEP960094@
+2 SOUR @SPFD10@
+2 SOUR @SPFDC@
+1 DEAT
+2 DATE 19 MAY 1991
+2 PLAC Cherbourg, Manche, France
+2 SOUR @SEP960128@
+2 SOUR @SEP960094@
+2 SOUR @SPFD10@
+2 SOUR @SPFDC@
+1 OCCU Secrétaire
+2 SOUR @SEP960128@
+2 SOUR @SEP960094@
+2 SOUR @SPFD10@
+2 SOUR @SPFDC@
+1 FAMC @F960028@
+2 STAT challenged
+1 ASSO @I960154@
+2 RELA Épouse possible
+2 SOUR @SEP960154@
+2 SOUR @SEP960128@
+2 SOUR @SPFD34@
+2 SOUR @SPFD35@
+2 SOUR @SPFD28@
+2 SOUR @SPFD29@
+2 SOUR @SPFD30@
+2 SOUR @SPFD13@
+1 NOTE Secrétaire selon le relevé familial. L’Insee situe le décès n° 308 à Cherbourg, code 50129, et la naissance à Merlebach. Le relevé donne Octeville.
+1 SOUR @SEP960128@
+1 SOUR @SEP960094@
+1 SOUR @SPFD10@
+1 SOUR @SPFDC@
+0 @I960129@ INDI
+1 NAME Léon Alfred /PFEIFFER/
+2 GIVN Léon Alfred
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 7 MAR 1907
+2 PLAC Merlebach
+2 SOUR @SEP960129@
+2 SOUR @SEP960094@
+2 SOUR @SPFD13@
+2 SOUR @SPFD14@
+2 SOUR @SPFDC@
+1 DEAT
+2 DATE 6 OCT 1981
+2 PLAC Freyming-Merlebach
+2 SOUR @SEP960129@
+2 SOUR @SEP960094@
+2 SOUR @SPFD13@
+2 SOUR @SPFD14@
+2 SOUR @SPFDC@
+1 FAMC @F960028@
+2 STAT challenged
+1 FAMS @F960048@
+1 NOTE Le 15 octobre 1932, son mariage à Merlebach porte le n° 53. Le nom Mitius est lisible à la lettre M. Le fichier national donne le n° 351 pour son décès.
+1 SOUR @SEP960129@
+1 SOUR @SEP960094@
+1 SOUR @SPFD13@
+1 SOUR @SPFD14@
+1 SOUR @SPFDC@
+0 @I960130@ INDI
+1 NAME Jean Julien /MULLER/
+2 GIVN Jean Julien
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 4 FEB 1867
+2 PLAC Macheren
+2 SOUR @SEP960130@
+1 OCCU Serrurier
+2 SOUR @SEP960130@
+1 FAMC @F960061@
+2 STAT challenged
+1 FAMS @F960029@
+1 NOTE Identité et dates proposées dans la généalogie d’Éric Pfeiffer.
+1 SOUR @SEP960130@
+0 @I960131@ INDI
+1 RESN privacy
+1 NAME Catherine /WEBER/
+2 GIVN Catherine
+2 SURN WEBER
+1 SEX F
+1 ASSO @I960092@
+2 RELA Compagnon possible
+2 SOUR @SEP960092@
+2 SOUR @SEP960131@
+1 NOTE Le relevé associe Catherine à Alphonse sans date de mariage.
+1 SOUR @SEP960131@
+0 @I960135@ INDI
+1 NAME Henri Georges /GOSSÉ/
+2 GIVN Henri Georges
+2 SURN GOSSÉ
+1 SEX M
+1 BIRT
+2 DATE 22 MAR 1898
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960135@
+2 SOUR @SPFD1@
+1 DEAT
+2 DATE 16 FEB 1982
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960135@
+2 SOUR @SPFD1@
+1 OCCU Maçon
+2 SOUR @SEP960135@
+2 SOUR @SPFD1@
+1 FAMC @F960057@
+2 STAT challenged
+1 FAMS @F960032@
+1 NOTE Maçon selon Éric Pfeiffer. Le fichier des décès donne le n° 1 de 1982 à Siewiller.
+1 SOUR @SEP960135@
+1 SOUR @SPFD1@
+0 @I960136@ INDI
+1 NAME Rosalie Georgette /UNTEREINER/
+2 GIVN Rosalie Georgette
+2 SURN UNTEREINER
+1 SEX F
+1 BIRT
+2 DATE 20 JAN 1906
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960136@
+2 SOUR @SPFD2@
+1 DEAT
+2 DATE 1 MAY 1992
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960136@
+2 SOUR @SPFD2@
+1 FAMC @F960055@
+2 STAT challenged
+1 FAMS @F960033@
+1 NOTE Éric Pfeiffer donne son mariage avec Alphonse le 22 octobre 1923. Son décès est enregistré à Siewiller sous le n° 4.
+1 SOUR @SEP960136@
+1 SOUR @SPFD2@
+0 @I960137@ INDI
+1 NAME Henri /SINS/
+2 GIVN Henri
+2 SURN SINS
+1 SEX M
+1 BIRT
+2 DATE 19 JUL 1902
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960137@
+2 SOUR @SPFD3@
+1 DEAT
+2 DATE 25 SEP 1972
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960137@
+2 SOUR @SPFD3@
+1 OCCU Maçon
+2 SOUR @SEP960137@
+2 SOUR @SPFD3@
+1 FAMC @F960058@
+2 STAT challenged
+1 FAMS @F960034@
+1 NOTE Maçon selon Éric Pfeiffer. Le décès porte le n° 8 à Siewiller.
+1 SOUR @SEP960137@
+1 SOUR @SPFD3@
+0 @I960138@ INDI
+1 NAME André Jules /RUFIN/
+2 GIVN André Jules
+2 SURN RUFIN
+1 SEX M
+1 BIRT
+2 DATE 10 FEB 1902
+2 PLAC Paris 15e
+2 SOUR @SEP960138@
+2 SOUR @SPFD4@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+2 SOUR @SPFD23@
+2 SOUR @SPFD26@
+1 DEAT
+2 DATE 7 MAY 1973
+2 PLAC Le Kremlin-Bicêtre
+2 SOUR @SEP960138@
+2 SOUR @SPFD4@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+2 SOUR @SPFD23@
+2 SOUR @SPFD26@
+1 OCCU Garçon zingueur puis couvreur
+2 SOUR @SEP960138@
+2 SOUR @SPFD4@
+2 SOUR @SPFD21@
+2 SOUR @SPFD22@
+2 SOUR @SPFD23@
+2 SOUR @SPFD26@
+1 FAMC @F960045@
+1 FAMS @F960035@
+1 NOTE Le registre du 18ᵉ arrondissement de Paris le nomme comme époux de Joséphine Augustine Pfeiffer. Son décès porte le n° 561 au Kremlin-Bicêtre.
+1 SOUR @SEP960138@
+1 SOUR @SPFD4@
+1 SOUR @SPFD21@
+1 SOUR @SPFD22@
+1 SOUR @SPFD23@
+1 SOUR @SPFD26@
+0 @I960139@ INDI
+1 NAME Georgette Anna /KISTNER/
+2 GIVN Georgette Anna
+2 SURN KISTNER
+1 SEX F
+1 BIRT
+2 DATE 4 FEB 1905
+2 PLAC Paris 15e
+2 SOUR @SEP960139@
+2 SOUR @SPFD5@
+2 SOUR @SPFD24@
+1 DEAT
+2 DATE 13 FEB 1981
+2 PLAC Saverne, Bas-Rhin, France
+2 SOUR @SEP960139@
+2 SOUR @SPFD5@
+2 SOUR @SPFD24@
+1 FAMC @F960049@
+1 FAMS @F960036@
+1 NOTE Le relevé du mariage donne deux témoins, Auguste Gerold et Alphonse Pfeiffer, et le maire de Siewiller, Léon Diviné. Le décès de Georgette porte le n° 76 à Saverne.
+1 SOUR @SEP960139@
+1 SOUR @SPFD5@
+1 SOUR @SPFD24@
+0 @I960140@ INDI
+1 NAME Étienne François /GAYDIER/
+2 GIVN Étienne François
+2 SURN GAYDIER
+1 SEX M
+1 BIRT
+2 DATE 21 MAY 1902
+2 PLAC Drugeac, Cantal, France
+2 SOUR @SEP960140@
+2 SOUR @SPFD6@
+2 SOUR @SPFD31@
+1 DEAT
+2 DATE 2 DEC 1985
+2 PLAC Drugeac, Cantal, France
+2 SOUR @SEP960140@
+2 SOUR @SPFD6@
+2 SOUR @SPFD31@
+1 OCCU Limonadier à Paris, identification probable, puis cultivateur au Theil
+2 SOUR @SEP960140@
+2 SOUR @SPFD6@
+2 SOUR @SPFD31@
+1 FAMC @F960059@
+2 STAT challenged
+1 FAMS @F960037@
+1 NOTE Le recensement de 1931 place un Étienne Gaydier né en 1902 dans le Cantal rue d’Orsel à Paris. Son acte de décès à Drugeac porte le n° 7 de 1985.
+1 SOUR @SEP960140@
+1 SOUR @SPFD6@
+1 SOUR @SPFD31@
+0 @I960141@ INDI
+1 NAME Henriette Sophie /MITIUS/
+2 GIVN Henriette Sophie
+2 SURN MITIUS
+1 SEX F
+1 BIRT
+2 DATE 12 JUL 1911
+2 PLAC Allemagne
+2 SOUR @SPFD13@
+2 SOUR @SPFD14@
+2 SOUR @SPFD7@
+2 SOUR @SEP960129@
+1 DEAT
+2 DATE 4 APR 2001
+2 PLAC Freyming-Merlebach
+2 SOUR @SPFD13@
+2 SOUR @SPFD14@
+2 SOUR @SPFD7@
+2 SOUR @SEP960129@
+1 FAMS @F960048@
+1 NOTE La table donne Mitius à la date du mariage et rectifie la transcription Mitnis. Le décès n° 101 au nom de Sophie Henriette Mitius semble lui correspondre. Les prénoms sont intervertis.
+1 SOUR @SPFD13@
+1 SOUR @SPFD14@
+1 SOUR @SPFD7@
+1 SOUR @SEP960129@
+0 @I960142@ INDI
+1 NAME Anne Alphonsine /PFEIFFER/
+2 GIVN Anne Alphonsine
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 29 APR 1939
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SPFD17@
+2 SOUR @SPFD9@
+2 SOUR @SEP960112@
+2 SOUR @SEP960136@
+1 DEAT
+2 DATE 16 DEC 2022
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SPFD17@
+2 SOUR @SPFD9@
+2 SOUR @SEP960112@
+2 SOUR @SEP960136@
+1 FAMC @F960033@
+2 STAT challenged
+1 NOTE Dite Annie Tholé dans les DNA. La naissance concorde avec le décès de 2022, n° 6. Le début de l’article nomme Alphonse et Rose. Le rattachement au couple Pfeiffer et Untereiner est probable.
+1 SOUR @SPFD17@
+1 SOUR @SPFD9@
+1 SOUR @SEP960112@
+1 SOUR @SEP960136@
+0 @I960143@ INDI
+1 NAME Alexandre Camille /PFEIFFER/
+2 GIVN Alexandre Camille
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 20 MAR 1924
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960143@
+2 SOUR @SEP960112@
+2 SOUR @SPFD19@
+2 SOUR @SPFD20@
+2 SOUR @SPFDC@
+1 DEAT
+2 DATE 1 APR 1989
+2 PLAC Saverne, Bas-Rhin, France
+2 SOUR @SEP960143@
+2 SOUR @SEP960112@
+2 SOUR @SPFD19@
+2 SOUR @SPFD20@
+2 SOUR @SPFDC@
+1 FAMC @F960033@
+2 STAT challenged
+1 NOTE Le Service historique de la Défense conserve à Caen la référence AC 21 P 659506. Le Livre-Mémorial signale à Schirmeck un Alexandre Pfeiffer de Siewiller, né le 21 mars, un jour plus tard que dans le dossier et le fichier national
+2 CONC . Ce rapprochement est probable.
+1 SOUR @SEP960143@
+1 SOUR @SEP960112@
+1 SOUR @SPFD19@
+1 SOUR @SPFD20@
+1 SOUR @SPFDC@
+0 @I960144@ INDI
+1 NAME Bernard /PFEIFFER/
+2 GIVN Bernard
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 18 JUL 1925
+2 SOUR @SEP960144@
+2 SOUR @SEP960112@
+1 BURI
+2 DATE 13 DEC 1958
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960144@
+1 FAMC @F960033@
+2 STAT challenged
+1 NOTE Le 13 décembre 1958 est la date d’inhumation à Siewiller selon le relevé familial. Le jour du décès reste à retrouver.
+1 SOUR @SEP960144@
+1 SOUR @SEP960112@
+0 @I960145@ INDI
+1 RESN privacy
+1 NAME Rose /POKORNY/
+2 GIVN Rose
+2 SURN POKORNY
+1 SEX F
+1 FAMS @F960038@
+1 NOTE Les deux entrées du mariage n° 35 à Freyming donnent la date du 23 juillet 1925. Le relevé familial donne à Rose et Georges Frédéric une fille également prénommée Rose.
+1 SOUR @SEP960145@
+1 SOUR @SPFD33@
+1 SOUR @SPFD32@
+0 @I960146@ INDI
+1 NAME Rose /PFEIFFER/
+2 GIVN Rose
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 23 SEP 1925
+2 PLAC Freyming
+2 SOUR @SEP960146@
+2 SOUR @SEP960125@
+2 SOUR @SPFDC@
+2 SOUR @SPFD27@
+1 DEAT
+2 DATE 26 AUG 1989
+2 PLAC Freyming-Merlebach
+2 SOUR @SEP960146@
+2 SOUR @SEP960125@
+2 SOUR @SPFDC@
+2 SOUR @SPFD27@
+1 FAMC @F960038@
+2 STAT challenged
+1 NOTE Acte n° 217 à Freyming. Le fichier national donne le n° 262 pour son décès. La filiation repose sur le relevé familial.
+1 SOUR @SEP960146@
+1 SOUR @SEP960125@
+1 SOUR @SPFDC@
+1 SOUR @SPFD27@
+0 @I960148@ INDI
+1 NAME Erna /BURKART/
+2 GIVN Erna
+2 SURN BURKART
+1 SEX F
+1 BIRT
+2 DATE 31 DEC 1923
+2 PLAC Mörsh, Allemagne
+2 SOUR @SPFD15@
+2 SOUR @SPFD16@
+2 SOUR @SPFD8@
+2 SOUR @SEP960148@
+1 DEAT
+2 DATE 12 APR 2023
+2 PLAC La Petite-Pierre, Bas-Rhin, France
+2 SOUR @SPFD15@
+2 SOUR @SPFD16@
+2 SOUR @SPFD8@
+2 SOUR @SEP960148@
+1 FAMC @F960039@
+1 FAMS @F960044@
+1 NOTE Doyenne de Siewiller à 99 ans. Le journal situe son enfance avec deux sœurs à Mörsh, graphie à contrôler. Les obsèques sont célébrées en l’église Sainte-Dorothée le 14 avril 2023. L’avis et le journal confirment Burkart.
+1 SOUR @SPFD15@
+1 SOUR @SPFD16@
+1 SOUR @SPFD8@
+1 SOUR @SEP960148@
+0 @I960149@ INDI
+1 RESN privacy
+1 NAME August /BURKART/
+2 GIVN August
+2 SURN BURKART
+1 SEX M
+1 FAMS @F960039@
+1 NOTE Père d’Erna et de ses deux sœurs selon les Dernières Nouvelles d’Alsace.
+1 SOUR @SPFD15@
+0 @I960150@ INDI
+1 RESN privacy
+1 NAME Monika /KASTNER/
+2 GIVN Monika
+2 SURN KASTNER
+1 SEX F
+1 FAMS @F960039@
+1 NOTE Les Dernières Nouvelles d’Alsace donnent son nom de naissance dans la notice de sa fille Erna.
+1 SOUR @SPFD15@
+0 @I960151@ INDI
+1 NAME Marcel /PFEIFFER/
+2 GIVN Marcel
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 1949
+2 SOUR @SPFD15@
+1 FAMC @F960044@
+1 NOTE Fils d’Émile et Erna. Comme son frère, il a fondé son foyer à Siewiller, selon le journal.
+1 SOUR @SPFD15@
+0 @I960152@ INDI
+1 NAME Jean-Jacques /PFEIFFER/
+2 GIVN Jean-Jacques
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 1952
+2 SOUR @SPFD15@
+1 FAMC @F960044@
+1 NOTE Le plus jeune des deux fils d’Erna et Émile selon les Dernières Nouvelles d’Alsace.
+1 SOUR @SPFD15@
+0 @I960154@ INDI
+1 NAME Eugénie Marguerite /HEYMES/
+2 GIVN Eugénie Marguerite
+2 SURN HEYMES
+1 SEX F
+1 BIRT
+2 DATE 9 OCT 1907
+2 SOUR @SEP960154@
+2 SOUR @SPFD28@
+2 SOUR @SPFD29@
+2 SOUR @SPFD30@
+2 SOUR @SPFD13@
+1 ASSO @I960128@
+2 RELA Époux possible
+2 SOUR @SEP960154@
+2 SOUR @SEP960128@
+2 SOUR @SPFD34@
+2 SOUR @SPFD35@
+2 SOUR @SPFD28@
+2 SOUR @SPFD29@
+2 SOUR @SPFD30@
+2 SOUR @SPFD13@
+1 NOTE Le relevé propose un mariage à Freyming-Merlebach le 3 octobre 1930. Les tables des deux communes ne le confirment pas. L’union reste à vérifier.
+1 SOUR @SEP960154@
+1 SOUR @SPFD28@
+1 SOUR @SPFD29@
+1 SOUR @SPFD30@
+1 SOUR @SPFD13@
+0 @I960155@ INDI
+1 NAME Marie /DIVINÉ/
+2 GIVN Marie
+2 SURN DIVINÉ
+1 SEX F
+1 BIRT
+2 DATE ABT 1779
+2 SOUR @SEP960155@
+1 FAMC @F960060@
+2 STAT challenged
+1 FAMS @F960051@
+1 NOTE Éric Pfeiffer la donne pour épouse de Jean Nicolas Gossé, en juin 1808 à Siewiller.
+1 SOUR @SEP960155@
+0 @I960156@ INDI
+1 RESN privacy
+1 NAME Louis Pierre /RUFIN/
+2 GIVN Louis Pierre
+2 SURN RUFIN
+1 SEX M
+1 OCCU Ouvrier zingueur et couvreur
+2 SOUR @SPFD22@
+2 SOUR @SPFD23@
+2 SOUR @SPFD26@
+1 FAMS @F960045@
+1 NOTE Son fils André Jules exerce lui aussi le métier de couvreur à Paris.
+1 SOUR @SPFD22@
+1 SOUR @SPFD23@
+1 SOUR @SPFD26@
+0 @I960157@ INDI
+1 RESN privacy
+1 NAME Blanche Amélie Louise /BINARD/
+2 GIVN Blanche Amélie Louise
+2 SURN BINARD
+1 SEX F
+1 OCCU Brocheuse puis ménagère
+2 SOUR @SPFD23@
+2 SOUR @SPFD22@
+2 SOUR @SEP960138@
+2 SOUR @SPFD26@
+1 FAMS @F960045@
+1 NOTE Brocheuse à la naissance de son fils en 1902, ménagère en 1928. Le nom est lu Binard dans les actes, Binaud dans le relevé familial.
+1 SOUR @SPFD23@
+1 SOUR @SPFD22@
+1 SOUR @SEP960138@
+1 SOUR @SPFD26@
+0 @I960158@ INDI
+1 NAME Jean Henri /BERG/
+2 GIVN Jean Henri
+2 SURN BERG
+1 SEX M
+1 BIRT
+2 DATE 14 APR 1730
+2 PLAC Mittersheim
+2 SOUR @SMIT4@
+2 SOUR @SMIT5@
+1 BAPM
+2 DATE 15 APR 1730
+2 PLAC Mittersheim
+2 SOUR @SMIT4@
+2 SOUR @SMIT5@
+1 FAMC @F371@
+1 NOTE Baptisé le 15 avril, fils légitime de Barthélemy Berg et Catherine Junker. Il faut tourner la page pour lire la fin de l’acte.
+1 SOUR @SMIT4@
+1 SOUR @SMIT5@
+0 @I960159@ INDI
+1 NAME Jean /BERG/
+2 GIVN Jean
+2 SURN BERG
+1 SEX M
+1 BIRT
+2 DATE 14 DEC 1731
+2 PLAC Mittersheim
+2 SOUR @SMIT6@
+2 SOUR @SMIT7@
+1 BAPM
+2 DATE 14 DEC 1731
+2 PLAC Mittersheim
+2 SOUR @SMIT6@
+1 FAMC @F371@
+1 FAMS @F960046@
+1 NOTE Né et baptisé le même jour. Le registre de son mariage avec Marguerite Wahl cite son père Barthélemy et son oncle Henri Berg.
+1 SOUR @SMIT6@
+1 SOUR @SMIT7@
+0 @I960162@ INDI
+1 RESN privacy
+1 NAME Marguerite /WAHL/
+2 GIVN Marguerite
+2 SURN WAHL
+1 SEX F
+1 FAMC @F960047@
+1 FAMS @F960046@
+1 NOTE Âgée de 19 ans à son mariage avec Jean Berg. Son père est déjà mort.
+1 SOUR @SMIT7@
+0 @I960163@ INDI
+1 RESN privacy
+1 NAME Christophe /WAHL/
+2 GIVN Christophe
+2 SURN WAHL
+1 SEX M
+1 FAMS @F960047@
+1 NOTE Déjà décédé au mariage de sa fille Marguerite le 11 juin 1754.
+1 SOUR @SMIT7@
+0 @I960164@ INDI
+1 RESN privacy
+1 NAME Suzanne /KIPPER/
+2 GIVN Suzanne
+2 SURN KIPPER
+1 SEX F
+1 FAMS @F960047@
+1 NOTE Citée dans le mariage de Marguerite Wahl et Jean Berg à Mittersheim.
+1 SOUR @SMIT7@
+0 @I960165@ INDI
+1 RESN privacy
+1 NAME Simon /WUNDERLICH/
+2 GIVN Simon
+2 SURN WUNDERLICH
+1 SEX M
+1 FAMS @F960054@
+1 NOTE Père de Christine, nom relevé dans son mariage à Veckersviller.
+1 SOUR @SVEC34@
+1 SOUR @SVEC35@
+0 @I960166@ INDI
+1 NAME Catherine /UNTEREINER/
+2 GIVN Catherine
+2 SURN UNTEREINER
+1 SEX F
+1 DEAT
+2 DATE 29 JAN 1826
+2 PLAC Veckersviller
+2 SOUR @SVEC34@
+2 SOUR @SVEC35@
+1 FAMS @F960054@
+1 NOTE Mère de Christine Wunderlich. Son décès en 1826 la distingue de la veuve Peifer morte en 1832.
+1 SOUR @SVEC34@
+1 SOUR @SVEC35@
+0 @I960167@ INDI
+1 NAME Anne Marguerite /PFEIFFER/
+2 GIVN Anne Marguerite
+2 SURN PFEIFFER
+1 SEX F
+1 DEAT
+2 DATE 9 MAY 1723
+2 PLAC Veckersviller
+2 SOUR @SVEC40@
+2 SOUR @SVEC38@
+2 SOUR @SVEC39@
+1 FAMC @F736@
+1 NOTE Fille de Mathias et Christine, elle a environ un an à son décès. Son père meurt quatre mois plus tard.
+1 SOUR @SVEC40@
+1 SOUR @SVEC38@
+1 SOUR @SVEC39@
+0 @I960168@ INDI
+1 NAME Auguste /RUFIN/
+2 GIVN Auguste
+2 SURN RUFIN
+1 SEX M
+1 BIRT
+2 DATE 1906
+2 SOUR @SPFD26@
+1 OCCU Journalier
+2 SOUR @SPFD26@
+1 FAMC @F960045@
+1 NOTE En 1926 le recensement parisien le donne dans le même ménage que son frère André et leurs parents Louis et Blanche.
+1 SOUR @SPFD26@
+0 @I960180@ INDI
+1 NAME Henry /REEB/
+2 GIVN Henry
+2 SURN REEB
+1 SEX M
+1 BIRT
+2 DATE 30 NOV 1848
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960180@
+2 SOUR @SEP47@
+1 FAMC @F47@
+2 STAT challenged
+1 NOTE Éric Pfeiffer cite cet enfant dans la fratrie de Marguerite Reeb à Eschwiller.
+1 SOUR @SEP960180@
+1 SOUR @SEP47@
+0 @I960181@ INDI
+1 NAME Anne Lise /REEB/
+2 GIVN Anne Lise
+2 SURN REEB
+1 SEX F
+1 BIRT
+2 DATE 12 OCT 1849
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960181@
+2 SOUR @SEP47@
+1 FAMC @F47@
+2 STAT challenged
+1 NOTE Éric Pfeiffer cite cet enfant dans la fratrie de Marguerite Reeb à Eschwiller.
+1 SOUR @SEP960181@
+1 SOUR @SEP47@
+0 @I960182@ INDI
+1 NAME Catherine /REEB/
+2 GIVN Catherine
+2 SURN REEB
+1 SEX F
+1 BIRT
+2 DATE 13 MAY 1851
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960182@
+2 SOUR @SEP47@
+1 FAMC @F47@
+2 STAT challenged
+1 NOTE Éric Pfeiffer cite cet enfant dans la fratrie de Marguerite Reeb à Eschwiller.
+1 SOUR @SEP960182@
+1 SOUR @SEP47@
+0 @I960183@ INDI
+1 NAME Marie Anne /REEB/
+2 GIVN Marie Anne
+2 SURN REEB
+1 SEX F
+1 BIRT
+2 DATE 30 JUL 1853
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960183@
+2 SOUR @SEP47@
+1 FAMC @F47@
+2 STAT challenged
+1 NOTE Éric Pfeiffer cite cet enfant dans la fratrie de Marguerite Reeb à Eschwiller.
+1 SOUR @SEP960183@
+1 SOUR @SEP47@
+0 @I960184@ INDI
+1 NAME Cécile /REEB/
+2 GIVN Cécile
+2 SURN REEB
+1 SEX F
+1 BIRT
+2 DATE 30 OCT 1855
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960184@
+2 SOUR @SEP47@
+1 FAMC @F47@
+2 STAT challenged
+1 NOTE Éric Pfeiffer cite cet enfant dans la fratrie de Marguerite Reeb à Eschwiller.
+1 SOUR @SEP960184@
+1 SOUR @SEP47@
+0 @I960185@ INDI
+1 NAME Joséphine /REEB/
+2 GIVN Joséphine
+2 SURN REEB
+1 SEX F
+1 BIRT
+2 DATE 29 AUG 1857
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960185@
+2 SOUR @SEP47@
+1 DEAT
+2 DATE 24 OCT 1857
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960185@
+2 SOUR @SEP47@
+1 FAMC @F47@
+2 STAT challenged
+1 NOTE Éric Pfeiffer cite cet enfant dans la fratrie de Marguerite Reeb à Eschwiller.
+1 SOUR @SEP960185@
+1 SOUR @SEP47@
+0 @I960186@ INDI
+1 NAME Jean Laurent /REEB/
+2 GIVN Jean Laurent
+2 SURN REEB
+1 SEX M
+1 BIRT
+2 DATE 1 AUG 1858
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960186@
+2 SOUR @SEP47@
+1 DEAT
+2 DATE 22 OCT 1858
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960186@
+2 SOUR @SEP47@
+1 FAMC @F47@
+2 STAT challenged
+1 NOTE Éric Pfeiffer cite cet enfant dans la fratrie de Marguerite Reeb à Eschwiller.
+1 SOUR @SEP960186@
+1 SOUR @SEP47@
+0 @I960187@ INDI
+1 NAME Christine /REEB/
+2 GIVN Christine
+2 SURN REEB
+1 SEX F
+1 BIRT
+2 DATE 2 OCT 1859
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960187@
+2 SOUR @SEP47@
+1 FAMC @F47@
+2 STAT challenged
+1 NOTE Éric Pfeiffer cite cet enfant dans la fratrie de Marguerite Reeb à Eschwiller.
+1 SOUR @SEP960187@
+1 SOUR @SEP47@
+0 @I960188@ INDI
+1 NAME Anne /REEB/
+2 GIVN Anne
+2 SURN REEB
+1 SEX F
+1 BIRT
+2 DATE 25 AUG 1861
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960188@
+2 SOUR @SEP47@
+1 DEAT
+2 DATE 31 AUG 1861
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960188@
+2 SOUR @SEP47@
+1 FAMC @F47@
+2 STAT challenged
+1 NOTE Éric Pfeiffer cite cet enfant dans la fratrie de Marguerite Reeb à Eschwiller.
+1 SOUR @SEP960188@
+1 SOUR @SEP47@
+0 @I960189@ INDI
+1 NAME Georges /REEB/
+2 GIVN Georges
+2 SURN REEB
+1 SEX M
+1 BIRT
+2 DATE 8 AUG 1862
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960189@
+2 SOUR @SEP47@
+1 DEAT
+2 DATE 24 AUG 1862
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960189@
+2 SOUR @SEP47@
+1 FAMC @F47@
+2 STAT challenged
+1 NOTE Le premier des deux Georges du relevé meurt à seize jours.
+1 SOUR @SEP960189@
+1 SOUR @SEP47@
+0 @I960190@ INDI
+1 NAME Georges /REEB/
+2 GIVN Georges
+2 SURN REEB
+1 SEX M
+1 BIRT
+2 DATE 8 DEC 1863
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960190@
+2 SOUR @SEP47@
+1 DEAT
+2 DATE 5 MAY 1864
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP960190@
+2 SOUR @SEP47@
+1 FAMC @F47@
+2 STAT challenged
+1 NOTE Le second Georges naît le 8 décembre 1863. Le relevé familial situe la mort de sa mère en mars 1864, puis celle de l’enfant en mai.
+1 SOUR @SEP960190@
+1 SOUR @SEP47@
+0 @I960191@ INDI
+1 NAME Joseph /PFEIFFER/
+2 GIVN Joseph
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 19 JAN 1830
+2 PLAC Veckersviller
+2 SOUR @SEP960191@
+2 SOUR @SEP960098@
+2 SOUR @SEP960105@
+1 FAMC @F960052@
+2 STAT challenged
+1 NOTE Le relevé familial indique un mariage avec Marguerite Eberhardt le 16 septembre 1867 à Veckersviller.
+1 SOUR @SEP960191@
+1 SOUR @SEP960098@
+1 SOUR @SEP960105@
+0 @I960192@ INDI
+1 NAME Jacques /PFEIFFER/
+2 GIVN Jacques
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 29 JUL 1831
+2 PLAC Veckersviller
+2 SOUR @SEP960192@
+2 SOUR @SEP960098@
+2 SOUR @SEP960105@
+1 FAMC @F960052@
+2 STAT challenged
+1 NOTE Le relevé familial indique un mariage avec Madeleine Copin le 21 janvier 1858 à Veckersviller.
+1 SOUR @SEP960192@
+1 SOUR @SEP960098@
+1 SOUR @SEP960105@
+0 @I960193@ INDI
+1 NAME Catherine /PFEIFFER/
+2 GIVN Catherine
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 26 FEB 1833
+2 PLAC Veckersviller
+2 SOUR @SEP960193@
+2 SOUR @SEP960098@
+2 SOUR @SEP960105@
+1 DEAT
+2 DATE 8 JAN 1834
+2 SOUR @SEP960193@
+2 SOUR @SEP960098@
+2 SOUR @SEP960105@
+1 FAMC @F960052@
+2 STAT challenged
+1 NOTE Éric Pfeiffer place cet enfant dans le foyer de Jean Pfeiffer et de Christine Wunderlich à Veckersviller.
+1 SOUR @SEP960193@
+1 SOUR @SEP960098@
+1 SOUR @SEP960105@
+0 @I960194@ INDI
+1 NAME Marguerite /PFEIFFER/
+2 GIVN Marguerite
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 13 OCT 1834
+2 PLAC Veckersviller
+2 SOUR @SEP960194@
+2 SOUR @SEP960098@
+2 SOUR @SEP960105@
+1 DEAT
+2 DATE 6 FEB 1866
+2 PLAC Veckersviller
+2 SOUR @SEP960194@
+2 SOUR @SEP960098@
+2 SOUR @SEP960105@
+1 FAMC @F960052@
+2 STAT challenged
+1 NOTE Le relevé situe son mariage avec Martin Untereiner le 7 février 1863 à Veckersviller.
+1 SOUR @SEP960194@
+1 SOUR @SEP960098@
+1 SOUR @SEP960105@
+0 @I960195@ INDI
+1 NAME Jean /PFEIFFER/
+2 GIVN Jean
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 31 AUG 1836
+2 PLAC Veckersviller
+2 SOUR @SEP960195@
+2 SOUR @SEP960098@
+2 SOUR @SEP960105@
+1 FAMC @F960052@
+2 STAT challenged
+1 NOTE Éric Pfeiffer place cet enfant dans le foyer de Jean Pfeiffer et de Christine Wunderlich à Veckersviller.
+1 SOUR @SEP960195@
+1 SOUR @SEP960098@
+1 SOUR @SEP960105@
+0 @I960196@ INDI
+1 NAME Jean Adam /PFEIFFER/
+2 GIVN Jean Adam
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 28 SEP 1838
+2 PLAC Veckersviller
+2 SOUR @SEP960196@
+2 SOUR @SEP960098@
+2 SOUR @SEP960105@
+1 FAMC @F960052@
+2 STAT challenged
+1 NOTE Éric Pfeiffer place cet enfant dans le foyer de Jean Pfeiffer et de Christine Wunderlich à Veckersviller.
+1 SOUR @SEP960196@
+1 SOUR @SEP960098@
+1 SOUR @SEP960105@
+0 @I960197@ INDI
+1 NAME Marie Anne /PFEIFFER/
+2 GIVN Marie Anne
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 28 JUL 1841
+2 PLAC Veckersviller
+2 SOUR @SEP960197@
+2 SOUR @SEP960098@
+2 SOUR @SEP960105@
+1 FAMC @F960052@
+2 STAT challenged
+1 NOTE Éric Pfeiffer place cet enfant dans le foyer de Jean Pfeiffer et de Christine Wunderlich à Veckersviller.
+1 SOUR @SEP960197@
+1 SOUR @SEP960098@
+1 SOUR @SEP960105@
+0 @I960198@ INDI
+1 NAME Pierre /PFEIFFER/
+2 GIVN Pierre
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 27 JUN 1836
+2 PLAC Veckersviller
+2 SOUR @SEP960198@
+2 SOUR @SEP960099@
+2 SOUR @SEP960108@
+1 FAMC @F960053@
+2 STAT challenged
+1 NOTE Né sous le nom de Pfeiffer avant le mariage de Marie Élisabeth avec Jean Adam Metzger. L’attribution des deux parents reste à vérifier.
+1 SOUR @SEP960198@
+1 SOUR @SEP960099@
+1 SOUR @SEP960108@
+0 @I960199@ INDI
+1 NAME Georges /KISTNER/
+2 GIVN Georges
+2 SURN KISTNER
+1 SEX M
+1 BIRT
+2 DATE 9 MAY 1876
+2 PLAC Schiltigheim, Bas-Rhin, France
+2 SOUR @SEP960199@
+2 SOUR @SPFD24@
+1 DEAT
+2 DATE 23 FEB 1934
+2 PLAC Meaux, Seine-et-Marne, France
+2 SOUR @SEP960199@
+2 SOUR @SPFD24@
+1 OCCU Chaudronnier en 1905, industriel en 1931
+2 SOUR @SEP960199@
+2 SOUR @SPFD24@
+1 FAMS @F960049@
+1 NOTE Le 5 février 1905, le chaudronnier de 28 ans se présente à la mairie du 15ᵉ arrondissement et signe la naissance de Georgette Anna. Le relevé familial le dit industriel en 1931.
+1 SOUR @SEP960199@
+1 SOUR @SPFD24@
+0 @I960200@ INDI
+1 NAME Anne Marie /GEROLD/
+2 GIVN Anne Marie
+2 SURN GEROLD
+1 SEX F
+1 BIRT
+2 DATE 27 DEC 1881
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960200@
+2 SOUR @SPFD24@
+1 DEAT
+2 DATE 3 NOV 1965
+2 PLAC Bezons, Val-d’Oise, France
+2 SOUR @SEP960200@
+2 SOUR @SPFD24@
+1 OCCU Couturière
+2 SOUR @SEP960200@
+2 SOUR @SPFD24@
+1 FAMS @F960049@
+1 NOTE Née à Siewiller selon le relevé familial. L’acte parisien de sa fille en 1905 la dit sans profession. Le relevé lui attribue aussi le métier de couturière.
+1 SOUR @SEP960200@
+1 SOUR @SPFD24@
+0 @I960201@ INDI
+1 NAME Laurent Georges /UNTEREINER/
+2 GIVN Laurent Georges
+2 SURN UNTEREINER
+1 SEX M
+1 BIRT
+2 DATE 21 MAR 1866
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960201@
+1 FAMS @F960055@
+1 NOTE Le relevé familial le donne pour père de Rosalie Georgette Untereiner.
+1 SOUR @SEP960201@
+0 @I960202@ INDI
+1 NAME Catherine /PFEIFFER/
+2 GIVN Catherine
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 17 JAN 1865
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960202@
+1 DEAT
+2 DATE 21 JAN 1932
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960202@
+1 FAMS @F960055@
+1 NOTE Éric Pfeiffer propose deux mariages à Siewiller. Georges Sins en 1888, puis Laurent Georges Untereiner en 1890.
+1 SOUR @SEP960202@
+0 @I960203@ INDI
+1 NAME Henri /ANDRÈS/
+2 GIVN Henri
+2 SURN ANDRÈS
+1 SEX M
+1 BIRT
+2 DATE 27 SEP 1835
+2 PLAC Veckersviller
+2 SOUR @SEP960203@
+1 DEAT
+2 DATE 10 AUG 1925
+2 PLAC Schalbach
+2 SOUR @SEP960203@
+1 OCCU Maçon
+2 SOUR @SEP960203@
+1 FAMS @F960056@
+1 NOTE Le maçon né à Veckersviller épouse Madeleine Degoursy à Schalbach d’après Éric Pfeiffer.
+1 SOUR @SEP960203@
+0 @I960204@ INDI
+1 NAME Madeleine /DEGOURSY/
+2 GIVN Madeleine
+2 SURN DEGOURSY
+1 SEX F
+1 BIRT
+2 DATE 18 FEB 1843
+2 PLAC Schalbach
+2 SOUR @SEP960204@
+1 DEAT
+2 DATE 31 DEC 1924
+2 PLAC Schalbach
+2 SOUR @SEP960204@
+1 FAMS @F960056@
+1 NOTE Le relevé familial la donne pour mère de Célestine Andrès.
+1 SOUR @SEP960204@
+0 @I960205@ INDI
+1 RESN privacy
+1 NAME Henri /GOSSÉ/
+2 GIVN Henri
+2 SURN GOSSÉ
+1 SEX M
+1 FAMS @F960057@
+1 NOTE Le relevé familial le donne pour père de Henri Georges Gossé.
+1 SOUR @SEP960205@
+0 @I960206@ INDI
+1 RESN privacy
+1 NAME Anne /DIVINÉ/
+2 GIVN Anne
+2 SURN DIVINÉ
+1 SEX F
+1 FAMS @F960057@
+1 NOTE Le relevé familial la donne pour mère de Henri Georges Gossé.
+1 SOUR @SEP960206@
+0 @I960207@ INDI
+1 RESN privacy
+1 NAME Édouard /SINS/
+2 GIVN Édouard
+2 SURN SINS
+1 SEX M
+1 FAMS @F960058@
+1 NOTE Le relevé familial le donne pour père de Henri Sins.
+1 SOUR @SEP960207@
+0 @I960208@ INDI
+1 RESN privacy
+1 NAME Pauline /BERTIN/
+2 GIVN Pauline
+2 SURN BERTIN
+1 SEX F
+1 FAMS @F960058@
+1 NOTE Le relevé familial la donne pour mère de Henri Sins.
+1 SOUR @SEP960208@
+0 @I960209@ INDI
+1 NAME Jean Baptiste /GAYDIER/
+2 GIVN Jean Baptiste
+2 SURN GAYDIER
+1 SEX M
+1 BIRT
+2 DATE 12 APR 1861
+2 PLAC Salins, Cantal, France
+2 SOUR @SEP960209@
+1 DEAT
+2 DATE 18 DEC 1934
+2 PLAC Drugeac, Cantal, France
+2 SOUR @SEP960209@
+1 OCCU Domestique agricole
+2 SOUR @SEP960209@
+1 FAMS @F960059@
+1 NOTE Le relevé familial le donne pour père de Étienne François Gaydier.
+1 SOUR @SEP960209@
+0 @I960210@ INDI
+1 RESN privacy
+1 NAME Antoinette /BANCHAREL/
+2 GIVN Antoinette
+2 SURN BANCHAREL
+1 SEX F
+1 FAMS @F960059@
+1 NOTE Le relevé familial la donne pour mère de Étienne François Gaydier.
+1 SOUR @SEP960210@
+0 @I960211@ INDI
+1 RESN privacy
+1 NAME Laurent /DIVINÉ/
+2 GIVN Laurent
+2 SURN DIVINÉ
+1 SEX M
+1 FAMS @F960060@
+1 NOTE Le relevé familial le donne pour père de Marie Diviné.
+1 SOUR @SEP960211@
+0 @I960212@ INDI
+1 RESN privacy
+1 NAME Barbe /CHARPENTIER/
+2 GIVN Barbe
+2 SURN CHARPENTIER
+1 SEX F
+1 FAMS @F960060@
+1 NOTE Le relevé familial la donne pour mère de Marie Diviné.
+1 SOUR @SEP960212@
+0 @I960213@ INDI
+1 RESN privacy
+1 NAME Jean Baptiste /MULLER/
+2 GIVN Jean Baptiste
+2 SURN MULLER
+1 SEX M
+1 FAMS @F960061@
+1 NOTE Le relevé familial le donne pour père de Jean Julien Muller.
+1 SOUR @SEP960213@
+0 @I960214@ INDI
+1 RESN privacy
+1 NAME Françoise /GENVOT/
+2 GIVN Françoise
+2 SURN GENVOT
+1 SEX F
+1 FAMS @F960061@
+1 NOTE Le relevé familial la donne pour mère de Jean Julien Muller.
+1 SOUR @SEP960214@
 0 @I970001@ INDI
 1 NAME Henri Jean Joseph /DEFESCHE/
 2 GIVN Henri Jean Joseph
@@ -25081,6 +27249,303 @@
 1 WIFE @I960161@
 1 CHIL @I960021@
 1 SOUR @SLF8@
+0 @F960027@ FAM
+1 HUSB @I960091@
+1 WIFE @I960110@
+1 CHIL @I960111@
+1 CHIL @I960112@
+1 CHIL @I960113@
+1 CHIL @I960114@
+1 CHIL @I960115@
+1 CHIL @I960116@
+1 CHIL @I960117@
+1 CHIL @I960118@
+1 CHIL @I960119@
+1 CHIL @I960120@
+1 CHIL @I960121@
+1 CHIL @I960122@
+1 CHIL @I960123@
+1 MARR
+2 DATE 22 OCT 1900
+2 PLAC Schalbach
+2 SOUR @SEP960091@
+2 SOUR @SEP960110@
+2 SOUR @SPFD22@
+1 SOUR @SEP960091@
+1 SOUR @SEP960110@
+1 SOUR @SPFD22@
+0 @F960028@ FAM
+1 HUSB @I960094@
+1 WIFE @I960124@
+1 CHIL @I960125@
+1 CHIL @I960126@
+1 CHIL @I960127@
+1 CHIL @I960128@
+1 CHIL @I960129@
+1 MARR
+2 DATE 16 MAY 1899
+2 PLAC Freyming-Merlebach
+2 SOUR @SEP960094@
+2 SOUR @SEP960124@
+1 SOUR @SEP960094@
+1 SOUR @SEP960124@
+0 @F960029@ FAM
+1 HUSB @I960130@
+1 WIFE @I960090@
+1 MARR
+2 DATE 11 JUN 1895
+2 PLAC Woustviller
+2 SOUR @SEP960090@
+2 SOUR @SEP960130@
+1 SOUR @SEP960090@
+1 SOUR @SEP960130@
+0 @F960031@ FAM
+1 HUSB @I184@
+1 WIFE @I960103@
+1 CHIL @I960104@
+1 SOUR @SVEC12@
+1 SOUR @SVEC13@
+0 @F960032@ FAM
+1 HUSB @I960135@
+1 WIFE @I960111@
+1 MARR
+2 DATE 21 FEB 1927
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960111@
+2 SOUR @SEP960135@
+1 SOUR @SEP960111@
+1 SOUR @SEP960135@
+0 @F960033@ FAM
+1 HUSB @I960112@
+1 WIFE @I960136@
+1 CHIL @I960142@
+1 CHIL @I960143@
+1 CHIL @I960144@
+1 MARR
+2 DATE 22 OCT 1923
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960112@
+2 SOUR @SEP960136@
+1 SOUR @SEP960112@
+1 SOUR @SEP960136@
+0 @F960034@ FAM
+1 HUSB @I960137@
+1 WIFE @I960114@
+1 MARR
+2 DATE 30 OCT 1931
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960114@
+2 SOUR @SEP960137@
+1 SOUR @SEP960114@
+1 SOUR @SEP960137@
+0 @F960035@ FAM
+1 HUSB @I960138@
+1 WIFE @I960115@
+1 MARR
+2 DATE 10 NOV 1928
+2 PLAC Paris 14e
+2 SOUR @SPFD22@
+2 SOUR @SPFD23@
+2 SOUR @SPFD21@
+1 SOUR @SPFD22@
+1 SOUR @SPFD23@
+1 SOUR @SPFD21@
+0 @F960036@ FAM
+1 HUSB @I960116@
+1 WIFE @I960139@
+1 MARR
+2 DATE 30 JAN 1933
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SPFD24@
+2 SOUR @SEP960116@
+2 SOUR @SEP960139@
+1 SOUR @SPFD24@
+1 SOUR @SEP960116@
+1 SOUR @SEP960139@
+0 @F960037@ FAM
+1 HUSB @I960140@
+1 WIFE @I960117@
+1 SOUR @SEP960117@
+1 SOUR @SEP960140@
+0 @F960038@ FAM
+1 HUSB @I960125@
+1 WIFE @I960145@
+1 CHIL @I960146@
+1 MARR
+2 DATE 23 JUL 1925
+2 PLAC Freyming
+2 SOUR @SPFD32@
+2 SOUR @SPFD33@
+2 SOUR @SEP960125@
+2 SOUR @SEP960145@
+1 SOUR @SPFD32@
+1 SOUR @SPFD33@
+1 SOUR @SEP960125@
+1 SOUR @SEP960145@
+0 @F960039@ FAM
+1 HUSB @I960149@
+1 WIFE @I960150@
+1 CHIL @I960148@
+1 SOUR @SPFD15@
+0 @F960044@ FAM
+1 HUSB @I960123@
+1 WIFE @I960148@
+1 CHIL @I960151@
+1 CHIL @I960152@
+1 MARR
+2 DATE 22 OCT 1948
+2 SOUR @SPFD15@
+2 SOUR @SPFD16@
+1 SOUR @SPFD15@
+1 SOUR @SPFD16@
+0 @F960045@ FAM
+1 HUSB @I960156@
+1 WIFE @I960157@
+1 CHIL @I960138@
+1 CHIL @I960168@
+1 SOUR @SPFD22@
+1 SOUR @SPFD23@
+0 @F960046@ FAM
+1 HUSB @I960159@
+1 WIFE @I960162@
+1 MARR
+2 DATE 11 JUN 1754
+2 PLAC Mittersheim
+2 SOUR @SMIT7@
+1 SOUR @SMIT7@
+0 @F960047@ FAM
+1 HUSB @I960163@
+1 WIFE @I960164@
+1 CHIL @I960162@
+1 SOUR @SMIT7@
+0 @F960048@ FAM
+1 HUSB @I960129@
+1 WIFE @I960141@
+1 MARR
+2 DATE 15 OCT 1932
+2 PLAC Merlebach
+2 SOUR @SPFD13@
+2 SOUR @SPFD14@
+1 SOUR @SPFD13@
+1 SOUR @SPFD14@
+0 @F960049@ FAM
+1 HUSB @I960199@
+1 WIFE @I960200@
+1 CHIL @I960139@
+1 MARR
+2 DATE 10 DEC 1904
+2 PLAC Paris
+2 SOUR @SEP960199@
+2 SOUR @SEP960200@
+2 SOUR @SPFD24@
+1 SOUR @SEP960199@
+1 SOUR @SEP960200@
+1 SOUR @SPFD24@
+0 @F960051@ FAM
+1 HUSB @I960088@
+1 WIFE @I960155@
+1 MARR
+2 DATE 6 JUN 1808
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960088@
+2 SOUR @SEP960155@
+1 SOUR @SEP960088@
+1 SOUR @SEP960155@
+0 @F960052@ FAM
+1 HUSB @I960098@
+1 WIFE @I960105@
+1 CHIL @I960191@
+1 CHIL @I960192@
+1 CHIL @I960193@
+1 CHIL @I960194@
+1 CHIL @I960195@
+1 CHIL @I960196@
+1 CHIL @I960197@
+1 MARR
+2 DATE 3 DEC 1829
+2 PLAC Veckersviller
+2 SOUR @SVEC34@
+2 SOUR @SVEC35@
+1 SOUR @SVEC34@
+1 SOUR @SVEC35@
+0 @F960053@ FAM
+1 HUSB @I960108@
+1 WIFE @I960099@
+1 CHIL @I960198@
+1 MARR
+2 DATE 24 JUL 1837
+2 PLAC Veckersviller
+2 SOUR @SEP960099@
+2 SOUR @SEP960108@
+1 SOUR @SEP960099@
+1 SOUR @SEP960108@
+0 @F960054@ FAM
+1 HUSB @I960165@
+1 WIFE @I960166@
+1 CHIL @I960105@
+1 SOUR @SVEC34@
+1 SOUR @SVEC35@
+0 @F960055@ FAM
+1 HUSB @I960201@
+1 WIFE @I960202@
+1 CHIL @I960136@
+1 MARR
+2 DATE 24 NOV 1890
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP960201@
+2 SOUR @SEP960202@
+1 SOUR @SEP960201@
+1 SOUR @SEP960202@
+0 @F960056@ FAM
+1 HUSB @I960203@
+1 WIFE @I960204@
+1 CHIL @I960110@
+1 MARR
+2 DATE 11 FEB 1867
+2 PLAC Schalbach
+2 SOUR @SEP960203@
+2 SOUR @SEP960204@
+1 SOUR @SEP960203@
+1 SOUR @SEP960204@
+0 @F960057@ FAM
+1 HUSB @I960205@
+1 WIFE @I960206@
+1 CHIL @I960135@
+1 SOUR @SEP960135@
+1 SOUR @SEP960205@
+1 SOUR @SEP960206@
+0 @F960058@ FAM
+1 HUSB @I960207@
+1 WIFE @I960208@
+1 CHIL @I960137@
+1 SOUR @SEP960137@
+1 SOUR @SEP960207@
+1 SOUR @SEP960208@
+0 @F960059@ FAM
+1 HUSB @I960209@
+1 WIFE @I960210@
+1 CHIL @I960140@
+1 MARR
+2 DATE 23 JAN 1897
+2 PLAC Drugeac, Cantal, France
+2 SOUR @SEP960209@
+2 SOUR @SEP960210@
+1 SOUR @SEP960209@
+1 SOUR @SEP960210@
+0 @F960060@ FAM
+1 HUSB @I960211@
+1 WIFE @I960212@
+1 CHIL @I960155@
+1 SOUR @SEP960155@
+1 SOUR @SEP960211@
+1 SOUR @SEP960212@
+0 @F960061@ FAM
+1 HUSB @I960213@
+1 WIFE @I960214@
+1 CHIL @I960130@
+1 SOUR @SEP960130@
+1 SOUR @SEP960213@
+1 SOUR @SEP960214@
 0 @F970001@ FAM
 1 HUSB @I970001@
 1 WIFE @I960019@
@@ -25934,6 +28399,14 @@
 0 @F23@ FAM
 1 HUSB @I46@
 1 WIFE @I47@
+1 CHIL @I960090@
+1 CHIL @I960091@
+1 CHIL @I960092@
+1 CHIL @I960093@
+1 CHIL @I960094@
+1 CHIL @I960095@
+1 CHIL @I960096@
+1 CHIL @I960097@
 1 CHIL @I23@
 1 MARR
 2 DATE 14 NOV 1871
@@ -26280,6 +28753,8 @@
 0 @F46@ FAM
 1 HUSB @I92@
 1 WIFE @I93@
+1 CHIL @I960106@
+1 CHIL @I960107@
 1 CHIL @I46@
 1 MARR
 2 DATE 1 FEB 1837
@@ -26306,6 +28781,17 @@
 0 @F47@ FAM
 1 HUSB @I94@
 1 WIFE @I95@
+1 CHIL @I960180@
+1 CHIL @I960181@
+1 CHIL @I960182@
+1 CHIL @I960183@
+1 CHIL @I960184@
+1 CHIL @I960185@
+1 CHIL @I960186@
+1 CHIL @I960187@
+1 CHIL @I960188@
+1 CHIL @I960189@
+1 CHIL @I960190@
 1 CHIL @I47@
 1 MARR
 2 DATE 4 JAN 1846
@@ -26725,6 +29211,11 @@
 0 @F92@ FAM
 1 HUSB @I184@
 1 WIFE @I185@
+1 CHIL @I960098@
+1 CHIL @I960099@
+1 CHIL @I960100@
+1 CHIL @I960101@
+1 CHIL @I960102@
 1 CHIL @I92@
 1 MARR
 2 DATE 7 SEP 1801
@@ -27371,6 +29862,7 @@
 2 PLAC Veckersviller
 2 SOUR @SVEC15@
 2 NOTE Dispense du 10 juillet pour une double consanguinité au troisième degré. Fiançailles le 27 juillet.
+1 SOUR @SVEC37@
 1 SOUR @SVEC19@
 1 SOUR @SVEC15@
 1 SOUR @SVEC14@
@@ -27430,6 +29922,7 @@
 1 HUSB @I374@
 1 WIFE @I375@
 1 CHIL @I960088@
+1 CHIL @I960109@
 1 CHIL @I187@
 1 MARR
 2 DATE 12 NOV 1778
@@ -28199,9 +30692,11 @@
 1 MARR
 2 DATE 23 APR 1736
 2 PLAC Schalbach
+2 SOUR @SVEC37@
 2 SOUR @SEP736@
 2 SOUR @SEP737@
-2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+2 NOTE Le curé de Veckersviller a noté la bénédiction donnée à Schalbach le jour de la Saint-Georges. Le prénom paraît se lire Jean Georges et le nom de la mariée Cisson.
+1 SOUR @SVEC37@
 1 SOUR @SVEC15@
 1 SOUR @SVEC17@
 1 SOUR @SVEC19@
@@ -28254,6 +30749,8 @@
 0 @F371@ FAM
 1 HUSB @I742@
 1 WIFE @I743@
+1 CHIL @I960158@
+1 CHIL @I960159@
 1 CHIL @I371@
 1 MARR
 2 DATE BEF 14 APR 1730
@@ -29009,6 +31506,7 @@
 0 @F736@ FAM
 1 HUSB @I1472@
 1 WIFE @I1473@
+1 CHIL @I960167@
 1 CHIL @I736@
 1 MARR
 2 DATE 1 APR 1704
@@ -29016,6 +31514,9 @@
 2 SOUR @SEP1472@
 2 SOUR @SEP1473@
 2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SVEC38@
+1 SOUR @SVEC39@
+1 SOUR @SVEC40@
 1 SOUR @SEP1472@
 1 SOUR @SEP2944@
 1 SOUR @SEP2945@
@@ -29032,6 +31533,8 @@
 2 SOUR @SEP1474@
 2 SOUR @SEP1475@
 2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SVEC41@
+1 SOUR @SVEC42@
 1 SOUR @SEP1474@
 1 SOUR @SEP2948@
 1 SOUR @SEP2949@
@@ -29778,6 +32281,8 @@
 2 SOUR @SEP2954@
 2 SOUR @SEP2955@
 2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SVEC44@
+1 SOUR @SVEC43@
 1 SOUR @SEP2954@
 1 SOUR @SEP2955@
 0 @F1478@ FAM
@@ -34067,17 +36572,17 @@
 1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, Ensheim, naissances de 1908, p. 22, n° 28
 1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349924.pdf#page=22
 0 @SSAW4@ SOUR
-1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances d’Altenkessel
-1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349897.pdf
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances d’Altenkessel, p. 73
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349897.pdf#page=73
 0 @SSAW5@ SOUR
-1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Brebach
-1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Brebach, p. 119
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf#page=119
 0 @SSAW6@ SOUR
-1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Dudweiler
-1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349948.pdf
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Dudweiler, p. 158
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349948.pdf#page=158
 0 @SSAW7@ SOUR
-1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Gersweiler
-1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349930.pdf
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Gersweiler, p. 38
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349930.pdf#page=38
 0 @SSAW8@ SOUR
 1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, mariages d’Ensheim
 1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349922.pdf
@@ -35104,12 +37609,24 @@
 0 @SEP960097@ SOUR
 1 TITL Geneanet • Éric Pfeiffer, Cécile Catherine PFEIFFER, généalogie familiale
 1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=cecile+catherine
+0 @SEP960098@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=4&p=jean
+0 @SEP960099@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Élisabeth PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=marie+elisabeth
+0 @SEP960105@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Christine WUNDERLICH, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=wunderlich&oc=1&p=christine
 0 @SEP960106@ SOUR
 1 TITL Geneanet • Éric Pfeiffer, Georges PFEIFFER, généalogie familiale
 1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=georges
 0 @SEP960107@ SOUR
 1 TITL Geneanet • Éric Pfeiffer, Marie PFEIFFER, généalogie familiale
 1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=marie
+0 @SEP960108@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Adam METZGER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=metzger&p=jean+adam
 0 @SEP960109@ SOUR
 1 TITL Geneanet • Éric Pfeiffer, Antoine GOSSÉ, généalogie familiale
 1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=antoine
@@ -35179,6 +37696,24 @@
 0 @SEP960131@ SOUR
 1 TITL Geneanet • Éric Pfeiffer, Catherine WEBER, généalogie familiale
 1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=weber&oc=2&p=catherine
+0 @SEP960135@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Henri Georges GOSSÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=henri+georges
+0 @SEP960136@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Rosalie Georgette UNTEREINER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&p=rosalie+georgette
+0 @SEP960137@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Henri SINS, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=henri
+0 @SEP960138@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, André Jules RUFIN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=rufin&p=andre+jules
+0 @SEP960139@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Georgette Anna KISTNER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=kistner&p=georgette+anna
+0 @SEP960140@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Etienne François GAYDIER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gaydier&p=etienne+francois
 0 @SEP960143@ SOUR
 1 TITL Geneanet • Éric Pfeiffer, Alexandre Camille PFEIFFER, généalogie familiale
 1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=alexandre+camille
@@ -35191,6 +37726,120 @@
 0 @SEP960146@ SOUR
 1 TITL Geneanet • Éric Pfeiffer, Rose PFEIFFER, généalogie familiale
 1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=rose
+0 @SEP960148@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Erna BURCKARDT, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=burckardt&p=erna
+0 @SEP960154@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Eugénie Marguerite HEYMES, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=heymes&p=eugenie+marguerite
+0 @SEP960155@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie DIVINÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=divine&p=marie
+0 @SEP960180@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Henry REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=henry
+0 @SEP960181@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Lise REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=anne+lise
+0 @SEP960182@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=catherine
+0 @SEP960183@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Anne REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=marie+anne
+0 @SEP960184@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Cécile REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=cecile
+0 @SEP960185@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Joséphine REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=josephine
+0 @SEP960186@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Laurent REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+laurent
+0 @SEP960187@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Christine REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=christine
+0 @SEP960188@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=anne
+0 @SEP960189@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Georges REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=georges
+0 @SEP960190@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Georges REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=2&p=georges
+0 @SEP960191@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Joseph PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=joseph
+0 @SEP960192@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jacques PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=jacques
+0 @SEP960193@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=15&p=catherine
+0 @SEP960194@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marguerite PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=marguerite
+0 @SEP960195@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=16&p=jean
+0 @SEP960196@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Adam PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=3&p=jean+adam
+0 @SEP960197@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Anne PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=6&p=marie+anne
+0 @SEP960198@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Pierre PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=pierre
+0 @SEP960199@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Georges KISTNER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=kistner&oc=1&p=georges
+0 @SEP960200@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Marie GEROLD, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gerold&oc=2&p=anne+marie
+0 @SEP960201@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Laurent Georges UNTEREINER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&p=laurent+georges
+0 @SEP960202@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=13&p=catherine
+0 @SEP960203@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Henri ANDRÈS, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=andres&p=henri
+0 @SEP960204@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Madeleine DEGOURSY, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=degoursy&p=madeleine
+0 @SEP960205@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Henri GOSSÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=henri
+0 @SEP960206@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne DIVINÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=divine&p=anne
+0 @SEP960207@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Edouard SINS, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=edouard
+0 @SEP960208@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Pauline BERTIN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bertin&p=pauline
+0 @SEP960209@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Baptiste GAYDIER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gaydier&p=jean+baptiste
+0 @SEP960210@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Antoinette BANCHAREL, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bancharel&p=antoinette
+0 @SEP960211@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Laurent DIVINÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=divine&p=laurent
+0 @SEP960212@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Barbe CHARPENTIER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=charpentier&p=barbe
+0 @SEP960213@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Baptiste MULLER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=muller&p=jean+baptiste
+0 @SEP960214@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Françoise GENVOT, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=genvot&p=francoise
 0 @SESC1@ SOUR
 1 TITL Archives d’Alsace • Eschwiller, 4 E 133 /4, mariage Pfeiffer et Reeb du 14 novembre 1871, n° 2, vue 2 à droite
 1 NOTE https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2
@@ -35377,4 +38026,136 @@
 0 @SLF13@ SOUR
 1 TITL Archives de la Moselle • Se servir des archives industrielles pour enrichir sa généalogie, p. 5, secours et retraites, 136 J
 1 NOTE https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/industries.pdf#page=6
+0 @SPFD1@ SOUR
+1 TITL Fichier des décès • Gossé, relevé des actes par commune
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-gosse
+0 @SPFD2@ SOUR
+1 TITL Fichier des décès • Untereiner, relevé des actes par commune
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-untereiner
+0 @SPFD3@ SOUR
+1 TITL Fichier des décès • Sins, relevé des actes par commune
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-sins
+0 @SPFD4@ SOUR
+1 TITL Fichier des décès • Rufin, relevé des actes par commune
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-rufin
+0 @SPFD5@ SOUR
+1 TITL Fichier des décès • Kistner, relevé des actes par commune
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-kistner
+0 @SPFD6@ SOUR
+1 TITL Fichier des décès • Gaydier, relevé des actes par commune
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-gaydier
+0 @SPFD7@ SOUR
+1 TITL Fichier des décès • Mitius, relevé des actes par commune
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-mitius
+0 @SPFD8@ SOUR
+1 TITL Fichier des décès • Burkart, relevé des actes par commune
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-burkart
+0 @SPFD9@ SOUR
+1 TITL Fichier des décès • Siewiller, Anne Alphonsine Pfeiffer, n° 6 de 2022
+1 NOTE https://www.acte-deces.fr/acte-de-deces-siewiller
+0 @SPFD10@ SOUR
+1 TITL Insee • Fichier des personnes décédées en 1991, Léon Pfeiffer, décès n° 308, code 50129 (fichier texte annuel)
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185459/deces-1991.txt
+0 @SPFD11@ SOUR
+1 TITL Insee • Fichier des personnes décédées en 1971, Marthe Pfeiffer, décès n° 1 à Saverne (fichier texte annuel)
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-182944/deces-1971.txt
+0 @SPFD12@ SOUR
+1 TITL Insee • Fichier des personnes décédées en 1978, Aloise Pfeiffer, décès n° 349 à Saverne (fichier texte annuel)
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183422/deces-1978.txt
+0 @SPFD13@ SOUR
+1 TITL AD Moselle • Merlebach, table des mariages, Léon Alfred Pfeiffer le 15 octobre 1932, n° 53 · 9 NUM /8E462, vue 313
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/313
+0 @SPFD14@ SOUR
+1 TITL AD Moselle • Merlebach, table des mariages, Henriette Sophie Mitius le 15 octobre 1932, n° 53 · 9 NUM /8E462, vue 311
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/311
+0 @SPFD15@ SOUR
+1 TITL Dernières Nouvelles d’Alsace • Siewiller, décès de la doyenne Erna Pfeiffer, 29 avril 2023, mise à jour le 3 mai
+1 NOTE https://www.dna.fr/carnet-du-jour/2023/04/29/deces-de-la-doyenne-erna-pfeiffer
+0 @SPFD16@ SOUR
+1 TITL Libra Memoria • Erna Pfeiffer née Burkart, avis du 13 avril 2023
+1 NOTE https://www.libramemoria.com/defunts/pfeiffer--erna/806f2750392e48e59a12f4d7aadb7840
+0 @SPFD17@ SOUR
+1 TITL Dernières Nouvelles d’Alsace • Les quatre-vingts ans d’Annie Tholé à Siewiller, 12 mai 2019
+1 NOTE https://www.dna.fr/edition-de-sarre-union/2019/05/12/annie-thole-nouvelle-octogenaire
+0 @SPFD18@ SOUR
+1 TITL Fondation pour la mémoire de la Déportation • Livre-Mémorial, II.5, Émile Pfeiffer, entrée du 8 septembre 1941
+1 NOTE https://www.bddm.org/liv/details.php?id=II.5.
+0 @SPFD19@ SOUR
+1 TITL Fondation pour la mémoire de la Déportation • Livre-Mémorial, II.9, Alexandre Pfeiffer, entrée du 11 novembre 1942
+1 NOTE https://www.bddm.org/liv/details.php?id=II.9.
+0 @SPFD20@ SOUR
+1 TITL Service historique de la Défense • Caen, Alexandre Pfeiffer, AC 21 P 659506
+1 NOTE https://www.servicehistorique.sga.defense.gouv.fr/en/node/1303470
+0 @SPFD21@ SOUR
+1 TITL Archives de Paris • 18D 427, décès de Joséphine Augustine Pfeiffer, acte n° 657 du 22 février 1952, vue 6 du lot 601 à 911, page de droite
+1 NOTE https://archives.paris.fr/_recherche-images/show/426914/image/304035/5/full/2300,/0/default.jpg
+0 @SVEC37@ SOUR
+1 TITL AD Moselle • Veckersviller, bénédiction Peiffer et Cisson à Schalbach, 23 avril 1736, avant-dernière entrée à gauche · 9 NUM /706ED/GG1, vue 74
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/74
+0 @SPFD22@ SOUR
+1 TITL Archives de Paris • 14M 297, mariage d’André Jules Rufin et Joséphine Augustine Pfeiffer, 10 novembre 1928, n° 1780, vue 12 du lot 1707 à 1896
+1 NOTE https://archives.paris.fr/_recherche-images/show/442995/image/320116/11/1620,1120,1510,580/1520,/0/default.jpg
+0 @SPFD23@ SOUR
+1 TITL Archives de Paris • V4E 9971, naissance d’André Jules Rufin, Paris 15e, 10 février 1902, n° 460 et mentions marginales
+1 NOTE https://archives.paris.fr/_recherche-images/show/407506/image/284627/30/78,179,1976,1044/1200,/0/default.jpg
+0 @SPFD24@ SOUR
+1 TITL Archives de Paris • 15N 175, naissance de Georgette Anna Kistner le 4 février 1905, n° 367 et mentions marginales
+1 NOTE https://archives.paris.fr/_recherche-images/show/432494/image/309615/1/1590,1430,1490,815/1540,/0/default.jpg
+0 @SSAW10@ SOUR
+1 TITL Geneanet • Friedel Hary, Rosa Adelheid Walter, fille de Paul Walter et Maria Elisabetha Keller
+1 NOTE https://gw.geneanet.org/friedelhary?lang=en&n=walter&p=rosa+adelheid
+0 @SVEC38@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Mathias Peiffer, le 28 septembre 1723, à gauche · 9 NUM /706ED/GG1, vue 58
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/58
+0 @SVEC39@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Christine Bircker le 22 mai 1752, en bas à gauche · 9 NUM /706ED/GG1, vue 122
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/122
+0 @SVEC40@ SOUR
+1 TITL AD Moselle • Veckersviller, décès d’Anne Marguerite Peiffer, 9 mai 1723, à droite · 9 NUM /706ED/GG1, vue 57
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/57
+0 @SVEC41@ SOUR
+1 TITL AD Moselle • Schalbach, décès de Jean Adam Suson, 20 mai 1747, en bas à droite · 9 NUM /638ED/GG2, vue 45
+1 NOTE https://www.archives57.com/ark:/23948/1158682.1828354/dao/0/45
+0 @SVEC42@ SOUR
+1 TITL AD Moselle • Schalbach, décès de Marguerite Untereiner, veuve de Jean Adam Suson, le 12 février 1750, dernier acte à droite · 9 NUM /638ED/GG2, vue 50
+1 NOTE https://www.archives57.com/ark:/23948/1158682.1828354/dao/0/50
+0 @SVEC43@ SOUR
+1 TITL AD Moselle • Veckersviller, décès d’Anne Marie Jost le 10 juillet 1734, deuxième acte à gauche · 9 NUM /706ED/GG1, vue 70
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/70
+0 @SVEC44@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Nicolas Schwartz le 27 mars 1750, au milieu à droite · 9 NUM /706ED/GG1, vue 167
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/167
+0 @SPFD25@ SOUR
+1 TITL Archives de Paris • Recensement de 1936, 17e, D2M8 666, boulevard Pereire, ménage 260, n° 732
+1 NOTE https://archives.paris.fr/_recherche-images/show/21676/image/21607/74/1710,1600,1165,479/1425,/0/default.jpg
+0 @SPFD26@ SOUR
+1 TITL Archives de Paris • Recensement de 1926, 14e, D2M8 272, allée des Violettes, ménage Rufin
+1 NOTE https://archives.paris.fr/_recherche-images/show/20875/image/20805/726/239,204,1262,360/1160,/0/default.jpg
+0 @SPFD27@ SOUR
+1 TITL AD Moselle • Freyming, table des naissances, Rose Pfeiffer, 23 septembre 1925, n° 217 à gauche · 9 NUM /8E243, vue 262
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/262
+0 @SPFD28@ SOUR
+1 TITL AD Moselle • Freyming, table des mariages, lettre P, Élise Pfeiffer et François Hilpert le 8 septembre 1930, n° 56 · 9 NUM /8E243, vue 300
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/300
+0 @SPFD29@ SOUR
+1 TITL AD Moselle • Freyming, table des mariages, lettre H, 1923 à 1932 · 9 NUM /8E243, vue 289
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/289
+0 @SPFD30@ SOUR
+1 TITL AD Moselle • Merlebach, table des mariages, lettre H, 1923 à 1932 · 9 NUM /8E462, vue 305
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/305
+0 @SPFD31@ SOUR
+1 TITL Archives de Paris • Recensement de 1931, 18e, D2M8 446, rue d’Orsel, vue 382 en bas à droite
+1 NOTE https://archives.paris.fr/_recherche-images/show/21286/image/21216/381/1660,1560,1302,475/1450,/0/default.jpg
+0 @SPFD32@ SOUR
+1 TITL AD Moselle • Freyming, table des mariages, Georges Frédéric Pfeiffer le 23 juillet 1925, n° 35, à droite · 9 NUM /8E243, vue 300
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/300
+0 @SPFD33@ SOUR
+1 TITL AD Moselle • Freyming, table des mariages, Rose Pokorny le 23 juillet 1925, n° 35, à gauche · 9 NUM /8E243, vue 301
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/301
+0 @SPFD34@ SOUR
+1 TITL Filae • Mariage de Léon Pfeiffer, né en 1905, recherche du conjoint Heymes
+1 NOTE https://www.filae.com/search?ln=Pfeiffer&pln=Heymes
+0 @SPFD35@ SOUR
+1 TITL Filae • Mariage d’Eugénie Marguerite Heymes, née en 1907, recherche du conjoint Pfeiffer
+1 NOTE https://www.filae.com/search?ln=Heymes&pln=Pfeiffer
 0 TRLR

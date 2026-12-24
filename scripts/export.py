@@ -119,7 +119,7 @@ def place(x):
     if x.endswith((' (Allemagne)',' (Autriche)',' (Luxembourg)',' (Suisse)')):return x[:-1].replace(' (',', ')
     if x=='Sarrelouis (Saarlouis)':return 'Saarlouis, Sarre, Allemagne'
     if x.endswith(' (Sarre)'):return x[:-8]+', Sarre, Allemagne'
-    if x.endswith((' (Marne)',' (Bouches-du-Rhône)',' (Bas-Rhin)',' (Haut-Rhin)',' (Meurthe-et-Moselle)',' (Haute-Garonne)',' (Cantal)',' (Manche)',' (Seine-Saint-Denis)',' (Aisne)')):
+    if x.endswith((' (Marne)',' (Bouches-du-Rhône)',' (Bas-Rhin)',' (Haut-Rhin)',' (Meurthe-et-Moselle)',' (Haute-Garonne)',' (Cantal)',' (Manche)',' (Seine-Saint-Denis)',' (Aisne)',' (Seine-et-Marne)',' (Val-d’Oise)')):
         return x[:-1].replace(' (',', ')+', France'
     return x
 
@@ -354,8 +354,8 @@ for n,p in ppl.items():
     if p.get('wedding') and p.get('father'):
         marriage_refs.setdefault(n,['EP'+str(p['father']),'EP'+str(p['mother'])])
 birth_refs.update({46:['ESC1','SIE2'],47:['ESC1','EP47'],184:['VEC14'],368:['VEC19'],369:['VEC18'],371:['MIT1'],739:['VEC25']})
-death_refs.update({742:['MIT2'],743:['MIT3'],23:['EP23','SIE26'],47:['SIE24'],184:['VEC13'],368:['VEC16'],369:['VEC31','VEC32','VEC36'],736:['VEC17'],737:['VEC23'],738:['VEC24'],739:['VEC22'],1476:['VEC29'],1477:['VEC30'],1478:['VEC26'],1479:['EP1479','VEC28']})
-marriage_refs.update({23:['ESC1','ESC2','ESC3'],371:['MIT4','MIT5'],184:['VEC15'],369:['VEC20','VEC21']})
+death_refs.update({2954:['VEC44'],2955:['VEC43'],1472:['VEC38'],1473:['VEC39'],1474:['VEC41'],1475:['VEC42'],742:['MIT2'],743:['MIT3'],23:['EP23','SIE26'],47:['SIE24'],184:['VEC13'],368:['VEC16'],369:['VEC31','VEC32','VEC36'],736:['VEC17'],737:['VEC23'],738:['VEC24'],739:['VEC22'],1476:['VEC29'],1477:['VEC30'],1478:['VEC26'],1479:['EP1479','VEC28']})
+marriage_refs.update({23:['ESC1','ESC2','ESC3'],371:['MIT4','MIT5'],368:['VEC37','EP736','EP737'],184:['VEC15'],369:['VEC20','VEC21']})
 def extra_unions(n):
     for a,b,first,second,ref in parentes.relations:
         if n==a:association(b,first,ref.split())
@@ -546,6 +546,12 @@ for n in sorted(ppl):
     if n==743:event('BURI','31 MAR 1769','Mittersheim',['MIT3'])
     if n==371:event('BAPM','8 JAN 1751','Mittersheim',['MIT1'])
     if n==739:event('BAPM','15 MAY 1722','Veckersviller',['VEC25'])
+    if n==2954:event('BURI','28 MAR 1750','Veckersviller',['VEC44'])
+    if n==2955:event('BURI','11 JUL 1734','Veckersviller',['VEC43'])
+    if n==1472:event('BURI','30 SEP 1723','Veckersviller',['VEC38'])
+    if n==1473:event('BURI','23 MAY 1752','Veckersviller',['VEC39'])
+    if n==1474:event('BURI','21 MAY 1747','Schalbach',['VEC41'])
+    if n==1475:event('BURI','14 FEB 1750','Schalbach',['VEC42'])
     if n==1479:event('BURI','18 JAN 1733','Veckersviller',['VEC28'])
     if n==736:
         occupation('Manœuvre',['VEC15'],'28 JUL 1778','Veckersviller')
@@ -769,6 +775,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
+    if i==960112:event('BURI','15 MAR 1967','Siewiller (Bas-Rhin)',['EP960112'])
+    if i==960144:event('BURI','13 DEC 1958','Siewiller (Bas-Rhin)',['EP960144'])
+    if i==960158:event('BAPM','15 APR 1730','Mittersheim',['MIT4','MIT5'])
+    if i==960159:event('BAPM','14 DEC 1731','Mittersheim',['MIT6'])
     if i==960088:event('BAPM','8 NOV 1779','Siewiller (Bas-Rhin)',['SIE21'])
     if f:
         raw(f'1 FAMC @F{f}@')

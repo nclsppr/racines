@@ -51,8 +51,9 @@ Chaque génération renvoie aux sources consultées. Les familles dont le lien r
 
 [Le verrier de Creutzwald](https://racines.pieper.fr/#verrier) · [La piste commune à Willy et à Yvette](https://racines.pieper.fr/#seingbouse) · [Les Pfeiffer de Siewiller](https://racines.pieper.fr/#siewiller) · [Le baptême de Dorothée](https://racines.pieper.fr/#dorothee) · [Veckersviller](https://racines.pieper.fr/#veckersviller) · [Les noms des réfugiés dans la Vienne](https://racines.pieper.fr/#refugies)
 
-Les [vingt-trois dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
+Les [vingt-six dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
 
+- [Les Pfeiffer de Siewiller à Paris](https://racines.pieper.fr/#pfeiffer) · [Le mariage de Joséphine](https://racines.pieper.fr/#josephineparis) · [Georgette et Aloïse](https://racines.pieper.fr/#aloise) · [Les deux Pfeiffer à Schirmeck](https://racines.pieper.fr/#schirmeck) · [Les descendants d’Erna](https://racines.pieper.fr/#erna)
 - [Yvette et Micheline](https://racines.pieper.fr/#yvette) · [Les Breyer de Merlebach](https://racines.pieper.fr/#breyer) · [La fratrie de Willy](https://racines.pieper.fr/#pieper)
 - [La fratrie de Chantal](https://racines.pieper.fr/#chantal) · [Émile Pierre et Rose](https://racines.pieper.fr/#walter) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien)
 - [Autour de Liliane](https://racines.pieper.fr/#liliane) · [Le train n° 55](https://racines.pieper.fr/#convoi) · [Les deux Liliane](https://racines.pieper.fr/#deuxliliane) · [Les Beringer](https://racines.pieper.fr/#beringer) · [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz) · [Juvelize et Riedseltz](https://racines.pieper.fr/#juvelize) · [Les enfants Crouvoisier–Robert](https://racines.pieper.fr/#crouvoisier)
@@ -82,8 +83,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 1511 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1373 personnes, dont 991 fiches dans l’ascendance et 382 proches, réparties sur 618 familles
+- [Index des 1603 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1480 personnes, dont 991 fiches dans l’ascendance et 489 proches, réparties sur 647 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
