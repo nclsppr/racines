@@ -16,7 +16,7 @@ const jobs=[
  ['Caisse de retraites',11,[],'Elisabeth travaille à la caisse de retraites de Forbach. Son poste exact reste à préciser.'],
  ['Infirmière',9,[],'Magali exerce le métier d’infirmière.'],
  ['Mineurs de fond',-1,[6,18],'Lucien a travaillé à la mine de Merlebach. Pour Pierre Muller, les sources divergent entre le travail à la mine, la clouterie et le métier de garde champêtre.'],
- ['Plomberie',1,[8,4],'Le tableau familial décrit Auguste comme plombier. Une fiche en ligne attribue aussi ce métier à son fils Willy, à confirmer.'],
+ ['Plomberie',1,[8,4,2],'Trois générations à Merlebach. Le tableau familial dit qu’Auguste était plombier. Gérard, son petit-fils, est déclaré installateur sanitaire en 1992 sur l’acte de naissance de Nicolas. Entre eux, un arbre en ligne présente Willy comme plombier et commerçant. Cette mention reste à confirmer.'],
  ['Couture et confection',2,[33,632,634,2526],'À Sarrelouis, Suzanne Michel est présentée comme couturière. Les listes familiales citent aussi plusieurs tailleurs d’habits.'],
  ['Clouterie et forge',3,[36,72,18,34,1262,1270,2524,2538,5028,20144],'À Saint-Avold et Merlebach, le métier de cloutier apparaît sur plusieurs générations de Muller. Le cloutier forgeait à la main des clous de fer.'],
  ['Charpente',4,[78,314],'Deux Nicolas Manck figurent comme charpentiers dans les documents. Le plus récent est né en 1792 à Merlebach.'],

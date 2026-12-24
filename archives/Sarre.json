@@ -1,0 +1,598 @@
+{
+  "people": {
+    "1057": {
+      "given": "Gertrude",
+      "surname": "BOMMERSBACH",
+      "birth": "ABT 1630",
+      "death": "",
+      "bp": "",
+      "dp": "",
+      "sources": [
+        "P3",
+        "SR1"
+      ],
+      "note": "Lien avec Bernhard et Anna Entgen à vérifier. Hans-Martin Rupp donne les mêmes parents, avec un époux Peter Jakob Michel mort en 1700. Date et identité à contrôler.",
+      "online": true,
+      "branch": "grand-père paternel",
+      "id": 1057,
+      "generation": 11,
+      "father": 2114,
+      "mother": 2115,
+      "child": 528,
+      "wedding": "",
+      "born": "vers 1630",
+      "died": ""
+    },
+    "2114": {
+      "given": "Bernhard",
+      "surname": "BOMMERSBACH",
+      "birth": "ABT 1607",
+      "death": "ABT 1664",
+      "bp": "",
+      "dp": "",
+      "sources": [
+        "P3",
+        "P6",
+        "SR2"
+      ],
+      "note": "Rupp propose une naissance vers 1600 au moulin de Bommersbach et un décès vers 1664 à Ensdorf. Il le décrit comme assesseur de justice.",
+      "online": true,
+      "branch": "grand-père paternel",
+      "id": 2114,
+      "generation": 12,
+      "father": 4228,
+      "mother": 4229,
+      "child": 1057,
+      "wedding": "",
+      "born": "vers 1607",
+      "died": "vers 1664"
+    },
+    "2115": {
+      "given": "Anna Entgen",
+      "surname": "KREMER",
+      "birth": "",
+      "death": "",
+      "bp": "",
+      "dp": "",
+      "sources": [
+        "P3",
+        "SR3"
+      ],
+      "note": "Aussi Krämer. Rupp propose une naissance vers 1610 à Lisdorf et un mariage religieux vers 1630.",
+      "online": true,
+      "branch": "grand-père paternel",
+      "id": 2115,
+      "generation": 12,
+      "father": 4230,
+      "mother": 4231,
+      "child": 1057,
+      "wedding": "",
+      "born": "",
+      "died": ""
+    },
+    "4229": {
+      "given": "Gertrud",
+      "surname": "SCHMIDT",
+      "birth": "1575",
+      "death": "1629",
+      "bp": "",
+      "dp": "",
+      "sources": [
+        "P3",
+        "P6",
+        "SR8"
+      ],
+      "note": "Hypothèse généalogique à vérifier. Meunière, née à Ensdorf et décédée à Bous selon Rupp.",
+      "online": true,
+      "branch": "grand-père paternel",
+      "id": 4229,
+      "generation": 13,
+      "father": 8458,
+      "mother": 8459,
+      "child": 2114,
+      "wedding": "",
+      "born": "1575",
+      "died": "1629"
+    },
+    "4230": {
+      "id": 4230,
+      "child": 2115,
+      "generation": 13,
+      "given": "Heinrich",
+      "surname": "KRÄMER",
+      "birth": "ABT 1580",
+      "death": "AFT 1643",
+      "born": "vers 1580",
+      "died": "après 1643",
+      "bp": "Lisdorf (Sarre)",
+      "dp": "Lisdorf (Sarre)",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR4"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier. Meier et Hochgerichtsmeier selon Rupp.",
+      "father": 8460,
+      "mother": 8461
+    },
+    "4231": {
+      "id": 4231,
+      "child": 2115,
+      "generation": 13,
+      "given": "Margaretha",
+      "surname": "KÜFFER",
+      "birth": "ABT 1580",
+      "death": "",
+      "born": "vers 1580",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR5"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier.",
+      "father": null,
+      "mother": null
+    },
+    "8460": {
+      "id": 8460,
+      "child": 4230,
+      "generation": 14,
+      "given": "Clesgen",
+      "surname": "KRÄMER",
+      "birth": "ABT 1550",
+      "death": "",
+      "born": "vers 1550",
+      "died": "",
+      "bp": "Lisdorf (Sarre)",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR6"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier.",
+      "father": 16920,
+      "mother": 16921
+    },
+    "8461": {
+      "id": 8461,
+      "child": 4230,
+      "generation": 14,
+      "given": "Els",
+      "surname": "KÜFFER",
+      "birth": "ABT 1555",
+      "death": "",
+      "born": "vers 1555",
+      "died": "",
+      "bp": "Lisdorf (Sarre)",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR7"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier.",
+      "father": 16922,
+      "mother": null
+    },
+    "16920": {
+      "id": 16920,
+      "child": 8460,
+      "generation": 15,
+      "given": "Hansen",
+      "surname": "KRÄMER",
+      "birth": "",
+      "death": "",
+      "born": "",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR6"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier.",
+      "father": 33840,
+      "mother": 33841
+    },
+    "16921": {
+      "id": 16921,
+      "child": 8460,
+      "generation": 15,
+      "given": "Helena",
+      "surname": "HEẞHAMMEL",
+      "birth": "",
+      "death": "",
+      "born": "",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR6"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier.",
+      "father": 33842,
+      "mother": 33843
+    },
+    "16922": {
+      "id": 16922,
+      "child": 8461,
+      "generation": 15,
+      "given": "Michel Claus",
+      "surname": "KÜFFER",
+      "birth": "",
+      "death": "",
+      "born": "",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR7"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier.",
+      "father": 33844,
+      "mother": 33845
+    },
+    "33840": {
+      "id": 33840,
+      "child": 16920,
+      "generation": 16,
+      "given": "Theobald",
+      "surname": "MOSELANUS",
+      "birth": "",
+      "death": "",
+      "born": "",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR6"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier. Dit Kremer.",
+      "father": null,
+      "mother": null
+    },
+    "33841": {
+      "id": 33841,
+      "child": 16920,
+      "generation": 16,
+      "given": "Helena",
+      "surname": "KRÄMER",
+      "birth": "",
+      "death": "",
+      "born": "",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR6"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier.",
+      "father": null,
+      "mother": null
+    },
+    "33842": {
+      "id": 33842,
+      "child": 16921,
+      "generation": 16,
+      "given": "Augustin",
+      "surname": "HEẞHAMMEL",
+      "birth": "",
+      "death": "",
+      "born": "",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR6"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier.",
+      "father": null,
+      "mother": null
+    },
+    "33843": {
+      "id": 33843,
+      "child": 16921,
+      "generation": 16,
+      "given": "Elisa",
+      "surname": "",
+      "birth": "",
+      "death": "",
+      "born": "",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR6"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier. Nom inconnu.",
+      "father": null,
+      "mother": null
+    },
+    "33844": {
+      "id": 33844,
+      "child": 16922,
+      "generation": 16,
+      "given": "Michael",
+      "surname": "KÜFFER",
+      "birth": "",
+      "death": "",
+      "born": "",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR7"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier.",
+      "father": null,
+      "mother": null
+    },
+    "33845": {
+      "id": 33845,
+      "child": 16922,
+      "generation": 16,
+      "given": "",
+      "surname": "MARGENS",
+      "birth": "",
+      "death": "",
+      "born": "",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR7"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier. Prénom inconnu.",
+      "father": null,
+      "mother": null
+    },
+    "8458": {
+      "id": 8458,
+      "child": 4229,
+      "generation": 14,
+      "given": "Heinrich",
+      "surname": "SCHMIDT",
+      "birth": "",
+      "death": "",
+      "born": "",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR8"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier.",
+      "father": null,
+      "mother": null
+    },
+    "8459": {
+      "id": 8459,
+      "child": 4229,
+      "generation": 14,
+      "given": "Mayeten",
+      "surname": "BREININGS",
+      "birth": "ABT 1550",
+      "death": "1620",
+      "born": "vers 1550",
+      "died": "1620",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR9"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier. Le mariage donné vers 1560 impliquerait un âge d’environ dix ans. Chronologie incohérente, toutes les filiations antérieures dépendent de ce lien.",
+      "father": 16918,
+      "mother": null,
+      "fragile": true
+    },
+    "16918": {
+      "id": 16918,
+      "child": 8459,
+      "generation": 15,
+      "given": "Gersten",
+      "surname": "BREUNINGS",
+      "birth": "1515",
+      "death": "1600",
+      "born": "1515",
+      "died": "1600",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR10"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier. Tonnelier, aussi appelé Gerst von Ensdorf. Filiation incertaine via Mayeten.",
+      "father": 33836,
+      "mother": 33837,
+      "fragile": true
+    },
+    "33836": {
+      "id": 33836,
+      "child": 16918,
+      "generation": 16,
+      "given": "Brunnick",
+      "surname": "VON ENSDORF",
+      "birth": "ABT 1465",
+      "death": "AFT 1534",
+      "born": "vers 1465",
+      "died": "après 1534",
+      "bp": "Ensdorf (Sarre)",
+      "dp": "Ensdorf (Sarre)",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR11"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier. Aussi appelé Brunigh Groß. Rupp rapporte l’achat d’une maison et d’une ferme en 1534. Filiation incertaine via Mayeten.",
+      "father": 67672,
+      "mother": null,
+      "fragile": true
+    },
+    "33837": {
+      "id": 33837,
+      "child": 16918,
+      "generation": 16,
+      "given": "Anna",
+      "surname": "",
+      "birth": "",
+      "death": "",
+      "born": "",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR11"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier. Nom inconnu. Filiation incertaine via Mayeten.",
+      "father": null,
+      "mother": null,
+      "fragile": true
+    },
+    "67672": {
+      "id": 67672,
+      "child": 33836,
+      "generation": 17,
+      "given": "Guerst",
+      "surname": "VON ENSDORF",
+      "birth": "ABT 1430",
+      "death": "",
+      "born": "vers 1430",
+      "died": "",
+      "bp": "",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR12"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier. Domicilié à Ensdorf selon Rupp. Filiation incertaine via Mayeten.",
+      "father": 135344,
+      "mother": null,
+      "fragile": true
+    },
+    "135344": {
+      "id": 135344,
+      "child": 67672,
+      "generation": 18,
+      "given": "Gerstlis",
+      "surname": "VON ENSDORF",
+      "birth": "ABT 1410",
+      "death": "",
+      "born": "vers 1410",
+      "died": "",
+      "bp": "Ensdorf (Sarre)",
+      "dp": "",
+      "branch": "grand-père paternel",
+      "wedding": "",
+      "sources": [
+        "SR13"
+      ],
+      "online": true,
+      "note": "Piste de l’arbre Rupp à vérifier. Piste fragile. Rupp indique 1410 sans acte et renvoie à la fiche collaborative FamilySearch GM6G-PFJ. Un homonyme serait né vers 1455. Chronologie à vérifier dès Mayeten Breinings.",
+      "father": null,
+      "mother": null,
+      "fragile": true
+    }
+  },
+  "sources": {
+    "SR1": {
+      "title": "Geneanet • Hans-Martin Rupp, Gertrud Bommersbach",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=bommersbach&p=gertrud"
+    },
+    "SR2": {
+      "title": "Geneanet • Hans-Martin Rupp, Bernhard Bommersbach, FB Ensdorf 40 et Lisdorf 390",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=bommersbach&p=bernhard"
+    },
+    "SR3": {
+      "title": "Geneanet • Hans-Martin Rupp, Anna Entgen Krämer, FB Lisdorf 390",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=kramer&p=anna+entgen"
+    },
+    "SR4": {
+      "title": "Geneanet • Hans-Martin Rupp, Heinrich Krämer, OFB Lisdorf 1753",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=kramer&p=heinrich"
+    },
+    "SR5": {
+      "title": "Geneanet • Hans-Martin Rupp, Margaretha Küffer, FB Lisdorf 1753",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=kuffer&p=margaretha"
+    },
+    "SR6": {
+      "title": "Geneanet • Hans-Martin Rupp, Clesgen Krämer, FB Lisdorf 1751",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=kramer&p=clesgen"
+    },
+    "SR7": {
+      "title": "Geneanet • Hans-Martin Rupp, Els Küffer, FB Lisdorf 1751",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=kuffer&p=els"
+    },
+    "SR8": {
+      "title": "Geneanet • Hans-Martin Rupp, Gertrud Schmidt, FB Lisdorf 389",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=schmidt&oc=4&p=gertrud"
+    },
+    "SR9": {
+      "title": "Geneanet • Hans-Martin Rupp, Mayeten Breinings",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=breinings&p=mayeten"
+    },
+    "SR10": {
+      "title": "Geneanet • Hans-Martin Rupp, Gersten Breunings, FB Ensdorf 54",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=breunings&p=gersten"
+    },
+    "SR11": {
+      "title": "Geneanet • Hans-Martin Rupp, Brunnick von Ensdorf, FB Ensdorf 50",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=von+ensdorf&p=brunnick"
+    },
+    "SR12": {
+      "title": "Geneanet • Hans-Martin Rupp, Guerst von Ensdorf, FB Altforweiler 413",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=von+ensdorf&p=guerst"
+    },
+    "SR13": {
+      "title": "Geneanet • Hans-Martin Rupp, Gerstlis von Ensdorf, renvoi à FamilySearch GM6G-PFJ",
+      "url": "https://gw.geneanet.org/hrupp1?lang=en&n=von+ensdorf&oc=1&p=gerstlis"
+    }
+  }
+}

@@ -25,7 +25,7 @@ const pics={4:'0-1',8:'3-0',9:'2-2'}, initials=p=>[p.given[0],p.surname[0]].join
 const avatar=p=>`<span class="avatar" style="color:${color[branches[p.id]]};background:${color[branches[p.id]]}1c">${pics[p.id]?img(pics[p.id],''):initials(p)}</span>`;
 const rel=p=>['','Point de départ',p.id===2?'Père':'Mère',p.id%2?'Grand-mère':'Grand-père',p.id%2?'Arrière-grand-mère':'Arrière-grand-père'][p.generation]||'Génération '+p.generation;
 const tag=p=>p.fragile?'Chronologie incohérente':p.hyp?'Filiation de Liliane à vérifier':p.online?'Arbre en ligne à vérifier':'';
-const member=(p,desc='')=>`<button class="member" data-id="${p.id}">${avatar(p)}<span><b>${e(nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
+const member=(p,desc='')=>`<button class="member" data-id="${p.id}">${avatar(p)}<span><b>${e(p.id===3||p.id===1?short(p):nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
 const ref=k=>{let s=S[k];return `<div class="ref"><b>${k}</b><div>${s.url?`<a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)} ${ic('external')}</a>`:e(s.title)}${s.url.includes('mail.google')?'<small>Gmail privé · compte du destinataire requis</small>':''}</div></div>`};
 const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800;
 let tab=0,mode=0,root=1,selected=1,depth=small()?4:6,pistes=true,hist=[],album=0,archive=0;
@@ -38,7 +38,7 @@ function profile(){
  let drill=selected!==root&&pair.length;
  $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération ${String(p.generation).padStart(2,'0')} &nbsp; · &nbsp; Sosa ${selected}</div>
  <div class="portrait" style="background:${color[branches[selected]]}">${leaf}${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
- <h2>${e(nameOf(p))}</h2><small>${rel(p)}${selected===4?' · dit Willy':selected===5?' · dite Yvette':''}</small></div>
+ <h2>${e(p.id===1?short(p):nameOf(p))}</h2><small>${rel(p)}${selected===4?' · dit Willy':selected===5?' · dite Yvette':''}</small></div>
  <div class="body">
  ${tag(p)?`<div class="alert">${tag(p)}${p.fragile?' · Le mariage attribué à Mayeten vers 1560 la ferait se marier vers dix ans.':p.hyp?' · Toute cette lignée dépend de ses parents présumés.':''}</div>`:''}
  ${details?'<div class="events">'+details+'</div>':''}
