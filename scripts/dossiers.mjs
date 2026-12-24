@@ -34,6 +34,11 @@ function lengths(n,goal){
 assert.deepEqual(lengths(5,88512).sort((a,b)=>a-b),[15,15,16]);
 assert.deepEqual(lengths(5,1383).sort((a,b)=>a-b),[9,9,10]);
 assert.deepEqual(lengths(5,700).sort((a,b)=>a-b),[8,9]);
+for(const shared of [2944,2945,2950,2951])assert.deepEqual(lengths(184,shared),[5,5]);
+for(const id of [6000,6001,6002,6003])assert.equal(lengths(23,id).length,2);
+assert.equal(people[46].birth,'25 OCT 1839');
+assert.equal(people[23].wedding,'14 novembre 1871 à Eschwiller (Bas-Rhin)');
+assert(dossiers.originesbreyer.sections[passagesDirects.eschwiller[1]][2].includes('ESC1'));
 assert.equal(people[173].birth,'5 DEC 1777');
 assert.equal(people[709].wedding,'17 mai 1713 à Volmunster');
 assert(!people[709].birth && people[709].baptism==='17 mai 1714');

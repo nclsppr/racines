@@ -808,7 +808,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 281 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 397 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -936,17 +936,17 @@ Sur la rive droite du Rhin, Hamborn appartient aujourd’hui à Duisbourg. Le 22
 
 Sources · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [DU1](https://www.archive.nrw.de/sites/default/files/media/files/zuordnung_stadtteile_standes%C3%A4mter_1.pdf#page=2) · [DU2](https://www.archive.nrw.de/en/node/12633) · [DU3](https://www.duisburg.de/vv/oe/dezernat-VI/41/4/stadtarchiv)
 
-### Nicolas Pfeiffer, le seul candidat de la table
+### Nicolas Pfeiffer, né le 25 et déclaré le 26
 
-Le 6 août 1872 à Siewiller, le tailleur de pierre Nicolas Pfeiffer se dit natif du village et âgé de 33 ans. Dans la table de 1833 à 1842, un seul Nicolas Pfeiffer apparaît. Son acte de naissance n° 22 le fait naître le 26 octobre 1839 à cinq heures du soir. Il aurait donc eu 32 ans et neuf mois à la naissance d’Anne Catherine. Pour trancher, il faut son mariage avec Marguerite Reeb. Il n’apparaît pas dans la table de Siewiller de 1863 à 1872.
+Nicolas naît à Siewiller le 25 octobre 1839 à cinq heures du soir. Son père déclare la naissance le lendemain matin. Le mariage du 14 novembre 1871 à Eschwiller donne sa date de naissance et nomme ses parents, Georges Pfeiffer et Catherine Kling. Quand il déclare sa fille Anne Catherine en août 1872, Nicolas a 32 ans et neuf mois. Le registre lui en donne 33.
 
-Sources · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4) · [SIE1](https://archives67.alsace.eu/ark:/78665/2091283/dao/0/3) · [SIE2](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) · [SIE4](https://archives67.alsace.eu/ark:/78665/2091284/dao/0/3) · [SIE5](https://archives67.alsace.eu/ark:/78665/2091286/dao/0/5) · [SIE6](https://archives67.alsace.eu/ark:/78665/2091286/dao/0/6)
+Sources · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2) · [SIE2](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4) · [SIE1](https://archives67.alsace.eu/ark:/78665/2091283/dao/0/3) · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3)
 
 ### Georges Pfeiffer et Catherine Kling
 
-Le 1ᵉʳ février 1837 à Siewiller, le maçon Georges Pfeiffer épouse Catherine Kling. Georges est né le 21 décembre 1809 à Weckerswiller, dans la Meurthe de l’époque. Son père Jean, menuisier à la naissance de Georges, est dit journalier en 1837. Sa mère Catherine Schneider est morte le 9 août 1817 à Veckersviller. La mariée a également perdu un parent. Sa mère Dorothée assiste aux noces. Le nom de son père, Nicolas Kling, et la date de son décès permettent de retrouver sa famille à Siewiller. Pour relier ce couple à Yvette, il reste notamment à vérifier que son fils Nicolas est bien le tailleur de pierre de 1872.
+Le 1ᵉʳ février 1837 à Siewiller, le maçon Georges Pfeiffer épouse Catherine Kling. Georges est né le 21 décembre 1809 à Weckerswiller, dans la Meurthe de l’époque. Son père Jean, menuisier à la naissance de Georges, est dit journalier en 1837. Sa mère Catherine Schneider est morte le 9 août 1817 à Veckersviller. La mariée a également perdu un parent. Sa mère Dorothée assiste aux noces. Le nom de son père, Nicolas Kling, et la date de son décès permettent de retrouver sa famille à Siewiller. Leur fils Nicolas se marie à Eschwiller en 1871 en présence de ses deux parents.
 
-Sources · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) · [SIE2](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) · [VEC1](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/277) · [VEC2](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/405) · [VEC3](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/406) · [SIE7](https://geo.api.gouv.fr/communes/57703?fields=centre) · [SIE8](https://archives67.alsace.eu/ark:/78665/2091320/img:FRAD067_0098NUM46701260_6) · [SIE10](https://archives67.alsace.eu/ark:/78665/2091588/img:FRAD067_0098NUM46701340_3) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4)
+Sources · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2) · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) · [SIE2](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) · [VEC1](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/277) · [VEC2](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/405) · [VEC3](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/406) · [SIE7](https://geo.api.gouv.fr/communes/57703?fields=centre) · [SIE8](https://archives67.alsace.eu/ark:/78665/2091320/img:FRAD067_0098NUM46701260_6) · [SIE10](https://archives67.alsace.eu/ark:/78665/2091588/img:FRAD067_0098NUM46701340_3) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4)
 
 ### Paul, Élisabeth, Marie, Marguerite et Julie Kupper
 
@@ -1055,6 +1055,90 @@ Sources · [VEC1](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/27
 Le 9 août 1817, Catherine meurt chez elle à cinq heures du soir. Elle a 34 ans. À sept heures, deux voisins se rendent à la mairie. Martin Lehmann est adjoint, Mathis Pfeiffer cultivateur. La déclaration nomme le mari de Catherine, le menuisier Jean Pfeiffer. Leur fils Georges n’a pas encore huit ans. En 1837, l’officier qui le marie à Siewiller rappelle la date du décès de sa mère.
 
 Sources · [VEC2](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/405) · [VEC3](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/406) · [VEC4](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/411) · [VEC1](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/277) · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3)
+
+### Les bans de Siewiller dans un registre d’Eschwiller
+
+Le mardi 14 novembre 1871 à huit heures, Nicolas Pfeiffer, 32 ans, épouse Marguerite Reeb, 24 ans, dans le village de la mariée. Le registre d’Eschwiller conserve aussi une feuille venue de Siewiller. Elle atteste que les bans y ont été publiés les dimanches 29 octobre et 5 novembre. La mairie délivre le certificat le 8 novembre. Six jours plus tard, Georges Pfeiffer et Catherine Kling assistent au mariage de leur fils.
+
+Sources · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2) · [ESC2](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_4) · [ESC3](https://archives67.alsace.eu/ark:/78665/1931629/img:FRAD067_0098NUM13400070_3) · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4)
+
+### Marguerite Reeb, fille de tisserand
+
+Marguerite naît le 28 mai 1847 à Eschwiller. Le mariage nomme Georges Reeb et Marguerite Schneider. Le 1er septembre 1884, à Siewiller, Nicolas vient déclarer que sa femme est morte la veille. Le texte allemand donne le métier de son beau-père, Weber, tisserand à Eschwiller. Anne Catherine vient d’avoir douze ans. La petite Cécile, que le relevé familial donne pour sa dernière sœur, a treize mois.
+
+Sources · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2) · [SIE24](https://archives67.alsace.eu/ark:/78665/2091656/img:FRAD067_0098NUM46704000_06) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4) · [EP47](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=marguerite) · [EP960097](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=cecile+catherine)
+
+### Un autre Nicolas meurt en 1885
+
+La table des décès de Siewiller conduit à un Nicolas Pfeiffer mort le 30 novembre 1885. Le registre le dit célibataire, fils d’Anton et de Barbara. Le mari de Marguerite est encore en vie le 1er septembre 1884. Il est déjà mort le 12 avril 1894, quand Anne Catherine épouse Nicolas Kupper à Merlebach. Ces deux actes délimitent la recherche. La mention d’une vie après 1912 dans l’arbre en ligne est incompatible avec le mariage de 1894.
+
+Sources · [SIE23](https://archives67.alsace.eu/ark:/78665/2091288/img:FRAD067_0098NUM46700160_09) · [SIE25](https://archives67.alsace.eu/ark:/78665/2091657/img:FRAD067_0098NUM46704040_13) · [SIE24](https://archives67.alsace.eu/ark:/78665/2091656/img:FRAD067_0098NUM46704000_06) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [EP46](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=nicolas)
+
+### Deux villages, deux familles Schneider
+
+Éric Pfeiffer situe le mariage de Georges Reeb et de Marguerite Schneider à Eschwiller le 4 janvier 1846. La mère de la mariée s’appellerait Catherine Schneider, son père Antoine Schneider. Le même arbre propose pour grands-pères un tisserand de Niederstinzel du côté de Georges et un maître d’école du côté de Marguerite. La naissance de Marguerite en 1825 est à chercher au village voisin, Eywiller.
+
+Sources · [EP94](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+georges) · [EP95](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=marguerite) · [EP188](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=chretien+blaise) · [EP190](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=antoine) · [EP191](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=catherine) · [EP376](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=joseph) · [EP380](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=laurent) · [GEO67134](https://geo.api.gouv.fr/communes/67134?fields=nom,code,centre) · [GEO67136](https://geo.api.gouv.fr/communes/67136?fields=nom,code,centre)
+
+### Les années de menuiserie et la forêt
+
+À Veckersviller, Jean Pfeiffer change plusieurs fois de métier dans les registres. Menuisier quand Marie Élisabeth naît en 1807, il est manœuvre en 1813, à nouveau menuisier en 1814 puis journalier en 1815. Le 22 mars 1816, sur la déclaration de naissance de Martin, Jean est garde forestier. En 1817, ses voisins le disent de nouveau menuisier. Les actes nomment tous sa femme Catherine Schneider.
+
+Sources · [VEC5](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/250) · [VEC1](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/277) · [VEC6](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/312) · [VEC7](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/335) · [VEC8](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/343) · [VEC9](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/375) · [VEC10](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/381) · [VEC2](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/405) · [VEC3](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/406)
+
+### Deux fils tailleurs de pierre
+
+Le 3 décembre 1829, Jean Peiffer épouse Christine Wunderlich. Il a 25 ans et vient d’Eywiller. L’acte rappelle le décès de sa mère Catherine Schneider le 9 août 1817. Son oncle Nicolas Schneider est témoin. En 1855, Jean et Jean Nicolas, tous deux tailleurs de pierre, déclarent la mort de leur père Jean Pfeiffer. Le défunt est veuf de Susanne Feuerstein. C’est la mère de Jean Nicolas, né en 1820.
+
+Sources · [VEC34](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/586) · [VEC35](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/587) · [VEC2](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/405) · [VEC12](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/442) · [VEC13](https://www.archives57.com/ark:/23948/1450816.1829182/dao/0/229)
+
+### Une double dispense pour Jean et Catherine
+
+Le 10 juillet 1778, Jean Peiffer et Catherine Untereiner obtiennent une dispense de consanguinité au troisième degré double. Le 27 ils se fiancent et le 28 ils se marient à Veckersviller. Les deux pères assistent à la cérémonie. Jacques Georges Peiffer travaille à la journée et Jacques Untereiner est laboureur. Le frère du marié, Jacques, est cordonnier et buraliste. Un an plus tard, au baptême de leur fils Jean, le jeune père est cordonnier et milicien.
+
+Sources · [VEC15](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/69) · [VEC14](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/74) · [VEC18](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/146) · [VEC19](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/126) · [VEC16](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/126)
+
+### Quels ancêtres partageaient les époux ?
+
+Le registre constate deux liens de parenté. Les noms des aïeux communs viennent de la reconstitution d’Éric Pfeiffer. Du côté Pfeiffer, Mathias et Anne Marguerite seraient les enfants de Jean Adam Pfeiffer et Madeleine Lehmann. Du côté Untereiner, Marguerite et Jean Mathias seraient ceux de Mathias Untereiner et Anne Marie Krum. Chaque chemin remonte de trois générations depuis les deux époux. Le second est plus fragile, car Anne Marie aurait eu environ cinquante ans à la naissance de Jean Mathias.
+
+Sources · [VEC15](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/69) · [VEC18](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/146) · [VEC19](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/126) · [VEC20](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/165) · [VEC25](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/17) · [EP1472](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=mathias) · [EP1479](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=anne+marguerite) · [EP2944](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=jean+adam) · [EP2945](https://gw.geneanet.org/pfeiffer27?lang=fr&n=lehmann&p=madeleine) · [EP1475](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=7&p=marguerite) · [EP1476](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&p=jean+mathias) · [EP2950](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&p=mathias) · [EP2951](https://gw.geneanet.org/pfeiffer27?lang=fr&n=krum&p=anne+marie)
+
+### Le soldat signe, Catherine fait une croix
+
+Le 20 janvier 1750, Jean Jacques Untereiner, soldat du duché de Lorraine, épouse Catherine Schirman. Les bans ont été publiés à Veckersviller et à Hilbesheim. Le curé mentionne la permission du chancelier du roi de Pologne, duc de Lorraine. Il faut tourner la page pour voir la signature du soldat, celle de Georges, père de Catherine, et la croix de la mariée. En 1786, Jean Pfeiffer, gendre de Jacques, signe à son tour au bas de la sépulture.
+
+Sources · [VEC20](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/165) · [VEC21](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/166) · [VEC24](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/114) · [VEC25](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/17) · [VEC26](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/141)
+
+### Quatre parents dans les deux pages de 1750
+
+Le père du soldat, Jean Mathias Untereiner, est mort en 1744. Sa mère Anne Madeleine Schwartz meurt en 1766. Les deux fils Laurent et Jacques signent alors le registre. La mère de Catherine, Marguerite Peiffer, a été enterrée le 18 janvier 1733. Son mari Georges Schirman meurt en janvier 1757. Le Georges du mois de mars a une autre épouse, Suzanne Muller.
+
+Sources · [VEC20](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/165) · [VEC21](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/166) · [VEC29](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/108) · [VEC30](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/192) · [VEC28](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/63) · [VEC26](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/141) · [VEC27](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/142)
+
+### La veuve Peifer de décembre 1832
+
+Deux décès de Catherine Untereiner se suivent dans le registre. Celui du 27 décembre 1832 nomme Jean Jacob Untereiner et Catherine Cherman, les parents attendus. La défunte est veuve de Jean Jacob Peifer. Le prénom supplémentaire du mari et les deux ans de décalage sur son âge appellent encore une vérification. La Catherine morte en février 1834 a pour mère Christine.
+
+Sources · [VEC31](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/634) · [VEC32](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/635) · [VEC33](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/662) · [VEC36](https://www.archives57.com/ark:/23948/1206666.1899810/dao/0/25) · [VEC18](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/146) · [VEC15](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/69) · [EP369](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=3&p=catherine)
+
+### Un parrain nommé Henry Berg
+
+Le 8 janvier 1751 à Mittersheim, Henry Berg est parrain de Catherine, née le jour même de Barthélemy Berg et Catherine Junker. Ses parents ont déjà eu Jean Henri en avril 1730 et Jean en décembre 1731. Au mariage de Jean et Marguerite Wahl, un Henri Berg est cité comme oncle. Le prénom seul ne permet pas de reconnaître le parrain. Le laboureur Barthélemy meurt le 6 avril 1761. Sa veuve lui survit près de huit ans. Au village d’Eschwiller, le relevé d’Éric Pfeiffer propose un mariage de la fille avec Laurent Schneider le jour de ses vingt ans. Il reste à le vérifier, puis à identifier leur fille dans le mariage d’Eywiller de 1801.
+
+Sources · [MIT1](https://www.archives57.com/ark:/23948/817758.1826259/dao/0/279) · [MIT2](https://www.archives57.com/ark:/23948/1158590.1826256/dao/0/52) · [MIT3](https://www.archives57.com/ark:/23948/1158590.1826256/dao/0/116) · [MIT4](https://www.archives57.com/ark:/23948/817758.1826259/dao/0/82) · [MIT5](https://www.archives57.com/ark:/23948/817758.1826259/dao/0/83) · [MIT6](https://www.archives57.com/ark:/23948/817758.1826259/dao/0/90) · [MIT7](https://www.archives57.com/ark:/23948/817758.1826259/dao/0/340) · [EP371](https://gw.geneanet.org/pfeiffer27?lang=fr&n=berg&p=catherine) · [EP370](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=5&p=laurent) · [EP185](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&p=catherine) · [EP184](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=3&p=jean)
+
+### Les Bircker du Tyrol et les Sins de Bavière
+
+Un même couple du Tyrol apparaît à deux endroits dans l’arbre d’Éric Pfeiffer. Elias Bircker et Marie Zelf auraient eu deux fils, Mathias, charpentier à Weyer, et Veit, maire de Siewiller. Leurs épouses Marie Anne Élisabeth et Agnès Sins seraient sœurs, filles de Georges Sins et de Marie Geyer. Le relevé donne 1645 pour les deux hommes, dans deux localités différentes. Les registres de Landeck, See et Weyer devront départager les hypothèses.
+
+Sources · [EP2946](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=mathias) · [EP2947](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=marie+anne+elisabeth) · [EP3000](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=veit) · [EP3001](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=agnes) · [EP6000](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=elias) · [EP6001](https://gw.geneanet.org/pfeiffer27?lang=fr&n=zelf&p=marie) · [EP6002](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&oc=1&p=georges) · [EP6003](https://gw.geneanet.org/pfeiffer27?lang=fr&n=geyer&p=marie)
+
+### De Siewiller à la verrerie de Munzthal
+
+Dans la généalogie d’Éric Pfeiffer, Anne Dorothée Gossé descend de Jean Thomas Gossé et d’Anne Marguerite Briedt. Par la mère de cette dernière, Catherine Klein, la piste passe par Jean Klein, à Munzthal, et remonte jusqu’à Velten Klein, né en 1601 à Weyer selon cet arbre. Les premiers actes qui permettraient d’éprouver cette suite sont le mariage des Gossé à Siewiller en 1778 et celui de leurs parents en 1746.
+
+Sources · [SIE20](https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_22) · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) · [EP187](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jeannette+anne+dorothee) · [EP374](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jean) · [EP748](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jean+thomas) · [EP749](https://gw.geneanet.org/pfeiffer27?lang=fr&n=briedt&p=anne+marguerite) · [EP1499](https://gw.geneanet.org/pfeiffer27?lang=fr&n=klein&p=catherine) · [EP2998](https://gw.geneanet.org/pfeiffer27?lang=fr&n=klein&p=jean) · [EP5996](https://gw.geneanet.org/pfeiffer27?lang=fr&n=klein&p=velten) · [EP5997](https://gw.geneanet.org/pfeiffer27?lang=fr&n=arlen&p=appolonia)
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
@@ -1340,15 +1424,15 @@ Sources · [SW6](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=pet
 
 ### À Falck, deux actes corrigent une lecture
 
-Le 19 mars 1820, Étienne Gaudron déclare la naissance de Marguerite, survenue la veille à quatre heures de l’après-midi. En 1854, Pierre Leidinger, le mari de Marguerite, revient à la mairie avec un voisin. Le registre de décès donne le même couple de parents, Étienne Gaudron et Angélique Engler. Ces deux actes corrigent notre première lecture du mariage de 1848. L’âge attribué à Étienne, en revanche, varie trop pour en déduire une année de naissance.
+À quatre heures de l’après-midi le 19 mars 1820, Étienne Gaudron déclare que Marguerite est née la veille à onze heures du soir. Le mariage de 1848 donne le 28 mars. La page suivante nomme Étienne, tisserand, et Angélique Engler, morte à Falck le 24 mai 1832. Étienne a 43 ans en 1820 et 71 en 1848. En 1854 pourtant, à la mort de sa fille, on ne lui en donne que 65.
 
-Sources · [GA1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193) · [GA2](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LY31](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/603) · [MV25](https://gw.geneanet.org/mickaelvo?lang=en&n=gaudron&p=marguerite)
+Sources · [GA1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LY31](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/603) · [GA2](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22)
 
 ### Les deux familles du charpentier
 
-La première épouse de Pierre Leidinger, Marguerite Gaudron, meurt le 22 janvier 1854. Le relevé de Mickael Vogt lui attribue quatre enfants, Pierre, Nicolas, Élisabeth et Anne. La dernière serait née dix-sept jours avant le décès de sa mère. Le même relevé donne ensuite un mariage avec Catherine Decker le 12 mai 1856 et trois autres enfants, Catherine, Jean et Anne Catherine.
+Le premier acte de Falck en 1854 est la naissance d’Anne Leidinger, le 5 janvier à huit heures du matin. Le troisième est le décès de sa mère Marguerite Gaudron, le 22 janvier à trois heures de l’après-midi. Son père Pierre revient à la mairie le 12 mai 1856 pour épouser Catherine Decker. Mickael Vogt attribue au premier couple Pierre, Nicolas, Élisabeth et Anne, puis au second Catherine, Jean et Anne Catherine.
 
-Sources · [GA2](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22) · [LY29](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612) · [MV24](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=1&p=pierre) · [MV25](https://gw.geneanet.org/mickaelvo?lang=en&n=gaudron&p=marguerite) · [MV26](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=nicolas) · [MV27](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=elisabeth) · [MV28](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=anne) · [MV29](https://gw.geneanet.org/mickaelvo?lang=en&n=decker&p=catherine) · [MV30](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=catherine) · [MV31](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=jean) · [MV32](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=anne+catherine)
+Sources · [LF6](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/21) · [GA2](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22) · [LF7](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/59) · [LF8](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/60) · [LY29](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612) · [BEX4](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/655) · [MV24](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=1&p=pierre) · [MV26](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=nicolas) · [MV29](https://gw.geneanet.org/mickaelvo?lang=en&n=decker&p=catherine) · [MV30](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=catherine) · [MV31](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=jean) · [MV32](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=anne+catherine)
 
 ### Louise Walter à huit heures du matin
 
@@ -1361,6 +1445,42 @@ Sources · [SC30](https://www.archives57.com/ark:/23948/1166380.1822597/dao/0/12
 Au n° 115 de Forbach, le prénom d’Eugène est écrit Eguenet. Le manœuvre est mort à Verrerie-Sophie le 31 mai 1826, à une heure de l’après-midi. La déclaration, le lendemain, lui donne 66 ans. Marguerite Schmitt était sa troisième épouse. Trois ans plus tard, le même registre reçoit le décès de Christophe Bodeau, le père d’Élisabeth qui a épousé Charles, fils d’Eugène.
 
 Sources · [SC33](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/311) · [SC34](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/698) · [SC35](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/699) · [SC10](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/85) · [SC11](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/86) · [VSO6](https://editions-jalon.fr/wp-content/uploads/2022/06/Pages-de-schmitt.pdf#page=5)
+
+### Sept enfants dans le Journal officiel
+
+En 1949, le Journal officiel compte sept enfants pour Marguerite Mohr à Freyming, sous le nom de Leidinger. Lequel manque parmi les six déjà identifiés dans les relevés ? Les Archives de la Moselle conservent sous la cote 1675 W les archives du service de la médaille de la Famille française de 1946 à 1995. Il reste à vérifier si le dossier de Marguerite a été conservé et s’il donne les prénoms des enfants. La médaille de Rose Walter en 1938 est antérieure à cette période.
+
+Sources · [JO9](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/38/9593504f-9798-4ce2-afda-11da6f7468fc) · [JO10](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/36/9593504f-9798-4ce2-afda-11da6f7468fc) · [JO11](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/37/9593504f-9798-4ce2-afda-11da6f7468fc) · [LF11](https://www.cnahes.org/le-cnahes-en-regions/grand-est/histoire-recherche-et-transmission-en-grand-est-2/fonds-documentaire/) · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean) · [MV2](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=marguerite)
+
+### Où travaillait Jean Leidinger ?
+
+Au mariage de 1904, Jean est mineur à Sainte-Marie-aux-Chênes. En 1908, la naissance de François Adam conduit la recherche à Roncourt. Les deux localités figurent dans le guide des archives de Lormines. La cote 101 J réunit des registres de paie de mines de fer entre 1907 et 1949. Les registres de secours et de retraite, sous la cote 136 J, couvrent les années 1903 à 1945. Le nom de Jean, écrit Leidinger ou Leydinger, reste à y chercher. Son employeur demeure inconnu.
+
+Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY55](https://gedbas.genealogy.net/person/show/1400729737) · [LF12](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/industries.pdf#page=5) · [LF13](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/industries.pdf#page=6)
+
+### Le premier mariage de 1886 à Stiring-Wendel
+
+Après la mort de Pierre Leidinger en 1882, Marguerite Schmitt se remarie le 7 janvier 1886. Le premier acte de l’année associe son nom de naissance à celui de son défunt mari. Son nouvel époux, Johann Hoffmann, vient d’Auersmacher et habite Stiring-Wendel. Le registre le dit domestique. La première page nomme les parents de Marguerite, Karl Schmitt et Catharina Arnould. On retrouve les signatures deux vues plus loin.
+
+Sources · [LF3](https://www.archives57.com/ark:/23948/1462199.1828645/dao/0/86) · [LF4](https://www.archives57.com/ark:/23948/1462199.1828645/dao/0/88) · [LY53](https://www.archives57.com/ark:/23948/1462198.1828644/dao/0/129) · [SC9](https://www.archives57.com/ark:/23948/1441251.1822557/dao/0/36) · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44)
+
+### Le jour des 83 ans de Catherine
+
+Catherine Arnould est née le 15 mars 1825. Mickael Vogt donne sa mort le 15 mars 1908 à Stiring-Wendel. En bas à droite de la table des décès, on trouve bien une Catharina Arnoul à cette date, n° 17. Juste dessous, on lit de nouveau le prénom Catharina avec un nom très proche, le 19 mai 1909. Le texte du premier acte permettra de vérifier si la défunte est la veuve de Charles Schmitt.
+
+Sources · [LF5](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/328) · [SC14](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/169) · [SC15](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/170) · [MV34](https://gw.geneanet.org/mickaelvo?lang=en&n=arnould&p=catherine) · [SC5](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/505)
+
+### Jean Pierre Nessler et Catherine Gaudron
+
+Le 13 mars 1860 à cinq heures du soir, Pierre Leidinger, charpentier, vient déclarer la mort de son épouse. Élisabeth Nessler est morte chez elle à Falck, quatre heures plus tôt. Elle avait 73 ans selon la déclaration. L’acte nomme ses parents, Jean Pierre Nessler et Catherine Gaudron, tous deux morts avant elle. Le nom Gaudron revient dans la famille de sa belle-fille Marguerite. Aucun acte ne relie encore les deux femmes par le sang.
+
+Sources · [LF9](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/125) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [GA1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193)
+
+### Catherine Decker, née le jour de Noël
+
+Quand Pierre Leidinger se remarie le 12 mai 1856, il est veuf de Marguerite Gaudron. Catherine Decker, née à Falck le 25 décembre 1818, est la fille de Jean Decker, tisserand, et d’Élisabeth Gaudron, morte le 30 octobre 1837. Le mariage donne à Pierre la même date de naissance qu’en 1848, le 4 décembre 1819. Le registre de naissance donne pourtant le 3 novembre. Le décès de Pierre, le 7 octobre 1883 à Falck, nomme à la fois Catherine et les parents de Pierre.
+
+Sources · [LF7](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/59) · [LF8](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/60) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LY32](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/187) · [LF10](https://www.archives57.com/ark:/23948/1465563.1822193/dao/0/468)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -1586,9 +1706,9 @@ Sources · [MV12](https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=erick)
 
 ### Marie, Jacques et Jean à Stiring
 
-Entre le mariage de Pierre et Marguerite en 1874 et le décès du charpentier en 1882, les relevés citent trois enfants. Marie serait née le 3 octobre 1874 et Jacques le 5 novembre 1876. Le 6 juin 1879 vient Johann, que les actes français appelleront Jean. Une seconde union de sa mère Marguerite avec Jean Hoffmann est signalée à Stiring en janvier 1886. Le mariage de Johann en 1904 situe sa mère à Moyeuvre-Grande, où l’arbre place aussi la mort de Jacques en 1963.
+Le 3 octobre 1874 à neuf heures, Peter Leidinger déclare la naissance de Maria, née cinq heures plus tôt. Le 5 novembre 1876 naît Jacob, que les actes français appelleront Jacques. Dans les deux actes, Peter travaille aux forges. À la naissance de Johann le 6 juin 1879, il est charpentier. Leur mère Margaretha Schmitt habite Moyeuvre-Grande en 1904. Le nom de cette commune se retrouve en marge de la naissance de Jacob, à côté de la date de son décès, le 16 août 1963.
 
-Sources · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44) · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LY53](https://www.archives57.com/ark:/23948/1462198.1828644/dao/0/129) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [MV20](https://gw.geneanet.org/mickaelvo?lang=en&n=schmitt&p=marguerite) · [MV21](https://gw.geneanet.org/mickaelvo?lang=en&n=hoffmann&p=jean) · [MV22](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=marie) · [MV23](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=jacques)
+Sources · [LF1](https://www.archives57.com/ark:/23948/1448833.1828641/dao/0/157) · [LF2](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/99) · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44)
 
 ### Emma Houllé et Charles Jacques à Creutzwald
 

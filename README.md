@@ -6,6 +6,8 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 [De Falck à Beauraing](https://racines.pieper.fr/#beauraing) · [Deux frères et deux sœurs](https://racines.pieper.fr/#winenne) · [Les six générations de la branche Bartiaux](https://racines.pieper.fr/#bartiaux)
 
+[Les noces d’Eschwiller](https://racines.pieper.fr/#eschwiller) · [La famille Reeb](https://racines.pieper.fr/#arbrereeb) · [La double dispense de 1778](https://racines.pieper.fr/#dispense) · [Les deux parentés](https://racines.pieper.fr/#cousinage) · [Le mariage du soldat](https://racines.pieper.fr/#soldat) · [Les Berg de Mittersheim](https://racines.pieper.fr/#mittersheim)
+
 [La branche Pfeiffer et Kling](https://racines.pieper.fr/#arbrekling) · [Le mariage de 1808](https://racines.pieper.fr/#gosse) · [Les frères Kling à Petersbach](https://racines.pieper.fr/#messidor) · [Les deux actes qui citent Madeleine](https://racines.pieper.fr/#beitz)
 
 [Les deux René Leydinger](https://racines.pieper.fr/#rene) · [La famille de Guenviller](https://racines.pieper.fr/#guenviller) · [Louis et Émilie](https://racines.pieper.fr/#brambauer)
@@ -61,7 +63,7 @@ Les [vingt-trois dossiers](archives/Familles.md) regroupent les photographies, l
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 281 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 56 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 397 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 58 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -80,8 +82,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 1285 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1253 personnes, dont 873 fiches dans l’ascendance et 380 proches, réparties sur 558 familles
+- [Index des 1511 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1373 personnes, dont 991 fiches dans l’ascendance et 382 proches, réparties sur 618 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

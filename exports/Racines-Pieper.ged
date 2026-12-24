@@ -1059,12 +1059,25 @@
 2 DATE 6 AUG 1872
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SKP1@
+1 DEAT
+2 DATE 17 JUL 1937
+2 PLAC Freyming-Merlebach
+2 SOUR @SEP23@
+2 SOUR @SSIE26@
 1 FAMC @F23@
 1 FAMS @F11@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Anna Katharina naît à dix heures du matin. La déclaration, à quinze heures ce même jour, établit le 6 août et permet de corriger la date du 16 relevée dans l’arbre.
+1 NOTE Anna Katharina naît à dix heures du matin. La déclaration, à quinze heures ce même jour, établit le 6 août et permet de corriger la date du 16 relevée dans l’arbre. Au mariage avec Nicolas Kupper, le 12 avril 1894, ses parent
+2 CONC s sont déjà morts. La date de décès proposée par Éric Pfeiffer correspond au n° 54 à Merlebach, sous le seul prénom Anne. L’acte complet permettrait de la distinguer avec certitude de sa sœur Marie Anne.
 1 SOUR @SKP1@
 1 SOUR @SBR14@
+1 SOUR @SESC1@
+1 SOUR @SESC2@
+1 SOUR @SESC3@
+1 SOUR @SSIE26@
+1 SOUR @SEP23@
+1 SOUR @SEP46@
+1 SOUR @SEP47@
 1 SOUR @SBR15@
 1 SOUR @SBR12@
 1 SOUR @SKP3@
@@ -1092,15 +1105,17 @@
 1 FAMS @F12@
 1 NOTE Père probable d’Émile. Son père déclare la naissance de Johann à sept heures du matin et signe Leidinger. Au mariage de 1904, Jean signe avec un y. Son matricule 538 le décrit blond aux yeux bleus, mesurant 1,67 m. Un fils Johan
 2 CONC n naît en août 1904. Au mariage il habite déjà Sainte-Marie-aux-Chênes, comme Margareta. Le 20 juin se lit en marge de la naissance de Johann. Le relevé de Mickael Vogt donne l’année 1957 et situe la mort dans l’actuelle Freym
-2 CONC ing-Merlebach.
+2 CONC ing-Merlebach. Pour retrouver son employeur, on peut chercher les deux orthographes dans les registres de paie des mines de fer et les registres de secours. Les inventaires ne le citent pas personnellement.
+1 SOUR @SLY23@
+1 SOUR @SLY52@
+1 SOUR @SLF12@
+1 SOUR @SLF13@
 1 SOUR @SLY26@
 1 SOUR @SMV1@
 1 SOUR @SMV20@
-1 SOUR @SLY23@
 1 SOUR @SLY84@
 1 SOUR @SLY24@
 1 SOUR @SLY25@
-1 SOUR @SLY52@
 1 SOUR @SFI18@
 1 SOUR @SFI19@
 1 SOUR @SFI20@
@@ -1131,10 +1146,11 @@
 1 FAMS @F12@
 1 NOTE Mère probable d’Émile. Domestique à Sainte-Marie-aux-Chênes, elle signe « Margareta Leydinger geb. Mohr » en janvier 1904. Ses parents sont à Pflugscheid. Le couple déclare son fils Johann en août. Les mots allemands « neun u
 2 CONC nd zwanzig » dans le mariage indiquent le 29 septembre et diffèrent du 21 proposé par Mickael Vogt. En 1949, le Journal officiel mentionne à Freyming Marguerite Mohr sous le nom de Leidinger, avec sept enfants, parmi les médaillée
-2 CONC s de bronze.
+2 CONC s de bronze. Le fonds 1675 W des Archives de la Moselle couvre cette année. La présence d’un dossier à son nom reste à vérifier.
 1 SOUR @SJO9@
 1 SOUR @SJO10@
 1 SOUR @SJO11@
+1 SOUR @SLF11@
 1 SOUR @SLY23@
 1 SOUR @SMV2@
 1 SOUR @SMV3@
@@ -1698,35 +1714,60 @@
 2 SURN PFEIFFER
 1 SEX M
 1 BIRT
+2 DATE 25 OCT 1839
 2 PLAC Siewiller, Bas-Rhin, France
-2 SOUR @SKP1@
+2 SOUR @SESC1@
+2 SOUR @SSIE2@
 1 OCCU Tailleur de pierre
 2 DATE 6 AUG 1872
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SKP1@
 1 FAMC @F46@
-2 STAT challenged
 1 FAMS @F23@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Tailleur de pierre, né à Siewiller et âgé de 33 ans d’après la naissance de sa fille en 1872. La table de 1833 à 1842 donne un seul candidat, né le 26 octobre 1839. Il aurait eu 32 ans et neuf mois. Vérifier le mariage avec Mar
-2 CONC guerite Reeb avant de retenir cette date et les parents proposés.
-1 SOUR @SSIE1@
+1 NOTE Né le 25 octobre à cinq heures du soir, déclaré le 26 à huit heures du matin. Le mariage à Eschwiller donne sa date de naissance et nomme Georges Pfeiffer et Catherine Kling. Nicolas déclare la mort de Marguerite en 1884. Il est d
+2 CONC éjà décédé au mariage de leur fille en 1894, contrairement à la date postérieure à 1912 donnée dans l’arbre. Le défunt de 1885, célibataire, a d’autres parents.
+1 SOUR @SESC1@
 1 SOUR @SSIE2@
-1 SOUR @SSIE3@
 1 SOUR @SKP1@
+1 SOUR @SSIE23@
+1 SOUR @SSIE24@
+1 SOUR @SSIE25@
+1 SOUR @SBR14@
+1 SOUR @SEP46@
+1 SOUR @SEP92@
+1 SOUR @SEP93@
+1 SOUR @SSIE1@
+1 SOUR @SSIE3@
 1 SOUR @SSIE5@
 1 SOUR @SSIE6@
-1 SOUR @SBR14@
 0 @I47@ INDI
 1 NAME Marguerite /REEB/
 2 GIVN Marguerite
 2 SURN REEB
 1 SEX F
+1 BIRT
+2 DATE 28 MAY 1847
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SESC1@
+2 SOUR @SEP47@
+1 DEAT
+2 DATE 31 AUG 1884
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE24@
+1 FAMC @F47@
 1 FAMS @F23@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Margaretha Reeb, vingt-cinq ans, domiciliée à Siewiller à la naissance de sa fille en 1872.
+1 NOTE Fille de Georges Reeb et de Marguerite Schneider. À 24 ans, elle épouse Nicolas à Eschwiller. Son mari déclare le 1er septembre 1884 qu’elle est morte la veille. L’acte lui donne 38 ans, la naissance indiquée au mariage lui en d
+2 CONC onne 37.
+1 SOUR @SESC1@
+1 SOUR @SSIE24@
 1 SOUR @SKP1@
 1 SOUR @SBR14@
+1 SOUR @SGEO67134@
+1 SOUR @SEP47@
+1 SOUR @SEP94@
+1 SOUR @SEP95@
 0 @I48@ INDI
 1 NAME Pierre /LEIDINGER/
 2 GIVN Pierre
@@ -1742,19 +1783,34 @@
 2 PLAC Stiring-Wendel
 2 SOUR @SLY53@
 2 SOUR @SLY54@
+1 OCCU Ouvrier aux forges
+2 DATE 3 OCT 1874
+2 PLAC Stiring-Wendel
+2 SOUR @SLF1@
+1 OCCU Ouvrier aux forges
+2 DATE 5 NOV 1876
+2 PLAC Stiring-Wendel
+2 SOUR @SLF2@
 1 OCCU Charpentier
-2 DATE 1879
+2 DATE 6 JUN 1879
 2 PLAC Stiring-Wendel
 2 SOUR @SLY26@
+1 OCCU Charpentier
+2 DATE 6 APR 1882
+2 PLAC Stiring-Wendel
 2 SOUR @SLY53@
 1 FAMC @F48@
 1 FAMS @F24@
-1 NOTE Peter dans les actes allemands. Son épouse déclare sa mort, survenue à leur domicile à cinq heures et demie du matin. Jean n’a pas encore trois ans.
+1 NOTE Né à Falck, Peter travaille aux forges de Stiring-Wendel lors des naissances de Marie en 1874 et de Jacques en 1876. À la naissance de Jean en 1879, il est charpentier. Le 6 avril 1882, son épouse déclare sa mort, survenue chez eu
+2 CONC x à cinq heures et demie du matin. Jean n’a pas encore trois ans.
+1 SOUR @SLF1@
+1 SOUR @SLF2@
+1 SOUR @SLY26@
+1 SOUR @SLY53@
+1 SOUR @SLF3@
 1 SOUR @SLY29@
 1 SOUR @SLY27@
 1 SOUR @SLY28@
-1 SOUR @SLY26@
-1 SOUR @SLY53@
 1 SOUR @SLY54@
 1 SOUR @SLY23@
 0 @I49@ INDI
@@ -1769,13 +1825,20 @@
 1 FAMS @F960007@
 1 FAMC @F49@
 1 FAMS @F24@
-1 NOTE Née à dix heures du soir au domicile de ses parents, déclarée le lendemain par son père. Les registres nomment les mêmes parents pour Nicolas en 1851, Marguerite en 1854 et Jean en 1862. Veuve de Peter Leidinger, elle vit à Moyeuv
-2 CONC re-Grande en 1904. Après le décès de Pierre en 1882, un second mariage est signalé avec Jean Hoffmann en janvier 1886.
+1 NOTE Née à dix heures du soir, déclarée le lendemain par son père. Nicolas en 1851 et Jean en 1862 ont les mêmes parents. Marguerite et Pierre Leidinger ont trois enfants connus à Stiring-Wendel, Marie, Jacques et Jean. Veuve en 1882
+2 CONC , elle épouse Jean Hoffmann le 7 janvier 1886. Au mariage de son fils Jean en 1904, elle habite Moyeuvre-Grande.
+1 SOUR @SSC9@
+1 SOUR @SLF1@
+1 SOUR @SLF2@
+1 SOUR @SLY26@
+1 SOUR @SLY53@
+1 SOUR @SLF3@
+1 SOUR @SLF4@
+1 SOUR @SLY23@
 1 SOUR @SMV20@
 1 SOUR @SMV21@
 1 SOUR @SMV22@
 1 SOUR @SMV23@
-1 SOUR @SSC9@
 1 SOUR @SSC23@
 1 SOUR @SSC24@
 1 SOUR @SVSO2@
@@ -1784,9 +1847,6 @@
 1 SOUR @SLY28@
 1 SOUR @SSC1@
 1 SOUR @SSC2@
-1 SOUR @SLY26@
-1 SOUR @SLY53@
-1 SOUR @SLY23@
 1 SOUR @SLY52@
 0 @I50@ INDI
 1 NAME Jakob /MOHR/
@@ -2618,18 +2678,31 @@
 2 PLAC Veckersviller
 2 SOUR @SVEC1@
 2 SOUR @SSIE3@
-1 OCCU Maçon
-2 SOUR @SSIE2@
+1 DEAT
+2 DATE 15 JAN 1879
+2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SSIE3@
+1 OCCU Maçon
+2 DATE 1 FEB 1837
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE3@
+1 OCCU Tailleur de pierre
+2 DATE 14 NOV 1871
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SESC1@
 1 FAMC @F92@
 1 FAMS @F46@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Né à deux heures du matin à Veckersviller, nommé George dans la déclaration à quatorze heures. Son père Jean est menuisier. Un autre Jean Pfeiffer, laboureur de 43 ans, assiste à la déclaration. Georges devient maçon à Siewill
-2 CONC er. Le mariage de 1837 écrit Weckerswiller et confirme sa date de naissance. Le lien avec le tailleur de pierre de 1872 reste à vérifier.
+2 CONC er. Le mariage de 1837 écrit Weckerswiller et confirme sa date de naissance. Au mariage de son fils Nicolas en 1871, il est tailleur de pierre. Éric Pfeiffer situe son décès à Siewiller en 1879.
 1 SOUR @SVEC1@
-1 SOUR @SSIE3@
-1 SOUR @SSIE7@
+1 SOUR @SESC1@
 1 SOUR @SSIE2@
+1 SOUR @SSIE3@
+1 SOUR @SEP92@
+1 SOUR @SEP184@
+1 SOUR @SEP185@
+1 SOUR @SSIE7@
 1 SOUR @SSIE1@
 1 SOUR @SKP1@
 0 @I93@ INDI
@@ -2642,20 +2715,79 @@
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SSIE8@
 2 SOUR @SSIE14@
+1 DEAT
+2 DATE 5 FEB 1878
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE3@
+1 OCCU Domestique
+2 SOUR @SEP93@
 1 FAMC @F93@
 1 FAMS @F46@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Catherine naît à dix heures du matin le 8 novembre 1818. Son père la déclare lui-même. Le registre de 1817 et la table de 1813 à 1822 permettent de distinguer Catherine Kling de Catherine Meyer. Le mariage de 1837 nomme sa mère Do
-2 CONC rothée et donne la date de décès de son père. Le lien entre son fils et le tailleur de pierre de 1872 reste à établir.
+2 CONC rothée et donne la date de décès de son père. Elle assiste aux noces de son fils Nicolas à Eschwiller. La date de décès vient du relevé familial.
 1 SOUR @SSIE8@
-1 SOUR @SSIE14@
 1 SOUR @SSIE3@
+1 SOUR @SESC1@
+1 SOUR @SEP93@
+1 SOUR @SSIE14@
 1 SOUR @SSIE10@
 1 SOUR @SSIE11@
 1 SOUR @SSIE9@
 1 SOUR @SSIE2@
 1 SOUR @SSIE1@
 1 SOUR @SKP1@
+0 @I94@ INDI
+1 NAME Jean Georges /REEB/
+2 GIVN Jean Georges
+2 SURN REEB
+1 SEX M
+1 BIRT
+2 DATE 31 AUG 1818
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP94@
+1 DEAT
+2 DATE 31 DEC 1889
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP94@
+1 OCCU Tisserand
+2 DATE 1 SEP 1884
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SSIE24@
+1 FAMC @F94@
+2 STAT challenged
+1 FAMS @F47@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Georges Reeb vit à Eschwiller au mariage de sa fille en 1871 et encore à sa mort en 1884. L’acte allemand indique son métier de tisserand. Le premier prénom Jean et les dates de sa vie viennent du relevé d’Éric Pfeiffer.
+1 SOUR @SESC1@
+1 SOUR @SSIE24@
+1 SOUR @SEP94@
+1 SOUR @SEP188@
+1 SOUR @SEP189@
+0 @I95@ INDI
+1 NAME Marguerite /SCHNEIDER/
+2 GIVN Marguerite
+2 SURN SCHNEIDER
+1 SEX F
+1 BIRT
+2 DATE 8 JUN 1825
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP95@
+1 DEAT
+2 DATE 7 MAR 1864
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP95@
+1 FAMC @F95@
+2 STAT challenged
+1 FAMS @F47@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Déjà décédée en novembre 1871. Le relevé familial la fait naître au n° 20 à Eywiller et situe son décès le 7 mars 1864 à Eschwiller, la commune voisine.
+1 SOUR @SESC1@
+1 SOUR @SSIE24@
+1 SOUR @SGEO67136@
+1 SOUR @SEP95@
+1 SOUR @SEP190@
+1 SOUR @SEP191@
 0 @I96@ INDI
 1 NAME Pierre /LEIDINGER/
 2 GIVN Pierre
@@ -2669,7 +2801,12 @@
 1 DEAT
 2 DATE 7 OCT 1883
 2 PLAC Falck
+2 SOUR @SLF10@
 2 SOUR @SMV24@
+1 OCCU Charpentier
+2 DATE 12 MAY 1856
+2 PLAC Falck
+2 SOUR @SLF7@
 1 OCCU Charpentier
 2 DATE 1848
 2 PLAC Falck
@@ -2678,14 +2815,18 @@
 1 FAMS @F960008@
 1 FAMC @F96@
 1 FAMS @F48@
-1 NOTE Pierre, charpentier, déclare le décès de Marguerite en 1854. Le relevé de Mickael Vogt signale un second mariage avec Catherine Decker et place son décès le 7 octobre 1883 à Falck. Le registre de 1819 donne le 3 novembre pour sa n
-2 CONC aissance.
+1 NOTE Charpentier à Falck. Le registre de naissance donne le 3 novembre 1819. Les mariages de 1848 et 1856 indiquent tous deux le 4 décembre. Veuf de Marguerite Gaudron, il épouse Catherine Decker le 12 mai 1856. Son décès du 7 octobre 18
+2 CONC 83 nomme Catherine et ses deux parents, Pierre Leidinger et Élisabeth Nessler.
+1 SOUR @SLY32@
+1 SOUR @SLY30@
+1 SOUR @SGA2@
+1 SOUR @SLF7@
+1 SOUR @SLF8@
+1 SOUR @SLF10@
 1 SOUR @SBEX4@
 1 SOUR @SMV24@
 1 SOUR @SMV29@
 1 SOUR @SMV25@
-1 SOUR @SLY32@
-1 SOUR @SLY30@
 1 SOUR @SLY31@
 1 SOUR @SLY29@
 1 SOUR @SLY27@
@@ -2710,14 +2851,16 @@
 2 SOUR @SLY31@
 1 FAMC @F97@
 1 FAMS @F48@
-1 NOTE Née le 18 mars à quatre heures de l’après-midi. Son père Étienne la déclare le lendemain. Repasseuse à son mariage en 1848, elle meurt à 33 ans, dix-sept jours après la naissance attribuée à sa fille Anne. Son époux Pierr
-2 CONC e et un voisin déclarent le décès.
-1 SOUR @SBEX4@
+1 NOTE Marguerite naît le 18 mars 1820 à onze heures du soir. Son père la déclare le 19 à quatre heures de l’après-midi. Son mariage indique le 28 mars. Repasseuse en 1848, elle meurt le 22 janvier 1854 à trois heures de l’après-mid
+2 CONC i, dix-sept jours après la naissance de sa fille Anne. Son époux Pierre et un voisin déclarent le décès.
 1 SOUR @SGA1@
-1 SOUR @SGA2@
-1 SOUR @SMV25@
 1 SOUR @SLY30@
 1 SOUR @SLY31@
+1 SOUR @SLF6@
+1 SOUR @SGA2@
+1 SOUR @SLF7@
+1 SOUR @SBEX4@
+1 SOUR @SMV25@
 1 SOUR @SLY29@
 1 SOUR @SLY53@
 0 @I98@ INDI
@@ -2774,16 +2917,18 @@
 2 SOUR @SSC1@
 1 FAMC @F99@
 1 FAMS @F49@
-1 NOTE Née à six heures du matin. Le nom de la famille varie de Arnou à Arnoul et Arnould. Guillaume, son père, est présent à son mariage. Un arbre place son décès à Stiring-Wendel le jour de ses 83 ans, le 15 mars 1908. Il reste à l
-2 CONC e vérifier.
+1 NOTE Née à six heures du matin. Son nom s’écrit Arnou, Arnoul ou Arnould. Son père Guillaume est présent à son mariage. Le relevé de Mickael Vogt situe sa mort à Stiring-Wendel le jour de ses 83 ans. La table donne une Catharina Arn
+2 CONC oul le 15 mars 1908, n° 17, puis une autre entrée très proche en 1909. Le texte du décès doit encore identifier la veuve de Charles Schmitt.
+1 SOUR @SSC14@
+1 SOUR @SSC15@
+1 SOUR @SLF3@
+1 SOUR @SLF5@
 1 SOUR @SMV34@
 1 SOUR @SSC9@
 1 SOUR @SSC23@
 1 SOUR @SSC24@
 1 SOUR @SSC1@
 1 SOUR @SSC2@
-1 SOUR @SSC14@
-1 SOUR @SSC15@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
@@ -4025,6 +4170,22 @@
 2 GIVN Jean
 2 SURN PFEIFFER
 1 SEX M
+1 BIRT
+2 DATE 3 AUG 1779
+2 PLAC Veckersviller
+2 SOUR @SVEC14@
+1 DEAT
+2 DATE 28 SEP 1855
+2 PLAC Veckersviller
+2 SOUR @SVEC13@
+1 BAPM
+2 DATE 4 AUG 1779
+2 PLAC Veckersviller
+2 SOUR @SVEC14@
+1 OCCU Garde forestier
+2 DATE 22 MAR 1816
+2 PLAC Veckersviller
+2 SOUR @SVEC10@
 1 OCCU Menuisier
 2 DATE 21 DEC 1809
 2 PLAC Veckersviller
@@ -4038,9 +4199,27 @@
 2 DATE 1 FEB 1837
 2 PLAC Veckersviller
 2 SOUR @SSIE3@
+1 FAMC @F184@
 1 FAMS @F92@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Jean est menuisier à Veckersviller en 1809 et en 1817. Au mariage de son fils Georges à Siewiller, il est dit journalier et âgé de 67 ans.
+1 NOTE Né le 3 août vers cinq heures du soir, baptisé le lendemain. Dans les déclarations de ses enfants, Jean est tour à tour menuisier, manœuvre, journalier et garde forestier. En 1855, ses fils Jean et Jean Nicolas, tous deux tailleur
+2 CONC s de pierre, déclarent son décès. Le père est alors veuf de Susanne Feuerstein. Les noms de ses deux parents concordent avec le baptême de 1779.
+1 SOUR @SVEC34@
+1 SOUR @SVEC35@
+1 SOUR @SVEC14@
+1 SOUR @SVEC13@
+1 SOUR @SVEC15@
+1 SOUR @SVEC5@
+1 SOUR @SVEC6@
+1 SOUR @SVEC7@
+1 SOUR @SVEC8@
+1 SOUR @SVEC9@
+1 SOUR @SVEC10@
+1 SOUR @SVEC11@
+1 SOUR @SVEC12@
+1 SOUR @SEP184@
+1 SOUR @SEP368@
+1 SOUR @SEP369@
 1 SOUR @SVEC1@
 1 SOUR @SVEC2@
 1 SOUR @SVEC3@
@@ -4050,6 +4229,10 @@
 2 GIVN Catherine
 2 SURN SCHNEIDER
 1 SEX F
+1 BIRT
+2 DATE 21 MAR 1783
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP185@
 1 DEAT
 2 DATE 9 AUG 1817
 2 PLAC Veckersviller
@@ -4057,14 +4240,26 @@
 2 SOUR @SVEC3@
 2 SOUR @SVEC4@
 2 SOUR @SSIE3@
+1 FAMC @F185@
+2 STAT challenged
 1 FAMS @F92@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Catherine Schneider meurt à 34 ans, chez elle, le 9 août 1817 à 17 heures. Martin Lehmann et Mathis Pfeiffer, deux voisins, déclarent le décès deux heures plus tard. Le registre cite son époux Jean, menuisier, mais ne nomme pas se
-2 CONC s parents.
+2 CONC s parents. La naissance proposée à Eywiller et les parents Laurent Schneider et Catherine Berg viennent du relevé d’Éric Pfeiffer. Le mariage du 7 septembre 1801 reste à contrôler pour écarter une homonyme. Au mariage de son fil
+2 CONC s Jean en 1829, Nicolas Schneider, journalier de 35 ans, est cité comme oncle de l’époux.
+1 SOUR @SVEC34@
+1 SOUR @SVEC35@
+1 SOUR @SVEC5@
+1 SOUR @SVEC1@
+1 SOUR @SVEC6@
+1 SOUR @SVEC10@
 1 SOUR @SVEC2@
 1 SOUR @SVEC3@
+1 SOUR @SEP185@
+1 SOUR @SEP370@
+1 SOUR @SEP371@
 1 SOUR @SVEC4@
-1 SOUR @SVEC1@
 1 SOUR @SSIE3@
 1 SOUR @SSIE7@
 0 @I186@ INDI
@@ -4121,6 +4316,12 @@
 2 DATE 25 MAR 1783
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SSIE20@
+1 DEAT
+2 DATE 18 SEP 1849
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP187@
+1 OCCU Sans profession
+2 SOUR @SEP187@
 1 BAPM
 2 DATE 25 MAR 1783
 2 PLAC Siewiller, Bas-Rhin, France
@@ -4129,7 +4330,10 @@
 1 FAMS @F93@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Anna Dorothea au baptême le jour de sa naissance, fille de Jean et d’Élisabeth. Son âge, 25 ans, et les parents du mariage de 1808 concordent avec ce baptême. Appelée Dorothée Gosé à la naissance de Marguerite en 1814. Elle ass
-2 CONC iste au mariage de sa fille Catherine en 1837.
+2 CONC iste au mariage de sa fille Catherine en 1837. Le décès de 1849 et le prénom supplémentaire Jeannette proviennent du relevé d’Éric Pfeiffer.
+1 SOUR @SEP187@
+1 SOUR @SEP374@
+1 SOUR @SEP375@
 1 SOUR @SSIE20@
 1 SOUR @SSIE21@
 1 SOUR @SSIE11@
@@ -4139,6 +4343,98 @@
 1 SOUR @SSIE3@
 1 SOUR @SSIE17@
 1 SOUR @SSIE18@
+0 @I188@ INDI
+1 NAME Chrétien Blaise /REEB/
+2 GIVN Chrétien Blaise
+2 SURN REEB
+1 SEX M
+1 BIRT
+2 DATE 5 FEB 1790
+2 PLAC Niederstinzel
+2 SOUR @SEP188@
+1 DEAT
+2 DATE 9 JUN 1827
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP188@
+1 OCCU Maçon, pensionné de l’État
+2 SOUR @SEP188@
+1 FAMC @F188@
+2 STAT challenged
+1 FAMS @F94@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé familial situe sa naissance à Niederstinzel et son décès au n° 15 à Eschwiller. Il le donne comme maçon et pensionné de l’État.
+1 SOUR @SEP188@
+1 SOUR @SEP376@
+1 SOUR @SEP377@
+0 @I189@ INDI
+1 NAME Marie Gertrude /MEYER/
+2 GIVN Marie Gertrude
+2 SURN MEYER
+1 SEX F
+1 BIRT
+2 DATE 4 AUG 1792
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP189@
+1 DEAT
+2 DATE 21 AUG 1855
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP189@
+1 FAMC @F189@
+2 STAT challenged
+1 FAMS @F94@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Jean Georges Reeb.
+1 SOUR @SEP189@
+1 SOUR @SEP378@
+1 SOUR @SEP379@
+0 @I190@ INDI
+1 NAME Antoine /SCHNEIDER/
+2 GIVN Antoine
+2 SURN SCHNEIDER
+1 SEX M
+1 BIRT
+2 DATE 29 MAR 1789
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP190@
+1 DEAT
+2 DATE 28 JUL 1828
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP190@
+1 OCCU Journalier, laboureur, tailleur d’habits
+2 SOUR @SEP190@
+1 FAMC @F190@
+2 STAT challenged
+1 FAMS @F95@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Antoine et son épouse Catherine portent tous deux le nom Schneider. Le relevé situe le décès d’Antoine au n° 22 à Eywiller.
+1 SOUR @SEP190@
+1 SOUR @SEP380@
+1 SOUR @SEP381@
+0 @I191@ INDI
+1 NAME Catherine /SCHNEIDER/
+2 GIVN Catherine
+2 SURN SCHNEIDER
+1 SEX F
+1 BIRT
+2 DATE 30 JUN 1788
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP191@
+1 DEAT
+2 DATE 2 JUN 1839
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP191@
+1 FAMC @F191@
+2 STAT challenged
+1 FAMS @F95@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Marguerite Schneider.
+1 SOUR @SEP191@
+1 SOUR @SEP382@
+1 SOUR @SEP383@
 0 @I192@ INDI
 1 NAME Pierre /LEIDINGER/
 2 GIVN Pierre
@@ -4153,6 +4449,10 @@
 2 SOUR @SLY36@
 2 SOUR @SLY37@
 1 OCCU Charpentier
+2 DATE 13 MAR 1860
+2 PLAC Falck
+2 SOUR @SLF9@
+1 OCCU Charpentier
 2 DATE 1819
 2 PLAC Falck
 2 SOUR @SLY32@
@@ -4160,7 +4460,10 @@
 2 STAT challenged
 1 FAMS @F96@
 1 NOTE À la naissance de son fils en 1819, il fait une marque. Veuf, il meurt chez lui à cinq heures du matin à l’âge déclaré de 79 ans. Le 6 décembre 1817, il reconnaît Élisabeth, fille d’Élisabeth Nesseler. L’acte le nomme Pie
-2 CONC rre Kieffer ou Leydinger. La table inscrit le bébé sous Kieffer. Son acte de naissance à lui reste à retrouver. En 1830, sa mère, veuve Kieffer, meurt dans sa maison à Falck.
+2 CONC rre Kieffer ou Leydinger. La table inscrit le bébé sous Kieffer. Son acte de naissance à lui reste à retrouver. En 1830, sa mère, veuve Kieffer, meurt dans sa maison à Falck. En mars 1860, il déclare le décès de son épouse Éli
+2 CONC sabeth Nessler.
+1 SOUR @SLF9@
+1 SOUR @SLF7@
 1 SOUR @STE17@
 1 SOUR @STE16@
 1 SOUR @STE12@
@@ -4182,9 +4485,16 @@
 1 DEAT
 2 DATE 13 MAR 1860
 2 PLAC Falck
+2 SOUR @SLF9@
 2 SOUR @SMV33@
+1 FAMC @F193@
 1 FAMS @F96@
-1 NOTE Nesler, Nesseler ou Nessler. La date de décès est proposée par Mickael Vogt. Pierre est bien dit veuf en 1871.
+1 NOTE Nesler, Nesseler ou Nessler. Son mari Pierre Leidinger, charpentier, déclare son décès à Falck le 13 mars 1860 à une heure de l’après-midi. L’acte lui donne 73 ans et nomme ses parents défunts, Jean Pierre Nessler et Catherin
+2 CONC e Gaudron.
+1 SOUR @SLF9@
+1 SOUR @SLF7@
+1 SOUR @SLF10@
+1 SOUR @SLY36@
 1 SOUR @SMV33@
 1 SOUR @STE18@
 1 SOUR @STE12@
@@ -4192,35 +4502,42 @@
 1 SOUR @SLY34@
 1 SOUR @SLY32@
 1 SOUR @SLY30@
-1 SOUR @SLY36@
 0 @I194@ INDI
 1 NAME Étienne /GAUDRON/
 2 GIVN Étienne
 2 SURN GAUDRON
 1 SEX M
 1 OCCU Tisserand
+2 DATE 19 MAR 1820
+2 PLAC Falck
+2 SOUR @SGA1@
+1 OCCU Tisserand
 2 DATE 1848
 2 PLAC Falck
 2 SOUR @SLY30@
 2 SOUR @SLY31@
 1 FAMS @F97@
-1 NOTE Le père de Marguerite est nommé Étienne à sa naissance et à son décès. Les âges de 46 ans en 1820 et 65 ans en 1854 ne concordent pas. Le prénom Pierre retenu dans une première lecture du mariage a été corrigé.
+1 NOTE Tisserand à Falck. Étienne a 43 ans à la naissance de sa fille en 1820 et 71 ans à son mariage en 1848. Le décès de Marguerite en 1854 lui en donne seulement 65. Il est alors encore en vie.
 1 SOUR @SGA1@
+1 SOUR @SLY31@
 1 SOUR @SGA2@
 1 SOUR @SMV25@
 1 SOUR @SLY30@
-1 SOUR @SLY31@
 0 @I195@ INDI
 1 NAME Angélique /ENGLER/
 2 GIVN Angélique
 2 SURN ENGLER
 1 SEX F
+1 DEAT
+2 DATE 24 MAY 1832
+2 PLAC Falck
+2 SOUR @SLY31@
 1 FAMS @F97@
-1 NOTE Mère de Marguerite, nommée à la naissance de sa fille. Décédée avant le mariage de 1848.
+1 NOTE L’acte de mariage de sa fille Marguerite donne le 24 mai 1832 à Falck pour le décès d’Angélique. Étienne, son veuf, assiste au mariage.
+1 SOUR @SLY31@
 1 SOUR @SGA1@
 1 SOUR @SGA2@
 1 SOUR @SLY30@
-1 SOUR @SLY31@
 0 @I196@ INDI
 1 NAME Charles /SCHMITT/
 2 GIVN Charles
@@ -6105,6 +6422,127 @@
 1 SOUR @SBG4@
 1 SOUR @SBG1@
 1 SOUR @SKP9@
+0 @I368@ INDI
+1 NAME Jean /PFEIFFER/
+2 GIVN Jean
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 15 APR 1753
+2 PLAC Veckersviller
+2 SOUR @SVEC19@
+1 DEAT
+2 DATE 23 AUG 1789
+2 PLAC Veckersviller
+2 SOUR @SVEC16@
+1 BAPM
+2 DATE 16 APR 1753
+2 PLAC Veckersviller
+2 SOUR @SVEC19@
+1 OCCU Cordonnier et milicien
+2 DATE 4 AUG 1779
+2 PLAC Veckersviller
+2 SOUR @SVEC14@
+1 OCCU Laboureur
+2 DATE 23 AUG 1789
+2 PLAC Veckersviller
+2 SOUR @SVEC16@
+1 FAMC @F368@
+1 FAMS @F184@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Jean naît le 15 avril et reçoit le baptême le lendemain. Le curé le dit cordonnier et milicien en 1779. Dix ans plus tard, à son décès, il est laboureur. Son frère Jacques et son beau-frère Grégoire Untereiner assistent à se
+2 CONC s funérailles.
+1 SOUR @SVEC19@
+1 SOUR @SVEC15@
+1 SOUR @SVEC14@
+1 SOUR @SVEC16@
+1 SOUR @SVEC13@
+1 SOUR @SEP368@
+1 SOUR @SEP736@
+1 SOUR @SEP737@
+0 @I369@ INDI
+1 NAME Catherine /UNTEREINER/
+2 GIVN Catherine
+2 SURN UNTEREINER
+1 SEX F
+1 BIRT
+2 DATE 5 APR 1762
+2 PLAC Veckersviller
+2 SOUR @SVEC18@
+1 DEAT
+2 DATE 27 DEC 1832
+2 PLAC Veckersviller
+2 SOUR @SVEC31@
+2 SOUR @SVEC32@
+2 SOUR @SVEC36@
+1 BAPM
+2 DATE 5 APR 1762
+2 PLAC Veckersviller
+2 SOUR @SVEC18@
+1 FAMC @F369@
+1 FAMS @F184@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Née à cinq heures du matin et baptisée le même jour. Le curé a corrigé le prénom de sa mère au-dessus de la ligne. Le 28 juillet 1778, à seize ans, Catherine épouse Jean Peiffer après une double dispense de consanguinité. L
+2 CONC e 27 décembre 1832 meurt à son domicile une veuve Peifer dont les deux parents concordent. L’officier appelle le mari Jean Jacob et donne 72 ans à Catherine au lieu de 70. Le décès de février 1834 retenu par l’arbre concerne un
+2 CONC e homonyme dont la mère s’appelle Christine.
+1 SOUR @SVEC31@
+1 SOUR @SVEC32@
+1 SOUR @SVEC33@
+1 SOUR @SVEC36@
+1 SOUR @SVEC18@
+1 SOUR @SVEC15@
+1 SOUR @SVEC14@
+1 SOUR @SVEC13@
+1 SOUR @SVEC20@
+1 SOUR @SVEC21@
+1 SOUR @SEP369@
+1 SOUR @SEP738@
+1 SOUR @SEP739@
+0 @I370@ INDI
+1 NAME Laurent /SCHNEIDER/
+2 GIVN Laurent
+2 SURN SCHNEIDER
+1 SEX M
+1 BIRT
+2 DATE ABT 1744
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP370@
+1 OCCU Cultivateur
+2 SOUR @SEP370@
+1 FAMC @F370@
+2 STAT challenged
+1 FAMS @F185@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Catherine Schneider.
+1 SOUR @SEP370@
+1 SOUR @SEP740@
+1 SOUR @SEP741@
+0 @I371@ INDI
+1 NAME Catherine /BERG/
+2 GIVN Catherine
+2 SURN BERG
+1 SEX F
+1 BIRT
+2 DATE 8 JAN 1751
+2 PLAC Mittersheim
+2 SOUR @SMIT1@
+1 BAPM
+2 DATE 8 JAN 1751
+2 PLAC Mittersheim
+2 SOUR @SMIT1@
+1 FAMC @F371@
+1 FAMS @F185@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Baptisée le jour de sa naissance à Mittersheim. Le curé nomme son père Barthélemy Berg, sa mère Catherine Junker et son parrain Henry Berg. Le lien avec les Schneider d’Eywiller dépend encore du mariage relevé à Eschwiller.
+1 SOUR @SMIT4@
+1 SOUR @SMIT5@
+1 SOUR @SMIT6@
+1 SOUR @SMIT7@
+1 SOUR @SMIT1@
+1 SOUR @SEP371@
+1 SOUR @SEP742@
+1 SOUR @SEP743@
 0 @I372@ INDI
 1 NAME Jean Nicolas /KLING/
 2 GIVN Jean Nicolas
@@ -6163,13 +6601,28 @@
 2 GIVN Jean
 2 SURN GOSSÉ
 1 SEX M
+1 BIRT
+2 DATE 18 JUN 1755
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP374@
+1 DEAT
+2 DATE 20 SEP 1817
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP374@
 1 OCCU Maçon
 2 DATE 25 MAR 1783
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SSIE20@
+1 FAMC @F374@
+2 STAT challenged
 1 FAMS @F187@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Jean Gossé signe au bas du baptême de sa fille Anne Dorothée. Le mot latin murarii indique qu’il est maçon. En 1808, il est présent au mariage de Dorothée et consent à l’union.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Jean Gossé signe au bas du baptême de sa fille Anne Dorothée. Le mot latin murarii indique qu’il est maçon. En 1808, il est présent au mariage de Dorothée et consent à l’union. Éric Pfeiffer le qualifie aussi de journalier e
+2 CONC t propose Jean Thomas Gossé et Anne Marguerite Briedt pour parents.
+1 SOUR @SEP374@
+1 SOUR @SEP748@
+1 SOUR @SEP749@
 1 SOUR @SSIE20@
 1 SOUR @SSIE21@
 1 SOUR @SSIE11@
@@ -6178,14 +6631,208 @@
 2 GIVN Élisabeth
 2 SURN BIRCKER
 1 SEX F
+1 BIRT
+2 DATE 20 AUG 1752
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP375@
+1 DEAT
+2 DATE 17 FEB 1819
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP375@
+1 FAMC @F375@
+2 STAT challenged
 1 FAMS @F187@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Élisabeth au baptême de Dorothée en 1783 et à son mariage en 1808. La graphie Bircker est la lecture la plus probable après comparaison avec le baptême de Jean Nicolas, fils de Jean Gossé et d’Anne Élisabeth en 1779. La parent
-2 CONC é entre les deux enfants reste à confirmer par un autre acte.
+2 CONC é entre les deux enfants reste à confirmer par un autre acte. L’arbre d’Éric Pfeiffer lui donne les prénoms Marie Élisabeth. Son ascendance reste proposée sous cette réserve.
+1 SOUR @SEP375@
+1 SOUR @SEP750@
+1 SOUR @SEP751@
 1 SOUR @SSIE20@
 1 SOUR @SSIE21@
 1 SOUR @SSIE11@
 1 SOUR @SSIE22@
+0 @I376@ INDI
+1 NAME Joseph /REEB/
+2 GIVN Joseph
+2 SURN REEB
+1 SEX M
+1 BIRT
+2 DATE 1747
+2 PLAC Niederstinzel
+2 SOUR @SEP376@
+1 DEAT
+2 DATE 3 APR 1800
+2 PLAC Niederstinzel
+2 SOUR @SEP376@
+1 OCCU Tisserand
+2 SOUR @SEP376@
+1 FAMS @F188@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Chrétien Blaise Reeb.
+1 SOUR @SEP376@
+0 @I377@ INDI
+1 NAME Christine /BACH/
+2 GIVN Christine
+2 SURN BACH
+1 SEX F
+1 BIRT
+2 DATE AUG 1759
+2 PLAC Thal-Drulingen, Bas-Rhin, France
+2 SOUR @SEP377@
+1 DEAT
+2 DATE 5 NOV 1814
+2 PLAC Thal-Drulingen, Bas-Rhin, France
+2 SOUR @SEP377@
+1 FAMC @F377@
+2 STAT challenged
+1 FAMS @F188@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Chrétien Blaise Reeb.
+1 SOUR @SEP377@
+1 SOUR @SEP754@
+1 SOUR @SEP755@
+0 @I378@ INDI
+1 NAME Laurent /MEYER/
+2 GIVN Laurent
+2 SURN MEYER
+1 SEX M
+1 BIRT
+2 DATE ABT 1742
+2 PLAC Postroff
+2 SOUR @SEP378@
+1 DEAT
+2 DATE 29 FEB 1812
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP378@
+1 OCCU Manœuvre
+2 SOUR @SEP378@
+1 FAMC @F378@
+2 STAT challenged
+1 FAMS @F189@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Marie Gertrude Meyer.
+1 SOUR @SEP378@
+1 SOUR @SEP756@
+1 SOUR @SEP757@
+0 @I379@ INDI
+1 NAME Gertrude /GOSSÉ/
+2 GIVN Gertrude
+2 SURN GOSSÉ
+1 SEX F
+1 BIRT
+2 DATE 1744
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP379@
+1 DEAT
+2 DATE 24 MAR 1819
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP379@
+1 FAMC @F379@
+2 STAT challenged
+1 FAMS @F189@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Marie Gertrude Meyer.
+1 SOUR @SEP379@
+1 SOUR @SEP758@
+1 SOUR @SEP759@
+0 @I380@ INDI
+1 NAME Laurent /SCHNEIDER/
+2 GIVN Laurent
+2 SURN SCHNEIDER
+1 SEX M
+1 BIRT
+2 DATE 25 JAN 1762
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP380@
+1 DEAT
+2 DATE 15 JUL 1813
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP380@
+1 OCCU Tailleur d’habits et maître d’école
+2 SOUR @SEP380@
+1 FAMC @F380@
+2 STAT challenged
+1 FAMS @F190@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé attribue à Laurent deux métiers qu’il donne aussi à son père Jean, tailleur d’habits et maître d’école. Il situe son enseignement à Eschwiller et à Eywiller.
+1 SOUR @SEP380@
+1 SOUR @SEP760@
+1 SOUR @SEP761@
+0 @I381@ INDI
+1 NAME Élisabeth /BARDA/
+2 GIVN Élisabeth
+2 SURN BARDA
+1 SEX F
+1 BIRT
+2 DATE 20 MAY 1760
+2 PLAC Baerendorf, Bas-Rhin, France
+2 SOUR @SEP381@
+1 DEAT
+2 DATE 7 SEP 1808
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP381@
+1 FAMC @F381@
+2 STAT challenged
+1 FAMS @F190@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Antoine Schneider.
+1 SOUR @SEP381@
+1 SOUR @SEP762@
+1 SOUR @SEP763@
+0 @I382@ INDI
+1 NAME Jean Nicolas /SCHNEIDER/
+2 GIVN Jean Nicolas
+2 SURN SCHNEIDER
+1 SEX M
+1 BIRT
+2 DATE 27 DEC 1743
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP382@
+1 DEAT
+2 DATE 30 DEC 1823
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP382@
+1 OCCU Laboureur
+2 SOUR @SEP382@
+1 FAMC @F382@
+2 STAT challenged
+1 FAMS @F191@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Catherine Schneider.
+1 SOUR @SEP382@
+1 SOUR @SEP764@
+1 SOUR @SEP765@
+0 @I383@ INDI
+1 NAME Jeannette /KARBON/
+2 GIVN Jeannette
+2 SURN KARBON
+1 SEX F
+1 BIRT
+2 DATE ABT 1755
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP383@
+1 DEAT
+2 DATE 5 APR 1823
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP383@
+1 FAMC @F383@
+2 STAT challenged
+1 FAMS @F191@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Catherine Schneider.
+1 SOUR @SEP383@
+1 SOUR @SEP766@
+1 SOUR @SEP767@
 0 @I384@ INDI
 1 NAME Pierre /LEIDINGER/
 2 GIVN Pierre
@@ -6263,6 +6910,22 @@
 1 SOUR @STE14@
 1 SOUR @SLY36@
 1 SOUR @SLY37@
+0 @I386@ INDI
+1 NAME Jean Pierre /NESSLER/
+2 GIVN Jean Pierre
+2 SURN NESSLER
+1 SEX M
+1 FAMS @F193@
+1 NOTE Le décès de sa fille Élisabeth en 1860 le nomme parmi les défunts et indique qu’il habitait Falck de son vivant.
+1 SOUR @SLF9@
+0 @I387@ INDI
+1 NAME Catherine /GAUDRON/
+2 GIVN Catherine
+2 SURN GAUDRON
+1 SEX F
+1 FAMS @F193@
+1 NOTE Déjà morte en 1860, lorsque son gendre déclare le décès de sa fille Élisabeth. Son lien éventuel avec les autres Gaudron de Falck reste inconnu.
+1 SOUR @SLF9@
 0 @I392@ INDI
 1 NAME Eugène /SCHMITT/
 2 GIVN Eugène
@@ -8817,6 +9480,224 @@
 1 SOUR @SBG4@
 1 SOUR @SBG30@
 1 SOUR @SBG31@
+0 @I736@ INDI
+1 NAME Georges Jacques /PFEIFFER/
+2 GIVN Georges Jacques
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 24 JUL 1706
+2 PLAC Veckersviller
+2 SOUR @SEP736@
+1 DEAT
+2 DATE 30 DEC 1778
+2 PLAC Veckersviller
+2 SOUR @SVEC17@
+1 OCCU Manœuvre
+2 DATE 28 JUL 1778
+2 PLAC Veckersviller
+2 SOUR @SVEC15@
+1 OCCU Buraliste
+2 DATE 30 DEC 1778
+2 PLAC Veckersviller
+2 SOUR @SVEC23@
+2 SOUR @SVEC17@
+1 FAMC @F736@
+2 STAT challenged
+1 FAMS @F368@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le registre de son fils le nomme Georges Jacques. Sous les prénoms Jacques Georges il est manœuvre aux noces de Jean, buraliste à son décès. Veuf d’Anne Madeleine Sisson, il meurt vers six heures du matin et est inhumé le lendema
+2 CONC in en présence de son frère Mathias et de son fils Sébastien, laboureur à Siewiller.
+1 SOUR @SVEC15@
+1 SOUR @SVEC17@
+1 SOUR @SVEC19@
+1 SOUR @SVEC23@
+1 SOUR @SEP736@
+1 SOUR @SEP1472@
+1 SOUR @SEP1473@
+0 @I737@ INDI
+1 NAME Anne Madeleine /SISSON/
+2 GIVN Anne Madeleine
+2 SURN SISSON
+1 SEX F
+1 BIRT
+2 DATE 12 JAN 1711
+2 PLAC Veckersviller
+2 SOUR @SEP737@
+1 DEAT
+2 DATE 19 OCT 1777
+2 PLAC Veckersviller
+2 SOUR @SVEC23@
+1 FAMC @F737@
+2 STAT challenged
+1 FAMS @F368@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le registre donne la graphie Suson au baptême de Jean. À son décès à dix heures et demie, Madelaine Sisson a 66 ans. Georges Jacques, son mari, et Mathias, son beau-frère, assistent à la sépulture le lendemain.
+1 SOUR @SVEC23@
+1 SOUR @SVEC17@
+1 SOUR @SVEC19@
+1 SOUR @SEP737@
+1 SOUR @SEP1474@
+1 SOUR @SEP1475@
+0 @I738@ INDI
+1 NAME Jean Jacques /UNTEREINER/
+2 GIVN Jean Jacques
+2 SURN UNTEREINER
+1 SEX M
+1 DEAT
+2 DATE 18 NOV 1786
+2 PLAC Veckersviller
+2 SOUR @SVEC24@
+1 OCCU Soldat du duché de Lorraine
+2 DATE 20 JAN 1750
+2 PLAC Veckersviller
+2 SOUR @SVEC20@
+2 SOUR @SVEC21@
+1 OCCU Laboureur
+2 DATE 18 NOV 1786
+2 PLAC Veckersviller
+2 SOUR @SVEC15@
+2 SOUR @SVEC24@
+1 FAMC @F738@
+1 FAMS @F369@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Soldat du duché de Lorraine en 1750, Jean Jacques signe son mariage. Le laboureur Jacques Untereiner meurt le 18 novembre 1786. Son fils Jean Nicolas et son gendre Jean Pfeiffer signent le lendemain. Les 68 ans déclarés ne concorden
+2 CONC t pas avec la naissance de 1712 proposée dans l’arbre.
+1 SOUR @SVEC20@
+1 SOUR @SVEC21@
+1 SOUR @SVEC15@
+1 SOUR @SVEC18@
+1 SOUR @SVEC24@
+1 SOUR @SEP738@
+1 SOUR @SEP1476@
+1 SOUR @SEP1477@
+0 @I739@ INDI
+1 NAME Anne Catherine /SCHIRMANN/
+2 GIVN Anne Catherine
+2 SURN SCHIRMANN
+1 SEX F
+1 BIRT
+2 DATE 15 MAY 1722
+2 PLAC Veckersviller
+2 SOUR @SVEC25@
+1 DEAT
+2 DATE 21 NOV 1805
+2 PLAC Veckersviller
+2 SOUR @SVEC22@
+1 BAPM
+2 DATE 15 MAY 1722
+2 PLAC Veckersviller
+2 SOUR @SVEC25@
+1 FAMC @F739@
+1 FAMS @F369@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Anna Catharina dans son baptême du 15 mai 1722. En 1750, Catherine fait une croix à son mariage. Le 30 brumaire an XIV elle meurt à six heures du matin chez la veuve Jean Peiffer. L’âge déclaré, 81 ans, est inférieur de deux an
+2 CONC s à celui du baptême.
+1 SOUR @SVEC20@
+1 SOUR @SVEC21@
+1 SOUR @SVEC18@
+1 SOUR @SVEC22@
+1 SOUR @SVEC25@
+1 SOUR @SEP739@
+1 SOUR @SEP1478@
+1 SOUR @SEP1479@
+0 @I740@ INDI
+1 NAME Jean Pierre /SCHNEIDER/
+2 GIVN Jean Pierre
+2 SURN SCHNEIDER
+1 SEX M
+1 BIRT
+2 DATE ABT 1711
+2 SOUR @SEP740@
+1 OCCU Laboureur
+2 SOUR @SEP740@
+1 FAMC @F740@
+2 STAT challenged
+1 FAMS @F370@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Laurent Schneider.
+1 SOUR @SEP740@
+1 SOUR @SEP1480@
+1 SOUR @SEP1481@
+0 @I741@ INDI
+1 NAME Anne Marie /UNTEREINER/
+2 GIVN Anne Marie
+2 SURN UNTEREINER
+1 SEX F
+1 BIRT
+2 DATE ABT 1721
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP741@
+1 FAMC @F741@
+2 STAT challenged
+1 FAMS @F370@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Laurent Schneider.
+1 SOUR @SEP741@
+1 SOUR @SEP1482@
+1 SOUR @SEP1483@
+0 @I742@ INDI
+1 NAME Barthélémy /BERG/
+2 GIVN Barthélémy
+2 SURN BERG
+1 SEX M
+1 BIRT
+2 DATE ABT 1699
+2 SOUR @SEP742@
+1 DEAT
+2 DATE 6 APR 1761
+2 PLAC Mittersheim
+2 SOUR @SMIT2@
+1 BURI
+2 DATE 7 APR 1761
+2 PLAC Mittersheim
+2 SOUR @SMIT2@
+1 OCCU Laboureur
+2 DATE 6 APR 1761
+2 PLAC Mittersheim
+2 SOUR @SMIT2@
+1 FAMC @F742@
+2 STAT challenged
+1 FAMS @F371@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le 6 avril 1761, le laboureur Barthélemy Berg, époux de Catherine Junker, meurt à environ soixante ans. La sépulture est inscrite le lendemain. Le curé écrit avril, un mois après la date reprise dans l’arbre. Les parents propos
+2 CONC és dans ce dernier restent à vérifier.
+1 SOUR @SMIT2@
+1 SOUR @SMIT3@
+1 SOUR @SMIT1@
+1 SOUR @SEP742@
+1 SOUR @SEP1484@
+1 SOUR @SEP1485@
+0 @I743@ INDI
+1 NAME Catherine /JUNCKER/
+2 GIVN Catherine
+2 SURN JUNCKER
+1 SEX F
+1 BIRT
+2 DATE ABT 1703
+2 PLAC Niederstinzel
+2 SOUR @SEP743@
+1 DEAT
+2 DATE 30 MAR 1769
+2 PLAC Mittersheim
+2 SOUR @SMIT3@
+1 BURI
+2 DATE 31 MAR 1769
+2 PLAC Mittersheim
+2 SOUR @SMIT3@
+1 FAMS @F371@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Catherine Junker, veuve de Barthélemy, a environ 63 ans au décès. Le 31 mars 1769, Jacob Schmit, Pierre et Antoine Berg assistent à ses funérailles. Le curé ne précise pas leur parenté.
+1 SOUR @SMIT3@
+1 SOUR @SMIT1@
+1 SOUR @SMIT2@
+1 SOUR @SEP743@
 0 @I744@ INDI
 1 NAME Nicolas /KLING/
 2 GIVN Nicolas
@@ -8856,6 +9737,355 @@
 1 SOUR @SPET11@
 1 SOUR @SPET12@
 1 SOUR @SPET13@
+0 @I748@ INDI
+1 NAME Jean Thomas /GOSSÉ/
+2 GIVN Jean Thomas
+2 SURN GOSSÉ
+1 SEX M
+1 BIRT
+2 DATE 15 AUG 1723
+2 PLAC Baerendorf, Bas-Rhin, France
+2 SOUR @SEP748@
+1 DEAT
+2 DATE 20 JAN 1789
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP748@
+1 OCCU Journalier
+2 SOUR @SEP748@
+1 FAMC @F748@
+2 STAT challenged
+1 FAMS @F374@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Jean Gossé.
+1 SOUR @SEP748@
+1 SOUR @SEP1496@
+1 SOUR @SEP1497@
+0 @I749@ INDI
+1 NAME Anne Marguerite /BRIEDT/
+2 GIVN Anne Marguerite
+2 SURN BRIEDT
+1 SEX F
+1 BIRT
+2 DATE ABT 1717
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP749@
+1 DEAT
+2 DATE 4 JAN 1793
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP749@
+1 FAMC @F749@
+2 STAT challenged
+1 FAMS @F374@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Jean Gossé.
+1 SOUR @SEP749@
+1 SOUR @SEP1498@
+1 SOUR @SEP1499@
+0 @I750@ INDI
+1 NAME Jean Jacques /BIRCKER/
+2 GIVN Jean Jacques
+2 SURN BIRCKER
+1 SEX M
+1 BIRT
+2 DATE 1704
+2 SOUR @SEP750@
+1 DEAT
+2 DATE 11 APR 1760
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP750@
+1 OCCU Tisserand
+2 SOUR @SEP750@
+1 FAMC @F750@
+2 STAT challenged
+1 FAMS @F375@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Marie Élisabeth Bircker.
+1 SOUR @SEP750@
+1 SOUR @SEP1500@
+1 SOUR @SEP1501@
+0 @I751@ INDI
+1 NAME Marie Catherine /BAUMGARTEN/
+2 GIVN Marie Catherine
+2 SURN BAUMGARTEN
+1 SEX F
+1 BIRT
+2 DATE ABT 1706
+2 SOUR @SEP751@
+1 DEAT
+2 DATE 9 MAR 1791
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP751@
+1 FAMC @F751@
+2 STAT challenged
+1 FAMS @F375@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Marie Élisabeth Bircker.
+1 SOUR @SEP751@
+1 SOUR @SEP1502@
+1 SOUR @SEP1503@
+0 @I754@ INDI
+1 NAME Michel /BACH/
+2 GIVN Michel
+2 SURN BACH
+1 SEX M
+1 BIRT
+2 DATE 26 SEP 1736
+2 PLAC Kuttolsheim, Bas-Rhin, France
+2 SOUR @SEP754@
+1 DEAT
+2 DATE 17 OCT 1805
+2 PLAC Thal-Drulingen, Bas-Rhin, France
+2 SOUR @SEP754@
+1 OCCU Maître d’école et maçon
+2 SOUR @SEP754@
+1 FAMS @F377@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé d’Éric Pfeiffer fait passer Michel de l’école d’Eywiller et de Berg aux chantiers de maçonnerie de Thal.
+1 SOUR @SEP754@
+0 @I755@ INDI
+1 NAME Christine /LUTZ/
+2 GIVN Christine
+2 SURN LUTZ
+1 SEX F
+1 BIRT
+2 DATE AFT 1728
+2 SOUR @SEP755@
+1 DEAT
+2 DATE BEF SEP 1807
+2 PLAC Thal-Drulingen, Bas-Rhin, France
+2 SOUR @SEP755@
+1 FAMS @F377@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Christine Bach.
+1 SOUR @SEP755@
+0 @I756@ INDI
+1 NAME Félix /MEYER/
+2 GIVN Félix
+2 SURN MEYER
+1 SEX M
+1 OCCU Manœuvre
+2 SOUR @SEP756@
+1 FAMS @F378@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Laurent Meyer.
+1 SOUR @SEP756@
+0 @I757@ INDI
+1 NAME Élisabeth /WILHELM/
+2 GIVN Élisabeth
+2 SURN WILHELM
+1 SEX F
+1 FAMS @F378@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Laurent Meyer.
+1 SOUR @SEP757@
+0 @I758@ INDI
+1 NAME Jean /GOSSÉ/
+2 GIVN Jean
+2 SURN GOSSÉ
+1 SEX M
+1 DEAT
+2 DATE BEF 24 MAR 1819
+2 SOUR @SEP758@
+1 OCCU Manœuvre
+2 SOUR @SEP758@
+1 FAMS @F379@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Gertrude Gossé.
+1 SOUR @SEP758@
+0 @I759@ INDI
+1 NAME Élisabeth /ISCH/
+2 GIVN Élisabeth
+2 SURN ISCH
+1 SEX F
+1 DEAT
+2 DATE BEF 24 MAR 1819
+2 SOUR @SEP759@
+1 FAMS @F379@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Gertrude Gossé.
+1 SOUR @SEP759@
+0 @I760@ INDI
+1 NAME Jean /SCHNEIDER/
+2 GIVN Jean
+2 SURN SCHNEIDER
+1 SEX M
+1 BIRT
+2 DATE 6 JUN 1736
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP760@
+1 DEAT
+2 DATE 2 MAR 1788
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP760@
+1 OCCU Maître d’école et tailleur d’habits
+2 SOUR @SEP760@
+1 FAMC @F760@
+2 STAT challenged
+1 FAMS @F380@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Laurent Schneider.
+1 SOUR @SEP760@
+1 SOUR @SEP1520@
+1 SOUR @SEP1521@
+0 @I761@ INDI
+1 NAME Anne Élisabeth /LUTZ/
+2 GIVN Anne Élisabeth
+2 SURN LUTZ
+1 SEX F
+1 BIRT
+2 DATE ABT 1742
+2 PLAC Thal-Drulingen, Bas-Rhin, France
+2 SOUR @SEP761@
+1 DEAT
+2 DATE 5 MAR 1805
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP761@
+1 FAMC @F761@
+2 STAT challenged
+1 FAMS @F380@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’arbre d’Éric Pfeiffer lui donne pour parents Jean Lutz et Anne Marie Muller. La naissance estimée de leur fille vers 1742 précède le mariage proposé vers 1750. Les actes manquent pour fixer ces dates.
+1 SOUR @SEP761@
+1 SOUR @SEP1522@
+1 SOUR @SEP1523@
+0 @I762@ INDI
+1 NAME Christophe /BARDA/
+2 GIVN Christophe
+2 SURN BARDA
+1 SEX M
+1 BIRT
+2 DATE 27 MAR 1735
+2 PLAC Fénétrange
+2 SOUR @SEP762@
+1 DEAT
+2 DATE AFT JUL 1787
+2 SOUR @SEP762@
+1 OCCU Tailleur d’habits
+2 SOUR @SEP762@
+1 FAMC @F762@
+2 STAT challenged
+1 FAMS @F381@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Élisabeth Barda.
+1 SOUR @SEP762@
+1 SOUR @SEP1524@
+1 SOUR @SEP1525@
+0 @I763@ INDI
+1 NAME Anne Élisabeth /BROSSEL/
+2 GIVN Anne Élisabeth
+2 SURN BROSSEL
+1 SEX F
+1 BIRT
+2 DATE ABT 1740
+2 SOUR @SEP763@
+1 DEAT
+2 DATE 24 DEC 1784
+2 PLAC Baerendorf, Bas-Rhin, France
+2 SOUR @SEP763@
+1 FAMC @F763@
+2 STAT challenged
+1 FAMS @F381@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Élisabeth Barda.
+1 SOUR @SEP763@
+1 SOUR @SEP1526@
+1 SOUR @SEP1527@
+0 @I764@ INDI
+1 NAME Nicolas /SCHNEIDER/
+2 GIVN Nicolas
+2 SURN SCHNEIDER
+1 SEX M
+1 BIRT
+2 DATE MAR 1713
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP764@
+1 OCCU Laboureur
+2 SOUR @SEP764@
+1 FAMS @F382@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Jean Nicolas Schneider.
+1 SOUR @SEP764@
+0 @I765@ INDI
+1 NAME Anne Marie /MASSERAN/
+2 GIVN Anne Marie
+2 SURN MASSERAN
+1 SEX F
+1 BIRT
+2 DATE 13 OCT 1715
+2 PLAC Dolving
+2 SOUR @SEP765@
+1 DEAT
+2 PLAC Dolving
+2 SOUR @SEP765@
+1 FAMC @F765@
+2 STAT challenged
+1 FAMS @F382@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Jean Nicolas Schneider.
+1 SOUR @SEP765@
+1 SOUR @SEP1530@
+1 SOUR @SEP1531@
+0 @I766@ INDI
+1 NAME Laurent /KARBON/
+2 GIVN Laurent
+2 SURN KARBON
+1 SEX M
+1 BIRT
+2 DATE ABT 1703
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP766@
+1 DEAT
+2 DATE 20 DEC 1777
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP766@
+1 OCCU Cultivateur
+2 SOUR @SEP766@
+1 FAMC @F766@
+2 STAT challenged
+1 FAMS @F383@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Jeannette Karbon.
+1 SOUR @SEP766@
+1 SOUR @SEP1532@
+1 SOUR @SEP1533@
+0 @I767@ INDI
+1 NAME Catherine /NACHBAR/
+2 GIVN Catherine
+2 SURN NACHBAR
+1 SEX F
+1 BIRT
+2 DATE 23 OCT 1717
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP767@
+1 DEAT
+2 DATE AFT 1781
+2 SOUR @SEP767@
+1 FAMC @F767@
+2 STAT challenged
+1 FAMS @F383@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’arbre emploie Nachbar pour Catherine et Voisin pour son père Jacques. Les deux mots ont le même sens en allemand et en français. La correspondance reste à contrôler dans les actes.
+1 SOUR @SEP767@
+1 SOUR @SEP1534@
+1 SOUR @SEP1535@
 0 @I768@ INDI
 1 NAME Simon /LEIDINGER/
 2 GIVN Simon
@@ -11259,6 +12489,699 @@
 1 SOUR @SBG28@
 1 SOUR @SBG29@
 1 SOUR @SE@
+0 @I1472@ INDI
+1 NAME Mathias /PFEIFFER/
+2 GIVN Mathias
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 29 APR 1685
+2 PLAC Veckersviller
+2 SOUR @SEP1472@
+1 DEAT
+2 DATE 28 SEP 1723
+2 PLAC Veckersviller
+2 SOUR @SEP1472@
+1 OCCU Laboureur
+2 SOUR @SEP1472@
+1 FAMC @F1472@
+2 STAT challenged
+1 FAMS @F736@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Dans le relevé familial, Mathias et Anne Marguerite, épouse de Georges Schirmann, ont les mêmes parents. Cette parenté expliquerait une des deux dispenses nécessaires en 1778.
+1 SOUR @SEP1472@
+1 SOUR @SEP2944@
+1 SOUR @SEP2945@
+0 @I1473@ INDI
+1 NAME Christine /BIRCKER/
+2 GIVN Christine
+2 SURN BIRCKER
+1 SEX F
+1 BIRT
+2 DATE 17 NOV 1684
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP1473@
+1 DEAT
+2 DATE 22 MAY 1752
+2 PLAC Veckersviller
+2 SOUR @SEP1473@
+1 FAMC @F1473@
+2 STAT challenged
+1 FAMS @F736@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Georges Jacques Pfeiffer.
+1 SOUR @SEP1473@
+1 SOUR @SEP2946@
+1 SOUR @SEP2947@
+0 @I1474@ INDI
+1 NAME Jean Adam /SISSON/
+2 GIVN Jean Adam
+2 SURN SISSON
+1 SEX M
+1 BIRT
+2 DATE ABT 1675
+2 PLAC Schalbach
+2 SOUR @SEP1474@
+1 DEAT
+2 DATE 20 MAY 1747
+2 PLAC Schalbach
+2 SOUR @SEP1474@
+1 FAMC @F1474@
+2 STAT challenged
+1 FAMS @F737@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Anne Madeleine Sisson.
+1 SOUR @SEP1474@
+1 SOUR @SEP2948@
+1 SOUR @SEP2949@
+0 @I1475@ INDI
+1 NAME Marguerite /UNTEREINER/
+2 GIVN Marguerite
+2 SURN UNTEREINER
+1 SEX F
+1 BIRT
+2 DATE ABT 1678
+2 PLAC Soucht
+2 SOUR @SEP1475@
+1 DEAT
+2 DATE 17 FEB 1750
+2 PLAC Schalbach
+2 SOUR @SEP1475@
+1 FAMC @F1475@
+2 STAT challenged
+1 FAMS @F737@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé propose un frère, Jean Mathias, qui serait le grand-père de Catherine Untereiner. Les dates de naissance de leurs parents sont approximatives.
+1 SOUR @SEP1475@
+1 SOUR @SEP2950@
+1 SOUR @SEP2951@
+0 @I1476@ INDI
+1 NAME Jean Mathias /UNTEREINER/
+2 GIVN Jean Mathias
+2 SURN UNTEREINER
+1 SEX M
+1 BIRT
+2 DATE 1684
+2 PLAC Soucht
+2 SOUR @SEP1476@
+1 DEAT
+2 DATE 21 JAN 1744
+2 PLAC Veckersviller
+2 SOUR @SVEC29@
+1 OCCU Cultivateur
+2 SOUR @SEP1476@
+1 FAMC @F1475@
+2 STAT challenged
+1 FAMS @F738@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le registre de 1744 donne environ soixante ans au mari d’Anne Madeleine Schwartz. Fils de ce couple, Jean Jacques est dit orphelin de père à son mariage en 1750. Le lieu de naissance de Jean Mathias est indiqué sous le nom de Munzth
+2 CONC al dans le relevé. Les parents indiqués pour cette génération sont proposés par le relevé familial.
+1 SOUR @SEP2950@
+1 SOUR @SEP2951@
+1 SOUR @SVEC20@
+1 SOUR @SVEC29@
+1 SOUR @SEP1476@
+0 @I1477@ INDI
+1 NAME Anne Marie Madeleine /SCHWARTZ/
+2 GIVN Anne Marie Madeleine
+2 SURN SCHWARTZ
+1 SEX F
+1 BIRT
+2 DATE 5 AUG 1687
+2 PLAC Veckersviller
+2 SOUR @SEP1477@
+1 DEAT
+2 DATE 3 JAN 1766
+2 PLAC Veckersviller
+2 SOUR @SVEC30@
+1 FAMC @F1477@
+2 STAT challenged
+1 FAMS @F738@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Madeleine dans le mariage de son fils, Anne Madeleine dans la sépulture. Elle meurt à quatre heures du matin. Le lendemain ses fils Laurent et Jacques signent le registre.
+1 SOUR @SVEC20@
+1 SOUR @SVEC30@
+1 SOUR @SEP1477@
+1 SOUR @SEP2954@
+1 SOUR @SEP2955@
+0 @I1478@ INDI
+1 NAME Jean Georges /SCHIRMANN/
+2 GIVN Jean Georges
+2 SURN SCHIRMANN
+1 SEX M
+1 BIRT
+2 DATE 28 SEP 1691
+2 PLAC Veckersviller
+2 SOUR @SEP1478@
+1 DEAT
+2 DATE 29 JAN 1757
+2 PLAC Veckersviller
+2 SOUR @SVEC26@
+1 FAMC @F1478@
+2 STAT challenged
+1 FAMS @F739@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Le père de Catherine signe au mariage en 1750. En janvier 1757, son acte de sépulture le dit veuf de Marguerite Pfeiffer puis de Christine de Hilbesheim. En mars, le curé enterre un autre Georges, mari de Suzanne Muller. La naissanc
+2 CONC e de 1691 donnée par l’arbre reste à contrôler.
+1 SOUR @SVEC20@
+1 SOUR @SVEC21@
+1 SOUR @SVEC25@
+1 SOUR @SVEC26@
+1 SOUR @SVEC27@
+1 SOUR @SEP1478@
+1 SOUR @SEP2956@
+1 SOUR @SEP2957@
+0 @I1479@ INDI
+1 NAME Anne Marguerite /PFEIFFER/
+2 GIVN Anne Marguerite
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 16 MAY 1677
+2 PLAC Hultehouse
+2 SOUR @SEP1479@
+1 DEAT
+2 DATE 16 JAN 1733
+2 PLAC Veckersviller
+2 SOUR @SEP1479@
+2 SOUR @SVEC28@
+1 BURI
+2 DATE 18 JAN 1733
+2 PLAC Veckersviller
+2 SOUR @SVEC28@
+1 FAMC @F1472@
+2 STAT challenged
+1 FAMS @F739@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Sa sépulture est inscrite le 18 janvier 1733. Le relevé familial situe sa mort deux jours avant. Elle est dite défunte au mariage de Catherine en 1750. Les parents indiqués pour cette génération sont proposés par le relevé famili
+2 CONC al.
+1 SOUR @SEP2944@
+1 SOUR @SEP2945@
+1 SOUR @SVEC20@
+1 SOUR @SVEC25@
+1 SOUR @SVEC28@
+1 SOUR @SEP1479@
+0 @I1480@ INDI
+1 NAME Laurent /SCHNEIDER/
+2 GIVN Laurent
+2 SURN SCHNEIDER
+1 SEX M
+1 BIRT
+2 DATE BEF 1689
+2 SOUR @SEP1480@
+1 DEAT
+2 DATE 25 FEB 1759
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP1480@
+1 OCCU Agriculteur
+2 SOUR @SEP1480@
+1 FAMS @F740@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Jean Pierre Schneider.
+1 SOUR @SEP1480@
+0 @I1481@ INDI
+1 NAME Anne Catherine /MASSERAN/
+2 GIVN Anne Catherine
+2 SURN MASSERAN
+1 SEX F
+1 BIRT
+2 DATE 22 OCT 1690
+2 PLAC Hirschland, Bas-Rhin, France
+2 SOUR @SEP1481@
+1 DEAT
+2 DATE 19 MAR 1715
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP1481@
+1 FAMC @F1481@
+2 STAT challenged
+1 FAMS @F740@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Jean Pierre Schneider.
+1 SOUR @SEP1481@
+1 SOUR @SEP2962@
+1 SOUR @SEP2963@
+0 @I1482@ INDI
+1 NAME Laurent /UNTEREINER/
+2 GIVN Laurent
+2 SURN UNTEREINER
+1 SEX M
+1 BIRT
+2 DATE 12 APR 1693
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP1482@
+1 DEAT
+2 DATE 15 NOV 1775
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP1482@
+1 OCCU Laboureur
+2 SOUR @SEP1482@
+1 FAMC @F1482@
+2 STAT challenged
+1 FAMS @F741@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Anne Marie Untereiner.
+1 SOUR @SEP1482@
+1 SOUR @SEP2964@
+1 SOUR @SEP2965@
+0 @I1483@ INDI
+1 NAME Anne Élisabeth /SINS/
+2 GIVN Anne Élisabeth
+2 SURN SINS
+1 SEX F
+1 BIRT
+2 DATE 22 AUG 1696
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP1483@
+1 DEAT
+2 DATE 18 AUG 1777
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP1483@
+1 FAMC @F1483@
+2 STAT challenged
+1 FAMS @F741@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Anne Marie Untereiner.
+1 SOUR @SEP1483@
+1 SOUR @SEP2966@
+1 SOUR @SEP2967@
+0 @I1484@ INDI
+1 NAME Ulrich /BERG/
+2 GIVN Ulrich
+2 SURN BERG
+1 SEX M
+1 BIRT
+2 DATE 11 FEB 1667
+2 PLAC Fénétrange
+2 SOUR @SEP1484@
+1 DEAT
+2 DATE ABT 1730
+2 PLAC Mittersheim
+2 SOUR @SEP1484@
+1 FAMC @F1484@
+2 STAT challenged
+1 FAMS @F742@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Barthélémy Berg.
+1 SOUR @SEP1484@
+1 SOUR @SEP2968@
+1 SOUR @SEP2969@
+0 @I1485@ INDI
+1 NAME Christine /WAGNER/
+2 GIVN Christine
+2 SURN WAGNER
+1 SEX F
+1 BIRT
+2 DATE 1680
+2 SOUR @SEP1485@
+1 FAMS @F742@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Barthélémy Berg.
+1 SOUR @SEP1485@
+0 @I1496@ INDI
+1 NAME Jean Martin /GOSSÉ/
+2 GIVN Jean Martin
+2 SURN GOSSÉ
+1 SEX M
+1 BIRT
+2 DATE 25 MAR 1691
+2 PLAC Baerendorf, Bas-Rhin, France
+2 SOUR @SEP1496@
+1 FAMS @F748@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La naissance à Baerendorf et le mariage de 1717 viennent de la même généalogie. Celle-ci associe des dates incompatibles à ses parents et à une seconde union. La recherche s’arrête ici pour Jean Martin.
+1 SOUR @SEP1496@
+0 @I1497@ INDI
+1 NAME Anne Marguerite /LEHRER/
+2 GIVN Anne Marguerite
+2 SURN LEHRER
+1 SEX F
+1 BIRT
+2 DATE BEF 1699
+2 PLAC Metting
+2 SOUR @SEP1497@
+1 FAMS @F748@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Jean Thomas Gossé.
+1 SOUR @SEP1497@
+0 @I1498@ INDI
+1 NAME Jean Michel /BRIEDT/
+2 GIVN Jean Michel
+2 SURN BRIEDT
+1 SEX M
+1 BIRT
+2 DATE ABT 1685
+2 SOUR @SEP1498@
+1 DEAT
+2 DATE NOV 1732
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP1498@
+1 FAMC @F1498@
+2 STAT challenged
+1 FAMS @F749@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé donne une année de naissance approximative antérieure d’un an au mariage attribué aux parents. Cette filiation demande une vérification à Weyer.
+1 SOUR @SEP1498@
+1 SOUR @SEP2996@
+1 SOUR @SEP2997@
+0 @I1499@ INDI
+1 NAME Catherine /KLEIN/
+2 GIVN Catherine
+2 SURN KLEIN
+1 SEX F
+1 BIRT
+2 DATE ABT 1686
+2 SOUR @SEP1499@
+1 DEAT
+2 DATE 6 NOV 1736
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP1499@
+1 FAMC @F1499@
+2 STAT challenged
+1 FAMS @F749@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Anne Marguerite Briedt.
+1 SOUR @SEP1499@
+1 SOUR @SEP2998@
+1 SOUR @SEP2999@
+0 @I1500@ INDI
+1 NAME Henri /BIRCKER/
+2 GIVN Henri
+2 SURN BIRCKER
+1 SEX M
+1 BIRT
+2 DATE ABT 1678
+2 SOUR @SEP1500@
+1 DEAT
+2 DATE 13 JAN 1742
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP1500@
+1 FAMC @F1500@
+2 STAT challenged
+1 FAMS @F750@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Jean Jacques Bircker.
+1 SOUR @SEP1500@
+1 SOUR @SEP3000@
+1 SOUR @SEP3001@
+0 @I1501@ INDI
+1 NAME Catherine /BUCHHOLTZER/
+2 GIVN Catherine
+2 SURN BUCHHOLTZER
+1 SEX F
+1 BIRT
+2 DATE 1662
+2 SOUR @SEP1501@
+1 DEAT
+2 DATE 10 NOV 1732
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP1501@
+1 FAMS @F750@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Jean Jacques Bircker.
+1 SOUR @SEP1501@
+0 @I1502@ INDI
+1 NAME Jean Martin /BAUMGARTEN/
+2 GIVN Jean Martin
+2 SURN BAUMGARTEN
+1 SEX M
+1 BIRT
+2 DATE 1688
+2 SOUR @SEP1502@
+1 DEAT
+2 DATE 28 JAN 1738
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP1502@
+1 FAMS @F751@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Marie Catherine Baumgarten.
+1 SOUR @SEP1502@
+0 @I1503@ INDI
+1 NAME Anne Élisabeth /FRICK/
+2 GIVN Anne Élisabeth
+2 SURN FRICK
+1 SEX F
+1 BIRT
+2 DATE 1684
+2 SOUR @SEP1503@
+1 DEAT
+2 DATE 7 FEB 1744
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP1503@
+1 FAMS @F751@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Marie Catherine Baumgarten.
+1 SOUR @SEP1503@
+0 @I1520@ INDI
+1 NAME Jean /SCHNEIDER/
+2 GIVN Jean
+2 SURN SCHNEIDER
+1 SEX M
+1 BIRT
+2 DATE ABT 1705
+2 SOUR @SEP1520@
+1 DEAT
+2 DATE 11 SEP 1750
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP1520@
+1 FAMS @F760@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Jean Schneider.
+1 SOUR @SEP1520@
+0 @I1521@ INDI
+1 NAME Anne Marguerite /MULLER/
+2 GIVN Anne Marguerite
+2 SURN MULLER
+1 SEX F
+1 FAMS @F760@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Jean Schneider.
+1 SOUR @SEP1521@
+0 @I1522@ INDI
+1 NAME Jean /LUTZ/
+2 GIVN Jean
+2 SURN LUTZ
+1 SEX M
+1 BIRT
+2 DATE 9 MAR 1702
+2 PLAC Rimsdorf, Bas-Rhin, France
+2 SOUR @SEP1522@
+1 DEAT
+2 DATE BEF 1762
+2 PLAC Thal-Drulingen, Bas-Rhin, France
+2 SOUR @SEP1522@
+1 FAMS @F761@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Anne Élisabeth Lutz.
+1 SOUR @SEP1522@
+0 @I1523@ INDI
+1 NAME Anne Marie /MULLER/
+2 GIVN Anne Marie
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE ABT 1705
+2 PLAC Thal-Drulingen, Bas-Rhin, France
+2 SOUR @SEP1523@
+1 DEAT
+2 DATE BEF JUL 1763
+2 PLAC Thal-Drulingen, Bas-Rhin, France
+2 SOUR @SEP1523@
+1 FAMS @F761@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Anne Élisabeth Lutz.
+1 SOUR @SEP1523@
+0 @I1524@ INDI
+1 NAME Laurent /BARDA/
+2 GIVN Laurent
+2 SURN BARDA
+1 SEX M
+1 BIRT
+2 DATE 25 JUN 1699
+2 PLAC Fénétrange
+2 SOUR @SEP1524@
+1 DEAT
+2 DATE 12 AUG 1771
+2 PLAC Fénétrange
+2 SOUR @SEP1524@
+1 OCCU Maître cloutier
+2 SOUR @SEP1524@
+1 FAMS @F762@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Christophe Barda.
+1 SOUR @SEP1524@
+0 @I1525@ INDI
+1 NAME Élisabeth /KRAFT/
+2 GIVN Élisabeth
+2 SURN KRAFT
+1 SEX F
+1 BIRT
+2 DATE ABT 1700
+2 PLAC Fénétrange
+2 SOUR @SEP1525@
+1 DEAT
+2 DATE 7 JAN 1738
+2 PLAC Fénétrange
+2 SOUR @SEP1525@
+1 FAMS @F762@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Christophe Barda.
+1 SOUR @SEP1525@
+0 @I1526@ INDI
+1 NAME Joseph /BROSSEL/
+2 GIVN Joseph
+2 SURN BROSSEL
+1 SEX M
+1 FAMS @F763@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Anne Élisabeth Brossel.
+1 SOUR @SEP1526@
+0 @I1527@ INDI
+1 NAME Catherine /BLEICHER/
+2 GIVN Catherine
+2 SURN BLEICHER
+1 SEX F
+1 BIRT
+2 DATE ABT 1720
+2 PLAC Harskirchen, Bas-Rhin, France
+2 SOUR @SEP1527@
+1 FAMS @F763@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Anne Élisabeth Brossel.
+1 SOUR @SEP1527@
+0 @I1530@ INDI
+1 NAME Antoine /MASSERAN/
+2 GIVN Antoine
+2 SURN MASSERAN
+1 SEX M
+1 BIRT
+2 DATE 18 JUL 1688
+2 PLAC Hirschland, Bas-Rhin, France
+2 SOUR @SEP1530@
+1 DEAT
+2 DATE 15 MAY 1748
+2 PLAC Dolving
+2 SOUR @SEP1530@
+1 FAMS @F765@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Anne Marie Masseran.
+1 SOUR @SEP1530@
+0 @I1531@ INDI
+1 NAME Anne Catherine /HESS/
+2 GIVN Anne Catherine
+2 SURN HESS
+1 SEX F
+1 BIRT
+2 DATE 7 OCT 1693
+2 PLAC Dolving
+2 SOUR @SEP1531@
+1 DEAT
+2 DATE 6 DEC 1758
+2 PLAC Dolving
+2 SOUR @SEP1531@
+1 FAMS @F765@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Anne Marie Masseran.
+1 SOUR @SEP1531@
+0 @I1532@ INDI
+1 NAME Jean Jacques /KARBON/
+2 GIVN Jean Jacques
+2 SURN KARBON
+1 SEX M
+1 BIRT
+2 DATE ABT 1670
+2 SOUR @SEP1532@
+1 DEAT
+2 DATE 28 JUL 1740
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP1532@
+1 FAMS @F766@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Laurent Karbon.
+1 SOUR @SEP1532@
+0 @I1533@ INDI
+1 NAME Anne Madeleine /THIRION/
+2 GIVN Anne Madeleine
+2 SURN THIRION
+1 SEX F
+1 BIRT
+2 DATE ABT 1670
+2 SOUR @SEP1533@
+1 DEAT
+2 DATE 14 DEC 1737
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP1533@
+1 FAMS @F766@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Laurent Karbon.
+1 SOUR @SEP1533@
+0 @I1534@ INDI
+1 NAME Jacques /VOISIN/
+2 GIVN Jacques
+2 SURN VOISIN
+1 SEX M
+1 BIRT
+2 DATE 21 JUL 1675
+2 PLAC Fontenelle, Aisne, France
+2 SOUR @SEP1534@
+1 DEAT
+2 DATE AFT 1746
+2 SOUR @SEP1534@
+1 OCCU Agriculteur
+2 SOUR @SEP1534@
+1 FAMS @F767@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Catherine Nachbar.
+1 SOUR @SEP1534@
+0 @I1535@ INDI
+1 NAME Catherine /VÜST/
+2 GIVN Catherine
+2 SURN VÜST
+1 SEX F
+1 BIRT
+2 DATE ABT 1685
+2 SOUR @SEP1535@
+1 DEAT
+2 DATE 23 DEC 1751
+2 PLAC Postroff
+2 SOUR @SEP1535@
+1 FAMS @F767@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Catherine Nachbar.
+1 SOUR @SEP1535@
 0 @I1536@ INDI
 1 NAME Pierre /LEIDINGER/
 2 GIVN Pierre
@@ -13138,6 +15061,492 @@
 1 NOTE Le relevé situe son union avec Jean Pierre Muller vers 1675 et son décès dans l’actuelle commune de Freyming-Merlebach.
 1 SOUR @SBG27@
 1 SOUR @SBG24@
+0 @I2944@ INDI
+1 NAME Jean Adam /PFEIFFER/
+2 GIVN Jean Adam
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 6 APR 1653
+2 PLAC Hultehouse
+2 SOUR @SEP2944@
+1 DEAT
+2 DATE BEF 1720
+2 PLAC Veckersviller
+2 SOUR @SEP2944@
+1 FAMS @F1472@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé fait naître Jean Adam à Hultehouse. Ses enfants Mathias et Anne Marguerite mèneraient chacun à l’un des époux du 28 juillet 1778.
+1 SOUR @SEP2944@
+0 @I2945@ INDI
+1 NAME Madeleine /LEHMANN/
+2 GIVN Madeleine
+2 SURN LEHMANN
+1 SEX F
+1 BIRT
+2 DATE ABT 1654
+2 PLAC La Petite-Pierre, Bas-Rhin, France
+2 SOUR @SEP2945@
+1 DEAT
+2 DATE 29 MAY 1722
+2 PLAC Veckersviller
+2 SOUR @SEP2945@
+1 FAMS @F1472@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Originaire de La Petite-Pierre selon le relevé, elle aurait épousé Jean Adam Pfeiffer à Phalsbourg en 1672. Leur fils Mathias et leur fille Anne Marguerite figurent dans deux chemins de l’arbre.
+1 SOUR @SEP2945@
+0 @I2946@ INDI
+1 NAME Mathias /BIRCKER/
+2 GIVN Mathias
+2 SURN BIRCKER
+1 SEX M
+1 BIRT
+2 DATE 10 SEP 1645
+2 PLAC Landeck, Tyrol, Autriche
+2 SOUR @SEP2946@
+1 DEAT
+2 DATE 21 MAY 1710
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP2946@
+1 OCCU Charpentier
+2 SOUR @SEP2946@
+1 FAMC @F2946@
+2 STAT challenged
+1 FAMS @F1473@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer situe la naissance de ce charpentier à Landeck et sa mort à Weyer. Il le donne comme frère de Veit et cite leur père Elias.
+1 SOUR @SEP6000@
+1 SOUR @SEP6001@
+1 SOUR @SEP2946@
+0 @I2947@ INDI
+1 NAME Marie Anne Élisabeth /SINS/
+2 GIVN Marie Anne Élisabeth
+2 SURN SINS
+1 SEX F
+1 BIRT
+2 DATE 1650
+2 PLAC Weiler im Allgäu, Bavière, Allemagne
+2 SOUR @SEP2947@
+1 DEAT
+2 DATE 27 OCT 1727
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP2947@
+1 FAMC @F2947@
+2 STAT challenged
+1 FAMS @F1473@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé familial la fait naître en Bavière. Il propose Georges Sins et Marie Geyer comme parents, les mêmes que ceux d’Agnès qui épouse Veit Bircker.
+1 SOUR @SEP6002@
+1 SOUR @SEP6003@
+1 SOUR @SEP2947@
+0 @I2948@ INDI
+1 NAME Jacques /SISSON/
+2 GIVN Jacques
+2 SURN SISSON
+1 SEX M
+1 BIRT
+2 DATE 1655
+2 PLAC Schalbach
+2 SOUR @SEP2948@
+1 DEAT
+2 DATE 12 FEB 1726
+2 PLAC Schalbach
+2 SOUR @SEP2948@
+1 OCCU Laboureur
+2 SOUR @SEP2948@
+1 FAMS @F1474@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Jean Adam Sisson.
+1 SOUR @SEP2948@
+0 @I2949@ INDI
+1 NAME Marie Élisabeth /SCHNITZLER/
+2 GIVN Marie Élisabeth
+2 SURN SCHNITZLER
+1 SEX F
+1 BIRT
+2 DATE ABT 1650
+2 SOUR @SEP2949@
+1 FAMS @F1474@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la dit originaire de Suisse et de confession luthérienne. Son mariage avec Jacques Sisson est donné vers 1674 à Schalbach.
+1 SOUR @SEP2949@
+0 @I2950@ INDI
+1 NAME Mathias /UNTEREINER/
+2 GIVN Mathias
+2 SURN UNTEREINER
+1 SEX M
+1 BIRT
+2 DATE ABT 1630
+2 PLAC Saint-Louis-lès-Bitche
+2 SOUR @SEP2950@
+1 DEAT
+2 DATE 8 MAR 1702
+2 PLAC Veckersviller
+2 SOUR @SEP2950@
+1 OCCU Laboureur
+2 SOUR @SEP2950@
+1 FAMS @F1475@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le laboureur de Munzthal et Anne Marie Krum pourraient être les parents de Marguerite et de Jean Mathias. D’après les années estimées, plusieurs enfants seraient nés avant leur mariage. Cette reconstitution reste à contrôler.
+1 SOUR @SEP2950@
+0 @I2951@ INDI
+1 NAME Anne Marie /KRUM/
+2 GIVN Anne Marie
+2 SURN KRUM
+1 SEX F
+1 BIRT
+2 DATE ABT 1634
+2 PLAC Montbronn
+2 SOUR @SEP2951@
+1 DEAT
+2 DATE 5 NOV 1700
+2 PLAC Veckersviller
+2 SOUR @SEP2951@
+1 FAMS @F1475@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé familial place sa naissance vers 1634 à Montbronn. Elle aurait donc eu environ cinquante ans à la naissance de Jean Mathias. Il reste à vérifier les maternités et les dates.
+1 SOUR @SEP2951@
+0 @I2954@ INDI
+1 NAME Nicolas /SCHWARTZ/
+2 GIVN Nicolas
+2 SURN SCHWARTZ
+1 SEX M
+1 BIRT
+2 DATE 1655
+2 PLAC Veckersviller
+2 SOUR @SEP2954@
+1 DEAT
+2 DATE 27 MAR 1750
+2 PLAC Veckersviller
+2 SOUR @SEP2954@
+1 FAMS @F1477@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Anne Marie Madeleine Schwartz.
+1 SOUR @SEP2954@
+0 @I2955@ INDI
+1 NAME Anne Marie /JOST/
+2 GIVN Anne Marie
+2 SURN JOST
+1 SEX F
+1 BIRT
+2 DATE ABT 1660
+2 PLAC Asswiller, Bas-Rhin, France
+2 SOUR @SEP2955@
+1 DEAT
+2 DATE 10 JUL 1734
+2 PLAC Veckersviller
+2 SOUR @SEP2955@
+1 FAMS @F1477@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Anne Marie Madeleine Schwartz.
+1 SOUR @SEP2955@
+0 @I2956@ INDI
+1 NAME Frédéric /SCHIRMANN/
+2 GIVN Frédéric
+2 SURN SCHIRMANN
+1 SEX M
+1 BIRT
+2 DATE 1660
+2 PLAC Veckersviller
+2 SOUR @SEP2956@
+1 DEAT
+2 DATE 30 OCT 1730
+2 PLAC Veckersviller
+2 SOUR @SEP2956@
+1 FAMS @F1478@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Jean Georges Schirmann.
+1 SOUR @SEP2956@
+0 @I2957@ INDI
+1 NAME Élisabeth /THIEBAUT/
+2 GIVN Élisabeth
+2 SURN THIEBAUT
+1 SEX F
+1 BIRT
+2 DATE 1664
+2 PLAC Schalbach
+2 SOUR @SEP2957@
+1 DEAT
+2 DATE BEF 1730
+2 PLAC Veckersviller
+2 SOUR @SEP2957@
+1 FAMS @F1478@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Jean Georges Schirmann.
+1 SOUR @SEP2957@
+0 @I2962@ INDI
+1 NAME Jean Theobald /MASSERAN/
+2 GIVN Jean Theobald
+2 SURN MASSERAN
+1 SEX M
+1 BIRT
+2 DATE ABT 1660
+2 PLAC Hirschland, Bas-Rhin, France
+2 SOUR @SEP2962@
+1 DEAT
+2 PLAC Hirschland, Bas-Rhin, France
+2 SOUR @SEP2962@
+1 FAMS @F1481@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Anne Catherine Masseran.
+1 SOUR @SEP2962@
+0 @I2963@ INDI
+1 NAME Christine /FIEGEL/
+2 GIVN Christine
+2 SURN FIEGEL
+1 SEX F
+1 BIRT
+2 DATE ABT 1665
+2 PLAC Baerendorf, Bas-Rhin, France
+2 SOUR @SEP2963@
+1 DEAT
+2 DATE 27 JAN 1728
+2 PLAC Hirschland, Bas-Rhin, France
+2 SOUR @SEP2963@
+1 FAMS @F1481@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Anne Catherine Masseran.
+1 SOUR @SEP2963@
+0 @I2964@ INDI
+1 NAME Jean /UNTEREINER/
+2 GIVN Jean
+2 SURN UNTEREINER
+1 SEX M
+1 BIRT
+2 DATE ABT 1654
+2 PLAC Soucht
+2 SOUR @SEP2964@
+1 DEAT
+2 DATE 14 NOV 1729
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP2964@
+1 OCCU Laboureur
+2 SOUR @SEP2964@
+1 FAMC @F1475@
+2 STAT challenged
+1 FAMS @F1482@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Laurent Untereiner.
+1 SOUR @SEP2950@
+1 SOUR @SEP2951@
+1 SOUR @SEP2964@
+0 @I2965@ INDI
+1 NAME Élisabeth /KLEIN/
+2 GIVN Élisabeth
+2 SURN KLEIN
+1 SEX F
+1 BIRT
+2 DATE 22 NOV 1664
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP2965@
+1 DEAT
+2 DATE 22 JAN 1744
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP2965@
+1 FAMS @F1482@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Laurent Untereiner.
+1 SOUR @SEP2965@
+0 @I2966@ INDI
+1 NAME Jean Emmerich /SINS/
+2 GIVN Jean Emmerich
+2 SURN SINS
+1 SEX M
+1 BIRT
+2 DATE ABT 1659
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP2966@
+1 DEAT
+2 DATE 1729
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP2966@
+1 OCCU Laboureur
+2 SOUR @SEP2966@
+1 FAMS @F1483@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Anne Élisabeth Sins.
+1 SOUR @SEP2966@
+0 @I2967@ INDI
+1 NAME Agnès /LEHMANN/
+2 GIVN Agnès
+2 SURN LEHMANN
+1 SEX F
+1 BIRT
+2 DATE 26 JUN 1658
+2 PLAC La Petite-Pierre, Bas-Rhin, France
+2 SOUR @SEP2967@
+1 DEAT
+2 DATE 1698
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP2967@
+1 FAMS @F1483@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Anne Élisabeth Sins.
+1 SOUR @SEP2967@
+0 @I2968@ INDI
+1 NAME Jean /BERG/
+2 GIVN Jean
+2 SURN BERG
+1 SEX M
+1 BIRT
+2 DATE ABT 1640
+2 PLAC Fénétrange
+2 SOUR @SEP2968@
+1 FAMS @F1484@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Ulrich Berg.
+1 SOUR @SEP2968@
+0 @I2969@ INDI
+1 NAME Marie /HUBER/
+2 GIVN Marie
+2 SURN HUBER
+1 SEX F
+1 DEAT
+2 DATE BEF 1670
+2 PLAC Fénétrange
+2 SOUR @SEP2969@
+1 FAMS @F1484@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Ulrich Berg.
+1 SOUR @SEP2969@
+0 @I2996@ INDI
+1 NAME Jean /BRIEDT/
+2 GIVN Jean
+2 SURN BRIEDT
+1 SEX M
+1 BIRT
+2 DATE 1659
+2 PLAC Pursch, Carinthie, Autriche
+2 SOUR @SEP2996@
+1 DEAT
+2 DATE 7 SEP 1724
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP2996@
+1 FAMS @F1498@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé propose un lieu de naissance en Carinthie sous la graphie Pursch. L’identification précise du lieu reste ouverte.
+1 SOUR @SEP2996@
+0 @I2997@ INDI
+1 NAME Anne Eve /DROLL/
+2 GIVN Anne Eve
+2 SURN DROLL
+1 SEX F
+1 BIRT
+2 DATE 1660
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP2997@
+1 DEAT
+2 DATE 19 NOV 1737
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP2997@
+1 FAMC @F2997@
+2 STAT challenged
+1 FAMS @F1498@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Dans le relevé familial, Veit Bircker est témoin à son mariage en 1686 à Weyer. La naissance proposée vers 1660 précède le mariage attribué à ses parents en 1667.
+1 SOUR @SEP2997@
+1 SOUR @SEP5994@
+1 SOUR @SEP5995@
+0 @I2998@ INDI
+1 NAME Jean /KLEIN/
+2 GIVN Jean
+2 SURN KLEIN
+1 SEX M
+1 BIRT
+2 DATE ABT 1630
+2 PLAC Saint-Louis-lès-Bitche
+2 SOUR @SEP2998@
+1 DEAT
+2 DATE 10 DEC 1707
+2 PLAC Bistroff
+2 SOUR @SEP2998@
+1 FAMC @F2998@
+2 STAT challenged
+1 FAMS @F1499@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Catherine Klein.
+1 SOUR @SEP2998@
+1 SOUR @SEP5996@
+1 SOUR @SEP5997@
+0 @I2999@ INDI
+1 NAME Marguerite /METZGER/
+2 GIVN Marguerite
+2 SURN METZGER
+1 SEX F
+1 BIRT
+2 DATE ABT 1640
+2 PLAC Postroff
+2 SOUR @SEP2999@
+1 FAMC @F2999@
+2 STAT challenged
+1 FAMS @F1499@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Catherine Klein.
+1 SOUR @SEP2999@
+1 SOUR @SEP5998@
+1 SOUR @SEP5999@
+0 @I3000@ INDI
+1 NAME Veit /BIRCKER/
+2 GIVN Veit
+2 SURN BIRCKER
+1 SEX M
+1 BIRT
+2 DATE 1645
+2 PLAC See, Tyrol, Autriche
+2 SOUR @SEP3000@
+1 OCCU Maire de Siewiller et maître des grandes œuvres
+2 SOUR @SEP3000@
+1 FAMC @F2946@
+2 STAT challenged
+1 FAMS @F1500@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’arbre d’Éric Pfeiffer situe sa naissance à See dans le Tyrol. Il lui attribue la mairie de Siewiller de 1684 à 1690 et le titre de maître des grandes œuvres. La seconde union avec Agnès Sins reste à vérifier dans les regist
+2 CONC res de Weyer.
+1 SOUR @SEP3000@
+1 SOUR @SEP6000@
+1 SOUR @SEP6001@
+0 @I3001@ INDI
+1 NAME Agnès /SINS/
+2 GIVN Agnès
+2 SURN SINS
+1 SEX F
+1 BIRT
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP3001@
+1 FAMC @F2947@
+2 STAT challenged
+1 FAMS @F1500@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Henri Bircker.
+1 SOUR @SEP3001@
+1 SOUR @SEP6002@
+1 SOUR @SEP6003@
 0 @I3072@ INDI
 1 NAME Albert /LEIDINGER/
 2 GIVN Albert
@@ -14215,6 +16624,153 @@
 1 SOUR @SBG18@
 1 SOUR @SBG21@
 1 SOUR @SBG39@
+0 @I5994@ INDI
+1 NAME Mathias /DROLL/
+2 GIVN Mathias
+2 SURN DROLL
+1 SEX M
+1 OCCU Charpentier
+2 SOUR @SEP5994@
+1 FAMS @F2997@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Anne Eve Droll.
+1 SOUR @SEP5994@
+0 @I5995@ INDI
+1 NAME Marie Catherine /JOST/
+2 GIVN Marie Catherine
+2 SURN JOST
+1 SEX F
+1 BIRT
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP5995@
+1 DEAT
+2 DATE 1723
+2 SOUR @SEP5995@
+1 FAMS @F2997@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Anne Eve Droll.
+1 SOUR @SEP5995@
+0 @I5996@ INDI
+1 NAME Velten /KLEIN/
+2 GIVN Velten
+2 SURN KLEIN
+1 SEX M
+1 BIRT
+2 DATE 1601
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP5996@
+1 DEAT
+2 DATE 1 APR 1695
+2 PLAC Hoerdt, Bas-Rhin, France
+2 SOUR @SEP5996@
+1 FAMS @F2998@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Ce rattachement à Velten Klein, né en 1601 d’après l’arbre d’Éric Pfeiffer, passe par Jean Klein de Munzthal. Les dates anciennes restent à établir par les registres.
+1 SOUR @SEP5996@
+0 @I5997@ INDI
+1 NAME Appolonia /ARLEN/
+2 GIVN Appolonia
+2 SURN ARLEN
+1 SEX F
+1 BIRT
+2 PLAC Saint-Louis-lès-Bitche
+2 SOUR @SEP5997@
+1 DEAT
+2 DATE 12 DEC 1703
+2 PLAC Hoerdt, Bas-Rhin, France
+2 SOUR @SEP5997@
+1 FAMS @F2998@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Jean Klein.
+1 SOUR @SEP5997@
+0 @I5998@ INDI
+1 NAME Jean /METZGER/
+2 GIVN Jean
+2 SURN METZGER
+1 SEX M
+1 FAMS @F2999@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer le cite comme père de Marguerite Metzger.
+1 SOUR @SEP5998@
+0 @I5999@ INDI
+1 NAME Anne Madeleine /BÉCANNE/
+2 GIVN Anne Madeleine
+2 SURN BÉCANNE
+1 SEX F
+1 FAMS @F2999@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Marguerite Metzger.
+1 SOUR @SEP5999@
+0 @I6000@ INDI
+1 NAME Elias /BIRCKER/
+2 GIVN Elias
+2 SURN BIRCKER
+1 SEX M
+1 BIRT
+2 DATE ABT 1620
+2 PLAC Landeck, Tyrol, Autriche
+2 SOUR @SEP6000@
+1 DEAT
+2 DATE 24 FEB 1684
+2 PLAC Landeck, Tyrol, Autriche
+2 SOUR @SEP6000@
+1 FAMS @F2946@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer attribue à Elias et Marie Zelf deux fils, Mathias et Veit. Leur naissance est située la même année à deux endroits du Tyrol. La parenté et les dates demandent vérification.
+1 SOUR @SEP6000@
+0 @I6001@ INDI
+1 NAME Marie /ZELF/
+2 GIVN Marie
+2 SURN ZELF
+1 SEX F
+1 BIRT
+2 DATE ABT 1620
+2 PLAC Landeck, Tyrol, Autriche
+2 SOUR @SEP6001@
+1 DEAT
+2 DATE 1 APR 1664
+2 PLAC Landeck, Tyrol, Autriche
+2 SOUR @SEP6001@
+1 FAMS @F2946@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Veit Bircker.
+1 SOUR @SEP6001@
+0 @I6002@ INDI
+1 NAME Georges /SINS/
+2 GIVN Georges
+2 SURN SINS
+1 SEX M
+1 BIRT
+2 DATE ABT 1625
+2 PLAC Weiler im Allgäu, Bavière, Allemagne
+2 SOUR @SEP6002@
+1 FAMS @F2947@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé familial rattache les deux sœurs Marie Anne Élisabeth et Agnès à ce couple bavarois. Elles auraient épousé deux Bircker.
+1 SOUR @SEP6002@
+0 @I6003@ INDI
+1 NAME Marie /GEYER/
+2 GIVN Marie
+2 SURN GEYER
+1 SEX F
+1 BIRT
+2 DATE ABT 1630
+2 PLAC Weiler im Allgäu, Bavière, Allemagne
+2 SOUR @SEP6003@
+1 FAMS @F2947@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Éric Pfeiffer la cite comme mère de Agnès Sins.
+1 SOUR @SEP6003@
 0 @I7200@ INDI
 1 NAME Thibault /FRICHE/
 2 GIVN Thibault
@@ -17002,15 +19558,14 @@
 1 BIRT
 2 DATE 3 OCT 1874
 2 PLAC Stiring-Wendel
+2 SOUR @SLF1@
+2 SOUR @SLY27@
 2 SOUR @SMV22@
-2 SOUR @SMV1@
-2 SOUR @SMV20@
 1 FAMC @F24@
-2 STAT challenged
-1 NOTE Aînée de Jacques et de Jean selon le relevé de Stiring-Wendel.
+1 NOTE Inscrite sous le prénom Maria, née à quatre heures du matin et déclarée à neuf heures par Peter Leidinger, ouvrier aux forges. Sa mère est Margaretha Schmitt.
+1 SOUR @SLF1@
+1 SOUR @SLY27@
 1 SOUR @SMV22@
-1 SOUR @SMV1@
-1 SOUR @SMV20@
 0 @I960016@ INDI
 1 NAME Jacques /LEIDINGER/
 2 GIVN Jacques
@@ -17019,21 +19574,20 @@
 1 BIRT
 2 DATE 5 NOV 1876
 2 PLAC Stiring-Wendel
+2 SOUR @SLF2@
+2 SOUR @SLY23@
 2 SOUR @SMV23@
-2 SOUR @SMV1@
-2 SOUR @SMV20@
 1 DEAT
 2 DATE 16 AUG 1963
 2 PLAC Moyeuvre-Grande
+2 SOUR @SLF2@
+2 SOUR @SLY23@
 2 SOUR @SMV23@
-2 SOUR @SMV1@
-2 SOUR @SMV20@
 1 FAMC @F24@
-2 STAT challenged
-1 NOTE Sa mère Marguerite est déjà domiciliée à Moyeuvre-Grande en 1904.
+1 NOTE Le père déclare la naissance de Jacob, à une heure du matin. Le lieu et la date de son décès figurent en marge. Sa mère vit déjà à Moyeuvre-Grande en 1904.
+1 SOUR @SLF2@
+1 SOUR @SLY23@
 1 SOUR @SMV23@
-1 SOUR @SMV1@
-1 SOUR @SMV20@
 0 @I960017@ INDI
 1 NAME Jean /HOFFMANN/
 2 GIVN Jean
@@ -17042,10 +19596,19 @@
 1 BIRT
 2 DATE 18 APR 1850
 2 PLAC Auersmacher, Sarre, Allemagne
+2 SOUR @SLF3@
+2 SOUR @SLF4@
+2 SOUR @SMV20@
+2 SOUR @SMV21@
+1 OCCU Domestique
+2 SOUR @SLF3@
+2 SOUR @SLF4@
 2 SOUR @SMV20@
 2 SOUR @SMV21@
 1 FAMS @F960007@
-1 NOTE Second époux de Marguerite Schmitt selon la généalogie de Mickael Vogt.
+1 NOTE Johann Hoffmann habite Stiring-Wendel lorsqu’il y épouse Marguerite Schmitt, veuve de Pierre Leidinger. Le mariage le dit Dienstknecht.
+1 SOUR @SLF3@
+1 SOUR @SLF4@
 1 SOUR @SMV20@
 1 SOUR @SMV21@
 0 @I960018@ INDI
@@ -17113,15 +19676,14 @@
 1 BIRT
 2 DATE 5 JAN 1854
 2 PLAC Falck
-2 SOUR @SMV24@
-2 SOUR @SMV28@
+2 SOUR @SLF6@
 2 SOUR @SGA2@
+2 SOUR @SMV28@
 1 FAMC @F48@
-2 STAT challenged
-1 NOTE La date de naissance donnée par le relevé précède de dix-sept jours la mort de Marguerite Gaudron.
-1 SOUR @SMV24@
-1 SOUR @SMV28@
+1 NOTE Née à huit heures du matin à Falck. Le registre de 1854 donne sa naissance sous le n° 1 et le décès de sa mère sous le n° 3.
+1 SOUR @SLF6@
 1 SOUR @SGA2@
+1 SOUR @SMV28@
 0 @I960021@ INDI
 1 NAME Catherine /DECKER/
 2 GIVN Catherine
@@ -17130,12 +19692,17 @@
 1 BIRT
 2 DATE 25 DEC 1818
 2 PLAC Falck
+2 SOUR @SLF8@
+2 SOUR @SLF7@
+2 SOUR @SLF10@
 2 SOUR @SMV29@
-2 SOUR @SMV24@
+1 FAMC @F960040@
 1 FAMS @F960008@
-1 NOTE Seconde épouse de Pierre Leidinger selon le relevé de Falck.
+1 NOTE Le mariage du 12 mai 1856 nomme Jean Decker et Élisabeth Gaudron comme ses parents. En 1883, l’acte de décès de Pierre Leidinger la nomme comme épouse.
+1 SOUR @SLF8@
+1 SOUR @SLF7@
+1 SOUR @SLF10@
 1 SOUR @SMV29@
-1 SOUR @SMV24@
 0 @I960022@ INDI
 1 NAME Catherine /LEIDINGER/
 2 GIVN Catherine
@@ -18761,6 +21328,28 @@
 1 NOTE Inscription du 6 octobre 1939 à Dieuze. Le prénom, la commune et l’âge concordent avec la plus jeune des sept personnes citées ensemble dans le train n° 55.
 1 SOUR @SCF2@
 1 SOUR @SCF29@
+0 @I960160@ INDI
+1 NAME Jean /DECKER/
+2 GIVN Jean
+2 SURN DECKER
+1 SEX M
+1 OCCU Tisserand
+2 SOUR @SLF8@
+1 FAMS @F960040@
+1 NOTE Il habite Falck lorsque sa fille Catherine épouse le charpentier Pierre Leidinger.
+1 SOUR @SLF8@
+0 @I960161@ INDI
+1 NAME Élisabeth /GAUDRON/
+2 GIVN Élisabeth
+2 SURN GAUDRON
+1 SEX F
+1 DEAT
+2 DATE 30 OCT 1837
+2 PLAC Falck
+2 SOUR @SLF8@
+1 FAMS @F960040@
+1 NOTE Le mariage de sa fille Catherine en 1856 indique sa date de décès. Aucun lien avec Marguerite Gaudron, la première épouse de Pierre, n’est établi.
+1 SOUR @SLF8@
 0 @I970001@ INDI
 1 NAME Henri Jean Joseph /DEFESCHE/
 2 GIVN Henri Jean Joseph
@@ -22250,8 +24839,12 @@
 1 MARR
 2 DATE 7 JAN 1886
 2 PLAC Stiring-Wendel
+2 SOUR @SLF3@
+2 SOUR @SLF4@
 2 SOUR @SMV20@
 2 SOUR @SMV21@
+1 SOUR @SLF3@
+1 SOUR @SLF4@
 1 SOUR @SMV20@
 1 SOUR @SMV21@
 0 @F960008@ FAM
@@ -22263,8 +24856,12 @@
 1 MARR
 2 DATE 12 MAY 1856
 2 PLAC Falck
+2 SOUR @SLF7@
+2 SOUR @SLF8@
 2 SOUR @SMV24@
 2 SOUR @SMV29@
+1 SOUR @SLF7@
+1 SOUR @SLF8@
 1 SOUR @SMV24@
 1 SOUR @SMV29@
 0 @F960009@ FAM
@@ -22479,6 +25076,11 @@
 2 SOUR @SCF61@
 1 SOUR @SCF60@
 1 SOUR @SCF61@
+0 @F960040@ FAM
+1 HUSB @I960160@
+1 WIFE @I960161@
+1 CHIL @I960021@
+1 SOUR @SLF8@
 0 @F970001@ FAM
 1 HUSB @I970001@
 1 WIFE @I960019@
@@ -23076,6 +25678,13 @@
 1 SOUR @SKP4@
 1 SOUR @SKP5@
 1 SOUR @SKP1@
+1 SOUR @SESC1@
+1 SOUR @SESC2@
+1 SOUR @SESC3@
+1 SOUR @SSIE26@
+1 SOUR @SEP23@
+1 SOUR @SEP46@
+1 SOUR @SEP47@
 1 SOUR @SKP3@
 0 @F12@ FAM
 1 HUSB @I24@
@@ -23099,14 +25708,16 @@
 1 SOUR @SFI18@
 1 SOUR @SFI19@
 1 SOUR @SFI20@
+1 SOUR @SLY23@
+1 SOUR @SLY52@
+1 SOUR @SLF12@
+1 SOUR @SLF13@
 1 SOUR @SLY26@
 1 SOUR @SMV1@
 1 SOUR @SMV20@
-1 SOUR @SLY23@
 1 SOUR @SLY84@
 1 SOUR @SLY24@
 1 SOUR @SLY25@
-1 SOUR @SLY52@
 1 SOUR @SFI18@
 1 SOUR @SFI19@
 1 SOUR @SFI20@
@@ -23115,6 +25726,7 @@
 1 SOUR @SJO9@
 1 SOUR @SJO10@
 1 SOUR @SJO11@
+1 SOUR @SLF11@
 1 SOUR @SMV2@
 1 SOUR @SMV3@
 1 SOUR @SMV4@
@@ -23323,13 +25935,31 @@
 1 HUSB @I46@
 1 WIFE @I47@
 1 CHIL @I23@
-1 SOUR @SSIE1@
+1 MARR
+2 DATE 14 NOV 1871
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SESC1@
+2 SOUR @SESC2@
+2 SOUR @SESC3@
+2 NOTE Le certificat délivré à Siewiller le 8 novembre est conservé dans le registre d’Eschwiller.
+1 SOUR @SESC1@
 1 SOUR @SSIE2@
-1 SOUR @SSIE3@
 1 SOUR @SKP1@
+1 SOUR @SSIE23@
+1 SOUR @SSIE24@
+1 SOUR @SSIE25@
+1 SOUR @SBR14@
+1 SOUR @SEP46@
+1 SOUR @SEP92@
+1 SOUR @SEP93@
+1 SOUR @SSIE1@
+1 SOUR @SSIE3@
 1 SOUR @SSIE5@
 1 SOUR @SSIE6@
-1 SOUR @SBR14@
+1 SOUR @SGEO67134@
+1 SOUR @SEP47@
+1 SOUR @SEP94@
+1 SOUR @SEP95@
 0 @F24@ FAM
 1 HUSB @I48@
 1 WIFE @I49@
@@ -23341,18 +25971,22 @@
 2 PLAC Stiring-Wendel
 2 SOUR @SLY27@
 2 SOUR @SLY28@
+1 SOUR @SLF1@
+1 SOUR @SLF2@
+1 SOUR @SLY26@
+1 SOUR @SLY53@
+1 SOUR @SLF3@
 1 SOUR @SLY29@
 1 SOUR @SLY27@
 1 SOUR @SLY28@
-1 SOUR @SLY26@
-1 SOUR @SLY53@
 1 SOUR @SLY54@
 1 SOUR @SLY23@
+1 SOUR @SSC9@
+1 SOUR @SLF4@
 1 SOUR @SMV20@
 1 SOUR @SMV21@
 1 SOUR @SMV22@
 1 SOUR @SMV23@
-1 SOUR @SSC9@
 1 SOUR @SSC23@
 1 SOUR @SSC24@
 1 SOUR @SVSO2@
@@ -23651,19 +26285,43 @@
 2 DATE 1 FEB 1837
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SSIE3@
-2 NOTE Le mariage est établi. Le fils de ces époux reste à identifier avec le tailleur de pierre de 1872.
-1 NOTE Le fils Nicolas né en 1839 reste à identifier avec le père d’Anne Catherine en 1872.
+2 NOTE Le mariage de Nicolas et Marguerite à Eschwiller en 1871 confirme ses deux parents.
+1 NOTE Le mariage de Nicolas et Marguerite à Eschwiller confirme le nom des parents du tailleur de pierre.
 1 SOUR @SVEC1@
-1 SOUR @SSIE3@
-1 SOUR @SSIE7@
+1 SOUR @SESC1@
 1 SOUR @SSIE2@
+1 SOUR @SSIE3@
+1 SOUR @SEP92@
+1 SOUR @SEP184@
+1 SOUR @SEP185@
+1 SOUR @SSIE7@
 1 SOUR @SSIE1@
 1 SOUR @SKP1@
 1 SOUR @SSIE8@
+1 SOUR @SEP93@
 1 SOUR @SSIE14@
 1 SOUR @SSIE10@
 1 SOUR @SSIE11@
 1 SOUR @SSIE9@
+0 @F47@ FAM
+1 HUSB @I94@
+1 WIFE @I95@
+1 CHIL @I47@
+1 MARR
+2 DATE 4 JAN 1846
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP94@
+2 SOUR @SEP95@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SESC1@
+1 SOUR @SSIE24@
+1 SOUR @SEP94@
+1 SOUR @SEP188@
+1 SOUR @SEP189@
+1 SOUR @SGEO67136@
+1 SOUR @SEP95@
+1 SOUR @SEP190@
+1 SOUR @SEP191@
 0 @F48@ FAM
 1 HUSB @I96@
 1 WIFE @I97@
@@ -23676,18 +26334,22 @@
 2 PLAC Falck
 2 SOUR @SLY30@
 2 SOUR @SLY31@
+1 SOUR @SLY32@
+1 SOUR @SLY30@
+1 SOUR @SGA2@
+1 SOUR @SLF7@
+1 SOUR @SLF8@
+1 SOUR @SLF10@
 1 SOUR @SBEX4@
 1 SOUR @SMV24@
 1 SOUR @SMV29@
 1 SOUR @SMV25@
-1 SOUR @SLY32@
-1 SOUR @SLY30@
 1 SOUR @SLY31@
 1 SOUR @SLY29@
 1 SOUR @SLY27@
 1 SOUR @SLY36@
 1 SOUR @SGA1@
-1 SOUR @SGA2@
+1 SOUR @SLF6@
 1 SOUR @SLY53@
 0 @F49@ FAM
 1 HUSB @I98@
@@ -23714,9 +26376,11 @@
 1 SOUR @SLY27@
 1 SOUR @SSC6@
 1 SOUR @SSC8@
-1 SOUR @SMV34@
 1 SOUR @SSC14@
 1 SOUR @SSC15@
+1 SOUR @SLF3@
+1 SOUR @SLF5@
+1 SOUR @SMV34@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
@@ -24062,10 +26726,35 @@
 1 HUSB @I184@
 1 WIFE @I185@
 1 CHIL @I92@
+1 MARR
+2 DATE 7 SEP 1801
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP184@
+2 SOUR @SEP185@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SVEC34@
+1 SOUR @SVEC35@
+1 SOUR @SVEC14@
+1 SOUR @SVEC13@
+1 SOUR @SVEC15@
+1 SOUR @SVEC5@
+1 SOUR @SVEC6@
+1 SOUR @SVEC7@
+1 SOUR @SVEC8@
+1 SOUR @SVEC9@
+1 SOUR @SVEC10@
+1 SOUR @SVEC11@
+1 SOUR @SVEC12@
+1 SOUR @SEP184@
+1 SOUR @SEP368@
+1 SOUR @SEP369@
 1 SOUR @SVEC1@
 1 SOUR @SVEC2@
 1 SOUR @SVEC3@
 1 SOUR @SSIE3@
+1 SOUR @SEP185@
+1 SOUR @SEP370@
+1 SOUR @SEP371@
 1 SOUR @SVEC4@
 1 SOUR @SSIE7@
 0 @F93@ FAM
@@ -24089,10 +26778,45 @@
 1 SOUR @SSIE10@
 1 SOUR @SSIE3@
 1 SOUR @SSIE19@
+1 SOUR @SEP187@
+1 SOUR @SEP374@
+1 SOUR @SEP375@
 1 SOUR @SSIE20@
 1 SOUR @SSIE21@
 1 SOUR @SSIE17@
 1 SOUR @SSIE18@
+0 @F94@ FAM
+1 HUSB @I188@
+1 WIFE @I189@
+1 CHIL @I94@
+1 MARR
+2 DATE 10 JAN 1813
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP188@
+2 SOUR @SEP189@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP188@
+1 SOUR @SEP376@
+1 SOUR @SEP377@
+1 SOUR @SEP189@
+1 SOUR @SEP378@
+1 SOUR @SEP379@
+0 @F95@ FAM
+1 HUSB @I190@
+1 WIFE @I191@
+1 CHIL @I95@
+1 MARR
+2 DATE 21 APR 1812
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEP190@
+2 SOUR @SEP191@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP190@
+1 SOUR @SEP380@
+1 SOUR @SEP381@
+1 SOUR @SEP191@
+1 SOUR @SEP382@
+1 SOUR @SEP383@
 0 @F96@ FAM
 1 HUSB @I192@
 1 WIFE @I193@
@@ -24103,6 +26827,8 @@
 2 DATE 26 FEB 1818
 2 PLAC Falck
 2 SOUR @SLY34@
+1 SOUR @SLF9@
+1 SOUR @SLF7@
 1 SOUR @STE17@
 1 SOUR @STE16@
 1 SOUR @STE12@
@@ -24116,16 +26842,17 @@
 1 SOUR @STE14@
 1 SOUR @SLY30@
 1 SOUR @SLY37@
+1 SOUR @SLF10@
 1 SOUR @SMV33@
 0 @F97@ FAM
 1 HUSB @I194@
 1 WIFE @I195@
 1 CHIL @I97@
 1 SOUR @SGA1@
+1 SOUR @SLY31@
 1 SOUR @SGA2@
 1 SOUR @SMV25@
 1 SOUR @SLY30@
-1 SOUR @SLY31@
 0 @F98@ FAM
 1 HUSB @I196@
 1 WIFE @I197@
@@ -24635,6 +27362,54 @@
 1 SOUR @SBG40@
 1 SOUR @SBG2@
 1 SOUR @SBG4@
+0 @F184@ FAM
+1 HUSB @I368@
+1 WIFE @I369@
+1 CHIL @I184@
+1 MARR
+2 DATE 28 JUL 1778
+2 PLAC Veckersviller
+2 SOUR @SVEC15@
+2 NOTE Dispense du 10 juillet pour une double consanguinité au troisième degré. Fiançailles le 27 juillet.
+1 SOUR @SVEC19@
+1 SOUR @SVEC15@
+1 SOUR @SVEC14@
+1 SOUR @SVEC16@
+1 SOUR @SVEC13@
+1 SOUR @SEP368@
+1 SOUR @SEP736@
+1 SOUR @SEP737@
+1 SOUR @SVEC31@
+1 SOUR @SVEC32@
+1 SOUR @SVEC33@
+1 SOUR @SVEC36@
+1 SOUR @SVEC18@
+1 SOUR @SVEC20@
+1 SOUR @SVEC21@
+1 SOUR @SEP369@
+1 SOUR @SEP738@
+1 SOUR @SEP739@
+0 @F185@ FAM
+1 HUSB @I370@
+1 WIFE @I371@
+1 CHIL @I185@
+1 MARR
+2 DATE 8 JAN 1771
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SEP370@
+2 SOUR @SEP371@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP370@
+1 SOUR @SEP740@
+1 SOUR @SEP741@
+1 SOUR @SMIT4@
+1 SOUR @SMIT5@
+1 SOUR @SMIT6@
+1 SOUR @SMIT7@
+1 SOUR @SMIT1@
+1 SOUR @SEP371@
+1 SOUR @SEP742@
+1 SOUR @SEP743@
 0 @F186@ FAM
 1 HUSB @I372@
 1 WIFE @I373@
@@ -24656,10 +27431,66 @@
 1 WIFE @I375@
 1 CHIL @I960088@
 1 CHIL @I187@
+1 MARR
+2 DATE 12 NOV 1778
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP374@
+2 SOUR @SEP375@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP374@
+1 SOUR @SEP748@
+1 SOUR @SEP749@
 1 SOUR @SSIE20@
 1 SOUR @SSIE21@
 1 SOUR @SSIE11@
+1 SOUR @SEP375@
+1 SOUR @SEP750@
+1 SOUR @SEP751@
 1 SOUR @SSIE22@
+0 @F188@ FAM
+1 HUSB @I376@
+1 WIFE @I377@
+1 CHIL @I188@
+1 SOUR @SEP376@
+1 SOUR @SEP377@
+1 SOUR @SEP754@
+1 SOUR @SEP755@
+0 @F189@ FAM
+1 HUSB @I378@
+1 WIFE @I379@
+1 CHIL @I189@
+1 SOUR @SEP378@
+1 SOUR @SEP756@
+1 SOUR @SEP757@
+1 SOUR @SEP379@
+1 SOUR @SEP758@
+1 SOUR @SEP759@
+0 @F190@ FAM
+1 HUSB @I380@
+1 WIFE @I381@
+1 CHIL @I190@
+1 SOUR @SEP380@
+1 SOUR @SEP760@
+1 SOUR @SEP761@
+1 SOUR @SEP381@
+1 SOUR @SEP762@
+1 SOUR @SEP763@
+0 @F191@ FAM
+1 HUSB @I382@
+1 WIFE @I383@
+1 CHIL @I191@
+1 MARR
+2 DATE 1774
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP382@
+2 SOUR @SEP383@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP382@
+1 SOUR @SEP764@
+1 SOUR @SEP765@
+1 SOUR @SEP383@
+1 SOUR @SEP766@
+1 SOUR @SEP767@
 0 @F192@ FAM
 1 HUSB @I384@
 1 WIFE @I385@
@@ -24687,6 +27518,11 @@
 1 SOUR @STE17@
 1 SOUR @STE12@
 1 SOUR @STE14@
+0 @F193@ FAM
+1 HUSB @I386@
+1 WIFE @I387@
+1 CHIL @I193@
+1 SOUR @SLF9@
 0 @F196@ FAM
 1 HUSB @I392@
 1 WIFE @I393@
@@ -25356,6 +28192,81 @@
 1 SOUR @SBG12@
 1 SOUR @SBG30@
 1 SOUR @SBG31@
+0 @F368@ FAM
+1 HUSB @I736@
+1 WIFE @I737@
+1 CHIL @I368@
+1 MARR
+2 DATE 23 APR 1736
+2 PLAC Schalbach
+2 SOUR @SEP736@
+2 SOUR @SEP737@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SVEC15@
+1 SOUR @SVEC17@
+1 SOUR @SVEC19@
+1 SOUR @SVEC23@
+1 SOUR @SEP736@
+1 SOUR @SEP1472@
+1 SOUR @SEP1473@
+1 SOUR @SEP737@
+1 SOUR @SEP1474@
+1 SOUR @SEP1475@
+0 @F369@ FAM
+1 HUSB @I738@
+1 WIFE @I739@
+1 CHIL @I369@
+1 MARR
+2 DATE 20 JAN 1750
+2 PLAC Veckersviller
+2 SOUR @SVEC20@
+2 SOUR @SVEC21@
+2 NOTE Bans à Veckersviller et Hilbesheim. L’époux est soldat du duché de Lorraine.
+1 SOUR @SVEC20@
+1 SOUR @SVEC21@
+1 SOUR @SVEC15@
+1 SOUR @SVEC18@
+1 SOUR @SVEC24@
+1 SOUR @SEP738@
+1 SOUR @SEP1476@
+1 SOUR @SEP1477@
+1 SOUR @SVEC22@
+1 SOUR @SVEC25@
+1 SOUR @SEP739@
+1 SOUR @SEP1478@
+1 SOUR @SEP1479@
+0 @F370@ FAM
+1 HUSB @I740@
+1 WIFE @I741@
+1 CHIL @I370@
+1 MARR
+2 DATE 20 JUN 1741
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP740@
+2 SOUR @SEP741@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP740@
+1 SOUR @SEP1480@
+1 SOUR @SEP1481@
+1 SOUR @SEP741@
+1 SOUR @SEP1482@
+1 SOUR @SEP1483@
+0 @F371@ FAM
+1 HUSB @I742@
+1 WIFE @I743@
+1 CHIL @I371@
+1 MARR
+2 DATE BEF 14 APR 1730
+2 SOUR @SMIT4@
+2 SOUR @SMIT5@
+2 NOTE Le curé donne les deux époux pour parents légitimes de Jean Henri né le 14 avril. Le lieu de leur mariage reste à déterminer.
+1 SOUR @SMIT2@
+1 SOUR @SMIT3@
+1 SOUR @SMIT1@
+1 SOUR @SEP742@
+1 SOUR @SEP1484@
+1 SOUR @SEP1485@
+1 SOUR @SEP743@
 0 @F372@ FAM
 1 HUSB @I744@
 1 WIFE @I745@
@@ -25366,6 +28277,100 @@
 1 SOUR @SPET11@
 1 SOUR @SPET12@
 1 SOUR @SPET13@
+0 @F374@ FAM
+1 HUSB @I748@
+1 WIFE @I749@
+1 CHIL @I374@
+1 MARR
+2 DATE 25 JAN 1746
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP748@
+2 SOUR @SEP749@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP748@
+1 SOUR @SEP1496@
+1 SOUR @SEP1497@
+1 SOUR @SEP749@
+1 SOUR @SEP1498@
+1 SOUR @SEP1499@
+0 @F375@ FAM
+1 HUSB @I750@
+1 WIFE @I751@
+1 CHIL @I375@
+1 MARR
+2 DATE 4 JUL 1741
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP750@
+2 SOUR @SEP751@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP750@
+1 SOUR @SEP1500@
+1 SOUR @SEP1501@
+1 SOUR @SEP751@
+1 SOUR @SEP1502@
+1 SOUR @SEP1503@
+0 @F377@ FAM
+1 HUSB @I754@
+1 WIFE @I755@
+1 CHIL @I377@
+1 SOUR @SEP754@
+1 SOUR @SEP755@
+0 @F378@ FAM
+1 HUSB @I756@
+1 WIFE @I757@
+1 CHIL @I378@
+1 SOUR @SEP756@
+1 SOUR @SEP757@
+0 @F379@ FAM
+1 HUSB @I758@
+1 WIFE @I759@
+1 CHIL @I379@
+1 SOUR @SEP758@
+1 SOUR @SEP759@
+0 @F380@ FAM
+1 HUSB @I760@
+1 WIFE @I761@
+1 CHIL @I380@
+1 SOUR @SEP760@
+1 SOUR @SEP1520@
+1 SOUR @SEP1521@
+1 SOUR @SEP761@
+1 SOUR @SEP1522@
+1 SOUR @SEP1523@
+0 @F381@ FAM
+1 HUSB @I762@
+1 WIFE @I763@
+1 CHIL @I381@
+1 SOUR @SEP762@
+1 SOUR @SEP1524@
+1 SOUR @SEP1525@
+1 SOUR @SEP763@
+1 SOUR @SEP1526@
+1 SOUR @SEP1527@
+0 @F382@ FAM
+1 HUSB @I764@
+1 WIFE @I765@
+1 CHIL @I382@
+1 SOUR @SEP764@
+1 SOUR @SEP765@
+1 SOUR @SEP1530@
+1 SOUR @SEP1531@
+0 @F383@ FAM
+1 HUSB @I766@
+1 WIFE @I767@
+1 CHIL @I383@
+1 MARR
+2 DATE 26 SEP 1734
+2 PLAC Postroff
+2 SOUR @SEP766@
+2 SOUR @SEP767@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP766@
+1 SOUR @SEP1532@
+1 SOUR @SEP1533@
+1 SOUR @SEP767@
+1 SOUR @SEP1534@
+1 SOUR @SEP1535@
 0 @F384@ FAM
 1 HUSB @I768@
 1 WIFE @I769@
@@ -26001,6 +29006,206 @@
 1 SOUR @SBG28@
 1 SOUR @SBG29@
 1 SOUR @SE@
+0 @F736@ FAM
+1 HUSB @I1472@
+1 WIFE @I1473@
+1 CHIL @I736@
+1 MARR
+2 DATE 1 APR 1704
+2 PLAC Veckersviller
+2 SOUR @SEP1472@
+2 SOUR @SEP1473@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP1472@
+1 SOUR @SEP2944@
+1 SOUR @SEP2945@
+1 SOUR @SEP1473@
+1 SOUR @SEP2946@
+1 SOUR @SEP2947@
+0 @F737@ FAM
+1 HUSB @I1474@
+1 WIFE @I1475@
+1 CHIL @I737@
+1 MARR
+2 DATE 16 NOV 1700
+2 PLAC Schalbach
+2 SOUR @SEP1474@
+2 SOUR @SEP1475@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP1474@
+1 SOUR @SEP2948@
+1 SOUR @SEP2949@
+1 SOUR @SEP1475@
+1 SOUR @SEP2950@
+1 SOUR @SEP2951@
+0 @F738@ FAM
+1 HUSB @I1476@
+1 WIFE @I1477@
+1 CHIL @I738@
+1 MARR
+2 DATE 1 MAR 1707
+2 PLAC Veckersviller
+2 SOUR @SEP1476@
+2 SOUR @SEP1477@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP2950@
+1 SOUR @SEP2951@
+1 SOUR @SVEC20@
+1 SOUR @SVEC29@
+1 SOUR @SEP1476@
+1 SOUR @SVEC30@
+1 SOUR @SEP1477@
+1 SOUR @SEP2954@
+1 SOUR @SEP2955@
+0 @F739@ FAM
+1 HUSB @I1478@
+1 WIFE @I1479@
+1 CHIL @I739@
+1 MARR
+2 DATE 14 APR 1711
+2 PLAC Veckersviller
+2 SOUR @SEP1478@
+2 SOUR @SEP1479@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SVEC20@
+1 SOUR @SVEC21@
+1 SOUR @SVEC25@
+1 SOUR @SVEC26@
+1 SOUR @SVEC27@
+1 SOUR @SEP1478@
+1 SOUR @SEP2956@
+1 SOUR @SEP2957@
+1 SOUR @SEP2944@
+1 SOUR @SEP2945@
+1 SOUR @SVEC28@
+1 SOUR @SEP1479@
+0 @F740@ FAM
+1 HUSB @I1480@
+1 WIFE @I1481@
+1 CHIL @I740@
+1 MARR
+2 DATE 4 JAN 1711
+2 PLAC Baerendorf, Bas-Rhin, France
+2 SOUR @SEP1480@
+2 SOUR @SEP1481@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP1480@
+1 SOUR @SEP1481@
+1 SOUR @SEP2962@
+1 SOUR @SEP2963@
+0 @F741@ FAM
+1 HUSB @I1482@
+1 WIFE @I1483@
+1 CHIL @I741@
+1 MARR
+2 DATE ABT 1716
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP1482@
+2 SOUR @SEP1483@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP1482@
+1 SOUR @SEP2964@
+1 SOUR @SEP2965@
+1 SOUR @SEP1483@
+1 SOUR @SEP2966@
+1 SOUR @SEP2967@
+0 @F742@ FAM
+1 HUSB @I1484@
+1 WIFE @I1485@
+1 CHIL @I742@
+1 SOUR @SEP1484@
+1 SOUR @SEP2968@
+1 SOUR @SEP2969@
+1 SOUR @SEP1485@
+0 @F748@ FAM
+1 HUSB @I1496@
+1 WIFE @I1497@
+1 CHIL @I748@
+1 MARR
+2 DATE 13 JUL 1717
+2 PLAC Baerendorf, Bas-Rhin, France
+2 SOUR @SEP1496@
+2 SOUR @SEP1497@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP1496@
+1 SOUR @SEP1497@
+0 @F749@ FAM
+1 HUSB @I1498@
+1 WIFE @I1499@
+1 CHIL @I749@
+1 MARR
+2 DATE BEF 1717
+2 SOUR @SEP1498@
+2 SOUR @SEP1499@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP1498@
+1 SOUR @SEP2996@
+1 SOUR @SEP2997@
+1 SOUR @SEP1499@
+1 SOUR @SEP2998@
+1 SOUR @SEP2999@
+0 @F750@ FAM
+1 HUSB @I1500@
+1 WIFE @I1501@
+1 CHIL @I750@
+1 SOUR @SEP1500@
+1 SOUR @SEP3000@
+1 SOUR @SEP3001@
+1 SOUR @SEP1501@
+0 @F751@ FAM
+1 HUSB @I1502@
+1 WIFE @I1503@
+1 CHIL @I751@
+1 SOUR @SEP1502@
+1 SOUR @SEP1503@
+0 @F760@ FAM
+1 HUSB @I1520@
+1 WIFE @I1521@
+1 CHIL @I760@
+1 SOUR @SEP1520@
+1 SOUR @SEP1521@
+0 @F761@ FAM
+1 HUSB @I1522@
+1 WIFE @I1523@
+1 CHIL @I761@
+1 SOUR @SEP1522@
+1 SOUR @SEP1523@
+0 @F762@ FAM
+1 HUSB @I1524@
+1 WIFE @I1525@
+1 CHIL @I762@
+1 SOUR @SEP1524@
+1 SOUR @SEP1525@
+0 @F763@ FAM
+1 HUSB @I1526@
+1 WIFE @I1527@
+1 CHIL @I763@
+1 SOUR @SEP1526@
+1 SOUR @SEP1527@
+0 @F765@ FAM
+1 HUSB @I1530@
+1 WIFE @I1531@
+1 CHIL @I765@
+1 SOUR @SEP1530@
+1 SOUR @SEP1531@
+0 @F766@ FAM
+1 HUSB @I1532@
+1 WIFE @I1533@
+1 CHIL @I766@
+1 SOUR @SEP1532@
+1 SOUR @SEP1533@
+0 @F767@ FAM
+1 HUSB @I1534@
+1 WIFE @I1535@
+1 CHIL @I767@
+1 MARR
+2 DATE 3 NOV 1711
+2 PLAC Postroff
+2 SOUR @SEP1534@
+2 SOUR @SEP1535@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP1534@
+1 SOUR @SEP1535@
 0 @F768@ FAM
 1 HUSB @I1536@
 1 WIFE @I1537@
@@ -26508,6 +29713,175 @@
 1 SOUR @SBG26@
 1 SOUR @SBG24@
 1 SOUR @SBG27@
+0 @F1472@ FAM
+1 HUSB @I2944@
+1 WIFE @I2945@
+1 CHIL @I1472@
+1 CHIL @I1479@
+1 MARR
+2 DATE 23 JUN 1672
+2 PLAC Phalsbourg
+2 SOUR @SEP2944@
+2 SOUR @SEP2945@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP2944@
+1 SOUR @SEP2945@
+0 @F1473@ FAM
+1 HUSB @I2946@
+1 WIFE @I2947@
+1 CHIL @I1473@
+1 MARR
+2 DATE 15 NOV 1672
+2 PLAC Veckersviller
+2 SOUR @SEP2946@
+2 SOUR @SEP2947@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP6000@
+1 SOUR @SEP6001@
+1 SOUR @SEP2946@
+1 SOUR @SEP6002@
+1 SOUR @SEP6003@
+1 SOUR @SEP2947@
+0 @F1474@ FAM
+1 HUSB @I2948@
+1 WIFE @I2949@
+1 CHIL @I1474@
+1 MARR
+2 DATE ABT 1674
+2 PLAC Schalbach
+2 SOUR @SEP2948@
+2 SOUR @SEP2949@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP2948@
+1 SOUR @SEP2949@
+0 @F1475@ FAM
+1 HUSB @I2950@
+1 WIFE @I2951@
+1 CHIL @I1475@
+1 CHIL @I1476@
+1 CHIL @I2964@
+1 MARR
+2 DATE ABT 1664
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP2950@
+2 SOUR @SEP2951@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP2950@
+1 SOUR @SEP2951@
+0 @F1477@ FAM
+1 HUSB @I2954@
+1 WIFE @I2955@
+1 CHIL @I1477@
+1 MARR
+2 DATE 28 JAN 1687
+2 PLAC Veckersviller
+2 SOUR @SEP2954@
+2 SOUR @SEP2955@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP2954@
+1 SOUR @SEP2955@
+0 @F1478@ FAM
+1 HUSB @I2956@
+1 WIFE @I2957@
+1 CHIL @I1478@
+1 MARR
+2 DATE 14 OCT 1684
+2 PLAC Veckersviller
+2 SOUR @SEP2956@
+2 SOUR @SEP2957@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP2956@
+1 SOUR @SEP2957@
+0 @F1481@ FAM
+1 HUSB @I2962@
+1 WIFE @I2963@
+1 CHIL @I1481@
+1 SOUR @SEP2962@
+1 SOUR @SEP2963@
+0 @F1482@ FAM
+1 HUSB @I2964@
+1 WIFE @I2965@
+1 CHIL @I1482@
+1 MARR
+2 DATE ABT 1689
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SEP2964@
+2 SOUR @SEP2965@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP2950@
+1 SOUR @SEP2951@
+1 SOUR @SEP2964@
+1 SOUR @SEP2965@
+0 @F1483@ FAM
+1 HUSB @I2966@
+1 WIFE @I2967@
+1 CHIL @I1483@
+1 MARR
+2 DATE 1678
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP2966@
+2 SOUR @SEP2967@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP2966@
+1 SOUR @SEP2967@
+0 @F1484@ FAM
+1 HUSB @I2968@
+1 WIFE @I2969@
+1 CHIL @I1484@
+1 MARR
+2 DATE BEF 1667
+2 PLAC Fénétrange
+2 SOUR @SEP2968@
+2 SOUR @SEP2969@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP2968@
+1 SOUR @SEP2969@
+0 @F1498@ FAM
+1 HUSB @I2996@
+1 WIFE @I2997@
+1 CHIL @I1498@
+1 MARR
+2 DATE 19 AUG 1686
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP2996@
+2 SOUR @SEP2997@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP2996@
+1 SOUR @SEP2997@
+1 SOUR @SEP5994@
+1 SOUR @SEP5995@
+0 @F1499@ FAM
+1 HUSB @I2998@
+1 WIFE @I2999@
+1 CHIL @I1499@
+1 MARR
+2 DATE 5 APR 1658
+2 PLAC Bistroff
+2 SOUR @SEP2998@
+2 SOUR @SEP2999@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP2998@
+1 SOUR @SEP5996@
+1 SOUR @SEP5997@
+1 SOUR @SEP2999@
+1 SOUR @SEP5998@
+1 SOUR @SEP5999@
+0 @F1500@ FAM
+1 HUSB @I3000@
+1 WIFE @I3001@
+1 CHIL @I1500@
+1 MARR
+2 DATE ABT 1683
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP3000@
+2 SOUR @SEP3001@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP3000@
+1 SOUR @SEP6000@
+1 SOUR @SEP6001@
+1 SOUR @SEP3001@
+1 SOUR @SEP6002@
+1 SOUR @SEP6003@
 0 @F1536@ FAM
 1 HUSB @I3072@
 1 WIFE @I3073@
@@ -26813,6 +30187,56 @@
 1 SOUR @SBG18@
 1 SOUR @SBG21@
 1 SOUR @SBG39@
+0 @F2946@ FAM
+1 HUSB @I6000@
+1 WIFE @I6001@
+1 CHIL @I2946@
+1 CHIL @I3000@
+1 MARR
+2 DATE 1 APR 1644
+2 PLAC Landeck, Tyrol, Autriche
+2 SOUR @SEP6000@
+2 SOUR @SEP6001@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP6000@
+1 SOUR @SEP6001@
+0 @F2947@ FAM
+1 HUSB @I6002@
+1 WIFE @I6003@
+1 CHIL @I2947@
+1 CHIL @I3001@
+1 MARR
+2 DATE 6 JUL 1647
+2 PLAC Weiler im Allgäu, Bavière, Allemagne
+2 SOUR @SEP6002@
+2 SOUR @SEP6003@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP6002@
+1 SOUR @SEP6003@
+0 @F2997@ FAM
+1 HUSB @I5994@
+1 WIFE @I5995@
+1 CHIL @I2997@
+1 SOUR @SEP5994@
+1 SOUR @SEP5995@
+0 @F2998@ FAM
+1 HUSB @I5996@
+1 WIFE @I5997@
+1 CHIL @I2998@
+1 MARR
+2 DATE 15 APR 1621
+2 PLAC Saint-Louis-lès-Bitche
+2 SOUR @SEP5996@
+2 SOUR @SEP5997@
+2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEP5996@
+1 SOUR @SEP5997@
+0 @F2999@ FAM
+1 HUSB @I5998@
+1 WIFE @I5999@
+1 CHIL @I2999@
+1 SOUR @SEP5998@
+1 SOUR @SEP5999@
 0 @F3600@ FAM
 1 HUSB @I7200@
 1 WIFE @I7201@
@@ -28578,7 +32002,7 @@
 1 TITL Archives d’Alsace • Siewiller, table des naissances de 1833 à 1842, Nicolas Pfeiffer, ligne 97
 1 NOTE https://archives67.alsace.eu/ark:/78665/2091283/dao/0/3
 0 @SSIE2@ SOUR
-1 TITL Archives d’Alsace • Siewiller, naissance de Nicolas Pfeiffer, 26 octobre 1839, acte n° 22 en haut à droite
+1 TITL Archives d’Alsace • Siewiller, Nicolas Pfeiffer né le 25 octobre 1839, déclaré le 26, acte n° 22 en haut à droite
 1 NOTE https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8
 0 @SSIE3@ SOUR
 1 TITL Archives d’Alsace • Siewiller, mariage de Georges Pfeiffer et Catherine Kling, 1er février 1837, n° 1 à gauche
@@ -30577,7 +34001,7 @@
 1 TITL AD Moselle • Falck, Marguerite Gaudron, naissance du 18 mars 1820, déclaration du 19, n° 7 · 9 NUM /1MIE208/1, vue 193
 1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193
 0 @SGA2@ SOUR
-1 TITL AD Moselle • Falck, Marguerite Gaudron, décès du 22 janvier 1854, n° 3 · 9 NUM /1MIE208/2, vue 22
+1 TITL AD Moselle • Falck, fin de la naissance d’Anne Leidinger à gauche et décès de Marguerite Gaudron, 22 janvier 1854, n° 3, à droite · 9 NUM /1MIE208/2, vue 22
 1 NOTE https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22
 0 @SOBR1@ SOUR
 1 TITL Archives d’Alsace • Oberbronn, paroisse catholique, 3 E 340 /12, baptême de Marie Madeleine Diedehever le 12 mai 1692, folio 52, vue 29 en bas à gauche
@@ -31275,4 +34699,682 @@
 0 @SCF70@ SOUR
 1 TITL AD Moselle • Metz, table des naissances de 1923 à 1932, Odette Marie Suzanne Crouvoisier, 9 NUM /8E467/23, vue 85 à gauche
 1 NOTE https://www.archives57.com/ark:/23948/1206418.1899061/img:FRAD057_8E467_23_0085
+0 @SEP23@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Catherine PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=anne+catherine
+0 @SEP46@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Nicolas PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=nicolas
+0 @SEP47@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marguerite REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=marguerite
+0 @SEP92@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Georges PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=georges
+0 @SEP93@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine KLING, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=kling&p=catherine
+0 @SEP94@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Georges REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+georges
+0 @SEP95@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marguerite SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=marguerite
+0 @SEP184@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=3&p=jean
+0 @SEP185@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&p=catherine
+0 @SEP187@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jeannette Anne Dorothée GOSSÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jeannette+anne+dorothee
+0 @SEP188@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Chrétien Blaise REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=chretien+blaise
+0 @SEP189@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Gertrude MEYER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=meyer&p=marie+gertrude
+0 @SEP190@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Antoine SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=antoine
+0 @SEP191@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=catherine
+0 @SEP368@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=jean
+0 @SEP369@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine UNTEREINER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=3&p=catherine
+0 @SEP370@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Laurent SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=5&p=laurent
+0 @SEP371@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine BERG, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=berg&p=catherine
+0 @SEP374@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean GOSSÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jean
+0 @SEP375@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Élisabeth BIRCKER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=marie+elisabeth
+0 @SEP376@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Joseph REEB, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=joseph
+0 @SEP377@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Christine BACH, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bach&p=christine
+0 @SEP378@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Laurent MEYER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=meyer&p=laurent
+0 @SEP379@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Gertrude GOSSÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=gertrude
+0 @SEP380@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Laurent SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=laurent
+0 @SEP381@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Élisabeth BARDA, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=barda&p=elisabeth
+0 @SEP382@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Nicolas SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&p=jean+nicolas
+0 @SEP383@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jeannette KARBON, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=karbon&p=jeannette
+0 @SEP736@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Georges Jacques PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=georges+jacques
+0 @SEP737@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Madeleine SISSON, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=sisson&p=anne+madeleine
+0 @SEP738@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Jacques UNTEREINER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=1&p=jean+jacques
+0 @SEP739@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine SCHIRMANN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schirmann&oc=1&p=catherine
+0 @SEP740@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Pierre SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&p=jean+pierre
+0 @SEP741@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Marie UNTEREINER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=7&p=anne+marie
+0 @SEP742@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Barthélémy BERG, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=berg&p=barthelemy
+0 @SEP743@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine JUNCKER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=juncker&p=catherine
+0 @SEP748@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Thomas GOSSÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jean+thomas
+0 @SEP749@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Marguerite BRIEDT, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=briedt&p=anne+marguerite
+0 @SEP750@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Jacques BIRCKER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&oc=1&p=jean+jacques
+0 @SEP751@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Catherine BAUMGARTEN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=baumgarten&p=marie+catherine
+0 @SEP754@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Michel BACH, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bach&p=michel
+0 @SEP755@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Christine LUTZ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=lutz&oc=2&p=christine
+0 @SEP756@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Félix MEYER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=meyer&p=felix
+0 @SEP757@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Élisabeth WILHELM, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=wilhelm&p=elisabeth
+0 @SEP758@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean GOSSÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&oc=2&p=jean
+0 @SEP759@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Élisabeth ISCH, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=isch&p=elisabeth
+0 @SEP760@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=jean
+0 @SEP761@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Élisabeth LUTZ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=lutz&p=anne+elisabeth
+0 @SEP762@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Christophe BARDA, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=barda&p=christophe
+0 @SEP763@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Élisabeth BROSSEL, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=brossel&p=anne+elisabeth
+0 @SEP764@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Nicolas SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=nicolas
+0 @SEP765@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Marie MASSERAN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=masseran&p=anne+marie
+0 @SEP766@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Laurent KARBON, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=karbon&p=laurent
+0 @SEP767@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine NACHBAR, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=nachbar&p=catherine
+0 @SEP1472@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Mathias PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=mathias
+0 @SEP1473@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Christine BIRCKER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=christine
+0 @SEP1474@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Adam SISSON, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=sisson&p=jean+adam
+0 @SEP1475@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marguerite UNTEREINER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=7&p=marguerite
+0 @SEP1476@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Mathias UNTEREINER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&p=jean+mathias
+0 @SEP1477@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Marie Madeleine SCHWARTZ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schwartz&p=anne+marie+madeleine
+0 @SEP1478@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Georges SCHIRMANN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schirmann&p=jean+georges
+0 @SEP1479@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Marguerite PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=anne+marguerite
+0 @SEP1480@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Laurent SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=3&p=laurent
+0 @SEP1481@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Catherine MASSERAN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=masseran&p=anne+catherine
+0 @SEP1482@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Laurent UNTEREINER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&p=laurent
+0 @SEP1483@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Élisabeth SINS, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=anne+elisabeth
+0 @SEP1484@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Ulrich BERG, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=berg&p=ulrich
+0 @SEP1485@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Christine WAGNER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=wagner&p=christine
+0 @SEP1496@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Martin GOSSÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jean+martin
+0 @SEP1497@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Marguerite LEHRER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=lehrer&p=anne+marguerite
+0 @SEP1498@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Michel BRIEDT, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=briedt&p=jean+michel
+0 @SEP1499@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine KLEIN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=klein&p=catherine
+0 @SEP1500@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Henri BIRCKER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&oc=1&p=henri
+0 @SEP1501@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine BUCHHOLTZER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=buchholtzer&oc=1&p=catherine
+0 @SEP1502@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Martin BAUMGARTEN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=baumgarten&p=jean+martin
+0 @SEP1503@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Élisabeth FRICK, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=frick&p=anne+elisabeth
+0 @SEP1520@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean SCHNEIDER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&p=jean
+0 @SEP1521@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Marguerite MULLER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=muller&p=anne+marguerite
+0 @SEP1522@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean LUTZ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=lutz&p=jean
+0 @SEP1523@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Marie MULLER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=muller&oc=1&p=anne+marie
+0 @SEP1524@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Laurent BARDA, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=barda&p=laurent
+0 @SEP1525@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Élisabeth KRAFT, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=kraft&p=elisabeth
+0 @SEP1526@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Joseph BROSSEL, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=brossel&p=joseph
+0 @SEP1527@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine BLEICHER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bleicher&p=catherine
+0 @SEP1530@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Antoine MASSERAN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=masseran&p=antoine
+0 @SEP1531@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Catherine HESS, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=hess&p=anne+catherine
+0 @SEP1532@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Jacques KARBON, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=karbon&p=jean+jacques
+0 @SEP1533@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Madeleine THIRION, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=thirion&p=anne+madeleine
+0 @SEP1534@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jacques VOISIN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=voisin&p=jacques
+0 @SEP1535@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine VÜST, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=vust&p=catherine
+0 @SEP2944@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Adam PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=jean+adam
+0 @SEP2945@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Madeleine LEHMANN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=lehmann&p=madeleine
+0 @SEP2946@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Mathias BIRCKER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=mathias
+0 @SEP2947@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Anne Élisabeth SINS, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=marie+anne+elisabeth
+0 @SEP2948@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jacques SISSON, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=sisson&p=jacques
+0 @SEP2949@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Élisabeth SCHNITZLER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schnitzler&p=marie+elisabeth
+0 @SEP2950@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Mathias UNTEREINER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&p=mathias
+0 @SEP2951@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Marie KRUM, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=krum&p=anne+marie
+0 @SEP2954@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Nicolas SCHWARTZ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schwartz&p=nicolas
+0 @SEP2955@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Marie JOST, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=jost&p=anne+marie
+0 @SEP2956@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Frédéric SCHIRMANN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=schirmann&p=frederic
+0 @SEP2957@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Élisabeth THIEBAUT, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=thiebaut&p=elisabeth
+0 @SEP2962@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Theobald MASSERAN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=masseran&p=jean+theobald
+0 @SEP2963@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Christine FIEGEL, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=fiegel&p=christine
+0 @SEP2964@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean UNTEREINER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=3&p=jean
+0 @SEP2965@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Élisabeth KLEIN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=klein&p=elisabeth
+0 @SEP2966@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Emmerich SINS, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=jean+emmerich
+0 @SEP2967@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Agnès LEHMANN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=lehmann&p=agnes
+0 @SEP2968@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean BERG, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=berg&oc=1&p=jean
+0 @SEP2969@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie HUBER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=huber&p=marie
+0 @SEP2996@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean BRIEDT, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=briedt&p=jean
+0 @SEP2997@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Eve DROLL, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=droll&p=anne+eve
+0 @SEP2998@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean KLEIN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=klein&p=jean
+0 @SEP2999@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marguerite METZGER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=metzger&oc=1&p=marguerite
+0 @SEP3000@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Veit BIRCKER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=veit
+0 @SEP3001@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Agnès SINS, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=agnes
+0 @SEP5994@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Mathias DROLL, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=droll&oc=1&p=mathias
+0 @SEP5995@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Catherine JOST, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=jost&p=marie+catherine
+0 @SEP5996@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Velten KLEIN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=klein&p=velten
+0 @SEP5997@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Appolonia ARLEN, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=arlen&p=appolonia
+0 @SEP5998@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean METZGER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=metzger&oc=1&p=jean
+0 @SEP5999@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Madeleine BÉCANNE, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=becanne&p=anne+madeleine
+0 @SEP6000@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Elias BIRCKER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=elias
+0 @SEP6001@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie ZELF, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=zelf&p=marie
+0 @SEP6002@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Georges SINS, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&oc=1&p=georges
+0 @SEP6003@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie GEYER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=geyer&p=marie
+0 @SEP960088@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Nicolas GOSSÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jean+nicolas
+0 @SEP960090@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Anne PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=3&p=marie+anne
+0 @SEP960091@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jacques PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=jacques
+0 @SEP960092@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Alphonse PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=alphonse
+0 @SEP960093@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=marie
+0 @SEP960094@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Georges PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=7&p=georges
+0 @SEP960095@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Léon PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=leon
+0 @SEP960096@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Léon PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=leon
+0 @SEP960097@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Cécile Catherine PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=cecile+catherine
+0 @SEP960106@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Georges PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=georges
+0 @SEP960107@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=marie
+0 @SEP960109@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Antoine GOSSÉ, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=antoine
+0 @SEP960110@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Célestine ANDRÈS, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=andres&p=celestine
+0 @SEP960111@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Anne PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=4&p=marie+anne
+0 @SEP960112@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Alphonse PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=alphonse
+0 @SEP960113@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Léon PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=leon
+0 @SEP960114@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marthe PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=marthe
+0 @SEP960115@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Joséphine Augustine PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=josephine+augustine
+0 @SEP960116@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Aloyse PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=aloyse
+0 @SEP960117@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Léonie Caroline PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=leonie+caroline
+0 @SEP960118@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Joseph PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=3&p=joseph
+0 @SEP960119@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Clémence PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=clemence
+0 @SEP960120@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Albert PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=albert
+0 @SEP960121@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Émile PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=emile
+0 @SEP960122@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Hélène PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=helene
+0 @SEP960123@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Émile Lucien PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=emile+lucien
+0 @SEP960124@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Anne Léonie GOTHIER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=gothier&p=anne+leonie
+0 @SEP960125@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Georges Frédéric PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=georges+frederic
+0 @SEP960126@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Marie Léonie PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=marie+leonie
+0 @SEP960127@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Barbe Lucie PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=barbe+lucie
+0 @SEP960128@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Léon PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=3&p=leon
+0 @SEP960129@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Léon Alfred PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=leon+alfred
+0 @SEP960130@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Jean Julien MULLER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=muller&p=jean+julien
+0 @SEP960131@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Catherine WEBER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=weber&oc=2&p=catherine
+0 @SEP960143@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Alexandre Camille PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=alexandre+camille
+0 @SEP960144@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Bernard PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=bernard
+0 @SEP960145@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Rose POKORNY, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pokorny&p=rose
+0 @SEP960146@ SOUR
+1 TITL Geneanet • Éric Pfeiffer, Rose PFEIFFER, généalogie familiale
+1 NOTE https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=rose
+0 @SESC1@ SOUR
+1 TITL Archives d’Alsace • Eschwiller, 4 E 133 /4, mariage Pfeiffer et Reeb du 14 novembre 1871, n° 2, vue 2 à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2
+0 @SESC2@ SOUR
+1 TITL Archives d’Alsace • Eschwiller, 4 E 133 /4, certificat de publication délivré à Siewiller le 8 novembre 1871, vue 4
+1 NOTE https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_4
+0 @SESC3@ SOUR
+1 TITL Archives d’Alsace • Eschwiller, 4 E 104 /9, table décennale des mariages de 1863 à 1872, vue 3
+1 NOTE https://archives67.alsace.eu/ark:/78665/1931629/img:FRAD067_0098NUM13400070_3
+0 @SSIE23@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 104 /13, table des décès de 1883 à 1892, vue 9
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091288/img:FRAD067_0098NUM46700160_09
+0 @SSIE24@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 467 /9, décès de Margaretha Pfeiffer née Reeb, 31 août 1884, acte n° 8 du 1er septembre, vue 6
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091656/img:FRAD067_0098NUM46704000_06
+0 @SSIE25@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 467 /9, décès de Nicolas Pfeiffer, célibataire, 30 novembre 1885, n° 16, vue 13
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091657/img:FRAD067_0098NUM46704040_13
+0 @SSIE26@ SOUR
+1 TITL AD Moselle • Merlebach, décès d’Anne Pfeiffer, 17 juillet 1937, n° 54, en bas à droite · 9 NUM /8E462, vue 424
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/424
+0 @SVEC5@ SOUR
+1 TITL AD Moselle • Veckersviller, Marie Élisabeth Pfeiffer, 25 janvier 1807, deuxième naissance à droite · 9 NUM /706EC1, vue 250
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/250
+0 @SVEC6@ SOUR
+1 TITL AD Moselle • Veckersviller, Catherine Pfeiffer, 6 octobre 1812, deuxième naissance à droite · 9 NUM /706EC1, vue 312
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/312
+0 @SVEC7@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Catherine Pfeiffer, 28 avril 1813, à droite · 9 NUM /706EC1, vue 335
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/335
+0 @SVEC8@ SOUR
+1 TITL AD Moselle • Veckersviller, Henri Pfeiffer, 30 juillet 1814, à droite · 9 NUM /706EC1, vue 343
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/343
+0 @SVEC9@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Henry Pfeiffer, 27 mars 1815, en bas à droite · 9 NUM /706EC1, vue 375
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/375
+0 @SVEC10@ SOUR
+1 TITL AD Moselle • Veckersviller, Martin Pfeiffer, 22 mars 1816, en haut à gauche · 9 NUM /706EC1, vue 381
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/381
+0 @SVEC11@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Martin Pfeiffer, 8 février 1818, n° 2 en bas à droite · 9 NUM /706EC1, vue 423
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/423
+0 @SVEC12@ SOUR
+1 TITL AD Moselle • Veckersviller, Jean Nicolas Pfeiffer, 21 juillet 1820, n° 8 · 9 NUM /706EC1, vue 442
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/442
+0 @SVEC13@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Jean Pfeiffer, 28 septembre 1855, n° 11 · 9 NUM /706EC2, vue 229
+1 NOTE https://www.archives57.com/ark:/23948/1450816.1829182/dao/0/229
+0 @SVEC14@ SOUR
+1 TITL AD Moselle • Veckersviller, Jean Peiffer né le 3 et baptisé le 4 août 1779, n° 20 à gauche · 9 NUM /706ED/GG2, vue 74
+1 NOTE https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/74
+0 @SVEC15@ SOUR
+1 TITL AD Moselle • Veckersviller, mariage Peiffer et Untereiner, 28 juillet 1778, n° 21 à droite · 9 NUM /706ED/GG2, vue 69
+1 NOTE https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/69
+0 @SVEC16@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Jean Pfeiffer, 23 août 1789, n° 13 à gauche · 9 NUM /706ED/GG2, vue 126
+1 NOTE https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/126
+0 @SVEC17@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Jacques Georges Peiffer, 30 décembre 1778, n° 26 en bas à gauche · 9 NUM /706ED/GG2, vue 70
+1 NOTE https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/70
+0 @SVEC18@ SOUR
+1 TITL AD Moselle • Veckersviller, Catherine Untereiner, 5 avril 1762, deuxième baptême à gauche · 9 NUM /706ED/GG1, vue 146
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/146
+0 @SVEC19@ SOUR
+1 TITL AD Moselle • Veckersviller, Jean Pfeiffer né le 15 et baptisé le 16 avril 1753, deuxième acte à gauche · 9 NUM /706ED/GG1, vue 126
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/126
+0 @SVEC20@ SOUR
+1 TITL AD Moselle • Veckersviller, mariage Untereiner et Schirman, 20 janvier 1750, en bas à droite · 9 NUM /706ED/GG1, vue 165
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/165
+0 @SVEC21@ SOUR
+1 TITL AD Moselle • Veckersviller, mariage Untereiner et Schirman, suite et signatures en haut à gauche · 9 NUM /706ED/GG1, vue 166
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/166
+0 @SVEC22@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Catherine Schirman, 30 brumaire an XIV, à droite · 9 NUM /706EC1, vue 247
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/247
+0 @SVEC23@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Madelaine Sisson, 19 octobre 1777, n° 25 à droite · 9 NUM /706ED/GG2, vue 63
+1 NOTE https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/63
+0 @SMIT1@ SOUR
+1 TITL AD Moselle • Mittersheim, Catherine Berg née et baptisée le 8 janvier 1751, en bas de page · 9 NUM /473ED/GG3, vue 279
+1 NOTE https://www.archives57.com/ark:/23948/817758.1826259/dao/0/279
+0 @SPFDC@ SOUR
+1 TITL Fichier des décès • Pfeiffer, dates et numéros des actes relevés par commune
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-pfeiffer
+0 @SGEO67134@ SOUR
+1 TITL API Découpage administratif • Centre de Eschwiller
+1 NOTE https://geo.api.gouv.fr/communes/67134?fields=nom,code,centre
+0 @SGEO67136@ SOUR
+1 TITL API Découpage administratif • Centre de Eywiller
+1 NOTE https://geo.api.gouv.fr/communes/67136?fields=nom,code,centre
+0 @SVEC24@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Jacques Untereiner, 18 novembre 1786, n° 19 · 9 NUM /706ED/GG2, vue 114
+1 NOTE https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/114
+0 @SVEC25@ SOUR
+1 TITL AD Moselle • Veckersviller, naissance et baptême d’Anna Catharina Schirman, 15 mai 1722, à gauche · 9 NUM /706ED/GG1, vue 17
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/17
+0 @SVEC26@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Georges Schirman, 29 janvier 1757, en haut à droite · 9 NUM /706ED/GG1, vue 141
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/141
+0 @SVEC27@ SOUR
+1 TITL AD Moselle • Veckersviller, autre Georges Schirman, époux de Suzanne Muller, 26 mars 1757 · 9 NUM /706ED/GG1, vue 142
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/142
+0 @SVEC28@ SOUR
+1 TITL AD Moselle • Veckersviller, sépulture de Marguerite Peiffer, épouse Schirman, 18 janvier 1733, à droite · 9 NUM /706ED/GG1, vue 63
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/63
+0 @SVEC29@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Jean Mathias Untereiner, 21 janvier 1744, au milieu à droite · 9 NUM /706ED/GG1, vue 108
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/108
+0 @SVEC30@ SOUR
+1 TITL AD Moselle • Veckersviller, décès d’Anne Madeleine Schwartz, 3 janvier 1766, à droite · 9 NUM /706ED/GG1, vue 192
+1 NOTE https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/192
+0 @SVEC31@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Catherine Untereiner, veuve Peifer, 27 décembre 1832, n° 8, en bas à droite · 9 NUM /706EC1, vue 634
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/634
+0 @SVEC32@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Catherine Untereiner, suite en haut à gauche · 9 NUM /706EC1, vue 635
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/635
+0 @SVEC33@ SOUR
+1 TITL AD Moselle • Veckersviller, autre Catherine Untereiner décédée le 10 février 1834, n° 2 · 9 NUM /706EC1, vue 662
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/662
+0 @SVEC34@ SOUR
+1 TITL AD Moselle • Veckersviller, mariage Peiffer et Wunderlich, 3 décembre 1829, n° 3, en bas à droite · 9 NUM /706EC1, vue 586
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/586
+0 @SVEC35@ SOUR
+1 TITL AD Moselle • Veckersviller, mariage Peiffer et Wunderlich, suite à gauche · 9 NUM /706EC1, vue 587
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/587
+0 @SVEC36@ SOUR
+1 TITL AD Moselle • Veckersviller, table des décès, Catherine Untereiner, décembre 1832 · 9 NUM /8E706, vue 25
+1 NOTE https://www.archives57.com/ark:/23948/1206666.1899810/dao/0/25
+0 @SMIT2@ SOUR
+1 TITL AD Moselle • Mittersheim, Barthélemy Berg, mort le 6 avril 1761, p. 97 à droite · 9 NUM /473ED/GG1, vue 52
+1 NOTE https://www.archives57.com/ark:/23948/1158590.1826256/dao/0/52
+0 @SMIT3@ SOUR
+1 TITL AD Moselle • Mittersheim, Catherine Junker, morte le 30 mars 1769, p. 210 à gauche · 9 NUM /473ED/GG1, vue 116
+1 NOTE https://www.archives57.com/ark:/23948/1158590.1826256/dao/0/116
+0 @SMIT4@ SOUR
+1 TITL AD Moselle • Mittersheim, naissance de Jean Henri Berg le 14 avril 1730, en bas · 9 NUM /473ED/GG3, vue 82
+1 NOTE https://www.archives57.com/ark:/23948/817758.1826259/dao/0/82
+0 @SMIT5@ SOUR
+1 TITL AD Moselle • Mittersheim, baptême de Jean Henri Berg le 15 avril 1730, suite en haut · 9 NUM /473ED/GG3, vue 83
+1 NOTE https://www.archives57.com/ark:/23948/817758.1826259/dao/0/83
+0 @SMIT6@ SOUR
+1 TITL AD Moselle • Mittersheim, naissance et baptême de Jean Berg, 14 décembre 1731 · 9 NUM /473ED/GG3, vue 90
+1 NOTE https://www.archives57.com/ark:/23948/817758.1826259/dao/0/90
+0 @SMIT7@ SOUR
+1 TITL AD Moselle • Mittersheim, mariage de Jean Berg et Marguerite Wahl, 11 juin 1754 · 9 NUM /473ED/GG3, vue 340
+1 NOTE https://www.archives57.com/ark:/23948/817758.1826259/dao/0/340
+0 @SLF1@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, naissance de Maria Leidinger, 3 octobre 1874, n° 152, en bas à droite · 9 NUM /663EC6, vue 157
+1 NOTE https://www.archives57.com/ark:/23948/1448833.1828641/dao/0/157
+0 @SLF2@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, naissance de Jacob Leidinger, 5 novembre 1876, n° 172 et décès en marge, à gauche · 9 NUM /663EC7, vue 99
+1 NOTE https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/99
+0 @SLF3@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, mariage de Johann Hoffmann et Margaretha Schmitt, veuve Leidinger, 7 janvier 1886, n° 1 · 9 NUM /663EC10, vue 86
+1 NOTE https://www.archives57.com/ark:/23948/1462199.1828645/dao/0/86
+0 @SLF4@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, signatures au mariage Hoffmann et Schmitt, 7 janvier 1886 · 9 NUM /663EC10, vue 88
+1 NOTE https://www.archives57.com/ark:/23948/1462199.1828645/dao/0/88
+0 @SLF5@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, table des décès, Catharina Arnoul le 15 mars 1908, n° 17, et une autre entrée en 1909, en bas à droite · 9 NUM /8E663, vue 328
+1 NOTE https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/328
+0 @SLF6@ SOUR
+1 TITL AD Moselle • Falck, naissance d’Anne Leidinger, 5 janvier 1854, n° 1, début en bas à droite · 9 NUM /1MIE208/2, vue 21
+1 NOTE https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/21
+0 @SLF7@ SOUR
+1 TITL AD Moselle • Falck, mariage de Pierre Leidinger et Catherine Decker, 12 mai 1856, n° 18, en bas à droite · 9 NUM /1MIE208/2, vue 59
+1 NOTE https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/59
+0 @SLF8@ SOUR
+1 TITL AD Moselle • Falck, suite du mariage du 12 mai 1856, parents de Catherine Decker, à gauche · 9 NUM /1MIE208/2, vue 60
+1 NOTE https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/60
+0 @SLF9@ SOUR
+1 TITL AD Moselle • Falck, décès d’Élisabeth Nessler, 13 mars 1860, n° 12, en haut à gauche · 9 NUM /1MIE208/2, vue 125
+1 NOTE https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/125
+0 @SLF10@ SOUR
+1 TITL AD Moselle • Falck, décès de Peter Leidinger, époux de Catherine Decker, 7 octobre 1883, n° 10, à gauche · 9 NUM /208EC2, vue 468
+1 NOTE https://www.archives57.com/ark:/23948/1465563.1822193/dao/0/468
+0 @SLF11@ SOUR
+1 TITL CNAHES • Inventaire des Archives de la Moselle, 1675 W, service de la médaille de la Famille française, 1946–1995
+1 NOTE https://www.cnahes.org/le-cnahes-en-regions/grand-est/histoire-recherche-et-transmission-en-grand-est-2/fonds-documentaire/
+0 @SLF12@ SOUR
+1 TITL Archives de la Moselle • Se servir des archives industrielles pour enrichir sa généalogie, p. 4, Lormines, 101 J
+1 NOTE https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/industries.pdf#page=5
+0 @SLF13@ SOUR
+1 TITL Archives de la Moselle • Se servir des archives industrielles pour enrichir sa généalogie, p. 5, secours et retraites, 136 J
+1 NOTE https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/industries.pdf#page=6
 0 TRLR

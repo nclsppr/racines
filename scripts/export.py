@@ -99,7 +99,7 @@ birth_refs[357]=['RW3','RW15']
 death_refs.update({197:['SC28','SC29'],394:['SC26','SC27'],395:['SC26','SC27'],1421:['RW28'],1423:['RW27'],1422:['HB1422','RW22']})
 marriage_refs.update({178:['RW10','RW11','RW15'],356:['RW12','RW13'],361:['WX42','WX43'],725:['WX49','WX50','WX51','WX52'],363:['WX20','WX37','WX38']})
 birth_refs.update({97:['GA1'],199:['SC30']})
-death_refs.update({24:['LY26','MV1'],96:['MV24'],97:['GA2'],193:['MV33'],398:['SC31'],399:['SC32'],392:['SC33'],394:['SC34','SC35']})
+death_refs.update({24:['LY26','MV1'],96:['LF10','MV24'],97:['GA2'],193:['LF9','MV33'],195:['LY31'],398:['SC31'],399:['SC32'],392:['SC33'],394:['SC34','SC35']})
 for n in (50,51,102,103,204,205,206,207,412,413,415):
     birth_refs[n]=death_refs[n]=[k for k in ppl[n]['sources'] if k.startswith(('SW','MV'))]
 marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['SW10','SW11'],103:['SW6','SW7'],206:['SW12','SW13','SW14']})
@@ -119,7 +119,7 @@ def place(x):
     if x.endswith((' (Allemagne)',' (Autriche)',' (Luxembourg)',' (Suisse)')):return x[:-1].replace(' (',', ')
     if x=='Sarrelouis (Saarlouis)':return 'Saarlouis, Sarre, Allemagne'
     if x.endswith(' (Sarre)'):return x[:-8]+', Sarre, Allemagne'
-    if x.endswith((' (Marne)',' (Bouches-du-Rhône)',' (Bas-Rhin)',' (Haut-Rhin)',' (Meurthe-et-Moselle)',' (Haute-Garonne)')):
+    if x.endswith((' (Marne)',' (Bouches-du-Rhône)',' (Bas-Rhin)',' (Haut-Rhin)',' (Meurthe-et-Moselle)',' (Haute-Garonne)',' (Cantal)',' (Manche)',' (Seine-Saint-Denis)',' (Aisne)')):
         return x[:-1].replace(' (',', ')+', France'
     return x
 
@@ -345,6 +345,17 @@ other_children = [
     (940018,192,'Anne Marie','LEIDINGER','F','11 SEP 1789','Téterchen','TE25 TE26',False,'Son père Peter Leidinger signe le baptême le jour même.'),
     (940017,716,'Anna Maria','RIMELIN','F','','Heimsbrunn (Haut-Rhin)','RM15',False,'Même couple de parents au baptême de Vincent en 1702.')
 ]
+# Les mariages renseignés sur la fiche d’un enfant sont ceux de ses parents.
+for n,p in ppl.items():
+    ref='EP'+str(n)
+    if ref not in p['sources']:continue
+    birth_refs.setdefault(n,[ref])
+    death_refs.setdefault(n,[ref])
+    if p.get('wedding') and p.get('father'):
+        marriage_refs.setdefault(n,['EP'+str(p['father']),'EP'+str(p['mother'])])
+birth_refs.update({46:['ESC1','SIE2'],47:['ESC1','EP47'],184:['VEC14'],368:['VEC19'],369:['VEC18'],371:['MIT1'],739:['VEC25']})
+death_refs.update({742:['MIT2'],743:['MIT3'],23:['EP23','SIE26'],47:['SIE24'],184:['VEC13'],368:['VEC16'],369:['VEC31','VEC32','VEC36'],736:['VEC17'],737:['VEC23'],738:['VEC24'],739:['VEC22'],1476:['VEC29'],1477:['VEC30'],1478:['VEC26'],1479:['EP1479','VEC28']})
+marriage_refs.update({23:['ESC1','ESC2','ESC3'],371:['MIT4','MIT5'],184:['VEC15'],369:['VEC20','VEC21']})
 def extra_unions(n):
     for a,b,first,second,ref in parentes.relations:
         if n==a:association(b,first,ref.split())
@@ -405,7 +416,14 @@ for n in sorted(ppl):
         occupation('Terrassier',['KA1'],'12 MAY 1859','Merlebach')
         occupation('Colporteur',['KP4'])
     if n==45:occupation('Journalière',['KA1'],'12 MAY 1859','Merlebach')
-    if n==48:occupation('Charpentier',['LY26','LY53'],'1879','Stiring-Wendel')
+    if n==48:
+        occupation('Ouvrier aux forges',['LF1'],'3 OCT 1874','Stiring-Wendel')
+        occupation('Ouvrier aux forges',['LF2'],'5 NOV 1876','Stiring-Wendel')
+        occupation('Charpentier',['LY26'],'6 JUN 1879','Stiring-Wendel')
+        occupation('Charpentier',['LY53'],'6 APR 1882','Stiring-Wendel')
+    if n==96:occupation('Charpentier',['LF7'],'12 MAY 1856','Falck')
+    if n==192:occupation('Charpentier',['LF9'],'13 MAR 1860','Falck')
+    if n==194:occupation('Tisserand',['GA1'],'19 MAR 1820','Falck')
     if n==50:occupation('Mineur',['LY23'],'1904','Pflugscheid (Sarre)')
     if n==88:occupation('Journalier',['KA7','KA3'],'1831','Siersthal')
     if n==89:occupation('Journalière',['KA7','KA5'])
@@ -515,6 +533,33 @@ for n in sorted(ppl):
     if n==372:occupation('Charpentier',['PET2'],'18 JUL 1798','Petersbach (Bas-Rhin)')
     if n==744:occupation('Meunier',['PET10'],'','Petersbach (Bas-Rhin)')
     if n==184:
+        event('BAPM','4 AUG 1779','Veckersviller',['VEC14'])
+        occupation('Garde forestier',['VEC10'],'22 MAR 1816','Veckersviller')
+    if n==368:
+        event('BAPM','16 APR 1753','Veckersviller',['VEC19'])
+        occupation('Cordonnier et milicien',['VEC14'],'4 AUG 1779','Veckersviller')
+        occupation('Laboureur',['VEC16'],'23 AUG 1789','Veckersviller')
+    if n==369:event('BAPM','5 APR 1762','Veckersviller',['VEC18'])
+    if n==742:
+        event('BURI','7 APR 1761','Mittersheim',['MIT2'])
+        occupation('Laboureur',['MIT2'],'6 APR 1761','Mittersheim')
+    if n==743:event('BURI','31 MAR 1769','Mittersheim',['MIT3'])
+    if n==371:event('BAPM','8 JAN 1751','Mittersheim',['MIT1'])
+    if n==739:event('BAPM','15 MAY 1722','Veckersviller',['VEC25'])
+    if n==1479:event('BURI','18 JAN 1733','Veckersviller',['VEC28'])
+    if n==736:
+        occupation('Manœuvre',['VEC15'],'28 JUL 1778','Veckersviller')
+        occupation('Buraliste',['VEC23','VEC17'],'30 DEC 1778','Veckersviller')
+    if n==738:
+        occupation('Soldat du duché de Lorraine',['VEC20','VEC21'],'20 JAN 1750','Veckersviller')
+        occupation('Laboureur',['VEC15','VEC24'],'18 NOV 1786','Veckersviller')
+    if n==94:occupation('Tisserand',['SIE24'],'1 SEP 1884','Eschwiller (Bas-Rhin)')
+    if n==92:
+        occupation('Maçon',['SIE3'],'1 FEB 1837','Siewiller (Bas-Rhin)')
+        occupation('Tailleur de pierre',['ESC1'],'14 NOV 1871','Eschwiller (Bas-Rhin)')
+    if n not in (46,92,94,184,368,374,736,738,742) and p.get('occupation') and 'EP'+str(n) in p['sources']:
+        occupation(p['occupation'],['EP'+str(n)])
+    if n==184:
         occupation('Menuisier',['VEC1'],'21 DEC 1809','Veckersviller')
         occupation('Menuisier',['VEC2','VEC3'],'9 AUG 1817','Veckersviller')
         occupation('Journalier',['SIE3'],'1 FEB 1837','Veckersviller')
@@ -525,8 +570,8 @@ for n in sorted(ppl):
         occupation('Charpentier',['SIE13','SIE8','SIE10'],'8 NOV 1818','Siewiller (Bas-Rhin)')
     if n==46:occupation('Tailleur de pierre',['KP1'],'6 AUG 1872','Siewiller (Bas-Rhin)')
     if n==90:occupation('Journalier',['VA1','KA1'])
-    if n in (92,732,734,1464,1468,2928,2930,2936,5856):
-        occupation(p['occupation'],['SIE2','SIE3'] if n==92 else birth_refs[n])
+    if n in (732,734,1464,1468,2928,2930,2936,5856):
+        occupation(p['occupation'],birth_refs[n])
     if n==182:
         occupation('Charpentier',['WR7'],'1800','Freyming')
         occupation('Meunier',['WR3'],'5 FEB 1805','Seingbouse')
@@ -559,7 +604,7 @@ for n in sorted(ppl):
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (51,102,103,204,205,206,207,412,413,356,357,713,714,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,10,12,13,46,179,192,358,359,384,716,717,1432,4229,5029) or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
+        if n in (51,102,103,204,205,206,207,412,413,356,357,713,714,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,10,12,13,179,192,358,359,384,716,717,1432,4229,5029) or p.get('epAssumed') or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
@@ -720,7 +765,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     cite(refs.split())
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not birth) and not death)
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
@@ -1060,7 +1105,7 @@ for (dad,mum),kids in links.items():
     if key==13:
         text_line(1,'NOTE','Parents présumés de Rose selon la recherche croisée dans les mariages de 1928. Le nom de naissance de sa mère reste ouvert.')
         cite(['LY1','LY2','FI16','FI17'])
-    if key==46:text_line(1,'NOTE','Le fils Nicolas né en 1839 reste à identifier avec le père d’Anne Catherine en 1872.')
+    if key==46:text_line(1,'NOTE','Le mariage de Nicolas et Marguerite à Eschwiller confirme le nom des parents du tailleur de pierre.')
     if key==5:text_line(1,'NOTE','Seul le mariage du couple est établi. Le lien avec Yvette reste à confirmer dans un acte.')
     if key==7:text_line(1,'NOTE','Filiation de Liliane avec Joseph Crouvoisier et Élise Hubsch à confirmer.')
     if key==5029:text_line(1,'NOTE','Parents de Marie Merchen Manck incertains.')
@@ -1147,7 +1192,11 @@ for i,_,_,_,source,*_ in crouvoisier:
     assert child.count('1 BIRT')==child.count('1 DEAT')==1
 assert '2 STAT challenged' in records['@I7@'] and '2 STAT challenged' in records['@I5@']
 assert {n for n,p in ppl.items() if p.get('breyer')}==set(ancestry(5,set()))-{5}
-assert '2 STAT challenged' in records['@I46@']
+assert '2 STAT challenged' not in records['@I46@']
+assert '2 DATE 25 OCT 1839' in records['@I46@']
+assert '2 DATE 14 NOV 1871' in records['@F23@'] and '2 SOUR @SESC1@' in records['@F23@']
+assert '2 DATE 27 DEC 1832' in records['@I369@']
+assert '2 STAT challenged' in records['@I185@']
 assert '1 MARR' not in records['@F13@']
 for child,flag in [(12,'leydinger'),(13,'walter')]:
     assert '2 STAT challenged' in records[f'@I{child}@']

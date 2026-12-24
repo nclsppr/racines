@@ -25,13 +25,13 @@ people=[
  (960012,None,False,'Mathilde','BOSSENMEYER','F',('10 SEP 1910',K),('12 JAN 1994',K),'','MV19 LY83 LY55 LY58 EG7','Le mariage est relevé à Oberdorf-Spachbach en 1931. La filiation de Mariette, née deux ans plus tôt, est une hypothèse.'),
  (960013,960003,True,'Mariette','LEYDINGER','F',('8 OCT 1929',K),('27 MAR 2026','Haguenau'),'','LY77 LY78 LY81 LY82 LY8 KAL1','Décès n° 299. Elle grandit en Lorraine dès l’âge de trois ans. Le portrait publié à ses 90 ans est accessible dans le récit. Ses parents sont proposés par un arbre et restent à confirmer.'),
  (960014,None,False,'Alexandre','KALETA','M',('6 FEB 1929',FM),('1 MAY 2001',K),'','LY79 LY80 LY81 EG5','Le mariage de Freyming donne le même numéro 33 pour les deux époux. Décès n° 9 du registre de Kaltenhouse.'),
- (960015,24,True,'Marie','LEIDINGER','F',('3 OCT 1874',SW),None,'','MV22 MV1 MV20','Aînée de Jacques et de Jean selon le relevé de Stiring-Wendel.'),
- (960016,24,True,'Jacques','LEIDINGER','M',('5 NOV 1876',SW),('16 AUG 1963','Moyeuvre-Grande'),'','MV23 MV1 MV20','Sa mère Marguerite est déjà domiciliée à Moyeuvre-Grande en 1904.'),
- (960017,None,False,'Jean','HOFFMANN','M',('18 APR 1850','Auersmacher (Sarre)'),None,'','MV20 MV21','Second époux de Marguerite Schmitt selon la généalogie de Mickael Vogt.'),
+ (960015,24,False,'Marie','LEIDINGER','F',('3 OCT 1874',SW),None,'','LF1 LY27 MV22','Inscrite sous le prénom Maria, née à quatre heures du matin et déclarée à neuf heures par Peter Leidinger, ouvrier aux forges. Sa mère est Margaretha Schmitt.'),
+ (960016,24,False,'Jacques','LEIDINGER','M',('5 NOV 1876',SW),('16 AUG 1963','Moyeuvre-Grande'),'','LF2 LY23 MV23','Le père déclare la naissance de Jacob, à une heure du matin. Le lieu et la date de son décès figurent en marge. Sa mère vit déjà à Moyeuvre-Grande en 1904.'),
+ (960017,None,False,'Jean','HOFFMANN','M',('18 APR 1850','Auersmacher (Sarre)'),None,'Domestique','LF3 LF4 MV20 MV21','Johann Hoffmann habite Stiring-Wendel lorsqu’il y épouse Marguerite Schmitt, veuve de Pierre Leidinger. Le mariage le dit Dienstknecht.'),
  (960018,48,True,'Nicolas','LEIDINGER','M',('15 NOV 1849',F),None,'','MV24 MV26','Né l’année qui suit son frère Pierre.'),
  (960019,48,False,'Élisabeth','LEIDINGER','F',('27 SEP 1851',F),('25 DEC 1913','Beauraing, Belgique'),'','BEX4 BEX5 BEX6 BEX7 BEX12 MV24 MV27 BE1 BEX3','Née à une heure du matin le 27, déclarée le 28 septembre. Sa filiation est inscrite dans le registre de Falck. Le nom de la mère de Victor et Hélène est indexé Lindinger en Belgique. Le mariage est situé le 23 décembre 1873 à Sarreguemines et le décès le 25 décembre 1913 à Beauraing.'),
- (960020,48,True,'Anne','LEIDINGER','F',('5 JAN 1854',F),None,'','MV24 MV28 GA2','La date de naissance donnée par le relevé précède de dix-sept jours la mort de Marguerite Gaudron.'),
- (960021,None,False,'Catherine','DECKER','F',('25 DEC 1818',F),None,'','MV29 MV24','Seconde épouse de Pierre Leidinger selon le relevé de Falck.'),
+ (960020,48,False,'Anne','LEIDINGER','F',('5 JAN 1854',F),None,'','LF6 GA2 MV28','Née à huit heures du matin à Falck. Le registre de 1854 donne sa naissance sous le n° 1 et le décès de sa mère sous le n° 3.'),
+ (960021,960040,False,'Catherine','DECKER','F',('25 DEC 1818',F),None,'','LF8 LF7 LF10 MV29','Le mariage du 12 mai 1856 nomme Jean Decker et Élisabeth Gaudron comme ses parents. En 1883, l’acte de décès de Pierre Leidinger la nomme comme épouse.'),
  (960022,960008,True,'Catherine','LEIDINGER','F',('1 MAR 1857',F),None,'','MV29 MV30','Première fille du second mariage de Pierre.'),
  (960023,960008,True,'Jean','LEIDINGER','M',('16 OCT 1858',F),None,'','MV29 MV31','Fils attribué à Pierre et Catherine Decker.'),
  (960024,960008,True,'Anne Catherine','LEIDINGER','F',('28 JAN 1862',F),None,'','MV29 MV32','À distinguer de Catherine, née en 1857.'),
@@ -59,8 +59,8 @@ unions=[
  (960004,960008,960009,'26 JAN 1904','Morsbach','MV17 MV18'),
  (960005,960010,960011,'7 OCT 1919',PL,'MV15 MV16'),
  (960006,960014,960013,'28 APR 1950','Freyming','LY80 LY81'),
- (960007,960017,49,'7 JAN 1886',SW,'MV20 MV21'),
- (960008,96,960021,'12 MAY 1856',F,'MV24 MV29'),
+ (960007,960017,49,'7 JAN 1886',SW,'LF3 LF4 MV20 MV21'),
+ (960008,96,960021,'12 MAY 1856',F,'LF7 LF8 MV24 MV29'),
  (960009,960025,940008,'27 SEP 1938','Merlebach','LY68 FI10 FI11'),
  (960010,960026,940006,'2 JUL 1932','Merlebach','LY42 LY43 FI9'),
  (960011,960001,960027,'10 APR 1931','Merlebach','LY13 LY71 FI12 FI13'),
@@ -186,6 +186,11 @@ people.extend([
  (960134,None,False,'Bernadette Marie-Thérèse','CROUVOISIER','F',None,None,'','CF2 CF29','Inscription du 6 octobre 1939 à Dieuze. Le prénom, la commune et l’âge concordent avec la plus jeune des sept personnes citées ensemble dans le train n° 55.')
 ])
 relations.extend((960040,i,'Même convoi possible','Même convoi possible',refs) for i,refs in [(960132,'CF69 CF29'),(960133,'CF69 CF29'),(960134,'CF2 CF29')])
+people.extend([
+ (960160,None,False,'Jean','DECKER','M',None,None,'Tisserand','LF8','Il habite Falck lorsque sa fille Catherine épouse le charpentier Pierre Leidinger.'),
+ (960161,None,False,'Élisabeth','GAUDRON','F',None,('30 OCT 1837',F),'','LF8','Le mariage de sa fille Catherine en 1856 indique sa date de décès. Aucun lien avec Marguerite Gaudron, la première épouse de Pierre, n’est établi.')
+])
+unions.append((960040,960160,960161,None,None,'LF8'))
 people.extend(beauraing.people)
 unions.extend(beauraing.unions)
 relations.extend(beauraing.relations)

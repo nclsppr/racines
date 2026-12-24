@@ -394,7 +394,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BG40 | [Geneanet • Barbe Bonhomme, demi-sœur de Suzanne, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=barbe) | 2 |
 | BG41 | [Antoine Rougé • Les églises de Merlebach, Cahier naborien n° 15, Société d’histoire du Pays naborien](https://www.shpn.fr/histoire_pays_naborien/eglises_merlebach.html) | 0 |
 | SIE1 | [Archives d’Alsace • Siewiller, table des naissances de 1833 à 1842, Nicolas Pfeiffer, ligne 97](https://archives67.alsace.eu/ark:/78665/2091283/dao/0/3) | 3 |
-| SIE2 | [Archives d’Alsace • Siewiller, naissance de Nicolas Pfeiffer, 26 octobre 1839, acte n° 22 en haut à droite](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) | 3 |
+| SIE2 | [Archives d’Alsace • Siewiller, Nicolas Pfeiffer né le 25 octobre 1839, déclaré le 26, acte n° 22 en haut à droite](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) | 3 |
 | SIE3 | [Archives d’Alsace • Siewiller, mariage de Georges Pfeiffer et Catherine Kling, 1er février 1837, n° 1 à gauche](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) | 7 |
 | SIE4 | [Archives d’Alsace • Siewiller, table des naissances de 1843 à 1852](https://archives67.alsace.eu/ark:/78665/2091284/dao/0/3) | 0 |
 | SIE5 | [Archives d’Alsace • Siewiller, table des mariages de 1863 à 1872](https://archives67.alsace.eu/ark:/78665/2091286/dao/0/5) | 1 |
@@ -1058,7 +1058,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SC34 | [AD Moselle • Forbach, Christophe Bodeau, décès du 22 mars 1829, n° 67 · 9 NUM /230EC24, vue 698](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/698) | 2 |
 | SC35 | [AD Moselle • Forbach, Christophe Bodeau, suite du n° 67 · 9 NUM /230EC24, vue 699](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/699) | 2 |
 | GA1 | [AD Moselle • Falck, Marguerite Gaudron, naissance du 18 mars 1820, déclaration du 19, n° 7 · 9 NUM /1MIE208/1, vue 193](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193) | 3 |
-| GA2 | [AD Moselle • Falck, Marguerite Gaudron, décès du 22 janvier 1854, n° 3 · 9 NUM /1MIE208/2, vue 22](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22) | 3 |
+| GA2 | [AD Moselle • Falck, fin de la naissance d’Anne Leidinger à gauche et décès de Marguerite Gaudron, 22 janvier 1854, n° 3, à droite · 9 NUM /1MIE208/2, vue 22](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22) | 4 |
 | OBR1 | [Archives d’Alsace • Oberbronn, paroisse catholique, 3 E 340 /12, baptême de Marie Madeleine Diedehever le 12 mai 1692, folio 52, vue 29 en bas à gauche](https://archives67.alsace.eu/ark:/78665/2032005/img:FRAD067_0098NUM34000010_29) | 3 |
 | OBR2 | [Archives d’Alsace • Inventaire d’Oberbronn et des paroisses annexes, dont Uhrwiller](https://archives67.alsace.eu/ark:/78665/2109877) | 1 |
 | OBR3 | [Geneanet • dahlem, Madeleine Diedenhoffer et ses deux mariages](https://gw.geneanet.org/dahlem?lang=en&n=diedenhoffer&p=madeleine) | 2 |
@@ -1291,6 +1291,232 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CF68 | [Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, mariages, Kopp et Kubler, vue 7](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_007) | 0 |
 | CF69 | [AD Moselle • Metz, table des naissances de 1933 à 1942, André et Liliane Crouvoisier, 9 NUM /8E467/25, vue 113 à gauche](https://www.archives57.com/ark:/23948/1205508.1899063/img:FRAD057_8E467_25_0113) | 1 |
 | CF70 | [AD Moselle • Metz, table des naissances de 1923 à 1932, Odette Marie Suzanne Crouvoisier, 9 NUM /8E467/23, vue 85 à gauche](https://www.archives57.com/ark:/23948/1206418.1899061/img:FRAD057_8E467_23_0085) | 1 |
+| EP23 | [Geneanet • Éric Pfeiffer, Anne Catherine PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=anne+catherine) | 1 |
+| EP46 | [Geneanet • Éric Pfeiffer, Nicolas PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=nicolas) | 2 |
+| EP47 | [Geneanet • Éric Pfeiffer, Marguerite REEB, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=marguerite) | 2 |
+| EP92 | [Geneanet • Éric Pfeiffer, Georges PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=georges) | 2 |
+| EP93 | [Geneanet • Éric Pfeiffer, Catherine KLING, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=kling&p=catherine) | 2 |
+| EP94 | [Geneanet • Éric Pfeiffer, Jean Georges REEB, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+georges) | 2 |
+| EP95 | [Geneanet • Éric Pfeiffer, Marguerite SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=marguerite) | 2 |
+| EP184 | [Geneanet • Éric Pfeiffer, Jean PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=3&p=jean) | 2 |
+| EP185 | [Geneanet • Éric Pfeiffer, Catherine SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&p=catherine) | 2 |
+| EP187 | [Geneanet • Éric Pfeiffer, Jeannette Anne Dorothée GOSSÉ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jeannette+anne+dorothee) | 1 |
+| EP188 | [Geneanet • Éric Pfeiffer, Chrétien Blaise REEB, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=chretien+blaise) | 2 |
+| EP189 | [Geneanet • Éric Pfeiffer, Marie Gertrude MEYER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=meyer&p=marie+gertrude) | 2 |
+| EP190 | [Geneanet • Éric Pfeiffer, Antoine SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=antoine) | 2 |
+| EP191 | [Geneanet • Éric Pfeiffer, Catherine SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=catherine) | 2 |
+| EP368 | [Geneanet • Éric Pfeiffer, Jean PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=jean) | 2 |
+| EP369 | [Geneanet • Éric Pfeiffer, Catherine UNTEREINER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=3&p=catherine) | 2 |
+| EP370 | [Geneanet • Éric Pfeiffer, Laurent SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=5&p=laurent) | 2 |
+| EP371 | [Geneanet • Éric Pfeiffer, Catherine BERG, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=berg&p=catherine) | 2 |
+| EP374 | [Geneanet • Éric Pfeiffer, Jean GOSSÉ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jean) | 2 |
+| EP375 | [Geneanet • Éric Pfeiffer, Marie Élisabeth BIRCKER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=marie+elisabeth) | 2 |
+| EP376 | [Geneanet • Éric Pfeiffer, Joseph REEB, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=joseph) | 2 |
+| EP377 | [Geneanet • Éric Pfeiffer, Christine BACH, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bach&p=christine) | 2 |
+| EP378 | [Geneanet • Éric Pfeiffer, Laurent MEYER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=meyer&p=laurent) | 2 |
+| EP379 | [Geneanet • Éric Pfeiffer, Gertrude GOSSÉ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=gertrude) | 2 |
+| EP380 | [Geneanet • Éric Pfeiffer, Laurent SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=laurent) | 2 |
+| EP381 | [Geneanet • Éric Pfeiffer, Élisabeth BARDA, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=barda&p=elisabeth) | 2 |
+| EP382 | [Geneanet • Éric Pfeiffer, Jean Nicolas SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&p=jean+nicolas) | 2 |
+| EP383 | [Geneanet • Éric Pfeiffer, Jeannette KARBON, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=karbon&p=jeannette) | 2 |
+| EP736 | [Geneanet • Éric Pfeiffer, Georges Jacques PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=georges+jacques) | 2 |
+| EP737 | [Geneanet • Éric Pfeiffer, Anne Madeleine SISSON, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sisson&p=anne+madeleine) | 2 |
+| EP738 | [Geneanet • Éric Pfeiffer, Jean Jacques UNTEREINER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=1&p=jean+jacques) | 2 |
+| EP739 | [Geneanet • Éric Pfeiffer, Catherine SCHIRMANN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schirmann&oc=1&p=catherine) | 2 |
+| EP740 | [Geneanet • Éric Pfeiffer, Jean Pierre SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&p=jean+pierre) | 2 |
+| EP741 | [Geneanet • Éric Pfeiffer, Anne Marie UNTEREINER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=7&p=anne+marie) | 2 |
+| EP742 | [Geneanet • Éric Pfeiffer, Barthélémy BERG, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=berg&p=barthelemy) | 2 |
+| EP743 | [Geneanet • Éric Pfeiffer, Catherine JUNCKER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=juncker&p=catherine) | 2 |
+| EP748 | [Geneanet • Éric Pfeiffer, Jean Thomas GOSSÉ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jean+thomas) | 2 |
+| EP749 | [Geneanet • Éric Pfeiffer, Anne Marguerite BRIEDT, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=briedt&p=anne+marguerite) | 2 |
+| EP750 | [Geneanet • Éric Pfeiffer, Jean Jacques BIRCKER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&oc=1&p=jean+jacques) | 2 |
+| EP751 | [Geneanet • Éric Pfeiffer, Marie Catherine BAUMGARTEN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=baumgarten&p=marie+catherine) | 2 |
+| EP754 | [Geneanet • Éric Pfeiffer, Michel BACH, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bach&p=michel) | 2 |
+| EP755 | [Geneanet • Éric Pfeiffer, Christine LUTZ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=lutz&oc=2&p=christine) | 2 |
+| EP756 | [Geneanet • Éric Pfeiffer, Félix MEYER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=meyer&p=felix) | 2 |
+| EP757 | [Geneanet • Éric Pfeiffer, Élisabeth WILHELM, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=wilhelm&p=elisabeth) | 2 |
+| EP758 | [Geneanet • Éric Pfeiffer, Jean GOSSÉ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&oc=2&p=jean) | 2 |
+| EP759 | [Geneanet • Éric Pfeiffer, Élisabeth ISCH, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=isch&p=elisabeth) | 2 |
+| EP760 | [Geneanet • Éric Pfeiffer, Jean SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=jean) | 2 |
+| EP761 | [Geneanet • Éric Pfeiffer, Anne Élisabeth LUTZ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=lutz&p=anne+elisabeth) | 2 |
+| EP762 | [Geneanet • Éric Pfeiffer, Christophe BARDA, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=barda&p=christophe) | 2 |
+| EP763 | [Geneanet • Éric Pfeiffer, Anne Élisabeth BROSSEL, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=brossel&p=anne+elisabeth) | 2 |
+| EP764 | [Geneanet • Éric Pfeiffer, Nicolas SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=nicolas) | 2 |
+| EP765 | [Geneanet • Éric Pfeiffer, Anne Marie MASSERAN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=masseran&p=anne+marie) | 2 |
+| EP766 | [Geneanet • Éric Pfeiffer, Laurent KARBON, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=karbon&p=laurent) | 2 |
+| EP767 | [Geneanet • Éric Pfeiffer, Catherine NACHBAR, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=nachbar&p=catherine) | 2 |
+| EP1472 | [Geneanet • Éric Pfeiffer, Mathias PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=mathias) | 2 |
+| EP1473 | [Geneanet • Éric Pfeiffer, Christine BIRCKER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=christine) | 2 |
+| EP1474 | [Geneanet • Éric Pfeiffer, Jean Adam SISSON, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sisson&p=jean+adam) | 2 |
+| EP1475 | [Geneanet • Éric Pfeiffer, Marguerite UNTEREINER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=7&p=marguerite) | 2 |
+| EP1476 | [Geneanet • Éric Pfeiffer, Jean Mathias UNTEREINER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&p=jean+mathias) | 2 |
+| EP1477 | [Geneanet • Éric Pfeiffer, Anne Marie Madeleine SCHWARTZ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schwartz&p=anne+marie+madeleine) | 2 |
+| EP1478 | [Geneanet • Éric Pfeiffer, Jean Georges SCHIRMANN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schirmann&p=jean+georges) | 2 |
+| EP1479 | [Geneanet • Éric Pfeiffer, Anne Marguerite PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=anne+marguerite) | 2 |
+| EP1480 | [Geneanet • Éric Pfeiffer, Laurent SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=3&p=laurent) | 2 |
+| EP1481 | [Geneanet • Éric Pfeiffer, Anne Catherine MASSERAN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=masseran&p=anne+catherine) | 2 |
+| EP1482 | [Geneanet • Éric Pfeiffer, Laurent UNTEREINER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&p=laurent) | 2 |
+| EP1483 | [Geneanet • Éric Pfeiffer, Anne Élisabeth SINS, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=anne+elisabeth) | 2 |
+| EP1484 | [Geneanet • Éric Pfeiffer, Ulrich BERG, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=berg&p=ulrich) | 2 |
+| EP1485 | [Geneanet • Éric Pfeiffer, Christine WAGNER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=wagner&p=christine) | 2 |
+| EP1496 | [Geneanet • Éric Pfeiffer, Jean Martin GOSSÉ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jean+martin) | 2 |
+| EP1497 | [Geneanet • Éric Pfeiffer, Anne Marguerite LEHRER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=lehrer&p=anne+marguerite) | 2 |
+| EP1498 | [Geneanet • Éric Pfeiffer, Jean Michel BRIEDT, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=briedt&p=jean+michel) | 2 |
+| EP1499 | [Geneanet • Éric Pfeiffer, Catherine KLEIN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=klein&p=catherine) | 2 |
+| EP1500 | [Geneanet • Éric Pfeiffer, Henri BIRCKER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&oc=1&p=henri) | 2 |
+| EP1501 | [Geneanet • Éric Pfeiffer, Catherine BUCHHOLTZER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=buchholtzer&oc=1&p=catherine) | 2 |
+| EP1502 | [Geneanet • Éric Pfeiffer, Jean Martin BAUMGARTEN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=baumgarten&p=jean+martin) | 2 |
+| EP1503 | [Geneanet • Éric Pfeiffer, Anne Élisabeth FRICK, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=frick&p=anne+elisabeth) | 2 |
+| EP1520 | [Geneanet • Éric Pfeiffer, Jean SCHNEIDER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&p=jean) | 2 |
+| EP1521 | [Geneanet • Éric Pfeiffer, Anne Marguerite MULLER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=muller&p=anne+marguerite) | 2 |
+| EP1522 | [Geneanet • Éric Pfeiffer, Jean LUTZ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=lutz&p=jean) | 2 |
+| EP1523 | [Geneanet • Éric Pfeiffer, Anne Marie MULLER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=muller&oc=1&p=anne+marie) | 2 |
+| EP1524 | [Geneanet • Éric Pfeiffer, Laurent BARDA, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=barda&p=laurent) | 2 |
+| EP1525 | [Geneanet • Éric Pfeiffer, Élisabeth KRAFT, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=kraft&p=elisabeth) | 2 |
+| EP1526 | [Geneanet • Éric Pfeiffer, Joseph BROSSEL, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=brossel&p=joseph) | 2 |
+| EP1527 | [Geneanet • Éric Pfeiffer, Catherine BLEICHER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bleicher&p=catherine) | 2 |
+| EP1530 | [Geneanet • Éric Pfeiffer, Antoine MASSERAN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=masseran&p=antoine) | 2 |
+| EP1531 | [Geneanet • Éric Pfeiffer, Anne Catherine HESS, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=hess&p=anne+catherine) | 2 |
+| EP1532 | [Geneanet • Éric Pfeiffer, Jean Jacques KARBON, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=karbon&p=jean+jacques) | 2 |
+| EP1533 | [Geneanet • Éric Pfeiffer, Anne Madeleine THIRION, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=thirion&p=anne+madeleine) | 2 |
+| EP1534 | [Geneanet • Éric Pfeiffer, Jacques VOISIN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=voisin&p=jacques) | 2 |
+| EP1535 | [Geneanet • Éric Pfeiffer, Catherine VÜST, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=vust&p=catherine) | 2 |
+| EP2944 | [Geneanet • Éric Pfeiffer, Jean Adam PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=jean+adam) | 3 |
+| EP2945 | [Geneanet • Éric Pfeiffer, Madeleine LEHMANN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=lehmann&p=madeleine) | 3 |
+| EP2946 | [Geneanet • Éric Pfeiffer, Mathias BIRCKER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=mathias) | 2 |
+| EP2947 | [Geneanet • Éric Pfeiffer, Marie Anne Élisabeth SINS, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=marie+anne+elisabeth) | 2 |
+| EP2948 | [Geneanet • Éric Pfeiffer, Jacques SISSON, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sisson&p=jacques) | 2 |
+| EP2949 | [Geneanet • Éric Pfeiffer, Marie Élisabeth SCHNITZLER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schnitzler&p=marie+elisabeth) | 2 |
+| EP2950 | [Geneanet • Éric Pfeiffer, Mathias UNTEREINER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&p=mathias) | 4 |
+| EP2951 | [Geneanet • Éric Pfeiffer, Anne Marie KRUM, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=krum&p=anne+marie) | 4 |
+| EP2954 | [Geneanet • Éric Pfeiffer, Nicolas SCHWARTZ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schwartz&p=nicolas) | 2 |
+| EP2955 | [Geneanet • Éric Pfeiffer, Anne Marie JOST, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=jost&p=anne+marie) | 2 |
+| EP2956 | [Geneanet • Éric Pfeiffer, Frédéric SCHIRMANN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schirmann&p=frederic) | 2 |
+| EP2957 | [Geneanet • Éric Pfeiffer, Élisabeth THIEBAUT, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=thiebaut&p=elisabeth) | 2 |
+| EP2962 | [Geneanet • Éric Pfeiffer, Jean Theobald MASSERAN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=masseran&p=jean+theobald) | 2 |
+| EP2963 | [Geneanet • Éric Pfeiffer, Christine FIEGEL, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=fiegel&p=christine) | 2 |
+| EP2964 | [Geneanet • Éric Pfeiffer, Jean UNTEREINER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=untereiner&oc=3&p=jean) | 2 |
+| EP2965 | [Geneanet • Éric Pfeiffer, Élisabeth KLEIN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=klein&p=elisabeth) | 2 |
+| EP2966 | [Geneanet • Éric Pfeiffer, Jean Emmerich SINS, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=jean+emmerich) | 2 |
+| EP2967 | [Geneanet • Éric Pfeiffer, Agnès LEHMANN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=lehmann&p=agnes) | 2 |
+| EP2968 | [Geneanet • Éric Pfeiffer, Jean BERG, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=berg&oc=1&p=jean) | 2 |
+| EP2969 | [Geneanet • Éric Pfeiffer, Marie HUBER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=huber&p=marie) | 2 |
+| EP2996 | [Geneanet • Éric Pfeiffer, Jean BRIEDT, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=briedt&p=jean) | 2 |
+| EP2997 | [Geneanet • Éric Pfeiffer, Anne Eve DROLL, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=droll&p=anne+eve) | 2 |
+| EP2998 | [Geneanet • Éric Pfeiffer, Jean KLEIN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=klein&p=jean) | 2 |
+| EP2999 | [Geneanet • Éric Pfeiffer, Marguerite METZGER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=metzger&oc=1&p=marguerite) | 2 |
+| EP3000 | [Geneanet • Éric Pfeiffer, Veit BIRCKER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=veit) | 2 |
+| EP3001 | [Geneanet • Éric Pfeiffer, Agnès SINS, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=agnes) | 2 |
+| EP5994 | [Geneanet • Éric Pfeiffer, Mathias DROLL, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=droll&oc=1&p=mathias) | 2 |
+| EP5995 | [Geneanet • Éric Pfeiffer, Marie Catherine JOST, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=jost&p=marie+catherine) | 2 |
+| EP5996 | [Geneanet • Éric Pfeiffer, Velten KLEIN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=klein&p=velten) | 2 |
+| EP5997 | [Geneanet • Éric Pfeiffer, Appolonia ARLEN, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=arlen&p=appolonia) | 2 |
+| EP5998 | [Geneanet • Éric Pfeiffer, Jean METZGER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=metzger&oc=1&p=jean) | 2 |
+| EP5999 | [Geneanet • Éric Pfeiffer, Anne Madeleine BÉCANNE, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=becanne&p=anne+madeleine) | 2 |
+| EP6000 | [Geneanet • Éric Pfeiffer, Elias BIRCKER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=elias) | 3 |
+| EP6001 | [Geneanet • Éric Pfeiffer, Marie ZELF, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=zelf&p=marie) | 3 |
+| EP6002 | [Geneanet • Éric Pfeiffer, Georges SINS, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&oc=1&p=georges) | 3 |
+| EP6003 | [Geneanet • Éric Pfeiffer, Marie GEYER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=geyer&p=marie) | 3 |
+| EP960088 | [Geneanet • Éric Pfeiffer, Jean Nicolas GOSSÉ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=jean+nicolas) | 0 |
+| EP960090 | [Geneanet • Éric Pfeiffer, Marie Anne PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=3&p=marie+anne) | 0 |
+| EP960091 | [Geneanet • Éric Pfeiffer, Jacques PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=jacques) | 0 |
+| EP960092 | [Geneanet • Éric Pfeiffer, Alphonse PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=alphonse) | 0 |
+| EP960093 | [Geneanet • Éric Pfeiffer, Marie PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=marie) | 0 |
+| EP960094 | [Geneanet • Éric Pfeiffer, Georges PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=7&p=georges) | 0 |
+| EP960095 | [Geneanet • Éric Pfeiffer, Léon PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=leon) | 0 |
+| EP960096 | [Geneanet • Éric Pfeiffer, Léon PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=leon) | 0 |
+| EP960097 | [Geneanet • Éric Pfeiffer, Cécile Catherine PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=cecile+catherine) | 0 |
+| EP960106 | [Geneanet • Éric Pfeiffer, Georges PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=georges) | 0 |
+| EP960107 | [Geneanet • Éric Pfeiffer, Marie PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=1&p=marie) | 0 |
+| EP960109 | [Geneanet • Éric Pfeiffer, Antoine GOSSÉ, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gosse&p=antoine) | 0 |
+| EP960110 | [Geneanet • Éric Pfeiffer, Célestine ANDRÈS, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=andres&p=celestine) | 0 |
+| EP960111 | [Geneanet • Éric Pfeiffer, Marie Anne PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=4&p=marie+anne) | 0 |
+| EP960112 | [Geneanet • Éric Pfeiffer, Alphonse PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=alphonse) | 0 |
+| EP960113 | [Geneanet • Éric Pfeiffer, Léon PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=leon) | 0 |
+| EP960114 | [Geneanet • Éric Pfeiffer, Marthe PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=marthe) | 0 |
+| EP960115 | [Geneanet • Éric Pfeiffer, Joséphine Augustine PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=josephine+augustine) | 0 |
+| EP960116 | [Geneanet • Éric Pfeiffer, Aloyse PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=2&p=aloyse) | 0 |
+| EP960117 | [Geneanet • Éric Pfeiffer, Léonie Caroline PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=leonie+caroline) | 0 |
+| EP960118 | [Geneanet • Éric Pfeiffer, Joseph PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=3&p=joseph) | 0 |
+| EP960119 | [Geneanet • Éric Pfeiffer, Clémence PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=clemence) | 0 |
+| EP960120 | [Geneanet • Éric Pfeiffer, Albert PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=albert) | 0 |
+| EP960121 | [Geneanet • Éric Pfeiffer, Émile PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=emile) | 0 |
+| EP960122 | [Geneanet • Éric Pfeiffer, Hélène PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=helene) | 0 |
+| EP960123 | [Geneanet • Éric Pfeiffer, Émile Lucien PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=emile+lucien) | 0 |
+| EP960124 | [Geneanet • Éric Pfeiffer, Anne Léonie GOTHIER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=gothier&p=anne+leonie) | 0 |
+| EP960125 | [Geneanet • Éric Pfeiffer, Georges Frédéric PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=georges+frederic) | 0 |
+| EP960126 | [Geneanet • Éric Pfeiffer, Marie Léonie PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=marie+leonie) | 0 |
+| EP960127 | [Geneanet • Éric Pfeiffer, Barbe Lucie PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=barbe+lucie) | 0 |
+| EP960128 | [Geneanet • Éric Pfeiffer, Léon PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&oc=3&p=leon) | 0 |
+| EP960129 | [Geneanet • Éric Pfeiffer, Léon Alfred PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=leon+alfred) | 0 |
+| EP960130 | [Geneanet • Éric Pfeiffer, Jean Julien MULLER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=muller&p=jean+julien) | 0 |
+| EP960131 | [Geneanet • Éric Pfeiffer, Catherine WEBER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=weber&oc=2&p=catherine) | 0 |
+| EP960143 | [Geneanet • Éric Pfeiffer, Alexandre Camille PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=alexandre+camille) | 0 |
+| EP960144 | [Geneanet • Éric Pfeiffer, Bernard PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=bernard) | 0 |
+| EP960145 | [Geneanet • Éric Pfeiffer, Rose POKORNY, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pokorny&p=rose) | 0 |
+| EP960146 | [Geneanet • Éric Pfeiffer, Rose PFEIFFER, généalogie familiale](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=rose) | 0 |
+| ESC1 | [Archives d’Alsace • Eschwiller, 4 E 133 /4, mariage Pfeiffer et Reeb du 14 novembre 1871, n° 2, vue 2 à droite](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2) | 7 |
+| ESC2 | [Archives d’Alsace • Eschwiller, 4 E 133 /4, certificat de publication délivré à Siewiller le 8 novembre 1871, vue 4](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_4) | 1 |
+| ESC3 | [Archives d’Alsace • Eschwiller, 4 E 104 /9, table décennale des mariages de 1863 à 1872, vue 3](https://archives67.alsace.eu/ark:/78665/1931629/img:FRAD067_0098NUM13400070_3) | 1 |
+| SIE23 | [Archives d’Alsace • Siewiller, 4 E 104 /13, table des décès de 1883 à 1892, vue 9](https://archives67.alsace.eu/ark:/78665/2091288/img:FRAD067_0098NUM46700160_09) | 1 |
+| SIE24 | [Archives d’Alsace • Siewiller, 4 E 467 /9, décès de Margaretha Pfeiffer née Reeb, 31 août 1884, acte n° 8 du 1er septembre, vue 6](https://archives67.alsace.eu/ark:/78665/2091656/img:FRAD067_0098NUM46704000_06) | 4 |
+| SIE25 | [Archives d’Alsace • Siewiller, 4 E 467 /9, décès de Nicolas Pfeiffer, célibataire, 30 novembre 1885, n° 16, vue 13](https://archives67.alsace.eu/ark:/78665/2091657/img:FRAD067_0098NUM46704040_13) | 1 |
+| SIE26 | [AD Moselle • Merlebach, décès d’Anne Pfeiffer, 17 juillet 1937, n° 54, en bas à droite · 9 NUM /8E462, vue 424](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/424) | 1 |
+| VEC5 | [AD Moselle • Veckersviller, Marie Élisabeth Pfeiffer, 25 janvier 1807, deuxième naissance à droite · 9 NUM /706EC1, vue 250](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/250) | 2 |
+| VEC6 | [AD Moselle • Veckersviller, Catherine Pfeiffer, 6 octobre 1812, deuxième naissance à droite · 9 NUM /706EC1, vue 312](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/312) | 2 |
+| VEC7 | [AD Moselle • Veckersviller, décès de Catherine Pfeiffer, 28 avril 1813, à droite · 9 NUM /706EC1, vue 335](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/335) | 1 |
+| VEC8 | [AD Moselle • Veckersviller, Henri Pfeiffer, 30 juillet 1814, à droite · 9 NUM /706EC1, vue 343](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/343) | 1 |
+| VEC9 | [AD Moselle • Veckersviller, décès de Henry Pfeiffer, 27 mars 1815, en bas à droite · 9 NUM /706EC1, vue 375](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/375) | 1 |
+| VEC10 | [AD Moselle • Veckersviller, Martin Pfeiffer, 22 mars 1816, en haut à gauche · 9 NUM /706EC1, vue 381](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/381) | 2 |
+| VEC11 | [AD Moselle • Veckersviller, décès de Martin Pfeiffer, 8 février 1818, n° 2 en bas à droite · 9 NUM /706EC1, vue 423](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/423) | 1 |
+| VEC12 | [AD Moselle • Veckersviller, Jean Nicolas Pfeiffer, 21 juillet 1820, n° 8 · 9 NUM /706EC1, vue 442](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/442) | 1 |
+| VEC13 | [AD Moselle • Veckersviller, décès de Jean Pfeiffer, 28 septembre 1855, n° 11 · 9 NUM /706EC2, vue 229](https://www.archives57.com/ark:/23948/1450816.1829182/dao/0/229) | 3 |
+| VEC14 | [AD Moselle • Veckersviller, Jean Peiffer né le 3 et baptisé le 4 août 1779, n° 20 à gauche · 9 NUM /706ED/GG2, vue 74](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/74) | 3 |
+| VEC15 | [AD Moselle • Veckersviller, mariage Peiffer et Untereiner, 28 juillet 1778, n° 21 à droite · 9 NUM /706ED/GG2, vue 69](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/69) | 5 |
+| VEC16 | [AD Moselle • Veckersviller, décès de Jean Pfeiffer, 23 août 1789, n° 13 à gauche · 9 NUM /706ED/GG2, vue 126](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/126) | 1 |
+| VEC17 | [AD Moselle • Veckersviller, décès de Jacques Georges Peiffer, 30 décembre 1778, n° 26 en bas à gauche · 9 NUM /706ED/GG2, vue 70](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/70) | 2 |
+| VEC18 | [AD Moselle • Veckersviller, Catherine Untereiner, 5 avril 1762, deuxième baptême à gauche · 9 NUM /706ED/GG1, vue 146](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/146) | 3 |
+| VEC19 | [AD Moselle • Veckersviller, Jean Pfeiffer né le 15 et baptisé le 16 avril 1753, deuxième acte à gauche · 9 NUM /706ED/GG1, vue 126](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/126) | 3 |
+| VEC20 | [AD Moselle • Veckersviller, mariage Untereiner et Schirman, 20 janvier 1750, en bas à droite · 9 NUM /706ED/GG1, vue 165](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/165) | 7 |
+| VEC21 | [AD Moselle • Veckersviller, mariage Untereiner et Schirman, suite et signatures en haut à gauche · 9 NUM /706ED/GG1, vue 166](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/166) | 4 |
+| VEC22 | [AD Moselle • Veckersviller, décès de Catherine Schirman, 30 brumaire an XIV, à droite · 9 NUM /706EC1, vue 247](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/247) | 1 |
+| VEC23 | [AD Moselle • Veckersviller, décès de Madelaine Sisson, 19 octobre 1777, n° 25 à droite · 9 NUM /706ED/GG2, vue 63](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/63) | 2 |
+| MIT1 | [AD Moselle • Mittersheim, Catherine Berg née et baptisée le 8 janvier 1751, en bas de page · 9 NUM /473ED/GG3, vue 279](https://www.archives57.com/ark:/23948/817758.1826259/dao/0/279) | 3 |
+| PFDC | [Fichier des décès • Pfeiffer, dates et numéros des actes relevés par commune](https://www.acte-deces.fr/recherche-deces-famille-pfeiffer) | 0 |
+| GEO67134 | [API Découpage administratif • Centre de Eschwiller](https://geo.api.gouv.fr/communes/67134?fields=nom,code,centre) | 1 |
+| GEO67136 | [API Découpage administratif • Centre de Eywiller](https://geo.api.gouv.fr/communes/67136?fields=nom,code,centre) | 1 |
+| VEC24 | [AD Moselle • Veckersviller, décès de Jacques Untereiner, 18 novembre 1786, n° 19 · 9 NUM /706ED/GG2, vue 114](https://www.archives57.com/ark:/23948/1154810.1829188/dao/0/114) | 1 |
+| VEC25 | [AD Moselle • Veckersviller, naissance et baptême d’Anna Catharina Schirman, 15 mai 1722, à gauche · 9 NUM /706ED/GG1, vue 17](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/17) | 3 |
+| VEC26 | [AD Moselle • Veckersviller, décès de Georges Schirman, 29 janvier 1757, en haut à droite · 9 NUM /706ED/GG1, vue 141](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/141) | 1 |
+| VEC27 | [AD Moselle • Veckersviller, autre Georges Schirman, époux de Suzanne Muller, 26 mars 1757 · 9 NUM /706ED/GG1, vue 142](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/142) | 1 |
+| VEC28 | [AD Moselle • Veckersviller, sépulture de Marguerite Peiffer, épouse Schirman, 18 janvier 1733, à droite · 9 NUM /706ED/GG1, vue 63](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/63) | 1 |
+| VEC29 | [AD Moselle • Veckersviller, décès de Jean Mathias Untereiner, 21 janvier 1744, au milieu à droite · 9 NUM /706ED/GG1, vue 108](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/108) | 1 |
+| VEC30 | [AD Moselle • Veckersviller, décès d’Anne Madeleine Schwartz, 3 janvier 1766, à droite · 9 NUM /706ED/GG1, vue 192](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/192) | 1 |
+| VEC31 | [AD Moselle • Veckersviller, décès de Catherine Untereiner, veuve Peifer, 27 décembre 1832, n° 8, en bas à droite · 9 NUM /706EC1, vue 634](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/634) | 1 |
+| VEC32 | [AD Moselle • Veckersviller, décès de Catherine Untereiner, suite en haut à gauche · 9 NUM /706EC1, vue 635](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/635) | 1 |
+| VEC33 | [AD Moselle • Veckersviller, autre Catherine Untereiner décédée le 10 février 1834, n° 2 · 9 NUM /706EC1, vue 662](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/662) | 1 |
+| VEC34 | [AD Moselle • Veckersviller, mariage Peiffer et Wunderlich, 3 décembre 1829, n° 3, en bas à droite · 9 NUM /706EC1, vue 586](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/586) | 2 |
+| VEC35 | [AD Moselle • Veckersviller, mariage Peiffer et Wunderlich, suite à gauche · 9 NUM /706EC1, vue 587](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/587) | 2 |
+| VEC36 | [AD Moselle • Veckersviller, table des décès, Catherine Untereiner, décembre 1832 · 9 NUM /8E706, vue 25](https://www.archives57.com/ark:/23948/1206666.1899810/dao/0/25) | 1 |
+| MIT2 | [AD Moselle • Mittersheim, Barthélemy Berg, mort le 6 avril 1761, p. 97 à droite · 9 NUM /473ED/GG1, vue 52](https://www.archives57.com/ark:/23948/1158590.1826256/dao/0/52) | 2 |
+| MIT3 | [AD Moselle • Mittersheim, Catherine Junker, morte le 30 mars 1769, p. 210 à gauche · 9 NUM /473ED/GG1, vue 116](https://www.archives57.com/ark:/23948/1158590.1826256/dao/0/116) | 2 |
+| MIT4 | [AD Moselle • Mittersheim, naissance de Jean Henri Berg le 14 avril 1730, en bas · 9 NUM /473ED/GG3, vue 82](https://www.archives57.com/ark:/23948/817758.1826259/dao/0/82) | 1 |
+| MIT5 | [AD Moselle • Mittersheim, baptême de Jean Henri Berg le 15 avril 1730, suite en haut · 9 NUM /473ED/GG3, vue 83](https://www.archives57.com/ark:/23948/817758.1826259/dao/0/83) | 1 |
+| MIT6 | [AD Moselle • Mittersheim, naissance et baptême de Jean Berg, 14 décembre 1731 · 9 NUM /473ED/GG3, vue 90](https://www.archives57.com/ark:/23948/817758.1826259/dao/0/90) | 1 |
+| MIT7 | [AD Moselle • Mittersheim, mariage de Jean Berg et Marguerite Wahl, 11 juin 1754 · 9 NUM /473ED/GG3, vue 340](https://www.archives57.com/ark:/23948/817758.1826259/dao/0/340) | 1 |
+| LF1 | [AD Moselle • Stiring-Wendel, naissance de Maria Leidinger, 3 octobre 1874, n° 152, en bas à droite · 9 NUM /663EC6, vue 157](https://www.archives57.com/ark:/23948/1448833.1828641/dao/0/157) | 2 |
+| LF2 | [AD Moselle • Stiring-Wendel, naissance de Jacob Leidinger, 5 novembre 1876, n° 172 et décès en marge, à gauche · 9 NUM /663EC7, vue 99](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/99) | 2 |
+| LF3 | [AD Moselle • Stiring-Wendel, mariage de Johann Hoffmann et Margaretha Schmitt, veuve Leidinger, 7 janvier 1886, n° 1 · 9 NUM /663EC10, vue 86](https://www.archives57.com/ark:/23948/1462199.1828645/dao/0/86) | 3 |
+| LF4 | [AD Moselle • Stiring-Wendel, signatures au mariage Hoffmann et Schmitt, 7 janvier 1886 · 9 NUM /663EC10, vue 88](https://www.archives57.com/ark:/23948/1462199.1828645/dao/0/88) | 1 |
+| LF5 | [AD Moselle • Stiring-Wendel, table des décès, Catharina Arnoul le 15 mars 1908, n° 17, et une autre entrée en 1909, en bas à droite · 9 NUM /8E663, vue 328](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/328) | 1 |
+| LF6 | [AD Moselle • Falck, naissance d’Anne Leidinger, 5 janvier 1854, n° 1, début en bas à droite · 9 NUM /1MIE208/2, vue 21](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/21) | 1 |
+| LF7 | [AD Moselle • Falck, mariage de Pierre Leidinger et Catherine Decker, 12 mai 1856, n° 18, en bas à droite · 9 NUM /1MIE208/2, vue 59](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/59) | 4 |
+| LF8 | [AD Moselle • Falck, suite du mariage du 12 mai 1856, parents de Catherine Decker, à gauche · 9 NUM /1MIE208/2, vue 60](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/60) | 1 |
+| LF9 | [AD Moselle • Falck, décès d’Élisabeth Nessler, 13 mars 1860, n° 12, en haut à gauche · 9 NUM /1MIE208/2, vue 125](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/125) | 4 |
+| LF10 | [AD Moselle • Falck, décès de Peter Leidinger, époux de Catherine Decker, 7 octobre 1883, n° 10, à gauche · 9 NUM /208EC2, vue 468](https://www.archives57.com/ark:/23948/1465563.1822193/dao/0/468) | 2 |
+| LF11 | [CNAHES • Inventaire des Archives de la Moselle, 1675 W, service de la médaille de la Famille française, 1946–1995](https://www.cnahes.org/le-cnahes-en-regions/grand-est/histoire-recherche-et-transmission-en-grand-est-2/fonds-documentaire/) | 1 |
+| LF12 | [Archives de la Moselle • Se servir des archives industrielles pour enrichir sa généalogie, p. 4, Lormines, 101 J](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/industries.pdf#page=5) | 1 |
+| LF13 | [Archives de la Moselle • Se servir des archives industrielles pour enrichir sa généalogie, p. 5, secours et retraites, 136 J](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/industries.pdf#page=6) | 1 |
 
 ## Pistes annexes
 
