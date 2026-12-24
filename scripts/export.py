@@ -60,6 +60,18 @@ for n,p in ppl.items():
         death_refs.setdefault(n,[record])
         if p.get('wedding'):
             marriage_refs.setdefault(n,[k for k in ('HB'+str(n*2),'HB'+str(n*2+1),record) if k in src])
+birth_refs.update({45:['VA4','VA3'],385:['TE19','TE16'],716:['RM6','RM9'],718:['RM12'],719:['RM13']})
+death_refs.update({1434:['RM19'],1435:['RM20'],90:['VA7','KA1'],179:['RM4'],384:['TE16','TE3'],385:['TE17'],716:['RM6'],717:['RM7'],718:['RM12'],719:['RM13'],768:['TE8'],771:['TE22']})
+marriage_refs.update({10:['LB1','LB2'],21:['TJ42','TJ43','SF1'],42:['TJ84','TJ85','SB1'],43:['SF2','SF3'],
+                      84:['TJ168','TJ169','SB1'],168:['TJ336','TJ337','SB1'],169:['TJ338','TJ339'],
+                      192:['TE4'],336:['TJ672','SB1'],338:['TJ676','TJ677'],358:['RM6','RM7'],
+                      384:['TE1'],385:['TE21'],672:['TJ1344','SB1'],676:['TJ1352','TJ1353'],
+                      716:['RM14'],768:['TE5'],1344:['TJ2688','SB1','SB2']})
+for n,p in ppl.items():
+    if p.get('saar'):
+        refs=[ref for ref in p['sources'] if ref.startswith(('TJ','LB','SB','SF'))]
+        birth_refs[n]=refs
+        death_refs[n]=refs
 month = dict(zip("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
                  "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()))
 month.update(vers='ABT', avant='BEF', après='AFT', entre='BET', et='AND', **{'1er':'1'})
@@ -70,7 +82,7 @@ def place(x):
     if x.endswith((' (Allemagne)',' (Autriche)',' (Luxembourg)',' (Suisse)')):return x[:-1].replace(' (',', ')
     if x=='Sarrelouis (Saarlouis)':return 'Saarlouis, Sarre, Allemagne'
     if x.endswith(' (Sarre)'):return x[:-8]+', Sarre, Allemagne'
-    if x.endswith((' (Marne)',' (Bouches-du-Rhône)',' (Bas-Rhin)',' (Meurthe-et-Moselle)',' (Haute-Garonne)')):
+    if x.endswith((' (Marne)',' (Bouches-du-Rhône)',' (Bas-Rhin)',' (Haut-Rhin)',' (Meurthe-et-Moselle)',' (Haute-Garonne)')):
         return x[:-1].replace(' (',', ')+', France'
     return x
 
@@ -261,6 +273,27 @@ raw('1 LANG French')
 text_line(1,'NOTE','Fichier de travail contenant des données de personnes vivantes et des hypothèses non vérifiées. Respecter les restrictions de chaque fiche.')
 raw('0 @U1@ SUBM')
 raw('1 NAME Nicolas Pieper')
+# Additional siblings in the same register, kept apart when the given names differ.
+other_children = [
+    (940001,10,'Karl Johann','BREYER','M','13 JUN 1903','Falck','BR29 BR30',False,'Déclaré le 19 juin. Le père Christian, mineur, signe.'),
+    (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','NL1',False,'Index de la naissance n° 70. Identification avec Anne Breyer à vérifier.'),
+    (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','LB1 FI24',True,'Relevé de naissance cité dans la généalogie de Luca Breyer.'),
+    (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','LB1 FI24',True,'Relevé de naissance cité dans la généalogie de Luca Breyer.'),
+    (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','LB1 FI24 MID1',True,'Naissance et filiation à comparer au registre.'),
+    (940006,13,'Sophie','WALTER','F','19 APR 1913','Merlebach','FI17 LY66 LY42 LY43',True,'Mariage probable avec Louis Rinner en 1932.'),
+    (940007,13,'Alfred','WALTER','M','13 JUN 1914','Merlebach','FI17 LY66 LY67',True,'Le décès du 10 septembre 1914 au même nom reste à contrôler.'),
+    (940008,13,'Anne Marie','WALTER','F','17 JUL 1918','Merlebach','FI17 LY66 LY68 FI10 FI11',True,'Mariage probable avec Léon Mank en 1938.'),
+    (940009,13,'Alfred Georges','WALTER','M','26 MAY 1921','Merlebach','FI17 LY66 WA1',True,'Décès n° 361 de 2008. Comparer les noms des parents avec ceux du mariage de Rose.'),
+    (940010,12,'Johann','LEYDINGER','M','9 AUG 1904','Sainte-Marie-aux-Chênes','LY25 LY23',False,'Mariage à Schœneck en septembre 1927. Mention marginale au registre.'),
+    (940011,96,'Élisabeth','KIEFFER','F','6 DEC 1817','Falck','TE12 TE13',False,'Son père, Pierre Kieffer ou Leydinger, la reconnaît à la naissance.'),
+    (940012,96,'Marguerite','LEIDINGER','F','28 APR 1830','Falck','TE18',False,'Déclaration de son père Pierre, charpentier à Falck.'),
+    (940013,768,'Anne Marguerite','LEIDINGER','F','','Téterchen','TE10',False,'Baptême de 1718, à distinguer de celui de Simon en 1721.'),
+    (940014,384,'Marguerite','LEIDINGER','F','11 OCT 1754','Téterchen','TE9',False,'Fille du cordonnier Simon et de Marguerite Schneider.'),
+    (940015,385,'Jean Nicolas','POSSERT','M','','Falck','TE21 TE4 TE16',False,'Tisserand et témoin des mariages de sa sœur Anne.'),
+    (940016,88,'Catherine','KUPPER','F','','Ormersviller','OR3 OR4',False,'Épouse Frédéric Bour en 1814. Sa mère Cécile et elle font une croix au mariage.'),
+    (940018,192,'Anne Marie','LEIDINGER','F','11 SEP 1789','Téterchen','TE25 TE26',False,'Son père Peter Leidinger signe le baptême le jour même.'),
+    (940017,716,'Anna Maria','RIMELIN','F','','Heimsbrunn (Haut-Rhin)','RM15',False,'Même couple de parents au baptême de Vincent en 1702.')
+]
 for n in sorted(ppl):
     p=ppl[n]
     person(n,p['given'],p['surname'],'M' if n==1 or n%2==0 else 'F',n in (1,3,7),'Willy' if n==4 else '')
@@ -320,7 +353,31 @@ for n in sorted(ppl):
     if n==89:occupation('Journalière',['KA7','KA5'])
     if n in (96,97,194):occupation(p['occupation'],['LY30','LY31'],'1848','Falck')
     if n==192:occupation('Charpentier',['LY32'],'1819','Falck')
-    if n==384:occupation('Charpentier',['LY36'],'','Téterchen')
+    if n==20:occupation('Mineur',['BR29'],'19 JUN 1903','Falck')
+    if n in (84,168,338,676,1352):occupation(p['occupation'],['TJ'+str(n)])
+    if n==181:occupation('Ménagère',['VA7'],'1844','Großrosseln (Sarre)')
+    if n in (358,359):occupation(p['occupation'],['RM4'])
+    if n==384:
+        occupation('Fileur de laine',['TE4','TE3'],'1787','Téterchen')
+        occupation('Journalier',['TE25','TE26'],'1789','Téterchen')
+        occupation('Charpentier',['LY36'],'','Téterchen')
+        text_line(2,'NOTE','Dans la déclaration du décès du fils en 1871.')
+    if n==385:event('BAPM','14 OCT 1757','Falck',['TE19'])
+    if n==716:
+        event('BAPM','17 AUG 1702','Heimsbrunn (Haut-Rhin)',['RM9'])
+        text_line(2,'NOTE','Rapprochement à confirmer au mariage de 1735.')
+    if n==768:
+        event('BAPM','16 FEB 1721','Téterchen',['TE6','TE7'])
+        text_line(2,'NOTE','Jour lu sur le second exemplaire.')
+        occupation('Cordonnier',['TE2','TE9','TE8'],'1750','Téterchen')
+    if n==770:
+        occupation('Manœuvre',['TE19'],'1757','Falck')
+        occupation('Mineur',['TE22','TE4'],'','Falck')
+    if n==1432:
+        event('BAPM','1667','Heimsbrunn (Haut-Rhin)',['RM16'])
+        text_line(2,'NOTE','Identification probable d’après le nom du père dans le mariage de 1692.')
+    if n==1537:event('BAPM','23 JAN 1701','Téterchen',['TE11'])
+    if n==2866:occupation('Juré',['RM14'],'1692','Heimsbrunn (Haut-Rhin)')
     if n==176:
         occupation('Tailleur de pierres',['OR1','KA7'],'8 JAN 1803','Ormersviller')
         occupation('Maçon',['OR2'],'4 AUG 1803','Ormersviller')
@@ -370,7 +427,7 @@ for n in sorted(ppl):
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (5,7,12,13,46,179,358,359,4229,5029) or 'HB'+str(n) in p['sources']:raw('2 STAT challenged')
+        if n in (5,7,10,12,13,46,179,192,358,359,384,716,717,1432,4229,5029) or p.get('saar') or 'HB'+str(n) in p['sources']:raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
@@ -452,16 +509,30 @@ collateral=[
 ]
 for i,f,given,sex,birth,death,town,ref in collateral:
     person(i,given,'VACHS' if f==45 else 'KUPPER',sex,private=False)
-    refs=[ref,'KP10'] if i==930013 else [ref]
+    refs={930013:[ref,'KP10'],930019:['VA5','VA6',ref]}.get(i,[ref])
     event('BIRT',birth,'Merlebach',refs)
     if death:event('DEAT',death,town,refs)
     if i==930014:occupation('Pâtre et journalier',[ref])
     raw(f'1 FAMC @F{f}@')
-    raw('2 STAT challenged')
+    if i!=930019:raw('2 STAT challenged')
     if i==930013:raw('1 FAMS @F930005@')
     if i==930014:raw('1 FAMS @F930006@')
-    text_line(1,'NOTE','Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.')
+    text_line(1,'NOTE',('Naissance déclarée par son père. ' if i==930019 else 'Filiation proposée par Édouard Jacobs. ')+'La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.')
     cite(refs)
+for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
+    person(i,given,surname,sex,private=False)
+    if birth or i==940016:event('BIRT',birth,town,refs.split())
+    if i==940013:event('BAPM','30 NOV 1718',town,['TE10'])
+    if i==940015:
+        event('BAPM','DEC 1754',town,['TE21'])
+        occupation('Tisserand',['TE4','TE16'],'1787','Falck')
+    if i==940017:event('BAPM','OCT 1698',town,['RM15'])
+    if i==940009:event('DEAT','7 DEC 2008','Freyming-Merlebach',['WA1'])
+    if i==940010:event('DEAT','24 JUL 1962','Freyming',['LY25'])
+    raw(f'1 FAMC @F{f}@')
+    if doubt:raw('2 STAT challenged')
+    text_line(1,'NOTE',note)
+    cite(refs.split())
 person(930020,'Jacques','ALBRECHT','M',private=False)
 event('BAPM','7 JUL 1895','Guerting',['KP16'])
 event('DEAT','9 MAY 1968','Saint-Avold',['KP16'])
@@ -656,7 +727,7 @@ for (dad,mum),kids in links.items():
     if key==6:
         raw('1 CHIL @I920002@')
         raw('1 CHIL @I930003@')
-    for i,f,*_ in collateral:
+    for i,f,*_ in collateral+other_children:
         if f==key:raw(f'1 CHIL @I{i}@')
     if key==15:
         raw('1 CHIL @I920006@')
@@ -687,6 +758,9 @@ for (dad,mum),kids in links.items():
     if key==3:
         text_line(1,'NOTE','La filiation de Patrick reste à comparer à celle de Chantal.')
         cite(['LY4','LY61'])
+    if key==10:
+        text_line(1,'NOTE','Guillaume est rattaché à ce couple par les filtres du mariage de 1920. Contrôler le texte de l’acte n° 39.')
+        cite(['BR4','BR5','FI21','FI22','FI23','BR29','NL1'])
     if key==12:
         text_line(1,'NOTE','Seul le mariage du couple en 1904 est établi. Parents probables d’Émile selon les tables et les rôles dans les mariages de 1928.')
         cite(['LY1','LY73','FI18','FI19','FI20'])
@@ -785,7 +859,9 @@ assert '1 MARR' not in records['@F13@']
 for child,flag in [(12,'leydinger'),(13,'walter')]:
     assert '2 STAT challenged' in records[f'@I{child}@']
     assert {n for n,p in ppl.items() if p.get(flag)}==set(ancestry(child,set()))-{child}
-for ch in (2,5,6,7,9,11,12,14,15,22,24,31,39,44,45,46,48,89,91,96,179,183,366,367,732,734,1464):
+for child in (10,43,192,384,716):
+    assert '2 STAT challenged' in records[f'@I{child}@']
+for ch in (2,5,6,7,9,10,11,12,14,15,21,22,24,31,39,42,43,44,45,46,48,84,89,91,96,168,169,179,183,192,336,338,358,366,367,384,385,672,676,716,732,734,768,1344,1464):
     family=records[f'@F{ch}@']
     assert family.count('1 MARR')==1
     assert '2 DATE '+datefr(ppl[ch]['wedding'].partition(' à ')[0]) in family
@@ -802,14 +878,18 @@ added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
 added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930022))
 added_families+=sum(f'@F{i}@' in records for i in range(930001,930007))
 assert (added_relatives,added_families)==(28,10)
-for i in [930001,930003,*[r[0] for r in collateral]]:
+assert '2 STAT challenged' not in records['@I930019@']
+for i in [930001,930003,*[r[0] for r in collateral if r[0]!=930019]]:
     assert '2 STAT challenged' in records[f'@I{i}@']
 for i in [930004,930006]:
     assert f'1 ASSO @I{i}@' in records['@I6@']
     assert '1 ASSO @I6@' in records[f'@I{i}@']
     assert f'1 CHIL @I{i}@' not in records['@F6@']
 assert not any(item.startswith('1 WIFE') for item in records['@F930004@'])
-relatives=added_relatives+1+len(recent)+len(muller)+len(pieper)+sum(2+len(kids) for *_,kids in sisters)+len(crouvoisier)
+for i,f,_,_,_,_,_,_,doubt,_ in other_children:
+    assert ('2 STAT challenged' in records[f'@I{i}@'])==doubt
+    assert f'1 CHIL @I{i}@' in records[f'@F{f}@']
+relatives=added_relatives+len(other_children)+1+len(recent)+len(muller)+len(pieper)+sum(2+len(kids) for *_,kids in sisters)+len(crouvoisier)
 assert sum(i.startswith('@I') for i in records)==len(ppl)+relatives
 assert sum(i.startswith('@F') for i in records)==len(links)+len(sisters)+len(pieper_families)+len(recent_families)+added_families
 assert {i for i in records if i.startswith('@S')}=={f'@S{code}@' for code in src}

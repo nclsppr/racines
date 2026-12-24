@@ -48,6 +48,11 @@ function renderTree(){
  let bar=$('#focusbar');bar.hidden=root===1;bar.innerHTML=`<button data-home>← Nicolas</button><span>Ascendance de ${e(nameOf(P[root]))}</span>`;
  if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="183">Branche Bonhomme · 11 générations →</button>';
  if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="44">Branche Kupper · 13 générations →</button>';
+ if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="21">Branche Trunzler · 10 générations →</button>';
+ if(root===21&&pistes)bar.innerHTML+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre">Les Breyer en Sarre</button><button class="under" data-branch="168">Les ancêtres du maître d’école →</button>';
+ if(root===168)bar.innerHTML+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-dossier="sarre" data-section="9">Le maître d’école</button>';
+ if(root===6&&pistes)bar.innerHTML+='<button class="under" data-branch="192">Falck et Téterchen · 10 générations →</button>';
+ if(root===192)bar.innerHTML+='<button class="under" data-branch="6">← Lucien</button><button class="under" data-dossier="originesleydinger" data-section="19">Kieffer ou Leydinger</button>';
  if(root===44&&pistes)bar.innerHTML+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-branch="354">Huth et Meyer · jusqu’à la 13ᵉ génération →</button>';
  if(root===354)bar.innerHTML+='<button class="under" data-branch="44">← André Kupper</button><button class="under" data-dossier="siersthal">Les familles du pays de Bitche</button>';
  if(root===6)bar.innerHTML+='<button class="under" data-dossier="originesleydinger" data-section="17">Les parents d’Émile</button><button class="under" data-dossier="parentsrose">Les parents de Rose</button><button class="under" data-dossier="fratries">Les fratries</button>';

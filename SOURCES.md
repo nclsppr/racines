@@ -456,7 +456,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LY66 | [AD Moselle • Merlebach, table des naissances, Walter, Sophie le 19 avril 1913 n° 54, Alfred, Georges, Élise, Anne Marie et Alfred Georges, à gauche · 9 NUM /8E462, vue 219](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) | 3 |
 | VA1 | [AD Moselle • Merlebach, mariage de Nicolas Vax et Suzanne Wirig le 2 mars 1840, parents du marié, en bas à droite · 9 NUM /462EC2, vue 756](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/756) | 4 |
 | VA2 | [AD Moselle • Merlebach, mariage Vax–Wirig, parents de l’épouse à gauche, témoins, marques et signatures à droite · 9 NUM /462EC2, vue 757](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/757) | 7 |
-| VA3 | [AD Moselle • Merlebach, naissance de Suzanne, 8 janvier 1841, suite de l’acte n° 1 en haut à gauche · 9 NUM /462EC2, vue 773](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/773) | 1 |
+| VA3 | [AD Moselle • Merlebach, naissance de Suzanne, 8 janvier 1841, suite de l’acte n° 1 en haut à gauche · 9 NUM /462EC2, vue 773](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/773) | 3 |
 | KA1 | [AD Moselle • Merlebach, mariage n° 36 d’André Kupper et Suzanne Vachs le 12 mai 1859, époux et parents · 9 NUM /462EC3, vue 357](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357) | 7 |
 | KA2 | [AD Moselle • Merlebach, mariage n° 36, témoins et signatures · 9 NUM /462EC3, vue 358](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/358) | 3 |
 | KA3 | [AD Moselle • Siersthal, naissance d’André Kupper, le 5 janvier 1834, acte n° 2 · 9 NUM /654EC3, vue 103](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/103) | 3 |
@@ -588,25 +588,118 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | OR2 | [AD Moselle • Ormersviller, Gaspard Kupper père, décès le 16 thermidor an XI, en haut à droite · 9 NUM /530EC1, vue 222](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/222) | 3 |
 | OR3 | [AD Moselle • Ormersviller, Catherine Kupper et Frédéric Bour, mariage du 16 août 1814 · 9 NUM /530EC1, vue 411](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/411) | 3 |
 | OR4 | [AD Moselle • Ormersviller, Cécile Huth, décès n° 37 du 26 novembre 1828, à droite · 9 NUM /530EC1, vue 631](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/631) | 4 |
-| RM1 | [Geneanet • anniedupere1, Jean Frédéric Rimlinger, à Siersthal](https://gw.geneanet.org/anniedupere1?lang=en&n=rimlinger&oc=1&p=jean+frederic) | 5 |
+| RM1 | [Geneanet • anniedupere1, Jean Frédéric Rimlinger, à Siersthal](https://gw.geneanet.org/anniedupere1?lang=en&n=rimlinger&oc=1&p=jean+frederic) | 3 |
 | RM2 | [Geneanet • anniedupere1, Anne Haffner, à Siersthal](https://gw.geneanet.org/anniedupere1?lang=en&n=haffner&p=anne) | 5 |
 | FI18 | [Filae • Freyming-Merlebach, mariages en 1928, Jean Leydinger cité comme père, conjointe Marguerite Mohr](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) | 3 |
 | FI19 | [Filae • Freyming-Merlebach, mariages en 1928, Marguerite Mohr citée comme mère, conjoint Jean Leydinger](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2) | 3 |
 | FI20 | [Filae • Freyming-Merlebach, mariages en 1928, carte du résultat de Jean Leydinger et Marguerite Mohr](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2&tab=2) | 3 |
 | RM3 | [AD Moselle • Siersthal, mort d’Anne Hafner le 8 floréal an XIII, à droite · 9 NUM /654EC1, vue 345](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/345) | 2 |
-| CB1 | [Geneanet • Jean Leydinger et Marguerite Mohr, arbre de Chantal Bausmayer](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean) | 1 |
+| CB1 | [Geneanet • Jean Leydinger et Marguerite Mohr, arbre de Chantal Bausmayer](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean) | 3 |
 | CB2 | [Geneanet • Charles Jacques Leydinger et sa fratrie, arbre de Chantal Bausmayer](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&oc=0&p=jean+charles) | 0 |
 | CB3 | [Geneanet • Erick Leydinger, arbre de Chantal Bausmayer](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=erick) | 0 |
 | AE1 | [Archive en ligne • Mosellans incorporés de force, relevé d’après le Service historique de la Défense à Caen](https://www.archiveenligne.fr/2021/07/17/incorpores-de-force-2/) | 0 |
 | GR1 | [Geneanet • Pierre Leidinger, arbre de Gilbert Renard](https://gw.geneanet.org/grenard?lang=fr&n=leidinger&p=pierre) | 1 |
-| SM1 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1893 à 1902, page à lire après la lettre L · vue 60](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/60) | 0 |
-| SM2 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, page à lire après la lettre L · vue 75](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/75) | 0 |
+| SM1 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1893 à 1902, suite, lettre P, vue 60](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/60) | 0 |
+| SM2 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, Heinrich et Erna Johanna Mohr, à droite · 9 NUM /8E612, vue 75](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/75) | 1 |
 | MID1 | [matchID • Moteur de recherche dans le fichier des décès de l’Insee](https://deces.matchid.io/) | 0 |
-| LB1 | [Geneanet • Christian Breyer et Joséphine Sabine Truntzler, arbre de Luca Breyer](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) | 0 |
+| LB1 | [Geneanet • Christian Breyer et Joséphine Sabine Truntzler, arbre de Luca Breyer](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) | 5 |
 | RO1 | [Ville de Freyming-Merlebach • Joseph Rohr, monographie de Merlebach, 1957 (PDF)](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf) | 0 |
-| TE1 | [AD Moselle • Téterchen, mariage de Simon Leidinger et Marguerite Schneider, 9 février 1745 · 9 NUM /670ED1E3, vue 20](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) | 1 |
-| TE2 | [AD Moselle • Téterchen, baptême de Pierre Leidinger, 2 février 1750, à droite · 9 NUM /670ED1E3, vue 60](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) | 1 |
-| TE3 | [AD Moselle • Téterchen, sépulture de Pierre Leidinger, époux d’Anne Possert, février 1792 · 9 NUM /5E461, vue 23](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/23) | 2 |
+| TE1 | [AD Moselle • Téterchen, mariage de Simon Leidinger et Marguerite Schneider, 9 février 1745 · 9 NUM /670ED1E3, vue 20](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) | 6 |
+| TE2 | [AD Moselle • Téterchen, baptême de Pierre Leidinger, 2 février 1750, à droite · 9 NUM /670ED1E3, vue 60](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) | 3 |
+| TE3 | [AD Moselle • Téterchen, sépulture de Pierre Leidinger, époux d’Anne Possert, février 1792 · 9 NUM /5E461, vue 23](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/23) | 3 |
+| FI21 | [Filae • Relevés associatifs des mariages de 1920, Guillaume Breyer né en 1897, Chrétien Breyer et Joséphine Sabine Trunzler dans les champs des parents](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&ffn=Chr%C3%A9tien&fln=Breyer&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) | 3 |
+| FI22 | [Filae • Relevés associatifs des mariages de 1920, Guillaume Breyer, épouse Marie Kupper, mère Joséphine Sabine Trunzler](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&pfn=Marie&pln=Kupper&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) | 2 |
+| FI23 | [Filae • Relevés associatifs des mariages de 1920, Joséphine Sabine Trunzler et Chrétien Breyer, rôle de mère](https://www.filae.com/search?ln=Trunzler&fn=Jos%C3%A9phine+Sabine&pln=Breyer&pfn=Chr%C3%A9tien&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) | 3 |
+| FI24 | [Filae • Actes autour de Freyming et Merlebach, père Christian Breyer, 1880–1950](https://www.filae.com/search?ln=Breyer&ffn=Christian&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) | 2 |
+| FI25 | [Filae • Actes autour de Freyming et Merlebach, père Chrétien Breyer, 1880–1950](https://www.filae.com/search?ln=Breyer&ffn=Chr%C3%A9tien&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) | 2 |
+| BR28 | [AD Moselle • Freyming, table des mariages, Anne Breyer le 1ᵉʳ juin 1920, n° 36 · 9 NUM /8E243, vue 186](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/186) | 1 |
+| NL1 | [Historisch Centrum Limburg • Heerlen, état civil, 12.038, registre 33, naissance n° 70 de Josephina Maria Breijer, 27 février 1907, index Open Archieven](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) | 3 |
+| LB2 | [Geneanet • Luca Breyer, Joséphine Sabine Truntzler](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) | 2 |
+| LB3 | [Geneanet • Luca Breyer, Paul Trunzler](https://gw.geneanet.org/lbreyer?lang=fr&n=trunzler&p=paul) | 1 |
+| LB4 | [Geneanet • Luca Breyer, Margarethe Karoline Forster](https://gw.geneanet.org/lbreyer?lang=fr&n=forster&p=margarethe+karoline+margaretha+karolina) | 1 |
+| LB5 | [Geneanet • Luca Breyer, Johann Trunzler](https://gw.geneanet.org/lbreyer?lang=fr&n=trunzler&p=johann) | 1 |
+| LB6 | [Geneanet • Luca Breyer, Katharina Burtin](https://gw.geneanet.org/lbreyer?lang=fr&n=burtin&p=katharina) | 1 |
+| LB7 | [Geneanet • Luca Breyer, Johann Peter Forster](https://gw.geneanet.org/lbreyer?lang=fr&n=forster&p=johann+peter) | 2 |
+| LB8 | [Geneanet • Luca Breyer, Katharine Elisabetha Huppert](https://gw.geneanet.org/lbreyer?lang=fr&n=huppert&p=katharine+elisabetha) | 1 |
+| TJ21 | [Geneanet • Édouard Jacobs, Josephine Trunzler, d’après Burg et Treinen](https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&oc=1&p=josephine) | 2 |
+| TJ42 | [Geneanet • Édouard Jacobs, Paul Trunzler](https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&p=paul) | 1 |
+| TJ43 | [Geneanet • Édouard Jacobs, Margarethe Karoline Forster](https://gw.geneanet.org/ejacobs?lang=fr&n=forster&p=margarethe+karoline) | 1 |
+| TJ84 | [Geneanet • Édouard Jacobs, Johann Trunzler, charpentier](https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&oc=1&p=johann) | 1 |
+| TJ85 | [Geneanet • Édouard Jacobs, Katharina Burtin](https://gw.geneanet.org/ejacobs?lang=fr&n=burtin&p=katharina) | 1 |
+| TJ168 | [Geneanet • Édouard Jacobs, Joes Trunzler, maître d’école](https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&p=joes) | 3 |
+| TJ169 | [Geneanet • Édouard Jacobs, Anna Maria Mang](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=anna+maria) | 3 |
+| TJ336 | [Geneanet • Édouard Jacobs, Joes Petrus Truntzler](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&oc=1&p=joes+petrus) | 4 |
+| TJ337 | [Geneanet • Édouard Jacobs, Anna Margarethe Everhard](https://gw.geneanet.org/ejacobs?lang=fr&n=everhard&p=anna+margarethe) | 2 |
+| TJ672 | [Geneanet • Édouard Jacobs, Joes Nikolaus Truntzler](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=joes+nikolaus) | 3 |
+| TJ1344 | [Geneanet • Édouard Jacobs, Joes Samuel Truntzler](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=joes+samuel) | 4 |
+| TJ2688 | [Geneanet • Édouard Jacobs, Johann Jacob Truntzler](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=johann+jacob) | 2 |
+| TJ338 | [Geneanet • Édouard Jacobs, Matthias Mang](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=matthias) | 3 |
+| TJ339 | [Geneanet • Édouard Jacobs, Anna Eva Burg](https://gw.geneanet.org/ejacobs?lang=fr&n=burg&p=anna+eva) | 1 |
+| TJ676 | [Geneanet • Édouard Jacobs, Johannes Mang](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=johannes) | 3 |
+| TJ677 | [Geneanet • Édouard Jacobs, Anna Fischer](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=4&p=anna) | 1 |
+| TJ1352 | [Geneanet • Édouard Jacobs, Michael Mang](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=michael) | 4 |
+| TJ1353 | [Geneanet • Édouard Jacobs, Agnes Klein](https://gw.geneanet.org/ejacobs?lang=fr&n=klein&p=agnes) | 1 |
+| SB1 | [Verein für Heimatkunde im Kreis Saarlouis • Index de Berus, six unions Truntzler, dont Johann et Anna Maria Mang, p. 176](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-berus.pdf#page=176) | 13 |
+| SB2 | [Verein für Heimatkunde im Kreis Saarlouis • Index de Bous, variantes Trunzler et Merling, p. 470](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=470) | 3 |
+| SB3 | [Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, Nikolaus Breyer et Maria Langenfeld, mariage de 1852, p. 53](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=53) | 3 |
+| SF1 | [Ahnen im Saarland • Büch, n° 1482, mariage de Paul et Margaretha, p. 182](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=182) | 7 |
+| SF2 | [Ahnen im Saarland • Büch, n° 1471, foyer Forster–Huppert, p. 180](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=180) | 7 |
+| SF3 | [Ahnen im Saarland • Karrenbauer, n° 800 et 801, Johann Sebastian et Johann Peter, p. 98](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=98) | 2 |
+| SF4 | [Ahnen im Saarland • Karrenbauer, n° 812, Margaretha Karolina Forster, p. 100](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=100) | 2 |
+| SF5 | [Ahnen im Saarland • Karrenbauer, n° 2029, fratrie Forster, p. 257](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=257) | 3 |
+| BR29 | [AD Moselle • Falck, naissance n° 9 de Karl Johann Breyer, 13 juin 1903, à droite · 9 NUM /208EC5, vue 107](https://www.archives57.com/ark:/23948/1487315.1822196/dao/0/107) | 3 |
+| VA4 | [AD Moselle • Merlebach, naissance de Suzanne Vachs, 8 janvier 1841, n° 1, début en bas à droite · 9 NUM /462EC2, vue 772](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/772) | 3 |
+| VA5 | [AD Moselle • Merlebach, début de l’acte de naissance de Pierre Vachs en décembre 1844, en bas à droite · 9 NUM /462EC2, vue 880](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/880) | 2 |
+| VA6 | [AD Moselle • Merlebach, Pierre Vachs, né le 13 décembre 1844, fin de l’acte en haut à gauche · 9 NUM /462EC2, vue 881](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/881) | 2 |
+| VA7 | [AD Moselle • Merlebach, décès de Nicolas Vachs le 27 décembre 1844, n° 40, en bas à droite · 9 NUM /462EC2, vue 882](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/882) | 4 |
+| RM4 | [AD Moselle • Siersthal, Catherine Rimlinger, décès n° 73 du 26 août 1835, en bas à droite · 9 NUM /654EC3, vue 168](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/168) | 3 |
+| RM5 | [Cercle généalogique de Metz • Siersthal, microfilm 626 071, registres paroissiaux de 1682 à 1785, p. 39](https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=39) | 2 |
+| RM6 | [Geneanet • anniedupere1, Vincent Rimlinger de Heimsbrunn](https://gw.geneanet.org/anniedupere1?lang=fr&n=rimlinger&p=vincent) | 5 |
+| RM7 | [Geneanet • anniedupere1, Anne Élisabeth Wurtz](https://gw.geneanet.org/anniedupere1?lang=fr&n=wurtz&p=anne+elisabeth) | 5 |
+| RM8 | [Généalogie Ott-Masson • Vincent Rimlinger et la graphie Rimelin à Heimsbrunn](https://genealogie.ott-masson.fr/genatoile/pag680.html) | 3 |
+| RM9 | [Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, baptême de Vincentius le 17 août 1702, EDEPOT/141/RP/2, vue 21, p. 36, à gauche. Consultation du 24 décembre 2026](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/5c78877d-c2ec-4f7e-80dc-1399c50fff8c) | 3 |
+| RM10 | [Geneanet • Gérard Birg, Catherine Rimlinger](https://gw.geneanet.org/birggerard1?lang=en&n=rimlinger&oc=87&p=catherine) | 1 |
+| RM11 | [Geneanet • Gérard Birg, Anne Haffner](https://gw.geneanet.org/birggerard1?lang=en&n=haffner&oc=11&p=anne) | 1 |
+| RM12 | [Geneanet • Gérard Birg, Nicolas Haffner](https://gw.geneanet.org/birggerard1?lang=en&n=haffner&oc=30&p=nicolas) | 1 |
+| RM13 | [Geneanet • Gérard Birg, Barbe Philippe](https://gw.geneanet.org/birggerard1?lang=en&n=philippe&oc=4&p=barbe) | 1 |
+| SM3 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1893 à 1902, lettre M, à droite · 9 NUM /8E612, vue 59](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/59) | 1 |
+| TE4 | [AD Moselle • Falck, mariage de Pierre Leidinger et Anne Possert le 16 janvier 1787, n° 203, bas à gauche et suite à droite · 9 NUM /208ED/GG4, vue 44](https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/44) | 6 |
+| TE5 | [AD Moselle • Téterchen, mariage de Pierre Leidinger et Élisabeth Crauser le 8 février 1718, en bas à droite · 9 NUM /670ED1E1, vue 50](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) | 6 |
+| TE6 | [AD Moselle • Téterchen, baptême de Simon, février 1721, à droite · 9 NUM /670ED1E1, vue 42](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/42) | 3 |
+| TE7 | [AD Moselle • Téterchen, double du baptême de Simon, février 1721, à gauche · 9 NUM /670ED1E2, vue 2](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/2) | 1 |
+| TE8 | [AD Moselle • Téterchen, décès de Simon Leidinger le 26 mars 1755 et inhumation le lendemain · 9 NUM /670ED1E3, vue 108](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/108) | 1 |
+| TE9 | [AD Moselle • Téterchen, Marguerite Leidinger, 11 octobre 1754, en haut à gauche · 9 NUM /670ED1E3, vue 103](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/103) | 2 |
+| TE10 | [AD Moselle • Téterchen, baptême d’Anne Marguerite, 30 novembre 1718, à droite · 9 NUM /670ED1E1, vue 39](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/39) | 2 |
+| TE11 | [AD Moselle • Téterchen, baptême d’Élisabeth Crauser le 23 janvier 1701, en haut à gauche · 9 NUM /670ED1E1, vue 14](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/14) | 3 |
+| TE12 | [AD Moselle • Falck, naissance d’Élisabeth, fille de Pierre Kieffer ou Leydinger et Élisabeth Nesseler, n° 22, 6 décembre 1817 · 9 NUM /1MIE208/1, vue 175](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/175) | 3 |
+| TE13 | [AD Moselle • Falck, table, naissance d’Élisabeth Kieffer, 6 décembre 1817 · 9 NUM /1MIE208/1, vue 176](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/176) | 2 |
+| TE14 | [Geneanet • Édouard Jacobs, Anne Possert et ses deux unions](https://gw.geneanet.org/ejacobs?lang=en&n=possert&p=anne) | 2 |
+| TE15 | [Geneanet • Hubert Betting, Élisabeth Crauser, baptême à comparer au registre](https://gw.geneanet.org/hbetting?lang=en&n=crauser&p=elisabeth) | 2 |
+| TE16 | [AD Moselle • Téterchen, mariage n° 2, veuve Anne Possert et Jean Kieffer, 15 janvier 1793 · 9 NUM /5E461, vue 50](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/50) | 5 |
+| TE17 | [AD Moselle • Falck, décès d’Anne Posser le 25 juillet 1830 chez son fils Pierre Leidinger, n° 29 · 9 NUM /1MIE208/1, vue 354](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/354) | 2 |
+| TE18 | [AD Moselle • Falck, naissance de Marguerite, fille du charpentier Pierre Leidinger, 28 avril 1830, n° 24 · 9 NUM /1MIE208/1, vue 352](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/352) | 2 |
+| TE19 | [AD Moselle • Falck, naissance le 13 et baptême le 14 octobre 1757 d’Anne Posser, n° 22, en bas à gauche · 9 NUM /208ED/GG2, vue 115](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/115) | 3 |
+| TE20 | [Geneanet • Bernard Billet, Madeleine Leidinger et son père Albert](https://gw.geneanet.org/bernardbillet?lang=en&n=leidinger&p=madeleine) | 1 |
+| RM14 | [Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 97, p. 185, mariage Rimelin et Meyerin du 26 février 1692. Consultation du 24 décembre 2026](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/e9e00d6a-1574-45da-ac97-93dbd08fc18e) | 5 |
+| RM15 | [Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 19, p. 32, baptême d’Anna Maria Rimelin en octobre 1698. Consultation du 24 décembre 2026](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/7c99c5f5-fa18-4741-b5f8-68526440af10) | 3 |
+| BR30 | [AD Moselle • Falck, table, Carl Johann Breyer n° 9 du 13 juin 1903, à droite · 9 NUM /8E208, vue 67](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/67) | 2 |
+| FI26 | [Filae • Anne Breyer, parents Christian ou Chrétien et Joséphine Trunzler, deux années de naissance](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Anne&sy=1885&ey=1955&mfn=Jos%C3%A9phine&ffn=Christian+Chr%C3%A9tien&fln=Breyer&yf=5) | 2 |
+| TR1 | [Bistumsarchiv Trier • Inventaire des registres, mars 2026, Holz, Saint-Joseph, état civil de Heusweiler](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=152) | 1 |
+| TR2 | [Bistumsarchiv Trier • Inventaire des registres, mars 2026, Heusweiler, Maria Heimsuchung, baptêmes Kb 3, 1856–1893](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=146) | 1 |
+| TR3 | [Bistumsarchiv Trier • Inventaire des registres, mars 2026, Berus, Saint-Martin, registres Kb 1 et 2, état civil d’Überherrn](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=31) | 3 |
+| TE21 | [AD Moselle • Falck, mariage de Gaspard Bosert et Marguerite Sackstetter, 12 novembre 1754, n° 16, puis baptême de Jean Nicolas, n° 17 · 9 NUM /208ED/GG2, vue 101](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/101) | 7 |
+| TE22 | [AD Moselle • Falck, décès de Marguerite Sackstetter, veuve de Gaspard Possert, le 12 mars 1785, n° 142 · 9 NUM /208ED/GG4, vue 28](https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/28) | 5 |
+| TE23 | [Geneanet • Édouard Jacobs, deux sœurs Sacksteder à distinguer](https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&oc=1&p=anne+marguerite) | 1 |
+| TE24 | [Geneanet • Édouard Jacobs, Gaspard Bossert et la piste d’Altforweiler](https://gw.geneanet.org/ejacobs?lang=en&n=bossert&p=gaspard) | 3 |
+| TE25 | [AD Moselle • Téterchen, naissance d’Anne Marie Leidinger, 11 septembre 1789, bas à droite · 9 NUM /670ED1E5, vue 52](https://www.archives57.com/ark:/23948/1164669.1828720/dao/0/52) | 2 |
+| TE26 | [AD Moselle • Téterchen, suite du baptême d’Anne Marie Leidinger, signature de Peter, en haut à gauche · 9 NUM /670ED1E5, vue 53](https://www.archives57.com/ark:/23948/1164669.1828720/dao/0/53) | 2 |
+| RM16 | [Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 50, p. 96, baptême de Nicolaus Rimelin en 1667. Consultation du 24 décembre 2026](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/1dfacbe1-abb8-49e2-8e0d-151886a8e34c) | 3 |
+| RM17 | [Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 52, p. 101, baptêmes de Maria Meyerin et de Joannes Theobaldus Rimelin en 1671. Consultation du 24 décembre 2026](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/3022e603-8d64-4d3b-8c91-4c52cf73df5d) | 4 |
+| RM18 | [Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 87, p. 170, mariage de Jean Thiébaut et Madeleine le 4 février 1663. Consultation du 24 décembre 2026](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/c0554430-d97b-435b-81db-59255fc86be1) | 3 |
+| RM19 | [Geneanet • Gérard Birg, Frédéric Wurtz](https://gw.geneanet.org/birggerard1?lang=en&n=wurtz&p=frederic) | 2 |
+| RM20 | [Geneanet • Gérard Birg, Barbe Jung](https://gw.geneanet.org/birggerard1?lang=en&n=jung&oc=16&p=barbe) | 2 |
+| RM21 | [Geneanet • Gérard Birg, Anne Élisabeth Wurtz](https://gw.geneanet.org/birggerard1?lang=en&n=wurtz&p=anne+elisabeth) | 3 |
+| RM22 | [Geneanet • Gérard Birg, Vincent Rimlinger](https://gw.geneanet.org/birggerard1?lang=en&n=rimlinger&p=vincent) | 1 |
 
 ## Pistes annexes
 

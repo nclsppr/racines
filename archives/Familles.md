@@ -748,7 +748,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Les pistes des généalogistes atteignent treize générations en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 117 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 156 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -908,21 +908,21 @@ Sources · [KP4](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=andre) · [K
 
 ### Quatre naissances chez les Vachs
 
-Après Suzanne née en janvier 1841, le même arbre donne trois autres enfants à Nicolas Vachs et Suzanne Wirig. Élisabeth, née le 6 février 1842, ne vit qu’un jour. Catherine naît le 11 mars 1843 et Pierre le 13 décembre 1844. Leur père serait mort le 27 décembre 1844, deux semaines après la naissance de Pierre. Le dernier acte de l’année à retrouver est donc celui du décès de Nicolas.
+Suzanne est née chez ses parents le 8 janvier 1841 à trois heures du matin. Le relevé Jacobs donne Élisabeth le 6 février 1842, morte le lendemain, puis Catherine le 11 mars 1843. Le 13 décembre 1844 à huit heures du soir, un garçon naît chez Nicolas Vachs et Suzanne Wirig. Le père choisit le prénom de Pierre. Le 27 décembre à neuf heures du matin, deux semaines après la naissance de son fils, Nicolas meurt à 28 ans. Le registre de Merlebach nomme ses parents Georges et Anne Marie, domiciliés à Großrosseln.
 
-Sources · [KP5](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=suzanne) · [KP6](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=nicolas) · [KP7](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=suzanne) · [KP21](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=elisabeth) · [KP22](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=catherine) · [KP23](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=pierre)
+Sources · [VA4](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/772) · [VA3](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/773) · [KP21](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=elisabeth) · [KP22](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=catherine) · [VA5](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/880) · [VA6](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/881) · [VA7](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/882) · [KA1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357)
 
-### Une famille Breyer passée de la Sarre à Freyming
+### Chrétien Breyer et Joséphine Sabine Trunzler
 
-Voici une piste nouvelle pour les parents de Guillaume. Christian Breyer, né à Holz en Sarre le 31 octobre 1858, épouse Joséphine Sabine Truntzler à Wadgassen le 28 octobre 1885. L’arbre de Luca Breyer leur donne des enfants nés à Wadgassen de 1886 à 1888, puis à Falck en 1903 et à Freyming de 1909 à 1915. Entre 1888 et 1903, on ne sait pas où vit le couple. Guillaume naît justement dans cet intervalle, à Hamborn en 1897, avant de devenir mineur à Merlebach. Les dates et le parcours sont compatibles, rien de plus. Aucun document consulté ne nomme Guillaume dans cette famille. Sa naissance à Hamborn, son mariage n° 39 de 1920 ou son dossier de naturalisation donneraient les noms de ses parents.
+Deux recherches dans les mariages de 1920 désignent ce couple comme parents probables de Guillaume, époux de Marie Kupper. À Falck en 1903, l’acte de naissance de Karl Johann, leur fils, indique que Christian est mineur et que le nom de jeune fille de Joséphine Sabine est Trunzler. En 1907, on retrouve les deux parents aux Pays-Bas sous les noms de Breijer et Trunzler.
 
-Sources · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true) · [DU3](https://www.duisburg.de/vv/oe/dezernat-VI/41/4/stadtarchiv)
+Sources · [FI21](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&ffn=Chr%C3%A9tien&fln=Breyer&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI22](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&pfn=Marie&pln=Kupper&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI23](https://www.filae.com/search?ln=Trunzler&fn=Jos%C3%A9phine+Sabine&pln=Breyer&pfn=Chr%C3%A9tien&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [BR29](https://www.archives57.com/ark:/23948/1487315.1822196/dao/0/107) · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine)
 
-### Mathilde, Jean, Charles, Anne, Catherine, Paul et Philippe
+### Les enfants de Christian et Joséphine
 
-L’arbre de Luca Breyer attribue huit enfants à Christian et Joséphine. Un premier Jean, né en juin 1887, meurt au mois d’août. Mathilde naît en 1886 et Jean en 1888 à Wadgassen, Charles Jean le 13 juin 1903 à Falck, Anne le 27 février 1907, puis Catherine le 15 novembre 1909, Paul le 18 septembre 1911 et Philippe le 26 août 1915 à Freyming. L’arbre confond Charles Jean avec le Jean mort en 1887. L’Insee confirme les décès de Catherine à Freyming-Merlebach le 24 mai 2000, n° 164, et de Philippe à Boulay le 10 décembre 1994, n° 83. Leur mère Joséphine meurt en 1953 à Emmersweiler, le village natal de Jacques Breyer. Un lien entre les deux familles Breyer reste à chercher.
+Dans la généalogie de Luca Breyer, on retrouve Mathilde et deux Johann dans les années 1880 à Wadgassen. Une confusion entre deux enfants masque la naissance de Karl Johann à Falck en 1903. L’acte n° 9 du registre de Falck distingue les deux garçons. Pour Anne, les relevés renvoient à 1895 et 1907. Les naissances de Catherine en 1909, de Paul en 1911 et de Philippe en 1915 conduisent ensuite à Freyming.
 
-Sources · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [MID1](https://deces.matchid.io/) · [BR18](https://gw.geneanet.org/breyer1955?lang=fr&n=muller&p=marie)
+Sources · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [BR29](https://www.archives57.com/ark:/23948/1487315.1822196/dao/0/107) · [BR30](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/67) · [FI26](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Anne&sy=1885&ey=1955&mfn=Jos%C3%A9phine&ffn=Christian+Chr%C3%A9tien&fln=Breyer&yf=5) · [FI24](https://www.filae.com/search?ln=Breyer&ffn=Christian&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en)
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
@@ -1020,17 +1020,17 @@ La recherche Filae avec Émile Pierre Leydinger et Rose Walter comme parents fai
 
 Sources · [FI1](https://www.filae.com/search?ln=Leydinger&ffn=Emile+Pierre&fln=Leydinger&mfn=Rose&mln=Walter) · [FI2](https://www.filae.com/search?fn=Irene&ln=Leydinger&pln=Hewener&pfn=Gauthier) · [FI5](https://blog.myheritage.fr/2021/12/myheritage-publie-359-millions-de-donnees-historiques-francaises-supplementaires/) · [LY46](https://www.libramemoria.com/defunts/hewener-irene/7654701e9ba24e6abf41ab0cc6babdcc) · [LY45](https://deces.matchid.io/id/qbSMCE3eXi15) · [MH3](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Irene+fnmo.1+ln.Leydinger+lnmsrs.false) · [MH7](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Lucien+fnmo.1+ln.Leydinger+lnmsrs.false)
 
-### Et si Émile Pierre était inscrit sous le nom de Mohr ?
+### Émile aurait-il porté le nom de Mohr ?
 
-Aucun Emil Peter Leydinger n’a été trouvé dans les tables de Sainte-Marie-aux-Chênes entre 1893 et 1912. Une explication reste à tester. Jean Leydinger et Marguerite Mohr se marient le 2 janvier 1904. Un fils né avant cette date aurait pu être déclaré sous le nom de sa mère, puis légitimé par le mariage. Il se trouverait alors à la lettre M et non à la lettre L. Trois vérifications sont possibles, les pages qui suivent la lettre L dans les deux tables des naissances, une mention de légitimation dans l’acte de mariage n° 1 de 1904, et les naissances de Püttlingen, le village de Marguerite. Les rôles des parents dans l’index de 1928 appuient la piste du couple, sans démontrer cette hypothèse de naissance avant mariage.
+La table de Sainte-Marie-aux-Chênes de 1893 à 1902 ne donne aucun Mohr. Celle de 1903 à 1912 mentionne Heinrich en 1910 et Erna Johanna en 1911. Aucun Emil Peter. Le mariage du 2 janvier 1904 ne mentionne pas de légitimation et la place prévue pour une déclaration est barrée. Ces documents ne soutiennent donc pas une naissance sous le nom de Mohr dans cette commune. Ils ne donnent pas davantage le lieu de naissance d’Émile.
 
-Sources · [SM1](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/60) · [SM2](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/75) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY56](https://gedbas.genealogy.net/person/show/1400729741) · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean)
+Sources · [SM3](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/59) · [SM1](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/60) · [SM2](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/75) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY56](https://gedbas.genealogy.net/person/show/1400729741) · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean)
 
 ### Avant Falck, les Leidinger de Téterchen
 
-La sépulture de février 1792 dit Pierre Leidinger, époux d’Anne Possert, fileur de laine, âgé d’environ 42 ans. Jean Nicolas Possert, tisserand à Falck, fait partie de ses beaux-frères. La naissance du fils reste à retrouver pour vérifier un éventuel décès du père avant sa naissance. Le 2 février 1750, un Pierre est baptisé à Téterchen, fils de Simon, cordonnier, et de Magdelaine Schneider. Or, le 9 février 1745, Simon Leidinger, fils de feu Pierre et d’Élisabeth Crauser, épouse Marguerite Schneider. Il faut éclaircir cette différence de prénom avant de relier les deux actes. Les deux arbres consultés donnent 1718 ou 1721 pour la naissance de Simon. Chantal Bausmayer remonte ensuite à Pierre (1693-1743), marié à Élisabeth Krauser le 8 février 1718, puis à Albert Leidinger, mort en 1707, et Catherine Poppe, mariés en 1676. Les générations précédant le mariage de 1745 restent à vérifier. Elles ne concernent Lucien que si Émile Pierre appartient bien à cette famille.
+À Falck, le 16 janvier 1787, Pierre Leidinger, 36 ans, fileur de laine à Téterchen et veuf d’Anne Petit, épouse Anne Possert, 29 ans. Il signe Peter Leidinger. Elle fait une croix. François Schneider, manœuvre à Téterchen, est l’oncle maternel de l’époux. Jean Nicolas Possert, frère de la mariée, est tisserand et son oncle Gaspard Sackstetter est laboureur. Leur fille Anne Marie naît le 11 septembre 1789 à Téterchen. Cette fois, le père est dit journalier. Il signe à nouveau Peter Leidinger. Pierre meurt le 18 février 1792. Sa sépulture confirme le métier de fileur, alors que le décès de son fils en 1871 le dit charpentier.
 
-Sources · [TE1](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) · [TE2](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) · [TE3](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/23) · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean) · [GR1](https://gw.geneanet.org/grenard?lang=fr&n=leidinger&p=pierre) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) · [LY34](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/8)
+Sources · [TE4](https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/44) · [TE3](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/23) · [TE16](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/50) · [TE25](https://www.archives57.com/ark:/23948/1164669.1828720/dao/0/52) · [TE26](https://www.archives57.com/ark:/23948/1164669.1828720/dao/0/53) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) · [GR1](https://gw.geneanet.org/grenard?lang=fr&n=leidinger&p=pierre)
 
 ### Jean Leydinger et Marguerite Mohr, les parents d’Émile ?
 
@@ -1043,6 +1043,36 @@ Sources · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1
 En 1928, Freyming et Merlebach tiennent chacune leurs registres. Pour les années 1923 à 1932, à la lettre L, Freyming donne Anne Leydinger en 1927 puis Émile Pierre le 22 août 1928, n° 50. À Merlebach, Charles Jacques Leydinger se marie en 1931. Dans ces deux tables, seul Émile correspond à l’année recherchée. La seconde entrée de l’acte n° 50 donne Rose Walter. Le texte de cet acte reste la pièce décisive.
 
 Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [LY73](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) · [FI20](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2&tab=2)
+
+### Kieffer ou Leydinger
+
+Le 15 janvier 1793, Anne Possert, veuve de Pierre, se remarie à Téterchen avec un autre fileur de laine, Jean Kieffer. En 1817, un charpentier de 25 ans reconnaît à Falck une fille prénommée Élisabeth, née d’Élisabeth Nesseler. Le registre le nomme trois fois Pierre Kieffer ou Leydinger. La table n’a gardé que Kieffer. En juillet 1830, Anne meurt chez son fils Pierre Leidinger à Falck. Le décès la désigne précisément comme veuve de Jean Kieffer. La naissance de Pierre reste à retrouver pour comprendre à quel moment les deux noms ont été employés.
+
+Sources · [TE16](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/50) · [TE12](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/175) · [TE13](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/176) · [TE17](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/354) · [TE18](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/352) · [LY34](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/8) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298)
+
+### La fille d’un mineur de Falck
+
+Anne naît le 13 octobre 1757 vers dix heures du soir et reçoit le baptême le lendemain. Actes et années font varier les noms de ses parents. Gaspard Posser ou Possert est manœuvre en 1757 et cité comme mineur en 1787. Marguerite est appelée Sacksteder ou Sackstetter. La seconde union d’Anne donne la date de naissance exacte. Les voisins qui déclarent son décès en 1830 lui donnent 75 ans. Elle en avait 72. Le mariage de ses parents le 12 novembre 1754 mène à Gaspard Bosert et Anne Marie Robert de Forviller, puis à François Sackstetter et Gertrude Altmeyer de Falck. Le 12 mars 1785, la veuve du mineur meurt à deux heures de l’après-midi. Son frère et son fils se prénomment tous deux Jean Nicolas. Le premier, Sackstetter, est maréchal-ferrant. Le second, Possert, est tisserand.
+
+Sources · [TE19](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/115) · [TE4](https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/44) · [TE16](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/50) · [TE17](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/354) · [TE21](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/101) · [TE22](https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/28) · [TE23](https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&oc=1&p=anne+marguerite) · [TE24](https://gw.geneanet.org/ejacobs?lang=en&n=bossert&p=gaspard)
+
+### La signature de Simon, cordonnier
+
+Le 9 février 1745, Simon Leidinger épouse Marguerite Schneider. Le 2 février 1750, un Pierre naît vers dix heures du matin et reçoit le baptême le même jour. Le père, Simon, est cordonnier. La mère est appelée Magdelaine Schneider. En octobre 1754, pour le baptême de la petite Marguerite, le père signe de nouveau et la mère est appelée Marguerite. La signature, le métier et la présence de l’oncle Schneider en 1787 rendent le lien plausible. La différence de prénom reste signalée.
+
+Sources · [TE1](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) · [TE2](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) · [TE9](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/103) · [TE4](https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/44) · [TE8](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/108)
+
+### Deux registres pour un baptême
+
+Le 30 novembre 1718, le registre de Téterchen donne une fille à Pierre Leidinger et Élisabeth Crauser. Elle s’appelle Anne Marguerite. Pour Simon, deux exemplaires du baptême renvoient à février 1721, le 16 selon la lecture du double. À sa mort le 26 mars 1755, on lui donne 36 ans. Le baptême suggère 34 ans. Il est enterré le lendemain.
+
+Sources · [TE6](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/42) · [TE7](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/2) · [TE10](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/39) · [TE8](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/108)
+
+### Deux couples au mariage de 1718
+
+Le 8 février 1718 à Téterchen, Pierre, fils d’Albert Leidinger et Catherine Pop, épouse Élisabeth, fille d’André Crauser et Madeleine Bonnel. Au baptême d’Élisabeth, le 23 janvier 1701, le parrain est Étienne Linday et la marraine Élisabeth Gillet. Le nom de sa mère est aussi transcrit Bonnert. La mention d’un Albertus Leidinger au bas du mariage invite à suspendre la date de décès proposée en 1707. Elle peut aussi désigner un homonyme.
+
+Sources · [TE5](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) · [TE11](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/14) · [TE15](https://gw.geneanet.org/hbetting?lang=en&n=crauser&p=elisabeth) · [TE20](https://gw.geneanet.org/bernardbillet?lang=en&n=leidinger&p=madeleine) · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -1379,6 +1409,102 @@ Sources · [OR1](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/206
 Le couple nommé au mariage de Catherine en 1803 figure dans une généalogie de son frère présumé Conrad Frédéric. Elle place le mariage de Jean Frédéric Rimlinger et Anne Haffner au 16 novembre 1762. Les grands-parents de Catherine seraient Vincent Rimlinger et Anne Élisabeth Wurtz, puis Nicolas Haffner et Barbe Philippe. Le 9 floréal an XIII, Conrad et son cousin Jean déclarent la mort d’Anne, veuve de Frédéric, à Siersthal. Elle est morte la veille, le 28 avril 1805, à huit heures du soir. La présence de Conrad renforce le rapprochement.
 
 Sources · [KM3](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/298) · [RM3](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/345) · [RM1](https://gw.geneanet.org/anniedupere1?lang=en&n=rimlinger&oc=1&p=jean+frederic) · [RM2](https://gw.geneanet.org/anniedupere1?lang=en&n=haffner&p=anne)
+
+### Catherine, veuve de Martin
+
+Le 26 août 1835 à midi, Catherine Rimlinger meurt à Siersthal. Ses voisins André Metz et Nicolas Weibel la disent fille de Jean Rimlinger et Anne Haffner. Au mariage de 1803, le père est Frédéric. Les deux prénoms se retrouvent dans le relevé du couple Jean Frédéric et Anne. Le décès donne à Catherine 74 ans. Elle en aurait 63 d’après le mariage ou 68 d’après la date du 7 septembre 1766 proposée par Gérard Birg. Le microfilm 626 071 des registres paroissiaux de Siersthal permettrait de vérifier ces deux pistes.
+
+Sources · [RM4](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/168) · [KM3](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/298) · [RM1](https://gw.geneanet.org/anniedupere1?lang=en&n=rimlinger&oc=1&p=jean+frederic) · [RM3](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/345) · [RM5](https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=39) · [RM10](https://gw.geneanet.org/birggerard1?lang=en&n=rimlinger&oc=87&p=catherine)
+
+### De Siersthal à Heimsbrunn
+
+Les généalogies de Siersthal donnent pour parents à Jean Frédéric Vincent Rimlinger et Anne Élisabeth Wurtz. Leur union est située le 15 février 1735. Le 17 août 1702 à Heimsbrunn, en Alsace, on baptise un Vincentius, fils de Nicolas Rimelin et Maria Meyer. L’origine et les noms concordent avec les relevés. Il faut encore contrôler le mariage de 1735 pour s’assurer que le garçon d’Alsace est bien le marié de Siersthal.
+
+Sources · [RM1](https://gw.geneanet.org/anniedupere1?lang=en&n=rimlinger&oc=1&p=jean+frederic) · [RM6](https://gw.geneanet.org/anniedupere1?lang=fr&n=rimlinger&p=vincent) · [RM7](https://gw.geneanet.org/anniedupere1?lang=fr&n=wurtz&p=anne+elisabeth) · [RM8](https://genealogie.ott-masson.fr/genatoile/pag680.html) · [RM9](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/5c78877d-c2ec-4f7e-80dc-1399c50fff8c) · [RM5](https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=39)
+
+### Une dispense obtenue à Lucerne
+
+Le 26 février 1692 à Heimsbrunn, le mariage de Nicolas Rimelin et de Maria Meyerin donne les prénoms des deux pères. Celui de Nicolas est Jean Thiébaut. Celui de Maria, Jean Meyer, est juré du lieu. Le curé mentionne une dispense de consanguinité au quatrième degré obtenue à Lucerne. On retrouve les époux au baptême d’Anna Maria en octobre 1698, puis de Vincent en 1702. Dans le registre précédent, un Nicolas baptisé en 1667 a lui aussi pour père Jean Thiébaut. Sa mère s’appelle Madeleine. Le 4 février 1663, un mariage unit un Jean Thiébaut de Heimsbrunn à une Madeleine de Galfingue. Le nom de famille dans cette ligne ne suffit pas pour leur attribuer ce mariage.
+
+Sources · [RM14](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/e9e00d6a-1574-45da-ac97-93dbd08fc18e) · [RM15](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/7c99c5f5-fa18-4741-b5f8-68526440af10) · [RM9](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/5c78877d-c2ec-4f7e-80dc-1399c50fff8c) · [RM16](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/1dfacbe1-abb8-49e2-8e0d-151886a8e34c) · [RM17](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/3022e603-8d64-4d3b-8c91-4c52cf73df5d) · [RM18](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/c0554430-d97b-435b-81db-59255fc86be1)
+
+## [Les Breyer, de la Sarre au Limbourg](https://racines.pieper.fr/#sarre)
+
+À Falck, le mineur Christian Breyer signe la naissance de Karl Johann. À Heerlen, le nom de famille devient Breijer. À Merlebach, le mariage de Guillaume met sur la piste de ses parents.
+
+**Parenté à vérifier.** Deux liens restent à vérifier. Guillaume Breyer et Marie Kupper sont les parents probables d’Yvette. Les relevés du mariage de Guillaume désignent Chrétien Breyer et Joséphine Sabine Trunzler. Les actes de leurs autres enfants confirment l’existence du couple.
+
+### Les parents de Guillaume Breyer
+
+À Merlebach, le 2 juin 1920, Guillaume Breyer épouse Marie Kupper. Dans les relevés associatifs de Filae, une recherche avec Chrétien Breyer comme père et Joséphine Sabine Trunzler comme mère retrouve un seul Guillaume pour cette année, né en 1897. En conservant la mère et en ajoutant Marie Kupper comme épouse, on retrouve le même résultat. La date de naissance de Guillaume à Hamborn, le 22 août 1897, vient des Archives nationales. Il reste à comparer les noms des parents au mariage n° 39.
+
+Sources · [FI21](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&ffn=Chr%C3%A9tien&fln=Breyer&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI22](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&pfn=Marie&pln=Kupper&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI23](https://www.filae.com/search?ln=Trunzler&fn=Jos%C3%A9phine+Sabine&pln=Breyer&pfn=Chr%C3%A9tien&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [BR5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true)
+
+### Un mineur à Falck
+
+Le 19 juin 1903, Christian Breyer se présente à la mairie de Falck. Le registre allemand le dit mineur. Six jours auparavant, le 13 juin à onze heures du soir, son épouse Josephine Sabine Trunzler a donné naissance à Karl Johann à leur domicile. Le père signe la déclaration. La table écrit Carl avec un C. L’enfant ne peut pas être celui mort en 1887 avec lequel une généalogie le confond.
+
+Sources · [BR29](https://www.archives57.com/ark:/23948/1487315.1822196/dao/0/107) · [BR30](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/67) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine)
+
+### Deux Anne à distinguer
+
+Le 1ᵉʳ juin 1920, la veille du mariage de Guillaume à Merlebach, une Anne Breyer se marie à Freyming. Les relevés retiennent deux Anne quand on indique les prénoms du père et le nom de la mère. L’une est née en 1895, l’autre en 1907. Cette dernière aurait treize ans en 1920. La simple proximité des deux mariages ne permet pas de trancher la parenté.
+
+Sources · [BR28](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/186) · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [FI24](https://www.filae.com/search?ln=Breyer&ffn=Christian&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI25](https://www.filae.com/search?ln=Breyer&ffn=Chr%C3%A9tien&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI26](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Anne&sy=1885&ey=1955&mfn=Jos%C3%A9phine&ffn=Christian+Chr%C3%A9tien&fln=Breyer&yf=5)
+
+### Le 27 février 1907 à Heerlen
+
+Dans le Limbourg néerlandais, à Heerlen, l’index de la naissance n° 70 donne Christian Breijer et Josephine Sabine Trunzler comme parents de Josephina Maria. Le relevé du mariage du mineur Jean Muller, né en 1902 à L’Hôpital, donne une épouse appelée Anne Breyer, exactement la même date de naissance et des parents de mêmes noms. Le lieu transcrit Harlem pourrait renvoyer à Heerlen. Les prénoms de l’enfant diffèrent. On conserve les deux mentions séparément en attendant de lire les actes.
+
+Sources · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [FI26](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Anne&sy=1885&ey=1955&mfn=Jos%C3%A9phine&ffn=Christian+Chr%C3%A9tien&fln=Breyer&yf=5)
+
+### Les enfants de Freyming
+
+Le 15 novembre 1909 puis le 18 septembre 1911, les naissances de Catherine et Paul à Freyming donnent Christian Breyer pour père et Joséphine Sabine Trunzler pour mère, d’après les relevés du Groupement des cercles généalogiques de Moselle cités par Luca Breyer. Le père serait né vers 1859. Philippe, né le 26 août 1915, apparaît aussi dans les résultats. On trouve en outre un Chrétien né en 1905 qui reste à identifier.
+
+Sources · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [FI24](https://www.filae.com/search?ln=Breyer&ffn=Christian&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI25](https://www.filae.com/search?ln=Breyer&ffn=Chr%C3%A9tien&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [MID1](https://deces.matchid.io/)
+
+### De Holz à Wadgassen
+
+Deux arbres cités par Luca Breyer indiquent le 31 octobre 1858 à Holz pour Christian et le 28 octobre 1885 à Wadgassen pour son union avec Joséphine. Les parents de Christian seraient Johann Nicolaus Breyer et Marie Langenfeld. L’index des familles de Limbach donne un mariage en 1852 entre Nikolaus Breyer de Sulzbach et Maria Langenfeld de Limbach. La naissance de Christian devra confirmer que ce sont les mêmes personnes. À Holz, les baptêmes conservés ne commencent qu’en 1897. L’inventaire de Trèves oriente vers la mairie de Heusweiler et le registre de baptêmes Kb 3 de la paroisse de Heusweiler pour l’année 1858.
+
+Sources · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [SB3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=53) · [TR1](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=152) · [TR2](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=146)
+
+### Orpheline de père à quatre ans
+
+Joséphine Sabine serait née le 28 août 1867 à Wadgassen. Son père Paul Trunzler, né en 1836, meurt le 12 février 1872 à Schaffhausen en Sarre. Il avait épousé Margaretha Karolina Forster le 13 mars 1862 à Wadgassen. La généalogie de Joséphine la fait mourir le 4 février 1953. La reconstitution des familles de Wadgassen citée par Édouard Jacobs situe ce décès à Emmersweiler.
+
+Sources · [TJ21](https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&oc=1&p=josephine) · [TJ42](https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&p=paul) · [TJ43](https://gw.geneanet.org/ejacobs?lang=fr&n=forster&p=margarethe+karoline) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [LB3](https://gw.geneanet.org/lbreyer?lang=fr&n=trunzler&p=paul) · [LB4](https://gw.geneanet.org/lbreyer?lang=fr&n=forster&p=margarethe+karoline+margaretha+karolina) · [SF1](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=182)
+
+### Deux frères mariés en 1827
+
+À Völklingen, le livre des familles Karrenbauer distingue deux frères. Johann Sebastian Forster épouse Katharina Elisabeth Huppert en février. Johann Peter épouse Maria Katharina Kreis en mai. Dans ce livre et dans celui des descendants de Hans Büch, Margaretha Karolina naît le 12 février 1839 dans le premier foyer. Chez Luca Breyer, sa naissance tombe le 12 avril et son père est Johann Peter. L’arbre suit provisoirement la première lecture. Les deux livres font partie de la même collection.
+
+Sources · [SF1](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=182) · [SF2](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=180) · [SF3](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=98) · [SF4](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=100) · [SF5](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=257) · [LB4](https://gw.geneanet.org/lbreyer?lang=fr&n=forster&p=margarethe+karoline+margaretha+karolina) · [LB7](https://gw.geneanet.org/lbreyer?lang=fr&n=forster&p=johann+peter) · [TJ43](https://gw.geneanet.org/ejacobs?lang=fr&n=forster&p=margarethe+karoline)
+
+### Les familles de Völklingen et de Güchenbach
+
+Le livre Büch fait de Johann Sebastian, né en 1798, un fils de Johann Georg Forster et de Catharina Margaretha Kurtz. Cette dernière aurait reçu le baptême protestant le 4 octobre 1761. Pour Katharina Elisabeth Huppert, née vers 1807 à Güchenbach, il indique Georg Friedrich Huppert et Katharina Elisabetha Kläs. Ces couples attendent encore une vérification dans les registres.
+
+Sources · [SF2](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=180) · [SF5](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=257) · [LB8](https://gw.geneanet.org/lbreyer?lang=fr&n=huppert&p=katharine+elisabetha)
+
+### Le charpentier et le maître d’école
+
+Le père de Paul est Johann Trunzler, charpentier, né à Berus le 14 mai 1808. Il épouse Katharina Burtin en 1833 à Wadgassen. Quand Johann naît, son père, lui aussi Johann, a 39 ans. Les relevés le disent maître d’école à Schwalbach et à Berus. Le petit Johann perd sa mère Anna Maria Mang avant ses neuf mois et son père en mars 1814, peu avant ses six ans. Les registres Kb 1 et Kb 2 de Berus couvrent ces années.
+
+Sources · [TJ84](https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&oc=1&p=johann) · [TJ85](https://gw.geneanet.org/ejacobs?lang=fr&n=burtin&p=katharina) · [TJ168](https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&p=joes) · [TJ169](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=anna+maria) · [LB5](https://gw.geneanet.org/lbreyer?lang=fr&n=trunzler&p=johann) · [LB6](https://gw.geneanet.org/lbreyer?lang=fr&n=burtin&p=katharina) · [SB1](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-berus.pdf#page=176) · [SF1](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=182) · [TR3](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=31)
+
+### Six couples dans un même index
+
+À la page 176 de l’index de Berus figurent six couples Truntzler, du charpentier jusqu’à Jakob et Anna Barbara Kurtz. Les liens de père en fils suivent le relevé de Jacobs. En remontant depuis le maître d’école, on retrouve Johann Peter, Johann Nikolaus, Johann Samuel puis Jakob. Les dates les plus anciennes restent approximatives. Le nom de la femme de Johann Nikolaus est Martin à Berus et Merling à Bous.
+
+Sources · [SB1](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-berus.pdf#page=176) · [SB2](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=470) · [TJ168](https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&p=joes) · [TJ336](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&oc=1&p=joes+petrus) · [TJ337](https://gw.geneanet.org/ejacobs?lang=fr&n=everhard&p=anna+margarethe) · [TJ672](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=joes+nikolaus) · [TJ1344](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=joes+samuel) · [TJ2688](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=johann+jacob)
+
+### Du champ à l’atelier de couture
+
+Anna Maria est la fille de Matthias Mang, tailleur d’habits de Schaffhausen, et d’Anna Eva Burg, née à Fürstenhausen. Le mariage est situé à Wadgassen en 1770. Le père et le grand-père de Matthias, Johannes et Michael, sont donnés comme cultivateurs. Le relevé remonte à Markus Mang, né en 1639, et Maria Löw, née vers 1645. En comptant Yvette, ce sont dix générations possibles.
+
+Sources · [TJ169](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=anna+maria) · [TJ338](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=matthias) · [TJ339](https://gw.geneanet.org/ejacobs?lang=fr&n=burg&p=anna+eva) · [TJ676](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=johannes) · [TJ677](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=4&p=anna) · [TJ1352](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=michael) · [TJ1353](https://gw.geneanet.org/ejacobs?lang=fr&n=klein&p=agnes)
 
 ## [Rose Walter, née en Allemagne en 1908](https://racines.pieper.fr/#parentsrose)
 
