@@ -7,10 +7,10 @@ R='Rosselange'
 people=[
  (1,'Nicolas','SCHMITT','M',('26 NOV 1851',V),('3 JAN 1938','Nilvange'),'Puddleur aux forges','SC23 SC1 VSO2','Né à sept heures, reconnu le lendemain par Charles Schmitt, avant le mariage des parents.'),
  (2,'Rose','CIRON','F',None,('2 JAN 1887',''),'','VSO2 VSO5','Mère de François-Charles et de Catherine Augustine.'),
- (3,'François-Charles','SCHMITT','M',('17 JUL 1874',M),('6 DEC 1954','Bruxelles, Belgique'),'Employé des glaceries','VSO2 VSO5','À Zelzate, il travaille dans les bureaux de la verrerie. Ses écrits sont cités dans le récit familial.'),
+ (3,'François-Charles','SCHMITT','M',('17 JUL 1874',M),('6 DEC 1954','Bruxelles, Belgique'),'Employé des glaceries','VSO2 VSO5 NL2 NL3','À Zelzate, il travaille dans les bureaux de la verrerie. Ses écrits sont cités dans le récit familial.'),
  (4,'Catherine Augustine','SCHMITT','F',('8 APR 1875',''),('23 MAR 1879',''),'','VSO2','Deuxième enfant de Nicolas et Rose selon le récit de Christian Schmitt.'),
- (5,'Marie-Hélène','REYNIERS','F',None,None,'','VSO5','Hélène dans le récit du mariage à Zelzate.'),
- (6,'Aimée Malvine Charlotte','SCHMITT','F',('15 JUN 1908',Z),None,'Formation d’infirmière','VSO5','Études d’infirmière à Gand de 1926 à 1929.'),
+ (5,'Marie-Hélène','REYNIERS','F',('12 JUL 1883','Coquianne, Belgique'),None,'','VSO5 NL2 NL3','Helene Reijniers dans la fiche familiale de La Haye. Le lieu de naissance est transcrit Coquianne. La commune reste à établir.'),
+ (6,'Aimée Malvine Charlotte','SCHMITT','F',('15 JUN 1908',Z),None,'Formation d’infirmière','VSO5 NL2 NL3','La fiche de La Haye donne Selzaete, ancienne graphie de Zelzate. Études d’infirmière à Gand de 1926 à 1929.'),
  (7,'Jean','DEMAN','M',None,None,'','VSO5','Mariage religieux à Saint-Laurent de Zelzate.'),
  (8,'Jean','SCHMITT','M',('27 DEC 1862','Stiring-Wendel'),('28 AUG 1914',M),'Ouvrier aux forges','SC24 SC25 VSO2 VSO3 VSO7','Deux ouvriers aux forges sont témoins à la naissance. L’acte n° 227 confirme le 27 décembre 1862, à deux heures du matin. La photo de famille identifie ses enfants.'),
  (9,'Marguerite','ECKER','F',('1867',''),('1941',''),'','VSO3 VSO7','Au n° 8 sur la photographie de mariage de son fils Léopold.'),

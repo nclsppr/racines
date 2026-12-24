@@ -4,6 +4,10 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 ## Les familles
 
+[Les sept enfants de Marguerite Mohr](https://racines.pieper.fr/#septenfants) · [La branche de Schwarzenholz](https://racines.pieper.fr/#arbremohr) · [Jean et Sophie Porta](https://racines.pieper.fr/#porta) · [Les deux familles de Falck](https://racines.pieper.fr/#deuxfamilles)
+
+[Le moulin de Hottviller](https://racines.pieper.fr/#hottviller) · [Le baptême d’Oberbronn](https://racines.pieper.fr/#oberbronn) · [Les Schmitt à La Haye](https://racines.pieper.fr/#lahaye)
+
 [Les Wecker de Rohrbach](https://racines.pieper.fr/#arbrewecker) · [Le baptême d’Anne Élisabeth](https://racines.pieper.fr/#wecker) · [Les deux Agnès](https://racines.pieper.fr/#agneswecker) · [Les Piette](https://racines.pieper.fr/#piette) · [Les Zimmer](https://racines.pieper.fr/#zimmer) · [La correction du nom Bodot](https://racines.pieper.fr/#rectificationbodot)
 
 [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre) · [La noce et les sept enfants](https://racines.pieper.fr/#noce) · [Les rosiers de François](https://racines.pieper.fr/#rosiers) · [L’autoportrait de Charles](https://racines.pieper.fr/#autoportrait) · [Jean-Louis Trévisse](https://racines.pieper.fr/#trevisse)
@@ -51,7 +55,7 @@ Les [vingt-trois dossiers](archives/Familles.md) regroupent les photographies, l
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 274 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 47 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 271 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 56 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -70,8 +74,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 1000 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1029 personnes, dont 857 fiches dans l’ascendance et 172 proches, réparties sur 486 familles
+- [Index des 1080 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1061 personnes, dont 863 fiches dans l’ascendance et 198 proches, réparties sur 500 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

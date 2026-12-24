@@ -43,6 +43,10 @@ for(const n of pending){
  }
 }
 const kinSections={
+ septenfants:[940010,960001,960002,960003,960004,960005],porta:[940010,960006,960008,960009],
+ ritchen:[960005,960007,960010,960011],mariette:[960002,960012,960013,960014],hoffmann:[960015,960016,960017],
+ deuxfamilles:[960018,960019,960020,960021,960022,960023,960024],mank:[940008,960025],rinner:[940006,960026],
+ lahaye:[950003,950005,950006],
  rectificationbodot:[940036],nicolasschmitt:[950001,950002,950003,950004],zelzate:[950003,950005,950006,950007],
  noce:[950008,950009,950010,950011,950012,950013,950014,950015,950016],rosiers:[950012,950017,950018,950019],
  autoportrait:[950019,950020,950021,950022,950023,950024],trevisse:[950021,950022],
@@ -51,7 +55,7 @@ const kinSections={
  ajdnik:[930026,930027,930028],wadgassenbreyer:[940019,940020,940021,940001],heerlen:[940002],pawlak:[930006,930007,930008,930009],kupper:[930010,930011,930012],
  julie:[930013,930014,930015,930016,930020,930021],vachs:[930017,930018,930019],
  kieffer:[940011,940012],possert:[940015],simon:[940013],cordonnier:[940014],
- teterchen:[940018],gaspard:[940016],heimsbrunn:[940017],mohr:[940010],
+ teterchen:[940018],gaspard:[940016],heimsbrunn:[940017],mohr:[940010,960001,960002,960003,960004,960005],
  fratrierose:[940006,940007,940008,940009]
 };
 function expandKin(key,i){
@@ -134,6 +138,7 @@ function relativePage(id){
   </div>
   ${p.note?`<p class="mt">${e(p.note)}</p>`:''}
   ${id>=950001&&id<=950028?iconography('moyeuvre',p.sources):''}
+  ${id===960013?iconography('fratries',p.sources):''}
   ${id===930022?`<a class="under mt" href="${e(S.PI3.url)}" target="_blank" rel="noopener noreferrer">Voir le portrait dans le bulletin de Spicheren ${ic('external')}</a>`:''}
   ${kinRoute(id)}${kinLinks(id)}${context}
   <details class="mt"><summary>Sources (${refs.length})</summary>${refs.map(ref).join('')}</details>
@@ -160,7 +165,9 @@ for(const p of [...people,...kinList]){
 }
 for(const f of entourage.families){
  if(f.wedding&&f.adults.length===2&&f.adults.some(id=>relatives[id]))
-  addWedding(...f.adults.map(kinName),f.wedding);
+  // Un remariage peut réunir un ascendant et une personne hors de l’ascendance.
+  // Le lien de la chronologie doit alors ouvrir la fiche du proche.
+  addWedding(...(P[f.adults[0]]?[...f.adults].reverse():f.adults).map(kinName),f.wedding);
 }
 entries.sort((a,b)=>sortD(b.dt)-sortD(a.dt));
 for(const t of Object.values(towns))t.events.sort((a,b)=>sortD(b[2]||'')-sortD(a[2]||''));

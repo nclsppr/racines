@@ -105,12 +105,12 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SR11 | [Geneanet • Hans-Martin Rupp, Brunnick von Ensdorf, FB Ensdorf 50](https://gw.geneanet.org/hrupp1?lang=en&n=von+ensdorf&p=brunnick) | 2 |
 | SR12 | [Geneanet • Hans-Martin Rupp, Guerst von Ensdorf, FB Altforweiler 413](https://gw.geneanet.org/hrupp1?lang=en&n=von+ensdorf&p=guerst) | 1 |
 | SR13 | [Geneanet • Hans-Martin Rupp, Gerstlis von Ensdorf, renvoi à FamilySearch GM6G-PFJ](https://gw.geneanet.org/hrupp1?lang=en&n=von+ensdorf&oc=1&p=gerstlis) | 1 |
-| SW2 | [Geneanet • sichel57, Joachim Friedrich Balthazar Pieper](https://gw.geneanet.org/sichel57?lang=en&n=pieper&p=johachim+friedrich+balthazar) | 1 |
-| SW5 | [Geneanet • fredgardant, le forgeron Claude Alexandre Müller](https://gw.geneanet.org/fredgardant?lang=en&n=muller&p=claude+alexandre) | 2 |
-| SW6 | [Archion • Lenzen, baptêmes, cote 24139/1, inventaire uniquement](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347376?cHash=e34522325d99c908b08fcbd08b4aa46c) | 1 |
-| SW7 | [Archion • Lenzen, registre général, cote 24138, inventaire uniquement](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347374?cHash=ecf8c2b9efe454e0bd767b038d533017) | 1 |
-| SW8 | [Archion • Rheinsberg, cote 18831, inventaire uniquement](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-ruppin/rheinsberg/308824?cHash=8fc3d0b1b6514ddf5025009f83c9470f) | 1 |
-| SW9 | [ELAB • Accès aux registres paroissiaux du Brandebourg](https://www.landeskirchenarchivberlin.de/standard-titel-2) | 2 |
+| SW2 | [Geneanet • ejacobs, Peter Weis à Schwarzenholz](https://gw.geneanet.org/ejacobs?lang=fr&n=weis&p=peter) | 3 |
+| SW5 | [Geneanet • kurtgrathwohl, Anna Maria Leinenbach](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=5&p=anna+maria) | 4 |
+| SW6 | [Geneanet • ejacobs, Peter Leinenbach](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=peter) | 5 |
+| SW7 | [Geneanet • ejacobs, Anna Maria Spad](https://gw.geneanet.org/ejacobs?lang=fr&n=spad&oc=1&p=anna+maria) | 3 |
+| SW8 | [Geneanet • go2sellef, Peter Weis et ses deux unions](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=4&p=peter) | 5 |
+| SW9 | [Geneanet • go2sellef, Anna Maria Leinenbach, décès de 1892](https://gw.geneanet.org/go2sellef?lang=nl&n=leinenbach&oc=9&p=anna+maria) | 4 |
 | R4 | [De nieuwe Limburger • Maastricht, 12 avril 1962, n° 187, p. 15, col. 2. Brève sans nom, collection Delpher.](https://resolver.kb.nl/resolve?urn=MMCC01:048078010:mpeg21:a00191) | 1 |
 | R5 | [FranceArchives • Centre des archives industrielles et techniques de la Moselle, Saint-Avold](https://francearchives.gouv.fr/fr/service/33901#service-33902) | 1 |
 | BR1 | [Ville de Freyming-Merlebach • Fusion des deux communes en 1971](https://www.freyming-merlebach.fr/Ville/Une-ville-son-histoire/Bienfaits-fusion.html) | 1 |
@@ -968,7 +968,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RW3 | [AD Moselle • Rohrbach-lès-Bitche, Anne Élisabeth Wecker, naissance le 15 et baptême le 16 janvier 1716 · 9 NUM /592ED1E1, vue 79](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/79) | 3 |
 | RW4 | [AD Moselle • Rohrbach-lès-Bitche, baptême de Jean Frédéric Wecker le 12 février 1688, en bas à droite · 9 NUM /592ED1E1, vue 13](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/13) | 3 |
 | RW5 | [AD Moselle • Rohrbach-lès-Bitche, décès de Catherine Rohr, épouse de Jean Wecker, le 4 décembre 1738 · 9 NUM /592ED1E1, vue 122](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/122) | 2 |
-| RW6 | [AD Moselle • Rohrbach-lès-Bitche, Jean Wecker, décès le 1ᵉʳ mars et sépulture le 2 mars 1740 · 9 NUM /592ED1E1, vue 123](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/123) | 1 |
+| RW6 | [AD Moselle • Rohrbach-lès-Bitche, Jean Wecker, sépulture en 1740, mois à vérifier dans la suite des actes · 9 NUM /592ED1E1, vue 123](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/123) | 1 |
 | RW7 | [AD Moselle • Rohrbach-lès-Bitche, Mathias Wecker, décès le 12 et sépulture le 13 janvier 1733 · 9 NUM /592ED1E1, vue 117](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/117) | 2 |
 | RW8 | [AD Moselle • Rohrbach-lès-Bitche, mariages de 1715, l’union Wecker et Krum n’y a pas été repérée · 9 NUM /592ED1E1, vue 136](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/136) | 2 |
 | RW9 | [AD Moselle • Inventaire de Siersthal, les registres d’état civil et leurs dates extrêmes](https://www.archives57.com/archives/archives/fonds/FRAD057_605804/view:11761) | 1 |
@@ -981,7 +981,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RW16 | [Geneanet • Arbre de Schaming, Frédéric Wecker, tanneur](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=frederic) | 3 |
 | RW17 | [Geneanet • Arbre de Schaming, Jean Wecker et Catherine Rohr](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=jean) | 3 |
 | RW18 | [Geneanet • Arbre de Schaming, Mathias Wecker, receveur des deniers](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&oc=1&p=mathias) | 1 |
-| RW19 | [Geneanet • Arbre de Schaming, Catherine Rohr et ses ascendants](https://gw.geneanet.org/sschaming?lang=fr&n=rohr&oc=1&p=catherine) | 7 |
+| RW19 | [Geneanet • Arbre de Schaming, Catherine Rohr et ses ascendants](https://gw.geneanet.org/sschaming?lang=fr&n=rohr&oc=1&p=catherine) | 1 |
 | WX36 | [Geneanet • Arbre schweikert, Michel Piette, tisserand à Vieille-Verrerie](https://gw.geneanet.org/schweikert?lang=fr&n=piette&oc=1&p=michel) | 3 |
 | WX37 | [Geneanet • Arbre schweikert, Jean Nicolas Piette, scieur de long](https://gw.geneanet.org/schweikert?lang=fr&n=piette&p=jean+nicolas) | 4 |
 | WX38 | [Geneanet • Arbre schweikert, Catherine Becker](https://gw.geneanet.org/schweikert?lang=fr&n=becker&oc=42&p=catherine) | 4 |
@@ -1006,6 +1006,86 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SC27 | [AD Moselle • Forbach, suite du n° 246, rectification du nom Bodot · 9 NUM /230EC11, vue 130](https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/130) | 3 |
 | SC28 | [AD Moselle • Stiring-Wendel, décès d’Élisabeth Bodot, veuve Barthélémy, n° 217 du 18 septembre 1866 · 9 NUM /663EC2, vue 447](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/447) | 1 |
 | SC29 | [AD Moselle • Stiring-Wendel, fin du décès n° 217 de 1866 · 9 NUM /663EC2, vue 448](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/448) | 1 |
+| MV1 | [Geneanet • Mickael Vogt, Jean LEIDINGER (2)](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean) | 2 |
+| MV2 | [Geneanet • Mickael Vogt, Marguerite MOHR](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=marguerite) | 4 |
+| MV3 | [Geneanet • Mickael Vogt, Jakob MOHR](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=jakob) | 3 |
+| MV4 | [Geneanet • Mickael Vogt, Anne WEISS](https://gw.geneanet.org/mickaelvo?lang=en&n=weiss&p=anne) | 5 |
+| MV5 | [Geneanet • Mickael Vogt, Peter WEIS](https://gw.geneanet.org/mickaelvo?lang=en&n=weis&p=peter) | 2 |
+| MV6 | [Geneanet • Mickael Vogt, Anna-Maria LEINENBACH](https://gw.geneanet.org/mickaelvo?lang=en&n=leinenbach&p=anna+maria) | 2 |
+| MV7 | [Geneanet • Mickael Vogt, Jean LEYDINGER (3)](https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&oc=3&p=jean) | 0 |
+| MV8 | [Geneanet • Mickael Vogt, Charles Jacques LEYDINGER](https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=charles+jacques) | 0 |
+| MV9 | [Geneanet • Mickael Vogt, François Adam LEYDINGER](https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=francois+adam) | 0 |
+| MV10 | [Geneanet • Mickael Vogt, Anne LEYDINGER](https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=anne) | 0 |
+| MV11 | [Geneanet • Mickael Vogt, Louis LEYDINGER](https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=louis) | 0 |
+| MV12 | [Geneanet • Mickael Vogt, Erick LEYDINGER](https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=erick) | 0 |
+| MV13 | [Geneanet • Mickael Vogt, Sophie PORTA](https://gw.geneanet.org/mickaelvo?lang=en&n=porta&p=sophie) | 0 |
+| MV14 | [Geneanet • Mickael Vogt, Emma RITCHEN](https://gw.geneanet.org/mickaelvo?lang=en&n=ritchen&p=emma) | 0 |
+| MV15 | [Geneanet • Mickael Vogt, Eugène RITCHEN](https://gw.geneanet.org/mickaelvo?lang=en&n=ritchen&p=eugene) | 0 |
+| MV16 | [Geneanet • Mickael Vogt, Emma DRUI](https://gw.geneanet.org/mickaelvo?lang=en&n=drui&p=emma) | 0 |
+| MV17 | [Geneanet • Mickael Vogt, Pierre PORTA](https://gw.geneanet.org/mickaelvo?lang=en&n=porta&p=pierre) | 0 |
+| MV18 | [Geneanet • Mickael Vogt, Hélène BARTHEL](https://gw.geneanet.org/mickaelvo?lang=en&n=barthel&p=helene) | 0 |
+| MV19 | [Geneanet • Mickael Vogt, Mathilde BOSSENMEYER](https://gw.geneanet.org/mickaelvo?lang=en&n=bossenmeyer&p=mathilde) | 0 |
+| MV20 | [Geneanet • Mickael Vogt, Marguerite SCHMITT](https://gw.geneanet.org/mickaelvo?lang=en&n=schmitt&p=marguerite) | 2 |
+| MV21 | [Geneanet • Mickael Vogt, Jean HOFFMANN](https://gw.geneanet.org/mickaelvo?lang=en&n=hoffmann&p=jean) | 1 |
+| MV22 | [Geneanet • Mickael Vogt, Marie LEIDINGER (2)](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=marie) | 1 |
+| MV23 | [Geneanet • Mickael Vogt, Jacques LEIDINGER](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=jacques) | 1 |
+| MV24 | [Geneanet • Mickael Vogt, Pierre LEIDINGER (1)](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=1&p=pierre) | 1 |
+| MV25 | [Geneanet • Mickael Vogt, Marguerite GAUDRON](https://gw.geneanet.org/mickaelvo?lang=en&n=gaudron&p=marguerite) | 3 |
+| MV26 | [Geneanet • Mickael Vogt, Nicolas LEIDINGER](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=nicolas) | 0 |
+| MV27 | [Geneanet • Mickael Vogt, Elisabeth LEIDINGER](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=elisabeth) | 0 |
+| MV28 | [Geneanet • Mickael Vogt, Anne LEIDINGER (2)](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=anne) | 0 |
+| MV29 | [Geneanet • Mickael Vogt, Catherine DECKER](https://gw.geneanet.org/mickaelvo?lang=en&n=decker&p=catherine) | 1 |
+| MV30 | [Geneanet • Mickael Vogt, Catherine LEIDINGER](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=catherine) | 0 |
+| MV31 | [Geneanet • Mickael Vogt, Jean LEIDINGER](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=jean) | 0 |
+| MV32 | [Geneanet • Mickael Vogt, Anne Catherine LEIDINGER](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=anne+catherine) | 0 |
+| MV33 | [Geneanet • Mickael Vogt, Elisabeth NESSLER](https://gw.geneanet.org/mickaelvo?lang=en&n=nessler&p=elisabeth) | 1 |
+| MV34 | [Geneanet • Mickael Vogt, Catherine ARNOULD](https://gw.geneanet.org/mickaelvo?lang=en&n=arnould&p=catherine) | 1 |
+| RW20 | [Geneanet • dbrauncourtot, Frédéric Wecker, relevé du Groupement des cercles généalogiques de Moselle n° 111300188396819079](https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=frederic) | 2 |
+| RW21 | [Geneanet • schweikert, Agnès Wecker et Jean Pierre Klein](https://gw.geneanet.org/schweikert?lang=en&n=wecker+weckler&p=agnes) | 1 |
+| RW22 | [Geneanet • schweikert, Jean Pierre Klein à Ormersviller](https://gw.geneanet.org/schweikert?lang=en&n=klein&p=jean+pierre) | 1 |
+| RW23 | [Geneanet • dbrauncourtot, Ève Jeanne Muller dite Grauenvogel](https://gw.geneanet.org/dbrauncourtot?lang=en&n=grauenvogel+muller&p=eve+jeanne) | 2 |
+| RW24 | [Geneanet • dbrauncourtot, Adam Muller, le moulin de Hottviller et la vente de 1689](https://gw.geneanet.org/dbrauncourtot?lang=en&n=muller+grauenvogel&p=adam) | 2 |
+| RW25 | [Geneanet • sergewendling, Adam Auguste Muller, les moulins du pays de Bitche](https://gw.geneanet.org/sergewendling?lang=en&n=muller&p=adam+auguste) | 2 |
+| RW26 | [Fédération des moulins de France • Notice du livre de Joël Beck sur les moulins du pays de Bitche](https://fdmf.fr/moulins-du-pays-de-bitche-huileries-tailleries-scieries/) | 2 |
+| RW27 | [AD Moselle • Volmunster, Agnès Wecker, épouse de Jean Pierre Klein, décès du 12 mars 1741, n° 4398, à gauche · 9 NUM /735ED1E4, vue 174](https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/174) | 2 |
+| RW28 | [AD Moselle • Volmunster, Catherine Thomes, veuve de Jacques Persem, décès du 19 juin 1747, n° 4665, en haut à droite · 9 NUM /735ED1E4, vue 193](https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/193) | 1 |
+| NL2 | [Archives municipales de La Haye • Fiche familiale Schmitt, registre de population 1913–1939, 0354-01, n° 1541, relevé Open Archieven](https://www.openarchieven.nl/hga:4DB55FC1-0191-49D3-B642-762971610776/en) | 0 |
+| NL3 | [Haags Gemeentearchief • Référence permanente de la fiche de Charles François, Hélène et Aimée, 0354-01, n° 1541](https://hdl.handle.net/21.12124/4DB55FC1019149D3B642762971610776) | 0 |
+| SC30 | [AD Moselle • Forbach, Louise Walter, née le 10 et baptisée le 11 juin 1785, n° 150 · 9 NUM /230ED1E13, vue 125](https://www.archives57.com/ark:/23948/1166380.1822597/dao/0/125) | 3 |
+| SC31 | [AD Moselle • Forbach, Jean Adam Walter, décès du 30 juin 1813, en bas à droite · 9 NUM /230EC7, vue 63](https://www.archives57.com/ark:/23948/1447012.1822547/dao/0/63) | 3 |
+| SC32 | [AD Moselle • Forbach, Élisabeth Schmitt, décès du 5 février 1814, n° 57 · 9 NUM /230EC7, vue 167](https://www.archives57.com/ark:/23948/1447012.1822547/dao/0/167) | 2 |
+| SC33 | [AD Moselle • Forbach, Eugène Schmitt, décès du 31 mai 1826, n° 115 · 9 NUM /230EC24, vue 311](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/311) | 1 |
+| SC34 | [AD Moselle • Forbach, Christophe Bodeau, décès du 22 mars 1829, n° 67 · 9 NUM /230EC24, vue 698](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/698) | 2 |
+| SC35 | [AD Moselle • Forbach, Christophe Bodeau, suite du n° 67 · 9 NUM /230EC24, vue 699](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/699) | 2 |
+| GA1 | [AD Moselle • Falck, Marguerite Gaudron, naissance du 18 mars 1820, déclaration du 19, n° 7 · 9 NUM /1MIE208/1, vue 193](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193) | 3 |
+| GA2 | [AD Moselle • Falck, Marguerite Gaudron, décès du 22 janvier 1854, n° 3 · 9 NUM /1MIE208/2, vue 22](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22) | 3 |
+| OBR1 | [Archives d’Alsace • Oberbronn, paroisse catholique, 3 E 340 /12, baptême de Marie Madeleine Diedehever le 12 mai 1692, folio 52, vue 29 en bas à gauche](https://archives67.alsace.eu/ark:/78665/2032005/img:FRAD067_0098NUM34000010_29) | 3 |
+| OBR2 | [Archives d’Alsace • Inventaire d’Oberbronn et des paroisses annexes, dont Uhrwiller](https://archives67.alsace.eu/ark:/78665/2109877) | 1 |
+| OBR3 | [Geneanet • dahlem, Madeleine Diedenhoffer et ses deux mariages](https://gw.geneanet.org/dahlem?lang=en&n=diedenhoffer&p=madeleine) | 2 |
+| SW1 | [Verein für Heimatkunde im Kreis Saarlouis • Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, vol. 56, 2016, notice de l’ouvrage cité dans les relevés](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906/) | 5 |
+| SW3 | [Geneanet • ejacobs, Anna Maria Leinenbach](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=anna+maria) | 3 |
+| SW4 | [Geneanet • kurtgrathwohl, Peter Weis, mineur](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=weis&oc=4&p=peter) | 2 |
+| SW10 | [Geneanet • go2sellef, Johann Peter Weis](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=1&p=johann+peter) | 2 |
+| SW11 | [Geneanet • go2sellef, Anna Maria Josefine Jager](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria+josefine) | 2 |
+| SW12 | [Geneanet • ejacobs, Johann Leinenbach](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=1&p=johann) | 2 |
+| SW13 | [Geneanet • kurtgrathwohl, Johann Leinenbach, tailleur](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=2&p=johann) | 3 |
+| SW14 | [Geneanet • kurtgrathwohl, Elisabeth Becker](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=becker&oc=10&p=elisabeth) | 3 |
+| SW15 | [Geneanet • kurtgrathwohl, Anna Maria Spath](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spath&p=annae+mariae) | 2 |
+| SW16 | [Geneanet • kurtgrathwohl, Anna Maria Spad de Brotdorf](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spad&p=anna+maria) | 2 |
+| JO9 | [Journal officiel • 4 mai 1949, p. 198 F. F., deuxième colonne, Leidinger née Mohr, sept enfants à Freyming · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/38/9593504f-9798-4ce2-afda-11da6f7468fc) | 2 |
+| JO10 | [Journal officiel • 4 mai 1949, p. 196 F. F., liste de Moselle, début des médailles de bronze au milieu · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/36/9593504f-9798-4ce2-afda-11da6f7468fc) | 2 |
+| JO11 | [Journal officiel • 4 mai 1949, p. 197 F. F., suite de la liste de Moselle · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/37/9593504f-9798-4ce2-afda-11da6f7468fc) | 1 |
+| SPT1 | [Insee via Acte-Décès • Sophie Porta, née à Morsbach en 1904, décès du 8 février 1976 à Freyming-Merlebach, n° 59](https://www.acte-deces.fr/recherche-deces-famille-porta) | 0 |
+| KAL1 | [Commune de Kaltenhouse • Mariette Kaleta née Leydinger, carnet de famille, Kaltenhouse info n° 33, p. 27](https://www.kaltenhouse.fr/wafx_res/Files/Kaltenhouse_info_33.pdf#page=27) | 0 |
+| SAW1 | [Stadtarchiv Saarbrücken • Tables alphabétiques, mariages de Sarrebruck, Malstatt-Burbach et Saint-Jean, 1901–1920, p. 391 à 393](https://scopearchiv.saarbruecken.de/Dateien/69/D349907.pdf#page=392) | 0 |
+| SAW2 | [Stadtarchiv Saarbrücken • Tables alphabétiques, mariages de Gersweiler, p. 42](https://scopearchiv.saarbruecken.de/Dateien/69/D349933.pdf#page=42) | 0 |
+| SAW3 | [Stadtarchiv Saarbrücken • Tables alphabétiques, Ensheim, naissances de 1908, p. 22, n° 28](https://scopearchiv.saarbruecken.de/Dateien/69/D349924.pdf#page=22) | 0 |
+| SAW4 | [Stadtarchiv Saarbrücken • Tables alphabétiques, naissances d’Altenkessel](https://scopearchiv.saarbruecken.de/Dateien/69/D349897.pdf) | 0 |
+| SAW5 | [Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Brebach](https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf) | 0 |
+| SAW6 | [Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Dudweiler](https://scopearchiv.saarbruecken.de/Dateien/69/D349948.pdf) | 0 |
+| SAW7 | [Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Gersweiler](https://scopearchiv.saarbruecken.de/Dateien/69/D349930.pdf) | 0 |
+| SAW8 | [Stadtarchiv Saarbrücken • Tables alphabétiques, mariages d’Ensheim](https://scopearchiv.saarbruecken.de/Dateien/69/D349922.pdf) | 0 |
+| SAW9 | [Stadtarchiv Saarbrücken • L’état civil et la couverture des tables disponibles](https://www.saarbruecken.de/kultur/stadtarchiv/familienforschung/personenstandsregister) | 3 |
 
 ## Pistes annexes
 

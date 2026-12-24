@@ -766,7 +766,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 274 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 271 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -980,9 +980,9 @@ Sources · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/62
 
 ### Pierre Leidinger et Marguerite Gaudron
 
-Le registre de Falck nomme le nouveau-né Pierre, prénom que le mariage en allemand traduit par Peter. À sa naissance le 22 juillet 1848, ses parents ont chacun 28 ans. Son père est charpentier. Ses parents se sont mariés dans la commune le 6 mars. Marguerite, repasseuse née le 28 mars 1820, y est dite fille de Pierre Gaudron, tisserand, et de feu Angélique Engler.
+Le registre de Falck nomme le nouveau-né Pierre, prénom que le mariage en allemand traduit par Peter. À sa naissance le 22 juillet 1848, ses parents ont chacun 28 ans. Son père est charpentier. Ses parents se sont mariés dans la commune le 6 mars. Marguerite, repasseuse née le 18 mars 1820, est fille d’Étienne Gaudron, tisserand, et d’Angélique Engler, déjà décédée.
 
-Sources · [LY29](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LY31](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/603)
+Sources · [LY29](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LY31](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/603) · [GA1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193) · [GA2](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22)
 
 ### Pierre Leidinger et Élisabeth Nesler
 
@@ -1187,6 +1187,66 @@ Sources · [SC26](https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/12
 En septembre 1866, Élisabeth a perdu ses deux maris. Son décès à Stiring, le 18 à dix heures trois quarts du matin, est enregistré sous le n° 217. Le 17 octobre suivant, le même registre reçoit le décès de son fils Charles. La comparaison éclaire la succession des noms Bodot, Schmitt et Barthélémy dans la famille.
 
 Sources · [SC28](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/447) · [SC29](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/448) · [SC26](https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/129) · [SC27](https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/130) · [SC5](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/505)
+
+### Sept enfants à Freyming
+
+Le 4 mai 1949, le Journal officiel donne la médaille de bronze à une mère de sept enfants de Freyming. Cherche la deuxième colonne de la page 198 F. F., entre Leguil et Lemaire. On y lit Leidinger avec un i et, à côté, le nom de naissance de Marguerite Mohr. Six enfants de Jean et Marguerite sont identifiés dans les relevés. Émile est un candidat pour le septième. Aucune liste de prénoms ne figure sur cette page. Onze ans plus tôt, Rose Walter avait reçu la même distinction à Merlebach, avec six enfants.
+
+Sources · [JO9](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/38/9593504f-9798-4ce2-afda-11da6f7468fc) · [JO10](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/36/9593504f-9798-4ce2-afda-11da6f7468fc) · [JO11](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/37/9593504f-9798-4ce2-afda-11da6f7468fc) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean) · [MV2](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=marguerite) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) · [FI19](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2)
+
+### Un i à la naissance et un y au mariage
+
+Le 6 juin 1879, le père de Johann signe Leidinger à Stiring-Wendel. En 1904, à Sainte-Marie-aux-Chênes, le fils signe Leydinger. La date de naissance du marié est la même, tout comme les noms de ses parents. Dans la marge du n° 79, on lit le jour du décès, le vingt juin. Mickael Vogt donne le 20 juin 1957. La mention est bien plus difficile à lire pour l’année et le lieu.
+
+Sources · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean)
+
+### Les deux dates de Margareta
+
+Deux dates circulent pour Margareta Mohr. Dans l’arbre de Mickael Vogt on lit le 21 septembre 1883. Dans son mariage, le jour est écrit en toutes lettres en allemand, « neun und zwanzig », soit vingt-neuf. C’est donc le 29 septembre qui figure sur la fiche. La naissance reste à chercher à Püttlingen, en Sarre.
+
+Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [MV2](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=marguerite) · [MO3](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=330)
+
+### De Schwarzenholz à Pflugscheid
+
+Au début de 1904, le mineur Jakob Mohr et Anna Weis habitent Pflugscheid. Selon Mickael Vogt, tous deux viennent de Schwarzenholz. Lui serait né en juin 1858, elle en août 1859. Leur mariage serait à chercher le 18 janvier 1882 à Saarwellingen. L’arbre donne aussi deux dates pour vérifier leur présence à Pflugscheid au soir de leur vie, le 28 avril 1933 pour Anna et le 14 octobre 1937 pour Jakob.
+
+Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [MV2](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=marguerite) · [MV3](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=jakob) · [MV4](https://gw.geneanet.org/mickaelvo?lang=en&n=weiss&p=anne) · [MO1](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/) · [MO4](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=347)
+
+### Peter Weis et Anna Maria Leinenbach
+
+La mère de Marguerite serait la fille de Peter Weis et d’Anna Maria Leinenbach. Un mineur et son épouse de ces noms apparaissent dans plusieurs relevés de Schwarzenholz. Les uns donnent le mariage le 23 février 1854 à Saarwellingen, les autres le 27 à Schwarzenholz. Il pourrait s’agir des cérémonies civile et religieuse. La naissance d’Anna en 1859 doit encore relier cette famille à celle du mariage de 1904.
+
+Sources · [MV4](https://gw.geneanet.org/mickaelvo?lang=en&n=weiss&p=anne) · [MV5](https://gw.geneanet.org/mickaelvo?lang=en&n=weis&p=peter) · [MV6](https://gw.geneanet.org/mickaelvo?lang=en&n=leinenbach&p=anna+maria) · [SW1](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906/) · [SW2](https://gw.geneanet.org/ejacobs?lang=fr&n=weis&p=peter) · [SW3](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=anna+maria) · [SW4](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=weis&oc=4&p=peter) · [SW5](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=5&p=anna+maria) · [SW8](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=4&p=peter) · [SW9](https://gw.geneanet.org/go2sellef?lang=nl&n=leinenbach&oc=9&p=anna+maria)
+
+### Un tailleur, puis un cordonnier
+
+Le tailleur Johann Leinenbach serait venu de Schwarzenholz à Saarwellingen, où il épouse Elisabeth Becker en 1780. Leur fils Peter, né en 1796, devient cordonnier. Son épouse et sa belle-mère s’appellent toutes deux Anna Maria Spad. Les généalogies rattachent la cadette à Brotdorf, puis à Schwarzenholz. Les dates, les métiers et ces liens de parenté viennent des relevés.
+
+Sources · [SW6](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=peter) · [SW7](https://gw.geneanet.org/ejacobs?lang=fr&n=spad&oc=1&p=anna+maria) · [SW12](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=1&p=johann) · [SW13](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=2&p=johann) · [SW14](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=becker&oc=10&p=elisabeth) · [SW15](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spath&p=annae+mariae) · [SW16](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spad&p=anna+maria)
+
+### À Falck, deux actes corrigent une lecture
+
+Le 19 mars 1820, Étienne Gaudron déclare la naissance de Marguerite, survenue la veille à quatre heures de l’après-midi. En 1854, Pierre Leidinger, le mari de Marguerite, revient à la mairie avec un voisin. Le registre de décès donne le même couple de parents, Étienne Gaudron et Angélique Engler. Ces deux actes corrigent notre première lecture du mariage de 1848. L’âge attribué à Étienne, en revanche, varie trop pour en déduire une année de naissance.
+
+Sources · [GA1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193) · [GA2](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LY31](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/603) · [MV25](https://gw.geneanet.org/mickaelvo?lang=en&n=gaudron&p=marguerite)
+
+### Les deux familles du charpentier
+
+La première épouse de Pierre Leidinger, Marguerite Gaudron, meurt le 22 janvier 1854. Le relevé de Mickael Vogt lui attribue quatre enfants, Pierre, Nicolas, Élisabeth et Anne. La dernière serait née dix-sept jours avant le décès de sa mère. Le même relevé donne ensuite un mariage avec Catherine Decker le 12 mai 1856 et trois autres enfants, Catherine, Jean et Anne Catherine.
+
+Sources · [GA2](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22) · [LY29](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612) · [MV24](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=1&p=pierre) · [MV25](https://gw.geneanet.org/mickaelvo?lang=en&n=gaudron&p=marguerite) · [MV26](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=nicolas) · [MV27](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=elisabeth) · [MV28](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=anne) · [MV29](https://gw.geneanet.org/mickaelvo?lang=en&n=decker&p=catherine) · [MV30](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=catherine) · [MV31](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=jean) · [MV32](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=anne+catherine)
+
+### Louise Walter à huit heures du matin
+
+Le 10 juin 1785 à Verrerie-Sophie, le journalier Adam Walter et Élisabeth Schmitt ont une fille. Le lendemain, le prêtre inscrit son baptême sous le prénom de Louise. On retrouve ses parents dans deux déclarations de décès. Jean Adam meurt le 30 juin 1813 à quatre heures du matin. Le 5 février 1814, à onze heures du soir, sa veuve meurt à son tour. Rien ne relie encore cette famille Walter à celle de Rose.
+
+Sources · [SC30](https://www.archives57.com/ark:/23948/1166380.1822597/dao/0/125) · [SC31](https://www.archives57.com/ark:/23948/1447012.1822547/dao/0/63) · [SC32](https://www.archives57.com/ark:/23948/1447012.1822547/dao/0/167) · [SC12](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/191) · [SC16](https://www.archives57.com/ark:/23948/1441248.1822554/dao/0/221)
+
+### Eguenet Schmitt, veuf en troisièmes noces
+
+Au n° 115 de Forbach, le prénom d’Eugène est écrit Eguenet. Le manœuvre est mort à Verrerie-Sophie le 31 mai 1826, à une heure de l’après-midi. La déclaration, le lendemain, lui donne 66 ans. Marguerite Schmitt était sa troisième épouse. Trois ans plus tard, le même registre reçoit le décès de Christophe Bodeau, le père d’Élisabeth qui a épousé Charles, fils d’Eugène.
+
+Sources · [SC33](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/311) · [SC34](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/698) · [SC35](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/699) · [SC10](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/85) · [SC11](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/86) · [VSO6](https://editions-jalon.fr/wp-content/uploads/2022/06/Pages-de-schmitt.pdf#page=5)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -1397,6 +1457,24 @@ Sources · [LY77](https://www.dna.fr/edition-de-haguenau/2019/11/10/mariette-kal
 L’avis d’Herbert Pawlak nomme son fils Hervé et sa belle-fille Angélique. Ceux de Robert Ajdnik en 2018 et de Sylviane Olczak en 2020 citent Angélique Pawlak née Ajdnik et son époux Hervé. Robert est né à Merlebach en 1937, Sylviane à Blaye-les-Mines dans le Tarn en 1941. Le nom de cette dernière est écrit Olszak en 2018. L’avis de 2020 et le fichier des décès donnent Olczak. On retrouve les prénoms Amélie et Lukas dans l’entourage des deux familles. Les avis ne suffisent pas à établir leur filiation individuelle.
 
 Sources · [LY6](https://www.libramemoria.com/defunts/pawlak-herbert/fc9d86cd368745f8a8abbb3d2f0af3bc) · [PA1](https://www.libramemoria.com/defunts/ajdnik-sylviane/f7dca898b7eb45aa8178da3bbc9e4dc1) · [PA2](https://www.libramemoria.com/defunts/ajdnik-robert/1fca1d2e00f64598bc7adf366a3e5ad8) · [PA3](https://www.acte-deces.fr/recherche-deces-famille-ajdnik) · [PA4](https://www.acte-deces.fr/recherche-deces-famille-olczak)
+
+### Une épouse dans la marge
+
+Le 10 août 1904, le mineur Johann Leydinger déclare un fils né la veille, prénommé comme lui. Au bord de la page, une autre main a inscrit le mariage de ce garçon à Schœneck, le 26 septembre 1927. La mariée s’appelle Sophie Porta. Née le 16 novembre 1904 à Morsbach, Sophie meurt le 8 février 1976. Son décès est le n° 59 de Freyming-Merlebach.
+
+Sources · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [MV7](https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&oc=3&p=jean) · [MV13](https://gw.geneanet.org/mickaelvo?lang=en&n=porta&p=sophie) · [SPT1](https://www.acte-deces.fr/recherche-deces-famille-porta)
+
+### Erich et Emma à Puttelange
+
+Le mariage d’Erich Leydinger et d’Emma Ritchen est signalé le 29 juin 1942 à Puttelange. Le relevé renvoie à la vue 464 de la table décennale. Deux ans plus tard, Erich meurt près d’Aix-la-Chapelle. Selon le même arbre, Emma se remarie en 1951 et meurt en 1953 à Sarreguemines. Elle a tout juste 30 ans.
+
+Sources · [MV12](https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=erick) · [MV14](https://gw.geneanet.org/mickaelvo?lang=en&n=ritchen&p=emma) · [MV15](https://gw.geneanet.org/mickaelvo?lang=en&n=ritchen&p=eugene) · [MV16](https://gw.geneanet.org/mickaelvo?lang=en&n=drui&p=emma) · [LY84](https://francearchives.gouv.fr/fr/facomponent/7f541e8c5d9de8105ef2fb15c789e795dca97583) · [AE1](https://www.archiveenligne.fr/2021/07/17/incorpores-de-force-2/)
+
+### Marie, Jacques et Jean à Stiring
+
+Entre le mariage de Pierre et Marguerite en 1874 et le décès du charpentier en 1882, les relevés citent trois enfants. Marie serait née le 3 octobre 1874 et Jacques le 5 novembre 1876. Le 6 juin 1879 vient Johann, que les actes français appelleront Jean. Une seconde union de sa mère Marguerite avec Jean Hoffmann est signalée à Stiring en janvier 1886. Le mariage de Johann en 1904 situe sa mère à Moyeuvre-Grande, où l’arbre place aussi la mort de Jacques en 1963.
+
+Sources · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44) · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LY53](https://www.archives57.com/ark:/23948/1462198.1828644/dao/0/129) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [MV20](https://gw.geneanet.org/mickaelvo?lang=en&n=schmitt&p=marguerite) · [MV21](https://gw.geneanet.org/mickaelvo?lang=en&n=hoffmann&p=jean) · [MV22](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=marie) · [MV23](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=jacques)
 
 ## [Les Kupper, les Metz et les familles du pays de Bitche](https://racines.pieper.fr/#siersthal)
 
@@ -1646,9 +1724,9 @@ Sources · [WX20](https://gw.geneanet.org/jjsand?lang=no&n=piette&p=jean+nicolas
 
 ### Deux Agnès Wecker à distinguer
 
-Le mariage d’Odile en 1737 donne pour mère Agnès Wecker et pour père Jean Pierre Klein. Le registre de Rohrbach contient un baptême au même nom, le 6 septembre 1676. Les parents sont Mathias et Reine. Le décès de 1761 attribué à cette Agnès dans un arbre est donné dans un autre relevé à une épouse de Jean Keller. Ni le jour de naissance ni celui du décès ne sont donc attribués à la mère d’Odile.
+Le 12 mars 1741 à Ormersviller, Agnès Wecker meurt en laissant son mari Jean Pierre Klein. Le curé de Volmunster inscrit la sépulture au n° 4398. C’est le même couple qui apparaît quatre ans plus tôt au mariage d’Odile. La défunte aurait 70 ans. L’enfant baptisée à Rohrbach en septembre 1676 en aurait 64. Son rattachement à Mathias et Reine reste donc à vérifier. Le décès de 1761, lui, concerne l’épouse de Jean Keller.
 
-Sources · [VH6](https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/161) · [VH15](https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/56) · [RW1](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/7) · [RW2](https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=agnes) · [HB1423](https://gw.geneanet.org/hbetting?lang=en&n=wecker&p=agnes)
+Sources · [RW27](https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/174) · [VH6](https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/161) · [VH15](https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/56) · [RW1](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/7) · [RW2](https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=agnes) · [RW21](https://gw.geneanet.org/schweikert?lang=en&n=wecker+weckler&p=agnes)
 
 ### De Lambach à Rohrbach
 
@@ -1664,9 +1742,9 @@ Sources · [RW3](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/79)
 
 ### Jean Frédéric, fils de Jean et de Catherine
 
-Le 12 février 1688, un garçon reçoit le baptême à Rohrbach. Le curé l’appelle Jean Frédéric et nomme Jean Wecker et Catherine. En décembre 1738, le registre donne le nom complet d’une épouse de Jean Wecker, Catherine Rohr. Le décès de Jean en mars 1740 ne mentionne pas d’épouse. Le tanneur que les relevés situent ensuite dans le Banat est une piste à vérifier.
+Le baptême du 12 février 1688 donne le prénom de la mère de Jean Frédéric. Pour son nom de famille, les généalogistes divergent. Schaming retient Rohr. Un relevé du Groupement des cercles généalogiques de Moselle cité par Dominique Braun Courtot donne Eschenbrenner. Il y a plusieurs Jean Wecker dans la paroisse. Jusqu’à ce qu’un acte les distingue, la fiche porte seulement le prénom Catherine.
 
-Sources · [RW4](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/13) · [RW5](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/122) · [RW6](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/123) · [RW16](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=frederic) · [RW17](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=jean)
+Sources · [RW4](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/13) · [RW5](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/122) · [RW6](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/123) · [RW16](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=frederic) · [RW17](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=jean) · [RW20](https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=frederic)
 
 ### Deux branches Wecker, un seul Mathias ?
 
@@ -1676,9 +1754,9 @@ Sources · [RW1](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/7) 
 
 ### Les familles Rohr et Lihnen
 
-Le relevé de Schaming propose pour parents à Catherine Sébastien Rohr et Angélique Lihnen. À la génération suivante, il nomme Henri Rohr et Marguerite, puis Jean Lihnen et Anne Liegdorf. Les naissances sont estimées autour de 1605 et 1610. Le registre de sépulture confirme le nom de Catherine. Les quatre grands-parents sont proposés par cette seule reconstitution.
+Une Catherine Rohr meurt le 4 décembre 1738, épouse de Jean Wecker. Schaming propose pour parents Sébastien Rohr et Angélique Lihnen et, une génération plus tôt, Henri Rohr et Marguerite, Jean Lihnen et Anne Liegdorf. On conserve ici les noms pour que la piste puisse être reprise. La sépulture de 1738 ne suffit pas à faire de cette Catherine la mère de Jean Frédéric.
 
-Sources · [RW5](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/122) · [RW19](https://gw.geneanet.org/sschaming?lang=fr&n=rohr&oc=1&p=catherine)
+Sources · [RW5](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/122) · [RW19](https://gw.geneanet.org/sschaming?lang=fr&n=rohr&oc=1&p=catherine) · [RW20](https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=frederic)
 
 ### La date qui change de colonne
 
@@ -1697,6 +1775,24 @@ Sources · [WX4](https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page
 Le livre de familles de Bous et la généalogie de Raymond Starck relient Anna Maria Loth à Peter Zimmer. Tous deux indiquent 1698 pour leur mariage. Starck le situe à Forbach le 22 octobre. L’index permet de retrouver les deux époux séparément, à la lettre L et à la lettre Z.
 
 Sources · [WX49](https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=peter) · [WX50](https://gw.geneanet.org/poupy7?lang=no&n=loth&oc=1&p=anna+maria) · [WX51](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=266) · [WX52](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=529) · [WX19](https://gw.geneanet.org/jjsand?lang=no&n=zimmer&p=anna+margarethe) · [WX33](https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=anna+margarethe)
+
+### Les deux belles-mères de 1737
+
+Au mariage de Nicolas Persem et d’Odile Klein, les deux mères s’appellent Catherine Thomas et Agnès Wecker. Six ans après Agnès, le 19 juin 1747, Catherine meurt à son tour à Ormersviller. Le prêtre écrit Thomes. Elle a environ 70 ans et son mari Jacques est déjà mort. Les deux femmes sont inhumées à Volmunster.
+
+Sources · [VH6](https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/161) · [RW27](https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/174) · [RW28](https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/193) · [VH11](https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/85)
+
+### La part de moulin des Wecker
+
+À Hottviller, une vente du 25 juin 1689 rapportée par les généalogistes relie trois Wecker, Mathis, Jean Jacques et Anne, à un moulin hérité de leur grand-père Adam Muller. On retrouve le nom de ce meunier dès 1609. Des travaux sont signalés à Neunkirchen et à Weiskirch, puis des achats de bois pour Hottviller. Deux arbres se réfèrent au même livre de Joël Beck. La vente elle-même permettrait de contrôler le passage par Ève Jeanne Muller, dite Grauenvogel.
+
+Sources · [RW23](https://gw.geneanet.org/dbrauncourtot?lang=en&n=grauenvogel+muller&p=eve+jeanne) · [RW24](https://gw.geneanet.org/dbrauncourtot?lang=en&n=muller+grauenvogel&p=adam) · [RW25](https://gw.geneanet.org/sergewendling?lang=en&n=muller&p=adam+auguste) · [RW26](https://fdmf.fr/moulins-du-pays-de-bitche-huileries-tailleries-scieries/) · [HB5693](https://gw.geneanet.org/hbetting?lang=en&n=muller&p=eve+jeanne)
+
+### Le baptême de Marie Madeleine
+
+Sur le feuillet 52, au bas de la page de gauche, le prêtre Joannes Gilson inscrit Marie Madeleine le 12 mai 1692. Les parents se prénomment Jean et Catherine. La forme Diedehever de l’acte devient Diedenhoffer ou Didenhoffer dans les arbres. Uhrwiller dépend de la paroisse d’Oberbronn, mais l’acte ne précise pas où vit le couple. Pour relier cette enfant à la famille Metz de Lambach, les relevés indiquent deux mariages à Siersthal, en 1713 avec Jean Henri Metz et en 1744 avec Jacques Obringer.
+
+Sources · [OBR1](https://archives67.alsace.eu/ark:/78665/2032005/img:FRAD067_0098NUM34000010_29) · [OBR2](https://archives67.alsace.eu/ark:/78665/2109877) · [OBR3](https://gw.geneanet.org/dahlem?lang=en&n=diedenhoffer&p=madeleine) · [RW13](https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29704.php)
 
 ## [Les Breyer, de la Sarre au Limbourg](https://racines.pieper.fr/#sarre)
 
@@ -1914,6 +2010,18 @@ Christian Schmitt a donné les noms et la place de chacun sur la photo de mariag
 
 Sources · [VSO2](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html) · [VSO5](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/francois.html) · [VSO3](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-schmitt.html) · [VSO7](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/les-enfants-de.html) · [VSO8](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/charles.html) · [VSO9](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-louis.html)
 
+### Trois noms sur une fiche à La Haye
+
+Dans le registre de population de La Haye, Charles François Schmitt, Helene Reijniers et Aimée Schmitt partagent une fiche. On y retrouve le 17 juillet 1874 pour le père et le 15 juin 1908 pour sa fille. Pour Hélène, l’index donne le 12 juillet 1883 à « Coquianne ». La première année du registre, 1913, ne date pas leur arrivée. Le récit familial place le départ de Bruxelles en 1914, le passage par Rotterdam en 1915 et l’installation de François-Charles à La Haye en 1917.
+
+Sources · [NL2](https://www.openarchieven.nl/hga:4DB55FC1-0191-49D3-B642-762971610776/en) · [NL3](https://hdl.handle.net/21.12124/4DB55FC1019149D3B642762971610776) · [VSO5](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/francois.html)
+
+### Des vers pour chaque fête
+
+En janvier 1937, François-Charles prend sa retraite. La famille quitte Zelzate pour Schaerbeek, où vit Jean Deman, le mari d’Aimée. Bien plus tard, dans une lettre datée du 2 septembre 1975, Jean se souvient que son beau-père aimait étudier l’histoire. Aux naissances et aux mariages, il écrivait des vers pour les siens.
+
+Sources · [VSO5](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/francois.html)
+
 ## [Rose Walter, née en Allemagne en 1908](https://racines.pieper.fr/#parentsrose)
 
 À Freyming et à Merlebach, les mariages de Rose, Sophie et Anne Marie orientent vers Georges Walter et une mère prénommée Anne.
@@ -1979,6 +2087,18 @@ Sources · [EV22](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffu
 Le 2 août 1951, un décès de Georges Walter est inscrit à Merlebach, n° 97. Le 1ᵉʳ juillet 1952, on trouve une Anne Walter, n° 61. La table ne donne ni âge ni conjoint. Un autre décès de Georges Walter figure déjà en 1920. Aucune de ces dates n’est attribuée aux parents de Rose. Il faut comparer les actes avec le mariage de 1928.
 
 Sources · [LY70](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/549) · [LY67](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/251) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [FI16](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2)
+
+### Jusqu’où mènent les tables de Sarrebruck
+
+Les index de naissance consultés pour 1908 à Altenkessel, Brebach, Dudweiler et Gersweiler n’ont pas livré de Rose ou Rosa Walter. À Ensheim, le n° 28 correspond à Rosa Adelheid Walter. Le prénom supplémentaire, l’absence de parents dans la table et la fréquence du nom ne permettent pas de l’identifier à Rose. Cette naissance reste hors de l’arbre.
+
+Sources · [SAW3](https://scopearchiv.saarbruecken.de/Dateien/69/D349924.pdf#page=22) · [SAW4](https://scopearchiv.saarbruecken.de/Dateien/69/D349897.pdf) · [SAW5](https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf) · [SAW6](https://scopearchiv.saarbruecken.de/Dateien/69/D349948.pdf) · [SAW7](https://scopearchiv.saarbruecken.de/Dateien/69/D349930.pdf) · [SAW9](https://www.saarbruecken.de/kultur/stadtarchiv/familienforschung/personenstandsregister) · [FI8](https://www.filae.com/search?ln=Walter&pln=Leydinger)
+
+### Le couple Walter et Bruder reste à situer
+
+Le rapprochement de Georges Walter et d’Anne avec le nom Bruder vient de deux sources différentes. Les listes de mariages de Sarrebruck, Malstatt-Burbach et Saint-Jean entre 1901 et 1920 ne donnent pas le couple attendu. À Gersweiler, le n° 24 de 1909 concerne Georg Wilhelm Walter et Maria Walker. Le lieu de naissance de Rose dans son mariage à Freyming demeure le meilleur moyen de choisir le bon registre.
+
+Sources · [SAW1](https://scopearchiv.saarbruecken.de/Dateien/69/D349907.pdf#page=392) · [SAW2](https://scopearchiv.saarbruecken.de/Dateien/69/D349933.pdf#page=42) · [SAW8](https://scopearchiv.saarbruecken.de/Dateien/69/D349922.pdf) · [FI16](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
 
 ## [De Merlebach à Civray en 1939](https://racines.pieper.fr/#civray)
 

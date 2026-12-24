@@ -592,7 +592,11 @@
 2 CONC . Le décès est antérieur à celui de Lucien, sans date plus précise. La stèle de Hochwald ne donne aucun prénom pour ces deux patronymes. Le Journal officiel du 10 août 1938 cite Rose, épouse d’Émile, à Merlebach parmi les m
 2 CONC édaillées de bronze de la Famille française, avec six enfants. Le décret est daté du 28 juillet 1938. Le décès de Gilbert Charles Émile à Creutzwald en mars 1935 précède de dix-sept mois la naissance de Lucien. Il faut écarte
 2 CONC r cette identification du père dans l’arbre Thisse. Jean Leydinger et Marguerite Mohr sont les parents probables d’Émile. Le relevé du mariage de 1928 et les deux tables décennales concordent. L’acte n° 50 doit encore confirme
-2 CONC r leur identité.
+2 CONC r leur identité. Les sept enfants de Marguerite sont dénombrés en 1949. Six sont connus par leur prénom dans les relevés. Le septième reste à identifier.
+1 SOUR @SJO9@
+1 SOUR @SJO10@
+1 SOUR @SMV1@
+1 SOUR @SMV2@
 1 SOUR @SLY1@
 1 SOUR @SLY2@
 1 SOUR @SFI18@
@@ -660,6 +664,7 @@
 2 CONC a commune et la date précise restent à lire dans le mariage. Le Journal officiel du 10 août 1938 cite Rose, épouse d’Émile, à Merlebach parmi les médaillées de bronze de la Famille française, avec six enfants. Le décret est d
 2 CONC até du 28 juillet 1938. L’arbre Thisse propose une mère née Bruder et six frères et sœurs, Hélène, Jean, Emma, Alfred, Anne et Sophie. Le relevé Filae ressort pour Georges Walter et Anne. Ce sont les parents probables. Le nom d
 2 CONC e naissance de la mère reste à vérifier.
+1 SOUR @SSAW9@
 1 SOUR @SLY1@
 1 SOUR @SLY2@
 1 SOUR @SL9@
@@ -1057,6 +1062,11 @@
 2 PLAC Stiring-Wendel
 2 SOUR @SLY26@
 2 SOUR @SLY52@
+1 DEAT
+2 DATE 20 JUN 1957
+2 PLAC Freyming-Merlebach
+2 SOUR @SLY26@
+2 SOUR @SMV1@
 1 OCCU Mineur
 2 DATE 2 JAN 1904
 2 PLAC Sainte-Marie-aux-Chênes
@@ -1065,10 +1075,13 @@
 1 FAMC @F24@
 1 FAMS @F12@
 1 NOTE Père probable d’Émile. Son père déclare la naissance de Johann à sept heures du matin et signe Leidinger. Au mariage de 1904, Jean signe avec un y. Son matricule 538 le décrit blond aux yeux bleus, mesurant 1,67 m. Un fils Johan
-2 CONC n naît en août 1904. Au mariage il habite déjà Sainte-Marie-aux-Chênes, comme Margareta.
+2 CONC n naît en août 1904. Au mariage il habite déjà Sainte-Marie-aux-Chênes, comme Margareta. Le 20 juin se lit en marge de la naissance de Johann. Le relevé de Mickael Vogt donne l’année 1957 et situe la mort dans l’actuelle Freym
+2 CONC ing-Merlebach.
+1 SOUR @SLY26@
+1 SOUR @SMV1@
+1 SOUR @SMV20@
 1 SOUR @SLY23@
 1 SOUR @SLY84@
-1 SOUR @SLY26@
 1 SOUR @SLY24@
 1 SOUR @SLY25@
 1 SOUR @SLY52@
@@ -1090,10 +1103,26 @@
 2 DATE 2 JAN 1904
 2 PLAC Sainte-Marie-aux-Chênes
 2 SOUR @SLY23@
+1 EVEN
+2 TYPE Publication de la médaille de bronze de la Famille française
+2 DATE 4 MAY 1949
+2 PLAC Freyming
+2 NOTE Journal officiel, p. 198 F. F., sept enfants. La liste ne les nomme pas.
+2 SOUR @SJO9@
+2 SOUR @SJO10@
+2 SOUR @SJO11@
 1 FAMC @F25@
 1 FAMS @F12@
-1 NOTE Mère probable d’Émile. Domestique à Sainte-Marie-aux-Chênes, elle signe « Margareta Leydinger geb. Mohr » en janvier 1904. Ses parents sont à Pflugscheid. Le couple déclare son fils Johann en août.
+1 NOTE Mère probable d’Émile. Domestique à Sainte-Marie-aux-Chênes, elle signe « Margareta Leydinger geb. Mohr » en janvier 1904. Ses parents sont à Pflugscheid. Le couple déclare son fils Johann en août. Les mots allemands « neun u
+2 CONC nd zwanzig » dans le mariage indiquent le 29 septembre et diffèrent du 21 proposé par Mickael Vogt. En 1949, le Journal officiel mentionne à Freyming Marguerite Mohr sous le nom de Leidinger, avec sept enfants, parmi les médaillée
+2 CONC s de bronze.
+1 SOUR @SJO9@
+1 SOUR @SJO10@
+1 SOUR @SJO11@
 1 SOUR @SLY23@
+1 SOUR @SMV2@
+1 SOUR @SMV3@
+1 SOUR @SMV4@
 1 SOUR @SMO6@
 1 SOUR @SMO3@
 1 SOUR @SMO2@
@@ -1112,6 +1141,7 @@
 1 FAMS @F13@
 1 NOTE Père probable de Rose. La recherche Filae avec Georges comme père retrouve son mariage avec Émile Pierre Leydinger et les mariages de Sophie et d’Anne Marie. Un décès en 1951 à Merlebach est à vérifier. Les homonymes ne sont pa
 2 CONC s réunis.
+1 SOUR @SSAW9@
 1 SOUR @SFI14@
 1 SOUR @SFI16@
 1 SOUR @SFI17@
@@ -1127,6 +1157,7 @@
 1 SEX F
 1 FAMS @F13@
 1 NOTE Le prénom Anne ressort du recoupement des mariages des filles Walter. Le nom Bruder vient de l’arbre Thisse. La recherche avec ce nom ne retrouve pas le mariage de 1928. On conserve seulement le prénom en attendant un acte.
+1 SOUR @SSAW9@
 1 SOUR @SFI16@
 1 SOUR @SFI17@
 1 SOUR @SMH11@
@@ -1719,10 +1750,15 @@
 2 DATE 16 MAR 1854
 2 PLAC Verrerie-Sophie (Forbach)
 2 SOUR @SSC9@
+1 FAMS @F960007@
 1 FAMC @F49@
 1 FAMS @F24@
 1 NOTE Née à dix heures du soir au domicile de ses parents, déclarée le lendemain par son père. Les registres nomment les mêmes parents pour Nicolas en 1851, Marguerite en 1854 et Jean en 1862. Veuve de Peter Leidinger, elle vit à Moyeuv
-2 CONC re-Grande en 1904.
+2 CONC re-Grande en 1904. Après le décès de Pierre en 1882, un second mariage est signalé avec Jean Hoffmann en janvier 1886.
+1 SOUR @SMV20@
+1 SOUR @SMV21@
+1 SOUR @SMV22@
+1 SOUR @SMV23@
 1 SOUR @SSC9@
 1 SOUR @SSC23@
 1 SOUR @SSC24@
@@ -1741,12 +1777,27 @@
 2 GIVN Jakob
 2 SURN MOHR
 1 SEX M
+1 BIRT
+2 DATE 3 JUN 1858
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SMV3@
+2 SOUR @SMV4@
+2 SOUR @SMV2@
+1 DEAT
+2 DATE 14 OCT 1937
+2 PLAC Pflugscheid, Sarre, Allemagne
+2 SOUR @SMV3@
+2 SOUR @SMV4@
+2 SOUR @SMV2@
 1 OCCU Mineur
 2 DATE 1904
 2 PLAC Pflugscheid, Sarre, Allemagne
 2 SOUR @SLY23@
 1 FAMS @F25@
-1 NOTE Mineur domicilié à Pflugscheid avec Anna Weis au mariage de leur fille en 1904. Le mineur retraité de Güchenbach en 1927 est un candidat. L’annuaire ne cite aucun membre de sa famille.
+1 NOTE Mineur domicilié à Pflugscheid au mariage de sa fille. Mickael Vogt le donne natif de Schwarzenholz. Ces dates concordent avec la présence d’un mineur retraité du même nom dans l’annuaire de 1927.
+1 SOUR @SMV3@
+1 SOUR @SMV4@
+1 SOUR @SMV2@
 1 SOUR @SLY23@
 1 SOUR @SMO2@
 1 SOUR @SMO1@
@@ -1757,8 +1808,52 @@
 2 GIVN Anna
 2 SURN WEIS
 1 SEX F
+1 BIRT
+2 DATE 13 AUG 1859
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSW2@
+2 SOUR @SSW3@
+2 SOUR @SSW4@
+2 SOUR @SSW5@
+2 SOUR @SSW8@
+2 SOUR @SSW9@
+2 SOUR @SSW1@
+2 SOUR @SMV4@
+2 SOUR @SMV3@
+2 SOUR @SMV2@
+2 SOUR @SMV5@
+2 SOUR @SMV6@
+1 DEAT
+2 DATE 28 APR 1933
+2 PLAC Pflugscheid, Sarre, Allemagne
+2 SOUR @SSW2@
+2 SOUR @SSW3@
+2 SOUR @SSW4@
+2 SOUR @SSW5@
+2 SOUR @SSW8@
+2 SOUR @SSW9@
+2 SOUR @SSW1@
+2 SOUR @SMV4@
+2 SOUR @SMV3@
+2 SOUR @SMV2@
+2 SOUR @SMV5@
+2 SOUR @SMV6@
+1 FAMC @F51@
+2 STAT challenged
 1 FAMS @F25@
-1 NOTE À Pflugscheid en 1904, selon le mariage de Margareta.
+1 NOTE Le mariage de sa fille donne Anna Weis et Pflugscheid en 1904. Le relevé de Mickael Vogt, sous la graphie Weiss, propose Peter Weis et Anna Maria Leinenbach pour parents. Le rattachement doit être confirmé à Schwarzenholz.
+1 SOUR @SSW2@
+1 SOUR @SSW3@
+1 SOUR @SSW4@
+1 SOUR @SSW5@
+1 SOUR @SSW8@
+1 SOUR @SSW9@
+1 SOUR @SSW1@
+1 SOUR @SMV4@
+1 SOUR @SMV3@
+1 SOUR @SMV2@
+1 SOUR @SMV5@
+1 SOUR @SMV6@
 1 SOUR @SMO2@
 1 SOUR @SMO4@
 1 SOUR @SLY23@
@@ -2544,14 +2639,23 @@
 2 PLAC Falck
 2 SOUR @SLY32@
 2 SOUR @SLY30@
+1 DEAT
+2 DATE 7 OCT 1883
+2 PLAC Falck
+2 SOUR @SMV24@
 1 OCCU Charpentier
 2 DATE 1848
 2 PLAC Falck
 2 SOUR @SLY30@
 2 SOUR @SLY31@
+1 FAMS @F960008@
 1 FAMC @F96@
 1 FAMS @F48@
-1 NOTE Né à trois heures de l’après-midi le 3 novembre, déclaré le 4. La date de décembre portée dans le mariage diffère. Il déclare le décès de son père en 1871.
+1 NOTE Pierre, charpentier, déclare le décès de Marguerite en 1854. Le relevé de Mickael Vogt signale un second mariage avec Catherine Decker et place son décès le 7 octobre 1883 à Falck. Le registre de 1819 donne le 3 novembre pour sa n
+2 CONC aissance.
+1 SOUR @SMV24@
+1 SOUR @SMV29@
+1 SOUR @SMV25@
 1 SOUR @SLY32@
 1 SOUR @SLY30@
 1 SOUR @SLY31@
@@ -2564,10 +2668,13 @@
 2 SURN GAUDRON
 1 SEX F
 1 BIRT
-2 DATE 28 MAR 1820
+2 DATE 18 MAR 1820
 2 PLAC Falck
-2 SOUR @SLY30@
-2 SOUR @SLY31@
+2 SOUR @SGA1@
+1 DEAT
+2 DATE 22 JAN 1854
+2 PLAC Falck
+2 SOUR @SGA2@
 1 OCCU Repasseuse
 2 DATE 1848
 2 PLAC Falck
@@ -2575,7 +2682,11 @@
 2 SOUR @SLY31@
 1 FAMC @F97@
 1 FAMS @F48@
-1 NOTE Repasseuse à son mariage en mars 1848. Sa mère Angélique est déjà décédée.
+1 NOTE Née le 18 mars à quatre heures de l’après-midi. Son père Étienne la déclare le lendemain. Repasseuse à son mariage en 1848, elle meurt à 33 ans, dix-sept jours après la naissance attribuée à sa fille Anne. Son époux Pierr
+2 CONC e et un voisin déclarent le décès.
+1 SOUR @SGA1@
+1 SOUR @SGA2@
+1 SOUR @SMV25@
 1 SOUR @SLY30@
 1 SOUR @SLY31@
 1 SOUR @SLY29@
@@ -2634,7 +2745,9 @@
 2 SOUR @SSC1@
 1 FAMC @F99@
 1 FAMS @F49@
-1 NOTE Née à six heures du matin. Le nom de la famille varie de Arnou à Arnoul et Arnould. Guillaume, son père, est présent à son mariage.
+1 NOTE Née à six heures du matin. Le nom de la famille varie de Arnou à Arnoul et Arnould. Guillaume, son père, est présent à son mariage. Un arbre place son décès à Stiring-Wendel le jour de ses 83 ans, le 15 mars 1908. Il reste à l
+2 CONC e vérifier.
+1 SOUR @SMV34@
 1 SOUR @SSC9@
 1 SOUR @SSC23@
 1 SOUR @SSC24@
@@ -2648,6 +2761,90 @@
 1 SOUR @SLY27@
 1 SOUR @SSC5@
 1 SOUR @SSC7@
+0 @I102@ INDI
+1 NAME Peter /WEIS/
+2 GIVN Peter
+2 SURN WEIS
+1 SEX M
+1 BIRT
+2 DATE 22 JUL 1828
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SMV4@
+2 SOUR @SMV5@
+2 SOUR @SSW2@
+2 SOUR @SSW4@
+2 SOUR @SSW8@
+2 SOUR @SSW1@
+2 SOUR @SSW10@
+2 SOUR @SSW11@
+1 DEAT
+2 DATE 11 NOV 1896
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SMV4@
+2 SOUR @SMV5@
+2 SOUR @SSW2@
+2 SOUR @SSW4@
+2 SOUR @SSW8@
+2 SOUR @SSW1@
+2 SOUR @SSW10@
+2 SOUR @SSW11@
+1 OCCU Mineur
+2 SOUR @SSW2@
+2 SOUR @SSW4@
+2 SOUR @SSW8@
+1 FAMC @F102@
+2 STAT challenged
+1 FAMS @F51@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mineur de Schwarzenholz, veuf de Katharina Ziegler au moment du mariage proposé avec Anna Maria. L’identité de leur fille Anne est à contrôler en 1859.
+1 SOUR @SMV4@
+1 SOUR @SMV5@
+1 SOUR @SSW2@
+1 SOUR @SSW4@
+1 SOUR @SSW8@
+1 SOUR @SSW1@
+1 SOUR @SSW10@
+1 SOUR @SSW11@
+0 @I103@ INDI
+1 NAME Anna Maria /LEINENBACH/
+2 GIVN Anna Maria
+2 SURN LEINENBACH
+1 SEX F
+1 BIRT
+2 DATE 8 MAR 1823
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SMV4@
+2 SOUR @SMV6@
+2 SOUR @SSW3@
+2 SOUR @SSW5@
+2 SOUR @SSW9@
+2 SOUR @SSW1@
+2 SOUR @SSW6@
+2 SOUR @SSW7@
+1 DEAT
+2 DATE 4 AUG 1892
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SMV4@
+2 SOUR @SMV6@
+2 SOUR @SSW3@
+2 SOUR @SSW5@
+2 SOUR @SSW9@
+2 SOUR @SSW1@
+2 SOUR @SSW6@
+2 SOUR @SSW7@
+1 FAMC @F103@
+2 STAT challenged
+1 FAMS @F51@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Trois relevés sur Schwarzenholz donnent cette épouse à Peter Weis. Le lien avec la mère de Marguerite reste à vérifier.
+1 SOUR @SMV4@
+1 SOUR @SMV6@
+1 SOUR @SSW3@
+1 SOUR @SSW5@
+1 SOUR @SSW9@
+1 SOUR @SSW1@
+1 SOUR @SSW6@
+1 SOUR @SSW7@
 0 @I112@ INDI
 1 NAME Germain /CROUVOISIER/
 2 GIVN Germain
@@ -3834,8 +4031,13 @@
 2 GIVN Élisabeth
 2 SURN NESSELER
 1 SEX F
+1 DEAT
+2 DATE 13 MAR 1860
+2 PLAC Falck
+2 SOUR @SMV33@
 1 FAMS @F96@
-1 NOTE La graphie Nesler figure aussi dans les registres de Falck. Le décès de Pierre en 1871 le dit veuf.
+1 NOTE Nesler, Nesseler ou Nessler. La date de décès est proposée par Mickael Vogt. Pierre est bien dit veuf en 1871.
+1 SOUR @SMV33@
 1 SOUR @STE18@
 1 SOUR @STE12@
 1 SOUR @STE13@
@@ -3844,8 +4046,8 @@
 1 SOUR @SLY30@
 1 SOUR @SLY36@
 0 @I194@ INDI
-1 NAME Pierre /GAUDRON/
-2 GIVN Pierre
+1 NAME Étienne /GAUDRON/
+2 GIVN Étienne
 2 SURN GAUDRON
 1 SEX M
 1 OCCU Tisserand
@@ -3854,7 +4056,10 @@
 2 SOUR @SLY30@
 2 SOUR @SLY31@
 1 FAMS @F97@
-1 NOTE Tisserand, père de Marguerite, repasseuse à Falck.
+1 NOTE Le père de Marguerite est nommé Étienne à sa naissance et à son décès. Les âges de 46 ans en 1820 et 65 ans en 1854 ne concordent pas. Le prénom Pierre retenu dans une première lecture du mariage a été corrigé.
+1 SOUR @SGA1@
+1 SOUR @SGA2@
+1 SOUR @SMV25@
 1 SOUR @SLY30@
 1 SOUR @SLY31@
 0 @I195@ INDI
@@ -3863,7 +4068,9 @@
 2 SURN ENGLER
 1 SEX F
 1 FAMS @F97@
-1 NOTE Déjà décédée au mariage de Marguerite le 6 mars 1848.
+1 NOTE Mère de Marguerite, nommée à la naissance de sa fille. Décédée avant le mariage de 1848.
+1 SOUR @SGA1@
+1 SOUR @SGA2@
 1 SOUR @SLY30@
 1 SOUR @SLY31@
 0 @I196@ INDI
@@ -3973,21 +4180,137 @@
 1 BIRT
 2 DATE 10 JUN 1785
 2 PLAC Verrerie-Sophie
-2 SOUR @SSC12@
+2 SOUR @SSC30@
 1 DEAT
 2 DATE 27 MAY 1846
 2 SOUR @SSC16@
 2 SOUR @SSC1@
 2 SOUR @SSC2@
+1 BAPM
+2 DATE 11 JUN 1785
+2 PLAC Forbach
+2 SOUR @SSC30@
 1 FAMC @F199@
 1 FAMS @F99@
-1 NOTE Déjà veuve d’Antoine Zimmer en 1823. À son décès à dix heures et demie du soir, son époux nomme ses parents, Jean Adam Walter et Élisabeth Schmitt. Aucun lien établi avec la famille de Rose Walter.
+1 NOTE Née à huit heures et baptisée le lendemain. Lorsqu’elle se remarie en 1823, elle est veuve d’Antoine Zimmer. À son décès à dix heures et demie du soir, son époux nomme ses parents, Jean Adam Walter et Élisabeth Schmitt. Aucu
+2 CONC n lien établi avec la famille de Rose Walter.
+1 SOUR @SSC30@
+1 SOUR @SSC31@
+1 SOUR @SSC32@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC14@
 1 SOUR @SSC16@
 1 SOUR @SSC1@
 1 SOUR @SSC2@
+0 @I204@ INDI
+1 NAME Johann Peter /WEIS/
+2 GIVN Johann Peter
+2 SURN WEIS
+1 SEX M
+1 BIRT
+2 DATE 3 JAN 1797
+2 SOUR @SSW10@
+2 SOUR @SSW8@
+2 SOUR @SSW1@
+1 DEAT
+2 DATE 9 FEB 1887
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSW10@
+2 SOUR @SSW8@
+2 SOUR @SSW1@
+1 FAMS @F102@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé donne Rémering. La commune exacte reste à déterminer.
+1 SOUR @SSW10@
+1 SOUR @SSW8@
+1 SOUR @SSW1@
+0 @I205@ INDI
+1 NAME Anna Maria Josefine /JAGER/
+2 GIVN Anna Maria Josefine
+2 SURN JAGER
+1 SEX F
+1 BIRT
+2 DATE 25 JUL 1800
+2 PLAC Blieskastel, Sarre, Allemagne
+2 SOUR @SSW11@
+2 SOUR @SSW8@
+2 SOUR @SSW1@
+1 DEAT
+2 DATE 26 FEB 1879
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSW11@
+2 SOUR @SSW8@
+2 SOUR @SSW1@
+1 FAMS @F102@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le mariage est situé à Lisdorf dans la reconstitution de la famille.
+1 SOUR @SSW11@
+1 SOUR @SSW8@
+1 SOUR @SSW1@
+0 @I206@ INDI
+1 NAME Peter /LEINENBACH/
+2 GIVN Peter
+2 SURN LEINENBACH
+1 SEX M
+1 BIRT
+2 DATE 1 FEB 1796
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSW6@
+2 SOUR @SSW3@
+2 SOUR @SSW12@
+2 SOUR @SSW13@
+2 SOUR @SSW14@
+1 DEAT
+2 DATE 10 JUN 1866
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSW6@
+2 SOUR @SSW3@
+2 SOUR @SSW12@
+2 SOUR @SSW13@
+2 SOUR @SSW14@
+1 OCCU Cordonnier
+2 SOUR @SSW6@
+2 SOUR @SSW3@
+1 FAMC @F206@
+2 STAT challenged
+1 FAMS @F103@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le cordonnier de Schwarzenholz est donné comme fils d’un tailleur de Saarwellingen.
+1 SOUR @SSW6@
+1 SOUR @SSW3@
+1 SOUR @SSW12@
+1 SOUR @SSW13@
+1 SOUR @SSW14@
+0 @I207@ INDI
+1 NAME Anna Maria /SPAD/
+2 GIVN Anna Maria
+2 SURN SPAD
+1 SEX F
+1 BIRT
+2 DATE 27 JAN 1795
+2 PLAC Brotdorf, Sarre, Allemagne
+2 SOUR @SSW7@
+2 SOUR @SSW15@
+2 SOUR @SSW16@
+1 DEAT
+2 DATE 30 DEC 1848
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSW7@
+2 SOUR @SSW15@
+2 SOUR @SSW16@
+1 BURI
+2 DATE 2 JAN 1849
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSW15@
+1 FAMC @F207@
+2 STAT challenged
+1 FAMS @F103@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Également inscrite sous la graphie Spath. Le relevé propose une inhumation le 2 janvier 1849 à Schwarzenholz et indique uniquement le nom de sa mère.
+1 SOUR @SSW7@
+1 SOUR @SSW15@
+1 SOUR @SSW16@
 0 @I224@ INDI
 1 NAME Jean-Nicolas /CROUVOISIER/
 2 GIVN Jean-Nicolas
@@ -5716,6 +6039,10 @@
 2 GIVN Eugène
 2 SURN SCHMITT
 1 SEX M
+1 DEAT
+2 DATE 31 MAY 1826
+2 PLAC Verrerie-Sophie
+2 SOUR @SSC33@
 1 OCCU Manœuvre
 2 DATE 1822
 2 SOUR @SSC10@
@@ -5724,7 +6051,9 @@
 2 STAT challenged
 1 FAMS @F196@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE En 1822 il assiste à la noce de son fils Charles. Une histoire de la famille relève aussi les métiers de commerçant et de boucher et mentionne l’achat d’un moulin à Merlebach en 1776. Le métier de meunier reste incertain.
+1 NOTE En 1822 il assiste à la noce de son fils Charles. Une histoire de la famille relève aussi les métiers de commerçant et de boucher et mentionne l’achat d’un moulin à Merlebach en 1776. Le métier de meunier reste incertain. Sou
+2 CONC s la graphie Eguenet, il est dit veuf en troisièmes noces de Marguerite Schmitt. Le registre du 1ᵉʳ juin donne sa mort la veille à treize heures, à 66 ans.
+1 SOUR @SSC33@
 1 SOUR @SVSO6@
 1 SOUR @SVSO1@
 1 SOUR @SSC10@
@@ -5753,8 +6082,8 @@
 1 DEAT
 2 DATE 22 MAR 1829
 2 PLAC Verrerie-Sophie
-2 SOUR @SSC26@
-2 SOUR @SSC27@
+2 SOUR @SSC34@
+2 SOUR @SSC35@
 1 OCCU Manœuvre
 2 DATE 1822
 2 SOUR @SSC10@
@@ -5763,7 +6092,9 @@
 2 SOUR @SSC26@
 2 SOUR @SSC27@
 1 FAMS @F197@
-1 NOTE Manœuvre en 1822, pâtre selon le remariage de sa fille. Mort à Verrerie-Sophie d’après ce dernier acte.
+1 NOTE Manœuvre en 1822, pâtre selon le remariage de sa fille. À son décès à onze heures du matin, à 52 ans, il est dit mari de Marguerite Schoenherr.
+1 SOUR @SSC34@
+1 SOUR @SSC35@
 1 SOUR @SSC26@
 1 SOUR @SSC27@
 1 SOUR @SSC10@
@@ -5779,7 +6110,9 @@
 2 SOUR @SSC26@
 2 SOUR @SSC27@
 1 FAMS @F197@
-1 NOTE Le remariage d’Élisabeth permet de lire le nom de sa mère. La fin du nom ressemble à Schoenher. Le décès a lieu six semaines après celui de Christophe.
+1 NOTE Nommée dans la déclaration du décès de Christophe Bodeau en mars 1829. Son propre décès suit de six semaines.
+1 SOUR @SSC34@
+1 SOUR @SSC35@
 1 SOUR @SSC26@
 1 SOUR @SSC27@
 1 SOUR @SSC10@
@@ -5828,11 +6161,16 @@
 2 GIVN Jean Adam
 2 SURN WALTER
 1 SEX M
+1 DEAT
+2 DATE 30 JUN 1813
+2 SOUR @SSC31@
 1 OCCU Journalier
 2 SOUR @SSC12@
 2 SOUR @SSC16@
 1 FAMS @F199@
-1 NOTE Déjà décédé lorsque Louise se remarie en 1823. La déclaration de décès de sa fille le dit journalier.
+1 NOTE Adam au baptême de Louise, Jean Adam à son décès à quatre heures du matin en 1813. L’acte le donne âgé de 50 ans et marié à Élisabeth Schmitt.
+1 SOUR @SSC30@
+1 SOUR @SSC31@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
@@ -5841,11 +6179,89 @@
 2 GIVN Élisabeth
 2 SURN SCHMITT
 1 SEX F
+1 DEAT
+2 DATE 5 FEB 1814
+2 SOUR @SSC32@
 1 FAMS @F199@
-1 NOTE Nommée au mariage de Louise en 1823 et à son décès en 1846. Son éventuelle parenté avec Eugène ou Marguerite Schmitt est inconnue.
+1 NOTE Originaire de Verrerie-Sophie selon le baptême de Louise. Veuve de Jean Adam Walter, elle meurt le 5 février 1814 à onze heures du soir, à 64 ans.
+1 SOUR @SSC32@
+1 SOUR @SSC31@
+1 SOUR @SSC30@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
+0 @I412@ INDI
+1 NAME Johann /LEINENBACH/
+2 GIVN Johann
+2 SURN LEINENBACH
+1 SEX M
+1 BIRT
+2 DATE 4 JUN 1750
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSW12@
+2 SOUR @SSW13@
+2 SOUR @SSW14@
+2 SOUR @SSW6@
+1 DEAT
+2 DATE 8 JAN 1807
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSW12@
+2 SOUR @SSW13@
+2 SOUR @SSW14@
+2 SOUR @SSW6@
+1 OCCU Tailleur
+2 SOUR @SSW12@
+2 SOUR @SSW13@
+1 FAMS @F206@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Né à Schwarzenholz, ce tailleur est installé à Saarwellingen selon les reconstitutions.
+1 SOUR @SSW12@
+1 SOUR @SSW13@
+1 SOUR @SSW14@
+1 SOUR @SSW6@
+0 @I413@ INDI
+1 NAME Elisabeth /BECKER/
+2 GIVN Elisabeth
+2 SURN BECKER
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1760
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSW14@
+2 SOUR @SSW13@
+2 SOUR @SSW6@
+1 DEAT
+2 DATE 30 SEP 1801
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSW14@
+2 SOUR @SSW13@
+2 SOUR @SSW6@
+1 FAMS @F206@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Épouse de Johann Leinenbach, selon la généalogie de Kurt Grathwohl.
+1 SOUR @SSW14@
+1 SOUR @SSW13@
+1 SOUR @SSW6@
+0 @I415@ INDI
+1 NAME Anna Maria /SPAD/
+2 GIVN Anna Maria
+2 SURN SPAD
+1 SEX F
+1 BIRT
+2 DATE 1758
+2 PLAC Brotdorf, Sarre, Allemagne
+2 SOUR @SSW16@
+2 SOUR @SSW15@
+1 DEAT
+2 DATE 11 DEC 1824
+2 PLAC Bachem, Sarre, Allemagne
+2 SOUR @SSW16@
+2 SOUR @SSW15@
+1 FAMS @F207@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La mère et la fille portent les mêmes prénoms. Relevé de Kurt Grathwohl.
+1 SOUR @SSW16@
+1 SOUR @SSW15@
 0 @I448@ INDI
 1 NAME Joseph /CROISIER/
 2 GIVN Joseph
@@ -7646,22 +8062,26 @@
 2 GIVN Madeleine
 2 SURN DIDENHOFFER
 1 SEX F
-1 BIRT
-2 DATE 12 MAY 1692
-2 PLAC Uhrwiller, Bas-Rhin, France
-2 SOUR @SRW11@
-2 SOUR @SRW12@
-2 SOUR @SRW13@
 1 DEAT
 2 DATE 3 SEP 1762
 2 PLAC Lambach
 2 SOUR @SRW11@
 2 SOUR @SRW12@
 2 SOUR @SRW13@
+1 BAPM
+2 DATE 12 MAY 1692
+2 PLAC Oberbronn, Bas-Rhin, France
+2 SOUR @SOBR1@
+1 FAMC @F713@
+2 STAT challenged
 1 FAMS @F356@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mariage attribué à Siersthal. Un remariage est signalé en 1744.
+1 NOTE À Oberbronn, le curé Joannes Gilson inscrit le baptême de Marie Madeleine Diedehever, fille de Jean et de Catherine. Uhrwiller est une annexe de cette paroisse. Les liens avec Jean Henri Metz, puis avec Jacques Obringer le 17 févrie
+2 CONC r 1744, viennent des relevés.
+1 SOUR @SOBR1@
+1 SOUR @SOBR2@
+1 SOUR @SOBR3@
 1 SOUR @SRW11@
 1 SOUR @SRW12@
 1 SOUR @SRW13@
@@ -7672,6 +8092,7 @@
 1 SEX M
 1 DEAT
 2 DATE ABT 1749
+2 SOUR @SRW20@
 2 SOUR @SRW4@
 2 SOUR @SRW3@
 2 SOUR @SRW16@
@@ -7688,7 +8109,9 @@
 1 FAMS @F357@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Baptisé Jean Frédéric en 1688 à Rohrbach. Le père de la petite Anne Élisabeth est appelé Frédéric en 1716. Le métier de tanneur et le départ pour le Banat sont issus du relevé de Schaming.
+1 NOTE Le baptême de 1688 nomme Jean et Catherine. Deux noms de naissance sont proposés pour Catherine. Le père de la petite Anne Élisabeth est appelé Frédéric en 1716. Le métier de tanneur et le départ pour le Banat viennent de Schami
+2 CONC ng.
+1 SOUR @SRW20@
 1 SOUR @SRW4@
 1 SOUR @SRW3@
 1 SOUR @SRW16@
@@ -9990,12 +10413,17 @@
 1 SEX F
 1 DEAT
 2 DATE 19 JUN 1747
+2 PLAC Ormersviller
+2 SOUR @SRW28@
+1 BURI
 2 PLAC Volmunster
-2 SOUR @SHB1421@
+2 SOUR @SRW28@
 1 FAMC @F1421@
 1 FAMS @F710@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Au mariage, les parents de Catherine sont Jean Georges Thomas et Madeleine Sigel. La famille habite à Ormersviller.
+1 NOTE Au mariage, les parents de Catherine sont Jean Georges Thomas et Madeleine Sigel. La famille habite à Ormersviller. Le registre de Volmunster la nomme Thomes et la donne veuve de Jacques Persem, âgée d’environ 70 ans. Elle meur
+2 CONC t à Ormersviller.
+1 SOUR @SRW28@
 1 SOUR @SVH11@
 1 SOUR @SVH6@
 1 SOUR @SBK1@
@@ -10013,15 +10441,18 @@
 2 PLAC Schorbach
 2 SOUR @SHB1422@
 1 DEAT
-2 DATE 22 FEB 1747
+2 DATE FEB 1747
 2 PLAC Schorbach
 2 SOUR @SHB1422@
+2 SOUR @SRW22@
 1 FAMC @F1422@
 2 STAT challenged
 1 FAMS @F711@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Jean Pierre survit à Agnès en mars 1741. Un relevé lui attribue trois chevaux en 1703. Deux dates de février 1747 sont proposées à Schorbach, le 2 et le 22. La sépulture reste à retrouver.
+1 SOUR @SRW27@
+1 SOUR @SRW22@
 1 SOUR @SVH15@
 1 SOUR @SVH6@
 1 SOUR @SHB1422@
@@ -10033,14 +10464,22 @@
 2 GIVN Agnès
 2 SURN WECKER
 1 SEX F
+1 DEAT
+2 DATE 12 MAR 1741
+2 PLAC Ormersviller
+2 SOUR @SRW27@
+1 BURI
+2 PLAC Volmunster
+2 SOUR @SRW27@
 1 FAMC @F1423@
 2 STAT challenged
 1 FAMS @F711@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Agnès Wecker est nommée au mariage de sa fille Odile avec Nicolas Persem. Une enfant de ce nom est baptisée à Rohrbach le 6 septembre 1676, fille de Mathias et de Reine. Son identité avec l’épouse de Jean Pierre Klein reste à d
-2 CONC émontrer. Un relevé du 24 janvier 1761 concerne une épouse de Jean Keller. Cette date de décès a été écartée.
+1 NOTE Agnès meurt à Ormersviller le 12 mars 1741. Le curé la dit âgée de 70 ans et nomme son mari Jean Pierre Klein, qui lui survit. Le baptême du 6 septembre 1676 à Rohrbach est plausible malgré cinq ans d’écart. Le décès de 176
+2 CONC 1 concerne une épouse de Jean Keller.
+1 SOUR @SRW27@
 1 SOUR @SVH6@
+1 SOUR @SRW21@
 1 SOUR @SRW1@
 1 SOUR @SRW2@
 1 SOUR @SHB1423@
@@ -10048,6 +10487,26 @@
 1 SOUR @SHB711@
 1 SOUR @SHB2846@
 1 SOUR @SHB2847@
+0 @I1426@ INDI
+1 NAME Jean /DIEDEHEVER/
+2 GIVN Jean
+2 SURN DIEDEHEVER
+1 SEX M
+1 FAMS @F713@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Marie Madeleine dans le baptême de 1692. Le nom est aussi transcrit Diedenhoffer ou Didenhoffer.
+1 SOUR @SOBR1@
+1 SOUR @SOBR3@
+0 @I1427@ INDI
+1 NAME Catherine
+2 GIVN Catherine
+1 SEX F
+1 FAMS @F713@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le baptême de sa fille indique seulement le prénom de la mère.
+1 SOUR @SOBR1@
 0 @I1428@ INDI
 1 NAME Jean /WECKER/
 2 GIVN Jean
@@ -10073,35 +10532,19 @@
 1 SOUR @SRW18@
 1 SOUR @SRW2@
 0 @I1429@ INDI
-1 NAME Catherine /ROHR/
+1 NAME Catherine
 2 GIVN Catherine
-2 SURN ROHR
 1 SEX F
-1 BIRT
-2 DATE ABT 1668
-2 PLAC Rohrbach-lès-Bitche
-2 SOUR @SRW4@
-2 SOUR @SRW5@
-2 SOUR @SRW17@
-2 SOUR @SRW19@
-1 DEAT
-2 DATE 4 DEC 1738
-2 PLAC Rohrbach-lès-Bitche
-2 SOUR @SRW5@
-1 BURI
-2 DATE 5 DEC 1738
-2 PLAC Rohrbach-lès-Bitche
-2 SOUR @SRW5@
-1 FAMC @F1429@
-2 STAT challenged
 1 FAMS @F714@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le registre de sépulture la désigne comme l’épouse de Jean Wecker. Les noms de ses parents reposent sur l’arbre de Schaming.
+1 NOTE Le baptême de Jean Frédéric donne le prénom Catherine. Le relevé du Groupement des cercles généalogiques de Moselle cité par Braun Courtot propose Eschenbrenner. Schaming retient Rohr. Une Catherine Rohr, épouse de Jean Wecker
+2 CONC , meurt en 1738. Il y a plusieurs Jean dans cette famille.
 1 SOUR @SRW4@
+1 SOUR @SRW20@
 1 SOUR @SRW5@
-1 SOUR @SRW17@
 1 SOUR @SRW19@
+1 SOUR @SRW17@
 0 @I1432@ INDI
 1 NAME Nicolas /RIMELIN/
 2 GIVN Nicolas
@@ -12262,42 +12705,6 @@
 1 SOUR @SHB1423@
 1 SOUR @SHB5694@
 1 SOUR @SHB5695@
-0 @I2858@ INDI
-1 NAME Sébastien /ROHR/
-2 GIVN Sébastien
-2 SURN ROHR
-1 SEX M
-1 BIRT
-2 DATE ABT 1630
-2 SOUR @SRW19@
-1 DEAT
-2 DATE 1681
-2 SOUR @SRW19@
-1 FAMC @F2858@
-2 STAT challenged
-1 FAMS @F1429@
-1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Ascendance proposée par Schaming pour Catherine. Les registres antérieurs font défaut pour la confirmer.
-1 SOUR @SRW19@
-0 @I2859@ INDI
-1 NAME Angélique /LIHNEN/
-2 GIVN Angélique
-2 SURN LIHNEN
-1 SEX F
-1 BIRT
-2 DATE ABT 1635
-2 SOUR @SRW19@
-1 DEAT
-2 DATE 1681
-2 SOUR @SRW19@
-1 FAMC @F2859@
-2 STAT challenged
-1 FAMS @F1429@
-1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère proposée de Catherine. Les décès placés en 1681 chez les deux époux restent à vérifier.
-1 SOUR @SRW19@
 0 @I2864@ INDI
 1 NAME Jean Thiébaut /RIMELIN/
 2 GIVN Jean Thiébaut
@@ -13416,12 +13823,17 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1620
-2 PLAC Bettviller
 2 SOUR @SHB5693@
+1 FAMC @F5693@
+2 STAT challenged
 1 FAMS @F2846@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Ève Jeanne est dite Grauenvogel dans une généalogie qui situe sa naissance à Hottviller. Une autre la place à Bettviller. Le lien avec le meunier est proposé à partir de la vente signalée en 1689.
+1 SOUR @SRW23@
+1 SOUR @SRW24@
+1 SOUR @SRW25@
+1 SOUR @SRW26@
 1 SOUR @SHB5693@
 1 SOUR @SHB2846@
 0 @I5694@ INDI
@@ -13461,60 +13873,6 @@
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
 1 SOUR @SHB5695@
 1 SOUR @SHB2847@
-0 @I5716@ INDI
-1 NAME Henri /ROHR/
-2 GIVN Henri
-2 SURN ROHR
-1 SEX M
-1 BIRT
-2 DATE ABT 1605
-2 SOUR @SRW19@
-1 DEAT
-2 DATE ABT 1681
-2 SOUR @SRW19@
-1 FAMS @F2858@
-1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Cette génération repose sur le seul arbre de Schaming. Il reste à trouver les pièces qui la relient au couple Rohr et Lihnen.
-1 SOUR @SRW19@
-0 @I5717@ INDI
-1 NAME Marguerite
-2 GIVN Marguerite
-1 SEX F
-1 FAMS @F2858@
-1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Cette génération repose sur le seul arbre de Schaming. Il reste à trouver les pièces qui la relient au couple Rohr et Lihnen.
-1 SOUR @SRW19@
-0 @I5718@ INDI
-1 NAME Jean /LIHNEN/
-2 GIVN Jean
-2 SURN LIHNEN
-1 SEX M
-1 BIRT
-2 DATE ABT 1610
-2 SOUR @SRW19@
-1 DEAT
-2 DATE ABT 1685
-2 SOUR @SRW19@
-1 FAMS @F2859@
-1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Cette génération repose sur le seul arbre de Schaming. Il reste à trouver les pièces qui la relient au couple Rohr et Lihnen.
-1 SOUR @SRW19@
-0 @I5719@ INDI
-1 NAME Anne /LIEGDORF/
-2 GIVN Anne
-2 SURN LIEGDORF
-1 SEX F
-1 BIRT
-2 DATE ABT 1610
-2 SOUR @SRW19@
-1 FAMS @F2859@
-1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Cette génération repose sur le seul arbre de Schaming. Il reste à trouver les pièces qui la relient au couple Rohr et Lihnen.
-1 SOUR @SRW19@
 0 @I5856@ INDI
 1 NAME François /BONHOMME/
 2 GIVN François
@@ -14137,6 +14495,24 @@
 1 SOUR @SHB11355@
 1 SOUR @SHB5677@
 1 SOUR @SHB22710@
+0 @I11386@ INDI
+1 NAME Adam /MULLER/
+2 GIVN Adam
+2 SURN MULLER
+1 SEX M
+1 OCCU Meunier
+2 PLAC Hottviller
+2 SOUR @SRW24@
+2 SOUR @SRW25@
+2 SOUR @SRW26@
+1 FAMS @F5693@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Dit Grauenvogel. Deux arbres se réfèrent au même ouvrage de Joël Beck. La vente d’une part du moulin de Hottviller par des petits-enfants Wecker en 1689 est à retrouver.
+1 SOUR @SRW24@
+1 SOUR @SRW25@
+1 SOUR @SRW23@
+1 SOUR @SRW26@
 0 @I14400@ INDI
 1 NAME Jean Jacques /FRICHE/
 2 GIVN Jean Jacques
@@ -15774,6 +16150,7 @@
 2 SOUR @SLY66@
 2 SOUR @SLY42@
 2 SOUR @SLY43@
+1 FAMS @F960010@
 1 FAMC @F13@
 2 STAT challenged
 1 NOTE Mariage probable avec Louis Rinner en 1932.
@@ -15811,6 +16188,7 @@
 2 SOUR @SLY68@
 2 SOUR @SFI10@
 2 SOUR @SFI11@
+1 FAMS @F960009@
 1 FAMC @F13@
 2 STAT challenged
 1 NOTE Mariage probable avec Léon Mank en 1938.
@@ -15854,8 +16232,9 @@
 2 DATE 24 JUL 1962
 2 PLAC Freyming
 2 SOUR @SLY25@
+1 FAMS @F960001@
 1 FAMC @F12@
-1 NOTE Mariage à Schœneck en septembre 1927. Mention marginale au registre.
+1 NOTE Mariage avec Sophie Porta à Schœneck le 26 septembre 1927, porté en marge de la naissance.
 1 SOUR @SLY25@
 1 SOUR @SLY23@
 0 @I940011@ INDI
@@ -15966,6 +16345,562 @@
 1 FAMC @F716@
 1 NOTE Même couple de parents au baptême de Vincent en 1702.
 1 SOUR @SRM15@
+0 @I960001@ INDI
+1 NAME Charles Jacques /LEYDINGER/
+2 GIVN Charles Jacques
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 6 DEC 1906
+2 PLAC Sainte-Marie-aux-Chênes
+2 SOUR @SLY20@
+2 SOUR @SMV8@
+2 SOUR @SCB2@
+2 SOUR @SLY8@
+2 SOUR @SMID1@
+2 SOUR @SLY13@
+1 DEAT
+2 DATE 6 DEC 1999
+2 PLAC Creutzwald
+2 SOUR @SLY20@
+2 SOUR @SMV8@
+2 SOUR @SCB2@
+2 SOUR @SLY8@
+2 SOUR @SMID1@
+2 SOUR @SLY13@
+1 FAMC @F12@
+2 STAT challenged
+1 NOTE Karl Jakob dans la table. Le mariage à Merlebach du 10 avril 1931 est à contrôler. Décédé le jour de ses 93 ans, acte n° 155.
+1 SOUR @SLY20@
+1 SOUR @SMV8@
+1 SOUR @SCB2@
+1 SOUR @SLY8@
+1 SOUR @SMID1@
+1 SOUR @SLY13@
+0 @I960002@ INDI
+1 NAME François Adam /LEYDINGER/
+2 GIVN François Adam
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 24 AUG 1908
+2 PLAC Roncourt
+2 SOUR @SLY22@
+2 SOUR @SMV9@
+2 SOUR @SLY55@
+2 SOUR @SLY58@
+2 SOUR @SLY8@
+2 SOUR @SMID1@
+1 DEAT
+2 DATE 9 FEB 1994
+2 PLAC Haguenau
+2 SOUR @SLY22@
+2 SOUR @SMV9@
+2 SOUR @SLY55@
+2 SOUR @SLY58@
+2 SOUR @SLY8@
+2 SOUR @SMID1@
+1 FAMC @F12@
+2 STAT challenged
+1 FAMS @F960003@
+1 NOTE Franz Adam dans la table de Roncourt, acte n° 15. Le relevé du mariage dans le Bas-Rhin désigne Jean et Marguerite Mohr comme parents. Décès n° 94.
+1 SOUR @SLY22@
+1 SOUR @SMV9@
+1 SOUR @SLY55@
+1 SOUR @SLY58@
+1 SOUR @SLY8@
+1 SOUR @SMID1@
+0 @I960003@ INDI
+1 NAME Anne /LEYDINGER/
+2 GIVN Anne
+2 SURN LEYDINGER
+1 SEX F
+1 BIRT
+2 DATE 23 MAR 1910
+2 PLAC Sainte-Marie-aux-Chênes
+2 SOUR @SLY20@
+2 SOUR @SMV10@
+2 SOUR @SCB1@
+2 SOUR @SLY8@
+2 SOUR @SMID1@
+1 DEAT
+2 DATE 20 SEP 2003
+2 PLAC Saint-Avold
+2 SOUR @SLY20@
+2 SOUR @SMV10@
+2 SOUR @SCB1@
+2 SOUR @SLY8@
+2 SOUR @SMID1@
+1 FAMC @F12@
+2 STAT challenged
+1 NOTE Anna dans la table de Sainte-Marie. Décès n° 316 à Saint-Avold.
+1 SOUR @SLY20@
+1 SOUR @SMV10@
+1 SOUR @SCB1@
+1 SOUR @SLY8@
+1 SOUR @SMID1@
+0 @I960004@ INDI
+1 NAME Louis /LEYDINGER/
+2 GIVN Louis
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 28 OCT 1911
+2 PLAC Sainte-Marie-aux-Chênes
+2 SOUR @SLY20@
+2 SOUR @SMV11@
+2 SOUR @SCB1@
+2 SOUR @SLY8@
+2 SOUR @SMID1@
+2 SOUR @SLY14@
+1 DEAT
+2 DATE 4 MAY 1989
+2 PLAC Freyming-Merlebach
+2 SOUR @SLY20@
+2 SOUR @SMV11@
+2 SOUR @SCB1@
+2 SOUR @SLY8@
+2 SOUR @SMID1@
+2 SOUR @SLY14@
+1 FAMC @F12@
+2 STAT challenged
+1 NOTE Ludwig dans la table de Sainte-Marie. Un Louis se marie à Freyming le 30 octobre 1936. Décès n° 142.
+1 SOUR @SLY20@
+1 SOUR @SMV11@
+1 SOUR @SCB1@
+1 SOUR @SLY8@
+1 SOUR @SMID1@
+1 SOUR @SLY14@
+0 @I960005@ INDI
+1 NAME Erich /LEYDINGER/
+2 GIVN Erich
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 13 JUN 1915
+2 PLAC Sainte-Marie-aux-Chênes
+2 SOUR @SLY84@
+2 SOUR @SAE1@
+2 SOUR @SCB3@
+2 SOUR @SMV12@
+2 SOUR @SMV14@
+1 DEAT
+2 DATE 8 DEC 1944
+2 PLAC Environs d’Aix-la-Chapelle, Allemagne
+2 SOUR @SLY84@
+2 SOUR @SAE1@
+2 SOUR @SCB3@
+2 SOUR @SMV12@
+2 SOUR @SMV14@
+1 OCCU Militaire incorporé de force
+2 SOUR @SLY84@
+2 SOUR @SAE1@
+2 SOUR @SCB3@
+2 SOUR @SMV12@
+2 SOUR @SMV14@
+1 FAMC @F12@
+2 STAT challenged
+1 FAMS @F960002@
+1 NOTE Aussi prénommé Erick. Mort pour la France. Le dossier AC 21 P 226629 est conservé par le Service historique de la Défense. Décès transcrit à Puttelange-aux-Lacs.
+1 SOUR @SLY84@
+1 SOUR @SAE1@
+1 SOUR @SCB3@
+1 SOUR @SMV12@
+1 SOUR @SMV14@
+0 @I960006@ INDI
+1 NAME Sophie /PORTA/
+2 GIVN Sophie
+2 SURN PORTA
+1 SEX F
+1 BIRT
+2 DATE 16 NOV 1904
+2 PLAC Morsbach
+2 SOUR @SLY25@
+2 SOUR @SMV13@
+2 SOUR @SSPT1@
+1 DEAT
+2 DATE 8 FEB 1976
+2 PLAC Freyming-Merlebach
+2 SOUR @SLY25@
+2 SOUR @SMV13@
+2 SOUR @SSPT1@
+1 FAMC @F960004@
+2 STAT challenged
+1 FAMS @F960001@
+1 NOTE Son nom et le mariage du 26 septembre 1927 figurent dans la marge de la naissance de Johann. Le fichier des décès donne le n° 59.
+1 SOUR @SLY25@
+1 SOUR @SMV13@
+1 SOUR @SSPT1@
+0 @I960007@ INDI
+1 NAME Emma /RITCHEN/
+2 GIVN Emma
+2 SURN RITCHEN
+1 SEX F
+1 BIRT
+2 DATE 1 JAN 1923
+2 PLAC Diefenbach-lès-Puttelange
+2 SOUR @SMV14@
+2 SOUR @SMV12@
+1 DEAT
+2 DATE 21 FEB 1953
+2 PLAC Sarreguemines
+2 SOUR @SMV14@
+2 SOUR @SMV12@
+1 FAMC @F960005@
+2 STAT challenged
+1 FAMS @F960002@
+1 NOTE Le relevé cite la table de Puttelange, vue 464, et indique un remariage en 1951 avec Charles Videau.
+1 SOUR @SMV14@
+1 SOUR @SMV12@
+0 @I960008@ INDI
+1 NAME Pierre /PORTA/
+2 GIVN Pierre
+2 SURN PORTA
+1 SEX M
+1 BIRT
+2 DATE 13 NOV 1880
+2 PLAC Forbach
+2 SOUR @SMV13@
+2 SOUR @SMV17@
+1 DEAT
+2 DATE 31 MAR 1954
+2 PLAC Saint-Avold
+2 SOUR @SMV13@
+2 SOUR @SMV17@
+1 FAMS @F960004@
+1 NOTE Père de Sophie selon Mickael Vogt.
+1 SOUR @SMV13@
+1 SOUR @SMV17@
+0 @I960009@ INDI
+1 NAME Hélène /BARTHEL/
+2 GIVN Hélène
+2 SURN BARTHEL
+1 SEX F
+1 BIRT
+2 DATE 14 APR 1884
+2 PLAC Morsbach
+2 SOUR @SMV13@
+2 SOUR @SMV18@
+1 FAMS @F960004@
+1 NOTE Mère de Sophie selon le relevé de Morsbach.
+1 SOUR @SMV13@
+1 SOUR @SMV18@
+0 @I960010@ INDI
+1 NAME Eugène /RITCHEN/
+2 GIVN Eugène
+2 SURN RITCHEN
+1 SEX M
+1 BIRT
+2 DATE 14 OCT 1896
+2 PLAC Diefenbach-lès-Puttelange
+2 SOUR @SMV14@
+2 SOUR @SMV15@
+1 DEAT
+2 DATE 23 APR 1972
+2 PLAC Créhange
+2 SOUR @SMV14@
+2 SOUR @SMV15@
+1 FAMS @F960005@
+1 NOTE Père proposé pour Emma.
+1 SOUR @SMV14@
+1 SOUR @SMV15@
+0 @I960011@ INDI
+1 NAME Emma /DRUI/
+2 GIVN Emma
+2 SURN DRUI
+1 SEX F
+1 BIRT
+2 DATE 10 JAN 1892
+2 PLAC Diefenbach-lès-Puttelange
+2 SOUR @SMV14@
+2 SOUR @SMV16@
+1 DEAT
+2 DATE 18 JUN 1967
+2 PLAC Puttelange-aux-Lacs
+2 SOUR @SMV14@
+2 SOUR @SMV16@
+1 FAMS @F960005@
+1 NOTE La mère et la fille portent toutes deux le prénom Emma.
+1 SOUR @SMV14@
+1 SOUR @SMV16@
+0 @I960012@ INDI
+1 NAME Mathilde /BOSSENMEYER/
+2 GIVN Mathilde
+2 SURN BOSSENMEYER
+1 SEX F
+1 BIRT
+2 DATE 10 SEP 1910
+2 PLAC Kaltenhouse
+2 SOUR @SMV19@
+2 SOUR @SLY83@
+2 SOUR @SLY55@
+2 SOUR @SLY58@
+1 DEAT
+2 DATE 12 JAN 1994
+2 PLAC Kaltenhouse
+2 SOUR @SMV19@
+2 SOUR @SLY83@
+2 SOUR @SLY55@
+2 SOUR @SLY58@
+1 FAMS @F960003@
+1 NOTE Le mariage est relevé à Oberdorf-Spachbach en 1931. La filiation de Mariette, née deux ans plus tôt, est une hypothèse.
+1 SOUR @SMV19@
+1 SOUR @SLY83@
+1 SOUR @SLY55@
+1 SOUR @SLY58@
+0 @I960013@ INDI
+1 NAME Mariette /LEYDINGER/
+2 GIVN Mariette
+2 SURN LEYDINGER
+1 SEX F
+1 BIRT
+2 DATE 8 OCT 1929
+2 PLAC Kaltenhouse
+2 SOUR @SLY77@
+2 SOUR @SLY78@
+2 SOUR @SLY81@
+2 SOUR @SLY82@
+2 SOUR @SLY8@
+2 SOUR @SKAL1@
+1 DEAT
+2 DATE 27 MAR 2026
+2 PLAC Haguenau
+2 SOUR @SLY77@
+2 SOUR @SLY78@
+2 SOUR @SLY81@
+2 SOUR @SLY82@
+2 SOUR @SLY8@
+2 SOUR @SKAL1@
+1 FAMC @F960003@
+2 STAT challenged
+1 FAMS @F960006@
+1 NOTE Décès n° 299. Elle grandit en Lorraine dès l’âge de trois ans. Le portrait publié à ses 90 ans est accessible dans le récit. Ses parents sont proposés par un arbre et restent à confirmer.
+1 SOUR @SLY77@
+1 SOUR @SLY78@
+1 SOUR @SLY81@
+1 SOUR @SLY82@
+1 SOUR @SLY8@
+1 SOUR @SKAL1@
+0 @I960014@ INDI
+1 NAME Alexandre /KALETA/
+2 GIVN Alexandre
+2 SURN KALETA
+1 SEX M
+1 BIRT
+2 DATE 6 FEB 1929
+2 PLAC Freyming-Merlebach
+2 SOUR @SLY79@
+2 SOUR @SLY80@
+2 SOUR @SLY81@
+1 DEAT
+2 DATE 1 MAY 2001
+2 PLAC Kaltenhouse
+2 SOUR @SLY79@
+2 SOUR @SLY80@
+2 SOUR @SLY81@
+1 FAMS @F960006@
+1 NOTE Le mariage de Freyming donne le même numéro 33 pour les deux époux. Décès n° 9 du registre de Kaltenhouse.
+1 SOUR @SLY79@
+1 SOUR @SLY80@
+1 SOUR @SLY81@
+0 @I960015@ INDI
+1 NAME Marie /LEIDINGER/
+2 GIVN Marie
+2 SURN LEIDINGER
+1 SEX F
+1 BIRT
+2 DATE 3 OCT 1874
+2 PLAC Stiring-Wendel
+2 SOUR @SMV22@
+2 SOUR @SMV1@
+2 SOUR @SMV20@
+1 FAMC @F24@
+2 STAT challenged
+1 NOTE Aînée de Jacques et de Jean selon le relevé de Stiring-Wendel.
+1 SOUR @SMV22@
+1 SOUR @SMV1@
+1 SOUR @SMV20@
+0 @I960016@ INDI
+1 NAME Jacques /LEIDINGER/
+2 GIVN Jacques
+2 SURN LEIDINGER
+1 SEX M
+1 BIRT
+2 DATE 5 NOV 1876
+2 PLAC Stiring-Wendel
+2 SOUR @SMV23@
+2 SOUR @SMV1@
+2 SOUR @SMV20@
+1 DEAT
+2 DATE 16 AUG 1963
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMV23@
+2 SOUR @SMV1@
+2 SOUR @SMV20@
+1 FAMC @F24@
+2 STAT challenged
+1 NOTE Sa mère Marguerite est déjà domiciliée à Moyeuvre-Grande en 1904.
+1 SOUR @SMV23@
+1 SOUR @SMV1@
+1 SOUR @SMV20@
+0 @I960017@ INDI
+1 NAME Jean /HOFFMANN/
+2 GIVN Jean
+2 SURN HOFFMANN
+1 SEX M
+1 BIRT
+2 DATE 18 APR 1850
+2 PLAC Auersmacher, Sarre, Allemagne
+2 SOUR @SMV20@
+2 SOUR @SMV21@
+1 FAMS @F960007@
+1 NOTE Second époux de Marguerite Schmitt selon la généalogie de Mickael Vogt.
+1 SOUR @SMV20@
+1 SOUR @SMV21@
+0 @I960018@ INDI
+1 NAME Nicolas /LEIDINGER/
+2 GIVN Nicolas
+2 SURN LEIDINGER
+1 SEX M
+1 BIRT
+2 DATE 15 NOV 1849
+2 PLAC Falck
+2 SOUR @SMV24@
+2 SOUR @SMV26@
+1 FAMC @F48@
+2 STAT challenged
+1 NOTE Né l’année qui suit son frère Pierre.
+1 SOUR @SMV24@
+1 SOUR @SMV26@
+0 @I960019@ INDI
+1 NAME Élisabeth /LEIDINGER/
+2 GIVN Élisabeth
+2 SURN LEIDINGER
+1 SEX F
+1 BIRT
+2 DATE 27 SEP 1851
+2 PLAC Falck
+2 SOUR @SMV24@
+2 SOUR @SMV27@
+1 DEAT
+2 DATE 25 DEC 1913
+2 PLAC Beauraing, Belgique
+2 SOUR @SMV24@
+2 SOUR @SMV27@
+1 FAMC @F48@
+2 STAT challenged
+1 NOTE Un mariage est signalé à Sarreguemines en 1873 avec Henri Jean Joseph Defesche.
+1 SOUR @SMV24@
+1 SOUR @SMV27@
+0 @I960020@ INDI
+1 NAME Anne /LEIDINGER/
+2 GIVN Anne
+2 SURN LEIDINGER
+1 SEX F
+1 BIRT
+2 DATE 5 JAN 1854
+2 PLAC Falck
+2 SOUR @SMV24@
+2 SOUR @SMV28@
+2 SOUR @SGA2@
+1 FAMC @F48@
+2 STAT challenged
+1 NOTE La date de naissance donnée par le relevé précède de dix-sept jours la mort de Marguerite Gaudron.
+1 SOUR @SMV24@
+1 SOUR @SMV28@
+1 SOUR @SGA2@
+0 @I960021@ INDI
+1 NAME Catherine /DECKER/
+2 GIVN Catherine
+2 SURN DECKER
+1 SEX F
+1 BIRT
+2 DATE 25 DEC 1818
+2 PLAC Falck
+2 SOUR @SMV29@
+2 SOUR @SMV24@
+1 FAMS @F960008@
+1 NOTE Seconde épouse de Pierre Leidinger selon le relevé de Falck.
+1 SOUR @SMV29@
+1 SOUR @SMV24@
+0 @I960022@ INDI
+1 NAME Catherine /LEIDINGER/
+2 GIVN Catherine
+2 SURN LEIDINGER
+1 SEX F
+1 BIRT
+2 DATE 1 MAR 1857
+2 PLAC Falck
+2 SOUR @SMV29@
+2 SOUR @SMV30@
+1 FAMC @F960008@
+2 STAT challenged
+1 NOTE Première fille du second mariage de Pierre.
+1 SOUR @SMV29@
+1 SOUR @SMV30@
+0 @I960023@ INDI
+1 NAME Jean /LEIDINGER/
+2 GIVN Jean
+2 SURN LEIDINGER
+1 SEX M
+1 BIRT
+2 DATE 16 OCT 1858
+2 PLAC Falck
+2 SOUR @SMV29@
+2 SOUR @SMV31@
+1 FAMC @F960008@
+2 STAT challenged
+1 NOTE Fils attribué à Pierre et Catherine Decker.
+1 SOUR @SMV29@
+1 SOUR @SMV31@
+0 @I960024@ INDI
+1 NAME Anne Catherine /LEIDINGER/
+2 GIVN Anne Catherine
+2 SURN LEIDINGER
+1 SEX F
+1 BIRT
+2 DATE 28 JAN 1862
+2 PLAC Falck
+2 SOUR @SMV29@
+2 SOUR @SMV32@
+1 FAMC @F960008@
+2 STAT challenged
+1 NOTE À distinguer de Catherine, née en 1857.
+1 SOUR @SMV29@
+1 SOUR @SMV32@
+0 @I960025@ INDI
+1 NAME Léon /MANK/
+2 GIVN Léon
+2 SURN MANK
+1 SEX M
+1 BIRT
+2 DATE 25 JUL 1917
+2 PLAC Freyming
+2 SOUR @SFI11@
+2 SOUR @SLY68@
+2 SOUR @SLY72@
+1 DEAT
+2 DATE 18 APR 2002
+2 PLAC Forbach
+2 SOUR @SFI11@
+2 SOUR @SLY68@
+2 SOUR @SLY72@
+1 FAMS @F960009@
+1 NOTE Époux d’Anne Walter en 1938. L’année de naissance figurant dans le relevé correspond à celle du défunt de Forbach, n° 185.
+1 SOUR @SFI11@
+1 SOUR @SLY68@
+1 SOUR @SLY72@
+0 @I960026@ INDI
+1 RESN privacy
+1 NAME Louis /RINNER/
+2 GIVN Louis
+2 SURN RINNER
+1 SEX M
+1 FAMS @F960010@
+1 NOTE Le 2 juillet 1932, Sophie Walter et Louis Rinner figurent au même n° 33 à Merlebach. L’index renvoie à une Sophie née en 1913.
+1 SOUR @SLY42@
+1 SOUR @SLY43@
+1 SOUR @SFI9@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -16312,19 +17247,27 @@
 2 PLAC Moyeuvre-Grande
 2 SOUR @SVSO2@
 2 SOUR @SVSO5@
+2 SOUR @SNL2@
+2 SOUR @SNL3@
 1 DEAT
 2 DATE 6 DEC 1954
 2 PLAC Bruxelles, Belgique
 2 SOUR @SVSO2@
 2 SOUR @SVSO5@
+2 SOUR @SNL2@
+2 SOUR @SNL3@
 1 OCCU Employé des glaceries
 2 SOUR @SVSO2@
 2 SOUR @SVSO5@
+2 SOUR @SNL2@
+2 SOUR @SNL3@
 1 FAMC @F950001@
 1 FAMS @F950002@
 1 NOTE À Zelzate, il travaille dans les bureaux de la verrerie. Ses écrits sont cités dans le récit familial.
 1 SOUR @SVSO2@
 1 SOUR @SVSO5@
+1 SOUR @SNL2@
+1 SOUR @SNL3@
 0 @I950004@ INDI
 1 NAME Catherine Augustine /SCHMITT/
 2 GIVN Catherine Augustine
@@ -16344,9 +17287,17 @@
 2 GIVN Marie-Hélène
 2 SURN REYNIERS
 1 SEX F
+1 BIRT
+2 DATE 12 JUL 1883
+2 PLAC Coquianne, Belgique
+2 SOUR @SVSO5@
+2 SOUR @SNL2@
+2 SOUR @SNL3@
 1 FAMS @F950002@
-1 NOTE Hélène dans le récit du mariage à Zelzate.
+1 NOTE Helene Reijniers dans la fiche familiale de La Haye. Le lieu de naissance est transcrit Coquianne. La commune reste à établir.
 1 SOUR @SVSO5@
+1 SOUR @SNL2@
+1 SOUR @SNL3@
 0 @I950006@ INDI
 1 NAME Aimée Malvine Charlotte /SCHMITT/
 2 GIVN Aimée Malvine Charlotte
@@ -16356,12 +17307,18 @@
 2 DATE 15 JUN 1908
 2 PLAC Zelzate, Belgique
 2 SOUR @SVSO5@
+2 SOUR @SNL2@
+2 SOUR @SNL3@
 1 OCCU Formation d’infirmière
 2 SOUR @SVSO5@
+2 SOUR @SNL2@
+2 SOUR @SNL3@
 1 FAMC @F950002@
 1 FAMS @F950003@
-1 NOTE Études d’infirmière à Gand de 1926 à 1929.
+1 NOTE La fiche de La Haye donne Selzaete, ancienne graphie de Zelzate. Études d’infirmière à Gand de 1926 à 1929.
 1 SOUR @SVSO5@
+1 SOUR @SNL2@
+1 SOUR @SNL3@
 0 @I950007@ INDI
 1 NAME Jean /DEMAN/
 2 GIVN Jean
@@ -17737,6 +18694,122 @@
 2 DATE 1945
 2 SOUR @SVSO7@
 1 SOUR @SVSO7@
+0 @F960001@ FAM
+1 HUSB @I940010@
+1 WIFE @I960006@
+1 MARR
+2 DATE 26 SEP 1927
+2 PLAC Schœneck
+2 SOUR @SLY25@
+2 SOUR @SMV7@
+2 SOUR @SMV13@
+1 SOUR @SLY25@
+1 SOUR @SMV7@
+1 SOUR @SMV13@
+0 @F960002@ FAM
+1 HUSB @I960005@
+1 WIFE @I960007@
+1 MARR
+2 DATE 29 JUN 1942
+2 PLAC Puttelange-aux-Lacs
+2 SOUR @SMV12@
+2 SOUR @SMV14@
+1 SOUR @SMV12@
+1 SOUR @SMV14@
+0 @F960003@ FAM
+1 HUSB @I960002@
+1 WIFE @I960012@
+1 CHIL @I960013@
+1 MARR
+2 DATE 25 SEP 1931
+2 PLAC Oberdorf-Spachbach
+2 SOUR @SLY55@
+2 SOUR @SLY58@
+2 SOUR @SMV9@
+2 SOUR @SMV19@
+1 SOUR @SLY55@
+1 SOUR @SLY58@
+1 SOUR @SMV9@
+1 SOUR @SMV19@
+0 @F960004@ FAM
+1 HUSB @I960008@
+1 WIFE @I960009@
+1 CHIL @I960006@
+1 MARR
+2 DATE 26 JAN 1904
+2 PLAC Morsbach
+2 SOUR @SMV17@
+2 SOUR @SMV18@
+1 SOUR @SMV17@
+1 SOUR @SMV18@
+0 @F960005@ FAM
+1 HUSB @I960010@
+1 WIFE @I960011@
+1 CHIL @I960007@
+1 MARR
+2 DATE 7 OCT 1919
+2 PLAC Puttelange-aux-Lacs
+2 SOUR @SMV15@
+2 SOUR @SMV16@
+1 SOUR @SMV15@
+1 SOUR @SMV16@
+0 @F960006@ FAM
+1 HUSB @I960014@
+1 WIFE @I960013@
+1 MARR
+2 DATE 28 APR 1950
+2 PLAC Freyming
+2 SOUR @SLY80@
+2 SOUR @SLY81@
+1 SOUR @SLY80@
+1 SOUR @SLY81@
+0 @F960007@ FAM
+1 HUSB @I960017@
+1 WIFE @I49@
+1 MARR
+2 DATE 7 JAN 1886
+2 PLAC Stiring-Wendel
+2 SOUR @SMV20@
+2 SOUR @SMV21@
+1 SOUR @SMV20@
+1 SOUR @SMV21@
+0 @F960008@ FAM
+1 HUSB @I96@
+1 WIFE @I960021@
+1 CHIL @I960022@
+1 CHIL @I960023@
+1 CHIL @I960024@
+1 MARR
+2 DATE 12 MAY 1856
+2 PLAC Falck
+2 SOUR @SMV24@
+2 SOUR @SMV29@
+1 SOUR @SMV24@
+1 SOUR @SMV29@
+0 @F960009@ FAM
+1 HUSB @I960025@
+1 WIFE @I940008@
+1 MARR
+2 DATE 27 SEP 1938
+2 PLAC Merlebach
+2 SOUR @SLY68@
+2 SOUR @SFI10@
+2 SOUR @SFI11@
+1 SOUR @SLY68@
+1 SOUR @SFI10@
+1 SOUR @SFI11@
+0 @F960010@ FAM
+1 HUSB @I960026@
+1 WIFE @I940006@
+1 MARR
+2 DATE 2 JUL 1932
+2 PLAC Merlebach
+2 SOUR @SLY42@
+2 SOUR @SLY43@
+2 SOUR @SFI9@
+1 SOUR @SLY42@
+1 SOUR @SLY43@
+1 SOUR @SFI9@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -18033,6 +19106,11 @@
 0 @F12@ FAM
 1 HUSB @I24@
 1 WIFE @I25@
+1 CHIL @I960001@
+1 CHIL @I960002@
+1 CHIL @I960003@
+1 CHIL @I960004@
+1 CHIL @I960005@
 1 CHIL @I940010@
 1 CHIL @I12@
 1 MARR
@@ -18047,9 +19125,11 @@
 1 SOUR @SFI18@
 1 SOUR @SFI19@
 1 SOUR @SFI20@
+1 SOUR @SLY26@
+1 SOUR @SMV1@
+1 SOUR @SMV20@
 1 SOUR @SLY23@
 1 SOUR @SLY84@
-1 SOUR @SLY26@
 1 SOUR @SLY24@
 1 SOUR @SLY25@
 1 SOUR @SLY52@
@@ -18058,6 +19138,12 @@
 1 SOUR @SFI20@
 1 SOUR @SLY1@
 1 SOUR @SLY73@
+1 SOUR @SJO9@
+1 SOUR @SJO10@
+1 SOUR @SJO11@
+1 SOUR @SMV2@
+1 SOUR @SMV3@
+1 SOUR @SMV4@
 1 SOUR @SMO6@
 1 SOUR @SMO3@
 1 SOUR @SMO2@
@@ -18074,6 +19160,7 @@
 1 SOUR @SLY2@
 1 SOUR @SFI16@
 1 SOUR @SFI17@
+1 SOUR @SSAW9@
 1 SOUR @SFI14@
 1 SOUR @SFI16@
 1 SOUR @SFI17@
@@ -18271,6 +19358,8 @@
 0 @F24@ FAM
 1 HUSB @I48@
 1 WIFE @I49@
+1 CHIL @I960015@
+1 CHIL @I960016@
 1 CHIL @I24@
 1 MARR
 2 DATE 12 FEB 1874
@@ -18284,6 +19373,10 @@
 1 SOUR @SLY53@
 1 SOUR @SLY54@
 1 SOUR @SLY23@
+1 SOUR @SMV20@
+1 SOUR @SMV21@
+1 SOUR @SMV22@
+1 SOUR @SMV23@
 1 SOUR @SSC9@
 1 SOUR @SSC23@
 1 SOUR @SSC24@
@@ -18296,11 +19389,29 @@
 1 HUSB @I50@
 1 WIFE @I51@
 1 CHIL @I25@
+1 MARR
+2 DATE 18 JAN 1882
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SMV3@
+2 SOUR @SMV4@
+2 NOTE Reconstitution de Mickael Vogt, mariage civil à retrouver.
+1 SOUR @SMV3@
+1 SOUR @SMV4@
+1 SOUR @SMV2@
 1 SOUR @SLY23@
 1 SOUR @SMO2@
 1 SOUR @SMO1@
 1 SOUR @SMO4@
 1 SOUR @SMO5@
+1 SOUR @SSW2@
+1 SOUR @SSW3@
+1 SOUR @SSW4@
+1 SOUR @SSW5@
+1 SOUR @SSW8@
+1 SOUR @SSW9@
+1 SOUR @SSW1@
+1 SOUR @SMV5@
+1 SOUR @SMV6@
 0 @F28@ FAM
 1 HUSB @I56@
 1 WIFE @I57@
@@ -18575,18 +19686,26 @@
 0 @F48@ FAM
 1 HUSB @I96@
 1 WIFE @I97@
+1 CHIL @I960018@
+1 CHIL @I960019@
+1 CHIL @I960020@
 1 CHIL @I48@
 1 MARR
 2 DATE 6 MAR 1848
 2 PLAC Falck
 2 SOUR @SLY30@
 2 SOUR @SLY31@
+1 SOUR @SMV24@
+1 SOUR @SMV29@
+1 SOUR @SMV25@
 1 SOUR @SLY32@
 1 SOUR @SLY30@
 1 SOUR @SLY31@
 1 SOUR @SLY29@
 1 SOUR @SLY27@
 1 SOUR @SLY36@
+1 SOUR @SGA1@
+1 SOUR @SGA2@
 1 SOUR @SLY53@
 0 @F49@ FAM
 1 HUSB @I98@
@@ -18613,12 +19732,38 @@
 1 SOUR @SLY27@
 1 SOUR @SSC6@
 1 SOUR @SSC8@
+1 SOUR @SMV34@
 1 SOUR @SSC14@
 1 SOUR @SSC15@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
 1 SOUR @SSC7@
+0 @F51@ FAM
+1 HUSB @I102@
+1 WIFE @I103@
+1 CHIL @I51@
+1 MARR
+2 DATE FEB 1854
+2 SOUR @SSW2@
+2 SOUR @SSW3@
+2 SOUR @SSW8@
+2 SOUR @SSW9@
+2 NOTE Le 23 à Saarwellingen ou le 27 à Schwarzenholz selon les relevés. Vérifier si deux cérémonies ont eu lieu.
+1 SOUR @SMV4@
+1 SOUR @SMV5@
+1 SOUR @SSW2@
+1 SOUR @SSW4@
+1 SOUR @SSW8@
+1 SOUR @SSW1@
+1 SOUR @SSW10@
+1 SOUR @SSW11@
+1 SOUR @SMV6@
+1 SOUR @SSW3@
+1 SOUR @SSW5@
+1 SOUR @SSW9@
+1 SOUR @SSW6@
+1 SOUR @SSW7@
 0 @F56@ FAM
 1 HUSB @I112@
 1 WIFE @I113@
@@ -18954,10 +20099,14 @@
 1 SOUR @STE14@
 1 SOUR @SLY30@
 1 SOUR @SLY37@
+1 SOUR @SMV33@
 0 @F97@ FAM
 1 HUSB @I194@
 1 WIFE @I195@
 1 CHIL @I97@
+1 SOUR @SGA1@
+1 SOUR @SGA2@
+1 SOUR @SMV25@
 1 SOUR @SLY30@
 1 SOUR @SLY31@
 0 @F98@ FAM
@@ -19003,6 +20152,39 @@
 1 SOUR @SSC16@
 1 SOUR @SSC1@
 1 SOUR @SSC2@
+1 SOUR @SSC30@
+1 SOUR @SSC31@
+1 SOUR @SSC32@
+0 @F102@ FAM
+1 HUSB @I204@
+1 WIFE @I205@
+1 CHIL @I102@
+1 MARR
+2 DATE 16 MAY 1825
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SSW10@
+2 SOUR @SSW11@
+1 SOUR @SSW10@
+1 SOUR @SSW8@
+1 SOUR @SSW1@
+1 SOUR @SSW11@
+0 @F103@ FAM
+1 HUSB @I206@
+1 WIFE @I207@
+1 CHIL @I103@
+1 MARR
+2 DATE 1 JUN 1819
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSW6@
+2 SOUR @SSW7@
+1 SOUR @SSW6@
+1 SOUR @SSW3@
+1 SOUR @SSW12@
+1 SOUR @SSW13@
+1 SOUR @SSW14@
+1 SOUR @SSW7@
+1 SOUR @SSW15@
+1 SOUR @SSW16@
 0 @F112@ FAM
 1 HUSB @I224@
 1 WIFE @I225@
@@ -19467,6 +20649,7 @@
 1 HUSB @I392@
 1 WIFE @I393@
 1 CHIL @I196@
+1 SOUR @SSC33@
 1 SOUR @SVSO6@
 1 SOUR @SVSO1@
 1 SOUR @SSC10@
@@ -19478,6 +20661,8 @@
 1 HUSB @I394@
 1 WIFE @I395@
 1 CHIL @I197@
+1 SOUR @SSC34@
+1 SOUR @SSC35@
 1 SOUR @SSC26@
 1 SOUR @SSC27@
 1 SOUR @SSC10@
@@ -19495,9 +20680,31 @@
 1 HUSB @I398@
 1 WIFE @I399@
 1 CHIL @I199@
+1 SOUR @SSC30@
+1 SOUR @SSC31@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
+1 SOUR @SSC32@
+0 @F206@ FAM
+1 HUSB @I412@
+1 WIFE @I413@
+1 CHIL @I206@
+1 MARR
+2 DATE 7 FEB 1780
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSW12@
+2 SOUR @SSW13@
+2 SOUR @SSW14@
+1 SOUR @SSW12@
+1 SOUR @SSW13@
+1 SOUR @SSW14@
+1 SOUR @SSW6@
+0 @F207@ FAM
+1 WIFE @I415@
+1 CHIL @I207@
+1 SOUR @SSW16@
+1 SOUR @SSW15@
 0 @F224@ FAM
 1 HUSB @I448@
 1 WIFE @I449@
@@ -19956,10 +21163,14 @@
 1 SOUR @SRW11@
 1 SOUR @SRW12@
 1 SOUR @SRW13@
+1 SOUR @SOBR1@
+1 SOUR @SOBR2@
+1 SOUR @SOBR3@
 0 @F357@ FAM
 1 HUSB @I714@
 1 WIFE @I715@
 1 CHIL @I357@
+1 SOUR @SRW20@
 1 SOUR @SRW4@
 1 SOUR @SRW3@
 1 SOUR @SRW16@
@@ -20576,6 +21787,7 @@
 1 SOUR @SHB710@
 1 SOUR @SHB2840@
 1 SOUR @SHB2841@
+1 SOUR @SRW28@
 1 SOUR @SHB1421@
 1 SOUR @SHB2842@
 1 SOUR @SHB2843@
@@ -20583,31 +21795,37 @@
 1 HUSB @I1422@
 1 WIFE @I1423@
 1 CHIL @I711@
+1 SOUR @SRW27@
+1 SOUR @SRW22@
 1 SOUR @SVH15@
 1 SOUR @SVH6@
 1 SOUR @SHB1422@
 1 SOUR @SHB711@
 1 SOUR @SHB2844@
 1 SOUR @SHB2845@
+1 SOUR @SRW21@
 1 SOUR @SRW1@
 1 SOUR @SRW2@
 1 SOUR @SHB1423@
 1 SOUR @SHB2846@
 1 SOUR @SHB2847@
+0 @F713@ FAM
+1 HUSB @I1426@
+1 WIFE @I1427@
+1 CHIL @I713@
+1 SOUR @SOBR1@
+1 SOUR @SOBR3@
 0 @F714@ FAM
 1 HUSB @I1428@
 1 WIFE @I1429@
 1 CHIL @I714@
-1 MARR
-2 DATE ABT 1687
-2 PLAC Rohrbach-lès-Bitche
-2 SOUR @SRW17@
 1 SOUR @SRW4@
 1 SOUR @SRW5@
 1 SOUR @SRW6@
 1 SOUR @SRW17@
 1 SOUR @SRW18@
 1 SOUR @SRW2@
+1 SOUR @SRW20@
 1 SOUR @SRW19@
 0 @F716@ FAM
 1 HUSB @I1432@
@@ -21191,11 +22409,6 @@
 1 SOUR @SHB5693@
 1 SOUR @SHB5694@
 1 SOUR @SHB5695@
-0 @F1429@ FAM
-1 HUSB @I2858@
-1 WIFE @I2859@
-1 CHIL @I1429@
-1 SOUR @SRW19@
 0 @F1432@ FAM
 1 HUSB @I2864@
 1 WIFE @I2865@
@@ -21516,6 +22729,10 @@
 1 CHIL @I2846@
 1 SOUR @SHB5692@
 1 SOUR @SHB2846@
+1 SOUR @SRW23@
+1 SOUR @SRW24@
+1 SOUR @SRW25@
+1 SOUR @SRW26@
 1 SOUR @SHB5693@
 0 @F2847@ FAM
 1 HUSB @I5694@
@@ -21524,16 +22741,6 @@
 1 SOUR @SHB5694@
 1 SOUR @SHB2847@
 1 SOUR @SHB5695@
-0 @F2858@ FAM
-1 HUSB @I5716@
-1 WIFE @I5717@
-1 CHIL @I2858@
-1 SOUR @SRW19@
-0 @F2859@ FAM
-1 HUSB @I5718@
-1 WIFE @I5719@
-1 CHIL @I2859@
-1 SOUR @SRW19@
 0 @F2928@ FAM
 1 HUSB @I5856@
 1 WIFE @I5857@
@@ -21723,6 +22930,13 @@
 1 SOUR @SDBT2@
 1 SOUR @SHB11355@
 1 SOUR @SHB22710@
+0 @F5693@ FAM
+1 HUSB @I11386@
+1 CHIL @I5693@
+1 SOUR @SRW24@
+1 SOUR @SRW25@
+1 SOUR @SRW23@
+1 SOUR @SRW26@
 0 @F7200@ FAM
 1 HUSB @I14400@
 1 WIFE @I14401@
@@ -22444,25 +23658,23 @@
 1 TITL Geneanet • Hans-Martin Rupp, Gerstlis von Ensdorf, renvoi à FamilySearch GM6G-PFJ
 1 NOTE https://gw.geneanet.org/hrupp1?lang=en&n=von+ensdorf&oc=1&p=gerstlis
 0 @SSW2@ SOUR
-1 TITL Geneanet • sichel57, Joachim Friedrich Balthazar Pieper
-1 NOTE https://gw.geneanet.org/sichel57?lang=en&n=pieper&p=johachim+friedrich+balthazar
+1 TITL Geneanet • ejacobs, Peter Weis à Schwarzenholz
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=weis&p=peter
 0 @SSW5@ SOUR
-1 TITL Geneanet • fredgardant, le forgeron Claude Alexandre Müller
-1 NOTE https://gw.geneanet.org/fredgardant?lang=en&n=muller&p=claude+alexandre
+1 TITL Geneanet • kurtgrathwohl, Anna Maria Leinenbach
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=5&p=anna+maria
 0 @SSW6@ SOUR
-1 TITL Archion • Lenzen, baptêmes, cote 24139/1, inventaire uniquement
-1 NOTE https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347376?cHash=e34522325d99c908b08fcbd08b4a
-2 CONC a46c
+1 TITL Geneanet • ejacobs, Peter Leinenbach
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=peter
 0 @SSW7@ SOUR
-1 TITL Archion • Lenzen, registre général, cote 24138, inventaire uniquement
-1 NOTE https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347374?cHash=ecf8c2b9efe454e0bd767b038d53
-2 CONC 3017
+1 TITL Geneanet • ejacobs, Anna Maria Spad
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=spad&oc=1&p=anna+maria
 0 @SSW8@ SOUR
-1 TITL Archion • Rheinsberg, cote 18831, inventaire uniquement
-1 NOTE https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-ruppin/rheinsberg/308824?cHash=8fc3d0b1b6514ddf5025009f83c9470f
+1 TITL Geneanet • go2sellef, Peter Weis et ses deux unions
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=4&p=peter
 0 @SSW9@ SOUR
-1 TITL ELAB • Accès aux registres paroissiaux du Brandebourg
-1 NOTE https://www.landeskirchenarchivberlin.de/standard-titel-2
+1 TITL Geneanet • go2sellef, Anna Maria Leinenbach, décès de 1892
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=leinenbach&oc=9&p=anna+maria
 0 @SR4@ SOUR
 1 TITL De nieuwe Limburger • Maastricht, 12 avril 1962, n° 187, p. 15, col. 2. Brève sans nom, collection Delpher.
 1 NOTE https://resolver.kb.nl/resolve?urn=MMCC01:048078010:mpeg21:a00191
@@ -25043,7 +26255,7 @@
 1 TITL AD Moselle • Rohrbach-lès-Bitche, décès de Catherine Rohr, épouse de Jean Wecker, le 4 décembre 1738 · 9 NUM /592ED1E1, vue 122
 1 NOTE https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/122
 0 @SRW6@ SOUR
-1 TITL AD Moselle • Rohrbach-lès-Bitche, Jean Wecker, décès le 1ᵉʳ mars et sépulture le 2 mars 1740 · 9 NUM /592ED1E1, vue 123
+1 TITL AD Moselle • Rohrbach-lès-Bitche, Jean Wecker, sépulture en 1740, mois à vérifier dans la suite des actes · 9 NUM /592ED1E1, vue 123
 1 NOTE https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/123
 0 @SRW7@ SOUR
 1 TITL AD Moselle • Rohrbach-lès-Bitche, Mathias Wecker, décès le 12 et sépulture le 13 janvier 1733 · 9 NUM /592ED1E1, vue 117
@@ -25156,4 +26368,244 @@
 0 @SSC29@ SOUR
 1 TITL AD Moselle • Stiring-Wendel, fin du décès n° 217 de 1866 · 9 NUM /663EC2, vue 448
 1 NOTE https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/448
+0 @SMV1@ SOUR
+1 TITL Geneanet • Mickael Vogt, Jean LEIDINGER (2)
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean
+0 @SMV2@ SOUR
+1 TITL Geneanet • Mickael Vogt, Marguerite MOHR
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=marguerite
+0 @SMV3@ SOUR
+1 TITL Geneanet • Mickael Vogt, Jakob MOHR
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=jakob
+0 @SMV4@ SOUR
+1 TITL Geneanet • Mickael Vogt, Anne WEISS
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=weiss&p=anne
+0 @SMV5@ SOUR
+1 TITL Geneanet • Mickael Vogt, Peter WEIS
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=weis&p=peter
+0 @SMV6@ SOUR
+1 TITL Geneanet • Mickael Vogt, Anna-Maria LEINENBACH
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leinenbach&p=anna+maria
+0 @SMV7@ SOUR
+1 TITL Geneanet • Mickael Vogt, Jean LEYDINGER (3)
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&oc=3&p=jean
+0 @SMV8@ SOUR
+1 TITL Geneanet • Mickael Vogt, Charles Jacques LEYDINGER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=charles+jacques
+0 @SMV9@ SOUR
+1 TITL Geneanet • Mickael Vogt, François Adam LEYDINGER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=francois+adam
+0 @SMV10@ SOUR
+1 TITL Geneanet • Mickael Vogt, Anne LEYDINGER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=anne
+0 @SMV11@ SOUR
+1 TITL Geneanet • Mickael Vogt, Louis LEYDINGER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=louis
+0 @SMV12@ SOUR
+1 TITL Geneanet • Mickael Vogt, Erick LEYDINGER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=erick
+0 @SMV13@ SOUR
+1 TITL Geneanet • Mickael Vogt, Sophie PORTA
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=porta&p=sophie
+0 @SMV14@ SOUR
+1 TITL Geneanet • Mickael Vogt, Emma RITCHEN
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=ritchen&p=emma
+0 @SMV15@ SOUR
+1 TITL Geneanet • Mickael Vogt, Eugène RITCHEN
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=ritchen&p=eugene
+0 @SMV16@ SOUR
+1 TITL Geneanet • Mickael Vogt, Emma DRUI
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=drui&p=emma
+0 @SMV17@ SOUR
+1 TITL Geneanet • Mickael Vogt, Pierre PORTA
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=porta&p=pierre
+0 @SMV18@ SOUR
+1 TITL Geneanet • Mickael Vogt, Hélène BARTHEL
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=barthel&p=helene
+0 @SMV19@ SOUR
+1 TITL Geneanet • Mickael Vogt, Mathilde BOSSENMEYER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=bossenmeyer&p=mathilde
+0 @SMV20@ SOUR
+1 TITL Geneanet • Mickael Vogt, Marguerite SCHMITT
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=schmitt&p=marguerite
+0 @SMV21@ SOUR
+1 TITL Geneanet • Mickael Vogt, Jean HOFFMANN
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=hoffmann&p=jean
+0 @SMV22@ SOUR
+1 TITL Geneanet • Mickael Vogt, Marie LEIDINGER (2)
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=marie
+0 @SMV23@ SOUR
+1 TITL Geneanet • Mickael Vogt, Jacques LEIDINGER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=jacques
+0 @SMV24@ SOUR
+1 TITL Geneanet • Mickael Vogt, Pierre LEIDINGER (1)
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=1&p=pierre
+0 @SMV25@ SOUR
+1 TITL Geneanet • Mickael Vogt, Marguerite GAUDRON
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=gaudron&p=marguerite
+0 @SMV26@ SOUR
+1 TITL Geneanet • Mickael Vogt, Nicolas LEIDINGER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=nicolas
+0 @SMV27@ SOUR
+1 TITL Geneanet • Mickael Vogt, Elisabeth LEIDINGER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=elisabeth
+0 @SMV28@ SOUR
+1 TITL Geneanet • Mickael Vogt, Anne LEIDINGER (2)
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=anne
+0 @SMV29@ SOUR
+1 TITL Geneanet • Mickael Vogt, Catherine DECKER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=decker&p=catherine
+0 @SMV30@ SOUR
+1 TITL Geneanet • Mickael Vogt, Catherine LEIDINGER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=catherine
+0 @SMV31@ SOUR
+1 TITL Geneanet • Mickael Vogt, Jean LEIDINGER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=jean
+0 @SMV32@ SOUR
+1 TITL Geneanet • Mickael Vogt, Anne Catherine LEIDINGER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=anne+catherine
+0 @SMV33@ SOUR
+1 TITL Geneanet • Mickael Vogt, Elisabeth NESSLER
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=nessler&p=elisabeth
+0 @SMV34@ SOUR
+1 TITL Geneanet • Mickael Vogt, Catherine ARNOULD
+1 NOTE https://gw.geneanet.org/mickaelvo?lang=en&n=arnould&p=catherine
+0 @SRW20@ SOUR
+1 TITL Geneanet • dbrauncourtot, Frédéric Wecker, relevé du Groupement des cercles généalogiques de Moselle n° 111300188396819079
+1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=frederic
+0 @SRW21@ SOUR
+1 TITL Geneanet • schweikert, Agnès Wecker et Jean Pierre Klein
+1 NOTE https://gw.geneanet.org/schweikert?lang=en&n=wecker+weckler&p=agnes
+0 @SRW22@ SOUR
+1 TITL Geneanet • schweikert, Jean Pierre Klein à Ormersviller
+1 NOTE https://gw.geneanet.org/schweikert?lang=en&n=klein&p=jean+pierre
+0 @SRW23@ SOUR
+1 TITL Geneanet • dbrauncourtot, Ève Jeanne Muller dite Grauenvogel
+1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=grauenvogel+muller&p=eve+jeanne
+0 @SRW24@ SOUR
+1 TITL Geneanet • dbrauncourtot, Adam Muller, le moulin de Hottviller et la vente de 1689
+1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=muller+grauenvogel&p=adam
+0 @SRW25@ SOUR
+1 TITL Geneanet • sergewendling, Adam Auguste Muller, les moulins du pays de Bitche
+1 NOTE https://gw.geneanet.org/sergewendling?lang=en&n=muller&p=adam+auguste
+0 @SRW26@ SOUR
+1 TITL Fédération des moulins de France • Notice du livre de Joël Beck sur les moulins du pays de Bitche
+1 NOTE https://fdmf.fr/moulins-du-pays-de-bitche-huileries-tailleries-scieries/
+0 @SRW27@ SOUR
+1 TITL AD Moselle • Volmunster, Agnès Wecker, épouse de Jean Pierre Klein, décès du 12 mars 1741, n° 4398, à gauche · 9 NUM /735ED1E4, vue 174
+1 NOTE https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/174
+0 @SRW28@ SOUR
+1 TITL AD Moselle • Volmunster, Catherine Thomes, veuve de Jacques Persem, décès du 19 juin 1747, n° 4665, en haut à droite · 9 NUM /735ED1E4, vue 193
+1 NOTE https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/193
+0 @SNL2@ SOUR
+1 TITL Archives municipales de La Haye • Fiche familiale Schmitt, registre de population 1913–1939, 0354-01, n° 1541, relevé Open Archieven
+1 NOTE https://www.openarchieven.nl/hga:4DB55FC1-0191-49D3-B642-762971610776/en
+0 @SNL3@ SOUR
+1 TITL Haags Gemeentearchief • Référence permanente de la fiche de Charles François, Hélène et Aimée, 0354-01, n° 1541
+1 NOTE https://hdl.handle.net/21.12124/4DB55FC1019149D3B642762971610776
+0 @SSC30@ SOUR
+1 TITL AD Moselle • Forbach, Louise Walter, née le 10 et baptisée le 11 juin 1785, n° 150 · 9 NUM /230ED1E13, vue 125
+1 NOTE https://www.archives57.com/ark:/23948/1166380.1822597/dao/0/125
+0 @SSC31@ SOUR
+1 TITL AD Moselle • Forbach, Jean Adam Walter, décès du 30 juin 1813, en bas à droite · 9 NUM /230EC7, vue 63
+1 NOTE https://www.archives57.com/ark:/23948/1447012.1822547/dao/0/63
+0 @SSC32@ SOUR
+1 TITL AD Moselle • Forbach, Élisabeth Schmitt, décès du 5 février 1814, n° 57 · 9 NUM /230EC7, vue 167
+1 NOTE https://www.archives57.com/ark:/23948/1447012.1822547/dao/0/167
+0 @SSC33@ SOUR
+1 TITL AD Moselle • Forbach, Eugène Schmitt, décès du 31 mai 1826, n° 115 · 9 NUM /230EC24, vue 311
+1 NOTE https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/311
+0 @SSC34@ SOUR
+1 TITL AD Moselle • Forbach, Christophe Bodeau, décès du 22 mars 1829, n° 67 · 9 NUM /230EC24, vue 698
+1 NOTE https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/698
+0 @SSC35@ SOUR
+1 TITL AD Moselle • Forbach, Christophe Bodeau, suite du n° 67 · 9 NUM /230EC24, vue 699
+1 NOTE https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/699
+0 @SGA1@ SOUR
+1 TITL AD Moselle • Falck, Marguerite Gaudron, naissance du 18 mars 1820, déclaration du 19, n° 7 · 9 NUM /1MIE208/1, vue 193
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193
+0 @SGA2@ SOUR
+1 TITL AD Moselle • Falck, Marguerite Gaudron, décès du 22 janvier 1854, n° 3 · 9 NUM /1MIE208/2, vue 22
+1 NOTE https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22
+0 @SOBR1@ SOUR
+1 TITL Archives d’Alsace • Oberbronn, paroisse catholique, 3 E 340 /12, baptême de Marie Madeleine Diedehever le 12 mai 1692, folio 52, vue 29 en bas à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/2032005/img:FRAD067_0098NUM34000010_29
+0 @SOBR2@ SOUR
+1 TITL Archives d’Alsace • Inventaire d’Oberbronn et des paroisses annexes, dont Uhrwiller
+1 NOTE https://archives67.alsace.eu/ark:/78665/2109877
+0 @SOBR3@ SOUR
+1 TITL Geneanet • dahlem, Madeleine Diedenhoffer et ses deux mariages
+1 NOTE https://gw.geneanet.org/dahlem?lang=en&n=diedenhoffer&p=madeleine
+0 @SSW1@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, vol. 56, 2016, notice de l’ouvrage cité dans les relevés
+1 NOTE https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906/
+0 @SSW3@ SOUR
+1 TITL Geneanet • ejacobs, Anna Maria Leinenbach
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=anna+maria
+0 @SSW4@ SOUR
+1 TITL Geneanet • kurtgrathwohl, Peter Weis, mineur
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=weis&oc=4&p=peter
+0 @SSW10@ SOUR
+1 TITL Geneanet • go2sellef, Johann Peter Weis
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=1&p=johann+peter
+0 @SSW11@ SOUR
+1 TITL Geneanet • go2sellef, Anna Maria Josefine Jager
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria+josefine
+0 @SSW12@ SOUR
+1 TITL Geneanet • ejacobs, Johann Leinenbach
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=1&p=johann
+0 @SSW13@ SOUR
+1 TITL Geneanet • kurtgrathwohl, Johann Leinenbach, tailleur
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=2&p=johann
+0 @SSW14@ SOUR
+1 TITL Geneanet • kurtgrathwohl, Elisabeth Becker
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=becker&oc=10&p=elisabeth
+0 @SSW15@ SOUR
+1 TITL Geneanet • kurtgrathwohl, Anna Maria Spath
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spath&p=annae+mariae
+0 @SSW16@ SOUR
+1 TITL Geneanet • kurtgrathwohl, Anna Maria Spad de Brotdorf
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spad&p=anna+maria
+0 @SJO9@ SOUR
+1 TITL Journal officiel • 4 mai 1949, p. 198 F. F., deuxième colonne, Leidinger née Mohr, sept enfants à Freyming · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/38/9593504f-9798-4ce2-afda-11da6f7468fc
+0 @SJO10@ SOUR
+1 TITL Journal officiel • 4 mai 1949, p. 196 F. F., liste de Moselle, début des médailles de bronze au milieu · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/36/9593504f-9798-4ce2-afda-11da6f7468fc
+0 @SJO11@ SOUR
+1 TITL Journal officiel • 4 mai 1949, p. 197 F. F., suite de la liste de Moselle · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/37/9593504f-9798-4ce2-afda-11da6f7468fc
+0 @SSPT1@ SOUR
+1 TITL Insee via Acte-Décès • Sophie Porta, née à Morsbach en 1904, décès du 8 février 1976 à Freyming-Merlebach, n° 59
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-porta
+0 @SKAL1@ SOUR
+1 TITL Commune de Kaltenhouse • Mariette Kaleta née Leydinger, carnet de famille, Kaltenhouse info n° 33, p. 27
+1 NOTE https://www.kaltenhouse.fr/wafx_res/Files/Kaltenhouse_info_33.pdf#page=27
+0 @SSAW1@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, mariages de Sarrebruck, Malstatt-Burbach et Saint-Jean, 1901–1920, p. 391 à 393
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349907.pdf#page=392
+0 @SSAW2@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, mariages de Gersweiler, p. 42
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349933.pdf#page=42
+0 @SSAW3@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, Ensheim, naissances de 1908, p. 22, n° 28
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349924.pdf#page=22
+0 @SSAW4@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances d’Altenkessel
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349897.pdf
+0 @SSAW5@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Brebach
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf
+0 @SSAW6@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Dudweiler
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349948.pdf
+0 @SSAW7@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, naissances de Gersweiler
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349930.pdf
+0 @SSAW8@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Tables alphabétiques, mariages d’Ensheim
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349922.pdf
+0 @SSAW9@ SOUR
+1 TITL Stadtarchiv Saarbrücken • L’état civil et la couverture des tables disponibles
+1 NOTE https://www.saarbruecken.de/kultur/stadtarchiv/familienforschung/personenstandsregister
 0 TRLR

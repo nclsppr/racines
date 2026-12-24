@@ -1,0 +1,51 @@
+"""Familles alliées aux Leydinger. Identifiants GEDCOM distincts des numéros Sosa."""
+ST='Sainte-Marie-aux-Chênes'
+FM='Freyming-Merlebach'
+PL='Puttelange-aux-Lacs'
+DP='Diefenbach-lès-Puttelange'
+SW='Stiring-Wendel'
+F='Falck'
+K='Kaltenhouse'
+# Pour les proches rattachés à une famille déjà présente, conserver son identifiant.
+# Identifiant, famille des parents, lien à confirmer, prénom, nom, sexe, naissance, décès, métier, sources et commentaire.
+people=[
+ (960001,12,True,'Charles Jacques','LEYDINGER','M',('6 DEC 1906',ST),('6 DEC 1999','Creutzwald'),'','LY20 MV8 CB2 LY8 MID1 LY13','Karl Jakob dans la table. Le mariage à Merlebach du 10 avril 1931 est à contrôler. Décédé le jour de ses 93 ans, acte n° 155.'),
+ (960002,12,True,'François Adam','LEYDINGER','M',('24 AUG 1908','Roncourt'),('9 FEB 1994','Haguenau'),'','LY22 MV9 LY55 LY58 LY8 MID1','Franz Adam dans la table de Roncourt, acte n° 15. Le relevé du mariage dans le Bas-Rhin désigne Jean et Marguerite Mohr comme parents. Décès n° 94.'),
+ (960003,12,True,'Anne','LEYDINGER','F',('23 MAR 1910',ST),('20 SEP 2003','Saint-Avold'),'','LY20 MV10 CB1 LY8 MID1','Anna dans la table de Sainte-Marie. Décès n° 316 à Saint-Avold.'),
+ (960004,12,True,'Louis','LEYDINGER','M',('28 OCT 1911',ST),('4 MAY 1989',FM),'','LY20 MV11 CB1 LY8 MID1 LY14','Ludwig dans la table de Sainte-Marie. Un Louis se marie à Freyming le 30 octobre 1936. Décès n° 142.'),
+ (960005,12,True,'Erich','LEYDINGER','M',('13 JUN 1915',ST),('8 DEC 1944','Environs d’Aix-la-Chapelle, Allemagne'),'Militaire incorporé de force','LY84 AE1 CB3 MV12 MV14','Aussi prénommé Erick. Mort pour la France. Le dossier AC 21 P 226629 est conservé par le Service historique de la Défense. Décès transcrit à Puttelange-aux-Lacs.'),
+ (960006,960004,True,'Sophie','PORTA','F',('16 NOV 1904','Morsbach'),('8 FEB 1976',FM),'','LY25 MV13 SPT1','Son nom et le mariage du 26 septembre 1927 figurent dans la marge de la naissance de Johann. Le fichier des décès donne le n° 59.'),
+ (960007,960005,True,'Emma','RITCHEN','F',('1 JAN 1923',DP),('21 FEB 1953','Sarreguemines'),'','MV14 MV12','Le relevé cite la table de Puttelange, vue 464, et indique un remariage en 1951 avec Charles Videau.'),
+ (960008,None,False,'Pierre','PORTA','M',('13 NOV 1880','Forbach'),('31 MAR 1954','Saint-Avold'),'','MV13 MV17','Père de Sophie selon Mickael Vogt.'),
+ (960009,None,False,'Hélène','BARTHEL','F',('14 APR 1884','Morsbach'),None,'','MV13 MV18','Mère de Sophie selon le relevé de Morsbach.'),
+ (960010,None,False,'Eugène','RITCHEN','M',('14 OCT 1896',DP),('23 APR 1972','Créhange'),'','MV14 MV15','Père proposé pour Emma.'),
+ (960011,None,False,'Emma','DRUI','F',('10 JAN 1892',DP),('18 JUN 1967',PL),'','MV14 MV16','La mère et la fille portent toutes deux le prénom Emma.'),
+ (960012,None,False,'Mathilde','BOSSENMEYER','F',('10 SEP 1910',K),('12 JAN 1994',K),'','MV19 LY83 LY55 LY58','Le mariage est relevé à Oberdorf-Spachbach en 1931. La filiation de Mariette, née deux ans plus tôt, est une hypothèse.'),
+ (960013,960003,True,'Mariette','LEYDINGER','F',('8 OCT 1929',K),('27 MAR 2026','Haguenau'),'','LY77 LY78 LY81 LY82 LY8 KAL1','Décès n° 299. Elle grandit en Lorraine dès l’âge de trois ans. Le portrait publié à ses 90 ans est accessible dans le récit. Ses parents sont proposés par un arbre et restent à confirmer.'),
+ (960014,None,False,'Alexandre','KALETA','M',('6 FEB 1929',FM),('1 MAY 2001',K),'','LY79 LY80 LY81','Le mariage de Freyming donne le même numéro 33 pour les deux époux. Décès n° 9 du registre de Kaltenhouse.'),
+ (960015,24,True,'Marie','LEIDINGER','F',('3 OCT 1874',SW),None,'','MV22 MV1 MV20','Aînée de Jacques et de Jean selon le relevé de Stiring-Wendel.'),
+ (960016,24,True,'Jacques','LEIDINGER','M',('5 NOV 1876',SW),('16 AUG 1963','Moyeuvre-Grande'),'','MV23 MV1 MV20','Sa mère Marguerite est déjà domiciliée à Moyeuvre-Grande en 1904.'),
+ (960017,None,False,'Jean','HOFFMANN','M',('18 APR 1850','Auersmacher (Sarre)'),None,'','MV20 MV21','Second époux de Marguerite Schmitt selon la généalogie de Mickael Vogt.'),
+ (960018,48,True,'Nicolas','LEIDINGER','M',('15 NOV 1849',F),None,'','MV24 MV26','Né l’année qui suit son frère Pierre.'),
+ (960019,48,True,'Élisabeth','LEIDINGER','F',('27 SEP 1851',F),('25 DEC 1913','Beauraing, Belgique'),'','MV24 MV27','Un mariage est signalé à Sarreguemines en 1873 avec Henri Jean Joseph Defesche.'),
+ (960020,48,True,'Anne','LEIDINGER','F',('5 JAN 1854',F),None,'','MV24 MV28 GA2','La date de naissance donnée par le relevé précède de dix-sept jours la mort de Marguerite Gaudron.'),
+ (960021,None,False,'Catherine','DECKER','F',('25 DEC 1818',F),None,'','MV29 MV24','Seconde épouse de Pierre Leidinger selon le relevé de Falck.'),
+ (960022,960008,True,'Catherine','LEIDINGER','F',('1 MAR 1857',F),None,'','MV29 MV30','Première fille du second mariage de Pierre.'),
+ (960023,960008,True,'Jean','LEIDINGER','M',('16 OCT 1858',F),None,'','MV29 MV31','Fils attribué à Pierre et Catherine Decker.'),
+ (960024,960008,True,'Anne Catherine','LEIDINGER','F',('28 JAN 1862',F),None,'','MV29 MV32','À distinguer de Catherine, née en 1857.'),
+ (960025,None,False,'Léon','MANK','M',('25 JUL 1917','Freyming'),('18 APR 2002','Forbach'),'','FI11 LY68 LY72','Époux d’Anne Walter en 1938. L’année de naissance figurant dans le relevé correspond à celle du défunt de Forbach, n° 185.'),
+ (960026,None,False,'Louis','RINNER','M',None,None,'','LY42 LY43 FI9','Le 2 juillet 1932, Sophie Walter et Louis Rinner figurent au même n° 33 à Merlebach. L’index renvoie à une Sophie née en 1913.')
+]
+# Identifiant de famille, époux, épouse, date et lieu, références.
+unions=[
+ (960001,940010,960006,'26 SEP 1927','Schœneck','LY25 MV7 MV13'),
+ (960002,960005,960007,'29 JUN 1942',PL,'MV12 MV14'),
+ (960003,960002,960012,'25 SEP 1931','Oberdorf-Spachbach','LY55 LY58 MV9 MV19'),
+ (960004,960008,960009,'26 JAN 1904','Morsbach','MV17 MV18'),
+ (960005,960010,960011,'7 OCT 1919',PL,'MV15 MV16'),
+ (960006,960014,960013,'28 APR 1950','Freyming','LY80 LY81'),
+ (960007,960017,49,'7 JAN 1886',SW,'MV20 MV21'),
+ (960008,96,960021,'12 MAY 1856',F,'MV24 MV29'),
+ (960009,960025,940008,'27 SEP 1938','Merlebach','LY68 FI10 FI11'),
+ (960010,960026,940006,'2 JUL 1932','Merlebach','LY42 LY43 FI9')
+]
