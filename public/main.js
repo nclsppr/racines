@@ -1,6 +1,6 @@
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s)), P=data.people,S=data.sources, people=Object.values(P), paths={},branches={},kids={};
-const e=s=>String(s??'').replace(/[<>&"']/g,x=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[x])),fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[-.’']/g,' '),caps=s=>s.toLowerCase().replace(/(^|[- '])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase()).replace(/^Von /,'von '),nameOf=p=>[p.given,caps(p.surname)].filter(Boolean).join(' '),short=p=>[{4:'Willy',5:'Yvette'}[p.id]||p.given.split(' ')[0],caps(p.surname)].filter(Boolean).join(' '), yr=s=>(s||'').match(/\d{4}/)?.[0]||'', fmt=s=>s?(/^(avant|vers|après|entre)/.test(s)?s:yr(s)):'',dates=p=>p.born&&p.died?fmt(p.born)+' – '+fmt(p.died):p.born?fmt(p.born):p.died?'† '+fmt(p.died):'', uncertain=p=>!!(p.breyer||p.hyp||p.fragile);
+const e=s=>String(s??'').replace(/[<>&"']/g,x=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[x])),fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[-.’']/g,' '),caps=s=>s.toLowerCase().replace(/(^|[- '])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase()).replace(/^Von /,'von '),nameOf=p=>[p.given,caps(p.surname)].filter(Boolean).join(' '),short=p=>[{4:'Willy',5:'Yvette'}[p.id]||p.given.split(' ')[0],caps(p.surname)].filter(Boolean).join(' '), yr=s=>(s||'').match(/\d{4}/)?.[0]||'', fmt=s=>s?(/^(avant|vers|après|entre)/.test(s)?s:yr(s)):'',dates=p=>p.born&&p.died?fmt(p.born)+' - '+fmt(p.died):p.born?fmt(p.born):p.died?'† '+fmt(p.died):'', uncertain=p=>!!(p.breyer||p.hyp||p.fragile);
 const route=(id=1,l=[])=>{if(!id)return;let p=P[id],r=[...l,id];(paths[id]??=[]).push(r);branches[id]=r[2]||id;if(l.length)(kids[id]??=new Set()).add(l.at(-1));route(p.father,r);route(p.mother,r)};route();
 const strokes={
  tree:'M12 21v-8m-6 7h12M12 13l-3-3m3 5 4-5M6 17a4 4 0 0 1-2-7 5 5 0 0 1 4-5 5 5 0 0 1 9 1 5 5 0 0 1 3 6 3.5 3.5 0 0 1-2 5z',
@@ -17,12 +17,12 @@ const ic=x=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none
 $$('[data-i]').forEach(i=>i.innerHTML=ic(i.dataset.i));
 function twig(x,y,a,s,d){let out=`<g transform="translate(${x} ${y}) rotate(${a})"><path d="M0 0Q-1 ${-s/2} 0 ${-s}" fill="none" stroke="currentColor" stroke-width="${.55+d*.88}" stroke-linecap="round"/>`; if(d)for(let k of [-1,0,1])out+=twig(0,-s*.85,k*38+5,s*.73,d-1);else out+=`<path fill="currentColor" d="M0 0 Q-8 -4 -6 -10Q0 -7 0 0M0 -3Q7 -4 6 -11Q1 -10 0 -3M0 -6Q-5 -11 0 -16Q5 -11 0 -6"/>`;return out+'</g>'}
 $('#oak').innerHTML=twig(0,20,0,17,3)+`<path d="M-26 30Q-3 26-3 12h6Q3 26 26 30Q10 30 3 26L15 34L2 29L0 40L-3 29L-16 34L-6 26Z" fill="currentColor"/>`;
-const leaf=`<svg class="sprig" viewBox="-70 -54 140 108" fill="#aa8d53">${[1,-1].map(s=>`<g transform="scale(${s},1)"><path d="M-28 41Q-59 24 -48 -13" stroke="#ad8c52" stroke-width="1" fill="none"/>${Array.from({length:6},(_,i)=>`<path transform="rotate(${i*11-42}) translate(-50 0)" d="M0 0Q-9 -5 -8 -12Q-1 -8 0 0M0 -4Q0 -10 4 -14Q6 -8 0 -4"/>`).join('')}</g>`).join('')}</svg>`;
 const menu=[['tree','Arbre'],['people','Famille'],['atlas','Atlas'],['clock','Chronologie'],['book','Album'],['file','Archives']];
 $('#nav').innerHTML=menu.map(([i,l],n)=>`<button data-nav="${n}">${ic(i)}${l}</button>`).join('');
-const color=['','#193a33','#254d42','#8d4737','#2d6759','#b18646','#42647a','#ba593d'];
-const pics={4:'0-1',8:'3-0',9:'2-2'}, initials=p=>[p.given[0],p.surname[0]].join(''),img=(src,alt,att='')=>`<img src="${images[src]}" alt="${e(alt)}" ${att}>`;
-const avatar=p=>`<span class="avatar" style="color:${color[branches[p.id]]};background:${color[branches[p.id]]}1c">${pics[p.id]?img(pics[p.id],''):initials(p)}</span>`;
+// Cool tones on Gérard's side, warm tones on Chantal's side. The same palette as the engravings.
+const color=['','#f3cf86','#6ea6cf','#dd9a4e','#5f9ed0','#8fd1d6','#eeb24a','#dd8459'];
+const pics={4:'0-1',8:'3-0',9:'2-2'}, initials=p=>[p.given[0],p.surname[0]].join(''),img=(src,alt,att='')=>`<img src="${lite[src]||images[src]}" alt="${e(alt)}" decoding="async" ${att}>`;
+const avatar=p=>`<span class="avatar" style="background:${color[branches[p.id]]}">${pics[p.id]?img(pics[p.id],''):initials(p)}</span>`;
 const rel=p=>['','Point de départ',p.id===2?'Père':'Mère',p.id%2?'Grand-mère':'Grand-père',p.id%2?'Arrière-grand-mère':'Arrière-grand-père'][p.generation]||'Génération '+p.generation;
 const tag=p=>p.breyer?'Filiation d’Yvette à confirmer':p.fragile?'Chronologie incohérente':p.hyp?'Filiation de Liliane à vérifier':p.online?'Arbre en ligne à vérifier':'';
 const member=(p,desc='')=>`<button class="member" data-id="${p.id}">${avatar(p)}<span><b>${e(p.id===3||p.id===1?short(p):nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
@@ -36,13 +36,12 @@ function profile(){
  const p=P[selected],pair=[p.father,p.mother].filter(allowed),c=Array.from(kids[selected]||[]),spouses=[...new Set(c.flatMap(i=>[P[i].father,P[i].mother].filter(n=>n&&n!==selected)))],pic=pics[selected];
  let details=[p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):'',p.occupation?fact('book','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('people','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
  let drill=selected!==root&&pair.length;
- $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération ${String(p.generation).padStart(2,'0')} &nbsp; · &nbsp; Sosa ${selected}</div>
- <div class="portrait" style="background:${color[branches[selected]]}">${leaf}${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
+ $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération ${p.generation} · Sosa ${selected}</div>
+ <div class="portrait" style="--tone:${color[branches[selected]]}">${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
  <h2>${e(p.id===1?short(p):nameOf(p))}</h2><small>${rel(p)}${selected===4?' · dit Willy':selected===5?' · dite Yvette':''}</small></div>
  <div class="body">
  ${tag(p)?`<div class="alert">${tag(p)}${p.breyer?' · L’index de MyHeritage concorde avec le fichier Insee. Il manque le texte de l’acte d’Yvette.'+(p.online?' Certaines données de cette fiche proviennent de relevés généalogiques.':''):p.fragile?' · Le mariage attribué à Mayeten vers 1560 la ferait se marier vers dix ans.':p.hyp?' · Toute cette lignée dépend de ses parents présumés.':''}</div>`:''}
  ${details?'<div class="events">'+details+'</div>':''}
- ${selected===5?'<p class="alert mt">Guillaume et Marie sont les parents probables d’Yvette. <button class="under" data-dossier="originesbreyer">Voir les indices</button></p>':''}
  ${selected===6?`<button class="btn wide mt" data-act="story">Merlebach, avril 1962 ${ic('arrow')}</button>`:''}
  ${pair.length?`<div class="group"><div class="hint">${[5,7,46].includes(selected)?'Parents présumés':'Parents'}</div>${pair.map(i=>member(P[i])).join('')}</div>`:`<p class="sm mt">${p.father||p.mother?'Pistes masquées.':'Parents non identifiés dans les sources réunies.'}</p>`}
  ${drill?`<button class="btn wide" data-center="${selected}">${ic('center')} Explorer cette ascendance</button>`:''}
@@ -67,9 +66,9 @@ function pick(id,center=false){
 function sources(n){let p=P[n];modal(e(nameOf(p)),`<p>${e(p.note||'Les références ci-dessous indiquent l’origine de cette fiche.')}</p>${tag(p)?'<p class="alert">'+tag(p)+'</p>':''}<h3 class="mt">Références</h3>${p.sources.map(ref).join('')}<button class="pill mt" data-show="${n}">Voir le chemin depuis Nicolas</button>`)}
 function search(){modal('Rechercher',`<label class="find">${ic('search')}<input type="search" id="q" autocomplete="off" placeholder="Nom, lieu, métier, année ou n° Sosa"></label><div id="results"></div>`);$('#q').focus();$('#q').oninput=results;results()}
 function results(){
- let q=fold($('#q').value.trim()),a=q.split(/\s+/),all=q?people.filter(p=>a.every(t=>fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.occupation,p.note,p.id===1?'ingénieur informatique manager':''].join(' ')).includes(t))||String(p.id)===q).sort((a,b)=>Number(String(b.id)===q)-Number(String(a.id)===q)||Number(fold(short(b))===q)-Number(fold(short(a))===q)||Number(fold(nameOf(b)).includes(q))-Number(fold(nameOf(a)).includes(q))):[1,6,5,8,7,33,1174,16912,135344].map(i=>P[i]);
+ let q=fold($('#q').value.trim()),a=q.split(/\s+/),all=q?people.filter(p=>a.every(t=>fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.occupation,p.note,p.id===1?'ingénieur informatique manager':''].join(' ')).includes(t))||String(p.id)===q).sort((a,b)=>Number(String(b.id)===q)-Number(String(a.id)===q)||Number(fold(short(b))===q)-Number(fold(short(a))===q)||Number(fold(nameOf(b)).includes(q))-Number(fold(nameOf(a)).includes(q))):[1,2,3,4,5,6,7].map(i=>P[i]);
  const passages=q?dossierResults(a):[];
  let proches=family.map((f,i)=>[f,i]).filter(([f])=>q&&a.every(t=>fold(f.flat(Infinity).join(' ')).includes(t)));
- $('#results').innerHTML=`<div class="hint mt">${q?all.length+' fiches · '+proches.length+' foyers · '+passages.length+' passages':'Quelques repères'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${f[0]} et ${f[1]} · ${f[3].map(x=>x[0]).join(', ')}</button>`).join('')}${all.map(p=>member(p,'N° '+p.id)).join('')}${passages.join('')}${q&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essaie un nom plus court ou une autre orthographe.</p>':''}`
+ $('#results').innerHTML=`<div class="hint mt">${q?all.length+' fiches · '+proches.length+' foyers · '+passages.length+' passages':'Nicolas, ses parents et ses grands-parents'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${f[0]} et ${f[1]} · ${f[3].map(x=>x[0]).join(', ')}</button>`).join('')}${all.map(p=>member(p,'N° '+p.id)).join('')}${passages.join('')}${q&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essaie un nom plus court ou une autre orthographe.</p>':''}`
 }
 

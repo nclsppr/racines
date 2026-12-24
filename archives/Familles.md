@@ -204,9 +204,9 @@ Sources · [LY17](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/46
 
 ### À Creutzwald, d’autres prénoms à distinguer
 
-Les tables donnent Gerda Marguerite Rose le 17 février 1942, Helmuth François Charles le 22 mars 1943 et Éléonore Rose le 15 mai 1950. Les prénoms Rose et Charles se retrouvent à plusieurs endroits. Ces trois naissances n’ont pas été rattachées au foyer de Lucien.
+Les tables donnent Gerda Marguerite Rose le 17 février 1942, Helmuth François Charles le 22 mars 1943 et Éléonore Rose le 15 mai 1950. Les prénoms Rose et Charles se retrouvent à plusieurs endroits. L’arbre de Chantal Bausmayer range les deux premières dans le foyer de François Adam Leydinger et Mathilde Bossenmeyer. Elles ne concernent donc pas la fratrie de Lucien. Éléonore Rose reste à situer.
 
-Sources · [LY47](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/441) · [LY48](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/557)
+Sources · [LY47](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/441) · [LY48](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/557) · [CB2](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&oc=0&p=jean+charles)
 
 ### Une médaille pour Rose en 1938
 
@@ -912,6 +912,18 @@ Après Suzanne née en janvier 1841, le même arbre donne trois autres enfants �
 
 Sources · [KP5](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=suzanne) · [KP6](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=nicolas) · [KP7](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=suzanne) · [KP21](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=elisabeth) · [KP22](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=catherine) · [KP23](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=pierre)
 
+### Une famille Breyer passée de la Sarre à Freyming
+
+Voici une piste nouvelle pour les parents de Guillaume. Christian Breyer, né à Holz en Sarre le 31 octobre 1858, épouse Joséphine Sabine Truntzler à Wadgassen le 28 octobre 1885. L’arbre de Luca Breyer leur donne des enfants nés à Wadgassen de 1886 à 1888, puis à Falck en 1903 et à Freyming de 1909 à 1915. Entre 1888 et 1903, on ne sait pas où vit le couple. Guillaume naît justement dans cet intervalle, à Hamborn en 1897, avant de devenir mineur à Merlebach. Les dates et le parcours sont compatibles, rien de plus. Aucun document consulté ne nomme Guillaume dans cette famille. Sa naissance à Hamborn, son mariage n° 39 de 1920 ou son dossier de naturalisation donneraient les noms de ses parents.
+
+Sources · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true) · [DU3](https://www.duisburg.de/vv/oe/dezernat-VI/41/4/stadtarchiv)
+
+### Mathilde, Jean, Charles, Anne, Catherine, Paul et Philippe
+
+L’arbre de Luca Breyer attribue huit enfants à Christian et Joséphine. Un premier Jean, né en juin 1887, meurt au mois d’août. Mathilde naît en 1886 et Jean en 1888 à Wadgassen, Charles Jean le 13 juin 1903 à Falck, Anne le 27 février 1907, puis Catherine le 15 novembre 1909, Paul le 18 septembre 1911 et Philippe le 26 août 1915 à Freyming. L’arbre confond Charles Jean avec le Jean mort en 1887. L’Insee confirme les décès de Catherine à Freyming-Merlebach le 24 mai 2000, n° 164, et de Philippe à Boulay le 10 décembre 1994, n° 83. Leur mère Joséphine meurt en 1953 à Emmersweiler, le village natal de Jacques Breyer. Un lien entre les deux familles Breyer reste à chercher.
+
+Sources · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [MID1](https://deces.matchid.io/) · [BR18](https://gw.geneanet.org/breyer1955?lang=fr&n=muller&p=marie)
+
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
 Ses parents sont Émile Pierre Leydinger et Rose Walter. Deux fratries se dessinent autour d’eux. Le lien avec les charpentiers de Falck reste incertain.
@@ -1008,6 +1020,18 @@ La recherche Filae avec Émile Pierre Leydinger et Rose Walter comme parents fai
 
 Sources · [FI1](https://www.filae.com/search?ln=Leydinger&ffn=Emile+Pierre&fln=Leydinger&mfn=Rose&mln=Walter) · [FI2](https://www.filae.com/search?fn=Irene&ln=Leydinger&pln=Hewener&pfn=Gauthier) · [FI5](https://blog.myheritage.fr/2021/12/myheritage-publie-359-millions-de-donnees-historiques-francaises-supplementaires/) · [LY46](https://www.libramemoria.com/defunts/hewener-irene/7654701e9ba24e6abf41ab0cc6babdcc) · [LY45](https://deces.matchid.io/id/qbSMCE3eXi15) · [MH3](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Irene+fnmo.1+ln.Leydinger+lnmsrs.false) · [MH7](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Lucien+fnmo.1+ln.Leydinger+lnmsrs.false)
 
+### Et si Émile Pierre était inscrit sous le nom de Mohr ?
+
+Aucun Emil Peter Leydinger n’a été trouvé dans les tables de Sainte-Marie-aux-Chênes entre 1893 et 1912. Une explication reste à tester. Jean Leydinger et Marguerite Mohr se marient le 2 janvier 1904. Un fils né avant cette date aurait pu être déclaré sous le nom de sa mère, puis légitimé par le mariage. Il se trouverait alors à la lettre M et non à la lettre L. Trois vérifications sont possibles, les pages qui suivent la lettre L dans les deux tables des naissances, une mention de légitimation dans l’acte de mariage n° 1 de 1904, et les naissances de Püttlingen, le village de Marguerite. Aucun document ne donne aujourd’hui Émile Pierre comme fils de ce couple.
+
+Sources · [SM1](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/60) · [SM2](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/75) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY56](https://gedbas.genealogy.net/person/show/1400729741) · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean)
+
+### Avant Falck, les Leidinger de Téterchen
+
+Deux arbres Geneanet prolongent la lignée au-delà du charpentier de Téterchen. Pierre Leidinger, né le 2 février 1750 et mort en février 1792, aurait épousé Anne Petit en 1786, puis Anne Possert en 1787. Gilbert Renard le dit fileur de laine, alors que l’acte de décès de son fils en 1871 le dit charpentier. Son père Simon Étienne, mort le 26 mars 1755, aurait épousé Marguerite Schneider le 9 février 1745. Les deux arbres ne s’accordent pas sur sa naissance, 1718 ou 1721. Chantal Bausmayer remonte ensuite à Pierre (1693-1743), marié à Élisabeth Krauser le 8 février 1718, puis à Albert Leidinger, mort en 1707, et Catherine Poppe, mariés en 1676. Ces générations n’ont pas été contrôlées dans les registres. Elles ne concernent Lucien que si Émile Pierre appartient bien à cette famille.
+
+Sources · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean) · [GR1](https://gw.geneanet.org/grenard?lang=fr&n=leidinger&p=pierre) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) · [LY34](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/8)
+
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
 De Suzanne Bonhomme à deux foyers situés vers 1590. En suivant sa mère, on retrouve aussi les meuniers de Ditschwiller.
@@ -1085,6 +1109,12 @@ Sources · [E](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famil
 Pour la mère de Jean Gaspard, les relevés passent de Walster à Wahlster. L’arbre Schweikert donne comme parents Johann Mathias, né vers 1670 à Schwalbach et mort le 23 avril 1730 à Großrosseln, et Anna Margaretha, née vers 1675. Son nom apparaît sous deux formes, Maquiné et Mackiné. C’est le baptême de leur fille à Großrosseln en 1707 qui permettrait de contrôler ce couple.
 
 Sources · [BG6](https://gw.geneanet.org/ejacobs?lang=fr&n=walster&p=anne+elisabeth) · [BG8](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=anna+elisabetha) · [BG22](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=johann+mathias) · [BG23](https://gw.geneanet.org/schweikert?lang=fr&n=maquine+mackine&p=anna+margaretha)
+
+### Une verrerie avant le village
+
+Merlebach a lui aussi commencé par le verre. Dans sa monographie de 1957, Joseph Rohr place à l’origine du village une verrerie en activité en 1530. Le lieu-dit Glasdell en garderait la trace. En 1590, il ne reste qu’une ferme appelée Glashutte, agrandie au début du siècle suivant, puis une chapelle en 1629. Ce récit éclaire le décor des familles de Merlebach. Il ne relie pas les Bonhomme de Creutzwald à cette première verrerie, plus ancienne qu’eux.
+
+Sources · [RO1](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf)
 
 ## [Les frères et sœurs de Lucien et de Rose](https://racines.pieper.fr/#fratries)
 
@@ -1175,6 +1205,24 @@ Sources · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40
 Jean n’a pas encore trois ans lorsque son père Peter Leidinger, charpentier né à Falck, meurt à son domicile de Stiring-Wendel. Sa femme Margaretha née Schmitt déclare qu’il est mort à cinq heures et demie du matin le 6 avril 1882. L’acte n° 33 donne les parents du défunt, Peter Leidinger et Margaretha Gaudron. La table confirme le mois d’avril. Le relevé de Bouly78 situe ce décès un mois trop tôt, le 6 mars.
 
 Sources · [LY53](https://www.archives57.com/ark:/23948/1462198.1828644/dao/0/129) · [LY54](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/150) · [LY57](https://gedbas.genealogy.net/person/show/1400729743) · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44) · [LY29](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612)
+
+### Erick Leydinger, incorporé de force
+
+Le plus jeune fils connu de Jean Leydinger et Marguerite Mohr naît le 13 juin 1915 à Sainte-Marie-aux-Chênes. L’Alsace et la Moselle sont annexées de fait en 1940. Erick est incorporé dans l’armée allemande et meurt le 8 décembre 1944 aux environs d’Aix-la-Chapelle. Il est reconnu mort pour la France et son décès est transcrit à Puttelange-aux-Lacs. L’arbre de Chantal Bausmayer et une liste établie d’après le Service historique de la Défense donnent les mêmes éléments. Si Émile Pierre était le fils de Jean et Marguerite, Erick serait un oncle de Lucien. Ce lien n’est pas démontré.
+
+Sources · [CB3](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=erick) · [AE1](https://www.archiveenligne.fr/2021/07/17/incorpores-de-force-2/) · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean)
+
+### Que sont devenus les enfants de Jean et Marguerite ?
+
+Le fichier des décès de l’Insee confirme quatre personnes de l’arbre Bausmayer. Charles Jacques, né le 6 décembre 1906 à Sainte-Marie-aux-Chênes, meurt à Creutzwald le jour de ses 93 ans, acte n° 155. François Adam, né le 24 août 1908 à Roncourt, meurt à Haguenau le 9 février 1994, n° 94. Anne, née le 23 mars 1910, meurt à Saint-Avold le 20 septembre 2003, n° 316. Louis, né le 28 octobre 1911, meurt à Freyming-Merlebach le 4 mai 1989, n° 142. Charles Jacques et Louis portent les noms des mariés de Merlebach en 1931 et de Freyming en 1936. Émile Pierre n’apparaît ni dans cet arbre ni dans le fichier, qui commence en 1970. Il est donc probablement mort avant cette date.
+
+Sources · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean) · [CB2](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&oc=0&p=jean+charles) · [MID1](https://deces.matchid.io/) · [LY13](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) · [LY14](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382)
+
+### Alfred Walter, un frère possible de Rose
+
+L’arbre Thisse cite un Alfred parmi les frères de Rose Walter, sans date. L’Insee connaît un Alfred Georges Walter né le 26 mai 1921 à Merlebach et mort le 7 décembre 2008 à Freyming-Merlebach, acte n° 361. Le prénom et la commune concordent, mais Walter est un nom courant dans le bassin houiller. Une copie intégrale de son décès donnerait les noms de ses parents. Une mère née Bruder rendrait la piste solide. Rose n’apparaît pas dans ce fichier sous son nom de naissance.
+
+Sources · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [MID1](https://deces.matchid.io/) · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219)
 
 ## [De Merlebach à Civray en 1939](https://racines.pieper.fr/#civray)
 

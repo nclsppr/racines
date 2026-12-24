@@ -1,17 +1,24 @@
-let thumbs='';
+let extra='';
+const titles=['L’arbre de Nicolas Pieper','Les familles','L’atlas familial','Au fil du temps','L’album de famille','Le carnet de recherche'];
 function go(n){
  tab=n;A.close();if(n)expand(false);
  $$('#nav button').forEach((el,i)=>{el.classList.toggle('active',n===i);el.setAttribute('aria-current',n===i?'page':'false')});
  $('#tree').hidden=$('#extra').hidden=!!n;$('#page').hidden=!n;
- $('#title').innerHTML=['L’arbre de <em>Nicolas Pieper</em>','Les <em>familles</em>','L’atlas <em>familial</em>','Au fil <em>du temps</em>','L’album <em>de famille</em>','Le carnet <em>de recherche</em>'][n];
- $('#sub').innerHTML=[`<button data-act="search">${ic('people')} <b>${people.length}</b> fiches</button><button data-act="about">${ic('layers')} <b>18</b> générations*</button><button data-nav="2">${ic('pin')} <b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers">${ic('book')} <b>${Object.keys(dossiers).length}</b> dossiers</button>`,familyTab?'Récits de famille et pistes de recherche':'Nicolas, ses trois sœurs et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
+ const sky=$('#sky');sky.dataset.page=n;sky.style.setProperty('--art','url("'+banners[n]+'")');
+ $('#title').textContent=titles[n];document.title=n?titles[n]+' · Racines':'Racines · L’arbre de Nicolas Pieper';
+ $('#sub').innerHTML=[`<button data-act="search"><b>${people.length}</b> fiches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button>`,familyTab?'Récits de famille et pistes de recherche':'Nicolas, ses trois sœurs et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives][n]():'';
- if(n===0){renderTree();if(!thumbs){thumbs=`<div class="trailers"><button class="sheet trailer" data-act="story">${img('mine','Évocation de la mine')}<div><div class="eyebrow">Récit · 1962</div><h3>Les emmurés de Merlebach</h3><span class="sm">L’histoire de Lucien Leydinger</span></div></button><button class="sheet trailer" data-album="1">${art(2)}<div><div class="eyebrow">Les métiers</div><h3>De fil en aiguille</h3><span class="sm">${jobs.length} fiches métiers</span></div></button><button class="sheet trailer" data-album="2">${img('3-0','Auguste Pieper')}<div><div class="eyebrow">L’album</div><h3>Visages de famille</h3><span class="sm">${gallery.length} photographies</span></div></button></div><p class="sm mt">* Profondeur maximale avec les pistes. Les rattachements d’Yvette Breyer, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').innerHTML=thumbs}}
+ if(n===0){renderTree();if(!extra){extra=`<div class="trailers">
+ <button class="tile" data-act="story">${img('metier-13','','loading="lazy"')}<span class="cap"><b>Les emmurés de Merlebach</b><small>Le récit d’avril 1962</small></span></button>
+ <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
+ <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} tirages de famille et de lieux</small></span></button></div>
+ <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Yvette Breyer, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').innerHTML=extra}}
  if(n===2)mapInit();window.scrollTo(0,0);
 }
 function expand(on){document.body.classList.toggle('expanded',on);$('#expand').innerHTML=ic(on?'x':'expand');$('#expand').ariaLabel=on?'Réduire la vue':'Plein écran';$('#expand').title=$('#expand').ariaLabel}
 function home(){remember();root=selected=1;mode=0;fit(false);go(0)}
-function breyerTree(id=5){
+// Opens the fan on another ancestor, for the links kept in the dossiers.
+function branchTree(id=5){
  remember();pistes=true;root=selected=id;mode=0;depth=id===5?7:6;fit(false);go(0);
  $('#workspace').scrollIntoView({block:'start'});
 }
@@ -37,6 +44,7 @@ document.addEventListener('click',ev=>{
    const pane=A.querySelector('.zoom-print'),large=pane.classList.toggle('magnified');
    const label=large?'Réduire la photographie':'Agrandir la photographie';
    pane.querySelector('button').setAttribute('aria-pressed',String(large));
+   if(large)pane.querySelector('img').src=images[gallery[A.dataset.photo][0]];
    pane.querySelector('button').setAttribute('aria-label',label);
    A.querySelector('.print-toggle').innerHTML=ic('search')+' '+label;
    pane.scrollLeft=(pane.scrollWidth-pane.clientWidth)/2;
@@ -47,7 +55,7 @@ document.addEventListener('click',ev=>{
  if(d.kin!==undefined){familyTab=+d.kin;return go(1)}
  if(d.id)return pick(+d.id);
  if(d.gap)return gap(+d.gap,+d.sex);
- if(d.branch)return breyerTree(+d.branch);
+ if(d.branch)return branchTree(+d.branch);
  if(d.center)return pick(+d.center,true);
  if(d.show)return modal('Chemin de parenté',ancestors(+d.show));
  if(d.source)return sources(+d.source);
@@ -58,7 +66,7 @@ document.addEventListener('click',ev=>{
  if(d.photos)return light(gallery.findIndex(t=>t[2]===+d.photos));
  if(d.job)return jobCard(+d.job);
  if(d.family){familyTab=0;go(1);let card=$('#fam'+d.family);card.scrollIntoView({block:'center'});card.classList.add('spot');return}
- if(d.mode){if(mode===+d.mode)return;remember();mode=+d.mode;let a=paths[selected][0];if(mode){root=1;spaceDepth=18}else if(!paths[selected].some(r=>r.includes(root)&&r.length-r.indexOf(root)<=depth))root=a[Math.max(0,a.length-3)];fit(false);return renderTree()}
+ if(d.mode){if(mode===+d.mode)return;remember();mode=+d.mode;let a=paths[selected][0];if(mode){root=1;spaceDepth=18;grow3=true}else if(!paths[selected].some(r=>r.includes(root)&&r.length-r.indexOf(root)<=depth))root=a[Math.max(0,a.length-3)];fit(false);return renderTree()}
  if(d.town){town=d.town;drawMap();return}
  if(d.map){if(+d.map===0){tx=ty=0;mapScale=1}else{let old=mapScale;mapScale=Math.min(8,Math.max(1,mapScale*+d.map));tx*=mapScale/old;ty*=mapScale/old}drawMap();return}
  switch(d.act){
@@ -85,14 +93,14 @@ document.addEventListener('keydown',ev=>{
  if(ev.target.matches('.sector')&&['Enter',' '].includes(ev.key)){ev.preventDefault();ev.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
 });
 A.onclick=ev=>{if(ev.target===A)A.close()};
-for(let k of Object.keys(images).filter(k=>k.startsWith('metier-')))document.documentElement.style.setProperty('--'+k,'url("'+images[k]+'")');
+for(let k of Object.keys(images).filter(k=>k.startsWith('metier-')))document.documentElement.style.setProperty('--'+k,'url("'+(lite[k]||images[k])+'")');
 go(0);
 
 // Les liens vers un dossier ouvrent la bonne rubrique, y compris hors ligne.
 function openReference(){
  const key=location.hash.slice(1);
- if(key==='arbreyvette')return breyerTree();
- if(key==='arbrebonhomme')return breyerTree(183);
+ if(key==='arbreyvette')return branchTree();
+ if(key==='arbrebonhomme')return branchTree(183);
  if(Object.hasOwn(passagesDirects,key)){
    const [file,i]=passagesDirects[key];
    familyTab=1;familySide='all';go(1);return dossier(file,i);

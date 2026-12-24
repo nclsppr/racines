@@ -22,12 +22,12 @@ def uri(name):
 def script(match):
     name = match[1]
     code = read(name)
-    if name == 'data.js':
+    if name in ('data.js','images.js'):
         code = re.sub(r'"(assets/[^"]+)"', lambda f: json.dumps(uri(f[1])), code)
     return '<script>' + code.replace('</script>',r'<\/script>') + '</script>'
 
 css = re.sub(r'url\((assets/[^)]+)\)',lambda f:'url('+uri(f[1])+')',read('style.css'))
-site = read('index.html').replace('assets/lorraine.webp',uri('assets/lorraine.webp'))
+site = read('index.html')
 site = site.replace('<link rel="stylesheet" href="style.css">','<style>'+css+'</style>')
 site = re.sub(r'<script src="([^"]+)"></script>',script,site)
 (out/'Racines.html').write_text(site,encoding='utf-8')

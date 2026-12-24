@@ -119,8 +119,7 @@ const dossiers = {
        'Dans la table de Merlebach, Elfriede Leydinger figure au 15 février, acte n° 39, Charles au 3 juin, n° 123, et Henri au 18 juin, n° 128. Il reste à comparer la date de naissance de l’épouse d’Herbert à la première de ces entrées. Le registre aiderait aussi à distinguer les foyers Leydinger.',
        ['LY17','LY6']],
       ['À Creutzwald, d’autres prénoms à distinguer',
-       'Les tables donnent Gerda Marguerite Rose le 17 février 1942, Helmuth François Charles le 22 mars 1943 et Éléonore Rose le 15 mai 1950. Les prénoms Rose et Charles se retrouvent à plusieurs endroits. Ces trois naissances n’ont pas été rattachées au foyer de Lucien.',
-       ['LY47','LY48']],
+       'Les tables donnent Gerda Marguerite Rose le 17 février 1942, Helmuth François Charles le 22 mars 1943 et Éléonore Rose le 15 mai 1950. Les prénoms Rose et Charles se retrouvent à plusieurs endroits. L’arbre de Chantal Bausmayer range les deux premières dans le foyer de François Adam Leydinger et Mathilde Bossenmeyer. Elles ne concernent donc pas la fratrie de Lucien. Éléonore Rose reste à situer.',['LY47','LY48','CB2']],
       ['Une médaille pour Rose en 1938',
        'En août 1938, Rose figure sur la liste des médaillées de bronze de la Famille française. Le Journal officiel donne six enfants au foyer Leydinger–Walter de Merlebach. L’arbre d’Eric Thisse présente Irène Hewener née Leydinger comme sœur de Lucien. Son année de naissance et son décès permettent de retrouver trois noms successifs. Les actes à comparer sont détaillés dans le dossier sur les origines de Lucien.',
        ['JO3','JO4','JO5','JO6','JO7','JO8','MH2','MH3','LY38','LY8']]
@@ -434,6 +433,7 @@ dossiers.originesbreyer={
   ['La famille de Marie Müller',[[1,'Merlebach · 1897'],[4,'Parents de Marie'],[5,'Parents de Johann'],[6,'Parents de Marguerite Kieffer'],[16,'Parents de Nicolas Kieffer']]],
   ['Du côté de Marie Pierret',[[4,'Merlebach · 1884'],[13,'Parents de Marie Pierret'],[14,'Parents de Pierre Pierret']]],
   ['Les Muller de Gaubiving',[[5,'Merlebach · 1842'],[15,'Parents de Nicolas Müller']]],
+  ['Parents possibles de Guillaume · à vérifier',[[20,'Hamborn · 1897'],[27,'Holz, Wadgassen et Freyming'],[28,'Frères et sœurs dans cette hypothèse']]],
 
  ],
  sections:[
@@ -463,16 +463,18 @@ dossiers.originesbreyer={
  ['Paul, Élisabeth, Marie, Marguerite et Julie Kupper','Marie, née en mai 1899, serait la troisième des cinq enfants que le relevé d’Édouard Jacobs attribue à Nicolas Kupper et Anne Catherine Pfeiffer. Paul serait né le 6 février 1895, Élisabeth le 12 décembre 1896, Marguerite le 20 décembre 1901 et Julie le 8 septembre 1905. Paul meurt selon cet arbre en janvier 1943 à Merlebach. Pendant l’évacuation, un Paul Kupper apparaît à Saint-Romain dans la Vienne. Il reste à comparer son âge et son foyer avec ceux du frère de Marie.',['BR12','BR14','KP12','KP13','KP14','KP15','EV8']],
  ['Julie et Jacques à Saint-Avold','La dernière des cinq enfants aurait épousé Jacques Albrecht à Saint-Avold le 4 août 1937. Jacobs indique pour Jacques un baptême à Guerting le 7 juillet 1895 et un décès à Saint-Avold le 9 mai 1968. L’Insee confirme la date et la commune de naissance de Julie ainsi que son décès à Saint-Avold le 21 septembre 1989, acte n° 357. Si la filiation d’Yvette est confirmée, Julie serait sa tante maternelle.',['KP10','KP15','KP16','MH13']],
  ['Pierre, Suzanne et Marie, avant Nicolas','Selon le relevé de Merlebach repris par Édouard Jacobs, André Kupper et Suzanne Vachs perdent deux petites filles en mars 1870. Marie, âgée de huit mois, meurt le 1ᵉʳ et Suzanne, deux ans, le 27. Nicolas, futur mineur, naît en novembre de l’année suivante. Son aîné Pierre, né en avril 1863, est dit pâtre et journalier. À 43 ans, le 24 avril 1906, il aurait épousé Madeleine Becker à Merlebach. Les deux Marie Kupper, celle de 1869 et celle de 1899, appartiennent à deux générations différentes.',['KP4','KP5','KP17','KP18','KP19','KP20','BR12','BR14']],
- ['Quatre naissances chez les Vachs','Après Suzanne née en janvier 1841, le même arbre donne trois autres enfants à Nicolas Vachs et Suzanne Wirig. Élisabeth, née le 6 février 1842, ne vit qu’un jour. Catherine naît le 11 mars 1843 et Pierre le 13 décembre 1844. Leur père serait mort le 27 décembre 1844, deux semaines après la naissance de Pierre. Le dernier acte de l’année à retrouver est donc celui du décès de Nicolas.',['KP5','KP6','KP7','KP21','KP22','KP23']]
+ ['Quatre naissances chez les Vachs','Après Suzanne née en janvier 1841, le même arbre donne trois autres enfants à Nicolas Vachs et Suzanne Wirig. Élisabeth, née le 6 février 1842, ne vit qu’un jour. Catherine naît le 11 mars 1843 et Pierre le 13 décembre 1844. Leur père serait mort le 27 décembre 1844, deux semaines après la naissance de Pierre. Le dernier acte de l’année à retrouver est donc celui du décès de Nicolas.',['KP5','KP6','KP7','KP21','KP22','KP23']],
+ ['Une famille Breyer passée de la Sarre à Freyming','Voici une piste nouvelle pour les parents de Guillaume. Christian Breyer, né à Holz en Sarre le 31 octobre 1858, épouse Joséphine Sabine Truntzler à Wadgassen le 28 octobre 1885. L’arbre de Luca Breyer leur donne des enfants nés à Wadgassen de 1886 à 1888, puis à Falck en 1903 et à Freyming de 1909 à 1915. Entre 1888 et 1903, on ne sait pas où vit le couple. Guillaume naît justement dans cet intervalle, à Hamborn en 1897, avant de devenir mineur à Merlebach. Les dates et le parcours sont compatibles, rien de plus. Aucun document consulté ne nomme Guillaume dans cette famille. Sa naissance à Hamborn, son mariage n° 39 de 1920 ou son dossier de naturalisation donneraient les noms de ses parents.',['LB1','BR4','AN5','DU3']],
+ ['Mathilde, Jean, Charles, Anne, Catherine, Paul et Philippe','L’arbre de Luca Breyer attribue huit enfants à Christian et Joséphine. Un premier Jean, né en juin 1887, meurt au mois d’août. Mathilde naît en 1886 et Jean en 1888 à Wadgassen, Charles Jean le 13 juin 1903 à Falck, Anne le 27 février 1907, puis Catherine le 15 novembre 1909, Paul le 18 septembre 1911 et Philippe le 26 août 1915 à Freyming. L’arbre confond Charles Jean avec le Jean mort en 1887. L’Insee confirme les décès de Catherine à Freyming-Merlebach le 24 mai 2000, n° 164, et de Philippe à Boulay le 10 décembre 1994, n° 83. Leur mère Joséphine meurt en 1953 à Emmersweiler, le village natal de Jacques Breyer. Un lien entre les deux familles Breyer reste à chercher.',['LB1','MID1','BR18']]
  ]};
 
 dossiers.originesleydinger={
  title:'Sur les traces de Lucien Leydinger',
  subtitle:'Ses parents sont Émile Pierre Leydinger et Rose Walter. Deux fratries se dessinent autour d’eux. Le lien avec les charpentiers de Falck reste incertain.',
  ids:[6,12,13,3],side:'mother',research:true,letters:[12,17,1,2,16,10],
- paths:[['Le foyer de Lucien',[[0,'Merlebach · 1936'],[1,'Parents de Lucien']]],
+ paths:[['Le foyer de Lucien',[[0,'Merlebach · 1936'],[1,'Parents de Lucien'],[15,'Naissance d’Émile Pierre à retrouver']]],
         ['Autour de Rose Walter',[[10,'La médaille de Rose'],[11,'Sœur probable de Lucien'],[14,'La famille d’Irène'],[12,'Sœur et mère possibles de Rose'],[13,'Désaccord sur le prénom du père']]],
-        ['Les Leidinger de Falck · lien avec Émile inconnu',[[2,'Sainte-Marie-aux-Chênes · 1904'],[3,'Parents de Johann'],[4,'Parents du marié de 1904'],[5,'Parents de Pierre, né en 1848'],[6,'Parents de Pierre, né en 1819'],[9,'Parents du charpentier de Falck']]]],
+        ['Les Leidinger de Falck · lien avec Émile inconnu',[[2,'Sainte-Marie-aux-Chênes · 1904'],[3,'Parents de Johann'],[4,'Parents du marié de 1904'],[5,'Parents de Pierre, né en 1848'],[6,'Parents de Pierre, né en 1819'],[9,'Parents du charpentier de Falck'],[16,'Téterchen · de 1676 à 1792']]]],
  sections:[
  ['Lucien Armand Leydinger','L’acte de décès de 2022 identifie Lucien, mineur retraité, né le 30 août 1936 à Merlebach, son épouse Liliane Marguerite Crouvoisier et ses parents Émile Pierre Leydinger et Rose Walter. La table de Merlebach renvoie à la naissance n° 116.',['L9','LY3']],
  ['Émile Pierre Leydinger et Rose Walter','Le mariage n° 50 de Freyming est inscrit deux fois à la date du 22 août 1928. La table indique les époux, sans citer leurs parents. Pour les quatre grands-parents de Lucien, il faut le texte du mariage. Les tables des naissances de Freyming et de Merlebach de 1903 à 1912 n’ont livré aucune Rose ou Rosa Walter. Rose a pu naître ailleurs ou en dehors de ces années.',['LY1','LY2','LY18','LY19','L9']],
@@ -488,7 +490,9 @@ dossiers.originesleydinger={
  ['Irène Walter, Leydinger et Hewener','Le 1ᵉʳ juin 1926, à Merlebach, la table porte Irène Walter, n° 74. Juste dessous, les mêmes noms et date sont repris avec le n° 110 et la mention « Rec ». Une Irène Leydinger née le même jour au même endroit meurt à Forbach le 16 février 2015, n° 86. Entre ces deux dates, le 18 avril 1947 à Freyming, les entrées Irène Leydinger et Gauthier Frédéric Jean Hewener renvoient au même mariage n° 37. Gauthier et Irène meurent tous deux un 16 février, à trente et un ans d’intervalle, en 1984 et 2015. L’arbre d’Eric Thisse nomme Irène Hewener née Leydinger comme sœur de Lucien. L’index français associe aussi à Rose Walter un enfant né en 1926 et mort en 2015. L’ensemble rend cette parenté probable. Il faut vérifier dans les actes la reconnaissance et le passage du nom Walter à Leydinger.',['LY38','LY39','LY40','LY41','LY45','LY8','MH3','MH4','MH7','LY1']],
  ['Sophie Walter et la piste Bruder','Dans l’arbre d’Eric Thisse, les fiches de Sophie et de Rose se répondent. Chacune cite l’autre comme sœur et donne une mère née Bruder. La fiche de Rose lui attribue sept enfants, dont Irène. Ces notices viennent d’un seul contributeur. À Merlebach, une Sophie Walter épouse Louis Rinner le 2 juillet 1932, acte n° 33. Pour vérifier qu’il s’agit de la sœur de Rose, il faut comparer les parents des mariées. Le mariage de 1928 est la pièce à lire pour savoir si Bruder est bien le nom de la mère de Rose.',['MH4','MH5','MH3','LY2','LY42','LY43']],
  ['Émile Pierre ou Gilbert Charles Émile ?','L’arbre Thisse présente Gilbert Charles Émile Leydinger, né vers 1907 et mort en 1935, comme père d’Irène, fils d’une Mohr et frère de François Adam Leydinger. La naissance d’un Franz Adam est indexée à Roncourt en 1908. Dans le mariage de 1928 et le décès de Lucien, le prénom du mari de Rose est Émile Pierre. La table des décès de Creutzwald donne Gilbert Charles Émile le 23 mars 1935, acte n° 18. Plus de dix-sept mois séparent ce décès de la naissance de Lucien, ce qui exclut cette paternité. Il faut donc distinguer les deux hommes. La piste Mohr explique pourquoi on examine le foyer de Sainte-Marie-aux-Chênes.',['LY44','MH6','MH4','LY22','LY23','LY1','L9','LY3']],
- ['Irène, Évelyne et André Thisse','La recherche Filae avec Émile Pierre Leydinger et Rose Walter comme parents fait ressortir un seul décès, celui d’Irène, née en 1926. Une recherche par son conjoint Gauthier Hewener conduit à la même notice. L’avis de 2015 nomme sa fille Évelyne Hewener et son gendre André Thisse, ainsi qu’un frère et plusieurs sœurs sans les prénommer. Le nom Thisse est aussi celui du contributeur de l’arbre. On ne connaît pas son lien exact avec eux. Le relevé de Filae peut être celui qu’indexe MyHeritage. La copie du décès d’Irène permettrait de vérifier les noms des deux parents en toutes lettres.',['FI1','FI2','FI5','LY46','LY45','MH3','MH7']]
+ ['Irène, Évelyne et André Thisse','La recherche Filae avec Émile Pierre Leydinger et Rose Walter comme parents fait ressortir un seul décès, celui d’Irène, née en 1926. Une recherche par son conjoint Gauthier Hewener conduit à la même notice. L’avis de 2015 nomme sa fille Évelyne Hewener et son gendre André Thisse, ainsi qu’un frère et plusieurs sœurs sans les prénommer. Le nom Thisse est aussi celui du contributeur de l’arbre. On ne connaît pas son lien exact avec eux. Le relevé de Filae peut être celui qu’indexe MyHeritage. La copie du décès d’Irène permettrait de vérifier les noms des deux parents en toutes lettres.',['FI1','FI2','FI5','LY46','LY45','MH3','MH7']],
+ ['Et si Émile Pierre était inscrit sous le nom de Mohr ?','Aucun Emil Peter Leydinger n’a été trouvé dans les tables de Sainte-Marie-aux-Chênes entre 1893 et 1912. Une explication reste à tester. Jean Leydinger et Marguerite Mohr se marient le 2 janvier 1904. Un fils né avant cette date aurait pu être déclaré sous le nom de sa mère, puis légitimé par le mariage. Il se trouverait alors à la lettre M et non à la lettre L. Trois vérifications sont possibles, les pages qui suivent la lettre L dans les deux tables des naissances, une mention de légitimation dans l’acte de mariage n° 1 de 1904, et les naissances de Püttlingen, le village de Marguerite. Aucun document ne donne aujourd’hui Émile Pierre comme fils de ce couple.',['SM1','SM2','LY23','LY22','LY56','CB1']],
+ ['Avant Falck, les Leidinger de Téterchen','Deux arbres Geneanet prolongent la lignée au-delà du charpentier de Téterchen. Pierre Leidinger, né le 2 février 1750 et mort en février 1792, aurait épousé Anne Petit en 1786, puis Anne Possert en 1787. Gilbert Renard le dit fileur de laine, alors que l’acte de décès de son fils en 1871 le dit charpentier. Son père Simon Étienne, mort le 26 mars 1755, aurait épousé Marguerite Schneider le 9 février 1745. Les deux arbres ne s’accordent pas sur sa naissance, 1718 ou 1721. Chantal Bausmayer remonte ensuite à Pierre (1693-1743), marié à Élisabeth Krauser le 8 février 1718, puis à Albert Leidinger, mort en 1707, et Catherine Poppe, mariés en 1676. Ces générations n’ont pas été contrôlées dans les registres. Elles ne concernent Lucien que si Émile Pierre appartient bien à cette famille.',['CB1','GR1','LY36','LY34']]
  ]};
 
 dossiers.bonhomme={
@@ -515,14 +519,15 @@ dossiers.bonhomme={
  ['Nicolas Muller et Anne Élisabeth Mohr','Les parents d’Anne Élisabeth Muller se seraient mariés à Béning-lès-Saint-Avold le 12 février 1737. Le père est donné comme journalier ou comme meunier, né en 1717 ou 1718. Le lieu de naissance de son épouse varie entre Betting et Béning. Dans un arbre, elle serait fille de Sébastien Mohr et de Barbara Büsser. Les dates proposées donneraient environ 55 ans à Barbara à la naissance de cette enfant. La filiation demande une vérification dans les registres.',['BG2','BG4','BG9','BG10','BG11','BG12','BG30','BG31']],
  ['Le moulin de Ditschwiller','Dans l’arbre Schweikert, le métier de meunier réunit trois générations. Jean Pierre Muller, né vers 1647 à Hombourg-Haut, aurait épousé Anne Catherine Kloeckner, originaire de Rosbruck. Leur fils Barthélémy aurait épousé Anne Marie Hamann le 23 janvier 1702 à Seingbouse. Le relevé rattache Barthélémy et son fils Nicolas au moulin de Ditschwiller, à Cocheren. Les décès d’Anne Marie et de Barthélémy sont situés à Béning, en 1752 et 1765.',['BG11','BG24','BG25','BG26','BG27']],
  ['Une piste commune à Willy et à Yvette','Dans la liste familiale de Willy, Pierre Hamann, laboureur et maire de Seingbouse, et Anne Catherine Becker sont les parents de Jean Pierre Hamann. Dans la piste d’Yvette, un Pierre Hammen, également laboureur et mort en 1717 à Seingbouse, et Anne Catherine Becker sont les parents d’Anne Marie. Les deux généalogies nomment Adam Becker et Marguerite Michel pour parents d’Anne Catherine. Les années de naissance divergent. Si les baptêmes confirment qu’Anne Marie et Jean Pierre sont frère et sœur, les deux branches se rejoindraient. Les fiches restent distinctes en attendant.',['E','BG25','BG28','BG29']],
- ['Johann Mathias Wahlster et Anna Margaretha Maquiné','Pour la mère de Jean Gaspard, les relevés passent de Walster à Wahlster. L’arbre Schweikert donne comme parents Johann Mathias, né vers 1670 à Schwalbach et mort le 23 avril 1730 à Großrosseln, et Anna Margaretha, née vers 1675. Son nom apparaît sous deux formes, Maquiné et Mackiné. C’est le baptême de leur fille à Großrosseln en 1707 qui permettrait de contrôler ce couple.',['BG6','BG8','BG22','BG23']]
+ ['Johann Mathias Wahlster et Anna Margaretha Maquiné','Pour la mère de Jean Gaspard, les relevés passent de Walster à Wahlster. L’arbre Schweikert donne comme parents Johann Mathias, né vers 1670 à Schwalbach et mort le 23 avril 1730 à Großrosseln, et Anna Margaretha, née vers 1675. Son nom apparaît sous deux formes, Maquiné et Mackiné. C’est le baptême de leur fille à Großrosseln en 1707 qui permettrait de contrôler ce couple.',['BG6','BG8','BG22','BG23']],
+ ['Une verrerie avant le village','Merlebach a lui aussi commencé par le verre. Dans sa monographie de 1957, Joseph Rohr place à l’origine du village une verrerie en activité en 1530. Le lieu-dit Glasdell en garderait la trace. En 1590, il ne reste qu’une ferme appelée Glashutte, agrandie au début du siècle suivant, puis une chapelle en 1629. Ce récit éclaire le décor des familles de Merlebach. Il ne relie pas les Bonhomme de Creutzwald à cette première verrerie, plus ancienne qu’eux.',['RO1']]
  ]};
 
 dossiers.fratries={
  title:'Les frères et sœurs de Lucien et de Rose',
  subtitle:'Un mariage à Freyming, un décret qui compte six enfants et les avis publiés par quatre familles, jusqu’en 2025.',
  warning:'L’acte de décès de Lucien nomme Émile Pierre Leydinger et Rose Walter. Les deux fratries proposées par Eric Thisse restent à vérifier, personne par personne.',
- ids:[6,12,13,3,7],side:'mother',research:true,letters:[12,20,17,21,22,23,13,2],
+ ids:[6,12,13,3,7],side:'mother',research:true,letters:[24,12,20,17,21,22,23,13,2],
  paths:[
   ['Chez Émile et Rose',[[0,'Les sept enfants proposés'],[1,'Pierre Jean · 1928'],[2,'Les deux René'],[3,'Les trois noms d’épouse']]],
   ['Du côté de Rose',[[4,'Les sept Walter'],[5,'Rose et Sophie, deux mariages']]],
@@ -543,7 +548,10 @@ dossiers.fratries={
  ['Quel âge avait Gilbert Leydinger ?','L’arbre Thisse présente Gilbert Charles Émile, né vers 1907, comme le père d’Irène. À Creutzwald, son nom complet figure dans la table des décès au 23 mars 1935, n° 18, dix-sept mois avant la naissance de Lucien. À Merlebach, un Gilbert Leydinger figure le 26 août 1934 au n° 129. Un enfant de cet âge aurait eu près de sept mois en mars 1935. L’acte de décès doit permettre de choisir entre un adulte, ce nourrisson ou un autre homonyme. Le père de Lucien s’appelle Émile Pierre.',['MH6','MH12','LY44','LY3','L9','LY1']],
  ['Les enfants de Jean Leydinger et de Marguerite Mohr','L’arbre de Mickael Vogt réunit Jean, Charles Jacques, François Adam, Anne, Louis et Erick, avec un septième nom masqué. Plusieurs prénoms se retrouvent en allemand dans les tables de Sainte-Marie-aux-Chênes et de Roncourt. Le relevé de Bouly78 donne François Adam comme fils de Jean et de Marguerite Mohr et situe son mariage avec Mathilde Bossenmeyer le 25 septembre 1931 à Oberdorf-Spachbach, dans le Bas-Rhin. Rien ne permet encore de donner ces mêmes parents à Émile Pierre.',['MH12','LY20','LY21','LY22','LY23','LY25','LY55','LY56','LY58']],
  ['Jean, mineur aux yeux bleus','La fiche militaire n° 538 de la classe 1899 donne Jean Leidinger, né le 6 juin 1879 à Stiring-Wendel, mineur domicilié à Sainte-Marie-aux-Chênes. Il mesure 1,67 m, a les cheveux blonds et les yeux bleus. Ses parents sont Pierre et Marguerite Schmidt. La date de naissance et le domicile relient la fiche au Johann qui épouse Margareta Mohr en 1904. Le registre de naissance et la fiche militaire écrivent Leidinger avec un i, le marié signe avec un y.',['LY52','LY26','LY23','LY24','LY56']],
- ['Un décès déclaré par Margaretha Schmitt','Jean n’a pas encore trois ans lorsque son père Peter Leidinger, charpentier né à Falck, meurt à son domicile de Stiring-Wendel. Sa femme Margaretha née Schmitt déclare qu’il est mort à cinq heures et demie du matin le 6 avril 1882. L’acte n° 33 donne les parents du défunt, Peter Leidinger et Margaretha Gaudron. La table confirme le mois d’avril. Le relevé de Bouly78 situe ce décès un mois trop tôt, le 6 mars.',['LY53','LY54','LY57','LY26','LY27','LY29']]
+ ['Un décès déclaré par Margaretha Schmitt','Jean n’a pas encore trois ans lorsque son père Peter Leidinger, charpentier né à Falck, meurt à son domicile de Stiring-Wendel. Sa femme Margaretha née Schmitt déclare qu’il est mort à cinq heures et demie du matin le 6 avril 1882. L’acte n° 33 donne les parents du défunt, Peter Leidinger et Margaretha Gaudron. La table confirme le mois d’avril. Le relevé de Bouly78 situe ce décès un mois trop tôt, le 6 mars.',['LY53','LY54','LY57','LY26','LY27','LY29']],
+ ['Erick Leydinger, incorporé de force','Le plus jeune fils connu de Jean Leydinger et Marguerite Mohr naît le 13 juin 1915 à Sainte-Marie-aux-Chênes. L’Alsace et la Moselle sont annexées de fait en 1940. Erick est incorporé dans l’armée allemande et meurt le 8 décembre 1944 aux environs d’Aix-la-Chapelle. Il est reconnu mort pour la France et son décès est transcrit à Puttelange-aux-Lacs. L’arbre de Chantal Bausmayer et une liste établie d’après le Service historique de la Défense donnent les mêmes éléments. Si Émile Pierre était le fils de Jean et Marguerite, Erick serait un oncle de Lucien. Ce lien n’est pas démontré.',['CB3','AE1','CB1']],
+ ['Que sont devenus les enfants de Jean et Marguerite ?','Le fichier des décès de l’Insee confirme quatre personnes de l’arbre Bausmayer. Charles Jacques, né le 6 décembre 1906 à Sainte-Marie-aux-Chênes, meurt à Creutzwald le jour de ses 93 ans, acte n° 155. François Adam, né le 24 août 1908 à Roncourt, meurt à Haguenau le 9 février 1994, n° 94. Anne, née le 23 mars 1910, meurt à Saint-Avold le 20 septembre 2003, n° 316. Louis, né le 28 octobre 1911, meurt à Freyming-Merlebach le 4 mai 1989, n° 142. Charles Jacques et Louis portent les noms des mariés de Merlebach en 1931 et de Freyming en 1936. Émile Pierre n’apparaît ni dans cet arbre ni dans le fichier, qui commence en 1970. Il est donc probablement mort avant cette date.',['CB1','CB2','MID1','LY13','LY14']],
+ ['Alfred Walter, un frère possible de Rose','L’arbre Thisse cite un Alfred parmi les frères de Rose Walter, sans date. L’Insee connaît un Alfred Georges Walter né le 26 mai 1921 à Merlebach et mort le 7 décembre 2008 à Freyming-Merlebach, acte n° 361. Le prénom et la commune concordent, mais Walter est un nom courant dans le bassin houiller. Une copie intégrale de son décès donnerait les noms de ses parents. Une mère née Bruder rendrait la piste solide. Rose n’apparaît pas dans ce fichier sous son nom de naissance.',['MH11','MID1','LY66']]
  ]};
 
 dossiers.civray={
@@ -568,7 +576,7 @@ function dossierLink(key, label='', section) {
 }
 
 function dossierLinks(id) {
-  const keys=Object.keys(dossiers).filter(key=>dossiers[key].ids.includes(id)).sort((a,b)=>Number(!!dossiers[b].paths)-Number(!!dossiers[a].paths));
+  const keys=Object.keys(dossiers).filter(key=>dossiers[key].ids.includes(id));
   return keys.length ? `<div class="group"><div class="hint">Histoires et parentés</div>${keys.map(k=>dossierLink(k)).join('')}</div>` : '';
 }
 
@@ -581,33 +589,29 @@ function dossierResults(terms) {
 }
 
 let familySide='all';
-const covers={bonhomme:'metier-17',yvette:'W03-01',chantal:'reumaux',atelier:'W07-01',famille:'W01-01',memoire:'W04-01',pieper:'0-1',altenstadt:'metier-14',juvelize:'metier-15'};
-const familyOrder=['yvette','chantal','atelier','originesbreyer','originesleydinger','fratries','bonhomme','civray','famille','liliane','breyer','walter','memoire','pieper','juvelize','altenstadt','muller','crouvoisier','hubsch'];
+const covers={yvette:'W03-01',breyer:'metier-13',chantal:'reumaux',walter:'mine',liliane:'metier-14',juvelize:'metier-15',crouvoisier:'metier-8',hubsch:'metier-6',altenstadt:'metier-7',
+ pieper:'W07-05',atelier:'W07-01',muller:'metier-3',famille:'W01-01',memoire:'W04-01',originesbreyer:'metier-5',originesleydinger:'metier-4',bonhomme:'metier-17',fratries:'metier-12',civray:'lorraine'};
+const coverCredit=src=>src==='reumaux'?'Alain meier · CC BY-SA 4.0':/^(metier|mine|lorraine)/.test(src)?'Illustration IA':'Fonds familial';
+// Same treatment for every family: closest generation first, then alphabetical order.
+const nearest=d=>Math.min(...d.ids.map(id=>P[id].generation));
+const dossierOrder=()=>Object.keys(dossiers).sort((a,b)=>nearest(dossiers[a])-nearest(dossiers[b])||dossiers[a].title.localeCompare(dossiers[b].title,'fr'));
 
 function dossierGrid() {
-  const keys=[...new Set([...familyOrder,...Object.keys(dossiers)])].filter(k=>dossiers[k]);
-  const filtered=keys.filter(k=>familySide==='all'||dossiers[k].side==='both'||(dossiers[k].side||([4,5].includes(branches[dossiers[k].ids[0]])?'father':'mother'))===familySide);
-  const pictures=filtered.filter(k=>covers[k]).slice(0,3);
-  const ordered=[...pictures,...filtered.filter(k=>!pictures.includes(k))];
+  const shown=dossierOrder().filter(k=>familySide==='all'||dossiers[k].side==='both'||(dossiers[k].side||([4,5].includes(branches[dossiers[k].ids[0]])?'father':'mother'))===familySide);
   return `<section class="kin">
-    <div class="kin-head"><h2>Histoires et parentés</h2>
-      <div class="kin-choices">${[['all','Tout'],['mother','Côté Chantal'],['father','Côté Gérard']].map(([side,label])=>
-        `<button data-side="${side}" aria-pressed="${side===familySide}">${label}</button>`).join('')}</div>
+    <div class="kin-head"><p>Les frères et sœurs, les oncles et les tantes ont aussi leur histoire. Chaque récit renvoie aux sources et signale les parentés à vérifier.</p>
+      <div class="seg">${[['all','Tout'],['mother','Côté Chantal'],['father','Côté Gérard']].map(([side,label])=>
+        `<button data-side="${side}" class="${side===familySide?'active':''}" aria-pressed="${side===familySide}">${label}</button>`).join('')}</div>
     </div>
-    <p>Les frères et sœurs, les oncles et les tantes ont aussi leur histoire. Chaque récit renvoie aux sources et signale les parentés à vérifier.</p>
-    <div class="trio mt">${ordered.map(key=>{
-      const d=dossiers[key],src=pictures.includes(key)&&covers[key];
-      const credit=src==='reumaux'?'Alain meier · CC BY-SA 4.0':src&&src.startsWith('metier-')?'Illustration IA':'Fonds familial';
-      return `<button class="sheet essay" data-dossier="${key}">
-        ${src?`<span class="kin-picture">${img(src,'','loading="lazy"')}<small>${credit}</small></span>`:''}
-        <span class="kin-text pad"><span class="eyebrow">${d.research?'Parenté à vérifier':e(short(P[d.ids[0]]))}</span>
-        <span class="kin-name">${e(d.title)}</span><span class="kin-desc">${e(d.subtitle)}</span>
-        <span class="under mt">Lire le dossier ${ic('arrow')}</span></span></button>`}).join('')}</div></section>`;
+    <div class="trio mt">${shown.map(key=>{
+      const d=dossiers[key],src=covers[key]||'lorraine';
+      return `<button class="tile" data-dossier="${key}">${img(src,'','loading="lazy"')}
+        <span class="cap"><b>${e(d.title)}</b><span>${e(d.subtitle)}</span><small>${d.research?'Parenté à vérifier · ':''}${coverCredit(src)}</small></span></button>`}).join('')}</div></section>`;
 }
 
 // Raccourcis vers les images consultables chez leurs dépositaires.
 const illustrations={
-  MH11:'Les Walter dans l’arbre Thisse',LY49:'La table de Freyming', LY51:'Lire l’avis de Robert',LY52:'Lire la fiche militaire',LY53:'Voir la déclaration de Margaretha',LY6:'Lire l’avis d’Herbert',LY4:'Lire l’avis de Patrick',
+  MH11:'Les Walter dans l’arbre Thisse',LY49:'La table de Freyming',SM1:'Chercher Mohr de 1893 à 1902',SM2:'Chercher Mohr à partir de 1903',AE1:'La liste des incorporés de force', LY51:'Lire l’avis de Robert',LY52:'Lire la fiche militaire',LY53:'Voir la déclaration de Margaretha',LY6:'Lire l’avis d’Herbert',LY4:'Lire l’avis de Patrick',
   EV19:'Les trois photographies de 1946',EV9:'Les Leidinger dans la Vienne',EV8:'Les dossiers Kupper',EV10:'Les deux Pieper',EV7:'Les foyers Breyer',
   SIE2:'Naissance de Nicolas en 1839',SIE3:'Mariage de Georges et Catherine en 1837',
   AN5:'Décret de Guillaume et Juliette',AN6:'Décret de Marie',LY46:'Lire l’avis de 2015',JO3:'Voir Rose dans le Journal officiel',LY44:'Contrôler le décès de 1935',MH8:'Index au nom de Guillaume',MH9:'Index au nom de Marie',LY38:'Voir Irène dans la table', MH1:'Rechercher la notice d’Yvette', MH2:'Lire l’extrait du Journal officiel', CH25:'Lire l’acte d’Alphonse', CH26:'Voir la première Élisabeth', BR20:'Voir le mariage dans la marge', BR25:'Voir les signatures de 1884', KP1:'Lire l’acte du 6 août 1872',
@@ -644,7 +648,8 @@ const passagesDirects={
   refugies:['civray',4], ruecivray:['civray',8],
   decrets:['originesbreyer',18], juliette:['originesbreyer',19], hamborn:['originesbreyer',20],
   rose:['originesleydinger',10], irene:['originesleydinger',11], sophie:['originesleydinger',12],
-  hewener:['originesleydinger',14]
+  hewener:['originesleydinger',14], emilepierre:['originesleydinger',15], teterchen:['originesleydinger',16],
+  erick:['fratries',14], alfred:['fratries',16], truntzler:['originesbreyer',27], glasdell:['bonhomme',12]
 };
 function passageLink(key,i){
   const found=Object.entries(passagesDirects).find(([,v])=>v[0]===key&&v[1]===i);
@@ -667,7 +672,8 @@ function dossier(key,section) {
     breyer:['originesbreyer','yvette','atelier'],walter:['originesleydinger','chantal','civray'],
     civray:['originesbreyer','originesleydinger'],yvette:['originesbreyer','famille','atelier'],atelier:['famille','memoire','pieper'],famille:['yvette','atelier','chantal'],memoire:['atelier','pieper','yvette'],chantal:['walter','liliane','famille'],pieper:['muller','memoire','atelier']};
   const related=neighbours[key]||Object.keys(dossiers).filter(k=>k!==key&&dossiers[k].ids.some(i=>d.ids.includes(i))).slice(0,3);
-  modal(e(d.title),`<p class="sm">${e(d.subtitle)}</p>
+  modal(e(d.title),`<figure class="banner">${img(covers[key]||'lorraine','')}<figcaption>${coverCredit(covers[key]||'lorraine')}</figcaption></figure>
+   <div class="reader"><div class="aside">
     ${d.research?`<p class="alert mt">${e(d.warning||'Parentés à vérifier. Les rapprochements proposés restent distincts des liens établis.')}</p>`:''}
     ${!d.research&&d.ids.some(id=>P[id].hyp)?'<p class="alert mt">Les actes documentent ces familles. Leur rattachement à Liliane Crouvoisier reste à confirmer.</p>':''}
     ${['originesleydinger','chantal','walter'].includes(key)?dossierLink('fratries','Les deux fratries et leurs descendants'):''}
@@ -675,8 +681,10 @@ function dossier(key,section) {
     ${key==='originesbreyer'?dossierLink('bonhomme','Continuer jusqu’aux verriers vers 1590'):''}
     ${key==='bonhomme'?'<button class="btn mt" data-branch="183">Voir l’arbre des Bonhomme</button>':''}
     ${lineageGuide(d)}
-    <details class="contents mt"><summary>Dans ce dossier · ${d.sections.length} passages</summary>
+    <details class="contents mt" ${small()?'':'open'}><summary>Dans ce dossier · ${d.sections.length} passages</summary>
       ${d.sections.map(([t],i)=>`<button data-jump="${i}">${e(t)} ${ic('down')}</button>`).join('')}</details>
+    </div><article>
+    <p class="lead">${e(d.subtitle)}</p>
     ${body}
     ${key==='chantal'||key==='walter'?'<button class="btn mt" data-act="story">Le sauvetage de Lucien</button>':''}
     ${related.length?'<h3>Dans la même famille</h3>'+related.map(k=>dossierLink(k)).join(''):''}
@@ -684,14 +692,14 @@ function dossier(key,section) {
     ${d.letters.length?'<h3>Retrouver les actes</h3>':''}
     ${d.letters.map(i=>`<button class="member" data-letter="${i}">${ic('file')}${e(requests.find(r=>r[0]===i)[2])}${ic('next')}</button>`).join('')}
     <div class="line mt"><button class="pill" data-act="dossiers">Tous les dossiers</button>
-    <a class="under" href="#${key}">Lien direct ${ic('external')}</a></div>`,'story');
+    <a class="under" href="#${key}">Lien direct ${ic('external')}</a></div></article></div>`,'story');
   if(section!==undefined)jumpToPassage(section);
 }
 
 function jumpToPassage(i){
  const el=$('#passage-'+i);
  if(!el)return;
- A.querySelector('.contents').open=false;
+ if(small())A.querySelector('.contents').open=false;
  const top=A.querySelector('.mhead').offsetHeight;
  A.scrollTop+=el.getBoundingClientRect().top-A.getBoundingClientRect().top-top;
  const title=el.querySelector('h3');

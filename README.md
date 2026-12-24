@@ -4,7 +4,10 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 ## Les familles
 
-Les deux raccourcis au-dessus de l’éventail ouvrent les recherches sur [Yvette Breyer](https://racines.pieper.fr/#originesbreyer) et [Lucien Leydinger](https://racines.pieper.fr/#originesleydinger). Chaque génération renvoie aux sources consultées. Les familles dont le lien reste incertain sont étudiées séparément. Voir aussi les [dossiers des évacués de Merlebach en 1939](https://racines.pieper.fr/#civray).
+Chaque génération renvoie aux sources consultées. Les familles dont le lien reste incertain sont étudiées séparément. Aucune branche n’est mise en avant sur le site. Voici les liens directs vers les dossiers et leurs passages.
+
+- [Origines d’Yvette](https://racines.pieper.fr/#originesbreyer) · [Origines de Lucien](https://racines.pieper.fr/#originesleydinger) · [Les évacués de Merlebach en 1939](https://racines.pieper.fr/#civray)
+- [Une famille Breyer de la Sarre à Freyming](https://racines.pieper.fr/#truntzler) · [Émile Pierre et le nom Mohr](https://racines.pieper.fr/#emilepierre) · [Les Leidinger de Téterchen](https://racines.pieper.fr/#teterchen) · [Erick Leydinger](https://racines.pieper.fr/#erick) · [Alfred Walter](https://racines.pieper.fr/#alfred) · [La verrerie de Merlebach](https://racines.pieper.fr/#glasdell)
 
 - [L’arbre d’Yvette, générations 1 à 7](https://racines.pieper.fr/#arbreyvette) · [Générations 6 à 11](https://racines.pieper.fr/#arbrebonhomme) · [Les décrets de 1927](https://racines.pieper.fr/#decrets) · [Juliette Breyer](https://racines.pieper.fr/#juliette) · [La naissance de Guillaume à Hamborn](https://racines.pieper.fr/#hamborn)
 - [Les fratries de Lucien et de Rose](https://racines.pieper.fr/#fratries) · [Pierre Jean](https://racines.pieper.fr/#pierrejean) · [Les deux René](https://racines.pieper.fr/#rene) · [Les sept Walter](https://racines.pieper.fr/#fratrierose)
@@ -41,11 +44,11 @@ Le nom du Worker est défini dans `cloudflare.config.ts`. GitHub Actions utilise
 - https://racines.pieper.fr
 - https://racines.nicolaspieper.com
 
-Le fichier `data.js` réunit les ascendants, sources, positions géographiques et courriers. Les liens parentaux réels se lisent dans `father` et `mother`, car certaines personnes ont plusieurs chemins dans l’arbre. Les histoires des familles et les liens vers les actes se trouvent dans `branches.js`. Les proches, scènes et légendes de photos se trouvent dans `pages.js`. Les fichiers `fan.js` et `threeview.js` assurent le dessin, les interactions sont dans `events.js`. Les licences des polices et de Three.js sont dans `assets`.
+Le fichier `data.js` réunit les ascendants, sources, positions géographiques et courriers. Les liens parentaux réels se lisent dans `father` et `mother`, car certaines personnes ont plusieurs chemins dans l’arbre. Les histoires des familles et les liens vers les actes se trouvent dans `branches.js`. Les proches, scènes et légendes de photos se trouvent dans `pages.js`. Les fichiers `fan.js` et `threeview.js` assurent le dessin, les interactions sont dans `events.js`. L’éventail s’ouvre vers le bas, de Nicolas au niveau du sol jusqu’aux générations les plus anciennes. `images.js` associe chaque image à une version légère rangée dans `assets/v` et choisit la bannière de chaque page. Les numérisations d’origine restent dans `assets` et s’affichent à l’agrandissement ou au téléchargement. Les licences des polices et de Three.js sont dans `assets`.
 
 ## Exports et sauvegarde
 
-- [Index des 448 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 458 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 672 personnes, dont 571 fiches dans l’ascendance et 101 proches, réparties sur 323 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)

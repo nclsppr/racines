@@ -1,31 +1,46 @@
-let zoom=1,offX=0,offY=0,turn=0,tilt=0,active3=null;
+let zoom=1,offX=0,offY=0,turn=0,tilt=0,active3=null,fanKey='';
 const fan=$('#fan'),space=$('#space'),stage=$('#stage'),tip=$('#tip'),rad=Math.PI/180;
-const pos=(a,r)=>[-Math.cos(a*rad)*r,-Math.sin(a*rad)*r].map(v=>+v.toFixed(3)),arc=(a,b,r)=>`M${pos(a,r)} A${r} ${r} 0 0 1 ${pos(b,r)}`;
-const ann=(a,b,r,R)=>arc(a,b,R)+(r?`L${pos(b,r)} A${r} ${r} 0 0 0 ${pos(a,r)}Z`:'L0 0Z');
-const tones={1:['#183932'],2:['#214c41'],3:['#874638'],4:['#2d6858','#3d7966','#548a73','#699d85','#7ba691'],5:['#a67435','#b78341','#bc904e'],6:['#39657b','#4a768c','#618ba1'],7:['#b4553a','#bb6043','#c16c50','#c67659','#c97c61']};
+// The fan opens downwards: Nicolas at ground level, each generation one step deeper.
+const pos=(a,r)=>[-Math.cos(a*rad)*r,Math.sin(a*rad)*r].map(v=>+v.toFixed(3)),arc=(a,b,r)=>`M${pos(a,r)} A${r} ${r} 0 0 0 ${pos(b,r)}`;
+const ann=(a,b,r,R)=>arc(a,b,R)+(r?`L${pos(b,r)} A${r} ${r} 0 0 1 ${pos(a,r)}Z`:'L0 0Z');
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const mix=(hex,t)=>rgb(hex).map((v,i)=>Math.round(v*(1-t)+[10,23,36][i]*t));
+// Colours sink into the ground as the generations go back in time.
+const strata=(hex,i)=>mix(hex,[0,.06,.12,.3,.43,.54,.63,.7][Math.min(7,i)]);
+const inkOn=c=>c[0]*.299+c[1]*.587+c[2]*.114>118?'#081420':'#f2f6fa';
+function medianYear(ids){
+ const years=ids.filter(Boolean).map(id=>+yr(P[id].born)).filter(Boolean).sort((a,b)=>a-b);
+ return years.length?years[years.length>>1]:'';
+}
 function drawFan(){
- let rings=depth-1,r0=rings<4?123:85,step=(512-r0)/rings,slots=[[root]],code='',deco='';
+ let rings=depth-1,r0=rings<4?123:85,step=(512-r0)/rings,slots=[[root]],code='',deco='',phone=stage.clientWidth<620;
  for(let i=1;i<=rings;i++)slots[i]=slots[i-1].flatMap(n=>n?[P[n].father,P[n].mother].map(k=>allowed(k)?k:null):[null,null]);
  for(let i=0;i<depth;i++){
  let ids=slots[i],w=180/ids.length,r=i===0?0:r0+step*(i-1),R=i===0?r0:r+step;
+ code+=`<g class="ring" style="--i:${i}">`;
  ids.forEach((id,j)=>{
- let a=j*w,b=a+w,m=(a+b)/2,d=ann(a,b,r,R),missing=!id,par=i?slots[i-1][j>>1]:0,p=P[id],br=branches[id],colors=tones[br],fill=missing?(par?'#e7e5d9':i%2?'#eeede5':'#f1f0e9'):colors[Math.min(colors.length-1,Math.max(0,i-2))],label='',s=id===selected&&i>0,click=missing?par?id||'gap':'':id;
- if(!i){let main=short(p).split(' ');label=`<text y="${-r0*.43}" fill="#fffbed" font-family="NR" font-size="${Math.min(31,r0*2.35/Math.max(7,main[0].length))}">${e(main[0])}</text><text y="${-r0*.13}" fill="#fffbed" font-size="${Math.min(18,r0*2/Math.max(6,main[1]?.length||1))}">${e(main.slice(1).join(' '))}</text>`}
+ let a=j*w,b=a+w,m=(a+b)/2,d=ann(a,b,r,R),missing=!id,par=i?slots[i-1][j>>1]:0,p=P[id],tone=missing?null:strata(color[branches[id]],i),fill=missing?(par?'#132638':'#0d1c2b'):`rgb(${tone})`,ink=tone?inkOn(tone):'',label='',s=id===selected&&i>0,click=missing?par?id||'gap':'':id;
+ if(!i){let main=short(p).split(' ');label=`<g fill="#081420"><text y="${r0*.42}" class="big" font-size="${Math.min(36,r0*2.7/Math.max(7,main[0].length))}">${e(main[0])}</text><text y="${r0*.66}" font-size="${Math.min(18,r0*2/Math.max(6,main[1]?.length||1))}" font-weight="500">${e(main.slice(1).join(' '))}</text></g>`}
  else if(!missing&&i<=6){
- let nm=short(p).split(' '),wide=i<=2,rows=i===6?[nm.at(-1)]:nm.length>=2?[nm[0],nm.slice(1).join(' ')]:nm,angle=wide?m-90:(m>90?m-180:m),l=wide?Math.min(r*w*rad*.82,R*1.1):step*.9;
- let size=Math.min(wide?step*.285:step*.25,depth<=4?(i===1?34:i===2?32:29):i===1?27:i===2?24:i===3?19:i===4?17:i===5?15:12,l*1.96/Math.max(...rows.map(n=>n.length),1));
- if(size>=7)label=`<g transform="translate(${pos(m,(R+r)/2)})rotate(${angle})" fill="white" font-size="${size}" font-weight="500">${rows.map((n,k)=>`<text y="${size*(.32+1.12*(k-(rows.length-1)/2))}">${e(n)}</text>`).join('')}</g>`;
- }else if(missing&&par&&i<=5)label=`<g transform="translate(${pos(m,(r+R)/2)})" stroke="#938e7d" stroke-width="2" fill="none"><circle r="13"/><path d="M-6 0H6M0 -6V6"/></g>`;
- code+=`<g ${click?`class="sector" role="button" tabindex="0" ${missing?`data-gap="${par}" data-sex="${j%2}"`:`data-id="${id}"`} aria-label="${missing?'Parent à identifier de '+e(nameOf(P[par])):e(nameOf(p)+' '+dates(p))}"`:''}><path d="${d}" fill="${fill}" stroke="#fffef9" stroke-width="${i>6?1:2.6}"/>${p&&uncertain(p)?`<path d="${d}" fill="url(#hatch)" pointer-events="none"/>`:''}${label}</g>`;
- if(s)deco+=`<path pointer-events="none" d="${d}" fill="none" stroke="#ffca63" stroke-width="5"/>`;
- })}
+ let nm=short(p).split(' '),wide=i<=2,rows=i===6?[nm.at(-1)]:nm.length>=2?[nm[0],nm.slice(1).join(' ')]:nm,angle=wide?90-m:(m>90?180-m:-m),l=wide?Math.min(r*w*rad*.82,R*1.1):step*.9;
+ let size=Math.min(wide?step*.32:step*.28,depth<=4?(i===1?38:i===2?35:32):i===1?30:i===2?27:i===3?21:i===4?19:i===5?16:13,l*2.3/Math.max(...rows.map(n=>n.length),1));
+ if(size>=7)label=`<g class="big" transform="translate(${pos(m,(R+r)/2)})rotate(${angle})" fill="${ink}" font-size="${size}">${rows.map((n,k)=>`<text y="${size*(.34+1.04*(k-(rows.length-1)/2))}">${e(n)}</text>`).join('')}</g>`;
+ }else if(missing&&par&&i<=5)label=`<g transform="translate(${pos(m,(r+R)/2)})" stroke="#7f97ab" stroke-width="1.6" fill="none"><path d="M-6 0H6M0 -6V6"/></g>`;
+ code+=`<g ${click?`class="sector" role="button" tabindex="0" ${missing?`data-gap="${par}" data-sex="${j%2}"`:`data-id="${id}"`} aria-label="${missing?'Parent à identifier de '+e(nameOf(P[par])):e(nameOf(p)+' '+dates(p))}"`:''}><path d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="${i>6?.8:2}"/>${p&&uncertain(p)?`<path d="${d}" fill="url(#hatch)" pointer-events="none"/>`:''}${label}</g>`;
+ if(s)deco+=`<path pointer-events="none" d="${d}" fill="none" stroke="#fff3d6" stroke-width="4"/>`;
+ });
+ code+='</g>';
+ // Median birth year of each ring, written along the ground line.
+ if(i){const y=medianYear(ids),x=r+step/2;if(y&&(!phone||rings<6))deco+=`<text class="rule" x="${x}" y="-12" font-size="${phone?27:16}">${y}</text>`+(phone?'':`<text class="rule soft" x="${-x}" y="-12" font-size="16">G${P[root].generation+i}</text>`)}
+ }
  let count=depth>=3?4:2;
  for(let j=0;j<count;j++){
- let n=slots[count===4?2:1][j],a=180/count*j,b=a+180/count,col=color[branches[n]]||'#9b8e75';
+ let n=slots[count===4?2:1][j],a=180/count*j,b=a+180/count,col=color[branches[n]]||'#6d8296';
  let title=n?caps(P[n].surname)||P[n].given:'';
- deco+=`<path id="arc${j}" d="${arc(a+1,b-1,535)}" fill="none"/><path d="${arc(a+.6,b-.6,521)}" fill="none" stroke="${col}" stroke-width="1.5"/><circle cx="${pos(a+.6,521)[0]}" cy="${pos(a+.6,521)[1]}" r="3" fill="${col}"/><text fill="${col}" font-size="17" font-weight="600" letter-spacing="3.6"><textPath href="#arc${j}" startOffset="50%">${e(title.toUpperCase())}</textPath></text>`
+ deco+=`<path id="arc${j}" d="${arc(a+1,b-1,547)}" fill="none"/><path d="${arc(a+.8,b-.8,521)}" fill="none" stroke="${col}" stroke-width="2"/><text class="big" fill="${col}" font-size="${phone?30:23}"><textPath href="#arc${j}" startOffset="50%">${e(title)}</textPath></text>`
  }
- fan.innerHTML=`<svg viewBox="-572 -577 1144 619" text-anchor="middle" aria-label="Éventail de ${e(nameOf(P[root]))}" role="group"><defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V10" stroke="white" opacity=".19" stroke-width="4"/></pattern></defs><g id="drawing">${code+deco}</g></svg>`;
+ const key=[root,depth,pistes].join(),fresh=key!==fanKey&&!document.hidden;fanKey=key;
+ fan.innerHTML=`<svg viewBox="-572 -46 1144 616" text-anchor="middle" aria-label="Éventail de ${e(nameOf(P[root]))}" role="group"><defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V9" stroke="#0a1724" opacity=".34" stroke-width="3"/></pattern></defs><g id="drawing" class="${fresh?'reveal':''}">${code}<path d="M-560 0H560" stroke="#f0b84a" stroke-width="1.5" pointer-events="none"/>${deco}</g></svg>`;
 }
 function renderTree(){
  $('#mode0').className=mode?'':'active';$('#mode1').className=mode?'active':'';
@@ -40,8 +55,8 @@ function renderTree(){
 function move(){
  $('#ratio').textContent=Math.round(zoom*100)+' %';
  if(mode){active3?.paint();return}
- let sf=Math.min(fan.clientWidth/1144,fan.clientHeight/619)||1;
- $('#drawing')?.setAttribute('transform',`translate(${offX/sf},${offY/sf+(zoom-1)*250})scale(${zoom})`)
+ let sf=Math.min(fan.clientWidth/1144,fan.clientHeight/616)||1;
+ $('#drawing')?.setAttribute('transform',`translate(${offX/sf},${offY/sf-(zoom-1)*262})scale(${zoom})`)
 }
 function fit(paint=true){zoom=1;offX=offY=turn=tilt=0;if(paint)move()}
 function scaleBy(f,x=0,y=0){let prior=zoom;zoom=Math.min(9,Math.max(1,zoom*f));let k=zoom/prior;offX=offX*k+x*(1-k);offY=offY*k+y*(1-k);limit();move()}
