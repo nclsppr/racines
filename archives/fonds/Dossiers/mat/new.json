@@ -1,0 +1,2216 @@
+{
+  "14": {
+    "given": "Joseph Jean-Baptiste",
+    "surname": "CROUVOISIER",
+    "birth": "3 NOV 1896",
+    "bp": "Juvelize",
+    "death": "8 JAN 1981",
+    "dp": "Freyming-Merlebach",
+    "note": "Le registre matricule indexé à Sarrebourg le donne fils de Jean Baptiste Crouvoisier et Félicie Robert. Décès n° 10 à Freyming-Merlebach.",
+    "sources": [
+      "L6",
+      "L7",
+      "L3",
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "28": {
+    "given": "Jean-Baptiste",
+    "surname": "CROUVOISIER",
+    "birth": "29 SEP 1865",
+    "bp": "Donnelay",
+    "death": "31 MAY 1949",
+    "dp": "Mulcey",
+    "note": "",
+    "sources": [
+      "L7",
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "29": {
+    "given": "Marie-Félicie",
+    "surname": "ROBERT",
+    "birth": "9 NOV 1871",
+    "bp": "Juvelize",
+    "death": "14 APR 1944",
+    "dp": "Noueilles (Haute-Garonne)",
+    "note": "",
+    "sources": [
+      "L7",
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "56": {
+    "given": "François Germain Joseph",
+    "surname": "CROUVOISIER",
+    "birth": "20 MAY 1830",
+    "bp": "Donnelay",
+    "death": "23 APR 1911",
+    "dp": "Donnelay",
+    "note": "La date de naissance de 1830 est donnée par Strauss et Guerquin. Jetienne propose 1832 ou 1833. Mariage à Bourdonnay ou Donnelay selon les arbres.",
+    "sources": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "57": {
+    "given": "Marguerite Victoire",
+    "surname": "POSTE",
+    "birth": "11 MAY 1831",
+    "bp": "Gélucourt",
+    "death": "15 FEB 1916",
+    "dp": "Donnelay",
+    "note": "Jetienne propose 1832. Strauss et Guerquin donnent le 11 mai 1831.",
+    "sources": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "58": {
+    "given": "Alphonse",
+    "surname": "ROBERT",
+    "birth": "16 AUG 1836",
+    "bp": "Juvelize",
+    "death": "",
+    "dp": "",
+    "note": "Meunier.",
+    "sources": [
+      "C1",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "59": {
+    "given": "Marie Sophie",
+    "surname": "GUEPRATTE",
+    "birth": "13 MAY 1838",
+    "bp": "Vaucourt (Meurthe-et-Moselle)",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "112": {
+    "given": "Germain",
+    "surname": "CROUVOISIER",
+    "birth": "14 FEB 1800",
+    "bp": "Juvelize",
+    "death": "8 FEB 1879",
+    "dp": "Donnelay",
+    "note": "Pâtre, manœuvre, cultivateur.",
+    "sources": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "113": {
+    "given": "Marguerite",
+    "surname": "MERCY",
+    "birth": "7 MAY 1802",
+    "bp": "Donnelay",
+    "death": "25 NOV 1868",
+    "dp": "Donnelay",
+    "note": "",
+    "sources": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "114": {
+    "given": "Joseph",
+    "surname": "POSTE",
+    "birth": "17 MAR 1794",
+    "bp": "Bourdonnay",
+    "death": "13 FEB 1842",
+    "dp": "Gélucourt",
+    "note": "",
+    "sources": [
+      "C1",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "115": {
+    "given": "Catherine",
+    "surname": "GIRARD-ROUSSELOT",
+    "birth": "JUL 1798",
+    "bp": "Viller",
+    "death": "21 JAN 1858",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "116": {
+    "given": "Joseph",
+    "surname": "ROBERT",
+    "birth": "7 JAN 1805",
+    "bp": "Juvelize, 57353",
+    "death": "",
+    "dp": "",
+    "note": "Manœuvre, garçon domestique, journalier.",
+    "sources": [
+      "C3",
+      "C1"
+    ],
+    "hyp": true
+  },
+  "117": {
+    "given": "Luce",
+    "surname": "HUMBERT",
+    "birth": "27 SEP 1810",
+    "bp": "Juvelize, 57353",
+    "death": "17 MAR 1887",
+    "dp": "Juvelize, 57353",
+    "note": "Journalière.",
+    "sources": [
+      "C3",
+      "C1"
+    ],
+    "hyp": true
+  },
+  "118": {
+    "given": "Jean Baptiste",
+    "surname": "GUÉPRATTE",
+    "birth": "29 OCT 1804",
+    "bp": "Bathelémont-lès-Bauzemont, 54050, Meurthe-et-Moselle, France",
+    "death": "7 JAN 1858",
+    "dp": "Vaucourt, 54551, Meurthe-et-Moselle, France",
+    "note": "Vigneron, manœuvre, journalier.",
+    "sources": [
+      "C3",
+      "C1"
+    ],
+    "hyp": true
+  },
+  "119": {
+    "given": "Marguerite",
+    "surname": "BOILEAU",
+    "birth": "30 DEC 1813",
+    "bp": "Moncourt, 57473",
+    "death": "27 MAY 1860",
+    "dp": "Vaucourt, 54551, Meurthe-et-Moselle, France",
+    "note": "Domestique.",
+    "sources": [
+      "C3",
+      "C1"
+    ],
+    "hyp": true
+  },
+  "224": {
+    "given": "Jean-Nicolas",
+    "surname": "CROUVOISIER",
+    "birth": "27 JUN 1765",
+    "bp": "Réchicourt-le-Château",
+    "death": "13 MAR 1845",
+    "dp": "Juvelize",
+    "note": "",
+    "sources": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "225": {
+    "given": "Elisabeth",
+    "surname": "FRICHE",
+    "birth": "2 APR 1767",
+    "bp": "Juvrecourt (Meurthe-et-Moselle)",
+    "death": "28 MAR 1831",
+    "dp": "Juvrecourt (Meurthe-et-Moselle)",
+    "note": "",
+    "sources": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "226": {
+    "given": "François",
+    "surname": "MERCY",
+    "birth": "15 SEP 1777",
+    "bp": "Donnelay",
+    "death": "11 JUL 1833",
+    "dp": "Donnelay",
+    "note": "Manœuvre.",
+    "sources": [
+      "C1",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "227": {
+    "given": "Marie",
+    "surname": "CAPS",
+    "birth": "1770",
+    "bp": "Juvelize",
+    "death": "26 NOV 1838",
+    "dp": "Donnelay",
+    "note": "",
+    "sources": [
+      "C1",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "228": {
+    "given": "Eustace",
+    "surname": "POSTE",
+    "birth": "",
+    "bp": "Vergaville",
+    "death": "14 JAN 1810",
+    "dp": "Lindre-Haute",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "229": {
+    "given": "Marie",
+    "surname": "VARY",
+    "birth": "",
+    "bp": "",
+    "death": "6 MAR 1809",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "231": {
+    "given": "Marguerite",
+    "surname": "GIRARD",
+    "birth": "18 NOV 1774",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "Le père de Catherine Girard-Rousselot n’est pas indiqué dans le tableau de Strauss.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "448": {
+    "given": "Joseph",
+    "surname": "CROISIER",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "449": {
+    "given": "Marguerite",
+    "surname": "ADAM",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "450": {
+    "given": "Joseph",
+    "surname": "FRICHE",
+    "birth": "4 JAN 1725",
+    "bp": "Guéblange les Dieuze",
+    "death": "",
+    "dp": "",
+    "note": "Lieu de naissance à vérifier. Jetienne donne Conthil et Strauss Guéblange-lès-Dieuze.",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "451": {
+    "given": "Elisabeth",
+    "surname": "BARBELIN",
+    "birth": "1736",
+    "bp": "Juvrecourt, Meurthe-et-Moselle, France",
+    "death": "13 MAR 1778",
+    "dp": "Juvrecourt (Meurthe-et-Moselle)",
+    "note": "",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "452": {
+    "given": "François",
+    "surname": "MERCY",
+    "birth": "29 NOV 1744",
+    "bp": "Xures (Meurthe-et-Moselle)",
+    "death": "5 FEB 1792",
+    "dp": "Donnelay",
+    "note": "Manœuvre.",
+    "sources": [
+      "C1",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "453": {
+    "given": "Françoise",
+    "surname": "PIDOLOT",
+    "birth": "16 MAR 1748",
+    "bp": "Donnelay",
+    "death": "16 FEB 1815",
+    "dp": "Donnelay",
+    "note": "",
+    "sources": [
+      "C1",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "454": {
+    "given": "Christophe",
+    "surname": "CAPS",
+    "birth": "6 SEP 1740",
+    "bp": "Juvelize",
+    "death": "15 MAR 1828",
+    "dp": "Juvelize",
+    "note": "Guerquin propose Bisping pour la naissance et le 14 mars 1828 pour le décès. Les deux actes restent à vérifier.",
+    "sources": [
+      "C1",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "455": {
+    "given": "Catherine",
+    "surname": "FLORENTIN",
+    "birth": "11 MAR 1742",
+    "bp": "Château-Salins, 57132",
+    "death": "15 JUL 1795",
+    "dp": "Juvelize, 57353",
+    "note": "Pour ce couple, les tableaux de Strauss et Guerquin divergent dans le détail des dates. Contrôler les actes.",
+    "sources": [
+      "C1",
+      "C3"
+    ],
+    "hyp": true
+  },
+  "456": {
+    "given": "Jean-Claude",
+    "surname": "POSTE",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "457": {
+    "given": "Marie-Anne",
+    "surname": "GENIN",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "458": {
+    "given": "Jean-Pierre",
+    "surname": "VARY",
+    "birth": "",
+    "bp": "",
+    "death": "BEF 1794",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "459": {
+    "given": "Catherine",
+    "surname": "CUNY",
+    "birth": "",
+    "bp": "",
+    "death": "BEF 1794",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "462": {
+    "given": "Nicolas",
+    "surname": "GIRARD",
+    "birth": "24 NOV 1738",
+    "bp": "Moncourt",
+    "death": "8 APR 1809",
+    "dp": "Bourdonnay",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "463": {
+    "given": "Marguerite",
+    "surname": "CAQUELET",
+    "birth": "1732",
+    "bp": "",
+    "death": "11 DEC 1783",
+    "dp": "Bourdonnay",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "900": {
+    "given": "André",
+    "surname": "FRICHE",
+    "birth": "7 JAN 1696",
+    "bp": "Burlioncourt",
+    "death": "BEF 1754",
+    "dp": "",
+    "note": "laboureur et maire.",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "901": {
+    "given": "Marguerite",
+    "surname": "NIQUEL",
+    "birth": "ABT 1700",
+    "bp": "",
+    "death": "AFT 1745",
+    "dp": "",
+    "note": "Jetienne propose les variantes Nikel et Miquel.",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "902": {
+    "given": "Jacques",
+    "surname": "BARBELIN",
+    "birth": "22 SEP 1697",
+    "bp": "Juvrecourt (Meurthe-et-Moselle)",
+    "death": "23 MAY 1752",
+    "dp": "Mulcey",
+    "note": "Hôtelier.",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "903": {
+    "given": "Catherine",
+    "surname": "MALDINE",
+    "birth": "6 OCT 1699",
+    "bp": "Mulcey",
+    "death": "25 JAN 1758",
+    "dp": "Juvrecourt (Meurthe-et-Moselle)",
+    "note": "",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "904": {
+    "given": "Léonard",
+    "surname": "MERCY",
+    "birth": "1705",
+    "bp": "",
+    "death": "9 FEB 1751",
+    "dp": "Xures (Meurthe-et-Moselle)",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "905": {
+    "given": "Barbe",
+    "surname": "BONTOUX",
+    "birth": "BET 1707 AND 1708",
+    "bp": "Languimberg",
+    "death": "21 FEB 1778",
+    "dp": "Xures (Meurthe-et-Moselle)",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "906": {
+    "given": "Humbert",
+    "surname": "PIDOLOT",
+    "birth": "10 SEP 1706",
+    "bp": "Donnelay",
+    "death": "12 SEP 1761",
+    "dp": "Donnelay",
+    "note": "Manœuvre, pâtre.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "907": {
+    "given": "Elisabeth",
+    "surname": "CHRISTOPHE",
+    "birth": "7 APR 1717",
+    "bp": "Donnelay",
+    "death": "29 AUG 1788",
+    "dp": "Donnelay",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "1800": {
+    "given": "Nicolas",
+    "surname": "FRICHE",
+    "birth": "",
+    "bp": "",
+    "death": "BEF 1729",
+    "dp": "",
+    "note": "La naissance vers 1678 suggérée par jetienne est incompatible avec le mariage en 1684. Date écartée.",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "1801": {
+    "given": "Odile",
+    "surname": "JEANPIERRE",
+    "birth": "",
+    "bp": "",
+    "death": "BEF 1729",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "1804": {
+    "given": "Demenge",
+    "surname": "BARBELIN",
+    "birth": "ABT 1655",
+    "bp": "",
+    "death": "BEF 1726",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "1805": {
+    "given": "Marguerite",
+    "surname": "BONNEVALE",
+    "birth": "ABT 1655",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "1806": {
+    "given": "Claude Charles",
+    "surname": "MALDINE",
+    "birth": "1654",
+    "bp": "Mulcey",
+    "death": "7 MAY 1709",
+    "dp": "Mulcey",
+    "note": "Laboureur.",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "1807": {
+    "given": "Anne",
+    "surname": "SIMONIN",
+    "birth": "1667",
+    "bp": "Mulcey",
+    "death": "10 DEC 1737",
+    "dp": "Mulcey",
+    "note": "",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "1808": {
+    "given": "Nicolas",
+    "surname": "MERCY",
+    "birth": "",
+    "bp": "",
+    "death": "31 JAN 1708",
+    "dp": "Lagarde",
+    "note": "Laboureur, manouvrier.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "1809": {
+    "given": "Antoinette",
+    "surname": "NATHER",
+    "birth": "BET 1681 AND 1682",
+    "bp": "Xures (Meurthe-et-Moselle)",
+    "death": "4 MAY 1722",
+    "dp": "Xures (Meurthe-et-Moselle)",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "1810": {
+    "given": "Jean",
+    "surname": "BONTOUT",
+    "birth": "",
+    "bp": "",
+    "death": "BEF 1716",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "1811": {
+    "given": "Marguerite",
+    "surname": "FONTAINE",
+    "birth": "1664",
+    "bp": "",
+    "death": "17 JAN 1729",
+    "dp": "Maizières les Vic",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "1812": {
+    "given": "Claude",
+    "surname": "PIDOLOT",
+    "birth": "ABT 1672",
+    "bp": "Maizières les Vic",
+    "death": "3 APR 1714",
+    "dp": "Donnelay",
+    "note": "Manœuvre.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "1813": {
+    "given": "Marie",
+    "surname": "HINZELIN",
+    "birth": "ABT 1676",
+    "bp": "Maizières les Vic",
+    "death": "1 JAN 1739",
+    "dp": "Ommeray",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "1814": {
+    "given": "Claude",
+    "surname": "CHRISTOPHE",
+    "birth": "19 AUG 1687",
+    "bp": "Donnelay",
+    "death": "24 SEP 1741",
+    "dp": "Donnelay",
+    "note": "Manœuvre.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "1815": {
+    "given": "Nicole",
+    "surname": "CORDIER",
+    "birth": "1683",
+    "bp": "",
+    "death": "3 SEP 1726",
+    "dp": "Donnelay",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3614": {
+    "given": "Nicolas",
+    "surname": "SIMONIN",
+    "birth": "1640",
+    "bp": "Mulcey",
+    "death": "14 DEC 1697",
+    "dp": "Mulcey",
+    "note": "",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "3615": {
+    "given": "Anne Madeleine",
+    "surname": "SIRETTE",
+    "birth": "BEF 1645",
+    "bp": "",
+    "death": "BEF 1695",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "3616": {
+    "given": "Adrian",
+    "surname": "MERCIER",
+    "birth": "28 MAR 1647",
+    "bp": "Dieuze",
+    "death": "",
+    "dp": "",
+    "note": "Laboureur, Maire de Xures en 1684.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3617": {
+    "given": "Catherine",
+    "surname": "CERLIER",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3618": {
+    "given": "Noël Christian",
+    "surname": "NATER",
+    "birth": "",
+    "bp": "Valais, Suisse",
+    "death": "BEF 1696",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3619": {
+    "given": "Pierrone",
+    "surname": "GEORGE",
+    "birth": "",
+    "bp": "",
+    "death": "2 JUN 1701",
+    "dp": "Bénaménil (Meurthe-et-Moselle)",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3624": {
+    "given": "Claude",
+    "surname": "PIDOLOT",
+    "birth": "",
+    "bp": "",
+    "death": "BEF 1690",
+    "dp": "",
+    "note": "Manœuvre.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3625": {
+    "given": "Anne",
+    "surname": "",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3626": {
+    "given": "Nicolas",
+    "surname": "HINZELIN",
+    "birth": "6 JUN 1645",
+    "bp": "Vic-sur-Seille",
+    "death": "3 FEB 1708",
+    "dp": "Vic-sur-Seille",
+    "note": "marchand, maitre drapier, fermier de la gabelle.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3627": {
+    "given": "Elizabeth",
+    "surname": "PERISE",
+    "birth": "26 OCT 1643",
+    "bp": "Vic-sur-Seille",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3628": {
+    "given": "Antoine",
+    "surname": "CHRISTOPHE",
+    "birth": "30 JAN 1655",
+    "bp": "Marsal",
+    "death": "9 NOV 1709",
+    "dp": "Donnelay",
+    "note": "Laboureur.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3629": {
+    "given": "Elisabeth",
+    "surname": "GADEL",
+    "birth": "",
+    "bp": "",
+    "death": "10 SEP 1733",
+    "dp": "Donnelay",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3630": {
+    "given": "Etienne",
+    "surname": "CORDIER",
+    "birth": "",
+    "bp": "Donnelay",
+    "death": "15 SEP 1729",
+    "dp": "Donnelay",
+    "note": "Manœuvre.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3631": {
+    "given": "Marie-Barbe",
+    "surname": "PILLOT",
+    "birth": "",
+    "bp": "",
+    "death": "8 FEB 1694",
+    "dp": "Donnelay",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7232": {
+    "given": "Charles",
+    "surname": "MERCIER",
+    "birth": "ABT 1620",
+    "bp": "",
+    "death": "29 NOV 1699",
+    "dp": "Lagarde",
+    "note": "Vigneron, soldat de la compagnie d'Ogeville.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7233": {
+    "given": "Virginie",
+    "surname": "CLAUDE",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7236": {
+    "given": "Mathias",
+    "surname": "NATER",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7238": {
+    "given": "Bastien",
+    "surname": "GEORGE",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7252": {
+    "given": "Nicolas",
+    "surname": "HINZELIN",
+    "birth": "ABT 1620",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "Bourgeois, Commis de Vic sur Seille, meunier, vigneron.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7253": {
+    "given": "Catherine",
+    "surname": "MONTAIGU",
+    "birth": "ABT 1624",
+    "bp": "",
+    "death": "JAN 1672",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7254": {
+    "given": "Vaultrin",
+    "surname": "PERISE",
+    "birth": "ABT 1610",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "Maitre vigneron, bourgeois.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7255": {
+    "given": "Anne",
+    "surname": "",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7256": {
+    "given": "Claudin",
+    "surname": "CHRISTOPHE",
+    "birth": "",
+    "bp": "",
+    "death": "23 NOV 1667",
+    "dp": "Marsal",
+    "note": "Soldat, laboureur.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7257": {
+    "given": "Clémence",
+    "surname": "GOSSEL",
+    "birth": "",
+    "bp": "Marthille",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7258": {
+    "given": "Sébastien",
+    "surname": "GADEL",
+    "birth": "",
+    "bp": "",
+    "death": "17 APR 1685",
+    "dp": "Donnelay",
+    "note": "Laboureur, Maire de Donnelay.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "7259": {
+    "given": "Anne",
+    "surname": "BAGARD",
+    "birth": "",
+    "bp": "",
+    "death": "28 SEP 1693",
+    "dp": "Donnelay",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "14504": {
+    "given": "Paul",
+    "surname": "HINZELIN",
+    "birth": "ABT 1598",
+    "bp": "",
+    "death": "BET 1623 AND 1624",
+    "dp": "Vic-sur-Seille",
+    "note": "Drapier.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "14505": {
+    "given": "Jeanne",
+    "surname": "HANNOZE",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "14514": {
+    "given": "Jean",
+    "surname": "GOSSEL",
+    "birth": "ABT 1607",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "Brasseur.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "14516": {
+    "given": "Jean",
+    "surname": "GADEL",
+    "birth": "",
+    "bp": "",
+    "death": "30 JAN 1697",
+    "dp": "Donnelay",
+    "note": "Bourgeois, laboureur.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "14517": {
+    "given": "Claudine",
+    "surname": "GAUCY",
+    "birth": "",
+    "bp": "",
+    "death": "22 SEP 1691",
+    "dp": "Donnelay",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "14518": {
+    "given": "Jean",
+    "surname": "BAGARD",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "14519": {
+    "given": "Madeleine",
+    "surname": "HOUOT",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "29008": {
+    "given": "Jean",
+    "surname": "HINZELIN",
+    "birth": "ABT 1575",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "Cordonnier.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "29009": {
+    "given": "Jeannette",
+    "surname": "BREBIOT",
+    "birth": "ABT 1578",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "29028": {
+    "given": "Hans Niclaus",
+    "surname": "GOSSEL",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "Echevin du Val de Vaxy.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "29029": {
+    "given": "Colatte",
+    "surname": "MARTON",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "58016": {
+    "given": "Didier",
+    "surname": "HINZELIN",
+    "birth": "ABT 1545",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "cordonnier.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "58017": {
+    "given": "Babillon",
+    "surname": "JEANMARIEN",
+    "birth": "ABT 1545",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "58018": {
+    "given": "Claude",
+    "surname": "BREBIOT",
+    "birth": "ABT 1550",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "vigneron.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "58019": {
+    "given": "Marianne",
+    "surname": "RINIER",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "58056": {
+    "given": "Nicolas",
+    "surname": "GOSSEL",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "Laboureur, Maire.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "58057": {
+    "given": "Denise",
+    "surname": "XARDEL",
+    "birth": "",
+    "bp": "",
+    "death": "19 NOV 1624",
+    "dp": "Fonteny",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "58058": {
+    "given": "Martin",
+    "surname": "MARTON",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "Maire.",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "58059": {
+    "given": "Marguerite",
+    "surname": "MUSSOT",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "116032": {
+    "given": "Nicolas",
+    "surname": "HINZELIN",
+    "birth": "ABT 1520",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "116033": {
+    "given": "Marguerite",
+    "surname": "",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "116038": {
+    "given": "Demenge",
+    "surname": "RINIER",
+    "birth": "ABT 1520",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "116039": {
+    "given": "Marguerite",
+    "surname": "",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C1"
+    ],
+    "hyp": true
+  },
+  "3600": {
+    "given": "François",
+    "surname": "FRICHE",
+    "birth": "ABT 1636",
+    "bp": "",
+    "death": "17 MAY 1688",
+    "dp": "Burlioncourt",
+    "note": "maire.",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "3601": {
+    "given": "Marguerite",
+    "surname": "ABOUT",
+    "birth": "",
+    "bp": "Riche",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "3602": {
+    "given": "Didier",
+    "surname": "JEANPIERRE",
+    "birth": "ABT 1615",
+    "bp": "Dieuze",
+    "death": "16 JAN 1672",
+    "dp": "Burlioncourt",
+    "note": "chatelain, maitre échevin, laboureur.",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "3603": {
+    "given": "Françoise",
+    "surname": "MICHEL",
+    "birth": "ABT 1630",
+    "bp": "",
+    "death": "AFT 1684",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "3608": {
+    "given": "Demenge L'Ancien",
+    "surname": "BARBELIN",
+    "birth": "ABT 1635",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "maire.",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "3612": {
+    "given": "Claude",
+    "surname": "MALDINE",
+    "birth": "BEF 1625",
+    "bp": "Juvrécourt",
+    "death": "ABT 1719",
+    "dp": "Juvrécourt",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "3613": {
+    "given": "Mangeotte",
+    "surname": "CHARLES",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "7200": {
+    "given": "Thibault",
+    "surname": "FRICHE",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "7201": {
+    "given": "Barbe",
+    "surname": "PERRIN",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "7202": {
+    "given": "Anstien",
+    "surname": "ABOUT",
+    "birth": "BET 1600 AND 1607",
+    "bp": "",
+    "death": "12 FEB 1646",
+    "dp": "Château-Bréhain",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "7203": {
+    "given": "Catherine",
+    "surname": "ERMANT",
+    "birth": "ABT 1613",
+    "bp": "Marthille",
+    "death": "12 FEB 1646",
+    "dp": "Marthille",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "7204": {
+    "given": "Nicolas",
+    "surname": "JEANPIERRE",
+    "birth": "ABT 1590",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "7205": {
+    "given": "Mangeotte",
+    "surname": "PELTRE",
+    "birth": "ABT 1595",
+    "bp": "",
+    "death": "BEF 1660",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "7206": {
+    "given": "Antoine",
+    "surname": "MICHEL",
+    "birth": "ABT 1588",
+    "bp": "",
+    "death": "20 APR 1664",
+    "dp": "Chateau-Salins",
+    "note": "Hôtelain a l'enseigne St Michel.",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "7207": {
+    "given": "Catherine",
+    "surname": "PRIEUR",
+    "birth": "ABT 1603",
+    "bp": "",
+    "death": "6 DEC 1683",
+    "dp": "Chateau-Salins",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "7228": {
+    "given": "Sébastien",
+    "surname": "SIMONIN",
+    "birth": "ABT 1628",
+    "bp": "",
+    "death": "23 JUN 1699",
+    "dp": "Mulcey",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "7229": {
+    "given": "Anne",
+    "surname": "GRANDJEAN",
+    "birth": "1625",
+    "bp": "",
+    "death": "30 DEC 1705",
+    "dp": "Mulcey",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14400": {
+    "given": "Jean Jacques",
+    "surname": "FRICHE",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14401": {
+    "given": "Anne Claire",
+    "surname": "CHISY",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14402": {
+    "given": "Henry",
+    "surname": "PERRIN",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14403": {
+    "given": "Madeleine",
+    "surname": "BERNET",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14404": {
+    "given": "Hans",
+    "surname": "ABOUT",
+    "birth": "ABT 1570",
+    "bp": "Riche",
+    "death": "7 FEB 1622",
+    "dp": "Obreck",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14405": {
+    "given": "Ysabeau",
+    "surname": "",
+    "birth": "ABT 1575",
+    "bp": "",
+    "death": "AFT 16 FEB 1622",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14410": {
+    "given": "Thirion",
+    "surname": "PELTRE",
+    "birth": "ABT 1560",
+    "bp": "",
+    "death": "BEF 26 MAR 1625",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14411": {
+    "given": "Mangeotte Marguerite",
+    "surname": "",
+    "birth": "ABT 1560",
+    "bp": "",
+    "death": "ABT 1620",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14412": {
+    "given": "Daniel",
+    "surname": "MICHEL",
+    "birth": "",
+    "bp": "",
+    "death": "1626",
+    "dp": "Vic-sur-Seille",
+    "note": "echevin, Lieutenant du maire.",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14413": {
+    "given": "Marguerite",
+    "surname": "HENRY",
+    "birth": "",
+    "bp": "",
+    "death": "AFT 26 APR 1639",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14414": {
+    "given": "Jacquemin",
+    "surname": "PRIEUR",
+    "birth": "",
+    "bp": "",
+    "death": "BEF 3 JUL 1618",
+    "dp": "Château-Salins",
+    "note": "chevaucheur aux salines.",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14415": {
+    "given": "Marie",
+    "surname": "TALLON",
+    "birth": "",
+    "bp": "",
+    "death": "1630",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14456": {
+    "given": "Gergonne",
+    "surname": "SIMONIN",
+    "birth": "ABT 1600",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "14457": {
+    "given": "Mougeatte",
+    "surname": "FERRY",
+    "birth": "",
+    "bp": "",
+    "death": "AFT 1680",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "28800": {
+    "given": "Jacob",
+    "surname": "FRICHE",
+    "birth": "BEF 1620",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "28801": {
+    "given": "Anne Claire",
+    "surname": "NANA",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "28808": {
+    "given": "Hans",
+    "surname": "ABOUT",
+    "birth": "ABT 1550",
+    "bp": "Obreck",
+    "death": "20 FEB 1630",
+    "dp": "Riche",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "28809": {
+    "given": "Marie",
+    "surname": "CHARPENTIER",
+    "birth": "ABT 1555",
+    "bp": "",
+    "death": "ABT 1622",
+    "dp": "Riche",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "28820": {
+    "given": "Thirion",
+    "surname": "PELTRE",
+    "birth": "ABT 1525",
+    "bp": "",
+    "death": "BEF 1608",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "28826": {
+    "given": "Colin",
+    "surname": "HENRY",
+    "birth": "",
+    "bp": "",
+    "death": "BEF 8 FEB 1589",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "28828": {
+    "given": "Claudin",
+    "surname": "PRIEUR",
+    "birth": "",
+    "bp": "",
+    "death": "BEF 1622",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "28830": {
+    "given": "Ferry",
+    "surname": "TALLON",
+    "birth": "",
+    "bp": "",
+    "death": "BEF 1625",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "28831": {
+    "given": "Catherine",
+    "surname": "PIERSON",
+    "birth": "",
+    "bp": "",
+    "death": "ABT 1626",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C2"
+    ],
+    "hyp": true
+  },
+  "232": {
+    "given": "Joseph",
+    "surname": "ROBERT",
+    "birth": "2 SEP 1770",
+    "bp": "Marsal, 57448",
+    "death": "14 JAN 1830",
+    "dp": "Juvelize, 57353",
+    "note": "Dragon au 4e Régiment, manœuvre.",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "233": {
+    "given": "Élisabeth",
+    "surname": "KALPE",
+    "birth": "12 JUL 1767",
+    "bp": "Juvelize, 57353",
+    "death": "8 FEB 1817",
+    "dp": "Juvelize, 57353",
+    "note": "",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "234": {
+    "given": "Nicolas",
+    "surname": "HUMBERT",
+    "birth": "15 DEC 1783",
+    "bp": "Juvelize, 57353",
+    "death": "22 JUL 1839",
+    "dp": "Juvelize, 57353",
+    "note": "Domestique, manœuvre.",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "235": {
+    "given": "Marguerite",
+    "surname": "CAPS",
+    "birth": "8 JUL 1781",
+    "bp": "Juvelize, 57353",
+    "death": "23 FEB 1847",
+    "dp": "Juvelize, 57353",
+    "note": "",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "468": {
+    "given": "Nicolas",
+    "surname": "HUMBERT",
+    "birth": "",
+    "bp": "",
+    "death": "5 OCT 1794",
+    "dp": "Juvelize, 57353",
+    "note": "Maçon, manœuvre.",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "469": {
+    "given": "Élisabeth",
+    "surname": "PESSE",
+    "birth": "1754",
+    "bp": "",
+    "death": "7 JUN 1833",
+    "dp": "Juvelize, 57353",
+    "note": "",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "908": {
+    "given": "Christophe",
+    "surname": "CAPS",
+    "birth": "25 SEP 1688",
+    "bp": "Bassing, 57053",
+    "death": "19 JAN 1762",
+    "dp": "Bisping, 57086",
+    "note": "Manœuvre.",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "909": {
+    "given": "Marguerite",
+    "surname": "PLÉNEURT",
+    "birth": "1704",
+    "bp": "",
+    "death": "2 DEC 1769",
+    "dp": "Bisping, 57086",
+    "note": "",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "910": {
+    "given": "Joseph",
+    "surname": "FLORENTIN",
+    "birth": "BEF 1708",
+    "bp": "Bioncourt, 57084",
+    "death": "28 OCT 1762",
+    "dp": "Château-Salins, 57132",
+    "note": "Marchand.",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "911": {
+    "given": "Barbe",
+    "surname": "CLAUDE",
+    "birth": "1697",
+    "bp": "",
+    "death": "19 DEC 1754",
+    "dp": "Château-Salins, 57132",
+    "note": "",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "1820": {
+    "given": "Joseph",
+    "surname": "FLORENTIN",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "1821": {
+    "given": "Barbe",
+    "surname": "LECAQUE",
+    "birth": "",
+    "bp": "",
+    "death": "10 JAN 1752",
+    "dp": "Bioncourt, 57084",
+    "note": "",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "1822": {
+    "given": "Dominique",
+    "surname": "CLAUDE",
+    "birth": "ABT 27 APR 1658",
+    "bp": "Petit-Tenquin",
+    "death": "13 APR 1732",
+    "dp": "Château-Salins, 57132",
+    "note": "Maître cordonnier.",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "1823": {
+    "given": "Jeanne",
+    "surname": "BAILLY",
+    "birth": "27 APR 1663",
+    "bp": "Château-Salins, 57132",
+    "death": "25 NOV 1737",
+    "dp": "Château-Salins, 57132",
+    "note": "",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "3646": {
+    "given": "Henry",
+    "surname": "BAILLY",
+    "birth": "BEF 1645",
+    "bp": "",
+    "death": "BEF 1684",
+    "dp": "",
+    "note": "Vigneron.",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "3647": {
+    "given": "Barbe",
+    "surname": "MANOUVRIER",
+    "birth": "BEF 1645",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "C3"
+    ],
+    "hyp": true
+  },
+  "15": {
+    "given": "Élise",
+    "surname": "HUBSCH",
+    "birth": "25 AUG 1898",
+    "death": "5 JUN 1995",
+    "bp": "Riedseltz (Bas-Rhin)",
+    "dp": "Freyming-Merlebach",
+    "note": "Aussi écrite Hübsch. Élisabeth dans certains arbres. L’Insee donne Élise Hubsch et le décès n° 190. Naissance à contrôler aux AD 67, 4 E 400/23, année 1898, page 13.",
+    "sources": [
+      "L6",
+      "L8",
+      "C1",
+      "C2"
+    ],
+    "hyp": true
+  },
+  "6": {
+    "given": "Lucien Armand",
+    "surname": "LEYDINGER",
+    "birth": "30 AUG 1936",
+    "bp": "Merlebach",
+    "death": "2 FEB 2022",
+    "dp": "Sarreguemines",
+    "note": "Nicolas a confirmé son identité. La copie intégrale de l’acte de décès n° 64 devrait nommer ses parents et, si elle y figure, son épouse.",
+    "sources": [
+      "L1",
+      "L2"
+    ]
+  },
+  "7": {
+    "given": "Liliane",
+    "surname": "",
+    "birth": "",
+    "bp": "",
+    "death": "",
+    "dp": "",
+    "note": "Nom d’usage Leydinger. Deux arbres citent une Liliane Marguerite Crouvoisier ou Crouvoizier, épouse de Lucien Leydinger, sans donner de dates pour ce couple. Son identité reste à confirmer.",
+    "sources": [
+      "L1",
+      "L3",
+      "L4",
+      "L5"
+    ]
+  }
+}

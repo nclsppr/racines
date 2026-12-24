@@ -1,0 +1,46 @@
+{
+  "L1": {
+    "title": "Témoignage de Nicolas • Lucien et Liliane, parents de Chantal",
+    "url": ""
+  },
+  "L2": {
+    "title": "Insee • Lucien Armand Leydinger, décès 2022, Sarreguemines n° 64",
+    "url": "https://www.libramemoria.com/defunts/leydinger-lucien/a1163eee317042258b2cb49bb9e8e3e8"
+  },
+  "L3": {
+    "title": "Geneanet • Jean-Louis Strauss, couple Leydinger et Crouvoisier",
+    "url": "https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite"
+  },
+  "L4": {
+    "title": "Geneanet • jetienne, couple Leydinger et Crouvoizier",
+    "url": "https://gw.geneanet.org/jetienne?lang=en&n=crouvoizier&p=liliane+marguerite"
+  },
+  "L5": {
+    "title": "Geneanet • Nathalie Karamol, parents de Liliane Marguerite",
+    "url": "https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite"
+  },
+  "L6": {
+    "title": "Insee • Décès de Joseph en 1981 et d’Élise en 1995 à Freyming-Merlebach",
+    "url": "https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/"
+  },
+  "L7": {
+    "title": "Sarrebourg • Répertoire matricule, Joseph Jean Baptiste, vue 134",
+    "url": "https://en.geneanet.org/archival-registers/view/297656/134?individu_filter=3898215"
+  },
+  "L8": {
+    "title": "Geneanet • Élise Hubsch et mariage de Riedseltz, arbre Karamol",
+    "url": "https://gw.geneanet.org/karanat57?lang=en&n=hubsch&p=elise+elisabeth"
+  },
+  "C1": {
+    "title": "Geneanet • Tableau de Jean-Louis Strauss, ascendance de Liliane",
+    "url": "https://gw.geneanet.org/straussjeanloui?lang=en&m=A&n=crouvoisier&p=liliane+marguerite&t=Z&v=16&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on"
+  },
+  "C2": {
+    "title": "Geneanet • Tableau de jetienne, ascendance de Liliane",
+    "url": "https://gw.geneanet.org/jetienne?lang=en&m=A&n=crouvoizier&p=liliane+marguerite&t=Z&v=16&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on"
+  },
+  "C3": {
+    "title": "Geneanet • François Guerquin, ascendance de Joseph Crouvoisier",
+    "url": "https://gw.geneanet.org/chocoline?lang=en&m=A&n=crouvoisier&p=joseph&t=Z&v=10&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on"
+  }
+}

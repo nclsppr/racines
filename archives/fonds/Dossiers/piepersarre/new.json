@@ -1,0 +1,750 @@
+{
+  "16": {
+    "given": "Guillaume",
+    "surname": "PIEPER",
+    "birth": "6 APR 1823",
+    "death": "8 NOV 1881",
+    "bp": "Sarrelouis (Saarlouis)",
+    "dp": "",
+    "sources": [
+      "P1",
+      "P2"
+    ],
+    "note": "Né à Sarrelouis. Mariage indiqué le 8 janvier 1852 avec Anna Maria Müller."
+  },
+  "17": {
+    "given": "Anna Maria",
+    "surname": "MÜLLER",
+    "birth": "1825",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P1",
+      "P2"
+    ],
+    "note": "Aussi prénommée Ana Maria. À distinguer de Marguerite Muller, sa belle-fille."
+  },
+  "32": {
+    "given": "Johann Joachim Friderich Baltazar",
+    "surname": "PIEPER",
+    "birth": "1793",
+    "death": "6 OCT 1873",
+    "bp": "",
+    "dp": "Sarrelouis (Saarlouis)",
+    "sources": [
+      "P1",
+      "P2",
+      "P7"
+    ],
+    "note": "Naissance possiblement le 6 janvier à Lenzen (Elbe), Brandebourg, selon laureu. Autre date proposée le 6 juin. Marié le 19 juillet 1820 à Sarrelouis."
+  },
+  "33": {
+    "given": "Suzanne",
+    "surname": "MICHEL",
+    "birth": "29 MAR 1800",
+    "death": "1872",
+    "bp": "Sarrelouis (Saarlouis)",
+    "dp": "Sarrelouis (Saarlouis)",
+    "sources": [
+      "P1",
+      "P2",
+      "P7"
+    ],
+    "note": "Couturière. Décès le 3 janvier selon Pillet, le 3 février selon Thomas. Mois à vérifier."
+  },
+  "34": {
+    "given": "Claudius",
+    "surname": "MÜLLER",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P1"
+    ],
+    "note": "Maréchal-ferrant d’après André Thomas."
+  },
+  "35": {
+    "given": "Catherine",
+    "surname": "EGLESS",
+    "birth": "",
+    "death": "16 FEB 1866",
+    "bp": "",
+    "dp": "Sarrelouis (Saarlouis)",
+    "sources": [
+      "P1"
+    ],
+    "note": ""
+  },
+  "64": {
+    "given": "Christian",
+    "surname": "PIEPER",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P7"
+    ],
+    "note": "Père présumé de Joachim selon Pillet. Chercher le mariage de 1820 à Sarrelouis."
+  },
+  "65": {
+    "given": "Elisabeth",
+    "surname": "KÖHN",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P7"
+    ],
+    "note": "Mère présumée de Joachim selon Pillet. Chercher le mariage de 1820 à Sarrelouis."
+  },
+  "66": {
+    "given": "Antoine",
+    "surname": "MICHEL",
+    "birth": "24 APR 1762",
+    "death": "31 DEC 1813",
+    "bp": "Sarrelouis (Saarlouis)",
+    "dp": "Sarrelouis (Saarlouis)",
+    "sources": [
+      "P1",
+      "P2"
+    ],
+    "note": "Cordonnier. Aussi prénommé Anton. Mariage à Sarrelouis le 17 avril 1787."
+  },
+  "67": {
+    "given": "Apolline",
+    "surname": "KREUTZER",
+    "birth": "20 JUN 1766",
+    "death": "21 DEC 1813",
+    "bp": "Sarrelouis (Saarlouis)",
+    "dp": "Sarrelouis (Saarlouis)",
+    "sources": [
+      "P1",
+      "P2"
+    ],
+    "note": "Aussi prénommée Appoline."
+  },
+  "132": {
+    "given": "Charles Alexandre",
+    "surname": "MICHEL",
+    "birth": "1721",
+    "death": "1813",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P3"
+    ],
+    "note": ""
+  },
+  "133": {
+    "given": "Angélique",
+    "surname": "AUGUSTIN",
+    "birth": "1719",
+    "death": "1803",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P4"
+    ],
+    "note": ""
+  },
+  "134": {
+    "given": "Mathias",
+    "surname": "KREUTZER",
+    "birth": "1716",
+    "death": "1773",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P1",
+      "P2"
+    ],
+    "note": ""
+  },
+  "135": {
+    "given": "Margaretha",
+    "surname": "FEIBEL",
+    "birth": "1723",
+    "death": "1783",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P1",
+      "P2",
+      "P5"
+    ],
+    "note": "Marguerite chez André Thomas."
+  },
+  "264": {
+    "given": "Jacob",
+    "surname": "MICHEL",
+    "birth": "1693",
+    "death": "1775",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P3"
+    ],
+    "note": ""
+  },
+  "265": {
+    "given": "Magareth",
+    "surname": "GUDENDORF",
+    "birth": "1695",
+    "death": "1769",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P3"
+    ],
+    "note": "Graphie du prénom selon Pillet."
+  },
+  "266": {
+    "given": "Jean Augustin",
+    "surname": "AUGUSTIN",
+    "birth": "1691",
+    "death": "1750",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P4"
+    ],
+    "note": ""
+  },
+  "267": {
+    "given": "Agnès",
+    "surname": "REUTER",
+    "birth": "1690",
+    "death": "1762",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P4"
+    ],
+    "note": ""
+  },
+  "268": {
+    "given": "Nikolaus",
+    "surname": "KREUTZER",
+    "birth": "ABT 1684",
+    "death": "ABT 1739",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P1",
+      "P2"
+    ],
+    "note": ""
+  },
+  "269": {
+    "given": "Magdalena",
+    "surname": "PETITJEAN",
+    "birth": "1677",
+    "death": "1762",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P1",
+      "P2"
+    ],
+    "note": "Magdeleine Petit Jean selon Pillet."
+  },
+  "270": {
+    "given": "Valentin",
+    "surname": "FEIBEL",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P5"
+    ],
+    "note": ""
+  },
+  "271": {
+    "given": "Marie Margaretha",
+    "surname": "METZINGER",
+    "birth": "1691",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P5"
+    ],
+    "note": ""
+  },
+  "528": {
+    "given": "Paul Jacob",
+    "surname": "MICHEL",
+    "birth": "ABT 1659",
+    "death": "1719",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P3"
+    ],
+    "note": ""
+  },
+  "529": {
+    "given": "Margareth",
+    "surname": "HAAS",
+    "birth": "",
+    "death": "1736",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P3"
+    ],
+    "note": ""
+  },
+  "530": {
+    "given": "Jean Georg",
+    "surname": "GUDENDORF",
+    "birth": "ABT 1657",
+    "death": "1729",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P3"
+    ],
+    "note": ""
+  },
+  "531": {
+    "given": "Anna Catherina",
+    "surname": "LEMMERSDORFF",
+    "birth": "ABT 1665",
+    "death": "1740",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P3"
+    ],
+    "note": ""
+  },
+  "532": {
+    "given": "Johannes Fiedrich",
+    "surname": "AUGUSTIN",
+    "birth": "1665",
+    "death": "1729",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P4"
+    ],
+    "note": "Graphie des prénoms selon Pillet."
+  },
+  "533": {
+    "given": "Angela",
+    "surname": "PAULUS",
+    "birth": "1669",
+    "death": "1740",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P4"
+    ],
+    "note": ""
+  },
+  "534": {
+    "given": "Nikolaus",
+    "surname": "REUTER",
+    "birth": "1653",
+    "death": "1716",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P4"
+    ],
+    "note": ""
+  },
+  "535": {
+    "given": "Angelina",
+    "surname": "BALTZER",
+    "birth": "",
+    "death": "1730",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P4"
+    ],
+    "note": ""
+  },
+  "536": {
+    "given": "Franz",
+    "surname": "KREUTZER",
+    "birth": "",
+    "death": "1723",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2"
+    ],
+    "note": ""
+  },
+  "537": {
+    "given": "Dorothé",
+    "surname": "RUPP",
+    "birth": "",
+    "death": "1708",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2"
+    ],
+    "note": ""
+  },
+  "538": {
+    "given": "Firmin",
+    "surname": "PETIT JEAN",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2"
+    ],
+    "note": ""
+  },
+  "539": {
+    "given": "Barbe",
+    "surname": "CHARPENTIER",
+    "birth": "",
+    "death": "1708",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2"
+    ],
+    "note": ""
+  },
+  "542": {
+    "given": "François",
+    "surname": "METZINGER",
+    "birth": "1658",
+    "death": "1721",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P5"
+    ],
+    "note": ""
+  },
+  "543": {
+    "given": "Marie Madeleine",
+    "surname": "GOUT",
+    "birth": "1671",
+    "death": "1721",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P2",
+      "P5"
+    ],
+    "note": ""
+  },
+  "1056": {
+    "given": "Pierre",
+    "surname": "MICHEL",
+    "birth": "ABT 1627",
+    "death": "1708",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P3"
+    ],
+    "note": ""
+  },
+  "1057": {
+    "given": "Gertrude",
+    "surname": "BOMMERSBACH",
+    "birth": "ABT 1630",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P3"
+    ],
+    "note": "Lien avec Bernhard et Anna Entgen à vérifier."
+  },
+  "1062": {
+    "given": "Jean",
+    "surname": "LEMMERSDORFF",
+    "birth": "",
+    "death": "1689",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P3"
+    ],
+    "note": ""
+  },
+  "1063": {
+    "given": "Anna",
+    "surname": "BRAUN",
+    "birth": "",
+    "death": "1705",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P3"
+    ],
+    "note": ""
+  },
+  "1064": {
+    "given": "Johannes Joacob",
+    "surname": "AUGUSTIN",
+    "birth": "1639",
+    "death": "1700",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P4"
+    ],
+    "note": "Graphie des prénoms selon Pillet."
+  },
+  "1065": {
+    "given": "Susanna",
+    "surname": "",
+    "birth": "1643",
+    "death": "1697",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P4"
+    ],
+    "note": "Nom de naissance inconnu."
+  },
+  "1084": {
+    "given": "Nicolas",
+    "surname": "METZINGER",
+    "birth": "",
+    "death": "1675",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P5"
+    ],
+    "note": "Ascendance écartée pour incohérence chronologique. Homonymie possible avec la branche Muller."
+  },
+  "1085": {
+    "given": "Marie Barbe Marguerite",
+    "surname": "BALLEVRE",
+    "birth": "1637",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P5"
+    ],
+    "note": ""
+  },
+  "1086": {
+    "given": "Valentin",
+    "surname": "GOUT",
+    "birth": "",
+    "death": "1706",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P5"
+    ],
+    "note": ""
+  },
+  "1087": {
+    "given": "Barbe Jeanne de Trèves",
+    "surname": "HOLLANT",
+    "birth": "",
+    "death": "1679",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P5"
+    ],
+    "note": ""
+  },
+  "2114": {
+    "given": "Bernhard",
+    "surname": "BOMMERSBACH",
+    "birth": "ABT 1607",
+    "death": "ABT 1664",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P3",
+      "P6"
+    ],
+    "note": ""
+  },
+  "2115": {
+    "given": "Anna Entgen",
+    "surname": "KREMER",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P3"
+    ],
+    "note": ""
+  },
+  "2170": {
+    "given": "Mathias",
+    "surname": "BALLEVRE",
+    "birth": "",
+    "death": "1657",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P5"
+    ],
+    "note": ""
+  },
+  "2172": {
+    "given": "Jean",
+    "surname": "GOUT",
+    "birth": "",
+    "death": "1666",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P5"
+    ],
+    "note": "Autre graphie Gutt."
+  },
+  "2173": {
+    "given": "Barbe",
+    "surname": "SPOREN",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P5"
+    ],
+    "note": ""
+  },
+  "4228": {
+    "given": "Conrad",
+    "surname": "BOMMERSBACH",
+    "birth": "1575",
+    "death": "1618",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P3",
+      "P6"
+    ],
+    "note": "Mariage indiqué en 1597. Hypothèse généalogique."
+  },
+  "4229": {
+    "given": "Gertrud",
+    "surname": "SCHMIDT",
+    "birth": "1575",
+    "death": "1629",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P3",
+      "P6"
+    ],
+    "note": "Hypothèse généalogique à vérifier."
+  },
+  "8456": {
+    "given": "Johann",
+    "surname": "BOMMERSBACH",
+    "birth": "1540",
+    "death": "1606",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P6"
+    ],
+    "note": "Mariage indiqué en 1570. La localisation à Sarrelouis est anachronique."
+  },
+  "8457": {
+    "given": "Susanna",
+    "surname": "ROHRER",
+    "birth": "1550",
+    "death": "1599",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P6"
+    ],
+    "note": "Filiation et dates à vérifier."
+  },
+  "16912": {
+    "given": "Clässgen",
+    "surname": "BOMMERSBACH",
+    "birth": "ABT 1510",
+    "death": "ABT 1605",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P6",
+      "P8",
+      "P9"
+    ],
+    "note": "Meunier à Bommersbach, près de Bous, selon plusieurs arbres. Rechercher le registre de justice de Lisdorf-Ensdorf. Dates et filiation incertaines."
+  },
+  "16913": {
+    "given": "Maria Katharina",
+    "surname": "MÜLLER",
+    "birth": "ABT 1512",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P6",
+      "P8",
+      "P9"
+    ],
+    "note": "Identité de l’épouse incertaine. Müller peut aussi désigner le métier de meunier. Les arbres varient sur le prénom et la date du mariage."
+  },
+  "16914": {
+    "given": "Jacob",
+    "surname": "ROHRER",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P6"
+    ],
+    "note": "Piste non vérifiée."
+  },
+  "16915": {
+    "given": "Anna",
+    "surname": "BARBARA",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "sources": [
+      "P6"
+    ],
+    "note": "Barbara figure comme patronyme chez Pillet. À vérifier."
+  }
+}

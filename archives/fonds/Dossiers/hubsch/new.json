@@ -1,0 +1,554 @@
+{
+  "30": {
+    "given": "Laurent",
+    "surname": "HÜBSCH",
+    "birth": "5 JUL 1844",
+    "death": "8 MAR 1917",
+    "bp": "Riedseltz, Bas-Rhin, France",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "Cultivateur. Aussi nommé Antoine Laurent ou Lorenz. Mariage avec Marguerite Stübel le 4 octobre 1879 à Riedseltz. La table confirme le mariage, les arbres proposent la filiation.",
+    "sources": [
+      "H1",
+      "H2",
+      "H8",
+      "H9",
+      "H10",
+      "H11"
+    ]
+  },
+  "31": {
+    "given": "Marguerite",
+    "surname": "STÜBEL",
+    "birth": "25 JAN 1859",
+    "death": "",
+    "bp": "Riedseltz, Bas-Rhin, France",
+    "dp": "",
+    "note": "Aussi nommée Margaritha ou Stubel. Mariage avec Laurent Hübsch le 4 octobre 1879 à Riedseltz.",
+    "sources": [
+      "H3",
+      "H1",
+      "H9",
+      "H10"
+    ]
+  },
+  "62": {
+    "given": "Jean",
+    "surname": "STÜBEL",
+    "birth": "7 JUL 1817",
+    "death": "",
+    "bp": "Altenstadt, Bas-Rhin, France",
+    "dp": "",
+    "note": "Maçon. Mariage avec Catherine Apolonie Klein le 23 juillet 1856 à Altenstadt.",
+    "sources": [
+      "H3"
+    ]
+  },
+  "63": {
+    "given": "Catherine Apolonie",
+    "surname": "KLEIN",
+    "birth": "15 FEB 1823",
+    "death": "",
+    "bp": "Riedseltz, Bas-Rhin, France",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "H3"
+    ]
+  },
+  "124": {
+    "given": "Georges",
+    "surname": "STÜBEL",
+    "birth": "20 FEB 1787",
+    "death": "19 JAN 1833",
+    "bp": "Altenstadt, Bas-Rhin, France",
+    "dp": "Altenstadt, Bas-Rhin, France",
+    "note": "Maçon. Mariage avec Salomée Boehles le 22 février 1816 à Altenstadt.",
+    "sources": [
+      "H3",
+      "H12",
+      "H13"
+    ]
+  },
+  "125": {
+    "given": "Salomée",
+    "surname": "BOEHLES",
+    "birth": "9 SEP 1792",
+    "death": "16 JAN 1854",
+    "bp": "Rechtenbach, Palatinat, Allemagne",
+    "dp": "Altenstadt, Bas-Rhin, France",
+    "note": "",
+    "sources": [
+      "H3",
+      "H19"
+    ]
+  },
+  "248": {
+    "given": "Chrétien",
+    "surname": "STÜBEL",
+    "birth": "ABT 1740",
+    "death": "BEF 1797",
+    "bp": "",
+    "dp": "",
+    "note": "Maçon. Mariage avec Anna Maria Riedinger le 30 janvier 1769 à Altenstadt. Origine incertaine, Preuschdorf ou Bernschdorf. Le décès à Philippsbourg est contesté par un relevé qui le situe en 1794 à Altenstadt.",
+    "sources": [
+      "H3",
+      "H12",
+      "H13"
+    ]
+  },
+  "249": {
+    "given": "Anna Maria",
+    "surname": "RIEDINGER",
+    "birth": "1 APR 1749",
+    "death": "1805",
+    "bp": "Schleithal, Bas-Rhin, France",
+    "dp": "Altenstadt, Bas-Rhin, France",
+    "note": "Aussi nommée Riedenger. Décès indiqué au 9 mars ou au 16 février 1805. Certaines sources donnent 1748 pour sa naissance.",
+    "sources": [
+      "H3",
+      "H12",
+      "H13",
+      "H18"
+    ]
+  },
+  "496": {
+    "given": "Simon",
+    "surname": "STUEBEL",
+    "birth": "",
+    "death": "BET 1767 AND 1776",
+    "bp": "",
+    "dp": "Preuschdorf, Bas-Rhin, France",
+    "note": "Variante Simonis Stübel. Union vers 1728. L’identité de sa conjointe diverge selon les arbres.",
+    "sources": [
+      "H3",
+      "H12",
+      "H13"
+    ]
+  },
+  "497": {
+    "given": "Anne Marie",
+    "surname": "BREIS",
+    "birth": "",
+    "death": "BET 1767 AND 1776",
+    "bp": "",
+    "dp": "Preuschdorf, Bas-Rhin, France",
+    "note": "Autre identité proposée dans deux arbres, Marie-Barbe Breissin née vers 1715. Prénoms et dates à vérifier sur pièces.",
+    "sources": [
+      "H3",
+      "H12",
+      "H13"
+    ]
+  },
+  "60": {
+    "given": "Michel",
+    "surname": "HUEBSCH",
+    "birth": "5 NOV 1801",
+    "death": "15 JUN 1870",
+    "bp": "Riedseltz, Bas-Rhin, France",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "Tisserand. Mariage avec Marie Ève Kolb le 10 janvier 1827 à Riedseltz. La généalogie Kolb donne le 4 décembre 1801 au lieu du 5 novembre. Naissance à vérifier.",
+    "sources": [
+      "H4",
+      "H2",
+      "H6",
+      "H8",
+      "H11"
+    ]
+  },
+  "120": {
+    "given": "Pierre",
+    "surname": "HUEBSCH",
+    "birth": "21 MAR 1772",
+    "death": "24 JUL 1830",
+    "bp": "Riedseltz, Bas-Rhin, France",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "",
+    "sources": [
+      "H4",
+      "H11"
+    ]
+  },
+  "121": {
+    "given": "Madeleine",
+    "surname": "FRISON",
+    "birth": "29 APR 1778",
+    "death": "16 APR 1813",
+    "bp": "Oberseebach, Bas-Rhin, France",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "Née en 1777 ou 1778 selon les arbres.",
+    "sources": [
+      "H4",
+      "H11"
+    ]
+  },
+  "240": {
+    "given": "Jacques",
+    "surname": "HUEBSCH",
+    "birth": "1742",
+    "death": "14 JAN 1812",
+    "bp": "Riedseltz, Bas-Rhin, France",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "",
+    "sources": [
+      "H4",
+      "H11"
+    ]
+  },
+  "241": {
+    "given": "Catherine",
+    "surname": "BOHN",
+    "birth": "",
+    "death": "30 NOV 1788",
+    "bp": "",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "L’année de naissance varie selon les arbres, 1732 chez Ott ou 1747 chez Greco. À vérifier.",
+    "sources": [
+      "H4",
+      "H11",
+      "H16"
+    ]
+  },
+  "242": {
+    "given": "Jean-Caspar",
+    "surname": "FRISON",
+    "birth": "1 NOV 1740",
+    "death": "28 JAN 1788",
+    "bp": "Oberseebach, Bas-Rhin, France",
+    "dp": "Oberseebach, Bas-Rhin, France",
+    "note": "",
+    "sources": [
+      "H4",
+      "H11"
+    ]
+  },
+  "243": {
+    "given": "Anne-Marie",
+    "surname": "KOEBEL",
+    "birth": "1739",
+    "death": "18 JUL 1812",
+    "bp": "Oberseebach, Bas-Rhin, France",
+    "dp": "Oberseebach, Bas-Rhin, France",
+    "note": "",
+    "sources": [
+      "H4",
+      "H11"
+    ]
+  },
+  "480": {
+    "given": "Auguste",
+    "surname": "HUEBSCH",
+    "birth": "1710",
+    "death": "14 AUG 1789",
+    "bp": "Riedseltz, Bas-Rhin, France",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "Aussi nommé Augustinus ou Augustus.",
+    "sources": [
+      "H4",
+      "H11"
+    ]
+  },
+  "481": {
+    "given": "Catherine",
+    "surname": "SCHOPFER",
+    "birth": "ABT 1710",
+    "death": "",
+    "bp": "",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "Aussi nommée Barbara Catherine Stopfer. Décès donné en 1770 ou en 1788 selon les arbres.",
+    "sources": [
+      "H4",
+      "H11",
+      "H16"
+    ]
+  },
+  "484": {
+    "given": "Jean-Caspar",
+    "surname": "FRISON",
+    "birth": "17 NOV 1704",
+    "death": "2 JAN 1780",
+    "bp": "",
+    "dp": "Oberseebach, Bas-Rhin, France",
+    "note": "",
+    "sources": [
+      "H4"
+    ]
+  },
+  "485": {
+    "given": "Marie-Barbara",
+    "surname": "SCHATZ",
+    "birth": "12 JUN 1712",
+    "death": "5 OCT 1768",
+    "bp": "Oberseebach, Bas-Rhin, France",
+    "dp": "Oberseebach, Bas-Rhin, France",
+    "note": "",
+    "sources": [
+      "H4"
+    ]
+  },
+  "486": {
+    "given": "Michel",
+    "surname": "KOEBEL",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "note": "L’année 1724 donnée par l’arbre impliquerait un enfant à 15 ans. Naissance à vérifier.",
+    "sources": [
+      "H4"
+    ]
+  },
+  "487": {
+    "given": "Catherine",
+    "surname": "FAATH",
+    "birth": "",
+    "death": "BEF 3 MAY 1756",
+    "bp": "Oberseebach, Bas-Rhin, France",
+    "dp": "Oberseebach, Bas-Rhin, France",
+    "note": "L’année 1724 donnée par l’arbre impliquerait un enfant à 15 ans. Naissance à vérifier.",
+    "sources": [
+      "H4"
+    ]
+  },
+  "968": {
+    "given": "Jacques",
+    "surname": "FRISON",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "H4"
+    ]
+  },
+  "969": {
+    "given": "Marguerite",
+    "surname": "HAMERLIN",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "H4"
+    ]
+  },
+  "970": {
+    "given": "Jacques",
+    "surname": "SCHATZ",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "H4"
+    ]
+  },
+  "971": {
+    "given": "Barbara",
+    "surname": "",
+    "birth": "",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "H4"
+    ]
+  },
+  "61": {
+    "given": "Marie Ève",
+    "surname": "KOLB",
+    "birth": "30 MAR 1808",
+    "death": "2 FEB 1874",
+    "bp": "Riedseltz, Bas-Rhin, France",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "Aussi nommée Maria Eva. La date de décès retenue concorde chez Ott et dans la généalogie Kolb. Une autre compilation indique 1890.",
+    "sources": [
+      "H5",
+      "H2",
+      "H6",
+      "H8",
+      "H11",
+      "H17"
+    ]
+  },
+  "122": {
+    "given": "Georges",
+    "surname": "KOLB",
+    "birth": "5 SEP 1781",
+    "death": "8 SEP 1857",
+    "bp": "Riedseltz, Bas-Rhin, France",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "Dit « le moyen ». Mariage avec Marguerite Heintz le 16 septembre 1805 à Riedseltz.",
+    "sources": [
+      "H5",
+      "H7",
+      "H8",
+      "H11"
+    ]
+  },
+  "123": {
+    "given": "Marguerite",
+    "surname": "HEINTZ",
+    "birth": "5 DEC 1785",
+    "death": "1834",
+    "bp": "Riedseltz, Bas-Rhin, France",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "Mariage le 16 septembre 1805 à Riedseltz. Décès donné le 13 février ou le 17 septembre 1834. Sa mère serait Marie Ève Müller ou Madeleine Kubler selon les arbres. Filiation maternelle laissée ouverte.",
+    "sources": [
+      "H5",
+      "H7",
+      "H8",
+      "H11",
+      "H14",
+      "H15"
+    ]
+  },
+  "244": {
+    "given": "Pierre",
+    "surname": "KOLB",
+    "birth": "ABT 1748",
+    "death": "4 JAN 1784",
+    "bp": "",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "",
+    "sources": [
+      "H5",
+      "H11"
+    ]
+  },
+  "245": {
+    "given": "Catherine",
+    "surname": "LUX",
+    "birth": "ABT 1748",
+    "death": "1794",
+    "bp": "",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "La date du décès varie selon les compilations. Seule l’année est retenue.",
+    "sources": [
+      "H5",
+      "H8",
+      "H11"
+    ]
+  },
+  "246": {
+    "given": "Michel",
+    "surname": "HEINTZ",
+    "birth": "",
+    "death": "16 JUN 1807",
+    "bp": "Riedseltz, Bas-Rhin, France",
+    "dp": "Riedseltz, Bas-Rhin, France",
+    "note": "Naissance en 1758 ou 1759 selon les compilations. Le nom de la mère de Marguerite est incertain.",
+    "sources": [
+      "H5",
+      "H14",
+      "H15"
+    ]
+  },
+  "498": {
+    "given": "Matthéus",
+    "surname": "RIEDINGER",
+    "birth": "ABT 1715",
+    "death": "",
+    "bp": "Schleithal, Bas-Rhin, France",
+    "dp": "",
+    "note": "Graphie Riedenger dans un autre arbre. Année de naissance estimée.",
+    "sources": [
+      "H12",
+      "H13"
+    ]
+  },
+  "499": {
+    "given": "Marie-Elisabeth",
+    "surname": "WEISHAAR",
+    "birth": "29 APR 1717",
+    "death": "20 JAN 1762",
+    "bp": "Schleithal, Bas-Rhin, France",
+    "dp": "Schleithal, Bas-Rhin, France",
+    "note": "Graphie Weisshaar dans un autre arbre.",
+    "sources": [
+      "H12",
+      "H13"
+    ]
+  },
+  "996": {
+    "given": "Jacobi",
+    "surname": "RIEDINGER",
+    "birth": "ABT 1690",
+    "death": "BEF 1737",
+    "bp": "Bingen, Allemagne",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "H12",
+      "H13"
+    ]
+  },
+  "997": {
+    "given": "Catherine",
+    "surname": "HÄS",
+    "birth": "ABT 1690",
+    "death": "AFT 1737",
+    "bp": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "H12",
+      "H13"
+    ]
+  },
+  "998": {
+    "given": "Rudolf",
+    "surname": "WEISHAAR",
+    "birth": "ABT 1690",
+    "death": "21 AUG 1770",
+    "bp": "",
+    "dp": "Schleithal, Bas-Rhin, France",
+    "note": "",
+    "sources": [
+      "H12",
+      "H13"
+    ]
+  },
+  "999": {
+    "given": "Christine",
+    "surname": "FUCHS",
+    "birth": "ABT 1690",
+    "death": "10 MAR 1761",
+    "bp": "",
+    "dp": "Schleithal, Bas-Rhin, France",
+    "note": "",
+    "sources": [
+      "H12",
+      "H13"
+    ]
+  },
+  "1998": {
+    "given": "Sébastien",
+    "surname": "FUCHS",
+    "birth": "ABT 1665",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "note": "",
+    "sources": [
+      "H12",
+      "H13"
+    ]
+  },
+  "1999": {
+    "given": "Anne",
+    "surname": "",
+    "birth": "ABT 1665",
+    "death": "",
+    "bp": "",
+    "dp": "",
+    "note": "Prénoms incertains, Anne-Catherine ou Anne-Christine. Nom de famille inconnu.",
+    "sources": [
+      "H12",
+      "H13"
+    ]
+  }
+}

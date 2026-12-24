@@ -32,6 +32,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 - [Index des 178 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 548 personnes, dont 533 fiches dans l’ascendance et 15 proches, réparties sur 281 familles
+- [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
+- [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
 
 Les deux scripts Python utilisent la bibliothèque standard de Python 3.9 ou ultérieur. Depuis la racine du dépôt, `python3 scripts/hors-ligne.py` produit le fichier autonome et le ZIP statique dans `dist`. La commande `python3 scripts/export.py` régénère le GEDCOM, le CSV et le tableau de `SOURCES.md`. Avec Node.js, `node scripts/dossiers.mjs` produit `archives/Familles.md` depuis `public/branches.js` et vérifie les renvois aux sources, aux courriers et aux photographies. Ajouter `--check` pour contrôler le document sans le réécrire. En cas de mise à jour des fratries, vérifier les deux endroits.
@@ -40,5 +42,4 @@ Les deux scripts Python utilisent la bibliothèque standard de Python 3.9 ou ult
 
 Les fiches distinguent l’état civil, les documents de famille, les témoignages et les arbres publiés. Plusieurs branches restent des pistes. Pour les sources, les précautions de lecture et les licences des bibliothèques, voir « Méthode et crédits » dans le site. Les illustrations de métiers et paysages sont générées par IA. Neuf tirages proviennent des documents familiaux. La [photographie du puits Reumaux](https://commons.wikimedia.org/wiki/File:Puits_de_Reumaux.jpg), prise le 3 octobre 2017 par Alain meier, est diffusée au format réduit sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Les photographies du journal restent consultables chez l’éditeur.
 
-Ce dépôt est public. Les consignes aux robots ne constituent pas une protection d’accès. Conserver les actes d’état civil et la correspondance originale en dehors du dépôt.
-
+Ce dépôt est public. Les consignes aux robots ne constituent pas une protection d’accès. Le fonds contient des extraits d’état civil. Les copies intégrales et la correspondance originale restent dans les archives personnelles.

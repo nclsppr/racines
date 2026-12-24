@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/"><version>1.1</version><numberOfRecords>18</numberOfRecords><records><record><recordSchema>oai_dc</recordSchema><recordPacking>xml</recordPacking><recordData><dc xmlns:dnb="http://d-nb.de/standards/dnbterms" xmlns="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dc:title>Teilbd. 6. 1851 - 1902; A - H.</dc:title>
+  <dc:date>2012</dc:date>
+  <dc:language>ger</dc:language>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">978-3-933926-60-9 (Teilbd. 6)</dc:identifier>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">3-933926-60-2 (Teilbd. 6)</dc:identifier>
+  <dc:identifier xsi:type="dnb:IDN">1023091518</dc:identifier>
+  <dc:format>635 S.</dc:format>
+  <dc:relation>http://d-nb.info/954847016</dc:relation>
+  <dc:relation>http://d-nb.info/552113980</dc:relation>
+</dc></recordData><recordPosition>1</recordPosition></record><record><recordSchema>oai_dc</recordSchema><recordPacking>xml</recordPacking><recordData><dc xmlns:dnb="http://d-nb.de/standards/dnbterms" xmlns="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dc:title>Teilbd. 6. 1851 - 1902; I - R.</dc:title>
+  <dc:date>2012</dc:date>
+  <dc:language>ger</dc:language>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">978-3-933926-60-9 (Teilbd. 6)</dc:identifier>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">3-933926-60-2 (Teilbd. 6)</dc:identifier>
+  <dc:identifier xsi:type="dnb:IDN">1023091550</dc:identifier>
+  <dc:format>644 - 1166 S.</dc:format>
+  <dc:relation>http://d-nb.info/954847016</dc:relation>
+  <dc:relation>http://d-nb.info/552113980</dc:relation>
+</dc></recordData><recordPosition>2</recordPosition></record><record><recordSchema>oai_dc</recordSchema><recordPacking>xml</recordPacking><recordData><dc xmlns:dnb="http://d-nb.de/standards/dnbterms" xmlns="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dc:title>Teilbd. 6. 1851 - 1902; S - Z.</dc:title>
+  <dc:date>2012</dc:date>
+  <dc:language>ger</dc:language>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">978-3-933926-60-9 (Teilbd. 6)</dc:identifier>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">3-933926-60-2 (Teilbd. 6)</dc:identifier>
+  <dc:identifier xsi:type="dnb:IDN">1023091593</dc:identifier>
+  <dc:format>S. 1175 - 1178</dc:format>
+  <dc:relation>http://d-nb.info/954847016</dc:relation>
+  <dc:relation>http://d-nb.info/552113980</dc:relation>
+</dc></recordData><recordPosition>3</recordPosition></record><record><recordSchema>oai_dc</recordSchema><recordPacking>xml</recordPacking><recordData><dc xmlns:dnb="http://d-nb.de/standards/dnbterms" xmlns="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dc:title>Teilbd. 5. 1816 - 1850; A - L.</dc:title>
+  <dc:date>2010</dc:date>
+  <dc:language>ger</dc:language>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">978-3-933926-52-4 (Teilbd. 5)</dc:identifier>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">3-933926-52-1 (Teilbd. 5)</dc:identifier>
+  <dc:identifier xsi:type="dnb:IDN">1006425047</dc:identifier>
+  <dc:format>684 S.</dc:format>
+  <dc:relation>http://d-nb.info/954847016</dc:relation>
+  <dc:relation>http://d-nb.info/552113980</dc:relation>
+</dc></recordData><recordPosition>4</recordPosition></record><record><recordSchema>oai_dc</recordSchema><recordPacking>xml</recordPacking><recordData><dc xmlns:dnb="http://d-nb.de/standards/dnbterms" xmlns="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dc:title>Teilbd. 5. 1816 - 1850; M - Z.</dc:title>
+  <dc:date>2010</dc:date>
+  <dc:language>ger</dc:language>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">978-3-933926-52-4 (Teilbd. 5)</dc:identifier>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">3-933926-52-1 (Teilbd. 5)</dc:identifier>
+  <dc:identifier xsi:type="dnb:IDN">1006425136</dc:identifier>
+  <dc:format>S. 690 - 1357</dc:format>
+  <dc:relation>http://d-nb.info/954847016</dc:relation>
+  <dc:relation>http://d-nb.info/552113980</dc:relation>
+</dc></recordData><recordPosition>5</recordPosition></record><record><recordSchema>oai_dc</recordSchema><recordPacking>xml</recordPacking><recordData><dc xmlns:dnb="http://d-nb.de/standards/dnbterms" xmlns="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dc:title>Die Einwohner der Stadt Saarlouis von 1680 - 1815 / von Rudolf Zenner</dc:title>
+  <dc:creator>Zenner, Rudolf [Mitwirkender]</dc:creator>
+  <dc:publisher>[Saarlouis] : [Vereinigung für die Heimatkunde im Landkreis Saarlouis]</dc:publisher>
+  <dc:date>2006</dc:date>
+  <dc:identifier xsi:type="dnb:IDN">982422253</dc:identifier>
+  <dc:subject>920 Biografie, Genealogie, Heraldik</dc:subject>
+  <dc:subject>943 Geschichte Deutschlands</dc:subject>
+  <dc:format>1 CD-ROM</dc:format>
+  <dc:relation>http://d-nb.info/973948132</dc:relation>
+</dc></recordData><recordPosition>6</recordPosition></record><record><recordSchema>oai_dc</recordSchema><recordPacking>xml</recordPacking><recordData><dc xmlns:dnb="http://d-nb.de/standards/dnbterms" xmlns="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dc:title>Die Einwohner der Stadt Saarlouis von 1680-1715 / Hans Peter Klauck ...</dc:title>
+  <dc:creator>Klauck, Hans Peter [Mitwirkender]</dc:creator>
+  <dc:publisher>[Saarlouis] : [Vereinigung für die Heimatkunde im Landkreis Saarlouis]</dc:publisher>
+  <dc:date>2005</dc:date>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">EUR 15.00, EUR 13.00 (für Mitglieder)</dc:identifier>
+  <dc:identifier xsi:type="dnb:IDN">973650311</dc:identifier>
+  <dc:subject>920 Biografie, Genealogie, Heraldik</dc:subject>
+  <dc:subject>943 Geschichte Deutschlands</dc:subject>
+  <dc:format>1 CD-ROM</dc:format>
+  <dc:relation>http://d-nb.info/973948132</dc:relation>
+</dc></recordData><recordPosition>7</recordPosition></record><record><recordSchema>oai_dc</recordSchema><recordPacking>xml</recordPacking><recordData><dc xmlns:dnb="http://d-nb.de/standards/dnbterms" xmlns="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dc:title>Teilbd. 4. 1790 - 1815; A - G</dc:title>
+  <dc:date>2003</dc:date>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">978-3-933926-33-3 (Teilbd. 4)</dc:identifier>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">kart.</dc:identifier>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">3-933926-33-5 (Teilbd. 4)</dc:identifier>
+  <dc:identifier xsi:type="dnb:IDN">968891799</dc:identifier>
+  <dc:format>586 S.</dc:format>
+  <dc:relation>http://d-nb.info/954847016</dc:relation>
+  <dc:relation>http://d-nb.info/552113980</dc:relation>
+</dc></recordData><recordPosition>8</recordPosition></record><record><recordSchema>oai_dc</recordSchema><recordPacking>xml</recordPacking><recordData><dc xmlns:dnb="http://d-nb.de/standards/dnbterms" xmlns="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dc:title>Teilbd. 4. 1790 - 1815; H - R</dc:title>
+  <dc:date>2003</dc:date>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">978-3-933926-33-3 (Teilbd. 4)</dc:identifier>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">kart.</dc:identifier>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">3-933926-33-5 (Teilbd. 4)</dc:identifier>
+  <dc:identifier xsi:type="dnb:IDN">968892078</dc:identifier>
+  <dc:format>S. 592 - 1099</dc:format>
+  <dc:relation>http://d-nb.info/954847016</dc:relation>
+  <dc:relation>http://d-nb.info/552113980</dc:relation>
+</dc></recordData><recordPosition>9</recordPosition></record><record><recordSchema>oai_dc</recordSchema><recordPacking>xml</recordPacking><recordData><dc xmlns:dnb="http://d-nb.de/standards/dnbterms" xmlns="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <dc:title>Teilbd. 4. 1790 - 1815; S - Z.</dc:title>
+  <dc:date>2003</dc:date>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">978-3-933926-33-3 (Teilbd. 4)</dc:identifier>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">kart.</dc:identifier>
+  <dc:identifier xmlns:tel="http://krait.kb.nl/coop/tel/handbook/telterms.html" xsi:type="tel:ISBN">3-933926-33-5 (Teilbd. 4)</dc:identifier>
+  <dc:identifier xsi:type="dnb:IDN">968892108</dc:identifier>
+  <dc:format>S. 1107 - 1592</dc:format>
+  <dc:relation>http://d-nb.info/954847016</dc:relation>
+  <dc:relation>http://d-nb.info/552113980</dc:relation>
+</dc></recordData><recordPosition>10</recordPosition></record></records><nextRecordPosition>11</nextRecordPosition><echoedSearchRetrieveRequest><version>1.1</version><query>tit="Einwohner der Stadt Saarlouis"</query><xQuery xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:nil="true"/><recordSchema>oai_dc</recordSchema></echoedSearchRetrieveRequest></searchRetrieveResponse>

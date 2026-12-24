@@ -1,0 +1,989 @@
+{
+  "26": {
+    "given": "Pierre",
+    "surname": "MULLER",
+    "birth": "1844",
+    "death": "1918",
+    "note": "Garde champêtre."
+  },
+  "27": {
+    "given": "Marie",
+    "surname": "DORR",
+    "birth": "1845",
+    "death": "1920",
+    "note": "Variante du nom de famille DOR."
+  },
+  "52": {
+    "given": "François",
+    "surname": "MULLER",
+    "birth": "1816",
+    "death": "",
+    "note": "Cloutier."
+  },
+  "53": {
+    "given": "Catherine",
+    "surname": "FOLTZ",
+    "birth": "1808",
+    "death": "1849",
+    "note": ""
+  },
+  "54": {
+    "given": "Jean Jacques",
+    "surname": "DOR",
+    "birth": "1825",
+    "death": "1895",
+    "note": "Dit Jacques. Maçon."
+  },
+  "55": {
+    "given": "Victorine",
+    "surname": "MANQUE",
+    "birth": "1823",
+    "death": "1889",
+    "note": "La liste emploie la graphie MANCK pour son père."
+  },
+  "104": {
+    "given": "Pierre",
+    "surname": "MULLER",
+    "birth": "1789",
+    "death": "1860",
+    "note": "Cloutier."
+  },
+  "105": {
+    "given": "Catherine",
+    "surname": "MATHIEU",
+    "birth": "1787",
+    "death": "1862",
+    "note": ""
+  },
+  "106": {
+    "given": "Jean",
+    "surname": "FOLTZ",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "107": {
+    "given": "Catherine",
+    "surname": "TAVAILLON",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "108": {
+    "given": "Jean",
+    "surname": "DOR",
+    "birth": "",
+    "death": "",
+    "note": "Tisserand."
+  },
+  "109": {
+    "given": "Anna",
+    "surname": "KIEFFER",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "110": {
+    "given": "Nicolas",
+    "surname": "MANCK",
+    "birth": "1792",
+    "death": "1880",
+    "note": "Charpentier. La liste ne renseigne pas son père au n° 220."
+  },
+  "111": {
+    "given": "Catherine",
+    "surname": "BOUR",
+    "birth": "1792",
+    "death": "1862",
+    "note": ""
+  },
+  "208": {
+    "given": "Nicolas",
+    "surname": "MULLER",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "209": {
+    "given": "Elisabeth",
+    "surname": "MULLER",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "210": {
+    "given": "Jean Henri",
+    "surname": "MATHIEU",
+    "birth": "1748",
+    "death": "1788",
+    "note": "Militaire. Le document indique « Jean Henri ou Henry »."
+  },
+  "211": {
+    "given": "Anne-Marie",
+    "surname": "DURAND",
+    "birth": "1752",
+    "death": "1829",
+    "note": "Variante du nom de famille DURANT."
+  },
+  "221": {
+    "given": "Anne-Marie",
+    "surname": "MANCK",
+    "birth": "1770",
+    "death": "",
+    "note": "L’année de décès est incomplète dans la liste (« 181- »)."
+  },
+  "222": {
+    "given": "Jean",
+    "surname": "BOUR",
+    "birth": "1745",
+    "death": "AFT 1813",
+    "note": "Laboureur. Également nommé BAUER."
+  },
+  "223": {
+    "given": "Anne-Marie",
+    "surname": "VIRIG",
+    "birth": "1751",
+    "death": "AFT 1813",
+    "note": "Également prénommée Maria. Autres graphies du nom de famille WEYERIG et WEYRICH."
+  },
+  "420": {
+    "given": "Antoine",
+    "surname": "MATHIEU",
+    "birth": "1716",
+    "death": "1779",
+    "note": "Bourgeois de Saint-Avold."
+  },
+  "421": {
+    "given": "Marie Barbe",
+    "surname": "SIMONIN",
+    "birth": "ABT 1719",
+    "death": "1760",
+    "note": ""
+  },
+  "422": {
+    "given": "Pierre",
+    "surname": "DURAND",
+    "birth": "1716",
+    "death": "1779",
+    "note": ""
+  },
+  "423": {
+    "given": "Barbe",
+    "surname": "METZINGER",
+    "birth": "1706",
+    "death": "1781",
+    "note": ""
+  },
+  "442": {
+    "given": "Nicolas",
+    "surname": "MANCK",
+    "birth": "1746",
+    "death": "",
+    "note": "Charpentier."
+  },
+  "443": {
+    "given": "Anne-Marie",
+    "surname": "PICARD",
+    "birth": "1751",
+    "death": "1828",
+    "note": ""
+  },
+  "444": {
+    "given": "Henry",
+    "surname": "BAUER",
+    "birth": "1711",
+    "death": "1760",
+    "note": "Laboureur. Également nommé BOUR."
+  },
+  "445": {
+    "given": "Anne Catherine",
+    "surname": "LAPP",
+    "birth": "1717",
+    "death": "",
+    "note": ""
+  },
+  "446": {
+    "given": "Pierre",
+    "surname": "WEIRICH",
+    "birth": "1705",
+    "death": "1780",
+    "note": "Tissier."
+  },
+  "447": {
+    "given": "Anne",
+    "surname": "HAMAN",
+    "birth": "1711",
+    "death": "1762",
+    "note": ""
+  },
+  "840": {
+    "given": "Jean Georges",
+    "surname": "MATHIEU",
+    "birth": "BEF 1688",
+    "death": "1766",
+    "note": "Dit Georges. Marchand, tanneur à Saint-Avold et maire en 1751."
+  },
+  "841": {
+    "given": "Suzanne",
+    "surname": "CHATILLON",
+    "birth": "ABT 1693",
+    "death": "1763",
+    "note": ""
+  },
+  "842": {
+    "given": "Baltazar",
+    "surname": "SIMONIN",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "843": {
+    "given": "Barbe",
+    "surname": "BECKER",
+    "birth": "1680",
+    "death": "",
+    "note": ""
+  },
+  "844": {
+    "given": "François",
+    "surname": "DURAND",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "845": {
+    "given": "Françoise",
+    "surname": "PERRIN",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "846": {
+    "given": "Jean",
+    "surname": "METZINGER",
+    "birth": "1681",
+    "death": "1741",
+    "note": "Tanneur."
+  },
+  "847": {
+    "given": "Barbe",
+    "surname": "KOUCH",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "884": {
+    "given": "Jean",
+    "surname": "MANCK",
+    "birth": "1724",
+    "death": "",
+    "note": ""
+  },
+  "885": {
+    "given": "Claire",
+    "surname": "FRIES",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "886": {
+    "given": "Joseph",
+    "surname": "PICARD",
+    "birth": "1717",
+    "death": "1763",
+    "note": ""
+  },
+  "887": {
+    "given": "Anne-Marie",
+    "surname": "FRIDERICH",
+    "birth": "1729",
+    "death": "1763",
+    "note": ""
+  },
+  "888": {
+    "given": "Heinrich",
+    "surname": "BOUR",
+    "birth": "ABT 1680",
+    "death": "1754",
+    "note": "Tailleur. Autres graphies BAUR et BAUER."
+  },
+  "889": {
+    "given": "Suzanne",
+    "surname": "WELSCH",
+    "birth": "1687",
+    "death": "",
+    "note": "Autre prénom indiqué, Suzanna. La mention « WELSCH ou 1687 » est incomplète. Année de naissance à vérifier."
+  },
+  "890": {
+    "given": "André",
+    "surname": "LAPP",
+    "birth": "1696",
+    "death": "1753",
+    "note": "Maître tailleur d’habits et maire."
+  },
+  "891": {
+    "given": "Anne Elisabeth",
+    "surname": "ADAM",
+    "birth": "1696",
+    "death": "1769",
+    "note": ""
+  },
+  "894": {
+    "given": "Jean Pierre",
+    "surname": "HAMANN",
+    "birth": "1672",
+    "death": "",
+    "note": "Laboureur."
+  },
+  "895": {
+    "given": "Catherine",
+    "surname": "BRANDT",
+    "birth": "",
+    "death": "1712",
+    "note": ""
+  },
+  "1680": {
+    "given": "François",
+    "surname": "MATHIEU",
+    "birth": "",
+    "death": "",
+    "note": "Marchand, maire de la Justice de Saint-Avold et échevin de Justice en 1696."
+  },
+  "1681": {
+    "given": "Catherine",
+    "surname": "RAPP",
+    "birth": "1660",
+    "death": "1743",
+    "note": "Autre graphie RAPPE. Selon la liste, morte à 83 ans dans l’église paroissiale de Saint-Avold."
+  },
+  "1682": {
+    "given": "Antoine",
+    "surname": "CHATILLON",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "1684": {
+    "given": "Didier",
+    "surname": "SIMONIN",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "1685": {
+    "given": "Marie",
+    "surname": "LEMONS",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "1686": {
+    "given": "Mathias",
+    "surname": "BECKER",
+    "birth": "1653",
+    "death": "1742",
+    "note": "Également prénommé Mathys. Marchand, maire de Saint-Avold en 1687 et échevin d’église."
+  },
+  "1687": {
+    "given": "Anne Jeanne",
+    "surname": "SPIEDEL",
+    "birth": "",
+    "death": "1720",
+    "note": "Également prénommée Anne Barbe. Autres graphies SPIDEL et SPITEL."
+  },
+  "1692": {
+    "given": "Jean Bernard",
+    "surname": "METZINGER",
+    "birth": "1648",
+    "death": "1711",
+    "note": "Maire."
+  },
+  "1693": {
+    "given": "Marguerite",
+    "surname": "LAURENT",
+    "birth": "",
+    "death": "",
+    "note": "Autre graphie LAURENS."
+  },
+  "1694": {
+    "given": "Nicolas",
+    "surname": "KOUCH",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "1695": {
+    "given": "Imet",
+    "surname": "HOLBACH",
+    "birth": "",
+    "death": "",
+    "note": "Également prénommée Irmine."
+  },
+  "1768": {
+    "given": "Mathias",
+    "surname": "MANCK",
+    "birth": "1677",
+    "death": "BEF 1744",
+    "note": "Également prénommé Mathieu."
+  },
+  "1769": {
+    "given": "Marie-Madeleine",
+    "surname": "SCHMITT",
+    "birth": "",
+    "death": "1761",
+    "note": ""
+  },
+  "1770": {
+    "given": "Nicolas",
+    "surname": "FRIES",
+    "birth": "BEF 1681",
+    "death": "1762",
+    "note": ""
+  },
+  "1771": {
+    "given": "Anne Catherine",
+    "surname": "SCHMIDT",
+    "birth": "",
+    "death": "AFT 1756",
+    "note": ""
+  },
+  "1772": {
+    "given": "Nicolas",
+    "surname": "PICARD",
+    "birth": "1673",
+    "death": "",
+    "note": "Cordonnier et maire. Germanophone."
+  },
+  "1773": {
+    "given": "Anne-Dorothée",
+    "surname": "HOERNER",
+    "birth": "",
+    "death": "1753",
+    "note": "Dite Dorothée. Autre graphie HERNERIN."
+  },
+  "1774": {
+    "given": "Philippe",
+    "surname": "FRIDRICQ",
+    "birth": "1690",
+    "death": "1762",
+    "note": "Forgeron et maréchal-ferrant."
+  },
+  "1775": {
+    "given": "Anne-Apoline",
+    "surname": "GERMAN",
+    "birth": "1691",
+    "death": "1752",
+    "note": ""
+  },
+  "1776": {
+    "given": "Adam",
+    "surname": "BAUER",
+    "birth": "ABT 1650",
+    "death": "AFT 1716",
+    "note": "Autres graphies BAUR et BOUR."
+  },
+  "1777": {
+    "given": "Marguerite",
+    "surname": "GILL",
+    "birth": "ABT 1650",
+    "death": "BEF 1716",
+    "note": ""
+  },
+  "1778": {
+    "given": "Sébastian",
+    "surname": "WELSCH",
+    "birth": "ABT 1650",
+    "death": "AFT 1716",
+    "note": ""
+  },
+  "1779": {
+    "given": "Angélica",
+    "surname": "SIEBENHAAR",
+    "birth": "ABT 1680",
+    "death": "1716",
+    "note": ""
+  },
+  "1780": {
+    "given": "Jean",
+    "surname": "LAPP",
+    "birth": "1663",
+    "death": "1716",
+    "note": "Mort frappé par la foudre près de Forbach."
+  },
+  "1781": {
+    "given": "Anne Marie",
+    "surname": "GLAD",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "1782": {
+    "given": "Georges",
+    "surname": "ADAM",
+    "birth": "1659",
+    "death": "1749",
+    "note": "Maréchal-ferrant."
+  },
+  "1783": {
+    "given": "Catherine",
+    "surname": "KLEIN",
+    "birth": "1660",
+    "death": "1736",
+    "note": ""
+  },
+  "1788": {
+    "given": "Pierre",
+    "surname": "HAMANN",
+    "birth": "1650",
+    "death": "1717",
+    "note": "Laboureur et maire de Seingbouse."
+  },
+  "1789": {
+    "given": "Anne Catherine",
+    "surname": "BECKER",
+    "birth": "1645",
+    "death": "1712",
+    "note": ""
+  },
+  "1790": {
+    "given": "Nicolas",
+    "surname": "BRANDT",
+    "birth": "1647",
+    "death": "",
+    "note": ""
+  },
+  "1791": {
+    "given": "Barbe",
+    "surname": "WAGNER",
+    "birth": "",
+    "death": "1731",
+    "note": ""
+  },
+  "3362": {
+    "given": "Henri",
+    "surname": "RAPP",
+    "birth": "",
+    "death": "1705",
+    "note": "Maître serrurier."
+  },
+  "3363": {
+    "given": "Marguerite",
+    "surname": "MANCK",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "3372": {
+    "given": "Jean",
+    "surname": "BECKER",
+    "birth": "ABT 1622",
+    "death": "",
+    "note": ""
+  },
+  "3373": {
+    "given": "Marie",
+    "surname": "LAUER",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "3384": {
+    "given": "Nicolas",
+    "surname": "METZINGER",
+    "birth": "",
+    "death": "1675",
+    "note": "Échevin. La liste donne aussi METZGER, METZIGER, BOUCHER, BOUCHY et BOUCHE."
+  },
+  "3385": {
+    "given": "Claudine",
+    "surname": "",
+    "birth": "",
+    "death": "1655",
+    "note": "Également prénommée Claude. Première épouse selon la liste. Nom de famille inconnu."
+  },
+  "3386": {
+    "given": "Jean",
+    "surname": "LAURENT",
+    "birth": "",
+    "death": "",
+    "note": "Autre graphie LORENS."
+  },
+  "3536": {
+    "given": "Mathieu Pierre",
+    "surname": "MANCK",
+    "birth": "BEF 1660",
+    "death": "BEF 1701",
+    "note": "Également prénommé Matz Peter."
+  },
+  "3537": {
+    "given": "Elisabeth",
+    "surname": "EVRARD",
+    "birth": "",
+    "death": "AFT 1701",
+    "note": "Autre graphie EBERHARD."
+  },
+  "3538": {
+    "given": "Simon",
+    "surname": "SCHMITT",
+    "birth": "",
+    "death": "",
+    "note": "La liste indique « Simon ( Nicolas ) » et « marchal ». Maire et maître-échevin. Également cité au n° 7102."
+  },
+  "3539": {
+    "given": "Suzanne",
+    "surname": "GRIES",
+    "birth": "1630",
+    "death": "1710",
+    "note": "Autre graphie GRIESS. Le renvoi n° 7103 indique une naissance avant 1643."
+  },
+  "3540": {
+    "given": "Otton",
+    "surname": "FRIES",
+    "birth": "ABT 1680",
+    "death": "",
+    "note": "Année incohérente avec la naissance de son fils Nicolas avant 1681. Filiation et dates à vérifier."
+  },
+  "3541": {
+    "given": "Christine",
+    "surname": "FELEK",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "3542": {
+    "given": "Jean Pierre",
+    "surname": "SCHMITT",
+    "birth": "ABT 1680",
+    "death": "",
+    "note": ""
+  },
+  "3543": {
+    "given": "Suzanne",
+    "surname": "COURDEVIN",
+    "birth": "",
+    "death": "1732",
+    "note": "Autre graphie CORDEVIN."
+  },
+  "3546": {
+    "given": "Jean",
+    "surname": "HOERNER",
+    "birth": "1657",
+    "death": "",
+    "note": "Cabaretier et échevin d’église."
+  },
+  "3547": {
+    "given": "Catherine",
+    "surname": "THIRY",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "3548": {
+    "given": "Jean-Renaud",
+    "surname": "FRIDERICH",
+    "birth": "",
+    "death": "",
+    "note": "Aussi nommé Jean-Renard FRIDRIQ. Maréchal-ferrant."
+  },
+  "3549": {
+    "given": "Claudine",
+    "surname": "SCHWARTZ",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "3550": {
+    "given": "Mathis",
+    "surname": "GERMAN",
+    "birth": "",
+    "death": "",
+    "note": "Tailleur d’habits et maire."
+  },
+  "3551": {
+    "given": "Suzanne",
+    "surname": "SCHMITT",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "3560": {
+    "given": "Jean",
+    "surname": "LAPP",
+    "birth": "1629",
+    "death": "1679",
+    "note": ""
+  },
+  "3561": {
+    "given": "Eve",
+    "surname": "SCHWARTZ",
+    "birth": "1631",
+    "death": "1736",
+    "note": "La liste la dit originaire du Luxembourg et lui attribue 105 ans au décès. Âge à vérifier."
+  },
+  "3562": {
+    "given": "Nicolas",
+    "surname": "ADAM",
+    "birth": "1639",
+    "death": "1707",
+    "note": "Maréchal-ferrant."
+  },
+  "3563": {
+    "given": "Irmine",
+    "surname": "BECKER",
+    "birth": "",
+    "death": "1693",
+    "note": ""
+  },
+  "3576": {
+    "given": "Nicolas",
+    "surname": "HAMANN",
+    "birth": "",
+    "death": "1674",
+    "note": ""
+  },
+  "3577": {
+    "given": "Anne Angélique",
+    "surname": "KOPP",
+    "birth": "",
+    "death": "",
+    "note": "Autre graphie KOP."
+  },
+  "3578": {
+    "given": "Adam",
+    "surname": "BECKER",
+    "birth": "1620",
+    "death": "1698",
+    "note": ""
+  },
+  "3579": {
+    "given": "Marguerite",
+    "surname": "MICHEL",
+    "birth": "1620",
+    "death": "1674",
+    "note": ""
+  },
+  "6724": {
+    "given": "Jean",
+    "surname": "RAPP",
+    "birth": "BEF 1615",
+    "death": "1656",
+    "note": ""
+  },
+  "6726": {
+    "given": "Nicolas",
+    "surname": "MANCK",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "6727": {
+    "given": "Suzanne",
+    "surname": "",
+    "birth": "",
+    "death": "",
+    "note": "Nom de famille inconnu."
+  },
+  "7076": {
+    "given": "Ebert",
+    "surname": "SCHMITT",
+    "birth": "1578",
+    "death": "1644",
+    "note": "Forgeron, meunier-huilier et échevin. La mention « maire en 1925 » est erronée, car elle est postérieure à sa mort. Également cité au n° 14204."
+  },
+  "7077": {
+    "given": "Marie Merchen",
+    "surname": "MANCK",
+    "birth": "BEF 1602",
+    "death": "",
+    "note": "Également citée au n° 14205. La liste donne deux couples de parents différents. Filiation à vérifier."
+  },
+  "7078": {
+    "given": "Johann",
+    "surname": "GRIES",
+    "birth": "",
+    "death": "",
+    "note": "Régent d’école. Également appelé Jean au n° 14206."
+  },
+  "7079": {
+    "given": "Cunégonde",
+    "surname": "",
+    "birth": "",
+    "death": "",
+    "note": "Nom de famille inconnu. Également citée au n° 14207."
+  },
+  "7084": {
+    "given": "Hans",
+    "surname": "SCHMITT",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "7092": {
+    "given": "",
+    "surname": "HÖRNER",
+    "birth": "",
+    "death": "",
+    "note": "Prénom inconnu."
+  },
+  "7096": {
+    "given": "Hans",
+    "surname": "FRIEDERICH",
+    "birth": "",
+    "death": "",
+    "note": "Également prénommé Jean. Tisserand et sergent de la Justice de Hombourg-Haut en 1663."
+  },
+  "7097": {
+    "given": "Madeleine",
+    "surname": "",
+    "birth": "",
+    "death": "",
+    "note": "Le document suggère le nom EHN sans le confirmer."
+  },
+  "7098": {
+    "given": "Nicolas",
+    "surname": "SCHWARTZ",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "7100": {
+    "given": "Michel",
+    "surname": "GERMAN",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "7101": {
+    "given": "Anne",
+    "surname": "WEBER",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "7152": {
+    "given": "Jean",
+    "surname": "HAMANN",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "7153": {
+    "given": "",
+    "surname": "LAUER",
+    "birth": "",
+    "death": "",
+    "note": "Prénom inconnu."
+  },
+  "7156": {
+    "given": "Barthelemy",
+    "surname": "BECKER",
+    "birth": "",
+    "death": "",
+    "note": ""
+  },
+  "7157": {
+    "given": "Anna",
+    "surname": "",
+    "birth": "",
+    "death": "",
+    "note": "Nom de famille inconnu."
+  },
+  "14154": {
+    "given": "Thilman",
+    "surname": "MANCK",
+    "birth": "ABT 1558",
+    "death": "ABT 1624",
+    "note": "Également appelé Thil MANCHEN. Filiation de Marie Merchen MANCK à vérifier."
+  },
+  "14155": {
+    "given": "Suzanne Christina",
+    "surname": "",
+    "birth": "ABT 1580",
+    "death": "1617",
+    "note": "Le document indique « dite Sina Glad ou Katrin ». Nom de famille inconnu. Filiation de Marie Merchen MANCK à vérifier."
+  },
+  "14168": {
+    "given": "Diedrich",
+    "surname": "SCHMITT",
+    "birth": "",
+    "death": "",
+    "note": "Dit « der Jung » et WAFFENSCHMITT. Armurier. La liste mentionne 1592 sans préciser la nature de la date."
+  },
+  "14169": {
+    "given": "Catherine",
+    "surname": "",
+    "birth": "",
+    "death": "",
+    "note": "Nom de famille inconnu."
+  },
+  "14192": {
+    "given": "Collas",
+    "surname": "FRIEDERICH",
+    "birth": "ABT 1600",
+    "death": "BEF 1692",
+    "note": ""
+  },
+  "14200": {
+    "given": "Simpt",
+    "surname": "GERMAN",
+    "birth": "",
+    "death": "1594",
+    "note": "Huilier, meunier au moulin à huile."
+  },
+  "14201": {
+    "given": "Elsgen",
+    "surname": "",
+    "birth": "",
+    "death": "",
+    "note": "Également prénommée Elisabeth. Nom de famille inconnu."
+  },
+  "14202": {
+    "given": "Hans Clessien",
+    "surname": "WEBER",
+    "birth": "",
+    "death": "",
+    "note": "Tisseur de laine."
+  },
+  "28308": {
+    "given": "Adam",
+    "surname": "MANCK",
+    "birth": "ABT 1530",
+    "death": "",
+    "note": "Également cité au n° 56820."
+  },
+  "28309": {
+    "given": "Christina",
+    "surname": "",
+    "birth": "",
+    "death": "",
+    "note": "Nom de famille inconnu. Également citée au n° 56821."
+  },
+  "28336": {
+    "given": "Diedrich",
+    "surname": "SCHMITT",
+    "birth": "",
+    "death": "1624",
+    "note": "Dit « der Alt ». Maître forgeron et maître armurier. Maire de Hombourg en 1604 et 1605."
+  },
+  "28337": {
+    "given": "Appel",
+    "surname": "",
+    "birth": "",
+    "death": "",
+    "note": "Nom de famille inconnu."
+  },
+  "28410": {
+    "given": "Thiel",
+    "surname": "MÄNCK",
+    "birth": "",
+    "death": "",
+    "note": "Échevin. Possible doublon de Thilman MANCK au n° 14154. Filiation à vérifier."
+  },
+  "28411": {
+    "given": "Christina",
+    "surname": "",
+    "birth": "",
+    "death": "",
+    "note": "Nom de famille inconnu. Possible doublon de Suzanne Christina au n° 14155. Filiation à vérifier."
+  }
+}

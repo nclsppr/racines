@@ -1,0 +1,2087 @@
+0 HEAD
+1 SOUR AlbumFamille
+2 NAME Arbre de Nicolas Pieper
+1 SUBM @U1@
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @U1@ SUBM
+1 NAME Nicolas /Pieper/
+0 @I1@ INDI
+1 NAME Nicolas /PIEPER/
+2 GIVN Nicolas
+2 SURN PIEPER
+1 SEX M
+1 BIRT
+2 DATE 10 SEP 1992
+2 PLAC Saint-Avold, Moselle, France
+1 FAMC @F1@
+1 NOTE L’acte de naissance de 1992 nomme Gérard Léon Pieper et Chantal Leydinger comme parents.
+1 SOUR @SA@
+1 SOUR @SB@
+0 @I2@ INDI
+1 NAME Gérard Léon /PIEPER/
+2 GIVN Gérard Léon
+2 SURN PIEPER
+1 SEX M
+1 BIRT
+2 DATE 13 AUG 1959
+2 PLAC Merlebach, Moselle, France
+1 DEAT
+2 DATE 23 AUG 2016
+2 PLAC Forbach, Moselle, France
+1 FAMC @F2@
+1 FAMS @F1@
+1 NOTE La fiche Pieper–Breyer cite Gérard avec sa date de naissance, son épouse Chantal et leur fils Nicolas. Le
+2 CONT fichier Insee renvoie à l’acte de décès n° 375.
+1 SOUR @SA@
+1 SOUR @SB@
+1 SOUR @SF@
+1 SOUR @SG@
+0 @I3@ INDI
+1 NAME Chantal /LEYDINGER/
+2 GIVN Chantal
+2 SURN LEYDINGER
+1 SEX F
+1 BIRT
+2 DATE 10 JUN 1960
+2 PLAC Creutzwald, Moselle, France
+1 FAMS @F1@
+1 NOTE Nom d’usage Pieper. Ses parents restent à identifier dans son acte de naissance avec filiation ou dans
+2 CONT l’acte de mariage du couple.
+1 SOUR @SA@
+1 SOUR @SB@
+1 SOUR @SF@
+0 @I4@ INDI
+1 NAME Friederic Guillaume Nicolas /PIEPER/
+2 GIVN Friederic Guillaume Nicolas
+2 SURN PIEPER
+2 NICK Willy
+1 SEX M
+1 BIRT
+2 DATE 9 JAN 1914
+2 PLAC Merlebach, Moselle, France
+1 DEAT
+2 DATE 25 OCT 1988
+2 PLAC Freyming-Merlebach, Moselle, France
+1 FAMC @F4@
+1 FAMS @F2@
+1 NOTE Dit « Willy ». Les documents familiaux l’appellent Frédéric Guillaume ou Guillaume. Le fichier Insee
+2 CONT indique FRIEDERIC GUILLAUME NICOLAS et renvoie à l’acte n° 301.
+1 SOUR @SB@
+1 SOUR @SC@
+1 SOUR @SD@
+1 SOUR @SH@
+0 @I5@ INDI
+1 NAME Marguerite Yvette /BREYER/
+2 GIVN Marguerite Yvette
+2 SURN BREYER
+1 SEX F
+1 BIRT
+2 DATE 30 JAN 1928
+2 PLAC Freyming-Merlebach, Moselle, France
+1 DEAT
+2 DATE 16 OCT 1997
+2 PLAC Forbach, Moselle, France
+1 FAMS @F2@
+1 NOTE Appelée Yvette dans la famille. La commune de naissance suit le libellé de l’Insee, postérieur à la fusion
+2 CONT de 1971. L’acte de décès n° 379 peut préciser ses parents.
+1 SOUR @SB@
+1 SOUR @SD@
+1 SOUR @SI@
+0 @I8@ INDI
+1 NAME Auguste /PIEPER/
+2 GIVN Auguste
+2 SURN PIEPER
+1 SEX M
+1 BIRT
+2 DATE 10 MAR 1866
+2 PLAC Sarrelouis (Saarlouis), Sarre, Allemagne
+1 DEAT
+2 DATE 3 JUN 1920
+2 PLAC Merlebach, Moselle, France
+1 FAMS @F4@
+1 NOTE Plombier. Selon le tableau familial, en France depuis 1884, installé à Merlebach le 3 juin 1903. Son
+2 CONT mariage de 1901 et sa naissance à Sarrelouis sont à rechercher.
+1 SOUR @SC@
+1 SOUR @SD@
+0 @I9@ INDI
+1 NAME Marguerite /MULLER/
+2 GIVN Marguerite
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE JUL 1873
+2 PLAC Merlebach, Moselle, France
+1 DEAT
+2 DATE 8 JAN 1951
+1 FAMC @F9@
+1 FAMS @F4@
+1 NOTE Le 20 juillet figure sur le portrait et les tableaux Pieper–Muller. Le tableau Muller–Dorr donne le 22. Le
+2 CONT jour reste à vérifier dans le registre.
+1 SOUR @SC@
+1 SOUR @SD@
+1 SOUR @SE@
+0 @I18@ INDI
+1 NAME Pierre /MULLER/
+2 GIVN Pierre
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 9 AUG 1844
+1 DEAT
+2 DATE 30 APR 1918
+1 FAMC @F18@
+1 FAMS @F9@
+1 NOTE Garde champêtre.
+1 NOTE Liste Muller, numéro d’origine 26. Filiation familiale à vérifier par les actes.
+1 SOUR @SC@
+1 SOUR @SE@
+0 @I19@ INDI
+1 NAME Marie /DORR/
+2 GIVN Marie
+2 SURN DORR
+1 SEX F
+1 BIRT
+2 DATE 1845
+1 DEAT
+2 DATE 1 SEP 1920
+1 FAMC @F19@
+1 FAMS @F9@
+1 NOTE Aussi écrit Dor. La liste donne 1845. Le 21 juin 1873 du tableau familial est impossible pour une épouse
+2 CONT mariée en 1872. Naissance à vérifier.
+1 NOTE Liste Muller, numéro d’origine 27. Filiation familiale à vérifier par les actes.
+1 SOUR @SC@
+1 SOUR @SE@
+0 @I36@ INDI
+1 NAME François /MULLER/
+2 GIVN François
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 1816
+1 FAMC @F36@
+1 FAMS @F18@
+1 NOTE Cloutier.
+1 NOTE Liste Muller, numéro d’origine 52. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I37@ INDI
+1 NAME Catherine /FOLTZ/
+2 GIVN Catherine
+2 SURN FOLTZ
+1 SEX F
+1 BIRT
+2 DATE 1808
+1 DEAT
+2 DATE 1849
+1 FAMC @F37@
+1 FAMS @F18@
+1 NOTE Liste Muller, numéro d’origine 53. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I38@ INDI
+1 NAME Jean Jacques /DOR/
+2 GIVN Jean Jacques
+2 SURN DOR
+1 SEX M
+1 BIRT
+2 DATE 1825
+1 DEAT
+2 DATE 1895
+1 FAMC @F38@
+1 FAMS @F19@
+1 NOTE Dit Jacques. Maçon.
+1 NOTE Liste Muller, numéro d’origine 54. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I39@ INDI
+1 NAME Victorine /MANQUE/
+2 GIVN Victorine
+2 SURN MANQUE
+1 SEX F
+1 BIRT
+2 DATE 1823
+1 DEAT
+2 DATE 1889
+1 FAMC @F39@
+1 FAMS @F19@
+1 NOTE La liste emploie la graphie MANCK pour son père.
+1 NOTE Liste Muller, numéro d’origine 55. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I72@ INDI
+1 NAME Pierre /MULLER/
+2 GIVN Pierre
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 1789
+1 DEAT
+2 DATE 1860
+1 FAMC @F72@
+1 FAMS @F36@
+1 NOTE Cloutier.
+1 NOTE Liste Muller, numéro d’origine 104. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I73@ INDI
+1 NAME Catherine /MATHIEU/
+2 GIVN Catherine
+2 SURN MATHIEU
+1 SEX F
+1 BIRT
+2 DATE 1787
+1 DEAT
+2 DATE 1862
+1 FAMC @F73@
+1 FAMS @F36@
+1 NOTE Liste Muller, numéro d’origine 105. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I74@ INDI
+1 NAME Jean /FOLTZ/
+2 GIVN Jean
+2 SURN FOLTZ
+1 SEX M
+1 FAMS @F37@
+1 NOTE Liste Muller, numéro d’origine 106. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I75@ INDI
+1 NAME Catherine /TAVAILLON/
+2 GIVN Catherine
+2 SURN TAVAILLON
+1 SEX F
+1 FAMS @F37@
+1 NOTE Liste Muller, numéro d’origine 107. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I76@ INDI
+1 NAME Jean /DOR/
+2 GIVN Jean
+2 SURN DOR
+1 SEX M
+1 FAMS @F38@
+1 NOTE Tisserand.
+1 NOTE Liste Muller, numéro d’origine 108. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I77@ INDI
+1 NAME Anna /KIEFFER/
+2 GIVN Anna
+2 SURN KIEFFER
+1 SEX F
+1 FAMS @F38@
+1 NOTE Liste Muller, numéro d’origine 109. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I78@ INDI
+1 NAME Nicolas /MANCK/
+2 GIVN Nicolas
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1792
+1 DEAT
+2 DATE 1880
+1 FAMC @F78@
+1 FAMS @F39@
+1 NOTE Charpentier. La liste ne renseigne pas son père au n° d’origine 220.
+1 NOTE Liste Muller, numéro d’origine 110. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I79@ INDI
+1 NAME Catherine /BOUR/
+2 GIVN Catherine
+2 SURN BOUR
+1 SEX F
+1 BIRT
+2 DATE 1792
+1 DEAT
+2 DATE 1862
+1 FAMC @F79@
+1 FAMS @F39@
+1 NOTE Liste Muller, numéro d’origine 111. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I144@ INDI
+1 NAME Nicolas /MULLER/
+2 GIVN Nicolas
+2 SURN MULLER
+1 SEX M
+1 FAMS @F72@
+1 NOTE Liste Muller, numéro d’origine 208. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I145@ INDI
+1 NAME Elisabeth /MULLER/
+2 GIVN Elisabeth
+2 SURN MULLER
+1 SEX F
+1 FAMS @F72@
+1 NOTE Liste Muller, numéro d’origine 209. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I146@ INDI
+1 NAME Jean Henri /MATHIEU/
+2 GIVN Jean Henri
+2 SURN MATHIEU
+1 SEX M
+1 BIRT
+2 DATE 1748
+1 DEAT
+2 DATE 1788
+1 FAMC @F146@
+1 FAMS @F73@
+1 NOTE Militaire. Le document indique « Jean Henri ou Henry ».
+1 NOTE Liste Muller, numéro d’origine 210. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I147@ INDI
+1 NAME Anne-Marie /DURAND/
+2 GIVN Anne-Marie
+2 SURN DURAND
+1 SEX F
+1 BIRT
+2 DATE 1752
+1 DEAT
+2 DATE 1829
+1 FAMC @F147@
+1 FAMS @F73@
+1 NOTE Variante du nom de famille DURANT.
+1 NOTE Liste Muller, numéro d’origine 211. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I157@ INDI
+1 NAME Anne-Marie /MANCK/
+2 GIVN Anne-Marie
+2 SURN MANCK
+1 SEX F
+1 BIRT
+2 DATE 1770
+1 FAMC @F157@
+1 FAMS @F78@
+1 NOTE L’année de décès est incomplète dans la liste (« 181- »).
+1 NOTE Liste Muller, numéro d’origine 221. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I158@ INDI
+1 NAME Jean /BOUR/
+2 GIVN Jean
+2 SURN BOUR
+1 SEX M
+1 BIRT
+2 DATE 1745
+1 DEAT
+2 DATE AFT 1813
+1 FAMC @F158@
+1 FAMS @F79@
+1 NOTE Laboureur. Également nommé BAUER.
+1 NOTE Liste Muller, numéro d’origine 222. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I159@ INDI
+1 NAME Anne-Marie /VIRIG/
+2 GIVN Anne-Marie
+2 SURN VIRIG
+1 SEX F
+1 BIRT
+2 DATE 1751
+1 DEAT
+2 DATE AFT 1813
+1 FAMC @F159@
+1 FAMS @F79@
+1 NOTE Également prénommée Maria. Autres graphies du nom de famille WEYERIG et WEYRICH.
+1 NOTE Liste Muller, numéro d’origine 223. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I292@ INDI
+1 NAME Antoine /MATHIEU/
+2 GIVN Antoine
+2 SURN MATHIEU
+1 SEX M
+1 BIRT
+2 DATE 1716
+1 DEAT
+2 DATE 1779
+1 FAMC @F292@
+1 FAMS @F146@
+1 NOTE Bourgeois de Saint-Avold.
+1 NOTE Liste Muller, numéro d’origine 420. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I293@ INDI
+1 NAME Marie Barbe /SIMONIN/
+2 GIVN Marie Barbe
+2 SURN SIMONIN
+1 SEX F
+1 BIRT
+2 DATE ABT 1719
+1 DEAT
+2 DATE 1760
+1 FAMC @F293@
+1 FAMS @F146@
+1 NOTE Liste Muller, numéro d’origine 421. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I294@ INDI
+1 NAME Pierre /DURAND/
+2 GIVN Pierre
+2 SURN DURAND
+1 SEX M
+1 BIRT
+2 DATE 1716
+1 DEAT
+2 DATE 1779
+1 FAMC @F294@
+1 FAMS @F147@
+1 NOTE Liste Muller, numéro d’origine 422. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I295@ INDI
+1 NAME Barbe /METZINGER/
+2 GIVN Barbe
+2 SURN METZINGER
+1 SEX F
+1 BIRT
+2 DATE 1706
+1 DEAT
+2 DATE 1781
+1 FAMC @F295@
+1 FAMS @F147@
+1 NOTE Liste Muller, numéro d’origine 423. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I314@ INDI
+1 NAME Nicolas /MANCK/
+2 GIVN Nicolas
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1746
+1 FAMC @F314@
+1 FAMS @F157@
+1 NOTE Charpentier.
+1 NOTE Liste Muller, numéro d’origine 442. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I315@ INDI
+1 NAME Anne-Marie /PICARD/
+2 GIVN Anne-Marie
+2 SURN PICARD
+1 SEX F
+1 BIRT
+2 DATE 1751
+1 DEAT
+2 DATE 1828
+1 FAMC @F315@
+1 FAMS @F157@
+1 NOTE Liste Muller, numéro d’origine 443. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I316@ INDI
+1 NAME Henry /BAUER/
+2 GIVN Henry
+2 SURN BAUER
+1 SEX M
+1 BIRT
+2 DATE 1711
+1 DEAT
+2 DATE 1760
+1 FAMC @F316@
+1 FAMS @F158@
+1 NOTE Laboureur. Également nommé BOUR.
+1 NOTE Liste Muller, numéro d’origine 444. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I317@ INDI
+1 NAME Anne Catherine /LAPP/
+2 GIVN Anne Catherine
+2 SURN LAPP
+1 SEX F
+1 BIRT
+2 DATE 1717
+1 FAMC @F317@
+1 FAMS @F158@
+1 NOTE Liste Muller, numéro d’origine 445. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I318@ INDI
+1 NAME Pierre /WEIRICH/
+2 GIVN Pierre
+2 SURN WEIRICH
+1 SEX M
+1 BIRT
+2 DATE 1705
+1 DEAT
+2 DATE 1780
+1 FAMS @F159@
+1 NOTE Tissier.
+1 NOTE Liste Muller, numéro d’origine 446. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I319@ INDI
+1 NAME Anne /HAMAN/
+2 GIVN Anne
+2 SURN HAMAN
+1 SEX F
+1 BIRT
+2 DATE 1711
+1 DEAT
+2 DATE 1762
+1 FAMC @F319@
+1 FAMS @F159@
+1 NOTE Liste Muller, numéro d’origine 447. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I584@ INDI
+1 NAME Jean Georges /MATHIEU/
+2 GIVN Jean Georges
+2 SURN MATHIEU
+1 SEX M
+1 BIRT
+2 DATE BEF 1688
+1 DEAT
+2 DATE 1766
+1 FAMC @F584@
+1 FAMS @F292@
+1 NOTE Dit Georges. Marchand, tanneur à Saint-Avold et maire en 1751.
+1 NOTE Liste Muller, numéro d’origine 840. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I585@ INDI
+1 NAME Suzanne /CHATILLON/
+2 GIVN Suzanne
+2 SURN CHATILLON
+1 SEX F
+1 BIRT
+2 DATE ABT 1693
+1 DEAT
+2 DATE 1763
+1 FAMC @F585@
+1 FAMS @F292@
+1 NOTE Liste Muller, numéro d’origine 841. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I586@ INDI
+1 NAME Baltazar /SIMONIN/
+2 GIVN Baltazar
+2 SURN SIMONIN
+1 SEX M
+1 FAMC @F586@
+1 FAMS @F293@
+1 NOTE Liste Muller, numéro d’origine 842. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I587@ INDI
+1 NAME Barbe /BECKER/
+2 GIVN Barbe
+2 SURN BECKER
+1 SEX F
+1 BIRT
+2 DATE 1680
+1 FAMC @F587@
+1 FAMS @F293@
+1 NOTE Liste Muller, numéro d’origine 843. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I588@ INDI
+1 NAME François /DURAND/
+2 GIVN François
+2 SURN DURAND
+1 SEX M
+1 FAMS @F294@
+1 NOTE Liste Muller, numéro d’origine 844. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I589@ INDI
+1 NAME Françoise /PERRIN/
+2 GIVN Françoise
+2 SURN PERRIN
+1 SEX F
+1 FAMS @F294@
+1 NOTE Liste Muller, numéro d’origine 845. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I590@ INDI
+1 NAME Jean /METZINGER/
+2 GIVN Jean
+2 SURN METZINGER
+1 SEX M
+1 BIRT
+2 DATE 1681
+1 DEAT
+2 DATE 1741
+1 FAMC @F590@
+1 FAMS @F295@
+1 NOTE Tanneur.
+1 NOTE Liste Muller, numéro d’origine 846. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I591@ INDI
+1 NAME Barbe /KOUCH/
+2 GIVN Barbe
+2 SURN KOUCH
+1 SEX F
+1 FAMC @F591@
+1 FAMS @F295@
+1 NOTE Liste Muller, numéro d’origine 847. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I628@ INDI
+1 NAME Jean /MANCK/
+2 GIVN Jean
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1724
+1 FAMC @F628@
+1 FAMS @F314@
+1 NOTE Liste Muller, numéro d’origine 884. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I629@ INDI
+1 NAME Claire /FRIES/
+2 GIVN Claire
+2 SURN FRIES
+1 SEX F
+1 FAMC @F629@
+1 FAMS @F314@
+1 NOTE Liste Muller, numéro d’origine 885. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I630@ INDI
+1 NAME Joseph /PICARD/
+2 GIVN Joseph
+2 SURN PICARD
+1 SEX M
+1 BIRT
+2 DATE 1717
+1 DEAT
+2 DATE 1763
+1 FAMC @F630@
+1 FAMS @F315@
+1 NOTE Liste Muller, numéro d’origine 886. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I631@ INDI
+1 NAME Anne-Marie /FRIDERICH/
+2 GIVN Anne-Marie
+2 SURN FRIDERICH
+1 SEX F
+1 BIRT
+2 DATE 1729
+1 DEAT
+2 DATE 1763
+1 FAMC @F631@
+1 FAMS @F315@
+1 NOTE Liste Muller, numéro d’origine 887. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I632@ INDI
+1 NAME Heinrich /BOUR/
+2 GIVN Heinrich
+2 SURN BOUR
+1 SEX M
+1 BIRT
+2 DATE ABT 1680
+1 DEAT
+2 DATE 1754
+1 FAMC @F632@
+1 FAMS @F316@
+1 NOTE Tailleur. Autres graphies BAUR et BAUER.
+1 NOTE Liste Muller, numéro d’origine 888. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I633@ INDI
+1 NAME Suzanne /WELSCH/
+2 GIVN Suzanne
+2 SURN WELSCH
+1 SEX F
+1 FAMC @F633@
+1 FAMS @F316@
+1 NOTE Autre prénom indiqué, Suzanna. La mention « WELSCH ou 1687 » est incomplète. Année de naissance à vérifier.
+1 NOTE Liste Muller, numéro d’origine 889. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I634@ INDI
+1 NAME André /LAPP/
+2 GIVN André
+2 SURN LAPP
+1 SEX M
+1 BIRT
+2 DATE 1696
+1 DEAT
+2 DATE 1753
+1 FAMC @F634@
+1 FAMS @F317@
+1 NOTE Maître tailleur d’habits et maire.
+1 NOTE Liste Muller, numéro d’origine 890. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I635@ INDI
+1 NAME Anne Elisabeth /ADAM/
+2 GIVN Anne Elisabeth
+2 SURN ADAM
+1 SEX F
+1 BIRT
+2 DATE 1696
+1 DEAT
+2 DATE 1769
+1 FAMC @F635@
+1 FAMS @F317@
+1 NOTE Liste Muller, numéro d’origine 891. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I638@ INDI
+1 NAME Jean Pierre /HAMANN/
+2 GIVN Jean Pierre
+2 SURN HAMANN
+1 SEX M
+1 BIRT
+2 DATE 1672
+1 FAMC @F638@
+1 FAMS @F319@
+1 NOTE Laboureur.
+1 NOTE Liste Muller, numéro d’origine 894. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I639@ INDI
+1 NAME Catherine /BRANDT/
+2 GIVN Catherine
+2 SURN BRANDT
+1 SEX F
+1 DEAT
+2 DATE 1712
+1 FAMC @F639@
+1 FAMS @F319@
+1 NOTE Liste Muller, numéro d’origine 895. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1168@ INDI
+1 NAME François /MATHIEU/
+2 GIVN François
+2 SURN MATHIEU
+1 SEX M
+1 FAMS @F584@
+1 NOTE Marchand, maire de la Justice de Saint-Avold et échevin de Justice en 1696.
+1 NOTE Liste Muller, numéro d’origine 1680. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1169@ INDI
+1 NAME Catherine /RAPP/
+2 GIVN Catherine
+2 SURN RAPP
+1 SEX F
+1 BIRT
+2 DATE 1660
+1 DEAT
+2 DATE 1743
+1 FAMC @F1169@
+1 FAMS @F584@
+1 NOTE Autre graphie RAPPE. Selon la liste, morte à 83 ans dans l’église paroissiale de Saint-Avold.
+1 NOTE Liste Muller, numéro d’origine 1681. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1170@ INDI
+1 NAME Antoine /CHATILLON/
+2 GIVN Antoine
+2 SURN CHATILLON
+1 SEX M
+1 FAMS @F585@
+1 NOTE Liste Muller, numéro d’origine 1682. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1172@ INDI
+1 NAME Didier /SIMONIN/
+2 GIVN Didier
+2 SURN SIMONIN
+1 SEX M
+1 FAMS @F586@
+1 NOTE Liste Muller, numéro d’origine 1684. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1173@ INDI
+1 NAME Marie /LEMONS/
+2 GIVN Marie
+2 SURN LEMONS
+1 SEX F
+1 FAMS @F586@
+1 NOTE Liste Muller, numéro d’origine 1685. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1174@ INDI
+1 NAME Mathias /BECKER/
+2 GIVN Mathias
+2 SURN BECKER
+1 SEX M
+1 BIRT
+2 DATE 1653
+1 DEAT
+2 DATE 1742
+1 FAMC @F1174@
+1 FAMS @F587@
+1 NOTE Également prénommé Mathys. Marchand, maire de Saint-Avold en 1687 et échevin d’église.
+1 NOTE Liste Muller, numéro d’origine 1686. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1175@ INDI
+1 NAME Anne Jeanne /SPIEDEL/
+2 GIVN Anne Jeanne
+2 SURN SPIEDEL
+1 SEX F
+1 DEAT
+2 DATE 1720
+1 FAMS @F587@
+1 NOTE Également prénommée Anne Barbe. Autres graphies SPIDEL et SPITEL.
+1 NOTE Liste Muller, numéro d’origine 1687. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1180@ INDI
+1 NAME Jean Bernard /METZINGER/
+2 GIVN Jean Bernard
+2 SURN METZINGER
+1 SEX M
+1 BIRT
+2 DATE 1648
+1 DEAT
+2 DATE 1711
+1 FAMC @F1180@
+1 FAMS @F590@
+1 NOTE Maire.
+1 NOTE Liste Muller, numéro d’origine 1692. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1181@ INDI
+1 NAME Marguerite /LAURENT/
+2 GIVN Marguerite
+2 SURN LAURENT
+1 SEX F
+1 FAMC @F1181@
+1 FAMS @F590@
+1 NOTE Autre graphie LAURENS.
+1 NOTE Liste Muller, numéro d’origine 1693. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1182@ INDI
+1 NAME Nicolas /KOUCH/
+2 GIVN Nicolas
+2 SURN KOUCH
+1 SEX M
+1 FAMS @F591@
+1 NOTE Liste Muller, numéro d’origine 1694. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1183@ INDI
+1 NAME Imet /HOLBACH/
+2 GIVN Imet
+2 SURN HOLBACH
+1 SEX F
+1 FAMS @F591@
+1 NOTE Également prénommée Irmine.
+1 NOTE Liste Muller, numéro d’origine 1695. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1256@ INDI
+1 NAME Mathias /MANCK/
+2 GIVN Mathias
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1677
+1 DEAT
+2 DATE BEF 1744
+1 FAMC @F1256@
+1 FAMS @F628@
+1 NOTE Également prénommé Mathieu.
+1 NOTE Liste Muller, numéro d’origine 1768. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1257@ INDI
+1 NAME Marie-Madeleine /SCHMITT/
+2 GIVN Marie-Madeleine
+2 SURN SCHMITT
+1 SEX F
+1 DEAT
+2 DATE 1761
+1 FAMC @F1257@
+1 FAMS @F628@
+1 NOTE Liste Muller, numéro d’origine 1769. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1258@ INDI
+1 NAME Nicolas /FRIES/
+2 GIVN Nicolas
+2 SURN FRIES
+1 SEX M
+1 BIRT
+2 DATE BEF 1681
+1 DEAT
+2 DATE 1762
+1 FAMC @F1258@
+1 FAMS @F629@
+1 NOTE Liste Muller, numéro d’origine 1770. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1259@ INDI
+1 NAME Anne Catherine /SCHMIDT/
+2 GIVN Anne Catherine
+2 SURN SCHMIDT
+1 SEX F
+1 DEAT
+2 DATE AFT 1756
+1 FAMC @F1259@
+1 FAMS @F629@
+1 NOTE Liste Muller, numéro d’origine 1771. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1260@ INDI
+1 NAME Nicolas /PICARD/
+2 GIVN Nicolas
+2 SURN PICARD
+1 SEX M
+1 BIRT
+2 DATE 1673
+1 FAMS @F630@
+1 NOTE Cordonnier et maire. Germanophone.
+1 NOTE Liste Muller, numéro d’origine 1772. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1261@ INDI
+1 NAME Anne-Dorothée /HOERNER/
+2 GIVN Anne-Dorothée
+2 SURN HOERNER
+1 SEX F
+1 DEAT
+2 DATE 1753
+1 FAMC @F1261@
+1 FAMS @F630@
+1 NOTE Dite Dorothée. Autre graphie HERNERIN.
+1 NOTE Liste Muller, numéro d’origine 1773. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1262@ INDI
+1 NAME Philippe /FRIDRICQ/
+2 GIVN Philippe
+2 SURN FRIDRICQ
+1 SEX M
+1 BIRT
+2 DATE 1690
+1 DEAT
+2 DATE 1762
+1 FAMC @F1262@
+1 FAMS @F631@
+1 NOTE Forgeron et maréchal-ferrant.
+1 NOTE Liste Muller, numéro d’origine 1774. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1263@ INDI
+1 NAME Anne-Apoline /GERMAN/
+2 GIVN Anne-Apoline
+2 SURN GERMAN
+1 SEX F
+1 BIRT
+2 DATE 1691
+1 DEAT
+2 DATE 1752
+1 FAMC @F1263@
+1 FAMS @F631@
+1 NOTE Liste Muller, numéro d’origine 1775. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1264@ INDI
+1 NAME Adam /BAUER/
+2 GIVN Adam
+2 SURN BAUER
+1 SEX M
+1 BIRT
+2 DATE ABT 1650
+1 DEAT
+2 DATE AFT 1716
+1 FAMS @F632@
+1 NOTE Autres graphies BAUR et BOUR.
+1 NOTE Liste Muller, numéro d’origine 1776. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1265@ INDI
+1 NAME Marguerite /GILL/
+2 GIVN Marguerite
+2 SURN GILL
+1 SEX F
+1 BIRT
+2 DATE ABT 1650
+1 DEAT
+2 DATE BEF 1716
+1 FAMS @F632@
+1 NOTE Liste Muller, numéro d’origine 1777. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1266@ INDI
+1 NAME Sébastian /WELSCH/
+2 GIVN Sébastian
+2 SURN WELSCH
+1 SEX M
+1 BIRT
+2 DATE ABT 1650
+1 DEAT
+2 DATE AFT 1716
+1 FAMS @F633@
+1 NOTE Liste Muller, numéro d’origine 1778. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1267@ INDI
+1 NAME Angélica /SIEBENHAAR/
+2 GIVN Angélica
+2 SURN SIEBENHAAR
+1 SEX F
+1 BIRT
+2 DATE ABT 1680
+1 DEAT
+2 DATE 1716
+1 FAMS @F633@
+1 NOTE Liste Muller, numéro d’origine 1779. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1268@ INDI
+1 NAME Jean /LAPP/
+2 GIVN Jean
+2 SURN LAPP
+1 SEX M
+1 BIRT
+2 DATE 1663
+1 DEAT
+2 DATE 1716
+1 FAMC @F1268@
+1 FAMS @F634@
+1 NOTE Mort frappé par la foudre près de Forbach.
+1 NOTE Liste Muller, numéro d’origine 1780. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1269@ INDI
+1 NAME Anne Marie /GLAD/
+2 GIVN Anne Marie
+2 SURN GLAD
+1 SEX F
+1 FAMC @F1269@
+1 FAMS @F634@
+1 NOTE Liste Muller, numéro d’origine 1781. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1270@ INDI
+1 NAME Georges /ADAM/
+2 GIVN Georges
+2 SURN ADAM
+1 SEX M
+1 BIRT
+2 DATE 1659
+1 DEAT
+2 DATE 1749
+1 FAMS @F635@
+1 NOTE Maréchal-ferrant.
+1 NOTE Liste Muller, numéro d’origine 1782. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1271@ INDI
+1 NAME Catherine /KLEIN/
+2 GIVN Catherine
+2 SURN KLEIN
+1 SEX F
+1 BIRT
+2 DATE 1660
+1 DEAT
+2 DATE 1736
+1 FAMS @F635@
+1 NOTE Liste Muller, numéro d’origine 1783. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1276@ INDI
+1 NAME Pierre /HAMANN/
+2 GIVN Pierre
+2 SURN HAMANN
+1 SEX M
+1 BIRT
+2 DATE 1650
+1 DEAT
+2 DATE 1717
+1 FAMC @F1276@
+1 FAMS @F638@
+1 NOTE Laboureur et maire de Seingbouse.
+1 NOTE Liste Muller, numéro d’origine 1788. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1277@ INDI
+1 NAME Anne Catherine /BECKER/
+2 GIVN Anne Catherine
+2 SURN BECKER
+1 SEX F
+1 BIRT
+2 DATE 1645
+1 DEAT
+2 DATE 1712
+1 FAMC @F1277@
+1 FAMS @F638@
+1 NOTE Liste Muller, numéro d’origine 1789. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1278@ INDI
+1 NAME Nicolas /BRANDT/
+2 GIVN Nicolas
+2 SURN BRANDT
+1 SEX M
+1 BIRT
+2 DATE 1647
+1 FAMS @F639@
+1 NOTE Liste Muller, numéro d’origine 1790. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I1279@ INDI
+1 NAME Barbe /WAGNER/
+2 GIVN Barbe
+2 SURN WAGNER
+1 SEX F
+1 DEAT
+2 DATE 1731
+1 FAMS @F639@
+1 NOTE Liste Muller, numéro d’origine 1791. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2338@ INDI
+1 NAME Henri /RAPP/
+2 GIVN Henri
+2 SURN RAPP
+1 SEX M
+1 DEAT
+2 DATE 1705
+1 FAMC @F2338@
+1 FAMS @F1169@
+1 NOTE Maître serrurier.
+1 NOTE Liste Muller, numéro d’origine 3362. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2339@ INDI
+1 NAME Marguerite /MANCK/
+2 GIVN Marguerite
+2 SURN MANCK
+1 SEX F
+1 FAMC @F2339@
+1 FAMS @F1169@
+1 NOTE Liste Muller, numéro d’origine 3363. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2348@ INDI
+1 NAME Jean /BECKER/
+2 GIVN Jean
+2 SURN BECKER
+1 SEX M
+1 BIRT
+2 DATE ABT 1622
+1 FAMS @F1174@
+1 NOTE Liste Muller, numéro d’origine 3372. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2349@ INDI
+1 NAME Marie /LAUER/
+2 GIVN Marie
+2 SURN LAUER
+1 SEX F
+1 FAMS @F1174@
+1 NOTE Liste Muller, numéro d’origine 3373. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2360@ INDI
+1 NAME Nicolas /METZINGER/
+2 GIVN Nicolas
+2 SURN METZINGER
+1 SEX M
+1 DEAT
+2 DATE 1675
+1 FAMS @F1180@
+1 NOTE Échevin. La liste donne aussi METZGER, METZIGER, BOUCHER, BOUCHY et BOUCHE.
+1 NOTE Liste Muller, numéro d’origine 3384. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2361@ INDI
+1 NAME Claudine //
+2 GIVN Claudine
+1 SEX F
+1 DEAT
+2 DATE 1655
+1 FAMS @F1180@
+1 NOTE Également prénommée Claude. Première épouse selon la liste. Nom de famille inconnu.
+1 NOTE Liste Muller, numéro d’origine 3385. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2362@ INDI
+1 NAME Jean /LAURENT/
+2 GIVN Jean
+2 SURN LAURENT
+1 SEX M
+1 FAMS @F1181@
+1 NOTE Autre graphie LORENS.
+1 NOTE Liste Muller, numéro d’origine 3386. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2512@ INDI
+1 NAME Mathieu Pierre /MANCK/
+2 GIVN Mathieu Pierre
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE BEF 1660
+1 DEAT
+2 DATE BEF 1701
+1 FAMS @F1256@
+1 NOTE Également prénommé Matz Peter.
+1 NOTE Liste Muller, numéro d’origine 3536. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2513@ INDI
+1 NAME Elisabeth /EVRARD/
+2 GIVN Elisabeth
+2 SURN EVRARD
+1 SEX F
+1 DEAT
+2 DATE AFT 1701
+1 FAMS @F1256@
+1 NOTE Autre graphie EBERHARD.
+1 NOTE Liste Muller, numéro d’origine 3537. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2514@ INDI
+1 NAME Simon /SCHMITT/
+2 GIVN Simon
+2 SURN SCHMITT
+1 SEX M
+1 FAMC @F2514@
+1 FAMS @F1257@
+1 NOTE La liste indique « Simon ( Nicolas ) » et « marchal ». Maire et maître-échevin. Également cité au n°
+2 CONT d’origine 7102.
+1 NOTE Liste Muller, numéro d’origine 3538. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2515@ INDI
+1 NAME Suzanne /GRIES/
+2 GIVN Suzanne
+2 SURN GRIES
+1 SEX F
+1 BIRT
+2 DATE 1630
+1 DEAT
+2 DATE 1710
+1 FAMC @F2515@
+1 FAMS @F1257@
+1 NOTE Autre graphie GRIESS. Le renvoi n° d’origine 7103 indique une naissance avant 1643.
+1 NOTE Liste Muller, numéro d’origine 3539. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2516@ INDI
+1 NAME Otton /FRIES/
+2 GIVN Otton
+2 SURN FRIES
+1 SEX M
+1 FAMS @F1258@
+1 NOTE La liste donne une naissance vers 1680, incompatible avec celle de son fils avant 1681. Date écartée,
+2 CONT filiation à vérifier.
+1 NOTE Liste Muller, numéro d’origine 3540. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2517@ INDI
+1 NAME Christine /FELEK/
+2 GIVN Christine
+2 SURN FELEK
+1 SEX F
+1 FAMS @F1258@
+1 NOTE Liste Muller, numéro d’origine 3541. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2518@ INDI
+1 NAME Jean Pierre /SCHMITT/
+2 GIVN Jean Pierre
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE ABT 1680
+1 FAMC @F2518@
+1 FAMS @F1259@
+1 NOTE Liste Muller, numéro d’origine 3542. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2519@ INDI
+1 NAME Suzanne /COURDEVIN/
+2 GIVN Suzanne
+2 SURN COURDEVIN
+1 SEX F
+1 DEAT
+2 DATE 1732
+1 FAMS @F1259@
+1 NOTE Autre graphie CORDEVIN.
+1 NOTE Liste Muller, numéro d’origine 3543. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2522@ INDI
+1 NAME Jean /HOERNER/
+2 GIVN Jean
+2 SURN HOERNER
+1 SEX M
+1 BIRT
+2 DATE 1657
+1 FAMC @F2522@
+1 FAMS @F1261@
+1 NOTE Cabaretier et échevin d’église.
+1 NOTE Liste Muller, numéro d’origine 3546. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2523@ INDI
+1 NAME Catherine /THIRY/
+2 GIVN Catherine
+2 SURN THIRY
+1 SEX F
+1 FAMS @F1261@
+1 NOTE Liste Muller, numéro d’origine 3547. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2524@ INDI
+1 NAME Jean-Renaud /FRIDERICH/
+2 GIVN Jean-Renaud
+2 SURN FRIDERICH
+1 SEX M
+1 FAMC @F2524@
+1 FAMS @F1262@
+1 NOTE Aussi nommé Jean-Renard FRIDRIQ. Maréchal-ferrant.
+1 NOTE Liste Muller, numéro d’origine 3548. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2525@ INDI
+1 NAME Claudine /SCHWARTZ/
+2 GIVN Claudine
+2 SURN SCHWARTZ
+1 SEX F
+1 FAMC @F2525@
+1 FAMS @F1262@
+1 NOTE Liste Muller, numéro d’origine 3549. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2526@ INDI
+1 NAME Mathis /GERMAN/
+2 GIVN Mathis
+2 SURN GERMAN
+1 SEX M
+1 FAMC @F2526@
+1 FAMS @F1263@
+1 NOTE Tailleur d’habits et maire.
+1 NOTE Liste Muller, numéro d’origine 3550. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2527@ INDI
+1 NAME Suzanne /SCHMITT/
+2 GIVN Suzanne
+2 SURN SCHMITT
+1 SEX F
+1 FAMC @F1257@
+1 FAMS @F1263@
+1 NOTE Liste Muller, numéro d’origine 3551. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2536@ INDI
+1 NAME Jean /LAPP/
+2 GIVN Jean
+2 SURN LAPP
+1 SEX M
+1 BIRT
+2 DATE 1629
+1 DEAT
+2 DATE 1679
+1 FAMS @F1268@
+1 NOTE Liste Muller, numéro d’origine 3560. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2537@ INDI
+1 NAME Eve /SCHWARTZ/
+2 GIVN Eve
+2 SURN SCHWARTZ
+1 SEX F
+1 BIRT
+2 DATE 1631
+1 DEAT
+2 DATE 1736
+1 FAMS @F1268@
+1 NOTE La liste la dit originaire du Luxembourg et lui attribue 105 ans au décès. Âge à vérifier.
+1 NOTE Liste Muller, numéro d’origine 3561. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2538@ INDI
+1 NAME Nicolas /ADAM/
+2 GIVN Nicolas
+2 SURN ADAM
+1 SEX M
+1 BIRT
+2 DATE 1639
+1 DEAT
+2 DATE 1707
+1 FAMS @F1269@
+1 NOTE Maréchal-ferrant.
+1 NOTE Liste Muller, numéro d’origine 3562. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2539@ INDI
+1 NAME Irmine /BECKER/
+2 GIVN Irmine
+2 SURN BECKER
+1 SEX F
+1 DEAT
+2 DATE 1693
+1 FAMS @F1269@
+1 NOTE Liste Muller, numéro d’origine 3563. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2552@ INDI
+1 NAME Nicolas /HAMANN/
+2 GIVN Nicolas
+2 SURN HAMANN
+1 SEX M
+1 DEAT
+2 DATE 1674
+1 FAMC @F2552@
+1 FAMS @F1276@
+1 NOTE Liste Muller, numéro d’origine 3576. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2553@ INDI
+1 NAME Anne Angélique /KOPP/
+2 GIVN Anne Angélique
+2 SURN KOPP
+1 SEX F
+1 FAMS @F1276@
+1 NOTE Autre graphie KOP.
+1 NOTE Liste Muller, numéro d’origine 3577. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2554@ INDI
+1 NAME Adam /BECKER/
+2 GIVN Adam
+2 SURN BECKER
+1 SEX M
+1 BIRT
+2 DATE 1620
+1 DEAT
+2 DATE 1698
+1 FAMC @F2554@
+1 FAMS @F1277@
+1 NOTE Liste Muller, numéro d’origine 3578. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I2555@ INDI
+1 NAME Marguerite /MICHEL/
+2 GIVN Marguerite
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 1620
+1 DEAT
+2 DATE 1674
+1 FAMS @F1277@
+1 NOTE Liste Muller, numéro d’origine 3579. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I4676@ INDI
+1 NAME Jean /RAPP/
+2 GIVN Jean
+2 SURN RAPP
+1 SEX M
+1 BIRT
+2 DATE BEF 1615
+1 DEAT
+2 DATE 1656
+1 FAMS @F2338@
+1 NOTE Liste Muller, numéro d’origine 6724. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I4678@ INDI
+1 NAME Nicolas /MANCK/
+2 GIVN Nicolas
+2 SURN MANCK
+1 SEX M
+1 FAMS @F2339@
+1 NOTE Liste Muller, numéro d’origine 6726. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I4679@ INDI
+1 NAME Suzanne //
+2 GIVN Suzanne
+1 SEX F
+1 FAMS @F2339@
+1 NOTE Nom de famille inconnu.
+1 NOTE Liste Muller, numéro d’origine 6727. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5028@ INDI
+1 NAME Ebert /SCHMITT/
+2 GIVN Ebert
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 1578
+1 DEAT
+2 DATE 1644
+1 FAMS @F2514@
+1 NOTE Forgeron, meunier-huilier et échevin. La mention « maire en 1925 » est erronée, car elle est postérieure à
+2 CONT sa mort. Également cité au n° d’origine 14204.
+1 NOTE Liste Muller, numéro d’origine 7076. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5029@ INDI
+1 NAME Marie Merchen /MANCK/
+2 GIVN Marie Merchen
+2 SURN MANCK
+1 SEX F
+1 BIRT
+2 DATE BEF 1602
+1 FAMC @F5029@
+1 FAMS @F2514@
+1 NOTE La liste la nomme deux fois. Ses parents sont notés Thilman Manck et Suzanne Christina, ailleurs Thiel
+2 CONT Mänck et Christina. Il peut s’agir du même couple. Filiation incertaine.
+1 NOTE Liste Muller, numéro d’origine 7077. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5030@ INDI
+1 NAME Johann /GRIES/
+2 GIVN Johann
+2 SURN GRIES
+1 SEX M
+1 FAMS @F2515@
+1 NOTE Régent d’école. Également appelé Jean au n° d’origine 14206.
+1 NOTE Liste Muller, numéro d’origine 7078. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5031@ INDI
+1 NAME Cunégonde //
+2 GIVN Cunégonde
+1 SEX F
+1 FAMS @F2515@
+1 NOTE Nom de famille inconnu. Également citée au n° d’origine 14207.
+1 NOTE Liste Muller, numéro d’origine 7079. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5036@ INDI
+1 NAME Hans /SCHMITT/
+2 GIVN Hans
+2 SURN SCHMITT
+1 SEX M
+1 FAMC @F5036@
+1 FAMS @F2518@
+1 NOTE Liste Muller, numéro d’origine 7084. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5044@ INDI
+1 NAME /HÖRNER/
+2 SURN HÖRNER
+1 SEX M
+1 FAMS @F2522@
+1 NOTE Prénom inconnu.
+1 NOTE Liste Muller, numéro d’origine 7092. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5048@ INDI
+1 NAME Hans /FRIEDERICH/
+2 GIVN Hans
+2 SURN FRIEDERICH
+1 SEX M
+1 FAMC @F5048@
+1 FAMS @F2524@
+1 NOTE Également prénommé Jean. Tisserand et sergent de la Justice de Hombourg-Haut en 1663.
+1 NOTE Liste Muller, numéro d’origine 7096. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5049@ INDI
+1 NAME Madeleine //
+2 GIVN Madeleine
+1 SEX F
+1 FAMS @F2524@
+1 NOTE Le document suggère le nom EHN sans le confirmer.
+1 NOTE Liste Muller, numéro d’origine 7097. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5050@ INDI
+1 NAME Nicolas /SCHWARTZ/
+2 GIVN Nicolas
+2 SURN SCHWARTZ
+1 SEX M
+1 FAMS @F2525@
+1 NOTE Liste Muller, numéro d’origine 7098. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5052@ INDI
+1 NAME Michel /GERMAN/
+2 GIVN Michel
+2 SURN GERMAN
+1 SEX M
+1 FAMC @F5052@
+1 FAMS @F2526@
+1 NOTE Liste Muller, numéro d’origine 7100. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5053@ INDI
+1 NAME Anne /WEBER/
+2 GIVN Anne
+2 SURN WEBER
+1 SEX F
+1 FAMC @F5053@
+1 FAMS @F2526@
+1 NOTE Liste Muller, numéro d’origine 7101. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5104@ INDI
+1 NAME Jean /HAMANN/
+2 GIVN Jean
+2 SURN HAMANN
+1 SEX M
+1 FAMS @F2552@
+1 NOTE Liste Muller, numéro d’origine 7152. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5105@ INDI
+1 NAME /LAUER/
+2 SURN LAUER
+1 SEX F
+1 FAMS @F2552@
+1 NOTE Prénom inconnu.
+1 NOTE Liste Muller, numéro d’origine 7153. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5108@ INDI
+1 NAME Barthelemy /BECKER/
+2 GIVN Barthelemy
+2 SURN BECKER
+1 SEX M
+1 FAMS @F2554@
+1 NOTE Liste Muller, numéro d’origine 7156. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I5109@ INDI
+1 NAME Anna //
+2 GIVN Anna
+1 SEX F
+1 FAMS @F2554@
+1 NOTE Nom de famille inconnu.
+1 NOTE Liste Muller, numéro d’origine 7157. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I10058@ INDI
+1 NAME Thilman /MANCK/
+2 GIVN Thilman
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE ABT 1558
+1 DEAT
+2 DATE ABT 1624
+1 FAMC @F10058@
+1 FAMS @F5029@
+1 NOTE Également appelé Thil MANCHEN. Filiation de Marie Merchen MANCK à vérifier.
+1 NOTE Liste Muller, numéro d’origine 14154. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I10059@ INDI
+1 NAME Suzanne Christina //
+2 GIVN Suzanne Christina
+1 SEX F
+1 BIRT
+2 DATE ABT 1580
+1 DEAT
+2 DATE 1617
+1 FAMS @F5029@
+1 NOTE Le document indique « dite Sina Glad ou Katrin ». Nom de famille inconnu. Filiation de Marie Merchen MANCK
+2 CONT à vérifier.
+1 NOTE Liste Muller, numéro d’origine 14155. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I10072@ INDI
+1 NAME Diedrich /SCHMITT/
+2 GIVN Diedrich
+2 SURN SCHMITT
+1 SEX M
+1 FAMC @F10072@
+1 FAMS @F5036@
+1 NOTE Dit « der Jung » et WAFFENSCHMITT. Armurier. La liste mentionne 1592 sans préciser la nature de la date.
+1 NOTE Liste Muller, numéro d’origine 14168. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I10073@ INDI
+1 NAME Catherine //
+2 GIVN Catherine
+1 SEX F
+1 FAMS @F5036@
+1 NOTE Nom de famille inconnu.
+1 NOTE Liste Muller, numéro d’origine 14169. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I10096@ INDI
+1 NAME Collas /FRIEDERICH/
+2 GIVN Collas
+2 SURN FRIEDERICH
+1 SEX M
+1 BIRT
+2 DATE ABT 1600
+1 DEAT
+2 DATE BEF 1692
+1 FAMS @F5048@
+1 NOTE Liste Muller, numéro d’origine 14192. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I10104@ INDI
+1 NAME Simpt /GERMAN/
+2 GIVN Simpt
+2 SURN GERMAN
+1 SEX M
+1 DEAT
+2 DATE 1594
+1 FAMS @F5052@
+1 NOTE Huilier, meunier au moulin à huile.
+1 NOTE Liste Muller, numéro d’origine 14200. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I10105@ INDI
+1 NAME Elsgen //
+2 GIVN Elsgen
+1 SEX F
+1 FAMS @F5052@
+1 NOTE Également prénommée Elisabeth. Nom de famille inconnu.
+1 NOTE Liste Muller, numéro d’origine 14201. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I10106@ INDI
+1 NAME Hans Clessien /WEBER/
+2 GIVN Hans Clessien
+2 SURN WEBER
+1 SEX M
+1 FAMS @F5053@
+1 NOTE Tisseur de laine.
+1 NOTE Liste Muller, numéro d’origine 14202. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I20116@ INDI
+1 NAME Adam /MANCK/
+2 GIVN Adam
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE ABT 1530
+1 FAMS @F10058@
+1 NOTE Également cité au n° d’origine 56820. La filiation passe par Marie Merchen Manck dont les parents restent à
+2 CONT vérifier.
+1 NOTE Liste Muller, numéro d’origine 28308. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I20117@ INDI
+1 NAME Christina //
+2 GIVN Christina
+1 SEX F
+1 FAMS @F10058@
+1 NOTE Nom de famille inconnu. Également citée au n° d’origine 56821. La filiation passe par Marie Merchen Manck
+2 CONT dont les parents restent à vérifier.
+1 NOTE Liste Muller, numéro d’origine 28309. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I20144@ INDI
+1 NAME Diedrich /SCHMITT/
+2 GIVN Diedrich
+2 SURN SCHMITT
+1 SEX M
+1 DEAT
+2 DATE 1624
+1 FAMS @F10072@
+1 NOTE Dit « der Alt ». Maître forgeron et maître armurier. Maire de Hombourg en 1604 et 1605.
+1 NOTE Liste Muller, numéro d’origine 28336. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @I20145@ INDI
+1 NAME Appel //
+2 GIVN Appel
+1 SEX F
+1 FAMS @F10072@
+1 NOTE Nom de famille inconnu.
+1 NOTE Liste Muller, numéro d’origine 28337. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 CHIL @I1@
+1 MARR Y
+2 SOUR @SA@
+1 SOUR @SA@
+0 @F2@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I2@
+1 MARR
+2 DATE 27 AUG 1952
+2 PLAC Merlebach, Moselle, France
+2 SOUR @SB@
+1 SOUR @SB@
+0 @F4@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 CHIL @I4@
+1 MARR
+2 DATE 8 FEB 1901
+2 PLAC Sarreguemines, Moselle, France
+2 SOUR @SD@
+1 SOUR @SD@
+0 @F9@ FAM
+1 HUSB @I18@
+1 WIFE @I19@
+1 CHIL @I9@
+1 MARR
+2 DATE 18 OCT 1872
+2 PLAC Merlebach, Moselle, France
+2 SOUR @SC@
+1 SOUR @SC@
+0 @F18@ FAM
+1 HUSB @I36@
+1 WIFE @I37@
+1 CHIL @I18@
+1 SOUR @SE@
+0 @F19@ FAM
+1 HUSB @I38@
+1 WIFE @I39@
+1 CHIL @I19@
+1 SOUR @SE@
+0 @F36@ FAM
+1 HUSB @I72@
+1 WIFE @I73@
+1 CHIL @I36@
+1 SOUR @SE@
+0 @F37@ FAM
+1 HUSB @I74@
+1 WIFE @I75@
+1 CHIL @I37@
+1 SOUR @SE@
+0 @F38@ FAM
+1 HUSB @I76@
+1 WIFE @I77@
+1 CHIL @I38@
+1 SOUR @SE@
+0 @F39@ FAM
+1 HUSB @I78@
+1 WIFE @I79@
+1 CHIL @I39@
+1 SOUR @SE@
+0 @F72@ FAM
+1 HUSB @I144@
+1 WIFE @I145@
+1 CHIL @I72@
+1 SOUR @SE@
+0 @F73@ FAM
+1 HUSB @I146@
+1 WIFE @I147@
+1 CHIL @I73@
+1 SOUR @SE@
+0 @F78@ FAM
+1 WIFE @I157@
+1 CHIL @I78@
+1 SOUR @SE@
+0 @F79@ FAM
+1 HUSB @I158@
+1 WIFE @I159@
+1 CHIL @I79@
+1 SOUR @SE@
+0 @F146@ FAM
+1 HUSB @I292@
+1 WIFE @I293@
+1 CHIL @I146@
+1 SOUR @SE@
+0 @F147@ FAM
+1 HUSB @I294@
+1 WIFE @I295@
+1 CHIL @I147@
+1 SOUR @SE@
+0 @F157@ FAM
+1 HUSB @I314@
+1 WIFE @I315@
+1 CHIL @I157@
+1 SOUR @SE@
+0 @F158@ FAM
+1 HUSB @I316@
+1 WIFE @I317@
+1 CHIL @I158@
+1 SOUR @SE@
+0 @F159@ FAM
+1 HUSB @I318@
+1 WIFE @I319@
+1 CHIL @I159@
+1 SOUR @SE@
+0 @F292@ FAM
+1 HUSB @I584@
+1 WIFE @I585@
+1 CHIL @I292@
+1 SOUR @SE@
+0 @F293@ FAM
+1 HUSB @I586@
+1 WIFE @I587@
+1 CHIL @I293@
+1 SOUR @SE@
+0 @F294@ FAM
+1 HUSB @I588@
+1 WIFE @I589@
+1 CHIL @I294@
+1 SOUR @SE@
+0 @F295@ FAM
+1 HUSB @I590@
+1 WIFE @I591@
+1 CHIL @I295@
+1 SOUR @SE@
+0 @F314@ FAM
+1 HUSB @I628@
+1 WIFE @I629@
+1 CHIL @I314@
+1 SOUR @SE@
+0 @F315@ FAM
+1 HUSB @I630@
+1 WIFE @I631@
+1 CHIL @I315@
+1 SOUR @SE@
+0 @F316@ FAM
+1 HUSB @I632@
+1 WIFE @I633@
+1 CHIL @I316@
+1 SOUR @SE@
+0 @F317@ FAM
+1 HUSB @I634@
+1 WIFE @I635@
+1 CHIL @I317@
+1 SOUR @SE@
+0 @F319@ FAM
+1 HUSB @I638@
+1 WIFE @I639@
+1 CHIL @I319@
+1 SOUR @SE@
+0 @F584@ FAM
+1 HUSB @I1168@
+1 WIFE @I1169@
+1 CHIL @I584@
+1 SOUR @SE@
+0 @F585@ FAM
+1 HUSB @I1170@
+1 CHIL @I585@
+1 SOUR @SE@
+0 @F586@ FAM
+1 HUSB @I1172@
+1 WIFE @I1173@
+1 CHIL @I586@
+1 SOUR @SE@
+0 @F587@ FAM
+1 HUSB @I1174@
+1 WIFE @I1175@
+1 CHIL @I587@
+1 SOUR @SE@
+0 @F590@ FAM
+1 HUSB @I1180@
+1 WIFE @I1181@
+1 CHIL @I590@
+1 SOUR @SE@
+0 @F591@ FAM
+1 HUSB @I1182@
+1 WIFE @I1183@
+1 CHIL @I591@
+1 SOUR @SE@
+0 @F628@ FAM
+1 HUSB @I1256@
+1 WIFE @I1257@
+1 CHIL @I628@
+1 SOUR @SE@
+0 @F629@ FAM
+1 HUSB @I1258@
+1 WIFE @I1259@
+1 CHIL @I629@
+1 SOUR @SE@
+0 @F630@ FAM
+1 HUSB @I1260@
+1 WIFE @I1261@
+1 CHIL @I630@
+1 SOUR @SE@
+0 @F631@ FAM
+1 HUSB @I1262@
+1 WIFE @I1263@
+1 CHIL @I631@
+1 SOUR @SE@
+0 @F632@ FAM
+1 HUSB @I1264@
+1 WIFE @I1265@
+1 CHIL @I632@
+1 SOUR @SE@
+0 @F633@ FAM
+1 HUSB @I1266@
+1 WIFE @I1267@
+1 CHIL @I633@
+1 SOUR @SE@
+0 @F634@ FAM
+1 HUSB @I1268@
+1 WIFE @I1269@
+1 CHIL @I634@
+1 SOUR @SE@
+0 @F635@ FAM
+1 HUSB @I1270@
+1 WIFE @I1271@
+1 CHIL @I635@
+1 SOUR @SE@
+0 @F638@ FAM
+1 HUSB @I1276@
+1 WIFE @I1277@
+1 CHIL @I638@
+1 SOUR @SE@
+0 @F639@ FAM
+1 HUSB @I1278@
+1 WIFE @I1279@
+1 CHIL @I639@
+1 SOUR @SE@
+0 @F1169@ FAM
+1 HUSB @I2338@
+1 WIFE @I2339@
+1 CHIL @I1169@
+1 SOUR @SE@
+0 @F1174@ FAM
+1 HUSB @I2348@
+1 WIFE @I2349@
+1 CHIL @I1174@
+1 SOUR @SE@
+0 @F1180@ FAM
+1 HUSB @I2360@
+1 WIFE @I2361@
+1 CHIL @I1180@
+1 SOUR @SE@
+0 @F1181@ FAM
+1 HUSB @I2362@
+1 CHIL @I1181@
+1 SOUR @SE@
+0 @F1256@ FAM
+1 HUSB @I2512@
+1 WIFE @I2513@
+1 CHIL @I1256@
+1 SOUR @SE@
+0 @F1257@ FAM
+1 HUSB @I2514@
+1 WIFE @I2515@
+1 CHIL @I1257@
+1 CHIL @I2527@
+1 SOUR @SE@
+0 @F1258@ FAM
+1 HUSB @I2516@
+1 WIFE @I2517@
+1 CHIL @I1258@
+1 SOUR @SE@
+0 @F1259@ FAM
+1 HUSB @I2518@
+1 WIFE @I2519@
+1 CHIL @I1259@
+1 SOUR @SE@
+0 @F1261@ FAM
+1 HUSB @I2522@
+1 WIFE @I2523@
+1 CHIL @I1261@
+1 SOUR @SE@
+0 @F1262@ FAM
+1 HUSB @I2524@
+1 WIFE @I2525@
+1 CHIL @I1262@
+1 SOUR @SE@
+0 @F1263@ FAM
+1 HUSB @I2526@
+1 WIFE @I2527@
+1 CHIL @I1263@
+1 SOUR @SE@
+0 @F1268@ FAM
+1 HUSB @I2536@
+1 WIFE @I2537@
+1 CHIL @I1268@
+1 SOUR @SE@
+0 @F1269@ FAM
+1 HUSB @I2538@
+1 WIFE @I2539@
+1 CHIL @I1269@
+1 SOUR @SE@
+0 @F1276@ FAM
+1 HUSB @I2552@
+1 WIFE @I2553@
+1 CHIL @I1276@
+1 SOUR @SE@
+0 @F1277@ FAM
+1 HUSB @I2554@
+1 WIFE @I2555@
+1 CHIL @I1277@
+1 SOUR @SE@
+0 @F2338@ FAM
+1 HUSB @I4676@
+1 CHIL @I2338@
+1 SOUR @SE@
+0 @F2339@ FAM
+1 HUSB @I4678@
+1 WIFE @I4679@
+1 CHIL @I2339@
+1 SOUR @SE@
+0 @F2514@ FAM
+1 HUSB @I5028@
+1 WIFE @I5029@
+1 CHIL @I2514@
+1 SOUR @SE@
+0 @F2515@ FAM
+1 HUSB @I5030@
+1 WIFE @I5031@
+1 CHIL @I2515@
+1 SOUR @SE@
+0 @F2518@ FAM
+1 HUSB @I5036@
+1 CHIL @I2518@
+1 SOUR @SE@
+0 @F2522@ FAM
+1 HUSB @I5044@
+1 CHIL @I2522@
+1 SOUR @SE@
+0 @F2524@ FAM
+1 HUSB @I5048@
+1 WIFE @I5049@
+1 CHIL @I2524@
+1 SOUR @SE@
+0 @F2525@ FAM
+1 HUSB @I5050@
+1 CHIL @I2525@
+1 SOUR @SE@
+0 @F2526@ FAM
+1 HUSB @I5052@
+1 WIFE @I5053@
+1 CHIL @I2526@
+1 SOUR @SE@
+0 @F2552@ FAM
+1 HUSB @I5104@
+1 WIFE @I5105@
+1 CHIL @I2552@
+1 SOUR @SE@
+0 @F2554@ FAM
+1 HUSB @I5108@
+1 WIFE @I5109@
+1 CHIL @I2554@
+1 SOUR @SE@
+0 @F5029@ FAM
+1 HUSB @I10058@
+1 WIFE @I10059@
+1 CHIL @I5029@
+1 NOTE Parents de Marie Merchen incertains. Voir la note individuelle.
+1 SOUR @SE@
+0 @F5036@ FAM
+1 HUSB @I10072@
+1 WIFE @I10073@
+1 CHIL @I5036@
+1 SOUR @SE@
+0 @F5048@ FAM
+1 HUSB @I10096@
+1 CHIL @I5048@
+1 SOUR @SE@
+0 @F5052@ FAM
+1 HUSB @I10104@
+1 WIFE @I10105@
+1 CHIL @I5052@
+1 SOUR @SE@
+0 @F5053@ FAM
+1 HUSB @I10106@
+1 CHIL @I5053@
+1 SOUR @SE@
+0 @F10058@ FAM
+1 HUSB @I20116@
+1 WIFE @I20117@
+1 CHIL @I10058@
+1 SOUR @SE@
+0 @F10072@ FAM
+1 HUSB @I20144@
+1 WIFE @I20145@
+1 CHIL @I10072@
+1 SOUR @SE@
+0 @SA@ SOUR
+1 TITL Saint-Avold • Naissance n° 1239 de 1992, copie du 4 mars 2013
+0 @SB@ SOUR
+1 TITL Famille • Mariage Pieper–Breyer, tableau du 15 décembre 2014
+0 @SC@ SOUR
+1 TITL Famille • Enfants Pieper et descendance Muller–Dorr, 15 décembre 2014
+0 @SD@ SOUR
+1 TITL Famille • Descendance Pieper–Muller et portraits, 21 décembre 2014
+0 @SE@ SOUR
+1 TITL Famille • Ancêtres Muller, liste du 5 avril 2013, transmise en 2014
+1 NOTE Compilation familiale, actes originaux non contrôlés. Les numéros du document diffèrent des numéros Sosa de
+2 CONT Nicolas.
+0 @SF@ SOUR
+1 TITL Le Républicain Lorrain • Avis de Gérard Pieper, 24 août 2016
+1 NOTE https://www.libramemoria.com/defunts/pieper-gerard/81e67f6fbb2c4f71a8bb9e31945afec3
+0 @SG@ SOUR
+1 TITL Insee • Fichier des décès de 2016, Forbach n° 375
+1 NOTE https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/
+0 @SH@ SOUR
+1 TITL Insee • Fichier des décès de 1988, Freyming-Merlebach n° 301
+1 NOTE https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/
+0 @SI@ SOUR
+1 TITL Insee • Fichier des décès de 1997, Forbach n° 379
+1 NOTE https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/
+0 TRLR

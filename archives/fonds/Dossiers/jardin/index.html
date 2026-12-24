@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect rx='7' width='32' height='32' fill='%23255043'/%3E%3Cpath d='M16 27V10m0 9L7 12m9 7 9-7M11 26h10' stroke='%23e4c990' stroke-width='2' fill='none'/%3E%3Cg fill='%23f8f6e8'%3E%3Ccircle cx='8' cy='11' r='4'/%3E%3Ccircle cx='16' cy='8' r='5'/%3E%3Ccircle cx='24' cy='11' r='4'/%3E%3C/g%3E%3C/svg%3E"><title>Racines · L’arbre de Nicolas Pieper</title>
+<style>%%CSS%%</style></head>
+<body>
+<header><div class="wrap hbar">
+<button class="brand" data-home aria-label="Retour à l’arbre de Nicolas"><svg id="oak" viewBox="-50 -48 100 100" aria-hidden="true"></svg>Racines</button>
+<nav id="nav" aria-label="Navigation principale"></nav>
+<button id="goSearch" data-act="search" aria-label="Rechercher une personne"><i data-i="search"></i><span>Rechercher</span><kbd>/</kbd></button>
+<button class="ib" data-act="help" aria-label="Guide du site" title="Guide du site"><i data-i="help"></i></button>
+</div></header>
+<div id="sky" style="--art:url('%%ILL%%')"><div class="wrap"><h1 id="title"></h1><div id="sub"></div></div></div>
+<main class="wrap"><div id="tree"><section id="workspace">
+<div class="tools"><div class="seg" id="modes">
+<button id="mode0" data-mode="0"><i data-i="fan"></i>Éventail</button><button id="mode1" data-mode="1"><i data-i="cube"></i>Vue 3D</button></div>
+<button class="ib back" data-act="back" title="Revenir à la sélection précédente" aria-label="Sélection précédente"><i data-i="undo"></i></button>
+<label class="sel"><select id="gens" aria-label="Nombre de générations visibles"></select><i data-i="down"></i></label>
+<div class="zoom"><button data-act="out" class="ib" title="Réduire" aria-label="Réduire"><i data-i="minus"></i></button>
+<button data-act="fit" id="ratio" title="Réinitialiser la vue">100 %</button><button data-act="in" class="ib" title="Agrandir" aria-label="Agrandir"><i data-i="plus"></i></button></div>
+<button class="ib edge" data-act="expand" id="expand" title="Agrandir l’espace de travail" aria-label="Plein écran"><i data-i="expand"></i></button></div>
+<div id="focusbar" hidden></div>
+<div id="stage"><div id="fan"></div><div id="space" hidden></div><div id="tip" hidden></div></div>
+<div id="legend"></div>
+</section>
+<aside id="profile" aria-label="Fiche individuelle"></aside></div>
+<div id="extra"></div><section id="page" hidden></section>
+</main>
+<footer class="wrap"><span><i data-i="lock"></i> Archives familiales privées</span><button data-act="about">Méthode et crédits</button></footer>
+<dialog id="modal"><div id="dialogwrap"></div></dialog>
+<template id="credits">%%CREDITS%%</template>
+<script>%%THREE%%</script><script>
+const data=%%DONNEES%%, images=%%PHOTOS%%;
+%%APP%%
+</script></body></html>

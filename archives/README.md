@@ -1,19 +1,18 @@
 # Fonds de recherche
 
-## Consultation des archives
+## Parcourir les documents
 
-Pour obtenir les illustrations, télécharger le dépôt entier puis extraire le ZIP GitHub ou utiliser un clone Git. Conserver les parties du fichier dans le même dossier. Avec 7-Zip, Keka ou un lecteur compatible, ouvrir uniquement la partie `.001`. Le fonds familial est remis au propriétaire séparément, hors du dépôt.
+- [Documents de famille](fonds/Famille/README.md) · [Galerie des 23 tirages](fonds/Famille/Photographies.md) · [Extraits des deux actes d’état civil](fonds/Famille/Filiation.pdf)
+- [Inventaire des 886 fichiers](fonds/Inventaire.csv) · [Guide des dossiers et des relevés](fonds/README.md)
+- [Familles et récits du site](Familles.md) · [Breyer](Breyer.md) · [Sarre](Sarre.json) · [Brandebourg](Brandebourg.json)
+- [Références de l’arbre actuel](../SOURCES.md) · [Export GEDCOM courant](../exports/Racines-Pieper.ged)
 
-| Fichier à ouvrir | Volumes | Contenu |
-| --- | ---: | --- |
-| Fonds-Racines.7z | Hors dépôt | 886 fichiers de travail et documents, un inventaire CSV et un guide. Archive chiffrée avec noms de fichiers masqués. |
-| Illustrations-Racines.7z.001 | 31 | 19 images originales, dont les 14 gravures de métiers, les deux décors et trois essais. |
+Les documents accessibles dans ce dépôt sont en clair. Le site Cloudflare utilise uniquement le dossier `public`. Les fichiers d’archives sont accessibles sur GitHub tant que le dépôt est public.
 
-La clé de l’archive familiale a été remise séparément. Ne pas la déposer dans Git. Dans le dossier des archives, `shasum -a 256 -c SHA256SUMS` sur macOS permet de contrôler chaque partie.
+## Les illustrations
 
-## Contenu et limites
+Les 31 volumes non chiffrés `Illustrations-Racines.7z.001` à `.031` contiennent les 19 images originales, dont les 14 gravures de métiers, les deux décors et trois essais. Placer toutes les parties dans le même dossier puis ouvrir la première avec 7-Zip, Keka ou un lecteur compatible. Pour vérifier les parties sur macOS, exécuter `shasum -a 256 -c SHA256SUMS` depuis le dossier `archives`.
 
-Le fonds de recherche réunit les 17 documents Word des envois familiaux des 15 et 21 décembre 2014, deux copies d’état civil, les documents et pages publiques téléchargés, les relevés, les versions précédentes et les fichiers de travail. Certaines pages ont retourné un message d’erreur. Elles sont conservées pour retracer les recherches. Le document notarié J1 est référencé dans les données privées. Les pièces de succession complètes ne sont pas incluses. L’inventaire indique les empreintes des fichiers et, quand elles sont disponibles, les URL canoniques enregistrées dans les pages.
+## La sauvegarde des originaux
 
-Le répertoire de publication Cloudflare est limité à `public`. Les documents bruts de la famille et la clé sont exclus de ce dépôt. Les données affichées sur le site restent accessibles à toute personne qui en connaît l’adresse.
-
+Le fichier `Fonds-Racines-sans-mot-de-passe.zip`, remis séparément au propriétaire, contient les 886 fichiers de travail, leur inventaire et un guide. Il ne nécessite ni clé ni mot de passe. Il contient en particulier les documents Word, les actes intégraux et les copies locales des pages web. Les liens personnels de messagerie figurent dans cette sauvegarde. La pièce notariale J1 est référencée. Les dossiers de succession complets ne font pas partie du fonds.

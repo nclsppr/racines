@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Pieper &amp; Leydinger · L’arbre de Nicolas</title>
+<style>
+:root{--ink:#193f36;--muted:#58695f;--cream:#f8f6ed;--fern:#e9eee4;--rule:#c5cabb;--clay:#954227;--line:#94a593;--paper:#fffef9;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--cream);font:15px/1.5 'Segoe UI',Arial,sans-serif}button,input{font:inherit;color:inherit}button{border:none;background:none;cursor:pointer;padding:0;text-align:inherit}button:hover,a:hover{color:var(--clay)}:focus-visible{outline:3px solid #bd6b47;outline-offset:3px}a{color:var(--ink);text-decoration-color:#8b9d93;text-underline-offset:3px}h1,h2,h3,p{margin:0;font-weight:400}h1,h2,h3{font-family:var(--serif);line-height:1.13}.small{font-size:11px;letter-spacing:1.6px;font-weight:600;text-transform:uppercase}.wrap{max-width:1180px;margin:auto;padding:0 40px}header,.paper{background:var(--paper)}header{border-bottom:1px solid var(--rule)}.top,.brand,nav,.search,.row,.end,.heading{display:flex;align-items:center;gap:12px}.top,.row,.heading{justify-content:space-between}.top{min-height:84px}.brand{font:clamp(23px,3vw,32px)/1.1 var(--serif);letter-spacing:-.7px}.brand em{color:var(--clay)}.mark{width:43px;height:53px;flex-shrink:0}.search{font-size:14px;border:1px solid var(--rule);padding:11px 17px;border-radius:4px;gap:9px}.search:hover,.search:focus{border-color:var(--clay)}.search svg{width:18px}nav{gap:20px}nav button{font-weight:500;line-height:1.25}nav .sep{width:1px;height:17px;background:var(--rule)}.heading{margin:30px 0 23px}.heading p{color:var(--muted);font-size:14px}.heading h1{font-size:29px;letter-spacing:-.5px}.heading strong{color:var(--clay);font-weight:500}.tree{--dist:30px;--gap:12px;padding-bottom:24px}.branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));position:relative}.branch{position:relative;display:grid;grid-template-rows:1fr auto;align-content:stretch;min-width:0}.card{width:calc(100% - var(--gap) * 2);margin:0 auto;min-width:0;display:flex;align-items:center;text-align:center;justify-content:center;flex-direction:column;background:var(--paper);border:1px solid var(--rule);border-radius:4px;position:relative;padding:14px 6px;min-height:104px;gap:5px;line-height:1.2;overflow-wrap:anywhere;transition:background .15s, border-color .15s}.card .name{display:block;font:clamp(18px,1.9vw,22px)/1.13 var(--serif);letter-spacing:-.3px}.card .dates{font:14px/1.2 var(--serif);color:var(--muted)}.card .small{font-size:10px;letter-spacing:1.1px;color:var(--clay)}.node{margin-top:var(--dist);width:calc(50% - var(--gap) * 2);background:var(--fern)}.selected{background:var(--ink);color:var(--paper);border-color:var(--ink);width:clamp(270px,30%,365px);max-width:100%;padding:16px;cursor:default}.selected .name{font-size:25px}.selected .small,.selected .dates{color:#e4ebd8}.ghost{background:transparent;color:var(--muted);border-style:dashed}.ghost .small,.ghost .dates{color:var(--muted)}.ghost .name{font-size:19px;font-style:italic}.card:not(.selected):hover{color:var(--ink);border-color:var(--clay);background:#fcf1e6}.branches:after,.branches:before{content:'';position:absolute;pointer-events:none;left:25%;bottom:calc(var(--dist) / -2);height:calc(var(--dist) / 2);width:50%;border:1px solid var(--line);border-top:0;border-radius:0 0 4px 4px}.branches:before{left:50%;width:0;bottom:calc(var(--dist)*-1);border:0;border-left:1px solid var(--line)}.branch>.branches>.card{height:100%}.tree .selected{margin-top:var(--dist)}.trail{border-top:1px solid var(--rule);padding:16px 0 18px;font:17px/1.6 var(--serif);display:flex;align-items:center;gap:3px 11px;flex-wrap:wrap}.trail .small{color:var(--muted);font-family:'Segoe UI',Arial,sans-serif;margin-right:5px}.trail i{font-style:normal;color:var(--line)}.trail button{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px}.trail span:last-child{color:var(--clay)}.detail{display:grid;grid-template-columns:1.1fr 1fr;gap:5%;border-top:1px solid var(--rule);padding:26px 0 32px}.detail h2,.box h2{margin:7px 0 14px;font-size:30px}.over{color:var(--clay)}dl{margin:0;display:grid;grid-template-columns:9em 1fr;gap:6px 12px;font-size:14px}dt{color:var(--muted)}dd{margin:0}.note{margin:12px 0 0;font:18px/1.45 var(--serif)}.sources{border-left:1px solid var(--rule);padding-left:9%}.sources h3{font-size:23px;margin-bottom:12px}.sources ul{padding:0;margin:0;list-style:none;font-size:14px}.sources li{padding:6px 0;display:flex;gap:9px;align-items:baseline}.sources b{color:var(--clay);font-size:11px;font-weight:600}.sources p,footer,.hint{color:var(--muted);font-size:13px}.sources p{margin-top:15px}.hint{margin-top:6px}footer{border-top:1px solid var(--rule);padding:18px 0 32px}.action{color:var(--clay);text-decoration:underline;text-underline-offset:4px}.action:hover{color:var(--ink)}dialog{width:min(580px,95vw);max-width:none;padding:0;border:1px solid var(--rule);border-radius:5px;background:var(--paper);color:var(--ink);max-height:90vh}dialog::backdrop{background:rgba(20,46,38,.50)}.box{padding:25px}.close{font-size:28px;line-height:1;padding:2px 6px}.box p{margin:12px 0}.box input{display:block;width:100%;padding:11px;border:1px solid var(--line);border-radius:3px;background:var(--paper);font-size:16px}.items{max-height:52vh;overflow:auto;margin-top:12px}.item{width:100%;padding:10px 5px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;font:18px/1.15 var(--serif);gap:10px}.item span+span{color:var(--muted);font:13px/1.5 'Segoe UI',Arial,sans-serif;text-align:right}.item:hover{background:var(--fern)}.items .over{margin:16px 0 8px}.box h2{margin-right:15px}.box .row{align-items:flex-start}.row>div{flex:1}
+@media(max-width:900px){.wrap{padding:0 20px}.tree{--gap:5px}.top{flex-wrap:wrap;padding:16px 0}.heading{display:block;margin:20px 0}.heading p{margin-top:5px}.detail{grid-template-columns:1fr;gap:22px}.sources{border:0;padding:16px 0 0;border-top:1px solid var(--rule)}.search{padding:9px 10px}.mark{width:34px;height:40px}nav{gap:10px;font-size:14px}}
+@media(max-width:690px){.top{display:block;padding:11px 0}.brand{justify-content:center;font-size:25px}nav{justify-content:center;gap:15px;margin-top:10px}nav .sep{display:none}.wrap{padding:0 12px}.tree{--dist:22px;--gap:4px;padding-bottom:15px}.branch>.branches{display:flex;flex-direction:column;gap:5px;border-left:1px solid var(--line);margin:0 5px;padding-left:7px}.branch>.branches:after{left:0;bottom:calc(-1 * var(--dist)/2);border-right:0;border-radius:0 0 0 3px}.branch>.branches:before{left:calc(50% - .5px)}.branch>.branches>.card{width:100%;flex:1;padding:8px 4px;min-height:86px}.branch>.branches>.card:after{content:'';position:absolute;width:7px;height:1px;background:var(--line);left:-8px;top:50%}.card .small{font-size:9px}.card .name{font-size:17px}.card .dates{font-size:13px}.card.ghost .name{font-size:16px}.node{width:calc(100% - 8px);padding:10px 5px}.card{min-height:86px}.selected .name{font-size:21px}.heading h1{font-size:25px}.heading p{font-size:13px}.selected{width:85%;max-width:315px}.trail{font-size:16px}.box{padding:15px}dl{grid-template-columns:7em 1fr}.detail{padding-top:18px}.detail h2{font-size:26px}}
+@media print{body{background:white}.wrap{padding:0}nav,dialog,.hint,.action{display:none}.detail{break-inside:avoid}.card{print-color-adjust:exact}.heading{margin:12px 0}.tree{--gap:5px}header{break-after:avoid}}
+.top.wrap{padding-block:12px}#focus:focus{outline:none}.selected{cursor:default}</style>
+<header><div class="wrap top">
+<button class="brand" data-id="1" aria-label="Retour à Nicolas Pieper"><svg class="mark" viewBox="0 0 50 60" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M25 51V18M25 42C16 39 11 31 10 23M25 35C34 31 39 21 39 15M25 47Q32 41 39 40M25 30L15 19M17 52Q25 50 33 52"/><g fill="currentColor" stroke="none"><path d="M25 21Q14 12 25 2Q35 11 25 21M16 21Q4 19 6 8Q18 9 16 21M11 33Q1 32 1 21Q11 22 11 33M38 20Q34 7 47 7Q48 16 38 20M35 42Q37 31 49 32Q48 43 35 42M18 45Q7 49 3 39Q13 35 18 45"/></g></svg><span>Pieper <em>&amp;</em> Leydinger</span></button>
+<nav aria-label="Navigation"><button data-id="1">Nicolas</button><span class="sep"></span><button id="old">Vers 1530</button><button class="search" id="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg>Rechercher</button></nav>
+</div></header>
+<main class="wrap" id="main"></main>
+<dialog id="modal" aria-labelledby="modalName"><div class="box"><div class="row"><h2 id="modalName"></h2><button class="close" aria-label="Fermer">×</button></div><div id="body"></div></div></dialog>
+<script>
+'use strict';
+const {people:P,sources:S}=__DATA__;
+const get=id=>document.getElementById(id), modal=get('modal'), main=get('main');
+const clean=t=>String(t??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const esc=t=>String(t??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const full=p=>[p.given,p.surname].filter(Boolean).join(' ');
+const name=p=>[p.given,p.surname?.toLocaleLowerCase('fr').replace(/(^|[- '’])\p{L}/gu,m=>m.toLocaleUpperCase('fr'))].filter(Boolean).join(' ');
+const list=Object.values(P).sort((a,b)=>(a.surname+' '+a.given).localeCompare(b.surname+' '+b.given,'fr'));
+const old=list.find(p=>p.surname==='MANCK'&&p.given==='Adam');
+if(old)get('old').dataset.id=old.id;else get('old').hidden=true;
+const yrs=d=>d?d.replace(/^.*?(\d{4})$/,(_,y)=>/^vers|^avant|^après/i.test(d)?d:y):'';
+const life=p=>p.born&&p.died?yrs(p.born)+' – '+yrs(p.died):p.born?'° '+yrs(p.born):p.died?'† '+yrs(p.died):'Dates inconnues';
+const label=p=>'N° '+p.id;
+function card(p,role,cl='',mater=false){
+ const active=cl==='selected';
+ const slot=active?'div':'button';
+ const attr=p?'data-id="'+p.id+'"':'data-help="'+(mater?'mother':'branch')+'"';
+ return '<'+slot+' class="card '+cl+(!p?' ghost':'')+'" '+(active?'':attr)+'><span class="small">'+role+'</span><span class="name">'+(p?esc(name(p)):'À identifier')+'</span><span class="dates">'+(p?esc(life(p)):mater?'Quelle source consulter ?':'Piste de recherche')+'</span></'+slot+'>';
+}
+function branch(p,mater,maternal=false){
+ const who=mater?'matern':'patern';
+ return '<div class="branch"><div class="branches">'+card(P[p?.father],'Grand-père '+who+'el','',p?.id===3)+card(P[p?.mother],'Grand-mère '+who+'elle','',p?.id===3)+'</div>'+card(p,mater?'Mère':'Père','node',maternal)+'</div>';
+}
+const link=(s,t)=>/^https?:\/\//i.test(s||'')?'<a rel="noopener noreferrer" target="_blank" href="'+esc(s)+'">'+esc(t)+' <svg width="11" height="11" aria-hidden="true" viewBox="0 0 11 11"><path d="M1 10L10 1M3 1H10V8" fill="none" stroke="currentColor"/></svg></a>':esc(t);
+const gen=p=>p.generation===1?'1ʳᵉ génération':p.generation+'ᵉ génération';
+function render(id){
+ const p=P[id]||P[1],path=[];
+ let cur=p;
+ while(cur&&path.length<30){path.unshift(cur);cur=P[cur.child]}
+ const data=[['Naissance',[p.born,p.bp].filter(Boolean).join(' · ')],['Décès',[p.died,p.dp].filter(Boolean).join(' · ')],[p.id===7?'Mariage des parents présumés':'Mariage des parents',p.wedding]].filter(([k,v])=>v);
+ const sources=(p.sources||[]).map(k=>'<li><b>'+esc(k)+'</b><span>'+link(S[k]?.url,S[k]?.title||k)+'</span></li>').join('');
+ const trail=path.map(q=>q===p?'<span>'+esc(name(q))+'</span>':'<button data-id="'+q.id+'">'+esc(name(q))+'</button>').join('<i aria-hidden="true">›</i>');
+ const shortcut=p.id===1?'<button class="action" data-help="mother">Rechercher les parents de Chantal</button>':'<button class="action" data-id="1">Revenir à Nicolas</button>';
+ main.innerHTML='<div class="heading"><h1 tabindex="-1" id="focus">Ascendance '+(/^[aeiouyhàâéèëïôö]/i.test(name(p))?'d’':'de ')+esc(name(p))+'</h1><p>Choisis un nom pour remonter sa branche. <strong>'+list.length+' fiches</strong></p></div>'+
+ '<section class="tree" aria-label="Arbre sur trois générations"><div class="branches">'+branch(P[p.father],false,p.id===3)+branch(P[p.mother],true,p.id===3)+'</div>'+card(p,gen(p),'selected')+'</section>'+
+ '<div class="trail"><span class="small">Depuis Nicolas</span>'+trail+'</div>'+
+ '<div class="detail"><section><div class="small over">'+label(p)+' &nbsp; · &nbsp; '+gen(p)+'</div><h2>'+esc(full(p))+'</h2>'+
+ (data.length?'<dl>'+data.map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl>':'')+
+ (p.note?'<p class="note">'+esc(p.note)+'</p>':'')+'</section><section class="sources"><h3>Sources de la fiche</h3><ul>'+sources+'</ul><p>Les relevés familiaux proposent des filiations à vérifier dans les registres. Le fichier des décès de l’Insee renseigne les dates et les lieux, sans établir la parenté. Les liens privés nécessitent le compte d’origine.</p></section></div>'+
+ '<footer>'+shortcut+'<p class="hint">Document familial privé. Les numéros Sosa partent de Nicolas (1). Le père porte le double du numéro de son enfant et la mère le double plus un. Une personne présente à plusieurs endroits peut être regroupée sur une seule fiche.</p></footer>';
+}
+function choose(id){
+ if(!P[id])return;
+ if(modal.open)modal.close();
+ if(location.hash!=='#'+id)location.hash=id;
+ else refresh();
+}
+function refresh(){render(Number(location.hash.slice(1)));get('focus').focus({preventScroll:true});window.scrollTo(0,0)}
+function show(title,html){
+ get('modalName').textContent=title;get('body').innerHTML=html;modal.showModal();
+}
+function help(type){
+ if(type==='mother')show('Les parents de Chantal','<p>La page des époux du livret de famille de Gérard et Chantal peut donner les noms de tes quatre grands-parents. Cherche les mentions « fils de » et « fille de ».</p><p>Une copie intégrale déjà conservée de leur acte de mariage ou de l’acte de naissance de Chantal, née le 10 juin 1960 à Creutzwald, permettrait de vérifier cette filiation.</p><p>'+link('https://www.service-public.gouv.fr/particuliers/vosdroits/F1427','Demander un acte de naissance')+'</p>');
+ else show('Poursuivre la recherche','<p>Les sources réunies ne permettent pas de nommer ce parent. Pars de la dernière personne identifiée sur cette branche et cherche son acte de naissance ou de mariage, puis son acte de décès.</p><p>Pour les générations plus anciennes, compare les registres paroissiaux, les témoins, le conjoint et les lieux avant de rattacher une personne à l’arbre.</p>');
+}
+function search(){
+ show('Répertoire familial','<input id="query" type="search" autocomplete="off" placeholder="Nom, prénom, lieu ou numéro Sosa" aria-label="Rechercher une personne"><div class="items" id="items"></div>');
+ const input=get('query'),items=get('items');
+ function filter(){
+  const q=clean(input.value).trim(),terms=q.split(/\s+/);
+  const hits=list.filter(p=>/^\d+$/.test(q)?String(p.id)===q:terms.every(t=>clean([full(p),p.bp,p.dp,p.note].join(' ')).includes(t)));
+  const score=p=>clean(full(p))===q?3:clean(full(p)).startsWith(q)?2:terms.every(t=>clean(full(p)).includes(t))?1:0;
+  hits.sort((a,b)=>score(b)-score(a));
+  items.innerHTML='<p class="small over" role="status">'+(hits.length===0?'Aucune fiche':hits.length+' fiche'+(hits.length===1?'':'s'))+'</p>'+hits.map(p=>'<button class="item" data-id="'+p.id+'"><span>'+esc(full(p))+'</span><span>'+label(p)+' · '+esc(life(p))+'</span></button>').join('');
+  items.scrollTop=0;
+ }
+ filter();input.oninput=filter;input.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();items.querySelector('button')?.click()}};input.focus();
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(e.target===modal||b?.classList.contains('close'))modal.close();
+ else if(b?.dataset.id)choose(Number(b.dataset.id));
+ else if(b?.dataset.help)help(b.dataset.help);
+ else if(b?.id==='search')search();
+});
+window.addEventListener('hashchange',refresh);render(Number(location.hash.slice(1)));
+</script>
+</html>

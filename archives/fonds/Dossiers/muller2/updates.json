@@ -1,0 +1,153 @@
+{
+  "9": {
+    "birth": "20 JUL 1873",
+    "death": "8 JAN 1951",
+    "bp": "Merlebach",
+    "dp": "Merlebach",
+    "note": "Le 20 juillet concorde avec le relevé de Jacobs et les tableaux Pieper–Muller. Une fiche familiale indique le 22.",
+    "sources": [
+      "M4"
+    ]
+  },
+  "18": {
+    "birth": "9 AUG 1844",
+    "death": "30 APR 1918",
+    "bp": "Saint-Avold",
+    "dp": "Merlebach",
+    "note": "Garde champêtre selon la famille. Cloutier et mineur de fond selon Jacobs.",
+    "sources": [
+      "M5"
+    ]
+  },
+  "19": {
+    "birth": "21 JUN 1845",
+    "death": "1 SEP 1920",
+    "bp": "Merlebach",
+    "dp": "Merlebach",
+    "note": "Le 21 juin 1845 concorde avec les relevés Jacobs et mic0417. Le tableau familial comporte une erreur d’année. Acte à contrôler.",
+    "sources": [
+      "M6",
+      "M20"
+    ]
+  },
+  "36": {
+    "birth": "29 MAR 1816",
+    "death": "9 OCT 1888",
+    "bp": "Saint-Avold",
+    "dp": "Merlebach",
+    "note": "Cloutier.",
+    "sources": [
+      "M7"
+    ]
+  },
+  "37": {
+    "birth": "8 DEC 1806",
+    "death": "10 OCT 1849",
+    "bp": "Betting-lès-Saint-Avold",
+    "dp": "Saint-Avold",
+    "note": "Jacobs donne 1806, contre 1808 dans la liste familiale. À vérifier dans le registre de Betting.",
+    "sources": [
+      "M8"
+    ]
+  },
+  "38": {
+    "birth": "14 JAN 1826",
+    "death": "27 FEB 1895",
+    "bp": "Hestroff",
+    "dp": "Merlebach",
+    "note": "Maçon. Aussi Jacob Dorr. La famille le dit né en 1825, les arbres Jacobs et bejoke indiquent 1826.",
+    "sources": [
+      "M9",
+      "M19"
+    ]
+  },
+  "39": {
+    "birth": "12 APR 1821",
+    "death": "26 JAN 1889",
+    "bp": "Apach",
+    "dp": "Merlebach",
+    "note": "Aussi Manck et Victoire. Jacobs donne 1821, contre 1823 dans la liste familiale. Vérifier à Apach.",
+    "sources": [
+      "M10"
+    ]
+  },
+  "72": {
+    "birth": "11 MAY 1789",
+    "death": "31 JUL 1860",
+    "bp": "Morsbach",
+    "dp": "Saint-Avold",
+    "note": "Cloutier. Les sources divergent sur le nom de sa mère. Vérifier son mariage à Saint-Avold le 29 avril 1815.",
+    "sources": [
+      "M11"
+    ]
+  },
+  "73": {
+    "birth": "4 NOV 1787",
+    "death": "16 MAR 1862",
+    "bp": "Saint-Avold",
+    "dp": "Saint-Avold",
+    "note": "",
+    "sources": [
+      "M12"
+    ]
+  },
+  "74": {
+    "birth": "22 NOV 1778",
+    "death": "26 FEB 1827",
+    "bp": "Betting-lès-Saint-Avold",
+    "dp": "Betting-lès-Saint-Avold",
+    "note": "Maçon. Joubert donne le même jour et lieu de naissance. Filiation à confirmer par le mariage de 1805.",
+    "sources": [
+      "M13",
+      "M1"
+    ]
+  },
+  "75": {
+    "birth": "ABT 1769",
+    "death": "4 AUG 1843",
+    "bp": "Henriville",
+    "dp": "Betting-lès-Saint-Avold",
+    "note": "Aussi Davailon.",
+    "sources": [
+      "M14"
+    ]
+  },
+  "76": {
+    "birth": "27 FEB 1787",
+    "death": "26 JAN 1837",
+    "bp": "Freistroff",
+    "dp": "Hestroff",
+    "note": "Tisserand. Aussi Dorr ou Dohr.",
+    "sources": [
+      "M15",
+      "M2"
+    ]
+  },
+  "77": {
+    "birth": "15 JAN 1802",
+    "death": "26 JAN 1865",
+    "bp": "Hestroff",
+    "dp": "Hestroff",
+    "note": "Aussi Anna Kieffer.",
+    "sources": [
+      "M16",
+      "M3"
+    ]
+  },
+  "78": {
+    "birth": "9 OCT 1792",
+    "death": "9 MAY 1880",
+    "bp": "Merlebach",
+    "dp": "Merlebach",
+    "note": "Charpentier. Père non renseigné. Même date de naissance que son épouse selon Jacobs, à contrôler.",
+    "sources": [
+      "M17"
+    ]
+  },
+  "145": {
+    "note": "La famille indique Élisabeth Muller. L’arbre rberthe nomme Marguerite Wielf. Identification incertaine.",
+    "sources": [
+      "M18"
+    ]
+  }
+}

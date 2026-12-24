@@ -1,0 +1,1 @@
+while read -r n link; do curl -LsS --max-time 15 "$link" -o "$n" -w "$n %{response_code} %{size_download}\n" & if [ $(jobs -p|wc -l) -ge 3 ]; then wait; fi; done < "$1"; wait
