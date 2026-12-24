@@ -124,6 +124,7 @@ function openReference(){
  if(key==='arbrefalck')return branchTree(192);
  if(key==='arbrekupper')return branchTree(44);
  if(key==='arbremeyer')return branchTree(354);
+ if(key==='arbrewecker')return branchTree(357);
  if(key==='arbrewachs')return branchTree(90);
  if(key==='arbreschmitt')return branchTree(49);
  if(key==='arbrelucien')return branchTree(6);

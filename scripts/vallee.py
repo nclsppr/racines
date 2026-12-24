@@ -5,14 +5,14 @@ Z='Zelzate, Belgique'
 R='Rosselange'
 # Identifiant, prénoms, patronyme, sexe, naissance, décès, métier, sources, précision.
 people=[
- (1,'Nicolas','SCHMITT','M',('26 NOV 1851',V),('3 JAN 1938','Nilvange'),'Puddleur aux forges','VSO2','Le récit familial le rattache à Charles Schmitt et Catherine Arnould. La date de naissance indiquée est antérieure à leur mariage.'),
+ (1,'Nicolas','SCHMITT','M',('26 NOV 1851',V),('3 JAN 1938','Nilvange'),'Puddleur aux forges','SC23 SC1 VSO2','Né à sept heures, reconnu le lendemain par Charles Schmitt, avant le mariage des parents.'),
  (2,'Rose','CIRON','F',None,('2 JAN 1887',''),'','VSO2 VSO5','Mère de François-Charles et de Catherine Augustine.'),
  (3,'François-Charles','SCHMITT','M',('17 JUL 1874',M),('6 DEC 1954','Bruxelles, Belgique'),'Employé des glaceries','VSO2 VSO5','À Zelzate, il travaille dans les bureaux de la verrerie. Ses écrits sont cités dans le récit familial.'),
  (4,'Catherine Augustine','SCHMITT','F',('8 APR 1875',''),('23 MAR 1879',''),'','VSO2','Deuxième enfant de Nicolas et Rose selon le récit de Christian Schmitt.'),
  (5,'Marie-Hélène','REYNIERS','F',None,None,'','VSO5','Hélène dans le récit du mariage à Zelzate.'),
  (6,'Aimée Malvine Charlotte','SCHMITT','F',('15 JUN 1908',Z),None,'Formation d’infirmière','VSO5','Études d’infirmière à Gand de 1926 à 1929.'),
  (7,'Jean','DEMAN','M',None,None,'','VSO5','Mariage religieux à Saint-Laurent de Zelzate.'),
- (8,'Jean','SCHMITT','M',None,('28 AUG 1914',M),'Ouvrier aux forges','VSO2 VSO3 VSO7','Deux dates de naissance sont données par le même auteur, le 27 décembre 1862 et le 3 octobre 1863. La photo de famille identifie ses enfants.'),
+ (8,'Jean','SCHMITT','M',('27 DEC 1862','Stiring-Wendel'),('28 AUG 1914',M),'Ouvrier aux forges','SC24 SC25 VSO2 VSO3 VSO7','Deux ouvriers aux forges sont témoins à la naissance. L’acte n° 227 confirme le 27 décembre 1862, à deux heures du matin. La photo de famille identifie ses enfants.'),
  (9,'Marguerite','ECKER','F',('1867',''),('1941',''),'','VSO3 VSO7','Au n° 8 sur la photographie de mariage de son fils Léopold.'),
  (10,'Charles','SCHMITT','M',('22 NOV 1893',M),('25 AUG 1929',M),'','VSO7','L’aîné des sept enfants, au n° 1 sur la photographie de mariage.'),
  (11,'Jean-Baptiste','SCHMITT','M',('13 OCT 1895',M),('19 JUL 1965',M),'','VSO3 VSO7','Au n° 3 sur la photographie de mariage.'),

@@ -1721,9 +1721,11 @@
 2 SOUR @SSC9@
 1 FAMC @F49@
 1 FAMS @F24@
-1 NOTE Née à dix heures du soir au domicile de ses parents. Son père la déclare le 17 mars et dit ne pas savoir signer. Au mariage avec Peter et à la déclaration du décès de ce dernier, elle est inscrite Margaretha Schmitt. En 1904 ell
-2 CONC e vit à Moyeuvre-Grande. Le matricule de Jean dit Schmidt.
+1 NOTE Née à dix heures du soir au domicile de ses parents, déclarée le lendemain par son père. Les registres nomment les mêmes parents pour Nicolas en 1851, Marguerite en 1854 et Jean en 1862. Veuve de Peter Leidinger, elle vit à Moyeuv
+2 CONC re-Grande en 1904.
 1 SOUR @SSC9@
+1 SOUR @SSC23@
+1 SOUR @SSC24@
 1 SOUR @SVSO2@
 1 SOUR @SVSO3@
 1 SOUR @SLY27@
@@ -2605,14 +2607,16 @@
 1 FAMS @F49@
 1 NOTE Né à une heure du matin à Verrerie-Sophie. Charles est journalier en 1852. En 1866, ses voisins des forges déclarent qu’il est mort à son domicile à trois heures du matin, à 43 ans. Le prénom de sa mère diffère selon les acte
 2 CONC s.
+1 SOUR @SSC9@
+1 SOUR @SSC23@
+1 SOUR @SSC24@
+1 SOUR @SSC1@
+1 SOUR @SSC2@
 1 SOUR @SSC3@
 1 SOUR @SSC4@
 1 SOUR @SSC10@
 1 SOUR @SSC11@
 1 SOUR @SVSO2@
-1 SOUR @SSC9@
-1 SOUR @SSC1@
-1 SOUR @SSC2@
 1 SOUR @SSC5@
 1 SOUR @SLY27@
 1 SOUR @SSC6@
@@ -2631,14 +2635,16 @@
 1 FAMC @F99@
 1 FAMS @F49@
 1 NOTE Née à six heures du matin. Le nom de la famille varie de Arnou à Arnoul et Arnould. Guillaume, son père, est présent à son mariage.
+1 SOUR @SSC9@
+1 SOUR @SSC23@
+1 SOUR @SSC24@
+1 SOUR @SSC1@
+1 SOUR @SSC2@
 1 SOUR @SSC14@
 1 SOUR @SSC15@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
-1 SOUR @SSC9@
-1 SOUR @SSC1@
-1 SOUR @SSC2@
 1 SOUR @SLY27@
 1 SOUR @SSC5@
 1 SOUR @SSC7@
@@ -3568,9 +3574,12 @@
 1 FAMC @F178@
 1 FAMS @F89@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Originaire de Lambach et veuf de Barbe Martiné à son mariage avec Catherine Rimlinger. Il est laboureur à la naissance de sa fille en 1804. Le mariage de cette dernière donne son décès à Siersthal le 5 mars 1825.
+1 NOTE À son mariage de 1803 avec Catherine Rimlinger, le veuf de Barbe Martiné est dit né le 10 septembre 1755. Des arbres donnent le 27 mai 1753. Le mariage de sa fille donne le 5 mars 1825 pour son décès.
 1 SOUR @SKM3@
 1 SOUR @SKM4@
+1 SOUR @SRW10@
+1 SOUR @SRW11@
+1 SOUR @SRW15@
 1 SOUR @SKM1@
 1 SOUR @SKA7@
 1 SOUR @SKA5@
@@ -3902,10 +3911,24 @@
 2 DATE 10 DEC 1800
 2 PLAC Sarrebruck, Sarre, Allemagne
 2 SOUR @SSC10@
+1 DEAT
+2 DATE 18 SEP 1866
+2 PLAC Stiring-Wendel
+2 SOUR @SSC28@
+2 SOUR @SSC29@
+1 OCCU Journalière
+2 DATE 26 NOV 1839
+2 PLAC Forbach
+2 SOUR @SSC26@
+1 FAMS @F940036@
 1 FAMC @F197@
 1 FAMS @F98@
-1 NOTE Au mariage de 1822 elle s’appelle Anne Élisabeth Bodot. Élisabeth Bodo figure dans les actes de naissance et de mariage de son fils. Les voisins qui déclarent la mort de ce dernier en 1866 disent Catherine. Au décès de son mari e
-2 CONC n 1828, le nom est écrit Bodeau.
+1 NOTE Anne Élisabeth Bodot à ses premières noces. En 1839, la veuve de Charles Schmitt se remarie avec Nicolas Barthélémy. Le registre rectifie les graphies Bodo et Bodeau. Elle meurt à Stiring à 10 h 45, veuve de Nicolas, moins d’u
+2 CONC n mois avant son fils Charles.
+1 SOUR @SSC26@
+1 SOUR @SSC27@
+1 SOUR @SSC28@
+1 SOUR @SSC29@
 1 SOUR @SSC10@
 1 SOUR @SSC18@
 1 SOUR @SSC11@
@@ -5262,19 +5285,70 @@
 2 GIVN Martin
 2 SURN METZ
 1 SEX M
+1 BIRT
+2 DATE 9 MAY 1718
+2 PLAC Lambach
+2 SOUR @SRW10@
+2 SOUR @SRW11@
+2 SOUR @SRW12@
+2 SOUR @SRW13@
+1 DEAT
+2 DATE 16 MAY 1774
+2 PLAC Lambach
+2 SOUR @SRW10@
+2 SOUR @SRW11@
+2 SOUR @SRW12@
+2 SOUR @SRW13@
+1 OCCU Laboureur
+2 SOUR @SRW11@
+1 FAMC @F356@
+2 STAT challenged
 1 FAMS @F178@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Le père et le fils portent le même prénom. Le mariage du fils en 1803 les rattache à Lambach.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Son nom et celui de son épouse sont donnés en 1803 au mariage de leur fils. Leurs propres dates restent issues de généalogies.
 1 SOUR @SKM3@
+1 SOUR @SRW10@
+1 SOUR @SRW11@
+1 SOUR @SRW12@
+1 SOUR @SRW13@
 0 @I357@ INDI
 1 NAME Élisabeth /WECKER/
 2 GIVN Élisabeth
 2 SURN WECKER
 1 SEX F
+1 BIRT
+2 DATE 15 JAN 1716
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SRW3@
+2 SOUR @SRW15@
+1 DEAT
+2 DATE 7 NOV 1783
+2 PLAC Lambach
+2 SOUR @SRW3@
+2 SOUR @SRW14@
+2 SOUR @SRW15@
+2 SOUR @SRW10@
+2 SOUR @SRW16@
+2 SOUR @SRW9@
+1 BAPM
+2 DATE 16 JAN 1716
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SRW3@
+1 FAMC @F357@
+2 STAT challenged
 1 FAMS @F178@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Mère de Martin Metz, originaire de Lambach selon le mariage de 1803. Un éventuel lien avec Agnès Wecker, de Rohrbach-lès-Bitche, reste à établir.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le prénom Élisabeth et le nom Wecker sont attestés en 1803. La naissance d’Anne Élisabeth en 1716 à Rohrbach est bien datée. Son identification à l’épouse de Martin repose sur les relevés. Une autre généalogie propose 1724
+2 CONC .
 1 SOUR @SKM3@
+1 SOUR @SRW3@
+1 SOUR @SRW14@
+1 SOUR @SRW15@
+1 SOUR @SRW10@
+1 SOUR @SRW16@
+1 SOUR @SRW9@
 0 @I358@ INDI
 1 NAME Jean Frédéric /RIMLINGER/
 2 GIVN Jean Frédéric
@@ -5338,8 +5412,10 @@
 1 DEAT
 2 DATE 27 FEB 1823
 2 SOUR @SWX4@
-2 SOUR @SWX5@
 2 SOUR @SWX25@
+2 SOUR @SWX40@
+2 SOUR @SWX41@
+2 SOUR @SWX5@
 2 SOUR @SWX24@
 2 SOUR @SWX26@
 1 OCCU Vacher
@@ -5349,10 +5425,13 @@
 1 FAMS @F180@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le livre de familles propose le 23 octobre 1748, mais le garçon de cette date au n° 8088 porte des prénoms différents. Johann, vacher selon le relevé, se remarie le 8 février 1791, après le décès de Susanna.
+1 NOTE Les relevés donnent Johann Conrad ou Konrad. L’entrée du 23 octobre 1748, au n° 8088, paraît commencer par Josef. Le baptême doit être contrôlé au livre 9, p. 111, n° 934. La table note le remariage du père de Johann Georg e
+2 CONC n 1791.
 1 SOUR @SWX4@
-1 SOUR @SWX5@
 1 SOUR @SWX25@
+1 SOUR @SWX40@
+1 SOUR @SWX41@
+1 SOUR @SWX5@
 1 SOUR @SWX24@
 1 SOUR @SWX26@
 0 @I361@ INDI
@@ -5364,6 +5443,10 @@
 2 DATE ABT 1750
 2 SOUR @SWX4@
 2 SOUR @SWX5@
+2 SOUR @SWX40@
+2 SOUR @SWX41@
+2 SOUR @SWX42@
+2 SOUR @SWX43@
 2 SOUR @SWX25@
 2 SOUR @SWX26@
 1 DEAT
@@ -5371,15 +5454,24 @@
 2 PLAC Klarenthal, Sarre, Allemagne
 2 SOUR @SWX4@
 2 SOUR @SWX5@
+2 SOUR @SWX40@
+2 SOUR @SWX41@
+2 SOUR @SWX42@
+2 SOUR @SWX43@
 2 SOUR @SWX25@
 2 SOUR @SWX26@
 1 FAMC @F361@
+2 STAT challenged
 1 FAMS @F180@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Les graphies Dené, Denis et Denne figurent dans les relevés. Elle laisse notamment Johann Georg, qui vient d’avoir trois ans.
 1 SOUR @SWX4@
 1 SOUR @SWX5@
+1 SOUR @SWX40@
+1 SOUR @SWX41@
+1 SOUR @SWX42@
+1 SOUR @SWX43@
 1 SOUR @SWX25@
 1 SOUR @SWX26@
 0 @I362@ INDI
@@ -5422,6 +5514,8 @@
 1 BIRT
 2 DATE 25 OCT 1755
 2 PLAC Petite-Rosselle
+2 SOUR @SWX37@
+2 SOUR @SWX38@
 2 SOUR @SWX14@
 2 SOUR @SWX16@
 2 SOUR @SWX17@
@@ -5430,6 +5524,8 @@
 1 DEAT
 2 DATE 19 DEC 1818
 2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX37@
+2 SOUR @SWX38@
 2 SOUR @SWX14@
 2 SOUR @SWX16@
 2 SOUR @SWX17@
@@ -5441,6 +5537,8 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE L’arbre de Jean Jacques Albrecht rapproche Piot et Piette. La famille passe d’une rive de la Rosselle à l’autre.
+1 SOUR @SWX37@
+1 SOUR @SWX38@
 1 SOUR @SWX14@
 1 SOUR @SWX16@
 1 SOUR @SWX17@
@@ -5652,20 +5750,38 @@
 2 GIVN Christophe
 2 SURN BODOT
 1 SEX M
+1 DEAT
+2 DATE 22 MAR 1829
+2 PLAC Verrerie-Sophie
+2 SOUR @SSC26@
+2 SOUR @SSC27@
 1 OCCU Manœuvre
 2 DATE 1822
 2 SOUR @SSC10@
 2 SOUR @SSC11@
+1 OCCU Pâtre
+2 SOUR @SSC26@
+2 SOUR @SSC27@
 1 FAMS @F197@
-1 NOTE Manœuvre à Verrerie-Sophie d’après le mariage de sa fille Anne Élisabeth.
+1 NOTE Manœuvre en 1822, pâtre selon le remariage de sa fille. Mort à Verrerie-Sophie d’après ce dernier acte.
+1 SOUR @SSC26@
+1 SOUR @SSC27@
 1 SOUR @SSC10@
 1 SOUR @SSC11@
 0 @I395@ INDI
-1 NAME Marguerite
+1 NAME Marguerite /SCHOENHERR/
 2 GIVN Marguerite
+2 SURN SCHOENHERR
 1 SEX F
+1 DEAT
+2 DATE 3 MAY 1829
+2 PLAC Verrerie-Sophie
+2 SOUR @SSC26@
+2 SOUR @SSC27@
 1 FAMS @F197@
-1 NOTE Mère d’Anne Élisabeth. Son nom de naissance, difficile à lire, reste à contrôler.
+1 NOTE Le remariage d’Élisabeth permet de lire le nom de sa mère. La fin du nom ressemble à Schoenher. Le décès a lieu six semaines après celui de Christophe.
+1 SOUR @SSC26@
+1 SOUR @SSC27@
 1 SOUR @SSC10@
 1 SOUR @SSC11@
 0 @I396@ INDI
@@ -7505,6 +7621,98 @@
 1 SOUR @SHB355@
 1 SOUR @SHB1422@
 1 SOUR @SHB1423@
+0 @I712@ INDI
+1 NAME Jean Henri /METZ/
+2 GIVN Jean Henri
+2 SURN METZ
+1 SEX M
+1 BIRT
+2 DATE ABT 1693
+2 PLAC Petit-Réderching
+2 SOUR @SRW11@
+2 SOUR @SRW12@
+2 SOUR @SRW13@
+1 OCCU Journalier
+2 SOUR @SRW12@
+1 FAMS @F356@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le décès en 1733 s’accorde avec un remariage de Madeleine en 1744. La date de 1790 donnée ailleurs paraît incompatible. Les registres restent à comparer.
+1 SOUR @SRW11@
+1 SOUR @SRW12@
+1 SOUR @SRW13@
+0 @I713@ INDI
+1 NAME Madeleine /DIDENHOFFER/
+2 GIVN Madeleine
+2 SURN DIDENHOFFER
+1 SEX F
+1 BIRT
+2 DATE 12 MAY 1692
+2 PLAC Uhrwiller, Bas-Rhin, France
+2 SOUR @SRW11@
+2 SOUR @SRW12@
+2 SOUR @SRW13@
+1 DEAT
+2 DATE 3 SEP 1762
+2 PLAC Lambach
+2 SOUR @SRW11@
+2 SOUR @SRW12@
+2 SOUR @SRW13@
+1 FAMS @F356@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mariage attribué à Siersthal. Un remariage est signalé en 1744.
+1 SOUR @SRW11@
+1 SOUR @SRW12@
+1 SOUR @SRW13@
+0 @I714@ INDI
+1 NAME Jean Frédéric /WECKER/
+2 GIVN Jean Frédéric
+2 SURN WECKER
+1 SEX M
+1 DEAT
+2 DATE ABT 1749
+2 SOUR @SRW4@
+2 SOUR @SRW3@
+2 SOUR @SRW16@
+2 SOUR @SRW8@
+2 SOUR @SRW17@
+1 BAPM
+2 DATE 12 FEB 1688
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SRW4@
+1 OCCU Tanneur
+2 SOUR @SRW16@
+1 FAMC @F714@
+2 STAT challenged
+1 FAMS @F357@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Baptisé Jean Frédéric en 1688 à Rohrbach. Le père de la petite Anne Élisabeth est appelé Frédéric en 1716. Le métier de tanneur et le départ pour le Banat sont issus du relevé de Schaming.
+1 SOUR @SRW4@
+1 SOUR @SRW3@
+1 SOUR @SRW16@
+1 SOUR @SRW8@
+1 SOUR @SRW17@
+0 @I715@ INDI
+1 NAME Christine /KRUM/
+2 GIVN Christine
+2 SURN KRUM
+1 SEX F
+1 BIRT
+2 DATE ABT 1695
+2 SOUR @SRW3@
+2 SOUR @SRW8@
+2 SOUR @SRW15@
+2 SOUR @SRW16@
+1 FAMS @F357@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La mère est appelée Christine au baptême de 1716. Le nom Krum est proposé par Schaming. Le mariage de 1715 reste à trouver.
+1 SOUR @SRW3@
+1 SOUR @SRW8@
+1 SOUR @SRW15@
+1 SOUR @SRW16@
 0 @I716@ INDI
 1 NAME Vincent /RIMLINGER/
 2 GIVN Vincent
@@ -7598,16 +7806,18 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1705
-2 SOUR @SWX4@
 2 SOUR @SWX5@
-2 SOUR @SWX25@
+2 SOUR @SWX44@
 2 SOUR @SWX27@
+2 SOUR @SWX4@
+2 SOUR @SWX25@
 1 DEAT
 2 DATE 25 JUN 1779
-2 SOUR @SWX4@
 2 SOUR @SWX5@
-2 SOUR @SWX25@
+2 SOUR @SWX44@
 2 SOUR @SWX27@
+2 SOUR @SWX4@
+2 SOUR @SWX25@
 1 BURI
 2 DATE 26 JUN 1779
 2 PLAC Sarrebruck, Sarre, Allemagne
@@ -7615,11 +7825,12 @@
 1 FAMS @F360@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE La table signale un veuf de Gertrud, n° 8099. Les prénoms du couple correspondent à ceux des parents de Johann.
-1 SOUR @SWX4@
+1 NOTE Le n° 8099 donne 74 ans au décès du veuf de Gertrud. Un autre arbre suggère une naissance plus tardive et un premier mariage en 1737. Ces homonymes restent à distinguer.
 1 SOUR @SWX5@
-1 SOUR @SWX25@
+1 SOUR @SWX44@
 1 SOUR @SWX27@
+1 SOUR @SWX4@
+1 SOUR @SWX25@
 0 @I721@ INDI
 1 NAME Anna Gertrud /FELTEN/
 2 GIVN Anna Gertrud
@@ -7651,22 +7862,54 @@
 2 GIVN Peter
 2 SURN DENIS
 1 SEX M
+1 BIRT
+2 DATE 1708
+2 PLAC Züsch, Allemagne
+2 SOUR @SWX4@
+2 SOUR @SWX40@
+2 SOUR @SWX42@
+2 SOUR @SWX45@
+2 SOUR @SWX46@
+2 SOUR @SWX26@
+1 DEAT
+2 DATE 1 APR 1762
+2 PLAC Spiesen, Sarre, Allemagne
+2 SOUR @SWX4@
+2 SOUR @SWX40@
+2 SOUR @SWX42@
+2 SOUR @SWX45@
+2 SOUR @SWX46@
+2 SOUR @SWX26@
+1 OCCU Laboureur
+2 SOUR @SWX42@
+1 FAMC @F722@
+2 STAT challenged
 1 FAMS @F361@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Susanna. La table du mariage de 1770 le dit déjà décédé.
+1 NOTE Peter est déjà mort en octobre 1770. Le relevé propose un laboureur de Züsch installé à Spiesen, sous la graphie Denne.
 1 SOUR @SWX4@
+1 SOUR @SWX40@
+1 SOUR @SWX42@
+1 SOUR @SWX45@
+1 SOUR @SWX46@
 1 SOUR @SWX26@
 0 @I723@ INDI
 1 NAME Catharina /LINCK/
 2 GIVN Catharina
 2 SURN LINCK
 1 SEX F
+1 FAMC @F723@
+2 STAT challenged
 1 FAMS @F361@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Susanna d’après la table de St. Johann.
+1 NOTE Également prénommée Maria Katharina dans la généalogie de Spiesen. Le lieu de naissance proposé est Neunkirchen.
 1 SOUR @SWX4@
+1 SOUR @SWX40@
+1 SOUR @SWX43@
+1 SOUR @SWX47@
+1 SOUR @SWX48@
 1 SOUR @SWX26@
 0 @I724@ INDI
 1 NAME Johannes /LOHRE/
@@ -7712,6 +7955,10 @@
 1 SEX F
 1 BIRT
 2 DATE 1710
+2 SOUR @SWX49@
+2 SOUR @SWX50@
+2 SOUR @SWX51@
+2 SOUR @SWX52@
 2 SOUR @SWX19@
 2 SOUR @SWX33@
 2 SOUR @SWX29@
@@ -7720,6 +7967,10 @@
 1 DEAT
 2 DATE 1781
 2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX49@
+2 SOUR @SWX50@
+2 SOUR @SWX51@
+2 SOUR @SWX52@
 2 SOUR @SWX19@
 2 SOUR @SWX33@
 2 SOUR @SWX29@
@@ -7731,6 +7982,10 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Les deux arbres donnent les mêmes parents et le même mariage. Ils hésitent entre octobre et décembre pour sa naissance, et entre le 20 et le 27 août pour son décès.
+1 SOUR @SWX49@
+1 SOUR @SWX50@
+1 SOUR @SWX51@
+1 SOUR @SWX52@
 1 SOUR @SWX19@
 1 SOUR @SWX33@
 1 SOUR @SWX29@
@@ -7742,23 +7997,33 @@
 2 SURN PIETTE
 1 SEX M
 1 BIRT
-2 DATE 31 DEC 1732
+2 DATE 1732
 2 PLAC Petite-Rosselle
-2 SOUR @SWX17@
 2 SOUR @SWX20@
+2 SOUR @SWX37@
+2 SOUR @SWX36@
+2 SOUR @SWX17@
 2 SOUR @SWX21@
 1 DEAT
 2 DATE 15 MAR 1807
 2 PLAC Petite-Rosselle
-2 SOUR @SWX17@
 2 SOUR @SWX20@
+2 SOUR @SWX37@
+2 SOUR @SWX36@
+2 SOUR @SWX17@
 2 SOUR @SWX21@
+1 OCCU Scieur de long
+2 SOUR @SWX37@
+1 FAMC @F726@
+2 STAT challenged
 1 FAMS @F363@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Une incohérence d’âge à la génération antérieure invite à reprendre les registres de la paroisse.
-1 SOUR @SWX17@
+1 NOTE Les relevés proposent le 31 janvier ou le 31 décembre 1732. Le décès de 1807 est situé à Vieille-Verrerie. Le lieu du mariage de ses parents et sa date demandent une vérification.
 1 SOUR @SWX20@
+1 SOUR @SWX37@
+1 SOUR @SWX36@
+1 SOUR @SWX17@
 1 SOUR @SWX21@
 0 @I727@ INDI
 1 NAME Catherine /BECKER/
@@ -7768,6 +8033,8 @@
 1 BIRT
 2 DATE 2 MAR 1733
 2 PLAC Farébersviller
+2 SOUR @SWX38@
+2 SOUR @SWX39@
 2 SOUR @SWX21@
 2 SOUR @SWX34@
 2 SOUR @SWX35@
@@ -7776,6 +8043,8 @@
 1 DEAT
 2 DATE 11 JUL 1773
 2 PLAC Petite-Rosselle
+2 SOUR @SWX38@
+2 SOUR @SWX39@
 2 SOUR @SWX21@
 2 SOUR @SWX34@
 2 SOUR @SWX35@
@@ -7787,6 +8056,8 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mariage attribué à Petite-Rosselle en janvier 1753.
+1 SOUR @SWX38@
+1 SOUR @SWX39@
 1 SOUR @SWX21@
 1 SOUR @SWX34@
 1 SOUR @SWX35@
@@ -9777,6 +10048,60 @@
 1 SOUR @SHB711@
 1 SOUR @SHB2846@
 1 SOUR @SHB2847@
+0 @I1428@ INDI
+1 NAME Jean /WECKER/
+2 GIVN Jean
+2 SURN WECKER
+1 SEX M
+1 BIRT
+2 DATE ABT 1665
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SRW4@
+2 SOUR @SRW5@
+2 SOUR @SRW6@
+2 SOUR @SRW17@
+2 SOUR @SRW18@
+2 SOUR @SRW2@
+1 FAMS @F714@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Jean et Catherine sont nommés au baptême de 1688. La sépulture de Jean Wecker en 1740 ne donne pas de conjoint. La présence possible de deux Jean interdit de conclure sur sa date de décès et ses parents.
+1 SOUR @SRW4@
+1 SOUR @SRW5@
+1 SOUR @SRW6@
+1 SOUR @SRW17@
+1 SOUR @SRW18@
+1 SOUR @SRW2@
+0 @I1429@ INDI
+1 NAME Catherine /ROHR/
+2 GIVN Catherine
+2 SURN ROHR
+1 SEX F
+1 BIRT
+2 DATE ABT 1668
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SRW4@
+2 SOUR @SRW5@
+2 SOUR @SRW17@
+2 SOUR @SRW19@
+1 DEAT
+2 DATE 4 DEC 1738
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SRW5@
+1 BURI
+2 DATE 5 DEC 1738
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SRW5@
+1 FAMC @F1429@
+2 STAT challenged
+1 FAMS @F714@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le registre de sépulture la désigne comme l’épouse de Jean Wecker. Les noms de ses parents reposent sur l’arbre de Schaming.
+1 SOUR @SRW4@
+1 SOUR @SRW5@
+1 SOUR @SRW17@
+1 SOUR @SRW19@
 0 @I1432@ INDI
 1 NAME Nicolas /RIMELIN/
 2 GIVN Nicolas
@@ -9851,6 +10176,75 @@
 1 SOUR @SRM20@
 1 SOUR @SRM21@
 1 SOUR @SRM7@
+0 @I1444@ INDI
+1 NAME Anton /DENNE/
+2 GIVN Anton
+2 SURN DENNE
+1 SEX M
+1 DEAT
+2 DATE 17 MAR 1742
+2 PLAC Spiesen, Sarre, Allemagne
+2 SOUR @SWX42@
+2 SOUR @SWX45@
+1 FAMS @F722@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Peter selon le relevé de Spiesen.
+1 SOUR @SWX42@
+1 SOUR @SWX45@
+0 @I1445@ INDI
+1 NAME Beatrix /HENRY/
+2 GIVN Beatrix
+2 SURN HENRY
+1 SEX F
+1 DEAT
+2 DATE 3 OCT 1739
+2 PLAC Spiesen, Sarre, Allemagne
+2 SOUR @SWX42@
+2 SOUR @SWX46@
+1 FAMS @F722@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Peter selon le même relevé.
+1 SOUR @SWX42@
+1 SOUR @SWX46@
+0 @I1446@ INDI
+1 NAME Albert /LINCK/
+2 GIVN Albert
+2 SURN LINCK
+1 SEX M
+1 BIRT
+2 DATE 1682
+2 PLAC Wellesweiler, Sarre, Allemagne
+2 SOUR @SWX43@
+2 SOUR @SWX47@
+1 FAMS @F723@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père proposé pour Maria Katharina.
+1 SOUR @SWX43@
+1 SOUR @SWX47@
+0 @I1447@ INDI
+1 NAME Anna Katharina /STRAUSS/
+2 GIVN Anna Katharina
+2 SURN STRAUSS
+1 SEX F
+1 BIRT
+2 DATE ABT 1681
+2 PLAC Eppelborn, Sarre, Allemagne
+2 SOUR @SWX43@
+2 SOUR @SWX48@
+1 DEAT
+2 DATE 1731
+2 PLAC Neunkirchen, Sarre, Allemagne
+2 SOUR @SWX43@
+2 SOUR @SWX48@
+1 FAMS @F723@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère proposée pour Maria Katharina.
+1 SOUR @SWX43@
+1 SOUR @SWX48@
 0 @I1448@ INDI
 1 NAME Johann Carl /LORÉ/
 2 GIVN Johann Carl
@@ -9892,10 +10286,21 @@
 2 GIVN Peter
 2 SURN ZIMMER
 1 SEX M
+1 DEAT
+2 DATE 7 JAN 1728
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX49@
+2 SOUR @SWX50@
+2 SOUR @SWX52@
+2 SOUR @SWX19@
+2 SOUR @SWX33@
 1 FAMS @F725@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Père de Margarethe selon Albrecht et Starck.
+1 SOUR @SWX49@
+1 SOUR @SWX50@
+1 SOUR @SWX52@
 1 SOUR @SWX19@
 1 SOUR @SWX33@
 0 @I1451@ INDI
@@ -9903,12 +10308,61 @@
 2 GIVN Anna Maria
 2 SURN LOTH
 1 SEX F
+1 DEAT
+2 DATE 24 DEC 1752
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX49@
+2 SOUR @SWX50@
+2 SOUR @SWX51@
+2 SOUR @SWX19@
+2 SOUR @SWX33@
 1 FAMS @F725@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mère de Margarethe selon Albrecht et Starck.
+1 SOUR @SWX49@
+1 SOUR @SWX50@
+1 SOUR @SWX51@
 1 SOUR @SWX19@
 1 SOUR @SWX33@
+0 @I1452@ INDI
+1 NAME Michel /PIETTE/
+2 GIVN Michel
+2 SURN PIETTE
+1 SEX M
+1 BIRT
+2 DATE ABT 1695
+2 PLAC Morhange
+2 SOUR @SWX36@
+2 SOUR @SWX37@
+2 SOUR @SWX20@
+1 DEAT
+2 DATE 12 MAY 1743
+2 PLAC Petite-Rosselle
+2 SOUR @SWX36@
+2 SOUR @SWX37@
+2 SOUR @SWX20@
+1 OCCU Tisserand
+2 SOUR @SWX36@
+1 FAMS @F726@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé situe le décès à Vieille-Verrerie. La date de 1743 est incompatible avec une naissance du père de Jean Nicolas, né en 1732.
+1 SOUR @SWX36@
+1 SOUR @SWX37@
+1 SOUR @SWX20@
+0 @I1453@ INDI
+1 NAME Odile /HACKENBURGER/
+2 GIVN Odile
+2 SURN HACKENBURGER
+1 SEX F
+1 FAMS @F726@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Un relevé donne un mariage le 9 janvier 1728 à Forbach, un autre le situe en 1720.
+1 SOUR @SWX36@
+1 SOUR @SWX37@
+1 SOUR @SWX20@
 0 @I1454@ INDI
 1 NAME Jacob /BECKER/
 2 GIVN Jacob
@@ -9916,17 +10370,23 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1705
+2 SOUR @SWX38@
+2 SOUR @SWX39@
 2 SOUR @SWX21@
 2 SOUR @SWX34@
 1 DEAT
 2 DATE 11 APR 1761
 2 PLAC Petite-Rosselle
+2 SOUR @SWX38@
+2 SOUR @SWX39@
 2 SOUR @SWX21@
 2 SOUR @SWX34@
 1 FAMS @F727@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Père proposé pour Catherine, née à Farébersviller.
+1 SOUR @SWX38@
+1 SOUR @SWX39@
 1 SOUR @SWX21@
 1 SOUR @SWX34@
 0 @I1455@ INDI
@@ -9937,17 +10397,23 @@
 1 BIRT
 2 DATE 22 APR 1703
 2 PLAC Farébersviller
+2 SOUR @SWX38@
+2 SOUR @SWX39@
 2 SOUR @SWX21@
 2 SOUR @SWX35@
 1 DEAT
 2 DATE 29 MAR 1785
 2 PLAC Petite-Rosselle
+2 SOUR @SWX38@
+2 SOUR @SWX39@
 2 SOUR @SWX21@
 2 SOUR @SWX35@
 1 FAMS @F727@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mère proposée de Catherine. Le relevé la situe successivement à Farébersviller et Petite-Rosselle.
+1 SOUR @SWX38@
+1 SOUR @SWX39@
 1 SOUR @SWX21@
 1 SOUR @SWX35@
 0 @I1464@ INDI
@@ -11762,16 +12228,14 @@
 1 BIRT
 2 DATE ABT 1654
 2 SOUR @SHB2846@
-1 DEAT
-2 DATE 12 JAN 1733
-2 PLAC Rohrbach-lès-Bitche
-2 SOUR @SHB2846@
 1 FAMC @F2846@
 2 STAT challenged
 1 FAMS @F1423@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE L’arbre donne le même jour de décès aux deux époux. Vérifier les sépultures de Rohrbach-lès-Bitche.
+1 NOTE Le 12 janvier 1733 un Mathias Wecker meurt à Rohrbach. Le registre ne nomme aucun parent, ce qui empêche d’identifier avec certitude le père d’Agnès.
+1 SOUR @SRW7@
+1 SOUR @SRW1@
 1 SOUR @SHB2846@
 1 SOUR @SHB2847@
 1 SOUR @SHB1423@
@@ -11785,20 +12249,55 @@
 1 BIRT
 2 DATE ABT 1654
 2 SOUR @SHB2847@
-1 DEAT
-2 DATE 12 JAN 1733
-2 SOUR @SHB2847@
 1 FAMC @F2847@
 2 STAT challenged
 1 FAMS @F1423@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE L’arbre donne le même jour de décès aux deux époux. Vérifier les sépultures de Rohrbach-lès-Bitche.
+1 NOTE La mère est appelée Reine au baptême de 1676. Le nom Rohrbacher vient du relevé. La date de décès de son mari présumé ne lui est pas attribuée.
+1 SOUR @SRW1@
+1 SOUR @SRW7@
 1 SOUR @SHB2846@
 1 SOUR @SHB2847@
 1 SOUR @SHB1423@
 1 SOUR @SHB5694@
 1 SOUR @SHB5695@
+0 @I2858@ INDI
+1 NAME Sébastien /ROHR/
+2 GIVN Sébastien
+2 SURN ROHR
+1 SEX M
+1 BIRT
+2 DATE ABT 1630
+2 SOUR @SRW19@
+1 DEAT
+2 DATE 1681
+2 SOUR @SRW19@
+1 FAMC @F2858@
+2 STAT challenged
+1 FAMS @F1429@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Ascendance proposée par Schaming pour Catherine. Les registres antérieurs font défaut pour la confirmer.
+1 SOUR @SRW19@
+0 @I2859@ INDI
+1 NAME Angélique /LIHNEN/
+2 GIVN Angélique
+2 SURN LIHNEN
+1 SEX F
+1 BIRT
+2 DATE ABT 1635
+2 SOUR @SRW19@
+1 DEAT
+2 DATE 1681
+2 SOUR @SRW19@
+1 FAMC @F2859@
+2 STAT challenged
+1 FAMS @F1429@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère proposée de Catherine. Les décès placés en 1681 chez les deux époux restent à vérifier.
+1 SOUR @SRW19@
 0 @I2864@ INDI
 1 NAME Jean Thiébaut /RIMELIN/
 2 GIVN Jean Thiébaut
@@ -12962,6 +13461,60 @@
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
 1 SOUR @SHB5695@
 1 SOUR @SHB2847@
+0 @I5716@ INDI
+1 NAME Henri /ROHR/
+2 GIVN Henri
+2 SURN ROHR
+1 SEX M
+1 BIRT
+2 DATE ABT 1605
+2 SOUR @SRW19@
+1 DEAT
+2 DATE ABT 1681
+2 SOUR @SRW19@
+1 FAMS @F2858@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Cette génération repose sur le seul arbre de Schaming. Il reste à trouver les pièces qui la relient au couple Rohr et Lihnen.
+1 SOUR @SRW19@
+0 @I5717@ INDI
+1 NAME Marguerite
+2 GIVN Marguerite
+1 SEX F
+1 FAMS @F2858@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Cette génération repose sur le seul arbre de Schaming. Il reste à trouver les pièces qui la relient au couple Rohr et Lihnen.
+1 SOUR @SRW19@
+0 @I5718@ INDI
+1 NAME Jean /LIHNEN/
+2 GIVN Jean
+2 SURN LIHNEN
+1 SEX M
+1 BIRT
+2 DATE ABT 1610
+2 SOUR @SRW19@
+1 DEAT
+2 DATE ABT 1685
+2 SOUR @SRW19@
+1 FAMS @F2859@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Cette génération repose sur le seul arbre de Schaming. Il reste à trouver les pièces qui la relient au couple Rohr et Lihnen.
+1 SOUR @SRW19@
+0 @I5719@ INDI
+1 NAME Anne /LIEGDORF/
+2 GIVN Anne
+2 SURN LIEGDORF
+1 SEX F
+1 BIRT
+2 DATE ABT 1610
+2 SOUR @SRW19@
+1 FAMS @F2859@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Cette génération repose sur le seul arbre de Schaming. Il reste à trouver les pièces qui la relient au couple Rohr et Lihnen.
+1 SOUR @SRW19@
 0 @I5856@ INDI
 1 NAME François /BONHOMME/
 2 GIVN François
@@ -15694,6 +16247,21 @@
 1 NOTE Le corps de l’acte n° 12 le nomme Joseph. La marge donne Georges, prénom de son père. Une seule naissance a été retenue.
 1 SOUR @SCH16@
 1 SOUR @SCH17@
+0 @I940036@ INDI
+1 NAME Nicolas /BARTHÉLEMY/
+2 GIVN Nicolas
+2 SURN BARTHÉLEMY
+1 SEX M
+1 OCCU Journalier
+2 DATE 26 NOV 1839
+2 PLAC Forbach
+2 SOUR @SSC26@
+1 FAMS @F940036@
+1 NOTE Élisabeth Bodot est veuve de Nicolas en septembre 1866.
+1 SOUR @SSC26@
+1 SOUR @SSC27@
+1 SOUR @SSC28@
+1 SOUR @SSC29@
 0 @I950001@ INDI
 1 NAME Nicolas /SCHMITT/
 2 GIVN Nicolas
@@ -15702,17 +16270,24 @@
 1 BIRT
 2 DATE 26 NOV 1851
 2 PLAC Verrerie-Sophie
+2 SOUR @SSC23@
+2 SOUR @SSC1@
 2 SOUR @SVSO2@
 1 DEAT
 2 DATE 3 JAN 1938
 2 PLAC Nilvange
+2 SOUR @SSC23@
+2 SOUR @SSC1@
 2 SOUR @SVSO2@
 1 OCCU Puddleur aux forges
+2 SOUR @SSC23@
+2 SOUR @SSC1@
 2 SOUR @SVSO2@
 1 FAMC @F49@
-2 STAT challenged
 1 FAMS @F950001@
-1 NOTE Le récit familial le rattache à Charles Schmitt et Catherine Arnould. La date de naissance indiquée est antérieure à leur mariage.
+1 NOTE Né à sept heures, reconnu le lendemain par Charles Schmitt, avant le mariage des parents.
+1 SOUR @SSC23@
+1 SOUR @SSC1@
 1 SOUR @SVSO2@
 0 @I950002@ INDI
 1 NAME Rose /CIRON/
@@ -15800,20 +16375,33 @@
 2 GIVN Jean
 2 SURN SCHMITT
 1 SEX M
+1 BIRT
+2 DATE 27 DEC 1862
+2 PLAC Stiring-Wendel
+2 SOUR @SSC24@
+2 SOUR @SSC25@
+2 SOUR @SVSO2@
+2 SOUR @SVSO3@
+2 SOUR @SVSO7@
 1 DEAT
 2 DATE 28 AUG 1914
 2 PLAC Moyeuvre-Grande
+2 SOUR @SSC24@
+2 SOUR @SSC25@
 2 SOUR @SVSO2@
 2 SOUR @SVSO3@
 2 SOUR @SVSO7@
 1 OCCU Ouvrier aux forges
+2 SOUR @SSC24@
+2 SOUR @SSC25@
 2 SOUR @SVSO2@
 2 SOUR @SVSO3@
 2 SOUR @SVSO7@
 1 FAMC @F49@
-2 STAT challenged
 1 FAMS @F950004@
-1 NOTE Deux dates de naissance sont données par le même auteur, le 27 décembre 1862 et le 3 octobre 1863. La photo de famille identifie ses enfants.
+1 NOTE Deux ouvriers aux forges sont témoins à la naissance. L’acte n° 227 confirme le 27 décembre 1862, à deux heures du matin. La photo de famille identifie ses enfants.
+1 SOUR @SSC24@
+1 SOUR @SSC25@
 1 SOUR @SVSO2@
 1 SOUR @SVSO3@
 1 SOUR @SVSO7@
@@ -17149,6 +17737,16 @@
 2 DATE 1945
 2 SOUR @SVSO7@
 1 SOUR @SVSO7@
+0 @F940036@ FAM
+1 HUSB @I940036@
+1 WIFE @I197@
+1 MARR
+2 DATE 26 NOV 1839
+2 PLAC Forbach
+2 SOUR @SSC26@
+2 SOUR @SSC27@
+1 SOUR @SSC26@
+1 SOUR @SSC27@
 0 @F940025@ FAM
 1 HUSB @I940026@
 1 WIFE @I940025@
@@ -17687,6 +18285,8 @@
 1 SOUR @SLY54@
 1 SOUR @SLY23@
 1 SOUR @SSC9@
+1 SOUR @SSC23@
+1 SOUR @SSC24@
 1 SOUR @SVSO2@
 1 SOUR @SVSO3@
 1 SOUR @SSC1@
@@ -17999,14 +18599,16 @@
 2 PLAC Forbach
 2 SOUR @SSC1@
 2 SOUR @SSC2@
+1 SOUR @SSC9@
+1 SOUR @SSC23@
+1 SOUR @SSC24@
+1 SOUR @SSC1@
+1 SOUR @SSC2@
 1 SOUR @SSC3@
 1 SOUR @SSC4@
 1 SOUR @SSC10@
 1 SOUR @SSC11@
 1 SOUR @SVSO2@
-1 SOUR @SSC9@
-1 SOUR @SSC1@
-1 SOUR @SSC2@
 1 SOUR @SSC5@
 1 SOUR @SLY27@
 1 SOUR @SSC6@
@@ -18261,6 +18863,9 @@
 2 SOUR @SKM3@
 1 SOUR @SKM3@
 1 SOUR @SKM4@
+1 SOUR @SRW10@
+1 SOUR @SRW11@
+1 SOUR @SRW15@
 1 SOUR @SKM1@
 1 SOUR @SKA7@
 1 SOUR @SKA5@
@@ -18374,6 +18979,10 @@
 1 SOUR @SVSO2@
 1 SOUR @SSC4@
 1 SOUR @SSC2@
+1 SOUR @SSC26@
+1 SOUR @SSC27@
+1 SOUR @SSC28@
+1 SOUR @SSC29@
 1 SOUR @SSC5@
 0 @F99@ FAM
 1 HUSB @I198@
@@ -18726,7 +19335,23 @@
 1 HUSB @I356@
 1 WIFE @I357@
 1 CHIL @I178@
+1 MARR
+2 DATE 5 FEB 1742
+2 PLAC Siersthal
+2 SOUR @SRW10@
+2 SOUR @SRW11@
+2 SOUR @SRW15@
+2 NOTE Date donnée dans les relevés. Le mariage de Martin fils nomme ses deux parents.
 1 SOUR @SKM3@
+1 SOUR @SRW10@
+1 SOUR @SRW11@
+1 SOUR @SRW12@
+1 SOUR @SRW13@
+1 SOUR @SRW3@
+1 SOUR @SRW14@
+1 SOUR @SRW15@
+1 SOUR @SRW16@
+1 SOUR @SRW9@
 0 @F179@ FAM
 1 HUSB @I358@
 1 WIFE @I359@
@@ -18756,10 +19381,14 @@
 2 SOUR @SWX25@
 2 NOTE St. Johann, n° 8085. Le 23 dans la table manuscrite, le 22 dans le relevé généalogique.
 1 SOUR @SWX4@
-1 SOUR @SWX5@
 1 SOUR @SWX25@
+1 SOUR @SWX40@
+1 SOUR @SWX41@
+1 SOUR @SWX5@
 1 SOUR @SWX24@
 1 SOUR @SWX26@
+1 SOUR @SWX42@
+1 SOUR @SWX43@
 0 @F181@ FAM
 1 HUSB @I362@
 1 WIFE @I363@
@@ -18774,6 +19403,8 @@
 1 SOUR @SWX17@
 1 SOUR @SWX18@
 1 SOUR @SWX19@
+1 SOUR @SWX37@
+1 SOUR @SWX38@
 1 SOUR @SWX20@
 1 SOUR @SWX21@
 0 @F182@ FAM
@@ -18847,6 +19478,8 @@
 1 HUSB @I394@
 1 WIFE @I395@
 1 CHIL @I197@
+1 SOUR @SSC26@
+1 SOUR @SSC27@
 1 SOUR @SSC10@
 1 SOUR @SSC11@
 0 @F198@ FAM
@@ -19311,6 +19944,28 @@
 1 SOUR @SHB711@
 1 SOUR @SHB1422@
 1 SOUR @SHB1423@
+0 @F356@ FAM
+1 HUSB @I712@
+1 WIFE @I713@
+1 CHIL @I356@
+1 MARR
+2 DATE 3 AUG 1713
+2 PLAC Siersthal
+2 SOUR @SRW12@
+2 SOUR @SRW13@
+1 SOUR @SRW11@
+1 SOUR @SRW12@
+1 SOUR @SRW13@
+0 @F357@ FAM
+1 HUSB @I714@
+1 WIFE @I715@
+1 CHIL @I357@
+1 SOUR @SRW4@
+1 SOUR @SRW3@
+1 SOUR @SRW16@
+1 SOUR @SRW8@
+1 SOUR @SRW17@
+1 SOUR @SRW15@
 0 @F358@ FAM
 1 HUSB @I716@
 1 WIFE @I717@
@@ -19347,17 +20002,30 @@
 2 PLAC Sarrebruck, Sarre, Allemagne
 2 SOUR @SWX27@
 2 SOUR @SWX28@
-1 SOUR @SWX4@
 1 SOUR @SWX5@
-1 SOUR @SWX25@
+1 SOUR @SWX44@
 1 SOUR @SWX27@
+1 SOUR @SWX4@
+1 SOUR @SWX25@
 1 SOUR @SWX28@
 0 @F361@ FAM
 1 HUSB @I722@
 1 WIFE @I723@
 1 CHIL @I361@
+1 MARR
+2 DATE 11 JAN 1735
+2 PLAC Sankt Ingbert, Sarre, Allemagne
+2 SOUR @SWX42@
+2 SOUR @SWX43@
 1 SOUR @SWX4@
+1 SOUR @SWX40@
+1 SOUR @SWX42@
+1 SOUR @SWX45@
+1 SOUR @SWX46@
 1 SOUR @SWX26@
+1 SOUR @SWX43@
+1 SOUR @SWX47@
+1 SOUR @SWX48@
 0 @F362@ FAM
 1 HUSB @I724@
 1 WIFE @I725@
@@ -19374,6 +20042,10 @@
 1 SOUR @SWX32@
 1 SOUR @SWX16@
 1 SOUR @SWX19@
+1 SOUR @SWX49@
+1 SOUR @SWX50@
+1 SOUR @SWX51@
+1 SOUR @SWX52@
 1 SOUR @SWX33@
 0 @F363@ FAM
 1 HUSB @I726@
@@ -19381,12 +20053,17 @@
 1 CHIL @I363@
 1 MARR
 2 DATE 16 JAN 1753
-2 PLAC Petite-Rosselle
 2 SOUR @SWX20@
-2 SOUR @SWX21@
-1 SOUR @SWX17@
+2 SOUR @SWX37@
+2 SOUR @SWX38@
+2 NOTE Les sources concordent sur le jour, mais donnent Forbach ou Petite-Rosselle.
 1 SOUR @SWX20@
+1 SOUR @SWX37@
+1 SOUR @SWX36@
+1 SOUR @SWX17@
 1 SOUR @SWX21@
+1 SOUR @SWX38@
+1 SOUR @SWX39@
 1 SOUR @SWX34@
 1 SOUR @SWX35@
 0 @F366@ FAM
@@ -19917,6 +20594,21 @@
 1 SOUR @SHB1423@
 1 SOUR @SHB2846@
 1 SOUR @SHB2847@
+0 @F714@ FAM
+1 HUSB @I1428@
+1 WIFE @I1429@
+1 CHIL @I714@
+1 MARR
+2 DATE ABT 1687
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SRW17@
+1 SOUR @SRW4@
+1 SOUR @SRW5@
+1 SOUR @SRW6@
+1 SOUR @SRW17@
+1 SOUR @SRW18@
+1 SOUR @SRW2@
+1 SOUR @SRW19@
 0 @F716@ FAM
 1 HUSB @I1432@
 1 WIFE @I1433@
@@ -19942,6 +20634,20 @@
 1 SOUR @SRM21@
 1 SOUR @SRM7@
 1 SOUR @SRM20@
+0 @F722@ FAM
+1 HUSB @I1444@
+1 WIFE @I1445@
+1 CHIL @I722@
+1 SOUR @SWX42@
+1 SOUR @SWX45@
+1 SOUR @SWX46@
+0 @F723@ FAM
+1 HUSB @I1446@
+1 WIFE @I1447@
+1 CHIL @I723@
+1 SOUR @SWX43@
+1 SOUR @SWX47@
+1 SOUR @SWX48@
 0 @F724@ FAM
 1 HUSB @I1448@
 1 WIFE @I1449@
@@ -19954,12 +20660,32 @@
 1 HUSB @I1450@
 1 WIFE @I1451@
 1 CHIL @I725@
+1 MARR
+2 DATE 22 OCT 1698
+2 PLAC Forbach
+2 SOUR @SWX49@
+2 SOUR @SWX50@
+2 SOUR @SWX51@
+2 SOUR @SWX52@
+1 SOUR @SWX49@
+1 SOUR @SWX50@
+1 SOUR @SWX52@
 1 SOUR @SWX19@
 1 SOUR @SWX33@
+1 SOUR @SWX51@
+0 @F726@ FAM
+1 HUSB @I1452@
+1 WIFE @I1453@
+1 CHIL @I726@
+1 SOUR @SWX36@
+1 SOUR @SWX37@
+1 SOUR @SWX20@
 0 @F727@ FAM
 1 HUSB @I1454@
 1 WIFE @I1455@
 1 CHIL @I727@
+1 SOUR @SWX38@
+1 SOUR @SWX39@
 1 SOUR @SWX21@
 1 SOUR @SWX34@
 1 SOUR @SWX35@
@@ -20456,6 +21182,8 @@
 2 SOUR @SHB2846@
 2 SOUR @SHB2847@
 2 SOUR @SHB1423@
+1 SOUR @SRW7@
+1 SOUR @SRW1@
 1 SOUR @SHB2846@
 1 SOUR @SHB2847@
 1 SOUR @SHB1423@
@@ -20463,6 +21191,11 @@
 1 SOUR @SHB5693@
 1 SOUR @SHB5694@
 1 SOUR @SHB5695@
+0 @F1429@ FAM
+1 HUSB @I2858@
+1 WIFE @I2859@
+1 CHIL @I1429@
+1 SOUR @SRW19@
 0 @F1432@ FAM
 1 HUSB @I2864@
 1 WIFE @I2865@
@@ -20791,6 +21524,16 @@
 1 SOUR @SHB5694@
 1 SOUR @SHB2847@
 1 SOUR @SHB5695@
+0 @F2858@ FAM
+1 HUSB @I5716@
+1 WIFE @I5717@
+1 CHIL @I2858@
+1 SOUR @SRW19@
+0 @F2859@ FAM
+1 HUSB @I5718@
+1 WIFE @I5719@
+1 CHIL @I2859@
+1 SOUR @SRW19@
 0 @F2928@ FAM
 1 HUSB @I5856@
 1 WIFE @I5857@
@@ -24290,4 +25033,127 @@
 0 @SRW2@ SOUR
 1 TITL Geneanet • Dominique Braun Courtot, décès d’une Agnès Wecker épouse de Jean Keller, relevé du Groupement des cercles généalogiques de Moselle
 1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=agnes
+0 @SRW3@ SOUR
+1 TITL AD Moselle • Rohrbach-lès-Bitche, Anne Élisabeth Wecker, naissance le 15 et baptême le 16 janvier 1716 · 9 NUM /592ED1E1, vue 79
+1 NOTE https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/79
+0 @SRW4@ SOUR
+1 TITL AD Moselle • Rohrbach-lès-Bitche, baptême de Jean Frédéric Wecker le 12 février 1688, en bas à droite · 9 NUM /592ED1E1, vue 13
+1 NOTE https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/13
+0 @SRW5@ SOUR
+1 TITL AD Moselle • Rohrbach-lès-Bitche, décès de Catherine Rohr, épouse de Jean Wecker, le 4 décembre 1738 · 9 NUM /592ED1E1, vue 122
+1 NOTE https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/122
+0 @SRW6@ SOUR
+1 TITL AD Moselle • Rohrbach-lès-Bitche, Jean Wecker, décès le 1ᵉʳ mars et sépulture le 2 mars 1740 · 9 NUM /592ED1E1, vue 123
+1 NOTE https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/123
+0 @SRW7@ SOUR
+1 TITL AD Moselle • Rohrbach-lès-Bitche, Mathias Wecker, décès le 12 et sépulture le 13 janvier 1733 · 9 NUM /592ED1E1, vue 117
+1 NOTE https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/117
+0 @SRW8@ SOUR
+1 TITL AD Moselle • Rohrbach-lès-Bitche, mariages de 1715, l’union Wecker et Krum n’y a pas été repérée · 9 NUM /592ED1E1, vue 136
+1 NOTE https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/136
+0 @SRW9@ SOUR
+1 TITL AD Moselle • Inventaire de Siersthal, les registres d’état civil et leurs dates extrêmes
+1 NOTE https://www.archives57.com/archives/archives/fonds/FRAD057_605804/view:11761
+0 @SRW10@ SOUR
+1 TITL Geneanet • Arbre cdrevici, Martin Metz et Élisabeth Wecker
+1 NOTE https://gw.geneanet.org/cdrevici?lang=en&n=metz&p=martin
+0 @SRW11@ SOUR
+1 TITL Genealogie Online • Dancourt–Boudry, Martin Metz à Lambach
+1 NOTE https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29706.php
+0 @SRW12@ SOUR
+1 TITL Genealogie Online • Dancourt–Boudry, Jean Henri Metz à Lambach
+1 NOTE https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29703.php
+0 @SRW13@ SOUR
+1 TITL Genealogie Online • Dancourt–Boudry, Madeleine Didenhoffer
+1 NOTE https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29704.php
+0 @SRW14@ SOUR
+1 TITL Genealogie Online • Dancourt–Boudry, Élisabeth Wecker
+1 NOTE https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29709.php
+0 @SRW15@ SOUR
+1 TITL Geneanet • Arbre de Schaming, Élisabeth Wecker, famille de Lambach
+1 NOTE https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=elisabeth&oc=0
+0 @SRW16@ SOUR
+1 TITL Geneanet • Arbre de Schaming, Frédéric Wecker, tanneur
+1 NOTE https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=frederic
+0 @SRW17@ SOUR
+1 TITL Geneanet • Arbre de Schaming, Jean Wecker et Catherine Rohr
+1 NOTE https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=jean
+0 @SRW18@ SOUR
+1 TITL Geneanet • Arbre de Schaming, Mathias Wecker, receveur des deniers
+1 NOTE https://gw.geneanet.org/sschaming?lang=fr&n=wecker&oc=1&p=mathias
+0 @SRW19@ SOUR
+1 TITL Geneanet • Arbre de Schaming, Catherine Rohr et ses ascendants
+1 NOTE https://gw.geneanet.org/sschaming?lang=fr&n=rohr&oc=1&p=catherine
+0 @SWX36@ SOUR
+1 TITL Geneanet • Arbre schweikert, Michel Piette, tisserand à Vieille-Verrerie
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=piette&oc=1&p=michel
+0 @SWX37@ SOUR
+1 TITL Geneanet • Arbre schweikert, Jean Nicolas Piette, scieur de long
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=piette&p=jean+nicolas
+0 @SWX38@ SOUR
+1 TITL Geneanet • Arbre schweikert, Catherine Becker
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=becker&oc=42&p=catherine
+0 @SWX39@ SOUR
+1 TITL Geneanet • Arbre schweikert, Barbe Baur ou Bauer
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=baur&p=barbe
+0 @SWX40@ SOUR
+1 TITL Geneanet • Arbre genede, Susanne Denne de Spiesen
+1 NOTE https://gw.geneanet.org/genede?lang=en&n=denne&p=susanne
+0 @SWX41@ SOUR
+1 TITL Geneanet • Arbre kraeuter2, Johann Konrad Wachs
+1 NOTE https://gw.geneanet.org/kraeuter2?lang=en&n=wachs&p=johann+konrad
+0 @SWX42@ SOUR
+1 TITL Geneanet • Arbre genede, Peter Denne, laboureur
+1 NOTE https://gw.geneanet.org/genede?lang=en&n=denne&oc=4&p=peter
+0 @SWX43@ SOUR
+1 TITL Geneanet • Arbre genede, Maria Katharina Linck
+1 NOTE https://gw.geneanet.org/genede?lang=en&n=linck&p=maria+katharina
+0 @SWX44@ SOUR
+1 TITL Geneanet • Arbre kraeuter2, Nikolaus Wachs et ses deux épouses
+1 NOTE https://gw.geneanet.org/kraeuter2?lang=en&n=wachs&p=nikolaus
+0 @SWX45@ SOUR
+1 TITL Geneanet • Arbre genede, Anton Denne
+1 NOTE https://gw.geneanet.org/genede?lang=en&n=denne&p=anton
+0 @SWX46@ SOUR
+1 TITL Geneanet • Arbre genede, Beatrix Henry
+1 NOTE https://gw.geneanet.org/genede?lang=en&n=henry&p=beatrix
+0 @SWX47@ SOUR
+1 TITL Geneanet • Arbre genede, Albert Linck
+1 NOTE https://gw.geneanet.org/genede?lang=en&n=linck&p=albert
+0 @SWX48@ SOUR
+1 TITL Geneanet • Arbre genede, Anna Katharina Strauss
+1 NOTE https://gw.geneanet.org/genede?lang=en&n=strauss&oc=2&p=anna+katharina
+0 @SWX49@ SOUR
+1 TITL Geneanet • Arbre poupy7, Peter Zimmer à Großrosseln
+1 NOTE https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=peter
+0 @SWX50@ SOUR
+1 TITL Geneanet • Arbre poupy7, Anna Maria Loth
+1 NOTE https://gw.geneanet.org/poupy7?lang=no&n=loth&oc=1&p=anna+maria
+0 @SWX51@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Livre des familles de Bous, Loth, p. 266
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=266
+0 @SWX52@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Livre des familles de Bous, Zimmer, p. 529
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=529
+0 @SSC23@ SOUR
+1 TITL AD Moselle • Forbach, Nicolas, né le 26 novembre 1851, n° 320, reconnaissance de Charles Schmitt · 9 NUM /230EC16, vue 529
+1 NOTE https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/529
+0 @SSC24@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, Jean Schmitt, né le 27 décembre 1862, n° 227 · 9 NUM /663EC1, vue 531
+1 NOTE https://www.archives57.com/ark:/23948/1450716.1828636/dao/0/531
+0 @SSC25@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, table des naissances de 1863, lettre S · 9 NUM /663EC2, vue 105
+1 NOTE https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/105
+0 @SSC26@ SOUR
+1 TITL AD Moselle • Forbach, remariage d’Élisabeth Bodot avec Nicolas Barthélémy, 26 novembre 1839, n° 246 · 9 NUM /230EC11, vue 129
+1 NOTE https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/129
+0 @SSC27@ SOUR
+1 TITL AD Moselle • Forbach, suite du n° 246, rectification du nom Bodot · 9 NUM /230EC11, vue 130
+1 NOTE https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/130
+0 @SSC28@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, décès d’Élisabeth Bodot, veuve Barthélémy, n° 217 du 18 septembre 1866 · 9 NUM /663EC2, vue 447
+1 NOTE https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/447
+0 @SSC29@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, fin du décès n° 217 de 1866 · 9 NUM /663EC2, vue 448
+1 NOTE https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/448
 0 TRLR

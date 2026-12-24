@@ -57,7 +57,7 @@ function profile(){
  <button data-source="${selected}" class="pill wide mt">${ic('file')} Consulter les sources (${p.sources.length}) ${ic('next')}</button>
  </div>`;$('#profile').scrollTop=0;
 }
-function ancestors(id){return paths[id].map((r,i)=>`<h3>${paths[id].length>1?'Chemin '+(i+1):'De la fratrie à '+short(P[id])}</h3>${r.map((v,n)=>member(P[v],'G'+(n+1))).join('')}`).join('')}
+function ancestors(id){return paths[id].map((r,i)=>`<h3>${paths[id].length>1?'Chemin '+(i+1):'De la fratrie à '+(id===2838?nameOf(P[id]):short(P[id]))}</h3>${r.map((v,n)=>member(P[v],'G'+(n+1))).join('')}`).join('')}
 function remember(){hist.push([root,selected,mode,depth,pistes]);if(hist.length>80)hist.shift()}
 function pick(id,center=false){
  if(!P[id])return;remember();let was=tab;selected=id;if(uncertain(P[id]))pistes=true;

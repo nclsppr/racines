@@ -766,7 +766,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 256 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 274 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -1175,6 +1175,18 @@ Sources · [SC6](https://www.stiring-wendel.fr/la-ville/histoire/) · [SC17](htt
 Dans l’avant-propos de son livre, Christian Schmitt raconte la surprise qui a lancé son enquête. Au bas de l’acte de naissance d’Eugène, une signature se détache de toutes les autres par son ampleur. C’est celle de Martin Schmid, son père selon l’auteur. En 1759, Martin fait partie des verriers de Bubenbach réunis à Forbach pour reprendre la verrerie. Son rattachement à Eugène reste à vérifier dans le registre.
 
 Sources · [VSO6](https://editions-jalon.fr/wp-content/uploads/2022/06/Pages-de-schmitt.pdf#page=5) · [VSO4](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/l.html) · [VSO1](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/eugene.html) · [SC10](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/85) · [SC18](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/616)
+
+### Bodo, Bodeau ou Bodot
+
+Le 26 novembre 1839, Élisabeth, veuve de Charles Schmitt, se remarie à Forbach avec le journalier Nicolas Barthélémy. En bas de la page, une rectification donne Bodot comme véritable nom. L’acte indique aussi que son père Christophe était pâtre et qu’il est mort à Verrerie-Sophie le 22 mars 1829. Sa mère Marguerite Schoenherr y est morte six semaines plus tard, le 3 mai.
+
+Sources · [SC26](https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/129) · [SC27](https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/130) · [SC10](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/85) · [SC18](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/616) · [SC19](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/617)
+
+### Deux veuvages et un dernier mois
+
+En septembre 1866, Élisabeth a perdu ses deux maris. Son décès à Stiring, le 18 à dix heures trois quarts du matin, est enregistré sous le n° 217. Le 17 octobre suivant, le même registre reçoit le décès de son fils Charles. La comparaison éclaire la succession des noms Bodot, Schmitt et Barthélémy dans la famille.
+
+Sources · [SC28](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/447) · [SC29](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/448) · [SC26](https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/129) · [SC27](https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/130) · [SC5](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/505)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -1638,6 +1650,54 @@ Le mariage d’Odile en 1737 donne pour mère Agnès Wecker et pour père Jean P
 
 Sources · [VH6](https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/161) · [VH15](https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/56) · [RW1](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/7) · [RW2](https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=agnes) · [HB1423](https://gw.geneanet.org/hbetting?lang=en&n=wecker&p=agnes)
 
+### De Lambach à Rohrbach
+
+Le mariage de 1803 relie Martin, le laboureur de Lambach, au couple Martin Metz et Élisabeth Wecker. Les relevés placent leur mariage le 5 février 1742 à Siersthal. Du côté du marié, ils proposent un journalier, Jean Henri Metz, et Madeleine Didenhoffer, née à Uhrwiller. Pour leur fils Martin, le prénom et la date du mariage concordent. Les arbres donnent à son propre fils une naissance en mai 1753, alors que le mariage de 1803 dit septembre 1755.
+
+Sources · [KM3](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/298) · [KM4](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/303) · [RW10](https://gw.geneanet.org/cdrevici?lang=en&n=metz&p=martin) · [RW11](https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29706.php) · [RW12](https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29703.php) · [RW13](https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29704.php) · [RW14](https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29709.php) · [RW15](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=elisabeth&oc=0) · [RW9](https://www.archives57.com/archives/archives/fonds/FRAD057_605804/view:11761)
+
+### La marraine de la petite Wecker
+
+À Rohrbach, Anne Élisabeth naît le 15 janvier 1716. Le lendemain, sa marraine Anne Élisabeth Rohr lui donne ses deux prénoms. Le registre nomme le père, Frédéric Wecker, et la mère, Christine. Le nom Krum et le mariage de 1715 viennent des généalogistes. La page des mariages consultée pour 1715 ne contient pas cette union. Le lien avec l’épouse de Martin Metz est plausible, sans être démontré.
+
+Sources · [RW3](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/79) · [RW8](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/136) · [RW14](https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29709.php) · [RW15](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=elisabeth&oc=0) · [RW16](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=frederic) · [RW10](https://gw.geneanet.org/cdrevici?lang=en&n=metz&p=martin)
+
+### Jean Frédéric, fils de Jean et de Catherine
+
+Le 12 février 1688, un garçon reçoit le baptême à Rohrbach. Le curé l’appelle Jean Frédéric et nomme Jean Wecker et Catherine. En décembre 1738, le registre donne le nom complet d’une épouse de Jean Wecker, Catherine Rohr. Le décès de Jean en mars 1740 ne mentionne pas d’épouse. Le tanneur que les relevés situent ensuite dans le Banat est une piste à vérifier.
+
+Sources · [RW4](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/13) · [RW5](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/122) · [RW6](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/123) · [RW16](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=frederic) · [RW17](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=jean)
+
+### Deux branches Wecker, un seul Mathias ?
+
+Une reconstitution donne pour parents à Jean le cultivateur et receveur des deniers Mathias Wecker et Ève Jeanne Muller. Les mêmes noms figurent dans la branche présumée d’Agnès. Or le décès du 12 janvier 1733 ne nomme aucun proche de Mathias. Le mariage proposé pour le couple est postérieur à plusieurs naissances attribuées à leur foyer. Les deux branches restent séparées.
+
+Sources · [RW1](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/7) · [RW2](https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=agnes) · [RW7](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/117) · [RW17](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=jean) · [RW18](https://gw.geneanet.org/sschaming?lang=fr&n=wecker&oc=1&p=mathias) · [HB2846](https://gw.geneanet.org/hbetting?lang=en&n=wecker&p=mathias) · [HB2847](https://gw.geneanet.org/hbetting?lang=en&n=rohrbacher&p=reine+regine) · [HB5692](https://gw.geneanet.org/hbetting?lang=en&n=wecker&p=theis+mathias) · [HB5693](https://gw.geneanet.org/hbetting?lang=en&n=muller&p=eve+jeanne)
+
+### Les familles Rohr et Lihnen
+
+Le relevé de Schaming propose pour parents à Catherine Sébastien Rohr et Angélique Lihnen. À la génération suivante, il nomme Henri Rohr et Marguerite, puis Jean Lihnen et Anne Liegdorf. Les naissances sont estimées autour de 1605 et 1610. Le registre de sépulture confirme le nom de Catherine. Les quatre grands-parents sont proposés par cette seule reconstitution.
+
+Sources · [RW5](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/122) · [RW19](https://gw.geneanet.org/sschaming?lang=fr&n=rohr&oc=1&p=catherine)
+
+### La date qui change de colonne
+
+Une date de 1743 semblait rendre impossible la filiation de Jean Nicolas Piette, né en 1732. Dans un autre arbre, le 12 mai 1743 est la mort de son père Michel, tisserand à Vieille-Verrerie. Jean Nicolas aurait été scieur de long. Sa naissance est placée tantôt en janvier, tantôt en décembre. Les deux relevés proposent le même jour pour ses noces avec Catherine Becker, le 16 janvier 1753. Ils divergent entre Forbach et Petite-Rosselle.
+
+Sources · [WX20](https://gw.geneanet.org/jjsand?lang=no&n=piette&p=jean+nicolas) · [WX21](https://gw.geneanet.org/jjsand?lang=no&n=becker&p=catherine) · [WX36](https://gw.geneanet.org/schweikert?lang=fr&n=piette&oc=1&p=michel) · [WX37](https://gw.geneanet.org/schweikert?lang=fr&n=piette&p=jean+nicolas) · [WX38](https://gw.geneanet.org/schweikert?lang=fr&n=becker&oc=42&p=catherine) · [WX39](https://gw.geneanet.org/schweikert?lang=fr&n=baur&p=barbe)
+
+### De Spiesen à Saint-Jean
+
+En octobre 1770, la table de Saint-Jean cite Peter et Catharina Linck et fait apparaître Spiesen. Une généalogie leur donne les noms de Peter Denne et Maria Katharina Linck. Elle fait de Peter un laboureur venu de Züsch. Son père serait Anton Denne, sa mère Beatrix Henry. Pour l’épouse de Peter, le même arbre propose Albert Linck et Anna Katharina Strauss. Ces générations restent à vérifier.
+
+Sources · [WX4](https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=283) · [WX40](https://gw.geneanet.org/genede?lang=en&n=denne&p=susanne) · [WX41](https://gw.geneanet.org/kraeuter2?lang=en&n=wachs&p=johann+konrad) · [WX42](https://gw.geneanet.org/genede?lang=en&n=denne&oc=4&p=peter) · [WX43](https://gw.geneanet.org/genede?lang=en&n=linck&p=maria+katharina) · [WX44](https://gw.geneanet.org/kraeuter2?lang=en&n=wachs&p=nikolaus) · [WX45](https://gw.geneanet.org/genede?lang=en&n=denne&p=anton) · [WX46](https://gw.geneanet.org/genede?lang=en&n=henry&p=beatrix) · [WX47](https://gw.geneanet.org/genede?lang=en&n=linck&p=albert) · [WX48](https://gw.geneanet.org/genede?lang=en&n=strauss&oc=2&p=anna+katharina)
+
+### Un mariage à Forbach en 1698
+
+Le livre de familles de Bous et la généalogie de Raymond Starck relient Anna Maria Loth à Peter Zimmer. Tous deux indiquent 1698 pour leur mariage. Starck le situe à Forbach le 22 octobre. L’index permet de retrouver les deux époux séparément, à la lettre L et à la lettre Z.
+
+Sources · [WX49](https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=peter) · [WX50](https://gw.geneanet.org/poupy7?lang=no&n=loth&oc=1&p=anna+maria) · [WX51](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=266) · [WX52](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=529) · [WX19](https://gw.geneanet.org/jjsand?lang=no&n=zimmer&p=anna+margarethe) · [WX33](https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=anna+margarethe)
+
 ## [Les Breyer, de la Sarre au Limbourg](https://racines.pieper.fr/#sarre)
 
 À Falck, le mineur Christian Breyer signe la naissance de Karl Johann. À Heerlen, le nom de famille devient Breijer. À Merlebach, le mariage de Guillaume met sur la piste de ses parents.
@@ -1798,13 +1858,13 @@ Sources · [KG39](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klas&p=kathari
 
 Une noce rassemble sept frères et sœurs. Deux générations plus tard, la famille compte un peintre qui signe Trévisse.
 
-**Parenté à vérifier.** Le point de départ est Marguerite Schmitt, mère de Jean Leydinger. Les liens proposés avec Nicolas et Jean sont à vérifier dans les actes. Plus près de Lucien, la filiation d’Émile reste probable.
+**Parenté à vérifier.** Le point de départ est Marguerite Schmitt, mère de Jean Leydinger. Les actes établissent la fratrie de Nicolas, Marguerite et Jean. Les épisodes des générations suivantes proviennent surtout du récit familial de Christian Schmitt. Le lien d’Émile avec Jean Leydinger et Marguerite Mohr reste à confirmer.
 
 ### De Stiring à Moyeuvre
 
-En 1904, le mariage de Jean Leydinger indique que sa mère Marguerite Schmitt vit à Moyeuvre-Grande. Deux hommes du même nom se sont aussi établis dans la vallée de l’Orne. Christian Schmitt les donne pour fils de Charles Schmitt et de Catherine Arnould. La date de naissance du père et celle de sa mort concordent avec les actes retrouvés pour le père de Marguerite. Pour Jean, deux notices de la même famille proposent des dates de naissance différentes.
+En 1904, le mariage de Jean Leydinger indique que sa mère Marguerite Schmitt vit à Moyeuvre-Grande. Ses frères Nicolas et Jean ont eux aussi rejoint la vallée. Le 27 novembre 1851, Charles Schmitt reconnaît à Forbach le fils que Catherine Arnoul a mis au monde la veille. Le 3 février suivant, les parents se marient. Leurs noms se retrouvent à la naissance de Marguerite en 1854 puis de Jean à deux heures du matin le 27 décembre 1862. Le registre de Stiring-Wendel permet d’écarter le 3 octobre 1863 qu’indique une des notices.
 
-Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [SC9](https://www.archives57.com/ark:/23948/1441251.1822557/dao/0/36) · [SC3](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/151) · [SC5](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/505) · [VSO2](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html) · [VSO3](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-schmitt.html)
+Sources · [SC23](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/529) · [SC24](https://www.archives57.com/ark:/23948/1450716.1828636/dao/0/531) · [SC25](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/105) · [SC1](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/566) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [SC9](https://www.archives57.com/ark:/23948/1441251.1822557/dao/0/36) · [SC3](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/151) · [SC5](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/505) · [VSO2](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html) · [VSO3](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-schmitt.html)
 
 ### Nicolas, puddleur aux forges
 

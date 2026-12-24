@@ -87,11 +87,16 @@ birth_refs.update({49:['SC9'],98:['SC3','SC4','SC1'],99:['SC14','SC15','SC1']})
 death_refs.update({98:['SC5'],196:['SC18','SC19','SC1'],199:['SC16','SC1','SC2'],5677:['BT6']})
 marriage_refs.update({49:['SC1','SC2'],2838:['BT1']})
 death_refs.update({2838:['VH12'],2832:['VH10'],2840:['VH11']})
-for n in (180,181,360,361,362,363,*range(720,728),1448,1449,1450,1451,1454,1455):
+for n in (180,181,360,361,362,363,*range(720,728),*range(1444,1456)):
     refs=[k for k in ppl[n]['sources'] if k.startswith('WX')]
     birth_refs[n]=death_refs[n]=refs
 birth_refs[784]=death_refs[784]=['VSO6']
 marriage_refs.update({90:['WX1','WX3','WX9','WX14'],180:['WX4','WX25'],181:['WX16','WX17'],360:['WX27','WX28'],362:['WX18','WX19'],363:['WX20','WX21']})
+for n in (356,357,712,713,714,715,1428,1429,2858,2859,5716,5717,5718,5719):
+    birth_refs[n]=death_refs[n]=[k for k in ppl[n]['sources'] if k.startswith('RW')]
+birth_refs[357]=['RW3','RW15']
+death_refs.update({197:['SC28','SC29'],394:['SC26','SC27'],395:['SC26','SC27'],1429:['RW5']})
+marriage_refs.update({178:['RW10','RW11','RW15'],356:['RW12','RW13'],714:['RW17'],361:['WX42','WX43'],725:['WX49','WX50','WX51','WX52'],363:['WX20','WX37','WX38']})
 month = dict(zip("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
                  "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()))
 month.update(vers='ABT', avant='BEF', après='AFT', entre='BET', et='AND', **{'1er':'1'})
@@ -452,6 +457,15 @@ for n in sorted(ppl):
     if n==180:event('BAPM','15 JUN 1786','Sarrebruck (Sarre)',['WX5'])
     if n==720:event('BURI','26 JUN 1779','Sarrebruck (Sarre)',['WX5'])
     if n==1449:event('BURI','15 MAR 1774','Sarrebruck (Sarre)',['WX31'])
+    if n==357:event('BAPM','16 JAN 1716','Rohrbach-lès-Bitche',['RW3'])
+    if n==714:event('BAPM','12 FEB 1688','Rohrbach-lès-Bitche',['RW4'])
+    if n==1429:event('BURI','5 DEC 1738','Rohrbach-lès-Bitche',['RW5'])
+    if n==197:
+        occupation('Journalière',['SC26'],'26 NOV 1839','Forbach')
+        raw('1 FAMS @F940036@')
+    if n==394:occupation('Pâtre',['SC26','SC27'])
+    for jobid,title,source in [(356,'Laboureur','RW11'),(712,'Journalier','RW12'),(714,'Tanneur','RW16'),(722,'Laboureur','WX42'),(726,'Scieur de long','WX37'),(1452,'Tisserand','WX36')]:
+        if n==jobid:occupation(title,[source])
     if n==360:occupation('Vacher',['WX25'])
     if n==784:occupation('Maître verrier',['VSO6','VSO4'],'1759','Verrerie-Sophie')
     if n==180:occupation('Journalier',['VA1'])
@@ -498,7 +512,7 @@ for n in sorted(ppl):
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (724,725,727,90,180,181,360,362,363,392,5,7,10,12,13,46,179,192,358,359,384,716,717,1432,4229,5029) or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
+        if n in (356,357,714,1429,2858,2859,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,10,12,13,46,179,192,358,359,384,716,717,1432,4229,5029) or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
@@ -749,7 +763,12 @@ raw('1 FAMC @F63@')
 text_line(1,'NOTE','Le corps de l’acte n° 12 le nomme Joseph. La marge donne Georges, prénom de son père. Une seule naissance a été retenue.')
 cite(['CH16','CH17'])
 
-# Les deux frères proposés pour Marguerite Schmitt rejoignent la famille 49.
+person(940036,'Nicolas','BARTHÉLEMY','M',private=False)
+occupation('Journalier',['SC26'],'26 NOV 1839','Forbach')
+raw('1 FAMS @F940036@')
+text_line(1,'NOTE','Élisabeth Bodot est veuve de Nicolas en septembre 1866.')
+cite(['SC26','SC27','SC28','SC29'])
+# Les deux frères de Marguerite Schmitt rejoignent la famille 49.
 assert aschild[49]==49
 for i,g,s,sex,birth,death,job,source,note in vallee.people:
     refs=source.split()
@@ -759,7 +778,6 @@ for i,g,s,sex,birth,death,job,source,note in vallee.people:
     if job:occupation(job,refs)
     if i in (1,8):
         raw('1 FAMC @F49@')
-        raw('2 STAT challenged')
     for f,dad,mum,children,wed,ref in vallee.families:
         if i in (dad,mum):raw(f'1 FAMS @F{950000+f}@')
         if i in children:raw(f'1 FAMC @F{950000+f}@')
@@ -877,6 +895,11 @@ for f,dad,mum,children,wed,ref in vallee.families:
     for i in children:raw(f'1 CHIL @I{950000+i}@')
     if wed is not None:event('MARR',*wed,ref.split())
     cite(ref.split())
+raw('0 @F940036@ FAM')
+raw('1 HUSB @I940036@')
+raw('1 WIFE @I197@')
+event('MARR','26 NOV 1839','Forbach',['SC26','SC27'])
+cite(['SC26','SC27'])
 raw('0 @F940025@ FAM')
 raw('1 HUSB @I940026@')
 raw('1 WIFE @I940025@')
@@ -1065,7 +1088,7 @@ for child in (691,692,1391):
     assert f'1 CHIL @I{child}@' in records['@F691@']
     assert '1 FAMC @F691@' in records[f'@I{child}@']
 assert paths.count(88512)==3 and paths.count(700)==2
-for ch in (90,180,181,360,362,363,98,99,49,2838,337,349,350,85,86,87,171,172,173,174,342,344,345,346,347,348,677,690,692,693,695,708,709,710,1355,1382,1383,2689,2766,5532,11065,22128,354,355,177,771,2,5,6,7,9,10,11,12,14,15,21,22,24,31,39,42,43,44,45,46,48,84,89,91,96,168,169,179,183,192,336,338,358,366,367,384,385,672,676,716,732,734,768,1344,1464):
+for ch in (178,356,714,361,725,90,180,181,360,362,363,98,99,49,2838,337,349,350,85,86,87,171,172,173,174,342,344,345,346,347,348,677,690,692,693,695,708,709,710,1355,1382,1383,2689,2766,5532,11065,22128,354,355,177,771,2,5,6,7,9,10,11,12,14,15,21,22,24,31,39,42,43,44,45,46,48,84,89,91,96,168,169,179,183,192,336,338,358,366,367,384,385,672,676,716,732,734,768,1344,1464):
     family=records[f'@F{aschild[ch]}@']
     assert family.count('1 MARR')==1
     assert '2 DATE '+datefr(ppl[ch]['wedding'].partition(' à ')[0]) in family
@@ -1082,8 +1105,8 @@ added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
 added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930029))
 added_families+=sum(f'@F{i}@' in records for i in range(930001,930011))
 assert (added_relatives,added_families)==(35,14)
-added_relatives+=5+len(vallee.people)
-added_families+=2+len(vallee.families)
+added_relatives+=6+len(vallee.people)
+added_families+=3+len(vallee.families)
 assert '2 STAT challenged' not in records['@I930019@']
 for i in [930001,930003,*[r[0] for r in collateral if r[0]!=930019]]:
     assert '2 STAT challenged' in records[f'@I{i}@']

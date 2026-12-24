@@ -929,7 +929,7 @@ WX16;Geneanet • Jean Jacques Albrecht, Michael Lohre;https://gw.geneanet.org/j
 WX17;Geneanet • Jean Jacques Albrecht, Suzanna Piot ou Piette;https://gw.geneanet.org/jjsand?lang=no&n=piot+piette&p=suzanna;5;181, 362, 363, 726, 727
 WX18;Geneanet • Jean Jacques Albrecht, Johannes Lohre;https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=johannes;3;362, 724, 725
 WX19;Geneanet • Jean Jacques Albrecht, Anna Margarethe Zimmer;https://gw.geneanet.org/jjsand?lang=no&n=zimmer&p=anna+margarethe;5;362, 724, 725, 1450, 1451
-WX20;Geneanet • Jean Jacques Albrecht, Jean Nicolas Piette;https://gw.geneanet.org/jjsand?lang=no&n=piette&p=jean+nicolas;3;363, 726, 727
+WX20;Geneanet • Jean Jacques Albrecht, Jean Nicolas Piette;https://gw.geneanet.org/jjsand?lang=no&n=piette&p=jean+nicolas;5;363, 726, 727, 1452, 1453
 WX21;Geneanet • Jean Jacques Albrecht, Catherine Becker;https://gw.geneanet.org/jjsand?lang=no&n=becker&p=catherine;5;363, 726, 727, 1454, 1455
 WX22;Geneanet • Claude Cartigny, Anna Maria Lohre;https://gw.geneanet.org/ccch4142?lang=no&n=lohre&p=a.maria;1;181
 WX23;Geneanet • Claude Cartigny, Jean Baptiste Wachs, mariage de 1850;https://gw.geneanet.org/ccch4142?lang=no&n=wachs&p=j.baptiste;0;
@@ -956,5 +956,46 @@ VS99;Insee • Décès de Jean-Louis Schmitt le 12 décembre 1998 à Briey, acte
 WX33;Raymond Starck • Anna Margarethe Zimmer, comparaison des dates de 1710 et 1781;https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=anna+margarethe;3;725, 1450, 1451
 WX34;Jean Jacques Albrecht • Jacob Becker à Petite-Rosselle;https://gw.geneanet.org/jjsand?lang=no&n=becker&p=jacob;2;727, 1454
 WX35;Jean Jacques Albrecht • Barbe Bauer à Farébersviller;https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=barbe;2;727, 1455
-RW1;AD Moselle • Rohrbach-lès-Bitche, baptême d’Agnès Wecker, 6 septembre 1676 · 9 NUM /592ED1E1, vue 7;https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/7;1;1423
-RW2;Geneanet • Dominique Braun Courtot, décès d’une Agnès Wecker épouse de Jean Keller, relevé du Groupement des cercles généalogiques de Moselle;https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=agnes;1;1423
+RW1;AD Moselle • Rohrbach-lès-Bitche, baptême d’Agnès Wecker, 6 septembre 1676 · 9 NUM /592ED1E1, vue 7;https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/7;3;1423, 2846, 2847
+RW2;Geneanet • Dominique Braun Courtot, décès d’une Agnès Wecker épouse de Jean Keller, relevé du Groupement des cercles généalogiques de Moselle;https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=agnes;2;1423, 1428
+RW3;AD Moselle • Rohrbach-lès-Bitche, Anne Élisabeth Wecker, naissance le 15 et baptême le 16 janvier 1716 · 9 NUM /592ED1E1, vue 79;https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/79;3;357, 714, 715
+RW4;AD Moselle • Rohrbach-lès-Bitche, baptême de Jean Frédéric Wecker le 12 février 1688, en bas à droite · 9 NUM /592ED1E1, vue 13;https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/13;3;714, 1428, 1429
+RW5;AD Moselle • Rohrbach-lès-Bitche, décès de Catherine Rohr, épouse de Jean Wecker, le 4 décembre 1738 · 9 NUM /592ED1E1, vue 122;https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/122;2;1428, 1429
+RW6;AD Moselle • Rohrbach-lès-Bitche, Jean Wecker, décès le 1ᵉʳ mars et sépulture le 2 mars 1740 · 9 NUM /592ED1E1, vue 123;https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/123;1;1428
+RW7;AD Moselle • Rohrbach-lès-Bitche, Mathias Wecker, décès le 12 et sépulture le 13 janvier 1733 · 9 NUM /592ED1E1, vue 117;https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/117;2;2846, 2847
+RW8;AD Moselle • Rohrbach-lès-Bitche, mariages de 1715, l’union Wecker et Krum n’y a pas été repérée · 9 NUM /592ED1E1, vue 136;https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/136;2;714, 715
+RW9;AD Moselle • Inventaire de Siersthal, les registres d’état civil et leurs dates extrêmes;https://www.archives57.com/archives/archives/fonds/FRAD057_605804/view:11761;1;357
+RW10;Geneanet • Arbre cdrevici, Martin Metz et Élisabeth Wecker;https://gw.geneanet.org/cdrevici?lang=en&n=metz&p=martin;3;178, 356, 357
+RW11;Genealogie Online • Dancourt–Boudry, Martin Metz à Lambach;https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29706.php;4;178, 356, 712, 713
+RW12;Genealogie Online • Dancourt–Boudry, Jean Henri Metz à Lambach;https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29703.php;3;356, 712, 713
+RW13;Genealogie Online • Dancourt–Boudry, Madeleine Didenhoffer;https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29704.php;3;356, 712, 713
+RW14;Genealogie Online • Dancourt–Boudry, Élisabeth Wecker;https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29709.php;1;357
+RW15;Geneanet • Arbre de Schaming, Élisabeth Wecker, famille de Lambach;https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=elisabeth&oc=0;3;178, 357, 715
+RW16;Geneanet • Arbre de Schaming, Frédéric Wecker, tanneur;https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=frederic;3;357, 714, 715
+RW17;Geneanet • Arbre de Schaming, Jean Wecker et Catherine Rohr;https://gw.geneanet.org/sschaming?lang=fr&n=wecker&p=jean;3;714, 1428, 1429
+RW18;Geneanet • Arbre de Schaming, Mathias Wecker, receveur des deniers;https://gw.geneanet.org/sschaming?lang=fr&n=wecker&oc=1&p=mathias;1;1428
+RW19;Geneanet • Arbre de Schaming, Catherine Rohr et ses ascendants;https://gw.geneanet.org/sschaming?lang=fr&n=rohr&oc=1&p=catherine;7;1429, 2858, 2859, 5716, 5717, 5718, 5719
+WX36;Geneanet • Arbre schweikert, Michel Piette, tisserand à Vieille-Verrerie;https://gw.geneanet.org/schweikert?lang=fr&n=piette&oc=1&p=michel;3;726, 1452, 1453
+WX37;Geneanet • Arbre schweikert, Jean Nicolas Piette, scieur de long;https://gw.geneanet.org/schweikert?lang=fr&n=piette&p=jean+nicolas;4;363, 726, 1452, 1453
+WX38;Geneanet • Arbre schweikert, Catherine Becker;https://gw.geneanet.org/schweikert?lang=fr&n=becker&oc=42&p=catherine;4;363, 727, 1454, 1455
+WX39;Geneanet • Arbre schweikert, Barbe Baur ou Bauer;https://gw.geneanet.org/schweikert?lang=fr&n=baur&p=barbe;3;727, 1454, 1455
+WX40;Geneanet • Arbre genede, Susanne Denne de Spiesen;https://gw.geneanet.org/genede?lang=en&n=denne&p=susanne;4;360, 361, 722, 723
+WX41;Geneanet • Arbre kraeuter2, Johann Konrad Wachs;https://gw.geneanet.org/kraeuter2?lang=en&n=wachs&p=johann+konrad;2;360, 361
+WX42;Geneanet • Arbre genede, Peter Denne, laboureur;https://gw.geneanet.org/genede?lang=en&n=denne&oc=4&p=peter;4;361, 722, 1444, 1445
+WX43;Geneanet • Arbre genede, Maria Katharina Linck;https://gw.geneanet.org/genede?lang=en&n=linck&p=maria+katharina;4;361, 723, 1446, 1447
+WX44;Geneanet • Arbre kraeuter2, Nikolaus Wachs et ses deux épouses;https://gw.geneanet.org/kraeuter2?lang=en&n=wachs&p=nikolaus;1;720
+WX45;Geneanet • Arbre genede, Anton Denne;https://gw.geneanet.org/genede?lang=en&n=denne&p=anton;2;722, 1444
+WX46;Geneanet • Arbre genede, Beatrix Henry;https://gw.geneanet.org/genede?lang=en&n=henry&p=beatrix;2;722, 1445
+WX47;Geneanet • Arbre genede, Albert Linck;https://gw.geneanet.org/genede?lang=en&n=linck&p=albert;2;723, 1446
+WX48;Geneanet • Arbre genede, Anna Katharina Strauss;https://gw.geneanet.org/genede?lang=en&n=strauss&oc=2&p=anna+katharina;2;723, 1447
+WX49;Geneanet • Arbre poupy7, Peter Zimmer à Großrosseln;https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=peter;3;725, 1450, 1451
+WX50;Geneanet • Arbre poupy7, Anna Maria Loth;https://gw.geneanet.org/poupy7?lang=no&n=loth&oc=1&p=anna+maria;3;725, 1450, 1451
+WX51;Verein für Heimatkunde im Kreis Saarlouis • Livre des familles de Bous, Loth, p. 266;https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=266;2;725, 1451
+WX52;Verein für Heimatkunde im Kreis Saarlouis • Livre des familles de Bous, Zimmer, p. 529;https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=529;2;725, 1450
+SC23;AD Moselle • Forbach, Nicolas, né le 26 novembre 1851, n° 320, reconnaissance de Charles Schmitt · 9 NUM /230EC16, vue 529;https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/529;3;49, 98, 99
+SC24;AD Moselle • Stiring-Wendel, Jean Schmitt, né le 27 décembre 1862, n° 227 · 9 NUM /663EC1, vue 531;https://www.archives57.com/ark:/23948/1450716.1828636/dao/0/531;3;49, 98, 99
+SC25;AD Moselle • Stiring-Wendel, table des naissances de 1863, lettre S · 9 NUM /663EC2, vue 105;https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/105;0;
+SC26;AD Moselle • Forbach, remariage d’Élisabeth Bodot avec Nicolas Barthélémy, 26 novembre 1839, n° 246 · 9 NUM /230EC11, vue 129;https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/129;3;197, 394, 395
+SC27;AD Moselle • Forbach, suite du n° 246, rectification du nom Bodot · 9 NUM /230EC11, vue 130;https://www.archives57.com/ark:/23948/1441245.1822551/dao/0/130;3;197, 394, 395
+SC28;AD Moselle • Stiring-Wendel, décès d’Élisabeth Bodot, veuve Barthélémy, n° 217 du 18 septembre 1866 · 9 NUM /663EC2, vue 447;https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/447;1;197
+SC29;AD Moselle • Stiring-Wendel, fin du décès n° 217 de 1866 · 9 NUM /663EC2, vue 448;https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/448;1;197
