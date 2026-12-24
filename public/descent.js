@@ -274,7 +274,7 @@ function mountSky(){
    const far=(cam.userData.z+120)*Math.tan(19*Math.PI/180),H=Math.max(far*2+34,far*2*w/h/1.777+22);
    home.art.scale.set(H*1.777,H,1);home.art.position.set(portrait?-H*1.777*.27:0,H/2-24,-120);
    const k=Math.min(1,wide/118);home.roots.scale.set(k,1,k);
-   const crown=portrait?Math.min(1,wide/70):1;for(const o of [home.oak,home.leaves]){o.scale.setScalar(crown);o.updateMatrixWorld()}
+   const crown=portrait?Math.min(.72,wide/70):1;for(const o of [home.oak,home.leaves]){o.scale.setScalar(crown);o.updateMatrixWorld()}
    const sw=Math.max(wide*2.9,half*2.5*1.5);home.spring.scale.set(sw,sw/1.5,1);home.spring.position.set(0,END()+sw/1.5*.5-half*1.32,-46);
    const s=portrait?Math.min(wide*1.12,60):Math.min(64,wide*.6);
    home.frames.forEach(o=>{o.f.scale.setScalar(s);o.f.position.set(portrait?o.side*wide*.12:o.side*wide*.56,o.y,portrait?46:34);o.f.rotation.set(0,portrait?0:-o.side*.2,o.side*-.025);o.size=s});
@@ -283,17 +283,17 @@ function mountSky(){
  }
  const at=new T.Vector3(),flat=v=>{v.project(cam);return [(1+v.x)*w/2,(1-v.y)*h/2]};
  function overlay(){
-  const taken=[],end=Math.min(1,Math.max(0,1-(y-END())/(half*.55))),down=Math.min(1,Math.max(0,(20-y)/40));hud.style.setProperty('--down',down);hud.classList.toggle('deep',down>.5);
+  const tall=w/h<.8,taken=[],end=Math.min(1,Math.max(0,1-(y-END())/(half*.55))),down=Math.min(1,Math.max(0,(20-y)/40));hud.style.setProperty('--down',down);hud.classList.toggle('deep',down>.5);
   const nowYear=Math.round(Math.min(1992,Math.max(1410,yearAt(y))));when.firstChild.textContent=nowYear;when.lastChild.textContent='il y a '+(new Date().getFullYear()-nowYear)+' ans';needle.style.top=Math.min(100,Math.max(0,(y-START)/(deepest-START)*100))+'%';
   when.style.opacity=scale.style.opacity=down*(1-end);scale.style.visibility=down>.05&&end<.95?'visible':'hidden';finale.style.opacity=end;finale.style.visibility=end>.05?'visible':'hidden';
   const up=Math.max(0,Math.min(1,(y-38)/18));
   plates.forEach((el,i)=>{el.style.opacity=up;el.style.visibility=up>.05?'visible':'hidden';if(!up)return;
-   if(i<4){at.copy(home.hearts[i]);at.x+=[-13,-7,7,13][i];at.y+=w<620?(i%3?1:-9):i%3?13:-5}else at.set(0,14,9);at.applyMatrix4(home.oak.matrixWorld);const p=flat(at),W=el.offsetWidth;
+   if(i<4){at.copy(home.hearts[i]);at.x+=[-13,-7,7,13][i];at.y+=tall?(i%3?1:-9):i%3?13:-5}else at.set(0,14,9);at.applyMatrix4(home.oak.matrixWorld);const p=flat(at),W=el.offsetWidth;
    el.style.transform=`translate(${Math.max(8,Math.min(w-W-8,p[0]-W/2))}px,${p[1]-el.offsetHeight/2}px)`});
   const offs=home.frames.map(o=>Math.abs(o.y-y));
   home.frames.forEach((o,i)=>{
-   // Phones show one picture at a time.
-   const off=offs[i],room=w<620?Math.min(half*.62-off,Math.min(...offs.filter((_,j)=>j!==i))-off):half*1.25-off,on=Math.max(0,Math.min(1,room/(half*(w<620?.14:.4))))*down,el=caps[i];o.f.visible=on>0;o.u.uOn.value=on;
+   // Tall screens show one picture at a time.
+   const off=offs[i],room=tall?Math.min(half*.62-off,Math.min(...offs.filter((_,j)=>j!==i))-off):half*1.25-off,on=Math.max(0,Math.min(1,room/(half*(tall?.14:.4))))*down,el=caps[i];o.f.visible=on>0;o.u.uOn.value=on;
    el.style.opacity=on;el.style.visibility=on>.05?'visible':'hidden';el.tabIndex=on>.5?0:-1;if(!on)return;
    const a=flat(at.set(-.625,-.5,0).applyMatrix4(o.f.matrixWorld)),b=flat(at.set(.625,.5,0).applyMatrix4(o.f.matrixWorld)),edge=w<620?66:14,W=Math.min(w-edge-14,Math.max(230,b[0]-a[0])),x=Math.max(14,Math.min(w-W-edge,a[0]));
    el.style.width=W+'px';el.style.transform=`translate(${x}px,${a[1]+8}px)`;taken.push([a[0]-6,b[1]-6,b[0]+6,a[1]+el.offsetHeight+14]);
