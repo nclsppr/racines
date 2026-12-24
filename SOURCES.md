@@ -1109,6 +1109,53 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | EG8 | [Insee • Fichier des décès de 2008, Juliette Breyer n° 90 et Alfred Georges Walter n° 361](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191225/deces-2008.txt) | 0 |
 | EG9 | [Insee • Fichier des décès de 1989, Louis Leydinger n° 142](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184929/deces-1989.txt) | 0 |
 | EG10 | [Insee • Fichier des décès de 2003, Anne Leydinger n° 316](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190755/deces-2003.txt) | 0 |
+| BE1 | [Généalogie Demoulin et Mormont • Henri Jean Joseph DEFESCHE et Elisabeth LEIDINGER](http://www.deulin.be/gen/dat1281.htm#0) | 0 |
+| BE2 | [Généalogie Demoulin et Mormont • Ernest Léon Henri DEFESCHE et Laure Justine BLIN](http://www.deulin.be/gen/dat1281.htm#1) | 0 |
+| BE3 | [Généalogie Demoulin et Mormont • Victor Joseph DEFESCHE et Irma Elise Joseph DELISÉE](http://www.deulin.be/gen/dat1282.htm#22) | 0 |
+| BE4 | [Généalogie Demoulin et Mormont • Joseph DEFESCHE et Renée Marie MATZ](http://www.deulin.be/gen/dat1281.htm#22) | 0 |
+| BE5 | [Généalogie Demoulin et Mormont • Albert Louis Gilles DENEFFE et Hélène DEFESCHE](http://www.deulin.be/gen/dat1281.htm#2) | 0 |
+| BE6 | [Généalogie Demoulin et Mormont • René DEFESCHE et Marie NAVIAUX](http://www.deulin.be/gen/dat1281.htm#3) | 0 |
+| BE7 | [Généalogie Demoulin et Mormont • Joseph Auguste MARTEAU et Justine DEFESCHE](http://www.deulin.be/gen/dat1281.htm#6) | 0 |
+| BE8 | [Généalogie Demoulin et Mormont • Marius DEFESCHE et Flore NAVIAUX](http://www.deulin.be/gen/dat1281.htm#8) | 0 |
+| BE9 | [Généalogie Demoulin et Mormont • Albert DEFESCHE et Georgette Caroline HENRIOUL](http://www.deulin.be/gen/dat1282.htm#15) | 0 |
+| BE10 | [Généalogie Demoulin et Mormont • Maria Alberte DEFESCHE et Joseph Jules Fernand JASPARD et Gérard Victor Raymond JOINE](http://www.deulin.be/gen/dat83.htm#6) | 0 |
+| BE11 | [Généalogie Demoulin et Mormont • Paul André Jean Ghislain DEFESCHE et Madeleine Marie Ghislaine GODEFROID](http://www.deulin.be/gen/dat1282.htm#24) | 0 |
+| BE12 | [Généalogie Demoulin et Mormont • Paul Joseph Ghislain LAFONTAINE et Andrée Emilie Vitaline Gislaine DEFESCHE](http://www.deulin.be/gen/dat1283.htm#1) | 0 |
+| BE13 | [Généalogie Demoulin et Mormont • Jean Charles Léon Ghislain DEFESCHE et Marie-Françoise Joseph Ghislaine CORNET](http://www.deulin.be/gen/dat616.htm#23) | 0 |
+| BE14 | [Généalogie Demoulin et Mormont • Adelin Isidore NAVIAUX et Palmyre Françoise PHILIPPE](http://www.deulin.be/gen/dat1281.htm#4) | 0 |
+| BE15 | [Généalogie Demoulin et Mormont • Marius Adelin DEFESCHE et Marie Alphonsine Ghislaine MEUNIER](http://www.deulin.be/gen/dat1281.htm#5) | 0 |
+| BE16 | [Généalogie Demoulin et Mormont • Emile Hubert Joseph BARTIAUX et Micheline DEFESCHE](http://www.deulin.be/gen/dat552.htm#1) | 0 |
+| BE17 | [Généalogie Demoulin et Mormont • Bernard BARTIAUX et Patricia DUTERME](http://www.deulin.be/gen/dat552.htm#2) | 0 |
+| BE18 | [Généalogie Demoulin et Mormont • Bruno Bernard Claude Ghislain BARTIAUX et Valérie Claudine Michèle Ghislaine PIERARD](http://www.deulin.be/gen/dat552.htm#3) | 0 |
+| BE19 | [Généalogie Demoulin et Mormont • Alain Henri Pol Yves Ghislain EVRARD et Béatrice Sylviane Marie Ghislaine BARTIAUX](http://www.deulin.be/gen/dat552.htm#4) | 0 |
+| BE20 | [Généalogie Demoulin et Mormont • Noël Joseph Alphonse PONCELET et Annie Joséphine Renée Ghislaine BARTIAUX](http://www.deulin.be/gen/dat552.htm#5) | 0 |
+| BE21 | [Généalogie Demoulin et Mormont • Alain Emile Ghislain MAROT et Marie Christine Marguerite Gabrielle Ghislaine BARTIAUX](http://www.deulin.be/gen/dat552.htm#6) | 0 |
+| BE22 | [Généalogie Demoulin et Mormont • Auguste Louis Joseph Ghislain MARTEAU et Josette Fernande DEVALLEE](http://www.deulin.be/gen/dat1282.htm#6) | 0 |
+| BE23 | [Généalogie Demoulin et Mormont • Francis Albert Roland Ghislain MARTEAU et Nadine Jacqueline Gilberte Marie Ghislaine ARNOULD](http://www.deulin.be/gen/dat1282.htm#7) | 0 |
+| BE24 | [Généalogie Demoulin et Mormont • Adelin Joseph Emile Ghislain LURKIN et Nicole Eugénie Joséphine Ghislaine DEFESCHE](http://www.deulin.be/gen/dat1282.htm#9) | 0 |
+| BE25 | [Généalogie Demoulin et Mormont • Laurent Jacques Ghislain LURKIN et Catherine LARDOT](http://www.deulin.be/gen/dat1282.htm#11) | 0 |
+| BE26 | [Généalogie Demoulin et Mormont • Jacquit René Germain Ghislain DEFESCHE et Anne-Marie Josette Théodorine HENIN](http://www.deulin.be/gen/dat1282.htm#13) | 0 |
+| BE27 | [Généalogie Demoulin et Mormont • Joseph Eugène Ghislain JOINE et Marie Rose Augusta Henriette Ghislaine DUBALLET](http://www.deulin.be/gen/dat1282.htm#18) | 0 |
+| BE28 | [Généalogie Demoulin et Mormont • Bernadette Marcelle Alberte Ghislaine JOINE et Jean Claude Michel Sylvain Ghislain PIERRET et Christian Victor Ghislain FONTAINE](http://www.deulin.be/gen/dat83.htm#7) | 0 |
+| BE29 | [Généalogie Demoulin et Mormont • Michel WALRAVENS et Jacqueline Marie Corinne Joseph Ghislaine DEFESCHE](http://www.deulin.be/gen/dat1283.htm#3) | 0 |
+| BE30 | [Généalogie Demoulin et Mormont • Pierre Philippe DEPRETZ et Marie Françoise Andrée Irma Ghislaine DEFESCHE](http://www.deulin.be/gen/dat1283.htm#4) | 0 |
+| BE31 | [Généalogie Demoulin et Mormont • Bernard MAJERUS et Caroline WALRAVENS](http://www.deulin.be/gen/dat1283.htm#12) | 0 |
+| BE32 | [Généalogie Demoulin et Mormont • Axel WALRAVENS](http://www.deulin.be/gen/dat1283.htm#13) | 0 |
+| BE33 | [Généalogie Demoulin et Mormont • Sébastien DEPRETZ](http://www.deulin.be/gen/dat1283.htm#14) | 0 |
+| BE34 | [Généalogie Demoulin et Mormont • François Joseph DEFECHE et Marie Joseph NICAISE](http://www.deulin.be/gen/dat1280.htm#23) | 0 |
+| BE35 | [Généalogie Demoulin et Mormont • Jacques Joseph DEFECHE et Marie Victoire GILLET](http://www.deulin.be/gen/dat1280.htm#22) | 0 |
+| BE36 | [Généalogie Demoulin et Mormont • Jean Pierre NICAISE et Marie Thérèse JALET](http://www.deulin.be/gen/dat1281.htm#10) | 0 |
+| BE37 | [Généalogie Demoulin et Mormont • Nicolas Irenée BLIN et Maria Anna LALOUX](http://www.deulin.be/gen/dat1281.htm#21) | 0 |
+| BE38 | [Généalogie Demoulin et Mormont • Léon Eugène Isidore DELISÉE et Léopoldine Marie FOCANT](http://www.deulin.be/gen/dat1282.htm#23) | 0 |
+| BE39 | [Généalogie Demoulin et Mormont • Désiré Joseph Louis GODEFROID et Marie Léonce LEPERE](http://www.deulin.be/gen/dat1283.htm#0) | 0 |
+| BE40 | [Généalogie Demoulin et Mormont • Jules Joseph LAFONTAINE et Justine Françoise Aline HERBIET](http://www.deulin.be/gen/dat1283.htm#2) | 0 |
+| BE41 | [Généalogie Demoulin et Mormont • Désiré Léopold Joseph CORNET et Corinne Marie Ghislaine LARIELLE](http://www.deulin.be/gen/dat305.htm#3) | 0 |
+| BE42 | [Généalogie Demoulin et Mormont • Théodore Léon Odon Gilles HENIN et Marie Augustine Ghislaine GODEFROID](http://www.deulin.be/gen/dat1282.htm#14) | 0 |
+| BE43 | [Généalogie Demoulin et Mormont • Joseph Emile JOINE et Marie Mélanie NOEL](http://www.deulin.be/gen/dat1282.htm#17) | 0 |
+| BE44 | [Généalogie Demoulin et Mormont • Pierre Auguste MEUNIER et Ida Joséphine LABIOUSE](http://www.deulin.be/gen/dat1281.htm#24) | 0 |
+| BEX1 | [Insee via Acte-Décès • Jules Defesche à Vouziers, 17 août 2002, n° 107](https://www.acte-deces.fr/acte-de-deces-vouziers-2002) | 0 |
+| BEX2 | [Wallonia • Baronville, table des mariages, Victor Joseph Defesche et Irma Élise Joseph Delisée, 1905](https://www.wallonia-asbl.be/actes/tab_mari.php/Baronville%2B%5BNamur%5D/DELIS%C3%89E) | 0 |
+| BEX3 | [Généalogie Demoulin et Mormont • Pierre Leidinger et Marguerite Gaudron, parents d’Élisabeth à Falck](http://www.deulin.be/gen/dat1281.htm#20) | 0 |
 
 ## Pistes annexes
 

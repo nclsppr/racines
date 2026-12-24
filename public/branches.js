@@ -776,6 +776,29 @@ dossiers.parentsrose={
  ["Le couple Walter et Bruder reste à situer", "Le rapprochement de Georges Walter et d’Anne avec le nom Bruder vient de deux sources différentes. Les listes de mariages de Sarrebruck, Malstatt-Burbach et Saint-Jean entre 1901 et 1920 ne donnent pas le couple attendu. À Gersweiler, le n° 24 de 1909 concerne Georg Wilhelm Walter et Maria Walker. Le lieu de naissance de Rose dans son mariage à Freyming demeure le meilleur moyen de choisir le bon registre.", ["SAW1", "SAW2", "SAW8", "FI16", "MH11", "LY2"]]
  ]};
 
+dossiers.beauraing={
+ title:'De Falck à Beauraing',
+ subtitle:'La famille d’Élisabeth Leidinger en Belgique. Deux frères y épousent deux sœurs à quatre ans d’intervalle.',
+ ids:[48,96,97],side:'mother',letters:[],research:true,
+ warning:'Cette branche dépend de la filiation d’Émile. Les notices Demoulin et Mormont proposent les parentés belges. Les actes consultés en Moselle, la table de Baronville et le fichier de Vouziers permettent d’en vérifier certains détails.',
+ paths:[
+  ['De part et d’autre de la frontière',[[0,'Élisabeth et Henri'],[1,'Les quatre enfants'],[2,'Les noms Defeche et Defesche']]],
+  ['Les deux branches de Beauraing',[[3,'Ernest et Laure'],[4,'Victor et Irma'],[5,'Les mariages de Winenne'],[6,'Du côté des Ardennes']]],
+  ['Les générations suivantes',[[7,'Les Bartiaux'],[8,'Les Walravens et les Depretz'],[9,'Les deux foyers de Maria Alberte']]]
+ ],
+ sections:[
+ ['Le jour de naissance d’Élisabeth','À Falck, le 6 mars 1848, Pierre Leidinger épouse Marguerite Gaudron. Leur fils Pierre, le futur charpentier de Stiring, naît en juillet. Deux généalogies lui donnent une sœur Élisabeth. Elles situent sa naissance à Falck en septembre 1851, Mickael Vogt le 27 et la famille Demoulin le 25. Elles s’accordent sur le nom de son mari, Henri Jean Joseph Defesche. Une autre différence invite à retourner aux registres. Le relevé belge fait naître leur mère en février 1820 alors que son acte de naissance porte le mois de mars.',['LY30','LY29','MV24','MV27','BE1','BEX3','GA1']],
+ ['Le mariage de Sarreguemines','Le relevé belge situe le mariage d’Élisabeth et d’Henri le 23 décembre 1873 à Sarreguemines. On les retrouve à Beauraing, commune natale d’Henri, où quatre enfants leur sont attribués. Ernest naît en 1874, Victor en 1882, Marie Hélène en 1886 et Anna en 1889. Anna meurt avant ses deux ans. Marie Hélène disparaît en mars 1905, quelques semaines avant ses 19 ans. Élisabeth meurt le jour de Noël 1913 à Beauraing. Henri lui survit jusqu’en janvier 1926.',['BE1','MV27','BE2','BE3']],
+ ['Quand le nom prend un s','À Beauraing, le fichier familial écrit Defeche pour Jacques Joseph et pour son fils François Joseph. À la génération suivante, Henri porte le nom de Defesche. Son père a épousé Marie Joseph Nicaise en janvier 1847. Les grands-parents proposés sont Jacques Joseph Defeche et Marie Victoire Gillet, Jean Pierre Nicaise et Marie Thérèse Jalet. Pour comparer les registres, il faut garder les deux graphies.',['BE1','BE34','BE35','BE36']],
+ ['Les dix enfants d’Ernest et de Laure','Laure Justine Blin est née à Revin dans les Ardennes. Le 11 février 1898, elle épouse Ernest Léon Henri à Beauraing. Leurs dix enfants portent les prénoms de Joseph, Ernest, Hélène, René, Justine, Jules, Marius, Albert, Auguste et Maria Alberte. Entre la naissance de Joseph et celle de Maria Alberte s’écoulent vingt-sept ans. La notice ne donne pour Auguste qu’un lieu de naissance et la date de sa mort, en 1924.',['BE2','BE37','BE4','BE5','BE6','BE7','BE8','BE9','BE10']],
+ ['Une trace indépendante à Baronville','La table des mariages de Baronville publiée par Wallonia réunit en 1905 Victor Joseph Defesche et Irma Elise Joseph Delisée. La généalogie familiale ajoute le jour, le 29 novembre. À Baronville naît Paul en janvier 1906. Deux autres enfants sont signalés à Beauraing, Andrée en avril 1910 et Jean en février 1920. En 1934, Paul épouse Madeleine Godefroid. Cinq ans plus tard, Andrée épouse Paul Lafontaine.',['BEX2','BE3','BE11','BE12','BE13','BE38','BE39','BE40']],
+ ['Deux frères épousent deux sœurs','Marie et Flore Naviaux sont sœurs. Leurs parents, Adelin Isidore Naviaux et Palmyre Françoise Philippe, se sont mariés à Winenne en 1901. C’est dans ce village que Marie épouse René Defesche le 10 mars 1933, puis Flore son frère Marius le 13 mars 1937. Si ces filiations se confirment, les enfants des deux couples ont les quatre mêmes grands-parents. On retrouve le prénom Marius chez le fils aîné attribué à René, né avant le mariage.',['BE2','BE6','BE8','BE14','BE15','BE24','BE26']],
+ ['Deux frères dans les Ardennes','Le relevé situe la mort de Joseph Defesche dans la Vallée de Misère, près de Rocroi, le 24 mai 1928. Pour Jules, le fichier français des décès permet de contrôler deux dates. À Vouziers, l’acte n° 107 de 2002 concerne un Jules Defesche né le 9 avril 1914 et mort le 17 août 2002. Les deux dates concordent avec celles du fils d’Ernest et Laure. Le fichier ne donne pas les noms des parents.',['BE2','BE4','BEX1']],
+ ['Six générations en passant par Winenne','Dans le relevé, on passe d’Élisabeth à Ernest, puis à René, à Micheline et à Bernard. La fiche de Bernard et Patricia Duterme nomme une sixième génération. Elle ne donne aucune date pour ces enfants. Bruno, frère de Bernard, est né en 1968 à Martouzin-Neuville et mort en 2008 à Beauraing. On retrouve ainsi, plus d’un siècle après la naissance du premier enfant d’Élisabeth, le village où le couple s’était installé.',['BE1','BE2','BE6','BE16','BE17','BE18','BE19','BE20','BE21']],
+ ['Jusqu’aux familles de Jacqueline et Marie Françoise','Jean Charles Léon Ghislain Defesche meurt à Wavre en février 2015, onze jours avant ses 95 ans selon la notice. Deux filles sont indiquées avec Marie-Françoise Cornet. Du côté de Jacqueline et Michel Walravens, les prénoms Caroline et Axel apparaissent. Du côté de Marie Françoise et Pierre Depretz, on lit Sébastien et Frédéric. Trois notices prolongent la descendance d’une génération. Les conjoints laissés en blanc dans le relevé restent inconnus.',['BE13','BE29','BE30','BE31','BE32','BE33','BE41']],
+ ['Les deux foyers de Maria Alberte','La notice de Maria Alberte indique un mariage à Beauraing avec Joseph Jaspard en 1943. Elle décrit aussi une famille avec Gérard Joine. Parmi les enfants, la même suite de prénoms apparaît deux fois sous les noms Defesche et Joine. Le relevé ne permet pas de savoir s’il s’agit d’un seul Ernest Joseph Albert Ghislain. Les fiches de Francis, Joseph, Bernadette, Michel et Daniel restent accessibles depuis celle de Maria Alberte.',['BE10','BE27','BE28','BE43']]
+ ]};
+
 dossiers.civray={
  title:'De Merlebach à Civray en 1939',subtitle:'Où chercher les familles d’Yvette et de Lucien au moment de l’évacuation de la Moselle ?',
  ids:[5,6,12,13],side:'both',letters:[16],
@@ -811,7 +834,7 @@ function dossierResults(terms) {
 }
 
 let familySide='all';
-const covers={moyeuvre:'metier-3',sarre:'metier-13',siersthal:'metier-5',parentsrose:'lorraine',yvette:'W03-01',breyer:'metier-13',chantal:'reumaux',walter:'mine',liliane:'metier-14',juvelize:'metier-15',crouvoisier:'metier-8',hubsch:'metier-6',altenstadt:'metier-7',
+const covers={beauraing:'lorraine',moyeuvre:'metier-3',sarre:'metier-13',siersthal:'metier-5',parentsrose:'lorraine',yvette:'W03-01',breyer:'metier-13',chantal:'reumaux',walter:'mine',liliane:'metier-14',juvelize:'metier-15',crouvoisier:'metier-8',hubsch:'metier-6',altenstadt:'metier-7',
  pieper:'W07-05',atelier:'W07-01',muller:'metier-3',famille:'W01-01',memoire:'W04-01',originesbreyer:'metier-5',originesleydinger:'metier-4',bonhomme:'metier-17',fratries:'metier-12',civray:'lorraine'};
 const coverCredit=src=>src==='reumaux'?'Alain meier · CC BY-SA 4.0':/^(metier|mine|lorraine)/.test(src)?'Illustration IA':'Fonds familial';
 // Same treatment for every family: closest generation first, then alphabetical order.
@@ -877,6 +900,8 @@ function lineageGuide(d){
   </div>`;
 }
 const passagesDirects={
+  elisabethfalck:['beauraing',0],defesche:['beauraing',1],defeche:['beauraing',2],blin:['beauraing',3],baronville:['beauraing',4],
+  winenne:['beauraing',5],vouziers:['beauraing',6],bartiaux:['beauraing',7],walravens:['beauraing',8],joine:['beauraing',9],
   kling:['originesbreyer',29], gosse:['originesbreyer',30], margueritekling:['originesbreyer',31], petersbach:['originesbreyer',32],
   houlle:['fratries',23], brambauer:['fratries',24], guenviller:['fratries',25], deuxnaissances:['fratries',26],
   septenfants:['originesleydinger',40], jeanstiring:['originesleydinger',41], margaretamohr:['originesleydinger',42],
@@ -957,6 +982,7 @@ function dossier(key,section) {
        ${key==='originesleydinger'&&i===43?'<button class="btn mt" data-branch="25">Ouvrir la branche de Marguerite Mohr</button>':''}
        ${key==='originesleydinger'&&i===40?dossierLink('fratries','Retrouver les six enfants identifiés',11):''}
        ${key==='fratries'&&i===11?dossierLink('originesleydinger','Les sept enfants au Journal officiel',40):''}
+       ${key==='originesleydinger'&&passagesDirects.deuxfamilles[1]===i?dossierLink('beauraing','Retrouver Élisabeth et ses enfants en Belgique'):''}
        ${expandKin(key,i)}
        ${iconography(key,refs)}
        <details><summary>Sources · ${refs.join(' · ')}</summary>${refs.map(ref).join('')}</details>
@@ -966,7 +992,7 @@ function dossier(key,section) {
     sarre:['originesbreyer','siersthal','civray'],siersthal:['originesbreyer','bonhomme','civray'],parentsrose:['originesleydinger','fratries','civray'],
     bonhomme:['originesbreyer','muller','atelier'],originesbreyer:['sarre','bonhomme','breyer','yvette','civray'],originesleydinger:['moyeuvre','fratries','walter','chantal','civray'],fratries:['originesleydinger','chantal','walter','civray'],
     breyer:['originesbreyer','yvette','atelier'],walter:['originesleydinger','chantal','civray'],
-    civray:['originesbreyer','originesleydinger'],yvette:['originesbreyer','famille','atelier'],atelier:['famille','memoire','pieper'],famille:['yvette','atelier','chantal'],memoire:['atelier','pieper','yvette'],chantal:['walter','liliane','famille'],pieper:['muller','memoire','atelier']};
+    beauraing:['originesleydinger','fratries'],civray:['originesbreyer','originesleydinger'],yvette:['originesbreyer','famille','atelier'],atelier:['famille','memoire','pieper'],famille:['yvette','atelier','chantal'],memoire:['atelier','pieper','yvette'],chantal:['walter','liliane','famille'],pieper:['muller','memoire','atelier']};
   const related=neighbours[key]||Object.keys(dossiers).filter(k=>k!==key&&dossiers[k].ids.some(i=>d.ids.includes(i))).slice(0,3);
   // Family photographs are shown whole, on a blurred copy of themselves.
   const cover=covers[key]||'lorraine',print=coverCredit(cover)==='Fonds familial';

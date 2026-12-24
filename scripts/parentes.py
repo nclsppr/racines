@@ -1,4 +1,6 @@
 """Familles alliées aux Leydinger. Identifiants GEDCOM distincts des numéros Sosa."""
+import beauraing
+
 ST='Sainte-Marie-aux-Chênes'
 FM='Freyming-Merlebach'
 PL='Puttelange-aux-Lacs'
@@ -27,7 +29,7 @@ people=[
  (960016,24,True,'Jacques','LEIDINGER','M',('5 NOV 1876',SW),('16 AUG 1963','Moyeuvre-Grande'),'','MV23 MV1 MV20','Sa mère Marguerite est déjà domiciliée à Moyeuvre-Grande en 1904.'),
  (960017,None,False,'Jean','HOFFMANN','M',('18 APR 1850','Auersmacher (Sarre)'),None,'','MV20 MV21','Second époux de Marguerite Schmitt selon la généalogie de Mickael Vogt.'),
  (960018,48,True,'Nicolas','LEIDINGER','M',('15 NOV 1849',F),None,'','MV24 MV26','Né l’année qui suit son frère Pierre.'),
- (960019,48,True,'Élisabeth','LEIDINGER','F',('27 SEP 1851',F),('25 DEC 1913','Beauraing, Belgique'),'','MV24 MV27','Un mariage est signalé à Sarreguemines en 1873 avec Henri Jean Joseph Defesche.'),
+ (960019,48,True,'Élisabeth','LEIDINGER','F',('SEP 1851',F),('25 DEC 1913','Beauraing, Belgique'),'','MV24 MV27 BE1 BEX3','Deux relevés donnent pour jour le 25 ou le 27 septembre à Falck. Le mariage est situé le 23 décembre 1873 à Sarreguemines et le décès le 25 décembre 1913 à Beauraing.'),
  (960020,48,True,'Anne','LEIDINGER','F',('5 JAN 1854',F),None,'','MV24 MV28 GA2','La date de naissance donnée par le relevé précède de dix-sept jours la mort de Marguerite Gaudron.'),
  (960021,None,False,'Catherine','DECKER','F',('25 DEC 1818',F),None,'','MV29 MV24','Seconde épouse de Pierre Leidinger selon le relevé de Falck.'),
  (960022,960008,True,'Catherine','LEIDINGER','F',('1 MAR 1857',F),None,'','MV29 MV30','Première fille du second mariage de Pierre.'),
@@ -78,3 +80,7 @@ relations=[
  (920001,960037,'Époux possible','Épouse possible','BR19 BR2'),
  (6,960038,'Frère possible','Frère possible','MH10 LY7 LY63')
 ]
+
+people.extend(beauraing.people)
+unions.extend(beauraing.unions)
+relations.extend(beauraing.relations)

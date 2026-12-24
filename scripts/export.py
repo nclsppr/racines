@@ -709,7 +709,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     cite(refs.split())
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=960025<=i<=960038 and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=970001 and not birth) and not death)
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
@@ -717,7 +717,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         raw(f'1 FAMC @F{f}@')
         if doubt:raw('2 STAT challenged')
     extra_unions(i)
-    text_line(1,'NOTE',note)
+    if note:text_line(1,'NOTE',note)
     cite(refs)
 person(940026,'Thomas','ANDRES','M',private=False)
 event('DEAT','27 NOV 1707','Hanviller',['BT5','BT7'])
@@ -1179,6 +1179,10 @@ for a,b,first,second,ref in parentes.relations:
         row=records[f'@I{source}@']
         assert row[row.index(f'1 ASSO @I{dest}@')+1]=='2 RELA '+role
 assert not any(item.startswith(('1 WIFE','1 MARR')) for item in records['@F960013@'])
+for fid,expected in [(970001,4),(970002,10),(970003,3),(970017,5)]:
+    assert sum(x.startswith('1 CHIL ') for x in records[f'@F{fid}@'])==expected
+assert '1 CHIL @I970027@' in records['@F970015@'] and '1 CHIL @I970032@' in records['@F970015@']
+assert '1 WIFE @I970027@' in records['@F970006@'] and '1 WIFE @I970032@' in records['@F970008@']
 assert '1 CHIL @I960013@' in records['@F960003@']
 assert '1 CHIL @I960013@' not in records['@F6@']
 assert '2 SOUR @SJO9@' in records['@I25@']

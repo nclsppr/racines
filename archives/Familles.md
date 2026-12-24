@@ -2148,6 +2148,72 @@ Le rapprochement de Georges Walter et d’Anne avec le nom Bruder vient de deux 
 
 Sources · [SAW1](https://scopearchiv.saarbruecken.de/Dateien/69/D349907.pdf#page=392) · [SAW2](https://scopearchiv.saarbruecken.de/Dateien/69/D349933.pdf#page=42) · [SAW8](https://scopearchiv.saarbruecken.de/Dateien/69/D349922.pdf) · [FI16](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
 
+## [De Falck à Beauraing](https://racines.pieper.fr/#beauraing)
+
+La famille d’Élisabeth Leidinger en Belgique. Deux frères y épousent deux sœurs à quatre ans d’intervalle.
+
+**Parenté à vérifier.** Cette branche dépend de la filiation d’Émile. Les notices Demoulin et Mormont proposent les parentés belges. Les actes consultés en Moselle, la table de Baronville et le fichier de Vouziers permettent d’en vérifier certains détails.
+
+### Le jour de naissance d’Élisabeth
+
+À Falck, le 6 mars 1848, Pierre Leidinger épouse Marguerite Gaudron. Leur fils Pierre, le futur charpentier de Stiring, naît en juillet. Deux généalogies lui donnent une sœur Élisabeth. Elles situent sa naissance à Falck en septembre 1851, Mickael Vogt le 27 et la famille Demoulin le 25. Elles s’accordent sur le nom de son mari, Henri Jean Joseph Defesche. Une autre différence invite à retourner aux registres. Le relevé belge fait naître leur mère en février 1820 alors que son acte de naissance porte le mois de mars.
+
+Sources · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LY29](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612) · [MV24](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=1&p=pierre) · [MV27](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=elisabeth) · [BE1](http://www.deulin.be/gen/dat1281.htm#0) · [BEX3](http://www.deulin.be/gen/dat1281.htm#20) · [GA1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193)
+
+### Le mariage de Sarreguemines
+
+Le relevé belge situe le mariage d’Élisabeth et d’Henri le 23 décembre 1873 à Sarreguemines. On les retrouve à Beauraing, commune natale d’Henri, où quatre enfants leur sont attribués. Ernest naît en 1874, Victor en 1882, Marie Hélène en 1886 et Anna en 1889. Anna meurt avant ses deux ans. Marie Hélène disparaît en mars 1905, quelques semaines avant ses 19 ans. Élisabeth meurt le jour de Noël 1913 à Beauraing. Henri lui survit jusqu’en janvier 1926.
+
+Sources · [BE1](http://www.deulin.be/gen/dat1281.htm#0) · [MV27](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=elisabeth) · [BE2](http://www.deulin.be/gen/dat1281.htm#1) · [BE3](http://www.deulin.be/gen/dat1282.htm#22)
+
+### Quand le nom prend un s
+
+À Beauraing, le fichier familial écrit Defeche pour Jacques Joseph et pour son fils François Joseph. À la génération suivante, Henri porte le nom de Defesche. Son père a épousé Marie Joseph Nicaise en janvier 1847. Les grands-parents proposés sont Jacques Joseph Defeche et Marie Victoire Gillet, Jean Pierre Nicaise et Marie Thérèse Jalet. Pour comparer les registres, il faut garder les deux graphies.
+
+Sources · [BE1](http://www.deulin.be/gen/dat1281.htm#0) · [BE34](http://www.deulin.be/gen/dat1280.htm#23) · [BE35](http://www.deulin.be/gen/dat1280.htm#22) · [BE36](http://www.deulin.be/gen/dat1281.htm#10)
+
+### Les dix enfants d’Ernest et de Laure
+
+Laure Justine Blin est née à Revin dans les Ardennes. Le 11 février 1898, elle épouse Ernest Léon Henri à Beauraing. Leurs dix enfants portent les prénoms de Joseph, Ernest, Hélène, René, Justine, Jules, Marius, Albert, Auguste et Maria Alberte. Entre la naissance de Joseph et celle de Maria Alberte s’écoulent vingt-sept ans. La notice ne donne pour Auguste qu’un lieu de naissance et la date de sa mort, en 1924.
+
+Sources · [BE2](http://www.deulin.be/gen/dat1281.htm#1) · [BE37](http://www.deulin.be/gen/dat1281.htm#21) · [BE4](http://www.deulin.be/gen/dat1281.htm#22) · [BE5](http://www.deulin.be/gen/dat1281.htm#2) · [BE6](http://www.deulin.be/gen/dat1281.htm#3) · [BE7](http://www.deulin.be/gen/dat1281.htm#6) · [BE8](http://www.deulin.be/gen/dat1281.htm#8) · [BE9](http://www.deulin.be/gen/dat1282.htm#15) · [BE10](http://www.deulin.be/gen/dat83.htm#6)
+
+### Une trace indépendante à Baronville
+
+La table des mariages de Baronville publiée par Wallonia réunit en 1905 Victor Joseph Defesche et Irma Elise Joseph Delisée. La généalogie familiale ajoute le jour, le 29 novembre. À Baronville naît Paul en janvier 1906. Deux autres enfants sont signalés à Beauraing, Andrée en avril 1910 et Jean en février 1920. En 1934, Paul épouse Madeleine Godefroid. Cinq ans plus tard, Andrée épouse Paul Lafontaine.
+
+Sources · [BEX2](https://www.wallonia-asbl.be/actes/tab_mari.php/Baronville%2B%5BNamur%5D/DELIS%C3%89E) · [BE3](http://www.deulin.be/gen/dat1282.htm#22) · [BE11](http://www.deulin.be/gen/dat1282.htm#24) · [BE12](http://www.deulin.be/gen/dat1283.htm#1) · [BE13](http://www.deulin.be/gen/dat616.htm#23) · [BE38](http://www.deulin.be/gen/dat1282.htm#23) · [BE39](http://www.deulin.be/gen/dat1283.htm#0) · [BE40](http://www.deulin.be/gen/dat1283.htm#2)
+
+### Deux frères épousent deux sœurs
+
+Marie et Flore Naviaux sont sœurs. Leurs parents, Adelin Isidore Naviaux et Palmyre Françoise Philippe, se sont mariés à Winenne en 1901. C’est dans ce village que Marie épouse René Defesche le 10 mars 1933, puis Flore son frère Marius le 13 mars 1937. Si ces filiations se confirment, les enfants des deux couples ont les quatre mêmes grands-parents. On retrouve le prénom Marius chez le fils aîné attribué à René, né avant le mariage.
+
+Sources · [BE2](http://www.deulin.be/gen/dat1281.htm#1) · [BE6](http://www.deulin.be/gen/dat1281.htm#3) · [BE8](http://www.deulin.be/gen/dat1281.htm#8) · [BE14](http://www.deulin.be/gen/dat1281.htm#4) · [BE15](http://www.deulin.be/gen/dat1281.htm#5) · [BE24](http://www.deulin.be/gen/dat1282.htm#9) · [BE26](http://www.deulin.be/gen/dat1282.htm#13)
+
+### Deux frères dans les Ardennes
+
+Le relevé situe la mort de Joseph Defesche dans la Vallée de Misère, près de Rocroi, le 24 mai 1928. Pour Jules, le fichier français des décès permet de contrôler deux dates. À Vouziers, l’acte n° 107 de 2002 concerne un Jules Defesche né le 9 avril 1914 et mort le 17 août 2002. Les deux dates concordent avec celles du fils d’Ernest et Laure. Le fichier ne donne pas les noms des parents.
+
+Sources · [BE2](http://www.deulin.be/gen/dat1281.htm#1) · [BE4](http://www.deulin.be/gen/dat1281.htm#22) · [BEX1](https://www.acte-deces.fr/acte-de-deces-vouziers-2002)
+
+### Six générations en passant par Winenne
+
+Dans le relevé, on passe d’Élisabeth à Ernest, puis à René, à Micheline et à Bernard. La fiche de Bernard et Patricia Duterme nomme une sixième génération. Elle ne donne aucune date pour ces enfants. Bruno, frère de Bernard, est né en 1968 à Martouzin-Neuville et mort en 2008 à Beauraing. On retrouve ainsi, plus d’un siècle après la naissance du premier enfant d’Élisabeth, le village où le couple s’était installé.
+
+Sources · [BE1](http://www.deulin.be/gen/dat1281.htm#0) · [BE2](http://www.deulin.be/gen/dat1281.htm#1) · [BE6](http://www.deulin.be/gen/dat1281.htm#3) · [BE16](http://www.deulin.be/gen/dat552.htm#1) · [BE17](http://www.deulin.be/gen/dat552.htm#2) · [BE18](http://www.deulin.be/gen/dat552.htm#3) · [BE19](http://www.deulin.be/gen/dat552.htm#4) · [BE20](http://www.deulin.be/gen/dat552.htm#5) · [BE21](http://www.deulin.be/gen/dat552.htm#6)
+
+### Jusqu’aux familles de Jacqueline et Marie Françoise
+
+Jean Charles Léon Ghislain Defesche meurt à Wavre en février 2015, onze jours avant ses 95 ans selon la notice. Deux filles sont indiquées avec Marie-Françoise Cornet. Du côté de Jacqueline et Michel Walravens, les prénoms Caroline et Axel apparaissent. Du côté de Marie Françoise et Pierre Depretz, on lit Sébastien et Frédéric. Trois notices prolongent la descendance d’une génération. Les conjoints laissés en blanc dans le relevé restent inconnus.
+
+Sources · [BE13](http://www.deulin.be/gen/dat616.htm#23) · [BE29](http://www.deulin.be/gen/dat1283.htm#3) · [BE30](http://www.deulin.be/gen/dat1283.htm#4) · [BE31](http://www.deulin.be/gen/dat1283.htm#12) · [BE32](http://www.deulin.be/gen/dat1283.htm#13) · [BE33](http://www.deulin.be/gen/dat1283.htm#14) · [BE41](http://www.deulin.be/gen/dat305.htm#3)
+
+### Les deux foyers de Maria Alberte
+
+La notice de Maria Alberte indique un mariage à Beauraing avec Joseph Jaspard en 1943. Elle décrit aussi une famille avec Gérard Joine. Parmi les enfants, la même suite de prénoms apparaît deux fois sous les noms Defesche et Joine. Le relevé ne permet pas de savoir s’il s’agit d’un seul Ernest Joseph Albert Ghislain. Les fiches de Francis, Joseph, Bernadette, Michel et Daniel restent accessibles depuis celle de Maria Alberte.
+
+Sources · [BE10](http://www.deulin.be/gen/dat83.htm#6) · [BE27](http://www.deulin.be/gen/dat1282.htm#18) · [BE28](http://www.deulin.be/gen/dat83.htm#7) · [BE43](http://www.deulin.be/gen/dat1282.htm#17)
+
 ## [De Merlebach à Civray en 1939](https://racines.pieper.fr/#civray)
 
 Où chercher les familles d’Yvette et de Lucien au moment de l’évacuation de la Moselle ?

@@ -4,6 +4,12 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 ## Les familles
 
+[De Falck à Beauraing](https://racines.pieper.fr/#beauraing) · [Deux frères et deux sœurs](https://racines.pieper.fr/#winenne) · [Les six générations de la branche Bartiaux](https://racines.pieper.fr/#bartiaux)
+
+[La branche Pfeiffer et Kling](https://racines.pieper.fr/#arbrekling) · [Le mariage de 1808](https://racines.pieper.fr/#gosse) · [Le charpentier de Petersbach](https://racines.pieper.fr/#petersbach)
+
+[Les deux René Leydinger](https://racines.pieper.fr/#rene) · [La famille de Guenviller](https://racines.pieper.fr/#guenviller) · [Louis et Émilie](https://racines.pieper.fr/#brambauer)
+
 [Les sept enfants de Marguerite Mohr](https://racines.pieper.fr/#septenfants) · [La branche de Schwarzenholz](https://racines.pieper.fr/#arbremohr) · [Jean et Sophie Porta](https://racines.pieper.fr/#porta) · [Les deux familles de Falck](https://racines.pieper.fr/#deuxfamilles)
 
 [Le moulin de Hottviller](https://racines.pieper.fr/#hottviller) · [Le baptême d’Oberbronn](https://racines.pieper.fr/#oberbronn) · [Les Schmitt à La Haye](https://racines.pieper.fr/#lahaye)
@@ -74,8 +80,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 1103 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1082 personnes, dont 871 fiches dans l’ascendance et 211 proches, réparties sur 507 familles
+- [Index des 1150 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1198 personnes, dont 871 fiches dans l’ascendance et 327 proches, réparties sur 544 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

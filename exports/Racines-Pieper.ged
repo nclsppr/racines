@@ -16928,20 +16928,27 @@
 2 SURN LEIDINGER
 1 SEX F
 1 BIRT
-2 DATE 27 SEP 1851
+2 DATE SEP 1851
 2 PLAC Falck
 2 SOUR @SMV24@
 2 SOUR @SMV27@
+2 SOUR @SBE1@
+2 SOUR @SBEX3@
 1 DEAT
 2 DATE 25 DEC 1913
 2 PLAC Beauraing, Belgique
 2 SOUR @SMV24@
 2 SOUR @SMV27@
+2 SOUR @SBE1@
+2 SOUR @SBEX3@
 1 FAMC @F48@
 2 STAT challenged
-1 NOTE Un mariage est signalé à Sarreguemines en 1873 avec Henri Jean Joseph Defesche.
+1 FAMS @F970001@
+1 NOTE Deux relevés donnent pour jour le 25 ou le 27 septembre à Falck. Le mariage est situé le 23 décembre 1873 à Sarreguemines et le décès le 25 décembre 1913 à Beauraing.
 1 SOUR @SMV24@
 1 SOUR @SMV27@
+1 SOUR @SBE1@
+1 SOUR @SBEX3@
 0 @I960020@ INDI
 1 NAME Anne /LEIDINGER/
 2 GIVN Anne
@@ -17300,6 +17307,1542 @@
 1 SOUR @SSIE14@
 1 SOUR @SSIE15@
 1 SOUR @SSIE11@
+0 @I970001@ INDI
+1 NAME Henri Jean Joseph /DEFESCHE/
+2 GIVN Henri Jean Joseph
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 28 NOV 1847
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE1@
+2 SOUR @SBE34@
+2 SOUR @SMV27@
+1 DEAT
+2 DATE 11 JAN 1926
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE1@
+2 SOUR @SBE34@
+2 SOUR @SMV27@
+1 FAMC @F970036@
+2 STAT challenged
+1 FAMS @F970001@
+1 NOTE Le relevé de Beauraing distingue la graphie Defeche pour son père et Defesche pour lui. Deux généalogies le donnent époux d’Élisabeth Leidinger.
+1 SOUR @SBE1@
+1 SOUR @SBE34@
+1 SOUR @SMV27@
+0 @I970003@ INDI
+1 NAME Ernest Léon Henri /DEFESCHE/
+2 GIVN Ernest Léon Henri
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 26 MAY 1874
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE1@
+2 SOUR @SBE2@
+1 DEAT
+2 DATE 18 MAY 1953
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE1@
+2 SOUR @SBE2@
+1 FAMC @F970001@
+2 STAT challenged
+1 FAMS @F970002@
+1 NOTE Le relevé du couple formé avec Laure Blin à Beauraing réunit dix enfants. Il meurt huit jours avant son 79ᵉ anniversaire.
+1 SOUR @SBE1@
+1 SOUR @SBE2@
+0 @I970004@ INDI
+1 NAME Victor Joseph /DEFESCHE/
+2 GIVN Victor Joseph
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 15 APR 1882
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE1@
+2 SOUR @SBE3@
+2 SOUR @SBEX2@
+1 FAMC @F970001@
+2 STAT challenged
+1 FAMS @F970003@
+1 NOTE La table de Baronville confirme le couple et l’année 1905. Le jour du mariage est celui du relevé familial.
+1 SOUR @SBE1@
+1 SOUR @SBE3@
+1 SOUR @SBEX2@
+0 @I970005@ INDI
+1 NAME Marie Hélène /DEFESCHE/
+2 GIVN Marie Hélène
+2 SURN DEFESCHE
+1 SEX F
+1 BIRT
+2 DATE 23 MAR 1886
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE1@
+1 DEAT
+2 DATE 4 MAR 1905
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE1@
+1 FAMC @F970001@
+2 STAT challenged
+1 SOUR @SBE1@
+0 @I970006@ INDI
+1 NAME Anna /DEFESCHE/
+2 GIVN Anna
+2 SURN DEFESCHE
+1 SEX F
+1 BIRT
+2 DATE 18 OCT 1889
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE1@
+1 DEAT
+2 DATE 3 AUG 1891
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE1@
+1 FAMC @F970001@
+2 STAT challenged
+1 SOUR @SBE1@
+0 @I970007@ INDI
+1 NAME Laure Justine /BLIN/
+2 GIVN Laure Justine
+2 SURN BLIN
+1 SEX F
+1 BIRT
+2 DATE 27 AUG 1880
+2 PLAC Revin (Ardennes, France)
+2 SOUR @SBE2@
+2 SOUR @SBE37@
+1 DEAT
+2 DATE 22 SEP 1956
+2 PLAC Lomprez, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE37@
+1 FAMC @F970039@
+2 STAT challenged
+1 FAMS @F970002@
+1 SOUR @SBE2@
+1 SOUR @SBE37@
+0 @I970008@ INDI
+1 NAME Joseph /DEFESCHE/
+2 GIVN Joseph
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 27 JAN 1899
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE4@
+1 DEAT
+2 DATE 24 MAY 1928
+2 PLAC Vallée de Misère (Rocroi, Ardennes, France)
+2 SOUR @SBE2@
+2 SOUR @SBE4@
+1 FAMC @F970002@
+2 STAT challenged
+1 ASSO @I970022@
+2 RELA Union rapportée
+2 SOUR @SBE4@
+1 NOTE Son décès est situé en France, à la Vallée de Misère, près de Rocroi dans les Ardennes.
+1 SOUR @SBE2@
+1 SOUR @SBE4@
+0 @I970009@ INDI
+1 NAME Ernest /DEFESCHE/
+2 GIVN Ernest
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 16 NOV 1902
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+1 FAMC @F970002@
+2 STAT challenged
+1 SOUR @SBE2@
+0 @I970010@ INDI
+1 NAME Hélène /DEFESCHE/
+2 GIVN Hélène
+2 SURN DEFESCHE
+1 SEX F
+1 BIRT
+2 DATE 18 FEB 1906
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE5@
+1 DEAT
+2 DATE 28 DEC 1963
+2 PLAC Baronville, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE5@
+1 FAMC @F970002@
+2 STAT challenged
+1 FAMS @F970005@
+1 SOUR @SBE2@
+1 SOUR @SBE5@
+0 @I970011@ INDI
+1 NAME René /DEFESCHE/
+2 GIVN René
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 30 APR 1909
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE6@
+1 DEAT
+2 DATE 11 NOV 1993
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE6@
+1 FAMC @F970002@
+2 STAT challenged
+1 FAMS @F970006@
+1 NOTE Son frère a épousé la sœur de sa femme. Les deux mariages sont situés à Winenne, à quatre ans d’intervalle.
+1 SOUR @SBE2@
+1 SOUR @SBE6@
+0 @I970012@ INDI
+1 NAME Justine /DEFESCHE/
+2 GIVN Justine
+2 SURN DEFESCHE
+1 SEX F
+1 BIRT
+2 DATE 26 AUG 1911
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE7@
+1 DEAT
+2 DATE 14 JAN 2004
+2 PLAC Dinant, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE7@
+1 FAMC @F970002@
+2 STAT challenged
+1 FAMS @F970007@
+1 SOUR @SBE2@
+1 SOUR @SBE7@
+0 @I970013@ INDI
+1 NAME Jules /DEFESCHE/
+2 GIVN Jules
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 9 APR 1914
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBEX1@
+1 DEAT
+2 DATE 17 AUG 2002
+2 PLAC Vouziers (Ardennes, France)
+2 SOUR @SBE2@
+2 SOUR @SBEX1@
+1 FAMC @F970002@
+2 STAT challenged
+1 NOTE Le décès n° 107 de Vouziers donne le 9 avril 1914 et le 17 août 2002. Les deux dates concordent avec la fiche familiale de Beauraing.
+1 SOUR @SBE2@
+1 SOUR @SBEX1@
+0 @I970014@ INDI
+1 NAME Marius /DEFESCHE/
+2 GIVN Marius
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 17 FEB 1916
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE8@
+1 DEAT
+2 DATE 21 FEB 1994
+2 PLAC Baronville, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE8@
+1 FAMC @F970002@
+2 STAT challenged
+1 FAMS @F970008@
+1 NOTE Son frère a épousé la sœur de sa femme. Les deux mariages sont situés à Winenne, à quatre ans d’intervalle.
+1 SOUR @SBE2@
+1 SOUR @SBE8@
+0 @I970015@ INDI
+1 NAME Albert /DEFESCHE/
+2 GIVN Albert
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 22 MAR 1918
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE9@
+1 DEAT
+2 DATE 30 JUL 1992
+2 PLAC Dinant, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE9@
+1 FAMC @F970002@
+2 STAT challenged
+1 ASSO @I970035@
+2 RELA Union rapportée
+2 SOUR @SBE9@
+1 SOUR @SBE2@
+1 SOUR @SBE9@
+0 @I970016@ INDI
+1 NAME Auguste /DEFESCHE/
+2 GIVN Auguste
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+1 DEAT
+2 DATE 23 MAR 1924
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+1 FAMC @F970002@
+2 STAT challenged
+1 NOTE Le relevé situe sa naissance à Beauraing sans en donner le jour ni l’année.
+1 SOUR @SBE2@
+0 @I970017@ INDI
+1 NAME Maria Alberte /DEFESCHE/
+2 GIVN Maria Alberte
+2 SURN DEFESCHE
+1 SEX F
+1 BIRT
+2 DATE 29 AUG 1926
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE10@
+1 DEAT
+2 DATE 4 AUG 2006
+2 PLAC Dinant, Belgique
+2 SOUR @SBE2@
+2 SOUR @SBE10@
+1 FAMC @F970002@
+2 STAT challenged
+1 FAMS @F970010@
+1 FAMS @F970011@
+1 NOTE Deux foyers figurent dans la généalogie. Le prénom composé Ernest Joseph Albert Ghislain apparaît sous deux noms. Le lien avec cet enfant reste en attente.
+1 SOUR @SBE2@
+1 SOUR @SBE10@
+0 @I970018@ INDI
+1 NAME Irma Elise Joseph /DELISÉE/
+2 GIVN Irma Elise Joseph
+2 SURN DELISÉE
+1 SEX F
+1 BIRT
+2 DATE 28 JAN 1882
+2 PLAC Baronville, Belgique
+2 SOUR @SBE3@
+2 SOUR @SBE38@
+2 SOUR @SBEX2@
+1 DEAT
+2 DATE 11 MAY 1940
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE3@
+2 SOUR @SBE38@
+2 SOUR @SBEX2@
+1 FAMC @F970040@
+2 STAT challenged
+1 FAMS @F970003@
+1 NOTE La table de Baronville confirme le couple et l’année 1905. Le jour du mariage est celui du relevé familial.
+1 SOUR @SBE3@
+1 SOUR @SBE38@
+1 SOUR @SBEX2@
+0 @I970019@ INDI
+1 NAME Paul André Jean Ghislain /DEFESCHE/
+2 GIVN Paul André Jean Ghislain
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 23 JAN 1906
+2 PLAC Baronville, Belgique
+2 SOUR @SBE3@
+2 SOUR @SBE11@
+1 FAMC @F970003@
+2 STAT challenged
+1 FAMS @F970012@
+1 NOTE Né à Baronville, où Victor et Irma se sont mariés deux mois plus tôt.
+1 SOUR @SBE3@
+1 SOUR @SBE11@
+0 @I970020@ INDI
+1 NAME Andrée Emilie Vitaline Gislaine /DEFESCHE/
+2 GIVN Andrée Emilie Vitaline Gislaine
+2 SURN DEFESCHE
+1 SEX F
+1 BIRT
+2 DATE 21 APR 1910
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE3@
+2 SOUR @SBE12@
+1 DEAT
+2 DATE 23 DEC 1998
+2 PLAC Bouge, Belgique
+2 SOUR @SBE3@
+2 SOUR @SBE12@
+1 FAMC @F970003@
+2 STAT challenged
+1 FAMS @F970013@
+1 SOUR @SBE3@
+1 SOUR @SBE12@
+0 @I970021@ INDI
+1 NAME Jean Charles Léon Ghislain /DEFESCHE/
+2 GIVN Jean Charles Léon Ghislain
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 13 FEB 1920
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE3@
+2 SOUR @SBE13@
+1 DEAT
+2 DATE 2 FEB 2015
+2 PLAC Wavre, Belgique
+2 SOUR @SBE3@
+2 SOUR @SBE13@
+1 FAMC @F970003@
+2 STAT challenged
+1 FAMS @F970014@
+1 NOTE Le relevé situe sa naissance à Beauraing et sa mort à Wavre, onze jours avant ses 95 ans.
+1 SOUR @SBE3@
+1 SOUR @SBE13@
+0 @I970022@ INDI
+1 RESN privacy
+1 NAME Renée Marie /MATZ/
+2 GIVN Renée Marie
+2 SURN MATZ
+1 SEX F
+1 ASSO @I970008@
+2 RELA Union rapportée
+2 SOUR @SBE4@
+1 SOUR @SBE4@
+0 @I970023@ INDI
+1 NAME Albert Louis Gilles /DENEFFE/
+2 GIVN Albert Louis Gilles
+2 SURN DENEFFE
+1 SEX M
+1 BIRT
+2 DATE 3 JAN 1902
+2 PLAC Feschaux, Belgique
+2 SOUR @SBE5@
+1 DEAT
+2 DATE 27 DEC 1982
+2 PLAC Baronville, Belgique
+2 SOUR @SBE5@
+1 FAMS @F970005@
+1 SOUR @SBE5@
+0 @I970024@ INDI
+1 RESN privacy
+1 NAME Jeannine /DENEFFE/
+2 GIVN Jeannine
+2 SURN DENEFFE
+1 SEX F
+1 FAMC @F970005@
+2 STAT challenged
+1 SOUR @SBE5@
+0 @I970025@ INDI
+1 NAME René Halin Gilles /DENEFFE/
+2 GIVN René Halin Gilles
+2 SURN DENEFFE
+1 SEX M
+1 BIRT
+2 DATE ABT 1930
+2 SOUR @SBE5@
+1 DEAT
+2 DATE 20 APR 1931
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE5@
+1 FAMC @F970005@
+2 STAT challenged
+1 SOUR @SBE5@
+0 @I970026@ INDI
+1 RESN privacy
+1 NAME Renée Juliette Ghislaine /DENEFFE/
+2 GIVN Renée Juliette Ghislaine
+2 SURN DENEFFE
+1 SEX F
+1 FAMC @F970005@
+2 STAT challenged
+1 SOUR @SBE5@
+0 @I970027@ INDI
+1 NAME Marie /NAVIAUX/
+2 GIVN Marie
+2 SURN NAVIAUX
+1 SEX F
+1 BIRT
+2 DATE 11 APR 1912
+2 PLAC Winenne, Belgique
+2 SOUR @SBE6@
+2 SOUR @SBE14@
+1 DEAT
+2 DATE 19 NOV 2000
+2 PLAC Dinant, Belgique
+2 SOUR @SBE6@
+2 SOUR @SBE14@
+1 FAMC @F970015@
+2 STAT challenged
+1 FAMS @F970006@
+1 SOUR @SBE6@
+1 SOUR @SBE14@
+0 @I970028@ INDI
+1 NAME Marius Adelin /DEFESCHE/
+2 GIVN Marius Adelin
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 25 SEP 1931
+2 PLAC Winenne, Belgique
+2 SOUR @SBE6@
+2 SOUR @SBE15@
+1 DEAT
+2 DATE 18 MAY 1999
+2 PLAC Dinant, Belgique
+2 SOUR @SBE6@
+2 SOUR @SBE15@
+1 FAMC @F970006@
+2 STAT challenged
+1 FAMS @F970016@
+1 NOTE Son prénom est aussi celui de son oncle Marius. Le relevé situe sa naissance avant le mariage de ses parents. La filiation demande confirmation.
+1 SOUR @SBE6@
+1 SOUR @SBE15@
+0 @I970029@ INDI
+1 RESN privacy
+1 NAME Micheline /DEFESCHE/
+2 GIVN Micheline
+2 SURN DEFESCHE
+1 SEX F
+1 FAMC @F970006@
+2 STAT challenged
+1 FAMS @F970017@
+1 SOUR @SBE6@
+1 SOUR @SBE16@
+0 @I970030@ INDI
+1 NAME Joseph Auguste /MARTEAU/
+2 GIVN Joseph Auguste
+2 SURN MARTEAU
+1 SEX M
+1 BIRT
+2 DATE 21 SEP 1903
+2 PLAC Lomprez, Belgique
+2 SOUR @SBE7@
+1 FAMS @F970007@
+1 SOUR @SBE7@
+0 @I970031@ INDI
+1 RESN privacy
+1 NAME Auguste Louis Joseph Ghislain /MARTEAU/
+2 GIVN Auguste Louis Joseph Ghislain
+2 SURN MARTEAU
+1 SEX M
+1 FAMC @F970007@
+2 STAT challenged
+1 FAMS @F970023@
+1 SOUR @SBE7@
+1 SOUR @SBE22@
+0 @I970032@ INDI
+1 NAME Flore /NAVIAUX/
+2 GIVN Flore
+2 SURN NAVIAUX
+1 SEX F
+1 BIRT
+2 DATE 12 JAN 1914
+2 PLAC Winenne, Belgique
+2 SOUR @SBE8@
+2 SOUR @SBE14@
+1 DEAT
+2 DATE 11 MAR 1991
+2 PLAC Baronville, Belgique
+2 SOUR @SBE8@
+2 SOUR @SBE14@
+1 FAMC @F970015@
+2 STAT challenged
+1 FAMS @F970008@
+1 SOUR @SBE8@
+1 SOUR @SBE14@
+0 @I970033@ INDI
+1 RESN privacy
+1 NAME Nicole Eugénie Joséphine Ghislaine /DEFESCHE/
+2 GIVN Nicole Eugénie Joséphine Ghislaine
+2 SURN DEFESCHE
+1 SEX F
+1 FAMC @F970008@
+2 STAT challenged
+1 FAMS @F970025@
+1 SOUR @SBE8@
+1 SOUR @SBE24@
+0 @I970034@ INDI
+1 NAME Jacquit René Germain Ghislain /DEFESCHE/
+2 GIVN Jacquit René Germain Ghislain
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 13 OCT 1942
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE8@
+2 SOUR @SBE26@
+1 DEAT
+2 DATE 29 FEB 1988
+2 PLAC Baronville, Belgique
+2 SOUR @SBE8@
+2 SOUR @SBE26@
+1 FAMC @F970008@
+2 STAT challenged
+1 FAMS @F970027@
+1 NOTE La généalogie donne la graphie Jacquit et situe son décès à Baronville, le 29 février 1988.
+1 SOUR @SBE8@
+1 SOUR @SBE26@
+0 @I970035@ INDI
+1 RESN privacy
+1 NAME Georgette Caroline /HENRIOUL/
+2 GIVN Georgette Caroline
+2 SURN HENRIOUL
+1 SEX F
+1 ASSO @I970015@
+2 RELA Union rapportée
+2 SOUR @SBE9@
+1 SOUR @SBE9@
+0 @I970036@ INDI
+1 NAME Joseph Jules Fernand /JASPARD/
+2 GIVN Joseph Jules Fernand
+2 SURN JASPARD
+1 SEX M
+1 BIRT
+2 DATE 26 APR 1921
+2 PLAC Sohier, Belgique
+2 SOUR @SBE10@
+1 FAMS @F970010@
+1 SOUR @SBE10@
+0 @I970037@ INDI
+1 NAME Gérard Victor Raymond /JOINE/
+2 GIVN Gérard Victor Raymond
+2 SURN JOINE
+1 SEX M
+1 BIRT
+2 DATE 29 NOV 1925
+2 PLAC Wiesme, Belgique
+2 SOUR @SBE10@
+2 SOUR @SBE43@
+1 DEAT
+2 DATE 3 FEB 1964
+2 PLAC Fays-les-Veneurs, Belgique
+2 SOUR @SBE10@
+2 SOUR @SBE43@
+1 FAMC @F970045@
+2 STAT challenged
+1 FAMS @F970011@
+1 SOUR @SBE10@
+1 SOUR @SBE43@
+0 @I970038@ INDI
+1 RESN privacy
+1 NAME Francis Marius Marcel Ghislain /JOINE/
+2 GIVN Francis Marius Marcel Ghislain
+2 SURN JOINE
+1 SEX M
+1 FAMC @F970011@
+2 STAT challenged
+1 SOUR @SBE10@
+0 @I970039@ INDI
+1 RESN privacy
+1 NAME Joseph Eugène Ghislain /JOINE/
+2 GIVN Joseph Eugène Ghislain
+2 SURN JOINE
+1 SEX M
+1 FAMC @F970011@
+2 STAT challenged
+1 ASSO @I970076@
+2 RELA Union rapportée
+2 SOUR @SBE27@
+1 SOUR @SBE10@
+1 SOUR @SBE27@
+0 @I970040@ INDI
+1 RESN privacy
+1 NAME Bernadette Marcelle Alberte Ghislaine /JOINE/
+2 GIVN Bernadette Marcelle Alberte Ghislaine
+2 SURN JOINE
+1 SEX F
+1 FAMC @F970011@
+2 STAT challenged
+1 FAMS @F970029@
+1 FAMS @F970030@
+1 SOUR @SBE10@
+1 SOUR @SBE28@
+0 @I970041@ INDI
+1 RESN privacy
+1 NAME Michel Ghislain /JOINE/
+2 GIVN Michel Ghislain
+2 SURN JOINE
+1 SEX M
+1 FAMC @F970011@
+2 STAT challenged
+1 SOUR @SBE10@
+0 @I970042@ INDI
+1 RESN privacy
+1 NAME Daniel Marcel René Ghislain /JOINE/
+2 GIVN Daniel Marcel René Ghislain
+2 SURN JOINE
+1 SEX M
+1 FAMC @F970011@
+2 STAT challenged
+1 SOUR @SBE10@
+0 @I970043@ INDI
+1 NAME Madeleine Marie Ghislaine /GODEFROID/
+2 GIVN Madeleine Marie Ghislaine
+2 SURN GODEFROID
+1 SEX F
+1 BIRT
+2 DATE 9 MAR 1907
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE11@
+2 SOUR @SBE39@
+1 FAMC @F970041@
+2 STAT challenged
+1 FAMS @F970012@
+1 SOUR @SBE11@
+1 SOUR @SBE39@
+0 @I970044@ INDI
+1 NAME Paul Joseph Ghislain /LAFONTAINE/
+2 GIVN Paul Joseph Ghislain
+2 SURN LAFONTAINE
+1 SEX M
+1 BIRT
+2 DATE 11 NOV 1909
+2 PLAC Wanlin, Belgique
+2 SOUR @SBE12@
+2 SOUR @SBE40@
+1 FAMC @F970042@
+2 STAT challenged
+1 FAMS @F970013@
+1 SOUR @SBE12@
+1 SOUR @SBE40@
+0 @I970045@ INDI
+1 RESN privacy
+1 NAME Marie-Françoise Joseph Ghislaine /CORNET/
+2 GIVN Marie-Françoise Joseph Ghislaine
+2 SURN CORNET
+1 SEX F
+1 FAMC @F970043@
+2 STAT challenged
+1 FAMS @F970014@
+1 SOUR @SBE13@
+1 SOUR @SBE41@
+0 @I970046@ INDI
+1 RESN privacy
+1 NAME Jacqueline Marie Corinne Joseph Ghislaine /DEFESCHE/
+2 GIVN Jacqueline Marie Corinne Joseph Ghislaine
+2 SURN DEFESCHE
+1 SEX F
+1 FAMC @F970014@
+2 STAT challenged
+1 FAMS @F970031@
+1 SOUR @SBE13@
+1 SOUR @SBE29@
+0 @I970047@ INDI
+1 RESN privacy
+1 NAME Marie Françoise Andrée Irma Ghislaine /DEFESCHE/
+2 GIVN Marie Françoise Andrée Irma Ghislaine
+2 SURN DEFESCHE
+1 SEX F
+1 FAMC @F970014@
+2 STAT challenged
+1 FAMS @F970032@
+1 SOUR @SBE13@
+1 SOUR @SBE30@
+0 @I970048@ INDI
+1 NAME Adelin Isidore /NAVIAUX/
+2 GIVN Adelin Isidore
+2 SURN NAVIAUX
+1 SEX M
+1 BIRT
+2 DATE 16 OCT 1877
+2 PLAC Winenne, Belgique
+2 SOUR @SBE14@
+1 DEAT
+2 DATE 18 JUL 1969
+2 PLAC Winenne, Belgique
+2 SOUR @SBE14@
+1 FAMS @F970015@
+1 SOUR @SBE14@
+0 @I970049@ INDI
+1 NAME Palmyre Françoise /PHILIPPE/
+2 GIVN Palmyre Françoise
+2 SURN PHILIPPE
+1 SEX F
+1 BIRT
+2 DATE 22 AUG 1879
+2 PLAC Winenne, Belgique
+2 SOUR @SBE14@
+1 FAMS @F970015@
+1 SOUR @SBE14@
+0 @I970050@ INDI
+1 RESN privacy
+1 NAME Marie Alphonsine Ghislaine /MEUNIER/
+2 GIVN Marie Alphonsine Ghislaine
+2 SURN MEUNIER
+1 SEX F
+1 FAMC @F970046@
+2 STAT challenged
+1 FAMS @F970016@
+1 SOUR @SBE15@
+1 SOUR @SBE44@
+0 @I970051@ INDI
+1 RESN privacy
+1 NAME Claudine Ida Renée Ghislaine /DEFESCHE/
+2 GIVN Claudine Ida Renée Ghislaine
+2 SURN DEFESCHE
+1 SEX F
+1 FAMC @F970016@
+2 STAT challenged
+1 SOUR @SBE15@
+0 @I970052@ INDI
+1 NAME Emile Hubert Joseph /BARTIAUX/
+2 GIVN Emile Hubert Joseph
+2 SURN BARTIAUX
+1 SEX M
+1 BIRT
+2 DATE 1932
+2 PLAC Nafraiture, Belgique
+2 SOUR @SBE16@
+1 DEAT
+2 DATE 27 MAR 2005
+2 PLAC Mont-Godinne (Yvoir), Belgique
+2 SOUR @SBE16@
+1 FAMS @F970017@
+1 SOUR @SBE16@
+0 @I970053@ INDI
+1 RESN privacy
+1 NAME Bernard /BARTIAUX/
+2 GIVN Bernard
+2 SURN BARTIAUX
+1 SEX M
+1 FAMC @F970017@
+2 STAT challenged
+1 FAMS @F970018@
+1 SOUR @SBE16@
+1 SOUR @SBE17@
+0 @I970054@ INDI
+1 NAME Bruno Bernard Claude Ghislain /BARTIAUX/
+2 GIVN Bruno Bernard Claude Ghislain
+2 SURN BARTIAUX
+1 SEX M
+1 BIRT
+2 DATE 26 APR 1968
+2 PLAC Martouzin-Neuville, Belgique
+2 SOUR @SBE16@
+2 SOUR @SBE18@
+1 DEAT
+2 DATE 1 SEP 2008
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE16@
+2 SOUR @SBE18@
+1 FAMC @F970017@
+2 STAT challenged
+1 ASSO @I970063@
+2 RELA Union rapportée
+2 SOUR @SBE18@
+1 SOUR @SBE16@
+1 SOUR @SBE18@
+0 @I970055@ INDI
+1 RESN privacy
+1 NAME Béatrice Sylviane Marie Ghislaine /BARTIAUX/
+2 GIVN Béatrice Sylviane Marie Ghislaine
+2 SURN BARTIAUX
+1 SEX F
+1 FAMC @F970017@
+2 STAT challenged
+1 ASSO @I970064@
+2 RELA Union rapportée
+2 SOUR @SBE19@
+1 SOUR @SBE16@
+1 SOUR @SBE19@
+0 @I970056@ INDI
+1 RESN privacy
+1 NAME Annie Joséphine Renée Ghislaine /BARTIAUX/
+2 GIVN Annie Joséphine Renée Ghislaine
+2 SURN BARTIAUX
+1 SEX F
+1 FAMC @F970017@
+2 STAT challenged
+1 ASSO @I970065@
+2 RELA Union rapportée
+2 SOUR @SBE20@
+1 SOUR @SBE16@
+1 SOUR @SBE20@
+0 @I970057@ INDI
+1 RESN privacy
+1 NAME Marie Christine Marguerite Gabrielle Ghislaine /BARTIAUX/
+2 GIVN Marie Christine Marguerite Gabrielle Ghislaine
+2 SURN BARTIAUX
+1 SEX F
+1 FAMC @F970017@
+2 STAT challenged
+1 ASSO @I970066@
+2 RELA Union rapportée
+2 SOUR @SBE21@
+1 SOUR @SBE16@
+1 SOUR @SBE21@
+0 @I970058@ INDI
+1 RESN privacy
+1 NAME Patricia /DUTERME/
+2 GIVN Patricia
+2 SURN DUTERME
+1 SEX F
+1 FAMS @F970018@
+1 SOUR @SBE17@
+0 @I970059@ INDI
+1 RESN privacy
+1 NAME Grégory /BARTIAUX/
+2 GIVN Grégory
+2 SURN BARTIAUX
+1 SEX M
+1 FAMC @F970018@
+2 STAT challenged
+1 SOUR @SBE17@
+0 @I970060@ INDI
+1 RESN privacy
+1 NAME Elodie /BARTIAUX/
+2 GIVN Elodie
+2 SURN BARTIAUX
+1 SEX F
+1 FAMC @F970018@
+2 STAT challenged
+1 SOUR @SBE17@
+0 @I970061@ INDI
+1 RESN privacy
+1 NAME Maxime /BARTIAUX/
+2 GIVN Maxime
+2 SURN BARTIAUX
+1 SEX M
+1 FAMC @F970018@
+2 STAT challenged
+1 SOUR @SBE17@
+0 @I970062@ INDI
+1 RESN privacy
+1 NAME Amaury /BARTIAUX/
+2 GIVN Amaury
+2 SURN BARTIAUX
+1 SEX M
+1 FAMC @F970018@
+2 STAT challenged
+1 SOUR @SBE17@
+0 @I970063@ INDI
+1 RESN privacy
+1 NAME Valérie Claudine Michèle Ghislaine /PIERARD/
+2 GIVN Valérie Claudine Michèle Ghislaine
+2 SURN PIERARD
+1 SEX F
+1 ASSO @I970054@
+2 RELA Union rapportée
+2 SOUR @SBE18@
+1 SOUR @SBE18@
+0 @I970064@ INDI
+1 RESN privacy
+1 NAME Alain Henri Pol Yves Ghislain /EVRARD/
+2 GIVN Alain Henri Pol Yves Ghislain
+2 SURN EVRARD
+1 SEX M
+1 ASSO @I970055@
+2 RELA Union rapportée
+2 SOUR @SBE19@
+1 SOUR @SBE19@
+0 @I970065@ INDI
+1 RESN privacy
+1 NAME Noël Joseph Alphonse /PONCELET/
+2 GIVN Noël Joseph Alphonse
+2 SURN PONCELET
+1 SEX M
+1 ASSO @I970056@
+2 RELA Union rapportée
+2 SOUR @SBE20@
+1 SOUR @SBE20@
+0 @I970066@ INDI
+1 RESN privacy
+1 NAME Alain Emile Ghislain /MAROT/
+2 GIVN Alain Emile Ghislain
+2 SURN MAROT
+1 SEX M
+1 ASSO @I970057@
+2 RELA Union rapportée
+2 SOUR @SBE21@
+1 SOUR @SBE21@
+0 @I970067@ INDI
+1 RESN privacy
+1 NAME Josette Fernande /DEVALLEE/
+2 GIVN Josette Fernande
+2 SURN DEVALLEE
+1 SEX F
+1 FAMS @F970023@
+1 SOUR @SBE22@
+0 @I970068@ INDI
+1 RESN privacy
+1 NAME Francis Albert Roland Ghislain /MARTEAU/
+2 GIVN Francis Albert Roland Ghislain
+2 SURN MARTEAU
+1 SEX M
+1 FAMC @F970023@
+2 STAT challenged
+1 ASSO @I970069@
+2 RELA Union rapportée
+2 SOUR @SBE23@
+1 SOUR @SBE22@
+1 SOUR @SBE23@
+0 @I970069@ INDI
+1 RESN privacy
+1 NAME Nadine Jacqueline Gilberte Marie Ghislaine /ARNOULD/
+2 GIVN Nadine Jacqueline Gilberte Marie Ghislaine
+2 SURN ARNOULD
+1 SEX F
+1 ASSO @I970068@
+2 RELA Union rapportée
+2 SOUR @SBE23@
+1 SOUR @SBE23@
+0 @I970070@ INDI
+1 RESN privacy
+1 NAME Adelin Joseph Emile Ghislain /LURKIN/
+2 GIVN Adelin Joseph Emile Ghislain
+2 SURN LURKIN
+1 SEX M
+1 FAMS @F970025@
+1 SOUR @SBE24@
+0 @I970071@ INDI
+1 RESN privacy
+1 NAME Laurent Jacques Ghislain /LURKIN/
+2 GIVN Laurent Jacques Ghislain
+2 SURN LURKIN
+1 SEX M
+1 FAMC @F970025@
+2 STAT challenged
+1 ASSO @I970072@
+2 RELA Union rapportée
+2 SOUR @SBE25@
+1 SOUR @SBE24@
+1 SOUR @SBE25@
+0 @I970072@ INDI
+1 RESN privacy
+1 NAME Catherine /LARDOT/
+2 GIVN Catherine
+2 SURN LARDOT
+1 SEX F
+1 ASSO @I970071@
+2 RELA Union rapportée
+2 SOUR @SBE25@
+1 SOUR @SBE25@
+0 @I970073@ INDI
+1 NAME Anne-Marie Josette Théodorine /HENIN/
+2 GIVN Anne-Marie Josette Théodorine
+2 SURN HENIN
+1 SEX F
+1 BIRT
+2 DATE 25 MAR 1944
+2 PLAC Winenne, Belgique
+2 SOUR @SBE26@
+2 SOUR @SBE42@
+1 DEAT
+2 DATE 24 JUN 2015
+2 PLAC Baronville, Belgique
+2 SOUR @SBE26@
+2 SOUR @SBE42@
+1 FAMC @F970044@
+2 STAT challenged
+1 FAMS @F970027@
+1 SOUR @SBE26@
+1 SOUR @SBE42@
+0 @I970074@ INDI
+1 RESN privacy
+1 NAME Sabine /DEFESCHE/
+2 GIVN Sabine
+2 SURN DEFESCHE
+1 SEX F
+1 FAMC @F970027@
+2 STAT challenged
+1 SOUR @SBE26@
+0 @I970075@ INDI
+1 RESN privacy
+1 NAME Benjamin /DEFESCHE/
+2 GIVN Benjamin
+2 SURN DEFESCHE
+1 SEX M
+1 FAMC @F970027@
+2 STAT challenged
+1 SOUR @SBE26@
+0 @I970076@ INDI
+1 RESN privacy
+1 NAME Marie Rose Augusta Henriette Ghislaine /DUBALLET/
+2 GIVN Marie Rose Augusta Henriette Ghislaine
+2 SURN DUBALLET
+1 SEX F
+1 ASSO @I970039@
+2 RELA Union rapportée
+2 SOUR @SBE27@
+1 SOUR @SBE27@
+0 @I970077@ INDI
+1 RESN privacy
+1 NAME Jean Claude Michel Sylvain Ghislain /PIERRET/
+2 GIVN Jean Claude Michel Sylvain Ghislain
+2 SURN PIERRET
+1 SEX M
+1 FAMS @F970029@
+1 SOUR @SBE28@
+0 @I970078@ INDI
+1 RESN privacy
+1 NAME Pablo Mare Sylvain Ghislain /PIERRET/
+2 GIVN Pablo Mare Sylvain Ghislain
+2 SURN PIERRET
+1 SEX M
+1 FAMC @F970029@
+2 STAT challenged
+1 SOUR @SBE28@
+0 @I970079@ INDI
+1 RESN privacy
+1 NAME Christian Victor Ghislain /FONTAINE/
+2 GIVN Christian Victor Ghislain
+2 SURN FONTAINE
+1 SEX M
+1 FAMS @F970030@
+1 SOUR @SBE28@
+0 @I970080@ INDI
+1 RESN privacy
+1 NAME Florimond /FONTAINE/
+2 GIVN Florimond
+2 SURN FONTAINE
+1 SEX M
+1 FAMC @F970030@
+2 STAT challenged
+1 SOUR @SBE28@
+0 @I970081@ INDI
+1 RESN privacy
+1 NAME Géraldine /FONTAINE/
+2 GIVN Géraldine
+2 SURN FONTAINE
+1 SEX F
+1 FAMC @F970030@
+2 STAT challenged
+1 SOUR @SBE28@
+0 @I970082@ INDI
+1 RESN privacy
+1 NAME Michel /WALRAVENS/
+2 GIVN Michel
+2 SURN WALRAVENS
+1 SEX M
+1 FAMS @F970031@
+1 SOUR @SBE29@
+0 @I970083@ INDI
+1 RESN privacy
+1 NAME Caroline /WALRAVENS/
+2 GIVN Caroline
+2 SURN WALRAVENS
+1 SEX F
+1 FAMC @F970031@
+2 STAT challenged
+1 FAMS @F970033@
+1 SOUR @SBE29@
+1 SOUR @SBE31@
+0 @I970084@ INDI
+1 RESN privacy
+1 NAME Axel /WALRAVENS/
+2 GIVN Axel
+2 SURN WALRAVENS
+1 SEX M
+1 FAMC @F970031@
+2 STAT challenged
+1 FAMS @F970034@
+1 SOUR @SBE29@
+1 SOUR @SBE32@
+0 @I970085@ INDI
+1 RESN privacy
+1 NAME Pierre Philippe /DEPRETZ/
+2 GIVN Pierre Philippe
+2 SURN DEPRETZ
+1 SEX M
+1 FAMS @F970032@
+1 SOUR @SBE30@
+0 @I970086@ INDI
+1 RESN privacy
+1 NAME Sébastien /DEPRETZ/
+2 GIVN Sébastien
+2 SURN DEPRETZ
+1 SEX M
+1 FAMC @F970032@
+2 STAT challenged
+1 FAMS @F970035@
+1 SOUR @SBE30@
+1 SOUR @SBE33@
+0 @I970087@ INDI
+1 RESN privacy
+1 NAME Frédéric /DEPRETZ/
+2 GIVN Frédéric
+2 SURN DEPRETZ
+1 SEX M
+1 FAMC @F970032@
+2 STAT challenged
+1 SOUR @SBE30@
+0 @I970088@ INDI
+1 RESN privacy
+1 NAME Bernard /MAJERUS/
+2 GIVN Bernard
+2 SURN MAJERUS
+1 SEX M
+1 FAMS @F970033@
+1 SOUR @SBE31@
+0 @I970089@ INDI
+1 RESN privacy
+1 NAME Appoline /MAJERUS/
+2 GIVN Appoline
+2 SURN MAJERUS
+1 SEX F
+1 FAMC @F970033@
+2 STAT challenged
+1 SOUR @SBE31@
+0 @I970090@ INDI
+1 RESN privacy
+1 NAME Juliette /MAJERUS/
+2 GIVN Juliette
+2 SURN MAJERUS
+1 SEX F
+1 FAMC @F970033@
+2 STAT challenged
+1 SOUR @SBE31@
+0 @I970091@ INDI
+1 RESN privacy
+1 NAME Coline /WALRAVENS/
+2 GIVN Coline
+2 SURN WALRAVENS
+1 SEX F
+1 FAMC @F970034@
+2 STAT challenged
+1 SOUR @SBE32@
+0 @I970092@ INDI
+1 RESN privacy
+1 NAME Elise /WALRAVENS/
+2 GIVN Elise
+2 SURN WALRAVENS
+1 SEX F
+1 FAMC @F970034@
+2 STAT challenged
+1 SOUR @SBE32@
+0 @I970093@ INDI
+1 RESN privacy
+1 NAME Bastien /DEPRETZ/
+2 GIVN Bastien
+2 SURN DEPRETZ
+1 SEX M
+1 FAMC @F970035@
+2 STAT challenged
+1 SOUR @SBE33@
+0 @I970094@ INDI
+1 RESN privacy
+1 NAME Léa /DEPRETZ/
+2 GIVN Léa
+2 SURN DEPRETZ
+1 SEX F
+1 FAMC @F970035@
+2 STAT challenged
+1 SOUR @SBE33@
+0 @I970095@ INDI
+1 RESN privacy
+1 NAME Nora /DEPRETZ/
+2 GIVN Nora
+2 SURN DEPRETZ
+1 SEX F
+1 FAMC @F970035@
+2 STAT challenged
+1 SOUR @SBE33@
+0 @I970096@ INDI
+1 NAME François Joseph /DEFECHE/
+2 GIVN François Joseph
+2 SURN DEFECHE
+1 SEX M
+1 BIRT
+2 DATE 21 MAR 1812
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE34@
+2 SOUR @SBE35@
+1 DEAT
+2 DATE 4 APR 1876
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE34@
+2 SOUR @SBE35@
+1 FAMC @F970037@
+2 STAT challenged
+1 FAMS @F970036@
+1 SOUR @SBE34@
+1 SOUR @SBE35@
+0 @I970097@ INDI
+1 NAME Marie Joseph /NICAISE/
+2 GIVN Marie Joseph
+2 SURN NICAISE
+1 SEX F
+1 BIRT
+2 DATE 3 SEP 1821
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE34@
+2 SOUR @SBE36@
+1 DEAT
+2 DATE 17 MAR 1889
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE34@
+2 SOUR @SBE36@
+1 FAMC @F970038@
+2 STAT challenged
+1 FAMS @F970036@
+1 SOUR @SBE34@
+1 SOUR @SBE36@
+0 @I970098@ INDI
+1 NAME Jacques Joseph /DEFECHE/
+2 GIVN Jacques Joseph
+2 SURN DEFECHE
+1 SEX M
+1 BIRT
+2 DATE 24 MAR 1773
+2 PLAC Hotton, Belgique
+2 SOUR @SBE35@
+1 DEAT
+2 DATE 10 MAY 1853
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE35@
+1 FAMS @F970037@
+1 SOUR @SBE35@
+0 @I970099@ INDI
+1 NAME Marie Victoire /GILLET/
+2 GIVN Marie Victoire
+2 SURN GILLET
+1 SEX F
+1 BIRT
+2 DATE 10 DEC 1784
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE35@
+1 DEAT
+2 DATE 25 MAR 1831
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE35@
+1 FAMS @F970037@
+1 SOUR @SBE35@
+0 @I970100@ INDI
+1 RESN privacy
+1 NAME Jean Pierre /NICAISE/
+2 GIVN Jean Pierre
+2 SURN NICAISE
+1 SEX M
+1 FAMS @F970038@
+1 SOUR @SBE36@
+0 @I970101@ INDI
+1 RESN privacy
+1 NAME Marie Thérèse /JALET/
+2 GIVN Marie Thérèse
+2 SURN JALET
+1 SEX F
+1 FAMS @F970038@
+1 SOUR @SBE36@
+0 @I970102@ INDI
+1 NAME Nicolas Irenée /BLIN/
+2 GIVN Nicolas Irenée
+2 SURN BLIN
+1 SEX M
+1 DEAT
+2 DATE 25 MAR 1881
+2 PLAC Revin (Ardennes, France)
+2 SOUR @SBE37@
+1 FAMS @F970039@
+1 SOUR @SBE37@
+0 @I970103@ INDI
+1 RESN privacy
+1 NAME Maria Anna /LALOUX/
+2 GIVN Maria Anna
+2 SURN LALOUX
+1 SEX F
+1 FAMS @F970039@
+1 SOUR @SBE37@
+0 @I970104@ INDI
+1 NAME Léon Eugène Isidore /DELISÉE/
+2 GIVN Léon Eugène Isidore
+2 SURN DELISÉE
+1 SEX M
+1 BIRT
+2 DATE ABT 1846
+2 PLAC Baronville, Belgique
+2 SOUR @SBE38@
+1 DEAT
+2 DATE 23 OCT 1931
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE38@
+1 FAMS @F970040@
+1 SOUR @SBE38@
+0 @I970105@ INDI
+1 RESN privacy
+1 NAME Léopoldine Marie /FOCANT/
+2 GIVN Léopoldine Marie
+2 SURN FOCANT
+1 SEX F
+1 FAMS @F970040@
+1 SOUR @SBE38@
+0 @I970106@ INDI
+1 NAME Désiré Joseph Louis /GODEFROID/
+2 GIVN Désiré Joseph Louis
+2 SURN GODEFROID
+1 SEX M
+1 BIRT
+2 DATE 24 JAN 1876
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE39@
+1 DEAT
+2 DATE 10 MAY 1942
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE39@
+1 FAMS @F970041@
+1 SOUR @SBE39@
+0 @I970107@ INDI
+1 NAME Marie Léonce /LEPERE/
+2 GIVN Marie Léonce
+2 SURN LEPERE
+1 SEX F
+1 BIRT
+2 DATE 27 JAN 1883
+2 PLAC Wideumont (Sainte-Marie-Chevigny), Belgique
+2 SOUR @SBE39@
+1 DEAT
+2 DATE 26 APR 1955
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE39@
+1 FAMS @F970041@
+1 SOUR @SBE39@
+0 @I970108@ INDI
+1 NAME Jules Joseph /LAFONTAINE/
+2 GIVN Jules Joseph
+2 SURN LAFONTAINE
+1 SEX M
+1 BIRT
+2 DATE 10 SEP 1868
+2 PLAC Wanlin, Belgique
+2 SOUR @SBE40@
+1 DEAT
+2 DATE 7 AUG 1932
+2 PLAC Wanlin, Belgique
+2 SOUR @SBE40@
+1 FAMS @F970042@
+1 SOUR @SBE40@
+0 @I970109@ INDI
+1 NAME Justine Françoise Aline /HERBIET/
+2 GIVN Justine Françoise Aline
+2 SURN HERBIET
+1 SEX F
+1 BIRT
+2 DATE 20 SEP 1878
+2 PLAC Wanlin, Belgique
+2 SOUR @SBE40@
+1 FAMS @F970042@
+1 SOUR @SBE40@
+0 @I970110@ INDI
+1 NAME Désiré Léopold Joseph /CORNET/
+2 GIVN Désiré Léopold Joseph
+2 SURN CORNET
+1 SEX M
+1 BIRT
+2 DATE 24 DEC 1888
+2 PLAC Vecpré (Hodister), Belgique
+2 SOUR @SBE41@
+1 DEAT
+2 DATE 13 JAN 1974
+2 PLAC Namur, Belgique
+2 SOUR @SBE41@
+1 FAMS @F970043@
+1 SOUR @SBE41@
+0 @I970111@ INDI
+1 NAME Corinne Marie Ghislaine /LARIELLE/
+2 GIVN Corinne Marie Ghislaine
+2 SURN LARIELLE
+1 SEX F
+1 BIRT
+2 DATE 27 NOV 1893
+2 PLAC Haversin, Belgique
+2 SOUR @SBE41@
+1 DEAT
+2 DATE 7 FEB 1974
+2 PLAC Namur, Belgique
+2 SOUR @SBE41@
+1 FAMS @F970043@
+1 SOUR @SBE41@
+0 @I970112@ INDI
+1 NAME Théodore Léon Odon Gilles /HENIN/
+2 GIVN Théodore Léon Odon Gilles
+2 SURN HENIN
+1 SEX M
+1 BIRT
+2 DATE 13 MAY 1903
+2 PLAC Waha, Belgique
+2 SOUR @SBE42@
+1 DEAT
+2 DATE 3 DEC 1947
+2 PLAC Fromelennes (Ardennes, France)
+2 SOUR @SBE42@
+1 FAMS @F970044@
+1 SOUR @SBE42@
+0 @I970113@ INDI
+1 NAME Marie Augustine Ghislaine /GODEFROID/
+2 GIVN Marie Augustine Ghislaine
+2 SURN GODEFROID
+1 SEX F
+1 BIRT
+2 DATE 1 DEC 1905
+2 PLAC Winenne, Belgique
+2 SOUR @SBE42@
+1 DEAT
+2 DATE 11 JAN 1988
+2 PLAC Winenne, Belgique
+2 SOUR @SBE42@
+1 FAMS @F970044@
+1 SOUR @SBE42@
+0 @I970114@ INDI
+1 NAME Joseph Emile /JOINE/
+2 GIVN Joseph Emile
+2 SURN JOINE
+1 SEX M
+1 BIRT
+2 DATE 11 JUL 1894
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE43@
+1 DEAT
+2 DATE 11 JAN 1977
+2 PLAC Rochefort, Belgique
+2 SOUR @SBE43@
+1 FAMS @F970045@
+1 SOUR @SBE43@
+0 @I970115@ INDI
+1 NAME Marie Mélanie /NOEL/
+2 GIVN Marie Mélanie
+2 SURN NOEL
+1 SEX F
+1 BIRT
+2 DATE ABT 1900
+2 PLAC Bertogne, Belgique
+2 SOUR @SBE43@
+1 DEAT
+2 DATE 27 FEB 1953
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE43@
+1 FAMS @F970045@
+1 SOUR @SBE43@
+0 @I970116@ INDI
+1 NAME Pierre Auguste /MEUNIER/
+2 GIVN Pierre Auguste
+2 SURN MEUNIER
+1 SEX M
+1 BIRT
+2 DATE 10 MAY 1900
+2 PLAC Habay-la-Vieille, Belgique
+2 SOUR @SBE44@
+1 DEAT
+2 DATE 2 SEP 1977
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE44@
+1 FAMS @F970046@
+1 SOUR @SBE44@
+0 @I970117@ INDI
+1 NAME Ida Joséphine /LABIOUSE/
+2 GIVN Ida Joséphine
+2 SURN LABIOUSE
+1 SEX F
+1 BIRT
+2 DATE 4 SEP 1903
+2 PLAC Saint-Hubert, Belgique
+2 SOUR @SBE44@
+1 DEAT
+2 DATE 9 JAN 1981
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE44@
+1 FAMS @F970046@
+1 SOUR @SBE44@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -19245,6 +20788,297 @@
 1 HUSB @I960029@
 1 CHIL @I960031@
 1 SOUR @SLY65@
+0 @F970001@ FAM
+1 HUSB @I970001@
+1 WIFE @I960019@
+1 CHIL @I970003@
+1 CHIL @I970004@
+1 CHIL @I970005@
+1 CHIL @I970006@
+1 MARR
+2 DATE 23 DEC 1873
+2 PLAC Sarreguemines
+2 SOUR @SBE1@
+2 SOUR @SMV27@
+1 SOUR @SBE1@
+1 SOUR @SMV27@
+0 @F970002@ FAM
+1 HUSB @I970003@
+1 WIFE @I970007@
+1 CHIL @I970008@
+1 CHIL @I970009@
+1 CHIL @I970010@
+1 CHIL @I970011@
+1 CHIL @I970012@
+1 CHIL @I970013@
+1 CHIL @I970014@
+1 CHIL @I970015@
+1 CHIL @I970016@
+1 CHIL @I970017@
+1 MARR
+2 DATE 11 FEB 1898
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE2@
+1 SOUR @SBE2@
+0 @F970003@ FAM
+1 HUSB @I970004@
+1 WIFE @I970018@
+1 CHIL @I970019@
+1 CHIL @I970020@
+1 CHIL @I970021@
+1 MARR
+2 DATE 29 NOV 1905
+2 PLAC Baronville, Belgique
+2 SOUR @SBE3@
+2 SOUR @SBEX2@
+1 SOUR @SBE3@
+1 SOUR @SBEX2@
+0 @F970005@ FAM
+1 HUSB @I970023@
+1 WIFE @I970010@
+1 CHIL @I970024@
+1 CHIL @I970025@
+1 CHIL @I970026@
+1 MARR
+2 DATE 12 DEC 1925
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE5@
+1 SOUR @SBE5@
+0 @F970006@ FAM
+1 HUSB @I970011@
+1 WIFE @I970027@
+1 CHIL @I970028@
+1 CHIL @I970029@
+1 MARR
+2 DATE 10 MAR 1933
+2 PLAC Winenne, Belgique
+2 SOUR @SBE6@
+1 SOUR @SBE6@
+0 @F970007@ FAM
+1 HUSB @I970030@
+1 WIFE @I970012@
+1 CHIL @I970031@
+1 MARR
+2 DATE 13 SEP 1930
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE7@
+1 SOUR @SBE7@
+0 @F970008@ FAM
+1 HUSB @I970014@
+1 WIFE @I970032@
+1 CHIL @I970033@
+1 CHIL @I970034@
+1 MARR
+2 DATE 13 MAR 1937
+2 PLAC Winenne, Belgique
+2 SOUR @SBE8@
+1 SOUR @SBE8@
+0 @F970010@ FAM
+1 HUSB @I970036@
+1 WIFE @I970017@
+1 MARR
+2 DATE 6 DEC 1943
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE10@
+1 SOUR @SBE10@
+0 @F970011@ FAM
+1 HUSB @I970037@
+1 WIFE @I970017@
+1 CHIL @I970038@
+1 CHIL @I970039@
+1 CHIL @I970040@
+1 CHIL @I970041@
+1 CHIL @I970042@
+1 SOUR @SBE10@
+0 @F970012@ FAM
+1 HUSB @I970019@
+1 WIFE @I970043@
+1 MARR
+2 DATE 8 AUG 1934
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE11@
+1 SOUR @SBE11@
+0 @F970013@ FAM
+1 HUSB @I970044@
+1 WIFE @I970020@
+1 MARR
+2 DATE 9 SEP 1939
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE12@
+1 SOUR @SBE12@
+0 @F970014@ FAM
+1 HUSB @I970021@
+1 WIFE @I970045@
+1 CHIL @I970046@
+1 CHIL @I970047@
+1 SOUR @SBE13@
+0 @F970015@ FAM
+1 HUSB @I970048@
+1 WIFE @I970049@
+1 CHIL @I970027@
+1 CHIL @I970032@
+1 MARR
+2 DATE 1 JUL 1901
+2 PLAC Winenne, Belgique
+2 SOUR @SBE14@
+1 SOUR @SBE14@
+0 @F970016@ FAM
+1 HUSB @I970028@
+1 WIFE @I970050@
+1 CHIL @I970051@
+1 SOUR @SBE15@
+0 @F970017@ FAM
+1 HUSB @I970052@
+1 WIFE @I970029@
+1 CHIL @I970053@
+1 CHIL @I970054@
+1 CHIL @I970055@
+1 CHIL @I970056@
+1 CHIL @I970057@
+1 SOUR @SBE16@
+0 @F970018@ FAM
+1 HUSB @I970053@
+1 WIFE @I970058@
+1 CHIL @I970059@
+1 CHIL @I970060@
+1 CHIL @I970061@
+1 CHIL @I970062@
+1 SOUR @SBE17@
+0 @F970023@ FAM
+1 HUSB @I970031@
+1 WIFE @I970067@
+1 CHIL @I970068@
+1 SOUR @SBE22@
+0 @F970025@ FAM
+1 HUSB @I970070@
+1 WIFE @I970033@
+1 CHIL @I970071@
+1 SOUR @SBE24@
+0 @F970027@ FAM
+1 HUSB @I970034@
+1 WIFE @I970073@
+1 CHIL @I970074@
+1 CHIL @I970075@
+1 SOUR @SBE26@
+0 @F970029@ FAM
+1 HUSB @I970077@
+1 WIFE @I970040@
+1 CHIL @I970078@
+1 SOUR @SBE28@
+0 @F970030@ FAM
+1 HUSB @I970079@
+1 WIFE @I970040@
+1 CHIL @I970080@
+1 CHIL @I970081@
+1 SOUR @SBE28@
+0 @F970031@ FAM
+1 HUSB @I970082@
+1 WIFE @I970046@
+1 CHIL @I970083@
+1 CHIL @I970084@
+1 SOUR @SBE29@
+0 @F970032@ FAM
+1 HUSB @I970085@
+1 WIFE @I970047@
+1 CHIL @I970086@
+1 CHIL @I970087@
+1 SOUR @SBE30@
+0 @F970033@ FAM
+1 HUSB @I970088@
+1 WIFE @I970083@
+1 CHIL @I970089@
+1 CHIL @I970090@
+1 SOUR @SBE31@
+0 @F970034@ FAM
+1 HUSB @I970084@
+1 CHIL @I970091@
+1 CHIL @I970092@
+1 SOUR @SBE32@
+0 @F970035@ FAM
+1 HUSB @I970086@
+1 CHIL @I970093@
+1 CHIL @I970094@
+1 CHIL @I970095@
+1 SOUR @SBE33@
+0 @F970036@ FAM
+1 HUSB @I970096@
+1 WIFE @I970097@
+1 CHIL @I970001@
+1 MARR
+2 DATE 5 JAN 1847
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE34@
+1 SOUR @SBE34@
+0 @F970037@ FAM
+1 HUSB @I970098@
+1 WIFE @I970099@
+1 CHIL @I970096@
+1 MARR
+2 DATE 21 NOV 1810
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE35@
+1 SOUR @SBE35@
+0 @F970038@ FAM
+1 HUSB @I970100@
+1 WIFE @I970101@
+1 CHIL @I970097@
+1 SOUR @SBE36@
+0 @F970039@ FAM
+1 HUSB @I970102@
+1 WIFE @I970103@
+1 CHIL @I970007@
+1 SOUR @SBE37@
+0 @F970040@ FAM
+1 HUSB @I970104@
+1 WIFE @I970105@
+1 CHIL @I970018@
+1 SOUR @SBE38@
+0 @F970041@ FAM
+1 HUSB @I970106@
+1 WIFE @I970107@
+1 CHIL @I970043@
+1 SOUR @SBE39@
+0 @F970042@ FAM
+1 HUSB @I970108@
+1 WIFE @I970109@
+1 CHIL @I970044@
+1 MARR
+2 DATE 30 NOV 1907
+2 PLAC Wanlin, Belgique
+2 SOUR @SBE40@
+1 SOUR @SBE40@
+0 @F970043@ FAM
+1 HUSB @I970110@
+1 WIFE @I970111@
+1 CHIL @I970045@
+1 MARR
+2 DATE 20 APR 1921
+2 PLAC Haversin, Belgique
+2 SOUR @SBE41@
+1 SOUR @SBE41@
+0 @F970044@ FAM
+1 HUSB @I970112@
+1 WIFE @I970113@
+1 CHIL @I970073@
+1 MARR
+2 DATE 8 OCT 1927
+2 PLAC Winenne, Belgique
+2 SOUR @SBE42@
+1 SOUR @SBE42@
+0 @F970045@ FAM
+1 HUSB @I970114@
+1 WIFE @I970115@
+1 CHIL @I970037@
+1 MARR
+2 DATE 22 SEP 1917
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE43@
+1 SOUR @SBE43@
+0 @F970046@ FAM
+1 HUSB @I970116@
+1 WIFE @I970117@
+1 CHIL @I970050@
+1 SOUR @SBE44@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -27152,4 +28986,145 @@
 0 @SEG10@ SOUR
 1 TITL Insee • Fichier des décès de 2003, Anne Leydinger n° 316
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190755/deces-2003.txt
+0 @SBE1@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Henri Jean Joseph DEFESCHE et Elisabeth LEIDINGER
+1 NOTE http://www.deulin.be/gen/dat1281.htm#0
+0 @SBE2@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Ernest Léon Henri DEFESCHE et Laure Justine BLIN
+1 NOTE http://www.deulin.be/gen/dat1281.htm#1
+0 @SBE3@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Victor Joseph DEFESCHE et Irma Elise Joseph DELISÉE
+1 NOTE http://www.deulin.be/gen/dat1282.htm#22
+0 @SBE4@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Joseph DEFESCHE et Renée Marie MATZ
+1 NOTE http://www.deulin.be/gen/dat1281.htm#22
+0 @SBE5@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Albert Louis Gilles DENEFFE et Hélène DEFESCHE
+1 NOTE http://www.deulin.be/gen/dat1281.htm#2
+0 @SBE6@ SOUR
+1 TITL Généalogie Demoulin et Mormont • René DEFESCHE et Marie NAVIAUX
+1 NOTE http://www.deulin.be/gen/dat1281.htm#3
+0 @SBE7@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Joseph Auguste MARTEAU et Justine DEFESCHE
+1 NOTE http://www.deulin.be/gen/dat1281.htm#6
+0 @SBE8@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Marius DEFESCHE et Flore NAVIAUX
+1 NOTE http://www.deulin.be/gen/dat1281.htm#8
+0 @SBE9@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Albert DEFESCHE et Georgette Caroline HENRIOUL
+1 NOTE http://www.deulin.be/gen/dat1282.htm#15
+0 @SBE10@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Maria Alberte DEFESCHE et Joseph Jules Fernand JASPARD et Gérard Victor Raymond JOINE
+1 NOTE http://www.deulin.be/gen/dat83.htm#6
+0 @SBE11@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Paul André Jean Ghislain DEFESCHE et Madeleine Marie Ghislaine GODEFROID
+1 NOTE http://www.deulin.be/gen/dat1282.htm#24
+0 @SBE12@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Paul Joseph Ghislain LAFONTAINE et Andrée Emilie Vitaline Gislaine DEFESCHE
+1 NOTE http://www.deulin.be/gen/dat1283.htm#1
+0 @SBE13@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Jean Charles Léon Ghislain DEFESCHE et Marie-Françoise Joseph Ghislaine CORNET
+1 NOTE http://www.deulin.be/gen/dat616.htm#23
+0 @SBE14@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Adelin Isidore NAVIAUX et Palmyre Françoise PHILIPPE
+1 NOTE http://www.deulin.be/gen/dat1281.htm#4
+0 @SBE15@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Marius Adelin DEFESCHE et Marie Alphonsine Ghislaine MEUNIER
+1 NOTE http://www.deulin.be/gen/dat1281.htm#5
+0 @SBE16@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Emile Hubert Joseph BARTIAUX et Micheline DEFESCHE
+1 NOTE http://www.deulin.be/gen/dat552.htm#1
+0 @SBE17@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Bernard BARTIAUX et Patricia DUTERME
+1 NOTE http://www.deulin.be/gen/dat552.htm#2
+0 @SBE18@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Bruno Bernard Claude Ghislain BARTIAUX et Valérie Claudine Michèle Ghislaine PIERARD
+1 NOTE http://www.deulin.be/gen/dat552.htm#3
+0 @SBE19@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Alain Henri Pol Yves Ghislain EVRARD et Béatrice Sylviane Marie Ghislaine BARTIAUX
+1 NOTE http://www.deulin.be/gen/dat552.htm#4
+0 @SBE20@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Noël Joseph Alphonse PONCELET et Annie Joséphine Renée Ghislaine BARTIAUX
+1 NOTE http://www.deulin.be/gen/dat552.htm#5
+0 @SBE21@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Alain Emile Ghislain MAROT et Marie Christine Marguerite Gabrielle Ghislaine BARTIAUX
+1 NOTE http://www.deulin.be/gen/dat552.htm#6
+0 @SBE22@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Auguste Louis Joseph Ghislain MARTEAU et Josette Fernande DEVALLEE
+1 NOTE http://www.deulin.be/gen/dat1282.htm#6
+0 @SBE23@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Francis Albert Roland Ghislain MARTEAU et Nadine Jacqueline Gilberte Marie Ghislaine ARNOULD
+1 NOTE http://www.deulin.be/gen/dat1282.htm#7
+0 @SBE24@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Adelin Joseph Emile Ghislain LURKIN et Nicole Eugénie Joséphine Ghislaine DEFESCHE
+1 NOTE http://www.deulin.be/gen/dat1282.htm#9
+0 @SBE25@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Laurent Jacques Ghislain LURKIN et Catherine LARDOT
+1 NOTE http://www.deulin.be/gen/dat1282.htm#11
+0 @SBE26@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Jacquit René Germain Ghislain DEFESCHE et Anne-Marie Josette Théodorine HENIN
+1 NOTE http://www.deulin.be/gen/dat1282.htm#13
+0 @SBE27@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Joseph Eugène Ghislain JOINE et Marie Rose Augusta Henriette Ghislaine DUBALLET
+1 NOTE http://www.deulin.be/gen/dat1282.htm#18
+0 @SBE28@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Bernadette Marcelle Alberte Ghislaine JOINE et Jean Claude Michel Sylvain Ghislain PIERRET et Christian Victor Ghislain FONTAINE
+1 NOTE http://www.deulin.be/gen/dat83.htm#7
+0 @SBE29@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Michel WALRAVENS et Jacqueline Marie Corinne Joseph Ghislaine DEFESCHE
+1 NOTE http://www.deulin.be/gen/dat1283.htm#3
+0 @SBE30@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Pierre Philippe DEPRETZ et Marie Françoise Andrée Irma Ghislaine DEFESCHE
+1 NOTE http://www.deulin.be/gen/dat1283.htm#4
+0 @SBE31@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Bernard MAJERUS et Caroline WALRAVENS
+1 NOTE http://www.deulin.be/gen/dat1283.htm#12
+0 @SBE32@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Axel WALRAVENS
+1 NOTE http://www.deulin.be/gen/dat1283.htm#13
+0 @SBE33@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Sébastien DEPRETZ
+1 NOTE http://www.deulin.be/gen/dat1283.htm#14
+0 @SBE34@ SOUR
+1 TITL Généalogie Demoulin et Mormont • François Joseph DEFECHE et Marie Joseph NICAISE
+1 NOTE http://www.deulin.be/gen/dat1280.htm#23
+0 @SBE35@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Jacques Joseph DEFECHE et Marie Victoire GILLET
+1 NOTE http://www.deulin.be/gen/dat1280.htm#22
+0 @SBE36@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Jean Pierre NICAISE et Marie Thérèse JALET
+1 NOTE http://www.deulin.be/gen/dat1281.htm#10
+0 @SBE37@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Nicolas Irenée BLIN et Maria Anna LALOUX
+1 NOTE http://www.deulin.be/gen/dat1281.htm#21
+0 @SBE38@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Léon Eugène Isidore DELISÉE et Léopoldine Marie FOCANT
+1 NOTE http://www.deulin.be/gen/dat1282.htm#23
+0 @SBE39@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Désiré Joseph Louis GODEFROID et Marie Léonce LEPERE
+1 NOTE http://www.deulin.be/gen/dat1283.htm#0
+0 @SBE40@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Jules Joseph LAFONTAINE et Justine Françoise Aline HERBIET
+1 NOTE http://www.deulin.be/gen/dat1283.htm#2
+0 @SBE41@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Désiré Léopold Joseph CORNET et Corinne Marie Ghislaine LARIELLE
+1 NOTE http://www.deulin.be/gen/dat305.htm#3
+0 @SBE42@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Théodore Léon Odon Gilles HENIN et Marie Augustine Ghislaine GODEFROID
+1 NOTE http://www.deulin.be/gen/dat1282.htm#14
+0 @SBE43@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Joseph Emile JOINE et Marie Mélanie NOEL
+1 NOTE http://www.deulin.be/gen/dat1282.htm#17
+0 @SBE44@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Pierre Auguste MEUNIER et Ida Joséphine LABIOUSE
+1 NOTE http://www.deulin.be/gen/dat1281.htm#24
+0 @SBEX1@ SOUR
+1 TITL Insee via Acte-Décès • Jules Defesche à Vouziers, 17 août 2002, n° 107
+1 NOTE https://www.acte-deces.fr/acte-de-deces-vouziers-2002
+0 @SBEX2@ SOUR
+1 TITL Wallonia • Baronville, table des mariages, Victor Joseph Defesche et Irma Élise Joseph Delisée, 1905
+1 NOTE https://www.wallonia-asbl.be/actes/tab_mari.php/Baronville%2B%5BNamur%5D/DELIS%C3%89E
+0 @SBEX3@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Pierre Leidinger et Marguerite Gaudron, parents d’Élisabeth à Falck
+1 NOTE http://www.deulin.be/gen/dat1281.htm#20
 0 TRLR

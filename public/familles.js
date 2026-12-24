@@ -47,6 +47,12 @@ for(const n of pending){
  }
 }
 const kinSections={
+ elisabethfalck:[960019,960018,960020],defesche:[960019,970001,970003,970004,970005,970006],
+ defeche:[970096,970097,970098,970099,970100,970101],
+ blin:[970003,970007,970008,970009,970010,970011,970012,970013,970014,970015,970016,970017],
+ baronville:[970004,970018,970019,970020,970021,970043,970044],winenne:[970011,970027,970014,970032,970048,970049,970028,970034],
+ vouziers:[970008,970013,970022],bartiaux:[970029,970052,970053,970054,970055,970056,970057,970058],
+ walravens:[970021,970045,970046,970047,970083,970084,970086,970087],joine:[970017,970036,970037,970038,970039,970040,970041,970042],
  margueritekling:[960039],
  houlle:[960001,960027],brambauer:[960004,960028,960029],guenviller:[960029,960030,960031,960032,960033,960034,960035],
  rene:[960038,960029],
@@ -130,7 +136,7 @@ function relativePage(id){
  const t=familyTrail.get(id),anchor=P[t.anchor],families=households.get(id)||[];
  const refs=[...new Set([...p.sources,...families.flatMap(f=>f.sources)])];
  const marriages=families.filter(f=>f.adults.includes(id)&&f.wedding).map(f=>fact('rings','Mariage',f.wedding));
- const story=Object.keys(kinSections).find(k=>kinSections[k].includes(id));
+ const story=Object.keys(kinSections).find(k=>kinSections[k].includes(id))||(id>=970001&&id<=970117?'defesche':'');
  const [key,i]=story?passagesDirects[story]:[];
  const context=story?dossierLink(key,dossiers[key].sections[i][0],i):'';
  const clue=kinWarning(t);
@@ -143,6 +149,7 @@ function relativePage(id){
    ${p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):''}
    ${p.occupation?fact('tool','Activité',p.occupation):''}
   </div>
+  ${id>=970001&&id<=970117?'<p class="sm mt">Famille de Beauraing · Parentés proposées dans la généalogie Demoulin et Mormont.</p>':''}
   ${p.note?`<p class="mt">${e(p.note)}</p>`:''}
   ${id>=950001&&id<=950028?iconography('moyeuvre',p.sources):''}
   ${id===960013?iconography('fratries',p.sources):''}
