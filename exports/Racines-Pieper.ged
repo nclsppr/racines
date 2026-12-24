@@ -359,11 +359,16 @@
 1 FAMS @F3@
 1 NOTE La copie intégrale du décès de Lucien confirme les prénoms de Liliane et l’orthographe Crouvoisier. Trois arbres lui donnent les mêmes parents. Les actes de Joseph et d’Élisabeth confirment leur union. Il manque encore un act
 2 CONC e qui les nomme comme parents de Liliane. Nicolas se souvient de Sylvain, un frère cadet. Cette piste reste distincte des neuf noms proposés par les arbres. Une Liliane âgée de cinq ans figure sur la liste du train n° 55 en 1940 ave
-2 CONC c un groupe de sept Crouvoisier de Dieuze. Il faut vérifier son identité avant de la confondre avec l’épouse de Lucien.
-1 SOUR @SCF61@
-1 SOUR @SCF60@
+2 CONC c un groupe de sept Crouvoisier de Dieuze. L’acte de décès de Lucien donne à son épouse les prénoms Liliane Marguerite. La jeune voyageuse pourrait être Liliane Marie Adrienne, inscrite à Metz en mars 1935. Les deux identités r
+2 CONC estent distinctes.
+1 SOUR @SCF69@
+1 SOUR @SCF70@
+1 SOUR @SCF2@
 1 SOUR @SCF62@
 1 SOUR @SCF29@
+1 SOUR @SL9@
+1 SOUR @SCF61@
+1 SOUR @SCF60@
 1 SOUR @SCF34@
 1 SOUR @SCF33@
 1 SOUR @SCF4@
@@ -375,9 +380,7 @@
 1 SOUR @SCJ1@
 1 SOUR @SCH1@
 1 SOUR @SCF1@
-1 SOUR @SCF2@
 1 SOUR @SCF3@
-1 SOUR @SL9@
 1 SOUR @SL1@
 1 SOUR @SL3@
 1 SOUR @SL4@
@@ -17497,6 +17500,18 @@
 2 RELA Même convoi possible
 2 SOUR @SCF29@
 2 SOUR @SCF4@
+1 ASSO @I960132@
+2 RELA Même convoi possible
+2 SOUR @SCF69@
+2 SOUR @SCF29@
+1 ASSO @I960133@
+2 RELA Même convoi possible
+2 SOUR @SCF69@
+2 SOUR @SCF29@
+1 ASSO @I960134@
+2 RELA Même convoi possible
+2 SOUR @SCF2@
+2 SOUR @SCF29@
 1 FAMS @F960025@
 1 NOTE Eugen Hubert à Juvelize, n° 7. Le prénom Hubert est placé en premier dans l’arbre. L’âge correspond au sous-officier du train n° 55. Son décès porte le n° 465.
 1 SOUR @SCF61@
@@ -17551,18 +17566,22 @@
 1 BIRT
 2 DATE 10 NOV 1931
 2 PLAC Metz
+2 SOUR @SCF70@
 2 SOUR @SCF4@
 2 SOUR @SCF29@
 1 DEAT
 2 DATE 10 OCT 2010
 2 PLAC Dauendorf, Bas-Rhin, France
+2 SOUR @SCF70@
 2 SOUR @SCF4@
 2 SOUR @SCF29@
 1 ASSO @I960040@
 2 RELA Même convoi possible
 2 SOUR @SCF29@
 2 SOUR @SCF4@
-1 NOTE Le fichier des décès écrit Zusane. Elle a neuf ans et onze jours au passage du train n° 55, comme pourrait l’avoir l’Odette du groupe de Dieuze. Le décès porte le n° 29.
+1 NOTE La table de Metz au 12 novembre donne Suzanne. Le fichier des décès écrit Zusane et situe la naissance le 10. Elle a neuf ans et onze jours au passage du train n° 55, comme pourrait l’avoir l’Odette du groupe de Dieuze. Le décè
+2 CONC s porte le n° 29.
+1 SOUR @SCF70@
 1 SOUR @SCF4@
 1 SOUR @SCF29@
 0 @I960043@ INDI
@@ -18702,6 +18721,46 @@
 1 SOUR @SCF29@
 1 SOUR @SCF60@
 1 SOUR @SCF61@
+0 @I960132@ INDI
+1 RESN privacy
+1 NAME André Gérard Hubert Charles /CROUVOISIER/
+2 GIVN André Gérard Hubert Charles
+2 SURN CROUVOISIER
+1 SEX M
+1 ASSO @I960040@
+2 RELA Même convoi possible
+2 SOUR @SCF69@
+2 SOUR @SCF29@
+1 NOTE La table de Metz mentionne le 14 août 1933, n° 1550. L’âge correspond au garçon de sept ans inscrit dans le train n° 55. La parenté reste à établir.
+1 SOUR @SCF69@
+1 SOUR @SCF29@
+0 @I960133@ INDI
+1 RESN privacy
+1 NAME Liliane Marie Adrienne /CROUVOISIER/
+2 GIVN Liliane Marie Adrienne
+2 SURN CROUVOISIER
+1 SEX F
+1 ASSO @I960040@
+2 RELA Même convoi possible
+2 SOUR @SCF69@
+2 SOUR @SCF29@
+1 NOTE La table de Metz donne le 23 mars 1935, n° 582. Elle serait âgée de cinq ans le 21 novembre 1940. Les prénoms la distinguent de Liliane Marguerite, épouse de Lucien Leydinger.
+1 SOUR @SCF69@
+1 SOUR @SCF29@
+1 SOUR @SL9@
+0 @I960134@ INDI
+1 RESN privacy
+1 NAME Bernadette Marie-Thérèse /CROUVOISIER/
+2 GIVN Bernadette Marie-Thérèse
+2 SURN CROUVOISIER
+1 SEX F
+1 ASSO @I960040@
+2 RELA Même convoi possible
+2 SOUR @SCF2@
+2 SOUR @SCF29@
+1 NOTE Inscription du 6 octobre 1939 à Dieuze. Le prénom, la commune et l’âge concordent avec la plus jeune des sept personnes citées ensemble dans le train n° 55.
+1 SOUR @SCF2@
+1 SOUR @SCF29@
 0 @I970001@ INDI
 1 NAME Henri Jean Joseph /DEFESCHE/
 2 GIVN Henri Jean Joseph
@@ -31210,4 +31269,10 @@
 0 @SCF68@ SOUR
 1 TITL Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, mariages, Kopp et Kubler, vue 7
 1 NOTE https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_007
+0 @SCF69@ SOUR
+1 TITL AD Moselle • Metz, table des naissances de 1933 à 1942, André et Liliane Crouvoisier, 9 NUM /8E467/25, vue 113 à gauche
+1 NOTE https://www.archives57.com/ark:/23948/1205508.1899063/img:FRAD057_8E467_25_0113
+0 @SCF70@ SOUR
+1 TITL AD Moselle • Metz, table des naissances de 1923 à 1932, Odette Marie Suzanne Crouvoisier, 9 NUM /8E467/23, vue 85 à gauche
+1 NOTE https://www.archives57.com/ark:/23948/1206418.1899061/img:FRAD057_8E467_23_0085
 0 TRLR

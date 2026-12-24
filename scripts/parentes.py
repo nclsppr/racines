@@ -89,7 +89,7 @@ PB='Petersbach (Bas-Rhin)'
 people.extend([
  (960040,14,True,'Eugène Hubert','CROUVOISIER','M',('14 JUN 1905','Juvelize'),('15 AUG 1976',H),'','CF61 CF60 CJ9 CF4 CF29 CF30 CF31 CF32','Eugen Hubert à Juvelize, n° 7. Le prénom Hubert est placé en premier dans l’arbre. L’âge correspond au sous-officier du train n° 55. Son décès porte le n° 465.'),
  (960041,960014,False,'Anne Cécile','BERINGER','F',('20 JAN 1906',R),('27 SEP 1996',H),'','CF60 CF61 CF34 CF35 CF32 CF29 CF33','Anna Cäcilia naît à vingt heures. Le lendemain, son père signe la déclaration n° 5. Le mariage n’est pas noté en marge. La table de Riedseltz lui donne le même numéro et la même date qu’à Eugène Hubert Crouvoisier. À Haguenau, son décès porte le n° 606.'),
- (960042,None,False,'Odette Marie Zusane','CROUVOISIER','F',('10 NOV 1931','Metz'),('10 OCT 2010','Dauendorf (Bas-Rhin)'),'','CF4 CF29','Le fichier des décès écrit Zusane. Elle a neuf ans et onze jours au passage du train n° 55, comme pourrait l’avoir l’Odette du groupe de Dieuze. Le décès porte le n° 29.'),
+ (960042,None,False,'Odette Marie Zusane','CROUVOISIER','F',('10 NOV 1931','Metz'),('10 OCT 2010','Dauendorf (Bas-Rhin)'),'','CF70 CF4 CF29','La table de Metz au 12 novembre donne Suzanne. Le fichier des décès écrit Zusane et situe la naissance le 10. Elle a neuf ans et onze jours au passage du train n° 55, comme pourrait l’avoir l’Odette du groupe de Dieuze. Le décès porte le n° 29.'),
  (960043,960015,False,'Aloïs','BERINGER','M',('15 MAY 1869',R),('26 APR 1944',R),'Cultivateur','CF38 CF34 CF37 CF41 CF44 CF45','Né à une heure du matin, déclaré à seize heures par Pierre, lui-même témoin de la naissance précédente. Aloys est dit Ackerer dans la naissance de sa fille en 1906. Le décès est donné par Eva Heimgärtner.'),
  (960044,960018,False,'Thérèse','JUD','F',('7 MAR 1873',R),('6 APR 1953',R),'','CF34 CF37 CF39 CF42 CF44 CF45','Theresia dans son acte de naissance n° 9, Therese dans celui de sa fille Anne. Née à dix heures, déclarée à dix-huit heures. La date de décès vient de la généalogie Heimgärtner.'),
  (960045,None,False,'Pierre','BERINGER','M',('18 DEC 1818',R),None,'Cultivateur','CF38 CF37 CF44','Déjà décédé au mariage de son fils en novembre 1893. À 50 ans, il signe l’acte de naissance de son fils Aloïs et celui du petit Michel Hummel. Sa date de naissance exacte vient du relevé familial.'),
@@ -180,6 +180,12 @@ people.extend([
  (960089,None,False,'Monique Marie Thérèse','CROUVOISIER','F',None,None,'','CF62 CF29 CF60 CF61','La table de Riedseltz renvoie à l’acte n° 4 du 28 mars 1930. La fillette prénommée Monique dans le train n° 55 avait dix ans. Son identité et ses liens avec les six autres voyageurs restent à établir.')
 ])
 unions.append((960025,960040,960041,'4 MAY 1929',R,'CF60 CF61'))
+people.extend([
+ (960132,None,False,'André Gérard Hubert Charles','CROUVOISIER','M',None,None,'','CF69 CF29','La table de Metz mentionne le 14 août 1933, n° 1550. L’âge correspond au garçon de sept ans inscrit dans le train n° 55. La parenté reste à établir.'),
+ (960133,None,False,'Liliane Marie Adrienne','CROUVOISIER','F',None,None,'','CF69 CF29 L9','La table de Metz donne le 23 mars 1935, n° 582. Elle serait âgée de cinq ans le 21 novembre 1940. Les prénoms la distinguent de Liliane Marguerite, épouse de Lucien Leydinger.'),
+ (960134,None,False,'Bernadette Marie-Thérèse','CROUVOISIER','F',None,None,'','CF2 CF29','Inscription du 6 octobre 1939 à Dieuze. Le prénom, la commune et l’âge concordent avec la plus jeune des sept personnes citées ensemble dans le train n° 55.')
+])
+relations.extend((960040,i,'Même convoi possible','Même convoi possible',refs) for i,refs in [(960132,'CF69 CF29'),(960133,'CF69 CF29'),(960134,'CF2 CF29')])
 people.extend(beauraing.people)
 unions.extend(beauraing.unions)
 relations.extend(beauraing.relations)

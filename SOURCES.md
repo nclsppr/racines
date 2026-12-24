@@ -1289,6 +1289,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CF66 | [Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, naissances, lettre C, vue 2](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_002) | 0 |
 | CF67 | [Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, mariages, Beringer en 1934 et 1942, vue 5](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_005) | 0 |
 | CF68 | [Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, mariages, Kopp et Kubler, vue 7](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_007) | 0 |
+| CF69 | [AD Moselle • Metz, table des naissances de 1933 à 1942, André et Liliane Crouvoisier, 9 NUM /8E467/25, vue 113 à gauche](https://www.archives57.com/ark:/23948/1205508.1899063/img:FRAD057_8E467_25_0113) | 1 |
+| CF70 | [AD Moselle • Metz, table des naissances de 1923 à 1932, Odette Marie Suzanne Crouvoisier, 9 NUM /8E467/23, vue 85 à gauche](https://www.archives57.com/ark:/23948/1206418.1899061/img:FRAD057_8E467_23_0085) | 1 |
 
 ## Pistes annexes
 

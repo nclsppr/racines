@@ -75,6 +75,11 @@ assert(!disputed.has(960019));
 assert.deepEqual([...routeToKin(960047)].map(x=>x.id),[960040,960041,960043,960046,960047]);
 assert.equal(dossiers.liliane.sections[passagesDirects.convoi[1]][0],'Sept Crouvoisier dans le train n° 55');
 assert(dossiers.originesbreyer.sections[passagesDirects.messidor[1]][1].includes('18 juillet 1798'));
+for(const i of [960089,960042,960132,960133,960134]){
+ assert(kinship.get(i).get(960040).possible);
+ assert(!kinship.get(i).has(960041));
+}
+assert.notEqual(relatives[960133].given,P[7].given);
 assert(!disputed.has(960043) && !disputed.has(960044));
 for(const n of [960040,960041,960042,960043,960044,960049,960050,960051,960052,960053,960054,960055]){
  assert(familyTrail.get(n).localDoubt);
