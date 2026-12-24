@@ -18,6 +18,7 @@ src = data['sources']
 # Marriage of the parents is recorded in the child's record in the local database.
 marriage_refs = {
     1:['J1'], 2:['BR3','B'], 3:['L9'], 4:['D'], 6:['LY1','LY2'],
+    5:['BR4','BR5'], 11:['BR14','BR15'], 22:['KP4','KP5'], 45:['KP6','KP7'], 91:['KP8','KP9'],
     7:['CJ1','CH1','L8','H8','CH8'], 8:['P1'], 9:['MD2'], 14:['CJ2','CJ3'],
     15:['CH9','CH10','H1'], 16:['P2'], 18:['M7'], 19:['M9'], 30:['CH19','H6'], 31:['CH12','H3'],
     33:['P2'], 36:['M11'], 37:['M13'], 38:['M15'], 39:['MD15','MD16'],
@@ -31,6 +32,9 @@ birth_refs = {1:['A'], 2:['A','G'], 3:['A'], 4:['PP1','H','B'], 5:['BR2','BR8','
               30:['CH9'], 31:['CH11'], 60:['CH19'], 61:['CH19'], 62:['CH12'], 63:['CH13','CH12'], 126:['CH14'], 127:['CH15']}
 death_refs = {2:['G','F'], 4:['H'], 5:['BR8','I'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
               9:['MD3','PP6','PP7'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
+
+birth_refs.update({10:['GNF','BR11'],11:['BR12'],22:['BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
+death_refs.update({10:['MH8'],11:['BR12'],22:['KP2'],44:['KP4'],45:['KP5'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 
 month = dict(zip("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
                  "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()))
@@ -258,6 +262,17 @@ for n in sorted(ppl):
         raw('2 PLAC Merlebach')
         cite(['R1','R2','R4'],2)
     if n==8:occupation('Plombier',['D'])
+    if n==13:
+        raw('1 EVEN')
+        raw('2 TYPE Médaille de bronze de la Famille française')
+        raw('2 DATE 28 JUL 1938')
+        text_line(2,'NOTE','Décret du 28 juillet publié au Journal officiel du 10 août 1938, page 9512. Six enfants à Merlebach.')
+        cite(['JO3','JO4','JO5','JO6','JO7','JO8'],2)
+    if n==22:occupation('Mineur',['BR14'],'12 APR 1894','Merlebach')
+    if n==44:occupation('Terrassier puis colporteur',['KP4'])
+    if n==46:occupation('Tailleur de pierre',['KP1'],'6 AUG 1872','Siewiller (Bas-Rhin)')
+    if n==90:occupation('Journalier',['KP6'])
+    if n==182:occupation('Meunier',['KP8'])
     if n==18:
         for title,dates in [('Cloutier', [('1872','MD2'),('1873','MD3')]),
                             ('Mineur', [('1882','MD4 MD5'),('1888','MD10'),('1890','MD6')])]:
@@ -286,13 +301,14 @@ for n in sorted(ppl):
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (7,4229,5029):raw('2 STAT challenged')
+        if n in (5,7,4229,5029):raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
         for i,*_ in sisters:sibling(i,'Sœur')
         text_line(1,'NOTE','Les tableaux W03 et W06 rattachent les quatre enfants à Gérard Pieper et Chantal Leydinger.')
         if 'FAM' not in p['sources']:cite(['FAM'])
+    if p.get('breyer'):text_line(1,'NOTE','Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.')
     if p.get('fragile'):text_line(1,'NOTE','Piste fragile. Cette ascendance dépend de Mayeten Breinings. La chronologie du mariage proposé est incohérente. Aucune filiation à ce niveau n’est considérée comme établie.')
     elif p.get('hyp'):text_line(1,'NOTE','Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.')
     elif p.get('online'):text_line(1,'NOTE','Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.')
@@ -419,11 +435,12 @@ for (dad,mum),kids in links.items():
         event('MARR',datefr(when),where,marriage_refs.get(ch,ppl[ch]['sources']))
         if ppl[ch].get('wedding_comment'):text_line(2,'NOTE',ppl[ch]['wedding_comment'])
     if key==3 and not used:event('MARR',refs=['L9'])
+    if key==5:text_line(1,'NOTE','Seul le mariage du couple est établi. Le lien avec Yvette reste à confirmer dans un acte.')
     if key==7:text_line(1,'NOTE','Filiation de Liliane avec Joseph Crouvoisier et Élise Hubsch à confirmer.')
     if key==5029:text_line(1,'NOTE','Parents de Marie Merchen Manck incertains.')
     if any(ppl[k].get('fragile') for k in [dad,mum,*kids] if k):
         text_line(1,'NOTE','Filiation incertaine dans la branche de Mayeten Breinings. Vérifier la chronologie et les actes.')
-    refs={1:['A','J1','B','C'],2:['B','BR3'],3:['L1','L9'],4:['C','D','PP1'],6:['L9','LY1','LY2','LY3'],
+    refs={1:['A','J1','B','C'],2:['B','BR3'],3:['L1','L9'],4:['C','D','PP1'],5:['BR4','BR5','MH8','MH9','BR26','MH1'],6:['L9','LY1','LY2','LY3'],
           7:['L3','L4','L5','CJ1','CH1'],9:['MD2','MD1','MD3','MD4','MD5','MD6','MD10','C'],14:['CJ1','CJ2','CJ3','CJ4','CJ5','CJ6'],
           63:['CH12','CH13','CH16']}.get(key)
     if refs is None:refs=[s for k in [dad,mum] if k for s in ppl[k]['sources'] if s not in ('L6','L2','L7','T1','T2')]
@@ -502,8 +519,9 @@ for i,_,_,_,source,*_ in crouvoisier:
     assert child.count('1 FAMC @F14@')==1 and records['@F14@'].count(f'1 CHIL @I{i}@')==1
     assert f'2 SOUR @S{source}@' in child and '2 SOUR @SCF4@' in child
     assert child.count('1 BIRT')==child.count('1 DEAT')==1
-assert '2 STAT challenged' in records['@I7@']
-for ch in (2,6,7,9,14,15,31,39):
+assert '2 STAT challenged' in records['@I7@'] and '2 STAT challenged' in records['@I5@']
+assert {n for n,p in ppl.items() if p.get('breyer')}==set(ancestry(5,set()))-{5}
+for ch in (2,5,6,7,9,11,14,15,22,31,39,45,91):
     family=records[f'@F{ch}@']
     assert family.count('1 MARR')==1
     assert '2 DATE '+datefr(ppl[ch]['wedding'].partition(' à ')[0]) in family

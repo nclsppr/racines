@@ -62,7 +62,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | H5 | [Geneanet • Ascendance de Marie Ève Kolb, arbre de Didier Ott](https://gw.geneanet.org/dott?lang=en&m=A&n=kolb&oc=1&p=marie+eve&t=Z&v=10&birth=on&death=on&birth_place=on&death_place=on) | 6 |
 | H6 | [Riedseltz • Mariages, 1827, relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/362) | 3 |
 | H7 | [Riedseltz • Mariages, 1805, relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/168) | 3 |
-| H8 | Kolb Family Genealogy • Descendance de Peter Kolb à Riedseltz | 8 |
+| H8 | [Kolb Family Genealogy • Descendance de Peter Kolb à Riedseltz](https://www.zionismisfreedom.com/kolb-family-genealogy) | 9 |
 | H9 | [Geneanet • Foyer Hübsch–Stübel, arbre de Colette Joeckel](https://gw.geneanet.org/cjoeckel?n=hubsch&p=laurent&oc=1) | 2 |
 | H10 | [Geneanet • Parents d’Élise Hübsch, arbre de Michel Dalloz](https://gw.geneanet.org/midal?n=hubsch&p=elise+elisabeth&oc=0) | 3 |
 | H11 | [Geneanet • Ascendance de Laurent Hubsch, arbre scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&m=A&n=hubsch&oc=1&p=laurent&t=Z&v=12&birth=on&death=on&birth_place=on&death_place=on) | 15 |
@@ -117,8 +117,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | FAM | Témoignage de Nicolas • Ses trois sœurs, leurs familles et leurs métiers | 1 |
 | BR2 | [AD Moselle • Merlebach, table des naissances, Juliette Breyer n° 157 (1924) et Marguerite Ivette Breyer n° 24 (1928), page droite · 9 NUM /8E462, vue 257](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) | 1 |
 | BR3 | [AD Moselle • Merlebach, table des mariages, Frédéric Pieper et Yvette Breyer, 27 août 1952, n° 80, dernière ligne à gauche · 9 NUM /8E462, vue 503](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/503) | 3 |
-| BR4 | [AD Moselle • Merlebach, table des mariages, Guillaume Breyer, 2 juin 1920, n° 39 · 9 NUM /8E462, vue 222](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) | 1 |
-| BR5 | [AD Moselle • Merlebach, table des mariages, Marie Kupper, 2 juin 1920, n° 39 · 9 NUM /8E462, vue 228](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) | 1 |
+| BR4 | [AD Moselle • Merlebach, table des mariages, Guillaume Breyer, 2 juin 1920, n° 39 · 9 NUM /8E462, vue 222](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) | 3 |
+| BR5 | [AD Moselle • Merlebach, table des mariages, Marie Kupper, 2 juin 1920, n° 39 · 9 NUM /8E462, vue 228](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) | 3 |
 | BR6 | [AD Moselle • Merlebach, table des naissances, Catherine Breyer, 10 janvier 1935, n° 4 · 9 NUM /8E462, vue 350](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/350) | 1 |
 | BR7 | [Insee • Décès de Juliette et Catherine Irène Breyer, relevés par Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-breyer) | 1 |
 | BR8 | [Insee • Décès de 1997, fichier texte, entrée BREYER*MARGUERITE YVETTE, Forbach n° 00379](https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/) | 1 |
@@ -155,11 +155,11 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CF7 | [AD Moselle • Bouzonville, table des décès, François Crouvoisier, 19 décembre 1944, n° 12/1953 · 9 NUM /8E109, vue 403](https://www.archives57.com/ark:/23948/1204926.1898054/dao/0/403) | 1 |
 | CF8 | [GénéaFrance • Index Mémoire des Hommes, François Laurent Crouvoisier, Dieuze et « Froistroff »](https://geneafrance.net/?n=CROUVOISIER) | 1 |
 | BR10 | [Geneanet • Jacques Breyer, serrurier et aubergiste, arbre breyer1955](https://gw.geneanet.org/breyer1955?lang=en&n=breyer&p=jacques+jakob) | 1 |
-| BR11 | [Geneanet • Guillaume Breyer et Marie Kupper, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=en&n=breyer&p=guillaume) | 1 |
-| BR12 | [AD Moselle • Merlebach, naissance de Maria Kupper, 1899, acte n° 17 et décès en marge · 9 NUM /462EC9, vue 285](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) | 1 |
-| BR13 | [Geneanet • Marie Kupper, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&oc=1&p=marie) | 1 |
-| BR14 | [AD Moselle • Merlebach, mariage Kupper–Pfeifer, 1894, acte n° 3, époux · 9 NUM /462EC8, vue 18](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) | 1 |
-| BR15 | [AD Moselle • Merlebach, mariage Kupper–Pfeifer, 1894, acte n° 3, signatures · 9 NUM /462EC8, vue 19](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/19) | 1 |
+| BR11 | [Geneanet • Guillaume Breyer et Marie Kupper, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=en&n=breyer&p=guillaume) | 2 |
+| BR12 | [AD Moselle • Merlebach, naissance de Maria Kupper, 1899, acte n° 17 et décès en marge · 9 NUM /462EC9, vue 285](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) | 4 |
+| BR13 | [Geneanet • Marie Kupper, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&oc=1&p=marie) | 3 |
+| BR14 | [AD Moselle • Merlebach, mariage Kupper–Pfeifer, 1894, acte n° 3, époux · 9 NUM /462EC8, vue 18](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) | 7 |
+| BR15 | [AD Moselle • Merlebach, mariage Kupper–Pfeifer, 1894, acte n° 3, signatures · 9 NUM /462EC8, vue 19](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/19) | 3 |
 | BR16 | [AD Moselle • Merlebach, table des naissances, Marie Breyer, 3 avril 1921, n° 51 · 9 NUM /8E462, vue 196](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/196) | 1 |
 | BR17 | [AD Moselle • Merlebach, table des décès, Marie Breyer, 9 septembre 1947, n° 74 · 9 NUM /8E462, vue 517](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/517) | 1 |
 | BR18 | [Geneanet • Marie Muller et Jacques Breyer, arbre breyer1955](https://gw.geneanet.org/breyer1955?lang=fr&n=muller&p=marie) | 1 |
@@ -245,6 +245,95 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | W07 | [Famille • Montage de Willy, légende et photographie de la devanture](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) | 2 |
 | REC1 | Souvenir de Monique • Voyage à Sarrelouis, témoignage transmis à Nicolas le 15 décembre 2014 | 4 |
 | MAG | Témoignage de Nicolas Pieper • Le terrain traversant du 10 rue Saint-Exupéry à Merlebach et le magasin de Willy | 3 |
+| BR20 | [AD Moselle • Merlebach, naissance de Maria Müller, 24 mai 1897, n° 18, et mariage avec Jacques Breyer à Ludweiler, en marge à gauche · 9 NUM /462EC9, vue 249](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/249) | 1 |
+| BR21 | [AD Moselle • Merlebach, table des mariages, Johann Müller et Maria Pierret, 24 septembre 1884, n° 4 · 9 NUM /8E462, vue 115](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/115) | 1 |
+| BR22 | [AD Moselle • Merlebach, décès de Margaretha Kieffer, veuve de Nikolaus Müller, 7 septembre 1888, n° 12, à gauche · 9 NUM /462EC4, vue 795](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/795) | 0 |
+| BR23 | [Geneanet • Jakob Breyer et ses ascendants, arbre ddherin](https://gw.geneanet.org/ddherin?lang=fr&n=breyer&p=jakob) | 0 |
+| GNF | [Fonds Racines • Fiches Geneanet, relevés R0038, R0051–0053, R0085 et R0342–0345](https://github.com/nclsppr/racines/blob/main/archives/fonds/Fiches-Geneanet.csv) | 1 |
+| KP1 | [Archives d’Alsace • Siewiller, naissance d’Anna Katharina Pfeiffer le 6 août 1872, n° 8, en bas à droite, vue 4](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4) | 3 |
+| KP2 | [Geneanet • Nicolas Kupper (1871–1946), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=nicolas) | 1 |
+| KP3 | [Geneanet • Anne Catherine Pfeiffer, date de naissance à rectifier, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=pfeiffer&p=anne+catherine) | 1 |
+| KP4 | [Geneanet • André Kupper (1834–1891), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=andre) | 2 |
+| KP5 | [Geneanet • Suzanne Vachs (1841–1899), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=suzanne) | 5 |
+| KP6 | [Geneanet • Nicolas Vachs (1816–1844), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=nicolas) | 2 |
+| KP7 | [Geneanet • Suzanne Wirig (1811–1878), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=suzanne) | 5 |
+| KP8 | [Geneanet • Balthasar Wirig (1780–1814), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=balthasar) | 3 |
+| KP9 | [Geneanet • Suzanne Bonhomme (1783–1825), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&oc=5&p=suzanne) | 5 |
+| MP1 | [Geneanet • Jean Muller, mineur, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=176&p=jean) | 0 |
+| MP2 | [Geneanet • Marie Pierret, née à Ernestviller, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=pierret&p=marie) | 0 |
+| MP3 | [Geneanet • Marguerite Kieffer (1816–1888), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=kieffer&oc=22&p=marguerite) | 0 |
+| MP4 | [Geneanet • Nicolas Muller (1808–1864), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=106&p=nicolas) | 0 |
+| FL1 | [Geneanet • Pierre Leidinger, époux Gaudron, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=leidinger&oc=2&p=pierre) | 0 |
+| FL2 | [Geneanet • Pierre Leidinger, époux Nesseler, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=leidinger&oc=1&p=pierre) | 0 |
+| LY17 | [AD Moselle • Merlebach, table des naissances de 1943 à 1952, Elfriede, Charles et Henri Leydinger, à gauche · 9 NUM /8E462, vue 461](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/461) | 0 |
+| LY18 | [AD Moselle • Merlebach, table des naissances de 1903 à 1912, lettre W · 9 NUM /8E462, vue 163](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/163) | 1 |
+| LY19 | [AD Moselle • Freyming, table des naissances de 1903 à 1912, lettre W · 9 NUM /8E243, vue 129](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/129) | 1 |
+| LY20 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, Leydinger en bas à droite, vue 74](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) | 0 |
+| LY21 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1893 à 1902, lettre L, vue 59](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/59) | 0 |
+| LY22 | [AD Moselle • Roncourt, table des naissances, Franz Adam Leydinger, 24 août 1908, n° 15, vue 48](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) | 0 |
+| LY23 | [AD Moselle • Sainte-Marie-aux-Chênes, mariage Johann Leydinger et Margareta Mohr, 2 janvier 1904, n° 1, vue 57](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) | 0 |
+| LY24 | [AD Moselle • Sainte-Marie-aux-Chênes, table des mariages, Leydinger et Mohr, vue 83](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/83) | 0 |
+| LY25 | [AD Moselle • Sainte-Marie-aux-Chênes, naissance de Johann Leydinger, 9 août 1904, n° 52, mariage et décès en marge, vue 164](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) | 0 |
+| LY26 | [AD Moselle • Stiring-Wendel, naissance de Johann Leidinger le 6 juin 1879, n° 79, signature de son père, vue 628](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) | 0 |
+| LY27 | [AD Moselle • Stiring-Wendel, mariage de Peter Leidinger et Margaretha Schmitt, 12 février 1874, n° 5, vue 44](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44) | 0 |
+| LY28 | [AD Moselle • Stiring-Wendel, table des mariages, Leidinger et Schmitt en 1874, vue 135](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/135) | 0 |
+| LY29 | [AD Moselle • Falck, naissance de Pierre Leidinger, 22 juillet 1848, n° 30, vue 612](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612) | 0 |
+| LY30 | [AD Moselle • Falck, mariage Leidinger et Gaudron, 6 mars 1848, n° 14, vue 602](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) | 0 |
+| LY31 | [AD Moselle • Falck, mariage Leidinger et Gaudron, n° 14, suite, vue 603](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/603) | 0 |
+| EV1 | [Joe Rohr • Monographie de Merlebach, 1957, p. 2, évacuation vers Civray](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=2) | 0 |
+| EV2 | [Archives de la Vienne • Répertoire de la sous-série 22 W, réfugiés, 1939–1946, copie du guide, sources complémentaires p. 10 et cotes de Civray](https://fr.doczz.net/doc/2228299/22-w-1-407-1939-1946) | 0 |
+| EV3 | [Cercle généalogique de la Moselle • Les dénombrements, lacunes de la série M, p. 2](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/denombrements.pdf#page=2) | 0 |
+| EV4 | [Gérard et Solange Wack • Répertoire des publications du GRHAIJ, n° 15, 2005, p. 85–117](https://www.grhaij.fr/publications) | 0 |
+| EV5 | [Service public • Coordonnées des Archives départementales de la Vienne, Poitiers](https://lannuaire.service-public.gouv.fr/nouvelle-aquitaine/vienne/a31b044b-545b-434d-bbb4-e8aab28089b7) | 0 |
+| EV6 | [Nomistoria • Répartition du nom Leydinger par commune et période, Montmorillon](https://www.nomistoria.com/nom/leydinger/) | 0 |
+| R6 | [Guide des sources de l’histoire industrielle en Lorraine • CAITM, accidents collectifs et revues de presse, p. 96](https://www.archives.developpement-durable.gouv.fr/IMG/guide_region_archives_indus/Guide_source_Lorraine.pdf#page=96) | 1 |
+| MAG2 | [Compagnie des arts photomécaniques • Carte postale n° 9 de Merlebach, rue Forbach, recto et verso, exemplaire Delcampe 202367987](https://www.delcampe.net/fr/collections/cartes-postales/france/freyming-merlebach/57-merlebach-rue-de-forbach-202367987.html) | 0 |
+| LY32 | [AD Moselle • Falck, naissance de Pierre Leidinger du 3 novembre 1819, n° 22, déclarée le 4, vue 187](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/187) | 0 |
+| LY33 | [Communauté de paroisses Sainte-Barbe-du-Warndt • Octobre 2025, p. 2, Herbert Pawlak et son petit-fils Jérôme](https://commune-betting.fr/PDF/planning-vie-paroissiale-10-25.pdf#page=2) | 0 |
+| BR24 | [AD Moselle • Merlebach, mariage de Johann Müller et Maria Pierret le 24 septembre 1884, n° 4, à droite · 9 NUM /462EC4, vue 500](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/500) | 0 |
+| BR25 | [AD Moselle • Merlebach, mariage Müller et Pierret, n° 4, suite et signatures à gauche · 9 NUM /462EC4, vue 501](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/501) | 0 |
+| MP5 | [Geneanet • Guillaume Muller, charpentier, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=2&p=guillaume) | 0 |
+| MP6 | [Geneanet • Catherine Haag (1780–1856), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=haag&oc=3&p=catherine) | 0 |
+| MP7 | [Geneanet • Pierre Pierret, maçon, arbre cdrevici](https://gw.geneanet.org/cdrevici?lang=en&n=pierret&oc=1&p=pierre) | 0 |
+| MP8 | [Geneanet • Anne Marie Barthel, arbre cdrevici](https://gw.geneanet.org/cdrevici?lang=en&n=barthel&oc=12&p=anne+marie) | 0 |
+| MP9 | [Geneanet • Antoine Pierret, arbre cdrevici](https://gw.geneanet.org/cdrevici?lang=en&n=pierret&p=antoine) | 0 |
+| MP10 | [Geneanet • Élisabeth Brucker, arbre cdrevici](https://gw.geneanet.org/cdrevici?lang=en&n=brucker&oc=3&p=elisabeth) | 0 |
+| LY34 | [AD Moselle • Falck, table des mariages, Pierre Leydinger et Élisabeth Nesseler, 26 février 1818, vue 8](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/8) | 0 |
+| LY35 | [AD Moselle • Falck, table des naissances, Pierre Leydinger, novembre 1819, vue 6](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/6) | 0 |
+| LY36 | [AD Moselle • Falck, décès de Pierre Leidinger, 23 novembre 1871, n° 18, vue 298](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) | 0 |
+| LY37 | [AD Moselle • Falck, décès de Pierre Leidinger, n° 18, suite, vue 299](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/299) | 0 |
+| MP11 | [Geneanet • Nicolas Kieffer, maçon, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=kieffer&oc=29&p=nicolas) | 0 |
+| MP12 | [Geneanet • Anne Marie Esse, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=esse&oc=7&p=anne+marie) | 0 |
+| CH25 | [Archives d’Alsace • Riedseltz, naissance d’Alfons Hübsch, acte n° 12 du 14 avril 1886, à gauche, vue 7](https://archives67.alsace.eu/ark:/78665/2059937/img:FRAD067_0098NUM40004120_07) | 3 |
+| CH26 | [Archives d’Alsace • Riedseltz, naissance d’Elisabeth Hübsch, acte n° 14 déclaré le 1ᵉʳ mai 1897, à gauche, vue 8](https://archives67.alsace.eu/ark:/78665/2059949/img:FRAD067_0098NUM40004560_08) | 3 |
+| LY38 | [AD Moselle • Merlebach, table des naissances de 1923 à 1932, Irène Walter, 1ᵉʳ juin 1926, n° 74 et mention « 110 Rec », à gauche · 9 NUM /8E462, vue 294](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/294) | 2 |
+| JO1 | [Journal officiel de la République française • Lois et décrets, 10 août 1938, n° 186, fascicule de la BnF](https://gallica.bnf.fr/ark:/12148/bpt6k6552062h) | 2 |
+| JO2 | [Légifrance • Journal officiel du 10 août 1938, n° 186, accès au fac-similé](https://www.legifrance.gouv.fr/jorf/jo/id/JORFCONT000000010412) | 2 |
+| MH1 | [MyHeritage • France, Index de l’état civil, Marguerite Yvette Breyer (1928–1997) · aperçu des résultats, certains champs nécessitent une connexion](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Yvette+fnmo.1+ln.Breyer+lnmsrs.false&qevents-event1=Event+et.birth+ey.1928&qevents=List) | 1 |
+| MH2 | [MyHeritage • France, noms et histoires dans les journaux, Émile Leydinger et Rose Walter, Journal officiel du 10 août 1938 · aperçu des résultats, certains champs nécessitent une connexion](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Emile+fnmo.1+ln.Leydinger+lnmsrs.false) | 2 |
+| MH3 | [MyHeritage • Irène Hewener née Leydinger, arbre THISSE et index des avis de décès · aperçu des résultats, certains champs nécessitent une connexion](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Irene+fnmo.1+ln.Leydinger+lnmsrs.false) | 1 |
+| MH4 | [MyHeritage • Rose Walter, conjoint Leydinger, arbre THISSE et index de l’état civil · aperçu des résultats, certains champs nécessitent une connexion](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Rose+fnmo.1+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Emile+ln.Leydinger&qrelatives=List) | 2 |
+| MH5 | [MyHeritage • Sophie Walter, mère née Bruder, arbre THISSE · aperçu des résultats, certains champs nécessitent une connexion](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Sophie+fnmo.1+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) | 1 |
+| MH6 | [MyHeritage • Gilbert Charles Emile Leydinger, arbre THISSE et France, Sépultures et décès · aperçu des résultats, certains champs nécessitent une connexion](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Gilbert+fnmo.1+ln.Leydinger+lnmsrs.false) | 0 |
+| MH7 | [MyHeritage • Lucien Armand Leydinger, arbre d’Eric Thisse · aperçu des résultats, certains champs nécessitent une connexion](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Lucien+fnmo.1+ln.Leydinger+lnmsrs.false) | 1 |
+| LY39 | [AD Moselle • Freyming, table des mariages, Gauthier Frédéric Jean Hewener, 18 avril 1947, n° 37 · 9 NUM /8E243, vue 471](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/471) | 1 |
+| LY40 | [AD Moselle • Freyming, table des mariages, Irène Leydinger, 18 avril 1947, n° 37 · 9 NUM /8E243, vue 479](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/479) | 1 |
+| LY41 | [Insee via MatchID • Gauthier Frédéric Jean Hewener, 1922–1984, décès n° 53](https://deces.matchid.io/id/7IYsHfaEH_wF) | 1 |
+| LY42 | [AD Moselle • Merlebach, table des mariages, Sophie Walter, juillet 1932, n° 33, jour surchargé · 9 NUM /8E462, vue 319](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/319) | 0 |
+| LY43 | [AD Moselle • Merlebach, table des mariages, Louis Rinner, 2 juillet 1932, n° 33 · 9 NUM /8E462, vue 314](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/314) | 0 |
+| LY44 | [AD Moselle • Creutzwald, table des décès, Gilbert Charles Émile Leydinger, 23 mars 1935, n° 18, à droite · 9 NUM /8E163, vue 489](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/489) | 0 |
+| JO3 | [Journal officiel • 10 août 1938, p. 9512, première colonne, Rose Walter épouse Leydinger et six enfants à Merlebach · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) | 3 |
+| JO4 | [Journal officiel • 10 août 1938, p. 9511, première colonne, médaille de bronze · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/55/46a5c327-2c2b-48e8-8815-696267255345) | 2 |
+| JO5 | [Journal officiel • 10 août 1938, p. 9510, deuxième colonne, début des listes de Moselle · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/54/46a5c327-2c2b-48e8-8815-696267255345) | 2 |
+| JO6 | [Journal officiel • 10 août 1938, p. 9458, sommaire, ministère de la Santé publique, médaille de la Famille française · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/2/46a5c327-2c2b-48e8-8815-696267255345) | 2 |
+| MH8 | [MyHeritage • Guillaume Breyer et Marie Kupper, index français de l’état civil et livres des familles · aperçu des résultats, certains champs nécessitent une connexion](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Guillaume+fnmo.1+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) | 3 |
+| MH9 | [MyHeritage • Marie Kupper et Guillaume Breyer, index français de l’état civil, livres des familles et Journal officiel du 17 janvier 1927 · aperçu des résultats, certains champs nécessitent une connexion](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Marie+fnmo.1+ln.Kupper+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Guillaume+ln.Breyer&qrelatives=List) | 3 |
+| BR26 | [Insee • Fichier national des décès de 1997, une seule ligne commence par BREYER* · Marguerite Yvette, Forbach, n° 379 (texte brut, fichier volumineux)](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185942/deces-1997.txt) | 3 |
+| BR27 | [AD Moselle • Merlebach, table des décès de 1933 à 1942, lettre B, passage de Br à Bu, à gauche · 9 NUM /8E462, vue 411](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/411) | 1 |
+| GEO2 | [GeoNames • Großrosseln, Sarre, Allemagne, repère cartographique 2915116](https://www.geonames.org/2915116/gro-rosseln.html) | 1 |
+| JO7 | [Journal officiel • 10 août 1938, p. 9476, article 1ᵉʳ du décret attribuant la médaille de la Famille française · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/20/46a5c327-2c2b-48e8-8815-696267255345) | 2 |
+| JO8 | [Journal officiel • 10 août 1938, p. 9534, article 2, décret du 28 juillet 1938 signé Albert Lebrun et Marc Rucart · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/78/46a5c327-2c2b-48e8-8815-696267255345) | 2 |
+| LY45 | [Insee via MatchID • Irène Leydinger, 1926–2015, décès n° 86 à Forbach](https://deces.matchid.io/id/qbSMCE3eXi15) | 1 |
 
 ## Pistes annexes
 

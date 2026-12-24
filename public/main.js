@@ -1,6 +1,6 @@
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s)), P=data.people,S=data.sources, people=Object.values(P), paths={},branches={},kids={};
-const e=s=>String(s??'').replace(/[<>&"']/g,x=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[x])),fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[-.’']/g,' '),caps=s=>s.toLowerCase().replace(/(^|[- '])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase()).replace(/^Von /,'von '),nameOf=p=>[p.given,caps(p.surname)].filter(Boolean).join(' '),short=p=>[{4:'Willy',5:'Yvette'}[p.id]||p.given.split(' ')[0],caps(p.surname)].filter(Boolean).join(' '), yr=s=>(s||'').match(/\d{4}/)?.[0]||'', fmt=s=>s?(/^(avant|vers|après|entre)/.test(s)?s:yr(s)):'',dates=p=>p.born&&p.died?fmt(p.born)+' – '+fmt(p.died):p.born?fmt(p.born):p.died?'† '+fmt(p.died):'', uncertain=p=>!!(p.hyp||p.fragile);
+const e=s=>String(s??'').replace(/[<>&"']/g,x=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[x])),fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[-.’']/g,' '),caps=s=>s.toLowerCase().replace(/(^|[- '])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase()).replace(/^Von /,'von '),nameOf=p=>[p.given,caps(p.surname)].filter(Boolean).join(' '),short=p=>[{4:'Willy',5:'Yvette'}[p.id]||p.given.split(' ')[0],caps(p.surname)].filter(Boolean).join(' '), yr=s=>(s||'').match(/\d{4}/)?.[0]||'', fmt=s=>s?(/^(avant|vers|après|entre)/.test(s)?s:yr(s)):'',dates=p=>p.born&&p.died?fmt(p.born)+' – '+fmt(p.died):p.born?fmt(p.born):p.died?'† '+fmt(p.died):'', uncertain=p=>!!(p.breyer||p.hyp||p.fragile);
 const route=(id=1,l=[])=>{if(!id)return;let p=P[id],r=[...l,id];(paths[id]??=[]).push(r);branches[id]=r[2]||id;if(l.length)(kids[id]??=new Set()).add(l.at(-1));route(p.father,r);route(p.mother,r)};route();
 const strokes={
  tree:'M12 21v-8m-6 7h12M12 13l-3-3m3 5 4-5M6 17a4 4 0 0 1-2-7 5 5 0 0 1 4-5 5 5 0 0 1 9 1 5 5 0 0 1 3 6 3.5 3.5 0 0 1-2 5z',
@@ -24,7 +24,7 @@ const color=['','#193a33','#254d42','#8d4737','#2d6759','#b18646','#42647a','#ba
 const pics={4:'0-1',8:'3-0',9:'2-2'}, initials=p=>[p.given[0],p.surname[0]].join(''),img=(src,alt,att='')=>`<img src="${images[src]}" alt="${e(alt)}" ${att}>`;
 const avatar=p=>`<span class="avatar" style="color:${color[branches[p.id]]};background:${color[branches[p.id]]}1c">${pics[p.id]?img(pics[p.id],''):initials(p)}</span>`;
 const rel=p=>['','Point de départ',p.id===2?'Père':'Mère',p.id%2?'Grand-mère':'Grand-père',p.id%2?'Arrière-grand-mère':'Arrière-grand-père'][p.generation]||'Génération '+p.generation;
-const tag=p=>p.fragile?'Chronologie incohérente':p.hyp?'Filiation de Liliane à vérifier':p.online?'Arbre en ligne à vérifier':'';
+const tag=p=>p.breyer?'Filiation d’Yvette à confirmer':p.fragile?'Chronologie incohérente':p.hyp?'Filiation de Liliane à vérifier':p.online?'Arbre en ligne à vérifier':'';
 const member=(p,desc='')=>`<button class="member" data-id="${p.id}">${avatar(p)}<span><b>${e(p.id===3||p.id===1?short(p):nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
 const ref=k=>{let s=S[k];return `<div class="ref"><b>${k}</b><div>${s.url?`<a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)} ${ic('external')}</a>`:e(s.title)}${s.url.includes('mail.google')?'<small>Gmail privé · compte du destinataire requis</small>':''}</div></div>`};
 const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800;
@@ -40,10 +40,11 @@ function profile(){
  <div class="portrait" style="background:${color[branches[selected]]}">${leaf}${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
  <h2>${e(p.id===1?short(p):nameOf(p))}</h2><small>${rel(p)}${selected===4?' · dit Willy':selected===5?' · dite Yvette':''}</small></div>
  <div class="body">
- ${tag(p)?`<div class="alert">${tag(p)}${p.fragile?' · Le mariage attribué à Mayeten vers 1560 la ferait se marier vers dix ans.':p.hyp?' · Toute cette lignée dépend de ses parents présumés.':''}</div>`:''}
+ ${tag(p)?`<div class="alert">${tag(p)}${p.breyer?' · L’index de MyHeritage concorde avec le fichier Insee. Il manque le texte de l’acte d’Yvette.'+(p.online?' Certaines données de cette fiche proviennent de relevés généalogiques.':''):p.fragile?' · Le mariage attribué à Mayeten vers 1560 la ferait se marier vers dix ans.':p.hyp?' · Toute cette lignée dépend de ses parents présumés.':''}</div>`:''}
  ${details?'<div class="events">'+details+'</div>':''}
+ ${selected===5?'<p class="alert mt">Guillaume et Marie sont les parents probables d’Yvette. <button class="under" data-dossier="originesbreyer">Voir les indices</button></p>':''}
  ${selected===6?`<button class="btn wide mt" data-act="story">Merlebach, avril 1962 ${ic('arrow')}</button>`:''}
- ${pair.length?`<div class="group"><div class="hint">${selected===7?'Parents présumés':'Parents'}</div>${pair.map(i=>member(P[i])).join('')}</div>`:`<p class="sm mt">${p.father||p.mother?'Pistes masquées.':'Parents non identifiés dans les sources réunies.'}</p>`}
+ ${pair.length?`<div class="group"><div class="hint">${[5,7].includes(selected)?'Parents présumés':'Parents'}</div>${pair.map(i=>member(P[i])).join('')}</div>`:`<p class="sm mt">${p.father||p.mother?'Pistes masquées.':'Parents non identifiés dans les sources réunies.'}</p>`}
  ${drill?`<button class="btn wide" data-center="${selected}">${ic('center')} Explorer cette ascendance</button>`:''}
  ${dossierLinks(selected)}
  ${spouses.length?`<div class="group"><div class="hint">${c.some(i=>P[i].wedding)||[6,7].includes(selected)?'Union':'Autre parent'}</div>${spouses.map(i=>member(P[i])).join('')}</div>`:''}

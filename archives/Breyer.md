@@ -10,6 +10,8 @@ Le code 57240 du fichier Insee correspond à Freyming-Merlebach après la [fusio
 
 La [notice de Marguerite publiée par Libra Memoria](https://www.libramemoria.com/defunts/breyer-marguerite/c2bd9a6f769c4399ade4dd0b4bdc4189) reprend explicitement le [fichier Insee de 1997](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185942/deces-1997.txt). Elle ne donne aucun parent. Il en va de même des notices de [Willy](https://www.libramemoria.com/defunts/pieper-friederic/a8a7f83a709445f88c6e213e1881e862) et de [Gérard](https://www.libramemoria.com/defunts/pieper-gerard/723603985c584c4ca5f65e83b6c13a33) tirées du même fichier pour les années correspondantes.
 
+[Parcourir les deux familles, génération par génération](https://racines.pieper.fr/#originesbreyer) · [Retrouver les dossiers des évacués de Merlebach](https://racines.pieper.fr/#civray)
+
 ## Trois actes à croiser
 
 1. [Forbach, décès n° 379 du 16 octobre 1997](https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html). Choisir « Copie intégrale », puis « Autre lien » et préciser « petit-fils ». Relever les noms des parents tels que le déclarant les a indiqués.
@@ -30,18 +32,24 @@ Nicolas Pieper
 
 [Adresse postale]
 
+## Pourquoi retenir Guillaume Breyer et Marie Kupper comme parents probables
+
+Les recherches sur [Guillaume Breyer](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Guillaume+fnmo.1+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) et [Marie Kupper](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Marie+fnmo.1+ln.Kupper+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Guillaume+ln.Breyer&qrelatives=List) dans l’index français de l’état civil de MyHeritage affichent chacune un enfant né en 1928 et décédé en 1997. Les deux résultats peuvent provenir du même acte. Le nom de l’enfant reste masqué dans l’aperçu.
+
+Le fichier national Insee de 1997 contient une seule ligne commençant par `BREYER*`, celle de Marguerite Yvette. L’index français de MyHeritage contient aussi à son nom une notice de 1928 à 1997 avec deux rubriques relatives aux parents. Cette convergence justifie une branche provisoire dans l’éventail. Le GEDCOM conserve la réserve sur le lien familial sous `FAMC` avec `STAT challenged`. La comparaison avec les actes indiqués plus haut reste nécessaire.
+
 ## Homonymes et indices locaux
 
-Deux foyers Breyer sont documentés dans des arbres collaboratifs pour cette période. Aucun des relevés consultés ne les relie à Marguerite Yvette. Ces exemples montrent le risque d’une attribution par simple proximité géographique.
+Deux foyers Breyer sont documentés dans des arbres collaboratifs pour cette période. Les fiches Geneanet seules ne permettent pas de les départager. Ces exemples montrent le risque d’une attribution par simple proximité géographique.
 
 - [Guillaume Breyer et Marie Kupper](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&oc=1&p=marie) renvoient au même mariage n° 39 du 2 juin 1920 à Merlebach, sous [Breyer](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) et sous [Kupper](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228). [Une seconde fiche](https://gw.geneanet.org/alainmada?lang=fr&n=kupper&oc=1&p=marie) reprend le même couple.
-- [Jacques Breyer et Marie Muller](https://gw.geneanet.org/breyer1955?lang=fr&n=muller&p=marie) se seraient mariés le 18 février 1924 en Sarre. [Une autre transcription](https://gw.geneanet.org/ddherin?lang=fr&n=muller&oc=1&p=marie) donne Ludweiler. Les deux indiquent que Marie est décédée le 9 septembre 1947 à Merlebach.
+- [Jacques Breyer et Marie Muller](https://gw.geneanet.org/breyer1955?lang=fr&n=muller&p=marie) se sont mariés le 18 février 1924 à Ludweiler, en Sarre. [Une autre transcription](https://gw.geneanet.org/ddherin?lang=fr&n=muller&oc=1&p=marie) donne Ludweiler. Les deux indiquent que Marie est décédée le 9 septembre 1947 à Merlebach.
 
 Les [index des décès de la famille Breyer](https://www.acte-deces.fr/recherche-deces-famille-breyer) contiennent d’autres naissances à Merlebach. Le patronyme, la commune et l’âge ne permettent pas d’en déduire une fratrie.
 
 ### Deux entrées pour un décès
 
-Le décès du 9 septembre 1947 porte le numéro 74 sous [Marie Breyer](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/517) et sous [Marie Muller](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/538). Ce rapprochement appuie la piste Breyer–Muller. L’acte reste nécessaire pour connaître le prénom de l’époux. Il serait imprudent d’attribuer ce décès à la [Marie Breyer née le 3 avril 1921](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/196). Le même double classement se retrouve pour Marguerite Muller, mère de Willy, inscrite aussi sous [Pieper](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/541) le 8 janvier 1951, n° 9.
+Le décès du 9 septembre 1947 porte le numéro 74 sous [Marie Breyer](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/517) et sous [Marie Muller](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/538). La [naissance de Maria Müller du 24 mai 1897, n° 18](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/249) donne en marge son mariage à Ludweiler avec Jacques Breyer et son décès en 1947. Il s’agit donc d’une autre personne que la [Marie Breyer née le 3 avril 1921](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/196). Le même double classement se retrouve pour Marguerite Muller, mère de Willy, inscrite aussi sous [Pieper](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/541) le 8 janvier 1951, n° 9.
 
 Le [registre de 1899](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) donne les parents de Maria Kupper, Nikolaus Kupper et Anna Pfeiffer. La marge fixe son décès au 4 juin 1971. On retrouve le couple au [mariage du 12 avril 1894](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18), avec [les signatures](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/19). Cette filiation est celle de Maria. Le lien avec Yvette reste ouvert.
 

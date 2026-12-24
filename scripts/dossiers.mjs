@@ -28,15 +28,19 @@ for(const [title,illustration,ids,,refs=[]] of jobs){
   refs.forEach(ref=>assert(sources[ref], ref));
 }
 const lines=['# Histoires et parentés', '',
-  'Ces récits complètent les fiches de l’arbre. Les numéros Sosa concernent les ascendants de Nicolas. Les frères et sœurs des ascendants sont présentés avec leur famille. Les rapprochements proposés n’ajoutent aucun parent à l’arbre.', '',
+  'Ces récits complètent les fiches de l’arbre. Les numéros Sosa concernent les ascendants de Nicolas. Les frères et sœurs des ascendants sont présentés avec leur famille. Les filiations présumées sont signalées dans l’arbre et les dossiers.', '',
   '[Ouvrir les dossiers sur Racines](https://racines.pieper.fr/#dossiers) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien) · [Consulter l’index des sources](../SOURCES.md)', ''];
 let passages=0;
 for(const [key,d] of Object.entries(dossiers)){
   assert(/^[a-z]+$/.test(key));
   d.ids.forEach(id=>assert(people[id],key+' '+id));
   d.letters.forEach(i=>assert(numbers.has(i),key+' '+i));
+  for (const [label,rows] of d.paths||[]){
+    assert(label && rows.length>=2, key);
+    for (const [i,relation] of rows) assert(Number.isInteger(i) && d.sections[i] && relation, key+' '+i);
+  }
   lines.push('## ['+d.title+'](https://racines.pieper.fr/#'+key+')','', d.subtitle,'');
-  if(d.research) lines.push('**Parenté à vérifier.** Les personnes proposées restent en dehors de la filiation établie.', '');
+  if(d.research) lines.push('**Parenté à vérifier.** '+(d.warning||'Les rapprochements proposés restent distincts des liens établis.'), '');
   else if(d.ids.some(id=>people[id].hyp)) lines.push('Le rattachement de cette famille à Liliane Crouvoisier reste à confirmer.', '');
   for(const [label,body,refs,photos=[]] of d.sections){
     assert(label && body && refs.length, key);
