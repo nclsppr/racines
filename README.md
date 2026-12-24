@@ -6,14 +6,14 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 Le dossier `public` contient tout le site. Aucun service applicatif, outil de compilation ou CDN nécessaire. Ouvrir `public/index.html` ou lancer un serveur local avec `python3 -m http.server 8080 --directory public --bind 127.0.0.1`.
 
-## Hébergement Cloudflare Pages
+## Hébergement Cloudflare
 
-Connecter le dépôt GitHub à Pages. Choisir la branche `main`, « Aucun » pour le cadre, laisser la commande de compilation vide et définir le répertoire de sortie sur `public`. Ajouter les deux domaines personnalisés depuis le tableau de bord du projet après le déploiement.
+Les fichiers de `public` sont destinés à Cloudflare Workers Static Assets. Le projet `racines` sert uniquement des fichiers statiques. Les publications sont directes, sans déploiement automatique à chaque modification Git.
 
-- racines.pieper.fr
-- racines.nicolaspieper.com
+- https://racines.pieper.fr
+- https://racines.nicolaspieper.com
 
-Vérifier le DNS et les certificats des deux domaines dans Pages. Un nom personnalisé doit être ajouté au projet avant de pointer son DNS vers Pages.
+Le fichier `data.js` réunit les ascendants, sources, positions géographiques et courriers. Les liens parentaux réels se lisent dans `father` et `mother`, car certaines personnes ont plusieurs chemins dans l’arbre. Les proches, scènes et légendes de photos se trouvent dans `pages.js`. Les fichiers `fan.js` et `threeview.js` assurent le dessin, les interactions sont dans `events.js`. Les licences des polices et de Three.js sont dans `assets`.
 
 ## Sources
 
