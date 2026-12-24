@@ -425,3 +425,14 @@ body.expanded #profile{overflow:auto}
  #page .seg:has([data-kin]){display:grid;grid-template-columns:1fr 1.15fr .76fr}
  #page .seg [data-kin]{height:auto;min-height:42px;padding:4px;line-height:1.2;white-space:normal}
 }
+
+#map [data-town]:focus-visible circle{stroke:var(--ink);stroke-width:3px}
+.atlas aside,.timefilters .sel,.timeline button>span{min-width:0}
+.timeline button>span{overflow-wrap:anywhere}
+@media(max-width:640px){
+ .timefilters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .timefilters .sel:first-child,.timefilters small{grid-column:1/-1}
+ .timefilters select{padding:0 24px 0 8px;font-size:13px;text-overflow:ellipsis}
+ .timefilters .sel i{right:6px}
+}
+@media(max-width:380px){.timefilters{grid-template-columns:1fr}}

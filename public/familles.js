@@ -1,7 +1,7 @@
 // Les fiches Sosa vivent dans P. Les autres personnes et les liens viennent de l’export.
 const relatives=entourage.people, disputed=new Set(entourage.challenged);
 const households=new Map(), kinship=new Map(), familyTrail=new Map();
-const circle=p=>p.id===1?'la fratrie':short(p);
+const circle=p=>p.id===1?'la fratrie':p.id===2838?nameOf(p):short(p);
 const kinName=id=>P[id]||relatives[id];
 function linkKin(a,b,role,possible=false){
  if(a===b)return;
@@ -23,6 +23,10 @@ for(const f of entourage.families){
  for(const id of f.children)for(const sib of f.children)
   linkKin(id,sib,'Fratrie',disputed.has(id)||disputed.has(sib));
 }
+for(const [a,b] of entourage.siblings){
+ linkKin(a,b,'Fratrie');
+ linkKin(b,a,'Fratrie');
+}
 for(const [a,b] of entourage.possible){
  linkKin(a,b,'Fratrie',true);
  linkKin(b,a,'Fratrie',true);
@@ -39,7 +43,7 @@ for(const n of pending){
  }
 }
 const kinSections={
- juliette:[920001],thisse:[920002,920003,920004,920005],patrick:[930001,930002],
+ apolline:[940025,940026,940027,940028,940029,940030],baptemes:[940031,940022,940023,940024,940032,940025],juliette:[920001],thisse:[920002,920003,920004,920005],patrick:[930001,930002],
  pierrejean:[930003],pister:[930004,930005],alain:[930022,930023,930024,930025],
  ajdnik:[930026,930027,930028],wadgassenbreyer:[940019,940020,940021,940001],heerlen:[940002],pawlak:[930006,930007,930008,930009],kupper:[930010,930011,930012],
  julie:[930013,930014,930015,930016,930020,930021],vachs:[930017,930018,930019],
@@ -52,20 +56,20 @@ function expandKin(key,i){
  if(!found)return '';
  return '<div class="kin-jumps">'+found[1].map(n=>`<button class="pill" data-relative="${n}">${ic('people')}${e(nameOf(relatives[n]))}</button>`).join('')+'</div>';
 }
-const around=p=>('Autour '+(/^[aeiouyhàéèêëîïôùü]/i.test(circle(p))?'d’':'de ')+circle(p));
+const around=p=>'Autour '+ofName(circle(p));
 const kinList=Object.values(relatives).sort((a,b)=>
  (a.surname||a.given).localeCompare(b.surname||b.given,'fr')||a.given.localeCompare(b.given,'fr')||a.id-b.id);
 function relativeMatches(terms,withKin=false){
  return kinList.filter(p=>{
   const names=withKin?[...kinship.get(p.id).keys()].map(n=>nameOf(kinName(n))):[];
-  const text=fold([nameOf(p),p.bp,p.born,p.dp,p.died,p.occupation,...names].join(' '));
+  const text=fold([nameOf(p),p.bp,p.born,p.dp,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,...names].join(' '));
   return terms.every(t=>text.includes(t));
  });
 }
-function relativeMember(id,detail){
+function relativeMember(id,detail,withYears=true){
  const p=relatives[id],t=familyTrail.get(id),anchor=P[t.anchor],b=branches[t.anchor];
  const title=detail===undefined?around(anchor):detail;
- const subtitle=[title,dates(p),detail===undefined&&t.possible?'Lien à vérifier':''].filter(Boolean).join(' · ');
+ const subtitle=[title,withYears?dates(p):'',detail===undefined&&t.possible?'Lien à vérifier':''].filter(Boolean).join(' · ');
  return `<button class="member" data-relative="${id}"><span class="avatar" style="background:${color[b]}">${e(initials(p))}</span><span><b>${e(nameOf(p))}</b><small>${e(subtitle||'Proche')}</small></span>${ic('next')}</button>`;
 }
 function kinLinks(id){
@@ -83,18 +87,20 @@ function kinLinks(id){
 }
 function relativePage(id){
  const p=relatives[id];if(!p)return;
- const t=familyTrail.get(id),anchor=P[t.anchor],families=households.get(id);
+ const t=familyTrail.get(id),anchor=P[t.anchor],families=households.get(id)||[];
  const refs=[...new Set([...p.sources,...families.flatMap(f=>f.sources)])];
  const marriages=families.filter(f=>f.adults.includes(id)&&f.wedding).map(f=>fact('rings','Mariage',f.wedding));
  const story=Object.keys(kinSections).find(k=>kinSections[k].includes(id));
  const [key,i]=story?passagesDirects[story]:[];
  const context=story?dossierLink(key,dossiers[key].sections[i][0],i):'';
- const clue=t.possible?`<p class="alert">Le rattachement à la famille de ${e(circle(anchor))} reste à vérifier.</p>`:'';
+ const clue=t.possible?`<p class="alert">Le rattachement à la famille ${e(ofName(circle(anchor)))} reste à vérifier.</p>`:'';
  modal(e(nameOf(p)),`<div class="hint">Famille · ${e(around(anchor))}</div>${clue}
   <div class="events">
    ${p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):''}
+   ${p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):''}
    ${marriages.join('')}
    ${p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):''}
+   ${p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):''}
    ${p.occupation?fact('tool','Activité',p.occupation):''}
   </div>
   ${p.note?`<p class="mt">${e(p.note)}</p>`:''}
@@ -114,3 +120,17 @@ function relativesIndex(){
  <label class="find">${ic('search')}<input type="search" aria-label="Filtrer les proches" id="kin-query" autocomplete="off" placeholder="Nom, lieu, métier ou parent"></label></div>
  <div id="kin-results">${relativeResults()}</div>`;
 }
+
+// Rassembler les deux index après chargement de toutes les fiches.
+// Une union figure sur la fiche de l’enfant commun ou dans une famille annexe.
+for(const p of [...people,...kinList]){
+ Object.assign(p,entourage.parish[p.id]);
+ addLifeEvents(p);
+ if(p.wedding&&p.father&&p.mother)addWedding(P[p.father],P[p.mother],p.wedding);
+}
+for(const f of entourage.families){
+ if(f.wedding&&f.adults.length===2&&f.adults.every(id=>relatives[id]))
+  addWedding(...f.adults.map(kinName),f.wedding);
+}
+entries.sort((a,b)=>sortD(b.dt)-sortD(a.dt));
+for(const t of Object.values(towns))t.events.sort((a,b)=>sortD(b[2]||'')-sortD(a[2]||''));

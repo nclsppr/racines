@@ -51,7 +51,7 @@ function drawFan(){
 function renderTree(){
  $('#mode0').className=mode?'':'active';$('#mode1').className=mode?'active':'';
  $('.back').disabled=!hist.length;$('#gens').innerHTML=Array.from({length:mode?17:8},(_,i)=>`<option value="${i+2}" ${(mode?spaceDepth:depth)===i+2?'selected':''}>${i+2} générations</option>`).join('');
- let bar=$('#focusbar');bar.hidden=root===1;bar.innerHTML=`<button data-home>← La fratrie</button><span>Ascendance de ${e(nameOf(P[root]))}</span>`;
+ let bar=$('#focusbar');bar.hidden=root===1;bar.innerHTML=`<button data-home>← La fratrie</button><span>Ascendance ${e(ofName(nameOf(P[root])))}</span>`;
  if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="183">Branche Bonhomme · 11 générations →</button>';
  if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="44">Branche Kupper · 13 générations →</button>';
  if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="21">Branche Trunzler · 16 générations possibles →</button>';

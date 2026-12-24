@@ -17,7 +17,8 @@ const pics={4:'0-1',8:'3-0',9:'2-2'}, initials=p=>[p.given[0],p.surname[0]].join
 const avatar=p=>`<span class="avatar" style="background:${color[branches[p.id]]}">${p.id===1?ic('mark'):pics[p.id]?img(pics[p.id],''):initials(p)}</span>`;
 const rel=p=>['','Enfants de Gérard et Chantal',p.id===2?'Père':'Mère',p.id%2?'Grand-mère':'Grand-père',p.id%2?'Arrière-grand-mère':'Arrière-grand-père'][p.generation]||'Génération '+p.generation;
 const tag=p=>p.leydinger?'Parents d’Émile à confirmer':p.walter?'Parents de Rose à confirmer':p.breyer?'Filiation d’Yvette à confirmer':p.fragile?'Chronologie incohérente':p.hyp?'Filiation de Liliane à vérifier':p.online?'Arbre en ligne à vérifier':'';
-const member=(p,desc='')=>`<button class="member" data-id="${p.id}">${avatar(p)}<span><b>${e(p.id===1&&!/^(Naissance|Décès)$/.test(desc)?FOUR:p.id===3||p.id===1?short(p):nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
+const ofName=name=>(/^[aeiouyhàéèêëîïôùü]/i.test(name)?'d’':'de ')+name;
+const member=(p,desc='')=>`<button class="member" data-id="${p.id}">${avatar(p)}<span><b>${e(p.id===1&&!/^(Naissance|Décès)$/.test(desc)?FOUR:p.id===3||p.id===1?short(p):nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:desc==='Baptême'?p.baptism:desc==='Inhumation'?p.burial:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
 const ref=k=>{let s=S[k];return `<div class="ref"><b>${k}</b><div>${s.url?`<a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)} ${ic('external')}</a>`:e(s.title)}${s.url.includes('mail.google')?'<small>Gmail privé · compte du destinataire requis</small>':''}</div></div>`};
 const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800;
 let tab=0,mode=0,root=1,selected=1,depth=small()?4:6,pistes=true,hist=[],album=0,archive=0;
@@ -35,7 +36,7 @@ function kinProfile(){
 function profile(){
  if(selected===1)return kinProfile();
  const p=P[selected],pair=[p.father,p.mother].filter(allowed),c=Array.from(kids[selected]||[]),spouses=[...new Set(c.flatMap(i=>[P[i].father,P[i].mother].filter(n=>n&&n!==selected)))],pic=pics[selected];
- let details=[p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):'',p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):'',p.occupation?fact('tool','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('rings','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
+ let details=[p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):'',p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):'',p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):'',p.occupation?fact('tool','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('rings','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
  let drill=selected!==root&&pair.length;
  $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération${new Set(paths[selected].map(r=>r.length)).size>1?'s':''} ${[...new Set(paths[selected].map(r=>r.length))].sort((a,b)=>a-b).join(' et ')} · Sosa ${selected}</div>
  <div class="portrait" style="--tone:${color[branches[selected]]}">${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
@@ -69,7 +70,7 @@ function pick(id,center=false){
 function sources(n){let p=P[n];modal(e(nameOf(p)),`<p>${e(p.note||'Les références ci-dessous indiquent l’origine de cette fiche.')}</p>${tag(p)?'<p class="alert">'+tag(p)+'</p>':''}<h3 class="mt">Références</h3>${p.sources.map(ref).join('')}<button class="pill mt" data-show="${n}">Voir le chemin jusqu’à la fratrie</button>`)}
 function search(){modal('Rechercher',`<label class="find">${ic('search')}<input type="search" id="q" autocomplete="off" placeholder="Nom, lieu, métier, année ou n° Sosa"></label><div id="results"></div>`);$('#q').focus();$('#q').oninput=results;results()}
 function results(){
- let q=fold($('#q').value.trim()),a=q.split(/\s+/),all=q?people.filter(p=>a.every(t=>fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.baptism,p.baptismPlace,p.occupation,p.note,p.id===1?FOUR+' ingénieur informatique manager':''].join(' ')).includes(t))||String(p.id)===q).sort((a,b)=>Number(String(b.id)===q)-Number(String(a.id)===q)||Number(fold(short(b))===q)-Number(fold(short(a))===q)||Number(fold(nameOf(b)).includes(q))-Number(fold(nameOf(a)).includes(q))):[1,2,3,4,5,6,7].map(i=>P[i]);
+ let q=fold($('#q').value.trim()),a=q.split(/\s+/),all=q?people.filter(p=>a.every(t=>fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,p.id===1?FOUR+' ingénieur informatique manager':''].join(' ')).includes(t))||String(p.id)===q).sort((a,b)=>Number(String(b.id)===q)-Number(String(a.id)===q)||Number(fold(short(b))===q)-Number(fold(short(a))===q)||Number(fold(nameOf(b)).includes(q))-Number(fold(nameOf(a)).includes(q))):[1,2,3,4,5,6,7].map(i=>P[i]);
  const persons=q?relativeMatches(a):[];
  const passages=q?dossierResults(a):[];
  let proches=family.map((f,i)=>[f,i]).filter(([f])=>q&&a.every(t=>fold(f.flat(Infinity).join(' ')).includes(t)));

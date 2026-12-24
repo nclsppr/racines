@@ -79,6 +79,12 @@ marriage_refs.update({10:['KG7','KG8','LB1'],21:['KG9','KG10','SF1'],43:['SF2','
  344:['SF7'],345:['SF9'],346:['SF12','SF13'],347:['KG28','KG29'],348:['HZ348','HZ696'],677:['TJ1354','TJ1355'],
  690:['SF10'],692:['SF15','SF16','KG26','KG27'],693:['SF20','SF14'],695:['KG27','KG28'],1382:['SF17','SF18'],1383:['SF28','SF19'],708:['VH10'],709:['VH12','VH13'],710:['VH11','BK1'],1355:['TJ1355','TJ2710'],
  2766:['SF28','SF32','SF37'],2689:['TJ5378','TJ5379'],5532:['SF29','SF33'],11065:['SF29','SF30'],22128:['SF29']})
+birth_refs.update({196:['SC10'],197:['SC10'],198:['SC12'],199:['SC12']})
+death_refs.update({396:['SC22','SC12'],397:['SC20','SC21','SC12'],11354:['BT8','BT12']})
+marriage_refs.update({98:['SC10','SC11'],99:['SC12','SC13']})
+birth_refs.update({49:['SC9'],98:['SC3','SC4','SC1'],99:['SC14','SC15','SC1']})
+death_refs.update({98:['SC5'],196:['SC18','SC19','SC1'],199:['SC16','SC1','SC2'],5677:['BT6']})
+marriage_refs.update({49:['SC1','SC2'],2838:['BT1']})
 death_refs.update({2838:['VH12'],2832:['VH10'],2840:['VH11']})
 month = dict(zip("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
                  "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()))
@@ -284,6 +290,12 @@ raw('0 @U1@ SUBM')
 raw('1 NAME Nicolas Pieper')
 # Additional siblings in the same register, kept apart when the given names differ.
 other_children = [
+    (940031,2838,'Christine','MEYER','F','','Bitche','BT9 BT1',False,'Baptême inscrit à Bitche, famille de Hanviller.'),
+    (940032,2838,'Nicolas','MEYER','M','','Bitche','BT10 BT1',False,'Le registre de Bitche donne la date de baptême.'),
+    (940025,2838,'Apolline','MEYER','F','','','BT7 BT5 BT6 BT11 DBT4',False,'Fille de Georges Meyer et de Catherine Brücker. Son père assiste à son mariage à Bitche.'),
+    (940022,2838,'Catherine','MEYER','F','','Bitche','BT2 BT1',False,'Fille de Georges Meyer et de Catherine Brücker. Le registre de Bitche donne son baptême.'),
+    (940023,2838,'Anne','MEYER','F','','Bitche','BT3 BT1',False,'Le registre de Bitche donne son baptême.'),
+    (940024,2838,'Marguerite','MEYER','F','','Bitche','BT4 BT1',False,'Fille de Georges et Catherine de Hanviller. La date est celle du baptême.'),
     (940019,10,'Mathilde','BREYER','F','25 JUL 1886','Wadgassen (Sarre)','KG7 KG8 KG13',True,'Décédée deux jours après sa naissance selon le relevé de Wadgassen.'),
     (940020,10,'Johann','BREYER','M','13 JUN 1887','Wadgassen (Sarre)','KG7 KG8 KG14',True,'Le premier Johann meurt en août 1887. Un second enfant reçoit le même prénom en 1888.'),
     (940021,10,'Johann','BREYER','M','6 APR 1888','Wadgassen (Sarre)','KG7 KG8 KG15',True,'Second Johann dans la notice n° 4596. La naissance de Karl Johann à Falck en 1903 est distincte.'),
@@ -374,6 +386,17 @@ for n in sorted(ppl):
         occupation('Journalier',['TE25','TE26'],'1789','Téterchen')
         occupation('Charpentier',['LY36'],'','Téterchen')
         text_line(2,'NOTE','Dans la déclaration du décès du fils en 1871.')
+    if n in (392,394):occupation('Manœuvre',['SC10','SC11'],'1822')
+    if n==396:occupation('Journalier',['SC22','SC12'],'','Folkling')
+    if n==398:occupation('Journalier',['SC12','SC16'])
+    if n==98:
+        occupation('Journalier',['SC1'],'3 FEB 1852','Forbach')
+        occupation('Ouvrier aux forges',['SC5'],'17 OCT 1866','Stiring-Wendel')
+    if n==196:
+        occupation('Manœuvre',['SC3','SC4'],'11 APR 1823','Forbach')
+        occupation('Cordonnier',['SC18','SC1'])
+    if n==198:occupation('Manœuvre',['SC1','SC2'],'3 FEB 1852','Forbach')
+    if n==5677:event('BURI','5 DEC 1707','Schorbach',['BT6'])
     if n==385:event('BAPM','14 OCT 1757','Falck',['TE19'])
     if n==716:
         event('BAPM','17 AUG 1702','Heimsbrunn (Haut-Rhin)',['RM9'])
@@ -595,6 +618,11 @@ for i,f,given,sex,birth,death,town,ref in collateral:
 for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     person(i,given,surname,sex,private=False)
     if birth or i==940016:event('BIRT',birth,town,refs.split())
+    if i in (940022,940023,940024):
+        event('BAPM',{940022:'22 DEC 1664',940023:'9 OCT 1667',940024:'28 OCT 1670'}[i],town,refs.split())
+    if i in (940025,940031,940032):
+        event('BAPM',{940025:'7 JUN 1678',940031:'18 DEC 1661',940032:'22 APR 1675'}[i],town,refs.split())
+    if i==940025:raw('1 FAMS @F940025@')
     if i==940013:event('BAPM','30 NOV 1718',town,['TE10'])
     if i==940015:
         event('BAPM','DEC 1754',town,['TE21'])
@@ -608,6 +636,26 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     if doubt:raw('2 STAT challenged')
     text_line(1,'NOTE',note)
     cite(refs.split())
+person(940026,'Thomas','ANDRES','M',private=False)
+event('DEAT','27 NOV 1707','Hanviller',['BT5','BT7'])
+occupation('Artisan du bois',['BT7','BT5'])
+text_line(1,'NOTE','Originaire d’Eisenburg dans le diocèse d’Augsbourg, il meurt vers 33 ans et laisse trois enfants.')
+raw('1 FAMS @F940025@')
+raw('1 FAMC @F940026@')
+sibling(940029,'Frère',['BT7'])
+sibling(940030,'Frère',['BT7'])
+cite(['BT7','BT5','BT6'])
+for i,g,s,sex,desc in [
+ (940027,'Martin','ANDRES','M','Bourgeois d’Eisenburg, déjà décédé au mariage de Thomas.'),
+ (940028,'Barbe','BECK','F','Mère de Thomas selon son mariage à Bitche.'),
+ (940029,'Georges','ANDRES','M','Frère de Thomas, à Ormersviller en 1702.'),
+ (940030,'Joseph','ANDRES','M','Frère de Thomas, à Epping en 1702.')]:
+    person(i,g,s,sex,private=False)
+    if i==940027:event('DEAT','BEF 27 NOV 1702',refs=['BT7'])
+    if i in (940027,940028):raw('1 FAMS @F940026@')
+    else:sibling(940026,'Frère',['BT7'])
+    text_line(1,'NOTE',desc)
+    cite(['BT7'])
 person(930020,'Jacques','ALBRECHT','M',private=False)
 event('BAPM','7 JUL 1895','Guerting',['KP16'])
 event('DEAT','9 MAY 1968','Saint-Avold',['KP16'])
@@ -786,6 +834,16 @@ for family,h,w,refs in [
     else:event('MARR',refs=refs)
     cite(refs)
 
+raw('0 @F940025@ FAM')
+raw('1 HUSB @I940026@')
+raw('1 WIFE @I940025@')
+event('MARR','27 NOV 1702','Bitche',['BT7'])
+cite(['BT7','BT5'])
+raw('0 @F940026@ FAM')
+raw('1 HUSB @I940027@')
+raw('1 WIFE @I940028@')
+raw('1 CHIL @I940026@')
+cite(['BT7'])
 raw('0 @F920001@ FAM')
 raw('1 HUSB @I10@')
 raw('1 CHIL @I920001@')
@@ -961,7 +1019,7 @@ for child in (691,692,1391):
     assert f'1 CHIL @I{child}@' in records['@F691@']
     assert '1 FAMC @F691@' in records[f'@I{child}@']
 assert paths.count(88512)==3 and paths.count(700)==2
-for ch in (337,349,350,85,86,87,171,172,173,174,342,344,345,346,347,348,677,690,692,693,695,708,709,710,1355,1382,1383,2689,2766,5532,11065,22128,354,355,177,771,2,5,6,7,9,10,11,12,14,15,21,22,24,31,39,42,43,44,45,46,48,84,89,91,96,168,169,179,183,192,336,338,358,366,367,384,385,672,676,716,732,734,768,1344,1464):
+for ch in (98,99,49,2838,337,349,350,85,86,87,171,172,173,174,342,344,345,346,347,348,677,690,692,693,695,708,709,710,1355,1382,1383,2689,2766,5532,11065,22128,354,355,177,771,2,5,6,7,9,10,11,12,14,15,21,22,24,31,39,42,43,44,45,46,48,84,89,91,96,168,169,179,183,192,336,338,358,366,367,384,385,672,676,716,732,734,768,1344,1464):
     family=records[f'@F{aschild[ch]}@']
     assert family.count('1 MARR')==1
     assert '2 DATE '+datefr(ppl[ch]['wedding'].partition(' à ')[0]) in family
@@ -978,6 +1036,8 @@ added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
 added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930029))
 added_families+=sum(f'@F{i}@' in records for i in range(930001,930011))
 assert (added_relatives,added_families)==(35,14)
+added_relatives+=5
+added_families+=2
 assert '2 STAT challenged' not in records['@I930019@']
 for i in [930001,930003,*[r[0] for r in collateral if r[0]!=930019]]:
     assert '2 STAT challenged' in records[f'@I{i}@']

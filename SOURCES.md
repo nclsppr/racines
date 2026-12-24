@@ -861,6 +861,62 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BOD1 | [Bodacc B n° 191 • Dissolution de la Société Pieper Associés SARL, 2 octobre 2011](https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:B20110191835) | 0 |
 | BOD2 | [Bodacc B n° 125 • Radiation de la Société Pieper Associés SARL, 1er juillet 2012](https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:B201201251226) | 0 |
 | MAG3 | Témoignage de Nicolas Pieper • Marie-Jeanne à la tête de l’entreprise de couverture et du magasin après la mort de Willy, décembre 2026 | 0 |
+| BT1 | [AD Moselle • Bitche, mariage de Georges Meyer et de Catherine Brücker, 27 octobre 1660, en bas à gauche · 9 NUM /92EDGG1, vue 43](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/43) | 5 |
+| BT2 | [AD Moselle • Bitche, baptême de Catherine, 22 décembre 1664 · 9 NUM /92EDGG1, vue 11](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/11) | 2 |
+| BT3 | [AD Moselle • Bitche, baptême d’Anne, 9 octobre 1667 · 9 NUM /92EDGG1, vue 14](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/14) | 2 |
+| BT4 | [AD Moselle • Bitche, baptême de Marguerite, 28 octobre 1670 · 9 NUM /92EDGG1, vue 19](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/19) | 2 |
+| BT5 | [AD Moselle • Bitche, Thomas, gendre de Catherine, mort le 27 novembre 1707, p. 889 · 9 NUM /92EDGG5, vue 9](https://www.archives57.com/ark:/23948/1482609.1820540/dao/0/9) | 1 |
+| BT6 | [AD Moselle • Bitche, Catherine, femme de Georges Meyer, morte le 3 décembre 1707, p. 890 · 9 NUM /92EDGG5, vue 10](https://www.archives57.com/ark:/23948/1482609.1820540/dao/0/10) | 2 |
+| GWBT1 | [Généalogie de Greg Wolf • Jean Adam Meyer et Marie Mist](https://greg-wolf.com/ancetres/dat146.htm#0) | 4 |
+| GWBT2 | [Généalogie de Greg Wolf • Georges Meyer et Catherine Bricker](https://greg-wolf.com/ancetres/dat421.htm#17) | 7 |
+| GWBT3 | [Généalogie de Greg Wolf • Claude Mist et Marie Kirchner](https://greg-wolf.com/ancetres/dat141.htm#7) | 3 |
+| GWBT4 | [Généalogie de Greg Wolf • Thomas Andres et son épouse](https://greg-wolf.com/ancetres/dat87.htm#0) | 0 |
+| MO1 | [Saarländische Universitäts- und Landesbibliothek • Annuaire de la Sarre, 1927, II, Güchenbach, p. 269, colonne du milieu, Jakob Mohr](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/) | 1 |
+| MO2 | [Répertoire des localités de la province rhénane • Pflugscheid, commune et paroisse, p. 720](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=720) | 3 |
+| MO3 | [Archives diocésaines de Trèves • Inventaire des registres, Püttlingen, St. Sebastian, Kb 8, baptêmes 1881–1892, p. 328](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=330) | 1 |
+| MO4 | [Archives diocésaines de Trèves • Inventaire des registres, Riegelsberg-Güchenbach, St. Joseph, Kb 4 et Kb 6, mariages et décès, p. 345](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=347) | 2 |
+| MO5 | [Verein für Heimatkunde im Kreis Saarlouis • Püttlingen et Altenkessel, Jakob Mohr né en 1874, p. 435](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=435) | 1 |
+| SC1 | [AD Moselle • Forbach, mariage n° 24 de Charles Schmitt et Catherine Arnoul, 3 février 1852, en bas à droite · 9 NUM /230EC16, vue 566](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/566) | 7 |
+| SC2 | [AD Moselle • Forbach, suite du mariage n° 24 de 1852 · 9 NUM /230EC16, vue 567](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/567) | 7 |
+| SC3 | [AD Moselle • Forbach, naissance de Charles Schmitt du 11 avril 1823, en bas à droite · 9 NUM /230EC9, vue 151](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/151) | 3 |
+| SC4 | [AD Moselle • Forbach, fin de l’acte de naissance de Charles Schmitt · 9 NUM /230EC9, vue 152](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/152) | 3 |
+| SC5 | [AD Moselle • Stiring-Wendel, décès n° 361 de Charles Schmitt le 17 octobre 1866, en haut à gauche · 9 NUM /663EC2, vue 505](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/505) | 3 |
+| SC6 | [Ville de Stiring-Wendel • Verrerie-Sophie et la création de la commune en 1857](https://www.stiring-wendel.fr/la-ville/histoire/) | 1 |
+| SC7 | [Genealogie Online • Dancourt–Boudry, Catherine Arnould](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77192.php) | 1 |
+| SC8 | [Genealogie Online • Dancourt–Boudry, Charles Schmitt](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77211.php) | 1 |
+| BT7 | [AD Moselle • Bitche, mariage de Thomas Andres et Apolline Meyer, 27 novembre 1702, p. 222, premier acte · 9 NUM /92EDGG2, vue 115](https://www.archives57.com/ark:/23948/1482608.1820537/dao/0/115) | 2 |
+| SC9 | [AD Moselle • Forbach, naissance de Marguerite Schmitt n° 71, 16 mars 1854, page de gauche · 9 NUM /230EC17, vue 36](https://www.archives57.com/ark:/23948/1441251.1822557/dao/0/36) | 3 |
+| BT8 | [AD Moselle • Bitche, mort de Nicolas Brücker, maçon de Hanviller, le 22 février 1676, p. 124 · 9 NUM /92EDGG1, vue 66](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/66) | 2 |
+| BT9 | [AD Moselle • Bitche, baptême de Christine Meyer, 18 décembre 1661 · 9 NUM /92EDGG1, vue 8](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/8) | 2 |
+| BT10 | [AD Moselle • Bitche, baptême de Nicolas Meyer, 22 avril 1675 · 9 NUM /92EDGG1, vue 25](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/25) | 2 |
+| BT11 | [AD Moselle • Bitche, baptême d’Apolline Meyer, 7 juin 1678 · 9 NUM /92EDGG1, vue 37](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/37) | 2 |
+| BT12 | [Duden • Hornung, ancien nom du mois de février](https://www.duden.de/rechtschreibung/Februar) | 1 |
+| GWBT5 | [Greg Wolf • Nicolas Brücker et Marguerite Lespingier](https://greg-wolf.com/ancetres/dat573.htm#10) | 2 |
+| GWBT6 | [Greg Wolf • Famille de Frédéric Nicolas et Apolline](https://greg-wolf.com/ancetres/dat503.htm#0) | 2 |
+| GWBT7 | [Greg Wolf • Le meunier Alexandre Huber et Ève Stich](https://greg-wolf.com/ancetres/dat449.htm#4) | 3 |
+| DBT1 | [Geneanet • Arbre dbrauncourtot, Nicolas Brücker, renvoi à la reconstitution de René Messmer, n° 550](https://gw.geneanet.org/dbrauncourtot?lang=en&n=brucker+brucks&p=jean+nicolas) | 1 |
+| DBT2 | [Geneanet • Arbre dbrauncourtot, Marguerite Lespingier, testament signalé à Hanviller en 1685](https://gw.geneanet.org/dbrauncourtot?lang=en&n=lespingier&p=marguerite) | 2 |
+| DBT3 | [Geneanet • Arbre dbrauncourtot, Marie Mischler ou Mist](https://gw.geneanet.org/dbrauncourtot?lang=en&n=mischler+mist&p=marie) | 1 |
+| DBT4 | [Geneanet • Arbre dbrauncourtot, Apolline Meyer, mariages en 1702 et 1708](https://gw.geneanet.org/dbrauncourtot?lang=en&n=meyer&p=appoline) | 0 |
+| MO6 | [Archives diocésaines de Trèves • Köllerbach, Herz Jesu, inventaire p. 197, registres Kb 5 et 6, livre de familles OFb 2](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=199) | 1 |
+| SC10 | [AD Moselle • Forbach, mariage du 9 octobre 1822, Charles Schmitt et Anne Élisabeth Bodot, n° 202 · 9 NUM /230EC9, vue 85](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/85) | 7 |
+| SC11 | [AD Moselle • Forbach, marques des mariés, fin du n° 202 · 9 NUM /230EC9, vue 86](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/86) | 7 |
+| SC12 | [AD Moselle • Forbach, mariage du 2 septembre 1823 de Guillaume Arnould et Louise Walter, n° 173 · 9 NUM /230EC9, vue 191](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/191) | 7 |
+| SC13 | [AD Moselle • Forbach, suite du mariage n° 173 de 1823 · 9 NUM /230EC9, vue 192](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/192) | 7 |
+| SC14 | [AD Moselle • Forbach, naissance de Catherine, 15 mars 1825, n° 63 · 9 NUM /230EC24, vue 169](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/169) | 3 |
+| SC15 | [AD Moselle • Forbach, fin de l’acte de naissance n° 63 · 9 NUM /230EC24, vue 170](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/170) | 2 |
+| SC16 | [AD Moselle • Forbach, décès n° 115 de Louise Walter le 27 mai 1846, en haut à droite · 9 NUM /230EC14, vue 221](https://www.archives57.com/ark:/23948/1441248.1822554/dao/0/221) | 5 |
+| SC17 | [Mapcarta • Localité de Verrerie-Sophie, coordonnées arrondies](https://mapcarta.com/fr/36980984) | 0 |
+| VSO1 | [Christian Schmitt • Les Schmid verriers, Eugène, ses métiers et ses deux fils prénommés Charles](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/eugene.html) | 3 |
+| VSO2 | [Christian Schmitt • Les Schmid verriers, Portrait de Nicolas et filiation des deux frères de Moyeuvre](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html) | 5 |
+| VSO3 | [Christian Schmitt • Les Schmid verriers, Jean Schmitt et la cité Saint-Robert](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-schmitt.html) | 0 |
+| VSO4 | [Christian Schmitt • Les Schmid verriers, Les verriers de Bubenbach à Forbach, 1759](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/l.html) | 0 |
+| VSO5 | [Christian Schmitt • Les Schmid verriers, Portrait de François-Charles et de sa famille](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/francois.html) | 0 |
+| SC18 | [AD Moselle • Forbach, décès du cordonnier Charles Schmitt, n° 154, 6 août 1828 · 9 NUM /230EC24, vue 616](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/616) | 4 |
+| SC19 | [AD Moselle • Forbach, fin de l’acte n° 154, 1828 · 9 NUM /230EC24, vue 617](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/617) | 3 |
+| SC20 | [AD Moselle • Folkling, décès d’Anne Barbier, le 7 janvier 1814 · 9 NUM /225EC3, vue 3](https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/3) | 3 |
+| SC21 | [AD Moselle • Folkling, suite de l’acte de décès d’Anne Barbier · 9 NUM /225EC3, vue 4](https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/4) | 3 |
+| SC22 | [AD Moselle • Folkling, décès de Guillaume Arnu, le 6 février 1814 · 9 NUM /225EC3, vue 6](https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/6) | 3 |
 
 ## Pistes annexes
 

@@ -1098,6 +1098,78 @@ François Sacksteder et Gertrude Altmaier se marient à Falck le 22 janvier 1721
 
 Sources · [TE27](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/83) · [TE29](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/7) · [TE21](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/101) · [TE22](https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/28) · [TE34](https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&oc=5&p=marguerite) · [TE35](https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&oc=1&p=anne+marguerite) · [TE31](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/74) · [TE28](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/168) · [TE30](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/26) · [TE32](https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&p=francois) · [TE33](https://gw.geneanet.org/ejacobs?lang=en&n=altmayer&p=gertrude)
 
+### De Verrerie-Sophie aux forges de Stiring
+
+Le 3 février 1852 à Forbach, Charles Schmitt et Catherine Arnoul se marient. Lui a 28 ans et travaille à la journée, elle en a 26. Tous deux viennent de Verrerie-Sophie, alors rattaché à Forbach. Le registre des naissances y situe Charles à une heure du matin le 11 avril 1823. Le mariage donne le 15 mars 1825 pour Catherine. En 1866, les voisins qui viennent déclarer le décès de Charles le connaissent comme leur compagnon de travail aux forges. Le nom de ce couple revient au mariage de Marguerite Schmitt avec Peter Leidinger en 1874.
+
+Sources · [SC1](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/566) · [SC2](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/567) · [SC3](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/151) · [SC4](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/152) · [SC5](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/505) · [SC6](https://www.stiring-wendel.fr/la-ville/histoire/) · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44) · [LY28](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/135) · [SC7](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77192.php) · [SC8](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77211.php)
+
+### Les parents des mariés de 1852
+
+Les mariés ont perdu chacun un parent. Du côté de Charles, sa mère Élisabeth Bodo est présente. Son père Charles, manœuvre à la naissance de son fils, est dit cordonnier dans le mariage. Du côté de Catherine, son père Guillaume est manœuvre. Sa mère Louise Walter est morte le 27 mai 1846 selon l’acte. Le nom Walter revient bien plus tard avec Rose. À ce jour, aucun acte ne relie ces deux femmes.
+
+Sources · [SC1](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/566) · [SC2](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/567) · [SC3](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/151) · [SC4](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/152)
+
+### Élisabeth ou Catherine Bodo
+
+Le 17 octobre 1866 à trois heures du matin, Charles meurt chez lui à 43 ans. Les deux voisins qui déclarent sa mort donnent à la fois le bon prénom de son épouse et le nom de famille de sa mère. Mais ils appellent cette dernière Catherine. À son mariage, sa mère était là, sous le prénom d’Élisabeth, déjà donné à sa naissance. C’est celui que retient l’arbre.
+
+Sources · [SC5](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/505) · [SC1](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/566) · [SC2](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/567) · [SC3](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/151) · [SC4](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/152)
+
+### Les Mohr à Pflugscheid
+
+Le 2 janvier 1904, lorsque Margareta Mohr se marie à Sainte-Marie-aux-Chênes, son père Jakob et sa mère Anna Weis habitent Pflugscheid. Le hameau dépend alors de Güchenbach. En 1927, à la rubrique de cette commune, on lit « Mohr Jakob, pens. Bergmann, Kurzestr. 2. ». C’est un ancien mineur. Le métier et le lieu concordent, mais l’annuaire ne cite ni épouse ni fille. Un autre Jakob Mohr, né en 1874 et marié à Maria Dörr, n’avait que neuf ans à la naissance de Margareta.
+
+Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY24](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/83) · [MO2](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=720) · [MO1](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/) · [MO5](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=435)
+
+### Les registres paroissiaux des Mohr
+
+Le mariage situe la naissance de Margareta à Püttlingen le 29 septembre 1883. Le registre des baptêmes de Saint-Sébastien, Kb 8, couvre cette année. Pour ses parents, on peut chercher à Saint-Joseph de Riegelsberg-Güchenbach, dans le registre Kb 6 des décès de 1887 à 1945. Si les parents vivaient déjà à Pflugscheid en 1883, il faut aussi consulter la paroisse de Köllerbach, dont relevait le hameau. Les inventaires donnent les cotes. Il reste à y retrouver la famille.
+
+Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [MO2](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=720) · [MO3](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=330) · [MO4](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=347) · [MO6](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=199)
+
+### Marguerite, dix heures du soir à Verrerie-Sophie
+
+Le vendredi 17 mars 1854 à trois heures de l’après-midi, Charles Schmitt vient à Forbach déclarer sa fille Marguerite. Catherine Arnoul a accouché la veille à dix heures du soir, chez eux à Verrerie-Sophie. Charles est journalier. À la fin de l’acte, il déclare ne pas savoir signer. Vingt ans plus tard, les noms et la date se retrouvent dans le mariage avec Peter Leidinger, à Stiring-Wendel.
+
+Sources · [SC9](https://www.archives57.com/ark:/23948/1441251.1822557/dao/0/36) · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44) · [LY28](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/135) · [SC1](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/566) · [SC6](https://www.stiring-wendel.fr/la-ville/histoire/)
+
+### Deux marques en octobre 1822
+
+Eugène Schmitt, manœuvre, vient au mariage de son fils Charles à Forbach. Le jeune homme est né à Verrerie-Sophie le 27 mai 1798. Ses deux parents portent le même nom, Schmitt. Anne Élisabeth Bodot est née le 10 décembre 1800 à Saint-Jean, à Sarrebruck. Son père Christophe travaille à Verrerie-Sophie. Au bas de l’acte du 9 octobre 1822, les deux époux font leur marque.
+
+Sources · [SC10](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/85) · [SC11](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/86) · [SC3](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/151) · [SC4](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/152)
+
+### De Folkling à Verrerie-Sophie
+
+Le 2 septembre 1823, Guillaume Arnould épouse Louise Walter, veuve d’Antoine Zimmer. Elle a 38 ans et lui 22. Guillaume a perdu ses parents à un mois d’intervalle en 1814. Sa mère Anne Barbier est morte le 7 janvier, son père Jean Guillaume le 6 février. À Folkling, ce sont les mêmes deux amis qui déclarent les deux décès, à trente jours d’intervalle. Le garçon n’avait pas encore treize ans. Les parents de Louise, Jean Adam Walter et Élisabeth Schmitt, sont eux aussi décédés avant la noce.
+
+Sources · [SC12](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/191) · [SC13](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/192) · [SC16](https://www.archives57.com/ark:/23948/1441248.1822554/dao/0/221) · [SC20](https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/3) · [SC21](https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/4) · [SC22](https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/6)
+
+### Le garde champêtre et le journalier
+
+La naissance de Catherine à six heures du matin le 15 mars 1825 nous ramène à la maison de Guillaume et Louise, à Verrerie-Sophie. Vingt et un ans plus tard, le 28 mai 1846, Guillaume se rend à la mairie avec Pierre Klein, garde champêtre. Louise est morte la veille à dix heures et demie du soir. Les noms de ses deux parents figurent encore dans l’acte.
+
+Sources · [SC14](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/169) · [SC15](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/170) · [SC16](https://www.archives57.com/ark:/23948/1441248.1822554/dao/0/221) · [SC12](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/191) · [SC13](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/192)
+
+### Un instituteur et un mineur pour témoins
+
+À Sainte-Marie-aux-Chênes en janvier 1904, Margareta et Johann habitent déjà la même commune. Les deux témoins sont Karl Berdin, instituteur de 26 ans, et Peter Karl Melchior, mineur de 40 ans. Lui signe en inversant ses prénoms. La jeune femme signe « Margareta Leydinger geb. Mohr », en réunissant son nom d’épouse et son nom de naissance.
+
+Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY24](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/83)
+
+### Deux fils prénommés Charles
+
+Christian Schmitt raconte que deux fils d’Eugène ont porté le prénom Charles. L’un vendait du verre sur les routes. L’autre, fils de Marguerite Schmitt, est le cordonnier né en 1798 que l’on retrouve à la fois dans son propre mariage et dans celui de son fils. Au décès du cordonnier, le 6 août 1828, ses amis lui donnent 33 ans. Les dates de son mariage conduisent à trente ans. Le récit rapporte aussi qu’Eugène a acquis un moulin à Merlebach en 1776. Il reste à retrouver le contrat pour savoir ce qu’il en a fait.
+
+Sources · [SC10](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/85) · [SC11](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/86) · [SC1](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/566) · [SC18](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/616) · [SC19](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/617) · [VSO1](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/eugene.html) · [VSO2](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html)
+
+### Un village entre deux communes
+
+Le 3 juin 1857, une loi détache Verrerie-Sophie et Styring de Forbach pour former Stiring-Wendel. La nouvelle commune compte 1 884 habitants, dont 770 à Verrerie-Sophie. Six des seize sièges du premier conseil reviennent à cette section. Marguerite a trois ans. Sa naissance se lit à Forbach, son mariage à Stiring-Wendel. Le changement de registre ne prouve aucun déménagement.
+
+Sources · [SC6](https://www.stiring-wendel.fr/la-ville/histoire/) · [SC17](https://mapcarta.com/fr/36980984) · [SC9](https://www.archives57.com/ark:/23948/1441251.1822557/dao/0/36) · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44)
+
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
 De Suzanne Bonhomme à deux foyers situés vers 1590. En suivant sa mère, on retrouve aussi les meuniers de Ditschwiller.
@@ -1418,15 +1490,15 @@ Sources · [VH16](https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/15
 
 ### Le mariage de Bitche en 1660
 
-Selon Hubert Betting, Jean Adam est fils de Georges Meyer et Catherine Brucker, mariés à Bitche le 27 octobre 1660. Les années proposées pour leurs naissances leur donneraient dix-sept et dix-huit ans au mariage. Le relevé présente Georges comme laboureur, né à Loutzviller et mort à Hanviller en 1716. Catherine y serait morte en 1707. La famille de Marie Mist remonterait, elle, à Claude Mist et Marie Kirschner.
+Le 27 octobre 1660, le prêtre de Bitche marie Georges Meyer, d’Eschviller, à Catherine Brücker, de Hanviller. Il donne le prénom du père de Catherine, Nicolas. Il ne dit rien des parents de Georges. Deux généalogies font de ces époux les parents de Jean Adam Meyer et proposent pour son épouse Marie Mist, fille du laboureur Claude Mist et de Marie Kirchner ou Kirschner. Le mariage de 1660 laisse ces filiations ouvertes.
 
-Sources · [HB2838](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=5&p=jean+adam) · [HB2839](https://gw.geneanet.org/hbetting?lang=en&n=mist&p=marie) · [HB5676](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=3&p=georges) · [HB5677](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=5&p=catherine) · [HB5678](https://gw.geneanet.org/hbetting?lang=en&n=mist&p=claude) · [HB5679](https://gw.geneanet.org/hbetting?lang=en&n=kirschner&p=marie)
+Sources · [BT1](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/43) · [GWBT1](https://greg-wolf.com/ancetres/dat146.htm#0) · [GWBT2](https://greg-wolf.com/ancetres/dat421.htm#17) · [GWBT3](https://greg-wolf.com/ancetres/dat141.htm#7) · [HB2838](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=5&p=jean+adam) · [HB2839](https://gw.geneanet.org/hbetting?lang=en&n=mist&p=marie) · [HB5676](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=3&p=georges) · [HB5677](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=5&p=catherine) · [HB5678](https://gw.geneanet.org/hbetting?lang=en&n=mist&p=claude) · [HB5679](https://gw.geneanet.org/hbetting?lang=en&n=kirschner&p=marie)
 
 ### Un tailleur d’habits et un maçon
 
-Le père de Georges serait Nicolas Frédéric Meyer, tailleur d’habits, marié à Appoline Stich à Volmunster le 27 novembre 1637. Celui de Catherine serait Jean Nicolas Brucker, maçon originaire du Tyrol, marié à Marguerite Lespingier. Le relevé donne le 22 février 1676 pour la mort à Hanviller du maçon et celle de son beau-père Jean Nicolas Lespingier. Le second décès demande une vérification particulière.
+Le père de Georges serait Nicolas Frédéric Meyer, tailleur d’habits, marié à Appoline Stich à Volmunster le 27 novembre 1637. Le père de Catherine est Nicolas Brücker. La mention de son métier de maçon se lit dans le registre de 1676. Les relevés proposent Marguerite Lespingier pour épouse et situent sa famille au Tyrol. La mort du beau-père présumé de Nicolas, placée au même jour que celle du maçon, demande une autre preuve.
 
-Sources · [HB5676](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=3&p=georges) · [HB5677](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=5&p=catherine) · [HB11352](https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=nicolas+frederic) · [HB11353](https://gw.geneanet.org/hbetting?lang=en&n=stich&p=appoline) · [HB11354](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=3&p=jean+nicolas) · [HB11355](https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=marguerite) · [HB22710](https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=jean+nicolas)
+Sources · [BT1](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/43) · [BT8](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/66) · [DBT1](https://gw.geneanet.org/dbrauncourtot?lang=en&n=brucker+brucks&p=jean+nicolas) · [HB5676](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=3&p=georges) · [HB5677](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=5&p=catherine) · [HB11352](https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=nicolas+frederic) · [HB11353](https://gw.geneanet.org/hbetting?lang=en&n=stich&p=appoline) · [HB11354](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=3&p=jean+nicolas) · [HB11355](https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=marguerite) · [HB22710](https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=jean+nicolas)
 
 ### Deux meuniers au début du XVIIᵉ siècle
 
@@ -1469,6 +1541,36 @@ Sources · [RM1](https://gw.geneanet.org/anniedupere1?lang=en&n=rimlinger&oc=1&p
 Le 26 février 1692 à Heimsbrunn, le mariage de Nicolas Rimelin et de Maria Meyerin donne les prénoms des deux pères. Celui de Nicolas est Jean Thiébaut. Celui de Maria, Jean Meyer, est juré du lieu. Le curé mentionne une dispense de consanguinité au quatrième degré obtenue à Lucerne. On retrouve les époux au baptême d’Anna Maria en octobre 1698, puis de Vincent en 1702. Dans le registre précédent, un Nicolas baptisé en 1667 a lui aussi pour père Jean Thiébaut. Sa mère s’appelle Madeleine. Le 4 février 1663, un mariage unit un Jean Thiébaut de Heimsbrunn à une Madeleine de Galfingue. Le nom de famille dans cette ligne ne suffit pas pour leur attribuer ce mariage.
 
 Sources · [RM14](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/e9e00d6a-1574-45da-ac97-93dbd08fc18e) · [RM15](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/7c99c5f5-fa18-4741-b5f8-68526440af10) · [RM9](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/5c78877d-c2ec-4f7e-80dc-1399c50fff8c) · [RM16](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/1dfacbe1-abb8-49e2-8e0d-151886a8e34c) · [RM17](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/3022e603-8d64-4d3b-8c91-4c52cf73df5d) · [RM18](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/c0554430-d97b-435b-81db-59255fc86be1)
+
+### Six baptêmes à Bitche
+
+Dans le registre de Bitche, six baptêmes jalonnent la vie du couple. Christine est baptisée le 18 décembre 1661, Catherine le 22 décembre 1664, Anne le 9 octobre 1667 et Marguerite le 28 octobre 1670. Suivent Nicolas le 22 avril 1675 puis Apolline le 7 juin 1678. On cherche encore le baptême de Jean Adam, placé dans cette famille par deux généalogistes.
+
+Sources · [BT1](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/43) · [BT2](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/11) · [BT3](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/14) · [BT4](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/19) · [BT9](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/8) · [BT10](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/25) · [BT11](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/37) · [DBT4](https://gw.geneanet.org/dbrauncourtot?lang=en&n=meyer&p=appoline) · [GWBT1](https://greg-wolf.com/ancetres/dat146.htm#0) · [HB2838](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=5&p=jean+adam)
+
+### Deux deuils à Hanviller
+
+À la fin de novembre 1707, Thomas, artisan du bois à Hanviller, meurt à environ 33 ans et laisse trois enfants. Le 3 décembre, sa belle-mère Catherine Brücker, âgée d’environ 65 ans, meurt à son tour. Deux jours plus tard, on l’enterre à Schorbach. Le curé prend la peine de préciser qu’elle repose auprès de Thomas. Pour retrouver les deux familles, il suffit de tourner la page.
+
+Sources · [BT5](https://www.archives57.com/ark:/23948/1482609.1820540/dao/0/9) · [BT6](https://www.archives57.com/ark:/23948/1482609.1820540/dao/0/10)
+
+### Cinq ans jour pour jour
+
+Le 27 novembre 1702, le père d’Apolline Meyer assiste à son mariage à Bitche. Thomas Andres, artisan du bois, est originaire d’Eisenburg, dans le diocèse d’Augsbourg. Ses deux frères font le déplacement, Georges depuis Ormersviller et Joseph depuis Epping. Une main a ajouté dans la marge la date du décès de Thomas, le 27 novembre 1707. Elle tombe cinq ans jour pour jour après la noce. Le registre de décès confirme la date. Le mariage fixe aussi le prénom d’Apolline et le nom de ses deux parents.
+
+Sources · [BT7](https://www.archives57.com/ark:/23948/1482608.1820537/dao/0/115) · [BT5](https://www.archives57.com/ark:/23948/1482609.1820540/dao/0/9) · [BT6](https://www.archives57.com/ark:/23948/1482609.1820540/dao/0/10) · [GWBT4](https://greg-wolf.com/ancetres/dat87.htm#0)
+
+### Un maçon au mois de Hornung
+
+Dans le registre de Bitche, le curé écrit « 22. Hornung » pour le jour où meurt le maçon Nicolas Brücker à Hanviller. Hornung est un ancien nom allemand du mois de février. La date se lit donc 22 février 1676. Le 27 octobre 1660, le prêtre avait déjà donné ce prénom au père de Catherine. Pour placer le berceau de la famille au Tyrol, il faudra un autre document.
+
+Sources · [BT8](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/66) · [BT12](https://www.duden.de/rechtschreibung/Februar) · [BT1](https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/43) · [DBT1](https://gw.geneanet.org/dbrauncourtot?lang=en&n=brucker+brucks&p=jean+nicolas) · [GWBT5](https://greg-wolf.com/ancetres/dat573.htm#10)
+
+### De l’acte à la reconstitution de famille
+
+René Messmer, dans sa reconstitution des familles de Bitche, est cité à propos de Marguerite Lespingier. Une notice signale un testament en 1685. Un testament ne date pas la mort de la personne. Pour Nicolas Frédéric Meyer, les arbres divergent de plus de vingt ans sur la date du décès. Ces dates ne figurent plus comme certaines dans la chronologie.
+
+Sources · [DBT1](https://gw.geneanet.org/dbrauncourtot?lang=en&n=brucker+brucks&p=jean+nicolas) · [DBT2](https://gw.geneanet.org/dbrauncourtot?lang=en&n=lespingier&p=marguerite) · [HB11355](https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=marguerite) · [HB11352](https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=nicolas+frederic) · [GWBT6](https://greg-wolf.com/ancetres/dat503.htm#0) · [GWBT7](https://greg-wolf.com/ancetres/dat449.htm#4) · [DBT3](https://gw.geneanet.org/dbrauncourtot?lang=en&n=mischler+mist&p=marie)
 
 ## [Les Breyer, de la Sarre au Limbourg](https://racines.pieper.fr/#sarre)
 

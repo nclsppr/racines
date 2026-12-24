@@ -6,7 +6,7 @@ function go(n){
  $('#tree').hidden=$('#extra').hidden=!!n;$('#page').hidden=!n;
  $('#sky').style.setProperty('--art','url("'+banners[n]+'")');
  $('#title').textContent=titles[n];document.title=n?titles[n]+' · Racines':'Racines · La famille de Gérard et Chantal Pieper';
- $('#sub').innerHTML=[`<span>L’arbre de</span>${kinOrder.map(i=>`<button data-family="${i}">${family[i][0]}</button>`).join('')}`,familyTab===2?kinList.length+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, Elisabeth, Emilie, Magali et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
+ $('#sub').innerHTML=[`<span>L’arbre de</span>${kinOrder.map(i=>`<button data-family="${i}">${family[i][0]}</button>`).join('')}`,familyTab===2?kinList.length+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, Elisabeth, Emilie, Magali et leurs familles',Object.keys(towns).length+' lieux dans l’histoire familiale','L’ascendance et les proches, des dates les plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives][n]():'';
  if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${people.length}</b> fiches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button></div><div class="trailers">
  <button class="tile" data-act="story">${img('metier-13','','loading="lazy"')}<span class="cap"><b>Les emmurés de Merlebach</b><small>Le récit d’avril 1962</small></span></button>
@@ -70,7 +70,7 @@ document.addEventListener('click',ev=>{
  if(d.job)return jobCard(+d.job);
  if(d.family){familyTab=0;go(1);let card=$('#fam'+d.family);card.scrollIntoView({block:'center'});card.classList.add('spot');return}
  if(d.mode){if(mode===+d.mode)return;remember();mode=+d.mode;let a=paths[selected][0];if(mode){root=1;spaceDepth=18;grow3=true}else if(!paths[selected].some(r=>r.includes(root)&&r.length-r.indexOf(root)<=depth))root=a[Math.max(0,a.length-3)];fit(false);return renderTree()}
- if(d.town){town=d.town;drawMap();return}
+ if(d.town){town=d.town;drawMap();$('#towns').scrollTop=0;if(!ev.detail)$('#map [aria-pressed=true]').focus({preventScroll:true});return}
  if(d.map){if(+d.map===0){tx=ty=0;mapScale=1}else{let old=mapScale;mapScale=Math.min(8,Math.max(1,mapScale*+d.map));tx*=mapScale/old;ty*=mapScale/old}drawMap();return}
  switch(d.act){
  case 'dossiers':familySide='all';familyTab=1;go(1);break;case 'story':story();break;case 'tree':toTree();break;case 'descend':sky3?sky3.dive(1986):toTree();break;case 'surface':scrollTo({top:0,behavior:'smooth'});break;
@@ -85,8 +85,11 @@ document.addEventListener('change',ev=>{
  let {id,value,checked}=ev.target;
  if(id==='gens'){remember();if(mode)spaceDepth=+value;else depth=+value;if(!paths[selected].some(r=>r.includes(root)&&r.length-r.indexOf(root)<=+value))selected=root;fit(false);renderTree()}
  if(id==='pistes'){remember();pistes=checked;if(!allowed(root))root=1;if(!allowed(selected))selected=root;renderTree()}
- if(id==='town'){town=value;tx=ty=0;mapScale=1;drawMap()}
- if(id==='when'||id==='etype'){if(id==='when')century=+value;else kind=value;go(3)}
+ if(id==='town'){town=value;tx=ty=0;mapScale=1;drawMap();$('#towns').scrollTop=0}
+ if(['when','etype','scope'].includes(id)){
+  if(id==='when')century=+value;else if(id==='etype')kind=value;else scope=value;
+  $('#page').innerHTML=chrono();$('#'+id).focus({preventScroll:true});
+ }
 });
 document.addEventListener('input',ev=>{if(ev.target.id==='kin-query')$('#kin-results').innerHTML=relativeResults(ev.target.value);if(ev.target.id==='filter')$$('#sources .ref').forEach(r=>r.hidden=!fold(r.textContent).includes(fold(ev.target.value)))});
 document.addEventListener('keydown',ev=>{
@@ -95,7 +98,7 @@ document.addEventListener('keydown',ev=>{
  if(A.open){if(A.classList.contains('photo')&&['ArrowRight','ArrowLeft'].includes(ev.key))light(photoIndex(+A.dataset.photo+(ev.key==='ArrowRight'?1:-1)));return}
  if(ev.key==='/'){ev.preventDefault();search()}
  if(ev.key==='Escape')expand(false);
- if(ev.target.matches('.sector')&&['Enter',' '].includes(ev.key)){ev.preventDefault();ev.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
+ if(ev.target.matches('.sector,[data-town]')&&['Enter',' '].includes(ev.key)){ev.preventDefault();ev.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
 });
 A.onclick=ev=>{if(ev.target===A)A.close()};
 for(let k of Object.keys(images).filter(k=>k.startsWith('metier-')))document.documentElement.style.setProperty('--'+k,'url("'+(lite[k]||images[k])+'")');
@@ -104,6 +107,10 @@ go(0);
 // Les liens vers un dossier ouvrent la bonne rubrique, y compris hors ligne.
 function openReference(){
  const key=location.hash.slice(1);
+ if(key==='atlas')return go(2);
+ if(['chrono','chronoyvette','chronolucien','chronowilly','chronoliliane','chronoproches'].includes(key)){
+  scope=key==='chronoproches'?'kin':key.slice(6)||'all';century=0;kind='';return go(3);
+ }
  if(key==='proches'||(/^proche-\d+$/.test(key)&&Object.hasOwn(relatives,key.slice(7)))){
    familyTab=2;go(1);
    if(key!=='proches')relativePage(+key.slice(7));
@@ -117,6 +124,7 @@ function openReference(){
  if(key==='arbrefalck')return branchTree(192);
  if(key==='arbrekupper')return branchTree(44);
  if(key==='arbremeyer')return branchTree(354);
+ if(key==='arbreschmitt')return branchTree(49);
  if(key==='arbrelucien')return branchTree(6);
  if(key==='arbrebonhomme')return branchTree(183);
  if(Object.hasOwn(passagesDirects,key)){

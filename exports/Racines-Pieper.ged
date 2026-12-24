@@ -1065,10 +1065,10 @@
 1 FAMC @F24@
 1 FAMS @F12@
 1 NOTE Père probable d’Émile. Son père déclare la naissance de Johann à sept heures du matin et signe Leidinger. Au mariage de 1904, Jean signe avec un y. Son matricule 538 le décrit blond aux yeux bleus, mesurant 1,67 m. Un fils Johan
-2 CONC n naît en août 1904.
+2 CONC n naît en août 1904. Au mariage il habite déjà Sainte-Marie-aux-Chênes, comme Margareta.
+1 SOUR @SLY23@
 1 SOUR @SLY84@
 1 SOUR @SLY26@
-1 SOUR @SLY23@
 1 SOUR @SLY24@
 1 SOUR @SLY25@
 1 SOUR @SLY52@
@@ -1092,8 +1092,11 @@
 2 SOUR @SLY23@
 1 FAMC @F25@
 1 FAMS @F12@
-1 NOTE Mère probable d’Émile. Margareta, domestique, signe son acte de mariage en 1904. Ses parents habitent alors Pflugscheid. Le couple déclare son fils Johann en août.
+1 NOTE Mère probable d’Émile. Domestique à Sainte-Marie-aux-Chênes, elle signe « Margareta Leydinger geb. Mohr » en janvier 1904. Ses parents sont à Pflugscheid. Le couple déclare son fils Johann en août.
 1 SOUR @SLY23@
+1 SOUR @SMO6@
+1 SOUR @SMO3@
+1 SOUR @SMO2@
 1 SOUR @SLY24@
 1 SOUR @SLY25@
 1 SOUR @SFI19@
@@ -1712,11 +1715,19 @@
 2 GIVN Marguerite
 2 SURN SCHMITT
 1 SEX F
+1 BIRT
+2 DATE 16 MAR 1854
+2 PLAC Verrerie-Sophie (Forbach)
+2 SOUR @SSC9@
 1 FAMC @F49@
 1 FAMS @F24@
-1 NOTE Margaretha Schmitt au mariage et à la déclaration du décès de Peter. Elle vit à Moyeuvre-Grande en 1904. Le matricule de Jean indique Schmidt.
+1 NOTE Née à dix heures du soir au domicile de ses parents. Son père la déclare le 17 mars et dit ne pas savoir signer. Au mariage avec Peter et à la déclaration du décès de ce dernier, elle est inscrite Margaretha Schmitt. En 1904 ell
+2 CONC e vit à Moyeuvre-Grande. Le matricule de Jean dit Schmidt.
+1 SOUR @SSC9@
 1 SOUR @SLY27@
 1 SOUR @SLY28@
+1 SOUR @SSC1@
+1 SOUR @SSC2@
 1 SOUR @SLY26@
 1 SOUR @SLY53@
 1 SOUR @SLY23@
@@ -1731,8 +1742,12 @@
 2 PLAC Pflugscheid, Sarre, Allemagne
 2 SOUR @SLY23@
 1 FAMS @F25@
-1 NOTE Mineur domicilié à Pflugscheid avec Anna Weis au mariage de leur fille en 1904.
+1 NOTE Mineur domicilié à Pflugscheid avec Anna Weis au mariage de leur fille en 1904. Le mineur retraité de Güchenbach en 1927 est un candidat. L’annuaire ne cite aucun membre de sa famille.
 1 SOUR @SLY23@
+1 SOUR @SMO2@
+1 SOUR @SMO1@
+1 SOUR @SMO4@
+1 SOUR @SMO5@
 0 @I51@ INDI
 1 NAME Anna /WEIS/
 2 GIVN Anna
@@ -1740,6 +1755,8 @@
 1 SEX F
 1 FAMS @F25@
 1 NOTE À Pflugscheid en 1904, selon le mariage de Margareta.
+1 SOUR @SMO2@
+1 SOUR @SMO4@
 1 SOUR @SLY23@
 0 @I56@ INDI
 1 NAME François Germain Joseph /CROUVOISIER/
@@ -2553,21 +2570,69 @@
 1 SOUR @SLY29@
 1 SOUR @SLY53@
 0 @I98@ INDI
-1 NAME Carl /SCHMITT/
-2 GIVN Carl
+1 NAME Charles /SCHMITT/
+2 GIVN Charles
 2 SURN SCHMITT
 1 SEX M
+1 BIRT
+2 DATE 11 APR 1823
+2 PLAC Verrerie-Sophie (Forbach)
+2 SOUR @SSC3@
+2 SOUR @SSC4@
+2 SOUR @SSC1@
+1 DEAT
+2 DATE 17 OCT 1866
+2 PLAC Stiring-Wendel
+2 SOUR @SSC5@
+1 OCCU Journalier
+2 DATE 3 FEB 1852
+2 PLAC Forbach
+2 SOUR @SSC1@
+1 OCCU Ouvrier aux forges
+2 DATE 17 OCT 1866
+2 PLAC Stiring-Wendel
+2 SOUR @SSC5@
+1 FAMC @F98@
 1 FAMS @F49@
-1 NOTE Nommé au mariage de sa fille Margaretha et de Peter Leidinger.
+1 NOTE Né à une heure du matin à Verrerie-Sophie. Charles est journalier en 1852. En 1866, ses voisins des forges déclarent qu’il est mort à son domicile à trois heures du matin, à 43 ans. Le prénom de sa mère diffère selon les acte
+2 CONC s.
+1 SOUR @SSC3@
+1 SOUR @SSC4@
+1 SOUR @SSC10@
+1 SOUR @SSC11@
+1 SOUR @SVSO2@
+1 SOUR @SSC9@
+1 SOUR @SSC1@
+1 SOUR @SSC2@
+1 SOUR @SSC5@
 1 SOUR @SLY27@
+1 SOUR @SSC6@
+1 SOUR @SSC8@
 0 @I99@ INDI
-1 NAME Catharina /ARNOULD/
-2 GIVN Catharina
+1 NAME Catherine /ARNOULD/
+2 GIVN Catherine
 2 SURN ARNOULD
 1 SEX F
+1 BIRT
+2 DATE 15 MAR 1825
+2 PLAC Verrerie-Sophie (Forbach)
+2 SOUR @SSC14@
+2 SOUR @SSC15@
+2 SOUR @SSC1@
+1 FAMC @F99@
 1 FAMS @F49@
-1 NOTE Mère de Margaretha, selon son mariage à Stiring-Wendel.
+1 NOTE Née à six heures du matin. Le nom de la famille varie de Arnou à Arnoul et Arnould. Guillaume, son père, est présent à son mariage.
+1 SOUR @SSC14@
+1 SOUR @SSC15@
+1 SOUR @SSC12@
+1 SOUR @SSC13@
+1 SOUR @SSC16@
+1 SOUR @SSC9@
+1 SOUR @SSC1@
+1 SOUR @SSC2@
 1 SOUR @SLY27@
+1 SOUR @SSC5@
+1 SOUR @SSC7@
 0 @I112@ INDI
 1 NAME Germain /CROUVOISIER/
 2 GIVN Germain
@@ -3709,6 +3774,114 @@
 1 NOTE Déjà décédée au mariage de Marguerite le 6 mars 1848.
 1 SOUR @SLY30@
 1 SOUR @SLY31@
+0 @I196@ INDI
+1 NAME Charles /SCHMITT/
+2 GIVN Charles
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 27 MAY 1798
+2 PLAC Verrerie-Sophie
+2 SOUR @SSC10@
+1 DEAT
+2 DATE 6 AUG 1828
+2 PLAC Verrerie-Sophie
+2 SOUR @SSC18@
+2 SOUR @SSC19@
+2 SOUR @SSC1@
+1 OCCU Manœuvre
+2 DATE 11 APR 1823
+2 PLAC Forbach
+2 SOUR @SSC3@
+2 SOUR @SSC4@
+1 OCCU Cordonnier
+2 SOUR @SSC18@
+2 SOUR @SSC1@
+1 FAMC @F196@
+1 FAMS @F98@
+1 NOTE D’abord manœuvre, puis cordonnier. Il meurt chez lui à 19 h 30. Ses deux amis lui donnent 33 ans, mais le mariage indique une naissance en mai 1798. Il aurait donc eu trente ans.
+1 SOUR @SSC18@
+1 SOUR @SSC19@
+1 SOUR @SSC10@
+1 SOUR @SSC1@
+1 SOUR @SSC11@
+1 SOUR @SSC3@
+1 SOUR @SVSO1@
+1 SOUR @SVSO2@
+1 SOUR @SSC4@
+1 SOUR @SSC2@
+0 @I197@ INDI
+1 NAME Anne Élisabeth /BODOT/
+2 GIVN Anne Élisabeth
+2 SURN BODOT
+1 SEX F
+1 BIRT
+2 DATE 10 DEC 1800
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SSC10@
+1 FAMC @F197@
+1 FAMS @F98@
+1 NOTE Au mariage de 1822 elle s’appelle Anne Élisabeth Bodot. Élisabeth Bodo figure dans les actes de naissance et de mariage de son fils. Les voisins qui déclarent la mort de ce dernier en 1866 disent Catherine. Au décès de son mari e
+2 CONC n 1828, le nom est écrit Bodeau.
+1 SOUR @SSC10@
+1 SOUR @SSC18@
+1 SOUR @SSC11@
+1 SOUR @SSC3@
+1 SOUR @SSC1@
+1 SOUR @SSC5@
+1 SOUR @SVSO2@
+1 SOUR @SSC4@
+1 SOUR @SSC2@
+0 @I198@ INDI
+1 NAME Guillaume /ARNOULD/
+2 GIVN Guillaume
+2 SURN ARNOULD
+1 SEX M
+1 BIRT
+2 DATE 17 APR 1801
+2 PLAC Folkling
+2 SOUR @SSC12@
+1 OCCU Manœuvre
+2 DATE 3 FEB 1852
+2 PLAC Forbach
+2 SOUR @SSC1@
+2 SOUR @SSC2@
+1 FAMC @F198@
+1 FAMS @F99@
+1 NOTE Orphelin de ses deux parents en 1814. Manœuvre à son mariage, puis journalier à Verrerie-Sophie. En 1846 il déclare le décès de son épouse avec le garde champêtre Pierre Klein.
+1 SOUR @SSC12@
+1 SOUR @SSC20@
+1 SOUR @SSC21@
+1 SOUR @SSC22@
+1 SOUR @SSC13@
+1 SOUR @SSC14@
+1 SOUR @SSC15@
+1 SOUR @SSC16@
+1 SOUR @SSC1@
+1 SOUR @SSC2@
+0 @I199@ INDI
+1 NAME Louise /WALTER/
+2 GIVN Louise
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 10 JUN 1785
+2 PLAC Verrerie-Sophie
+2 SOUR @SSC12@
+1 DEAT
+2 DATE 27 MAY 1846
+2 SOUR @SSC16@
+2 SOUR @SSC1@
+2 SOUR @SSC2@
+1 FAMC @F199@
+1 FAMS @F99@
+1 NOTE Déjà veuve d’Antoine Zimmer en 1823. À son décès à dix heures et demie du soir, son époux nomme ses parents, Jean Adam Walter et Élisabeth Schmitt. Aucun lien établi avec la famille de Rose Walter.
+1 SOUR @SSC12@
+1 SOUR @SSC13@
+1 SOUR @SSC14@
+1 SOUR @SSC16@
+1 SOUR @SSC1@
+1 SOUR @SSC2@
 0 @I224@ INDI
 1 NAME Jean-Nicolas /CROUVOISIER/
 2 GIVN Jean-Nicolas
@@ -5241,6 +5414,119 @@
 1 SOUR @STE14@
 1 SOUR @SLY36@
 1 SOUR @SLY37@
+0 @I392@ INDI
+1 NAME Eugène /SCHMITT/
+2 GIVN Eugène
+2 SURN SCHMITT
+1 SEX M
+1 OCCU Manœuvre
+2 DATE 1822
+2 SOUR @SSC10@
+2 SOUR @SSC11@
+1 FAMS @F196@
+1 NOTE En 1822 il assiste à la noce de son fils Charles. Une histoire de la famille relève aussi les métiers de commerçant et de boucher et mentionne l’achat d’un moulin à Merlebach en 1776. Le métier de meunier reste incertain.
+1 SOUR @SSC10@
+1 SOUR @SSC18@
+1 SOUR @SSC19@
+1 SOUR @SSC11@
+1 SOUR @SVSO1@
+1 SOUR @SVSO2@
+0 @I393@ INDI
+1 NAME Marguerite /SCHMITT/
+2 GIVN Marguerite
+2 SURN SCHMITT
+1 SEX F
+1 FAMS @F196@
+1 NOTE Épouse d’Eugène. Le mariage de leur fils Charles en 1822 donne le même patronyme aux deux parents.
+1 SOUR @SSC10@
+1 SOUR @SSC18@
+1 SOUR @SSC19@
+1 SOUR @SSC11@
+1 SOUR @SVSO1@
+1 SOUR @SVSO2@
+0 @I394@ INDI
+1 NAME Christophe /BODOT/
+2 GIVN Christophe
+2 SURN BODOT
+1 SEX M
+1 OCCU Manœuvre
+2 DATE 1822
+2 SOUR @SSC10@
+2 SOUR @SSC11@
+1 FAMS @F197@
+1 NOTE Manœuvre à Verrerie-Sophie d’après le mariage de sa fille Anne Élisabeth.
+1 SOUR @SSC10@
+1 SOUR @SSC11@
+0 @I395@ INDI
+1 NAME Marguerite
+2 GIVN Marguerite
+1 SEX F
+1 FAMS @F197@
+1 NOTE Mère d’Anne Élisabeth. Son nom de naissance, difficile à lire, reste à contrôler.
+1 SOUR @SSC10@
+1 SOUR @SSC11@
+0 @I396@ INDI
+1 NAME Jean Guillaume /ARNOULD/
+2 GIVN Jean Guillaume
+2 SURN ARNOULD
+1 SEX M
+1 DEAT
+2 DATE 6 FEB 1814
+2 PLAC Folkling
+2 SOUR @SSC22@
+2 SOUR @SSC12@
+1 OCCU Journalier
+2 PLAC Folkling
+2 SOUR @SSC22@
+2 SOUR @SSC12@
+1 FAMS @F198@
+1 NOTE À Folkling, Guillaume Arnu, journalier de 62 ans, meurt à neuf heures du matin, trente jours après Anne. Le mariage de son fils donne les prénoms Jean Guillaume et le nom Arnould.
+1 SOUR @SSC22@
+1 SOUR @SSC20@
+1 SOUR @SSC21@
+1 SOUR @SSC12@
+1 SOUR @SSC13@
+0 @I397@ INDI
+1 NAME Anne /BARBIER/
+2 GIVN Anne
+2 SURN BARBIER
+1 SEX F
+1 DEAT
+2 DATE 7 JAN 1814
+2 PLAC Folkling
+2 SOUR @SSC20@
+2 SOUR @SSC21@
+2 SOUR @SSC12@
+1 FAMS @F198@
+1 NOTE Elle meurt à six heures du soir, à 54 ans selon le registre de Folkling. Les mêmes deux amis déclarent le décès de son époux trente jours plus tard.
+1 SOUR @SSC20@
+1 SOUR @SSC21@
+1 SOUR @SSC22@
+1 SOUR @SSC12@
+1 SOUR @SSC13@
+0 @I398@ INDI
+1 NAME Jean Adam /WALTER/
+2 GIVN Jean Adam
+2 SURN WALTER
+1 SEX M
+1 OCCU Journalier
+2 SOUR @SSC12@
+2 SOUR @SSC16@
+1 FAMS @F199@
+1 NOTE Déjà décédé lorsque Louise se remarie en 1823. La déclaration de décès de sa fille le dit journalier.
+1 SOUR @SSC12@
+1 SOUR @SSC13@
+1 SOUR @SSC16@
+0 @I399@ INDI
+1 NAME Élisabeth /SCHMITT/
+2 GIVN Élisabeth
+2 SURN SCHMITT
+1 SEX F
+1 FAMS @F199@
+1 NOTE Nommée au mariage de Louise en 1823 et à son décès en 1846. Son éventuelle parenté avec Eugène ou Marguerite Schmitt est inconnue.
+1 SOUR @SSC12@
+1 SOUR @SSC13@
+1 SOUR @SSC16@
 0 @I448@ INDI
 1 NAME Joseph /CROISIER/
 2 GIVN Joseph
@@ -10821,7 +11107,10 @@
 1 FAMS @F1419@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le mariage de sa fille le dit déjà décédé en mai 1713. Ses propres parents sont ceux proposés par Hubert Betting.
+1 NOTE Au mariage de sa fille en 1713, Jean Adam est déjà décédé. Les arbres Betting et Wolf le rattachent à Georges et Catherine. Le registre de Bitche prouve leur mariage, mais le baptême de Jean Adam reste à trouver.
+1 SOUR @SBT1@
+1 SOUR @SGWBT1@
+1 SOUR @SGWBT2@
 1 SOUR @SVH16@
 1 SOUR @SVH12@
 1 SOUR @SHB2838@
@@ -10841,7 +11130,10 @@
 1 FAMS @F1419@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le mariage de 1713 ne donne que le prénom Marie. Son nom de naissance est tiré des relevés généalogiques.
+1 NOTE Le mariage de 1713 donne le prénom Marie. Deux généalogies proposent Marie Mist, d’Epping. Elles divergent sur son année de naissance.
+1 SOUR @SDBT3@
+1 SOUR @SGWBT1@
+1 SOUR @SGWBT3@
 1 SOUR @SVH16@
 1 SOUR @SVH12@
 1 SOUR @SHB2839@
@@ -11992,7 +12284,18 @@
 1 FAMS @F2838@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Au mariage de 1660 Georges vient d’Eschviller. Cette mention ne précise pas son lieu de naissance. Les arbres proposent 1638 ou 1643. On le retrouve à Hanviller avec Catherine et leurs filles. Son lien avec Jean Adam reste à établi
+2 CONC r.
+1 SOUR @SBT9@
+1 SOUR @SBT10@
+1 SOUR @SBT11@
+1 SOUR @SBT7@
+1 SOUR @SBT1@
+1 SOUR @SBT2@
+1 SOUR @SBT3@
+1 SOUR @SBT4@
+1 SOUR @SBT6@
+1 SOUR @SGWBT2@
 1 SOUR @SHB5676@
 1 SOUR @SHB2838@
 1 SOUR @SHB11352@
@@ -12009,13 +12312,28 @@
 1 DEAT
 2 DATE 3 DEC 1707
 2 PLAC Hanviller
-2 SOUR @SHB5677@
+2 SOUR @SBT6@
+1 BURI
+2 DATE 5 DEC 1707
+2 PLAC Schorbach
+2 SOUR @SBT6@
 1 FAMC @F5677@
 2 STAT challenged
 1 FAMS @F2838@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Catherine, originaire de Hanviller, est dite fille de Nicolas. Elle meurt vers 65 ans et elle est enterrée le 5 décembre 1707 à Schorbach, près de son gendre Thomas mort six jours avant elle.
+1 SOUR @SBT9@
+1 SOUR @SBT10@
+1 SOUR @SBT11@
+1 SOUR @SBT6@
+1 SOUR @SBT7@
+1 SOUR @SBT1@
+1 SOUR @SBT5@
+1 SOUR @SBT2@
+1 SOUR @SBT3@
+1 SOUR @SBT4@
+1 SOUR @SGWBT2@
 1 SOUR @SHB5677@
 1 SOUR @SHB2838@
 1 SOUR @SHB11354@
@@ -12028,10 +12346,14 @@
 1 BIRT
 2 DATE ABT 1620
 2 SOUR @SHB5678@
+1 OCCU Laboureur
+2 SOUR @SHB5678@
 1 FAMS @F2839@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Donné comme laboureur par Greg Wolf. Son rattachement à Marie Mist repose sur les arbres publiés.
+1 SOUR @SGWBT1@
+1 SOUR @SGWBT3@
 1 SOUR @SHB5678@
 1 SOUR @SHB2839@
 0 @I5679@ INDI
@@ -12045,7 +12367,9 @@
 1 FAMS @F2839@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Également écrite Kirchner. Greg Wolf propose Urbach, près d’Epping, vers 1625.
+1 SOUR @SGWBT1@
+1 SOUR @SGWBT3@
 1 SOUR @SHB5679@
 1 SOUR @SHB2839@
 0 @I5692@ INDI
@@ -12650,10 +12974,6 @@
 2 DATE 1 APR 1615
 2 PLAC Eschviller (Volmunster)
 2 SOUR @SHB11352@
-1 DEAT
-2 DATE 18 FEB 1688
-2 PLAC Volmunster
-2 SOUR @SHB11352@
 1 OCCU Tailleur d’habits
 2 SOUR @SHB11352@
 1 FAMC @F11352@
@@ -12661,7 +12981,9 @@
 1 FAMS @F5676@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Les généalogies divergent sur la date du décès. Betting propose le 18 février 1688, Wolf indique avant 1667. Il faut relire les registres.
+1 SOUR @SGWBT6@
+1 SOUR @SGWBT2@
 1 SOUR @SHB11352@
 1 SOUR @SHB5676@
 1 SOUR @SHB22704@
@@ -12682,13 +13004,16 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE La filiation proposée associe Appoline Stich à Alexandre Huber et Ève Stich. Le patronyme maternel et les longs âges prêtés aux parents demandent de relire les actes. Le décès attribué à Traben-Trarbach en 1670 reste en suspens
 2 CONC .
+1 SOUR @SGWBT6@
+1 SOUR @SGWBT7@
+1 SOUR @SGWBT2@
 1 SOUR @SHB11353@
 1 SOUR @SHB22706@
 1 SOUR @SHB22707@
 1 SOUR @SHB5676@
 0 @I11354@ INDI
-1 NAME Jean Nicolas /BRUCKER/
-2 GIVN Jean Nicolas
+1 NAME Nicolas /BRUCKER/
+2 GIVN Nicolas
 2 SURN BRUCKER
 1 SEX M
 1 BIRT
@@ -12698,7 +13023,8 @@
 1 DEAT
 2 DATE 22 FEB 1676
 2 PLAC Hanviller
-2 SOUR @SHB11354@
+2 SOUR @SBT8@
+2 SOUR @SBT12@
 1 OCCU Maçon
 2 SOUR @SHB11354@
 1 FAMC @F11354@
@@ -12706,7 +13032,13 @@
 1 FAMS @F5677@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Nicolas dans le mariage de sa fille et dans son acte de décès. Le 22 février 1676 le curé le dit maçon à Hanviller. Le prénom supplémentaire Jean et l’origine tyrolienne viennent des relevés généalogiques.
+1 SOUR @SBT1@
+1 SOUR @SBT8@
+1 SOUR @SBT12@
+1 SOUR @SDBT1@
+1 SOUR @SGWBT5@
+1 SOUR @SGWBT2@
 1 SOUR @SHB11354@
 1 SOUR @SHB5677@
 1 SOUR @SHB22708@
@@ -12719,16 +13051,16 @@
 2 DATE ABT 1623
 2 PLAC Hanviller
 2 SOUR @SHB11355@
-1 DEAT
-2 DATE 1685
-2 PLAC Hanviller
-2 SOUR @SHB11355@
 1 FAMC @F11355@
 2 STAT challenged
 1 FAMS @F5677@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Les arbres nomment Marguerite Lespingier, également écrite L’Esplinguier. Un testament de 1685 est signalé, sans preuve ici d’un décès cette année-là. Le mariage de Catherine ne donne pas sa mère.
+1 SOUR @SDBT2@
+1 SOUR @SGWBT5@
+1 SOUR @SGWBT2@
+1 SOUR @SBT1@
 1 SOUR @SHB11355@
 1 SOUR @SHB5677@
 1 SOUR @SHB22710@
@@ -13175,6 +13507,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SGWBT7@
 1 SOUR @SHB22706@
 1 SOUR @SHB11353@
 0 @I22707@ INDI
@@ -13193,6 +13526,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SGWBT7@
 1 SOUR @SHB22707@
 1 SOUR @SHB11353@
 0 @I22708@ INDI
@@ -13221,7 +13555,9 @@
 1 FAMS @F11355@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le décès proposé est identique à celui du gendre, le 22 février 1676. Date à vérifier sur place avant attribution.
+1 NOTE Le décès du 22 février 1676 est celui de Nicolas Brücker. La même date attribuée au père présumé de Marguerite reste sans preuve.
+1 SOUR @SDBT2@
+1 SOUR @SBT8@
 1 SOUR @SHB22710@
 1 SOUR @SHB11354@
 1 SOUR @SHB11355@
@@ -14068,6 +14404,96 @@
 1 SOUR @SVA5@
 1 SOUR @SVA6@
 1 SOUR @SKP23@
+0 @I940031@ INDI
+1 NAME Christine /MEYER/
+2 GIVN Christine
+2 SURN MEYER
+1 SEX F
+1 BAPM
+2 DATE 18 DEC 1661
+2 PLAC Bitche
+2 SOUR @SBT9@
+2 SOUR @SBT1@
+1 FAMC @F2838@
+1 NOTE Baptême inscrit à Bitche, famille de Hanviller.
+1 SOUR @SBT9@
+1 SOUR @SBT1@
+0 @I940032@ INDI
+1 NAME Nicolas /MEYER/
+2 GIVN Nicolas
+2 SURN MEYER
+1 SEX M
+1 BAPM
+2 DATE 22 APR 1675
+2 PLAC Bitche
+2 SOUR @SBT10@
+2 SOUR @SBT1@
+1 FAMC @F2838@
+1 NOTE Le registre de Bitche donne la date de baptême.
+1 SOUR @SBT10@
+1 SOUR @SBT1@
+0 @I940025@ INDI
+1 NAME Apolline /MEYER/
+2 GIVN Apolline
+2 SURN MEYER
+1 SEX F
+1 BAPM
+2 DATE 7 JUN 1678
+2 SOUR @SBT7@
+2 SOUR @SBT5@
+2 SOUR @SBT6@
+2 SOUR @SBT11@
+2 SOUR @SDBT4@
+1 FAMS @F940025@
+1 FAMC @F2838@
+1 NOTE Fille de Georges Meyer et de Catherine Brücker. Son père assiste à son mariage à Bitche.
+1 SOUR @SBT7@
+1 SOUR @SBT5@
+1 SOUR @SBT6@
+1 SOUR @SBT11@
+1 SOUR @SDBT4@
+0 @I940022@ INDI
+1 NAME Catherine /MEYER/
+2 GIVN Catherine
+2 SURN MEYER
+1 SEX F
+1 BAPM
+2 DATE 22 DEC 1664
+2 PLAC Bitche
+2 SOUR @SBT2@
+2 SOUR @SBT1@
+1 FAMC @F2838@
+1 NOTE Fille de Georges Meyer et de Catherine Brücker. Le registre de Bitche donne son baptême.
+1 SOUR @SBT2@
+1 SOUR @SBT1@
+0 @I940023@ INDI
+1 NAME Anne /MEYER/
+2 GIVN Anne
+2 SURN MEYER
+1 SEX F
+1 BAPM
+2 DATE 9 OCT 1667
+2 PLAC Bitche
+2 SOUR @SBT3@
+2 SOUR @SBT1@
+1 FAMC @F2838@
+1 NOTE Le registre de Bitche donne son baptême.
+1 SOUR @SBT3@
+1 SOUR @SBT1@
+0 @I940024@ INDI
+1 NAME Marguerite /MEYER/
+2 GIVN Marguerite
+2 SURN MEYER
+1 SEX F
+1 BAPM
+2 DATE 28 OCT 1670
+2 PLAC Bitche
+2 SOUR @SBT4@
+2 SOUR @SBT1@
+1 FAMC @F2838@
+1 NOTE Fille de Georges et Catherine de Hanviller. La date est celle du baptême.
+1 SOUR @SBT4@
+1 SOUR @SBT1@
 0 @I940019@ INDI
 1 NAME Mathilde /BREYER/
 2 GIVN Mathilde
@@ -14404,6 +14830,70 @@
 1 FAMC @F716@
 1 NOTE Même couple de parents au baptême de Vincent en 1702.
 1 SOUR @SRM15@
+0 @I940026@ INDI
+1 NAME Thomas /ANDRES/
+2 GIVN Thomas
+2 SURN ANDRES
+1 SEX M
+1 DEAT
+2 DATE 27 NOV 1707
+2 PLAC Hanviller
+2 SOUR @SBT5@
+2 SOUR @SBT7@
+1 OCCU Artisan du bois
+2 SOUR @SBT7@
+2 SOUR @SBT5@
+1 NOTE Originaire d’Eisenburg dans le diocèse d’Augsbourg, il meurt vers 33 ans et laisse trois enfants.
+1 FAMS @F940025@
+1 FAMC @F940026@
+1 ASSO @I940029@
+2 RELA Frère
+2 SOUR @SBT7@
+1 ASSO @I940030@
+2 RELA Frère
+2 SOUR @SBT7@
+1 SOUR @SBT7@
+1 SOUR @SBT5@
+1 SOUR @SBT6@
+0 @I940027@ INDI
+1 NAME Martin /ANDRES/
+2 GIVN Martin
+2 SURN ANDRES
+1 SEX M
+1 DEAT
+2 DATE BEF 27 NOV 1702
+2 SOUR @SBT7@
+1 FAMS @F940026@
+1 NOTE Bourgeois d’Eisenburg, déjà décédé au mariage de Thomas.
+1 SOUR @SBT7@
+0 @I940028@ INDI
+1 NAME Barbe /BECK/
+2 GIVN Barbe
+2 SURN BECK
+1 SEX F
+1 FAMS @F940026@
+1 NOTE Mère de Thomas selon son mariage à Bitche.
+1 SOUR @SBT7@
+0 @I940029@ INDI
+1 NAME Georges /ANDRES/
+2 GIVN Georges
+2 SURN ANDRES
+1 SEX M
+1 ASSO @I940026@
+2 RELA Frère
+2 SOUR @SBT7@
+1 NOTE Frère de Thomas, à Ormersviller en 1702.
+1 SOUR @SBT7@
+0 @I940030@ INDI
+1 NAME Joseph /ANDRES/
+2 GIVN Joseph
+2 SURN ANDRES
+1 SEX M
+1 ASSO @I940026@
+2 RELA Frère
+2 SOUR @SBT7@
+1 NOTE Frère de Thomas, à Epping en 1702.
+1 SOUR @SBT7@
 0 @I930020@ INDI
 1 NAME Jacques /ALBRECHT/
 2 GIVN Jacques
@@ -15555,6 +16045,20 @@
 2 SOUR @SKP18@
 1 SOUR @SKP17@
 1 SOUR @SKP18@
+0 @F940025@ FAM
+1 HUSB @I940026@
+1 WIFE @I940025@
+1 MARR
+2 DATE 27 NOV 1702
+2 PLAC Bitche
+2 SOUR @SBT7@
+1 SOUR @SBT7@
+1 SOUR @SBT5@
+0 @F940026@ FAM
+1 HUSB @I940027@
+1 WIFE @I940028@
+1 CHIL @I940026@
+1 SOUR @SBT7@
 0 @F920001@ FAM
 1 HUSB @I10@
 1 CHIL @I920001@
@@ -15841,9 +16345,9 @@
 1 SOUR @SFI18@
 1 SOUR @SFI19@
 1 SOUR @SFI20@
+1 SOUR @SLY23@
 1 SOUR @SLY84@
 1 SOUR @SLY26@
-1 SOUR @SLY23@
 1 SOUR @SLY24@
 1 SOUR @SLY25@
 1 SOUR @SLY52@
@@ -15852,6 +16356,9 @@
 1 SOUR @SFI20@
 1 SOUR @SLY1@
 1 SOUR @SLY73@
+1 SOUR @SMO6@
+1 SOUR @SMO3@
+1 SOUR @SMO2@
 0 @F13@ FAM
 1 HUSB @I26@
 1 WIFE @I27@
@@ -16075,12 +16582,19 @@
 1 SOUR @SLY53@
 1 SOUR @SLY54@
 1 SOUR @SLY23@
+1 SOUR @SSC9@
+1 SOUR @SSC1@
+1 SOUR @SSC2@
 1 SOUR @SLY52@
 0 @F25@ FAM
 1 HUSB @I50@
 1 WIFE @I51@
 1 CHIL @I25@
 1 SOUR @SLY23@
+1 SOUR @SMO2@
+1 SOUR @SMO1@
+1 SOUR @SMO4@
+1 SOUR @SMO5@
 0 @F28@ FAM
 1 HUSB @I56@
 1 WIFE @I57@
@@ -16366,7 +16880,29 @@
 1 HUSB @I98@
 1 WIFE @I99@
 1 CHIL @I49@
+1 MARR
+2 DATE 3 FEB 1852
+2 PLAC Forbach
+2 SOUR @SSC1@
+2 SOUR @SSC2@
+1 SOUR @SSC3@
+1 SOUR @SSC4@
+1 SOUR @SSC10@
+1 SOUR @SSC11@
+1 SOUR @SVSO2@
+1 SOUR @SSC9@
+1 SOUR @SSC1@
+1 SOUR @SSC2@
+1 SOUR @SSC5@
 1 SOUR @SLY27@
+1 SOUR @SSC6@
+1 SOUR @SSC8@
+1 SOUR @SSC14@
+1 SOUR @SSC15@
+1 SOUR @SSC12@
+1 SOUR @SSC13@
+1 SOUR @SSC16@
+1 SOUR @SSC7@
 0 @F56@ FAM
 1 HUSB @I112@
 1 WIFE @I113@
@@ -16679,6 +17215,45 @@
 1 CHIL @I97@
 1 SOUR @SLY30@
 1 SOUR @SLY31@
+0 @F98@ FAM
+1 HUSB @I196@
+1 WIFE @I197@
+1 CHIL @I98@
+1 MARR
+2 DATE 9 OCT 1822
+2 PLAC Forbach
+2 SOUR @SSC10@
+2 SOUR @SSC11@
+1 SOUR @SSC18@
+1 SOUR @SSC19@
+1 SOUR @SSC10@
+1 SOUR @SSC1@
+1 SOUR @SSC11@
+1 SOUR @SSC3@
+1 SOUR @SVSO1@
+1 SOUR @SVSO2@
+1 SOUR @SSC4@
+1 SOUR @SSC2@
+1 SOUR @SSC5@
+0 @F99@ FAM
+1 HUSB @I198@
+1 WIFE @I199@
+1 CHIL @I99@
+1 MARR
+2 DATE 2 SEP 1823
+2 PLAC Forbach
+2 SOUR @SSC12@
+2 SOUR @SSC13@
+1 SOUR @SSC12@
+1 SOUR @SSC20@
+1 SOUR @SSC21@
+1 SOUR @SSC22@
+1 SOUR @SSC13@
+1 SOUR @SSC14@
+1 SOUR @SSC15@
+1 SOUR @SSC16@
+1 SOUR @SSC1@
+1 SOUR @SSC2@
 0 @F112@ FAM
 1 HUSB @I224@
 1 WIFE @I225@
@@ -17086,6 +17661,38 @@
 1 SOUR @STE17@
 1 SOUR @STE12@
 1 SOUR @STE14@
+0 @F196@ FAM
+1 HUSB @I392@
+1 WIFE @I393@
+1 CHIL @I196@
+1 SOUR @SSC10@
+1 SOUR @SSC18@
+1 SOUR @SSC19@
+1 SOUR @SSC11@
+1 SOUR @SVSO1@
+1 SOUR @SVSO2@
+0 @F197@ FAM
+1 HUSB @I394@
+1 WIFE @I395@
+1 CHIL @I197@
+1 SOUR @SSC10@
+1 SOUR @SSC11@
+0 @F198@ FAM
+1 HUSB @I396@
+1 WIFE @I397@
+1 CHIL @I198@
+1 SOUR @SSC22@
+1 SOUR @SSC20@
+1 SOUR @SSC21@
+1 SOUR @SSC12@
+1 SOUR @SSC13@
+0 @F199@ FAM
+1 HUSB @I398@
+1 WIFE @I399@
+1 CHIL @I199@
+1 SOUR @SSC12@
+1 SOUR @SSC13@
+1 SOUR @SSC16@
 0 @F224@ FAM
 1 HUSB @I448@
 1 WIFE @I449@
@@ -18545,12 +19152,17 @@
 1 HUSB @I2838@
 1 WIFE @I2839@
 1 CHIL @I1419@
+1 SOUR @SBT1@
+1 SOUR @SGWBT1@
+1 SOUR @SGWBT2@
 1 SOUR @SVH16@
 1 SOUR @SVH12@
 1 SOUR @SHB2838@
 1 SOUR @SHB1419@
 1 SOUR @SHB5676@
 1 SOUR @SHB5677@
+1 SOUR @SDBT3@
+1 SOUR @SGWBT3@
 1 SOUR @SHB2839@
 1 SOUR @SHB5678@
 1 SOUR @SHB5679@
@@ -18875,17 +19487,32 @@
 0 @F2838@ FAM
 1 HUSB @I5676@
 1 WIFE @I5677@
+1 CHIL @I940031@
+1 CHIL @I940032@
+1 CHIL @I940025@
+1 CHIL @I940022@
+1 CHIL @I940023@
+1 CHIL @I940024@
 1 CHIL @I2838@
 1 MARR
 2 DATE 27 OCT 1660
 2 PLAC Bitche
-2 SOUR @SHB5676@
-2 SOUR @SHB5677@
-2 SOUR @SHB2838@
+2 SOUR @SBT1@
+1 SOUR @SBT9@
+1 SOUR @SBT10@
+1 SOUR @SBT11@
+1 SOUR @SBT7@
+1 SOUR @SBT1@
+1 SOUR @SBT2@
+1 SOUR @SBT3@
+1 SOUR @SBT4@
+1 SOUR @SBT6@
+1 SOUR @SGWBT2@
 1 SOUR @SHB5676@
 1 SOUR @SHB2838@
 1 SOUR @SHB11352@
 1 SOUR @SHB11353@
+1 SOUR @SBT5@
 1 SOUR @SHB5677@
 1 SOUR @SHB11354@
 1 SOUR @SHB11355@
@@ -18893,6 +19520,8 @@
 1 HUSB @I5678@
 1 WIFE @I5679@
 1 CHIL @I2839@
+1 SOUR @SGWBT1@
+1 SOUR @SGWBT3@
 1 SOUR @SHB5678@
 1 SOUR @SHB2839@
 1 SOUR @SHB5679@
@@ -19067,10 +19696,13 @@
 2 SOUR @SHB11352@
 2 SOUR @SHB11353@
 2 SOUR @SHB5676@
+1 SOUR @SGWBT6@
+1 SOUR @SGWBT2@
 1 SOUR @SHB11352@
 1 SOUR @SHB5676@
 1 SOUR @SHB22704@
 1 SOUR @SHB22705@
+1 SOUR @SGWBT7@
 1 SOUR @SHB11353@
 1 SOUR @SHB22706@
 1 SOUR @SHB22707@
@@ -19084,9 +19716,16 @@
 2 SOUR @SHB11354@
 2 SOUR @SHB11355@
 2 SOUR @SHB5677@
+1 SOUR @SBT1@
+1 SOUR @SBT8@
+1 SOUR @SBT12@
+1 SOUR @SDBT1@
+1 SOUR @SGWBT5@
+1 SOUR @SGWBT2@
 1 SOUR @SHB11354@
 1 SOUR @SHB5677@
 1 SOUR @SHB22708@
+1 SOUR @SDBT2@
 1 SOUR @SHB11355@
 1 SOUR @SHB22710@
 0 @F7200@ FAM
@@ -19221,6 +19860,7 @@
 2 SOUR @SHB22706@
 2 SOUR @SHB22707@
 2 SOUR @SHB11353@
+1 SOUR @SGWBT7@
 1 SOUR @SHB22706@
 1 SOUR @SHB11353@
 1 SOUR @SHB22707@
@@ -19232,6 +19872,8 @@
 0 @F11355@ FAM
 1 HUSB @I22710@
 1 CHIL @I11355@
+1 SOUR @SDBT2@
+1 SOUR @SBT8@
 1 SOUR @SHB22710@
 1 SOUR @SHB11354@
 1 SOUR @SHB11355@
@@ -22084,4 +22726,172 @@
 1 NOTE https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:B201201251226
 0 @SMAG3@ SOUR
 1 TITL Témoignage de Nicolas Pieper • Marie-Jeanne à la tête de l’entreprise de couverture et du magasin après la mort de Willy, décembre 2026
+0 @SBT1@ SOUR
+1 TITL AD Moselle • Bitche, mariage de Georges Meyer et de Catherine Brücker, 27 octobre 1660, en bas à gauche · 9 NUM /92EDGG1, vue 43
+1 NOTE https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/43
+0 @SBT2@ SOUR
+1 TITL AD Moselle • Bitche, baptême de Catherine, 22 décembre 1664 · 9 NUM /92EDGG1, vue 11
+1 NOTE https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/11
+0 @SBT3@ SOUR
+1 TITL AD Moselle • Bitche, baptême d’Anne, 9 octobre 1667 · 9 NUM /92EDGG1, vue 14
+1 NOTE https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/14
+0 @SBT4@ SOUR
+1 TITL AD Moselle • Bitche, baptême de Marguerite, 28 octobre 1670 · 9 NUM /92EDGG1, vue 19
+1 NOTE https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/19
+0 @SBT5@ SOUR
+1 TITL AD Moselle • Bitche, Thomas, gendre de Catherine, mort le 27 novembre 1707, p. 889 · 9 NUM /92EDGG5, vue 9
+1 NOTE https://www.archives57.com/ark:/23948/1482609.1820540/dao/0/9
+0 @SBT6@ SOUR
+1 TITL AD Moselle • Bitche, Catherine, femme de Georges Meyer, morte le 3 décembre 1707, p. 890 · 9 NUM /92EDGG5, vue 10
+1 NOTE https://www.archives57.com/ark:/23948/1482609.1820540/dao/0/10
+0 @SGWBT1@ SOUR
+1 TITL Généalogie de Greg Wolf • Jean Adam Meyer et Marie Mist
+1 NOTE https://greg-wolf.com/ancetres/dat146.htm#0
+0 @SGWBT2@ SOUR
+1 TITL Généalogie de Greg Wolf • Georges Meyer et Catherine Bricker
+1 NOTE https://greg-wolf.com/ancetres/dat421.htm#17
+0 @SGWBT3@ SOUR
+1 TITL Généalogie de Greg Wolf • Claude Mist et Marie Kirchner
+1 NOTE https://greg-wolf.com/ancetres/dat141.htm#7
+0 @SGWBT4@ SOUR
+1 TITL Généalogie de Greg Wolf • Thomas Andres et son épouse
+1 NOTE https://greg-wolf.com/ancetres/dat87.htm#0
+0 @SMO1@ SOUR
+1 TITL Saarländische Universitäts- und Landesbibliothek • Annuaire de la Sarre, 1927, II, Güchenbach, p. 269, colonne du milieu, Jakob Mohr
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/
+0 @SMO2@ SOUR
+1 TITL Répertoire des localités de la province rhénane • Pflugscheid, commune et paroisse, p. 720
+1 NOTE https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=720
+0 @SMO3@ SOUR
+1 TITL Archives diocésaines de Trèves • Inventaire des registres, Püttlingen, St. Sebastian, Kb 8, baptêmes 1881–1892, p. 328
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=330
+0 @SMO4@ SOUR
+1 TITL Archives diocésaines de Trèves • Inventaire des registres, Riegelsberg-Güchenbach, St. Joseph, Kb 4 et Kb 6, mariages et décès, p. 345
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=347
+0 @SMO5@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Püttlingen et Altenkessel, Jakob Mohr né en 1874, p. 435
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=435
+0 @SSC1@ SOUR
+1 TITL AD Moselle • Forbach, mariage n° 24 de Charles Schmitt et Catherine Arnoul, 3 février 1852, en bas à droite · 9 NUM /230EC16, vue 566
+1 NOTE https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/566
+0 @SSC2@ SOUR
+1 TITL AD Moselle • Forbach, suite du mariage n° 24 de 1852 · 9 NUM /230EC16, vue 567
+1 NOTE https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/567
+0 @SSC3@ SOUR
+1 TITL AD Moselle • Forbach, naissance de Charles Schmitt du 11 avril 1823, en bas à droite · 9 NUM /230EC9, vue 151
+1 NOTE https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/151
+0 @SSC4@ SOUR
+1 TITL AD Moselle • Forbach, fin de l’acte de naissance de Charles Schmitt · 9 NUM /230EC9, vue 152
+1 NOTE https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/152
+0 @SSC5@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, décès n° 361 de Charles Schmitt le 17 octobre 1866, en haut à gauche · 9 NUM /663EC2, vue 505
+1 NOTE https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/505
+0 @SSC6@ SOUR
+1 TITL Ville de Stiring-Wendel • Verrerie-Sophie et la création de la commune en 1857
+1 NOTE https://www.stiring-wendel.fr/la-ville/histoire/
+0 @SSC7@ SOUR
+1 TITL Genealogie Online • Dancourt–Boudry, Catherine Arnould
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77192.php
+0 @SSC8@ SOUR
+1 TITL Genealogie Online • Dancourt–Boudry, Charles Schmitt
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77211.php
+0 @SBT7@ SOUR
+1 TITL AD Moselle • Bitche, mariage de Thomas Andres et Apolline Meyer, 27 novembre 1702, p. 222, premier acte · 9 NUM /92EDGG2, vue 115
+1 NOTE https://www.archives57.com/ark:/23948/1482608.1820537/dao/0/115
+0 @SSC9@ SOUR
+1 TITL AD Moselle • Forbach, naissance de Marguerite Schmitt n° 71, 16 mars 1854, page de gauche · 9 NUM /230EC17, vue 36
+1 NOTE https://www.archives57.com/ark:/23948/1441251.1822557/dao/0/36
+0 @SBT8@ SOUR
+1 TITL AD Moselle • Bitche, mort de Nicolas Brücker, maçon de Hanviller, le 22 février 1676, p. 124 · 9 NUM /92EDGG1, vue 66
+1 NOTE https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/66
+0 @SBT9@ SOUR
+1 TITL AD Moselle • Bitche, baptême de Christine Meyer, 18 décembre 1661 · 9 NUM /92EDGG1, vue 8
+1 NOTE https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/8
+0 @SBT10@ SOUR
+1 TITL AD Moselle • Bitche, baptême de Nicolas Meyer, 22 avril 1675 · 9 NUM /92EDGG1, vue 25
+1 NOTE https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/25
+0 @SBT11@ SOUR
+1 TITL AD Moselle • Bitche, baptême d’Apolline Meyer, 7 juin 1678 · 9 NUM /92EDGG1, vue 37
+1 NOTE https://www.archives57.com/ark:/23948/1477783.1820536/dao/0/37
+0 @SBT12@ SOUR
+1 TITL Duden • Hornung, ancien nom du mois de février
+1 NOTE https://www.duden.de/rechtschreibung/Februar
+0 @SGWBT5@ SOUR
+1 TITL Greg Wolf • Nicolas Brücker et Marguerite Lespingier
+1 NOTE https://greg-wolf.com/ancetres/dat573.htm#10
+0 @SGWBT6@ SOUR
+1 TITL Greg Wolf • Famille de Frédéric Nicolas et Apolline
+1 NOTE https://greg-wolf.com/ancetres/dat503.htm#0
+0 @SGWBT7@ SOUR
+1 TITL Greg Wolf • Le meunier Alexandre Huber et Ève Stich
+1 NOTE https://greg-wolf.com/ancetres/dat449.htm#4
+0 @SDBT1@ SOUR
+1 TITL Geneanet • Arbre dbrauncourtot, Nicolas Brücker, renvoi à la reconstitution de René Messmer, n° 550
+1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=brucker+brucks&p=jean+nicolas
+0 @SDBT2@ SOUR
+1 TITL Geneanet • Arbre dbrauncourtot, Marguerite Lespingier, testament signalé à Hanviller en 1685
+1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=lespingier&p=marguerite
+0 @SDBT3@ SOUR
+1 TITL Geneanet • Arbre dbrauncourtot, Marie Mischler ou Mist
+1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=mischler+mist&p=marie
+0 @SDBT4@ SOUR
+1 TITL Geneanet • Arbre dbrauncourtot, Apolline Meyer, mariages en 1702 et 1708
+1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=meyer&p=appoline
+0 @SMO6@ SOUR
+1 TITL Archives diocésaines de Trèves • Köllerbach, Herz Jesu, inventaire p. 197, registres Kb 5 et 6, livre de familles OFb 2
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=199
+0 @SSC10@ SOUR
+1 TITL AD Moselle • Forbach, mariage du 9 octobre 1822, Charles Schmitt et Anne Élisabeth Bodot, n° 202 · 9 NUM /230EC9, vue 85
+1 NOTE https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/85
+0 @SSC11@ SOUR
+1 TITL AD Moselle • Forbach, marques des mariés, fin du n° 202 · 9 NUM /230EC9, vue 86
+1 NOTE https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/86
+0 @SSC12@ SOUR
+1 TITL AD Moselle • Forbach, mariage du 2 septembre 1823 de Guillaume Arnould et Louise Walter, n° 173 · 9 NUM /230EC9, vue 191
+1 NOTE https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/191
+0 @SSC13@ SOUR
+1 TITL AD Moselle • Forbach, suite du mariage n° 173 de 1823 · 9 NUM /230EC9, vue 192
+1 NOTE https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/192
+0 @SSC14@ SOUR
+1 TITL AD Moselle • Forbach, naissance de Catherine, 15 mars 1825, n° 63 · 9 NUM /230EC24, vue 169
+1 NOTE https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/169
+0 @SSC15@ SOUR
+1 TITL AD Moselle • Forbach, fin de l’acte de naissance n° 63 · 9 NUM /230EC24, vue 170
+1 NOTE https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/170
+0 @SSC16@ SOUR
+1 TITL AD Moselle • Forbach, décès n° 115 de Louise Walter le 27 mai 1846, en haut à droite · 9 NUM /230EC14, vue 221
+1 NOTE https://www.archives57.com/ark:/23948/1441248.1822554/dao/0/221
+0 @SSC17@ SOUR
+1 TITL Mapcarta • Localité de Verrerie-Sophie, coordonnées arrondies
+1 NOTE https://mapcarta.com/fr/36980984
+0 @SVSO1@ SOUR
+1 TITL Christian Schmitt • Les Schmid verriers, Eugène, ses métiers et ses deux fils prénommés Charles
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/eugene.html
+0 @SVSO2@ SOUR
+1 TITL Christian Schmitt • Les Schmid verriers, Portrait de Nicolas et filiation des deux frères de Moyeuvre
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html
+0 @SVSO3@ SOUR
+1 TITL Christian Schmitt • Les Schmid verriers, Jean Schmitt et la cité Saint-Robert
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-schmitt.html
+0 @SVSO4@ SOUR
+1 TITL Christian Schmitt • Les Schmid verriers, Les verriers de Bubenbach à Forbach, 1759
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/l.html
+0 @SVSO5@ SOUR
+1 TITL Christian Schmitt • Les Schmid verriers, Portrait de François-Charles et de sa famille
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/francois.html
+0 @SSC18@ SOUR
+1 TITL AD Moselle • Forbach, décès du cordonnier Charles Schmitt, n° 154, 6 août 1828 · 9 NUM /230EC24, vue 616
+1 NOTE https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/616
+0 @SSC19@ SOUR
+1 TITL AD Moselle • Forbach, fin de l’acte n° 154, 1828 · 9 NUM /230EC24, vue 617
+1 NOTE https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/617
+0 @SSC20@ SOUR
+1 TITL AD Moselle • Folkling, décès d’Anne Barbier, le 7 janvier 1814 · 9 NUM /225EC3, vue 3
+1 NOTE https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/3
+0 @SSC21@ SOUR
+1 TITL AD Moselle • Folkling, suite de l’acte de décès d’Anne Barbier · 9 NUM /225EC3, vue 4
+1 NOTE https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/4
+0 @SSC22@ SOUR
+1 TITL AD Moselle • Folkling, décès de Guillaume Arnu, le 6 février 1814 · 9 NUM /225EC3, vue 6
+1 NOTE https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/6
 0 TRLR

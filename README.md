@@ -4,6 +4,12 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 ## Les familles
 
+[Atlas](https://racines.pieper.fr/#atlas) · [Chronologie complète](https://racines.pieper.fr/#chrono) · [Autour d’Yvette](https://racines.pieper.fr/#chronoyvette) · [Autour de Lucien](https://racines.pieper.fr/#chronolucien) · [Dates des proches](https://racines.pieper.fr/#chronoproches)
+
+[La branche Schmitt](https://racines.pieper.fr/#arbreschmitt) · [Marguerite en 1854](https://racines.pieper.fr/#margueriteschmitt) · [Les deux Charles](https://racines.pieper.fr/#eugene) · [Louise Walter](https://racines.pieper.fr/#louisewalter) · [Les Mohr](https://racines.pieper.fr/#pflugscheid)
+
+[À Bitche en 1660](https://racines.pieper.fr/#bitche) · [Les six baptêmes](https://racines.pieper.fr/#baptemes) · [Apolline Meyer](https://racines.pieper.fr/#apolline) · [Le maçon de Hanviller](https://racines.pieper.fr/#hornung)
+
 [Les verriers de Klarenthal](https://racines.pieper.fr/#reppert) · [L’arbre de la branche saxonne](https://racines.pieper.fr/#arbreverriers) · [Les trois chemins](https://racines.pieper.fr/#kurtz) · [Les deux Catharina](https://racines.pieper.fr/#homonymes) · [Le mariage de 1713](https://racines.pieper.fr/#meyer)
 
 [Répertoire des proches](https://racines.pieper.fr/#proches) · [La fiche d’Alain Pister](https://racines.pieper.fr/#proche-930022) · [Celle de Juliette Breyer](https://racines.pieper.fr/#proche-920001)
@@ -39,7 +45,7 @@ Les [vingt-deux dossiers](archives/Familles.md) regroupent les photographies, le
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 238 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 34 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 238 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 46 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -58,8 +64,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 855 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 937 personnes, dont 808 fiches dans l’ascendance et 129 proches, réparties sur 449 familles
+- [Index des 911 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 960 personnes, dont 820 fiches dans l’ascendance et 140 proches, réparties sur 457 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
