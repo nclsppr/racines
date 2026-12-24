@@ -3,20 +3,22 @@ function go(n){
  tab=n;A.close();if(n)expand(false);
  $$('#nav button').forEach((el,i)=>{el.classList.toggle('active',n===i);el.setAttribute('aria-current',n===i?'page':'false')});
  $('#tree').hidden=$('#extra').hidden=!!n;$('#page').hidden=!n;
- $('#title').innerHTML=['L’arbre de <em>Nicolas Pieper</em>','La <em>fratrie</em>','L’atlas <em>familial</em>','Au fil <em>du temps</em>','L’album <em>de famille</em>','Le carnet <em>de recherche</em>'][n];
- $('#sub').innerHTML=[`<button data-act="search">${ic('people')} <b>${people.length}</b> fiches</button><button data-act="about">${ic('layers')} <b>18</b> générations*</button><button data-nav="2">${ic('pin')} <b>${Object.keys(towns).length}</b> lieux</button>`,'Nicolas, ses trois sœurs et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Une histoire, quatorze métiers et neuf photographies',Object.keys(S).length+' références et douze modèles de demandes'][n];
+ $('#title').innerHTML=['L’arbre de <em>Nicolas Pieper</em>','Les <em>familles</em>','L’atlas <em>familial</em>','Au fil <em>du temps</em>','L’album <em>de famille</em>','Le carnet <em>de recherche</em>'][n];
+ $('#sub').innerHTML=[`<button data-act="search">${ic('people')} <b>${people.length}</b> fiches</button><button data-act="about">${ic('layers')} <b>18</b> générations*</button><button data-nav="2">${ic('pin')} <b>${Object.keys(towns).length}</b> lieux</button>`,familyTab?'Récits de famille et pistes de recherche':'Nicolas, ses trois sœurs et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives][n]():'';
  if(n===0){renderTree();if(!thumbs){thumbs=`<div class="trailers"><button class="sheet trailer" data-act="story">${img('mine','Évocation de la mine')}<div><div class="eyebrow">Récit · 1962</div><h3>Les emmurés de Merlebach</h3><span class="sm">L’histoire de Lucien Leydinger</span></div></button><button class="sheet trailer" data-album="1">${art(2)}<div><div class="eyebrow">Les métiers</div><h3>De fil en aiguille</h3><span class="sm">14 scènes illustrées</span></div></button><button class="sheet trailer" data-album="2">${img('3-0','Auguste Pieper')}<div><div class="eyebrow">L’album</div><h3>Visages de famille</h3><span class="sm">9 photos d’époque</span></div></button></div><p class="sm mt">* Profondeur maximale avec les pistes. Les rattachements de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').innerHTML=thumbs}}
  if(n===2)mapInit();window.scrollTo(0,0);
 }
 function expand(on){document.body.classList.toggle('expanded',on);$('#expand').innerHTML=ic(on?'x':'expand');$('#expand').ariaLabel=on?'Réduire la vue':'Plein écran';$('#expand').title=$('#expand').ariaLabel}
 function home(){remember();root=selected=1;mode=0;fit(false);go(0)}
-function gap(id,sex){let i=({5:8,12:1,13:1,34:4,35:4,64:9,65:9})[id];modal((sex?'Mère':'Père')+' à identifier',`<p>La filiation de ${e(nameOf(P[id]))} reste à établir. ${id===5?'Comparer sa naissance du 30 janvier 1928 au décès n° 379 de Forbach.':id===12||id===13?'Repartir de l’acte de naissance de Lucien et rechercher le mariage de ses parents.':'Chercher en priorité une naissance ou un mariage citant les deux parents.'}</p>${member(P[id])}<button class="btn mt" ${i!==undefined?'data-letter="'+i+'"':'data-nav="5"'}>Voir les démarches</button>`)}
+function gap(id,sex){let i=({5:8,12:12,13:12,34:4,35:4,64:9,65:9})[id];modal((sex?'Mère':'Père')+' à identifier',`<p>La filiation de ${e(nameOf(P[id]))} reste à établir. ${id===5?'À Merlebach, comparer la naissance n° 24 de 1928 au mariage n° 80 de 1952, puis au décès n° 379 de Forbach.':id===12||id===13?'Lire le mariage n° 50 du 22 août 1928 à Freyming et la naissance de Lucien, n° 116 de 1936 à Merlebach.':'Chercher en priorité une naissance ou un mariage citant les deux parents.'}</p>${member(P[id])}<button class="btn mt" ${i!==undefined?'data-letter="'+i+'"':'data-nav="5"'}>Voir les démarches</button>`)}
 document.addEventListener('click',ev=>{
  let b=ev.target.closest('button,[data-gap],[data-id],[data-town]');if(!b)return;
  let d=b.dataset;
  if('home'in d)return home();
  if(d.nav)return go(+d.nav);
+ if(d.dossier)return dossier(d.dossier,d.section);
+ if(d.kin!==undefined){familyTab=+d.kin;return go(1)}
  if(d.id)return pick(+d.id);
  if(d.gap)return gap(+d.gap,+d.sex);
  if(d.center)return pick(+d.center,true);
@@ -28,12 +30,12 @@ document.addEventListener('click',ev=>{
  if(d.photo)return light(+d.photo);
  if(d.photos)return light(gallery.findIndex(t=>t[2]===+d.photos));
  if(d.job)return jobCard(+d.job);
- if(d.family){go(1);let card=$('#fam'+d.family);card.scrollIntoView({block:'center'});card.classList.add('spot');return}
+ if(d.family){familyTab=0;go(1);let card=$('#fam'+d.family);card.scrollIntoView({block:'center'});card.classList.add('spot');return}
  if(d.mode){if(mode===+d.mode)return;remember();mode=+d.mode;let a=paths[selected][0];if(mode){root=1;spaceDepth=18}else if(!paths[selected].some(r=>r.includes(root)&&r.length-r.indexOf(root)<=depth))root=a[Math.max(0,a.length-3)];fit(false);return renderTree()}
  if(d.town){town=d.town;drawMap();return}
  if(d.map){if(+d.map===0){tx=ty=0;mapScale=1}else{let old=mapScale;mapScale=Math.min(8,Math.max(1,mapScale*+d.map));tx*=mapScale/old;ty*=mapScale/old}drawMap();return}
  switch(d.act){
- case 'story':story();break;case 'path':modal('Chemin de parenté',ancestors(selected));break;case 'about':about();break;case 'search':search();break;case 'help':help();break;case 'close':A.close();break;
+ case 'dossiers':familyTab=1;go(1);break;case 'story':story();break;case 'path':modal('Chemin de parenté',ancestors(selected));break;case 'about':about();break;case 'search':search();break;case 'help':help();break;case 'close':A.close();break;
  case 'copy':{let input=$('#model');input.focus();input.select();try{b.textContent=document.execCommand('copy')?'Copié':'Copier la sélection'}catch{b.textContent='Copier la sélection'}break}
  case 'back':if(hist.length){[root,selected,mode,depth,pistes]=hist.pop();spaceDepth=18;fit(false);renderTree()}break;
  case 'in':scaleBy(1.34);break; case 'out':scaleBy(1/1.34);break;case 'fit':fit();break;case 'expand':expand(!document.body.classList.contains('expanded'));break
