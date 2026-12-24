@@ -19,7 +19,7 @@ const tag=p=>p.leydinger?'Parents d’Émile à confirmer':p.walter?'Parents de 
 const ofName=name=>(/^[aeiouyhàéèêëîïôùü]/i.test(name)?'d’':'de ')+name;
 const member=(p,desc='')=>`<button class="member" data-id="${p.id}">${avatar(p)}<span><b>${e(p.id===1&&!/^(Naissance|Décès)$/.test(desc)?FOUR:p.id===3||p.id===1?short(p):nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:desc==='Baptême'?p.baptism:desc==='Inhumation'?p.burial:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
 const ref=k=>{let s=S[k];return `<div class="ref"><b>${k}</b><div>${s.url?`<a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)} ${ic('external')}</a>`:e(s.title)}${s.url.includes('mail.google')?'<small>Gmail privé · compte du destinataire requis</small>':''}</div></div>`};
-const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800;
+const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800,stacked=()=>innerWidth<=980;
 let tab=0,mode=0,root=1,selected=1,depth=small()?4:6,pistes=true,hist=[],album=0,archive=0;
 const allowed=id=>id&&(pistes||!uncertain(P[id]));
 function modal(label,content,cls=''){A.className=cls;box.innerHTML=`<div class="mhead line"><h2>${label}</h2><button class="ib" data-act="close" aria-label="Fermer">${ic('x')}</button></div><div class="mbody">${content}</div>`;if(!A.open)A.showModal();A.scrollTop=0}
@@ -64,7 +64,7 @@ function pick(id,center=false){
  let path=paths[id].find(r=>r.includes(root)&&(mode||r.length-r.indexOf(root)<=depth));
  if(center||!path){let a=paths[id][0];root=center?id:(mode?1:a[Math.max(0,a.length-3)]);fit(false)}
  A.close(); if(was)go(0);else renderTree();
- if(small()&&!document.body.classList.contains('expanded'))$('#profile').scrollIntoView({block:'start'});else if(!small()&&(top=>top<0||top>innerHeight*.6)($('#workspace').getBoundingClientRect().top))$('#workspace').scrollIntoView({block:'start'});
+ if(stacked()&&!document.body.classList.contains('expanded'))$('#profile').scrollIntoView({block:'start'});else if(!stacked()&&(top=>top<0||top>innerHeight*.6)($('#workspace').getBoundingClientRect().top))$('#workspace').scrollIntoView({block:'start'});
 }
 function sources(n){let p=P[n];modal(e(nameOf(p)),`<p>${e(p.note||'Les références ci-dessous indiquent l’origine de cette fiche.')}</p>${tag(p)?'<p class="alert">'+tag(p)+'</p>':''}<h3 class="mt">Références</h3>${p.sources.map(ref).join('')}<button class="pill mt" data-show="${n}">Voir le chemin jusqu’à la fratrie</button>`)}
 function search(){modal('Rechercher',`<label class="find">${ic('search')}<input type="search" id="q" autocomplete="off" placeholder="Nom, lieu, métier, année ou n° Sosa"></label><div id="results"></div>`);$('#q').focus();$('#q').oninput=results;results()}

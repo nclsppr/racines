@@ -1,4 +1,4 @@
-let zoom=1,offX=0,offY=0,turn=0,tilt=0,active3=null,fanKey='';
+let fanTop=46,fanHigh=616,zoom=1,offX=0,offY=0,turn=0,tilt=0,active3=null,fanKey='';
 const fan=$('#fan'),space=$('#space'),stage=$('#stage'),tip=$('#tip'),rad=Math.PI/180;
 // The fan opens downwards: the four children at ground level, each generation one step deeper.
 const pos=(a,r)=>[-Math.cos(a*rad)*r,Math.sin(a*rad)*r].map(v=>+v.toFixed(3)),arc=(a,b,r)=>`M${pos(a,r)} A${r} ${r} 0 0 0 ${pos(b,r)}`;
@@ -12,32 +12,38 @@ function medianYear(ids){
  const years=ids.filter(Boolean).map(id=>+yr(P[id].born)).filter(Boolean).sort((a,b)=>a-b);
  return years.length?years[years.length>>1]:'';
 }
+/* Above the ground: the four children as foliage, their own children as new leaves at the edge. */
+function crown(C){
+ const up=(a,r)=>[-Math.cos(a*rad)*r,-Math.sin(a*rad)*r].map(v=>+v.toFixed(2)),turnTo=m=>m>90?m-180:m;
+ // A wedge whose outer edge swells into n lobes.
+ const leaf=(a,b,r,R,n)=>{let d=`M${up(a,r)}L${up(a,R)}`;for(let k=1;k<=n;k++){const s=(1.12*R*Math.sin((b-a)/n/2*rad)).toFixed(2);d+=`A${s} ${s} 0 0 1 ${up(a+(b-a)*k/n,R)}`}return d+(r?`L${up(b,r)}A${r} ${r} 0 0 0 ${up(a,r)}Z`:'Z')};
+ const plate=(n,label,d,fill,m,r,size,name)=>`<g class="sector" role="button" tabindex="0" data-family="${n}" aria-label="${e(label)}"><path d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="2.5"/><g class="big" fill="#081420" font-size="${size.toFixed(1)}" transform="translate(${up(m,r)})rotate(${turnTo(m)})"><text y="${(size*.33).toFixed(1)}">${name}</text></g></g>`;
+ return kinOrder.map((n,j)=>{const [name,,job,kids]=family[n],a=j*45,w=Math.min(22,45/Math.max(1,kids.length)),from=a+22.5-w*kids.length/2,r=C*1.12,R=C*1.62;
+  return kids.map(([kid],k)=>{const s=from+k*w;return `<path d="M${up(s+w/2,C*.9)}L${up(s+w/2,r+4)}" stroke="#f3cf86" stroke-width="${(C*.035).toFixed(1)}"/>`+plate(n,kid+', enfant '+ofName(name),leaf(s,s+w,r,R,1),'#fbe9c2',s+w/2,(r+R)/2+C*.02,Math.min(C*.16,C/kid.length),kid)}).join('')
+   +plate(n,name+', '+job,leaf(a,a+45,0,C,3),'#f3cf86',a+22.5,C*.62,C*.185,name)}).join('');
+}
 function drawFan(){
- let rings=depth-1,phone=stage.clientWidth<620,r0=root===1?(phone?168:rings<4?150:112):rings<4?123:85,step=(512-r0)/rings,slots=[[root]],code='',deco='';
+ let rings=depth-1,phone=stage.clientWidth<620,top=root===1,C=phone?196:rings<4?150:138,reach=top?C*1.77:0,r0=top?0:rings<4?123:85,step=(512-r0)/rings,slots=[[root]],code='',deco='';
+ fanTop=top?Math.round(reach)+10:46;fanHigh=fanTop+570;stage.style.setProperty('--fan',fanHigh);
  for(let i=1;i<=rings;i++)slots[i]=slots[i-1].flatMap(n=>n?[P[n].father,P[n].mother].map(k=>allowed(k)?k:null):[null,null]);
  for(let i=0;i<depth;i++){
  let ids=slots[i],w=180/ids.length,r=i===0?0:r0+step*(i-1),R=i===0?r0:r+step;
  code+=`<g class="ring" style="--i:${i}">`;
- // Four equal wedges at the centre, one for each child.
- if(!i&&root===1){
-  kinOrder.forEach((n,j)=>{const a=j*45,m=a+22.5,size=r0*.185;
-   code+=`<g class="sector" role="button" tabindex="0" data-family="${n}" aria-label="${family[n][0]}, ${e(family[n][2])}"><path d="${ann(a,a+45,0,r0)}" fill="#f3cf86" stroke="#0a1724" stroke-width="2.5"/><g class="big" fill="#081420" font-size="${size}" transform="translate(${pos(m,r0*.62)})rotate(${m>90?180-m:-m})"><text y="${size*.33}">${family[n][0]}</text></g></g>`});
-  code+='</g>';continue;
- }
+ if(!i&&top){code+=`<g class="crown">${crown(C)}</g></g>`;continue}
  ids.forEach((id,j)=>{
  let a=j*w,b=a+w,m=(a+b)/2,d=ann(a,b,r,R),missing=!id,par=i?slots[i-1][j>>1]:0,p=P[id],tone=missing?null:strata(color[branches[id]],i),fill=missing?(par?'#132638':'#0d1c2b'):`rgb(${tone})`,ink=tone?inkOn(tone):'',label='',s=id===selected&&i>0,click=missing?par?id||'gap':'':id;
  if(!i){let main=short(p).split(' ');label=`<g fill="#081420"><text y="${r0*.42}" class="big" font-size="${Math.min(36,r0*2.7/Math.max(7,main[0].length))}">${e(main[0])}</text><text y="${r0*.66}" font-size="${Math.min(18,r0*2/Math.max(6,main[1]?.length||1))}" font-weight="500">${e(main.slice(1).join(' '))}</text></g>`}
  else if(!missing&&i<=6){
- let nm=short(p).split(' '),wide=i<=2,rows=i===6?[nm.at(-1)]:nm.length>=2?[nm[0],nm.slice(1).join(' ')]:nm,angle=wide?90-m:(m>90?180-m:-m),l=wide?Math.min(r*w*rad*.82,R*1.1):step*.9;
- let size=Math.min(wide?step*.32:step*.28,depth<=4?(i===1?38:i===2?35:32):i===1?30:i===2?27:i===3?21:i===4?19:i===5?16:13,l*2.3/Math.max(...rows.map(n=>n.length),1));
- if(size>=7)label=`<g class="big" transform="translate(${pos(m,(R+r)/2)})rotate(${angle})" fill="${ink}" font-size="${size}">${rows.map((n,k)=>`<text y="${size*(.34+1.04*(k-(rows.length-1)/2))}">${e(n)}</text>`).join('')}</g>`;
+ let nm=short(p).split(' '),wide=i<=2,rows=i===6?[nm.at(-1)]:nm.length>=2?[nm[0],nm.slice(1).join(' ')]:nm,angle=wide?90-m:(m>90?180-m:-m),l=wide?r?Math.min((r*.75+R*.25)*w*rad*.86,R*1.1):R*.9:step*.9;
+ let size=Math.min(wide?step*.32:step*.28,depth<=4?(i===1?38:i===2?35:32):i===1?30:i===2?27:i===3?21:i===4?19:i===5?16:13,l*2.3/Math.max(...rows.map(n=>n.length),1),wide?99:(r+R)/2*w*rad*.9/rows.length);
+ if(size>=7)label=`<g class="big" transform="translate(${pos(m,r?(R+r)/2:R*.6)})rotate(${angle})" fill="${ink}" font-size="${size}">${rows.map((n,k)=>`<text y="${size*(.34+1.04*(k-(rows.length-1)/2))}">${e(n)}</text>`).join('')}</g>`;
  }else if(missing&&par&&i<=5)label=`<g transform="translate(${pos(m,(r+R)/2)})" stroke="#7f97ab" stroke-width="1.6" fill="none"><path d="M-6 0H6M0 -6V6"/></g>`;
  code+=`<g ${click?`class="sector" role="button" tabindex="0" ${missing?`data-gap="${par}" data-sex="${j%2}"`:`data-id="${id}"`} aria-label="${missing?'Parent à identifier de '+e(nameOf(P[par])):e(nameOf(p)+' '+dates(p))}"`:''}><path d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="${i>6?.8:2}"/>${p&&uncertain(p)?`<path d="${d}" fill="url(#hatch)" pointer-events="none" ${(p.walter||p.leydinger)?'stroke="#fff" stroke-dasharray="3 4" stroke-width="2"':''}/>`:''}${label}</g>`;
  if(s)deco+=`<path pointer-events="none" d="${d}" fill="none" stroke="#fff3d6" stroke-width="4"/>`;
  });
  code+='</g>';
  // Median birth year of each ring, written along the ground line.
- if(i){const y=medianYear(ids),x=r+step/2;if(y&&(!phone||rings<6))deco+=`<text class="rule" x="${x}" y="-12" font-size="${phone?27:16}">${y}</text>`+(phone?'':`<text class="rule soft" x="${-x}" y="-12" font-size="16">G${P[root].generation+i}</text>`)}
+ if(i){const y=medianYear(ids),x=r+step/2;if(y&&x>reach+24&&(!phone||rings<6))deco+=`<text class="rule" x="${x}" y="-12" font-size="${phone?27:16}">${y}</text>`+(phone?'':`<text class="rule soft" x="${-x}" y="-12" font-size="16">G${P[root].generation+i}</text>`)}
  }
  let count=depth>=3?4:2;
  for(let j=0;j<count;j++){
@@ -46,7 +52,7 @@ function drawFan(){
  deco+=`<path id="arc${j}" d="${arc(a+1,b-1,547)}" fill="none"/><path d="${arc(a+.8,b-.8,521)}" fill="none" stroke="${col}" stroke-width="2"/><text class="big" fill="${col}" font-size="${phone?30:23}"><textPath href="#arc${j}" startOffset="50%">${e(title)}</textPath></text>`
  }
  const key=[root,depth,pistes].join(),fresh=key!==fanKey&&!document.hidden;fanKey=key;
- fan.innerHTML=`<svg viewBox="-572 -46 1144 616" text-anchor="middle" aria-label="Éventail de ${e(who(P[root]))}" role="group"><defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V9" stroke="#0a1724" opacity=".34" stroke-width="3"/></pattern></defs><g id="drawing" class="${fresh?'reveal':''}">${code}<path d="M-560 0H560" stroke="#f0b84a" stroke-width="1.5" pointer-events="none"/>${deco}</g></svg>`;
+ fan.innerHTML=`<svg viewBox="-572 ${-fanTop} 1144 ${fanHigh}" text-anchor="middle" aria-label="Éventail de ${e(who(P[root]))}" role="group"><defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V9" stroke="#0a1724" opacity=".34" stroke-width="3"/></pattern><radialGradient id="dawn" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="${fanTop}" gradientTransform="scale(${(560/fanTop).toFixed(3)} 1)"><stop stop-color="#f0b84a" stop-opacity=".34"/><stop offset="1" stop-color="#f0b84a" stop-opacity="0"/></radialGradient></defs><g id="drawing" class="${fresh?'reveal':''}">${top?`<rect x="-572" y="${-fanTop}" width="1144" height="${fanTop}" fill="url(#dawn)" pointer-events="none"/>`:''}${code}<path d="M-560 0H560" stroke="#f0b84a" stroke-width="1.5" pointer-events="none"/>${deco}</g></svg>`;
 }
 function renderTree(){
  $('#mode0').className=mode?'':'active';$('#mode1').className=mode?'active':'';
@@ -73,8 +79,8 @@ function renderTree(){
 function move(){
  $('#ratio').textContent=Math.round(zoom*100)+' %';
  if(mode){active3?.paint();return}
- let sf=Math.min(fan.clientWidth/1144,fan.clientHeight/616)||1;
- $('#drawing')?.setAttribute('transform',`translate(${offX/sf},${offY/sf-(zoom-1)*262})scale(${zoom})`)
+ let sf=Math.min(fan.clientWidth/1144,fan.clientHeight/fanHigh)||1;
+ $('#drawing')?.setAttribute('transform',`translate(${offX/sf},${offY/sf-(zoom-1)*(fanHigh/2-fanTop)})scale(${zoom})`)
 }
 function fit(paint=true){zoom=1;offX=offY=turn=tilt=0;if(paint)move()}
 function scaleBy(f,x=0,y=0){let prior=zoom;zoom=Math.min(9,Math.max(1,zoom*f));let k=zoom/prior;offX=offX*k+x*(1-k);offY=offY*k+y*(1-k);limit();move()}
