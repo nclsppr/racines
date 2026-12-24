@@ -42,6 +42,14 @@ for (const p of people){
 for(const id of [960041,960062,960063,960064,960065,960066,960067,960068,960069,960070,960071,960072,960073]){
  for(const parent of [960043,960044])assert.equal(kinship.get(id).get(parent).possible,false,id);
 }
+for(const [a,b] of [[960040,960041],[960073,960082],[960069,960080]]){
+ const link=kinship.get(a).get(b);
+ assert.equal(link.role,'Union');
+ assert(!link.possible);
+ assert.equal(entries.filter(x=>x.type==='Mariage'&&x.p.id===a&&x.other?.id===b).length,1);
+}
+assert.equal(P[187].birth,'25 MAR 1783');
+assert(kinship.get(187).get(960088).possible);
 assert.equal(kinship.get(960075).get(960084).role,'Parents');
 assert.equal(kinship.get(960080).get(960087).role,'Parents');
 assert(!kinship.get(960080).has(960084));

@@ -228,9 +228,9 @@ Sources · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=
 
 ### Roger Joseph Crouvoisier
 
-Né à Seltz le 19 août 1924, décédé à Montauban le 11 juillet 1997, n° 530. Seltz et Riedseltz, lieu du mariage de Joseph et Élise, sont deux communes distinctes du Bas-Rhin.
+Né à Seltz le 19 août 1924, acte n° 21, décédé à Montauban le 11 juillet 1997, n° 530. Seltz et Riedseltz, lieu du mariage de Joseph et Élise, sont deux communes distinctes du Bas-Rhin.
 
-Sources · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
+Sources · [CF63](https://archives67.alsace.eu/ark:/78665/2089261/img:FRAD067_0098NUM46300264_02) · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
 
 ### Marie-Thérèse Élisabeth Crouvoisier
 
@@ -286,23 +286,23 @@ Le 21 novembre 1940, un train arrivé de Lorraine est dirigé vers le Tarn-et-Ga
 
 Sources · [CF29](https://es.geneanet.org/registros/view/2187529/44) · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
 
-### Les âges d’Hubert et d’Anne
+### Le mariage d’Hubert et d’Anne
 
-Le jour du convoi, Eugène Hubert Crouvoisier, né à Juvelize le 14 juin 1905, a bien 35 ans. Anne Cécile Beringer, née à Riedseltz le 20 janvier 1906, en a 34. On les retrouve à Haguenau par leurs décès, lui en 1976, elle en 1996. Si Hubert est bien le frère de Joseph et si les cinq enfants sont les siens, les deux foyers seraient cousins. Ni le nom de naissance d’Anne ni le deuxième prénom de Liliane ne figurent sur la liste.
+À Riedseltz, le mariage n° 5 du 4 mai 1929 figure deux fois dans la table, à la lettre B pour Anne Cécile Beringer et à la lettre C pour Eugène Hubert Crouvoisier. Le jour du convoi, Eugène Hubert, né à Juvelize le 14 juin 1905, a bien 35 ans. Anne Cécile Beringer, née à Riedseltz le 20 janvier 1906, en a 34. On les retrouve à Haguenau par leurs décès, lui en 1976, elle en 1996. Si Hubert est bien le frère de Joseph et si les cinq enfants sont les siens, les deux foyers seraient cousins. Ni le nom de naissance d’Anne ni le deuxième prénom de Liliane ne figurent sur la liste.
 
-Sources · [CF29](https://es.geneanet.org/registros/view/2187529/44) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) · [CF30](https://www.filae.com/search?ln=Crouvoisier&ffn=Jean+Baptiste&mfn=Marie+Felicie&mln=Robert&fn=Hubert&pfn=Anne) · [CF31](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hubert+eugene) · [CF32](https://gw.geneanet.org/hthomas?lang=en&n=beringer&p=anne) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer) · [CF34](https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03) · [CF35](https://www.acte-deces.fr/acte-de-deces-haguenau-1996)
+Sources · [CF60](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_07) · [CF61](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_08) · [CF29](https://es.geneanet.org/registros/view/2187529/44) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) · [CF30](https://www.filae.com/search?ln=Crouvoisier&ffn=Jean+Baptiste&mfn=Marie+Felicie&mln=Robert&fn=Hubert&pfn=Anne) · [CF31](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hubert+eugene) · [CF32](https://gw.geneanet.org/hthomas?lang=en&n=beringer&p=anne) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer) · [CF34](https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03) · [CF35](https://www.acte-deces.fr/acte-de-deces-haguenau-1996)
 
 ### À vingt heures à Riedseltz
 
-Le 21 janvier 1906, Aloys Beringer, cultivateur, déclare que sa femme Thérèse Jud a donné naissance la veille à huit heures du soir à Anna Cäcilia. Il signe l’acte n° 5. La marge ne donne aucun mariage. L’acte de naissance d’Aloïs nomme à son tour Pierre Beringer et Madeleine Hübsch. La même commune et le même nom de famille nous ramènent à Élise Hubsch, l’épouse de Joseph. Aucun ancêtre commun aux deux femmes n’est encore établi.
+Le 21 janvier 1906, Aloys Beringer, cultivateur, déclare que sa femme Thérèse Jud a donné naissance la veille à huit heures du soir à Anna Cäcilia. Il signe l’acte n° 5. Le mariage n’est pas écrit en marge. On le retrouve dans la table de 1929. L’acte de naissance d’Aloïs nomme à son tour Pierre Beringer et Madeleine Hübsch. La même commune et le même nom de famille nous ramènent à Élise Hubsch, l’épouse de Joseph. Aucun ancêtre commun aux deux femmes n’est encore établi.
 
-Sources · [CF34](https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03) · [CF36](https://archives67.alsace.eu/ark:/78665/2060173) · [CF37](https://www.zionismisfreedom.com/buckenmeyer-family-genealogy) · [CF38](https://archives67.alsace.eu/ark:/78665/2059918/img:FRAD067_0098NUM40003440_07) · [CH1](https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_0098NUM40004600_13) · [CJ1](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/27)
+Sources · [CF34](https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03) · [CF60](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_07) · [CF61](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_08) · [CF36](https://archives67.alsace.eu/ark:/78665/2060173) · [CF37](https://www.zionismisfreedom.com/buckenmeyer-family-genealogy) · [CF38](https://archives67.alsace.eu/ark:/78665/2059918/img:FRAD067_0098NUM40003440_07) · [CH1](https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_0098NUM40004600_13) · [CJ1](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/27)
 
-### L’âge d’Odette
+### Monique et Odette, dix et neuf ans
 
-Odette Marie Zusane Crouvoisier est née à Metz le 10 novembre 1931 selon le fichier des décès. Onze jours après son neuvième anniversaire, une Odette de neuf ans figure parmi les Crouvoisier du train n° 55. La première meurt à Dauendorf, dans le Bas-Rhin, le 10 octobre 2010. Son acte de décès, n° 29, permettrait de vérifier les noms de ses parents. Le prénom et l’âge concordent, mais la liste du convoi ne donne ni lieu ni jour de naissance.
+Le 28 mars 1930, dix mois après le mariage d’Eugène Hubert et d’Anne Cécile, le nom de Monique Marie Thérèse Crouvoisier figure dans la table des naissances de Riedseltz, acte n° 4. Elle aurait dix ans en novembre 1940, comme la Monique du train. Le même nom de famille n’apparaît plus à la lettre C de 1933 à 1942 dans ce village. À Seltz, commune distincte, on trouve Roger Joseph le 19 août 1924, acte n° 21. Les tables ne précisent pas les parents. Odette Marie Zusane Crouvoisier est née à Metz le 10 novembre 1931 selon le fichier des décès. Onze jours après son neuvième anniversaire, une Odette de neuf ans figure parmi les Crouvoisier du train n° 55. La première meurt à Dauendorf, dans le Bas-Rhin, le 10 octobre 2010. Son acte de décès, n° 29, permettrait de vérifier les noms de ses parents. Le prénom et l’âge concordent, mais la liste du convoi ne donne ni lieu ni jour de naissance.
 
-Sources · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CF29](https://es.geneanet.org/registros/view/2187529/44)
+Sources · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CF29](https://es.geneanet.org/registros/view/2187529/44) · [CF60](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_07) · [CF61](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_08) · [CF62](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_02) · [CF63](https://archives67.alsace.eu/ark:/78665/2089261/img:FRAD067_0098NUM46300264_02) · [CF66](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_002)
 
 ### Pierre Beringer signe deux fois sur la même page
 
@@ -348,9 +348,9 @@ Sources · [CJ1](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/27)
 
 ### Quand Joseph et Élise se sont-ils mariés ?
 
-La mention en marge de la naissance de Joseph, ajoutée le 27 octobre 1923, donne le 22 mai 1923 à Riedseltz. Sur celle d’Elisabeth, on lit le 3 novembre 1923, alors que la mention est datée du 7 juin de cette année. Le 3 novembre est aussi l’anniversaire de Joseph. D’autres relevés proposent le 21 mai et Colette Joeckel le 9 novembre. Le 22 mai est retenu provisoirement en attendant le registre des mariages.
+La mention en marge de la naissance de Joseph, ajoutée le 27 octobre 1923, donne le 22 mai 1923 à Riedseltz. Sur celle d’Elisabeth, on lit le 3 novembre 1923, alors que la mention est datée du 7 juin de cette année. Le 3 novembre est aussi l’anniversaire de Joseph. D’autres relevés proposent le 21 mai et Colette Joeckel le 9 novembre. Dans la table des mariages de Riedseltz, à la lettre C, juste sous Eugène Hubert, on lit Jean Baptiste Crouvoisier, 22 mai 1923, acte n° 6. Cette deuxième source confirme la date de la marge de Juvelize.
 
-Sources · [CJ1](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/27) · [CH1](https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_0098NUM40004600_13) · [L8](https://gw.geneanet.org/karanat57?lang=en&n=hubsch&p=elise+elisabeth) · [H8](https://www.zionismisfreedom.com/kolb-family-genealogy) · [CH8](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&oc=1&p=elise)
+Sources · [CF61](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_08) · [CJ1](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/27) · [CH1](https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_0098NUM40004600_13) · [L8](https://gw.geneanet.org/karanat57?lang=en&n=hubsch&p=elise+elisabeth) · [H8](https://www.zionismisfreedom.com/kolb-family-genealogy) · [CH8](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&oc=1&p=elise)
 
 ### Le lien à confirmer
 
@@ -938,9 +938,9 @@ Sources · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_009
 
 ### Georges Pfeiffer et Catherine Kling
 
-Le 1ᵉʳ février 1837 à Siewiller, le maçon Georges Pfeiffer épouse Catherine Kling. Georges est né le 21 décembre 1809 à Weckerswiller, dans la Meurthe de l’époque. Son père Jean y travaille à la journée. Sa mère Catherine Schneider y est morte, selon la lecture du mariage, le 9 août 1817. La mariée a également perdu un parent. Sa mère Dorothée assiste aux noces. Le nom de son père, Nicolas Kling, et la date de son décès permettent de retrouver sa famille à Siewiller. Pour relier ce couple à Yvette, il reste notamment à vérifier que son fils Nicolas est bien le tailleur de pierre de 1872.
+Le 1ᵉʳ février 1837 à Siewiller, le maçon Georges Pfeiffer épouse Catherine Kling. Georges est né le 21 décembre 1809 à Weckerswiller, dans la Meurthe de l’époque. Son père Jean, menuisier à la naissance de Georges, est dit journalier en 1837. Sa mère Catherine Schneider est morte le 9 août 1817 à Veckersviller. La mariée a également perdu un parent. Sa mère Dorothée assiste aux noces. Le nom de son père, Nicolas Kling, et la date de son décès permettent de retrouver sa famille à Siewiller. Pour relier ce couple à Yvette, il reste notamment à vérifier que son fils Nicolas est bien le tailleur de pierre de 1872.
 
-Sources · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) · [SIE2](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) · [SIE7](https://geo.api.gouv.fr/communes/57703?fields=centre) · [SIE8](https://archives67.alsace.eu/ark:/78665/2091320/img:FRAD067_0098NUM46701260_6) · [SIE10](https://archives67.alsace.eu/ark:/78665/2091588/img:FRAD067_0098NUM46701340_3) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4)
+Sources · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) · [SIE2](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) · [VEC1](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/277) · [VEC2](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/405) · [VEC3](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/406) · [SIE7](https://geo.api.gouv.fr/communes/57703?fields=centre) · [SIE8](https://archives67.alsace.eu/ark:/78665/2091320/img:FRAD067_0098NUM46701260_6) · [SIE10](https://archives67.alsace.eu/ark:/78665/2091588/img:FRAD067_0098NUM46701340_3) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4)
 
 ### Paul, Élisabeth, Marie, Marguerite et Julie Kupper
 
@@ -986,9 +986,9 @@ Sources · [SIE9](https://archives67.alsace.eu/ark:/78665/2091319/img:FRAD067_00
 
 ### Deux instituteurs, un tonnelier et un cultivateur
 
-Le 15 mai 1808, ces quatre hommes sont les témoins de Jean Nicolas Kling et de Dorothée Gossé à Siewiller. Le maire a publié les bans les deux dimanches précédents, les 1ᵉʳ et 8 mai. Jean Nicolas, charpentier à Petersbach, porte les deux prénoms de son père décédé. La mère du marié, Madeleine, est dite présente. Une autre pièce de Petersbach soulève un doute sur cette mention. Dorothée a 25 ans. Elle est la fille de Jean Gossé et d’Élisabeth, tous deux domiciliés à Siewiller. Le nom de la mère de Dorothée pourrait se lire Brücker.
+Le 15 mai 1808, ces quatre hommes sont les témoins de Jean Nicolas Kling et de Dorothée Gossé à Siewiller. Le maire a publié les bans les deux dimanches précédents, les 1ᵉʳ et 8 mai. Jean Nicolas, charpentier à Petersbach, porte les deux prénoms de son père décédé. La mère du marié, Madeleine, est dite présente. Une autre pièce de Petersbach soulève un doute sur cette mention. Dorothée a 25 ans. Elle est la fille de Jean Gossé et d’Élisabeth, tous deux domiciliés à Siewiller. En remontant aux baptêmes, le nom de sa mère se lit probablement Bircker.
 
-Sources · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) · [SIE12](https://archives67.alsace.eu/ark:/78665/2091280/img:FRAD067_0098NUM46700070_4) · [SIE17](https://archives67.alsace.eu/ark:/78665/2091273) · [SIE18](https://archives67.alsace.eu/ark:/78665/2091274)
+Sources · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) · [SIE12](https://archives67.alsace.eu/ark:/78665/2091280/img:FRAD067_0098NUM46700070_4) · [SIE17](https://archives67.alsace.eu/ark:/78665/2091273) · [SIE18](https://archives67.alsace.eu/ark:/78665/2091274) · [SIE20](https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_22) · [SIE21](https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_18)
 
 ### Deux heures du matin chez les Kling
 
@@ -1025,6 +1025,30 @@ Sources · [PET3](https://archives67.alsace.eu/ark:/78665/2047025/img:FRAD067_00
 Deux relevés situent à Neuwiller-lès-Saverne le mariage de Jean Kling et Marie Madeleine Beitz le 30 août 1774. Marlyse Kauffmann dit la mariée née le 6 novembre 1743 de Martin Beitz, agriculteur, et de Sophie Bronner. La naissance d’une fille à Petersbach en 1780 est compatible avec cette union. Pour remonter d’une génération du côté de Jean Nicolas, il faudra encore vérifier le décès de Madeleine et retrouver la naissance de son fils présumé.
 
 Sources · [PET9](https://gw.geneanet.org/mek?lang=en&n=kling&oc=1&p=jean) · [PET14](https://gw.geneanet.org/mek?lang=en&n=beitz&oc=1&p=marie+madeleine) · [PET15](https://gw.geneanet.org/mek?lang=en&n=kling&p=marie+anne+catherine) · [PET16](https://gw.geneanet.org/mek?lang=en&n=beitz&p=martin) · [PET17](https://gw.geneanet.org/mek?lang=en&n=bronner&p=sophie) · [PET18](https://genealogie.ott.fr/ged4web/ff_20f.htm) · [PET3](https://archives67.alsace.eu/ark:/78665/2047025/img:FRAD067_0098NUM37000720_1) · [PET4](https://archives67.alsace.eu/ark:/78665/2047025/img:FRAD067_0098NUM37000720_2) · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06)
+
+### Le père de Dorothée signe, sa marraine fait une croix
+
+Sur la page de droite, le curé de Siewiller inscrit le 25 mars 1783 la naissance et le baptême d’Anna Dorothea Gose. Le père, Jean, est maçon. Il signe avec le parrain, Jean Jacques. La marraine, Jeanne Dorothée Buchholzer, fille d’André, cultivateur, trace une croix. Elle partage son deuxième prénom avec sa filleule. Vingt-cinq ans plus tard, la jeune femme se marie sous le seul prénom de Dorothée. Le village, l’âge et les prénoms des deux parents concordent.
+
+Sources · [SIE20](https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_22) · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) · [SIE12](https://archives67.alsace.eu/ark:/78665/2091280/img:FRAD067_0098NUM46700070_4)
+
+### Un garçon né à six heures du matin
+
+Le 8 novembre 1779 à Siewiller, le curé baptise Jean Nicolas, fils de Jean Gossé et d’Anne Élisabeth. Son parrain s’appelle Nicolas et sa marraine Élisabeth Gossé. Le père signe. Pour déchiffrer le nom de la mère, on peut rapprocher trois écritures du même registre. Le nom du parrain de 1779 revient chez un autre père en 1781 et ressemble au nom de la mère de Dorothée en 1783. La lecture la plus probable est Bircker. Le prénom Anne manque dans les actes de Dorothée. Jean Nicolas reste un frère probable.
+
+Sources · [SIE21](https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_18) · [SIE22](https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_20) · [SIE20](https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_22) · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06)
+
+### Deux Jean Pfeiffer devant le maire
+
+Le 21 décembre 1809 à deux heures du matin, Catherine Schneider met au monde Georges à Veckersviller. Douze heures plus tard, deux Jean Pfeiffer se présentent à la mairie. Le menuisier est le père. Le laboureur de 43 ans est témoin avec Joseph Hermann, l’instituteur du village, âgé de 47 ans. En 1837, le mariage de Georges reprend sa date de naissance exacte, sous l’ancienne orthographe Weckerswiller.
+
+Sources · [VEC1](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/277) · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) · [SIE7](https://geo.api.gouv.fr/communes/57703?fields=centre)
+
+### Les voisins de Catherine Schneider
+
+Le 9 août 1817, Catherine meurt chez elle à cinq heures du soir. Elle a 34 ans. À sept heures, deux voisins se rendent à la mairie. Martin Lehmann est adjoint, Mathis Pfeiffer cultivateur. La déclaration nomme le mari de Catherine, le menuisier Jean Pfeiffer. Leur fils Georges n’a pas encore huit ans. En 1837, l’officier qui le marie à Siewiller rappelle la date du décès de sa mère.
+
+Sources · [VEC2](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/405) · [VEC3](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/406) · [VEC4](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/411) · [VEC1](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/277) · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3)
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
@@ -2212,7 +2236,7 @@ Sources · [SAW1](https://scopearchiv.saarbruecken.de/Dateien/69/D349907.pdf#pag
 
 Dans la famille d’Anne Beringer, les registres et les souvenirs d’un village éclairent les métiers et les mariages de deux générations.
 
-**Parenté à vérifier.** Le lien d’Anne Beringer avec le groupe Crouvoisier du train n° 55 est une hypothèse. Les treize actes de naissance de Riedseltz donnent comme parents Aloïs Beringer et Thérèse Jud.
+**Parenté à vérifier.** Anne Cécile Beringer et Eugène Hubert Crouvoisier se sont mariés à Riedseltz en 1929. Il reste à identifier les cinq enfants du train n° 55. Les treize actes de naissance de Riedseltz donnent comme parents Aloïs Beringer et Thérèse Jud.
 
 ### De Thérèse à Eugène
 
@@ -2261,6 +2285,24 @@ Sources · [CF54](https://archives67.alsace.eu/ark:/78665/2059951/img:FRAD067_00
 L’arbre attribue à Charles Beringer et Marie Catherine Kopp un fils nommé Théodore Aloise François. Un Théodore Aloyse Beringer, né à Riedseltz en 1936, meurt à Wissembourg le 15 février 2014. Les familles Beringer et Loehr annoncent la cérémonie pour Théo à l’église Saint-Gall de Cleebourg. Dix ans plus tard, la même église accueille les obsèques de Véronique Loehr née Beringer. L’avis nomme son mari, Dominique, et ses enfants, Anastasia et Pierrick. Le club de Cleebourg-Bremmelbach se souvient de Véronique comme secrétaire à l’époque où son père présidait l’association. L’hommage du club ne nomme pas le père. Les deux générations ne sont donc pas rattachées sur ce seul indice.
 
 Sources · [BER8](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=charles) · [BER19](https://www.acte-de-naissance.fr/acte-de-naissance-riedseltz) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer) · [BER17](https://www.libramemoria.com/defunts/beringer-theo/09b77a008d004382afcc5f151c7bb5c3) · [BER18](https://www.libramemoria.com/defunts/loehr-veronique/b927af27fc4a41da9a914b0b72314333)
+
+### Les quatre prénoms des filles Kopp
+
+La généalogie de Riedseltz nomme quatre filles de Thérèse et d’André Joseph. La table des naissances fournit quatre pistes. Thérèse Élise Marie, acte n° 19 en 1924, puis Élise Marie Joséphine, n° 20 en 1926, Marie Madeleine Monique, n° 13 en 1928, et Odile Catherine, n° 22 en 1931. Une autre Marie, Marie Élise, figure au 3 mars 1926, trois mois et demi avant Élise. La consultation des actes permettrait de départager ces homonymes et de vérifier les parents de chaque enfant.
+
+Sources · [CF64](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_04) · [BER23](https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=josef) · [BER1](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=therese) · [BER22](https://www.acte-deces.fr/recherche-deces-famille-kopp) · [BER20](https://www.acte-deces.fr/acte-de-deces-riedseltz) · [CF49](https://archives67.alsace.eu/ark:/78665/2059946/img:FRAD067_0098NUM40004440_11) · [CF58](https://archives67.alsace.eu/ark:/78665/2059947/img:FRAD067_0098NUM40004480_15)
+
+### Une naissance par an de 1935 à 1938
+
+À Riedseltz, le mariage de Charles Beringer et de Marie Catherine Kopp porte le n° 2 en 1934. La table des naissances qui suit donne quatre prénoms sous le nom de Beringer. Charles Alphonse en 1935, Théodore Aloyse en 1936, Marie Thérèse Anne en 1937 et Monique Odile en 1938. Charles Alphonse, né le 12 avril 1935, meurt à Strasbourg en 1975. Théodore Aloyse, né le 14 juin 1936, meurt à Wissembourg en 2014. Les registres de naissance permettraient de savoir si les quatre enfants ont les mêmes parents.
+
+Sources · [CF67](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_005) · [CF68](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_007) · [CF65](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_001) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer) · [BER24](https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=marie+catherine) · [BER8](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=charles)
+
+### Le dernier enfant se marie en 1942
+
+Eugène, le dernier des treize enfants, est né le 14 février 1910. Le 25 mai 1942, un mariage est inscrit à son nom à Riedseltz. À la lettre K, la même date et le même numéro, le 3, donnent le nom de Thérèse Marie Kubler. Le nom relevé dans l’arbre familial est Kübler.
+
+Sources · [CF57](https://archives67.alsace.eu/ark:/78665/2059963/img:FRAD067_0098NUM40005080_03) · [CF67](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_005) · [CF68](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_007) · [BER12](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=eugene)
 
 ## [De Falck à Beauraing](https://racines.pieper.fr/#beauraing)
 

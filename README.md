@@ -47,7 +47,7 @@ Chaque génération renvoie aux sources consultées. Les familles dont le lien r
 - [Les Kupper de Siersthal](https://racines.pieper.fr/#arbrekupper) · [La famille de Gaspard](https://racines.pieper.fr/#ormersviller) · [Le moulin de Seingbouse](https://racines.pieper.fr/#moulin) · [La branche Meyer jusqu’à la 13ᵉ génération](https://racines.pieper.fr/#arbremeyer)
 - [La médaille de Rose](https://racines.pieper.fr/#rose) · [Irène Walter, Leydinger et Hewener](https://racines.pieper.fr/#irene) · [Ses proches](https://racines.pieper.fr/#hewener) · [Sophie Walter](https://racines.pieper.fr/#sophie)
 
-[Le verrier de Creutzwald](https://racines.pieper.fr/#verrier) · [La piste commune à Willy et à Yvette](https://racines.pieper.fr/#seingbouse) · [Les Pfeiffer de Siewiller](https://racines.pieper.fr/#siewiller) · [Les noms des réfugiés dans la Vienne](https://racines.pieper.fr/#refugies)
+[Le verrier de Creutzwald](https://racines.pieper.fr/#verrier) · [La piste commune à Willy et à Yvette](https://racines.pieper.fr/#seingbouse) · [Les Pfeiffer de Siewiller](https://racines.pieper.fr/#siewiller) · [Le baptême de Dorothée](https://racines.pieper.fr/#dorothee) · [Veckersviller](https://racines.pieper.fr/#veckersviller) · [Les noms des réfugiés dans la Vienne](https://racines.pieper.fr/#refugies)
 
 Les [vingt-trois dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
 
@@ -80,8 +80,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 1267 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1248 personnes, dont 873 fiches dans l’ascendance et 375 proches, réparties sur 556 familles
+- [Index des 1283 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1250 personnes, dont 873 fiches dans l’ascendance et 377 proches, réparties sur 558 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

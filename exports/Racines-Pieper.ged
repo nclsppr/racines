@@ -360,6 +360,9 @@
 1 NOTE La copie intégrale du décès de Lucien confirme les prénoms de Liliane et l’orthographe Crouvoisier. Trois arbres lui donnent les mêmes parents. Les actes de Joseph et d’Élisabeth confirment leur union. Il manque encore un act
 2 CONC e qui les nomme comme parents de Liliane. Nicolas se souvient de Sylvain, un frère cadet. Cette piste reste distincte des neuf noms proposés par les arbres. Une Liliane âgée de cinq ans figure sur la liste du train n° 55 en 1940 ave
 2 CONC c un groupe de sept Crouvoisier de Dieuze. Il faut vérifier son identité avant de la confondre avec l’épouse de Lucien.
+1 SOUR @SCF61@
+1 SOUR @SCF60@
+1 SOUR @SCF62@
 1 SOUR @SCF29@
 1 SOUR @SCF34@
 1 SOUR @SCF33@
@@ -742,7 +745,8 @@
 1 FAMS @F7@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Joseph Jean-Baptiste naît à deux heures du matin à Geistkirch, aujourd’hui Juvelize. Son père déclare la naissance le jour même. L’acte n° 6 désigne Johann Baptist Crouvoisier et Félicie Robert. En marge, le mariage avec Él
-2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10.
+2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10. La table de Riedseltz confirme la date du mariage sous les prénoms Jean Baptiste, acte n° 6.
+1 SOUR @SCF61@
 1 SOUR @SCF20@
 1 SOUR @SCF21@
 1 SOUR @SCJ8@
@@ -778,7 +782,8 @@
 1 FAMS @F7@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Inscrite Elisabeth Hübsch à Riedseltz et Élise Hubsch dans l’index des décès (n° 190). Née à deux heures du matin au domicile familial, elle est déclarée le lendemain par son père Lorenz, cultivateur, époux de Margaretha St
-2 CONC übel. La mention de son mariage porte une date incohérente. Celle de Joseph donne le 22 mai 1923.
+2 CONC übel. La mention de son mariage porte une date incohérente. Celle de Joseph donne le 22 mai 1923. Le même jour est inscrit dans la table de Riedseltz à la lettre C, acte n° 6.
+1 SOUR @SCF61@
 1 SOUR @SCF20@
 1 SOUR @SCF21@
 1 SOUR @SCH1@
@@ -2607,7 +2612,8 @@
 1 SEX M
 1 BIRT
 2 DATE 21 DEC 1809
-2 PLAC Weckerswiller
+2 PLAC Veckersviller
+2 SOUR @SVEC1@
 2 SOUR @SSIE3@
 1 OCCU Maçon
 2 SOUR @SSIE2@
@@ -2615,8 +2621,9 @@
 1 FAMC @F92@
 1 FAMS @F46@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Georges est maçon lors de son mariage puis à la naissance de son fils. Le mariage le dit originaire de Weckerswiller dans la Meurthe. Sur la carte, le repère est celui de Veckersviller, aujourd’hui en Moselle. Le lien avec le taille
-2 CONC ur de pierre de 1872 reste à vérifier.
+1 NOTE Né à deux heures du matin à Veckersviller, nommé George dans la déclaration à quatorze heures. Son père Jean est menuisier. Un autre Jean Pfeiffer, laboureur de 43 ans, assiste à la déclaration. Georges devient maçon à Siewill
+2 CONC er. Le mariage de 1837 écrit Weckerswiller et confirme sa date de naissance. Le lien avec le tailleur de pierre de 1872 reste à vérifier.
+1 SOUR @SVEC1@
 1 SOUR @SSIE3@
 1 SOUR @SSIE7@
 1 SOUR @SSIE2@
@@ -4015,13 +4022,25 @@
 2 GIVN Jean
 2 SURN PFEIFFER
 1 SEX M
+1 OCCU Menuisier
+2 DATE 21 DEC 1809
+2 PLAC Veckersviller
+2 SOUR @SVEC1@
+1 OCCU Menuisier
+2 DATE 9 AUG 1817
+2 PLAC Veckersviller
+2 SOUR @SVEC2@
+2 SOUR @SVEC3@
 1 OCCU Journalier
 2 DATE 1 FEB 1837
-2 PLAC Weckerswiller
+2 PLAC Veckersviller
 2 SOUR @SSIE3@
 1 FAMS @F92@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Journalier domicilié à Weckerswiller, âgé de 67 ans à la lecture du mariage de Georges en 1837.
+1 NOTE Jean est menuisier à Veckersviller en 1809 et en 1817. Au mariage de son fils Georges à Siewiller, il est dit journalier et âgé de 67 ans.
+1 SOUR @SVEC1@
+1 SOUR @SVEC2@
+1 SOUR @SVEC3@
 1 SOUR @SSIE3@
 0 @I185@ INDI
 1 NAME Catherine /SCHNEIDER/
@@ -4030,11 +4049,19 @@
 1 SEX F
 1 DEAT
 2 DATE 9 AUG 1817
-2 PLAC Weckerswiller
+2 PLAC Veckersviller
+2 SOUR @SVEC2@
+2 SOUR @SVEC3@
+2 SOUR @SVEC4@
 2 SOUR @SSIE3@
 1 FAMS @F92@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Le mariage de son fils la dit décédée à Weckerswiller. La date lue dans cet acte est à vérifier dans le registre des décès.
+1 NOTE Catherine Schneider meurt à 34 ans, chez elle, le 9 août 1817 à 17 heures. Martin Lehmann et Mathis Pfeiffer, deux voisins, déclarent le décès deux heures plus tard. Le registre cite son époux Jean, menuisier, mais ne nomme pas se
+2 CONC s parents.
+1 SOUR @SVEC2@
+1 SOUR @SVEC3@
+1 SOUR @SVEC4@
+1 SOUR @SVEC1@
 1 SOUR @SSIE3@
 1 SOUR @SSIE7@
 0 @I186@ INDI
@@ -4083,18 +4110,28 @@
 1 SOUR @SSIE3@
 1 SOUR @SSIE19@
 0 @I187@ INDI
-1 NAME Dorothée /GOSSÉ/
-2 GIVN Dorothée
+1 NAME Anne Dorothée /GOSSÉ/
+2 GIVN Anne Dorothée
 2 SURN GOSSÉ
 1 SEX F
+1 BIRT
+2 DATE 25 MAR 1783
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE20@
+1 BAPM
+2 DATE 25 MAR 1783
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE20@
 1 FAMC @F187@
 1 FAMS @F93@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Âgée de 25 ans à son mariage en 1808. En 1814, à la naissance de Marguerite, on lit Dorothée Gosé. Le prénom porté dans la case de la mère en 1818 est moins clair. En 1837, Dorothée est présente au mariage de Catherine à Siew
-2 CONC iller.
+1 NOTE Anna Dorothea au baptême le jour de sa naissance, fille de Jean et d’Élisabeth. Son âge, 25 ans, et les parents du mariage de 1808 concordent avec ce baptême. Appelée Dorothée Gosé à la naissance de Marguerite en 1814. Elle ass
+2 CONC iste au mariage de sa fille Catherine en 1837.
+1 SOUR @SSIE20@
+1 SOUR @SSIE21@
 1 SOUR @SSIE11@
-1 SOUR @SSIE12@
 1 SOUR @SSIE13@
+1 SOUR @SSIE12@
 1 SOUR @SSIE8@
 1 SOUR @SSIE3@
 1 SOUR @SSIE17@
@@ -6123,18 +6160,29 @@
 2 GIVN Jean
 2 SURN GOSSÉ
 1 SEX M
+1 OCCU Maçon
+2 DATE 25 MAR 1783
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE20@
 1 FAMS @F187@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Réside à Siewiller. Il est présent au mariage de Dorothée et consent à l’union.
+1 NOTE Jean Gossé signe au bas du baptême de sa fille Anne Dorothée. Le mot latin murarii indique qu’il est maçon. En 1808, il est présent au mariage de Dorothée et consent à l’union.
+1 SOUR @SSIE20@
+1 SOUR @SSIE21@
 1 SOUR @SSIE11@
 0 @I375@ INDI
-1 NAME Élisabeth
+1 NAME Élisabeth /BIRCKER/
 2 GIVN Élisabeth
+2 SURN BIRCKER
 1 SEX F
 1 FAMS @F187@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Mère de Dorothée selon le mariage de 1808. La lecture de son nom de naissance reste à vérifier dans les registres de la paroisse.
+1 NOTE Élisabeth au baptême de Dorothée en 1783 et à son mariage en 1808. La graphie Bircker est la lecture la plus probable après comparaison avec le baptême de Jean Nicolas, fils de Jean Gossé et d’Anne Élisabeth en 1779. La parent
+2 CONC é entre les deux enfants reste à confirmer par un autre acte.
+1 SOUR @SSIE20@
+1 SOUR @SSIE21@
 1 SOUR @SSIE11@
+1 SOUR @SSIE22@
 0 @I384@ INDI
 1 NAME Pierre /LEIDINGER/
 2 GIVN Pierre
@@ -17420,6 +17468,8 @@
 1 BIRT
 2 DATE 14 JUN 1905
 2 PLAC Juvelize
+2 SOUR @SCF61@
+2 SOUR @SCF60@
 2 SOUR @SCJ9@
 2 SOUR @SCF4@
 2 SOUR @SCF29@
@@ -17429,6 +17479,8 @@
 1 DEAT
 2 DATE 15 AUG 1976
 2 PLAC Haguenau, Bas-Rhin, France
+2 SOUR @SCF61@
+2 SOUR @SCF60@
 2 SOUR @SCJ9@
 2 SOUR @SCF4@
 2 SOUR @SCF29@
@@ -17437,17 +17489,18 @@
 2 SOUR @SCF32@
 1 FAMC @F14@
 2 STAT challenged
-1 ASSO @I960041@
-2 RELA Épouse possible
-2 SOUR @SCF30@
-2 SOUR @SCF31@
-2 SOUR @SCF32@
+1 ASSO @I960089@
+2 RELA Même convoi possible
 2 SOUR @SCF29@
+2 SOUR @SCF62@
 1 ASSO @I960042@
-2 RELA Du même convoi, identité possible
+2 RELA Même convoi possible
 2 SOUR @SCF29@
 2 SOUR @SCF4@
+1 FAMS @F960025@
 1 NOTE Eugen Hubert à Juvelize, n° 7. Le prénom Hubert est placé en premier dans l’arbre. L’âge correspond au sous-officier du train n° 55. Son décès porte le n° 465.
+1 SOUR @SCF61@
+1 SOUR @SCF60@
 1 SOUR @SCJ9@
 1 SOUR @SCF4@
 1 SOUR @SCF29@
@@ -17462,6 +17515,8 @@
 1 BIRT
 2 DATE 20 JAN 1906
 2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF60@
+2 SOUR @SCF61@
 2 SOUR @SCF34@
 2 SOUR @SCF35@
 2 SOUR @SCF32@
@@ -17470,19 +17525,19 @@
 1 DEAT
 2 DATE 27 SEP 1996
 2 PLAC Haguenau, Bas-Rhin, France
+2 SOUR @SCF60@
+2 SOUR @SCF61@
 2 SOUR @SCF34@
 2 SOUR @SCF35@
 2 SOUR @SCF32@
 2 SOUR @SCF29@
 2 SOUR @SCF33@
 1 FAMC @F960014@
-1 ASSO @I960040@
-2 RELA Époux possible
-2 SOUR @SCF30@
-2 SOUR @SCF31@
-2 SOUR @SCF32@
-2 SOUR @SCF29@
-1 NOTE Anna Cäcilia naît à vingt heures. Le lendemain, son père signe la déclaration n° 5. Le nom de son époux ne figure pas en marge. À Haguenau, son décès porte le n° 606.
+1 FAMS @F960025@
+1 NOTE Anna Cäcilia naît à vingt heures. Le lendemain, son père signe la déclaration n° 5. Le mariage n’est pas noté en marge. La table de Riedseltz lui donne le même numéro et la même date qu’à Eugène Hubert Crouvoisier. À Hag
+2 CONC uenau, son décès porte le n° 606.
+1 SOUR @SCF60@
+1 SOUR @SCF61@
 1 SOUR @SCF34@
 1 SOUR @SCF35@
 1 SOUR @SCF32@
@@ -17504,7 +17559,7 @@
 2 SOUR @SCF4@
 2 SOUR @SCF29@
 1 ASSO @I960040@
-2 RELA Du même convoi, identité possible
+2 RELA Même convoi possible
 2 SOUR @SCF29@
 2 SOUR @SCF4@
 1 NOTE Le fichier des décès écrit Zusane. Elle a neuf ans et onze jours au passage du train n° 55, comme pourrait l’avoir l’Odette du groupe de Dieuze. Le décès porte le n° 29.
@@ -17654,16 +17709,19 @@
 1 BIRT
 2 DATE 19 AUG 1924
 2 PLAC Seltz, Bas-Rhin, France
+2 SOUR @SCF63@
 2 SOUR @SL5@
 2 SOUR @SCF4@
 1 DEAT
 2 DATE 11 JUL 1997
 2 PLAC Montauban
+2 SOUR @SCF63@
 2 SOUR @SL5@
 2 SOUR @SCF4@
 1 FAMC @F7@
 2 STAT challenged
-1 NOTE Acte de décès n° 530. Seltz et Riedseltz sont deux communes distinctes.
+1 NOTE L’acte de naissance n° 21 à Seltz et le décès n° 530 à Montauban concordent sur la date. La table ne nomme pas les parents. Seltz et Riedseltz sont deux communes distinctes.
+1 SOUR @SCF63@
 1 SOUR @SL5@
 1 SOUR @SCF4@
 0 @I960050@ INDI
@@ -18356,9 +18414,7 @@
 2 SOUR @SCF33@
 2 SOUR @SBER13@
 1 FAMC @F960014@
-1 ASSO @I960082@
-2 RELA Épouse possible
-2 SOUR @SBER12@
+1 FAMS @F960026@
 1 NOTE Eugen dans l’acte n° 5. La date de naissance et le lieu de décès du relevé se retrouvent dans le fichier des décès. L’arbre signale une fille sans la nommer ici.
 1 SOUR @SCF57@
 1 SOUR @SBER12@
@@ -18405,14 +18461,30 @@
 1 SOUR @SBER1@
 1 SOUR @SBER23@
 0 @I960076@ INDI
-1 RESN privacy
-1 NAME Thérèse /KOPP/
-2 GIVN Thérèse
+1 NAME Thérèse Élise Marie /KOPP/
+2 GIVN Thérèse Élise Marie
 2 SURN KOPP
 1 SEX F
+1 BIRT
+2 DATE 29 NOV 1924
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF64@
+2 SOUR @SBER1@
+2 SOUR @SBER20@
+2 SOUR @SBER22@
+2 SOUR @SBER23@
+1 DEAT
+2 DATE 23 JUL 2004
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF64@
+2 SOUR @SBER1@
+2 SOUR @SBER20@
+2 SOUR @SBER22@
+2 SOUR @SBER23@
 1 FAMC @F960020@
 2 STAT challenged
-1 NOTE Une Thérèse Kopp est née le 29 novembre 1924 et morte le 23 juillet 2004 à Riedseltz. Ses parents restent à contrôler.
+1 NOTE Acte n° 19 en 1924. Le décès de 2004 ne donne que le premier prénom, avec la même date de naissance. Ses parents sont ceux proposés par la généalogie Heimgärtner.
+1 SOUR @SCF64@
 1 SOUR @SBER1@
 1 SOUR @SBER20@
 1 SOUR @SBER22@
@@ -18425,26 +18497,47 @@
 1 SEX F
 1 FAMC @F960020@
 2 STAT challenged
+1 NOTE Une Marie Madeleine Monique née le 17 juillet 1928, acte n° 13, meurt le 21 juillet 2021 à Wissembourg, acte n° 158. La table donne aussi Marie Élise le 3 mars 1926. Les deux actes restent à départager.
+1 SOUR @SCF64@
 1 SOUR @SBER1@
 1 SOUR @SBER23@
+1 SOUR @SBER22@
 0 @I960078@ INDI
-1 RESN privacy
-1 NAME Élise /KOPP/
-2 GIVN Élise
+1 NAME Élise Marie Joséphine /KOPP/
+2 GIVN Élise Marie Joséphine
 2 SURN KOPP
 1 SEX F
+1 BIRT
+2 DATE 19 JUN 1926
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF64@
+2 SOUR @SBER1@
+2 SOUR @SBER23@
+2 SOUR @SBER22@
+1 DEAT
+2 DATE 18 NOV 2014
+2 PLAC Haguenau, Bas-Rhin, France
+2 SOUR @SCF64@
+2 SOUR @SBER1@
+2 SOUR @SBER23@
+2 SOUR @SBER22@
 1 FAMC @F960020@
 2 STAT challenged
+1 NOTE Naissance n° 20 et décès n° 738. L’identité de la fille du couple reste à vérifier par la filiation.
+1 SOUR @SCF64@
 1 SOUR @SBER1@
 1 SOUR @SBER23@
+1 SOUR @SBER22@
 0 @I960079@ INDI
 1 RESN privacy
-1 NAME Odile /KOPP/
-2 GIVN Odile
+1 NAME Odile Catherine /KOPP/
+2 GIVN Odile Catherine
 2 SURN KOPP
 1 SEX F
 1 FAMC @F960020@
 2 STAT challenged
+1 NOTE La table porte ce prénom composé pour l’acte n° 22 du 15 décembre 1931. Les parents n’y sont pas indiqués.
+1 SOUR @SCF64@
 1 SOUR @SBER1@
 1 SOUR @SBER23@
 0 @I960080@ INDI
@@ -18491,18 +18584,19 @@
 1 SOUR @SBER8@
 1 SOUR @SBER24@
 1 SOUR @SCF33@
+1 SOUR @SCF65@
 1 SOUR @SBER19@
 1 SOUR @SBER17@
 0 @I960082@ INDI
 1 RESN privacy
-1 NAME Thérèse /KÜBLER/
-2 GIVN Thérèse
+1 NAME Thérèse Marie /KÜBLER/
+2 GIVN Thérèse Marie
 2 SURN KÜBLER
 1 SEX F
-1 ASSO @I960073@
-2 RELA Époux possible
-2 SOUR @SBER12@
-1 NOTE Épouse d’Eugène dans le relevé Heimgärtner.
+1 FAMS @F960026@
+1 NOTE La table des mariages donne le n° 3 aux deux époux, le 25 mai 1942. Le nom s’y lit Kubler.
+1 SOUR @SCF68@
+1 SOUR @SCF67@
 1 SOUR @SBER12@
 0 @I960083@ INDI
 1 NAME Catherine /BOGNER/
@@ -18572,6 +18666,42 @@
 1 NOTE Katharina dans l’acte de naissance de Maria Katharina en 1910.
 1 SOUR @SCF59@
 1 SOUR @SBER24@
+0 @I960088@ INDI
+1 NAME Jean Nicolas /GOSSÉ/
+2 GIVN Jean Nicolas
+2 SURN GOSSÉ
+1 SEX M
+1 BIRT
+2 DATE 8 NOV 1779
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE21@
+2 SOUR @SSIE20@
+2 SOUR @SSIE11@
+1 BAPM
+2 DATE 8 NOV 1779
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE21@
+1 FAMC @F187@
+2 STAT challenged
+1 NOTE Né à six heures du matin, baptisé le même jour. Le registre nomme Jean Gossé et Anne Élisabeth Bircker. La comparaison avec le baptême d’Anne Dorothée en 1783 suggère un frère aîné.
+1 SOUR @SSIE21@
+1 SOUR @SSIE20@
+1 SOUR @SSIE11@
+0 @I960089@ INDI
+1 RESN privacy
+1 NAME Monique Marie Thérèse /CROUVOISIER/
+2 GIVN Monique Marie Thérèse
+2 SURN CROUVOISIER
+1 SEX F
+1 ASSO @I960040@
+2 RELA Même convoi possible
+2 SOUR @SCF29@
+2 SOUR @SCF62@
+1 NOTE La table de Riedseltz renvoie à l’acte n° 4 du 28 mars 1930. La fillette prénommée Monique dans le train n° 55 avait dix ans. Son identité et ses liens avec les six autres voyageurs restent à établir.
+1 SOUR @SCF62@
+1 SOUR @SCF29@
+1 SOUR @SCF60@
+1 SOUR @SCF61@
 0 @I970001@ INDI
 1 NAME Henri Jean Joseph /DEFESCHE/
 2 GIVN Henri Jean Joseph
@@ -22238,12 +22368,28 @@
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF55@
 2 SOUR @SCF59@
+2 SOUR @SCF67@
+2 SOUR @SCF68@
 2 SOUR @SBER8@
 2 SOUR @SBER24@
 1 SOUR @SCF55@
 1 SOUR @SCF59@
+1 SOUR @SCF67@
+1 SOUR @SCF68@
 1 SOUR @SBER8@
 1 SOUR @SBER24@
+0 @F960026@ FAM
+1 HUSB @I960073@
+1 WIFE @I960082@
+1 MARR
+2 DATE 25 MAY 1942
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF67@
+2 SOUR @SCF68@
+2 SOUR @SBER12@
+1 SOUR @SCF67@
+1 SOUR @SCF68@
+1 SOUR @SBER12@
 0 @F960022@ FAM
 1 HUSB @I960068@
 1 WIFE @I960083@
@@ -22264,6 +22410,16 @@
 1 WIFE @I960087@
 1 CHIL @I960080@
 1 SOUR @SCF59@
+0 @F960025@ FAM
+1 HUSB @I960040@
+1 WIFE @I960041@
+1 MARR
+2 DATE 4 MAY 1929
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF60@
+2 SOUR @SCF61@
+1 SOUR @SCF60@
+1 SOUR @SCF61@
 0 @F970001@ FAM
 1 HUSB @I970001@
 1 WIFE @I960019@
@@ -22725,12 +22881,13 @@
 1 MARR
 2 DATE 22 MAY 1923
 2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF61@
 2 SOUR @SCJ1@
 2 SOUR @SCH1@
 2 SOUR @SL8@
 2 SOUR @SH8@
 2 SOUR @SCH8@
-2 NOTE Date d’après la mention de Juvelize. L’acte de mariage doit départager les dates proposées.
+2 NOTE La table des mariages de Riedseltz indique le 22 mai 1923, n° 6, au nom de Jean Baptiste Crouvoisier. La marge de la naissance de Joseph Jean-Baptiste donne la même date et nomme Élise.
 1 NOTE Filiation de Liliane avec Joseph Crouvoisier et Élise Hubsch à confirmer.
 1 SOUR @SL3@
 1 SOUR @SL4@
@@ -23437,6 +23594,7 @@
 2 SOUR @SSIE3@
 2 NOTE Le mariage est établi. Le fils de ces époux reste à identifier avec le tailleur de pierre de 1872.
 1 NOTE Le fils Nicolas né en 1839 reste à identifier avec le père d’Anne Catherine en 1872.
+1 SOUR @SVEC1@
 1 SOUR @SSIE3@
 1 SOUR @SSIE7@
 1 SOUR @SSIE2@
@@ -23845,7 +24003,11 @@
 1 HUSB @I184@
 1 WIFE @I185@
 1 CHIL @I92@
+1 SOUR @SVEC1@
+1 SOUR @SVEC2@
+1 SOUR @SVEC3@
 1 SOUR @SSIE3@
+1 SOUR @SVEC4@
 1 SOUR @SSIE7@
 0 @F93@ FAM
 1 HUSB @I186@
@@ -23868,6 +24030,8 @@
 1 SOUR @SSIE10@
 1 SOUR @SSIE3@
 1 SOUR @SSIE19@
+1 SOUR @SSIE20@
+1 SOUR @SSIE21@
 1 SOUR @SSIE17@
 1 SOUR @SSIE18@
 0 @F96@ FAM
@@ -24431,8 +24595,12 @@
 0 @F187@ FAM
 1 HUSB @I374@
 1 WIFE @I375@
+1 CHIL @I960088@
 1 CHIL @I187@
+1 SOUR @SSIE20@
+1 SOUR @SSIE21@
 1 SOUR @SSIE11@
+1 SOUR @SSIE22@
 0 @F192@ FAM
 1 HUSB @I384@
 1 WIFE @I385@
@@ -30994,4 +31162,52 @@
 0 @SBER24@ SOUR
 1 TITL Geneanet • heimgaertner, Eva Heimgärtner, Marie Catherine Kopp et Charles Beringer à Riedseltz
 1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=marie+catherine
+0 @SSIE20@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 3 E 467 /2, p. 39 à droite, baptême d’Anna Dorothea Gose, 25 mars 1783, vue 22
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_22
+0 @SSIE21@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 3 E 467 /2, p. 30 en haut à gauche, baptême de Joannes Nicolaus Gosé, 8 novembre 1779, vue 18
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_18
+0 @SSIE22@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 3 E 467 /2, p. 35 à droite, baptême de Marie Catherine, fille de Jean Bircker, pour comparaison de la graphie, vue 20
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_20
+0 @SVEC1@ SOUR
+1 TITL AD Moselle • Veckersviller, naissance de George Pfeiffer du 21 décembre 1809, en haut à gauche · 9 NUM /706EC1, vue 277
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/277
+0 @SVEC2@ SOUR
+1 TITL AD Moselle • Veckersviller, décès de Catherine Schneider, 9 août 1817, premier acte complet à gauche · 9 NUM /706EC1, vue 405
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/405
+0 @SVEC3@ SOUR
+1 TITL AD Moselle • Veckersviller, registre des décès d’août 1817, seconde vue du décès de Catherine Schneider · 9 NUM /706EC1, vue 406
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/406
+0 @SVEC4@ SOUR
+1 TITL AD Moselle • Veckersviller, table annuelle de 1817, en haut à droite · 9 NUM /706EC1, vue 411
+1 NOTE https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/411
+0 @SCF60@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 900 /72, tables décennales de 1923 à 1932, mariages, Beringer Anne Cécile, 4 mai 1929, n° 5, à droite, vue 7
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_07
+0 @SCF61@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 900 /72, tables décennales de 1923 à 1932, mariages, Crouvoisier Eugène Hubert le 4 mai 1929 n° 5 et Jean Baptiste le 22 mai 1923 n° 6, à gauche, vue 8
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_08
+0 @SCF62@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 900 /72, tables décennales de 1923 à 1932, naissance de Monique Marie Thérèse Crouvoisier, 28 mars 1930, n° 4, en haut à gauche, vue 2
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_02
+0 @SCF63@ SOUR
+1 TITL Archives d’Alsace • Seltz, 4 E 900 /69, table des naissances de 1923 à 1932, Roger Joseph Crouvoisier, n° 21 de 1924, vue 2
+1 NOTE https://archives67.alsace.eu/ark:/78665/2089261/img:FRAD067_0098NUM46300264_02
+0 @SCF64@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 900 /72, table des naissances de 1923 à 1932, Kopp, vue 4 à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_04
+0 @SCF65@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, naissances, Beringer de 1935 à 1938, vue 1
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_001
+0 @SCF66@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, naissances, lettre C, vue 2
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_002
+0 @SCF67@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, mariages, Beringer en 1934 et 1942, vue 5
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_005
+0 @SCF68@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, mariages, Kopp et Kubler, vue 7
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_007
 0 TRLR

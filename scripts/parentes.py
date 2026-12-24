@@ -87,8 +87,8 @@ H='Haguenau (Bas-Rhin)'
 D='Dieuze'
 PB='Petersbach (Bas-Rhin)'
 people.extend([
- (960040,14,True,'Eugène Hubert','CROUVOISIER','M',('14 JUN 1905','Juvelize'),('15 AUG 1976',H),'','CJ9 CF4 CF29 CF30 CF31 CF32','Eugen Hubert à Juvelize, n° 7. Le prénom Hubert est placé en premier dans l’arbre. L’âge correspond au sous-officier du train n° 55. Son décès porte le n° 465.'),
- (960041,960014,False,'Anne Cécile','BERINGER','F',('20 JAN 1906',R),('27 SEP 1996',H),'','CF34 CF35 CF32 CF29 CF33','Anna Cäcilia naît à vingt heures. Le lendemain, son père signe la déclaration n° 5. Le nom de son époux ne figure pas en marge. À Haguenau, son décès porte le n° 606.'),
+ (960040,14,True,'Eugène Hubert','CROUVOISIER','M',('14 JUN 1905','Juvelize'),('15 AUG 1976',H),'','CF61 CF60 CJ9 CF4 CF29 CF30 CF31 CF32','Eugen Hubert à Juvelize, n° 7. Le prénom Hubert est placé en premier dans l’arbre. L’âge correspond au sous-officier du train n° 55. Son décès porte le n° 465.'),
+ (960041,960014,False,'Anne Cécile','BERINGER','F',('20 JAN 1906',R),('27 SEP 1996',H),'','CF60 CF61 CF34 CF35 CF32 CF29 CF33','Anna Cäcilia naît à vingt heures. Le lendemain, son père signe la déclaration n° 5. Le mariage n’est pas noté en marge. La table de Riedseltz lui donne le même numéro et la même date qu’à Eugène Hubert Crouvoisier. À Haguenau, son décès porte le n° 606.'),
  (960042,None,False,'Odette Marie Zusane','CROUVOISIER','F',('10 NOV 1931','Metz'),('10 OCT 2010','Dauendorf (Bas-Rhin)'),'','CF4 CF29','Le fichier des décès écrit Zusane. Elle a neuf ans et onze jours au passage du train n° 55, comme pourrait l’avoir l’Odette du groupe de Dieuze. Le décès porte le n° 29.'),
  (960043,960015,False,'Aloïs','BERINGER','M',('15 MAY 1869',R),('26 APR 1944',R),'Cultivateur','CF38 CF34 CF37 CF41 CF44 CF45','Né à une heure du matin, déclaré à seize heures par Pierre, lui-même témoin de la naissance précédente. Aloys est dit Ackerer dans la naissance de sa fille en 1906. Le décès est donné par Eva Heimgärtner.'),
  (960044,960018,False,'Thérèse','JUD','F',('7 MAR 1873',R),('6 APR 1953',R),'','CF34 CF37 CF39 CF42 CF44 CF45','Theresia dans son acte de naissance n° 9, Therese dans celui de sa fille Anne. Née à dix heures, déclarée à dix-huit heures. La date de décès vient de la généalogie Heimgärtner.'),
@@ -96,7 +96,7 @@ people.extend([
  (960046,960016,True,'Madeleine','HUEBSCH','F',('6 FEB 1826',R),None,'','CF38 CF37 CF44','Le 15 mai 1869, l’acte de naissance d’Aloïs la donne épouse de Pierre Beringer et âgée de 43 ans. Le relevé familial cite également Joseph Martin, mort en 1855.'),
  (960047,None,False,'Jacques Conrad','HUEBSCH','M',('26 NOV 1788',R),None,'','CF37','Père de Madeleine selon le relevé Buckenmeyer. Un lien avec la famille d’Élise Hubsch reste à établir.'),
  (960048,None,False,'Marie Ève','BUCKENMEYER','F',('16 JUN 1795',R),('15 APR 1842',''),'','CF37','Dans la généalogie Buckenmeyer, son mariage avec Jacques Conrad date du 10 juillet 1817.'),
- (960049,7,True,'Roger Joseph','CROUVOISIER','M',('19 AUG 1924','Seltz (Bas-Rhin)'),('11 JUL 1997','Montauban'),'','L5 CF4','Acte de décès n° 530. Seltz et Riedseltz sont deux communes distinctes.'),
+ (960049,7,True,'Roger Joseph','CROUVOISIER','M',('19 AUG 1924','Seltz (Bas-Rhin)'),('11 JUL 1997','Montauban'),'','CF63 L5 CF4','L’acte de naissance n° 21 à Seltz et le décès n° 530 à Montauban concordent sur la date. La table ne nomme pas les parents. Seltz et Riedseltz sont deux communes distinctes.'),
  (960050,7,True,'Marie-Thérèse Élisabeth','CROUVOISIER','F',('5 MAR 1931',D),('19 APR 2008','Cocheren'),'','L3 L4 L5 CF1 CF4 CF20','Naissance n° 18, décès n° 10. Les prénoms, le lieu et l’année concordent avec le résultat de la recherche par parents.'),
  (960051,7,True,'François Laurent','CROUVOISIER','M',('1933',D),('19 DEC 1944','Freistroff'),'','CF2 CF6 CF7 CF8 L3 L5','La table de Dieuze date l’acte du 17 novembre. La concordance avec la transcription du décès n° 12 de 1953 à Bouzonville reste à vérifier. Aucun de ces relevés ne donne le prénom Sylvain.'),
  (960052,7,True,'Denise Antoinette','CROUVOISIER','F',('21 JAN 1935',D),('4 AUG 1999',FM),'','CF2 CF4 L3 L4 L5','La table de Dieuze donne le 22 janvier pour l’acte. Le fichier des décès situe la naissance la veille. Décès n° 206.'),
@@ -115,8 +115,8 @@ unions.extend([
  (960017,960059,960058,'26 SEP 1804',PB,'PET3 PET4 PET15 PET18')
 ])
 relations.extend([
- (960040,960041,'Épouse possible','Époux possible','CF30 CF31 CF32 CF29'),
- (960040,960042,'Du même convoi, identité possible','Du même convoi, identité possible','CF29 CF4'),
+ (960040,960089,'Même convoi possible','Même convoi possible','CF29 CF62'),
+ (960040,960042,'Même convoi possible','Même convoi possible','CF29 CF4'),
  (372,960056,'Frère','Frère','PET2'),
  (372,960057,'Frère','Frère','PET2'),
  (186,960058,'Sœur possible','Frère possible','PET3 PET4 SIE11 PET2')
@@ -147,20 +147,20 @@ people.extend([
  (960073,960014,False,'Eugène','BERINGER','M',('14 FEB 1910',R),('17 NOV 1993',SB),'','CF57 BER12 CF41 CF33 BER13','Eugen dans l’acte n° 5. La date de naissance et le lieu de décès du relevé se retrouvent dans le fichier des décès. L’arbre signale une fille sans la nommer ici.'),
  (960074,None,False,'Aloyse','MULLER','M',None,None,'','CF46','Son mariage du 5 février 1937 apparaît en marge de la naissance de Mathilde. La graphie Mueller reste possible.'),
  (960075,960023,False,'André Joseph','KOPP','M',('21 AUG 1895',R),('7 NOV 1949',R),'Cultivateur selon le relevé familial','CF58 CF49 BER1 BER23','Andreas Josef à la naissance. La marge donne le mariage avec Thérèse Beringer et le décès du 7 novembre 1949. Le greffe inscrit le décès le 11 octobre 1950.'),
- (960076,960020,True,'Thérèse','KOPP','F',None,None,'','BER1 BER20 BER22 BER23','Une Thérèse Kopp est née le 29 novembre 1924 et morte le 23 juillet 2004 à Riedseltz. Ses parents restent à contrôler.'),
- (960077,960020,True,'Marie','KOPP','F',None,None,'','BER1 BER23',''),
- (960078,960020,True,'Élise','KOPP','F',None,None,'','BER1 BER23',''),
- (960079,960020,True,'Odile','KOPP','F',None,None,'','BER1 BER23',''),
+ (960076,960020,True,'Thérèse Élise Marie','KOPP','F',('29 NOV 1924',R),('23 JUL 2004',R),'','CF64 BER1 BER20 BER22 BER23','Acte n° 19 en 1924. Le décès de 2004 ne donne que le premier prénom, avec la même date de naissance. Ses parents sont ceux proposés par la généalogie Heimgärtner.'),
+ (960077,960020,True,'Marie','KOPP','F',None,None,'','CF64 BER1 BER23 BER22','Une Marie Madeleine Monique née le 17 juillet 1928, acte n° 13, meurt le 21 juillet 2021 à Wissembourg, acte n° 158. La table donne aussi Marie Élise le 3 mars 1926. Les deux actes restent à départager.'),
+ (960078,960020,True,'Élise Marie Joséphine','KOPP','F',('19 JUN 1926',R),('18 NOV 2014',H),'','CF64 BER1 BER23 BER22','Naissance n° 20 et décès n° 738. L’identité de la fille du couple reste à vérifier par la filiation.'),
+ (960079,960020,True,'Odile Catherine','KOPP','F',None,None,'','CF64 BER1 BER23','La table porte ce prénom composé pour l’acte n° 22 du 15 décembre 1931. Les parents n’y sont pas indiqués.'),
  (960080,960024,False,'Marie Catherine','KOPP','F',('27 MAR 1910',R),('5 OCT 1992',WI),'','CF59 CF55 BER8 BER22 BER19 BER24','Maria Katharina naît à 4 h 30. La déclaration date du lendemain. Le mariage est inscrit en marge chez les deux époux. Le décès n° 136 est enregistré à Wissembourg.'),
- (960081,960021,True,'Théodore Aloise François','BERINGER','M',None,None,'','BER8 BER24 CF33 BER19 BER17','L’arbre le donne fils de Charles et de Marie Catherine. Le relevé des décès de 2014 ne donne que les prénoms Théodore Aloyse. La correspondance n’est pas établie.'),
- (960082,None,False,'Thérèse','KÜBLER','F',None,None,'','BER12','Épouse d’Eugène dans le relevé Heimgärtner.')
+ (960081,960021,True,'Théodore Aloise François','BERINGER','M',None,None,'','BER8 BER24 CF33 CF65 BER19 BER17','L’arbre le donne fils de Charles et de Marie Catherine. Le relevé des décès de 2014 ne donne que les prénoms Théodore Aloyse. La correspondance n’est pas établie.'),
+ (960082,None,False,'Thérèse Marie','KÜBLER','F',None,None,'','CF68 CF67 BER12','La table des mariages donne le n° 3 aux deux époux, le 25 mai 1942. Le nom s’y lit Kubler.')
 ])
 unions.extend([
  (960019,960074,960072,'5 FEB 1937',R,'CF46'),
  (960020,960075,960062,'23 MAY 1921',R,'CF49 CF58 BER1 BER23'),
- (960021,960069,960080,'14 MAY 1934',R,'CF55 CF59 BER8 BER24')
+ (960021,960069,960080,'14 MAY 1934',R,'CF55 CF59 CF67 CF68 BER8 BER24')
 ])
-relations.append((960073,960082,'Épouse possible','Époux possible','BER12'))
+unions.append((960026,960073,960082,'25 MAY 1942',R,'CF67 CF68 BER12'))
 
 people.append((960083,None,False,'Catherine','BOGNER','F',('4 FEB 1909','Ingolsheim (Bas-Rhin)'),('4 FEB 1997',R),'','CF47 BER20 BER21','Le nom de l’épouse vient de la marge de 1901. Les lieux correspondent à ceux de Catherine Bogner née à Ingolsheim, morte à Riedseltz le jour de ses 88 ans, acte n° 6. Le rapprochement est à vérifier par le mariage.'))
 unions.append((960022,960068,960083,'15 MAY 1933','Ingolsheim (Bas-Rhin)','CF47 BER21'))
@@ -175,6 +175,11 @@ unions.extend([
  (960023,960084,960085,None,None,'CF58'),
  (960024,960086,960087,None,None,'CF59')
 ])
+people.extend([
+ (960088,187,True,'Jean Nicolas','GOSSÉ','M',('8 NOV 1779','Siewiller (Bas-Rhin)'),None,'','SIE21 SIE20 SIE11','Né à six heures du matin, baptisé le même jour. Le registre nomme Jean Gossé et Anne Élisabeth Bircker. La comparaison avec le baptême d’Anne Dorothée en 1783 suggère un frère aîné.'),
+ (960089,None,False,'Monique Marie Thérèse','CROUVOISIER','F',None,None,'','CF62 CF29 CF60 CF61','La table de Riedseltz renvoie à l’acte n° 4 du 28 mars 1930. La fillette prénommée Monique dans le train n° 55 avait dix ans. Son identité et ses liens avec les six autres voyageurs restent à établir.')
+])
+unions.append((960025,960040,960041,'4 MAY 1929',R,'CF60 CF61'))
 people.extend(beauraing.people)
 unions.extend(beauraing.unions)
 relations.extend(beauraing.relations)

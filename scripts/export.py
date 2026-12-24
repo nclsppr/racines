@@ -21,7 +21,7 @@ src = data['sources']
 marriage_refs = {
     1:['J1'], 2:['BR3','B'], 3:['L9'], 4:['D'], 6:['LY1','LY2'],
     5:['BR4','BR5'], 11:['BR14','BR15'], 22:['KP4','KP5'], 45:['KP6','KP7'], 91:['KP8','KP9'],
-    7:['CJ1','CH1','L8','H8','CH8'], 8:['P1'], 9:['MD2'], 14:['CJ2','CJ3'],
+    7:['CF61','CJ1','CH1','L8','H8','CH8'], 8:['P1'], 9:['MD2'], 14:['CJ2','CJ3'],
     15:['CH9','CH10','H1'], 16:['P2'], 18:['M7'], 19:['M9'], 30:['CH19','H6'], 31:['CH12','H3'],
     33:['P2'], 36:['M11'], 37:['M13'], 38:['M15'], 39:['MD15','MD16'],
     61:['CH21','H7'], 62:['H3'], 124:['H3'],
@@ -103,8 +103,8 @@ death_refs.update({24:['LY26','MV1'],96:['MV24'],97:['GA2'],193:['MV33'],398:['S
 for n in (50,51,102,103,204,205,206,207,412,413,415):
     birth_refs[n]=death_refs[n]=[k for k in ppl[n]['sources'] if k.startswith(('SW','MV'))]
 marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['SW10','SW11'],103:['SW6','SW7'],206:['SW12','SW13','SW14']})
-birth_refs.update({93:['SIE8','SIE14'],186:['SIE10']})
-death_refs.update({185:['SIE3'],186:['SIE10','SIE3']})
+birth_refs.update({92:['VEC1','SIE3'],93:['SIE8','SIE14'],186:['SIE10'],187:['SIE20']})
+death_refs.update({185:['VEC2','VEC3','VEC4','SIE3'],186:['SIE10','SIE3']})
 birth_refs.update({372:['PET2'],744:['PET10']})
 death_refs.update({372:['PET1','PET2','PET8'],744:['PET10']})
 marriage_refs[93]=['SIE11','SIE12']
@@ -514,7 +514,12 @@ for n in sorted(ppl):
         occupation(p['occupation'],['HB'+str(n)])
     if n==372:occupation('Charpentier',['PET2'],'18 JUL 1798','Petersbach (Bas-Rhin)')
     if n==744:occupation('Meunier',['PET10'],'','Petersbach (Bas-Rhin)')
-    if n==184:occupation('Journalier',['SIE3'],'1 FEB 1837','Weckerswiller')
+    if n==184:
+        occupation('Menuisier',['VEC1'],'21 DEC 1809','Veckersviller')
+        occupation('Menuisier',['VEC2','VEC3'],'9 AUG 1817','Veckersviller')
+        occupation('Journalier',['SIE3'],'1 FEB 1837','Veckersviller')
+    if n==187:event('BAPM','25 MAR 1783','Siewiller (Bas-Rhin)',['SIE20'])
+    if n==374:occupation('Maçon',['SIE20'],'25 MAR 1783','Siewiller (Bas-Rhin)')
     if n==186:
         occupation('Charpentier',['SIE11'],'15 MAY 1808','Petersbach (Bas-Rhin)')
         occupation('Charpentier',['SIE13','SIE8','SIE10'],'8 NOV 1818','Siewiller (Bas-Rhin)')
@@ -719,6 +724,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
+    if i==960088:event('BAPM','8 NOV 1779','Siewiller (Bas-Rhin)',['SIE21'])
     if f:
         raw(f'1 FAMC @F{f}@')
         if doubt:raw('2 STAT challenged')

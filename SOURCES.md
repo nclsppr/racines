@@ -1273,6 +1273,22 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CF59 | [Archives d’Alsace • Riedseltz, 4 E 400 /26, naissances de 1910, n° 10, Maria Katharina Kopp, mariage en marge, vue 6 à gauche](https://archives67.alsace.eu/ark:/78665/2059963/img:FRAD067_0098NUM40005080_06) | 0 |
 | BER23 | [Geneanet • heimgaertner, Eva Heimgärtner, Josef Kopp, ses témoins et ses quatre filles à Riedseltz](https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=josef) | 0 |
 | BER24 | [Geneanet • heimgaertner, Eva Heimgärtner, Marie Catherine Kopp et Charles Beringer à Riedseltz](https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=marie+catherine) | 0 |
+| SIE20 | [Archives d’Alsace • Siewiller, 3 E 467 /2, p. 39 à droite, baptême d’Anna Dorothea Gose, 25 mars 1783, vue 22](https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_22) | 3 |
+| SIE21 | [Archives d’Alsace • Siewiller, 3 E 467 /2, p. 30 en haut à gauche, baptême de Joannes Nicolaus Gosé, 8 novembre 1779, vue 18](https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_18) | 3 |
+| SIE22 | [Archives d’Alsace • Siewiller, 3 E 467 /2, p. 35 à droite, baptême de Marie Catherine, fille de Jean Bircker, pour comparaison de la graphie, vue 20](https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_20) | 1 |
+| VEC1 | [AD Moselle • Veckersviller, naissance de George Pfeiffer du 21 décembre 1809, en haut à gauche · 9 NUM /706EC1, vue 277](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/277) | 3 |
+| VEC2 | [AD Moselle • Veckersviller, décès de Catherine Schneider, 9 août 1817, premier acte complet à gauche · 9 NUM /706EC1, vue 405](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/405) | 2 |
+| VEC3 | [AD Moselle • Veckersviller, registre des décès d’août 1817, seconde vue du décès de Catherine Schneider · 9 NUM /706EC1, vue 406](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/406) | 2 |
+| VEC4 | [AD Moselle • Veckersviller, table annuelle de 1817, en haut à droite · 9 NUM /706EC1, vue 411](https://www.archives57.com/ark:/23948/1449425.1829181/dao/0/411) | 1 |
+| CF60 | [Archives d’Alsace • Riedseltz, 4 E 900 /72, tables décennales de 1923 à 1932, mariages, Beringer Anne Cécile, 4 mai 1929, n° 5, à droite, vue 7](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_07) | 1 |
+| CF61 | [Archives d’Alsace • Riedseltz, 4 E 900 /72, tables décennales de 1923 à 1932, mariages, Crouvoisier Eugène Hubert le 4 mai 1929 n° 5 et Jean Baptiste le 22 mai 1923 n° 6, à gauche, vue 8](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_08) | 3 |
+| CF62 | [Archives d’Alsace • Riedseltz, 4 E 900 /72, tables décennales de 1923 à 1932, naissance de Monique Marie Thérèse Crouvoisier, 28 mars 1930, n° 4, en haut à gauche, vue 2](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_02) | 1 |
+| CF63 | [Archives d’Alsace • Seltz, 4 E 900 /69, table des naissances de 1923 à 1932, Roger Joseph Crouvoisier, n° 21 de 1924, vue 2](https://archives67.alsace.eu/ark:/78665/2089261/img:FRAD067_0098NUM46300264_02) | 0 |
+| CF64 | [Archives d’Alsace • Riedseltz, 4 E 900 /72, table des naissances de 1923 à 1932, Kopp, vue 4 à droite](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_04) | 0 |
+| CF65 | [Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, naissances, Beringer de 1935 à 1938, vue 1](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_001) | 0 |
+| CF66 | [Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, naissances, lettre C, vue 2](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_002) | 0 |
+| CF67 | [Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, mariages, Beringer en 1934 et 1942, vue 5](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_005) | 0 |
+| CF68 | [Archives d’Alsace • Riedseltz, 4 E 900 /93, tables de 1933 à 1942, mariages, Kopp et Kubler, vue 7](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_007) | 0 |
 
 ## Pistes annexes
 
