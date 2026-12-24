@@ -105,6 +105,8 @@ for n in (50,51,102,103,204,205,206,207,412,413,415):
 marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['SW10','SW11'],103:['SW6','SW7'],206:['SW12','SW13','SW14']})
 birth_refs.update({93:['SIE8','SIE14'],186:['SIE10']})
 death_refs.update({185:['SIE3'],186:['SIE10','SIE3']})
+birth_refs.update({372:['PET2'],744:['PET10']})
+death_refs.update({372:['PET1','PET2','PET8'],744:['PET10']})
 marriage_refs[93]=['SIE11','SIE12']
 month = dict(zip("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
                  "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()))
@@ -508,6 +510,8 @@ for n in sorted(ppl):
     if n==1466:occupation('Cultivateur',['BG43'],'1707','Großrosseln (Sarre)')
     if n not in (176,354,708,710) and p.get('occupation') and 'HB'+str(n) in p['sources']:
         occupation(p['occupation'],['HB'+str(n)])
+    if n==372:occupation('Charpentier',['PET2'],'18 JUL 1798','Petersbach (Bas-Rhin)')
+    if n==744:occupation('Meunier',['PET10'],'','Petersbach (Bas-Rhin)')
     if n==184:occupation('Journalier',['SIE3'],'1 FEB 1837','Weckerswiller')
     if n==186:
         occupation('Charpentier',['SIE11'],'15 MAY 1808','Petersbach (Bas-Rhin)')

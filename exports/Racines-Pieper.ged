@@ -358,8 +358,12 @@
 2 STAT challenged
 1 FAMS @F3@
 1 NOTE La copie intégrale du décès de Lucien confirme les prénoms de Liliane et l’orthographe Crouvoisier. Trois arbres lui donnent les mêmes parents. Les actes de Joseph et d’Élisabeth confirment leur union. Il manque encore un act
-2 CONC e qui les nomme comme parents de Liliane. Nicolas se souvient de Sylvain, un frère cadet. Cette piste reste distincte des neuf noms proposés par les arbres.
+2 CONC e qui les nomme comme parents de Liliane. Nicolas se souvient de Sylvain, un frère cadet. Cette piste reste distincte des neuf noms proposés par les arbres. Une Liliane âgée de cinq ans figure sur la liste du train n° 55 en 1940 ave
+2 CONC c un groupe de sept Crouvoisier de Dieuze. Il faut vérifier son identité avant de la confondre avec l’épouse de Lucien.
 1 SOUR @SCF29@
+1 SOUR @SCF34@
+1 SOUR @SCF33@
+1 SOUR @SCF4@
 1 SOUR @SCF30@
 1 SOUR @SCF20@
 1 SOUR @SCF21@
@@ -370,7 +374,6 @@
 1 SOUR @SCF1@
 1 SOUR @SCF2@
 1 SOUR @SCF3@
-1 SOUR @SCF4@
 1 SOUR @SL9@
 1 SOUR @SL1@
 1 SOUR @SL3@
@@ -4047,6 +4050,12 @@
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SSIE10@
 2 SOUR @SSIE3@
+1 ASSO @I960058@
+2 RELA Sœur possible
+2 SOUR @SPET3@
+2 SOUR @SPET4@
+2 SOUR @SSIE11@
+2 SOUR @SPET2@
 1 OCCU Charpentier
 2 DATE 15 MAY 1808
 2 PLAC Petersbach, Bas-Rhin, France
@@ -4060,8 +4069,12 @@
 1 FAMC @F186@
 1 FAMS @F93@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Jean Nicolas au mariage, puis Nicolas à la naissance de ses filles et au décès. Il habite Petersbach en 1808 puis Siewiller. Le décès le dit âgé de quarante ans. Le nom commencé à la case du père a été rayé. Les parents vien
-2 CONC nent de son mariage.
+1 NOTE Domicilié à Petersbach à son mariage, Jean Nicolas est appelé Nicolas à la naissance de ses filles et à son décès à Siewiller. Le décès le dit âgé de quarante ans. Son mariage situe la mort de son père au 30 messidor an VI
+2 CONC , jour où les frères du charpentier Johannes déclarent son décès à Petersbach. La lecture du prénom et du nom de la mère doit être confrontée à un baptême.
+1 SOUR @SPET1@
+1 SOUR @SPET2@
+1 SOUR @SPET5@
+1 SOUR @SPET7@
 1 SOUR @SSIE11@
 1 SOUR @SSIE12@
 1 SOUR @SSIE13@
@@ -6057,17 +6070,53 @@
 2 GIVN Jean Nicolas
 2 SURN KLING
 1 SEX M
+1 BIRT
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET2@
+1 DEAT
+2 DATE 18 JUL 1798
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET1@
+2 SOUR @SPET2@
+2 SOUR @SPET8@
+1 ASSO @I960056@
+2 RELA Frère
+2 SOUR @SPET2@
+1 ASSO @I960057@
+2 RELA Frère
+2 SOUR @SPET2@
+1 OCCU Charpentier
+2 DATE 18 JUL 1798
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET2@
+1 FAMC @F372@
 1 FAMS @F186@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Déjà décédé lorsque son fils, qui porte ses deux prénoms, se marie en mai 1808. Le mois de nivôse est indiqué dans le mariage.
+1 NOTE Le mariage de Jean Nicolas à Siewiller désigne un père portant les mêmes prénoms. La date de décès correspond à celle de Johannes Kling, charpentier de Petersbach, âgé de 55 ans. Ses frères Nicolas et Philippe font la déclara
+2 CONC tion. Le rapprochement avec le Jean né en 1744 est probable. La date de naissance exacte reste à vérifier.
+1 SOUR @SPET1@
+1 SOUR @SPET2@
+1 SOUR @SPET8@
+1 SOUR @SPET3@
+1 SOUR @SPET9@
+1 SOUR @SPET10@
+1 SOUR @SPET11@
+1 SOUR @SPET12@
 1 SOUR @SSIE11@
 0 @I373@ INDI
-1 NAME Madeleine
+1 NAME Madeleine /BEITZ/
 2 GIVN Madeleine
+2 SURN BEITZ
 1 SEX F
 1 FAMS @F186@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE La mère de Jean Nicolas est présente et consent au mariage de son fils en 1808. Le nom qui suit Madeleine est difficile à lire. À comparer au baptême de son fils à Petersbach.
+1 NOTE La graphie de 1808 se lit probablement Beitz. L’acte indique que Madeleine est présente et consentante. Or, à Petersbach en 1804, la femme du charpentier Johannes Kling est déjà dite décédée au mariage de sa fille. L’identit
+2 CONC é de la mère reste à vérifier. Le nom est conservé comme piste.
+1 SOUR @SPET3@
+1 SOUR @SPET4@
+1 SOUR @SPET9@
+1 SOUR @SPET14@
+1 SOUR @SPET18@
 1 SOUR @SSIE11@
 0 @I374@ INDI
 1 NAME Jean /GOSSÉ/
@@ -8717,6 +8766,45 @@
 1 SOUR @SBG4@
 1 SOUR @SBG30@
 1 SOUR @SBG31@
+0 @I744@ INDI
+1 NAME Nicolas /KLING/
+2 GIVN Nicolas
+2 SURN KLING
+1 SEX M
+1 BIRT
+2 DATE 1700
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET10@
+1 DEAT
+2 DATE 22 NOV 1775
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET10@
+1 OCCU Meunier
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET10@
+1 FAMS @F372@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La table des décès donne Nicolas pour père de Johannes. Marlyse Kauffmann réunit sous le nom de ce meunier les trois frères cités dans le décès de 1798. Les dates viennent de cet arbre.
+1 SOUR @SPET1@
+1 SOUR @SPET9@
+1 SOUR @SPET10@
+1 SOUR @SPET11@
+1 SOUR @SPET12@
+0 @I745@ INDI
+1 NAME /UHLI/
+2 SURN UHLI
+1 SEX F
+1 FAMS @F372@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Le nom de la mère de Johannes dans la table se lit Uhlin, avec une terminaison féminine allemande. Le prénom abrégé est incertain. Anne Élisabeth Uhli est proposée pour les frères Philippe et Nicolas mais le même arbre laisse l
+2 CONC a mère de Jean en blanc. Son prénom reste à établir.
+1 SOUR @SPET1@
+1 SOUR @SPET9@
+1 SOUR @SPET10@
+1 SOUR @SPET11@
+1 SOUR @SPET12@
+1 SOUR @SPET13@
 0 @I768@ INDI
 1 NAME Simon /LEIDINGER/
 2 GIVN Simon
@@ -17324,6 +17412,585 @@
 1 SOUR @SSIE14@
 1 SOUR @SSIE15@
 1 SOUR @SSIE11@
+0 @I960040@ INDI
+1 NAME Eugène Hubert /CROUVOISIER/
+2 GIVN Eugène Hubert
+2 SURN CROUVOISIER
+1 SEX M
+1 BIRT
+2 DATE 14 JUN 1905
+2 PLAC Juvelize
+2 SOUR @SCJ9@
+2 SOUR @SCF4@
+2 SOUR @SCF29@
+2 SOUR @SCF30@
+2 SOUR @SCF31@
+2 SOUR @SCF32@
+1 DEAT
+2 DATE 15 AUG 1976
+2 PLAC Haguenau, Bas-Rhin, France
+2 SOUR @SCJ9@
+2 SOUR @SCF4@
+2 SOUR @SCF29@
+2 SOUR @SCF30@
+2 SOUR @SCF31@
+2 SOUR @SCF32@
+1 FAMC @F14@
+2 STAT challenged
+1 ASSO @I960041@
+2 RELA Épouse possible
+2 SOUR @SCF30@
+2 SOUR @SCF31@
+2 SOUR @SCF32@
+2 SOUR @SCF29@
+1 ASSO @I960042@
+2 RELA Du même convoi, identité possible
+2 SOUR @SCF29@
+2 SOUR @SCF4@
+1 NOTE Eugen Hubert à Juvelize, n° 7. Le prénom Hubert est placé en premier dans l’arbre. L’âge correspond au sous-officier du train n° 55. Son décès porte le n° 465.
+1 SOUR @SCJ9@
+1 SOUR @SCF4@
+1 SOUR @SCF29@
+1 SOUR @SCF30@
+1 SOUR @SCF31@
+1 SOUR @SCF32@
+0 @I960041@ INDI
+1 NAME Anne Cécile /BERINGER/
+2 GIVN Anne Cécile
+2 SURN BERINGER
+1 SEX F
+1 BIRT
+2 DATE 20 JAN 1906
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF34@
+2 SOUR @SCF35@
+2 SOUR @SCF32@
+2 SOUR @SCF29@
+2 SOUR @SCF33@
+1 DEAT
+2 DATE 27 SEP 1996
+2 PLAC Haguenau, Bas-Rhin, France
+2 SOUR @SCF34@
+2 SOUR @SCF35@
+2 SOUR @SCF32@
+2 SOUR @SCF29@
+2 SOUR @SCF33@
+1 FAMC @F960014@
+1 ASSO @I960040@
+2 RELA Époux possible
+2 SOUR @SCF30@
+2 SOUR @SCF31@
+2 SOUR @SCF32@
+2 SOUR @SCF29@
+1 NOTE Anna Cäcilia naît à vingt heures. Le lendemain, son père signe la déclaration n° 5. Le nom de son époux ne figure pas en marge. À Haguenau, son décès porte le n° 606.
+1 SOUR @SCF34@
+1 SOUR @SCF35@
+1 SOUR @SCF32@
+1 SOUR @SCF29@
+1 SOUR @SCF33@
+0 @I960042@ INDI
+1 NAME Odette Marie Zusane /CROUVOISIER/
+2 GIVN Odette Marie Zusane
+2 SURN CROUVOISIER
+1 SEX F
+1 BIRT
+2 DATE 10 NOV 1931
+2 PLAC Metz
+2 SOUR @SCF4@
+2 SOUR @SCF29@
+1 DEAT
+2 DATE 10 OCT 2010
+2 PLAC Dauendorf, Bas-Rhin, France
+2 SOUR @SCF4@
+2 SOUR @SCF29@
+1 ASSO @I960040@
+2 RELA Du même convoi, identité possible
+2 SOUR @SCF29@
+2 SOUR @SCF4@
+1 NOTE Le fichier des décès écrit Zusane. Elle a neuf ans et onze jours au passage du train n° 55, comme pourrait l’avoir l’Odette du groupe de Dieuze. Le décès porte le n° 29.
+1 SOUR @SCF4@
+1 SOUR @SCF29@
+0 @I960043@ INDI
+1 NAME Aloïs /BERINGER/
+2 GIVN Aloïs
+2 SURN BERINGER
+1 SEX M
+1 BIRT
+2 DATE 15 MAY 1869
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF38@
+2 SOUR @SCF34@
+2 SOUR @SCF37@
+2 SOUR @SCF41@
+2 SOUR @SCF44@
+2 SOUR @SCF45@
+1 DEAT
+2 DATE 26 APR 1944
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF38@
+2 SOUR @SCF34@
+2 SOUR @SCF37@
+2 SOUR @SCF41@
+2 SOUR @SCF44@
+2 SOUR @SCF45@
+1 OCCU Cultivateur
+2 SOUR @SCF38@
+2 SOUR @SCF34@
+2 SOUR @SCF37@
+2 SOUR @SCF41@
+2 SOUR @SCF44@
+2 SOUR @SCF45@
+1 FAMC @F960015@
+1 FAMS @F960014@
+1 NOTE Né à une heure du matin, déclaré à seize heures par Pierre, lui-même témoin de la naissance précédente. Aloys est dit Ackerer dans la naissance de sa fille en 1906. Le décès est donné par Eva Heimgärtner.
+1 SOUR @SCF38@
+1 SOUR @SCF34@
+1 SOUR @SCF37@
+1 SOUR @SCF41@
+1 SOUR @SCF44@
+1 SOUR @SCF45@
+0 @I960044@ INDI
+1 NAME Thérèse /JUD/
+2 GIVN Thérèse
+2 SURN JUD
+1 SEX F
+1 BIRT
+2 DATE 7 MAR 1873
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF34@
+2 SOUR @SCF37@
+2 SOUR @SCF39@
+2 SOUR @SCF42@
+2 SOUR @SCF44@
+2 SOUR @SCF45@
+1 DEAT
+2 DATE 6 APR 1953
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF34@
+2 SOUR @SCF37@
+2 SOUR @SCF39@
+2 SOUR @SCF42@
+2 SOUR @SCF44@
+2 SOUR @SCF45@
+1 FAMC @F960018@
+1 FAMS @F960014@
+1 NOTE Theresia dans son acte de naissance n° 9, Therese dans celui de sa fille Anne. Née à dix heures, déclarée à dix-huit heures. La date de décès vient de la généalogie Heimgärtner.
+1 SOUR @SCF34@
+1 SOUR @SCF37@
+1 SOUR @SCF39@
+1 SOUR @SCF42@
+1 SOUR @SCF44@
+1 SOUR @SCF45@
+0 @I960045@ INDI
+1 NAME Pierre /BERINGER/
+2 GIVN Pierre
+2 SURN BERINGER
+1 SEX M
+1 BIRT
+2 DATE 18 DEC 1818
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF38@
+2 SOUR @SCF37@
+2 SOUR @SCF44@
+1 OCCU Cultivateur
+2 SOUR @SCF38@
+2 SOUR @SCF37@
+2 SOUR @SCF44@
+1 FAMS @F960015@
+1 NOTE Déjà décédé au mariage de son fils en novembre 1893. À 50 ans, il signe l’acte de naissance de son fils Aloïs et celui du petit Michel Hummel. Sa date de naissance exacte vient du relevé familial.
+1 SOUR @SCF38@
+1 SOUR @SCF37@
+1 SOUR @SCF44@
+0 @I960046@ INDI
+1 NAME Madeleine /HUEBSCH/
+2 GIVN Madeleine
+2 SURN HUEBSCH
+1 SEX F
+1 BIRT
+2 DATE 6 FEB 1826
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF38@
+2 SOUR @SCF37@
+2 SOUR @SCF44@
+1 FAMC @F960016@
+2 STAT challenged
+1 FAMS @F960015@
+1 NOTE Le 15 mai 1869, l’acte de naissance d’Aloïs la donne épouse de Pierre Beringer et âgée de 43 ans. Le relevé familial cite également Joseph Martin, mort en 1855.
+1 SOUR @SCF38@
+1 SOUR @SCF37@
+1 SOUR @SCF44@
+0 @I960047@ INDI
+1 NAME Jacques Conrad /HUEBSCH/
+2 GIVN Jacques Conrad
+2 SURN HUEBSCH
+1 SEX M
+1 BIRT
+2 DATE 26 NOV 1788
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF37@
+1 FAMS @F960016@
+1 NOTE Père de Madeleine selon le relevé Buckenmeyer. Un lien avec la famille d’Élise Hubsch reste à établir.
+1 SOUR @SCF37@
+0 @I960048@ INDI
+1 NAME Marie Ève /BUCKENMEYER/
+2 GIVN Marie Ève
+2 SURN BUCKENMEYER
+1 SEX F
+1 BIRT
+2 DATE 16 JUN 1795
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF37@
+1 DEAT
+2 DATE 15 APR 1842
+2 SOUR @SCF37@
+1 FAMS @F960016@
+1 NOTE Dans la généalogie Buckenmeyer, son mariage avec Jacques Conrad date du 10 juillet 1817.
+1 SOUR @SCF37@
+0 @I960049@ INDI
+1 NAME Roger Joseph /CROUVOISIER/
+2 GIVN Roger Joseph
+2 SURN CROUVOISIER
+1 SEX M
+1 BIRT
+2 DATE 19 AUG 1924
+2 PLAC Seltz, Bas-Rhin, France
+2 SOUR @SL5@
+2 SOUR @SCF4@
+1 DEAT
+2 DATE 11 JUL 1997
+2 PLAC Montauban
+2 SOUR @SL5@
+2 SOUR @SCF4@
+1 FAMC @F7@
+2 STAT challenged
+1 NOTE Acte de décès n° 530. Seltz et Riedseltz sont deux communes distinctes.
+1 SOUR @SL5@
+1 SOUR @SCF4@
+0 @I960050@ INDI
+1 NAME Marie-Thérèse Élisabeth /CROUVOISIER/
+2 GIVN Marie-Thérèse Élisabeth
+2 SURN CROUVOISIER
+1 SEX F
+1 BIRT
+2 DATE 5 MAR 1931
+2 PLAC Dieuze
+2 SOUR @SL3@
+2 SOUR @SL4@
+2 SOUR @SL5@
+2 SOUR @SCF1@
+2 SOUR @SCF4@
+2 SOUR @SCF20@
+1 DEAT
+2 DATE 19 APR 2008
+2 PLAC Cocheren
+2 SOUR @SL3@
+2 SOUR @SL4@
+2 SOUR @SL5@
+2 SOUR @SCF1@
+2 SOUR @SCF4@
+2 SOUR @SCF20@
+1 FAMC @F7@
+2 STAT challenged
+1 NOTE Naissance n° 18, décès n° 10. Les prénoms, le lieu et l’année concordent avec le résultat de la recherche par parents.
+1 SOUR @SL3@
+1 SOUR @SL4@
+1 SOUR @SL5@
+1 SOUR @SCF1@
+1 SOUR @SCF4@
+1 SOUR @SCF20@
+0 @I960051@ INDI
+1 NAME François Laurent /CROUVOISIER/
+2 GIVN François Laurent
+2 SURN CROUVOISIER
+1 SEX M
+1 BIRT
+2 DATE 1933
+2 PLAC Dieuze
+2 SOUR @SCF2@
+2 SOUR @SCF6@
+2 SOUR @SCF7@
+2 SOUR @SCF8@
+2 SOUR @SL3@
+2 SOUR @SL5@
+1 DEAT
+2 DATE 19 DEC 1944
+2 PLAC Freistroff
+2 SOUR @SCF2@
+2 SOUR @SCF6@
+2 SOUR @SCF7@
+2 SOUR @SCF8@
+2 SOUR @SL3@
+2 SOUR @SL5@
+1 FAMC @F7@
+2 STAT challenged
+1 NOTE La table de Dieuze date l’acte du 17 novembre. La concordance avec la transcription du décès n° 12 de 1953 à Bouzonville reste à vérifier. Aucun de ces relevés ne donne le prénom Sylvain.
+1 SOUR @SCF2@
+1 SOUR @SCF6@
+1 SOUR @SCF7@
+1 SOUR @SCF8@
+1 SOUR @SL3@
+1 SOUR @SL5@
+0 @I960052@ INDI
+1 NAME Denise Antoinette /CROUVOISIER/
+2 GIVN Denise Antoinette
+2 SURN CROUVOISIER
+1 SEX F
+1 BIRT
+2 DATE 21 JAN 1935
+2 PLAC Dieuze
+2 SOUR @SCF2@
+2 SOUR @SCF4@
+2 SOUR @SL3@
+2 SOUR @SL4@
+2 SOUR @SL5@
+1 DEAT
+2 DATE 4 AUG 1999
+2 PLAC Freyming-Merlebach
+2 SOUR @SCF2@
+2 SOUR @SCF4@
+2 SOUR @SL3@
+2 SOUR @SL4@
+2 SOUR @SL5@
+1 FAMC @F7@
+2 STAT challenged
+1 NOTE La table de Dieuze donne le 22 janvier pour l’acte. Le fichier des décès situe la naissance la veille. Décès n° 206.
+1 SOUR @SCF2@
+1 SOUR @SCF4@
+1 SOUR @SL3@
+1 SOUR @SL4@
+1 SOUR @SL5@
+0 @I960053@ INDI
+1 NAME Bernard René /CROUVOISIER/
+2 GIVN Bernard René
+2 SURN CROUVOISIER
+1 SEX M
+1 BIRT
+2 DATE 24 FEB 1936
+2 PLAC Dieuze
+2 SOUR @SCF2@
+2 SOUR @SCF4@
+2 SOUR @SCF5@
+2 SOUR @SL3@
+2 SOUR @SL4@
+2 SOUR @SL5@
+1 DEAT
+2 DATE 1 MAY 2025
+2 PLAC Forbach
+2 SOUR @SCF2@
+2 SOUR @SCF4@
+2 SOUR @SCF5@
+2 SOUR @SL3@
+2 SOUR @SL4@
+2 SOUR @SL5@
+1 FAMC @F7@
+2 STAT challenged
+1 NOTE Décès n° 233. Les parents ne figurent pas dans l’avis familial.
+1 SOUR @SCF2@
+1 SOUR @SCF4@
+1 SOUR @SCF5@
+1 SOUR @SL3@
+1 SOUR @SL4@
+1 SOUR @SL5@
+0 @I960054@ INDI
+1 NAME Roland Alfred /CROUVOISIER/
+2 GIVN Roland Alfred
+2 SURN CROUVOISIER
+1 SEX M
+1 BIRT
+2 DATE 12 JUL 1941
+2 PLAC Dieuze
+2 SOUR @SCF2@
+2 SOUR @SCF4@
+2 SOUR @SL3@
+2 SOUR @SL4@
+2 SOUR @SL5@
+1 DEAT
+2 DATE 1 JAN 2021
+2 PLAC Thionville
+2 SOUR @SCF2@
+2 SOUR @SCF4@
+2 SOUR @SL3@
+2 SOUR @SL4@
+2 SOUR @SL5@
+1 FAMC @F7@
+2 STAT challenged
+1 NOTE La date de juillet 1941 est corrigée dans la table. Le fichier des décès donne le 12. Décès n° 11.
+1 SOUR @SCF2@
+1 SOUR @SCF4@
+1 SOUR @SL3@
+1 SOUR @SL4@
+1 SOUR @SL5@
+0 @I960055@ INDI
+1 NAME Jean Marie /CROUVOISIER/
+2 GIVN Jean Marie
+2 SURN CROUVOISIER
+1 SEX M
+1 BIRT
+2 DATE 4 SEP 1946
+2 PLAC Creutzwald
+2 SOUR @SCF3@
+2 SOUR @SCF4@
+2 SOUR @SL3@
+2 SOUR @SL4@
+2 SOUR @SL5@
+1 DEAT
+2 DATE 15 MAY 2002
+2 PLAC Freyming-Merlebach
+2 SOUR @SCF3@
+2 SOUR @SCF4@
+2 SOUR @SL3@
+2 SOUR @SL4@
+2 SOUR @SL5@
+1 FAMC @F7@
+2 STAT challenged
+1 NOTE Naissance n° 162 à Creutzwald, décès n° 146 à Freyming-Merlebach.
+1 SOUR @SCF3@
+1 SOUR @SCF4@
+1 SOUR @SL3@
+1 SOUR @SL4@
+1 SOUR @SL5@
+0 @I960056@ INDI
+1 NAME Nicolas /KLING/
+2 GIVN Nicolas
+2 SURN KLING
+1 SEX M
+1 BIRT
+2 DATE 23 OCT 1741
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET2@
+2 SOUR @SPET11@
+1 DEAT
+2 DATE 3 JUN 1805
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET2@
+2 SOUR @SPET11@
+1 ASSO @I372@
+2 RELA Frère
+2 SOUR @SPET2@
+1 NOTE Frère de Johannes dans le décès de 1798. Les dates proposées viennent de Marlyse Kauffmann.
+1 SOUR @SPET2@
+1 SOUR @SPET11@
+0 @I960057@ INDI
+1 NAME Philippe /KLING/
+2 GIVN Philippe
+2 SURN KLING
+1 SEX M
+1 BIRT
+2 DATE 1738
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET2@
+2 SOUR @SPET12@
+1 DEAT
+2 DATE 15 NOV 1811
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET2@
+2 SOUR @SPET12@
+1 OCCU Caporal d’artillerie en retraite
+2 SOUR @SPET2@
+2 SOUR @SPET12@
+1 ASSO @I372@
+2 RELA Frère
+2 SOUR @SPET2@
+1 NOTE Frère de Johannes, cité avec Nicolas en 1798. Le grade et les dates sont ceux du relevé généalogique de Petersbach.
+1 SOUR @SPET2@
+1 SOUR @SPET12@
+0 @I960058@ INDI
+1 NAME Marie Anne Catherine /KLING/
+2 GIVN Marie Anne Catherine
+2 SURN KLING
+1 SEX F
+1 BIRT
+2 DATE 24 SEP 1780
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET3@
+2 SOUR @SPET4@
+2 SOUR @SPET15@
+2 SOUR @SPET18@
+1 DEAT
+2 DATE 9 JAN 1812
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET3@
+2 SOUR @SPET4@
+2 SOUR @SPET15@
+2 SOUR @SPET18@
+1 ASSO @I186@
+2 RELA Frère possible
+2 SOUR @SPET3@
+2 SOUR @SPET4@
+2 SOUR @SSIE11@
+2 SOUR @SPET2@
+1 FAMS @F960017@
+1 NOTE Fille de Johannes Kling, charpentier, et de Madeleine Beitz, tous deux déjà décédés en 1804. Sa parenté avec Jean Nicolas reste à éclaircir.
+1 SOUR @SPET3@
+1 SOUR @SPET4@
+1 SOUR @SPET15@
+1 SOUR @SPET18@
+0 @I960059@ INDI
+1 NAME Jean Nicolas /HARTMANN/
+2 GIVN Jean Nicolas
+2 SURN HARTMANN
+1 SEX M
+1 BIRT
+2 DATE 12 JUL 1778
+2 PLAC Struth, Bas-Rhin, France
+2 SOUR @SPET3@
+2 SOUR @SPET4@
+2 SOUR @SPET15@
+2 SOUR @SPET18@
+1 DEAT
+2 DATE 10 SEP 1838
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET3@
+2 SOUR @SPET4@
+2 SOUR @SPET15@
+2 SOUR @SPET18@
+1 FAMS @F960017@
+1 NOTE Originaire de Struth. Prénoms identiques à ceux du marié de Siewiller, dont le nom de famille est Kling.
+1 SOUR @SPET3@
+1 SOUR @SPET4@
+1 SOUR @SPET15@
+1 SOUR @SPET18@
+0 @I960060@ INDI
+1 NAME François /JUD/
+2 GIVN François
+2 SURN JUD
+1 SEX M
+1 BIRT
+2 DATE 17 OCT 1832
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF39@
+2 SOUR @SCF43@
+2 SOUR @SCF44@
+1 DEAT
+2 DATE 26 FEB 1912
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF39@
+2 SOUR @SCF43@
+2 SOUR @SCF44@
+1 OCCU Employé du chemin de fer
+2 SOUR @SCF39@
+2 SOUR @SCF43@
+2 SOUR @SCF44@
+1 FAMS @F960018@
+1 NOTE Franz dans la naissance de Thérèse en 1873, natif et habitant de Riedseltz, âgé de 40 ans. Eva Heimgärtner le dit poseur de voies et garde-barrière. Les dates viennent de son arbre.
+1 SOUR @SCF39@
+1 SOUR @SCF43@
+1 SOUR @SCF44@
+0 @I960061@ INDI
+1 NAME Thérèse /GRIMM/
+2 GIVN Thérèse
+2 SURN GRIMM
+1 SEX F
+1 BIRT
+2 DATE 7 APR 1831
+2 SOUR @SCF39@
+2 SOUR @SCF43@
+2 SOUR @SCF44@
+1 FAMS @F960018@
+1 NOTE L’acte de sa fille la nomme Theresia et la dit âgée de 42 ans. Le nom de famille peut se lire Grim. La date proposée par l’arbre la placerait à un mois de ses 42 ans.
+1 SOUR @SCF39@
+1 SOUR @SCF43@
+1 SOUR @SCF44@
 0 @I970001@ INDI
 1 NAME Henri Jean Joseph /DEFESCHE/
 2 GIVN Henri Jean Joseph
@@ -20885,6 +21552,64 @@
 1 HUSB @I960029@
 1 CHIL @I960031@
 1 SOUR @SLY65@
+0 @F960014@ FAM
+1 HUSB @I960043@
+1 WIFE @I960044@
+1 CHIL @I960041@
+1 MARR
+2 DATE 15 NOV 1893
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF44@
+2 SOUR @SCF45@
+2 SOUR @SCF34@
+2 SOUR @SCF37@
+2 SOUR @SCF41@
+2 SOUR @SCF42@
+1 SOUR @SCF44@
+1 SOUR @SCF45@
+1 SOUR @SCF34@
+1 SOUR @SCF37@
+1 SOUR @SCF41@
+1 SOUR @SCF42@
+0 @F960015@ FAM
+1 HUSB @I960045@
+1 WIFE @I960046@
+1 CHIL @I960043@
+1 SOUR @SCF38@
+1 SOUR @SCF37@
+0 @F960016@ FAM
+1 HUSB @I960047@
+1 WIFE @I960048@
+1 CHIL @I960046@
+1 MARR
+2 DATE 10 JUL 1817
+2 SOUR @SCF37@
+1 SOUR @SCF37@
+0 @F960017@ FAM
+1 HUSB @I960059@
+1 WIFE @I960058@
+1 MARR
+2 DATE 26 SEP 1804
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SPET3@
+2 SOUR @SPET4@
+2 SOUR @SPET15@
+2 SOUR @SPET18@
+1 SOUR @SPET3@
+1 SOUR @SPET4@
+1 SOUR @SPET15@
+1 SOUR @SPET18@
+0 @F960018@ FAM
+1 HUSB @I960060@
+1 WIFE @I960061@
+1 CHIL @I960044@
+1 MARR
+2 DATE 20 AUG 1857
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF39@
+2 SOUR @SCF43@
+1 SOUR @SCF39@
+1 SOUR @SCF43@
 0 @F970001@ FAM
 1 HUSB @I970001@
 1 WIFE @I960019@
@@ -21335,6 +22060,13 @@
 1 RESN privacy
 1 HUSB @I14@
 1 WIFE @I15@
+1 CHIL @I960049@
+1 CHIL @I960050@
+1 CHIL @I960051@
+1 CHIL @I960052@
+1 CHIL @I960053@
+1 CHIL @I960054@
+1 CHIL @I960055@
 1 CHIL @I7@
 1 MARR
 2 DATE 22 MAY 1923
@@ -21546,6 +22278,7 @@
 0 @F14@ FAM
 1 HUSB @I28@
 1 WIFE @I29@
+1 CHIL @I960040@
 1 CHIL @I14@
 1 CHIL @I900101@
 1 CHIL @I900102@
@@ -22470,6 +23203,10 @@
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SSIE11@
 2 SOUR @SSIE12@
+1 SOUR @SPET1@
+1 SOUR @SPET2@
+1 SOUR @SPET5@
+1 SOUR @SPET7@
 1 SOUR @SSIE11@
 1 SOUR @SSIE12@
 1 SOUR @SSIE13@
@@ -23025,7 +23762,18 @@
 1 HUSB @I372@
 1 WIFE @I373@
 1 CHIL @I186@
+1 SOUR @SPET1@
+1 SOUR @SPET2@
+1 SOUR @SPET8@
+1 SOUR @SPET3@
+1 SOUR @SPET9@
+1 SOUR @SPET10@
+1 SOUR @SPET11@
+1 SOUR @SPET12@
 1 SOUR @SSIE11@
+1 SOUR @SPET4@
+1 SOUR @SPET14@
+1 SOUR @SPET18@
 0 @F187@ FAM
 1 HUSB @I374@
 1 WIFE @I375@
@@ -23727,6 +24475,16 @@
 1 SOUR @SBG12@
 1 SOUR @SBG30@
 1 SOUR @SBG31@
+0 @F372@ FAM
+1 HUSB @I744@
+1 WIFE @I745@
+1 CHIL @I372@
+1 SOUR @SPET1@
+1 SOUR @SPET9@
+1 SOUR @SPET10@
+1 SOUR @SPET11@
+1 SOUR @SPET12@
+1 SOUR @SPET13@
 0 @F384@ FAM
 1 HUSB @I768@
 1 WIFE @I769@
@@ -26160,11 +26918,11 @@
 1 TITL Archives d’Alsace • Riedseltz, naissance d’Elisabeth Hübsch, 1898, acte n° 25, vue 13 sur 21, à droite
 1 NOTE https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_0098NUM40004600_13
 0 @SCF1@ SOUR
-1 TITL AD Moselle • Dieuze, table des naissances de 1923 à 1932, Marie-Thérèse Élisabeth Crouvoisier · 9 NUM /8E180, vue 581
-1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/581
+1 TITL AD Moselle • Dieuze, table des naissances de 1923 à 1932, Marie-Thérèse Élisabeth Crouvoisier · 9 NUM /8E180, vue 582
+1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0581
 0 @SCF2@ SOUR
-1 TITL AD Moselle • Dieuze, table des naissances de 1933 à 1942, cinq entrées Crouvoisier, à droite · 9 NUM /8E180, vue 617
-1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/617
+1 TITL AD Moselle • Dieuze, table des naissances de 1933 à 1942, cinq entrées Crouvoisier, à droite · 9 NUM /8E180, vue 618
+1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617
 0 @SCF3@ SOUR
 1 TITL AD Moselle • Creutzwald, table des naissances, Jean Marie Crouvoisier, 4 septembre 1946, n° 162 · 9 NUM /8E163, vue 518
 1 NOTE https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/518
@@ -28156,14 +28914,14 @@
 1 TITL Filae • Ma généalogie, Liliane Marguerite Crouvoisier, recherche avec les deux parents proposés et Lucien Leydinger
 1 NOTE https://www.filae.com/search?ln=Crouvoisier&ffn=Joseph+Jean+Baptiste&fln=Crouvoisier&mfn=Elise&mln=Hubsch&fn=Liliane&pln=Leydinger&pfn=Lucien
 0 @SCF22@ SOUR
-1 TITL AD Moselle • Dieuze, table des décès de 1933 à 1942, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 647
-1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/647
+1 TITL AD Moselle • Dieuze, table des décès de 1933 à 1942, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 648
+1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0647
 0 @SCF23@ SOUR
-1 TITL AD Moselle • Dieuze, table des naissances de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 666
-1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/666
+1 TITL AD Moselle • Dieuze, table des naissances de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 667
+1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0666
 0 @SCF24@ SOUR
-1 TITL AD Moselle • Dieuze, table des décès de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 703
-1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/703
+1 TITL AD Moselle • Dieuze, table des décès de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E180, vue 704
+1 NOTE https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0703
 0 @SCF25@ SOUR
 1 TITL AD Moselle • Creutzwald, table des naissances de 1943 à 1952, lettre C, contrôle du prénom Sylvain · 9 NUM /8E163, vue 518
 1 NOTE https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/518
@@ -28261,8 +29019,8 @@
 1 TITL AD Moselle • Volmunster, baptême d’Anne Odile Klein, n° 438 en mars 1707, page de droite · 9 NUM /735ED1E1, vue 56
 1 NOTE https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/56
 0 @SCF29@ SOUR
-1 TITL AD Moselle via Geneanet • Retour du Tarn-et-Garonne, convoi 55 du 21 novembre 1940, index Crouvoisier, NUM/3W70/56
-1 NOTE https://es.geneanet.org/registros/view/2187529/15?individu_filter=56362236
+1 TITL AD Moselle via Geneanet • Train n° 55 arrivé de Lorraine le 21 novembre 1940, dirigé sur le Tarn-et-Garonne, NUM/3W70/56, vue 44 sur 56 à droite, sous Poison
+1 NOTE https://es.geneanet.org/registros/view/2187529/44
 0 @SCF30@ SOUR
 1 TITL Filae • Hubert Eugène Crouvoisier, recherche par Jean Baptiste, Marie Félicie Robert et Anne
 1 NOTE https://www.filae.com/search?ln=Crouvoisier&ffn=Jean+Baptiste&mfn=Marie+Felicie&mln=Robert&fn=Hubert&pfn=Anne
@@ -29357,4 +30115,94 @@
 0 @SBEX12@ SOUR
 1 TITL Archives de l’État en Belgique • Namur, état civil, Defesches et Delisée à Beauraing, 19 novembre 1905, index FamilySearch 007481795_00357_0 sur Open Archieven
 1 NOTE https://www.openarchieven.nl/abb:1694ac53-bcb5-a0be-3aa3-0a01321d0b4d?lang=fr
+0 @SCF34@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 400 /26, acte n° 5 de 1906, naissance d’Anna Cäcilia Beringer, vue 3 à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03
+0 @SCF35@ SOUR
+1 TITL Fichier des décès • Anne Cécile Beringer à Haguenau le 27 septembre 1996, acte n° 606
+1 NOTE https://www.acte-deces.fr/acte-de-deces-haguenau-1996
+0 @SCF36@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 400 /33, mariages 1923–1932, notice du registre
+1 NOTE https://archives67.alsace.eu/ark:/78665/2060173
+0 @SPET1@ SOUR
+1 TITL Archives d’Alsace • Petersbach, 4 E 370 /8, décès de 1793 à l’an X, Johannes Kling, 30 messidor an VI, vue 3 à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2046865/img:FRAD067_0098NUM37000090_3
+0 @SPET2@ SOUR
+1 TITL Archives d’Alsace • Petersbach, 4 E 370 /6, décès de Johannes Kling, 30 messidor an VI, vue 3 à gauche, ses deux frères
+1 NOTE https://archives67.alsace.eu/ark:/78665/2047146/img:FRAD067_0098NUM37000430_3
+0 @SPET3@ SOUR
+1 TITL Archives d’Alsace • Petersbach, 4 E 370 /4, mariage Hartmann et Kling en l’an XIII, vue 1 en bas à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2047025/img:FRAD067_0098NUM37000720_1
+0 @SPET4@ SOUR
+1 TITL Archives d’Alsace • Petersbach, 4 E 370 /4, mariage Hartmann et Kling, mère de la mariée, vue 2 en haut à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/2047025/img:FRAD067_0098NUM37000720_2
+0 @SPET5@ SOUR
+1 TITL Archives d’Alsace • Petersbach, 3 E 370 /1, baptêmes protestants, passage de 1778 à 1779, vue 70
+1 NOTE https://archives67.alsace.eu/ark:/78665/2046856/img:FRAD067_0098NUM37000020_070
+0 @SPET6@ SOUR
+1 TITL Archives d’Alsace • Petersbach, 3 E 370 /1, baptêmes des 11 et 25 septembre 1780, vue 85
+1 NOTE https://archives67.alsace.eu/ark:/78665/2046856/img:FRAD067_0098NUM37000020_085
+0 @SPET7@ SOUR
+1 TITL Archives d’Alsace • Petersbach, renvois pour les registres catholiques de La Petite-Pierre, Tieffenbach et Weyer
+1 NOTE https://archives67.alsace.eu/ark:/78665/2046854
+0 @SPET8@ SOUR
+1 TITL Archives de la Haute-Loire • Tableau de concordance des calendriers républicain et grégorien, an VI
+1 NOTE https://www.archives43.fr/image/2142407/91019?crop=centre&download=1&force-inline=&format=pdf&realHeight=1240&realWidth=1754&region=full&size=%21800%2C800#page=6
+0 @SPET9@ SOUR
+1 TITL Geneanet • mek, Marlyse Kauffmann, Jean Kling et Marie Madeleine Beitz
+1 NOTE https://gw.geneanet.org/mek?lang=en&n=kling&oc=1&p=jean
+0 @SPET10@ SOUR
+1 TITL Geneanet • mek, Marlyse Kauffmann, Nicolas Kling, meunier à Petersbach
+1 NOTE https://gw.geneanet.org/mek?lang=en&n=kling&p=nicolas
+0 @SPET11@ SOUR
+1 TITL Geneanet • mek, Marlyse Kauffmann, Nicolas Kling et Catherine Rosine Barth
+1 NOTE https://gw.geneanet.org/mek?lang=en&n=kling&oc=2&p=nicolas
+0 @SPET12@ SOUR
+1 TITL Geneanet • mek, Marlyse Kauffmann, Philippe Kling, caporal d’artillerie en retraite
+1 NOTE https://gw.geneanet.org/mek?lang=en&n=kling&p=philippe
+0 @SPET13@ SOUR
+1 TITL Geneanet • mek, Marlyse Kauffmann, Anne Élisabeth Uhli et Nicolas Kling
+1 NOTE https://gw.geneanet.org/mek?lang=en&n=uhli&p=anne+elisabeth
+0 @SPET14@ SOUR
+1 TITL Geneanet • mek, Marlyse Kauffmann, Marie Madeleine Beitz à Neuwiller-lès-Saverne
+1 NOTE https://gw.geneanet.org/mek?lang=en&n=beitz&oc=1&p=marie+madeleine
+0 @SPET15@ SOUR
+1 TITL Geneanet • mek, Marlyse Kauffmann, Marie Anne Catherine Kling et Jean Nicolas Hartmann
+1 NOTE https://gw.geneanet.org/mek?lang=en&n=kling&p=marie+anne+catherine
+0 @SPET16@ SOUR
+1 TITL Geneanet • mek, Marlyse Kauffmann, Martin Beitz, agriculteur
+1 NOTE https://gw.geneanet.org/mek?lang=en&n=beitz&p=martin
+0 @SPET17@ SOUR
+1 TITL Geneanet • mek, Marlyse Kauffmann, Sophie Bronner
+1 NOTE https://gw.geneanet.org/mek?lang=en&n=bronner&p=sophie
+0 @SPET18@ SOUR
+1 TITL Généalogie Ott-Masson • Jean Kling, fiche 433204, et Madeleine Beitz, fiche 59700
+1 NOTE https://genealogie.ott.fr/ged4web/ff_20f.htm
+0 @SCF37@ SOUR
+1 TITL Généalogie Buckenmeyer • Familles Huebsch et Beringer de Riedseltz, descendance de Marie-Ève Buckenmeyer
+1 NOTE https://www.zionismisfreedom.com/buckenmeyer-family-genealogy
+0 @SCF38@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 400 /4, actes de naissance n° 17 et 18 de 1869, vue 7 à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059918/img:FRAD067_0098NUM40003440_07
+0 @SCF39@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 400 /19, Theresia Jud, acte de naissance n° 9 de 1873, vue 5 en haut à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059923/img:FRAD067_0098NUM40003600_05
+0 @SCF40@ SOUR
+1 TITL Geneanet • heimgaertner, Eva Heimgärtner, Anne Berringer
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=anne
+0 @SCF41@ SOUR
+1 TITL Geneanet • heimgaertner, Eva Heimgärtner, Alois Berringer et Theresia Jud
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=alois
+0 @SCF42@ SOUR
+1 TITL Geneanet • heimgaertner, Eva Heimgärtner, Theresia Jud à Riedseltz
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=theresia
+0 @SCF43@ SOUR
+1 TITL Geneanet • heimgaertner, Eva Heimgärtner, Franz ou François Jud et Thérèse Grimm
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=franz+ou+francois
+0 @SCF44@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 400 /24, mariage Beringer et Jud n° 10 le 15 novembre 1893, vue 10 sur 12
+1 NOTE https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_10
+0 @SCF45@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 400 /24, mariage Beringer et Jud n° 10 le 15 novembre 1893, vue 11 sur 12 et signatures
+1 NOTE https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_11
 0 TRLR

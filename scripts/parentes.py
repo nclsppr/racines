@@ -81,6 +81,53 @@ relations=[
  (6,960038,'Frère possible','Frère possible','MH10 LY7 LY63')
 ]
 
+# Foyers à distinguer autour de Liliane. Le train cite un groupe, sans préciser les filiations.
+R='Riedseltz (Bas-Rhin)'
+H='Haguenau (Bas-Rhin)'
+D='Dieuze'
+PB='Petersbach (Bas-Rhin)'
+people.extend([
+ (960040,14,True,'Eugène Hubert','CROUVOISIER','M',('14 JUN 1905','Juvelize'),('15 AUG 1976',H),'','CJ9 CF4 CF29 CF30 CF31 CF32','Eugen Hubert à Juvelize, n° 7. Le prénom Hubert est placé en premier dans l’arbre. L’âge correspond au sous-officier du train n° 55. Son décès porte le n° 465.'),
+ (960041,960014,False,'Anne Cécile','BERINGER','F',('20 JAN 1906',R),('27 SEP 1996',H),'','CF34 CF35 CF32 CF29 CF33','Anna Cäcilia naît à vingt heures. Le lendemain, son père signe la déclaration n° 5. Le nom de son époux ne figure pas en marge. À Haguenau, son décès porte le n° 606.'),
+ (960042,None,False,'Odette Marie Zusane','CROUVOISIER','F',('10 NOV 1931','Metz'),('10 OCT 2010','Dauendorf (Bas-Rhin)'),'','CF4 CF29','Le fichier des décès écrit Zusane. Elle a neuf ans et onze jours au passage du train n° 55, comme pourrait l’avoir l’Odette du groupe de Dieuze. Le décès porte le n° 29.'),
+ (960043,960015,False,'Aloïs','BERINGER','M',('15 MAY 1869',R),('26 APR 1944',R),'Cultivateur','CF38 CF34 CF37 CF41 CF44 CF45','Né à une heure du matin, déclaré à seize heures par Pierre, lui-même témoin de la naissance précédente. Aloys est dit Ackerer dans la naissance de sa fille en 1906. Le décès est donné par Eva Heimgärtner.'),
+ (960044,960018,False,'Thérèse','JUD','F',('7 MAR 1873',R),('6 APR 1953',R),'','CF34 CF37 CF39 CF42 CF44 CF45','Theresia dans son acte de naissance n° 9, Therese dans celui de sa fille Anne. Née à dix heures, déclarée à dix-huit heures. La date de décès vient de la généalogie Heimgärtner.'),
+ (960045,None,False,'Pierre','BERINGER','M',('18 DEC 1818',R),None,'Cultivateur','CF38 CF37 CF44','Déjà décédé au mariage de son fils en novembre 1893. À 50 ans, il signe l’acte de naissance de son fils Aloïs et celui du petit Michel Hummel. Sa date de naissance exacte vient du relevé familial.'),
+ (960046,960016,True,'Madeleine','HUEBSCH','F',('6 FEB 1826',R),None,'','CF38 CF37 CF44','Le 15 mai 1869, l’acte de naissance d’Aloïs la donne épouse de Pierre Beringer et âgée de 43 ans. Le relevé familial cite également Joseph Martin, mort en 1855.'),
+ (960047,None,False,'Jacques Conrad','HUEBSCH','M',('26 NOV 1788',R),None,'','CF37','Père de Madeleine selon le relevé Buckenmeyer. Un lien avec la famille d’Élise Hubsch reste à établir.'),
+ (960048,None,False,'Marie Ève','BUCKENMEYER','F',('16 JUN 1795',R),('15 APR 1842',''),'','CF37','Dans la généalogie Buckenmeyer, son mariage avec Jacques Conrad date du 10 juillet 1817.'),
+ (960049,7,True,'Roger Joseph','CROUVOISIER','M',('19 AUG 1924','Seltz (Bas-Rhin)'),('11 JUL 1997','Montauban'),'','L5 CF4','Acte de décès n° 530. Seltz et Riedseltz sont deux communes distinctes.'),
+ (960050,7,True,'Marie-Thérèse Élisabeth','CROUVOISIER','F',('5 MAR 1931',D),('19 APR 2008','Cocheren'),'','L3 L4 L5 CF1 CF4 CF20','Naissance n° 18, décès n° 10. Les prénoms, le lieu et l’année concordent avec le résultat de la recherche par parents.'),
+ (960051,7,True,'François Laurent','CROUVOISIER','M',('1933',D),('19 DEC 1944','Freistroff'),'','CF2 CF6 CF7 CF8 L3 L5','La table de Dieuze date l’acte du 17 novembre. La concordance avec la transcription du décès n° 12 de 1953 à Bouzonville reste à vérifier. Aucun de ces relevés ne donne le prénom Sylvain.'),
+ (960052,7,True,'Denise Antoinette','CROUVOISIER','F',('21 JAN 1935',D),('4 AUG 1999',FM),'','CF2 CF4 L3 L4 L5','La table de Dieuze donne le 22 janvier pour l’acte. Le fichier des décès situe la naissance la veille. Décès n° 206.'),
+ (960053,7,True,'Bernard René','CROUVOISIER','M',('24 FEB 1936',D),('1 MAY 2025','Forbach'),'','CF2 CF4 CF5 L3 L4 L5','Décès n° 233. Les parents ne figurent pas dans l’avis familial.'),
+ (960054,7,True,'Roland Alfred','CROUVOISIER','M',('12 JUL 1941',D),('1 JAN 2021','Thionville'),'','CF2 CF4 L3 L4 L5','La date de juillet 1941 est corrigée dans la table. Le fichier des décès donne le 12. Décès n° 11.'),
+ (960055,7,True,'Jean Marie','CROUVOISIER','M',('4 SEP 1946','Creutzwald'),('15 MAY 2002',FM),'','CF3 CF4 L3 L4 L5','Naissance n° 162 à Creutzwald, décès n° 146 à Freyming-Merlebach.'),
+ (960056,None,False,'Nicolas','KLING','M',('23 OCT 1741',PB),('3 JUN 1805',PB),'','PET2 PET11','Frère de Johannes dans le décès de 1798. Les dates proposées viennent de Marlyse Kauffmann.'),
+ (960057,None,False,'Philippe','KLING','M',('1738',PB),('15 NOV 1811',PB),'Caporal d’artillerie en retraite','PET2 PET12','Frère de Johannes, cité avec Nicolas en 1798. Le grade et les dates sont ceux du relevé généalogique de Petersbach.'),
+ (960058,None,False,'Marie Anne Catherine','KLING','F',('24 SEP 1780',PB),('9 JAN 1812',PB),'','PET3 PET4 PET15 PET18','Fille de Johannes Kling, charpentier, et de Madeleine Beitz, tous deux déjà décédés en 1804. Sa parenté avec Jean Nicolas reste à éclaircir.'),
+ (960059,None,False,'Jean Nicolas','HARTMANN','M',('12 JUL 1778','Struth (Bas-Rhin)'),('10 SEP 1838',PB),'','PET3 PET4 PET15 PET18','Originaire de Struth. Prénoms identiques à ceux du marié de Siewiller, dont le nom de famille est Kling.')
+])
+unions.extend([
+ (960014,960043,960044,'15 NOV 1893',R,'CF44 CF45 CF34 CF37 CF41 CF42'),
+ (960015,960045,960046,None,None,'CF38 CF37'),
+ (960016,960047,960048,'10 JUL 1817','','CF37'),
+ (960017,960059,960058,'26 SEP 1804',PB,'PET3 PET4 PET15 PET18')
+])
+relations.extend([
+ (960040,960041,'Épouse possible','Époux possible','CF30 CF31 CF32 CF29'),
+ (960040,960042,'Du même convoi, identité possible','Du même convoi, identité possible','CF29 CF4'),
+ (372,960056,'Frère','Frère','PET2'),
+ (372,960057,'Frère','Frère','PET2'),
+ (186,960058,'Sœur possible','Frère possible','PET3 PET4 SIE11 PET2')
+])
+
+people.extend([
+ (960060,None,False,'François','JUD','M',('17 OCT 1832',R),('26 FEB 1912',R),'Employé du chemin de fer','CF39 CF43 CF44','Franz dans la naissance de Thérèse en 1873, natif et habitant de Riedseltz, âgé de 40 ans. Eva Heimgärtner le dit poseur de voies et garde-barrière. Les dates viennent de son arbre.'),
+ (960061,None,False,'Thérèse','GRIMM','F',('7 APR 1831',''),None,'','CF39 CF43 CF44','L’acte de sa fille la nomme Theresia et la dit âgée de 42 ans. Le nom de famille peut se lire Grim. La date proposée par l’arbre la placerait à un mois de ses 42 ans.')
+])
+unions.append((960018,960060,960061,'20 AUG 1857',R,'CF39 CF43'))
+
 people.extend(beauraing.people)
 unions.extend(beauraing.unions)
 relations.extend(beauraing.relations)

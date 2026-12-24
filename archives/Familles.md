@@ -218,13 +218,13 @@ Sources · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republi
 
 Neuf noms à comparer de Seltz à Creutzwald, et le souvenir de Sylvain.
 
-**Parenté à vérifier.** Les rapprochements proposés restent distincts des liens établis.
+**Parenté à vérifier.** Les actes de Joseph et Élise confirment leur union. Leur lien avec Liliane et les enfants que les généalogistes leur attribuent reste à établir. La liste de 1940 évoque un autre foyer possible.
 
 ### Une fratrie proposée par trois arbres
 
 Les arbres de Strauss, jetienne et Karamol proposent dix enfants, Liliane comprise, pour Joseph et Élise. Les deux premiers nomment Lucien comme conjoint. Les dates ci-dessous concernent des personnes retrouvées sous ces noms. L’identité de leurs parents, et donc leur lien avec Liliane, doit être vérifiée pour chacune.
 
-Sources · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L4](https://gw.geneanet.org/jetienne?lang=en&n=crouvoizier&p=liliane+marguerite) · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite) · [CF21](https://www.filae.com/search?ln=Crouvoisier&ffn=Joseph+Jean+Baptiste&fln=Crouvoisier&mfn=Elise&mln=Hubsch&fn=Liliane&pln=Leydinger&pfn=Lucien) · [CF22](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/647) · [CF23](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/666) · [CF24](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/703) · [CF25](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/518) · [CF26](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/658) · [CF27](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/507) · [CF28](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/518) · [CF29](https://es.geneanet.org/registros/view/2187529/15?individu_filter=56362236) · [CF30](https://www.filae.com/search?ln=Crouvoisier&ffn=Jean+Baptiste&mfn=Marie+Felicie&mln=Robert&fn=Hubert&pfn=Anne) · [CF31](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hubert+eugene) · [CF32](https://gw.geneanet.org/hthomas?lang=en&n=beringer&p=anne) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer)
+Sources · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L4](https://gw.geneanet.org/jetienne?lang=en&n=crouvoizier&p=liliane+marguerite) · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite) · [CF21](https://www.filae.com/search?ln=Crouvoisier&ffn=Joseph+Jean+Baptiste&fln=Crouvoisier&mfn=Elise&mln=Hubsch&fn=Liliane&pln=Leydinger&pfn=Lucien) · [CF22](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0647) · [CF23](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0666) · [CF24](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0703) · [CF25](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/518) · [CF26](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/658) · [CF27](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/507) · [CF28](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/518) · [CF29](https://es.geneanet.org/registros/view/2187529/44) · [CF30](https://www.filae.com/search?ln=Crouvoisier&ffn=Jean+Baptiste&mfn=Marie+Felicie&mln=Robert&fn=Hubert&pfn=Anne) · [CF31](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hubert+eugene) · [CF32](https://gw.geneanet.org/hthomas?lang=en&n=beringer&p=anne) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer)
 
 ### Roger Joseph Crouvoisier
 
@@ -236,31 +236,31 @@ Sources · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=lilian
 
 Sa naissance du 5 mars 1931 figure dans la table de Dieuze. Le fichier des décès renvoie au 19 avril 2008 à Cocheren, acte n° 10. En recherchant le décès avec Joseph Jean Baptiste Crouvoisier et Élise Hubsch comme parents, les relevés associatifs retrouvent une Marie Thérèse Elisabeth née en Moselle en 1931. Les noms restent masqués dans l’aperçu. Il faut relire l’acte de Cocheren.
 
-Sources · [CF1](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/581) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CF20](https://www.filae.com/search?ln=Crouvoisier&ffn=Joseph+Jean+Baptiste&fln=Crouvoisier&mfn=Elise&mln=Hubsch&fn=Marie+Therese+Elisabeth)
+Sources · [CF1](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0581) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CF20](https://www.filae.com/search?ln=Crouvoisier&ffn=Joseph+Jean+Baptiste&fln=Crouvoisier&mfn=Elise&mln=Hubsch&fn=Marie+Therese+Elisabeth)
 
 ### François Laurent Crouvoisier
 
 La table de Dieuze porte ces deux prénoms au 17 novembre 1933, date de l’acte. L’index de Mémoire des Hommes donne un François Laurent né à Dieuze en 1933 et mort en 1944 à « Froistroff ». Pour Freistroff, la table de guerre renvoie à Bouzonville. On y retrouve François Crouvoisier au 19 décembre 1944 sous le n° 12/1953. La transcription doit encore confirmer son identité et sa filiation. Aucun document ne le nomme Sylvain.
 
-Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/617) · [CF8](https://geneafrance.net/?n=CROUVOISIER) · [CF6](https://www.archives57.com/ark:/23948/1205339.1898417/dao/0/210) · [CF7](https://www.archives57.com/ark:/23948/1204926.1898054/dao/0/403) · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite)
+Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) · [CF8](https://geneafrance.net/?n=CROUVOISIER) · [CF6](https://www.archives57.com/ark:/23948/1205339.1898417/dao/0/210) · [CF7](https://www.archives57.com/ark:/23948/1204926.1898054/dao/0/403) · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite)
 
 ### Denise Antoinette Crouvoisier
 
 Le fichier des décès situe sa naissance à Dieuze le 21 janvier 1935. La table donne le 22 dans la colonne des actes, un décalage possible entre naissance et déclaration. Décès à Freyming-Merlebach le 4 août 1999, n° 206.
 
-Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/617) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
+Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
 
 ### Bernard René Crouvoisier
 
 Né à Dieuze le 24 février 1936, il meurt le 1er mai 2025 à Forbach, à 89 ans, acte n° 233. Sa notice et la table de Dieuze concordent. L’avis de sa famille ne nomme pas ses parents.
 
-Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/617) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CF5](https://www.libramemoria.com/defunts/crouvoisier-bernard/fc30e675c0824543a980979cb00836fc)
+Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CF5](https://www.libramemoria.com/defunts/crouvoisier-bernard/fc30e675c0824543a980979cb00836fc)
 
 ### Roland Alfred Crouvoisier
 
 La date de juillet 1941 porte une correction manuscrite dans la table de Dieuze. L’Insee donne le 12 juillet 1941 et le décès du 1er janvier 2021 à Thionville, n° 11.
 
-Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/617) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
+Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
 
 ### Jean-Marie Crouvoisier
 
@@ -270,15 +270,51 @@ Sources · [CF3](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/518
 
 ### Paul Pierre et Françoise Marie Crouvoisier
 
-Un arbre de Filae réunit aussi dix enfants autour du couple. Le prénom Sylvain reste introuvable dans les tables consultées à Dieuze, Creutzwald, Freyming et Merlebach. Un index du convoi n° 55 du 21 novembre 1940 range Liliane et Bernadette avec Hubert, Anne, Monique, André et Odette. Hubert Eugène Crouvoisier, frère possible de Joseph, et Anne Beringer pourraient former un autre foyer. Sans les âges ni l’image complète du convoi, on ne peut pas attribuer les deux prénoms à la famille de Joseph. Les trois arbres citent Paul Pierre. Strauss et jetienne donnent Françoise Marie, Karamol inverse les deux prénoms en Marie Françoise. Il faut vérifier cette identité avant de compter une personne de plus. Bernadette Marie-Thérèse, également inscrite à Dieuze en 1939, reste à part.
+Un arbre de Filae réunit aussi dix enfants autour du couple. Le prénom Sylvain reste introuvable dans les tables consultées à Dieuze, Creutzwald, Freyming et Merlebach. Les trois arbres citent Paul Pierre. Strauss et jetienne donnent Françoise Marie, Karamol inverse les deux prénoms en Marie Françoise. Il faut vérifier cette identité avant de compter une personne de plus. Bernadette Marie-Thérèse, également inscrite à Dieuze en 1939, reste à part.
 
-Sources · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L4](https://gw.geneanet.org/jetienne?lang=en&n=crouvoizier&p=liliane+marguerite) · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite) · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/dao/0/617)
+Sources · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L4](https://gw.geneanet.org/jetienne?lang=en&n=crouvoizier&p=liliane+marguerite) · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite) · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617)
 
 ### Sylvain, le frère cadet dont parle Nicolas
 
 D’après Nicolas, Liliane avait un frère cadet prénommé Sylvain, mort enfant. Aucun des neuf noms proposés par les arbres ne reprend ce prénom. Une image mortuaire, un livret de famille ou un faire-part pourrait donner le nom sous lequel chercher.
 
-Sources · L1 · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L4](https://gw.geneanet.org/jetienne?lang=en&n=crouvoizier&p=liliane+marguerite) · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite)
+Sources · L1 · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L4](https://gw.geneanet.org/jetienne?lang=en&n=crouvoizier&p=liliane+marguerite) · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite) · [CF22](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0647) · [CF23](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0666) · [CF24](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0703) · [CF25](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/518) · [CF26](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/658) · [CF27](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/507) · [CF28](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/518)
+
+### Sept Crouvoisier dans le train n° 55
+
+Le 21 novembre 1940, un train arrivé de Lorraine est dirigé vers le Tarn-et-Garonne. Sur la feuille de droite, à la vue 44, le nom Crouvoisier est écrit en toutes lettres une fois. Six lignes de guillemets le reprennent. Le groupe vient de Dieuze. On lit Hubert, 35 ans, sous-officier, Anne, 34 ans, Monique, 10 ans, André, 7 ans, Odette, 9 ans, Liliane, 5 ans, puis Bernadette, 1 an. Aucun lien familial ne figure dans les colonnes. Rien ne permet encore de dire que cette Liliane est celle qui épousera Lucien.
+
+Sources · [CF29](https://es.geneanet.org/registros/view/2187529/44) · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+
+### Les âges d’Hubert et d’Anne
+
+Le jour du convoi, Eugène Hubert Crouvoisier, né à Juvelize le 14 juin 1905, a bien 35 ans. Anne Cécile Beringer, née à Riedseltz le 20 janvier 1906, en a 34. On les retrouve à Haguenau par leurs décès, lui en 1976, elle en 1996. Si Hubert est bien le frère de Joseph et si les cinq enfants sont les siens, les deux foyers seraient cousins. Ni le nom de naissance d’Anne ni le deuxième prénom de Liliane ne figurent sur la liste.
+
+Sources · [CF29](https://es.geneanet.org/registros/view/2187529/44) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) · [CF30](https://www.filae.com/search?ln=Crouvoisier&ffn=Jean+Baptiste&mfn=Marie+Felicie&mln=Robert&fn=Hubert&pfn=Anne) · [CF31](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hubert+eugene) · [CF32](https://gw.geneanet.org/hthomas?lang=en&n=beringer&p=anne) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer) · [CF34](https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03) · [CF35](https://www.acte-deces.fr/acte-de-deces-haguenau-1996)
+
+### À vingt heures à Riedseltz
+
+Le 21 janvier 1906, Aloys Beringer, cultivateur, déclare que sa femme Thérèse Jud a donné naissance la veille à huit heures du soir à Anna Cäcilia. Il signe l’acte n° 5. La marge ne donne aucun mariage. L’acte de naissance d’Aloïs nomme à son tour Pierre Beringer et Madeleine Hübsch. La même commune et le même nom de famille nous ramènent à Élise Hubsch, l’épouse de Joseph. Aucun ancêtre commun aux deux femmes n’est encore établi.
+
+Sources · [CF34](https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03) · [CF36](https://archives67.alsace.eu/ark:/78665/2060173) · [CF37](https://www.zionismisfreedom.com/buckenmeyer-family-genealogy) · [CF38](https://archives67.alsace.eu/ark:/78665/2059918/img:FRAD067_0098NUM40003440_07) · [CH1](https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_0098NUM40004600_13) · [CJ1](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/27)
+
+### L’âge d’Odette
+
+Odette Marie Zusane Crouvoisier est née à Metz le 10 novembre 1931 selon le fichier des décès. Onze jours après son neuvième anniversaire, une Odette de neuf ans figure parmi les Crouvoisier du train n° 55. La première meurt à Dauendorf, dans le Bas-Rhin, le 10 octobre 2010. Son acte de décès, n° 29, permettrait de vérifier les noms de ses parents. Le prénom et l’âge concordent, mais la liste du convoi ne donne ni lieu ni jour de naissance.
+
+Sources · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CF29](https://es.geneanet.org/registros/view/2187529/44)
+
+### Pierre Beringer signe deux fois sur la même page
+
+Sur la page de gauche, Pierre est d’abord témoin de la naissance de Michel Hummel. Dans l’acte suivant, le n° 18, il déclare son propre fils. Aloïs est né le 15 mai 1869 à une heure du matin. Il est seize heures lorsque Pierre, cultivateur de 50 ans, se présente à la mairie. Il signe avec Maurice Lustig, cultivateur de 28 ans, et Joseph Stumpf, instituteur adjoint de 21 ans. Madeleine Hübsch, la mère, a 43 ans.
+
+Sources · [CF38](https://archives67.alsace.eu/ark:/78665/2059918/img:FRAD067_0098NUM40003440_07) · [CF34](https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03) · [CF37](https://www.zionismisfreedom.com/buckenmeyer-family-genealogy)
+
+### La fille du cheminot
+
+Le 7 mars 1873 à Riedseltz, François Jud et Thérèse Grimm donnent à leur fille le prénom de sa mère. Le père travaille au chemin de fer. D’après Eva Heimgärtner, il a posé des voies et tenu un passage à niveau. En 1906, sa fille Thérèse est à son tour la mère d’Anne Beringer. Son mariage du 15 novembre 1893 avec Aloïs Beringer nous apprend que Pierre, le père du marié, est déjà décédé. Après les deux époux, Jakob Kolb et Joseph Stephan, cultivateurs de Riedseltz, signent comme témoins. Le mariage des parents de Thérèse, le 20 août 1857, reste à contrôler.
+
+Sources · [CF39](https://archives67.alsace.eu/ark:/78665/2059923/img:FRAD067_0098NUM40003600_05) · [CF34](https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03) · [CF40](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=anne) · [CF41](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=alois) · [CF42](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=theresia) · [CF43](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=franz+ou+francois) · [CF44](https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_10) · [CF45](https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_11)
 
 ## [De Juvelize à Riedseltz](https://racines.pieper.fr/#juvelize)
 
@@ -766,7 +802,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 279 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 281 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -950,7 +986,7 @@ Sources · [SIE9](https://archives67.alsace.eu/ark:/78665/2091319/img:FRAD067_00
 
 ### Deux instituteurs, un tonnelier et un cultivateur
 
-Le 15 mai 1808, ces quatre hommes sont les témoins de Jean Nicolas Kling et de Dorothée Gossé à Siewiller. Le maire a publié les bans les deux dimanches précédents, les 1ᵉʳ et 8 mai. Jean Nicolas, charpentier à Petersbach, porte les deux prénoms de son père décédé. Sa mère Madeleine est venue donner son consentement. Dorothée a 25 ans. Elle est la fille de Jean Gossé et d’Élisabeth, tous deux domiciliés à Siewiller. Il faut encore déchiffrer les noms de naissance des deux mères.
+Le 15 mai 1808, ces quatre hommes sont les témoins de Jean Nicolas Kling et de Dorothée Gossé à Siewiller. Le maire a publié les bans les deux dimanches précédents, les 1ᵉʳ et 8 mai. Jean Nicolas, charpentier à Petersbach, porte les deux prénoms de son père décédé. La mère du marié, Madeleine, est dite présente. Une autre pièce de Petersbach soulève un doute sur cette mention. Dorothée a 25 ans. Elle est la fille de Jean Gossé et d’Élisabeth, tous deux domiciliés à Siewiller. Le nom de la mère de Dorothée pourrait se lire Brücker.
 
 Sources · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) · [SIE12](https://archives67.alsace.eu/ark:/78665/2091280/img:FRAD067_0098NUM46700070_4) · [SIE17](https://archives67.alsace.eu/ark:/78665/2091273) · [SIE18](https://archives67.alsace.eu/ark:/78665/2091274)
 
@@ -965,6 +1001,30 @@ Sources · [SIE13](https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0
 Nicolas Kling meurt à Siewiller le 31 mars 1819. Ses deux déclarants sont cordonniers. Ils donnent à ce charpentier de quarante ans une commune de naissance, Petersbach, celle où il vivait à son mariage. Le nom écrit à l’emplacement du père est rayé. Dix-huit ans plus tard, quand Catherine se marie, le maire reprend exactement la date du décès et qualifie Nicolas de journalier. Le métier de charpentier figure dans quatre pièces de son vivant ou du jour de sa mort.
 
 Sources · [SIE10](https://archives67.alsace.eu/ark:/78665/2091588/img:FRAD067_0098NUM46701340_3) · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) · [SIE13](https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_3) · [SIE8](https://archives67.alsace.eu/ark:/78665/2091320/img:FRAD067_0098NUM46701260_6) · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) · [SIE19](https://geo.api.gouv.fr/communes/67370?fields=nom,code,centre)
+
+### Le charpentier et ses deux frères
+
+Le 30 messidor de l’an VI, soit le 18 juillet 1798, Johannes Kling meurt chez lui à Petersbach, entre une et deux heures de l’après-midi. Il a environ 55 ans. L’acte rédigé en allemand précise son métier, Zimmermann, charpentier. Deux frères viennent déclarer le décès, Nicolas et Philippe. Dans la table, la date distingue cette ligne des autres Kling. Dix ans plus tard, le maire de Siewiller inscrit cette même date dans le mariage d’un autre charpentier, Jean Nicolas, pour le décès de son père. Le maire appelle ce dernier Jean Nicolas, la commune de Petersbach l’appelle Johannes.
+
+Sources · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) · [PET1](https://archives67.alsace.eu/ark:/78665/2046865/img:FRAD067_0098NUM37000090_3) · [PET2](https://archives67.alsace.eu/ark:/78665/2047146/img:FRAD067_0098NUM37000430_3) · [PET8](https://www.archives43.fr/image/2142407/91019?crop=centre&download=1&force-inline=&format=pdf&realHeight=1240&realWidth=1754&region=full&size=%21800%2C800#page=6)
+
+### Le meunier de Petersbach
+
+La table des décès donne à Johannes un père prénommé Nicolas et une mère dont le nom se lit Uhlin. Dans la généalogie de Marlyse Kauffmann, le meunier Nicolas Kling, mort en 1775, a notamment trois fils, Philippe en 1738, Nicolas en 1741 et Jean en 1744. Les trois prénoms se retrouvent dans le décès de 1798. Philippe aurait été caporal d’artillerie avant de prendre sa retraite. L’arbre donne Anne Élisabeth Uhli pour mère de Philippe et de Nicolas et laisse en blanc le nom de celle de Jean. On conserve ici le seul nom de famille lu dans la table.
+
+Sources · [PET1](https://archives67.alsace.eu/ark:/78665/2046865/img:FRAD067_0098NUM37000090_3) · [PET2](https://archives67.alsace.eu/ark:/78665/2047146/img:FRAD067_0098NUM37000430_3) · [PET9](https://gw.geneanet.org/mek?lang=en&n=kling&oc=1&p=jean) · [PET10](https://gw.geneanet.org/mek?lang=en&n=kling&p=nicolas) · [PET11](https://gw.geneanet.org/mek?lang=en&n=kling&oc=2&p=nicolas) · [PET12](https://gw.geneanet.org/mek?lang=en&n=kling&p=philippe) · [PET13](https://gw.geneanet.org/mek?lang=en&n=uhli&p=anne+elisabeth)
+
+### Madeleine était-elle encore en vie en 1808 ?
+
+Le 26 septembre 1804, Marie Anne Catherine Kling, née à Petersbach, épouse Jean Nicolas Hartmann, de Struth. La filiation de la mariée se lit à cheval sur deux vues. La première nomme feu Johannes Kling. La seconde précise son métier de charpentier et nomme la défunte Madeleine Beitz. Or, en 1808, une Madeleine dont le nom semble aussi se lire Beitz est donnée présente et consentante au mariage de Jean Nicolas Kling. Il reste à départager un homonyme et une erreur de rédaction. Le baptême de Jean Nicolas n’a pas été retrouvé dans la série protestante consultée. Pour les catholiques, l’inventaire renvoie à La Petite-Pierre, Tieffenbach et Weyer.
+
+Sources · [PET3](https://archives67.alsace.eu/ark:/78665/2047025/img:FRAD067_0098NUM37000720_1) · [PET4](https://archives67.alsace.eu/ark:/78665/2047025/img:FRAD067_0098NUM37000720_2) · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) · [PET5](https://archives67.alsace.eu/ark:/78665/2046856/img:FRAD067_0098NUM37000020_070) · [PET6](https://archives67.alsace.eu/ark:/78665/2046856/img:FRAD067_0098NUM37000020_085) · [PET7](https://archives67.alsace.eu/ark:/78665/2046854) · [PET15](https://gw.geneanet.org/mek?lang=en&n=kling&p=marie+anne+catherine) · [PET18](https://genealogie.ott.fr/ged4web/ff_20f.htm)
+
+### Le mariage à rechercher à Neuwiller
+
+Deux relevés situent à Neuwiller-lès-Saverne le mariage de Jean Kling et Marie Madeleine Beitz le 30 août 1774. Marlyse Kauffmann dit la mariée née le 6 novembre 1743 de Martin Beitz, agriculteur, et de Sophie Bronner. La naissance d’une fille à Petersbach en 1780 est compatible avec cette union. Pour remonter d’une génération du côté de Jean Nicolas, il faudra encore vérifier le décès de Madeleine et retrouver la naissance de son fils présumé.
+
+Sources · [PET9](https://gw.geneanet.org/mek?lang=en&n=kling&oc=1&p=jean) · [PET14](https://gw.geneanet.org/mek?lang=en&n=beitz&oc=1&p=marie+madeleine) · [PET15](https://gw.geneanet.org/mek?lang=en&n=kling&p=marie+anne+catherine) · [PET16](https://gw.geneanet.org/mek?lang=en&n=beitz&p=martin) · [PET17](https://gw.geneanet.org/mek?lang=en&n=bronner&p=sophie) · [PET18](https://genealogie.ott.fr/ged4web/ff_20f.htm) · [PET3](https://archives67.alsace.eu/ark:/78665/2047025/img:FRAD067_0098NUM37000720_1) · [PET4](https://archives67.alsace.eu/ark:/78665/2047025/img:FRAD067_0098NUM37000720_2) · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06)
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 

@@ -56,6 +56,15 @@ assert(!kinship.get(930024).has(930023));
 assert(!kinship.get(920001).has(11));
 assert.equal(kinship.get(930001).get(3).possible,true);
 assert(disputed.has(930003));
+assert.equal(relatives[960019].born,'27 septembre 1851');
+assert(!disputed.has(960019));
+assert.deepEqual([...routeToKin(960047)].map(x=>x.id),[960040,960041,960043,960046,960047]);
+assert.equal(dossiers.liliane.sections[passagesDirects.convoi[1]][0],'Sept Crouvoisier dans le train n° 55');
+assert(dossiers.originesbreyer.sections[passagesDirects.messidor[1]][1].includes('18 juillet 1798'));
+assert(!disputed.has(960043) && !disputed.has(960044));
+for(const n of [960040,960041,960042,960043,960044,960049,960050,960051,960052,960053,960054,960055]){
+ assert(familyTrail.get(n).localDoubt);
+}
 assert(relativeMatches(['pister','conseiller']).some(p=>p.id===930022));
 assert(relativeMatches(['alain','pister'],true).some(p=>p.id===930004));
 assert(dossiers.fratries.sections[passagesDirects.alain[1]][0].includes('Alain'));

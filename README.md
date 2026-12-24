@@ -6,7 +6,7 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 [De Falck à Beauraing](https://racines.pieper.fr/#beauraing) · [Deux frères et deux sœurs](https://racines.pieper.fr/#winenne) · [Les six générations de la branche Bartiaux](https://racines.pieper.fr/#bartiaux)
 
-[La branche Pfeiffer et Kling](https://racines.pieper.fr/#arbrekling) · [Le mariage de 1808](https://racines.pieper.fr/#gosse) · [Le charpentier de Petersbach](https://racines.pieper.fr/#petersbach)
+[La branche Pfeiffer et Kling](https://racines.pieper.fr/#arbrekling) · [Le mariage de 1808](https://racines.pieper.fr/#gosse) · [Les frères Kling à Petersbach](https://racines.pieper.fr/#messidor) · [Les deux actes qui citent Madeleine](https://racines.pieper.fr/#beitz)
 
 [Les deux René Leydinger](https://racines.pieper.fr/#rene) · [La famille de Guenviller](https://racines.pieper.fr/#guenviller) · [Louis et Émilie](https://racines.pieper.fr/#brambauer)
 
@@ -53,7 +53,7 @@ Les [vingt-trois dossiers](archives/Familles.md) regroupent les photographies, l
 
 - [Yvette et Micheline](https://racines.pieper.fr/#yvette) · [Les Breyer de Merlebach](https://racines.pieper.fr/#breyer) · [La fratrie de Willy](https://racines.pieper.fr/#pieper)
 - [La fratrie de Chantal](https://racines.pieper.fr/#chantal) · [Émile Pierre et Rose](https://racines.pieper.fr/#walter) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien)
-- [Autour de Liliane](https://racines.pieper.fr/#liliane) · [Juvelize et Riedseltz](https://racines.pieper.fr/#juvelize) · [Les enfants Crouvoisier–Robert](https://racines.pieper.fr/#crouvoisier)
+- [Autour de Liliane](https://racines.pieper.fr/#liliane) · [Le train n° 55](https://racines.pieper.fr/#convoi) · [Les Beringer](https://racines.pieper.fr/#beringer) · [Juvelize et Riedseltz](https://racines.pieper.fr/#juvelize) · [Les enfants Crouvoisier–Robert](https://racines.pieper.fr/#crouvoisier)
 - [Les Hübsch](https://racines.pieper.fr/#hubsch) · [Les Klein et Stübel](https://racines.pieper.fr/#altenstadt)
 - [Les Pieper, de l’atelier à la vigne](https://racines.pieper.fr/#atelier) · [Les quatorze enfants Muller](https://racines.pieper.fr/#muller)
 
@@ -61,7 +61,7 @@ Les [vingt-trois dossiers](archives/Familles.md) regroupent les photographies, l
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 279 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 56 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 281 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 56 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -80,8 +80,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 1192 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1198 personnes, dont 871 fiches dans l’ascendance et 327 proches, réparties sur 544 familles
+- [Index des 1222 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1222 personnes, dont 873 fiches dans l’ascendance et 349 proches, réparties sur 550 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
