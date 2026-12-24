@@ -2,13 +2,13 @@
 // then the real family roots, where depth follows birth years. Other pages get a lamp-lit banner.
 const memories=[
  {at:1986,src:'W07-01',title:'Le magasin de Willy',text:'Willy et sa sœur Maria devant la vitrine. Après lui, sa fille Marie-Jeanne dirige la maison de couvreurs. La Société Pieper Associés ferme en 2012.',link:'data-dossier="atelier" data-section="6"'},
- {at:1957,src:'metier-13',title:'Vingt-six heures sous terre',text:'En avril 1962, Lucien Leydinger et René Pfeiffer remontent vivants du puits Reumaux.',link:'data-act="story"'},
- {at:1923,src:'W07-05',title:'Le mariage de 1927',text:'Auguste Pieper et Madeleine réunissent la famille.'},
- {at:1874,src:'3-0',title:'Auguste, le plombier',text:'Né à Sarrelouis en 1866, il s’installe à Merlebach en 1903.',link:'data-id="8"'},
+ {at:1962,src:'metier-13',title:'Vingt-six heures sous terre',text:'En avril 1962, Lucien Leydinger et René Pfeiffer remontent vivants du puits Reumaux.',link:'data-act="story"'},
+ {at:1927,src:'W07-05',title:'Le mariage de 1927',text:'Auguste Pieper et Madeleine réunissent la famille.'},
+ {at:1866,src:'3-0',title:'Auguste, le plombier',text:'Né à Sarrelouis en 1866, il s’installe à Merlebach en 1903.',link:'data-id="8"'},
  {at:1822,src:'metier-3',title:'Les cloutiers Muller',text:'Pierre, François, puis un autre Pierre, qui finira mineur.',link:'data-dossier="muller"'},
- {at:1772,src:'metier-7',title:'Jean Dor, tisserand de lin',text:'Il naît à Freistroff en 1787.',link:'data-id="76"'},
- {at:1690,src:'lorraine',title:'Mathias Becker',text:'Marchand, il est maire de Saint-Avold en 1687.',link:'data-id="1174"'},
- {at:1622,src:'metier-17',title:'Didier Bonhomme, verrier',text:'Né à Creutzwald en 1620 selon des arbres encore à vérifier.',link:'data-dossier="bonhomme"'}
+ {at:1787,src:'metier-7',title:'Jean Dor, tisserand de lin',text:'Il naît à Freistroff en 1787.',link:'data-id="76"'},
+ {at:1687,src:'lorraine',title:'Mathias Becker',text:'Marchand, il est maire de Saint-Avold en 1687.',link:'data-id="1174"'},
+ {at:1620,src:'metier-17',title:'Didier Bonhomme, verrier',text:'Né à Creutzwald en 1620 selon des arbres encore à vérifier.',link:'data-dossier="bonhomme"'}
 ];
 const GROUND='#0a1724',calm=matchMedia('(prefers-reduced-motion:reduce)');
 // Older centuries are compressed: fewer people, fewer certainties.
@@ -25,6 +25,19 @@ float fbm(vec2 p){return noise(p)*.55+noise(p*2.1+7.)*.3+noise(p*4.3+13.)*.15;}
 // One engraved line per unit of s, thinner as the light grows.
 float engrave(float s,float light){float w=max(fwidth(s)*1.1,.02),t=abs(fract(s)-.5)*2.;return mix(1.-smoothstep(light-w,light+w,t),light,smoothstep(.45,1.1,w));}
 `;
+// Roots slide aside like a curtain in front of an open picture.
+const curtain=`
+uniform vec4 uGap[${memories.length}];uniform float uOpen[${memories.length}],uFace;
+vec3 part(vec3 p){
+ float k=(cameraPosition.z-p.z)/(cameraPosition.z-uFace),front=smoothstep(uFace-16.,uFace-2.,p.z);
+ vec2 q=cameraPosition.xy+(p.xy-cameraPosition.xy)/k;
+ for(int i=0;i<${memories.length};i++){
+  vec2 d=q-uGap[i].xy;float side=uGap[i].z,reach=side*2.2,a=abs(d.x),low=1.-smoothstep(uGap[i].w,uGap[i].w+38.,abs(d.y));
+  if(uOpen[i]>0.&&a<reach)p.x+=clamp(d.x/5.,-1.,1.)*side*(1.-a/reach)*uOpen[i]*front*low*k;
+ }
+ return p;
+}
+`;
 let sky3=null;
 function mountSky(){
  const T=window.THREE,view=$('#sky .view'),hud=$('#hud');
@@ -35,9 +48,10 @@ function mountSky(){
  let ratio=Math.min(devicePixelRatio||1,1.75);r.setPixelRatio(ratio);
  const canvas=r.domElement;canvas.setAttribute('aria-hidden','true');view.prepend(canvas);
  const cam=new T.PerspectiveCamera(38,1,1,2000),time={value:0},lamp={value:new T.Vector3(0,60,60)},mouse={value:new T.Vector2()};
+ const gaps={uGap:{value:memories.map(()=>new T.Vector4())},uOpen:{value:memories.map(()=>0)},uFace:{value:34}},bead={value:1};
  const loader=new T.TextureLoader(),texture=(src,done)=>{const t=loader.load(src,()=>{done?.(t);wake()});t.colorSpace=T.NoColorSpace;t.anisotropy=4;t.generateMipmaps=true;return t};
  const shader=(o,u={})=>new T.ShaderMaterial({...o,uniforms:{uTime:time,uLamp:lamp,...u},fragmentShader:glsl+o.fragmentShader,vertexShader:'uniform float uTime;\n'+o.vertexShader});
- let page=0,paused=false,running=false,last=0,w=1,h=1,half=90,wide=140,y=64,aim=64,slow=0,frames=0,home=null,banner=null,pointer=null;
+ let page=0,paused=false,running=false,last=0,w=1,h=1,full=1,half=90,wide=140,y=64,aim=64,slow=0,frames=0,home=null,banner=null,pointer=null;
 
  /* Banner of the inner pages */
  function buildBanner(){
@@ -68,7 +82,7 @@ function mountSky(){
 
  /* Tree page */
  function buildHome(){
-  const scene=new T.Scene(),bank={pos:[],nor:[],uv:[],tint:[],idx:[]},V=T.Vector3,tmp=new T.Color();
+  const scene=new T.Scene(),bank={pos:[],mid:[],nor:[],uv:[],tint:[],idx:[]},V=T.Vector3,tmp=new T.Color();
   let seed=7;const rnd=()=>((seed=seed*16807%2147483647)/2147483647),spread=()=>rnd()*2-1;
   // Merged tubes: one draw call for the whole tree and its roots.
   function tube(pts,rad,sides,hex,dim=0){
@@ -77,13 +91,13 @@ function mountSky(){
     const t=(pts[i+1]||p).clone().sub(pts[i-1]||p).normalize(),n=t.clone().cross(ref).normalize(),b=t.clone().cross(n);
     if(i)run+=p.distanceTo(pts[i-1]);
     for(let k=0;k<=sides;k++){const a=k/sides*Math.PI*2,q=n.clone().multiplyScalar(Math.cos(a)).addScaledVector(b,Math.sin(a));
-     bank.pos.push(p.x+q.x*rad[i],p.y+q.y*rad[i],p.z+q.z*rad[i]);bank.nor.push(q.x,q.y,q.z);bank.uv.push(run,k/sides,lines);bank.tint.push(tmp.r,tmp.g,tmp.b,dim)}
+     bank.pos.push(p.x+q.x*rad[i],p.y+q.y*rad[i],p.z+q.z*rad[i]);bank.mid.push(p.x,p.y,p.z);bank.nor.push(q.x,q.y,q.z);bank.uv.push(run,k/sides,lines);bank.tint.push(tmp.r,tmp.g,tmp.b,dim)}
     if(i)for(let k=0;k<sides;k++){const A=base+(i-1)*(sides+1)+k,B=A+sides+1;bank.idx.push(A,B,A+1,B,B+1,A+1)}
    });
   }
-  const mesh=()=>{const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(bank.pos,3));g.setAttribute('normal',new T.Float32BufferAttribute(bank.nor,3));g.setAttribute('grain',new T.Float32BufferAttribute(bank.uv,3));g.setAttribute('tint',new T.Float32BufferAttribute(bank.tint,4));g.setIndex(bank.idx);for(const k in bank)bank[k]=[];return g};
-  const bark=shader({vertexShader:`attribute vec4 tint;attribute vec3 grain;varying vec3 vN,vP,vUv;varying vec4 vT;
-    void main(){vec4 p=modelMatrix*vec4(position,1.);vP=p.xyz;vN=normalize(mat3(modelMatrix)*normal);vUv=grain;vT=tint;gl_Position=projectionMatrix*viewMatrix*p;}`,
+  const mesh=()=>{const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(bank.pos,3));g.setAttribute('mid',new T.Float32BufferAttribute(bank.mid,3));g.setAttribute('normal',new T.Float32BufferAttribute(bank.nor,3));g.setAttribute('grain',new T.Float32BufferAttribute(bank.uv,3));g.setAttribute('tint',new T.Float32BufferAttribute(bank.tint,4));g.setIndex(bank.idx);for(const k in bank)bank[k]=[];return g};
+  const bark=shader({vertexShader:curtain+`attribute vec4 tint;attribute vec3 grain,mid;varying vec3 vN,vP,vUv;varying vec4 vT;
+    void main(){vec4 p=modelMatrix*vec4(position,1.);vec3 m=(modelMatrix*vec4(mid,1.)).xyz;p.xyz+=part(m)-m;vP=p.xyz;vN=normalize(mat3(modelMatrix)*normal);vUv=grain;vT=tint;gl_Position=projectionMatrix*viewMatrix*p;}`,
    fragmentShader:`varying vec3 vN,vP,vUv;varying vec4 vT;
     void main(){
      vec3 n=normalize(vN),toLamp=uLamp-vP;float d=length(toLamp),under=smoothstep(4.,-14.,vP.y);
@@ -101,7 +115,7 @@ function mountSky(){
      vec3 base=mix(vT.rgb*.62,mix(vT.rgb,GOLD,.35),light);
      vec3 c=mix(INK,base,ink*(1.-vT.a*.45))+GOLD*pulse*.55;
      float fade=smoothstep(-190.,-40.,vP.z);c=mix(INK*1.3,c,.35+.65*fade);
-     gl_FragColor=vec4(c,1.);}`});
+     gl_FragColor=vec4(c,1.);}`},gaps);
 
   /* Oak above ground: one trunk, four equal limbs, one for each child */
   const tips=[],limbs=[[],[],[],[]];
@@ -162,7 +176,9 @@ function mountSky(){
   const glow=new T.CanvasTexture(sprite),beads=new T.BufferGeometry();
   beads.setAttribute('position',new T.Float32BufferAttribute(dots.flatMap(d=>d.pos.toArray()),3));
   beads.setAttribute('color',new T.Float32BufferAttribute(dots.flatMap(d=>{tmp.set('#ffdf9c').lerp(new T.Color(d.tone),.35);return [tmp.r,tmp.g,tmp.b].map(v=>v*(d.doubt?.5:1))}),3));
-  roots.add(new T.Points(beads,new T.PointsMaterial({size:9,map:glow,vertexColors:true,transparent:true,depthWrite:false,blending:T.AdditiveBlending})));scene.add(roots);
+  roots.add(new T.Points(beads,shader({transparent:true,depthWrite:false,blending:T.AdditiveBlending,vertexShader:curtain+`attribute vec3 color;uniform float uBead;varying vec3 vC;
+    void main(){vC=color;vec4 p=modelMatrix*vec4(position,1.);p.xyz=part(p.xyz);vec4 m=viewMatrix*p;gl_PointSize=uBead/-m.z;gl_Position=projectionMatrix*m;}`,
+   fragmentShader:`uniform sampler2D uMap;varying vec3 vC;void main(){vec4 t=texture2D(uMap,gl_PointCoord);gl_FragColor=vec4(vC*t.rgb,t.a);}`},{...gaps,uMap:{value:glow},uBead:bead})));scene.add(roots);
 
   /* Engraving at the surface, with a hand-drawn depth map */
   const dm=document.createElement('canvas');dm.width=836;dm.height=470;const dx=dm.getContext('2d');dx.scale(.5,.5);
@@ -237,20 +253,20 @@ function mountSky(){
   /* Pictures buried at their own date */
   const frames=memories.map((m,i)=>{
    const u={uMap:{value:texture(lite[m.src]||images[m.src],t=>{const a=t.image.width/t.image.height;u.uCrop.value.set(Math.min(1,1.25/a),Math.min(1,a/1.25))})},uCrop:{value:new T.Vector2(1,1)},uOn:{value:0},uDuo:{value:m.src==='lorraine'?1:0}};
-   const f=new T.Mesh(new T.PlaneGeometry(1.25,1,1,1),shader({transparent:true,vertexShader:'varying vec2 vUv;varying vec3 vP;void main(){vUv=uv;vec4 p=modelMatrix*vec4(position,1.);vP=p.xyz;gl_Position=projectionMatrix*viewMatrix*p;}',fragmentShader:`
-    uniform sampler2D uMap;uniform vec2 uCrop;uniform float uOn,uDuo;varying vec2 vUv;varying vec3 vP;
-    void main(){vec2 e=min(vUv,1.-vUv)*vec2(1.25,1.);float edge=min(e.x,e.y);
-     vec2 uv=(vUv-.5)*uCrop+vec2(.5,1.-uCrop.y*.5-(1.-uCrop.y)*.28);vec3 c=texture2D(uMap,uv).rgb;float lum=dot(c,vec3(.3,.59,.11));
-     c=mix(c,mix(INK,mix(BLUE,GOLD,vUv.y),lum)*(.5+lum),uDuo);
+   const f=new T.Mesh(new T.PlaneGeometry(1.65,1.4),shader({transparent:true,depthTest:false,depthWrite:false,vertexShader:'varying vec2 vQ;varying vec3 vP;void main(){vQ=position.xy;vec4 p=modelMatrix*vec4(position,1.);vP=p.xyz;gl_Position=projectionMatrix*viewMatrix*p;}',fragmentShader:`
+    uniform sampler2D uMap;uniform vec2 uCrop;uniform float uOn,uDuo;varying vec2 vQ;varying vec3 vP;
+    void main(){vec2 at=vQ/vec2(1.25,1.)+.5,e=min(at,1.-at)*vec2(1.25,1.);float edge=min(e.x,e.y);
+     if(edge<.006+.008*noise(at*34.)){float far=length(max(-e,0.));gl_FragColor=vec4(INK*.5,uOn*.72*pow(1.-smoothstep(0.,.2,far),1.6));return;}
+     vec2 uv=(at-.5)*uCrop+vec2(.5,1.-uCrop.y*.5-(1.-uCrop.y)*.28);vec3 c=texture2D(uMap,uv).rgb;float lum=dot(c,vec3(.3,.59,.11));
+     c=mix(c,mix(INK,mix(BLUE,GOLD,at.y),lum)*(.5+lum),uDuo);
      float d=length(uLamp.xy-vP.xy);c*=.5+.62/(1.+d*d*.0005);
      c=mix(c,INK*.7,step(edge,.03));c=mix(c,GOLD,step(.018,edge)*step(edge,.026));
-     float tear=.012+.016*noise(vUv*34.);if(edge<tear*.5)discard;
      gl_FragColor=vec4(c,uOn);}`},u));
-   scene.add(f);return {m,f,u,side:i%2?-1:1,y:depthAt(m.at)};
+   f.renderOrder=2;scene.add(f);return {m,f,u,side:i%2?-1:1,y:depthAt(m.at),on:0};
   });
   const motes=new Float32Array(420*3);for(let i=0;i<420;i++)motes.set([spread()*190,spread()*130,spread()*110+20],i*3);
   const dust=new T.BufferGeometry();dust.setAttribute('position',new T.BufferAttribute(motes,3));
-  const air=new T.Points(dust,new T.PointsMaterial({size:1.5,map:glow,color:'#ffd98a',transparent:true,opacity:.55,depthWrite:false,blending:T.AdditiveBlending}));air.frustumCulled=false;scene.add(air);
+  const air=new T.Points(dust,new T.PointsMaterial({size:1.5,map:glow,color:'#ffd98a',transparent:true,opacity:.55,depthWrite:false,blending:T.AdditiveBlending}));air.frustumCulled=false;air.renderOrder=3;scene.add(air);
   return {scene,oak,leaves,hearts,roots,art,earth,spring,frames,dots,air,loaded:false};
  }
  const mass={};function countOf(id){return mass[id]??=1+[P[id].father,P[id].mother].filter(Boolean).reduce((s,n)=>s+countOf(n),0)}
@@ -267,8 +283,8 @@ function mountSky(){
  function dive(year){scrollTo({top:topOf()+Math.max(0,Math.min(1,(depthAt(year)-START)/(END()-START)))*span(),behavior:'smooth'})}
 
  function resize(){
-  const box=view.getBoundingClientRect();w=Math.round(box.width);h=Math.round(box.height);if(!w||!h)return;
-  r.setPixelRatio(ratio);r.setSize(w,h,false);cam.aspect=w/h;const portrait=w/h<.8;cam.userData.z=portrait?310:260;
+  const box=view.getBoundingClientRect();w=Math.round(box.width);h=Math.round(box.height);if(!w||!h)return;full=Math.max(h,canvas.clientHeight);
+  r.setPixelRatio(ratio);r.setSize(w,full,false);cam.aspect=w/h;full>h?cam.setViewOffset(w,h,0,0,w,full):cam.clearViewOffset();bead.value=4.5*ratio*h;const portrait=w/h<.8;cam.userData.z=portrait?310:260;
   cam.updateProjectionMatrix();half=Math.tan(19*Math.PI/180)*cam.userData.z;wide=half*w/h;banner?.resize();
   if(home){
    const far=(cam.userData.z+120)*Math.tan(19*Math.PI/180),H=Math.max(far*2+34,far*2*w/h/1.777+22);
@@ -278,13 +294,29 @@ function mountSky(){
    const k=Math.min(1,wide/118);home.roots.scale.set(k,1,k);
    const crown=portrait?Math.min(.72,wide/70):1;for(const o of [home.oak,home.leaves]){o.scale.setScalar(crown);o.updateMatrixWorld()}
    const sw=Math.max(wide*2.9,half*2.5*1.5);home.spring.scale.set(sw,sw/1.5,1);home.spring.position.set(0,END()+sw/1.5*.5-half*1.32,-46);
-   const s=portrait?Math.min(wide*1.12,60):Math.min(64,wide*.6);
-   home.frames.forEach(o=>{o.f.scale.setScalar(s);o.f.position.set(portrait?o.side*wide*.12:o.side*wide*.56,o.y,portrait?46:34);o.f.rotation.set(0,portrait?0:-o.side*.2,o.side*-.025);o.size=s});
+   // Phones: the picture fills the width left of the century scale. At its date it rests above the middle.
+   const face=portrait?46:34,px=h/2/((cam.userData.z-face)*Math.tan(19*Math.PI/180)),s=!portrait?Math.min(64,wide*.6):w<620?Math.min(68,(w-88)/1.25/px):Math.min(wide*1.12,60);
+   gaps.uFace.value=face;home.lift=portrait?half*.16:0;
+   home.frames.forEach((o,i)=>{o.y=depthAt(o.m.at)+home.lift;o.f.scale.setScalar(s);o.f.position.set(!portrait?Math.min(o.side*wide*.56,(w/2-72)/px-s*.625):w<620?(16-w/2)/px+s*.625:o.side*wide*.12,o.y,face);o.f.rotation.set(0,portrait?0:-o.side*.2,o.side*-.025);o.size=s});
   }
   wake();
  }
- const at=new T.Vector3(),flat=v=>{v.project(cam);return [(1+v.x)*w/2,(1-v.y)*h/2]};
- function overlay(){
+ const at=new T.Vector3(),flat=v=>{v.project(cam);return [(1+v.x)*w/2,(1-v.y)*full/2]},ramp=(a,b,v)=>{const t=Math.max(0,Math.min(1,(v-a)/(b-a)));return t*t*(3-2*t)};
+ // Same curtain as in the shader, for the names tied to the roots.
+ function part(p){
+  const z=cam.position.z,face=gaps.uFace.value,k=(z-p.z)/(z-face),front=ramp(face-16,face-2,p.z),x=cam.position.x+(p.x-cam.position.x)/k,Y=cam.position.y+(p.y-cam.position.y)/k;
+  if(front)gaps.uGap.value.forEach((g,i)=>{const on=gaps.uOpen.value[i],d=x-g.x,reach=g.z*2.2;if(on&&Math.abs(d)<reach)p.x+=Math.max(-1,Math.min(1,d/5))*g.z*(1-Math.abs(d)/reach)*on*front*(1-ramp(g.w,g.w+38,Math.abs(Y-g.y)))*k});return p}
+ // Tall screens show one picture at a time.
+ function settle(){
+  const tall=w/h<.8,down=Math.min(1,Math.max(0,(20-y)/40)),offs=home.frames.map(o=>Math.abs(o.y-y-home.lift));
+  home.frames.forEach((o,i)=>{
+   const off=offs[i],room=(tall?Math.min(half*.62-off,Math.min(...offs.filter((_,j)=>j!==i))-off):half*1.25-off)/half;
+   o.on=o.u.uOn.value=Math.max(0,Math.min(1,room/(tall?.14:.4)))*down;o.f.visible=o.on>0;
+   gaps.uOpen.value[i]=ramp(0,tall?.26:.5,room)*down;gaps.uGap.value[i].set(o.f.position.x,o.f.position.y,o.size*.625+3,o.size*.5+2)});
+ }
+ // Captions and names move with every frame. Choosing which names fit takes every other frame.
+ let tied=[];const spot=d=>{at.copy(d.pos).applyMatrix4(home.roots.matrixWorld);const z=at.z;return {d,z,p:flat(part(at))}};
+ function overlay(choose){
   const tall=w/h<.8,taken=[],end=Math.min(1,Math.max(0,1-(y-END())/(half*.55))),down=Math.min(1,Math.max(0,(20-y)/40));hud.style.setProperty('--down',down);hud.classList.toggle('deep',down>.5);
   const nowYear=Math.round(Math.min(1992,Math.max(1410,yearAt(y))));when.firstChild.textContent=nowYear;when.lastChild.textContent='il y a '+(new Date().getFullYear()-nowYear)+' ans';needle.style.top=Math.min(100,Math.max(0,(y-START)/(deepest-START)*100))+'%';
   when.style.opacity=scale.style.opacity=down*(1-end);scale.style.visibility=down>.05&&end<.95?'visible':'hidden';finale.style.opacity=end;finale.style.visibility=end>.05?'visible':'hidden';
@@ -297,25 +329,26 @@ function mountSky(){
    if(tall){const clash=spots[1].x+spots[1].w+8-spots[2].x,low=$('#launch').getBoundingClientRect().bottom-view.getBoundingClientRect().top+10;
     if(clash>0){spots[1].x-=clash/2;spots[2].x+=clash/2}spots.slice(0,4).forEach((o,i)=>o.y=Math.max(o.y,low+(i%3?0:48)))}
    spots.forEach((o,i)=>plates[i].style.transform=`translate(${Math.max(8,Math.min(w-o.w-8,o.x))}px,${o.y}px)`)}
-  // On tall screens the pictures settle above the middle, clear of the year and the buttons.
-  const offs=home.frames.map(o=>Math.abs(o.y-y-(tall?half*.16:0))),floor=tall?Math.min(when.offsetTop,$('#ride').offsetTop)-6:h;
+  const floor=tall?Math.min(when.offsetTop,$('#ride').offsetTop)-6:h;
   home.frames.forEach((o,i)=>{
-   // Tall screens show one picture at a time.
-   const off=offs[i],room=tall?Math.min(half*.62-off,Math.min(...offs.filter((_,j)=>j!==i))-off):half*1.25-off,on=Math.max(0,Math.min(1,room/(half*(tall?.14:.4))))*down,el=caps[i];o.f.visible=on>0;o.u.uOn.value=on;
+   const on=o.on,el=caps[i];
    el.style.opacity=on;el.style.visibility=on>.05?'visible':'hidden';el.tabIndex=on>.5?0:-1;if(!on)return;
    const a=flat(at.set(-.625,-.5,0).applyMatrix4(o.f.matrixWorld)),b=flat(at.set(.625,.5,0).applyMatrix4(o.f.matrixWorld)),edge=w<620?66:14,W=Math.min(w-edge-14,Math.max(230,b[0]-a[0])),x=Math.max(14,Math.min(w-W-edge,a[0]));
-   el.style.width=W+'px';el.style.transform=`translate(${x}px,${a[1]+8}px)`;
+   if(o.W!==W){o.W=W;el.style.width=W+'px';o.H=el.offsetHeight}el.style.transform=`translate(${x}px,${a[1]+8}px)`;
    // A caption waits until it has cleared the year and the buttons.
-   if(tall){const clear=Math.max(0,Math.min(1,1+(floor-a[1]-8-el.offsetHeight)/24))*on;el.style.opacity=clear;el.style.visibility=clear>.05?'visible':'hidden'}taken.push([a[0]-6,b[1]-6,b[0]+6,a[1]+el.offsetHeight+14]);
+   if(tall){const clear=Math.max(0,Math.min(1,1+(floor-a[1]-8-o.H)/24))*on;el.style.opacity=clear;el.style.visibility=clear>.05?'visible':'hidden'}taken.push([a[0]-6,b[1]-6,b[0]+6,a[1]+o.H+14]);
   });
+  if(!choose){for(const o of tied){const s=spot(o.d).p;o.el.style.transform=`translate(${s[0]+9}px,${s[1]-13}px)`}return}
+  tied=[];
+  if(w<620)for(const b of scale.children){const Y=scale.offsetTop+b.offsetTop;taken.push([w-66,Y-14,w,Y+14])}
   if(w<801){taken.push([0,h-130,190,h]);taken.push([w-190,h-170,w,h])}else taken.push([w/2-160,h-215,w/2+160,h]);
   let k=0;
   if(down>.6){
-   const live=home.dots.filter(d=>Math.abs(d.pos.y-y)<half*.86).map(d=>{at.copy(d.pos).applyMatrix4(home.roots.matrixWorld);return {d,z:at.z,p:flat(at)}}).filter(o=>o.z>-80).sort((a,b)=>(b.d.shown||0)-(a.d.shown||0)||a.d.i-b.d.i||b.z-a.z);
+   const live=home.dots.filter(d=>Math.abs(d.pos.y-y)<half*.86).map(spot).filter(o=>o.z>-80).sort((a,b)=>(b.d.shown||0)-(a.d.shown||0)||a.d.i-b.d.i||b.z-a.z);
    home.dots.forEach(d=>d.shown=0);const max=w<620?5:12;
    for(const o of live){if(k>=max)break;const el=names[k];if(el.dataset.id!=o.d.id){el.dataset.id=o.d.id;const p=P[o.d.id];el.innerHTML=`${e(short(p))}${yr(p.born)?` <small>${yr(p.born)}</small>`:''}`;el.classList.toggle('doubt',o.d.doubt);o.d.wide=0}
     const W=o.d.wide||=el.offsetWidth,x=o.p[0]+9,Y=o.p[1]-13;if(x<4||x+W>w-(w<620?6:70)||taken.some(t=>x<t[2]&&x+W>t[0]&&Y<t[3]&&Y+26>t[1]))continue;
-    taken.push([x-4,Y-3,x+W+4,Y+29]);el.style.transform=`translate(${x}px,${Y}px)`;el.style.visibility='visible';o.d.shown=1;k++}
+    taken.push([x-4,Y-3,x+W+4,Y+29]);el.style.transform=`translate(${x}px,${Y}px)`;el.style.visibility='visible';o.d.shown=1;tied.push({d:o.d,el});k++}
   }
   for(;k<names.length;k++){names[k].style.visibility='hidden'}
  }
@@ -335,12 +368,12 @@ function mountSky(){
    view.style.setProperty('--rise',((y-START)/half*h/2).toFixed(1)+'px');view.style.setProperty('--fade',Math.max(0,1-s*1.5).toFixed(3));
    lamp.value.set(cam.position.x+m.x*wide*.95,y+m.y*half*.95,62);
    home.roots.rotation.y=.35+(START-y)*.0026+m.x*.05;home.earth.scale.set(Math.max(700,wide*5),half*4,1);home.earth.position.set(0,y,-62);home.spring.visible=y<END()+half*2.4;home.air.position.set(0,y,0);const q=home.air.geometry.attributes.position;if(!paused){for(let i=0;i<q.count;i++){let v=q.getY(i)+dt*(1.2+i%5*.5);if(v>130)v=-130;q.setY(i,v)}q.needsUpdate=true}
-   home.art.position.x=home.shift*(phone?1:1-s);home.art.visible=home.oak.visible=home.leaves.visible=y>-half*1.3;home.frames.forEach(o=>o.f.position.y=o.y+Math.sin(time.value*.6+o.y)*.7);
-   home.scene.updateMatrixWorld();cam.updateMatrixWorld();r.render(home.scene,cam);if(frames%2===0||paused)overlay();
+   home.art.position.x=home.shift*(phone?1:1-s);home.art.visible=home.oak.visible=home.leaves.visible=y>-half*1.3;home.frames.forEach(o=>o.f.position.y=o.y+Math.sin(time.value*.6+o.y)*.7);settle();
+   home.scene.updateMatrixWorld();cam.updateMatrixWorld();r.render(home.scene,cam);overlay(frames%2===0||paused);
   }else if(banner?.ready()){lamp.value.set(.5+m.x*.5,.5+m.y*.5,0);r.render(banner.scene,cam);$('#sky').classList.add('live')}
   if(!paused||Math.abs(aim-y)>.02||Math.hypot(px-m.x,py-m.y)>.002)wake();else{overlayIfHome();last=0}
  }
- const overlayIfHome=()=>{if(page===0&&home)overlay()};
+ const overlayIfHome=()=>{if(page===0&&home)overlay(true)};
  function wake(){if(!running){running=true;requestAnimationFrame(frame)}}
  addEventListener('scroll',wake,{passive:true});document.addEventListener('visibilitychange',wake);A.addEventListener('close',wake);
  view.addEventListener('pointermove',ev=>{if(ev.pointerType!=='mouse')return;const b=view.getBoundingClientRect();pointer=[(ev.clientX-b.left)/b.width*2-1,1-(ev.clientY-b.top)/b.height*2];wake()});
