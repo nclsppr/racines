@@ -4,14 +4,19 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 ## Les familles
 
-Les [dix dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
+Les [quatorze dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
 
 - [Yvette et Micheline](https://racines.pieper.fr/#yvette) · [Les Breyer de Merlebach](https://racines.pieper.fr/#breyer) · [La fratrie de Willy](https://racines.pieper.fr/#pieper)
 - [La fratrie de Chantal](https://racines.pieper.fr/#chantal) · [Émile Pierre et Rose](https://racines.pieper.fr/#walter) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien)
 - [Autour de Liliane](https://racines.pieper.fr/#liliane) · [Juvelize et Riedseltz](https://racines.pieper.fr/#juvelize) · [Les enfants Crouvoisier–Robert](https://racines.pieper.fr/#crouvoisier)
 - [Les Hübsch](https://racines.pieper.fr/#hubsch) · [Les Klein et Stübel](https://racines.pieper.fr/#altenstadt)
+- [Les Pieper, de l’atelier à la vigne](https://racines.pieper.fr/#atelier) · [Les quatorze enfants Muller](https://racines.pieper.fr/#muller)
 
-Les parents d’Yvette restent à identifier. Les 214 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+- [Le magasin de Willy](https://racines.pieper.fr/#magasin) · [Le mariage de 1952](https://racines.pieper.fr/#mariage) · [Les enfants de Willy et Yvette](https://racines.pieper.fr/#famille) · [Micheline et Albert](https://racines.pieper.fr/#memoire)
+
+Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
+
+Les parents d’Yvette restent à identifier. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -26,20 +31,20 @@ Le nom du Worker est défini dans `cloudflare.config.ts`. GitHub Actions utilise
 - https://racines.pieper.fr
 - https://racines.nicolaspieper.com
 
-Le fichier `data.js` réunit les ascendants, sources, positions géographiques et courriers. Les liens parentaux réels se lisent dans `father` et `mother`, car certaines personnes ont plusieurs chemins dans l’arbre. Les proches, scènes et légendes de photos se trouvent dans `pages.js`. Les fichiers `fan.js` et `threeview.js` assurent le dessin, les interactions sont dans `events.js`. Les licences des polices et de Three.js sont dans `assets`.
+Le fichier `data.js` réunit les ascendants, sources, positions géographiques et courriers. Les liens parentaux réels se lisent dans `father` et `mother`, car certaines personnes ont plusieurs chemins dans l’arbre. Les histoires des familles et les liens vers les actes se trouvent dans `branches.js`. Les proches, scènes et légendes de photos se trouvent dans `pages.js`. Les fichiers `fan.js` et `threeview.js` assurent le dessin, les interactions sont dans `events.js`. Les licences des polices et de Three.js sont dans `assets`.
 
 ## Exports et sauvegarde
 
-- [Index des 178 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 548 personnes, dont 533 fiches dans l’ascendance et 15 proches, réparties sur 281 familles
+- [Index des 239 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 607 personnes, dont 534 fiches dans l’ascendance et 73 proches, réparties sur 294 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
 
-Les deux scripts Python utilisent la bibliothèque standard de Python 3.9 ou ultérieur. Depuis la racine du dépôt, `python3 scripts/hors-ligne.py` produit le fichier autonome et le ZIP statique dans `dist`. La commande `python3 scripts/export.py` régénère le GEDCOM, le CSV et le tableau de `SOURCES.md`. Avec Node.js, `node scripts/dossiers.mjs` produit `archives/Familles.md` depuis `public/branches.js` et vérifie les renvois aux sources, aux courriers et aux photographies. Ajouter `--check` pour contrôler le document sans le réécrire. En cas de mise à jour des fratries, vérifier les deux endroits.
+Les deux scripts Python utilisent la bibliothèque standard de Python 3.9 ou ultérieur. Depuis la racine du dépôt, `python3 scripts/hors-ligne.py` produit le fichier autonome et le ZIP statique dans `dist`. La commande `python3 scripts/export.py` régénère le GEDCOM, le CSV et le tableau de `SOURCES.md`. Avec Node.js, `node scripts/dossiers.mjs` produit `archives/Familles.md` depuis `public/branches.js` et vérifie les renvois aux sources, aux courriers et aux photographies. Ajouter `--check` pour contrôler le document sans le réécrire. En cas de mise à jour des fratries, vérifier aussi les liens familiaux dans `scripts/export.py`. Les dates issues des tableaux de famille et les filiations à confirmer sont signalées dans les notes du GEDCOM.
 
 ## Sources
 
-Les fiches distinguent l’état civil, les documents de famille, les témoignages et les arbres publiés. Plusieurs branches restent des pistes. Pour les sources, les précautions de lecture et les licences des bibliothèques, voir « Méthode et crédits » dans le site. Les illustrations de métiers et paysages sont générées par IA. Neuf tirages proviennent des documents familiaux. La [photographie du puits Reumaux](https://commons.wikimedia.org/wiki/File:Puits_de_Reumaux.jpg), prise le 3 octobre 2017 par Alain meier, est diffusée au format réduit sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Les photographies du journal restent consultables chez l’éditeur.
+Les fiches distinguent l’état civil, les documents de famille, les témoignages et les arbres publiés. Plusieurs branches restent des pistes. Pour les sources, les précautions de lecture et les licences des bibliothèques, voir « Méthode et crédits » dans le site. Les illustrations de métiers et paysages sont générées par IA. Les [trois nouvelles illustrations](archives/Illustrations-metiers.md) concernent la maçonnerie, le travail rural et la couverture. Vingt-trois tirages proviennent des documents familiaux. La [photographie du puits Reumaux](https://commons.wikimedia.org/wiki/File:Puits_de_Reumaux.jpg), prise le 3 octobre 2017 par Alain meier, est diffusée au format réduit sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Les photographies du journal restent consultables chez l’éditeur.
 
 Ce dépôt est public. Les consignes aux robots ne constituent pas une protection d’accès. Le fonds contient des extraits d’état civil. Les copies intégrales et la correspondance originale restent dans les archives personnelles.

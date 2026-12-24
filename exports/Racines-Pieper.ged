@@ -32,10 +32,11 @@
 1 ASSO @I900021@
 2 RELA Sœur
 2 SOUR @SFAM@
-1 NOTE Nicolas a indiqué les prénoms de ses trois sœurs, sans préciser les parents de chacune.
+1 NOTE Les tableaux W03 et W06 rattachent les quatre enfants à Gérard Pieper et Chantal Leydinger.
 1 NOTE L’acte de naissance de 1992 nomme Gérard Léon Pieper et Chantal Leydinger comme parents. Ingénieur en informatique et manager, selon son témoignage.
 1 SOUR @SA@
 1 SOUR @SB@
+1 SOUR @SC@
 1 SOUR @SJ1@
 1 SOUR @SFAM@
 0 @I2@ INDI
@@ -60,9 +61,11 @@
 1 FAMS @F1@
 1 NOTE Le tableau familial le nomme après ses deux sœurs et son frère. L’avis de 2016 mentionne son épouse Chantal Leydinger, leurs quatre enfants et la fratrie de Gérard. Décès à Forbach, n° 375. L’acte de naissance de son fils e
 2 CONC n septembre 1992 le dit installateur sanitaire.
+1 SOUR @SB@
+1 SOUR @SW01@
+1 SOUR @SMAG@
 1 SOUR @SBR3@
 1 SOUR @SA@
-1 SOUR @SB@
 1 SOUR @SF@
 1 SOUR @SG@
 1 SOUR @SJ1@
@@ -79,10 +82,11 @@
 1 FAMC @F3@
 1 FAMS @F1@
 1 NOTE Épouse de Gérard Pieper depuis le 21 juillet 1979. Nicolas identifie ses parents, Lucien et Liliane. L’avis de messe de Patrick, fils du couple Leydinger, mentionne un frère et plusieurs sœurs sans les nommer.
-1 SOUR @SLY4@
-1 SOUR @SLY5@
 1 SOUR @SA@
 1 SOUR @SB@
+1 SOUR @SC@
+1 SOUR @SLY4@
+1 SOUR @SLY5@
 1 SOUR @SF@
 1 SOUR @SL1@
 1 SOUR @SJ1@
@@ -104,13 +108,25 @@
 2 SOUR @SH@
 1 OCCU Plombier et commerçant
 2 SOUR @SP10@
-2 NOTE Métier indiqué par André Thomas, à confirmer.
+2 SOUR @SENT2@
+2 SOUR @SENT7@
+2 NOTE Métier indiqué par André Thomas. Sirene enregistre une entreprise de couverture et plomberie au nom de Guillaume Pieper.
 1 FAMC @F4@
 1 FAMS @F2@
 1 NOTE La table des naissances de Merlebach donne Friedrich Wilhelm et abrège le troisième prénom (n° 4). La table du mariage l’appelle Frédéric, sa famille Guillaume ou Willy, et le fichier de décès Friederic Guillaume Nicolas (act
-2 CONC e n° 301). Une légende le situe devant son magasin avec sa sœur Maria et précise que son neveu Albert a fait son apprentissage chez lui. André Thomas le dit plombier et commerçant.
-1 SOUR @SPP1@
+2 CONC e n° 301). Une légende le situe devant son magasin avec sa sœur Maria et précise que son neveu Albert a fait son apprentissage chez lui. André Thomas le dit plombier et commerçant. Une entreprise de couverture et plomberie au nom d
+2 CONC e Guillaume Pieper figure de 1959 à 1988 rue de Forbach. Celle d’Yvette est enregistrée à la même adresse. Nicolas situe le magasin au bout du terrain familial traversant du 10 rue Saint-Exupéry à Merlebach.
+1 SOUR @SW02@
+1 SOUR @SW04@
+1 SOUR @SW11@
+1 SOUR @SW15@
+1 SOUR @SREC1@
+1 SOUR @SW07@
+1 SOUR @SMAG@
 1 SOUR @SBR3@
+1 SOUR @SENT2@
+1 SOUR @SPP1@
+1 SOUR @SENT7@
 1 SOUR @SBR9@
 1 SOUR @SB@
 1 SOUR @SC@
@@ -122,6 +138,16 @@
 1 SOUR @SPP3@
 1 SOUR @SPP4@
 1 SOUR @SPP5@
+1 SOUR @SPP8@
+1 SOUR @SPP9@
+1 SOUR @SPP10@
+1 SOUR @SPP11@
+1 SOUR @SPP12@
+1 SOUR @SENT3@
+1 SOUR @SENT4@
+1 SOUR @SENT5@
+1 SOUR @SENT6@
+1 SOUR @SPP13@
 0 @I5@ INDI
 1 NAME Marguerite Yvette /BREYER/
 2 GIVN Marguerite Yvette
@@ -138,6 +164,12 @@
 2 PLAC Forbach
 2 SOUR @SBR8@
 2 SOUR @SI@
+1 OCCU Entrepreneuse individuelle, couverture par éléments
+2 DATE FROM 26 OCT 1988 TO 31 MAR 1993
+2 PLAC Freyming-Merlebach
+2 SOUR @SENT1@
+2 SOUR @SENT6@
+2 NOTE Période d’inscription de l’entreprise. Les tâches exercées personnellement ne sont pas précisées.
 1 EVEN
 2 TYPE Communion solennelle
 2 DATE 9 JUN 1941
@@ -146,12 +178,24 @@
 2 SOUR @SBR9@
 1 FAMS @F2@
 1 NOTE À Merlebach, la table de 1928 porte « Marguerite Ivette », acte n° 24. La famille et la table du mariage emploient Yvette. L’Insee retient Marguerite Yvette et le nom de la commune fusionnée. À treize ans, elle fait sa communio
-2 CONC n avec Micheline Pieper. Onze ans plus tard, elle épouse l’oncle de Micheline. Le couple aura quatre enfants. Le décès à Forbach porte le n° 379.
+2 CONC n avec Micheline Pieper. Onze ans plus tard, elle épouse l’oncle de Micheline. Le couple aura quatre enfants. Le 26 octobre 1988, au lendemain du décès de Willy, une entreprise individuelle de couverture est enregistrée à son nom
+2 CONC , rue de Forbach. Elle ferme le 31 mars 1993. Le décès à Forbach porte le n° 379.
+1 SOUR @SW02@
+1 SOUR @SW04@
+1 SOUR @SW11@
+1 SOUR @SW15@
+1 SOUR @SREC1@
+1 SOUR @SB@
+1 SOUR @SMAG@
+1 SOUR @SW07@
+1 SOUR @SENT1@
+1 SOUR @SW01@
 1 SOUR @SBR2@
 1 SOUR @SBR3@
+1 SOUR @SENT6@
+1 SOUR @SENT2@
 1 SOUR @SBR8@
 1 SOUR @SBR9@
-1 SOUR @SB@
 1 SOUR @SD@
 1 SOUR @SI@
 1 SOUR @SD2@
@@ -176,6 +220,9 @@
 1 SOUR @SPP4@
 1 SOUR @SPP5@
 1 SOUR @SPP6@
+1 SOUR @SBR19@
+1 SOUR @SPP12@
+1 SOUR @SPP8@
 0 @I6@ INDI
 1 NAME Lucien Armand /LEYDINGER/
 2 GIVN Lucien Armand
@@ -224,6 +271,14 @@
 1 SOUR @SMIN2@
 1 SOUR @SMIN3@
 1 SOUR @SMIN5@
+1 SOUR @SLY9@
+1 SOUR @SLY10@
+1 SOUR @SLY11@
+1 SOUR @SLY12@
+1 SOUR @SLY13@
+1 SOUR @SLY14@
+1 SOUR @SLY15@
+1 SOUR @SLY16@
 0 @I7@ INDI
 1 RESN privacy
 1 NAME Liliane Marguerite /CROUVOISIER/
@@ -269,6 +324,11 @@
 1 FAMC @F8@
 1 FAMS @F4@
 1 NOTE Plombier. Selon le tableau familial, en France depuis 1884, installé à Merlebach le 3 juin 1903. Son mariage de 1901 et sa naissance à Sarrelouis sont à rechercher.
+1 SOUR @SW02@
+1 SOUR @SW04@
+1 SOUR @SW11@
+1 SOUR @SW15@
+1 SOUR @SREC1@
 1 SOUR @SC@
 1 SOUR @SD@
 1 SOUR @SP1@
@@ -279,6 +339,17 @@
 1 SOUR @SPP5@
 1 SOUR @SBR9@
 1 SOUR @SPP1@
+1 SOUR @SPP8@
+1 SOUR @SPP9@
+1 SOUR @SPP10@
+1 SOUR @SPP11@
+1 SOUR @SPP12@
+1 SOUR @SENT3@
+1 SOUR @SENT4@
+1 SOUR @SENT5@
+1 SOUR @SENT6@
+1 SOUR @SENT7@
+1 SOUR @SPP13@
 0 @I9@ INDI
 1 NAME Marguerite /MULLER/
 2 GIVN Marguerite
@@ -287,14 +358,24 @@
 1 BIRT
 2 DATE 20 JUL 1873
 2 PLAC Merlebach
+2 SOUR @SMD3@
 1 DEAT
 2 DATE 8 JAN 1951
 2 PLAC Merlebach
+2 SOUR @SMD3@
 2 SOUR @SPP6@
 2 SOUR @SPP7@
 1 FAMC @F9@
 1 FAMS @F4@
-1 NOTE Le 20 juillet concorde avec le relevé de Jacobs et les tableaux Pieper–Muller. Une fiche familiale indique le 22. À Merlebach, son décès figure sous Muller et Pieper à la même date, le 8 janvier 1951, n° 9.
+1 NOTE Margaretha Müller naît le 20 juillet 1873 à 23 h. Son père déclare sa naissance le lendemain à 11 h. Le registre tranche en faveur du 20 et corrige le 22 d’une fiche familiale. La mention marginale confirme son décès le 8 janvi
+2 CONC er 1951 à Merlebach, classé sous Muller et Pieper dans la table, n° 9.
+1 SOUR @SW02@
+1 SOUR @SW04@
+1 SOUR @SW11@
+1 SOUR @SW15@
+1 SOUR @SREC1@
+1 SOUR @SMD3@
+1 SOUR @SMD2@
 1 SOUR @SPP6@
 1 SOUR @SPP7@
 1 SOUR @SC@
@@ -308,6 +389,17 @@
 1 SOUR @SPP5@
 1 SOUR @SBR9@
 1 SOUR @SPP1@
+1 SOUR @SPP8@
+1 SOUR @SPP9@
+1 SOUR @SPP10@
+1 SOUR @SPP11@
+1 SOUR @SPP12@
+1 SOUR @SENT3@
+1 SOUR @SENT4@
+1 SOUR @SENT5@
+1 SOUR @SENT6@
+1 SOUR @SENT7@
+1 SOUR @SPP13@
 0 @I12@ INDI
 1 NAME Émile Pierre /LEYDINGER/
 2 GIVN Émile Pierre
@@ -325,6 +417,14 @@
 1 SOUR @SL9@
 1 SOUR @ST1@
 1 SOUR @ST2@
+1 SOUR @SLY9@
+1 SOUR @SLY10@
+1 SOUR @SLY11@
+1 SOUR @SLY12@
+1 SOUR @SLY13@
+1 SOUR @SLY14@
+1 SOUR @SLY15@
+1 SOUR @SLY16@
 0 @I13@ INDI
 1 NAME Rose /WALTER/
 2 GIVN Rose
@@ -342,6 +442,14 @@
 1 SOUR @SL9@
 1 SOUR @ST1@
 1 SOUR @ST2@
+1 SOUR @SLY9@
+1 SOUR @SLY10@
+1 SOUR @SLY11@
+1 SOUR @SLY12@
+1 SOUR @SLY13@
+1 SOUR @SLY14@
+1 SOUR @SLY15@
+1 SOUR @SLY16@
 0 @I14@ INDI
 1 NAME Joseph Jean-Baptiste /CROUVOISIER/
 2 GIVN Joseph Jean-Baptiste
@@ -360,6 +468,9 @@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Joseph Jean-Baptiste naît à deux heures du matin à Geistkirch, aujourd’hui Juvelize. Son père déclare la naissance le jour même. L’acte n° 6 désigne Johann Baptist Crouvoisier et Félicie Robert. En marge, le mariage avec Él
 2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10.
+1 SOUR @SCJ8@
+1 SOUR @SCJ9@
+1 SOUR @SCJ10@
 1 SOUR @SCJ1@
 1 SOUR @SCH1@
 1 SOUR @SCJ2@
@@ -409,6 +520,8 @@
 1 SOUR @SCH5@
 1 SOUR @SCH6@
 1 SOUR @SCH7@
+1 SOUR @SCH23@
+1 SOUR @SCH24@
 0 @I16@ INDI
 1 NAME Guillaume /PIEPER/
 2 GIVN Guillaume
@@ -449,11 +562,41 @@
 1 DEAT
 2 DATE 30 APR 1918
 2 PLAC Merlebach
+1 OCCU Cloutier
+2 DATE 1872
+2 PLAC Merlebach
+2 SOUR @SMD2@
+1 OCCU Cloutier
+2 DATE 1873
+2 PLAC Merlebach
+2 SOUR @SMD3@
+1 OCCU Mineur
+2 DATE 1882
+2 PLAC Merlebach
+2 SOUR @SMD4@
+2 SOUR @SMD5@
+1 OCCU Mineur
+2 DATE 1888
+2 PLAC Merlebach
+2 SOUR @SMD10@
+1 OCCU Mineur
+2 DATE 1890
+2 PLAC Merlebach
+2 SOUR @SMD6@
 1 FAMC @F18@
 1 FAMS @F9@
-1 NOTE Garde champêtre selon la famille. Cloutier et mineur de fond selon Jacobs.
+1 NOTE Le 18 octobre 1872, Pierre et Marie reconnaissent Nicolas. Dans cet acte et à la naissance de Marguerite, Pierre est dit Nagelschmied, cloutier, comme son père François. Il est mineur, Bergmann, en 1882, 1888 et 1890. Le tableau famil
+2 CONC ial lui attribue aussi un emploi de garde champêtre, encore à documenter.
 1 NOTE Liste Muller, numéro d’origine 26. Filiation familiale à vérifier par les actes.
 1 SOUR @SC@
+1 SOUR @SMD2@
+1 SOUR @SLEX2@
+1 SOUR @SMD10@
+1 SOUR @SMD3@
+1 SOUR @SMD4@
+1 SOUR @SMD5@
+1 SOUR @SMD6@
+1 SOUR @SMD1@
 1 SOUR @SE@
 1 SOUR @SM5@
 1 SOUR @SM7@
@@ -465,14 +608,26 @@
 1 BIRT
 2 DATE 21 JUN 1845
 2 PLAC Merlebach
+2 SOUR @SMD12@
 1 DEAT
 2 DATE 1 SEP 1920
 2 PLAC Merlebach
 1 FAMC @F19@
 1 FAMS @F9@
-1 NOTE Le 21 juin 1845 concorde avec les relevés Jacobs et mic0417. Le tableau familial comporte une erreur d’année. Acte à contrôler.
+1 NOTE Marie naît à neuf heures le 21 juin 1845. Son acte n° 24 et la table annuelle portent le prénom Jacques. Un jugement de septembre 1872, transcrit le 16 octobre, rectifie le prénom et la mention du sexe. Deux jours plus tard, elle si
+2 CONC gne « Marie Dorr » à son mariage. La mention de 1873 dans un tableau familial est erronée.
 1 NOTE Liste Muller, numéro d’origine 27. Filiation familiale à vérifier par les actes.
 1 SOUR @SC@
+1 SOUR @SMD12@
+1 SOUR @SMD17@
+1 SOUR @SMD13@
+1 SOUR @SMD2@
+1 SOUR @SMD1@
+1 SOUR @SMD10@
+1 SOUR @SMD3@
+1 SOUR @SMD4@
+1 SOUR @SMD5@
+1 SOUR @SMD6@
 1 SOUR @SE@
 1 SOUR @SM6@
 1 SOUR @SM20@
@@ -495,22 +650,42 @@
 2 DATE 21 JAN 1896
 2 PLAC Donnelay
 2 SOUR @SCJ2@
+1 OCCU Journalier
+2 DATE 1896
+2 PLAC Juvelize
+2 SOUR @SCJ1@
+1 OCCU Journalier
+2 DATE 1898
+2 PLAC Juvelize
+2 SOUR @SCJ4@
+1 OCCU Journalier
+2 DATE 1900
+2 PLAC Juvelize
+2 SOUR @SCJ5@
+1 OCCU Journalier
+2 DATE 1902
+2 PLAC Juvelize
+2 SOUR @SCJ6@
 1 FAMC @F28@
 1 FAMS @F14@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Domestique à Donnelay lors de son mariage. Le registre de Geistkirch le nomme Johann Baptist, fils de Franz Crouvoisier et de Viktoria Poste. Il signe Jean Baptiste en français et déclare la naissance de Joseph la même année. La tab
-2 CONC le de Mulcey indique le 29 mai 1949 dans la colonne des actes, les arbres le 31. Le jour exact du décès reste à contrôler.
-1 SOUR @SCJ7@
+1 NOTE À son mariage, le registre de Geistkirch le nomme Johann Baptist, fils de Franz Crouvoisier et de Viktoria Poste. De 1896 à 1902 il déclare la naissance de quatre enfants. Les copies du registre donnent quatre formes de sa signature
+2 CONC , dont « J. B. Crouvoisier ». La table de Mulcey place son acte de décès au 29 mai 1949, les arbres au 31. Le jour exact reste à vérifier.
+1 SOUR @SCJ8@
+1 SOUR @SCJ9@
+1 SOUR @SCJ10@
 1 SOUR @SCJ2@
 1 SOUR @SCJ3@
 1 SOUR @SCJ1@
+1 SOUR @SCJ4@
+1 SOUR @SCJ5@
+1 SOUR @SCJ6@
+1 SOUR @SLEX1@
+1 SOUR @SCJ7@
 1 SOUR @SL7@
 1 SOUR @SC1@
 1 SOUR @SC2@
 1 SOUR @SC3@
-1 SOUR @SCJ6@
-1 SOUR @SCJ4@
-1 SOUR @SCJ5@
 0 @I29@ INDI
 1 NAME Marie-Félicie /ROBERT/
 2 GIVN Marie-Félicie
@@ -528,6 +703,10 @@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Le registre de son mariage situe sa naissance à Geistkirch et la dit fille d’Alphonse Robert et de Marie Sophie Guepratte. Elle signe Marie Félicie. L’acte de naissance de son fils Joseph retient le seul prénom Félicie.
 1 SOUR @SCJ2@
+1 SOUR @SCJ11@
+1 SOUR @SCJ10@
+1 SOUR @SCJ8@
+1 SOUR @SCJ9@
 1 SOUR @SCJ3@
 1 SOUR @SCJ1@
 1 SOUR @SL7@
@@ -558,6 +737,7 @@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Lorenz Hübsch, cultivateur célibataire à Riedseltz, épouse Margaretha Stübel le 4 octobre 1879. Le registre confirme sa naissance le 5 juillet 1844 et nomme son père Michael, tisserand, et sa mère Maria Eva Kolb. Il déclare sa fi
 2 CONC lle Elisabeth le 26 août 1898.
+1 SOUR @SCH19@
 1 SOUR @SCH9@
 1 SOUR @SCH10@
 1 SOUR @SCH1@
@@ -671,10 +851,18 @@
 1 DEAT
 2 DATE 9 OCT 1888
 2 PLAC Merlebach
+2 SOUR @SMD11@
+1 OCCU Cloutier
+2 SOUR @SMD2@
+2 SOUR @SMD11@
 1 FAMC @F36@
 1 FAMS @F18@
-1 NOTE Cloutier.
+1 NOTE Dans le mariage de son fils Pierre, le 18 octobre 1872, père et fils sont tous deux dits Nagelschmied, cloutier. À son décès à 72 ans, il est dit veuf d’une Marie. Cette union reste à retrouver. Catherine Foltz, mère de Pierre
+2 CONC , est déjà décédée en 1872.
 1 NOTE Liste Muller, numéro d’origine 52. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD2@
+1 SOUR @SLEX2@
+1 SOUR @SMD11@
 1 SOUR @SE@
 1 SOUR @SM7@
 1 SOUR @SM11@
@@ -691,8 +879,9 @@
 2 PLAC Saint-Avold
 1 FAMC @F37@
 1 FAMS @F18@
-1 NOTE Jacobs donne 1806, contre 1808 dans la liste familiale. À vérifier dans le registre de Betting.
+1 NOTE Jacobs donne 1806, contre 1808 dans la liste familiale. À vérifier dans le registre de Betting. Elle est dite décédée au mariage de Pierre en 1872.
 1 NOTE Liste Muller, numéro d’origine 53. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD2@
 1 SOUR @SE@
 1 SOUR @SM8@
 1 SOUR @SM13@
@@ -707,10 +896,21 @@
 1 DEAT
 2 DATE 27 FEB 1895
 2 PLAC Merlebach
+2 SOUR @SMD8@
+1 OCCU Maçon
+2 SOUR @SMD12@
+2 SOUR @SMD2@
+2 SOUR @SMD7@
+2 SOUR @SMD8@
 1 FAMC @F38@
 1 FAMS @F19@
-1 NOTE Maçon. Aussi Jacob Dorr. La famille le dit né en 1825, les arbres Jacobs et bejoke indiquent 1826.
+1 NOTE Johann Jakob Dorr à la mort de sa femme en 1889, Jakob Dor dans son propre acte de décès. Maçon né à Hestroff. Mort le 27 février 1895 entre 9 h et 14 h, décès inscrit le 14 mars après avis du parquet de Sarreguemines. Il décl
+2 CONC are sa fille à dix heures le 21 juin 1845. Il est alors maçon, âgé de vingt ans. La famille le dit né en 1825, les arbres Jacobs et bejoke indiquent 1826. L’âge au décès est à confronter à la naissance.
 1 NOTE Liste Muller, numéro d’origine 54. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD12@
+1 SOUR @SMD8@
+1 SOUR @SMD7@
+1 SOUR @SMD2@
 1 SOUR @SE@
 1 SOUR @SM9@
 1 SOUR @SM19@
@@ -726,10 +926,18 @@
 1 DEAT
 2 DATE 26 JAN 1889
 2 PLAC Merlebach
+2 SOUR @SMD7@
 1 FAMC @F39@
 1 FAMS @F19@
-1 NOTE Aussi Manck et Victoire. Jacobs donne 1821, contre 1823 dans la liste familiale. Vérifier à Apach.
+1 NOTE Victoire Manque au mariage de Marie, Viktorin Manck dans la déclaration de son mari le 26 janvier 1889. Elle meurt à Merlebach à 7 h. L’acte confirme Apach comme lieu de naissance et nomme ses parents, Nicolas Manck et Catherine Bou
+2 CONC r. L’âge indiqué et les années proposées, 1821 et 1823, demandent une vérification à Apach. Le mariage de ses parents est daté du 31 décembre dans l’acte, du 30 dans les relevés.
 1 NOTE Liste Muller, numéro d’origine 55. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD12@
+1 SOUR @SMD7@
+1 SOUR @SMD15@
+1 SOUR @SMD16@
+1 SOUR @SMD8@
+1 SOUR @SMD2@
 1 SOUR @SE@
 1 SOUR @SM10@
 1 SOUR @SM17@
@@ -744,12 +952,17 @@
 1 DEAT
 2 DATE 23 APR 1911
 2 PLAC Donnelay
+1 OCCU Journalier
+2 DATE 1896
+2 PLAC Donnelay
+2 SOUR @SCJ2@
 1 FAMC @F56@
 1 FAMS @F28@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE L’acte de mariage de Jean-Baptiste en 1896 donne le nom de Franz Crouvoisier. La date de naissance de 1830 est donnée par Strauss et Guerquin. Jetienne propose 1832 ou 1833. Mariage à Bourdonnay ou Donnelay selon les arbres. La naiss
-2 CONC ance indiquée précède de quatre ans le mariage attribué aux parents. Chercher une reconnaissance dans les deux actes.
+1 NOTE L’acte de mariage de Jean-Baptiste en 1896 donne le nom de Franz Crouvoisier, journalier à Donnelay. La date de naissance de 1830 est donnée par Strauss et Guerquin. Jetienne propose 1832 ou 1833. Mariage à Bourdonnay ou Donnelay se
+2 CONC lon les arbres. La naissance indiquée précède de quatre ans le mariage attribué aux parents. Chercher une reconnaissance dans les deux actes.
 1 SOUR @SCJ2@
+1 SOUR @SLEX1@
 1 SOUR @SC1@
 1 SOUR @SC2@
 1 SOUR @SC3@
@@ -780,11 +993,18 @@
 1 BIRT
 2 DATE 16 AUG 1836
 2 PLAC Juvelize
+1 OCCU Journalier
+2 DATE 1896
+2 PLAC Juvelize
+2 SOUR @SCJ2@
 1 FAMC @F58@
 1 FAMS @F29@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE L’acte de mariage de Marie-Félicie en 1896 donne le nom de Alphonse Robert. Meunier.
+1 NOTE Le mariage de Marie Félicie en 1896 le dit journalier à Geistkirch, aujourd’hui Juvelize. Les relevés généalogiques lui attribuent également le métier de meunier. La table de Juvelize indique un Alfons Robert le 22 mars 1911, ac
+2 CONC te de décès n° 2. Son identité reste à contrôler.
 1 SOUR @SCJ2@
+1 SOUR @SCJ10@
+1 SOUR @SLEX1@
 1 SOUR @SC1@
 1 SOUR @SC3@
 0 @I59@ INDI
@@ -795,11 +1015,17 @@
 1 BIRT
 2 DATE 13 MAY 1838
 2 PLAC Vaucourt, Meurthe-et-Moselle, France
+1 DEAT
+2 DATE APR 1917
+2 PLAC Juvelize
+2 SOUR @SCJ11@
 1 FAMC @F59@
 1 FAMS @F29@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE L’acte de mariage de Marie-Félicie en 1896 donne le nom de Marie Sophie Guepratte.
+1 NOTE Le mariage de Marie Félicie en 1896 cite Marie Sophie Guépratte. À Juvelize, un acte de décès n° 4 du 20 avril 1917 est indexé à Guépratte et à Robert sous ces deux prénoms. La date de l’acte reste à distinguer du jour du d
+2 CONC écès.
 1 SOUR @SCJ2@
+1 SOUR @SCJ11@
 1 SOUR @SC1@
 1 SOUR @SC3@
 0 @I60@ INDI
@@ -810,15 +1036,18 @@
 1 BIRT
 2 DATE 5 NOV 1801
 2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH19@
 1 DEAT
 2 DATE 15 JUN 1870
 2 PLAC Riedseltz, Bas-Rhin, France
 1 OCCU Tisserand
+2 SOUR @SCH19@
 2 SOUR @SCH9@
 1 FAMC @F60@
 1 FAMS @F30@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Tisserand. Mariage avec Marie Ève Kolb le 10 janvier 1827 à Riedseltz. La généalogie Kolb donne le 4 décembre 1801 au lieu du 5 novembre. Naissance à vérifier.
+1 NOTE Tisserand. Le registre de son mariage avec Marie Ève Kolb, le 10 janvier 1827 à Riedseltz, le fait naître le 5 novembre 1801. Cette date a été préférée au 4 décembre de la généalogie Kolb.
+1 SOUR @SCH19@
 1 SOUR @SCH9@
 1 SOUR @SH4@
 1 SOUR @SH2@
@@ -833,13 +1062,17 @@
 1 BIRT
 2 DATE 30 MAR 1808
 2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH19@
 1 DEAT
 2 DATE 2 FEB 1874
 2 PLAC Riedseltz, Bas-Rhin, France
 1 FAMC @F61@
 1 FAMS @F30@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Aussi nommée Maria Eva. La date de décès retenue concorde chez Ott et dans la généalogie Kolb. Une autre compilation indique 1890.
+1 NOTE Aussi nommée Maria Eva. La date de décès retenue concorde chez Ott et dans la généalogie Kolb. Une autre compilation indique 1890. Son parrain François Braun, instituteur à Riedseltz, témoigne à son mariage.
+1 SOUR @SCH20@
+1 SOUR @SCH21@
+1 SOUR @SCH19@
 1 SOUR @SCH9@
 1 SOUR @SH5@
 1 SOUR @SH2@
@@ -966,10 +1199,14 @@
 1 DEAT
 2 DATE 31 JUL 1860
 2 PLAC Saint-Avold
+1 OCCU Cloutier
+2 SOUR @SMD11@
 1 FAMC @F72@
 1 FAMS @F36@
-1 NOTE Cloutier. Les sources divergent sur le nom de sa mère. Vérifier son mariage à Saint-Avold le 29 avril 1815.
+1 NOTE Cloutier. Les sources divergent sur le nom de sa mère. Vérifier son mariage à Saint-Avold le 29 avril 1815. Le décès de François en 1888 donne Peter Müller, cloutier, et Katharina Mathieu comme parents.
 1 NOTE Liste Muller, numéro d’origine 104. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD11@
+1 SOUR @SLEX2@
 1 SOUR @SE@
 1 SOUR @SM11@
 0 @I73@ INDI
@@ -985,7 +1222,9 @@
 2 PLAC Saint-Avold
 1 FAMC @F73@
 1 FAMS @F36@
+1 NOTE Katharina née Mathieu dans le décès de son fils en 1888.
 1 NOTE Liste Muller, numéro d’origine 105. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD11@
 1 SOUR @SE@
 1 SOUR @SM12@
 0 @I74@ INDI
@@ -1033,10 +1272,13 @@
 1 DEAT
 2 DATE 26 JAN 1837
 2 PLAC Hestroff
+1 OCCU Tisserand de lin
+2 SOUR @SMD8@
 1 FAMC @F76@
 1 FAMS @F38@
-1 NOTE Tisserand. Aussi Dorr ou Dohr.
+1 NOTE Tisserand de lin, Leinweber dans l’acte de décès de son fils Jakob en 1895. Aussi Dorr ou Dohr. Dernier domicile à Hestroff.
 1 NOTE Liste Muller, numéro d’origine 108. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD8@
 1 SOUR @SE@
 1 SOUR @SM15@
 1 SOUR @SM2@
@@ -1053,8 +1295,9 @@
 2 PLAC Hestroff
 1 FAMC @F77@
 1 FAMS @F38@
-1 NOTE Aussi Anna Kieffer.
+1 NOTE Anna Kiefer dans l’acte de décès de son fils en 1895. Son dernier domicile était Hestroff.
 1 NOTE Liste Muller, numéro d’origine 109. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD8@
 1 SOUR @SE@
 1 SOUR @SM16@
 1 SOUR @SM3@
@@ -1066,13 +1309,31 @@
 1 BIRT
 2 DATE 9 OCT 1792
 2 PLAC Merlebach
+2 SOUR @SMD15@
 1 DEAT
 2 DATE 9 MAY 1880
 2 PLAC Merlebach
+2 SOUR @SMD9@
+1 OCCU Charpentier
+2 DATE 1816
+2 PLAC Merlebach
+2 SOUR @SMD15@
+1 OCCU Garde-frontière
+2 SOUR @SMD7@
+2 SOUR @SMD14@
+2 SOUR @SLEX2@
+2 NOTE Pensionnaire des douanes au décès de Catherine Bour en 1862.
 1 FAMC @F78@
 1 FAMS @F39@
-1 NOTE Charpentier. Père non renseigné. Même date de naissance que son épouse selon Jacobs, à contrôler.
+1 NOTE Charpentier à 24 ans au mariage de 1816, pensionnaire des douanes en 1862. Le décès de sa fille en 1889 le dit Grenzaufseher, garde-frontière. Nicolas meurt à 5 h 30 chez le maçon Johann Dor. L’acte cite sa mère Anne-Marie Manck
+2 CONC , sans nommer son père.
 1 NOTE Liste Muller, numéro d’origine 110. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD15@
+1 SOUR @SMD16@
+1 SOUR @SMD14@
+1 SOUR @SMD9@
+1 SOUR @SMD7@
+1 SOUR @SLEX2@
 1 SOUR @SE@
 1 SOUR @SM17@
 0 @I79@ INDI
@@ -1082,11 +1343,22 @@
 1 SEX F
 1 BIRT
 2 DATE 1792
+2 PLAC Naßweiler, Sarre, Allemagne
 1 DEAT
-2 DATE 1862
+2 DATE 20 OCT 1862
+2 PLAC Merlebach
+2 SOUR @SMD14@
 1 FAMC @F79@
 1 FAMS @F39@
+1 NOTE Âgée de 24 ans à son mariage en 1816. Son mari et son fils Simon déclarent sa mort à Merlebach le 20 octobre 1862 à 13 h. On lit « Nasswiller, Prusse » dans le décès. Le rapprochement avec Naßweiler, dans la Sarre actuelle, re
+2 CONC pose aussi sur le mariage. Les parents, Jean Bour et Anne-Marie Virig, sont tous deux dits décédés dans cette localité.
 1 NOTE Liste Muller, numéro d’origine 111. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD14@
+1 SOUR @SMD15@
+1 SOUR @SMD16@
+1 SOUR @SGEO1@
+1 SOUR @SMD9@
+1 SOUR @SMD7@
 1 SOUR @SE@
 0 @I112@ INDI
 1 NAME Germain /CROUVOISIER/
@@ -1228,9 +1500,15 @@
 1 DEAT
 2 DATE 24 JUL 1830
 2 PLAC Riedseltz, Bas-Rhin, France
+1 OCCU Cultivateur
+2 DATE 10 JAN 1827
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH19@
 1 FAMC @F120@
 1 FAMS @F60@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 NOTE Cultivateur. Il assiste à la noce de son fils Michel le 10 janvier 1827 à Riedseltz.
+1 SOUR @SCH19@
 1 SOUR @SH4@
 1 SOUR @SH11@
 0 @I121@ INDI
@@ -1247,7 +1525,8 @@
 1 FAMC @F121@
 1 FAMS @F60@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Née en 1777 ou 1778 selon les arbres.
+1 NOTE Née en 1777 ou 1778 selon les arbres. Le mariage de Michel la dit déjà décédée en janvier 1827.
+1 SOUR @SCH19@
 1 SOUR @SH4@
 1 SOUR @SH11@
 0 @I122@ INDI
@@ -1261,10 +1540,17 @@
 1 DEAT
 2 DATE 8 SEP 1857
 2 PLAC Riedseltz, Bas-Rhin, France
+1 OCCU Cultivateur
+2 DATE 10 JAN 1827
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH19@
 1 FAMC @F122@
 1 FAMS @F61@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Dit « le moyen ». Mariage avec Marguerite Heintz le 16 septembre 1805 à Riedseltz.
+1 NOTE Dit « le moyen ». Mariage avec Marguerite Heintz le 16 septembre 1805 à Riedseltz. Cultivateur. En 1827 il assiste au mariage de sa fille et marque l’acte d’une croix.
+1 SOUR @SCH20@
+1 SOUR @SCH21@
+1 SOUR @SCH19@
 1 SOUR @SH5@
 1 SOUR @SH7@
 1 SOUR @SH8@
@@ -1278,12 +1564,17 @@
 2 DATE 5 DEC 1785
 2 PLAC Riedseltz, Bas-Rhin, France
 1 DEAT
-2 DATE 1834
+2 DATE 13 FEB 1834
 2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH20@
 1 FAMC @F123@
 1 FAMS @F61@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Mariage le 16 septembre 1805 à Riedseltz. Décès donné le 13 février ou le 17 septembre 1834. Sa mère serait Marie Ève Müller ou Madeleine Kubler selon les arbres. Filiation maternelle laissée ouverte.
+1 NOTE Le mariage du 29 fructidor an XIII à Riedseltz nomme son père Michel Heintz, cultivateur, et sa mère défunte Marie Ève Müller. Le nom de la mère était inconnu des déclarants au décès de Marguerite. L’acte n° 8 confirme la d
+2 CONC ate du 13 février 1834. Les âges aux deux actes divergent de la date de naissance proposée dans les relevés.
+1 SOUR @SCH21@
+1 SOUR @SCH20@
+1 SOUR @SCH19@
 1 SOUR @SH5@
 1 SOUR @SH7@
 1 SOUR @SH8@
@@ -1374,6 +1665,8 @@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Veuve de Georges Klein. Elle meurt à dix heures du soir, à environ 63 ans. Son fils et son gendre Charles Fix, tous deux tisserands, font la déclaration le lendemain à huit heures. La graphie Siegfried est celle du mariage de sa fill
 2 CONC e.
+1 SOUR @SCH22@
+1 SOUR @SCH18@
 1 SOUR @SCH15@
 1 SOUR @SCH12@
 1 SOUR @SCH13@
@@ -1573,8 +1866,10 @@
 2 DATE 1770
 1 FAMC @F157@
 1 FAMS @F78@
-1 NOTE L’année de décès est incomplète dans la liste (« 181- »).
+1 NOTE L’année de décès est incomplète dans la liste (« 181- »). Le décès de son fils en 1880 donne Anna Maria Manck et la dit déjà décédée.
 1 NOTE Liste Muller, numéro d’origine 221. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD15@
+1 SOUR @SMD9@
 1 SOUR @SE@
 0 @I158@ INDI
 1 NAME Jean /BOUR/
@@ -1587,8 +1882,10 @@
 2 DATE AFT 1813
 1 FAMC @F158@
 1 FAMS @F79@
-1 NOTE Laboureur. Également nommé BAUER.
+1 NOTE Laboureur. Également nommé BAUER. Le mariage de Catherine en 1816 mentionne ses deux parents comme déjà décédés.
 1 NOTE Liste Muller, numéro d’origine 222. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD15@
+1 SOUR @SMD14@
 1 SOUR @SE@
 0 @I159@ INDI
 1 NAME Anne-Marie /VIRIG/
@@ -1601,8 +1898,10 @@
 2 DATE AFT 1813
 1 FAMC @F159@
 1 FAMS @F79@
-1 NOTE Également prénommée Maria. Autres graphies du nom de famille WEYERIG et WEYRICH.
+1 NOTE Également prénommée Maria. Autres graphies du nom de famille WEYERIG et WEYRICH. Le mariage de Catherine en 1816 mentionne ses deux parents comme déjà décédés.
 1 NOTE Liste Muller, numéro d’origine 223. Filiation familiale à vérifier par les actes.
+1 SOUR @SMD15@
+1 SOUR @SMD14@
 1 SOUR @SE@
 0 @I224@ INDI
 1 NAME Jean-Nicolas /CROUVOISIER/
@@ -1843,6 +2142,7 @@
 2 PLAC Riedseltz, Bas-Rhin, France
 1 FAMS @F122@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 SOUR @SCH21@
 1 SOUR @SH5@
 1 SOUR @SH11@
 0 @I245@ INDI
@@ -1858,6 +2158,7 @@
 1 FAMS @F122@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE La date du décès varie selon les compilations. Seule l’année est retenue.
+1 SOUR @SCH21@
 1 SOUR @SH5@
 1 SOUR @SH8@
 1 SOUR @SH11@
@@ -1871,12 +2172,31 @@
 1 DEAT
 2 DATE 16 JUN 1807
 2 PLAC Riedseltz, Bas-Rhin, France
+1 OCCU Cultivateur
+2 DATE 16 SEP 1805
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH21@
+2 SOUR @SCH20@
 1 FAMS @F123@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Naissance en 1758 ou 1759 selon les compilations. Le nom de la mère de Marguerite est incertain.
+1 NOTE Cultivateur de Riedseltz, vivant au mariage de Marguerite en 1805. Les compilations placent sa naissance en 1758 ou 1759.
+1 SOUR @SCH21@
+1 SOUR @SCH20@
 1 SOUR @SH5@
 1 SOUR @SH14@
 1 SOUR @SH15@
+0 @I247@ INDI
+1 NAME Marie Ève /MÜLLER/
+2 GIVN Marie Ève
+2 SURN MÜLLER
+1 SEX F
+1 DEAT
+2 DATE BEF 16 SEP 1805
+2 SOUR @SCH21@
+1 FAMS @F123@
+1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 NOTE Le mariage de sa fille Marguerite Heintz avec Georges Kolb la dit décédée. On lit la forme allemande Maria Eva, née Müllerin. La variante Madeleine Kübler de certaines généalogies est écartée pour ce mariage.
+1 SOUR @SCH21@
 0 @I248@ INDI
 1 NAME Chrétien /STÜBEL/
 2 GIVN Chrétien
@@ -1937,7 +2257,10 @@
 1 SEX M
 1 FAMS @F127@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Domicilié de son vivant à Riedseltz. Son décès est antérieur à celui de sa fille Marie Anne.
+1 NOTE Domicilié de son vivant à Riedseltz. Son décès est antérieur à celui de sa fille Marie Anne. Lors du mariage de Jacques Siegfried et Marguerite Lux en 1809, le marié est dit fils de Jacques Siegfried décédé en 1794 et d’Élis
+2 CONC abeth Borst. Ce couple est probablement le même.
+1 SOUR @SCH22@
+1 SOUR @SCH18@
 1 SOUR @SCH15@
 0 @I255@ INDI
 1 NAME Élisabeth /BORST/
@@ -1946,7 +2269,10 @@
 1 SEX F
 1 FAMS @F127@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Domiciliée de son vivant à Riedseltz. Décédée avant sa fille Marie Anne. La fin du patronyme peut aussi se lire Borsch, à contrôler.
+1 NOTE Le mariage en 1809 de Jacques Siegfried, fils d’un couple du même nom, confirme la graphie Borst. La mère du marié, veuve de Jacques Siegfried, assiste à la cérémonie et signe. Le mariage de Maria Eva Siegfried en l’an XIII don
+2 CONC ne la forme Borstin.
+1 SOUR @SCH22@
+1 SOUR @SCH18@
 1 SOUR @SCH15@
 0 @I264@ INDI
 1 NAME Jacob /MICHEL/
@@ -6921,9 +7247,10 @@
 2 SOUR @SCF4@
 2 NOTE Acte de décès n° 8.
 1 FAMC @F14@
-1 NOTE Inscrite Maria Hermina. La marge de son acte indique son mariage avec Adrien Humbert le 19 juin 1922 à Juvelize. Le fichier des décès ajoute le prénom Germaine.
+1 NOTE Inscrite Maria Hermina. Mariage avec Adrien Humbert le 19 juin 1920 à Juvelize, n° 1. La mention marginale est datée du 25 août 1922. Le fichier des décès ajoute le prénom Germaine.
 1 SOUR @SCJ4@
 1 SOUR @SCF4@
+1 SOUR @SCJ8@
 0 @I900102@ INDI
 1 NAME Alphonse Edmond /CROUVOISIER/
 2 GIVN Alphonse Edmond
@@ -6973,6 +7300,739 @@
 1 NOTE Le corps de l’acte n° 12 le nomme Joseph. La marge donne Georges, prénom de son père. Une seule naissance a été retenue.
 1 SOUR @SCH16@
 1 SOUR @SCH17@
+0 @I902001@ INDI
+1 NAME Nicolas /DOR/
+2 GIVN Nicolas
+2 SURN DOR
+1 SEX M
+1 BIRT
+2 DATE 23 MAR 1869
+2 PLAC Merlebach
+2 SOUR @SMD1@
+1 EVEN
+2 TYPE Reconnaissance et légitimation
+2 DATE 18 OCT 1872
+2 PLAC Merlebach
+2 SOUR @SMD1@
+2 SOUR @SMD2@
+1 FAMC @F9@
+1 NOTE Né à 5 h. Reconnu et légitimé par Pierre Müller et Marie Dor à leur mariage le 18 octobre 1872. La famille le donne pour époux d’Élisabeth Jacquemot.
+1 SOUR @SC@
+0 @I902002@ INDI
+1 NAME Suzanne /MULLER/
+2 GIVN Suzanne
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 19 OCT 1874
+2 SOUR @SC@
+1 FAMC @F9@
+1 NOTE Date familiale. Le tableau lui donne un époux du nom de Gosse.
+1 SOUR @SC@
+0 @I902003@ INDI
+1 NAME Georges /MULLER/
+2 GIVN Georges
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 11 JAN 1876
+2 SOUR @SC@
+1 FAMC @F9@
+1 NOTE Date familiale.
+1 SOUR @SC@
+0 @I902004@ INDI
+1 NAME Louis /MULLER/
+2 GIVN Louis
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 4 JUN 1877
+2 SOUR @SC@
+1 FAMC @F9@
+1 NOTE Date familiale. Époux de Catherine Gradoux selon le tableau.
+1 SOUR @SC@
+0 @I902005@ INDI
+1 NAME Anne /MULLER/
+2 GIVN Anne
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 24 MAR 1879
+2 SOUR @SC@
+1 FAMC @F9@
+1 NOTE Date familiale. Épouse d’Eugène Blasius selon le tableau.
+1 SOUR @SC@
+0 @I902006@ INDI
+1 NAME Mathias /MULLER/
+2 GIVN Mathias
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 12 DEC 1880
+2 SOUR @SC@
+1 FAMC @F9@
+1 NOTE Date familiale.
+1 SOUR @SC@
+0 @I902007@ INDI
+1 NAME Étienne /MULLER/
+2 GIVN Étienne
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE NOV 1882
+2 SOUR @SC@
+1 DEAT
+2 DATE 20 NOV 1882
+2 PLAC Merlebach
+2 SOUR @SMD5@
+1 FAMC @F9@
+1 NOTE Stephan dans l’acte de décès, âgé de seize jours. La famille indique le 3 pour la naissance des jumeaux et le 19 pour le décès de ce garçon.
+1 SOUR @SC@
+0 @I902008@ INDI
+1 NAME Marie /MULLER/
+2 GIVN Marie
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE NOV 1882
+2 SOUR @SC@
+1 DEAT
+2 DATE 9 NOV 1882
+2 PLAC Merlebach
+2 SOUR @SMD4@
+1 FAMC @F9@
+1 NOTE L’acte de décès indique sept jours. La famille la dit jumelle d’Étienne et donne le 3 novembre pour leur naissance.
+1 SOUR @SC@
+0 @I902009@ INDI
+1 NAME Anne Marie /MULLER/
+2 GIVN Anne Marie
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 23 FEB 1884
+2 SOUR @SC@
+1 DEAT
+2 DATE 25 NOV 1896
+2 SOUR @SC@
+1 FAMC @F9@
+1 NOTE Dates familiales.
+1 SOUR @SC@
+0 @I902010@ INDI
+1 NAME Pierre /MULLER/
+2 GIVN Pierre
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 21 JUL 1886
+2 SOUR @SC@
+1 FAMC @F9@
+1 NOTE Date familiale.
+1 SOUR @SC@
+0 @I902011@ INDI
+1 NAME Victorine /MULLER/
+2 GIVN Victorine
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 1 SEP 1888
+2 SOUR @SC@
+1 DEAT
+2 DATE 15 SEP 1888
+2 PLAC Merlebach
+2 SOUR @SMD10@
+1 FAMC @F9@
+1 NOTE La déclaration du père donne quatorze jours à l’enfant.
+1 SOUR @SC@
+0 @I902012@ INDI
+1 NAME Élisabeth /MULLER/
+2 GIVN Élisabeth
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 10 NOV 1890
+2 PLAC Merlebach
+2 SOUR @SMD6@
+1 FAMC @F9@
+1 NOTE Née à 21 h, douze heures avant son frère Henri.
+1 SOUR @SC@
+0 @I902013@ INDI
+1 NAME Henri /MULLER/
+2 GIVN Henri
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 11 NOV 1890
+2 PLAC Merlebach
+2 SOUR @SMD6@
+1 DEAT
+2 DATE 7 APR 1911
+2 SOUR @SC@
+1 FAMC @F9@
+1 NOTE Heinrich dans le registre. Né à 9 h. Décès selon la famille.
+1 SOUR @SC@
+0 @I901001@ INDI
+1 NAME Marie Marguerite /PIEPER/
+2 GIVN Marie Marguerite
+2 SURN PIEPER
+1 SEX F
+1 BIRT
+2 DATE 10 DEC 1901
+2 PLAC Sarreguemines
+2 SOUR @SC@
+2 SOUR @SD@
+2 SOUR @SBR9@
+1 FAMC @F4@
+1 NOTE Dite Maria, épouse de Karl Bechtel. Une légende la situe devant le magasin de son frère Willy.
+1 SOUR @SC@
+1 SOUR @SD@
+1 SOUR @SBR9@
+0 @I901002@ INDI
+1 NAME Pierre Auguste /PIEPER/
+2 GIVN Pierre Auguste
+2 SURN PIEPER
+1 SEX M
+1 BIRT
+2 DATE 23 JAN 1903
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SC@
+2 SOUR @SD@
+2 SOUR @SPP8@
+2 SOUR @SPP2@
+1 DEAT
+2 DATE 7 JUL 1990
+2 PLAC Freyming-Merlebach
+2 SOUR @SC@
+2 SOUR @SD@
+2 SOUR @SPP8@
+2 SOUR @SPP2@
+1 FAMC @F4@
+1 FAMS @F901020@
+1 NOTE Dit Auguste. Le relevé du décès indique l’Allemagne, le tableau familial précise Sarrelouis.
+1 SOUR @SC@
+1 SOUR @SD@
+1 SOUR @SPP8@
+1 SOUR @SPP2@
+0 @I901003@ INDI
+1 NAME Frédéric /PIEPER/
+2 GIVN Frédéric
+2 SURN PIEPER
+1 SEX M
+1 BIRT
+2 DATE 23 JAN 1903
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SC@
+2 SOUR @SD@
+1 DEAT
+2 DATE 23 JAN 1903
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SC@
+2 SOUR @SD@
+1 FAMC @F4@
+1 NOTE Jumeau mort-né de Pierre Auguste. Prénom de mémoire familiale. Le tableau simplifié précise qu’il n’avait pas reçu de prénom à la naissance.
+1 SOUR @SC@
+1 SOUR @SD@
+0 @I901004@ INDI
+1 NAME Pauline Marie /PIEPER/
+2 GIVN Pauline Marie
+2 SURN PIEPER
+1 SEX F
+1 BIRT
+2 DATE OCT 1905
+2 PLAC Merlebach
+2 SOUR @SC@
+2 SOUR @SD@
+2 SOUR @SPP8@
+1 DEAT
+2 DATE 5 OCT 1997
+2 PLAC Freyming-Merlebach
+2 SOUR @SC@
+2 SOUR @SD@
+2 SOUR @SPP8@
+1 FAMC @F4@
+1 NOTE Dite Paula, épouse de Jacob Kreuz. Le relevé du décès donne une naissance le 9, les tableaux familiaux le 7.
+1 SOUR @SC@
+1 SOUR @SD@
+1 SOUR @SPP8@
+0 @I901005@ INDI
+1 NAME Joséphine Élisabeth /PIEPER/
+2 GIVN Joséphine Élisabeth
+2 SURN PIEPER
+1 SEX F
+1 BIRT
+2 DATE 12 DEC 1907
+2 PLAC Merlebach
+2 SOUR @SC@
+2 SOUR @SD@
+1 FAMC @F4@
+1 NOTE Dite Élise.
+1 SOUR @SC@
+1 SOUR @SD@
+0 @I901006@ INDI
+1 NAME Paula Jeanne /PIEPER/
+2 GIVN Paula Jeanne
+2 SURN PIEPER
+1 SEX F
+1 BIRT
+2 DATE 22 SEP 1917
+2 PLAC Merlebach
+2 SOUR @SC@
+2 SOUR @SD@
+2 SOUR @SPP8@
+1 DEAT
+2 DATE 16 FEB 2006
+2 PLAC Freyming-Merlebach
+2 SOUR @SC@
+2 SOUR @SD@
+2 SOUR @SPP8@
+1 FAMC @F4@
+1 NOTE Dite Jeanne ou Jeannelé. Les enfants du premier mariage de son époux ne sont pas inscrits comme ses enfants.
+1 SOUR @SC@
+1 SOUR @SD@
+1 SOUR @SPP8@
+0 @I901007@ INDI
+1 NAME Madeleine Catherine /BABILON/
+2 GIVN Madeleine Catherine
+2 SURN BABILON
+1 SEX F
+1 BIRT
+2 DATE 5 JUN 1904
+2 SOUR @SBR9@
+2 SOUR @SPP3@
+2 SOUR @SPP9@
+1 DEAT
+2 DATE 21 FEB 1983
+2 SOUR @SBR9@
+2 SOUR @SPP3@
+2 SOUR @SPP9@
+1 FAMS @F901020@
+1 NOTE Dates du tableau familial.
+1 SOUR @SBR9@
+1 SOUR @SPP3@
+1 SOUR @SPP9@
+0 @I901008@ INDI
+1 NAME Micheline Catherine Madeleine Augustine /PIEPER/
+2 GIVN Micheline Catherine Madeleine Augustine
+2 SURN PIEPER
+1 SEX F
+1 BIRT
+2 DATE 18 MAR 1928
+2 PLAC Merlebach
+2 SOUR @SPP4@
+2 SOUR @SPP8@
+2 SOUR @SPP12@
+2 SOUR @SBR9@
+2 SOUR @SD2@
+1 DEAT
+2 DATE 6 MAY 2026
+2 PLAC Freyming-Merlebach
+2 SOUR @SPP4@
+2 SOUR @SPP8@
+2 SOUR @SPP12@
+2 SOUR @SBR9@
+2 SOUR @SD2@
+1 FAMC @F901020@
+1 FAMS @F901021@
+1 NOTE Camarade de classe puis nièce par alliance d’Yvette Breyer. Naissance n° 66 et décès n° 87.
+1 SOUR @SPP4@
+1 SOUR @SPP8@
+1 SOUR @SPP12@
+1 SOUR @SBR9@
+1 SOUR @SD2@
+0 @I901009@ INDI
+1 NAME Albert Michel Auguste /PIEPER/
+2 GIVN Albert Michel Auguste
+2 SURN PIEPER
+1 SEX M
+1 BIRT
+2 DATE 18 MAR 1933
+2 PLAC Merlebach
+2 SOUR @SBR9@
+2 SOUR @SPP8@
+2 SOUR @SPP9@
+1 DEAT
+2 DATE 3 MAY 2021
+2 PLAC Sarreguemines
+2 SOUR @SBR9@
+2 SOUR @SPP8@
+2 SOUR @SPP9@
+1 OCCU Couverture, plomberie et zinguerie
+2 SOUR @SENT3@
+2 SOUR @SENT7@
+2 SOUR @SPP9@
+1 FAMC @F901020@
+1 FAMS @F901022@
+1 NOTE Apprenti chez son oncle Willy. Décès n° 249.
+1 SOUR @SBR9@
+1 SOUR @SPP8@
+1 SOUR @SPP9@
+0 @I901010@ INDI
+1 NAME Adrien /THOMAS/
+2 GIVN Adrien
+2 SURN THOMAS
+1 SEX M
+1 BIRT
+2 DATE 20 MAY 1924
+2 SOUR @SBR9@
+2 SOUR @SPP5@
+2 SOUR @SPP12@
+1 DEAT
+2 DATE 30 DEC 1999
+2 SOUR @SBR9@
+2 SOUR @SPP5@
+2 SOUR @SPP12@
+1 FAMS @F901021@
+1 NOTE Dates du tableau familial.
+1 SOUR @SBR9@
+1 SOUR @SPP5@
+1 SOUR @SPP12@
+0 @I901011@ INDI
+1 NAME Monique Suzanne /HOUDART/
+2 GIVN Monique Suzanne
+2 SURN HOUDART
+1 SEX F
+1 BIRT
+2 DATE 26 DEC 1933
+2 PLAC Moussy, Marne, France
+2 SOUR @SPP10@
+2 SOUR @SPP11@
+2 SOUR @SBR9@
+1 DEAT
+2 DATE 3 JAN 2024
+2 PLAC Forbach
+2 SOUR @SPP10@
+2 SOUR @SPP11@
+2 SOUR @SBR9@
+1 OCCU Viticulture
+2 DATE 1991
+2 PLAC Moussy, Marne, France
+2 SOUR @SENT4@
+2 SOUR @SPP13@
+1 FAMS @F901022@
+1 NOTE Son avis et celui de son époux confirment la graphie Houdart. Décès n° 10.
+1 SOUR @SPP10@
+1 SOUR @SPP11@
+1 SOUR @SBR9@
+0 @I901012@ INDI
+1 NAME Jean-Marc Georges Auguste /PIEPER/
+2 GIVN Jean-Marc Georges Auguste
+2 SURN PIEPER
+1 SEX M
+1 BIRT
+2 DATE 7 AUG 1958
+2 PLAC Épernay, Marne, France
+2 SOUR @SPP8@
+2 SOUR @SPP9@
+2 SOUR @SPP10@
+1 DEAT
+2 DATE 10 MAR 2021
+2 PLAC Moussy, Marne, France
+2 SOUR @SPP8@
+2 SOUR @SPP9@
+2 SOUR @SPP10@
+1 SOUR @SENT5@
+1 FAMC @F901022@
+1 FAMS @F910009@
+1 NOTE Décès n° 1. Une activité viticole est inscrite au nom de Jean-Marc Pieper à Moussy le 18 décembre 1998. Identité à contrôler.
+1 SOUR @SPP8@
+1 SOUR @SPP9@
+1 SOUR @SPP10@
+0 @I901013@ INDI
+1 NAME Thierry Albert André /PIEPER/
+2 GIVN Thierry Albert André
+2 SURN PIEPER
+1 SEX M
+1 BIRT
+2 DATE 20 MAR 1960
+2 PLAC Épernay, Marne, France
+2 SOUR @SPP8@
+2 SOUR @SPP9@
+2 SOUR @SPP10@
+1 DEAT
+2 DATE 11 JUL 1982
+2 PLAC Lunéville, Meurthe-et-Moselle, France
+2 SOUR @SPP8@
+2 SOUR @SPP9@
+2 SOUR @SPP10@
+1 FAMC @F901022@
+1 NOTE Décès n° 227, à 22 ans.
+1 SOUR @SPP8@
+1 SOUR @SPP9@
+1 SOUR @SPP10@
+0 @I901014@ INDI
+1 NAME Michel /THOMAS/
+2 GIVN Michel
+2 SURN THOMAS
+1 SEX M
+1 BIRT
+2 DATE 11 DEC 1953
+2 SOUR @SBR9@
+2 SOUR @SC@
+2 SOUR @SPP12@
+1 DEAT
+2 DATE 1956
+2 SOUR @SBR9@
+2 SOUR @SC@
+2 SOUR @SPP12@
+1 FAMC @F901021@
+1 NOTE Le tableau familial et l’avis de sa mère précisent qu’il est mort à trois ans.
+1 SOUR @SBR9@
+1 SOUR @SC@
+1 SOUR @SPP12@
+0 @I910001@ INDI
+1 RESN privacy
+1 NAME Marie-Jeanne /PIEPER/
+2 GIVN Marie-Jeanne
+2 SURN PIEPER
+1 SEX F
+1 BIRT
+2 DATE 21 AUG 1953
+2 SOUR @SB@
+1 FAMC @F2@
+1 SOUR @SB@
+0 @I910002@ INDI
+1 RESN privacy
+1 NAME Henri /PIEPER/
+2 GIVN Henri
+2 SURN PIEPER
+1 SEX M
+1 BIRT
+2 DATE 21 OCT 1955
+2 SOUR @SB@
+1 FAMC @F2@
+1 SOUR @SB@
+0 @I910003@ INDI
+1 RESN privacy
+1 NAME Marie-Claire /PIEPER/
+2 GIVN Marie-Claire
+2 SURN PIEPER
+1 SEX F
+1 BIRT
+2 DATE 25 SEP 1956
+2 SOUR @SB@
+2 SOUR @SW01@
+1 FAMC @F2@
+1 FAMS @F910001@
+1 SOUR @SB@
+1 SOUR @SW01@
+0 @I910004@ INDI
+1 RESN privacy
+1 NAME Charles /MAGER/
+2 GIVN Charles
+2 SURN MAGER
+1 SEX M
+1 BIRT
+2 DATE 12 JUL 1951
+2 SOUR @SW01@
+1 FAMS @F910001@
+1 SOUR @SW01@
+0 @I910005@ INDI
+1 RESN privacy
+1 NAME Fabrice
+2 GIVN Fabrice
+1 SEX M
+1 BIRT
+2 DATE 14 AUG 1976
+2 SOUR @SW01@
+1 FAMC @F910001@
+1 SOUR @SW01@
+0 @I910006@ INDI
+1 RESN privacy
+1 NAME Angèle
+2 GIVN Angèle
+1 SEX F
+1 BIRT
+2 DATE 10 APR 1979
+2 SOUR @SW01@
+1 FAMC @F910001@
+1 FAMS @F910002@
+1 FAMS @F910003@
+1 SOUR @SW01@
+0 @I910007@ INDI
+1 RESN privacy
+1 NAME Sandrine
+2 GIVN Sandrine
+1 SEX F
+1 BIRT
+2 DATE 24 NOV 1980
+2 SOUR @SW01@
+1 FAMC @F910001@
+1 FAMS @F910004@
+1 SOUR @SW01@
+0 @I910008@ INDI
+1 RESN privacy
+1 NAME Jean-Luc /GOSSÉ/
+2 GIVN Jean-Luc
+2 SURN GOSSÉ
+1 SEX M
+1 FAMS @F910002@
+1 SOUR @SW01@
+0 @I910009@ INDI
+1 RESN privacy
+1 NAME Cédric
+2 GIVN Cédric
+1 SEX M
+1 FAMS @F910003@
+1 SOUR @SW01@
+0 @I910010@ INDI
+1 RESN privacy
+1 NAME Fabrice /PIERRARD/
+2 GIVN Fabrice
+2 SURN PIERRARD
+1 SEX M
+1 FAMS @F910004@
+1 SOUR @SW01@
+0 @I910011@ INDI
+1 RESN privacy
+1 NAME Étienne
+2 GIVN Étienne
+1 FAMC @F910002@
+1 SOUR @SW01@
+0 @I910012@ INDI
+1 RESN privacy
+1 NAME Élodie
+2 GIVN Élodie
+1 FAMC @F910002@
+1 SOUR @SW01@
+0 @I910013@ INDI
+1 RESN privacy
+1 NAME Léo
+2 GIVN Léo
+1 FAMC @F910003@
+1 SOUR @SW01@
+0 @I910014@ INDI
+1 RESN privacy
+1 NAME Ève
+2 GIVN Ève
+1 FAMC @F910004@
+1 SOUR @SW01@
+0 @I910015@ INDI
+1 RESN privacy
+1 NAME Rose
+2 GIVN Rose
+1 FAMC @F910004@
+1 SOUR @SW01@
+0 @I910021@ INDI
+1 RESN privacy
+1 NAME Monique
+2 GIVN Monique
+1 SEX F
+1 BIRT
+2 DATE 28 AUG 1949
+2 SOUR @SW04@
+1 FAMC @F901021@
+1 SOUR @SW04@
+0 @I910022@ INDI
+1 RESN privacy
+1 NAME André
+2 GIVN André
+2 NICK Dédé
+1 SEX M
+1 BIRT
+2 DATE 6 JAN 1955
+2 SOUR @SW04@
+1 FAMC @F901021@
+1 FAMS @F910005@
+1 SOUR @SW04@
+0 @I910023@ INDI
+1 RESN privacy
+1 NAME Alain
+2 GIVN Alain
+1 SEX M
+1 BIRT
+2 DATE 23 APR 1963
+2 SOUR @SW04@
+1 FAMC @F901021@
+1 FAMS @F910006@
+1 SOUR @SW04@
+0 @I910024@ INDI
+1 RESN privacy
+1 NAME Marie-Anne /HECTOR/
+2 GIVN Marie-Anne
+2 SURN HECTOR
+1 SEX F
+1 FAMS @F910005@
+1 SOUR @SW04@
+0 @I910025@ INDI
+1 RESN privacy
+1 NAME Nathalie /ALLMANG/
+2 GIVN Nathalie
+2 SURN ALLMANG
+1 SEX F
+1 FAMS @F910006@
+1 SOUR @SW04@
+0 @I910026@ INDI
+1 RESN privacy
+1 NAME Amandine
+2 GIVN Amandine
+1 SEX F
+1 FAMC @F910005@
+1 FAMS @F910007@
+1 SOUR @SW04@
+0 @I910027@ INDI
+1 RESN privacy
+1 NAME Sébastien
+2 GIVN Sébastien
+1 SEX M
+1 FAMC @F910005@
+1 FAMS @F910008@
+1 SOUR @SW04@
+0 @I910028@ INDI
+1 RESN privacy
+1 NAME Nicolas
+2 GIVN Nicolas
+1 FAMC @F910006@
+1 SOUR @SW04@
+0 @I910029@ INDI
+1 RESN privacy
+1 NAME Margaux
+2 GIVN Margaux
+1 FAMC @F910007@
+1 SOUR @SW04@
+0 @I910030@ INDI
+1 RESN privacy
+1 NAME Tiphaine
+2 GIVN Tiphaine
+1 FAMC @F910007@
+1 SOUR @SW04@
+0 @I910031@ INDI
+1 RESN privacy
+1 NAME Florian
+2 GIVN Florian
+1 FAMC @F910008@
+1 SOUR @SW04@
+0 @I910032@ INDI
+1 RESN privacy
+1 NAME Isabelle
+2 GIVN Isabelle
+1 SEX F
+1 FAMC @F901022@
+1 FAMS @F910010@
+1 SOUR @SW02@
+1 SOUR @SPP10@
+0 @I910033@ INDI
+1 RESN privacy
+1 NAME Mathieu
+2 GIVN Mathieu
+1 FAMC @F910009@
+1 SOUR @SW02@
+0 @I910034@ INDI
+1 RESN privacy
+1 NAME Pauline
+2 GIVN Pauline
+1 FAMC @F910009@
+1 SOUR @SW02@
+0 @I910035@ INDI
+1 RESN privacy
+1 NAME Élodie
+2 GIVN Élodie
+1 FAMC @F910010@
+1 SOUR @SW02@
+0 @I910036@ INDI
+1 RESN privacy
+1 NAME Samantha
+2 GIVN Samantha
+1 FAMC @F910010@
+1 SOUR @SW02@
 0 @I900001@ INDI
 1 RESN privacy
 1 NAME Emilie
@@ -6984,8 +8044,10 @@
 1 ASSO @I1@
 2 RELA Frère
 2 SOUR @SFAM@
-1 NOTE Emilie est la sœur de Nicolas Pieper. Son nom de naissance et ses parents ne sont pas précisés.
+1 FAMC @F1@
 1 SOUR @SFAM@
+1 SOUR @SB@
+1 SOUR @SC@
 0 @I900002@ INDI
 1 RESN privacy
 1 NAME Lino /Lohez/
@@ -7032,8 +8094,10 @@
 1 ASSO @I1@
 2 RELA Frère
 2 SOUR @SFAM@
-1 NOTE Elisabeth est la sœur de Nicolas Pieper. Son nom de naissance et ses parents ne sont pas précisés.
+1 FAMC @F1@
 1 SOUR @SFAM@
+1 SOUR @SB@
+1 SOUR @SC@
 0 @I900012@ INDI
 1 RESN privacy
 1 NAME Jérôme /Bender/
@@ -7062,8 +8126,10 @@
 1 ASSO @I1@
 2 RELA Frère
 2 SOUR @SFAM@
-1 NOTE Magali est la sœur de Nicolas Pieper. Son nom de naissance et ses parents ne sont pas précisés.
+1 FAMC @F1@
 1 SOUR @SFAM@
+1 SOUR @SB@
+1 SOUR @SC@
 0 @I900022@ INDI
 1 RESN privacy
 1 NAME Florian /Minaux/
@@ -7085,6 +8151,9 @@
 1 RESN privacy
 1 HUSB @I2@
 1 WIFE @I3@
+1 CHIL @I900001@
+1 CHIL @I900011@
+1 CHIL @I900021@
 1 CHIL @I1@
 1 MARR
 2 DATE 21 JUL 1979
@@ -7092,9 +8161,15 @@
 2 SOUR @SJ1@
 1 SOUR @SA@
 1 SOUR @SJ1@
+1 SOUR @SB@
+1 SOUR @SC@
 0 @F2@ FAM
+1 RESN privacy
 1 HUSB @I4@
 1 WIFE @I5@
+1 CHIL @I910001@
+1 CHIL @I910002@
+1 CHIL @I910003@
 1 CHIL @I2@
 1 MARR
 2 DATE 27 AUG 1952
@@ -7116,11 +8191,19 @@
 1 HUSB @I8@
 1 WIFE @I9@
 1 CHIL @I4@
+1 CHIL @I901001@
+1 CHIL @I901002@
+1 CHIL @I901003@
+1 CHIL @I901004@
+1 CHIL @I901005@
+1 CHIL @I901006@
 1 MARR
 2 DATE 8 FEB 1901
 2 PLAC Sarreguemines
 2 SOUR @SD@
+1 SOUR @SC@
 1 SOUR @SD@
+1 SOUR @SPP1@
 0 @F6@ FAM
 1 HUSB @I12@
 1 WIFE @I13@
@@ -7166,11 +8249,31 @@
 0 @F9@ FAM
 1 HUSB @I18@
 1 WIFE @I19@
+1 CHIL @I902001@
 1 CHIL @I9@
+1 CHIL @I902002@
+1 CHIL @I902003@
+1 CHIL @I902004@
+1 CHIL @I902005@
+1 CHIL @I902006@
+1 CHIL @I902007@
+1 CHIL @I902008@
+1 CHIL @I902009@
+1 CHIL @I902010@
+1 CHIL @I902011@
+1 CHIL @I902012@
+1 CHIL @I902013@
 1 MARR
 2 DATE 18 OCT 1872
 2 PLAC Merlebach
-2 SOUR @SC@
+2 SOUR @SMD2@
+1 SOUR @SMD2@
+1 SOUR @SMD1@
+1 SOUR @SMD3@
+1 SOUR @SMD4@
+1 SOUR @SMD5@
+1 SOUR @SMD6@
+1 SOUR @SMD10@
 1 SOUR @SC@
 0 @F14@ FAM
 1 HUSB @I28@
@@ -7200,6 +8303,7 @@
 2 SOUR @SCH9@
 2 SOUR @SCH10@
 2 SOUR @SH1@
+1 SOUR @SCH19@
 1 SOUR @SCH9@
 1 SOUR @SCH10@
 1 SOUR @SCH1@
@@ -7245,6 +8349,9 @@
 2 DATE 27 APR 1842
 2 PLAC Saint-Avold
 2 SOUR @SM7@
+1 SOUR @SMD2@
+1 SOUR @SLEX2@
+1 SOUR @SMD11@
 1 SOUR @SE@
 1 SOUR @SM7@
 1 SOUR @SM11@
@@ -7258,10 +8365,16 @@
 2 DATE 3 APR 1845
 2 PLAC Hestroff
 2 SOUR @SM9@
+1 SOUR @SMD12@
+1 SOUR @SMD8@
+1 SOUR @SMD7@
+1 SOUR @SMD2@
 1 SOUR @SE@
 1 SOUR @SM9@
 1 SOUR @SM19@
 1 SOUR @SM15@
+1 SOUR @SMD15@
+1 SOUR @SMD16@
 1 SOUR @SM10@
 1 SOUR @SM17@
 0 @F28@ FAM
@@ -7272,6 +8385,7 @@
 2 DATE 10 JAN 1860
 2 SOUR @SC1@
 1 SOUR @SCJ2@
+1 SOUR @SLEX1@
 1 SOUR @SC1@
 1 SOUR @SC2@
 1 SOUR @SC3@
@@ -7284,8 +8398,11 @@
 2 PLAC Moncourt
 2 SOUR @SC1@
 1 SOUR @SCJ2@
+1 SOUR @SCJ10@
+1 SOUR @SLEX1@
 1 SOUR @SC1@
 1 SOUR @SC3@
+1 SOUR @SCJ11@
 0 @F30@ FAM
 1 HUSB @I60@
 1 WIFE @I61@
@@ -7293,13 +8410,17 @@
 1 MARR
 2 DATE 10 JAN 1827
 2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH19@
 2 SOUR @SH6@
+1 SOUR @SCH19@
 1 SOUR @SCH9@
 1 SOUR @SH4@
 1 SOUR @SH2@
 1 SOUR @SH6@
 1 SOUR @SH8@
 1 SOUR @SH11@
+1 SOUR @SCH20@
+1 SOUR @SCH21@
 1 SOUR @SH5@
 1 SOUR @SH17@
 1 SOUR @SH7@
@@ -7349,6 +8470,8 @@
 2 DATE 29 APR 1815
 2 PLAC Saint-Avold
 2 SOUR @SM11@
+1 SOUR @SMD11@
+1 SOUR @SLEX2@
 1 SOUR @SE@
 1 SOUR @SM11@
 1 SOUR @SM12@
@@ -7372,6 +8495,7 @@
 2 DATE 16 MAY 1820
 2 PLAC Hestroff
 2 SOUR @SM15@
+1 SOUR @SMD8@
 1 SOUR @SE@
 1 SOUR @SM15@
 1 SOUR @SM2@
@@ -7382,11 +8506,20 @@
 1 WIFE @I79@
 1 CHIL @I39@
 1 MARR
-2 DATE 30 DEC 1816
+2 DATE 31 DEC 1816
 2 PLAC Merlebach
-2 SOUR @SM17@
+2 SOUR @SMD15@
+2 SOUR @SMD16@
+2 NOTE Le corps du mariage donne le 31, le relevé familial le 30.
+1 SOUR @SMD15@
+1 SOUR @SMD16@
+1 SOUR @SMD14@
+1 SOUR @SMD9@
+1 SOUR @SMD7@
+1 SOUR @SLEX2@
 1 SOUR @SE@
 1 SOUR @SM17@
+1 SOUR @SGEO1@
 0 @F56@ FAM
 1 HUSB @I112@
 1 WIFE @I113@
@@ -7432,6 +8565,7 @@
 1 HUSB @I120@
 1 WIFE @I121@
 1 CHIL @I60@
+1 SOUR @SCH19@
 1 SOUR @SH4@
 1 SOUR @SH11@
 0 @F61@ FAM
@@ -7441,7 +8575,11 @@
 1 MARR
 2 DATE 16 SEP 1805
 2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH21@
 2 SOUR @SH7@
+1 SOUR @SCH20@
+1 SOUR @SCH21@
+1 SOUR @SCH19@
 1 SOUR @SH5@
 1 SOUR @SH7@
 1 SOUR @SH8@
@@ -7512,11 +8650,15 @@
 0 @F78@ FAM
 1 WIFE @I157@
 1 CHIL @I78@
+1 SOUR @SMD15@
+1 SOUR @SMD9@
 1 SOUR @SE@
 0 @F79@ FAM
 1 HUSB @I158@
 1 WIFE @I159@
 1 CHIL @I79@
+1 SOUR @SMD15@
+1 SOUR @SMD14@
 1 SOUR @SE@
 0 @F112@ FAM
 1 HUSB @I224@
@@ -7587,12 +8729,16 @@
 1 HUSB @I244@
 1 WIFE @I245@
 1 CHIL @I122@
+1 SOUR @SCH21@
 1 SOUR @SH5@
 1 SOUR @SH11@
 1 SOUR @SH8@
 0 @F123@ FAM
 1 HUSB @I246@
+1 WIFE @I247@
 1 CHIL @I123@
+1 SOUR @SCH21@
+1 SOUR @SCH20@
 1 SOUR @SH5@
 1 SOUR @SH14@
 1 SOUR @SH15@
@@ -7617,6 +8763,8 @@
 1 HUSB @I254@
 1 WIFE @I255@
 1 CHIL @I127@
+1 SOUR @SCH22@
+1 SOUR @SCH18@
 1 SOUR @SCH15@
 0 @F132@ FAM
 1 HUSB @I264@
@@ -8839,6 +9987,135 @@
 1 CHIL @I67672@
 1 NOTE Filiation incertaine dans la branche de Mayeten Breinings. Vérifier la chronologie et les actes.
 1 SOUR @SSR13@
+0 @F901020@ FAM
+1 HUSB @I901002@
+1 WIFE @I901007@
+1 CHIL @I901008@
+1 CHIL @I901009@
+1 MARR
+2 DATE 9 MAY 1927
+2 PLAC Merlebach
+2 SOUR @SPP2@
+2 SOUR @SPP3@
+2 SOUR @SBR9@
+2 SOUR @SPP9@
+1 SOUR @SPP2@
+1 SOUR @SPP3@
+1 SOUR @SBR9@
+1 SOUR @SPP9@
+0 @F901021@ FAM
+1 RESN privacy
+1 HUSB @I901010@
+1 WIFE @I901008@
+1 CHIL @I910021@
+1 CHIL @I901014@
+1 CHIL @I910022@
+1 CHIL @I910023@
+1 MARR
+2 DATE 21 MAY 1948
+2 PLAC Merlebach
+2 SOUR @SW04@
+2 SOUR @SPP5@
+2 SOUR @SBR9@
+2 SOUR @SPP12@
+1 SOUR @SW04@
+1 SOUR @SPP5@
+1 SOUR @SBR9@
+1 SOUR @SPP12@
+0 @F901022@ FAM
+1 RESN privacy
+1 HUSB @I901009@
+1 WIFE @I901011@
+1 CHIL @I901012@
+1 CHIL @I901013@
+1 CHIL @I910032@
+1 MARR Y
+2 SOUR @SW02@
+2 SOUR @SPP9@
+2 SOUR @SPP10@
+2 SOUR @SBR9@
+1 SOUR @SW02@
+1 SOUR @SPP9@
+1 SOUR @SPP10@
+1 SOUR @SBR9@
+0 @F910001@ FAM
+1 RESN privacy
+1 HUSB @I910004@
+1 WIFE @I910003@
+1 CHIL @I910005@
+1 CHIL @I910006@
+1 CHIL @I910007@
+1 MARR
+2 DATE 12 OCT 1974
+2 PLAC Merlebach
+2 SOUR @SW01@
+1 SOUR @SW01@
+0 @F910002@ FAM
+1 RESN privacy
+1 HUSB @I910008@
+1 WIFE @I910006@
+1 CHIL @I910011@
+1 CHIL @I910012@
+1 MARR Y
+2 SOUR @SW01@
+1 SOUR @SW01@
+0 @F910003@ FAM
+1 RESN privacy
+1 HUSB @I910009@
+1 WIFE @I910006@
+1 CHIL @I910013@
+1 SOUR @SW01@
+0 @F910004@ FAM
+1 RESN privacy
+1 HUSB @I910010@
+1 WIFE @I910007@
+1 CHIL @I910014@
+1 CHIL @I910015@
+1 MARR Y
+2 SOUR @SW01@
+1 SOUR @SW01@
+0 @F910005@ FAM
+1 RESN privacy
+1 HUSB @I910022@
+1 WIFE @I910024@
+1 CHIL @I910026@
+1 CHIL @I910027@
+1 MARR Y
+2 SOUR @SW04@
+1 SOUR @SW04@
+0 @F910006@ FAM
+1 RESN privacy
+1 HUSB @I910023@
+1 WIFE @I910025@
+1 CHIL @I910028@
+1 MARR Y
+2 SOUR @SW04@
+1 DIV Y
+2 SOUR @SW04@
+1 SOUR @SW04@
+0 @F910007@ FAM
+1 RESN privacy
+1 WIFE @I910026@
+1 CHIL @I910029@
+1 CHIL @I910030@
+1 SOUR @SW04@
+0 @F910008@ FAM
+1 RESN privacy
+1 HUSB @I910027@
+1 CHIL @I910031@
+1 SOUR @SW04@
+0 @F910009@ FAM
+1 RESN privacy
+1 HUSB @I901012@
+1 CHIL @I910033@
+1 CHIL @I910034@
+1 SOUR @SW02@
+0 @F910010@ FAM
+1 RESN privacy
+1 WIFE @I910032@
+1 CHIL @I910035@
+1 CHIL @I910036@
+1 SOUR @SW02@
 0 @F900001@ FAM
 1 RESN privacy
 1 HUSB @I900002@
@@ -8863,15 +10140,20 @@
 1 NOTE Coparents cités par Nicolas. Aucun renseignement sur un mariage.
 1 SOUR @SFAM@
 0 @SA@ SOUR
-1 TITL Saint-Avold • Naissance n° 1239 de 1992, copie du 4 mars 2013 · fonds privé
+1 TITL Saint-Avold • Naissance n° 1239 de 1992, copie du 4 mars 2013, extrait A01
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md
 0 @SB@ SOUR
-1 TITL Famille • Mariage Pieper–Breyer, tableau du 15 décembre 2014 · fonds privé
+1 TITL Famille • Mariage Pieper–Breyer, W03, tableau du 15 décembre 2014
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03
 0 @SC@ SOUR
-1 TITL Famille • Enfants Pieper et descendance Muller–Dorr, 15 décembre 2014 · fonds privé
+1 TITL Famille • Enfants Pieper et descendance Muller–Dorr, W05 et W06, 15 décembre 2014
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w05
 0 @SD@ SOUR
-1 TITL Famille • Descendance Pieper–Muller et portraits, 21 décembre 2014 · fonds privé
+1 TITL Famille • Descendance Pieper–Muller et portraits, W12, 21 décembre 2014
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w12
 0 @SE@ SOUR
-1 TITL Famille • Ancêtres Muller, liste du 5 avril 2013, transmise en 2014 · fonds privé
+1 TITL Famille • Ancêtres Muller, liste du 5 avril 2013, transmise en 2014
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md
 1 NOTE Compilation familiale. Les numéros d’origine diffèrent des numéros Sosa de Nicolas.
 0 @SF@ SOUR
 1 TITL Le Républicain Lorrain • Avis de Gérard Pieper, 24 août 2016
@@ -9073,7 +10355,8 @@
 1 TITL Geneanet • Christine Fuchs, arbre nguillin
 1 NOTE https://gw.geneanet.org/nguillin?lang=en&m=A&n=fuchs&p=christine&t=Z&v=12&birth=on&death=on&birth_place=on&death_place=on
 0 @SL9@ SOUR
-1 TITL Sarreguemines • Décès de Lucien Leydinger, acte 64/2022, copie intégrale du 8 février · fonds privé
+1 TITL Sarreguemines • Décès de Lucien Leydinger, acte 64/2022, copie du 8 février, extrait A02
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md
 0 @SJ1@ SOUR
 1 TITL Document notarié familial • Mariage de Gérard et Chantal, mention du 21 juillet 1979 · fonds privé
 0 @ST1@ SOUR
@@ -9091,7 +10374,8 @@
 1 TITL Le Républicain Lorrain • M. Lucien Leydinger, 4 février 2022
 1 NOTE https://www.republicain-lorrain.fr/societe/2022/02/04/m-lucien-leydinger
 0 @SD2@ SOUR
-1 TITL Famille • Photographies et légendes des fichiers Word du 21 décembre 2014 · fonds privé
+1 TITL Famille • Photographies et légendes des fichiers Word de décembre 2014
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/Photographies.md
 0 @SP10@ SOUR
 1 TITL Geneanet • André Thomas, Frédéric Guillaume dit Willy Pieper
 1 NOTE https://gw.geneanet.org/anthomas?lang=fr&n=pieper&p=frederic+guillaume+dit+willy
@@ -9202,7 +10486,8 @@
 1 TITL Insee • Décès de 1997, fichier texte, entrée BREYER*MARGUERITE YVETTE, Forbach n° 00379
 1 NOTE https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/
 0 @SBR9@ SOUR
-1 TITL Famille • Tableaux Pieper–Babilon et Thomas–Pieper et montage photographique de Willy, 15 décembre 2014 · fonds privé
+1 TITL Famille • Tableaux Pieper–Babilon et Thomas–Pieper et montage photographique de Willy, 15 décembre 2014
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07
 0 @SLY1@ SOUR
 1 TITL AD Moselle • Freyming, table des mariages, Émile Pierre Leydinger, 22 août 1928, n° 50, à gauche · 9 NUM /8E243, vue 295
 1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295
@@ -9334,8 +10619,10 @@
 1 NOTE https://commons.wikimedia.org/wiki/File:Puits_de_Reumaux.jpg
 0 @SMIN4@ SOUR
 1 TITL Image’Est • Daniel Delboy, École (Freyming-Merlebach), Sainte-Barbe, 1920–1930, FI-0189-0109, fonds Dominique Moneret
+1 NOTE https://www.image-est.fr/fiche-documentaire-ecole-freyming-merlebach-1442-2905-2-0.html
 0 @SMIN5@ SOUR
 1 TITL Image’Est • Daniel Delboy, Puits Remaux (Freyming-Merlebach), 1920–1930, FI-0189-0105, fonds Dominique Moneret
+1 NOTE https://www.image-est.fr/fiche-documentaire-puits-remaux-freyming-merlebach-1284-2907-2-0.html
 0 @SCH9@ SOUR
 1 TITL Archives d’Alsace • Riedseltz, mariage Hübsch–Stübel du 4 octobre 1879, n° 7, vue 10
 1 NOTE https://archives67.alsace.eu/ark:/78665/2060135/img:FRAD067_0098NUM40003860_10
@@ -9384,4 +10671,185 @@
 0 @SCH17@ SOUR
 1 TITL Archives d’Alsace • Riedseltz, table décennale, Klein, ligne 324 à comparer au corps de l’acte, vue 7
 1 NOTE https://archives67.alsace.eu/ark:/78665/2059826/img:FRAD067_0098NUM40000100_07
+0 @SENT1@ SOUR
+1 TITL Répertoire Sirene • Yvette Marguerite Pieper née Breyer, 1988–1993, SIREN 349922526
+1 NOTE https://recherche-entreprises.api.gouv.fr/search?q=349922526
+0 @SENT2@ SOUR
+1 TITL Répertoire Sirene • Guillaume Pieper, 1959–1988, SIREN 655972875
+1 NOTE https://recherche-entreprises.api.gouv.fr/search?q=655972875
+0 @SENT3@ SOUR
+1 TITL Répertoire Sirene • Albert Pieper, 1958–1991, SIREN 655870764
+1 NOTE https://recherche-entreprises.api.gouv.fr/search?q=655870764
+0 @SENT4@ SOUR
+1 TITL Répertoire Sirene • Monique Suzanne Pieper née Houdart, viticulture à Moussy, SIREN 380852269
+1 NOTE https://recherche-entreprises.api.gouv.fr/search?q=380852269
+0 @SENT5@ SOUR
+1 TITL Répertoire Sirene • Jean-Marc Pieper, viticulture à Moussy, SIREN 422771485
+1 NOTE https://recherche-entreprises.api.gouv.fr/search?q=422771485
+0 @SENT6@ SOUR
+1 TITL Insee • Nomenclatures d’activités, NAF rév. 1, rubriques 45.2J et 01.1G
+1 NOTE https://www.insee.fr/fr/statistiques/fichier/2408180/CITI_NACE_NAFrev1_2003.pdf
+0 @SENT7@ SOUR
+1 TITL Légifrance • Convention nationale du bâtiment du 8 octobre 1990, rubrique 55.72, couverture et plomberie
+1 NOTE https://www.legifrance.gouv.fr/conv_coll/id/KALISCTA000005735937/
+0 @SPP8@ SOUR
+1 TITL Insee • Décès de la famille Pieper, relevés par Acte-Décès
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-pieper
+0 @SPP9@ SOUR
+1 TITL Le Républicain Lorrain • Albert Pieper, avis, portrait et souvenir de clients, 5 mai 2021
+1 NOTE https://www.libramemoria.com/defunts/pieper-albert-/9bbfb306037e4923bc21e773b443313b
+0 @SPP10@ SOUR
+1 TITL Le Républicain Lorrain • Monique Pieper née Houdart, avis et portrait, 4 janvier 2024
+1 NOTE https://www.libramemoria.com/defunts/pieper-monique-/03b113f2ec244976af4c7541bfde871f
+0 @SPP11@ SOUR
+1 TITL Insee • Monique Suzanne Houdart, Forbach, n° 10 en 2024, relevé Acte-Décès
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-houdart
+0 @SPP12@ SOUR
+1 TITL Le Républicain Lorrain • Micheline Thomas née Pieper, avis et nécrologie, 8 mai 2026
+1 NOTE https://www.libramemoria.com/defunts/thomas-micheline/7ea3e50fa81a4ba0a155d48669848101
+0 @SPP13@ SOUR
+1 TITL Insee • Culture de la vigne, NAF 01.21Z
+1 NOTE https://www.insee.fr/fr/metadonnees/nafr2/sousClasse/01.21Z
+0 @SLY9@ SOUR
+1 TITL Pompes funèbres Burkhard • Anne Rose Pister née Leydinger, 16 février 2025
+1 NOTE https://avis-de-deces.pompes-funebres-burkhard.fr/avis-de-deces/anne-rose-pister-forbach-735fd2b5
+0 @SLY10@ SOUR
+1 TITL Insee • Herbert Pierre Pawlak, décès à Saint-Avold en 2023, n° 61, relevé Acte-Décès
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-pawlak
+0 @SBR19@ SOUR
+1 TITL AD Moselle • Merlebach, table des mariages, Marcel Lucas et Juliette Breyer, 26 avril 1946, n° 27 · 9 NUM /8E462, vue 499
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/499
+0 @SCH18@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, mariage de Jacques Siegfried et Marguerite Lux, le 28 juillet 1809, vue 8
+1 NOTE https://archives67.alsace.eu/ark:/78665/2060061/img:FRAD067_0098NUM40000920_08
+0 @SCH19@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, mariage de Michel Hübsch et Marie Ève Kolb le 10 janvier 1827, n° 1, vue 3
+1 NOTE https://archives67.alsace.eu/ark:/78665/2060080/img:FRAD067_0098NUM40001780_03
+0 @SLY11@ SOUR
+1 TITL AD Moselle • Merlebach, naissance de Herbert Pawlak, 18 octobre 1941, n° 223 · 9 NUM /8E462, vue 375
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/375
+0 @SLY12@ SOUR
+1 TITL AD Moselle • Merlebach, décès d’Hélène Leydinger, 4 novembre 1935, n° 58 · 9 NUM /8E462, vue 420
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/420
+0 @SLY13@ SOUR
+1 TITL AD Moselle • Merlebach, mariage de Charles Jacques Leydinger, 10 avril 1931, n° 23 · 9 NUM /8E462, vue 309
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309
+0 @SLY14@ SOUR
+1 TITL AD Moselle • Freyming, mariage de Louis Leydinger, 30 octobre 1936, n° 47 · 9 NUM /8E243, vue 382
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382
+0 @SLY15@ SOUR
+1 TITL AD Moselle • Freyming, mariage de Pierre Jean Leydinger, 4 novembre 1949, n° 104 · 9 NUM /8E243, vue 479
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/479
+0 @SLY16@ SOUR
+1 TITL AD Moselle • Freyming, mariage de Marie Rose Moser, 4 novembre 1949, n° 104 · 9 NUM /8E243, vue 483
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/483
+0 @SCH20@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, décès de Marguerite Heintz, 13 février 1834, n° 8, vue 4
+1 NOTE https://archives67.alsace.eu/ark:/78665/2060216/img:FRAD067_0098NUM40002070_04
+0 @SCH21@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, mariage Kolb–Heintz, 29 fructidor an XIII, à droite, vue 6
+1 NOTE https://archives67.alsace.eu/ark:/78665/2060057/img:FRAD067_0098NUM40000740_6
+0 @SCH22@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, mariage de Maria Eva Siegfried, an XIII, à gauche, vue 7
+1 NOTE https://archives67.alsace.eu/ark:/78665/2060057/img:FRAD067_0098NUM40000740_7
+0 @SCH23@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, fin du registre des naissances de 1886, à confronter à la notice d’Alphonse, vue 22
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059937/img:FRAD067_0098NUM40004120_22
+0 @SCH24@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, fin du registre des naissances de 1886, à confronter à la notice d’Alphonse, vue 23
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059937/img:FRAD067_0098NUM40004120_23
+0 @SMD1@ SOUR
+1 TITL AD Moselle • Merlebach, naissance de Nicolas Dor, 23 mars 1869, n° 11, à droite, et mention de légitimation · 9 NUM /462EC3, vue 730
+1 NOTE https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/730
+0 @SMD2@ SOUR
+1 TITL AD Moselle • Merlebach, mariage de Peter Müller et Marie Dor, 18 octobre 1872, n° 7, à gauche · 9 NUM /462EC4, vue 8
+1 NOTE https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/8
+0 @SMD3@ SOUR
+1 TITL AD Moselle • Merlebach, naissance de Margaretha Müller le 20 juillet 1873, acte n° 8 du 21, en bas à droite · 9 NUM /462EC6, vue 51
+1 NOTE https://www.archives57.com/ark:/23948/1460640.1825804/dao/0/51
+0 @SMD4@ SOUR
+1 TITL AD Moselle • Merlebach, décès de Marie Müller, 9 novembre 1882, n° 14, à gauche · 9 NUM /462EC4, vue 436
+1 NOTE https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/436
+0 @SMD5@ SOUR
+1 TITL AD Moselle • Merlebach, décès de Stephan Müller, 20 novembre 1882, n° 17, à droite · 9 NUM /462EC4, vue 437
+1 NOTE https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/437
+0 @SMD6@ SOUR
+1 TITL AD Moselle • Merlebach, naissances d’Elisabeth et Heinrich Müller les 10 et 11 novembre 1890, n° 20 et 21 · 9 NUM /462EC4, vue 881
+1 NOTE https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/881
+0 @SLEX1@ SOUR
+1 TITL Maisons de Strasbourg • Lexique des métiers et fonctions, entrées Tagner et Maurer
+1 NOTE https://www.maisons-de-strasbourg.fr/histoire/lexique/metiers-et-fonctions/
+0 @SMD7@ SOUR
+1 TITL AD Moselle • Merlebach, décès de Viktorin Manck, épouse de Johann Jakob Dorr, 26 janvier 1889, n° 4, à gauche · 9 NUM /462EC4, vue 856
+1 NOTE https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/856
+0 @SMD8@ SOUR
+1 TITL AD Moselle • Merlebach, décès de Jakob Dor le 27 février 1895, n° 9 du 14 mars, marge du feuillet de droite · 9 NUM /462EC7, vue 34
+1 NOTE https://www.archives57.com/ark:/23948/1494953.1825805/dao/0/34
+0 @SMD9@ SOUR
+1 TITL AD Moselle • Merlebach, décès de Nikolaus Manck le 9 mai 1880, n° 9 du 10 mai, à droite · 9 NUM /462EC4, vue 380
+1 NOTE https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/380
+0 @SMD10@ SOUR
+1 TITL AD Moselle • Merlebach, décès de Victorine Müller le 15 septembre 1888, n° 13, à droite · 9 NUM /462EC4, vue 795
+1 NOTE https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/795
+0 @SMD11@ SOUR
+1 TITL AD Moselle • Merlebach, décès de Franz Müller le 9 octobre 1888, n° 14 du 10 octobre, à gauche · 9 NUM /462EC4, vue 797
+1 NOTE https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/797
+0 @SCJ8@ SOUR
+1 TITL AD Moselle • Juvelize, table des actes, mariage de Marie Germaine Crouvoisier et Adrien Humbert, 19 juin 1920, n° 1, à gauche · 9 NUM /8E358, vue 59
+1 NOTE https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/59
+0 @SCJ9@ SOUR
+1 TITL AD Moselle • Juvelize, table des actes, naissances d’Eugen Hubert Crouvoisier en 1905 et d’Eugen Crouvoisier en 1911, n° 7 chacune, à droite · 9 NUM /8E358, vue 53
+1 NOTE https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53
+0 @SCJ10@ SOUR
+1 TITL AD Moselle • Juvelize, naissance d’Adèle Crouvoisier, 23 février 1917, n° 1, et décès d’Alfons Robert, 22 mars 1911, n° 2 · 9 NUM /8E358, vue 57
+1 NOTE https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/57
+0 @SMD12@ SOUR
+1 TITL AD Moselle • Merlebach, naissance de Marie Dor, 21 juin 1845, n° 24, et rectification en marge du 16 octobre 1872 · 9 NUM /462EC3, vue 12
+1 NOTE https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/12
+0 @SMD13@ SOUR
+1 TITL AD Moselle • Merlebach, table annuelle de 1845, Jacques Dor, le 21 juin, à droite · 9 NUM /462EC3, vue 18
+1 NOTE https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/18
+0 @SMD14@ SOUR
+1 TITL AD Moselle • Merlebach, décès de Catherine Bour, 20 octobre 1862, n° 46, en haut à gauche · 9 NUM /462EC3, vue 474
+1 NOTE https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/474
+0 @SMD15@ SOUR
+1 TITL AD Moselle • Merlebach, mariage Manck et Bour, 31 décembre 1816, début à droite · 9 NUM /462EC2, vue 169
+1 NOTE https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/169
+0 @SMD16@ SOUR
+1 TITL AD Moselle • Merlebach, mariage Manck et Bour, 31 décembre 1816, suite à gauche · 9 NUM /462EC2, vue 170
+1 NOTE https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/170
+0 @SLEX2@ SOUR
+1 TITL Cercle généalogique de Metz et de Moselle • Dictionnaire des métiers allemand–français, Bergmann, Grenzaufseher et Nagelschmied
+1 NOTE https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/metiers-allemands.pdf
+0 @SCJ11@ SOUR
+1 TITL AD Moselle • Juvelize, table des décès de 1917, Marie Sophie Guépratte et Robert, n° 4, 20 avril · 9 NUM /8E358, vue 60
+1 NOTE https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/60
+0 @SGEO1@ SOUR
+1 TITL GeoNames • Naßweiler, Sarre, Allemagne, repère cartographique 2866992
+1 NOTE https://www.geonames.org/2866992/nassweiler.html
+0 @SMD17@ SOUR
+1 TITL AD Moselle • Merlebach, jugement de rectification de la naissance de Marie Dor, transcription n° 34 du 16 octobre 1872 · 9 NUM /462EC6, vue 32
+1 NOTE https://www.archives57.com/ark:/23948/1460640.1825804/dao/0/32
+0 @SW01@ SOUR
+1 TITL Famille • Tableau Mager–Pieper du 15 décembre 2014
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w01
+0 @SW02@ SOUR
+1 TITL Famille • Descendance Pieper–Babilon, 15 décembre 2014
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w02
+0 @SW04@ SOUR
+1 TITL Famille • Les Thomas et les Pieper, 15 décembre 2014
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w04
+0 @SW11@ SOUR
+1 TITL Famille • Communion chez les Pieper–Babilon, cinq tirages transmis en 2014
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w11
+0 @SW15@ SOUR
+1 TITL Famille • Mariage de Madeleine et Auguste en 1927
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w15
+0 @SW07@ SOUR
+1 TITL Famille • Montage de Willy, légende et photographie de la devanture
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07
+0 @SREC1@ SOUR
+1 TITL Souvenir de Monique • Voyage à Sarrelouis, témoignage transmis à Nicolas le 15 décembre 2014
+0 @SMAG@ SOUR
+1 TITL Témoignage de Nicolas Pieper • Le terrain traversant du 10 rue Saint-Exupéry à Merlebach et le magasin de Willy
 0 TRLR

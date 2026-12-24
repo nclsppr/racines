@@ -2,15 +2,15 @@
 
 Les numéros Sosa renvoient à la personne dans l’éventail. Les mentions d’un même événement dans plusieurs arbres peuvent provenir d’un seul relevé. Les références aux archives indiquent aussi des registres à consulter. Une cote repérée ne prouve pas une filiation.
 
-Les copies privées et les liens vers la messagerie sont dans le fonds chiffré remis séparément au propriétaire. Une référence peut être un témoignage oral ou écrit, sans page web ni acte numérisé.
+Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’actes et les 23 tirages sont consultables dans le dépôt. Les copies intégrales et la correspondance originale restent dans la sauvegarde du propriétaire. Une référence peut être un témoignage oral ou écrit, sans page web ni acte numérisé.
 
 | Code | Source | Fiches liées |
 | --- | --- | --- |
-| A | Saint-Avold • Naissance n° 1239 de 1992, copie du 4 mars 2013 · fonds privé | 3 |
-| B | Famille • Mariage Pieper–Breyer, tableau du 15 décembre 2014 · fonds privé | 5 |
-| C | Famille • Enfants Pieper et descendance Muller–Dorr, 15 décembre 2014 · fonds privé | 5 |
-| D | Famille • Descendance Pieper–Muller et portraits, 21 décembre 2014 · fonds privé | 4 |
-| E | Famille • Ancêtres Muller, liste du 5 avril 2013, transmise en 2014 · fonds privé | 140 |
+| A | [Saint-Avold • Naissance n° 1239 de 1992, copie du 4 mars 2013, extrait A01](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md) | 3 |
+| B | [Famille • Mariage Pieper–Breyer, W03, tableau du 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) | 5 |
+| C | [Famille • Enfants Pieper et descendance Muller–Dorr, W05 et W06, 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w05) | 7 |
+| D | [Famille • Descendance Pieper–Muller et portraits, W12, 21 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w12) | 4 |
+| E | [Famille • Ancêtres Muller, liste du 5 avril 2013, transmise en 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md) | 140 |
 | F | [Le Républicain Lorrain • Avis de Gérard Pieper, 24 août 2016](https://www.libramemoria.com/defunts/pieper-gerard/81e67f6fbb2c4f71a8bb9e31945afec3) | 2 |
 | G | [Insee • Fichier des décès de 2016, Forbach n° 375 • via Libra Memoria](https://www.libramemoria.com/defunts/pieper-gerard/723603985c584c4ca5f65e83b6c13a33) | 1 |
 | H | [Insee • Fichier des décès de 1988, Freyming-Merlebach n° 301 • via Libra Memoria](https://www.libramemoria.com/defunts/pieper-friederic/a8a7f83a709445f88c6e213e1881e862) | 1 |
@@ -78,14 +78,14 @@ Les copies privées et les liens vers la messagerie sont dans le fonds chiffré 
 | H21 | [Geneanet • Ascendance de Barbara Schatz, arbre frajul1319](https://gw.geneanet.org/frajul1319?lang=en&m=A&n=schatz&p=maria+barbara&t=Z&v=12&birth=on&death=on&birth_place=on&death_place=on) | 3 |
 | H22 | [Geneanet • Christine Fuchs, arbre de Didier Ott](https://gw.geneanet.org/dott?lang=en&m=A&n=fuchs&oc=2&p=christine&t=Z&v=12&birth=on&death=on&birth_place=on&death_place=on) | 3 |
 | H23 | [Geneanet • Christine Fuchs, arbre nguillin](https://gw.geneanet.org/nguillin?lang=en&m=A&n=fuchs&p=christine&t=Z&v=12&birth=on&death=on&birth_place=on&death_place=on) | 3 |
-| L9 | Sarreguemines • Décès de Lucien Leydinger, acte 64/2022, copie intégrale du 8 février · fonds privé | 4 |
+| L9 | [Sarreguemines • Décès de Lucien Leydinger, acte 64/2022, copie du 8 février, extrait A02](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md) | 4 |
 | J1 | Document notarié familial • Mariage de Gérard et Chantal, mention du 21 juillet 1979 · fonds privé | 3 |
 | T1 | [Geneanet • Stèle Leydinger et Walter, rue de France, attribution à vérifier](https://en.geneanet.org/cemetery/view/13870251/persons/) | 2 |
 | T2 | [Ville de Freyming-Merlebach • Cimetière de Hochwald, rue de France](https://www.freyming-merlebach.fr/Votre-mairie/Vos-demarches/Etat-Civil-Population-Elections/Deces.html#cimetieres) | 2 |
 | R1 | [Le Républicain Lorrain • Sauvetage au puits Reumaux, éditions des 11 et 12 avril 1962, reprises le 21 février 2015 avec les photographies](https://www.republicain-lorrain.fr/actualite/2015/02/21/drame-minier-au-denouement-heureux-les-emmures-de-merlebach-en-1962) | 1 |
 | R2 | Témoignage de Nicolas • Identification de son grand-père comme le mineur secouru avec René Pfeiffer en 1962 | 1 |
 | R3 | [Le Républicain Lorrain • M. Lucien Leydinger, 4 février 2022](https://www.republicain-lorrain.fr/societe/2022/02/04/m-lucien-leydinger) | 1 |
-| D2 | Famille • Photographies et légendes des fichiers Word du 21 décembre 2014 · fonds privé | 4 |
+| D2 | [Famille • Photographies et légendes des fichiers Word de décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/Photographies.md) | 4 |
 | P10 | [Geneanet • André Thomas, Frédéric Guillaume dit Willy Pieper](https://gw.geneanet.org/anthomas?lang=fr&n=pieper&p=frederic+guillaume+dit+willy) | 1 |
 | P11 | [Archion • Lenzen, baptêmes 1763–1793, cote 24139/1 et registre général 24138. Catalogue consulté, images sur abonnement.](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen) | 3 |
 | P12 | [Geneanet • sichel57, Christian Pieper](https://gw.geneanet.org/sichel57?lang=en&n=pieper&p=christian) | 1 |
@@ -122,7 +122,7 @@ Les copies privées et les liens vers la messagerie sont dans le fonds chiffré 
 | BR6 | [AD Moselle • Merlebach, table des naissances, Catherine Breyer, 10 janvier 1935, n° 4 · 9 NUM /8E462, vue 350](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/350) | 1 |
 | BR7 | [Insee • Décès de Juliette et Catherine Irène Breyer, relevés par Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-breyer) | 1 |
 | BR8 | [Insee • Décès de 1997, fichier texte, entrée BREYER*MARGUERITE YVETTE, Forbach n° 00379](https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/) | 1 |
-| BR9 | Famille • Tableaux Pieper–Babilon et Thomas–Pieper et montage photographique de Willy, 15 décembre 2014 · fonds privé | 4 |
+| BR9 | [Famille • Tableaux Pieper–Babilon et Thomas–Pieper et montage photographique de Willy, 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) | 4 |
 | LY1 | [AD Moselle • Freyming, table des mariages, Émile Pierre Leydinger, 22 août 1928, n° 50, à gauche · 9 NUM /8E243, vue 295](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) | 3 |
 | LY2 | [AD Moselle • Freyming, table des mariages, Rose Walter, 22 août 1928, n° 50, à droite · 9 NUM /8E243, vue 308](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) | 3 |
 | LY3 | [AD Moselle • Merlebach, table des naissances, Lucien Leydinger, 30 août 1936, n° 116, à gauche · 9 NUM /8E462, vue 368](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) | 3 |
@@ -166,8 +166,8 @@ Les copies privées et les liens vers la messagerie sont dans le fonds chiffré 
 | MIN1 | [Houillères du Bassin de Lorraine • L’épopée du charbon à Freyming-Merlebach, septembre 2003, p. 7, les cités Sainte-Barbe et Hochwald](https://www.declic-communication.fr/wp-content/uploads/2021/10/BrochureFinDuCharbonAFreymingMerlebachHistoireDhommes_compressed.pdf#page=9) | 2 |
 | MIN2 | [Houillères du Bassin de Lorraine • L’épopée du charbon à Freyming-Merlebach, septembre 2003, p. 15, le siège de Merlebach et les apprentis](https://www.declic-communication.fr/wp-content/uploads/2021/10/BrochureFinDuCharbonAFreymingMerlebachHistoireDhommes_compressed.pdf#page=17) | 1 |
 | MIN3 | [Alain meier • Puits de Reumaux, photographie du 3 octobre 2017, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Puits_de_Reumaux.jpg) | 1 |
-| MIN4 | Image’Est • Daniel Delboy, École (Freyming-Merlebach), Sainte-Barbe, 1920–1930, FI-0189-0109, fonds Dominique Moneret | 1 |
-| MIN5 | Image’Est • Daniel Delboy, Puits Remaux (Freyming-Merlebach), 1920–1930, FI-0189-0105, fonds Dominique Moneret | 1 |
+| MIN4 | [Image’Est • Daniel Delboy, École (Freyming-Merlebach), Sainte-Barbe, 1920–1930, FI-0189-0109, fonds Dominique Moneret](https://www.image-est.fr/fiche-documentaire-ecole-freyming-merlebach-1442-2905-2-0.html) | 1 |
+| MIN5 | [Image’Est • Daniel Delboy, Puits Remaux (Freyming-Merlebach), 1920–1930, FI-0189-0105, fonds Dominique Moneret](https://www.image-est.fr/fiche-documentaire-puits-remaux-freyming-merlebach-1284-2907-2-0.html) | 1 |
 | CH9 | [Archives d’Alsace • Riedseltz, mariage Hübsch–Stübel du 4 octobre 1879, n° 7, vue 10](https://archives67.alsace.eu/ark:/78665/2060135/img:FRAD067_0098NUM40003860_10) | 7 |
 | CH10 | [Archives d’Alsace • Riedseltz, table des mariages de 1879, vue 15](https://archives67.alsace.eu/ark:/78665/2060135/img:FRAD067_0098NUM40003860_15) | 3 |
 | CH11 | [Archives d’Alsace • Riedseltz, naissance de Marguerite Stübel, 26 janvier 1859, n° 4, vue 3](https://archives67.alsace.eu/ark:/78665/2059908/img:FRAD067_0098NUM40003040_03) | 3 |
@@ -184,12 +184,74 @@ Les copies privées et les liens vers la messagerie sont dans le fonds chiffré 
 | PP7 | [AD Moselle • Merlebach, décès, Marguerite Pieper, 8 janvier 1951, n° 9 · 9 NUM /8E462, vue 541](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/541) | 1 |
 | CH16 | [Archives d’Alsace • Riedseltz, naissance de Joseph Klein, 18 mars 1820, n° 12, vue 5](https://archives67.alsace.eu/ark:/78665/2059867/img:FRAD067_0098NUM40001430_05) | 3 |
 | CH17 | [Archives d’Alsace • Riedseltz, table décennale, Klein, ligne 324 à comparer au corps de l’acte, vue 7](https://archives67.alsace.eu/ark:/78665/2059826/img:FRAD067_0098NUM40000100_07) | 3 |
+| ENT1 | [Répertoire Sirene • Yvette Marguerite Pieper née Breyer, 1988–1993, SIREN 349922526](https://recherche-entreprises.api.gouv.fr/search?q=349922526) | 1 |
+| ENT2 | [Répertoire Sirene • Guillaume Pieper, 1959–1988, SIREN 655972875](https://recherche-entreprises.api.gouv.fr/search?q=655972875) | 2 |
+| ENT3 | [Répertoire Sirene • Albert Pieper, 1958–1991, SIREN 655870764](https://recherche-entreprises.api.gouv.fr/search?q=655870764) | 3 |
+| ENT4 | [Répertoire Sirene • Monique Suzanne Pieper née Houdart, viticulture à Moussy, SIREN 380852269](https://recherche-entreprises.api.gouv.fr/search?q=380852269) | 3 |
+| ENT5 | [Répertoire Sirene • Jean-Marc Pieper, viticulture à Moussy, SIREN 422771485](https://recherche-entreprises.api.gouv.fr/search?q=422771485) | 3 |
+| ENT6 | [Insee • Nomenclatures d’activités, NAF rév. 1, rubriques 45.2J et 01.1G](https://www.insee.fr/fr/statistiques/fichier/2408180/CITI_NACE_NAFrev1_2003.pdf) | 4 |
+| ENT7 | [Légifrance • Convention nationale du bâtiment du 8 octobre 1990, rubrique 55.72, couverture et plomberie](https://www.legifrance.gouv.fr/conv_coll/id/KALISCTA000005735937/) | 3 |
+| PP8 | [Insee • Décès de la famille Pieper, relevés par Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-pieper) | 4 |
+| PP9 | [Le Républicain Lorrain • Albert Pieper, avis, portrait et souvenir de clients, 5 mai 2021](https://www.libramemoria.com/defunts/pieper-albert-/9bbfb306037e4923bc21e773b443313b) | 3 |
+| PP10 | [Le Républicain Lorrain • Monique Pieper née Houdart, avis et portrait, 4 janvier 2024](https://www.libramemoria.com/defunts/pieper-monique-/03b113f2ec244976af4c7541bfde871f) | 3 |
+| PP11 | [Insee • Monique Suzanne Houdart, Forbach, n° 10 en 2024, relevé Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-houdart) | 3 |
+| PP12 | [Le Républicain Lorrain • Micheline Thomas née Pieper, avis et nécrologie, 8 mai 2026](https://www.libramemoria.com/defunts/thomas-micheline/7ea3e50fa81a4ba0a155d48669848101) | 4 |
+| PP13 | [Insee • Culture de la vigne, NAF 01.21Z](https://www.insee.fr/fr/metadonnees/nafr2/sousClasse/01.21Z) | 3 |
+| LY9 | [Pompes funèbres Burkhard • Anne Rose Pister née Leydinger, 16 février 2025](https://avis-de-deces.pompes-funebres-burkhard.fr/avis-de-deces/anne-rose-pister-forbach-735fd2b5) | 3 |
+| LY10 | [Insee • Herbert Pierre Pawlak, décès à Saint-Avold en 2023, n° 61, relevé Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-pawlak) | 3 |
+| BR19 | [AD Moselle • Merlebach, table des mariages, Marcel Lucas et Juliette Breyer, 26 avril 1946, n° 27 · 9 NUM /8E462, vue 499](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/499) | 1 |
+| CH18 | [Archives d’Alsace • Riedseltz, mariage de Jacques Siegfried et Marguerite Lux, le 28 juillet 1809, vue 8](https://archives67.alsace.eu/ark:/78665/2060061/img:FRAD067_0098NUM40000920_08) | 3 |
+| CH19 | [Archives d’Alsace • Riedseltz, mariage de Michel Hübsch et Marie Ève Kolb le 10 janvier 1827, n° 1, vue 3](https://archives67.alsace.eu/ark:/78665/2060080/img:FRAD067_0098NUM40001780_03) | 7 |
+| LY11 | [AD Moselle • Merlebach, naissance de Herbert Pawlak, 18 octobre 1941, n° 223 · 9 NUM /8E462, vue 375](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/375) | 3 |
+| LY12 | [AD Moselle • Merlebach, décès d’Hélène Leydinger, 4 novembre 1935, n° 58 · 9 NUM /8E462, vue 420](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/420) | 3 |
+| LY13 | [AD Moselle • Merlebach, mariage de Charles Jacques Leydinger, 10 avril 1931, n° 23 · 9 NUM /8E462, vue 309](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) | 3 |
+| LY14 | [AD Moselle • Freyming, mariage de Louis Leydinger, 30 octobre 1936, n° 47 · 9 NUM /8E243, vue 382](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382) | 3 |
+| LY15 | [AD Moselle • Freyming, mariage de Pierre Jean Leydinger, 4 novembre 1949, n° 104 · 9 NUM /8E243, vue 479](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/479) | 3 |
+| LY16 | [AD Moselle • Freyming, mariage de Marie Rose Moser, 4 novembre 1949, n° 104 · 9 NUM /8E243, vue 483](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/483) | 3 |
+| CH20 | [Archives d’Alsace • Riedseltz, décès de Marguerite Heintz, 13 février 1834, n° 8, vue 4](https://archives67.alsace.eu/ark:/78665/2060216/img:FRAD067_0098NUM40002070_04) | 4 |
+| CH21 | [Archives d’Alsace • Riedseltz, mariage Kolb–Heintz, 29 fructidor an XIII, à droite, vue 6](https://archives67.alsace.eu/ark:/78665/2060057/img:FRAD067_0098NUM40000740_6) | 7 |
+| CH22 | [Archives d’Alsace • Riedseltz, mariage de Maria Eva Siegfried, an XIII, à gauche, vue 7](https://archives67.alsace.eu/ark:/78665/2060057/img:FRAD067_0098NUM40000740_7) | 3 |
+| CH23 | [Archives d’Alsace • Riedseltz, fin du registre des naissances de 1886, à confronter à la notice d’Alphonse, vue 22](https://archives67.alsace.eu/ark:/78665/2059937/img:FRAD067_0098NUM40004120_22) | 1 |
+| CH24 | [Archives d’Alsace • Riedseltz, fin du registre des naissances de 1886, à confronter à la notice d’Alphonse, vue 23](https://archives67.alsace.eu/ark:/78665/2059937/img:FRAD067_0098NUM40004120_23) | 1 |
+| MD1 | [AD Moselle • Merlebach, naissance de Nicolas Dor, 23 mars 1869, n° 11, à droite, et mention de légitimation · 9 NUM /462EC3, vue 730](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/730) | 2 |
+| MD2 | [AD Moselle • Merlebach, mariage de Peter Müller et Marie Dor, 18 octobre 1872, n° 7, à gauche · 9 NUM /462EC4, vue 8](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/8) | 7 |
+| MD3 | [AD Moselle • Merlebach, naissance de Margaretha Müller le 20 juillet 1873, acte n° 8 du 21, en bas à droite · 9 NUM /462EC6, vue 51](https://www.archives57.com/ark:/23948/1460640.1825804/dao/0/51) | 3 |
+| MD4 | [AD Moselle • Merlebach, décès de Marie Müller, 9 novembre 1882, n° 14, à gauche · 9 NUM /462EC4, vue 436](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/436) | 2 |
+| MD5 | [AD Moselle • Merlebach, décès de Stephan Müller, 20 novembre 1882, n° 17, à droite · 9 NUM /462EC4, vue 437](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/437) | 2 |
+| MD6 | [AD Moselle • Merlebach, naissances d’Elisabeth et Heinrich Müller les 10 et 11 novembre 1890, n° 20 et 21 · 9 NUM /462EC4, vue 881](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/881) | 2 |
+| LEX1 | [Maisons de Strasbourg • Lexique des métiers et fonctions, entrées Tagner et Maurer](https://www.maisons-de-strasbourg.fr/histoire/lexique/metiers-et-fonctions/) | 3 |
+| MD7 | [AD Moselle • Merlebach, décès de Viktorin Manck, épouse de Johann Jakob Dorr, 26 janvier 1889, n° 4, à gauche · 9 NUM /462EC4, vue 856](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/856) | 4 |
+| MD8 | [AD Moselle • Merlebach, décès de Jakob Dor le 27 février 1895, n° 9 du 14 mars, marge du feuillet de droite · 9 NUM /462EC7, vue 34](https://www.archives57.com/ark:/23948/1494953.1825805/dao/0/34) | 4 |
+| MD9 | [AD Moselle • Merlebach, décès de Nikolaus Manck le 9 mai 1880, n° 9 du 10 mai, à droite · 9 NUM /462EC4, vue 380](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/380) | 3 |
+| MD10 | [AD Moselle • Merlebach, décès de Victorine Müller le 15 septembre 1888, n° 13, à droite · 9 NUM /462EC4, vue 795](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/795) | 2 |
+| MD11 | [AD Moselle • Merlebach, décès de Franz Müller le 9 octobre 1888, n° 14 du 10 octobre, à gauche · 9 NUM /462EC4, vue 797](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/797) | 3 |
+| CJ8 | [AD Moselle • Juvelize, table des actes, mariage de Marie Germaine Crouvoisier et Adrien Humbert, 19 juin 1920, n° 1, à gauche · 9 NUM /8E358, vue 59](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/59) | 3 |
+| CJ9 | [AD Moselle • Juvelize, table des actes, naissances d’Eugen Hubert Crouvoisier en 1905 et d’Eugen Crouvoisier en 1911, n° 7 chacune, à droite · 9 NUM /8E358, vue 53](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) | 3 |
+| CJ10 | [AD Moselle • Juvelize, naissance d’Adèle Crouvoisier, 23 février 1917, n° 1, et décès d’Alfons Robert, 22 mars 1911, n° 2 · 9 NUM /8E358, vue 57](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/57) | 4 |
+| MD12 | [AD Moselle • Merlebach, naissance de Marie Dor, 21 juin 1845, n° 24, et rectification en marge du 16 octobre 1872 · 9 NUM /462EC3, vue 12](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/12) | 3 |
+| MD13 | [AD Moselle • Merlebach, table annuelle de 1845, Jacques Dor, le 21 juin, à droite · 9 NUM /462EC3, vue 18](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/18) | 1 |
+| MD14 | [AD Moselle • Merlebach, décès de Catherine Bour, 20 octobre 1862, n° 46, en haut à gauche · 9 NUM /462EC3, vue 474](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/474) | 4 |
+| MD15 | [AD Moselle • Merlebach, mariage Manck et Bour, 31 décembre 1816, début à droite · 9 NUM /462EC2, vue 169](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/169) | 6 |
+| MD16 | [AD Moselle • Merlebach, mariage Manck et Bour, 31 décembre 1816, suite à gauche · 9 NUM /462EC2, vue 170](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/170) | 3 |
+| LEX2 | [Cercle généalogique de Metz et de Moselle • Dictionnaire des métiers allemand–français, Bergmann, Grenzaufseher et Nagelschmied](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/metiers-allemands.pdf) | 4 |
+| CJ11 | [AD Moselle • Juvelize, table des décès de 1917, Marie Sophie Guépratte et Robert, n° 4, 20 avril · 9 NUM /8E358, vue 60](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/60) | 2 |
+| GEO1 | [GeoNames • Naßweiler, Sarre, Allemagne, repère cartographique 2866992](https://www.geonames.org/2866992/nassweiler.html) | 1 |
+| MD17 | [AD Moselle • Merlebach, jugement de rectification de la naissance de Marie Dor, transcription n° 34 du 16 octobre 1872 · 9 NUM /462EC6, vue 32](https://www.archives57.com/ark:/23948/1460640.1825804/dao/0/32) | 1 |
+| W01 | [Famille • Tableau Mager–Pieper du 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w01) | 2 |
+| W02 | [Famille • Descendance Pieper–Babilon, 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w02) | 4 |
+| W04 | [Famille • Les Thomas et les Pieper, 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w04) | 4 |
+| W11 | [Famille • Communion chez les Pieper–Babilon, cinq tirages transmis en 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w11) | 4 |
+| W15 | [Famille • Mariage de Madeleine et Auguste en 1927](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w15) | 4 |
+| W07 | [Famille • Montage de Willy, légende et photographie de la devanture](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) | 2 |
+| REC1 | Souvenir de Monique • Voyage à Sarrelouis, témoignage transmis à Nicolas le 15 décembre 2014 | 4 |
+| MAG | Témoignage de Nicolas Pieper • Le terrain traversant du 10 rue Saint-Exupéry à Merlebach et le magasin de Willy | 3 |
 
 ## Pistes annexes
 
 Les notes de vérification distinguent les rapprochements d’homonymes des filiations retenues dans les fiches.
 
 - [Histoires et parentés](archives/Familles.md)
+- [Trois nouvelles illustrations de métiers et leurs descriptions](archives/Illustrations-metiers.md)
 - [Pistes Breyer](archives/Breyer.md)
 - [Compléments en Sarre](archives/Sarre.json)
 - [Références Allemagne](archives/Brandebourg.json)

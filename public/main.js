@@ -34,7 +34,7 @@ function modal(label,content,cls=''){A.className=cls;box.innerHTML=`<div class="
 const fact=(ico,k,desc)=>`<div class="fact">${ic(ico)}<div><small>${e(k)}</small><b>${e(desc)}</b></div></div>`;
 function profile(){
  const p=P[selected],pair=[p.father,p.mother].filter(allowed),c=Array.from(kids[selected]||[]),spouses=[...new Set(c.flatMap(i=>[P[i].father,P[i].mother].filter(n=>n&&n!==selected)))],pic=pics[selected];
- let details=[p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):'',...c.filter(i=>P[i].wedding).map(i=>fact('people','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
+ let details=[p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):'',p.occupation?fact('book','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('people','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
  let drill=selected!==root&&pair.length;
  $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération ${String(p.generation).padStart(2,'0')} &nbsp; · &nbsp; Sosa ${selected}</div>
  <div class="portrait" style="background:${color[branches[selected]]}">${leaf}${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
@@ -50,7 +50,7 @@ function profile(){
  ${c.length?`<div class="group"><div class="hint">Vers Nicolas</div>${c.map(i=>member(P[i])).join('')}<button class="under mt" data-act="path">Voir le chemin complet ${ic('arrow')}</button></div>`:''}
  ${p.note&&selected!==1?`<p class="sm mt">${e(p.note)}</p>`:''}
  ${gallery.some(r=>r[2]===selected)?`<button data-photos="${selected}" class="under mt">${ic('camera')} Dans l’album</button>`:''}
- ${jobs.some(j=>j[2].includes(selected))?`<button class="under mt" style="margin-right:12px" data-job="${jobs.findIndex(j=>j[2].includes(selected))}">${ic('book')} ${selected===1?'Ingénieur en informatique et manager':'Dans les métiers'}</button>`:''}
+ ${jobs.map(([title,,ids],i)=>ids.includes(selected)?`<button class="under mt" style="margin-right:12px" data-job="${i}">${ic('book')} ${e(title)}</button>`:'').join('')}
  <button data-source="${selected}" class="pill wide mt">${ic('file')} Consulter les sources (${p.sources.length}) ${ic('next')}</button>
  </div>`;$('#profile').scrollTop=0;
 }
@@ -66,7 +66,7 @@ function pick(id,center=false){
 function sources(n){let p=P[n];modal(e(nameOf(p)),`<p>${e(p.note||'Les références ci-dessous indiquent l’origine de cette fiche.')}</p>${tag(p)?'<p class="alert">'+tag(p)+'</p>':''}<h3 class="mt">Références</h3>${p.sources.map(ref).join('')}<button class="pill mt" data-show="${n}">Voir le chemin depuis Nicolas</button>`)}
 function search(){modal('Rechercher',`<label class="find">${ic('search')}<input type="search" id="q" autocomplete="off" placeholder="Nom, lieu, métier, année ou n° Sosa"></label><div id="results"></div>`);$('#q').focus();$('#q').oninput=results;results()}
 function results(){
- let q=fold($('#q').value.trim()),a=q.split(/\s+/),all=q?people.filter(p=>a.every(t=>fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.note,p.id===1?'ingénieur informatique manager':''].join(' ')).includes(t))||String(p.id)===q).sort((a,b)=>Number(String(b.id)===q)-Number(String(a.id)===q)||Number(fold(short(b))===q)-Number(fold(short(a))===q)||Number(fold(nameOf(b)).includes(q))-Number(fold(nameOf(a)).includes(q))):[1,6,5,8,7,33,1174,16912,135344].map(i=>P[i]);
+ let q=fold($('#q').value.trim()),a=q.split(/\s+/),all=q?people.filter(p=>a.every(t=>fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.occupation,p.note,p.id===1?'ingénieur informatique manager':''].join(' ')).includes(t))||String(p.id)===q).sort((a,b)=>Number(String(b.id)===q)-Number(String(a.id)===q)||Number(fold(short(b))===q)-Number(fold(short(a))===q)||Number(fold(nameOf(b)).includes(q))-Number(fold(nameOf(a)).includes(q))):[1,6,5,8,7,33,1174,16912,135344].map(i=>P[i]);
  const passages=q?dossierResults(a):[];
  let proches=family.map((f,i)=>[f,i]).filter(([f])=>q&&a.every(t=>fold(f.flat(Infinity).join(' ')).includes(t)));
  $('#results').innerHTML=`<div class="hint mt">${q?all.length+' fiches · '+proches.length+' foyers · '+passages.length+' passages':'Quelques repères'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${f[0]} et ${f[1]} · ${f[3].map(x=>x[0]).join(', ')}</button>`).join('')}${all.map(p=>member(p,'N° '+p.id)).join('')}${passages.join('')}${q&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essaie un nom plus court ou une autre orthographe.</p>':''}`

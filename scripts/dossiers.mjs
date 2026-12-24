@@ -5,10 +5,10 @@ import assert from 'node:assert/strict';
 
 const base = new URL('../public/', import.meta.url);
 const read = file => readFileSync(new URL(file,base),'utf8');
-const {data,images,dossiers,gallery,jobs,requests} = runInNewContext([
+const {data,images,dossiers,gallery,jobs,requests,albumOrder} = runInNewContext([
   read('data.js'), 'const S=data.sources, people=Object.values(data.people), P=data.people, yr=s=>s?.match(/\\d{4}/)?.[0];',
   read('pages.js'), read('branches.js'), read('archive.js'),
-  '({data,images,dossiers,gallery,jobs,requests})'
+  '({data,images,dossiers,gallery,jobs,requests,albumOrder})'
 ].join('\n'));
 const {people,sources,letters}=data;
 const numbers = new Set(requests.map(r=>r[0]));
@@ -18,7 +18,10 @@ for(const [i] of requests) assert(letters[i]?.trim(), 'Lettre '+i);
 for(const [key,path] of Object.entries(images)){
   assert(path.startsWith('assets/') && !path.includes('..') && existsSync(new URL(path,base)), key);
 }
-for(const [key,,id] of gallery) assert(images[key] && people[id], key);
+assert.deepEqual([...albumOrder].sort((a,b)=>a-b),Array.from({length:gallery.length},(_,i)=>i));
+for(const [key,,id,,info,code='D2'] of gallery){
+  assert(images[key] && people[id] && (info||sources[code]),key);
+}
 for(const [title,illustration,ids,,refs=[]] of jobs){
   if(illustration!==null) assert(images['metier-'+(illustration<0?13:illustration)], title);
   ids.forEach(id=>assert(people[id], title+' '+id));

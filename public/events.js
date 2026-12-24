@@ -4,7 +4,7 @@ function go(n){
  $$('#nav button').forEach((el,i)=>{el.classList.toggle('active',n===i);el.setAttribute('aria-current',n===i?'page':'false')});
  $('#tree').hidden=$('#extra').hidden=!!n;$('#page').hidden=!n;
  $('#title').innerHTML=['L’arbre de <em>Nicolas Pieper</em>','Les <em>familles</em>','L’atlas <em>familial</em>','Au fil <em>du temps</em>','L’album <em>de famille</em>','Le carnet <em>de recherche</em>'][n];
- $('#sub').innerHTML=[`<button data-act="search">${ic('people')} <b>${people.length}</b> fiches</button><button data-act="about">${ic('layers')} <b>18</b> générations*</button><button data-nav="2">${ic('pin')} <b>${Object.keys(towns).length}</b> lieux</button>`,familyTab?'Récits de famille et pistes de recherche':'Nicolas, ses trois sœurs et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
+ $('#sub').innerHTML=[`<button data-act="search">${ic('people')} <b>${people.length}</b> fiches</button><button data-act="about">${ic('layers')} <b>18</b> générations*</button><button data-nav="2">${ic('pin')} <b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers">${ic('book')} <b>${Object.keys(dossiers).length}</b> dossiers</button>`,familyTab?'Récits de famille et pistes de recherche':'Nicolas, ses trois sœurs et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives][n]():'';
  if(n===0){renderTree();if(!thumbs){thumbs=`<div class="trailers"><button class="sheet trailer" data-act="story">${img('mine','Évocation de la mine')}<div><div class="eyebrow">Récit · 1962</div><h3>Les emmurés de Merlebach</h3><span class="sm">L’histoire de Lucien Leydinger</span></div></button><button class="sheet trailer" data-album="1">${art(2)}<div><div class="eyebrow">Les métiers</div><h3>De fil en aiguille</h3><span class="sm">${jobs.length} fiches métiers</span></div></button><button class="sheet trailer" data-album="2">${img('3-0','Auguste Pieper')}<div><div class="eyebrow">L’album</div><h3>Visages de famille</h3><span class="sm">${gallery.length} photographies</span></div></button></div><p class="sm mt">* Profondeur maximale avec les pistes. Les rattachements de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').innerHTML=thumbs}}
  if(n===2)mapInit();window.scrollTo(0,0);
@@ -17,6 +17,23 @@ document.addEventListener('click',ev=>{
  let d=b.dataset;
  if('home'in d)return home();
  if(d.nav)return go(+d.nav);
+ if(d.jump!==undefined)return jumpToPassage(d.jump);
+ if(d.side!==undefined){
+   familySide=d.side;
+   $('#page').innerHTML=familyPage();
+   $('#page [data-side="'+familySide+'"]').focus({preventScroll:true});
+   return;
+ }
+ if('magnify' in d){
+   const pane=A.querySelector('.zoom-print'),large=pane.classList.toggle('magnified');
+   const label=large?'Réduire la photographie':'Agrandir la photographie';
+   pane.querySelector('button').setAttribute('aria-pressed',String(large));
+   pane.querySelector('button').setAttribute('aria-label',label);
+   A.querySelector('.print-toggle').innerHTML=ic('search')+' '+label;
+   pane.scrollLeft=(pane.scrollWidth-pane.clientWidth)/2;
+   pane.scrollTop=(pane.scrollHeight-pane.clientHeight)/2;
+   return;
+ }
  if(d.dossier)return dossier(d.dossier,d.section);
  if(d.kin!==undefined){familyTab=+d.kin;return go(1)}
  if(d.id)return pick(+d.id);
@@ -27,7 +44,7 @@ document.addEventListener('click',ev=>{
  if(d.album){album=+d.album;return go(4)}
  if(d.archive){archive=+d.archive;return go(5)}
  if(d.letter)return letter(+d.letter);
- if(d.photo)return light(+d.photo);
+ if(d.photo)return light(+d.photo,d.from?{key:d.from,passage:d.passage}:undefined);
  if(d.photos)return light(gallery.findIndex(t=>t[2]===+d.photos));
  if(d.job)return jobCard(+d.job);
  if(d.family){familyTab=0;go(1);let card=$('#fam'+d.family);card.scrollIntoView({block:'center'});card.classList.add('spot');return}
@@ -35,7 +52,7 @@ document.addEventListener('click',ev=>{
  if(d.town){town=d.town;drawMap();return}
  if(d.map){if(+d.map===0){tx=ty=0;mapScale=1}else{let old=mapScale;mapScale=Math.min(8,Math.max(1,mapScale*+d.map));tx*=mapScale/old;ty*=mapScale/old}drawMap();return}
  switch(d.act){
- case 'dossiers':familyTab=1;go(1);break;case 'story':story();break;case 'path':modal('Chemin de parenté',ancestors(selected));break;case 'about':about();break;case 'search':search();break;case 'help':help();break;case 'close':A.close();break;
+ case 'dossiers':familySide='all';familyTab=1;go(1);break;case 'story':story();break;case 'path':modal('Chemin de parenté',ancestors(selected));break;case 'about':about();break;case 'search':search();break;case 'help':help();break;case 'close':A.close();break;
  case 'copy':{let input=$('#model');input.focus();input.select();try{b.textContent=document.execCommand('copy')?'Copié':'Copier la sélection'}catch{b.textContent='Copier la sélection'}break}
  case 'back':if(hist.length){[root,selected,mode,depth,pistes]=hist.pop();spaceDepth=18;fit(false);renderTree()}break;
  case 'in':scaleBy(1.34);break; case 'out':scaleBy(1/1.34);break;case 'fit':fit();break;case 'expand':expand(!document.body.classList.contains('expanded'));break
@@ -64,9 +81,12 @@ go(0);
 // Les liens vers un dossier ouvrent la bonne rubrique, y compris hors ligne.
 function openReference(){
  const key=location.hash.slice(1);
+ if(key==='magasin'||key==='mariage'){album=2;go(4);light(key==='magasin'?11:10);return}
+ if(key==='metiers'||key==='photos'){album=key==='metiers'?1:2;go(4);return}
+ if(key==='sources'||key==='demarches'){archive=key==='sources'?1:0;go(5);return}
  if(key==='lucien'){album=0; go(4); story(); return}
  if(key==='dossiers'||Object.hasOwn(dossiers,key)){
-   familyTab=1;
+   familyTab=1; familySide='all';
    go(1);
    if(key!=='dossiers')dossier(key);
  }

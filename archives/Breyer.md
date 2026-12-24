@@ -47,6 +47,12 @@ Le [registre de 1899](https://www.archives57.com/ark:/23948/1174168.1825807/dao/
 
 [Lire les pistes concernant Juliette et Catherine Irène](https://racines.pieper.fr/#breyer) · [Retrouver Yvette et Micheline à Sainte-Barbe](https://racines.pieper.fr/#yvette)
 
+## Une activité au nom d’Yvette
+
+[La fiche Sirene de Guillaume Pieper](https://recherche-entreprises.api.gouv.fr/search?q=655972875) enregistre une activité de couverture et plomberie rue de Forbach. Le 25 octobre 1988, Willy décède. Le lendemain, l’Insee enregistre [une entreprise individuelle de couverture au nom d’Yvette Marguerite Pieper née Breyer](https://recherche-entreprises.api.gouv.fr/search?q=349922526), à la même adresse professionnelle. Elle reste inscrite jusqu’au 31 mars 1993. La proximité des dates et du lieu suggère que l’activité familiale s’est poursuivie. Les modalités de cette éventuelle reprise et les tâches qu’Yvette assumait elle-même restent à établir.
+
+[Découvrir l’atelier et le parcours d’Albert](https://racines.pieper.fr/#atelier) · [Voir l’école Sainte-Barbe photographiée par Daniel Delboy entre 1920 et 1930](https://www.image-est.fr/fiche-documentaire-ecole-freyming-merlebach-1442-2905-2-0.html)
+
 ## Autre indice sur Willy
 
 [L’arbre d’André Thomas](https://gw.geneanet.org/anthomas?lang=fr&n=pieper&p=frederic+guillaume+dit+willy) indique « Plombier et commerçant » pour Willy Pieper, né le 9 janvier 1914. Sa profession à la date du mariage reste à contrôler sur l’acte.

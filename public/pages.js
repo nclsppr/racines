@@ -11,38 +11,52 @@ const reumauxPhoto=[
 ];
 const gallery=[
  ['3-0','Auguste Pieper',8,'Le document donne ses dates de naissance et de décès, du 10 mars 1866 au 3 juin 1920.'],
- ['2-2','Marguerite Muller',9,'Portrait d’atelier conservé dans le document « Marguerite Pieper, née Muller ».'],
- ['2-0','Une photographie de mariage',9,'Ce tirage figure dans le dossier de Marguerite Muller. La légende ne date pas la prise de vue et ne nomme pas les deux personnes.'],
+ ['2-2','Marguerite Muller',9,'Sur le support du portrait de Marguerite, on lit « Saargemünd », le nom allemand de Sarreguemines.'],
+ ['2-0','Une photographie de mariage',9,'Ce tirage figure dans le dossier de Marguerite Muller. La même image accompagne les documents d’Auguste et du couple Pieper–Muller. La légende ne nomme pas les mariés.'],
  ['2-1','Un portrait sur papier timbré',9,'Photographie conservée dans le document de Marguerite Muller.'],
  ['1-0','Willy en communiant',4,'Le titre du fichier identifie Willy. Date de prise de vue inconnue.'],
- ['0-1','Willy en uniforme',4,'L’un des deux portraits du fichier « Willy en militaire ».'],
+ ['0-1','Willy en uniforme',4,'Ce portrait ovale provient du fichier « Willy en militaire ». Le nombre 121 est visible sur les deux pattes de col. Le cliché seul ne permet pas de dater son service.'],
  ['0-0','Willy en extérieur',4,'Second cliché du fichier « Willy en militaire ».'],
  ['5-0','À l’école Sainte-Barbe',5,'Micheline Pieper et Yvette Breyer sont camarades de classe. En 1952, Yvette épousera Willy, le frère du père de Micheline, et deviendra sa tante par alliance.'],
  ['4-0','Merlebach, le 9 juin 1941',5,'Le panneau date cette communion solennelle. La légende familiale cite Micheline Pieper et Yvette Breyer, alors âgée de treize ans.'],
- reumauxPhoto
+ reumauxPhoto,
+ ["W03-01", "Willy et Yvette en tenue de mariage", 5, "Portrait joint au tableau des descendants de Guillaume dit Willy Pieper et Yvette Breyer, mariés à Merlebach le 27 août 1952. Le document associe ce tirage au couple. Il ne date pas la séance de pose.", null, "B"],
+ ["W07-01", "Willy et Maria devant le magasin", 4, "Willy et sa sœur Maria sous les stores, avec la vaisselle exposée sur le trottoir. L’affiche de la Grande Quinzaine Commerciale annonce du 20 août au 3 septembre, sans année lisible. Nicolas situe la boutique au bout du terrain familial traversant du 10 rue Saint-Exupéry à Merlebach. L’adresse professionnelle de Willy était le 11 rue de Forbach.", null, "W07"],
+ ["W01-01", "Marie-Claire et Charles", 5, "Le portrait accompagne le tableau Mager–Pieper. Le document situe le mariage de Marie-Claire et Charles le 12 octobre 1974 à Merlebach.", null, "W01"],
+ ["W02-01", "Madeleine et Auguste", 8, "Portrait du couple dans le tableau Pieper–Babilon et dans le document consacré au mariage du 9 mai 1927. Auguste est le frère aîné de Willy.", null, "W02"],
+ ["W07-05", "Réunis pour le mariage de 1927", 4, "Le groupe figure aussi dans le montage photographique de Willy. Les noms des invités ne sont pas tous donnés.", null, "W15"],
+ ["W15-03", "Les mariés devant les volets", 8, "Autre tirage dans le document Mariage Madeleine et Auguste Pieper. Le scan est conservé avec ses marges.", null, "W15"],
+ ["W04-01", "Micheline et Adrien", 5, "Portrait du tableau Thomas–Pieper. Le mariage de Micheline avec Adrien a lieu le 21 mai 1948 à Merlebach.", null, "W04"],
+ ["W11-01", "La communion d’Albert", 4, "Le premier des cinq tirages du document consacré à Albert Pieper. La date de la fête n’est pas précisée.", null, "W11"],
+ ["W11-02", "Albert, le communiant", 4, "Albert Pieper est le fils de Pierre Auguste Pieper et de Madeleine Babilon. Il a fait son apprentissage auprès de son oncle Willy.", null, "W11"],
+ ["W07-02", "La famille au jardin", 4, "Ce groupe figure aussi dans le montage sur Willy. Celui-ci cite Albert, sa sœur Micheline et leurs cousins Marie-Antoinette et Raymond Friderich, de la famille maternelle de Micheline.", null, "W11"],
+ ["W07-03", "Une pose en famille", 4, "Ce tirage de la communion d’Albert est aussi conservé dans le montage consacré à Willy.", null, "W11"],
+ ["W07-04", "Le jardin, une autre pose", 4, "Cinquième photographie de la communion d’Albert. Elle figure également dans le montage de son oncle.", null, "W11"],
+ ["W09-01", "Un portrait du dossier d’Auguste", 8, "Portrait reproduit sur une page blanche. La pièce est classée sous le nom du père de Willy. La datation reste à établir.", null, "D2"],
+ ["W05-01", "Le couple du tableau Muller–Dorr", 18, "Le tableau de la descendance de Pierre Muller et Marie Dorr contient cette photographie. L’identité de chacun est à confirmer sur le tirage d’origine.", null, "C"]
 ];
 const jobs=[
  ['Ingénieur en informatique et manager',10,[1],'Nicolas décrit les deux volets de son métier, l’ingénierie informatique et le management.'],
  ['Aide à domicile',0,[],'Emilie accompagne des personnes à leur domicile.'],
  ['Caisse de retraites',11,[],'Elisabeth travaille à la caisse de retraites de Forbach. Son poste exact reste à préciser.'],
  ['Infirmière',9,[],'Magali exerce le métier d’infirmière.'],
- ['Mineurs de fond',-1,[6,18],'Lucien a travaillé à la mine de Merlebach. Pour Pierre Muller, les sources divergent entre le travail à la mine, la clouterie et le métier de garde champêtre.'],
- ['Plomberie',1,[8,4,2],'Trois générations à Merlebach. Le tableau familial dit qu’Auguste était plombier. Gérard, son petit-fils, est déclaré installateur sanitaire en 1992 sur l’acte de naissance de Nicolas. Entre eux, un arbre en ligne présente Willy comme plombier et commerçant. Cette mention reste à confirmer.'],
+ ['Mineurs de fond',-1,[6,18],'Lucien a travaillé à la mine de Merlebach. Pierre Muller, encore cloutier en 1873, est dit Bergmann, mineur, dans les déclarations de 1882 et de 1890. Le souvenir familial le dit aussi garde champêtre, un emploi qui reste à dater.',['R1','L9','MD3','MD4','MD5','MD6','C']],
+ ['Plomberie',1,[8,4,2],'Trois générations à Merlebach. Le tableau familial dit qu’Auguste était plombier. Gérard, son petit-fils, est déclaré installateur sanitaire en 1992 sur l’acte de naissance de Nicolas. Entre eux, Willy est dit plombier et commerçant par André Thomas. Sirene enregistre une entreprise de couverture et plomberie au nom de Guillaume Pieper.',['C','P10','ENT2','ENT7','A']],
  ['Couture et confection',2,[33,632,634,2526],'À Sarrelouis, Suzanne Michel est présentée comme couturière. Les listes familiales citent aussi plusieurs tailleurs d’habits.'],
- ['Clouterie et forge',3,[36,72,18,34,1262,1270,2524,2538,5028,20144],'À Saint-Avold et Merlebach, le métier de cloutier apparaît sur plusieurs générations de Muller. Le cloutier forgeait à la main des clous de fer.'],
- ['Charpente',4,[78,314],'Deux Nicolas Manck figurent comme charpentiers dans les documents. Le plus récent est né en 1792 à Merlebach.'],
+ ['Clouterie et forge',3,[36,72,18,34,1262,1270,2524,2538,5028,20144],'Le cloutier forgeait à la main des clous de fer. À Merlebach, le mot allemand Nagelschmied revient deux fois au mariage de 1872. Il désigne le marié Pierre Muller et son père François. En 1888, le décès de François révèle un troisième cloutier, son propre père, lui aussi prénommé Pierre.',['MD2','MD3','MD11','E']],
+ ['Charpente',4,[78,314],'La liste familiale cite deux Nicolas Manck comme charpentiers. Le plus jeune exerce ce métier en 1816, à son mariage. Quarante-six ans plus tard, son fils Simon est cordonnier et Nicolas, ancien garde-frontière, touche une pension des douanes.',['E','MD15','MD14','MD7','LEX2']],
  ['Meunerie',5,[58,5028,10104,7252,16912],'Certains moulins broyaient le grain. Celui de Simpt German servait, selon la liste familiale, à produire de l’huile.'],
- ['Vigne',6,[118,7232,7252,7254,58018,3646],'Dans la branche présumée de Liliane, plusieurs vignerons sont cités. Certains cumulaient cette activité avec d’autres métiers.'],
- ['Tissage',7,[76,5048,60,126],'Jean Dor, né à Freistroff en 1787, est dit tisserand. À Riedseltz, le même métier apparaît chez Michel Hübsch et Georges Klein. En 1849, deux autres tisserands déclarent le décès de la veuve de Georges. Les mentions de tissage remontent au moins au XVIIᵉ siècle dans la liste familiale.'],
- ['Travail de la terre',8,[158,316,638,1276,112,900,1806,1808,3616,3628,7256,7258,14516,58056,3602,30],'Le terme de laboureur revient souvent dans les relevés. À Seingbouse, Pierre Hamann est aussi cité comme maire.'],
- ['Cordonnerie',12,[64,66,1260,29008,58016,1822],'Antoine Michel est cité comme cordonnier. La même profession est attribuée à Christian Pieper dans un arbre en ligne.'],
- ['Maçons',null,[62,124],'À Altenstadt, Georges Stübel et son fils Jean sont tous deux maçons. En 1859, Jean signe la déclaration de naissance de Marguerite à Riedseltz. Vingt ans plus tard, le registre du mariage de sa fille le dit maître maçon, en allemand Maurermeister.',['CH9','CH11','CH12']],
- ['Domestique à Donnelay',null,[28],'Le 21 janvier 1896, lors de son mariage avec Marie Félicie Robert, Jean-Baptiste Crouvoisier est inscrit comme Knecht, domestique à Donnelay. Le texte en allemand emploie Johann Baptist. Il signe Jean Baptiste.',['CJ2','CJ3']]
+ ['Vigne',6,[118,7232,7252,7254,58018,3646],'Dans la branche présumée de Liliane, plusieurs vignerons sont cités. En Champagne, à Moussy, le registre associe aussi la vigne à la famille d’Albert Pieper, par son épouse Monique Houdart.',['ENT4','PP10','PP13']],
+ ['Tissage',7,[76,5048,60,126],'Jean Dor, né à Freistroff en 1787, est dit tisserand de lin dans l’acte de décès de son fils. À Riedseltz, le même métier apparaît chez Michel Hübsch et Georges Klein. En 1849, deux autres tisserands déclarent le décès de la veuve de Georges. Les mentions de tissage remontent au moins au XVIIᵉ siècle dans la liste familiale.',['MD8','CH13','CH14','CH15','CH19']],
+ ['Travail de la terre',8,[158,316,638,1276,112,900,1806,1808,3616,3628,7256,7258,14516,58056,3602,30,120,122,246],'En 1827 à Riedseltz, Pierre Hübsch et Georges Kolb sont tous deux cultivateurs quand leurs enfants se marient. À Seingbouse, Pierre Hamann est aussi cité comme maire. À Riedseltz, le mariage de Marguerite en 1805 donne Michel Heintz, son père, pour cultivateur.',['CH19','CH21']],
+ ['Cordonnerie',12,[64,66,1260,29008,58016,1822],'Antoine Michel est cité comme cordonnier. La même profession est attribuée à Christian Pieper dans un arbre en ligne. À Merlebach, Simon Manck, 32 ans, est cordonnier lorsqu’il déclare avec son père la mort de sa mère Catherine en 1862.',['MD14']],
+ ['Maçons',14,[62,124,38],'À Altenstadt, Georges Stübel et son fils Jean sont tous deux maçons. En 1859, Jean signe la déclaration de naissance de Marguerite à Riedseltz. Vingt ans plus tard, le registre du mariage de sa fille le dit maître maçon, en allemand Maurermeister. En Moselle, trois actes de 1872 à 1895 confirment le métier de maçon de Jean Jacques Dor.',['CH9','CH11','CH12','MD2','MD7','MD8']],
+ ['Domestiques et journaliers',15,[28,56,58],'Le 21 janvier 1896, lors de son mariage avec Marie Félicie Robert, Jean-Baptiste Crouvoisier est inscrit comme Knecht, domestique à Donnelay. Le texte en allemand emploie Johann Baptist. En novembre de la même année, il est journalier à Juvelize. Ce métier, rémunéré à la journée, est aussi celui de son père François et de son beau-père Alphonse Robert dans l’acte du mariage.',['CJ2','CJ3','CJ1','CJ4','CJ5','CJ6','LEX1']],
+ ['Couverture et zinguerie',16,[5,4],'Le répertoire Sirene enregistre une entreprise de couverture au nom d’Yvette Pieper née Breyer du 26 octobre 1988 au 31 mars 1993. Elle a la même adresse professionnelle que Guillaume. Leur neveu Albert exerce aussi dans la couverture et la plomberie. Un client de Schœneck se souvient de ses travaux de zinguerie.',['ENT1','ENT2','ENT3','ENT6','ENT7','PP9']]
 ];
 function art(n,alt=''){
- if(n===null)return `<span class="act-art">${ic('file')}<small>Registre d’état civil</small><b>${alt==='Maçons'?'Altenstadt · 1856':'Juvelize · 1896'}</b></span>`;
  let key='metier-'+(n<0?13:n);return ' <span class="art" role="img" aria-label="Illustration · '+e(alt)+'" style="background-image:var(--'+key+')"></span>'}
-function jobCard(i){let [title,n,ids,desc,refs=[]]=jobs[i];modal(title,`${n===null?'':art(n,title)+'<small>Illustration de métier · création par IA</small>'}<p class="mt">${desc}</p>${ids.map(id=>member(P[id])).join('')}${refs.map(ref).join('')}${i<4?ref('FAM'):''}${i===4?'<button class="btn mt" data-act="story">Le sauvetage de Lucien</button>':''}<button class="pill mt" data-album="1">Tous les métiers</button>`)}
+function jobCard(i){let [title,n,ids,desc,refs=[]]=jobs[i];modal(title,`${art(n,title)}<small>Illustration de métier · création par IA</small><p class="mt">${desc}</p>${ids.map(id=>member(P[id])).join('')}${[5,10,16].includes(i)?dossierLink('atelier'):''}${[11,14].includes(i)?dossierLink('altenstadt'):''}${i===15?dossierLink('juvelize')+dossierLink('crouvoisier'):''}${[4,7,8,11,13,14].includes(i)?dossierLink('muller'):''}${refs.map(ref).join('')}${i<4?ref('FAM'):''}${i===4?'<button class="btn mt" data-act="story">Le sauvetage de Lucien</button>':''}<button class="pill mt" data-album="1">Tous les métiers</button>`)}
 function minePhotos(){
  const report=e(S.R1.url);
  return `<section class="mine-photos">
@@ -50,6 +64,8 @@ function minePhotos(){
  <small>Le Républicain Lorrain · Avril 1962</small>
  <a href="${report}#slide-3" target="_blank" rel="noopener noreferrer">Lucien, à gauche, aux côtés de René Pfeiffer ${ic('external')}</a>
  <a href="${report}#slide-5" target="_blank" rel="noopener noreferrer">Les retrouvailles de Lucien et de son frère ${ic('external')}</a>
+ <small>Image’Est · Daniel Delboy</small>
+ <a href="${e(S.MIN5.url)}" target="_blank" rel="noopener noreferrer">Le puits dans les années 1920 ${ic('external')}</a>
  <small>Houillères du Bassin de Lorraine · Brochure de 2003, p. 15</small>
  <a href="https://www.declic-communication.fr/wp-content/uploads/2021/10/BrochureFinDuCharbonAFreymingMerlebachHistoireDhommes_compressed.pdf#page=17" target="_blank" rel="noopener noreferrer">Le siège de Merlebach vu du ciel et la formation des apprentis mineurs (PDF) ${ic('external')}</a>
  </section>`
@@ -74,29 +90,44 @@ ${minePhotos()}
 <h3>Ce que disent les journaux</h3>
 <p>Les éditions des 11 et 12 avril du <em>Républicain Lorrain</em> permettent de dater l’accident et la remontée. Celle du 12 présente Lucien comme un père de trois enfants habitant Freyming, avec douze ans de mine. Elle lui donne 26 ans. Né le 30 août 1936, il en avait encore 25. La brève néerlandaise du 12 avril relate les signaux sans nommer les hommes. Nicolas a reconnu dans ce récit l’histoire de son grand-père.</p>
 ${member(P[6])}<button class="btn mt" data-letter="10">Demander le rapport de sauvetage</button><h3 class="mt">Les sources du récit</h3>${['R1','R4','R2','LY3','L9','MIN2','MIN3'].map(ref).join('')}`,'story')}
-const photoIndex=i=>(i+gallery.length)%gallery.length;
-function light(i){
- const [src,t,id,desc,info]=gallery[i];
- modal(e(t),`${img(src,info?.alt||t,'class="original"')}
- <div class="line"><button class="pill" data-photo="${photoIndex(i-1)}">← Avant</button><small>${i+1} / ${gallery.length}</small><button class="pill" data-photo="${photoIndex(i+1)}">Après →</button></div>
- <p class="mt">${e(desc)}</p>${info?photoCredit(info):''}
- ${id===5?dossierLink('yvette'):''}${member(P[id])}
- ${src==='reumaux'?`<button class="btn mt" data-act="story">Le sauvetage de Lucien ${ic('arrow')}</button>${minePhotos()}`:ref('D2')}`,'photo');
- A.dataset.photo=i
+// Les références de tirages restent stables quelle que soit la présentation.
+const albumOrder=[10,11,7,8,5,6,4,0,1,2,3,22,23,13,14,15,12,16,17,18,19,20,21,9];
+function photoIndex(i){
+ const current=Number(A.dataset.photo),step=i-current;
+ return albumOrder[(albumOrder.indexOf(current)+step+albumOrder.length)%albumOrder.length];
 }
-let familyTab=0;
+let photoOrigin;
+function light(i,origin){
+ if(origin || !A.open || !A.classList.contains('photo'))photoOrigin=origin;
+ const [src,t,id,desc,info,source='D2']=gallery[i];
+ A.dataset.photo=i;
+ modal(e(t),`<div class="zoom-print"><button class="wide" data-magnify aria-label="Agrandir la photographie" aria-pressed="false">${img(src,info?.alt||t,'class="original"')}</button></div>
+ <button class="under print-toggle" data-magnify>${ic('search')} Agrandir la photographie</button>
+ <div class="line"><button class="pill" data-photo="${photoIndex(i-1)}">← Avant</button><small>${albumOrder.indexOf(i)+1} / ${gallery.length}</small><button class="pill" data-photo="${photoIndex(i+1)}">Après →</button></div>
+ <p class="mt">${e(desc)}</p>${info?photoCredit(info):''}
+ ${photoOrigin?`<button class="pill mt" data-dossier="${photoOrigin.key}" data-section="${photoOrigin.passage}">← Revenir au passage</button>`:''}
+ ${!info?`<a class="under mt" href="${images[src]}" download="Racines-${src}.jpeg">${ic('camera')} Télécharger le tirage original</a>`:''}
+ ${src==='W07-01'?dossierLink('atelier'):i>=13&&i<=21?dossierLink('memoire'):i===12||i===10?dossierLink('famille'):i===23?dossierLink('muller'):id===5?dossierLink('yvette'):''}${member(P[id])}
+ ${src==='reumaux'?`<button class="btn mt" data-act="story">Le sauvetage de Lucien ${ic('arrow')}</button>${minePhotos()}`:ref(source)+(src==='W07-01'?ref('MAG')+ref('ENT2'):'')}`,'photo');
+}
+let familyTab=1;
 function familyPage(){
  const tabs=segments('kin',['Fratrie de Nicolas','Autres générations'],familyTab);
  return tabs+(familyTab?dossierGrid():`<div class="siblings"><button data-id="1">${avatar(P[1])} Nicolas Pieper</button>${family.map((f,i)=>`<button data-family="${i}">${f[0]}</button>`).join('')}</div>
-<div class="trio">${family.map(([sis,other,job,ch,pic],i)=>`<article class="sheet fam" id="fam${i}"><button data-job="${i+1}" class="wide" aria-label="Métier de ${sis}">${art(pic,job)}</button><div class="pad"><h2>${sis}</h2><button class="under" data-job="${i+1}">${job} ${ic('next')}</button><div class="hint">Avec ${other}</div>${ch.map(([n,d])=>`<div class="child"><b>${n}</b>${d}</div>`).join('')}</div></article>`).join('')}</div><div class="sheet nico mt">${art(10)}<div><div class="eyebrow">Leur frère</div><h2>Nicolas Pieper</h2><p>Ingénieur en informatique et manager</p><button class="under mt" data-id="1">Voir sa fiche ${ic('arrow')}</button></div></div><p class="sm mt">Témoignage de Nicolas. Les noms de famille des sœurs et des enfants restent à préciser. Les illustrations de métiers sont imaginaires.</p><button class="btn mt" data-kin="1">Découvrir les autres générations ${ic('arrow')}</button>`)}
+<div class="trio">${family.map(([sis,other,job,ch,pic],i)=>`<article class="sheet fam" id="fam${i}"><button data-job="${i+1}" class="wide" aria-label="Métier de ${sis}">${art(pic,job)}</button><div class="pad"><h2>${sis}</h2><button class="under" data-job="${i+1}">${job} ${ic('next')}</button><div class="hint">Avec ${other}</div>${ch.map(([n,d])=>`<div class="child"><b>${n}</b>${d}</div>`).join('')}</div></article>`).join('')}</div><div class="sheet nico mt">${art(10)}<div><div class="eyebrow">Leur frère</div><h2>Nicolas Pieper</h2><p>Ingénieur en informatique et manager</p><button class="under mt" data-id="1">Voir sa fiche ${ic('arrow')}</button></div></div><p class="sm mt">Témoignage de Nicolas. Les tableaux Pieper–Breyer et Pieper–Muller relient les quatre enfants à Gérard et Chantal. Les noms de famille qui ne figurent pas dans ces tableaux restent à préciser. Les illustrations de métiers sont imaginaires.</p><button class="btn mt" data-kin="1">Découvrir les autres générations ${ic('arrow')}</button>`)}
 const segments=(name,labels,sel)=>`<div class="seg">${labels.map((x,i)=>`<button class="${i===sel?'active':''}" data-${name}="${i}">${x}</button>`).join('')}</div>`;
-function albumPage(){return segments('album',['Récits','Métiers','Photos'],album)+[`<button class="sheet feature" data-act="story">${img('mine','Illustration de la mine')}<div class="pad"><div class="eyebrow">Merlebach · Avril 1962</div><h2>Vingt-six heures sous terre</h2><p>Lucien Leydinger et René Pfeiffer ont un moyen de dire aux sauveteurs qu’ils sont en vie. Ils frappent.</p><span class="under mt">Lire le récit →</span></div></button><div class="trio mt">${[[8,'Le plombier de Sarrelouis','De la Sarre à Merlebach, le parcours d’Auguste dans le tableau familial.'],[5,'Yvette et Micheline','Camarades de classe à Sainte-Barbe, elles deviennent tante et nièce en 1952.'],[1174,'Saint-Avold en 1687','La liste Muller donne Mathias Becker, marchand, comme maire de la ville.']].map(([n,t,d],i)=>`<button class="sheet pad essay" ${i===1?'data-dossier="yvette"':'data-id="'+n+'"'}><div class="eyebrow">${short(P[n])}</div><h3>${t}</h3><p>${d}</p></button>`).join('')}</div>`,`<div class="trio mt">${jobs.map(([t,p,ids],i)=>`<button class="sheet job" data-job="${i}">${art(p,t)}<div><h3>${t}</h3><small>${i<4?['Nicolas','Emilie','Elisabeth','Magali'][i]:ids.length===1?'1 personne citée':ids.length+' personnes citées'}</small></div></button>`).join('')}</div>`,`<div class="trio mt">${gallery.map(([src,t,,,info],i)=>`<button class="sheet job gallery" data-photo="${i}">${img(src,info?.alt||t,'loading="lazy"')}<div><h3>${e(t)}</h3><small>${e(info?.credit||'Fonds familial · document de 2014')}</small></div></button>`).join('')}</div>`][album]+`<p class="sm mt">${album===2?'Les tirages de famille proviennent des documents transmis le 21 décembre 2014. La photographie du puits Reumaux date de 2017.':'Les illustrations sont des créations par IA. Les portraits de famille se trouvent dans Photos.'}</p>`}
+function albumPage(){return segments('album',['Récits','Métiers','Photos'],album)+[`<button class="sheet feature" data-act="story">${img('mine','Illustration de la mine')}<div class="pad"><div class="eyebrow">Merlebach · Avril 1962</div><h2>Vingt-six heures sous terre</h2><p>Lucien Leydinger et René Pfeiffer ont un moyen de dire aux sauveteurs qu’ils sont en vie. Ils frappent.</p><span class="under mt">Lire le récit →</span></div></button><div class="trio mt">${[[8,'Le plombier de Sarrelouis','De la Sarre à Merlebach, le parcours d’Auguste dans le tableau familial.'],[5,'Yvette et Micheline','Camarades de classe à Sainte-Barbe, elles deviennent tante et nièce en 1952.'],[1174,'Saint-Avold en 1687','La liste Muller donne Mathias Becker, marchand, comme maire de la ville.']].map(([n,t,d],i)=>`<button class="sheet pad essay" ${i===1?'data-dossier="yvette"':'data-id="'+n+'"'}><div class="eyebrow">${short(P[n])}</div><h3>${t}</h3><p>${d}</p></button>`).join('')}</div>`,`<div class="trio mt">${jobs.map(([t,p,ids],i)=>`<button class="sheet job" data-job="${i}">${art(p,t)}<div><h3>${t}</h3><small>${i<4?['Nicolas','Emilie','Elisabeth','Magali'][i]:ids.length===1?'1 personne citée':ids.length+' personnes citées'}</small></div></button>`).join('')}</div>`,`<div class="trio mt">${albumOrder.map(i=>{const [src,t,,,info]=gallery[i];return `<button class="sheet job gallery" data-photo="${i}">${img(src,info?.alt||t,'loading="lazy"')}<div><h3>${e(t)}</h3><small>${e(info?.credit||'Fonds familial · document de 2014')}</small></div></button>`}).join('')}</div>`][album]+`<p class="sm mt">${album===2?'Les tirages de famille proviennent des documents transmis les 15 et 21 décembre 2014. La photographie du puits Reumaux date de 2017.':'Les illustrations de métiers et de récits sont des créations par IA. Les portraits de famille se trouvent dans Photos.'}</p>`}
 const entries=[];
 for(let p of people){
  for(let [type,dt,loc] of [['Naissance',p.born,p.bp],['Décès',p.died,p.dp]])if(yr(dt))entries.push({type,dt,loc,p});
  if(p.wedding&&p.father&&p.mother)entries.push({type:'Mariage',dt:p.wedding,loc:'',p:P[p.father],other:P[p.mother]})
 }
 entries.push(
+ {p:P[19],dt:'16 octobre 1872',type:'Rectification',loc:'Prénom de Marie Dor · Merlebach',dossier:'muller'},
+ {p:P[18],dt:'11 novembre 1890',type:'Déclaration',loc:'Naissances d’Élisabeth et Henri · Merlebach',dossier:'muller'},
+ {p:P[28],dt:'3 novembre 1896',type:'Déclaration',loc:'Naissance de Joseph · Juvelize',dossier:'crouvoisier'},
+ {p:P[5],dt:'26 octobre 1988',type:'Entreprise',loc:'Création · Couverture, Freyming-Merlebach',dossier:'atelier'},
+ {p:P[5],dt:'31 mars 1993',type:'Entreprise',loc:'Fermeture · Couverture, Freyming-Merlebach',dossier:'atelier'},
  {p:P[5],dt:'9 juin 1941',type:'Communion',loc:'Merlebach',dossier:'yvette'},
  {p:P[6],dt:'10 avril 1962',type:'Éboulement',loc:'Puits Reumaux, Merlebach',story:true},
  {p:P[6],dt:'11 avril 1962',type:'Sauvetage',loc:'Puits Reumaux, Merlebach',story:true}
@@ -106,7 +137,7 @@ function sortD(d){return Number(yr(d))*10000+(months.findIndex(t=>d.includes(t))
 entries.sort((a,b)=>sortD(b.dt)-sortD(a.dt));
 let century=0,kind='';
 function chrono(){let list=entries.filter(a=>(!kind||a.type===kind)&&(!century||Math.floor(+yr(a.dt)/100)===century)&&(pistes||!uncertain(a.p)));
- return `<div class="row"><label class="sel"><select id="when">${[0,20,19,18,17,16,15,14].map(n=>`<option value="${n}" ${n===century?'selected':''}>${n?n+'00 – '+n+'99':'Toutes les années'}</option>`).join('')}</select><i>${ic('down')}</i></label><label class="sel"><select id="etype">${['','Naissance','Mariage','Décès','Communion','Éboulement','Sauvetage'].map(n=>`<option value="${n}" ${n===kind?'selected':''}>${n||'Tous les événements'}</option>`).join('')}</select><i>${ic('down')}</i></label><small>${list.length} événements</small></div><p class="sm mt">Les mentions « vers », « avant » et « après » gardent leur sens. Le classement utilise l’année indiquée comme repère.</p><div class="timeline sheet mt">${list.map(a=>`<button ${a.story?'data-act="story"':a.dossier?`data-dossier="${a.dossier}"`:`data-id="${a.p.id}"`}><span>${e(a.dt)}</span><i style="background:${color[branches[a.p.id]]}"></i><div><small>${a.type}${a.other&&a.p.id===14?' · Date à vérifier':''}${uncertain(a.p)?' · Piste fragile':a.p.online?' · À vérifier':''}</small><h3>${e(nameOf(a.p)+(a.other?' & '+nameOf(a.other):''))}</h3><small>${e(a.loc)}</small></div>${ic('next')}</button>`).join('')||'<p class="pad">Aucun événement pour ces filtres.</p>'}</div>`}
+ return `<div class="row"><label class="sel"><select id="when">${[0,20,19,18,17,16,15,14].map(n=>`<option value="${n}" ${n===century?'selected':''}>${n?n+'00 – '+n+'99':'Toutes les années'}</option>`).join('')}</select><i>${ic('down')}</i></label><label class="sel"><select id="etype">${['','Naissance','Mariage','Décès','Communion','Éboulement','Sauvetage','Entreprise','Rectification','Déclaration'].map(n=>`<option value="${n}" ${n===kind?'selected':''}>${n||'Tous les événements'}</option>`).join('')}</select><i>${ic('down')}</i></label><small>${list.length} événements</small></div><p class="sm mt">Les mentions « vers », « avant » et « après » gardent leur sens. Le classement utilise l’année indiquée comme repère.</p><div class="timeline sheet mt">${list.map(a=>`<button ${a.story?'data-act="story"':a.dossier?`data-dossier="${a.dossier}"`:`data-id="${a.p.id}"`}><span>${e(a.dt)}</span><i style="background:${color[branches[a.p.id]]}"></i><div><small>${a.type}${a.other&&a.p.id===14?' · Date à vérifier':''}${uncertain(a.p)?' · Piste fragile':a.p.online?' · À vérifier':''}</small><h3>${e(nameOf(a.p)+(a.other?' & '+nameOf(a.other):''))}</h3><small>${e(a.loc)}</small></div>${ic('next')}</button>`).join('')||'<p class="pad">Aucun événement pour ces filtres.</p>'}</div>`}
 const towns={};
 for(let p of people)for(let [n,d,k] of [[p.bp,p.born,'Naissance'],[p.dp,p.died,'Décès']])if(n){let nm=n.split(' (')[0];(towns[nm]??={xy:data.coords[n],events:[]}).events.push([p,k,d])}
 let town='Merlebach',mapScale=1,tx=0,ty=0;
