@@ -5,16 +5,21 @@ import assert from 'node:assert/strict';
 
 const base = new URL('../public/', import.meta.url);
 const read = file => readFileSync(new URL(file,base),'utf8');
-const {data,images,dossiers,gallery,jobs,requests,albumOrder} = runInNewContext([
+const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects} = runInNewContext([
   read('data.js'), 'const S=data.sources, people=Object.values(data.people), P=data.people, yr=s=>s?.match(/\\d{4}/)?.[0];',
   read('pages.js'), read('branches.js'), read('archive.js'),
-  '({data,images,dossiers,gallery,jobs,requests,albumOrder})'
+  '({data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects})'
 ].join('\n'));
 const {people,sources,letters}=data;
 const numbers = new Set(requests.map(r=>r[0]));
 assert.equal(numbers.size, requests.length);
 assert.equal(numbers.size, letters.length);
 for(const [i] of requests) assert(letters[i]?.trim(), 'Lettre '+i);
+assert.match(letters[18],/Wilhelm Breyer.*Hamborn/);
+assert.match(letters[19],/BB\/11\/9444.*15270 X 26/);
+for(const [route,[key,i]] of Object.entries(passagesDirects)){
+  assert(!Object.hasOwn(dossiers,route) && dossiers[key]?.sections[i],route);
+}
 for(const [key,path] of Object.entries(images)){
   assert(path.startsWith('assets/') && !path.includes('..') && existsSync(new URL(path,base)), key);
 }

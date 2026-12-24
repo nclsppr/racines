@@ -38,6 +38,16 @@ Les recherches sur [Guillaume Breyer](https://www.myheritage.fr/research?s=1&for
 
 Le fichier national Insee de 1997 contient une seule ligne commençant par `BREYER*`, celle de Marguerite Yvette. L’index français de MyHeritage contient aussi à son nom une notice de 1928 à 1997 avec deux rubriques relatives aux parents. Cette convergence justifie une branche provisoire dans l’éventail. Le GEDCOM conserve la réserve sur le lien familial sous `FAMC` avec `STAT challenged`. La comparaison avec les actes indiqués plus haut reste nécessaire.
 
+## À Merlebach, deux décrets le même jour
+
+Le 5 janvier 1927, les Archives nationales enregistrent la naturalisation de [Guillaume Breyer, mineur à Merlebach](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d), et la réintégration de [Marie Breyer née Kupper](https://francearchives.gouv.fr/fr/facomponent/f60ea32cc637aa7f8fffa66df4f036dd7dcaffae). Les documents 11 et 8 du registre BB/34/458 renvoient tous deux au dossier **15270 X 26, cote BB/11/9444**. Les deux notices et les références des vues sont réunies dans [le dossier de famille](https://racines.pieper.fr/#decrets).
+
+La notice de Guillaume désigne sa fille Juliette, née le 9 novembre 1924. À la [vue 257 de la table des naissances de Merlebach](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257), Juliette précède Marguerite Ivette dans l’ordre alphabétique. Yvette est née un an après les décrets. Leur dossier ne permet donc pas, à lui seul, de lui attribuer ces parents.
+
+## Remonter de Merlebach à Hamborn
+
+Le relevé des Archives nationales situe la naissance de Guillaume à Hamborn le 22 août 1897. Le [Stadtarchiv de Duisbourg](https://www.archive.nrw.de/en/node/12633) conserve les registres de l’état civil et leurs pièces justificatives. Chercher Guillaume sous le prénom Wilhelm, puis comparer les noms des parents à ceux de son mariage de 1920. Deux [modèles de demande](https://racines.pieper.fr/#demarches) permettent de demander le registre de Hamborn et le dossier de Pierrefitte-sur-Seine.
+
 ## Homonymes et indices locaux
 
 Deux foyers Breyer sont documentés dans des arbres collaboratifs pour cette période. Les fiches Geneanet seules ne permettent pas de les départager. Ces exemples montrent le risque d’une attribution par simple proximité géographique.

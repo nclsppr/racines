@@ -33,7 +33,7 @@ birth_refs = {1:['A'], 2:['A','G'], 3:['A'], 4:['PP1','H','B'], 5:['BR2','BR8','
 death_refs = {2:['G','F'], 4:['H'], 5:['BR8','I'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
               9:['MD3','PP6','PP7'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
 
-birth_refs.update({10:['GNF','BR11'],11:['BR12'],22:['BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
+birth_refs.update({10:['AN1','AN5','GNF','BR11'],11:['BR12'],22:['BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 death_refs.update({10:['MH8'],11:['BR12'],22:['KP2'],44:['KP4'],45:['KP5'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 
 month = dict(zip("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
@@ -262,6 +262,17 @@ for n in sorted(ppl):
         raw('2 PLAC Merlebach')
         cite(['R1','R2','R4'],2)
     if n==8:occupation('Plombier',['D'])
+    if n==10:
+        occupation('Mineur',['AN1','AN5'],'5 JAN 1927','Merlebach')
+        event('NATU','5 JAN 1927',refs=['AN1','AN3','AN5'])
+        text_line(2,'NOTE','Décret BB/34/458, document 11. Dossier 15270 X 26, BB/11/9444.')
+        raw('1 FAMS @F920001@')
+    if n==11:
+        raw('1 EVEN')
+        raw('2 TYPE Réintégration dans la nationalité française')
+        raw('2 DATE 5 JAN 1927')
+        cite(['AN2','AN4','AN6'],2)
+        text_line(2,'NOTE','Décret BB/34/458, document 8. Dossier 15270 X 26, BB/11/9444.')
     if n==13:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -315,6 +326,49 @@ for n in sorted(ppl):
     if p.get('note'):text_line(1,'NOTE',p['note'])
     if p.get('original'):text_line(1,'NOTE',f"Liste Muller, numéro d’origine {p['original']}. Filiation familiale à vérifier par les actes.")
     cite(p['sources'])
+
+# Les liens à un seul parent n’attribuent pas de filiation au conjoint.
+person(920001,'Juliette','BREYER','F',private=False)
+event('BIRT','9 NOV 1924','Merlebach',['BR2','AN1','AN5'])
+event('DEAT','3 JUL 2008','Creutzwald',['BR7'])
+raw('1 FAMC @F920001@')
+text_line(1,'NOTE','La notice de Guillaume la nomme dans le décret de 1927. La notice ne nomme pas sa mère. Mariage à vérifier avec Marcel Lucas en 1946.')
+cite(['BR19','AN1','BR2'])
+
+person(920002,'Irène','LEYDINGER','F',private=False)
+event('BIRT','1 JUN 1926','Merlebach',['LY45','LY8'])
+event('DEAT','16 FEB 2015','Forbach',['LY45','LY46'])
+raw('1 FAMC @F6@')
+raw('2 STAT challenged')
+raw('1 FAMS @F920002@')
+raw('1 FAMS @F920003@')
+text_line(1,'NOTE','Sœur probable de Lucien. La naissance Walter n° 74 et la reconnaissance n° 110 sont à comparer au décès n° 86 à Forbach. Le filtre sur les deux parents renvoie à cette notice, sans afficher leurs noms complets.')
+cite(['LY38','LY39','LY40','LY45','LY46','FI1','FI2','MH3','MH7'])
+
+person(920003,'Gauthier Frédéric Jean','HEWENER','M',private=False)
+event('BIRT','24 APR 1922','Freyming',['LY41'])
+event('DEAT','16 FEB 1984','Freyming-Merlebach',['LY41'])
+raw('1 FAMS @F920002@')
+cite(['LY39','LY40','LY41'])
+person(920004,'Évelyne','HEWENER','F')
+raw('1 FAMC @F920003@')
+raw('1 FAMS @F920004@')
+cite(['LY46'])
+person(920005,'André','THISSE','M')
+raw('1 FAMS @F920004@')
+cite(['LY46'])
+
+person(920006,'Alphonse','HÜBSCH','M',private=False)
+event('BIRT','14 APR 1886','Riedseltz (Bas-Rhin)',['CH25'])
+event('DEAT','FEB 1957','Wissembourg (Bas-Rhin)',['CH25'])
+raw('1 FAMC @F15@')
+text_line(1,'NOTE','Alfons dans le registre. La mention en marge donne son mariage avec Catherine Heisser à Riedseltz le 6 janvier 1925.')
+cite(['CH25','H8','CH5'])
+person(920007,'Élisabeth','HÜBSCH','F',private=False)
+event('BIRT','APR 1897','Riedseltz (Bas-Rhin)',['CH26'])
+raw('1 FAMC @F15@')
+text_line(1,'NOTE','Déclarée le 1er mai 1897, acte n° 14. À distinguer de sa sœur Élisabeth née en août 1898.')
+cite(['CH26','CH1','H8'])
 
 for i,given,sex,birth,source,death,town,number,note in crouvoisier:
     person(i,given,'CROUVOISIER',sex,private=False)
@@ -405,6 +459,25 @@ for i,sis,job,father,sname,kids in sisters:
         raw(f'1 FAMC @F{i}@')
         cite(['FAM'])
 
+raw('0 @F920001@ FAM')
+raw('1 HUSB @I10@')
+raw('1 CHIL @I920001@')
+cite(['AN1','AN5'])
+raw('0 @F920002@ FAM')
+raw('1 HUSB @I920003@')
+raw('1 WIFE @I920002@')
+event('MARR','18 APR 1947','Freyming',['LY39','LY40'])
+cite(['LY39','LY40'])
+raw('0 @F920003@ FAM')
+raw('1 WIFE @I920002@')
+raw('1 CHIL @I920004@')
+cite(['LY46'])
+raw('0 @F920004@ FAM')
+raw('1 HUSB @I920005@')
+raw('1 WIFE @I920004@')
+event('MARR',refs=['LY46'])
+cite(['LY46'])
+
 for (dad,mum),kids in links.items():
     key=kids[0]
     raw(f'0 @F{key}@ FAM')
@@ -415,6 +488,10 @@ for (dad,mum),kids in links.items():
         for i in siblings_gerard:raw(f'1 CHIL @I{i}@')
     if key==1:
         for i,*_ in sisters:raw(f'1 CHIL @I{i}@')
+    if key==6:raw('1 CHIL @I920002@')
+    if key==15:
+        raw('1 CHIL @I920006@')
+        raw('1 CHIL @I920007@')
     if key==9:raw('1 CHIL @I902001@')
     for ch in kids:raw(f'1 CHIL @I{ch}@')
     if key==9:
@@ -435,6 +512,9 @@ for (dad,mum),kids in links.items():
         event('MARR',datefr(when),where,marriage_refs.get(ch,ppl[ch]['sources']))
         if ppl[ch].get('wedding_comment'):text_line(2,'NOTE',ppl[ch]['wedding_comment'])
     if key==3 and not used:event('MARR',refs=['L9'])
+    if key==6:
+        text_line(1,'NOTE','Filiation de Lucien établie par son acte de décès. Filiation d’Irène probable, à contrôler sur son propre acte.')
+        cite(['FI1','MH3','LY46'])
     if key==5:text_line(1,'NOTE','Seul le mariage du couple est établi. Le lien avec Yvette reste à confirmer dans un acte.')
     if key==7:text_line(1,'NOTE','Filiation de Liliane avec Joseph Crouvoisier et Élise Hubsch à confirmer.')
     if key==5029:text_line(1,'NOTE','Parents de Marie Merchen Manck incertains.')
@@ -531,9 +611,14 @@ assert sum(line.startswith('1 CHIL ') for line in records['@F9@'])==14
 assert all(records['@F9@'].count(f'1 CHIL @I{i}@')==1 for i,*_ in muller)
 assert records['@I910006@'].count('1 FAMS @F910003@')==1
 assert all(sum(t.startswith('1 CHIL ') for t in records[f'@F{i}@'])==4 for i in [1,2])
-relatives=1+len(recent)+len(muller)+len(pieper)+sum(2+len(kids) for *_,kids in sisters)+len(crouvoisier)
+assert '2 STAT challenged' in records['@I920002@'] and '1 CHIL @I920002@' in records['@F6@']
+assert not any(item.startswith('1 WIFE') for item in records['@F920001@'])
+added_relatives=sum(f'@I{i}@' in records for i in range(920001,920008))
+added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
+assert (added_relatives,added_families)==(7,4)
+relatives=added_relatives+1+len(recent)+len(muller)+len(pieper)+sum(2+len(kids) for *_,kids in sisters)+len(crouvoisier)
 assert sum(i.startswith('@I') for i in records)==len(ppl)+relatives
-assert sum(i.startswith('@F') for i in records)==len(links)+len(sisters)+len(pieper_families)+len(recent_families)
+assert sum(i.startswith('@F') for i in records)==len(links)+len(sisters)+len(pieper_families)+len(recent_families)+added_families
 assert {i for i in records if i.startswith('@S')}=={f'@S{code}@' for code in src}
 
 # Keep both indexes in data.js order. Counts refer to distinct Sosa records,
@@ -585,6 +670,6 @@ CSV.write_bytes(csv_bytes)
 MARKDOWN.write_bytes(markdown_bytes)
 assert DEST.read_bytes().decode('utf8').splitlines()==lines
 assert CSV.read_bytes()==csv_bytes and MARKDOWN.read_bytes()==markdown_bytes
-print(f'{DEST.name} · {len(ppl)} fiches d’ascendance, Nicolas compris, et {relatives} proches · {len(links)+len(sisters)+len(pieper_families)+len(recent_families)} familles · {len(src)} sources')
+print(f'{DEST.name} · {len(ppl)} fiches d’ascendance, Nicolas compris, et {relatives} proches · {len(links)+len(sisters)+len(pieper_families)+len(recent_families)+added_families} familles · {len(src)} sources')
 print(f'{CSV.name} et {MARKDOWN.name} · {len(src)} sources')
 print('Fiches liées à Liliane',sum(bool(p.get('hyp')) for p in ppl.values()),'Liées à Mayeten',sum(bool(p.get('fragile')) for p in ppl.values()))

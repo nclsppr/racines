@@ -76,9 +76,9 @@ Sources · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222
 
 ### Marie Kupper et les signatures de 1894
 
-Maria Kupper naît à Merlebach le 14 mai 1899. Le 15, Nikolaus Kupper déclare sa fille et nomme son épouse Anna Pfeiffer. Le mariage de ce couple, le 12 avril 1894, présente Nikolaus comme mineur, né à Merlebach le 15 novembre 1871. Anna Katharina, née à Siewiller le 6 août 1872, signe Pfeiffer. La marge de la naissance de Maria donne son décès à Freyming-Merlebach le 4 juin 1971. Elle ne nomme aucun époux. C’est l’arbre d’Édouard Jacobs qui la relie à Guillaume.
+Maria Kupper naît à Merlebach le 14 mai 1899. Le 15, Nikolaus Kupper déclare sa fille et nomme son épouse Anna Pfeiffer. Le mariage de ce couple, le 12 avril 1894, présente Nikolaus comme mineur, né à Merlebach le 15 novembre 1871. Anna Katharina, née à Siewiller le 6 août 1872, signe Pfeiffer. La marge de la naissance de Maria donne son décès à Freyming-Merlebach le 4 juin 1971. On retrouve sa date de naissance dans la notice des Archives nationales au nom de Marie Breyer née Kupper. Son dossier porte le même numéro que celui de Guillaume.
 
-Sources · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [BR15](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/19) · [BR13](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&oc=1&p=marie) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4)
+Sources · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [BR15](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/19) · [BR13](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&oc=1&p=marie) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true) · [AN6](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmrxk8-73kh3fjvt7bk&details=true)
 
 ### Jacques Breyer, serrurier et aubergiste
 
@@ -94,9 +94,15 @@ Sources · [BR20](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/24
 
 ### Juliette Breyer
 
-À la page où figure Yvette, la table de Merlebach donne le 9 novembre 1924 et le n° 157. L’index des décès permet de la suivre jusqu’à Creutzwald, le 3 juillet 2008, acte n° 90. Les deux lignes de la table se suivent parce que le classement est alphabétique.
+À la page où figure Yvette, la table de Merlebach donne le 9 novembre 1924 et le n° 157. L’index des décès permet de la suivre jusqu’à Creutzwald, le 3 juillet 2008, acte n° 90. Le décret concernant Guillaume Breyer la nomme comme sa fille avec la même date de naissance. Elle serait donc une sœur aînée d’Yvette si la filiation de celle-ci est confirmée.
 
-Sources · [BR2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) · [BR7](https://www.acte-deces.fr/recherche-deces-famille-breyer)
+Sources · [BR2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) · [BR7](https://www.acte-deces.fr/recherche-deces-famille-breyer) · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true)
+
+### Une première Marie en 1921
+
+En cherchant les enfants de Guillaume Breyer et Marie Kupper dans les relevés associatifs de Filae, une Marie née en 1921 ressort en Moselle. À Merlebach, la table contient précisément une Marie Breyer le 3 avril 1921, n° 51. L’aperçu ne donne pas les noms complets de ses parents. Le décret de 1927 ne nomme que Juliette. Il reste à identifier Marie dans le registre.
+
+Sources · [BR16](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/196) · [FI3](https://www.filae.com/search?ln=Breyer&ffn=Guillaume&fln=Breyer&mfn=Marie&mln=Kupper) · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d)
 
 ### Une Juliette au mariage de 1946
 
@@ -154,6 +160,12 @@ Deux lignes à Freyming permettent de retrouver leur mariage. Une stèle offre u
 
 Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
 
+### Irène et Gauthier à Freyming
+
+Dans le registre des mariages, la table réunit Irène Leydinger et Gauthier Frédéric Jean Hewener le 18 avril 1947 sous le numéro 37. Gauthier est né à Freyming le 24 avril 1922. Il meurt le 16 février 1984, Irène le 16 février 2015. L’avis du Républicain Lorrain nomme leur branche familiale à la génération suivante, Évelyne Hewener et son époux André Thisse. La cérémonie est annoncée le 20 février à Hochwald.
+
+Sources · [LY39](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/471) · [LY40](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/479) · [LY41](https://deces.matchid.io/id/7IYsHfaEH_wF) · [LY45](https://deces.matchid.io/id/qbSMCE3eXi15) · [LY46](https://www.libramemoria.com/defunts/hewener-irene/7654701e9ba24e6abf41ab0cc6babdcc)
+
 ### Le frère de Lucien
 
 Le journal montre les retrouvailles des deux frères en 1962. À Merlebach, on retrouve notamment Émile René Leydinger, enregistré le 16 décembre 1931 sous le n° 242, décédé à L’Hôpital le 9 août 1982, acte n° 35. Ce prénom et ce lieu ne suffisent pas à reconnaître le frère sur la photo. Émile René ne doit pas non plus être confondu avec Émile Pierre, le père de Lucien.
@@ -189,6 +201,12 @@ Sources · [LY33](https://commune-betting.fr/PDF/planning-vie-paroissiale-10-25.
 Dans la table de Merlebach, Elfriede Leydinger figure au 15 février, acte n° 39, Charles au 3 juin, n° 123, et Henri au 18 juin, n° 128. Il reste à comparer la date de naissance de l’épouse d’Herbert à la première de ces entrées. Le registre aiderait aussi à distinguer les foyers Leydinger.
 
 Sources · [LY17](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/461) · [LY6](https://www.libramemoria.com/defunts/pawlak-herbert/fc9d86cd368745f8a8abbb3d2f0af3bc)
+
+### À Creutzwald, d’autres prénoms à distinguer
+
+Les tables donnent Gerda Marguerite Rose le 17 février 1942, Helmuth François Charles le 22 mars 1943 et Éléonore Rose le 15 mai 1950. Les prénoms Rose et Charles se retrouvent à plusieurs endroits. Ces trois naissances n’ont pas été rattachées au foyer de Lucien.
+
+Sources · [LY47](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/441) · [LY48](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/557)
 
 ### Une médaille pour Rose en 1938
 
@@ -776,9 +794,9 @@ Sources · [BR22](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/79
 
 ### Guillaume Breyer et Marie Kupper
 
-Merlebach, le 2 juin 1920. À la lettre B, le marié est Guillaume Breyer. À la lettre K, la mariée s’appelle Marie Kupper. Ils ont en commun la date et le numéro 39. Deux arbres proposent le 22 août 1897 pour la naissance de Guillaume. La naissance du 14 mai 1899 permet de remonter du côté de Marie. Le Journal officiel du 17 janvier 1927 la cite déjà comme épouse Breyer à Merlebach. Pour Guillaume, le répertoire des familles allemandes de MyHeritage indique un décès en 1940, sans lieu lisible dans l’aperçu.
+Merlebach, le 2 juin 1920. À la lettre B, le marié est Guillaume Breyer. À la lettre K, la mariée s’appelle Marie Kupper. Ils ont en commun la date et le numéro 39. Les Archives nationales donnent la naissance de Guillaume le 22 août 1897 à Hamborn, en Allemagne. Les deux arbres consultés ont bien la même date. La naissance du 14 mai 1899 permet de remonter du côté de Marie. Le Journal officiel du 17 janvier 1927 la cite déjà comme épouse Breyer à Merlebach. Pour Guillaume, le répertoire des familles allemandes de MyHeritage indique un décès en 1940, sans lieu lisible dans l’aperçu.
 
-Sources · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [BR5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) · [BR11](https://gw.geneanet.org/ejacobs?lang=en&n=breyer&p=guillaume) · [BR13](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&oc=1&p=marie) · [GNF](https://github.com/nclsppr/racines/blob/main/archives/fonds/Fiches-Geneanet.csv) · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [MH8](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Guillaume+fnmo.1+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) · [MH9](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Marie+fnmo.1+ln.Kupper+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Guillaume+ln.Breyer&qrelatives=List) · [BR27](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/411)
+Sources · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [BR5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [AN2](https://francearchives.gouv.fr/fr/facomponent/f60ea32cc637aa7f8fffa66df4f036dd7dcaffae) · [BR11](https://gw.geneanet.org/ejacobs?lang=en&n=breyer&p=guillaume) · [BR13](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&oc=1&p=marie) · [GNF](https://github.com/nclsppr/racines/blob/main/archives/fonds/Fiches-Geneanet.csv) · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [MH8](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Guillaume+fnmo.1+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) · [MH9](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Marie+fnmo.1+ln.Kupper+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Guillaume+ln.Breyer&qrelatives=List) · [BR27](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/411)
 
 ### Nicolas Kupper et Anne Catherine Pfeiffer
 
@@ -838,7 +856,25 @@ Sources · [MP11](https://gw.geneanet.org/ejacobs?lang=fr&n=kieffer&oc=29&p=nico
 
 Dans l’index français de l’état civil de MyHeritage, une notice Marguerite Yvette Breyer associe les années 1928 et 1997 et comporte les rubriques père et mère. Leur contenu est masqué dans l’aperçu. Une deuxième mention concerne un fils né en 1959 et mort en 2016, les années de Gérard. Les recherches inverses favorisent le couple Breyer–Kupper. Pour valider le lien, il reste à lire les deux noms ensemble sur la fiche complète ou dans un acte.
 
-Sources · [MH1](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Yvette+fnmo.1+ln.Breyer+lnmsrs.false&qevents-event1=Event+et.birth+ey.1928&qevents=List) · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · [G](https://www.libramemoria.com/defunts/pieper-gerard/723603985c584c4ca5f65e83b6c13a33) · [MH8](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Guillaume+fnmo.1+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) · [MH9](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Marie+fnmo.1+ln.Kupper+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Guillaume+ln.Breyer&qrelatives=List) · [BR26](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185942/deces-1997.txt)
+Sources · [MH1](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Yvette+fnmo.1+ln.Breyer+lnmsrs.false&qevents-event1=Event+et.birth+ey.1928&qevents=List) · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · [G](https://www.libramemoria.com/defunts/pieper-gerard/723603985c584c4ca5f65e83b6c13a33) · [MH8](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Guillaume+fnmo.1+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) · [MH9](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Marie+fnmo.1+ln.Kupper+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Guillaume+ln.Breyer&qrelatives=List) · [BR26](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185942/deces-1997.txt) · [FI4](https://www.filae.com/search?fn=Gerard&ln=Pieper&mfn=Yvette&mln=Breyer) · [FI5](https://blog.myheritage.fr/2021/12/myheritage-publie-359-millions-de-donnees-historiques-francaises-supplementaires/)
+
+### Deux décrets pour un même foyer
+
+Le 5 janvier 1927, Guillaume Breyer, mineur domicilié à Merlebach, figure dans un décret de naturalisations en Alsace-Lorraine. Le même jour, Marie Breyer née Kupper figure dans un décret de réintégrations. Les deux décisions sont à des endroits différents du registre BB/34/458, documents 11 et 8. Les inventaires renvoient exactement au même dossier, le n° 15270 X 26, cote BB/11/9444. Yvette naîtra l’année suivante.
+
+Sources · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [AN2](https://francearchives.gouv.fr/fr/facomponent/f60ea32cc637aa7f8fffa66df4f036dd7dcaffae) · [AN3](https://francearchives.gouv.fr/fr/facomponent/e8d5a56ca536d68601d429cb7e16c475a31f11b5) · [AN4](https://francearchives.gouv.fr/fr/facomponent/afb0821c2f179eec6d9cbec4756c4b7d84b67545) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true) · [AN6](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmrxk8-73kh3fjvt7bk&details=true) · [AN7](https://www.archives-nationales.culture.gouv.fr/dossiers-de-demande-de-naturalisation)
+
+### Juliette, nommée avec son père
+
+Le relevé des Archives nationales donne à Guillaume une fille, Juliette, née le 9 novembre 1924. À Merlebach, sa ligne précède celle d’Yvette dans la table alphabétique. Juliette porte le n° 157. Elle a trois ans lorsque naît Yvette. Une autre enfant, Marie, née en 1921, ressort dans une recherche par le nom des deux époux. C’est une piste encore distincte.
+
+Sources · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true) · [BR2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) · [FI3](https://www.filae.com/search?ln=Breyer&ffn=Guillaume&fln=Breyer&mfn=Marie&mln=Kupper) · [BR16](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/196)
+
+### De Hamborn à Merlebach
+
+Sur la rive droite du Rhin, Hamborn appartient aujourd’hui à Duisbourg. Le 22 août 1897, date de naissance de Guillaume, le quartier avait déjà son propre bureau d’état civil. Aux archives de Duisbourg, les registres et leurs index annuels constituent le fonds 315. Les pièces complémentaires sont classées dans le fonds 316. Il faut y chercher Guillaume sous les prénoms Guillaume et Wilhelm pour retrouver ses parents.
+
+Sources · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [DU1](https://www.archive.nrw.de/sites/default/files/media/files/zuordnung_stadtteile_standes%C3%A4mter_1.pdf#page=2) · [DU2](https://www.archive.nrw.de/en/node/12633) · [DU3](https://www.duisburg.de/vv/oe/dezernat-VI/41/4/stadtarchiv)
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
@@ -929,6 +965,12 @@ Sources · [MH4](https://www.myheritage.fr/research?s=1&formId=master&formMode=1
 L’arbre Thisse présente Gilbert Charles Émile Leydinger, né vers 1907 et mort en 1935, comme père d’Irène, fils d’une Mohr et frère de François Adam Leydinger. La naissance d’un Franz Adam est indexée à Roncourt en 1908. Dans le mariage de 1928 et le décès de Lucien, le prénom du mari de Rose est Émile Pierre. La table des décès de Creutzwald donne Gilbert Charles Émile le 23 mars 1935, acte n° 18. Plus de dix-sept mois séparent ce décès de la naissance de Lucien, ce qui exclut cette paternité. Il faut donc distinguer les deux hommes. La piste Mohr explique pourquoi on examine le foyer de Sainte-Marie-aux-Chênes.
 
 Sources · [LY44](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/489) · [MH6](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Gilbert+fnmo.1+ln.Leydinger+lnmsrs.false) · [MH4](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Rose+fnmo.1+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Emile+ln.Leydinger&qrelatives=List) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md) · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368)
+
+### Irène, Évelyne et André Thisse
+
+La recherche Filae avec Émile Pierre Leydinger et Rose Walter comme parents fait ressortir un seul décès, celui d’Irène, née en 1926. Une recherche par son conjoint Gauthier Hewener conduit à la même notice. L’avis de 2015 nomme sa fille Évelyne Hewener et son gendre André Thisse, ainsi qu’un frère et plusieurs sœurs sans les prénommer. Le nom Thisse est aussi celui du contributeur de l’arbre. On ne connaît pas son lien exact avec eux. Le relevé de Filae peut être celui qu’indexe MyHeritage. La copie du décès d’Irène permettrait de vérifier les noms des deux parents en toutes lettres.
+
+Sources · [FI1](https://www.filae.com/search?ln=Leydinger&ffn=Emile+Pierre&fln=Leydinger&mfn=Rose&mln=Walter) · [FI2](https://www.filae.com/search?fn=Irene&ln=Leydinger&pln=Hewener&pfn=Gauthier) · [FI5](https://blog.myheritage.fr/2021/12/myheritage-publie-359-millions-de-donnees-historiques-francaises-supplementaires/) · [LY46](https://www.libramemoria.com/defunts/hewener-irene/7654701e9ba24e6abf41ab0cc6babdcc) · [LY45](https://deces.matchid.io/id/qbSMCE3eXi15) · [MH3](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Irene+fnmo.1+ln.Leydinger+lnmsrs.false) · [MH7](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Lucien+fnmo.1+ln.Leydinger+lnmsrs.false)
 
 ## [De Merlebach à Civray en 1939](https://racines.pieper.fr/#civray)
 

@@ -6,6 +6,9 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 Les deux raccourcis au-dessus de l’éventail ouvrent les recherches sur [Yvette Breyer](https://racines.pieper.fr/#originesbreyer) et [Lucien Leydinger](https://racines.pieper.fr/#originesleydinger). Chaque génération renvoie aux sources consultées. Les familles dont le lien reste incertain sont étudiées séparément. Voir aussi les [dossiers des évacués de Merlebach en 1939](https://racines.pieper.fr/#civray).
 
+- [L’arbre d’Yvette sur sept générations](https://racines.pieper.fr/#arbreyvette) · [Les décrets de 1927](https://racines.pieper.fr/#decrets) · [Juliette Breyer](https://racines.pieper.fr/#juliette) · [La naissance de Guillaume à Hamborn](https://racines.pieper.fr/#hamborn)
+- [La médaille de Rose](https://racines.pieper.fr/#rose) · [Irène Walter, Leydinger et Hewener](https://racines.pieper.fr/#irene) · [Ses proches](https://racines.pieper.fr/#hewener) · [Sophie Walter](https://racines.pieper.fr/#sophie)
+
 Les [dix-sept dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
 
 - [Yvette et Micheline](https://racines.pieper.fr/#yvette) · [Les Breyer de Merlebach](https://racines.pieper.fr/#breyer) · [La fratrie de Willy](https://racines.pieper.fr/#pieper)
@@ -37,8 +40,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 328 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 621 personnes, dont 548 fiches dans l’ascendance et 73 proches, réparties sur 301 familles
+- [Index des 346 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 628 personnes, dont 548 fiches dans l’ascendance et 80 proches, réparties sur 305 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

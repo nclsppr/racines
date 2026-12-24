@@ -17,6 +17,8 @@ const requests=[
  [5,'Freyming-Merlebach','Henri Müller et Marie Dorr','Vérifier leurs décès en 1911 et 1920 et les professions inscrites.','03 87 29 69 60',civic],
  [6,'Riedseltz','Mariage Crouvoisier et Hubsch','Vérifier le 22 mai 1923 indiqué en marge de la naissance de Joseph et les dates divergentes.','État civil de Riedseltz','https://www.service-public.fr/particuliers/vosdroits/F1432'],
  [15,'Juvelize','Les enfants Crouvoisier et les époux Robert','Contrôler trois naissances et deux décès dans les registres de Juvelize.','Mairie de Juvelize','https://lannuaire.service-public.gouv.fr/grand-est/moselle/51398bb3-bc43-4479-92c1-2bdcb518dcd8'],
+ [18,'Duisbourg · Allemagne','Naissance de Guillaume Breyer','Hamborn, le 22 août 1897. Rechercher Wilhelm ou Guillaume dans les fonds 315 et 316.','Stadtarchiv Duisburg',S.DU3.url],
+ [19,'Pierrefitte-sur-Seine','Le dossier Breyer–Kupper','BB/11/9444, n° 15270 X 26. Les deux décrets du 5 janvier 1927 renvoient au même dossier.','Archives nationales',S.AN7.url],
  [7,'Forbach','Décès de Gérard','Acte n° 375 du 23 août 2016.','03 87 84 31 33',forbach]];
 data.letters.push(`Objet — Fonds des Houillères de Lorraine, sauvetage de Merlebach, avril 1962
 
@@ -121,6 +123,29 @@ Merci de m’indiquer les modalités de délivrance.
 Bien cordialement,
 Nicolas Pieper
 [Adresse postale]`);
+data.letters.push(`Betreff — Geburt von Wilhelm Breyer am 22. August 1897 in Hamborn
+
+Sehr geehrte Damen und Herren,
+
+für meine Familienforschung suche ich den Geburtseintrag von Wilhelm Breyer, in Frankreich Guillaume Breyer genannt. Laut den französischen Archives nationales wurde er am 22. August 1897 in Hamborn geboren. 1920 heiratete er in Merlebach in Lothringen Marie Kupper. 1927 war er dort als Bergmann wohnhaft.
+
+Könnten Sie bitte im Geburtsregister des Standesamtes Hamborn (Bestand 315) nachsehen und mir mitteilen, ob auch Belegakten (Bestand 316) erhalten sind? Ich suche insbesondere die vollständigen Namen seiner Eltern, ihren Beruf, ihren Wohnort und etwaige Randvermerke.
+
+Bitte teilen Sie mir vorab die Kosten für die Recherche und eine digitale Kopie mit.
+
+Mit freundlichen Grüßen
+Nicolas Pieper`,`Objet — Dossier Breyer et Kupper, BB/11/9444, n° 15270 X 26
+
+Madame, Monsieur,
+
+Je cherche à consulter le dossier 15270 X 26 sous la cote BB/11/9444 à Pierrefitte-sur-Seine. Les deux décrets du 5 janvier 1927 (BB/34/458, documents 11 et 8) renvoient à cette même référence.
+
+Il s’agit de Guillaume Breyer, mineur né à Hamborn le 22 août 1897, et de Marie Breyer née Kupper à Merlebach le 14 mai 1899. L’inventaire cite aussi Juliette Breyer, née le 9 novembre 1924.
+
+Le dossier contient-il des extraits d’état civil, un état des enfants, les noms des parents de Guillaume ou une photographie ? Pourriez-vous m’indiquer les modalités de consultation et, le cas échéant, les frais de reproduction avant toute commande ?
+
+Bien cordialement,
+Nicolas Pieper`);
 function letter(i){let [,where,t,why,contact,url]=requests.find(r=>r[0]===i);modal(t,`<div class="eyebrow">${where}</div><p class="mt">${why}</p><p class="mt"><b>${contact}</b> · <a href="${url}" target="_blank" rel="noreferrer">Service ${ic('external')}</a></p><textarea id="model" rows="15" class="mt" aria-label="Demande modifiable">${e(data.letters[i])}</textarea><div class="row"><button class="btn" data-act="copy">Copier le texte</button><small>À compléter · aucun envoi automatique</small></div>`)}
 function archives(){return segments('archive',['Démarches','Sources','À vérifier'],archive)+[
  `<p class="mt">${requests.length} modèles en français et en allemand. Chaque demande peut être modifiée avant de la copier.</p><div class="trio mt">${requests.map(([i,w,t,d])=>`<button class="sheet pad essay" data-letter="${i}"><div class="eyebrow">${w}</div><h3>${t}</h3><p>${d}</p><span class="under mt">Ouvrir la demande →</span></button>`).join('')}</div>`,

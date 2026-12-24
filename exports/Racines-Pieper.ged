@@ -61,13 +61,14 @@
 1 FAMS @F1@
 1 NOTE Le tableau familial le nomme après ses deux sœurs et son frère. L’avis de 2016 mentionne son épouse Chantal Leydinger, leurs quatre enfants et la fratrie de Gérard. Décès à Forbach, n° 375. L’acte de naissance de son fils e
 2 CONC n septembre 1992 le dit installateur sanitaire.
+1 SOUR @SA@
 1 SOUR @SB@
+1 SOUR @SG@
+1 SOUR @SFI4@
 1 SOUR @SW01@
 1 SOUR @SMAG@
 1 SOUR @SBR3@
-1 SOUR @SA@
 1 SOUR @SF@
-1 SOUR @SG@
 1 SOUR @SJ1@
 0 @I3@ INDI
 1 RESN privacy
@@ -182,13 +183,18 @@
 1 NOTE À Merlebach, la table de 1928 porte « Marguerite Ivette », acte n° 24. La famille et la table du mariage emploient Yvette. L’Insee retient Marguerite Yvette et le nom de la commune fusionnée. À treize ans, elle fait sa communio
 2 CONC n avec Micheline Pieper. Onze ans plus tard, elle épouse l’oncle de Micheline. Le couple aura quatre enfants. Le 26 octobre 1988, au lendemain du décès de Willy, une entreprise individuelle de couverture est enregistrée à son nom
 2 CONC , rue de Forbach. Elle ferme le 31 mars 1993. Le décès à Forbach porte le n° 379. Guillaume Breyer et Marie Kupper sont proposés comme parents. Dans l’index de MyHeritage, les recherches au nom de chacun renvoient à un enfant n
-2 CONC é en 1928 et décédé en 1997. Le fichier national des décès de 1997 ne contient qu’une entrée Breyer, Marguerite Yvette. Les noms sont partiellement masqués dans l’index. Vérifier la filiation sur un acte intégral.
+2 CONC é en 1928 et décédé en 1997. Les décrets de 1927 renvoient à un dossier commun aux époux, avant la naissance d’Yvette. Le fichier national des décès de 1997 ne contient qu’une entrée Breyer, Marguerite Yvette. Les noms son
+2 CONC t partiellement masqués dans l’index. Vérifier la filiation sur un acte intégral.
 1 SOUR @SBR2@
 1 SOUR @SBR3@
 1 SOUR @SMH1@
 1 SOUR @SMH8@
 1 SOUR @SMH9@
 1 SOUR @SBR26@
+1 SOUR @SAN5@
+1 SOUR @SAN6@
+1 SOUR @SFI4@
+1 SOUR @SFI5@
 1 SOUR @SBR4@
 1 SOUR @SBR5@
 1 SOUR @SB@
@@ -260,10 +266,13 @@
 1 FAMC @F6@
 1 FAMS @F3@
 1 NOTE La table de Merlebach le nomme Lucien (n° 116). Son acte de décès n° 64, dressé le 3 février 2022, donne son second prénom Armand, ses parents Émile Pierre Leydinger et Rose Walter et son épouse Liliane Marguerite Crouvoisier. L
-2 CONC e 11 avril 1962, Lucien et René Pfeiffer retrouvent le jour au puits Reumaux. Le journal décrit Lucien comme un mineur de Freyming, marié et père de trois enfants. L’arbre d’Eric Thisse cite Irène Hewener née Leydinger comme s
-2 CONC œur de Lucien. Le mariage n° 37 du 18 avril 1947 à Freyming réunit Irène et Gauthier Hewener. L’acte de décès n° 86 de Forbach en 2015 permettrait de contrôler sa filiation.
+2 CONC e 11 avril 1962, Lucien et René Pfeiffer retrouvent le jour au puits Reumaux. Le journal décrit Lucien comme un mineur de Freyming, marié et père de trois enfants. L’arbre d’Eric Thisse lui donne pour sœur Irène Hewener née Le
+2 CONC ydinger. Une recherche Filae aux noms des deux parents fait ressortir le décès d’Irène. Sa filiation est très probable et reste à vérifier dans l’acte n° 86 de Forbach en 2015.
 1 SOUR @SL9@
 1 SOUR @SLY3@
+1 SOUR @SFI1@
+1 SOUR @SFI2@
+1 SOUR @SLY46@
 1 SOUR @SLY39@
 1 SOUR @SLY40@
 1 SOUR @SLY38@
@@ -426,19 +435,42 @@
 1 SEX M
 1 BIRT
 2 DATE 22 AUG 1897
+2 PLAC Hamborn (Allemagne)
+2 SOUR @SAN1@
+2 SOUR @SAN5@
 2 SOUR @SGNF@
 2 SOUR @SBR11@
 1 DEAT
 2 DATE 1940
 2 SOUR @SMH8@
+1 OCCU Mineur
+2 DATE 5 JAN 1927
+2 PLAC Merlebach
+2 SOUR @SAN1@
+2 SOUR @SAN5@
+1 NATU
+2 DATE 5 JAN 1927
+2 SOUR @SAN1@
+2 SOUR @SAN3@
+2 SOUR @SAN5@
+2 NOTE Décret BB/34/458, document 11. Dossier 15270 X 26, BB/11/9444.
+1 FAMS @F920001@
 1 FAMS @F5@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE La double entrée du mariage n° 39 désigne Marie Kupper. Deux arbres proposent le 22 août 1897 pour Guillaume. Une fiche des livres de familles allemands publiée sur MyHeritage associe 1897, 1920 et 1940. Cette dernière année de d
-2 CONC écès reste à contrôler. La table de Merlebach ne livre pas son nom à la lettre B. Guillaume Breyer et Marie Kupper sont proposés comme parents. Dans l’index de MyHeritage, les recherches au nom de chacun renvoient à un enfant n
+1 NOTE Né à Hamborn, en Allemagne, le 22 août 1897. Le décret de naturalisation du 5 janvier 1927 le donne mineur à Merlebach et nomme sa fille Juliette, née le 9 novembre 1924. Le dossier 15270 X 26 est aussi celui de Marie Kupper. Une f
+2 CONC iche de MyHeritage avance 1940 pour sa mort. Le lieu et la date restent à vérifier. Guillaume Breyer et Marie Kupper sont proposés comme parents. Dans l’index de MyHeritage, les recherches au nom de chacun renvoient à un enfant n
 2 CONC é en 1928 et décédé en 1997. Le fichier national des décès de 1997 ne contient qu’une entrée Breyer, Marguerite Yvette. Les noms sont partiellement masqués dans l’index. Vérifier la filiation sur un acte intégral.
+1 SOUR @SAN1@
+1 SOUR @SAN5@
+1 SOUR @SAN3@
+1 SOUR @SAN6@
+1 SOUR @SBR2@
 1 SOUR @SBR4@
 1 SOUR @SBR5@
+1 SOUR @SDU1@
+1 SOUR @SDU2@
+1 SOUR @SDU3@
+1 SOUR @SFI3@
 1 SOUR @SBR11@
 1 SOUR @SBR13@
 1 SOUR @SGNF@
@@ -459,15 +491,28 @@
 2 DATE 4 JUN 1971
 2 PLAC Freyming-Merlebach
 2 SOUR @SBR12@
+1 EVEN
+2 TYPE Réintégration dans la nationalité française
+2 DATE 5 JAN 1927
+2 SOUR @SAN2@
+2 SOUR @SAN4@
+2 SOUR @SAN6@
+2 NOTE Décret BB/34/458, document 8. Dossier 15270 X 26, BB/11/9444.
 1 FAMC @F11@
 1 FAMS @F5@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Maria dans son acte de naissance, Marie à son mariage. Le Journal officiel du 17 janvier 1927 la donne comme épouse Breyer à Merlebach, avec sa date de naissance exacte. La date de son décès vient de la marge de l’acte de naissanc
-2 CONC e. Guillaume Breyer et Marie Kupper sont proposés comme parents. Dans l’index de MyHeritage, les recherches au nom de chacun renvoient à un enfant né en 1928 et décédé en 1997. Le fichier national des décès de 1997 ne contien
-2 CONC t qu’une entrée Breyer, Marguerite Yvette. Les noms sont partiellement masqués dans l’index. Vérifier la filiation sur un acte intégral.
+1 NOTE Maria dans son acte de naissance, Marie à son mariage. Le décret de réintégration du 5 janvier 1927, publié en janvier au Journal officiel, la donne comme épouse Breyer à Merlebach, avec sa date de naissance exacte. Le numéro 152
+2 CONC 70 X 26 est commun aux deux époux. La date de son décès vient de la marge de l’acte de naissance. Guillaume Breyer et Marie Kupper sont proposés comme parents. Dans l’index de MyHeritage, les recherches au nom de chacun renvoien
+2 CONC t à un enfant né en 1928 et décédé en 1997. Le fichier national des décès de 1997 ne contient qu’une entrée Breyer, Marguerite Yvette. Les noms sont partiellement masqués dans l’index. Vérifier la filiation sur un acte int
+2 CONC égral.
 1 SOUR @SBR12@
+1 SOUR @SAN2@
+1 SOUR @SAN6@
+1 SOUR @SAN4@
+1 SOUR @SAN5@
 1 SOUR @SBR4@
 1 SOUR @SBR5@
+1 SOUR @SFI3@
 1 SOUR @SBR13@
 1 SOUR @SMH8@
 1 SOUR @SMH9@
@@ -487,6 +532,8 @@
 1 SOUR @SLY2@
 1 SOUR @SL9@
 1 SOUR @SJO3@
+1 SOUR @SFI1@
+1 SOUR @SLY46@
 1 SOUR @SJO7@
 1 SOUR @SJO8@
 1 SOUR @SJO4@
@@ -534,6 +581,8 @@
 1 SOUR @SLY2@
 1 SOUR @SL9@
 1 SOUR @SJO3@
+1 SOUR @SFI1@
+1 SOUR @SLY46@
 1 SOUR @SJO7@
 1 SOUR @SJO8@
 1 SOUR @SJO4@
@@ -7584,6 +7633,121 @@
 1 NOTE Piste fragile. Cette ascendance dépend de Mayeten Breinings. La chronologie du mariage proposé est incohérente. Aucune filiation à ce niveau n’est considérée comme établie.
 1 NOTE Piste de l’arbre Rupp à vérifier. Piste fragile. Rupp indique 1410 sans acte et renvoie à la fiche collaborative FamilySearch GM6G-PFJ. Un homonyme serait né vers 1455. Chronologie à vérifier dès Mayeten Breinings.
 1 SOUR @SSR13@
+0 @I920001@ INDI
+1 NAME Juliette /BREYER/
+2 GIVN Juliette
+2 SURN BREYER
+1 SEX F
+1 BIRT
+2 DATE 9 NOV 1924
+2 PLAC Merlebach
+2 SOUR @SBR2@
+2 SOUR @SAN1@
+2 SOUR @SAN5@
+1 DEAT
+2 DATE 3 JUL 2008
+2 PLAC Creutzwald
+2 SOUR @SBR7@
+1 FAMC @F920001@
+1 NOTE La notice de Guillaume la nomme dans le décret de 1927. La notice ne nomme pas sa mère. Mariage à vérifier avec Marcel Lucas en 1946.
+1 SOUR @SBR19@
+1 SOUR @SAN1@
+1 SOUR @SBR2@
+0 @I920002@ INDI
+1 NAME Irène /LEYDINGER/
+2 GIVN Irène
+2 SURN LEYDINGER
+1 SEX F
+1 BIRT
+2 DATE 1 JUN 1926
+2 PLAC Merlebach
+2 SOUR @SLY45@
+2 SOUR @SLY8@
+1 DEAT
+2 DATE 16 FEB 2015
+2 PLAC Forbach
+2 SOUR @SLY45@
+2 SOUR @SLY46@
+1 FAMC @F6@
+2 STAT challenged
+1 FAMS @F920002@
+1 FAMS @F920003@
+1 NOTE Sœur probable de Lucien. La naissance Walter n° 74 et la reconnaissance n° 110 sont à comparer au décès n° 86 à Forbach. Le filtre sur les deux parents renvoie à cette notice, sans afficher leurs noms complets.
+1 SOUR @SLY38@
+1 SOUR @SLY39@
+1 SOUR @SLY40@
+1 SOUR @SLY45@
+1 SOUR @SLY46@
+1 SOUR @SFI1@
+1 SOUR @SFI2@
+1 SOUR @SMH3@
+1 SOUR @SMH7@
+0 @I920003@ INDI
+1 NAME Gauthier Frédéric Jean /HEWENER/
+2 GIVN Gauthier Frédéric Jean
+2 SURN HEWENER
+1 SEX M
+1 BIRT
+2 DATE 24 APR 1922
+2 PLAC Freyming
+2 SOUR @SLY41@
+1 DEAT
+2 DATE 16 FEB 1984
+2 PLAC Freyming-Merlebach
+2 SOUR @SLY41@
+1 FAMS @F920002@
+1 SOUR @SLY39@
+1 SOUR @SLY40@
+1 SOUR @SLY41@
+0 @I920004@ INDI
+1 RESN privacy
+1 NAME Évelyne /HEWENER/
+2 GIVN Évelyne
+2 SURN HEWENER
+1 SEX F
+1 FAMC @F920003@
+1 FAMS @F920004@
+1 SOUR @SLY46@
+0 @I920005@ INDI
+1 RESN privacy
+1 NAME André /THISSE/
+2 GIVN André
+2 SURN THISSE
+1 SEX M
+1 FAMS @F920004@
+1 SOUR @SLY46@
+0 @I920006@ INDI
+1 NAME Alphonse /HÜBSCH/
+2 GIVN Alphonse
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 14 APR 1886
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH25@
+1 DEAT
+2 DATE FEB 1957
+2 PLAC Wissembourg, Bas-Rhin, France
+2 SOUR @SCH25@
+1 FAMC @F15@
+1 NOTE Alfons dans le registre. La mention en marge donne son mariage avec Catherine Heisser à Riedseltz le 6 janvier 1925.
+1 SOUR @SCH25@
+1 SOUR @SH8@
+1 SOUR @SCH5@
+0 @I920007@ INDI
+1 NAME Élisabeth /HÜBSCH/
+2 GIVN Élisabeth
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE APR 1897
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH26@
+1 FAMC @F15@
+1 NOTE Déclarée le 1er mai 1897, acte n° 14. À distinguer de sa sœur Élisabeth née en août 1898.
+1 SOUR @SCH26@
+1 SOUR @SCH1@
+1 SOUR @SH8@
 0 @I900101@ INDI
 1 NAME Marie Hermine Germaine /CROUVOISIER/
 2 GIVN Marie Hermine Germaine
@@ -8499,6 +8663,31 @@
 2 SOUR @SFAM@
 1 FAMC @F900021@
 1 SOUR @SFAM@
+0 @F920001@ FAM
+1 HUSB @I10@
+1 CHIL @I920001@
+1 SOUR @SAN1@
+1 SOUR @SAN5@
+0 @F920002@ FAM
+1 HUSB @I920003@
+1 WIFE @I920002@
+1 MARR
+2 DATE 18 APR 1947
+2 PLAC Freyming
+2 SOUR @SLY39@
+2 SOUR @SLY40@
+1 SOUR @SLY39@
+1 SOUR @SLY40@
+0 @F920003@ FAM
+1 WIFE @I920002@
+1 CHIL @I920004@
+1 SOUR @SLY46@
+0 @F920004@ FAM
+1 HUSB @I920005@
+1 WIFE @I920004@
+1 MARR Y
+2 SOUR @SLY46@
+1 SOUR @SLY46@
 0 @F1@ FAM
 1 RESN privacy
 1 HUSB @I2@
@@ -8576,12 +8765,17 @@
 0 @F6@ FAM
 1 HUSB @I12@
 1 WIFE @I13@
+1 CHIL @I920002@
 1 CHIL @I6@
 1 MARR
 2 DATE 22 AUG 1928
 2 PLAC Freyming
 2 SOUR @SLY1@
 2 SOUR @SLY2@
+1 NOTE Filiation de Lucien établie par son acte de décès. Filiation d’Irène probable, à contrôler sur son propre acte.
+1 SOUR @SFI1@
+1 SOUR @SMH3@
+1 SOUR @SLY46@
 1 SOUR @SL9@
 1 SOUR @SLY1@
 1 SOUR @SLY2@
@@ -8682,6 +8876,8 @@
 0 @F15@ FAM
 1 HUSB @I30@
 1 WIFE @I31@
+1 CHIL @I920006@
+1 CHIL @I920007@
 1 CHIL @I15@
 1 MARR
 2 DATE 4 OCT 1879
@@ -11564,4 +11760,58 @@
 0 @SLY45@ SOUR
 1 TITL Insee via MatchID • Irène Leydinger, 1926–2015, décès n° 86 à Forbach
 1 NOTE https://deces.matchid.io/id/qbSMCE3eXi15
+0 @SAN1@ SOUR
+1 TITL FranceArchives • Archives nationales, Guillaume Breyer, mineur à Merlebach, né à Hamborn le 22 août 1897, et Juliette née le 9 novembre 1924
+1 NOTE https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d
+0 @SAN2@ SOUR
+1 TITL FranceArchives • Archives nationales, Marie Breyer née Kupper le 14 mai 1899 à Merlebach, réintégration
+1 NOTE https://francearchives.gouv.fr/fr/facomponent/f60ea32cc637aa7f8fffa66df4f036dd7dcaffae
+0 @SAN3@ SOUR
+1 TITL FranceArchives • Archives nationales, Décret de naturalisations en Alsace-Lorraine du 5 janvier 1927
+1 NOTE https://francearchives.gouv.fr/fr/facomponent/e8d5a56ca536d68601d429cb7e16c475a31f11b5
+0 @SAN4@ SOUR
+1 TITL FranceArchives • Archives nationales, Décret de réintégrations de femmes d’étrangers du 5 janvier 1927
+1 NOTE https://francearchives.gouv.fr/fr/facomponent/afb0821c2f179eec6d9cbec4756c4b7d84b67545
+0 @SAN5@ SOUR
+1 TITL Archives nationales • Guillaume Breyer, BB/11/9444, 15270 X 26 · décret BB/34/458, document 11 · vue DAFANCH94_NUMJ062525_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true
+0 @SAN6@ SOUR
+1 TITL Archives nationales • Marie Breyer née Kupper, BB/11/9444, 15270 X 26 · décret BB/34/458, document 8 · vue DAFANCH94_NUMJ062490_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmrxk8-73kh3fjvt7bk&details=true
+0 @SAN7@ SOUR
+1 TITL Archives nationales • Dossiers de demande de naturalisation et de réintégration à Pierrefitte-sur-Seine
+1 NOTE https://www.archives-nationales.culture.gouv.fr/dossiers-de-demande-de-naturalisation
+0 @SDU1@ SOUR
+1 TITL Stadtarchiv Duisburg • Historique des bureaux d’état civil, Hamborn, p. 2
+1 NOTE https://www.archive.nrw.de/sites/default/files/media/files/zuordnung_stadtteile_standes%C3%A4mter_1.pdf#page=2
+0 @SDU2@ SOUR
+1 TITL Stadtarchiv Duisburg • Registres d’état civil, fonds 315 et pièces justificatives, fonds 316
+1 NOTE https://www.archive.nrw.de/en/node/12633
+0 @SDU3@ SOUR
+1 TITL Ville de Duisbourg • Coordonnées du Stadtarchiv
+1 NOTE https://www.duisburg.de/vv/oe/dezernat-VI/41/4/stadtarchiv
+0 @SLY46@ SOUR
+1 TITL Le Républicain Lorrain • Irène Hewener née Leydinger, avis de décès du 18 février 2015
+1 NOTE https://www.libramemoria.com/defunts/hewener-irene/7654701e9ba24e6abf41ab0cc6babdcc
+0 @SLY47@ SOUR
+1 TITL Creutzwald • Tables des naissances de 1933 à 1942, Gerda Marguerite Rose Leydinger, 17 février 1942, n° 10, vue 441
+1 NOTE https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/441
+0 @SLY48@ SOUR
+1 TITL AD Moselle • Creutzwald, table des naissances, Helmuth François Charles Leydinger le 22 mars 1943 n° 19 et Éléonore Rose Leydinger le 15 mai 1950 n° 275 · 9 NUM /8E163, vue 557
+1 NOTE https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/557
+0 @SFI1@ SOUR
+1 TITL Filae • Relevés associatifs, décès d’Irène, recherche avec les deux parents Émile Pierre Leydinger et Rose Walter
+1 NOTE https://www.filae.com/search?ln=Leydinger&ffn=Emile+Pierre&fln=Leydinger&mfn=Rose&mln=Walter
+0 @SFI2@ SOUR
+1 TITL Filae • Relevés associatifs, décès d’Irène Leydinger, conjoint Gauthier Hewener
+1 NOTE https://www.filae.com/search?fn=Irene&ln=Leydinger&pln=Hewener&pfn=Gauthier
+0 @SFI3@ SOUR
+1 TITL Filae • Relevés associatifs, naissance de Marie Breyer en 1921, recherche avec Guillaume Breyer et Marie Kupper
+1 NOTE https://www.filae.com/search?ln=Breyer&ffn=Guillaume&fln=Breyer&mfn=Marie&mln=Kupper
+0 @SFI4@ SOUR
+1 TITL Filae • Gérard Pieper, naissance en 1959, recherche par sa mère Yvette Breyer
+1 NOTE https://www.filae.com/search?fn=Gerard&ln=Pieper&mfn=Yvette&mln=Breyer
+0 @SFI5@ SOUR
+1 TITL MyHeritage • Origine de la collection « France, Index de l’état civil », décembre 2021
+1 NOTE https://blog.myheritage.fr/2021/12/myheritage-publie-359-millions-de-donnees-historiques-francaises-supplementaires/
 0 TRLR

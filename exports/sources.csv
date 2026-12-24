@@ -108,7 +108,7 @@ R4;De nieuwe Limburger • Maastricht, 12 avril 1962, n° 187, p. 15, col. 2. Br
 R5;FranceArchives • Centre des archives industrielles et techniques de la Moselle, Saint-Avold;https://francearchives.gouv.fr/fr/service/33901#service-33902;1;6
 BR1;Ville de Freyming-Merlebach • Fusion des deux communes en 1971;https://www.freyming-merlebach.fr/Ville/Une-ville-son-histoire/Bienfaits-fusion.html;1;5
 FAM;Témoignage de Nicolas • Ses trois sœurs, leurs familles et leurs métiers;;1;1
-BR2;AD Moselle • Merlebach, table des naissances, Juliette Breyer n° 157 (1924) et Marguerite Ivette Breyer n° 24 (1928), page droite · 9 NUM /8E462, vue 257;https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257;1;5
+BR2;AD Moselle • Merlebach, table des naissances, Juliette Breyer n° 157 (1924) et Marguerite Ivette Breyer n° 24 (1928), page droite · 9 NUM /8E462, vue 257;https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257;2;5, 10
 BR3;AD Moselle • Merlebach, table des mariages, Frédéric Pieper et Yvette Breyer, 27 août 1952, n° 80, dernière ligne à gauche · 9 NUM /8E462, vue 503;https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/503;3;2, 4, 5
 BR4;AD Moselle • Merlebach, table des mariages, Guillaume Breyer, 2 juin 1920, n° 39 · 9 NUM /8E462, vue 222;https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222;3;5, 10, 11
 BR5;AD Moselle • Merlebach, table des mariages, Marie Kupper, 2 juin 1920, n° 39 · 9 NUM /8E462, vue 228;https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228;3;5, 10, 11
@@ -327,3 +327,21 @@ GEO2;GeoNames • Großrosseln, Sarre, Allemagne, repère cartographique 2915116
 JO7;Journal officiel • 10 août 1938, p. 9476, article 1ᵉʳ du décret attribuant la médaille de la Famille française · RetroNews, BnF;https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/20/46a5c327-2c2b-48e8-8815-696267255345;2;12, 13
 JO8;Journal officiel • 10 août 1938, p. 9534, article 2, décret du 28 juillet 1938 signé Albert Lebrun et Marc Rucart · RetroNews, BnF;https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/78/46a5c327-2c2b-48e8-8815-696267255345;2;12, 13
 LY45;Insee via MatchID • Irène Leydinger, 1926–2015, décès n° 86 à Forbach;https://deces.matchid.io/id/qbSMCE3eXi15;1;6
+AN1;FranceArchives • Archives nationales, Guillaume Breyer, mineur à Merlebach, né à Hamborn le 22 août 1897, et Juliette née le 9 novembre 1924;https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d;1;10
+AN2;FranceArchives • Archives nationales, Marie Breyer née Kupper le 14 mai 1899 à Merlebach, réintégration;https://francearchives.gouv.fr/fr/facomponent/f60ea32cc637aa7f8fffa66df4f036dd7dcaffae;1;11
+AN3;FranceArchives • Archives nationales, Décret de naturalisations en Alsace-Lorraine du 5 janvier 1927;https://francearchives.gouv.fr/fr/facomponent/e8d5a56ca536d68601d429cb7e16c475a31f11b5;1;10
+AN4;FranceArchives • Archives nationales, Décret de réintégrations de femmes d’étrangers du 5 janvier 1927;https://francearchives.gouv.fr/fr/facomponent/afb0821c2f179eec6d9cbec4756c4b7d84b67545;1;11
+AN5;Archives nationales • Guillaume Breyer, BB/11/9444, 15270 X 26 · décret BB/34/458, document 11 · vue DAFANCH94_NUMJ062525_D;https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true;3;5, 10, 11
+AN6;Archives nationales • Marie Breyer née Kupper, BB/11/9444, 15270 X 26 · décret BB/34/458, document 8 · vue DAFANCH94_NUMJ062490_D;https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmrxk8-73kh3fjvt7bk&details=true;3;5, 10, 11
+AN7;Archives nationales • Dossiers de demande de naturalisation et de réintégration à Pierrefitte-sur-Seine;https://www.archives-nationales.culture.gouv.fr/dossiers-de-demande-de-naturalisation;0;
+DU1;Stadtarchiv Duisburg • Historique des bureaux d’état civil, Hamborn, p. 2;https://www.archive.nrw.de/sites/default/files/media/files/zuordnung_stadtteile_standes%C3%A4mter_1.pdf#page=2;1;10
+DU2;Stadtarchiv Duisburg • Registres d’état civil, fonds 315 et pièces justificatives, fonds 316;https://www.archive.nrw.de/en/node/12633;1;10
+DU3;Ville de Duisbourg • Coordonnées du Stadtarchiv;https://www.duisburg.de/vv/oe/dezernat-VI/41/4/stadtarchiv;1;10
+LY46;Le Républicain Lorrain • Irène Hewener née Leydinger, avis de décès du 18 février 2015;https://www.libramemoria.com/defunts/hewener-irene/7654701e9ba24e6abf41ab0cc6babdcc;3;6, 12, 13
+LY47;Creutzwald • Tables des naissances de 1933 à 1942, Gerda Marguerite Rose Leydinger, 17 février 1942, n° 10, vue 441;https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/441;0;
+LY48;AD Moselle • Creutzwald, table des naissances, Helmuth François Charles Leydinger le 22 mars 1943 n° 19 et Éléonore Rose Leydinger le 15 mai 1950 n° 275 · 9 NUM /8E163, vue 557;https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/557;0;
+FI1;Filae • Relevés associatifs, décès d’Irène, recherche avec les deux parents Émile Pierre Leydinger et Rose Walter;https://www.filae.com/search?ln=Leydinger&ffn=Emile+Pierre&fln=Leydinger&mfn=Rose&mln=Walter;3;6, 12, 13
+FI2;Filae • Relevés associatifs, décès d’Irène Leydinger, conjoint Gauthier Hewener;https://www.filae.com/search?fn=Irene&ln=Leydinger&pln=Hewener&pfn=Gauthier;1;6
+FI3;Filae • Relevés associatifs, naissance de Marie Breyer en 1921, recherche avec Guillaume Breyer et Marie Kupper;https://www.filae.com/search?ln=Breyer&ffn=Guillaume&fln=Breyer&mfn=Marie&mln=Kupper;2;10, 11
+FI4;Filae • Gérard Pieper, naissance en 1959, recherche par sa mère Yvette Breyer;https://www.filae.com/search?fn=Gerard&ln=Pieper&mfn=Yvette&mln=Breyer;2;2, 5
+FI5;MyHeritage • Origine de la collection « France, Index de l’état civil », décembre 2021;https://blog.myheritage.fr/2021/12/myheritage-publie-359-millions-de-donnees-historiques-francaises-supplementaires/;1;5
