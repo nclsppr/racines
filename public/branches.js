@@ -422,12 +422,13 @@ dossiers.memoire={
 // Chaque numéro renvoie au passage qui expose le lien et donne les pièces consultées.
 dossiers.originesbreyer={
  title:'Sur les traces d’Yvette Breyer',
- subtitle:'Guillaume Breyer et Marie Kupper sont les parents les plus probables. Par Marie, la piste remonte à Jean Gaspard Bonhomme, né en 1743.',
- ids:[5,10,11,22,23,44,45,46,47,90,91,182,183,366,367],side:'father',research:true,letters:[8,1,0,18,19,16],
- warning:'Filiation probable. Les 14 fiches qui dépendent de ce lien sont hachurées dans l’arbre. La famille de Jacques reste séparée.',
+ subtitle:'Guillaume Breyer et Marie Kupper sont les parents les plus probables. En suivant Marie, on peut explorer onze générations, jusqu’à François Bonhomme, père du verrier Didier, né vers 1590 selon deux arbres.',
+ ids:[5,10,11,22,23,44,45,46,47,90,91,92,93,182,183,366,367],side:'father',research:true,letters:[8,1,0,18,19,16],
+ warning:'Filiation probable. Les 37 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.',
  paths:[
   ['La piste de Marie Kupper',[[0,'Merlebach · 1928'],[7,'Parents probables d’Yvette'],[8,'Parents de Marie'],[9,'Parents de Nicolas'],[10,'Parents de Suzanne Vachs'],[11,'Parents de Suzanne Wirig'],[12,'Parents de Suzanne Bonhomme']]],
   ['Guillaume, Marie et leurs enfants',[[18,'5 janvier 1927 · Deux décrets'],[19,'Juliette et Marie'],[20,'À Hamborn · La naissance de Guillaume']]],
+  ['Les Pfeiffer de Siewiller',[[8,'Le mariage de 1894'],[21,'Nicolas Pfeiffer, tailleur de pierre'],[22,'Ses parents possibles']]],
   ['Autre couple · Jacques Breyer et Marie Müller',[[1,'Ludweiler · 1924'],[2,'Parents de Jacques'],[3,'Grands-parents de Jacques']]],
   ['La famille de Marie Müller',[[1,'Merlebach · 1897'],[4,'Parents de Marie'],[5,'Parents de Johann'],[6,'Parents de Marguerite Kieffer'],[16,'Parents de Nicolas Kieffer']]],
   ['Du côté de Marie Pierret',[[4,'Merlebach · 1884'],[13,'Parents de Marie Pierret'],[14,'Parents de Pierre Pierret']]],
@@ -455,7 +456,9 @@ dossiers.originesbreyer={
  ['Une fiche au nom complet d’Yvette','Dans l’index français de l’état civil de MyHeritage, une notice Marguerite Yvette Breyer associe les années 1928 et 1997 et comporte les rubriques père et mère. Leur contenu est masqué dans l’aperçu. Une deuxième mention concerne un fils né en 1959 et mort en 2016, les années de Gérard. Les recherches inverses favorisent le couple Breyer–Kupper. Pour valider le lien, il reste à lire les deux noms ensemble sur la fiche complète ou dans un acte.',['MH1','B','G','MH8','MH9','BR26','FI4','FI5']],
  ['Deux décrets pour un même foyer','Le 5 janvier 1927, Guillaume Breyer, mineur domicilié à Merlebach, figure dans un décret de naturalisations en Alsace-Lorraine. Le même jour, Marie Breyer née Kupper figure dans un décret de réintégrations. Les deux décisions sont à des endroits différents du registre BB/34/458, documents 11 et 8. Les inventaires renvoient exactement au même dossier, le n° 15270 X 26, cote BB/11/9444. Yvette naîtra l’année suivante.',['AN1','AN2','AN3','AN4','AN5','AN6','AN7']],
  ['Juliette, nommée avec son père','Le relevé des Archives nationales donne à Guillaume une fille, Juliette, née le 9 novembre 1924. À Merlebach, sa ligne précède celle d’Yvette dans la table alphabétique. Juliette porte le n° 157. Elle a trois ans lorsque naît Yvette. Une autre enfant, Marie, née en 1921, ressort dans une recherche par le nom des deux époux. C’est une piste encore distincte.',['AN1','AN5','BR2','FI3','BR16']],
- ['De Hamborn à Merlebach','Sur la rive droite du Rhin, Hamborn appartient aujourd’hui à Duisbourg. Le 22 août 1897, date de naissance de Guillaume, le quartier avait déjà son propre bureau d’état civil. Aux archives de Duisbourg, les registres et leurs index annuels constituent le fonds 315. Les pièces complémentaires sont classées dans le fonds 316. Il faut y chercher Guillaume sous les prénoms Guillaume et Wilhelm pour retrouver ses parents.',['AN1','DU1','DU2','DU3']]
+ ['De Hamborn à Merlebach','Sur la rive droite du Rhin, Hamborn appartient aujourd’hui à Duisbourg. Le 22 août 1897, date de naissance de Guillaume, le quartier avait déjà son propre bureau d’état civil. Aux archives de Duisbourg, les registres et leurs index annuels constituent le fonds 315. Les pièces complémentaires sont classées dans le fonds 316. Il faut y chercher Guillaume sous les prénoms Guillaume et Wilhelm pour retrouver ses parents.',['AN1','DU1','DU2','DU3']],
+ ['Nicolas Pfeiffer, le seul candidat de la table','Le 6 août 1872 à Siewiller, le tailleur de pierre Nicolas Pfeiffer se dit natif du village et âgé de 33 ans. Dans la table de 1833 à 1842, un seul Nicolas Pfeiffer apparaît. Son acte de naissance n° 22 le fait naître le 26 octobre 1839 à cinq heures du soir. Il aurait donc eu 32 ans et neuf mois à la naissance d’Anne Catherine. Pour trancher, il faut son mariage avec Marguerite Reeb. Il n’apparaît pas dans la table de Siewiller de 1863 à 1872.',['KP1','SIE1','SIE2','SIE4','SIE5','SIE6']],
+ ['Georges Pfeiffer et Catherine Kling','Le père du Nicolas de 1839 est maçon. Au mariage du 1ᵉʳ février 1837 à Siewiller, Georges est né le 21 décembre 1809 à Weckerswiller, alors dans la Meurthe, et Catherine le 8 novembre 1817 à Siewiller. Leurs parents semblent être Jean Pfeiffer et Catherine Schneider pour lui, Nicolas Kling et Dorothée pour elle. Le nom de Dorothée est difficile à lire. Le rattachement de ce couple au tailleur de pierre reste à confirmer.',['SIE3','SIE2','KP1']]
  ]};
 
 dossiers.originesleydinger={
@@ -483,14 +486,46 @@ dossiers.originesleydinger={
  ['Irène, Évelyne et André Thisse','La recherche Filae avec Émile Pierre Leydinger et Rose Walter comme parents fait ressortir un seul décès, celui d’Irène, née en 1926. Une recherche par son conjoint Gauthier Hewener conduit à la même notice. L’avis de 2015 nomme sa fille Évelyne Hewener et son gendre André Thisse, ainsi qu’un frère et plusieurs sœurs sans les prénommer. Le nom Thisse est aussi celui du contributeur de l’arbre. On ne connaît pas son lien exact avec eux. Le relevé de Filae peut être celui qu’indexe MyHeritage. La copie du décès d’Irène permettrait de vérifier les noms des deux parents en toutes lettres.',['FI1','FI2','FI5','LY46','LY45','MH3','MH7']]
  ]};
 
+dossiers.bonhomme={
+ title:'Les verriers de Creutzwald et les familles de Merlebach',
+ subtitle:'De Suzanne Bonhomme à deux foyers situés vers 1590. En suivant sa mère, on retrouve aussi les meuniers de Ditschwiller.',
+ side:'father', research:true, letters:[],
+ warning:'Le lien d’Yvette avec Guillaume Breyer et Marie Kupper reste à établir. Pour les générations anciennes, plusieurs arbres peuvent reprendre le même relevé. Les dates, les métiers et les parentés sont à contrôler sur les actes.',
+ ids:[183,366,367,732,733,734,735,1464,1465,1466,1467,1468,1469,2928,2929,2930,2931,2936,2937,5856,5857,5858,5859,5862],
+ paths:[
+  ['De Merlebach à Creutzwald',[[0,'Génération 6 depuis Yvette'],[1,'7 · Parents de Suzanne'],[2,'8 · Parents de Jean Gaspard'],[3,'9 · Parents de Jean Étienne'],[4,'10 · Parents de François'],[5,'11 · Parents de Didier et d’Ève']]],
+  ['Du côté de Marie Delesse',[[3,'Merlebach · 1682'],[6,'L’aubergiste de Merlebach'],[7,'Avant 1620 · Dates à vérifier']]],
+  ['Les Muller et les moulins',[[1,'Anne Élisabeth Muller'],[8,'Nicolas et Anne Élisabeth Mohr'],[9,'Les meuniers de Ditschwiller'],[10,'Un couple déjà dans la famille ?']]],
+  ['La Sarre',[[2,'Anne Élisabeth Walster'],[11,'Les Wahlster à Großrosseln']]]
+ ],
+ sections:[
+ ['Trois Suzanne de mère en fille','À partir de Marie Kupper, la piste passe par son père Nicolas, sa grand-mère Suzanne Vachs, puis Suzanne Wirig et enfin Suzanne Bonhomme. Les trois Suzanne seraient nées en 1841, 1811 et 1783. La dernière aurait épousé Balthasar Wirig, meunier, à Seingbouse le 5 février 1805. Leur fille Suzanne aurait eu à peine deux ans à la mort de son père.',['BR12','BR14','KP5','KP7','KP8','KP9']],
+ ['Bonhomme ou Guthmann ?','Le 5 février 1765 à Merlebach, Anne Élisabeth Muller épouse Jean Gaspard Bonhomme selon Édouard Jacobs. L’arbre Schweikert donne le même mariage, le même décès le 3 novembre 1803 et un fils Nicolas aux mêmes dates, mais appelle le marié Gaspard Guthmann. Jacobs le décrit comme laboureur et manœuvre. Il recense douze enfants dans ce premier foyer. Suzanne, la dernière, aurait trois ans à la mort de sa mère le 6 janvier 1787. En mai, son père se remarie avec Anne Marie Weber. Leur fille Barbe est donc une demi-sœur de Suzanne dans cet arbre.',['BG1','BG2','BG3','BG4','BG40','KP9']],
+ ['Jean Étienne Bonhomme et Anne Élisabeth Walster','Le père de Jean Gaspard serait né à Merlebach le 24 septembre 1699 et y serait mort le 17 juin 1776. Sa femme serait née le 2 janvier 1707 à Großrosseln. Pour leur mariage, deux dates circulent, le 25 septembre 1725 à Forbach et vers 1728. Autre difficulté, le remariage de Jean Étienne en 1747 chez Jacobs s’accorde mal avec le décès de sa première femme en 1758 chez Schweikert. Antoine Rougé situe à Freyming la résidence du curé commun aux deux villages dès 1696. C’est aussi là qu’il faudra chercher les baptêmes.',['BG5','BG6','BG7','BG8','BG41']],
+ ['François Bonhomme et Marie Delesse','Deux relevés situent leur mariage au 13 novembre 1682 à Merlebach. François, appelé Frantz, aurait d’abord épousé Marie Noël. Les deux généalogistes lui attribuent une charge d’échevin à l’église. Édouard Jacobs le dit cultivateur et Edel Melin le dit aussi maire en 1682. Les deux s’accordent sur le décès de Marie le 12 mai 1723 et celui de François le 19 février suivant. Leurs années de naissance divergent.',['BG13','BG14','BG35','BG36','BG5']],
+ ['Didier, maître verrier de Creutzwald','Les noms de Didier Bonhomme, Dietrich Gutmann et Didier Bonnum désignent, dans les généalogies consultées, le même verrier né à Creutzwald le 3 février 1620. Il aurait épousé Ève Pierre, aussi appelée Stein, vers 1644. Les deux arbres lui attribuent les fonctions de sergent, d’échevin de justice et de maire. Ils donnent le 28 juin 1706 pour sa mort à Ham-sous-Varsberg. Pour Ève, l’un indique ce même jour à Creutzwald et l’autre le 26 juin 1708. Il reste à chercher les deux sépultures.',['BG15','BG16','BG32','BG34']],
+ ['Deux Anne dont le nom manque','À la onzième génération en comptant Yvette, les deux arbres nomment François Bonhomme et Anne comme parents de Didier, Georges Pierre et une autre Anne comme parents d’Ève. François et Georges seraient nés vers 1590. Edel Melin donne aussi le métier de maître verrier à François. Les noms de naissance des deux femmes restent inconnus. Leurs fiches distinctes permettent de conserver chaque filiation sans confondre les deux Anne.',['BG15','BG16','BG32','BG33','BG34','BG37']],
+ ['Une auberge et la mairie à Merlebach','Dans les deux arbres, le père de Marie Delesse est Étienne, dit Steffen, aubergiste, maître échevin et maire de Merlebach, mort le 23 janvier 1690. Sa femme se prénomme Marie Anne chez Jacobs, Jeanne chez Melin. Les deux donnent Jolivaux comme nom de naissance et le 13 septembre 1694 pour son décès. Ils lui attribuent le même père, Étienne Jolivaux.',['BG14','BG17','BG18','BG21','BG36','BG38','BG39']],
+ ['Symon Delesse et Alison Babillon','Les généalogies donnent ce couple pour parents de l’aubergiste. Elles situent sa naissance entre 1600 et 1615. Chez Jacobs, le mariage de ses parents est daté du 15 décembre 1619. Le décalage appelle une vérification. La naissance de Symon placée à Merlebach dès 1580 pose une autre question car Antoine Rougé situe les débuts du village vers 1590. L’historien retrouve un Jean Babillon en 1621 lors de la vente de terrains pour financer une église. Aucun lien avec Alison n’est établi.',['BG17','BG19','BG20','BG38','BG41']],
+ ['Nicolas Muller et Anne Élisabeth Mohr','Les parents d’Anne Élisabeth Muller se seraient mariés à Béning-lès-Saint-Avold le 12 février 1737. Le père est donné comme journalier ou comme meunier, né en 1717 ou 1718. Le lieu de naissance de son épouse varie entre Betting et Béning. Dans un arbre, elle serait fille de Sébastien Mohr et de Barbara Büsser. Les dates proposées donneraient environ 55 ans à Barbara à la naissance de cette enfant. La filiation demande une vérification dans les registres.',['BG2','BG4','BG9','BG10','BG11','BG12','BG30','BG31']],
+ ['Le moulin de Ditschwiller','Dans l’arbre Schweikert, le métier de meunier réunit trois générations. Jean Pierre Muller, né vers 1647 à Hombourg-Haut, aurait épousé Anne Catherine Kloeckner, originaire de Rosbruck. Leur fils Barthélémy aurait épousé Anne Marie Hamann le 23 janvier 1702 à Seingbouse. Le relevé rattache Barthélémy et son fils Nicolas au moulin de Ditschwiller, à Cocheren. Les décès d’Anne Marie et de Barthélémy sont situés à Béning, en 1752 et 1765.',['BG11','BG24','BG25','BG26','BG27']],
+ ['Une piste commune à Willy et à Yvette','Dans la liste familiale de Willy, Pierre Hamann, laboureur et maire de Seingbouse, et Anne Catherine Becker sont les parents de Jean Pierre Hamann. Dans la piste d’Yvette, un Pierre Hammen, également laboureur et mort en 1717 à Seingbouse, et Anne Catherine Becker sont les parents d’Anne Marie. Les deux généalogies nomment Adam Becker et Marguerite Michel pour parents d’Anne Catherine. Les années de naissance divergent. Si les baptêmes confirment qu’Anne Marie et Jean Pierre sont frère et sœur, les deux branches se rejoindraient. Les fiches restent distinctes en attendant.',['E','BG25','BG28','BG29']],
+ ['Johann Mathias Wahlster et Anna Margaretha Maquiné','Pour la mère de Jean Gaspard, les relevés passent de Walster à Wahlster. L’arbre Schweikert donne comme parents Johann Mathias, né vers 1670 à Schwalbach et mort le 23 avril 1730 à Großrosseln, et Anna Margaretha, née vers 1675. Son nom apparaît sous deux formes, Maquiné et Mackiné. C’est le baptême de leur fille à Großrosseln en 1707 qui permettrait de contrôler ce couple.',['BG6','BG8','BG22','BG23']]
+ ]};
+
 dossiers.civray={
  title:'De Merlebach à Civray en 1939',subtitle:'Où chercher les familles d’Yvette et de Lucien au moment de l’évacuation de la Moselle ?',
  ids:[5,6,12,13],side:'both',letters:[16],
  sections:[
  ['Onze ans et trois ans','Joe Rohr rapporte que le 1ᵉʳ septembre 1939, les habitants de Merlebach sont évacués vers Civray, dans la Vienne. Yvette Breyer a onze ans. Lucien Leydinger vient de fêter ses trois ans, deux jours plus tôt. Le récit retrace le déplacement de la commune. Le trajet personnel des deux enfants et de leurs parents reste inconnu.',['EV1','EV4','BR2','LY3']],
  ['Les noms des habitants','Pour retrouver les foyers, on aurait envie d’ouvrir les listes du recensement. Le Cercle généalogique de la Moselle signale une lacune dans les fonds départementaux de la série M pour 1918–1940. Des exemplaires communaux ont pu subsister. À Poitiers, le guide des Archives de la Vienne signale sous la cote 4 M 1206 un tableau des communes mosellanes évacuées avec les noms des habitants.',['EV2','EV3']],
- ['Les dossiers de Civray','Le répertoire décrit 1 214 dossiers de Merlebach avant l’armistice. La base nominative décrite dans le guide porte sur les chefs de famille, les femmes sous leur nom d’épouse. À Civray, les foyers Breyer se cherchent dans les cartons 22 W 32 puis 22 W 204. Pour Leydinger, il faut consulter 22 W 33 puis 22 W 205. La cote 22 W 403 concerne la commission cantonale. Aucun dossier individuel des deux familles n’a encore été identifié.',['EV2','EV5']],
- ['Une seconde commune dans la Vienne','Le nom Leydinger apparaît aussi parmi les naissances de Montmorillon dans la période 1916–1940. Cette plage couvre bien plus que l’évacuation. Pour vérifier une éventuelle présence en 1939, le répertoire donne notamment les cotes 22 W 72 et 22 W 270.',['EV6','EV2']]
+ ['Les dossiers de Civray','Le répertoire décrit 1 214 dossiers de Merlebach avant l’armistice, toutes communes d’accueil confondues. La base nominative décrite dans le guide porte sur les chefs de famille, les femmes sous leur nom d’épouse. À Civray, les foyers Breyer se cherchent dans les cartons 22 W 32 puis 22 W 204. Pour Leydinger, il faut consulter 22 W 33 puis 22 W 205. La cote 22 W 403 concerne la commission cantonale. Aucun dossier individuel des deux familles n’a encore été identifié.',['EV2','EV5']],
+ ['Une seconde commune dans la Vienne','Le nom Leydinger apparaît aussi parmi les naissances de Montmorillon dans la période 1916–1940. Cette plage couvre bien plus que l’évacuation. Pour vérifier une éventuelle présence en 1939, le répertoire donne notamment les cotes 22 W 72 et 22 W 270.',['EV6','EV2']],
+ ['Où sont allés les habitants de Merlebach ?','Benoît Charenton relève dans les listes de la Vienne 3 138 habitants de Merlebach, dont 1 280 à Civray. Une partie des autres familles est répartie dans le sud de l’arrondissement de Montmorillon. Il faut donc étendre la recherche à toutes les communes d’accueil. Les deux index nominatifs de la série 22 W permettent de repérer les dossiers à consulter.',['EV20','EV21','EV7','EV12']],
+ ['Nicolas Kupper à deux adresses','En 1939 et 1940, le nom de Nicolas Kupper apparaît à Civray et à Saint-Romain. Dans les deux cas, le lieu d’origine est Freyming-Merlebach. Le père de Marie aurait alors 67 ou 68 ans. Les dossiers 22 W 33 et 22 W 116 permettraient de vérifier s’il s’agit de lui, d’un seul homme ayant changé de commune ou d’homonymes. À Saint-Romain, on trouve aussi Joséphine et Paul Kupper et une Anne Breyer. Une autre ligne au nom d’Anne Breyer renvoie au Vigeant.',['EV7','EV8','EV13','EV14','BR14','KP2']],
+ ['Jean à Thollet et Sophie à Pressac','Les deux index de 1939 à 1944 ne donnent pas Leydinger avec un y. Sous la graphie Leidinger, Jean et Sophie viennent de Freyming-Merlebach. Jean est à Thollet, Sophie à Pressac où figure aussi Mathilde Breyer. À Joussé, Alfred, Georges et Odile Walter viennent également de Freyming-Merlebach. L’index est établi au nom du chef de famille. L’absence de Lucien, d’Émile et de Rose ne permet pas de savoir où ils ont passé ces mois.',['EV9','EV11','EV12','EV17','EV18','EV7']],
+ ['Deux Pieper dans la Vienne','Catherine Pieper, originaire de Freyming-Merlebach, est inscrite à Payroux. Fréderic Pieper vient de Creutzwald et figure à La Trimouille. La liste ne fournit ni âge ni second prénom. On ne peut pas identifier cet homme à Willy sur ce seul indice.',['EV10','EV15','EV16']],
+ ['En juillet 1946, le voyage en sens inverse','Maurice Bailly, maire de Civray, se rend à Merlebach pour l’inauguration de la rue de Civray. Les Archives de la Vienne décrivent trois photographies conservées dans la collection Ginette Marrant. Elles gardent la trace du lien entre les deux communes. Aucune personne de la famille n’y a été identifiée.',['EV19']]
  ]};
 
 function dossierLink(key, label='', section) {
@@ -513,8 +548,8 @@ function dossierResults(terms) {
 }
 
 let familySide='all';
-const covers={yvette:'W03-01',chantal:'reumaux',atelier:'W07-01',famille:'W01-01',memoire:'W04-01',pieper:'0-1',altenstadt:'metier-14',juvelize:'metier-15'};
-const familyOrder=['yvette','chantal','atelier','originesbreyer','originesleydinger','civray','famille','liliane','breyer','walter','memoire','pieper','juvelize','altenstadt','muller','crouvoisier','hubsch'];
+const covers={bonhomme:'metier-17',yvette:'W03-01',chantal:'reumaux',atelier:'W07-01',famille:'W01-01',memoire:'W04-01',pieper:'0-1',altenstadt:'metier-14',juvelize:'metier-15'};
+const familyOrder=['yvette','chantal','atelier','originesbreyer','originesleydinger','bonhomme','civray','famille','liliane','breyer','walter','memoire','pieper','juvelize','altenstadt','muller','crouvoisier','hubsch'];
 
 function dossierGrid() {
   const keys=[...new Set([...familyOrder,...Object.keys(dossiers)])].filter(k=>dossiers[k]);
@@ -539,6 +574,8 @@ function dossierGrid() {
 
 // Raccourcis vers les images consultables chez leurs dépositaires.
 const illustrations={
+  EV19:'Les trois photographies de 1946',EV9:'Les Leidinger dans la Vienne',EV8:'Les dossiers Kupper',EV10:'Les deux Pieper',EV7:'Les foyers Breyer',
+  SIE2:'Naissance de Nicolas en 1839',SIE3:'Mariage de Georges et Catherine en 1837',
   AN5:'Décret de Guillaume et Juliette',AN6:'Décret de Marie',LY46:'Lire l’avis de 2015',JO3:'Voir Rose dans le Journal officiel',LY44:'Contrôler le décès de 1935',MH8:'Index au nom de Guillaume',MH9:'Index au nom de Marie',LY38:'Voir Irène dans la table', MH1:'Rechercher la notice d’Yvette', MH2:'Lire l’extrait du Journal officiel', CH25:'Lire l’acte d’Alphonse', CH26:'Voir la première Élisabeth', BR20:'Voir le mariage dans la marge', BR25:'Voir les signatures de 1884', KP1:'Lire l’acte du 6 août 1872',
   LY26:'Voir Leidinger en 1879', LY23:'Comparer la signature de 1904', LY32:'Voir la marque du père', LY36:'Lire le décès de 1871',
   MAG2:'Voir les deux faces de la carte', LY33:'Lire le bulletin de Hochwald',
@@ -565,6 +602,8 @@ function lineageGuide(d){
   </div>`;
 }
 const passagesDirects={
+  verrier:['bonhomme',4], seingbouse:['bonhomme',10], siewiller:['originesbreyer',21],
+  refugies:['civray',4], ruecivray:['civray',8],
   decrets:['originesbreyer',18], juliette:['originesbreyer',19], hamborn:['originesbreyer',20],
   rose:['originesleydinger',10], irene:['originesleydinger',11], sophie:['originesleydinger',12],
   hewener:['originesleydinger',14]
@@ -579,19 +618,23 @@ function dossier(key,section) {
     `<section id="passage-${i}" class="passage">
        <h3>${e(label)}</h3><p>${e(body)}</p>
        ${photos?`<div class="prints">${photos.map(j=>`<button data-photo="${j}" data-from="${key}" data-passage="${i}">${img(gallery[j][0],gallery[j][1])}<small>${e(gallery[j][1])}</small></button>`).join('')}</div>`:''}
+       ${key==='originesbreyer'&&i===12?dossierLink('bonhomme','Continuer la branche Bonhomme'):''}
+       ${key==='bonhomme'&&i===4?'<button class="sheet job mt wide" data-job="17">'+art(17,'Évocation d’une verrerie en Lorraine')+'<div><h3>Maître verrier</h3><small>Illustration créée par IA</small></div></button>':''}
        ${iconography(key,refs)}
        <details><summary>Sources · ${refs.join(' · ')}</summary>${refs.map(ref).join('')}</details>
        ${d.paths?`<div class="line"><button class="under to-lineages" data-index>↑ Revenir aux générations</button>${passageLink(key,i)}</div>`:''}
      </section>`).join('');
   const neighbours={
-    originesbreyer:['breyer','yvette','civray'],originesleydinger:['walter','chantal','civray'],
+    bonhomme:['originesbreyer','muller','atelier'],originesbreyer:['bonhomme','breyer','yvette','civray'],originesleydinger:['walter','chantal','civray'],
     breyer:['originesbreyer','yvette','atelier'],walter:['originesleydinger','chantal','civray'],
     civray:['originesbreyer','originesleydinger'],yvette:['originesbreyer','famille','atelier'],atelier:['famille','memoire','pieper'],famille:['yvette','atelier','chantal'],memoire:['atelier','pieper','yvette'],chantal:['walter','liliane','famille'],pieper:['muller','memoire','atelier']};
   const related=neighbours[key]||Object.keys(dossiers).filter(k=>k!==key&&dossiers[k].ids.some(i=>d.ids.includes(i))).slice(0,3);
   modal(e(d.title),`<p class="sm">${e(d.subtitle)}</p>
     ${d.research?`<p class="alert mt">${e(d.warning||'Parentés à vérifier. Les rapprochements proposés restent distincts des liens établis.')}</p>`:''}
     ${!d.research&&d.ids.some(id=>P[id].hyp)?'<p class="alert mt">Les actes documentent ces familles. Leur rattachement à Liliane Crouvoisier reste à confirmer.</p>':''}
-    ${key==='originesbreyer'?'<button class="btn mt" data-center="5">Voir la branche d’Yvette dans l’arbre</button>':''}
+    ${key==='originesbreyer'?'<button class="btn mt" data-branch="5">Voir les sept premières générations</button>':''}
+    ${key==='originesbreyer'?dossierLink('bonhomme','Continuer jusqu’aux verriers vers 1590'):''}
+    ${key==='bonhomme'?'<button class="btn mt" data-branch="183">Voir l’arbre des Bonhomme</button>':''}
     ${lineageGuide(d)}
     <details class="contents mt"><summary>Dans ce dossier · ${d.sections.length} passages</summary>
       ${d.sections.map(([t],i)=>`<button data-jump="${i}">${e(t)} ${ic('down')}</button>`).join('')}</details>

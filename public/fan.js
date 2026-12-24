@@ -31,6 +31,8 @@ function renderTree(){
  $('#mode0').className=mode?'':'active';$('#mode1').className=mode?'active':'';
  $('.back').disabled=!hist.length;$('#gens').innerHTML=Array.from({length:mode?17:8},(_,i)=>`<option value="${i+2}" ${(mode?spaceDepth:depth)===i+2?'selected':''}>${i+2} générations</option>`).join('');
  let bar=$('#focusbar');bar.hidden=root===1;bar.innerHTML=`<button data-home>← Nicolas</button><span>Ascendance de ${e(nameOf(P[root]))}</span>`;
+ if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="183">Suite · de Suzanne aux ancêtres de la 11ᵉ génération →</button>';
+ if(root===183)bar.innerHTML+='<button class="under" data-branch="5">← Revenir à Yvette</button><button class="under" data-dossier="bonhomme">Lire le récit des verriers</button>';
  fan.hidden=!!mode;space.hidden=!mode;tip.hidden=true;
  $('#legend').innerHTML=`${mode?'<span>Glisser pour tourner · choisir un point</span>':'<span><i class="sw"></i>À identifier</span><span><i class="sw striped"></i>Lien incertain</span>'}<label><input id="pistes" class="switch" type="checkbox" ${pistes?'checked':''}>Pistes fragiles</label><button data-act="help" aria-label="Lire la légende">${ic('help')}</button>`;
  profile();if(mode)draw3();else drawFan();move();

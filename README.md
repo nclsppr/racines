@@ -6,10 +6,12 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 Les deux raccourcis au-dessus de l’éventail ouvrent les recherches sur [Yvette Breyer](https://racines.pieper.fr/#originesbreyer) et [Lucien Leydinger](https://racines.pieper.fr/#originesleydinger). Chaque génération renvoie aux sources consultées. Les familles dont le lien reste incertain sont étudiées séparément. Voir aussi les [dossiers des évacués de Merlebach en 1939](https://racines.pieper.fr/#civray).
 
-- [L’arbre d’Yvette sur sept générations](https://racines.pieper.fr/#arbreyvette) · [Les décrets de 1927](https://racines.pieper.fr/#decrets) · [Juliette Breyer](https://racines.pieper.fr/#juliette) · [La naissance de Guillaume à Hamborn](https://racines.pieper.fr/#hamborn)
+- [L’arbre d’Yvette, générations 1 à 7](https://racines.pieper.fr/#arbreyvette) · [Générations 6 à 11](https://racines.pieper.fr/#arbrebonhomme) · [Les décrets de 1927](https://racines.pieper.fr/#decrets) · [Juliette Breyer](https://racines.pieper.fr/#juliette) · [La naissance de Guillaume à Hamborn](https://racines.pieper.fr/#hamborn)
 - [La médaille de Rose](https://racines.pieper.fr/#rose) · [Irène Walter, Leydinger et Hewener](https://racines.pieper.fr/#irene) · [Ses proches](https://racines.pieper.fr/#hewener) · [Sophie Walter](https://racines.pieper.fr/#sophie)
 
-Les [dix-sept dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
+[Le verrier de Creutzwald](https://racines.pieper.fr/#verrier) · [La piste commune à Willy et à Yvette](https://racines.pieper.fr/#seingbouse) · [Les Pfeiffer de Siewiller](https://racines.pieper.fr/#siewiller) · [Les noms des réfugiés dans la Vienne](https://racines.pieper.fr/#refugies)
+
+Les [dix-huit dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
 
 - [Yvette et Micheline](https://racines.pieper.fr/#yvette) · [Les Breyer de Merlebach](https://racines.pieper.fr/#breyer) · [La fratrie de Willy](https://racines.pieper.fr/#pieper)
 - [La fratrie de Chantal](https://racines.pieper.fr/#chantal) · [Émile Pierre et Rose](https://racines.pieper.fr/#walter) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien)
@@ -21,7 +23,7 @@ Les [dix-sept dossiers](archives/Familles.md) regroupent les photographies, les 
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 14 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 37 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -40,8 +42,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 346 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 628 personnes, dont 548 fiches dans l’ascendance et 80 proches, réparties sur 305 familles
+- [Index des 409 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 651 personnes, dont 571 fiches dans l’ascendance et 80 proches, réparties sur 317 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

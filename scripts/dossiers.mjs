@@ -20,6 +20,12 @@ assert.match(letters[19],/BB\/11\/9444.*15270 X 26/);
 for(const [route,[key,i]] of Object.entries(passagesDirects)){
   assert(!Object.hasOwn(dossiers,route) && dossiers[key]?.sections[i],route);
 }
+const covered=new Set([...dossiers.originesbreyer.ids,...dossiers.bonhomme.ids]);
+const breyer=Object.values(people).filter(p=>p.breyer);
+assert(breyer.every(p=>covered.has(p.id)));
+assert(dossiers.originesbreyer.warning.includes(breyer.length+' fiches'));
+assert.equal(Math.max(...breyer.map(p=>p.generation))-people[5].generation+1,11);
+assert.equal(jobs[17][0],'Verrerie');
 for(const [key,path] of Object.entries(images)){
   assert(path.startsWith('assets/') && !path.includes('..') && existsSync(new URL(path,base)), key);
 }

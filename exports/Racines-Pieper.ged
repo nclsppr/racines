@@ -812,7 +812,11 @@
 1 FAMC @F22@
 1 FAMS @F11@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Nikolaus Kupper, mineur, épouse Anna Katharina Pfeiffer le 12 avril 1894. Il déclare sa fille Maria le lendemain de sa naissance. La date du décès est celle du relevé Jacobs.
+1 NOTE Nikolaus Kupper, mineur, épouse Anna Katharina Pfeiffer le 12 avril 1894. Il déclare sa fille Maria le lendemain de sa naissance. La date du décès est celle du relevé Jacobs. En 1939–1940, deux dossiers de la Vienne sont indexé
+2 CONC s au nom de Nicolas Kupper, à Civray et à Saint-Romain. L’identité du père de Marie reste à vérifier dans ces dossiers.
+1 SOUR @SEV8@
+1 SOUR @SEV13@
+1 SOUR @SEV14@
 1 SOUR @SBR14@
 1 SOUR @SBR15@
 1 SOUR @SBR12@
@@ -1207,10 +1211,18 @@
 2 DATE 6 AUG 1872
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SKP1@
+1 FAMC @F46@
+2 STAT challenged
 1 FAMS @F23@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Dans la naissance d’Anne Catherine, il se déclare tailleur de pierre, né à Siewiller, âgé de 33 ans.
+1 NOTE Tailleur de pierre, né à Siewiller et âgé de 33 ans d’après la naissance de sa fille en 1872. La table de 1833 à 1842 donne un seul candidat, né le 26 octobre 1839. Il aurait eu 32 ans et neuf mois. Vérifier le mariage avec Mar
+2 CONC guerite Reeb avant de retenir cette date et les parents proposés.
+1 SOUR @SSIE1@
+1 SOUR @SSIE2@
+1 SOUR @SSIE3@
 1 SOUR @SKP1@
+1 SOUR @SSIE5@
+1 SOUR @SSIE6@
 1 SOUR @SBR14@
 0 @I47@ INDI
 1 NAME Marguerite /REEB/
@@ -1686,6 +1698,43 @@
 1 SOUR @SKP5@
 1 SOUR @SKP8@
 1 SOUR @SKP9@
+0 @I92@ INDI
+1 NAME Georges /PFEIFFER/
+2 GIVN Georges
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 21 DEC 1809
+2 PLAC Weckerswiller
+2 SOUR @SSIE3@
+1 OCCU Maçon
+2 SOUR @SSIE2@
+2 SOUR @SSIE3@
+1 FAMS @F46@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Le mariage le donne natif de Weckerswiller. Il est maçon lorsque naît son fils Nicolas. Il reste à établir que celui-ci est bien le mari de Marguerite Reeb. La carte utilise le centre de Veckersviller, en Moselle, comme repère proba
+2 CONC ble.
+1 SOUR @SSIE7@
+1 SOUR @SSIE3@
+1 SOUR @SSIE2@
+1 SOUR @SSIE1@
+1 SOUR @SKP1@
+0 @I93@ INDI
+1 NAME Catherine /KLING/
+2 GIVN Catherine
+2 SURN KLING
+1 SEX F
+1 BIRT
+2 DATE 8 NOV 1817
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE3@
+1 FAMS @F46@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Née à Siewiller d’après son mariage. La filiation dépend de l’identification de son fils Nicolas avec le tailleur de pierre de 1872.
+1 SOUR @SSIE3@
+1 SOUR @SSIE2@
+1 SOUR @SSIE1@
+1 SOUR @SKP1@
 0 @I112@ INDI
 1 NAME Germain /CROUVOISIER/
 2 GIVN Germain
@@ -2269,6 +2318,9 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Les dates et la filiation sont proposées par Édouard Jacobs. À contrôler dans les registres de Merlebach.
+1 SOUR @SBG1@
+1 SOUR @SBG2@
+1 SOUR @SBG40@
 1 SOUR @SKP9@
 1 SOUR @SKP7@
 1 SOUR @SKP8@
@@ -3035,30 +3087,49 @@
 1 SEX M
 1 BIRT
 2 DATE 1743
-2 SOUR @SKP9@
+2 PLAC Merlebach
+2 SOUR @SBG1@
+2 SOUR @SBG3@
 1 DEAT
-2 DATE 1803
-2 SOUR @SKP9@
+2 DATE 3 NOV 1803
+2 PLAC Merlebach
+2 SOUR @SBG1@
+2 SOUR @SBG3@
+1 OCCU Laboureur et manœuvre
+2 SOUR @SBG1@
+2 SOUR @SBG3@
+1 FAMC @F366@
 1 FAMS @F183@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Donné comme père de Suzanne dans l’arbre d’Édouard Jacobs.
+1 NOTE Gaspard Guthmann chez Schweikert. Les arbres donnent le 20 ou le 26 juillet 1743. La date de son mariage avec Anne Élisabeth et celle de son décès concordent. Les dates de mariage de ses parents divergent.
+1 SOUR @SBG1@
+1 SOUR @SBG3@
 1 SOUR @SKP9@
+1 SOUR @SBG40@
 0 @I367@ INDI
 1 NAME Anne Élisabeth /MULLER/
 2 GIVN Anne Élisabeth
 2 SURN MULLER
 1 SEX F
 1 BIRT
-2 DATE 1746
-2 SOUR @SKP9@
+2 DATE 14 JUN 1746
+2 PLAC Merlebach
+2 SOUR @SBG2@
+2 SOUR @SBG4@
 1 DEAT
-2 DATE 1787
-2 SOUR @SKP9@
+2 DATE 6 JAN 1787
+2 PLAC Merlebach
+2 SOUR @SBG2@
+2 SOUR @SBG4@
+1 FAMC @F367@
 1 FAMS @F183@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Donnée comme mère de Suzanne dans l’arbre d’Édouard Jacobs. Le patronyme seul ne la relie pas aux Muller de Willy.
+1 NOTE Douze enfants sont recensés dans le premier foyer de Jean Gaspard par Édouard Jacobs. La dernière est Suzanne, née en 1783.
+1 SOUR @SBG2@
+1 SOUR @SBG4@
+1 SOUR @SBG1@
 1 SOUR @SKP9@
 0 @I448@ INDI
 1 NAME Joseph /CROISIER/
@@ -4003,6 +4074,101 @@
 1 FAMS @F319@
 1 NOTE Liste Muller, numéro d’origine 895. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I732@ INDI
+1 NAME Jean Étienne /BONHOMME/
+2 GIVN Jean Étienne
+2 SURN BONHOMME
+1 SEX M
+1 BIRT
+2 DATE 24 SEP 1699
+2 PLAC Merlebach
+2 SOUR @SBG5@
+2 SOUR @SBG7@
+1 DEAT
+2 DATE 17 JUN 1776
+2 PLAC Merlebach
+2 SOUR @SBG5@
+2 SOUR @SBG7@
+1 OCCU Laboureur
+2 SOUR @SBG5@
+2 SOUR @SBG7@
+1 FAMC @F732@
+1 FAMS @F366@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Également Guthmann. Union avec Anne Élisabeth placée vers 1728 par Jacobs et le 25 septembre 1725 à Forbach par Schweikert. Jacobs mentionne une autre union en 1747.
+1 SOUR @SBG5@
+1 SOUR @SBG7@
+1 SOUR @SBG1@
+1 SOUR @SBG36@
+0 @I733@ INDI
+1 NAME Anne Élisabeth /WALSTER/
+2 GIVN Anne Élisabeth
+2 SURN WALSTER
+1 SEX F
+1 BIRT
+2 DATE 2 JAN 1707
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SBG6@
+2 SOUR @SBG8@
+1 FAMC @F733@
+1 FAMS @F366@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Anna Elisabetha Wahlster. Le décès de 1758 proposé dans une généalogie s’accorde mal avec le remariage de son époux en 1747 dans une autre. Le décès reste ouvert.
+1 SOUR @SBG6@
+1 SOUR @SBG8@
+1 SOUR @SBG5@
+0 @I734@ INDI
+1 NAME Nicolas /MULLER/
+2 GIVN Nicolas
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 PLAC Cocheren
+2 SOUR @SBG9@
+2 SOUR @SBG11@
+1 DEAT
+2 DATE 18 APR 1775
+2 PLAC Merlebach
+2 SOUR @SBG9@
+2 SOUR @SBG11@
+1 OCCU Journalier ou meunier selon les arbres
+2 SOUR @SBG9@
+2 SOUR @SBG11@
+1 FAMC @F734@
+1 FAMS @F367@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Naissance à Ditschviller, aujourd’hui à Cocheren, le 18 février 1717 ou en 1718 selon l’arbre. Jacobs le dit journalier et Schweikert meunier. Seconde union avec Suzanne Haag le 5 juillet 1757 selon Jacobs.
+1 SOUR @SBG9@
+1 SOUR @SBG11@
+1 SOUR @SBG2@
+1 SOUR @SBG4@
+0 @I735@ INDI
+1 NAME Anne Élisabeth /MOHR/
+2 GIVN Anne Élisabeth
+2 SURN MOHR
+1 SEX F
+1 BIRT
+2 DATE 15 SEP 1717
+2 SOUR @SBG10@
+2 SOUR @SBG12@
+1 DEAT
+2 DATE 29 APR 1757
+2 PLAC Merlebach
+2 SOUR @SBG10@
+2 SOUR @SBG12@
+1 FAMS @F367@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le lieu de naissance varie entre Betting et Béning. La maternité attribuée à Barbara Büsser demanderait une naissance à environ 55 ans. Ce lien est laissé en dehors de l’arbre.
+1 SOUR @SBG10@
+1 SOUR @SBG12@
+1 SOUR @SBG2@
+1 SOUR @SBG4@
+1 SOUR @SBG30@
+1 SOUR @SBG31@
 0 @I900@ INDI
 1 NAME André /FRICHE/
 2 GIVN André
@@ -5070,6 +5236,132 @@
 1 FAMS @F639@
 1 NOTE Liste Muller, numéro d’origine 1791. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I1464@ INDI
+1 NAME François /BONHOMME/
+2 GIVN François
+2 SURN BONHOMME
+1 SEX M
+1 BIRT
+2 DATE ABT 1650
+2 PLAC Merlebach
+2 SOUR @SBG13@
+2 SOUR @SBG35@
+1 DEAT
+2 DATE 19 FEB 1724
+2 PLAC Merlebach
+2 SOUR @SBG13@
+2 SOUR @SBG35@
+1 OCCU Cultivateur et échevin paroissial
+2 SOUR @SBG13@
+2 SOUR @SBG35@
+1 FAMC @F1464@
+1 FAMS @F732@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Frantz chez Jacobs, Bonnum chez Melin, qui propose aussi 1653. Marie Noël aurait précédé Marie Delesse dans la vie de François. Les deux arbres citent son rôle à la paroisse.
+1 SOUR @SBG13@
+1 SOUR @SBG35@
+1 SOUR @SBG5@
+1 SOUR @SBG15@
+1 SOUR @SBG32@
+0 @I1465@ INDI
+1 NAME Marie /DELESSE/
+2 GIVN Marie
+2 SURN DELESSE
+1 SEX F
+1 BIRT
+2 PLAC Merlebach
+2 SOUR @SBG14@
+2 SOUR @SBG36@
+1 DEAT
+2 DATE 12 MAY 1723
+2 PLAC Merlebach
+2 SOUR @SBG14@
+2 SOUR @SBG36@
+1 FAMC @F1465@
+1 FAMS @F732@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Deles est une autre graphie. Les années proposées pour sa naissance vont de 1656 à 1662. Les fiches de Jacobs et Melin concordent sur le mariage et le décès.
+1 SOUR @SBG14@
+1 SOUR @SBG36@
+1 SOUR @SBG13@
+0 @I1466@ INDI
+1 NAME Johann Mathias /WAHLSTER/
+2 GIVN Johann Mathias
+2 SURN WAHLSTER
+1 SEX M
+1 BIRT
+2 DATE ABT 1670
+2 PLAC Schwalbach, Sarre, Allemagne
+2 SOUR @SBG22@
+1 DEAT
+2 DATE 23 APR 1730
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SBG22@
+1 FAMS @F733@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Donné comme père d’Anna Elisabetha par Schweikert. Le mariage est situé vers 1695.
+1 SOUR @SBG22@
+1 SOUR @SBG8@
+0 @I1467@ INDI
+1 NAME Anna Margaretha /MAQUINÉ/
+2 GIVN Anna Margaretha
+2 SURN MAQUINÉ
+1 SEX F
+1 BIRT
+2 DATE ABT 1675
+2 SOUR @SBG23@
+1 FAMS @F733@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le nom est aussi relevé sous la forme Mackiné. La filiation vient de l’arbre Schweikert.
+1 SOUR @SBG23@
+1 SOUR @SBG8@
+0 @I1468@ INDI
+1 NAME Barthélémy /MULLER/
+2 GIVN Barthélémy
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE ABT 1675
+2 SOUR @SBG24@
+1 DEAT
+2 DATE 3 MAY 1765
+2 PLAC Béning-lès-Saint-Avold
+2 SOUR @SBG24@
+1 OCCU Meunier au moulin de Ditschwiller
+2 SOUR @SBG24@
+1 FAMC @F1468@
+1 FAMS @F734@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Schweikert le rattache au moulin de Ditschwiller, où l’on retrouve également son fils Nicolas.
+1 SOUR @SBG24@
+1 SOUR @SBG4@
+1 SOUR @SBG11@
+0 @I1469@ INDI
+1 NAME Anne Marie /HAMANN/
+2 GIVN Anne Marie
+2 SURN HAMANN
+1 SEX F
+1 BIRT
+2 DATE ABT 1683
+2 SOUR @SBG25@
+1 DEAT
+2 DATE 9 DEC 1752
+2 PLAC Béning-lès-Saint-Avold
+2 SOUR @SBG25@
+1 FAMS @F734@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Fille de Pierre Hammen et d’Anne Catherine Becker dans l’arbre Schweikert. Un couple très semblable figure déjà parmi les ancêtres de Willy aux numéros 1276 et 1277. La correspondance reste à vérifier.
+1 SOUR @SBG25@
+1 SOUR @SBG24@
+1 SOUR @SBG28@
+1 SOUR @SBG29@
+1 SOUR @SE@
 0 @I1800@ INDI
 1 NAME Nicolas /FRICHE/
 2 GIVN Nicolas
@@ -5981,6 +6273,135 @@
 1 FAMS @F1277@
 1 NOTE Liste Muller, numéro d’origine 3579. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I2928@ INDI
+1 NAME Didier /BONHOMME/
+2 GIVN Didier
+2 SURN BONHOMME
+1 SEX M
+1 BIRT
+2 DATE 3 FEB 1620
+2 PLAC Creutzwald
+2 SOUR @SBG15@
+2 SOUR @SBG32@
+1 DEAT
+2 DATE 28 JUN 1706
+2 PLAC Ham-sous-Varsberg
+2 SOUR @SBG15@
+2 SOUR @SBG32@
+1 OCCU Maître verrier
+2 SOUR @SBG15@
+2 SOUR @SBG32@
+1 FAMC @F2928@
+1 FAMS @F1464@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Dietrich, également Gutmann ou Bonnum. Les deux arbres lui attribuent les fonctions de sergent, d’échevin de justice et de maire de Creutzwald. Les dates et fonctions restent à contrôler.
+1 SOUR @SBG15@
+1 SOUR @SBG32@
+1 SOUR @SBG13@
+1 SOUR @SBG35@
+0 @I2929@ INDI
+1 NAME Ève /PIERRE/
+2 GIVN Ève
+2 SURN PIERRE
+1 SEX F
+1 BIRT
+2 DATE ABT 1620
+2 PLAC Ham-sous-Varsberg
+2 SOUR @SBG16@
+2 SOUR @SBG34@
+1 FAMC @F2929@
+1 FAMS @F1464@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Aussi appelée Stein. Le décès est placé au 28 juin 1706, le même jour que Didier, par Jacobs et au 26 juin 1708 par Melin. Les deux relevés le situent à Creutzwald.
+1 SOUR @SBG16@
+1 SOUR @SBG34@
+1 SOUR @SBG13@
+0 @I2930@ INDI
+1 NAME Étienne /DELESSE/
+2 GIVN Étienne
+2 SURN DELESSE
+1 SEX M
+1 DEAT
+2 DATE 23 JAN 1690
+2 PLAC Merlebach
+2 SOUR @SBG17@
+2 SOUR @SBG38@
+1 OCCU Aubergiste, maître échevin et maire de Merlebach
+2 SOUR @SBG17@
+2 SOUR @SBG38@
+1 FAMS @F1465@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Aussi appelé Steffen. Les dates de naissance proposées, entre 1600 et 1615, précèdent le mariage attribué à ses parents en 1619. Symon Delesse et Alison Babillon restent dans le dossier.
+1 SOUR @SBG17@
+1 SOUR @SBG38@
+1 SOUR @SBG14@
+1 SOUR @SBG36@
+1 SOUR @SBG19@
+1 SOUR @SBG20@
+0 @I2931@ INDI
+1 NAME Marie Anne /JOLIVAUX/
+2 GIVN Marie Anne
+2 SURN JOLIVAUX
+1 SEX F
+1 BIRT
+2 DATE ABT 1626
+2 SOUR @SBG18@
+2 SOUR @SBG39@
+1 DEAT
+2 DATE 13 SEP 1694
+2 PLAC Merlebach
+2 SOUR @SBG18@
+2 SOUR @SBG39@
+1 FAMC @F2931@
+1 FAMS @F1465@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Jeanne chez Edel Melin et Marie Anne chez Édouard Jacobs. Même époux, même fille et même date de décès. Les deux arbres donnent Étienne pour père.
+1 SOUR @SBG18@
+1 SOUR @SBG39@
+1 SOUR @SBG14@
+1 SOUR @SBG36@
+0 @I2936@ INDI
+1 NAME Jean Pierre /MULLER/
+2 GIVN Jean Pierre
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE ABT 1647
+2 PLAC Hombourg-Haut
+2 SOUR @SBG26@
+1 DEAT
+2 DATE 17 SEP 1692
+2 SOUR @SBG26@
+1 OCCU Censier, meunier et échevin
+2 SOUR @SBG26@
+1 FAMS @F1468@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les dates et les fonctions suivent l’arbre Schweikert. Le relevé du décès est rattaché à la commune actuelle de Freyming-Merlebach.
+1 SOUR @SBG26@
+1 SOUR @SBG24@
+0 @I2937@ INDI
+1 NAME Anne Catherine /KLOECKNER/
+2 GIVN Anne Catherine
+2 SURN KLOECKNER
+1 SEX F
+1 BIRT
+2 DATE ABT 1657
+2 PLAC Rosbruck
+2 SOUR @SBG27@
+1 DEAT
+2 DATE 15 APR 1722
+2 SOUR @SBG27@
+1 FAMS @F1468@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé situe son union avec Jean Pierre Muller vers 1675 et son décès dans l’actuelle commune de Freyming-Merlebach.
+1 SOUR @SBG27@
+1 SOUR @SBG24@
 0 @I3600@ INDI
 1 NAME François /FRICHE/
 2 GIVN François
@@ -6558,6 +6979,80 @@
 1 NOTE Nom de famille inconnu.
 1 NOTE Liste Muller, numéro d’origine 7157. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I5856@ INDI
+1 NAME François /BONHOMME/
+2 GIVN François
+2 SURN BONHOMME
+1 SEX M
+1 BIRT
+2 DATE ABT 1590
+2 SOUR @SBG15@
+2 SOUR @SBG33@
+1 OCCU Maître verrier selon Edel Melin
+2 SOUR @SBG15@
+2 SOUR @SBG33@
+1 FAMS @F2928@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les deux généalogies le donnent pour père de Didier. Edel Melin donne aussi la variante Bonnum. L’année de décès proposée est incertaine.
+1 SOUR @SBG15@
+1 SOUR @SBG32@
+1 SOUR @SBG33@
+0 @I5857@ INDI
+1 NAME Anne
+2 GIVN Anne
+1 SEX F
+1 FAMS @F2928@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Didier dans les deux arbres. Son nom de naissance n’est pas précisé.
+1 SOUR @SBG15@
+1 SOUR @SBG32@
+1 SOUR @SBG33@
+0 @I5858@ INDI
+1 NAME Georges /PIERRE/
+2 GIVN Georges
+2 SURN PIERRE
+1 SEX M
+1 BIRT
+2 DATE ABT 1590
+2 SOUR @SBG16@
+2 SOUR @SBG37@
+1 DEAT
+2 DATE ABT 1681
+2 PLAC Creutzwald
+2 SOUR @SBG16@
+2 SOUR @SBG37@
+1 FAMS @F2929@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé d’Edel Melin donne 1590 et 1681. Le second arbre situe le décès vers 1681. Les dates restent approximatives.
+1 SOUR @SBG16@
+1 SOUR @SBG34@
+1 SOUR @SBG37@
+0 @I5859@ INDI
+1 NAME Anne
+2 GIVN Anne
+1 SEX F
+1 FAMS @F2929@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère d’Ève Pierre. Seul le prénom figure dans les relevés. À distinguer d’Anne, mère de Didier.
+1 SOUR @SBG16@
+1 SOUR @SBG34@
+1 SOUR @SBG37@
+0 @I5862@ INDI
+1 NAME Étienne /JOLIVAUX/
+2 GIVN Étienne
+2 SURN JOLIVAUX
+1 SEX M
+1 FAMS @F2931@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de la femme d’Étienne Delesse dans deux arbres. Le prénom de sa fille varie selon le relevé.
+1 SOUR @SBG18@
+1 SOUR @SBG21@
+1 SOUR @SBG39@
 0 @I7200@ INDI
 1 NAME Thibault /FRICHE/
 2 GIVN Thibault
@@ -8847,6 +9342,9 @@
 2 PLAC Merlebach
 2 SOUR @SBR14@
 2 SOUR @SBR15@
+1 SOUR @SEV8@
+1 SOUR @SEV13@
+1 SOUR @SEV14@
 1 SOUR @SBR14@
 1 SOUR @SBR15@
 1 SOUR @SBR12@
@@ -8979,7 +9477,12 @@
 1 HUSB @I46@
 1 WIFE @I47@
 1 CHIL @I23@
+1 SOUR @SSIE1@
+1 SOUR @SSIE2@
+1 SOUR @SSIE3@
 1 SOUR @SKP1@
+1 SOUR @SSIE5@
+1 SOUR @SSIE6@
 1 SOUR @SBR14@
 0 @F28@ FAM
 1 HUSB @I56@
@@ -9139,6 +9642,21 @@
 1 SOUR @SGEO2@
 1 SOUR @SKP8@
 1 SOUR @SKP9@
+0 @F46@ FAM
+1 HUSB @I92@
+1 WIFE @I93@
+1 CHIL @I46@
+1 MARR
+2 DATE 1 FEB 1837
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE3@
+2 NOTE Le mariage est établi. Le fils de ces époux reste à identifier avec le tailleur de pierre de 1872.
+1 NOTE Le fils Nicolas né en 1839 reste à identifier avec le père d’Anne Catherine en 1872.
+1 SOUR @SSIE7@
+1 SOUR @SSIE3@
+1 SOUR @SSIE2@
+1 SOUR @SSIE1@
+1 SOUR @SKP1@
 0 @F56@ FAM
 1 HUSB @I112@
 1 WIFE @I113@
@@ -9291,6 +9809,9 @@
 1 SOUR @SKP8@
 1 SOUR @SKP7@
 1 SOUR @SKP9@
+1 SOUR @SBG1@
+1 SOUR @SBG2@
+1 SOUR @SBG40@
 0 @F112@ FAM
 1 HUSB @I224@
 1 WIFE @I225@
@@ -9480,7 +10001,20 @@
 1 HUSB @I366@
 1 WIFE @I367@
 1 CHIL @I183@
+1 MARR
+2 DATE 5 FEB 1765
+2 PLAC Merlebach
+2 SOUR @SBG1@
+2 SOUR @SBG2@
+2 SOUR @SBG3@
+2 SOUR @SBG4@
+2 NOTE Les arbres emploient Bonhomme ou Guthmann pour le marié. Registre à rechercher aussi à Freyming.
+1 SOUR @SBG1@
+1 SOUR @SBG3@
 1 SOUR @SKP9@
+1 SOUR @SBG40@
+1 SOUR @SBG2@
+1 SOUR @SBG4@
 0 @F224@ FAM
 1 HUSB @I448@
 1 WIFE @I449@
@@ -9695,6 +10229,35 @@
 1 WIFE @I639@
 1 CHIL @I319@
 1 SOUR @SE@
+0 @F366@ FAM
+1 HUSB @I732@
+1 WIFE @I733@
+1 CHIL @I366@
+1 SOUR @SBG5@
+1 SOUR @SBG7@
+1 SOUR @SBG1@
+1 SOUR @SBG36@
+1 SOUR @SBG6@
+1 SOUR @SBG8@
+0 @F367@ FAM
+1 HUSB @I734@
+1 WIFE @I735@
+1 CHIL @I367@
+1 MARR
+2 DATE 12 FEB 1737
+2 PLAC Béning-lès-Saint-Avold
+2 SOUR @SBG9@
+2 SOUR @SBG10@
+2 SOUR @SBG11@
+2 SOUR @SBG12@
+1 SOUR @SBG9@
+1 SOUR @SBG11@
+1 SOUR @SBG2@
+1 SOUR @SBG4@
+1 SOUR @SBG10@
+1 SOUR @SBG12@
+1 SOUR @SBG30@
+1 SOUR @SBG31@
 0 @F450@ FAM
 1 HUSB @I900@
 1 WIFE @I901@
@@ -9940,6 +10503,47 @@
 1 WIFE @I1279@
 1 CHIL @I639@
 1 SOUR @SE@
+0 @F732@ FAM
+1 HUSB @I1464@
+1 WIFE @I1465@
+1 CHIL @I732@
+1 MARR
+2 DATE 13 NOV 1682
+2 PLAC Merlebach
+2 SOUR @SBG13@
+2 SOUR @SBG14@
+2 SOUR @SBG35@
+2 SOUR @SBG36@
+1 SOUR @SBG13@
+1 SOUR @SBG35@
+1 SOUR @SBG5@
+1 SOUR @SBG15@
+1 SOUR @SBG32@
+1 SOUR @SBG14@
+1 SOUR @SBG36@
+0 @F733@ FAM
+1 HUSB @I1466@
+1 WIFE @I1467@
+1 CHIL @I733@
+1 SOUR @SBG22@
+1 SOUR @SBG8@
+1 SOUR @SBG23@
+0 @F734@ FAM
+1 HUSB @I1468@
+1 WIFE @I1469@
+1 CHIL @I734@
+1 MARR
+2 DATE 23 JAN 1702
+2 PLAC Seingbouse
+2 SOUR @SBG24@
+2 SOUR @SBG25@
+1 SOUR @SBG24@
+1 SOUR @SBG4@
+1 SOUR @SBG11@
+1 SOUR @SBG25@
+1 SOUR @SBG28@
+1 SOUR @SBG29@
+1 SOUR @SE@
 0 @F900@ FAM
 1 HUSB @I1800@
 1 WIFE @I1801@
@@ -10169,6 +10773,41 @@
 1 WIFE @I2555@
 1 CHIL @I1277@
 1 SOUR @SE@
+0 @F1464@ FAM
+1 HUSB @I2928@
+1 WIFE @I2929@
+1 CHIL @I1464@
+1 MARR
+2 DATE ABT 1644
+2 PLAC Creutzwald
+2 SOUR @SBG15@
+2 SOUR @SBG16@
+2 SOUR @SBG32@
+1 SOUR @SBG15@
+1 SOUR @SBG32@
+1 SOUR @SBG13@
+1 SOUR @SBG35@
+1 SOUR @SBG16@
+1 SOUR @SBG34@
+0 @F1465@ FAM
+1 HUSB @I2930@
+1 WIFE @I2931@
+1 CHIL @I1465@
+1 SOUR @SBG17@
+1 SOUR @SBG38@
+1 SOUR @SBG14@
+1 SOUR @SBG36@
+1 SOUR @SBG19@
+1 SOUR @SBG20@
+1 SOUR @SBG18@
+1 SOUR @SBG39@
+0 @F1468@ FAM
+1 HUSB @I2936@
+1 WIFE @I2937@
+1 CHIL @I1468@
+1 SOUR @SBG26@
+1 SOUR @SBG24@
+1 SOUR @SBG27@
 0 @F1800@ FAM
 1 HUSB @I3600@
 1 WIFE @I3601@
@@ -10319,6 +10958,26 @@
 1 WIFE @I5109@
 1 CHIL @I2554@
 1 SOUR @SE@
+0 @F2928@ FAM
+1 HUSB @I5856@
+1 WIFE @I5857@
+1 CHIL @I2928@
+1 SOUR @SBG15@
+1 SOUR @SBG32@
+1 SOUR @SBG33@
+0 @F2929@ FAM
+1 HUSB @I5858@
+1 WIFE @I5859@
+1 CHIL @I2929@
+1 SOUR @SBG16@
+1 SOUR @SBG34@
+1 SOUR @SBG37@
+0 @F2931@ FAM
+1 HUSB @I5862@
+1 CHIL @I2931@
+1 SOUR @SBG18@
+1 SOUR @SBG21@
+1 SOUR @SBG39@
 0 @F3600@ FAM
 1 HUSB @I7200@
 1 WIFE @I7201@
@@ -11814,4 +12473,193 @@
 0 @SFI5@ SOUR
 1 TITL MyHeritage • Origine de la collection « France, Index de l’état civil », décembre 2021
 1 NOTE https://blog.myheritage.fr/2021/12/myheritage-publie-359-millions-de-donnees-historiques-francaises-supplementaires/
+0 @SBG1@ SOUR
+1 TITL Geneanet • Jean Gaspard Bonhomme, laboureur, deux unions, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=jean+gaspard
+0 @SBG2@ SOUR
+1 TITL Geneanet • Anne Élisabeth Muller, épouse Bonhomme, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&p=anne+elisabeth
+0 @SBG3@ SOUR
+1 TITL Geneanet • Gaspard Guthmann et Anne Élisabeth Muller, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=guthmann&p=gaspard
+0 @SBG4@ SOUR
+1 TITL Geneanet • Anne Élisabeth Muller et ses grands-parents, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=muller&p=anne+elisabeth
+0 @SBG5@ SOUR
+1 TITL Geneanet • Jean Étienne Bonhomme (1699–1776), arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=jean+etienne
+0 @SBG6@ SOUR
+1 TITL Geneanet • Anne Élisabeth Walster, née en 1707, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=walster&p=anne+elisabeth
+0 @SBG7@ SOUR
+1 TITL Geneanet • Jean Étienne Guthmann, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=guthmann&p=jean+etienne
+0 @SBG8@ SOUR
+1 TITL Geneanet • Anna Elisabetha Wahlster, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=anna+elisabetha
+0 @SBG9@ SOUR
+1 TITL Geneanet • Nicolas Muller, père d’Anne Élisabeth, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=40&p=nicolas
+0 @SBG10@ SOUR
+1 TITL Geneanet • Anne Élisabeth Mohr (1717–1757), arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mohr&p=anne+elisabeth
+0 @SBG11@ SOUR
+1 TITL Geneanet • Nicolas Muller, moulin de Ditschwiller, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=muller&oc=37&p=nicolas
+0 @SBG12@ SOUR
+1 TITL Geneanet • Anne Élisabeth Mohr, épouse Muller, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=mohr&p=anne+elisabeth
+0 @SBG13@ SOUR
+1 TITL Geneanet • François Bonhomme dit Frantz, cultivateur, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=francois
+0 @SBG14@ SOUR
+1 TITL Geneanet • Marie Delesse ou Deles, épouse Bonhomme, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=delesse&p=marie
+0 @SBG15@ SOUR
+1 TITL Geneanet • Didier Bonhomme ou Gutmann, maître verrier, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=didier
+0 @SBG16@ SOUR
+1 TITL Geneanet • Ève Pierre ou Stein, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=pierre&p=eve
+0 @SBG17@ SOUR
+1 TITL Geneanet • Étienne Delesse, aubergiste à Merlebach, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=delesse&p=etienne
+0 @SBG18@ SOUR
+1 TITL Geneanet • Marie Anne Jolivaux (vers 1626–1694), arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=jolivaux&p=marie+anne
+0 @SBG19@ SOUR
+1 TITL Geneanet • Symon Delesse, mariage attribué à 1619, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=delesse&p=symon
+0 @SBG20@ SOUR
+1 TITL Geneanet • Alison Babillon, fille d’Ambroise, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=babillon&p=alison
+0 @SBG21@ SOUR
+1 TITL Geneanet • Étienne Jolivaux, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=jolivaux&p=etienne
+0 @SBG22@ SOUR
+1 TITL Geneanet • Johann Mathias Wahlster, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=johann+mathias
+0 @SBG23@ SOUR
+1 TITL Geneanet • Anna Margaretha Maquiné ou Mackiné, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=maquine+mackine&p=anna+margaretha
+0 @SBG24@ SOUR
+1 TITL Geneanet • Barthélémy Muller, meunier, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=muller&p=barthelemy
+0 @SBG25@ SOUR
+1 TITL Geneanet • Anne Marie Hamann, mariée en 1702, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=hamann&p=anne+marie
+0 @SBG26@ SOUR
+1 TITL Geneanet • Jean Pierre Muller, censier et meunier, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=muller&oc=2&p=jean+pierre
+0 @SBG27@ SOUR
+1 TITL Geneanet • Anne Catherine Kloeckner, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=kloeckner&p=anne+catherine
+0 @SBG28@ SOUR
+1 TITL Geneanet • Pierre Hammen, laboureur à Seingbouse, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=hammen&p=pierre
+0 @SBG29@ SOUR
+1 TITL Geneanet • Anne Catherine Becker de Seingbouse, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=becker&oc=1&p=anne+catherine
+0 @SBG30@ SOUR
+1 TITL Geneanet • Sébastien Mohr, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=mohr&p=sebastien
+0 @SBG31@ SOUR
+1 TITL Geneanet • Barbara Büsser, chronologie à vérifier, arbre de schweikert
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=busser&p=barbara
+0 @SBG32@ SOUR
+1 TITL Geneanet • Didier Bonhomme ou Bonnum, verrier, arbre d’Edel Melin
+1 NOTE https://gw.geneanet.org/edelmelin?lang=en&n=bonhomme+ou+bonnum&p=didier
+0 @SBG33@ SOUR
+1 TITL Geneanet • François Bonhomme ou Bonnum, père de Didier, arbre d’Edel Melin
+1 NOTE https://gw.geneanet.org/edelmelin?lang=en&n=bonhomme+ou+bonnum&oc=2&p=francois
+0 @SBG34@ SOUR
+1 TITL Geneanet • Ève Pierre, décès daté de 1708, arbre d’Edel Melin
+1 NOTE https://gw.geneanet.org/edelmelin?lang=en&n=pierre&p=eve
+0 @SBG35@ SOUR
+1 TITL Geneanet • François Bonhomme ou Bonnum, époux de Marie Delesse, arbre d’Edel Melin
+1 NOTE https://gw.geneanet.org/edelmelin?lang=en&n=bonhomme+ou+bonnum&p=francois
+0 @SBG36@ SOUR
+1 TITL Geneanet • Marie Delesse, mère de Jean Étienne, arbre d’Edel Melin
+1 NOTE https://gw.geneanet.org/edelmelin?lang=en&n=delesse&p=marie
+0 @SBG37@ SOUR
+1 TITL Geneanet • Georges Pierre (1590–1681), arbre d’Edel Melin
+1 NOTE https://gw.geneanet.org/edelmelin?lang=en&n=pierre&p=georges
+0 @SBG38@ SOUR
+1 TITL Geneanet • Étienne Delesse, maire de Merlebach, arbre d’Edel Melin
+1 NOTE https://gw.geneanet.org/edelmelin?lang=en&n=delesse&p=etienne
+0 @SBG39@ SOUR
+1 TITL Geneanet • Jeanne Jolivaux, épouse Delesse, arbre d’Edel Melin
+1 NOTE https://gw.geneanet.org/edelmelin?lang=en&n=jolivaux&p=jeanne
+0 @SBG40@ SOUR
+1 TITL Geneanet • Barbe Bonhomme, demi-sœur de Suzanne, arbre d’Édouard Jacobs
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=barbe
+0 @SBG41@ SOUR
+1 TITL Antoine Rougé • Les églises de Merlebach, Cahier naborien n° 15, Société d’histoire du Pays naborien
+1 NOTE https://www.shpn.fr/histoire_pays_naborien/eglises_merlebach.html
+0 @SSIE1@ SOUR
+1 TITL Archives d’Alsace • Siewiller, table des naissances de 1833 à 1842, Nicolas Pfeiffer, ligne 97
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091283/dao/0/3
+0 @SSIE2@ SOUR
+1 TITL Archives d’Alsace • Siewiller, naissance de Nicolas Pfeiffer, 26 octobre 1839, acte n° 22 en haut à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8
+0 @SSIE3@ SOUR
+1 TITL Archives d’Alsace • Siewiller, mariage de Georges Pfeiffer et Catherine Kling, 1er février 1837, n° 1 à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3
+0 @SSIE4@ SOUR
+1 TITL Archives d’Alsace • Siewiller, table des naissances de 1843 à 1852
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091284/dao/0/3
+0 @SSIE5@ SOUR
+1 TITL Archives d’Alsace • Siewiller, table des mariages de 1863 à 1872
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091286/dao/0/5
+0 @SSIE6@ SOUR
+1 TITL Archives d’Alsace • Siewiller, suite de la table des mariages de 1863 à 1872
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091286/dao/0/6
+0 @SEV7@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 63, Anne et Mathilde Breyer
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=63
+0 @SEV8@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 255, Nicolas Kupper à Civray et Saint-Romain
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255
+0 @SEV9@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 270, Jean et Sophie Leidinger
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=270
+0 @SEV10@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 360, Catherine Pieper et Fréderic Pieper
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=360
+0 @SEV11@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 483, Walter, voir aussi p. 484
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=483
+0 @SEV12@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1940 à 1944
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf
+0 @SEV13@ SOUR
+1 TITL Archives de la Vienne • Civray, 22 W 33
+1 NOTE https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeda778d2b7c2485f
+0 @SEV14@ SOUR
+1 TITL Archives de la Vienne • Saint-Romain, 22 W 116
+1 NOTE https://archives-deux-sevres-vienne.fr/ark:/28387/vta291fa9f534e7e5ee
+0 @SEV15@ SOUR
+1 TITL Archives de la Vienne • Payroux, 22 W 85
+1 NOTE https://archives-deux-sevres-vienne.fr/ark:/28387/vta442a534d8ef875fd
+0 @SEV16@ SOUR
+1 TITL Archives de la Vienne • La Trimouille, 22 W 124
+1 NOTE https://archives-deux-sevres-vienne.fr/ark:/28387/vta75e9e42daa765c01
+0 @SEV17@ SOUR
+1 TITL Archives de la Vienne • Thollet, 22 W 121
+1 NOTE https://archives-deux-sevres-vienne.fr/ark:/28387/vta4316b4890021cd07
+0 @SEV18@ SOUR
+1 TITL Archives de la Vienne • Pressac, 22 W 91
+1 NOTE https://archives-deux-sevres-vienne.fr/ark:/28387/vta4060c7dafdca4e00
+0 @SEV19@ SOUR
+1 TITL Archives de la Vienne • Trois photos du voyage du maire de Civray à Merlebach, juillet 1946, collection Ginette Marrant, 10 NUM 22 1
+1 NOTE https://archives-deux-sevres-vienne.fr/ark:/28387/vta76e67703ad2e9440
+0 @SEV20@ SOUR
+1 TITL Benoît Charenton • L’implantation territoriale et administrative des Mosellans évacués, p. 45, note 22, listes 4 M 676 et 4 M 1209
+1 NOTE https://fileserver-az.core.ac.uk/download/pdf/199291268.pdf#page=45
+0 @SEV21@ SOUR
+1 TITL Archives de la Vienne • Répertoire de la sous-série 22 W et deux listes nominatives
+1 NOTE https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_22W
+0 @SSIE7@ SOUR
+1 TITL Données géographiques des communes • Veckersviller, Moselle, repère cartographique possible de Weckerswiller
+1 NOTE https://geo.api.gouv.fr/communes/57703?fields=centre
 0 TRLR

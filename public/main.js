@@ -44,7 +44,7 @@ function profile(){
  ${details?'<div class="events">'+details+'</div>':''}
  ${selected===5?'<p class="alert mt">Guillaume et Marie sont les parents probables d’Yvette. <button class="under" data-dossier="originesbreyer">Voir les indices</button></p>':''}
  ${selected===6?`<button class="btn wide mt" data-act="story">Merlebach, avril 1962 ${ic('arrow')}</button>`:''}
- ${pair.length?`<div class="group"><div class="hint">${[5,7].includes(selected)?'Parents présumés':'Parents'}</div>${pair.map(i=>member(P[i])).join('')}</div>`:`<p class="sm mt">${p.father||p.mother?'Pistes masquées.':'Parents non identifiés dans les sources réunies.'}</p>`}
+ ${pair.length?`<div class="group"><div class="hint">${[5,7,46].includes(selected)?'Parents présumés':'Parents'}</div>${pair.map(i=>member(P[i])).join('')}</div>`:`<p class="sm mt">${p.father||p.mother?'Pistes masquées.':'Parents non identifiés dans les sources réunies.'}</p>`}
  ${drill?`<button class="btn wide" data-center="${selected}">${ic('center')} Explorer cette ascendance</button>`:''}
  ${dossierLinks(selected)}
  ${spouses.length?`<div class="group"><div class="hint">${c.some(i=>P[i].wedding)||[6,7].includes(selected)?'Union':'Autre parent'}</div>${spouses.map(i=>member(P[i])).join('')}</div>`:''}

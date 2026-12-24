@@ -10,7 +10,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | B | [Famille • Mariage Pieper–Breyer, W03, tableau du 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) | 5 |
 | C | [Famille • Enfants Pieper et descendance Muller–Dorr, W05 et W06, 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w05) | 7 |
 | D | [Famille • Descendance Pieper–Muller et portraits, W12, 21 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w12) | 4 |
-| E | [Famille • Ancêtres Muller, liste du 5 avril 2013, transmise en 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md) | 140 |
+| E | [Famille • Ancêtres Muller, liste du 5 avril 2013, transmise en 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md) | 141 |
 | F | [Le Républicain Lorrain • Avis de Gérard Pieper, 24 août 2016](https://www.libramemoria.com/defunts/pieper-gerard/81e67f6fbb2c4f71a8bb9e31945afec3) | 2 |
 | G | [Insee • Fichier des décès de 2016, Forbach n° 375 • via Libra Memoria](https://www.libramemoria.com/defunts/pieper-gerard/723603985c584c4ca5f65e83b6c13a33) | 1 |
 | H | [Insee • Fichier des décès de 1988, Freyming-Merlebach n° 301 • via Libra Memoria](https://www.libramemoria.com/defunts/pieper-friederic/a8a7f83a709445f88c6e213e1881e862) | 1 |
@@ -250,7 +250,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BR22 | [AD Moselle • Merlebach, décès de Margaretha Kieffer, veuve de Nikolaus Müller, 7 septembre 1888, n° 12, à gauche · 9 NUM /462EC4, vue 795](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/795) | 0 |
 | BR23 | [Geneanet • Jakob Breyer et ses ascendants, arbre ddherin](https://gw.geneanet.org/ddherin?lang=fr&n=breyer&p=jakob) | 0 |
 | GNF | [Fonds Racines • Fiches Geneanet, relevés R0038, R0051–0053, R0085 et R0342–0345](https://github.com/nclsppr/racines/blob/main/archives/fonds/Fiches-Geneanet.csv) | 1 |
-| KP1 | [Archives d’Alsace • Siewiller, naissance d’Anna Katharina Pfeiffer le 6 août 1872, n° 8, en bas à droite, vue 4](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4) | 3 |
+| KP1 | [Archives d’Alsace • Siewiller, naissance d’Anna Katharina Pfeiffer le 6 août 1872, n° 8, en bas à droite, vue 4](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4) | 5 |
 | KP2 | [Geneanet • Nicolas Kupper (1871–1946), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=nicolas) | 1 |
 | KP3 | [Geneanet • Anne Catherine Pfeiffer, date de naissance à rectifier, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=pfeiffer&p=anne+catherine) | 1 |
 | KP4 | [Geneanet • André Kupper (1834–1891), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=andre) | 2 |
@@ -352,6 +352,69 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | FI3 | [Filae • Relevés associatifs, naissance de Marie Breyer en 1921, recherche avec Guillaume Breyer et Marie Kupper](https://www.filae.com/search?ln=Breyer&ffn=Guillaume&fln=Breyer&mfn=Marie&mln=Kupper) | 2 |
 | FI4 | [Filae • Gérard Pieper, naissance en 1959, recherche par sa mère Yvette Breyer](https://www.filae.com/search?fn=Gerard&ln=Pieper&mfn=Yvette&mln=Breyer) | 2 |
 | FI5 | [MyHeritage • Origine de la collection « France, Index de l’état civil », décembre 2021](https://blog.myheritage.fr/2021/12/myheritage-publie-359-millions-de-donnees-historiques-francaises-supplementaires/) | 1 |
+| BG1 | [Geneanet • Jean Gaspard Bonhomme, laboureur, deux unions, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=jean+gaspard) | 4 |
+| BG2 | [Geneanet • Anne Élisabeth Muller, épouse Bonhomme, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&p=anne+elisabeth) | 4 |
+| BG3 | [Geneanet • Gaspard Guthmann et Anne Élisabeth Muller, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=guthmann&p=gaspard) | 1 |
+| BG4 | [Geneanet • Anne Élisabeth Muller et ses grands-parents, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=muller&p=anne+elisabeth) | 4 |
+| BG5 | [Geneanet • Jean Étienne Bonhomme (1699–1776), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=jean+etienne) | 3 |
+| BG6 | [Geneanet • Anne Élisabeth Walster, née en 1707, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=walster&p=anne+elisabeth) | 1 |
+| BG7 | [Geneanet • Jean Étienne Guthmann, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=guthmann&p=jean+etienne) | 1 |
+| BG8 | [Geneanet • Anna Elisabetha Wahlster, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=anna+elisabetha) | 3 |
+| BG9 | [Geneanet • Nicolas Muller, père d’Anne Élisabeth, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=40&p=nicolas) | 1 |
+| BG10 | [Geneanet • Anne Élisabeth Mohr (1717–1757), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=mohr&p=anne+elisabeth) | 1 |
+| BG11 | [Geneanet • Nicolas Muller, moulin de Ditschwiller, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=muller&oc=37&p=nicolas) | 2 |
+| BG12 | [Geneanet • Anne Élisabeth Mohr, épouse Muller, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=mohr&p=anne+elisabeth) | 1 |
+| BG13 | [Geneanet • François Bonhomme dit Frantz, cultivateur, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=francois) | 4 |
+| BG14 | [Geneanet • Marie Delesse ou Deles, épouse Bonhomme, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=delesse&p=marie) | 3 |
+| BG15 | [Geneanet • Didier Bonhomme ou Gutmann, maître verrier, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=didier) | 4 |
+| BG16 | [Geneanet • Ève Pierre ou Stein, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=pierre&p=eve) | 3 |
+| BG17 | [Geneanet • Étienne Delesse, aubergiste à Merlebach, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=delesse&p=etienne) | 1 |
+| BG18 | [Geneanet • Marie Anne Jolivaux (vers 1626–1694), arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=jolivaux&p=marie+anne) | 2 |
+| BG19 | [Geneanet • Symon Delesse, mariage attribué à 1619, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=delesse&p=symon) | 1 |
+| BG20 | [Geneanet • Alison Babillon, fille d’Ambroise, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=babillon&p=alison) | 1 |
+| BG21 | [Geneanet • Étienne Jolivaux, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=jolivaux&p=etienne) | 1 |
+| BG22 | [Geneanet • Johann Mathias Wahlster, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=johann+mathias) | 1 |
+| BG23 | [Geneanet • Anna Margaretha Maquiné ou Mackiné, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=maquine+mackine&p=anna+margaretha) | 1 |
+| BG24 | [Geneanet • Barthélémy Muller, meunier, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=muller&p=barthelemy) | 4 |
+| BG25 | [Geneanet • Anne Marie Hamann, mariée en 1702, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=hamann&p=anne+marie) | 1 |
+| BG26 | [Geneanet • Jean Pierre Muller, censier et meunier, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=muller&oc=2&p=jean+pierre) | 1 |
+| BG27 | [Geneanet • Anne Catherine Kloeckner, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=kloeckner&p=anne+catherine) | 1 |
+| BG28 | [Geneanet • Pierre Hammen, laboureur à Seingbouse, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=hammen&p=pierre) | 1 |
+| BG29 | [Geneanet • Anne Catherine Becker de Seingbouse, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=becker&oc=1&p=anne+catherine) | 1 |
+| BG30 | [Geneanet • Sébastien Mohr, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=mohr&p=sebastien) | 1 |
+| BG31 | [Geneanet • Barbara Büsser, chronologie à vérifier, arbre de schweikert](https://gw.geneanet.org/schweikert?lang=fr&n=busser&p=barbara) | 1 |
+| BG32 | [Geneanet • Didier Bonhomme ou Bonnum, verrier, arbre d’Edel Melin](https://gw.geneanet.org/edelmelin?lang=en&n=bonhomme+ou+bonnum&p=didier) | 4 |
+| BG33 | [Geneanet • François Bonhomme ou Bonnum, père de Didier, arbre d’Edel Melin](https://gw.geneanet.org/edelmelin?lang=en&n=bonhomme+ou+bonnum&oc=2&p=francois) | 2 |
+| BG34 | [Geneanet • Ève Pierre, décès daté de 1708, arbre d’Edel Melin](https://gw.geneanet.org/edelmelin?lang=en&n=pierre&p=eve) | 3 |
+| BG35 | [Geneanet • François Bonhomme ou Bonnum, époux de Marie Delesse, arbre d’Edel Melin](https://gw.geneanet.org/edelmelin?lang=en&n=bonhomme+ou+bonnum&p=francois) | 2 |
+| BG36 | [Geneanet • Marie Delesse, mère de Jean Étienne, arbre d’Edel Melin](https://gw.geneanet.org/edelmelin?lang=en&n=delesse&p=marie) | 4 |
+| BG37 | [Geneanet • Georges Pierre (1590–1681), arbre d’Edel Melin](https://gw.geneanet.org/edelmelin?lang=en&n=pierre&p=georges) | 2 |
+| BG38 | [Geneanet • Étienne Delesse, maire de Merlebach, arbre d’Edel Melin](https://gw.geneanet.org/edelmelin?lang=en&n=delesse&p=etienne) | 1 |
+| BG39 | [Geneanet • Jeanne Jolivaux, épouse Delesse, arbre d’Edel Melin](https://gw.geneanet.org/edelmelin?lang=en&n=jolivaux&p=jeanne) | 2 |
+| BG40 | [Geneanet • Barbe Bonhomme, demi-sœur de Suzanne, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=barbe) | 2 |
+| BG41 | [Antoine Rougé • Les églises de Merlebach, Cahier naborien n° 15, Société d’histoire du Pays naborien](https://www.shpn.fr/histoire_pays_naborien/eglises_merlebach.html) | 0 |
+| SIE1 | [Archives d’Alsace • Siewiller, table des naissances de 1833 à 1842, Nicolas Pfeiffer, ligne 97](https://archives67.alsace.eu/ark:/78665/2091283/dao/0/3) | 3 |
+| SIE2 | [Archives d’Alsace • Siewiller, naissance de Nicolas Pfeiffer, 26 octobre 1839, acte n° 22 en haut à droite](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) | 3 |
+| SIE3 | [Archives d’Alsace • Siewiller, mariage de Georges Pfeiffer et Catherine Kling, 1er février 1837, n° 1 à gauche](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) | 3 |
+| SIE4 | [Archives d’Alsace • Siewiller, table des naissances de 1843 à 1852](https://archives67.alsace.eu/ark:/78665/2091284/dao/0/3) | 0 |
+| SIE5 | [Archives d’Alsace • Siewiller, table des mariages de 1863 à 1872](https://archives67.alsace.eu/ark:/78665/2091286/dao/0/5) | 1 |
+| SIE6 | [Archives d’Alsace • Siewiller, suite de la table des mariages de 1863 à 1872](https://archives67.alsace.eu/ark:/78665/2091286/dao/0/6) | 1 |
+| EV7 | [Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 63, Anne et Mathilde Breyer](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=63) | 0 |
+| EV8 | [Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 255, Nicolas Kupper à Civray et Saint-Romain](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255) | 1 |
+| EV9 | [Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 270, Jean et Sophie Leidinger](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=270) | 0 |
+| EV10 | [Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 360, Catherine Pieper et Fréderic Pieper](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=360) | 0 |
+| EV11 | [Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 483, Walter, voir aussi p. 484](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=483) | 0 |
+| EV12 | [Archives de la Vienne • Index des dossiers 22 W de 1940 à 1944](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf) | 0 |
+| EV13 | [Archives de la Vienne • Civray, 22 W 33](https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeda778d2b7c2485f) | 1 |
+| EV14 | [Archives de la Vienne • Saint-Romain, 22 W 116](https://archives-deux-sevres-vienne.fr/ark:/28387/vta291fa9f534e7e5ee) | 1 |
+| EV15 | [Archives de la Vienne • Payroux, 22 W 85](https://archives-deux-sevres-vienne.fr/ark:/28387/vta442a534d8ef875fd) | 0 |
+| EV16 | [Archives de la Vienne • La Trimouille, 22 W 124](https://archives-deux-sevres-vienne.fr/ark:/28387/vta75e9e42daa765c01) | 0 |
+| EV17 | [Archives de la Vienne • Thollet, 22 W 121](https://archives-deux-sevres-vienne.fr/ark:/28387/vta4316b4890021cd07) | 0 |
+| EV18 | [Archives de la Vienne • Pressac, 22 W 91](https://archives-deux-sevres-vienne.fr/ark:/28387/vta4060c7dafdca4e00) | 0 |
+| EV19 | [Archives de la Vienne • Trois photos du voyage du maire de Civray à Merlebach, juillet 1946, collection Ginette Marrant, 10 NUM 22 1](https://archives-deux-sevres-vienne.fr/ark:/28387/vta76e67703ad2e9440) | 0 |
+| EV20 | [Benoît Charenton • L’implantation territoriale et administrative des Mosellans évacués, p. 45, note 22, listes 4 M 676 et 4 M 1209](https://fileserver-az.core.ac.uk/download/pdf/199291268.pdf#page=45) | 0 |
+| EV21 | [Archives de la Vienne • Répertoire de la sous-série 22 W et deux listes nominatives](https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_22W) | 0 |
+| SIE7 | [Données géographiques des communes • Veckersviller, Moselle, repère cartographique possible de Weckerswiller](https://geo.api.gouv.fr/communes/57703?fields=centre) | 1 |
 
 ## Pistes annexes
 

@@ -1,7 +1,7 @@
 let civic='https://www.freyming-merlebach.fr/',forbach='https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html',saar='https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/';
 const requests=[
  [17,'Forbach','La filiation d’Irène Hewener née Leydinger','Décès n° 86 du 16 février 2015. Comparer les noms des parents à ceux de Lucien.','État civil de Forbach',forbach],
- [16,'Poitiers · Archives de la Vienne','Merlebach et les évacués de 1939','Rechercher les foyers Breyer et Leydinger dans les listes et les dossiers de Civray.','Archives départementales de la Vienne',S.EV5.url],
+ [16,'Poitiers · Archives de la Vienne','Merlebach et les évacués de 1939','Comparer les deux dossiers Nicolas Kupper, puis vérifier les foyers Breyer, Walter et Leidinger.','Archives départementales de la Vienne',S.EV5.url],
  [8,'Freyming-Merlebach','Naissance d’Yvette Breyer','Merlebach, n° 24 du 30 janvier 1928. La table donne le prénom Ivette.','03 87 29 69 60',civic+'Votre-mairie/Vos-demarches/Etat-Civil-Population-Elections/Naissances.html'],
  [0,'Forbach','Parents d’Yvette Breyer','Décès du 16 octobre 1997, acte n° 379. Comparer les noms des parents à la naissance.','03 87 84 31 33',forbach],
  [1,'Freyming-Merlebach','Naissance de Lucien et mariage de Willy','Merlebach, naissance n° 116 de 1936 et mariage n° 80 de 1952.','03 87 29 69 60',civic],
@@ -102,12 +102,14 @@ data.letters.push(`Objet — Mosellans évacués de Merlebach, 1939–1940
 
 Madame, Monsieur,
 
-Je recherche deux foyers de Merlebach dans les listes d’évacués de 1939. Le guide de la série 22 W signale le tableau 4 M 1206 et les dossiers de Civray, notamment les cotes 22 W 32 et 33 avant l’armistice, puis 22 W 204 et 205.
+Je recherche deux foyers de Merlebach dans les listes d’évacués de 1939. Leur commune d’accueil reste inconnue. Les cotes 4 M 1206, 4 M 1209 et 4 M 676 pourraient compléter les index des dossiers de la série 22 W.
 
-• Marguerite Yvette Breyer, également prénommée Ivette, née à Merlebach le 30 janvier 1928, dont je cherche les parents.
+• Marguerite Yvette Breyer, également prénommée Ivette, née à Merlebach le 30 janvier 1928, dont les parents pourraient être Guillaume Breyer et Marie Kupper.
 • Émile Pierre Leydinger et Rose Walter, mariés à Freyming le 22 août 1928, et leur fils Lucien, né à Merlebach le 30 août 1936.
 
-Pourriez-vous m’indiquer si ces familles figurent dans les listes ou l’index des chefs de famille, et comment consulter les pièces qui détailleraient la composition des foyers ? Leur présence à Civray reste à vérifier.
+L’index de 1939–1940 mentionne deux fois Nicolas Kupper, à Civray (22 W 33) et à Saint-Romain (22 W 116). L’un de ces dossiers concerne-t-il Nicolas Kupper né à Merlebach le 15 novembre 1871, époux d’Anne Catherine Pfeiffer ? Sa fille Marie ou sa petite-fille présumée Yvette y figurent-elles ?
+
+Pour les Leydinger, deux entrées sous Leidinger apparaissent à Thollet (22 W 121, Jean) et à Pressac (22 W 91, Sophie). Dans cette dernière commune figure aussi Mathilde Breyer. Pourriez-vous m’indiquer comment consulter la composition des foyers et retrouver les lieux d’accueil de ces deux familles ?
 
 Merci de m’indiquer les frais éventuels avant toute reproduction.
 

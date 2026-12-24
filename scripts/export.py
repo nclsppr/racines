@@ -36,6 +36,15 @@ death_refs = {2:['G','F'], 4:['H'], 5:['BR8','I'], 6:['L9','L2'], 14:['L6'], 15:
 birth_refs.update({10:['AN1','AN5','GNF','BR11'],11:['BR12'],22:['BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 death_refs.update({10:['MH8'],11:['BR12'],22:['KP2'],44:['KP4'],45:['KP5'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 
+marriage_refs.update({46:['SIE3'],183:['BG1','BG2','BG3','BG4'],367:['BG9','BG10','BG11','BG12'],732:['BG13','BG14','BG35','BG36'],734:['BG24','BG25'],1464:['BG15','BG16','BG32']})
+# Pour chaque événement, privilégier la notice de la personne concernée.
+for n,refs in {
+    92:'SIE3',93:'SIE3',366:'BG1 BG3',367:'BG2 BG4',732:'BG5 BG7',733:'BG6 BG8',
+    734:'BG9 BG11',735:'BG10 BG12',1464:'BG13 BG35',1465:'BG14 BG36',1466:'BG22',
+    1467:'BG23',1468:'BG24',1469:'BG25',2928:'BG15 BG32',2929:'BG16 BG34',
+    2930:'BG17 BG38',2931:'BG18 BG39',2936:'BG26',2937:'BG27',5856:'BG15 BG33',5858:'BG16 BG37'
+}.items():
+    birth_refs[n]=death_refs[n]=refs.split()
 month = dict(zip("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
                  "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()))
 month.update(vers='ABT', avant='BEF', après='AFT', entre='BET', et='AND', **{'1er':'1'})
@@ -283,6 +292,8 @@ for n in sorted(ppl):
     if n==44:occupation('Terrassier puis colporteur',['KP4'])
     if n==46:occupation('Tailleur de pierre',['KP1'],'6 AUG 1872','Siewiller (Bas-Rhin)')
     if n==90:occupation('Journalier',['KP6'])
+    if n in (92,366,732,734,1464,1468,2928,2930,2936,5856):
+        occupation(p['occupation'],['SIE2','SIE3'] if n==92 else birth_refs[n])
     if n==182:occupation('Meunier',['KP8'])
     if n==18:
         for title,dates in [('Cloutier', [('1872','MD2'),('1873','MD3')]),
@@ -312,7 +323,7 @@ for n in sorted(ppl):
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (5,7,4229,5029):raw('2 STAT challenged')
+        if n in (5,7,46,4229,5029):raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
@@ -515,6 +526,7 @@ for (dad,mum),kids in links.items():
     if key==6:
         text_line(1,'NOTE','Filiation de Lucien établie par son acte de décès. Filiation d’Irène probable, à contrôler sur son propre acte.')
         cite(['FI1','MH3','LY46'])
+    if key==46:text_line(1,'NOTE','Le fils Nicolas né en 1839 reste à identifier avec le père d’Anne Catherine en 1872.')
     if key==5:text_line(1,'NOTE','Seul le mariage du couple est établi. Le lien avec Yvette reste à confirmer dans un acte.')
     if key==7:text_line(1,'NOTE','Filiation de Liliane avec Joseph Crouvoisier et Élise Hubsch à confirmer.')
     if key==5029:text_line(1,'NOTE','Parents de Marie Merchen Manck incertains.')
@@ -601,7 +613,8 @@ for i,_,_,_,source,*_ in crouvoisier:
     assert child.count('1 BIRT')==child.count('1 DEAT')==1
 assert '2 STAT challenged' in records['@I7@'] and '2 STAT challenged' in records['@I5@']
 assert {n for n,p in ppl.items() if p.get('breyer')}==set(ancestry(5,set()))-{5}
-for ch in (2,5,6,7,9,11,14,15,22,31,39,45,91):
+assert '2 STAT challenged' in records['@I46@']
+for ch in (2,5,6,7,9,11,14,15,22,31,39,45,46,91,183,367,732,734,1464):
     family=records[f'@F{ch}@']
     assert family.count('1 MARR')==1
     assert '2 DATE '+datefr(ppl[ch]['wedding'].partition(' à ')[0]) in family

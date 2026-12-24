@@ -11,8 +11,8 @@ function go(n){
 }
 function expand(on){document.body.classList.toggle('expanded',on);$('#expand').innerHTML=ic(on?'x':'expand');$('#expand').ariaLabel=on?'Réduire la vue':'Plein écran';$('#expand').title=$('#expand').ariaLabel}
 function home(){remember();root=selected=1;mode=0;fit(false);go(0)}
-function breyerTree(){
- remember();pistes=true;root=selected=5;mode=0;depth=7;fit(false);go(0);
+function breyerTree(id=5){
+ remember();pistes=true;root=selected=id;mode=0;depth=id===5?7:6;fit(false);go(0);
  $('#workspace').scrollIntoView({block:'start'});
 }
 function gap(id,sex){let i=({5:8,12:12,13:12,34:4,35:4,64:9,65:9})[id];modal((sex?'Mère':'Père')+' à identifier',`<p>La filiation de ${e(nameOf(P[id]))} reste à établir. ${id===5?'À Merlebach, comparer la naissance n° 24 de 1928 au mariage n° 80 de 1952, puis au décès n° 379 de Forbach.':id===12||id===13?'Lire le mariage n° 50 du 22 août 1928 à Freyming et la naissance de Lucien, n° 116 de 1936 à Merlebach.':'Chercher en priorité une naissance ou un mariage citant les deux parents.'}</p>${member(P[id])}${id===5?dossierLink('originesbreyer'):[12,13].includes(id)?dossierLink('originesleydinger'):''}<button class="btn mt" ${i!==undefined?'data-letter="'+i+'"':'data-nav="5"'}>Voir les démarches</button>`)}
@@ -47,10 +47,8 @@ document.addEventListener('click',ev=>{
  if(d.kin!==undefined){familyTab=+d.kin;return go(1)}
  if(d.id)return pick(+d.id);
  if(d.gap)return gap(+d.gap,+d.sex);
- if(d.center){
-   if(+d.center===5&&b.closest('dialog'))return breyerTree();
-   return pick(+d.center,true);
- }
+ if(d.branch)return breyerTree(+d.branch);
+ if(d.center)return pick(+d.center,true);
  if(d.show)return modal('Chemin de parenté',ancestors(+d.show));
  if(d.source)return sources(+d.source);
  if(d.album){album=+d.album;return go(4)}
@@ -94,6 +92,7 @@ go(0);
 function openReference(){
  const key=location.hash.slice(1);
  if(key==='arbreyvette')return breyerTree();
+ if(key==='arbrebonhomme')return breyerTree(183);
  if(Object.hasOwn(passagesDirects,key)){
    const [file,i]=passagesDirects[key];
    familyTab=1;familySide='all';go(1);return dossier(file,i);
