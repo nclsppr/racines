@@ -34,9 +34,15 @@ Le prénom de Willy est transcrit « FRIEDERIC » dans l’index. Les liens donn
 
 Le fichier [des tableaux et listes](Tableaux-Geneanet.csv) restitue 1 172 mentions tirées de 35 pages. Le fichier [des fiches et aperçus](Fiches-Geneanet.csv) réunit les métadonnées de 122 fiches et 459 mentions lues dans les aperçus d’arbres. Les auteurs ou identifiants des arbres sont indiqués. Le repère R suivi de quatre chiffres renvoie à la page d’origine dans l’inventaire.
 
+Les [relevés historiques complémentaires](Releves-historiques.csv) rassemblent 1 033 mentions issues de 178 pages. On y retrouve les trois mariages de Riedseltz relevés par cfechting1 sur Geneanet (licence [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/), mentions reprises sans les liens de navigation), 93 intitulés de registres Archion et des événements extraits de fiches et tableaux. Les dates des événements sont reprises dans la langue des pages. Les 547 résultats de recherche sont des pistes, y compris des homonymes. Pour chaque ligne, le premier champ permet de retrouver la référence dans l’inventaire.
+
 Les mentions peuvent se répéter et se contredire. Le numéro Sosa est propre à l’arbre de départ de chaque page. Les dates numériques à barres obliques des tableaux anglophones se lisent mois/jour/année. Par exemple, « 05/21/1923 » désigne le 21 mai 1923. Conserver la variante du 22 mai tant que l’acte du mariage Crouvoisier–Hübsch n’a pas été retrouvé. Le lien ancien de la source H8 a été retiré car la destination avait changé.
 
 Les graphies, noms de lieux et datations des sources secondaires sont conservés pour permettre la comparaison. Les [références actuelles](../../SOURCES.md) et les [correspondances entre sources et personnes](../../exports/sources.csv) donnent l’état de la recherche retenu pour le site.
+
+## Premiers essais du site
+
+Consulter les captures de [l’album sur téléphone](Dossiers/album390.png), de [l’album sur ordinateur](Dossiers/album1180.png) et de l’arbre dans ses [première](Dossiers/arbre.png) et [deuxième](Dossiers/arbre2.png) versions. Le [dossier de conception](Dossiers/jardin/) comprend aussi trois images de travail au format WebP.
 
 ## Repérer les fichiers de travail
 
@@ -44,7 +50,7 @@ L’[inventaire](Inventaire.csv) comporte une ligne par fichier de la sauvegarde
 
 - **Original** et **Ressource du site** désignent des fichiers identiques à ceux de la sauvegarde. Les ressources déjà présentes dans le site sont indiquées à leur emplacement actuel.
 - **Copie sans lien privé ou périmé** indique le retrait de liens personnels de messagerie ou d’une adresse obsolète.
-- **Relevé**, **Fiche ou aperçu**, **Extrait du tableau ou de la liste** et **Contexte** renvoient à une transcription, à des données extraites ou à un commentaire.
+- **Relevé**, **Extrait historique**, **Fiche ou aperçu**, **Extrait du tableau ou de la liste** et **Contexte** renvoient à une transcription, à des données extraites ou à un commentaire.
 - **Inventorié** indique que le fichier est conservé dans la sauvegarde séparée. Cette catégorie comprend notamment les pages de recherche, les captures de travail, les réponses d’erreur et les formulaires avec données de session.
 
 Les [versions antérieures](Versions/) comportent les trois albums PDF, trois arbres HTML, quatre exports GEDCOM et trois recueils de modèles de courrier. Les scripts de travail dans [Dossiers](Dossiers/) retracent leur construction. Certains dépendent de fichiers de la sauvegarde. Les hypothèses anciennes peuvent avoir été corrigées. Pour le site actuel, utiliser le dossier [public](../../public/) et les [scripts du projet](../../scripts/).
