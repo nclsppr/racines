@@ -31,6 +31,10 @@ for(const [a,b] of entourage.possible){
  linkKin(a,b,'Fratrie',true);
  linkKin(b,a,'Fratrie',true);
 }
+for(const [a,b,role] of entourage.associations){
+ const possible=role.endsWith(' possible');
+ linkKin(a,b,possible?role.slice(0,-9):role,possible);
+}
 // Rejoindre la fiche d’ascendance la plus proche en privilégiant la fratrie de la personne.
 const pending=Object.keys(P).map(Number).filter(n=>kinship.has(n)).sort((a,b)=>a-b);
 for(const id of pending)familyTrail.set(id,{anchor:id,possible:uncertain(P[id])});
@@ -43,6 +47,8 @@ for(const n of pending){
  }
 }
 const kinSections={
+ houlle:[960001,960027],brambauer:[960004,960028,960029],guenviller:[960029,960030,960031,960032,960033,960034,960035],
+ rene:[960038,960029],
  septenfants:[940010,960001,960002,960003,960004,960005],porta:[940010,960006,960008,960009],
  ritchen:[960005,960007,960010,960011],mariette:[960002,960012,960013,960014],hoffmann:[960015,960016,960017],
  deuxfamilles:[960018,960019,960020,960021,960022,960023,960024],mank:[940008,960025],rinner:[940006,960026],
@@ -50,8 +56,8 @@ const kinSections={
  rectificationbodot:[940036],nicolasschmitt:[950001,950002,950003,950004],zelzate:[950003,950005,950006,950007],
  noce:[950008,950009,950010,950011,950012,950013,950014,950015,950016],rosiers:[950012,950017,950018,950019],
  autoportrait:[950019,950020,950021,950022,950023,950024],trevisse:[950021,950022],
- wax:[940033,940034,940035],apolline:[940025,940026,940027,940028,940029,940030],baptemes:[940031,940022,940023,940024,940032,940025],juliette:[920001],thisse:[920002,920003,920004,920005],patrick:[930001,930002],
- pierrejean:[930003],pister:[930004,930005],alain:[930022,930023,930024,930025],
+ wax:[940033,940034,940035],apolline:[940025,940026,940027,940028,940029,940030],baptemes:[940031,940022,940023,940024,940032,940025],juliette:[920001,960037],thisse:[920002,920003,920004,920005],patrick:[930001,930002],
+ pierrejean:[930003,960036],pister:[930004,930005],alain:[930022,930023,930024,930025],
  ajdnik:[930026,930027,930028],wadgassenbreyer:[940019,940020,940021,940001],heerlen:[940002],pawlak:[930006,930007,930008,930009],kupper:[930010,930011,930012],
  julie:[930013,930014,930015,930016,930020,930021],vachs:[930017,930018,930019],
  kieffer:[940011,940012],possert:[940015],simon:[940013],cordonnier:[940014],
@@ -89,8 +95,8 @@ function kinLinks(id){
   const desc=link.possible?'Lien à vérifier':'';
   grouped.get(label).push(P[link.id]?member(P[link.id],desc):relativeMember(link.id,desc));
  }
- return ['Parents','Fratrie','Union','Autre parent','Enfants'].filter(k=>grouped.has(k))
-  .map(k=>`<div class="group"><div class="hint">${k}</div>${grouped.get(k).join('')}</div>`).join('');
+ return [...new Set(['Parents','Fratrie','Union','Autre parent','Enfants',...grouped.keys()])].filter(k=>grouped.has(k))
+  .map(k=>`<div class="group"><div class="hint">${e(k)}</div>${grouped.get(k).join('')}</div>`).join('');
 }
 // Remonter jusqu’à la première fiche Sosa puis décrire chacun des liens collatéraux.
 function routeToKin(id){

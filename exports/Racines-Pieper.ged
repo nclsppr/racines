@@ -275,6 +275,11 @@
 2 SOUR @SMH10@
 2 SOUR @ST1@
 2 SOUR @SLY6@
+1 ASSO @I960038@
+2 RELA Frère possible
+2 SOUR @SMH10@
+2 SOUR @SLY7@
+2 SOUR @SLY63@
 1 FAMC @F6@
 1 FAMS @F3@
 1 NOTE La table de Merlebach le nomme Lucien (n° 116). Son acte de décès n° 64, dressé le 3 février 2022, donne son second prénom Armand, ses parents Émile Pierre Leydinger et Rose Walter et son épouse Liliane Marguerite Crouvoisier. L
@@ -15454,6 +15459,11 @@
 2 GIVN Pierre Jean
 2 SURN LEYDINGER
 1 SEX M
+1 ASSO @I960036@
+2 RELA Épouse possible
+2 SOUR @SLY15@
+2 SOUR @SLY16@
+2 SOUR @SLY49@
 1 BIRT
 2 DATE 1 NOV 1928
 2 PLAC Freyming
@@ -16370,7 +16380,8 @@
 2 SOUR @SLY13@
 1 FAMC @F12@
 2 STAT challenged
-1 NOTE Karl Jakob dans la table. Le mariage à Merlebach du 10 avril 1931 est à contrôler. Décédé le jour de ses 93 ans, acte n° 155.
+1 FAMS @F960011@
+1 NOTE Karl Jakob dans la table. À Merlebach, l’acte n° 23 du 10 avril 1931 le réunit à Emma Houllé. Décédé le jour de ses 93 ans, acte n° 155.
 1 SOUR @SLY20@
 1 SOUR @SMV8@
 1 SOUR @SCB2@
@@ -16464,7 +16475,8 @@
 2 SOUR @SLY14@
 1 FAMC @F12@
 2 STAT challenged
-1 NOTE Ludwig dans la table de Sainte-Marie. Un Louis se marie à Freyming le 30 octobre 1936. Décès n° 142.
+1 FAMS @F960012@
+1 NOTE Ludwig dans la table de Sainte-Marie. Le mariage n° 47 de Freyming est l’union probable de ce Louis avec Émilie Kaczmarek. Décès n° 142.
 1 SOUR @SLY20@
 1 SOUR @SMV11@
 1 SOUR @SCB1@
@@ -16595,15 +16607,18 @@
 2 PLAC Diefenbach-lès-Puttelange
 2 SOUR @SMV14@
 2 SOUR @SMV15@
+2 SOUR @SEG4@
 1 DEAT
 2 DATE 23 APR 1972
 2 PLAC Créhange
 2 SOUR @SMV14@
 2 SOUR @SMV15@
+2 SOUR @SEG4@
 1 FAMS @F960005@
-1 NOTE Père proposé pour Emma.
+1 NOTE Père proposé pour Emma. Le fichier des décès le nomme Eugène dit Pierre. Acte n° 24 de Créhange.
 1 SOUR @SMV14@
 1 SOUR @SMV15@
+1 SOUR @SEG4@
 0 @I960011@ INDI
 1 NAME Emma /DRUI/
 2 GIVN Emma
@@ -16635,6 +16650,7 @@
 2 SOUR @SLY83@
 2 SOUR @SLY55@
 2 SOUR @SLY58@
+2 SOUR @SEG7@
 1 DEAT
 2 DATE 12 JAN 1994
 2 PLAC Kaltenhouse
@@ -16642,12 +16658,14 @@
 2 SOUR @SLY83@
 2 SOUR @SLY55@
 2 SOUR @SLY58@
+2 SOUR @SEG7@
 1 FAMS @F960003@
 1 NOTE Le mariage est relevé à Oberdorf-Spachbach en 1931. La filiation de Mariette, née deux ans plus tôt, est une hypothèse.
 1 SOUR @SMV19@
 1 SOUR @SLY83@
 1 SOUR @SLY55@
 1 SOUR @SLY58@
+1 SOUR @SEG7@
 0 @I960013@ INDI
 1 NAME Mariette /LEYDINGER/
 2 GIVN Mariette
@@ -16692,17 +16710,20 @@
 2 SOUR @SLY79@
 2 SOUR @SLY80@
 2 SOUR @SLY81@
+2 SOUR @SEG5@
 1 DEAT
 2 DATE 1 MAY 2001
 2 PLAC Kaltenhouse
 2 SOUR @SLY79@
 2 SOUR @SLY80@
 2 SOUR @SLY81@
+2 SOUR @SEG5@
 1 FAMS @F960006@
 1 NOTE Le mariage de Freyming donne le même numéro 33 pour les deux époux. Décès n° 9 du registre de Kaltenhouse.
 1 SOUR @SLY79@
 1 SOUR @SLY80@
 1 SOUR @SLY81@
+1 SOUR @SEG5@
 0 @I960015@ INDI
 1 NAME Marie /LEIDINGER/
 2 GIVN Marie
@@ -16901,6 +16922,237 @@
 1 SOUR @SLY42@
 1 SOUR @SLY43@
 1 SOUR @SFI9@
+0 @I960027@ INDI
+1 NAME Emma /HOULLÉ/
+2 GIVN Emma
+2 SURN HOULLÉ
+1 SEX F
+1 BIRT
+2 DATE 20 JUL 1908
+2 PLAC Stiring-Wendel
+2 SOUR @SLY13@
+2 SOUR @SLY71@
+2 SOUR @SFI12@
+2 SOUR @SFI13@
+2 SOUR @SEG1@
+1 DEAT
+2 DATE 16 MAR 2000
+2 PLAC Creutzwald
+2 SOUR @SLY13@
+2 SOUR @SLY71@
+2 SOUR @SFI12@
+2 SOUR @SFI13@
+2 SOUR @SEG1@
+1 FAMS @F960011@
+1 NOTE Elle épouse Charles Jacques à Merlebach. À Creutzwald, le décès n° 37 porte son nom de naissance, sans accent dans le fichier de l’Insee.
+1 SOUR @SLY13@
+1 SOUR @SLY71@
+1 SOUR @SFI12@
+1 SOUR @SFI13@
+1 SOUR @SEG1@
+0 @I960028@ INDI
+1 NAME Émilie /KACZMAREK/
+2 GIVN Émilie
+2 SURN KACZMAREK
+1 SEX F
+1 BIRT
+2 DATE 28 OCT 1912
+2 PLAC Brambauer, Allemagne
+2 SOUR @SLY64@
+2 SOUR @SLY14@
+2 SOUR @SFI7@
+2 SOUR @SEG2@
+2 SOUR @SEG3@
+1 DEAT
+2 DATE 6 JUN 1998
+2 PLAC Freyming-Merlebach
+2 SOUR @SLY64@
+2 SOUR @SLY14@
+2 SOUR @SFI7@
+2 SOUR @SEG2@
+2 SOUR @SEG3@
+1 FAMS @F960012@
+1 NOTE L’épouse de Louis et la défunte de Freyming portent le même nom. Brambauer figure dans le relevé de GénéaFrance. L’acte de décès n° 163 permettrait de vérifier le nom du conjoint.
+1 SOUR @SLY64@
+1 SOUR @SLY14@
+1 SOUR @SFI7@
+1 SOUR @SEG2@
+1 SOUR @SEG3@
+0 @I960029@ INDI
+1 NAME René Louis /LEYDINGER/
+2 GIVN René Louis
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 5 JUL 1937
+2 PLAC Freyming
+2 SOUR @SLY50@
+2 SOUR @SLY62@
+2 SOUR @SFI6@
+2 SOUR @SFI7@
+2 SOUR @SLY65@
+2 SOUR @SLY74@
+1 DEAT
+2 DATE 16 FEB 2017
+2 PLAC Forbach
+2 SOUR @SLY50@
+2 SOUR @SLY62@
+2 SOUR @SFI6@
+2 SOUR @SFI7@
+2 SOUR @SLY65@
+2 SOUR @SLY74@
+1 OCCU Correspondant du Républicain Lorrain à Guenviller, attribution probable
+2 SOUR @SLY50@
+2 SOUR @SLY62@
+2 SOUR @SFI6@
+2 SOUR @SFI7@
+2 SOUR @SLY65@
+2 SOUR @SLY74@
+1 FAMC @F960012@
+2 STAT challenged
+1 ASSO @I960030@
+2 RELA Compagne
+2 SOUR @SLY65@
+1 ASSO @I960033@
+2 RELA Petit-fils
+2 SOUR @SLY65@
+1 ASSO @I960034@
+2 RELA Petit-fils
+2 SOUR @SLY65@
+1 ASSO @I960035@
+2 RELA Petit-fils
+2 SOUR @SLY65@
+1 FAMS @F960013@
+1 NOTE L’Insee donne le 16 février, l’avis le 17. L’inhumation est annoncée au cimetière de Guenviller. Le relevé par les deux parents le distingue d’Émile René, né à Merlebach en 1931.
+1 SOUR @SLY50@
+1 SOUR @SLY62@
+1 SOUR @SFI6@
+1 SOUR @SFI7@
+1 SOUR @SLY65@
+1 SOUR @SLY74@
+0 @I960030@ INDI
+1 RESN privacy
+1 NAME Anne Marie /MARCHAIS/
+2 GIVN Anne Marie
+2 SURN MARCHAIS
+1 SEX F
+1 ASSO @I960029@
+2 RELA Compagnon
+2 SOUR @SLY65@
+1 NOTE Compagne de René selon l’avis de Guenviller.
+1 SOUR @SLY65@
+0 @I960031@ INDI
+1 RESN privacy
+1 NAME Martine /PENNEQUIN/
+2 GIVN Martine
+2 SURN PENNEQUIN
+1 SEX F
+1 FAMC @F960013@
+1 ASSO @I960032@
+2 RELA Cité avec elle
+2 SOUR @SLY65@
+1 NOTE Fille de René. Pennequin est le nom employé dans l’avis où elle figure aux côtés de Denis. Son nom de naissance reste à vérifier.
+1 SOUR @SLY65@
+0 @I960032@ INDI
+1 RESN privacy
+1 NAME Denis /PENNEQUIN/
+2 GIVN Denis
+2 SURN PENNEQUIN
+1 SEX M
+1 ASSO @I960031@
+2 RELA Citée avec lui
+2 SOUR @SLY65@
+1 NOTE Denis figure aux côtés de Martine dans l’avis de René.
+1 SOUR @SLY65@
+0 @I960033@ INDI
+1 RESN privacy
+1 NAME Guillaume
+2 GIVN Guillaume
+1 SEX M
+1 ASSO @I960029@
+2 RELA Grand-père
+2 SOUR @SLY65@
+1 NOTE Petit-fils de René. L’avis donne son prénom.
+1 SOUR @SLY65@
+0 @I960034@ INDI
+1 RESN privacy
+1 NAME Xavier
+2 GIVN Xavier
+1 SEX M
+1 ASSO @I960029@
+2 RELA Grand-père
+2 SOUR @SLY65@
+1 NOTE Petit-fils de René. L’avis donne son prénom.
+1 SOUR @SLY65@
+0 @I960035@ INDI
+1 RESN privacy
+1 NAME Arnaud
+2 GIVN Arnaud
+1 SEX M
+1 ASSO @I960029@
+2 RELA Grand-père
+2 SOUR @SLY65@
+1 NOTE Petit-fils de René. L’avis donne son prénom.
+1 SOUR @SLY65@
+0 @I960036@ INDI
+1 RESN privacy
+1 NAME Marie Rose /MOSER/
+2 GIVN Marie Rose
+2 SURN MOSER
+1 SEX F
+1 ASSO @I930003@
+2 RELA Époux possible
+2 SOUR @SLY15@
+2 SOUR @SLY16@
+2 SOUR @SLY49@
+1 NOTE Épouse d’un Pierre Jean Leydinger le 4 novembre 1949 à Freyming. Le rapprochement avec le garçon né le 1ᵉʳ novembre 1928 reste à vérifier dans le mariage n° 104.
+1 SOUR @SLY15@
+1 SOUR @SLY16@
+0 @I960037@ INDI
+1 RESN privacy
+1 NAME Marcel /LUCAS/
+2 GIVN Marcel
+2 SURN LUCAS
+1 SEX M
+1 ASSO @I920001@
+2 RELA Épouse possible
+2 SOUR @SBR19@
+2 SOUR @SBR2@
+1 NOTE Époux d’une Juliette Breyer le 26 avril 1946 à Merlebach. On cherche la date de naissance de la mariée dans l’acte n° 27.
+1 SOUR @SBR19@
+1 SOUR @SBR2@
+0 @I960038@ INDI
+1 NAME Émile René /LEYDINGER/
+2 GIVN Émile René
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 16 DEC 1931
+2 PLAC Merlebach
+2 SOUR @SLY7@
+2 SOUR @SLY8@
+2 SOUR @SLY63@
+2 SOUR @SMH10@
+2 SOUR @SR1@
+1 DEAT
+2 DATE 9 AUG 1982
+2 PLAC L’Hôpital
+2 SOUR @SLY7@
+2 SOUR @SLY8@
+2 SOUR @SLY63@
+2 SOUR @SMH10@
+2 SOUR @SR1@
+1 ASSO @I6@
+2 RELA Frère possible
+2 SOUR @SMH10@
+2 SOUR @SLY7@
+2 SOUR @SLY63@
+1 NOTE Frère possible de Lucien. Rien ne dit encore si ses proches l’appelaient René, ni si c’est lui que le journal retrouve en avril 1962.
+1 SOUR @SLY7@
+1 SOUR @SLY8@
+1 SOUR @SLY63@
+1 SOUR @SMH10@
+1 SOUR @SR1@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -16996,6 +17248,10 @@
 2 GIVN Juliette
 2 SURN BREYER
 1 SEX F
+1 ASSO @I960037@
+2 RELA Époux possible
+2 SOUR @SBR19@
+2 SOUR @SBR2@
 1 BIRT
 2 DATE 9 NOV 1924
 2 PLAC Merlebach
@@ -18810,6 +19066,37 @@
 1 SOUR @SLY42@
 1 SOUR @SLY43@
 1 SOUR @SFI9@
+0 @F960011@ FAM
+1 HUSB @I960001@
+1 WIFE @I960027@
+1 MARR
+2 DATE 10 APR 1931
+2 PLAC Merlebach
+2 SOUR @SLY13@
+2 SOUR @SLY71@
+2 SOUR @SFI12@
+2 SOUR @SFI13@
+1 SOUR @SLY13@
+1 SOUR @SLY71@
+1 SOUR @SFI12@
+1 SOUR @SFI13@
+0 @F960012@ FAM
+1 HUSB @I960004@
+1 WIFE @I960028@
+1 CHIL @I960029@
+1 MARR
+2 DATE 30 OCT 1936
+2 PLAC Freyming
+2 SOUR @SLY14@
+2 SOUR @SLY64@
+2 SOUR @SFI7@
+1 SOUR @SLY14@
+1 SOUR @SLY64@
+1 SOUR @SFI7@
+0 @F960013@ FAM
+1 HUSB @I960029@
+1 CHIL @I960031@
+1 SOUR @SLY65@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -26608,4 +26895,28 @@
 0 @SSAW9@ SOUR
 1 TITL Stadtarchiv Saarbrücken • L’état civil et la couverture des tables disponibles
 1 NOTE https://www.saarbruecken.de/kultur/stadtarchiv/familienforschung/personenstandsregister
+0 @SEG1@ SOUR
+1 TITL Insee via Acte-Décès • Emma Houllé, de Stiring-Wendel à Creutzwald, décès n° 37 du 16 mars 2000
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-houlle
+0 @SEG2@ SOUR
+1 TITL Insee via Acte-Décès • Émilie Kaczmarek, décès du 6 juin 1998 à Freyming-Merlebach, n° 163
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-kaczmarek
+0 @SEG3@ SOUR
+1 TITL GénéaFrance • Émilie Kaczmarek, née en 1912 à Brambauer, décédée à Freyming-Merlebach en 1998
+1 NOTE https://geneafrance.net/?n=KACZMAREK
+0 @SKAL2@ SOUR
+1 TITL Insee via Acte-Décès • Étienne Alexandre Jean Kaleta, décès à Kaltenhouse le 20 juin 2002, n° 11
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-kaleta
+0 @SEG4@ SOUR
+1 TITL Insee • Fichier des décès de 1972, Eugène dit Pierre Ritchen, 23 avril à Créhange, n° 24
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183014/deces-1972.txt
+0 @SEG5@ SOUR
+1 TITL Insee • Fichier des décès de 2001, Alexandre Kaleta n° 9 et Marie Hélène Jeanette Leydinger n° 276
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190558/deces-2001.txt
+0 @SEG6@ SOUR
+1 TITL Insee • Code officiel géographique de Saint-Avold, commune 57606
+1 NOTE https://www.insee.fr/fr/metadonnees/geographie/commune/57606-saint-avold
+0 @SEG7@ SOUR
+1 TITL Insee via Acte-Décès • Mathilde Bossenmeyer, décès à Kaltenhouse le 12 janvier 1994, acte n° 1
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-bossenmeyer
 0 TRLR

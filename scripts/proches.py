@@ -67,11 +67,24 @@ def publish_relatives(records,ancestors,sources,path):
             married=any(s.startswith('1 MARR') for s in lines),wedding=' · '.join(filter(None,[date,town])),
             sources=references(lines)))
     covered={n for f in families for n in f['adults']+f['children']}
+    # ASSO préserve les générations intermédiaires inconnues et les liens proposés.
+    associations=[]
+    for key,lines in records.items():
+        if not key.startswith('@I'):continue
+        origin=int(key[2:-1])
+        for pos,line in enumerate(lines):
+            if not line.startswith('1 ASSO @I'):continue
+            other=int(line.split()[-1][2:-1])
+            if not (origin>=960001 or other>=960001):continue
+            role=field(lines[pos+1:pos+2],'2 RELA')
+            assert role and (other in people or other in ancestors)
+            associations.append([origin,other,role])
+            covered.update((origin,other))
     # Les frères sont cités comme tels, sans attestation des deux parents communs.
     siblings=[[940026,940029],[940026,940030]]
     covered.update(i for pair in siblings for i in pair)
     assert set(people)<=covered<=set(people)|set(ancestors)
     # Sibling leads without assigning additional parents.
     possible=[[5,920001],[6,930004],[6,930006]]
-    result=dict(siblings=siblings,parish=parish,people=people,families=families,challenged=challenged,possible=possible)
+    result=dict(associations=associations,siblings=siblings,parish=parish,people=people,families=families,challenged=challenged,possible=possible)
     path.write_text('const entourage='+json.dumps(result,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf8')

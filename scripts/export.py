@@ -289,7 +289,7 @@ for family,dad,mum,children,wed,refs in pieper_families+recent_families:
         if parent:unions[parent].append(family)
 assert links[8,9][0]==4
 
-def sibling(i,relation,refs=('FAM',)):
+def association(i,relation,refs=('FAM',)):
     raw(f'1 ASSO @I{i}@')
     raw(f'2 RELA {relation}')
     cite(refs,2)
@@ -339,6 +339,9 @@ other_children = [
     (940017,716,'Anna Maria','RIMELIN','F','','Heimsbrunn (Haut-Rhin)','RM15',False,'Même couple de parents au baptême de Vincent en 1702.')
 ]
 def extra_unions(n):
+    for a,b,first,second,ref in parentes.relations:
+        if n==a:association(b,first,ref.split())
+        if n==b:association(a,second,ref.split())
     for f,dad,mum,*_ in parentes.unions:
         if n in (dad,mum):raw(f'1 FAMS @F{f}@')
 
@@ -380,8 +383,8 @@ for n in sorted(ppl):
         cite(['AN2','AN4','AN6'],2)
         text_line(2,'NOTE','Décret BB/34/458, document 8. Dossier 15270 X 26, BB/11/9444.')
     if n==6:
-        sibling(930004,'Sœur possible',['MH10','LY51','LY9'])
-        sibling(930006,'Sœur possible',['MH10','T1','LY6'])
+        association(930004,'Sœur possible',['MH10','LY51','LY9'])
+        association(930006,'Sœur possible',['MH10','T1','LY6'])
     if n==13:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -542,7 +545,7 @@ for n in sorted(ppl):
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
-        for i,*_ in sisters:sibling(i,'Sœur')
+        for i,*_ in sisters:association(i,'Sœur')
         text_line(1,'NOTE','Les tableaux W03 et W06 rattachent les quatre enfants à Gérard Pieper et Chantal Leydinger.')
         if 'FAM' not in p['sources']:cite(['FAM'])
     if p.get('breyer'):text_line(1,'NOTE','Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.')
@@ -568,6 +571,7 @@ raw('1 FAMS @F930001@')
 cite(['LY4'])
 
 person(930003,'Pierre Jean','LEYDINGER','M')
+extra_unions(930003)
 event('BIRT','1 NOV 1928','Freyming',['LY49'])
 raw('1 FAMC @F6@')
 raw('2 STAT challenged')
@@ -578,7 +582,7 @@ person(930004,'Anne Rose','LEYDINGER','F',private=False)
 event('BIRT','15 APR 1933','Merlebach',['LY3','LY60'])
 event('DEAT','16 FEB 2025','Forbach',['LY9','LY60'])
 raw('1 FAMS @F930002@')
-sibling(6,'Frère possible',['MH10','LY51','LY9'])
+association(6,'Frère possible',['MH10','LY51','LY9'])
 text_line(1,'NOTE','Vérifier la filiation de l’épouse de Robert Pister dans le décès n° 101 de Forbach.')
 cite(['LY51','LY9','LY60','PI1'])
 person(930005,'Robert Joseph','PISTER','M',private=False)
@@ -609,7 +613,7 @@ for i,g,sex in [(930024,'Sandra','F'),(930025,'Yannick','M')]:
 
 person(930006,'Elfriede','LEYDINGER','F')
 raw('1 FAMS @F930003@')
-sibling(6,'Frère possible',['MH10','T1','LY6'])
+association(6,'Frère possible',['MH10','T1','LY6'])
 text_line(1,'NOTE','Une Elfriede Leydinger est inscrite le 15 février 1944 à Merlebach, n° 39. L’identité de l’épouse d’Herbert reste à comparer avec cette inscription.')
 cite(['LY6','LY17','T1','T2'])
 person(930007,'Herbert Pierre','PAWLAK','M',private=False)
@@ -698,7 +702,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     cite(refs.split())
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=i in (960025,960026) and not death)
+    person(i,g,s,sex,private=i>=960025 and not death)
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
@@ -714,8 +718,8 @@ occupation('Artisan du bois',['BT7','BT5'])
 text_line(1,'NOTE','Originaire d’Eisenburg dans le diocèse d’Augsbourg, il meurt vers 33 ans et laisse trois enfants.')
 raw('1 FAMS @F940025@')
 raw('1 FAMC @F940026@')
-sibling(940029,'Frère',['BT7'])
-sibling(940030,'Frère',['BT7'])
+association(940029,'Frère',['BT7'])
+association(940030,'Frère',['BT7'])
 cite(['BT7','BT5','BT6'])
 for i,g,s,sex,desc in [
  (940027,'Martin','ANDRES','M','Bourgeois d’Eisenburg, déjà décédé au mariage de Thomas.'),
@@ -725,7 +729,7 @@ for i,g,s,sex,desc in [
     person(i,g,s,sex,private=False)
     if i==940027:event('DEAT','BEF 27 NOV 1702',refs=['BT7'])
     if i in (940027,940028):raw('1 FAMS @F940026@')
-    else:sibling(940026,'Frère',['BT7'])
+    else:association(940026,'Frère',['BT7'])
     text_line(1,'NOTE',desc)
     cite(['BT7'])
 person(930020,'Jacques','ALBRECHT','M',private=False)
@@ -739,6 +743,7 @@ raw('1 FAMS @F930006@')
 cite(['KP18'])
 
 person(920001,'Juliette','BREYER','F',private=False)
+extra_unions(920001)
 event('BIRT','9 NOV 1924','Merlebach',['BR2','AN1','AN5'])
 event('DEAT','3 JUL 2008','Creutzwald',['BR7'])
 raw('1 FAMC @F920001@')
@@ -881,7 +886,7 @@ for i,sis,job,father,sname,kids in sisters:
     person(i,sis,sex='F')
     if job:occupation(job,['FAM'])
     raw(f'1 FAMS @F{i}@')
-    sibling(1,'Frère')
+    association(1,'Frère')
     raw('1 FAMC @F1@')
     cite(['FAM','B','C'])
     person(i+1,father,sname,'M')
@@ -939,10 +944,10 @@ def extra_children(f):
         if f==parents:raw(f'1 CHIL @I{i}@')
 for f,dad,mum,when,where,ref in parentes.unions:
     raw(f'0 @F{f}@ FAM')
-    raw(f'1 HUSB @I{dad}@')
-    raw(f'1 WIFE @I{mum}@')
+    if dad:raw(f'1 HUSB @I{dad}@')
+    if mum:raw(f'1 WIFE @I{mum}@')
     extra_children(f)
-    event('MARR',when,where,ref.split())
+    if when:event('MARR',when,where,ref.split())
     cite(ref.split())
 raw('0 @F940036@ FAM')
 raw('1 HUSB @I940036@')
@@ -1162,6 +1167,11 @@ added_families+=3+len(vallee.families)+len(parentes.unions)
 for i,f,doubt,*_ in parentes.people:
     assert ('2 STAT challenged' in records[f'@I{i}@'])==doubt
     if f:assert f'1 CHIL @I{i}@' in records[f'@F{f}@']
+for a,b,first,second,ref in parentes.relations:
+    for source,dest,role in [(a,b,first),(b,a,second)]:
+        row=records[f'@I{source}@']
+        assert row[row.index(f'1 ASSO @I{dest}@')+1]=='2 RELA '+role
+assert not any(item.startswith(('1 WIFE','1 MARR')) for item in records['@F960013@'])
 assert '1 CHIL @I960013@' in records['@F960003@']
 assert '1 CHIL @I960013@' not in records['@F6@']
 assert '2 SOUR @SJO9@' in records['@I25@']
