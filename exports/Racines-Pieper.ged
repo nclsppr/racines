@@ -18374,22 +18374,36 @@
 1 NOTE Son mariage du 5 février 1937 apparaît en marge de la naissance de Mathilde. La graphie Mueller reste possible.
 1 SOUR @SCF46@
 0 @I960075@ INDI
-1 NAME Joseph /KOPP/
-2 GIVN Joseph
+1 NAME André Joseph /KOPP/
+2 GIVN André Joseph
 2 SURN KOPP
 1 SEX M
 1 BIRT
-2 DATE 1895
+2 DATE 21 AUG 1895
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF58@
 2 SOUR @SCF49@
 2 SOUR @SBER1@
+2 SOUR @SBER23@
 1 DEAT
-2 DATE ABT 1950
+2 DATE 7 NOV 1949
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF58@
 2 SOUR @SCF49@
 2 SOUR @SBER1@
+2 SOUR @SBER23@
+1 OCCU Cultivateur selon le relevé familial
+2 SOUR @SCF58@
+2 SOUR @SCF49@
+2 SOUR @SBER1@
+2 SOUR @SBER23@
+1 FAMC @F960023@
 1 FAMS @F960020@
-1 NOTE Josef dans le relevé de Thérèse Beringer.
+1 NOTE Andreas Josef à la naissance. La marge donne le mariage avec Thérèse Beringer et le décès du 7 novembre 1949. Le greffe inscrit le décès le 11 octobre 1950.
+1 SOUR @SCF58@
 1 SOUR @SCF49@
 1 SOUR @SBER1@
+1 SOUR @SBER23@
 0 @I960076@ INDI
 1 RESN privacy
 1 NAME Thérèse /KOPP/
@@ -18402,6 +18416,7 @@
 1 SOUR @SBER1@
 1 SOUR @SBER20@
 1 SOUR @SBER22@
+1 SOUR @SBER23@
 0 @I960077@ INDI
 1 RESN privacy
 1 NAME Marie /KOPP/
@@ -18411,6 +18426,7 @@
 1 FAMC @F960020@
 2 STAT challenged
 1 SOUR @SBER1@
+1 SOUR @SBER23@
 0 @I960078@ INDI
 1 RESN privacy
 1 NAME Élise /KOPP/
@@ -18420,6 +18436,7 @@
 1 FAMC @F960020@
 2 STAT challenged
 1 SOUR @SBER1@
+1 SOUR @SBER23@
 0 @I960079@ INDI
 1 RESN privacy
 1 NAME Odile /KOPP/
@@ -18429,6 +18446,7 @@
 1 FAMC @F960020@
 2 STAT challenged
 1 SOUR @SBER1@
+1 SOUR @SBER23@
 0 @I960080@ INDI
 1 NAME Marie Catherine /KOPP/
 2 GIVN Marie Catherine
@@ -18437,23 +18455,30 @@
 1 BIRT
 2 DATE 27 MAR 1910
 2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF59@
 2 SOUR @SCF55@
 2 SOUR @SBER8@
 2 SOUR @SBER22@
 2 SOUR @SBER19@
+2 SOUR @SBER24@
 1 DEAT
 2 DATE 5 OCT 1992
 2 PLAC Wissembourg, Bas-Rhin, France
+2 SOUR @SCF59@
 2 SOUR @SCF55@
 2 SOUR @SBER8@
 2 SOUR @SBER22@
 2 SOUR @SBER19@
+2 SOUR @SBER24@
+1 FAMC @F960024@
 1 FAMS @F960021@
-1 NOTE Les deux prénoms et les années du relevé concordent avec le décès n° 136 de Wissembourg. Le lien éventuel avec Joseph Kopp, mari de Thérèse Beringer, reste à établir.
+1 NOTE Maria Katharina naît à 4 h 30. La déclaration date du lendemain. Le mariage est inscrit en marge chez les deux époux. Le décès n° 136 est enregistré à Wissembourg.
+1 SOUR @SCF59@
 1 SOUR @SCF55@
 1 SOUR @SBER8@
 1 SOUR @SBER22@
 1 SOUR @SBER19@
+1 SOUR @SBER24@
 0 @I960081@ INDI
 1 RESN privacy
 1 NAME Théodore Aloise François /BERINGER/
@@ -18464,6 +18489,7 @@
 2 STAT challenged
 1 NOTE L’arbre le donne fils de Charles et de Marie Catherine. Le relevé des décès de 2014 ne donne que les prénoms Théodore Aloyse. La correspondance n’est pas établie.
 1 SOUR @SBER8@
+1 SOUR @SBER24@
 1 SOUR @SCF33@
 1 SOUR @SBER19@
 1 SOUR @SBER17@
@@ -18500,6 +18526,52 @@
 1 SOUR @SCF47@
 1 SOUR @SBER20@
 1 SOUR @SBER21@
+0 @I960084@ INDI
+1 RESN privacy
+1 NAME André /KOPP/
+2 GIVN André
+2 SURN KOPP
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SCF58@
+2 SOUR @SBER23@
+1 FAMS @F960023@
+1 NOTE Andreas dans la déclaration de naissance de son fils en août 1895.
+1 SOUR @SCF58@
+1 SOUR @SBER23@
+0 @I960085@ INDI
+1 RESN privacy
+1 NAME Élisabeth /HÜBSCH/
+2 GIVN Élisabeth
+2 SURN HÜBSCH
+1 SEX F
+1 FAMS @F960023@
+1 NOTE Mère d’André Joseph Kopp. Sa parenté éventuelle avec Madeleine Hübsch reste à établir.
+1 SOUR @SCF58@
+1 SOUR @SBER23@
+0 @I960086@ INDI
+1 RESN privacy
+1 NAME Joseph Théodore /KOPP/
+2 GIVN Joseph Théodore
+2 SURN KOPP
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SCF59@
+2 SOUR @SBER24@
+1 FAMS @F960024@
+1 NOTE Josef Theodor dans la déclaration de naissance de sa fille en mars 1910.
+1 SOUR @SCF59@
+1 SOUR @SBER24@
+0 @I960087@ INDI
+1 RESN privacy
+1 NAME Catherine /KLEIN/
+2 GIVN Catherine
+2 SURN KLEIN
+1 SEX F
+1 FAMS @F960024@
+1 NOTE Katharina dans l’acte de naissance de Maria Katharina en 1910.
+1 SOUR @SCF59@
+1 SOUR @SBER24@
 0 @I970001@ INDI
 1 NAME Henri Jean Joseph /DEFESCHE/
 2 GIVN Henri Jean Joseph
@@ -22150,9 +22222,13 @@
 2 DATE 23 MAY 1921
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF49@
+2 SOUR @SCF58@
 2 SOUR @SBER1@
+2 SOUR @SBER23@
 1 SOUR @SCF49@
+1 SOUR @SCF58@
 1 SOUR @SBER1@
+1 SOUR @SBER23@
 0 @F960021@ FAM
 1 HUSB @I960069@
 1 WIFE @I960080@
@@ -22161,9 +22237,13 @@
 2 DATE 14 MAY 1934
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF55@
+2 SOUR @SCF59@
 2 SOUR @SBER8@
+2 SOUR @SBER24@
 1 SOUR @SCF55@
+1 SOUR @SCF59@
 1 SOUR @SBER8@
+1 SOUR @SBER24@
 0 @F960022@ FAM
 1 HUSB @I960068@
 1 WIFE @I960083@
@@ -22174,6 +22254,16 @@
 2 SOUR @SBER21@
 1 SOUR @SCF47@
 1 SOUR @SBER21@
+0 @F960023@ FAM
+1 HUSB @I960084@
+1 WIFE @I960085@
+1 CHIL @I960075@
+1 SOUR @SCF58@
+0 @F960024@ FAM
+1 HUSB @I960086@
+1 WIFE @I960087@
+1 CHIL @I960080@
+1 SOUR @SCF59@
 0 @F970001@ FAM
 1 HUSB @I970001@
 1 WIFE @I960019@
@@ -30892,4 +30982,16 @@
 0 @SCF57@ SOUR
 1 TITL Archives d’Alsace • Riedseltz, 4 E 400 /26, naissances de 1910, n° 5, Eugen Beringer, vue 3 à droite
 1 NOTE https://archives67.alsace.eu/ark:/78665/2059963/img:FRAD067_0098NUM40005080_03
+0 @SCF58@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 400 /23, naissances de 1895, n° 28, Andreas Josef Kopp, mariage et décès en marge, vue 15 à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059947/img:FRAD067_0098NUM40004480_15
+0 @SCF59@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, 4 E 400 /26, naissances de 1910, n° 10, Maria Katharina Kopp, mariage en marge, vue 6 à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059963/img:FRAD067_0098NUM40005080_06
+0 @SBER23@ SOUR
+1 TITL Geneanet • heimgaertner, Eva Heimgärtner, Josef Kopp, ses témoins et ses quatre filles à Riedseltz
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=josef
+0 @SBER24@ SOUR
+1 TITL Geneanet • heimgaertner, Eva Heimgärtner, Marie Catherine Kopp et Charles Beringer à Riedseltz
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=marie+catherine
 0 TRLR

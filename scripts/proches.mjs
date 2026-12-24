@@ -39,6 +39,12 @@ for (const p of people){
  profile();
  assert(!$('#profile').innerHTML.includes('undefined'),p.id);
 }
+for(const id of [960041,960062,960063,960064,960065,960066,960067,960068,960069,960070,960071,960072,960073]){
+ for(const parent of [960043,960044])assert.equal(kinship.get(id).get(parent).possible,false,id);
+}
+assert.equal(kinship.get(960075).get(960084).role,'Parents');
+assert.equal(kinship.get(960080).get(960087).role,'Parents');
+assert(!kinship.get(960080).has(960084));
 assert.equal(kinship.get(960029).get(960033).role,'Petit-fils');
 assert.equal(kinship.get(960033).get(960029).role,'Grand-père');
 assert.equal(kinship.get(960029).get(960031).role,'Enfants');

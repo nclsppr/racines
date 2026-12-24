@@ -146,25 +146,35 @@ people.extend([
  (960072,960014,False,'Mathilde','BERINGER','F',('19 JUL 1907',R),('30 OCT 1992',H),'','BER11 CF41 CF33 BER13 CF46','Née à cinq heures du matin, fille d’Aloïs Beringer et de Thérèse Jud. Le décès à Haguenau n° 683 concorde avec le registre pour la naissance. L’arbre le situait à Bischwiller.'),
  (960073,960014,False,'Eugène','BERINGER','M',('14 FEB 1910',R),('17 NOV 1993',SB),'','CF57 BER12 CF41 CF33 BER13','Eugen dans l’acte n° 5. La date de naissance et le lieu de décès du relevé se retrouvent dans le fichier des décès. L’arbre signale une fille sans la nommer ici.'),
  (960074,None,False,'Aloyse','MULLER','M',None,None,'','CF46','Son mariage du 5 février 1937 apparaît en marge de la naissance de Mathilde. La graphie Mueller reste possible.'),
- (960075,None,False,'Joseph','KOPP','M',('1895',''),('ABT 1950',''),'','CF49 BER1','Josef dans le relevé de Thérèse Beringer.'),
- (960076,960020,True,'Thérèse','KOPP','F',None,None,'','BER1 BER20 BER22','Une Thérèse Kopp est née le 29 novembre 1924 et morte le 23 juillet 2004 à Riedseltz. Ses parents restent à contrôler.'),
- (960077,960020,True,'Marie','KOPP','F',None,None,'','BER1',''),
- (960078,960020,True,'Élise','KOPP','F',None,None,'','BER1',''),
- (960079,960020,True,'Odile','KOPP','F',None,None,'','BER1',''),
- (960080,None,False,'Marie Catherine','KOPP','F',('27 MAR 1910',R),('5 OCT 1992',WI),'','CF55 BER8 BER22 BER19','Les deux prénoms et les années du relevé concordent avec le décès n° 136 de Wissembourg. Le lien éventuel avec Joseph Kopp, mari de Thérèse Beringer, reste à établir.'),
- (960081,960021,True,'Théodore Aloise François','BERINGER','M',None,None,'','BER8 CF33 BER19 BER17','L’arbre le donne fils de Charles et de Marie Catherine. Le relevé des décès de 2014 ne donne que les prénoms Théodore Aloyse. La correspondance n’est pas établie.'),
+ (960075,960023,False,'André Joseph','KOPP','M',('21 AUG 1895',R),('7 NOV 1949',R),'Cultivateur selon le relevé familial','CF58 CF49 BER1 BER23','Andreas Josef à la naissance. La marge donne le mariage avec Thérèse Beringer et le décès du 7 novembre 1949. Le greffe inscrit le décès le 11 octobre 1950.'),
+ (960076,960020,True,'Thérèse','KOPP','F',None,None,'','BER1 BER20 BER22 BER23','Une Thérèse Kopp est née le 29 novembre 1924 et morte le 23 juillet 2004 à Riedseltz. Ses parents restent à contrôler.'),
+ (960077,960020,True,'Marie','KOPP','F',None,None,'','BER1 BER23',''),
+ (960078,960020,True,'Élise','KOPP','F',None,None,'','BER1 BER23',''),
+ (960079,960020,True,'Odile','KOPP','F',None,None,'','BER1 BER23',''),
+ (960080,960024,False,'Marie Catherine','KOPP','F',('27 MAR 1910',R),('5 OCT 1992',WI),'','CF59 CF55 BER8 BER22 BER19 BER24','Maria Katharina naît à 4 h 30. La déclaration date du lendemain. Le mariage est inscrit en marge chez les deux époux. Le décès n° 136 est enregistré à Wissembourg.'),
+ (960081,960021,True,'Théodore Aloise François','BERINGER','M',None,None,'','BER8 BER24 CF33 BER19 BER17','L’arbre le donne fils de Charles et de Marie Catherine. Le relevé des décès de 2014 ne donne que les prénoms Théodore Aloyse. La correspondance n’est pas établie.'),
  (960082,None,False,'Thérèse','KÜBLER','F',None,None,'','BER12','Épouse d’Eugène dans le relevé Heimgärtner.')
 ])
 unions.extend([
  (960019,960074,960072,'5 FEB 1937',R,'CF46'),
- (960020,960075,960062,'23 MAY 1921',R,'CF49 BER1'),
- (960021,960069,960080,'14 MAY 1934',R,'CF55 BER8')
+ (960020,960075,960062,'23 MAY 1921',R,'CF49 CF58 BER1 BER23'),
+ (960021,960069,960080,'14 MAY 1934',R,'CF55 CF59 BER8 BER24')
 ])
 relations.append((960073,960082,'Épouse possible','Époux possible','BER12'))
 
 people.append((960083,None,False,'Catherine','BOGNER','F',('4 FEB 1909','Ingolsheim (Bas-Rhin)'),('4 FEB 1997',R),'','CF47 BER20 BER21','Le nom de l’épouse vient de la marge de 1901. Les lieux correspondent à ceux de Catherine Bogner née à Ingolsheim, morte à Riedseltz le jour de ses 88 ans, acte n° 6. Le rapprochement est à vérifier par le mariage.'))
 unions.append((960022,960068,960083,'15 MAY 1933','Ingolsheim (Bas-Rhin)','CF47 BER21'))
 
+people.extend([
+ (960084,None,False,'André','KOPP','M',None,None,'Cultivateur','CF58 BER23','Andreas dans la déclaration de naissance de son fils en août 1895.'),
+ (960085,None,False,'Élisabeth','HÜBSCH','F',None,None,'','CF58 BER23','Mère d’André Joseph Kopp. Sa parenté éventuelle avec Madeleine Hübsch reste à établir.'),
+ (960086,None,False,'Joseph Théodore','KOPP','M',None,None,'Cultivateur','CF59 BER24','Josef Theodor dans la déclaration de naissance de sa fille en mars 1910.'),
+ (960087,None,False,'Catherine','KLEIN','F',None,None,'','CF59 BER24','Katharina dans l’acte de naissance de Maria Katharina en 1910.')
+])
+unions.extend([
+ (960023,960084,960085,None,None,'CF58'),
+ (960024,960086,960087,None,None,'CF59')
+])
 people.extend(beauraing.people)
 unions.extend(beauraing.unions)
 relations.extend(beauraing.relations)

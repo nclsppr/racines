@@ -1269,6 +1269,10 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CF55 | [Archives d’Alsace • Riedseltz, 4 E 400 /23, naissances de 1902, n° 12, Karl Beringer, mariage et décès en marge, vue 7 à gauche](https://archives67.alsace.eu/ark:/78665/2059954/img:FRAD067_0098NUM40004760_07) | 0 |
 | CF56 | [Archives d’Alsace • Riedseltz, 4 E 400 /26, naissances de 1903, n° 25, Maria Monika Beringer, vue 13 à droite](https://archives67.alsace.eu/ark:/78665/2059956/img:FRAD067_0098NUM40004800_13) | 0 |
 | CF57 | [Archives d’Alsace • Riedseltz, 4 E 400 /26, naissances de 1910, n° 5, Eugen Beringer, vue 3 à droite](https://archives67.alsace.eu/ark:/78665/2059963/img:FRAD067_0098NUM40005080_03) | 0 |
+| CF58 | [Archives d’Alsace • Riedseltz, 4 E 400 /23, naissances de 1895, n° 28, Andreas Josef Kopp, mariage et décès en marge, vue 15 à gauche](https://archives67.alsace.eu/ark:/78665/2059947/img:FRAD067_0098NUM40004480_15) | 0 |
+| CF59 | [Archives d’Alsace • Riedseltz, 4 E 400 /26, naissances de 1910, n° 10, Maria Katharina Kopp, mariage en marge, vue 6 à gauche](https://archives67.alsace.eu/ark:/78665/2059963/img:FRAD067_0098NUM40005080_06) | 0 |
+| BER23 | [Geneanet • heimgaertner, Eva Heimgärtner, Josef Kopp, ses témoins et ses quatre filles à Riedseltz](https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=josef) | 0 |
+| BER24 | [Geneanet • heimgaertner, Eva Heimgärtner, Marie Catherine Kopp et Charles Beringer à Riedseltz](https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=marie+catherine) | 0 |
 
 ## Pistes annexes
 
