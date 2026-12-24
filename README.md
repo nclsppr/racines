@@ -4,6 +4,8 @@ Arbre généalogique de la famille Pieper et Leydinger.
 
 ## Les familles
 
+[Alain Pister au conseil municipal de Spicheren](https://racines.pieper.fr/#alain) · [Le mariage Huth et Persem](https://racines.pieper.fr/#huth) · [Les Sacksteder de Falck](https://racines.pieper.fr/#sacksteder)
+
 Chaque génération renvoie aux sources consultées. Les familles dont le lien reste incertain sont étudiées séparément. Aucune branche n’est mise en avant sur le site. Voici les liens directs vers les dossiers et leurs passages.
 
 - [Origines d’Yvette](https://racines.pieper.fr/#originesbreyer) · [Origines de Lucien](https://racines.pieper.fr/#originesleydinger) · [Les évacués de Merlebach en 1939](https://racines.pieper.fr/#civray)
@@ -33,7 +35,7 @@ Les [vingt-deux dossiers](archives/Familles.md) regroupent les photographies, le
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 156 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 32 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 156 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 34 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -52,8 +54,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 694 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 843 personnes, dont 724 fiches dans l’ascendance et 119 proches, réparties sur 402 familles
+- [Index des 720 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 849 personnes, dont 726 fiches dans l’ascendance et 123 proches, réparties sur 405 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

@@ -34,7 +34,7 @@ function modal(label,content,cls=''){A.className=cls;box.innerHTML=`<div class="
 const fact=(ico,k,desc)=>`<div class="fact">${ic(ico)}<div><small>${e(k)}</small><b>${e(desc)}</b></div></div>`;
 function profile(){
  const p=P[selected],pair=[p.father,p.mother].filter(allowed),c=Array.from(kids[selected]||[]),spouses=[...new Set(c.flatMap(i=>[P[i].father,P[i].mother].filter(n=>n&&n!==selected)))],pic=pics[selected];
- let details=[p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):'',p.occupation?fact('book','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('people','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
+ let details=[p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):'',p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):'',p.occupation?fact('book','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('people','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
  let drill=selected!==root&&pair.length;
  $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération ${p.generation} · Sosa ${selected}</div>
  <div class="portrait" style="--tone:${color[branches[selected]]}">${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>

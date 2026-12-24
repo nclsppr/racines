@@ -1,5 +1,6 @@
 let civic='https://www.freyming-merlebach.fr/',forbach='https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html',saar='https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/';
 const requests=[
+ [26,'Freyming-Merlebach','Quel Chrétien Breyer est mort en 1936 ?','Décès n° 29 à Freyming. Relever son âge, ses parents et le nom de son épouse.','État civil de Freyming-Merlebach',civic],
  [25,'Freyming-Merlebach','Les parents de Sophie à sa naissance','Merlebach, 19 avril 1913. Vérifier la graphie du nom de la mère et le domicile des parents.','État civil de Freyming-Merlebach',civic],
  [17,'Forbach','La filiation d’Irène Hewener née Leydinger','Décès n° 86 du 16 février 2015. Comparer les noms des parents à ceux de Lucien.','État civil de Forbach',forbach],
  [16,'Poitiers · Archives de la Vienne','Merlebach et les évacués de 1939','Comparer les deux dossiers Nicolas Kupper, puis vérifier les foyers Breyer, Walter et Leidinger.','Archives départementales de la Vienne',S.EV5.url],
@@ -219,6 +220,16 @@ Je souhaite comparer les filiations de Sophie et de Rose Walter. Pourriez-vous m
 À défaut, le nom de naissance de sa mère, les prénoms, âges, professions et lieux d’origine de ses parents ainsi que les éventuelles mentions marginales me seraient très utiles.
 
 Merci de me prévenir avant tout frais.
+
+Bien cordialement,
+Nicolas Pieper`);
+data.letters.push(`Objet — Freyming, décès n° 29 du 15 juin 1936
+
+Madame, Monsieur,
+
+La table des décès de Freyming indique un Chrétien Breyer le 15 juin 1936, acte n° 29. Pourriez-vous me transmettre une copie de cet acte ou me préciser les prénoms, l’âge, le lieu de naissance du défunt, les noms de ses parents et de son épouse éventuelle ?
+
+Je cherche à distinguer deux homonymes et à vérifier si le défunt était le mari de Joséphine Sabine Trunzler. Merci de me prévenir avant tout frais.
 
 Bien cordialement,
 Nicolas Pieper`);

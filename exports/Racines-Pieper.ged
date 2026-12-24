@@ -909,7 +909,10 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le 19 juin 1903, Christian Breyer, mineur à Falck, signe la déclaration de naissance de son fils Karl Johann. Son nom est écrit Breijer en 1907 à Heerlen. Son mariage à Wadgassen et ses parents viennent de l’arbre de Luca Breyer
-2 CONC . La filiation de Guillaume reste à vérifier dans le mariage de Merlebach.
+2 CONC . La filiation de Guillaume reste à vérifier dans le mariage de Merlebach. Deux décès à vérifier à Freyming, Brayer en 1919 et Breyer en 1936. La table ne permet pas de choisir.
+1 SOUR @SBR31@
+1 SOUR @SBR32@
+1 SOUR @SBR33@
 1 SOUR @SBR29@
 1 SOUR @SBR30@
 1 SOUR @SFI21@
@@ -3189,23 +3192,27 @@
 1 BIRT
 2 DATE 29 NOV 1767
 2 PLAC Ormersviller
-2 SOUR @SHB177@
+2 SOUR @SVH2@
 1 DEAT
 2 DATE 26 NOV 1828
 2 PLAC Ormersviller
 2 SOUR @SOR4@
 2 SOUR @SKA7@
 2 SOUR @SKA6@
+1 BAPM
+2 DATE 30 NOV 1767
+2 PLAC Ormersviller
+2 SOUR @SVH2@
 1 FAMC @F177@
-2 STAT challenged
 1 FAMS @F88@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Cécile Huth, aussi appelée Houth, accompagne sa fille Catherine à son mariage en 1814. Toutes deux signent d’une croix. Cécile meurt chez elle à huit heures du matin le 26 novembre 1828. Son gendre déclare le décès. Le père d
-2 CONC e Cécile est appelé Jean Georges, sa mère Élisabeth. Son âge déclaré de 62 ans diffère d’un an de celui attendu selon Betting.
+1 NOTE Née le 29 novembre 1767, Marie Cécile Huth reçoit le lendemain les prénoms de sa marraine d’Epping. Le père et le parrain signent. En 1814, Cécile et sa fille Catherine font toutes deux une croix au mariage de Catherine. Le 26 no
+2 CONC vembre 1828 à huit heures du matin, Cécile meurt chez elle, trois jours avant ses 61 ans. Son gendre déclare le décès. Le registre lui donne 62 ans.
+1 SOUR @SVH2@
+1 SOUR @SVH1@
+1 SOUR @SOR4@
 1 SOUR @SOR1@
 1 SOUR @SOR3@
-1 SOUR @SOR4@
 1 SOUR @SKA7@
 1 SOUR @SKA6@
 1 SOUR @SHB177@
@@ -4354,19 +4361,27 @@
 2 GIVN Jean Georges
 2 SURN HUTH
 1 SEX M
-1 BIRT
-2 DATE 5 JUL 1740
-2 PLAC Epping
-2 SOUR @SHB354@
 1 DEAT
 2 DATE 29 MAR 1802
 2 SOUR @SHB354@
+1 BAPM
+2 DATE 5 JUL 1740
+2 PLAC Epping
+2 SOUR @SVH3@
+1 OCCU Laboureur
+2 DATE 1767
+2 PLAC Ormersviller
+2 SOUR @SVH1@
+2 SOUR @SVH2@
 1 FAMC @F354@
-2 STAT challenged
 1 FAMS @F177@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Le baptême du 5 juillet 1740 situe sa famille à Epping. Le jour exact de sa naissance reste à vérifier. À son mariage, Jean Georges, 23 ans, est assisté de son oncle Michel, son tuteur, et de son frère Nicolas, tailleur à Volmuns
+2 CONC ter. Il signe le mariage et le baptême de sa fille.
+1 SOUR @SVH3@
+1 SOUR @SVH5@
+1 SOUR @SVH1@
+1 SOUR @SVH2@
 1 SOUR @SOR4@
 1 SOUR @SHB354@
 1 SOUR @SHB177@
@@ -4377,20 +4392,23 @@
 2 GIVN Anne Élisabeth
 2 SURN PERSEM
 1 SEX F
-1 BIRT
-2 DATE 3 MAY 1740
-2 PLAC Ormersviller
-2 SOUR @SHB355@
 1 DEAT
 2 DATE 29 JAN 1774
 2 PLAC Ormersviller
 2 SOUR @SHB355@
+1 BAPM
+2 DATE 3 MAY 1740
+2 PLAC Ormersviller
+2 SOUR @SVH4@
 1 FAMC @F355@
-2 STAT challenged
 1 FAMS @F177@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Le baptême du 3 mai 1740 situe sa famille à Ormersviller. Le jour exact de sa naissance reste à vérifier. En 1763, Anne Élisabeth fait une croix à son mariage. Ses oncles Jean Schwartz, maçon, et Pierre Wendel, laboureur, font par
+2 CONC tie des témoins.
+1 SOUR @SVH4@
+1 SOUR @SVH6@
+1 SOUR @SVH1@
+1 SOUR @SVH2@
 1 SOUR @SOR4@
 1 SOUR @SHB355@
 1 SOUR @SHB177@
@@ -5766,12 +5784,16 @@
 2 DATE 2 APR 1762
 2 PLAC Epping
 2 SOUR @SHB708@
+1 OCCU Laboureur
+2 PLAC Epping
+2 SOUR @SVH1@
 1 FAMC @F708@
-2 STAT challenged
 1 FAMS @F354@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Ses parents figurent dans son acte de mariage à Volmunster. Les dates de naissance et de décès sont celles du relevé de Hubert Betting.
+1 SOUR @SVH5@
+1 SOUR @SVH3@
+1 SOUR @SVH1@
 1 SOUR @SHB708@
 1 SOUR @SHB354@
 1 SOUR @SHB1416@
@@ -5789,11 +5811,12 @@
 2 DATE 10 MAR 1762
 2 SOUR @SHB709@
 1 FAMC @F709@
-2 STAT challenged
 1 FAMS @F354@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Ses parents figurent dans son acte de mariage à Volmunster. Les dates de naissance et de décès sont celles du relevé de Hubert Betting.
+1 SOUR @SVH5@
+1 SOUR @SVH3@
+1 SOUR @SVH1@
 1 SOUR @SHB709@
 1 SOUR @SHB354@
 1 SOUR @SHB1418@
@@ -5811,14 +5834,18 @@
 2 DATE 14 SEP 1763
 2 PLAC Ormersviller
 2 SOUR @SHB710@
+1 OCCU Laboureur
+2 PLAC Ormersviller
+2 SOUR @SVH1@
 1 OCCU Cordonnier
 2 SOUR @SHB710@
 1 FAMC @F710@
-2 STAT challenged
 1 FAMS @F355@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Déjà décédé au mariage de sa fille en 1763, il y est dit laboureur. Le relevé de Hubert Betting mentionne le métier de cordonnier.
+1 SOUR @SVH6@
+1 SOUR @SVH4@
+1 SOUR @SVH1@
 1 SOUR @SHB710@
 1 SOUR @SHB355@
 1 SOUR @SHB1420@
@@ -5837,11 +5864,12 @@
 2 PLAC Ormersviller
 2 SOUR @SHB711@
 1 FAMC @F711@
-2 STAT challenged
 1 FAMS @F355@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Ses parents figurent dans son acte de mariage à Volmunster. Les dates de naissance et de décès sont celles du relevé de Hubert Betting.
+1 SOUR @SVH6@
+1 SOUR @SVH4@
+1 SOUR @SVH1@
 1 SOUR @SHB711@
 1 SOUR @SHB355@
 1 SOUR @SHB1422@
@@ -6114,6 +6142,11 @@
 1 FAMS @F385@
 1 NOTE Décédée avant le mariage de sa fille Anne, auquel assiste son frère Gaspard, laboureur de Falck. Son nom est aussi écrit Sacksteder. Elle meurt à deux heures de l’après-midi. L’âge déclaré de 56 ans ne permet pas de choisi
 2 CONC r entre les deux sœurs proposées dans une généalogie. Son frère Jean Nicolas Sackstetter est maréchal-ferrant et son fils Jean Nicolas Possert tisserand.
+1 SOUR @STE27@
+1 SOUR @STE28@
+1 SOUR @STE31@
+1 SOUR @STE34@
+1 SOUR @STE35@
 1 SOUR @STE22@
 1 SOUR @STE21@
 1 SOUR @STE19@
@@ -7346,6 +7379,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SVH5@
 1 SOUR @SHB1416@
 1 SOUR @SHB708@
 1 SOUR @SHB2832@
@@ -7369,6 +7403,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SVH5@
 1 SOUR @SHB1417@
 1 SOUR @SHB708@
 1 SOUR @SHB2834@
@@ -7392,6 +7427,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SVH5@
 1 SOUR @SHB1418@
 1 SOUR @SHB709@
 1 SOUR @SHB2836@
@@ -7415,6 +7451,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SVH5@
 1 SOUR @SHB1419@
 1 SOUR @SHB709@
 1 SOUR @SHB2838@
@@ -7438,6 +7475,7 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Jacques Persem chez Betting, Botzung (Persem) chez Braun Courtot, Berson dans la transcription du mariage. La date et le nom de sa femme permettent de comparer ces trois graphies. Le lieu de naissance reste ouvert, le relevé le dit orig
 2 CONC inaire de Weiskirch.
+1 SOUR @SVH6@
 1 SOUR @SBK1@
 1 SOUR @SBK2@
 1 SOUR @SHB1420@
@@ -7459,6 +7497,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Anne dans le relevé du mariage, Catherine dans l’arbre Betting. Les années proposées pour ses parents posent un problème de chronologie. Ne pas s’appuyer sur ces âges pour remonter plus loin.
+1 SOUR @SVH6@
 1 SOUR @SBK1@
 1 SOUR @SHB1421@
 1 SOUR @SHB710@
@@ -7483,6 +7522,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SVH6@
 1 SOUR @SHB1422@
 1 SOUR @SHB711@
 1 SOUR @SHB2844@
@@ -7506,6 +7546,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SVH6@
 1 SOUR @SHB1423@
 1 SOUR @SHB711@
 1 SOUR @SHB2846@
@@ -7782,8 +7823,15 @@
 2 GIVN François
 2 SURN SACKSTETTER
 1 SEX M
+1 FAMC @F1542@
+2 STAT challenged
 1 FAMS @F771@
-1 NOTE Le mariage de leur fille en 1754 situe le couple à Falck.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le mariage de 1721 ne nomme pas les parents. Le baptême d’un François à Falck en 1692 est compatible. Le mariage de sa fille en 1754 donne le nom de sa femme. Elle est veuve en 1764.
+1 SOUR @STE27@
+1 SOUR @STE28@
+1 SOUR @STE29@
+1 SOUR @STE32@
 1 SOUR @STE21@
 1 SOUR @STE22@
 0 @I1543@ INDI
@@ -7791,8 +7839,20 @@
 2 GIVN Gertrude
 2 SURN ALTMEYER
 1 SEX F
+1 DEAT
+2 DATE 19 AUG 1764
+2 PLAC Falck
+2 SOUR @STE28@
+1 BURI
+2 DATE 20 AUG 1764
+2 PLAC Falck
+2 SOUR @STE28@
 1 FAMS @F771@
-1 NOTE Le mariage de leur fille en 1754 situe le couple à Falck.
+1 NOTE Gertrude Altmaier épouse François Sacksteder. Veuve, elle meurt le 19 août 1764. Gaspard Sacksteder assiste à la sépulture le lendemain. À vérifier sur un second exemplaire, le baptême de décembre 1701 est très pâle.
+1 SOUR @STE27@
+1 SOUR @STE28@
+1 SOUR @STE30@
+1 SOUR @STE33@
 1 SOUR @STE21@
 1 SOUR @STE22@
 0 @I1800@ INDI
@@ -9267,6 +9327,25 @@
 1 SOUR @STE11@
 1 SOUR @STE5@
 1 SOUR @STE15@
+0 @I3084@ INDI
+1 NAME Benoît /SACKSTEDER/
+2 GIVN Benoît
+2 SURN SACKSTEDER
+1 SEX M
+1 FAMS @F1542@
+1 NOTE Parent de François au baptême de 1692. Il reste à établir que cet enfant est bien le marié du 22 janvier 1721.
+1 SOUR @STE29@
+1 SOUR @STE27@
+1 SOUR @STE32@
+0 @I3085@ INDI
+1 NAME Catherine
+2 GIVN Catherine
+1 SEX F
+1 FAMS @F1542@
+1 NOTE Parent de François au baptême de 1692. Il reste à établir que cet enfant est bien le marié du 22 janvier 1721.
+1 SOUR @STE29@
+1 SOUR @STE27@
+1 SOUR @STE32@
 0 @I3600@ INDI
 1 NAME François /FRICHE/
 2 GIVN François
@@ -11460,6 +11539,7 @@
 1 SOUR @SLY51@
 1 SOUR @SLY9@
 1 SOUR @SLY60@
+1 SOUR @SPI1@
 0 @I930005@ INDI
 1 NAME Robert Joseph /PISTER/
 2 GIVN Robert Joseph
@@ -11478,6 +11558,71 @@
 1 NOTE L’avis cite son fils déjà décédé, sa belle-fille Claudine Pister née Wolf et ses petits-enfants Sandra et Yannick Pister.
 1 SOUR @SLY51@
 1 SOUR @SLY59@
+1 SOUR @SPI1@
+0 @I930022@ INDI
+1 NAME Alain Robert /PISTER/
+2 GIVN Alain Robert
+2 SURN PISTER
+1 SEX M
+1 BIRT
+2 DATE 8 MAR 1958
+2 PLAC Metz
+2 SOUR @SPI2@
+1 DEAT
+2 DATE 4 JAN 2016
+2 PLAC Spicheren
+2 SOUR @SPI2@
+2 SOUR @SPI1@
+1 OCCU Conseiller municipal
+2 DATE FROM 1989 TO 2016
+2 PLAC Spicheren
+2 SOUR @SPI1@
+2 SOUR @SPI3@
+2 SOUR @SPI4@
+2 SOUR @SPI5@
+1 OCCU Conseiller délégué aux travaux
+2 DATE FROM 2008 TO 2014
+2 PLAC Spicheren
+2 SOUR @SPI3@
+1 FAMC @F930002@
+1 FAMS @F930007@
+1 FAMS @F930008@
+1 NOTE Le bulletin de Spicheren reproduit son portrait à la page 2. Sa famille et la municipalité publient deux avis le 7 janvier 2016.
+1 SOUR @SPI1@
+1 SOUR @SPI2@
+1 SOUR @SPI3@
+1 SOUR @SPI4@
+1 SOUR @SPI5@
+1 SOUR @SLY51@
+0 @I930023@ INDI
+1 RESN privacy
+1 NAME Claudine /WOLF/
+2 GIVN Claudine
+2 SURN WOLF
+1 SEX F
+1 FAMS @F930007@
+1 SOUR @SPI1@
+1 SOUR @SLY51@
+0 @I930024@ INDI
+1 RESN privacy
+1 NAME Sandra /PISTER/
+2 GIVN Sandra
+2 SURN PISTER
+1 SEX F
+1 FAMC @F930008@
+1 NOTE L’avis d’Alain cite ses deux enfants. Celui de Robert reprend les mêmes prénoms parmi ses petits-enfants. La filiation maternelle reste à documenter.
+1 SOUR @SPI1@
+1 SOUR @SLY51@
+0 @I930025@ INDI
+1 RESN privacy
+1 NAME Yannick /PISTER/
+2 GIVN Yannick
+2 SURN PISTER
+1 SEX M
+1 FAMC @F930008@
+1 NOTE L’avis d’Alain cite ses deux enfants. Celui de Robert reprend les mêmes prénoms parmi ses petits-enfants. La filiation maternelle reste à documenter.
+1 SOUR @SPI1@
+1 SOUR @SLY51@
 0 @I930006@ INDI
 1 RESN privacy
 1 NAME Elfriede /LEYDINGER/
@@ -13046,11 +13191,30 @@
 0 @F930002@ FAM
 1 HUSB @I930005@
 1 WIFE @I930004@
+1 CHIL @I930022@
 1 MARR Y
 2 SOUR @SLY51@
 2 SOUR @SLY9@
+2 SOUR @SPI1@
 1 SOUR @SLY51@
 1 SOUR @SLY9@
+1 SOUR @SPI1@
+0 @F930007@ FAM
+1 RESN privacy
+1 HUSB @I930022@
+1 WIFE @I930023@
+1 MARR Y
+2 SOUR @SPI1@
+2 SOUR @SLY51@
+1 SOUR @SPI1@
+1 SOUR @SLY51@
+0 @F930008@ FAM
+1 RESN privacy
+1 HUSB @I930022@
+1 CHIL @I930024@
+1 CHIL @I930025@
+1 SOUR @SPI1@
+1 SOUR @SLY51@
 0 @F930003@ FAM
 1 RESN privacy
 1 HUSB @I930007@
@@ -13290,6 +13454,9 @@
 1 SOUR @SFI23@
 1 SOUR @SBR29@
 1 SOUR @SNL1@
+1 SOUR @SBR31@
+1 SOUR @SBR32@
+1 SOUR @SBR33@
 1 SOUR @SBR29@
 1 SOUR @SBR30@
 1 SOUR @SFI21@
@@ -14040,6 +14207,8 @@
 1 SOUR @SHB176@
 1 SOUR @SHB352@
 1 SOUR @SHB353@
+1 SOUR @SVH2@
+1 SOUR @SVH1@
 1 SOUR @SOR4@
 1 SOUR @SHB177@
 1 SOUR @SHB354@
@@ -14358,14 +14527,21 @@
 1 MARR
 2 DATE 8 NOV 1763
 2 PLAC Volmunster
+2 SOUR @SVH1@
 2 SOUR @SHB354@
 2 SOUR @SHB355@
-2 SOUR @SHB177@
+2 NOTE Le prêtre inscrit les fiançailles le 8 novembre puis écrit le même jour huit octobre pour la bénédiction. Les trois bans, publiés en octobre, rendent novembre plus vraisemblable.
+1 SOUR @SVH3@
+1 SOUR @SVH5@
+1 SOUR @SVH1@
+1 SOUR @SVH2@
 1 SOUR @SOR4@
 1 SOUR @SHB354@
 1 SOUR @SHB177@
 1 SOUR @SHB708@
 1 SOUR @SHB709@
+1 SOUR @SVH4@
+1 SOUR @SVH6@
 1 SOUR @SHB355@
 1 SOUR @SHB710@
 1 SOUR @SHB711@
@@ -14723,9 +14899,10 @@
 1 MARR
 2 DATE 8 MAR 1734
 2 PLAC Volmunster
-2 SOUR @SHB708@
-2 SOUR @SHB709@
-2 SOUR @SHB354@
+2 SOUR @SVH5@
+1 SOUR @SVH5@
+1 SOUR @SVH3@
+1 SOUR @SVH1@
 1 SOUR @SHB708@
 1 SOUR @SHB354@
 1 SOUR @SHB1416@
@@ -14740,9 +14917,10 @@
 1 MARR
 2 DATE 12 FEB 1737
 2 PLAC Volmunster
-2 SOUR @SHB710@
-2 SOUR @SHB711@
-2 SOUR @SHB355@
+2 SOUR @SVH6@
+1 SOUR @SVH6@
+1 SOUR @SVH4@
+1 SOUR @SVH1@
 1 SOUR @SHB710@
 1 SOUR @SHB355@
 1 SOUR @SHB1420@
@@ -14847,6 +15025,11 @@
 1 SOUR @STE22@
 1 SOUR @STE24@
 1 SOUR @STE16@
+1 SOUR @STE27@
+1 SOUR @STE28@
+1 SOUR @STE31@
+1 SOUR @STE34@
+1 SOUR @STE35@
 1 SOUR @STE23@
 0 @F450@ FAM
 1 HUSB @I900@
@@ -15142,6 +15325,7 @@
 2 SOUR @SHB1416@
 2 SOUR @SHB1417@
 2 SOUR @SHB708@
+1 SOUR @SVH5@
 1 SOUR @SHB1416@
 1 SOUR @SHB708@
 1 SOUR @SHB2832@
@@ -15159,6 +15343,7 @@
 2 SOUR @SHB1418@
 2 SOUR @SHB1419@
 2 SOUR @SHB709@
+1 SOUR @SVH5@
 1 SOUR @SHB1418@
 1 SOUR @SHB709@
 1 SOUR @SHB2836@
@@ -15175,6 +15360,7 @@
 2 PLAC Volmunster
 2 SOUR @SBK1@
 2 SOUR @SHB710@
+1 SOUR @SVH6@
 1 SOUR @SBK1@
 1 SOUR @SBK2@
 1 SOUR @SHB1420@
@@ -15188,6 +15374,7 @@
 1 HUSB @I1422@
 1 WIFE @I1423@
 1 CHIL @I711@
+1 SOUR @SVH6@
 1 SOUR @SHB1422@
 1 SOUR @SHB711@
 1 SOUR @SHB2844@
@@ -15292,8 +15479,18 @@
 1 HUSB @I1542@
 1 WIFE @I1543@
 1 CHIL @I771@
+1 MARR
+2 DATE 22 JAN 1721
+2 PLAC Falck
+2 SOUR @STE27@
+1 SOUR @STE27@
+1 SOUR @STE28@
+1 SOUR @STE29@
+1 SOUR @STE32@
 1 SOUR @STE21@
 1 SOUR @STE22@
+1 SOUR @STE30@
+1 SOUR @STE33@
 0 @F900@ FAM
 1 HUSB @I1800@
 1 WIFE @I1801@
@@ -15684,6 +15881,13 @@
 1 SOUR @STE11@
 1 SOUR @STE5@
 1 SOUR @STE15@
+0 @F1542@ FAM
+1 HUSB @I3084@
+1 WIFE @I3085@
+1 CHIL @I1542@
+1 SOUR @STE29@
+1 SOUR @STE27@
+1 SOUR @STE32@
 0 @F1800@ FAM
 1 HUSB @I3600@
 1 WIFE @I3601@
@@ -18525,4 +18729,82 @@
 0 @SRM22@ SOUR
 1 TITL Geneanet • Gérard Birg, Vincent Rimlinger
 1 NOTE https://gw.geneanet.org/birggerard1?lang=en&n=rimlinger&p=vincent
+0 @SVH1@ SOUR
+1 TITL AD Moselle • Volmunster, mariage Huth et Persem, 1763, en bas à droite. Les bans sont publiés les 16, 23 et 30 octobre · 9 NUM /735ED1E6, vue 15
+1 NOTE https://www.archives57.com/ark:/23948/1473212.1829560/dao/0/15
+0 @SVH2@ SOUR
+1 TITL AD Moselle • Volmunster, baptême de Marie Cécile Huth, née le 29 novembre 1767 à Ormersviller, baptisée le 30, deuxième acte à gauche · 9 NUM /735ED1E6, vue 96
+1 NOTE https://www.archives57.com/ark:/23948/1473212.1829560/dao/0/96
+0 @STE27@ SOUR
+1 TITL AD Moselle • Falck, mariage de François Sacksteder et Gertrude Altmaier le 22 janvier 1721, en haut à droite · 9 NUM /208ED/GG1, vue 83
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/83
+0 @STE28@ SOUR
+1 TITL AD Moselle • Falck, sépulture de Gertrude Altmeyer, veuve de François Sacksteder le 20 août 1764, n° 24 à droite · 9 NUM /208ED/GG2, vue 168
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/168
+0 @STE29@ SOUR
+1 TITL AD Moselle • Falck, baptême de François, fils de Benoît Sacksteder et de Catherine, le 14 septembre 1692, n° 40 · 9 NUM /208ED/GG1, vue 7
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/7
+0 @STE30@ SOUR
+1 TITL AD Moselle • Falck, baptême du 11 décembre 1701, n° 152, encre pâle, lecture à contrôler · 9 NUM /208ED/GG1, vue 26
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/26
+0 @STE31@ SOUR
+1 TITL AD Moselle • Falck, baptême d’une fille de François Sacksteder le 22 février 1737 en bas à droite · 9 NUM /208ED/GG1, vue 74
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/74
+0 @STE32@ SOUR
+1 TITL Geneanet • Édouard Jacobs, François Sacksteder
+1 NOTE https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&p=francois
+0 @STE33@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Gertrude Altmayer
+1 NOTE https://gw.geneanet.org/ejacobs?lang=en&n=altmayer&p=gertrude
+0 @STE34@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Marguerite Sacksteder, née en 1724
+1 NOTE https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&oc=5&p=marguerite
+0 @STE35@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Anne Marguerite Sacksteder, née en 1737
+1 NOTE https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&oc=1&p=anne+marguerite
+0 @SBR31@ SOUR
+1 TITL AD Moselle • Freyming, décès de Chrétien Breyer le 15 juin 1936 n° 29, de Paul Breyer en 1934 et de deux Philippe en 1936 et 1938 · 9 NUM /8E243, vue 374
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/374
+0 @SBR32@ SOUR
+1 TITL AD Moselle • Freyming, décès de Chrétien Brayer le 4 mars 1919 n° 28 et de Charles Breyer le 10 décembre 1918 n° 141 · 9 NUM /8E243, vue 204
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/204
+0 @SBR33@ SOUR
+1 TITL AD Moselle • Freyming, décès de Paul Breyer, 21 décembre 1945, n° 147 · 9 NUM /8E243, vue 505
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/505
+0 @SBR34@ SOUR
+1 TITL AD Moselle • Merlebach, naissances Lucas, Marcel en 1947 et Jocelyne en 1949, page de gauche · 9 NUM /8E462, vue 462
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/462
+0 @SPI1@ SOUR
+1 TITL Le Républicain Lorrain • Spicheren, deux avis pour Alain Pister, 7 janvier 2016, réf. 915995800_LRL et 915980800_LRL
+1 NOTE https://www.libramemoria.com/defunts/pister-alain/2cc68b13f6fb4faabce0289000819d94
+0 @SPI2@ SOUR
+1 TITL Fichier des décès • Spicheren, Alain Robert Pister, 4 janvier 2016, n° 1
+1 NOTE https://www.acte-deces.fr/acte-de-deces-spicheren-2016
+0 @SPI3@ SOUR
+1 TITL Commune de Spicheren • Bulletin 2015–2016, portrait et hommage à Alain Pister, page 2 imprimée, vue 3 du PDF
+1 NOTE https://www.spicheren.com/_files/ugd/e4b1a3_79c221e3d65445b19fd29b0c00419c0c.pdf#page=3
+0 @SPI4@ SOUR
+1 TITL Ministère de l’Intérieur • Spicheren, élections municipales de 2008, section 2
+1 NOTE https://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales_2008/057/057659SN02.php
+0 @SPI5@ SOUR
+1 TITL Ministère de l’Intérieur • Élections municipales de 2014, liste Spicheren ensemble
+1 NOTE https://www.archives-resultats-elections.interieur.gouv.fr/resultats/MN2014/057/C1057659L001.php
+0 @SBR35@ SOUR
+1 TITL AD Moselle • Merlebach, décès de Marcel Lucas le 11 juillet 1947, n° 60, en bas à droite · 9 NUM /8E462, vue 535
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/535
+0 @SBR36@ SOUR
+1 TITL Fichier des décès • Juliette Breyer, née à Merlebach le 9 novembre 1924, décès à Creutzwald le 3 juillet 2008, n° 90
+1 NOTE https://deces.matchid.io/id/flFgchf_vQkZ
+0 @SVH3@ SOUR
+1 TITL AD Moselle • Volmunster, Jean Georges Huth, baptême n° 3355 du 5 juillet 1740, Epping · 9 NUM /735ED1E4, vue 6
+1 NOTE https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/6
+0 @SVH4@ SOUR
+1 TITL AD Moselle • Volmunster, Anne Élisabeth Persem, baptême n° 3340 du 3 mai 1740, Ormersviller · 9 NUM /735ED1E4, vue 4
+1 NOTE https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/4
+0 @SVH5@ SOUR
+1 TITL AD Moselle • Volmunster, Nicolas Huth et Marie Madeleine Huller, mariage n° 2742 du 8 mars 1734, en bas à gauche · 9 NUM /735ED1E3, vue 101
+1 NOTE https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/101
+0 @SVH6@ SOUR
+1 TITL AD Moselle • Volmunster, Nicolas Persem et Odile Klein, mariage n° 3189 du 12 février 1737, en bas à gauche · 9 NUM /735ED1E3, vue 161
+1 NOTE https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/161
 0 TRLR

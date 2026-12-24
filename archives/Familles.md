@@ -106,9 +106,9 @@ Sources · [BR16](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/19
 
 ### Une Juliette au mariage de 1946
 
-Le 26 avril 1946, Marcel Lucas épouse Juliette Breyer à Merlebach, acte n° 27. Il faut relever la naissance de l’épouse dans le corps du mariage pour la comparer à celle de 1924. Ce mariage pourrait alors fournir les noms des deux parents de Juliette.
+Le 26 avril 1946, Marcel Lucas épouse Juliette Breyer à Merlebach, acte n° 27. Il faut relever la naissance de l’épouse dans le corps du mariage pour la comparer à celle de 1924. Ce mariage pourrait alors fournir les noms des deux parents de Juliette. Les tables de Merlebach mentionnent ensuite Marcel Lucas à la naissance en mars 1947 et au décès en juillet. S’agit-il du même Marcel ? L’acte de décès n° 60 devrait donner son âge. Une Jocelyne Lucas naît en 1949. Les tables ne nomment aucun des parents de ces enfants.
 
-Sources · [BR19](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/499) · [BR2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257)
+Sources · [BR19](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/499) · [BR2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) · [BR34](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/462) · [BR35](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/535) · [BR36](https://deces.matchid.io/id/flFgchf_vQkZ)
 
 ### Catherine Irène Breyer
 
@@ -1074,6 +1074,12 @@ Le 8 février 1718 à Téterchen, Pierre, fils d’Albert Leidinger et Catherine
 
 Sources · [TE5](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) · [TE11](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/14) · [TE15](https://gw.geneanet.org/hbetting?lang=en&n=crauser&p=elisabeth) · [TE20](https://gw.geneanet.org/bernardbillet?lang=en&n=leidinger&p=madeleine) · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean)
 
+### Deux sœurs pour un seul décès
+
+François Sacksteder et Gertrude Altmaier se marient à Falck le 22 janvier 1721. L’acte ne nomme pas leurs parents. Un François, fils de Benoît et Catherine, avait reçu le baptême au village le 14 septembre 1692. Il pourrait s’agir du marié. Le mariage de 1754 donne bien François et Gertrude pour parents de Marguerite. Mais laquelle de leurs filles est-elle ? Édouard Jacobs associe le même décès du 12 mars 1785 à Marguerite, née en 1724, et à Anne Marguerite, née en 1737. On garde le nom de l’épouse de Gaspard sans lui attribuer l’un des deux baptêmes. Gertrude meurt veuve le 19 août 1764. Gaspard Sacksteder assiste à son enterrement le lendemain.
+
+Sources · [TE27](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/83) · [TE29](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/7) · [TE21](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/101) · [TE22](https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/28) · [TE34](https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&oc=5&p=marguerite) · [TE35](https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&oc=1&p=anne+marguerite) · [TE31](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/74) · [TE28](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/168) · [TE30](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/26) · [TE32](https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&p=francois) · [TE33](https://gw.geneanet.org/ejacobs?lang=en&n=altmayer&p=gertrude)
+
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
 De Suzanne Bonhomme à deux foyers situés vers 1590. En suivant sa mère, on retrouve aussi les meuniers de Ditschwiller.
@@ -1208,9 +1214,9 @@ Sources · [LY46](https://www.libramemoria.com/defunts/hewener-irene/7654701e9ba
 
 ### Anne Rose Leydinger et Robert Pister
 
-Anne est inscrite le 15 avril 1933 à Merlebach, n° 79. L’index des décès et l’avis de 2025 la retrouvent sous les prénoms Anne Rose et le nom d’épouse Pister. Robert Joseph Pister, né le 25 juin 1929 à Freyming, est mort à Stiring-Wendel le 16 avril 2017. Son avis nomme son épouse Anne née Leydinger, évoque son fils déjà décédé et cite sa belle-fille Claudine Pister née Wolf. Sandra Pister, accompagnée de Marc, et Yannick Pister figurent à la génération des petits-enfants. Anne est morte à Forbach le 16 février 2025. Son acte n° 101 permettrait de vérifier si elle est la sœur de Lucien.
+Anne est inscrite le 15 avril 1933 à Merlebach, n° 79. L’index des décès et l’avis de 2025 la retrouvent sous les prénoms Anne Rose et le nom d’épouse Pister. Robert Joseph Pister, né le 25 juin 1929 à Freyming, est mort à Stiring-Wendel le 16 avril 2017. Le fils que son avis évoque sans le nommer est Alain Robert Pister, né à Metz le 8 mars 1958, mort à Spicheren le 4 janvier 2016. L’avis d’Alain nomme ses parents Robert et Anne, son épouse Claudine Wolf et ses enfants Sandra et Yannick. Sandra Pister, accompagnée de Marc, et Yannick Pister figurent à la génération des petits-enfants. Anne est morte à Forbach le 16 février 2025. Son acte n° 101 permettrait de vérifier si elle est la sœur de Lucien.
 
-Sources · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [LY8](https://www.acte-deces.fr/recherche-deces-famille-leydinger) · [LY9](https://avis-de-deces.pompes-funebres-burkhard.fr/avis-de-deces/anne-rose-pister-forbach-735fd2b5) · [LY51](https://www.libramemoria.com/defunts/pister-robert/6a007a4cdbb149f789770c14624196fd) · [LY59](https://deces.matchid.io/id/6UI2rOMc58IL) · [LY60](https://deces.matchid.io/id/QNo76rFgyC3_) · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List)
+Sources · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [LY8](https://www.acte-deces.fr/recherche-deces-famille-leydinger) · [LY9](https://avis-de-deces.pompes-funebres-burkhard.fr/avis-de-deces/anne-rose-pister-forbach-735fd2b5) · [LY51](https://www.libramemoria.com/defunts/pister-robert/6a007a4cdbb149f789770c14624196fd) · [LY59](https://deces.matchid.io/id/6UI2rOMc58IL) · [LY60](https://deces.matchid.io/id/QNo76rFgyC3_) · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) · [PI1](https://www.libramemoria.com/defunts/pister-alain/2cc68b13f6fb4faabce0289000819d94) · [PI2](https://www.acte-deces.fr/acte-de-deces-spicheren-2016)
 
 ### Elfriede Leydinger et Herbert Pawlak
 
@@ -1265,6 +1271,12 @@ Sources · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p
 L’arbre Thisse cite un Alfred parmi les frères de Rose Walter, sans date. L’Insee connaît un Alfred Georges Walter né le 26 mai 1921 à Merlebach et mort le 7 décembre 2008 à Freyming-Merlebach, acte n° 361. Le prénom et la commune concordent, mais Walter est un nom courant dans le bassin houiller. Une copie intégrale de son décès donnerait les noms de ses parents. Une mère née Bruder rendrait la piste solide. Rose n’apparaît pas dans ce fichier sous son nom de naissance.
 
 Sources · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [MID1](https://deces.matchid.io/) · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219)
+
+### Alain Pister, vingt-sept ans au conseil municipal
+
+À droite de la deuxième page de son bulletin, la commune de Spicheren a placé un portrait d’Alain Pister. Élu pour la première fois en 1989, il siège au conseil jusqu’à sa mort en janvier 2016. En 2008, il est élu dès le premier tour avec 215 voix dans sa section. Pendant six ans, la commune lui confie les travaux. Son nom figure en cinquième position sur la liste Spicheren ensemble en 2014. Les deux avis du 7 janvier 2016, l’un de ses proches, l’autre de la municipalité, racontent les deux côtés de sa vie.
+
+Sources · [PI3](https://www.spicheren.com/_files/ugd/e4b1a3_79c221e3d65445b19fd29b0c00419c0c.pdf#page=3) · [PI1](https://www.libramemoria.com/defunts/pister-alain/2cc68b13f6fb4faabce0289000819d94) · [PI2](https://www.acte-deces.fr/acte-de-deces-spicheren-2016) · [PI4](https://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales_2008/057/057659SN02.php) · [PI5](https://www.archives-resultats-elections.interieur.gouv.fr/resultats/MN2014/057/C1057659L001.php) · [LY51](https://www.libramemoria.com/defunts/pister-robert/6a007a4cdbb149f789770c14624196fd)
 
 ## [Les Kupper, les Metz et les familles du pays de Bitche](https://racines.pieper.fr/#siersthal)
 
@@ -1340,15 +1352,15 @@ Sources · [HB352](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean) · 
 
 ### Cécile Houth ou Huth
 
-Le relevé de la naissance de Marie Cécile Huth à Ormersviller le 29 novembre 1767 la donne pour fille de Jean Georges Huth et d’Anne Élisabeth Persem. Le couple se serait marié le 8 novembre 1763 à Volmunster. Cécile aurait six ans à la mort de sa mère en janvier 1774. En mai, son père aurait épousé Anne Madeleine Weber. Ces dates viennent de l’arbre Betting. La graphie Houth se lit au mariage du fils de Cécile en 1831.
+Née à Ormersviller le 29 novembre 1767, Marie Cécile Huth porte les prénoms de sa marraine, une jeune fille d’Epping. Le lendemain, son père Jean Georges Huth, laboureur, et son parrain Jean Klein signent le registre. Sa marraine fait une croix. Cécile a six ans lorsque sa mère Anne Élisabeth Persem meurt, selon le relevé de janvier 1774. Au mariage de son fils en 1831, le nom apparaît sous la forme Houth. Son décès lui donne 62 ans. Le baptême montre qu’elle allait en avoir 61 trois jours plus tard.
 
-Sources · [KA7](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/17) · [KA6](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/260) · [HB177](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=1&p=marie+cecile) · [HB354](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=3&p=jean+georges) · [HB355](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=anne+elisabeth)
+Sources · [VH2](https://www.archives57.com/ark:/23948/1473212.1829560/dao/0/96) · [OR4](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/631) · [KA7](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/17) · [KA6](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/260) · [HB177](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=1&p=marie+cecile) · [HB354](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=3&p=jean+georges) · [HB355](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=anne+elisabeth)
 
 ### Deux décès à vingt-trois jours d’intervalle
 
-Le père de Jean Georges serait Nicolas Huth, né en 1710 à Epping. Son mariage avec Marie Madeleine Houlard est situé à Volmunster le 8 mars 1734. Le relevé donne ensuite deux dates rapprochées pour leurs décès, le 10 mars 1762 pour elle et le 2 avril pour lui. Les deux familles auraient vécu à Epping. Les causes des décès sont inconnues.
+Au mariage de Jean Georges Huth et Anne Élisabeth Persem, les époux ont tous deux 23 ans et ont déjà perdu leurs quatre parents. Le prêtre inscrit les fiançailles le 8 novembre 1763 puis écrit « le même jour huit octobre ». Les bans des 16, 23 et 30 octobre font retenir le 8 novembre. Michel Huth, oncle et tuteur du marié, et Nicolas Huth, son frère tailleur à Volmunster, sont présents. Le père de Jean Georges, Nicolas Huth, était laboureur à Epping. Le 8 mars 1734, à Volmunster, il épouse Marie Madeleine, dont le nom varie de Huller au mariage à Hular au baptême de Jean Georges le 5 juillet 1740. Le mariage cite les quatre parents d’Epping, Jean Michel Huth et Marie Catherine Leibham, Nicolas Hullard et Marie Élisabeth Meyer. Le relevé donne ensuite deux dates rapprochées pour leurs décès, le 10 mars 1762 pour elle et le 2 avril pour lui. Les deux familles auraient vécu à Epping. Les causes des décès sont inconnues.
 
-Sources · [HB354](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=3&p=jean+georges) · [HB708](https://gw.geneanet.org/hbetting?lang=en&n=huth&p=nicolas) · [HB709](https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=marie+madeleine)
+Sources · [VH1](https://www.archives57.com/ark:/23948/1473212.1829560/dao/0/15) · [VH3](https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/6) · [VH5](https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/101) · [HB354](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=3&p=jean+georges) · [HB708](https://gw.geneanet.org/hbetting?lang=en&n=huth&p=nicolas) · [HB709](https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=marie+madeleine)
 
 ### Le soldat de Bitche et le cloutier
 
@@ -1358,9 +1370,9 @@ Sources · [HB1416](https://gw.geneanet.org/hbetting?lang=en&n=huth&p=jean+miche
 
 ### Jacques Persem, Botzung ou Berson ?
 
-Le cordonnier Nicolas Persem aurait épousé Anne Odile Klein le 12 février 1737. Le mariage de ses parents le 8 novembre 1706 à Volmunster offre une difficulté. Chez Hubert Betting, le marié est Jacques Persem. Dominique Braun Courtot le nomme Jacques Botzung et cite un relevé qui donne Berson. La mariée est appelée Anne ou Catherine Thomas. Le relevé nomme pour pères Henri Berson et Jean Georges Thomas, déjà morts, et pour mères Anne et Madeleine Sigel. Ces divergences appellent la lecture de l’original.
+À ses noces, Anne Élisabeth est accompagnée de deux oncles, Jean Schwartz, maçon, et Pierre Wendel, laboureur. L’acte donne pour parents Nicolas Persem, laboureur, et Odile Klein. Le baptême du 3 mai 1740 précise le prénom de sa mère, Anne Odile. Au mariage du 12 février 1737, Nicolas est fils de Jacques Persem et Catherine Thomas, Odile est fille de Jean Pierre Klein et Agnès Wecker. Hubert Betting donne aussi à Nicolas le métier de cordonnier. Le mariage des parents de Nicolas le 8 novembre 1706 à Volmunster offre une difficulté. Chez Hubert Betting, le marié est Jacques Persem. Dominique Braun Courtot le nomme Jacques Botzung et cite un relevé qui donne Berson. La mariée est appelée Anne ou Catherine Thomas. Le relevé nomme pour pères Henri Berson et Jean Georges Thomas, déjà morts, et pour mères Anne et Madeleine Sigel. Ces divergences appellent la lecture de l’original.
 
-Sources · [HB355](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=anne+elisabeth) · [HB710](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=nicolas) · [HB711](https://gw.geneanet.org/hbetting?lang=en&n=klein&oc=2&p=anne+odile) · [HB1420](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=jacques) · [HB1421](https://gw.geneanet.org/hbetting?lang=en&n=thomas&oc=8&p=catherine) · [BK1](https://gw.geneanet.org/dbrauncourtot?lang=en&n=botzung+persem&p=jacques)
+Sources · [VH1](https://www.archives57.com/ark:/23948/1473212.1829560/dao/0/15) · [VH4](https://www.archives57.com/ark:/23948/1473211.1829558/dao/0/4) · [VH6](https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/161) · [HB355](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=anne+elisabeth) · [HB710](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=nicolas) · [HB711](https://gw.geneanet.org/hbetting?lang=en&n=klein&oc=2&p=anne+odile) · [HB1420](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=jacques) · [HB1421](https://gw.geneanet.org/hbetting?lang=en&n=thomas&oc=8&p=catherine) · [BK1](https://gw.geneanet.org/dbrauncourtot?lang=en&n=botzung+persem&p=jacques)
 
 ### Pourquoi la piste suisse reste séparée
 
@@ -1460,9 +1472,9 @@ Sources · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438ea
 
 ### Les enfants de Freyming
 
-Le 15 novembre 1909 puis le 18 septembre 1911, les naissances de Catherine et Paul à Freyming donnent Christian Breyer pour père et Joséphine Sabine Trunzler pour mère, d’après les relevés du Groupement des cercles généalogiques de Moselle cités par Luca Breyer. Le père serait né vers 1859. Philippe, né le 26 août 1915, apparaît aussi dans les résultats. On trouve en outre un Chrétien né en 1905 qui reste à identifier.
+Le 15 novembre 1909 puis le 18 septembre 1911, les naissances de Catherine et Paul à Freyming donnent Christian Breyer pour père et Joséphine Sabine Trunzler pour mère, d’après les relevés du Groupement des cercles généalogiques de Moselle cités par Luca Breyer. Le père serait né vers 1859. Philippe, né le 26 août 1915, apparaît aussi dans les résultats. Un autre Chrétien apparaît en 1905. Qui meurt en 1936 ? La table donne le 15 juin pour Chrétien Breyer, n° 29, et le 4 mars 1919 pour Chrétien Brayer, n° 28. Elle recense aussi deux décès de Philippe en 1936 et 1938, et deux de Paul en 1934 et 1945. Seuls les actes permettront de distinguer les homonymes.
 
-Sources · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [FI24](https://www.filae.com/search?ln=Breyer&ffn=Christian&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI25](https://www.filae.com/search?ln=Breyer&ffn=Chr%C3%A9tien&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [MID1](https://deces.matchid.io/)
+Sources · [BR31](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/374) · [BR32](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/204) · [BR33](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/505) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [FI24](https://www.filae.com/search?ln=Breyer&ffn=Christian&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI25](https://www.filae.com/search?ln=Breyer&ffn=Chr%C3%A9tien&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [MID1](https://deces.matchid.io/)
 
 ### De Holz à Wadgassen
 
