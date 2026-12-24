@@ -9,7 +9,7 @@ Le dessin de départ a été réalisé avec l’application ChatGPT en décembre
 - [Logo pour fond sombre](../public/assets/logo-fond-sombre.svg)
 - [Logo pour fond clair](../public/assets/logo-fond-clair.svg)
 - [Icône pour l’écran d’accueil](../public/assets/icone-180.png), 180 pixels
-- [Image de partage](../public/assets/partage.jpg), 1200 sur 630 pixels. Elle vient de la page d’accueil.
+- [Quatre illustrations de partage](Partage.md) reprennent le logo sur fond sombre. La [première version](../public/assets/partage.jpg) reste disponible pour les liens anciens.
 
 Dans l’en-tête, le logo est écrit directement dans `public/index.html`. Le guide du site réutilise le même tracé. Les nervures des feuilles sont masquées aux petites tailles. L’icône de l’onglet est le R seul, sans nervures.
 

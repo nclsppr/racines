@@ -292,7 +292,17 @@ h1{font-size:clamp(46px,6.3vw,104px);line-height:.88;letter-spacing:0;max-width:
 .ref>b{width:46px;flex:none;color:var(--muted);font-weight:500}
 .ref div{overflow-wrap:anywhere;min-width:0}.ref small{display:block}.ref .icon{width:14px}
 .ref a{text-decoration:none}.ref a:hover{text-decoration:underline}
-footer{display:flex;justify-content:space-between;gap:20px;padding-block:44px 34px;font-size:14px;color:var(--muted)}
+footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-block:44px 34px;font-size:14px;color:var(--muted)}
+.home-story{max-width:680px;margin:48px auto 0}
+.home-story p{font:20px/1.48 var(--read);margin-top:14px}
+.share-art{display:block;width:100%;height:auto;border-radius:var(--round)}
+#share-url{min-width:0;width:100%;flex:1 1 184px;border:1px solid var(--line);border-radius:var(--round);padding:9px 10px;background:var(--field);font-size:16px}
+#share-url:focus{outline:2px solid var(--link)}
+#share-status:not(:empty){margin-top:8px}
+.share-files{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:8px}
+.share-files a{border:1px solid var(--line);border-radius:var(--round);padding:8px 10px;font-weight:600}
+.share-files a:hover{background:var(--raised)}
+.share-files small{display:block;font-weight:400}
 footer span{display:inline-flex;gap:8px;align-items:center}
 
 /* Reading sheet */

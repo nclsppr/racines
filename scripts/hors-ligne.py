@@ -28,6 +28,7 @@ def script(match):
 
 css = re.sub(r'url\((assets/[^)]+)\)',lambda f:'url('+uri(f[1])+')',read('style.css'))
 site = read('index.html')
+site = re.sub(r'((?:href|src)=")(assets/social/[^"]+)"',lambda f:f[1]+uri(f[2])+'"',site)
 site = site.replace('<link rel="stylesheet" href="style.css">','<style>'+css+'</style>')
 site = re.sub(r'(<link [^>]*href=")(assets/[^"]+)"',lambda f:f[1]+uri(f[2])+'"',site)
 site = re.sub(r'<script src="([^"]+)"></script>',script,site)
