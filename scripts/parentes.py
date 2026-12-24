@@ -11,7 +11,7 @@ K='Kaltenhouse'
 # Pour les proches rattachés à une famille déjà présente, conserver son identifiant.
 # Identifiant, famille des parents, lien à confirmer, prénom, nom, sexe, naissance, décès, métier, sources et commentaire.
 people=[
- (960001,12,True,'Charles Jacques','LEYDINGER','M',('6 DEC 1906',ST),('6 DEC 1999','Creutzwald'),'','LY20 MV8 CB2 LY8 MID1 LY13','Karl Jakob dans la table. À Merlebach, l’acte n° 23 du 10 avril 1931 le réunit à Emma Houllé. Décédé le jour de ses 93 ans, acte n° 155.'),
+ (960001,12,True,'Charles Jacques','LEYDINGER','M',('19 FEB 1906',ST),('6 DEC 1999','Creutzwald'),'','LY20 LY105 MV8 CB2 LY8 MID1 LY13','La table des naissances donne Karl Jakob au 19 février 1906, n° 5. Le fichier des décès porte le 6 décembre 1906, même jour et même mois que le décès en 1999, n° 155. L’acte de naissance permettra de lever cette divergence. Il épouse Emma Houllé le 10 avril 1931 à Merlebach, n° 23.'),
  (960002,12,True,'François Adam','LEYDINGER','M',('24 AUG 1908','Roncourt'),('9 FEB 1994','Haguenau'),'','LY22 MV9 LY55 LY58 LY8 MID1','Franz Adam dans la table de Roncourt, acte n° 15. Le relevé du mariage dans le Bas-Rhin désigne Jean et Marguerite Mohr comme parents. Décès n° 94.'),
  (960003,12,True,'Anne','LEYDINGER','F',('23 MAR 1910',ST),('20 SEP 2003','Saint-Avold'),'','LY20 MV10 CB1 LY8 MID1 EG10','Anna dans la table de Sainte-Marie. Décès n° 316 à Saint-Avold.'),
  (960004,12,True,'Louis','LEYDINGER','M',('28 OCT 1911',ST),('4 MAY 1989',FM),'','LY20 MV11 CB1 LY8 MID1 LY14 EG9','Ludwig dans la table de Sainte-Marie. Le mariage n° 47 de Freyming est l’union probable de ce Louis avec Émilie Kaczmarek. Décès n° 142.'),

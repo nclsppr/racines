@@ -35,8 +35,8 @@ birth_refs = {1:['A'], 2:['A','G'], 3:['A'], 4:['PP1','H','B'], 5:['BR2','BR8','
 death_refs = {2:['G','F'], 4:['H'], 5:['BR8','I'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
               9:['MD3','PP6','PP7'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
 
-birth_refs.update({10:['AN1','AN5','GNF','BR11'],11:['BR12'],22:['BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
-death_refs.update({10:['MH8'],11:['BR12'],22:['KP2'],44:['KP4'],45:['KP5'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
+birth_refs.update({10:['AN1','AN5','GNF','BR11'],11:['BR12'],22:['NK1','NK2','BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
+death_refs.update({10:['MH8'],11:['BR12'],22:['NK1','NK2','NK3','KP2'],44:['KP4'],45:['KP5'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 
 marriage_refs.update({46:['SIE3'],183:['BG1','BG2','BG3','BG4'],367:['BG9','BG10','BG11','BG12'],732:['BG13','BG14','BG35','BG36'],734:['BG24','BG25'],1464:['BG15','BG16','BG32']})
 # Pour chaque événement, privilégier la notice de la personne concernée.
@@ -356,6 +356,8 @@ for n,p in ppl.items():
 birth_refs.update({46:['ESC1','SIE2'],47:['ESC1','EP47'],184:['VEC14'],368:['VEC19'],369:['VEC18'],371:['MIT1'],739:['VEC25']})
 death_refs.update({2954:['VEC44'],2955:['VEC43'],1472:['VEC38'],1473:['VEC39'],1474:['VEC41'],1475:['VEC42'],742:['MIT2'],743:['MIT3'],23:['EP23','SIE26'],47:['SIE24'],184:['VEC13'],368:['VEC16'],369:['VEC31','VEC32','VEC36'],736:['VEC17'],737:['VEC23'],738:['VEC24'],739:['VEC22'],1476:['VEC29'],1477:['VEC30'],1478:['VEC26'],1479:['EP1479','VEC28']})
 marriage_refs.update({23:['ESC1','ESC2','ESC3'],371:['MIT4','MIT5'],368:['VEC37','EP736','EP737'],184:['VEC15'],369:['VEC20','VEC21']})
+birth_refs.update({185:['EYW2','EYW1']})
+marriage_refs.update({92:['EYW1'],185:['EYW5']})
 def extra_unions(n):
     for a,b,first,second,ref in parentes.relations:
         if n==a:association(b,first,ref.split())
@@ -409,6 +411,7 @@ for n in sorted(ppl):
         raw('2 DATE 28 JUL 1938')
         text_line(2,'NOTE','Décret du 28 juillet publié au Journal officiel du 10 août 1938, page 9512. Six enfants à Merlebach.')
         cite(['JO3','JO4','JO5','JO6','JO7','JO8'],2)
+    if n==44:occupation('Journalier',['NK1','NK2'],'15 NOV 1871','Merlebach')
     if n==22:occupation('Mineur',['BR14'],'12 APR 1894','Merlebach')
     if n==24:occupation('Mineur',['LY23','LY52'],'2 JAN 1904','Sainte-Marie-aux-Chênes')
     if n==25:occupation('Domestique',['LY23'],'2 JAN 1904','Sainte-Marie-aux-Chênes')
@@ -544,6 +547,9 @@ for n in sorted(ppl):
         event('BURI','7 APR 1761','Mittersheim',['MIT2'])
         occupation('Laboureur',['MIT2'],'6 APR 1761','Mittersheim')
     if n==743:event('BURI','31 MAR 1769','Mittersheim',['MIT3'])
+    if n==185:event('BAPM','22 MAY 1783','Paroisse d’Eschwiller (Bas-Rhin)',['EYW2'])
+    if n==370:occupation('Cultivateur',['EYW2'],'22 MAY 1783','Eywiller (Bas-Rhin)')
+    if n==740:occupation('Cultivateur',['EYW5'],'8 JAN 1771','Eywiller (Bas-Rhin)')
     if n==371:event('BAPM','8 JAN 1751','Mittersheim',['MIT1'])
     if n==739:event('BAPM','15 MAY 1722','Veckersviller',['VEC25'])
     if n==2954:event('BURI','28 MAR 1750','Veckersviller',['VEC44'])
@@ -1206,7 +1212,10 @@ assert '2 STAT challenged' not in records['@I46@']
 assert '2 DATE 25 OCT 1839' in records['@I46@']
 assert '2 DATE 14 NOV 1871' in records['@F23@'] and '2 SOUR @SESC1@' in records['@F23@']
 assert '2 DATE 27 DEC 1832' in records['@I369@']
-assert '2 STAT challenged' in records['@I185@']
+assert '2 STAT challenged' not in records['@I185@'] and '2 DATE 21 MAY 1783' in records['@I185@']
+assert '2 STAT challenged' not in records['@I370@']
+assert '2 SOUR @SEYW5@' in records['@F185@'] and '2 SOUR @SEYW1@' in records['@F92@']
+assert '2 PLAC Sarreguemines' in records['@F960050@'] and '2 DATE 8 APR 1931' in records['@F960037@']
 assert '1 MARR' not in records['@F13@']
 for child,flag in [(12,'leydinger'),(13,'walter')]:
     assert '2 STAT challenged' in records[f'@I{child}@']
