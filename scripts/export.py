@@ -54,7 +54,7 @@ def datefr(value):
 def place(x):
     if x=='Sarrelouis (Saarlouis)':return 'Saarlouis, Sarre, Allemagne'
     if x.endswith(' (Sarre)'):return x[:-8]+', Sarre, Allemagne'
-    if x.endswith((' (Marne)',' (Bas-Rhin)',' (Meurthe-et-Moselle)',' (Haute-Garonne)')):
+    if x.endswith((' (Marne)',' (Bouches-du-Rhône)',' (Bas-Rhin)',' (Meurthe-et-Moselle)',' (Haute-Garonne)')):
         return x[:-1].replace(' (',', ')+', France'
     return x
 
@@ -229,10 +229,10 @@ for family,dad,mum,children,wed,refs in pieper_families+recent_families:
         if parent:unions[parent].append(family)
 assert links[8,9][0]==4
 
-def sibling(i,relation):
+def sibling(i,relation,refs=('FAM',)):
     raw(f'1 ASSO @I{i}@')
     raw(f'2 RELA {relation}')
-    cite(['FAM'],2)
+    cite(refs,2)
 raw('0 HEAD')
 raw('1 SOUR RacinesPieper')
 raw('2 NAME Racines de Nicolas Pieper')
@@ -282,6 +282,9 @@ for n in sorted(ppl):
         raw('2 DATE 5 JAN 1927')
         cite(['AN2','AN4','AN6'],2)
         text_line(2,'NOTE','Décret BB/34/458, document 8. Dossier 15270 X 26, BB/11/9444.')
+    if n==6:
+        sibling(930004,'Sœur possible',['MH10','LY51','LY9'])
+        sibling(930006,'Sœur possible',['MH10','T1','LY6'])
     if n==13:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -339,6 +342,92 @@ for n in sorted(ppl):
     cite(p['sources'])
 
 # Les liens à un seul parent n’attribuent pas de filiation au conjoint.
+# Une hypothèse de parenté n'attribue pas automatiquement les deux parents.
+person(930001,'Patrick Jean Pierre','LEYDINGER','M',private=False)
+event('BIRT','2 MAY 1959','Freyming',['LY61'])
+event('DEAT','26 NOV 2019','Fos-sur-Mer (Bouches-du-Rhône)',['LY61','LY5'])
+raw('1 FAMC @F3@')
+raw('2 STAT challenged')
+raw('1 FAMS @F930001@')
+text_line(1,'NOTE','L’avis cite M. et Mme Lucien Leydinger comme parents. Le prénom de la mère doit être vérifié dans l’acte n° 113 de Fos-sur-Mer.')
+cite(['LY4','LY5','LY61'])
+person(930002,'Kalidja',sex='F')
+raw('1 FAMS @F930001@')
+cite(['LY4'])
+
+person(930003,'Pierre Jean','LEYDINGER','M')
+event('BIRT','1 NOV 1928','Freyming',['LY49'])
+raw('1 FAMC @F6@')
+raw('2 STAT challenged')
+text_line(1,'NOTE','Frère possible de Lucien. L’index français fait ressortir un Pierre Jean né en 1928 pour une recherche par la mère. Comparer les actes n° 248 de 1928 et n° 104 de 1949 avant de lui attribuer le mariage avec Marie Rose Moser.')
+cite(['LY49','MH10','MH14','LY15','LY16'])
+
+person(930004,'Anne Rose','LEYDINGER','F',private=False)
+event('BIRT','15 APR 1933','Merlebach',['LY3','LY60'])
+event('DEAT','16 FEB 2025','Forbach',['LY9','LY60'])
+raw('1 FAMS @F930002@')
+sibling(6,'Frère possible',['MH10','LY51','LY9'])
+text_line(1,'NOTE','Vérifier la filiation de l’épouse de Robert Pister dans le décès n° 101 de Forbach.')
+cite(['LY51','LY9','LY60'])
+person(930005,'Robert Joseph','PISTER','M',private=False)
+event('BIRT','25 JUN 1929','Freyming',['LY59'])
+event('DEAT','16 APR 2017','Stiring-Wendel',['LY59','LY51'])
+raw('1 FAMS @F930002@')
+text_line(1,'NOTE','L’avis cite son fils déjà décédé, sa belle-fille Claudine Pister née Wolf et ses petits-enfants Sandra et Yannick Pister.')
+cite(['LY51','LY59'])
+
+person(930006,'Elfriede','LEYDINGER','F')
+raw('1 FAMS @F930003@')
+sibling(6,'Frère possible',['MH10','T1','LY6'])
+text_line(1,'NOTE','Une Elfriede Leydinger est inscrite le 15 février 1944 à Merlebach, n° 39. L’identité de l’épouse d’Herbert reste à comparer avec cette inscription.')
+cite(['LY6','LY17','T1','T2'])
+person(930007,'Herbert Pierre','PAWLAK','M',private=False)
+event('BIRT','18 OCT 1941','Merlebach',['LY10','LY11'])
+event('DEAT','29 JAN 2023','Saint-Avold',['LY6','LY10'])
+raw('1 FAMS @F930003@')
+raw('1 FAMS @F930004@')
+text_line(1,'NOTE','L’avis de 2023 cite Lukas et Amélie, ses petits-enfants. Le bulletin paroissial de 2025 nomme son petit-fils Jérôme.')
+cite(['LY6','LY33','T1','T2'])
+for i,given in [(930008,'Fabrice'),(930009,'Hervé')]:
+    person(i,given,sex='M')
+    raw('1 FAMC @F930004@')
+    cite(['LY6'])
+
+# Fratries du relevé de Merlebach. On conserve les dates de baptême à part.
+collateral=[
+    (930010,11,'Paul','M','6 FEB 1895','21 JAN 1943','Merlebach','KP12'),
+    (930011,11,'Élisabeth','F','12 DEC 1896','2 MAY 1968','Merlebach','KP13'),
+    (930012,11,'Marguerite','F','20 DEC 1901','27 AUG 1966','Sarreguemines','KP14'),
+    (930013,11,'Julie','F','8 SEP 1905','21 SEP 1989','Saint-Avold','KP15'),
+    (930014,22,'Pierre','M','7 APR 1863','15 DEC 1916','Merlebach','KP17'),
+    (930015,22,'Suzanne','F','25 NOV 1867','27 MAR 1870','Merlebach','KP19'),
+    (930016,22,'Marie','F','15 JUN 1869','1 MAR 1870','Merlebach','KP20'),
+    (930017,45,'Élisabeth','F','6 FEB 1842','7 FEB 1842','Merlebach','KP21'),
+    (930018,45,'Catherine','F','11 MAR 1843','','','KP22'),
+    (930019,45,'Pierre','M','13 DEC 1844','','','KP23')
+]
+for i,f,given,sex,birth,death,town,ref in collateral:
+    person(i,given,'VACHS' if f==45 else 'KUPPER',sex,private=False)
+    refs=[ref,'KP10'] if i==930013 else [ref]
+    event('BIRT',birth,'Merlebach',refs)
+    if death:event('DEAT',death,town,refs)
+    if i==930014:occupation('Pâtre et journalier',[ref])
+    raw(f'1 FAMC @F{f}@')
+    raw('2 STAT challenged')
+    if i==930013:raw('1 FAMS @F930005@')
+    if i==930014:raw('1 FAMS @F930006@')
+    text_line(1,'NOTE','Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.')
+    cite(refs)
+person(930020,'Jacques','ALBRECHT','M',private=False)
+event('BAPM','7 JUL 1895','Guerting',['KP16'])
+event('DEAT','9 MAY 1968','Saint-Avold',['KP16'])
+raw('1 FAMS @F930005@')
+cite(['KP16'])
+person(930021,'Madeleine','BECKER','F',private=False)
+event('BIRT','28 JUN 1867','Zwalbach (Sarre)',['KP18'])
+raw('1 FAMS @F930006@')
+cite(['KP18'])
+
 person(920001,'Juliette','BREYER','F',private=False)
 event('BIRT','9 NOV 1924','Merlebach',['BR2','AN1','AN5'])
 event('DEAT','3 JUL 2008','Creutzwald',['BR7'])
@@ -470,6 +559,26 @@ for i,sis,job,father,sname,kids in sisters:
         raw(f'1 FAMC @F{i}@')
         cite(['FAM'])
 
+for family,h,w,refs in [
+    (930001,930001,930002,['LY4']),
+    (930002,930005,930004,['LY51','LY9']),
+    (930003,930007,930006,['LY6']),
+    (930004,930007,None,['LY6']),
+    (930005,930020,930013,['KP15','KP16']),
+    (930006,930014,930021,['KP17','KP18'])
+]:
+    raw(f'0 @F{family}@ FAM')
+    if family in (930001,930003,930004):raw('1 RESN privacy')
+    raw(f'1 HUSB @I{h}@')
+    if w:raw(f'1 WIFE @I{w}@')
+    if family==930004:
+        raw('1 CHIL @I930008@')
+        raw('1 CHIL @I930009@')
+    elif family==930005:event('MARR','4 AUG 1937','Saint-Avold',refs)
+    elif family==930006:event('MARR','24 APR 1906','Merlebach',refs)
+    else:event('MARR',refs=refs)
+    cite(refs)
+
 raw('0 @F920001@ FAM')
 raw('1 HUSB @I10@')
 raw('1 CHIL @I920001@')
@@ -499,7 +608,12 @@ for (dad,mum),kids in links.items():
         for i in siblings_gerard:raw(f'1 CHIL @I{i}@')
     if key==1:
         for i,*_ in sisters:raw(f'1 CHIL @I{i}@')
-    if key==6:raw('1 CHIL @I920002@')
+    if key==3:raw('1 CHIL @I930001@')
+    if key==6:
+        raw('1 CHIL @I920002@')
+        raw('1 CHIL @I930003@')
+    for i,f,*_ in collateral:
+        if f==key:raw(f'1 CHIL @I{i}@')
     if key==15:
         raw('1 CHIL @I920006@')
         raw('1 CHIL @I920007@')
@@ -524,8 +638,11 @@ for (dad,mum),kids in links.items():
         if ppl[ch].get('wedding_comment'):text_line(2,'NOTE',ppl[ch]['wedding_comment'])
     if key==3 and not used:event('MARR',refs=['L9'])
     if key==6:
-        text_line(1,'NOTE','Filiation de Lucien établie par son acte de décès. Filiation d’Irène probable, à contrôler sur son propre acte.')
-        cite(['FI1','MH3','LY46'])
+        text_line(1,'NOTE','Filiation de Lucien établie par son acte de décès. Irène et Pierre Jean restent à vérifier dans les actes.')
+        cite(['FI1','MH3','LY46','LY49','MH14','MH10'])
+    if key==3:
+        text_line(1,'NOTE','La filiation de Patrick reste à comparer à celle de Chantal.')
+        cite(['LY4','LY61'])
     if key==46:text_line(1,'NOTE','Le fils Nicolas né en 1839 reste à identifier avec le père d’Anne Catherine en 1872.')
     if key==5:text_line(1,'NOTE','Seul le mariage du couple est établi. Le lien avec Yvette reste à confirmer dans un acte.')
     if key==7:text_line(1,'NOTE','Filiation de Liliane avec Joseph Crouvoisier et Élise Hubsch à confirmer.')
@@ -628,7 +745,16 @@ assert '2 STAT challenged' in records['@I920002@'] and '1 CHIL @I920002@' in rec
 assert not any(item.startswith('1 WIFE') for item in records['@F920001@'])
 added_relatives=sum(f'@I{i}@' in records for i in range(920001,920008))
 added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
-assert (added_relatives,added_families)==(7,4)
+added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930022))
+added_families+=sum(f'@F{i}@' in records for i in range(930001,930007))
+assert (added_relatives,added_families)==(28,10)
+for i in [930001,930003,*[r[0] for r in collateral]]:
+    assert '2 STAT challenged' in records[f'@I{i}@']
+for i in [930004,930006]:
+    assert f'1 ASSO @I{i}@' in records['@I6@']
+    assert '1 ASSO @I6@' in records[f'@I{i}@']
+    assert f'1 CHIL @I{i}@' not in records['@F6@']
+assert not any(item.startswith('1 WIFE') for item in records['@F930004@'])
 relatives=added_relatives+1+len(recent)+len(muller)+len(pieper)+sum(2+len(kids) for *_,kids in sisters)+len(crouvoisier)
 assert sum(i.startswith('@I') for i in records)==len(ppl)+relatives
 assert sum(i.startswith('@F') for i in records)==len(links)+len(sisters)+len(pieper_families)+len(recent_families)+added_families

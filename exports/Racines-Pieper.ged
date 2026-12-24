@@ -83,11 +83,12 @@
 1 FAMC @F3@
 1 FAMS @F1@
 1 NOTE Épouse de Gérard Pieper depuis le 21 juillet 1979. Nicolas identifie ses parents, Lucien et Liliane. L’avis de messe de Patrick, fils du couple Leydinger, mentionne un frère et plusieurs sœurs sans les nommer.
+1 SOUR @SLY4@
+1 SOUR @SLY5@
+1 SOUR @SLY61@
 1 SOUR @SA@
 1 SOUR @SB@
 1 SOUR @SC@
-1 SOUR @SLY4@
-1 SOUR @SLY5@
 1 SOUR @SF@
 1 SOUR @SL1@
 1 SOUR @SJ1@
@@ -183,10 +184,12 @@
 1 NOTE À Merlebach, la table de 1928 porte « Marguerite Ivette », acte n° 24. La famille et la table du mariage emploient Yvette. L’Insee retient Marguerite Yvette et le nom de la commune fusionnée. À treize ans, elle fait sa communio
 2 CONC n avec Micheline Pieper. Onze ans plus tard, elle épouse l’oncle de Micheline. Le couple aura quatre enfants. Le 26 octobre 1988, au lendemain du décès de Willy, une entreprise individuelle de couverture est enregistrée à son nom
 2 CONC , rue de Forbach. Elle ferme le 31 mars 1993. Le décès à Forbach porte le n° 379. Guillaume Breyer et Marie Kupper sont proposés comme parents. Dans l’index de MyHeritage, les recherches au nom de chacun renvoient à un enfant n
-2 CONC é en 1928 et décédé en 1997. Les décrets de 1927 renvoient à un dossier commun aux époux, avant la naissance d’Yvette. Le fichier national des décès de 1997 ne contient qu’une entrée Breyer, Marguerite Yvette. Les noms son
-2 CONC t partiellement masqués dans l’index. Vérifier la filiation sur un acte intégral.
+2 CONC é en 1928 et décédé en 1997. Les décrets de 1927 renvoient à un dossier commun aux époux, avant la naissance d’Yvette. Le fichier national des décès de 1997 ne contient qu’une entrée Breyer, Marguerite Yvette. En cherchan
+2 CONC t les Breyer avec Marie Kupper comme mère, l’index français sur MyHeritage renvoie à Marguerite Yvette, 1928–1997. Leurs noms restent masqués dans l’aperçu. Vérifier la filiation sur un acte intégral.
 1 SOUR @SBR2@
 1 SOUR @SBR3@
+1 SOUR @SBR8@
+1 SOUR @SMH13@
 1 SOUR @SMH1@
 1 SOUR @SMH8@
 1 SOUR @SMH9@
@@ -198,7 +201,6 @@
 1 SOUR @SBR4@
 1 SOUR @SBR5@
 1 SOUR @SB@
-1 SOUR @SBR8@
 1 SOUR @SENT1@
 1 SOUR @SBR20@
 1 SOUR @SBR21@
@@ -263,16 +265,43 @@
 2 SOUR @SR1@
 2 SOUR @SR2@
 2 SOUR @SR4@
+1 ASSO @I930004@
+2 RELA Sœur possible
+2 SOUR @SMH10@
+2 SOUR @SLY51@
+2 SOUR @SLY9@
+1 ASSO @I930006@
+2 RELA Sœur possible
+2 SOUR @SMH10@
+2 SOUR @ST1@
+2 SOUR @SLY6@
 1 FAMC @F6@
 1 FAMS @F3@
 1 NOTE La table de Merlebach le nomme Lucien (n° 116). Son acte de décès n° 64, dressé le 3 février 2022, donne son second prénom Armand, ses parents Émile Pierre Leydinger et Rose Walter et son épouse Liliane Marguerite Crouvoisier. L
 2 CONC e 11 avril 1962, Lucien et René Pfeiffer retrouvent le jour au puits Reumaux. Le journal décrit Lucien comme un mineur de Freyming, marié et père de trois enfants. L’arbre d’Eric Thisse lui donne pour sœur Irène Hewener née Le
-2 CONC ydinger. Une recherche Filae aux noms des deux parents fait ressortir le décès d’Irène. Sa filiation est très probable et reste à vérifier dans l’acte n° 86 de Forbach en 2015.
+2 CONC ydinger. Une recherche Filae aux noms des deux parents fait ressortir le décès d’Irène. Sa filiation est très probable et reste à vérifier dans l’acte n° 86 de Forbach en 2015. Pierre et René sont les deux frères que propos
+2 CONC e le même arbre. Il donne pour noms d’épouse à trois autres sœurs Carreau, Pawlak et Pister. La photo du sauvetage ne permet pas de choisir entre les deux frères.
 1 SOUR @SL9@
 1 SOUR @SLY3@
-1 SOUR @SFI1@
-1 SOUR @SFI2@
+1 SOUR @SMH10@
 1 SOUR @SLY46@
+1 SOUR @SFI1@
+1 SOUR @SLY49@
+1 SOUR @SMH14@
+1 SOUR @SLY14@
+1 SOUR @SLY64@
+1 SOUR @SFI7@
+1 SOUR @SLY65@
+1 SOUR @SLY51@
+1 SOUR @SLY6@
+1 SOUR @SLY50@
+1 SOUR @SLY59@
+1 SOUR @SLY60@
+1 SOUR @SLY61@
+1 SOUR @SLY62@
+1 SOUR @SLY63@
+1 SOUR @SFI6@
+1 SOUR @SFI2@
 1 SOUR @SLY39@
 1 SOUR @SLY40@
 1 SOUR @SLY38@
@@ -304,7 +333,6 @@
 1 SOUR @SLY11@
 1 SOUR @SLY12@
 1 SOUR @SLY13@
-1 SOUR @SLY14@
 1 SOUR @SLY15@
 1 SOUR @SLY16@
 0 @I7@ INDI
@@ -460,13 +488,14 @@
 1 NOTE Né à Hamborn, en Allemagne, le 22 août 1897. Le décret de naturalisation du 5 janvier 1927 le donne mineur à Merlebach et nomme sa fille Juliette, née le 9 novembre 1924. Le dossier 15270 X 26 est aussi celui de Marie Kupper. Une f
 2 CONC iche de MyHeritage avance 1940 pour sa mort. Le lieu et la date restent à vérifier. Guillaume Breyer et Marie Kupper sont proposés comme parents. Dans l’index de MyHeritage, les recherches au nom de chacun renvoient à un enfant n
 2 CONC é en 1928 et décédé en 1997. Le fichier national des décès de 1997 ne contient qu’une entrée Breyer, Marguerite Yvette. Les noms sont partiellement masqués dans l’index. Vérifier la filiation sur un acte intégral.
+1 SOUR @SBR4@
+1 SOUR @SBR5@
+1 SOUR @SMH13@
 1 SOUR @SAN1@
 1 SOUR @SAN5@
 1 SOUR @SAN3@
 1 SOUR @SAN6@
 1 SOUR @SBR2@
-1 SOUR @SBR4@
-1 SOUR @SBR5@
 1 SOUR @SDU1@
 1 SOUR @SDU2@
 1 SOUR @SDU3@
@@ -507,11 +536,18 @@
 2 CONC égral.
 1 SOUR @SBR12@
 1 SOUR @SAN2@
+1 SOUR @SBR4@
+1 SOUR @SBR5@
+1 SOUR @SKP10@
+1 SOUR @SKP12@
+1 SOUR @SKP13@
+1 SOUR @SKP14@
+1 SOUR @SKP15@
+1 SOUR @SKP16@
+1 SOUR @SMH13@
 1 SOUR @SAN6@
 1 SOUR @SAN4@
 1 SOUR @SAN5@
-1 SOUR @SBR4@
-1 SOUR @SBR5@
 1 SOUR @SFI3@
 1 SOUR @SBR13@
 1 SOUR @SMH8@
@@ -527,11 +563,14 @@
 1 FAMS @F6@
 1 NOTE Père de Lucien. Son nom complet figure dans l’acte de décès de son fils. Les deux entrées du mariage Leydinger–Walter renvoient au même acte n° 50 du 22 août 1928 à Freyming. Le couple a ensuite un fils à Merlebach en 1936
 2 CONC . Le décès est antérieur à celui de Lucien, sans date plus précise. La stèle de Hochwald ne donne aucun prénom pour ces deux patronymes. Le Journal officiel du 10 août 1938 cite Rose, épouse d’Émile, à Merlebach parmi les m
-2 CONC édaillées de bronze de la Famille française, avec six enfants. Le décret est daté du 28 juillet 1938.
+2 CONC édaillées de bronze de la Famille française, avec six enfants. Le décret est daté du 28 juillet 1938. Le décès de Gilbert Charles Émile à Creutzwald en mars 1935 précède de dix-sept mois la naissance de Lucien. Il faut écarte
+2 CONC r cette identification du père dans l’arbre Thisse.
 1 SOUR @SLY1@
 1 SOUR @SLY2@
 1 SOUR @SL9@
 1 SOUR @SJO3@
+1 SOUR @SMH10@
+1 SOUR @SLY44@
 1 SOUR @SFI1@
 1 SOUR @SLY46@
 1 SOUR @SJO7@
@@ -576,11 +615,18 @@
 1 NOTE Mère de Lucien. Son nom de naissance figure dans l’acte de décès de son fils. Les deux entrées du mariage Leydinger–Walter renvoient au même acte n° 50 du 22 août 1928 à Freyming. Le couple a ensuite un fils à Merlebach en 1
 2 CONC 936. Le décès est antérieur à celui de Lucien, sans date plus précise. La stèle de Hochwald ne donne aucun prénom pour ces deux patronymes. Ni Rose ni Rosa Walter n’ont été repérées dans les tables de naissance de Freyming e
 2 CONC t de Merlebach pour 1903 à 1912. Il faut relever sa date et sa commune de naissance dans le mariage. Le Journal officiel du 10 août 1938 cite Rose, épouse d’Émile, à Merlebach parmi les médaillées de bronze de la Famille frança
-2 CONC ise, avec six enfants. Le décret est daté du 28 juillet 1938. L’arbre Thisse propose une mère née Bruder et une sœur prénommée Sophie. Ce sont deux pistes à contrôler.
-1 SOUR @SLY1@
+2 CONC ise, avec six enfants. Le décret est daté du 28 juillet 1938. L’arbre Thisse propose une mère née Bruder et six frères et sœurs, Hélène, Jean, Emma, Alfred, Anne et Sophie. Les prénoms des parents sont privés. Les actes de ma
+2 CONC riage de Rose et de Sophie restent à comparer.
 1 SOUR @SLY2@
+1 SOUR @SLY1@
 1 SOUR @SL9@
+1 SOUR @SMH11@
+1 SOUR @SLY66@
+1 SOUR @SLY42@
+1 SOUR @SLY43@
 1 SOUR @SJO3@
+1 SOUR @SMH10@
+1 SOUR @SMH4@
 1 SOUR @SFI1@
 1 SOUR @SLY46@
 1 SOUR @SJO7@
@@ -588,7 +634,6 @@
 1 SOUR @SJO4@
 1 SOUR @SJO5@
 1 SOUR @SJO6@
-1 SOUR @SMH4@
 1 SOUR @SMH5@
 1 SOUR @SLY38@
 1 SOUR @SMH2@
@@ -813,13 +858,22 @@
 1 FAMS @F11@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Nikolaus Kupper, mineur, épouse Anna Katharina Pfeiffer le 12 avril 1894. Il déclare sa fille Maria le lendemain de sa naissance. La date du décès est celle du relevé Jacobs. En 1939–1940, deux dossiers de la Vienne sont indexé
-2 CONC s au nom de Nicolas Kupper, à Civray et à Saint-Romain. L’identité du père de Marie reste à vérifier dans ces dossiers.
+2 CONC s au nom de Nicolas Kupper, à Civray et à Saint-Romain. L’identité du père de Marie reste à vérifier dans ces dossiers. Un homonyme né en 1910 à Merlebach était aussi en vie lors de l’évacuation.
+1 SOUR @SBR14@
+1 SOUR @SBR12@
+1 SOUR @SKP11@
+1 SOUR @SKP12@
+1 SOUR @SKP13@
+1 SOUR @SKP14@
+1 SOUR @SKP15@
+1 SOUR @SKP17@
+1 SOUR @SKP18@
+1 SOUR @SKP19@
+1 SOUR @SKP20@
 1 SOUR @SEV8@
 1 SOUR @SEV13@
 1 SOUR @SEV14@
-1 SOUR @SBR14@
 1 SOUR @SBR15@
-1 SOUR @SBR12@
 1 SOUR @SKP2@
 1 SOUR @SKP4@
 1 SOUR @SKP5@
@@ -1177,6 +1231,10 @@
 1 SOUR @SBR14@
 1 SOUR @SKP4@
 1 SOUR @SKP5@
+1 SOUR @SKP17@
+1 SOUR @SKP18@
+1 SOUR @SKP19@
+1 SOUR @SKP20@
 0 @I45@ INDI
 1 NAME Suzanne /VACHS/
 2 GIVN Suzanne
@@ -1196,7 +1254,12 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE La mère de Nikolaus figure à son mariage en 1894. La graphie Vachs et les dates suivent l’arbre Jacobs.
 1 SOUR @SBR14@
+1 SOUR @SKP4@
 1 SOUR @SKP5@
+1 SOUR @SKP17@
+1 SOUR @SKP18@
+1 SOUR @SKP19@
+1 SOUR @SKP20@
 1 SOUR @SKP6@
 1 SOUR @SKP7@
 0 @I46@ INDI
@@ -1673,8 +1736,11 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE D’après l’arbre Jacobs, sa fille Suzanne n’a que trois ans à son décès.
 1 SOUR @SKP6@
-1 SOUR @SKP5@
 1 SOUR @SKP7@
+1 SOUR @SKP21@
+1 SOUR @SKP22@
+1 SOUR @SKP23@
+1 SOUR @SKP5@
 1 SOUR @SGEO2@
 0 @I91@ INDI
 1 NAME Suzanne /WIRIG/
@@ -1694,7 +1760,11 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le relevé d’Édouard Jacobs la fait naître à Seingbouse et la retrouve à Merlebach à son mariage en 1840.
+1 SOUR @SKP6@
 1 SOUR @SKP7@
+1 SOUR @SKP21@
+1 SOUR @SKP22@
+1 SOUR @SKP23@
 1 SOUR @SKP5@
 1 SOUR @SKP8@
 1 SOUR @SKP9@
@@ -8128,6 +8198,343 @@
 1 NOTE Piste fragile. Cette ascendance dépend de Mayeten Breinings. La chronologie du mariage proposé est incohérente. Aucune filiation à ce niveau n’est considérée comme établie.
 1 NOTE Piste de l’arbre Rupp à vérifier. Piste fragile. Rupp indique 1410 sans acte et renvoie à la fiche collaborative FamilySearch GM6G-PFJ. Un homonyme serait né vers 1455. Chronologie à vérifier dès Mayeten Breinings.
 1 SOUR @SSR13@
+0 @I930001@ INDI
+1 NAME Patrick Jean Pierre /LEYDINGER/
+2 GIVN Patrick Jean Pierre
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 2 MAY 1959
+2 PLAC Freyming
+2 SOUR @SLY61@
+1 DEAT
+2 DATE 26 NOV 2019
+2 PLAC Fos-sur-Mer, Bouches-du-Rhône, France
+2 SOUR @SLY61@
+2 SOUR @SLY5@
+1 FAMC @F3@
+2 STAT challenged
+1 FAMS @F930001@
+1 NOTE L’avis cite M. et Mme Lucien Leydinger comme parents. Le prénom de la mère doit être vérifié dans l’acte n° 113 de Fos-sur-Mer.
+1 SOUR @SLY4@
+1 SOUR @SLY5@
+1 SOUR @SLY61@
+0 @I930002@ INDI
+1 RESN privacy
+1 NAME Kalidja
+2 GIVN Kalidja
+1 SEX F
+1 FAMS @F930001@
+1 SOUR @SLY4@
+0 @I930003@ INDI
+1 RESN privacy
+1 NAME Pierre Jean /LEYDINGER/
+2 GIVN Pierre Jean
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 1 NOV 1928
+2 PLAC Freyming
+2 SOUR @SLY49@
+1 FAMC @F6@
+2 STAT challenged
+1 NOTE Frère possible de Lucien. L’index français fait ressortir un Pierre Jean né en 1928 pour une recherche par la mère. Comparer les actes n° 248 de 1928 et n° 104 de 1949 avant de lui attribuer le mariage avec Marie Rose Moser.
+1 SOUR @SLY49@
+1 SOUR @SMH10@
+1 SOUR @SMH14@
+1 SOUR @SLY15@
+1 SOUR @SLY16@
+0 @I930004@ INDI
+1 NAME Anne Rose /LEYDINGER/
+2 GIVN Anne Rose
+2 SURN LEYDINGER
+1 SEX F
+1 BIRT
+2 DATE 15 APR 1933
+2 PLAC Merlebach
+2 SOUR @SLY3@
+2 SOUR @SLY60@
+1 DEAT
+2 DATE 16 FEB 2025
+2 PLAC Forbach
+2 SOUR @SLY9@
+2 SOUR @SLY60@
+1 FAMS @F930002@
+1 ASSO @I6@
+2 RELA Frère possible
+2 SOUR @SMH10@
+2 SOUR @SLY51@
+2 SOUR @SLY9@
+1 NOTE Vérifier la filiation de l’épouse de Robert Pister dans le décès n° 101 de Forbach.
+1 SOUR @SLY51@
+1 SOUR @SLY9@
+1 SOUR @SLY60@
+0 @I930005@ INDI
+1 NAME Robert Joseph /PISTER/
+2 GIVN Robert Joseph
+2 SURN PISTER
+1 SEX M
+1 BIRT
+2 DATE 25 JUN 1929
+2 PLAC Freyming
+2 SOUR @SLY59@
+1 DEAT
+2 DATE 16 APR 2017
+2 PLAC Stiring-Wendel
+2 SOUR @SLY59@
+2 SOUR @SLY51@
+1 FAMS @F930002@
+1 NOTE L’avis cite son fils déjà décédé, sa belle-fille Claudine Pister née Wolf et ses petits-enfants Sandra et Yannick Pister.
+1 SOUR @SLY51@
+1 SOUR @SLY59@
+0 @I930006@ INDI
+1 RESN privacy
+1 NAME Elfriede /LEYDINGER/
+2 GIVN Elfriede
+2 SURN LEYDINGER
+1 SEX F
+1 FAMS @F930003@
+1 ASSO @I6@
+2 RELA Frère possible
+2 SOUR @SMH10@
+2 SOUR @ST1@
+2 SOUR @SLY6@
+1 NOTE Une Elfriede Leydinger est inscrite le 15 février 1944 à Merlebach, n° 39. L’identité de l’épouse d’Herbert reste à comparer avec cette inscription.
+1 SOUR @SLY6@
+1 SOUR @SLY17@
+1 SOUR @ST1@
+1 SOUR @ST2@
+0 @I930007@ INDI
+1 NAME Herbert Pierre /PAWLAK/
+2 GIVN Herbert Pierre
+2 SURN PAWLAK
+1 SEX M
+1 BIRT
+2 DATE 18 OCT 1941
+2 PLAC Merlebach
+2 SOUR @SLY10@
+2 SOUR @SLY11@
+1 DEAT
+2 DATE 29 JAN 2023
+2 PLAC Saint-Avold
+2 SOUR @SLY6@
+2 SOUR @SLY10@
+1 FAMS @F930003@
+1 FAMS @F930004@
+1 NOTE L’avis de 2023 cite Lukas et Amélie, ses petits-enfants. Le bulletin paroissial de 2025 nomme son petit-fils Jérôme.
+1 SOUR @SLY6@
+1 SOUR @SLY33@
+1 SOUR @ST1@
+1 SOUR @ST2@
+0 @I930008@ INDI
+1 RESN privacy
+1 NAME Fabrice
+2 GIVN Fabrice
+1 SEX M
+1 FAMC @F930004@
+1 SOUR @SLY6@
+0 @I930009@ INDI
+1 RESN privacy
+1 NAME Hervé
+2 GIVN Hervé
+1 SEX M
+1 FAMC @F930004@
+1 SOUR @SLY6@
+0 @I930010@ INDI
+1 NAME Paul /KUPPER/
+2 GIVN Paul
+2 SURN KUPPER
+1 SEX M
+1 BIRT
+2 DATE 6 FEB 1895
+2 PLAC Merlebach
+2 SOUR @SKP12@
+1 DEAT
+2 DATE 21 JAN 1943
+2 PLAC Merlebach
+2 SOUR @SKP12@
+1 FAMC @F11@
+2 STAT challenged
+1 NOTE Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 SOUR @SKP12@
+0 @I930011@ INDI
+1 NAME Élisabeth /KUPPER/
+2 GIVN Élisabeth
+2 SURN KUPPER
+1 SEX F
+1 BIRT
+2 DATE 12 DEC 1896
+2 PLAC Merlebach
+2 SOUR @SKP13@
+1 DEAT
+2 DATE 2 MAY 1968
+2 PLAC Merlebach
+2 SOUR @SKP13@
+1 FAMC @F11@
+2 STAT challenged
+1 NOTE Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 SOUR @SKP13@
+0 @I930012@ INDI
+1 NAME Marguerite /KUPPER/
+2 GIVN Marguerite
+2 SURN KUPPER
+1 SEX F
+1 BIRT
+2 DATE 20 DEC 1901
+2 PLAC Merlebach
+2 SOUR @SKP14@
+1 DEAT
+2 DATE 27 AUG 1966
+2 PLAC Sarreguemines
+2 SOUR @SKP14@
+1 FAMC @F11@
+2 STAT challenged
+1 NOTE Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 SOUR @SKP14@
+0 @I930013@ INDI
+1 NAME Julie /KUPPER/
+2 GIVN Julie
+2 SURN KUPPER
+1 SEX F
+1 BIRT
+2 DATE 8 SEP 1905
+2 PLAC Merlebach
+2 SOUR @SKP15@
+2 SOUR @SKP10@
+1 DEAT
+2 DATE 21 SEP 1989
+2 PLAC Saint-Avold
+2 SOUR @SKP15@
+2 SOUR @SKP10@
+1 FAMC @F11@
+2 STAT challenged
+1 FAMS @F930005@
+1 NOTE Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 SOUR @SKP15@
+1 SOUR @SKP10@
+0 @I930014@ INDI
+1 NAME Pierre /KUPPER/
+2 GIVN Pierre
+2 SURN KUPPER
+1 SEX M
+1 BIRT
+2 DATE 7 APR 1863
+2 PLAC Merlebach
+2 SOUR @SKP17@
+1 DEAT
+2 DATE 15 DEC 1916
+2 PLAC Merlebach
+2 SOUR @SKP17@
+1 OCCU Pâtre et journalier
+2 SOUR @SKP17@
+1 FAMC @F22@
+2 STAT challenged
+1 FAMS @F930006@
+1 NOTE Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 SOUR @SKP17@
+0 @I930015@ INDI
+1 NAME Suzanne /KUPPER/
+2 GIVN Suzanne
+2 SURN KUPPER
+1 SEX F
+1 BIRT
+2 DATE 25 NOV 1867
+2 PLAC Merlebach
+2 SOUR @SKP19@
+1 DEAT
+2 DATE 27 MAR 1870
+2 PLAC Merlebach
+2 SOUR @SKP19@
+1 FAMC @F22@
+2 STAT challenged
+1 NOTE Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 SOUR @SKP19@
+0 @I930016@ INDI
+1 NAME Marie /KUPPER/
+2 GIVN Marie
+2 SURN KUPPER
+1 SEX F
+1 BIRT
+2 DATE 15 JUN 1869
+2 PLAC Merlebach
+2 SOUR @SKP20@
+1 DEAT
+2 DATE 1 MAR 1870
+2 PLAC Merlebach
+2 SOUR @SKP20@
+1 FAMC @F22@
+2 STAT challenged
+1 NOTE Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 SOUR @SKP20@
+0 @I930017@ INDI
+1 NAME Élisabeth /VACHS/
+2 GIVN Élisabeth
+2 SURN VACHS
+1 SEX F
+1 BIRT
+2 DATE 6 FEB 1842
+2 PLAC Merlebach
+2 SOUR @SKP21@
+1 DEAT
+2 DATE 7 FEB 1842
+2 PLAC Merlebach
+2 SOUR @SKP21@
+1 FAMC @F45@
+2 STAT challenged
+1 NOTE Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 SOUR @SKP21@
+0 @I930018@ INDI
+1 NAME Catherine /VACHS/
+2 GIVN Catherine
+2 SURN VACHS
+1 SEX F
+1 BIRT
+2 DATE 11 MAR 1843
+2 PLAC Merlebach
+2 SOUR @SKP22@
+1 FAMC @F45@
+2 STAT challenged
+1 NOTE Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 SOUR @SKP22@
+0 @I930019@ INDI
+1 NAME Pierre /VACHS/
+2 GIVN Pierre
+2 SURN VACHS
+1 SEX M
+1 BIRT
+2 DATE 13 DEC 1844
+2 PLAC Merlebach
+2 SOUR @SKP23@
+1 FAMC @F45@
+2 STAT challenged
+1 NOTE Filiation proposée par Édouard Jacobs. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 SOUR @SKP23@
+0 @I930020@ INDI
+1 NAME Jacques /ALBRECHT/
+2 GIVN Jacques
+2 SURN ALBRECHT
+1 SEX M
+1 BAPM
+2 DATE 7 JUL 1895
+2 PLAC Guerting
+2 SOUR @SKP16@
+1 DEAT
+2 DATE 9 MAY 1968
+2 PLAC Saint-Avold
+2 SOUR @SKP16@
+1 FAMS @F930005@
+1 SOUR @SKP16@
+0 @I930021@ INDI
+1 NAME Madeleine /BECKER/
+2 GIVN Madeleine
+2 SURN BECKER
+1 SEX F
+1 BIRT
+2 DATE 28 JUN 1867
+2 PLAC Zwalbach, Sarre, Allemagne
+2 SOUR @SKP18@
+1 FAMS @F930006@
+1 SOUR @SKP18@
 0 @I920001@ INDI
 1 NAME Juliette /BREYER/
 2 GIVN Juliette
@@ -9158,6 +9565,54 @@
 2 SOUR @SFAM@
 1 FAMC @F900021@
 1 SOUR @SFAM@
+0 @F930001@ FAM
+1 RESN privacy
+1 HUSB @I930001@
+1 WIFE @I930002@
+1 MARR Y
+2 SOUR @SLY4@
+1 SOUR @SLY4@
+0 @F930002@ FAM
+1 HUSB @I930005@
+1 WIFE @I930004@
+1 MARR Y
+2 SOUR @SLY51@
+2 SOUR @SLY9@
+1 SOUR @SLY51@
+1 SOUR @SLY9@
+0 @F930003@ FAM
+1 RESN privacy
+1 HUSB @I930007@
+1 WIFE @I930006@
+1 MARR Y
+2 SOUR @SLY6@
+1 SOUR @SLY6@
+0 @F930004@ FAM
+1 RESN privacy
+1 HUSB @I930007@
+1 CHIL @I930008@
+1 CHIL @I930009@
+1 SOUR @SLY6@
+0 @F930005@ FAM
+1 HUSB @I930020@
+1 WIFE @I930013@
+1 MARR
+2 DATE 4 AUG 1937
+2 PLAC Saint-Avold
+2 SOUR @SKP15@
+2 SOUR @SKP16@
+1 SOUR @SKP15@
+1 SOUR @SKP16@
+0 @F930006@ FAM
+1 HUSB @I930014@
+1 WIFE @I930021@
+1 MARR
+2 DATE 24 APR 1906
+2 PLAC Merlebach
+2 SOUR @SKP17@
+2 SOUR @SKP18@
+1 SOUR @SKP17@
+1 SOUR @SKP18@
 0 @F920001@ FAM
 1 HUSB @I10@
 1 CHIL @I920001@
@@ -9218,9 +9673,13 @@
 1 RESN privacy
 1 HUSB @I6@
 1 WIFE @I7@
+1 CHIL @I930001@
 1 CHIL @I3@
 1 MARR Y
 2 SOUR @SL9@
+1 NOTE La filiation de Patrick reste à comparer à celle de Chantal.
+1 SOUR @SLY4@
+1 SOUR @SLY61@
 1 SOUR @SL1@
 1 SOUR @SL9@
 0 @F4@ FAM
@@ -9261,16 +9720,20 @@
 1 HUSB @I12@
 1 WIFE @I13@
 1 CHIL @I920002@
+1 CHIL @I930003@
 1 CHIL @I6@
 1 MARR
 2 DATE 22 AUG 1928
 2 PLAC Freyming
 2 SOUR @SLY1@
 2 SOUR @SLY2@
-1 NOTE Filiation de Lucien établie par son acte de décès. Filiation d’Irène probable, à contrôler sur son propre acte.
+1 NOTE Filiation de Lucien établie par son acte de décès. Irène et Pierre Jean restent à vérifier dans les actes.
 1 SOUR @SFI1@
 1 SOUR @SMH3@
 1 SOUR @SLY46@
+1 SOUR @SLY49@
+1 SOUR @SMH14@
+1 SOUR @SMH10@
 1 SOUR @SL9@
 1 SOUR @SLY1@
 1 SOUR @SLY2@
@@ -9336,18 +9799,31 @@
 0 @F11@ FAM
 1 HUSB @I22@
 1 WIFE @I23@
+1 CHIL @I930010@
+1 CHIL @I930011@
+1 CHIL @I930012@
+1 CHIL @I930013@
 1 CHIL @I11@
 1 MARR
 2 DATE 12 APR 1894
 2 PLAC Merlebach
 2 SOUR @SBR14@
 2 SOUR @SBR15@
+1 SOUR @SBR14@
+1 SOUR @SBR12@
+1 SOUR @SKP11@
+1 SOUR @SKP12@
+1 SOUR @SKP13@
+1 SOUR @SKP14@
+1 SOUR @SKP15@
+1 SOUR @SKP17@
+1 SOUR @SKP18@
+1 SOUR @SKP19@
+1 SOUR @SKP20@
 1 SOUR @SEV8@
 1 SOUR @SEV13@
 1 SOUR @SEV14@
-1 SOUR @SBR14@
 1 SOUR @SBR15@
-1 SOUR @SBR12@
 1 SOUR @SKP2@
 1 SOUR @SKP4@
 1 SOUR @SKP5@
@@ -9462,6 +9938,9 @@
 0 @F22@ FAM
 1 HUSB @I44@
 1 WIFE @I45@
+1 CHIL @I930014@
+1 CHIL @I930015@
+1 CHIL @I930016@
 1 CHIL @I22@
 1 MARR
 2 DATE 12 MAY 1859
@@ -9471,6 +9950,10 @@
 1 SOUR @SBR14@
 1 SOUR @SKP4@
 1 SOUR @SKP5@
+1 SOUR @SKP17@
+1 SOUR @SKP18@
+1 SOUR @SKP19@
+1 SOUR @SKP20@
 1 SOUR @SKP6@
 1 SOUR @SKP7@
 0 @F23@ FAM
@@ -9630,6 +10113,9 @@
 0 @F45@ FAM
 1 HUSB @I90@
 1 WIFE @I91@
+1 CHIL @I930017@
+1 CHIL @I930018@
+1 CHIL @I930019@
 1 CHIL @I45@
 1 MARR
 2 DATE 2 MAR 1840
@@ -9637,8 +10123,11 @@
 2 SOUR @SKP6@
 2 SOUR @SKP7@
 1 SOUR @SKP6@
-1 SOUR @SKP5@
 1 SOUR @SKP7@
+1 SOUR @SKP21@
+1 SOUR @SKP22@
+1 SOUR @SKP23@
+1 SOUR @SKP5@
 1 SOUR @SGEO2@
 1 SOUR @SKP8@
 1 SOUR @SKP9@
@@ -11791,7 +12280,7 @@
 1 TITL AD Moselle • Freyming, table des mariages, Rose Walter, 22 août 1928, n° 50, à droite · 9 NUM /8E243, vue 308
 1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308
 0 @SLY3@ SOUR
-1 TITL AD Moselle • Merlebach, table des naissances, Lucien Leydinger, 30 août 1936, n° 116, à gauche · 9 NUM /8E462, vue 368
+1 TITL AD Moselle • Merlebach, table des naissances, famille Leydinger, Anne, Gilbert, Hélène, Lucien (30 août 1936, n° 116) et Hildegarde, à gauche · 9 NUM /8E462, vue 368
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368
 0 @SLY4@ SOUR
 1 TITL Le Républicain Lorrain • Avis de messe pour Patrick Leydinger, 1er décembre 2019, réf. 970287200_LRL_1
@@ -12662,4 +13151,126 @@
 0 @SSIE7@ SOUR
 1 TITL Données géographiques des communes • Veckersviller, Moselle, repère cartographique possible de Weckerswiller
 1 NOTE https://geo.api.gouv.fr/communes/57703?fields=centre
+0 @SMH10@ SOUR
+1 TITL MyHeritage • Arbre d’Eric Thisse, les sept Leydinger associés à Rose Walter, et index français de l’état civil · aperçu de recherche, accès intégral selon abonnement
+1 NOTE https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelati
+2 CONC ve_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List
+0 @SMH11@ SOUR
+1 TITL MyHeritage • Arbre d’Eric Thisse, Rose et les six autres Walter ayant pour mère une femme née Bruder · aperçu de recherche, accès intégral selon abonnement
+1 NOTE https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_
+2 CONC relativeName=Name+ln.Bruder&qrelatives=List
+0 @SMH12@ SOUR
+1 TITL MyHeritage • Arbres de Mickael Vogt et d’Eric Thisse, les Leydinger et la piste Mohr · aperçu de recherche, accès intégral selon abonnement
+1 NOTE https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelati
+2 CONC ve_relativeName=Name+ln.Mohr&qrelatives=List
+0 @SMH13@ SOUR
+1 TITL MyHeritage • France, index de l’état civil, recherche des Breyer avec Marie Kupper comme mère, Marguerite Yvette (1928–1997) · aperçu de recherche, accès intégral selon abonnement
+1 NOTE https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_
+2 CONC relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List
+0 @SMH14@ SOUR
+1 TITL MyHeritage • Pierre dans l’arbre Thisse et Pierre Jean dans l’index français, recherche avec Rose Walter comme mère · aperçu des résultats, certains champs nécessitent une connexion
+1 NOTE https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Pierre+fnmo.1+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_rel
+2 CONC ativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List
+0 @SLY49@ SOUR
+1 TITL AD Moselle • Freyming, table des naissances, Anne Marie Leydinger n° 151 et Pierre Jean Leydinger n° 248, 1928, en bas à gauche · 9 NUM /8E243, vue 253
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/253
+0 @SLY50@ SOUR
+1 TITL AD Moselle • Freyming, table des naissances, René Louis Leydinger, 5 juillet 1937, à droite · 9 NUM /8E243, vue 358
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/358
+0 @SLY51@ SOUR
+1 TITL Le Républicain Lorrain • Robert Pister, époux d’Anne Leydinger, avis de décès du 19 avril 2017, réf. 927710500_LRL
+1 NOTE https://www.libramemoria.com/defunts/pister-robert/6a007a4cdbb149f789770c14624196fd
+0 @SLY52@ SOUR
+1 TITL AD Moselle • Jean Leidinger, classe 1899, matricule 538 · 2 R 179, vue 40
+1 NOTE https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40
+0 @SLY53@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, décès de Peter Leidinger le 6 avril 1882, acte n° 33, à droite · 9 NUM /663EC9, vue 129
+1 NOTE https://www.archives57.com/ark:/23948/1462198.1828644/dao/0/129
+0 @SLY54@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, table décennale, décès de Peter Leidinger, avril 1882, en bas à droite, vue 150
+1 NOTE https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/150
+0 @SLY55@ SOUR
+1 TITL GEDBAS • Bouly78, François Adam Leydinger et Mathilde Bossenmeyer
+1 NOTE https://gedbas.genealogy.net/person/show/1400729737
+0 @SLY56@ SOUR
+1 TITL GEDBAS • Bouly78, Jean Leydinger et Marguerite Mohr
+1 NOTE https://gedbas.genealogy.net/person/show/1400729741
+0 @SLY57@ SOUR
+1 TITL GEDBAS • Bouly78, Pierre Leydinger, à comparer avec l’acte n° 33 de Stiring-Wendel
+1 NOTE https://gedbas.genealogy.net/person/show/1400729743
+0 @SLY58@ SOUR
+1 TITL Geneanet • Relevé du mariage Leydinger et Bossenmeyer à Oberdorf-Spachbach, 1931, cité par Bouly78
+1 NOTE https://www.geneanet.org/archives/actes/actesenligne/2287940
+0 @SLY59@ SOUR
+1 TITL Insee via MatchID • Robert Joseph Pister, 1929–2017, acte n° 61 de Stiring-Wendel
+1 NOTE https://deces.matchid.io/id/6UI2rOMc58IL
+0 @SLY60@ SOUR
+1 TITL Insee via MatchID • Anne Rose Leydinger, 1933–2025, acte n° 101 de Forbach
+1 NOTE https://deces.matchid.io/id/QNo76rFgyC3_
+0 @SLY61@ SOUR
+1 TITL Insee via MatchID • Patrick Jean Pierre Leydinger, 1959–2019, acte n° 113 de Fos-sur-Mer
+1 NOTE https://deces.matchid.io/id/LM0em8sup6S6
+0 @SLY62@ SOUR
+1 TITL Insee via MatchID • René Louis Leydinger, 1937–2017, acte n° 98 de Forbach
+1 NOTE https://deces.matchid.io/id/lMcrINGoSfko
+0 @SLY63@ SOUR
+1 TITL Insee via MatchID • Émile René Leydinger, 1931–1982, acte n° 35 de L’Hôpital
+1 NOTE https://deces.matchid.io/id/-m1XjD_aZxun
+0 @SKP10@ SOUR
+1 TITL Insee via MatchID • Julie Kupper, 1905–1989, acte n° 357 de Saint-Avold
+1 NOTE https://deces.matchid.io/id/nkzpHqxep6DI
+0 @SKP11@ SOUR
+1 TITL Insee via MatchID • Nicolas Kupper, 1910–1975, acte n° 111 de Freyming-Merlebach
+1 NOTE https://deces.matchid.io/id/-6idPlJ__uhP
+0 @SFI6@ SOUR
+1 TITL Filae • Relevés associatifs, René Louis Leydinger, recherche avec Louis Leydinger comme père
+1 NOTE https://www.filae.com/search?fn=Rene&ln=Leydinger&ffn=Louis&fln=Leydinger
+0 @SKP12@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Paul Kupper, 1895–1943
+1 NOTE https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=paul
+0 @SKP13@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Élisabeth Kupper, 1896–1968
+1 NOTE https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=elisabeth
+0 @SKP14@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Marguerite Kupper, 1901–1966
+1 NOTE https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=marguerite
+0 @SKP15@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Julie Kupper, 1905–1989
+1 NOTE https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=julie
+0 @SKP16@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Jacques Albrecht, baptême en 1895 et mariage avec Julie Kupper en 1937
+1 NOTE https://gw.geneanet.org/ejacobs?lang=en&n=albrecht&oc=21&p=jacques
+0 @SKP17@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Pierre Kupper, pâtre et journalier, 1863–1916
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=pierre
+0 @SKP18@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Madeleine Becker, épouse de Pierre Kupper
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=becker&oc=16&p=madeleine
+0 @SKP19@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Suzanne Kupper, 1867–1870
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=suzanne
+0 @SKP20@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Marie Kupper, 1869–1870
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=marie
+0 @SKP21@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Élisabeth Vachs, 1842
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=elisabeth
+0 @SKP22@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Catherine Vachs, née en 1843
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=catherine
+0 @SKP23@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Pierre Vachs, né en 1844
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=pierre
+0 @SLY64@ SOUR
+1 TITL AD Moselle • Freyming, table des mariages, Émilie Kaczmarek, 30 octobre 1936, n° 47, en bas à gauche · 9 NUM /8E243, vue 380
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/380
+0 @SFI7@ SOUR
+1 TITL Filae • Relevés associatifs, René Louis Leydinger avec les parents Louis Leydinger et Émilie Kaczmarek
+1 NOTE https://www.filae.com/search?fn=Rene&ln=Leydinger&ffn=Louis&fln=Leydinger&mfn=Emilie&mln=Kaczmarek
+0 @SLY65@ SOUR
+1 TITL Le Républicain Lorrain • René Leydinger, Guenviller, avis du 18 février 2017
+1 NOTE https://www.libramemoria.com/defunts/leydinger-rene/ef3c653e46c6415ebcdfe28bcccf4622
+0 @SLY66@ SOUR
+1 TITL AD Moselle • Merlebach, table des naissances, Walter, Sophie le 19 avril 1913 n° 58 et deux Alfred, en haut à gauche · 9 NUM /8E462, vue 219
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219
 0 TRLR

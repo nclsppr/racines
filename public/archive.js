@@ -6,6 +6,10 @@ const requests=[
  [0,'Forbach','Parents d’Yvette Breyer','Décès du 16 octobre 1997, acte n° 379. Comparer les noms des parents à la naissance.','03 87 84 31 33',forbach],
  [1,'Freyming-Merlebach','Naissance de Lucien et mariage de Willy','Merlebach, naissance n° 116 de 1936 et mariage n° 80 de 1952.','03 87 29 69 60',civic],
  [12,'Freyming-Merlebach','Mariage Leydinger et Walter','Freyming, acte n° 50 du 22 août 1928. Rechercher les quatre parents des époux.','État civil de Freyming-Merlebach',civic],
+ [20,'Freyming-Merlebach','Pierre Jean Leydinger et Marie Rose Moser','Comparer la naissance n° 248 de 1928 et le mariage n° 104 de 1949 à Freyming.','État civil de Freyming-Merlebach',civic],
+ [21,'Creutzwald','Quel âge avait Gilbert Leydinger ?','Décès n° 18 du 23 mars 1935. Relever son âge et ses parents.','État civil de Creutzwald','https://www.creutzwald.fr/'],
+ [22,'Freyming-Merlebach','Les parents de Sophie Walter','Merlebach, mariage n° 33 du 2 juillet 1932. Comparer les parents de Sophie et de Rose.','État civil de Freyming-Merlebach',civic],
+ [23,'Forbach','La filiation d’Anne Rose Pister née Leydinger','Décès n° 101 du 16 février 2025. Comparer avec les parents de Lucien.','État civil de Forbach',forbach],
  [13,'Fos-sur-Mer','Décès de Patrick Leydinger','Acte n° 113 du 26 novembre 2019. Vérifier les noms complets de ses parents.','État civil de Fos-sur-Mer','https://www.fossurmer.fr/'],
  [14,'Commune du mariage','Mariage de Lucien et Liliane','Relever d’abord la commune et la date en marge de la naissance de Lucien ou dans le livret de famille.','État civil de la commune à préciser','https://www.service-public.fr/particuliers/vosdroits/F1432'],
  [2,'Freyming-Merlebach','La stèle Leydinger et Walter','Confirmer les prénoms et les dates dans le registre du cimetière de Hochwald.','03 87 29 69 60',S.T2.url],
@@ -145,6 +149,51 @@ Je cherche à consulter le dossier 15270 X 26 sous la cote BB/11/9444 à Pierref
 Il s’agit de Guillaume Breyer, mineur né à Hamborn le 22 août 1897, et de Marie Breyer née Kupper à Merlebach le 14 mai 1899. L’inventaire cite aussi Juliette Breyer, née le 9 novembre 1924.
 
 Le dossier contient-il des extraits d’état civil, un état des enfants, les noms des parents de Guillaume ou une photographie ? Pourriez-vous m’indiquer les modalités de consultation et, le cas échéant, les frais de reproduction avant toute commande ?
+
+Bien cordialement,
+Nicolas Pieper`);
+data.letters.push(
+`Objet — Pierre Jean Leydinger, naissance et mariage à Freyming
+
+Madame, Monsieur,
+
+Je cherche à vérifier une filiation dans ma famille. Pourriez-vous me transmettre une copie ou un relevé de la naissance de Pierre Jean Leydinger, inscrite à Freyming le 1er novembre 1928, acte n° 248 ?
+
+Un mariage entre Pierre Jean Leydinger et Marie Rose Moser figure également à Freyming le 4 novembre 1949, acte n° 104. Les prénoms et noms des parents du marié ainsi que sa date de naissance me permettraient de vérifier s’il s’agit de la même personne.
+
+Merci de bien vouloir me prévenir avant tout frais.
+
+Bien cordialement,
+Nicolas Pieper`,
+`Objet — Décès de Gilbert Charles Émile Leydinger à Creutzwald, acte n° 18 de 1935
+
+Madame, Monsieur,
+
+Pourriez-vous m’adresser la copie de l’acte de décès n° 18 de Gilbert Charles Émile Leydinger, inscrit à Creutzwald le 23 mars 1935 ? Je cherche à distinguer deux homonymes. À défaut de copie, l’âge, le lieu de naissance, les noms et prénoms des parents et, le cas échéant, du conjoint me seraient particulièrement utiles.
+
+Merci de me prévenir avant tout frais.
+
+Bien cordialement,
+Nicolas Pieper`,
+`Objet — Mariage de Sophie Walter et de Louis Rinner à Merlebach, n° 33 de 1932
+
+Madame, Monsieur,
+
+Dans le cadre d’une recherche sur ma famille, pourriez-vous m’adresser une copie de l’acte de mariage n° 33 du 2 juillet 1932 à Merlebach entre Sophie Walter et Louis Rinner ?
+
+À défaut, je vous serais reconnaissant de m’indiquer les date et lieu de naissance de Sophie, ainsi que les noms, prénoms et domiciles de ses parents. Ces indications me permettraient de comparer sa filiation avec celle de Rose Walter, mariée en 1928 à Freyming.
+
+Merci de me prévenir avant tout frais.
+
+Bien cordialement,
+Nicolas Pieper`,
+`Objet — Décès d’Anne Rose Pister née Leydinger à Forbach, n° 101 de 2025
+
+Madame, Monsieur,
+
+Pourriez-vous me faire parvenir la copie de l’acte de décès n° 101 de l’année 2025, concernant Anne Rose Leydinger, épouse Pister, née le 15 avril 1933 à Merlebach et décédée le 16 février 2025 à Forbach ?
+
+J’aimerais vérifier les noms et prénoms de ses parents dans le cadre d’une recherche familiale. Merci de me prévenir avant tout frais.
 
 Bien cordialement,
 Nicolas Pieper`);

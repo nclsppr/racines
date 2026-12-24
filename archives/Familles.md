@@ -122,7 +122,7 @@ Sources · [BR6](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/350
 
 ### Patrick Jean Pierre Leydinger
 
-Né le 2 mai 1959 à Freyming-Merlebach selon le fichier des décès, Patrick meurt à Fos-sur-Mer le 26 novembre 2019, à 60 ans. L’acte porte le n° 113. Un avis publié à Cocheren annonce une messe du souvenir à Belle-Roche pour le 7 décembre suivant.
+Né le 2 mai 1959 à Freyming-Merlebach selon le fichier des décès, Patrick meurt à Fos-sur-Mer le 26 novembre 2019, à 60 ans. L’acte porte le n° 113. L’avis nomme son épouse, Kalidja, et annonce une messe du souvenir à Belle-Roche, à Cocheren, le 7 décembre à 18 heures.
 
 Sources · [LY4](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) · [LY5](https://www.acte-deces.fr/acte-de-deces-fos-sur-mer-2019)
 
@@ -854,9 +854,9 @@ Sources · [MP11](https://gw.geneanet.org/ejacobs?lang=fr&n=kieffer&oc=29&p=nico
 
 ### Une fiche au nom complet d’Yvette
 
-Dans l’index français de l’état civil de MyHeritage, une notice Marguerite Yvette Breyer associe les années 1928 et 1997 et comporte les rubriques père et mère. Leur contenu est masqué dans l’aperçu. Une deuxième mention concerne un fils né en 1959 et mort en 2016, les années de Gérard. Les recherches inverses favorisent le couple Breyer–Kupper. Pour valider le lien, il reste à lire les deux noms ensemble sur la fiche complète ou dans un acte.
+Dans l’index français de l’état civil de MyHeritage, une notice Marguerite Yvette Breyer associe les années 1928 et 1997 et comporte les rubriques père et mère. Leur contenu est masqué dans l’aperçu. Une deuxième mention concerne un fils né en 1959 et mort en 2016, les années de Gérard. En demandant les Breyer dont la mère s’appelle Marie Kupper, la première réponse porte le nom de Marguerite Yvette, avec les deux mêmes années. Pour valider le lien, il reste à lire les deux noms ensemble sur la fiche complète ou dans un acte.
 
-Sources · [MH1](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Yvette+fnmo.1+ln.Breyer+lnmsrs.false&qevents-event1=Event+et.birth+ey.1928&qevents=List) · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · [G](https://www.libramemoria.com/defunts/pieper-gerard/723603985c584c4ca5f65e83b6c13a33) · [MH8](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Guillaume+fnmo.1+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) · [MH9](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Marie+fnmo.1+ln.Kupper+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Guillaume+ln.Breyer&qrelatives=List) · [BR26](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185942/deces-1997.txt) · [FI4](https://www.filae.com/search?fn=Gerard&ln=Pieper&mfn=Yvette&mln=Breyer) · [FI5](https://blog.myheritage.fr/2021/12/myheritage-publie-359-millions-de-donnees-historiques-francaises-supplementaires/)
+Sources · [MH13](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) · [MH1](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Yvette+fnmo.1+ln.Breyer+lnmsrs.false&qevents-event1=Event+et.birth+ey.1928&qevents=List) · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · [G](https://www.libramemoria.com/defunts/pieper-gerard/723603985c584c4ca5f65e83b6c13a33) · [MH8](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Guillaume+fnmo.1+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) · [MH9](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Marie+fnmo.1+ln.Kupper+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Guillaume+ln.Breyer&qrelatives=List) · [BR26](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185942/deces-1997.txt) · [FI4](https://www.filae.com/search?fn=Gerard&ln=Pieper&mfn=Yvette&mln=Breyer) · [FI5](https://blog.myheritage.fr/2021/12/myheritage-publie-359-millions-de-donnees-historiques-francaises-supplementaires/)
 
 ### Deux décrets pour un même foyer
 
@@ -888,9 +888,33 @@ Le père du Nicolas de 1839 est maçon. Au mariage du 1ᵉʳ février 1837 à Si
 
 Sources · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) · [SIE2](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4)
 
+### Paul, Élisabeth, Marie, Marguerite et Julie Kupper
+
+Marie, née en mai 1899, serait la troisième des cinq enfants que le relevé d’Édouard Jacobs attribue à Nicolas Kupper et Anne Catherine Pfeiffer. Paul serait né le 6 février 1895, Élisabeth le 12 décembre 1896, Marguerite le 20 décembre 1901 et Julie le 8 septembre 1905. Paul meurt selon cet arbre en janvier 1943 à Merlebach. Pendant l’évacuation, un Paul Kupper apparaît à Saint-Romain dans la Vienne. Il reste à comparer son âge et son foyer avec ceux du frère de Marie.
+
+Sources · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KP12](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=paul) · [KP13](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=elisabeth) · [KP14](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=marguerite) · [KP15](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=julie) · [EV8](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255)
+
+### Julie et Jacques à Saint-Avold
+
+La dernière des cinq enfants aurait épousé Jacques Albrecht à Saint-Avold le 4 août 1937. Jacobs indique pour Jacques un baptême à Guerting le 7 juillet 1895 et un décès à Saint-Avold le 9 mai 1968. L’Insee confirme la date et la commune de naissance de Julie ainsi que son décès à Saint-Avold le 21 septembre 1989, acte n° 357. Si la filiation d’Yvette est confirmée, Julie serait sa tante maternelle.
+
+Sources · [KP10](https://deces.matchid.io/id/nkzpHqxep6DI) · [KP15](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=julie) · [KP16](https://gw.geneanet.org/ejacobs?lang=en&n=albrecht&oc=21&p=jacques) · [MH13](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List)
+
+### Pierre, Suzanne et Marie, avant Nicolas
+
+Selon le relevé de Merlebach repris par Édouard Jacobs, André Kupper et Suzanne Vachs perdent deux petites filles en mars 1870. Marie, âgée de huit mois, meurt le 1ᵉʳ et Suzanne, deux ans, le 27. Nicolas, futur mineur, naît en novembre de l’année suivante. Son aîné Pierre, né en avril 1863, est dit pâtre et journalier. À 43 ans, le 24 avril 1906, il aurait épousé Madeleine Becker à Merlebach. Les deux Marie Kupper, celle de 1869 et celle de 1899, appartiennent à deux générations différentes.
+
+Sources · [KP4](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=andre) · [KP5](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=suzanne) · [KP17](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=pierre) · [KP18](https://gw.geneanet.org/ejacobs?lang=fr&n=becker&oc=16&p=madeleine) · [KP19](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=suzanne) · [KP20](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=marie) · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18)
+
+### Quatre naissances chez les Vachs
+
+Après Suzanne née en janvier 1841, le même arbre donne trois autres enfants à Nicolas Vachs et Suzanne Wirig. Élisabeth, née le 6 février 1842, ne vit qu’un jour. Catherine naît le 11 mars 1843 et Pierre le 13 décembre 1844. Leur père serait mort le 27 décembre 1844, deux semaines après la naissance de Pierre. Le dernier acte de l’année à retrouver est donc celui du décès de Nicolas.
+
+Sources · [KP5](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=suzanne) · [KP6](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=nicolas) · [KP7](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=suzanne) · [KP21](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=elisabeth) · [KP22](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=catherine) · [KP23](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=pierre)
+
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
-Ses parents sont Émile Pierre Leydinger et Rose Walter. L’enquête mène à Irène Hewener et à Sophie Walter, puis à une famille de charpentiers dont le lien reste incertain.
+Ses parents sont Émile Pierre Leydinger et Rose Walter. Deux fratries se dessinent autour d’eux. Le lien avec les charpentiers de Falck reste incertain.
 
 **Parenté à vérifier.** Les rapprochements proposés restent distincts des liens établis.
 
@@ -1062,6 +1086,96 @@ Pour la mère de Jean Gaspard, les relevés passent de Walster à Wahlster. L’
 
 Sources · [BG6](https://gw.geneanet.org/ejacobs?lang=fr&n=walster&p=anne+elisabeth) · [BG8](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=anna+elisabetha) · [BG22](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=johann+mathias) · [BG23](https://gw.geneanet.org/schweikert?lang=fr&n=maquine+mackine&p=anna+margaretha)
 
+## [Les frères et sœurs de Lucien et de Rose](https://racines.pieper.fr/#fratries)
+
+Un mariage à Freyming, un décret qui compte six enfants et les avis publiés par quatre familles, jusqu’en 2025.
+
+**Parenté à vérifier.** L’acte de décès de Lucien nomme Émile Pierre Leydinger et Rose Walter. Les deux fratries proposées par Eric Thisse restent à vérifier, personne par personne.
+
+### Six enfants en 1938, sept dans l’arbre
+
+Dans le Journal officiel de 1938, Rose Walter, épouse d’Émile Leydinger à Merlebach, reçoit la médaille de bronze de la Famille française pour six enfants. L’arbre d’Eric Thisse réunit Irène, Pierre, René, Lucien et trois femmes nées Leydinger, connues sous les noms de Carreau, Pawlak et Pister. Une naissance plus tardive pourrait expliquer le septième enfant. Le décret ne donne aucun prénom.
+
+Sources · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) · [JO4](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/55/46a5c327-2c2b-48e8-8815-696267255345) · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+
+### Pierre Jean Leydinger, le 1ᵉʳ novembre 1928
+
+Soixante et onze jours après le mariage d’Émile et Rose, la table de Freyming inscrit Pierre Jean Leydinger au n° 248. À la recherche d’un fils de Rose Walter, l’index français sur MyHeritage fait ressortir un Pierre Jean né en 1928. L’arbre Thisse cite un Pierre, sans date. À Freyming, un Pierre Jean Leydinger épouse Marie Rose Moser le 4 novembre 1949, acte n° 104. Si le marié est bien le nouveau-né de 1928, il venait d’avoir 21 ans depuis trois jours. Ces deux actes permettraient de vérifier ses parents.
+
+Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [LY49](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/253) · [MH14](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Pierre+fnmo.1+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) · [MH4](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Rose+fnmo.1+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Emile+ln.Leydinger&qrelatives=List) · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) · [LY15](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/479) · [LY16](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/483)
+
+### Qui retrouve Lucien à sa sortie de la mine ?
+
+Le journal montre un frère mineur de Lucien en avril 1962, sans le prénommer. En plus de Pierre, l’arbre donne un frère appelé René. À Merlebach, Émile René Leydinger figure au 16 décembre 1931, n° 242. Il meurt à L’Hôpital le 9 août 1982. À Freyming, René Louis Leydinger apparaît le 5 juillet 1937. Il meurt à Forbach le 16 février 2017, acte n° 98. Un relevé Filae ressort en indiquant pour parents Louis Leydinger et Émilie Kaczmarek, mariés à Freyming le 30 octobre 1936. René Louis appartient donc vraisemblablement à un autre foyer. L’avis de Guenviller donne le 17 février pour son décès, un jour après la date de l’Insee. Le prénom usuel d’Émile René reste à vérifier.
+
+Sources · [R1](https://www.republicain-lorrain.fr/actualite/2015/02/21/drame-minier-au-denouement-heureux-les-emmures-de-merlebach-en-1962) · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) · [LY7](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/275) · [LY50](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/358) · [LY8](https://www.acte-deces.fr/recherche-deces-famille-leydinger) · [LY62](https://deces.matchid.io/id/lMcrINGoSfko) · [LY63](https://deces.matchid.io/id/-m1XjD_aZxun) · [FI6](https://www.filae.com/search?fn=Rene&ln=Leydinger&ffn=Louis&fln=Leydinger) · [FI7](https://www.filae.com/search?fn=Rene&ln=Leydinger&ffn=Louis&fln=Leydinger&mfn=Emilie&mln=Kaczmarek) · [LY64](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/380) · [LY14](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382) · [LY65](https://www.libramemoria.com/defunts/leydinger-rene/ef3c653e46c6415ebcdfe28bcccf4622)
+
+### Carreau, Pawlak et Pister
+
+Les prénoms de ces trois femmes sont privés dans l’arbre. Les avis de leurs époux donnent deux correspondances possibles, Elfriede Leydinger et Anne Leydinger. Pour Carreau, le prénom manque toujours. On ne peut pas attribuer à cette sœur une naissance d’après le seul calendrier. Ainsi, les inscriptions de René Louis à Freyming le 5 juillet 1937 et d’Hildegarde à Merlebach le 27 octobre suivant ne sont séparées que de 114 jours. Plusieurs foyers portent le patronyme.
+
+Sources · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) · [LY6](https://www.libramemoria.com/defunts/pawlak-herbert/fc9d86cd368745f8a8abbb3d2f0af3bc) · [LY51](https://www.libramemoria.com/defunts/pister-robert/6a007a4cdbb149f789770c14624196fd) · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [LY50](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/358)
+
+### Rose et les six autres Walter
+
+Dans l’arbre Thisse, les notices d’Hélène, Jean, Emma, Alfred, Anne et Sophie Walter désignent Rose Leydinger née Walter comme sœur. Celle de Rose renvoie à Sophie et à cinq autres frères et sœurs. Les parents apparaissent sous les noms Walter et Bruder, sans prénoms visibles. Ces sept notices ont le même auteur. Pour tester cette piste, on peut comparer les noms des parents dans les mariages des enfants.
+
+Sources · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [MH4](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Rose+fnmo.1+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Emile+ln.Leydinger&qrelatives=List) · [MH5](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Sophie+fnmo.1+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List)
+
+### Deux mariages à quatre ans d’intervalle
+
+Le 22 août 1928 à Freyming, le mariage n° 50 réunit Rose Walter et Émile Pierre Leydinger. Le 2 juillet 1932 à Merlebach, le mariage n° 33 réunit Sophie Walter et Louis Rinner. Une Sophie Walter inscrite à Merlebach le 19 avril 1913, n° 58, aurait alors dix-neuf ans. Pour le mariage, le jour est surchargé à la lettre W et se lit plus facilement à la lettre R. Si le même couple est nommé dans les deux actes, on pourra remonter avec les lieux de naissance, les domiciles et les éventuelles mentions de décès.
+
+Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [LY42](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/319) · [LY43](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/314) · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List)
+
+### Quatre générations autour d’Irène
+
+Irène Hewener née Leydinger meurt en 2015, le 16 février comme son époux Gauthier, mort trente et un ans plus tôt. L’avis nomme leur entourage à trois générations. Pour Irène, il cite sa fille Évelyne Hewener et son gendre André Thisse, puis Eric et Hélène, Régis et Magalie à la ligne des petits-enfants, et enfin Noémie, son arrière-petite-fille. La rédaction ne précise ni les couples de parents à chaque génération, ni le nom de famille de Noémie.
+
+Sources · [LY46](https://www.libramemoria.com/defunts/hewener-irene/7654701e9ba24e6abf41ab0cc6babdcc) · [LY41](https://deces.matchid.io/id/7IYsHfaEH_wF) · [LY45](https://deces.matchid.io/id/qbSMCE3eXi15) · [LY39](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/471) · [LY40](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/479) · [FI1](https://www.filae.com/search?ln=Leydinger&ffn=Emile+Pierre&fln=Leydinger&mfn=Rose&mln=Walter)
+
+### Anne Rose Leydinger et Robert Pister
+
+Anne est inscrite le 15 avril 1933 à Merlebach, n° 79. L’index des décès et l’avis de 2025 la retrouvent sous les prénoms Anne Rose et le nom d’épouse Pister. Robert Joseph Pister, né le 25 juin 1929 à Freyming, est mort à Stiring-Wendel le 16 avril 2017. Son avis nomme son épouse Anne née Leydinger, évoque son fils déjà décédé et cite sa belle-fille Claudine Pister née Wolf. Sandra Pister, accompagnée de Marc, et Yannick Pister figurent à la génération des petits-enfants. Anne est morte à Forbach le 16 février 2025. Son acte n° 101 permettrait de vérifier si elle est la sœur de Lucien.
+
+Sources · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [LY8](https://www.acte-deces.fr/recherche-deces-famille-leydinger) · [LY9](https://avis-de-deces.pompes-funebres-burkhard.fr/avis-de-deces/anne-rose-pister-forbach-735fd2b5) · [LY51](https://www.libramemoria.com/defunts/pister-robert/6a007a4cdbb149f789770c14624196fd) · [LY59](https://deces.matchid.io/id/6UI2rOMc58IL) · [LY60](https://deces.matchid.io/id/QNo76rFgyC3_) · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List)
+
+### Elfriede Leydinger et Herbert Pawlak
+
+Herbert Pierre Pawlak naît à Merlebach le 18 octobre 1941 et meurt à Saint-Avold le 29 janvier 2023. Son avis cite Elfriede, née Leydinger, ses fils Fabrice et Hervé, sa belle-fille Angélique et ses petits-enfants Lukas et Amélie. En octobre 2025, la paroisse de Hochwald associe Herbert à un autre petit-fils, Jérôme. Leurs deux noms côtoient Leydinger et Walter sur la stèle. À Merlebach, le 15 février 1944, une Elfriede Leydinger est inscrite au n° 39. Si c’est bien l’épouse d’Herbert et la sœur de Lucien, cette naissance serait postérieure au décompte de 1938.
+
+Sources · [LY11](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/375) · [LY10](https://www.acte-deces.fr/recherche-deces-famille-pawlak) · [LY6](https://www.libramemoria.com/defunts/pawlak-herbert/fc9d86cd368745f8a8abbb3d2f0af3bc) · [LY33](https://commune-betting.fr/PDF/planning-vie-paroissiale-10-25.pdf#page=2) · [T1](https://en.geneanet.org/cemetery/view/13870251/persons/) · [T2](https://www.freyming-merlebach.fr/Votre-mairie/Vos-demarches/Etat-Civil-Population-Elections/Deces.html#cimetieres) · [LY17](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/461) · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345)
+
+### De Cocheren à Fos-sur-Mer
+
+Patrick Jean Pierre Leydinger est né le 2 mai 1959. À sa mort le 26 novembre 2019 à Fos-sur-Mer, l’avis nomme Kalidja, son épouse, et désigne ses parents comme Monsieur et Madame Lucien Leydinger. Il cite aussi un frère, des sœurs et les enfants des neveux et nièces. La famille annonce une messe le 7 décembre à 18 heures à Belle-Roche. La piste d’un frère de Chantal est solide. Le prénom de la mère reste à contrôler dans l’acte de décès n° 113.
+
+Sources · [LY4](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) · [LY5](https://www.acte-deces.fr/acte-de-deces-fos-sur-mer-2019) · [LY61](https://deces.matchid.io/id/LM0em8sup6S6) · L1 · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+
+### Quel âge avait Gilbert Leydinger ?
+
+L’arbre Thisse présente Gilbert Charles Émile, né vers 1907, comme le père d’Irène. À Creutzwald, son nom complet figure dans la table des décès au 23 mars 1935, n° 18, dix-sept mois avant la naissance de Lucien. À Merlebach, un Gilbert Leydinger figure le 26 août 1934 au n° 129. Un enfant de cet âge aurait eu près de sept mois en mars 1935. L’acte de décès doit permettre de choisir entre un adulte, ce nourrisson ou un autre homonyme. Le père de Lucien s’appelle Émile Pierre.
+
+Sources · [MH6](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Gilbert+fnmo.1+ln.Leydinger+lnmsrs.false) · [MH12](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Mohr&qrelatives=List) · [LY44](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/489) · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295)
+
+### Les enfants de Jean Leydinger et de Marguerite Mohr
+
+L’arbre de Mickael Vogt réunit Jean, Charles Jacques, François Adam, Anne, Louis et Erick, avec un septième nom masqué. Plusieurs prénoms se retrouvent en allemand dans les tables de Sainte-Marie-aux-Chênes et de Roncourt. Le relevé de Bouly78 donne François Adam comme fils de Jean et de Marguerite Mohr et situe son mariage avec Mathilde Bossenmeyer le 25 septembre 1931 à Oberdorf-Spachbach, dans le Bas-Rhin. Rien ne permet encore de donner ces mêmes parents à Émile Pierre.
+
+Sources · [MH12](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Mohr&qrelatives=List) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY21](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/59) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [LY55](https://gedbas.genealogy.net/person/show/1400729737) · [LY56](https://gedbas.genealogy.net/person/show/1400729741) · [LY58](https://www.geneanet.org/archives/actes/actesenligne/2287940)
+
+### Jean, mineur aux yeux bleus
+
+La fiche militaire n° 538 de la classe 1899 donne Jean Leidinger, né le 6 juin 1879 à Stiring-Wendel, mineur domicilié à Sainte-Marie-aux-Chênes. Il mesure 1,67 m, a les cheveux blonds et les yeux bleus. Ses parents sont Pierre et Marguerite Schmidt. La date de naissance et le domicile relient la fiche au Johann qui épouse Margareta Mohr en 1904. Le registre de naissance et la fiche militaire écrivent Leidinger avec un i, le marié signe avec un y.
+
+Sources · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY24](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/83) · [LY56](https://gedbas.genealogy.net/person/show/1400729741)
+
+### Un décès déclaré par Margaretha Schmitt
+
+Jean n’a pas encore trois ans lorsque son père Peter Leidinger, charpentier né à Falck, meurt à son domicile de Stiring-Wendel. Sa femme Margaretha née Schmitt déclare qu’il est mort à cinq heures et demie du matin le 6 avril 1882. L’acte n° 33 donne les parents du défunt, Peter Leidinger et Margaretha Gaudron. La table confirme le mois d’avril. Le relevé de Bouly78 situe ce décès un mois trop tôt, le 6 mars.
+
+Sources · [LY53](https://www.archives57.com/ark:/23948/1462198.1828644/dao/0/129) · [LY54](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/150) · [LY57](https://gedbas.genealogy.net/person/show/1400729743) · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44) · [LY29](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612)
+
 ## [De Merlebach à Civray en 1939](https://racines.pieper.fr/#civray)
 
 Où chercher les familles d’Yvette et de Lucien au moment de l’évacuation de la Moselle ?
@@ -1098,9 +1212,9 @@ Sources · [EV20](https://fileserver-az.core.ac.uk/download/pdf/199291268.pdf#pa
 
 ### Nicolas Kupper à deux adresses
 
-En 1939 et 1940, le nom de Nicolas Kupper apparaît à Civray et à Saint-Romain. Dans les deux cas, le lieu d’origine est Freyming-Merlebach. Le père de Marie aurait alors 67 ou 68 ans. Les dossiers 22 W 33 et 22 W 116 permettraient de vérifier s’il s’agit de lui, d’un seul homme ayant changé de commune ou d’homonymes. À Saint-Romain, on trouve aussi Joséphine et Paul Kupper et une Anne Breyer. Une autre ligne au nom d’Anne Breyer renvoie au Vigeant.
+En 1939 et 1940, le nom de Nicolas Kupper apparaît à Civray et à Saint-Romain. Dans les deux cas, le lieu d’origine est Freyming-Merlebach. Le père de Marie aurait alors 67 ou 68 ans. Un autre Nicolas Kupper, né à Merlebach le 25 décembre 1910 et mort le 27 mars 1975, aurait eu une trentaine d’années. Les dossiers 22 W 33 et 22 W 116 permettraient de vérifier s’il s’agit de lui, d’un seul homme ayant changé de commune ou d’homonymes. À Saint-Romain, on trouve aussi Joséphine et Paul Kupper et une Anne Breyer. Une autre ligne au nom d’Anne Breyer renvoie au Vigeant.
 
-Sources · [EV7](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=63) · [EV8](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255) · [EV13](https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeda778d2b7c2485f) · [EV14](https://archives-deux-sevres-vienne.fr/ark:/28387/vta291fa9f534e7e5ee) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KP2](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=nicolas)
+Sources · [EV7](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=63) · [EV8](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255) · [EV13](https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeda778d2b7c2485f) · [EV14](https://archives-deux-sevres-vienne.fr/ark:/28387/vta291fa9f534e7e5ee) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KP2](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=nicolas) · [KP11](https://deces.matchid.io/id/-6idPlJ__uhP)
 
 ### Jean à Thollet et Sophie à Pressac
 
