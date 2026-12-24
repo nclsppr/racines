@@ -12,14 +12,14 @@ function go(n){
  <button class="tile" data-act="story">${img('metier-13','','loading="lazy"')}<span class="cap"><b>Les emmurés de Merlebach</b><small>Le récit d’avril 1962</small></span></button>
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
  <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} tirages de famille et de lieux</small></span></button></div>
- <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Yvette Breyer, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').innerHTML=extra}}
+ <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Yvette Breyer, d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').innerHTML=extra}}
  if(n===2)mapInit();window.scrollTo(0,0);
 }
 function expand(on){document.body.classList.toggle('expanded',on);$('#expand').innerHTML=ic(on?'x':'expand');$('#expand').ariaLabel=on?'Réduire la vue':'Plein écran';$('#expand').title=$('#expand').ariaLabel}
 function home(){remember();root=selected=1;mode=0;fit(false);go(0)}
 // Opens the fan on another ancestor, for the links kept in the dossiers.
 function branchTree(id=5){
- remember();pistes=true;root=selected=id;mode=0;depth=id===5?7:6;fit(false);go(0);
+ remember();pistes=true;root=selected=id;mode=0;depth=({5:7,6:7,44:6,354:7})[id]||6;fit(false);go(0);
  $('#workspace').scrollIntoView({block:'start'});
 }
 function gap(id,sex){let i=({5:8,12:12,13:12,34:4,35:4,64:9,65:9})[id];modal((sex?'Mère':'Père')+' à identifier',`<p>La filiation de ${e(nameOf(P[id]))} reste à établir. ${id===5?'À Merlebach, comparer la naissance n° 24 de 1928 au mariage n° 80 de 1952, puis au décès n° 379 de Forbach.':id===12||id===13?'Lire le mariage n° 50 du 22 août 1928 à Freyming et la naissance de Lucien, n° 116 de 1936 à Merlebach.':'Chercher en priorité une naissance ou un mariage citant les deux parents.'}</p>${member(P[id])}${id===5?dossierLink('originesbreyer'):[12,13].includes(id)?dossierLink('originesleydinger'):''}<button class="btn mt" ${i!==undefined?'data-letter="'+i+'"':'data-nav="5"'}>Voir les démarches</button>`)}
@@ -100,6 +100,9 @@ go(0);
 function openReference(){
  const key=location.hash.slice(1);
  if(key==='arbreyvette')return branchTree();
+ if(key==='arbrekupper')return branchTree(44);
+ if(key==='arbremeyer')return branchTree(354);
+ if(key==='arbrelucien')return branchTree(6);
  if(key==='arbrebonhomme')return branchTree(183);
  if(Object.hasOwn(passagesDirects,key)){
    const [file,i]=passagesDirects[key];

@@ -288,6 +288,11 @@
 1 SOUR @SFI1@
 1 SOUR @SLY49@
 1 SOUR @SMH14@
+1 SOUR @SLY71@
+1 SOUR @SLY73@
+1 SOUR @SLY74@
+1 SOUR @SFI12@
+1 SOUR @SFI13@
 1 SOUR @SLY14@
 1 SOUR @SLY64@
 1 SOUR @SFI7@
@@ -463,7 +468,7 @@
 1 SEX M
 1 BIRT
 2 DATE 22 AUG 1897
-2 PLAC Hamborn (Allemagne)
+2 PLAC Hamborn, Allemagne
 2 SOUR @SAN1@
 2 SOUR @SAN5@
 2 SOUR @SGNF@
@@ -560,13 +565,21 @@
 1 SEX M
 1 DEAT Y
 2 SOUR @SL9@
+1 FAMC @F12@
+2 STAT challenged
 1 FAMS @F6@
 1 NOTE Père de Lucien. Son nom complet figure dans l’acte de décès de son fils. Les deux entrées du mariage Leydinger–Walter renvoient au même acte n° 50 du 22 août 1928 à Freyming. Le couple a ensuite un fils à Merlebach en 1936
 2 CONC . Le décès est antérieur à celui de Lucien, sans date plus précise. La stèle de Hochwald ne donne aucun prénom pour ces deux patronymes. Le Journal officiel du 10 août 1938 cite Rose, épouse d’Émile, à Merlebach parmi les m
 2 CONC édaillées de bronze de la Famille française, avec six enfants. Le décret est daté du 28 juillet 1938. Le décès de Gilbert Charles Émile à Creutzwald en mars 1935 précède de dix-sept mois la naissance de Lucien. Il faut écarte
-2 CONC r cette identification du père dans l’arbre Thisse.
+2 CONC r cette identification du père dans l’arbre Thisse. Jean Leydinger et Marguerite Mohr sont les parents probables d’Émile. Le relevé du mariage de 1928 et les deux tables décennales concordent. L’acte n° 50 doit encore confirme
+2 CONC r leur identité.
 1 SOUR @SLY1@
 1 SOUR @SLY2@
+1 SOUR @SFI18@
+1 SOUR @SFI19@
+1 SOUR @SFI20@
+1 SOUR @SLY73@
+1 SOUR @SLY23@
 1 SOUR @SL9@
 1 SOUR @SJO3@
 1 SOUR @SMH10@
@@ -599,6 +612,12 @@
 2 GIVN Rose
 2 SURN WALTER
 1 SEX F
+1 BIRT
+2 DATE 1908
+2 PLAC Allemagne
+2 SOUR @SFI8@
+2 SOUR @SFI14@
+2 SOUR @SFI16@
 1 DEAT Y
 2 SOUR @SL9@
 1 EVEN
@@ -611,19 +630,37 @@
 2 SOUR @SJO6@
 2 SOUR @SJO7@
 2 SOUR @SJO8@
+1 FAMC @F13@
+2 STAT challenged
 1 FAMS @F6@
 1 NOTE Mère de Lucien. Son nom de naissance figure dans l’acte de décès de son fils. Les deux entrées du mariage Leydinger–Walter renvoient au même acte n° 50 du 22 août 1928 à Freyming. Le couple a ensuite un fils à Merlebach en 1
-2 CONC 936. Le décès est antérieur à celui de Lucien, sans date plus précise. La stèle de Hochwald ne donne aucun prénom pour ces deux patronymes. Ni Rose ni Rosa Walter n’ont été repérées dans les tables de naissance de Freyming e
-2 CONC t de Merlebach pour 1903 à 1912. Il faut relever sa date et sa commune de naissance dans le mariage. Le Journal officiel du 10 août 1938 cite Rose, épouse d’Émile, à Merlebach parmi les médaillées de bronze de la Famille frança
-2 CONC ise, avec six enfants. Le décret est daté du 28 juillet 1938. L’arbre Thisse propose une mère née Bruder et six frères et sœurs, Hélène, Jean, Emma, Alfred, Anne et Sophie. Les prénoms des parents sont privés. Les actes de ma
-2 CONC riage de Rose et de Sophie restent à comparer.
-1 SOUR @SLY2@
+2 CONC 936. Le décès est antérieur à celui de Lucien, sans date plus précise. La stèle de Hochwald ne donne aucun prénom pour ces deux patronymes. Le relevé Filae obtenu avec le nom du conjoint situe sa naissance en Allemagne en 1908. L
+2 CONC a commune et la date précise restent à lire dans le mariage. Le Journal officiel du 10 août 1938 cite Rose, épouse d’Émile, à Merlebach parmi les médaillées de bronze de la Famille française, avec six enfants. Le décret est d
+2 CONC até du 28 juillet 1938. L’arbre Thisse propose une mère née Bruder et six frères et sœurs, Hélène, Jean, Emma, Alfred, Anne et Sophie. Le relevé Filae ressort pour Georges Walter et Anne. Ce sont les parents probables. Le nom d
+2 CONC e naissance de la mère reste à vérifier.
 1 SOUR @SLY1@
+1 SOUR @SLY2@
 1 SOUR @SL9@
+1 SOUR @SFI8@
+1 SOUR @SFI14@
+1 SOUR @SFI16@
+1 SOUR @SFI17@
 1 SOUR @SMH11@
+1 SOUR @SFI15@
 1 SOUR @SLY66@
 1 SOUR @SLY42@
 1 SOUR @SLY43@
+1 SOUR @SFI9@
+1 SOUR @SFI10@
+1 SOUR @SLY68@
+1 SOUR @SLY67@
+1 SOUR @SLY69@
+1 SOUR @SLY70@
+1 SOUR @SLY72@
+1 SOUR @SEV22@
+1 SOUR @SEV23@
+1 SOUR @SEV24@
+1 SOUR @SFI11@
 1 SOUR @SJO3@
 1 SOUR @SMH10@
 1 SOUR @SMH4@
@@ -860,6 +897,8 @@
 1 NOTE Nikolaus Kupper, mineur, épouse Anna Katharina Pfeiffer le 12 avril 1894. Il déclare sa fille Maria le lendemain de sa naissance. La date du décès est celle du relevé Jacobs. En 1939–1940, deux dossiers de la Vienne sont indexé
 2 CONC s au nom de Nicolas Kupper, à Civray et à Saint-Romain. L’identité du père de Marie reste à vérifier dans ces dossiers. Un homonyme né en 1910 à Merlebach était aussi en vie lors de l’évacuation.
 1 SOUR @SBR14@
+1 SOUR @SKA1@
+1 SOUR @SKA2@
 1 SOUR @SBR12@
 1 SOUR @SKP11@
 1 SOUR @SKP12@
@@ -895,6 +934,89 @@
 1 SOUR @SBR15@
 1 SOUR @SBR12@
 1 SOUR @SKP3@
+0 @I24@ INDI
+1 NAME Jean /LEYDINGER/
+2 GIVN Jean
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 6 JUN 1879
+2 PLAC Stiring-Wendel
+2 SOUR @SLY26@
+2 SOUR @SLY52@
+1 OCCU Mineur
+2 DATE 2 JAN 1904
+2 PLAC Sainte-Marie-aux-Chênes
+2 SOUR @SLY23@
+2 SOUR @SLY52@
+1 FAMC @F24@
+1 FAMS @F12@
+1 NOTE Père probable d’Émile. Son père déclare la naissance de Johann à sept heures du matin et signe Leidinger. Au mariage de 1904, Jean signe avec un y. Son matricule 538 le décrit blond aux yeux bleus, mesurant 1,67 m. Un fils Johan
+2 CONC n naît en août 1904.
+1 SOUR @SLY26@
+1 SOUR @SLY23@
+1 SOUR @SLY24@
+1 SOUR @SLY25@
+1 SOUR @SLY52@
+1 SOUR @SFI18@
+1 SOUR @SFI19@
+1 SOUR @SFI20@
+1 SOUR @SLY1@
+1 SOUR @SLY73@
+0 @I25@ INDI
+1 NAME Marguerite /MOHR/
+2 GIVN Marguerite
+2 SURN MOHR
+1 SEX F
+1 BIRT
+2 DATE 29 SEP 1883
+2 PLAC Püttlingen, Sarre, Allemagne
+2 SOUR @SLY23@
+1 OCCU Domestique
+2 DATE 2 JAN 1904
+2 PLAC Sainte-Marie-aux-Chênes
+2 SOUR @SLY23@
+1 FAMC @F25@
+1 FAMS @F12@
+1 NOTE Mère probable d’Émile. Margareta, domestique, signe son acte de mariage en 1904. Ses parents habitent alors Pflugscheid. Le couple déclare son fils Johann en août.
+1 SOUR @SLY23@
+1 SOUR @SLY24@
+1 SOUR @SLY25@
+1 SOUR @SFI19@
+1 SOUR @SFI18@
+1 SOUR @SFI20@
+1 SOUR @SLY1@
+1 SOUR @SLY73@
+0 @I26@ INDI
+1 NAME Georges /WALTER/
+2 GIVN Georges
+2 SURN WALTER
+1 SEX M
+1 FAMS @F13@
+1 NOTE Père probable de Rose. La recherche Filae avec Georges comme père retrouve son mariage avec Émile Pierre Leydinger et les mariages de Sophie et d’Anne Marie. Un décès en 1951 à Merlebach est à vérifier. Les homonymes ne sont pa
+2 CONC s réunis.
+1 SOUR @SFI14@
+1 SOUR @SFI16@
+1 SOUR @SFI17@
+1 SOUR @SWA1@
+1 SOUR @SFI15@
+1 SOUR @SLY1@
+1 SOUR @SLY2@
+1 SOUR @SLY66@
+1 SOUR @SLY70@
+0 @I27@ INDI
+1 NAME Anne
+2 GIVN Anne
+1 SEX F
+1 FAMS @F13@
+1 NOTE Le prénom Anne ressort du recoupement des mariages des filles Walter. Le nom Bruder vient de l’arbre Thisse. La recherche avec ce nom ne retrouve pas le mariage de 1928. On conserve seulement le prénom en attendant un acte.
+1 SOUR @SFI16@
+1 SOUR @SFI17@
+1 SOUR @SMH11@
+1 SOUR @SWA1@
+1 SOUR @SLY2@
+1 SOUR @SLY66@
+1 SOUR @SLY70@
 0 @I28@ INDI
 1 NAME Jean-Baptiste /CROUVOISIER/
 2 GIVN Jean-Baptiste
@@ -1217,17 +1339,29 @@
 1 BIRT
 2 DATE 5 JAN 1834
 2 PLAC Siersthal
-2 SOUR @SKP4@
+2 SOUR @SKA3@
+2 SOUR @SKA4@
 1 DEAT
 2 DATE 20 MAY 1891
 2 PLAC Merlebach
 2 SOUR @SKP4@
-1 OCCU Terrassier puis colporteur
+1 OCCU Terrassier
+2 DATE 12 MAY 1859
+2 PLAC Merlebach
+2 SOUR @SKA1@
+1 OCCU Colporteur
 2 SOUR @SKP4@
+1 FAMC @F44@
 1 FAMS @F22@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Andreas au mariage de son fils. Les dates, le lieu de naissance et les deux métiers sont donnés par Édouard Jacobs.
+1 NOTE André naît à onze heures du soir au domicile familial. Son père le déclare le lendemain à huit heures. Orphelin de mère à trois ans, il vient d’avoir sept ans à la mort de son père. Terrassier à Siersthal à son mariage en 1
+2 CONC 859, il déclare sous serment ignorer l’identité de ses grands-parents. Le métier de colporteur vient du relevé Jacobs.
+1 SOUR @SKA3@
+1 SOUR @SKA4@
+1 SOUR @SKA1@
+1 SOUR @SKA2@
+1 SOUR @SKA7@
+1 SOUR @SKA8@
 1 SOUR @SBR14@
 1 SOUR @SKP4@
 1 SOUR @SKP5@
@@ -1243,17 +1377,27 @@
 1 BIRT
 2 DATE 8 JAN 1841
 2 PLAC Merlebach
-2 SOUR @SKP5@
+2 SOUR @SKA1@
+2 SOUR @SVA3@
 1 DEAT
 2 DATE 19 JAN 1899
 2 PLAC Merlebach
 2 SOUR @SKP5@
+1 OCCU Journalière
+2 DATE 12 MAY 1859
+2 PLAC Merlebach
+2 SOUR @SKA1@
 1 FAMC @F45@
 1 FAMS @F22@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE La mère de Nikolaus figure à son mariage en 1894. La graphie Vachs et les dates suivent l’arbre Jacobs.
+1 NOTE À dix-huit ans, Suzanne est journalière à Merlebach. Sa mère, veuve de Nicolas, assiste à son mariage et donne son consentement. Les deux femmes déclarent ne savoir signer. Les prénoms de Suzanne sont aussi ceux de sa mère et d
+2 CONC e sa grand-mère maternelle.
+1 SOUR @SKA1@
+1 SOUR @SKA2@
+1 SOUR @SVA3@
 1 SOUR @SBR14@
+1 SOUR @SVA1@
+1 SOUR @SVA2@
 1 SOUR @SKP4@
 1 SOUR @SKP5@
 1 SOUR @SKP17@
@@ -1297,6 +1441,70 @@
 1 NOTE Margaretha Reeb, vingt-cinq ans, domiciliée à Siewiller à la naissance de sa fille en 1872.
 1 SOUR @SKP1@
 1 SOUR @SBR14@
+0 @I48@ INDI
+1 NAME Pierre /LEIDINGER/
+2 GIVN Pierre
+2 SURN LEIDINGER
+1 SEX M
+1 BIRT
+2 DATE 22 JUL 1848
+2 PLAC Falck
+2 SOUR @SLY29@
+2 SOUR @SLY27@
+1 DEAT
+2 DATE 6 APR 1882
+2 PLAC Stiring-Wendel
+2 SOUR @SLY53@
+2 SOUR @SLY54@
+1 OCCU Charpentier
+2 DATE 1879
+2 PLAC Stiring-Wendel
+2 SOUR @SLY26@
+2 SOUR @SLY53@
+1 FAMC @F48@
+1 FAMS @F24@
+1 NOTE Peter dans les actes allemands. Son épouse déclare sa mort, survenue à leur domicile à cinq heures et demie du matin. Jean n’a pas encore trois ans.
+1 SOUR @SLY29@
+1 SOUR @SLY27@
+1 SOUR @SLY28@
+1 SOUR @SLY26@
+1 SOUR @SLY53@
+1 SOUR @SLY54@
+1 SOUR @SLY23@
+0 @I49@ INDI
+1 NAME Marguerite /SCHMITT/
+2 GIVN Marguerite
+2 SURN SCHMITT
+1 SEX F
+1 FAMC @F49@
+1 FAMS @F24@
+1 NOTE Margaretha Schmitt au mariage et à la déclaration du décès de Peter. Elle vit à Moyeuvre-Grande en 1904. Le matricule de Jean indique Schmidt.
+1 SOUR @SLY27@
+1 SOUR @SLY28@
+1 SOUR @SLY26@
+1 SOUR @SLY53@
+1 SOUR @SLY23@
+1 SOUR @SLY52@
+0 @I50@ INDI
+1 NAME Jakob /MOHR/
+2 GIVN Jakob
+2 SURN MOHR
+1 SEX M
+1 OCCU Mineur
+2 DATE 1904
+2 PLAC Pflugscheid, Sarre, Allemagne
+2 SOUR @SLY23@
+1 FAMS @F25@
+1 NOTE Mineur domicilié à Pflugscheid avec Anna Weis au mariage de leur fille en 1904.
+1 SOUR @SLY23@
+0 @I51@ INDI
+1 NAME Anna /WEIS/
+2 GIVN Anna
+2 SURN WEIS
+1 SEX F
+1 FAMS @F25@
+1 NOTE À Pflugscheid en 1904, selon le mariage de Margareta.
+1 SOUR @SLY23@
 0 @I56@ INDI
 1 NAME François Germain Joseph /CROUVOISIER/
 2 GIVN François Germain Joseph
@@ -1716,6 +1924,74 @@
 1 SOUR @SMD9@
 1 SOUR @SMD7@
 1 SOUR @SE@
+0 @I88@ INDI
+1 NAME Gaspard /KUPPER/
+2 GIVN Gaspard
+2 SURN KUPPER
+1 SEX M
+1 BIRT
+2 DATE 7 JAN 1803
+2 PLAC Ormersviller
+2 SOUR @SOR1@
+2 SOUR @SKA7@
+1 DEAT
+2 DATE 19 JAN 1841
+2 PLAC Siersthal
+2 SOUR @SKA1@
+1 OCCU Journalier
+2 DATE 1831
+2 PLAC Siersthal
+2 SOUR @SKA7@
+2 SOUR @SKA3@
+1 FAMC @F88@
+1 FAMS @F44@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Né le 17 nivôse an XI. Au mariage de 1831, ses parents sont déjà décédés. Après la mort de Catherine Metz, il se remarie à Siersthal le 8 janvier 1838 avec Marguerite Munisch. Les âges indiqués dans les différents actes varie
+2 CONC nt. Né à quatre heures de l’après-midi, il porte le nom de son père. Le 4 août suivant, il a moins de sept mois quand celui-ci meurt.
+1 SOUR @SOR1@
+1 SOUR @SOR2@
+1 SOUR @SOR3@
+1 SOUR @SOR4@
+1 SOUR @SKA7@
+1 SOUR @SKA1@
+1 SOUR @SKA6@
+1 SOUR @SGEOK@
+1 SOUR @SKA8@
+1 SOUR @SKA3@
+1 SOUR @SKA4@
+1 SOUR @SKA5@
+0 @I89@ INDI
+1 NAME Catherine /METZ/
+2 GIVN Catherine
+2 SURN METZ
+1 SEX F
+1 BIRT
+2 DATE 11 FEB 1804
+2 PLAC Siersthal
+2 SOUR @SKM1@
+2 SOUR @SKM2@
+2 SOUR @SKA7@
+1 DEAT
+2 DATE 29 JUN 1837
+2 PLAC Siersthal
+2 SOUR @SKA5@
+1 OCCU Journalière
+2 SOUR @SKA7@
+2 SOUR @SKA5@
+1 FAMC @F89@
+1 FAMS @F44@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Catherine meurt chez elle à onze heures du soir. Son cousin germain André Metz, cultivateur, intervient le lendemain pour déclarer le décès. Ses deux parents sont alors décédés. La naissance est du 21 pluviôse an XII à onze heu
+2 CONC res du soir. Le 23, inscrit en tête de l’acte, correspond à son enregistrement.
+1 SOUR @SKM1@
+1 SOUR @SKM2@
+1 SOUR @SKM3@
+1 SOUR @SKA7@
+1 SOUR @SKA5@
+1 SOUR @SKA8@
+1 SOUR @SKA3@
+1 SOUR @SKA4@
+1 SOUR @SKA1@
 0 @I90@ INDI
 1 NAME Nicolas /VACHS/
 2 GIVN Nicolas
@@ -1724,17 +2000,22 @@
 1 BIRT
 2 DATE 1 APR 1816
 2 PLAC Großrosseln, Sarre, Allemagne
-2 SOUR @SKP6@
+2 SOUR @SVA1@
 1 DEAT
 2 DATE 27 DEC 1844
 2 PLAC Merlebach
-2 SOUR @SKP6@
+2 SOUR @SKA1@
 1 OCCU Journalier
-2 SOUR @SKP6@
+2 SOUR @SVA1@
+2 SOUR @SKA1@
+1 FAMC @F90@
 1 FAMS @F45@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE D’après l’arbre Jacobs, sa fille Suzanne n’a que trois ans à son décès.
+1 NOTE Le mariage de 1840 emploie la graphie Vax. Nicolas est né le 1ᵉʳ avril 1816 à Großrosseln, alors en Prusse. Ses parents sont présents à Merlebach et consentent à son mariage. Nicolas et ses parents font chacun une marque. Le mar
+2 CONC iage de sa fille en 1859 donne la date de son décès à Merlebach.
+1 SOUR @SVA1@
+1 SOUR @SVA2@
+1 SOUR @SKA1@
 1 SOUR @SKP6@
 1 SOUR @SKP7@
 1 SOUR @SKP21@
@@ -1748,9 +2029,11 @@
 2 SURN WIRIG
 1 SEX F
 1 BIRT
-2 DATE 18 SEP 1811
+2 DATE 18 MAR 1811
 2 PLAC Seingbouse
-2 SOUR @SKP7@
+2 SOUR @SWR1@
+2 SOUR @SWR2@
+2 SOUR @SVA2@
 1 DEAT
 2 DATE 17 DEC 1878
 2 PLAC Merlebach
@@ -1758,8 +2041,14 @@
 1 FAMC @F91@
 1 FAMS @F45@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le relevé d’Édouard Jacobs la fait naître à Seingbouse et la retrouve à Merlebach à son mariage en 1840.
+1 NOTE La naissance à Seingbouse et le mariage à Merlebach donnent tous deux le 18 mars 1811, là où le relevé Jacobs indique le 18 septembre. Ses parents étaient déjà morts lorsqu’elle s’est mariée. À son tour, elle est veuve quan
+2 CONC d elle accompagne sa fille Suzanne à la mairie en 1859.
+1 SOUR @SWR1@
+1 SOUR @SWR2@
+1 SOUR @SVA2@
+1 SOUR @SKA1@
+1 SOUR @SWR3@
+1 SOUR @SWR4@
 1 SOUR @SKP6@
 1 SOUR @SKP7@
 1 SOUR @SKP21@
@@ -1805,6 +2094,68 @@
 1 SOUR @SSIE2@
 1 SOUR @SSIE1@
 1 SOUR @SKP1@
+0 @I96@ INDI
+1 NAME Pierre /LEIDINGER/
+2 GIVN Pierre
+2 SURN LEIDINGER
+1 SEX M
+1 BIRT
+2 DATE 3 NOV 1819
+2 PLAC Falck
+2 SOUR @SLY32@
+2 SOUR @SLY30@
+1 OCCU Charpentier
+2 DATE 1848
+2 PLAC Falck
+2 SOUR @SLY30@
+2 SOUR @SLY31@
+1 FAMC @F96@
+1 FAMS @F48@
+1 NOTE Né à trois heures de l’après-midi le 3 novembre, déclaré le 4. La date de décembre portée dans le mariage diffère. Il déclare le décès de son père en 1871.
+1 SOUR @SLY32@
+1 SOUR @SLY30@
+1 SOUR @SLY31@
+1 SOUR @SLY29@
+1 SOUR @SLY27@
+1 SOUR @SLY36@
+0 @I97@ INDI
+1 NAME Marguerite /GAUDRON/
+2 GIVN Marguerite
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE 28 MAR 1820
+2 PLAC Falck
+2 SOUR @SLY30@
+2 SOUR @SLY31@
+1 OCCU Repasseuse
+2 DATE 1848
+2 PLAC Falck
+2 SOUR @SLY30@
+2 SOUR @SLY31@
+1 FAMC @F97@
+1 FAMS @F48@
+1 NOTE Repasseuse à son mariage en mars 1848. Sa mère Angélique est déjà décédée.
+1 SOUR @SLY30@
+1 SOUR @SLY31@
+1 SOUR @SLY29@
+1 SOUR @SLY53@
+0 @I98@ INDI
+1 NAME Carl /SCHMITT/
+2 GIVN Carl
+2 SURN SCHMITT
+1 SEX M
+1 FAMS @F49@
+1 NOTE Nommé au mariage de sa fille Margaretha et de Peter Leidinger.
+1 SOUR @SLY27@
+0 @I99@ INDI
+1 NAME Catharina /ARNOULD/
+2 GIVN Catharina
+2 SURN ARNOULD
+1 SEX F
+1 FAMS @F49@
+1 NOTE Mère de Margaretha, selon son mariage à Stiring-Wendel.
+1 SOUR @SLY27@
 0 @I112@ INDI
 1 NAME Germain /CROUVOISIER/
 2 GIVN Germain
@@ -2348,6 +2699,147 @@
 1 SOUR @SMD15@
 1 SOUR @SMD14@
 1 SOUR @SE@
+0 @I176@ INDI
+1 NAME Jean Gaspard /KUPPER/
+2 GIVN Jean Gaspard
+2 SURN KUPPER
+1 SEX M
+1 DEAT
+2 DATE 4 AUG 1803
+2 PLAC Ormersviller
+2 SOUR @SOR2@
+2 SOUR @SKA7@
+2 SOUR @SKA6@
+1 OCCU Tailleur de pierres
+2 DATE 8 JAN 1803
+2 PLAC Ormersviller
+2 SOUR @SOR1@
+2 SOUR @SKA7@
+1 OCCU Maçon
+2 DATE 4 AUG 1803
+2 PLAC Ormersviller
+2 SOUR @SOR2@
+1 FAMC @F176@
+2 STAT challenged
+1 FAMS @F88@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le 18 nivôse an XI, le tailleur de pierres déclare la naissance de Gaspard et appose sa marque. Le 16 thermidor, il meurt à cinq heures du matin. Le registre le dit maçon, âgé de 50 ans, fils de Jean. Le nom de la mère est laiss
+2 CONC é en blanc. Le lieu de naissance paraît être Obergailbach. Le 13 octobre 1756 à Niedergailbach et le prénom Jean Gaspard viennent de l’arbre Betting. Ces indications restent incertaines.
+1 SOUR @SOR1@
+1 SOUR @SOR2@
+1 SOUR @SOR3@
+1 SOUR @SKA7@
+1 SOUR @SKA6@
+1 SOUR @SHB176@
+1 SOUR @SHB352@
+1 SOUR @SHB353@
+0 @I177@ INDI
+1 NAME Marie Cécile /HUTH/
+2 GIVN Marie Cécile
+2 SURN HUTH
+1 SEX F
+1 BIRT
+2 DATE 29 NOV 1767
+2 PLAC Ormersviller
+2 SOUR @SHB177@
+1 DEAT
+2 DATE 26 NOV 1828
+2 PLAC Ormersviller
+2 SOUR @SOR4@
+2 SOUR @SKA7@
+2 SOUR @SKA6@
+1 FAMC @F177@
+2 STAT challenged
+1 FAMS @F88@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Cécile Huth, aussi appelée Houth, accompagne sa fille Catherine à son mariage en 1814. Toutes deux signent d’une croix. Cécile meurt chez elle à huit heures du matin le 26 novembre 1828. Son gendre déclare le décès. Le père d
+2 CONC e Cécile est appelé Jean Georges, sa mère Élisabeth. Son âge déclaré de 62 ans diffère d’un an de celui attendu selon Betting.
+1 SOUR @SOR1@
+1 SOUR @SOR3@
+1 SOUR @SOR4@
+1 SOUR @SKA7@
+1 SOUR @SKA6@
+1 SOUR @SHB177@
+1 SOUR @SHB354@
+1 SOUR @SHB355@
+0 @I178@ INDI
+1 NAME Martin /METZ/
+2 GIVN Martin
+2 SURN METZ
+1 SEX M
+1 BIRT
+2 DATE 10 SEP 1755
+2 PLAC Lambach
+2 SOUR @SKM3@
+1 DEAT
+2 DATE 5 MAR 1825
+2 PLAC Siersthal
+2 SOUR @SKA7@
+1 OCCU Laboureur
+2 DATE 1804
+2 PLAC Siersthal
+2 SOUR @SKM1@
+1 OCCU Journalier
+2 SOUR @SKA7@
+2 SOUR @SKA5@
+1 FAMC @F178@
+1 FAMS @F89@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Originaire de Lambach et veuf de Barbe Martiné à son mariage avec Catherine Rimlinger. Il est laboureur à la naissance de sa fille en 1804. Le mariage de cette dernière donne son décès à Siersthal le 5 mars 1825.
+1 SOUR @SKM3@
+1 SOUR @SKM4@
+1 SOUR @SKM1@
+1 SOUR @SKA7@
+1 SOUR @SKA5@
+1 SOUR @SKM2@
+0 @I179@ INDI
+1 NAME Catherine /RIMLINGER/
+2 GIVN Catherine
+2 SURN RIMLINGER
+1 SEX F
+1 BIRT
+2 DATE 10 MAR 1772
+2 PLAC Siersthal
+2 SOUR @SKM3@
+1 OCCU Journalière
+2 SOUR @SKA7@
+2 SOUR @SKA5@
+1 FAMC @F179@
+2 STAT challenged
+1 FAMS @F89@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Présente au mariage de sa fille Catherine Metz en avril 1831, elle est décédée avant juin 1837. À son mariage, ses parents sont Frédéric Rimlinger et Anne Haffner. Les dates du couple et les grands-parents suivent un relevé de Si
+2 CONC ersthal à vérifier.
+1 SOUR @SKM3@
+1 SOUR @SRM1@
+1 SOUR @SRM2@
+1 SOUR @SKM1@
+1 SOUR @SKA7@
+1 SOUR @SKA5@
+1 SOUR @SKM2@
+0 @I180@ INDI
+1 NAME Georges /VAX/
+2 GIVN Georges
+2 SURN VAX
+1 SEX M
+1 OCCU Journalier
+2 SOUR @SVA1@
+1 FAMS @F90@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Il vit à Großrosseln, en Prusse, au mariage de son fils à Merlebach. Il assiste à la cérémonie et appose sa marque au bas de l’acte. Le nom est aussi transcrit Vachs.
+1 SOUR @SVA1@
+1 SOUR @SVA2@
+0 @I181@ INDI
+1 NAME Anne Marie
+2 GIVN Anne Marie
+1 SEX F
+1 FAMS @F90@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Domiciliée à Großrosseln et âgée de 57 ans au mariage de son fils Nicolas en 1840. Son nom ressemble à Thoré dans le texte et sous sa marque. Cette lecture reste à vérifier dans le registre de naissance en Prusse.
+1 SOUR @SVA1@
+1 SOUR @SVA2@
 0 @I182@ INDI
 1 NAME Balthasar /WIRIG/
 2 GIVN Balthasar
@@ -2360,13 +2852,34 @@
 1 DEAT
 2 DATE 5 FEB 1814
 2 PLAC Seingbouse
-2 SOUR @SKP8@
+2 SOUR @SWR6@
+2 SOUR @SWR5@
+1 OCCU Charpentier
+2 DATE 1800
+2 PLAC Freyming
+2 SOUR @SWR7@
 1 OCCU Meunier
-2 SOUR @SKP8@
+2 DATE 5 FEB 1805
+2 PLAC Seingbouse
+2 SOUR @SWR3@
+1 OCCU Charpentier
+2 DATE 1811
+2 PLAC Seingbouse
+2 SOUR @SWR1@
+2 SOUR @SWR5@
+1 FAMC @F182@
 1 FAMS @F91@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le décès et le mariage proposés tombent un 5 février, à neuf ans d’intervalle.
+1 NOTE En 1800, le jeune charpentier signe la déclaration du décès de son père Matthias. Meunier à son mariage en 1805, il est à nouveau charpentier à la naissance de sa fille en 1811. Le 5 février 1814, neuf ans jour pour jour après s
+2 CONC es noces, il meurt vers dix heures du soir à son domicile au moulin. Son nom est aussi écrit Wirich.
+1 SOUR @SWR7@
+1 SOUR @SWR3@
+1 SOUR @SWR4@
+1 SOUR @SWR1@
+1 SOUR @SWR2@
+1 SOUR @SWR6@
+1 SOUR @SWR5@
+1 SOUR @SVA2@
 1 SOUR @SKP8@
 1 SOUR @SKP7@
 1 SOUR @SKP9@
@@ -2382,18 +2895,85 @@
 1 DEAT
 2 DATE 24 FEB 1825
 2 PLAC Merlebach
-2 SOUR @SKP9@
+2 SOUR @SVA2@
+1 OCCU Servante au moulin
+2 DATE 5 FEB 1805
+2 PLAC Seingbouse
+2 SOUR @SWR3@
 1 FAMC @F183@
 1 FAMS @F91@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Les dates et la filiation sont proposées par Édouard Jacobs. À contrôler dans les registres de Merlebach.
+1 NOTE En 1805, Suzanne est servante au moulin de Seingbouse où travaille son futur époux. Le mariage de sa fille en 1840 confirme son décès à Merlebach le 24 février 1825. Sa date de naissance vient du relevé Jacobs. Elle aurait eu 21 a
+2 CONC ns à son mariage, où on lui en donne 24.
+1 SOUR @SWR3@
+1 SOUR @SWR4@
+1 SOUR @SWR1@
+1 SOUR @SVA2@
 1 SOUR @SBG1@
 1 SOUR @SBG2@
 1 SOUR @SBG40@
 1 SOUR @SKP9@
 1 SOUR @SKP7@
 1 SOUR @SKP8@
+0 @I192@ INDI
+1 NAME Pierre /LEIDINGER/
+2 GIVN Pierre
+2 SURN LEIDINGER
+1 SEX M
+1 BIRT
+2 PLAC Téterchen
+2 SOUR @SLY36@
+1 DEAT
+2 DATE 23 NOV 1871
+2 PLAC Falck
+2 SOUR @SLY36@
+2 SOUR @SLY37@
+1 OCCU Charpentier
+2 DATE 1819
+2 PLAC Falck
+2 SOUR @SLY32@
+1 FAMC @F192@
+1 FAMS @F96@
+1 NOTE À la naissance de son fils en 1819, il fait une marque. Veuf, il meurt chez lui à cinq heures du matin à l’âge déclaré de 79 ans.
+1 SOUR @SLY34@
+1 SOUR @SLY32@
+1 SOUR @SLY30@
+1 SOUR @SLY36@
+1 SOUR @SLY37@
+0 @I193@ INDI
+1 NAME Élisabeth /NESSELER/
+2 GIVN Élisabeth
+2 SURN NESSELER
+1 SEX F
+1 FAMS @F96@
+1 NOTE La graphie Nesler figure aussi dans les registres de Falck. Le décès de Pierre en 1871 le dit veuf.
+1 SOUR @SLY34@
+1 SOUR @SLY32@
+1 SOUR @SLY30@
+1 SOUR @SLY36@
+0 @I194@ INDI
+1 NAME Pierre /GAUDRON/
+2 GIVN Pierre
+2 SURN GAUDRON
+1 SEX M
+1 OCCU Tisserand
+2 DATE 1848
+2 PLAC Falck
+2 SOUR @SLY30@
+2 SOUR @SLY31@
+1 FAMS @F97@
+1 NOTE Tisserand, père de Marguerite, repasseuse à Falck.
+1 SOUR @SLY30@
+1 SOUR @SLY31@
+0 @I195@ INDI
+1 NAME Angélique /ENGLER/
+2 GIVN Angélique
+2 SURN ENGLER
+1 SEX F
+1 FAMS @F97@
+1 NOTE Déjà décédée au mariage de Marguerite le 6 mars 1848.
+1 SOUR @SLY30@
+1 SOUR @SLY31@
 0 @I224@ INDI
 1 NAME Jean-Nicolas /CROUVOISIER/
 2 GIVN Jean-Nicolas
@@ -3150,6 +3730,197 @@
 1 FAMS @F159@
 1 NOTE Liste Muller, numéro d’origine 447. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I352@ INDI
+1 NAME Jean /KUPPER/
+2 GIVN Jean
+2 SURN KUPPER
+1 SEX M
+1 BIRT
+2 DATE 1725
+2 PLAC Eppenbrunn, Allemagne
+2 SOUR @SHB352@
+1 DEAT
+2 DATE 20 MAR 1772
+2 PLAC Eschviller (Volmunster)
+2 SOUR @SHB352@
+1 OCCU Porcher
+2 SOUR @SHB352@
+1 FAMC @F352@
+2 STAT challenged
+1 FAMS @F176@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le prénom Jean est indiqué au décès de son fils. Il reste à contrôler la correspondance avec le porcher de l’arbre Betting.
+1 SOUR @SOR2@
+1 SOUR @SHB352@
+1 SOUR @SHB176@
+1 SOUR @SHB704@
+1 SOUR @SHB705@
+0 @I353@ INDI
+1 NAME Madeleine /SEGETZER/
+2 GIVN Madeleine
+2 SURN SEGETZER
+1 SEX F
+1 BIRT
+2 DATE ABT 1727
+2 SOUR @SHB353@
+1 DEAT
+2 DATE 23 MAR 1797
+2 PLAC Ormersviller
+2 SOUR @SHB353@
+1 FAMC @F353@
+2 STAT challenged
+1 FAMS @F176@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB353@
+1 SOUR @SHB176@
+1 SOUR @SHB706@
+1 SOUR @SHB707@
+0 @I354@ INDI
+1 NAME Jean Georges /HUTH/
+2 GIVN Jean Georges
+2 SURN HUTH
+1 SEX M
+1 BIRT
+2 DATE 5 JUL 1740
+2 PLAC Epping
+2 SOUR @SHB354@
+1 DEAT
+2 DATE 29 MAR 1802
+2 SOUR @SHB354@
+1 FAMC @F354@
+2 STAT challenged
+1 FAMS @F177@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SOR4@
+1 SOUR @SHB354@
+1 SOUR @SHB177@
+1 SOUR @SHB708@
+1 SOUR @SHB709@
+0 @I355@ INDI
+1 NAME Anne Élisabeth /PERSEM/
+2 GIVN Anne Élisabeth
+2 SURN PERSEM
+1 SEX F
+1 BIRT
+2 DATE 3 MAY 1740
+2 PLAC Ormersviller
+2 SOUR @SHB355@
+1 DEAT
+2 DATE 29 JAN 1774
+2 PLAC Ormersviller
+2 SOUR @SHB355@
+1 FAMC @F355@
+2 STAT challenged
+1 FAMS @F177@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SOR4@
+1 SOUR @SHB355@
+1 SOUR @SHB177@
+1 SOUR @SHB710@
+1 SOUR @SHB711@
+0 @I356@ INDI
+1 NAME Martin /METZ/
+2 GIVN Martin
+2 SURN METZ
+1 SEX M
+1 FAMS @F178@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Le père et le fils portent le même prénom. Le mariage du fils en 1803 les rattache à Lambach.
+1 SOUR @SKM3@
+0 @I357@ INDI
+1 NAME Élisabeth /WECKER/
+2 GIVN Élisabeth
+2 SURN WECKER
+1 SEX F
+1 FAMS @F178@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Mère de Martin Metz, originaire de Lambach selon le mariage de 1803. Un éventuel lien avec Agnès Wecker, de Rohrbach-lès-Bitche, reste à établir.
+1 SOUR @SKM3@
+0 @I358@ INDI
+1 NAME Jean Frédéric /RIMLINGER/
+2 GIVN Jean Frédéric
+2 SURN RIMLINGER
+1 SEX M
+1 BIRT
+2 DATE 11 APR 1739
+2 PLAC Siersthal
+2 SOUR @SRM1@
+1 DEAT
+2 DATE 11 DEC 1784
+2 PLAC Siersthal
+2 SOUR @SRM1@
+1 FAMC @F358@
+2 STAT challenged
+1 FAMS @F179@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le mariage de Catherine en 1803 nomme feu Frédéric. Le prénom supplémentaire Jean et les dates proviennent du relevé de Siersthal.
+1 SOUR @SKM3@
+1 SOUR @SRM3@
+1 SOUR @SRM1@
+1 SOUR @SRM2@
+0 @I359@ INDI
+1 NAME Anne /HAFFNER/
+2 GIVN Anne
+2 SURN HAFFNER
+1 SEX F
+1 BIRT
+2 DATE 29 JUN 1736
+2 PLAC Siersthal
+2 SOUR @SRM2@
+1 DEAT
+2 DATE 28 APR 1805
+2 PLAC Siersthal
+2 SOUR @SRM3@
+1 FAMC @F359@
+2 STAT challenged
+1 FAMS @F179@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Anne Haffner figure au mariage de sa fille en 1803. Le lendemain de sa mort, son fils Conrad et son cousin Jean Rimlinger déclarent qu’elle est décédée à son domicile à huit heures du soir. Elle est dite veuve de Frédéric. L’
+2 CONC âge déclaré de 69 ans concorde à un an près avec la naissance proposée.
+1 SOUR @SRM3@
+1 SOUR @SKM3@
+1 SOUR @SRM2@
+1 SOUR @SRM1@
+0 @I364@ INDI
+1 NAME Matthias /WIRIG/
+2 GIVN Matthias
+2 SURN WIRIG
+1 SEX M
+1 DEAT
+2 DATE 2 APR 1800
+2 PLAC Freyming
+2 SOUR @SWR7@
+1 OCCU Charpentier
+2 DATE 1800
+2 PLAC Freyming
+2 SOUR @SWR7@
+1 FAMS @F182@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE À Freyming, le décès est enregistré le 13 germinal an VIII pour la veille, à une heure du matin. Le fils Balthasar, vingt ans, et le voisin Joseph Caqué le déclarent. La table écrit Virig et donne le métier de charpentier. L’a
+2 CONC cte indique 76 ans. La date donnée au mariage du fils diffère.
+1 SOUR @SWR7@
+1 SOUR @SWR3@
+1 SOUR @SWR5@
+0 @I365@ INDI
+1 NAME Anne Marie /WEBER/
+2 GIVN Anne Marie
+2 SURN WEBER
+1 SEX F
+1 FAMS @F182@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Le décès de Matthias et celui de leur fils Balthasar donnent son nom de naissance. Le mariage du fils situe sa mort au moulin le 8 frimaire an III. L’acte original reste à retrouver.
+1 SOUR @SWR7@
+1 SOUR @SWR3@
+1 SOUR @SWR5@
 0 @I366@ INDI
 1 NAME Jean Gaspard /BONHOMME/
 2 GIVN Jean Gaspard
@@ -3163,16 +3934,21 @@
 1 DEAT
 2 DATE 3 NOV 1803
 2 PLAC Merlebach
-2 SOUR @SBG1@
-2 SOUR @SBG3@
-1 OCCU Laboureur et manœuvre
-2 SOUR @SBG1@
-2 SOUR @SBG3@
+2 SOUR @SWR8@
+1 OCCU Cultivateur
+2 DATE 1803
+2 PLAC Merlebach
+2 SOUR @SWR8@
 1 FAMC @F366@
 1 FAMS @F183@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Gaspard Guthmann chez Schweikert. Les arbres donnent le 20 ou le 26 juillet 1743. La date de son mariage avec Anne Élisabeth et celle de son décès concordent. Les dates de mariage de ses parents divergent.
+1 NOTE Gaspard Guthmann chez Schweikert. Les arbres donnent le 20 ou le 26 juillet 1743. La date de son mariage avec Anne Élisabeth et celle de son décès concordent. Le mariage de ses parents est inscrit à Forbach en septembre 1725. Le déc
+2 CONC ès de 1803, au nom de Gaspard Bonhom, cultivateur, donne 55 ans, ce qui diffère de la naissance proposée en 1743. Son fils Jean Étienne fait sa marque. Sa seconde épouse y est nommée Anne Marie Weber.
+1 SOUR @SBG42@
+1 SOUR @SWR8@
+1 SOUR @SWR3@
+1 SOUR @SWR4@
 1 SOUR @SBG1@
 1 SOUR @SBG3@
 1 SOUR @SKP9@
@@ -3188,19 +3964,50 @@
 2 SOUR @SBG2@
 2 SOUR @SBG4@
 1 DEAT
-2 DATE 6 JAN 1787
+2 DATE JAN 1787
 2 PLAC Merlebach
+2 SOUR @SWR3@
 2 SOUR @SBG2@
-2 SOUR @SBG4@
 1 FAMC @F367@
 1 FAMS @F183@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Douze enfants sont recensés dans le premier foyer de Jean Gaspard par Édouard Jacobs. La dernière est Suzanne, née en 1783.
+1 NOTE Douze enfants sont recensés dans le premier foyer de Jean Gaspard par Édouard Jacobs. La dernière est Suzanne, née en 1783. Le mariage de sa fille Suzanne en 1805 indique le 4 janvier 1787, le relevé Jacobs le 6. Le jour du décè
+2 CONC s reste à contrôler.
+1 SOUR @SWR3@
+1 SOUR @SWR4@
 1 SOUR @SBG2@
 1 SOUR @SBG4@
 1 SOUR @SBG1@
 1 SOUR @SKP9@
+0 @I384@ INDI
+1 NAME Pierre /LEIDINGER/
+2 GIVN Pierre
+2 SURN LEIDINGER
+1 SEX M
+1 OCCU Charpentier
+2 PLAC Téterchen
+2 SOUR @SLY36@
+1 FAMS @F192@
+1 NOTE Le décès de son fils en 1871 le dit charpentier. En février 1792, la sépulture d’un Pierre Leidinger de 42 ans, époux d’Anne Possert à Téterchen, indique fileur de laine. Il faut vérifier le baptême du fils pour contrôler l
+2 CONC a chronologie. Un enfant né après la mort de son père pourrait expliquer ces dates.
+1 SOUR @SLY36@
+1 SOUR @SLY37@
+1 SOUR @STE3@
+1 SOUR @STE2@
+1 SOUR @STE1@
+1 SOUR @SGR1@
+1 SOUR @SCB1@
+0 @I385@ INDI
+1 NAME Anne /POSSERT/
+2 GIVN Anne
+2 SURN POSSERT
+1 SEX F
+1 FAMS @F192@
+1 NOTE Le décès de son fils en 1871 la désigne comme sa mère. À Téterchen, la sépulture d’un Pierre Leidinger cite son épouse Anne Possert et son beau-frère Jean Nicolas Possert, tisserand à Falck.
+1 SOUR @SLY36@
+1 SOUR @SLY37@
+1 SOUR @STE3@
 0 @I448@ INDI
 1 NAME Joseph /CROISIER/
 2 GIVN Joseph
@@ -4144,6 +4951,221 @@
 1 FAMS @F319@
 1 NOTE Liste Muller, numéro d’origine 895. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I704@ INDI
+1 NAME Jean Adam /KUPPER/
+2 GIVN Jean Adam
+2 SURN KUPPER
+1 SEX M
+1 BIRT
+2 DATE ABT 1678
+2 SOUR @SHB704@
+1 DEAT
+2 DATE 27 JAN 1766
+2 PLAC Eppenbrunn, Allemagne
+2 SOUR @SHB704@
+1 OCCU Porcher et berger
+2 SOUR @SHB704@
+1 FAMS @F352@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB704@
+1 SOUR @SHB352@
+0 @I705@ INDI
+1 NAME Marie Barbe /KEMPER/
+2 GIVN Marie Barbe
+2 SURN KEMPER
+1 SEX F
+1 BIRT
+2 DATE ABT 1698
+2 SOUR @SHB705@
+1 DEAT
+2 DATE 6 NOV 1762
+2 PLAC Eppenbrunn, Allemagne
+2 SOUR @SHB705@
+1 FAMS @F352@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB705@
+1 SOUR @SHB352@
+0 @I706@ INDI
+1 NAME Jean Georges /SEGETZER/
+2 GIVN Jean Georges
+2 SURN SEGETZER
+1 SEX M
+1 BIRT
+2 DATE 1700
+2 PLAC Rosenwiller, Bas-Rhin, France
+2 SOUR @SHB706@
+1 DEAT
+2 DATE 20 JAN 1774
+2 PLAC Enchenberg
+2 SOUR @SHB706@
+1 OCCU Berger
+2 SOUR @SHB706@
+1 FAMC @F706@
+2 STAT challenged
+1 FAMS @F353@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB706@
+1 SOUR @SHB353@
+1 SOUR @SHB1412@
+1 SOUR @SHB1413@
+0 @I707@ INDI
+1 NAME Marie Barbe /FIERLING/
+2 GIVN Marie Barbe
+2 SURN FIERLING
+1 SEX F
+1 BIRT
+2 DATE ABT 1705
+2 PLAC Bitche
+2 SOUR @SHB707@
+1 FAMC @F707@
+2 STAT challenged
+1 FAMS @F353@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB707@
+1 SOUR @SHB353@
+1 SOUR @SHB1414@
+1 SOUR @SHB1415@
+0 @I708@ INDI
+1 NAME Nicolas /HUTH/
+2 GIVN Nicolas
+2 SURN HUTH
+1 SEX M
+1 BIRT
+2 DATE 22 MAY 1710
+2 PLAC Epping
+2 SOUR @SHB708@
+1 DEAT
+2 DATE 2 APR 1762
+2 PLAC Epping
+2 SOUR @SHB708@
+1 FAMC @F708@
+2 STAT challenged
+1 FAMS @F354@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB708@
+1 SOUR @SHB354@
+1 SOUR @SHB1416@
+1 SOUR @SHB1417@
+0 @I709@ INDI
+1 NAME Marie Madeleine /HOULARD/
+2 GIVN Marie Madeleine
+2 SURN HOULARD
+1 SEX F
+1 BIRT
+2 DATE 10 MAY 1714
+2 PLAC Epping
+2 SOUR @SHB709@
+1 DEAT
+2 DATE 10 MAR 1762
+2 SOUR @SHB709@
+1 FAMC @F709@
+2 STAT challenged
+1 FAMS @F354@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB709@
+1 SOUR @SHB354@
+1 SOUR @SHB1418@
+1 SOUR @SHB1419@
+0 @I710@ INDI
+1 NAME Nicolas /PERSEM/
+2 GIVN Nicolas
+2 SURN PERSEM
+1 SEX M
+1 BIRT
+2 DATE 19 JUN 1710
+2 PLAC Ormersviller
+2 SOUR @SHB710@
+1 DEAT
+2 DATE 14 SEP 1763
+2 PLAC Ormersviller
+2 SOUR @SHB710@
+1 OCCU Cordonnier
+2 SOUR @SHB710@
+1 FAMC @F710@
+2 STAT challenged
+1 FAMS @F355@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB710@
+1 SOUR @SHB355@
+1 SOUR @SHB1420@
+1 SOUR @SHB1421@
+0 @I711@ INDI
+1 NAME Anne Odile /KLEIN/
+2 GIVN Anne Odile
+2 SURN KLEIN
+1 SEX F
+1 BIRT
+2 DATE 10 MAR 1707
+2 PLAC Ormersviller
+2 SOUR @SHB711@
+1 DEAT
+2 DATE 10 FEB 1755
+2 PLAC Ormersviller
+2 SOUR @SHB711@
+1 FAMC @F711@
+2 STAT challenged
+1 FAMS @F355@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB711@
+1 SOUR @SHB355@
+1 SOUR @SHB1422@
+1 SOUR @SHB1423@
+0 @I716@ INDI
+1 NAME Vincent /RIMLINGER/
+2 GIVN Vincent
+2 SURN RIMLINGER
+1 SEX M
+1 FAMS @F358@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Parenté proposée dans le relevé de Siersthal publié par anniedupere1.
+1 SOUR @SRM1@
+0 @I717@ INDI
+1 NAME Anne Élisabeth /WURTZ/
+2 GIVN Anne Élisabeth
+2 SURN WURTZ
+1 SEX F
+1 FAMS @F358@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Parenté proposée dans le relevé de Siersthal publié par anniedupere1.
+1 SOUR @SRM1@
+0 @I718@ INDI
+1 NAME Nicolas /HAFFNER/
+2 GIVN Nicolas
+2 SURN HAFFNER
+1 SEX M
+1 FAMS @F359@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Parenté proposée dans le relevé de Siersthal publié par anniedupere1.
+1 SOUR @SRM2@
+0 @I719@ INDI
+1 NAME Barbe /PHILIPPE/
+2 GIVN Barbe
+2 SURN PHILIPPE
+1 SEX F
+1 FAMS @F359@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Parenté proposée dans le relevé de Siersthal publié par anniedupere1.
+1 SOUR @SRM2@
 0 @I732@ INDI
 1 NAME Jean Étienne /BONHOMME/
 2 GIVN Jean Étienne
@@ -4166,7 +5188,8 @@
 1 FAMS @F366@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Également Guthmann. Union avec Anne Élisabeth placée vers 1728 par Jacobs et le 25 septembre 1725 à Forbach par Schweikert. Jacobs mentionne une autre union en 1747.
+1 NOTE Également Guthmann. Le registre de Forbach confirme le mariage en 1725. Le 25 septembre est la date du relevé Schweikert, le mois est abrégé dans l’acte. Il signe Hans Stephan. Jacobs mentionne une autre union en 1747.
+1 SOUR @SBG42@
 1 SOUR @SBG5@
 1 SOUR @SBG7@
 1 SOUR @SBG1@
@@ -4177,15 +5200,21 @@
 2 SURN WALSTER
 1 SEX F
 1 BIRT
-2 DATE 2 JAN 1707
+2 DATE 21 JAN 1707
 2 PLAC Großrosseln, Sarre, Allemagne
-2 SOUR @SBG6@
-2 SOUR @SBG8@
+2 SOUR @SBG43@
+1 BAPM
+2 DATE 23 JAN 1707
+2 PLAC Forbach
+2 SOUR @SBG43@
 1 FAMC @F733@
 1 FAMS @F366@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Anna Elisabetha Wahlster. Le décès de 1758 proposé dans une généalogie s’accorde mal avec le remariage de son époux en 1747 dans une autre. Le décès reste ouvert.
+1 NOTE Le registre latin de Forbach la donne née le 21 janvier et baptisée le 23, fille de Mathias Walster et d’Anne Marguerite Maquine à Großrosseln. Sa marraine est Anne Élisabeth Braun de Forbach. Le décès de 1758 reste à vérifie
+2 CONC r au regard du remariage de son époux proposé en 1747.
+1 SOUR @SBG43@
+1 SOUR @SBG42@
 1 SOUR @SBG6@
 1 SOUR @SBG8@
 1 SOUR @SBG5@
@@ -5306,6 +6335,247 @@
 1 FAMS @F639@
 1 NOTE Liste Muller, numéro d’origine 1791. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I1412@ INDI
+1 NAME Jean Jacques /SEGETZER/
+2 GIVN Jean Jacques
+2 SURN SEGETZER
+1 SEX M
+1 BIRT
+2 DATE ABT 1670
+2 SOUR @SHB1412@
+1 FAMS @F706@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB1412@
+1 SOUR @SHB706@
+0 @I1413@ INDI
+1 NAME Barbe /MULLER/
+2 GIVN Barbe
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE ABT 1675
+2 SOUR @SHB1413@
+1 FAMS @F706@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB1413@
+1 SOUR @SHB706@
+0 @I1414@ INDI
+1 NAME Léonard /FIERLING/
+2 GIVN Léonard
+2 SURN FIERLING
+1 SEX M
+1 BIRT
+2 DATE 24 JAN 1685
+2 PLAC Odratzheim, Bas-Rhin, France
+2 SOUR @SHB1414@
+1 FAMS @F707@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB1414@
+1 SOUR @SGEOR@
+1 SOUR @SHB707@
+0 @I1415@ INDI
+1 NAME Barbe /BARTH/
+2 GIVN Barbe
+2 SURN BARTH
+1 SEX F
+1 BIRT
+2 DATE 5 MAR 1678
+2 PLAC Westhoffen, Bas-Rhin, France
+2 SOUR @SHB1415@
+1 FAMS @F707@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB1415@
+1 SOUR @SHB707@
+0 @I1416@ INDI
+1 NAME Jean Michel /HUTH/
+2 GIVN Jean Michel
+2 SURN HUTH
+1 SEX M
+1 BIRT
+2 DATE ABT 1688
+2 SOUR @SHB1416@
+1 DEAT
+2 DATE 14 AUG 1757
+2 PLAC Epping
+2 SOUR @SHB1416@
+1 FAMC @F1416@
+2 STAT challenged
+1 FAMS @F708@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB1416@
+1 SOUR @SHB708@
+1 SOUR @SHB2832@
+1 SOUR @SHB2833@
+0 @I1417@ INDI
+1 NAME Marie Catherine /LEIBHAM/
+2 GIVN Marie Catherine
+2 SURN LEIBHAM
+1 SEX F
+1 BIRT
+2 DATE ABT 1688
+2 PLAC Epping
+2 SOUR @SHB1417@
+1 DEAT
+2 DATE 17 JUN 1747
+2 PLAC Epping
+2 SOUR @SHB1417@
+1 FAMC @F1417@
+2 STAT challenged
+1 FAMS @F708@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB1417@
+1 SOUR @SHB708@
+1 SOUR @SHB2834@
+1 SOUR @SHB2835@
+0 @I1418@ INDI
+1 NAME Nicolas Jean /HOULARD/
+2 GIVN Nicolas Jean
+2 SURN HOULARD
+1 SEX M
+1 BIRT
+2 DATE ABT 1693
+2 PLAC Epping
+2 SOUR @SHB1418@
+1 DEAT
+2 DATE 8 FEB 1758
+2 PLAC Epping
+2 SOUR @SHB1418@
+1 FAMC @F1418@
+2 STAT challenged
+1 FAMS @F709@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB1418@
+1 SOUR @SHB709@
+1 SOUR @SHB2836@
+1 SOUR @SHB2837@
+0 @I1419@ INDI
+1 NAME Marie Élisabeth /MEYER/
+2 GIVN Marie Élisabeth
+2 SURN MEYER
+1 SEX F
+1 BIRT
+2 DATE 25 NOV 1688
+2 PLAC Eschviller (Volmunster)
+2 SOUR @SHB1419@
+1 DEAT
+2 DATE 23 DEC 1737
+2 PLAC Epping
+2 SOUR @SHB1419@
+1 FAMC @F1419@
+2 STAT challenged
+1 FAMS @F709@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB1419@
+1 SOUR @SHB709@
+1 SOUR @SHB2838@
+1 SOUR @SHB2839@
+0 @I1420@ INDI
+1 NAME Jacques /PERSEM/
+2 GIVN Jacques
+2 SURN PERSEM
+1 SEX M
+1 BIRT
+2 DATE ABT 1688
+2 SOUR @SHB1420@
+1 DEAT
+2 DATE 4 MAY 1738
+2 PLAC Ormersviller
+2 SOUR @SHB1420@
+1 FAMC @F1420@
+2 STAT challenged
+1 FAMS @F710@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Jacques Persem chez Betting, Botzung (Persem) chez Braun Courtot, Berson dans la transcription du mariage. La date et le nom de sa femme permettent de comparer ces trois graphies. Le lieu de naissance reste ouvert, le relevé le dit orig
+2 CONC inaire de Weiskirch.
+1 SOUR @SBK1@
+1 SOUR @SBK2@
+1 SOUR @SHB1420@
+1 SOUR @SHB710@
+1 SOUR @SHB2840@
+1 SOUR @SHB2841@
+0 @I1421@ INDI
+1 NAME Catherine /THOMAS/
+2 GIVN Catherine
+2 SURN THOMAS
+1 SEX F
+1 DEAT
+2 DATE 19 JUN 1747
+2 PLAC Volmunster
+2 SOUR @SHB1421@
+1 FAMC @F1421@
+2 STAT challenged
+1 FAMS @F710@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Anne dans le relevé du mariage, Catherine dans l’arbre Betting. Les années proposées pour ses parents posent un problème de chronologie. Ne pas s’appuyer sur ces âges pour remonter plus loin.
+1 SOUR @SBK1@
+1 SOUR @SHB1421@
+1 SOUR @SHB710@
+1 SOUR @SHB2842@
+1 SOUR @SHB2843@
+0 @I1422@ INDI
+1 NAME Jean Pierre /KLEIN/
+2 GIVN Jean Pierre
+2 SURN KLEIN
+1 SEX M
+1 BIRT
+2 DATE ABT 1672
+2 PLAC Schorbach
+2 SOUR @SHB1422@
+1 DEAT
+2 DATE 22 FEB 1747
+2 PLAC Schorbach
+2 SOUR @SHB1422@
+1 FAMC @F1422@
+2 STAT challenged
+1 FAMS @F711@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB1422@
+1 SOUR @SHB711@
+1 SOUR @SHB2844@
+1 SOUR @SHB2845@
+0 @I1423@ INDI
+1 NAME Agnès /WECKER/
+2 GIVN Agnès
+2 SURN WECKER
+1 SEX F
+1 BIRT
+2 DATE 6 SEP 1676
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SHB1423@
+1 DEAT
+2 DATE 24 JAN 1761
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SHB1423@
+1 FAMC @F1423@
+2 STAT challenged
+1 FAMS @F711@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB1423@
+1 SOUR @SHB711@
+1 SOUR @SHB2846@
+1 SOUR @SHB2847@
 0 @I1464@ INDI
 1 NAME François /BONHOMME/
 2 GIVN François
@@ -5369,10 +6639,15 @@
 2 DATE 23 APR 1730
 2 PLAC Großrosseln, Sarre, Allemagne
 2 SOUR @SBG22@
+1 OCCU Cultivateur
+2 DATE 1707
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SBG43@
 1 FAMS @F733@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Donné comme père d’Anna Elisabetha par Schweikert. Le mariage est situé vers 1695.
+1 NOTE Mathias Walster, cultivateur, au baptême de sa fille en 1707. Le prénom supplémentaire Johann et la graphie Wahlster viennent de Schweikert.
+1 SOUR @SBG43@
 1 SOUR @SBG22@
 1 SOUR @SBG8@
 0 @I1467@ INDI
@@ -5386,7 +6661,8 @@
 1 FAMS @F733@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le nom est aussi relevé sous la forme Mackiné. La filiation vient de l’arbre Schweikert.
+1 NOTE Anne Marguerite Maquine dans le baptême de sa fille. On trouve également Mackiné dans les relevés.
+1 SOUR @SBG43@
 1 SOUR @SBG23@
 1 SOUR @SBG8@
 0 @I1468@ INDI
@@ -6343,6 +7619,301 @@
 1 FAMS @F1277@
 1 NOTE Liste Muller, numéro d’origine 3579. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I2832@ INDI
+1 NAME Georges /HUTH/
+2 GIVN Georges
+2 SURN HUTH
+1 SEX M
+1 BIRT
+2 DATE ABT 1651
+2 PLAC Urbach (Epping)
+2 SOUR @SHB2832@
+1 DEAT
+2 DATE NOV 1701
+2 PLAC Urbach (Epping)
+2 SOUR @SHB2832@
+1 OCCU Soldat à la forteresse de Bitche
+2 SOUR @SHB2832@
+1 FAMS @F1416@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Georges est présenté comme soldat à la forteresse de Bitche. Le lieu indiqué pour son décès est Urbach, à Epping.
+1 SOUR @SHB2832@
+1 SOUR @SHB1416@
+0 @I2833@ INDI
+1 NAME Catherine /SCHNEIDER/
+2 GIVN Catherine
+2 SURN SCHNEIDER
+1 SEX F
+1 BIRT
+2 DATE ABT 1649
+2 PLAC Epping
+2 SOUR @SHB2833@
+1 DEAT
+2 DATE 21 FEB 1719
+2 PLAC Urbach (Epping)
+2 SOUR @SHB2833@
+1 FAMS @F1416@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB2833@
+1 SOUR @SHB1416@
+0 @I2834@ INDI
+1 NAME Jean Nicolas /LEIBHAM/
+2 GIVN Jean Nicolas
+2 SURN LEIBHAM
+1 SEX M
+1 BIRT
+2 DATE ABT 1670
+2 SOUR @SHB2834@
+1 DEAT
+2 DATE 26 DEC 1737
+2 SOUR @SHB2834@
+1 OCCU Cloutier
+2 SOUR @SHB2834@
+1 FAMC @F2834@
+2 STAT challenged
+1 FAMS @F1417@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB2834@
+1 SOUR @SHB1417@
+1 SOUR @SHB5668@
+0 @I2835@ INDI
+1 NAME Anne Marie /SCHWARTZ/
+2 GIVN Anne Marie
+2 SURN SCHWARTZ
+1 SEX F
+1 BIRT
+2 DATE ABT 1665
+2 SOUR @SHB2835@
+1 DEAT
+2 DATE 20 JAN 1734
+2 PLAC Breidenbach
+2 SOUR @SHB2835@
+1 FAMC @F2835@
+2 STAT challenged
+1 FAMS @F1417@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB2835@
+1 SOUR @SHB1417@
+1 SOUR @SHB5670@
+0 @I2836@ INDI
+1 NAME Jean /HOULARD/
+2 GIVN Jean
+2 SURN HOULARD
+1 SEX M
+1 BIRT
+2 DATE ABT 1666
+2 SOUR @SHB2836@
+1 DEAT
+2 DATE 5 FEB 1726
+2 PLAC Epping
+2 SOUR @SHB2836@
+1 FAMC @F2836@
+2 STAT challenged
+1 FAMS @F1418@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB2836@
+1 SOUR @SHB1418@
+1 SOUR @SHB5672@
+1 SOUR @SHB5673@
+0 @I2837@ INDI
+1 NAME Marie /BERTON/
+2 GIVN Marie
+2 SURN BERTON
+1 SEX F
+1 BIRT
+2 DATE ABT 1677
+2 SOUR @SHB2837@
+1 DEAT
+2 DATE 8 JAN 1742
+2 PLAC Epping
+2 SOUR @SHB2837@
+1 FAMS @F1418@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’arbre d’Hubert Betting lui attribue des parents Botzung et Heinrich. La différence de patronyme avec Berton demande un acte. Ces parents ne sont pas rattachés.
+1 SOUR @SHB2837@
+1 SOUR @SHB5674@
+1 SOUR @SHB5675@
+1 SOUR @SBK4@
+1 SOUR @SHB1418@
+0 @I2838@ INDI
+1 NAME Jean Adam /MEYER/
+2 GIVN Jean Adam
+2 SURN MEYER
+1 SEX M
+1 BIRT
+2 DATE ABT 1668
+2 SOUR @SHB2838@
+1 FAMC @F2838@
+2 STAT challenged
+1 FAMS @F1419@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB2838@
+1 SOUR @SHB1419@
+1 SOUR @SHB5676@
+1 SOUR @SHB5677@
+0 @I2839@ INDI
+1 NAME Marie /MIST/
+2 GIVN Marie
+2 SURN MIST
+1 SEX F
+1 BIRT
+2 DATE ABT 1668
+2 SOUR @SHB2839@
+1 FAMC @F2839@
+2 STAT challenged
+1 FAMS @F1419@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB2839@
+1 SOUR @SHB1419@
+1 SOUR @SHB5678@
+1 SOUR @SHB5679@
+0 @I2840@ INDI
+1 NAME Henri /BERSON/
+2 GIVN Henri
+2 SURN BERSON
+1 SEX M
+1 FAMS @F1420@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé du mariage de son fils en 1706 donne Henri Berson, déjà mort. Le fondeur Henri Botzung que certains arbres proposent comme père serait mort en 1712. Cette identification est écartée en attendant le registre.
+1 SOUR @SBK1@
+1 SOUR @SBK3@
+1 SOUR @SHB2840@
+1 SOUR @SHB1420@
+0 @I2841@ INDI
+1 NAME Anne
+2 GIVN Anne
+1 SEX F
+1 FAMS @F1420@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La transcription du mariage de son fils donne seulement Anne. L’identification avec Marguerite Heinrich est incertaine. Les deux notices Heinrich d’Hubert Betting ont le même jour de décès, mais des époux et des années de naissa
+2 CONC nce différents.
+1 SOUR @SBK1@
+1 SOUR @SBK2@
+1 SOUR @SBK4@
+1 SOUR @SHB2841@
+1 SOUR @SHB5675@
+1 SOUR @SHB1420@
+0 @I2842@ INDI
+1 NAME Jean Georges /THOMAS/
+2 GIVN Jean Georges
+2 SURN THOMAS
+1 SEX M
+1 FAMS @F1421@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les noms des parents de la mariée proviennent du relevé de 1706. Sigel est aussi écrit Siegel. Les dates de naissance proposées dans l’arbre Betting ne sont pas retenues en raison des écarts d’âge.
+1 SOUR @SBK1@
+1 SOUR @SHB1421@
+1 SOUR @SHB2842@
+0 @I2843@ INDI
+1 NAME Madeleine /SIGEL/
+2 GIVN Madeleine
+2 SURN SIGEL
+1 SEX F
+1 FAMS @F1421@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les noms des parents de la mariée proviennent du relevé de 1706. Sigel est aussi écrit Siegel. Les dates de naissance proposées dans l’arbre Betting ne sont pas retenues en raison des écarts d’âge.
+1 SOUR @SBK1@
+1 SOUR @SHB1421@
+1 SOUR @SHB2843@
+0 @I2844@ INDI
+1 NAME Nicolas /KLEIN/
+2 GIVN Nicolas
+2 SURN KLEIN
+1 SEX M
+1 BIRT
+2 DATE ABT 1645
+2 PLAC Rimling
+2 SOUR @SHB2844@
+1 DEAT
+2 DATE ABT 1698
+2 PLAC Ormersviller
+2 SOUR @SHB2844@
+1 OCCU Censier
+2 SOUR @SHB2844@
+1 FAMS @F1422@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB2844@
+1 SOUR @SHB1422@
+0 @I2845@ INDI
+1 NAME Catherine /STUEL/
+2 GIVN Catherine
+2 SURN STUEL
+1 SEX F
+1 BIRT
+2 DATE ABT 1650
+2 PLAC Ormersviller
+2 SOUR @SHB2845@
+1 FAMS @F1422@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB2845@
+1 SOUR @SHB1422@
+0 @I2846@ INDI
+1 NAME Mathias /WECKER/
+2 GIVN Mathias
+2 SURN WECKER
+1 SEX M
+1 BIRT
+2 DATE ABT 1654
+2 SOUR @SHB2846@
+1 DEAT
+2 DATE 12 JAN 1733
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SHB2846@
+1 FAMC @F2846@
+2 STAT challenged
+1 FAMS @F1423@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’arbre donne le même jour de décès aux deux époux. Vérifier les sépultures de Rohrbach-lès-Bitche.
+1 SOUR @SHB2846@
+1 SOUR @SHB2847@
+1 SOUR @SHB1423@
+1 SOUR @SHB5692@
+1 SOUR @SHB5693@
+0 @I2847@ INDI
+1 NAME Reine Régine /ROHRBACHER/
+2 GIVN Reine Régine
+2 SURN ROHRBACHER
+1 SEX F
+1 BIRT
+2 DATE ABT 1654
+2 SOUR @SHB2847@
+1 DEAT
+2 DATE 12 JAN 1733
+2 SOUR @SHB2847@
+1 FAMC @F2847@
+2 STAT challenged
+1 FAMS @F1423@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’arbre donne le même jour de décès aux deux époux. Vérifier les sépultures de Rohrbach-lès-Bitche.
+1 SOUR @SHB2846@
+1 SOUR @SHB2847@
+1 SOUR @SHB1423@
+1 SOUR @SHB5694@
+1 SOUR @SHB5695@
 0 @I2928@ INDI
 1 NAME Didier /BONHOMME/
 2 GIVN Didier
@@ -7049,6 +8620,207 @@
 1 NOTE Nom de famille inconnu.
 1 NOTE Liste Muller, numéro d’origine 7157. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I5668@ INDI
+1 NAME Gaspard /LEIBHAM/
+2 GIVN Gaspard
+2 SURN LEIBHAM
+1 SEX M
+1 BIRT
+2 DATE ABT 1645
+2 SOUR @SHB5668@
+1 FAMS @F2834@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5668@
+1 SOUR @SHB2834@
+0 @I5670@ INDI
+1 NAME Jean Georges /SCHWARTZ/
+2 GIVN Jean Georges
+2 SURN SCHWARTZ
+1 SEX M
+1 BIRT
+2 DATE ABT 1645
+2 SOUR @SHB5670@
+1 FAMS @F2835@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5670@
+1 SOUR @SHB2835@
+0 @I5672@ INDI
+1 NAME Pierre /HOULARD/
+2 GIVN Pierre
+2 SURN HOULARD
+1 SEX M
+1 BIRT
+2 DATE ABT 1640
+2 SOUR @SHB5672@
+1 FAMS @F2836@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5672@
+1 SOUR @SHB2836@
+0 @I5673@ INDI
+1 NAME Anne
+2 GIVN Anne
+1 SEX F
+1 BIRT
+2 DATE ABT 1645
+2 SOUR @SHB5673@
+1 FAMS @F2836@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5673@
+1 SOUR @SHB2836@
+0 @I5676@ INDI
+1 NAME Georges /MEYER/
+2 GIVN Georges
+2 SURN MEYER
+1 SEX M
+1 BIRT
+2 DATE ABT 1643
+2 PLAC Loutzviller
+2 SOUR @SHB5676@
+1 DEAT
+2 DATE 3 MAR 1716
+2 PLAC Hanviller
+2 SOUR @SHB5676@
+1 OCCU Laboureur
+2 SOUR @SHB5676@
+1 FAMC @F5676@
+2 STAT challenged
+1 FAMS @F2838@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5676@
+1 SOUR @SHB2838@
+1 SOUR @SHB11352@
+1 SOUR @SHB11353@
+0 @I5677@ INDI
+1 NAME Catherine /BRUCKER/
+2 GIVN Catherine
+2 SURN BRUCKER
+1 SEX F
+1 BIRT
+2 DATE ABT 1642
+2 PLAC Hanviller
+2 SOUR @SHB5677@
+1 DEAT
+2 DATE 3 DEC 1707
+2 PLAC Hanviller
+2 SOUR @SHB5677@
+1 FAMC @F5677@
+2 STAT challenged
+1 FAMS @F2838@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5677@
+1 SOUR @SHB2838@
+1 SOUR @SHB11354@
+1 SOUR @SHB11355@
+0 @I5678@ INDI
+1 NAME Claude /MIST/
+2 GIVN Claude
+2 SURN MIST
+1 SEX M
+1 BIRT
+2 DATE ABT 1620
+2 SOUR @SHB5678@
+1 FAMS @F2839@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5678@
+1 SOUR @SHB2839@
+0 @I5679@ INDI
+1 NAME Marie /KIRSCHNER/
+2 GIVN Marie
+2 SURN KIRSCHNER
+1 SEX F
+1 BIRT
+2 DATE ABT 1625
+2 SOUR @SHB5679@
+1 FAMS @F2839@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5679@
+1 SOUR @SHB2839@
+0 @I5692@ INDI
+1 NAME Theis Mathias /WECKER/
+2 GIVN Theis Mathias
+2 SURN WECKER
+1 SEX M
+1 BIRT
+2 DATE ABT 1620
+2 SOUR @SHB5692@
+1 DEAT
+2 DATE ABT 1698
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SHB5692@
+1 FAMS @F2846@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5692@
+1 SOUR @SHB2846@
+0 @I5693@ INDI
+1 NAME Ève Jeanne /MULLER/
+2 GIVN Ève Jeanne
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE ABT 1620
+2 PLAC Bettviller
+2 SOUR @SHB5693@
+1 FAMS @F2846@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5693@
+1 SOUR @SHB2846@
+0 @I5694@ INDI
+1 NAME Mathieu /ROHRBACHER/
+2 GIVN Mathieu
+2 SURN ROHRBACHER
+1 SEX M
+1 BIRT
+2 DATE ABT 1620
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SHB5694@
+1 DEAT
+2 DATE ABT 1675
+2 PLAC Rohrbach-lès-Bitche
+2 SOUR @SHB5694@
+1 OCCU Laboureur
+2 SOUR @SHB5694@
+1 FAMS @F2847@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5694@
+1 SOUR @SHB2847@
+0 @I5695@ INDI
+1 NAME Anne
+2 GIVN Anne
+1 SEX F
+1 BIRT
+2 DATE ABT 1620
+2 SOUR @SHB5695@
+1 DEAT
+2 DATE 1683
+2 SOUR @SHB5695@
+1 FAMS @F2847@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB5695@
+1 SOUR @SHB2847@
 0 @I5856@ INDI
 1 NAME François /BONHOMME/
 2 GIVN François
@@ -7510,6 +9282,97 @@
 1 NOTE Tisseur de laine.
 1 NOTE Liste Muller, numéro d’origine 14202. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I11352@ INDI
+1 NAME Nicolas Frédéric /MEYER/
+2 GIVN Nicolas Frédéric
+2 SURN MEYER
+1 SEX M
+1 BIRT
+2 DATE 1 APR 1615
+2 PLAC Eschviller (Volmunster)
+2 SOUR @SHB11352@
+1 DEAT
+2 DATE 18 FEB 1688
+2 PLAC Volmunster
+2 SOUR @SHB11352@
+1 OCCU Tailleur d’habits
+2 SOUR @SHB11352@
+1 FAMC @F11352@
+2 STAT challenged
+1 FAMS @F5676@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB11352@
+1 SOUR @SHB5676@
+1 SOUR @SHB22704@
+1 SOUR @SHB22705@
+0 @I11353@ INDI
+1 NAME Appoline /STICH/
+2 GIVN Appoline
+2 SURN STICH
+1 SEX F
+1 BIRT
+2 DATE ABT 1618
+2 PLAC Volmunster
+2 SOUR @SHB11353@
+1 FAMC @F11353@
+2 STAT challenged
+1 FAMS @F5676@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La filiation proposée associe Appoline Stich à Alexandre Huber et Ève Stich. Le patronyme maternel et les longs âges prêtés aux parents demandent de relire les actes. Le décès attribué à Traben-Trarbach en 1670 reste en suspens
+2 CONC .
+1 SOUR @SHB11353@
+1 SOUR @SHB22706@
+1 SOUR @SHB22707@
+1 SOUR @SHB5676@
+0 @I11354@ INDI
+1 NAME Jean Nicolas /BRUCKER/
+2 GIVN Jean Nicolas
+2 SURN BRUCKER
+1 SEX M
+1 BIRT
+2 DATE ABT 1610
+2 PLAC Tyrol, Autriche
+2 SOUR @SHB11354@
+1 DEAT
+2 DATE 22 FEB 1676
+2 PLAC Hanviller
+2 SOUR @SHB11354@
+1 OCCU Maçon
+2 SOUR @SHB11354@
+1 FAMC @F11354@
+2 STAT challenged
+1 FAMS @F5677@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB11354@
+1 SOUR @SHB5677@
+1 SOUR @SHB22708@
+0 @I11355@ INDI
+1 NAME Marguerite /LESPINGIER/
+2 GIVN Marguerite
+2 SURN LESPINGIER
+1 SEX F
+1 BIRT
+2 DATE ABT 1623
+2 PLAC Hanviller
+2 SOUR @SHB11355@
+1 DEAT
+2 DATE 1685
+2 PLAC Hanviller
+2 SOUR @SHB11355@
+1 FAMC @F11355@
+2 STAT challenged
+1 FAMS @F5677@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB11355@
+1 SOUR @SHB5677@
+1 SOUR @SHB22710@
 0 @I14400@ INDI
 1 NAME Jean Jacques /FRICHE/
 2 GIVN Jean Jacques
@@ -7842,6 +9705,110 @@
 1 NOTE Nom de famille inconnu.
 1 NOTE Liste Muller, numéro d’origine 28337. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I22704@ INDI
+1 NAME Jean dit Stroh Hans /MEYER/
+2 GIVN Jean dit Stroh Hans
+2 SURN MEYER
+1 SEX M
+1 BIRT
+2 DATE ABT 1587
+2 PLAC Volmunster
+2 SOUR @SHB22704@
+1 DEAT
+2 DATE ABT 1667
+2 SOUR @SHB22704@
+1 OCCU Meunier
+2 SOUR @SHB22704@
+1 FAMS @F11352@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB22704@
+1 SOUR @SHB11352@
+0 @I22705@ INDI
+1 NAME Eva /MEYER/
+2 GIVN Eva
+2 SURN MEYER
+1 SEX F
+1 BIRT
+2 DATE 8 JAN 1586
+2 PLAC Bouxwiller, Bas-Rhin, France
+2 SOUR @SHB22705@
+1 FAMS @F11352@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB22705@
+1 SOUR @SHB11352@
+0 @I22706@ INDI
+1 NAME Alexandre /HUBER/
+2 GIVN Alexandre
+2 SURN HUBER
+1 SEX M
+1 BIRT
+2 DATE ABT 1590
+2 PLAC Volmunster
+2 SOUR @SHB22706@
+1 DEAT
+2 DATE ABT 1687
+2 PLAC Volmunster
+2 SOUR @SHB22706@
+1 OCCU Meunier à Volmunster
+2 SOUR @SHB22706@
+1 FAMS @F11353@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB22706@
+1 SOUR @SHB11353@
+0 @I22707@ INDI
+1 NAME Ève /STICH/
+2 GIVN Ève
+2 SURN STICH
+1 SEX F
+1 BIRT
+2 DATE 1598
+2 SOUR @SHB22707@
+1 DEAT
+2 DATE 1696
+2 PLAC Volmunster
+2 SOUR @SHB22707@
+1 FAMS @F11353@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB22707@
+1 SOUR @SHB11353@
+0 @I22708@ INDI
+1 NAME Jean /BRUCKER/
+2 GIVN Jean
+2 SURN BRUCKER
+1 SEX M
+1 BIRT
+2 DATE ABT 1585
+2 PLAC Lienz, Autriche
+2 SOUR @SHB22708@
+1 FAMS @F11354@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 SOUR @SHB22708@
+1 SOUR @SHB11354@
+0 @I22710@ INDI
+1 NAME Jean Nicolas /LESPINGIER/
+2 GIVN Jean Nicolas
+2 SURN LESPINGIER
+1 SEX M
+1 BIRT
+2 DATE ABT 1600
+2 SOUR @SHB22710@
+1 FAMS @F11355@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le décès proposé est identique à celui du gendre, le 22 février 1676. Date à vérifier sur place avant attribution.
+1 SOUR @SHB22710@
+1 SOUR @SHB11354@
+1 SOUR @SHB11355@
 0 @I28800@ INDI
 1 NAME Jacob /FRICHE/
 2 GIVN Jacob
@@ -9810,6 +11777,8 @@
 2 SOUR @SBR14@
 2 SOUR @SBR15@
 1 SOUR @SBR14@
+1 SOUR @SKA1@
+1 SOUR @SKA2@
 1 SOUR @SBR12@
 1 SOUR @SKP11@
 1 SOUR @SKP12@
@@ -9829,6 +11798,51 @@
 1 SOUR @SKP5@
 1 SOUR @SKP1@
 1 SOUR @SKP3@
+0 @F12@ FAM
+1 HUSB @I24@
+1 WIFE @I25@
+1 CHIL @I12@
+1 MARR
+2 DATE 2 JAN 1904
+2 PLAC Sainte-Marie-aux-Chênes
+2 SOUR @SLY23@
+2 SOUR @SLY24@
+2 NOTE Mariage établi par l’acte n° 1. Le rattachement d’Émile à ce couple reste présumé.
+1 NOTE Seul le mariage du couple en 1904 est établi. Parents probables d’Émile selon les tables et les rôles dans les mariages de 1928.
+1 SOUR @SLY1@
+1 SOUR @SLY73@
+1 SOUR @SFI18@
+1 SOUR @SFI19@
+1 SOUR @SFI20@
+1 SOUR @SLY26@
+1 SOUR @SLY23@
+1 SOUR @SLY24@
+1 SOUR @SLY25@
+1 SOUR @SLY52@
+1 SOUR @SFI18@
+1 SOUR @SFI19@
+1 SOUR @SFI20@
+1 SOUR @SLY1@
+1 SOUR @SLY73@
+0 @F13@ FAM
+1 HUSB @I26@
+1 WIFE @I27@
+1 CHIL @I13@
+1 NOTE Parents présumés de Rose selon la recherche croisée dans les mariages de 1928. Le nom de naissance de sa mère reste ouvert.
+1 SOUR @SLY1@
+1 SOUR @SLY2@
+1 SOUR @SFI16@
+1 SOUR @SFI17@
+1 SOUR @SFI14@
+1 SOUR @SFI16@
+1 SOUR @SFI17@
+1 SOUR @SWA1@
+1 SOUR @SFI15@
+1 SOUR @SLY1@
+1 SOUR @SLY2@
+1 SOUR @SLY66@
+1 SOUR @SLY70@
+1 SOUR @SMH11@
 0 @F14@ FAM
 1 HUSB @I28@
 1 WIFE @I29@
@@ -9945,8 +11959,15 @@
 1 MARR
 2 DATE 12 MAY 1859
 2 PLAC Merlebach
-2 SOUR @SKP4@
-2 SOUR @SKP5@
+2 SOUR @SKA1@
+2 SOUR @SKA2@
+2 NOTE Les noms des parents de Nicolas figurent à son mariage. Leur acte de mariage de 1859 donne leurs propres parents.
+1 SOUR @SKA3@
+1 SOUR @SKA4@
+1 SOUR @SKA1@
+1 SOUR @SKA2@
+1 SOUR @SKA7@
+1 SOUR @SKA8@
 1 SOUR @SBR14@
 1 SOUR @SKP4@
 1 SOUR @SKP5@
@@ -9954,6 +11975,9 @@
 1 SOUR @SKP18@
 1 SOUR @SKP19@
 1 SOUR @SKP20@
+1 SOUR @SVA3@
+1 SOUR @SVA1@
+1 SOUR @SVA2@
 1 SOUR @SKP6@
 1 SOUR @SKP7@
 0 @F23@ FAM
@@ -9967,6 +11991,28 @@
 1 SOUR @SSIE5@
 1 SOUR @SSIE6@
 1 SOUR @SBR14@
+0 @F24@ FAM
+1 HUSB @I48@
+1 WIFE @I49@
+1 CHIL @I24@
+1 MARR
+2 DATE 12 FEB 1874
+2 PLAC Stiring-Wendel
+2 SOUR @SLY27@
+2 SOUR @SLY28@
+1 SOUR @SLY29@
+1 SOUR @SLY27@
+1 SOUR @SLY28@
+1 SOUR @SLY26@
+1 SOUR @SLY53@
+1 SOUR @SLY54@
+1 SOUR @SLY23@
+1 SOUR @SLY52@
+0 @F25@ FAM
+1 HUSB @I50@
+1 WIFE @I51@
+1 CHIL @I25@
+1 SOUR @SLY23@
 0 @F28@ FAM
 1 HUSB @I56@
 1 WIFE @I57@
@@ -10110,6 +12156,30 @@
 1 SOUR @SE@
 1 SOUR @SM17@
 1 SOUR @SGEO1@
+0 @F44@ FAM
+1 HUSB @I88@
+1 WIFE @I89@
+1 CHIL @I44@
+1 MARR
+2 DATE 25 APR 1831
+2 PLAC Siersthal
+2 SOUR @SKA7@
+2 SOUR @SKA8@
+1 SOUR @SOR1@
+1 SOUR @SOR2@
+1 SOUR @SOR3@
+1 SOUR @SOR4@
+1 SOUR @SKA7@
+1 SOUR @SKA1@
+1 SOUR @SKA6@
+1 SOUR @SGEOK@
+1 SOUR @SKA8@
+1 SOUR @SKA3@
+1 SOUR @SKA4@
+1 SOUR @SKA5@
+1 SOUR @SKM1@
+1 SOUR @SKM2@
+1 SOUR @SKM3@
 0 @F45@ FAM
 1 HUSB @I90@
 1 WIFE @I91@
@@ -10120,8 +12190,11 @@
 1 MARR
 2 DATE 2 MAR 1840
 2 PLAC Merlebach
-2 SOUR @SKP6@
-2 SOUR @SKP7@
+2 SOUR @SVA1@
+2 SOUR @SVA2@
+1 SOUR @SVA1@
+1 SOUR @SVA2@
+1 SOUR @SKA1@
 1 SOUR @SKP6@
 1 SOUR @SKP7@
 1 SOUR @SKP21@
@@ -10129,6 +12202,10 @@
 1 SOUR @SKP23@
 1 SOUR @SKP5@
 1 SOUR @SGEO2@
+1 SOUR @SWR1@
+1 SOUR @SWR2@
+1 SOUR @SWR3@
+1 SOUR @SWR4@
 1 SOUR @SKP8@
 1 SOUR @SKP9@
 0 @F46@ FAM
@@ -10146,6 +12223,27 @@
 1 SOUR @SSIE2@
 1 SOUR @SSIE1@
 1 SOUR @SKP1@
+0 @F48@ FAM
+1 HUSB @I96@
+1 WIFE @I97@
+1 CHIL @I48@
+1 MARR
+2 DATE 6 MAR 1848
+2 PLAC Falck
+2 SOUR @SLY30@
+2 SOUR @SLY31@
+1 SOUR @SLY32@
+1 SOUR @SLY30@
+1 SOUR @SLY31@
+1 SOUR @SLY29@
+1 SOUR @SLY27@
+1 SOUR @SLY36@
+1 SOUR @SLY53@
+0 @F49@ FAM
+1 HUSB @I98@
+1 WIFE @I99@
+1 CHIL @I49@
+1 SOUR @SLY27@
 0 @F56@ FAM
 1 HUSB @I112@
 1 WIFE @I113@
@@ -10286,6 +12384,44 @@
 1 SOUR @SMD15@
 1 SOUR @SMD14@
 1 SOUR @SE@
+0 @F88@ FAM
+1 HUSB @I176@
+1 WIFE @I177@
+1 CHIL @I88@
+1 SOUR @SOR1@
+1 SOUR @SOR2@
+1 SOUR @SOR3@
+1 SOUR @SKA7@
+1 SOUR @SKA6@
+1 SOUR @SHB176@
+1 SOUR @SHB352@
+1 SOUR @SHB353@
+1 SOUR @SOR4@
+1 SOUR @SHB177@
+1 SOUR @SHB354@
+1 SOUR @SHB355@
+0 @F89@ FAM
+1 HUSB @I178@
+1 WIFE @I179@
+1 CHIL @I89@
+1 MARR
+2 DATE 28 APR 1803
+2 PLAC Siersthal
+2 SOUR @SKM3@
+1 SOUR @SKM3@
+1 SOUR @SKM4@
+1 SOUR @SKM1@
+1 SOUR @SKA7@
+1 SOUR @SKA5@
+1 SOUR @SKM2@
+1 SOUR @SRM1@
+1 SOUR @SRM2@
+0 @F90@ FAM
+1 HUSB @I180@
+1 WIFE @I181@
+1 CHIL @I90@
+1 SOUR @SVA1@
+1 SOUR @SVA2@
 0 @F91@ FAM
 1 HUSB @I182@
 1 WIFE @I183@
@@ -10293,14 +12429,41 @@
 1 MARR
 2 DATE 5 FEB 1805
 2 PLAC Seingbouse
-2 SOUR @SKP8@
-2 SOUR @SKP9@
+2 SOUR @SWR3@
+2 SOUR @SWR4@
+1 SOUR @SWR7@
+1 SOUR @SWR3@
+1 SOUR @SWR4@
+1 SOUR @SWR1@
+1 SOUR @SWR2@
+1 SOUR @SWR6@
+1 SOUR @SWR5@
+1 SOUR @SVA2@
 1 SOUR @SKP8@
 1 SOUR @SKP7@
 1 SOUR @SKP9@
 1 SOUR @SBG1@
 1 SOUR @SBG2@
 1 SOUR @SBG40@
+0 @F96@ FAM
+1 HUSB @I192@
+1 WIFE @I193@
+1 CHIL @I96@
+1 MARR
+2 DATE 26 FEB 1818
+2 PLAC Falck
+2 SOUR @SLY34@
+1 SOUR @SLY34@
+1 SOUR @SLY32@
+1 SOUR @SLY30@
+1 SOUR @SLY36@
+1 SOUR @SLY37@
+0 @F97@ FAM
+1 HUSB @I194@
+1 WIFE @I195@
+1 CHIL @I97@
+1 SOUR @SLY30@
+1 SOUR @SLY31@
 0 @F112@ FAM
 1 HUSB @I224@
 1 WIFE @I225@
@@ -10486,6 +12649,68 @@
 1 WIFE @I319@
 1 CHIL @I159@
 1 SOUR @SE@
+0 @F176@ FAM
+1 HUSB @I352@
+1 WIFE @I353@
+1 CHIL @I176@
+1 MARR
+2 DATE 24 AUG 1751
+2 PLAC Siersthal
+2 SOUR @SHB352@
+2 SOUR @SHB353@
+2 SOUR @SHB176@
+1 SOUR @SOR2@
+1 SOUR @SHB352@
+1 SOUR @SHB176@
+1 SOUR @SHB704@
+1 SOUR @SHB705@
+1 SOUR @SHB353@
+1 SOUR @SHB706@
+1 SOUR @SHB707@
+0 @F177@ FAM
+1 HUSB @I354@
+1 WIFE @I355@
+1 CHIL @I177@
+1 MARR
+2 DATE 8 NOV 1763
+2 PLAC Volmunster
+2 SOUR @SHB354@
+2 SOUR @SHB355@
+2 SOUR @SHB177@
+1 SOUR @SOR4@
+1 SOUR @SHB354@
+1 SOUR @SHB177@
+1 SOUR @SHB708@
+1 SOUR @SHB709@
+1 SOUR @SHB355@
+1 SOUR @SHB710@
+1 SOUR @SHB711@
+0 @F178@ FAM
+1 HUSB @I356@
+1 WIFE @I357@
+1 CHIL @I178@
+1 SOUR @SKM3@
+0 @F179@ FAM
+1 HUSB @I358@
+1 WIFE @I359@
+1 CHIL @I179@
+1 MARR
+2 DATE 16 NOV 1762
+2 PLAC Siersthal
+2 SOUR @SRM1@
+2 SOUR @SRM2@
+2 NOTE Date du relevé anniedupere1 à contrôler.
+1 SOUR @SKM3@
+1 SOUR @SRM3@
+1 SOUR @SRM1@
+1 SOUR @SRM2@
+0 @F182@ FAM
+1 HUSB @I364@
+1 WIFE @I365@
+1 CHIL @I182@
+1 SOUR @SWR7@
+1 SOUR @SWR3@
+1 SOUR @SWR5@
 0 @F183@ FAM
 1 HUSB @I366@
 1 WIFE @I367@
@@ -10498,12 +12723,27 @@
 2 SOUR @SBG3@
 2 SOUR @SBG4@
 2 NOTE Les arbres emploient Bonhomme ou Guthmann pour le marié. Registre à rechercher aussi à Freyming.
+1 SOUR @SBG42@
+1 SOUR @SWR8@
+1 SOUR @SWR3@
+1 SOUR @SWR4@
 1 SOUR @SBG1@
 1 SOUR @SBG3@
 1 SOUR @SKP9@
 1 SOUR @SBG40@
 1 SOUR @SBG2@
 1 SOUR @SBG4@
+0 @F192@ FAM
+1 HUSB @I384@
+1 WIFE @I385@
+1 CHIL @I192@
+1 SOUR @SLY36@
+1 SOUR @SLY37@
+1 SOUR @STE3@
+1 SOUR @STE2@
+1 SOUR @STE1@
+1 SOUR @SGR1@
+1 SOUR @SCB1@
 0 @F224@ FAM
 1 HUSB @I448@
 1 WIFE @I449@
@@ -10718,14 +12958,95 @@
 1 WIFE @I639@
 1 CHIL @I319@
 1 SOUR @SE@
+0 @F352@ FAM
+1 HUSB @I704@
+1 WIFE @I705@
+1 CHIL @I352@
+1 MARR
+2 DATE 1720
+2 SOUR @SHB704@
+2 SOUR @SHB705@
+2 SOUR @SHB352@
+1 SOUR @SHB704@
+1 SOUR @SHB352@
+1 SOUR @SHB705@
+0 @F353@ FAM
+1 HUSB @I706@
+1 WIFE @I707@
+1 CHIL @I353@
+1 MARR
+2 DATE 28 NOV 1724
+2 PLAC Bitche
+2 SOUR @SHB706@
+2 SOUR @SHB707@
+2 SOUR @SHB353@
+1 SOUR @SHB706@
+1 SOUR @SHB353@
+1 SOUR @SHB1412@
+1 SOUR @SHB1413@
+1 SOUR @SHB707@
+1 SOUR @SHB1414@
+1 SOUR @SHB1415@
+0 @F354@ FAM
+1 HUSB @I708@
+1 WIFE @I709@
+1 CHIL @I354@
+1 MARR
+2 DATE 8 MAR 1734
+2 PLAC Volmunster
+2 SOUR @SHB708@
+2 SOUR @SHB709@
+2 SOUR @SHB354@
+1 SOUR @SHB708@
+1 SOUR @SHB354@
+1 SOUR @SHB1416@
+1 SOUR @SHB1417@
+1 SOUR @SHB709@
+1 SOUR @SHB1418@
+1 SOUR @SHB1419@
+0 @F355@ FAM
+1 HUSB @I710@
+1 WIFE @I711@
+1 CHIL @I355@
+1 MARR
+2 DATE 12 FEB 1737
+2 PLAC Volmunster
+2 SOUR @SHB710@
+2 SOUR @SHB711@
+2 SOUR @SHB355@
+1 SOUR @SHB710@
+1 SOUR @SHB355@
+1 SOUR @SHB1420@
+1 SOUR @SHB1421@
+1 SOUR @SHB711@
+1 SOUR @SHB1422@
+1 SOUR @SHB1423@
+0 @F358@ FAM
+1 HUSB @I716@
+1 WIFE @I717@
+1 CHIL @I358@
+1 SOUR @SRM1@
+0 @F359@ FAM
+1 HUSB @I718@
+1 WIFE @I719@
+1 CHIL @I359@
+1 SOUR @SRM2@
 0 @F366@ FAM
 1 HUSB @I732@
 1 WIFE @I733@
 1 CHIL @I366@
+1 MARR
+2 DATE 25 SEP 1725
+2 PLAC Forbach
+2 SOUR @SBG42@
+2 SOUR @SBG7@
+2 NOTE Le mois est abrégé dans le registre, la date complète suit Schweikert. L’acte ne nomme pas les parents et le lien avec Jean Gaspard repose sur les relevés.
+1 SOUR @SBG42@
 1 SOUR @SBG5@
 1 SOUR @SBG7@
 1 SOUR @SBG1@
 1 SOUR @SBG36@
+1 SOUR @SBG43@
 1 SOUR @SBG6@
 1 SOUR @SBG8@
 0 @F367@ FAM
@@ -10992,6 +13313,84 @@
 1 WIFE @I1279@
 1 CHIL @I639@
 1 SOUR @SE@
+0 @F706@ FAM
+1 HUSB @I1412@
+1 WIFE @I1413@
+1 CHIL @I706@
+1 SOUR @SHB1412@
+1 SOUR @SHB706@
+1 SOUR @SHB1413@
+0 @F707@ FAM
+1 HUSB @I1414@
+1 WIFE @I1415@
+1 CHIL @I707@
+1 SOUR @SHB1414@
+1 SOUR @SGEOR@
+1 SOUR @SHB707@
+1 SOUR @SHB1415@
+0 @F708@ FAM
+1 HUSB @I1416@
+1 WIFE @I1417@
+1 CHIL @I708@
+1 MARR
+2 DATE 23 NOV 1706
+2 PLAC Volmunster
+2 SOUR @SHB1416@
+2 SOUR @SHB1417@
+2 SOUR @SHB708@
+1 SOUR @SHB1416@
+1 SOUR @SHB708@
+1 SOUR @SHB2832@
+1 SOUR @SHB2833@
+1 SOUR @SHB1417@
+1 SOUR @SHB2834@
+1 SOUR @SHB2835@
+0 @F709@ FAM
+1 HUSB @I1418@
+1 WIFE @I1419@
+1 CHIL @I709@
+1 MARR
+2 DATE 17 MAY 1712
+2 PLAC Volmunster
+2 SOUR @SHB1418@
+2 SOUR @SHB1419@
+2 SOUR @SHB709@
+1 SOUR @SHB1418@
+1 SOUR @SHB709@
+1 SOUR @SHB2836@
+1 SOUR @SHB2837@
+1 SOUR @SHB1419@
+1 SOUR @SHB2838@
+1 SOUR @SHB2839@
+0 @F710@ FAM
+1 HUSB @I1420@
+1 WIFE @I1421@
+1 CHIL @I710@
+1 MARR
+2 DATE 8 NOV 1706
+2 PLAC Volmunster
+2 SOUR @SBK1@
+2 SOUR @SHB710@
+1 SOUR @SBK1@
+1 SOUR @SBK2@
+1 SOUR @SHB1420@
+1 SOUR @SHB710@
+1 SOUR @SHB2840@
+1 SOUR @SHB2841@
+1 SOUR @SHB1421@
+1 SOUR @SHB2842@
+1 SOUR @SHB2843@
+0 @F711@ FAM
+1 HUSB @I1422@
+1 WIFE @I1423@
+1 CHIL @I711@
+1 SOUR @SHB1422@
+1 SOUR @SHB711@
+1 SOUR @SHB2844@
+1 SOUR @SHB2845@
+1 SOUR @SHB1423@
+1 SOUR @SHB2846@
+1 SOUR @SHB2847@
 0 @F732@ FAM
 1 HUSB @I1464@
 1 WIFE @I1465@
@@ -11014,6 +13413,7 @@
 1 HUSB @I1466@
 1 WIFE @I1467@
 1 CHIL @I733@
+1 SOUR @SBG43@
 1 SOUR @SBG22@
 1 SOUR @SBG8@
 1 SOUR @SBG23@
@@ -11262,6 +13662,88 @@
 1 WIFE @I2555@
 1 CHIL @I1277@
 1 SOUR @SE@
+0 @F1416@ FAM
+1 HUSB @I2832@
+1 WIFE @I2833@
+1 CHIL @I1416@
+1 SOUR @SHB2832@
+1 SOUR @SHB1416@
+1 SOUR @SHB2833@
+0 @F1417@ FAM
+1 HUSB @I2834@
+1 WIFE @I2835@
+1 CHIL @I1417@
+1 SOUR @SHB2834@
+1 SOUR @SHB1417@
+1 SOUR @SHB5668@
+1 SOUR @SHB2835@
+1 SOUR @SHB5670@
+0 @F1418@ FAM
+1 HUSB @I2836@
+1 WIFE @I2837@
+1 CHIL @I1418@
+1 SOUR @SHB2836@
+1 SOUR @SHB1418@
+1 SOUR @SHB5672@
+1 SOUR @SHB5673@
+1 SOUR @SHB2837@
+1 SOUR @SHB5674@
+1 SOUR @SHB5675@
+1 SOUR @SBK4@
+0 @F1419@ FAM
+1 HUSB @I2838@
+1 WIFE @I2839@
+1 CHIL @I1419@
+1 SOUR @SHB2838@
+1 SOUR @SHB1419@
+1 SOUR @SHB5676@
+1 SOUR @SHB5677@
+1 SOUR @SHB2839@
+1 SOUR @SHB5678@
+1 SOUR @SHB5679@
+0 @F1420@ FAM
+1 HUSB @I2840@
+1 WIFE @I2841@
+1 CHIL @I1420@
+1 SOUR @SBK1@
+1 SOUR @SBK3@
+1 SOUR @SHB2840@
+1 SOUR @SHB1420@
+1 SOUR @SBK2@
+1 SOUR @SBK4@
+1 SOUR @SHB2841@
+1 SOUR @SHB5675@
+0 @F1421@ FAM
+1 HUSB @I2842@
+1 WIFE @I2843@
+1 CHIL @I1421@
+1 SOUR @SBK1@
+1 SOUR @SHB1421@
+1 SOUR @SHB2842@
+1 SOUR @SHB2843@
+0 @F1422@ FAM
+1 HUSB @I2844@
+1 WIFE @I2845@
+1 CHIL @I1422@
+1 SOUR @SHB2844@
+1 SOUR @SHB1422@
+1 SOUR @SHB2845@
+0 @F1423@ FAM
+1 HUSB @I2846@
+1 WIFE @I2847@
+1 CHIL @I1423@
+1 MARR
+2 DATE ABT 1673
+2 SOUR @SHB2846@
+2 SOUR @SHB2847@
+2 SOUR @SHB1423@
+1 SOUR @SHB2846@
+1 SOUR @SHB2847@
+1 SOUR @SHB1423@
+1 SOUR @SHB5692@
+1 SOUR @SHB5693@
+1 SOUR @SHB5694@
+1 SOUR @SHB5695@
 0 @F1464@ FAM
 1 HUSB @I2928@
 1 WIFE @I2929@
@@ -11447,6 +13929,61 @@
 1 WIFE @I5109@
 1 CHIL @I2554@
 1 SOUR @SE@
+0 @F2834@ FAM
+1 HUSB @I5668@
+1 CHIL @I2834@
+1 SOUR @SHB5668@
+1 SOUR @SHB2834@
+0 @F2835@ FAM
+1 HUSB @I5670@
+1 CHIL @I2835@
+1 SOUR @SHB5670@
+1 SOUR @SHB2835@
+0 @F2836@ FAM
+1 HUSB @I5672@
+1 WIFE @I5673@
+1 CHIL @I2836@
+1 SOUR @SHB5672@
+1 SOUR @SHB2836@
+1 SOUR @SHB5673@
+0 @F2838@ FAM
+1 HUSB @I5676@
+1 WIFE @I5677@
+1 CHIL @I2838@
+1 MARR
+2 DATE 27 OCT 1660
+2 PLAC Bitche
+2 SOUR @SHB5676@
+2 SOUR @SHB5677@
+2 SOUR @SHB2838@
+1 SOUR @SHB5676@
+1 SOUR @SHB2838@
+1 SOUR @SHB11352@
+1 SOUR @SHB11353@
+1 SOUR @SHB5677@
+1 SOUR @SHB11354@
+1 SOUR @SHB11355@
+0 @F2839@ FAM
+1 HUSB @I5678@
+1 WIFE @I5679@
+1 CHIL @I2839@
+1 SOUR @SHB5678@
+1 SOUR @SHB2839@
+1 SOUR @SHB5679@
+0 @F2846@ FAM
+1 HUSB @I5692@
+1 WIFE @I5693@
+1 CHIL @I2846@
+1 SOUR @SHB5692@
+1 SOUR @SHB2846@
+1 SOUR @SHB5693@
+0 @F2847@ FAM
+1 HUSB @I5694@
+1 WIFE @I5695@
+1 CHIL @I2847@
+1 SOUR @SHB5694@
+1 SOUR @SHB2847@
+1 SOUR @SHB5695@
 0 @F2928@ FAM
 1 HUSB @I5856@
 1 WIFE @I5857@
@@ -11574,6 +14111,38 @@
 1 HUSB @I10106@
 1 CHIL @I5053@
 1 SOUR @SE@
+0 @F5676@ FAM
+1 HUSB @I11352@
+1 WIFE @I11353@
+1 CHIL @I5676@
+1 MARR
+2 DATE 27 NOV 1637
+2 PLAC Volmunster
+2 SOUR @SHB11352@
+2 SOUR @SHB11353@
+2 SOUR @SHB5676@
+1 SOUR @SHB11352@
+1 SOUR @SHB5676@
+1 SOUR @SHB22704@
+1 SOUR @SHB22705@
+1 SOUR @SHB11353@
+1 SOUR @SHB22706@
+1 SOUR @SHB22707@
+0 @F5677@ FAM
+1 HUSB @I11354@
+1 WIFE @I11355@
+1 CHIL @I5677@
+1 MARR
+2 DATE ABT 1641
+2 PLAC Hanviller
+2 SOUR @SHB11354@
+2 SOUR @SHB11355@
+2 SOUR @SHB5677@
+1 SOUR @SHB11354@
+1 SOUR @SHB5677@
+1 SOUR @SHB22708@
+1 SOUR @SHB11355@
+1 SOUR @SHB22710@
 0 @F7200@ FAM
 1 HUSB @I14400@
 1 WIFE @I14401@
@@ -11665,6 +14234,43 @@
 1 WIFE @I20145@
 1 CHIL @I10072@
 1 SOUR @SE@
+0 @F11352@ FAM
+1 HUSB @I22704@
+1 WIFE @I22705@
+1 CHIL @I11352@
+1 MARR
+2 DATE 7 MAY 1612
+2 PLAC Bouxwiller, Bas-Rhin, France
+2 SOUR @SHB22704@
+2 SOUR @SHB22705@
+2 SOUR @SHB11352@
+1 SOUR @SHB22704@
+1 SOUR @SHB11352@
+1 SOUR @SHB22705@
+0 @F11353@ FAM
+1 HUSB @I22706@
+1 WIFE @I22707@
+1 CHIL @I11353@
+1 MARR
+2 DATE 6 NOV 1615
+2 PLAC Achen
+2 SOUR @SHB22706@
+2 SOUR @SHB22707@
+2 SOUR @SHB11353@
+1 SOUR @SHB22706@
+1 SOUR @SHB11353@
+1 SOUR @SHB22707@
+0 @F11354@ FAM
+1 HUSB @I22708@
+1 CHIL @I11354@
+1 SOUR @SHB22708@
+1 SOUR @SHB11354@
+0 @F11355@ FAM
+1 HUSB @I22710@
+1 CHIL @I11355@
+1 SOUR @SHB22710@
+1 SOUR @SHB11354@
+1 SOUR @SHB11355@
 0 @F14400@ FAM
 1 HUSB @I28800@
 1 WIFE @I28801@
@@ -13271,8 +15877,428 @@
 1 TITL Le Républicain Lorrain • René Leydinger, Guenviller, avis du 18 février 2017
 1 NOTE https://www.libramemoria.com/defunts/leydinger-rene/ef3c653e46c6415ebcdfe28bcccf4622
 0 @SLY66@ SOUR
-1 TITL AD Moselle • Merlebach, table des naissances, Walter, Sophie le 19 avril 1913 n° 58 et deux Alfred, en haut à gauche · 9 NUM /8E462, vue 219
+1 TITL AD Moselle • Merlebach, table des naissances, Walter, Sophie le 19 avril 1913 n° 54, Alfred, Georges, Élise, Anne Marie et Alfred Georges, à gauche · 9 NUM /8E462, vue 219
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219
+0 @SVA1@ SOUR
+1 TITL AD Moselle • Merlebach, mariage de Nicolas Vax et Suzanne Wirig le 2 mars 1840, parents du marié, en bas à droite · 9 NUM /462EC2, vue 756
+1 NOTE https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/756
+0 @SVA2@ SOUR
+1 TITL AD Moselle • Merlebach, mariage Vax–Wirig, parents de l’épouse à gauche, témoins, marques et signatures à droite · 9 NUM /462EC2, vue 757
+1 NOTE https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/757
+0 @SVA3@ SOUR
+1 TITL AD Moselle • Merlebach, naissance de Suzanne, 8 janvier 1841, suite de l’acte n° 1 en haut à gauche · 9 NUM /462EC2, vue 773
+1 NOTE https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/773
+0 @SKA1@ SOUR
+1 TITL AD Moselle • Merlebach, mariage n° 36 d’André Kupper et Suzanne Vachs le 12 mai 1859, époux et parents · 9 NUM /462EC3, vue 357
+1 NOTE https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357
+0 @SKA2@ SOUR
+1 TITL AD Moselle • Merlebach, mariage n° 36, témoins et signatures · 9 NUM /462EC3, vue 358
+1 NOTE https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/358
+0 @SKA3@ SOUR
+1 TITL AD Moselle • Siersthal, naissance d’André Kupper, le 5 janvier 1834, acte n° 2 · 9 NUM /654EC3, vue 103
+1 NOTE https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/103
+0 @SKA4@ SOUR
+1 TITL AD Moselle • Siersthal, fin de l’acte de naissance n° 2 de 1834 · 9 NUM /654EC3, vue 104
+1 NOTE https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/104
+0 @SKA5@ SOUR
+1 TITL AD Moselle • Siersthal, décès de Catherine Metz, le 29 juin 1837, acte n° 60, en haut à gauche · 9 NUM /654EC3, vue 237
+1 NOTE https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/237
+0 @SKA6@ SOUR
+1 TITL AD Moselle • Siersthal, remariage de Gaspard Kupper, veuf de Catherine Metz, le 8 janvier 1838, acte n° 4 · 9 NUM /654EC3, vue 260
+1 NOTE https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/260
+0 @SWR1@ SOUR
+1 TITL AD Moselle • Seingbouse, naissance de Suzanne Wirig le 18 mars 1811, en bas à droite · 9 NUM /647EC1, vue 207
+1 NOTE https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/207
+0 @SWR2@ SOUR
+1 TITL AD Moselle • Seingbouse, naissance de Suzanne Wirig, suite et signatures en haut à gauche · 9 NUM /647EC1, vue 208
+1 NOTE https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/208
+0 @SWR3@ SOUR
+1 TITL AD Moselle • Seingbouse, mariage de Balthasar Wirig et Suzanne Bonhomme, 16 pluviôse an XIII · 9 NUM /647EC1, vue 64
+1 NOTE https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/64
+0 @SWR4@ SOUR
+1 TITL AD Moselle • Seingbouse, mariage Wirig–Bonhomme, suite de l’acte · 9 NUM /647EC1, vue 66
+1 NOTE https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/66
+0 @SWR5@ SOUR
+1 TITL AD Moselle • Seingbouse, décès de Balthasar Wirich, le 5 février 1814 · 9 NUM /647EC1, vue 265
+1 NOTE https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/265
+0 @SLY67@ SOUR
+1 TITL AD Moselle • Merlebach, table des décès, Alfred Walter le 10 septembre 1914 et Georges Walter le 28 mars 1920 · 9 NUM /8E462, vue 251
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/251
+0 @SLY68@ SOUR
+1 TITL AD Moselle • Merlebach, table des mariages, Léon Mank et Anne Walter, 27 septembre 1938, n° 46 · 9 NUM /8E462, vue 401
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/401
+0 @SLY69@ SOUR
+1 TITL AD Moselle • Merlebach, table des naissances, Odile Walter et reconnaissances au nom Walter · 9 NUM /8E462, vue 294
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/294
+0 @SLY70@ SOUR
+1 TITL AD Moselle • Merlebach, table des décès, Georges Walter en 1951 et Anne Walter en 1952 · 9 NUM /8E462, vue 549
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/549
+0 @SLY71@ SOUR
+1 TITL AD Moselle • Merlebach, table des mariages, Emma Houllé, 10 avril 1931, n° 23 · 9 NUM /8E462, vue 306
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/306
+0 @SLY72@ SOUR
+1 TITL Insee via MatchID • Léon Mank, 1917–2002, n° 185 de Forbach
+1 NOTE https://deces.matchid.io/id/Nx2X-4Q8VHJR
+0 @SLY73@ SOUR
+1 TITL AD Moselle • Merlebach, table des mariages 1923–1932, lettre L, Charles Jacques Leydinger en 1931 · 9 NUM /8E462, vue 309
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309
+0 @SLY74@ SOUR
+1 TITL Le Républicain Lorrain • Correspondants, Guenviller, édition du 6 février 2014, transcription
+1 NOTE https://slideum.com/doc/4654027/freyming-merlebach-et-sa-r%C3%A9gion
+0 @SFI8@ SOUR
+1 TITL Filae • Rose Walter, mariage en Moselle · aperçu des résultats
+1 NOTE https://www.filae.com/search?ln=Walter&pln=Leydinger
+0 @SFI9@ SOUR
+1 TITL Filae • Sophie Walter, mariage en Moselle · aperçu des résultats
+1 NOTE https://www.filae.com/search?ln=Walter&pln=Rinner
+0 @SFI10@ SOUR
+1 TITL Filae • Anne Marie Walter, mariage en Moselle · aperçu des résultats
+1 NOTE https://www.filae.com/search?ln=Walter&pln=Mank
+0 @SFI11@ SOUR
+1 TITL Filae • Léon Mank, recherche par la conjointe · aperçu des résultats
+1 NOTE https://www.filae.com/search?ln=Mank&pln=Walter
+0 @SFI12@ SOUR
+1 TITL Filae • Charles Jacques Leydinger et Emma Houllé · aperçu des résultats
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Charles+Jacques&pfn=Emma&pln=Houlle
+0 @SFI13@ SOUR
+1 TITL Filae • Emma Houllé et Charles Leydinger · aperçu des résultats
+1 NOTE https://www.filae.com/search?ln=Houlle&fn=Emma&pfn=Charles&pln=Leydinger
+0 @SEV22@ SOUR
+1 TITL Archives de la Vienne • Évacués de 1939 et 1940, Anny Mank à Joussé, 22 W 49, p. 292
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=292
+0 @SEV23@ SOUR
+1 TITL Archives de la Vienne • Évacués de 1939 et 1940, Alfred Walter à Joussé, 22 W 49, p. 483
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=483
+0 @SEV24@ SOUR
+1 TITL Archives de la Vienne • Évacués de 1939 et 1940, Georges et Odile Walter à Joussé, 22 W 49, p. 484
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=484
+0 @SKA7@ SOUR
+1 TITL AD Moselle • Siersthal, mariage Kupper–Metz n° 29, le 25 avril 1831, naissance et parents des époux · 9 NUM /654EC3, vue 17
+1 NOTE https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/17
+0 @SKA8@ SOUR
+1 TITL AD Moselle • Siersthal, mariage Kupper–Metz de 1831, suite et témoins · 9 NUM /654EC3, vue 18
+1 NOTE https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/18
+0 @SWR6@ SOUR
+1 TITL AD Moselle • Seingbouse, début de l’acte de décès de Balthasar Wirich, en bas à droite · 9 NUM /647EC1, vue 264
+1 NOTE https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/264
+0 @SWR7@ SOUR
+1 TITL AD Moselle • Freyming, décès de Matthias Wirig, 12 germinal an VIII, acte et table · 9 NUM /243EC1, vue 190
+1 NOTE https://www.archives57.com/ark:/23948/1438596.1822740/dao/0/190
+0 @SFI14@ SOUR
+1 TITL Filae • État civil, relevés associatifs, Rose Walter et Émile Pierre Leydinger en 1928, filtre sur le père Georges Walter
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5
+0 @SFI15@ SOUR
+1 TITL Filae • Relevés associatifs, Walter à Freyming-Merlebach, 1920–1952, recherche par le père Georges Walter
+1 NOTE https://www.filae.com/search?ln=Walter&sy=1920&ey=1952&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&ffn=Georges&fln=Walter&yf=5&pf=2
+0 @SGEOK@ SOUR
+1 TITL Données géographiques des communes • Centres des communes de Moselle
+1 NOTE https://geo.api.gouv.fr/departements/57/communes?fields=nom,code,centre
+0 @SGEOR@ SOUR
+1 TITL Données géographiques des communes • Centres des communes du Bas-Rhin
+1 NOTE https://geo.api.gouv.fr/departements/67/communes?fields=nom,code,centre
+0 @SHB176@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Gaspard Kupper
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean+gaspard
+0 @SHB177@ SOUR
+1 TITL Geneanet • Hubert Betting, Marie Cécile Huth
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=1&p=marie+cecile
+0 @SHB352@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Kupper
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean
+0 @SHB353@ SOUR
+1 TITL Geneanet • Hubert Betting, Madeleine Segetzer
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=segetzer&p=madeleine
+0 @SHB354@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Georges Huth
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=3&p=jean+georges
+0 @SHB355@ SOUR
+1 TITL Geneanet • Hubert Betting, Anne Élisabeth Persem
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=persem&p=anne+elisabeth
+0 @SHB704@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Adam Kupper
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean+adam
+0 @SHB705@ SOUR
+1 TITL Geneanet • Hubert Betting, Marie Barbe Kemper
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=kemper&p=marie+barbe
+0 @SHB706@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Georges Segetzer
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=segetzer&p=jean+georges
+0 @SHB707@ SOUR
+1 TITL Geneanet • Hubert Betting, Marie Barbe Fierling
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=fierling&p=marie+barbe
+0 @SHB708@ SOUR
+1 TITL Geneanet • Hubert Betting, Nicolas Huth
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=huth&p=nicolas
+0 @SHB709@ SOUR
+1 TITL Geneanet • Hubert Betting, Marie Madeleine Houlard
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=marie+madeleine
+0 @SHB710@ SOUR
+1 TITL Geneanet • Hubert Betting, Nicolas Persem
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=persem&p=nicolas
+0 @SHB711@ SOUR
+1 TITL Geneanet • Hubert Betting, Anne Odile Klein
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=klein&oc=2&p=anne+odile
+0 @SHB1412@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Jacques Segetzer
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=segetzer&p=jean+jacques
+0 @SHB1413@ SOUR
+1 TITL Geneanet • Hubert Betting, Barbe Muller
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=muller&oc=58&p=barbe
+0 @SHB1414@ SOUR
+1 TITL Geneanet • Hubert Betting, Léonard Fierling
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=fierling&p=leonard
+0 @SHB1415@ SOUR
+1 TITL Geneanet • Hubert Betting, Barbe Barth
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=barth&p=barbe
+0 @SHB1416@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Michel Huth
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=huth&p=jean+michel
+0 @SHB1417@ SOUR
+1 TITL Geneanet • Hubert Betting, Marie Catherine Leibham
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=leibham&p=marie+catherine
+0 @SHB1418@ SOUR
+1 TITL Geneanet • Hubert Betting, Nicolas Jean Houlard
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=nicolas+jean
+0 @SHB1419@ SOUR
+1 TITL Geneanet • Hubert Betting, Marie Élisabeth Meyer
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=marie+elisabeth
+0 @SHB1420@ SOUR
+1 TITL Geneanet • Hubert Betting, Jacques Persem
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=persem&p=jacques
+0 @SHB1421@ SOUR
+1 TITL Geneanet • Hubert Betting, Catherine Thomas
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=thomas&oc=8&p=catherine
+0 @SHB1422@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Pierre Klein
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=klein&oc=16&p=jean+pierre
+0 @SHB1423@ SOUR
+1 TITL Geneanet • Hubert Betting, Agnès Wecker
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=wecker&p=agnes
+0 @SHB2832@ SOUR
+1 TITL Geneanet • Hubert Betting, Georges Huth
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=2&p=georges
+0 @SHB2833@ SOUR
+1 TITL Geneanet • Hubert Betting, Catherine Schneider
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=schneider&oc=60&p=catherine
+0 @SHB2834@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Nicolas Leibham
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=leibham&p=jean+nicolas
+0 @SHB2835@ SOUR
+1 TITL Geneanet • Hubert Betting, Anne Marie Schwartz
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=schwartz&oc=35&p=anne+marie
+0 @SHB2836@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Houlard
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=jean
+0 @SHB2837@ SOUR
+1 TITL Geneanet • Hubert Betting, Marie Berton
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=berton&oc=2&p=marie
+0 @SHB2838@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Adam Meyer
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=5&p=jean+adam
+0 @SHB2839@ SOUR
+1 TITL Geneanet • Hubert Betting, Marie Mist
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=mist&p=marie
+0 @SHB2840@ SOUR
+1 TITL Geneanet • Hubert Betting, Henri Persem
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=persem&p=henri
+0 @SHB2841@ SOUR
+1 TITL Geneanet • Hubert Betting, Anne Marguerite Heinrich
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=heinrich&p=anne+marguerite
+0 @SHB2842@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Georges Thomas
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=thomas&oc=2&p=jean+georges
+0 @SHB2843@ SOUR
+1 TITL Geneanet • Hubert Betting, Madeleine Siegel
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=siegel&p=madeleine
+0 @SHB2844@ SOUR
+1 TITL Geneanet • Hubert Betting, Nicolas Klein
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=klein&oc=84&p=nicolas
+0 @SHB2845@ SOUR
+1 TITL Geneanet • Hubert Betting, Catherine Stuel
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=stuel&p=catherine
+0 @SHB2846@ SOUR
+1 TITL Geneanet • Hubert Betting, Mathias Wecker
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=wecker&p=mathias
+0 @SHB2847@ SOUR
+1 TITL Geneanet • Hubert Betting, Reine Régine Rohrbacher
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=rohrbacher&p=reine+regine
+0 @SHB5668@ SOUR
+1 TITL Geneanet • Hubert Betting, Gaspard Leibham
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=leibham&p=gaspard
+0 @SHB5670@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Georges Schwartz
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=schwartz&oc=8&p=jean+georges
+0 @SHB5672@ SOUR
+1 TITL Geneanet • Hubert Betting, Pierre Houlard
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=houlard&oc=2&p=pierre
+0 @SHB5673@ SOUR
+1 TITL Geneanet • Hubert Betting, Anne (nom inconnu)
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=nn&p=anne
+0 @SHB5674@ SOUR
+1 TITL Geneanet • Hubert Betting, Henry Botzung
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=botzung&oc=2&p=henry
+0 @SHB5675@ SOUR
+1 TITL Geneanet • Hubert Betting, Marguerite Heinrich
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=heinrich&oc=2&p=marguerite
+0 @SHB5676@ SOUR
+1 TITL Geneanet • Hubert Betting, Georges Meyer
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=3&p=georges
+0 @SHB5677@ SOUR
+1 TITL Geneanet • Hubert Betting, Catherine Brucker
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=5&p=catherine
+0 @SHB5678@ SOUR
+1 TITL Geneanet • Hubert Betting, Claude Mist
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=mist&p=claude
+0 @SHB5679@ SOUR
+1 TITL Geneanet • Hubert Betting, Marie Kirschner
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=kirschner&p=marie
+0 @SHB5682@ SOUR
+1 TITL Geneanet • Hubert Betting, Jonas Heinrich
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=heinrich&p=jonas
+0 @SHB5683@ SOUR
+1 TITL Geneanet • Hubert Betting, Élisabeth Staub
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=staub&oc=3&p=elisabeth
+0 @SHB5684@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Thomas
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=thomas&oc=27&p=jean
+0 @SHB5685@ SOUR
+1 TITL Geneanet • Hubert Betting, Élisabeth (nom inconnu)
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=nn&oc=43&p=elisabeth
+0 @SHB5686@ SOUR
+1 TITL Geneanet • Hubert Betting, Etienne Siegel
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=siegel&p=etienne
+0 @SHB5687@ SOUR
+1 TITL Geneanet • Hubert Betting, Marie (nom inconnu)
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=nn&oc=19&p=marie
+0 @SHB5692@ SOUR
+1 TITL Geneanet • Hubert Betting, Theis Mathias Wecker
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=wecker&p=theis+mathias
+0 @SHB5693@ SOUR
+1 TITL Geneanet • Hubert Betting, Ève Jeanne Muller
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=muller&p=eve+jeanne
+0 @SHB5694@ SOUR
+1 TITL Geneanet • Hubert Betting, Mathieu Rohrbacher
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=rohrbacher&oc=2&p=mathieu
+0 @SHB5695@ SOUR
+1 TITL Geneanet • Hubert Betting, Anne (nom inconnu)
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=nn&oc=3&p=anne
+0 @SHB11352@ SOUR
+1 TITL Geneanet • Hubert Betting, Nicolas Frédéric Meyer
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=nicolas+frederic
+0 @SHB11353@ SOUR
+1 TITL Geneanet • Hubert Betting, Appoline Stich
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=stich&p=appoline
+0 @SHB11354@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Nicolas Brucker
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=3&p=jean+nicolas
+0 @SHB11355@ SOUR
+1 TITL Geneanet • Hubert Betting, Marguerite Lespingier
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=marguerite
+0 @SHB11366@ SOUR
+1 TITL Geneanet • Hubert Betting, Urs Staub
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=staub&p=urs
+0 @SHB11367@ SOUR
+1 TITL Geneanet • Hubert Betting, Élisabeth Gerber
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=gerber&oc=2&p=elisabeth
+0 @SHB22704@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean dit Stroh Hans Meyer
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=jean+dit+stroh+hans
+0 @SHB22705@ SOUR
+1 TITL Geneanet • Hubert Betting, Eva Meyer
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=3&p=eva
+0 @SHB22706@ SOUR
+1 TITL Geneanet • Hubert Betting, Alexandre Huber
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=huber&p=alexandre
+0 @SHB22707@ SOUR
+1 TITL Geneanet • Hubert Betting, Eve Stich
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=stich&p=eve
+0 @SHB22708@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Brucker
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=7&p=jean
+0 @SHB22710@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Nicolas Lespingier
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=jean+nicolas
+0 @SHB22734@ SOUR
+1 TITL Geneanet • Hubert Betting, Matthaus Dewis Gerber
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=gerber&p=matthaus+dewis
+0 @SHB22735@ SOUR
+1 TITL Geneanet • Hubert Betting, Margrith Regall
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=regall&p=margrith
+0 @SKM1@ SOUR
+1 TITL AD Moselle • Siersthal, naissance de Catherine Metz, 21 pluviôse an XII, entrée · 9 NUM /654EC1, vue 317
+1 NOTE https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/317
+0 @SKM2@ SOUR
+1 TITL AD Moselle • Siersthal, naissance de Catherine Metz, 21 pluviôse an XII, suite · 9 NUM /654EC1, vue 318
+1 NOTE https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/318
+0 @SWR8@ SOUR
+1 TITL AD Moselle • Merlebach, décès de Gaspard Bonhom le 11 brumaire an XII, acte n° 2, en haut à gauche · 9 NUM /462EC1, vue 340
+1 NOTE https://www.archives57.com/ark:/23948/1440721.1825799/dao/0/340
+0 @SBK1@ SOUR
+1 TITL Geneanet • Dominique Braun Courtot, Jacques Botzung (Persem), note du mariage Berson–Thomas du 8 novembre 1706
+1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=botzung+persem&p=jacques
+0 @SBK2@ SOUR
+1 TITL Geneanet • Dominique Braun Courtot, Marguerite Heinrich et Henri Botzung
+1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=heinrich&p=marguerite
+0 @SBK3@ SOUR
+1 TITL Geneanet • Dominique Braun Courtot, Henri Botzung, fondeur à Athus
+1 NOTE https://gw.geneanet.org/dbrauncourtot?lang=en&n=botzung&p=henri
+0 @SBK4@ SOUR
+1 TITL Greg Wolf • Henri Botzon et Marguerite Anne Heinrich, familles de Herzogenbuchsee et Oberönz
+1 NOTE https://greg-wolf.com/ancetres/dat452.htm
+0 @SBK5@ SOUR
+1 TITL FamilySearch • Jonas Heinrich et Elisabeth Staub, profil collaboratif L1PJ-PPH
+1 NOTE https://ancestors.familysearch.org/en/L1PJ-PPH/jonas-heinrich-1613-1712
+0 @SFI16@ SOUR
+1 TITL Filae • Mariage de Rose en 1928, recherche par Georges Walter et Anne dans le secteur de Freyming-Merlebach
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2
+0 @SFI17@ SOUR
+1 TITL Filae • Relevés associatifs du secteur de Freyming-Merlebach, 1900–2010, recherche par Georges Walter et Anne
+1 NOTE https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2
+0 @SWA1@ SOUR
+1 TITL Insee via MatchID • Alfred Georges Walter, 1921–2008, n° 361 de Freyming-Merlebach
+1 NOTE https://deces.matchid.io/id/lipX61tQVqm4
+0 @SBG42@ SOUR
+1 TITL AD Moselle • Forbach, mariage de Jean Étienne Bonhome et Anne Élisabeth Walster, 1725, 25 septembre selon Schweikert, page de gauche · 9 NUM /230ED1E3, vue 71
+1 NOTE https://www.archives57.com/ark:/23948/1166530.1822587/dao/0/71
+0 @SKM3@ SOUR
+1 TITL AD Moselle • Siersthal, mariage Metz–Rimlinger, 8 floréal an XI, à droite · 9 NUM /654EC1, vue 298
+1 NOTE https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/298
+0 @SKM4@ SOUR
+1 TITL AD Moselle • Siersthal, décès de Barbe Martiné, 16 vendémiaire an XI · 9 NUM /654EC1, vue 303
+1 NOTE https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/303
+0 @SBG43@ SOUR
+1 TITL AD Moselle • Forbach, naissance le 21 et baptême le 23 janvier 1707 d’Anna Elisabetha Walster, à droite · 9 NUM /230ED1E1, vue 37
+1 NOTE https://www.archives57.com/ark:/23948/1166528.1822585/dao/0/37
+0 @SOR1@ SOUR
+1 TITL AD Moselle • Ormersviller, Gaspard Kupper, naissance le 17 nivôse an XI, en haut à droite · 9 NUM /530EC1, vue 206
+1 NOTE https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/206
+0 @SOR2@ SOUR
+1 TITL AD Moselle • Ormersviller, Gaspard Kupper père, décès le 16 thermidor an XI, en haut à droite · 9 NUM /530EC1, vue 222
+1 NOTE https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/222
+0 @SOR3@ SOUR
+1 TITL AD Moselle • Ormersviller, Catherine Kupper et Frédéric Bour, mariage du 16 août 1814 · 9 NUM /530EC1, vue 411
+1 NOTE https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/411
+0 @SOR4@ SOUR
+1 TITL AD Moselle • Ormersviller, Cécile Huth, décès n° 37 du 26 novembre 1828, à droite · 9 NUM /530EC1, vue 631
+1 NOTE https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/631
+0 @SRM1@ SOUR
+1 TITL Geneanet • anniedupere1, Jean Frédéric Rimlinger, à Siersthal
+1 NOTE https://gw.geneanet.org/anniedupere1?lang=en&n=rimlinger&oc=1&p=jean+frederic
+0 @SRM2@ SOUR
+1 TITL Geneanet • anniedupere1, Anne Haffner, à Siersthal
+1 NOTE https://gw.geneanet.org/anniedupere1?lang=en&n=haffner&p=anne
+0 @SFI18@ SOUR
+1 TITL Filae • Freyming-Merlebach, mariages en 1928, Jean Leydinger cité comme père, conjointe Marguerite Mohr
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2
+0 @SFI19@ SOUR
+1 TITL Filae • Freyming-Merlebach, mariages en 1928, Marguerite Mohr citée comme mère, conjoint Jean Leydinger
+1 NOTE https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2
+0 @SFI20@ SOUR
+1 TITL Filae • Freyming-Merlebach, mariages en 1928, carte du résultat de Jean Leydinger et Marguerite Mohr
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2&tab=2
+0 @SRM3@ SOUR
+1 TITL AD Moselle • Siersthal, mort d’Anne Hafner le 8 floréal an XIII, à droite · 9 NUM /654EC1, vue 345
+1 NOTE https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/345
 0 @SCB1@ SOUR
 1 TITL Geneanet • Jean Leydinger et Marguerite Mohr, arbre de Chantal Bausmayer
 1 NOTE https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean
@@ -13303,4 +16329,13 @@
 0 @SRO1@ SOUR
 1 TITL Ville de Freyming-Merlebach • Joseph Rohr, monographie de Merlebach, 1957 (PDF)
 1 NOTE https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf
+0 @STE1@ SOUR
+1 TITL AD Moselle • Téterchen, mariage de Simon Leidinger et Marguerite Schneider, 9 février 1745 · 9 NUM /670ED1E3, vue 20
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20
+0 @STE2@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Pierre Leidinger, 2 février 1750, à droite · 9 NUM /670ED1E3, vue 60
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60
+0 @STE3@ SOUR
+1 TITL AD Moselle • Téterchen, sépulture de Pierre Leidinger, époux d’Anne Possert, février 1792 · 9 NUM /5E461, vue 23
+1 NOTE https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/23
 0 TRLR

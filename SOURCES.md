@@ -123,8 +123,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BR7 | [Insee • Décès de Juliette et Catherine Irène Breyer, relevés par Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-breyer) | 1 |
 | BR8 | [Insee • Décès de 1997, fichier texte, entrée BREYER*MARGUERITE YVETTE, Forbach n° 00379](https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/) | 1 |
 | BR9 | [Famille • Tableaux Pieper–Babilon et Thomas–Pieper et montage photographique de Willy, 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) | 4 |
-| LY1 | [AD Moselle • Freyming, table des mariages, Émile Pierre Leydinger, 22 août 1928, n° 50, à gauche · 9 NUM /8E243, vue 295](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) | 3 |
-| LY2 | [AD Moselle • Freyming, table des mariages, Rose Walter, 22 août 1928, n° 50, à droite · 9 NUM /8E243, vue 308](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) | 3 |
+| LY1 | [AD Moselle • Freyming, table des mariages, Émile Pierre Leydinger, 22 août 1928, n° 50, à gauche · 9 NUM /8E243, vue 295](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) | 6 |
+| LY2 | [AD Moselle • Freyming, table des mariages, Rose Walter, 22 août 1928, n° 50, à droite · 9 NUM /8E243, vue 308](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) | 5 |
 | LY3 | [AD Moselle • Merlebach, table des naissances, famille Leydinger, Anne, Gilbert, Hélène, Lucien (30 août 1936, n° 116) et Hildegarde, à gauche · 9 NUM /8E462, vue 368](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) | 3 |
 | LY4 | [Le Républicain Lorrain • Avis de messe pour Patrick Leydinger, 1er décembre 2019, réf. 970287200_LRL_1](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) | 2 |
 | LY5 | [Insee • Patrick Jean Pierre Leydinger, décès à Fos-sur-Mer, 26 novembre 2019, n° 113](https://www.acte-deces.fr/acte-de-deces-fos-sur-mer-2019) | 2 |
@@ -271,15 +271,15 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LY20 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, Leydinger en bas à droite, vue 74](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) | 0 |
 | LY21 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1893 à 1902, lettre L, vue 59](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/59) | 0 |
 | LY22 | [AD Moselle • Roncourt, table des naissances, Franz Adam Leydinger, 24 août 1908, n° 15, vue 48](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) | 0 |
-| LY23 | [AD Moselle • Sainte-Marie-aux-Chênes, mariage Johann Leydinger et Margareta Mohr, 2 janvier 1904, n° 1, vue 57](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) | 0 |
-| LY24 | [AD Moselle • Sainte-Marie-aux-Chênes, table des mariages, Leydinger et Mohr, vue 83](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/83) | 0 |
-| LY25 | [AD Moselle • Sainte-Marie-aux-Chênes, naissance de Johann Leydinger, 9 août 1904, n° 52, mariage et décès en marge, vue 164](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) | 0 |
-| LY26 | [AD Moselle • Stiring-Wendel, naissance de Johann Leidinger le 6 juin 1879, n° 79, signature de son père, vue 628](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) | 0 |
-| LY27 | [AD Moselle • Stiring-Wendel, mariage de Peter Leidinger et Margaretha Schmitt, 12 février 1874, n° 5, vue 44](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44) | 0 |
-| LY28 | [AD Moselle • Stiring-Wendel, table des mariages, Leidinger et Schmitt en 1874, vue 135](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/135) | 0 |
-| LY29 | [AD Moselle • Falck, naissance de Pierre Leidinger, 22 juillet 1848, n° 30, vue 612](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612) | 0 |
-| LY30 | [AD Moselle • Falck, mariage Leidinger et Gaudron, 6 mars 1848, n° 14, vue 602](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) | 0 |
-| LY31 | [AD Moselle • Falck, mariage Leidinger et Gaudron, n° 14, suite, vue 603](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/603) | 0 |
+| LY23 | [AD Moselle • Sainte-Marie-aux-Chênes, mariage Johann Leydinger et Margareta Mohr, 2 janvier 1904, n° 1, vue 57](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) | 7 |
+| LY24 | [AD Moselle • Sainte-Marie-aux-Chênes, table des mariages, Leydinger et Mohr, vue 83](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/83) | 2 |
+| LY25 | [AD Moselle • Sainte-Marie-aux-Chênes, naissance de Johann Leydinger, 9 août 1904, n° 52, mariage et décès en marge, vue 164](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) | 2 |
+| LY26 | [AD Moselle • Stiring-Wendel, naissance de Johann Leidinger le 6 juin 1879, n° 79, signature de son père, vue 628](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) | 3 |
+| LY27 | [AD Moselle • Stiring-Wendel, mariage de Peter Leidinger et Margaretha Schmitt, 12 février 1874, n° 5, vue 44](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44) | 5 |
+| LY28 | [AD Moselle • Stiring-Wendel, table des mariages, Leidinger et Schmitt en 1874, vue 135](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/135) | 2 |
+| LY29 | [AD Moselle • Falck, naissance de Pierre Leidinger, 22 juillet 1848, n° 30, vue 612](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612) | 3 |
+| LY30 | [AD Moselle • Falck, mariage Leidinger et Gaudron, 6 mars 1848, n° 14, vue 602](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) | 6 |
+| LY31 | [AD Moselle • Falck, mariage Leidinger et Gaudron, n° 14, suite, vue 603](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/603) | 4 |
 | EV1 | [Joe Rohr • Monographie de Merlebach, 1957, p. 2, évacuation vers Civray](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=2) | 0 |
 | EV2 | [Archives de la Vienne • Répertoire de la sous-série 22 W, réfugiés, 1939–1946, copie du guide, sources complémentaires p. 10 et cotes de Civray](https://fr.doczz.net/doc/2228299/22-w-1-407-1939-1946) | 0 |
 | EV3 | [Cercle généalogique de la Moselle • Les dénombrements, lacunes de la série M, p. 2](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/denombrements.pdf#page=2) | 0 |
@@ -288,7 +288,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | EV6 | [Nomistoria • Répartition du nom Leydinger par commune et période, Montmorillon](https://www.nomistoria.com/nom/leydinger/) | 0 |
 | R6 | [Guide des sources de l’histoire industrielle en Lorraine • CAITM, accidents collectifs et revues de presse, p. 96](https://www.archives.developpement-durable.gouv.fr/IMG/guide_region_archives_indus/Guide_source_Lorraine.pdf#page=96) | 1 |
 | MAG2 | [Compagnie des arts photomécaniques • Carte postale n° 9 de Merlebach, rue Forbach, recto et verso, exemplaire Delcampe 202367987](https://www.delcampe.net/fr/collections/cartes-postales/france/freyming-merlebach/57-merlebach-rue-de-forbach-202367987.html) | 0 |
-| LY32 | [AD Moselle • Falck, naissance de Pierre Leidinger du 3 novembre 1819, n° 22, déclarée le 4, vue 187](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/187) | 0 |
+| LY32 | [AD Moselle • Falck, naissance de Pierre Leidinger du 3 novembre 1819, n° 22, déclarée le 4, vue 187](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/187) | 3 |
 | LY33 | [Communauté de paroisses Sainte-Barbe-du-Warndt • Octobre 2025, p. 2, Herbert Pawlak et son petit-fils Jérôme](https://commune-betting.fr/PDF/planning-vie-paroissiale-10-25.pdf#page=2) | 0 |
 | BR24 | [AD Moselle • Merlebach, mariage de Johann Müller et Maria Pierret le 24 septembre 1884, n° 4, à droite · 9 NUM /462EC4, vue 500](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/500) | 0 |
 | BR25 | [AD Moselle • Merlebach, mariage Müller et Pierret, n° 4, suite et signatures à gauche · 9 NUM /462EC4, vue 501](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/501) | 0 |
@@ -298,10 +298,10 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MP8 | [Geneanet • Anne Marie Barthel, arbre cdrevici](https://gw.geneanet.org/cdrevici?lang=en&n=barthel&oc=12&p=anne+marie) | 0 |
 | MP9 | [Geneanet • Antoine Pierret, arbre cdrevici](https://gw.geneanet.org/cdrevici?lang=en&n=pierret&p=antoine) | 0 |
 | MP10 | [Geneanet • Élisabeth Brucker, arbre cdrevici](https://gw.geneanet.org/cdrevici?lang=en&n=brucker&oc=3&p=elisabeth) | 0 |
-| LY34 | [AD Moselle • Falck, table des mariages, Pierre Leydinger et Élisabeth Nesseler, 26 février 1818, vue 8](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/8) | 0 |
+| LY34 | [AD Moselle • Falck, table des mariages, Pierre Leydinger et Élisabeth Nesseler, 26 février 1818, vue 8](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/8) | 2 |
 | LY35 | [AD Moselle • Falck, table des naissances, Pierre Leydinger, novembre 1819, vue 6](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/6) | 0 |
-| LY36 | [AD Moselle • Falck, décès de Pierre Leidinger, 23 novembre 1871, n° 18, vue 298](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) | 0 |
-| LY37 | [AD Moselle • Falck, décès de Pierre Leidinger, n° 18, suite, vue 299](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/299) | 0 |
+| LY36 | [AD Moselle • Falck, décès de Pierre Leidinger, 23 novembre 1871, n° 18, vue 298](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) | 5 |
+| LY37 | [AD Moselle • Falck, décès de Pierre Leidinger, n° 18, suite, vue 299](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/299) | 3 |
 | MP11 | [Geneanet • Nicolas Kieffer, maçon, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=kieffer&oc=29&p=nicolas) | 0 |
 | MP12 | [Geneanet • Anne Marie Esse, arbre d’Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=esse&oc=7&p=anne+marie) | 0 |
 | CH25 | [Archives d’Alsace • Riedseltz, naissance d’Alfons Hübsch, acte n° 12 du 14 avril 1886, à gauche, vue 7](https://archives67.alsace.eu/ark:/78665/2059937/img:FRAD067_0098NUM40004120_07) | 3 |
@@ -416,16 +416,16 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | EV21 | [Archives de la Vienne • Répertoire de la sous-série 22 W et deux listes nominatives](https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_22W) | 0 |
 | SIE7 | [Données géographiques des communes • Veckersviller, Moselle, repère cartographique possible de Weckerswiller](https://geo.api.gouv.fr/communes/57703?fields=centre) | 1 |
 | MH10 | [MyHeritage • Arbre d’Eric Thisse, les sept Leydinger associés à Rose Walter, et index français de l’état civil · aperçu de recherche, accès intégral selon abonnement](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) | 3 |
-| MH11 | [MyHeritage • Arbre d’Eric Thisse, Rose et les six autres Walter ayant pour mère une femme née Bruder · aperçu de recherche, accès intégral selon abonnement](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) | 1 |
+| MH11 | [MyHeritage • Arbre d’Eric Thisse, Rose et les six autres Walter ayant pour mère une femme née Bruder · aperçu de recherche, accès intégral selon abonnement](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) | 2 |
 | MH12 | [MyHeritage • Arbres de Mickael Vogt et d’Eric Thisse, les Leydinger et la piste Mohr · aperçu de recherche, accès intégral selon abonnement](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Mohr&qrelatives=List) | 0 |
 | MH13 | [MyHeritage • France, index de l’état civil, recherche des Breyer avec Marie Kupper comme mère, Marguerite Yvette (1928–1997) · aperçu de recherche, accès intégral selon abonnement](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) | 3 |
 | MH14 | [MyHeritage • Pierre dans l’arbre Thisse et Pierre Jean dans l’index français, recherche avec Rose Walter comme mère · aperçu des résultats, certains champs nécessitent une connexion](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Pierre+fnmo.1+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) | 1 |
 | LY49 | [AD Moselle • Freyming, table des naissances, Anne Marie Leydinger n° 151 et Pierre Jean Leydinger n° 248, 1928, en bas à gauche · 9 NUM /8E243, vue 253](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/253) | 1 |
 | LY50 | [AD Moselle • Freyming, table des naissances, René Louis Leydinger, 5 juillet 1937, à droite · 9 NUM /8E243, vue 358](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/358) | 1 |
 | LY51 | [Le Républicain Lorrain • Robert Pister, époux d’Anne Leydinger, avis de décès du 19 avril 2017, réf. 927710500_LRL](https://www.libramemoria.com/defunts/pister-robert/6a007a4cdbb149f789770c14624196fd) | 1 |
-| LY52 | [AD Moselle • Jean Leidinger, classe 1899, matricule 538 · 2 R 179, vue 40](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) | 0 |
-| LY53 | [AD Moselle • Stiring-Wendel, décès de Peter Leidinger le 6 avril 1882, acte n° 33, à droite · 9 NUM /663EC9, vue 129](https://www.archives57.com/ark:/23948/1462198.1828644/dao/0/129) | 0 |
-| LY54 | [AD Moselle • Stiring-Wendel, table décennale, décès de Peter Leidinger, avril 1882, en bas à droite, vue 150](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/150) | 0 |
+| LY52 | [AD Moselle • Jean Leidinger, classe 1899, matricule 538 · 2 R 179, vue 40](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) | 2 |
+| LY53 | [AD Moselle • Stiring-Wendel, décès de Peter Leidinger le 6 avril 1882, acte n° 33, à droite · 9 NUM /663EC9, vue 129](https://www.archives57.com/ark:/23948/1462198.1828644/dao/0/129) | 3 |
+| LY54 | [AD Moselle • Stiring-Wendel, table décennale, décès de Peter Leidinger, avril 1882, en bas à droite, vue 150](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/150) | 1 |
 | LY55 | [GEDBAS • Bouly78, François Adam Leydinger et Mathilde Bossenmeyer](https://gedbas.genealogy.net/person/show/1400729737) | 0 |
 | LY56 | [GEDBAS • Bouly78, Jean Leydinger et Marguerite Mohr](https://gedbas.genealogy.net/person/show/1400729741) | 0 |
 | LY57 | [GEDBAS • Bouly78, Pierre Leydinger, à comparer avec l’acte n° 33 de Stiring-Wendel](https://gedbas.genealogy.net/person/show/1400729743) | 0 |
@@ -453,17 +453,160 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LY64 | [AD Moselle • Freyming, table des mariages, Émilie Kaczmarek, 30 octobre 1936, n° 47, en bas à gauche · 9 NUM /8E243, vue 380](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/380) | 1 |
 | FI7 | [Filae • Relevés associatifs, René Louis Leydinger avec les parents Louis Leydinger et Émilie Kaczmarek](https://www.filae.com/search?fn=Rene&ln=Leydinger&ffn=Louis&fln=Leydinger&mfn=Emilie&mln=Kaczmarek) | 1 |
 | LY65 | [Le Républicain Lorrain • René Leydinger, Guenviller, avis du 18 février 2017](https://www.libramemoria.com/defunts/leydinger-rene/ef3c653e46c6415ebcdfe28bcccf4622) | 1 |
-| LY66 | [AD Moselle • Merlebach, table des naissances, Walter, Sophie le 19 avril 1913 n° 58 et deux Alfred, en haut à gauche · 9 NUM /8E462, vue 219](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) | 1 |
-| CB1 | [Geneanet • Jean Leydinger et Marguerite Mohr, arbre de Chantal Bausmayer](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean) | 0 |
+| LY66 | [AD Moselle • Merlebach, table des naissances, Walter, Sophie le 19 avril 1913 n° 54, Alfred, Georges, Élise, Anne Marie et Alfred Georges, à gauche · 9 NUM /8E462, vue 219](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) | 3 |
+| VA1 | [AD Moselle • Merlebach, mariage de Nicolas Vax et Suzanne Wirig le 2 mars 1840, parents du marié, en bas à droite · 9 NUM /462EC2, vue 756](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/756) | 4 |
+| VA2 | [AD Moselle • Merlebach, mariage Vax–Wirig, parents de l’épouse à gauche, témoins, marques et signatures à droite · 9 NUM /462EC2, vue 757](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/757) | 7 |
+| VA3 | [AD Moselle • Merlebach, naissance de Suzanne, 8 janvier 1841, suite de l’acte n° 1 en haut à gauche · 9 NUM /462EC2, vue 773](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/773) | 1 |
+| KA1 | [AD Moselle • Merlebach, mariage n° 36 d’André Kupper et Suzanne Vachs le 12 mai 1859, époux et parents · 9 NUM /462EC3, vue 357](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357) | 7 |
+| KA2 | [AD Moselle • Merlebach, mariage n° 36, témoins et signatures · 9 NUM /462EC3, vue 358](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/358) | 3 |
+| KA3 | [AD Moselle • Siersthal, naissance d’André Kupper, le 5 janvier 1834, acte n° 2 · 9 NUM /654EC3, vue 103](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/103) | 3 |
+| KA4 | [AD Moselle • Siersthal, fin de l’acte de naissance n° 2 de 1834 · 9 NUM /654EC3, vue 104](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/104) | 3 |
+| KA5 | [AD Moselle • Siersthal, décès de Catherine Metz, le 29 juin 1837, acte n° 60, en haut à gauche · 9 NUM /654EC3, vue 237](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/237) | 4 |
+| KA6 | [AD Moselle • Siersthal, remariage de Gaspard Kupper, veuf de Catherine Metz, le 8 janvier 1838, acte n° 4 · 9 NUM /654EC3, vue 260](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/260) | 3 |
+| WR1 | [AD Moselle • Seingbouse, naissance de Suzanne Wirig le 18 mars 1811, en bas à droite · 9 NUM /647EC1, vue 207](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/207) | 3 |
+| WR2 | [AD Moselle • Seingbouse, naissance de Suzanne Wirig, suite et signatures en haut à gauche · 9 NUM /647EC1, vue 208](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/208) | 2 |
+| WR3 | [AD Moselle • Seingbouse, mariage de Balthasar Wirig et Suzanne Bonhomme, 16 pluviôse an XIII · 9 NUM /647EC1, vue 64](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/64) | 7 |
+| WR4 | [AD Moselle • Seingbouse, mariage Wirig–Bonhomme, suite de l’acte · 9 NUM /647EC1, vue 66](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/66) | 5 |
+| WR5 | [AD Moselle • Seingbouse, décès de Balthasar Wirich, le 5 février 1814 · 9 NUM /647EC1, vue 265](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/265) | 3 |
+| LY67 | [AD Moselle • Merlebach, table des décès, Alfred Walter le 10 septembre 1914 et Georges Walter le 28 mars 1920 · 9 NUM /8E462, vue 251](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/251) | 1 |
+| LY68 | [AD Moselle • Merlebach, table des mariages, Léon Mank et Anne Walter, 27 septembre 1938, n° 46 · 9 NUM /8E462, vue 401](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/401) | 1 |
+| LY69 | [AD Moselle • Merlebach, table des naissances, Odile Walter et reconnaissances au nom Walter · 9 NUM /8E462, vue 294](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/294) | 1 |
+| LY70 | [AD Moselle • Merlebach, table des décès, Georges Walter en 1951 et Anne Walter en 1952 · 9 NUM /8E462, vue 549](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/549) | 3 |
+| LY71 | [AD Moselle • Merlebach, table des mariages, Emma Houllé, 10 avril 1931, n° 23 · 9 NUM /8E462, vue 306](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/306) | 1 |
+| LY72 | [Insee via MatchID • Léon Mank, 1917–2002, n° 185 de Forbach](https://deces.matchid.io/id/Nx2X-4Q8VHJR) | 1 |
+| LY73 | [AD Moselle • Merlebach, table des mariages 1923–1932, lettre L, Charles Jacques Leydinger en 1931 · 9 NUM /8E462, vue 309](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) | 4 |
+| LY74 | [Le Républicain Lorrain • Correspondants, Guenviller, édition du 6 février 2014, transcription](https://slideum.com/doc/4654027/freyming-merlebach-et-sa-r%C3%A9gion) | 1 |
+| FI8 | [Filae • Rose Walter, mariage en Moselle · aperçu des résultats](https://www.filae.com/search?ln=Walter&pln=Leydinger) | 1 |
+| FI9 | [Filae • Sophie Walter, mariage en Moselle · aperçu des résultats](https://www.filae.com/search?ln=Walter&pln=Rinner) | 1 |
+| FI10 | [Filae • Anne Marie Walter, mariage en Moselle · aperçu des résultats](https://www.filae.com/search?ln=Walter&pln=Mank) | 1 |
+| FI11 | [Filae • Léon Mank, recherche par la conjointe · aperçu des résultats](https://www.filae.com/search?ln=Mank&pln=Walter) | 1 |
+| FI12 | [Filae • Charles Jacques Leydinger et Emma Houllé · aperçu des résultats](https://www.filae.com/search?ln=Leydinger&fn=Charles+Jacques&pfn=Emma&pln=Houlle) | 1 |
+| FI13 | [Filae • Emma Houllé et Charles Leydinger · aperçu des résultats](https://www.filae.com/search?ln=Houlle&fn=Emma&pfn=Charles&pln=Leydinger) | 1 |
+| EV22 | [Archives de la Vienne • Évacués de 1939 et 1940, Anny Mank à Joussé, 22 W 49, p. 292](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=292) | 1 |
+| EV23 | [Archives de la Vienne • Évacués de 1939 et 1940, Alfred Walter à Joussé, 22 W 49, p. 483](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=483) | 1 |
+| EV24 | [Archives de la Vienne • Évacués de 1939 et 1940, Georges et Odile Walter à Joussé, 22 W 49, p. 484](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=484) | 1 |
+| KA7 | [AD Moselle • Siersthal, mariage Kupper–Metz n° 29, le 25 avril 1831, naissance et parents des époux · 9 NUM /654EC3, vue 17](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/17) | 7 |
+| KA8 | [AD Moselle • Siersthal, mariage Kupper–Metz de 1831, suite et témoins · 9 NUM /654EC3, vue 18](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/18) | 3 |
+| WR6 | [AD Moselle • Seingbouse, début de l’acte de décès de Balthasar Wirich, en bas à droite · 9 NUM /647EC1, vue 264](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/264) | 1 |
+| WR7 | [AD Moselle • Freyming, décès de Matthias Wirig, 12 germinal an VIII, acte et table · 9 NUM /243EC1, vue 190](https://www.archives57.com/ark:/23948/1438596.1822740/dao/0/190) | 3 |
+| FI14 | [Filae • État civil, relevés associatifs, Rose Walter et Émile Pierre Leydinger en 1928, filtre sur le père Georges Walter](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5) | 2 |
+| FI15 | [Filae • Relevés associatifs, Walter à Freyming-Merlebach, 1920–1952, recherche par le père Georges Walter](https://www.filae.com/search?ln=Walter&sy=1920&ey=1952&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&ffn=Georges&fln=Walter&yf=5&pf=2) | 2 |
+| GEOK | [Données géographiques des communes • Centres des communes de Moselle](https://geo.api.gouv.fr/departements/57/communes?fields=nom,code,centre) | 1 |
+| GEOR | [Données géographiques des communes • Centres des communes du Bas-Rhin](https://geo.api.gouv.fr/departements/67/communes?fields=nom,code,centre) | 1 |
+| HB176 | [Geneanet • Hubert Betting, Jean Gaspard Kupper](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean+gaspard) | 3 |
+| HB177 | [Geneanet • Hubert Betting, Marie Cécile Huth](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=1&p=marie+cecile) | 3 |
+| HB352 | [Geneanet • Hubert Betting, Jean Kupper](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean) | 4 |
+| HB353 | [Geneanet • Hubert Betting, Madeleine Segetzer](https://gw.geneanet.org/hbetting?lang=en&n=segetzer&p=madeleine) | 4 |
+| HB354 | [Geneanet • Hubert Betting, Jean Georges Huth](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=3&p=jean+georges) | 4 |
+| HB355 | [Geneanet • Hubert Betting, Anne Élisabeth Persem](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=anne+elisabeth) | 4 |
+| HB704 | [Geneanet • Hubert Betting, Jean Adam Kupper](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean+adam) | 2 |
+| HB705 | [Geneanet • Hubert Betting, Marie Barbe Kemper](https://gw.geneanet.org/hbetting?lang=en&n=kemper&p=marie+barbe) | 2 |
+| HB706 | [Geneanet • Hubert Betting, Jean Georges Segetzer](https://gw.geneanet.org/hbetting?lang=en&n=segetzer&p=jean+georges) | 4 |
+| HB707 | [Geneanet • Hubert Betting, Marie Barbe Fierling](https://gw.geneanet.org/hbetting?lang=en&n=fierling&p=marie+barbe) | 4 |
+| HB708 | [Geneanet • Hubert Betting, Nicolas Huth](https://gw.geneanet.org/hbetting?lang=en&n=huth&p=nicolas) | 4 |
+| HB709 | [Geneanet • Hubert Betting, Marie Madeleine Houlard](https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=marie+madeleine) | 4 |
+| HB710 | [Geneanet • Hubert Betting, Nicolas Persem](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=nicolas) | 4 |
+| HB711 | [Geneanet • Hubert Betting, Anne Odile Klein](https://gw.geneanet.org/hbetting?lang=en&n=klein&oc=2&p=anne+odile) | 4 |
+| HB1412 | [Geneanet • Hubert Betting, Jean Jacques Segetzer](https://gw.geneanet.org/hbetting?lang=en&n=segetzer&p=jean+jacques) | 2 |
+| HB1413 | [Geneanet • Hubert Betting, Barbe Muller](https://gw.geneanet.org/hbetting?lang=en&n=muller&oc=58&p=barbe) | 2 |
+| HB1414 | [Geneanet • Hubert Betting, Léonard Fierling](https://gw.geneanet.org/hbetting?lang=en&n=fierling&p=leonard) | 2 |
+| HB1415 | [Geneanet • Hubert Betting, Barbe Barth](https://gw.geneanet.org/hbetting?lang=en&n=barth&p=barbe) | 2 |
+| HB1416 | [Geneanet • Hubert Betting, Jean Michel Huth](https://gw.geneanet.org/hbetting?lang=en&n=huth&p=jean+michel) | 4 |
+| HB1417 | [Geneanet • Hubert Betting, Marie Catherine Leibham](https://gw.geneanet.org/hbetting?lang=en&n=leibham&p=marie+catherine) | 4 |
+| HB1418 | [Geneanet • Hubert Betting, Nicolas Jean Houlard](https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=nicolas+jean) | 4 |
+| HB1419 | [Geneanet • Hubert Betting, Marie Élisabeth Meyer](https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=marie+elisabeth) | 4 |
+| HB1420 | [Geneanet • Hubert Betting, Jacques Persem](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=jacques) | 4 |
+| HB1421 | [Geneanet • Hubert Betting, Catherine Thomas](https://gw.geneanet.org/hbetting?lang=en&n=thomas&oc=8&p=catherine) | 4 |
+| HB1422 | [Geneanet • Hubert Betting, Jean Pierre Klein](https://gw.geneanet.org/hbetting?lang=en&n=klein&oc=16&p=jean+pierre) | 4 |
+| HB1423 | [Geneanet • Hubert Betting, Agnès Wecker](https://gw.geneanet.org/hbetting?lang=en&n=wecker&p=agnes) | 4 |
+| HB2832 | [Geneanet • Hubert Betting, Georges Huth](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=2&p=georges) | 2 |
+| HB2833 | [Geneanet • Hubert Betting, Catherine Schneider](https://gw.geneanet.org/hbetting?lang=en&n=schneider&oc=60&p=catherine) | 2 |
+| HB2834 | [Geneanet • Hubert Betting, Jean Nicolas Leibham](https://gw.geneanet.org/hbetting?lang=en&n=leibham&p=jean+nicolas) | 3 |
+| HB2835 | [Geneanet • Hubert Betting, Anne Marie Schwartz](https://gw.geneanet.org/hbetting?lang=en&n=schwartz&oc=35&p=anne+marie) | 3 |
+| HB2836 | [Geneanet • Hubert Betting, Jean Houlard](https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=jean) | 4 |
+| HB2837 | [Geneanet • Hubert Betting, Marie Berton](https://gw.geneanet.org/hbetting?lang=en&n=berton&oc=2&p=marie) | 2 |
+| HB2838 | [Geneanet • Hubert Betting, Jean Adam Meyer](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=5&p=jean+adam) | 4 |
+| HB2839 | [Geneanet • Hubert Betting, Marie Mist](https://gw.geneanet.org/hbetting?lang=en&n=mist&p=marie) | 4 |
+| HB2840 | [Geneanet • Hubert Betting, Henri Persem](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=henri) | 2 |
+| HB2841 | [Geneanet • Hubert Betting, Anne Marguerite Heinrich](https://gw.geneanet.org/hbetting?lang=en&n=heinrich&p=anne+marguerite) | 2 |
+| HB2842 | [Geneanet • Hubert Betting, Jean Georges Thomas](https://gw.geneanet.org/hbetting?lang=en&n=thomas&oc=2&p=jean+georges) | 2 |
+| HB2843 | [Geneanet • Hubert Betting, Madeleine Siegel](https://gw.geneanet.org/hbetting?lang=en&n=siegel&p=madeleine) | 2 |
+| HB2844 | [Geneanet • Hubert Betting, Nicolas Klein](https://gw.geneanet.org/hbetting?lang=en&n=klein&oc=84&p=nicolas) | 2 |
+| HB2845 | [Geneanet • Hubert Betting, Catherine Stuel](https://gw.geneanet.org/hbetting?lang=en&n=stuel&p=catherine) | 2 |
+| HB2846 | [Geneanet • Hubert Betting, Mathias Wecker](https://gw.geneanet.org/hbetting?lang=en&n=wecker&p=mathias) | 5 |
+| HB2847 | [Geneanet • Hubert Betting, Reine Régine Rohrbacher](https://gw.geneanet.org/hbetting?lang=en&n=rohrbacher&p=reine+regine) | 5 |
+| HB5668 | [Geneanet • Hubert Betting, Gaspard Leibham](https://gw.geneanet.org/hbetting?lang=en&n=leibham&p=gaspard) | 2 |
+| HB5670 | [Geneanet • Hubert Betting, Jean Georges Schwartz](https://gw.geneanet.org/hbetting?lang=en&n=schwartz&oc=8&p=jean+georges) | 2 |
+| HB5672 | [Geneanet • Hubert Betting, Pierre Houlard](https://gw.geneanet.org/hbetting?lang=en&n=houlard&oc=2&p=pierre) | 2 |
+| HB5673 | [Geneanet • Hubert Betting, Anne (nom inconnu)](https://gw.geneanet.org/hbetting?lang=en&n=nn&p=anne) | 2 |
+| HB5674 | [Geneanet • Hubert Betting, Henry Botzung](https://gw.geneanet.org/hbetting?lang=en&n=botzung&oc=2&p=henry) | 1 |
+| HB5675 | [Geneanet • Hubert Betting, Marguerite Heinrich](https://gw.geneanet.org/hbetting?lang=en&n=heinrich&oc=2&p=marguerite) | 2 |
+| HB5676 | [Geneanet • Hubert Betting, Georges Meyer](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=3&p=georges) | 4 |
+| HB5677 | [Geneanet • Hubert Betting, Catherine Brucker](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=5&p=catherine) | 4 |
+| HB5678 | [Geneanet • Hubert Betting, Claude Mist](https://gw.geneanet.org/hbetting?lang=en&n=mist&p=claude) | 2 |
+| HB5679 | [Geneanet • Hubert Betting, Marie Kirschner](https://gw.geneanet.org/hbetting?lang=en&n=kirschner&p=marie) | 2 |
+| HB5682 | [Geneanet • Hubert Betting, Jonas Heinrich](https://gw.geneanet.org/hbetting?lang=en&n=heinrich&p=jonas) | 0 |
+| HB5683 | [Geneanet • Hubert Betting, Élisabeth Staub](https://gw.geneanet.org/hbetting?lang=en&n=staub&oc=3&p=elisabeth) | 0 |
+| HB5684 | [Geneanet • Hubert Betting, Jean Thomas](https://gw.geneanet.org/hbetting?lang=en&n=thomas&oc=27&p=jean) | 0 |
+| HB5685 | [Geneanet • Hubert Betting, Élisabeth (nom inconnu)](https://gw.geneanet.org/hbetting?lang=en&n=nn&oc=43&p=elisabeth) | 0 |
+| HB5686 | [Geneanet • Hubert Betting, Etienne Siegel](https://gw.geneanet.org/hbetting?lang=en&n=siegel&p=etienne) | 0 |
+| HB5687 | [Geneanet • Hubert Betting, Marie (nom inconnu)](https://gw.geneanet.org/hbetting?lang=en&n=nn&oc=19&p=marie) | 0 |
+| HB5692 | [Geneanet • Hubert Betting, Theis Mathias Wecker](https://gw.geneanet.org/hbetting?lang=en&n=wecker&p=theis+mathias) | 2 |
+| HB5693 | [Geneanet • Hubert Betting, Ève Jeanne Muller](https://gw.geneanet.org/hbetting?lang=en&n=muller&p=eve+jeanne) | 2 |
+| HB5694 | [Geneanet • Hubert Betting, Mathieu Rohrbacher](https://gw.geneanet.org/hbetting?lang=en&n=rohrbacher&oc=2&p=mathieu) | 2 |
+| HB5695 | [Geneanet • Hubert Betting, Anne (nom inconnu)](https://gw.geneanet.org/hbetting?lang=en&n=nn&oc=3&p=anne) | 2 |
+| HB11352 | [Geneanet • Hubert Betting, Nicolas Frédéric Meyer](https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=nicolas+frederic) | 4 |
+| HB11353 | [Geneanet • Hubert Betting, Appoline Stich](https://gw.geneanet.org/hbetting?lang=en&n=stich&p=appoline) | 4 |
+| HB11354 | [Geneanet • Hubert Betting, Jean Nicolas Brucker](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=3&p=jean+nicolas) | 4 |
+| HB11355 | [Geneanet • Hubert Betting, Marguerite Lespingier](https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=marguerite) | 3 |
+| HB11366 | [Geneanet • Hubert Betting, Urs Staub](https://gw.geneanet.org/hbetting?lang=en&n=staub&p=urs) | 0 |
+| HB11367 | [Geneanet • Hubert Betting, Élisabeth Gerber](https://gw.geneanet.org/hbetting?lang=en&n=gerber&oc=2&p=elisabeth) | 0 |
+| HB22704 | [Geneanet • Hubert Betting, Jean dit Stroh Hans Meyer](https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=jean+dit+stroh+hans) | 2 |
+| HB22705 | [Geneanet • Hubert Betting, Eva Meyer](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=3&p=eva) | 2 |
+| HB22706 | [Geneanet • Hubert Betting, Alexandre Huber](https://gw.geneanet.org/hbetting?lang=en&n=huber&p=alexandre) | 2 |
+| HB22707 | [Geneanet • Hubert Betting, Eve Stich](https://gw.geneanet.org/hbetting?lang=en&n=stich&p=eve) | 2 |
+| HB22708 | [Geneanet • Hubert Betting, Jean Brucker](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=7&p=jean) | 2 |
+| HB22710 | [Geneanet • Hubert Betting, Jean Nicolas Lespingier](https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=jean+nicolas) | 2 |
+| HB22734 | [Geneanet • Hubert Betting, Matthaus Dewis Gerber](https://gw.geneanet.org/hbetting?lang=en&n=gerber&p=matthaus+dewis) | 0 |
+| HB22735 | [Geneanet • Hubert Betting, Margrith Regall](https://gw.geneanet.org/hbetting?lang=en&n=regall&p=margrith) | 0 |
+| KM1 | [AD Moselle • Siersthal, naissance de Catherine Metz, 21 pluviôse an XII, entrée · 9 NUM /654EC1, vue 317](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/317) | 3 |
+| KM2 | [AD Moselle • Siersthal, naissance de Catherine Metz, 21 pluviôse an XII, suite · 9 NUM /654EC1, vue 318](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/318) | 3 |
+| WR8 | [AD Moselle • Merlebach, décès de Gaspard Bonhom le 11 brumaire an XII, acte n° 2, en haut à gauche · 9 NUM /462EC1, vue 340](https://www.archives57.com/ark:/23948/1440721.1825799/dao/0/340) | 1 |
+| BK1 | [Geneanet • Dominique Braun Courtot, Jacques Botzung (Persem), note du mariage Berson–Thomas du 8 novembre 1706](https://gw.geneanet.org/dbrauncourtot?lang=en&n=botzung+persem&p=jacques) | 6 |
+| BK2 | [Geneanet • Dominique Braun Courtot, Marguerite Heinrich et Henri Botzung](https://gw.geneanet.org/dbrauncourtot?lang=en&n=heinrich&p=marguerite) | 2 |
+| BK3 | [Geneanet • Dominique Braun Courtot, Henri Botzung, fondeur à Athus](https://gw.geneanet.org/dbrauncourtot?lang=en&n=botzung&p=henri) | 1 |
+| BK4 | [Greg Wolf • Henri Botzon et Marguerite Anne Heinrich, familles de Herzogenbuchsee et Oberönz](https://greg-wolf.com/ancetres/dat452.htm) | 2 |
+| BK5 | [FamilySearch • Jonas Heinrich et Elisabeth Staub, profil collaboratif L1PJ-PPH](https://ancestors.familysearch.org/en/L1PJ-PPH/jonas-heinrich-1613-1712) | 0 |
+| FI16 | [Filae • Mariage de Rose en 1928, recherche par Georges Walter et Anne dans le secteur de Freyming-Merlebach](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) | 3 |
+| FI17 | [Filae • Relevés associatifs du secteur de Freyming-Merlebach, 1900–2010, recherche par Georges Walter et Anne](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) | 3 |
+| WA1 | [Insee via MatchID • Alfred Georges Walter, 1921–2008, n° 361 de Freyming-Merlebach](https://deces.matchid.io/id/lipX61tQVqm4) | 2 |
+| BG42 | [AD Moselle • Forbach, mariage de Jean Étienne Bonhome et Anne Élisabeth Walster, 1725, 25 septembre selon Schweikert, page de gauche · 9 NUM /230ED1E3, vue 71](https://www.archives57.com/ark:/23948/1166530.1822587/dao/0/71) | 3 |
+| KM3 | [AD Moselle • Siersthal, mariage Metz–Rimlinger, 8 floréal an XI, à droite · 9 NUM /654EC1, vue 298](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/298) | 7 |
+| KM4 | [AD Moselle • Siersthal, décès de Barbe Martiné, 16 vendémiaire an XI · 9 NUM /654EC1, vue 303](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/303) | 1 |
+| BG43 | [AD Moselle • Forbach, naissance le 21 et baptême le 23 janvier 1707 d’Anna Elisabetha Walster, à droite · 9 NUM /230ED1E1, vue 37](https://www.archives57.com/ark:/23948/1166528.1822585/dao/0/37) | 3 |
+| OR1 | [AD Moselle • Ormersviller, Gaspard Kupper, naissance le 17 nivôse an XI, en haut à droite · 9 NUM /530EC1, vue 206](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/206) | 3 |
+| OR2 | [AD Moselle • Ormersviller, Gaspard Kupper père, décès le 16 thermidor an XI, en haut à droite · 9 NUM /530EC1, vue 222](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/222) | 3 |
+| OR3 | [AD Moselle • Ormersviller, Catherine Kupper et Frédéric Bour, mariage du 16 août 1814 · 9 NUM /530EC1, vue 411](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/411) | 3 |
+| OR4 | [AD Moselle • Ormersviller, Cécile Huth, décès n° 37 du 26 novembre 1828, à droite · 9 NUM /530EC1, vue 631](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/631) | 4 |
+| RM1 | [Geneanet • anniedupere1, Jean Frédéric Rimlinger, à Siersthal](https://gw.geneanet.org/anniedupere1?lang=en&n=rimlinger&oc=1&p=jean+frederic) | 5 |
+| RM2 | [Geneanet • anniedupere1, Anne Haffner, à Siersthal](https://gw.geneanet.org/anniedupere1?lang=en&n=haffner&p=anne) | 5 |
+| FI18 | [Filae • Freyming-Merlebach, mariages en 1928, Jean Leydinger cité comme père, conjointe Marguerite Mohr](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) | 3 |
+| FI19 | [Filae • Freyming-Merlebach, mariages en 1928, Marguerite Mohr citée comme mère, conjoint Jean Leydinger](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2) | 3 |
+| FI20 | [Filae • Freyming-Merlebach, mariages en 1928, carte du résultat de Jean Leydinger et Marguerite Mohr](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2&tab=2) | 3 |
+| RM3 | [AD Moselle • Siersthal, mort d’Anne Hafner le 8 floréal an XIII, à droite · 9 NUM /654EC1, vue 345](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/345) | 2 |
+| CB1 | [Geneanet • Jean Leydinger et Marguerite Mohr, arbre de Chantal Bausmayer](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean) | 1 |
 | CB2 | [Geneanet • Charles Jacques Leydinger et sa fratrie, arbre de Chantal Bausmayer](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&oc=0&p=jean+charles) | 0 |
 | CB3 | [Geneanet • Erick Leydinger, arbre de Chantal Bausmayer](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=erick) | 0 |
 | AE1 | [Archive en ligne • Mosellans incorporés de force, relevé d’après le Service historique de la Défense à Caen](https://www.archiveenligne.fr/2021/07/17/incorpores-de-force-2/) | 0 |
-| GR1 | [Geneanet • Pierre Leidinger, arbre de Gilbert Renard](https://gw.geneanet.org/grenard?lang=fr&n=leidinger&p=pierre) | 0 |
+| GR1 | [Geneanet • Pierre Leidinger, arbre de Gilbert Renard](https://gw.geneanet.org/grenard?lang=fr&n=leidinger&p=pierre) | 1 |
 | SM1 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1893 à 1902, page à lire après la lettre L · vue 60](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/60) | 0 |
 | SM2 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, page à lire après la lettre L · vue 75](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/75) | 0 |
 | MID1 | [matchID • Moteur de recherche dans le fichier des décès de l’Insee](https://deces.matchid.io/) | 0 |
 | LB1 | [Geneanet • Christian Breyer et Joséphine Sabine Truntzler, arbre de Luca Breyer](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) | 0 |
 | RO1 | [Ville de Freyming-Merlebach • Joseph Rohr, monographie de Merlebach, 1957 (PDF)](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf) | 0 |
+| TE1 | [AD Moselle • Téterchen, mariage de Simon Leidinger et Marguerite Schneider, 9 février 1745 · 9 NUM /670ED1E3, vue 20](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) | 1 |
+| TE2 | [AD Moselle • Téterchen, baptême de Pierre Leidinger, 2 février 1750, à droite · 9 NUM /670ED1E3, vue 60](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) | 1 |
+| TE3 | [AD Moselle • Téterchen, sépulture de Pierre Leidinger, époux d’Anne Possert, février 1792 · 9 NUM /5E461, vue 23](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/23) | 2 |
 
 ## Pistes annexes
 

@@ -26,7 +26,7 @@ function drawFan(){
  let size=Math.min(wide?step*.32:step*.28,depth<=4?(i===1?38:i===2?35:32):i===1?30:i===2?27:i===3?21:i===4?19:i===5?16:13,l*2.3/Math.max(...rows.map(n=>n.length),1));
  if(size>=7)label=`<g class="big" transform="translate(${pos(m,(R+r)/2)})rotate(${angle})" fill="${ink}" font-size="${size}">${rows.map((n,k)=>`<text y="${size*(.34+1.04*(k-(rows.length-1)/2))}">${e(n)}</text>`).join('')}</g>`;
  }else if(missing&&par&&i<=5)label=`<g transform="translate(${pos(m,(r+R)/2)})" stroke="#7f97ab" stroke-width="1.6" fill="none"><path d="M-6 0H6M0 -6V6"/></g>`;
- code+=`<g ${click?`class="sector" role="button" tabindex="0" ${missing?`data-gap="${par}" data-sex="${j%2}"`:`data-id="${id}"`} aria-label="${missing?'Parent à identifier de '+e(nameOf(P[par])):e(nameOf(p)+' '+dates(p))}"`:''}><path d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="${i>6?.8:2}"/>${p&&uncertain(p)?`<path d="${d}" fill="url(#hatch)" pointer-events="none"/>`:''}${label}</g>`;
+ code+=`<g ${click?`class="sector" role="button" tabindex="0" ${missing?`data-gap="${par}" data-sex="${j%2}"`:`data-id="${id}"`} aria-label="${missing?'Parent à identifier de '+e(nameOf(P[par])):e(nameOf(p)+' '+dates(p))}"`:''}><path d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="${i>6?.8:2}"/>${p&&uncertain(p)?`<path d="${d}" fill="url(#hatch)" pointer-events="none" ${(p.walter||p.leydinger)?'stroke="#fff" stroke-dasharray="3 4" stroke-width="2"':''}/>`:''}${label}</g>`;
  if(s)deco+=`<path pointer-events="none" d="${d}" fill="none" stroke="#fff3d6" stroke-width="4"/>`;
  });
  code+='</g>';
@@ -46,7 +46,11 @@ function renderTree(){
  $('#mode0').className=mode?'':'active';$('#mode1').className=mode?'active':'';
  $('.back').disabled=!hist.length;$('#gens').innerHTML=Array.from({length:mode?17:8},(_,i)=>`<option value="${i+2}" ${(mode?spaceDepth:depth)===i+2?'selected':''}>${i+2} générations</option>`).join('');
  let bar=$('#focusbar');bar.hidden=root===1;bar.innerHTML=`<button data-home>← Nicolas</button><span>Ascendance de ${e(nameOf(P[root]))}</span>`;
- if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="183">Suite · de Suzanne aux ancêtres de la 11ᵉ génération →</button>';
+ if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="183">Branche Bonhomme · 11 générations →</button>';
+ if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="44">Branche Kupper · 13 générations →</button>';
+ if(root===44&&pistes)bar.innerHTML+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-branch="354">Huth et Meyer · jusqu’à la 13ᵉ génération →</button>';
+ if(root===354)bar.innerHTML+='<button class="under" data-branch="44">← André Kupper</button><button class="under" data-dossier="siersthal">Les familles du pays de Bitche</button>';
+ if(root===6)bar.innerHTML+='<button class="under" data-dossier="originesleydinger" data-section="17">Les parents d’Émile</button><button class="under" data-dossier="parentsrose">Les parents de Rose</button><button class="under" data-dossier="fratries">Les fratries</button>';
  if(root===183)bar.innerHTML+='<button class="under" data-branch="5">← Revenir à Yvette</button><button class="under" data-dossier="bonhomme">Lire le récit des verriers</button>';
  fan.hidden=!!mode;space.hidden=!mode;tip.hidden=true;
  $('#legend').innerHTML=`${mode?'<span>Glisser pour tourner · choisir un point</span>':'<span><i class="sw"></i>À identifier</span><span><i class="sw striped"></i>Lien incertain</span>'}<label><input id="pistes" class="switch" type="checkbox" ${pistes?'checked':''}>Pistes fragiles</label><button data-act="help" aria-label="Lire la légende">${ic('help')}</button>`;

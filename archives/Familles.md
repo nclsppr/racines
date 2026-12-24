@@ -746,9 +746,9 @@ Sources · REC1
 
 ## [Sur les traces d’Yvette Breyer](https://racines.pieper.fr/#originesbreyer)
 
-Guillaume Breyer et Marie Kupper sont les parents les plus probables. En suivant Marie, on peut explorer onze générations, jusqu’à François Bonhomme, père du verrier Didier, né vers 1590 selon deux arbres.
+Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Les pistes des généalogistes atteignent treize générations en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 37 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 117 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -806,27 +806,27 @@ Sources · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/28
 
 ### André Kupper et Suzanne Vachs
 
-Édouard Jacobs remonte du mineur Nicolas à André Kupper, terrassier puis colporteur, né à Siersthal le 5 janvier 1834, et Suzanne Vachs, née à Merlebach le 8 janvier 1841. Il place leur mariage à Merlebach le 12 mai 1859 et leurs décès dans la même commune, le 20 mai 1891 et le 19 janvier 1899. Les dates de cette remontée sont à contrôler dans les registres.
+Né à Siersthal le 5 janvier 1834, André a perdu ses parents à sept ans. Lorsqu’il épouse Suzanne Vachs le 12 mai 1859 à Merlebach, il ignore le nom de ses grands-parents. Le mariage de ses parents en 1831 permet aujourd’hui de les identifier. André est alors terrassier, Suzanne journalière. Les dates de leurs décès en 1891 et 1899 viennent du relevé Jacobs.
 
-Sources · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KP2](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=nicolas) · [KP4](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=andre) · [KP5](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=suzanne)
+Sources · [KA1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357) · [KA2](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/358) · [KA3](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/103) · [KA7](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/17) · [KA8](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/18) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KP4](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&p=andre) · [KP5](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=suzanne)
 
 ### Nicolas Vachs et Suzanne Wirig
 
-L’arbre Jacobs indique pour Suzanne Vachs un père journalier né à Grossrosseln, le 1ᵉʳ avril 1816, et une mère née à Seingbouse, le 18 septembre 1811. Ils se seraient mariés à Merlebach le 2 mars 1840. Suzanne n’aurait eu que trois ans à la mort de son père, le 27 décembre 1844. Sa mère serait morte le 17 décembre 1878.
+À Merlebach, le mariage du 2 mars 1840 donne le nom des parents du journalier Nicolas, né à Großrosseln le 1ᵉʳ avril 1816. Georges et Anne Marie assistent à son mariage. Le 18 mars 1811, jour de naissance de Suzanne Wirig, se lit à la fois dans sa naissance à Seingbouse et dans son mariage. Le registre de 1859 donne le décès de Nicolas le 27 décembre 1844. Leur fille Suzanne a alors trois ans.
 
-Sources · [KP5](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=suzanne) · [KP6](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=nicolas) · [KP7](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=suzanne)
+Sources · [VA1](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/756) · [VA2](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/757) · [WR1](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/207) · [WR2](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/208) · [KA1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357) · [KP6](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=nicolas) · [KP7](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=suzanne)
 
 ### Balthasar Wirig et Suzanne Bonhomme
 
-Dans ce même arbre, le père de Suzanne Wirig est meunier. Né à Freyming le 8 septembre 1780, Balthasar aurait épousé Suzanne Bonhomme à Seingbouse le 5 février 1805. Sa mort y est placée le 5 février 1814, neuf ans jour pour jour après le mariage. Suzanne Bonhomme serait née le 18 avril 1783 et morte le 24 février 1825 à Merlebach.
+Le 5 février 1805, le meunier Balthasar épouse la servante Suzanne Bonhomme. Ils travaillent au même moulin de Seingbouse. Déjà charpentier à la mort de son père Matthias en 1800, Balthasar exerce de nouveau ce métier en 1811. Il meurt le 5 février 1814. Le mariage de leur fille situe le décès de Suzanne à Merlebach le 24 février 1825.
 
-Sources · [KP7](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=suzanne) · [KP8](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=balthasar) · [KP9](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&oc=5&p=suzanne)
+Sources · [WR7](https://www.archives57.com/ark:/23948/1438596.1822740/dao/0/190) · [WR3](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/64) · [WR4](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/66) · [WR1](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/207) · [WR6](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/264) · [WR5](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/265) · [VA2](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/757)
 
 ### Jean Gaspard Bonhomme et Anne Élisabeth Muller
 
-Le relevé d’Édouard Jacobs donne pour parents à Suzanne Bonhomme Jean Gaspard Bonhomme (1743–1803) et Anne Élisabeth Muller (1746–1787). La prochaine pièce à chercher de ce côté est le baptême de Suzanne. Le nom Muller apparaît souvent à Merlebach. Il ne prouve à lui seul aucun cousinage avec les Muller de Willy.
+Dans le mariage de Suzanne en 1805, ses parents sont Gaspard Bonhomme et Anne Élisabeth Miller. Le décès de Gaspard Bonhom, le 3 novembre 1803, confirme la date du relevé Jacobs. L’âge inscrit et le prénom de l’épouse invitent à lire les deux actes ensemble. Le mariage de Jean Étienne Bonhome et d’Anne Élisabeth Walster, ses parents présumés, a été retrouvé à Forbach.
 
-Sources · [KP9](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&oc=5&p=suzanne)
+Sources · [WR3](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/64) · [WR4](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/66) · [WR8](https://www.archives57.com/ark:/23948/1440721.1825799/dao/0/340) · [KP9](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&oc=5&p=suzanne) · [BG42](https://www.archives57.com/ark:/23948/1166530.1822587/dao/0/71)
 
 ### Pierre Pierret et Anne Barthel
 
@@ -926,9 +926,9 @@ Sources · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+chr
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
-Ses parents sont Émile Pierre Leydinger et Rose Walter. Deux fratries se dessinent autour d’eux. Le lien avec les charpentiers de Falck reste incertain.
+Ses parents sont Émile Pierre Leydinger et Rose Walter. Les mariages de Freyming et de Merlebach donnent une piste pour chacun de ses quatre grands-parents.
 
-**Parenté à vérifier.** Les rapprochements proposés restent distincts des liens établis.
+**Parenté à vérifier.** Deux filiations restent à vérifier dans le mariage du 22 août 1928. Pour Émile, les indices désignent Jean Leydinger et Marguerite Mohr. Pour Rose, ils indiquent Georges Walter et Anne, dont le nom de naissance reste incertain.
 
 ### Lucien Armand Leydinger
 
@@ -938,13 +938,13 @@ Sources · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Fami
 
 ### Émile Pierre Leydinger et Rose Walter
 
-Le mariage n° 50 de Freyming est inscrit deux fois à la date du 22 août 1928. La table indique les époux, sans citer leurs parents. Pour les quatre grands-parents de Lucien, il faut le texte du mariage. Les tables des naissances de Freyming et de Merlebach de 1903 à 1912 n’ont livré aucune Rose ou Rosa Walter. Rose a pu naître ailleurs ou en dehors de ces années.
+Le mariage n° 50 de Freyming est inscrit deux fois à la date du 22 août 1928. La table indique les époux, sans citer leurs parents. Les recherches croisées sur Jean Leydinger et Marguerite Mohr désignent ce couple comme parents probables d’Émile. Pour Rose, le relevé Filae situe sa naissance en Allemagne en 1908. La recherche par Georges Walter et Anne fait ressortir le mariage. Les deux parents présumés sont signalés dans l’arbre. Leur identité complète reste à vérifier dans le texte du mariage.
 
-Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [LY18](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/163) · [LY19](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/129) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md) · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) · [FI19](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2) · [FI20](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2&tab=2) · [LY73](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) · [FI8](https://www.filae.com/search?ln=Walter&pln=Leydinger) · [FI14](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5) · [FI16](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2)
 
 ### Johann Leydinger, né en 1904
 
-Pourquoi examiner cette famille ? Un Johann Leydinger est né le 9 août 1904 à Sainte-Marie-aux-Chênes et mort le 24 juillet 1962 à Freyming. Son acte de naissance n° 52, déclaré le 10 août, porte aussi un mariage à Schœneck en septembre 1927. C’est un autre homme que le mari de Rose. Une éventuelle parenté entre les deux reste à établir.
+Pourquoi examiner cette famille ? Un Johann Leydinger est né le 9 août 1904 à Sainte-Marie-aux-Chênes et mort le 24 juillet 1962 à Freyming. Son acte de naissance n° 52, déclaré le 10 août, porte aussi un mariage à Schœneck en septembre 1927. C’est un autre homme que le mari de Rose. Si Jean et Marguerite sont bien les parents d’Émile, les deux hommes sont frères.
 
 Sources · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [GNF](https://github.com/nclsppr/racines/blob/main/archives/fonds/Fiches-Geneanet.csv)
 
@@ -986,7 +986,7 @@ Sources · [R1](https://www.republicain-lorrain.fr/actualite/2015/02/21/drame-mi
 
 ### Pierre Leidinger et Anne Possert
 
-Quatre charpentiers de père en fils portent le prénom Pierre. Celui qui signe d’une marque en 1819 avait épousé Élisabeth Nesseler à Falck le 26 février 1818. La table écrit Leydinger. Il meurt chez lui à cinq heures du matin le 23 novembre 1871, à 79 ans. Son fils Pierre déclare le décès. Le défunt, veuf, est né à Téterchen. Ses parents sont Pierre Leidinger, lui-même charpentier dans ce village, et Anne Possert.
+Sur quatre générations, les actes font apparaître quatre Pierre et le métier de charpentier. Une sépulture mentionne aussi le travail de la laine. Celui qui signe d’une marque en 1819 avait épousé Élisabeth Nesseler à Falck le 26 février 1818. La table écrit Leydinger. Il meurt chez lui à cinq heures du matin le 23 novembre 1871, à 79 ans. Son fils Pierre déclare le décès. Le défunt, veuf, est né à Téterchen. Ses parents sont Pierre Leidinger, lui-même charpentier dans ce village, et Anne Possert.
 
 Sources · [LY34](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/8) · [LY35](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/6) · [LY32](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/187) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) · [LY37](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/299) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44)
 
@@ -1022,15 +1022,27 @@ Sources · [FI1](https://www.filae.com/search?ln=Leydinger&ffn=Emile+Pierre&fln=
 
 ### Et si Émile Pierre était inscrit sous le nom de Mohr ?
 
-Aucun Emil Peter Leydinger n’a été trouvé dans les tables de Sainte-Marie-aux-Chênes entre 1893 et 1912. Une explication reste à tester. Jean Leydinger et Marguerite Mohr se marient le 2 janvier 1904. Un fils né avant cette date aurait pu être déclaré sous le nom de sa mère, puis légitimé par le mariage. Il se trouverait alors à la lettre M et non à la lettre L. Trois vérifications sont possibles, les pages qui suivent la lettre L dans les deux tables des naissances, une mention de légitimation dans l’acte de mariage n° 1 de 1904, et les naissances de Püttlingen, le village de Marguerite. Aucun document ne donne aujourd’hui Émile Pierre comme fils de ce couple.
+Aucun Emil Peter Leydinger n’a été trouvé dans les tables de Sainte-Marie-aux-Chênes entre 1893 et 1912. Une explication reste à tester. Jean Leydinger et Marguerite Mohr se marient le 2 janvier 1904. Un fils né avant cette date aurait pu être déclaré sous le nom de sa mère, puis légitimé par le mariage. Il se trouverait alors à la lettre M et non à la lettre L. Trois vérifications sont possibles, les pages qui suivent la lettre L dans les deux tables des naissances, une mention de légitimation dans l’acte de mariage n° 1 de 1904, et les naissances de Püttlingen, le village de Marguerite. Les rôles des parents dans l’index de 1928 appuient la piste du couple, sans démontrer cette hypothèse de naissance avant mariage.
 
 Sources · [SM1](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/60) · [SM2](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/75) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY56](https://gedbas.genealogy.net/person/show/1400729741) · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean)
 
 ### Avant Falck, les Leidinger de Téterchen
 
-Deux arbres Geneanet prolongent la lignée au-delà du charpentier de Téterchen. Pierre Leidinger, né le 2 février 1750 et mort en février 1792, aurait épousé Anne Petit en 1786, puis Anne Possert en 1787. Gilbert Renard le dit fileur de laine, alors que l’acte de décès de son fils en 1871 le dit charpentier. Son père Simon Étienne, mort le 26 mars 1755, aurait épousé Marguerite Schneider le 9 février 1745. Les deux arbres ne s’accordent pas sur sa naissance, 1718 ou 1721. Chantal Bausmayer remonte ensuite à Pierre (1693-1743), marié à Élisabeth Krauser le 8 février 1718, puis à Albert Leidinger, mort en 1707, et Catherine Poppe, mariés en 1676. Ces générations n’ont pas été contrôlées dans les registres. Elles ne concernent Lucien que si Émile Pierre appartient bien à cette famille.
+La sépulture de février 1792 dit Pierre Leidinger, époux d’Anne Possert, fileur de laine, âgé d’environ 42 ans. Jean Nicolas Possert, tisserand à Falck, fait partie de ses beaux-frères. La naissance du fils reste à retrouver pour vérifier un éventuel décès du père avant sa naissance. Le 2 février 1750, un Pierre est baptisé à Téterchen, fils de Simon, cordonnier, et de Magdelaine Schneider. Or, le 9 février 1745, Simon Leidinger, fils de feu Pierre et d’Élisabeth Crauser, épouse Marguerite Schneider. Il faut éclaircir cette différence de prénom avant de relier les deux actes. Les deux arbres consultés donnent 1718 ou 1721 pour la naissance de Simon. Chantal Bausmayer remonte ensuite à Pierre (1693-1743), marié à Élisabeth Krauser le 8 février 1718, puis à Albert Leidinger, mort en 1707, et Catherine Poppe, mariés en 1676. Les générations précédant le mariage de 1745 restent à vérifier. Elles ne concernent Lucien que si Émile Pierre appartient bien à cette famille.
 
-Sources · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean) · [GR1](https://gw.geneanet.org/grenard?lang=fr&n=leidinger&p=pierre) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) · [LY34](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/8)
+Sources · [TE1](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) · [TE2](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) · [TE3](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/23) · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean) · [GR1](https://gw.geneanet.org/grenard?lang=fr&n=leidinger&p=pierre) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) · [LY34](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/8)
+
+### Jean Leydinger et Marguerite Mohr, les parents d’Émile ?
+
+Dans les mariages de 1928, une recherche sur Jean Leydinger avec Marguerite Mohr pour conjointe renvoie un père. En inversant les deux noms, Marguerite figure comme mère. La carte situe cet unique résultat à Freyming-Merlebach. Le nom de l’enfant marié reste masqué. C’est la comparaison avec les deux tables décennales qui oriente vers Émile Pierre. Si l’acte le confirme, les quatre Pierre de Falck et de Téterchen figurent parmi les ancêtres de Lucien.
+
+Sources · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) · [FI19](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2) · [FI20](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2&tab=2) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY73](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298)
+
+### Un mariage dans deux tables à comparer
+
+En 1928, Freyming et Merlebach tiennent chacune leurs registres. Pour les années 1923 à 1932, à la lettre L, Freyming donne Anne Leydinger en 1927 puis Émile Pierre le 22 août 1928, n° 50. À Merlebach, Charles Jacques Leydinger se marie en 1931. Dans ces deux tables, seul Émile correspond à l’année recherchée. La seconde entrée de l’acte n° 50 donne Rose Walter. Le texte de cet acte reste la pièce décisive.
+
+Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [LY73](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) · [FI20](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2&tab=2)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -1040,21 +1052,21 @@ De Suzanne Bonhomme à deux foyers situés vers 1590. En suivant sa mère, on re
 
 ### Trois Suzanne de mère en fille
 
-À partir de Marie Kupper, la piste passe par son père Nicolas, sa grand-mère Suzanne Vachs, puis Suzanne Wirig et enfin Suzanne Bonhomme. Les trois Suzanne seraient nées en 1841, 1811 et 1783. La dernière aurait épousé Balthasar Wirig, meunier, à Seingbouse le 5 février 1805. Leur fille Suzanne aurait eu à peine deux ans à la mort de son père.
+À partir de Marie Kupper, la piste passe par son père Nicolas, sa grand-mère Suzanne Vachs, puis Suzanne Wirig et Suzanne Bonhomme. La première naît le 8 janvier 1841, la deuxième le 18 mars 1811. La troisième est servante à Seingbouse lorsqu’elle épouse le meunier Balthasar Wirig le 5 février 1805. Leur fille n’a que deux ans quand elle perd son père.
 
-Sources · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KP5](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=suzanne) · [KP7](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=suzanne) · [KP8](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=balthasar) · [KP9](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&oc=5&p=suzanne)
+Sources · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KA1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357) · [VA1](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/756) · [VA2](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/757) · [WR1](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/207) · [WR3](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/64) · [WR5](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/265)
 
 ### Bonhomme ou Guthmann ?
 
-Le 5 février 1765 à Merlebach, Anne Élisabeth Muller épouse Jean Gaspard Bonhomme selon Édouard Jacobs. L’arbre Schweikert donne le même mariage, le même décès le 3 novembre 1803 et un fils Nicolas aux mêmes dates, mais appelle le marié Gaspard Guthmann. Jacobs le décrit comme laboureur et manœuvre. Il recense douze enfants dans ce premier foyer. Suzanne, la dernière, aurait trois ans à la mort de sa mère le 6 janvier 1787. En mai, son père se remarie avec Anne Marie Weber. Leur fille Barbe est donc une demi-sœur de Suzanne dans cet arbre.
+Le 5 février 1765 à Merlebach, Anne Élisabeth Muller épouse Jean Gaspard Bonhomme selon Édouard Jacobs. L’arbre Schweikert donne le même mariage, le même décès le 3 novembre 1803 et un fils Nicolas aux mêmes dates, mais appelle le marié Gaspard Guthmann. Jacobs le décrit comme laboureur et manœuvre. Il recense douze enfants dans ce premier foyer. Suzanne, la dernière, aurait trois ans à la mort de sa mère le 6 janvier 1787. En mai, selon Jacobs, son père se remarie avec Anne Marie Weber. Leur fille Barbe est donc une demi-sœur de Suzanne dans cet arbre.
 
 Sources · [BG1](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=jean+gaspard) · [BG2](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&p=anne+elisabeth) · [BG3](https://gw.geneanet.org/schweikert?lang=fr&n=guthmann&p=gaspard) · [BG4](https://gw.geneanet.org/schweikert?lang=fr&n=muller&p=anne+elisabeth) · [BG40](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=barbe) · [KP9](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&oc=5&p=suzanne)
 
 ### Jean Étienne Bonhomme et Anne Élisabeth Walster
 
-Le père de Jean Gaspard serait né à Merlebach le 24 septembre 1699 et y serait mort le 17 juin 1776. Sa femme serait née le 2 janvier 1707 à Großrosseln. Pour leur mariage, deux dates circulent, le 25 septembre 1725 à Forbach et vers 1728. Autre difficulté, le remariage de Jean Étienne en 1747 chez Jacobs s’accorde mal avec le décès de sa première femme en 1758 chez Schweikert. Antoine Rougé situe à Freyming la résidence du curé commun aux deux villages dès 1696. C’est aussi là qu’il faudra chercher les baptêmes.
+Après trois publications de bans, le registre latin de Forbach réunit Jean Étienne Bonhome de Merlebach et Anne Élisabeth Walster de Großrosseln en 1725. Lui signe en allemand et elle fait une marque. Le jour 25 est lisible. Le mois est abrégé et la date du 25 septembre suit Schweikert. Il ne donne pas les parents. Le remariage en 1747 rapporté par Jacobs reste difficile à concilier avec le décès de la première épouse en 1758 chez Schweikert.
 
-Sources · [BG5](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=jean+etienne) · [BG6](https://gw.geneanet.org/ejacobs?lang=fr&n=walster&p=anne+elisabeth) · [BG7](https://gw.geneanet.org/schweikert?lang=fr&n=guthmann&p=jean+etienne) · [BG8](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=anna+elisabetha) · [BG41](https://www.shpn.fr/histoire_pays_naborien/eglises_merlebach.html)
+Sources · [BG42](https://www.archives57.com/ark:/23948/1166530.1822587/dao/0/71) · [BG5](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=jean+etienne) · [BG6](https://gw.geneanet.org/ejacobs?lang=fr&n=walster&p=anne+elisabeth) · [BG7](https://gw.geneanet.org/schweikert?lang=fr&n=guthmann&p=jean+etienne) · [BG8](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=anna+elisabetha) · [BG41](https://www.shpn.fr/histoire_pays_naborien/eglises_merlebach.html)
 
 ### François Bonhomme et Marie Delesse
 
@@ -1106,9 +1118,9 @@ Sources · [E](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famil
 
 ### Johann Mathias Wahlster et Anna Margaretha Maquiné
 
-Pour la mère de Jean Gaspard, les relevés passent de Walster à Wahlster. L’arbre Schweikert donne comme parents Johann Mathias, né vers 1670 à Schwalbach et mort le 23 avril 1730 à Großrosseln, et Anna Margaretha, née vers 1675. Son nom apparaît sous deux formes, Maquiné et Mackiné. C’est le baptême de leur fille à Großrosseln en 1707 qui permettrait de contrôler ce couple.
+Pour la mère de Jean Gaspard, les relevés passent de Walster à Wahlster. L’arbre Schweikert donne comme parents Johann Mathias, né vers 1670 à Schwalbach et mort le 23 avril 1730 à Großrosseln, et Anna Margaretha, née vers 1675. Son nom apparaît sous deux formes, Maquiné et Mackiné. À Forbach, le registre donne Anna Elisabetha née le 21 janvier 1707 et baptisée le 23. Le père est Mathias Walster, cultivateur, et la mère Anne Marguerite Maquine. Le couple demeure à Großrosseln. Anne Élisabeth Braun, de Forbach, est la marraine. Le prénom Johann vient du relevé.
 
-Sources · [BG6](https://gw.geneanet.org/ejacobs?lang=fr&n=walster&p=anne+elisabeth) · [BG8](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=anna+elisabetha) · [BG22](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=johann+mathias) · [BG23](https://gw.geneanet.org/schweikert?lang=fr&n=maquine+mackine&p=anna+margaretha)
+Sources · [BG43](https://www.archives57.com/ark:/23948/1166528.1822585/dao/0/37) · [BG6](https://gw.geneanet.org/ejacobs?lang=fr&n=walster&p=anne+elisabeth) · [BG8](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=anna+elisabetha) · [BG22](https://gw.geneanet.org/schweikert?lang=fr&n=wahlster&p=johann+mathias) · [BG23](https://gw.geneanet.org/schweikert?lang=fr&n=maquine+mackine&p=anna+margaretha)
 
 ### Une verrerie avant le village
 
@@ -1136,15 +1148,15 @@ Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295
 
 ### Qui retrouve Lucien à sa sortie de la mine ?
 
-Le journal montre un frère mineur de Lucien en avril 1962, sans le prénommer. En plus de Pierre, l’arbre donne un frère appelé René. À Merlebach, Émile René Leydinger figure au 16 décembre 1931, n° 242. Il meurt à L’Hôpital le 9 août 1982. À Freyming, René Louis Leydinger apparaît le 5 juillet 1937. Il meurt à Forbach le 16 février 2017, acte n° 98. Un relevé Filae ressort en indiquant pour parents Louis Leydinger et Émilie Kaczmarek, mariés à Freyming le 30 octobre 1936. René Louis appartient donc vraisemblablement à un autre foyer. L’avis de Guenviller donne le 17 février pour son décès, un jour après la date de l’Insee. Le prénom usuel d’Émile René reste à vérifier.
+Le journal montre un frère mineur de Lucien en avril 1962, sans le prénommer. En plus de Pierre, l’arbre donne un frère appelé René. À Merlebach, Émile René Leydinger figure au 16 décembre 1931, n° 242. Il meurt à L’Hôpital le 9 août 1982. À Freyming, René Louis Leydinger apparaît le 5 juillet 1937. Il meurt à Forbach le 16 février 2017, acte n° 98. Un relevé Filae ressort en indiquant pour parents Louis Leydinger et Émilie Kaczmarek, mariés à Freyming le 30 octobre 1936. René Louis appartient donc vraisemblablement à un autre foyer. L’avis de Guenviller donne le 17 février pour son décès, un jour après la date de l’Insee. En 2014, un René Leydinger était le correspondant du Républicain Lorrain à Guenviller. Le prénom usuel d’Émile René reste à vérifier.
 
-Sources · [R1](https://www.republicain-lorrain.fr/actualite/2015/02/21/drame-minier-au-denouement-heureux-les-emmures-de-merlebach-en-1962) · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) · [LY7](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/275) · [LY50](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/358) · [LY8](https://www.acte-deces.fr/recherche-deces-famille-leydinger) · [LY62](https://deces.matchid.io/id/lMcrINGoSfko) · [LY63](https://deces.matchid.io/id/-m1XjD_aZxun) · [FI6](https://www.filae.com/search?fn=Rene&ln=Leydinger&ffn=Louis&fln=Leydinger) · [FI7](https://www.filae.com/search?fn=Rene&ln=Leydinger&ffn=Louis&fln=Leydinger&mfn=Emilie&mln=Kaczmarek) · [LY64](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/380) · [LY14](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382) · [LY65](https://www.libramemoria.com/defunts/leydinger-rene/ef3c653e46c6415ebcdfe28bcccf4622)
+Sources · [R1](https://www.republicain-lorrain.fr/actualite/2015/02/21/drame-minier-au-denouement-heureux-les-emmures-de-merlebach-en-1962) · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) · [LY7](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/275) · [LY50](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/358) · [LY8](https://www.acte-deces.fr/recherche-deces-famille-leydinger) · [LY62](https://deces.matchid.io/id/lMcrINGoSfko) · [LY63](https://deces.matchid.io/id/-m1XjD_aZxun) · [FI6](https://www.filae.com/search?fn=Rene&ln=Leydinger&ffn=Louis&fln=Leydinger) · [FI7](https://www.filae.com/search?fn=Rene&ln=Leydinger&ffn=Louis&fln=Leydinger&mfn=Emilie&mln=Kaczmarek) · [LY64](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/380) · [LY14](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382) · [LY65](https://www.libramemoria.com/defunts/leydinger-rene/ef3c653e46c6415ebcdfe28bcccf4622) · [LY74](https://slideum.com/doc/4654027/freyming-merlebach-et-sa-r%C3%A9gion)
 
 ### Carreau, Pawlak et Pister
 
-Les prénoms de ces trois femmes sont privés dans l’arbre. Les avis de leurs époux donnent deux correspondances possibles, Elfriede Leydinger et Anne Leydinger. Pour Carreau, le prénom manque toujours. On ne peut pas attribuer à cette sœur une naissance d’après le seul calendrier. Ainsi, les inscriptions de René Louis à Freyming le 5 juillet 1937 et d’Hildegarde à Merlebach le 27 octobre suivant ne sont séparées que de 114 jours. Plusieurs foyers portent le patronyme.
+Les prénoms de ces trois femmes sont privés dans l’arbre. Les avis de leurs époux donnent deux correspondances possibles, Elfriede Leydinger et Anne Leydinger. Pour Carreau, le prénom manque toujours. On ne peut pas attribuer à cette sœur une naissance d’après le seul calendrier. Ainsi, les inscriptions de René Louis à Freyming le 5 juillet 1937 et d’Hildegarde à Merlebach le 27 octobre suivant ne sont séparées que de 114 jours. Ainsi, le 10 avril 1931, Charles Jacques Leydinger a épousé Emma Houllé à Merlebach. Ils meurent l’un et l’autre à Creutzwald, lui en décembre 1999, elle en mars 2000.
 
-Sources · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) · [LY6](https://www.libramemoria.com/defunts/pawlak-herbert/fc9d86cd368745f8a8abbb3d2f0af3bc) · [LY51](https://www.libramemoria.com/defunts/pister-robert/6a007a4cdbb149f789770c14624196fd) · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [LY50](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/358)
+Sources · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) · [LY6](https://www.libramemoria.com/defunts/pawlak-herbert/fc9d86cd368745f8a8abbb3d2f0af3bc) · [LY51](https://www.libramemoria.com/defunts/pister-robert/6a007a4cdbb149f789770c14624196fd) · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [LY50](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/358) · [LY13](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) · [LY71](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/306) · [LY73](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) · [FI12](https://www.filae.com/search?ln=Leydinger&fn=Charles+Jacques&pfn=Emma&pln=Houlle) · [FI13](https://www.filae.com/search?ln=Houlle&fn=Emma&pfn=Charles&pln=Leydinger) · [LY8](https://www.acte-deces.fr/recherche-deces-famille-leydinger)
 
 ### Rose et les six autres Walter
 
@@ -1154,9 +1166,9 @@ Sources · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=
 
 ### Deux mariages à quatre ans d’intervalle
 
-Le 22 août 1928 à Freyming, le mariage n° 50 réunit Rose Walter et Émile Pierre Leydinger. Le 2 juillet 1932 à Merlebach, le mariage n° 33 réunit Sophie Walter et Louis Rinner. Une Sophie Walter inscrite à Merlebach le 19 avril 1913, n° 58, aurait alors dix-neuf ans. Pour le mariage, le jour est surchargé à la lettre W et se lit plus facilement à la lettre R. Si le même couple est nommé dans les deux actes, on pourra remonter avec les lieux de naissance, les domiciles et les éventuelles mentions de décès.
+Le 22 août 1928 à Freyming, le mariage n° 50 réunit Rose Walter et Émile Pierre Leydinger. Le 2 juillet 1932 à Merlebach, le mariage n° 33 réunit Sophie Walter et Louis Rinner. Une Sophie Walter inscrite à Merlebach le 19 avril 1913, n° 54, aurait alors dix-neuf ans. Pour le mariage, le jour est surchargé à la lettre W et se lit plus facilement à la lettre R. La recherche par Georges et Anne fait ressortir les deux unions. Si le même couple est nommé dans les deux actes, on pourra remonter avec les lieux de naissance, les domiciles et les éventuelles mentions de décès.
 
-Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [LY42](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/319) · [LY43](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/314) · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List)
+Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [LY42](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/319) · [LY43](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/314) · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2)
 
 ### Quatre générations autour d’Irène
 
@@ -1190,9 +1202,9 @@ Sources · [MH6](https://www.myheritage.fr/research?s=1&formId=master&formMode=1
 
 ### Les enfants de Jean Leydinger et de Marguerite Mohr
 
-L’arbre de Mickael Vogt réunit Jean, Charles Jacques, François Adam, Anne, Louis et Erick, avec un septième nom masqué. Plusieurs prénoms se retrouvent en allemand dans les tables de Sainte-Marie-aux-Chênes et de Roncourt. Le relevé de Bouly78 donne François Adam comme fils de Jean et de Marguerite Mohr et situe son mariage avec Mathilde Bossenmeyer le 25 septembre 1931 à Oberdorf-Spachbach, dans le Bas-Rhin. Rien ne permet encore de donner ces mêmes parents à Émile Pierre.
+L’arbre de Mickael Vogt réunit Jean, Charles Jacques, François Adam, Anne, Louis et Erick, avec un septième nom masqué. Plusieurs prénoms se retrouvent en allemand dans les tables de Sainte-Marie-aux-Chênes et de Roncourt. Le relevé de Bouly78 donne François Adam comme fils de Jean et de Marguerite Mohr et situe son mariage avec Mathilde Bossenmeyer le 25 septembre 1931 à Oberdorf-Spachbach, dans le Bas-Rhin. La recherche par couple dans les mariages de 1928 donne un indice supplémentaire en faveur du rattachement d’Émile Pierre à cette famille.
 
-Sources · [MH12](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Mohr&qrelatives=List) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY21](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/59) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [LY55](https://gedbas.genealogy.net/person/show/1400729737) · [LY56](https://gedbas.genealogy.net/person/show/1400729741) · [LY58](https://www.geneanet.org/archives/actes/actesenligne/2287940)
+Sources · [MH12](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Mohr&qrelatives=List) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY21](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/59) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [LY55](https://gedbas.genealogy.net/person/show/1400729737) · [LY56](https://gedbas.genealogy.net/person/show/1400729741) · [LY58](https://www.geneanet.org/archives/actes/actesenligne/2287940) · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) · [FI19](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2) · [LY73](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309)
 
 ### Jean, mineur aux yeux bleus
 
@@ -1214,7 +1226,7 @@ Sources · [CB3](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p
 
 ### Que sont devenus les enfants de Jean et Marguerite ?
 
-Le fichier des décès de l’Insee confirme quatre personnes de l’arbre Bausmayer. Charles Jacques, né le 6 décembre 1906 à Sainte-Marie-aux-Chênes, meurt à Creutzwald le jour de ses 93 ans, acte n° 155. François Adam, né le 24 août 1908 à Roncourt, meurt à Haguenau le 9 février 1994, n° 94. Anne, née le 23 mars 1910, meurt à Saint-Avold le 20 septembre 2003, n° 316. Louis, né le 28 octobre 1911, meurt à Freyming-Merlebach le 4 mai 1989, n° 142. Charles Jacques et Louis portent les noms des mariés de Merlebach en 1931 et de Freyming en 1936. Émile Pierre n’apparaît ni dans cet arbre ni dans le fichier, qui commence en 1970. Il est donc probablement mort avant cette date.
+Le fichier des décès de l’Insee confirme quatre personnes de l’arbre Bausmayer. Charles Jacques, né le 6 décembre 1906 à Sainte-Marie-aux-Chênes, meurt à Creutzwald le jour de ses 93 ans, acte n° 155. François Adam, né le 24 août 1908 à Roncourt, meurt à Haguenau le 9 février 1994, n° 94. Anne, née le 23 mars 1910, meurt à Saint-Avold le 20 septembre 2003, n° 316. Louis, né le 28 octobre 1911, meurt à Freyming-Merlebach le 4 mai 1989, n° 142. Charles Jacques et Louis portent les noms des mariés de Merlebach en 1931 et de Freyming en 1936. Émile Pierre n’apparaît ni dans cet arbre ni dans le fichier, qui commence en 1970. Il faut aussi envisager un décès antérieur à 1970 ou une autre graphie du nom.
 
 Sources · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean) · [CB2](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&oc=0&p=jean+charles) · [MID1](https://deces.matchid.io/) · [LY13](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) · [LY14](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382)
 
@@ -1223,6 +1235,216 @@ Sources · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p
 L’arbre Thisse cite un Alfred parmi les frères de Rose Walter, sans date. L’Insee connaît un Alfred Georges Walter né le 26 mai 1921 à Merlebach et mort le 7 décembre 2008 à Freyming-Merlebach, acte n° 361. Le prénom et la commune concordent, mais Walter est un nom courant dans le bassin houiller. Une copie intégrale de son décès donnerait les noms de ses parents. Une mère née Bruder rendrait la piste solide. Rose n’apparaît pas dans ce fichier sous son nom de naissance.
 
 Sources · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [MID1](https://deces.matchid.io/) · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219)
+
+## [Les Kupper, les Metz et les familles du pays de Bitche](https://racines.pieper.fr/#siersthal)
+
+Un orphelin qui ignore le nom de ses grands-parents, deux Gaspard Kupper, trois Suzanne et un moulin à Seingbouse.
+
+**Parenté à vérifier.** La filiation d’Yvette avec Guillaume Breyer et Marie Kupper reste à confirmer. Les actes permettent de remonter plusieurs branches de Marie. Plus loin, les pistes des arbres publiés sont signalées à chaque étape.
+
+### Le mariage d’André et de Suzanne
+
+Pour Marie Kupper, fille du mineur Nicolas, le mariage de ses parents en 1894 donne les noms de ses grands-parents paternels. À Merlebach, le 12 mai 1859 à huit heures, l’acte n° 36 réunit André Kupper, terrassier de 25 ans domicilié à Siersthal, et Suzanne Vachs, journalière de 18 ans. La mère de Suzanne est présente. Toutes deux déclarent ne savoir signer. Parmi les témoins, trois cloutiers de Merlebach, Jean Nicolas Bonhomme, Jacques Delesse et Mathias Koch, côtoient un mineur venu de Großrosseln en Prusse.
+
+Sources · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KA1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357) · [KA2](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/358)
+
+### André et les grands-parents inconnus
+
+Le 6 janvier 1834 à huit heures, Gaspard Kupper déclare à Siersthal que Catherine Metz, son épouse, a mis au monde André la veille à onze heures du soir. Catherine meurt en juin 1837 quand André a trois ans. Le 19 janvier 1841, deux semaines après son septième anniversaire, il perd son père. Le jour de son mariage, il déclare sous serment ignorer l’identité de ses grands-parents. C’est en retrouvant le mariage de ses propres parents que l’on peut aujourd’hui les nommer.
+
+Sources · [KA3](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/103) · [KA4](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/104) · [KA5](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/237) · [KA1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357) · [KA7](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/17)
+
+### Deux Gaspard à Ormersviller
+
+À Siersthal, le 25 avril 1831 à quatorze heures, le journalier Gaspard Kupper épouse Catherine Metz. Tous deux déclarent ne pas savoir signer. Né le 17 nivôse an XI, soit le 7 janvier 1803, Gaspard est fils d’un autre Gaspard, tailleur de pierres, et de Cécile Houth. Son père meurt à Ormersviller le 16 thermidor an XI, soit le 4 août 1803, quand l’enfant a moins de sept mois. Sa mère y meurt le 26 novembre 1828. Ces dates concordent avec celles de Jean Gaspard Kupper et de Marie Cécile Huth dans l’arbre d’Hubert Betting.
+
+Sources · [OR1](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/206) · [OR2](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/222) · [OR3](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/411) · [OR4](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/631) · [KA7](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/17) · [KA8](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/18) · [KA6](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/260) · [HB176](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean+gaspard) · [HB177](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=1&p=marie+cecile)
+
+### Catherine Metz, née deux jours avant la déclaration
+
+Le registre de Siersthal commence l’acte le 23 pluviôse an XII. Il indique que Catherine est née le 21 à onze heures du soir, le 11 février 1804. Son père Martin Metz est laboureur, sa mère s’appelle Catherine Rimlinger. Martin meurt le 5 mars 1825. Sa veuve donne son consentement au mariage de sa fille en 1831. Six ans plus tard, le cousin germain André Metz, cultivateur, déclare que Catherine est morte le 29 juin 1837 à onze heures du soir. Gaspard se remarie le 8 janvier 1838.
+
+Sources · [KM1](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/317) · [KM2](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/318) · [KA7](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/17) · [KA5](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/237) · [KA6](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/260)
+
+### Georges, Anne Marie et leur fils Nicolas
+
+Le 2 mars 1840 à Merlebach, Nicolas, journalier né le 1ᵉʳ avril 1816 à Großrosseln, épouse Suzanne Wirig. L’acte écrit le nom du marié Vax. Le relevé de Merlebach emploie Vachs. Ses parents, Georges, journalier, et Anne Marie, sont venus de Großrosseln pour consentir à son mariage. Leurs marques figurent au bas de l’acte. Le nom de la mère ressemble à Thoré. La naissance du fils en pays sarrois devrait permettre de contrôler cette lecture.
+
+Sources · [VA1](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/756) · [VA2](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/757) · [KP6](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=nicolas) · [KA1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357)
+
+### Le 18 mars à Seingbouse
+
+L’arbre d’Édouard Jacobs donne le 18 septembre 1811. Au début de l’année, bien avant cette date, le registre rapporte la naissance de Suzanne Wirig le 18 mars vers midi. Son père Balthazar, charpentier, la présente le même jour. Il signe l’acte avec l’instituteur et le cabaretier. Le mariage de Suzanne en 1840 confirme le mois de mars. À son tour, elle donne son prénom à sa fille née le 8 janvier 1841.
+
+Sources · [WR1](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/207) · [WR2](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/208) · [VA2](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/757) · [VA3](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/773) · [KA1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357) · [KP7](https://gw.geneanet.org/ejacobs?lang=fr&n=wirig&p=suzanne)
+
+### Les deux employés du moulin
+
+Le 16 pluviôse an XIII, le 5 février 1805, Balthasar Wirig et Suzanne Bonhomme se marient à Seingbouse. Le moulin où ils travaillent se trouve à environ un quart de lieue du village. Lui est meunier, elle est servante. Deux cousins du marié et deux amis de la mariée témoignent. Balthasar signe et Suzanne trace une croix. Neuf ans jour pour jour après leurs noces, Balthasar, à nouveau charpentier, meurt au moulin vers dix heures du soir. Leur fille Suzanne a deux ans.
+
+Sources · [WR3](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/64) · [WR4](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/66) · [WR1](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/207) · [WR6](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/264) · [WR5](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/265)
+
+### Un métier de père en fils
+
+Le 13 germinal an VIII, à quatre heures de l’après-midi, Balthasar Wirig, charpentier de vingt ans, se présente avec le voisin Joseph Caqué à Freyming. Son père Matthias est mort la veille, le 2 avril 1800, à une heure du matin. Le registre lui donne 76 ans et nomme son épouse Anne Marie Weber. La table sur la page de droite écrit Virig et donne le même métier de charpentier. La date de cet acte diffère de celle reprise cinq ans plus tard au mariage de Balthasar.
+
+Sources · [WR7](https://www.archives57.com/ark:/23948/1438596.1822740/dao/0/190) · [WR3](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/64) · [WR5](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/265)
+
+### Le décès de Gaspard Bonhom
+
+À Merlebach, Gaspard Bonhom meurt à quatre heures du matin le 11 brumaire an XII, le 3 novembre 1803. Ce cultivateur est dit âgé de 55 ans. Son fils Jean Étienne fait sa marque et son ami Antoine Philippe signe. La femme nommée au décès est Anne Marie Weber. Dans le mariage de Suzanne, sa mère est Anne Élisabeth Miller, morte en janvier 1787. La seconde union proposée dans les relevés aide à comprendre ces deux noms. Le 4 janvier du mariage de Suzanne et le 6 janvier de l’arbre Jacobs restent à départager.
+
+Sources · [WR8](https://www.archives57.com/ark:/23948/1440721.1825799/dao/0/340) · [WR3](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/64) · [WR4](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/66) · [BG1](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=jean+gaspard) · [BG2](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&p=anne+elisabeth) · [BG40](https://gw.geneanet.org/ejacobs?lang=fr&n=bonhomme&p=barbe)
+
+### Obergailbach ou Niedergailbach ?
+
+Le décès de 1803 nomme Jean comme père et laisse le nom de la mère en blanc. Gaspard a cinquante ans selon la déclaration. Le lieu de naissance semble se lire Obergailbach. Chez Hubert Betting, le tailleur de pierres est appelé Jean Gaspard Kupper et qualifié de maçon. Il serait né à Niedergailbach le 13 octobre 1756. Ses parents, Jean Kupper et Madeleine Segetzer, se seraient mariés à Siersthal le 24 août 1751. Jean, porcher né à Eppenbrunn, serait mort en mars 1772 à Eschviller. Madeleine aurait survécu à son mari vingt-cinq ans. Il faut vérifier dans les registres la filiation du marié de 1751.
+
+Sources · [OR2](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/222) · [KA7](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/17) · [HB176](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean+gaspard) · [HB352](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean) · [HB353](https://gw.geneanet.org/hbetting?lang=en&n=segetzer&p=madeleine)
+
+### Les bergers d’Eppenbrunn et d’Enchenberg
+
+Le relevé Betting, qui renvoie à Guillaume Leichtnam, remonte du porcher Jean Kupper à Jean Adam Kupper, porcher et berger mort à Eppenbrunn en 1766, et à Marie Barbe Kemper. Du côté de Madeleine, Jean Georges Segetzer, berger, et Marie Barbe Fierling se seraient mariés à Bitche le 28 novembre 1724. Les deux couples précédents seraient Jean Jacques Segetzer et Barbe Muller, puis Léonard Fierling et Barbe Barth, ces derniers du Bas-Rhin.
+
+Sources · [HB352](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean) · [HB353](https://gw.geneanet.org/hbetting?lang=en&n=segetzer&p=madeleine) · [HB704](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean+adam) · [HB705](https://gw.geneanet.org/hbetting?lang=en&n=kemper&p=marie+barbe) · [HB706](https://gw.geneanet.org/hbetting?lang=en&n=segetzer&p=jean+georges) · [HB707](https://gw.geneanet.org/hbetting?lang=en&n=fierling&p=marie+barbe) · [HB1412](https://gw.geneanet.org/hbetting?lang=en&n=segetzer&p=jean+jacques) · [HB1413](https://gw.geneanet.org/hbetting?lang=en&n=muller&oc=58&p=barbe) · [HB1414](https://gw.geneanet.org/hbetting?lang=en&n=fierling&p=leonard) · [HB1415](https://gw.geneanet.org/hbetting?lang=en&n=barth&p=barbe)
+
+### Cécile Houth ou Huth
+
+Le relevé de la naissance de Marie Cécile Huth à Ormersviller le 29 novembre 1767 la donne pour fille de Jean Georges Huth et d’Anne Élisabeth Persem. Le couple se serait marié le 8 novembre 1763 à Volmunster. Cécile aurait six ans à la mort de sa mère en janvier 1774. En mai, son père aurait épousé Anne Madeleine Weber. Ces dates viennent de l’arbre Betting. La graphie Houth se lit au mariage du fils de Cécile en 1831.
+
+Sources · [KA7](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/17) · [KA6](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/260) · [HB177](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=1&p=marie+cecile) · [HB354](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=3&p=jean+georges) · [HB355](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=anne+elisabeth)
+
+### Deux décès à vingt-trois jours d’intervalle
+
+Le père de Jean Georges serait Nicolas Huth, né en 1710 à Epping. Son mariage avec Marie Madeleine Houlard est situé à Volmunster le 8 mars 1734. Le relevé donne ensuite deux dates rapprochées pour leurs décès, le 10 mars 1762 pour elle et le 2 avril pour lui. Les deux familles auraient vécu à Epping. Les causes des décès sont inconnues.
+
+Sources · [HB354](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=3&p=jean+georges) · [HB708](https://gw.geneanet.org/hbetting?lang=en&n=huth&p=nicolas) · [HB709](https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=marie+madeleine)
+
+### Le soldat de Bitche et le cloutier
+
+Jean Michel Huth et Marie Catherine Leibham se seraient mariés à Volmunster le 23 novembre 1706. Pour le marié, le relevé remonte à Georges Huth, soldat à la forteresse de Bitche, et Catherine Schneider. Pour la mariée, il propose Jean Nicolas Leibham, cloutier, et Anne Marie Schwartz. Deux autres prénoms apparaissent à la génération au-dessus, Gaspard Leibham et Jean Georges Schwartz. Les noms de leurs épouses manquent.
+
+Sources · [HB1416](https://gw.geneanet.org/hbetting?lang=en&n=huth&p=jean+michel) · [HB1417](https://gw.geneanet.org/hbetting?lang=en&n=leibham&p=marie+catherine) · [HB2832](https://gw.geneanet.org/hbetting?lang=en&n=huth&oc=2&p=georges) · [HB2833](https://gw.geneanet.org/hbetting?lang=en&n=schneider&oc=60&p=catherine) · [HB2834](https://gw.geneanet.org/hbetting?lang=en&n=leibham&p=jean+nicolas) · [HB2835](https://gw.geneanet.org/hbetting?lang=en&n=schwartz&oc=35&p=anne+marie) · [HB5668](https://gw.geneanet.org/hbetting?lang=en&n=leibham&p=gaspard) · [HB5670](https://gw.geneanet.org/hbetting?lang=en&n=schwartz&oc=8&p=jean+georges)
+
+### Jacques Persem, Botzung ou Berson ?
+
+Le cordonnier Nicolas Persem aurait épousé Anne Odile Klein le 12 février 1737. Le mariage de ses parents le 8 novembre 1706 à Volmunster offre une difficulté. Chez Hubert Betting, le marié est Jacques Persem. Dominique Braun Courtot le nomme Jacques Botzung et cite un relevé qui donne Berson. La mariée est appelée Anne ou Catherine Thomas. Le relevé nomme pour pères Henri Berson et Jean Georges Thomas, déjà morts, et pour mères Anne et Madeleine Sigel. Ces divergences appellent la lecture de l’original.
+
+Sources · [HB355](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=anne+elisabeth) · [HB710](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=nicolas) · [HB711](https://gw.geneanet.org/hbetting?lang=en&n=klein&oc=2&p=anne+odile) · [HB1420](https://gw.geneanet.org/hbetting?lang=en&n=persem&p=jacques) · [HB1421](https://gw.geneanet.org/hbetting?lang=en&n=thomas&oc=8&p=catherine) · [BK1](https://gw.geneanet.org/dbrauncourtot?lang=en&n=botzung+persem&p=jacques)
+
+### Pourquoi la piste suisse reste séparée
+
+Le relevé de 1706 dit le père de Jacques décédé. Or le fondeur Henri Botzung auquel certains arbres le rattachent serait mort en 1712. Deux notices Heinrich donnent le même jour de décès, le 27 mars 1721, à deux femmes dont les maris sont appelés Henri Persem et Henry Botzung. L’une des pistes remonte à Jonas Heinrich et Élisabeth Staub, mariés en 1637, puis à Urs Staub et Élisabeth Gerber en 1604. Le lieu du mariage de 1637 varie selon les relevés. Le lien avec les familles du canton de Berne n’est pas établi.
+
+Sources · [BK1](https://gw.geneanet.org/dbrauncourtot?lang=en&n=botzung+persem&p=jacques) · [BK2](https://gw.geneanet.org/dbrauncourtot?lang=en&n=heinrich&p=marguerite) · [BK3](https://gw.geneanet.org/dbrauncourtot?lang=en&n=botzung&p=henri) · [BK4](https://greg-wolf.com/ancetres/dat452.htm) · [BK5](https://ancestors.familysearch.org/en/L1PJ-PPH/jonas-heinrich-1613-1712) · [HB2841](https://gw.geneanet.org/hbetting?lang=en&n=heinrich&p=anne+marguerite) · [HB5675](https://gw.geneanet.org/hbetting?lang=en&n=heinrich&oc=2&p=marguerite) · [HB5682](https://gw.geneanet.org/hbetting?lang=en&n=heinrich&p=jonas) · [HB5683](https://gw.geneanet.org/hbetting?lang=en&n=staub&oc=3&p=elisabeth) · [HB11366](https://gw.geneanet.org/hbetting?lang=en&n=staub&p=urs) · [HB11367](https://gw.geneanet.org/hbetting?lang=en&n=gerber&oc=2&p=elisabeth)
+
+### Marie Madeleine Houlard et la branche Meyer
+
+Du côté de la mère de Jean Georges Huth, le relevé mène à Nicolas Jean Houlard et Marie Élisabeth Meyer. Leur mariage aurait eu lieu à Volmunster le 17 mai 1712. Marie Élisabeth serait née à Eschviller en novembre 1688, fille de Jean Adam Meyer et Marie Mist. Les parents proposés pour Nicolas Jean sont Jean Houlard et Marie Berton. Le rattachement de Marie Berton à un foyer Botzung est trop incertain pour être repris.
+
+Sources · [HB709](https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=marie+madeleine) · [HB1418](https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=nicolas+jean) · [HB1419](https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=marie+elisabeth) · [HB2836](https://gw.geneanet.org/hbetting?lang=en&n=houlard&p=jean) · [HB2837](https://gw.geneanet.org/hbetting?lang=en&n=berton&oc=2&p=marie) · [HB2838](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=5&p=jean+adam) · [HB2839](https://gw.geneanet.org/hbetting?lang=en&n=mist&p=marie)
+
+### Le mariage de Bitche en 1660
+
+Selon Hubert Betting, Jean Adam est fils de Georges Meyer et Catherine Brucker, mariés à Bitche le 27 octobre 1660. Les années proposées pour leurs naissances leur donneraient dix-sept et dix-huit ans au mariage. Le relevé présente Georges comme laboureur, né à Loutzviller et mort à Hanviller en 1716. Catherine y serait morte en 1707. La famille de Marie Mist remonterait, elle, à Claude Mist et Marie Kirschner.
+
+Sources · [HB2838](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=5&p=jean+adam) · [HB2839](https://gw.geneanet.org/hbetting?lang=en&n=mist&p=marie) · [HB5676](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=3&p=georges) · [HB5677](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=5&p=catherine) · [HB5678](https://gw.geneanet.org/hbetting?lang=en&n=mist&p=claude) · [HB5679](https://gw.geneanet.org/hbetting?lang=en&n=kirschner&p=marie)
+
+### Un tailleur d’habits et un maçon
+
+Le père de Georges serait Nicolas Frédéric Meyer, tailleur d’habits, marié à Appoline Stich à Volmunster le 27 novembre 1637. Celui de Catherine serait Jean Nicolas Brucker, maçon originaire du Tyrol, marié à Marguerite Lespingier. Le relevé donne le 22 février 1676 pour la mort à Hanviller du maçon et celle de son beau-père Jean Nicolas Lespingier. Le second décès demande une vérification particulière.
+
+Sources · [HB5676](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=3&p=georges) · [HB5677](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=5&p=catherine) · [HB11352](https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=nicolas+frederic) · [HB11353](https://gw.geneanet.org/hbetting?lang=en&n=stich&p=appoline) · [HB11354](https://gw.geneanet.org/hbetting?lang=en&n=brucker&oc=3&p=jean+nicolas) · [HB11355](https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=marguerite) · [HB22710](https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=jean+nicolas)
+
+### Deux meuniers au début du XVIIᵉ siècle
+
+En comptant Yvette comme première génération, cette piste arrive à la treizième. Chez Betting, le meunier Jean Meyer, dit Stroh Hans, aurait épousé Eva Meyer à Bouxwiller le 7 mai 1612. Le second meunier, Alexandre Huber, aurait épousé Ève Stich à Achen le 6 novembre 1615. Leur fille présumée Appoline porte le nom de sa mère. Les longévités proposées pour les deux époux, 97 et 98 ans, justifient aussi un retour aux actes. Ces deux ménages constituent des pistes de recherche.
+
+Sources · [HB11352](https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=nicolas+frederic) · [HB11353](https://gw.geneanet.org/hbetting?lang=en&n=stich&p=appoline) · [HB22704](https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=jean+dit+stroh+hans) · [HB22705](https://gw.geneanet.org/hbetting?lang=en&n=meyer&oc=3&p=eva) · [HB22706](https://gw.geneanet.org/hbetting?lang=en&n=huber&p=alexandre) · [HB22707](https://gw.geneanet.org/hbetting?lang=en&n=stich&p=eve)
+
+### Les deux Martin Metz de Lambach
+
+À Siersthal le 28 avril 1803, le veuf de Barbe Martiné épouse Catherine Rimlinger. Il s’appelle Martin Metz, comme son père. Le mariage le dit né le 10 septembre 1755 à Lambach, de Martin Metz et Élisabeth Wecker. Catherine est née le 10 mars 1772 à Siersthal. Son père Frédéric Rimlinger est déjà mort. Sa mère est Anne Haffner. La filiation donnée par l’acte oblige à distinguer cette Catherine de celle que des arbres rattachent à Bining.
+
+Sources · [KM3](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/298) · [KM4](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/303) · [KM1](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/317) · [KM2](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/318) · [KA7](https://www.archives57.com/ark:/23948/1450491.1828536/dao/0/17)
+
+### Deux croix au bas de l’acte
+
+Le 8 janvier 1803, le tailleur de pierres Gaspard Kupper vient déclarer son fils, né la veille à quatre heures de l’après-midi. Il appose sa marque. Onze ans plus tard, le 16 août 1814, sa fille Catherine, âgée de 24 ans, épouse à Ormersviller le manœuvre Frédéric Bour, veuf, domicilié à Epping. Cécile Huth, sa mère, est là pour donner son consentement. Les deux femmes font chacune une croix. En 1828, Frédéric déclare la mort de sa belle-mère, chez elle, le 26 novembre à huit heures du matin.
+
+Sources · [OR1](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/206) · [OR2](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/222) · [OR3](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/411) · [OR4](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/631)
+
+### Une autre branche à Siersthal
+
+Le couple nommé au mariage de Catherine en 1803 figure dans une généalogie de son frère présumé Conrad Frédéric. Elle place le mariage de Jean Frédéric Rimlinger et Anne Haffner au 16 novembre 1762. Les grands-parents de Catherine seraient Vincent Rimlinger et Anne Élisabeth Wurtz, puis Nicolas Haffner et Barbe Philippe. Le 9 floréal an XIII, Conrad et son cousin Jean déclarent la mort d’Anne, veuve de Frédéric, à Siersthal. Elle est morte la veille, le 28 avril 1805, à huit heures du soir. La présence de Conrad renforce le rapprochement.
+
+Sources · [KM3](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/298) · [RM3](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/345) · [RM1](https://gw.geneanet.org/anniedupere1?lang=en&n=rimlinger&oc=1&p=jean+frederic) · [RM2](https://gw.geneanet.org/anniedupere1?lang=en&n=haffner&p=anne)
+
+## [Rose Walter, née en Allemagne en 1908](https://racines.pieper.fr/#parentsrose)
+
+À Freyming et à Merlebach, les mariages de Rose, Sophie et Anne Marie orientent vers Georges Walter et une mère prénommée Anne.
+
+**Parenté à vérifier.** Georges et Anne sont des parents probables. Les filtres de recherche retrouvent un mariage, sans montrer la ligne qui nomme les parents. Le nom Bruder reste à vérifier.
+
+### Le mariage de Freyming
+
+En 2022, l’acte de décès de Lucien Armand Leydinger nomme ses parents Émile Pierre Leydinger et Rose Walter. Leurs deux entrées à la table de Freyming se rejoignent au mariage n° 50 du 22 août 1928. Il faut regarder à la fois la lettre L et la lettre W. La table ne donne ni l’âge ni le lieu de naissance des mariés.
+
+Sources · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
+
+### Une naissance de l’autre côté de la frontière
+
+La recherche Filae au nom de Walter avec un conjoint Leydinger fait apparaître une Rose Walter née en Allemagne en 1908 et mariée en Moselle. L’année 1928 et le prénom double Émile Pierre permettent de retrouver ce mariage. Rose devait avoir dix-neuf ou vingt ans. L’index ne suffit pas pour situer sa commune natale. Il ne faut pas la déduire du seul mot Allemagne.
+
+Sources · [FI8](https://www.filae.com/search?ln=Walter&pln=Leydinger) · [FI14](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [LY18](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/163) · [LY19](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/129)
+
+### Georges Walter et Anne
+
+Quand on renseigne Georges Walter comme père et Anne comme prénom de la mère, Filae renvoie au mariage de Rose en 1928. Avec Jean ou Alfred à la place de Georges, la même recherche sur Rose dans le secteur ne donne plus ce résultat. En élargissant les années, on retrouve aussi Sophie, Anne Marie et Alfred Georges Walter. Ce sont des indices fournis par un même index. La copie du mariage permettrait de contrôler le couple en toutes lettres et de vérifier s’il y a d’autres prénoms.
+
+Sources · [FI14](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5) · [FI15](https://www.filae.com/search?ln=Walter&sy=1920&ey=1952&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&ffn=Georges&fln=Walter&yf=5&pf=2) · [FI16](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
+
+### Le nom de naissance de la mère
+
+Eric Thisse donne pour mère à Rose une femme née Bruder, dont le prénom est privé. Le même arbre donne à Rose six frères et sœurs, Hélène, Jean, Emma, Alfred, Anne et Sophie. Les recherches avec Bruder ou Brueder comme nom de la mère n’ont pas retrouvé le mariage de 1928. Le filtre peut être sensible à l’orthographe ou à une lacune du relevé. La fiche de la mère conserve donc seulement le prénom Anne.
+
+Sources · [MH4](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Rose+fnmo.1+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Emile+ln.Leydinger&qrelatives=List) · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [FI16](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2)
+
+### Sophie Walter, dix-neuf ans en 1932
+
+Le 19 avril 1913 à Merlebach, la table inscrit Sophie Walter sous le n° 54. Filae situe en Moselle en 1913 la naissance de la Sophie Walter mariée à un Rinner. Le 2 juillet 1932, Sophie et Louis Rinner figurent au même n° 33 de la table des mariages. On retrouve cette union en recherchant les enfants de Georges Walter et d’Anne. La naissance et le mariage de Sophie offrent deux façons de contrôler la filiation de Rose.
+
+Sources · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [LY42](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/319) · [LY43](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/314) · [FI9](https://www.filae.com/search?ln=Walter&pln=Rinner) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List)
+
+### Alfred et Alfred Georges
+
+Un Alfred Walter est inscrit le 13 juin 1914, n° 85. Un décès au même nom figure le 10 septembre suivant, n° 50, sans âge dans la table. Le 26 mai 1921, un Alfred Georges Walter est inscrit au n° 96. L’Insee le retrouve à Freyming-Merlebach le 7 décembre 2008, acte de décès n° 361. Les deux naissances correspondent à la recherche par Georges et Anne. Ce décès récent pourrait donc aider à retrouver la commune d’origine de la famille.
+
+Sources · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [LY67](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/251) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [WA1](https://deces.matchid.io/id/lipX61tQVqm4)
+
+### Anne Marie Walter et Léon Mank
+
+À Merlebach, la table donne Anne Marie Walter le 17 juillet 1918, n° 57. Un mariage n° 46 réunit Léon Mank et Anne Walter le 27 septembre 1938. Dans les deux sens, le relevé renvoie à une Anne Marie née en 1918 et à un Léon né en 1917. Un Léon Mank né le 25 juillet 1917 à Freyming est mort à Forbach le 18 avril 2002. Le mariage est la pièce qui permettrait de situer Anne Marie par rapport à Rose.
+
+Sources · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [LY68](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/401) · [FI10](https://www.filae.com/search?ln=Walter&pln=Mank) · [FI11](https://www.filae.com/search?ln=Mank&pln=Walter) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [LY72](https://deces.matchid.io/id/Nx2X-4Q8VHJR)
+
+### Hélène, Jean et Emma
+
+Pour trois des prénoms de l’arbre Thisse, les rapprochements sont plus fragiles. La table de Merlebach comporte notamment une mention de reconnaissance en 1928 avec le prénom Emma. Un tel acte peut avoir lieu après la naissance. Aucune de ces entrées ne donne à elle seule une sœur ou un frère de plus à Rose.
+
+Sources · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [LY69](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/294) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2)
+
+### Les Mosellans de Joussé
+
+En 1939 et 1940, l’index des évacués de la Moselle renvoie au carton 22 W 49 pour Anny Mank, Alfred, Georges et Odile Walter. Tous viennent de Freyming-Merlebach et sont accueillis à Joussé dans la Vienne. Anny pourrait être Anne Marie, mariée l’année précédente. Pour départager les familles, il faut rechercher les âges, les adresses de départ et les personnes regroupées sur une même fiche. La cote est commune à la localité.
+
+Sources · [EV22](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=292) · [EV23](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=483) · [EV24](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=484) · [EV21](https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_22W) · [LY68](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/401) · [LY69](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/294)
+
+### Les homonymes de Georges et d’Anne
+
+Le 2 août 1951, un décès de Georges Walter est inscrit à Merlebach, n° 97. Le 1ᵉʳ juillet 1952, on trouve une Anne Walter, n° 61. La table ne donne ni âge ni conjoint. Un autre décès de Georges Walter figure déjà en 1920. Aucune de ces dates n’est attribuée aux parents de Rose. Il faut comparer les actes avec le mariage de 1928.
+
+Sources · [LY70](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/549) · [LY67](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/251) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [FI16](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2)
 
 ## [De Merlebach à Civray en 1939](https://racines.pieper.fr/#civray)
 

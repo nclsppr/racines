@@ -20,11 +20,17 @@ assert.match(letters[19],/BB\/11\/9444.*15270 X 26/);
 for(const [route,[key,i]] of Object.entries(passagesDirects)){
   assert(!Object.hasOwn(dossiers,route) && dossiers[key]?.sections[i],route);
 }
-const covered=new Set([...dossiers.originesbreyer.ids,...dossiers.bonhomme.ids]);
+const covered=new Set([...dossiers.originesbreyer.ids,...dossiers.bonhomme.ids,...dossiers.siersthal.ids]);
 const breyer=Object.values(people).filter(p=>p.breyer);
 assert(breyer.every(p=>covered.has(p.id)));
 assert(dossiers.originesbreyer.warning.includes(breyer.length+' fiches'));
-assert.equal(Math.max(...breyer.map(p=>p.generation))-people[5].generation+1,11);
+assert.equal(Math.max(...breyer.map(p=>p.generation))-people[5].generation+1,13);
+const leydinger=Object.values(people).filter(p=>p.leydinger||p.walter);
+assert(leydinger.every(p=>dossiers.originesleydinger.ids.includes(p.id)));
+for (const n of [12,13]) {
+  const p=people[n];
+  assert(people[p.father].child===n && people[p.mother].child===n);
+}
 assert.equal(jobs[17][0],'Verrerie');
 for(const [key,path] of Object.entries(images)){
   assert(path.startsWith('assets/') && !path.includes('..') && existsSync(new URL(path,base)), key);

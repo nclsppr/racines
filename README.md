@@ -13,11 +13,13 @@ Chaque génération renvoie aux sources consultées. Les familles dont le lien r
 - [Les fratries de Lucien et de Rose](https://racines.pieper.fr/#fratries) · [Pierre Jean](https://racines.pieper.fr/#pierrejean) · [Les deux René](https://racines.pieper.fr/#rene) · [Les sept Walter](https://racines.pieper.fr/#fratrierose)
 - [Les Hewener et Thisse](https://racines.pieper.fr/#thisse) · [Les Pister](https://racines.pieper.fr/#pister) · [Les Pawlak](https://racines.pieper.fr/#pawlak) · [Patrick et Kalidja](https://racines.pieper.fr/#patrick)
 - [Les enfants Kupper](https://racines.pieper.fr/#kupper) · [Julie et Jacques](https://racines.pieper.fr/#julie) · [Les Vachs](https://racines.pieper.fr/#vachs)
+- [Arbre de Lucien](https://racines.pieper.fr/#arbrelucien) · [Les parents probables d’Émile](https://racines.pieper.fr/#parentsemile) · [Les parents probables de Rose](https://racines.pieper.fr/#parentsrose) · [Les deux tables de mariage](https://racines.pieper.fr/#freyming)
+- [Les Kupper de Siersthal](https://racines.pieper.fr/#arbrekupper) · [La famille de Gaspard](https://racines.pieper.fr/#ormersviller) · [Le moulin de Seingbouse](https://racines.pieper.fr/#moulin) · [La branche Meyer jusqu’à la 13ᵉ génération](https://racines.pieper.fr/#arbremeyer)
 - [La médaille de Rose](https://racines.pieper.fr/#rose) · [Irène Walter, Leydinger et Hewener](https://racines.pieper.fr/#irene) · [Ses proches](https://racines.pieper.fr/#hewener) · [Sophie Walter](https://racines.pieper.fr/#sophie)
 
 [Le verrier de Creutzwald](https://racines.pieper.fr/#verrier) · [La piste commune à Willy et à Yvette](https://racines.pieper.fr/#seingbouse) · [Les Pfeiffer de Siewiller](https://racines.pieper.fr/#siewiller) · [Les noms des réfugiés dans la Vienne](https://racines.pieper.fr/#refugies)
 
-Les [dix-neuf dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
+Les [vingt et un dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
 
 - [Yvette et Micheline](https://racines.pieper.fr/#yvette) · [Les Breyer de Merlebach](https://racines.pieper.fr/#breyer) · [La fratrie de Willy](https://racines.pieper.fr/#pieper)
 - [La fratrie de Chantal](https://racines.pieper.fr/#chantal) · [Émile Pierre et Rose](https://racines.pieper.fr/#walter) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien)
@@ -29,7 +31,7 @@ Les [dix-neuf dossiers](archives/Familles.md) regroupent les photographies, les 
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 37 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 117 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 16 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -48,8 +50,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 458 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 672 personnes, dont 571 fiches dans l’ascendance et 101 proches, réparties sur 323 familles
+- [Index des 601 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 770 personnes, dont 669 fiches dans l’ascendance et 101 proches, réparties sur 374 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
