@@ -122,6 +122,7 @@ function openReference(){
  if(key==='arbreforster')return branchTree(86);
  if(key==='arbretrunzler')return branchTree(168);
  if(key==='arbrefalck')return branchTree(192);
+ if(key==='arbrekling')return branchTree(23);
  if(key==='arbrekupper')return branchTree(44);
  if(key==='arbremeyer')return branchTree(354);
  if(key==='arbremohr')return branchTree(25);

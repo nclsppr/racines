@@ -766,7 +766,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 271 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 279 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -902,9 +902,9 @@ Sources · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_009
 
 ### Georges Pfeiffer et Catherine Kling
 
-Le père du Nicolas de 1839 est maçon. Au mariage du 1ᵉʳ février 1837 à Siewiller, Georges est né le 21 décembre 1809 à Weckerswiller, alors dans la Meurthe, et Catherine le 8 novembre 1817 à Siewiller. Leurs parents semblent être Jean Pfeiffer et Catherine Schneider pour lui, Nicolas Kling et Dorothée pour elle. Le nom de Dorothée est difficile à lire. Le rattachement de ce couple au tailleur de pierre reste à confirmer.
+Le 1ᵉʳ février 1837 à Siewiller, le maçon Georges Pfeiffer épouse Catherine Kling. Georges est né le 21 décembre 1809 à Weckerswiller, dans la Meurthe de l’époque. Son père Jean y travaille à la journée. Sa mère Catherine Schneider y est morte, selon la lecture du mariage, le 9 août 1817. La mariée a également perdu un parent. Sa mère Dorothée assiste aux noces. Le nom de son père, Nicolas Kling, et la date de son décès permettent de retrouver sa famille à Siewiller. Pour relier ce couple à Yvette, il reste notamment à vérifier que son fils Nicolas est bien le tailleur de pierre de 1872.
 
-Sources · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) · [SIE2](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4)
+Sources · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) · [SIE2](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) · [SIE7](https://geo.api.gouv.fr/communes/57703?fields=centre) · [SIE8](https://archives67.alsace.eu/ark:/78665/2091320/img:FRAD067_0098NUM46701260_6) · [SIE10](https://archives67.alsace.eu/ark:/78665/2091588/img:FRAD067_0098NUM46701340_3) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4)
 
 ### Paul, Élisabeth, Marie, Marguerite et Julie Kupper
 
@@ -941,6 +941,30 @@ Sources · [FI21](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillau
 Dans la généalogie de Luca Breyer, on retrouve Mathilde et deux Johann dans les années 1880 à Wadgassen. Une confusion entre deux enfants masque la naissance de Karl Johann à Falck en 1903. L’acte n° 9 du registre de Falck distingue les deux garçons. Pour Anne, les relevés renvoient à 1895 et 1907. Les naissances de Catherine en 1909, de Paul en 1911 et de Philippe en 1915 conduisent ensuite à Freyming.
 
 Sources · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [BR29](https://www.archives57.com/ark:/23948/1487315.1822196/dao/0/107) · [BR30](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/67) · [FI26](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Anne&sy=1885&ey=1955&mfn=Jos%C3%A9phine&ffn=Christian+Chr%C3%A9tien&fln=Breyer&yf=5) · [FI24](https://www.filae.com/search?ln=Breyer&ffn=Christian&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en)
+
+### Catherine est née le 8 novembre 1818
+
+La première lecture du mariage de Catherine la faisait naître en 1817. En novembre de cette année-là, à Siewiller, la Catherine du registre s’appelle Meyer. La table décennale renvoie au 8 novembre 1818 pour Catherine Kling. En bas à droite de la vue 6, l’acte n° 16 donne l’heure de sa naissance, dix heures du matin. Nicolas Kling, charpentier, déclare sa fille. Le prénom manuscrit de la mère est difficile à lire, mais le nom Gosé se retrouve à la naissance de Marguerite. Au mariage de Catherine, le prénom Dorothée est lisible.
+
+Sources · [SIE9](https://archives67.alsace.eu/ark:/78665/2091319/img:FRAD067_0098NUM46701210_5) · [SIE14](https://archives67.alsace.eu/ark:/78665/2091281/img:FRAD067_0098NUM46700080_2) · [SIE8](https://archives67.alsace.eu/ark:/78665/2091320/img:FRAD067_0098NUM46701260_6) · [SIE13](https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_3) · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3)
+
+### Deux instituteurs, un tonnelier et un cultivateur
+
+Le 15 mai 1808, ces quatre hommes sont les témoins de Jean Nicolas Kling et de Dorothée Gossé à Siewiller. Le maire a publié les bans les deux dimanches précédents, les 1ᵉʳ et 8 mai. Jean Nicolas, charpentier à Petersbach, porte les deux prénoms de son père décédé. Sa mère Madeleine est venue donner son consentement. Dorothée a 25 ans. Elle est la fille de Jean Gossé et d’Élisabeth, tous deux domiciliés à Siewiller. Il faut encore déchiffrer les noms de naissance des deux mères.
+
+Sources · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) · [SIE12](https://archives67.alsace.eu/ark:/78665/2091280/img:FRAD067_0098NUM46700070_4) · [SIE17](https://archives67.alsace.eu/ark:/78665/2091273) · [SIE18](https://archives67.alsace.eu/ark:/78665/2091274)
+
+### Deux heures du matin chez les Kling
+
+Le 27 janvier 1814, à deux heures du matin, une fille naît à Siewiller. À dix heures, le charpentier Nicolas Kling la déclare sous le prénom de Marguerite. L’acte donne à sa mère le nom de Dorothée Gosé. Quatre ans plus tard, le même métier et le même nom reviennent pour Catherine. Attention à la ligne suivante de l’index de 1814. Anne Marie est la fille d’André Klopp et de Marie Mohr. Son père est manœuvre.
+
+Sources · [SIE13](https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_3) · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) · [SIE8](https://archives67.alsace.eu/ark:/78665/2091320/img:FRAD067_0098NUM46701260_6) · [SIE15](https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_8) · [SIE16](https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_5)
+
+### Catherine a quatre mois quand son père meurt
+
+Nicolas Kling meurt à Siewiller le 31 mars 1819. Ses deux déclarants sont cordonniers. Ils donnent à ce charpentier de quarante ans une commune de naissance, Petersbach, celle où il vivait à son mariage. Le nom écrit à l’emplacement du père est rayé. Dix-huit ans plus tard, quand Catherine se marie, le maire reprend exactement la date du décès et qualifie Nicolas de journalier. Le métier de charpentier figure dans quatre pièces de son vivant ou du jour de sa mort.
+
+Sources · [SIE10](https://archives67.alsace.eu/ark:/78665/2091588/img:FRAD067_0098NUM46701340_3) · [SIE11](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) · [SIE13](https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_3) · [SIE8](https://archives67.alsace.eu/ark:/78665/2091320/img:FRAD067_0098NUM46701260_6) · [SIE3](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) · [SIE19](https://geo.api.gouv.fr/communes/67370?fields=nom,code,centre)
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 

@@ -395,7 +395,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BG41 | [Antoine Rougé • Les églises de Merlebach, Cahier naborien n° 15, Société d’histoire du Pays naborien](https://www.shpn.fr/histoire_pays_naborien/eglises_merlebach.html) | 0 |
 | SIE1 | [Archives d’Alsace • Siewiller, table des naissances de 1833 à 1842, Nicolas Pfeiffer, ligne 97](https://archives67.alsace.eu/ark:/78665/2091283/dao/0/3) | 3 |
 | SIE2 | [Archives d’Alsace • Siewiller, naissance de Nicolas Pfeiffer, 26 octobre 1839, acte n° 22 en haut à droite](https://archives67.alsace.eu/ark:/78665/2091342/dao/0/8) | 3 |
-| SIE3 | [Archives d’Alsace • Siewiller, mariage de Georges Pfeiffer et Catherine Kling, 1er février 1837, n° 1 à gauche](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) | 3 |
+| SIE3 | [Archives d’Alsace • Siewiller, mariage de Georges Pfeiffer et Catherine Kling, 1er février 1837, n° 1 à gauche](https://archives67.alsace.eu/ark:/78665/2091478/dao/0/3) | 7 |
 | SIE4 | [Archives d’Alsace • Siewiller, table des naissances de 1843 à 1852](https://archives67.alsace.eu/ark:/78665/2091284/dao/0/3) | 0 |
 | SIE5 | [Archives d’Alsace • Siewiller, table des mariages de 1863 à 1872](https://archives67.alsace.eu/ark:/78665/2091286/dao/0/5) | 1 |
 | SIE6 | [Archives d’Alsace • Siewiller, suite de la table des mariages de 1863 à 1872](https://archives67.alsace.eu/ark:/78665/2091286/dao/0/6) | 1 |
@@ -414,7 +414,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | EV19 | [Archives de la Vienne • Trois photos du voyage du maire de Civray à Merlebach, juillet 1946, collection Ginette Marrant, 10 NUM 22 1](https://archives-deux-sevres-vienne.fr/ark:/28387/vta76e67703ad2e9440) | 0 |
 | EV20 | [Benoît Charenton • L’implantation territoriale et administrative des Mosellans évacués, p. 45, note 22, listes 4 M 676 et 4 M 1209](https://fileserver-az.core.ac.uk/download/pdf/199291268.pdf#page=45) | 0 |
 | EV21 | [Archives de la Vienne • Répertoire de la sous-série 22 W et deux listes nominatives](https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_22W) | 0 |
-| SIE7 | [Données géographiques des communes • Veckersviller, Moselle, repère cartographique possible de Weckerswiller](https://geo.api.gouv.fr/communes/57703?fields=centre) | 1 |
+| SIE7 | [Données géographiques des communes • Veckersviller, Moselle, repère cartographique possible de Weckerswiller](https://geo.api.gouv.fr/communes/57703?fields=centre) | 2 |
 | MH10 | [MyHeritage • Arbre d’Eric Thisse, les sept Leydinger associés à Rose Walter, et index français de l’état civil · aperçu de recherche, accès intégral selon abonnement](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List) | 3 |
 | MH11 | [MyHeritage • Arbre d’Eric Thisse, Rose et les six autres Walter ayant pour mère une femme née Bruder · aperçu de recherche, accès intégral selon abonnement](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) | 2 |
 | MH12 | [MyHeritage • Arbres de Mickael Vogt et d’Eric Thisse, les Leydinger et la piste Mohr · aperçu de recherche, accès intégral selon abonnement](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Mohr&qrelatives=List) | 0 |
@@ -1094,6 +1094,21 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | EG5 | [Insee • Fichier des décès de 2001, Alexandre Kaleta n° 9 et Marie Hélène Jeanette Leydinger n° 276](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190558/deces-2001.txt) | 0 |
 | EG6 | [Insee • Code officiel géographique de Saint-Avold, commune 57606](https://www.insee.fr/fr/metadonnees/geographie/commune/57606-saint-avold) | 0 |
 | EG7 | [Insee via Acte-Décès • Mathilde Bossenmeyer, décès à Kaltenhouse le 12 janvier 1994, acte n° 1](https://www.acte-deces.fr/recherche-deces-famille-bossenmeyer) | 0 |
+| SIE8 | [Archives d’Alsace • Siewiller, 4 E 467 /1, naissances de 1818, n° 16, Catherine Kling le 8 novembre, vue 6 en bas à droite](https://archives67.alsace.eu/ark:/78665/2091320/img:FRAD067_0098NUM46701260_6) | 3 |
+| SIE9 | [Archives d’Alsace • Siewiller, 4 E 467 /1, naissances de 1817, Catherine Meyer en novembre, vue 5 en haut à droite](https://archives67.alsace.eu/ark:/78665/2091319/img:FRAD067_0098NUM46701210_5) | 1 |
+| SIE10 | [Archives d’Alsace • Siewiller, 4 E 467 /5, décès de Nicolas Kling le 31 mars 1819, vue 3 en haut à droite](https://archives67.alsace.eu/ark:/78665/2091588/img:FRAD067_0098NUM46701340_3) | 2 |
+| SIE11 | [Archives d’Alsace • Siewiller, 4 E 467 /3, mariage de Jean Nicolas Kling et Dorothée Gossé du 15 mai 1808, vue 6](https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06) | 7 |
+| SIE12 | [Archives d’Alsace • Siewiller, 4 E 467 /7, table des mariages de l’an XI à 1812, Kling et Gossé, vue 4 en bas à droite](https://archives67.alsace.eu/ark:/78665/2091280/img:FRAD067_0098NUM46700070_4) | 2 |
+| SIE13 | [Archives d’Alsace • Siewiller, 4 E 467 /1, naissances de 1814, n° 2, Marguerite Kling le 27 janvier, vue 3 en bas à gauche](https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_3) | 2 |
+| SIE14 | [Archives d’Alsace • Siewiller, 4 E 467 /7, naissances de 1813 à 1822, Catherine et Marguerite Kling, vue 2 à droite](https://archives67.alsace.eu/ark:/78665/2091281/img:FRAD067_0098NUM46700080_2) | 1 |
+| SIE15 | [Archives d’Alsace • Siewiller, 4 E 467 /1, table de 1814, Kling et Klopp, vue 8](https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_8) | 0 |
+| SIE16 | [Archives d’Alsace • Siewiller, 4 E 467 /1, n° 10, Anne Marie Klopp, mars 1814, vue 5 en bas à gauche](https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_5) | 0 |
+| SIE17 | [Archives d’Alsace • Siewiller, registres de la paroisse catholique de 1766 à 1793, 3 E 467 /2](https://archives67.alsace.eu/ark:/78665/2091273) | 1 |
+| SIE18 | [Archives d’Alsace • Siewiller, notice de la paroisse protestante et renvois vers les sept paroisses voisines](https://archives67.alsace.eu/ark:/78665/2091274) | 1 |
+| SIE19 | [Insee et IGN • Petersbach, commune 67370, coordonnées du centre communal](https://geo.api.gouv.fr/communes/67370?fields=nom,code,centre) | 1 |
+| EG8 | [Insee • Fichier des décès de 2008, Juliette Breyer n° 90 et Alfred Georges Walter n° 361](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191225/deces-2008.txt) | 0 |
+| EG9 | [Insee • Fichier des décès de 1989, Louis Leydinger n° 142](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184929/deces-1989.txt) | 0 |
+| EG10 | [Insee • Fichier des décès de 2003, Anne Leydinger n° 316](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190755/deces-2003.txt) | 0 |
 
 ## Pistes annexes
 

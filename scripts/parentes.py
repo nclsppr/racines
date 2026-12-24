@@ -11,8 +11,8 @@ K='Kaltenhouse'
 people=[
  (960001,12,True,'Charles Jacques','LEYDINGER','M',('6 DEC 1906',ST),('6 DEC 1999','Creutzwald'),'','LY20 MV8 CB2 LY8 MID1 LY13','Karl Jakob dans la table. À Merlebach, l’acte n° 23 du 10 avril 1931 le réunit à Emma Houllé. Décédé le jour de ses 93 ans, acte n° 155.'),
  (960002,12,True,'François Adam','LEYDINGER','M',('24 AUG 1908','Roncourt'),('9 FEB 1994','Haguenau'),'','LY22 MV9 LY55 LY58 LY8 MID1','Franz Adam dans la table de Roncourt, acte n° 15. Le relevé du mariage dans le Bas-Rhin désigne Jean et Marguerite Mohr comme parents. Décès n° 94.'),
- (960003,12,True,'Anne','LEYDINGER','F',('23 MAR 1910',ST),('20 SEP 2003','Saint-Avold'),'','LY20 MV10 CB1 LY8 MID1','Anna dans la table de Sainte-Marie. Décès n° 316 à Saint-Avold.'),
- (960004,12,True,'Louis','LEYDINGER','M',('28 OCT 1911',ST),('4 MAY 1989',FM),'','LY20 MV11 CB1 LY8 MID1 LY14','Ludwig dans la table de Sainte-Marie. Le mariage n° 47 de Freyming est l’union probable de ce Louis avec Émilie Kaczmarek. Décès n° 142.'),
+ (960003,12,True,'Anne','LEYDINGER','F',('23 MAR 1910',ST),('20 SEP 2003','Saint-Avold'),'','LY20 MV10 CB1 LY8 MID1 EG10','Anna dans la table de Sainte-Marie. Décès n° 316 à Saint-Avold.'),
+ (960004,12,True,'Louis','LEYDINGER','M',('28 OCT 1911',ST),('4 MAY 1989',FM),'','LY20 MV11 CB1 LY8 MID1 LY14 EG9','Ludwig dans la table de Sainte-Marie. Le mariage n° 47 de Freyming est l’union probable de ce Louis avec Émilie Kaczmarek. Décès n° 142.'),
  (960005,12,True,'Erich','LEYDINGER','M',('13 JUN 1915',ST),('8 DEC 1944','Environs d’Aix-la-Chapelle, Allemagne'),'Militaire incorporé de force','LY84 AE1 CB3 MV12 MV14','Aussi prénommé Erick. Mort pour la France. Le dossier AC 21 P 226629 est conservé par le Service historique de la Défense. Décès transcrit à Puttelange-aux-Lacs.'),
  (960006,960004,True,'Sophie','PORTA','F',('16 NOV 1904','Morsbach'),('8 FEB 1976',FM),'','LY25 MV13 SPT1','Son nom et le mariage du 26 septembre 1927 figurent dans la marge de la naissance de Johann. Le fichier des décès donne le n° 59.'),
  (960007,960005,True,'Emma','RITCHEN','F',('1 JAN 1923',DP),('21 FEB 1953','Sarreguemines'),'','MV14 MV12','Le relevé cite la table de Puttelange, vue 464, et indique un remariage en 1951 avec Charles Videau.'),
@@ -46,7 +46,8 @@ people=[
  (960035,None,False,'Arnaud','','M',None,None,'','LY65','Petit-fils de René. L’avis donne son prénom.'),
  (960036,None,False,'Marie Rose','MOSER','F',None,None,'','LY15 LY16','Épouse d’un Pierre Jean Leydinger le 4 novembre 1949 à Freyming. Le rapprochement avec le garçon né le 1ᵉʳ novembre 1928 reste à vérifier dans le mariage n° 104.'),
  (960037,None,False,'Marcel','LUCAS','M',None,None,'','BR19 BR2','Époux d’une Juliette Breyer le 26 avril 1946 à Merlebach. On cherche la date de naissance de la mariée dans l’acte n° 27.'),
- (960038,None,False,'Émile René','LEYDINGER','M',('16 DEC 1931','Merlebach'),('9 AUG 1982','L’Hôpital'),'','LY7 LY8 LY63 MH10 R1','Frère possible de Lucien. Rien ne dit encore si ses proches l’appelaient René, ni si c’est lui que le journal retrouve en avril 1962.')
+ (960038,None,False,'Émile René','LEYDINGER','M',('16 DEC 1931','Merlebach'),('9 AUG 1982','L’Hôpital'),'','LY7 LY8 LY63 MH10 R1','Frère possible de Lucien. Rien ne dit encore si ses proches l’appelaient René, ni si c’est lui que le journal retrouve en avril 1962.'),
+ (960039,93,False,'Marguerite','KLING','F',('27 JAN 1814','Siewiller (Bas-Rhin)'),None,'','SIE13 SIE14 SIE15 SIE11','Son père Nicolas, charpentier, la déclare à dix heures du matin, huit heures après sa naissance. L’acte n° 2 donne le prénom Dorothée et le nom Gosé pour sa mère.')
 ]
 # Identifiant de famille, époux, épouse, date et lieu, références.
 unions=[

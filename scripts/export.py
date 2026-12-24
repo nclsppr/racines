@@ -103,6 +103,9 @@ death_refs.update({24:['LY26','MV1'],96:['MV24'],97:['GA2'],193:['MV33'],398:['S
 for n in (50,51,102,103,204,205,206,207,412,413,415):
     birth_refs[n]=death_refs[n]=[k for k in ppl[n]['sources'] if k.startswith(('SW','MV'))]
 marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['SW10','SW11'],103:['SW6','SW7'],206:['SW12','SW13','SW14']})
+birth_refs.update({93:['SIE8','SIE14'],186:['SIE10']})
+death_refs.update({185:['SIE3'],186:['SIE10','SIE3']})
+marriage_refs[93]=['SIE11','SIE12']
 month = dict(zip("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
                  "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()))
 month.update(vers='ABT', avant='BEF', après='AFT', entre='BET', et='AND', **{'1er':'1'})
@@ -505,6 +508,10 @@ for n in sorted(ppl):
     if n==1466:occupation('Cultivateur',['BG43'],'1707','Großrosseln (Sarre)')
     if n not in (176,354,708,710) and p.get('occupation') and 'HB'+str(n) in p['sources']:
         occupation(p['occupation'],['HB'+str(n)])
+    if n==184:occupation('Journalier',['SIE3'],'1 FEB 1837','Weckerswiller')
+    if n==186:
+        occupation('Charpentier',['SIE11'],'15 MAY 1808','Petersbach (Bas-Rhin)')
+        occupation('Charpentier',['SIE13','SIE8','SIE10'],'8 NOV 1818','Siewiller (Bas-Rhin)')
     if n==46:occupation('Tailleur de pierre',['KP1'],'6 AUG 1872','Siewiller (Bas-Rhin)')
     if n==90:occupation('Journalier',['VA1','KA1'])
     if n in (92,732,734,1464,1468,2928,2930,2936,5856):
@@ -693,7 +700,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     if i==940017:event('BAPM','OCT 1698',town,['RM15'])
     if i==940019:event('DEAT','27 JUL 1886',town,['KG13'])
     if i==940020:event('DEAT','5 AUG 1887',town,['KG14'])
-    if i==940009:event('DEAT','7 DEC 2008','Freyming-Merlebach',['WA1'])
+    if i==940009:event('DEAT','7 DEC 2008','Freyming-Merlebach',['WA1','EG8'])
     if i==940010:event('DEAT','24 JUL 1962','Freyming',['LY25'])
     extra_unions(i)
     raw(f'1 FAMC @F{f}@')
@@ -702,7 +709,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     cite(refs.split())
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=i>=960025 and not death)
+    person(i,g,s,sex,private=960025<=i<=960038 and not death)
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
@@ -745,7 +752,7 @@ cite(['KP18'])
 person(920001,'Juliette','BREYER','F',private=False)
 extra_unions(920001)
 event('BIRT','9 NOV 1924','Merlebach',['BR2','AN1','AN5'])
-event('DEAT','3 JUL 2008','Creutzwald',['BR7'])
+event('DEAT','3 JUL 2008','Creutzwald',['BR7','EG8'])
 raw('1 FAMC @F920001@')
 text_line(1,'NOTE','La notice de Guillaume la nomme dans le décret de 1927. La notice ne nomme pas sa mère. Mariage à vérifier avec Marcel Lucas en 1946.')
 cite(['BR19','AN1','BR2'])
@@ -1145,7 +1152,7 @@ for child in (691,692,1391):
 assert paths.count(88512)==3 and paths.count(700)==2
 assert '1 MARR' not in records['@F714@']
 assert '2 SURN ROHR' not in records['@I1429@']
-for ch in (25,51,102,103,206,178,356,361,725,90,180,181,360,362,363,98,99,49,2838,337,349,350,85,86,87,171,172,173,174,342,344,345,346,347,348,677,690,692,693,695,708,709,710,1355,1382,1383,2689,2766,5532,11065,22128,354,355,177,771,2,5,6,7,9,10,11,12,14,15,21,22,24,31,39,42,43,44,45,46,48,84,89,91,96,168,169,179,183,192,336,338,358,366,367,384,385,672,676,716,732,734,768,1344,1464):
+for ch in (93,25,51,102,103,206,178,356,361,725,90,180,181,360,362,363,98,99,49,2838,337,349,350,85,86,87,171,172,173,174,342,344,345,346,347,348,677,690,692,693,695,708,709,710,1355,1382,1383,2689,2766,5532,11065,22128,354,355,177,771,2,5,6,7,9,10,11,12,14,15,21,22,24,31,39,42,43,44,45,46,48,84,89,91,96,168,169,179,183,192,336,338,358,366,367,384,385,672,676,716,732,734,768,1344,1464):
     family=records[f'@F{aschild[ch]}@']
     assert family.count('1 MARR')==1
     assert '2 DATE '+datefr(ppl[ch]['wedding'].partition(' à ')[0]) in family

@@ -2609,12 +2609,13 @@
 1 OCCU Maçon
 2 SOUR @SSIE2@
 2 SOUR @SSIE3@
+1 FAMC @F92@
 1 FAMS @F46@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Le mariage le donne natif de Weckerswiller. Il est maçon lorsque naît son fils Nicolas. Il reste à établir que celui-ci est bien le mari de Marguerite Reeb. La carte utilise le centre de Veckersviller, en Moselle, comme repère proba
-2 CONC ble.
-1 SOUR @SSIE7@
+1 NOTE Georges est maçon lors de son mariage puis à la naissance de son fils. Le mariage le dit originaire de Weckerswiller dans la Meurthe. Sur la carte, le repère est celui de Veckersviller, aujourd’hui en Moselle. Le lien avec le taille
+2 CONC ur de pierre de 1872 reste à vérifier.
 1 SOUR @SSIE3@
+1 SOUR @SSIE7@
 1 SOUR @SSIE2@
 1 SOUR @SSIE1@
 1 SOUR @SKP1@
@@ -2624,13 +2625,21 @@
 2 SURN KLING
 1 SEX F
 1 BIRT
-2 DATE 8 NOV 1817
+2 DATE 8 NOV 1818
 2 PLAC Siewiller, Bas-Rhin, France
-2 SOUR @SSIE3@
+2 SOUR @SSIE8@
+2 SOUR @SSIE14@
+1 FAMC @F93@
 1 FAMS @F46@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Née à Siewiller d’après son mariage. La filiation dépend de l’identification de son fils Nicolas avec le tailleur de pierre de 1872.
+1 NOTE Catherine naît à dix heures du matin le 8 novembre 1818. Son père la déclare lui-même. Le registre de 1817 et la table de 1813 à 1822 permettent de distinguer Catherine Kling de Catherine Meyer. Le mariage de 1837 nomme sa mère Do
+2 CONC rothée et donne la date de décès de son père. Le lien entre son fils et le tailleur de pierre de 1872 reste à établir.
+1 SOUR @SSIE8@
+1 SOUR @SSIE14@
 1 SOUR @SSIE3@
+1 SOUR @SSIE10@
+1 SOUR @SSIE11@
+1 SOUR @SSIE9@
 1 SOUR @SSIE2@
 1 SOUR @SSIE1@
 1 SOUR @SKP1@
@@ -3996,6 +4005,85 @@
 1 SOUR @SKP9@
 1 SOUR @SKP7@
 1 SOUR @SKP8@
+0 @I184@ INDI
+1 NAME Jean /PFEIFFER/
+2 GIVN Jean
+2 SURN PFEIFFER
+1 SEX M
+1 OCCU Journalier
+2 DATE 1 FEB 1837
+2 PLAC Weckerswiller
+2 SOUR @SSIE3@
+1 FAMS @F92@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Journalier domicilié à Weckerswiller, âgé de 67 ans à la lecture du mariage de Georges en 1837.
+1 SOUR @SSIE3@
+0 @I185@ INDI
+1 NAME Catherine /SCHNEIDER/
+2 GIVN Catherine
+2 SURN SCHNEIDER
+1 SEX F
+1 DEAT
+2 DATE 9 AUG 1817
+2 PLAC Weckerswiller
+2 SOUR @SSIE3@
+1 FAMS @F92@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Le mariage de son fils la dit décédée à Weckerswiller. La date lue dans cet acte est à vérifier dans le registre des décès.
+1 SOUR @SSIE3@
+1 SOUR @SSIE7@
+0 @I186@ INDI
+1 NAME Jean Nicolas /KLING/
+2 GIVN Jean Nicolas
+2 SURN KLING
+1 SEX M
+1 BIRT
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SSIE10@
+1 DEAT
+2 DATE 31 MAR 1819
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE10@
+2 SOUR @SSIE3@
+1 OCCU Charpentier
+2 DATE 15 MAY 1808
+2 PLAC Petersbach, Bas-Rhin, France
+2 SOUR @SSIE11@
+1 OCCU Charpentier
+2 DATE 8 NOV 1818
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE13@
+2 SOUR @SSIE8@
+2 SOUR @SSIE10@
+1 FAMC @F186@
+1 FAMS @F93@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Jean Nicolas au mariage, puis Nicolas à la naissance de ses filles et au décès. Il habite Petersbach en 1808 puis Siewiller. Le décès le dit âgé de quarante ans. Le nom commencé à la case du père a été rayé. Les parents vien
+2 CONC nent de son mariage.
+1 SOUR @SSIE11@
+1 SOUR @SSIE12@
+1 SOUR @SSIE13@
+1 SOUR @SSIE8@
+1 SOUR @SSIE10@
+1 SOUR @SSIE3@
+1 SOUR @SSIE19@
+0 @I187@ INDI
+1 NAME Dorothée /GOSSÉ/
+2 GIVN Dorothée
+2 SURN GOSSÉ
+1 SEX F
+1 FAMC @F187@
+1 FAMS @F93@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Âgée de 25 ans à son mariage en 1808. En 1814, à la naissance de Marguerite, on lit Dorothée Gosé. Le prénom porté dans la case de la mère en 1818 est moins clair. En 1837, Dorothée est présente au mariage de Catherine à Siew
+2 CONC iller.
+1 SOUR @SSIE11@
+1 SOUR @SSIE12@
+1 SOUR @SSIE13@
+1 SOUR @SSIE8@
+1 SOUR @SSIE3@
+1 SOUR @SSIE17@
+1 SOUR @SSIE18@
 0 @I192@ INDI
 1 NAME Pierre /LEIDINGER/
 2 GIVN Pierre
@@ -5962,6 +6050,40 @@
 1 SOUR @SBG4@
 1 SOUR @SBG1@
 1 SOUR @SKP9@
+0 @I372@ INDI
+1 NAME Jean Nicolas /KLING/
+2 GIVN Jean Nicolas
+2 SURN KLING
+1 SEX M
+1 FAMS @F186@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Déjà décédé lorsque son fils, qui porte ses deux prénoms, se marie en mai 1808. Le mois de nivôse est indiqué dans le mariage.
+1 SOUR @SSIE11@
+0 @I373@ INDI
+1 NAME Madeleine
+2 GIVN Madeleine
+1 SEX F
+1 FAMS @F186@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE La mère de Jean Nicolas est présente et consent au mariage de son fils en 1808. Le nom qui suit Madeleine est difficile à lire. À comparer au baptême de son fils à Petersbach.
+1 SOUR @SSIE11@
+0 @I374@ INDI
+1 NAME Jean /GOSSÉ/
+2 GIVN Jean
+2 SURN GOSSÉ
+1 SEX M
+1 FAMS @F187@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Réside à Siewiller. Il est présent au mariage de Dorothée et consent à l’union.
+1 SOUR @SSIE11@
+0 @I375@ INDI
+1 NAME Élisabeth
+2 GIVN Élisabeth
+1 SEX F
+1 FAMS @F187@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Mère de Dorothée selon le mariage de 1808. La lecture de son nom de naissance reste à vérifier dans les registres de la paroisse.
+1 SOUR @SSIE11@
 0 @I384@ INDI
 1 NAME Pierre /LEIDINGER/
 2 GIVN Pierre
@@ -16222,6 +16344,7 @@
 2 DATE 7 DEC 2008
 2 PLAC Freyming-Merlebach
 2 SOUR @SWA1@
+2 SOUR @SEG8@
 1 FAMC @F13@
 2 STAT challenged
 1 NOTE Décès n° 361 de 2008. Comparer les noms des parents avec ceux du mariage de Rose.
@@ -16434,6 +16557,7 @@
 2 SOUR @SCB1@
 2 SOUR @SLY8@
 2 SOUR @SMID1@
+2 SOUR @SEG10@
 1 DEAT
 2 DATE 20 SEP 2003
 2 PLAC Saint-Avold
@@ -16442,6 +16566,7 @@
 2 SOUR @SCB1@
 2 SOUR @SLY8@
 2 SOUR @SMID1@
+2 SOUR @SEG10@
 1 FAMC @F12@
 2 STAT challenged
 1 NOTE Anna dans la table de Sainte-Marie. Décès n° 316 à Saint-Avold.
@@ -16450,6 +16575,7 @@
 1 SOUR @SCB1@
 1 SOUR @SLY8@
 1 SOUR @SMID1@
+1 SOUR @SEG10@
 0 @I960004@ INDI
 1 NAME Louis /LEYDINGER/
 2 GIVN Louis
@@ -16464,6 +16590,7 @@
 2 SOUR @SLY8@
 2 SOUR @SMID1@
 2 SOUR @SLY14@
+2 SOUR @SEG9@
 1 DEAT
 2 DATE 4 MAY 1989
 2 PLAC Freyming-Merlebach
@@ -16473,6 +16600,7 @@
 2 SOUR @SLY8@
 2 SOUR @SMID1@
 2 SOUR @SLY14@
+2 SOUR @SEG9@
 1 FAMC @F12@
 2 STAT challenged
 1 FAMS @F960012@
@@ -16483,6 +16611,7 @@
 1 SOUR @SLY8@
 1 SOUR @SMID1@
 1 SOUR @SLY14@
+1 SOUR @SEG9@
 0 @I960005@ INDI
 1 NAME Erich /LEYDINGER/
 2 GIVN Erich
@@ -17153,6 +17282,24 @@
 1 SOUR @SLY63@
 1 SOUR @SMH10@
 1 SOUR @SR1@
+0 @I960039@ INDI
+1 NAME Marguerite /KLING/
+2 GIVN Marguerite
+2 SURN KLING
+1 SEX F
+1 BIRT
+2 DATE 27 JAN 1814
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE13@
+2 SOUR @SSIE14@
+2 SOUR @SSIE15@
+2 SOUR @SSIE11@
+1 FAMC @F93@
+1 NOTE Son père Nicolas, charpentier, la déclare à dix heures du matin, huit heures après sa naissance. L’acte n° 2 donne le prénom Dorothée et le nom Gosé pour sa mère.
+1 SOUR @SSIE13@
+1 SOUR @SSIE14@
+1 SOUR @SSIE15@
+1 SOUR @SSIE11@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -17262,6 +17409,7 @@
 2 DATE 3 JUL 2008
 2 PLAC Creutzwald
 2 SOUR @SBR7@
+2 SOUR @SEG8@
 1 FAMC @F920001@
 1 NOTE La notice de Guillaume la nomme dans le décret de 1927. La notice ne nomme pas sa mère. Mariage à vérifier avec Marcel Lucas en 1946.
 1 SOUR @SBR19@
@@ -19965,11 +20113,16 @@
 2 SOUR @SSIE3@
 2 NOTE Le mariage est établi. Le fils de ces époux reste à identifier avec le tailleur de pierre de 1872.
 1 NOTE Le fils Nicolas né en 1839 reste à identifier avec le père d’Anne Catherine en 1872.
-1 SOUR @SSIE7@
 1 SOUR @SSIE3@
+1 SOUR @SSIE7@
 1 SOUR @SSIE2@
 1 SOUR @SSIE1@
 1 SOUR @SKP1@
+1 SOUR @SSIE8@
+1 SOUR @SSIE14@
+1 SOUR @SSIE10@
+1 SOUR @SSIE11@
+1 SOUR @SSIE9@
 0 @F48@ FAM
 1 HUSB @I96@
 1 WIFE @I97@
@@ -20363,6 +20516,31 @@
 1 SOUR @SBG1@
 1 SOUR @SBG2@
 1 SOUR @SBG40@
+0 @F92@ FAM
+1 HUSB @I184@
+1 WIFE @I185@
+1 CHIL @I92@
+1 SOUR @SSIE3@
+1 SOUR @SSIE7@
+0 @F93@ FAM
+1 HUSB @I186@
+1 WIFE @I187@
+1 CHIL @I960039@
+1 CHIL @I93@
+1 MARR
+2 DATE 15 MAY 1808
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SSIE11@
+2 SOUR @SSIE12@
+1 SOUR @SSIE11@
+1 SOUR @SSIE12@
+1 SOUR @SSIE13@
+1 SOUR @SSIE8@
+1 SOUR @SSIE10@
+1 SOUR @SSIE3@
+1 SOUR @SSIE19@
+1 SOUR @SSIE17@
+1 SOUR @SSIE18@
 0 @F96@ FAM
 1 HUSB @I192@
 1 WIFE @I193@
@@ -20905,6 +21083,16 @@
 1 SOUR @SBG40@
 1 SOUR @SBG2@
 1 SOUR @SBG4@
+0 @F186@ FAM
+1 HUSB @I372@
+1 WIFE @I373@
+1 CHIL @I186@
+1 SOUR @SSIE11@
+0 @F187@ FAM
+1 HUSB @I374@
+1 WIFE @I375@
+1 CHIL @I187@
+1 SOUR @SSIE11@
 0 @F192@ FAM
 1 HUSB @I384@
 1 WIFE @I385@
@@ -26919,4 +27107,49 @@
 0 @SEG7@ SOUR
 1 TITL Insee via Acte-Décès • Mathilde Bossenmeyer, décès à Kaltenhouse le 12 janvier 1994, acte n° 1
 1 NOTE https://www.acte-deces.fr/recherche-deces-famille-bossenmeyer
+0 @SSIE8@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 467 /1, naissances de 1818, n° 16, Catherine Kling le 8 novembre, vue 6 en bas à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091320/img:FRAD067_0098NUM46701260_6
+0 @SSIE9@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 467 /1, naissances de 1817, Catherine Meyer en novembre, vue 5 en haut à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091319/img:FRAD067_0098NUM46701210_5
+0 @SSIE10@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 467 /5, décès de Nicolas Kling le 31 mars 1819, vue 3 en haut à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091588/img:FRAD067_0098NUM46701340_3
+0 @SSIE11@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 467 /3, mariage de Jean Nicolas Kling et Dorothée Gossé du 15 mai 1808, vue 6
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091449/img:FRAD067_0098NUM46700810_06
+0 @SSIE12@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 467 /7, table des mariages de l’an XI à 1812, Kling et Gossé, vue 4 en bas à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091280/img:FRAD067_0098NUM46700070_4
+0 @SSIE13@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 467 /1, naissances de 1814, n° 2, Marguerite Kling le 27 janvier, vue 3 en bas à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_3
+0 @SSIE14@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 467 /7, naissances de 1813 à 1822, Catherine et Marguerite Kling, vue 2 à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091281/img:FRAD067_0098NUM46700080_2
+0 @SSIE15@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 467 /1, table de 1814, Kling et Klopp, vue 8
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_8
+0 @SSIE16@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 4 E 467 /1, n° 10, Anne Marie Klopp, mars 1814, vue 5 en bas à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091316/img:FRAD067_0098NUM46701060_5
+0 @SSIE17@ SOUR
+1 TITL Archives d’Alsace • Siewiller, registres de la paroisse catholique de 1766 à 1793, 3 E 467 /2
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091273
+0 @SSIE18@ SOUR
+1 TITL Archives d’Alsace • Siewiller, notice de la paroisse protestante et renvois vers les sept paroisses voisines
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091274
+0 @SSIE19@ SOUR
+1 TITL Insee et IGN • Petersbach, commune 67370, coordonnées du centre communal
+1 NOTE https://geo.api.gouv.fr/communes/67370?fields=nom,code,centre
+0 @SEG8@ SOUR
+1 TITL Insee • Fichier des décès de 2008, Juliette Breyer n° 90 et Alfred Georges Walter n° 361
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191225/deces-2008.txt
+0 @SEG9@ SOUR
+1 TITL Insee • Fichier des décès de 1989, Louis Leydinger n° 142
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184929/deces-1989.txt
+0 @SEG10@ SOUR
+1 TITL Insee • Fichier des décès de 2003, Anne Leydinger n° 316
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190755/deces-2003.txt
 0 TRLR
