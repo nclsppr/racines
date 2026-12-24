@@ -6,7 +6,7 @@ function go(n){
  $('#title').innerHTML=['L’arbre de <em>Nicolas Pieper</em>','Les <em>familles</em>','L’atlas <em>familial</em>','Au fil <em>du temps</em>','L’album <em>de famille</em>','Le carnet <em>de recherche</em>'][n];
  $('#sub').innerHTML=[`<button data-act="search">${ic('people')} <b>${people.length}</b> fiches</button><button data-act="about">${ic('layers')} <b>18</b> générations*</button><button data-nav="2">${ic('pin')} <b>${Object.keys(towns).length}</b> lieux</button>`,familyTab?'Récits de famille et pistes de recherche':'Nicolas, ses trois sœurs et leurs familles',Object.keys(towns).length+' lieux de naissance ou de décès','Les dates de l’ascendance, des plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives][n]():'';
- if(n===0){renderTree();if(!thumbs){thumbs=`<div class="trailers"><button class="sheet trailer" data-act="story">${img('mine','Évocation de la mine')}<div><div class="eyebrow">Récit · 1962</div><h3>Les emmurés de Merlebach</h3><span class="sm">L’histoire de Lucien Leydinger</span></div></button><button class="sheet trailer" data-album="1">${art(2)}<div><div class="eyebrow">Les métiers</div><h3>De fil en aiguille</h3><span class="sm">14 scènes illustrées</span></div></button><button class="sheet trailer" data-album="2">${img('3-0','Auguste Pieper')}<div><div class="eyebrow">L’album</div><h3>Visages de famille</h3><span class="sm">9 photos d’époque</span></div></button></div><p class="sm mt">* Profondeur maximale avec les pistes. Les rattachements de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').innerHTML=thumbs}}
+ if(n===0){renderTree();if(!thumbs){thumbs=`<div class="trailers"><button class="sheet trailer" data-act="story">${img('mine','Évocation de la mine')}<div><div class="eyebrow">Récit · 1962</div><h3>Les emmurés de Merlebach</h3><span class="sm">L’histoire de Lucien Leydinger</span></div></button><button class="sheet trailer" data-album="1">${art(2)}<div><div class="eyebrow">Les métiers</div><h3>De fil en aiguille</h3><span class="sm">${jobs.length} fiches métiers</span></div></button><button class="sheet trailer" data-album="2">${img('3-0','Auguste Pieper')}<div><div class="eyebrow">L’album</div><h3>Visages de famille</h3><span class="sm">${gallery.length} photographies</span></div></button></div><p class="sm mt">* Profondeur maximale avec les pistes. Les rattachements de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').innerHTML=thumbs}}
  if(n===2)mapInit();window.scrollTo(0,0);
 }
 function expand(on){document.body.classList.toggle('expanded',on);$('#expand').innerHTML=ic(on?'x':'expand');$('#expand').ariaLabel=on?'Réduire la vue':'Plein écran';$('#expand').title=$('#expand').ariaLabel}
@@ -52,7 +52,7 @@ document.addEventListener('input',ev=>{if(ev.target.id==='filter')$$('#sources .
 document.addEventListener('keydown',ev=>{
  if(ev.target.id==='q'&&ev.key==='Enter'){ev.preventDefault();return $('#results button')?.click()}
  if(ev.target.matches('input,textarea,select'))return;
- if(A.open){if(A.classList.contains('photo')&&['ArrowRight','ArrowLeft'].includes(ev.key))light((+A.dataset.photo+(ev.key==='ArrowRight'?1:8))%9);return}
+ if(A.open){if(A.classList.contains('photo')&&['ArrowRight','ArrowLeft'].includes(ev.key))light(photoIndex(+A.dataset.photo+(ev.key==='ArrowRight'?1:-1)));return}
  if(ev.key==='/'){ev.preventDefault();search()}
  if(ev.key==='Escape')expand(false);
  if(ev.target.matches('.sector')&&['Enter',' '].includes(ev.key)){ev.preventDefault();ev.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
@@ -60,3 +60,16 @@ document.addEventListener('keydown',ev=>{
 A.onclick=ev=>{if(ev.target===A)A.close()};
 for(let k of Object.keys(images).filter(k=>k.startsWith('metier-')))document.documentElement.style.setProperty('--'+k,'url("'+images[k]+'")');
 go(0);
+
+// Les liens vers un dossier ouvrent la bonne rubrique, y compris hors ligne.
+function openReference(){
+ const key=location.hash.slice(1);
+ if(key==='lucien'){album=0; go(4); story(); return}
+ if(key==='dossiers'||Object.hasOwn(dossiers,key)){
+   familyTab=1;
+   go(1);
+   if(key!=='dossiers')dossier(key);
+ }
+}
+window.addEventListener('hashchange',openReference);
+openReference();

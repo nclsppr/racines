@@ -48,6 +48,12 @@ dialog::backdrop{background:#10292288;backdrop-filter:blur(4px)}body:has(dialog[
 #page{min-height:53vh}.trio,.atlas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.pad{padding:clamp(17px,2.1vw,36px)}.art{display:block;aspect-ratio:1.5;width:100%;background-repeat:no-repeat;background-size:cover;background-position:center;background-color:#ded5bd}
 .trailer .art{width:35%;height:100%;background-size:cover!important;background-position:center}.trailer small{display:block}.job,.essay{flex-direction:column;text-align:left;overflow:hidden;align-items:stretch;justify-content:flex-start;gap:0}.job div{padding:19px}.job h3{margin-bottom:3px}.trio button.sheet,.feature,.trailer{transition:box-shadow .2s,transform .2s}.trio button.sheet:hover,.feature:hover,.trailer:hover{transform:translateY(-2px);box-shadow:0 6px 12px #29281c0e}
 .gallery img{width:100%;aspect-ratio:1.25;object-fit:cover;object-position:50% 30%}
+.mine-photos{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.mine-photos small,.photo-credit{display:block;margin-top:8px;line-height:1.65}
+.mine-photos a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;font-size:14px;line-height:1.5}
+.mine-photos .icon{width:15px;height:15px}
+.mine-site{margin-top:22px}.mine-site button{display:block;cursor:zoom-in;border-radius:10px}
+.mine-site .cover{height:auto;margin:0}.mine-site figcaption{margin-top:10px;font-size:14px;line-height:1.5}
 .feature{display:grid;grid-template-columns:1.25fr 1fr;width:100%;text-align:left;overflow:hidden;margin-top:18px}.feature img{width:100%;height:100%;object-fit:cover}.feature h2{font-size:clamp(36px,3.8vw,68px);margin:16px 0}.feature p,.lead{font:400 23px/1.35 NR}.cover,.original{display:block;width:100%;border-radius:10px;margin-bottom:13px}.original{object-fit:contain;max-height:60dvh;background:#f4efe4}.photo,.story{width:min(780px,94vw)}blockquote{font:400 italic 26px/1.32 NR;color:#844c28;border-left:2px solid #ae733d;padding-left:22px;margin:21px 0}blockquote small{font:13px DM;display:block;margin-top:8px}.lead{margin:24px 0 13px}.story p:not(.lead){font-size:16px;line-height:1.65}
 .siblings{display:flex;justify-content:center;align-items:center;gap:clamp(10px,4vw,85px);border-bottom:1px solid #c9c4ae;margin:0 auto 30px;padding:13px 0;width:90%;font:500 clamp(20px,2vw,34px) NR}.siblings button{font:inherit}.fam{overflow:hidden;position:relative}.fam .hint{border-top:1px solid var(--line);margin:17px 0 6px;padding-top:16px}.child{display:flex;justify-content:space-between;padding:9px 0;align-items:center}.child b{font:500 22px NR}.nico{display:flex;gap:24px;align-items:center;overflow:hidden}.nico .art{width:32%;max-width:275px;align-self:stretch}.nico h2{margin-top:9px}.spot{outline:2px solid var(--gold);outline-offset:3px}
 #page .sel{background:var(--sheet);height:42px;font-size:14px}.timeline{max-width:940px}.timeline button{display:grid;grid-template-columns:160px 2px 1fr 30px;gap:26px;text-align:left;width:100%;padding-inline:26px}.timeline button span{text-align:right;font-size:14px}.timeline button>i{height:100%;position:relative}.timeline i:after{content:'';position:absolute;top:calc(50% - 6px);left:-5px;width:12px;height:12px;background:inherit;border-radius:50%}.timeline button>div{padding-block:14px;border-bottom:1px solid var(--line)}.timeline h3{margin-top:4px}.timeline button:hover{background:#fbf8ee}.essay h3{margin:13px 0 9px;font-size:26px}.essay p{font-size:14px;color:var(--muted)}.issue{padding:17px 0;border-bottom:1px solid var(--line)}.issue p{margin:6px 0}
@@ -81,3 +87,10 @@ nav{display:flex;gap:0;position:fixed;inset:auto 0 0;background:#fffef9;height:c
 .prints button{flex-direction:column;justify-content:flex-start;align-items:flex-start;text-align:left}
 .prints img{width:100%;height:auto;border-radius:8px}
 #results [data-dossier] .icon:first-child,#profile [data-dossier] .icon:first-child{color:var(--gold);flex-shrink:0}
+.act-art{display:flex;width:100%;aspect-ratio:1.5;align-items:center;justify-content:center;flex-direction:column;gap:8px;background:#eee7d6;color:var(--tea);outline:1px solid #aa8d5380;outline-offset:-12px}
+.act-art b{font:500 clamp(20px,2.1vw,36px) var(--serif)}
+.act-art .icon{width:28px;height:28px}
+.kin .essay .under{margin-top:20px}
+.passage .prints img{aspect-ratio:1.55;object-fit:contain;background:var(--cream)}
+.passage .prints small{text-align:left}
+.passage .prints button{min-width:0}

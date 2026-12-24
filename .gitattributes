@@ -1,0 +1,3 @@
+# Les deux formats d’échange conservent leurs fins de lignes CRLF.
+exports/*.ged -text whitespace=cr-at-eol
+exports/*.csv -text whitespace=cr-at-eol

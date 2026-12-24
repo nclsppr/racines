@@ -2,23 +2,25 @@
 
 Née le 30 janvier 1928, Marguerite Yvette Breyer est morte le 16 octobre 1997 à Forbach, à 69 ans. Le fichier Insee donne le numéro d’acte **379**. Le tableau familial place son mariage avec Friederic Guillaume Nicolas Pieper, dit Willy, le 27 août 1952 à Merlebach.
 
-## Pourquoi vérifier deux registres
+## Merlebach, le registre retrouvé
 
-La ligne de 1997 porte « 57240 FREYMING-MERLEBACH ». Ce nom apparaît après la [fusion officialisée le 11 février 1971](https://www.freyming-merlebach.fr/Ville/Une-ville-son-histoire/Bienfaits-fusion.html). Il faut donc vérifier les anciennes communes de Freyming et de Merlebach pour retrouver la naissance de 1928. Le lieu du mariage ne suffit pas à identifier le registre de naissance.
+La [table des naissances, cote 9 NUM /8E462, vue 257](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) donne **Marguerite Ivette Breyer**, le 30 janvier 1928, **n° 24**. Le prénom s’écrit avec un I. La [table des mariages, vue 503](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/503) réunit **Frédéric Pieper et Yvette Breyer** le 27 août 1952, **n° 80**. Les deux actes sont à chercher à Merlebach.
+
+Le code 57240 du fichier Insee correspond à Freyming-Merlebach après la [fusion officialisée le 11 février 1971](https://www.freyming-merlebach.fr/Ville/Une-ville-son-histoire/Bienfaits-fusion.html). Les tables permettent de distinguer les deux communes d’origine. Elles ne donnent pas les parents d’Yvette.
 
 La [notice de Marguerite publiée par Libra Memoria](https://www.libramemoria.com/defunts/breyer-marguerite/c2bd9a6f769c4399ade4dd0b4bdc4189) reprend explicitement le [fichier Insee de 1997](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185942/deces-1997.txt). Elle ne donne aucun parent. Il en va de même des notices de [Willy](https://www.libramemoria.com/defunts/pieper-friederic/a8a7f83a709445f88c6e213e1881e862) et de [Gérard](https://www.libramemoria.com/defunts/pieper-gerard/723603985c584c4ca5f65e83b6c13a33) tirées du même fichier pour les années correspondantes.
 
 ## Trois actes à croiser
 
 1. [Forbach, décès n° 379 du 16 octobre 1997](https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html). Choisir « Copie intégrale », puis « Autre lien » et préciser « petit-fils ». Relever les noms des parents tels que le déclarant les a indiqués.
-2. [Freyming-Merlebach, naissance du 30 janvier 1928](https://www.freyming-merlebach.fr/Votre-mairie/Vos-demarches/Etat-Civil-Population-Elections/Naissances.html). Demander la copie intégrale avec les mentions marginales. Contrôler le mariage de 1952 pour lever une éventuelle homonymie.
-3. [Mairie de Freyming-Merlebach](https://www.freyming-merlebach.fr/), mariage du 27 août 1952 à Merlebach selon le tableau familial. Relever les parents des deux époux, leurs métiers et leurs domiciles. Si des divergences apparaissent, conserver chaque forme du nom avec sa source.
+2. [Freyming-Merlebach, naissance n° 24 du 30 janvier 1928](https://www.freyming-merlebach.fr/Votre-mairie/Vos-demarches/Etat-Civil-Population-Elections/Naissances.html). Demander la copie intégrale avec les mentions marginales. Contrôler le mariage de 1952 pour lever une éventuelle homonymie.
+3. [Mairie de Freyming-Merlebach](https://www.freyming-merlebach.fr/), mariage n° 80 du 27 août 1952 à Merlebach. Relever les parents des deux époux, leurs métiers et leurs domiciles. Si des divergences apparaissent, conserver chaque forme du nom avec sa source.
 
 ## Brouillon pour la naissance • Aucun envoi effectué
 
 Madame, Monsieur,
 
-Je recherche l’acte de naissance de ma grand-mère Marguerite Yvette Breyer, née le 30 janvier 1928. Le fichier Insee indique Freyming-Merlebach, nom de la commune après la fusion de 1971. Pourriez-vous vérifier les anciens registres de Freyming et de Merlebach et m’indiquer comment recevoir une copie intégrale avec mentions marginales ?
+Je recherche l’acte de naissance de ma grand-mère Marguerite Yvette Breyer, née le 30 janvier 1928. La table de Merlebach donne Marguerite Ivette Breyer, n° 24 (AD Moselle, 9 NUM /8E462, vue 257). Pourriez-vous m’indiquer comment recevoir une copie intégrale avec les mentions marginales ?
 
 Selon les documents familiaux, elle a épousé Friederic Guillaume Nicolas Pieper le 27 août 1952 à Merlebach. Elle est décédée le 16 octobre 1997 à Forbach.
 
@@ -32,10 +34,18 @@ Nicolas Pieper
 
 Deux foyers Breyer sont documentés dans des arbres collaboratifs pour cette période. Aucun des relevés consultés ne les relie à Marguerite Yvette. Ces exemples montrent le risque d’une attribution par simple proximité géographique.
 
-- [Guillaume Breyer et Marie Kupper](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&oc=1&p=marie) se seraient mariés le 2 juin 1920 à Merlebach. [Une seconde fiche](https://gw.geneanet.org/alainmada?lang=fr&n=kupper&oc=1&p=marie) reprend le même couple.
+- [Guillaume Breyer et Marie Kupper](https://gw.geneanet.org/ejacobs?lang=fr&n=kupper&oc=1&p=marie) renvoient au même mariage n° 39 du 2 juin 1920 à Merlebach, sous [Breyer](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) et sous [Kupper](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228). [Une seconde fiche](https://gw.geneanet.org/alainmada?lang=fr&n=kupper&oc=1&p=marie) reprend le même couple.
 - [Jacques Breyer et Marie Muller](https://gw.geneanet.org/breyer1955?lang=fr&n=muller&p=marie) se seraient mariés le 18 février 1924 en Sarre. [Une autre transcription](https://gw.geneanet.org/ddherin?lang=fr&n=muller&oc=1&p=marie) donne Ludweiler. Les deux indiquent que Marie est décédée le 9 septembre 1947 à Merlebach.
 
 Les [index des décès de la famille Breyer](https://www.acte-deces.fr/recherche-deces-famille-breyer) contiennent d’autres naissances à Merlebach. Le patronyme, la commune et l’âge ne permettent pas d’en déduire une fratrie.
+
+### Deux entrées pour un décès
+
+Le décès du 9 septembre 1947 porte le numéro 74 sous [Marie Breyer](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/517) et sous [Marie Muller](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/538). Ce rapprochement appuie la piste Breyer–Muller. L’acte reste nécessaire pour connaître le prénom de l’époux. Il serait imprudent d’attribuer ce décès à la [Marie Breyer née le 3 avril 1921](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/196). Le même double classement se retrouve pour Marguerite Muller, mère de Willy, inscrite aussi sous [Pieper](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/541) le 8 janvier 1951, n° 9.
+
+Le [registre de 1899](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) donne les parents de Maria Kupper, Nikolaus Kupper et Anna Pfeiffer. La marge fixe son décès au 4 juin 1971. On retrouve le couple au [mariage du 12 avril 1894](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18), avec [les signatures](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/19). Cette filiation est celle de Maria. Le lien avec Yvette reste ouvert.
+
+[Lire les pistes concernant Juliette et Catherine Irène](https://racines.pieper.fr/#breyer) · [Retrouver Yvette et Micheline à Sainte-Barbe](https://racines.pieper.fr/#yvette)
 
 ## Autre indice sur Willy
 

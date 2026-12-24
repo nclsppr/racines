@@ -43,14 +43,14 @@ function profile(){
  ${tag(p)?`<div class="alert">${tag(p)}${p.fragile?' · Le mariage attribué à Mayeten vers 1560 la ferait se marier vers dix ans.':p.hyp?' · Toute cette lignée dépend de ses parents présumés.':''}</div>`:''}
  ${details?'<div class="events">'+details+'</div>':''}
  ${selected===6?`<button class="btn wide mt" data-act="story">Merlebach, avril 1962 ${ic('arrow')}</button>`:''}
- ${dossierLinks(selected)}
  ${pair.length?`<div class="group"><div class="hint">${selected===7?'Parents présumés':'Parents'}</div>${pair.map(i=>member(P[i])).join('')}</div>`:`<p class="sm mt">${p.father||p.mother?'Pistes masquées.':'Parents non identifiés dans les sources réunies.'}</p>`}
  ${drill?`<button class="btn wide" data-center="${selected}">${ic('center')} Explorer cette ascendance</button>`:''}
+ ${dossierLinks(selected)}
  ${spouses.length?`<div class="group"><div class="hint">${c.some(i=>P[i].wedding)||[6,7].includes(selected)?'Union':'Autre parent'}</div>${spouses.map(i=>member(P[i])).join('')}</div>`:''}
  ${c.length?`<div class="group"><div class="hint">Vers Nicolas</div>${c.map(i=>member(P[i])).join('')}<button class="under mt" data-act="path">Voir le chemin complet ${ic('arrow')}</button></div>`:''}
  ${p.note&&selected!==1?`<p class="sm mt">${e(p.note)}</p>`:''}
- ${gallery.some(r=>r[2]===selected)?`<button data-photos="${selected}" class="under mt">${ic('camera')} Photos de famille</button>`:''}
- ${jobs.some(j=>j[2].includes(selected))?`<button class="under mt" style="margin-right:12px" data-job="${jobs.findIndex(j=>j[2].includes(selected))}">${ic('book')} ${selected===1?'Ingénieur en informatique et manager':'Métier illustré'}</button>`:''}
+ ${gallery.some(r=>r[2]===selected)?`<button data-photos="${selected}" class="under mt">${ic('camera')} Dans l’album</button>`:''}
+ ${jobs.some(j=>j[2].includes(selected))?`<button class="under mt" style="margin-right:12px" data-job="${jobs.findIndex(j=>j[2].includes(selected))}">${ic('book')} ${selected===1?'Ingénieur en informatique et manager':'Dans les métiers'}</button>`:''}
  <button data-source="${selected}" class="pill wide mt">${ic('file')} Consulter les sources (${p.sources.length}) ${ic('next')}</button>
  </div>`;$('#profile').scrollTop=0;
 }

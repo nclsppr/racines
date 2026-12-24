@@ -12,10 +12,13 @@ const dossiers = {
        ['BR2','BR8','BR1']],
       ['Deux filles de 1928',
        'Sur la photo de classe de l’école Sainte-Barbe, la famille a reconnu Yvette Breyer et Micheline Pieper. Elles ont moins de deux mois d’écart. Elles se retrouvent sur le cliché de la communion solennelle du 9 juin 1941 à Merlebach. Yvette a treize ans. La photo de classe, elle, ne porte pas de date connue.',
-       ['D2','BR9'], [7,8]],
+       ['D2','BR9','PP4'], [7,8]],
+      ['L’école dans la cité',
+       'La construction de la cité Sainte-Barbe commence en 1905. Pour retrouver le quartier des deux écolières, on peut comparer les vues de Sainte-Barbe et du Hochwald réunies par les Houillères. Seule la vue du Hochwald est datée, vers 1920. Le fonds de Daniel Delboy conserve aussi une photographie de l’école prise entre 1920 et 1930, avant la scolarité des deux amies.',
+       ['MIN1','MIN4']],
       ['Comment Yvette est devenue la tante de Micheline',
        'Auguste Pieper et Marguerite Muller ont notamment deux fils, Auguste et Guillaume, dit Willy. Le premier épouse Madeleine Babilon le 9 mai 1927 à Merlebach. Leur fille Micheline est donc la nièce de Willy. Le 27 août 1952, Yvette épouse Willy et devient la tante par alliance de sa camarade. La table de Merlebach réunit « Pieper Frédéric » et « Breyer Yvette » sous le numéro 80.',
-       ['D','BR9','BR3','B']],
+       ['D','BR9','BR3','B','PP2','PP3']],
       ['Chez Willy et Yvette',
        'Le tableau familial recense quatre enfants, deux filles et deux garçons. Gérard, le dernier, est le père de Nicolas. Son avis de décès de 2016 mentionne bien un frère et plusieurs sœurs. Une autre photographie montre Willy devant son magasin avec Maria, sa sœur. Albert, le frère de Micheline, a fait son apprentissage chez son oncle.',
        ['B','F','BR9']],
@@ -26,7 +29,7 @@ const dossiers = {
   },
   breyer: {
     title: 'Les Breyer de Merlebach',
-    subtitle: 'Trois naissances et un mariage à comparer avant de reconstituer la fratrie.',
+    subtitle: 'Deux couples et plusieurs homonymes dans les registres de la commune.',
     ids: [5], research: true,
     sections: [
       ['Les parents d’Yvette restent à identifier',
@@ -34,7 +37,16 @@ const dossiers = {
        ['BR2','BR3']],
       ['Guillaume Breyer et Marie Kupper',
        'À Merlebach, les entrées Breyer et Kupper renvoient toutes deux au mariage n° 39 du 2 juin 1920. Il s’agit du même événement classé aux deux noms. Le mariage précède la naissance d’Yvette de près de huit ans. Il faudra comparer les époux aux parents inscrits dans l’acte de 1928.',
-       ['BR4','BR5']],
+       ['BR4','BR5','BR11','BR13']],
+      ['Marie Kupper et les signatures de 1894',
+       'Maria Kupper naît à Merlebach le 14 mai 1899. Le 15, Nikolaus Kupper déclare sa fille et nomme son épouse Anna Pfeiffer. Le mariage de ce couple, le 12 avril 1894, présente Nikolaus comme mineur, né à Merlebach le 15 novembre 1871. Anna Katharina, née à Siewiller en août 1872, signe Pfeiffer. La marge de la naissance de Maria donne son décès à Freyming-Merlebach le 4 juin 1971. Elle ne nomme aucun époux. C’est l’arbre d’Édouard Jacobs qui la relie à Guillaume.',
+       ['BR12','BR14','BR15','BR13']],
+      ['Jacques Breyer, serrurier et aubergiste',
+       'D’après l’arbre breyer1955, Jacques, aussi appelé Jakob Breyer, aurait exercé ces deux métiers. Né à Emmersweiler en Sarre le 19 janvier 1900, il aurait épousé Marie Muller le 18 février 1924 en Sarre. L’arbre le fait mourir le 4 novembre 1958 dans l’actuelle commune de Freyming-Merlebach. Il reste à comparer ce couple au précédent.',
+       ['BR10','BR18']],
+      ['Deux entrées au nom de Marie Breyer',
+       'La naissance n° 51 du 3 avril 1921 et le décès n° 74 du 9 septembre 1947 figurent dans deux tables de Merlebach. Le décès est aussi indexé à Muller, sous le même numéro et à la même date. Ce double classement concorde avec le couple Breyer–Muller. Seul le texte de l’acte permettra de vérifier le prénom du mari. On ne peut donc pas attribuer ce décès à l’enfant de 1921. Marie Kupper, elle, est décédée en 1971.',
+       ['BR16','BR17','PP6','BR18','BR12']],
       ['Juliette Breyer',
        'À la page où figure Yvette, la table de Merlebach donne le 9 novembre 1924 et le n° 157. L’index des décès permet de la suivre jusqu’à Creutzwald, le 3 juillet 2008, acte n° 90. Les deux lignes de la table se suivent parce que le classement est alphabétique.',
        ['BR2','BR7']],
@@ -56,7 +68,10 @@ const dossiers = {
        ['LY4','L1','L9']],
       ['Une famille de mineurs',
        'En avril 1962, le journal situe Lucien à Freyming et le dit déjà père de trois enfants. Lorsqu’il remonte après le sauvetage, un cliché le montre auprès de son propre frère, lui aussi mineur. Ce frère de Lucien appartient à la génération au-dessus de Patrick. La légende ne donne pas son prénom.',
-       ['R1','R2']],
+       ['R1','R2','MIN3'],[9]],
+      ['Apprendre le métier au fond',
+       'Les Houillères racontent comment les apprentis s’exerçaient à Cuvelette. Dans la « mine-image », des galeries reconstituées permettaient d’apprendre le boisage et le roulage. La brochure situe la première descente à seize ans et les postes en quartier-école à dix-sept ans. Elle montre les apprentis et le siège de Merlebach autour de 1960. Le parcours de formation personnel de Lucien reste à documenter.',
+       ['MIN2','MIN5']],
       ['Chantal et Gérard',
        'Chantal Leydinger et Gérard Pieper se marient à Freyming-Merlebach le 21 juillet 1979. Le tableau Pieper–Breyer, le document notarié et l’avis publié en 2016 relient les deux branches de la famille de Nicolas.',
        ['J1','B','F','A']]
@@ -96,8 +111,8 @@ const dossiers = {
        'Sa naissance du 5 mars 1931 figure dans la table de Dieuze. Le fichier des décès renvoie au 19 avril 2008 à Cocheren, acte n° 10.',
        ['CF1','CF4']],
       ['François Laurent Crouvoisier',
-       'La table de Dieuze porte ces deux prénoms le 17 novembre 1933. La rubrique donne la date de l’acte. Le registre complet doit encore confirmer le jour de naissance et les parents.',
-       ['CF2','L3','L5']],
+       'La table de Dieuze porte ces deux prénoms au 17 novembre 1933, date de l’acte. L’index de Mémoire des Hommes donne un François Laurent né à Dieuze en 1933 et mort en 1944 à « Froistroff ». Pour Freistroff, la table de guerre renvoie à Bouzonville. On y retrouve François Crouvoisier au 19 décembre 1944 sous le n° 12/1953. La transcription doit encore confirmer son identité et sa filiation. Aucun document ne le nomme Sylvain.',
+       ['CF2','CF8','CF6','CF7','L3','L5']],
       ['Denise Antoinette Crouvoisier',
        'Le fichier des décès situe sa naissance à Dieuze le 21 janvier 1935. La table donne le 22 dans la colonne des actes, un décalage possible entre naissance et déclaration. Décès à Freyming-Merlebach le 4 août 1999, n° 206.',
        ['CF2','CF4']],
@@ -120,18 +135,18 @@ const dossiers = {
   },
   juvelize: {
     title: 'De Juvelize à Riedseltz',
-    subtitle: 'Deux signatures, deux déclarations de naissance et deux dates de mariage à départager.',
+    subtitle: 'Deux signatures, deux naissances à la même heure et des dates de mariage qui divergent.',
     ids: [7,14,15,28,29,30,31,56,57,58,59],
     sections: [
       ['Une noce à Geistkirch',
        'Le 21 janvier 1896, à Juvelize, alors appelée Geistkirch, le registre allemand réunit Johann Baptist Crouvoisier et Marie Félicie Robert. Lui est domestique à Donnelay. Le texte donne Franz Crouvoisier et Viktoria Poste pour ses parents, Alphonse Robert et Marie Sophie Guepratte pour ceux de la mariée. Sur le feuillet suivant, les époux signent Jean Baptiste Crouvoisier et Marie Félicie Robert.',
        ['CJ2','CJ3']],
       ['Deux heures du matin, à deux ans d’intervalle',
-       'Joseph Johann Baptist naît le 3 novembre 1896 à Juvelize. Son père déclare sa naissance le jour même. À Riedseltz, Elisabeth Hübsch naît le 25 août 1898 à la même heure. Son père Lorenz, cultivateur, se présente le lendemain. Il nomme son épouse Margaretha Stübel. Les actes permettent de reconnaître Laurent et Marguerite sous leurs prénoms allemands.',
+       'Joseph Jean-Baptiste, dont les deux derniers prénoms sont écrits Johann Baptist, naît le 3 novembre 1896 à Juvelize. Son père déclare sa naissance le jour même. À Riedseltz, Elisabeth Hübsch naît le 25 août 1898 à la même heure. Son père Lorenz, cultivateur, se présente le lendemain. Il nomme son épouse Margaretha Stübel. Les actes permettent de reconnaître Laurent et Marguerite sous leurs prénoms allemands.',
        ['CJ1','CH1']],
       ['Quand Joseph et Élise se sont-ils mariés ?',
-       'La mention en marge de la naissance de Joseph, ajoutée le 27 octobre 1923, donne le 22 mai 1923 à Riedseltz. Sur celle d’Elisabeth, on lit le 3 novembre 1923, alors que la mention est datée du 7 juin de cette année. Le 3 novembre est aussi l’anniversaire de Joseph. Certains arbres donnent le 21 mai. Le 22 mai est retenu provisoirement en attendant le registre des mariages.',
-       ['CJ1','CH1','L8','H10']],
+       'La mention en marge de la naissance de Joseph, ajoutée le 27 octobre 1923, donne le 22 mai 1923 à Riedseltz. Sur celle d’Elisabeth, on lit le 3 novembre 1923, alors que la mention est datée du 7 juin de cette année. Le 3 novembre est aussi l’anniversaire de Joseph. D’autres relevés proposent le 21 mai et Colette Joeckel le 9 novembre. Le 22 mai est retenu provisoirement en attendant le registre des mariages.',
+       ['CJ1','CH1','L8','H8','CH8']],
       ['Le lien à confirmer',
        'Ces deux actes établissent le couple et ses deux filiations. Aucun ne donne la liste de ses enfants. L’acte de naissance de Liliane ou son mariage avec Lucien permettrait de contrôler le rattachement de toute cette branche.',
        ['L9','L3','L4','L5']]
@@ -145,16 +160,22 @@ dossiers.crouvoisier = {
   ids: [14,28,29],
   sections: [
     ['Le foyer de Jean-Baptiste et Marie-Félicie',
-     'Les déclarations de naissance de Joseph, Maria Hermina et Alfons Edmund nomment toutes trois Johann Baptist Crouvoisier et Félicie Robert. On peut ainsi établir cette fratrie, même si le lien de Joseph avec Liliane reste à vérifier.',
-     ['CJ1','CJ4','CJ5']],
+     'Les déclarations de naissance de Joseph, Maria Hermina, Alfons Edmund et Virginie Marguerite nomment toutes les quatre Johann Baptist Crouvoisier et Félicie Robert. On peut ainsi établir cette fratrie, même si le lien de Joseph avec Liliane reste à vérifier.',
+     ['CJ1','CJ4','CJ5','CJ6']],
     ['Marie Hermine Germaine Crouvoisier',
      'Inscrite Maria Hermina, née le 1er mars 1898 à Juvelize et déclarée le lendemain. La marge de son acte indique son mariage avec Adrien Humbert le 19 juin 1922 à Juvelize, puis son décès à Dieuze le 31 janvier 1974. L’index français ajoute Germaine et renvoie au décès n° 8.',
      ['CJ4','CF4']],
     ['Alphonse Edmond Crouvoisier',
      'Né le 19 juin 1900 sous les prénoms Alfons Edmund. Une mention en marge donne son mariage avec Suzanne Marie Adam, à Nancy le 14 février 1925. Le fichier des décès le retrouve à Nancy le 21 juin 1984, deux jours après ses 84 ans, acte n° 1074.',
      ['CJ5','CF4']],
+    ['Virginie Marguerite Crouvoisier',
+     'Née le 17 avril 1902 à Juvelize, déclarée le lendemain sous le n° 2. Le fichier des décès la retrouve à Dieuze le 6 février 1989, acte n° 14. Les arbres donnent aussi Marguerite Virginie. Cette inversion ne justifie pas de compter deux sœurs.',
+     ['CJ6','CF4','L3','L4']],
+    ['En mai 1949 à Mulcey',
+     'La table de Mulcey place l’acte de décès de Jean-Baptiste au 29 mai. Des arbres proposent le 31 mai. Le mois seul a été conservé dans la fiche de leur père en attendant le texte de l’acte.',
+     ['CJ7','C1','C2']],
     ['Les autres noms à contrôler',
-     'Les arbres de Strauss et de jetienne citent aussi Marguerite Virginie, Hubert Eugène, Eugène et Adèle. Les inversions de prénoms et la répétition du prénom Eugène justifient un contrôle individuel des actes.',
+     'Les arbres de Strauss et de jetienne citent aussi Hubert Eugène, Eugène et Adèle. Les deux mentions du prénom Eugène justifient un contrôle individuel des actes.',
      ['L3','L4']]
   ], letters: []
 };
@@ -177,6 +198,58 @@ dossiers.hubsch = {
      'L’arbre situe la naissance de Jacques le 10 mars 1890 et celle de Marie Catherine le 3 août 1891. Il donne pour cette dernière un mariage avec Guillaume Höschler le 16 février 1914 à Neunkirch-lès-Sarreguemines.',
      ['CH6','CH7']]
   ], letters: []
+};
+
+dossiers.altenstadt = {
+  title: 'Tisserands et maçons en Alsace',
+  subtitle: 'Dans les registres de Riedseltz et d’Altenstadt, les métiers se retrouvent d’une génération à la suivante.',
+  ids: [30,31,60,61,62,63,124,125,126,127,252,253,254,255],
+  sections: [
+    ['La noce de Laurent et Marguerite',
+     'Le 4 octobre 1879, Lorenz Hübsch, cultivateur de 35 ans, épouse Margaretha Stübel, âgée de 20 ans. Tous deux sont nés à Riedseltz. Le père du marié, Michael Hübsch, était tisserand. Celui de la mariée, Johann Stübel, est désigné comme maître maçon. Les deux mères s’appellent Maria Eva Kolb et Catharina Klein. Elisabeth, leur petite-fille, naît en 1898.',
+     ['CH9','CH10','CH1']],
+    ['Le maçon et les deux témoins',
+     'À midi le 26 janvier 1859, Jean Stübel signe à Riedseltz la déclaration de naissance de sa fille Marguerite, née deux heures plus tôt. Les témoins sont Isaac Bollack, commerçant de 42 ans, et Martin Ohmann, cultivateur de 22 ans. Le jour inscrit sur l’acte, le 26, corrige le 25 de certains arbres. Les âges de Jean et de Catherine, 39 et 31 ans, sont incompatibles avec leurs dates de naissance dans le mariage de 1856.',
+     ['CH11','CH12','H3']],
+    ['D’un mariage à l’autre',
+     'À Altenstadt le 23 juillet 1856 à dix-neuf heures, Jean Stübel, veuf d’Élisabeth Denis depuis le 23 avril 1855, épouse sans contrat Catherine Apolonie Klein. Il a 39 ans, elle en a 33. Leurs quatre parents sont déjà décédés. Le registre précise les dates pour chacun. Georges Stübel, maçon comme son fils, est mort le 19 janvier 1833 et Salomée Boehles le 16 janvier 1854, tous deux à Altenstadt.',
+     ['CH12']],
+    ['Un enfant, deux prénoms',
+     'Dans la maison n° 163 de Riedseltz, le 18 mars 1820 à dix-neuf heures, naît le frère aîné de Catherine Apolonie Klein. Georges Klein, tisserand de 37 ans, déclare son fils le lendemain à huit heures. Le texte le nomme Joseph, tandis que la marge reprend Georges, le prénom du père. L’âge du fils qui déclare le décès de Marie Anne en 1849 est compatible avec cette naissance.',
+     ['CH16','CH17','CH15']],
+    ['Le père qui signe Georg',
+     'Le 16 février 1823 à huit heures, Georges Klein, tisserand, déclare que son épouse Marie Anne Siegfried a donné naissance la veille à onze heures du soir à Catherine Appolonie. Il signe Georg Klein. L’un des témoins, Michel Stephan, 45 ans, est bedeau. Le prénom Appolonie perdra un p dans l’acte de mariage de 1856.',
+     ['CH13','CH12']],
+    ['Deux déclarations à huit heures du matin',
+     'Georges Klein meurt à Riedseltz le 11 janvier 1845 à une heure du matin. Son gendre et un garde champêtre se présentent à huit heures. Le 31 octobre 1849 à la même heure, deux tisserands, le fils et le gendre de Marie Anne Siegfried, déclarent son décès survenu la veille à vingt-deux heures. Les actes nomment les parents de Georges, Georges Pierre Klein et Sara, et ceux de Marie Anne, Jacques Siegfried et Élisabeth. Les noms de famille des deux mères demandent une seconde lecture.',
+     ['CH14','CH15','CH12']]
+  ], letters: []
+};
+
+dossiers.pieper = {
+  title: 'Les frères et sœurs de Willy',
+  subtitle: 'Les sept enfants d’Auguste Pieper et de Marguerite Muller, entre 1901 et 1917.',
+  ids: [4,5,8,9],
+  sections: [
+    ['Maria et le magasin',
+     'Maria, née en 1901 et mariée à Karl Bechtel, est l’aînée. Sur la photo de la devanture, la légende la situe aux côtés de son frère Willy. Les auvents sont déployés et les tables chargées de marchandises s’alignent sur le trottoir. Au premier plan, on distingue des bassines empilées.',
+     ['D','BR9']],
+    ['Deux frères nés le même jour',
+     'Le tableau familial mentionne deux garçons le 23 janvier 1903. Auguste a un jumeau, Frédéric, mort-né. Ce dernier et le futur mari d’Yvette, né en 1914, sont donc deux enfants différents. Le mariage de 1927 donne les prénoms complets de l’aîné survivant, Pierre Auguste.',
+     ['D','PP1','PP2']],
+    ['Auguste et Madeleine',
+     'Le 9 mai 1927 à Merlebach, Pierre Auguste Pieper épouse Madeleine Catherine Babilon. Leurs deux noms renvoient à l’acte n° 19. Le tableau familial indique qu’ils ont deux enfants, Micheline et Albert. Tous deux sont nés un 18 mars, à cinq ans d’intervalle. La table de 1928 inscrit Micheline Catherine Madeleine Augustine sous le n° 66.',
+     ['PP2','PP3','PP4','BR9']],
+    ['De la cour d’école aux deux mariages',
+     'Micheline, la camarade d’Yvette, épouse Adrien Thomas le 21 mai 1948 à Merlebach, au lendemain des 24 ans d’Adrien. Leur mariage porte le n° 49. Quatre ans plus tard, Yvette entre à son tour dans la famille en épousant Willy.',
+     ['PP5','BR9','BR3']],
+    ['Paula, Élise, Willy et Jeanne',
+     'Après les jumeaux viennent Paula en 1905, Élise en 1907, Willy en 1914 et Jeanne en 1917. Paula épouse Jacob Kreuz. Le tableau précise que les deux enfants cités auprès de Jeanne sont issus du premier mariage de son mari, Hans Meneghetti. La table de 1914 inscrit Willy sous les prénoms Friedrich Wilhelm, suivis d’un troisième prénom abrégé, le 9 janvier, n° 4.',
+     ['D','PP1']],
+    ['Un décès, deux noms',
+     'Marguerite, la mère des sept enfants, meurt à Merlebach le 8 janvier 1951. Les entrées Muller et Pieper conduisent toutes les deux à l’acte n° 9. On retrouve le même mode de classement à la ligne de Marie Muller, inscrite également à Breyer.',
+     ['D','PP6','PP7','BR17']]
+  ], letters: [3,5]
 };
 
 function dossierLink(key, label='', section) {
@@ -218,10 +291,12 @@ function dossier(key,section) {
      </section>`).join('');
   modal(e(d.title),`<p class="sm">${e(d.subtitle)}</p>
     ${d.research?'<p class="alert mt">Parentés à vérifier. Ces rapprochements ne modifient pas l’ascendance.</p>':''}
+    ${!d.research&&d.ids.some(id=>P[id].hyp)?'<p class="alert mt">Les actes documentent ces familles. Leur rattachement à Liliane Crouvoisier reste à confirmer.</p>':''}
     ${body}
     <h3>Dans l’arbre</h3>${d.ids.map(id=>member(P[id])).join('')}
     ${d.letters.length?'<h3>Retrouver les actes</h3>':''}
     ${d.letters.map(i=>`<button class="member" data-letter="${i}">${ic('file')}${e(requests.find(r=>r[0]===i)[2])}${ic('next')}</button>`).join('')}
-    <button class="pill mt" data-act="dossiers">Tous les dossiers</button>`,'story');
+    <div class="line mt"><button class="pill" data-act="dossiers">Tous les dossiers</button>
+    <a class="under" href="#${key}">Lien direct ${ic('external')}</a></div>`,'story');
   if(section!==undefined)$('#passage-'+section)?.scrollIntoView({block:'start'});
 }

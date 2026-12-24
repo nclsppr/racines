@@ -2,6 +2,17 @@
 
 Arbre généalogique de la famille Pieper et Leydinger.
 
+## Les familles
+
+Les [dix dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
+
+- [Yvette et Micheline](https://racines.pieper.fr/#yvette) · [Les Breyer de Merlebach](https://racines.pieper.fr/#breyer) · [La fratrie de Willy](https://racines.pieper.fr/#pieper)
+- [La fratrie de Chantal](https://racines.pieper.fr/#chantal) · [Émile Pierre et Rose](https://racines.pieper.fr/#walter) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien)
+- [Autour de Liliane](https://racines.pieper.fr/#liliane) · [Juvelize et Riedseltz](https://racines.pieper.fr/#juvelize) · [Les enfants Crouvoisier–Robert](https://racines.pieper.fr/#crouvoisier)
+- [Les Hübsch](https://racines.pieper.fr/#hubsch) · [Les Klein et Stübel](https://racines.pieper.fr/#altenstadt)
+
+Les parents d’Yvette restent à identifier. Les 214 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Le filtre des pistes permet de les masquer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+
 ## Site statique
 
 Le dossier `public` contient tout le site. Aucun service applicatif, outil de compilation ou CDN nécessaire. Ouvrir `public/index.html` ou lancer un serveur local avec `python3 -m http.server 8080 --directory public --bind 127.0.0.1`.
@@ -19,15 +30,15 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 109 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 538 personnes et les liens de parenté
+- [Index des 178 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 548 personnes, dont 533 fiches dans l’ascendance et 15 proches, réparties sur 281 familles
 - [Notes de recherche et illustrations originales](archives/README.md)
 
-Les scripts utilisent la bibliothèque standard de Python 3.9 ou ultérieur. Depuis la racine du dépôt, `python3 scripts/hors-ligne.py` produit le fichier autonome et le ZIP statique dans `dist`. La commande `python3 scripts/export.py` reconstitue le GEDCOM à partir des données et des compléments familiaux conservés dans le script. En cas de mise à jour des fratries, vérifier les deux endroits.
+Les deux scripts Python utilisent la bibliothèque standard de Python 3.9 ou ultérieur. Depuis la racine du dépôt, `python3 scripts/hors-ligne.py` produit le fichier autonome et le ZIP statique dans `dist`. La commande `python3 scripts/export.py` régénère le GEDCOM, le CSV et le tableau de `SOURCES.md`. Avec Node.js, `node scripts/dossiers.mjs` produit `archives/Familles.md` depuis `public/branches.js` et vérifie les renvois aux sources, aux courriers et aux photographies. Ajouter `--check` pour contrôler le document sans le réécrire. En cas de mise à jour des fratries, vérifier les deux endroits.
 
 ## Sources
 
-Les fiches distinguent l’état civil, les documents de famille, les témoignages et les arbres publiés. Plusieurs branches restent des pistes. Pour les sources, les précautions de lecture et les licences des bibliothèques, voir « Méthode et crédits » dans le site. Les illustrations de métiers et paysages sont générées par IA. Les photographies proviennent de documents familiaux.
+Les fiches distinguent l’état civil, les documents de famille, les témoignages et les arbres publiés. Plusieurs branches restent des pistes. Pour les sources, les précautions de lecture et les licences des bibliothèques, voir « Méthode et crédits » dans le site. Les illustrations de métiers et paysages sont générées par IA. Neuf tirages proviennent des documents familiaux. La [photographie du puits Reumaux](https://commons.wikimedia.org/wiki/File:Puits_de_Reumaux.jpg), prise le 3 octobre 2017 par Alain meier, est diffusée au format réduit sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Les photographies du journal restent consultables chez l’éditeur.
 
 Ce dépôt est public. Les consignes aux robots ne constituent pas une protection d’accès. Conserver les actes d’état civil et la correspondance originale en dehors du dépôt.
 
