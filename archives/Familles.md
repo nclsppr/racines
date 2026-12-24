@@ -766,7 +766,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 238 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 256 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -1170,6 +1170,12 @@ Le 3 juin 1857, une loi détache Verrerie-Sophie et Styring de Forbach pour form
 
 Sources · [SC6](https://www.stiring-wendel.fr/la-ville/histoire/) · [SC17](https://mapcarta.com/fr/36980984) · [SC9](https://www.archives57.com/ark:/23948/1441251.1822557/dao/0/36) · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44)
 
+### Une signature de maître verrier
+
+Dans l’avant-propos de son livre, Christian Schmitt raconte la surprise qui a lancé son enquête. Au bas de l’acte de naissance d’Eugène, une signature se détache de toutes les autres par son ampleur. C’est celle de Martin Schmid, son père selon l’auteur. En 1759, Martin fait partie des verriers de Bubenbach réunis à Forbach pour reprendre la verrerie. Son rattachement à Eugène reste à vérifier dans le registre.
+
+Sources · [VSO6](https://editions-jalon.fr/wp-content/uploads/2022/06/Pages-de-schmitt.pdf#page=5) · [VSO4](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/l.html) · [VSO1](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/eugene.html) · [SC10](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/85) · [SC18](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/616)
+
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
 De Suzanne Bonhomme à deux foyers situés vers 1590. En suivant sa mère, on retrouve aussi les meuniers de Ditschwiller.
@@ -1412,9 +1418,9 @@ Sources · [KM1](https://www.archives57.com/ark:/23948/1450490.1828534/dao/0/317
 
 ### Georges, Anne Marie et leur fils Nicolas
 
-Le 2 mars 1840 à Merlebach, Nicolas, journalier né le 1ᵉʳ avril 1816 à Großrosseln, épouse Suzanne Wirig. L’acte écrit le nom du marié Vax. Le relevé de Merlebach emploie Vachs. Ses parents, Georges, journalier, et Anne Marie, sont venus de Großrosseln pour consentir à son mariage. Leurs marques figurent au bas de l’acte. Le nom de la mère ressemble à Thoré. La naissance du fils en pays sarrois devrait permettre de contrôler cette lecture.
+Le 2 mars 1840 à Merlebach, Nicolas, journalier né le 1ᵉʳ avril 1816 à Großrosseln, épouse Suzanne Wirig. L’acte écrit le nom du marié Vax. Le relevé de Merlebach emploie Vachs. Ses parents, Georges, journalier, et Anne Marie, sont venus de Großrosseln pour consentir à son mariage. Leurs marques figurent au bas de l’acte. La comparaison avec l’index de Gersweiler suggère de lire Lohre ou Lhore pour la mère. Les âges qu’on lui donne à Merlebach la feraient naître plusieurs années avant 1787, l’année des relevés sarrois.
 
-Sources · [VA1](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/756) · [VA2](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/757) · [KP6](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=nicolas) · [KA1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357)
+Sources · [WX1](https://scopearchiv.saarbruecken.de/Dateien/68/D340445.pdf#page=25) · [WX9](https://gw.geneanet.org/aburtin?lang=no&n=lohre&p=anna+maria) · [WX13](https://gw.geneanet.org/jjsand?lang=no&n=wax&p=nicolas) · [VA7](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/882) · [VA1](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/756) · [VA2](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/757) · [KP6](https://gw.geneanet.org/ejacobs?lang=fr&n=vachs&p=nicolas) · [KA1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/357)
 
 ### Le 18 mars à Seingbouse
 
@@ -1572,6 +1578,60 @@ René Messmer, dans sa reconstitution des familles de Bitche, est cité à propo
 
 Sources · [DBT1](https://gw.geneanet.org/dbrauncourtot?lang=en&n=brucker+brucks&p=jean+nicolas) · [DBT2](https://gw.geneanet.org/dbrauncourtot?lang=en&n=lespingier&p=marguerite) · [HB11355](https://gw.geneanet.org/hbetting?lang=en&n=lespingier&p=marguerite) · [HB11352](https://gw.geneanet.org/hbetting?lang=en&n=meyer&p=nicolas+frederic) · [GWBT6](https://greg-wolf.com/ancetres/dat503.htm#0) · [GWBT7](https://greg-wolf.com/ancetres/dat449.htm#4) · [DBT3](https://gw.geneanet.org/dbrauncourtot?lang=en&n=mischler+mist&p=marie)
 
+### De Vax à Wachs, de Thoré à Lore
+
+À Merlebach, le nom de la mère de Nicolas nous avait d’abord semblé commencer par un T. Dans l’index de Gersweiler, le mariage n° 7 de 1813 réunit Johann Georg Wachs et Anna Marie Lore. Jean Jacques Albrecht leur attribue un fils Nicolas Wax. Sa naissance, son mariage avec Suzanne Wirig et sa mort concordent avec les actes de Merlebach. La filiation est probable. Il reste à lire le baptême de Nicolas en 1816 à Großrosseln, dans le registre Kb 2 ou dans la seconde série Kb 9.
+
+Sources · [VA1](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/756) · [VA2](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/757) · [VA7](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/882) · [WX1](https://scopearchiv.saarbruecken.de/Dateien/68/D340445.pdf#page=25) · [WX2](https://scopearchiv.saarbruecken.de/detail.aspx?ID=399978) · [WX3](https://scopearchiv.saarbruecken.de/detail.aspx?ID=47891) · [WX13](https://gw.geneanet.org/jjsand?lang=no&n=wax&p=nicolas) · [WX14](https://gw.geneanet.org/jjsand?lang=no&n=lhore+lohre&p=anna+maria) · [WX15](https://gw.geneanet.org/jjsand?lang=no&n=wax+wachs&p=johann+georg) · [WX6](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=125)
+
+### Le vacher de Saint-Jean
+
+En remontant de Johann Georg à son père Johann, on trouve un vacher. La table catholique du quartier Saint-Jean de Sarrebruck, au n° 8097, distingue la naissance du fils le 12 juin 1786 et son baptême le 15 juin. Le renvoi mène au registre 11, page 247, n° 831. Elle donne les prénoms de Johann et de Susanna Denis. L’enfant vient d’avoir trois ans lorsque sa mère meurt le 11 juillet 1789. La même page signale le remariage du père le 8 février 1791.
+
+Sources · [WX5](https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=284) · [WX10](https://gw.geneanet.org/aburtin?lang=no&n=wachs&p=johann+georg) · [WX24](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wachs&p=johann+georg) · [WX25](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wachs&oc=1&p=johann) · [WX26](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=denis&p=susanna)
+
+### Quatre noms sur deux lignes
+
+À la page précédente, au n° 8085, le mariage d’octobre 1770 donne les parents des deux époux. Côté Wachs, on lit Johann Nikolaus et Gertrud. Du côté de Susanna, Peter et Catharina Linck. Le nom Denis prend la forme Dené. Le jour du mariage est le 23 dans cette table et le 22 dans le livre de familles cité par Kurt Grathwohl. L’arbre conserve le mois. Le garçon né le 23 octobre 1748 au n° 8088 semble porter d’autres prénoms que Johann. Sa date de naissance n’est donc pas reprise pour le vacher.
+
+Sources · [WX4](https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=283) · [WX5](https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=284) · [WX25](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wachs&oc=1&p=johann) · [WX26](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=denis&p=susanna) · [WX27](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wachs&p=johann+nicolaus) · [WX28](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=felten&p=anna+gertrud)
+
+### D’une rive de la Rosselle à l’autre
+
+À Großrosseln, le relevé de Jean Jacques Albrecht donne à Anna Maria deux parents mariés en 1780, Michael Lohre et Suzanna Piot ou Piette. Par Michael, on rejoint le couple Lohre et Zimmer. Par Suzanna, on passe à Petite-Rosselle, où Jean Nicolas Piette aurait épousé Catherine Becker en janvier 1753. Ces deux ménages restent à contrôler.
+
+Sources · [WX14](https://gw.geneanet.org/jjsand?lang=no&n=lhore+lohre&p=anna+maria) · [WX16](https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=michael) · [WX17](https://gw.geneanet.org/jjsand?lang=no&n=piot+piette&p=suzanna) · [WX18](https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=johannes) · [WX19](https://gw.geneanet.org/jjsand?lang=no&n=zimmer&p=anna+margarethe) · [WX20](https://gw.geneanet.org/jjsand?lang=no&n=piette&p=jean+nicolas) · [WX21](https://gw.geneanet.org/jjsand?lang=no&n=becker&p=catherine)
+
+### Un autre Michel Lohre
+
+Dans le registre de Merlebach, le 15 novembre 1841, le charpentier Michel Lohre assiste au mariage de son fils Jean avec Catherine Kamp. Il habite alors Merlebach. Or le Michael que les arbres donnent comme père d’Anna Maria serait mort en 1807. Le nom et le voisinage ne suffisent donc pas à réunir ces deux familles.
+
+Sources · [WX7](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/794) · [WX8](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/795) · [WX16](https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=michael)
+
+### Les autres enfants de Großrosseln
+
+Elisabeth et Johann Wachs auraient épousé Nikolaus puis Barbara Kessler en 1849 et 1850 à Ludweiler. Un troisième enfant, Jean Baptiste, aurait épousé Suzanne Decker à Petite-Rosselle en avril 1850. Leurs parents présumés sont encore en vie à ces dates. Chacun de ces mariages pourrait éclairer la parenté de Nicolas, mort en 1844.
+
+Sources · [WX9](https://gw.geneanet.org/aburtin?lang=no&n=lohre&p=anna+maria) · [WX10](https://gw.geneanet.org/aburtin?lang=no&n=wachs&p=johann+georg) · [WX11](https://gw.geneanet.org/aburtin?lang=no&n=wachs&oc=1&p=elisabeth) · [WX12](https://gw.geneanet.org/aburtin?lang=no&n=wachs&oc=1&p=johann) · [WX22](https://gw.geneanet.org/ccch4142?lang=no&n=lohre&p=a.maria) · [WX23](https://gw.geneanet.org/ccch4142?lang=no&n=wachs&p=j.baptiste) · [VA7](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/882)
+
+### Treize enfants, dont deux paires de jumeaux
+
+Raymond Starck rapporte que Johannes Lohre et Anna Margarethe Zimmer ont eu neuf garçons et quatre filles. Leurs généalogistes s’accordent sur le mariage du 1ᵉʳ février 1740. Le jour de naissance et le jour du décès de la mariée divergent. On retient seulement 1710 et 1781. Son père aurait été Peter Zimmer, sa mère Anna Maria Loth.
+
+Sources · [WX18](https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=johannes) · [WX19](https://gw.geneanet.org/jjsand?lang=no&n=zimmer&p=anna+margarethe) · [WX29](https://gw.geneanet.org/poupy7?lang=no&n=lohre+lore+loret&oc=238&p=johannes) · [WX33](https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=anna+margarethe)
+
+### Les Loré à Saint-Jean
+
+À Sarrebruck, les tables de Saint-Jean donnent à Johann Carl Loré et Anna Christina Schmitt une fille, Anna Barbara, baptisée en avril 1724, puis un fils, Heinrich Carl, baptisé en août 1728. En mars 1774, Anna Christina est veuve. La difficulté consiste à rattacher au couple le Johannes de Großrosseln, car deux garçons portent des prénoms proches.
+
+Sources · [WX31](https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=173) · [WX32](https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=174) · [WX29](https://gw.geneanet.org/poupy7?lang=no&n=lohre+lore+loret&oc=238&p=johannes) · [WX30](https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=johann+carl)
+
+### Du côté de Farébersviller
+
+Catherine Becker, qui aurait épousé Jean Nicolas Piette en janvier 1753, serait fille de Jacob Becker et de Barbe Bauer. Le relevé attribue à la mère et à la fille une naissance à Farébersviller et un décès à Petite-Rosselle. Le nom de la mère et la chronologie sont encore à vérifier dans les registres.
+
+Sources · [WX20](https://gw.geneanet.org/jjsand?lang=no&n=piette&p=jean+nicolas) · [WX21](https://gw.geneanet.org/jjsand?lang=no&n=becker&p=catherine) · [WX34](https://gw.geneanet.org/jjsand?lang=no&n=becker&p=jacob) · [WX35](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=barbe)
+
 ## [Les Breyer, de la Sarre au Limbourg](https://racines.pieper.fr/#sarre)
 
 À Falck, le mineur Christian Breyer signe la naissance de Karl Johann. À Heerlen, le nom de famille devient Breijer. À Merlebach, le mariage de Guillaume met sur la piste de ses parents.
@@ -1727,6 +1787,66 @@ Sources · [KG30](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=1&
 Un arbre propose un autre lien entre les deux familles de Katharina Elisabeth Huppert. Par sa mère, on remonterait à Johann Friedrich Klas. Par son père, on passerait par Maria Elisabeth Krebs, fille d’Anna Maria Klas. Johann Friedrich et Anna Maria seraient frère et sœur. Ils auraient pour parents Hans Matthias Kläs et Margaretha Elisabeth Krämer, mariés le 21 janvier 1721 à Kölln. Cette piste provient d’un arbre qui s’appuie sur FamilySearch. Les actes sont encore à trouver.
 
 Sources · [KG39](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klas&p=katharina+elisabetha) · [KG40](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=krebs&p=maria+elisabeth) · [KG41](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klas&p=hans+matthais) · [HZ174](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=georg+friedrich) · [HZ175](https://gw.geneanet.org/andreaszewe?lang=en&n=klas&oc=1&p=katharina+elisabeth) · [HZ349](https://gw.geneanet.org/andreaszewe?lang=en&n=krebs&oc=1&p=maria+elisabeth)
+
+## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
+
+Une noce rassemble sept frères et sœurs. Deux générations plus tard, la famille compte un peintre qui signe Trévisse.
+
+**Parenté à vérifier.** Le point de départ est Marguerite Schmitt, mère de Jean Leydinger. Les liens proposés avec Nicolas et Jean sont à vérifier dans les actes. Plus près de Lucien, la filiation d’Émile reste probable.
+
+### De Stiring à Moyeuvre
+
+En 1904, le mariage de Jean Leydinger indique que sa mère Marguerite Schmitt vit à Moyeuvre-Grande. Deux hommes du même nom se sont aussi établis dans la vallée de l’Orne. Christian Schmitt les donne pour fils de Charles Schmitt et de Catherine Arnould. La date de naissance du père et celle de sa mort concordent avec les actes retrouvés pour le père de Marguerite. Pour Jean, deux notices de la même famille proposent des dates de naissance différentes.
+
+Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [SC9](https://www.archives57.com/ark:/23948/1441251.1822557/dao/0/36) · [SC3](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/151) · [SC5](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/505) · [VSO2](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html) · [VSO3](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-schmitt.html)
+
+### Nicolas, puddleur aux forges
+
+Le récit de famille place le mariage de Nicolas et Rose Ciron à Moyeuvre-Grande le 20 juin 1874. Leur fils François-Charles naît le mois suivant. Il racontera la maison achetée par son père en 1884, dont le grand jardin était clos de murs. Quand Rose meurt en 1887, le métier de Nicolas est celui de puddleur, l’ouvrier qui brasse la fonte dans un four pour la transformer en fer.
+
+Sources · [VSO2](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html) · [VSO5](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/francois.html)
+
+### De Moyeuvre à Zelzate
+
+En 1907, François-Charles rejoint les bureaux des glaceries de Zelzate en Belgique. Il y épouse Marie-Hélène Reyniers le 23 juillet. Leur fille Aimée naît le 15 juin 1908. La chronique familiale suit Aimée à Gand où elle étudie pour devenir infirmière, puis la ramène à Zelzate. C’est à Saint-Laurent qu’elle épouse Jean Deman le 4 mai 1935. Un portrait réunit les parents et leur fille.
+
+Sources · [VSO5](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/francois.html) · [VSO2](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html)
+
+### Dix personnes sur la photo
+
+Pour le mariage de Léopold, vers 1928 ou 1929, la famille pose autour de Marguerite Ecker. Sur la photo numérotée, la mère porte le numéro 8, son fils Léopold le 7. De 1 à 6, on reconnaît Charles, Louise, Jean-Baptiste, Anne, Jean et François. Les deux enfants sur le cliché, Charles et Marie-Louise, sont ceux de François. Un autre portrait montre Marguerite avec Jean-Baptiste.
+
+Sources · [VSO7](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/les-enfants-de.html) · [VSO3](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-schmitt.html)
+
+### François et ses rosiers
+
+François Schmitt travaille au finissage de l’usine de Jamailles à Rosselange. Chez lui, il greffe des rosiers. D’après le récit de son petit-fils, ses fleurs attirent l’attention du directeur de l’usine, qui lui propose de devenir son jardinier. À sa retraite, François décline l’offre de continuer. Parmi les portraits conservés, on le voit à huit ans, puis aux côtés d’Anne Krämer, son épouse, en 1942.
+
+Sources · [VSO7](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/les-enfants-de.html) · [VS75](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183159/deces-1975.txt)
+
+### Un autoportrait à la peinture industrielle
+
+François encourage son fils Charles à préparer un CAP d’électromécanicien. Charles aime aussi dessiner. Vers 1948 ou 1949, il réalise son autoportrait avec de la peinture industrielle. Son fils Christian a publié cette œuvre en tête de son hommage. Il y nomme sa mère Paule-Jeannine, originaire de Toulouse, et ses trois frères Jean-Louis, Joël et Serge.
+
+Sources · [VSO8](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/charles.html) · [VSO7](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/les-enfants-de.html) · [VS05](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190939/deces-2005.txt)
+
+### Jean-Louis Schmitt signe Trévisse
+
+Le fils aîné de Charles naît à Moyeuvre-Grande le 27 juillet 1949. Sous le nom de Trévisse, il travaille à l’encre de Chine, pratique la sculpture et peint de grandes toiles à l’acrylique. Il enseigne aussi à Briey. Son frère Christian le montre devant l’une de ses toiles vers 1983 ou 1984. Jean-Louis meurt à Briey le 12 décembre 1998. L’acte n° 442 figure dans le fichier de l’Insee de l’année suivante.
+
+Sources · [VS99](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190038/deces-1999.txt) · [VSO9](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-louis.html) · [VSO10](https://espacetrevisse.e-monsite.com/pages/trevisse/presentation.html) · [VSO11](https://www.nomistoria.com/personne/schmitt-jean-louis-1949-1998-0744ff61/) · [VSO8](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/charles.html)
+
+### Quatre décès retrouvés
+
+Les dates du tableau de mariage recoupent les fichiers de l’Insee pour trois des enfants. Léopold meurt le 5 septembre 1973 à Metz, et non à Moyeuvre-Grande comme le suggère le renvoi du tableau. François meurt à Rosselange le 19 avril 1975, Anne à Chartres le 19 juillet 1980. À la génération suivante, la naissance et le décès de Charles, fils de François, concordent aussi avec le fichier de 2005. Ces fichiers ne nomment pas les parents.
+
+Sources · [VS73](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt) · [VS75](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183159/deces-1975.txt) · [VS80](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184308/deces-1980.txt) · [VS05](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190939/deces-2005.txt) · [VSO7](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/les-enfants-de.html) · [VSO8](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/charles.html)
+
+### Un album commenté par la famille
+
+Christian Schmitt a donné les noms et la place de chacun sur la photo de mariage. En suivant ses légendes, on passe du portrait de Nicolas à celui de son fils François-Charles, puis à la branche de Jean. Les liens ouvrent les pages de l’auteur, avec les photographies dans leur contexte.
+
+Sources · [VSO2](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html) · [VSO5](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/francois.html) · [VSO3](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-schmitt.html) · [VSO7](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/les-enfants-de.html) · [VSO8](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/charles.html) · [VSO9](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-louis.html)
 
 ## [Rose Walter, née en Allemagne en 1908](https://racines.pieper.fr/#parentsrose)
 

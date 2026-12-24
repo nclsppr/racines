@@ -1,6 +1,7 @@
 """Export the UTF-8 GEDCOM 5.5.1 and the CSV and Markdown source indexes."""
 from collections import defaultdict
 import csv
+import vallee
 from datetime import datetime
 from io import StringIO
 import json
@@ -86,6 +87,11 @@ birth_refs.update({49:['SC9'],98:['SC3','SC4','SC1'],99:['SC14','SC15','SC1']})
 death_refs.update({98:['SC5'],196:['SC18','SC19','SC1'],199:['SC16','SC1','SC2'],5677:['BT6']})
 marriage_refs.update({49:['SC1','SC2'],2838:['BT1']})
 death_refs.update({2838:['VH12'],2832:['VH10'],2840:['VH11']})
+for n in (180,181,360,361,362,363,*range(720,728),1448,1449,1450,1451,1454,1455):
+    refs=[k for k in ppl[n]['sources'] if k.startswith('WX')]
+    birth_refs[n]=death_refs[n]=refs
+birth_refs[784]=death_refs[784]=['VSO6']
+marriage_refs.update({90:['WX1','WX3','WX9','WX14'],180:['WX4','WX25'],181:['WX16','WX17'],360:['WX27','WX28'],362:['WX18','WX19'],363:['WX20','WX21']})
 month = dict(zip("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
                  "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()))
 month.update(vers='ABT', avant='BEF', après='AFT', entre='BET', et='AND', **{'1er':'1'})
@@ -290,6 +296,9 @@ raw('0 @U1@ SUBM')
 raw('1 NAME Nicolas Pieper')
 # Additional siblings in the same register, kept apart when the given names differ.
 other_children = [
+    (940033,90,'Elisabeth','WACHS','F','11 JUN 1820','Großrosseln (Sarre)','WX9 WX10 WX11',True,'Mariage proposé à Ludweiler avec Nikolaus Kessler, le 29 septembre 1849.'),
+    (940034,90,'Johann','WACHS','M','30 DEC 1822','Großrosseln (Sarre)','WX9 WX10 WX12',True,'Mariage proposé à Ludweiler avec Barbara Kessler, le 5 février 1850.'),
+    (940035,90,'Jean Baptiste','WACHS','M','11 AUG 1826','Großrosseln (Sarre)','WX22 WX23',True,'Mariage proposé à Petite-Rosselle avec Suzanne Decker le 13 avril 1850.'),
     (940031,2838,'Christine','MEYER','F','','Bitche','BT9 BT1',False,'Baptême inscrit à Bitche, famille de Hanviller.'),
     (940032,2838,'Nicolas','MEYER','M','','Bitche','BT10 BT1',False,'Le registre de Bitche donne la date de baptême.'),
     (940025,2838,'Apolline','MEYER','F','','','BT7 BT5 BT6 BT11 DBT4',False,'Fille de Georges Meyer et de Catherine Brücker. Son père assiste à son mariage à Bitche.'),
@@ -440,6 +449,11 @@ for n in sorted(ppl):
         occupation('Maçon',['OR2'],'4 AUG 1803','Ormersviller')
     if n==178:occupation('Laboureur',['KM1'],'1804','Siersthal')
     if n in (178,179):occupation('Journalier' if n==178 else 'Journalière',['KA7','KA5'])
+    if n==180:event('BAPM','15 JUN 1786','Sarrebruck (Sarre)',['WX5'])
+    if n==720:event('BURI','26 JUN 1779','Sarrebruck (Sarre)',['WX5'])
+    if n==1449:event('BURI','15 MAR 1774','Sarrebruck (Sarre)',['WX31'])
+    if n==360:occupation('Vacher',['WX25'])
+    if n==784:occupation('Maître verrier',['VSO6','VSO4'],'1759','Verrerie-Sophie')
     if n==180:occupation('Journalier',['VA1'])
     if n==183:occupation('Servante au moulin',['WR3'],'5 FEB 1805','Seingbouse')
     if n==364:occupation('Charpentier',['WR7'],'1800','Freyming')
@@ -484,7 +498,7 @@ for n in sorted(ppl):
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (5,7,10,12,13,46,179,192,358,359,384,716,717,1432,4229,5029) or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
+        if n in (724,725,727,90,180,181,360,362,363,392,5,7,10,12,13,46,179,192,358,359,384,716,717,1432,4229,5029) or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
@@ -623,6 +637,11 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     if i in (940025,940031,940032):
         event('BAPM',{940025:'7 JUN 1678',940031:'18 DEC 1661',940032:'22 APR 1675'}[i],town,refs.split())
     if i==940025:raw('1 FAMS @F940025@')
+    if i==940033:event('DEAT','5 NOV 1895',town,['WX11'])
+    if i==940034:
+        event('DEAT','3 APR 1873',town,['WX12'])
+        occupation('Journalier',['WX12'])
+    if i==940035:event('DEAT','10 MAR 1888','Petite-Rosselle',['WX23'])
     if i==940013:event('BAPM','30 NOV 1718',town,['TE10'])
     if i==940015:
         event('BAPM','DEC 1754',town,['TE21'])
@@ -730,6 +749,22 @@ raw('1 FAMC @F63@')
 text_line(1,'NOTE','Le corps de l’acte n° 12 le nomme Joseph. La marge donne Georges, prénom de son père. Une seule naissance a été retenue.')
 cite(['CH16','CH17'])
 
+# Les deux frères proposés pour Marguerite Schmitt rejoignent la famille 49.
+assert aschild[49]==49
+for i,g,s,sex,birth,death,job,source,note in vallee.people:
+    refs=source.split()
+    person(950000+i,g,s,sex,private=i in (20,22,23,24,26,28))
+    if birth:event('BIRT',*birth,refs)
+    if death:event('DEAT',*death,refs)
+    if job:occupation(job,refs)
+    if i in (1,8):
+        raw('1 FAMC @F49@')
+        raw('2 STAT challenged')
+    for f,dad,mum,children,wed,ref in vallee.families:
+        if i in (dad,mum):raw(f'1 FAMS @F{950000+f}@')
+        if i in children:raw(f'1 FAMC @F{950000+f}@')
+    text_line(1,'NOTE',note)
+    cite(refs)
 # Marguerite (9) is already in the pedigree. Distinguish the dates from
 # the family chart (C) from the dates confirmed by the Merlebach registers.
 assert aschild[9]==9 and links[18,19]==[9]
@@ -834,6 +869,14 @@ for family,h,w,refs in [
     else:event('MARR',refs=refs)
     cite(refs)
 
+for f,dad,mum,children,wed,ref in vallee.families:
+    raw(f'0 @F{950000+f}@ FAM')
+    if f in (7,8,9):raw('1 RESN privacy')
+    if dad:raw(f'1 HUSB @I{950000+dad}@')
+    if mum:raw(f'1 WIFE @I{950000+mum}@')
+    for i in children:raw(f'1 CHIL @I{950000+i}@')
+    if wed is not None:event('MARR',*wed,ref.split())
+    cite(ref.split())
 raw('0 @F940025@ FAM')
 raw('1 HUSB @I940026@')
 raw('1 WIFE @I940025@')
@@ -873,6 +916,9 @@ for (dad,mum),kids in links.items():
         for i in siblings_gerard:raw(f'1 CHIL @I{i}@')
     if key==1:
         for i,*_ in sisters:raw(f'1 CHIL @I{i}@')
+    if key==49:
+        raw('1 CHIL @I950001@')
+        raw('1 CHIL @I950008@')
     if key==3:raw('1 CHIL @I930001@')
     if key==6:
         raw('1 CHIL @I920002@')
@@ -1019,7 +1065,7 @@ for child in (691,692,1391):
     assert f'1 CHIL @I{child}@' in records['@F691@']
     assert '1 FAMC @F691@' in records[f'@I{child}@']
 assert paths.count(88512)==3 and paths.count(700)==2
-for ch in (98,99,49,2838,337,349,350,85,86,87,171,172,173,174,342,344,345,346,347,348,677,690,692,693,695,708,709,710,1355,1382,1383,2689,2766,5532,11065,22128,354,355,177,771,2,5,6,7,9,10,11,12,14,15,21,22,24,31,39,42,43,44,45,46,48,84,89,91,96,168,169,179,183,192,336,338,358,366,367,384,385,672,676,716,732,734,768,1344,1464):
+for ch in (90,180,181,360,362,363,98,99,49,2838,337,349,350,85,86,87,171,172,173,174,342,344,345,346,347,348,677,690,692,693,695,708,709,710,1355,1382,1383,2689,2766,5532,11065,22128,354,355,177,771,2,5,6,7,9,10,11,12,14,15,21,22,24,31,39,42,43,44,45,46,48,84,89,91,96,168,169,179,183,192,336,338,358,366,367,384,385,672,676,716,732,734,768,1344,1464):
     family=records[f'@F{aschild[ch]}@']
     assert family.count('1 MARR')==1
     assert '2 DATE '+datefr(ppl[ch]['wedding'].partition(' à ')[0]) in family
@@ -1036,8 +1082,8 @@ added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
 added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930029))
 added_families+=sum(f'@F{i}@' in records for i in range(930001,930011))
 assert (added_relatives,added_families)==(35,14)
-added_relatives+=5
-added_families+=2
+added_relatives+=5+len(vallee.people)
+added_families+=2+len(vallee.families)
 assert '2 STAT challenged' not in records['@I930019@']
 for i in [930001,930003,*[r[0] for r in collateral if r[0]!=930019]]:
     assert '2 STAT challenged' in records[f'@I{i}@']

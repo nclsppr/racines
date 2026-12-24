@@ -1724,6 +1724,8 @@
 1 NOTE Née à dix heures du soir au domicile de ses parents. Son père la déclare le 17 mars et dit ne pas savoir signer. Au mariage avec Peter et à la déclaration du décès de ce dernier, elle est inscrite Margaretha Schmitt. En 1904 ell
 2 CONC e vit à Moyeuvre-Grande. Le matricule de Jean dit Schmidt.
 1 SOUR @SSC9@
+1 SOUR @SVSO2@
+1 SOUR @SVSO3@
 1 SOUR @SLY27@
 1 SOUR @SLY28@
 1 SOUR @SSC1@
@@ -2428,17 +2430,24 @@
 2 SOUR @SVA1@
 2 SOUR @SKA1@
 1 FAMC @F90@
+2 STAT challenged
 1 FAMS @F45@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Le mariage de 1840 emploie la graphie Vax. Nicolas est né le 1ᵉʳ avril 1816 à Großrosseln, alors en Prusse. Ses parents sont présents à Merlebach et consentent à son mariage. Nicolas et ses parents font chacun une marque. Le mar
 2 CONC iage de sa fille en 1859 donne la date de son décès à Merlebach. Le 13 décembre 1844 à huit heures du soir naît son fils Pierre. Deux semaines après, le 27 à neuf heures du matin, Nicolas meurt à son domicile. Il a 28 ans.
+1 SOUR @SVA1@
+1 SOUR @SVA2@
+1 SOUR @SVA7@
+1 SOUR @SWX1@
+1 SOUR @SWX3@
+1 SOUR @SWX13@
+1 SOUR @SWX14@
+1 SOUR @SWX15@
+1 SOUR @SWX6@
 1 SOUR @SVA4@
 1 SOUR @SVA3@
 1 SOUR @SVA5@
 1 SOUR @SVA6@
-1 SOUR @SVA7@
-1 SOUR @SVA1@
-1 SOUR @SVA2@
 1 SOUR @SKA1@
 1 SOUR @SKP6@
 1 SOUR @SKP7@
@@ -3599,34 +3608,108 @@
 1 SOUR @SKA5@
 1 SOUR @SKM2@
 0 @I180@ INDI
-1 NAME Georges /VAX/
-2 GIVN Georges
-2 SURN VAX
+1 NAME Johann Georg /WACHS/
+2 GIVN Johann Georg
+2 SURN WACHS
 1 SEX M
+1 BIRT
+2 DATE 12 JUN 1786
+2 PLAC Klarenthal, Sarre, Allemagne
+2 SOUR @SWX5@
+2 SOUR @SWX10@
+2 SOUR @SWX13@
+2 SOUR @SWX1@
+2 SOUR @SWX15@
+2 SOUR @SWX24@
+2 SOUR @SWX25@
+2 SOUR @SWX26@
+1 DEAT
+2 DATE 5 MAR 1852
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX5@
+2 SOUR @SWX10@
+2 SOUR @SWX13@
+2 SOUR @SWX1@
+2 SOUR @SWX15@
+2 SOUR @SWX24@
+2 SOUR @SWX25@
+2 SOUR @SWX26@
+1 BAPM
+2 DATE 15 JUN 1786
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SWX5@
 1 OCCU Journalier
 2 SOUR @SVA1@
+1 FAMC @F180@
+2 STAT challenged
 1 FAMS @F90@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Il vit à Großrosseln, en Prusse, au mariage de son fils à Merlebach. Il assiste à la cérémonie et appose sa marque au bas de l’acte. Le nom est aussi transcrit Vachs. Au décès de son fils en 1844, il est dit journalier, âgé d
-2 CONC e 60 ans et domicilié à Großrosseln.
-1 SOUR @SVA7@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Georges Vax ou Vachs dans les registres de Merlebach, Johann Georg Wachs ou Wax dans les documents sarrois. Il assiste au mariage de Nicolas et y fait une marque. La table de St. Johann donne ses parents et sa naissance le 12 juin 1786
+2 CONC . Son identification au père de Nicolas reste à contrôler au baptême de ce dernier. Baptême le 15 juin au registre 11, p. 247, n° 831, selon la table.
+1 SOUR @SWX5@
+1 SOUR @SWX10@
+1 SOUR @SWX13@
 1 SOUR @SVA1@
 1 SOUR @SVA2@
+1 SOUR @SVA7@
+1 SOUR @SWX1@
+1 SOUR @SWX15@
+1 SOUR @SWX24@
+1 SOUR @SWX25@
+1 SOUR @SWX26@
 0 @I181@ INDI
-1 NAME Anne Marie
+1 NAME Anne Marie /LOHRE/
 2 GIVN Anne Marie
+2 SURN LOHRE
 1 SEX F
+1 BIRT
+2 DATE 14 JUN 1787
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX1@
+2 SOUR @SWX3@
+2 SOUR @SWX6@
+2 SOUR @SWX9@
+2 SOUR @SWX13@
+2 SOUR @SWX14@
+2 SOUR @SWX16@
+2 SOUR @SWX17@
+2 SOUR @SWX22@
+1 DEAT
+2 DATE 7 MAR 1854
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX1@
+2 SOUR @SWX3@
+2 SOUR @SWX6@
+2 SOUR @SWX9@
+2 SOUR @SWX13@
+2 SOUR @SWX14@
+2 SOUR @SWX16@
+2 SOUR @SWX17@
+2 SOUR @SWX22@
 1 OCCU Ménagère
 2 DATE 1844
 2 PLAC Großrosseln, Sarre, Allemagne
 2 SOUR @SVA7@
+1 FAMC @F181@
+2 STAT challenged
 1 FAMS @F90@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Domiciliée à Großrosseln et âgée de 57 ans au mariage de son fils Nicolas en 1840. Son nom ressemble à Thoré dans le texte et sous sa marque. Cette lecture reste à vérifier dans le registre de naissance en Prusse. En 1844, le d
-2 CONC écès de son fils lui donne 62 ans. La graphie du nom se rapproche de Thori.
-1 SOUR @SVA7@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Lore à Gersweiler, Lhore ou Lohre dans les arbres. La lettre initiale ressemble à un T à Merlebach. Deux âges indiqués dans les actes français diffèrent de quatre à cinq ans de la naissance de 1787 attribuée par les relevés. L
+2 CONC e baptême de Nicolas reste à retrouver.
 1 SOUR @SVA1@
 1 SOUR @SVA2@
+1 SOUR @SVA7@
+1 SOUR @SWX1@
+1 SOUR @SWX3@
+1 SOUR @SWX6@
+1 SOUR @SWX9@
+1 SOUR @SWX13@
+1 SOUR @SWX14@
+1 SOUR @SWX16@
+1 SOUR @SWX17@
+1 SOUR @SWX22@
 0 @I182@ INDI
 1 NAME Balthasar /WIRIG/
 2 GIVN Balthasar
@@ -5247,6 +5330,122 @@
 1 SOUR @SRM11@
 1 SOUR @SRM2@
 1 SOUR @SRM1@
+0 @I360@ INDI
+1 NAME Johann /WACHS/
+2 GIVN Johann
+2 SURN WACHS
+1 SEX M
+1 DEAT
+2 DATE 27 FEB 1823
+2 SOUR @SWX4@
+2 SOUR @SWX5@
+2 SOUR @SWX25@
+2 SOUR @SWX24@
+2 SOUR @SWX26@
+1 OCCU Vacher
+2 SOUR @SWX25@
+1 FAMC @F360@
+2 STAT challenged
+1 FAMS @F180@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le livre de familles propose le 23 octobre 1748, mais le garçon de cette date au n° 8088 porte des prénoms différents. Johann, vacher selon le relevé, se remarie le 8 février 1791, après le décès de Susanna.
+1 SOUR @SWX4@
+1 SOUR @SWX5@
+1 SOUR @SWX25@
+1 SOUR @SWX24@
+1 SOUR @SWX26@
+0 @I361@ INDI
+1 NAME Susanna /DENIS/
+2 GIVN Susanna
+2 SURN DENIS
+1 SEX F
+1 BIRT
+2 DATE ABT 1750
+2 SOUR @SWX4@
+2 SOUR @SWX5@
+2 SOUR @SWX25@
+2 SOUR @SWX26@
+1 DEAT
+2 DATE 11 JUL 1789
+2 PLAC Klarenthal, Sarre, Allemagne
+2 SOUR @SWX4@
+2 SOUR @SWX5@
+2 SOUR @SWX25@
+2 SOUR @SWX26@
+1 FAMC @F361@
+1 FAMS @F180@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les graphies Dené, Denis et Denne figurent dans les relevés. Elle laisse notamment Johann Georg, qui vient d’avoir trois ans.
+1 SOUR @SWX4@
+1 SOUR @SWX5@
+1 SOUR @SWX25@
+1 SOUR @SWX26@
+0 @I362@ INDI
+1 NAME Michael /LOHRE/
+2 GIVN Michael
+2 SURN LOHRE
+1 SEX M
+1 BIRT
+2 DATE 11 SEP 1754
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX14@
+2 SOUR @SWX16@
+2 SOUR @SWX17@
+2 SOUR @SWX18@
+2 SOUR @SWX19@
+1 DEAT
+2 DATE 17 JAN 1807
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX14@
+2 SOUR @SWX16@
+2 SOUR @SWX17@
+2 SOUR @SWX18@
+2 SOUR @SWX19@
+1 FAMC @F362@
+2 STAT challenged
+1 FAMS @F181@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Michel en français. Le père de Jean Lohre présent en 1841 à Merlebach ne peut pas être ce Michael si le décès de 1807 est exact.
+1 SOUR @SWX14@
+1 SOUR @SWX16@
+1 SOUR @SWX17@
+1 SOUR @SWX18@
+1 SOUR @SWX19@
+0 @I363@ INDI
+1 NAME Suzanna /PIETTE/
+2 GIVN Suzanna
+2 SURN PIETTE
+1 SEX F
+1 BIRT
+2 DATE 25 OCT 1755
+2 PLAC Petite-Rosselle
+2 SOUR @SWX14@
+2 SOUR @SWX16@
+2 SOUR @SWX17@
+2 SOUR @SWX20@
+2 SOUR @SWX21@
+1 DEAT
+2 DATE 19 DEC 1818
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX14@
+2 SOUR @SWX16@
+2 SOUR @SWX17@
+2 SOUR @SWX20@
+2 SOUR @SWX21@
+1 FAMC @F363@
+2 STAT challenged
+1 FAMS @F181@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’arbre de Jean Jacques Albrecht rapproche Piot et Piette. La famille passe d’une rive de la Rosselle à l’autre.
+1 SOUR @SWX14@
+1 SOUR @SWX16@
+1 SOUR @SWX17@
+1 SOUR @SWX20@
+1 SOUR @SWX21@
 0 @I364@ INDI
 1 NAME Matthias /WIRIG/
 2 GIVN Matthias
@@ -5423,13 +5622,17 @@
 2 DATE 1822
 2 SOUR @SSC10@
 2 SOUR @SSC11@
+1 FAMC @F392@
+2 STAT challenged
 1 FAMS @F196@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE En 1822 il assiste à la noce de son fils Charles. Une histoire de la famille relève aussi les métiers de commerçant et de boucher et mentionne l’achat d’un moulin à Merlebach en 1776. Le métier de meunier reste incertain.
+1 SOUR @SVSO6@
+1 SOUR @SVSO1@
 1 SOUR @SSC10@
 1 SOUR @SSC18@
 1 SOUR @SSC19@
 1 SOUR @SSC11@
-1 SOUR @SVSO1@
 1 SOUR @SVSO2@
 0 @I393@ INDI
 1 NAME Marguerite /SCHMITT/
@@ -7388,6 +7591,207 @@
 1 NOTE Originaire de Montbronn, elle serait morte trois ans avant le mariage de sa fille Anne.
 1 SOUR @SRM13@
 1 SOUR @SRM2@
+0 @I720@ INDI
+1 NAME Johann Nicolaus /WACHS/
+2 GIVN Johann Nicolaus
+2 SURN WACHS
+1 SEX M
+1 BIRT
+2 DATE ABT 1705
+2 SOUR @SWX4@
+2 SOUR @SWX5@
+2 SOUR @SWX25@
+2 SOUR @SWX27@
+1 DEAT
+2 DATE 25 JUN 1779
+2 SOUR @SWX4@
+2 SOUR @SWX5@
+2 SOUR @SWX25@
+2 SOUR @SWX27@
+1 BURI
+2 DATE 26 JUN 1779
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SWX5@
+1 FAMS @F360@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La table signale un veuf de Gertrud, n° 8099. Les prénoms du couple correspondent à ceux des parents de Johann.
+1 SOUR @SWX4@
+1 SOUR @SWX5@
+1 SOUR @SWX25@
+1 SOUR @SWX27@
+0 @I721@ INDI
+1 NAME Anna Gertrud /FELTEN/
+2 GIVN Anna Gertrud
+2 SURN FELTEN
+1 SEX F
+1 BIRT
+2 DATE 30 JUL 1713
+2 PLAC Niedersalbach, Sarre, Allemagne
+2 SOUR @SWX4@
+2 SOUR @SWX25@
+2 SOUR @SWX27@
+2 SOUR @SWX28@
+1 DEAT
+2 DATE 24 JAN 1769
+2 SOUR @SWX4@
+2 SOUR @SWX25@
+2 SOUR @SWX27@
+2 SOUR @SWX28@
+1 FAMS @F360@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le nom de famille est aussi écrit Felt ou Feld. Elle est dite décédée au mariage de son fils en 1770.
+1 SOUR @SWX4@
+1 SOUR @SWX25@
+1 SOUR @SWX27@
+1 SOUR @SWX28@
+0 @I722@ INDI
+1 NAME Peter /DENIS/
+2 GIVN Peter
+2 SURN DENIS
+1 SEX M
+1 FAMS @F361@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Susanna. La table du mariage de 1770 le dit déjà décédé.
+1 SOUR @SWX4@
+1 SOUR @SWX26@
+0 @I723@ INDI
+1 NAME Catharina /LINCK/
+2 GIVN Catharina
+2 SURN LINCK
+1 SEX F
+1 FAMS @F361@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Susanna d’après la table de St. Johann.
+1 SOUR @SWX4@
+1 SOUR @SWX26@
+0 @I724@ INDI
+1 NAME Johannes /LOHRE/
+2 GIVN Johannes
+2 SURN LOHRE
+1 SEX M
+1 BIRT
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SWX29@
+2 SOUR @SWX18@
+2 SOUR @SWX30@
+2 SOUR @SWX31@
+2 SOUR @SWX32@
+2 SOUR @SWX16@
+2 SOUR @SWX19@
+1 DEAT
+2 DATE 24 FEB 1779
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX29@
+2 SOUR @SWX18@
+2 SOUR @SWX30@
+2 SOUR @SWX31@
+2 SOUR @SWX32@
+2 SOUR @SWX16@
+2 SOUR @SWX19@
+1 FAMC @F724@
+2 STAT challenged
+1 FAMS @F362@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Raymond Starck attribue au couple treize enfants, dont deux paires de jumeaux. Le prénom du père varie entre Johannes et Johann Carl. Deux baptêmes proches empêchent de fixer sa naissance.
+1 SOUR @SWX29@
+1 SOUR @SWX18@
+1 SOUR @SWX30@
+1 SOUR @SWX31@
+1 SOUR @SWX32@
+1 SOUR @SWX16@
+1 SOUR @SWX19@
+0 @I725@ INDI
+1 NAME Anna Margarethe /ZIMMER/
+2 GIVN Anna Margarethe
+2 SURN ZIMMER
+1 SEX F
+1 BIRT
+2 DATE 1710
+2 SOUR @SWX19@
+2 SOUR @SWX33@
+2 SOUR @SWX29@
+2 SOUR @SWX16@
+2 SOUR @SWX18@
+1 DEAT
+2 DATE 1781
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX19@
+2 SOUR @SWX33@
+2 SOUR @SWX29@
+2 SOUR @SWX16@
+2 SOUR @SWX18@
+1 FAMC @F725@
+2 STAT challenged
+1 FAMS @F362@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les deux arbres donnent les mêmes parents et le même mariage. Ils hésitent entre octobre et décembre pour sa naissance, et entre le 20 et le 27 août pour son décès.
+1 SOUR @SWX19@
+1 SOUR @SWX33@
+1 SOUR @SWX29@
+1 SOUR @SWX16@
+1 SOUR @SWX18@
+0 @I726@ INDI
+1 NAME Jean Nicolas /PIETTE/
+2 GIVN Jean Nicolas
+2 SURN PIETTE
+1 SEX M
+1 BIRT
+2 DATE 31 DEC 1732
+2 PLAC Petite-Rosselle
+2 SOUR @SWX17@
+2 SOUR @SWX20@
+2 SOUR @SWX21@
+1 DEAT
+2 DATE 15 MAR 1807
+2 PLAC Petite-Rosselle
+2 SOUR @SWX17@
+2 SOUR @SWX20@
+2 SOUR @SWX21@
+1 FAMS @F363@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Une incohérence d’âge à la génération antérieure invite à reprendre les registres de la paroisse.
+1 SOUR @SWX17@
+1 SOUR @SWX20@
+1 SOUR @SWX21@
+0 @I727@ INDI
+1 NAME Catherine /BECKER/
+2 GIVN Catherine
+2 SURN BECKER
+1 SEX F
+1 BIRT
+2 DATE 2 MAR 1733
+2 PLAC Farébersviller
+2 SOUR @SWX21@
+2 SOUR @SWX34@
+2 SOUR @SWX35@
+2 SOUR @SWX17@
+2 SOUR @SWX20@
+1 DEAT
+2 DATE 11 JUL 1773
+2 PLAC Petite-Rosselle
+2 SOUR @SWX21@
+2 SOUR @SWX34@
+2 SOUR @SWX35@
+2 SOUR @SWX17@
+2 SOUR @SWX20@
+1 FAMC @F727@
+2 STAT challenged
+1 FAMS @F363@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mariage attribué à Petite-Rosselle en janvier 1753.
+1 SOUR @SWX21@
+1 SOUR @SWX34@
+1 SOUR @SWX35@
+1 SOUR @SWX17@
+1 SOUR @SWX20@
 0 @I732@ INDI
 1 NAME Jean Étienne /BONHOMME/
 2 GIVN Jean Étienne
@@ -7581,6 +7985,28 @@
 1 SOUR @STE23@
 1 SOUR @STE4@
 1 SOUR @STE16@
+0 @I784@ INDI
+1 NAME Martin /SCHMID/
+2 GIVN Martin
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1727
+2 SOUR @SVSO6@
+1 DEAT
+2 DATE 1791
+2 SOUR @SVSO6@
+1 OCCU Maître verrier
+2 DATE 1759
+2 PLAC Verrerie-Sophie
+2 SOUR @SVSO6@
+2 SOUR @SVSO4@
+1 FAMS @F392@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Christian Schmitt évoque la signature de Martin au bas de l’acte de naissance de son fils Eugène. Il situe son arrivée dans la région de Forbach avec les verriers de Bubenbach. Il reste à relire l’acte qui relie père et fils.
+1 SOUR @SVSO6@
+1 SOUR @SVSO1@
+1 SOUR @SVSO4@
 0 @I900@ INDI
 1 NAME André /FRICHE/
 2 GIVN André
@@ -9430,6 +9856,105 @@
 1 SOUR @SRM20@
 1 SOUR @SRM21@
 1 SOUR @SRM7@
+0 @I1448@ INDI
+1 NAME Johann Carl /LORÉ/
+2 GIVN Johann Carl
+2 SURN LORÉ
+1 SEX M
+1 FAMS @F724@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Également écrit Lohre. À Saint-Jean, le couple fait baptiser Anna Barbara en 1724 puis Heinrich Carl en 1728. Le lien avec Johannes est à vérifier.
+1 SOUR @SWX31@
+1 SOUR @SWX32@
+1 SOUR @SWX30@
+1 SOUR @SWX29@
+0 @I1449@ INDI
+1 NAME Anna Christina /SCHMITT/
+2 GIVN Anna Christina
+2 SURN SCHMITT
+1 SEX F
+1 DEAT
+2 DATE 13 MAR 1774
+2 SOUR @SWX31@
+2 SOUR @SWX32@
+2 SOUR @SWX30@
+2 SOUR @SWX29@
+1 BURI
+2 DATE 15 MAR 1774
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SWX31@
+1 FAMS @F724@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La table la dit veuve de Carl Loré. Les registres signalent plusieurs enfants de ce couple, sans identifier avec certitude le Johannes de Großrosseln.
+1 SOUR @SWX31@
+1 SOUR @SWX32@
+1 SOUR @SWX30@
+1 SOUR @SWX29@
+0 @I1450@ INDI
+1 NAME Peter /ZIMMER/
+2 GIVN Peter
+2 SURN ZIMMER
+1 SEX M
+1 FAMS @F725@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Margarethe selon Albrecht et Starck.
+1 SOUR @SWX19@
+1 SOUR @SWX33@
+0 @I1451@ INDI
+1 NAME Anna Maria /LOTH/
+2 GIVN Anna Maria
+2 SURN LOTH
+1 SEX F
+1 FAMS @F725@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Margarethe selon Albrecht et Starck.
+1 SOUR @SWX19@
+1 SOUR @SWX33@
+0 @I1454@ INDI
+1 NAME Jacob /BECKER/
+2 GIVN Jacob
+2 SURN BECKER
+1 SEX M
+1 BIRT
+2 DATE ABT 1705
+2 SOUR @SWX21@
+2 SOUR @SWX34@
+1 DEAT
+2 DATE 11 APR 1761
+2 PLAC Petite-Rosselle
+2 SOUR @SWX21@
+2 SOUR @SWX34@
+1 FAMS @F727@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père proposé pour Catherine, née à Farébersviller.
+1 SOUR @SWX21@
+1 SOUR @SWX34@
+0 @I1455@ INDI
+1 NAME Barbe /BAUER/
+2 GIVN Barbe
+2 SURN BAUER
+1 SEX F
+1 BIRT
+2 DATE 22 APR 1703
+2 PLAC Farébersviller
+2 SOUR @SWX21@
+2 SOUR @SWX35@
+1 DEAT
+2 DATE 29 MAR 1785
+2 PLAC Petite-Rosselle
+2 SOUR @SWX21@
+2 SOUR @SWX35@
+1 FAMS @F727@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère proposée de Catherine. Le relevé la situe successivement à Farébersviller et Petite-Rosselle.
+1 SOUR @SWX21@
+1 SOUR @SWX35@
 0 @I1464@ INDI
 1 NAME François /BONHOMME/
 2 GIVN François
@@ -14404,6 +14929,69 @@
 1 SOUR @SVA5@
 1 SOUR @SVA6@
 1 SOUR @SKP23@
+0 @I940033@ INDI
+1 NAME Elisabeth /WACHS/
+2 GIVN Elisabeth
+2 SURN WACHS
+1 SEX F
+1 BIRT
+2 DATE 11 JUN 1820
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX9@
+2 SOUR @SWX10@
+2 SOUR @SWX11@
+1 DEAT
+2 DATE 5 NOV 1895
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX11@
+1 FAMC @F90@
+2 STAT challenged
+1 NOTE Mariage proposé à Ludweiler avec Nikolaus Kessler, le 29 septembre 1849.
+1 SOUR @SWX9@
+1 SOUR @SWX10@
+1 SOUR @SWX11@
+0 @I940034@ INDI
+1 NAME Johann /WACHS/
+2 GIVN Johann
+2 SURN WACHS
+1 SEX M
+1 BIRT
+2 DATE 30 DEC 1822
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX9@
+2 SOUR @SWX10@
+2 SOUR @SWX12@
+1 DEAT
+2 DATE 3 APR 1873
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX12@
+1 OCCU Journalier
+2 SOUR @SWX12@
+1 FAMC @F90@
+2 STAT challenged
+1 NOTE Mariage proposé à Ludweiler avec Barbara Kessler, le 5 février 1850.
+1 SOUR @SWX9@
+1 SOUR @SWX10@
+1 SOUR @SWX12@
+0 @I940035@ INDI
+1 NAME Jean Baptiste /WACHS/
+2 GIVN Jean Baptiste
+2 SURN WACHS
+1 SEX M
+1 BIRT
+2 DATE 11 AUG 1826
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX22@
+2 SOUR @SWX23@
+1 DEAT
+2 DATE 10 MAR 1888
+2 PLAC Petite-Rosselle
+2 SOUR @SWX23@
+1 FAMC @F90@
+2 STAT challenged
+1 NOTE Mariage proposé à Petite-Rosselle avec Suzanne Decker le 13 avril 1850.
+1 SOUR @SWX22@
+1 SOUR @SWX23@
 0 @I940031@ INDI
 1 NAME Christine /MEYER/
 2 GIVN Christine
@@ -15111,6 +15699,440 @@
 1 NOTE Le corps de l’acte n° 12 le nomme Joseph. La marge donne Georges, prénom de son père. Une seule naissance a été retenue.
 1 SOUR @SCH16@
 1 SOUR @SCH17@
+0 @I950001@ INDI
+1 NAME Nicolas /SCHMITT/
+2 GIVN Nicolas
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 26 NOV 1851
+2 PLAC Verrerie-Sophie
+2 SOUR @SVSO2@
+1 DEAT
+2 DATE 3 JAN 1938
+2 PLAC Nilvange
+2 SOUR @SVSO2@
+1 OCCU Puddleur aux forges
+2 SOUR @SVSO2@
+1 FAMC @F49@
+2 STAT challenged
+1 FAMS @F950001@
+1 NOTE Le récit familial le rattache à Charles Schmitt et Catherine Arnould. La date de naissance indiquée est antérieure à leur mariage.
+1 SOUR @SVSO2@
+0 @I950002@ INDI
+1 NAME Rose /CIRON/
+2 GIVN Rose
+2 SURN CIRON
+1 SEX F
+1 DEAT
+2 DATE 2 JAN 1887
+2 SOUR @SVSO2@
+2 SOUR @SVSO5@
+1 FAMS @F950001@
+1 NOTE Mère de François-Charles et de Catherine Augustine.
+1 SOUR @SVSO2@
+1 SOUR @SVSO5@
+0 @I950003@ INDI
+1 NAME François-Charles /SCHMITT/
+2 GIVN François-Charles
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 17 JUL 1874
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVSO2@
+2 SOUR @SVSO5@
+1 DEAT
+2 DATE 6 DEC 1954
+2 PLAC Bruxelles, Belgique
+2 SOUR @SVSO2@
+2 SOUR @SVSO5@
+1 OCCU Employé des glaceries
+2 SOUR @SVSO2@
+2 SOUR @SVSO5@
+1 FAMC @F950001@
+1 FAMS @F950002@
+1 NOTE À Zelzate, il travaille dans les bureaux de la verrerie. Ses écrits sont cités dans le récit familial.
+1 SOUR @SVSO2@
+1 SOUR @SVSO5@
+0 @I950004@ INDI
+1 NAME Catherine Augustine /SCHMITT/
+2 GIVN Catherine Augustine
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 DATE 8 APR 1875
+2 SOUR @SVSO2@
+1 DEAT
+2 DATE 23 MAR 1879
+2 SOUR @SVSO2@
+1 FAMC @F950001@
+1 NOTE Deuxième enfant de Nicolas et Rose selon le récit de Christian Schmitt.
+1 SOUR @SVSO2@
+0 @I950005@ INDI
+1 NAME Marie-Hélène /REYNIERS/
+2 GIVN Marie-Hélène
+2 SURN REYNIERS
+1 SEX F
+1 FAMS @F950002@
+1 NOTE Hélène dans le récit du mariage à Zelzate.
+1 SOUR @SVSO5@
+0 @I950006@ INDI
+1 NAME Aimée Malvine Charlotte /SCHMITT/
+2 GIVN Aimée Malvine Charlotte
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 DATE 15 JUN 1908
+2 PLAC Zelzate, Belgique
+2 SOUR @SVSO5@
+1 OCCU Formation d’infirmière
+2 SOUR @SVSO5@
+1 FAMC @F950002@
+1 FAMS @F950003@
+1 NOTE Études d’infirmière à Gand de 1926 à 1929.
+1 SOUR @SVSO5@
+0 @I950007@ INDI
+1 NAME Jean /DEMAN/
+2 GIVN Jean
+2 SURN DEMAN
+1 SEX M
+1 FAMS @F950003@
+1 NOTE Mariage religieux à Saint-Laurent de Zelzate.
+1 SOUR @SVSO5@
+0 @I950008@ INDI
+1 NAME Jean /SCHMITT/
+2 GIVN Jean
+2 SURN SCHMITT
+1 SEX M
+1 DEAT
+2 DATE 28 AUG 1914
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVSO2@
+2 SOUR @SVSO3@
+2 SOUR @SVSO7@
+1 OCCU Ouvrier aux forges
+2 SOUR @SVSO2@
+2 SOUR @SVSO3@
+2 SOUR @SVSO7@
+1 FAMC @F49@
+2 STAT challenged
+1 FAMS @F950004@
+1 NOTE Deux dates de naissance sont données par le même auteur, le 27 décembre 1862 et le 3 octobre 1863. La photo de famille identifie ses enfants.
+1 SOUR @SVSO2@
+1 SOUR @SVSO3@
+1 SOUR @SVSO7@
+0 @I950009@ INDI
+1 NAME Marguerite /ECKER/
+2 GIVN Marguerite
+2 SURN ECKER
+1 SEX F
+1 BIRT
+2 DATE 1867
+2 SOUR @SVSO3@
+2 SOUR @SVSO7@
+1 DEAT
+2 DATE 1941
+2 SOUR @SVSO3@
+2 SOUR @SVSO7@
+1 FAMS @F950004@
+1 NOTE Au n° 8 sur la photographie de mariage de son fils Léopold.
+1 SOUR @SVSO3@
+1 SOUR @SVSO7@
+0 @I950010@ INDI
+1 NAME Charles /SCHMITT/
+2 GIVN Charles
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 22 NOV 1893
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVSO7@
+1 DEAT
+2 DATE 25 AUG 1929
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVSO7@
+1 FAMC @F950004@
+1 NOTE L’aîné des sept enfants, au n° 1 sur la photographie de mariage.
+1 SOUR @SVSO7@
+0 @I950011@ INDI
+1 NAME Jean-Baptiste /SCHMITT/
+2 GIVN Jean-Baptiste
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 13 OCT 1895
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVSO3@
+2 SOUR @SVSO7@
+1 DEAT
+2 DATE 19 JUL 1965
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVSO3@
+2 SOUR @SVSO7@
+1 FAMC @F950004@
+1 NOTE Au n° 3 sur la photographie de mariage.
+1 SOUR @SVSO3@
+1 SOUR @SVSO7@
+0 @I950012@ INDI
+1 NAME François /SCHMITT/
+2 GIVN François
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 13 AUG 1897
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVS75@
+2 SOUR @SVSO7@
+2 SOUR @SVSO8@
+1 DEAT
+2 DATE 19 APR 1975
+2 PLAC Rosselange
+2 SOUR @SVS75@
+2 SOUR @SVSO7@
+2 SOUR @SVSO8@
+1 OCCU Ouvrier au finissage, puis jardinier
+2 SOUR @SVS75@
+2 SOUR @SVSO7@
+2 SOUR @SVSO8@
+1 FAMC @F950004@
+1 FAMS @F950005@
+1 FAMS @F950006@
+1 NOTE Au n° 6 sur la photographie. Il greffait des rosiers et cultivait des fleurs. Acte de décès n° 9.
+1 SOUR @SVS75@
+1 SOUR @SVSO7@
+1 SOUR @SVSO8@
+0 @I950013@ INDI
+1 NAME Jean /SCHMITT/
+2 GIVN Jean
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 25 MAY 1900
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVSO7@
+1 FAMC @F950004@
+1 NOTE N° 5 de la photographie. Son décès est situé en 1973 à Metz dans le récit de famille.
+1 SOUR @SVSO7@
+0 @I950014@ INDI
+1 NAME Anne /SCHMITT/
+2 GIVN Anne
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 DATE 25 MAR 1902
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVS80@
+2 SOUR @SVSO7@
+1 DEAT
+2 DATE 19 JUL 1980
+2 PLAC Chartres
+2 SOUR @SVS80@
+2 SOUR @SVSO7@
+1 FAMC @F950004@
+1 FAMS @F950008@
+1 NOTE N° 4 de la photographie. Décès enregistré à Chartres, n° 656.
+1 SOUR @SVS80@
+1 SOUR @SVSO7@
+0 @I950015@ INDI
+1 NAME Léopold /SCHMITT/
+2 GIVN Léopold
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 10 SEP 1905
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVS73@
+2 SOUR @SVSO7@
+1 DEAT
+2 DATE 5 SEP 1973
+2 PLAC Metz
+2 SOUR @SVS73@
+2 SOUR @SVSO7@
+1 FAMC @F950004@
+1 FAMS @F950009@
+1 NOTE N° 7 sur la photographie de sa première noce. Le fichier des décès donne Metz, n° 1425.
+1 SOUR @SVS73@
+1 SOUR @SVSO7@
+0 @I950016@ INDI
+1 NAME Louise /SCHMITT/
+2 GIVN Louise
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 DATE 10 APR 1908
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVSO7@
+1 DEAT
+2 DATE 25 AUG 1929
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVSO7@
+1 FAMC @F950004@
+1 NOTE N° 2 sur la photographie. La date de décès est identique à celle de Charles dans le tableau familial, à contrôler.
+1 SOUR @SVSO7@
+0 @I950017@ INDI
+1 NAME Anne /KRÄMER/
+2 GIVN Anne
+2 SURN KRÄMER
+1 SEX F
+1 DEAT
+2 DATE 13 APR 1961
+2 SOUR @SVSO7@
+2 SOUR @SVSO8@
+1 FAMS @F950005@
+1 NOTE Le récit évoque deux familles voisines à la cité Saint-Robert.
+1 SOUR @SVSO7@
+1 SOUR @SVSO8@
+0 @I950018@ INDI
+1 NAME Marie-Louise /SCHMITT/
+2 GIVN Marie-Louise
+2 SURN SCHMITT
+1 SEX F
+1 FAMC @F950006@
+1 NOTE N° 10 sur la photographie, citée comme fille de François.
+1 SOUR @SVSO7@
+0 @I950019@ INDI
+1 NAME Charles /SCHMITT/
+2 GIVN Charles
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 2 AUG 1924
+2 PLAC Rosselange
+2 SOUR @SVS05@
+2 SOUR @SVSO7@
+2 SOUR @SVSO8@
+2 SOUR @SVSO10@
+1 DEAT
+2 DATE 4 DEC 2005
+2 PLAC Metz
+2 SOUR @SVS05@
+2 SOUR @SVSO7@
+2 SOUR @SVSO8@
+2 SOUR @SVSO10@
+1 OCCU Contremaître chez de Wendel
+2 SOUR @SVS05@
+2 SOUR @SVSO7@
+2 SOUR @SVSO8@
+2 SOUR @SVSO10@
+1 FAMC @F950005@
+1 FAMS @F950007@
+1 NOTE N° 9 sur le cliché. Son fils Christian présente un autoportrait réalisé avec de la peinture industrielle. Acte de décès n° 2080.
+1 SOUR @SVS05@
+1 SOUR @SVSO7@
+1 SOUR @SVSO8@
+1 SOUR @SVSO10@
+0 @I950020@ INDI
+1 RESN privacy
+1 NAME Paule-Jeannine
+2 GIVN Paule-Jeannine
+1 SEX F
+1 FAMS @F950007@
+1 NOTE Originaire de Toulouse selon son fils Christian. Son nom de naissance reste à relever.
+1 SOUR @SVSO8@
+0 @I950021@ INDI
+1 NAME Jean-Louis /SCHMITT/
+2 GIVN Jean-Louis
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 27 JUL 1949
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVS99@
+2 SOUR @SVSO8@
+2 SOUR @SVSO9@
+2 SOUR @SVSO10@
+2 SOUR @SVSO11@
+1 DEAT
+2 DATE 12 DEC 1998
+2 PLAC Briey
+2 SOUR @SVS99@
+2 SOUR @SVSO8@
+2 SOUR @SVSO9@
+2 SOUR @SVSO10@
+2 SOUR @SVSO11@
+1 OCCU Peintre, sculpteur et enseignant
+2 SOUR @SVS99@
+2 SOUR @SVSO8@
+2 SOUR @SVSO9@
+2 SOUR @SVSO10@
+2 SOUR @SVSO11@
+1 FAMC @F950007@
+1 NOTE Connu sous le nom de Jean-Louis Trévisse. Aîné de quatre frères.
+1 SOUR @SVS99@
+1 SOUR @SVSO8@
+1 SOUR @SVSO9@
+1 SOUR @SVSO10@
+1 SOUR @SVSO11@
+0 @I950022@ INDI
+1 RESN privacy
+1 NAME Christian /SCHMITT/
+2 GIVN Christian
+2 SURN SCHMITT
+1 SEX M
+1 OCCU Auteur et diacre
+2 SOUR @SVSO8@
+2 SOUR @SVSO9@
+2 SOUR @SVSO6@
+1 FAMC @F950007@
+1 NOTE Auteur du recueil familial et frère du peintre Jean-Louis Trévisse.
+1 SOUR @SVSO8@
+1 SOUR @SVSO9@
+1 SOUR @SVSO6@
+0 @I950023@ INDI
+1 RESN privacy
+1 NAME Joël /SCHMITT/
+2 GIVN Joël
+2 SURN SCHMITT
+1 SEX M
+1 FAMC @F950007@
+1 NOTE Cité par son frère Christian dans l’hommage à leur père.
+1 SOUR @SVSO8@
+0 @I950024@ INDI
+1 RESN privacy
+1 NAME Serge /SCHMITT/
+2 GIVN Serge
+2 SURN SCHMITT
+1 SEX M
+1 FAMC @F950007@
+1 NOTE Cité par son frère Christian dans l’hommage à leur père.
+1 SOUR @SVSO8@
+0 @I950025@ INDI
+1 NAME Christophe /KETTMUS/
+2 GIVN Christophe
+2 SURN KETTMUS
+1 SEX M
+1 FAMS @F950008@
+1 NOTE Époux d’Anne selon le récit familial.
+1 SOUR @SVSO7@
+0 @I950026@ INDI
+1 RESN privacy
+1 NAME René
+2 GIVN René
+1 SEX M
+1 FAMC @F950008@
+1 NOTE Fils d’Anne et de Christophe, installé à Chartres selon le récit familial.
+1 SOUR @SVSO7@
+0 @I950027@ INDI
+1 NAME Marie /MARTY/
+2 GIVN Marie
+2 SURN MARTY
+1 SEX F
+1 FAMS @F950009@
+1 NOTE Originaire de Toulouse. Seconde épouse de Léopold selon le récit familial.
+1 SOUR @SVSO7@
+0 @I950028@ INDI
+1 RESN privacy
+1 NAME Monique Danielle
+2 GIVN Monique Danielle
+1 SEX F
+1 BIRT
+2 DATE 1945
+2 PLAC Toulouse
+2 SOUR @SVSO7@
+1 FAMC @F950009@
+1 NOTE Fille de Léopold et Marie. Le mariage photographié vers 1928 concerne une autre union.
+1 SOUR @SVSO7@
 0 @I902001@ INDI
 1 NAME Nicolas /DOR/
 2 GIVN Nicolas
@@ -16045,6 +17067,93 @@
 2 SOUR @SKP18@
 1 SOUR @SKP17@
 1 SOUR @SKP18@
+0 @F950001@ FAM
+1 HUSB @I950001@
+1 WIFE @I950002@
+1 CHIL @I950003@
+1 CHIL @I950004@
+1 MARR
+2 DATE 20 JUN 1874
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVSO2@
+1 SOUR @SVSO2@
+0 @F950002@ FAM
+1 HUSB @I950003@
+1 WIFE @I950005@
+1 CHIL @I950006@
+1 MARR
+2 DATE 23 JUL 1907
+2 PLAC Zelzate, Belgique
+2 SOUR @SVSO5@
+1 SOUR @SVSO5@
+0 @F950003@ FAM
+1 HUSB @I950007@
+1 WIFE @I950006@
+1 MARR
+2 DATE 4 MAY 1935
+2 PLAC Zelzate, Belgique
+2 SOUR @SVSO5@
+1 SOUR @SVSO5@
+0 @F950004@ FAM
+1 HUSB @I950008@
+1 WIFE @I950009@
+1 CHIL @I950010@
+1 CHIL @I950011@
+1 CHIL @I950012@
+1 CHIL @I950013@
+1 CHIL @I950014@
+1 CHIL @I950015@
+1 CHIL @I950016@
+1 MARR Y
+2 SOUR @SVSO3@
+2 SOUR @SVSO7@
+1 SOUR @SVSO3@
+1 SOUR @SVSO7@
+0 @F950005@ FAM
+1 HUSB @I950012@
+1 WIFE @I950017@
+1 CHIL @I950019@
+1 MARR
+2 DATE 2 FEB 1921
+2 PLAC Moyeuvre-Grande
+2 SOUR @SVSO7@
+2 SOUR @SVSO8@
+1 SOUR @SVSO7@
+1 SOUR @SVSO8@
+0 @F950006@ FAM
+1 HUSB @I950012@
+1 CHIL @I950018@
+1 SOUR @SVSO7@
+0 @F950007@ FAM
+1 RESN privacy
+1 HUSB @I950019@
+1 WIFE @I950020@
+1 CHIL @I950021@
+1 CHIL @I950022@
+1 CHIL @I950023@
+1 CHIL @I950024@
+1 MARR Y
+2 SOUR @SVSO8@
+2 SOUR @SVSO9@
+1 SOUR @SVSO8@
+1 SOUR @SVSO9@
+0 @F950008@ FAM
+1 RESN privacy
+1 HUSB @I950025@
+1 WIFE @I950014@
+1 CHIL @I950026@
+1 MARR Y
+2 SOUR @SVSO7@
+1 SOUR @SVSO7@
+0 @F950009@ FAM
+1 RESN privacy
+1 HUSB @I950015@
+1 WIFE @I950027@
+1 CHIL @I950028@
+1 MARR
+2 DATE 1945
+2 SOUR @SVSO7@
+1 SOUR @SVSO7@
 0 @F940025@ FAM
 1 HUSB @I940026@
 1 WIFE @I940025@
@@ -16583,6 +17692,8 @@
 1 SOUR @SLY54@
 1 SOUR @SLY23@
 1 SOUR @SSC9@
+1 SOUR @SVSO2@
+1 SOUR @SVSO3@
 1 SOUR @SSC1@
 1 SOUR @SSC2@
 1 SOUR @SLY52@
@@ -16824,13 +17935,19 @@
 2 PLAC Merlebach
 2 SOUR @SVA1@
 2 SOUR @SVA2@
+1 SOUR @SVA1@
+1 SOUR @SVA2@
+1 SOUR @SVA7@
+1 SOUR @SWX1@
+1 SOUR @SWX3@
+1 SOUR @SWX13@
+1 SOUR @SWX14@
+1 SOUR @SWX15@
+1 SOUR @SWX6@
 1 SOUR @SVA4@
 1 SOUR @SVA3@
 1 SOUR @SVA5@
 1 SOUR @SVA6@
-1 SOUR @SVA7@
-1 SOUR @SVA1@
-1 SOUR @SVA2@
 1 SOUR @SKA1@
 1 SOUR @SKP6@
 1 SOUR @SKP7@
@@ -16879,6 +17996,8 @@
 0 @F49@ FAM
 1 HUSB @I98@
 1 WIFE @I99@
+1 CHIL @I950001@
+1 CHIL @I950008@
 1 CHIL @I49@
 1 MARR
 2 DATE 3 FEB 1852
@@ -17159,10 +18278,36 @@
 0 @F90@ FAM
 1 HUSB @I180@
 1 WIFE @I181@
+1 CHIL @I940033@
+1 CHIL @I940034@
+1 CHIL @I940035@
 1 CHIL @I90@
-1 SOUR @SVA7@
+1 MARR
+2 DATE 18 AUG 1813
+2 PLAC Gersweiler, Sarre, Allemagne
+2 SOUR @SWX1@
+2 SOUR @SWX3@
+2 SOUR @SWX9@
+2 SOUR @SWX14@
+2 NOTE Mariage n° 7 dans l’index officiel de 1813. Le jour et le mois sont tirés de généalogies. Le rattachement repose sur la comparaison avec le mariage du fils et son décès.
+1 SOUR @SWX5@
+1 SOUR @SWX10@
+1 SOUR @SWX13@
 1 SOUR @SVA1@
 1 SOUR @SVA2@
+1 SOUR @SVA7@
+1 SOUR @SWX1@
+1 SOUR @SWX15@
+1 SOUR @SWX24@
+1 SOUR @SWX25@
+1 SOUR @SWX26@
+1 SOUR @SWX3@
+1 SOUR @SWX6@
+1 SOUR @SWX9@
+1 SOUR @SWX14@
+1 SOUR @SWX16@
+1 SOUR @SWX17@
+1 SOUR @SWX22@
 0 @F91@ FAM
 1 HUSB @I182@
 1 WIFE @I183@
@@ -17605,6 +18750,37 @@
 1 SOUR @SRM7@
 1 SOUR @SRM2@
 1 SOUR @SRM11@
+0 @F180@ FAM
+1 HUSB @I360@
+1 WIFE @I361@
+1 CHIL @I180@
+1 MARR
+2 DATE OCT 1770
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SWX4@
+2 SOUR @SWX25@
+2 NOTE St. Johann, n° 8085. Le 23 dans la table manuscrite, le 22 dans le relevé généalogique.
+1 SOUR @SWX4@
+1 SOUR @SWX5@
+1 SOUR @SWX25@
+1 SOUR @SWX24@
+1 SOUR @SWX26@
+0 @F181@ FAM
+1 HUSB @I362@
+1 WIFE @I363@
+1 CHIL @I181@
+1 MARR
+2 DATE 9 MAY 1780
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX16@
+2 SOUR @SWX17@
+1 SOUR @SWX14@
+1 SOUR @SWX16@
+1 SOUR @SWX17@
+1 SOUR @SWX18@
+1 SOUR @SWX19@
+1 SOUR @SWX20@
+1 SOUR @SWX21@
 0 @F182@ FAM
 1 HUSB @I364@
 1 WIFE @I365@
@@ -17665,11 +18841,12 @@
 1 HUSB @I392@
 1 WIFE @I393@
 1 CHIL @I196@
+1 SOUR @SVSO6@
+1 SOUR @SVSO1@
 1 SOUR @SSC10@
 1 SOUR @SSC18@
 1 SOUR @SSC19@
 1 SOUR @SSC11@
-1 SOUR @SVSO1@
 1 SOUR @SVSO2@
 0 @F197@ FAM
 1 HUSB @I394@
@@ -18166,6 +19343,57 @@
 1 SOUR @SRM12@
 1 SOUR @SRM2@
 1 SOUR @SRM13@
+0 @F360@ FAM
+1 HUSB @I720@
+1 WIFE @I721@
+1 CHIL @I360@
+1 MARR
+2 DATE 8 OCT 1742
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SWX27@
+2 SOUR @SWX28@
+1 SOUR @SWX4@
+1 SOUR @SWX5@
+1 SOUR @SWX25@
+1 SOUR @SWX27@
+1 SOUR @SWX28@
+0 @F361@ FAM
+1 HUSB @I722@
+1 WIFE @I723@
+1 CHIL @I361@
+1 SOUR @SWX4@
+1 SOUR @SWX26@
+0 @F362@ FAM
+1 HUSB @I724@
+1 WIFE @I725@
+1 CHIL @I362@
+1 MARR
+2 DATE 1 FEB 1740
+2 PLAC Großrosseln, Sarre, Allemagne
+2 SOUR @SWX18@
+2 SOUR @SWX19@
+1 SOUR @SWX29@
+1 SOUR @SWX18@
+1 SOUR @SWX30@
+1 SOUR @SWX31@
+1 SOUR @SWX32@
+1 SOUR @SWX16@
+1 SOUR @SWX19@
+1 SOUR @SWX33@
+0 @F363@ FAM
+1 HUSB @I726@
+1 WIFE @I727@
+1 CHIL @I363@
+1 MARR
+2 DATE 16 JAN 1753
+2 PLAC Petite-Rosselle
+2 SOUR @SWX20@
+2 SOUR @SWX21@
+1 SOUR @SWX17@
+1 SOUR @SWX20@
+1 SOUR @SWX21@
+1 SOUR @SWX34@
+1 SOUR @SWX35@
 0 @F366@ FAM
 1 HUSB @I732@
 1 WIFE @I733@
@@ -18242,6 +19470,12 @@
 1 SOUR @STE34@
 1 SOUR @STE35@
 1 SOUR @STE23@
+0 @F392@ FAM
+1 HUSB @I784@
+1 CHIL @I392@
+1 SOUR @SVSO6@
+1 SOUR @SVSO1@
+1 SOUR @SVSO4@
 0 @F450@ FAM
 1 HUSB @I900@
 1 WIFE @I901@
@@ -18711,6 +19945,27 @@
 1 SOUR @SRM21@
 1 SOUR @SRM7@
 1 SOUR @SRM20@
+0 @F724@ FAM
+1 HUSB @I1448@
+1 WIFE @I1449@
+1 CHIL @I724@
+1 SOUR @SWX31@
+1 SOUR @SWX32@
+1 SOUR @SWX30@
+1 SOUR @SWX29@
+0 @F725@ FAM
+1 HUSB @I1450@
+1 WIFE @I1451@
+1 CHIL @I725@
+1 SOUR @SWX19@
+1 SOUR @SWX33@
+0 @F727@ FAM
+1 HUSB @I1454@
+1 WIFE @I1455@
+1 CHIL @I727@
+1 SOUR @SWX21@
+1 SOUR @SWX34@
+1 SOUR @SWX35@
 0 @F732@ FAM
 1 HUSB @I1464@
 1 WIFE @I1465@
@@ -22894,4 +24149,142 @@
 0 @SSC22@ SOUR
 1 TITL AD Moselle • Folkling, décès de Guillaume Arnu, le 6 février 1814 · 9 NUM /225EC3, vue 6
 1 NOTE https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/6
+0 @SWX1@ SOUR
+1 TITL Archives de Sarrebruck • Mariages de Gersweiler, index de 1798 à 1875, Wachs et Lore, n° 7 de 1813, p. 25
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340445.pdf#page=25
+0 @SWX2@ SOUR
+1 TITL Archives de Sarrebruck • Notice de l’index de Gersweiler
+1 NOTE https://scopearchiv.saarbruecken.de/detail.aspx?ID=399978
+0 @SWX3@ SOUR
+1 TITL Archives de Sarrebruck • Gersweiler, registre ZR 431, année 1813
+1 NOTE https://scopearchiv.saarbruecken.de/detail.aspx?ID=47891
+0 @SWX4@ SOUR
+1 TITL Archives de Sarrebruck • Table catholique de St. Johann, Malstatt et Burbach, film 685, mariage Wachs et Dené en 1770, quatre parents, n° 8085
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=283
+0 @SWX5@ SOUR
+1 TITL Archives de Sarrebruck • Table catholique de St. Johann, Malstatt et Burbach, film 685, Johann Georg, n° 8097, décès et remariage dans la famille
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=284
+0 @SWX6@ SOUR
+1 TITL Archives diocésaines de Trèves • Großrosseln, St. Wendalinus, Kb 2 et Kb 9, inventaire p. 123
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=125
+0 @SWX7@ SOUR
+1 TITL AD Moselle • Merlebach, mariage de Jean Lohre et Catherine Kamp, le 15 novembre 1841, n° 52 · 9 NUM /462EC2, vue 794
+1 NOTE https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/794
+0 @SWX8@ SOUR
+1 TITL AD Moselle • Merlebach, fin du mariage Lohre et Kamp, témoins à gauche · 9 NUM /462EC2, vue 795
+1 NOTE https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/795
+0 @SWX9@ SOUR
+1 TITL Geneanet • Alfred Burtin, Anna Maria Lohre
+1 NOTE https://gw.geneanet.org/aburtin?lang=no&n=lohre&p=anna+maria
+0 @SWX10@ SOUR
+1 TITL Geneanet • Alfred Burtin, Johann Georg Wachs ou Wax
+1 NOTE https://gw.geneanet.org/aburtin?lang=no&n=wachs&p=johann+georg
+0 @SWX11@ SOUR
+1 TITL Geneanet • Alfred Burtin, Elisabeth Wachs et Nikolaus Kessler
+1 NOTE https://gw.geneanet.org/aburtin?lang=no&n=wachs&oc=1&p=elisabeth
+0 @SWX12@ SOUR
+1 TITL Geneanet • Alfred Burtin, Johann Wachs et Barbara Kessler
+1 NOTE https://gw.geneanet.org/aburtin?lang=no&n=wachs&oc=1&p=johann
+0 @SWX13@ SOUR
+1 TITL Geneanet • Jean Jacques Albrecht, Nicolas Wax, ses parents, son épouse et sa fille Suzanne
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=wax&p=nicolas
+0 @SWX14@ SOUR
+1 TITL Geneanet • Jean Jacques Albrecht, Anna Maria Lhore ou Lohre
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=lhore+lohre&p=anna+maria
+0 @SWX15@ SOUR
+1 TITL Geneanet • Jean Jacques Albrecht, Johann Georg Wax ou Wachs
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=wax+wachs&p=johann+georg
+0 @SWX16@ SOUR
+1 TITL Geneanet • Jean Jacques Albrecht, Michael Lohre
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=michael
+0 @SWX17@ SOUR
+1 TITL Geneanet • Jean Jacques Albrecht, Suzanna Piot ou Piette
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=piot+piette&p=suzanna
+0 @SWX18@ SOUR
+1 TITL Geneanet • Jean Jacques Albrecht, Johannes Lohre
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=johannes
+0 @SWX19@ SOUR
+1 TITL Geneanet • Jean Jacques Albrecht, Anna Margarethe Zimmer
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=zimmer&p=anna+margarethe
+0 @SWX20@ SOUR
+1 TITL Geneanet • Jean Jacques Albrecht, Jean Nicolas Piette
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=piette&p=jean+nicolas
+0 @SWX21@ SOUR
+1 TITL Geneanet • Jean Jacques Albrecht, Catherine Becker
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=becker&p=catherine
+0 @SWX22@ SOUR
+1 TITL Geneanet • Claude Cartigny, Anna Maria Lohre
+1 NOTE https://gw.geneanet.org/ccch4142?lang=no&n=lohre&p=a.maria
+0 @SWX23@ SOUR
+1 TITL Geneanet • Claude Cartigny, Jean Baptiste Wachs, mariage de 1850
+1 NOTE https://gw.geneanet.org/ccch4142?lang=no&n=wachs&p=j.baptiste
+0 @SWX24@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Georg Wachs à Krughütte
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wachs&p=johann+georg
+0 @SWX25@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Wachs, familles catholiques de St. Johann, n° 3261
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wachs&oc=1&p=johann
+0 @SWX26@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Susanna Denis
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=denis&p=susanna
+0 @SWX27@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Nicolaus Wachs, familles de St. Johann, n° 3260
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wachs&p=johann+nicolaus
+0 @SWX28@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Gertrud Felten
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=felten&p=anna+gertrud
+0 @SVSO6@ SOUR
+1 TITL Christian Schmitt • Les Ombrageux Hercyniens, avant-propos, p. V et VI, Éditions Jalon
+1 NOTE https://editions-jalon.fr/wp-content/uploads/2022/06/Pages-de-schmitt.pdf#page=5
+0 @SWX29@ SOUR
+1 TITL Raymond Starck • Les habitants de Großrosseln, notice de Johannes Lohre et d’Anna Margarethe Zimmer
+1 NOTE https://gw.geneanet.org/poupy7?lang=no&n=lohre+lore+loret&oc=238&p=johannes
+0 @SWX30@ SOUR
+1 TITL Jean Jacques Albrecht • Johann Carl Lohre et Anna Christine Schmitt
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=johann+carl
+0 @SWX31@ SOUR
+1 TITL Archives de Sarrebruck • Table catholique de St. Johann, film 685, Anna Barbara Loré et décès de sa mère, n° 4887 et 4888
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=173
+0 @SWX32@ SOUR
+1 TITL Archives de Sarrebruck • Table catholique de St. Johann, film 685, Heinrich Carl Loré, baptême n° 4903
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=174
+0 @SVSO7@ SOUR
+1 TITL Christian Schmitt • Sept enfants en photo au mariage de Léopold et portraits de François
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/les-enfants-de.html
+0 @SVSO8@ SOUR
+1 TITL Christian Schmitt • Autoportrait de Charles Schmitt et témoignage de son fils Christian
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/charles.html
+0 @SVSO9@ SOUR
+1 TITL Christian Schmitt • Jean-Louis Trévisse au travail et témoignage de son frère
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-louis.html
+0 @SVSO10@ SOUR
+1 TITL Espace Trévisse • Parcours de Jean-Louis Schmitt, peinture, sculpture et enseignement
+1 NOTE https://espacetrevisse.e-monsite.com/pages/trevisse/presentation.html
+0 @SVSO11@ SOUR
+1 TITL Nomistoria • Décès de Jean-Louis Schmitt, né le 27 juillet 1949 à Moyeuvre-Grande, d’après les données agrégées de l’Insee
+1 NOTE https://www.nomistoria.com/personne/schmitt-jean-louis-1949-1998-0744ff61/
+0 @SVS73@ SOUR
+1 TITL Insee • Fichier des décès de 1973, Léopold Schmitt, Metz, n° 1425 (fichier texte annuel)
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt
+0 @SVS75@ SOUR
+1 TITL Insee • Fichier des décès de 1975, François Schmitt, Rosselange, n° 9 (fichier texte annuel)
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183159/deces-1975.txt
+0 @SVS80@ SOUR
+1 TITL Insee • Fichier des décès de 1980, Anne Schmitt, Chartres, n° 656 (fichier texte annuel)
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184308/deces-1980.txt
+0 @SVS05@ SOUR
+1 TITL Insee • Fichier des décès de 2005, Charles Schmitt, Metz, n° 2080 (fichier texte annuel)
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190939/deces-2005.txt
+0 @SVS99@ SOUR
+1 TITL Insee • Décès de Jean-Louis Schmitt le 12 décembre 1998 à Briey, acte n° 442, enregistré dans le fichier annuel 1999
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190038/deces-1999.txt
+0 @SWX33@ SOUR
+1 TITL Raymond Starck • Anna Margarethe Zimmer, comparaison des dates de 1710 et 1781
+1 NOTE https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=anna+margarethe
+0 @SWX34@ SOUR
+1 TITL Jean Jacques Albrecht • Jacob Becker à Petite-Rosselle
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=becker&p=jacob
+0 @SWX35@ SOUR
+1 TITL Jean Jacques Albrecht • Barbe Bauer à Farébersviller
+1 NOTE https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=barbe
 0 TRLR

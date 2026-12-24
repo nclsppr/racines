@@ -43,7 +43,10 @@ for(const n of pending){
  }
 }
 const kinSections={
- apolline:[940025,940026,940027,940028,940029,940030],baptemes:[940031,940022,940023,940024,940032,940025],juliette:[920001],thisse:[920002,920003,920004,920005],patrick:[930001,930002],
+ nicolasschmitt:[950001,950002,950003,950004],zelzate:[950003,950005,950006,950007],
+ noce:[950008,950009,950010,950011,950012,950013,950014,950015,950016],rosiers:[950012,950017,950018,950019],
+ autoportrait:[950019,950020,950021,950022,950023,950024],trevisse:[950021,950022],
+ wax:[940033,940034,940035],apolline:[940025,940026,940027,940028,940029,940030],baptemes:[940031,940022,940023,940024,940032,940025],juliette:[920001],thisse:[920002,920003,920004,920005],patrick:[930001,930002],
  pierrejean:[930003],pister:[930004,930005],alain:[930022,930023,930024,930025],
  ajdnik:[930026,930027,930028],wadgassenbreyer:[940019,940020,940021,940001],heerlen:[940002],pawlak:[930006,930007,930008,930009],kupper:[930010,930011,930012],
  julie:[930013,930014,930015,930016,930020,930021],vachs:[930017,930018,930019],
@@ -62,7 +65,7 @@ const kinList=Object.values(relatives).sort((a,b)=>
 function relativeMatches(terms,withKin=false){
  return kinList.filter(p=>{
   const names=withKin?[...kinship.get(p.id).keys()].map(n=>nameOf(kinName(n))):[];
-  const text=fold([nameOf(p),p.bp,p.born,p.dp,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,...names].join(' '));
+  const text=fold([nameOf(p),p.bp,p.born,p.dp,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,...names].join(' '));
   return terms.every(t=>text.includes(t));
  });
 }
@@ -104,6 +107,7 @@ function relativePage(id){
    ${p.occupation?fact('tool','Activité',p.occupation):''}
   </div>
   ${p.note?`<p class="mt">${e(p.note)}</p>`:''}
+  ${id>=950001&&id<=950028?iconography('moyeuvre',p.sources):''}
   ${id===930022?`<a class="under mt" href="${e(S.PI3.url)}" target="_blank" rel="noopener noreferrer">Voir le portrait dans le bulletin de Spicheren ${ic('external')}</a>`:''}
   ${kinLinks(id)}${context}
   <details class="mt"><summary>Sources (${refs.length})</summary>${refs.map(ref).join('')}</details>

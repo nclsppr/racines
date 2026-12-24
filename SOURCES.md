@@ -907,16 +907,62 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SC15 | [AD Moselle • Forbach, fin de l’acte de naissance n° 63 · 9 NUM /230EC24, vue 170](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/170) | 2 |
 | SC16 | [AD Moselle • Forbach, décès n° 115 de Louise Walter le 27 mai 1846, en haut à droite · 9 NUM /230EC14, vue 221](https://www.archives57.com/ark:/23948/1441248.1822554/dao/0/221) | 5 |
 | SC17 | [Mapcarta • Localité de Verrerie-Sophie, coordonnées arrondies](https://mapcarta.com/fr/36980984) | 0 |
-| VSO1 | [Christian Schmitt • Les Schmid verriers, Eugène, ses métiers et ses deux fils prénommés Charles](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/eugene.html) | 3 |
-| VSO2 | [Christian Schmitt • Les Schmid verriers, Portrait de Nicolas et filiation des deux frères de Moyeuvre](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html) | 5 |
-| VSO3 | [Christian Schmitt • Les Schmid verriers, Jean Schmitt et la cité Saint-Robert](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-schmitt.html) | 0 |
-| VSO4 | [Christian Schmitt • Les Schmid verriers, Les verriers de Bubenbach à Forbach, 1759](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/l.html) | 0 |
+| VSO1 | [Christian Schmitt • Les Schmid verriers, Eugène, ses métiers et ses deux fils prénommés Charles](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/eugene.html) | 4 |
+| VSO2 | [Christian Schmitt • Les Schmid verriers, Portrait de Nicolas et filiation des deux frères de Moyeuvre](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/nicolas.html) | 6 |
+| VSO3 | [Christian Schmitt • Les Schmid verriers, Jean Schmitt et la cité Saint-Robert](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-schmitt.html) | 1 |
+| VSO4 | [Christian Schmitt • Les Schmid verriers, Les verriers de Bubenbach à Forbach, 1759](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/l.html) | 1 |
 | VSO5 | [Christian Schmitt • Les Schmid verriers, Portrait de François-Charles et de sa famille](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/francois.html) | 0 |
 | SC18 | [AD Moselle • Forbach, décès du cordonnier Charles Schmitt, n° 154, 6 août 1828 · 9 NUM /230EC24, vue 616](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/616) | 4 |
 | SC19 | [AD Moselle • Forbach, fin de l’acte n° 154, 1828 · 9 NUM /230EC24, vue 617](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/617) | 3 |
 | SC20 | [AD Moselle • Folkling, décès d’Anne Barbier, le 7 janvier 1814 · 9 NUM /225EC3, vue 3](https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/3) | 3 |
 | SC21 | [AD Moselle • Folkling, suite de l’acte de décès d’Anne Barbier · 9 NUM /225EC3, vue 4](https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/4) | 3 |
 | SC22 | [AD Moselle • Folkling, décès de Guillaume Arnu, le 6 février 1814 · 9 NUM /225EC3, vue 6](https://www.archives57.com/ark:/23948/1446166.1822473/dao/0/6) | 3 |
+| WX1 | [Archives de Sarrebruck • Mariages de Gersweiler, index de 1798 à 1875, Wachs et Lore, n° 7 de 1813, p. 25](https://scopearchiv.saarbruecken.de/Dateien/68/D340445.pdf#page=25) | 3 |
+| WX2 | [Archives de Sarrebruck • Notice de l’index de Gersweiler](https://scopearchiv.saarbruecken.de/detail.aspx?ID=399978) | 0 |
+| WX3 | [Archives de Sarrebruck • Gersweiler, registre ZR 431, année 1813](https://scopearchiv.saarbruecken.de/detail.aspx?ID=47891) | 2 |
+| WX4 | [Archives de Sarrebruck • Table catholique de St. Johann, Malstatt et Burbach, film 685, mariage Wachs et Dené en 1770, quatre parents, n° 8085](https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=283) | 6 |
+| WX5 | [Archives de Sarrebruck • Table catholique de St. Johann, Malstatt et Burbach, film 685, Johann Georg, n° 8097, décès et remariage dans la famille](https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=284) | 4 |
+| WX6 | [Archives diocésaines de Trèves • Großrosseln, St. Wendalinus, Kb 2 et Kb 9, inventaire p. 123](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=125) | 2 |
+| WX7 | [AD Moselle • Merlebach, mariage de Jean Lohre et Catherine Kamp, le 15 novembre 1841, n° 52 · 9 NUM /462EC2, vue 794](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/794) | 0 |
+| WX8 | [AD Moselle • Merlebach, fin du mariage Lohre et Kamp, témoins à gauche · 9 NUM /462EC2, vue 795](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/795) | 0 |
+| WX9 | [Geneanet • Alfred Burtin, Anna Maria Lohre](https://gw.geneanet.org/aburtin?lang=no&n=lohre&p=anna+maria) | 1 |
+| WX10 | [Geneanet • Alfred Burtin, Johann Georg Wachs ou Wax](https://gw.geneanet.org/aburtin?lang=no&n=wachs&p=johann+georg) | 1 |
+| WX11 | [Geneanet • Alfred Burtin, Elisabeth Wachs et Nikolaus Kessler](https://gw.geneanet.org/aburtin?lang=no&n=wachs&oc=1&p=elisabeth) | 0 |
+| WX12 | [Geneanet • Alfred Burtin, Johann Wachs et Barbara Kessler](https://gw.geneanet.org/aburtin?lang=no&n=wachs&oc=1&p=johann) | 0 |
+| WX13 | [Geneanet • Jean Jacques Albrecht, Nicolas Wax, ses parents, son épouse et sa fille Suzanne](https://gw.geneanet.org/jjsand?lang=no&n=wax&p=nicolas) | 3 |
+| WX14 | [Geneanet • Jean Jacques Albrecht, Anna Maria Lhore ou Lohre](https://gw.geneanet.org/jjsand?lang=no&n=lhore+lohre&p=anna+maria) | 4 |
+| WX15 | [Geneanet • Jean Jacques Albrecht, Johann Georg Wax ou Wachs](https://gw.geneanet.org/jjsand?lang=no&n=wax+wachs&p=johann+georg) | 2 |
+| WX16 | [Geneanet • Jean Jacques Albrecht, Michael Lohre](https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=michael) | 5 |
+| WX17 | [Geneanet • Jean Jacques Albrecht, Suzanna Piot ou Piette](https://gw.geneanet.org/jjsand?lang=no&n=piot+piette&p=suzanna) | 5 |
+| WX18 | [Geneanet • Jean Jacques Albrecht, Johannes Lohre](https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=johannes) | 3 |
+| WX19 | [Geneanet • Jean Jacques Albrecht, Anna Margarethe Zimmer](https://gw.geneanet.org/jjsand?lang=no&n=zimmer&p=anna+margarethe) | 5 |
+| WX20 | [Geneanet • Jean Jacques Albrecht, Jean Nicolas Piette](https://gw.geneanet.org/jjsand?lang=no&n=piette&p=jean+nicolas) | 3 |
+| WX21 | [Geneanet • Jean Jacques Albrecht, Catherine Becker](https://gw.geneanet.org/jjsand?lang=no&n=becker&p=catherine) | 5 |
+| WX22 | [Geneanet • Claude Cartigny, Anna Maria Lohre](https://gw.geneanet.org/ccch4142?lang=no&n=lohre&p=a.maria) | 1 |
+| WX23 | [Geneanet • Claude Cartigny, Jean Baptiste Wachs, mariage de 1850](https://gw.geneanet.org/ccch4142?lang=no&n=wachs&p=j.baptiste) | 0 |
+| WX24 | [Geneanet • Kurt Grathwohl, Johann Georg Wachs à Krughütte](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wachs&p=johann+georg) | 2 |
+| WX25 | [Geneanet • Kurt Grathwohl, Johann Wachs, familles catholiques de St. Johann, n° 3261](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wachs&oc=1&p=johann) | 5 |
+| WX26 | [Geneanet • Kurt Grathwohl, Susanna Denis](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=denis&p=susanna) | 5 |
+| WX27 | [Geneanet • Kurt Grathwohl, Johann Nicolaus Wachs, familles de St. Johann, n° 3260](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wachs&p=johann+nicolaus) | 2 |
+| WX28 | [Geneanet • Kurt Grathwohl, Anna Gertrud Felten](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=felten&p=anna+gertrud) | 1 |
+| VSO6 | [Christian Schmitt • Les Ombrageux Hercyniens, avant-propos, p. V et VI, Éditions Jalon](https://editions-jalon.fr/wp-content/uploads/2022/06/Pages-de-schmitt.pdf#page=5) | 2 |
+| WX29 | [Raymond Starck • Les habitants de Großrosseln, notice de Johannes Lohre et d’Anna Margarethe Zimmer](https://gw.geneanet.org/poupy7?lang=no&n=lohre+lore+loret&oc=238&p=johannes) | 4 |
+| WX30 | [Jean Jacques Albrecht • Johann Carl Lohre et Anna Christine Schmitt](https://gw.geneanet.org/jjsand?lang=no&n=lohre&p=johann+carl) | 3 |
+| WX31 | [Archives de Sarrebruck • Table catholique de St. Johann, film 685, Anna Barbara Loré et décès de sa mère, n° 4887 et 4888](https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=173) | 3 |
+| WX32 | [Archives de Sarrebruck • Table catholique de St. Johann, film 685, Heinrich Carl Loré, baptême n° 4903](https://scopearchiv.saarbruecken.de/Dateien/68/D340440.pdf#page=174) | 3 |
+| VSO7 | [Christian Schmitt • Sept enfants en photo au mariage de Léopold et portraits de François](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/les-enfants-de.html) | 0 |
+| VSO8 | [Christian Schmitt • Autoportrait de Charles Schmitt et témoignage de son fils Christian](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/charles.html) | 0 |
+| VSO9 | [Christian Schmitt • Jean-Louis Trévisse au travail et témoignage de son frère](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine-bis/jean-louis.html) | 0 |
+| VSO10 | [Espace Trévisse • Parcours de Jean-Louis Schmitt, peinture, sculpture et enseignement](https://espacetrevisse.e-monsite.com/pages/trevisse/presentation.html) | 0 |
+| VSO11 | [Nomistoria • Décès de Jean-Louis Schmitt, né le 27 juillet 1949 à Moyeuvre-Grande, d’après les données agrégées de l’Insee](https://www.nomistoria.com/personne/schmitt-jean-louis-1949-1998-0744ff61/) | 0 |
+| VS73 | [Insee • Fichier des décès de 1973, Léopold Schmitt, Metz, n° 1425 (fichier texte annuel)](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt) | 0 |
+| VS75 | [Insee • Fichier des décès de 1975, François Schmitt, Rosselange, n° 9 (fichier texte annuel)](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183159/deces-1975.txt) | 0 |
+| VS80 | [Insee • Fichier des décès de 1980, Anne Schmitt, Chartres, n° 656 (fichier texte annuel)](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184308/deces-1980.txt) | 0 |
+| VS05 | [Insee • Fichier des décès de 2005, Charles Schmitt, Metz, n° 2080 (fichier texte annuel)](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190939/deces-2005.txt) | 0 |
+| VS99 | [Insee • Décès de Jean-Louis Schmitt le 12 décembre 1998 à Briey, acte n° 442, enregistré dans le fichier annuel 1999](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190038/deces-1999.txt) | 0 |
+| WX33 | [Raymond Starck • Anna Margarethe Zimmer, comparaison des dates de 1710 et 1781](https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=anna+margarethe) | 3 |
+| WX34 | [Jean Jacques Albrecht • Jacob Becker à Petite-Rosselle](https://gw.geneanet.org/jjsand?lang=no&n=becker&p=jacob) | 2 |
+| WX35 | [Jean Jacques Albrecht • Barbe Bauer à Farébersviller](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=barbe) | 2 |
 
 ## Pistes annexes
 
