@@ -8,7 +8,9 @@ Le dossier `public` contient tout le site. Aucun service applicatif, outil de co
 
 ## Hébergement Cloudflare
 
-Les fichiers de `public` sont destinés à Cloudflare Workers Static Assets. Le projet `racines` sert uniquement des fichiers statiques. Les publications sont directes, sans déploiement automatique à chaque modification Git.
+Les fichiers de `public` sont destinés à Cloudflare Workers Static Assets. Le projet `racines` sert uniquement des fichiers statiques. Chaque push sur `main` lance [la publication GitHub Actions](.github/workflows/publier.yml), sans approbation manuelle. Seul `public/` est envoyé au Worker. Le workflow vérifie ensuite le contenu de `data.js` sur les deux domaines. Pour relancer une publication, choisir la branche `main` dans [Actions](https://github.com/nclsppr/racines/actions/workflows/publier.yml).
+
+Le nom du Worker est défini dans `cloudflare.config.ts`. GitHub Actions utilise la variable `CLOUDFLARE_ACCOUNT_ID` et le secret `CLOUDFLARE_API_TOKEN`, limité à ce Worker. Les domaines restent configurés dans Cloudflare. Pour vérifier le contenu avant envoi en local, lancer `npx --yes cf@1.4.0 deploy public --dry-run`.
 
 - https://racines.pieper.fr
 - https://racines.nicolaspieper.com

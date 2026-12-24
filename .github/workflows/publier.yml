@@ -1,0 +1,41 @@
+name: Publier Racines sur Cloudflare
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: racines-production
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: public
+      - name: Publier le dossier public
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx --yes cf@1.4.0 deploy public
+      - name: Contrôler les deux domaines
+        run: |
+          for site in racines.pieper.fr racines.nicolaspieper.com; do
+            for i in {1..12}; do
+              if curl --silent --show-error --fail --max-time 10 "https://$site/data.js?version=$GITHUB_SHA" | cmp -s public/data.js -; then
+                echo "$site sert les données attendues"
+                break
+              fi
+              if [ "$i" = 12 ]; then echo "::error::Vérifier la publication sur $site"; exit 1; fi
+              sleep 5
+            done
+          done
