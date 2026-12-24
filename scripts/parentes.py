@@ -128,6 +128,43 @@ people.extend([
 ])
 unions.append((960018,960060,960061,'20 AUG 1857',R,'CF39 CF43'))
 
+# Les Beringer de Riedseltz. Réserver les liens directs à ceux que la source énonce.
+SJ='Saint-Jean-de-Bassel'
+SB='Strasbourg (Bas-Rhin)'
+WI='Wissembourg (Bas-Rhin)'
+people.extend([
+ (960062,960014,False,'Thérèse','BERINGER','F',('12 AUG 1894',R),('8 APR 1969',R),'','CF49 BER1 CF40 CF41','Theresia est née le 12 août, déclarée le 15. La marge donne son mariage avec Joseph Kopp. La généalogie de Riedseltz propose quatre filles dans son mariage avec Joseph Kopp.'),
+ (960063,960014,False,'Odile','BERINGER','F',('9 DEC 1895',R),('14 MAR 1978',SJ),'Religieuse garde-malade','CF50 BER2 CF33 BER13 CF41','La marge de la naissance d’Odilia confirme son décès le 14 mars 1978. Odilia dans l’arbre. Le prénom, la date et le lieu de naissance correspondent à Odile, décédée à Saint-Jean-de-Bassel, acte n° 10.'),
+ (960064,960014,False,'Aloïs','BERINGER','M',('12 OCT 1896',R),('4 APR 1914',R),'','CF51 BER3 CF41','Aloys dans l’acte n° 31. Il porte le prénom de son père. Le relevé propose un décès à 17 ans en avril 1914. Les circonstances restent inconnues.'),
+ (960065,960014,False,'Marie Françoise','BERINGER','F',('20 SEP 1897',R),('2 FEB 1975',R),'','CF52 BER4 CF41 CF33 BER13','Maria Franziska dans l’acte n° 25. Son décès est inscrit en marge. Le fichier des décès confirme les dates, acte n° 2.'),
+ (960066,960014,False,'Joseph','BERINGER','M',('17 SEP 1898',R),('27 APR 1918',R),'Militaire selon le relevé familial','CF53 BER5 CF41','Josef est déclaré le lendemain de sa naissance, le 18 septembre. Il serait mort à 19 ans. Aucun document militaire n’est joint à la fiche.'),
+ (960067,960014,False,'Laurent','BERINGER','M',('14 OCT 1899',R),('4 DEC 1978',SB),'Père oblat selon le relevé familial','CF54 BER6 CF41 CF33 BER13 BER15 BER16','L’acte donne Lorenz, né à 19 h 30 et déclaré le 15 octobre. La mention marginale confirme le décès à Strasbourg. Lorent, acte de décès n° 4112. Le répertoire des Oblats donne une autre année pour un Laurent Beringer. Son identité reste à vérifier.'),
+ (960068,960014,False,'Théodore','BERINGER','M',('2 MAR 1901',R),('13 MAR 1995',R),'','CF47 BER7 CF41 CF33 BER13 BER21','Né à trois heures du matin, déclaré le jour même. Un ajout donne son mariage à Ingolsheim avec Catherine Bogner en 1933. Décédé à 94 ans, acte n° 2. À distinguer du Théodore Aloyse de 1936.'),
+ (960069,960014,False,'Charles','BERINGER','M',('7 APR 1902',R),('28 JAN 1983',R),'Exploitant agricole','CF55 BER8 CF41 CF33 BER13','Karl dans l’acte. Sa marge date le mariage du 14 mai 1934. L’inscription du greffe est de 1935. Les dates du relevé Heimgärtner concordent avec celles du fichier des décès, acte n° 1.'),
+ (960070,960014,False,'Marie Monique','BERINGER','F',('2 JUL 1903',R),('9 NOV 1986',SJ),'Religieuse institutrice','CF56 BER9 CF41 CF33 BER13','Maria Monika est née à 18 heures et déclarée le 8 juillet. L’arbre dit Monique institutrice en Lorraine. Le fichier des décès nomme Marie Monique, acte n° 8.'),
+ (960071,960014,False,'François Alphonse','BERINGER','M',('13 NOV 1904',R),('31 MAR 1995',WI),'Cultivateur','CF48 BER10 CF41 CF33 BER13','Né à dix-neuf heures. Le 16 novembre, son père déclare Franz Alphons, n° 38. Alphonse dans le relevé familial. Décès n° 68 à Wissembourg.'),
+ (960072,960014,False,'Mathilde','BERINGER','F',('19 JUL 1907',R),('30 OCT 1992',H),'','BER11 CF41 CF33 BER13 CF46','Née à cinq heures du matin, fille d’Aloïs Beringer et de Thérèse Jud. Le décès à Haguenau n° 683 concorde avec le registre pour la naissance. L’arbre le situait à Bischwiller.'),
+ (960073,960014,False,'Eugène','BERINGER','M',('14 FEB 1910',R),('17 NOV 1993',SB),'','CF57 BER12 CF41 CF33 BER13','Eugen dans l’acte n° 5. La date de naissance et le lieu de décès du relevé se retrouvent dans le fichier des décès. L’arbre signale une fille sans la nommer ici.'),
+ (960074,None,False,'Aloyse','MULLER','M',None,None,'','CF46','Son mariage du 5 février 1937 apparaît en marge de la naissance de Mathilde. La graphie Mueller reste possible.'),
+ (960075,None,False,'Joseph','KOPP','M',('1895',''),('ABT 1950',''),'','CF49 BER1','Josef dans le relevé de Thérèse Beringer.'),
+ (960076,960020,True,'Thérèse','KOPP','F',None,None,'','BER1 BER20 BER22','Une Thérèse Kopp est née le 29 novembre 1924 et morte le 23 juillet 2004 à Riedseltz. Ses parents restent à contrôler.'),
+ (960077,960020,True,'Marie','KOPP','F',None,None,'','BER1',''),
+ (960078,960020,True,'Élise','KOPP','F',None,None,'','BER1',''),
+ (960079,960020,True,'Odile','KOPP','F',None,None,'','BER1',''),
+ (960080,None,False,'Marie Catherine','KOPP','F',('27 MAR 1910',R),('5 OCT 1992',WI),'','CF55 BER8 BER22 BER19','Les deux prénoms et les années du relevé concordent avec le décès n° 136 de Wissembourg. Le lien éventuel avec Joseph Kopp, mari de Thérèse Beringer, reste à établir.'),
+ (960081,960021,True,'Théodore Aloise François','BERINGER','M',None,None,'','BER8 CF33 BER19 BER17','L’arbre le donne fils de Charles et de Marie Catherine. Le relevé des décès de 2014 ne donne que les prénoms Théodore Aloyse. La correspondance n’est pas établie.'),
+ (960082,None,False,'Thérèse','KÜBLER','F',None,None,'','BER12','Épouse d’Eugène dans le relevé Heimgärtner.')
+])
+unions.extend([
+ (960019,960074,960072,'5 FEB 1937',R,'CF46'),
+ (960020,960075,960062,'23 MAY 1921',R,'CF49 BER1'),
+ (960021,960069,960080,'14 MAY 1934',R,'CF55 BER8')
+])
+relations.append((960073,960082,'Épouse possible','Époux possible','BER12'))
+
+people.append((960083,None,False,'Catherine','BOGNER','F',('4 FEB 1909','Ingolsheim (Bas-Rhin)'),('4 FEB 1997',R),'','CF47 BER20 BER21','Le nom de l’épouse vient de la marge de 1901. Les lieux correspondent à ceux de Catherine Bogner née à Ingolsheim, morte à Riedseltz le jour de ses 88 ans, acte n° 6. Le rapprochement est à vérifier par le mariage.'))
+unions.append((960022,960068,960083,'15 MAY 1933','Ingolsheim (Bas-Rhin)','CF47 BER21'))
+
 people.extend(beauraing.people)
 unions.extend(beauraing.unions)
 relations.extend(beauraing.relations)

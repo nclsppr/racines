@@ -841,7 +841,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KG29 | [Geneanet • Kurt Grathwohl, Johann Nicolaus Rupprecht](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+nicolaus) | 3 |
 | CF31 | [Geneanet • hthomas, Hubert Eugène Crouvoisier](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hubert+eugene) | 0 |
 | CF32 | [Geneanet • hthomas, Anne Beringer](https://gw.geneanet.org/hthomas?lang=en&n=beringer&p=anne) | 0 |
-| CF33 | [Fichier des décès • Anne Cécile Beringer, 1996, Haguenau n° 606](https://www.acte-deces.fr/recherche-deces-famille-beringer) | 1 |
+| CF33 | [Fichier des décès • Famille Beringer, personnes nées à Riedseltz et à Wissembourg, dont Anne Cécile, décédée à Haguenau en 1996, n° 606](https://www.acte-deces.fr/recherche-deces-famille-beringer) | 1 |
 | KG30 | [Geneanet • Kurt Grathwohl, Anna Margarethe Eberhard, Wehrden n° 1889 et Wadgassen II n° 3940](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=1&p=anna+margarethe) | 4 |
 | KG31 | [Geneanet • Kurt Grathwohl, Johann Peter Everhard, Völklingen I n° 319](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=everhard&p=johann+peter) | 3 |
 | KG32 | [Geneanet • Kurt Grathwohl, Anna Katharina Karrenbauer, Wadgassen I n° 858](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+katharina) | 3 |
@@ -1228,6 +1228,47 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CF43 | [Geneanet • heimgaertner, Eva Heimgärtner, Franz ou François Jud et Thérèse Grimm](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=franz+ou+francois) | 0 |
 | CF44 | [Archives d’Alsace • Riedseltz, 4 E 400 /24, mariage Beringer et Jud n° 10 le 15 novembre 1893, vue 10 sur 12](https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_10) | 0 |
 | CF45 | [Archives d’Alsace • Riedseltz, 4 E 400 /24, mariage Beringer et Jud n° 10 le 15 novembre 1893, vue 11 sur 12 et signatures](https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_11) | 0 |
+| BER1 | [Geneanet • heimgaertner, Eva Heimgärtner, famille Berringer de Riedseltz, Thérèse et Joseph Kopp](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=therese) | 0 |
+| BER2 | [Geneanet • heimgaertner, Eva Heimgärtner, famille Berringer de Riedseltz, Odilia, garde-malade](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=odilia) | 0 |
+| BER3 | [Geneanet • heimgaertner, Eva Heimgärtner, famille Berringer de Riedseltz, Alois, fils du cultivateur](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&oc=1&p=alois) | 0 |
+| BER4 | [Geneanet • heimgaertner, Eva Heimgärtner, Maria Franziska Berringer, Riedseltz](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=maria+franziska) | 0 |
+| BER5 | [Geneanet • heimgaertner, Eva Heimgärtner, Josef Berringer, Riedseltz](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=josef) | 0 |
+| BER6 | [Geneanet • heimgaertner, Eva Heimgärtner, Laurent Berringer, Riedseltz](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=laurent) | 0 |
+| BER7 | [Geneanet • heimgaertner, Eva Heimgärtner, Théodore Berringer, Riedseltz](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=theodore) | 0 |
+| BER8 | [Geneanet • heimgaertner, Eva Heimgärtner, famille Berringer de Riedseltz, Charles et Marie Catherine Kopp](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=charles) | 0 |
+| BER9 | [Geneanet • heimgaertner, Eva Heimgärtner, famille Berringer de Riedseltz, Monique, institutrice](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=monique) | 0 |
+| BER10 | [Geneanet • heimgaertner, Eva Heimgärtner, Alphonse Berringer, Riedseltz](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=alphonse) | 0 |
+| BER11 | [Geneanet • heimgaertner, Eva Heimgärtner, Mathilde Berringer, Riedseltz](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=mathilde) | 0 |
+| BER12 | [Geneanet • heimgaertner, Eva Heimgärtner, famille Berringer de Riedseltz, Eugène et Thérèse Kübler](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=eugene) | 0 |
+| BER13 | [GénéaFrance • Beringer dans les relevés de Riedseltz, naissances de 1895 à 1936](https://geneafrance.com/?i=67400) | 0 |
+| BER14 | [Couvent de Saint-Jean-de-Bassel • Histoire des Sœurs de la Divine Providence et de leur maison mère](https://couvent-saint-jean-de-bassel.fr/le-couvent/) | 0 |
+| BER15 | [Missions des Oblats de Marie Immaculée • 1925, tome 59, n° 225–226, tableau des oblations, entrée 3671 de Laurent Beringer](https://www.omiworld.org/wp-content/uploads/Missions-1925-tome-59-no-225-226.pdf#page=196) | 0 |
+| BER16 | [Studia OMI 10 • L’œuvre des Missionnaires Oblats de Marie Immaculée polonais au Cameroun, déplacement en Pologne de Laurent Beringer, PDF vues 140 et 141](https://www.omiworld.org/wp-content/uploads/10-Loeuvre-des-Missionnaires-OMI-polonais-au-Cameroun.pdf#page=140) | 0 |
+| BER17 | [Les Dernières Nouvelles d’Alsace • Avis de Théo Beringer, cérémonie du 19 février 2014 à Cleebourg](https://www.libramemoria.com/defunts/beringer-theo/09b77a008d004382afcc5f151c7bb5c3) | 0 |
+| BER18 | [Les Dernières Nouvelles d’Alsace • Véronique Loehr née Beringer, avis de la famille et de l’AS Cleebourg-Bremmelbach, 6 et 8 novembre 2024](https://www.libramemoria.com/defunts/loehr-veronique/b927af27fc4a41da9a914b0b72314333) | 0 |
+| BER19 | [Acte de naissance • Relevé des naissances à Riedseltz, Théodore Aloyse Beringer, 14 juin 1936](https://www.acte-de-naissance.fr/acte-de-naissance-riedseltz) | 0 |
+| GEO67087 | [Insee et IGN • Centre de la commune de Dauendorf, 67087](https://geo.api.gouv.fr/communes/67087?fields=nom,code,centre) | 0 |
+| GEO67463 | [Insee et IGN • Centre de la commune de Seltz, 67463](https://geo.api.gouv.fr/communes/67463?fields=nom,code,centre) | 0 |
+| GEO67483 | [Insee et IGN • Centre de la commune de Struth, 67483](https://geo.api.gouv.fr/communes/67483?fields=nom,code,centre) | 0 |
+| GEO57672 | [Insee et IGN • Centre de la commune de Thionville, 57672](https://geo.api.gouv.fr/communes/57672?fields=nom,code,centre) | 0 |
+| GEO57613 | [Insee et IGN • Centre de la commune de Saint-Jean-de-Bassel, 57613](https://geo.api.gouv.fr/communes/57613?fields=nom,code,centre) | 0 |
+| GEO67482 | [Insee et IGN • Centre de la commune de Strasbourg, 67482](https://geo.api.gouv.fr/communes/67482?fields=nom,code,centre) | 0 |
+| CF46 | [Archives d’Alsace • Riedseltz, 4 E 400 /26, acte n° 16 de Mathilde Beringer avec son mariage en marge, vue 10 à gauche](https://archives67.alsace.eu/ark:/78665/2059960/img:FRAD067_0098NUM40004960_10) | 0 |
+| CF47 | [Archives d’Alsace • Riedseltz, 4 E 400 /23, naissance de Theodor Beringer, acte n° 13 de 1901 et mariage en marge, vue 7 à droite](https://archives67.alsace.eu/ark:/78665/2059953/img:FRAD067_0098NUM40004720_07) | 0 |
+| CF48 | [Archives d’Alsace • Riedseltz, 4 E 400 /26, acte n° 38 de Franz Alphons Beringer en 1904, vue 20 à gauche](https://archives67.alsace.eu/ark:/78665/2059957/img:FRAD067_0098NUM40004840_20) | 0 |
+| BER20 | [Fichier des décès • Riedseltz, Catherine Bogner n° 6 de 1997 et Thérèse Kopp n° 4 de 2004](https://www.acte-deces.fr/acte-de-deces-riedseltz) | 0 |
+| BER21 | [Communauté de paroisses de la Plaine d’Alsace du Nord • Intention de messe à Riedseltz le 11 mars 2023, p. 5](https://www.paroisses-plainealsacenord.fr/IMG/pdf/bulletin_2023_02.pdf#page=5) | 0 |
+| BER22 | [Fichier des décès • Kopp, Marie Catherine née en 1910 à Riedseltz, Thérèse née en 1924 et Marie Madeleine Monique née en 1928](https://www.acte-deces.fr/recherche-deces-famille-kopp) | 0 |
+| GEO67221 | [Insee et IGN • Centre de la commune d’Ingolsheim, 67221](https://geo.api.gouv.fr/communes/67221?fields=nom,code,centre) | 0 |
+| CF49 | [Archives d’Alsace • Riedseltz, 4 E 400 /23, naissances de 1894, n° 21, Theresia Beringer, mariage en marge, vue 11 à droite](https://archives67.alsace.eu/ark:/78665/2059946/img:FRAD067_0098NUM40004440_11) | 0 |
+| CF50 | [Archives d’Alsace • Riedseltz, 4 E 400 /23, naissances de 1895, n° 38, Odilia Beringer, décès en marge, vue 20 à gauche](https://archives67.alsace.eu/ark:/78665/2059947/img:FRAD067_0098NUM40004480_20) | 0 |
+| CF51 | [Archives d’Alsace • Riedseltz, 4 E 400 /23, naissances de 1896, n° 31, Aloys Beringer, vue 16 à droite](https://archives67.alsace.eu/ark:/78665/2059948/img:FRAD067_0098NUM40004520_16) | 0 |
+| CF52 | [Archives d’Alsace • Riedseltz, 4 E 400 /23, naissances de 1897, n° 25, Maria Franziska Beringer, décès en marge, vue 13 à droite](https://archives67.alsace.eu/ark:/78665/2059949/img:FRAD067_0098NUM40004560_13) | 0 |
+| CF53 | [Archives d’Alsace • Riedseltz, 4 E 400 /23, naissances de 1898, n° 28, Josef Beringer, vue 15 à gauche](https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_0098NUM40004600_15) | 0 |
+| CF54 | [Archives d’Alsace • Riedseltz, 4 E 400 /23, naissances de 1899, n° 26, Lorenz Beringer, décès en marge, vue 14 à gauche](https://archives67.alsace.eu/ark:/78665/2059951/img:FRAD067_0098NUM40004640_14) | 0 |
+| CF55 | [Archives d’Alsace • Riedseltz, 4 E 400 /23, naissances de 1902, n° 12, Karl Beringer, mariage et décès en marge, vue 7 à gauche](https://archives67.alsace.eu/ark:/78665/2059954/img:FRAD067_0098NUM40004760_07) | 0 |
+| CF56 | [Archives d’Alsace • Riedseltz, 4 E 400 /26, naissances de 1903, n° 25, Maria Monika Beringer, vue 13 à droite](https://archives67.alsace.eu/ark:/78665/2059956/img:FRAD067_0098NUM40004800_13) | 0 |
+| CF57 | [Archives d’Alsace • Riedseltz, 4 E 400 /26, naissances de 1910, n° 5, Eugen Beringer, vue 3 à droite](https://archives67.alsace.eu/ark:/78665/2059963/img:FRAD067_0098NUM40005080_03) | 0 |
 
 ## Pistes annexes
 

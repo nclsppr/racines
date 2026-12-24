@@ -164,7 +164,9 @@ def person(i,given,surname='',sex=None,private=True,nick=''):
     if given:text_line(2,'GIVN',given)
     if surname:text_line(2,'SURN',surname)
     if nick:text_line(2,'NICK',nick)
-    if sex:raw('1 SEX '+sex)
+    if sex:
+        assert sex in ('M','F','U','X'), (i, sex)
+        raw('1 SEX '+sex)
 
 # Link to the actual father/mother fields. Several couples appear on two paths.
 links=defaultdict(list)
@@ -713,7 +715,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     cite(refs.split())
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=970001 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and not birth) and not death)
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)

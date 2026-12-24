@@ -2208,6 +2208,60 @@ Le rapprochement de Georges Walter et d’Anne avec le nom Bruder vient de deux 
 
 Sources · [SAW1](https://scopearchiv.saarbruecken.de/Dateien/69/D349907.pdf#page=392) · [SAW2](https://scopearchiv.saarbruecken.de/Dateien/69/D349933.pdf#page=42) · [SAW8](https://scopearchiv.saarbruecken.de/Dateien/69/D349922.pdf) · [FI16](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
 
+## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
+
+Dans la famille d’Anne Beringer, les registres et les souvenirs d’un village éclairent les métiers et les mariages de deux générations.
+
+**Parenté à vérifier.** Le lien d’Anne Beringer avec le groupe Crouvoisier du train n° 55 est une hypothèse. Les treize actes de naissance de Riedseltz donnent comme parents Aloïs Beringer et Thérèse Jud.
+
+### De Thérèse à Eugène
+
+Aloïs Beringer et Thérèse Jud signent leur mariage en novembre 1893. Entre août 1894 et février 1910, les registres de Riedseltz donnent les noms de treize enfants. Dans l’ordre de naissance, on trouve Thérèse, Odile, Aloïs, Marie Françoise, Joseph, Laurent, Théodore, Charles, Marie Monique, François Alphonse, Anne Cécile, Mathilde et Eugène. Eva Heimgärtner les réunit dans sa généalogie sous le nom de Berringer. Le père signe Beringer.
+
+Sources · [CF44](https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_10) · [CF45](https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_11) · [CF41](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=alois) · [CF42](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=theresia) · [CF49](https://archives67.alsace.eu/ark:/78665/2059946/img:FRAD067_0098NUM40004440_11) · [CF50](https://archives67.alsace.eu/ark:/78665/2059947/img:FRAD067_0098NUM40004480_20) · [CF51](https://archives67.alsace.eu/ark:/78665/2059948/img:FRAD067_0098NUM40004520_16) · [CF52](https://archives67.alsace.eu/ark:/78665/2059949/img:FRAD067_0098NUM40004560_13) · [CF53](https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_0098NUM40004600_15) · [CF54](https://archives67.alsace.eu/ark:/78665/2059951/img:FRAD067_0098NUM40004640_14) · [CF47](https://archives67.alsace.eu/ark:/78665/2059953/img:FRAD067_0098NUM40004720_07) · [CF55](https://archives67.alsace.eu/ark:/78665/2059954/img:FRAD067_0098NUM40004760_07) · [CF56](https://archives67.alsace.eu/ark:/78665/2059956/img:FRAD067_0098NUM40004800_13) · [CF48](https://archives67.alsace.eu/ark:/78665/2059957/img:FRAD067_0098NUM40004840_20) · [CF34](https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03) · [CF46](https://archives67.alsace.eu/ark:/78665/2059960/img:FRAD067_0098NUM40004960_10) · [CF57](https://archives67.alsace.eu/ark:/78665/2059963/img:FRAD067_0098NUM40005080_03) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer)
+
+### Les deux sœurs de Saint-Jean-de-Bassel
+
+À huit ans d’intervalle, deux femmes nées à Riedseltz meurent à Saint-Jean-de-Bassel en Moselle. Odile a 82 ans le 14 mars 1978. Marie Monique en a 83 le 9 novembre 1986. L’arbre les dit toutes deux religieuses. L’une soigne les malades, l’autre enseigne en Lorraine. Le village abrite depuis 1827 la maison mère des Sœurs de la Divine Providence. Les registres de la congrégation pourraient préciser leurs affectations. Le seul lieu de décès ne permet pas de les lui rattacher.
+
+Sources · [CF50](https://archives67.alsace.eu/ark:/78665/2059947/img:FRAD067_0098NUM40004480_20) · [CF56](https://archives67.alsace.eu/ark:/78665/2059956/img:FRAD067_0098NUM40004800_13) · [BER2](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=odilia) · [BER9](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=monique) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer) · [BER13](https://geneafrance.com/?i=67400) · [BER14](https://couvent-saint-jean-de-bassel.fr/le-couvent/)
+
+### Comme leur père et leur mère
+
+Née le 12 août 1894, l’aînée porte le prénom de sa mère. Le 23 mai 1921, Thérèse épouse Joseph Kopp à Riedseltz. D’après la généalogie familiale, une de leurs quatre filles se prénomme elle aussi Thérèse. Le garçon né en octobre 1896 s’appelle Aloïs comme son père. Le relevé le dit mort le 4 avril 1914, à 17 ans. La date précède la Première Guerre mondiale. Son frère Joseph serait mort à 19 ans le 27 avril 1918. Ses états de service restent à retrouver.
+
+Sources · [CF49](https://archives67.alsace.eu/ark:/78665/2059946/img:FRAD067_0098NUM40004440_11) · [CF51](https://archives67.alsace.eu/ark:/78665/2059948/img:FRAD067_0098NUM40004520_16) · [CF53](https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_0098NUM40004600_15) · [BER1](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=therese) · [BER3](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&oc=1&p=alois) · [BER5](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=josef) · [CF41](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=alois) · [CF42](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=theresia)
+
+### Vingt-neuf ans après la déclaration de Mathilde
+
+Le 19 juillet 1907, à cinq heures du matin, Mathilde naît à Riedseltz. Une main ajoute dans la marge son mariage avec Aloyse Muller dans la même commune, le 5 février 1937. Le greffe date la mention du 10. Dans le fichier des décès, on la retrouve avec sa date de naissance exacte à Haguenau le 30 octobre 1992. Le lieu diffère de Bischwiller indiqué dans l’arbre.
+
+Sources · [CF46](https://archives67.alsace.eu/ark:/78665/2059960/img:FRAD067_0098NUM40004960_10) · [BER11](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=mathilde) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer)
+
+### Trois prénoms dans le bulletin paroissial
+
+Le 11 mars 2023, à la messe de Riedseltz, le bulletin associe les noms de Catherine et Théodore Beringer à celui d’Alphonse Beringer. La naissance de Théodore le 2 mars 1901 porte en marge son mariage à Ingolsheim en 1933 avec Catherine Bogner. Une Catherine Bogner, née dans ce village le 4 février 1909, meurt à Riedseltz le jour de ses 88 ans. Le frère de Théodore, Franz Alphons, est né en 1904. Le bulletin ne précise pas si c’est de lui qu’il s’agit.
+
+Sources · [BER21](https://www.paroisses-plainealsacenord.fr/IMG/pdf/bulletin_2023_02.pdf#page=5) · [CF47](https://archives67.alsace.eu/ark:/78665/2059953/img:FRAD067_0098NUM40004720_07) · [CF48](https://archives67.alsace.eu/ark:/78665/2059957/img:FRAD067_0098NUM40004840_20) · [BER20](https://www.acte-deces.fr/acte-de-deces-riedseltz) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer) · [BER7](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=theodore) · [BER10](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=alphonse)
+
+### Deux familles Kopp à comparer
+
+Deux enfants d’Aloïs Beringer et de Thérèse Jud ont épousé des Kopp à Riedseltz. Thérèse et Joseph auraient eu quatre filles, Thérèse, Marie, Élise et Odile. Dans le registre des décès, une Thérèse Kopp née à Riedseltz en 1924 y meurt en 2004. Charles Beringer épouse Marie Catherine Kopp le 14 mai 1934. Le greffe inscrit le mariage en marge de la naissance de Karl en 1935. Les deux années données pour elle correspondent à une femme née à Riedseltz le 27 mars 1910 et morte à Wissembourg le 5 octobre 1992. Le nom commun de Joseph et de Marie Catherine ne suffit pas pour en faire un frère et une sœur.
+
+Sources · [CF49](https://archives67.alsace.eu/ark:/78665/2059946/img:FRAD067_0098NUM40004440_11) · [CF55](https://archives67.alsace.eu/ark:/78665/2059954/img:FRAD067_0098NUM40004760_07) · [BER1](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=therese) · [BER8](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=charles) · [BER19](https://www.acte-de-naissance.fr/acte-de-naissance-riedseltz) · [BER20](https://www.acte-deces.fr/acte-de-deces-riedseltz) · [BER22](https://www.acte-deces.fr/recherche-deces-famille-kopp)
+
+### Quel Laurent Beringer ?
+
+Eva Heimgärtner dit Laurent père oblat. Son père le déclare sous le prénom de Lorenz, le lendemain de sa naissance à Riedseltz le 14 octobre 1899. L’acte porte en marge son décès à Strasbourg le 4 décembre 1978. Le fichier des décès le prénomme Lorent. La liste des Oblats comporte aussi un Laurent Beringer au n° 3671. On y lit Metz et 1900. Un récit de mission signale qu’en septembre 1968 un prêtre de ce nom, directeur de la Procure générale des missions à Paris, accompagne Yves Plumey en Pologne. Leurs étapes passent notamment par Poznań et Lubliniec. Il faudrait une notice biographique reliant ce prêtre à Riedseltz pour attribuer ce voyage au frère d’Anne.
+
+Sources · [CF54](https://archives67.alsace.eu/ark:/78665/2059951/img:FRAD067_0098NUM40004640_14) · [BER6](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=laurent) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer) · [BER13](https://geneafrance.com/?i=67400) · [BER15](https://www.omiworld.org/wp-content/uploads/Missions-1925-tome-59-no-225-226.pdf#page=196) · [BER16](https://www.omiworld.org/wp-content/uploads/10-Loeuvre-des-Missionnaires-OMI-polonais-au-Cameroun.pdf#page=140)
+
+### La même église, dix ans plus tard
+
+L’arbre attribue à Charles Beringer et Marie Catherine Kopp un fils nommé Théodore Aloise François. Un Théodore Aloyse Beringer, né à Riedseltz en 1936, meurt à Wissembourg le 15 février 2014. Les familles Beringer et Loehr annoncent la cérémonie pour Théo à l’église Saint-Gall de Cleebourg. Dix ans plus tard, la même église accueille les obsèques de Véronique Loehr née Beringer. L’avis nomme son mari, Dominique, et ses enfants, Anastasia et Pierrick. Le club de Cleebourg-Bremmelbach se souvient de Véronique comme secrétaire à l’époque où son père présidait l’association. L’hommage du club ne nomme pas le père. Les deux générations ne sont donc pas rattachées sur ce seul indice.
+
+Sources · [BER8](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=charles) · [BER19](https://www.acte-de-naissance.fr/acte-de-naissance-riedseltz) · [CF33](https://www.acte-deces.fr/recherche-deces-famille-beringer) · [BER17](https://www.libramemoria.com/defunts/beringer-theo/09b77a008d004382afcc5f151c7bb5c3) · [BER18](https://www.libramemoria.com/defunts/loehr-veronique/b927af27fc4a41da9a914b0b72314333)
+
 ## [De Falck à Beauraing](https://racines.pieper.fr/#beauraing)
 
 La famille d’Élisabeth Leidinger en Belgique. Deux frères y épousent deux sœurs à quatre ans d’intervalle.

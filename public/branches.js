@@ -792,6 +792,26 @@ dossiers.parentsrose={
  ["Le couple Walter et Bruder reste à situer", "Le rapprochement de Georges Walter et d’Anne avec le nom Bruder vient de deux sources différentes. Les listes de mariages de Sarrebruck, Malstatt-Burbach et Saint-Jean entre 1901 et 1920 ne donnent pas le couple attendu. À Gersweiler, le n° 24 de 1909 concerne Georg Wilhelm Walter et Maria Walker. Le lieu de naissance de Rose dans son mariage à Freyming demeure le meilleur moyen de choisir le bon registre.", ["SAW1", "SAW2", "SAW8", "FI16", "MH11", "LY2"]]
  ]};
 
+dossiers.riedseltz={
+ title:'Les treize enfants de Riedseltz',
+ subtitle:'Dans la famille d’Anne Beringer, les registres et les souvenirs d’un village éclairent les métiers et les mariages de deux générations.',
+ ids:[7,14,15],side:'mother',letters:[],research:true,
+ warning:'Le lien d’Anne Beringer avec le groupe Crouvoisier du train n° 55 est une hypothèse. Les treize actes de naissance de Riedseltz donnent comme parents Aloïs Beringer et Thérèse Jud.',
+ paths:[
+  ['Chez Aloïs Beringer et Thérèse Jud',[[0,'Les treize prénoms'],[1,'Les deux sœurs de Saint-Jean-de-Bassel'],[2,'Les enfants portant les prénoms des parents'],[3,'Le mariage de Mathilde']]],
+  ['Les foyers et les métiers',[[4,'Les deux frères de Riedseltz'],[5,'Les familles Kopp'],[6,'La piste des Oblats'],[7,'Deux avis à Cleebourg']]]
+ ],
+ sections:[
+ ['De Thérèse à Eugène','Aloïs Beringer et Thérèse Jud signent leur mariage en novembre 1893. Entre août 1894 et février 1910, les registres de Riedseltz donnent les noms de treize enfants. Dans l’ordre de naissance, on trouve Thérèse, Odile, Aloïs, Marie Françoise, Joseph, Laurent, Théodore, Charles, Marie Monique, François Alphonse, Anne Cécile, Mathilde et Eugène. Eva Heimgärtner les réunit dans sa généalogie sous le nom de Berringer. Le père signe Beringer.',['CF44','CF45','CF41','CF42','CF49','CF50','CF51','CF52','CF53','CF54','CF47','CF55','CF56','CF48','CF34','CF46','CF57','CF33']],
+ ['Les deux sœurs de Saint-Jean-de-Bassel','À huit ans d’intervalle, deux femmes nées à Riedseltz meurent à Saint-Jean-de-Bassel en Moselle. Odile a 82 ans le 14 mars 1978. Marie Monique en a 83 le 9 novembre 1986. L’arbre les dit toutes deux religieuses. L’une soigne les malades, l’autre enseigne en Lorraine. Le village abrite depuis 1827 la maison mère des Sœurs de la Divine Providence. Les registres de la congrégation pourraient préciser leurs affectations. Le seul lieu de décès ne permet pas de les lui rattacher.',['CF50','CF56','BER2','BER9','CF33','BER13','BER14']],
+ ['Comme leur père et leur mère','Née le 12 août 1894, l’aînée porte le prénom de sa mère. Le 23 mai 1921, Thérèse épouse Joseph Kopp à Riedseltz. D’après la généalogie familiale, une de leurs quatre filles se prénomme elle aussi Thérèse. Le garçon né en octobre 1896 s’appelle Aloïs comme son père. Le relevé le dit mort le 4 avril 1914, à 17 ans. La date précède la Première Guerre mondiale. Son frère Joseph serait mort à 19 ans le 27 avril 1918. Ses états de service restent à retrouver.',['CF49','CF51','CF53','BER1','BER3','BER5','CF41','CF42']],
+ ['Vingt-neuf ans après la déclaration de Mathilde','Le 19 juillet 1907, à cinq heures du matin, Mathilde naît à Riedseltz. Une main ajoute dans la marge son mariage avec Aloyse Muller dans la même commune, le 5 février 1937. Le greffe date la mention du 10. Dans le fichier des décès, on la retrouve avec sa date de naissance exacte à Haguenau le 30 octobre 1992. Le lieu diffère de Bischwiller indiqué dans l’arbre.',['CF46','BER11','CF33']],
+ ['Trois prénoms dans le bulletin paroissial','Le 11 mars 2023, à la messe de Riedseltz, le bulletin associe les noms de Catherine et Théodore Beringer à celui d’Alphonse Beringer. La naissance de Théodore le 2 mars 1901 porte en marge son mariage à Ingolsheim en 1933 avec Catherine Bogner. Une Catherine Bogner, née dans ce village le 4 février 1909, meurt à Riedseltz le jour de ses 88 ans. Le frère de Théodore, Franz Alphons, est né en 1904. Le bulletin ne précise pas si c’est de lui qu’il s’agit.',['BER21','CF47','CF48','BER20','CF33','BER7','BER10']],
+ ['Deux familles Kopp à comparer','Deux enfants d’Aloïs Beringer et de Thérèse Jud ont épousé des Kopp à Riedseltz. Thérèse et Joseph auraient eu quatre filles, Thérèse, Marie, Élise et Odile. Dans le registre des décès, une Thérèse Kopp née à Riedseltz en 1924 y meurt en 2004. Charles Beringer épouse Marie Catherine Kopp le 14 mai 1934. Le greffe inscrit le mariage en marge de la naissance de Karl en 1935. Les deux années données pour elle correspondent à une femme née à Riedseltz le 27 mars 1910 et morte à Wissembourg le 5 octobre 1992. Le nom commun de Joseph et de Marie Catherine ne suffit pas pour en faire un frère et une sœur.',['CF49','CF55','BER1','BER8','BER19','BER20','BER22']],
+ ['Quel Laurent Beringer ?','Eva Heimgärtner dit Laurent père oblat. Son père le déclare sous le prénom de Lorenz, le lendemain de sa naissance à Riedseltz le 14 octobre 1899. L’acte porte en marge son décès à Strasbourg le 4 décembre 1978. Le fichier des décès le prénomme Lorent. La liste des Oblats comporte aussi un Laurent Beringer au n° 3671. On y lit Metz et 1900. Un récit de mission signale qu’en septembre 1968 un prêtre de ce nom, directeur de la Procure générale des missions à Paris, accompagne Yves Plumey en Pologne. Leurs étapes passent notamment par Poznań et Lubliniec. Il faudrait une notice biographique reliant ce prêtre à Riedseltz pour attribuer ce voyage au frère d’Anne.',['CF54','BER6','CF33','BER13','BER15','BER16']],
+ ['La même église, dix ans plus tard','L’arbre attribue à Charles Beringer et Marie Catherine Kopp un fils nommé Théodore Aloise François. Un Théodore Aloyse Beringer, né à Riedseltz en 1936, meurt à Wissembourg le 15 février 2014. Les familles Beringer et Loehr annoncent la cérémonie pour Théo à l’église Saint-Gall de Cleebourg. Dix ans plus tard, la même église accueille les obsèques de Véronique Loehr née Beringer. L’avis nomme son mari, Dominique, et ses enfants, Anastasia et Pierrick. Le club de Cleebourg-Bremmelbach se souvient de Véronique comme secrétaire à l’époque où son père présidait l’association. L’hommage du club ne nomme pas le père. Les deux générations ne sont donc pas rattachées sur ce seul indice.',['BER8','BER19','CF33','BER17','BER18']]
+ ]};
+
 dossiers.beauraing={
  title:'De Falck à Beauraing',
  subtitle:'La famille d’Élisabeth Leidinger en Belgique. Deux frères y épousent deux sœurs à quatre ans d’intervalle.',
@@ -1019,7 +1039,7 @@ function dossierResults(terms) {
 }
 
 let familySide='all';
-const covers={beauraing:'lorraine',moyeuvre:'metier-3',sarre:'metier-13',siersthal:'metier-5',parentsrose:'lorraine',yvette:'W03-01',breyer:'metier-13',chantal:'reumaux',walter:'mine',liliane:'metier-14',juvelize:'metier-15',crouvoisier:'metier-8',hubsch:'metier-6',altenstadt:'metier-7',
+const covers={riedseltz:'lorraine',beauraing:'lorraine',moyeuvre:'metier-3',sarre:'metier-13',siersthal:'metier-5',parentsrose:'lorraine',yvette:'W03-01',breyer:'metier-13',chantal:'reumaux',walter:'mine',liliane:'metier-14',juvelize:'metier-15',crouvoisier:'metier-8',hubsch:'metier-6',altenstadt:'metier-7',
  pieper:'W07-05',atelier:'W07-01',muller:'metier-3',famille:'W01-01',memoire:'W04-01',originesbreyer:'metier-5',originesleydinger:'metier-4',bonhomme:'metier-17',fratries:'metier-12',civray:'lorraine'};
 const coverCredit=src=>src==='reumaux'?'Alain meier · CC BY-SA 4.0':/^(metier|mine|lorraine)/.test(src)?'Illustration IA':'Fonds familial';
 // Same treatment for every family: closest generation first, then alphabetical order.
@@ -1086,6 +1106,8 @@ function lineageGuide(d){
   </div>`;
 }
 const passagesDirects={
+  treize:['riedseltz',0],bassel:['riedseltz',1],kopp:['riedseltz',2],mathilde:['riedseltz',3],
+  ingolsheim:['riedseltz',4],deuxkopp:['riedseltz',5],oblat:['riedseltz',6],cleebourg:['riedseltz',7],
   messidor:['originesbreyer',33],meunierkling:['originesbreyer',34],beitz:['originesbreyer',35],neuwiller:['originesbreyer',36],
   fratriecl:['liliane',0],sylvain:['liliane',9],convoi:['liliane',10],hubert:['liliane',11],beringer:['liliane',12],odette:['liliane',13],alois:['liliane',14],cheminot:['liliane',15],
   deuxeugene:['crouvoisier',6],
@@ -1177,6 +1199,8 @@ function dossier(key,section) {
        ${key==='civray'&&i===12?dossierLink('fratries','La famille d’Anne Rose et Robert',passagesDirects.pister[1]):''}
        ${key==='crouvoisier'&&i===6?dossierLink('liliane','Les Crouvoisier du train n° 55',10):''}
        ${key==='liliane'&&i===11?dossierLink('crouvoisier','Deux naissances n° 7 à Juvelize',6):''}
+       ${key==='liliane'&&i===12?dossierLink('riedseltz','Les douze frères et sœurs proposés pour Anne'):''}
+       ${key==='riedseltz'&&i===0?dossierLink('liliane','Les sept Crouvoisier du train n° 55',10):''}
        ${expandKin(key,i)}
        ${iconography(key,refs)}
        <details><summary>Sources · ${refs.join(' · ')}</summary>${refs.map(ref).join('')}</details>
@@ -1186,7 +1210,7 @@ function dossier(key,section) {
     sarre:['originesbreyer','siersthal','civray'],siersthal:['originesbreyer','bonhomme','civray'],parentsrose:['originesleydinger','fratries','civray'],
     bonhomme:['originesbreyer','muller','atelier'],originesbreyer:['sarre','bonhomme','breyer','yvette','civray'],originesleydinger:['moyeuvre','fratries','walter','chantal','civray'],fratries:['originesleydinger','chantal','walter','civray'],
     breyer:['originesbreyer','yvette','atelier'],walter:['originesleydinger','chantal','civray'],
-    beauraing:['originesleydinger','fratries'],civray:['originesbreyer','originesleydinger'],yvette:['originesbreyer','famille','atelier'],atelier:['famille','memoire','pieper'],famille:['yvette','atelier','chantal'],memoire:['atelier','pieper','yvette'],chantal:['walter','liliane','famille'],pieper:['muller','memoire','atelier']};
+    riedseltz:['liliane','juvelize','hubsch'],liliane:['riedseltz','crouvoisier','juvelize'],beauraing:['originesleydinger','fratries'],civray:['originesbreyer','originesleydinger'],yvette:['originesbreyer','famille','atelier'],atelier:['famille','memoire','pieper'],famille:['yvette','atelier','chantal'],memoire:['atelier','pieper','yvette'],chantal:['walter','liliane','famille'],pieper:['muller','memoire','atelier']};
   const related=neighbours[key]||Object.keys(dossiers).filter(k=>k!==key&&dossiers[k].ids.some(i=>d.ids.includes(i))).slice(0,3);
   // Family photographs are shown whole, on a blurred copy of themselves.
   const cover=covers[key]||'lorraine',print=coverCredit(cover)==='Fonds familial';
