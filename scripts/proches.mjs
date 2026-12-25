@@ -127,6 +127,11 @@ for(const entry of entries.filter(x=>x.dossier==='journaux')){
  assert(dossiers.journaux.sections[entry.section]);
  assert(kinName(entry.p.id));
 }
+assert.equal(P[27].surname,'WUSSLER');
+assert(P[27].walter && !P[27].death);
+assert.equal(kinship.get(960275).get(13).possible,true);
+assert(kinship.get(960275).get(27).possible);
+assert.equal(dossiers.parentsrose.sections[passagesDirects.annewussler[1]][2][1],'WUS1');
 assert(disputed.has(960256));
 assert.equal(kinship.get(960256).get(960258).possible,true);
 assert(disputed.has(930003));

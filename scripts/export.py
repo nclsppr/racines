@@ -331,10 +331,10 @@ other_children = [
     (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','BR37 LB1 FI24 BR41 BR42 FI31',True,'Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer.'),
     (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24',True,'La table de Freyming confirme la date. La filiation vient du relevé de naissance cité par Luca Breyer.'),
     (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','BR38 LB1 FI24 MID1',True,'Naissance n° 115 dans la table de Freyming. La filiation reste à contrôler dans l’acte.'),
-    (940006,13,'Sophie','WALTER','F','19 APR 1913','Merlebach','FI17 LY66 LY42 LY43',True,'Mariage probable avec Louis Rinner en 1932.'),
-    (940007,13,'Alfred','WALTER','M','13 JUN 1914','Merlebach','FI17 LY66 LY67',True,'Le décès du 10 septembre 1914 au même nom reste à contrôler.'),
-    (940008,13,'Anne Marie','WALTER','F','17 JUL 1918','Merlebach','FI17 LY66 LY68 FI10 FI11',True,'Mariage probable avec Léon Mank en 1938.'),
-    (940009,13,'Alfred Georges','WALTER','M','26 MAY 1921','Merlebach','FI17 LY66 WA1',True,'Décès n° 361 de 2008. Comparer les noms des parents avec ceux du mariage de Rose.'),
+    (940006,13,'Sophie','WALTER','F','19 APR 1913','Merlebach','WUS6 WUS7 FI17 LY66 LY42 LY43 MKP14',True,'Mariage probable avec Louis Rinner en 1932.'),
+    (940007,13,'Alfred','WALTER','M','13 JUN 1914','Merlebach','WUS6 FI17 LY66 LY67',True,'Le décès du 10 septembre 1914 au même nom reste à contrôler.'),
+    (940008,13,'Anne Marie','WALTER','F','17 JUL 1918','Merlebach','WUS6 WUS8 FI17 LY66 LY68 FI10 FI11 MKP12 MKP13',True,'Mariage probable avec Léon Mank en 1938.'),
+    (940009,13,'Alfred Georges','WALTER','M','26 MAY 1921','Merlebach','WUS6 WUS9 FI17 LY66 WA1',True,'Décès n° 361 de 2008. Comparer les noms des parents avec ceux du mariage de Rose.'),
     (940010,12,'Johann','LEYDINGER','M','9 AUG 1904','Sainte-Marie-aux-Chênes','LY25 LY23',False,'Mariage avec Sophie Porta à Schœneck le 26 septembre 1927, porté en marge de la naissance.'),
     (940011,96,'Élisabeth','KIEFFER','F','6 DEC 1817','Falck','TE12 TE13',False,'Son père, Pierre Kieffer ou Leydinger, la reconnaît à la naissance.'),
     (940012,96,'Marguerite','LEIDINGER','F','28 APR 1830','Falck','TE18',False,'Déclaration de son père Pierre, charpentier à Falck.'),
@@ -1208,8 +1208,8 @@ for (dad,mum),kids in links.items():
         text_line(1,'NOTE','Seul le mariage du couple en 1904 est établi. Parents probables d’Émile selon les tables et les rôles dans les mariages de 1928.')
         cite(['LY1','LY73','FI18','FI19','FI20'])
     if key==13:
-        text_line(1,'NOTE','Parents présumés de Rose selon la recherche croisée dans les mariages de 1928. Le nom de naissance de sa mère reste ouvert.')
-        cite(['LY1','LY2','FI16','FI17'])
+        text_line(1,'NOTE','Georges Walter et Anne Wussler, parents probables de Rose. Les recherches sur trois mariages convergent. La filiation reste à lire dans le mariage de 1928. La date de leur propre union est inconnue.')
+        cite(['LY1','LY2','FI16','FI17','LY70','WUS1','WUS2','WUS7','WUS8'])
     if key==46:text_line(1,'NOTE','Le mariage de Nicolas et Marguerite à Eschwiller confirme le nom des parents du tailleur de pierre.')
     if key==5:text_line(1,'NOTE','Seul le mariage du couple est établi. Le lien avec Yvette reste à confirmer dans un acte.')
     if key==7:text_line(1,'NOTE','Filiation de Liliane avec Joseph Crouvoisier et Élise Hubsch à confirmer.')
@@ -1310,6 +1310,10 @@ assert '2 STAT challenged' not in records['@I370@']
 assert '2 SOUR @SEYW5@' in records['@F185@'] and '2 SOUR @SEYW1@' in records['@F92@']
 assert '2 PLAC Sarreguemines' in records['@F960050@'] and '2 DATE 8 APR 1931' in records['@F960037@']
 assert '1 MARR' not in records['@F13@']
+assert '2 SURN WUSSLER' in records['@I27@']
+assert '2 STAT challenged' in records['@I13@']
+assert '1 CHIL @I960275@' in records['@F13@']
+assert '2 STAT challenged' in records['@I960275@']
 for child,flag in [(12,'leydinger'),(13,'walter')]:
     assert '2 STAT challenged' in records[f'@I{child}@']
     assert {n for n,p in ppl.items() if p.get(flag)}==set(ancestry(child,set()))-{child}

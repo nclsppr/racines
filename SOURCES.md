@@ -1921,6 +1921,22 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | PIS3 | [Insee • Tableau de la nomenclature 1973–1993, restaurants et cafés-restaurants sans hébergement](https://www.insee.fr/fr/statistiques/fichier/3582824/NAP%201973_1993.xls) | 0 |
 | CEL1 | [Sirene • Céline Popiela (Bros), activité déclarée à compter du 2 janvier 2012](https://recherche-entreprises.api.gouv.fr/search?q=538940354) | 0 |
 | CEL2 | [Medicalib • Céline Popiela, infirmière à Carling](https://www.medicalib.fr/annuaire/celine_popiela_10106640781) | 0 |
+| WUS1 | [AD Moselle • Merlebach, table des décès, Anne Wussler, 1ᵉʳ juillet 1952, n° 61, à gauche · 9 NUM /8E462, vue 550](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/550) | 3 |
+| WUS2 | [Filae • État civil, relevés associatifs, Rose Walter et Émile Pierre Leydinger en 1928, parents Georges Walter et Anne Wussler](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler) | 3 |
+| WUS3 | [Filae • Même recherche avec Anne Bruder, sans résultat lors de la consultation](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Bruder) | 2 |
+| WUS4 | [Filae • Même recherche avec Anne Brueder, sans résultat lors de la consultation](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Brueder) | 2 |
+| WUS5 | [Filae • État civil, relevés associatifs, Anne Wussler citée comme mère avec Georges Walter](https://www.filae.com/search?ln=Wussler&fn=Anne&pfn=Georges&pln=Walter&yf=5) | 3 |
+| WUS6 | [Filae • État civil, relevés associatifs, enfants Walter avec Georges Walter et Anne Wussler comme parents, 1912–1925](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&sy=1912&ey=1925) | 3 |
+| WUS7 | [Filae • État civil, relevés associatifs, Sophie Walter et Louis Rinner, parents Georges Walter et Anne Wussler](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Sophie&pln=Rinner&pfn=Louis) | 3 |
+| WUS8 | [Filae • État civil, relevés associatifs, Anne Walter et Léon Mank, parents Georges Walter et Anne Wussler](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Anne&pln=Mank&pfn=Leon) | 3 |
+| WUS9 | [Filae • État civil, relevés associatifs, décès en 2008 d’Alfred Georges Walter né en 1921, recherche par les deux parents](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&sy=2008&ey=2008) | 3 |
+| WUS10 | [Filae • État civil, relevés associatifs, enfant Walter sans prénom en 1920, recherche par les deux parents](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&sy=1920&ey=1920) | 0 |
+| WUS11 | [Filae • État civil, relevés associatifs, Louise Walter née en 1905 en Allemagne, mariage en Moselle en 1928, recherche par les deux parents](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Louise&sy=1928&ey=1928) | 1 |
+| WUS12 | [Filae • État civil, relevés associatifs, Louise Walter née en 1905 en Allemagne, décès en Moselle entre 1953 et 1962, recherche par les deux parents](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Louise&sy=1953&ey=1962) | 0 |
+| WUS13 | [Filae • État civil, relevés associatifs, recherche de Louise Walter par Georges Walter et Anne Wussler, les deux notices réunies](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Louise) | 0 |
+| WUS14 | [Filae • Recherche d’Anne Wussler avec un conjoint Walter entre 1880 et 1912, sans résultat lors de la consultation](https://www.filae.com/search?ln=Wussler&fn=Anne&pln=Walter&sy=1880&ey=1912&yf=5) | 2 |
+| WUS15 | [Filae • État civil, relevés associatifs, variante Anne Wüssler au mariage de Rose Walter en 1928](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=W%C3%BCssler) | 2 |
+| WUS16 | [Filae • Louise Walter née en Allemagne en 1905, recherche par Georges Walter et Anne Wussler, filtre sur l’année 1956](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Louise&sy=1956&ey=1956) | 1 |
 
 ## Pistes annexes
 

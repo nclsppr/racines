@@ -47,6 +47,7 @@ for(const n of pending){
  }
 }
 const kinSections={
+ louiseallemagne:[960275],enfantswussler:[940006,940007,940008,940009],
  journalrene:[960038,930004],hildegarde:[960255],fiancailles:[960004,960028],machiniste:[960016],gourmands:[960027,960001],mathildefreyming:[960012],pigeons:[960256],ruelongue:[930010],chevaliers:[930010,960256],sixkupper:[930010,930011,930012,930013,960256],robertkupper:[960256,960258],jeankupper:[960256,960257],jeanmineur:[940010],jacquesmatricule:[960016],nocesor:[910003,910004],messes:[930007,901009,901011],
  deuxapprentis:[901009],albertmichel:[901002,901007,901009],elisepieper:[901005],bulletinalbert:[901009,901011],bulletinherbert:[930007],parentsmank:[960025,960273,960274],mercier:[960273,960274],velo:[960053],boucher:[960025,940008],rinnerjournal:[960026,940006],signatureskupper:[930010,930011,930012],dernierkupper:[930013,960256],restaurant:[930004,930005],
  grandcerf:[960313,960314,960315,960316],charrue:[960301,960302,960303,960304,960305,960306,960307,960308,960309,960310,960311,960312],metzinger:[960306],melling:[960301],

@@ -289,3 +289,6 @@ unions.extend([
  (960085,960256,960257,'19 APR 1934','Freyming','LY14 KPF1 KPF3 KPF4 BMP17 BMP14'),
  (960086,960273,960274,'5 APR 1910','Freyming','MKP2 MKP3 MKP1'),
 ])
+
+# Les critères de l’index orientent vers une fille de Georges Walter et Anne Wussler.
+people.append((960275,13,True,'Louise','WALTER','F',('1905','Allemagne'),None,'','WUS11 WUS12 WUS13 WUS16 WUS2','Sœur aînée possible de Rose. Le mariage ressort avec le filtre de 1928 et le décès avec celui de 1956, en Moselle. Les noms des parents restent masqués dans les relevés.'))
