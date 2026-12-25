@@ -89,6 +89,12 @@ for n,p in ppl.items():
     record='RSR'+str(n)
     if record in p['sources']:
         birth_refs[n]=death_refs[n]=[record]
+for n,p in ppl.items():
+    record='YR'+str(n)
+    if record in p['sources']:
+        birth_refs[n]=death_refs[n]=[record]
+birth_refs[10758]=death_refs[10758]=['YRZ10758','YRMOBH']
+marriage_refs.update({696: ['YR1392', 'YR1393', 'YRP54', 'SFP124'], 5379: ['YRZ10758', 'YRZEL', 'YRMOBH'], 10758: ['YR21516', 'YR21517'], 43032: ['YR86064', 'YR86065'], 43035: ['YR86070', 'YR86071'], 1455: ['YR2910', 'YR2911', 'YRSAND0', 'YRSAND1']})
 birth_refs[1388]=['RSRP113','RSR1388']
 birth_refs[3297]=['RSRB290','RSR3297']
 marriage_refs.update({102:['RSRT544','SW10','SW11'],205:['RSR410','RSR411'],411:['RSR822','RSR823'],
@@ -126,6 +132,22 @@ death_refs.update({185:['VEC2','VEC3','VEC4','SIE3'],186:['SIE10','SIE3']})
 birth_refs.update({372:['PET2'],744:['PET10']})
 death_refs.update({372:['PET1','PET2','PET8'],744:['PET10']})
 marriage_refs[93]=['SIE11','SIE12']
+# Herchenbach, Rittenhofen et Bietschied. Les index ne prouvent pas les filiations.
+for n,p in ppl.items():
+    record='KB'+str(n)
+    if record in p['sources'] and n not in (2760,2761):
+        birth_refs[n]=death_refs[n]=[record]
+birth_refs[44162]=['KBKGHH','KB105298','KBP45']
+death_refs[105304]=['KB105304','KBKGPK']
+death_refs[11040]=['KB11040','KBB66']
+death_refs[22083]=['KBB471','KB22083']
+marriage_refs.update({
+    25:['MV3','MV4','KBJAKOBJ','KBJAKOBR','KBANNAR'],
+    822:['KB1644','KB1645'],1645:['KB3290','KB3291'],
+    3290:['KB6581','KBB66','KBP23'],13162:['KB26324','KB26325','KBKGP','SB4'],
+    26326:['KBB192','KB52652','KB52653','KB22090'],
+    2760:['KB5520','KB5521','KBB66','KBB166'],2772:['KB5544','KB5545']
+})
 marriage_refs.update({
     57:['C1', 'FTD6', 'PST1', 'PST59', 'PST101', 'SGR1'],
     114:['C1', 'PST1', 'PST2', 'PST4', 'PST5', 'PST58'],
@@ -398,6 +420,34 @@ marriage_refs.update({60:['RZT32','RZH37'],63:['RZT159','CH13','CH16']})
 birth_refs.update({72:['PMH1','M11'],146:['PMH38','PMH42'],147:['PMH39','PMH41','PMH43']})
 death_refs.update({72:['M11'],146:['PMH38','PMH40'],147:['PMH39','PMH41','PMH43']})
 marriage_refs.update({36:['M11','PMH3','SAVM2','SAVM3'],18:['M7','PMH4','PMH5'],73:['PMH38','PMH39','PMH42'],146:['PMH44']})
+# Familles proposées pour les branches de Nalbach, Pachten, Hemmersdorf et Saint-Avold.
+prh_doubt = (77, 135, 154, 155, 266, 267, 270, 310, 311, 533, 534, 620, 621, 1066, 1067, 1068, 1243, 2134, 2136, 2486, 4268, 4272, 4972, 4973, 8536, 8544, 9944, 9945, 9946, 9947, 17072, 19888, 19889, 19890)
+prh_refs={n:[k for k in rec['sources'] if k.startswith('PRH') and not k.startswith('PRHG')] for n,rec in ppl.items() if any(k.startswith('PRH') for k in rec['sources'])}
+for n,refs in prh_refs.items():
+    if n in (155,620) or n in (540, 541, 1066, 1067, 2132, 2134, 2135, 4268, 8536, 17072, 34144, 1068, 1069, 2136, 2137, 4272, 4273, 8544, 17088, 1240, 1241, 1242, 1243, 2486, 2487, 4972, 4973, 9944, 9945, 9946, 9947, 19888, 19889, 19890, 19891, 19892, 19893, 19894, 19895, 39776, 39777, 39778, 39780, 39781):
+        birth_refs[n]=death_refs[n]=refs
+death_refs[310]=['PRHL1']
+death_refs[621]=['PRHL2','PRHL6']
+marriage_refs.update({77:['PRHL42'],135:['MZ11','PRHF3'],155:['PRHL1'],266:['SAL11','PRHP1'],621:['PRHL11','PRHL12']})
+# Dossiers de Juvelize, Ancy et Moncourt. Les relevés de mariage ne prouvent pas à eux seuls les filiations.
+birth_refs.update({118: ['LRTC40', 'LRTB41'], 119: ['LRTC30', 'LRTB32'], 236: ['LRTB41'], 237: ['LRTB41'], 238: ['LRTC30', 'LRTB31', 'LRTB32'], 239: ['LRTC30', 'LRTB31', 'LRTB32'], 472: ['LRM756'], 473: ['LRM756'], 474: ['LRTB41'], 475: ['LRTB41'], 944: ['LRTB41'], 945: ['LRTB41'], 946: ['LRM472'], 947: ['LRM472'], 1888: ['LRTB41'], 1889: ['LRTB41'], 1893: ['LRM172'], 1894: ['LRM184'], 1895: ['LRM184'], 3784: ['LRM157'], 3785: ['LRTB41'], 116: ['LRTD5'], 232: ['LRTC50'], 233: ['LRTD1'], 464: ['LRTC50', 'LRTB51', 'LRTD3', 'LRTE7'], 928: ['LRTD3', 'LRTE7', 'LRTD4'], 929: ['LRTD3', 'LRTE7', 'LRTD4', 'LRTB50'], 466: ['LRTD1', 'LRTD18', 'LRTE8'], 932: ['LRTE8', 'LRTE9', 'LRTH1'], 933: ['LRTD17'], 934: ['LRTE10', 'LRTD17'], 935: ['LRTE10', 'LRTE11', 'LRTD17'], 1870: ['LRAL2'], 1871: ['LRAL6']})
+death_refs.update({118: ['LRTC40', 'C3'], 119: ['LRTC30', 'LRTB32'], 236: ['LRTB41'], 237: ['LRTB41'], 238: ['LRTC30', 'LRTB31', 'LRTB32'], 239: ['LRTC30', 'LRTB31', 'LRTB32'], 472: ['LRTB41'], 473: ['LRTB41'], 474: ['LRTB41'], 475: ['LRTB41'], 944: ['LRTB41'], 945: ['LRTB41'], 946: ['LRM472'], 947: ['LRM472'], 1888: ['LRTB41'], 1889: ['LRTB41'], 1892: ['LRTB41'], 1893: ['LRM172'], 1895: ['LRM184'], 3785: ['LRTB41'], 232: ['LRTC50'], 233: ['LRTD1'], 464: ['LRTC50', 'LRTB51', 'LRTD3', 'LRTE7'], 465: ['LRTC50', 'LRTB51', 'LRTD3', 'LRTE7'], 928: ['LRTD3', 'LRTE7', 'LRTD4'], 929: ['LRTD3', 'LRTE7', 'LRTD4', 'LRTB50'], 466: ['LRTD1', 'LRTD18', 'LRTE8'], 467: ['LRTD1', 'LRTD18', 'LRTE8', 'LRTE10'], 932: ['LRTE8', 'LRTE9', 'LRTH1'], 933: ['LRTD17'], 934: ['LRTE10', 'LRTD17'], 1870: ['LRAL2'], 1871: ['LRAL6'], 3742: ['LRAL1']})
+marriage_refs.update({59: ['LRTC30', 'LRTC40'], 118: ['LRM681', 'LRTB41'], 119: ['LRTB31', 'LRTB32'], 236: ['LRM756'], 237: ['LRM437', 'LRTB41'], 472: ['LRM284', 'LRTB41'], 473: ['LRM472'], 944: ['LRM127', 'LRTB41'], 946: ['LRM172'], 947: ['LRM184'], 116: ['LRTC50', 'LRTD1'], 232: ['LRTD3', 'LRTE7'], 464: ['LRTD4', 'LRTE7'], 233: ['LRTE8'], 466: ['LRTE9', 'LRTH1'], 467: ['LRTE10'], 934: ['LRTE12'], 935: ['LRAL1'], 1870: ['LRAL3']})
+
+# Le statut porte sur le lien entre l’enfant et ses parents. Une union peut
+# être établie même si le rattachement de la génération suivante reste ouvert.
+uncertain_parentage = {
+    57,114,115,228,229,231,462,463,924,926,927,1854,1855,
+    *prh_doubt, 5,7,12,13,51,56,72,90,102,103,179,180,181,192,204,205,206,207,
+    356,357,358,359,360,361,362,363,384,392,411,412,413,415,713,714,716,717,
+    722,723,724,725,726,727,823,824,1432,1455,1542,1648,2910,2911,4229,5029,
+    # De Schwarzenholz aux familles de Herchenbach et de Bietschied
+    25,822,1644,1645,1646,1647,3290,6581,13162,13163,26324,26326,52652,
+    # Branches de Juvelize, Moncourt et Ancy
+    116,118,119,232,233,236,237,238,464,466,467,472,473,932,933,934,935,
+    944,946,947,1892,1893,1895,
+}
+
 def extra_unions(n):
     for a,b,first,second,ref in parentes.relations:
         if n==a:association(b,first,ref.split())
@@ -681,7 +731,7 @@ for n in sorted(ppl):
         occupation('Charpentier',['SIE13','SIE8','SIE10'],'8 NOV 1818','Siewiller (Bas-Rhin)')
     if n==46:occupation('Tailleur de pierre',['KP1'],'6 AUG 1872','Siewiller (Bas-Rhin)')
     if n==90:occupation('Journalier',['VA1','KA1'])
-    if n in (732,734,1464,1468,2928,2930,2936,5856):
+    if n in (732,734,1464,1468,2928,2930,2936,5856,5820,5822):
         occupation(p['occupation'],birth_refs[n])
     if n==182:
         occupation('Charpentier',['WR7'],'1800','Freyming')
@@ -709,22 +759,31 @@ for n in sorted(ppl):
     if n==30:occupation('Cultivateur',['CH1'],'26 AUG 1898','Riedseltz (Bas-Rhin)')
     if n==60:occupation('Tisserand',['CH19','CH9'])
     if n in (120,122):occupation('Cultivateur',['CH19'],'10 JAN 1827','Riedseltz (Bas-Rhin)')
+    if n in (310,620,621):event('BAPM',datefr(p['baptism']),p['baptismPlace'],{310:['PRHL1'],620:['PRHL5','PRHL8'],621:['PRHL2','PRHL6']}[n])
+    if n in prh_refs and p.get('occupation'):occupation(p['occupation'],prh_refs[n])
     if n==334:event('BAPM',datefr(p['baptism']),p['baptismPlace'],['THAL64'])
     if n==62:
         occupation('Maçon',['CH12','CH11'])
         occupation('Maître maçon',['CH9'])
+    if n==1870:
+        occupation('Charron',['LRAL1'],'31 MAY 1695','Moncourt')
+        event('BURI','6 FEB 1743','Moncourt',['LRAL2'])
+    if n==1871:event('BURI','14 OCT 1750','Moncourt',['LRAL6'])
     if n==246:occupation('Cultivateur',['CH21','CH20'],'16 SEP 1805','Riedseltz (Bas-Rhin)')
     if n==124:occupation('Maçon',['CH12'])
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (57,114,115,228,229,231,462,463,924,926,927,1854,1855,51,56,72,102,103,204,205,206,207,411,412,413,415,823,824,1648,356,357,713,714,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,12,13,179,192,358,359,384,716,717,1432,4229,5029) or p.get('epAssumed') or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
+        if (n in uncertain_parentage or p.get('epAssumed') or p.get('saar')
+                or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources'])):
+            raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
         for i,*_ in sisters:association(i,'Sœur')
         text_line(1,'NOTE','Les tableaux W03 et W06 rattachent les quatre enfants à Gérard Pieper et Chantal Leydinger.')
         if 'FAM' not in p['sources']:cite(['FAM'])
+    if p.get('leydinger'):text_line(1,'NOTE','Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.')
     if p.get('breyer'):text_line(1,'NOTE','Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.')
     if p.get('fragile'):text_line(1,'NOTE','Piste fragile. Cette ascendance dépend de Mayeten Breinings. La chronologie du mariage proposé est incohérente. Aucune filiation à ce niveau n’est considérée comme établie.')
     elif p.get('hyp'):text_line(1,'NOTE','Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.')
@@ -1438,6 +1497,10 @@ assert '2 DATE 12 JAN 1844' in records['@F966101@']
 assert '1 BURI' in records['@I2779@'] and '1 DEAT' not in records['@I2779@']
 assert '2 SURN WUSSLER' in records['@I27@']
 assert '2 STAT challenged' in records['@I13@']
+for child in prh_doubt:
+    assert '2 STAT challenged' in records[f'@I{child}@']
+assert '2 DATE 10 DEC 1705' in records['@I620@']
+assert '2 DATE 8 JAN 1704' in records['@F621@']
 assert {'1 HUSB @I1338@','1 CHIL @I669@','1 CHIL @I671@'} <= set(records['@F669@'])
 assert '2 DATE 28 APR 1709' in records['@I334@'] and '1 BAPM' in records['@I334@']
 assert '2 DATE 25 APR 1786' in records['@F83@'] and '2 DATE 7 FEB 1775' in records['@F964013@']
@@ -1451,6 +1514,16 @@ for child,flag in [(12,'leydinger'),(13,'walter')]:
     assert {n for n,p in ppl.items() if p.get(flag)}==set(ancestry(child,set()))-{child}
 assert '2 STAT challenged' not in records['@I10@']
 assert '2 STAT challenged' in records['@I5@']
+assert '1 BIRT' not in records['@I1892@']
+assert '2 STAT challenged' in records['@I116@']
+assert all('2 STAT challenged' not in records[f'@I{i}@'] for i in (1870,1871))
+assert '2 SOUR @SLRAL1@' in records['@F935@']
+assert '2 DATE JAN 1882' in records['@F25@'] and '2 SOUR @SKBJAKOBR@' in records['@F25@']
+assert set(ancestry(5,set())) & set(ancestry(6,set())) == {22080,22081,44162}
+assert links[22080,22081] == [11040,26324] and links[2760,2761] == [1380,2773]
+assert all('2 STAT challenged' in records[f'@I{i}@'] for i in (2773,11040,26324,22081,52652))
+assert paths.count(22080)==3 and '1 FAMC' not in ' '.join(records['@I105304@'])
+assert '1 BIRT' not in records['@I105304@'] and '2 DATE ABT 1557' in records['@I105304@']
 assert '2 DATE 9 SEP 1897' in records['@I10@'] and '2 SOUR @SDU4@' in records['@I10@']
 for child in (43,192,384,716):
     assert '2 STAT challenged' in records[f'@I{child}@']
@@ -1461,6 +1534,9 @@ assert '1 WIFE @I930023@' not in records['@F930008@']
 for child in (691,692,1391):
     assert f'1 CHIL @I{child}@' in records['@F691@']
     assert '1 FAMC @F691@' in records[f'@I{child}@']
+assert set(links[5528,5529])=={2764,5378}
+assert paths.count(5528)==paths.count(5529)==4
+assert all('2 STAT challenged' in records[f'@I{i}@'] for i in (5378,5379,43032,1455,2910,2911))
 assert paths.count(88512)==3 and paths.count(700)==2
 assert '1 MARR' not in records['@F714@']
 assert '2 SURN ROHR' not in records['@I1429@']

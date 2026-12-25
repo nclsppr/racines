@@ -13,7 +13,7 @@ const requests=[
  [36,'Holz · Sarre','La naissance de Christian Breyer en 1858','Chercher le mariage de Nikolaus Breyer et de Maria Langenfeld en 1852 et vérifier la naissance de Christian le 31 octobre 1858.','État civil de Heusweiler',S.HSB1.url],
  [37,'Wadgassen · Sarre','Deux mariages et la naissance de Joséphine','Rechercher Joséphine en 1867, son mariage en 1885 et celui de ses parents en 1862. Quel frère Forster était son grand-père ?','État civil de Wadgassen',S.WDB1.url],
  [38,'Creutzwald · Moselle','Les parents et le conjoint de Juliette Breyer','Décès du 3 juillet 2008, n° 90. Comparer les noms à ceux du dossier de naturalisation et du mariage de 1946.','État civil de Creutzwald',S.JULC1.url],
- [33,'Saarwellingen · Sarre','Le mariage de Jakob Mohr et Anna Weis','Rechercher le mariage du 18 janvier 1882 et relever les parents de chaque époux.','État civil de Saarwellingen',S.SWM1.url],
+ [33,'Saarwellingen · Sarre','Le mariage de Jakob Mohr et Anna Weis','Vérifier le 18 janvier 1882 à Saarwellingen et le 23 à Schwarzenholz. Relever les parents et comparer le registre civil avec le Kb 7 de Saint-Barthélemy.','État civil de Saarwellingen',S.SWM1.url],
  [34,'Püttlingen · Sarre','La naissance de Margareta Mohr','Vérifier le jour de septembre 1883 et le domicile des parents. Retrouver la table des naissances pour Émile Pierre Leydinger.','État civil de Püttlingen',S.PUM1.url],
  [35,'Pflugscheid · Sarre','Les décès d’Anna Weis et de Jakob Mohr','Chercher les décès de 1933 et 1937, les déclarants et la fiche de résidence du foyer.','État civil de Riegelsberg',S.RIE1.url],
  [32,'Vaudreching · Moselle','La naissance de Christian Breyer','Le 14 avril 1905, n° 5 à Wallerchen. Comparer les noms des parents à ceux de Guillaume et relever les mariages en marge.','Mairie de Vaudreching',S.BRV4.url],
@@ -328,13 +328,13 @@ Si une copie n’est pas possible, pourriez-vous m’indiquer les noms, prénoms
 
 Bien cordialement,
 Nicolas Pieper`);
-data.letters.push(`Betreff — Familienforschung – Heirat Mohr und Weis in Saarwellingen, 18. Januar 1882
+data.letters.push(`Betreff — Familienforschung – Heirat Mohr und Weis im Januar 1882
 
 Sehr geehrte Damen und Herren,
 
 für meine Familienforschung möchte ich die Eltern eines Bergmanns aus Schwarzenholz ermitteln. Die Heiratsurkunde seiner Tochter Margareta Mohr vom 2. Januar 1904 in Sainte-Marie-aux-Chênes (Moselle), Nr. 1, nennt Jakob Mohr und Anna Weis in Pflugscheid.
 
-Ein Stammbaum nennt als mögliche Eheschließung dieses Paares den 18. Januar 1882 in Saarwellingen. Jakob soll am 3. Juni 1858, Anna am 13. August 1859 in Schwarzenholz geboren sein. Der Name der Braut kann auch Weiss oder Weiß geschrieben sein.
+Ein Stammbaum nennt als mögliche Eheschließung dieses Paares den 18. Januar 1882 in Saarwellingen. Eine zweite Angabe nennt den 23. Januar 1882 in Schwarzenholz. Möglicherweise handelt es sich um die standesamtliche und die kirchliche Trauung. Jakob soll am 3. Juni 1858, Anna am 13. August 1859 in Schwarzenholz geboren sein. Der Name der Braut kann auch Weiss oder Weiß geschrieben sein.
 
 Könnten Sie mir bitte mitteilen, ob der Heiratseintrag von 1882 vorhanden ist und welche Eltern der beiden Brautleute darin genannt werden? Eine einfache Auskunft mit Registernummer oder ein Hinweis auf das zuständige Archiv genügt mir. Ich bestelle keine beglaubigte Urkunde.
 

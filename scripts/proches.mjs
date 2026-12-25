@@ -50,7 +50,7 @@ assert(kinship.get(965668).get(459).possible);
 assert(!P[50].father && !P[50].mother);
 assert(saulnoisPaths(false).includes('data-id="1852"'));
 assert(saulnoisPaths(true).includes('data-id="3708"'));
-assert(familyDocument('originesleydinger',88).includes(data.sources.CGPM57.url));
+assert(familyDocument(...passagesDirects.livremohr).includes(data.sources.CGPM57.url));
 const portrait=werbelnPortrait();
 assert.deepEqual([...portrait.matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1])),[965310,965312,965317,965309,965311,965314,965308,965315,965307,965313]);
 assert.equal((mangPaths().match(/data-(?:relative|id)=/g)||[]).length,11);

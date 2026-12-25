@@ -16,7 +16,33 @@ function ageAtDeath(p){
  return days?count(days,'jour'):'le jour de sa naissance';
 }
 const deathOf=p=>{const age=ageAtDeath(p);return [[p.died,age&&p.died?(age.startsWith('le ')?age:'à '+age):''].filter(Boolean).join(', '),p.dp].filter(Boolean).join(' · ')};
-const route=(id=1,l=[])=>{if(!id)return;let p=P[id],r=[...l,id];(paths[id]??=[]).push(r);branches[id]=r[2]||id;if(l.length)(kids[id]??=new Set()).add(l.at(-1));route(p.father,r);route(p.mother,r)};route();
+// Une fiche peut occuper plusieurs places, y compris dans les deux moitiés de l’arbre.
+const sosaByPath={},personBySosa=new Map();
+function route(id=1,trail=[],sosa=1){
+ if(!id)return;
+ const p=P[id],r=[...trail,id];
+ (paths[id]??=[]).push(r);
+ (sosaByPath[id]??=[]).push(sosa);
+ personBySosa.set(String(sosa),id);
+ branches[id]??=r[2]||id;
+ if(trail.length)(kids[id]??=new Set()).add(trail.at(-1));
+ route(p.father,r,sosa*2);
+ route(p.mother,r,sosa*2+1);
+}
+route();
+const sosaNumbers=id=>[...sosaByPath[id]].sort((a,b)=>a-b).join(', ');
+// Un numéro Sosa code chaque étape du trajet en binaire, père 0 et mère 1.
+// On conserve le trajet choisi quand on monte ou descend dans cette lignée.
+let activeSosa=1;
+function sosaFor(id,from=activeSosa){
+ const places=sosaByPath[id];
+ if(!places)return;
+ if(places.length===1)return places[0];
+ const current=from.toString(2);
+ return places.find(n=>current.startsWith(n.toString(2))||n.toString(2).startsWith(current))??id;
+}
+const pathFor=id=>paths[id][sosaByPath[id].indexOf(sosaFor(id))];
+const sideOf=sosa=>sosa<4?sosa:parseInt(sosa.toString(2).slice(0,3),2);
 const strokes={
  layers:'M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5',undo:'M9 5l-6 6 6 6M3 11h11a6 6 0 0 1 6 6v2',down:'M6 9l6 6 6-6',next:'M9 5l7 7-7 7',arrow:'M3 12h17M14 6l6 6-6 6',minus:'M5 12h14',plus:'M5 12h14M12 5v14',pause:'M9 5v14M15 5v14',play:'M8 5l11 7-11 7z',expand:'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6',x:'M5 5l14 14m0-14L5 19',lock:'M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3m-4 5v2',external:'M13 4h7v7m0-7L10 14m-1-9H4v15h15v-5',center:'M19 12a7 7 0 1 1-14 0 7 7 0 1 1 14 0M2 12h5m10 0h5M12 2v5m0 10v5'};
 const ic=x=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${glyphs[x]||`<path d="${strokes[x]}"/>`}</svg>`;
@@ -30,9 +56,9 @@ const color=['','#f3cf86','#6ea6cf','#dd9a4e','#5f9ed0','#8fd1d6','#eeb24a','#dd
 const pics={4:'0-1',8:'3-0',9:'2-2'}, initials=p=>[p.given[0],p.surname[0]].join(''),img=(src,alt,att='')=>`<img src="${lite[src]||images[src]}" alt="${e(alt)}" decoding="async" ${att}>`;
 const avatar=p=>`<span class="avatar" style="background:${color[branches[p.id]]}">${p.id===1?ic('mark'):pics[p.id]?img(pics[p.id],''):initials(p)}</span>`;
 const rel=p=>['','Enfants de Gérard et Chantal',p.id===2?'Père':'Mère',p.id%2?'Grand-mère':'Grand-père',p.id%2?'Arrière-grand-mère':'Arrière-grand-père'][p.generation]||'Génération '+p.generation;
-const tag=p=>p.leydinger?'Parents d’Émile à confirmer':p.walter?'Parents de Rose à confirmer':p.breyer?'Filiation d’Yvette à confirmer':p.fragile?'Chronologie incohérente':p.hyp?'Filiation de Liliane à vérifier':p.online?'Arbre en ligne à vérifier':'';
+const tag=p=>p.breyer&&p.leydinger?'Parenté commune à vérifier':p.leydinger?'Parents d’Émile à confirmer':p.walter?'Parents de Rose à confirmer':p.breyer?'Filiation d’Yvette à confirmer':p.fragile?'Chronologie incohérente':p.hyp?'Filiation de Liliane à vérifier':p.online?'Arbre en ligne à vérifier':'';
 const ofName=name=>(/^[aeiouyhàéèêëîïôùü]/i.test(name)?'d’':'de ')+name;
-const member=(p,desc='')=>`<button class="member" data-id="${p.id}">${avatar(p)}<span><b>${e(p.id===1&&!/^(Naissance|Décès)$/.test(desc)?FOUR:p.id===3||p.id===1?short(p):nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:desc==='Baptême'?p.baptism:desc==='Inhumation'?p.burial:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
+const member=(p,desc='',sosa)=>`<button class="member" data-id="${p.id}"${sosa?' data-sosa="'+sosa+'"':''}>${avatar(p)}<span><b>${e(p.id===1&&!/^(Naissance|Décès)$/.test(desc)?FOUR:p.id===3||p.id===1?short(p):nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:desc==='Baptême'?p.baptism:desc==='Inhumation'?p.burial:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
 const ref=k=>{let s=S[k];return `<div class="ref"><b>${k}</b><div>${s.url?`<a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)} ${ic('external')}</a>`:e(s.title)}${s.url.includes('mail.google')?'<small>Gmail privé · compte du destinataire requis</small>':''}</div></div>`};
 const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800,stacked=()=>innerWidth<=980;
 let tab=0,mode=0,root=1,selected=1,depth=small()?4:6,pistes=true,hist=[],album=0,archive=0;
@@ -74,11 +100,11 @@ function profile(){
  if(!P[selected])return relativeCard(selected);
  const p=P[selected],c=Array.from(kids[selected]||[]),spouses=[...new Set(c.flatMap(i=>[P[i].father,P[i].mother].filter(n=>n&&n!==selected)))],pic=pics[selected];
  let details=[p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):'',p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',deathOf(p)):'',p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):'',p.occupation?fact('tool','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('rings','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding,P[i].wedding_comment))].join('');
- $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération${new Set(paths[selected].map(r=>r.length)).size>1?'s':''} ${[...new Set(paths[selected].map(r=>r.length))].sort((a,b)=>a-b).join(' et ')} · Sosa ${selected}</div>
- <div class="portrait" style="--tone:${color[branches[selected]]}">${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
+ $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération${new Set(paths[selected].map(r=>r.length)).size>1?'s':''} ${[...new Set(paths[selected].map(r=>r.length))].sort((a,b)=>a-b).join(' et ')} · Sosa ${sosaNumbers(selected)}</div>
+ <div class="portrait" style="--tone:${color[sideOf(sosaFor(selected))]}">${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
  <h2>${e(p.id===1?short(p):nameOf(p))}</h2><small>${[p.generation<5?rel(p):'',dates(p)].filter(Boolean).join(' · ')}${selected===4?' · dit Willy':selected===5?' · dite Yvette':''}</small></div>
  <div class="body">
- ${tag(p)?`<div class="alert">${tag(p)}${p.leydinger?' · Le lien entre Émile et le couple Leydinger et Mohr repose sur les tables et l’index du mariage de 1928.'+([768,769,1536,1537,1538,1539,3072,3073,3074,3075].includes(p.id)?' Le baptême de 1750 porte le prénom Magdelaine au lieu de Marguerite pour la mère de Pierre.':p.online?' Certaines données de cette fiche proviennent d’arbres en ligne.':''):p.walter?' · La recherche par les parents retrouve le mariage de 1928. Leur identité complète reste à vérifier sur l’acte.':p.breyer?' · L’index de MyHeritage concorde avec le fichier Insee. Il manque le texte de l’acte d’Yvette.'+(p.saar||p.id===10?' Le baptême de Guillaume nomme ses deux parents.':'')+(p.online?' Certaines données de cette fiche proviennent de relevés généalogiques.':''):p.fragile?' · Le mariage attribué à Mayeten vers 1560 la ferait se marier vers dix ans.':p.hyp?' · Toute cette lignée dépend de ses parents présumés.':''}</div>`:''}
+ ${tag(p)?`<div class="alert">${tag(p)}${p.breyer&&p.leydinger?' · Deux filiations restent à établir, celle d’Yvette et celle d’Émile. Le rapprochement des Büch de Bietschied repose sur des généalogies publiées.':p.leydinger?' · Le lien entre Émile et le couple Leydinger et Mohr repose sur les tables et l’index du mariage de 1928.'+([768,769,1536,1537,1538,1539,3072,3073,3074,3075].includes(p.id)?' Le baptême de 1750 porte le prénom Magdelaine au lieu de Marguerite pour la mère de Pierre.':p.online?' Certaines données de cette fiche proviennent d’arbres en ligne.':''):p.walter?' · La recherche par les parents retrouve le mariage de 1928. Leur identité complète reste à vérifier sur l’acte.':p.breyer?' · L’index de MyHeritage concorde avec le fichier Insee. Il manque le texte de l’acte d’Yvette.'+(p.saar||p.id===10?' Le baptême de Guillaume nomme ses deux parents.':'')+(p.online?' Certaines données de cette fiche proviennent de relevés généalogiques.':''):p.fragile?' · Le mariage attribué à Mayeten vers 1560 la ferait se marier vers dix ans.':p.hyp?' · Toute cette lignée dépend de ses parents présumés.':''}</div>`:''}
  ${details?'<div class="events">'+details+'</div>':''}
  ${selected===6?`<button class="btn wide mt" data-act="story">Merlebach, avril 1962 ${ic('arrow')}</button>`:''}
  ${shortcuts(selected)}
@@ -93,13 +119,14 @@ function profile(){
  <button class="under mt" data-act="copy-link">${ic('external')} Copier le lien vers cette fiche</button>
  </div>`;$('#profile').scrollTop=0;
 }
-function ancestors(id){return paths[id].map((r,i)=>`<h3>${paths[id].length>1?'Chemin '+(i+1):'De la fratrie à '+(id===2838?nameOf(P[id]):short(P[id]))}</h3>${r.map((v,n)=>member(P[v],'G'+(n+1))).join('')}`).join('')}
-function remember(){hist.push([root,selected,mode,depth,pistes]);if(hist.length>80)hist.shift()}
+function ancestors(id){return paths[id].map((r,i)=>`<h3>${paths[id].length>1?'Chemin '+(i+1)+' · Sosa '+sosaByPath[id][i]:'De la fratrie à '+(id===2838?nameOf(P[id]):short(P[id]))}</h3>${r.map((v,n)=>member(P[v],'G'+(n+1),Math.floor(sosaByPath[id][i]/2**(r.length-1-n)))).join('')}`).join('')}
+function remember(){hist.push([root,selected,mode,depth,pistes,activeSosa]);if(hist.length>80)hist.shift()}
 // One click is enough: the person takes the centre, with the ancestors below and the way up to us above.
-const personKey=id=>id===1?'':(P[id]?'personne-':'arbre-')+id;
-function pick(id){
+const personKey=id=>id===1?'':P[id]?'personne-'+sosaFor(id):'arbre-'+id;
+function pick(id,sosa){
  if(!kinName(id))return;
  const was=tab,held=stage.contains(document.activeElement);remember();
+ activeSosa=sosaByPath[id]?.includes(sosa)?sosa:sosaFor(id)??1;
  if(mode&&P[id])selected=id;else{mode=0;root=selected=id;fit(false)}
  if(P[id]&&uncertain(P[id]))pistes=true;
  A.close();if(was)go(0);else renderTree();
@@ -108,15 +135,15 @@ function pick(id){
  if(document.body.classList.contains('expanded'))return;
  // Bring the drawing into view, never past it.
  const box=stage.getBoundingClientRect(),bottom=innerHeight-(small()?62:0);
- if(box.top<0||box.top>bottom*.45||stacked()&&box.bottom>bottom+40)$('#workspace').scrollIntoView({block:'start',behavior:was?'auto':'smooth'});
+ if(box.top<0||box.top>bottom*.45||stacked()&&box.bottom>bottom+40)$('#workspace').scrollIntoView({block:'start',behavior:was||routing||matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
 }
 function sources(n){let p=P[n];modal(e(nameOf(p)),`<p>${e(p.note||'Les références ci-dessous indiquent l’origine de cette fiche.')}</p>${tag(p)?'<p class="alert">'+tag(p)+'</p>':''}<h3 class="mt">Références</h3>${p.sources.map(ref).join('')}<button class="pill mt" data-show="${n}">Voir le chemin jusqu’à la fratrie</button>`)}
 function search(){modal('Rechercher',`<label class="find">${ic('search')}<input type="search" id="q" autocomplete="off" placeholder="Nom, lieu, métier, année ou n° Sosa"></label><div id="results"></div>`);$('#q').focus();$('#q').oninput=results;results()}
 function results(){
- let q=fold($('#q').value.trim()),a=q.split(/\s+/),all=q?people.filter(p=>a.every(t=>fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,p.id===1?FOUR+' ingénieur informatique manager':''].join(' ')).includes(t))||String(p.id)===q).sort((a,b)=>Number(String(b.id)===q)-Number(String(a.id)===q)||Number(fold(short(b))===q)-Number(fold(short(a))===q)||Number(fold(nameOf(b)).includes(q))-Number(fold(nameOf(a)).includes(q))):[1,2,3,4,5,6,7].map(i=>P[i]);
+ let q=fold($('#q').value.trim()),a=q.split(/\s+/),byNumber=personBySosa.get(q),all=q?people.filter(p=>a.every(t=>fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,p.id===1?FOUR+' ingénieur informatique manager':''].join(' ')).includes(t))||p.id===byNumber).sort((a,b)=>Number(b.id===byNumber)-Number(a.id===byNumber)||Number(fold(short(b))===q)-Number(fold(short(a))===q)||Number(fold(nameOf(b)).includes(q))-Number(fold(nameOf(a)).includes(q))):[1,2,3,4,5,6,7].map(i=>P[i]);
  const persons=q?relativeMatches(a):[];
  const passages=q?dossierResults(a):[];
  let proches=family.map((f,i)=>[f,i]).filter(([f])=>q&&a.every(t=>fold(f.flat(Infinity).join(' ')).includes(t)));
- $('#results').innerHTML=`<div class="hint mt">${q?all.length+' fiches · '+persons.length+' proches · '+proches.length+' foyers · '+passages.length+' passages':'La fratrie, les parents et les grands-parents'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${[f[0]+(f[1]?' et '+f[1]:''),f[3].map(x=>x[0]).join(', ')].filter(Boolean).join(' · ')}</button>`).join('')}${all.map(p=>member(p,'N° '+p.id)).join('')}${persons.map(p=>relativeMember(p.id)).join('')}${passages.join('')}${q&&!persons.length&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essaie un nom plus court ou une autre orthographe.</p>':''}`
+ $('#results').innerHTML=`<div class="hint mt">${q?all.length+' fiches · '+persons.length+' proches · '+proches.length+' foyers · '+passages.length+' passages':'La fratrie, les parents et les grands-parents'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${[f[0]+(f[1]?' et '+f[1]:''),f[3].map(x=>x[0]).join(', ')].filter(Boolean).join(' · ')}</button>`).join('')}${all.map(p=>member(p,'Sosa '+sosaNumbers(p.id),p.id===byNumber?+q:undefined)).join('')}${persons.map(p=>relativeMember(p.id)).join('')}${passages.join('')}${q&&!persons.length&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essaie un nom plus court ou une autre orthographe.</p>':''}`
 }
 
