@@ -1063,15 +1063,15 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | OBR1 | [Archives d’Alsace • Oberbronn, paroisse catholique, 3 E 340 /12, baptême de Marie Madeleine Diedehever le 12 mai 1692, folio 52, vue 29 en bas à gauche](https://archives67.alsace.eu/ark:/78665/2032005/img:FRAD067_0098NUM34000010_29) | 3 |
 | OBR2 | [Archives d’Alsace • Inventaire d’Oberbronn et des paroisses annexes, dont Uhrwiller](https://archives67.alsace.eu/ark:/78665/2109877) | 1 |
 | OBR3 | [Geneanet • dahlem, Madeleine Diedenhoffer et ses deux mariages](https://gw.geneanet.org/dahlem?lang=en&n=diedenhoffer&p=madeleine) | 2 |
-| SW1 | [Verein für Heimatkunde im Kreis Saarlouis • Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, vol. 56, 2016, notice de l’ouvrage cité dans les relevés](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906/) | 6 |
+| SW1 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, vol. 56, deux tomes, 2016, notice de l’édition imprimée](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906/) | 7 |
 | SW3 | [Geneanet • ejacobs, Anna Maria Leinenbach](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=anna+maria) | 3 |
 | SW4 | [Geneanet • kurtgrathwohl, Peter Weis, mineur](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=weis&oc=4&p=peter) | 2 |
 | SW10 | [Geneanet • go2sellef, Johann Peter Weis](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=1&p=johann+peter) | 2 |
-| SW11 | [Geneanet • go2sellef, Anna Maria Josefine Jager](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria+josefine) | 4 |
+| SW11 | [Geneanet • go2sellef, Anna Maria Josefine Jager](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria+josefine) | 6 |
 | SW12 | [Geneanet • ejacobs, Johann Leinenbach](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=1&p=johann) | 2 |
 | SW13 | [Geneanet • kurtgrathwohl, Johann Leinenbach, tailleur](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=2&p=johann) | 5 |
 | SW14 | [Geneanet • kurtgrathwohl, Elisabeth Becker](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=becker&oc=10&p=elisabeth) | 3 |
-| SW15 | [Geneanet • kurtgrathwohl, Anna Maria Spath](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spath&p=annae+mariae) | 2 |
+| SW15 | [Geneanet • kurtgrathwohl, Anna Maria Spath](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spath&p=annae+mariae) | 3 |
 | SW16 | [Geneanet • kurtgrathwohl, Anna Maria Spad de Brotdorf](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spad&p=anna+maria) | 4 |
 | JO9 | [Journal officiel • 4 mai 1949, p. 198 F. F., deuxième colonne, Leidinger née Mohr, sept enfants à Freyming · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/38/9593504f-9798-4ce2-afda-11da6f7468fc) | 2 |
 | JO10 | [Journal officiel • 4 mai 1949, p. 196 F. F., liste de Moselle, début des médailles de bronze au milieu · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/36/9593504f-9798-4ce2-afda-11da6f7468fc) | 2 |
@@ -1109,7 +1109,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SIE19 | [Insee et IGN • Petersbach, commune 67370, coordonnées du centre communal](https://geo.api.gouv.fr/communes/67370?fields=nom,code,centre) | 1 |
 | EG8 | [Insee • Fichier des décès de 2008, Juliette Breyer n° 90 et Alfred Georges Walter n° 361](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191225/deces-2008.txt) | 0 |
 | EG9 | [Insee • Fichier des décès de 1989, Louis Leydinger n° 142](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184929/deces-1989.txt) | 0 |
-| EG10 | [Insee • Fichier des décès de 2003, Anne Leydinger n° 316](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190755/deces-2003.txt) | 0 |
+| EG10 | [Insee • Fichier des décès de 2003, Anne Leydinger n° 316 et Anne Barbe Mohr, Sarrebruck 21 décembre 1914, Paris 15ᵉ n° 2364](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190755/deces-2003.txt) | 0 |
 | BE1 | [Généalogie Demoulin et Mormont • Henri Jean Joseph DEFESCHE et Elisabeth LEIDINGER](http://www.deulin.be/gen/dat1281.htm#0) | 0 |
 | BE2 | [Généalogie Demoulin et Mormont • Ernest Léon Henri DEFESCHE et Laure Justine BLIN](http://www.deulin.be/gen/dat1281.htm#1) | 0 |
 | BE3 | [Généalogie Demoulin et Mormont • Victor Joseph DEFESCHE et Irma Elise Joseph DELISÉE](http://www.deulin.be/gen/dat1282.htm#22) | 0 |
@@ -2172,7 +2172,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | FK22 | [AD Moselle • Falck, naissance d’Anne Angélique Zimmer, 30 juillet 1745, à droite · 9 NUM /208ED/GG2, vue 40](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/40) | 0 |
 | FK23 | [AD Moselle • Falck, mariage de Mathias Gaudiron et Marguerite Wagner, 16 novembre 1745, n° 329, à droite · 9 NUM /208ED/GG2, vue 42](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/42) | 6 |
 | SWM1 | [Commune de Saarwellingen • État civil, registres de mariages](https://www.saarwellingen.de/rathaus-und-buergerdienste/rathaus-verwaltung/standesamt) | 0 |
-| SWM2 | [Verein für Heimatkunde im Kreis Saarlouis • Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, édition sur CD n° 27, notice](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906-2/) | 0 |
+| SWM2 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, réédition sur CD n° 27, 2023](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906-2/) | 0 |
 | SWM3 | [Commune de Saarwellingen • Archives communales et bibliothèque d’histoire locale](https://www.saarwellingen.de/kultur-und-tourismus/gemeindearchiv-geschichte/gemeindearchiv) | 0 |
 | PUM1 | [Ville de Püttlingen • État civil, service des registres de naissance](https://www.puettlingen.de/rathaus-service/stadtverwaltung/standesamt) | 0 |
 | RIE1 | [Commune de Riegelsberg • État civil, service des registres de décès](https://www.riegelsberg.eu/fragen-antworten/was-erledige-ich-wo/standesamt) | 0 |
@@ -2417,7 +2417,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SFL37 | [Rudolf Klein • Vorfahrenliste, p. 37, nos 2160 à 2162, corvées et héritage de Merten, Schaftbuch de 1622, f. 127](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=37) | 7 |
 | SFL42 | [Rudolf Klein • Vorfahrenliste, p. 42, nos 4320 et 4321, la fille d’Endres en 1542 et dans le Schaftbuch de 1622, f. 143 verso](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=42) | 4 |
 | SFL47 | [Rudolf Klein • Vorfahrenliste, p. 47, nos 8642 et 8643, Endres et Greth](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=47) | 2 |
-| SFP35 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 35, Apollonia et Sinn Frantz, Anna Maria Führer et Hans dit « Lang-Hans »](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=35) | 5 |
+| SFP35 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 35, Apollonia et Sinn Frantz, Anna Maria Führer et Hans dit « Lang-Hans »](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=35) | 8 |
 | SFP60 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 60, Anna Gertrud, Anna Katharina, Chun et Frantz Karrenbauer, Jakob Karren et Gertrud, Margaretha et Velten Büch](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=60) | 9 |
 | SFP61 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 61, les deux Johann et les enfants Karrenbauer](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=61) | 0 |
 | SFP62 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 62, les trois épouses de Valentin](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=62) | 3 |
@@ -2538,7 +2538,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RSRBOMMER | [Geneanet • go2sellef, Sebastian Bommersbach, second mariage avec Elisabeth Weis](https://gw.geneanet.org/go2sellef?lang=nl&n=bommersbach&p=sebastian) | 0 |
 | RSR408 | [Geneanet • go2sellef, Karl Weis, père proposé pour Johann Peter](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&p=karl) | 1 |
 | RSR409 | [Geneanet • go2sellef, Eva Schwarzbach, mère proposée pour Johann Peter](https://gw.geneanet.org/go2sellef?lang=nl&n=schwarzbach&p=eva) | 1 |
-| RSR410 | [Geneanet • go2sellef, Johann Anton Jäger, mariage de 1793 à Blieskastel](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=johann+anton) | 3 |
+| RSR410 | [Geneanet • go2sellef, Johann Anton Jäger, mariage de 1793 à Blieskastel](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=johann+anton) | 5 |
 | RSR411 | [Geneanet • go2sellef, Elisabeth Fischbach et ses deux filles](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=elisabeth) | 5 |
 | RSR822 | [Geneanet • go2sellef, Peter Fischbach, mariage de 1763 à Kölln](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=peter) | 5 |
 | RSR823 | [Geneanet • go2sellef, Anna Margaretha Meyer de Hilschbach](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=2&p=anna+margaretha) | 9 |
@@ -2549,7 +2549,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RSR1648 | [Geneanet • Kurt Grathwohl, Simon Leinenbach à Schwarzenholz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&p=simon) | 5 |
 | RSR1649 | [Geneanet • Kurt Grathwohl, Katharina Gertrud Gill et ses huit enfants](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gill&p=katharina+gertrud) | 3 |
 | RSR3296 | [Geneanet • Kurt Grathwohl, Hermann Leinenbach et les prénoms de ses six enfants](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=1&p=hermann) | 3 |
-| RSR3297 | [Geneanet • Kurt Grathwohl, Elisabeth Mayer, mère de Simon](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mayer&oc=3&p=elisabeth) | 3 |
+| RSR3297 | [Geneanet • Kurt Grathwohl, Elisabeth Mayer, mère de Simon](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mayer&oc=3&p=elisabeth) | 5 |
 | RSR830 | [Geneanet • Kurt Grathwohl, Peter Spadt, baptême et inhumation à Brotdorf](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spadt&p=peter) | 3 |
 | RSR831 | [Geneanet • Kurt Grathwohl, Katharina Schmitt et les cinq enfants de Peter Spadt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=65&p=katharina) | 3 |
 | RSR1388 | [Geneanet • Kurt Grathwohl, Johann Heinrich Rupprecht de Laupen, famille de Völklingen I n° 1567](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+heinrich) | 3 |
@@ -3426,12 +3426,12 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CGPM42 | [Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 42 · Michel Rassemusse, Moncourt à travers ses familles, 1694–1905 et liste des expulsés, 2005, cote E1](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=42) | 3 |
 | CGPM63 | [Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 63 · Viller, deux reconstitutions des familles, 1669–1951 et 1680–1902, cote G1](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=63) | 1 |
 | CGPM52 | [Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 52 · Rémering-lès-Puttelange, familles avant 1806 et habitants de 1650 à 1949, cote E6](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=52) | 1 |
-| CGPM57 | [Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 57 · Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, A–L et M–Z, cote F4](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=57) | 2 |
+| CGPM57 | [Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 57 · Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, A–L et M–Z, cote F4](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=57) | 3 |
 | CGPM54 | [Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 54 · Klaus Mayer et Thomas Webers, Saarwellingen vor 1905, tome 2, M–Z, cote F2](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=54) | 1 |
-| SWM5 | Verein für Heimatkunde im Landkreis Saarlouis • Renseignement écrit du 25 décembre 2026 sur la famille Mohr et Weis à Schwarzenholz, tome 56, correspondance familiale | 2 |
+| SWM5 | Vereinigung für die Heimatkunde im Landkreis Saarlouis • Confirmation de la présence du couple Mohr et Weis au volume 56, renseignement du 25 décembre 2026 | 2 |
 | SWM4 | [Deutsche Nationalbibliothek • Bibliographie nationale 2017, série B, n° 11, p. 29, ISBN 978-3-939326-68-5](https://d-nb.info/112774223X/34#page=29) | 2 |
 | YRB63 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 63, Engel Brück et Hans Peter Kurtz dans la région de Wehrden](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=63) | 2 |
-| YRB180 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 180, Hans et Johannet, Joachim et Maria Elisabeth Polster ou Bolster](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=180) | 5 |
+| YRB180 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 180, Hans et Johannet, Joachim et Maria Elisabeth Polster ou Bolster, Jakob Huppert et Margaretha Karren](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=180) | 5 |
 | YRB340 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 340, Maria Elisabeth Polster, née en 1630 à Sarrebruck, et Joachim Huppert](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=340) | 1 |
 | YRP16 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 16, Maria Elisabeth Bolster et Joachim Huppert](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=16) | 2 |
 | YRP54 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 54, les ménages Huppert de Walpershofen et les deux unions d’Elisabeth](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=54) | 3 |
@@ -3616,7 +3616,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LRAL6 | [Moncourt • Décès de Barbe Boubel le 13 octobre 1750 et inhumation le lendemain, registre paroissial, image publiée par fpisaroni sur Geneanet](https://www.geneanet.org/archives/actes/actesenligne/3244562) | 1 |
 | KBJAKOBJ | [Geneanet • jlec03, Jakob Mohr et Anne Weiss, Saarwellingen le 18 janvier 1882](https://gw.geneanet.org/jlec03?n=mohr&p=jakob&oc=0) | 2 |
 | KBJAKOBR | [Geneanet • rfalk1, Jakob Mohr, références 551 et 552 du livre de Schwarzenholz et 1405 chez B. Gauer](https://gw.geneanet.org/rfalk1?lang=fr&n=mohr&p=jakob) | 3 |
-| KBANNAR | [Geneanet • rfalk1, Anna-Katharina Weis, ses parents et le mariage du 23 janvier 1882 à Schwarzenholz](https://gw.geneanet.org/rfalk1?n=weis&p=anna+katharina&oc=0) | 2 |
+| KBANNAR | [Geneanet • rfalk1, Anna-Katharina Weis, ses parents et le mariage du 23 janvier 1882 à Schwarzenholz](https://gw.geneanet.org/rfalk1?n=weis&p=anna+katharina&oc=0) | 3 |
 | KB1644 | [Geneanet • go2sellef, Johann Peter Fischbach de Lebach et ses deux enfants avec Christina Schlang](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&p=johann+peter) | 5 |
 | KB1645 | [Geneanet • go2sellef, Christina Schlang de Dilsburg, fille de Johann et Anna Eva](https://gw.geneanet.org/go2sellef?lang=nl&n=schlang&p=christina) | 5 |
 | KB3288 | [Geneanet • go2sellef, Michael Fischbach, père proposé de Johann Peter](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&p=michael) | 3 |
@@ -3674,7 +3674,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KB22091 | [Geneanet • Kurt Grathwohl, Engel et les enfants Karren de Herchenbach](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenin&p=engel) | 1 |
 | KBB66 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 66, Anna Büch et ses deux maris, Hans de Bietschied, Hans Velten de Rittenhofen et Johann du Köllertal](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=66) | 8 |
 | KBB166 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 166, Elisabeth Herrmann et Hans Velten Büch, Johann Herrmann et Maria Oster](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=166) | 5 |
-| KBB192 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 192, Jakob et Gertrud, les deux Margaretha Karren, Sinn et le couple Velten et Engel](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=192) | 7 |
+| KBB192 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 192, Jakob et Gertrud, les deux Margaretha Karren, Sinn et le couple Velten et Engel](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=192) | 8 |
 | KBB392 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 392, Peter Schlang et Anna Büch, Johann Peter Schlang et Maria Margaretha Dürck](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=392) | 2 |
 | KBB422 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 422, Peter Schweitzer et Anna Maria Weissgeld, région de Niedersalbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=422) | 2 |
 | KBB423 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 423, Sixtus Schweitzer et Sinn Karren, avant 1589](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=423) | 1 |
@@ -3686,7 +3686,135 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KBP117 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 117, Peter Schlang de Geldern près de Sötern et Anna Büch](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=117) | 1 |
 | KBT96 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 94, Eppelborn, Saint-Sébastien, livre des familles OFb 1 pour 1700–1820](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=96) | 1 |
 | KBT221 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 219, Lebach, Dreifaltigkeit und St. Marien, OFb 1 et 2, copie Kb 9 à partir de 1764](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=221) | 3 |
-| KBT382 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 380, Schwarzenholz, Saint-Barthélemy, Kb 3, 4 et 7, répertoire OFb 3 de Bernd Gauer](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=382) | 4 |
+| KBT382 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 380, Schwarzenholz, Saint-Barthélemy, Kb 2 à 5, 7 et 8, répertoire OFb 3 de Bernd Gauer](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=382) | 8 |
+| BZTHE | [Geneanet • go2sellef, Theobald Büch, extraits des registres PP 22/2410, 2411, 2412 et 2414 de 1682 à 1697 et transmission de la ferme en 1705](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&p=theobald) | 8 |
+| BZ179 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 179, Christian Hubig et Anna Catharina Büch](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=179) | 2 |
+| BZ42 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 42, les Johann Jacob Gross de Bietschied](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=42) | 1 |
+| BZJO | [Geneanet • go2sellef, Joachim Huppert et Maria Elisabeth, vente du 4 mai 1661, PP 22/2408 p. 59, et échange du 25 mai 1686, PP 22/2411 f. 46 verso](https://gw.geneanet.org/go2sellef?lang=nl&n=huppert&p=joachim) | 2 |
+| BZHA | [Geneanet • go2sellef, Hans Huppert, époux de Johannet, avec les parents et le fils proposés](https://gw.geneanet.org/go2sellef?lang=nl&n=huppert&p=hans) | 2 |
+| BZJA | [Geneanet • go2sellef, Jacob Huppert et Margarethe Karren, parents proposés de Hans](https://gw.geneanet.org/go2sellef?lang=nl&n=huppert&p=jacob) | 1 |
+| BZMA | [Geneanet • go2sellef, Margarethe Karren, épouse de Jacob Huppert et sœur présumée de Jacob Karren](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&p=margarethe) | 4 |
+| BZK | [Geneanet • Kurt Grathwohl, Margarethe Karren vers 1570, fille présumée de Velten et d’Engel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karren&oc=1&p=margarethe) | 4 |
+| MZM1733 | [GEDBAS • Barbara Schnubel, Peter Mohr, naissance proposée à Uchtelfangen en 1733, mariage du 19 avril 1763 et décès du 11 juin 1773 à Schwarzenholz](https://gedbas.genealogy.net/person/show/1019401000) | 0 |
+| MZM1763 | [GEDBAS • Simone Urselmann, Peter Mohr et Anna Katharina Kockler, quatre enfants, d’après Wilhelm Sauer](https://gedbas.genealogy.net/person/show/1370106163) | 0 |
+| MZM548 | [GEDBAS • Wolfgang Scherer, Peter Mohr et Anna Katharina Kockler à Schwarzenholz, référence B004a/548](https://gedbas.genealogy.net/person/show/1181704845) | 0 |
+| MZM549 | [GEDBAS • Wolfgang Scherer, Johann Mohr, né en 1765, époux de Susanna Weisgerber, références B004a/548 et B004a/549](https://gedbas.genealogy.net/person/show/1181704843) | 0 |
+| MZM1772 | [GEDBAS • Simone Urselmann, Peter Mohr né en 1772, époux de Barbara Blass, d’après Wilhelm Sauer](https://gedbas.genealogy.net/person/show/1370106161) | 0 |
+| MZM1788 | [GEDBAS • Simone Urselmann, Susanna Weisgerber, épouse de Johann Mohr, et leurs huit enfants à Schwarzenholz](https://gedbas.genealogy.net/person/show/1370110817) | 0 |
+| MZM1794 | [GEDBAS • Simone Urselmann, Peter Mohr, né le 12 février 1794 à Schwarzenholz, fils de Johann Mohr et Susanna Weisgerber](https://gedbas.genealogy.net/person/show/1370106162) | 0 |
+| MZM1858 | [Geneanet • Andreas Zewe, un autre Jakob Mohr, né le 2 juillet 1858 à Fohren-Linden](https://gw.geneanet.org/andreaszewe?lang=fr&n=mohr&oc=26&p=jakob) | 1 |
+| MZM1859 | [Geneanet • jlec03, Anne Weiss née le 5 août 1859, fille de Jean Pierre Weiss et de Maria Josefina Jager selon cet arbre](https://gw.geneanet.org/jlec03?lang=fr&n=weiss&p=anne) | 2 |
+| MZM1802 | [Geneanet • jlec03, Jean Pierre Weiss, naissance proposée le 12 juin 1802 à Rémering-lès-Puttelange](https://gw.geneanet.org/jlec03?lang=fr&n=weiss&p=jean+pierre) | 1 |
+| MZM1891 | [Geneanet • jlec03, Anna Mohr, née le 9 mai 1891 à Schwarzenholz selon cet arbre](https://gw.geneanet.org/jlec03?lang=fr&n=mohr&p=anna) | 3 |
+| MZM1914 | [Geneanet • jlec03, Anne Barbe Mohr, de Sarrebruck à Paris, mariage proposé avec Georges Henri Poirier en 1934](https://gw.geneanet.org/jlec03?lang=fr&n=mohr&p=anne+barbe) | 1 |
+| MZM1934 | [Geneanet • jlec03, Georges Henri Poirier, né à Champlitte en 1908 selon cet arbre](https://gw.geneanet.org/jlec03?lang=fr&n=poirier&p=georges+henri) | 0 |
+| MZM2003 | [Insee via Acte-Décès • Anne Barbe Mohr, décédée à Paris 15ᵉ le 4 septembre 2003, acte n° 2364](https://www.acte-deces.fr/recherche-deces-famille-mohr) | 0 |
+| WZ102 | [Geneanet • rfalk1, Peter Weis, naissance au n° 870, union et décès au n° 872 et renvoi à Gauer n° 2108](https://gw.geneanet.org/rfalk1?lang=fr&n=weis&p=peter) | 3 |
+| WZ103 | [Geneanet • rfalk1, Anna-Maria Leinenbach, nos 458 et 872, renvois à Gauer nos 2108 et 1167](https://gw.geneanet.org/rfalk1?lang=fr&n=leinenbach&oc=1&p=anna+maria) | 3 |
+| WZG206 | [Geneanet • go2sellef, Andreas Peter Leinenbach, décès indiqué au 18 juin 1866](https://gw.geneanet.org/go2sellef?lang=nl&n=leinenbach&p=andreas+peter) | 1 |
+| WZG207 | [Geneanet • go2sellef, Maria Spath, fille proposée de Johann Müller et Anna Maria Spath](https://gw.geneanet.org/go2sellef?lang=nl&n=spath&p=maria) | 2 |
+| WZG415 | [Geneanet • go2sellef, Anna Maria Spath et Johann Müller, parents proposés de Maria née le 27 janvier 1795](https://gw.geneanet.org/go2sellef?lang=nl&n=spath&p=anna+maria) | 3 |
+| WZG413 | [Geneanet • go2sellef, Elisabeth Becker, ses parents et son mariage avec Johann Leinenbach](https://gw.geneanet.org/go2sellef?lang=nl&n=becker&oc=36&p=elisabeth) | 4 |
+| WZGENG | [Geneanet • go2sellef, Margaretha Engstler au Geisweilerhof, ses parents et ses deux enfants Leinenbach](https://gw.geneanet.org/go2sellef?lang=nl&n=engstler&oc=1&p=margaretha) | 3 |
+| WZGGILL | [Geneanet • go2sellef, Anna Catharina Gill, ses parents et Simon Leinenbach](https://gw.geneanet.org/go2sellef?lang=nl&n=gill&p=anna+catharina) | 3 |
+| WZGLE4 | [Geneanet • go2sellef, Simon Leinenbach, ses deux épouses et les enfants du second lit](https://gw.geneanet.org/go2sellef?lang=nl&n=leinenbach&p=simon) | 2 |
+| WZGLE0 | [Geneanet • go2sellef, Elisabeth Meyer, épouse de Hermann Leinenbach et sœur proposée de Johann Konrad](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=2&p=elisabeth) | 4 |
+| WZGHANS | [Geneanet • go2sellef, Hans Wolfgang Mayer, décès proposé en 1682, enfants Elisabeth et Johann Konrad](https://gw.geneanet.org/go2sellef?lang=nl&n=mayer&p=hans+wolfgang) | 4 |
+| WZGMEYET | [Geneanet • go2sellef, Meyet Weisgerber et Hans Wolfgang Mayer, parents proposés d’Elisabeth](https://gw.geneanet.org/go2sellef?lang=nl&n=weisgerber&p=meyet) | 3 |
+| WZAM | [Geneanet • Andreas Zewe, Johann Wolfgang Mayer, meunier de Schwarzenholz, renvoi au livre de Saarwellingen III, 1986E](https://gw.geneanet.org/andreaszewe?lang=en&n=mayer&p=johann+wolfgang) | 2 |
+| WZAZE0 | [Geneanet • Andreas Zewe, Maria Margaretha Weisgerber, épouse de Johann Wolfgang Mayer](https://gw.geneanet.org/andreaszewe?lang=en&n=weisgerber&oc=1&p=maria+margaretha) | 1 |
+| WZKGM | [Geneanet • Kurt Grathwohl, Johann Wolfgang Mayer, seconde fiche du même couple avec trois autres enfants](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mayer&p=johann+wolfgang) | 1 |
+| WZGPET | [Geneanet • go2sellef, Petgen Dietsch, transcription du Gerichtsbuch de Bous, p. 48, OS 87, vente et échange du 14 mars 1622](https://gw.geneanet.org/go2sellef?lang=nl&n=dietsch&p=petgen) | 4 |
+| WZGJW | [Geneanet • go2sellef, Johann Weisgerber, deux reconnaissances de dette, TA II, 1201/53 et 1232/84, 1629](https://gw.geneanet.org/go2sellef?lang=nl&n=weisgerber&oc=8&p=johann) | 2 |
+| WZGSD | [Geneanet • go2sellef, Katharina Dietsch, épouse proposée de Johann Weisgerber](https://gw.geneanet.org/go2sellef?lang=nl&n=dietsch&p=katharina) | 2 |
+| WZGMATH | [Geneanet • go2sellef, Mathias Weisgerber et les héritiers de Petgen Dietsch, Bous, p. 65, OS 107, 1657](https://gw.geneanet.org/go2sellef?lang=nl&n=weisgerber&oc=4&p=mathias) | 1 |
+| WZGKON | [Geneanet • go2sellef, Johann Konrad Meyer, redevances de 1671 et actes du XVIIᵉ siècle](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&p=johann+konrad) | 1 |
+| WZB44 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 44, Hans Blass au Kurhof, Jakob Blass et Mergen](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=44) | 3 |
+| WZB112 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 112, Elisabeth Franck et Johann Gill](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=112) | 3 |
+| WZB113 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 113, Elisabeth Frank et Johann Heldt, Gill ou Geel](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=113) | 3 |
+| WZB459 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 459, Johann Peter Stuckart et Anna Margaretha Stroh](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=459) | 3 |
+| WZB502 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 502, Johann Weisgerber et Katharina de Schwarzenholz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=502) | 2 |
+| WZP15 | [Josef Hubertus et Inge Riedel • Index de Püttlingen avant 1720, p. 15, Gertrud Blass du Kurhof et Conrad Mayer](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=15) | 3 |
+| WZP82 | [Josef Hubertus et Inge Riedel • Index de Püttlingen avant 1720, p. 82, Conrad Mayer de Schwarzenholz et Gertrud Blass](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=82) | 3 |
+| WZP136 | [Josef Hubertus et Inge Riedel • Index de Püttlingen avant 1720, p. 136, Johann Peter Stuckart et Anna Margaretha Stroh](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=136) | 3 |
+| WZT365 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 363, Saarlouis-Lisdorf, Saint-Crispin, Kb 4, baptêmes, mariages et décès de 1820 à 1829](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=365) | 2 |
+| WZT62 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 60, Brotdorf, Kb 1 en 1728, Kb 2 en 1758, Kb 4 en 1795](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=62) | 5 |
+| WZT235 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 233, Losheim, Kb 3, mariages de 1730 à 1789](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=235) | 3 |
+| WZT340 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 338, Reimsbach, Fb 4, baptêmes et mariages de 1694 à 1888](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=340) | 3 |
+| WZ414 | [Geneanet • go2sellef, Johann Müller, père proposé d’Anna Maria Spad](https://gw.geneanet.org/go2sellef?lang=nl&n=muller&oc=98&p=johann) | 2 |
+| WZ820 | [Geneanet • go2sellef, Franz Jäger, père proposé de Johann Anton Jäger](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=franz) | 2 |
+| WZ821 | [Geneanet • go2sellef, Anna Margaretha Liebig, mère proposée de Johann Anton Jäger](https://gw.geneanet.org/go2sellef?lang=nl&n=liebig&p=anna+margaretha) | 2 |
+| WZ6594 | [Geneanet • Kurt Grathwohl, Johann Wolfgang Mayer, père proposé d’Elisabeth Mayer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=meyer&p=johann+wolfgang) | 2 |
+| WZ6595 | [Geneanet • Kurt Grathwohl, Maria Margaretha Weisgerber, mère proposée d’Elisabeth Mayer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=weisgerber&p=maria+margaretha) | 2 |
+| WZGCON | [Geneanet • go2sellef, Conrad Mayer, père proposé de Johann Wolfgang Mayer](https://gw.geneanet.org/go2sellef?lang=nl&n=mayer&p=conrad) | 3 |
+| WZGBLASS | [Geneanet • go2sellef, Gertrud Blass, mère proposée de Johann Wolfgang Mayer](https://gw.geneanet.org/go2sellef?lang=nl&n=blass&oc=2&p=gertrud) | 4 |
+| WZ13190 | [Geneanet • Kurt Grathwohl, Johann Weisgerber, père proposé de Maria Margaretha Weisgerber](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=weisgerber&oc=3&p=johann) | 4 |
+| WZ13191 | [Geneanet • Kurt Grathwohl, Katharina Dietsch, mère proposée de Maria Margaretha Weisgerber](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=dietsch&p=katharina) | 2 |
+| WZ26376 | [Geneanet • go2sellef, Nikolaus Mayer, père proposé de Conrad Mayer](https://gw.geneanet.org/go2sellef?lang=nl&n=mayer&p=nikolaus) | 2 |
+| WZ26378 | [Geneanet • go2sellef, Jakob Blass, transcription du 11 décembre 1629, PP 22/2404, folio 247 verso](https://gw.geneanet.org/go2sellef?lang=nl&n=blass&oc=1&p=jakob) | 3 |
+| WZ26379 | [Geneanet • go2sellef, Mergen, mère proposée de Gertrud Blass](https://gw.geneanet.org/go2sellef?lang=nl&n=nn&oc=2&p=mergen) | 2 |
+| WZ52756 | [Geneanet • go2sellef, Hans Blass, père proposé de Jakob Blass](https://gw.geneanet.org/go2sellef?lang=nl&n=blass&p=hans) | 2 |
+| WZ26380 | [Geneanet • Kurt Grathwohl, Johann Weisgerber, père proposé de Johann Weisgerber](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=weisgerber&oc=4&p=johann) | 2 |
+| WZ26381 | [Geneanet • Kurt Grathwohl, Eva Sherer, mère proposée de Johann Weisgerber](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=sherer&p=eva) | 2 |
+| WZGADOL | [Geneanet • go2sellef, Adolffe Pettgen, père proposé de Katharina Dietsch](https://gw.geneanet.org/go2sellef?lang=nl&n=pettgen&p=adolffe) | 2 |
+| WZ3298 | [Geneanet • go2sellef, Johann Gill, père proposé de Gill](https://gw.geneanet.org/go2sellef?lang=nl&n=gill&p=johann) | 2 |
+| WZ3299 | [Geneanet • go2sellef, Elisabeth Franck, mère proposée de Gill](https://gw.geneanet.org/go2sellef?lang=nl&n=franck&p=elisabeth) | 3 |
+| WZ6598 | [Geneanet • go2sellef, Michael Franck, père proposé d’Elisabeth Franck](https://gw.geneanet.org/go2sellef?lang=nl&n=franck&p=michael) | 2 |
+| WZ1650 | [Geneanet • go2sellef, Peter Engstler, père proposé de Margarethe Engstler](https://gw.geneanet.org/go2sellef?lang=nl&n=engstler&p=peter) | 4 |
+| WZ1651 | [Geneanet • go2sellef, Margaretha Neu, mère proposée de Margarethe Engstler](https://gw.geneanet.org/go2sellef?lang=nl&n=neu&oc=1&p=margaretha) | 4 |
+| WZ3300 | [Geneanet • go2sellef, Nikolaus Ensler, père proposé de Peter Engstler](https://gw.geneanet.org/go2sellef?lang=nl&n=ensler&p=nikolaus) | 2 |
+| WZ3301 | [Geneanet • go2sellef, Elisabeth Grün, mère proposée de Peter Engstler](https://gw.geneanet.org/go2sellef?lang=nl&n=grun&oc=1&p=elisabeth) | 2 |
+| WZ3302 | [Geneanet • go2sellef, Nikolaus Neu, père proposé de Margaretha Neu](https://gw.geneanet.org/go2sellef?lang=nl&n=neu&p=nikolaus) | 4 |
+| WZ3303 | [Geneanet • go2sellef, Anna Maria Leonardt, mère proposée de Margaretha Neu](https://gw.geneanet.org/go2sellef?lang=nl&n=leonardt&p=anna+maria) | 4 |
+| WZ6604 | [Geneanet • go2sellef, Michael Neu, père proposé de Nikolaus Neu](https://gw.geneanet.org/go2sellef?lang=nl&n=neu&oc=2&p=michael) | 2 |
+| WZ6605 | [Geneanet • go2sellef, Barbara, mère proposée de Nikolaus Neu](https://gw.geneanet.org/go2sellef?lang=nl&n=nn&oc=14&p=barbara) | 2 |
+| WZ6606 | [Geneanet • go2sellef, Johann Conrad Leonard, père proposé d’Anna Maria Leonardt](https://gw.geneanet.org/go2sellef?lang=nl&n=leonard&p=johann+conrad) | 2 |
+| WZ6607 | [Geneanet • go2sellef, Catharina Klein, mère proposée d’Anna Maria Leonardt](https://gw.geneanet.org/go2sellef?lang=nl&n=klein&p=catharina) | 2 |
+| WZ826 | [Geneanet • go2sellef, Peter Becker, père proposé d’Elisabeth Becker](https://gw.geneanet.org/go2sellef?lang=nl&n=becker&oc=83&p=peter) | 4 |
+| WZ827 | [Geneanet • go2sellef, Margaretha Rogé, mère proposée d’Elisabeth Becker](https://gw.geneanet.org/go2sellef?lang=nl&n=roge&p=margaretha) | 4 |
+| WZ1652 | [Geneanet • go2sellef, Peter Becker, père proposé de Peter Becker](https://gw.geneanet.org/go2sellef?lang=nl&n=becker&oc=70&p=peter) | 4 |
+| WZ1653 | [Geneanet • go2sellef, Maria Catharina Stuckart, mère proposée de Peter Becker](https://gw.geneanet.org/go2sellef?lang=nl&n=stuckart&p=maria+catharina) | 4 |
+| WZ1654 | [Geneanet • go2sellef, Johann Baptiste Rogé, père proposé de Margaretha Rogé](https://gw.geneanet.org/go2sellef?lang=nl&n=roge&p=johann+baptiste) | 4 |
+| WZ1655 | [Geneanet • go2sellef, Maria Katharina Masse, mère proposée de Margaretha Rogé](https://gw.geneanet.org/go2sellef?lang=nl&n=masse&p=maria+katharina) | 3 |
+| WZ3304 | [Geneanet • go2sellef, Johann Peter Becker, père proposé de Peter Becker](https://gw.geneanet.org/go2sellef?lang=nl&n=becker&oc=8&p=johann+peter) | 2 |
+| WZ3305 | [Geneanet • go2sellef, Anna Maria Metzger, mère proposée de Peter Becker](https://gw.geneanet.org/go2sellef?lang=nl&n=metzger&p=anna+maria) | 2 |
+| WZ3306 | [Geneanet • go2sellef, Johann Peter Stuckart, père proposé de Maria Catharina Stuckart](https://gw.geneanet.org/go2sellef?lang=nl&n=stuckart&p=johann+peter) | 2 |
+| WZ3307 | [Geneanet • go2sellef, Anna Margaretha Stroh, mère proposée de Maria Catharina Stuckart](https://gw.geneanet.org/go2sellef?lang=nl&n=stroh&p=anna+margaretha) | 2 |
+| WZ3308 | [Geneanet • go2sellef, Jacob Rogé, père proposé de Johann Baptiste Rogé](https://gw.geneanet.org/go2sellef?lang=nl&n=roge&p=jacob) | 2 |
+| WZ3309 | [Geneanet • go2sellef, Anna Rolland, mère proposée de Johann Baptiste Rogé](https://gw.geneanet.org/go2sellef?lang=nl&n=rolland&p=anna) | 2 |
+| WZ3310 | [Geneanet • go2sellef, Jacob Masse, père proposé de Maria Katharina Masse](https://gw.geneanet.org/go2sellef?lang=nl&n=masse&p=jacob) | 2 |
+| MZMPARIS | [Archives de Paris • 15M 352, mariage de Georges Henri Poirier et Anne Barbe Mohr, 16 juin 1934, acte n° 1147, vue 20, en haut à droite](https://archives.paris.fr/_recherche-images/show/444118/image/321239/19/full/2900,/0/default.jpg) | 3 |
+| TWZP60 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Püttlingen et Altenkessel, p. 60, Antonia Bartosch de Petite-Rosselle et Johann Alt en 1889](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=60) | 0 |
+| TWZP7 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Püttlingen et Altenkessel, p. 7, Johann Alt, époux d’Elisabeth Raubuch puis d’Antonia Bartosch](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=7) | 0 |
+| TWZ966020 | [Geneanet • Rainer Falk, Elisabeth Weis, née en 1854, renvois 872, 2108](https://gw.geneanet.org/rfalk1?lang=fr&n=weis&p=elisabeth) | 0 |
+| TWZ966021 | [Geneanet • Rainer Falk, Peter Weis, né en 1857, renvois 872, 875, 2110](https://gw.geneanet.org/rfalk1?lang=fr&n=weis&oc=1&p=peter) | 0 |
+| TWZ966022 | [Geneanet • Rainer Falk, Barbara Weis, née en 1861, renvois 872, 480, 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=weis&p=barbara) | 0 |
+| TWZ966023 | [Geneanet • Rainer Falk, Heinrich Weis, né en 1864, renvois 872, 2108](https://gw.geneanet.org/rfalk1?lang=fr&n=weis&p=heinrich) | 0 |
+| TWZ966024 | [Geneanet • Rainer Falk, Johann Weis, né en 1867, renvois 872, 876, 2111](https://gw.geneanet.org/rfalk1?lang=fr&n=weis&oc=1&p=johann) | 0 |
+| TWZ966025 | [Geneanet • Rainer Falk, Katharina Ziegler, née en 1815, renvois 970, 872, 2108](https://gw.geneanet.org/rfalk1?lang=fr&n=ziegler&p=katharina) | 0 |
+| TWZ966026 | [Geneanet • Rainer Falk, Margaretha Weis, née en 1849, renvois 872, 2108](https://gw.geneanet.org/rfalk1?lang=fr&n=weis&p=margaretha) | 0 |
+| TWZ966027 | [Geneanet • Rainer Falk, Johann Weis, né en 1851, renvois 872, 2108](https://gw.geneanet.org/rfalk1?lang=fr&n=weis&p=johann) | 0 |
+| TWZ966028 | [Geneanet • Rainer Falk, Anna Maria Leinenbach, née en 1845, renvois 1167](https://gw.geneanet.org/rfalk1?lang=fr&n=leinenbach&oc=2&p=anna+maria) | 0 |
+| TWZ966029 | [Geneanet • Rainer Falk, Anna Maria Schneider, née en 1858, renvois 769, 875, 2110](https://gw.geneanet.org/rfalk1?lang=fr&n=schneider&oc=1&p=anna+maria) | 0 |
+| TWZ966030 | [Geneanet • Rainer Falk, Peter Maas, né en 1860, renvois 480, 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=maas&p=peter) | 0 |
+| TWZ966031 | [Geneanet • Rainer Falk, Antonie Bartosch, née en 1868, renvois 2108](https://gw.geneanet.org/rfalk1?lang=fr&n=bartosch&p=antonie) | 0 |
+| TWZ966032 | [Geneanet • Rainer Falk, Anna Klein, née en 1871, renvois 373, 876, 2111](https://gw.geneanet.org/rfalk1?lang=fr&n=klein&oc=1&p=anna) | 0 |
+| TWZ966033 | [Geneanet • Rainer Falk, Johann Ziegler, né en 1777, renvois 970, 2319, 1459](https://gw.geneanet.org/rfalk1?lang=fr&n=ziegler&oc=3&p=johann) | 0 |
+| TWZ966034 | [Geneanet • Rainer Falk, Margaretha Prediger, née en 1782, renvois 970, 2319, 1459](https://gw.geneanet.org/rfalk1?lang=fr&n=prediger&p=margaretha) | 0 |
+| TWZ966035 | [Geneanet • Rainer Falk, Barbara Maas, née en 1881, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=maas&p=barbara) | 0 |
+| TWZ966036 | [Geneanet • Rainer Falk, Mathias Weiss, né en 1883, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=weiss&p=mathias) | 0 |
+| TWZ966037 | [Geneanet • Rainer Falk, Katharina Maas, née en 1884, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=maas&oc=2&p=katharina) | 0 |
+| TWZ966038 | [Geneanet • Rainer Falk, Maria Maas, née en 1886, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=maas&p=maria) | 0 |
+| TWZ966039 | [Geneanet • Rainer Falk, Anna Maria Maas, née en 1887, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=maas&p=anna+maria) | 0 |
+| TWZ966040 | [Geneanet • Rainer Falk, Anna Maas, née en 1888, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=maas&oc=3&p=anna) | 0 |
+| TWZ966041 | [Geneanet • Rainer Falk, Johann Maas, né en 1891, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=maas&oc=1&p=johann) | 0 |
+| TWZ966042 | [Geneanet • Rainer Falk, Georg Maas, né en 1893, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=maas&p=georg) | 0 |
+| TWZ966043 | [Geneanet • Rainer Falk, Ludwig Maas, né en 1895, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=maas&p=ludwig) | 0 |
+| TWZ966044 | [Geneanet • Rainer Falk, Maria Maas, née en 1897, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=maas&oc=1&p=maria) | 0 |
+| TWZ966045 | [Geneanet • Rainer Falk, Peter Weiss, né en 1898, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=weiss&p=peter) | 0 |
+| TWZ966046 | [Geneanet • Rainer Falk, Georg Weiss, né en 1900, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=weiss&p=georg) | 0 |
+| TWZ966047 | [Geneanet • Rainer Falk, Elisabeth Weiss, née en 1902, renvois 1223](https://gw.geneanet.org/rfalk1?lang=fr&n=weiss&p=elisabeth) | 0 |
+| MZM1991 | [Insee via MatchID • Georges Henri Poirier, 20 août 1908 à Champlitte, 29 avril 1991 à Châtillon-sur-Seine, décès n° 64, ligne 242490 du fichier 1991](https://deces.matchid.io/id/1n1k_tJ8BW7l) | 0 |
 
 ## Pistes annexes
 
