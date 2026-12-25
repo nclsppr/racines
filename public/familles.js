@@ -202,6 +202,7 @@ const kinSections={
  enfantsalbrecht:[965699, 965700, 965701, 965702, 965703, 965704, 965705, 965706, 965707, 965708, 965709],
  classeemile:[12,24,960016], prisonniersemile:[12],
  mineuremile:[12,13,6], mohr1931:[24,25], minesbriey:[12,24,25], recensementbriey:[24,25,12],
+ ecoleerich:[960005,24,25], dossierthollet:[24,25,940010,960006], evacuationmines:[12,13,6],
  fratriecl:[960049,960050,960051,960052,960053,960054,960055],convoi:[960040,960041,960089,960132,960042,960133,960134],
  deuxliliane:[960089,960042,960132,960133,960134],
  hubert:[960040,960041],odette:[960089,960042,960049],deuxeugene:[960040,965077],adelejuvelize:[965078],humbertjuvelize:[900101,965079],alphonsejuvelize:[900102,965080],

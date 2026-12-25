@@ -4446,6 +4446,24 @@ La date du 31 janvier 1799 vient du remariage d’Anton, plus de cinquante ans a
 
 Sources · [RWG30](https://www.landesarchiv-bw.de/plink/?f=5-482249-282) · [BHU12](https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-10427/) · [BXF1](https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil1_Seite1-67.pdf#page=76) · [BXF2](https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil2_Seite68-147.pdf#page=42) · [BXF3](https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil4_Seite228-296.pdf#page=51) · [BXF4](https://www.ebfr.de/erzdioezese-freiburg/erzbischoefliches-ordinariat/stabsstelle-archive-bibliotheken-schriftgutverwaltung/erzb-archiv/familienforschung/) · [BXF5](https://www.landesarchiv-bw.de/de/recherche/rechercheratgeber/59009) · [BXF6](https://www.leo-bw.de/en/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/10428/Berghaupten%2BOG) · [BAW2](https://en.geneanet.org/cercles/view/colgnecm1473000/14092905) · [BAW12](https://www.filae.com/search?ln=Wussler&fln=Wussler&mln=Bruderle&ffn=Josef&mfn=Theresia)
 
+### Le frère aîné de Johann à la mine
+
+Le registre de Berghaupten appelle l’enfant Joseph et la table de 1822 l’inscrit sous Josef. On lit le nom de ses deux parents au n° 32, le journalier Anton Walter et Barbara Brüderle. Quinze ans plus tard, ils font baptiser Johann Evangelist, le futur père de Georg Walter. Les deux frères ont peu de temps à vivre ensemble. Johann n’a que six ans lorsque son aîné meurt à la mine de Hagenbach. Le registre de sépulture donne 22 ans à Josef. D’après son baptême, il avait 21 ans révolus. Le lien entre son neveu Georg et la famille de Rose en Moselle reste à vérifier.
+
+Sources · [HAG1](https://www.landesarchiv-bw.de/plink/?f=5-482246-61) · [HAG2](https://www.landesarchiv-bw.de/plink/?f=5-482246-63) · [HAG3](https://www.landesarchiv-bw.de/plink/?f=5-482249-125) · [HAG4](https://www.landesarchiv-bw.de/plink/?f=5-482249-133) · [HAG8](https://www.filae.com/search?ln=Walter&fn=Joseph&ffn=Anton&fln=Walter&mfn=Barbara&mln=Bruderle&sy=1819&ey=1844&yf=5) · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [BWJ1](https://www.landesarchiv-bw.de/plink/?f=5-482246-163) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405)
+
+### Deux mois avant de ramener Josef à Berghaupten
+
+Le 20 décembre 1843, vers huit heures du matin, dix hommes travaillent au fond de la mine de Hagenbach, près de Zunsweier. Le grisou s’enflamme au cinquième niveau. D’après le géologue Gustav Leonhard, les secours remontent cinq hommes, dont un seul survit. L’incendie reprend. C’est dans le registre de l’année suivante, à la page 300, que le curé de Berghaupten explique ce qui est arrivé à Josef Walter. Son corps a été remonté le 22 février 1844. Ses obsèques ont lieu le lendemain à dix heures du matin.
+
+Sources · [HAG3](https://www.landesarchiv-bw.de/plink/?f=5-482249-125) · [HAG4](https://www.landesarchiv-bw.de/plink/?f=5-482249-133) · [HAG5](https://www.e-rara.ch/download/pdf/29702797.pdf#page=25) · [HAG6](https://digital.blb-karlsruhe.de/download/pdf/1365969.pdf#page=11) · [HAG7](https://www.zunsweier.de/unser-ortsteil/historisches-chronik/) · [HAG1](https://www.landesarchiv-bw.de/plink/?f=5-482246-61)
+
+### Deux enfants du nom de Franziska Brüderle en 1844
+
+Le 2 avril 1844 à trois heures du matin, à Berghaupten, le journalier Karl Brüderle et Maria Anna Zapf ont une fille. Le prêtre la baptise à deux heures de l’après-midi. Sœur aînée de Maria Theresia, elle reçoit le prénom de sa marraine, Franziska Zapf, épouse d’Andreas Wüßler d’Ohlsbach. Son parrain, Josef Brüderle, est charron. La table de l’année mentionne deux Franziska Brüderle. Celle qui naît en janvier et meurt le 16 du même mois est la fille de Maria Anna Brüderle.
+
+Sources · [AWZ33](https://www.landesarchiv-bw.de/plink/?f=5-482249-114) · [AWZ34](https://www.landesarchiv-bw.de/plink/?f=5-482249-118) · [AWZ35](https://www.landesarchiv-bw.de/plink/?f=5-482249-113) · [AWZ36](https://www.landesarchiv-bw.de/plink/?f=5-482249-123) · [AWZ21](https://www.landesarchiv-bw.de/plink/?f=5-482246-161) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209)
+
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
 Dans la famille d’Anne Beringer, les registres et les souvenirs d’un village éclairent les métiers et les mariages de deux générations.
@@ -4858,6 +4876,18 @@ Sources · [BR31](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/37
 Les onze lignes Metzinger de Freyming-Merlebach se répartissent entre cinq communes. Cinq personnes sont dirigées vers Availles-Limouzine et trois vers Civray. Une Irène figure dans le premier groupe, une Irine dans le second. La différence d’une lettre ne dit pas s’il s’agit de deux personnes ou de deux étapes du même trajet. Jean est à Saint-Gaudent, Antoine à Saint-Pierre-d’Exideuil et Emma à L’Isle-Jourdain. Leurs dossiers sont classés par commune.
 
 Sources · [EVC310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310)
+
+### Une seule famille de Freyming à Thollet ?
+
+Dans les 31 lignes de l’index de Thollet en 1939 et 1940, on ne trouve qu’un nom en face de Freyming-Merlebach, celui de Jean Leidinger. Cinq dossiers viennent de Paris et vingt-cinq de Creutzwald, dont celui de Mathilde Leidinger. À Pressac, Sophie Leidinger figure parmi 102 dossiers de Freyming-Merlebach. Deux Jean ont vécu dans la famille, le mari de Marguerite Mohr et leur fils, époux de Sophie Porta. Si la demande d’allocation de Thollet donne les prénoms de son épouse ou de ses enfants, on saura peut-être lequel des deux s’est réfugié là.
+
+Sources · [EMV5](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf) · [EV2](https://fr.doczz.net/doc/2228299/22-w-1-407-1939-1946) · [EV9](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=270) · [EV17](https://archives-deux-sevres-vienne.fr/ark:/28387/vta4316b4890021cd07) · [EV18](https://archives-deux-sevres-vienne.fr/ark:/28387/vta4060c7dafdca4e00) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164)
+
+### Où sont partis les mineurs en 1939 ?
+
+En 1937, la chronique de Merlebach présente Émile comme mineur à la naissance d’Hildegarde. En 1939, des familles de mineurs évacuées de Moselle ont rejoint la Loire ou le Pas-de-Calais. La destination de la famille d’Émile et Rose reste à établir. L’index des allocations versées dans la Vienne ne suffit pas à la déterminer.
+
+Sources · [EMV6](https://www.moselle.fr/upload/docs/application/pdf/2023-06/livret_colleges_moselle_deracinee.pdf#page=6) · [EV9](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=270) · [EV12](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf) · [LMP5](https://kiosque.limedia.fr/ark:/79345/d1s8b1gg698z29fp/p6.item.r=Leydinger)
 
 ## [Les Pfeiffer de Siewiller à Paris](https://racines.pieper.fr/#pfeiffer)
 
@@ -5363,9 +5393,9 @@ Sources · [LMP6](https://kiosque.limedia.fr/ark:/79345/dnrrj6jptdq009v2/p6.item
 
 ### La médaille de Rose, de Merlebach à Freyming
 
-Le 13 août 1938, Le Messin inscrit Rose Walter, épouse d’Émile Leydinger, parmi les mères décorées de la médaille de bronze de la Famille française. Le journal indique Merlebach et six enfants. À Freyming, la commune invite les habitants le dimanche 14 mai 1939 à 11 heures, salle Gabrys, au 36 rue Principale. L’harmonie municipale joue et les classes de filles participent à la fête. Après le discours du maire, Mme Leydinger-Walter figure parmi les mères qui reçoivent le bronze. Deux autres articles donnent le nom du maire de Freyming à cette époque, Jean Muller.
+Entre Levy et Limbach, une ligne du Républicain lorrain du 11 août 1938 dit simplement « Leydinger, à Merlebach ». Le Journal officiel de la veille et Le Messin du 13 août donnent le reste de l’histoire. Rose Walter, épouse d’Émile Leydinger et mère de six enfants, reçoit la médaille de bronze de la Famille française. À Freyming, la commune invite les habitants le dimanche 14 mai 1939 à 11 heures, salle Gabrys, au 36 rue Principale. L’harmonie municipale joue et les classes de filles participent à la fête. Après le discours du maire, Mme Leydinger-Walter figure parmi les mères qui reçoivent le bronze. Deux autres articles donnent le nom du maire de Freyming à cette époque, Jean Muller.
 
-Sources · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) · [LMP8](https://kiosque.limedia.fr/ark:/79345/dj36wl8qkflkbkjl/p5.item.r=Leydinger) · [LMP9](https://kiosque.limedia.fr/ark:/79345/dzfwp4xs5vlhm0tt/p6.item.r=Mutterfest) · [LMP10](https://kiosque.limedia.fr/ark:/79345/dgctz3mjlzqgtvmx/p6.item.r=Leydinger) · [LMP11](https://kiosque.limedia.fr/ark:/79345/dbr2qnzn2c2551h0/p10.item.r=Freyming) · [LMP12](https://kiosque.limedia.fr/ark:/79345/dw4qdm1wk4f53pbb/p6.item.r=Freyming)
+Sources · [EMV2](https://kiosque.limedia.fr/ark:/79345/d4wnm2pwwtkq890l/p3.item.r=Leydinger) · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) · [LMP8](https://kiosque.limedia.fr/ark:/79345/dj36wl8qkflkbkjl/p5.item.r=Leydinger) · [LMP9](https://kiosque.limedia.fr/ark:/79345/dzfwp4xs5vlhm0tt/p6.item.r=Mutterfest) · [LMP10](https://kiosque.limedia.fr/ark:/79345/dgctz3mjlzqgtvmx/p6.item.r=Leydinger) · [LMP11](https://kiosque.limedia.fr/ark:/79345/dbr2qnzn2c2551h0/p10.item.r=Freyming) · [LMP12](https://kiosque.limedia.fr/ark:/79345/dw4qdm1wk4f53pbb/p6.item.r=Freyming)
 
 ### Les fiançailles de Louis et Émilie
 
@@ -5375,9 +5405,9 @@ Sources · [LMP13](https://kiosque.limedia.fr/ark:/79345/dzwr8p7hbpcc1pkp/p6.ite
 
 ### Jacques, machiniste chez de Wendel
 
-En février 1925, Le Messin publie le nom de Jacques Leydinger parmi les ouvriers et employés qui reçoivent la médaille d’honneur. Il est machiniste dans la maison de Wendel et Cie à Moyeuvre-Grande. Treize ans plus tard, Le Républicain lorrain cite un Jacques Leydinger, même métier et même commune, parmi les ouvriers et employés du commerce et de l’industrie décorés de la médaille d’honneur en vermeil. La fiche militaire d’un Jacques Leydinger né en 1876 le situe comme ouvrier à Moyeuvre-Grande. Il pourrait s’agir du même homme. Le journal ne donne pas sa date de naissance.
+En février 1925, Le Messin publie le nom de Jacques Leydinger parmi les ouvriers et employés qui reçoivent la médaille d’honneur. Il est machiniste dans la maison de Wendel et Cie à Moyeuvre-Grande. Treize ans plus tard, Le Républicain lorrain cite un Jacques Leydinger, même métier et même commune, parmi les ouvriers et employés du commerce et de l’industrie décorés de la médaille d’honneur en vermeil. Le 30 juillet 1939, Le Lorrain cite Jacques Leydinger parmi les ouvriers de Moyeuvre qui comptent quarante ans de service chez de Wendel. La fiche militaire d’un Jacques Leydinger né en 1876 le situe comme ouvrier à Moyeuvre-Grande. Il pourrait s’agir du même homme. Le journal ne donne pas sa date de naissance.
 
-Sources · [LMP15](https://kiosque.limedia.fr/ark:/79345/d4h9slcrwnlvnn2q/p3.item.r=Leydinger) · [LMP16](https://kiosque.limedia.fr/ark:/79345/dlhqrstzbc03tw08/p7.item.r=Leydinger) · [JFB4](https://nl.geneanet.org/registers/view/297847/157) · [LF2](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/99)
+Sources · [EMV3](https://kiosque.limedia.fr/ark:/79345/dfpfw0vqqrqm4sqm/p5.item.r=Leydinger) · [LMP15](https://kiosque.limedia.fr/ark:/79345/d4h9slcrwnlvnn2q/p3.item.r=Leydinger) · [LMP16](https://kiosque.limedia.fr/ark:/79345/dlhqrstzbc03tw08/p7.item.r=Leydinger) · [JFB4](https://nl.geneanet.org/registers/view/297847/157) · [LF2](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/99)
 
 ### Aux Gourmands, rue de la Gare
 
@@ -5447,9 +5477,9 @@ Sources · [BMP18](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/1
 
 ### Jean, mineur à Stiring-Wendel
 
-Le Journal de Forbach parle en mars 1927 d’un Jean Leydinger de vingt-deux ans, originaire de « Marie-aux-Chênes » et en pension à Stiring-Wendel. En juillet, le journal le dit mineur. Johann, le fils de Jean Leydinger et de Marguerite Mohr, est né à Sainte-Marie-aux-Chênes le 9 août 1904. Le lieu et l’âge concordent, mais le journal ne donne ni ses parents ni sa date de naissance. Son père, de la classe 1899, portait le même prénom.
+Le Journal de Forbach parle en mars 1927 d’un Jean Leydinger de vingt-deux ans, originaire de « Marie-aux-Chênes » et en pension à Stiring-Wendel. Le Lorrain du 10 mars écrit Leidinger et précise la commune, Sainte-Marie-aux-Chênes. En juillet, le Journal de Forbach le dit mineur. Johann, le fils de Jean Leydinger et de Marguerite Mohr, est né à Sainte-Marie-aux-Chênes le 9 août 1904. Le lieu et l’âge concordent, mais le journal ne donne ni ses parents ni sa date de naissance. Son père, de la classe 1899, portait le même prénom.
 
-Sources · [JFB1](https://gallica.bnf.fr/ark:/12148/bd6t54545325h/f3.image.r=Leydinger) · [JFB2](https://gallica.bnf.fr/ark:/12148/bd6t545454179/f3.image.r=Leydinger) · [JFB5](https://francearchives.gouv.fr/fr/basedenoms/93a4c0b7f58280b07635f90503c55f7f4e7b30c9) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57)
+Sources · [EMJ1](https://kiosque.limedia.fr/ark:/79345/drjnz27st4l8s393/p3.item.r=Leidinger) · [JFB1](https://gallica.bnf.fr/ark:/12148/bd6t54545325h/f3.image.r=Leydinger) · [JFB2](https://gallica.bnf.fr/ark:/12148/bd6t545454179/f3.image.r=Leydinger) · [JFB5](https://francearchives.gouv.fr/fr/basedenoms/93a4c0b7f58280b07635f90503c55f7f4e7b30c9) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57)
 
 ### Jacques, matricule 654
 
@@ -5708,3 +5738,9 @@ Sources · [YKM19](https://kiosque.limedia.fr/ark:/79345/dcb7b30sz9l6pn1k/p6) ·
 En janvier 1937, vingt membres de la société colombophile L’Avenir de Merlebach-Freyming se réunissent chez Georges Kraemer. Le président, M. Greff, distribue les prix de l’année précédente. Pour le vol de Moulins, dans la catégorie des pigeons adultes, Guillaume Breyer obtient le deuxième prix de la fédération. Le journal donne le détail de ses gains, dix-huit francs et dix francs, soit vingt-huit francs. En avril, la presse signale un pigeon bagué chez un Guillaume Breyer de la rue Longue. Ces deux mentions ne donnent ni l’âge ni le nom de l’épouse du colombophile.
 
 Sources · [YKM21](https://kiosque.limedia.fr/ark:/79345/dgbcdz674v8znkf0/p6) · [BMP3](https://kiosque.limedia.fr/ark:/79345/djc6df4xjtz44pj6/p6) · [YKM6](https://kiosque.limedia.fr/ark:/79345/dwvn3z5624p4b4z7/p6)
+
+### Deux mentions bien à l’école Reumaux
+
+Le 6 juillet 1929, Le Lorrain publie les résultats du certificat d’études à Merlebach. À l’école qu’il appelle « Remeaux », Erich Leidinger et Henri Gronnichel sont les deux seuls à obtenir la mention bien. Vingt-trois autres ont la mention assez bien. Deux ans plus tôt, le lavoir du puits Reumaux avait été transformé en école pour les enfants de Freyming et de Merlebach. Erick Leydinger, né le 13 juin 1915, venait d’avoir quatorze ans. Il pourrait s’agir de lui. La chronique ne donne ni l’âge ni les parents de l’élève.
+
+Sources · [EMV1](https://kiosque.limedia.fr/ark:/79345/dnt2rltk3t90g7c0/p3.item.r=Leidinger) · [EMV4](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=3) · [RO1](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf) · [LY84](https://francearchives.gouv.fr/fr/facomponent/7f541e8c5d9de8105ef2fb15c789e795dca97583) · [DEF3](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=1016267) · [MV12](https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=erick) · [EMV8](https://kiosque.limedia.fr/ark:/79345/d66sb2qjr4rrvflp/p4.item.r=Reumaux)
