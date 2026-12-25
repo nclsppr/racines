@@ -60,6 +60,10 @@ function lengths(n,goal){
  const p=people[n];
  return [...lengths(p.father,goal),...lengths(p.mother,goal)].map(k=>k+1);
 }
+assert.deepEqual(lengths(5,1338),[9,9]);
+assert.equal(people[669].father,people[671].father);
+assert.equal(people[334].baptism,'28 avril 1709');
+assert(dossiers.sarre.sections[passagesDirects.soeursmetzen[1]][2].includes('THAL281'));
 assert.deepEqual(lengths(5,88512).sort((a,b)=>a-b),[15,15,16]);
 assert.deepEqual(lengths(5,1383).sort((a,b)=>a-b),[9,9,10]);
 assert.deepEqual(lengths(5,700).sort((a,b)=>a-b),[8,9]);

@@ -838,7 +838,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 418 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 423 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -980,15 +980,15 @@ Sources · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_00
 
 ### Paul, Élisabeth, Marie, Marguerite et Julie Kupper
 
-Marie, née en mai 1899, serait la troisième des cinq enfants que le relevé d’Édouard Jacobs attribue à Nicolas Kupper et Anne Catherine Pfeiffer. Paul serait né le 6 février 1895, Élisabeth le 12 décembre 1896, Marguerite le 20 décembre 1901 et Julie le 8 septembre 1905. Paul meurt selon cet arbre en janvier 1943 à Merlebach. Pendant l’évacuation, un Paul Kupper apparaît à Saint-Romain dans la Vienne. Il reste à comparer son âge et son foyer avec ceux du frère de Marie.
+Le mineur Nicolas Kupper et Anne Catherine Pfeiffer ont d’abord Paul le 6 février 1895, puis Élisabeth le 12 décembre 1896, Marie le 14 mai 1899 et Marguerite le 20 décembre 1901. Julie, née le 8 septembre 1905, et Jean, né en 1908, compléteraient la fratrie. La table de Merlebach donne le décès de Paul Kupper le 21 janvier 1943, n° 16. Le relevé de 1943 apparaît avec les noms de ses parents en critères de recherche. Pendant l’évacuation, un Paul Kupper apparaît à Saint-Romain dans la Vienne. Il reste à comparer son âge et son foyer avec ceux du frère de Marie.
 
-Sources · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KP12](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=paul) · [KP13](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=elisabeth) · [KP14](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=marguerite) · [KP15](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=julie) · [EV8](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255)
+Sources · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KPF7](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/195) · [KPF8](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/232) · [KPF9](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/40) · [BMP18](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153) · [KP12](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=paul) · [KP13](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=elisabeth) · [KP14](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=marguerite) · [KP15](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=julie) · [NK3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/533) · [KAV3](https://www.filae.com/search?ln=Kupper&fn=Paul&mln=Pfeiffer&ffn=Nicolas&sy=1943&ey=1943&yf=5) · [EV8](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255)
 
 ### Julie et Jacques à Saint-Avold
 
-Julie, la dernière des cinq enfants du relevé de Jacobs, aurait épousé Jacques Albrecht à Saint-Avold le 4 août 1937. Jacobs indique pour Jacques un baptême à Guerting le 7 juillet 1895 et un décès à Saint-Avold le 9 mai 1968. L’Insee confirme la date et la commune de naissance de Julie ainsi que son décès à Saint-Avold le 21 septembre 1989, acte n° 357. Si la filiation d’Yvette est confirmée, Julie serait sa tante maternelle.
+À Saint-Avold, la table des mariages porte le même numéro aux lettres A et K. Jacques Albrecht et Julie Kupper se sont mariés le 4 août 1937, acte n° 28. Jacobs indique pour Jacques un baptême à Guerting le 7 juillet 1895 et un décès à Saint-Avold le 9 mai 1968. L’Insee confirme la date et la commune de naissance de Julie ainsi que son décès à Saint-Avold le 21 septembre 1989, acte n° 357. Si la filiation d’Yvette est confirmée, Julie serait sa tante maternelle.
 
-Sources · [KP10](https://deces.matchid.io/id/nkzpHqxep6DI) · [KP15](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=julie) · [KP16](https://gw.geneanet.org/ejacobs?lang=en&n=albrecht&oc=21&p=jacques) · [MH13](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List)
+Sources · [KAV485](https://www.archives57.com/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad57.diffusion%2Fimages%2FTD%2FSAINTAVOLD%2F8E609_2%2FFRAD057_8E609_2_0485.jpg&HEI=920&QLT=80&CVT=JPG) · [KAV497](https://www.archives57.com/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad57.diffusion%2Fimages%2FTD%2FSAINTAVOLD%2F8E609_2%2FFRAD057_8E609_2_0497.jpg&HEI=920&QLT=80&CVT=JPG) · [KP10](https://deces.matchid.io/id/nkzpHqxep6DI) · [KP15](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=julie) · [KP16](https://gw.geneanet.org/ejacobs?lang=en&n=albrecht&oc=21&p=jacques) · [MH13](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List)
 
 ### Pierre, Suzanne et Marie, avant Nicolas
 
@@ -2654,9 +2654,75 @@ Sources · [LIMB130](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-
 
 ### De Neipel à Lindscheid
 
-Pour Johann Brill et Susanna Traut, le même répertoire indique un mariage avant 1734. Susanna est née en 1707 à Neipel, Johann en 1709 à Lindscheid. Un autre Johann Brill de Lindscheid, né vers 1710, se marie avec Barbara Wilhelm en 1742. Le nom de l’épouse distingue les deux couples. La place d’Agnes, née vers 1751, dans la famille de Susanna reste à confirmer par un baptême.
+Pour Johann Brill et Susanna Traut, le même répertoire indique un mariage avant 1734. Susanna est née en 1707 à Neipel, Johann en 1709 à Lindscheid. Un autre Johann Brill de Lindscheid, né vers 1710, se marie avec Barbara Wilhelm en 1742. Le nom de l’épouse distingue les deux couples. Le livre des familles de Thalexweiler identifie les deux Johann comme frères et place Agnes parmi les huit enfants de Susanna. Il donne pour chacun des sept aînés une date de baptême. Pour Agnes, il donne les dates de ses deux mariages.
 
-Sources · [LIMB56](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=56) · [LIMB371](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=371) · [LIMB54](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=54) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria) · [GN2866582](https://www.geonames.org/2866582/neipel.html) · [GN2877117](https://www.geonames.org/2877117/lindscheid.html)
+Sources · [THAL64](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=64) · [THAL65](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=65) · [LIMB56](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=56) · [LIMB371](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=371) · [LIMB54](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=54) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria) · [GN2866582](https://www.geonames.org/2866582/neipel.html) · [GN2877117](https://www.geonames.org/2877117/lindscheid.html)
+
+### Les deux filles de Nikolaus Metzen
+
+Dans le livre des familles de Thalexweiler, le foyer 1640 réunit six enfants de Nikolaus Metzen, cultivateur à Lindscheid né avant 1640. Deux de ses filles reviennent dans l’arbre. Elisabeth épouse Nikolaus Brill et leur fils Johann se marie avec Susanna Traut. Or la mère de Susanna est Catharina Metzen, la sœur d’Elisabeth. Si cette reconstitution est juste, Johann et Susanna sont cousins germains. Dans les deux branches, on retrouve donc le même grand-père. Le nom de la grand-mère reste inconnu.
+
+Sources · [THAL281](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=281) · [THAL64](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=64) · [THAL522](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=522) · [THAL65](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=65)
+
+### Une ferme à rebâtir avant 1709
+
+Le 13 avril 1699, le meunier Johann Traut et Catharina Metzen prennent à bail le Jungfernhof à Henselhofen. L’abbaye de Tholey leur demande 130 thalers à l’entrée, puis chaque année dix thalers, deux jeunes coqs et la moitié d’un transport de vin. La maison est en ruine. Avec leur gendre Michael Groß, ils doivent la relever au plus tard en 1709, sous peine de perdre la ferme. Les auteurs doutent que le chantier ait abouti. Ils renvoient au fonds 182 des archives de Coblence, pièce 108, pages 429 à 433.
+
+Sources · [THAL522](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=522) · [THAL131](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=131) · [GN2906296](https://www.geonames.org/2906296/henselhofen.html)
+
+### Six doublons contre une charretée de foin
+
+En 1707, le recensement de Lindscheid réunit sous le toit du cultivateur Nikolaus Brill ses quatre enfants mineurs et les parents âgés de sa femme. Le livre en donne la cote à Metz, B 9616. Le 6 juin 1716, on retrouve Nikolaus chez le notaire. Il prête à Nikolaus Baus de Scheuern six doublons d’or, soit trente thalers. Jusqu’au remboursement, l’emprunteur devra lui livrer tous les ans une charretée de foin. Le contrat figure aux pages 159 à 161 du premier volume du notariat de Schaumburg.
+
+Sources · [THAL64](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=64) · [GN2877117](https://www.geonames.org/2877117/lindscheid.html) · [GN2839561](https://www.geonames.org/2839561/scheuern.html)
+
+### Deux frères prénommés Johann
+
+Chez Nikolaus Brill et Elisabeth Metzen, deux des neuf enfants recensés portent le prénom Johann. Celui qui épouse Susanna Traut est baptisé le 28 avril 1709. Son frère, né vers 1710, épouse Barbara Wilhelm le 18 janvier 1742. Le recueil les cite tous deux dans le partage du 29 avril 1739. Peter, leur frère menuisier, est établi du côté de Limbach. Michael, maître tailleur et cultivateur à Eppelborn, vend en 1781 des biens hérités à Lindscheid.
+
+Sources · [THAL64](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=64) · [THAL65](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=65) · [LIMB56](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=56) · [GN2823127](https://www.geonames.org/2823127/thalexweiler.html)
+
+### Agnes, la huitième enfant
+
+Le premier baptême relevé chez Johann Brill et Susanna Traut est celui de Maria, le 5 mai 1734. Suivent Johann Adam, Barbara, Matthias, Nikolaus, Michael et Stephan. Pour Agnes, la dernière, le livre indique seulement une naissance vers 1750. Une note donne ses deux mariages à Limbach, avec Johann Klinkner le 7 février 1775 puis avec Peter Heck le 25 avril 1786. Les deux unions figurent aussi dans l’index de Limbach, qui situe sa naissance vers 1751. L’acte de naissance d’Eva, en 1791, reste à retrouver pour vérifier le lien avec la famille Langenfeld.
+
+Sources · [THAL64](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=64) · [THAL65](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=65) · [THAL14](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=14) · [THAL66](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=66) · [THAL112](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=112) · [LIMB54](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=54) · [LIMB131](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=131) · [LIMB129](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=129)
+
+### Le moulin et le testament de Catharina
+
+Le 22 mars 1728, quatre gendres de Johann Traut se partagent des biens de sa succession. Parmi eux, Michael Groß, le mari de Gertrud, accueille chez lui sa belle-mère Catharina Metzen. Le 7 septembre 1735, elle le désigne comme héritier principal. Il promet de la soigner sa vie durant. Son beau-frère Michael Traut, qui vit aussi chez lui, le choisit à son tour en février 1736. Sept ans plus tard, le 25 juin 1743, Michael Groß reçoit quarante-huit thalers pour sa part du moulin des Traut à Neipel.
+
+Sources · [THAL522](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=522) · [THAL523](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=523) · [THAL131](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=131) · [THAL132](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=132) · [THAL97](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=97) · [GN2866582](https://www.geonames.org/2866582/neipel.html)
+
+### Un départ pour le Banat
+
+Lors du partage de 1739, Tillmann Brill est déjà parti pour la Hongrie. Du côté de Gertrud Traut, le même recueil signale les départs de ses fils Matthias et Nikolaus Groß. Pour ce dernier, Johann Engel donne une destination précise. En 1764, un Nikolaus Groß venu de Lindscheid fait route avec plusieurs familles de la région vers Groß-Jetscha, dans le Banat, près de Temeschwar. Le recueil de Thalexweiler situe le départ vers 1765. Un autre relevé attribue à Nikolaus un décès à Dorf en 1766. Il reste à départager les homonymes.
+
+Sources · [THAL64](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=64) · [THAL131](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=131) · [THAL132](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=132) · [THALH3](https://www.landkreis-st-wendel.de/fileadmin/user_upload/4-Heimat-und-Regionalentwicklung/Unser_Landkreis/Heimatbuch/1963-64.pdf#page=48) · [THALH1](https://besse.de/thomas/heimatverein/Schriften/Doersdorfer_Sippenbuch_31052505.pdf#page=47) · [THALH2](https://forum.ahnenforschung.net/forum/thread/72673-erledigt-nikolaus-gross-aus-dorf/)
+
+### Charles, fils de Paul Breyer
+
+Le 9 juillet 1936, Le Lorrain annonce un petit Charles, fils de Paul Breyer. La rubrique est intitulée Merlebach, mais deux enfants du même relevé, François Bastian et Madeleine Bartz, figurent dans la table de Freyming. C’est là aussi que Charles Chrétien Breyer est né le 8 juin, sous le numéro 86. Paul a épousé Zina Cavallini à Freyming en décembre 1934. L’annonce ne donne pas le nom de la mère. Seul l’acte permettrait de rattacher Charles à ce couple avec certitude.
+
+Sources · [BRP11](https://kiosque.limedia.fr/ark:/79345/ds8c2vkbh0pc0ngv/p6) · [BRP12](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/345) · [BRX3](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/347) · [BR31](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/374) · [BRR3](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/375)
+
+### Paul entre au comité de la chorale
+
+Les chanteurs de l’Union chorale de Freyming ont donné une sérénade pour les noces de Paul Breyer et Zina Cavallini. Deux ans plus tard, le 19 janvier 1937, Le Messin cite Paul parmi les assesseurs du comité. Le 18 janvier 1939, Le Républicain lorrain le mentionne encore dans cette fonction.
+
+Sources · [BRR10](https://kiosque.limedia.fr/ark:/79345/dn6p69813lnbg0b1/p6) · [BRR11](https://kiosque.limedia.fr/ark:/79345/dx3bdtb71lxd4cld/p8) · [BRP13](https://kiosque.limedia.fr/ark:/79345/dd6l45ggnk3m6skj/p5) · [BRP14](https://kiosque.limedia.fr/ark:/79345/d84j6d64w6mlzh9f/p7)
+
+### Deux prêtres appelés à Lindscheid
+
+Le 22 décembre 1782, deux prêtres sont appelés au chevet de Johann Adam Brill, le frère d’Agnes. Quand le curé Demerath arrive, Johann Adam est déjà mort. En inscrivant le décès, le curé prend soin de préciser qu’il n’est pour rien dans l’absence des derniers sacrements. Les auteurs rapprochent cette remarque du désaccord qui dure alors sur la paroisse à laquelle appartiennent Lindscheid et Niederhofen.
+
+Sources · [THAL65](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=65)
+
+### La dette de Johanna au presbytère
+
+Vers 1730, Johanna Traut, sœur de Susanna, tient la maison du curé à Nunkirchen. Elle doit onze thalers à Michael Groß, son beau-frère. Le 27 avril 1733, Nikolaus Brill prend cette dette à sa charge et obtient en échange la jouissance des biens de Johanna à Lindscheid. Une génération plus tôt, le père de Johanna avait lui aussi soldé la dette d’un proche. Le 8 janvier 1711, il avait rendu à la fabrique de l’église de Scheuern les dix florins que son beau-père Nikolaus Metzen lui avait empruntés vers 1670.
+
+Sources · [THAL522](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=522) · [THAL523](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=523) · [THAL64](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=64) · [THAL132](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=132) · [THAL281](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=281)
 
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 

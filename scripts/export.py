@@ -77,7 +77,7 @@ for n,p in ppl.items():
         refs=[ref for ref in p['sources'] if ref.startswith(('TJ','LB','SB','SF','HZ','KG','LGF','LAGF','LIMB','KONF','THAL'))]
         birth_refs[n]=refs
         death_refs[n]=refs
-marriage_refs.update({20:['LGF1','LGF2','SB3','LIMB234'],41:['LIMB235','LIMB129','LGF2'],82:['LIMB17','LIMB235','LAGF1'],83:['LIMB54','LIMB131'],167:['LIMB56','LIMB371']})
+marriage_refs.update({20:['LGF1','LGF2','SB3','LIMB234'],41:['LIMB235','LIMB129','LGF2'],82:['LIMB17','LIMB235','LAGF1'],83:['LIMB54','LIMB131','THAL65'],167:['LIMB56','LIMB371','THAL64','THAL522'],334:['THAL64'],335:['THAL522','THAL281']})
 marriage_refs.update({10:['KG7','KG8','LB1'],21:['KG9','KG10','SF1'],43:['SF2','SF7','KG11'],85:['KG16','KG17','SB4'],171:['KG19','KG20'],342:['KG21','KG22'],337:['KG30','KG31','KG32'],349:['KG40'],350:['KG41'],86:['KG1','KG2','SF6','SF7'],87:['HZ174','HZ175'],172:['SF7'],173:['KG4','KG5'],174:['HZ174','HZ348'],
  344:['SF7'],345:['SF9'],346:['SF12','SF13'],347:['KG28','KG29'],348:['HZ348','HZ696'],677:['TJ1354','TJ1355'],
  690:['SF10'],692:['SF15','SF16','KG26','KG27'],693:['SF20','SF14'],695:['KG27','KG28'],1382:['SF17','SF18'],1383:['SF28','SF19'],708:['VH10'],709:['VH12','VH13'],710:['VH11','BK1'],1355:['TJ1355','TJ2710'],
@@ -330,7 +330,7 @@ other_children = [
     (940001,10,'Karl Johann','BREYER','M','13 JUN 1903','Falck','BR29 BR30',False,'Déclaré le 19 juin. Le père Christian, mineur, signe.'),
     (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','NL1 BR44 BR45 FI29 LB1 LB2',False,'Naissance n° 70 aux Pays-Bas. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.'),
     (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','BR37 LB1 FI24 BR41 BR42 FI31 BRR8 BRR9 BRR20 BRR22 BRR23 BREI2000 BR7',True,'Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer.'),
-    (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24 BR31 BRR3 BRR10 BRR11 BRR15',True,'Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer.'),
+    (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24 BR31 BRR3 BRR10 BRR11 BRR15 BRP13 BRP14',True,'Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. En 1937 et 1939, il figure parmi les assesseurs du comité. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer.'),
     (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','BR38 LB1 FI24 MID1 BR31 BRR4 BRR5 BRR16 BRR17 BR7 BREI1994',True,'Naissance n° 115 dans la table de Freyming. Les deux mariages avec Elfriede Hildegarde Schmitt puis Alphonsine Françoise Martine ressortent avec le nom Trunzler pour sa mère. La filiation reste à contrôler dans les actes.'),
     (940006,13,'Sophie','WALTER','F','19 APR 1913','Merlebach','WUS6 WUS7 FI17 LY66 LY42 LY43 MKP14',True,'Mariage probable avec Louis Rinner en 1932.'),
     (940007,13,'Alfred','WALTER','M','13 JUN 1914','Merlebach','WUS6 FI17 LY66 LY67',True,'Le décès du 10 septembre 1914 au même nom reste à contrôler.'),
@@ -663,6 +663,7 @@ for n in sorted(ppl):
     if n==30:occupation('Cultivateur',['CH1'],'26 AUG 1898','Riedseltz (Bas-Rhin)')
     if n==60:occupation('Tisserand',['CH19','CH9'])
     if n in (120,122):occupation('Cultivateur',['CH19'],'10 JAN 1827','Riedseltz (Bas-Rhin)')
+    if n==334:event('BAPM',datefr(p['baptism']),p['baptismPlace'],['THAL64'])
     if n==62:
         occupation('Maçon',['CH12','CH11'])
         occupation('Maître maçon',['CH9'])
@@ -795,7 +796,7 @@ collateral=[
 documented_children={930010,930011,930012,930019}
 for i,f,given,sex,birth,death,town,ref in collateral:
     person(i,given,'VACHS' if f==45 else 'KUPPER',sex,private=False)
-    refs={930010:[ref,'KPF7','BMP5','BMP6','BMP7'],930011:[ref,'KPF8'],930012:[ref,'KPF9'],930013:[ref,'KP10','BMP18','KPF5'],930019:['VA5','VA6',ref]}.get(i,[ref])
+    refs={930010:[ref,'KPF7','BMP5','BMP6','BMP7','NK3','KAV3'],930011:[ref,'KPF8'],930012:[ref,'KPF9'],930013:[ref,'KP10','BMP18','KPF5'],930019:['VA5','VA6',ref]}.get(i,[ref])
     event('BIRT',birth,'Merlebach',refs)
     if death:event('DEAT',death,town,refs)
     if i==930014:occupation('Pâtre et journalier',[ref])
@@ -850,6 +851,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
+    if i in parentes.baptisms_thalexweiler:event('BAPM',parentes.baptisms_thalexweiler[i],'Thalexweiler (Sarre)',refs)
     if i==960245:event('BAPM','11 OCT 1788','Mittersheim',['MIT8'])
     if i==960254:event('BAPM','17 MAY 1701','Kuttolsheim (Bas-Rhin)',['KUT8'])
     if i==960228:event('BAPM','27 JUN 1791','Niederstinzel',['NIE3'])
@@ -1071,7 +1073,7 @@ for family,h,w,refs in [
     (930010,930027,930028,['PA1','PA2']),
     (930003,930007,930006,['LY6']),
     (930004,930007,None,['LY6']),
-    (930005,930020,930013,['KP15','KP16']),
+    (930005,930020,930013,['KAV485','KAV497','KP15','KP16']),
     (930006,930014,930021,['KP17','KP18'])
 ]:
     raw(f'0 @F{family}@ FAM')
@@ -1315,6 +1317,9 @@ assert '2 PLAC Sarreguemines' in records['@F960050@'] and '2 DATE 8 APR 1931' in
 assert '1 MARR' not in records['@F13@']
 assert '2 SURN WUSSLER' in records['@I27@']
 assert '2 STAT challenged' in records['@I13@']
+assert {'1 HUSB @I1338@','1 CHIL @I669@','1 CHIL @I671@'} <= set(records['@F669@'])
+assert '2 DATE 28 APR 1709' in records['@I334@'] and '1 BAPM' in records['@I334@']
+assert '2 DATE 25 APR 1786' in records['@F83@'] and '2 DATE 7 FEB 1775' in records['@F964013@']
 assert '1 CHIL @I960275@' in records['@F13@']
 assert '2 STAT challenged' in records['@I960275@']
 for child,flag in [(12,'leydinger'),(13,'walter')]:

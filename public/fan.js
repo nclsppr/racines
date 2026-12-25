@@ -93,6 +93,8 @@ function renderTree(){
  if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="183">Branche Bonhomme · 11 générations →</button>';
  if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="44">Branche Kupper · 13 générations →</button>';
  if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="21">Branche Trunzler · 16 générations possibles →</button>';
+ if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="41">Les deux sœurs Metzen →</button>';
+ if(root===41)bar.innerHTML+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre" data-section="54">Les deux sœurs Metzen</button>';
  if(root===21&&pistes)bar.innerHTML+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre">Les Breyer en Sarre</button><button class="under" data-branch="168">Les ancêtres du maître d’école →</button>';
  if(root===21&&pistes)bar.innerHTML+='<button class="under" data-branch="86">Les Forster et les Kurtz →</button>';
  if(root===86)bar.innerHTML+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-branch="1383">Les verriers et la Saxe →</button><button class="under" data-dossier="sarre" data-section="20">Les deux Catharina</button>';

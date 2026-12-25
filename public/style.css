@@ -356,6 +356,16 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .lineages small,.lineages b{display:block}.lineages b{font-weight:500}
 .passage{padding:20px 0 22px;border-top:1px solid var(--line)}
 .local-tree{margin:18px auto;padding:16px 10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--raised);font-size:15px;line-height:1.35;text-align:center;max-width:560px;break-inside:avoid}
+.metzen small{display:block;color:var(--muted);font:400 14px/1.35 Barlow,Arial,sans-serif}
+.metzen button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.metzen .under{display:block;margin:auto;font-size:inherit;color:var(--link)}
+.metzen>.under{margin-top:16px}
+.metzen .local-branches{position:relative;padding-top:24px}
+.metzen .local-branches:before,.metzen-union:before{content:'';position:absolute;top:10px;left:calc(25% - 3.5px);width:calc(50% + 7px);height:10px;border:solid var(--muted);border-width:1px 1px 0}
+.metzen .local-branches:after{content:'';position:absolute;border-left:1px solid var(--muted);left:50%;height:10px;top:0}
+.metzen .local-branches>div>button{display:block;width:100%;padding:9px 3px;background:var(--field);color:var(--link);font-size:inherit;border:1px solid var(--line);border-radius:5px;text-decoration:underline;text-underline-offset:3px}
+.metzen-union{position:relative;padding-top:17px}
+.metzen-union:before{top:0;border-width:0 1px 1px}
 .local-tree figcaption strong{font:600 23px/1.1 var(--big)}
 .local-tree figcaption span{display:block;color:var(--muted);padding-top:5px}
 .local-branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-top:16px}
