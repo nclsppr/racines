@@ -43,6 +43,7 @@ Chaque génération renvoie aux sources consultées. Les familles dont le lien r
 
 - [L’arbre d’Yvette, générations 1 à 7](https://racines.pieper.fr/#arbreyvette) · [Générations 6 à 11](https://racines.pieper.fr/#arbrebonhomme) · [Les décrets de 1927](https://racines.pieper.fr/#decrets) · [Juliette Breyer](https://racines.pieper.fr/#juliette) · [La naissance de Guillaume à Hamborn](https://racines.pieper.fr/#hamborn)
 - [Les fratries de Lucien et de Rose](https://racines.pieper.fr/#fratries) · [Pierre Jean](https://racines.pieper.fr/#pierrejean) · [Les deux René](https://racines.pieper.fr/#rene) · [Les sept Walter](https://racines.pieper.fr/#fratrierose)
+- [Les cinq enfants de Lucien et Liliane](https://racines.pieper.fr/#fratriechantal) · [Christiane et André Bros](https://racines.pieper.fr/#bros) · [Murielle et Bernard Bon](https://racines.pieper.fr/#bon) · [Emmanuel et Karine](https://racines.pieper.fr/#emmanuel)
 - [Les Hewener et Thisse](https://racines.pieper.fr/#thisse) · [Les Pister](https://racines.pieper.fr/#pister) · [Les Pawlak](https://racines.pieper.fr/#pawlak) · [Patrick et Kalidja](https://racines.pieper.fr/#patrick)
 - [Les enfants Kupper](https://racines.pieper.fr/#kupper) · [Julie et Jacques](https://racines.pieper.fr/#julie) · [Les Vachs](https://racines.pieper.fr/#vachs)
 - [Le baptême de Guillaume à Hamborn](https://racines.pieper.fr/#wilhelm) · [Les dossiers du personnel des Houillères](https://racines.pieper.fr/#houilleres)
@@ -85,8 +86,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 1792 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1529 personnes, dont 1000 fiches dans l’ascendance et 529 proches, réparties sur 672 familles
+- [Index des 1843 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1545 personnes, dont 1000 fiches dans l’ascendance et 545 proches, réparties sur 675 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

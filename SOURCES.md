@@ -126,7 +126,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LY1 | [AD Moselle • Freyming, table des mariages, Émile Pierre Leydinger, 22 août 1928, n° 50, à gauche · 9 NUM /8E243, vue 295](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) | 6 |
 | LY2 | [AD Moselle • Freyming, table des mariages, Rose Walter, 22 août 1928, n° 50, à droite · 9 NUM /8E243, vue 308](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) | 5 |
 | LY3 | [AD Moselle • Merlebach, table des naissances, famille Leydinger, Anne, Gilbert, Hélène, Lucien (30 août 1936, n° 116) et Hildegarde, à gauche · 9 NUM /8E462, vue 368](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) | 3 |
-| LY4 | [Le Républicain Lorrain • Avis de messe pour Patrick Leydinger, 1er décembre 2019, réf. 970287200_LRL_1](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) | 2 |
+| LY4 | [Le Républicain Lorrain • Avis de messe pour Patrick Leydinger, 1er décembre 2019, réf. 970287200_LRL_1](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) | 3 |
 | LY5 | [Insee • Patrick Jean Pierre Leydinger, décès à Fos-sur-Mer, 26 novembre 2019, n° 113](https://www.acte-deces.fr/acte-de-deces-fos-sur-mer-2019) | 2 |
 | LY6 | [Le Républicain Lorrain • Avis de décès d’Herbert Pawlak, époux d’Elfriede Leydinger, 1er février 2023](https://www.libramemoria.com/defunts/pawlak-herbert/fc9d86cd368745f8a8abbb3d2f0af3bc) | 3 |
 | LY7 | [AD Moselle • Merlebach, table des naissances, Émile René Leydinger, 16 décembre 1931, n° 242 · 9 NUM /8E462, vue 275](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/275) | 1 |
@@ -206,7 +206,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LY11 | [AD Moselle • Merlebach, naissance de Herbert Pawlak, 18 octobre 1941, n° 223 · 9 NUM /8E462, vue 375](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/375) | 3 |
 | LY12 | [AD Moselle • Merlebach, décès d’Hélène Leydinger, 4 novembre 1935, n° 58 · 9 NUM /8E462, vue 420](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/420) | 3 |
 | LY13 | [AD Moselle • Merlebach, mariage de Charles Jacques Leydinger, 10 avril 1931, n° 23 · 9 NUM /8E462, vue 309](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) | 3 |
-| LY14 | [AD Moselle • Freyming, mariage de Louis Leydinger, 30 octobre 1936, n° 47 · 9 NUM /8E243, vue 382](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382) | 3 |
+| LY14 | [AD Moselle • Freyming, mariages de Jean Kupper le 19 avril 1934, n° 20 et de Louis Leydinger, 30 octobre 1936, n° 47 · 9 NUM /8E243, vue 382](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382) | 3 |
 | LY15 | [AD Moselle • Freyming, mariage de Pierre Jean Leydinger, 4 novembre 1949, n° 104 · 9 NUM /8E243, vue 479](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/479) | 3 |
 | LY16 | [AD Moselle • Freyming, mariage de Marie Rose Moser, 4 novembre 1949, n° 104 · 9 NUM /8E243, vue 483](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/483) | 3 |
 | CH20 | [Archives d’Alsace • Riedseltz, décès de Marguerite Heintz, 13 février 1834, n° 8, vue 4](https://archives67.alsace.eu/ark:/78665/2060216/img:FRAD067_0098NUM40002070_04) | 4 |
@@ -433,7 +433,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LY58 | [Geneanet • Relevé du mariage Leydinger et Bossenmeyer à Oberdorf-Spachbach, 1931, cité par Bouly78](https://www.geneanet.org/archives/actes/actesenligne/2287940) | 0 |
 | LY59 | [Insee via MatchID • Robert Joseph Pister, 1929–2017, acte n° 61 de Stiring-Wendel](https://deces.matchid.io/id/6UI2rOMc58IL) | 1 |
 | LY60 | [Insee via MatchID • Anne Rose Leydinger, 1933–2025, acte n° 101 de Forbach](https://deces.matchid.io/id/QNo76rFgyC3_) | 1 |
-| LY61 | [Insee via MatchID • Patrick Jean Pierre Leydinger, 1959–2019, acte n° 113 de Fos-sur-Mer](https://deces.matchid.io/id/LM0em8sup6S6) | 2 |
+| LY61 | [Insee via MatchID • Patrick Jean Pierre Leydinger, 1959–2019, acte n° 113 de Fos-sur-Mer](https://deces.matchid.io/id/LM0em8sup6S6) | 3 |
 | LY62 | [Insee via MatchID • René Louis Leydinger, 1937–2017, acte n° 98 de Forbach](https://deces.matchid.io/id/lMcrINGoSfko) | 1 |
 | LY63 | [Insee via MatchID • Émile René Leydinger, 1931–1982, acte n° 35 de L’Hôpital](https://deces.matchid.io/id/-m1XjD_aZxun) | 1 |
 | KP10 | [Insee via MatchID • Julie Kupper, 1905–1989, acte n° 357 de Saint-Avold](https://deces.matchid.io/id/nkzpHqxep6DI) | 1 |
@@ -1798,6 +1798,57 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LV7 | [Ville de Freyming-Merlebach • Les églises de la Nativité, Saint-Maurice et La Chapelle](https://www.freyming-merlebach.fr/Votre-mairie/Infos-pratiques/Tous-contacts-utiles/Cultes.html) | 0 |
 | LV8 | [Observatoire royal de Belgique • Dimanche de Pâques, 16 avril 1995](https://www.astro.oma.be/fr/informations/renseignements/quand-tombe-paques/les-dates-de-paques-de-1583-3000/) | 0 |
 | SAV2 | [Denis Schneider • La succession de François Mathieu, août 1727, thèse de 1998, pages 351, 352 et 385, vues 39, 40 et 73](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=39) | 2 |
+| LMP1 | [Metzer freies Journal, 2 septembre 1936, p. 6 • La cigogne chez les Leydinger-Walter à Merlebach, « Reicher Kindersegen »](https://kiosque.limedia.fr/ark:/79345/d1jx0206c0mrsrkz/p6.item.r=Leydinger) | 3 |
+| LMP2 | [Metzer freies Journal, 6 septembre 1936, p. 6 • Lucien Armand Leydinger parmi les naissances d’août à Merlebach](https://kiosque.limedia.fr/ark:/79345/ddg9dtkq0w45nx70/p6.item.r=Leydinger) | 1 |
+| LMP3 | [Metzer freies Journal, 15 janvier 1932, p. 7 • Émile René, fils d’Émile Leydinger, naissances du 5 au 31 décembre 1931](https://kiosque.limedia.fr/ark:/79345/dprqmnpbrdmh949k/p7.item.r=Leydinger) | 2 |
+| LMP4 | [Metzer freies Journal, 11 mai 1933, p. 6 • Anne Rose Leydinger, état civil du 1ᵉʳ avril au 1ᵉʳ mai à Merlebach](https://kiosque.limedia.fr/ark:/79345/drzlvdm4czhzm14p/p6.item.r=Leydinger) | 0 |
+| LMP5 | [Metzer freies Journal, 4 novembre 1937, p. 6 • Hildegard Émilie, fille du mineur Émile Leydinger, naissances d’octobre à Merlebach](https://kiosque.limedia.fr/ark:/79345/d1s8b1gg698z29fp/p6.item.r=Leydinger) | 2 |
+| LMP6 | [Metzer freies Journal, 7 avril 1935, p. 6 • Hélène Leydinger, naissances de mars à Merlebach](https://kiosque.limedia.fr/ark:/79345/dnrrj6jptdq009v2/p6.item.r=Leydinger) | 0 |
+| LMP7 | [Metzer freies Journal, 7 décembre 1935, p. 6 • Hélène Leydinger, sept mois, décès de novembre à Merlebach](https://kiosque.limedia.fr/ark:/79345/d6d8ngg62vjtmtz3/p6.item.r=Leydinger) | 0 |
+| LMP8 | [Le Messin, 13 août 1938, p. 5 • Médaille de bronze de la Famille française, Rose Walter, six enfants à Merlebach](https://kiosque.limedia.fr/ark:/79345/dj36wl8qkflkbkjl/p5.item.r=Leydinger) | 2 |
+| LMP9 | [Metzer freies Journal, 12 mai 1939, p. 6 • Freyming, invitation à la fête des mères, « Zum Mutterfest »](https://kiosque.limedia.fr/ark:/79345/dzfwp4xs5vlhm0tt/p6.item.r=Mutterfest) | 1 |
+| LMP10 | [Metzer freies Journal, 16 mai 1939, p. 6 • Freyming, Mme Leydinger-Walter parmi les mères décorées, « Geehrte Mütter »](https://kiosque.limedia.fr/ark:/79345/dgctz3mjlzqgtvmx/p6.item.r=Leydinger) | 1 |
+| LMP11 | [Le Lorrain, 9 mai 1937, vue 10 • Jean Muller, maire de Freyming](https://kiosque.limedia.fr/ark:/79345/dbr2qnzn2c2551h0/p10.item.r=Freyming) | 1 |
+| LMP12 | [Metzer freies Journal, 24 juillet 1939, p. 6 • M. Muller, maire de Freyming, et son adjoint M. Diem](https://kiosque.limedia.fr/ark:/79345/dw4qdm1wk4f53pbb/p6.item.r=Freyming) | 1 |
+| LMP13 | [Le Républicain lorrain, 2 octobre 1936, p. 6 • Freyming, fiançailles de Louis Leydinger et d’Émilie Kaczmarek](https://kiosque.limedia.fr/ark:/79345/dzwr8p7hbpcc1pkp/p6.item.r=Leydinger) | 0 |
+| LMP14 | [Metzer freies Journal, 4 novembre 1936, p. 6 • Louis Leydinger et Émilie Kaczmarek parmi les mariages d’octobre](https://kiosque.limedia.fr/ark:/79345/d68x85b191vfsxgv/p6.item.r=Leydinger) | 0 |
+| LMP15 | [Le Messin, 7 février 1925, p. 3 • Médaille d’honneur des ouvriers et employés, Jacques Leydinger, machiniste chez de Wendel et Cie](https://kiosque.limedia.fr/ark:/79345/d4h9slcrwnlvnn2q/p3.item.r=Leydinger) | 0 |
+| LMP16 | [Le Républicain lorrain, 17 septembre 1938, p. 7 • Médaille d’honneur en vermeil du commerce et de l’industrie, Jacques Leydinger à Moyeuvre-Grande](https://kiosque.limedia.fr/ark:/79345/dlhqrstzbc03tw08/p7.item.r=Leydinger) | 0 |
+| LMP17 | [Le Républicain lorrain, 12 février 1949, p. 6 • Creutzwald, Aux Gourmands, immatriculation n° 27.598 de novembre 1948 au nom d’Emma Houllé épouse Leydinger](https://kiosque.limedia.fr/ark:/79345/dvqc05xxb1vvr0jk/p6.item.r=Leydinger) | 0 |
+| LMP18 | [Le Républicain lorrain, 18 décembre 1954, p. 2 • Mathilde Bossenmeyer épouse Leydinger à Freyming, médaille de bronze de la Famille française](https://kiosque.limedia.fr/ark:/79345/dgrc4td1q5gbt3rn/p2.item.r=Leydinger) | 0 |
+| BMP1 | [Limédia • Metzer freies Journal, 7 août 1936, p. 6 · les pigeons de Breyer au concours de Bordeaux et les naissances de juillet à Freyming](https://kiosque.limedia.fr/ark:/79345/db9btthqtfdgt4sj/p6) | 2 |
+| BMP2 | [Limédia • Metzer freies Journal, 8 septembre 1936, p. 6 · le premier pigeon de Jean Kupper à Merlebach](https://kiosque.limedia.fr/ark:/79345/dwhrlw41587pgrjn/p6) | 0 |
+| BMP3 | [Limédia • Metzer freies Journal, 10 avril 1937, p. 6 · un pigeon bagué chez Guillaume Breyer, rue Longue](https://kiosque.limedia.fr/ark:/79345/djc6df4xjtz44pj6/p6) | 2 |
+| BMP4 | [Limédia • Metzer freies Journal, 26 septembre 1929, p. 4 · M. Kupper au 39, rue Longue à Merlebach](https://kiosque.limedia.fr/ark:/79345/df3rp4m5h0jtqlr3/p4) | 0 |
+| BMP5 | [Limédia • Le Messin, 28 mars 1929, p. 5 · Paul Kupper et les anciens combattants d’Orient à Merlebach](https://kiosque.limedia.fr/ark:/79345/dm40wx44mjnx8f9w/p5) | 0 |
+| BMP6 | [Limédia • Le Républicain lorrain, 20 février 1937, p. 7 · Merlebach, comité de l’Œuvre des vieux militaires](https://kiosque.limedia.fr/ark:/79345/dkxmn61044pz37sn/p7) | 2 |
+| BMP7 | [Limédia • Metzer freies Journal, 20 janvier 1938, p. 6 · assemblée et distinctions de l’Œuvre des vieux militaires](https://kiosque.limedia.fr/ark:/79345/dwf2g8dd7p8ncp89/p6) | 1 |
+| BMP8 | [Limédia • Le Républicain lorrain, 18 juillet 1937, p. 3 · faire-part d’Anne Kupper née Pfeiffer](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p3) | 4 |
+| BMP9 | [Limédia • Le Républicain lorrain, 18 juillet 1937, p. 9 · les six enfants d’Anne Pfeiffer et les obsèques à Merlebach](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p9) | 4 |
+| BMP10 | [Limédia • Metzer freies Journal, 18 juillet 1937, p. 6 · Anna Pfeiffer, originaire de Siewiller, et sa réputation à Merlebach](https://kiosque.limedia.fr/ark:/79345/d6n99w1rcfcb4ccz/p6) | 2 |
+| BMP11 | [Limédia • Metzer freies Journal, 21 juillet 1937, p. 6 · obsèques de Mme Nicolas Kupper née Pfeiffer](https://kiosque.limedia.fr/ark:/79345/dd5bqn28cv706lbc/p6) | 3 |
+| BMP12 | [Limédia • Metzer freies Journal, 25 mai 1938, p. 6 · Nicolas Kupper, ancien mineur de la rue de Forbach](https://kiosque.limedia.fr/ark:/79345/djz50763fhgthqln/p6) | 1 |
+| BMP13 | [Limédia • Metzer freies Journal, 12 février 1935, p. 8 · Catherine Irène Breyer dans les naissances de janvier à Merlebach](https://kiosque.limedia.fr/ark:/79345/dqfg4zw7dh8nmfx9/p8) | 0 |
+| BMP14 | [Limédia • Metzer freies Journal, 17 mai 1934, p. 6 · publication des bans de Jean Kupper et Joséphine Marie Adt](https://kiosque.limedia.fr/ark:/79345/d9tq09pdmgc74tw4/p6) | 0 |
+| BMP15 | [Insee via MatchID • Jean Kupper, né à Merlebach le 26 octobre 1908, décès à Freyming-Merlebach le 25 octobre 1995, n° 317](https://deces.matchid.io/id/nVj8ZtU3Cpxu) | 1 |
+| BMP16 | [Insee via MatchID • Robert Kupper, né le 16 juillet 1936 à Freyming, décès à Fréjus le 2 décembre 2007, n° 810](https://deces.matchid.io/id/0nXuqLatUywp) | 0 |
+| BMP17 | [Limédia • Metzer freies Journal, 10 avril 1934, p. 6 · Freyming, annonce des noces de Jean Kupper et Joséphine Adt](https://kiosque.limedia.fr/ark:/79345/dhs60brd99r4jhf6/p6) | 1 |
+| BMP18 | [AD Moselle • Merlebach, table des naissances, Johann Kupper le 26 octobre 1908 et Julie Kupper le 8 septembre 1905 · 9 NUM /8E462, vue 153, à gauche](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153) | 1 |
+| BMP19 | [AD Moselle • Freyming, table des naissances, Robert Kupper, 16 juillet 1936 · 9 NUM /8E243, vue 357, à droite](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/357) | 0 |
+| BMP20 | [AD Moselle • Freyming, table des naissances de 1903 à 1912, fin de la lettre K · 9 NUM /8E243, vue 123, à gauche](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/123) | 0 |
+| FOS1 | Témoignage de Nicolas Pieper • Patrick, frère de Chantal, et souvenir des obsèques à Fos-sur-Mer | 3 |
+| LV9 | [Ville de Hombourg-Haut • Histoire de la cité de la Chapelle, à proximité de Freyming-Merlebach](https://www.hombourg-haut.fr/Ma-commune/Histoire.html) | 2 |
+| JFB1 | [Gallica • Journal de Forbach, n° 56 du 9 mars 1927, p. 3, 2ᵉ colonne, Jean Leydinger à Stiring-Wendel](https://gallica.bnf.fr/ark:/12148/bd6t54545325h/f3.image.r=Leydinger) | 1 |
+| JFB2 | [Gallica • Journal de Forbach, n° 152 du 3 juillet 1927, p. 3, 2ᵉ colonne, profession et âge de Jean](https://gallica.bnf.fr/ark:/12148/bd6t545454179/f3.image.r=Leydinger) | 1 |
+| JFB3 | [FranceArchives • Jacques Leydinger, Thionville, classe 1896, AD Moselle 2 R 144](https://francearchives.gouv.fr/fr/basedenoms/0274ca079e6ef1fb74925a098a2743a6be74e1ba) | 1 |
+| JFB4 | [AD Moselle via Geneanet • Jacques Leydinger, matricule 654, classe 1896, Thionville, 2 R 144, vue 157](https://nl.geneanet.org/registers/view/297847/157) | 2 |
+| JFB5 | [FranceArchives • Jean Leydinger, Metz, classe 1899, AD Moselle 2 R 179](https://francearchives.gouv.fr/fr/basedenoms/93a4c0b7f58280b07635f90503c55f7f4e7b30c9) | 1 |
+| PWR1 | [Sainte-Barbe-du-Warndt • Feuille paroissiale p. 2, 20 octobre 2024, noces d’or Mager à la Nativité](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2024-10-05.pdf#page=2) | 2 |
+| PWR2 | [Sainte-Barbe-du-Warndt • Feuille paroissiale p. 2, 17 novembre 2024, familles Pieper et Mager à Merlebach](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2024-11-16.pdf#page=2) | 2 |
+| PWR3 | [Sainte-Barbe-du-Warndt • Feuille paroissiale p. 2, 2 février 2025, Herbert et la famille Leydinger-Pawlak à Hochwald](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2025-01-18-.pdf#page=2) | 1 |
+| PWR4 | [Sainte-Barbe-du-Warndt • Feuille paroissiale p. 2, 23 août 2026, Monique et Albert Pieper à Merlebach](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2026-08-01.pdf#page=2) | 1 |
+| FAM2 | Témoignage de Nicolas Pieper • La fratrie de Chantal Leydinger et les noms d’épouse de Christiane et de Murielle | 3 |
+| FAM3 | Témoignage de Nicolas Pieper • Les couples de Christiane, Murielle et Emmanuel et leurs six enfants, dont Céline Popiella | 3 |
 
 ## Pistes annexes
 

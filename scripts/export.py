@@ -30,7 +30,7 @@ for s, cc in [('C1',(28,29,56,57,112,113,114,225,226,451,452,453,907,1809,1813,3
               ('C2',(900,1800,3601,3603,7206,7207)),('C3',(58,59,116,117,911))]:
     marriage_refs.update({ch:[s] for ch in cc})
 birth_refs = {1:['LV2','A'], 2:['LV1','A','G'], 3:['LV1','A'], 4:['PP1','H','B'], 5:['BR2','BR8','B'],
-              6:['LY3','L9'], 9:['MD3'], 19:['MD12'], 78:['MD15'], 14:['CJ1'], 15:['CH1'], 28:['CJ2'], 29:['CJ2'],
+              6:['LY3','L9','LMP1','LMP2'], 9:['MD3'], 19:['MD12'], 78:['MD15'], 14:['CJ1'], 15:['CH1'], 28:['CJ2'], 29:['CJ2'],
               30:['CH9'], 31:['CH11'], 60:['CH19'], 61:['CH19'], 62:['CH12'], 63:['CH13','CH12'], 126:['CH14'], 127:['CH15']}
 death_refs = {2:['LV2','G','F'], 4:['H'], 5:['BR8','I'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
               9:['MD3','PP6','PP7'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
@@ -354,7 +354,7 @@ for n,p in ppl.items():
     if p.get('wedding') and p.get('father'):
         marriage_refs.setdefault(n,['EP'+str(p['father']),'EP'+str(p['mother'])])
 birth_refs.update({46:['ESC1','SIE2'],47:['ESC1','EP47'],184:['VEC14'],368:['VEC19'],369:['VEC18'],371:['MIT1'],739:['VEC25']})
-death_refs.update({2954:['VEC44'],2955:['VEC43'],1472:['VEC38'],1473:['VEC39'],1474:['VEC41'],1475:['VEC42'],742:['MIT2'],743:['MIT3'],23:['EP23','SIE26'],47:['SIE24'],184:['VEC13'],368:['VEC16'],369:['VEC31','VEC32','VEC36'],736:['VEC17'],737:['VEC23'],738:['VEC24'],739:['VEC22'],1476:['VEC29'],1477:['VEC30'],1478:['VEC26'],1479:['EP1479','VEC28']})
+death_refs.update({2954:['VEC44'],2955:['VEC43'],1472:['VEC38'],1473:['VEC39'],1474:['VEC41'],1475:['VEC42'],742:['MIT2'],743:['MIT3'],23:['SIE26','BMP8','BMP9','BMP10','EP23'],47:['SIE24'],184:['VEC13'],368:['VEC16'],369:['VEC31','VEC32','VEC36'],736:['VEC17'],737:['VEC23'],738:['VEC24'],739:['VEC22'],1476:['VEC29'],1477:['VEC30'],1478:['VEC26'],1479:['EP1479','VEC28']})
 marriage_refs.update({23:['ESC1','ESC2','ESC3'],371:['MIT4','MIT5'],368:['VEC37','EP736','EP737'],184:['VEC15'],369:['VEC20','VEC21']})
 birth_refs.update({185:['EYW2','EYW1']})
 marriage_refs.update({92:['EYW1'],185:['EYW5']})
@@ -415,12 +415,20 @@ for n in sorted(ppl):
     if n==6:
         association(930004,'Sœur possible',['MH10','LY51','LY9'])
         association(930006,'Sœur possible',['MH10','T1','LY6'])
+    if n==12:occupation('Mineur',['LMP5'],'1937','Merlebach')
     if n==13:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
         raw('2 DATE 28 JUL 1938')
         text_line(2,'NOTE','Décret du 28 juillet publié au Journal officiel du 10 août 1938, page 9512. Six enfants à Merlebach.')
-        cite(['JO3','JO4','JO5','JO6','JO7','JO8'],2)
+        cite(['JO3','JO4','JO5','JO6','JO7','JO8','LMP8'],2)
+        raw('1 EVEN')
+        raw('2 TYPE Remise de la médaille de bronze')
+        raw('2 DATE 14 MAY 1939')
+        raw('2 PLAC Freyming')
+        text_line(2,'NOTE','Salle Gabrys, 36 rue Principale. La date découle de l’annonce du vendredi 12 et du compte rendu du 16 mai.')
+        cite(['LMP9','LMP10'],2)
+    if n==23:event('BURI','19 JUL 1937','Merlebach',['BMP8','BMP9','BMP11'])
     if n==44:occupation('Journalier',['NK1','NK2'],'15 NOV 1871','Merlebach')
     if n==22:occupation('Mineur',['BR14'],'12 APR 1894','Merlebach')
     if n==24:occupation('Mineur',['LY23','LY52'],'2 JAN 1904','Sainte-Marie-aux-Chênes')
@@ -677,10 +685,9 @@ person(930001,'Patrick Jean Pierre','LEYDINGER','M',private=False)
 event('BIRT','2 MAY 1959','Freyming',['LY61'])
 event('DEAT','26 NOV 2019','Fos-sur-Mer (Bouches-du-Rhône)',['LY61','LY5'])
 raw('1 FAMC @F3@')
-raw('2 STAT challenged')
 raw('1 FAMS @F930001@')
-text_line(1,'NOTE','L’avis cite M. et Mme Lucien Leydinger comme parents. Le prénom de la mère doit être vérifié dans l’acte n° 113 de Fos-sur-Mer.')
-cite(['LY4','LY5','LY61'])
+text_line(1,'NOTE','Patrick est le frère de Chantal et l’oncle maternel de Nicolas. Son neveu était à ses obsèques à Fos-sur-Mer. L’avis cite M. et Mme Lucien Leydinger comme parents.')
+cite(['FOS1','FAM2','LY4','LY5','LY61','LV1'])
 person(930002,'Kalidja',sex='F')
 raw('1 FAMS @F930001@')
 cite(['LY4'])
@@ -694,7 +701,7 @@ text_line(1,'NOTE','Frère possible de Lucien. L’index français fait ressorti
 cite(['LY49','MH10','MH14','LY15','LY16'])
 
 person(930004,'Anne Rose','LEYDINGER','F',private=False)
-event('BIRT','15 APR 1933','Merlebach',['LY3','LY60'])
+event('BIRT','15 APR 1933','Merlebach',['LY3','LY60','LMP4'])
 event('DEAT','16 FEB 2025','Forbach',['LY9','LY60'])
 raw('1 FAMS @F930002@')
 association(6,'Frère possible',['MH10','LY51','LY9'])
@@ -737,7 +744,7 @@ event('DEAT','29 JAN 2023','Saint-Avold',['LY6','LY10'])
 raw('1 FAMS @F930003@')
 raw('1 FAMS @F930004@')
 text_line(1,'NOTE','L’avis de 2023 cite Lukas et Amélie, ses petits-enfants. Le bulletin paroissial de 2025 nomme son petit-fils Jérôme.')
-cite(['LY6','LY33','T1','T2'])
+cite(['LY6','LY33','PWR3','T1','T2'])
 for i,given in [(930008,'Fabrice'),(930009,'Hervé')]:
     person(i,given,'PAWLAK' if i==930009 else '','M')
     raw('1 FAMC @F930004@')
@@ -778,7 +785,7 @@ collateral=[
 ]
 for i,f,given,sex,birth,death,town,ref in collateral:
     person(i,given,'VACHS' if f==45 else 'KUPPER',sex,private=False)
-    refs={930013:[ref,'KP10'],930019:['VA5','VA6',ref]}.get(i,[ref])
+    refs={930010:[ref,'BMP5','BMP6','BMP7'],930013:[ref,'KP10','BMP18'],930019:['VA5','VA6',ref]}.get(i,[ref])
     event('BIRT',birth,'Merlebach',refs)
     if death:event('DEAT',death,town,refs)
     if i==930014:occupation('Pâtre et journalier',[ref])
@@ -809,7 +816,10 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     if i==940019:event('DEAT','27 JUL 1886',town,['KG13'])
     if i==940020:event('DEAT','5 AUG 1887',town,['KG14'])
     if i==940009:event('DEAT','7 DEC 2008','Freyming-Merlebach',['WA1','EG8'])
-    if i==940010:event('DEAT','24 JUL 1962','Freyming',['LY25'])
+    if i==940010:
+        event('DEAT','24 JUL 1962','Freyming',['LY25'])
+        occupation('Probablement mineur à Stiring-Wendel',['JFB1','JFB2'],'1927')
+        text_line(1,'NOTE','Le journal donne le nom, l’âge et la commune d’origine de Jean, sans date de naissance complète.')
     extra_unions(i)
     raw(f'1 FAMC @F{f}@')
     if doubt:raw('2 STAT challenged')
@@ -818,6 +828,13 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not birth) and not death)
+    if i in parentes.married_names:
+        married=parentes.married_names[i]
+        text_line(1,'NAME',g+' /'+married+'/')
+        raw('2 TYPE married')
+        text_line(2,'GIVN',g)
+        text_line(2,'SURN',married)
+        cite(['FAM3' if i==960263 else 'FAM2'],2)
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
@@ -1082,7 +1099,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if dad:raw(f'1 HUSB @I{dad}@')
     if mum:raw(f'1 WIFE @I{mum}@')
     extra_children(f)
-    if when:event('MARR',when,where,ref.split())
+    if when or f in (960081,960082,960083):event('MARR',when,where,ref.split())
     cite(ref.split())
 raw('0 @F940036@ FAM')
 raw('1 HUSB @I940036@')
@@ -1164,16 +1181,17 @@ for (dad,mum),kids in links.items():
             raw('1 EVEN')
             raw('2 TYPE Mariage religieux')
             raw('2 DATE 21 JUL 1979')
-            raw('2 PLAC Freyming-Merlebach (église Notre-Dame, cité La Chapelle)')
+            raw('2 PLAC Église Notre-Dame, cité La Chapelle')
+            text_line(2,'NOTE','Le livret mentionne ND cité La Chapelle. La commune du lieu de culte reste à préciser.')
             cite(['LV5'],2)
         if ppl[ch].get('wedding_comment'):text_line(2,'NOTE',ppl[ch]['wedding_comment'])
     if key==3 and not used:event('MARR',refs=['L9'])
     if key==6:
-        text_line(1,'NOTE','Filiation de Lucien établie par son acte de décès. Irène et Pierre Jean restent à vérifier dans les actes.')
-        cite(['FI1','MH3','LY46','LY49','MH14','MH10'])
+        text_line(1,'NOTE','Filiation de Lucien établie par son acte de décès. Les annonces d’Émile René et d’Hildegarde Émilie nomment le père seul. Les filiations d’Irène, Pierre Jean, Émile René et Hildegarde Émilie restent à vérifier dans les actes.')
+        cite(['FI1','MH3','LY46','LY49','MH14','MH10','LMP3','LMP5'])
     if key==3:
-        text_line(1,'NOTE','La filiation de Patrick reste à comparer à celle de Chantal.')
-        cite(['LY4','LY61'])
+        text_line(1,'NOTE','Le livret confirme les parents de Chantal. Nicolas nomme aussi Patrick, Emmanuel, Christiane et Murielle dans la fratrie. L’avis de Patrick cite son frère et ses sœurs.')
+        cite(['FOS1','FAM2','LY4','LY61','LV1'])
     if key==10:
         text_line(1,'NOTE','Le registre de Saint-Jean de Hamborn nomme les parents de Guillaume au baptême du 9 septembre 1897. Sa date de naissance concorde avec le dossier français de naturalisation.')
         cite(['DU4','AN1','BR4','BR5','FI21','FI22','FI23','BR29','NL1'])
@@ -1336,7 +1354,11 @@ assert '1 CHIL @I960013@' in records['@F960003@']
 assert '1 CHIL @I960013@' not in records['@F6@']
 assert '2 SOUR @SJO9@' in records['@I25@']
 assert '2 STAT challenged' not in records['@I930019@']
-for i in [930001,930003,*[r[0] for r in collateral if r[0]!=930019]]:
+for i in [930001,960259,960260,960261]:
+    assert '2 STAT challenged' not in records[f'@I{i}@']
+    assert f'1 CHIL @I{i}@' in records['@F3@']
+for i in [960038,960255,960256]:assert '2 STAT challenged' in records[f'@I{i}@']
+for i in [930003,*[r[0] for r in collateral if r[0]!=930019]]:
     assert '2 STAT challenged' in records[f'@I{i}@']
 for i in [930004,930006]:
     assert f'1 ASSO @I{i}@' in records['@I6@']

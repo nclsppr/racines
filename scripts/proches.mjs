@@ -67,7 +67,10 @@ assert.equal(kinship.get(960033).get(960029).role,'Grand-père');
 assert.equal(kinship.get(960029).get(960031).role,'Enfants');
 assert(!kinship.get(960031).has(960033));
 assert(!kinship.get(960031).has(960030));
-assert(!kinship.get(960038).has(12));
+for(const id of [960038,960255]){
+ assert(kinship.get(id).get(12).possible);
+ assert(kinship.get(id).get(13).possible);
+}
 assert.equal(kinship.get(6).get(960038).possible,true);
 assert.equal(kinship.get(920001).get(960037).possible,true);
 assert.equal(kinship.get(930003).get(960036).possible,true);
@@ -77,7 +80,32 @@ assert.equal(kinship.get(920001).get(5).possible,true);
 assert(!kinship.get(930008).has(930006));
 assert(!kinship.get(930024).has(930023));
 assert(!kinship.get(920001).has(11));
-assert.equal(kinship.get(930001).get(3).possible,true);
+for(const id of [930001,960259,960260,960261]){
+ for(const parent of [6,7])assert.equal(kinship.get(id).get(parent).possible,false);
+ assert.equal(kinship.get(id).get(3).possible,false);
+ assert.equal(kinship.get(3).get(id).role,'Fratrie');
+}
+assert.equal(relatives[960260].marriedName,'BROS');
+assert.equal(relatives[960261].marriedName,'BON');
+for(const [id,first,alias] of [[960260,'christiane','bros'],[960261,'murielle','bon']]){
+ for(const name of [alias,'leydinger'])assert(relativeMatches([first,name]).some(p=>p.id===id));
+}
+for(const [a,b,kids] of [[960260,960262,[960263,960264,960265]],[960261,960266,[960267]],[960259,960268,[960269,960270]]]){
+ assert.equal(kinship.get(a).get(b).role,'Union');
+ for(const id of kids){
+  for(const parent of [a,b]){
+   assert.equal(kinship.get(id).get(parent).role,'Parents');
+   assert(!kinship.get(id).get(parent).possible);
+  }
+  assert(!familyTrail.get(id).possible);
+  assert(relatives[id].sources.includes('FAM3'));
+ }
+}
+assert.equal(relatives[960268].surname,'');
+assert.equal(relatives[960263].marriedName,'POPIELLA');
+for(const nom of ['bros','popiella'])assert(relativeMatches(['celine',nom]).some(p=>p.id===960263));
+assert(disputed.has(960256));
+assert.equal(kinship.get(960256).get(960258).possible,true);
 assert(disputed.has(930003));
 assert.equal(relatives[960019].born,'27 septembre 1851');
 assert(!disputed.has(960019));
@@ -176,6 +204,9 @@ assert(!kinLinks(6).includes('930004'));
 assert(kinLinks(1).includes('900001'));
 assert(!Object.values(images).some(path=>path.includes('livret')));
 assert.equal(dossiers.livret.sections.length,6);
+assert.equal(Object.values(passagesDirects).filter(([key])=>key==='livret').length,6);
+assert.equal(passagesDirects.baptemes[0],'siersthal');
+assert.equal(passagesDirects.baptemespieper[0],'livret');
 for(const [i,pair] of Object.entries(livretSection)){
  const p=kinName(+i);
  assert.equal(p.bp,'Saint-Avold');

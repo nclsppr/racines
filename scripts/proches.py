@@ -53,6 +53,9 @@ def publish_relatives(records,ancestors,sources,path):
         occupation=' · '.join(s[7:] for s in merged if s.startswith('1 OCCU '))
         p=dict(id=n,given=field(merged,'2 GIVN'),surname=field(merged,'2 SURN'),
                born=born,bp=bp,died=died,dp=dp,occupation=occupation,note=note,sources=references(lines))
+        for pos,line in enumerate(merged):
+            if line=='2 TYPE married':
+                p['marriedName']=field(merged[pos+1:pos+3],'2 SURN')
         assert p['given'] or p['surname']
         assert set(p['sources'])<=set(sources)
         people[n]=p

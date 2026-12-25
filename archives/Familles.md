@@ -116,9 +116,9 @@ La table de Merlebach inscrit Catherine le 10 janvier 1935, n° 4. Le fichier de
 
 Sources · [BR6](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/350) · [BR7](https://www.acte-deces.fr/recherche-deces-famille-breyer)
 
-## [Patrick et la fratrie de Chantal](https://racines.pieper.fr/#chantal)
+## [Les cinq enfants de Lucien et Liliane](https://racines.pieper.fr/#chantal)
 
-À Freyming puis à Cocheren, deux générations de Leydinger apparaissent dans la presse.
+Autour de Chantal, ses frères Patrick et Emmanuel et ses sœurs Christiane et Murielle. Leurs enfants font le lien entre les familles Pieper, Bros, Bon et Leydinger.
 
 ### Patrick Jean Pierre Leydinger
 
@@ -126,11 +126,11 @@ Né le 2 mai 1959 à Freyming-Merlebach selon le fichier des décès, Patrick me
 
 Sources · [LY4](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) · [LY5](https://www.acte-deces.fr/acte-de-deces-fos-sur-mer-2019)
 
-### Un frère et plusieurs sœurs
+### Chantal, Patrick, Emmanuel, Christiane et Murielle
 
-L’avis désigne M. et Mme Lucien Leydinger comme parents de Patrick. Il mentionne aussi son frère, ses sœurs et leurs familles, sans donner leurs prénoms. Patrick est probablement un frère de Chantal. Il reste à comparer les noms des deux parents dans son acte de décès à Fos-sur-Mer avec ceux de Chantal.
+L’avis désigne M. et Mme Lucien Leydinger comme parents de Patrick. Il mentionne aussi son frère, ses sœurs et leurs familles, sans donner leurs prénoms. Nicolas Pieper, le fils de Chantal, complète le récit. Il était aux obsèques de son oncle Patrick à Fos-sur-Mer. Il nomme aussi Emmanuel Leydinger, Christiane Bros et Murielle Bon. Les deux sœurs portent le nom de leur époux. Toutes deux sont nées Leydinger.
 
-Sources · LV1 · [LY4](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) · L1 · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+Sources · FAM2 · FOS1 · LV1 · [LY4](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) · L1 · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
 
 ### Une famille de mineurs
 
@@ -149,6 +149,24 @@ Sources · [MIN2](https://www.declic-communication.fr/wp-content/uploads/2021/10
 Chantal Leydinger et Gérard Pieper se marient à Freyming-Merlebach le 21 juillet 1979. L’acte n° 73 du livret de famille donne l’heure de la cérémonie, 16 h 15. Il nomme Lucien Armand Leydinger et Liliane Marguerite Crouvoisier comme parents de Chantal.
 
 Sources · LV1 · LV5 · J1 · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · [F](https://www.libramemoria.com/defunts/pieper-gerard/81e67f6fbb2c4f71a8bb9e31945afec3) · [A](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+
+### Christiane et André Bros
+
+Christiane Leydinger et André Bros ont trois enfants. Céline, la sœur de Marc et Luc Bros, porte le nom de Popiella depuis son mariage.
+
+Sources · FAM3 · FAM2
+
+### Murielle et Bernard Bon
+
+Murielle Leydinger et Bernard Bon ont une fille unique, Hélène Bon. Elle est la cousine de Nicolas, Elisabeth, Emilie et Magali Pieper.
+
+Sources · FAM3 · FAM2 · LV2 · LV3 · LV4
+
+### Emmanuel et Karine
+
+Emmanuel Leydinger est le frère de Patrick, Chantal, Christiane et Murielle. Avec son épouse Karine, il a deux enfants, Jonathan et Laura Leydinger.
+
+Sources · FAM3 · FAM2
 
 ## [Émile Pierre et Rose](https://racines.pieper.fr/#walter)
 
@@ -968,7 +986,7 @@ Sources · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/28
 
 ### Julie et Jacques à Saint-Avold
 
-La dernière des cinq enfants aurait épousé Jacques Albrecht à Saint-Avold le 4 août 1937. Jacobs indique pour Jacques un baptême à Guerting le 7 juillet 1895 et un décès à Saint-Avold le 9 mai 1968. L’Insee confirme la date et la commune de naissance de Julie ainsi que son décès à Saint-Avold le 21 septembre 1989, acte n° 357. Si la filiation d’Yvette est confirmée, Julie serait sa tante maternelle.
+Julie, la dernière des cinq enfants du relevé de Jacobs, aurait épousé Jacques Albrecht à Saint-Avold le 4 août 1937. Jacobs indique pour Jacques un baptême à Guerting le 7 juillet 1895 et un décès à Saint-Avold le 9 mai 1968. L’Insee confirme la date et la commune de naissance de Julie ainsi que son décès à Saint-Avold le 21 septembre 1989, acte n° 357. Si la filiation d’Yvette est confirmée, Julie serait sa tante maternelle.
 
 Sources · [KP10](https://deces.matchid.io/id/nkzpHqxep6DI) · [KP15](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=julie) · [KP16](https://gw.geneanet.org/ejacobs?lang=en&n=albrecht&oc=21&p=jacques) · [MH13](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List)
 
@@ -1814,9 +1832,9 @@ Sources · [LY11](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/37
 
 ### De Cocheren à Fos-sur-Mer
 
-Patrick Jean Pierre Leydinger est né le 2 mai 1959. À sa mort le 26 novembre 2019 à Fos-sur-Mer, l’avis nomme Kalidja, son épouse, et désigne ses parents comme Monsieur et Madame Lucien Leydinger. Il cite aussi un frère, des sœurs et les enfants des neveux et nièces. La famille annonce une messe le 7 décembre à 18 heures à Belle-Roche. La piste d’un frère de Chantal est solide. Le prénom de la mère reste à contrôler dans l’acte de décès n° 113.
+Patrick Jean Pierre Leydinger est né le 2 mai 1959. À sa mort le 26 novembre 2019 à Fos-sur-Mer, l’avis nomme Kalidja, son épouse, et désigne ses parents comme Monsieur et Madame Lucien Leydinger. Il cite aussi un frère, des sœurs et les enfants des neveux et nièces. La famille annonce une messe le 7 décembre à 18 heures à Belle-Roche. Nicolas Pieper était aux obsèques de son oncle Patrick à Fos-sur-Mer. Il confirme le lien avec sa mère Chantal et donne les prénoms des trois autres membres de la fratrie, Emmanuel, Christiane et Murielle.
 
-Sources · [LY4](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) · [LY5](https://www.acte-deces.fr/acte-de-deces-fos-sur-mer-2019) · [LY61](https://deces.matchid.io/id/LM0em8sup6S6) · L1 · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+Sources · FAM2 · FOS1 · LV1 · [LY4](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) · [LY5](https://www.acte-deces.fr/acte-de-deces-fos-sur-mer-2019) · [LY61](https://deces.matchid.io/id/LM0em8sup6S6) · L1 · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
 
 ### Quel âge avait Gilbert Leydinger ?
 

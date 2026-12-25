@@ -47,7 +47,8 @@ for(const n of pending){
  }
 }
 const kinSections={
- elisabethemilie:[900011,900001],magali:[900021],nativite:[900011],baptemes:[900001,900021],
+ bros:[960260,960262,960263,960264,960265],bon:[960261,960266,960267],emmanuel:[960259,960268,960269,960270],
+ elisabethemilie:[900011,900001],magali:[900021],nativite:[900011],baptemespieper:[900001,900021],
   bachrahling:[960250,960252,960251,960253],fery:[960245,960246,960247,960248,960249,960228],deuxhauswald:[960254],annefreyming:[960003],johann:[940010],
   onclesbach:[960228,960245,960230,960231,960243,960244,960246],
   josephpfeiffer:[960225,960226,960227],josephreb:[960228,960229],thal:[960230,960231],annebach:[960232,960233,960234,960235],hauswald:[960235],
@@ -97,7 +98,7 @@ const kinSections={
  rectificationbodot:[940036],nicolasschmitt:[950001,950002,950003,950004],zelzate:[950003,950005,950006,950007],
  noce:[950008,950009,950010,950011,950012,950013,950014,950015,950016],rosiers:[950012,950017,950018,950019],
  autoportrait:[950019,950020,950021,950022,950023,950024],trevisse:[950021,950022],
- wax:[940033,940034,940035],apolline:[940025,940026,940027,940028,940029,940030],baptemes:[940031,940022,940023,940024,940032,940025],juliette:[920001,960037],thisse:[920002,920003,920004,920005],patrick:[930001,930002],
+ wax:[940033,940034,940035],apolline:[940025,940026,940027,940028,940029,940030],baptemes:[940031,940022,940023,940024,940032,940025],juliette:[920001,960037],thisse:[920002,920003,920004,920005],patrick:[930001,930002],fratriechantal:[930001,960259,960260,960261],
  pierrejean:[930003,960036],pister:[930004,930005],alain:[930022,930023,930024,930025],
  ajdnik:[930026,930027,930028],wadgassenbreyer:[940019,940020,940021,940001],heerlen:[940002],pawlak:[930006,930007,930008,930009],kupper:[930010,930011,930012],
  julie:[930013,930014,930015,930016,930020,930021],vachs:[930017,930018,930019],
@@ -116,14 +117,14 @@ const kinList=Object.values(relatives).sort((a,b)=>
 function relativeMatches(terms,withKin=false){
  return kinList.filter(p=>{
   const names=withKin?[...kinship.get(p.id).keys()].map(n=>nameOf(kinName(n))):[];
-  const text=fold([nameOf(p),p.bp,p.born,p.dp,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,...names].join(' '));
+  const text=fold([nameOf(p),p.marriedName,p.bp,p.born,p.dp,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,...names].join(' '));
   return terms.every(t=>text.includes(t));
  });
 }
 function relativeMember(id,detail,withYears=true){
  const p=relatives[id],t=familyTrail.get(id),anchor=P[t.anchor],b=branches[t.anchor];
  const title=detail===undefined?around(anchor):detail;
- const subtitle=[title,withYears?dates(p):'',detail===undefined&&t.possible?(t.localDoubt?'Lien à vérifier':tag(anchor)):''].filter(Boolean).join(' · ');
+ const subtitle=[p.marriedName?'Épouse '+caps(p.marriedName):'',title,withYears?dates(p):'',detail===undefined&&t.possible?(t.localDoubt?'Lien à vérifier':tag(anchor)):''].filter(Boolean).join(' · ');
  return `<button class="member" data-relative="${id}"><span class="avatar" style="background:${color[b]}">${e(initials(p))}</span><span><b>${e(nameOf(p))}</b><small>${e(subtitle||'Proche')}</small></span>${ic('next')}</button>`;
 }
 function kinLinks(id){
@@ -179,6 +180,7 @@ function relativePage(id){
  const clue=kinWarning(t);
  modal(e(nameOf(p)),`<div class="hint">Famille · ${e(around(anchor))}</div>${clue}
   <div class="events">
+   ${p.marriedName?fact('rings','Nom d’épouse',p.given+' '+caps(p.marriedName)):''}
    ${p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):''}
    ${p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):''}
    ${marriages.join('')}
