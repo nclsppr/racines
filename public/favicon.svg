@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Racines">
+  <rect width="64" height="64" rx="14" fill="#0a1724"/>
+  <g fill="#f3b84b">
+    <path d="M10 10h15v33c0 8-7 12-18 13 6-4 8-7 8-13V19c0-4-1-6-6-7z"/>
+    <path d="M21 32c9-1 14 2 19 8l7 8c3 3 6 5 10 6v2c-9 0-15-1-20-7L24 35z"/>
+    <path d="M24 17C26 8 34 6 43 9 40 16 32 18 24 17Z"/>
+    <path d="M45 10C52 12 55 18 51 26 44 24 42 17 45 10Z"/>
+    <path d="M50 27C48 34 42 37 35 34 38 28 44 25 50 27Z"/>
+    <path d="M24 30C27 26 31 26 36 28 34 33 29 34 24 33Z"/>
+  </g>
+</svg>

@@ -51,15 +51,28 @@ for(const [kind,size] of Object.entries(sizes)){
  assert.deepEqual(jpegSize(read(jpg(kind))),size,kind);
  assert.ok(html.includes('href="'+jpg(kind)+'" download='));
 }
-assert.equal(get('twitter:image'),root+jpg('x'));
-const groups=head.split('<meta property="og:image" content="').slice(1);
-assert.equal(groups.length,2);
-for(const [i,kind] of ['moselle','carre'].entries()){
- const block=groups[i], [w,h]=sizes[kind];
- assert.ok(block.startsWith(root+jpg(kind)+'"'));
- for(const [key,val] of [['type','image/jpeg'],['width',w],['height',h]]){
-  assert.ok(block.includes('property="og:image:'+key+'" content="'+val+'"'));
- }
- assert.match(block,/property="og:image:alt" content="[^"]+"/);
+// Plusieurs images différentes produisent une mosaïque recadrée dans Messages.
+assert.equal(get('og:image'),root+jpg('famille'));
+assert.equal(get('twitter:image'),get('og:image'));
+assert.deepEqual(jpegSize(read(jpg('famille'))),sizes.moselle);
+assert.ok(Buffer.byteLength(head.slice(0,head.indexOf(get('og:image')))) < 2048);
+assert.ok(head.includes('href="favicon.svg"'));
+const ico=read('favicon.ico');
+assert.equal(ico.readUInt16LE(2),1);
+assert.equal(ico.readUInt16LE(4),3);
+for(const [i,n] of [16,32,48].entries()){
+ const at=6+16*i;
+ assert.equal(ico[at],n);
+ assert.equal(ico[at+1],n);
+ assert.ok(ico.readUInt32LE(at+12)+ico.readUInt32LE(at+8)<=ico.length);
 }
-console.log('Domaine canonique, indexation, Open Graph, X, JSON-LD et quatre images vérifiés.');
+for(const [name,n] of [['apple-touch-icon.png',180],['favicon-32.png',32],['favicon-96.png',96],...JSON.parse(read('site.webmanifest')).icons.map(i=>[i.src,parseInt(i.sizes)])]){
+ const data=read(name);
+ assert.equal(data.readUInt32BE(16),n);
+ assert.equal(data.readUInt32BE(20),n);
+}
+assert.equal(get('og:image:type'),'image/jpeg');
+assert.equal(get('og:image:width'),'1200');
+assert.equal(get('og:image:height'),'630');
+assert.equal(get('og:image:alt'),get('twitter:image:alt'));
+console.log('Domaine canonique, indexation, carte unique, formats de partage, icônes et manifeste vérifiés.');

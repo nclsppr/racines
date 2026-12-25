@@ -1,0 +1,13 @@
+{
+  "name": "Racines · Les familles Pieper et Leydinger",
+  "short_name": "Racines",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "browser",
+  "theme_color": "#0a1724",
+  "background_color": "#0a1724",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

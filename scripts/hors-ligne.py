@@ -27,7 +27,8 @@ def script(match):
     return '<script>' + code.replace('</script>',r'<\/script>') + '</script>'
 
 css = re.sub(r'url\((assets/[^)]+)\)',lambda f:'url('+uri(f[1])+')',read('style.css'))
-site = read('index.html')
+site = read('index.html').replace('<link rel="manifest" href="site.webmanifest">','')
+site = re.sub(r'(<link rel="(?:apple-touch-icon|icon)" [^>]*href=")([^"]+)"',lambda f:f[1]+uri(f[2])+'"',site)
 site = re.sub(r'((?:href|src)=")(assets/social/[^"]+)"',lambda f:f[1]+uri(f[2])+'"',site)
 site = site.replace('<link rel="stylesheet" href="style.css">','<style>'+css+'</style>')
 site = re.sub(r'(<link [^>]*href=")(assets/[^"]+)"',lambda f:f[1]+uri(f[2])+'"',site)

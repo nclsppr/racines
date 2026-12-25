@@ -4,12 +4,16 @@ Le lien à envoyer est [https://racines.pieper.fr/](https://racines.pieper.fr/).
 
 | Usage | Dimensions | JPEG |
 | --- | --- | --- |
-| Aperçu du lien Open Graph | 1 200 × 630 | [Paysage](../public/assets/social/racines-moselle.jpg) |
-| Deuxième image Open Graph et publication carrée | 1 080 × 1 080 | [Carré](../public/assets/social/racines-carre.jpg) |
+| Paysage pour une publication | 1 200 × 630 | [Paysage](../public/assets/social/racines-moselle.jpg) |
+| Publication carrée | 1 080 × 1 080 | [Carré](../public/assets/social/racines-carre.jpg) |
 | Story verticale | 1 080 × 1 920 | [Story](../public/assets/social/racines-story.jpg) |
-| Grande carte pour X | 1 200 × 600 | [X](../public/assets/social/racines-x.jpg) |
+| Publication sur X | 1 200 × 600 | [X](../public/assets/social/racines-x.jpg) |
 
 ![Racines, le village et la mine](../public/assets/social/racines-moselle.jpg)
+
+## Une seule image pour le lien
+
+Messages sur iPhone juxtaposait le carré et le paysage. Les balises Open Graph, la carte X et les données structurées désignent désormais toutes [la même image](../public/assets/social/racines-famille.jpg), un JPEG de 1 200 × 630 pixels. Les quatre formats du tableau restent disponibles pour publier une image soi-même. Pour vérifier ou rafraîchir la carte Facebook, ouvrir [le débogueur de partage de Meta](https://developers.facebook.com/tools/debug/) avec l’adresse principale.
 
 ## Au sujet de l’illustration
 

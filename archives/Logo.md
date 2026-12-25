@@ -8,10 +8,12 @@ Le dessin de départ a été réalisé avec l’application ChatGPT en décembre
 
 - [Logo pour fond sombre](../public/assets/logo-fond-sombre.svg)
 - [Logo pour fond clair](../public/assets/logo-fond-clair.svg)
-- [Icône pour l’écran d’accueil](../public/assets/icone-180.png), 180 pixels
+- [Favicon vectoriel](../public/favicon.svg) et [fichier ICO](../public/favicon.ico) en 16, 32 et 48 pixels
+- [Petit PNG](../public/favicon-32.png) et [grand PNG](../public/favicon-96.png)
+- [Icône Apple](../public/apple-touch-icon.png) en 180 pixels et icônes pour le manifeste en [192](../public/icon-192.png) et [512 pixels](../public/icon-512.png)
 - [Quatre illustrations de partage](Partage.md) reprennent le logo sur fond sombre. La [première version](../public/assets/partage.jpg) reste disponible pour les liens anciens.
 
-Dans l’en-tête, le logo est écrit directement dans `public/index.html`. Le guide du site réutilise le même tracé. Les nervures des feuilles sont masquées aux petites tailles. L’icône de l’onglet est le R seul, sans nervures.
+Dans l’en-tête, le logo est écrit directement dans `public/index.html`. Le guide du site réutilise le même tracé. Les nervures des feuilles sont masquées aux petites tailles. Le favicon reprend les quatre feuilles et les deux racines du R. Le tracé est plus épais et les feuilles simplifiées pour que la lettre reste lisible à 16 pixels.
 
 ## Couleurs
 
