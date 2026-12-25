@@ -76,6 +76,14 @@ Les [trente dossiers](archives/Familles.md) regroupent les photographies, les m�
 
 ## Pistes de recherche
 
+### De Schwarzenholz à Sainte-Marie-aux-Chênes
+
+Le [mariage du 16 juin 1934 à Paris](https://racines.pieper.fr/#annemohrparis) identifie la mère d’Anne Barbe Mohr. Son lien avec Margareta, mariée en 1904 à Sainte-Marie-aux-Chênes, reste à établir. Pour [Jakob Mohr et Anna Weis](https://racines.pieper.fr/#livremohr), le renvoi au foyer 1405 du livre de Bernd Gauer vient du relevé de Rainer Falk. Les deux tomes sont répertoriés à la cote F4 du Cercle généalogique du Pays messin.
+
+- [Les trois Peter Mohr](https://racines.pieper.fr/#troispetermohr) · [Les deux filiations d’Anne Weiss](https://racines.pieper.fr/#anneweissgeneration) · [Le foyer 2108](https://racines.pieper.fr/#foyerweis)
+- [Les deux Johann Weis](https://racines.pieper.fr/#deuxjohannweis) · [Les trois foyers](https://racines.pieper.fr/#troisfoyersweis) · [Maas et Weiss](https://racines.pieper.fr/#maasweis) · [Antonia Bartosch](https://racines.pieper.fr/#antoniabartosch)
+- [Le meunier de 1622](https://racines.pieper.fr/#moulinmeyet) · [Les créances de 1629](https://racines.pieper.fr/#dettesweisgerber) · [L’héritage de Peter Büchen](https://racines.pieper.fr/#heritagebuch) · [Le veuvage d’Anna Büch](https://racines.pieper.fr/#veuveschlang) · [Anna Cett en 1697](https://racines.pieper.fr/#annacett)
+
 ### Les nouvelles remontées
 
 | Branche | À lire |
@@ -96,7 +104,7 @@ Un [rapprochement à vérifier à Bietschied](https://racines.pieper.fr/#bietsch
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 527 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 142 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 277 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 527 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 184 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 277 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -114,8 +122,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 3681 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2748 personnes, dont 1308 fiches dans l’ascendance et 1440 proches, réparties sur 1106 familles
+- [Index des 3809 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2823 personnes, dont 1350 fiches dans l’ascendance et 1473 proches, réparties sur 1139 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

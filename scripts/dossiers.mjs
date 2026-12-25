@@ -123,7 +123,21 @@ assert(people[44162].leydinger && people[44162].breyer);
 assert.equal(people[5522].father,null);
 assert.equal(people[105304].father,null);
 assert.equal(people[25].wedding,'janvier 1882');
+assert.equal(people[51].birth,'AUG 1859');
+assert.match(people[51].note,/13 août.*5 août/);
+assert.match(letters[33],/5\. oder 13\. August 1859/);
+assert.equal(people[206].death,'JUN 1866');
+for(const [slug,ref] of Object.entries({livremohr:'CGPM57',annemohrparis:'MZMPARIS',anneweissgeneration:'MZM1859',deuxjohannweis:'TWZ966027',maasweis:'TWZ966035',antoniabartosch:'TWZP60',troisfoyersweis:'TWZ966028',foyerweis:'WZ102'})){
+  const [book,i]=passagesDirects[slug];
+  assert(dossiers[book].sections[i][2].includes(ref),slug);
+}
 assert.equal(people[2772].bp,'');
+assert.equal(people[6580].death,'BET 27 JUN 1688 AND 9 OCT 1694');
+assert.equal(people[3290].wedding,'avant 1683');
+for(const anchor of ['heritagebuch','veuveschlang','annacett']){
+  const [book,i]=passagesDirects[anchor];
+  assert(dossiers[book].sections[i][2].includes('BZTHE'));
+}
 assert.equal(sosaNumbers(22080),'22080, 44368, 52648');
 assert.equal(sosaNumbers(44162),'44162, 88738, 105298');
 assert.equal(personBySosa.get('52648'),22080);

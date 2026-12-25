@@ -334,7 +334,7 @@ Sehr geehrte Damen und Herren,
 
 für meine Familienforschung möchte ich die Eltern eines Bergmanns aus Schwarzenholz ermitteln. Die Heiratsurkunde seiner Tochter Margareta Mohr vom 2. Januar 1904 in Sainte-Marie-aux-Chênes (Moselle), Nr. 1, nennt Jakob Mohr und Anna Weis in Pflugscheid.
 
-Ein Stammbaum nennt als mögliche Eheschließung dieses Paares den 18. Januar 1882 in Saarwellingen. Eine zweite Angabe nennt den 23. Januar 1882 in Schwarzenholz. Möglicherweise handelt es sich um die standesamtliche und die kirchliche Trauung. Jakob soll am 3. Juni 1858, Anna am 13. August 1859 in Schwarzenholz geboren sein. Der Name der Braut kann auch Weiss oder Weiß geschrieben sein.
+Ein Stammbaum nennt als mögliche Eheschließung dieses Paares den 18. Januar 1882 in Saarwellingen. Eine zweite Angabe nennt den 23. Januar 1882 in Schwarzenholz. Möglicherweise handelt es sich um die standesamtliche und die kirchliche Trauung. Jakob soll am 3. Juni 1858, Anna am 5. oder 13. August 1859 in Schwarzenholz geboren sein. Der Name der Braut kann auch Weiss oder Weiß geschrieben sein.
 
 Könnten Sie mir bitte mitteilen, ob der Heiratseintrag von 1882 vorhanden ist und welche Eltern der beiden Brautleute darin genannt werden? Eine einfache Auskunft mit Registernummer oder ein Hinweis auf das zuständige Archiv genügt mir. Ich bestelle keine beglaubigte Urkunde.
 
@@ -370,7 +370,7 @@ für meine Familienforschung möchte ich zwei Sterbeeinträge aus Pflugscheid, d
 
 In einem Stammbaum finde ich folgende Angaben, die ich noch nicht durch die Originale belegen kann.
 
-Anna Weis (auch Weiss oder Weiß), Ehefrau von Jakob Mohr, geboren am 13. August 1859 in Schwarzenholz, soll am 28. April 1933 in Pflugscheid verstorben sein.
+Anna Weis (auch Weiss oder Weiß), Ehefrau von Jakob Mohr, geboren am 5. oder 13. August 1859 in Schwarzenholz, soll am 28. April 1933 in Pflugscheid verstorben sein.
 
 Jakob Mohr, Bergmann, geboren am 3. Juni 1858 in Schwarzenholz, soll am 14. Oktober 1937 in Pflugscheid verstorben sein.
 

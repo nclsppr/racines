@@ -138,13 +138,14 @@ for n,p in ppl.items():
     if record in p['sources'] and n not in (2760,2761):
         birth_refs[n]=death_refs[n]=[record]
 birth_refs[44162]=['KBKGHH','KB105298','KBP45']
+death_refs[6580]=['BZTHE']
 death_refs[105304]=['KB105304','KBKGPK']
 death_refs[11040]=['KB11040','KBB66']
 death_refs[22083]=['KBB471','KB22083']
 marriage_refs.update({
     25:['MV3','MV4','KBJAKOBJ','KBJAKOBR','KBANNAR'],
     822:['KB1644','KB1645'],1645:['KB3290','KB3291'],
-    3290:['KB6581','KBB66','KBP23'],13162:['KB26324','KB26325','KBKGP','SB4'],
+    3290:['BZTHE','KB6581','KBB66','KBP23'],13162:['KB26324','KB26325','KBKGP','SB4'],
     26326:['KBB192','KB52652','KB52653','KB22090'],
     2760:['KB5520','KB5521','KBB66','KBB166'],2772:['KB5544','KB5545']
 })
@@ -437,6 +438,8 @@ marriage_refs.update({59: ['LRTC30', 'LRTC40'], 118: ['LRM681', 'LRTB41'], 119: 
 # Le statut porte sur le lien entre l’enfant et ses parents. Une union peut
 # être établie même si le rattachement de la génération suivante reste ouvert.
 uncertain_parentage = {
+    # Familles proposées au-delà des Weis de Schwarzenholz
+    207,410,413,825,826,827,1649,1650,1651,1652,1653,1654,1655,3297,3299,3302,3303,6594,6595,13188,13189,13190,13191,26378,
     57,114,115,228,229,231,462,463,924,926,927,1854,1855,
     *prh_doubt, 5,7,12,13,51,56,72,90,102,103,179,180,181,192,204,205,206,207,
     356,357,358,359,360,361,362,363,384,392,411,412,413,415,713,714,716,717,
@@ -447,6 +450,17 @@ uncertain_parentage = {
     116,118,119,232,233,236,237,238,464,466,467,472,473,932,933,934,935,
     944,946,947,1892,1893,1895,
 }
+
+# Relevés de Schwarzenholz et des paroisses voisines
+for n,p in ppl.items():
+    record='WZ'+str(n)
+    if record in p['sources']:
+        birth_refs[n]=death_refs[n]=[record]
+death_refs[206]=['SW6','WZG206']
+birth_refs[51]=['MV4','KBANNAR','MZM1859']
+death_refs[51]=['MV4','KBANNAR']
+marriage_refs[51].extend(['WZ102','WZ103'])
+marriage_refs.update({413: ['WZ826', 'WZ827'], 826: ['WZ1652', 'WZ1653'], 1654: ['WZ3308', 'WZ3309'], 1653: ['WZ3306', 'WZ3307', 'WZP136', 'WZB459'], 825: ['WZ1650', 'WZ1651'], 6594: ['WZP15', 'WZP82', 'WZGCON', 'WZGBLASS']})
 
 def extra_unions(n):
     for a,b,first,second,ref in parentes.relations:
@@ -626,6 +640,7 @@ for n in sorted(ppl):
     if n==1421:event('BURI',location='Volmunster',refs=['RW28'])
     if n==1423:event('BURI',location='Volmunster',refs=['RW27'])
     if n==11386:occupation('Meunier',['RW24','RW25','RW26'],location='Hottviller')
+    if n==6594:occupation('Meunier',['WZAM'])
     if n==102:occupation('Mineur',['SW2','SW4','SW8'])
     if n==206:occupation('Cordonnier',['SW6','SW3'])
     if n==412:occupation('Tailleur',['SW12','SW13'])
@@ -948,6 +963,9 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     if doubt:raw('2 STAT challenged')
     text_line(1,'NOTE',note)
     cite(refs.split())
+# Distinguer les actes du mariage parisien et des décès du couple.
+relative_birth_refs={966049:['MZMPARIS','EG10'],966050:['MZMPARIS','MZM1991']}
+relative_death_refs={966049:['EG10','MZM2003'],966050:['MZM1991']}
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not birth) and not death)
@@ -970,9 +988,12 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'GIVN',g)
         text_line(2,'SURN',married)
         cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',960242:'BRX1'}.get(i,'FAM2')],2)
-    if birth:event('BIRT',*birth,refs)
-    if death:event('DEAT',*death,refs)
-    if job:occupation(job,refs)
+    if birth:event('BIRT',*birth,relative_birth_refs.get(i,refs))
+    if death:event('DEAT',*death,relative_death_refs.get(i,refs))
+    if job:occupation(job,['MZMPARIS'] if i==966050 else refs)
+    if i in (966048,966049):
+        event('RESI','16 JUN 1934','Sainte-Marie-aux-Chênes',['MZMPARIS'])
+        text_line(2,'NOTE','Domicile déclaré au mariage à Paris.')
     if i in parentes.baptisms_voelklingen:event('BAPM',parentes.baptisms_voelklingen[i],parentes.VO,refs)
     if i==965098:event('BAPM','11 OCT 1742','Köllerbach (Sarre)',['SF3692'])
     if i==965150:event('BAPM','24 FEB 1747',parentes.PU,['SFK161'])
@@ -1279,6 +1300,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
         cite(['RSRT374'],2)
     extra_children(f)
     if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228):event('MARR',when,where,ref.split())
+    if f==966119:
+        text_line(2,'NOTE','Acte n° 1147 du 15ᵉ arrondissement, à 11 h 20.')
+        event('DIV',refs=['MZMPARIS'])
+        text_line(2,'NOTE','Mention marginale du mariage. La date reste à déchiffrer.')
     if f in (964145,964149,964150):
         text_line(2,'NOTE',{964145:'Acte n° 1515 à 11 h 15.',964149:'Acte n° 435 à 10 h.',964150:'Acte n° 436 à 10 h 05.'}[f])
     if f==964150:
@@ -1493,6 +1518,14 @@ for n in (205,411,412,415,823,824,1648,678,685,694,1389,1390,2710):
 for n in (204,205):
     assert {'2 DATE 3 JAN 1797','2 DATE 23 MAY 1802','2 DATE 25 JUL 1800','2 DATE 26 JUL 1801'}.isdisjoint(records[f'@I{n}@'])
 assert '2 DATE 16 MAY 1825' in records['@F102@'] and '1 CHIL @I966001@' in records['@F102@']
+assert {'1 WIFE @I966048@','1 CHIL @I966049@'} <= set(records['@F966118@'])
+assert not any(row.startswith(('1 HUSB','1 MARR')) for row in records['@F966118@'])
+assert '2 STAT challenged' in records['@I966048@'] and '2 STAT challenged' not in records['@I966049@']
+assert {'2 DATE 16 JUN 1934','2 SOUR @SMZMPARIS@','1 DIV Y'} <= set(records['@F966119@'])
+assert '2 DATE 29 APR 1991' in records['@I966050@']
+assert '2 DATE AUG 1859' in records['@I51@']
+assert '1 CHIL @I966027@' in records['@F966111@'] and '1 CHIL @I966024@' in records['@F51@']
+assert sum(line.startswith('1 CHIL ') for line in records['@F966115@'])==13
 assert '2 DATE 12 JAN 1844' in records['@F966101@']
 assert '1 BURI' in records['@I2779@'] and '1 DEAT' not in records['@I2779@']
 assert '2 SURN WUSSLER' in records['@I27@']
@@ -1520,6 +1553,8 @@ assert all('2 STAT challenged' not in records[f'@I{i}@'] for i in (1870,1871))
 assert '2 SOUR @SLRAL1@' in records['@F935@']
 assert '2 DATE JAN 1882' in records['@F25@'] and '2 SOUR @SKBJAKOBR@' in records['@F25@']
 assert set(ancestry(5,set())) & set(ancestry(6,set())) == {22080,22081,44162}
+assert {'2 DATE BET 27 JUN 1688 AND 9 OCT 1694','2 SOUR @SBZTHE@'} <= set(records['@I6580@'])
+assert {'2 DATE BEF 1683','2 SOUR @SBZTHE@'} <= set(records['@F3290@'])
 assert links[22080,22081] == [11040,26324] and links[2760,2761] == [1380,2773]
 assert all('2 STAT challenged' in records[f'@I{i}@'] for i in (2773,11040,26324,22081,52652))
 assert paths.count(22080)==3 and '1 FAMC' not in ' '.join(records['@I105304@'])
