@@ -1,5 +1,8 @@
 let civic='https://www.freyming-merlebach.fr/',forbach='https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html',saar='https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/';
 const requests=[
+ [36,'Holz · Sarre','La naissance de Christian Breyer en 1858','Chercher le mariage de Nikolaus Breyer et de Maria Langenfeld en 1852 et vérifier la naissance de Christian le 31 octobre 1858.','État civil de Heusweiler',S.HSB1.url],
+ [37,'Wadgassen · Sarre','Deux mariages et la naissance de Joséphine','Rechercher Joséphine en 1867, son mariage en 1885 et celui de ses parents en 1862. Quel frère Forster était son grand-père ?','État civil de Wadgassen',S.WDB1.url],
+ [38,'Creutzwald · Moselle','Les parents et le conjoint de Juliette Breyer','Décès du 3 juillet 2008, n° 90. Comparer les noms à ceux du dossier de naturalisation et du mariage de 1946.','État civil de Creutzwald',S.JULC1.url],
  [33,'Saarwellingen · Sarre','Le mariage de Jakob Mohr et Anna Weis','Rechercher le mariage du 18 janvier 1882 et relever les parents de chaque époux.','État civil de Saarwellingen',S.SWM1.url],
  [34,'Püttlingen · Sarre','La naissance de Margareta Mohr','Vérifier le jour de septembre 1883 et le domicile des parents. Retrouver la table des naissances pour Émile Pierre Leydinger.','État civil de Püttlingen',S.PUM1.url],
  [35,'Pflugscheid · Sarre','Les décès d’Anna Weis et de Jakob Mohr','Chercher les décès de 1933 et 1937, les déclarants et la fiche de résidence du foyer.','État civil de Riegelsberg',S.RIE1.url],
@@ -367,6 +370,52 @@ Bitte teilen Sie mir etwaige Kosten vorab mit. Bitte beginnen Sie keine kostenpf
 Vielen Dank für Ihre Unterstützung.
 
 Mit freundlichen Grüßen
+Nicolas Pieper`);
+data.letters.push(`Betreff — Familienforschung in Holz – Christian Breyer 1858 und Heirat Breyer–Langenfeld 1852
+
+Sehr geehrte Damen und Herren,
+
+ich möchte eine Familienlinie aus Holz bei Heusweiler überprüfen. Im Taufeintrag seines Sohnes Wilhelm vom 9. September 1897 in Hamborn-St. Johann, Nr. 544, wird der Bergmann Christian Breyer als aus Holz bei Saarbrücken stammend bezeichnet.
+
+Als mögliche Geburt von Christian Breyer ist der 31. Oktober 1858 in Holz überliefert. Die Eltern sollen der Bergmann Johann Nikolaus Breyer aus Sulzbach und Maria Langenfeld aus Limbach gewesen sein. Als Heirat der beiden ist der 25. August 1852 in Heusweiler angegeben.
+
+Könnten Sie mir bitte mitteilen, ob die Register bei Ihnen oder in einem anderen Archiv liegen und ob es frei zugängliche Digitalisate oder Namensverzeichnisse gibt? Falls eine kurze kostenfreie Auskunft möglich ist, interessieren mich besonders die Registernummern und die Eltern des Kindes sowie der beiden Brautleute. Ich bestelle keine Urkunden.
+
+Bitte teilen Sie mir etwaige Kosten vorab mit. Bitte beginnen Sie keine kostenpflichtige Recherche oder Reproduktion ohne meine ausdrückliche Zustimmung.
+
+Vielen Dank für Ihre Unterstützung.
+
+Mit freundlichen Grüßen
+Nicolas Pieper`);
+data.letters.push(`Betreff — Familienforschung in Wadgassen – Breyer, Trunzler und Forster (1862, 1867, 1885)
+
+Sehr geehrte Damen und Herren,
+
+im Taufbuch von Hamborn-St. Johann vom 9. September 1897, Nr. 544, wird Josephine Sabine Trunzler aus Wadgassen als Mutter von Wilhelm Breyer genannt. Um die Angaben in den Familienbüchern zu prüfen, suche ich die folgenden Einträge in den historischen Registern von Wadgassen.
+
+Am 28. Oktober 1885 sollen der Bergmann Christian Breyer aus Holz und Josephine Sabine Trunzler (auch Truntzler) geheiratet haben. Josephine soll am 28. August 1867 in Wadgassen als Tochter von Paul Trunzler und Margaretha Karolina Forster geboren worden sein.
+
+Für die Heirat von Paul und Margaretha ist der 13. März 1862 überliefert. Gerade bei diesem Eintrag interessieren mich der Geburtstag der Braut in Völklingen und der Vorname ihres Vaters. Die Familienbücher und Stammbäume nennen zwei verschiedene Männer, Johann Sebastian und Johann Peter Forster.
+
+Könnten Sie mir bitte das zuständige Archiv und gegebenenfalls einen Zugang zu Digitalisaten oder Registern nennen? Falls eine kurze kostenlose Auskunft möglich ist, würden mir die Nummern der Einträge und die genannten Eltern sehr helfen. Ich bestelle keine beglaubigten Urkunden.
+
+Bitte teilen Sie mir etwaige Kosten vorab mit. Bitte beginnen Sie keine kostenpflichtige Recherche oder Reproduktion ohne meine ausdrückliche Zustimmung.
+
+Vielen Dank für Ihre Unterstützung.
+
+Mit freundlichen Grüßen
+Nicolas Pieper`);
+data.letters.push(`Objet — Décès de Juliette Breyer à Creutzwald, acte n° 90 de 2008
+
+Madame, Monsieur,
+
+Je recherche le décès de Juliette Breyer, survenu à Creutzwald le 3 juillet 2008, acte n° 90. Elle était née le 9 novembre 1924 à Merlebach.
+
+Une copie numérique ou simplement le relevé des noms et prénoms de ses parents et de son conjoint, si ces indications figurent dans l’acte, me permettrait de vérifier une filiation. Merci de ne pas engager de frais sans mon accord.
+
+Je vous remercie de votre aide.
+
+Bien cordialement,
 Nicolas Pieper`);
 function letter(i){let [,where,t,why,contact,url]=requests.find(r=>r[0]===i);modal(t,`<div class="eyebrow">${where}</div><p class="mt">${why}</p><p class="mt"><b>${contact}</b> · <a href="${url}" target="_blank" rel="noreferrer">Service ${ic('external')}</a></p><textarea id="model" rows="15" class="mt" aria-label="Demande modifiable">${e(data.letters[i])}</textarea><div class="row"><button class="btn" data-act="copy">Copier le texte</button><small>À compléter · aucun envoi automatique</small></div>`)}
 function archives(){return segments('archive',['Démarches','Sources','À vérifier'],archive)+[

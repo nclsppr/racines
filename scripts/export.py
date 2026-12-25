@@ -32,11 +32,11 @@ for s, cc in [('C1',(28,29,56,57,112,113,114,225,226,451,452,453,907,1809,1813,3
 birth_refs = {1:['LV2','A'], 2:['LV1','A','G'], 3:['LV1','A'], 4:['PP1','H','B'], 5:['BR2','BR8','B'],
               6:['LY3','L9','LMP1','LMP2'], 9:['MD3'], 19:['MD12'], 78:['MD15'], 14:['CJ1'], 15:['CH1'], 28:['CJ2'], 29:['CJ2'],
               30:['CH9'], 31:['CH11'], 60:['CH19'], 61:['CH19'], 62:['CH12'], 63:['CH13','CH12'], 126:['CH14'], 127:['CH15']}
-death_refs = {2:['LV2','G','F'], 4:['H'], 5:['BR8','I'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
+death_refs = {2:['LV2','G','F'], 4:['H'], 5:['BR8','I','BR26','YFF1','YFF2'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
               9:['MD3','PP6','PP7'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
 
 birth_refs.update({10:['DU4','AN1','AN5','GNF','BR11'],11:['BR12'],22:['NK1','NK2','BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
-death_refs.update({10:['MH8'],11:['BR12'],22:['NK1','NK2','NK3','KP2'],44:['KP4'],45:['KP5'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
+death_refs.update({10:['MH8'],11:['BR12','YFF4'],22:['NK1','NK2','NK3','KP2'],44:['KP4'],45:['KP5'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 
 marriage_refs.update({46:['SIE3'],183:['BG1','BG2','BG3','BG4'],367:['BG9','BG10','BG11','BG12'],732:['BG13','BG14','BG35','BG36'],734:['BG24','BG25'],1464:['BG15','BG16','BG32']})
 # Pour chaque événement, privilégier la notice de la personne concernée.
@@ -896,19 +896,19 @@ cite(['KP18'])
 person(920001,'Juliette','BREYER','F',private=False)
 extra_unions(920001)
 event('BIRT','9 NOV 1924','Merlebach',['BR2','AN1','AN5'])
-event('DEAT','3 JUL 2008','Creutzwald',['BR7','EG8'])
+event('DEAT','3 JUL 2008','Creutzwald',['BR7','EG8','BR36'])
 raw('1 FAMC @F920001@')
 text_line(1,'NOTE','La notice de Guillaume la nomme dans le décret de 1927. La notice ne nomme pas sa mère. Mariage à vérifier avec Marcel Lucas en 1946.')
 cite(['BR19','AN1','BR2'])
 
 person(920002,'Irène','LEYDINGER','F',private=False)
 event('BIRT','1 JUN 1926','Merlebach',['LY45','LY8'])
-event('DEAT','16 FEB 2015','Forbach',['LY45','LY46'])
+event('DEAT','16 FEB 2015','Forbach',['LY45','LY46','IRF3','IRF1','IRF2'])
 raw('1 FAMC @F6@')
 raw('2 STAT challenged')
 raw('1 FAMS @F920002@')
 raw('1 FAMS @F920003@')
-text_line(1,'NOTE','Sœur probable de Lucien. La naissance Walter n° 74 et la reconnaissance n° 110 sont à comparer au décès n° 86 à Forbach. Le filtre sur les deux parents renvoie à cette notice, sans afficher leurs noms complets.')
+text_line(1,'NOTE','Sœur probable de Lucien. La naissance Walter n° 74 et la reconnaissance n° 110 sont à comparer au décès n° 86 à Forbach. Les recherches croisées sur les décès de 2015 à Forbach citent Émile Pierre comme père et Rose comme mère. Le nom de leur enfant reste masqué dans ces deux aperçus.')
 cite(['LY38','LY39','LY40','LY45','LY46','FI1','FI2','MH3','MH7'])
 
 person(920003,'Gauthier Frédéric Jean','HEWENER','M',private=False)
@@ -1213,12 +1213,12 @@ for (dad,mum),kids in links.items():
         text_line(1,'NOTE','Georges Walter et Anne Wussler, parents probables de Rose. Les recherches sur trois mariages convergent. La filiation reste à lire dans le mariage de 1928. La date de leur propre union est inconnue.')
         cite(['LY1','LY2','FI16','FI17','LY70','WUS1','WUS2','WUS7','WUS8'])
     if key==46:text_line(1,'NOTE','Le mariage de Nicolas et Marguerite à Eschwiller confirme le nom des parents du tailleur de pierre.')
-    if key==5:text_line(1,'NOTE','Seul le mariage du couple est établi. Le lien avec Yvette reste à confirmer dans un acte.')
+    if key==5:text_line(1,'NOTE','Marie Kupper, recherchée avec Guillaume Breyer, apparaît comme mère dans un décès à Forbach en 1997. Filiation très probable, à confirmer sur l’acte n° 379 d’Yvette.')
     if key==7:text_line(1,'NOTE','Filiation de Liliane avec Joseph Crouvoisier et Élise Hubsch à confirmer.')
     if key==5029:text_line(1,'NOTE','Parents de Marie Merchen Manck incertains.')
     if any(ppl[k].get('fragile') for k in [dad,mum,*kids] if k):
         text_line(1,'NOTE','Filiation incertaine dans la branche de Mayeten Breinings. Vérifier la chronologie et les actes.')
-    refs={1:['LV1','LV2','LV3','LV4','LV5','LV6','A','J1','B','C'],2:['LV1','B','BR3'],3:['LV1','L1','L9'],4:['C','D','PP1'],5:['BR4','BR5','MH8','MH9','BR26','MH1'],6:['L9','LY1','LY2','LY3'],
+    refs={1:['LV1','LV2','LV3','LV4','LV5','LV6','A','J1','B','C'],2:['LV1','B','BR3'],3:['LV1','L1','L9'],4:['C','D','PP1'],5:['BR4','BR5','MH8','MH9','BR26','MH1','MH13','YFF1','YFF2','YFF3'],6:['L9','LY1','LY2','LY3'],
           7:['L3','L4','L5','CJ1','CH1'],9:['MD2','MD1','MD3','MD4','MD5','MD6','MD10','C'],14:['CJ1','CJ2','CJ3','CJ4','CJ5','CJ6'],
           63:['CH12','CH13','CH16']}.get(key)
     if refs is None:refs=[s for k in [dad,mum] if k for s in ppl[k]['sources'] if s not in ('L6','L2','L7','T1','T2')]
