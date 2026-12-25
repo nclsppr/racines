@@ -1938,6 +1938,33 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | WUS15 | [Filae • État civil, relevés associatifs, variante Anne Wüssler au mariage de Rose Walter en 1928](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=W%C3%BCssler) | 2 |
 | WUS16 | [Filae • Louise Walter née en Allemagne en 1905, recherche par Georges Walter et Anne Wussler, filtre sur l’année 1956](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Louise&sy=1956&ey=1956) | 1 |
 | FAM5 | Témoignage de Nicolas Pieper • Carine Reif, épouse d’Emmanuel Leydinger et mère de Jonathan et Laura | 1 |
+| SAL1 | [Geneanet • Philippe Pillet, Charles Alexandre Michel, tanneur à Sarrelouis](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=charles+alexandre) | 2 |
+| SAL2 | [Geneanet • Philippe Pillet, Angélique Augustin (Sarrelouis, 1719 − 1803)](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=angelique) | 1 |
+| SAL3 | [Geneanet • Philippe Pillet, Jacob Michel, Magareth Gudendorf et leurs dix enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacob) | 3 |
+| SAL4 | [Geneanet • Philippe Pillet, Jean Augustin Augustin (Dieffen, 1691 − Pachten, 1750)](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=jean+augustin) | 1 |
+| SAL5 | [Geneanet • Philippe Pillet, Agnès Reuter (Pachten, 1690 − 1762)](https://gw.geneanet.org/pilou1964?lang=fr&n=reuter&p=agnes) | 1 |
+| SAL6 | [Geneanet • Philippe Pillet, Nicolas Kreutzer, boulanger, et ses cinq enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=nicolas) | 2 |
+| SAL7 | [Geneanet • Philippe Pillet, Magdeleine Petit Jean, morte en 1762](https://gw.geneanet.org/pilou1964?lang=fr&n=petit+jean&p=magdeleine) | 1 |
+| SAL8 | [Geneanet • Philippe Pillet, Paul Jacob Michel, Margareth Haas et leurs enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=paul+jacob) | 2 |
+| SAL9 | [Geneanet • Philippe Pillet, Jean Georg Gudendorf, maître boulanger](https://gw.geneanet.org/pilou1964?lang=fr&n=gudendorf&p=jean+georg) | 1 |
+| SAL10 | [Geneanet • Philippe Pillet, Anna Catherina Lemmersdorff](https://gw.geneanet.org/pilou1964?lang=fr&n=lemmersdorff&p=anna+catherina) | 2 |
+| SAL11 | [Geneanet • Philippe Pillet, Johannes Fiedrich Augustin et Angela Paulus, mariés à Nalbach en 1688](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=johannes+fiedrich) | 3 |
+| SAL12 | [Geneanet • Philippe Pillet, Nikolaus Reuter, mort à Pachten en 1716](https://gw.geneanet.org/pilou1964?lang=fr&n=reuter&p=nikolaus) | 1 |
+| SAL13 | [Geneanet • Philippe Pillet, Angelina Baltzer, morte à Pachten en 1730](https://gw.geneanet.org/pilou1964?lang=fr&n=baltzer&p=angelina) | 1 |
+| SAL14 | [Geneanet • Philippe Pillet, Franz Kreutzer, boulanger, mort en 1723](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=franz) | 2 |
+| SAL15 | [Geneanet • Philippe Pillet, Barbe Charpentier, morte en 1708](https://gw.geneanet.org/pilou1964?lang=fr&n=charpentier&p=barbe) | 1 |
+| SAL16 | [Geneanet • Philippe Pillet, Pierre Michel, mort en 1708](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=pierre) | 2 |
+| SAL17 | [Geneanet • Philippe Pillet, Jean Lemmersdorff, boulanger, mort en 1689](https://gw.geneanet.org/pilou1964?lang=fr&n=lemmersdorff&p=jean) | 1 |
+| SAL18 | [Geneanet • Philippe Pillet, Anna Braun, morte en 1705](https://gw.geneanet.org/pilou1964?lang=fr&n=braun&p=anna) | 1 |
+| SAL19 | [Geneanet • Philippe Pillet, Johannes Joacob Augustin, tisserand](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=johannes+joacob) | 1 |
+| SAL20 | [Geneanet • Philippe Pillet, Bernhard Bommersbach, meunier](https://gw.geneanet.org/pilou1964?lang=fr&n=bommersbach&p=bernhard) | 1 |
+| SAL21 | [Geneanet • Philippe Pillet, Appoline Kreutzer, ses parents et ses enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=appoline) | 0 |
+| SAL22 | [Geneanet • Philippe Pillet, Marie Madeleine Gout, née et mariée à Saint-Avold](https://gw.geneanet.org/pilou1964?lang=fr&n=gout&p=marie+madeleine) | 1 |
+| SAL23 | [Geneanet • Philippe Pillet, Marie Barbe Marguerite Ballevre, mariée en août 1657](https://gw.geneanet.org/pilou1964?lang=fr&n=ballevre&p=marie+barbe+marguerite) | 1 |
+| SAL24 | [Bibliothèque nationale de France • Plan de Sarrelouis, 1767, GE C-10239, Wikimedia Commons, domaine public](https://commons.wikimedia.org/wiki/File:Plan_de_Sarrelouis_-_btv1b53100452z.jpg) | 0 |
+| SAL25 | [Wikipédia • Sarrelouis, fondation de 1680](https://fr.wikipedia.org/wiki/Sarrelouis) | 0 |
+| SAL26 | [Wikipédia en allemand • Saarlouis, les habitants de Vaudrevange en 1687 et 1688](https://de.wikipedia.org/wiki/Saarlouis) | 0 |
+| SAL27 | [Friedrich Prinzing • Epidemics Resulting from Wars, le typhus à Metz en 1813, pages 155 et 156, Projet Gutenberg](https://www.gutenberg.org/files/59822/59822-h/59822-h.htm) | 0 |
 
 ## Pistes annexes
 

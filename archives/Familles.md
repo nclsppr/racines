@@ -3278,6 +3278,46 @@ Les dates de François Metzinger et de sa femme concordent entre l’arbre en li
 
 Sources · [MZ1](http://shpn.fr/histoire_pays_naborien/metzinger.html) · [MZ2](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois) · [MZ5](https://en.wikipedia.org/wiki/Valentin_Metzinger) · [SAV4](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=234) · [MZ11](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+margaretha)
 
+## [La ville en étoile](https://racines.pieper.fr/#sarrelouis)
+
+Cinq boulangers, un tanneur et un cordonnier dans la forteresse de Sarrelouis.
+
+### Une ville neuve sur la Sarre
+
+Le 5 août 1680, on pose la première pierre de Sarrelouis. Louis XIV veut une place forte à sa frontière et Vauban participe à ses plans. Les habitants de Vaudrevange, la ville voisine, doivent s’y installer en 1687 et 1688. Leurs maisons servent en partie de carrière. Plusieurs ancêtres d’Auguste Pieper apparaissent à Sarrelouis dès ces premières années. Le plan de 1767 montre la ville où ils ont vécu, avec ses rues au cordeau, sa grande place carrée et ses remparts en étoile, traversés par la Sarre.
+
+Sources · [SAL24](https://commons.wikimedia.org/wiki/File:Plan_de_Sarrelouis_-_btv1b53100452z.jpg) · [SAL25](https://fr.wikipedia.org/wiki/Sarrelouis) · [SAL26](https://de.wikipedia.org/wiki/Saarlouis)
+
+### Cinq boulangers et la boulangerie du Roi
+
+Jean Lemmersdorff est boulanger et meurt à Sarrelouis le 5 mars 1689. Quatre ans plus tard, sa fille Anna Catherina épouse un maître boulanger, Jean Georg Gudendorf. Dans une autre branche, le métier passe de père en fils chez les Kreutzer, avec Franz, Nicolas puis Mathias. Sur le plan de 1767, le n° 58 désigne la boulangerie du Roi, au bord de la grande place. Le lieutenant de roi y a son logement. Mathias Kreutzer est alors maître boulanger dans la ville. Rien ne dit s’il a travaillé pour la garnison. Les deux familles se rejoignent en 1787, au mariage d’Antoine Michel et d’Apolline Kreutzer.
+
+Sources · [SAL17](https://gw.geneanet.org/pilou1964?lang=fr&n=lemmersdorff&p=jean) · [SAL10](https://gw.geneanet.org/pilou1964?lang=fr&n=lemmersdorff&p=anna+catherina) · [SAL9](https://gw.geneanet.org/pilou1964?lang=fr&n=gudendorf&p=jean+georg) · [SAL14](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=franz) · [SAL6](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=nicolas) · [MZ13](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=mathias) · [SAL24](https://commons.wikimedia.org/wiki/File:Plan_de_Sarrelouis_-_btv1b53100452z.jpg)
+
+### Les Michel, du cuir aux souliers
+
+Pierre Michel meurt à Sarrelouis en 1708, vers quatre-vingt-un ans. Son fils Paul Jacob et Margareth Haas ont une douzaine d’enfants entre 1684 et 1706. L’un d’eux, Jacob, se marie à vingt et un ans avec Magareth Gudendorf, fille du maître boulanger. Quatre de leurs dix enfants meurent avant deux ans. Charles Alexandre devient tanneur. Son fils Antoine est cordonnier, et sa petite-fille Suzanne sera couturière.
+
+Sources · [SAL16](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=pierre) · [SAL8](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=paul+jacob) · [SAL3](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacob) · [SAL1](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=charles+alexandre) · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [P2](https://gw.geneanet.org/pilou1964?lang=en&m=A&n=pieper&p=guillaume&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on)
+
+### Un tisserand à Diefflen
+
+La famille d’Angélique Augustin vient des villages situés au nord de Sarrelouis. Son arrière-grand-père Johannes Joacob est tisserand à Dieffen, probablement l’actuel Diefflen. En 1688, son grand-père se marie à Nalbach avec Angela Paulus. Les Reuter vivent à Pachten. Le 1er mai 1714, Jean Augustin Augustin et Agnès Reuter se marient à Sarrelouis, deux semaines après Jacob Michel et Magareth Gudendorf. En 1747, Charles Alexandre, le fils de Jacob, épouse Angélique, la fille de Jean Augustin.
+
+Sources · [SAL19](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=johannes+joacob) · [SAL11](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=johannes+fiedrich) · [SAL12](https://gw.geneanet.org/pilou1964?lang=fr&n=reuter&p=nikolaus) · [SAL5](https://gw.geneanet.org/pilou1964?lang=fr&n=reuter&p=agnes) · [SAL4](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=jean+augustin) · [SAL2](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=angelique) · [SAL3](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacob)
+
+### Dix jours en décembre 1813
+
+Le 21 décembre 1813, Apolline Kreutzer meurt à quarante-sept ans. Le 30, c’est au tour de son beau-père Charles Alexandre, le vieux tanneur de quatre-vingt-douze ans. Antoine, le mari d’Apolline, meurt le lendemain. Leur fille Suzanne a treize ans. Cet hiver-là, l’armée de Napoléon se replie après la défaite de Leipzig. À Metz, cinq mille soldats malades arrivent en novembre et le typhus gagne les habitants. Sarrelouis possède un hôpital militaire, le n° 56 du plan, au bord de la Sarre. Une épidémie expliquerait ces morts rapprochées, mais nous n’avons pas trouvé de source sur la ville à cette date. Les actes sont à lire, en commençant par ceux des 30 et 31 décembre, pour s’assurer que le père et le fils n’ont pas été confondus.
+
+Sources · [SAL21](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=appoline) · [SAL1](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=charles+alexandre) · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [P2](https://gw.geneanet.org/pilou1964?lang=en&m=A&n=pieper&p=guillaume&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [SAL27](https://www.gutenberg.org/files/59822/59822-h/59822-h.htm) · [SAL24](https://commons.wikimedia.org/wiki/File:Plan_de_Sarrelouis_-_btv1b53100452z.jpg)
+
+### Suzanne et l’homme de Lenzen
+
+En 1815, Sarrelouis passe de la France à la Prusse. Le 19 juillet 1820, Suzanne épouse Joachim Pieper, venu selon les arbres de Lenzen, sur l’Elbe. C’est par ce mariage que le nom des Pieper entre à Sarrelouis dans notre arbre. Leur fils Guillaume y naît en 1823, puis son fils Auguste en 1866. Auguste s’installe à Merlebach en 1903. Il est de la huitième génération depuis le boulanger Jean Lemmersdorff.
+
+Sources · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [P2](https://gw.geneanet.org/pilou1964?lang=en&m=A&n=pieper&p=guillaume&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [P7](https://gw.geneanet.org/laureu?lang=en&n=pieper&p=joachim+friedrich+balthazar) · [P11](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen) · [SAL25](https://fr.wikipedia.org/wiki/Sarrelouis)
+
 ## [La famille dans les journaux](https://racines.pieper.fr/#journaux)
 
 La cigogne chez les Leydinger, les deux pigeons de Guillaume Breyer et la première médaille de Willy. Les nouvelles de Merlebach et de Freyming, au fil des années.

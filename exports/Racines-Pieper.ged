@@ -2463,6 +2463,7 @@
 1 NOTE Cordonnier. Aussi prénommé Anton. Mariage à Sarrelouis le 17 avril 1787.
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SSAL1@
 0 @I67@ INDI
 1 NAME Apolline /KREUTZER/
 2 GIVN Apolline
@@ -3656,28 +3657,37 @@
 2 SURN MICHEL
 1 SEX M
 1 BIRT
-2 DATE 1721
+2 DATE 12 FEB 1721
+2 PLAC Saarlouis, Sarre, Allemagne
 1 DEAT
-2 DATE 1813
+2 DATE 30 DEC 1813
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMC @F132@
 1 FAMS @F66@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Tanneur. Il meurt à 92 ans, neuf jours après sa belle-fille Apolline et la veille de son fils Antoine, selon les dates de Philippe Pillet. Les trois actes de décembre 1813 sont à lire.
 1 SOUR @SP2@
 1 SOUR @SP3@
+1 SOUR @SSAL1@
+1 SOUR @SSAL3@
 0 @I133@ INDI
 1 NAME Angélique /AUGUSTIN/
 2 GIVN Angélique
 2 SURN AUGUSTIN
 1 SEX F
 1 BIRT
-2 DATE 1719
+2 DATE 7 MAY 1719
+2 PLAC Saarlouis, Sarre, Allemagne
 1 DEAT
-2 DATE 1803
+2 DATE 6 MAR 1803
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMC @F133@
 1 FAMS @F66@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La date de naissance est celle du baptême.
 1 SOUR @SP2@
 1 SOUR @SP4@
+1 SOUR @SSAL2@
 0 @I134@ INDI
 1 NAME Mathias /KREUTZER/
 2 GIVN Mathias
@@ -3696,6 +3706,7 @@
 1 SOUR @SP1@
 1 SOUR @SP2@
 1 SOUR @SMZ13@
+1 SOUR @SSAL6@
 0 @I135@ INDI
 1 NAME Margaretha /FEIBEL/
 2 GIVN Margaretha
@@ -5531,43 +5542,55 @@
 2 SURN MICHEL
 1 SEX M
 1 BIRT
-2 DATE 1693
+2 DATE 23 FEB 1693
+2 PLAC Saarlouis, Sarre, Allemagne
 1 DEAT
-2 DATE 1775
+2 DATE 4 DEC 1775
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMC @F264@
 1 FAMS @F132@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP2@
 1 SOUR @SP3@
+1 SOUR @SSAL3@
 0 @I265@ INDI
 1 NAME Magareth /GUDENDORF/
 2 GIVN Magareth
 2 SURN GUDENDORF
 1 SEX F
 1 BIRT
-2 DATE 1695
+2 DATE 19 MAR 1695
+2 PLAC Saarlouis, Sarre, Allemagne
 1 DEAT
-2 DATE 1769
+2 DATE 24 JUN 1769
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMC @F265@
 1 FAMS @F132@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Graphie du prénom selon Pillet.
 1 SOUR @SP2@
 1 SOUR @SP3@
+1 SOUR @SSAL3@
+1 SOUR @SSAL10@
 0 @I266@ INDI
 1 NAME Jean Augustin /AUGUSTIN/
 2 GIVN Jean Augustin
 2 SURN AUGUSTIN
 1 SEX M
 1 BIRT
-2 DATE 1691
+2 DATE 1 APR 1691
+2 PLAC Diefflen, Sarre, Allemagne
 1 DEAT
-2 DATE 1750
+2 DATE 14 DEC 1750
+2 PLAC Pachten, Sarre, Allemagne
 1 FAMC @F266@
 1 FAMS @F133@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La forme Dieffen de Philippe Pillet correspond probablement à Diefflen, aujourd’hui un quartier de Dillingen.
 1 SOUR @SP2@
 1 SOUR @SP4@
+1 SOUR @SSAL4@
+1 SOUR @SSAL11@
 0 @I267@ INDI
 1 NAME Agnès /REUTER/
 2 GIVN Agnès
@@ -5575,13 +5598,15 @@
 1 SEX F
 1 BIRT
 2 DATE 1690
+2 PLAC Pachten, Sarre, Allemagne
 1 DEAT
-2 DATE 1762
+2 DATE 16 AUG 1762
 1 FAMC @F267@
 1 FAMS @F133@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP2@
 1 SOUR @SP4@
+1 SOUR @SSAL5@
 0 @I268@ INDI
 1 NAME Nikolaus /KREUTZER/
 2 GIVN Nikolaus
@@ -5589,13 +5614,16 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1684
+2 PLAC Saarlouis, Sarre, Allemagne
 1 DEAT
 2 DATE ABT 1739
 1 FAMC @F268@
 1 FAMS @F134@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Boulanger à Sarrelouis. Nicolas selon Philippe Pillet.
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SSAL6@
 0 @I269@ INDI
 1 NAME Magdalena /PETITJEAN/
 2 GIVN Magdalena
@@ -5604,13 +5632,15 @@
 1 BIRT
 2 DATE 1677
 1 DEAT
-2 DATE 1762
+2 DATE 16 DEC 1762
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMC @F269@
 1 FAMS @F134@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Magdeleine Petit Jean selon Pillet.
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SSAL7@
 0 @I270@ INDI
 1 NAME Valentin /FEIBEL/
 2 GIVN Valentin
@@ -7945,23 +7975,26 @@
 1 BIRT
 2 DATE ABT 1659
 1 DEAT
-2 DATE 1719
+2 DATE 4 AUG 1719
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMC @F528@
 1 FAMS @F264@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP2@
 1 SOUR @SP3@
+1 SOUR @SSAL8@
 0 @I529@ INDI
 1 NAME Margareth /HAAS/
 2 GIVN Margareth
 2 SURN HAAS
 1 SEX F
 1 DEAT
-2 DATE 1736
+2 DATE 23 FEB 1736
 1 FAMS @F264@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP2@
 1 SOUR @SP3@
+1 SOUR @SSAL8@
 0 @I530@ INDI
 1 NAME Jean Georg /GUDENDORF/
 2 GIVN Jean Georg
@@ -7970,11 +8003,14 @@
 1 BIRT
 2 DATE ABT 1657
 1 DEAT
-2 DATE 1729
+2 DATE 13 SEP 1729
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMS @F265@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Maître boulanger à Sarrelouis.
 1 SOUR @SP2@
 1 SOUR @SP3@
+1 SOUR @SSAL9@
 0 @I531@ INDI
 1 NAME Anna Catherina /LEMMERSDORFF/
 2 GIVN Anna Catherina
@@ -7983,12 +8019,14 @@
 1 BIRT
 2 DATE ABT 1665
 1 DEAT
-2 DATE 1740
+2 DATE 22 MAR 1740
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMC @F531@
 1 FAMS @F265@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP2@
 1 SOUR @SP3@
+1 SOUR @SSAL10@
 0 @I532@ INDI
 1 NAME Johannes Fiedrich /AUGUSTIN/
 2 GIVN Johannes Fiedrich
@@ -7996,14 +8034,17 @@
 1 SEX M
 1 BIRT
 2 DATE 1665
+2 PLAC Diefflen, Sarre, Allemagne
 1 DEAT
-2 DATE 1729
+2 DATE 9 MAY 1729
+2 PLAC Diefflen, Sarre, Allemagne
 1 FAMC @F532@
 1 FAMS @F266@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Graphie des prénoms selon Pillet.
+1 NOTE Graphie des prénoms selon Pillet. La forme Dieffen de Philippe Pillet correspond probablement à Diefflen, aujourd’hui un quartier de Dillingen.
 1 SOUR @SP2@
 1 SOUR @SP4@
+1 SOUR @SSAL11@
 0 @I533@ INDI
 1 NAME Angela /PAULUS/
 2 GIVN Angela
@@ -8011,12 +8052,15 @@
 1 SEX F
 1 BIRT
 2 DATE 1669
+2 PLAC Nalbach, Sarre, Allemagne
 1 DEAT
-2 DATE 1740
+2 DATE 19 DEC 1740
+2 PLAC Diefflen, Sarre, Allemagne
 1 FAMS @F266@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP2@
 1 SOUR @SP4@
+1 SOUR @SSAL11@
 0 @I534@ INDI
 1 NAME Nikolaus /REUTER/
 2 GIVN Nikolaus
@@ -8025,32 +8069,39 @@
 1 BIRT
 2 DATE 1653
 1 DEAT
-2 DATE 1716
+2 DATE 4 APR 1716
+2 PLAC Pachten, Sarre, Allemagne
 1 FAMS @F267@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP2@
 1 SOUR @SP4@
+1 SOUR @SSAL12@
 0 @I535@ INDI
 1 NAME Angelina /BALTZER/
 2 GIVN Angelina
 2 SURN BALTZER
 1 SEX F
 1 DEAT
-2 DATE 1730
+2 DATE 22 JAN 1730
+2 PLAC Pachten, Sarre, Allemagne
 1 FAMS @F267@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP2@
 1 SOUR @SP4@
+1 SOUR @SSAL13@
 0 @I536@ INDI
 1 NAME Franz /KREUTZER/
 2 GIVN Franz
 2 SURN KREUTZER
 1 SEX M
 1 DEAT
-2 DATE 1723
+2 DATE 12 SEP 1723
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMS @F268@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Boulanger à Sarrelouis.
 1 SOUR @SP2@
+1 SOUR @SSAL14@
 0 @I537@ INDI
 1 NAME Dorothé /RUPP/
 2 GIVN Dorothé
@@ -8058,9 +8109,11 @@
 1 SEX F
 1 DEAT
 2 DATE 1708
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMS @F268@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP2@
+1 SOUR @SSAL14@
 0 @I538@ INDI
 1 NAME Firmin /PETIT JEAN/
 2 GIVN Firmin
@@ -8075,10 +8128,12 @@
 2 SURN CHARPENTIER
 1 SEX F
 1 DEAT
-2 DATE 1708
+2 DATE 3 APR 1708
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMS @F269@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP2@
+1 SOUR @SSAL15@
 0 @I542@ INDI
 1 NAME François /METZINGER/
 2 GIVN François
@@ -8104,18 +8159,21 @@
 2 SURN GOUT
 1 SEX F
 1 BIRT
-2 DATE 1671
+2 DATE 14 AUG 1671
+2 PLAC Saint-Avold
 1 DEAT
 2 DATE 24 OCT 1721
 2 PLAC Saint-Avold
 1 FAMC @F543@
 1 FAMS @F271@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Elle meurt six jours après son mari. Les travaux sur le peintre Valentin Metzinger la nomment Marie Goutt, fille d’un échevin.
+1 NOTE Elle meurt six jours après son mari. Les travaux sur le peintre Valentin Metzinger la nomment Marie Goutt, fille d’un échevin. L’arbre de Philippe Pillet la marie le 30 janvier 1684, à douze ans. L’année de naissance ou celle d
+2 CONC u mariage est à vérifier. Sa fiche individuelle place aussi le décès au 24 août, quand l’étude sur le peintre retient octobre.
 1 SOUR @SP2@
 1 SOUR @SP5@
 1 SOUR @SMZ2@
 1 SOUR @SMZ1@
+1 SOUR @SSAL22@
 0 @I584@ INDI
 1 NAME Jean Georges /MATHIEU/
 2 GIVN Jean Georges
@@ -10977,10 +11035,12 @@
 1 BIRT
 2 DATE ABT 1627
 1 DEAT
-2 DATE 1708
+2 DATE 7 FEB 1708
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMS @F528@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP3@
+1 SOUR @SSAL16@
 0 @I1057@ INDI
 1 NAME Gertrude /BOMMERSBACH/
 2 GIVN Gertrude
@@ -10991,29 +11051,36 @@
 1 FAMC @F1057@
 1 FAMS @F528@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Lien avec Bernhard et Anna Entgen à vérifier. Hans-Martin Rupp donne les mêmes parents, avec un époux Peter Jakob Michel mort en 1700. Date et identité à contrôler.
+1 NOTE Lien avec Bernhard et Anna Entgen à vérifier. Hans-Martin Rupp donne les mêmes parents, avec un époux Peter Jakob Michel mort en 1700. Date et identité à contrôler. Philippe Pillet la fait naître à Sarrelouis vers 1630, un demi-
+2 CONC siècle avant la fondation de la ville.
 1 SOUR @SP3@
 1 SOUR @SSR1@
+1 SOUR @SSAL16@
 0 @I1062@ INDI
 1 NAME Jean /LEMMERSDORFF/
 2 GIVN Jean
 2 SURN LEMMERSDORFF
 1 SEX M
 1 DEAT
-2 DATE 1689
+2 DATE 5 MAR 1689
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMS @F531@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Boulanger. Il meurt à Sarrelouis neuf ans après la fondation de la ville.
 1 SOUR @SP3@
+1 SOUR @SSAL17@
 0 @I1063@ INDI
 1 NAME Anna /BRAUN/
 2 GIVN Anna
 2 SURN BRAUN
 1 SEX F
 1 DEAT
-2 DATE 1705
+2 DATE 17 AUG 1705
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMS @F531@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP3@
+1 SOUR @SSAL18@
 0 @I1064@ INDI
 1 NAME Johannes Joacob /AUGUSTIN/
 2 GIVN Johannes Joacob
@@ -11021,12 +11088,15 @@
 1 SEX M
 1 BIRT
 2 DATE 1639
+2 PLAC Diefflen, Sarre, Allemagne
 1 DEAT
-2 DATE 1700
+2 DATE 7 MAR 1700
+2 PLAC Diefflen, Sarre, Allemagne
 1 FAMS @F532@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Graphie des prénoms selon Pillet.
+1 NOTE Tisserand. Graphie des prénoms selon Pillet. La forme Dieffen de Philippe Pillet correspond probablement à Diefflen, aujourd’hui un quartier de Dillingen.
 1 SOUR @SP4@
+1 SOUR @SSAL19@
 0 @I1065@ INDI
 1 NAME Susanna
 2 GIVN Susanna
@@ -11061,10 +11131,12 @@
 1 SEX F
 1 BIRT
 2 DATE 1637
+2 PLAC Saint-Avold
 1 FAMC @F1085@
 1 FAMS @F542@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP5@
+1 SOUR @SSAL23@
 0 @I1086@ INDI
 1 NAME Valentin /GOUT/
 2 GIVN Valentin
@@ -14198,10 +14270,11 @@
 1 FAMC @F2114@
 1 FAMS @F1057@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Rupp propose une naissance vers 1600 au moulin de Bommersbach et un décès vers 1664 à Ensdorf. Il le décrit comme assesseur de justice.
+1 NOTE Meunier selon Philippe Pillet, qui le fait naître à Ensdorf. Rupp propose une naissance vers 1600 au moulin de Bommersbach et un décès vers 1664 à Ensdorf. Il le décrit comme assesseur de justice.
 1 SOUR @SP3@
 1 SOUR @SP6@
 1 SOUR @SSR2@
+1 SOUR @SSAL20@
 0 @I2115@ INDI
 1 NAME Anna Entgen /KREMER/
 2 GIVN Anna Entgen
@@ -27472,6 +27545,578 @@
 1 SOUR @SWUS13@
 1 SOUR @SWUS16@
 1 SOUR @SWUS2@
+0 @I960320@ INDI
+1 NAME Jacques /MICHEL/
+2 GIVN Jacques
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1791
+2 SOUR @SSAL21@
+1 DEAT
+2 DATE 1857
+2 SOUR @SSAL21@
+1 FAMC @F33@
+1 NOTE Frère de Suzanne Michel selon Philippe Pillet. Il a vingt-deux ans environ à la mort de ses parents.
+1 SOUR @SSAL21@
+0 @I960321@ INDI
+1 NAME Jacques /MICHEL/
+2 GIVN Jacques
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1750
+2 SOUR @SSAL1@
+1 FAMC @F66@
+1 NOTE Enfant de Charles Alexandre Michel et d’Angélique Augustin selon Philippe Pillet.
+1 SOUR @SSAL1@
+0 @I960322@ INDI
+1 NAME Catharina /MICHEL/
+2 GIVN Catharina
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 1760
+2 SOUR @SSAL1@
+1 FAMC @F66@
+1 NOTE Enfant de Charles Alexandre Michel et d’Angélique Augustin selon Philippe Pillet.
+1 SOUR @SSAL1@
+0 @I960323@ INDI
+1 NAME Magdalena /MICHEL/
+2 GIVN Magdalena
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE ABT 1766
+2 SOUR @SSAL1@
+1 DEAT
+2 DATE 26 NOV 1831
+2 SOUR @SSAL1@
+1 FAMC @F66@
+1 NOTE Fille de Charles Alexandre Michel selon Philippe Pillet. Sa mère aurait eu environ quarante-sept ans à sa naissance. L’année est à vérifier.
+1 SOUR @SSAL1@
+0 @I960324@ INDI
+1 NAME Marie Madeleine /KREUTZER/
+2 GIVN Marie Madeleine
+2 SURN KREUTZER
+1 SEX F
+1 BIRT
+2 DATE 1743
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960325@ INDI
+1 NAME Joseph /KREUTZER/
+2 GIVN Joseph
+2 SURN KREUTZER
+1 SEX M
+1 BIRT
+2 DATE 1744
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 DEAT
+2 DATE 1745
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960326@ INDI
+1 NAME Barbe /KREUTZER/
+2 GIVN Barbe
+2 SURN KREUTZER
+1 SEX F
+1 BIRT
+2 DATE 1746
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 DEAT
+2 DATE 1805
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960327@ INDI
+1 NAME Marguerite /KREUTZER/
+2 GIVN Marguerite
+2 SURN KREUTZER
+1 SEX F
+1 BIRT
+2 DATE 1747
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960328@ INDI
+1 NAME Georges /KREUTZER/
+2 GIVN Georges
+2 SURN KREUTZER
+1 SEX M
+1 BIRT
+2 DATE 1749
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960329@ INDI
+1 NAME Charlotte /KREUTZER/
+2 GIVN Charlotte
+2 SURN KREUTZER
+1 SEX F
+1 BIRT
+2 DATE 1750
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 DEAT
+2 DATE 1787
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960330@ INDI
+1 NAME Barthélémy /KREUTZER/
+2 GIVN Barthélémy
+2 SURN KREUTZER
+1 SEX M
+1 BIRT
+2 DATE 1753
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 DEAT
+2 DATE 1757
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960331@ INDI
+1 NAME Marie Caroline /KREUTZER/
+2 GIVN Marie Caroline
+2 SURN KREUTZER
+1 SEX F
+1 BIRT
+2 DATE 1754
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 DEAT
+2 DATE 1754
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960332@ INDI
+1 NAME Pierre /KREUTZER/
+2 GIVN Pierre
+2 SURN KREUTZER
+1 SEX M
+1 BIRT
+2 DATE 1755
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960333@ INDI
+1 NAME Elisabeth /KREUTZER/
+2 GIVN Elisabeth
+2 SURN KREUTZER
+1 SEX F
+1 BIRT
+2 DATE 1757
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 DEAT
+2 DATE 1761
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960334@ INDI
+1 NAME Catherine /KREUTZER/
+2 GIVN Catherine
+2 SURN KREUTZER
+1 SEX F
+1 BIRT
+2 DATE 1758
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 DEAT
+2 DATE 1758
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960335@ INDI
+1 NAME Anne Marie /KREUTZER/
+2 GIVN Anne Marie
+2 SURN KREUTZER
+1 SEX F
+1 BIRT
+2 DATE 1759
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960336@ INDI
+1 NAME Claude /KREUTZER/
+2 GIVN Claude
+2 SURN KREUTZER
+1 SEX M
+1 BIRT
+2 DATE 1761
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 DEAT
+2 DATE 1761
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Enfant de Mathias Kreutzer et de Marguerite Feibel selon Philippe Pillet.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960337@ INDI
+1 NAME Claude /KREUTZER/
+2 GIVN Claude
+2 SURN KREUTZER
+1 SEX M
+1 BIRT
+2 DATE 1762
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 DEAT
+2 DATE 1814
+2 SOUR @SSAL21@
+2 SOUR @SMZ12@
+1 FAMC @F67@
+1 NOTE Il porte le prénom d’un frère mort l’année précédente.
+1 SOUR @SSAL21@
+1 SOUR @SMZ12@
+0 @I960338@ INDI
+1 NAME Marguerite /MICHEL/
+2 GIVN Marguerite
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 1715
+2 SOUR @SSAL3@
+1 DEAT
+2 DATE 1736
+2 SOUR @SSAL3@
+1 FAMC @F132@
+1 NOTE Enfant de Jacob Michel et de Magareth Gudendorf selon Philippe Pillet.
+1 SOUR @SSAL3@
+0 @I960339@ INDI
+1 NAME Jean /MICHEL/
+2 GIVN Jean
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1717
+2 SOUR @SSAL3@
+1 DEAT
+2 DATE 1717
+2 SOUR @SSAL3@
+1 FAMC @F132@
+1 NOTE Enfant de Jacob Michel et de Magareth Gudendorf selon Philippe Pillet.
+1 SOUR @SSAL3@
+0 @I960340@ INDI
+1 NAME Jean Jacques /MICHEL/
+2 GIVN Jean Jacques
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1723
+2 SOUR @SSAL3@
+1 DEAT
+2 DATE 1750
+2 SOUR @SSAL3@
+1 FAMC @F132@
+1 NOTE Enfant de Jacob Michel et de Magareth Gudendorf selon Philippe Pillet.
+1 SOUR @SSAL3@
+0 @I960341@ INDI
+1 NAME Laurent /MICHEL/
+2 GIVN Laurent
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1724
+2 SOUR @SSAL3@
+1 DEAT
+2 DATE 1729
+2 SOUR @SSAL3@
+1 FAMC @F132@
+1 NOTE Enfant de Jacob Michel et de Magareth Gudendorf selon Philippe Pillet.
+1 SOUR @SSAL3@
+0 @I960342@ INDI
+1 NAME Barthélémy /MICHEL/
+2 GIVN Barthélémy
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1726
+2 SOUR @SSAL3@
+1 DEAT
+2 DATE 1803
+2 SOUR @SSAL3@
+1 FAMC @F132@
+1 NOTE Enfant de Jacob Michel et de Magareth Gudendorf selon Philippe Pillet.
+1 SOUR @SSAL3@
+0 @I960343@ INDI
+1 NAME Barbe /MICHEL/
+2 GIVN Barbe
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 1729
+2 SOUR @SSAL3@
+1 DEAT
+2 DATE 1730
+2 SOUR @SSAL3@
+1 FAMC @F132@
+1 NOTE Enfant de Jacob Michel et de Magareth Gudendorf selon Philippe Pillet.
+1 SOUR @SSAL3@
+0 @I960344@ INDI
+1 NAME Catherine /MICHEL/
+2 GIVN Catherine
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 1731
+2 SOUR @SSAL3@
+1 DEAT
+2 DATE 1803
+2 SOUR @SSAL3@
+1 FAMC @F132@
+1 NOTE Enfant de Jacob Michel et de Magareth Gudendorf selon Philippe Pillet.
+1 SOUR @SSAL3@
+0 @I960345@ INDI
+1 NAME Angélique /MICHEL/
+2 GIVN Angélique
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 1733
+2 SOUR @SSAL3@
+1 DEAT
+2 DATE 1734
+2 SOUR @SSAL3@
+1 FAMC @F132@
+1 NOTE Enfant de Jacob Michel et de Magareth Gudendorf selon Philippe Pillet.
+1 SOUR @SSAL3@
+0 @I960346@ INDI
+1 NAME Christophe /MICHEL/
+2 GIVN Christophe
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1737
+2 SOUR @SSAL3@
+1 DEAT
+2 DATE 1738
+2 SOUR @SSAL3@
+1 FAMC @F132@
+1 NOTE Enfant de Jacob Michel et de Magareth Gudendorf selon Philippe Pillet.
+1 SOUR @SSAL3@
+0 @I960347@ INDI
+1 NAME Jean Jacques /KREUTZER/
+2 GIVN Jean Jacques
+2 SURN KREUTZER
+1 SEX M
+1 BIRT
+2 DATE 1709
+2 SOUR @SSAL6@
+1 DEAT
+2 DATE 1759
+2 SOUR @SSAL6@
+1 FAMC @F134@
+1 NOTE Enfant de Nicolas Kreutzer et de Magdeleine Petit Jean selon Philippe Pillet.
+1 SOUR @SSAL6@
+0 @I960348@ INDI
+1 NAME Marie /KREUTZER/
+2 GIVN Marie
+2 SURN KREUTZER
+1 SEX F
+1 BIRT
+2 DATE 1711
+2 SOUR @SSAL6@
+1 FAMC @F134@
+1 NOTE Enfant de Nicolas Kreutzer et de Magdeleine Petit Jean selon Philippe Pillet.
+1 SOUR @SSAL6@
+0 @I960349@ INDI
+1 NAME Marguerite /KREUTZER/
+2 GIVN Marguerite
+2 SURN KREUTZER
+1 SEX F
+1 BIRT
+2 DATE 1714
+2 SOUR @SSAL6@
+1 DEAT
+2 DATE 1722
+2 SOUR @SSAL6@
+1 FAMC @F134@
+1 NOTE Enfant de Nicolas Kreutzer et de Magdeleine Petit Jean selon Philippe Pillet.
+1 SOUR @SSAL6@
+0 @I960350@ INDI
+1 NAME Barbe /KREUTZER/
+2 GIVN Barbe
+2 SURN KREUTZER
+1 SEX F
+1 BIRT
+2 DATE ABT 1720
+2 SOUR @SSAL6@
+1 DEAT
+2 DATE 1771
+2 SOUR @SSAL6@
+1 FAMC @F134@
+1 NOTE Enfant de Nicolas Kreutzer et de Magdeleine Petit Jean selon Philippe Pillet.
+1 SOUR @SSAL6@
+0 @I960351@ INDI
+1 NAME Anna Maria /MICHEL/
+2 GIVN Anna Maria
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 1684
+2 SOUR @SSAL8@
+1 FAMC @F264@
+1 NOTE Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.
+1 SOUR @SSAL8@
+0 @I960352@ INDI
+1 NAME Peter /MICHEL/
+2 GIVN Peter
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1687
+2 SOUR @SSAL8@
+1 DEAT
+2 DATE 1763
+2 SOUR @SSAL8@
+1 FAMC @F264@
+1 NOTE L’arbre de Philippe Pillet contient aussi un Petrus né la même année. Il s’agit peut-être du même enfant.
+1 SOUR @SSAL8@
+0 @I960353@ INDI
+1 NAME Jean Philipp /MICHEL/
+2 GIVN Jean Philipp
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1689
+2 SOUR @SSAL8@
+1 DEAT
+2 DATE 1692
+2 SOUR @SSAL8@
+1 FAMC @F264@
+1 NOTE Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.
+1 SOUR @SSAL8@
+0 @I960354@ INDI
+1 NAME Dorothée /MICHEL/
+2 GIVN Dorothée
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 1691
+2 SOUR @SSAL8@
+1 FAMC @F264@
+1 NOTE Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.
+1 SOUR @SSAL8@
+0 @I960355@ INDI
+1 NAME Jean /MICHEL/
+2 GIVN Jean
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1695
+2 SOUR @SSAL8@
+1 FAMC @F264@
+1 NOTE Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.
+1 SOUR @SSAL8@
+0 @I960356@ INDI
+1 NAME Jean Guillaume /MICHEL/
+2 GIVN Jean Guillaume
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1697
+2 SOUR @SSAL8@
+1 FAMC @F264@
+1 NOTE Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.
+1 SOUR @SSAL8@
+0 @I960357@ INDI
+1 NAME Sebastien /MICHEL/
+2 GIVN Sebastien
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1699
+2 SOUR @SSAL8@
+1 FAMC @F264@
+1 NOTE Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.
+1 SOUR @SSAL8@
+0 @I960358@ INDI
+1 NAME Anne Marie /MICHEL/
+2 GIVN Anne Marie
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 1701
+2 SOUR @SSAL8@
+1 DEAT
+2 DATE 1705
+2 SOUR @SSAL8@
+1 FAMC @F264@
+1 NOTE Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.
+1 SOUR @SSAL8@
+0 @I960359@ INDI
+1 NAME Dieudonnée Antoinette /MICHEL/
+2 GIVN Dieudonnée Antoinette
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 1704
+2 SOUR @SSAL8@
+1 DEAT
+2 DATE 1762
+2 SOUR @SSAL8@
+1 FAMC @F264@
+1 NOTE Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.
+1 SOUR @SSAL8@
+0 @I960360@ INDI
+1 NAME Marie Catherine /MICHEL/
+2 GIVN Marie Catherine
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 1706
+2 SOUR @SSAL8@
+1 DEAT
+2 DATE 1709
+2 SOUR @SSAL8@
+1 FAMC @F264@
+1 NOTE Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.
+1 SOUR @SSAL8@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -31333,6 +31978,7 @@
 0 @F33@ FAM
 1 HUSB @I66@
 1 WIFE @I67@
+1 CHIL @I960320@
 1 CHIL @I33@
 1 MARR
 2 DATE 17 APR 1787
@@ -31340,6 +31986,7 @@
 2 SOUR @SP2@
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SSAL1@
 1 SOUR @SMZ12@
 0 @F36@ FAM
 1 HUSB @I72@
@@ -31756,13 +32403,38 @@
 0 @F66@ FAM
 1 HUSB @I132@
 1 WIFE @I133@
+1 CHIL @I960321@
+1 CHIL @I960322@
+1 CHIL @I960323@
 1 CHIL @I66@
+1 MARR
+2 DATE 8 AUG 1747
+2 SOUR @SP1@
+2 SOUR @SP2@
+2 SOUR @SSAL1@
 1 SOUR @SP2@
 1 SOUR @SP3@
+1 SOUR @SSAL1@
+1 SOUR @SSAL3@
 1 SOUR @SP4@
+1 SOUR @SSAL2@
 0 @F67@ FAM
 1 HUSB @I134@
 1 WIFE @I135@
+1 CHIL @I960324@
+1 CHIL @I960325@
+1 CHIL @I960326@
+1 CHIL @I960327@
+1 CHIL @I960328@
+1 CHIL @I960329@
+1 CHIL @I960330@
+1 CHIL @I960331@
+1 CHIL @I960332@
+1 CHIL @I960333@
+1 CHIL @I960334@
+1 CHIL @I960335@
+1 CHIL @I960336@
+1 CHIL @I960337@
 1 CHIL @I67@
 1 MARR
 2 DATE 23 JAN 1743
@@ -31773,6 +32445,7 @@
 1 SOUR @SP1@
 1 SOUR @SP2@
 1 SOUR @SMZ13@
+1 SOUR @SSAL6@
 1 SOUR @SP5@
 1 SOUR @SMZ12@
 0 @F72@ FAM
@@ -32324,21 +32997,61 @@
 0 @F132@ FAM
 1 HUSB @I264@
 1 WIFE @I265@
+1 CHIL @I960338@
+1 CHIL @I960339@
+1 CHIL @I960340@
+1 CHIL @I960341@
+1 CHIL @I960342@
+1 CHIL @I960343@
+1 CHIL @I960344@
+1 CHIL @I960345@
+1 CHIL @I960346@
 1 CHIL @I132@
+1 MARR
+2 DATE 17 APR 1714
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SP2@
+2 SOUR @SP3@
+2 SOUR @SSAL1@
+2 SOUR @SSAL3@
 1 SOUR @SP2@
 1 SOUR @SP3@
+1 SOUR @SSAL3@
+1 SOUR @SSAL10@
 0 @F133@ FAM
 1 HUSB @I266@
 1 WIFE @I267@
 1 CHIL @I133@
+1 MARR
+2 DATE 1 MAY 1714
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SP2@
+2 SOUR @SP4@
+2 SOUR @SSAL2@
 1 SOUR @SP2@
 1 SOUR @SP4@
+1 SOUR @SSAL4@
+1 SOUR @SSAL11@
+1 SOUR @SSAL5@
 0 @F134@ FAM
 1 HUSB @I268@
 1 WIFE @I269@
+1 CHIL @I960347@
+1 CHIL @I960348@
+1 CHIL @I960349@
+1 CHIL @I960350@
 1 CHIL @I134@
+1 MARR
+2 DATE 27 JAN 1709
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SP1@
+2 SOUR @SP2@
+2 SOUR @SMZ13@
+2 SOUR @SSAL6@
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SSAL6@
+1 SOUR @SSAL7@
 0 @F135@ FAM
 1 HUSB @I270@
 1 WIFE @I271@
@@ -32988,37 +33701,69 @@
 0 @F264@ FAM
 1 HUSB @I528@
 1 WIFE @I529@
+1 CHIL @I960351@
+1 CHIL @I960352@
+1 CHIL @I960353@
+1 CHIL @I960354@
+1 CHIL @I960355@
+1 CHIL @I960356@
+1 CHIL @I960357@
+1 CHIL @I960358@
+1 CHIL @I960359@
+1 CHIL @I960360@
 1 CHIL @I264@
 1 SOUR @SP2@
 1 SOUR @SP3@
+1 SOUR @SSAL8@
 0 @F265@ FAM
 1 HUSB @I530@
 1 WIFE @I531@
 1 CHIL @I265@
+1 MARR
+2 DATE 21 JUL 1693
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SP2@
+2 SOUR @SP3@
+2 SOUR @SSAL3@
+2 SOUR @SSAL10@
 1 SOUR @SP2@
 1 SOUR @SP3@
+1 SOUR @SSAL9@
+1 SOUR @SSAL10@
 0 @F266@ FAM
 1 HUSB @I532@
 1 WIFE @I533@
 1 CHIL @I266@
+1 MARR
+2 DATE 23 NOV 1688
+2 PLAC Nalbach, Sarre, Allemagne
+2 SOUR @SP2@
+2 SOUR @SP4@
+2 SOUR @SSAL4@
+2 SOUR @SSAL11@
 1 SOUR @SP2@
 1 SOUR @SP4@
+1 SOUR @SSAL11@
 0 @F267@ FAM
 1 HUSB @I534@
 1 WIFE @I535@
 1 CHIL @I267@
 1 SOUR @SP2@
 1 SOUR @SP4@
+1 SOUR @SSAL12@
+1 SOUR @SSAL13@
 0 @F268@ FAM
 1 HUSB @I536@
 1 WIFE @I537@
 1 CHIL @I268@
 1 SOUR @SP2@
+1 SOUR @SSAL14@
 0 @F269@ FAM
 1 HUSB @I538@
 1 WIFE @I539@
 1 CHIL @I269@
 1 SOUR @SP2@
+1 SOUR @SSAL15@
 0 @F271@ FAM
 1 HUSB @I542@
 1 WIFE @I543@
@@ -33046,6 +33791,7 @@
 1 SOUR @SP5@
 1 SOUR @SMZ2@
 1 SOUR @SMZ1@
+1 SOUR @SSAL22@
 0 @F292@ FAM
 1 HUSB @I584@
 1 WIFE @I585@
@@ -33848,17 +34594,21 @@
 1 WIFE @I1057@
 1 CHIL @I528@
 1 SOUR @SP3@
+1 SOUR @SSAL16@
 1 SOUR @SSR1@
 0 @F531@ FAM
 1 HUSB @I1062@
 1 WIFE @I1063@
 1 CHIL @I531@
 1 SOUR @SP3@
+1 SOUR @SSAL17@
+1 SOUR @SSAL18@
 0 @F532@ FAM
 1 HUSB @I1064@
 1 WIFE @I1065@
 1 CHIL @I532@
 1 SOUR @SP4@
+1 SOUR @SSAL19@
 0 @F542@ FAM
 1 HUSB @I1084@
 1 WIFE @I1085@
@@ -33866,6 +34616,7 @@
 1 SOUR @SP5@
 1 SOUR @SMZ2@
 1 SOUR @SE@
+1 SOUR @SSAL23@
 0 @F543@ FAM
 1 HUSB @I1086@
 1 WIFE @I1087@
@@ -33881,6 +34632,7 @@
 2 SOUR @SP5@
 2 SOUR @SMZ2@
 2 SOUR @SMZ1@
+2 SOUR @SSAL22@
 1 SOUR @SP5@
 1 SOUR @SMZ3@
 1 SOUR @SSAV3@
@@ -34731,6 +35483,7 @@
 1 SOUR @SP3@
 1 SOUR @SP6@
 1 SOUR @SSR2@
+1 SOUR @SSAL20@
 1 SOUR @SSR3@
 0 @F1085@ FAM
 1 HUSB @I2170@
@@ -42075,4 +42828,85 @@
 1 NOTE https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Louise&sy=1956&ey=1956
 0 @SFAM5@ SOUR
 1 TITL Témoignage de Nicolas Pieper • Carine Reif, épouse d’Emmanuel Leydinger et mère de Jonathan et Laura
+0 @SSAL1@ SOUR
+1 TITL Geneanet • Philippe Pillet, Charles Alexandre Michel, tanneur à Sarrelouis
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=charles+alexandre
+0 @SSAL2@ SOUR
+1 TITL Geneanet • Philippe Pillet, Angélique Augustin (Sarrelouis, 1719 − 1803)
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=angelique
+0 @SSAL3@ SOUR
+1 TITL Geneanet • Philippe Pillet, Jacob Michel, Magareth Gudendorf et leurs dix enfants
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacob
+0 @SSAL4@ SOUR
+1 TITL Geneanet • Philippe Pillet, Jean Augustin Augustin (Dieffen, 1691 − Pachten, 1750)
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=jean+augustin
+0 @SSAL5@ SOUR
+1 TITL Geneanet • Philippe Pillet, Agnès Reuter (Pachten, 1690 − 1762)
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=reuter&p=agnes
+0 @SSAL6@ SOUR
+1 TITL Geneanet • Philippe Pillet, Nicolas Kreutzer, boulanger, et ses cinq enfants
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=nicolas
+0 @SSAL7@ SOUR
+1 TITL Geneanet • Philippe Pillet, Magdeleine Petit Jean, morte en 1762
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=petit+jean&p=magdeleine
+0 @SSAL8@ SOUR
+1 TITL Geneanet • Philippe Pillet, Paul Jacob Michel, Margareth Haas et leurs enfants
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=paul+jacob
+0 @SSAL9@ SOUR
+1 TITL Geneanet • Philippe Pillet, Jean Georg Gudendorf, maître boulanger
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=gudendorf&p=jean+georg
+0 @SSAL10@ SOUR
+1 TITL Geneanet • Philippe Pillet, Anna Catherina Lemmersdorff
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=lemmersdorff&p=anna+catherina
+0 @SSAL11@ SOUR
+1 TITL Geneanet • Philippe Pillet, Johannes Fiedrich Augustin et Angela Paulus, mariés à Nalbach en 1688
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=johannes+fiedrich
+0 @SSAL12@ SOUR
+1 TITL Geneanet • Philippe Pillet, Nikolaus Reuter, mort à Pachten en 1716
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=reuter&p=nikolaus
+0 @SSAL13@ SOUR
+1 TITL Geneanet • Philippe Pillet, Angelina Baltzer, morte à Pachten en 1730
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=baltzer&p=angelina
+0 @SSAL14@ SOUR
+1 TITL Geneanet • Philippe Pillet, Franz Kreutzer, boulanger, mort en 1723
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=franz
+0 @SSAL15@ SOUR
+1 TITL Geneanet • Philippe Pillet, Barbe Charpentier, morte en 1708
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=charpentier&p=barbe
+0 @SSAL16@ SOUR
+1 TITL Geneanet • Philippe Pillet, Pierre Michel, mort en 1708
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=pierre
+0 @SSAL17@ SOUR
+1 TITL Geneanet • Philippe Pillet, Jean Lemmersdorff, boulanger, mort en 1689
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=lemmersdorff&p=jean
+0 @SSAL18@ SOUR
+1 TITL Geneanet • Philippe Pillet, Anna Braun, morte en 1705
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=braun&p=anna
+0 @SSAL19@ SOUR
+1 TITL Geneanet • Philippe Pillet, Johannes Joacob Augustin, tisserand
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=johannes+joacob
+0 @SSAL20@ SOUR
+1 TITL Geneanet • Philippe Pillet, Bernhard Bommersbach, meunier
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=bommersbach&p=bernhard
+0 @SSAL21@ SOUR
+1 TITL Geneanet • Philippe Pillet, Appoline Kreutzer, ses parents et ses enfants
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=appoline
+0 @SSAL22@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Madeleine Gout, née et mariée à Saint-Avold
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=gout&p=marie+madeleine
+0 @SSAL23@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Barbe Marguerite Ballevre, mariée en août 1657
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=ballevre&p=marie+barbe+marguerite
+0 @SSAL24@ SOUR
+1 TITL Bibliothèque nationale de France • Plan de Sarrelouis, 1767, GE C-10239, Wikimedia Commons, domaine public
+1 NOTE https://commons.wikimedia.org/wiki/File:Plan_de_Sarrelouis_-_btv1b53100452z.jpg
+0 @SSAL25@ SOUR
+1 TITL Wikipédia • Sarrelouis, fondation de 1680
+1 NOTE https://fr.wikipedia.org/wiki/Sarrelouis
+0 @SSAL26@ SOUR
+1 TITL Wikipédia en allemand • Saarlouis, les habitants de Vaudrevange en 1687 et 1688
+1 NOTE https://de.wikipedia.org/wiki/Saarlouis
+0 @SSAL27@ SOUR
+1 TITL Friedrich Prinzing • Epidemics Resulting from Wars, le typhus à Metz en 1813, pages 155 et 156, Projet Gutenberg
+1 NOTE https://www.gutenberg.org/files/59822/59822-h/59822-h.htm
 0 TRLR
