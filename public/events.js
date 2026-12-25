@@ -26,7 +26,7 @@ function branchTree(id=5){
 }
 function gap(id,sex){let i=({5:8,12:12,13:12,34:4,35:4,64:9,65:9})[id];modal((sex?'Mère':'Père')+' à identifier',`<p>La filiation de ${e(nameOf(P[id]))} reste à établir. ${id===5?'À Merlebach, comparer la naissance n° 24 de 1928 au mariage n° 80 de 1952, puis au décès n° 379 de Forbach.':id===12||id===13?'Lire le mariage n° 50 du 22 août 1928 à Freyming et la naissance de Lucien, n° 116 de 1936 à Merlebach.':'Chercher en priorité une naissance ou un mariage citant les deux parents.'}</p>${member(P[id])}${id===5?dossierLink('originesbreyer'):[12,13].includes(id)?dossierLink('originesleydinger'):''}<button class="btn mt" ${i!==undefined?'data-letter="'+i+'"':'data-nav="5"'}>Voir les démarches</button>`)}
 document.addEventListener('click',ev=>{
- let b=ev.target.closest('button,[data-gap],[data-id],[data-town],[data-family]');if(!b)return;
+ let b=ev.target.closest('button,[data-gap],[data-id],[data-relative],[data-town],[data-family]');if(!b)return;
  let d=b.dataset;
  if('home'in d)return home();
  if('index' in d){
@@ -62,7 +62,8 @@ document.addEventListener('click',ev=>{
  if(d.dossier)return dossier(d.dossier,d.section);
  if(d.kin!==undefined){familyTab=+d.kin;return go(1)}
  if(d.relative)return relativePage(+d.relative);
- if(d.id)return pick(+d.id);
+ // A second click on the selected sector brings it to the centre.
+ if(d.id)return pick(+d.id,b.matches('.sector')&&+d.id===selected&&selected!==root);
  if(d.gap)return gap(+d.gap,+d.sex);
  if(d.branch)return branchTree(+d.branch);
  if(d.center)return pick(+d.center,true);
@@ -115,7 +116,10 @@ document.addEventListener('click',ev=>{
 });
 document.addEventListener('change',ev=>{
  let {id,value,checked}=ev.target;
+ const way=ev.target.dataset.way;
+ if(way){ways[way]=checked;ev.target.closest('.lineage').querySelector('.'+way).hidden=!checked;return}
  if(id==='gens'){remember();if(mode)spaceDepth=+value;else depth=+value;if(!paths[selected].some(r=>r.includes(root)&&r.length-r.indexOf(root)<=+value))selected=root;fit(false);renderTree()}
+ if(id==='rising'){rising=checked;fit(false);return renderTree()}
  if(id==='pistes'){remember();pistes=checked;if(!allowed(root))root=1;if(!allowed(selected))selected=root;renderTree()}
  if(id==='town'){town=value;tx=ty=0;mapScale=1;drawMap();$('#towns').scrollTop=0}
  if(['when','etype','scope'].includes(id)){

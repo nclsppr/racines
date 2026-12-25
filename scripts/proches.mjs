@@ -20,7 +20,7 @@ for(const p of kinList){
  assert.equal(chain.at(-1).id,id);
  assert(chain.length<=kinList.length);
  relativePage(id);
- assert(box.innerHTML.includes('Chemin depuis la fratrie'));
+ assert(box.innerHTML.includes('Ce qui nous relie'));
  const body=box.innerHTML;
  assert(body.includes(e(nameOf(p))),id);
  for(const [other,link] of kinship.get(id)){

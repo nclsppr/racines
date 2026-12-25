@@ -142,11 +142,12 @@ function kinLinks(id){
   if(P[id]&&P[link.id])continue;
   if(P[id]&&!pistes&&(link.possible||familyTrail.get(link.id).possible))continue;
   const label=link.role;
+  if(label==='Parents'||label==='Enfants')continue;
   if(!grouped.has(label))grouped.set(label,[]);
   const desc=link.possible?'Lien à vérifier':'';
   grouped.get(label).push(P[link.id]?member(P[link.id],desc):relativeMember(link.id,desc));
  }
- return [...new Set(['Parents','Fratrie','Union','Autre parent','Enfants',...grouped.keys()])].filter(k=>grouped.has(k))
+ return [...new Set(['Union','Autre parent','Fratrie',...grouped.keys()])].filter(k=>grouped.has(k))
   .map(k=>`<div class="group"><div class="hint">${e(k)}</div>${grouped.get(k).join('')}</div>`).join('');
 }
 // Remonter jusqu’à la première fiche Sosa puis décrire chacun des liens collatéraux.
@@ -159,14 +160,67 @@ function routeToKin(id){
  }
  return trail;
 }
-function kinRoute(id){
- const t=familyTrail.get(id);
- const relativesPath=routeToKin(id).map(link=>{
-  const role=({'Enfants':'Enfant','Parents':'Parent','Fratrie':'Frère ou sœur','Autre parent':'Autre parent','Union':'Conjoint'})[link.role]||link.role;
-  return relativeMember(link.id,role+(link.possible?' · Lien à vérifier':''));
- }).join('');
- const start=ancestors(t.anchor);
- return `<details class="mt kin-route"><summary>Chemin depuis la fratrie</summary>${start}<h3>De là jusqu’à ${e(nameOf(relatives[id]))}</h3>${relativesPath}</details>`;
+/* One block for everyone: the path to the four children, then ancestors and descendants, each with its switch. */
+const ways={up:true,down:true};
+const linked=(id,role)=>[...kinship.get(id)?.values()||[]].filter(l=>l.role===role&&(pistes||!l.possible)).map(l=>l.id);
+const parentsOf=id=>P[id]?[P[id].father,P[id].mother].filter(allowed):linked(id,'Parents');
+// Number 1 answers for Nicolas and his three sisters, so their children are listed together.
+const sisters=[900001,900011,900021];
+const childrenOf=id=>[...new Set([...(kids[id]||[]),...(id===1?[1,...sisters]:[id]).flatMap(n=>linked(n,'Enfants'))])].filter(n=>id>3||!sisters.includes(n)).sort((a,b)=>sortD(kinName(a).born||'')-sortD(kinName(b).born||''));
+const personLink=(id,desc)=>P[id]?member(P[id],desc):relativeMember(id,desc);
+const mothers=new Set(people.map(p=>p.mother));
+const femaleOf=id=>P[id]?mothers.has(id):relatives[id].sex==='F';
+const sexed=(id,m,f)=>!P[id]&&!relatives[id].sex?m+' ou '+f.toLowerCase():femaleOf(id)?f:m;
+// Each level lists a person once, even when two branches meet there.
+function levels(id,next){
+ const seen=new Set([id]),all=[];
+ for(let row=[[id]];;){
+  const above=[];
+  for(const [n] of row)for(const m of next(n))if(!seen.has(m)){seen.add(m);above.push([m,n])}
+  if(!above.length)return all;
+  all.push(above);row=above;
+ }
+}
+const firstName=id=>id===1?'la fratrie':kinName(id).given.split(' ')[0]||caps(kinName(id).surname);
+const upTitle=i=>['Parents','Grands-parents','Arrière-grands-parents'][i]||(i+1)+' générations plus haut';
+const downTitle=i=>['Enfants','Petits-enfants','Arrière-petits-enfants'][i]||(i+1)+' générations plus bas';
+function levelRows(all,title,describe,from,to){
+ return all.slice(from,to).map((row,i)=>`<div class="level"><h4>${title(i+from)}</h4>${row.map(([m,n])=>personLink(m,describe(m,n,i+from))).join('')}</div>`).join('');
+}
+// Blood relatives only: brothers and sisters of an ancestor, then their children.
+function sharedWith(id,trail){
+ const {anchor}=familyTrail.get(id);
+ if(anchor===1||!trail.slice(1).every(l=>l.role==='Enfants')||!['Fratrie','Enfants'].includes(trail[0].role))return '';
+ const theirs=linked(trail[0].id,'Parents'),pair=trail[0].role==='Enfants'?theirs.filter(n=>P[n]):parentsOf(anchor).filter(n=>theirs.includes(n));
+ return pair.length?'. '+(pair.length>1?'Nos ancêtres communs sont ':'Notre ancêtre commun est ')+pair.map(n=>short(P[n])).join(' et ')+'.':'';
+}
+function bondOf(id){
+ if(P[id]){
+  const g=P[id].generation,a=paths[id][0],F=femaleOf(id);
+  const role=['','',F?'Mère':'Père',F?'Grand-mère':'Grand-père',F?'Arrière-grand-mère':'Arrière-grand-père',F?'Arrière-arrière-grand-mère':'Arrière-arrière-grand-père'][g]||(F?'Aïeule directe':'Aïeul direct')+', '+(g-1)+' générations au-dessus de la fratrie';
+  return role+(g>3?', du côté '+ofName(P[a[1]].given.split(' ')[0])+(g>4?' par '+short(P[a[2]]):''):'');
+ }
+ if(sisters.includes(id))return 'L’une des quatre enfants de Gérard et Chantal';
+ const trail=routeToKin(id),last=trail.at(-1),from=familyTrail.get(id).via;
+ const role={Enfants:sexed(id,'Fils','Fille'),Parents:sexed(id,'Père','Mère'),Fratrie:sexed(id,'Frère','Sœur'),Union:sexed(id,'Époux','Épouse'),'Autre parent':'Autre parent d’un enfant'}[last.role]||last.role;
+ return role+' '+(from===1?'de la fratrie':ofName(short(kinName(from))))+(P[from]&&from>3?', '+(femaleOf(from)?'notre aïeule':'notre aïeul'):'')+(last.possible?' · lien à vérifier':'')+sharedWith(id,trail);
+}
+// The same path in words, from the four children down to this person.
+function trailTo(id){
+ const steps=P[id]?paths[id].find(r=>r.includes(root))||paths[id][0]:[...paths[familyTrail.get(id).anchor][0],...routeToKin(id).map(l=>l.id)];
+ return steps.map(n=>n===id?`<b aria-current="true">${e(n===1?'La fratrie':short(kinName(n)))}</b>`:`<span><button ${P[n]?'data-id':'data-relative'}="${n}">${e(n===1?'La fratrie':short(kinName(n)))}</button>${ic('next')}</span>`).join('');
+}
+function lineage(id){
+ const up=levels(id,parentsOf),down=levels(id,childrenOf),size=all=>all.reduce((n,r)=>n+r.length,0);
+ const line=new Set(P[id]?paths[id].flat():[]),parents=m=>sexed(m,'Père','Mère');
+ const upText=(m,n,i)=>parents(m)+(i?' '+ofName(firstName(n)):''),downText=(m,n,i)=>[i?'Enfant '+ofName(firstName(n)):'',line.has(m)&&m!==1?'Notre lignée':''].filter(Boolean).join(' · ');
+ const block=(way,all,title,text,name,none)=>`<section class="way ${way}" ${ways[way]?'':'hidden'}><h3>${name}</h3>${all.length?levelRows(all,title,text,0,way==='up'?2:1):`<p class="sm">${none}</p>`}${all.length>(way==='up'?2:1)?`<details><summary>${way==='up'?'Remonter plus haut':'Descendre plus bas'} (${size(all.slice(way==='up'?2:1))})</summary>${levelRows(all,title,text,way==='up'?2:1,way==='up'?6:99)}</details>`:''}</section>`;
+ return `<div class="lineage"><h3>Ce qui nous relie</h3><p>${e(bondOf(id))}</p><div class="trail">${trailTo(id)}</div>
+ ${P[id]&&id!==root?`<button class="btn wide mt" data-center="${id}">${ic('center')} Mettre au centre de l’arbre</button>`:''}
+ ${P[id]&&paths[id].length>1?`<button class="under" data-show="${id}">Voir les ${paths[id].length} chemins de parenté ${ic('arrow')}</button>`:''}
+ <div class="ways" role="group" aria-label="Afficher"><label><input type="checkbox" class="switch" data-way="up" ${ways.up?'checked':''}>Ascendants <span>${size(up)}</span></label><label><input type="checkbox" class="switch" data-way="down" ${ways.down?'checked':''}>Descendants <span>${size(down)}</span></label></div>
+ ${block('up',up,upTitle,upText,'Ascendants',P[id]&&(P[id].father||P[id].mother)?'Pistes masquées.':'Ses parents ne sont pas identifiés dans les sources réunies.')}
+ ${block('down',down,downTitle,downText,'Descendants','Aucun descendant connu dans les sources réunies.')}</div>`;
 }
 function kinWarning(t){
  if(!t.possible)return '';
@@ -193,7 +247,7 @@ function relativePage(id){
    ${p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):''}
    ${p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):''}
    ${marriages.join('')}
-   ${p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):''}
+   ${p.died||p.dp?fact('death','Décès',deathOf(p)):''}
    ${p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):''}
    ${p.occupation?fact('tool','Activité',p.occupation):''}
   </div>
@@ -202,7 +256,7 @@ function relativePage(id){
   ${id>=950001&&id<=950028?iconography('moyeuvre',p.sources):''}
   ${id===960013?iconography('fratries',p.sources):''}
   ${id===930022?`<a class="under mt" href="${e(S.PI3.url)}" target="_blank" rel="noopener noreferrer">Voir le portrait dans le bulletin de Spicheren ${ic('external')}</a>`:''}
-  ${kinRoute(id)}${kinLinks(id)}${context}
+  ${lineage(id)}${kinLinks(id)}${context}
   <details class="mt"><summary>Sources (${refs.length})</summary>${refs.map(ref).join('')}</details>
   <div class="kin-jumps"><button data-kin="2" class="under">${ic('people')} Tous les proches</button><a class="under" href="#proche-${id}">Lien vers la fiche ${ic('external')}</a></div>`);
  address('proche-'+id,true);

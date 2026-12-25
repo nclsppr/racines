@@ -1,6 +1,21 @@
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s)), P=data.people,S=data.sources, people=Object.values(P), paths={},branches={},kids={};
-const e=s=>String(s??'').replace(/[<>&"']/g,x=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[x])),fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[-.’']/g,' '),caps=s=>s.toLowerCase().replace(/(^|[- '])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase()).replace(/^Von /,'von '),nameOf=p=>[p.given,caps(p.marriedName?.includes('-')?p.marriedName:p.surname)].filter(Boolean).join(' '),short=p=>[{4:'Willy',5:'Yvette'}[p.id]||p.given.split(' ')[0],caps(p.surname)].filter(Boolean).join(' '), yr=s=>(s||'').match(/\d{4}/)?.[0]||'', fmt=s=>s?(/^(avant|vers|après|entre)/.test(s)?s:yr(s)):'',dates=p=>p.born&&p.died?fmt(p.born)+' - '+fmt(p.died):p.born?fmt(p.born):p.died?'† '+fmt(p.died):'', uncertain=p=>!!(p.leydinger||p.walter||p.breyer||p.hyp||p.fragile);
+const e=s=>String(s??'').replace(/[<>&"']/g,x=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[x])),fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[-.’']/g,' '),caps=s=>s.toLowerCase().replace(/(^|[- '])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase()).replace(/^Von /,'von '),nameOf=p=>[p.given,caps(p.marriedName?.includes('-')?p.marriedName:p.surname)].filter(Boolean).join(' '),short=p=>[{4:'Willy',5:'Yvette'}[p.id]||p.given.split(' ')[0],caps(p.surname)].filter(Boolean).join(' '), yr=s=>(s||'').match(/\d{4}/)?.[0]||'', fmt=s=>s?(/^(avant|vers|après|entre)/.test(s)?s:yr(s)):'',dates=p=>p.born&&p.died?[fmt(p.born)+' - '+fmt(p.died),ageAtDeath(p)].filter(Boolean).join(' · '):p.born?fmt(p.born):p.died?'† '+fmt(p.died):'', uncertain=p=>!!(p.leydinger||p.walter||p.breyer||p.hyp||p.fragile);
+// Age at death, exact when both days are known and rounded otherwise. The baptism stands in for a missing birth.
+function ageAtDeath(p){
+ const read=s=>!yr(s)||/^(avant|après|entre)/.test(s)?null:{y:+yr(s),m:months.findIndex(t=>s.includes(t)),d:+(s.match(/(\d{1,2})(?:er)? \p{L}/u)?.[1]||0),near:s.startsWith('vers')};
+ const a=read(p.born||p.baptism),b=read(p.died||p.burial);
+ if(!a||!b||b.y<a.y||b.y-a.y>112)return '';
+ const exact=a.d&&b.d&&!a.near&&!b.near,count=(n,word)=>n+' '+word+(n>1&&word!=='mois'?'s':'');
+ if(!exact)return b.y>a.y?'environ '+count(b.y-a.y,'an'):a.near||b.near?'':'moins d’un an';
+ const gap=(b.y-a.y)*12+b.m-a.m-(b.d<a.d?1:0);
+ if(gap<0)return '';
+ if(gap>=24)return count(Math.floor(gap/12),'an');
+ if(gap)return gap===12?'1 an':count(gap,'mois');
+ const days=Math.round((Date.UTC(b.y,b.m,b.d)-Date.UTC(a.y,a.m,a.d))/864e5);
+ return days?count(days,'jour'):'le jour de sa naissance';
+}
+const deathOf=p=>{const age=ageAtDeath(p);return [[p.died,age&&p.died?(age.startsWith('le ')?age:'à '+age):''].filter(Boolean).join(', '),p.dp].filter(Boolean).join(' · ')};
 const route=(id=1,l=[])=>{if(!id)return;let p=P[id],r=[...l,id];(paths[id]??=[]).push(r);branches[id]=r[2]||id;if(l.length)(kids[id]??=new Set()).add(l.at(-1));route(p.father,r);route(p.mother,r)};route();
 const strokes={
  layers:'M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5',undo:'M9 5l-6 6 6 6M3 11h11a6 6 0 0 1 6 6v2',down:'M6 9l6 6 6-6',next:'M9 5l7 7-7 7',arrow:'M3 12h17M14 6l6 6-6 6',minus:'M5 12h14',plus:'M5 12h14M12 5v14',pause:'M9 5v14M15 5v14',play:'M8 5l11 7-11 7z',expand:'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6',x:'M5 5l14 14m0-14L5 19',lock:'M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3m-4 5v2',external:'M13 4h7v7m0-7L10 14m-1-9H4v15h15v-5',center:'M19 12a7 7 0 1 1-14 0 7 7 0 1 1 14 0M2 12h5m10 0h5M12 2v5m0 10v5'};
@@ -34,36 +49,33 @@ function kinProfile(){
 }
 function profile(){
  if(selected===1)return kinProfile();
- const p=P[selected],pair=[p.father,p.mother].filter(allowed),c=Array.from(kids[selected]||[]),spouses=[...new Set(c.flatMap(i=>[P[i].father,P[i].mother].filter(n=>n&&n!==selected)))],pic=pics[selected];
- let details=[p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):'',p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',[p.died,p.dp].filter(Boolean).join(' · ')):'',p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):'',p.occupation?fact('tool','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('rings','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
- let drill=selected!==root&&pair.length;
+ const p=P[selected],c=Array.from(kids[selected]||[]),spouses=[...new Set(c.flatMap(i=>[P[i].father,P[i].mother].filter(n=>n&&n!==selected)))],pic=pics[selected];
+ let details=[p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):'',p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',deathOf(p)):'',p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):'',p.occupation?fact('tool','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('rings','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
  $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération${new Set(paths[selected].map(r=>r.length)).size>1?'s':''} ${[...new Set(paths[selected].map(r=>r.length))].sort((a,b)=>a-b).join(' et ')} · Sosa ${selected}</div>
  <div class="portrait" style="--tone:${color[branches[selected]]}">${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
- <h2>${e(p.id===1?short(p):nameOf(p))}</h2><small>${rel(p)}${selected===4?' · dit Willy':selected===5?' · dite Yvette':''}</small></div>
+ <h2>${e(p.id===1?short(p):nameOf(p))}</h2><small>${[p.generation<5?rel(p):'',dates(p)].filter(Boolean).join(' · ')}${selected===4?' · dit Willy':selected===5?' · dite Yvette':''}</small></div>
  <div class="body">
  ${tag(p)?`<div class="alert">${tag(p)}${p.leydinger?' · Le lien entre Émile et le couple Leydinger et Mohr repose sur les tables et l’index du mariage de 1928.'+([768,769,1536,1537,1538,1539,3072,3073,3074,3075].includes(p.id)?' Le baptême de 1750 porte le prénom Magdelaine au lieu de Marguerite pour la mère de Pierre.':''):p.walter?' · La recherche par les parents retrouve le mariage de 1928. Leur identité complète reste à vérifier sur l’acte.':p.breyer?' · L’index de MyHeritage concorde avec le fichier Insee. Il manque le texte de l’acte d’Yvette.'+(p.saar||p.id===10?' Le baptême de Guillaume nomme ses deux parents.':'')+(p.online?' Certaines données de cette fiche proviennent de relevés généalogiques.':''):p.fragile?' · Le mariage attribué à Mayeten vers 1560 la ferait se marier vers dix ans.':p.hyp?' · Toute cette lignée dépend de ses parents présumés.':''}</div>`:''}
  ${details?'<div class="events">'+details+'</div>':''}
  ${selected===6?`<button class="btn wide mt" data-act="story">Merlebach, avril 1962 ${ic('arrow')}</button>`:''}
- ${pair.length?`<div class="group"><div class="hint">${([5,7,12,13,51,179,192,384].includes(selected)||p.online)?'Parents présumés':'Parents'}</div>${pair.map(i=>member(P[i])).join('')}</div>`:`<p class="sm mt">${p.father||p.mother?'Pistes masquées.':'Parents non identifiés dans les sources réunies.'}</p>`}
- ${drill?`<button class="btn wide" data-center="${selected}">${ic('center')} Explorer cette ascendance</button>`:''}
- ${paths[selected].length>1?`<button class="under mt" data-show="${selected}">Voir les ${paths[selected].length} chemins de parenté ${ic('arrow')}</button>`:''}
- <button class="under mt" data-act="copy-link">${ic('external')} Copier le lien vers cette fiche</button>
- ${dossierLinks(selected)}
+ ${p.note?`<p class="sm mt">${e(p.note)}</p>`:''}
+ ${lineage(selected)}
  ${kinLinks(selected)}
  ${spouses.length?`<div class="group"><div class="hint">${c.some(i=>P[i].wedding)||[6,7].includes(selected)?'Union':'Autre parent'}</div>${spouses.map(i=>member(P[i])).join('')}</div>`:''}
- ${c.length?`<div class="group"><div class="hint">${c.includes(1)?'Enfants':'Vers la fratrie'}</div>${c.map(i=>member(P[i])).join('')}<button class="under mt" data-act="path">Voir le chemin complet ${ic('arrow')}</button></div>`:''}
- ${p.note&&selected!==1?`<p class="sm mt">${e(p.note)}</p>`:''}
+ ${dossierLinks(selected)}
  ${gallery.some(r=>r[2]===selected)?`<button data-photos="${selected}" class="under mt">${ic('camera')} Dans l’album</button>`:''}
  ${jobs.map(([title,,ids],i)=>ids.includes(selected)?`<button class="under mt" style="margin-right:12px" data-job="${i}">${ic('tool')} ${e(title)}</button>`:'').join('')}
  <button data-source="${selected}" class="pill wide mt">${ic('file')} Consulter les sources (${p.sources.length}) ${ic('next')}</button>
+ <button class="under mt" data-act="copy-link">${ic('external')} Copier le lien vers cette fiche</button>
  </div>`;$('#profile').scrollTop=0;
 }
 function ancestors(id){return paths[id].map((r,i)=>`<h3>${paths[id].length>1?'Chemin '+(i+1):'De la fratrie à '+(id===2838?nameOf(P[id]):short(P[id]))}</h3>${r.map((v,n)=>member(P[v],'G'+(n+1))).join('')}`).join('')}
 function remember(){hist.push([root,selected,mode,depth,pistes]);if(hist.length>80)hist.shift()}
 function pick(id,center=false){
  if(!P[id])return;remember();let was=tab;selected=id;if(uncertain(P[id]))pistes=true;
- let path=paths[id].find(r=>r.includes(root)&&(mode||r.length-r.indexOf(root)<=depth));
- if(center||!path){let a=paths[id][0];root=center?id:(mode?1:a[Math.max(0,a.length-3)]);fit(false)}
+ const below=paths[id].some(r=>r.includes(root)&&(mode||r.length-r.indexOf(root)<=depth)),above=id!==1&&heirsShown()&&paths[root].some(r=>r.includes(id));
+ // A person out of sight takes the centre: ancestors below, descendants above.
+ if(center||!below&&!above){root=mode&&!center?1:id;fit(false)}
  A.close(); if(was)go(0);else renderTree();
  address(id===1?'':'personne-'+id);
  if(stacked()&&!document.body.classList.contains('expanded'))$('#profile').scrollIntoView({block:'start'});else if(!stacked()&&(top=>top<0||top>innerHeight*.6)($('#workspace').getBoundingClientRect().top))$('#workspace').scrollIntoView({block:'start'});
