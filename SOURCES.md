@@ -1788,6 +1788,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BCH11 | [Geneanet • Sylvain Schaming, Michel Hauswald, aubergiste](https://gw.geneanet.org/sschaming?lang=en&n=hauswald&p=michel) | 1 |
 | DU4 | [Diocèse d’Essen • Duisburg-Hamborn, St. Johann, RBO 193, Taufen 1884–1898, vue 406 sur 438, p. 403, n° 544, Wilhelm Breyer, 9 septembre 1897](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370) | 3 |
 | DU5 | [Matricula • Duisburg-Hamborn, St. Johann, notice de la paroisse et accès aux registres du diocèse d’Essen](https://data.matricula-online.eu/en/deutschland/essen/BE-HBStJ/) | 3 |
+| SAV1 | [Denis Schneider • Saint-Avold aux XVIIIe et XIXe siècles, thèse de 1998, université de Lorraine, à consulter](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_1.pdf) | 0 |
 
 ## Pistes annexes
 
