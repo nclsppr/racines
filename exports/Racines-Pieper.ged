@@ -1066,15 +1066,22 @@
 1 SEX F
 1 BIRT
 2 DATE 1825
+2 SOUR @SPLU5@
 1 FAMC @F17@
+2 STAT challenged
 1 FAMS @F8@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Aussi prénommée Ana Maria. À distinguer de Marguerite Muller, sa belle-fille. L’arbre de sichel57 indique 1826 et 1866, sans acte à l’appui. Le décès de Catherine Egless en 1866 concerne la génération précédente.
+1 NOTE Anna ou Ana Maria, Anne Marie en français. André Thomas la dit née en 1825, fille de Claudius Müller et Catherine Egless, mariée à Guillaume Pieper le 8 janvier 1852. Sichel57 propose 1826 et un décès en 1866. André Thomas attri
+2 CONC bue à la mère un décès le 16 février 1866. À distinguer aussi de Marguerite Muller, sa belle-fille.
 1 SOUR @SPMH49@
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SPLU5@
+1 SOUR @SPLU6@
+1 SOUR @SPLU7@
+1 SOUR @SPLS1@
 0 @I18@ INDI
 1 NAME Pierre /MULLER/
 2 GIVN Pierre
@@ -1895,6 +1902,8 @@
 2 CONC 5 avant tout rapprochement.
 1 SOUR @SP1@
 1 SOUR @SP15@
+1 SOUR @SPLU6@
+1 SOUR @SPLU5@
 0 @I35@ INDI
 1 NAME Catherine /EGLESS/
 2 GIVN Catherine
@@ -1903,11 +1912,14 @@
 1 DEAT
 2 DATE 16 FEB 1866
 2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SPLU7@
 1 FAMS @F17@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Piste distincte chez Rupp, Claude Alexandre Müller, né en 1777, et Marie Catherine Egless, mariés en 1821. Contrôler la naissance de leur fille présumée Anna Maria à Sarrelouis vers 1825 avant tout rapprochement.
 1 SOUR @SP1@
 1 SOUR @SP15@
+1 SOUR @SPLU7@
+1 SOUR @SPLU5@
 0 @I36@ INDI
 1 NAME François /MULLER/
 2 GIVN François
@@ -52162,17 +52174,27 @@
 2 DATE 3 JAN 1786
 2 PLAC Valognes
 2 SOUR @SSAL31@
-2 SOUR @SSAL29@
+2 SOUR @SGOU18@
+2 SOUR @SGOU19@
+2 SOUR @SGOU20@
 1 DEAT
-2 DATE 5 MAY 1860
+2 DATE 1860
 2 PLAC Rosselange
 2 SOUR @SSAL31@
-2 SOUR @SSAL29@
+2 SOUR @SGOU19@
+2 SOUR @SGOU20@
+1 FAMC @F968301@
+2 STAT challenged
 1 FAMS @F960087@
-1 NOTE L’acte de décès de son fils la nomme Louise Charlotte Nicole Goussier. Son premier prénom est Charlotte chez Philippe Pillet, qui la dit fille de Pierre Marie Goussier, officier au régiment de la Reine.
+1 NOTE Louise Charlotte Nicole dans le décès de son fils. Roger Ladrat renvoie au baptême de Valognes et au mariage du 7 mai 1810 à Thionville. Pour son décès à Rosselange, laureu indique le 5 février 1860, Pillet et sichel57 le 5 mai
+2 CONC . Les deux dates restent à vérifier.
 1 SOUR @SSAL31@
 1 SOUR @SSAL29@
 1 SOUR @SPLG4@
+1 SOUR @SGOU18@
+1 SOUR @SGOU19@
+1 SOUR @SGOU20@
+1 SOUR @SGOU1@
 0 @I960363@ INDI
 1 NAME Christophe /MICHEL/
 2 GIVN Christophe
@@ -52195,6 +52217,8 @@
 2 DATE 24 JUL 1821
 2 PLAC Rosselange
 2 SOUR @SSAL30@
+2 SOUR @SPLG4@
+2 SOUR @SROS61@
 1 DEAT
 2 DATE 13 APR 1890
 2 PLAC Rosselange
@@ -52204,12 +52228,14 @@
 2 SOUR @SPLG5@
 1 FAMC @F960087@
 1 FAMS @F960088@
-1 NOTE Louis déclare la mort de son père le 15 avril 1890. Le décès a eu lieu le 13 à 20 h. Jacques Charles, époux de Gertrude Pieper, est fils de Jacques Michel et de Louise Charlotte Nicole Goussier. L’acte lui donne 69 ans, contre 6
-2 CONC 8 si la date de naissance proposée est exacte. Sans profession dans cet acte, il est dit ouvrier aux forges dans celui de sa fille.
+1 NOTE Son fils Louis déclare le décès. L’acte n° 9 du 15 avril 1890 le dit né à Rosselange et mort le 13 à 20 h. Il nomme Gertrude Pieper, son épouse, Jacques Michel et Louise Charlotte Nicole Goussier, ses parents décédés. Pour l
+2 CONC e 24 juillet 1821, laureu indique Boulange, Philippe Pillet Rosselange. L’acte de décès donne 69 ans, contre 68 si cette date de naissance est exacte. Sans profession à son décès, il est dit ouvrier aux forges dans celui de sa fil
+2 CONC le.
 1 SOUR @SSAL30@
 1 SOUR @SSAL28@
 1 SOUR @SPLG4@
 1 SOUR @SPLG5@
+1 SOUR @SROS61@
 0 @I960365@ INDI
 1 NAME Félix /MICHEL/
 2 GIVN Félix
@@ -52259,6 +52285,8 @@
 2 SOUR @SSAL32@
 2 SOUR @SSAL28@
 1 FAMC @F960088@
+2 STAT challenged
+1 FAMS @F968101@
 1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
 1 SOUR @SSAL32@
 1 SOUR @SSAL28@
@@ -52297,6 +52325,8 @@
 2 SOUR @SSAL36@
 2 SOUR @SSAL28@
 1 FAMC @F960088@
+2 STAT challenged
+1 FAMS @F968104@
 1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
 1 SOUR @SSAL36@
 1 SOUR @SSAL28@
@@ -52306,14 +52336,21 @@
 2 SURN MICHEL
 1 SEX M
 1 BIRT
-2 DATE 1855
-2 SOUR @SSAL28@
+2 DATE 23 NOV 1855
+2 PLAC Rosselange
+2 SOUR @SROS49@
+2 SOUR @SROS59@
 1 DEAT
-2 DATE 1861
-2 SOUR @SSAL28@
+2 DATE 3 JUN 1861
+2 PLAC Rosselange
+2 SOUR @SROS49@
+2 SOUR @SROS59@
 1 FAMC @F960088@
-1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+2 STAT challenged
+1 NOTE Hyacinthe chez laureu et Hyancinthe chez Philippe Pillet. Les deux arbres le donnent pour fils de Jacques Charles Michel et Gertrude Pieper. Actes à vérifier.
 1 SOUR @SSAL28@
+1 SOUR @SROS49@
+1 SOUR @SROS59@
 0 @I960372@ INDI
 1 NAME Louis Charles /MICHEL/
 2 GIVN Louis Charles
@@ -52330,6 +52367,8 @@
 2 SOUR @SSAL37@
 2 SOUR @SSAL28@
 1 FAMC @F960088@
+2 STAT challenged
+1 FAMS @F968105@
 1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
 1 SOUR @SSAL37@
 1 SOUR @SSAL28@
@@ -52349,6 +52388,7 @@
 2 SOUR @SSAL33@
 2 SOUR @SSAL28@
 1 FAMC @F960088@
+2 STAT challenged
 1 FAMS @F960089@
 1 NOTE Elle porte le prénom de son arrière-grand-mère Apolline Kreutzer, morte à Sarrelouis en 1813.
 1 SOUR @SSAL33@
@@ -52369,6 +52409,7 @@
 2 SOUR @SSAL38@
 2 SOUR @SSAL28@
 1 FAMC @F960088@
+2 STAT challenged
 1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
 1 SOUR @SSAL38@
 1 SOUR @SSAL28@
@@ -52381,30 +52422,41 @@
 2 DATE 13 JAN 1865
 2 PLAC Rosselange
 2 SOUR @SSAL39@
-2 SOUR @SSAL28@
+2 SOUR @SROS62@
 1 DEAT
 2 DATE 5 AUG 1920
 2 PLAC Rosselange
 2 SOUR @SSAL39@
-2 SOUR @SSAL28@
+2 SOUR @SROS62@
 1 FAMC @F960088@
-1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+2 STAT challenged
+1 FAMS @F968106@
+1 NOTE Deux arbres situent son mariage avec Marie Marguerite Jacquin à Rombas le 2 mai 1892. Confirmer sa filiation et celle de ses quatre enfants à partir des actes.
 1 SOUR @SSAL39@
 1 SOUR @SSAL28@
+1 SOUR @SROS62@
+1 SOUR @SROS40@
 0 @I960376@ INDI
 1 NAME Charles Louis /MICHEL/
 2 GIVN Charles Louis
 2 SURN MICHEL
 1 SEX M
 1 BIRT
-2 DATE 1869
-2 SOUR @SSAL28@
+2 DATE 10 NOV 1869
+2 PLAC Rosselange
+2 SOUR @SROS50@
+2 SOUR @SROS60@
 1 DEAT
-2 DATE 1875
-2 SOUR @SSAL28@
+2 DATE DEC 1875
+2 PLAC Rosselange
+2 SOUR @SROS50@
+2 SOUR @SROS60@
 1 FAMC @F960088@
-1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+2 STAT challenged
+1 NOTE À distinguer de Louis Charles, né en 1857. Philippe Pillet donne un décès le 8 décembre 1875 et laureu le 28. Chercher les deux jours à Rosselange.
 1 SOUR @SSAL28@
+1 SOUR @SROS50@
+1 SOUR @SROS60@
 0 @I960377@ INDI
 1 NAME Marie Caroline /MICHEL/
 2 GIVN Marie Caroline
@@ -52416,6 +52468,8 @@
 2 SOUR @SSAL40@
 2 SOUR @SSAL28@
 1 FAMC @F960088@
+2 STAT challenged
+1 FAMS @F968111@
 1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
 1 SOUR @SSAL40@
 1 SOUR @SSAL28@
@@ -52425,52 +52479,73 @@
 2 SURN MANGENOT
 1 SEX M
 1 BIRT
-2 DATE 1858
-2 SOUR @SSAL33@
-2 SOUR @SSAL34@
+2 DATE 17 NOV 1858
+2 PLAC Rosselange
+2 SOUR @SROS48@
 1 DEAT
-2 DATE 1918
-2 SOUR @SSAL33@
-2 SOUR @SSAL34@
+2 DATE 27 JUN 1918
+2 PLAC Rosselange
+2 SOUR @SROS48@
 1 FAMS @F960089@
+1 NOTE Époux présumé d’Appoline Michel. Dates données par Philippe Pillet.
 1 SOUR @SSAL33@
 1 SOUR @SSAL34@
+1 SOUR @SROS48@
 0 @I960379@ INDI
 1 NAME Ernest Constant /MANGENOT/
 2 GIVN Ernest Constant
 2 SURN MANGENOT
 1 SEX M
 1 BIRT
-2 DATE 1886
-2 SOUR @SSAL33@
+2 DATE 31 AUG 1886
+2 PLAC Rosselange
+2 SOUR @SROS45@
 1 DEAT
-2 DATE 1964
-2 SOUR @SSAL33@
+2 DATE 25 DEC 1964
+2 PLAC Fameck
+2 SOUR @SROS45@
+1 OCCU Menuisier
+2 SOUR @SROS45@
 1 FAMC @F960089@
+2 STAT challenged
+1 FAMS @F968108@
+1 NOTE Selon Philippe Pillet, mariage à Fameck le 28 novembre 1911 avec Marie Anne Schwenck. Actes à vérifier.
 1 SOUR @SSAL33@
+1 SOUR @SROS45@
 0 @I960380@ INDI
 1 NAME François /MANGENOT/
 2 GIVN François
 2 SURN MANGENOT
 1 SEX M
 1 BIRT
-2 DATE 1888
-2 SOUR @SSAL33@
+2 DATE 23 MAR 1888
+2 PLAC Rosselange
+2 SOUR @SROS47@
 1 FAMC @F960089@
+2 STAT challenged
+1 FAMS @F968110@
+1 NOTE Mariage proposé à Fontoy le 2 février 1914 avec Pauline Julienne Donnen.
 1 SOUR @SSAL33@
+1 SOUR @SROS47@
 0 @I960381@ INDI
 1 NAME Ernestine Marie Louise /MANGENOT/
 2 GIVN Ernestine Marie Louise
 2 SURN MANGENOT
 1 SEX F
 1 BIRT
-2 DATE 1890
-2 SOUR @SSAL33@
+2 DATE 21 SEP 1890
+2 PLAC Rosselange
+2 SOUR @SROS46@
 1 DEAT
-2 DATE 1971
-2 SOUR @SSAL33@
+2 DATE 13 MAY 1971
+2 PLAC Dieuze
+2 SOUR @SROS46@
 1 FAMC @F960089@
+2 STAT challenged
+1 FAMS @F968109@
+1 NOTE Philippe Pillet la dit mariée à Rosselange le 25 juillet 1911 avec Marie Louis René About. Le décès reste à contrôler dans le registre de Dieuze.
 1 SOUR @SSAL33@
+1 SOUR @SROS46@
 0 @I960382@ INDI
 1 NAME Félix /MANGENOT/
 2 GIVN Félix
@@ -54255,26 +54330,26 @@
 1 BIRT
 2 DATE 12 FEB 1856
 2 PLAC Saarlouis, Sarre, Allemagne
-2 SOUR @SPMH45@
 2 SOUR @SPMH46@
-2 SOUR @SPMH48@
 1 DEAT
 2 DATE 12 JAN 1938
 2 PLAC Saarlouis, Sarre, Allemagne
-2 SOUR @SPMH45@
 2 SOUR @SPMH46@
-2 SOUR @SPMH48@
 1 OCCU Commerçant
-2 SOUR @SPMH45@
 2 SOUR @SPMH46@
 2 SOUR @SPMH48@
 1 FAMC @F8@
 2 STAT challenged
 1 FAMS @F902108@
-1 NOTE Louis en français. La maison de Sarrelouis donne le nom de Ludwig Pieper et la date de 1885. Le rattachement à la fratrie d’Auguste est proposé par sichel57 et reste à vérifier sur acte.
+1 NOTE La maison Pieper cite Ludwig et la date de 1885. L’annuaire de 1911 donne un Louis Pieper au 2 Schlächterstraße et celui de 1927 un Ludwig Pieper au 4 General-Wildstraße. Identité à vérifier, de même que la fraternité avec Augu
+2 CONC ste proposée par sichel57.
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
 1 SOUR @SPMH48@
+1 SOUR @SPLU1@
+1 SOUR @SPLU2@
+1 SOUR @SPLU3@
+1 SOUR @SPLU4@
 0 @I902122@ INDI
 1 NAME Johanna /FUHRMANN/
 2 GIVN Johanna
@@ -55442,6 +55517,1163 @@
 1 FAMS @F966120@
 1 NOTE Veuve de Louis Émile Poirier et domiciliée à Beaune en juin 1934.
 1 SOUR @SMZMPARIS@
+0 @I968001@ INDI
+1 NAME Anne Marie Marguerite Augustine /SCHMIT/
+2 GIVN Anne Marie Marguerite Augustine
+2 SURN SCHMIT
+1 SEX F
+1 BIRT
+2 DATE 20 DEC 1852
+2 PLAC Rombas
+2 SOUR @SROS1@
+1 DEAT
+2 DATE 30 JAN 1929
+2 PLAC Metz
+2 SOUR @SROS1@
+1 FAMS @F968101@
+1 NOTE Union indiquée par Philippe Pillet, à confirmer.
+1 SOUR @SROS1@
+1 SOUR @SSAL32@
+0 @I968002@ INDI
+1 NAME Maria Julie Valérie /MICHEL/
+2 GIVN Maria Julie Valérie
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 27 AUG 1884
+2 PLAC Rombas
+2 SOUR @SROS63@
+2 SOUR @SROS65@
+1 DEAT
+2 DATE 23 JAN 1945
+2 PLAC Ravensbrück, Allemagne
+2 SOUR @SROS63@
+2 SOUR @SROS65@
+1 FAMC @F968101@
+2 STAT challenged
+1 FAMS @F968102@
+1 NOTE Marie Kieffer née Michel dans l’arrêté, Maria Julie Valérie chez Philippe Pillet. Le Service historique de la Défense et le Journal officiel concordent sur le 27 août 1884 et le 23 janvier 1945. Les variantes du 25 août et du 2
+2 CONC 3 mars sont écartées. Fille présumée de Félix Auguste Michel et d’Anne Schmit. Une autre enfant porte les mêmes prénoms en 1889.
+1 SOUR @SROS2@
+1 SOUR @SSAL32@
+1 SOUR @SROS1@
+1 SOUR @SROS63@
+1 SOUR @SROS65@
+1 SOUR @SROS72@
+1 SOUR @SROS68@
+1 SOUR @SROS69@
+1 SOUR @SROS70@
+0 @I968003@ INDI
+1 NAME Marie Félicie /MICHEL/
+2 GIVN Marie Félicie
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 20 APR 1886
+2 PLAC Rombas
+2 SOUR @SROS3@
+1 DEAT
+2 DATE 13 MAY 1927
+2 PLAC Audun-le-Tiche
+2 SOUR @SROS3@
+1 FAMC @F968101@
+2 STAT challenged
+1 FAMS @F968103@
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 SOUR @SROS3@
+1 SOUR @SSAL32@
+1 SOUR @SROS1@
+0 @I968004@ INDI
+1 NAME Marie Julie Valérie /MICHEL/
+2 GIVN Marie Julie Valérie
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 17 OCT 1889
+2 PLAC Rombas
+2 SOUR @SROS4@
+1 DEAT
+2 DATE 26 MAR 1892
+2 PLAC Rombas
+2 SOUR @SROS4@
+1 FAMC @F968101@
+2 STAT challenged
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 SOUR @SROS4@
+1 SOUR @SSAL32@
+1 SOUR @SROS1@
+0 @I968005@ INDI
+1 NAME Valérie /MICHEL/
+2 GIVN Valérie
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 21 DEC 1892
+2 PLAC Rombas
+2 SOUR @SROS5@
+1 FAMC @F968101@
+2 STAT challenged
+1 NOTE Pillet donne une naissance en décembre 1892 puis un mariage avec Henri Jacquin le 25 janvier 1921 à Metz. À confirmer.
+1 SOUR @SROS5@
+1 SOUR @SSAL32@
+1 SOUR @SROS1@
+0 @I968006@ INDI
+1 NAME Stanislas Lucien /KIEFFER/
+2 GIVN Stanislas Lucien
+2 SURN KIEFFER
+1 SEX M
+1 BIRT
+2 DATE 15 APR 1882
+2 PLAC Metz
+2 SOUR @SROS64@
+2 SOUR @SROS65@
+1 DEAT
+2 DATE 13 FEB 1945
+2 PLAC Dachau, Allemagne
+2 SOUR @SROS64@
+2 SOUR @SROS65@
+1 EVEN
+2 DATE 22 JAN 1944
+2 PLAC Natzweiler-Struthof, Bas-Rhin, France
+2 SOUR @SROS66@
+2 SOUR @SROS67@
+2 TYPE Immatriculation au camp de Natzweiler
+2 NOTE Matricule 7078 sous le prénom Lucien.
+1 FAMS @F968102@
+1 NOTE Stanislas au Service historique de la Défense, Stanislas Lucien dans le Journal officiel. Le Livre-Mémorial donne Lucien, matricule 7078 le 22 janvier 1944 à Natzweiler, avec les mêmes dates de naissance et de décès. Mariage à Rom
+2 CONC bas selon Philippe Pillet.
+1 SOUR @SROS6@
+1 SOUR @SROS2@
+1 SOUR @SROS64@
+1 SOUR @SROS65@
+1 SOUR @SROS72@
+1 SOUR @SROS66@
+1 SOUR @SROS67@
+0 @I968007@ INDI
+1 NAME Marcel Mathias Augustin /KIEFFER/
+2 GIVN Marcel Mathias Augustin
+2 SURN KIEFFER
+1 SEX M
+1 BIRT
+2 DATE 7 NOV 1907
+2 PLAC Château-Salins
+2 SOUR @SROS55@
+1 DEAT
+2 DATE 1 DEC 1987
+2 PLAC Nice
+2 SOUR @SROS55@
+1 FAMC @F968102@
+2 STAT challenged
+1 NOTE Décès à Nice n° 5549. La filiation vient de Philippe Pillet.
+1 SOUR @SROS7@
+1 SOUR @SROS2@
+1 SOUR @SROS6@
+1 SOUR @SROS55@
+1 SOUR @SROS69@
+1 SOUR @SROS70@
+0 @I968008@ INDI
+1 NAME Robert Marie Louis /KIEFFER/
+2 GIVN Robert Marie Louis
+2 SURN KIEFFER
+1 SEX M
+1 BIRT
+2 DATE 5 MAY 1909
+2 PLAC Rombas
+2 SOUR @SROS8@
+1 DEAT
+2 DATE 17 JAN 1967
+2 PLAC Metz
+2 SOUR @SROS8@
+1 FAMC @F968102@
+2 STAT challenged
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 SOUR @SROS8@
+1 SOUR @SROS2@
+1 SOUR @SROS6@
+1 SOUR @SROS69@
+1 SOUR @SROS70@
+0 @I968009@ INDI
+1 NAME Laurent Conrad /EFFLING/
+2 GIVN Laurent Conrad
+2 SURN EFFLING
+1 SEX M
+1 BIRT
+2 DATE 11 JUL 1867
+2 PLAC Eselborn, Luxembourg
+2 SOUR @SROS9@
+1 DEAT
+2 DATE 3 MAY 1936
+2 PLAC Metz
+2 SOUR @SROS9@
+1 OCCU Hôtelier
+2 SOUR @SROS9@
+1 FAMS @F968103@
+1 NOTE Philippe Pillet situe un premier mariage avec Marie Malassé en 1892.
+1 SOUR @SROS9@
+1 SOUR @SROS3@
+0 @I968010@ INDI
+1 NAME Raymond Lucien Nicolas Joseph /EFFLING/
+2 GIVN Raymond Lucien Nicolas Joseph
+2 SURN EFFLING
+1 SEX M
+1 BIRT
+2 DATE 16 JAN 1917
+2 PLAC Rombas
+2 SOUR @SROS57@
+1 DEAT
+2 DATE 17 AUG 1993
+2 PLAC Épinal
+2 SOUR @SROS57@
+1 OCCU Pâtissier, confiseur et cafetier
+2 SOUR @SROS10@
+1 FAMC @F968103@
+2 STAT challenged
+1 NOTE Décès à Épinal n° 574. La filiation vient de Philippe Pillet.
+1 SOUR @SROS10@
+1 SOUR @SROS3@
+1 SOUR @SROS9@
+1 SOUR @SROS57@
+0 @I968011@ INDI
+1 NAME Jean Pierre Léandre /GURY/
+2 GIVN Jean Pierre Léandre
+2 SURN GURY
+1 SEX M
+1 BIRT
+2 DATE 29 JUL 1856
+2 PLAC Rosselange
+2 SOUR @SROS11@
+1 DEAT
+2 DATE 16 SEP 1905
+2 PLAC Rosselange
+2 SOUR @SROS11@
+1 FAMS @F968104@
+1 NOTE Union indiquée par Philippe Pillet, à confirmer.
+1 SOUR @SROS11@
+1 SOUR @SSAL36@
+0 @I968012@ INDI
+1 NAME Jules /GURY/
+2 GIVN Jules
+2 SURN GURY
+1 SEX M
+1 BIRT
+2 DATE 15 MAR 1879
+2 PLAC Rosselange
+2 SOUR @SROS12@
+1 DEAT
+2 DATE 26 AUG 1957
+2 PLAC Moyeuvre-Grande
+2 SOUR @SROS12@
+1 FAMC @F968104@
+2 STAT challenged
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 SOUR @SROS12@
+1 SOUR @SSAL36@
+1 SOUR @SROS11@
+0 @I968013@ INDI
+1 NAME Marie Anne Augustine /SOUCHIER/
+2 GIVN Marie Anne Augustine
+2 SURN SOUCHIER
+1 SEX F
+1 BIRT
+2 DATE 14 JUL 1863
+2 PLAC Rosselange
+2 SOUR @SROS13@
+1 FAMS @F968105@
+1 NOTE Union indiquée par Philippe Pillet, à confirmer.
+1 SOUR @SROS13@
+1 SOUR @SSAL37@
+0 @I968014@ INDI
+1 NAME Pauline /MICHEL/
+2 GIVN Pauline
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 13 JUN 1885
+2 PLAC Rosselange
+2 SOUR @SROS14@
+1 DEAT
+2 DATE 24 APR 1970
+2 PLAC Rosselange
+2 SOUR @SROS14@
+1 FAMC @F968105@
+2 STAT challenged
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 SOUR @SROS14@
+1 SOUR @SSAL37@
+1 SOUR @SROS13@
+0 @I968015@ INDI
+1 NAME Jules /MICHEL/
+2 GIVN Jules
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 14 JAN 1887
+2 PLAC Rosselange
+2 SOUR @SROS15@
+1 DEAT
+2 DATE 5 JUN 1948
+2 PLAC Rosselange
+2 SOUR @SROS15@
+1 FAMC @F968105@
+2 STAT challenged
+1 FAMS @F968112@
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 SOUR @SROS15@
+1 SOUR @SSAL37@
+1 SOUR @SROS13@
+0 @I968016@ INDI
+1 NAME Caroline /MICHEL/
+2 GIVN Caroline
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 22 JAN 1889
+2 PLAC Rosselange
+2 SOUR @SROS16@
+1 DEAT
+2 DATE 29 JUN 1959
+2 PLAC Metz
+2 SOUR @SROS16@
+1 FAMC @F968105@
+2 STAT challenged
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 SOUR @SROS16@
+1 SOUR @SSAL37@
+1 SOUR @SROS13@
+0 @I968017@ INDI
+1 NAME Félix /MICHEL/
+2 GIVN Félix
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 21 NOV 1894
+2 PLAC Rosselange
+2 SOUR @SROS17@
+1 DEAT
+2 DATE 3 JAN 1895
+2 PLAC Rosselange
+2 SOUR @SROS17@
+1 FAMC @F968105@
+2 STAT challenged
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 SOUR @SROS17@
+1 SOUR @SSAL37@
+1 SOUR @SROS13@
+0 @I968018@ INDI
+1 NAME Charles /MICHEL/
+2 GIVN Charles
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 9 JUN 1900
+2 PLAC Rosselange
+2 SOUR @SROS18@
+1 DEAT
+2 DATE 9 JUL 1953
+2 PLAC Joeuf
+2 SOUR @SROS18@
+1 FAMC @F968105@
+2 STAT challenged
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 SOUR @SROS18@
+1 SOUR @SSAL37@
+1 SOUR @SROS13@
+0 @I968019@ INDI
+1 NAME Catherine /BRIESTIEL/
+2 GIVN Catherine
+2 SURN BRIESTIEL
+1 SEX F
+1 BIRT
+2 DATE 17 FEB 1897
+2 PLAC Rombas
+2 SOUR @SROS71@
+1 DEAT
+2 DATE 6 OCT 1975
+2 PLAC Brumath
+2 SOUR @SROS71@
+1 FAMS @F968112@
+1 NOTE Briestiel dans le fichier Insee, décès n° 189 à Brumath. Philippe Pillet écrit Bristiel et la dit épouse de Jules Michel. Les dates et les lieux de naissance et de décès concordent.
+1 SOUR @SROS19@
+1 SOUR @SROS15@
+1 SOUR @SROS71@
+0 @I968020@ INDI
+1 NAME Marie Marguerite /JACQUIN/
+2 GIVN Marie Marguerite
+2 SURN JACQUIN
+1 SEX F
+1 BIRT
+2 DATE 29 AUG 1870
+2 PLAC Rombas
+2 SOUR @SROS20@
+1 FAMS @F968106@
+1 NOTE Laureu hésite entre 1957 et 1958 pour son décès. Date à vérifier.
+1 SOUR @SROS20@
+1 SOUR @SSAL39@
+1 SOUR @SROS40@
+0 @I968021@ INDI
+1 NAME Jules Lucien /MICHEL/
+2 GIVN Jules Lucien
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 5 NOV 1893
+2 PLAC Rosselange
+2 SOUR @SROS21@
+1 DEAT
+2 DATE 20 JUL 1905
+2 PLAC Rosselange
+2 SOUR @SROS21@
+1 FAMC @F968106@
+2 STAT challenged
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 SOUR @SROS21@
+1 SOUR @SSAL39@
+1 SOUR @SROS20@
+1 SOUR @SROS41@
+0 @I968022@ INDI
+1 NAME Eugénie /MICHEL/
+2 GIVN Eugénie
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 7 JAN 1898
+2 PLAC Rosselange
+2 SOUR @SROS54@
+1 DEAT
+2 DATE 2 MAY 1984
+2 PLAC Moyeuvre-Grande
+2 SOUR @SROS54@
+1 FAMC @F968106@
+2 STAT challenged
+1 NOTE Décès n° 51 à Moyeuvre-Grande. Filiation attribuée par deux arbres.
+1 SOUR @SROS22@
+1 SOUR @SSAL39@
+1 SOUR @SROS20@
+1 SOUR @SROS42@
+1 SOUR @SROS54@
+0 @I968023@ INDI
+1 NAME Ernest /MICHEL/
+2 GIVN Ernest
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 15 DEC 1899
+2 PLAC Rosselange
+2 SOUR @SROS53@
+1 DEAT
+2 DATE 14 MAR 1976
+2 PLAC Marly
+2 SOUR @SROS53@
+1 FAMC @F968106@
+2 STAT challenged
+1 FAMS @F968107@
+1 NOTE Décès à Marly n° 10. Les deux pages de la table du mariage n° 1 de Riche ne donnent pas les parents.
+1 SOUR @SROS23@
+1 SOUR @SSAL39@
+1 SOUR @SROS20@
+1 SOUR @SROS43@
+1 SOUR @SROS51@
+1 SOUR @SROS53@
+0 @I968024@ INDI
+1 NAME Marie Émilienne /MICHEL/
+2 GIVN Marie Émilienne
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 27 JAN 1902
+2 PLAC Rosselange
+2 SOUR @SROS24@
+1 DEAT
+2 DATE 3 JUN 1931
+2 PLAC Rosselange
+2 SOUR @SROS24@
+1 OCCU Religieuse
+2 SOUR @SROS24@
+2 SOUR @SROS44@
+1 FAMC @F968106@
+2 STAT challenged
+1 NOTE Deux arbres la disent religieuse et fille de François Charles Michel et Marie Marguerite Jacquin.
+1 SOUR @SROS24@
+1 SOUR @SSAL39@
+1 SOUR @SROS20@
+1 SOUR @SROS44@
+0 @I968025@ INDI
+1 RESN privacy
+1 NAME Marie Thérèse Caroline /GRUNWALD/
+2 GIVN Marie Thérèse Caroline
+2 SURN GRUNWALD
+1 SEX F
+1 FAMS @F968107@
+1 NOTE Marie Thérèse Caroline sur la table de mariage de Riche. Pour le 22 août 1899 à Riche et le 19 avril 1984 à Metz, dates avancées par laureu, l’Insee donne Marie Henriette Rosaline Grunwald, décès n° 748. Il faut comparer les a
+2 CONC ctes avant de retenir ces dates.
+1 SOUR @SROS25@
+1 SOUR @SROS43@
+1 SOUR @SROS51@
+1 SOUR @SROS52@
+1 SOUR @SROS54@
+0 @I968026@ INDI
+1 NAME Marie Anne /SCHWENCK/
+2 GIVN Marie Anne
+2 SURN SCHWENCK
+1 SEX F
+1 BIRT
+2 DATE 3 JUL 1888
+2 PLAC Fameck
+2 SOUR @SROS26@
+1 DEAT
+2 DATE 8 APR 1961
+2 PLAC Fameck
+2 SOUR @SROS26@
+1 FAMS @F968108@
+1 NOTE Union indiquée par Philippe Pillet, à confirmer.
+1 SOUR @SROS26@
+1 SOUR @SROS45@
+0 @I968027@ INDI
+1 NAME François Paul /MANGENOT/
+2 GIVN François Paul
+2 SURN MANGENOT
+1 SEX M
+1 BIRT
+2 DATE 4 FEB 1915
+2 PLAC Fameck
+2 SOUR @SROS56@
+1 DEAT
+2 DATE 12 OCT 1988
+2 PLAC Melun
+2 SOUR @SROS56@
+1 FAMC @F968108@
+2 STAT challenged
+1 NOTE Décès à Melun n° 320. La filiation vient de l’arbre de Philippe Pillet.
+1 SOUR @SROS27@
+1 SOUR @SROS45@
+1 SOUR @SROS26@
+1 SOUR @SROS56@
+0 @I968028@ INDI
+1 NAME Marie Louis René /ABOUT/
+2 GIVN Marie Louis René
+2 SURN ABOUT
+1 SEX M
+1 BIRT
+2 DATE 4 APR 1882
+2 PLAC Conthil
+2 SOUR @SROS28@
+1 DEAT
+2 DATE 10 JAN 1925
+2 PLAC Dieuze
+2 SOUR @SROS28@
+1 OCCU Quincaillier
+2 SOUR @SROS28@
+1 FAMS @F968109@
+1 NOTE Union indiquée par Philippe Pillet, à confirmer.
+1 SOUR @SROS28@
+1 SOUR @SROS46@
+0 @I968029@ INDI
+1 NAME Pauline Julienne /DONNEN/
+2 GIVN Pauline Julienne
+2 SURN DONNEN
+1 SEX F
+1 BIRT
+2 DATE 21 APR 1894
+2 PLAC Fontoy
+2 SOUR @SROS58@
+1 DEAT
+2 DATE 26 NOV 1973
+2 PLAC Villerupt
+2 SOUR @SROS58@
+1 FAMS @F968110@
+1 NOTE Insee, décès n° 70 à Villerupt le 26 novembre 1973. Philippe Pillet donne le 23.
+1 SOUR @SROS29@
+1 SOUR @SROS47@
+1 SOUR @SROS58@
+0 @I968030@ INDI
+1 NAME Joseph Ludovic /ARTISSON/
+2 GIVN Joseph Ludovic
+2 SURN ARTISSON
+1 SEX M
+1 BIRT
+2 DATE 14 JUN 1868
+2 PLAC Rosselange
+2 SOUR @SROS30@
+1 DEAT
+2 DATE 15 DEC 1948
+2 PLAC Rosselange
+2 SOUR @SROS30@
+1 FAMS @F968111@
+1 NOTE Union indiquée par Philippe Pillet, à confirmer.
+1 SOUR @SROS30@
+1 SOUR @SSAL40@
+0 @I968031@ INDI
+1 NAME Alfred /ARTISSON/
+2 GIVN Alfred
+2 SURN ARTISSON
+1 SEX M
+1 BIRT
+2 DATE 14 FEB 1895
+2 PLAC Rosselange
+2 SOUR @SROS31@
+1 DEAT
+2 DATE 28 SEP 1963
+2 PLAC Rosselange
+2 SOUR @SROS31@
+1 OCCU Ouvrier aux forges
+2 SOUR @SROS31@
+1 FAMC @F968111@
+2 STAT challenged
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 SOUR @SROS31@
+1 SOUR @SSAL40@
+1 SOUR @SROS30@
+0 @I968032@ INDI
+1 NAME Marie Marguerite /MICHEL/
+2 GIVN Marie Marguerite
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 29 APR 1924
+2 PLAC Rosselange
+2 SOUR @SROS32@
+1 DEAT
+2 DATE 1 OCT 1988
+2 PLAC Schweighouse-sur-Moder
+2 SOUR @SROS32@
+1 FAMC @F968112@
+2 STAT challenged
+1 NOTE Filiation et dates proposées par Philippe Pillet. Le fichier Insee de 1988, lacunaire pour la commune, ne permet pas de confirmer le décès.
+1 SOUR @SROS32@
+1 SOUR @SROS15@
+1 SOUR @SROS19@
+0 @I968201@ INDI
+1 NAME Pierre Marie /GOUSSIER/
+2 GIVN Pierre Marie
+2 SURN GOUSSIER
+1 SEX M
+1 BIRT
+2 DATE 19 NOV 1735
+2 PLAC Châlons-en-Champagne, Marne, France
+2 SOUR @SGOU22@
+2 SOUR @SGOU23@
+1 DEAT
+2 DATE 1 MAR 1789
+2 PLAC Valognes
+2 SOUR @SGOU21@
+2 SOUR @SGOU22@
+1 OCCU Quartier-maître trésorier au régiment de la Reine selon les arbres
+2 SOUR @SGOU22@
+1 FAMC @F968302@
+2 STAT challenged
+1 FAMS @F968301@
+1 NOTE Goussiez dans le relevé du mariage. Les arbres donnent Saint-Alpin pour le baptême, le 21 novembre selon sichel57. Le relevé de m1803 cite Pierre Goussier et Marie Anne Charlier comme parrain et marraine. Roger Ladrat situe son inhuma
+2 CONC tion le 3 mars 1789 à Valognes.
+1 SOUR @SGOU1@
+1 SOUR @SGOU21@
+1 SOUR @SGOU22@
+1 SOUR @SGOU23@
+1 SOUR @SGOU18@
+1 SOUR @SGOU2@
+0 @I968202@ INDI
+1 NAME Anne Marie /HENTZ/
+2 GIVN Anne Marie
+2 SURN HENTZ
+1 SEX F
+1 BIRT
+2 DATE 6 AUG 1760
+2 PLAC Thionville
+2 SOUR @SGOU39@
+2 SOUR @SGOU4@
+2 SOUR @SGOU24@
+1 DEAT
+2 DATE 19 JAN 1821
+2 PLAC Thionville
+2 SOUR @SGOU24@
+2 SOUR @SGOU25@
+1 FAMC @F968303@
+2 STAT challenged
+1 FAMS @F968301@
+1 FAMS @F968308@
+1 FAMS @F968309@
+1 NOTE Anne à Paris et à Metz. Le relevé de Thionville et la lecture de son acte de naissance lors du mariage à Metz concordent sur le 6 août, contre le 10 chez sichel57. Sa mère est appelée Boeyer dans le relevé, Bayer aux mariages
+2 CONC . À Paris, la table la dit veuve de Pierre Marie Goussier. Elle épouse Louis François Demorlant le 3 mars 1794, divorce le 24 mars 1795 et se remarie à Metz le 27 janvier 1797 avec Jean Baptiste Vincent Cyprien Poinsignon.
+1 SOUR @SGOU1@
+1 SOUR @SGOU4@
+1 SOUR @SGOU24@
+1 SOUR @SGOU25@
+1 SOUR @SGOU2@
+1 SOUR @SGOU41@
+1 SOUR @SGOU43@
+1 SOUR @SGOU51@
+1 SOUR @SGOU44@
+1 SOUR @SGOU45@
+1 SOUR @SGOU37@
+1 SOUR @SGOU38@
+1 SOUR @SGOU39@
+1 SOUR @SGOU40@
+0 @I968203@ INDI
+1 NAME Louis Charles /GOUSSIER/
+2 GIVN Louis Charles
+2 SURN GOUSSIER
+1 SEX M
+1 BIRT
+2 DATE 20 AUG 1784
+2 PLAC Reims, Marne, France
+2 SOUR @SGOU26@
+2 SOUR @SGOU27@
+1 DEAT
+2 DATE 7 JUN 1849
+2 PLAC Le Bourget, Seine-Saint-Denis, France
+2 SOUR @SGOU26@
+1 OCCU Clerc d’avoué selon sichel57
+2 SOUR @SGOU26@
+1 FAMC @F968301@
+2 STAT challenged
+1 NOTE Frère proposé de Charlotte. Selon sichel57, son père, alors en garnison à Valognes, était absent du baptême à Reims.
+1 SOUR @SGOU26@
+1 SOUR @SGOU27@
+0 @I968204@ INDI
+1 NAME Reine Françoise /GOUSSIER/
+2 GIVN Reine Françoise
+2 SURN GOUSSIER
+1 SEX F
+1 DEAT
+2 DATE 19 AUG 1789
+2 PLAC Thionville
+2 SOUR @SGOU2@
+1 FAMC @F968301@
+2 STAT challenged
+1 NOTE Cinq mois au décès selon le relevé. Les parents portent les noms du couple marié en 1783. Le père présumé était mort en mars. Ni date exacte ni lieu de naissance déduits de cet âge.
+1 SOUR @SGOU2@
+1 SOUR @SGOU1@
+0 @I968205@ INDI
+1 NAME Charles /GOUSSIER/
+2 GIVN Charles
+2 SURN GOUSSIER
+1 SEX M
+1 BIRT
+2 DATE ABT 1712
+2 SOUR @SGOU28@
+2 SOUR @SGOU35@
+1 DEAT
+2 DATE 19 MAR 1780
+2 PLAC Reims, Marne, France
+2 SOUR @SGOU28@
+2 SOUR @SGOU35@
+1 FAMC @F968304@
+2 STAT challenged
+1 FAMS @F968302@
+1 NOTE Le mariage de Pierre Marie nomme le père Charles. L’identification au marié de Saint-Sulpice et au défunt de Reims est à vérifier.
+1 SOUR @SGOU1@
+1 SOUR @SGOU28@
+1 SOUR @SGOU35@
+0 @I968206@ INDI
+1 NAME Anne Jeanne /LEMOINE/
+2 GIVN Anne Jeanne
+2 SURN LEMOINE
+1 SEX F
+1 BIRT
+2 DATE ABT 1712
+2 SOUR @SGOU29@
+1 DEAT
+2 DATE 11 JUL 1756
+2 PLAC Reims, Marne, France
+2 SOUR @SGOU29@
+2 SOUR @SGOU36@
+1 FAMC @F968305@
+2 STAT challenged
+1 FAMS @F968302@
+1 NOTE Anne Jeanne Lemoine dans le relevé du mariage de Pierre Marie. Jeanne Le Moyne à Châlons selon m1803. Vérifier le rapprochement dans les registres de Saint-Sulpice et Saint-Alpin.
+1 SOUR @SGOU1@
+1 SOUR @SGOU29@
+1 SOUR @SGOU36@
+0 @I968207@ INDI
+1 NAME Nicolas /HENTZ/
+2 GIVN Nicolas
+2 SURN HENTZ
+1 SEX M
+1 BIRT
+2 DATE 5 AUG 1725
+2 PLAC Thionville
+2 SOUR @SGOU30@
+1 DEAT
+2 DATE 22 MAR 1792
+2 PLAC Thionville
+2 SOUR @SGOU30@
+1 FAMC @F968306@
+2 STAT challenged
+1 FAMS @F968303@
+1 NOTE Le marié de 1759 est fils de Nicolas et Anne Marie Vonner. Les dates de naissance et de décès viennent de Philippe Pillet. Le père des enfants de Marie Schlinker porte aussi le nom de Nicolas Hentz.
+1 SOUR @SGOU1@
+1 SOUR @SGOU3@
+1 SOUR @SGOU30@
+1 SOUR @SGOU32@
+0 @I968208@ INDI
+1 RESN privacy
+1 NAME Christine /BAYER/
+2 GIVN Christine
+2 SURN BAYER
+1 SEX F
+1 FAMC @F968307@
+2 STAT challenged
+1 FAMS @F968303@
+1 NOTE Bayer dans les mariages de 1759 et 1783. Les rapprochements avec Boeyer, Beyer et Beier dans les registres des enfants demandent confirmation.
+1 SOUR @SGOU1@
+1 SOUR @SGOU3@
+1 SOUR @SGOU31@
+1 SOUR @SGOU4@
+1 SOUR @SGOU9@
+1 SOUR @SGOU11@
+1 SOUR @SGOU14@
+0 @I968209@ INDI
+1 NAME Mathias /HENTZ/
+2 GIVN Mathias
+2 SURN HENTZ
+1 SEX M
+1 BIRT
+2 DATE 26 JUN 1761
+2 PLAC Thionville
+2 SOUR @SGOU5@
+1 DEAT
+2 DATE 7 FEB 1764
+2 PLAC Thionville
+2 SOUR @SGOU6@
+1 FAMC @F968303@
+2 STAT challenged
+1 NOTE Les prénoms des parents, le patronyme et l’âge concordent. Le relevé de naissance indique le sexe féminin et celui du décès le sexe masculin. La fiche suit provisoirement le décès.
+1 SOUR @SGOU5@
+1 SOUR @SGOU6@
+0 @I968210@ INDI
+1 NAME Jean François Cuny /HENTZ/
+2 GIVN Jean François Cuny
+2 SURN HENTZ
+1 SEX M
+1 BIRT
+2 DATE 4 OCT 1762
+2 PLAC Thionville
+2 SOUR @SGOU7@
+1 DEAT
+2 DATE 10 JAN 1764
+2 PLAC Thionville
+2 SOUR @SGOU8@
+1 FAMC @F968303@
+2 STAT challenged
+1 NOTE Le décès donne quatorze mois. La date de naissance relevée donnerait quinze mois révolus. Les prénoms de l’enfant et des parents concordent.
+1 SOUR @SGOU7@
+1 SOUR @SGOU8@
+0 @I968211@ INDI
+1 NAME Christine /HENTS/
+2 GIVN Christine
+2 SURN HENTS
+1 SEX F
+1 BIRT
+2 DATE 5 DEC 1765
+2 PLAC Thionville
+2 SOUR @SGOU9@
+1 DEAT
+2 DATE 14 APR 1781
+2 PLAC Thionville
+2 SOUR @SGOU10@
+1 FAMC @F968303@
+2 STAT challenged
+1 NOTE Hents à la naissance, Hentz au décès à quinze ans. Les deux relevés nomment la mère Christine Beyer.
+1 SOUR @SGOU9@
+1 SOUR @SGOU10@
+0 @I968212@ INDI
+1 NAME Françoise /HENS/
+2 GIVN Françoise
+2 SURN HENS
+1 SEX F
+1 BIRT
+2 DATE 6 JAN 1767
+2 PLAC Thionville
+2 SOUR @SGOU11@
+1 FAMC @F968303@
+2 STAT challenged
+1 NOTE La mère est appelée Christine Beier dans ce relevé. L’appartenance au foyer de Christine Bayer reste à vérifier.
+1 SOUR @SGOU11@
+0 @I968213@ INDI
+1 NAME Nicolas Joseph /HENS/
+2 GIVN Nicolas Joseph
+2 SURN HENS
+1 SEX M
+1 BIRT
+2 DATE 17 JAN 1768
+2 PLAC Thionville
+2 SOUR @SGOU12@
+1 DEAT
+2 DATE 25 MAR 1768
+2 PLAC Thionville
+2 SOUR @SGOU13@
+1 FAMC @F968303@
+2 STAT challenged
+1 NOTE Les deux relevés nomment Nicolas Hens et Christine Bayer. L’enfant est âgé de deux mois au décès.
+1 SOUR @SGOU12@
+1 SOUR @SGOU13@
+0 @I968214@ INDI
+1 NAME Nicolas /HENTZ/
+2 GIVN Nicolas
+2 SURN HENTZ
+1 SEX M
+1 BIRT
+2 DATE 12 DEC 1772
+2 PLAC Thionville
+2 SOUR @SGOU14@
+1 DEAT
+2 DATE 18 MAR 1778
+2 PLAC Thionville
+2 SOUR @SGOU15@
+1 FAMC @F968303@
+2 STAT challenged
+1 NOTE Christine Boeyer à la naissance, Christine Beyer au décès à cinq ans. Le Nicolas du 26 mai 1773 a pour mère Marie Schlinker.
+1 SOUR @SGOU14@
+1 SOUR @SGOU15@
+1 SOUR @SGOU16@
+0 @I968215@ INDI
+1 RESN privacy
+1 NAME Charles /GOUSSIER/
+2 GIVN Charles
+2 SURN GOUSSIER
+1 SEX M
+1 FAMS @F968304@
+1 NOTE Père présumé de Charles, époux de Jeanne Cordier selon deux arbres.
+1 SOUR @SGOU28@
+1 SOUR @SGOU35@
+0 @I968216@ INDI
+1 RESN privacy
+1 NAME Jeanne /CORDIER/
+2 GIVN Jeanne
+2 SURN CORDIER
+1 SEX F
+1 FAMS @F968304@
+1 NOTE Mère présumée de Charles selon deux arbres.
+1 SOUR @SGOU28@
+1 SOUR @SGOU35@
+0 @I968217@ INDI
+1 NAME Pierre /LEMOINE/
+2 GIVN Pierre
+2 SURN LEMOINE
+1 SEX M
+1 DEAT
+2 DATE 13 JAN 1740
+2 PLAC Châlons-en-Champagne, Marne, France
+2 SOUR @SGOU33@
+1 OCCU Tanneur selon Philippe Pillet
+2 SOUR @SGOU33@
+1 FAMS @F968305@
+1 NOTE Le Moyne chez m1803. L’identification à Pierre Lemoine de Châlons reste à contrôler.
+1 SOUR @SGOU29@
+1 SOUR @SGOU33@
+1 SOUR @SGOU36@
+0 @I968218@ INDI
+1 NAME Marie Anne /CHARLIER/
+2 GIVN Marie Anne
+2 SURN CHARLIER
+1 SEX F
+1 DEAT
+2 DATE 29 JAN 1742
+2 PLAC Châlons-en-Champagne, Marne, France
+2 SOUR @SGOU34@
+1 FAMS @F968305@
+1 NOTE Baptême proposé à Châlons le 4 juin 1682. La marraine attribuée à Pierre Marie Goussier en 1735 porte ces mêmes prénoms et nom. Le lien de grand-mère reste à prouver.
+1 SOUR @SGOU29@
+1 SOUR @SGOU34@
+1 SOUR @SGOU36@
+1 SOUR @SGOU23@
+0 @I968219@ INDI
+1 RESN privacy
+1 NAME Nicolas Joseph /HENTZ/
+2 GIVN Nicolas Joseph
+2 SURN HENTZ
+1 SEX M
+1 FAMS @F968306@
+1 NOTE Nicolas Joseph dans le relevé de 1729. Le relevé de 1759 ne donne que Nicolas, avec la même épouse.
+1 SOUR @SGOU3@
+1 SOUR @SGOU17@
+1 SOUR @SGOU32@
+0 @I968220@ INDI
+1 RESN privacy
+1 NAME Anne Marie /VONNER/
+2 GIVN Anne Marie
+2 SURN VONNER
+1 SEX F
+1 FAMS @F968306@
+1 NOTE Citée avec Nicolas Joseph Hentz en 1729, avec Nicolas Hentz en 1759.
+1 SOUR @SGOU3@
+1 SOUR @SGOU17@
+1 SOUR @SGOU32@
+0 @I968221@ INDI
+1 NAME Jean /HENTZ/
+2 GIVN Jean
+2 SURN HENTZ
+1 SEX M
+1 DEAT
+2 DATE 4 MAR 1729
+2 PLAC Thionville
+2 SOUR @SGOU17@
+1 FAMC @F968306@
+2 STAT challenged
+1 NOTE Âgé de huit ans au décès, fils de Nicolas Joseph Hentz et d’Anne Marie Vonner. Frère possible du marié de 1759.
+1 SOUR @SGOU17@
+1 SOUR @SGOU3@
+0 @I968222@ INDI
+1 RESN privacy
+1 NAME François /BAYER/
+2 GIVN François
+2 SURN BAYER
+1 SEX M
+1 FAMS @F968307@
+1 NOTE Père de Christine selon le relevé de son mariage en 1759.
+1 SOUR @SGOU3@
+1 SOUR @SGOU31@
+0 @I968223@ INDI
+1 RESN privacy
+1 NAME Anne /SALES/
+2 GIVN Anne
+2 SURN SALES
+1 SEX F
+1 FAMS @F968307@
+1 NOTE Mère de Christine selon le relevé de son mariage en 1759.
+1 SOUR @SGOU3@
+1 SOUR @SGOU31@
+0 @I968224@ INDI
+1 RESN privacy
+1 NAME Louis François /DEMORLANT/
+2 GIVN Louis François
+2 SURN DEMORLANT
+1 SEX M
+1 FAMC @F968310@
+1 FAMS @F968308@
+1 NOTE La table des époux à Paris nomme Jean Pierre et Élisabeth Debonnay. À Souilly, le 11 juin 1771, naît François Louis, fils de Jean Pierre de Morlan et d’Élisabeth de Bonnay. Les prénoms sont inversés. Le rapprochement rest
+2 CONC e à vérifier.
+1 SOUR @SGOU46@
+1 SOUR @SGOU47@
+1 SOUR @SGOU50@
+1 SOUR @SGOU52@
+1 SOUR @SGOU51@
+1 SOUR @SGOU38@
+1 SOUR @SGOU39@
+1 SOUR @SGOU48@
+1 SOUR @SGOU49@
+0 @I968225@ INDI
+1 NAME Jean Baptiste Vincent Cyprien /POINSIGNON/
+2 GIVN Jean Baptiste Vincent Cyprien
+2 SURN POINSIGNON
+1 SEX M
+1 BIRT
+2 DATE 16 SEP 1760
+2 PLAC Metz
+2 SOUR @SGOU39@
+2 SOUR @SGOU53@
+2 SOUR @SGOU42@
+1 DEAT
+2 DATE 4 SEP 1827
+2 PLAC Thionville
+2 SOUR @SGOU53@
+2 SOUR @SGOU42@
+1 OCCU Conservateur des hypothèques à Thionville
+2 SOUR @SGOU38@
+1 FAMC @F968311@
+1 FAMS @F968309@
+1 NOTE L’acte de Metz cite sa naissance, son métier et son frère Pierre Ernest. Roger Ladrat précise la paroisse Saint-Georges. La date de décès est proposée par deux arbres.
+1 SOUR @SGOU37@
+1 SOUR @SGOU38@
+1 SOUR @SGOU39@
+1 SOUR @SGOU40@
+1 SOUR @SGOU53@
+1 SOUR @SGOU42@
+0 @I968226@ INDI
+1 RESN privacy
+1 NAME Jean Pierre /DEMORLANT/
+2 GIVN Jean Pierre
+2 SURN DEMORLANT
+1 SEX M
+1 FAMS @F968310@
+1 NOTE Père de Louis François dans la table des époux de Paris. À comparer avec Jean Pierre de Morlan à Souilly.
+1 SOUR @SGOU46@
+1 SOUR @SGOU47@
+1 SOUR @SGOU50@
+1 SOUR @SGOU52@
+0 @I968227@ INDI
+1 RESN privacy
+1 NAME Élisabeth /DEBONNAY/
+2 GIVN Élisabeth
+2 SURN DEBONNAY
+1 SEX F
+1 FAMS @F968310@
+1 NOTE Mère de Louis François dans la table des époux de Paris. À comparer avec Élisabeth de Bonnay à Souilly.
+1 SOUR @SGOU46@
+1 SOUR @SGOU47@
+1 SOUR @SGOU50@
+1 SOUR @SGOU52@
+0 @I968228@ INDI
+1 NAME Ferdinand Ernest /POINSIGNON/
+2 GIVN Ferdinand Ernest
+2 SURN POINSIGNON
+1 SEX M
+1 BIRT
+2 DATE 22 OCT 1803
+2 PLAC Thionville
+2 SOUR @SGOU55@
+1 DEAT
+2 DATE 28 NOV 1858
+2 PLAC Saint-Denis-du-Sig, Algérie
+2 SOUR @SGOU54@
+2 NOTE Décès à 17 h à l’hôpital. Acte n° 186 du 29 novembre 1858.
+1 FAMC @F968309@
+1 NOTE Le décès n° 186 le dit âgé de 55 ans, né à Thionville, fils de Jean Baptiste Ciprien Vincent Poinsignon et de Marie Anne Hentz, tous deux décédés. Le jour de naissance vient de Roger Ladrat.
+1 SOUR @SGOU54@
+1 SOUR @SGOU55@
+1 SOUR @SGOU38@
+0 @I968229@ INDI
+1 NAME Vincent /POINSIGNON/
+2 GIVN Vincent
+2 SURN POINSIGNON
+1 SEX M
+1 BIRT
+2 DATE 25 MAR 1726
+2 PLAC Metz
+2 SOUR @SGOU56@
+1 DEAT
+2 DATE 22 JUL 1798
+2 PLAC Metz
+2 SOUR @SGOU56@
+1 FAMS @F968311@
+1 NOTE Le mariage de son fils en 1797 le dit rentier à Metz. Roger Ladrat renvoie à Saint-Livier pour le baptême du 28 mars 1726. Dates à contrôler.
+1 SOUR @SGOU38@
+1 SOUR @SGOU56@
+1 SOUR @SGOU57@
+0 @I968230@ INDI
+1 NAME Marguerite /LHUILLIER/
+2 GIVN Marguerite
+2 SURN LHUILLIER
+1 SEX F
+1 BIRT
+2 DATE ABT 1725
+2 SOUR @SGOU57@
+1 DEAT
+2 DATE BEF 27 JAN 1797
+2 SOUR @SGOU38@
+1 FAMS @F968311@
+1 NOTE L’acte de mariage de son fils la dit déjà décédée. Roger Ladrat la nomme Lhuillier et estime sa naissance vers 1725.
+1 SOUR @SGOU38@
+1 SOUR @SGOU56@
+1 SOUR @SGOU57@
+0 @I968231@ INDI
+1 NAME Pierre Ernest /POINSIGNON/
+2 GIVN Pierre Ernest
+2 SURN POINSIGNON
+1 SEX M
+1 BIRT
+2 DATE 23 FEB 1762
+2 PLAC Metz
+2 SOUR @SGOU58@
+1 DEAT
+2 DATE 7 FEB 1825
+2 PLAC Gorze
+2 SOUR @SGOU58@
+1 FAMC @F968311@
+2 STAT challenged
+1 NOTE Frère et témoin du marié à Metz le 27 janvier 1797, âgé de 34 ans. La filiation complète et les dates proposées par Roger Ladrat restent à vérifier.
+1 SOUR @SGOU38@
+1 SOUR @SGOU53@
+1 SOUR @SGOU58@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -61388,9 +62620,11 @@
 2 PLAC Thionville
 2 SOUR @SSAL29@
 2 SOUR @SSAL31@
+2 SOUR @SGOU18@
 1 SOUR @SPLG4@
 1 SOUR @SSAL29@
 1 SOUR @SSAL31@
+1 SOUR @SGOU18@
 0 @F960088@ FAM
 1 HUSB @I960364@
 1 WIFE @I960361@
@@ -61920,6 +63154,292 @@
 1 WIFE @I966052@
 1 CHIL @I966050@
 1 SOUR @SMZMPARIS@
+0 @F968101@ FAM
+1 HUSB @I960368@
+1 WIFE @I968001@
+1 CHIL @I968002@
+1 CHIL @I968003@
+1 CHIL @I968004@
+1 CHIL @I968005@
+1 MARR
+2 DATE 7 AUG 1882
+2 PLAC Rombas
+2 SOUR @SSAL32@
+2 SOUR @SROS1@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SSAL32@
+1 SOUR @SROS1@
+0 @F968102@ FAM
+1 HUSB @I968006@
+1 WIFE @I968002@
+1 CHIL @I968007@
+1 CHIL @I968008@
+1 MARR
+2 DATE 31 JUL 1906
+2 PLAC Rombas
+2 SOUR @SROS2@
+2 SOUR @SROS6@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SROS2@
+1 SOUR @SROS6@
+0 @F968103@ FAM
+1 HUSB @I968009@
+1 WIFE @I968003@
+1 CHIL @I968010@
+1 MARR
+2 DATE 16 AUG 1914
+2 PLAC Rombas
+2 SOUR @SROS3@
+2 SOUR @SROS9@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SROS3@
+1 SOUR @SROS9@
+0 @F968104@ FAM
+1 HUSB @I968011@
+1 WIFE @I960370@
+1 CHIL @I968012@
+1 SOUR @SSAL36@
+1 SOUR @SROS11@
+0 @F968105@ FAM
+1 HUSB @I960372@
+1 WIFE @I968013@
+1 CHIL @I968014@
+1 CHIL @I968015@
+1 CHIL @I968016@
+1 CHIL @I968017@
+1 CHIL @I968018@
+1 MARR
+2 DATE 18 SEP 1882
+2 PLAC Rosselange
+2 SOUR @SSAL37@
+2 SOUR @SROS13@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SSAL37@
+1 SOUR @SROS13@
+0 @F968106@ FAM
+1 HUSB @I960375@
+1 WIFE @I968020@
+1 CHIL @I968021@
+1 CHIL @I968022@
+1 CHIL @I968023@
+1 CHIL @I968024@
+1 MARR
+2 DATE 2 MAY 1892
+2 PLAC Rombas
+2 SOUR @SSAL39@
+2 SOUR @SROS20@
+2 SOUR @SROS40@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SSAL39@
+1 SOUR @SROS20@
+1 SOUR @SROS40@
+0 @F968107@ FAM
+1 HUSB @I968023@
+1 WIFE @I968025@
+1 MARR
+2 DATE 6 APR 1926
+2 PLAC Riche
+2 SOUR @SROS51@
+2 SOUR @SROS52@
+2 NOTE Table décennale de Riche, n° 1, entrées Michel et Grunwald.
+1 SOUR @SROS51@
+1 SOUR @SROS52@
+0 @F968108@ FAM
+1 HUSB @I960379@
+1 WIFE @I968026@
+1 CHIL @I968027@
+1 MARR
+2 DATE 28 NOV 1911
+2 PLAC Fameck
+2 SOUR @SROS45@
+2 SOUR @SROS26@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SROS45@
+1 SOUR @SROS26@
+0 @F968109@ FAM
+1 HUSB @I968028@
+1 WIFE @I960381@
+1 MARR
+2 DATE 25 JUL 1911
+2 PLAC Rosselange
+2 SOUR @SROS46@
+2 SOUR @SROS28@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SROS46@
+1 SOUR @SROS28@
+0 @F968110@ FAM
+1 HUSB @I960380@
+1 WIFE @I968029@
+1 MARR
+2 DATE 2 FEB 1914
+2 PLAC Fontoy
+2 SOUR @SROS47@
+2 SOUR @SROS29@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SROS47@
+1 SOUR @SROS29@
+0 @F968111@ FAM
+1 HUSB @I968030@
+1 WIFE @I960377@
+1 CHIL @I968031@
+1 MARR
+2 DATE 16 OCT 1893
+2 PLAC Rosselange
+2 SOUR @SSAL40@
+2 SOUR @SROS30@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SSAL40@
+1 SOUR @SROS30@
+0 @F968112@ FAM
+1 HUSB @I968015@
+1 WIFE @I968019@
+1 CHIL @I968032@
+1 MARR
+2 DATE 28 JUL 1919
+2 PLAC Rosselange
+2 SOUR @SROS15@
+2 SOUR @SROS19@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SROS15@
+1 SOUR @SROS19@
+0 @F968301@ FAM
+1 HUSB @I968201@
+1 WIFE @I968202@
+1 CHIL @I960362@
+1 CHIL @I968203@
+1 CHIL @I968204@
+1 MARR
+2 DATE 27 AUG 1783
+2 PLAC Thionville
+2 SOUR @SGOU1@
+1 SOUR @SGOU1@
+0 @F968302@ FAM
+1 HUSB @I968205@
+1 WIFE @I968206@
+1 CHIL @I968201@
+1 MARR
+2 DATE 14 FEB 1735
+2 PLAC Châlons-en-Champagne, Marne, France
+2 SOUR @SGOU28@
+2 SOUR @SGOU29@
+2 SOUR @SGOU35@
+2 SOUR @SGOU36@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SGOU28@
+1 SOUR @SGOU29@
+1 SOUR @SGOU35@
+1 SOUR @SGOU36@
+0 @F968303@ FAM
+1 HUSB @I968207@
+1 WIFE @I968208@
+1 CHIL @I968202@
+1 CHIL @I968209@
+1 CHIL @I968210@
+1 CHIL @I968211@
+1 CHIL @I968212@
+1 CHIL @I968213@
+1 CHIL @I968214@
+1 MARR
+2 DATE 21 AUG 1759
+2 PLAC Thionville
+2 SOUR @SGOU3@
+1 SOUR @SGOU3@
+0 @F968304@ FAM
+1 HUSB @I968215@
+1 WIFE @I968216@
+1 CHIL @I968205@
+1 SOUR @SGOU28@
+1 SOUR @SGOU35@
+0 @F968305@ FAM
+1 HUSB @I968217@
+1 WIFE @I968218@
+1 CHIL @I968206@
+1 MARR
+2 DATE 4 FEB 1710
+2 PLAC Châlons-en-Champagne, Marne, France
+2 SOUR @SGOU33@
+2 SOUR @SGOU34@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SGOU33@
+1 SOUR @SGOU34@
+0 @F968306@ FAM
+1 HUSB @I968219@
+1 WIFE @I968220@
+1 CHIL @I968207@
+1 CHIL @I968221@
+1 MARR
+2 DATE 23 NOV 1717
+2 PLAC Thionville
+2 SOUR @SGOU32@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SGOU32@
+0 @F968307@ FAM
+1 HUSB @I968222@
+1 WIFE @I968223@
+1 CHIL @I968208@
+1 SOUR @SGOU3@
+1 SOUR @SGOU31@
+0 @F968308@ FAM
+1 HUSB @I968224@
+1 WIFE @I968202@
+1 MARR
+2 DATE 3 MAR 1794
+2 PLAC Paris
+2 SOUR @SGOU51@
+2 SOUR @SGOU50@
+2 SOUR @SGOU52@
+2 SOUR @SGOU44@
+2 SOUR @SGOU46@
+2 NOTE 13 ventôse an II. Anne Hentz est veuve de Pierre Marie Goussier.
+1 DIV
+2 DATE 24 MAR 1795
+2 PLAC Paris
+2 SOUR @SGOU51@
+2 SOUR @SGOU50@
+2 SOUR @SGOU45@
+2 SOUR @SGOU39@
+2 NOTE 4 germinal an III. La pièce de divorce est citée dans le mariage de Metz.
+1 SOUR @SGOU51@
+1 SOUR @SGOU50@
+1 SOUR @SGOU52@
+1 SOUR @SGOU44@
+1 SOUR @SGOU46@
+0 @F968309@ FAM
+1 HUSB @I968225@
+1 WIFE @I968202@
+1 CHIL @I968228@
+1 MARR
+2 DATE 27 JAN 1797
+2 PLAC Metz
+2 SOUR @SGOU37@
+2 SOUR @SGOU38@
+2 SOUR @SGOU39@
+2 SOUR @SGOU40@
+2 NOTE 8 pluviôse an V.
+1 SOUR @SGOU37@
+1 SOUR @SGOU38@
+1 SOUR @SGOU39@
+1 SOUR @SGOU40@
+0 @F968310@ FAM
+1 HUSB @I968226@
+1 WIFE @I968227@
+1 CHIL @I968224@
+1 SOUR @SGOU46@
+1 SOUR @SGOU50@
+1 SOUR @SGOU52@
+0 @F968311@ FAM
+1 HUSB @I968229@
+1 WIFE @I968230@
+1 CHIL @I968225@
+1 CHIL @I968231@
+1 MARR
+2 DATE 19 JUL 1757
+2 PLAC Metz
+2 SOUR @SGOU56@
+2 SOUR @SGOU57@
+2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
+1 SOUR @SGOU56@
+1 SOUR @SGOU57@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -62137,6 +63657,7 @@
 1 MARR
 2 DATE 8 JAN 1852
 2 SOUR @SP1@
+2 SOUR @SPLU5@
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
 1 SOUR @SP1@
@@ -62146,6 +63667,10 @@
 1 SOUR @SPLJ3@
 1 SOUR @SPLJ4@
 1 SOUR @SPMH49@
+1 SOUR @SPLU5@
+1 SOUR @SPLU6@
+1 SOUR @SPLU7@
+1 SOUR @SPLS1@
 0 @F9@ FAM
 1 HUSB @I18@
 1 WIFE @I19@
@@ -62533,6 +64058,9 @@
 1 CHIL @I17@
 1 SOUR @SP1@
 1 SOUR @SP15@
+1 SOUR @SPLU6@
+1 SOUR @SPLU5@
+1 SOUR @SPLU7@
 0 @F18@ FAM
 1 HUSB @I36@
 1 WIFE @I37@
@@ -83064,4 +84592,394 @@
 0 @SBXF6@ SOUR
 1 TITL LEO-BW • Berghaupten, notice historique sur le village et l’église Saint-Georges en 1736
 1 NOTE https://www.leo-bw.de/en/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/10428/Berghaupten%2BOG
+0 @SROS53@ SOUR
+1 TITL Insee • Décès de 1976, Ernest Michel à Marly, n° 10
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183230/deces-1976.txt
+0 @SROS54@ SOUR
+1 TITL Insee • Décès de 1984, Eugénie Michel à Moyeuvre-Grande, n° 51, et Marie Henriette Rosaline Grunwald à Metz, n° 748
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184602/deces-1984.txt
+0 @SROS55@ SOUR
+1 TITL Insee • Décès de 1987, Marcel Mathias Augustin Kieffer à Nice, n° 5549
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184806/deces-1987.txt
+0 @SROS56@ SOUR
+1 TITL Insee • Décès de 1988, François Paul Mangenot à Melun, n° 320
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184849/deces-1988.txt
+0 @SROS57@ SOUR
+1 TITL Insee • Décès de 1993, Raymond Effling à Épinal, n° 574
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185630/deces-1993.txt
+0 @SROS58@ SOUR
+1 TITL Insee • Décès de 1973, Pauline Julienne Donnen à Villerupt, n° 70
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt
+0 @SROS51@ SOUR
+1 TITL AD Moselle • Riche, 9NUM/8E583, table des mariages, Ernest Michel, n° 1 du 6 avril 1926, copie publiée par laureu
+1 NOTE https://gw.geneanet.org/public/img/media/deposits/26/78/60732672/normal.jpg?t=1715352255
+0 @SROS52@ SOUR
+1 TITL AD Moselle • Riche, 9NUM/8E583, table des mariages, Marie Thérèse Caroline Grunwald, n° 1 du 6 avril 1926, copie publiée par laureu
+1 NOTE https://gw.geneanet.org/public/img/media/deposits/29/f8/60732848/normal.jpg?t=1715352370
+0 @SROS1@ SOUR
+1 TITL Geneanet • Philippe Pillet, Anne Marie Marguerite Augustine Schmit
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=schmit&p=anne+marie+marguerite+augustine
+0 @SROS2@ SOUR
+1 TITL Geneanet • Philippe Pillet, Maria Julie Valérie Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=maria+julie+valerie
+0 @SROS3@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Félicie Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=marie+felicie
+0 @SROS4@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Julie Valérie Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=marie+julie+valerie
+0 @SROS5@ SOUR
+1 TITL Geneanet • Philippe Pillet, Valérie Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=valerie
+0 @SROS6@ SOUR
+1 TITL Geneanet • Philippe Pillet, Stanislas Lucien Kieffer
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=kieffer&p=stanislas+lucien
+0 @SROS7@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marcel Mathias Augustin Kieffer
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=kieffer&p=marcel+mathias+augustin
+0 @SROS8@ SOUR
+1 TITL Geneanet • Philippe Pillet, Robert Marie Louis Kieffer
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=kieffer&p=robert+marie+louis
+0 @SROS9@ SOUR
+1 TITL Geneanet • Philippe Pillet, Laurent Conrad Effling
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=effling&p=laurent+conrad
+0 @SROS10@ SOUR
+1 TITL Geneanet • Philippe Pillet, Raymond Lucien Nicolas Joseph Effling
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=effling&oc=1&p=raymond+lucien+nicolas+joseph
+0 @SROS11@ SOUR
+1 TITL Geneanet • Philippe Pillet, Jean Pierre Léandre Gury
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=gury&p=jean+pierre+leandre
+0 @SROS12@ SOUR
+1 TITL Geneanet • Philippe Pillet, Jules Gury
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=gury&p=jules
+0 @SROS13@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Anne Augustine Souchier
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=souchier&p=marie+anne+augustine
+0 @SROS14@ SOUR
+1 TITL Geneanet • Philippe Pillet, Pauline Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=pauline
+0 @SROS15@ SOUR
+1 TITL Geneanet • Philippe Pillet, Jules Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jules
+0 @SROS16@ SOUR
+1 TITL Geneanet • Philippe Pillet, Caroline Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=caroline
+0 @SROS17@ SOUR
+1 TITL Geneanet • Philippe Pillet, Félix Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&oc=1&p=felix
+0 @SROS18@ SOUR
+1 TITL Geneanet • Philippe Pillet, Charles Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=charles
+0 @SROS19@ SOUR
+1 TITL Geneanet • Philippe Pillet, Catherine Bristiel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=bristiel&p=catherine
+0 @SROS20@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Marguerite Jacquin
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=jacquin&p=marie+marguerite
+0 @SROS21@ SOUR
+1 TITL Geneanet • Philippe Pillet, Jules Lucien Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jules+lucien
+0 @SROS22@ SOUR
+1 TITL Geneanet • Philippe Pillet, Eugénie Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=eugenie
+0 @SROS23@ SOUR
+1 TITL Geneanet • Philippe Pillet, Ernest Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=ernest
+0 @SROS24@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Émilienne Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=marie+emilienne
+0 @SROS25@ SOUR
+1 TITL Geneanet • laureu, Marie Thérèse Caroline Grunwald
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=grunwald&oc=4&p=marie
+0 @SROS26@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Anne Schwenck
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=schwenck&p=marie+anne
+0 @SROS27@ SOUR
+1 TITL Geneanet • Philippe Pillet, François Paul Mangenot
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=mangenot&p=francois+paul
+0 @SROS28@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Louis René About
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=about&p=marie+louis+rene
+0 @SROS29@ SOUR
+1 TITL Geneanet • Philippe Pillet, Pauline Julienne Donnen
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=donnen&p=pauline+julienne
+0 @SROS30@ SOUR
+1 TITL Geneanet • Philippe Pillet, Joseph Ludovic Artisson
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=artisson&p=joseph+ludovic
+0 @SROS31@ SOUR
+1 TITL Geneanet • Philippe Pillet, Alfred Artisson
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=artisson&p=alfred
+0 @SROS32@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Marguerite Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=marie+marguerite
+0 @SROS40@ SOUR
+1 TITL Geneanet • laureu, Marie Marguerite JACQUIN
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=jacquin&p=marie+marguerite
+0 @SROS41@ SOUR
+1 TITL Geneanet • laureu, Jules Lucien MICHEL
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=michel&p=jules+lucien
+0 @SROS42@ SOUR
+1 TITL Geneanet • laureu, Eugénie MICHEL
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=michel&p=eugenie
+0 @SROS43@ SOUR
+1 TITL Geneanet • laureu, Ernest MICHEL
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=michel&p=ernest
+0 @SROS44@ SOUR
+1 TITL Geneanet • laureu, Marie Emilienne MICHEL
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=michel&p=marie+emilienne
+0 @SROS45@ SOUR
+1 TITL Geneanet • Philippe Pillet, Ernest Constant Mangenot
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=mangenot&p=ernest+constant
+0 @SROS46@ SOUR
+1 TITL Geneanet • Philippe Pillet, Ernestine Marie Louise Mangenot
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=mangenot&p=ernestine+marie+louise
+0 @SROS47@ SOUR
+1 TITL Geneanet • Philippe Pillet, François Mangenot
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=mangenot&oc=1&p=francois
+0 @SROS48@ SOUR
+1 TITL Geneanet • Philippe Pillet, François Mangenot
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=mangenot&p=francois
+0 @SROS49@ SOUR
+1 TITL Geneanet • Philippe Pillet, Hyancinthe Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=hyancinthe
+0 @SROS50@ SOUR
+1 TITL Geneanet • Philippe Pillet, Charles Louis Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=charles+louis
+0 @SROS59@ SOUR
+1 TITL Geneanet • laureu, Hyacinthe MICHEL
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=michel&p=hyacinthe
+0 @SROS60@ SOUR
+1 TITL Geneanet • laureu, Charles Louis MICHEL
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=michel&p=charles+louis
+0 @SROS61@ SOUR
+1 TITL Geneanet • laureu, Jacques Charles MICHEL
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=michel&p=jacques+charles
+0 @SROS62@ SOUR
+1 TITL Geneanet • laureu, François Charles MICHEL
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=michel&p=francois+charles
+0 @SGOU1@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 8, vue 1339/1452, mariage Goussiez et Hentz, 27 août 1783
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122480/453
+0 @SGOU2@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 9, vue 580/1488, décès de Reine Françoise Goussier, 19 août 1789
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122568/860
+0 @SGOU3@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 7, vue 422/1447, mariage Hentz et Bayer, 21 août 1759
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122365/153
+0 @SGOU4@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 7, vue 507/1447, Anne Hentz, 6 août 1760, mère inscrite Boeyer
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122364/988
+0 @SGOU5@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 7, vue 578/1447, Mathias Hentz, 26 juin 1761
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122364/1121
+0 @SGOU6@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 7, vue 938/1447, décès de Mathias Hentz, 7 février 1764
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122366/1525
+0 @SGOU7@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 7, vue 687/1447, Jean François Cuny Hentz, 4 octobre 1762
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122364/1326
+0 @SGOU8@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 7, vue 935/1447, décès de Jean François Cuny Hentz, 10 janvier 1764
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122366/1510
+0 @SGOU9@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 7, vue 1022/1447, Christine Hents, 5 décembre 1765
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122364/1968
+0 @SGOU10@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 8, vue 1175/1452, décès de Christine Hentz, 14 avril 1781
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122481/1809
+0 @SGOU11@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 7, vue 1174/1447, Françoise Hens, 6 janvier 1767
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122364/2180
+0 @SGOU12@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 7, vue 1288/1447, Nicolas Joseph Hens, 17 janvier 1768
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122364/2394
+0 @SGOU13@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 7, vue 1350/1447, décès de Nicolas Joseph Hens, 25 mars 1768
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122366/2218
+0 @SGOU14@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 8, vue 286/1452, Nicolas Hentz, fils de Christine Boeyer, 12 décembre 1772
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122479/507
+0 @SGOU15@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 8, vue 890/1452, décès de Nicolas Hentz, fils de Christine Beyer, 18 mars 1778
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122481/1380
+0 @SGOU16@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 8, vue 349/1452, autre Nicolas Hentz, fils de Marie Schlinker, 26 mai 1773
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/122479/600
+0 @SGOU17@ SOUR
+1 TITL Geneanet • Relevé de jgauvain, Thionville, 5 Mi 5, vue 375/1390, décès de Jean Hentz à huit ans, 4 mars 1729
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/121614/419
+0 @SGOU18@ SOUR
+1 TITL Geneanet • Roger Ladrat, Charlotte Louise Nicole Goussier, renvois au baptême de 1786 et au mariage de 1810
+1 NOTE https://gw.geneanet.org/roro55?lang=fr&n=goussier&p=charlotte+louise+nicole
+0 @SGOU19@ SOUR
+1 TITL Geneanet • sichel57, Charlotte Louise Nicole Goussier, Valognes et Rosselange, décès en mai
+1 NOTE https://gw.geneanet.org/sichel57?lang=fr&n=goussier&p=charlotte+louise+nicole
+0 @SGOU20@ SOUR
+1 TITL Geneanet • laureu, Louise Charlotte Nicole Goussier, décès en février, et copie du décès du fils en 1890
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=goussier&p=louise+charlotte+nicole
+0 @SGOU21@ SOUR
+1 TITL Geneanet • Roger Ladrat, Pierre Marie Goussier ou Goussiez, renvoi au décès de Valognes
+1 NOTE https://gw.geneanet.org/roro55?lang=fr&n=goussier&p=pierre+marie
+0 @SGOU22@ SOUR
+1 TITL Geneanet • sichel57, Pierre Marie Goussier, quartier-maître trésorier au régiment de la Reine
+1 NOTE https://gw.geneanet.org/sichel57?lang=fr&n=goussier&p=pierre+marie
+0 @SGOU23@ SOUR
+1 TITL Geneanet • m1803, Pierre Marie Goussier, parrain et marraine à Saint-Alpin
+1 NOTE https://gw.geneanet.org/m1803?lang=fr&n=goussier&p=pierre+marie
+0 @SGOU24@ SOUR
+1 TITL Geneanet • Roger Ladrat, Marie Anne Hentz et ses trois mariages
+1 NOTE https://gw.geneanet.org/roro55?lang=fr&n=hentz&p=marie+anne
+0 @SGOU25@ SOUR
+1 TITL Geneanet • sichel57, Anne Marie Hentz et ses trois mariages
+1 NOTE https://gw.geneanet.org/sichel57?lang=fr&n=hentz&p=anne+marie
+0 @SGOU26@ SOUR
+1 TITL Geneanet • sichel57, Louis Charles Goussier, son père à Valognes lors du baptême de Reims
+1 NOTE https://gw.geneanet.org/sichel57?lang=fr&n=goussier&p=louis+charles
+0 @SGOU27@ SOUR
+1 TITL Geneanet • Philippe Pillet, Louis Charles Goussier, frère de Charlotte
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=goussier&p=louis+charles
+0 @SGOU28@ SOUR
+1 TITL Geneanet • m1803, Charles Goussier, mariage à Saint-Sulpice et décès à Reims
+1 NOTE https://gw.geneanet.org/m1803?lang=fr&n=goussier&p=charles
+0 @SGOU29@ SOUR
+1 TITL Geneanet • m1803, Jeanne Le Moyne, mariage à Saint-Sulpice et décès à Reims
+1 NOTE https://gw.geneanet.org/m1803?lang=fr&n=le+moyne&oc=4&p=jeanne
+0 @SGOU30@ SOUR
+1 TITL Geneanet • Philippe Pillet, Nicolas Hentz, époux de Christine Bayer
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=hentz&p=nicolas
+0 @SGOU31@ SOUR
+1 TITL Geneanet • Philippe Pillet, Christine Bayer, fille de François Bayer et Anne Sales
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=bayer&p=christine
+0 @SGOU32@ SOUR
+1 TITL Geneanet • Philippe Pillet, Nicolas Joseph Hentz et Anne Marie Vonner, mariage proposé en 1717
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=hentz&p=nicolas+joseph
+0 @SGOU33@ SOUR
+1 TITL Geneanet • Philippe Pillet, Pierre Lemoine ou Le Moyne, tanneur à Châlons
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=lemoine+le+moyne&p=pierre
+0 @SGOU34@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Anne Charlier, baptême proposé le 4 juin 1682
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=charlier&p=marie+anne
+0 @SGOU35@ SOUR
+1 TITL Geneanet • Philippe Pillet, Charles Goussier, fils de Charles et Jeanne Cordier
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=goussier&p=charles
+0 @SGOU36@ SOUR
+1 TITL Geneanet • Philippe Pillet, Jeanne Lemoine, fille de Pierre et Marie Anne Charlier
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=lemoine+le+moyne&p=jeanne
+0 @SGOU37@ SOUR
+1 TITL Metz • Mariage Poinsignon et Hentz du 8 pluviôse an V, la date et le marié, feuillet 1 publié par arcdetriomphe
+1 NOTE https://gw.geneanet.org/public/img/media/deposits/53/3c/29822350/normal.jpg?t=1618064725
+0 @SGOU38@ SOUR
+1 TITL Metz • Mariage Poinsignon et Hentz du 8 pluviôse an V, Anne Hentz et ses parents, feuillet 2 publié par arcdetriomphe
+1 NOTE https://gw.geneanet.org/public/img/media/deposits/e3/fe/29822352/normal.jpg?t=1618064725
+0 @SGOU39@ SOUR
+1 TITL Metz • Mariage Poinsignon et Hentz du 8 pluviôse an V, les actes de naissance et le divorce, feuillet 3 publié par arcdetriomphe
+1 NOTE https://gw.geneanet.org/public/img/media/deposits/95/be/29822353/normal.jpg?t=1618064725
+0 @SGOU40@ SOUR
+1 TITL Metz • Mariage Poinsignon et Hentz du 8 pluviôse an V, les signatures, feuillet 4 publié par arcdetriomphe
+1 NOTE https://gw.geneanet.org/public/img/media/deposits/42/72/29822351/normal.jpg?t=1618064725
+0 @SGOU41@ SOUR
+1 TITL Geneanet • Philippe Pillet, les trois mariages d’Anne Marie Hentz
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=hentz&p=anne+marie
+0 @SGOU42@ SOUR
+1 TITL Geneanet • sichel57, Jean Baptiste Cyprien Poinsignon
+1 NOTE https://gw.geneanet.org/sichel57?lang=fr&n=poinsignon&p=jean+baptiste+cyprien
+0 @SGOU43@ SOUR
+1 TITL Geneanet • arcdetriomphe, Anne Hentz et les copies du mariage de Metz
+1 NOTE https://gw.geneanet.org/arcdetriomphe?lang=fr&n=hentz&p=anne
+0 @SGOU44@ SOUR
+1 TITL Archives de Paris • V10E/6, vue 333, Anne Hentz, 13 ventôse an II, relevé de dan93 sur Geneanet
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/106672/7729
+0 @SGOU45@ SOUR
+1 TITL Archives de Paris • V10E/6, vue 333, Anne Hentz, 4 germinal an III, relevé de dan93 sur Geneanet
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/106672/7730
+0 @SGOU46@ SOUR
+1 TITL Archives de Paris • V10E/4, vue 158, Louis François Demorlant, 13 ventôse an II, relevé de jclepine sur Geneanet
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/54777/3691
+0 @SGOU47@ SOUR
+1 TITL Archives de Paris • V10E/4, vue 158, Louis François Demorlant, 4 germinal an III, relevé de jclepine sur Geneanet
+1 NOTE https://en.geneanet.org/collaborative-indexes/view/54777/3692
+0 @SGOU48@ SOUR
+1 TITL AD Meuse • Souilly, E dépôt 382, 1 E 3, vue 236/254, baptême de François Louis de Morlan, juin 1771, copie publiée par arcdetriomphe
+1 NOTE https://gw.geneanet.org/public/img/media/deposits/8a/ee/29820552/normal.jpg?t=1618062744
+0 @SGOU49@ SOUR
+1 TITL AD Meuse • Souilly, E dépôt 382, 1 E 3, vue 237/254, baptême de François Louis de Morlan, juin 1771, copie publiée par arcdetriomphe
+1 NOTE https://gw.geneanet.org/public/img/media/deposits/1b/7f/29820551/normal.jpg?t=1618062744
+0 @SGOU50@ SOUR
+1 TITL Archives de Paris • V10E/4, vue 158, mariage et divorce de Louis François Demorlant, extrait publié par arcdetriomphe
+1 NOTE https://gw.geneanet.org/public/img/media/deposits/79/56/29821574/normal.jpg?t=1618063474
+0 @SGOU51@ SOUR
+1 TITL Archives de Paris • V10E/6, vue 333, Anne Hentz veuve de Pierre Marie Goussier, table publiée par fampar
+1 NOTE https://www.geneanet.org/registres/view/33676/333
+0 @SGOU52@ SOUR
+1 TITL Archives de Paris • V10E/4, vue 158, table des époux, Demorlant
+1 NOTE https://www.geneanet.org/registres/view/32797/158
+0 @SGOU53@ SOUR
+1 TITL Geneanet • Roger Ladrat, Jean Baptiste Vincent Cyprien Poinsignon, de Metz à Thionville
+1 NOTE https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&p=jean+baptiste+vincent+cyprien
+0 @SROS63@ SOUR
+1 TITL Service historique de la Défense • Caen, AC 21 P 468 833, Marie Kieffer née Michel, notice de Mémoire des hommes
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005eb0063d355f5
+0 @SROS64@ SOUR
+1 TITL Service historique de la Défense • Caen, AC 21 P 468 837, Stanislas Kieffer, notice de Mémoire des hommes
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005eb0063d3fefb
+0 @SROS65@ SOUR
+1 TITL Journal officiel • 11 janvier 1995, p. 518, arrêté du 10 novembre 1994, mention « Mort en déportation », notices de Marie et de Stanislas Lucien Kieffer
+1 NOTE https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000001975201
+0 @SROS66@ SOUR
+1 TITL Fondation pour la mémoire de la déportation • Livre-Mémorial, II.18, Natzweiler, matricule 7078, Lucien Kieffer, 22 janvier 1944
+1 NOTE https://www.bddm.org/liv/details.php?id=II.18.
+0 @SROS67@ SOUR
+1 TITL MémorialGenWeb • Stanislas Lucien Kieffer, fiche 46731, renvois à l’arrêté et au Livre-Mémorial
+1 NOTE https://www.memorialgenweb.org/memorial3/deportes/complement.php?id=46731
+0 @SROS68@ SOUR
+1 TITL MémorialGenWeb • Marie Michel, fiche 47660, variante du jour de naissance
+1 NOTE https://www.memorialgenweb.org/memorial3/deportes/complement.php?id=47660
+0 @SROS69@ SOUR
+1 TITL Geneanet • ckieffer4, Maria Michel, variante du mois de décès
+1 NOTE https://gw.geneanet.org/ckieffer4?lang=en&n=michel&p=maria
+0 @SROS70@ SOUR
+1 TITL Geneanet • touvet, Maria Michel, variante du mois de décès
+1 NOTE https://gw.geneanet.org/touvet?lang=en&n=michel&p=maria
+0 @SROS71@ SOUR
+1 TITL Insee • Décès de 1975, Catherine Briestiel, n° 189 à Brumath
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183159/deces-1975.txt
+0 @SROS72@ SOUR
+1 TITL DILA • Texte de l’arrêté du 10 novembre 1994, copie des données ouvertes du Journal officiel, article JORFARTI000001975201
+1 NOTE https://huggingface.co/datasets/Nicolas-BZRD/JORF_opendata/viewer/default/train/3196674
+0 @SPLU1@ SOUR
+1 TITL SULB • Annuaire de Sarrelouis, 1911, p. 23, Louis Pieper, mercerie et maroquinerie, vue 32
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/32/-/
+0 @SPLU2@ SOUR
+1 TITL SULB • Annuaire de Sarrelouis, 1911, p. 29, Louis Pieper, jouets, vue 38
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/38/-/
+0 @SPLU3@ SOUR
+1 TITL SULB • Annuaire de Sarrelouis, 1927, p. 915, Ludwig Pieper, commerçant, vue 945
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/870582461_1927/945/-/
+0 @SPLU4@ SOUR
+1 TITL CompGen • Adressbücher, Sarrelouis en 1927, relevé de la ligne de Ludwig Pieper
+1 NOTE https://adressbuecher.genealogy.net/entry/af059af4-5185-4c08-8b0e-1f4f739ab667
+0 @SPLU5@ SOUR
+1 TITL Geneanet • André Thomas, Anna Maria Müller, née en 1825 selon cet arbre, épouse de Guillaume Pieper
+1 NOTE https://gw.geneanet.org/anthomas?lang=en&n=muller&p=anna+maria
+0 @SPLU6@ SOUR
+1 TITL Geneanet • André Thomas, Claudius Müller, maréchal-ferrant
+1 NOTE https://gw.geneanet.org/anthomas?lang=en&n=muller&p=claudius
+0 @SPLU7@ SOUR
+1 TITL Geneanet • André Thomas, Catherine Egless, décès proposé le 16 février 1866 à Sarrelouis
+1 NOTE https://gw.geneanet.org/anthomas?lang=en&n=egless&p=catherine
+0 @SGOU54@ SOUR
+1 TITL Saint-Denis-du-Sig • Registre des décès de 1858, vue 46/53, acte n° 186 de Ferdinand Ernest Poinsignon, publié sur Geneanet
+1 NOTE https://www.geneanet.org/registres/view/348935/46
+0 @SGOU55@ SOUR
+1 TITL Geneanet • Roger Ladrat, Ferdinand Ernest Poinsignon, naissance proposée le 22 octobre 1803 à Thionville
+1 NOTE https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&p=ferdinand+ernest
+0 @SGOU56@ SOUR
+1 TITL Geneanet • Roger Ladrat, Vincent Poinsignon, paroisse Saint-Livier
+1 NOTE https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&oc=1&p=vincent
+0 @SGOU57@ SOUR
+1 TITL Geneanet • Roger Ladrat, Marguerite Lhuillier et le mariage de Saint-Georges
+1 NOTE https://gw.geneanet.org/roro55?lang=fr&n=lhuillier&oc=2&p=marguerite
+0 @SGOU58@ SOUR
+1 TITL Geneanet • Roger Ladrat, Pierre Ernest Poinsignon, de Metz à Gorze
+1 NOTE https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&p=pierre+ernest
 0 TRLR
