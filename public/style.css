@@ -366,6 +366,18 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .metzen .local-branches>div>button{display:block;width:100%;padding:9px 3px;background:var(--field);color:var(--link);font-size:inherit;border:1px solid var(--line);border-radius:5px;text-decoration:underline;text-underline-offset:3px}
 .metzen-union{position:relative;padding-top:17px}
 .metzen-union:before{top:0;border-width:0 1px 1px}
+.saar-paths .under{text-align:center;width:100%;padding:5px 3px;line-height:1.28;text-underline-offset:3px}
+.saar-head,.saar-paths .local-child,.saar-pair>div>div{background:var(--field);border:1px solid var(--line);border-radius:6px;padding:3px}
+.saar-head,.saar-paths .local-child{width:fit-content;margin:14px auto 0;padding:5px 12px}
+.saar-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;position:relative;padding-top:16px}
+.saar-pair.linked{padding-top:22px}
+.saar-pair.linked:before{content:'';position:absolute;top:10px;left:calc(25% - 3.5px);width:calc(50% + 7px);height:12px;border:solid var(--muted);border-width:1px 1px 0}
+.saar-pair.linked:after{content:'';position:absolute;border-left:1px solid var(--muted);left:50%;height:10px;top:0}
+.saar-pair>div{display:flex;flex-direction:column;justify-content:space-between;gap:14px;background:linear-gradient(var(--muted),var(--muted)) center/1px 100% no-repeat}
+.saar-pair>div>div:first-child,.saar-pair>div>div:last-child{border-color:var(--muted)}
+.saar-paths .local-child{position:relative;margin-top:18px}
+.saar-paths .local-child:before{position:absolute;left:50%;bottom:100%;margin:0;height:18px}
+.saar-paths .btn{white-space:normal;height:auto;padding-block:10px}
 .kinzig-parents{overflow-wrap:anywhere}
 .kinzig-parents .local-branches span a{padding:0 2px;background:none;border:0;color:inherit;text-decoration-style:dotted;text-decoration-color:var(--muted);font-weight:400}
 @supports(grid-template-rows:subgrid){

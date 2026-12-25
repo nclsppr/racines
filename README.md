@@ -50,6 +50,8 @@ Chaque génération renvoie aux sources consultées. Les familles dont le lien r
 - [Le baptême de Guillaume à Hamborn](https://racines.pieper.fr/#wilhelm) · [Les dossiers du personnel des Houillères](https://racines.pieper.fr/#houilleres)
 - [Marie Catherine Knoepfly](https://racines.pieper.fr/#knoepfly) · [Marianne Wucher](https://racines.pieper.fr/#mariannewucher) · [Les Cavallini de Modène](https://racines.pieper.fr/#egisto)
 - [Christian à Vaudreching](https://racines.pieper.fr/#vaudreching) · [La sérénade de Paul et Zina](https://racines.pieper.fr/#serenade) · [Catherine et ses proches](https://racines.pieper.fr/#rauschenberger) · [Les mariages de Philippe](https://racines.pieper.fr/#philippebreyer) · [Françoise à Hombourg-Haut](https://racines.pieper.fr/#francoisebreyer)
+- [Deux chemins vers les Karrenbauer](https://racines.pieper.fr/#karrenbauer) · [Le pré partagé en 1705](https://racines.pieper.fr/#prede1705) · [Le legs d’Engel](https://racines.pieper.fr/#legsengel)
+- [Les pêcheurs de 1572](https://racines.pieper.fr/#pecheurs) · [Les deux fils de Merten](https://racines.pieper.fr/#merten) · [La fille d’Endres](https://racines.pieper.fr/#filleendres) · [Le maître tailleur](https://racines.pieper.fr/#maitretailleur)
 - [Les parents de Guillaume Breyer](https://racines.pieper.fr/#parentsguillaume) · [Le mineur de Falck en 1903](https://racines.pieper.fr/#karl) · [Les Breijer à Heerlen](https://racines.pieper.fr/#heerlen) · [Les Trunzler de Sarre](https://racines.pieper.fr/#arbresarre) · [Les ancêtres du maître d’école](https://racines.pieper.fr/#arbretrunzler)
 - [Les Leidinger de Falck et Téterchen](https://racines.pieper.fr/#arbrefalck) · [Kieffer ou Leydinger](https://racines.pieper.fr/#kieffer) · [Anne Possert](https://racines.pieper.fr/#possert) · [Le mariage de 1718](https://racines.pieper.fr/#crauser) · [Les Rimelin à Heimsbrunn](https://racines.pieper.fr/#lucerne)
 - [Anna Wüssler en 1882](https://racines.pieper.fr/#annawussler) · [Le mariage de Joseph et Theresia en 1867](https://racines.pieper.fr/#schwarzenbach) · [Deux baptêmes sous le même prénom](https://racines.pieper.fr/#baptemeswussler) · [Bruder et Brüderle](https://racines.pieper.fr/#bruderle)
@@ -74,7 +76,7 @@ Les [trente dossiers](archives/Familles.md) regroupent les photographies, les m�
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 423 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 104 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 455 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 104 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -92,8 +94,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 2363 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1803 personnes, dont 1063 fiches dans l’ascendance et 740 proches, réparties sur 754 familles
+- [Index des 2442 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1835 personnes, dont 1095 fiches dans l’ascendance et 740 proches, réparties sur 772 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

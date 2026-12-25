@@ -98,6 +98,7 @@ function renderTree(){
  if(root===21&&pistes)bar.innerHTML+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre">Les Breyer en Sarre</button><button class="under" data-branch="168">Les ancêtres du maître d’école →</button>';
  if(root===21&&pistes)bar.innerHTML+='<button class="under" data-branch="86">Les Forster et les Kurtz →</button>';
  if(root===86)bar.innerHTML+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-branch="1383">Les verriers et la Saxe →</button><button class="under" data-dossier="sarre" data-section="20">Les deux Catharina</button>';
+ if(root===21||root===86)bar.innerHTML+='<button class="under" data-dossier="sarre" data-section="66">Les deux branches Karrenbauer</button><button class="under" data-dossier="sarre" data-section="71">Les pêcheurs de 1572</button>';
  if(root===1383)bar.innerHTML+='<button class="under" data-branch="86">← Les Forster</button><button class="under" data-dossier="sarre" data-section="16">La piste de Lengefeld</button><button class="under" data-show="88512">Les trois chemins vers Asmus</button>';
  if(root===168)bar.innerHTML+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-dossier="sarre" data-section="9">Le maître d’école</button>';
  if(root===6&&pistes)bar.innerHTML+='<button class="under" data-branch="192">Falck et Téterchen · 10 générations →</button>';

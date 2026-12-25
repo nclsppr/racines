@@ -838,7 +838,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 423 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 455 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -2522,9 +2522,9 @@ Sources · [KG7](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&p=christ
 
 ### Les deux grands-mères du charpentier
 
-La grand-mère paternelle de Johann Trunzler, le charpentier de Berus, est Anna Margarethe Everhard, aussi écrite Eberhard. Grathwohl la rattache à Johann Peter Everhard et Anna Katharina Karrenbauer, mariés en 1723 à Völklingen. Du côté maternel, sa grand-mère Anna Eva Burg est fille de Paul Burg, de Fürstenhausen, et d’Anna Meyer, de Völklingen. Son mariage du 29 mai 1770 avec Matthias Mang est relevé à Wadgassen.
+La grand-mère paternelle de Johann Trunzler, le charpentier de Berus, est Anna Margarethe Everhard, aussi écrite Eberhard. Grathwohl la rattache à Johann Peter Everhard et Anna Katharina Karrenbauer, mariés vers 1722 à Völklingen. Grathwohl donne 1723, Klein et l’index de Bous 1722. Du côté maternel, sa grand-mère Anna Eva Burg est fille de Paul Burg, de Fürstenhausen, et d’Anna Meyer, de Völklingen. Son mariage du 29 mai 1770 avec Matthias Mang est relevé à Wadgassen.
 
-Sources · [KG30](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=1&p=anna+margarethe) · [KG31](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=everhard&p=johann+peter) · [KG32](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+katharina) · [KG33](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=anna+eva) · [KG34](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=paul) · [KG35](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=meyer&oc=3&p=anna) · [TJ337](https://gw.geneanet.org/ejacobs?lang=fr&n=everhard&p=anna+margarethe) · [TJ339](https://gw.geneanet.org/ejacobs?lang=fr&n=burg&p=anna+eva)
+Sources · [SFB193](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=193) · [SFK158](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=158) · [KG30](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=1&p=anna+margarethe) · [KG31](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=everhard&p=johann+peter) · [KG32](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+katharina) · [KG33](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=anna+eva) · [KG34](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=paul) · [KG35](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=meyer&oc=3&p=anna) · [TJ337](https://gw.geneanet.org/ejacobs?lang=fr&n=everhard&p=anna+margarethe) · [TJ339](https://gw.geneanet.org/ejacobs?lang=fr&n=burg&p=anna+eva)
 
 ### Deux Kläs d’Engelfangen
 
@@ -2777,6 +2777,66 @@ Sources · [THAL522](https://www.besse.de/thomas/heimatverein/Schriften/Thalexwe
 À Bettingen, le registre des baptêmes couvre 1753, l’année de naissance attribuée à Peter Heck. Le guide de la société d’histoire de Schmelz le situe sur le film 1 051 503. Le second film, 1 051 504, réunit à Limbach deux actes à comparer avec ce baptême. Le mariage du 25 avril 1786 avec Agnes Brill pourrait nommer les parents de Peter. Le baptême d’Eva, à chercher en 1791, permettrait de vérifier si cette enfant est bien la fille du couple. Le guide donne les références des registres, sans reproduire ces trois actes.
 
 Sources · [LIMB131](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=131) · [LIMB54](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=54) · [THAL65](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=65) · [LIMB129](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=129) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria) · [HVS1](https://historischer-verein-schmelz.de/index.php/aktuelles/146-kirchenbuecher-und-zivilstandsregister-bei-familysearch) · [HVS2](https://historischer-verein-schmelz.de/images/attachments/Kirchenb%C3%BCcher_-_Bettingen_-_H%C3%BCttersdorf_-_Limbach_-_Familysearch_-_Adressen.pdf#page=1) · [HVS3](https://historischer-verein-schmelz.de/images/attachments/Kirchenb%C3%BCcher_-_Bettingen_-_H%C3%BCttersdorf_-_Limbach_-_Familysearch_-_Adressen.pdf#page=6) · [HVS4](https://www.familysearch.org/en/search/film/008112531?cat=68088&i=0) · [HVS5](https://www.familysearch.org/en/search/film/007992302?cat=68092&i=0) · [HVS7](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-aussen-bettingen-goldbach-und-gresaubach-vor-1815/) · [HVS6](https://historischer-verein-schmelz.de/index.php/der-verein/36-kontakt)
+
+### Deux chemins vers Franz et Apollonia
+
+À Wadgassen, le 13 mars 1862, Paul Trunzler épouse Margaretha Karolina Forster. Si l’on suit les filiations proposées, les mariés ont deux ancêtres en commun. Paul descendrait de Valentin Karrenbauer, le forgeron, et Margaretha de sa sœur Anna Gertrud. Leurs deux lignées se rejoignent chez Joséphine Sabine, la mère de Guillaume Breyer. Il reste notamment à vérifier dans les actes qui était le père de Margaretha Karolina en 1839 et qui étaient les parents d’Yvette en 1928.
+
+Sources · [SFL14](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=14) · [SFK155](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=155) · [SFK156](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=156) · [SFK158](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=158) · [SFK82](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=82) · [KG30](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=1&p=anna+margarethe) · [KG31](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=everhard&p=johann+peter) · [KG32](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+katharina) · [SF1](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=182) · [SF2](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=180) · [SF3](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=98) · [SF4](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=100) · [KG9](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=paul) · [KG10](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=forster&p=margaretha+karolina) · [SF3594](https://gw.geneanet.org/rzender?lang=en&n=karrenbauer&oc=1&p=franz) · [SFP60](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=60) · [SFP62](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=62)
+
+### Un quart des terres, la moitié d’un pré
+
+Le 16 avril 1705, Johannes Karrenbauer de Püttlingen donne en gage à son frère Valentin sa part des jardins et champs hérités de leur père Franz. Ce quart vaut 66 florins et 20 albus. Le même jour, Valentin cède à son beau-frère Lorenz Lützenburger la moitié d’un pré. La somme déjà versée par Lorenz à Johannes vient en déduction. Ces deux opérations réunissent les trois hommes dans le relevé de Rudolf Klein. On y reconnaît Valentin sous la forme Velten. Pour Klein, cette part d’un quart suggère que Franz a eu quatre enfants. Le prénom de Philipp, le quatrième, reste une hypothèse.
+
+Sources · [SFL14](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=14) · [SFL23](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=23) · [SFK155](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=155) · [SF3598](https://gw.geneanet.org/rzender?lang=en&n=karrenbauer&p=anna+gertrud) · [SFP60](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=60) · [SFP61](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=61)
+
+### Six thalers et un cheval
+
+À Püttlingen, on appelle Franz Karrenbauer « Geisbauer ». En 1663, il signe en qualité de Meier, une charge d’administration locale, un document relatif à l’installation du gibet. Huit ans plus tard, Hubert Niederländer lui cède des biens hérités à Püttlingen contre six thalers et un cheval. En 1673, le Meier s’appelle déjà Wilhelm Meyer. Ces épisodes nous viennent des notes de Rupert Karrenbauer reprises par le généalogiste rzender. Le registre de justice de 1671 reste à consulter.
+
+Sources · [SF3594](https://gw.geneanet.org/rzender?lang=en&n=karrenbauer&oc=1&p=franz) · [SFP60](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=60) · [SFL23](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=23)
+
+### Comment s’appelait le père de Franz ?
+
+Hans Michael dans un recueil, Hans Michael Chun dans un autre, Hanß dans un arbre et Chun dans l’index de Püttlingen. Le surnom Geisbauer et le nom de Sinn Frantz reviennent, mais la naissance à Gersheim et le décès de 1668 ne sont pas établis pour le père de Franz. Du côté d’Apollonia, deux couples sont proposés. Klein nomme Philipp Franz et Maria Sorg. L’arbre de rzender indique Cuntz Frantz et Juliana Unbehend, qu’il désigne aussi comme parents de Sinn. L’arbre familial s’arrête ici à Franz et Apollonia.
+
+Sources · [SFL30](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=30) · [SFK155](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=155) · [SFP35](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=35) · [SFP60](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=60) · [SF3595](https://gw.geneanet.org/rzender?lang=en&n=frantz&p=apollonia) · [SF3596](https://gw.geneanet.org/rzender?lang=en&n=geisbauer&p=hansz) · [SF3597](https://gw.geneanet.org/rzender?lang=en&n=frantz&p=sinn)
+
+### Une maison pour Hans Lorenz
+
+Une veuve de plus de soixante ans, Engel, prend Hans Lorenz pour fils et lui lègue sa maison et sa Vogtei de Fürstenhausen. Elle fait une exception pour un champ voisin de celui de Nikolaus Klein. Cette parcelle revient à une autre Engel, fille de Hans Hess de Heusweiler. Le relevé du legs distingue Caspar, le père de Hans Lorenz, de la veuve qui le recueille. Il désigne sa mère comme servante, sans la nommer. Ailleurs, l’épouse de Caspar est appelée Anna, Margaretha ou Magdalena.
+
+Sources · [SFL13](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=13) · [SFL22](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=22) · [SFP80](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=80) · [SFP94](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=94) · [SF3609](https://gw.geneanet.org/rzender?lang=en&n=lutzenburger&p=hans+lorenz) · [SF3613](https://gw.geneanet.org/rzender?lang=en&n=lutzenburger&p=caspar) · [SF3614](https://gw.geneanet.org/rzender?lang=en&n=n&oc=10&p=anna+margaretha)
+
+### Deux pêcheurs parmi les paysans de Völklingen
+
+Entre 1569 et 1572, des habitants refusent les corvées imposées par le comte. Il s’agit de travailler aux châteaux de Neunkirchen et de Homburg. Rudolf Klein cite deux noms, Merten Lützenburger, appelé Martin, et Hans Kurtz de Wehrden, dit Hans Fischer. La chronique locale compte 57 participants dans cinq villages. Le 25 juin 1572, ils doivent jurer obéissance au comte. Plus d’un siècle après, les deux familles se retrouvent dans l’ascendance proposée du maître tailleur Johann Sebastian Kurtz.
+
+Sources · [SFVOL](https://www.voelklingen-im-wandel.de/voelklingen/die-geschichte-der-stadt-voelklingen/7/) · [SFL37](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=37) · [SFL43](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=43) · [SFSCH9](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=9) · [SF3625](https://gw.geneanet.org/rzender?lang=en&n=lutzenburger&p=merten)
+
+### Les deux fils de Merten
+
+Le registre des redevances de Völklingen de 1622 répartit un bien entre deux groupes d’héritiers, celui de Claus et celui de Hans. Dans la généalogie de Klein, les deux hommes sont fils de Merten et de Heybel. De Claus descendrait Elisabeth, épouse de Christoph Kurtz. De Hans descendrait Maria Catharina, épouse du tisserand Johann Theobald Hubig. Leurs petits-enfants Johann Sebastian Kurtz et Anna Elisabeth Hubig se marient à Völklingen en 1740. Le premier porte exactement les prénoms de son père, le maître tailleur.
+
+Sources · [SFL37](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=37) · [SFL39](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=39) · [SFL32](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=32) · [SFL30](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=30) · [SFP79](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=79) · [SFP80](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=80) · [SFL24](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=24) · [SFL22](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=22) · [SFL16](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=16) · [SF12](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=142) · [SF13](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143) · [SFSCH9](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=9)
+
+### La fille d’Endres paie l’impôt
+
+En 1542, à Völklingen, le rôle de l’impôt dit « Türkenschatzung » enregistre une femme sous le nom de son père, Endres Sienen. Elle paie sept batz et demi. Son valet est inscrit séparément pour trois kreuzers. Quatre-vingts ans plus tard, le registre des redevances cite encore la fille d’Endres à propos de l’héritage de Jacob Lützenburger. Klein rapproche les deux mentions et la donne pour mère de Merten. Son prénom nous échappe encore.
+
+Sources · [SFL42](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=42) · [SFL47](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=47) · [SFP80](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=80) · [SFP126](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=126) · [SFSCH9](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=9) · [SF3628](https://gw.geneanet.org/rzender?lang=en&n=lutzenburger&p=jakob) · [SF3629](https://gw.geneanet.org/rzender?lang=en&n=sienen&oc=1&p=n) · [SF3631](https://gw.geneanet.org/rzender?lang=en&n=sienen&p=endres)
+
+### Le métier et la grange
+
+Le 30 décembre 1739, Johann Sebastian Kurtz meurt à Völklingen. Le relevé de Klein rapporte qu’il est tombé d’une échelle dans une grange la veille. Le maître tailleur avait épousé Anna Reppert, fille de verrier, en novembre 1704. Moins de deux mois après sa mort, son fils Johann Sebastian et sa fille Anna Margaretha se marient le même jour avec deux enfants de Johann Theobald Hubig, lui aussi tailleur et maître tisserand de lin.
+
+Sources · [SFL16](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=16) · [SF12](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=142) · [SF13](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143) · [SF15](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&oc=1&p=johann+sebastian) · [SFSCH9](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=9) · [SF20](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hubig&p=johann+theobald)
+
+### Un tisserand parti à la guerre
+
+D’après la généalogie de Klein, Konrad Kurtz part à la guerre en 1636. Il met ses biens en gage et les récupère en 1659, vingt-trois ans plus tard. Il exerce deux fonctions à Völklingen, celle de tisserand de lin et celle d’échevin. Son décès est donné au 29 juin 1697. Les généalogies ne s’accordent ni sur son âge ni sur le nom de son épouse. L’une donne le même nom à sa mère et à sa femme.
+
+Sources · [SFL24](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=24) · [SFL32](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=32) · [SFB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) · [SFB362](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=362) · [SFFSKK](https://ancestors.familysearch.org/de/LRFQ-Q6W/konrad-kurtz-1610-1697) · [SFSCH9](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=9)
 
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 

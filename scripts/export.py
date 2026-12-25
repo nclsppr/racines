@@ -82,6 +82,7 @@ marriage_refs.update({10:['KG7','KG8','LB1'],21:['KG9','KG10','SF1'],43:['SF2','
  344:['SF7'],345:['SF9'],346:['SF12','SF13'],347:['KG28','KG29'],348:['HZ348','HZ696'],677:['TJ1354','TJ1355'],
  690:['SF10'],692:['SF15','SF16','KG26','KG27'],693:['SF20','SF14'],695:['KG27','KG28'],1382:['SF17','SF18'],1383:['SF28','SF19'],708:['VH10'],709:['VH12','VH13'],710:['VH11','BK1'],1355:['TJ1355','TJ2710'],
  2766:['SF28','SF32','SF37'],2689:['TJ5378','TJ5379'],5532:['SF29','SF33'],11065:['SF29','SF30'],22128:['SF29']})
+marriage_refs.update({337:['KG31','KG32','SFB193','SFK158','SFP60'],693:['SFL16','SFK155','SF20','SF14'],674:['SFB86','SF3600','SF3601'],675:['SFB194','SF3617','SFP62'],1382:['SF17','SFP79','SFL15'],2764:['SFB235','SFL24'],2765:['SFP79'],5530:['SFL32','SFP79','SFP122'],5548:['SFP79','SFP124','SF3620'],11057:['SFL39'],11061:['SFL39','SFSCH9'],22192:['SFL42','SFP80','SF3628'],44385:['SFL47','SFP126']})
 birth_refs.update({196:['SC10'],197:['SC10'],198:['SC12'],199:['SC12']})
 death_refs.update({396:['SC22','SC12'],397:['SC20','SC21','SC12'],11354:['BT8','BT12']})
 marriage_refs.update({98:['SC10','SC11'],99:['SC12','SC13']})
@@ -500,6 +501,8 @@ for n in sorted(ppl):
     if n in (173,346,347):event('BAPM',{173:'7 DEC 1777',346:'23 NOV 1747',347:'21 MAY 1752'}[n],'Völklingen (Sarre)',['SF40'])
     if n==711:event('BAPM','MAR 1707','Ormersviller',['VH15'])
     if n==1419:event('BURI','23 DEC 1737','Volmunster',['VH14'])
+    if n in (337,674):event('BAPM',datefr(p['baptism']),p['baptismPlace'],['SFK158'])
+    if n==1349:event('BURI',datefr(p['burial']),p['burialPlace'],['SF3601'])
     if n==693:event('BAPM','18 FEB 1720','Völklingen (Sarre)',['SF12'])
     if n in (696,697):
         event('BAPM','28 OCT 1697' if n==696 else '18 APR 1692','Kölln (Sarre)',['HZ'+str(n)])
@@ -1332,6 +1335,9 @@ assert '2 STAT challenged' in records['@I13@']
 assert {'1 HUSB @I1338@','1 CHIL @I669@','1 CHIL @I671@'} <= set(records['@F669@'])
 assert '2 DATE 28 APR 1709' in records['@I334@'] and '1 BAPM' in records['@I334@']
 assert '2 DATE 25 APR 1786' in records['@F83@'] and '2 DATE 7 FEB 1775' in records['@F964013@']
+assert {'1 HUSB @I2700@','1 WIFE @I2701@','1 CHIL @I1350@','1 CHIL @I2775@'} <= set(records['@F1350@'])
+assert {'1 HUSB @I22192@','1 WIFE @I22193@','1 CHIL @I11060@','1 CHIL @I11096@'} <= set(records['@F11060@'])
+assert '1 BURI' in records['@I1349@'] and '1 BAPM' in records['@I337@']
 assert '1 CHIL @I960275@' in records['@F13@']
 assert '2 STAT challenged' in records['@I960275@']
 for child,flag in [(12,'leydinger'),(13,'walter')]:
