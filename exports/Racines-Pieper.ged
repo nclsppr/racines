@@ -9932,12 +9932,13 @@
 1 FAMC @F543@
 1 FAMS @F271@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Elle meurt six jours après son mari. Les travaux sur le peintre Valentin Metzinger la nomment Marie Goutt, fille d’un échevin. L’arbre de Philippe Pillet la marie le 30 janvier 1684, à douze ans. L’année de naissance ou celle d
-2 CONC u mariage est à vérifier. Sa fiche individuelle place aussi le décès au 24 août, quand l’étude sur le peintre retient octobre.
-1 SOUR @SP2@
-1 SOUR @SP5@
+1 NOTE Elle meurt six jours après son mari. Les travaux sur le peintre Valentin Metzinger la nomment Marie Goutt, fille d’un échevin. L’arbre de Philippe Pillet la marie le 30 janvier 1684, à douze ans. Avec une naissance le 14 août 167
+2 CONC 1, elle aurait eu douze ans et cinq mois au mariage et treize ou quatorze ans à la naissance d’Agnès en 1685. Il faut relire les registres de Saint-Avold pour confirmer ces trois dates. Sa fiche individuelle place aussi le décès a
+2 CONC u 24 août, quand l’étude sur le peintre retient octobre.
 1 SOUR @SMZ2@
 1 SOUR @SMZ1@
+1 SOUR @SP2@
+1 SOUR @SP5@
 1 SOUR @SSAL22@
 0 @I584@ INDI
 1 NAME Jean Georges /MATHIEU/
@@ -29045,17 +29046,31 @@
 2 PLAC Diefenbach-lès-Puttelange
 2 SOUR @SMV14@
 2 SOUR @SMV12@
+2 SOUR @SEML2@
+2 SOUR @SEML3@
+2 SOUR @SEML4@
+2 SOUR @SEML22@
 1 DEAT
 2 DATE 21 FEB 1953
 2 PLAC Sarreguemines
 2 SOUR @SMV14@
 2 SOUR @SMV12@
+2 SOUR @SEML2@
+2 SOUR @SEML3@
+2 SOUR @SEML4@
+2 SOUR @SEML22@
 1 FAMC @F960005@
 2 STAT challenged
 1 FAMS @F960002@
-1 NOTE Le relevé cite la table de Puttelange, vue 464, et indique un remariage en 1951 avec Charles Videau.
+1 FAMS @F964231@
+1 NOTE Le relevé cite la table de Puttelange, vue 464, et indique un remariage en 1951 avec Charles Videau. L’acte de décès de Jean Marie Émile, à Sarralbe en 2007, se retrouve dans l’index en cherchant Emma comme mère et Erich comm
+2 CONC e père.
 1 SOUR @SMV14@
 1 SOUR @SMV12@
+1 SOUR @SEML2@
+1 SOUR @SEML3@
+1 SOUR @SEML4@
+1 SOUR @SEML22@
 0 @I960008@ INDI
 1 NAME Pierre /PORTA/
 2 GIVN Pierre
@@ -45417,6 +45432,371 @@
 1 NOTE Le patronyme de son père est écrit Guerber dans la même généalogie. Le rapprochement avec un enfant né en 1854 demande une vérification.
 1 SOUR @SPST47@
 1 SOUR @SPST51@
+0 @I965679@ INDI
+1 NAME Jean Marie Émile /LEYDINGER/
+2 GIVN Jean Marie Émile
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 11 DEC 1944
+2 PLAC Puttelange-aux-Lacs
+2 SOUR @SEML1@
+2 SOUR @SEML2@
+2 SOUR @SEML3@
+2 SOUR @SEML4@
+2 SOUR @SEML5@
+2 SOUR @SEML7@
+2 SOUR @SDEF3@
+1 DEAT
+2 DATE 21 FEB 2007
+2 PLAC Sarralbe
+2 SOUR @SEML1@
+2 SOUR @SEML2@
+2 SOUR @SEML3@
+2 SOUR @SEML4@
+2 SOUR @SEML5@
+2 SOUR @SEML7@
+2 SOUR @SDEF3@
+1 FAMC @F960002@
+2 STAT challenged
+1 NOTE Le décès n° 20 de Sarralbe ressort avec Erich Leydinger et Emma Ritchen comme parents. Cette filiation très probable reste à vérifier dans le texte de l’acte. Jean naît trois jours après la mort d’Erich.
+1 SOUR @SEML1@
+1 SOUR @SEML2@
+1 SOUR @SEML3@
+1 SOUR @SEML4@
+1 SOUR @SEML5@
+1 SOUR @SEML7@
+1 SOUR @SDEF3@
+0 @I965680@ INDI
+1 NAME Eugène /LEYDINGER/
+2 GIVN Eugène
+2 SURN LEYDINGER
+1 SEX M
+1 EVEN
+2 TYPE Membre honoraire du Carnaval Club
+2 DATE FROM 1972
+2 PLAC Puttelange-aux-Lacs
+2 SOUR @SEML9@
+1 BIRT
+2 DATE 21 DEC 1941
+2 PLAC Puttelange-aux-Lacs
+2 SOUR @SEML7@
+2 SOUR @SEML8@
+2 SOUR @SEML9@
+2 SOUR @SEML23@
+2 SOUR @SMV12@
+2 SOUR @SMV14@
+1 DEAT
+2 DATE 21 DEC 2022
+2 PLAC Puttelange-aux-Lacs
+2 SOUR @SEML7@
+2 SOUR @SEML8@
+2 SOUR @SEML9@
+2 SOUR @SEML23@
+2 SOUR @SMV12@
+2 SOUR @SMV14@
+1 FAMC @F960002@
+2 STAT challenged
+1 ASSO @I965695@
+2 RELA Arrière-petits-enfants
+2 SOUR @SEML9@
+1 ASSO @I965696@
+2 RELA Arrière-petits-enfants
+2 SOUR @SEML9@
+1 ASSO @I965697@
+2 RELA Arrière-petits-enfants
+2 SOUR @SEML9@
+1 ASSO @I965698@
+2 RELA Arrière-petits-enfants
+2 SOUR @SEML9@
+1 FAMS @F964230@
+1 FAMS @F964233@
+1 NOTE L’arbre de Micka67 le rattache à Erick Leydinger et Emma Ritchen. Eugène naît avant leur mariage. Son avis de décès nomme Lucienne Fritz, son épouse. L’acte n° 69 de Puttelange permettrait de vérifier sa filiation. Son avis e
+2 CONC t celui du Carnaval Club rappellent ses obsèques à la chapelle de Diefenbach-lès-Puttelange et ses cinquante ans comme membre honoraire. La filiation de ses propres enfants est lue d’après l’ordre des noms du faire-part.
+1 SOUR @SEML7@
+1 SOUR @SEML8@
+1 SOUR @SEML9@
+1 SOUR @SEML23@
+1 SOUR @SMV12@
+1 SOUR @SMV14@
+0 @I965681@ INDI
+1 RESN privacy
+1 NAME Lucienne /FRITZ/
+2 GIVN Lucienne
+2 SURN FRITZ
+1 SEX F
+1 FAMS @F964230@
+1 NOTE L’avis du 23 décembre 2022 la nomme comme épouse d’Eugène Leydinger.
+1 SOUR @SEML9@
+0 @I965682@ INDI
+1 RESN privacy
+1 NAME Charles /VIDEAU/
+2 GIVN Charles
+2 SURN VIDEAU
+1 SEX M
+1 FAMS @F964231@
+1 NOTE Deux arbres proposent un second mariage d’Emma Ritchen avec Charles Videau en 1951. Le relevé du mariage reste à retrouver.
+1 SOUR @SMV14@
+1 SOUR @SEML10@
+1 SOUR @SEML22@
+0 @I965683@ INDI
+1 NAME Jean Charles /LEYDINGER/
+2 GIVN Jean Charles
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 4 SEP 1932
+2 PLAC Kaltenhouse
+2 SOUR @SEML11@
+2 SOUR @SEML12@
+2 SOUR @SLY8@
+2 SOUR @SEML13@
+2 SOUR @SEML14@
+2 SOUR @SEML15@
+1 DEAT
+2 DATE 20 AUG 2015
+2 PLAC Gœrsdorf
+2 SOUR @SEML11@
+2 SOUR @SEML12@
+2 SOUR @SLY8@
+2 SOUR @SEML13@
+2 SOUR @SEML14@
+2 SOUR @SEML15@
+1 FAMC @F960003@
+2 STAT challenged
+1 FAMS @F964232@
+1 NOTE Deux arbres proposent les mêmes parents. Le bulletin de Gries et le fichier de l’Insee donnent le 20 août 2015 pour son décès. L’avis familial indique le 21. Le décès est inscrit à Gœrsdorf sous le n° 20. Son mariage avec Ma
+2 CONC rguerite, situé en 1957 par deux arbres, reste à confirmer.
+1 SOUR @SEML11@
+1 SOUR @SEML12@
+1 SOUR @SLY8@
+1 SOUR @SEML13@
+1 SOUR @SEML14@
+1 SOUR @SEML15@
+0 @I965684@ INDI
+1 NAME Marguerite /BLAES/
+2 GIVN Marguerite
+2 SURN BLAES
+1 SEX F
+1 BIRT
+2 DATE 8 APR 1933
+2 PLAC Provins, Seine-et-Marne, France
+2 SOUR @SEML24@
+2 SOUR @SEML25@
+2 SOUR @SEML26@
+2 SOUR @SEML27@
+2 SOUR @SEML28@
+2 SOUR @SEML29@
+2 SOUR @SEML30@
+1 DEAT
+2 DATE 17 MAY 2022
+2 PLAC Haguenau
+2 SOUR @SEML24@
+2 SOUR @SEML25@
+2 SOUR @SEML26@
+2 SOUR @SEML27@
+2 SOUR @SEML28@
+2 SOUR @SEML29@
+2 SOUR @SEML30@
+1 FAMS @F964232@
+1 NOTE La paroisse écrit Bleez. Le décès de Marguerite Blaes, n° 410 à Haguenau, concorde avec le jour de son anniversaire relevé à Gries et la date de décès paroissiale. Deux arbres la rattachent à Jean Charles Leydinger.
+1 SOUR @SEML24@
+1 SOUR @SEML25@
+1 SOUR @SEML26@
+1 SOUR @SEML27@
+1 SOUR @SEML28@
+1 SOUR @SEML29@
+1 SOUR @SEML30@
+0 @I965685@ INDI
+1 NAME Adrien Robert /LEYDINGER/
+2 GIVN Adrien Robert
+2 SURN LEYDINGER
+1 SEX M
+1 BIRT
+2 DATE 15 FEB 1958
+2 PLAC Creutzwald
+2 SOUR @SEML31@
+2 SOUR @SEML32@
+2 SOUR @SEML28@
+1 DEAT
+2 DATE 5 APR 2022
+2 PLAC Contamine-sur-Arve (Haute-Savoie)
+2 SOUR @SEML31@
+2 SOUR @SEML32@
+2 SOUR @SEML28@
+1 FAMC @F964232@
+2 STAT challenged
+1 NOTE L’arbre de Micka67 propose Jean Charles Leydinger et Marguerite Blaes comme parents. L’acte n° 188 de Contamine-sur-Arve permettrait de vérifier cette filiation.
+1 SOUR @SEML31@
+1 SOUR @SEML32@
+1 SOUR @SEML28@
+0 @I965686@ INDI
+1 NAME Béatrice Annelyse /LEYDINGER/
+2 GIVN Béatrice Annelyse
+2 SURN LEYDINGER
+1 SEX F
+1 BIRT
+2 DATE 18 APR 1959
+2 PLAC Creutzwald
+2 SOUR @SEML31@
+2 SOUR @SEML33@
+2 SOUR @SLY8@
+1 DEAT
+2 DATE 30 JUN 2013
+2 PLAC Rodez (Aveyron)
+2 SOUR @SEML31@
+2 SOUR @SEML33@
+2 SOUR @SLY8@
+1 FAMC @F964232@
+2 STAT challenged
+1 NOTE Le fichier de l’Insee écrit Annelyse et donne Rodez, acte n° 441. Un arbre écrit Annelise. Les deux arbres proposent une Béatrice née en 1959, avec des lieux de décès qui divergent. La filiation reste à vérifier.
+1 SOUR @SEML31@
+1 SOUR @SEML33@
+1 SOUR @SLY8@
+0 @I965687@ INDI
+1 NAME Angèle Liliane /LEYDINGER/
+2 GIVN Angèle Liliane
+2 SURN LEYDINGER
+1 SEX F
+1 BIRT
+2 DATE 7 JUL 1960
+2 PLAC Freyming-Merlebach
+2 SOUR @SEML31@
+2 SOUR @SEML34@
+2 SOUR @SEML28@
+1 DEAT
+2 DATE 23 APR 2015
+2 PLAC Metz-Tessy (Haute-Savoie)
+2 SOUR @SEML31@
+2 SOUR @SEML34@
+2 SOUR @SEML28@
+1 FAMC @F964232@
+2 STAT challenged
+1 NOTE Dans la recherche par les parents Jean Charles Leydinger et Marguerite Blaes, l’arbre de Micka67 indique les deux prénoms et l’année 1960. Le décès n° 314 à Metz-Tessy permettrait de vérifier la filiation.
+1 SOUR @SEML31@
+1 SOUR @SEML34@
+1 SOUR @SEML28@
+0 @I965694@ INDI
+1 RESN privacy
+1 NAME Sébastien /LEYDINGER/
+2 GIVN Sébastien
+2 SURN LEYDINGER
+1 SEX M
+1 FAMC @F964233@
+1 NOTE Son nom figure parmi les enfants et leurs conjoints dans l’avis d’Eugène.
+1 SOUR @SEML9@
+0 @I965688@ INDI
+1 RESN privacy
+1 NAME Patricia /NEUMANN/
+2 GIVN Patricia
+2 SURN NEUMANN
+1 SEX F
+1 FAMC @F964233@
+2 STAT challenged
+1 ASSO @I965689@
+2 RELA Conjoint cité
+2 SOUR @SEML9@
+1 NOTE Probablement la fille d’Eugène. Le faire-part réunit les enfants et leurs conjoints sous une même rubrique. Seul le nom du couple y est indiqué.
+1 SOUR @SEML9@
+0 @I965689@ INDI
+1 RESN privacy
+1 NAME Jean-Luc /NEUMANN/
+2 GIVN Jean-Luc
+2 SURN NEUMANN
+1 SEX M
+1 ASSO @I965688@
+2 RELA Conjointe citée
+2 SOUR @SEML9@
+1 NOTE Cité avec Patricia dans l’avis de la famille d’Eugène Leydinger.
+1 SOUR @SEML9@
+0 @I965690@ INDI
+1 RESN privacy
+1 NAME Erika /SINGER/
+2 GIVN Erika
+2 SURN SINGER
+1 SEX F
+1 FAMC @F964233@
+2 STAT challenged
+1 ASSO @I965691@
+2 RELA Conjoint cité
+2 SOUR @SEML9@
+1 NOTE Probablement la fille d’Eugène. Le faire-part réunit les enfants et leurs conjoints sous une même rubrique. Seul le nom du couple y est indiqué.
+1 SOUR @SEML9@
+0 @I965691@ INDI
+1 RESN privacy
+1 NAME Jean-Paul /SINGER/
+2 GIVN Jean-Paul
+2 SURN SINGER
+1 SEX M
+1 ASSO @I965690@
+2 RELA Conjointe citée
+2 SOUR @SEML9@
+1 NOTE Cité avec Erika dans l’avis de la famille d’Eugène Leydinger.
+1 SOUR @SEML9@
+0 @I965692@ INDI
+1 RESN privacy
+1 NAME Kathia /RODEWALD/
+2 GIVN Kathia
+2 SURN RODEWALD
+1 SEX F
+1 FAMC @F964233@
+2 STAT challenged
+1 ASSO @I965693@
+2 RELA Conjoint cité
+2 SOUR @SEML9@
+1 NOTE Probablement la fille d’Eugène. Le faire-part réunit les enfants et leurs conjoints sous une même rubrique. Seul le nom du couple y est indiqué.
+1 SOUR @SEML9@
+0 @I965693@ INDI
+1 RESN privacy
+1 NAME Eric /RODEWALD/
+2 GIVN Eric
+2 SURN RODEWALD
+1 SEX M
+1 ASSO @I965692@
+2 RELA Conjointe citée
+2 SOUR @SEML9@
+1 NOTE Cité avec Kathia dans l’avis de la famille d’Eugène Leydinger.
+1 SOUR @SEML9@
+0 @I965695@ INDI
+1 RESN privacy
+1 NAME Timothé
+2 GIVN Timothé
+1 SEX U
+1 ASSO @I965680@
+2 RELA Arrière-grand-père
+2 SOUR @SEML9@
+1 NOTE Le faire-part nomme les quatre arrière-petits-enfants d’Eugène sans préciser leurs noms de famille ni leurs parents.
+1 SOUR @SEML9@
+0 @I965696@ INDI
+1 RESN privacy
+1 NAME Kenjy
+2 GIVN Kenjy
+1 SEX U
+1 ASSO @I965680@
+2 RELA Arrière-grand-père
+2 SOUR @SEML9@
+1 NOTE Le faire-part nomme les quatre arrière-petits-enfants d’Eugène sans préciser leurs noms de famille ni leurs parents.
+1 SOUR @SEML9@
+0 @I965697@ INDI
+1 RESN privacy
+1 NAME Candice
+2 GIVN Candice
+1 SEX U
+1 ASSO @I965680@
+2 RELA Arrière-grand-père
+2 SOUR @SEML9@
+1 NOTE Le faire-part nomme les quatre arrière-petits-enfants d’Eugène sans préciser leurs noms de famille ni leurs parents.
+1 SOUR @SEML9@
+0 @I965698@ INDI
+1 RESN privacy
+1 NAME Wendy
+2 GIVN Wendy
+1 SEX U
+1 ASSO @I965680@
+2 RELA Arrière-grand-père
+2 SOUR @SEML9@
+1 NOTE Le faire-part nomme les quatre arrière-petits-enfants d’Eugène sans préciser leurs noms de famille ni leurs parents.
+1 SOUR @SEML9@
 0 @I960090@ INDI
 1 NAME Marie Anne /PFEIFFER/
 2 GIVN Marie Anne
@@ -56643,6 +57023,8 @@
 0 @F960002@ FAM
 1 HUSB @I960005@
 1 WIFE @I960007@
+1 CHIL @I965679@
+1 CHIL @I965680@
 1 MARR
 2 DATE 29 JUN 1942
 2 PLAC Puttelange-aux-Lacs
@@ -56654,6 +57036,7 @@
 1 HUSB @I960002@
 1 WIFE @I960012@
 1 CHIL @I960013@
+1 CHIL @I965683@
 1 MARR
 2 DATE 25 SEP 1931
 2 PLAC Oberdorf-Spachbach
@@ -59677,6 +60060,53 @@
 2 SOUR @SPST51@
 1 SOUR @SPST47@
 1 SOUR @SPST51@
+0 @F964230@ FAM
+1 HUSB @I965680@
+1 WIFE @I965681@
+1 RESN privacy
+1 MARR Y
+2 SOUR @SEML9@
+1 SOUR @SEML9@
+0 @F964231@ FAM
+1 HUSB @I965682@
+1 WIFE @I960007@
+1 MARR
+2 DATE 1951
+2 PLAC Puttelange-aux-Lacs
+2 SOUR @SMV14@
+2 SOUR @SEML10@
+2 SOUR @SEML22@
+2 NOTE Mariage à confirmer sur le registre. L’année est proposée par deux arbres.
+1 SOUR @SMV14@
+1 SOUR @SEML10@
+1 SOUR @SEML22@
+0 @F964232@ FAM
+1 HUSB @I965683@
+1 WIFE @I965684@
+1 CHIL @I965685@
+1 CHIL @I965686@
+1 CHIL @I965687@
+1 MARR
+2 DATE 1957
+2 SOUR @SEML28@
+2 SOUR @SEML29@
+2 SOUR @SEML30@
+2 SOUR @SEML24@
+2 SOUR @SEML25@
+2 NOTE Mariage à confirmer sur le registre. L’année est proposée par deux arbres.
+1 SOUR @SEML28@
+1 SOUR @SEML29@
+1 SOUR @SEML30@
+1 SOUR @SEML24@
+1 SOUR @SEML25@
+0 @F964233@ FAM
+1 HUSB @I965680@
+1 RESN privacy
+1 CHIL @I965694@
+1 CHIL @I965688@
+1 CHIL @I965690@
+1 CHIL @I965692@
+1 SOUR @SEML9@
 0 @F960027@ FAM
 1 HUSB @I960091@
 1 WIFE @I960110@
@@ -65783,10 +66213,10 @@
 1 MARR
 2 DATE 24 OCT 1665
 2 PLAC Saint-Avold
-2 SOUR @SP2@
-2 SOUR @SP5@
 2 SOUR @SMZ2@
 2 SOUR @SMZ1@
+2 SOUR @SP2@
+2 SOUR @SP5@
 2 SOUR @SSAL22@
 1 SOUR @SP5@
 1 SOUR @SMZ3@
@@ -81884,4 +82314,124 @@
 0 @SPLG6@ SOUR
 1 TITL Cercle généalogique de Yutz Trois Frontières • Catalogue des livres de familles, Rosselange, 1655–1906
 1 NOTE https://cgy3f.fr/la-bibliotheque/livres-des-familles-57-a-a-z.html
+0 @SEML1@ SOUR
+1 TITL Insee via Acte-Décès • Sarralbe, décès de Jean Marie Émile Leydinger le 21 février 2007, n° 20
+1 NOTE https://www.acte-deces.fr/acte-de-deces-sarralbe-2007
+0 @SEML2@ SOUR
+1 TITL Filae • Relevés associatifs, décès de Jean Marie Émile Leydinger, 2007, parents Erich Leydinger et Emma Ritchen
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Jean+Marie+Emile&ffn=Erich&fln=Leydinger&mfn=Emma&mln=Ritchen&sy=2007&ey=2007&yf=5
+0 @SEML3@ SOUR
+1 TITL Filae • Relevés associatifs, Erich Leydinger cité comme père en 2007, conjointe Emma Ritchen
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Erich&pln=Ritchen&pfn=Emma&sy=2007&ey=2007&yf=5
+0 @SEML4@ SOUR
+1 TITL Filae • Relevés associatifs, Emma Ritchen citée comme mère en 2007, conjoint Erich Leydinger
+1 NOTE https://www.filae.com/search?ln=Ritchen&fn=Emma&pln=Leydinger&pfn=Erich&sy=2007&ey=2007&yf=5
+0 @SEML5@ SOUR
+1 TITL Filae • Arbre des Jantzen, Jean Marie Émile Leydinger, parents Eric Leydinger et Emma Ritchen
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Jean+Marie+Emile&ffn=Eric&fln=Leydinger&mfn=Emma&mln=Ritchen
+0 @SEML6@ SOUR
+1 TITL Filae • Arbre des Jantzen, Eric Leydinger, fils de Jean et Marguerite Mohr et époux Ritchen
+1 NOTE https://www.filae.com/search?ln=Leydinger&pln=Ritchen&mfn=Marguerite&mln=Mohr&ffn=Jean&fln=Leydinger&fn=
+0 @SEML7@ SOUR
+1 TITL Filae • Arbre de Micka67, Eugène et Jean Marie Émile Leydinger, parents Erick Leydinger et Emma Ritchen
+1 NOTE https://www.filae.com/search?ln=Leydinger&ffn=Erick&fln=Leydinger&mfn=Emma&mln=Ritchen&fn=
+0 @SEML8@ SOUR
+1 TITL Insee via Acte-Décès • Puttelange-aux-Lacs, décès d’Eugène Leydinger le 21 décembre 2022, n° 69
+1 NOTE https://www.acte-deces.fr/acte-de-deces-puttelange-aux-lacs-2022
+0 @SEML9@ SOUR
+1 TITL Le Républicain lorrain • Eugène Leydinger, avis de la famille et du Carnaval Club de Puttelange-aux-Lacs, 23 décembre 2022, réf. 995749045_LRL_1 et 995749059_LRL_1
+1 NOTE https://www.libramemoria.com/defunts/leydinger--eugene-/95cbc53df0bd4e6d8c2ef8d3be41d9d8
+0 @SEML10@ SOUR
+1 TITL Filae • Arbre des Jantzen, Emma Ritchen, recherche sur le mariage de 1951 avec Charles Videau
+1 NOTE https://www.filae.com/search?ln=Ritchen&fn=Emma&pln=Videau&pfn=Charles&sy=1951&ey=1951&yf=5
+0 @SEML11@ SOUR
+1 TITL Filae • Arbres de Micka67 et de jaspardwilly, Jean Charles Leydinger, parents François Adam Leydinger et Mathilde Bossenmeyer
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Jean+Charles&ffn=Francois+Adam&fln=Leydinger&mfn=Mathilde&mln=Bossenmeyer
+0 @SEML12@ SOUR
+1 TITL Filae • Arbre de Micka67, Mariette Leydinger, parents François Adam Leydinger et Mathilde Bossenmeyer
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Mariette&ffn=Francois+Adam&fln=Leydinger&mfn=Mathilde&mln=Bossenmeyer
+0 @SEML13@ SOUR
+1 TITL Commune de Gries • Conseil municipal du 10 septembre 2012, p. 2, les 80 ans de Jean-Charles Leydinger le 4 septembre
+1 NOTE https://www.gries.eu/mairie/conseil-municipal-10-09-12.pdf#page=2
+0 @SEML14@ SOUR
+1 TITL Commune de Gries • Gries’Infos de mars 2016, p. 12, décès de Jean-Charles Leydinger au 20 août 2015
+1 NOTE https://www.gries.eu/mairie/gries-info-mars-2016.pdf#page=12
+0 @SEML15@ SOUR
+1 TITL Les Dernières Nouvelles d’Alsace • Avis de Jean Charles Leydinger, obsèques à Gries le 25 août 2015, réf. 913206800_DNA_1
+1 NOTE https://www.libramemoria.com/defunts/leydinger-jean-charles/e4ec24db8c2a491cb53c5cc135958e35
+0 @SEML16@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de la ville centrale, 1941–1980, A–L, p. 514, les Leidinger et Hélène Élise Martha Walter, n° 1516 de 1955
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349914.pdf#page=514
+0 @SEML17@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Naissances d’Altenkessel, p. 41, Margareta Leidinger, n° 6 de 1907
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349897.pdf#page=41
+0 @SEML18@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Naissances de Brebach, p. 68, deux Leidinger en 1908 et 1910
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf#page=68
+0 @SEML19@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Naissances de Dudweiler, p. 88, Adelheid Katharina Leidinger, n° 335 de 1910
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349948.pdf#page=88
+0 @SEML20@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Naissances d’Ensheim, p. 13, les trois Leidinger de 1903 à 1908
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349924.pdf#page=13
+0 @SEML21@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Naissances de Gersweiler, 1901–1910
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349930.pdf
+0 @SEML22@ SOUR
+1 TITL Filae • Arbres de Micka67 et des Jantzen, Emma Ritchen, née en 1923 et mariée à un Leydinger
+1 NOTE https://www.filae.com/search?ln=Ritchen&fn=Emma&pln=Leydinger
+0 @SEML23@ SOUR
+1 TITL Filae • Relevé du décès et arbres, recherche des Leydinger ayant Ritchen pour mère
+1 NOTE https://www.filae.com/search?ln=Leydinger&mln=Ritchen&sy=1900&ey=2025&yf=5&fn=
+0 @SEML24@ SOUR
+1 TITL Commune de Gries • Conseil municipal du 6 mai 2013, p. 2, les 80 ans de Marguerite Leydinger le 8 avril
+1 NOTE https://www.gries.eu/mairie/conseil-municipal-06-05-2013.pdf#page=2
+0 @SEML25@ SOUR
+1 TITL Mon lien paroissial • Communauté Terre de Missions, novembre–décembre 2022, p. 8, Marguerite Leydinger née Bleez, décès le 17 mai à 89 ans
+1 NOTE https://www.gries.eu/culture/mon-lien-paroissial-novembre-decembre.pdf#page=8
+0 @SEML26@ SOUR
+1 TITL Insee • Fichier des décès de 2022, BLAES Marguerite, née le 8 avril 1933 à Provins, décès le 17 mai 2022 à Haguenau, n° 410
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20230209-094802/deces-2022.txt
+0 @SEML27@ SOUR
+1 TITL Insee via Acte-Décès • Haguenau, décès de Marguerite Blaes, 17 mai 2022, n° 410
+1 NOTE https://www.acte-deces.fr/acte-de-deces-haguenau-2022
+0 @SEML28@ SOUR
+1 TITL Filae • Arbres de Micka67 et jaspardwilly, Jean Charles Leydinger, épouse Marguerite Blaes et parents François Adam Leydinger et Mathilde Bossenmeyer
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Jean+Charles&pln=Blaes&pfn=Marguerite&ffn=Francois+Adam&fln=Leydinger&mfn=Mathilde&mln=Bossenmeyer
+0 @SEML29@ SOUR
+1 TITL Filae • Les deux arbres, Marguerite Blaes née en 1933 en Seine-et-Marne, conjoint Jean Charles Leydinger
+1 NOTE https://www.filae.com/search?ln=Blaes&fn=Marguerite&pln=Leydinger&pfn=Jean+Charles
+0 @SEML30@ SOUR
+1 TITL Filae • Les deux arbres, recherche de Marguerite Blaes et Jean Charles Leydinger sur l’année 1957
+1 NOTE https://www.filae.com/search?ln=Blaes&fn=Marguerite&pln=Leydinger&pfn=Jean+Charles&sy=1957&ey=1957&yf=5
+0 @SEML31@ SOUR
+1 TITL Filae • Arbres de Micka67 et de jaspardwilly, enfants Leydinger de Jean Charles et Marguerite Blaes
+1 NOTE https://www.filae.com/search?ln=Leydinger&fln=Leydinger&ffn=Jean+Charles&mln=Blaes&mfn=Marguerite&fn=
+0 @SEML32@ SOUR
+1 TITL Insee via Acte-Décès • Contamine-sur-Arve, décès d’Adrien Robert Leydinger, 5 avril 2022, n° 188
+1 NOTE https://www.acte-deces.fr/acte-de-deces-contamine-sur-arve-2022
+0 @SEML33@ SOUR
+1 TITL Insee via Acte-Décès • Rodez, décès de Béatrice Annelyse Leydinger, 30 juin 2013, n° 441
+1 NOTE https://www.acte-deces.fr/acte-de-deces-rodez-2013
+0 @SEML34@ SOUR
+1 TITL Insee via Acte-Décès • Metz-Tessy, décès d’Angèle Liliane Leydinger, 23 avril 2015, n° 314
+1 NOTE https://www.acte-deces.fr/acte-de-deces-metz-tessy-2015
+0 @SAWZ13@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1613, Berghaupten, 1er janvier 1810, baptême de Bernardus, p. 517, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-43
+0 @SAWZ14@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, 21 mars 1815, naissance de Magdalena, au milieu de la page de droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-15
+0 @SAWZ15@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1613, Berghaupten, 21 décembre 1810, baptême de Johannes Evangelista Brüderle, p. 533 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-51
+0 @SAWZ16@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1613, Berghaupten, 6 janvier 1811, décès de Johannes Evangelist Brüderle, n° 1 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-13
+0 @SAWZ17@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, 2 mars 1863, acte n° 9a, en bas à droite, extrait du registre de Gengenbach pour Josef Brüderle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-210
+0 @SAWZ18@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, p. 516, suite et signatures de l’extrait pour Josef Brüderle, en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-211
 0 TRLR

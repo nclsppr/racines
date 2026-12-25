@@ -981,6 +981,12 @@ relative_death_refs.update({960364:['PLG4'],960369:['PLG5']})
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not birth) and not death)
+    if i==965680:
+        raw('1 EVEN')
+        raw('2 TYPE Membre honoraire du Carnaval Club')
+        raw('2 DATE FROM 1972')
+        text_line(2,'PLAC',place('Puttelange-aux-Lacs'))
+        cite(['EML9'],2)
     if i==967034:
         text_line(1,'NAME',g+' /GRIMM/')
         raw('2 TYPE birth')
@@ -1293,7 +1299,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if mum:raw(f'1 WIFE @I{mum}@')
     if f==967503:
         text_line(1,'NOTE','Le relevé donne les deux époux. Vérifier si Pierre est le veuf de Madeleine Frison avant de réunir les deux foyers.')
-    if f in (964152,964153,964154,964195,964196,964197,964198,964199):raw('1 RESN privacy')
+    if f in (964152,964153,964154,964195,964196,964197,964198,964199,964230,964233):raw('1 RESN privacy')
     if f==964078:
         raw('1 EVEN')
         raw('2 TYPE Mariage religieux')
@@ -1313,7 +1319,9 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'PLAC',place('Hülzweiler (Sarre)' if f==966101 else 'Thalexweiler (Sarre)'))
         cite(['RSRT374'],2)
     extra_children(f)
-    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228):event('MARR',when,where,ref.split())
+    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230):event('MARR',when,where,ref.split())
+    if f in (964231,964232):
+        text_line(2,'NOTE','Mariage à confirmer sur le registre. L’année est proposée par deux arbres.')
     if f==960087:cite(['PLG4'])
     if f==960088:cite(['PLG4','PLG5'])
     if f==966119:
@@ -1613,6 +1621,12 @@ added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
 added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930029))
 added_families+=sum(f'@F{i}@' in records for i in range(930001,930011))
 assert (added_relatives,added_families)==(35,14)
+for child in (965679,965680,965683,965685,965686,965687,965688,965690,965692):
+    assert '2 STAT challenged' in records[f'@I{child}@']
+assert '1 WIFE @I965681@' not in records['@F964233@']
+for child in range(965695,965699):
+    assert not any(line.startswith('1 FAMC') for line in records[f'@I{child}@'])
+    assert '1 ASSO @I965680@' in records[f'@I{child}@']
 for child in range(965605,965609):
     assert not any(line.startswith('1 FAMC') for line in records[f'@I{child}@'])
     assert '1 ASSO @I960287@' in records[f'@I{child}@']

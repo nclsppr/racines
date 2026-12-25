@@ -2460,6 +2460,18 @@ Selon Rainer Falk, Heinrich Weis épouse Antonie Bartosch le 15 juin 1886 à Alt
 
 Sources · [TWZ966023](https://gw.geneanet.org/rfalk1?lang=fr&n=weis&p=heinrich) · [TWZ966031](https://gw.geneanet.org/rfalk1?lang=fr&n=bartosch&p=antonie) · [TWZP60](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=60) · [TWZP7](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=7)
 
+### À Sarrebruck, une autre famille Leidinger et Walter
+
+Dans la table des décès de Sarrebruck, une femme porte les deux noms recherchés. Le n° 1516 de 1955 est celui d’Helene Elise Martha Leidinger, née Walter. Aucun de ses prénoms ne correspond à Rose. Sur cette même page, le seul Peter est inscrit sous les prénoms Peter Adolf. Ni Emil ni Émile n’apparaît parmi ces Leidinger. Cette table couvre le centre de Sarrebruck de 1941 à 1980. Les communes voisines ont leurs propres registres.
+
+Sources · [EML16](https://scopearchiv.saarbruecken.de/Dateien/69/D349914.pdf#page=514) · [SAW9](https://www.saarbruecken.de/kultur/stadtarchiv/familienforschung/personenstandsregister) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
+
+### Quelle naissance en Sarre en 1907 ?
+
+À Altenkessel, le n° 6 de 1907 porte le nom de Leidinger. Le prénom est Margareta. À Brebach, les Leidinger inscrits entre 1901 et 1910 se prénomment August Jakob et Maria Gertraud. Les tables de cette période à Dudweiler, Ensheim et Gersweiler ne livrent pas non plus d’Emil Peter. Ces cinq tables ne couvrent ni toute la ville de Sarrebruck ni Püttlingen, où Margareta Mohr est née. L’année 1907 n’est encore qu’une hypothèse pour Émile.
+
+Sources · [EML17](https://scopearchiv.saarbruecken.de/Dateien/69/D349897.pdf#page=41) · [EML18](https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf#page=68) · [EML19](https://scopearchiv.saarbruecken.de/Dateien/69/D349948.pdf#page=88) · [EML20](https://scopearchiv.saarbruecken.de/Dateien/69/D349924.pdf#page=13) · [EML21](https://scopearchiv.saarbruecken.de/Dateien/69/D349930.pdf) · [SAW9](https://www.saarbruecken.de/kultur/stadtarchiv/familienforschung/personenstandsregister) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48)
+
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
 De Suzanne Bonhomme à deux foyers situés vers 1590. En suivant sa mère, on retrouve aussi les meuniers de Ditschwiller.
@@ -2723,6 +2735,48 @@ Sources · [LY38](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/29
 À Freyming, deux pages du registre des mariages renvoient à la même cérémonie du 4 novembre 1949. Pierre Jean Leydinger figure à la lettre L et Marie Rose Moser à la lettre M. Le fichier des décès donne une Marie-Rose Moser née à Freyming le 1ᵉʳ avril 1928 et morte à Carling le 2 avril 2008, le lendemain de ses 80 ans. Elle aurait eu 21 ans au mariage. L’acte de décès n° 11 pourrait nommer son époux. Le mariage n° 104 permettrait ensuite de comparer les naissances des deux époux et de lire le nom des parents de Pierre Jean.
 
 Sources · [LY15](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/479) · [LY16](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/483) · [MOS1](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191225/deces-2008.txt) · [MOS2](https://www.acte-deces.fr/recherche-deces-famille-moser) · [LY49](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/253) · [MOS3](https://lannuaire.service-public.gouv.fr/grand-est/moselle/cd0d8a65-5761-40de-8626-338072cbf5a3)
+
+### Jean naît trois jours après la mort d’Erich
+
+Le 8 décembre 1944, Erich Leydinger, incorporé de force, meurt aux environs d’Aix-la-Chapelle. Le 11, Jean Marie Émile Leydinger naît à Puttelange. Le relevé de son décès à Sarralbe en 2007 ressort avec Erich Leydinger et Emma Ritchen pour parents. En cherchant chacun des deux adultes, on retrouve le même décès dans les rôles de père et de mère. L’acte n° 20 reste à lire.
+
+Sources · [DEF3](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=1016267) · [LY84](https://francearchives.gouv.fr/fr/facomponent/7f541e8c5d9de8105ef2fb15c789e795dca97583) · [EML1](https://www.acte-deces.fr/acte-de-deces-sarralbe-2007) · [EML2](https://www.filae.com/search?ln=Leydinger&fn=Jean+Marie+Emile&ffn=Erich&fln=Leydinger&mfn=Emma&mln=Ritchen&sy=2007&ey=2007&yf=5) · [EML3](https://www.filae.com/search?ln=Leydinger&fn=Erich&pln=Ritchen&pfn=Emma&sy=2007&ey=2007&yf=5) · [EML4](https://www.filae.com/search?ln=Ritchen&fn=Emma&pln=Leydinger&pfn=Erich&sy=2007&ey=2007&yf=5) · [EML5](https://www.filae.com/search?ln=Leydinger&fn=Jean+Marie+Emile&ffn=Eric&fln=Leydinger&mfn=Emma&mln=Ritchen) · [EML6](https://www.filae.com/search?ln=Leydinger&pln=Ritchen&mfn=Marguerite&mln=Mohr&ffn=Jean&fln=Leydinger&fn=) · [MV14](https://gw.geneanet.org/mickaelvo?lang=en&n=ritchen&p=emma)
+
+### Le jour de ses 81 ans
+
+Le 21 décembre 2022, Eugène Leydinger meurt à Puttelange-aux-Lacs, où il est né le 21 décembre 1941. Le Carnaval Club lui rend hommage après cinquante années comme membre honoraire. Sa famille annonce une messe pour le 24 décembre à la chapelle de Diefenbach. L’avis nomme son épouse Lucienne Fritz, puis Patricia, Erika, Sébastien et Kathia dans la rubrique des enfants et de leurs conjoints. L’arbre de Micka67 fait d’Eugène le frère aîné de Jean Marie Émile. Si cette filiation se confirme, Eugène avait six mois au mariage d’Erich et d’Emma, le 29 juin 1942.
+
+Sources · [EML8](https://www.acte-deces.fr/acte-de-deces-puttelange-aux-lacs-2022) · [EML9](https://www.libramemoria.com/defunts/leydinger--eugene-/95cbc53df0bd4e6d8c2ef8d3be41d9d8) · [EML7](https://www.filae.com/search?ln=Leydinger&ffn=Erick&fln=Leydinger&mfn=Emma&mln=Ritchen&fn=) · [EML23](https://www.filae.com/search?ln=Leydinger&mln=Ritchen&sy=1900&ey=2025&yf=5&fn=) · [MV12](https://gw.geneanet.org/mickaelvo?lang=en&n=leydinger&p=erick) · [MV14](https://gw.geneanet.org/mickaelvo?lang=en&n=ritchen&p=emma)
+
+### Un second mariage pour Emma à Puttelange ?
+
+L’arbre de Mickael Vogt donne à Emma Ritchen un second mari, Charles Videau. Une recherche sur le nom des deux époux et l’année 1951 retrouve aussi Emma dans l’arbre des Jantzen. Pour cette jeune femme née en 1923, deux mariages sont indiqués à Puttelange. Il reste à reprendre la table des mariages de 1951 et à vérifier si la mariée y figure comme veuve d’Erich Leydinger.
+
+Sources · [MV14](https://gw.geneanet.org/mickaelvo?lang=en&n=ritchen&p=emma) · [EML10](https://www.filae.com/search?ln=Ritchen&fn=Emma&pln=Videau&pfn=Charles&sy=1951&ey=1951&yf=5) · [EML22](https://www.filae.com/search?ln=Ritchen&fn=Emma&pln=Leydinger)
+
+### Les 80 ans de Jean-Charles à Gries
+
+Le 4 septembre 2012, la commune de Gries inscrit les 80 ans de Jean-Charles Leydinger dans son agenda. C’est le jour anniversaire du Jean Charles né à Kaltenhouse le 4 septembre 1932. Deux arbres lui donnent pour parents François Adam Leydinger et Mathilde Bossenmeyer. Il serait donc le frère de Mariette, née dans la même commune en 1929. Le bulletin municipal et l’Insee datent sa mort du 20 août 2015. L’avis de sa famille indique le 21 et annonce la cérémonie du 25 à l’église catholique de Gries. L’acte n° 20 de Gœrsdorf permettrait de vérifier la date et la filiation.
+
+Sources · [EML13](https://www.gries.eu/mairie/conseil-municipal-10-09-12.pdf#page=2) · [EML11](https://www.filae.com/search?ln=Leydinger&fn=Jean+Charles&ffn=Francois+Adam&fln=Leydinger&mfn=Mathilde&mln=Bossenmeyer) · [EML12](https://www.filae.com/search?ln=Leydinger&fn=Mariette&ffn=Francois+Adam&fln=Leydinger&mfn=Mathilde&mln=Bossenmeyer) · [LY8](https://www.acte-deces.fr/recherche-deces-famille-leydinger) · [EML14](https://www.gries.eu/mairie/gries-info-mars-2016.pdf#page=12) · [EML15](https://www.libramemoria.com/defunts/leydinger-jean-charles/e4ec24db8c2a491cb53c5cc135958e35)
+
+### Marguerite, de Provins à Gries
+
+Le 8 avril 2013 à Gries, la municipalité fête les 80 ans de Marguerite Leydinger. En 2022, la paroisse inscrit Marguerite Leydinger née Bleez parmi ses défunts. Elle est morte le 17 mai à 89 ans. Les deux dates concordent avec celles de Marguerite Blaes, née à Provins le 8 avril 1933 et morte à Haguenau le 17 mai 2022. Sous cette orthographe, deux arbres la donnent pour épouse à Jean Charles Leydinger. Les deux fiches ressortent sur l’année 1957, qui pourrait être celle de leur mariage.
+
+Sources · [EML24](https://www.gries.eu/mairie/conseil-municipal-06-05-2013.pdf#page=2) · [EML25](https://www.gries.eu/culture/mon-lien-paroissial-novembre-decembre.pdf#page=8) · [EML26](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20230209-094802/deces-2022.txt) · [EML27](https://www.acte-deces.fr/acte-de-deces-haguenau-2022) · [EML28](https://www.filae.com/search?ln=Leydinger&fn=Jean+Charles&pln=Blaes&pfn=Marguerite&ffn=Francois+Adam&fln=Leydinger&mfn=Mathilde&mln=Bossenmeyer) · [EML29](https://www.filae.com/search?ln=Blaes&fn=Marguerite&pln=Leydinger&pfn=Jean+Charles) · [EML30](https://www.filae.com/search?ln=Blaes&fn=Marguerite&pln=Leydinger&pfn=Jean+Charles&sy=1957&ey=1957&yf=5)
+
+### Deux Béatrice à neuf mois d’intervalle
+
+Les arbres consultés donnent à Jean Charles Leydinger et Marguerite Blaes deux filles, Béatrice et Angèle. Celui de Micka67 ajoute un fils, Adrien Robert. On retrouve à Creutzwald les naissances d’Adrien Robert en février 1958 et de Béatrice Annelyse en avril 1959. Le fichier des décès situe la naissance d’Angèle Liliane en juillet 1960 sur le territoire de l’actuelle Freyming-Merlebach. Pour Béatrice, les arbres divergent sur le lieu du décès. Le fichier national donne Rodez en 2013. Une autre Béatrice Leydinger, prénommée aussi Nathalie, était née neuf mois plus tôt à Metz et est morte en 1983 à Hombourg-Haut. Les actes des trois enfants proposés restent à lire pour confirmer leurs parents.
+
+Sources · [EML31](https://www.filae.com/search?ln=Leydinger&fln=Leydinger&ffn=Jean+Charles&mln=Blaes&mfn=Marguerite&fn=) · [EML32](https://www.acte-deces.fr/acte-de-deces-contamine-sur-arve-2022) · [EML33](https://www.acte-deces.fr/acte-de-deces-rodez-2013) · [EML34](https://www.acte-deces.fr/acte-de-deces-metz-tessy-2015) · [LY8](https://www.acte-deces.fr/recherche-deces-famille-leydinger)
+
+### Quatre générations autour d’Eugène
+
+Dans le faire-part de 2022, Patricia et Jean-Luc Neumann, Erika et Jean-Paul Singer, Sébastien Leydinger, Kathia et Eric Rodewald sont réunis sous la même rubrique. L’ordre des prénoms suggère que Patricia, Erika et Kathia sont les filles d’Eugène. Les petits-enfants sont cités avec leurs conjoints. On y lit les prénoms de Joffrey et Elodie, Steve et Laetitia, Anais et Pascal, Mélodie, Brice et Julie, Laura et Jordan, Dylan et Camille. Pour les quatre arrière-petits-enfants, seuls les prénoms sont donnés. Timothé, Kenjy, Candice et Wendy sont donc reliés à Eugène sans leur attribuer de parents ni de nom de famille.
+
+Sources · [EML9](https://www.libramemoria.com/defunts/leydinger--eugene-/95cbc53df0bd4e6d8c2ef8d3be41d9d8)
 
 ## [Les Kupper, les Metz et les familles du pays de Bitche](https://racines.pieper.fr/#siersthal)
 
@@ -4226,9 +4280,21 @@ Sources · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46) · [AWZ8]
 
 ### La mariée du 9 juillet 1832
 
-Le curé de Berghaupten désigne le marié comme veuf sans rappeler ses parents. Pour Maria Anna Zopf, célibataire, il donne les noms de son père Josef Zopf et de sa mère Catharina. Le nom de famille de Catharina paraît se lire Lang. La table de l’année classe le couple à la lettre B, sous le nom du mari, et renvoie au n° 5. Seize ans après les noces, la naissance de Maria Theresia à Berghaupten rappelle les noms du couple.
+Le curé de Berghaupten désigne le marié comme veuf sans rappeler ses parents. Pour Maria Anna Zopf, célibataire, il donne les noms de son père Josef Zopf et de sa mère Catharina. Le dernier mot de la ligne est difficile à lire. Deux baptêmes plus anciens de la même paroisse suggèrent la lecture Kranz. Le 1ᵉʳ janvier 1810, le prêtre baptise en latin Bernardus, fils de Joseph Zapf et de Katharina Kranz. Le 21 mars 1815, il inscrit en allemand la naissance de Magdalena. Son père, Joseph Zapf, est bourgeois et journalier à Berghaupten. Sa mère s’appelle Katharina Kranz. Le lien de ces deux enfants avec Maria Anna reste à vérifier.
 
-Sources · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) · [AWZ4](https://www.landesarchiv-bw.de/plink/?f=5-482249-314)
+Sources · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) · [AWZ4](https://www.landesarchiv-bw.de/plink/?f=5-482249-314) · [AWZ13](https://www.landesarchiv-bw.de/plink/?f=5-482245-43) · [AWZ14](https://www.landesarchiv-bw.de/plink/?f=5-482246-15)
+
+### Les parents de Carl et la signature de Josef
+
+Au premier mariage de Carl Brüderle, en 1831, le curé donne au marié pour père Josef Brüderle et pour mère Maria Anna. Le nom de la mère semble se lire Zapf. Un baptême du 21 décembre 1810 nomme en toutes lettres les époux Josef Brüderle et Maria Anna Zapf. Leur fils Johannes Evangelista naît dans l’après-midi et reçoit le baptême à quatre heures. Au bas de la page, on distingue les signatures de Josef Brüderle et de Matthias Walter, le parrain. L’enfant meurt le 6 janvier 1811. Il pourrait être un frère cadet de Carl.
+
+Sources · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46) · [AWZ15](https://www.landesarchiv-bw.de/plink/?f=5-482245-51) · [AWZ16](https://www.landesarchiv-bw.de/plink/?f=5-482245-13)
+
+### Le décès de Josef à Gengenbach
+
+Dans le registre de Berghaupten, une copie transmise par la paroisse de Gengenbach porte le n° 9a. Josef Brüderle y est dit mort le 2 mars 1863 à 62 ans. Il porte le prénom de son père, Josef Brüderle, bourgeois et journalier. Sa mère s’appelait Maria Anna Zapf. Tous deux étaient déjà décédés. Ces parents sont aussi ceux de Johannes Evangelista en 1810. Le rapprochement avec le premier mariage de Carl suggère que Josef était son frère aîné.
+
+Sources · [AWZ17](https://www.landesarchiv-bw.de/plink/?f=5-482250-210) · [AWZ18](https://www.landesarchiv-bw.de/plink/?f=5-482250-211) · [AWZ15](https://www.landesarchiv-bw.de/plink/?f=5-482245-51) · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 

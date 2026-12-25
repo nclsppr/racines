@@ -17,7 +17,7 @@ people=[
  (960004,12,True,'Louis','LEYDINGER','M',('28 OCT 1911',ST),('4 MAY 1989',FM),'','LY20 MV11 CB1 LY8 MID1 LY14 EG9 LMP13 LMP14','Ludwig dans la table de Sainte-Marie. Le mariage n° 47 de Freyming est l’union probable de ce Louis avec Émilie Kaczmarek. Décès n° 142.'),
  (960005,12,True,'Erich','LEYDINGER','M',('13 JUN 1915',ST),('8 DEC 1944','Environs d’Aix-la-Chapelle, Allemagne'),'Militaire incorporé de force','LY84 DEF3 AE1 CB3 MV12 MV14','Nommé Erick dans la fiche de Mémoire des Hommes, qui précise son grade de soldat. Mort pour la France. Le dossier AC 21 P 226629 est conservé par le Service historique de la Défense. Décès transcrit à Puttelange-aux-Lacs.'),
  (960006,960004,True,'Sophie','PORTA','F',('16 NOV 1904','Morsbach'),('8 FEB 1976',FM),'','LY25 MV13 SPT1','Son nom et le mariage du 26 septembre 1927 figurent dans la marge de la naissance de Johann. Le fichier des décès donne le n° 59.'),
- (960007,960005,True,'Emma','RITCHEN','F',('1 JAN 1923',DP),('21 FEB 1953','Sarreguemines'),'','MV14 MV12','Le relevé cite la table de Puttelange, vue 464, et indique un remariage en 1951 avec Charles Videau.'),
+ (960007,960005,True,'Emma','RITCHEN','F',('1 JAN 1923',DP),('21 FEB 1953','Sarreguemines'),'','MV14 MV12 EML2 EML3 EML4 EML22','Le relevé cite la table de Puttelange, vue 464, et indique un remariage en 1951 avec Charles Videau. L’acte de décès de Jean Marie Émile, à Sarralbe en 2007, se retrouve dans l’index en cherchant Emma comme mère et Erich comme père.'),
  (960008,None,False,'Pierre','PORTA','M',('13 NOV 1880','Forbach'),('31 MAR 1954','Saint-Avold'),'','MV13 MV17','Père de Sophie selon Mickael Vogt.'),
  (960009,None,False,'Hélène','BARTHEL','F',('14 APR 1884','Morsbach'),None,'','MV13 MV18','Mère de Sophie selon le relevé de Morsbach.'),
  (960010,None,False,'Eugène','RITCHEN','M',('14 OCT 1896',DP),('23 APR 1972','Créhange'),'','MV14 MV15 EG4','Père proposé pour Emma. Le fichier des décès le nomme Eugène dit Pierre. Acte n° 24 de Créhange.'),
@@ -1234,6 +1234,35 @@ unions.extend([
  (964228, 965673, 965677, None, None, 'PST47 PST50'),
  (964229, 965673, 965678, '2 FEB 1864', 'Tarquimpol', 'PST47 PST51'),
 ])
+
+# Puttelange et Gries. Les deux rattachements proposés à la fratrie d’Émile restent à vérifier.
+people.extend([
+ (965679, 960002, True, 'Jean Marie Émile', 'LEYDINGER', 'M', ('11 DEC 1944', 'Puttelange-aux-Lacs'), ('21 FEB 2007', 'Sarralbe'), '', 'EML1 EML2 EML3 EML4 EML5 EML7 DEF3', 'Le décès n° 20 de Sarralbe ressort avec Erich Leydinger et Emma Ritchen comme parents. Cette filiation très probable reste à vérifier dans le texte de l’acte. Jean naît trois jours après la mort d’Erich.'),
+ (965680, 960002, True, 'Eugène', 'LEYDINGER', 'M', ('21 DEC 1941', 'Puttelange-aux-Lacs'), ('21 DEC 2022', 'Puttelange-aux-Lacs'), '', 'EML7 EML8 EML9 EML23 MV12 MV14', 'L’arbre de Micka67 le rattache à Erick Leydinger et Emma Ritchen. Eugène naît avant leur mariage. Son avis de décès nomme Lucienne Fritz, son épouse. L’acte n° 69 de Puttelange permettrait de vérifier sa filiation. Son avis et celui du Carnaval Club rappellent ses obsèques à la chapelle de Diefenbach-lès-Puttelange et ses cinquante ans comme membre honoraire. La filiation de ses propres enfants est lue d’après l’ordre des noms du faire-part.'),
+ (965681, None, False, 'Lucienne', 'FRITZ', 'F', None, None, '', 'EML9', 'L’avis du 23 décembre 2022 la nomme comme épouse d’Eugène Leydinger.'),
+ (965682, None, False, 'Charles', 'VIDEAU', 'M', None, None, '', 'MV14 EML10 EML22', 'Deux arbres proposent un second mariage d’Emma Ritchen avec Charles Videau en 1951. Le relevé du mariage reste à retrouver.'),
+ (965683, 960003, True, 'Jean Charles', 'LEYDINGER', 'M', ('4 SEP 1932', 'Kaltenhouse'), ('20 AUG 2015', 'Gœrsdorf'), '', 'EML11 EML12 LY8 EML13 EML14 EML15', 'Deux arbres proposent les mêmes parents. Le bulletin de Gries et le fichier de l’Insee donnent le 20 août 2015 pour son décès. L’avis familial indique le 21. Le décès est inscrit à Gœrsdorf sous le n° 20. Son mariage avec Marguerite, situé en 1957 par deux arbres, reste à confirmer.'),
+ (965684, None, False, 'Marguerite', 'BLAES', 'F', ('8 APR 1933', 'Provins (Seine-et-Marne)'), ('17 MAY 2022', 'Haguenau'), '', 'EML24 EML25 EML26 EML27 EML28 EML29 EML30', 'La paroisse écrit Bleez. Le décès de Marguerite Blaes, n° 410 à Haguenau, concorde avec le jour de son anniversaire relevé à Gries et la date de décès paroissiale. Deux arbres la rattachent à Jean Charles Leydinger.'),
+ (965685, 964232, True, 'Adrien Robert', 'LEYDINGER', 'M', ('15 FEB 1958', 'Creutzwald'), ('5 APR 2022', 'Contamine-sur-Arve (Haute-Savoie)'), '', 'EML31 EML32 EML28', 'L’arbre de Micka67 propose Jean Charles Leydinger et Marguerite Blaes comme parents. L’acte n° 188 de Contamine-sur-Arve permettrait de vérifier cette filiation.'),
+ (965686, 964232, True, 'Béatrice Annelyse', 'LEYDINGER', 'F', ('18 APR 1959', 'Creutzwald'), ('30 JUN 2013', 'Rodez (Aveyron)'), '', 'EML31 EML33 LY8', 'Le fichier de l’Insee écrit Annelyse et donne Rodez, acte n° 441. Un arbre écrit Annelise. Les deux arbres proposent une Béatrice née en 1959, avec des lieux de décès qui divergent. La filiation reste à vérifier.'),
+ (965687, 964232, True, 'Angèle Liliane', 'LEYDINGER', 'F', ('7 JUL 1960', 'Freyming-Merlebach'), ('23 APR 2015', 'Metz-Tessy (Haute-Savoie)'), '', 'EML31 EML34 EML28', 'Dans la recherche par les parents Jean Charles Leydinger et Marguerite Blaes, l’arbre de Micka67 indique les deux prénoms et l’année 1960. Le décès n° 314 à Metz-Tessy permettrait de vérifier la filiation.'),
+])
+unions.extend([
+ (964230, 965680, 965681, None, None, 'EML9'),
+ (964231, 965682, 960007, '1951', 'Puttelange-aux-Lacs', 'MV14 EML10 EML22'),
+ (964232, 965683, 965684, '1957', None, 'EML28 EML29 EML30 EML24 EML25'),
+])
+
+# L’avis cite ensemble les enfants et leurs conjoints. La mère n’est pas précisée.
+unions.append((964233,965680,None,None,None,'EML9'))
+people.append((965694,964233,False,'Sébastien','LEYDINGER','M',None,None,'','EML9','Son nom figure parmi les enfants et leurs conjoints dans l’avis d’Eugène.'))
+for i,prenom,compagnon,nom in [(965688,'Patricia','Jean-Luc','NEUMANN'),(965690,'Erika','Jean-Paul','SINGER'),(965692,'Kathia','Eric','RODEWALD')]:
+    people.append((i,964233,True,prenom,nom,'F',None,None,'','EML9','Probablement la fille d’Eugène. Le faire-part réunit les enfants et leurs conjoints sous une même rubrique. Seul le nom du couple y est indiqué.'))
+    people.append((i+1,None,False,compagnon,nom,'M',None,None,'','EML9','Cité avec '+prenom+' dans l’avis de la famille d’Eugène Leydinger.'))
+    relations.append((i,i+1,'Conjoint cité','Conjointe citée','EML9'))
+for i,prenom in enumerate(('Timothé','Kenjy','Candice','Wendy'),965695):
+    people.append((i,None,False,prenom,'','U',None,None,'','EML9','Le faire-part nomme les quatre arrière-petits-enfants d’Eugène sans préciser leurs noms de famille ni leurs parents.'))
+    relations.append((965680,i,'Arrière-petits-enfants','Arrière-grand-père','EML9'))
 
 import siewiller
 people.extend(siewiller.people)

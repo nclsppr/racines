@@ -72,6 +72,8 @@ def publish_relatives(records,ancestors,sources,path):
         children=members('1 CHIL ')
         if not any(n in people for n in adults+children):continue
         date,town=event_data(lines,'MARR')
+        if any(s.startswith('2 NOTE Mariage à confirmer') for s in lines):
+            date = (date+' · ' if date else '')+'à confirmer'
         families.append(dict(id=int(key[2:-1]),adults=adults,children=children,
             married=any(s.startswith('1 MARR') for s in lines),wedding=' · '.join(filter(None,[date,town])),
             sources=references(lines)))
