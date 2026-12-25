@@ -11047,9 +11047,11 @@
 2 PLAC Saint-Avold
 1 FAMS @F542@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Ascendance écartée pour incohérence chronologique. Homonymie possible avec la branche Muller. Deux Nicolas Metzinger sont dits morts en 1675. Les deux fiches restent distinctes.
+1 NOTE Probablement le même homme que l’échevin Nicolas Metzinger de la branche Muller. Il se marie en août 1657 à Saint-Avold, deux ans après la mort de la première épouse de l’échevin, et meurt le 15 mars 1675. Les deux fiches res
+2 CONC tent distinctes tant que l’acte n’est pas lu. Les parents proposés par l’arbre en ligne sont écartés, car les dates ne concordent pas.
 1 SOUR @SP5@
 1 SOUR @SMZ2@
+1 SOUR @SE@
 0 @I1085@ INDI
 1 NAME Marie Barbe Marguerite /BALLEVRE/
 2 GIVN Marie Barbe Marguerite
@@ -14285,9 +14287,11 @@
 1 DEAT
 2 DATE 1675
 1 FAMS @F1180@
-1 NOTE Échevin. La liste donne aussi METZGER, METZIGER, BOUCHER, BOUCHY et BOUCHE. Deux Nicolas Metzinger sont dits morts en 1675. Les deux fiches restent distinctes.
+1 NOTE Échevin. La liste donne aussi METZGER, METZIGER, BOUCHER, BOUCHY et BOUCHE. Probablement le même homme que Nicolas Metzinger, le grand-père du peintre, mort à Saint-Avold le 15 mars 1675. Les deux fiches restent distinctes tant que l
+2 CONC ’acte n’est pas lu.
 1 NOTE Liste Muller, numéro d’origine 3384. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+1 SOUR @SMZ2@
 0 @I2361@ INDI
 1 NAME Claudine
 2 GIVN Claudine
@@ -33847,6 +33851,7 @@
 1 CHIL @I542@
 1 SOUR @SP5@
 1 SOUR @SMZ2@
+1 SOUR @SE@
 0 @F543@ FAM
 1 HUSB @I1086@
 1 WIFE @I1087@
@@ -34737,6 +34742,7 @@
 1 WIFE @I2361@
 1 CHIL @I1180@
 1 SOUR @SE@
+1 SOUR @SMZ2@
 0 @F1181@ FAM
 1 HUSB @I2362@
 1 CHIL @I1181@

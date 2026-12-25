@@ -3266,6 +3266,12 @@ La famille ne descend pas du peintre, qui n’a pas eu d’enfant, mais de sa s�
 
 Sources · [MZ11](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+margaretha) · [MZ12](https://gw.geneanet.org/pilou1964?lang=fr&n=feibel&p=margaretha) · [MZ13](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=mathias) · [P5](https://gw.geneanet.org/pilou1964?lang=en&m=A&t=T&v=6&n=feibel&p=margaretha&image=on&marriage=on&full=on) · [P2](https://gw.geneanet.org/pilou1964?lang=en&m=A&n=pieper&p=guillaume&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on)
 
+### Un ancêtre commun à Auguste et Marguerite ?
+
+Deux Nicolas Metzinger meurent à Saint-Avold en 1675, l’un dans l’ascendance d’Auguste Pieper, l’autre dans celle de sa femme Marguerite Muller. Côté Muller, la liste familiale en fait un échevin, aussi appelé Boucher, dont la première épouse, Claudine, meurt en 1655. Côté Pieper, l’arbre en ligne marie Nicolas à Marie Barbe Ballevre en août 1657 et lui donne pour fils François, boucher de métier. Un veuf remarié deux ans plus tard explique bien les deux listes. Auguste et Marguerite, mariés en 1901, descendraient alors du même homme, lui à la septième génération et elle à la huitième. Jean Bernard Metzinger, maire selon la liste, serait le demi-frère de François. L’acte de mariage de 1657 devrait dire si Nicolas était veuf.
+
+Sources · [E](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md) · [MZ2](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois)
+
 ### Ce qui reste à vérifier
 
 Les dates de François Metzinger et de sa femme concordent entre l’arbre en ligne et l’étude sur le peintre. Celle-ci ne nomme pourtant ni Marie Marguerite ni Valentin Gout, et parle seulement d’une fille d’échevin. Une notice en anglais appelle la mère Maria Magdalena Valentini, ce qui peut se lire en latin « fille de Valentin ». Un second Valentin Gout, tabellion, c’est-à-dire notaire, apparaît dans un inventaire de février 1720. Son lien avec l’aubergiste n’est pas connu. L’arbre place la naissance de Marie Marguerite à Sarrelouis le 29 novembre 1691, alors que la famille vit à Saint-Avold. Ce baptême et le mariage du 9 juin 1716 à Saint-Avold sont les deux actes à lire en priorité.

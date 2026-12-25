@@ -10,7 +10,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | B | [Famille • Mariage Pieper–Breyer, W03, tableau du 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) | 5 |
 | C | [Famille • Enfants Pieper et descendance Muller–Dorr, W05 et W06, 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w05) | 7 |
 | D | [Famille • Descendance Pieper–Muller et portraits, W12, 21 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w12) | 4 |
-| E | [Famille • Ancêtres Muller, liste du 5 avril 2013, transmise en 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md) | 141 |
+| E | [Famille • Ancêtres Muller, liste du 5 avril 2013, transmise en 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md) | 142 |
 | F | [Le Républicain Lorrain • Avis de Gérard Pieper, 24 août 2016](https://www.libramemoria.com/defunts/pieper-gerard/81e67f6fbb2c4f71a8bb9e31945afec3) | 2 |
 | G | [Insee • Fichier des décès de 2016, Forbach n° 375 • via Libra Memoria](https://www.libramemoria.com/defunts/pieper-gerard/723603985c584c4ca5f65e83b6c13a33) | 1 |
 | H | [Insee • Fichier des décès de 1988, Freyming-Merlebach n° 301 • via Libra Memoria](https://www.libramemoria.com/defunts/pieper-friederic/a8a7f83a709445f88c6e213e1881e862) | 1 |
@@ -1852,7 +1852,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SAV3 | [Denis Schneider • Valentin Goutt à l’auberge du Grand-Cerf, juillet 1706, thèse de 1998, pages 348 et 349, vues 36 et 37](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=37) | 1 |
 | SAV4 | [Denis Schneider • Le tabellion Valentin Gout, février 1720, thèse de 1998, page 546, vue 234](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=234) | 0 |
 | MZ1 | [David Krašovec • La formation artistique de Valentin Metzinger, extraits du Cahier du Pays naborien n° 17, Société d’histoire du pays naborien](http://shpn.fr/histoire_pays_naborien/metzinger.html) | 2 |
-| MZ2 | [Geneanet • Philippe Pillet, François Metzinger, Marie Madeleine Gout et leurs treize enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois) | 4 |
+| MZ2 | [Geneanet • Philippe Pillet, François Metzinger, Marie Madeleine Gout et leurs treize enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois) | 5 |
 | MZ3 | [Geneanet • Philippe Pillet, Valentin Gout, échevin, mort le 15 mai 1706 à Saint-Avold](https://gw.geneanet.org/pilou1964?lang=fr&n=gout&p=valentin) | 1 |
 | MZ4 | [Galerie nationale de Slovénie • Valentin Metzinger (Saint-Avold, 1699 − Ljubljana, 1759)](https://www.ng-slo.si/en/permanent-collection/1700-1800/valentin-metzinger?tab=collections&authorId=515) | 0 |
 | MZ5 | [Wikipédia en anglais • Valentin Metzinger](https://en.wikipedia.org/wiki/Valentin_Metzinger) | 0 |
