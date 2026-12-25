@@ -17,6 +17,8 @@ assert.equal(numbers.size, letters.length);
 for(const [i] of requests) assert(letters[i]?.trim(), 'Lettre '+i);
 assert.match(letters[26],/mariage n° 29/);
 assert.match(sources.BR31.title,/mariages de .*Paul/);
+assert.match(letters[32],/Wallerchen.*14 avril 1905/);
+assert.match(sources.BRX6.url,/wucher-marianne/);
 assert.match(letters[31],/1675 W.*médaille/);
 assert.match(sources.LY96.url,/404$/);
 assert.match(sources.LY97.url,/412$/);

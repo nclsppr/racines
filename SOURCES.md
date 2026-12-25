@@ -2081,6 +2081,34 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BAW16 | [Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, naissances de 1848, p. 268, n° 25 · Maria Theresia Brüderle](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) | 0 |
 | BAW17 | [Filae • Naissances et baptêmes d’Allemagne, enfants Wussler de mère Bruderle, 1865–1900. Le filtre géographique Baden-Baden regroupe aussi des entrées de Berghaupten.](https://www.filae.com/search?ln=Wussler&mln=Bruderle&sy=1865&ey=1900&yf=5&lon=8.23944&lat=48.7606&gid=2953504&fc=PPL&di=2892794&ri=2953481&pn=Baden-Baden%2C+District+de+Karlsruhe%2C+Bade-Wurtemberg%2C+Allemagne&pf=2) | 0 |
 | BGW6 | [Filae • Georg Walter, parents Johann Walter et Theresia Späth, relevés de 1869](https://www.filae.com/search?ln=Walter&fn=Georg&mln=Sp%C3%A4th&ffn=Johann&mfn=Theresia) | 0 |
+| BRV4 | [Vaudreching • Contacts de la mairie](https://vaudreching.fr/contacter-la-mairie-de-vaudreching/) | 0 |
+| BRX1 | [AD Moselle • Freyming, décès de Marie Catherine Breyer le 20 mars 1929, n° 48, à droite · 9 NUM /8E243, vue 314](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/314) | 0 |
+| BRX2 | [AD Moselle • Freyming, décès de Marie Catherine Knoepfly le 20 mars 1929, n° 48, première ligne à droite · 9 NUM /8E243, vue 324](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/324) | 0 |
+| BRX3 | [AD Moselle • Freyming, naissance de Marie Anne Breyer le 28 janvier 1938, dernière ligne à droite · 9 NUM /8E243, vue 347](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/347) | 0 |
+| BRX4 | [Filae • Arbre de Breyer Philippe, Wucherjohnny, Marie Anne Breyer en 1938 avec les critères Philippe Breyer et Elfriede Hildegarde Schmitt](https://www.filae.com/search?ln=Breyer&fn=Marie+Anne&mln=Schmitt&ffn=Philippe&mfn=Elfriede+Hildegarde&fln=Breyer) | 0 |
+| BRX5 | [Insee • Fichier des personnes décédées en 2012, Marie Anne Breyer, Metz n° 961](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191851/deces-2012.txt) | 0 |
+| BRX6 | [Le Républicain Lorrain • Marianne Wucher née Breyer, avis du 3 mai 2012, Libra Memoria](https://www.libramemoria.com/defunts/wucher-marianne/215cc814cc444688b00a9e4d448ad8da) | 0 |
+| CAV1 | [Filae • Mariage de Zina Cavallini en 1934, née en Italie en 1915, recherche avec Paul Breyer et Egisto Cavallini](https://www.filae.com/search?ln=Cavallini&ffn=Egisto&fln=Cavallini&yf=5&fn=Zina&pln=Breyer&pfn=Paul&sy=1934&ey=1934) | 0 |
+| CAV2 | [Filae • Egisto Cavallini, cité comme père dans les mariages en Moselle, et deux arbres donnant 1880](https://www.filae.com/search?ln=Cavallini&fn=Egisto&yf=5) | 0 |
+| CAV3 | [Filae • Relevés associatifs et arbres Caroline_astruc et Stephane.P368, recherche des Cavallini avec le prénom du père Egisto](https://www.filae.com/search?ln=Cavallini&fln=Cavallini&ffn=Egisto&yf=5) | 0 |
+| CAV4 | [Insee • Fichier des personnes décédées en 2000, Alba Marie Cavallini, Biot n° 43](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190504/deces-2000.txt) | 0 |
+| CAV5 | [AD Moselle • Freyming, mariage de Charles et Alba Marie, le 4 février 1929, n° 9, les deux époux à gauche · 9 NUM /8E243, vue 284](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/284) | 0 |
+| CAV6 | [Filae • Alba Marie Cavallini, née en 1911, recherche avec le nom du père Egisto Cavallini](https://www.filae.com/search?ln=Cavallini&fn=Alba+Marie&fln=Cavallini&ffn=Egisto) | 0 |
+| CAV7 | [Filae • Charles ou Carlo Otello Mario Cavallini, né en 1908, recherche avec le nom du père Egisto Cavallini](https://www.filae.com/search?ln=Cavallini&fn=Charles&fln=Cavallini&ffn=Egisto) | 0 |
+| BRX7 | [Filae • Arbre de Breyer Philippe, recherche en 2012 avec les noms complets de Philippe Breyer et Elfriede Hildegarde Schmitt](https://www.filae.com/search?ln=Breyer&fn=Marie+Anne&mln=Schmitt&ffn=Philippe&mfn=Elfriede+Hildegarde&fln=Breyer&sy=2012&ey=2012) | 0 |
+| CAV8 | [Filae • Charles Ferruccio Carli, né en 1902, mariage en 1929 avec Alba Marie Cavallini](https://www.filae.com/search?ln=Carli&pln=Cavallini&pfn=Alba+Marie&sy=1929&ey=1929) | 0 |
+| CAV9 | [Filae • Charles Otello Mario Cavallini au mariage de 1933, recherche avec le prénom du père Egisto](https://www.filae.com/search?ln=Cavallini&fn=Charles&ffn=Egisto&sy=1933&ey=1933) | 0 |
+| CAV10 | [Filae • Arbre Perotin – Allbach, Iris Jeanne Marie Cavallini née en 1934, prénom du père Carlo](https://www.filae.com/search?ln=Cavallini&fn=Iris&ffn=Carlo) | 0 |
+| CAV11 | [AD Moselle • Freyming, naissance d’Iris Jeanne Marie Cavallini le 5 décembre 1934, n° 177, et de Lucien Pierre le 20 juin 1933, n° 106, à droite · 9 NUM /8E243, vue 348](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/348) | 0 |
+| CAV12 | [Insee • Fichier des personnes décédées en 2015, Angeline Cavallini, Vence n° 95](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192119/deces-2015.txt) | 0 |
+| CAV13 | [Filae • Iris Jeanne Marie, recherche dans l’arbre Perotin – Allbach avec Carlo Otello Mario Cavallini et l’année 2005](https://www.filae.com/search?ln=Cavallini&fn=Iris&ffn=Carlo+Otello+Mario&fln=Cavallini&sy=2005&ey=2005) | 0 |
+| CAV14 | [Filae • Angeline, recherche dans l’arbre de Caroline Maury avec le prénom du père Egisto et l’année 2015](https://www.filae.com/search?ln=Cavallini&fn=Angeline&fln=Cavallini&ffn=Egisto&sy=2015&ey=2015&yf=5) | 0 |
+| CAV15 | [Filae • Alba Marie Cavallini, recherche du mariage de 1929 avec le nom Carli et le prénom du père Egisto](https://www.filae.com/search?ln=Cavallini&fn=Alba&ffn=Egisto&pln=Carli&sy=1929&ey=1929) | 0 |
+| CAV16 | [Filae • Mariage de Zina Cavallini avec Paul Breyer, recherche avec les prénoms Egisto et Marie](https://www.filae.com/search?ln=Cavallini&fn=Zina&ffn=Egisto&pln=Breyer&mfn=Marie) | 0 |
+| CAV17 | [Filae • Naturalisations, Lucien Cavallini né en Moselle en 1933](https://www.filae.com/search?ln=Cavallini&fn=Lucien&sy=1933&ey=1933) | 0 |
+| CAV18 | [Filae • Alba Marie Cavallini, recherche du mariage en 1929 avec les prénoms Egisto et Marie](https://www.filae.com/search?ln=Cavallini&fn=Alba&ffn=Egisto&mfn=Marie&sy=1929&ey=1929) | 0 |
+| CAV19 | [Filae • Charles Otello Mario Cavallini, recherche du mariage en 1933 avec les prénoms Egisto et Marie](https://www.filae.com/search?ln=Cavallini&fn=Charles&ffn=Egisto&mfn=Marie&sy=1933&ey=1933) | 0 |
+| CAV20 | [Filae • Egisto Cavallini cité dans trois mariages, recherche avec le prénom Marie pour la conjointe](https://www.filae.com/search?ln=Cavallini&fn=Egisto&pfn=Marie) | 0 |
 
 ## Pistes annexes
 

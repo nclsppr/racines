@@ -1,5 +1,6 @@
 let civic='https://www.freyming-merlebach.fr/',forbach='https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html',saar='https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/';
 const requests=[
+ [32,'Vaudreching · Moselle','La naissance de Christian Breyer','Le 14 avril 1905, n° 5 à Wallerchen. Comparer les noms des parents à ceux de Guillaume et relever les mariages en marge.','Mairie de Vaudreching',S.BRV4.url],
  [31,'Saint-Julien-lès-Metz · Archives de la Moselle','Les sept enfants de Marguerite Mohr','Le fonds 1675 W de la médaille de la Famille française pourrait donner les noms des enfants. La liste de 1949 mentionne sept enfants à Freyming.','Archives départementales de la Moselle',S.LF14A.url],
  [30,'Metz · Archives municipales','Emma Louise Marie, le 24 septembre 1926','Naissance sous Walter et Flaus dans la table de Metz. Vérifier le numéro, la filiation et les mentions marginales.','Archives municipales de Metz',S.EMF7.url],
  [29,'Berghaupten · Allemagne','Les naissances de Louise et de Rose Walter','Rechercher Luise en 1905 et Rosa en 1908. Les deux filles pourraient être nées à Berghaupten de Georg Walter et Anna Wußler.','Standesamt Berghaupten',S.BHU10.url],
@@ -297,6 +298,16 @@ Le Journal officiel du 4 mai 1949, page 198 F. F., mentionne à Freyming Mme Lei
 Le versement 1675 W du service de la médaille de la Famille française conserve-t-il son dossier ? S’il est communicable, serait-il possible d’obtenir la copie du feuillet énumérant les enfants ou de savoir si Émile Pierre Leydinger, époux de Rose Walter, y figure avec sa date et son lieu de naissance ?
 
 Je recherche aussi la référence d’un éventuel fonds pour la distinction reçue en 1938 par Mme Leydinger, née Rose Walter, à Merlebach. Merci de m’indiquer les modalités de consultation et de ne pas engager de frais sans mon accord.
+
+Bien cordialement,
+Nicolas Pieper`);
+data.letters.push(`Objet — Naissance de Christian Breyer à Vaudreching, le 14 avril 1905
+
+Madame, Monsieur,
+
+Dans le cadre de mes recherches familiales, je souhaiterais obtenir une copie, de préférence numérique, de l’acte de naissance de Christian Breyer, inscrit à Vaudreching (Wallerchen) le 14 avril 1905 sous le n° 5. La référence figure à droite, vue 81 de la table décennale conservée aux Archives de la Moselle sous la cote 9 NUM /8E703.
+
+Si une copie n’est pas possible, pourriez-vous m’indiquer les noms, prénoms, professions et lieux de résidence des parents, ainsi que les éventuelles mentions marginales de mariage et de décès ? Je cherche à vérifier si les parents sont Christian Breyer et Joséphine Sabine Trunzler, et si ce fils est le Chrétien Breyer qui s’est marié à Freyming en 1927 puis en 1936.
 
 Bien cordialement,
 Nicolas Pieper`);

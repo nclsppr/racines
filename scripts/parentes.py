@@ -198,7 +198,7 @@ people.extend([
  (960239,None,False,'Jean','MULLER','M',('1902','L’Hôpital'),None,'Mineur selon le relevé','BR44 BR45 FI29 FI30 LB1 LB2','Il épouse Joséphine Breyer le 19 février 1925 à Béning-lès-Saint-Avold, n° 2. Le relevé la nomme Anne. Le lien avec Josephina Maria née aux Pays-Bas est probable.'),
  (960240,None,False,'Aloyse','RAUSCHENBERGER','M',('1905','Allemagne'),('23 JUL 1933','Freyming'),'','BR41 BR42 FI32 BRR8 BRR9 BRR20','Le mariage n° 75 du 20 décembre 1928 nomme Catherine Breyer. Le journal de 1933 situe sa mort rue de la Montagne à 28 ans. Il laisse sa femme et deux enfants dont les prénoms restent à vérifier.'),
  (960241,10,True,'Chrétien','BREYER','M',('14 APR 1905','Vaudreching'),None,'','BRV1 BRV2 BRV3 BR43 BR41 BR31 BRAD1 FI31 FI24 FI25 BRR14 BRR18','La naissance de Christian Breyer figure au n° 5 de la table de Wallerchen. Le nom de la mère et l’année des deux relevés de mariage concordent. Les mariages de Freyming le relient à Marie Catherine Knoepfly en 1927 puis à Anne Marie Adt en 1936. Son rattachement à la fratrie de Guillaume reste probable.'),
- (960242,None,False,'Marie Catherine','KNOEPFLY','F',('1908',''),None,'','BR43 FI33','Épouse de Chrétien Breyer en 1927. La table semble porter Knœpfley. La graphie de l’index et l’année de naissance restent à contrôler.')
+ (960242,None,False,'Marie Catherine','KNOEPFLY','F',('1908',''),('20 MAR 1929','Freyming'),'','BR43 FI33 BRX1 BRX2','Épouse de Chrétien Breyer en 1927. Les tables de Freyming l’inscrivent sous Knoepfly et Breyer au décès n° 48. L’année de naissance vient de l’index du mariage.')
 ])
 unions.extend([
  (960071,960237,960236,'1 JUN 1920','Freyming','BR28 BR39 FI27'),
@@ -209,7 +209,7 @@ relations.append((940002,960239,'Époux probable','Épouse probable','BR44 BR45 
 # Mariages de Freyming et descendants de Catherine Breyer.
 people.extend([
  (960280,None,False,'Anne Marie','ADT','F',None,None,'','BR31 BRAD1 BRR14 BRR18','Mariage n° 29 avec Chrétien Breyer le 15 juin 1936 à Freyming. Sa parenté avec Joséphine Marie Adt, épouse de Jean Kupper, reste inconnue.'),
- (960281,None,False,'Zina','CAVALLINI','F',None,None,'','BR31 BRR3 BRR10 BRR11 BRR15 BRR27 BREI2004','Le journal la nomme Zina lors de l’annonce de son mariage avec Paul puis Dina lors de la sérénade. La table donne Zina. Une homonyme née à Modène en 1915 et morte à Moyeuvre-Grande en 2004 reste à identifier.'),
+ (960281,964006,True,'Zina','CAVALLINI','F',('4 NOV 1915','Modène, Italie'),('29 MAR 2004','Moyeuvre-Grande'),'','BR31 BRR3 BRR10 BRR11 BRR15 BRR27 BREI2004 CAV1 CAV2 CAV3 CAV16','Le journal la nomme Zina lors de l’annonce de son mariage avec Paul puis Dina lors de la sérénade. La table donne Zina. Le mariage ressort avec les prénoms Egisto et Marie pour les parents. La naissance en Italie en 1915 concorde avec le décès n° 66. Les dates précises et la filiation restent à confirmer par l’acte de mariage.'),
  (960282,None,False,'Elfriede Hildegarde','SCHMITT','F',None,('26 FEB 1938','Freyming'),'','BR31 BRR4 BRR12 BRR16 BRE5 BRR7','Première épouse de Philippe Breyer. Son décès n° 14 est inscrit sous Schmitt et sous Breyer.'),
  (960283,None,False,'Alphonsine Françoise','MARTINE','F',('8 MAR 1920','Petite-Rosselle'),('16 NOV 2011','Grostenquin'),'','BR31 BRR5 BRR13 BRR17 BREI2011 BRR25 BRR26','De Béning au mariage de 1938 avec Philippe. La famille la nomme Françoise Breyer née Martiné dans son faire-part de 2011. La messe était annoncée pour le 19 novembre à Hombourg-Haut, suivie de l’inhumation au cimetière de la Cité des Chênes.'),
  (960284,960072,True,'Mathilde','RAUSCHENBERGER','F',('27 APR 1929','Freyming'),('29 JUN 2015','Saint-Avold'),'','BRR20 BRR21 BREI2015 BRR28 BRR9 BR41 BR42 BRR32','Naissance n° 87 et décès n° 320. Son faire-part du 30 juin 2015 la nomme Mathilde Schwarz née Rauschenberger. Elle pourrait être l’un des deux enfants que le journal mentionne à la mort d’Aloyse.'),
@@ -223,6 +223,22 @@ unions.extend([
  (964005,940005,960283,'23 SEP 1938','Freyming','BR31 BRR5 BRR13 BRR17'),
 ])
 relations.append((940003,960286,'Époux possible','Épouse possible','BR31 BRR4 BRR19 BRR22 BRR23 BRR24'))
+# La fille probable de Philippe et d’Elfriede et la famille de Zina, épouse de Paul.
+people.extend([
+ (960287,964004,True,'Marie Anne','BREYER','F',('28 JAN 1938','Freyming'),('1 MAY 2012','Metz'),'','BRX3 BRX4 BRX5 BRX6 BRX7 BRR4 BRE5 BRR7','Marianne Wucher née Breyer dans le faire-part du 3 mai 2012. Le fichier des décès confirme l’âge, la date et la commune du décès n° 961. L’arbre de Philippe Breyer la rattache vraisemblablement à Philippe et Elfriede Hildegarde Schmitt.'),
+ (960288,None,False,'Egisto','CAVALLINI','M',('1880',''),None,'','CAV1 CAV2 CAV3 CAV9 CAV15 CAV16 CAV18 CAV19 CAV20','Père probable de Zina. Son prénom revient pour trois mariages à Freyming. Les arbres de Caroline Maury et Perotin – Allbach donnent 1880 pour sa naissance. L’identité de la mère reste à établir.'),
+ (960289,964006,True,'Alba Marie','CAVALLINI','F',('20 MAR 1911','Modène, Italie'),('3 OCT 2000','Biot'),'','CAV3 CAV4 CAV5 CAV6 CAV8 CAV15 CAV18 BRR27','Le mariage n° 9 est inscrit deux fois sur la même page, pour Charles et Alba Marie. Le décès à Biot porte le n° 43. Le prénom du père et sa naissance à Modène suggèrent une sœur de Zina.'),
+ (960290,964006,True,'Charles Otello Mario','CAVALLINI','M',('1908','Italie'),None,'','CAV3 CAV7 CAV9 BRR3 CAV13 CAV19','Carlo dans l’arbre Perotin – Allbach. La table de Freyming inscrit son mariage au n° 18 le 29 mars 1933, juste au-dessus de celui de Zina. Egisto est le père probable des deux.'),
+ (960291,None,False,'Charles Ferruccio','CARLI','M',('1902','Italie'),None,'','CAV5 CAV8 CAV15','Époux d’Alba Marie Cavallini. Le relevé emploie Ferruccio et l’arbre de Caroline Maury Ferrucio.'),
+ (960292,964006,True,'Angeline','CAVALLINI','F',('26 AUG 1918','Modène, Italie'),('2 JUN 2015','Vence'),'','CAV3 CAV12 CAV14 BRR27','L’année de naissance et le décès dans les Alpes-Maritimes concordent avec l’arbre de Caroline Maury. Le décès n° 95 situe sa naissance à Modène. Sa parenté avec Alba Marie et Zina reste à vérifier.'),
+ (960293,964006,True,'Albert','CAVALLINI','M',('1921','Italie'),None,'','CAV3','Dans l’arbre de Caroline Maury, la recherche avec Egisto pour prénom du père retrouve Albert, né en Italie en 1921 et mort en Meurthe-et-Moselle. La filiation demande confirmation.'),
+ (960294,964008,True,'Iris Jeanne Marie','CAVALLINI','F',('5 DEC 1934','Freyming'),('13 JAN 2005','Vence'),'','CAV10 CAV11 CAV13 BRR27 CAV7','Naissance n° 177 et décès n° 9. On retrouve Iris dans l’arbre Perotin – Allbach en cherchant les enfants de Carlo Otello Mario Cavallini. Ce lien avec Charles reste à vérifier dans l’acte.')
+])
+unions.extend([
+ (964006,960288,None,None,None,'CAV1 CAV2 CAV3 CAV6 CAV7 CAV14 CAV15 CAV16'),
+ (964007,960291,960289,'4 FEB 1929','Freyming','CAV5 CAV8 CAV15'),
+ (964008,960290,None,None,None,'CAV7 CAV10 CAV11 CAV13')
+])
 import siewiller
 people.extend(siewiller.people)
 unions.extend(siewiller.unions)
@@ -244,7 +260,7 @@ relations.extend([
 ])
 
 # Témoignage familial. Les noms d’usage sont indexés en plus des noms de naissance.
-married_names={960283:'BREYER',960284:'SCHWARZ',960260:'BROS',960261:'BON',960268:'LEYDINGER'}
+married_names={960242:'BREYER',960287:'WUCHER',960283:'BREYER',960284:'SCHWARZ',960260:'BROS',960261:'BON',960268:'LEYDINGER'}
 people.extend([
  (960259,3,False,'Emmanuel','LEYDINGER','M',None,None,'','FAM2 FAM3 FAM5 LY4 LV1','Frère de Chantal, Patrick, Christiane et Murielle. Avec Carine Reif, son épouse, il a deux enfants, Jonathan et Laura.'),
  (960260,3,False,'Christiane','LEYDINGER','F',None,None,'','FAM2 FAM3 LY4 LV1','Christiane Bros, née Leydinger, est la sœur de Chantal, Patrick, Emmanuel et Murielle. Elle et André ont trois enfants, Céline, Marc et Luc.'),

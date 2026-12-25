@@ -845,7 +845,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         raw('2 TYPE married')
         text_line(2,'GIVN',g)
         text_line(2,'SURN',married)
-        cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32'}.get(i,'FAM2')],2)
+        cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
