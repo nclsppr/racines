@@ -11,12 +11,20 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
   '({data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf})'
 ].join('\n'),{innerWidth:1000,document:{querySelector:()=>({}),querySelectorAll:()=>[]}});
 const {people,sources,letters}=data;
+// Un doublon dans un objet JavaScript masque la première destination.
+const aliases=read('branches.js').split('const passagesDirects={')[1].split('\n};')[0];
+const names=[...aliases.matchAll(/(\w+)\s*:\s*\[\s*['"]/g)].map(m=>m[1]);
+assert.equal(names.length,Object.keys(passagesDirects).length,'Vérifier les raccourcis des dossiers et leurs doublons');
+for(const [id,ref] of [[13,'BLB16'],[26,'BLB1'],[27,'BLB3']])assert(people[id].sources.includes(ref));
+for(const [clip,page] of [['BLB17','BLB16'],['BLB18','BLB1'],['BLB19','BLB3'],['BLB20','BLB2'],['BLB21','BLB4'],['BLB22','BLB23']]){
+  assert(sources[clip].url.includes('/'+sources[page].url.split('/').pop()+'/'),clip);
+}
 // Chaque renvoi conditionnel du lecteur ne doit apparaître qu’une fois.
 const renvois = read('branches.js').split('\n').map(l=>l.trim())
   .filter(l=>l.startsWith('${key===') && l.includes('dossierLink('));
 assert.equal(new Set(renvois).size,renvois.length,'Renvoi en double dans les dossiers');
 for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',franziska1844:'AWZ33',
-    enfantsanton:'GWB6',georgmineur:'GWB8',deuxgeorg:'GWB13',karolinabiedermann:'GWB15',magdalenawussler:'AWZ37',
+    enfantsanton:'GWB6',georgmineur:'GWB8',deuxgeorgwalter:'GWB13',deuxgeorg:'SFK156',contratwalter:'BLB16',georg1951:'BLB1',anna1952:'BLB3',theresia1869:'BLB27',karolinabiedermann:'GWB15',magdalenawussler:'AWZ37',
     reconnaissancemohr:'MMX1',photosleinenbach:'MMX20',ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
   const [key,i]=passagesDirects[alias];
   assert(dossiers[key].sections[i][2].includes(ref),alias);

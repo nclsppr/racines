@@ -435,6 +435,13 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .rose-family .rose-level:before,.rose-family .rose-level:after{content:'';border-left:2px solid currentColor;height:12px}
 .rose-family .rose-level.probable{color:var(--muted)}
 .rose-family .rose-level.probable:before,.rose-family .rose-level.probable:after{border-left-style:dashed}
+.rose-family .walter-1905{border:1px solid var(--line);border-radius:6px;background:var(--field);padding:10px 12px;font-weight:600;line-height:1.35}
+.walter-1905 svg,.walter-news svg{width:15px;height:15px;vertical-align:middle}
+.walter-news ol{list-style:none;padding:0 6px;margin:12px 0 4px}
+.walter-news li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;padding-top:12px;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.walter-news li b{font:600 20px/1.1 var(--big);color:var(--muted)}
+.walter-news li span,.walter-news small{display:block;color:var(--muted);font-size:14px;line-height:1.35;margin-top:3px}
+.walter-news li a{display:inline-block;font-size:14px;padding:10px 0;margin-right:8px}
 .rose-trails{margin-top:16px;padding:14px 0 0;border-top:1px solid var(--line)}
 .rose-trails small{margin:5px 0 9px}
 .rose-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}

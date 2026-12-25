@@ -23,6 +23,17 @@ Pour situer la naissance de Rose, l’index donne [1908 en Allemagne](https://ww
 
 À Merlebach, la [vue 549](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/549) donne Georges Walter au 2 août 1951, n° 97, et Anne Walter au 1ᵉʳ juillet 1952, n° 61. La [vue 550](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/550) reprend le même n° 61 sous Anne Wussler. Les deux actes complets pourraient donner les lieux de naissance des époux et les noms de leurs parents.
 
+### Georg et Anna dans les journaux du pays de Bade
+
+Le [supplément du 2 mars 1905](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1782845) publie le nom des deux époux. Le [tribunal de Gengenbach](https://digital.blb-karlsruhe.de/i3f/v20/1782845/1562,2714,758,479/full/0/default.jpg) inscrit le contrat de Georg Walter, mineur à Berghaupten, et Anna née Wußler au volume I, page 219. Le contrat date du 16 février et l’avis du 24. Le jour de leur mariage civil reste inconnu.
+
+| Office annoncé à Berghaupten | Der Kinzig-Bote | Offenburger Tageblatt |
+| --- | --- | --- |
+| 18 août 1951, 7 heures | [Georg Walter, mineur mort en Lorraine](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9195364) | [Le journal le dit du village et parle d’une messe anniversaire](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6400801). |
+| 21 juillet 1952, 7 heures | [Anna Walter née Wußler, morte à « Merlenbach »](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9196674) | [Le même office avec la graphie « Nörlenbach »](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6406272). |
+
+Ces deux offices et les dates des actes de Merlebach appuient la piste du couple de 1905. Pour identifier leurs parents, les documents à rapprocher sont le mariage civil, le contrat et les décès. Pour identifier leur fille, il faut rechercher Rose dans les naissances de 1908 et lire son mariage de 1928.
+
 ### Si Georges était le Georg né en 1869
 
 | Génération dans le pays de Bade | Côté Walter | Côté Späth |

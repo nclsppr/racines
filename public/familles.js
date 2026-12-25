@@ -212,6 +212,7 @@ const kinSections={
  mineuremile:[12,13,6], mohr1931:[24,25], minesbriey:[12,24,25], recensementbriey:[24,25,12],
  ecoleerich:[960005,24,25], dossierthollet:[24,25,940010,960006], evacuationmines:[12,13,6],
  reconnaissancemohr:[966049,966048,966050], deuxmargueritemohr:[24,25], mohr1828:[50], photosleinenbach:[51,103],
+ contratwalter:[26,27,13,960275], georg1951:[26], anna1952:[27], departberghaupten:[26,13,940006],
  fratriecl:[960049,960050,960051,960052,960053,960054,960055],convoi:[960040,960041,960089,960132,960042,960133,960134],
  deuxliliane:[960089,960042,960132,960133,960134],
  hubert:[960040,960041],odette:[960089,960042,960049],deuxeugene:[960040,965077],adelejuvelize:[965078],humbertjuvelize:[900101,965079],alphonsejuvelize:[900102,965080],

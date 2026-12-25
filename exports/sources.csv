@@ -2171,7 +2171,7 @@ PUM1;Ville de Püttlingen • État civil, service des registres de naissance;ht
 RIE1;Commune de Riegelsberg • État civil, service des registres de décès;https://www.riegelsberg.eu/fragen-antworten/was-erledige-ich-wo/standesamt;0;
 BWJ1;Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissances de 1837, p. 85, acte n° 39 · Johann Evangelist Walter, à droite;https://www.landesarchiv-bw.de/plink/?f=5-482246-163;0;
 BWJ2;Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, répertoire de 1837, Walter, Johann Evangelist à la lettre W;https://www.landesarchiv-bw.de/plink/?f=5-482246-164;0;
-BWJ3;Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, naissances des 15 et 16 août 1841 · Theresia Walter, fille d’Anton et de Barbara, à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482249-43;0;
+BWJ3;Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, naissance le 15 et baptême le 16 août 1841, n° 38 · Theresia Walter, fille d’Anton et de Barbara, à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482249-43;0;
 BWJ4;Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, naissances de 1841, n° 154 · Theresia Späth, de Haigerach, en bas à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482261-123;0;
 BWJ5;Filae • Bade, index des baptêmes, recherche Johann Walter, père Anton, mère Barbara Brüderle, 1830 à 1840;https://www.filae.com/search?ln=Walter&ffn=Anton&mln=Bruderle&mfn=Barbara&fn=Johann&sy=1830&ey=1840;0;
 BWJ6;Filae • Bade, Franziska Späth en 1839, recherche croisée sur les parents Magnus et Theresia Suhm;https://www.filae.com/search?ln=Spath&ffn=Magnus&mfn=Theresia&mln=Suhm&fn=Franziska&sy=1839&ey=1839;0;
@@ -4245,7 +4245,7 @@ MMX21;Commune de Saarwellingen • Archives photographiques, maison de Jakob Lei
 MMX22;Commune de Saarwellingen • Archives photographiques, mariage de Benedikt Leinenbach et de Rosa Pfeifer le 11 novembre 1925, 006301_SHZ;https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Leinenbach&bild_id=1731;0;
 GWB1;Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Georg Walter, 16 février 1826, n° 7, p. 2, à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482246-86;0;
 GWB2;Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, index des naissances de 1826, Georg Walter n° 7;https://www.landesarchiv-bw.de/plink/?f=5-482246-93;0;
-GWB3;Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Franziska Walter en juillet 1829, fille d’Anton et de Barbara, n° 22, à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482246-116;0;
+GWB3;Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Franziska Walter le 14 juillet 1829, fille d’Anton et de Barbara, n° 22, à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482246-116;0;
 GWB4;Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Franziska Walter le 28 mars 1829, fille de Martin et de Marianna, n° 11, en bas à droite;https://www.landesarchiv-bw.de/plink/?f=5-482246-112;0;
 GWB5;Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, index des naissances de 1829, les deux Franziska Walter, n° 11 et 22, à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482246-120;0;
 GWB6;Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Xaver Walter le 8 septembre 1833, n° 16, à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482246-134;0;
@@ -4358,3 +4358,43 @@ FK117;AD Moselle • Falck, page de titre du registre, baptêmes de 1665 à 1698
 FK118;Matricula • Gerzen, table des baptêmes de 1632 à 1669, lettre S, sans Sackstetter · Gerzen020, vue 54;https://data.matricula-online.eu/de/deutschland/regensburg/gerzen/Gerzen020/?pg=54;1;6168
 FK119;Matricula • Gangkofen, table des baptêmes de 1635 à 1682 par couples de parents, lettre S, sans Sackstetter · Gangkofen026, vue 27;https://data.matricula-online.eu/de/deutschland/regensburg/gangkofen/Gangkofen026/?pg=27;1;6168
 FK120;Matricula • Hölsbrunn, histoire de la paroisse et liste de ses hameaux, dont Sackstetten;https://data.matricula-online.eu/de/deutschland/regensburg/hoelsbrunn/;1;6168
+BLB1;Der Kinzig-Bote, n° 94 du 11 août 1951, vue 4, colonne de droite • À Berghaupten, office pour Georg Walter, mineur mort à « Merlenbach » en Lorraine · Badische Landesbibliothek Karlsruhe;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9195364;3;13, 26, 27
+BLB2;Offenburger Tageblatt, n° 126 du 14 août 1951, vue 6, rubrique Gottesdienstanzeiger • Berghaupten, Georg Walter, mineur « von hier » · Badische Landesbibliothek Karlsruhe;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6400801;1;26
+BLB3;Der Kinzig-Bote, n° 86 du 19 juillet 1952, vue 3, colonne centrale • Berghaupten, messe pour Anna Walter née Wußler, morte à « Merlenbach » en Lorraine · Badische Landesbibliothek Karlsruhe;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9196674;3;13, 26, 27
+BLB4;Offenburger Tageblatt, n° 112 du 19 juillet 1952, vue 12, rubrique Gottesdienstordnung • Berghaupten, Anna Walter née Wußler, localité imprimée « Nörlenbach » · Badische Landesbibliothek Karlsruhe;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6406272;1;27
+BLB5;Der Kinzig-Bote, n° 88 du 28 juillet 1951, vue 3, colonne de droite • Berghaupten, messe pour Georg Walter et sa femme née Späth · Badische Landesbibliothek Karlsruhe;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9195315;1;26
+BLB6;Der Kinzig-Bote, n° 35 du 24 mars 1953, vue 4, colonne de droite • Gengenbach, messe pour Johann Walter et Theresia née Späth · Badische Landesbibliothek Karlsruhe;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197536;0;
+BLB7;Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table de 1841, n° 38, Theresia Walter, p. 154, première ligne de la dernière colonne;https://www.landesarchiv-bw.de/plink/?f=5-482249-49;0;
+BLB8;Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariage de Joseph Walter et Agnes Schmid le 31 août 1818, p. 3, à droite;https://www.landesarchiv-bw.de/plink/?f=5-482247-17;0;
+BLB9;Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Josef Walter le 6 octobre 1831, n° 24, à droite;https://www.landesarchiv-bw.de/plink/?f=5-482248-108;0;
+BLB10;Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table des décès de 1831, Josef Walter n° 24, à droite;https://www.landesarchiv-bw.de/plink/?f=5-482248-110;0;
+BLB11;Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Johannes Brüderle, célibataire, le 21 mai 1813, n° 11, en bas à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482248-5;0;
+BLB12;Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Johannes Brüderle en novembre 1816, en bas à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482248-27;0;
+BLB13;Der Kinzig-Bote, n° 82 du 11 juillet 1953, vue 3 • Berghaupten, 78 ans du maître charron Josef Wußler · Badische Landesbibliothek Karlsruhe;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197913;0;
+BLB14;Der Kinzig-Bote, n° 83 du 15 juillet 1954, vue 3 • Berghaupten, 79 ans du charron Josef Wußler de Neuhausen · Badische Landesbibliothek Karlsruhe;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199192;0;
+BLB15;Der Kinzig-Bote, n° 82 du 14 juillet 1955, vue 3 • Berghaupten, 80 ans de Josef Wußler, Bergwerkstraße · Badische Landesbibliothek Karlsruhe;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9200471;0;
+BLB16;Karlsruher Zeitung • Supplément au n° 61 du 2 mars 1905, deuxième page, deuxième colonne, Gengenbach, avis n° 549 du 24 février · Registre des régimes matrimoniaux, vol. I, p. 219;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1782845;3;13, 26, 27
+BLB17;Badische Landesbibliothek Karlsruhe • Détail de la colonne, Georg Walter et Anna née Wußler, le contrat du 16 février 1905;https://digital.blb-karlsruhe.de/i3f/v20/1782845/1562,2714,758,479/full/0/default.jpg;3;13, 26, 27
+BLB18;Badische Landesbibliothek Karlsruhe • Détail de la colonne, Der Kinzig-Bote, 11 août 1951, Georg Walter, mineur;https://digital.blb-karlsruhe.de/i3f/v20/9195364/2742,2521,1238,1038/full/0/default.jpg;0;
+BLB19;Badische Landesbibliothek Karlsruhe • Détail de la colonne, Der Kinzig-Bote, 19 juillet 1952, Anna Walter née Wußler;https://digital.blb-karlsruhe.de/i3f/v20/9196674/2529,2358,1217,388/full/0/default.jpg;0;
+BLB20;Badische Landesbibliothek Karlsruhe • Détail de la colonne, Offenburger Tageblatt, 14 août 1951, Georg Walter;https://digital.blb-karlsruhe.de/i3f/v20/6400801/417,4029,1700,1429/full/0/default.jpg;0;
+BLB21;Badische Landesbibliothek Karlsruhe • Détail de la colonne, Offenburger Tageblatt, 19 juillet 1952, Anna Walter;https://digital.blb-karlsruhe.de/i3f/v20/6406272/1254,2446,850,288/full/0/default.jpg;0;
+BLB22;Badische Landesbibliothek Karlsruhe • Détail de la colonne, D’r Alt Offeburger, 10 juillet 1910, arrêt de l’exploitation et vente aux enchères;https://digital.blb-karlsruhe.de/i3f/v20/6177814/542,1429,1225,1088/full/0/default.jpg;0;
+BLB23;D’r Alt Offeburger • Supplément au n° 582 du 10 juillet 1910, exploitation houillère de Berghaupten;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6177814;0;
+BLB24;D’r Alt Offeburger • 19 janvier 1908, exploitation du charbon de la région de Berghaupten;https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6177031;0;
+BLB25;Staatsarchiv Freiburg • Landratsamt Offenburg, B 728/1 n° 7637, exploitation de Diersburg et Berghaupten, 1881–1913;https://www.landesarchiv-bw.de/plink/?f=5-155841;0;
+BLB26;Staatsarchiv Freiburg • Landratsamt Offenburg, B 728/1 n° 7634, exploitation de Diersburg et Berghaupten, 1891–1947;https://www.landesarchiv-bw.de/plink/?f=5-155838;0;
+BLB27;Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, décès de Theresia Wüßler le 26 mai 1869, n° 15, p. 90, en bas à droite;https://www.landesarchiv-bw.de/plink/?f=5-482250-428;0;
+BLB28;Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des décès de 1869, Wüßler Theresia, n° 15, dernière ligne;https://www.landesarchiv-bw.de/plink/?f=5-482250-433;0;
+BLB29;Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, décès à Schwärzenbach de Magdalena Wüßler le 3 février 1842, n° 17, en bas à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482261-253;0;
+BLB30;Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, table de 1842, Magdalena Wüßler, à la lettre W;https://www.landesarchiv-bw.de/plink/?f=5-482261-272;0;
+BLB31;Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, naissance de Caroline Walter, 5 novembre 1860, n° 28 p. 449;https://www.landesarchiv-bw.de/plink/?f=5-482250-121;0;
+BLB32;Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des naissances de 1860, Caroline Walter;https://www.landesarchiv-bw.de/plink/?f=5-482250-123;0;
+BLB33;Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, naissance de Franz Karl Walter le 19 avril 1865, n° 15 p. 9;https://www.landesarchiv-bw.de/plink/?f=5-482250-263;0;
+BLB34;Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des naissances de 1865, Franz Karl Walter;https://www.landesarchiv-bw.de/plink/?f=5-482250-276;0;
+BLB35;Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, décès de Franz Carl en septembre 1864, n° 31 p. 14;https://www.landesarchiv-bw.de/plink/?f=5-482250-255;0;
+BLB36;Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, mariage de Jakob Wüßler à Schwärzenbach, 19 février 1821, début de l’acte n° 2, en bas à droite;https://www.landesarchiv-bw.de/plink/?f=5-482258-130;0;
+BLB37;Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, mariage de Jakob Wüßler en 1821, suite du n° 2, en haut à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482258-133;0;
+BLB38;Staatsarchiv Freiburg • L 10 n° 1633, Gengenbach, décès de Jacob Wüßler à Schwärzenbach, 15 juin 1867, n° 65 p. 29, en haut à droite;https://www.landesarchiv-bw.de/plink/?f=5-482265-403;0;
+BLB39;Staatsarchiv Freiburg • L 10 n° 1633, Gengenbach, table des décès de 1867, Wüßler Jacob;https://www.landesarchiv-bw.de/plink/?f=5-482265-419;0;
+BLB40;Staatsarchiv Freiburg • Amtsgericht Gengenbach, B 20/1 n° 8084, succession de Jacob Wüßler à Schwärzenbach;https://www.landesarchiv-bw.de/plink/?f=5-482156;0;
