@@ -8849,7 +8849,8 @@
 1 FAMS @F192@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Âgée de 29 ans en janvier 1787, elle appose une croix à son mariage. Jean Nicolas Possert, tisserand, est son frère et Gaspard Sackstetter, laboureur, son oncle maternel. Ses deux parents sont alors décédés. Née vers dix heures d
-2 CONC u soir, baptisée le lendemain. Veuve en 1792, elle épouse Jean Kieffer en 1793. Elle meurt chez son fils Pierre à Falck. Le décès lui donne 75 ans, elle en a 72.
+2 CONC u soir, baptisée le lendemain. Son parrain, le mineur Christophe Jager, vient d’abjurer le luthéranisme à Falck. Sa marraine est sa tante Anne Sackstetter. Veuve en 1792, elle épouse Jean Kieffer en 1793. Elle meurt chez son fils P
+2 CONC ierre à Falck. Le décès lui donne 75 ans, elle en a 72.
 1 SOUR @STE36@
 1 SOUR @STE25@
 1 SOUR @STE26@
@@ -8864,6 +8865,7 @@
 1 SOUR @STE14@
 1 SOUR @SLY36@
 1 SOUR @SLY37@
+1 SOUR @SFK66@
 0 @I386@ INDI
 1 NAME Jean Pierre /NESSLER/
 2 GIVN Jean Pierre
@@ -8889,14 +8891,17 @@
 1 SEX F
 1 BIRT
 2 DATE 20 APR 1749
+2 PLAC Falck
 1 DEAT
 2 DATE 29 JAN 1810
 2 PLAC Falck
 1 FAMC @F387@
 1 FAMS @F193@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Fille de Mathias Gaudron, manœuvre, et de Marguerite Wagner, sage-femme, selon son mariage de 1774. Elle meurt à trois heures, à l’âge déclaré de 60 ans. Son fils Henry Nessler et son frère Jean Gaudron signalent le décès. Ell
-2 CONC e est la cousine germaine de Catherine Zimmer, la grand-mère de Marguerite Gaudron. Sa date de naissance vient d’un arbre en ligne.
+1 NOTE Née vers neuf heures du matin, elle est baptisée le lendemain Anne Catherine. Son parrain, Jean Wagner, vient de Porcelette comme sa mère. Elle a huit ans à la mort de son père. Son mariage de 1774 la dit fille de Mathias Gaudron, m
+2 CONC anœuvre, et de Marguerite Wagner, sage-femme. Elle est la cousine germaine de Catherine Zimmer, la grand-mère de Marguerite Gaudron. Elle meurt à trois heures, à l’âge déclaré de 60 ans. Son fils Henry Nessler et son frère Jea
+2 CONC n Gaudron signalent le décès.
+1 SOUR @SFK58@
 1 SOUR @SFK7@
 1 SOUR @SFK16@
 1 SOUR @SFKG33@
@@ -8907,16 +8912,18 @@
 2 SURN GAUDRON
 1 SEX M
 1 BIRT
-2 DATE 13 MAY 1741
+2 DATE 3 MAY 1741
+2 PLAC Falck
 1 DEAT
 2 DATE 19 APR 1814
 2 PLAC Falck
 1 FAMC @F388@
 1 FAMS @F194@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Fils de feu Jean Gaudron, laboureur, à son mariage en 1773. Il est manœuvre en 1777, puis cultivateur. Il ne sait pas écrire et fait une marque. En 1809, au mariage de son fils Étienne, l’acte lui donne 67 ans. Les dates viennent d
-2 CONC ’un arbre en ligne.
+1 NOTE Baptisé le lendemain de sa naissance. L’encre de l’acte a presque disparu. Un arbre en ligne donnait le 13 mai, le registre dit le 3. Il a sept ans quand son père meurt. Il est manœuvre en 1777, puis cultivateur. Il ne sait pas é
+2 CONC crire et fait une marque. Il meurt chez lui vers sept heures du soir, veuf de Marie Borr. L’acte lui donne 69 ans, il en a 72. Son fils Étienne et son gendre Nicolas Zimmer, tisserands, déclarent le décès et signent.
+1 SOUR @SFK53@
+1 SOUR @SFK71@
 1 SOUR @SFK15@
 1 SOUR @SFK18@
 1 SOUR @SFK12@
@@ -8976,15 +8983,16 @@
 1 SEX F
 1 BIRT
 2 DATE 8 OCT 1743
+2 PLAC Falck
 1 DEAT
 2 DATE 11 APR 1801
 2 PLAC Falck
 1 FAMC @F391@
 1 FAMS @F195@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Elle a une douzaine d’années de plus que son mari. Son père est mort quand elle se marie en 1777. Elle meurt à deux heures de l’après-midi le 21 germinal an IX, sept heures après lui. L’acte lui donne 56 ans. Son frère Franç
-2 CONC ois, cordonnier, déclare les deux décès avec Angélique. Sa date de naissance vient d’un arbre en ligne.
+1 NOTE Née et baptisée le même jour. Son parrain est son oncle Théobald Zimmer. Elle a huit ans à la mort de son père. Elle a une douzaine d’années de plus que son mari. Elle meurt à deux heures de l’après-midi le 21 germinal an IX
+2 CONC , sept heures après lui. L’acte lui donne 56 ans, elle en a 57. Son frère François, cordonnier, déclare les deux décès avec Angélique.
+1 SOUR @SFK54@
 1 SOUR @SFK13@
 1 SOUR @SFK17@
 1 SOUR @SFK1@
@@ -12992,7 +13000,7 @@
 1 FAMS @F385@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Gaspard Posser est manœuvre à la naissance d’Anne en 1757. Le mariage de celle-ci en 1787 cite son père défunt comme mineur. Le mariage de 1754 emploie la graphie Bosert et situe sa famille à Forviller, paroisse de Beres. Le relev
-2 CONC é Jacobs rapproche ce lieu d’Altforweiler en Sarre.
+2 CONC é Jacobs rapproche ce lieu d’Altforweiler en Sarre. Son fils Jean Nicolas naît le 1er décembre 1754, dix-neuf jours après le mariage.
 1 SOUR @STE21@
 1 SOUR @STE19@
 1 SOUR @STE4@
@@ -13011,8 +13019,9 @@
 1 FAMC @F771@
 1 FAMS @F385@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Décédée avant le mariage de sa fille Anne, auquel assiste son frère Gaspard, laboureur de Falck. Son nom est aussi écrit Sacksteder. Elle meurt à deux heures de l’après-midi. L’âge déclaré de 56 ans ne permet pas de choisi
-2 CONC r entre les deux sœurs proposées dans une généalogie. Son frère Jean Nicolas Sackstetter est maréchal-ferrant et son fils Jean Nicolas Possert tisserand.
+1 NOTE Elle meurt à deux heures de l’après-midi, veuve d’un mineur. L’acte lui donne 56 ans. Son fils Jean Nicolas Possert, tisserand, et son frère Jean Nicolas Sackstetter, maréchal-ferrant, sont présents. Un arbre en ligne hésit
+2 CONC e entre deux sœurs, l’une née en 1724, l’autre en 1737. La plus jeune s’appelle très probablement Anne. Elle fait sa première communion en 1751 et devient la marraine d’Anne Possert en 1757. Marguerite serait donc l’aînée
+2 CONC . Son baptême ne figure pas dans les pages conservées. Son nom est aussi écrit Sacksteder.
 1 SOUR @STE27@
 1 SOUR @STE28@
 1 SOUR @STE31@
@@ -13024,6 +13033,7 @@
 1 SOUR @STE23@
 1 SOUR @STE4@
 1 SOUR @STE16@
+1 SOUR @SFK113@
 0 @I772@ INDI
 1 NAME Michel /NESSELER/
 2 GIVN Michel
@@ -13056,10 +13066,15 @@
 1 FAMC @F774@
 1 FAMS @F387@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Il a environ 24 ans à son mariage, le 16 novembre 1745. L’acte le nomme Mathias Gaudiron, fils de feu Simon et de Catherine Sacksteder. Il trace une croix. Les dates viennent d’un arbre en ligne.
+1 NOTE Baptisé le jour de l’Épiphanie. On l’appelle « le jeune » pour le distinguer de son oncle Mathias, tisserand et syndic du village. Il épouse Marguerite Wagner le 16 novembre 1745 et trace une croix. En 1752, l’acte de décè
+2 CONC s de François Zimmer le nomme beau-frère du défunt. Il est donc bien le frère d’Anne Élisabeth. Il meurt vers onze heures du matin. L’acte lui donne 45 ans, il en a 37. Il est enterré le lendemain devant beaucoup de monde. Dix-
+2 CONC sept personnes meurent à Falck en dix semaines, cet hiver-là.
+1 SOUR @SFK40@
 1 SOUR @SFK23@
+1 SOUR @SFK60@
+1 SOUR @SFK67@
 1 SOUR @SFK16@
+1 SOUR @SFK43@
 1 SOUR @SFKG34@
 1 SOUR @SFKG33@
 0 @I775@ INDI
@@ -13076,9 +13091,12 @@
 1 FAMS @F387@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Originaire de Porcelette, elle a environ 24 ans à son mariage en 1745. Le mariage de sa fille en 1774 la dit sage-femme, « obstetrix » en latin. Sa date de décès vient d’un arbre en ligne.
+1 NOTE Originaire de Porcelette, elle a environ 24 ans à son mariage en 1745. Sa sœur Catherine vit alors à Sarrelouis. Dans la nuit du 4 au 5 janvier 1758, elle est là quand la sage-femme baptise un nouveau-né mourant. Moins de sept semai
+2 CONC nes plus tard, elle est veuve. Le mariage de sa fille en 1774 la dit sage-femme à son tour, « obstetrix » en latin. La date de sa mort vient d’un arbre en ligne. Les registres de Falck de 1793 ne sont pas en ligne.
 1 SOUR @SFK23@
 1 SOUR @SFK16@
+1 SOUR @SFK72@
+1 SOUR @SFK85@
 1 SOUR @SFKG35@
 1 SOUR @SFKG34@
 0 @I776@ INDI
@@ -13088,15 +13106,20 @@
 1 SEX M
 1 BIRT
 2 DATE 28 OCT 1698
+2 PLAC Falck
 1 DEAT
 2 DATE 15 MAY 1748
+2 PLAC Falck
 1 FAMC @F776@
 1 FAMS @F388@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Jean dans les actes de Falck, Jean Henry dans l’arbre en ligne. Laboureur, il est déjà mort au mariage de son fils Christophe en 1773. Le même arbre en fait un frère de Simon. Les dates viennent d’un arbre en ligne.
+1 NOTE Baptisé le jour de la Saint-Simon et Saint-Jude. Son parrain est Jean Henry Schlitter, de Ham. Il est le frère de Simon. Les actes de Falck l’appellent souvent Jean. Son mariage avec Anne Élisabeth Bastong, avant mai 1729, n’a pa
+2 CONC s été retrouvé. Il meurt vers neuf heures du matin, au lendemain du mariage de sa nièce Marie Madeleine. L’acte lui donne environ 50 ans, il en a 49.
+1 SOUR @SFK34@
+1 SOUR @SFK57@
 1 SOUR @SFK15@
 1 SOUR @SFK18@
+1 SOUR @SFK29@
 1 SOUR @SFKG3@
 1 SOUR @SFKG1@
 0 @I777@ INDI
@@ -13106,13 +13129,20 @@
 1 SEX F
 1 BIRT
 2 DATE 17 JUL 1709
+2 PLAC Falck
 1 DEAT
 2 DATE 14 MAY 1785
+2 PLAC Falck
+1 FAMS @F960092@
 1 FAMC @F777@
 1 FAMS @F388@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Baston dans les registres de Falck. Elle est nommée au mariage de son fils Christophe en 1773. Les dates viennent d’un arbre en ligne.
+1 NOTE Baptisée à Falck. Son nom s’écrit aussi Baston, Bastogne ou Bastange. Elle a au moins huit enfants avec Jean Henry Gaudron. Le dernier, en janvier 1747, meurt en naissant. Veuve à 38 ans, elle se remarie le 13 janvier 1750 avec Mic
+2 CONC hel Aur, journalier de Hargarten. Il a environ 25 ans, elle en a 40. Elle meurt vers quatre heures de l’après-midi. L’acte lui donne environ 82 ans, elle en a 75. Son mari signe M AVER en capitales.
+1 SOUR @SFK36@
+1 SOUR @SFK69@
+1 SOUR @SFK59@
+1 SOUR @SFK56@
 1 SOUR @SFK15@
 1 SOUR @SFK18@
 1 SOUR @SFKG4@
@@ -13128,11 +13158,14 @@
 1 DEAT
 2 DATE 29 OCT 1759
 2 PLAC Hargarten-aux-Mines
+1 FAMS @F960091@
 1 FAMC @F778@
 1 FAMS @F389@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mort avant le mariage de sa fille Marie en 1773. Il habitait Hargarten. Les dates viennent d’un arbre en ligne.
+1 NOTE Laboureur à Hargarten. Veuf de Marie Berviller, il se remarie à Falck le 4 mai 1756 avec Angélique Gaudron. Elle est la cousine germaine de son futur gendre Christophe. Il est mort avant le mariage de sa fille Marie en 1773. Sa naissa
+2 CONC nce et la date de sa mort viennent d’un arbre en ligne.
+1 SOUR @SFK65@
 1 SOUR @SFK15@
 1 SOUR @SFK18@
 1 SOUR @SFKG5@
@@ -13142,10 +13175,13 @@
 2 GIVN Marie
 2 SURN BERVILLER
 1 SEX F
+1 DEAT
+2 DATE BEF 4 MAY 1756
 1 FAMC @F779@
 1 FAMS @F389@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Morte avant le mariage de sa fille Marie en 1773. Son nom est aussi celui d’un village voisin de Falck.
+1 NOTE Morte avant le remariage de Pierre Borr, le 4 mai 1756. Son nom est aussi celui d’un village voisin de Falck.
+1 SOUR @SFK65@
 1 SOUR @SFK15@
 1 SOUR @SFK18@
 1 SOUR @SFKG6@
@@ -13177,15 +13213,20 @@
 1 SEX M
 1 BIRT
 2 DATE 22 OCT 1714
+2 PLAC Falck
 1 DEAT
 2 DATE 9 APR 1752
+2 PLAC Falck
 1 FAMC @F782@
 1 FAMS @F391@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Il doit demander une dispense à l’évêque de Metz pour épouser Anne Élisabeth, sa parente au troisième degré. Il est déjà mort en 1777. Les dates viennent d’un arbre en ligne.
+1 NOTE Baptisé à Falck. Il est tisserand de lin, comme ses frères Gaspard et Nicolas. Pour épouser Anne Élisabeth, sa parente au troisième degré, il demande une dispense à l’évêque de Metz. Sa mère est alors morte. Il meurt vers ci
+2 CONC nq heures du matin. L’acte lui donne 48 ans, il en a 37. Ses deux frères et son beau-frère Mathias Gaudron tracent une croix.
+1 SOUR @SFK37@
+1 SOUR @SFK60@
 1 SOUR @SFK20@
 1 SOUR @SFK21@
+1 SOUR @SFK88@
 1 SOUR @SFK17@
 1 SOUR @SFK19@
 1 SOUR @SFKG22@
@@ -13197,13 +13238,19 @@
 1 SEX F
 1 BIRT
 2 DATE 1 NOV 1717
+2 PLAC Falck
 1 DEAT
 2 DATE 3 JAN 1786
+2 PLAC Falck
 1 FAMC @F774@
 1 FAMS @F391@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Anne Élisabeth Gaudiron dans la dispense de 1742. Fille de Simon, elle est la sœur de Mathias. Par elle, les deux familles du mariage de 1848 ont les mêmes ancêtres. Les dates viennent d’un arbre en ligne.
+1 NOTE Baptisée le jour de la Toussaint. Son parrain, Jacob Sackstetter, est peut-être son grand-père. Elle est la sœur de Mathias. L’acte de décès de son mari le confirme en 1752, car il nomme Mathias beau-frère du défunt. Par elle
+2 CONC , les deux familles du mariage de 1848 ont les mêmes ancêtres. Veuve à 34 ans, elle ne se remarie pas. Elle meurt à trois heures de l’après-midi. L’acte lui donne 72 ans, elle en a 68. Son fils François, cordonnier, et son gend
+2 CONC re André Engler signent.
+1 SOUR @SFK39@
+1 SOUR @SFK70@
+1 SOUR @SFK60@
 1 SOUR @SFK20@
 1 SOUR @SFK21@
 1 SOUR @SFK17@
@@ -17576,15 +17623,26 @@
 2 GIVN François
 2 SURN SACKSTETTER
 1 SEX M
+1 BIRT
+2 DATE 14 SEP 1692
+2 PLAC Falck
+1 DEAT
+2 DATE 6 AUG 1759
+2 PLAC Falck
 1 FAMC @F1542@
 2 STAT challenged
 1 FAMS @F771@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le mariage de 1721 ne nomme pas les parents. Le baptême d’un François à Falck en 1692 est compatible. Le mariage de sa fille en 1754 donne le nom de sa femme. Elle est veuve en 1764.
+1 NOTE Baptisé à Falck. Son parrain, meunier à Hargarten, vient de Phalsbourg. Il épouse Gertrude Altmeyer le 22 janvier 1721. Le second exemplaire de l’acte le dit fils de Benoît. Il signe Frantz Sackstetter. Le 23 décembre 1753, le vi
+2 CONC llage l’élit échevin de l’église. Il meurt vers sept heures du matin, à 66 ans, et il est enterré dans l’église.
+1 SOUR @STE29@
+1 SOUR @SFK45@
+1 SOUR @SFK68@
+1 SOUR @SFK63@
+1 SOUR @SFK114@
+1 SOUR @SFK115@
 1 SOUR @STE27@
 1 SOUR @STE28@
-1 SOUR @STE29@
 1 SOUR @STE32@
 1 SOUR @STE21@
 1 SOUR @STE22@
@@ -17617,31 +17675,45 @@
 1 SEX M
 1 BIRT
 2 DATE 6 JUN 1694
+2 PLAC Falck
 1 DEAT
 2 DATE 7 JAN 1733
+2 PLAC Falck
 1 FAMC @F776@
 1 FAMS @F774@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Déjà mort au mariage de son fils Mathias en 1745. Il figure deux fois parmi les ancêtres de Lucien, par ce fils et par sa fille Anne Élisabeth. Les dates viennent d’un arbre en ligne.
+1 NOTE Baptisé à Falck. Son parrain, qui lui donne son prénom, vient de l’Allgäu, dans le sud de l’Allemagne. Il épouse Catherine Sackstetter le 1er février 1717. Il meurt à 38 ans. Il avait reçu les derniers sacrements six jours pl
+2 CONC us tôt. Anne Catherine Brem, sans doute la grand-mère de François Zimmer, meurt le même jour. Sa dernière fille, Marie, naît onze jours après sa mort. Il figure deux fois parmi les ancêtres de Lucien, par Mathias et par Anne Éli
+2 CONC sabeth.
+1 SOUR @SFK25@
+1 SOUR @SFK49@
+1 SOUR @SFK43@
 1 SOUR @SFK23@
 1 SOUR @SFK21@
 1 SOUR @SFKG26@
 1 SOUR @SFKG34@
 0 @I1549@ INDI
-1 NAME Catherine /SACKSTEDER/
+1 NAME Catherine /SACKSTETTER/
 2 GIVN Catherine
-2 SURN SACKSTEDER
+2 SURN SACKSTETTER
 1 SEX F
 1 BIRT
-2 DATE ABT 1698
+2 DATE 17 JUL 1695
+2 PLAC Falck
 1 DEAT
 2 DATE 28 NOV 1753
-1 FAMC @F1542@
+2 PLAC Falck
+1 FAMC @F1549@
 1 FAMS @F774@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Présente au mariage de son fils Mathias en 1745, elle trace une croix. Les arbres la font naître vers 1692 ou vers 1698. Ils la donnent pour fille de Benoît Sacksteder et Catherine Zimmer. Il reste à lire son baptême.
+1 NOTE Baptisée à Falck, fille de Jacob et d’Anna Barbara. Les arbres en ligne la disaient fille de Benoît, le frère de Jacob. Deux actes montrent le contraire. En 1716, elle est la marraine du fils de Benoît le jeune, un enfant de Jacob
+2 CONC , et le curé l’appelle « sœur du père ». En 1753, ce filleul, Jean Sackstetter, assiste à son enterrement et l’acte le dit neveu de la défunte. Veuve à 37 ans, elle ne se remarie pas. Elle meurt vers onze heures du soir. L’
+2 CONC acte lui donne environ 55 ans, elle en a 58. Elle est enterrée dans la nouvelle église, avec une permission écrite.
+1 SOUR @SFK26@
+1 SOUR @SFK38@
+1 SOUR @SFK62@
+1 SOUR @SFK63@
+1 SOUR @SFK43@
 1 SOUR @SFK23@
 1 SOUR @SFK21@
 1 SOUR @SFKG27@
@@ -17672,7 +17744,7 @@
 2 SURN GAUDIRON
 1 SEX M
 1 BIRT
-2 DATE 1660
+2 DATE ABT 1660
 2 PLAC Coume
 1 DEAT
 2 DATE 10 NOV 1726
@@ -17680,8 +17752,12 @@
 1 FAMC @F1552@
 1 FAMS @F776@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le nom Gaudiron devient Gaudron à la génération suivante. Il est le père de Simon et de Jean Henry. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Né à Coume, il se marie à Falck en novembre 1685. En 1698, il est échevin de l’église et atteste la liste des baptêmes du village. Il ne sait pas écrire. Sa marque est un petit carré avec un manche. Le curé écrit Gadiron, pui
+2 CONC s Gaudiron. Le nom devient Gaudron vers 1754. Il est enterré dans l’église. Son année de naissance vient d’un arbre en ligne.
+1 SOUR @SFK29@
+1 SOUR @SFK24@
+1 SOUR @SFK31@
+1 SOUR @SFK42@
 1 SOUR @SFKG7@
 1 SOUR @SFKG3@
 0 @I1553@ INDI
@@ -17689,15 +17765,17 @@
 2 GIVN Marie Marguerite
 2 SURN ZIMMER
 1 SEX F
-1 BIRT
-2 DATE 1660
 1 DEAT
-2 DATE 1720
+2 DATE 7 APR 1720
+2 PLAC Falck
 1 FAMC @F1553@
 1 FAMS @F776@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Sœur de Catherine Zimmer, l’épouse de Benoît Sacksteder, selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Elle se marie à Falck en novembre 1685. Au moins douze de ses enfants y sont baptisés entre 1687 et 1708. Elle est la sœur de Catherine et de Georges Zimmer. Elle meurt le dimanche après Pâques et elle est enterrée dans l’église
+2 CONC . Un arbre en ligne la fait naître en 1660. C’est peu probable, car sa dernière fille est baptisée en novembre 1708.
+1 SOUR @SFK29@
+1 SOUR @SFK42@
+1 SOUR @SFK35@
 1 SOUR @SFKG8@
 1 SOUR @SFKG7@
 0 @I1554@ INDI
@@ -17705,20 +17783,34 @@
 2 GIVN Nicolas
 2 SURN BASTONG
 1 SEX M
+1 DEAT
+2 DATE DEC 1735
+2 PLAC Falck
 1 FAMS @F777@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père d’Anne Élisabeth selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Son nom s’écrit aussi Basting, Bastange ou Bastogne. Au moins six de ses enfants sont baptisés à Falck entre 1699 et 1709. Il trace une croix au bas des actes. Il est enterré au cimetière le 7 décembre 1735.
+1 SOUR @SFK36@
+1 SOUR @SFK44@
 1 SOUR @SFKG4@
 0 @I1555@ INDI
 1 NAME Anne Angélique /GILBERT/
 2 GIVN Anne Angélique
 2 SURN GILBERT
 1 SEX F
+1 BIRT
+2 PLAC Creutzwald
+1 DEAT
+2 DATE 25 MAR 1746
+2 PLAC Falck
+1 FAMS @F960093@
 1 FAMS @F777@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère d’Anne Élisabeth selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Le curé la dit de « silva crucis », la forêt de la croix, c’est-à-dire de Creutzwald. Veuve de Nicolas Bastong, elle se remarie le 7 janvier 1740 avec Nicolas Roth, de Sarrelouis, installé à Dalem. Il meurt en décembre 1745. El
+2 CONC le le suit trois mois plus tard. L’acte lui donne environ 80 ans. Jacques Gilbert, mort à Falck en 1730 à 96 ans, est peut-être son père.
+1 SOUR @SFK36@
+1 SOUR @SFK51@
+1 SOUR @SFK55@
+1 SOUR @SFK77@
 1 SOUR @SFKG4@
 0 @I1556@ INDI
 1 NAME Nicolas /BORR/
@@ -17791,13 +17883,28 @@
 2 SURN ZIMMER
 1 SEX M
 1 BIRT
-2 DATE 1667
+2 DATE 15 AUG 1683
+2 PLAC Falck
 1 DEAT
 2 DATE 28 MAY 1747
+2 PLAC Falck
+1 FAMC @F1564@
+2 STAT challenged
 1 FAMS @F782@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de François selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Très probablement fils de Georges Zimmer et d’Anne Catherine Brem, baptisé le 15 août 1683. Son parrain est un autre Adam Zimmer, frère de Georges. Celui-ci épouse Maria Weis en 1688 et fonde sa propre famille. En 1698, la liste d
+2 CONC es confirmés cite un Adam Zimmer parmi les hommes et un autre parmi les jeunes garçons. La dispense de 1742 va dans le même sens. Elle place François Zimmer et Anne Élisabeth Gaudron au même degré de parenté, ce qui convient à c
+2 CONC e baptême. L’acte de décès donne pourtant environ 80 ans à Adam, alors qu’il en aurait 63. Mais ce registre vieillit souvent les morts. Il était veuf depuis 1740. Son métier vient d’un arbre en ligne.
+1 SOUR @SFK27@
+1 SOUR @SFK20@
+1 SOUR @SFK29@
+1 SOUR @SFK35@
+1 SOUR @SFK48@
+1 SOUR @SFK56@
+1 SOUR @SFK30@
+1 SOUR @SFK28@
+1 SOUR @SFK110@
 1 SOUR @SFKG24@
 1 SOUR @SFKG22@
 0 @I1565@ INDI
@@ -17807,13 +17914,20 @@
 1 SEX F
 1 BIRT
 2 DATE 1684
+2 PLAC Merten
 1 DEAT
-2 DATE 1740
+2 DATE 15 SEP 1740
+2 PLAC Falck
 1 FAMC @F1565@
 1 FAMS @F782@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de François selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Originaire de Merten selon le baptême de sa fille en 1709. Elle meurt munie des sacrements, deux ans avant le mariage de son fils François. Son mariage avec Adam Zimmer n’est pas dans les registres conservés de Falck, Rémering et V
+2 CONC illing. Celui de Merten commence en 1721. Son année de naissance et ses parents viennent d’un arbre en ligne.
+1 SOUR @SFK35@
+1 SOUR @SFK48@
+1 SOUR @SFK52@
+1 SOUR @SFK76@
 1 SOUR @SFKG25@
 1 SOUR @SFKG24@
 0 @I1644@ INDI
@@ -21571,20 +21685,25 @@
 1 SOUR @STE5@
 1 SOUR @STE15@
 0 @I3084@ INDI
-1 NAME Benoît /SACKSTEDER/
+1 NAME Benoît /SACKSTETTER/
 2 GIVN Benoît
-2 SURN SACKSTEDER
+2 SURN SACKSTETTER
 1 SEX M
 1 BIRT
 2 DATE ABT 1650
 1 DEAT
 2 DATE 19 JAN 1716
+2 PLAC Falck
 1 FAMC @F3084@
 1 FAMS @F1542@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Benoît et Catherine font baptiser un François à Falck en 1692. Un arbre en ligne nomme Benedict Sacksteder, venu de Bavière, né vers 1650 ou 1654, mort en 1716 et marié à Catherine Zimmer en 1676. Les prénoms, le lieu et l’épo
-2 CONC que désignent sans doute le même couple. Il reste à établir que ce François est bien le marié du 22 janvier 1721.
+1 NOTE Le curé le dit « de nation bavaroise ». Il vient de Bavière comme son frère Jacob, et il épouse Catherine Zimmer à Falck en mai 1676. Il est maire du village en 1698 et en 1701. Sa marque est une boucle en forme de 8. Il est enter
+2 CONC ré dans l’église, devant l’autel de saint Hubert. Son année de naissance vient d’un arbre en ligne.
+1 SOUR @SFK28@
+1 SOUR @SFK110@
+1 SOUR @SFK74@
+1 SOUR @SFK31@
+1 SOUR @SFK41@
 1 SOUR @SFKG28@
 1 SOUR @STE29@
 1 SOUR @STE27@
@@ -21597,24 +21716,54 @@
 1 FAMC @F1553@
 1 FAMS @F1542@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le baptême de 1692 donne seulement son prénom. Un arbre en ligne la nomme Catherine Zimmer, fille de Johann.
+1 NOTE Fille de Johann Zimmer et de Marie. Elle est la sœur de Georges et de Marie Marguerite. Au moins huit de ses enfants sont baptisés à Falck entre 1677 et 1697. Sa mort n’a pas été retrouvée.
+1 SOUR @SFK28@
+1 SOUR @SFK29@
 1 SOUR @SFKG29@
 1 SOUR @STE29@
 1 SOUR @STE27@
 1 SOUR @STE32@
+0 @I3098@ INDI
+1 NAME Jacob /SACKSTETTER/
+2 GIVN Jacob
+2 SURN SACKSTETTER
+1 SEX M
+1 FAMC @F3084@
+1 FAMS @F1549@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Frère de Benoît, venu comme lui de Bavière. Il épouse Anna Barbara Scholer vers la fin d’octobre 1678. Au moins cinq de leurs enfants sont baptisés à Falck entre 1680 et 1695. Un Jacques Sackstetter y meurt le 5 décembre 1727. C
+2 CONC ’est peut-être lui, mais un neveu né en 1679 porte presque le même prénom.
+1 SOUR @SFK29@
+1 SOUR @SFK26@
+1 SOUR @SFK75@
+1 SOUR @SFK42@
+0 @I3099@ INDI
+1 NAME Anna Barbara /SCHOLER/
+2 GIVN Anna Barbara
+2 SURN SCHOLER
+1 SEX F
+1 FAMC @F3099@
+1 FAMS @F1549@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Fille de François Scholer, de Coume, et de Marguerite, de Dalem. Elle se marie à Falck vers la fin d’octobre 1678. Une Anna Barbara Sackstetter y meurt la veille de la Saint-Jean 1714. L’acte ne dit pas si c’est elle.
+1 SOUR @SFK29@
+1 SOUR @SFK26@
+1 SOUR @SFK32@
+1 SOUR @SFK41@
 0 @I3104@ INDI
 1 NAME Jean Henri /GADIRON/
 2 GIVN Jean Henri
 2 SURN GADIRON
 1 SEX M
+1 BIRT
+2 PLAC Charleville-sous-Bois
 1 DEAT
-2 DATE 1689
-2 PLAC Coume
+2 DATE BEF JAN 1689
 1 FAMS @F1552@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE La forme la plus ancienne du nom Gaudron dans cette lignée. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Le mariage de son fils Jean Gaspard en 1685 le dit de Charleville, dans le diocèse de Metz. C’est la plus ancienne trace connue de la famille Gaudron. Sa femme est déjà veuve quand elle meurt, en janvier 1689.
+1 SOUR @SFK29@
+1 SOUR @SFK33@
 1 SOUR @SFKG13@
 1 SOUR @SFKG7@
 0 @I3105@ INDI
@@ -21622,12 +21771,16 @@
 2 GIVN Catherine
 2 SURN BORR
 1 SEX F
+1 BIRT
+2 PLAC Coume
 1 DEAT
-2 DATE 1689
+2 DATE JAN 1689
+2 PLAC Falck
 1 FAMS @F1552@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Sa mort est située la même année que celle de son mari. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Originaire de Coume. Le registre de Falck l’appelle « pieuse veuve » à sa mort, en janvier 1689.
+1 SOUR @SFK33@
+1 SOUR @SFK29@
 1 SOUR @SFKG13@
 0 @I3106@ INDI
 1 NAME Johann /ZIMMER/
@@ -21638,27 +21791,34 @@
 2 DATE 1622
 2 PLAC Überherrn, Sarre, Allemagne
 1 DEAT
-2 DATE 4 SEP 1688
+2 DATE MAR 1693
 2 PLAC Falck
 1 FAMC @F3106@
 1 FAMS @F1553@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de deux ancêtres de la famille, Marie Marguerite et Catherine. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Originaire d’Überherrn, il vit à Falck. En juin 1688, témoin d’un mariage, il trace une croix. Il perd sa femme en septembre et meurt veuf en mars 1693. Un arbre en ligne lui avait donné la date de décès de sa femme. Trois de s
+2 CONC es enfants, Georges, Catherine et Marie Marguerite, figurent parmi les ancêtres de Lucien. Son année de naissance et ses parents viennent de cet arbre.
+1 SOUR @SFK33@
+1 SOUR @SFK31@
+1 SOUR @SFK28@
+1 SOUR @SFK29@
 1 SOUR @SFKG14@
 1 SOUR @SFKG8@
 0 @I3107@ INDI
 1 NAME Marie
 2 GIVN Marie
 1 SEX F
-1 BIRT
-2 DATE 1630
 1 DEAT
-2 DATE 1716
+2 DATE 4 SEP 1688
+2 PLAC Falck
 1 FAMS @F1553@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Épouse de Johann Zimmer, sans nom de famille connu. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Le curé la dit originaire « du pays de Metz ». Elle meurt du vivant de son mari. Un arbre en ligne la faisait mourir en 1716, par confusion avec une autre Marie Zimmer enterrée cette année-là. Son nom de famille reste inconnu.
+1 SOUR @SFK33@
+1 SOUR @SFK28@
+1 SOUR @SFK29@
+1 SOUR @SFK41@
 1 SOUR @SFKG14@
 0 @I3114@ INDI
 1 NAME Henri /THEOBALD/
@@ -21713,6 +21873,41 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mère de Jacques selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
 1 SOUR @SFKG16@
+0 @I3128@ INDI
+1 NAME Georges /ZIMMER/
+2 GIVN Georges
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE ABT 1649
+1 DEAT
+2 DATE JUN 1729
+2 PLAC Falck
+1 FAMC @F1553@
+1 FAMS @F1564@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Fils de Johann Zimmer, d’Überherrn, et de Marie. Il épouse Anne Catherine Brem vers la Saint-Martin 1681. Il est enterré à Falck le 5 juin 1729, à environ 80 ans.
+1 SOUR @SFK29@
+1 SOUR @SFK47@
+1 SOUR @SFK27@
+0 @I3129@ INDI
+1 NAME Anne Catherine /BREM/
+2 GIVN Anne Catherine
+2 SURN BREM
+1 SEX F
+1 BIRT
+2 PLAC Hargarten-aux-Mines
+1 DEAT
+2 DATE 7 JAN 1733
+2 PLAC Falck
+1 FAMC @F3129@
+1 FAMS @F1564@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Originaire de Hargarten. Elle meurt le même jour que Simon Gaudron, et tous deux sont enterrés le lendemain. L’acte lui donne environ 90 ans. C’est sans doute trop, car sa dernière fille est baptisée en janvier 1698.
+1 SOUR @SFK29@
+1 SOUR @SFK49@
+1 SOUR @SFK75@
+1 SOUR @SFK46@
 0 @I3130@ INDI
 1 NAME Hubricht /REINERT/
 2 GIVN Hubricht
@@ -21723,8 +21918,9 @@
 1 FAMS @F1565@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père d’Élisabeth selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Père d’Élisabeth selon l’arbre consulté, qui le fait mourir en 1721. Le registre de Merten commence cette année-là et note trois sépultures. La sienne n’y est pas.
 1 SOUR @SFKG25@
+1 SOUR @SFK76@
 0 @I3131@ INDI
 1 NAME Barbara /WINTER/
 2 GIVN Barbara
@@ -24314,14 +24510,15 @@
 1 SOUR @SBCH8@
 1 SOUR @SBCH10@
 0 @I6168@ INDI
-1 NAME Georges /SACKSTEDER/
+1 NAME Georges /SACKSTETTER/
 2 GIVN Georges
-2 SURN SACKSTEDER
+2 SURN SACKSTETTER
 1 SEX M
 1 FAMS @F3084@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Benoît selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Père de Benoît et de Jacob. Leurs mariages de 1676 et 1678 le situent en Bavière, dans une paroisse dont le nom se lit peut-être Bampshing.
+1 SOUR @SFK28@
+1 SOUR @SFK29@
 1 SOUR @SFKG28@
 0 @I6169@ INDI
 1 NAME Marie
@@ -24329,9 +24526,39 @@
 1 SEX F
 1 FAMS @F3084@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Benoît selon l’arbre consulté, sans nom de famille connu. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Mère de Benoît et de Jacob, en Bavière. Son nom de famille n’est pas donné.
+1 SOUR @SFK28@
+1 SOUR @SFK29@
 1 SOUR @SFKG28@
+0 @I6198@ INDI
+1 NAME François /SCHOLER/
+2 GIVN François
+2 SURN SCHOLER
+1 SEX M
+1 BIRT
+2 PLAC Coume
+1 DEAT
+2 DATE OCT 1688
+2 PLAC Falck
+1 FAMS @F3099@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Le mariage de sa fille en 1678 le dit de Coume. Il meurt veuf à Falck.
+1 SOUR @SFK32@
+1 SOUR @SFK29@
+0 @I6199@ INDI
+1 NAME Marguerite
+2 GIVN Marguerite
+1 SEX F
+1 BIRT
+2 PLAC Dalem
+1 DEAT
+2 DATE MAR 1685
+2 PLAC Falck
+1 FAMS @F3099@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Femme de François Scholer. Elle est enterrée devant beaucoup de monde. Son nom de famille n’est pas donné.
+1 SOUR @SFK32@
+1 SOUR @SFK29@
 0 @I6212@ INDI
 1 NAME Jean /ZIMMER/
 2 GIVN Jean
@@ -24385,6 +24612,29 @@
 1 NOTE Née en 1619, elle aurait eu Jean à cinquante ans. L’âge ou la filiation est donc à revoir. Données d’un arbre en ligne, à vérifier dans les registres.
 1 SOUR @SFKG19@
 1 SOUR @SFKG18@
+0 @I6258@ INDI
+1 NAME Jean /BREM/
+2 GIVN Jean
+2 SURN BREM
+1 SEX M
+1 BIRT
+2 PLAC Filstroff
+1 FAMS @F3129@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Le mariage de son fils Jean Nicolas en 1690 le dit de Filstroff. Celui de sa fille en 1681 donne un autre village, difficile à lire. Jean Nicolas est né dans le Palatinat du Rhin, où la famille a donc vécu.
+1 SOUR @SFK30@
+1 SOUR @SFK29@
+0 @I6259@ INDI
+1 NAME Anne
+2 GIVN Anne
+1 SEX F
+1 BIRT
+2 PLAC Hargarten-aux-Mines
+1 FAMS @F3129@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Femme de Jean Brem. Son nom de famille n’est pas donné.
+1 SOUR @SFK29@
+1 SOUR @SFK30@
 0 @I6580@ INDI
 1 NAME Peter /SCHLANG/
 2 GIVN Peter
@@ -52973,15 +53223,21 @@
 1 FAMS @F960090@
 1 SOUR @SFK3@
 0 @I960389@ INDI
-1 RESN privacy
 1 NAME Jean /GAUDRON/
 2 GIVN Jean
 2 SURN GAUDRON
 1 SEX M
+1 BIRT
+2 DATE 10 OCT 1757
+2 PLAC Falck
+2 SOUR @SFK6@
+2 SOUR @SFK7@
+2 SOUR @SFK100@
 1 FAMC @F387@
-1 NOTE Il déclare la mort de son beau-frère en 1807, puis celle de sa sœur Catherine en 1810.
+1 NOTE Il naît quatre mois avant la mort de son père. Son parrain est Jean Welter, le mari de sa tante Catherine. Il déclare la mort de son beau-frère en 1807, puis celle de sa sœur Catherine en 1810.
 1 SOUR @SFK6@
 1 SOUR @SFK7@
+1 SOUR @SFK100@
 0 @I960390@ INDI
 1 NAME Angélique /ZIMMER/
 2 GIVN Angélique
@@ -53002,19 +53258,26 @@
 2 SURN ZIMMER
 1 SEX M
 1 BIRT
-2 DATE ABT 1752
+2 DATE 29 JAN 1751
+2 PLAC Falck
 2 SOUR @SFK13@
 2 SOUR @SFK1@
 2 SOUR @SFK2@
+2 SOUR @SFK90@
+2 SOUR @SFK70@
 1 OCCU Cordonnier
 2 SOUR @SFK13@
 2 SOUR @SFK1@
 2 SOUR @SFK2@
+2 SOUR @SFK90@
+2 SOUR @SFK70@
 1 FAMC @F391@
-1 NOTE Il déclare la mort de sa sœur et de son beau-frère en 1801. En 1809, à 57 ans, il assiste au mariage de sa nièce Angélique.
+1 NOTE Il a un an quand son père meurt. Il signe l’acte de décès de sa mère en 1786. Il déclare la mort de sa sœur et de son beau-frère en 1801. En 1809, il assiste au mariage de sa nièce Angélique.
 1 SOUR @SFK13@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
+1 SOUR @SFK90@
+1 SOUR @SFK70@
 0 @I960392@ INDI
 1 RESN privacy
 1 NAME Étienne /BORR/
@@ -53025,14 +53288,19 @@
 1 NOTE Parrain d’Étienne Gaudron en 1777. Encore mineur, il vit à Hargarten-aux-Mines.
 1 SOUR @SFK18@
 0 @I960393@ INDI
-1 RESN privacy
 1 NAME Barbe /GAUDRON/
 2 GIVN Barbe
 2 SURN GAUDRON
 1 SEX F
+1 BIRT
+2 DATE 3 MAY 1743
+2 PLAC Falck
+2 SOUR @SFK18@
+2 SOUR @SFK83@
 1 FAMC @F388@
-1 NOTE Marraine d’Étienne en 1777. Elle signe en capitales BARBARA CAUDIRON.
+1 NOTE Anne Barbe à la naissance. Elle naît un 3 mai, comme son frère Christophe deux ans plus tôt. Marraine de son neveu Étienne en 1777, elle signe en capitales BARBARA CAUDIRON.
 1 SOUR @SFK18@
+1 SOUR @SFK83@
 0 @I960394@ INDI
 1 RESN privacy
 1 NAME Jean /ENGLER/
@@ -53046,6 +53314,834 @@
 1 NOTE Il signe comme témoin au mariage de son frère André en 1777.
 1 SOUR @SFK17@
 1 SOUR @SFK18@
+0 @I960395@ INDI
+1 NAME Philippe /GAUDRON/
+2 GIVN Philippe
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE ABT 1723
+2 SOUR @SFK80@
+1 DEAT
+2 DATE 3 JUN 1733
+2 PLAC Falck
+2 SOUR @SFK80@
+1 FAMC @F774@
+1 NOTE Il meurt à environ dix ans, cinq mois après son père.
+1 SOUR @SFK80@
+0 @I960396@ INDI
+1 NAME Hubert /GAUDRON/
+2 GIVN Hubert
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 16 OCT 1725
+2 PLAC Falck
+2 SOUR @SFK109@
+1 FAMC @F774@
+1 NOTE Baptisé ce jour-là. Son parrain est Hubert Zimmer.
+1 SOUR @SFK109@
+0 @I960397@ INDI
+1 NAME Angélique /GAUDRON/
+2 GIVN Angélique
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE NOV 1727
+2 PLAC Falck
+2 SOUR @SFK65@
+2 SOUR @SFK45@
+1 FAMC @F774@
+1 FAMS @F960091@
+1 NOTE Majeure en 1756, elle épouse Pierre Borr, laboureur à Hargarten et veuf. Elle est très probablement la fille baptisée sans prénom le 25 novembre 1727. Sa marraine s’appelle Anne Angélique.
+1 SOUR @SFK65@
+1 SOUR @SFK45@
+0 @I960398@ INDI
+1 NAME Catherine /GAUDRON/
+2 GIVN Catherine
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE BEF DEC 1728
+2 SOUR @SFK62@
+2 SOUR @SFK63@
+2 SOUR @SFK64@
+2 SOUR @SFK111@
+2 SOUR @SFK97@
+1 FAMC @F774@
+1 FAMS @F960094@
+1 NOTE Majeure en 1753, elle est présente à la mort de sa mère. Elle épouse Jean Welter, du moulin à huile de Falck, le même jour que sa sœur Anne Catherine. Veuve deux ans plus tard, elle met au monde sa fille Barbe en mai 1758.
+1 SOUR @SFK62@
+1 SOUR @SFK63@
+1 SOUR @SFK64@
+1 SOUR @SFK111@
+1 SOUR @SFK97@
+0 @I960399@ INDI
+1 NAME Anne Catherine /GAUDRON/
+2 GIVN Anne Catherine
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE 14 SEP 1730
+2 PLAC Falck
+2 SOUR @SFK77@
+2 SOUR @SFK64@
+2 SOUR @SFK16@
+1 FAMC @F774@
+1 FAMS @F960095@
+1 NOTE Elle épouse Jean Burger, de Hargarten, le même jour que sa sœur Catherine. En 1774, un Jean Burger de Hargarten est témoin au mariage de sa nièce.
+1 SOUR @SFK77@
+1 SOUR @SFK64@
+1 SOUR @SFK16@
+0 @I960400@ INDI
+1 NAME Marie Anne /GAUDRON/
+2 GIVN Marie Anne
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE 18 JAN 1733
+2 PLAC Falck
+2 SOUR @SFK49@
+2 SOUR @SFK84@
+2 SOUR @SFK96@
+1 FAMC @F774@
+1 NOTE Née onze jours après la mort de son père. Elle fait sa première communion en 1747. Marraine de sa nièce Marie Anne Welter en 1756, elle trace une croix dans un cercle.
+1 SOUR @SFK49@
+1 SOUR @SFK84@
+1 SOUR @SFK96@
+0 @I960401@ INDI
+1 NAME Georges /GAUDRON/
+2 GIVN Georges
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 24 AUG 1747
+2 PLAC Falck
+2 SOUR @SFK85@
+2 SOUR @SFK91@
+1 DEAT
+2 DATE 1 MAR 1751
+2 PLAC Falck
+2 SOUR @SFK85@
+2 SOUR @SFK91@
+1 FAMC @F387@
+1 NOTE Jean Georges à la naissance. Sa marraine est Catherine Wagner, la sœur de sa mère. Elle vient de Porcelette et vit alors à Sarrelouis.
+1 SOUR @SFK85@
+1 SOUR @SFK91@
+0 @I960402@ INDI
+1 NAME Nicolas /GAUDRON/
+2 GIVN Nicolas
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 5 AUG 1754
+2 PLAC Falck
+2 SOUR @SFK95@
+1 FAMC @F387@
+1 NOTE Son parrain est Nicolas Wagner.
+1 SOUR @SFK95@
+0 @I960403@ INDI
+1 NAME Anne Barbe /GAUDRON/
+2 GIVN Anne Barbe
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE MAY 1729
+2 PLAC Falck
+2 SOUR @SFK47@
+2 SOUR @SFK77@
+1 DEAT
+2 DATE SEP 1730
+2 PLAC Falck
+2 SOUR @SFK47@
+2 SOUR @SFK77@
+1 FAMC @F388@
+1 NOTE Elle meurt à seize mois.
+1 SOUR @SFK47@
+1 SOUR @SFK77@
+0 @I960404@ INDI
+1 NAME Marie /GAUDRON/
+2 GIVN Marie
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE 29 JAN 1731
+2 PLAC Falck
+2 SOUR @SFK78@
+2 SOUR @SFK83@
+1 DEAT
+2 DATE 17 APR 1743
+2 PLAC Falck
+2 SOUR @SFK78@
+2 SOUR @SFK83@
+1 FAMC @F388@
+1 NOTE Elle meurt à douze ans, seize jours avant la naissance de sa sœur Barbe.
+1 SOUR @SFK78@
+1 SOUR @SFK83@
+0 @I960405@ INDI
+1 NAME Jean Nicolas /GAUDRON/
+2 GIVN Jean Nicolas
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 27 JUN 1732
+2 PLAC Falck
+2 SOUR @SFK79@
+2 SOUR @SFK55@
+2 SOUR @SFK84@
+1 FAMC @F388@
+1 NOTE Les actes l’appellent Nicolas. En 1746, il est l’un des onze parrains de la nouvelle cloche. Il fait sa première communion l’année suivante.
+1 SOUR @SFK79@
+1 SOUR @SFK55@
+1 SOUR @SFK84@
+0 @I960406@ INDI
+1 NAME Susanne /GAUDRON/
+2 GIVN Susanne
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE 31 MAR 1737
+2 PLAC Falck
+2 SOUR @SFK107@
+2 SOUR @SFK84@
+1 FAMC @F388@
+1 NOTE Elle fait sa première communion à dix ans, en 1747.
+1 SOUR @SFK107@
+1 SOUR @SFK84@
+0 @I960407@ INDI
+1 NAME Sébastien /GAUDRON/
+2 GIVN Sébastien
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 5 MAY 1739
+2 PLAC Falck
+2 SOUR @SFK108@
+2 SOUR @SFK69@
+1 OCCU Journalier
+2 SOUR @SFK108@
+2 SOUR @SFK69@
+1 FAMC @F388@
+1 NOTE Il est présent à la mort de sa mère en 1785.
+1 SOUR @SFK108@
+1 SOUR @SFK69@
+0 @I960408@ INDI
+1 NAME Mathias /ZIMMER/
+2 GIVN Mathias
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE 12 FEB 1747
+2 PLAC Falck
+2 SOUR @SFK56@
+2 SOUR @SFK86@
+1 DEAT
+2 DATE 1 OCT 1748
+2 PLAC Falck
+2 SOUR @SFK56@
+2 SOUR @SFK86@
+1 FAMC @F391@
+1 NOTE Il porte le prénom de son parrain, Mathias Gaudron. Il meurt à un an et demi.
+1 SOUR @SFK56@
+1 SOUR @SFK86@
+0 @I960409@ INDI
+1 NAME Marguerite /ZIMMER/
+2 GIVN Marguerite
+2 SURN ZIMMER
+1 SEX F
+1 BIRT
+2 DATE 15 JAN 1749
+2 PLAC Falck
+2 SOUR @SFK87@
+1 FAMC @F391@
+1 NOTE Son parrain est Nicolas Zimmer, sans doute son oncle.
+1 SOUR @SFK87@
+0 @I960410@ INDI
+1 NAME Élisabeth /GAUDRON/
+2 GIVN Élisabeth
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE 1 JAN 1687
+2 PLAC Falck
+2 SOUR @SFK27@
+2 SOUR @SFK106@
+2 SOUR @SFK99@
+1 DEAT
+2 DATE 16 MAY 1760
+2 PLAC Falck
+2 SOUR @SFK27@
+2 SOUR @SFK106@
+2 SOUR @SFK99@
+1 FAMC @F776@
+1 NOTE Baptisée le 1er janvier, elle est la première enfant connue du couple. Veuve de Pierre Aur, elle meurt vers six heures du soir. L’acte lui donne près de 77 ans, elle en a 73.
+1 SOUR @SFK27@
+1 SOUR @SFK106@
+1 SOUR @SFK99@
+0 @I960411@ INDI
+1 NAME François /GAUDRON/
+2 GIVN François
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 6 AUG 1688
+2 PLAC Falck
+2 SOUR @SFK101@
+2 SOUR @SFK36@
+1 FAMC @F776@
+1 NOTE Il sait écrire et signe « françois Gaudiron ». En 1709, il est le parrain d’Anne Élisabeth Bastong, qui épousera plus tard son frère Jean Henry.
+1 SOUR @SFK101@
+1 SOUR @SFK36@
+0 @I960412@ INDI
+1 NAME Mathias /GAUDRON/
+2 GIVN Mathias
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 10 JUL 1690
+2 PLAC Falck
+2 SOUR @SFK102@
+2 SOUR @SFK55@
+2 SOUR @SFK94@
+1 DEAT
+2 DATE 16 NOV 1753
+2 PLAC Falck
+2 SOUR @SFK102@
+2 SOUR @SFK55@
+2 SOUR @SFK94@
+1 OCCU Tisserand, syndic et échevin d’église
+2 SOUR @SFK102@
+2 SOUR @SFK55@
+2 SOUR @SFK94@
+1 FAMC @F776@
+1 NOTE Son neveu Mathias est appelé « le jeune » pour les distinguer. Mari d’Anne Barbe Ruck, il sait écrire. Il est enterré dans la nouvelle église avec une permission spéciale. L’acte lui donne environ 60 ans, il en a 63.
+1 SOUR @SFK102@
+1 SOUR @SFK55@
+1 SOUR @SFK94@
+0 @I960413@ INDI
+1 NAME Benoît /GAUDRON/
+2 GIVN Benoît
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 28 MAR 1692
+2 PLAC Falck
+2 SOUR @SFK103@
+2 SOUR @SFK92@
+1 DEAT
+2 DATE 14 OCT 1751
+2 PLAC Falck
+2 SOUR @SFK103@
+2 SOUR @SFK92@
+1 OCCU Garde forestier
+2 SOUR @SFK103@
+2 SOUR @SFK92@
+1 FAMC @F776@
+1 NOTE Il porte le prénom de son parrain, Benoît Sackstetter, venu de Bavière.
+1 SOUR @SFK103@
+1 SOUR @SFK92@
+0 @I960414@ INDI
+1 NAME Anne Catherine /GAUDRON/
+2 GIVN Anne Catherine
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE 2 NOV 1708
+2 PLAC Falck
+2 SOUR @SFK35@
+2 SOUR @SFK67@
+2 SOUR @SFK72@
+1 DEAT
+2 DATE 10 FEB 1758
+2 PLAC Falck
+2 SOUR @SFK35@
+2 SOUR @SFK67@
+2 SOUR @SFK72@
+1 FAMC @F776@
+1 NOTE Femme d’Hubert Schneider. Elle meurt sept jours après sa fille Marie Madeleine, âgée de dix ans, pendant l’hiver meurtrier de 1758.
+1 SOUR @SFK35@
+1 SOUR @SFK67@
+1 SOUR @SFK72@
+0 @I960415@ INDI
+1 NAME Marie Barbe /ZIMMER/
+2 GIVN Marie Barbe
+2 SURN ZIMMER
+1 SEX F
+1 BIRT
+2 DATE 28 MAR 1709
+2 PLAC Falck
+2 SOUR @SFK35@
+2 SOUR @SFK51@
+2 SOUR @SFK53@
+2 SOUR @SFK82@
+1 DEAT
+2 DATE 6 JAN 1743
+2 PLAC Falck
+2 SOUR @SFK35@
+2 SOUR @SFK51@
+2 SOUR @SFK53@
+2 SOUR @SFK82@
+1 FAMC @F782@
+1 FAMS @F960096@
+1 NOTE Son baptême est le premier acte de Falck qui nomme sa mère, Élisabeth Reinert. Elle épouse Nicolas Jager en 1740, puis de nouveau en secret l’année suivante. L’acte de décès lui donne environ 31 ans, elle en a 33.
+1 SOUR @SFK35@
+1 SOUR @SFK51@
+1 SOUR @SFK53@
+1 SOUR @SFK82@
+0 @I960416@ INDI
+1 NAME Gaspard /ZIMMER/
+2 GIVN Gaspard
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE 19 APR 1711
+2 PLAC Falck
+2 SOUR @SFK105@
+2 SOUR @SFK60@
+1 OCCU Tisserand de lin
+2 SOUR @SFK105@
+2 SOUR @SFK60@
+1 FAMC @F782@
+1 NOTE Jean Gaspard au baptême. Il est présent à la mort de son frère François en 1752.
+1 SOUR @SFK105@
+1 SOUR @SFK60@
+0 @I960417@ INDI
+1 NAME Nicolas /ZIMMER/
+2 GIVN Nicolas
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE 1 MAR 1718
+2 PLAC Falck
+2 SOUR @SFK39@
+2 SOUR @SFK88@
+2 SOUR @SFK60@
+1 OCCU Tisserand de lin
+2 SOUR @SFK39@
+2 SOUR @SFK88@
+2 SOUR @SFK60@
+1 FAMC @F782@
+1 NOTE Il épouse Catherine Scheiber le 25 novembre 1749. L’acte nomme ses parents, Adam Zimmer et Élisabeth Reinert.
+1 SOUR @SFK39@
+1 SOUR @SFK88@
+1 SOUR @SFK60@
+0 @I960418@ INDI
+1 NAME Théobald /ZIMMER/
+2 GIVN Théobald
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE BEF JUN 1728
+2 SOUR @SFK54@
+2 SOUR @SFK93@
+1 FAMC @F782@
+1 NOTE Parrain de sa nièce Catherine en 1743. En 1753, un acte le dit fils majeur de feu Adam.
+1 SOUR @SFK54@
+1 SOUR @SFK93@
+0 @I960419@ INDI
+1 NAME Jean /ZIMMER/
+2 GIVN Jean
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE 23 AUG 1729
+2 PLAC Falck
+2 SOUR @SFK48@
+1 FAMC @F782@
+1 NOTE Dernier enfant connu d’Adam Zimmer et d’Élisabeth Reinert.
+1 SOUR @SFK48@
+0 @I960420@ INDI
+1 NAME Benoît /SACKSTETTER/
+2 GIVN Benoît
+2 SURN SACKSTETTER
+1 SEX M
+1 BIRT
+2 DATE 14 OCT 1688
+2 PLAC Falck
+2 SOUR @SFK75@
+2 SOUR @SFK106@
+2 SOUR @SFK38@
+2 SOUR @SFK98@
+1 DEAT
+2 DATE 13 FEB 1760
+2 PLAC Falck
+2 SOUR @SFK75@
+2 SOUR @SFK106@
+2 SOUR @SFK38@
+2 SOUR @SFK98@
+1 OCCU Charpentier
+2 SOUR @SFK75@
+2 SOUR @SFK106@
+2 SOUR @SFK38@
+2 SOUR @SFK98@
+1 FAMC @F1549@
+1 FAMS @F960097@
+1 NOTE Il porte le prénom de son oncle et parrain. Il meurt vers sept heures du soir. Son fils Jean, charpentier comme lui, signe l’acte.
+1 SOUR @SFK75@
+1 SOUR @SFK106@
+1 SOUR @SFK38@
+1 SOUR @SFK98@
+0 @I960421@ INDI
+1 NAME Jean /SACKSTETTER/
+2 GIVN Jean
+2 SURN SACKSTETTER
+1 SEX M
+1 BIRT
+2 DATE 25 MAR 1716
+2 PLAC Falck
+2 SOUR @SFK38@
+2 SOUR @SFK63@
+2 SOUR @SFK89@
+1 OCCU Charpentier
+2 SOUR @SFK38@
+2 SOUR @SFK63@
+2 SOUR @SFK89@
+1 FAMC @F960097@
+1 NOTE Filleul de Catherine Sackstetter, la sœur de son père. En 1753, il assiste à l’enterrement de cette tante et signe l’acte. Ces deux actes prouvent que Catherine est la fille de Jacob.
+1 SOUR @SFK38@
+1 SOUR @SFK63@
+1 SOUR @SFK89@
+0 @I960422@ INDI
+1 NAME Catherine /HEMERSTROFFER/
+2 GIVN Catherine
+2 SURN HEMERSTROFFER
+1 SEX F
+1 DEAT
+2 DATE FEB 1734
+2 PLAC Falck
+2 SOUR @SFK106@
+2 SOUR @SFK44@
+1 FAMS @F960097@
+1 NOTE L’acte porte la date du 15 février 1734.
+1 SOUR @SFK106@
+1 SOUR @SFK44@
+0 @I960423@ INDI
+1 NAME Philippe /SACKSTETTER/
+2 GIVN Philippe
+2 SURN SACKSTETTER
+1 SEX M
+1 BIRT
+2 DATE 25 MAR 1683
+2 PLAC Falck
+2 SOUR @SFK75@
+2 SOUR @SFK106@
+2 SOUR @SFK45@
+1 DEAT
+2 DATE BEF FEB 1727
+2 SOUR @SFK75@
+2 SOUR @SFK106@
+2 SOUR @SFK45@
+1 FAMC @F1549@
+1 FAMS @F960098@
+1 NOTE Il épouse Marie Bastong à la Toussaint 1710. En février 1727, elle est déjà remariée avec Georges Grotz.
+1 SOUR @SFK75@
+1 SOUR @SFK106@
+1 SOUR @SFK45@
+0 @I960424@ INDI
+1 NAME Marie /BASTONG/
+2 GIVN Marie
+2 SURN BASTONG
+1 SEX F
+1 BIRT
+2 DATE ABT 1694
+2 SOUR @SFK106@
+2 SOUR @SFK73@
+2 SOUR @SFK93@
+1 OCCU Sage-femme
+2 SOUR @SFK106@
+2 SOUR @SFK73@
+2 SOUR @SFK93@
+1 FAMS @F960098@
+1 NOTE Veuve de Philippe Sackstetter, puis de Georges Grotz. Le 30 novembre 1744, les femmes de Falck l’élisent sage-femme. Elle a environ 50 ans. Elle porte le même nom que Nicolas Bastong, sans lien prouvé.
+1 SOUR @SFK106@
+1 SOUR @SFK73@
+1 SOUR @SFK93@
+0 @I960425@ INDI
+1 NAME Angélique /ZIMMER/
+2 GIVN Angélique
+2 SURN ZIMMER
+1 SEX F
+1 BIRT
+2 DATE 5 AUG 1692
+2 PLAC Falck
+2 SOUR @SFK104@
+2 SOUR @SFK97@
+1 DEAT
+2 DATE 12 APR 1758
+2 PLAC Falck
+2 SOUR @SFK104@
+2 SOUR @SFK97@
+1 FAMC @F1564@
+1 NOTE Veuve de Claude Schmitt, charretier et maréchal-ferrant. Elle est la dernière des dix-sept morts de l’hiver 1758.
+1 SOUR @SFK104@
+1 SOUR @SFK97@
+0 @I960426@ INDI
+1 NAME Anne Catherine /ZIMMER/
+2 GIVN Anne Catherine
+2 SURN ZIMMER
+1 SEX F
+1 BIRT
+2 DATE 31 JAN 1698
+2 PLAC Falck
+2 SOUR @SFK75@
+2 SOUR @SFK46@
+1 FAMC @F1564@
+1 NOTE Elle épouse Pierre Aur, de Dalem, le 11 février 1721. L’acte nomme ses parents, Georges Zimmer et Anne Catherine Brem.
+1 SOUR @SFK75@
+1 SOUR @SFK46@
+0 @I960427@ INDI
+1 NAME Adam /ZIMMER/
+2 GIVN Adam
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE BEF 1670
+2 SOUR @SFK30@
+2 SOUR @SFK31@
+2 SOUR @SFK29@
+2 SOUR @SFK27@
+1 FAMC @F1553@
+1 FAMS @F960099@
+1 NOTE Témoin d’un mariage dès 1678, puis parrain de son neveu Adam en 1683. Il épouse Maria Weis le 11 juillet 1688 et trace sa marque au bas de l’acte.
+1 SOUR @SFK30@
+1 SOUR @SFK31@
+1 SOUR @SFK29@
+1 SOUR @SFK27@
+0 @I960428@ INDI
+1 NAME Maria /WEIS/
+2 GIVN Maria
+2 SURN WEIS
+1 SEX F
+1 BIRT
+2 DATE BEF 1675
+2 SOUR @SFK30@
+2 SOUR @SFK31@
+1 FAMS @F960099@
+1 NOTE Fille de Nicolas Weis, de Rémering. Au moins sept de ses enfants sont baptisés à Falck entre 1689 et 1702.
+1 SOUR @SFK30@
+1 SOUR @SFK31@
+0 @I960429@ INDI
+1 NAME Michel /AUR/
+2 GIVN Michel
+2 SURN AUR
+1 SEX M
+1 BIRT
+2 DATE ABT 1725
+2 SOUR @SFK59@
+2 SOUR @SFK69@
+1 OCCU Journalier
+2 SOUR @SFK59@
+2 SOUR @SFK69@
+1 FAMS @F960092@
+1 NOTE Fils de Georges Aur, de Hargarten. Il a environ 25 ans à son mariage, sa femme en a 40. En 1785, il signe M AVER en capitales.
+1 SOUR @SFK59@
+1 SOUR @SFK69@
+0 @I960430@ INDI
+1 NAME Nicolas /ROTH/
+2 GIVN Nicolas
+2 SURN ROTH
+1 SEX M
+1 BIRT
+2 DATE ABT 1665
+2 SOUR @SFK51@
+2 SOUR @SFK55@
+1 DEAT
+2 DATE 15 DEC 1745
+2 PLAC Falck
+2 SOUR @SFK51@
+2 SOUR @SFK55@
+1 FAMS @F960093@
+1 NOTE De Sarrelouis, installé à Dalem depuis des années. Il meurt à environ 80 ans selon l’acte.
+1 SOUR @SFK51@
+1 SOUR @SFK55@
+0 @I960431@ INDI
+1 NAME Jean /WELTER/
+2 GIVN Jean
+2 SURN WELTER
+1 SEX M
+1 BIRT
+2 DATE ABT 1725
+2 SOUR @SFK64@
+2 SOUR @SFK111@
+2 SOUR @SFK97@
+1 DEAT
+2 DATE 25 MAR 1758
+2 PLAC Falck
+2 SOUR @SFK64@
+2 SOUR @SFK111@
+2 SOUR @SFK97@
+1 OCCU Meunier et huilier
+2 SOUR @SFK64@
+2 SOUR @SFK111@
+2 SOUR @SFK97@
+1 FAMS @F960094@
+1 NOTE Il travaille au moulin à huile de Falck. Il meurt à environ 33 ans, six semaines avant la naissance de sa fille Barbe.
+1 SOUR @SFK64@
+1 SOUR @SFK111@
+1 SOUR @SFK97@
+0 @I960432@ INDI
+1 NAME Marie Anne /WELTER/
+2 GIVN Marie Anne
+2 SURN WELTER
+1 SEX F
+1 BIRT
+2 DATE 18 DEC 1756
+2 PLAC Falck
+2 SOUR @SFK96@
+1 FAMC @F960094@
+1 NOTE Née au moulin à huile. Sa marraine est sa tante Marie Anne Gaudron.
+1 SOUR @SFK96@
+0 @I960433@ INDI
+1 NAME Barbe /WELTER/
+2 GIVN Barbe
+2 SURN WELTER
+1 SEX F
+1 BIRT
+2 DATE 9 MAY 1758
+2 PLAC Falck
+2 SOUR @SFK97@
+1 FAMC @F960094@
+1 NOTE Née six semaines après la mort de son père.
+1 SOUR @SFK97@
+0 @I960434@ INDI
+1 NAME Jean /BURGER/
+2 GIVN Jean
+2 SURN BURGER
+1 SEX M
+1 BIRT
+2 DATE BEF 1740
+2 SOUR @SFK64@
+1 FAMS @F960095@
+1 NOTE De Hargarten, fils de feu Paul et de Catherine Brem.
+1 SOUR @SFK64@
+0 @I960435@ INDI
+1 NAME Nicolas /JAGER/
+2 GIVN Nicolas
+2 SURN JAGER
+1 SEX M
+1 BIRT
+2 DATE BEF 1720
+2 SOUR @SFK51@
+2 SOUR @SFK53@
+2 SOUR @SFK82@
+1 OCCU Manœuvre
+2 SOUR @SFK51@
+2 SOUR @SFK53@
+2 SOUR @SFK82@
+1 FAMS @F960096@
+1 NOTE Déjà veuf quand il épouse Barbe Zimmer en 1740.
+1 SOUR @SFK51@
+1 SOUR @SFK53@
+1 SOUR @SFK82@
+0 @I960436@ INDI
+1 NAME Catherine /JAGER/
+2 GIVN Catherine
+2 SURN JAGER
+1 SEX F
+1 BIRT
+2 DATE 19 NOV 1740
+2 PLAC Falck
+2 SOUR @SFK81@
+2 SOUR @SFK53@
+1 FAMC @F960096@
+1 NOTE Née neuf mois après le premier mariage de ses parents. Elle est légitimée quand ce mariage est refait, en février 1741.
+1 SOUR @SFK81@
+1 SOUR @SFK53@
+0 @I960437@ INDI
+1 NAME Jean Nicolas /SACKSTETTER/
+2 GIVN Jean Nicolas
+2 SURN SACKSTETTER
+1 SEX M
+1 BIRT
+2 DATE AFT JUL 1725
+2 SOUR @SFK116@
+2 SOUR @SFK112@
+2 SOUR @STE21@
+2 SOUR @STE22@
+1 OCCU Maréchal-ferrant
+2 SOUR @SFK116@
+2 SOUR @SFK112@
+2 SOUR @STE21@
+2 SOUR @STE22@
+1 FAMC @F771@
+1 NOTE Encore mineur en juillet 1750. En 1754, il est le parrain de son neveu Jean Nicolas Possert. Il est présent à la mort de sa sœur Marguerite en 1785.
+1 SOUR @SFK116@
+1 SOUR @SFK112@
+1 SOUR @STE21@
+1 SOUR @STE22@
+0 @I960438@ INDI
+1 NAME Gaspard /SACKSTETTER/
+2 GIVN Gaspard
+2 SURN SACKSTETTER
+1 SEX M
+1 BIRT
+2 DATE ABT 1738
+2 SOUR @SFK113@
+2 SOUR @STE28@
+2 SOUR @STE4@
+1 OCCU Laboureur
+2 SOUR @SFK113@
+2 SOUR @STE28@
+2 SOUR @STE4@
+1 FAMC @F771@
+1 NOTE Il fait sa première communion en 1751, le même jour que sa sœur Anne. Il est présent à l’enterrement de sa mère en 1764.
+1 SOUR @SFK113@
+1 SOUR @STE28@
+1 SOUR @STE4@
+0 @I960439@ INDI
+1 NAME Marie /SACKSTETTER/
+2 GIVN Marie
+2 SURN SACKSTETTER
+1 SEX F
+1 BIRT
+2 DATE 8 MAR 1733
+2 PLAC Falck
+2 SOUR @SFK49@
+2 SOUR @SFK84@
+1 FAMC @F771@
+1 NOTE Elle fait sa première communion en 1747.
+1 SOUR @SFK49@
+1 SOUR @SFK84@
+0 @I960440@ INDI
+1 NAME Anne /SACKSTETTER/
+2 GIVN Anne
+2 SURN SACKSTETTER
+1 SEX F
+1 BIRT
+2 DATE 22 FEB 1737
+2 PLAC Falck
+2 SOUR @STE31@
+2 SOUR @SFK113@
+2 SOUR @STE19@
+1 FAMC @F771@
+1 NOTE Très probablement la fille baptisée sans prénom le 22 février 1737. Elle fait sa première communion en 1751. En octobre 1757, elle est la marraine de sa nièce Anne Possert.
+1 SOUR @STE31@
+1 SOUR @SFK113@
+1 SOUR @STE19@
+0 @I960441@ INDI
+1 NAME Jean /SACKSTETTER/
+2 GIVN Jean
+2 SURN SACKSTETTER
+1 SEX M
+1 BIRT
+2 DATE AFT JAN 1721
+2 SOUR @SFK68@
+1 FAMC @F771@
+1 NOTE Il vit à Théding en 1759, quand son père meurt à Falck.
+1 SOUR @SFK68@
+0 @I960442@ INDI
+1 NAME Anne Élisabeth /SACKSTETTER/
+2 GIVN Anne Élisabeth
+2 SURN SACKSTETTER
+1 SEX F
+1 BIRT
+2 DATE BEF JUN 1727
+2 SOUR @SFK55@
+2 SOUR @SFK114@
+1 FAMC @F771@
+1 NOTE L’une des vingt-deux marraines de la cloche en 1746. Elle est majeure en 1752.
+1 SOUR @SFK55@
+1 SOUR @SFK114@
 0 @I967001@ INDI
 1 NAME Michel /HÜBSCH/
 2 GIVN Michel
@@ -63265,6 +64361,86 @@
 2 PLAC Falck
 2 SOUR @SFK3@
 1 SOUR @SFK3@
+0 @F960091@ FAM
+1 HUSB @I778@
+1 WIFE @I960397@
+1 MARR
+2 DATE 4 MAY 1756
+2 PLAC Falck
+2 SOUR @SFK65@
+1 SOUR @SFK65@
+0 @F960092@ FAM
+1 HUSB @I960429@
+1 WIFE @I777@
+1 MARR
+2 DATE 13 JAN 1750
+2 PLAC Falck
+2 SOUR @SFK59@
+1 SOUR @SFK59@
+0 @F960093@ FAM
+1 HUSB @I960430@
+1 WIFE @I1555@
+1 MARR
+2 DATE 7 JAN 1740
+2 PLAC Falck
+2 SOUR @SFK51@
+1 SOUR @SFK51@
+0 @F960094@ FAM
+1 HUSB @I960431@
+1 WIFE @I960398@
+1 CHIL @I960432@
+1 CHIL @I960433@
+1 MARR
+2 DATE 24 FEB 1756
+2 PLAC Falck
+2 SOUR @SFK64@
+1 SOUR @SFK64@
+0 @F960095@ FAM
+1 HUSB @I960434@
+1 WIFE @I960399@
+1 MARR
+2 DATE 24 FEB 1756
+2 PLAC Falck
+2 SOUR @SFK64@
+1 SOUR @SFK64@
+0 @F960096@ FAM
+1 HUSB @I960435@
+1 WIFE @I960415@
+1 CHIL @I960436@
+1 MARR
+2 DATE 18 FEB 1740
+2 PLAC Falck
+2 SOUR @SFK51@
+2 SOUR @SFK53@
+1 SOUR @SFK51@
+1 SOUR @SFK53@
+0 @F960097@ FAM
+1 HUSB @I960420@
+1 WIFE @I960422@
+1 CHIL @I960421@
+1 MARR
+2 DATE 17 JAN 1714
+2 PLAC Falck
+2 SOUR @SFK106@
+1 SOUR @SFK106@
+0 @F960098@ FAM
+1 HUSB @I960423@
+1 WIFE @I960424@
+1 MARR
+2 DATE NOV 1710
+2 PLAC Falck
+2 SOUR @SFK106@
+1 SOUR @SFK106@
+0 @F960099@ FAM
+1 HUSB @I960427@
+1 WIFE @I960428@
+1 MARR
+2 DATE 11 JUL 1688
+2 PLAC Falck
+2 SOUR @SFK31@
+2 SOUR @SFK30@
+1 SOUR @SFK31@
+1 SOUR @SFK30@
 0 @F967501@ FAM
 1 HUSB @I967001@
 1 WIFE @I967002@
@@ -67176,6 +68352,7 @@
 1 SOUR @STE17@
 1 SOUR @STE12@
 1 SOUR @STE14@
+1 SOUR @SFK66@
 0 @F193@ FAM
 1 HUSB @I386@
 1 WIFE @I387@
@@ -67202,6 +68379,7 @@
 1 SOUR @SFK6@
 1 SOUR @SFK16@
 1 SOUR @SLF9@
+1 SOUR @SFK58@
 1 SOUR @SFK7@
 1 SOUR @SFKG33@
 0 @F194@ FAM
@@ -67222,6 +68400,8 @@
 2 SOUR @SGA2@
 2 SOUR @SMV25@
 2 SOUR @SLY30@
+1 SOUR @SFK53@
+1 SOUR @SFK71@
 1 SOUR @SFK15@
 1 SOUR @SFK18@
 1 SOUR @SFK12@
@@ -67255,6 +68435,7 @@
 1 SOUR @SFK2@
 1 SOUR @SFK3@
 1 SOUR @SFKG20@
+1 SOUR @SFK54@
 1 SOUR @SFKG21@
 0 @F196@ FAM
 1 HUSB @I392@
@@ -68474,6 +69655,7 @@
 1 SOUR @STE34@
 1 SOUR @STE35@
 1 SOUR @STE23@
+1 SOUR @SFK113@
 0 @F386@ FAM
 1 HUSB @I772@
 1 WIFE @I773@
@@ -68483,28 +69665,49 @@
 1 HUSB @I774@
 1 WIFE @I775@
 1 CHIL @I960389@
+1 CHIL @I960401@
+1 CHIL @I960402@
 1 CHIL @I387@
 1 MARR
 2 DATE 16 NOV 1745
 2 PLAC Falck
+2 SOUR @SFK58@
 2 SOUR @SFK7@
 2 SOUR @SFK16@
 2 SOUR @SFKG33@
 2 SOUR @SLF9@
+1 SOUR @SFK40@
 1 SOUR @SFK23@
+1 SOUR @SFK60@
+1 SOUR @SFK67@
 1 SOUR @SFK16@
+1 SOUR @SFK43@
 1 SOUR @SFKG34@
 1 SOUR @SFKG33@
+1 SOUR @SFK72@
+1 SOUR @SFK85@
 1 SOUR @SFKG35@
 0 @F388@ FAM
 1 HUSB @I776@
 1 WIFE @I777@
 1 CHIL @I960393@
+1 CHIL @I960403@
+1 CHIL @I960404@
+1 CHIL @I960405@
+1 CHIL @I960406@
+1 CHIL @I960407@
 1 CHIL @I388@
+1 SOUR @SFK34@
+1 SOUR @SFK57@
 1 SOUR @SFK15@
 1 SOUR @SFK18@
+1 SOUR @SFK29@
 1 SOUR @SFKG3@
 1 SOUR @SFKG1@
+1 SOUR @SFK36@
+1 SOUR @SFK69@
+1 SOUR @SFK59@
+1 SOUR @SFK56@
 1 SOUR @SFKG4@
 0 @F389@ FAM
 1 HUSB @I778@
@@ -68521,6 +69724,7 @@
 2 SOUR @SFK2@
 2 SOUR @SFK5@
 2 SOUR @SFKG2@
+1 SOUR @SFK65@
 1 SOUR @SFK15@
 1 SOUR @SFK18@
 1 SOUR @SFKG5@
@@ -68538,22 +69742,30 @@
 1 WIFE @I783@
 1 CHIL @I960390@
 1 CHIL @I960391@
+1 CHIL @I960408@
+1 CHIL @I960409@
 1 CHIL @I391@
 1 MARR
 2 DATE 6 NOV 1742
 2 PLAC Falck
+2 SOUR @SFK54@
 2 SOUR @SFK13@
 2 SOUR @SFK17@
 2 SOUR @SFK1@
 2 SOUR @SFK2@
 2 SOUR @SFK3@
 2 SOUR @SFKG21@
+1 SOUR @SFK37@
+1 SOUR @SFK60@
 1 SOUR @SFK20@
 1 SOUR @SFK21@
+1 SOUR @SFK88@
 1 SOUR @SFK17@
 1 SOUR @SFK19@
 1 SOUR @SFKG22@
 1 SOUR @SFKG21@
+1 SOUR @SFK39@
+1 SOUR @SFK70@
 1 SOUR @SFKG23@
 0 @F392@ FAM
 1 HUSB @I784@
@@ -69835,14 +71047,25 @@
 0 @F771@ FAM
 1 HUSB @I1542@
 1 WIFE @I1543@
+1 CHIL @I960437@
+1 CHIL @I960438@
+1 CHIL @I960439@
+1 CHIL @I960440@
+1 CHIL @I960441@
+1 CHIL @I960442@
 1 CHIL @I771@
 1 MARR
 2 DATE 22 JAN 1721
 2 PLAC Falck
 2 SOUR @STE27@
+1 SOUR @STE29@
+1 SOUR @SFK45@
+1 SOUR @SFK68@
+1 SOUR @SFK63@
+1 SOUR @SFK114@
+1 SOUR @SFK115@
 1 SOUR @STE27@
 1 SOUR @STE28@
-1 SOUR @STE29@
 1 SOUR @STE32@
 1 SOUR @STE21@
 1 SOUR @STE22@
@@ -69851,18 +71074,36 @@
 0 @F774@ FAM
 1 HUSB @I1548@
 1 WIFE @I1549@
+1 CHIL @I960395@
+1 CHIL @I960396@
+1 CHIL @I960397@
+1 CHIL @I960398@
+1 CHIL @I960399@
+1 CHIL @I960400@
 1 CHIL @I774@
 1 CHIL @I783@
 1 MARR
 2 DATE 1 FEB 1717
+2 PLAC Falck
+2 SOUR @SFK40@
 2 SOUR @SFK23@
+2 SOUR @SFK60@
+2 SOUR @SFK67@
 2 SOUR @SFK16@
+2 SOUR @SFK43@
 2 SOUR @SFKG34@
 2 SOUR @SFKG33@
+1 SOUR @SFK25@
+1 SOUR @SFK49@
+1 SOUR @SFK43@
 1 SOUR @SFK23@
 1 SOUR @SFK21@
 1 SOUR @SFKG26@
 1 SOUR @SFKG34@
+1 SOUR @SFK26@
+1 SOUR @SFK38@
+1 SOUR @SFK62@
+1 SOUR @SFK63@
 1 SOUR @SFKG27@
 0 @F775@ FAM
 1 HUSB @I1550@
@@ -69873,28 +71114,49 @@
 0 @F776@ FAM
 1 HUSB @I1552@
 1 WIFE @I1553@
+1 CHIL @I960410@
+1 CHIL @I960411@
+1 CHIL @I960412@
+1 CHIL @I960413@
+1 CHIL @I960414@
 1 CHIL @I776@
 1 CHIL @I1548@
 1 MARR
-2 DATE 13 NOV 1685
+2 DATE NOV 1685
+2 PLAC Falck
+2 SOUR @SFK34@
+2 SOUR @SFK57@
 2 SOUR @SFK15@
 2 SOUR @SFK18@
+2 SOUR @SFK29@
 2 SOUR @SFKG3@
 2 SOUR @SFKG1@
+2 NOTE Vers la Saint-Brice, le 13 novembre, selon le registre.
+1 SOUR @SFK29@
+1 SOUR @SFK24@
+1 SOUR @SFK31@
+1 SOUR @SFK42@
 1 SOUR @SFKG7@
 1 SOUR @SFKG3@
+1 SOUR @SFK35@
 1 SOUR @SFKG8@
 0 @F777@ FAM
 1 HUSB @I1554@
 1 WIFE @I1555@
 1 CHIL @I777@
+1 SOUR @SFK36@
+1 SOUR @SFK44@
 1 SOUR @SFKG4@
+1 SOUR @SFK51@
+1 SOUR @SFK55@
+1 SOUR @SFK77@
 0 @F778@ FAM
 1 HUSB @I1556@
 1 WIFE @I1557@
 1 CHIL @I778@
 1 MARR
 2 DATE ABT 1700
+2 SOUR @SFK65@
 2 SOUR @SFK15@
 2 SOUR @SFK18@
 2 SOUR @SFKG5@
@@ -69908,6 +71170,7 @@
 1 CHIL @I779@
 1 MARR
 2 DATE 1 JUN 1717
+2 SOUR @SFK65@
 2 SOUR @SFK15@
 2 SOUR @SFK18@
 2 SOUR @SFKG6@
@@ -69918,9 +71181,25 @@
 0 @F782@ FAM
 1 HUSB @I1564@
 1 WIFE @I1565@
+1 CHIL @I960415@
+1 CHIL @I960416@
+1 CHIL @I960417@
+1 CHIL @I960418@
+1 CHIL @I960419@
 1 CHIL @I782@
+1 SOUR @SFK27@
+1 SOUR @SFK20@
+1 SOUR @SFK29@
+1 SOUR @SFK35@
+1 SOUR @SFK48@
+1 SOUR @SFK56@
+1 SOUR @SFK30@
+1 SOUR @SFK28@
+1 SOUR @SFK110@
 1 SOUR @SFKG24@
 1 SOUR @SFKG22@
+1 SOUR @SFK52@
+1 SOUR @SFK76@
 1 SOUR @SFKG25@
 0 @F822@ FAM
 1 HUSB @I1644@
@@ -71090,31 +72369,78 @@
 1 HUSB @I3084@
 1 WIFE @I3085@
 1 CHIL @I1542@
-1 CHIL @I1549@
 1 MARR
-2 DATE 1676
-2 SOUR @SFK23@
-2 SOUR @SFK21@
-2 SOUR @SFKG27@
-2 SOUR @SFKG34@
+2 DATE MAY 1676
+2 PLAC Falck
+2 SOUR @STE29@
+2 SOUR @SFK45@
+2 SOUR @SFK68@
+2 SOUR @SFK63@
+2 SOUR @SFK114@
+2 SOUR @SFK115@
+2 SOUR @STE27@
+2 SOUR @STE28@
+2 SOUR @STE32@
+2 SOUR @STE21@
+2 SOUR @STE22@
+1 SOUR @SFK28@
+1 SOUR @SFK110@
+1 SOUR @SFK74@
+1 SOUR @SFK31@
+1 SOUR @SFK41@
 1 SOUR @SFKG28@
 1 SOUR @STE29@
 1 SOUR @STE27@
 1 SOUR @STE32@
+1 SOUR @SFK29@
 1 SOUR @SFKG29@
+0 @F1549@ FAM
+1 HUSB @I3098@
+1 WIFE @I3099@
+1 CHIL @I960420@
+1 CHIL @I960423@
+1 CHIL @I1549@
+1 MARR
+2 DATE OCT 1678
+2 PLAC Falck
+2 SOUR @SFK26@
+2 SOUR @SFK38@
+2 SOUR @SFK62@
+2 SOUR @SFK63@
+2 SOUR @SFK43@
+2 SOUR @SFK23@
+2 SOUR @SFK21@
+2 SOUR @SFKG27@
+2 SOUR @SFKG34@
+2 NOTE Vers la Saint-Simon, le 28 octobre, selon le registre.
+1 SOUR @SFK29@
+1 SOUR @SFK26@
+1 SOUR @SFK75@
+1 SOUR @SFK42@
+1 SOUR @SFK32@
+1 SOUR @SFK41@
 0 @F1552@ FAM
 1 HUSB @I3104@
 1 WIFE @I3105@
 1 CHIL @I1552@
+1 SOUR @SFK29@
+1 SOUR @SFK33@
 1 SOUR @SFKG13@
 1 SOUR @SFKG7@
 0 @F1553@ FAM
 1 HUSB @I3106@
 1 WIFE @I3107@
+1 CHIL @I960427@
 1 CHIL @I1553@
 1 CHIL @I3085@
+1 CHIL @I3128@
+1 SOUR @SFK33@
+1 SOUR @SFK31@
+1 SOUR @SFK28@
+1 SOUR @SFK29@
 1 SOUR @SFKG14@
 1 SOUR @SFKG8@
+1 SOUR @SFK41@
 0 @F1557@ FAM
 1 HUSB @I3114@
 1 WIFE @I3115@
@@ -71127,11 +72453,39 @@
 1 CHIL @I1558@
 1 SOUR @SFKG16@
 1 SOUR @SFKG11@
+0 @F1564@ FAM
+1 HUSB @I3128@
+1 WIFE @I3129@
+1 CHIL @I960425@
+1 CHIL @I960426@
+1 CHIL @I1564@
+1 MARR
+2 DATE NOV 1681
+2 PLAC Falck
+2 SOUR @SFK27@
+2 SOUR @SFK20@
+2 SOUR @SFK29@
+2 SOUR @SFK35@
+2 SOUR @SFK48@
+2 SOUR @SFK56@
+2 SOUR @SFK30@
+2 SOUR @SFK28@
+2 SOUR @SFK110@
+2 SOUR @SFKG24@
+2 SOUR @SFKG22@
+2 NOTE Vers la Saint-Martin, le 11 novembre, selon le registre.
+1 SOUR @SFK29@
+1 SOUR @SFK47@
+1 SOUR @SFK27@
+1 SOUR @SFK49@
+1 SOUR @SFK75@
+1 SOUR @SFK46@
 0 @F1565@ FAM
 1 HUSB @I3130@
 1 WIFE @I3131@
 1 CHIL @I1565@
 1 SOUR @SFKG25@
+1 SOUR @SFK76@
 0 @F1644@ FAM
 1 HUSB @I3288@
 1 WIFE @I3289@
@@ -71918,7 +73272,16 @@
 1 HUSB @I6168@
 1 WIFE @I6169@
 1 CHIL @I3084@
+1 CHIL @I3098@
+1 SOUR @SFK28@
+1 SOUR @SFK29@
 1 SOUR @SFKG28@
+0 @F3099@ FAM
+1 HUSB @I6198@
+1 WIFE @I6199@
+1 CHIL @I3099@
+1 SOUR @SFK32@
+1 SOUR @SFK29@
 0 @F3106@ FAM
 1 HUSB @I6212@
 1 WIFE @I6213@
@@ -71932,6 +73295,12 @@
 1 SOUR @SFKG18@
 1 SOUR @SFKG16@
 1 SOUR @SFKG19@
+0 @F3129@ FAM
+1 HUSB @I6258@
+1 WIFE @I6259@
+1 CHIL @I3129@
+1 SOUR @SFK30@
+1 SOUR @SFK29@
 0 @F3290@ FAM
 1 HUSB @I6580@
 1 WIFE @I6581@
@@ -86038,4 +87407,291 @@
 0 @SGWB18@ SOUR
 1 TITL Filae • Baptêmes de Luise Wilhelmine et Euphrosina, père Georg Walter et mère Karolina Biedermann
 1 NOTE https://www.filae.com/search?ln=Walter&ffn=Georg&fln=Walter&mfn=Karolina&mln=Biedermann&sy=1844&ey=1898&yf=5
+0 @SFK24@ SOUR
+1 TITL AD Moselle • Falck, liste des baptêmes attestée par deux anciens et deux échevins d’église, dont Jean Gaspard Gadiron, 1698, à gauche · 9 NUM /208ED/GG1, vue 2
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/2
+0 @SFK25@ SOUR
+1 TITL AD Moselle • Falck, baptême de Simon Gadiron, 6 juin 1694, n° 46, à gauche · 9 NUM /208ED/GG1, vue 8
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/8
+0 @SFK26@ SOUR
+1 TITL AD Moselle • Falck, baptême de Catherine Sackstetter, fille de Jacob, 17 juillet 1695, n° 54, à gauche · 9 NUM /208ED/GG1, vue 9
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/9
+0 @SFK27@ SOUR
+1 TITL AD Moselle • Falck, baptêmes d’Élisabeth Gadiron, 1er janvier 1687, n° 92, et d’Adam Zimmer, fils de Georges, 15 août 1683, n° 94, à droite · 9 NUM /208ED/GG1, vue 13
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/13
+0 @SFK28@ SOUR
+1 TITL AD Moselle • Falck, mariage de Benoît Sackstetter et Catherine Zimmer, mai 1676, n° 101, à droite · 9 NUM /208ED/GG1, vue 14
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/14
+0 @SFK29@ SOUR
+1 TITL AD Moselle • Falck, mariages de Jacob Sackstetter et Anna Barbara Scholer en 1678, n° 102, de Georges Zimmer et Anne Catherine Brem en 1681, n° 105, et de Jean Gaspard Gadiron et Marie Marguerite Zimmer en 1685, n° 106 · 9 NUM /208
+2 CONC ED/GG1, vue 15
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/15
+0 @SFK30@ SOUR
+1 TITL AD Moselle • Falck, mariages d’Adam Zimmer l’aîné et Maria Weis, n° 109, et de Jean Nicolas Brem et Barbara Schmitt en 1690, n° 111 · 9 NUM /208ED/GG1, vue 16
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/16
+0 @SFK31@ SOUR
+1 TITL AD Moselle • Falck, marques de Johann Zimmer, Jean Gaspard Gadiron et Benoît Sackstetter aux mariages de juin et juillet 1688, à droite · 9 NUM /208ED/GG1, vue 17
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/17
+0 @SFK32@ SOUR
+1 TITL AD Moselle • Falck, décès de Marguerite, femme de François Scholer, mars 1685, n° 117, et de François Scholer, octobre 1688, n° 118, à droite · 9 NUM /208ED/GG1, vue 20
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/20
+0 @SFK33@ SOUR
+1 TITL AD Moselle • Falck, décès de Marie, femme de Johann Zimmer, 4 septembre 1688, n° 122, de Catherine Borr, veuve, janvier 1689, n° 124, et de Johann Zimmer, veuf, mars 1693, n° 125 · 9 NUM /208ED/GG1, vue 21
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/21
+0 @SFK34@ SOUR
+1 TITL AD Moselle • Falck, baptême de Jean Henry Gadiron, 28 octobre 1698, n° 136, à gauche · 9 NUM /208ED/GG1, vue 24
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/24
+0 @SFK35@ SOUR
+1 TITL AD Moselle • Falck, baptêmes d’Anne Catherine Gaudiron, 2 novembre 1708, à gauche, et de Marie Barbe Zimmer, fille d’Adam et d’Élisabeth Reinert, 28 mars 1709, à droite · 9 NUM /208ED/GG1, vue 45
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/45
+0 @SFK36@ SOUR
+1 TITL AD Moselle • Falck, baptême d’Anne Élisabeth Bastong, 17 juillet 1709, à droite · 9 NUM /208ED/GG1, vue 46
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/46
+0 @SFK37@ SOUR
+1 TITL AD Moselle • Falck, baptême de François Zimmer, fils d’Adam, 22 octobre 1714, à droite · 9 NUM /208ED/GG1, vue 54
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/54
+0 @SFK38@ SOUR
+1 TITL AD Moselle • Falck, baptême de Jean Sackstetter, 25 mars 1716, avec Catherine, « sœur du père », pour marraine, à droite · 9 NUM /208ED/GG1, vue 57
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/57
+0 @SFK39@ SOUR
+1 TITL AD Moselle • Falck, baptêmes d’Anne Élisabeth Gaudiron, 1er novembre 1717, et de Nicolas Zimmer, 1er mars 1718, à droite · 9 NUM /208ED/GG1, vue 59
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/59
+0 @SFK40@ SOUR
+1 TITL AD Moselle • Falck, baptême de Mathias Gaudiron, 6 janvier 1721, à gauche · 9 NUM /208ED/GG1, vue 63
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/63
+0 @SFK41@ SOUR
+1 TITL AD Moselle • Falck, sépultures de Marie Zimmer, janvier 1716, de Benoît Sackstetter, 19 janvier 1716, et d’Anna Barbara Sackstetter, 1714, à droite · 9 NUM /208ED/GG1, vue 66
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/66
+0 @SFK42@ SOUR
+1 TITL AD Moselle • Falck, sépultures de Marie Marguerite Zimmer, avril 1720, à gauche, de Jean Gaspard Gaudiron, 10 novembre 1726, et de Jacques Sackstetter, 5 décembre 1727, à droite · 9 NUM /208ED/GG1, vue 67
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/67
+0 @SFK43@ SOUR
+1 TITL AD Moselle • Falck, mariage de Simon Gaudiron et Catherine Sackstetter, 1er février 1717, à gauche · 9 NUM /208ED/GG1, vue 71
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/71
+0 @SFK44@ SOUR
+1 TITL AD Moselle • Falck, sépultures de Catherine Hemerstroffer, février 1734, et de Nicolas Bastong, 7 décembre 1735, à gauche · 9 NUM /208ED/GG1, vue 73
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/73
+0 @SFK45@ SOUR
+1 TITL AD Moselle • Falck, baptême d’une fille de Simon Gaudiron, 25 novembre 1727, n° 19, et second exemplaire du mariage de François Sackstetter, fils de Benoît, 22 janvier 1721, n° 28, en bas à droite · 9 NUM /208ED/GG2, vue 2
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/2
+0 @SFK46@ SOUR
+1 TITL AD Moselle • Falck, second exemplaire du mariage de Pierre Aur et Anne Catherine Zimmer, fille de Georges et d’Anne Catherine Brem, 11 février 1721, n° 30, à gauche · 9 NUM /208ED/GG2, vue 3
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/3
+0 @SFK47@ SOUR
+1 TITL AD Moselle • Falck, baptême d’Anne Barbe Gaudiron, mai 1729, n° 51, et enterrement de Georges Zimmer, 5 juin 1729, n° 52, à droite · 9 NUM /208ED/GG2, vue 5
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/5
+0 @SFK48@ SOUR
+1 TITL AD Moselle • Falck, baptême de Jean Zimmer, fils d’Adam et d’Élisabeth Reinert, 23 août 1729, n° 53, à gauche · 9 NUM /208ED/GG2, vue 6
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/6
+0 @SFK49@ SOUR
+1 TITL AD Moselle • Falck, décès d’Anne Catherine Brem et de Simon Gaudiron, 7 janvier 1733, n° 143 et 144, naissance de Marie, fille posthume de Simon, 18 janvier, n° 147, à gauche, et de Marie Sackstetter, 8 mars, n° 149, à droit
+2 CONC e · 9 NUM /208ED/GG2, vue 18
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/18
+0 @SFK50@ SOUR
+1 TITL AD Moselle • Falck, feuille volante, le vicaire général de Metz autorise à refaire un mariage en secret, 20 janvier 1741 · 9 NUM /208ED/GG2, vue 23
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/23
+0 @SFK51@ SOUR
+1 TITL AD Moselle • Falck, mariages de Nicolas Roth et Anne Angélique Gilbert, 7 janvier 1740, n° 195, à gauche, et de Nicolas Jager et Barbe Zimmer, 18 février 1740, n° 201, à droite · 9 NUM /208ED/GG2, vue 25
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/25
+0 @SFK52@ SOUR
+1 TITL AD Moselle • Falck, décès d’Élisabeth Reinert, 15 septembre 1740, n° 214, à droite · 9 NUM /208ED/GG2, vue 26
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/26
+0 @SFK53@ SOUR
+1 TITL AD Moselle • Falck, mariage de Nicolas Jager et Barbe Zimmer rendu valide, 13 février 1741, n° 237, et naissance de Christophe Gaudiron, 3 mai 1741, n° 241, encre presque effacée, à gauche · 9 NUM /208ED/GG2, vue 28
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/28
+0 @SFK54@ SOUR
+1 TITL AD Moselle • Falck, naissance de Catherine Zimmer, 8 octobre 1743, n° 293, encre pâle, à gauche · 9 NUM /208ED/GG2, vue 35
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/35
+0 @SFK55@ SOUR
+1 TITL AD Moselle • Falck, décès de Nicolas Roth, 15 décembre 1745, n° 335, à gauche, d’Anne Angélique Gilbert, 25 mars 1746, n° 337, et bénédiction de la cloche, 5 avril 1746, n° 338, à droite · 9 NUM /208ED/GG2, vue 44
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/44
+0 @SFK56@ SOUR
+1 TITL AD Moselle • Falck, enfant de Jean Gaudiron mort en naissant, 27 janvier 1747, n° 353, baptême de Mathias Zimmer, 12 février, n° 354, à gauche, et décès d’Adam Zimmer, 28 mai 1747, n° 356, à droite · 9 NUM /208ED/GG2, vue 4
+2 CONC 9
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/49
+0 @SFK57@ SOUR
+1 TITL AD Moselle • Falck, décès de Jean Henry Gaudiron, 15 mai 1748, n° 379 · 9 NUM /208ED/GG2, vue 57
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/57
+0 @SFK58@ SOUR
+1 TITL AD Moselle • Falck, naissance d’Anne Catherine Gaudiron, 20 avril 1749, n° 405, à droite · 9 NUM /208ED/GG2, vue 64
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/64
+0 @SFK59@ SOUR
+1 TITL AD Moselle • Falck, mariage de Michel Aur et Anne Élisabeth Bastong, veuve de Jean Henry Gaudiron, 13 janvier 1750, n° 426, à droite · 9 NUM /208ED/GG2, vue 69
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/69
+0 @SFK60@ SOUR
+1 TITL AD Moselle • Falck, décès de François Zimmer, 9 avril 1752, n° 489, à gauche · 9 NUM /208ED/GG2, vue 87
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/87
+0 @SFK61@ SOUR
+1 TITL AD Moselle • Falck, bénédiction de la première pierre de l’église, 10 mai 1753, n° 509, à gauche · 9 NUM /208ED/GG2, vue 92
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/92
+0 @SFK62@ SOUR
+1 TITL AD Moselle • Falck, décès de Catherine Sackstetter, veuve de Simon Gaudiron, 28 novembre 1753, n° 520, en bas à droite · 9 NUM /208ED/GG2, vue 95
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/95
+0 @SFK63@ SOUR
+1 TITL AD Moselle • Falck, fin de l’acte de Catherine Sackstetter, première messe dans la nouvelle église, 8 décembre 1753, et élection des échevins, 23 décembre, n° 520 à 522 · 9 NUM /208ED/GG2, vue 96
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/96
+0 @SFK64@ SOUR
+1 TITL AD Moselle • Falck, mariages de Jean Welter et Catherine Gaudron, n° 573, et de Jean Burger et Anne Catherine Gaudron, n° 574, 24 février 1756, à gauche · 9 NUM /208ED/GG2, vue 107
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/107
+0 @SFK65@ SOUR
+1 TITL AD Moselle • Falck, mariage de Pierre Borr et Angélique Gaudron, 4 mai 1756, n° 582, à droite · 9 NUM /208ED/GG2, vue 108
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/108
+0 @SFK66@ SOUR
+1 TITL AD Moselle • Falck, Christophe Jager, mineur, abjure le luthéranisme, 10 juillet 1757, n° 614 · 9 NUM /208ED/GG2, vue 114
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/114
+0 @SFK67@ SOUR
+1 TITL AD Moselle • Falck, décès d’Anne Catherine Gaudron, 10 février 1758, n° 631, à gauche, et de Mathias Gaudron, 21 février, n° 634, à droite · 9 NUM /208ED/GG2, vue 117
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/117
+0 @SFK68@ SOUR
+1 TITL AD Moselle • Falck, décès de François Sackstetter, maréchal-ferrant et échevin d’église, 6 août 1759, n° 683, à gauche · 9 NUM /208ED/GG2, vue 128
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/128
+0 @SFK69@ SOUR
+1 TITL AD Moselle • Falck, décès d’Anne Élisabeth Bastong, 14 mai 1785, n° 152, à droite · 9 NUM /208ED/GG4, vue 30
+1 NOTE https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/30
+0 @SFK70@ SOUR
+1 TITL AD Moselle • Falck, décès d’Anne Élisabeth Gaudron, veuve de François Zimmer, 3 janvier 1786, n° 170, à droite · 9 NUM /208ED/GG4, vue 36
+1 NOTE https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/36
+0 @SFK71@ SOUR
+1 TITL AD Moselle • Falck, décès de Christophe Gaudron, 19 avril 1814, n° 23, à droite · 9 NUM /1MIE208/1, vue 121
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/121
+0 @SFK72@ SOUR
+1 TITL AD Moselle • Falck, nouveau-né baptisé par la sage-femme devant Marguerite Wagner, nuit du 4 au 5 janvier 1758, n° 622, à gauche, puis décès du début de février, n° 623 à 628 · 9 NUM /208ED/GG2, vue 116
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/116
+0 @SFK73@ SOUR
+1 TITL AD Moselle • Falck, Marie Bastong élue sage-femme par les femmes de Falck, 30 novembre 1744, n° 313, à droite · 9 NUM /208ED/GG2, vue 38
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/38
+0 @SFK74@ SOUR
+1 TITL AD Moselle • Falck, baptême du 12 août 1698, parrain Benoît Sackstetter, maire de Falck, n° 72, et note du curé sur les baptêmes perdus pendant les guerres, en bas à gauche · 9 NUM /208ED/GG1, vue 11
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/11
+0 @SFK75@ SOUR
+1 TITL AD Moselle • Falck, baptêmes d’Anne Catherine Zimmer, 31 janvier 1698, n° 78, et des enfants de Jacob Sackstetter, Adam en 1680, Philippe en 1683 et Benoît en 1688, n° 79, 80 et 83 · 9 NUM /208ED/GG1, vue 12
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/12
+0 @SFK77@ SOUR
+1 TITL AD Moselle • Falck, naissance d’Anne Catherine Gaudiron, 14 septembre 1730, n° 76, à gauche, décès d’Anne Barbe Gaudiron, fin septembre, n° 81, et enterrement de Jacques Gilbert, 27 octobre, n° 84, à droite · 9 NUM /208ED/G
+2 CONC G2, vue 10
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/10
+0 @SFK78@ SOUR
+1 TITL AD Moselle • Falck, baptême de Marie Gaudiron, 29 janvier 1731, n° 87, à gauche · 9 NUM /208ED/GG2, vue 11
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/11
+0 @SFK79@ SOUR
+1 TITL AD Moselle • Falck, baptême de Jean Nicolas Gaudiron, 27 juin 1732, n° 131, à gauche · 9 NUM /208ED/GG2, vue 17
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/17
+0 @SFK80@ SOUR
+1 TITL AD Moselle • Falck, décès de Philippe Gaudiron, 3 juin 1733, n° 156, à droite · 9 NUM /208ED/GG2, vue 19
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/19
+0 @SFK81@ SOUR
+1 TITL AD Moselle • Falck, baptême de Catherine Jager, 19 novembre 1740, n° 225, à gauche · 9 NUM /208ED/GG2, vue 27
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/27
+0 @SFK82@ SOUR
+1 TITL AD Moselle • Falck, décès de Barbe Zimmer, femme de Nicolas Jager, 6 janvier 1743, n° 278, à gauche · 9 NUM /208ED/GG2, vue 33
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/33
+0 @SFK83@ SOUR
+1 TITL AD Moselle • Falck, décès de Marie Gaudiron, 17 avril 1743, n° 288, et naissance d’Anne Barbe Gaudiron, 3 mai, n° 289, à droite · 9 NUM /208ED/GG2, vue 34
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/34
+0 @SFK84@ SOUR
+1 TITL AD Moselle • Falck, premières communions du 9 juillet 1747, n° 359, à droite · 9 NUM /208ED/GG2, vue 50
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/50
+0 @SFK85@ SOUR
+1 TITL AD Moselle • Falck, naissance de Jean Georges Gaudiron, 24 août 1747, n° 361 · 9 NUM /208ED/GG2, vue 51
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/51
+0 @SFK86@ SOUR
+1 TITL AD Moselle • Falck, décès de Mathias Zimmer, 1er octobre 1748, n° 393, à gauche · 9 NUM /208ED/GG2, vue 60
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/60
+0 @SFK87@ SOUR
+1 TITL AD Moselle • Falck, naissance de Marguerite Zimmer, 15 janvier 1749, n° 398, à gauche · 9 NUM /208ED/GG2, vue 63
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/63
+0 @SFK88@ SOUR
+1 TITL AD Moselle • Falck, mariage de Nicolas Zimmer et Catherine Scheiber, 25 novembre 1749, n° 420, à droite, suite sur la vue suivante · 9 NUM /208ED/GG2, vue 67
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/67
+0 @SFK89@ SOUR
+1 TITL AD Moselle • Falck, mariage de Jean Sackstetter et Anne Élisabeth Aur, 10 février 1750, n° 430, à gauche · 9 NUM /208ED/GG2, vue 71
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/71
+0 @SFK90@ SOUR
+1 TITL AD Moselle • Falck, naissance de François Zimmer, 29 janvier 1751, n° 455, à gauche · 9 NUM /208ED/GG2, vue 79
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/79
+0 @SFK91@ SOUR
+1 TITL AD Moselle • Falck, décès de Georges Gaudiron, 1er mars 1751, n° 459, à gauche · 9 NUM /208ED/GG2, vue 80
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/80
+0 @SFK92@ SOUR
+1 TITL AD Moselle • Falck, décès de Benoît Gaudiron, garde forestier, 14 octobre 1751, n° 477, à droite · 9 NUM /208ED/GG2, vue 83
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/83
+0 @SFK93@ SOUR
+1 TITL AD Moselle • Falck, baptême du 23 mai 1753, parrain Théobald Zimmer, fils de feu Adam, n° 512, à gauche, et décès d’Adam Grotz, fils de Marie Bastong, 5 juin, n° 513, à droite · 9 NUM /208ED/GG2, vue 93
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/93
+0 @SFK94@ SOUR
+1 TITL AD Moselle • Falck, décès de Mathias Gaudiron l’aîné, 16 novembre 1753, n° 517, à droite · 9 NUM /208ED/GG2, vue 94
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/94
+0 @SFK95@ SOUR
+1 TITL AD Moselle • Falck, naissance de Nicolas Gaudron, 5 août 1754, n° 534, à gauche · 9 NUM /208ED/GG2, vue 100
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/100
+0 @SFK96@ SOUR
+1 TITL AD Moselle • Falck, baptême de Marie Anne Welter, 18 décembre 1756, n° 597 · 9 NUM /208ED/GG2, vue 111
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/111
+0 @SFK97@ SOUR
+1 TITL AD Moselle • Falck, décès d’Angélique Zimmer, 12 avril 1758, n° 642, à gauche, et naissance de Barbe Welter, 9 mai, n° 645, à droite · 9 NUM /208ED/GG2, vue 119
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/119
+0 @SFK98@ SOUR
+1 TITL AD Moselle • Falck, décès de Benoît Sackstetter, charpentier, 13 février 1760, n° 698, à droite · 9 NUM /208ED/GG2, vue 130
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/130
+0 @SFK99@ SOUR
+1 TITL AD Moselle • Falck, décès d’Élisabeth Gaudron, veuve de Pierre Aur, 16 mai 1760, n° 704, à gauche · 9 NUM /208ED/GG2, vue 132
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/132
+0 @SFK100@ SOUR
+1 TITL AD Moselle • Falck, naissance de Jean Gaudron, 10 octobre 1757, n° 617, à gauche · 9 NUM /208ED/GG2, vue 115
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/115
+0 @SFK101@ SOUR
+1 TITL AD Moselle • Falck, baptême de François Gadiron, 6 août 1688, n° 14, à gauche · 9 NUM /208ED/GG1, vue 4
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/4
+0 @SFK102@ SOUR
+1 TITL AD Moselle • Falck, baptêmes de Jean Gaspard Sackstetter, 17 avril 1690, n° 25, et de Mathias Gadiron, 10 juillet 1690, n° 26 · 9 NUM /208ED/GG1, vue 5
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/5
+0 @SFK103@ SOUR
+1 TITL AD Moselle • Falck, baptême de Benoît Gadiron, 28 mars 1692, n° 36, à droite · 9 NUM /208ED/GG1, vue 6
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/6
+0 @SFK104@ SOUR
+1 TITL AD Moselle • Falck, baptême d’Angélique Zimmer, fille de Georges, 5 août 1692, n° 39, à gauche · 9 NUM /208ED/GG1, vue 7
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/7
+0 @SFK105@ SOUR
+1 TITL AD Moselle • Falck, baptême de Jean Gaspard Zimmer, fils d’Adam, 19 avril 1711, à droite · 9 NUM /208ED/GG1, vue 48
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/48
+0 @SFK106@ SOUR
+1 TITL AD Moselle • Falck, mariages d’Élisabeth Gaudiron et Pierre Aur, de Philippe Sackstetter et Marie Bastong en 1710, d’un autre Adam Zimmer et Anne Marguerite Herman en 1713, de Benoît Sackstetter et Catherine Hemerstroffer en 1714
+2 CONC , à droite · 9 NUM /208ED/GG1, vue 70
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/70
+0 @SFK107@ SOUR
+1 TITL AD Moselle • Falck, baptême de Susanne Gaudiron, 31 mars 1737, à gauche · 9 NUM /208ED/GG1, vue 75
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/75
+0 @SFK108@ SOUR
+1 TITL AD Moselle • Falck, naissance de Sébastien Gaudiron, 5 mai 1739, à gauche · 9 NUM /208ED/GG1, vue 79
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/79
+0 @SFK109@ SOUR
+1 TITL AD Moselle • Falck, baptême d’Hubert Gaudiron, 16 octobre 1725, à droite · 9 NUM /208ED/GG1, vue 80
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/80
+0 @SFK110@ SOUR
+1 TITL AD Moselle • Falck, baptême de mai 1701, parrain Benoît Sackstetter, « de nation bavaroise », maire de Falck, n° 134, à gauche, et confirmés de 1698, n° 135, à droite · 9 NUM /208ED/GG1, vue 23
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/23
+0 @SFK111@ SOUR
+1 TITL AD Moselle • Falck, décès de Jean Welter, meunier et huilier, 25 mars 1758, n° 640, à droite · 9 NUM /208ED/GG2, vue 118
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/118
+0 @SFK112@ SOUR
+1 TITL AD Moselle • Falck, baptême du 14 octobre 1747, parrain Jean Nicolas Sackstetter, fils du forgeron François, n° 364, à gauche · 9 NUM /208ED/GG2, vue 52
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/52
+0 @SFK113@ SOUR
+1 TITL AD Moselle • Falck, premières communions du 20 mai 1751, dont Gaspard et Anne, enfants de François Sackstetter, n° 468, à droite · 9 NUM /208ED/GG2, vue 81
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/81
+0 @SFK114@ SOUR
+1 TITL AD Moselle • Falck, baptême du 31 mai 1752, marraine Anne Élisabeth, fille de François Sackstetter, laboureur et forgeron, n° 495, à droite · 9 NUM /208ED/GG2, vue 88
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/88
+0 @SFK115@ SOUR
+1 TITL AD Moselle • Falck, décès de Lucie Brandt, veuve de Gaspard Sackstetter, devant François, frère du mari, 5 juin 1755, n° 552, à gauche · 9 NUM /208ED/GG2, vue 104
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/104
+0 @SFK76@ SOUR
+1 TITL AD Moselle • Merten, sépultures de 1721, à droite, sans Hubricht Reinert · 9 NUM /464ED/GG1, vue 2
+1 NOTE https://www.archives57.com/ark:/23948/1265495.1825831/dao/0/2
+0 @SFK116@ SOUR
+1 TITL AD Moselle • Falck, baptême du 5 juillet 1750, parrain Jean Nicolas, fils mineur du forgeron François Sackstetter, à gauche · 9 NUM /208ED/GG2, vue 73
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/73
+0 @SFK117@ SOUR
+1 TITL AD Moselle • Falck, page de titre du registre, baptêmes de 1665 à 1698 recopiés par le curé Jean Bouse · 9 NUM /208ED/GG1, vue 1
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/1
 0 TRLR

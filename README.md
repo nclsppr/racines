@@ -36,7 +36,7 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 [Répertoire des proches](https://racines.pieper.fr/#proches) · [La fiche d’Alain Pister](https://racines.pieper.fr/#proche-930022) · [Celle de Juliette Breyer](https://racines.pieper.fr/#proche-920001)
 
-[Alain Pister au conseil municipal de Spicheren](https://racines.pieper.fr/#alain) · [Le mariage Huth et Persem](https://racines.pieper.fr/#huth) · [Les Sacksteder de Falck](https://racines.pieper.fr/#sacksteder)
+[Alain Pister au conseil municipal de Spicheren](https://racines.pieper.fr/#alain) · [Le mariage Huth et Persem](https://racines.pieper.fr/#huth) · [Les Sackstetter de Falck](https://racines.pieper.fr/#sacksteder) · [Les baptêmes de Falck lus à voix haute](https://racines.pieper.fr/#liste1698) · [Un mariage refait en secret](https://racines.pieper.fr/#mariagesecret1741)
 
 Chaque génération renvoie aux sources consultées. Les familles dont le lien reste incertain sont étudiées séparément. Aucune branche n’est mise en avant sur le site. Voici les liens directs vers les dossiers et leurs passages.
 
@@ -123,7 +123,7 @@ Un [rapprochement à vérifier à Bietschied](https://racines.pieper.fr/#bietsch
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 527 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 184 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 277 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 527 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 192 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 277 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -141,8 +141,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 4262 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2962 personnes, dont 1366 fiches dans l’ascendance et 1596 proches, réparties sur 1186 familles
+- [Index des 4356 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3018 personnes, dont 1374 fiches dans l’ascendance et 1644 proches, réparties sur 1199 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
