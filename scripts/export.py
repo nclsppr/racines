@@ -908,6 +908,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         raw('2 DATE '+when)
         text_line(2,'PLAC',where)
         cite([record],2)
+    if i==965077:
+        event('EVEN','FROM 28 AUG 1944 TO 30 SEP 1944','Haute-Marne',['APC22'])
+        text_line(2,'TYPE','Maquis de La Salle, période proposée par L. Fontaine')
     if i==960245:event('BAPM','11 OCT 1788','Mittersheim',['MIT8'])
     if i==960254:event('BAPM','17 MAY 1701','Kuttolsheim (Bas-Rhin)',['KUT8'])
     if i==960228:event('BAPM','27 JUN 1791','Niederstinzel',['NIE3'])
@@ -1011,7 +1014,8 @@ for i,given,sex,birth,source,death,town,number,note in crouvoisier:
     if i==900101:cite(['CJ8','CIN1974'])
     if i==900102:
         occupation('Gendarme à pied',['CPR15'],'20 JAN 1925','Metz')
-        cite(['CPR15','CIN1984'])
+        text_line(1,'NOTE','Le tableau de concours de 1936 pour la Médaille militaire le nomme en toutes lettres. En janvier 1937, la brigade de Metz fête un gendarme Crouvoisier, très probablement Alphonse Edmond.')
+        cite(['CPR15','CIN1984','APC23','APC24','APC25','APC26'])
 
 # The margin repeats the father's name. The text names the child Joseph.
 assert aschild[63] == 63 and 63 in links[126,127]
@@ -1174,6 +1178,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if mum:raw(f'1 WIFE @I{mum}@')
     if f==967503:
         text_line(1,'NOTE','Le relevé donne les deux époux. Vérifier si Pierre est le veuf de Madeleine Frison avant de réunir les deux foyers.')
+    if f in (964152,964153,964154):raw('1 RESN privacy')
     if f==964078:
         raw('1 EVEN')
         raw('2 TYPE Mariage religieux')
@@ -1182,7 +1187,12 @@ for f,dad,mum,when,where,ref in parentes.unions:
         cite(['SFK83'],2)
     if f==964040:event('MARB','20 JAN 1925','Metz',['CPR15'])
     extra_children(f)
-    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079):event('MARR',when,where,ref.split())
+    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158):event('MARR',when,where,ref.split())
+    if f in (964145,964149,964150):
+        text_line(2,'NOTE',{964145:'Acte n° 1515 à 11 h 15.',964149:'Acte n° 435 à 10 h.',964150:'Acte n° 436 à 10 h 05.'}[f])
+    if f==964150:
+        event('DIV','JUN 1936','Tribunal civil de la Seine',['APC2'])
+        text_line(2,'NOTE','Mention marginale du mariage. Transcription le 4 février 1937.')
     cite(ref.split())
 raw('0 @F940036@ FAM')
 raw('1 HUSB @I940036@')
@@ -1360,6 +1370,9 @@ for ptr,props in records.items():
         if tag=='FAMC':assert '1 CHIL '+ptr in records[dst]
         if tag=='FAMS':assert any('1 '+t+' '+ptr in records[dst] for t in ('HUSB','WIFE'))
 assert '2 SOUR @SLV1@' in records['@F1@'] and '2 SOUR @SLV5@' in records['@F1@']
+assert {'1 DIV','2 DATE JUN 1936','2 SOUR @SAPC2@'} <= set(records['@F964150@'])
+assert all('2 STAT challenged' not in records[f'@I{i}@'] for i in [965469,965472,965482,965485])
+assert '2 STAT challenged' in records['@I965467@']
 assert '2 DATE 18 OCT 1992' in records['@I1@']
 for i,*_ in sisters:
     assert '2 SURN PIEPER' in records[f'@I{i}@']

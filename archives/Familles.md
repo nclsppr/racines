@@ -270,7 +270,7 @@ Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD0
 
 ### Bernard René Crouvoisier
 
-Né à Dieuze le 24 février 1936, il meurt le 1er mai 2025 à Forbach, à 89 ans, acte n° 233. Sa notice et la table de Dieuze concordent. L’avis de sa famille ne nomme pas ses parents.
+Né à Dieuze le 24 février 1936, il meurt le 1er mai 2025 à Forbach, à 89 ans, acte n° 233. L’avis de la famille nomme son épouse Bernadette, née Weber, ses filles Linda et Corinne et son gendre Pasquale Pinelli. La bénédiction est annoncée pour le mardi 6 mai à 11 h, à la chapelle du Pax. L’avis regroupe les petits-enfants et leurs conjoints, Sabrina et Guillaume, Jessica, Julien et Sabrina, Raphaël et Nikita. Il cite aussi six arrière-petits-enfants. Les parents de Bernard restent inconnus dans cet avis. Son rattachement à la fratrie de Liliane vient des arbres familiaux.
 
 Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CF5](https://www.libramemoria.com/defunts/crouvoisier-bernard/fc30e675c0824543a980979cb00836fc)
 
@@ -400,11 +400,11 @@ Ces deux actes établissent le couple et ses deux filiations. Aucun ne donne la 
 
 Sources · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md) · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L4](https://gw.geneanet.org/jetienne?lang=en&n=crouvoizier&p=liliane+marguerite) · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite)
 
-## [Les enfants Crouvoisier et Robert](https://racines.pieper.fr/#crouvoisier)
+## [Les Crouvoisier de Juvelize](https://racines.pieper.fr/#crouvoisier)
 
-À Juvelize, les actes distinguent plusieurs familles du même nom.
+Deux signatures à Juvelize, deux mariages à cinq minutes d’intervalle à Paris et un train vers la Haute-Garonne.
 
-Le rattachement de cette famille à Liliane Crouvoisier reste à confirmer.
+**Parenté à vérifier.** Le mariage de 1896 nomme les parents de Jean-Baptiste. Sa fratrie à Donnelay est proposée par des généalogistes. Le lien entre Joseph et Liliane reste à confirmer.
 
 ### Le foyer de Jean-Baptiste et Marie-Félicie
 
@@ -453,6 +453,114 @@ Sources · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53)
 Le 23 février 1917, la table de Juvelize porte Adèle Crouvoisier au numéro 1. Des arbres la donnent pour sœur de Joseph. Comme pour les deux Eugène, la table ne donne aucune filiation.
 
 Sources · [CJ10](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/57) · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L4](https://gw.geneanet.org/jetienne?lang=en&n=crouvoizier&p=liliane+marguerite)
+
+### Deux sœurs, cinq minutes d’intervalle
+
+Le samedi 9 mai 1925, à la mairie du VIᵉ arrondissement de Paris, deux actes de mariage se suivent sur la même page. À 10 h, Eugénie Crouvoisier épouse Michel Pougetoux, employé d’autobus. À 10 h 05, sa sœur Constance épouse François Chambourg, employé de tramways. Originaires de Juvelize, les deux sœurs sont domestiques à Paris. Eugénie habite au 102 de la rue de Rennes, Constance au 16 de la rue du Vieux-Colombier. Leurs parents, Victor et Apolline, journaliers à Juvelize, ont fait le voyage. Leurs signatures figurent au bas du premier acte. Les deux mariages portent les numéros 435 et 436.
+
+Sources · [APC2](https://archives.paris.fr/_recherche-images/show/437269/image/314390/2/full/full/0/default.jpg) · [CJC5](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/51) · [APC7](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/48)
+
+### Le pâtissier de la famille
+
+Quatre ans avant ses deux sœurs, Marie Crouvoisier s’est mariée à Paris. Le 9 juillet 1921 à 11 h 15, elle épouse Léon Joseph Genin, pâtissier né à Culoz dans l’Ain. Tous deux habitent au 20 de la rue Bénard, dans le XIVᵉ arrondissement. Les parents de Marie, domiciliés à Juvelize, ont donné leur consentement par acte authentique. Au mariage de Constance en 1925, un Léon Genin signe comme témoin. Il est pâtissier à Malakoff. Son nom et son métier laissent penser que c’est le beau-frère de la mariée. Marie Rey, mère de Léon, est présente en 1921. Son mari, Joseph François Genin, est charron dans l’Ain.
+
+Sources · [CJC4](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/26) · [APC1](https://archives.paris.fr/_recherche-images/show/449269/image/326390/23/full/full/0/default.jpg) · [APC2](https://archives.paris.fr/_recherche-images/show/437269/image/314390/2/full/full/0/default.jpg)
+
+### Deux Victor à la saline
+
+Au mariage de Marie en 1921, son père Victor Crouvoisier est ouvrier de saline. Dix ans plus tard, la presse annonce une médaille d’honneur du travail en argent pour un Victor Crouvoisier, chauffeur à la saline de Salées-Eaux à Juvelize. Le journal de langue allemande évoque de longs services. Le père aurait alors 67 ans et son fils homonyme, 27. Le fils est lui aussi donné comme ouvrier de saline en 1933. Les journaux ne donnent ni l’âge ni les autres prénoms du médaillé, ce qui empêche de l’identifier avec certitude. Les photographies de la collection Rosart montrent les bâtiments et le transport des sacs de sel.
+
+Sources · [APC1](https://archives.paris.fr/_recherche-images/show/449269/image/326390/23/full/full/0/default.jpg) · [APC13](https://kiosque.limedia.fr/ark:/79345/df6tq8m87s7v7pdp/p2) · [APC14](https://kiosque.limedia.fr/ark:/79345/dnfccn04kbstpwx4/p5) · [APC15](https://kiosque.limedia.fr/ark:/79345/ds2qd61zh1bgfbgl/p4) · [DGC50](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=victor+marie+stanislas) · [APC16](https://www.image-est.fr/etapes-d-itineraire-saline-de-lezey-1148-131-115-0.html)
+
+### Quatre prénoms dans le train n° 27
+
+Le 16 novembre 1940, entre 7 h 30 et 8 h, des familles sont expulsées de Juvelize. La chronique du village cite parmi les foyers envoyés à Muret ceux de Jean-Baptiste et de Victor Crouvoisier. Dans l’index du train n° 27 vers la Haute-Garonne, deux lettres du nom sont inversées. Sous « Courvoisier », Jean et Félicie se suivent. Plus loin, Victor est suivi d’Appoline. Les quatre prénoms concordent avec les deux couples de Juvelize. Les registres de départ restent à examiner pour confirmer leur identité.
+
+Sources · [APC10](https://saulnois.juvelize.com/index.php/histoire/temoignages-37-45?start=3) · [APC11](https://de.geneanet.org/auswertungen/view/2187501/11?individu_filter=54663843) · [CJC2](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/49) · [CJ2](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/12) · [DGC49](https://gw.geneanet.org/domnaute?lang=en&n=demange&p=appoline) · [APC27](https://www.filae.com/search?ln=Crouvoisier&fn=Jean&pln=Robert&pfn=Felicie&sy=1944&ey=1944&yf=5) · [APC28](https://www.filae.com/search?ln=Crouvoisier&pln=Demange&sy=1943&ey=1943&yf=5) · [APC29](https://www.filae.com/search?ln=Demange&fn=Appoline&pln=Crouvoisier&pfn=Victor&sy=1943&ey=1943&yf=5)
+
+### À Juvelize, deux mariages et deux signatures
+
+Le 29 octobre 1895, Victor Crouvoisier épouse Appoline Demange. Moins de trois mois plus tard, le 21 janvier 1896, Jean-Baptiste Crouvoisier épouse Marie-Félicie Robert. Dans la table de Juvelize, les deux mariages portent le n° 1, chacun dans son année. Un témoin du second se nomme Ludwig dans le texte allemand et signe Louis Crouvoisier. Journalier à Donnelay, il a 35 ans. L’arbre hthomas donne à Jean-Baptiste un frère Louis dont l’âge et le village concordent, ainsi qu’un frère Victor. Le registre ne précise pas leur parenté.
+
+Sources · [CJC2](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/49) · [CJC3](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/11) · [CJ2](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/12) · [CJ3](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/13) · [CJC1](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois+germain+joseph) · [GHC41](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=louis)
+
+### La classe de Juvelize en 1937
+
+Sur la photographie de classe de 1937, le nom de Lucien Crouvoisier figure au rang du haut, en septième position depuis la gauche en comptant l’instituteur Joseph Panon. Le Lucien né à Juvelize en mars 1926 aurait alors onze ans. Dominique Graffard le présente comme le fils de Lucie et le petit-fils de Victor Crouvoisier et d’Appoline Demange. Il reste à vérifier cette filiation et l’identité de l’écolier.
+
+Sources · [APC9](https://saulnois.juvelize.com/index.php/histoire/temoignages-37-45/ecole-de-juvelize-en-1937) · [DGC56](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=lucie) · [DGC56_39](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=lucien) · [APC8](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=1090860)
+
+### Lucien, garde en Indochine
+
+Le 15 février 1952, Lucien Crouvoisier sert dans la 1ʳᵉ légion de marche de la garde républicaine. D’après le mémorial des gendarmes, il repère un engin piégé pendant une patrouille près de Hà Tiên, sur la route de Rạch Giá. Il ordonne à ses hommes de se mettre à l’abri avant d’être grièvement blessé dans l’explosion. Le Service historique de la Défense situe sa mort à l’hôpital de Kampot, au Cambodge. Il avait 25 ans. Sa fiche porte le matricule 2871 et la mention « Mort pour la France ». Le mémorial associatif lui attribue à titre posthume la Médaille militaire, la croix de guerre des théâtres d’opérations extérieurs avec palme de bronze et la croix de la Vaillance.
+
+Sources · [APC8](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=1090860) · [APC17](https://gendarmeriehommage.blogspot.com/1970/01/lucien-crouvoisier-15-fevrier-1952.html) · [APC18](https://www.force-publique.net/wp-content/uploads/2025/07/2025_10_20-bibliographie-histoire-GN.pdf#page=70)
+
+### Le retour de Jules à Thionville
+
+Jules Joseph Crouvoisier, né à Donnelay le 11 mars 1890, meurt en déportation à Glatz, en Silésie, le 21 février 1943. Plus de huit ans après, sa veuve et ses enfants annoncent dans Le Républicain lorrain le retour de son corps. L’inhumation est prévue pour le jeudi 13 septembre 1951 à Thionville-Saint-François. Son dossier est conservé à Caen sous la cote AC 21 P 439 648. L’arbre de hthomas le rattache à Hippolyte et à Marie-Christine Porgeront.
+
+Sources · [APC19](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=3367226) · [APC20](https://kiosque.limedia.fr/ark:/79345/dsjz005q3lq9zjfn/p2) · [GHC40_39](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=jules+joseph)
+
+### Eugène au maquis de La Salle
+
+Deux Eugène Crouvoisier ont un acte de naissance n° 7 à Juvelize, l’un en 1905 et l’autre en 1911. Le dossier de résistance conservé à Vincennes donne pour le second la date du 17 octobre 1911. Dans la liste des sous-officiers du maquis de La Salle, également appelé maquis d’Auberive ou maquis Max en Haute-Marne, L. Fontaine relève un adjudant Eugène Crouvoisier né en 1911 à Juvelize. Il indique pour cet homme une période de service du 28 août au 30 septembre 1944.
+
+Sources · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) · [DEF2](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=4198363) · [APC22](https://memoires52.blogspot.com/2019/03/sous-officiers-ffi-3-le-maquis-de-la.html)
+
+### La Médaille militaire à Metz
+
+En avril 1936, Le Lorrain publie le tableau de concours pour la Médaille militaire. Alphonse Edmond Crouvoisier y figure parmi les gendarmes de la légion d’Alsace et de Lorraine. En décembre, le journal reprend le décret du 10 décembre et nomme le gendarme Crouvoisier au milieu des mêmes collègues. Le 7 janvier 1937, après la revue de la place de la République à Metz, la brigade se réunit pour fêter son camarade décoré. Les articles de décembre et de janvier ne donnent plus ses prénoms. Il s’agit très probablement d’Alphonse Edmond.
+
+Sources · [CPR15](https://kiosque.limedia.fr/ark:/79345/dxc84vhjmsbmmkcb/p2) · [APC23](https://kiosque.limedia.fr/ark:/79345/d5x338c18ndx3p8t/p2) · [APC24](https://kiosque.limedia.fr/ark:/79345/dt9xpbjxt9nbjr00/p9) · [APC25](https://kiosque.limedia.fr/ark:/79345/d4h0l2dm77j1k377/p3) · [APC26](https://kiosque.limedia.fr/ark:/79345/drb7bdmj4l669qv9/p2)
+
+### François Chambourg, des tramways au métier de forain
+
+Dans la marge du mariage de Constance Crouvoisier et François Chambourg, célébré en 1925, une annotation consigne le jugement de divorce de juin 1936 et sa transcription du 4 février 1937. François, qui travaillait dans les tramways à son mariage, est devenu forain. Leurs vies se terminent à quatorze jours d’intervalle en avril 1973. Constance meurt à Houdan le 13, au lendemain de ses 73 ans, François à Paris le 27. L’année suivante, l’acte de décès de la sœur de Constance, Eugénie, distingue son domicile, Fontenay-aux-Roses, du lieu où elle s’est éteinte, Paris.
+
+Sources · [CJC5](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/51) · [APC2](https://archives.paris.fr/_recherche-images/show/437269/image/314390/2/full/full/0/default.jpg) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [APC4](https://archives.paris.fr/_recherche-images/show/425271/image/302392/20/full/full/0/default.jpg) · [APC3](https://archives.paris.fr/_recherche-images/show/425289/image/302410/21/full/full/0/default.jpg)
+
+### Sept enfants entre Bourdonnay et Donnelay
+
+Le mariage de Jean-Baptiste à Juvelize en 1896 donne les noms de ses parents, Franz Crouvoisier et Viktoria Poste. Dans l’arbre de hthomas, Jean-Baptiste est le cinquième de sept enfants. Hippolyte, le premier, serait né à Bourdonnay en 1858, avant le mariage des parents en 1860. Les six suivants sont tous situés à Donnelay. Le 29 septembre revient deux fois, en 1863 pour Victor et en 1865 pour Jean-Baptiste. Pour les reconnaître comme frères, il reste à retrouver la filiation de Victor dans un acte.
+
+Sources · [CJ2](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/12) · [CJ3](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/13) · [CJC1](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois+germain+joseph) · [GHC40](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hippolyte) · [GHC41](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=louis) · [GHC42](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois) · [GHCV](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=victor) · [GHC44](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=emile) · [GHC45](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=marie+clementine)
+
+### Les témoins des deux mariages parisiens
+
+Dans le premier acte du 9 mai, l’un des témoins, employé des transports en commun, habite au 102 de la rue de Rennes, comme la mariée. L’autre, Charles Demange, garde au bois de Boulogne et médaillé militaire, porte le nom de sa mère. Dans le second acte, Joseph Pougetoux, employé d’autobus, indique la même adresse à Montrouge que Michel Pougetoux, marié cinq minutes plus tôt. Le registre ne précise pas leur lien. Les parents des deux mariés vivent en Corrèze, à Saint-Exupéry et à Seilhac.
+
+Sources · [APC2](https://archives.paris.fr/_recherche-images/show/437269/image/314390/2/full/full/0/default.jpg)
+
+### Une date de naissance pour Victor fils
+
+Pour le fils présumé de Victor et Appoline, deux arbres proposent le 10 avril 1904 ou le 10 mai 1905. La table de Juvelize et le fichier des décès indiquent tous deux le 10 mars 1904. Le second donne ses trois prénoms, Victor Marie Stanislas. Un autre nom reste en suspens. Magdeleine, citée par Dominique Graffard, pourrait être Victoire Magdalena, née en septembre 1910. Les tables donnent les dates, sans nommer les parents.
+
+Sources · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [DGC48](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=victor) · [DGC50](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=victor+marie+stanislas) · [GHC39](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=victor+marie+stanislas) · [DGC53](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=magdeleine) · [DGC56](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=lucie)
+
+### Deux couples à Donnelay, un mariage à Ley
+
+Le 8 novembre 1887 à Donnelay, Louis aurait épousé Marie Louise Chamant. François et Marie-Louise Kissel se marient dans le même village le 6 novembre de l’année suivante selon la même généalogie. Entre ces deux dates, elle situe le mariage d’Hippolyte et de Marie-Christine Porgeront à Ley. Une fille de Louis, appelée Marie-Louise dans l’arbre, a laissé une trace jusqu’à Givors. Le fichier des décès indique les prénoms Marie Louise Joséphine et la date du 17 février 2008. Elle avait cent ans.
+
+Sources · [GHC40](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hippolyte) · [GHC40_36](https://gw.geneanet.org/hthomas?lang=en&n=porgeront&p=marie+christine) · [GHC41](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=louis) · [GHC41_36](https://gw.geneanet.org/hthomas?lang=en&n=chamant&p=marie+louise) · [GHC42](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois) · [GHC42_36](https://gw.geneanet.org/hthomas?lang=en&n=kissel&p=marie+louise) · [GHC41_43](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=marie+louise) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
+
+### Le 20 ou le 28 septembre ?
+
+Dans la table des décès du 14ᵉ arrondissement de Paris, une ligne donne le nom de Marie Lucie Crouvoisier et la date du 20 septembre 1963. Le numéro 4188 conduit au registre. L’officier d’état civil y a écrit en toutes lettres le 28 septembre, à 16 h 30. Il précise aussi que Marie Lucie était née à Juvelize, fille de Victor Crouvoisier et d’Apolline Demange. Elle avait 56 ans, était mariée à Pierre Martinie et habitait Verrières-le-Buisson.
+
+Sources · [APD27](https://archives.paris.fr/_recherche-images/show/425065/image/302186/21/full/full/0/default.jpg) · [APD28](https://archives.paris.fr/_recherche-images/show/90194/image/84729/2/full/full/0/default.jpg) · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53)
+
+### Une naissance rue Stoll
+
+À Thionville, le 10 octobre 1939, Le Messin félicite les Crouvoisier de la rue Stoll pour la naissance d’un garçon. Huit jours plus tard, la rubrique d’état civil donne les prénoms du nouveau-né, André Marcel, et ceux de son père, Jules Joseph, déjà retraité. André Marcel était né le 8 octobre. L’index des décès permet de le retrouver à Basse-Ham en juin 2006. Il reste à vérifier que son père est le Jules Joseph originaire de Donnelay.
+
+Sources · [APD29](https://kiosque.limedia.fr/ark:/79345/d4dp7vs1n5pxdb0l/p2) · [APD30](https://kiosque.limedia.fr/ark:/79345/d4d42cf6w8xh5rct/p3) · [APD31](https://kiosque.limedia.fr/ark:/79345/dk9csldp69l50pq6/p2) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
+
+### Deux familles de Juvelize en Haute-Garonne
+
+En 1940, la chronique de Juvelize cite deux foyers Crouvoisier parmi les familles envoyées à Muret. On retrouve ces noms dans les tables de successions de la Haute-Garonne. En 1943, l’index mentionne Appoline Demange, née vers 1871, et distingue un décès en Haute-Garonne d’une résidence en Moselle. Victor Crouvoisier apparaît comme conjoint. En 1944, la recherche au nom de Félicie Robert fait apparaître Jean Crouvoisier comme conjoint. Les actes de décès permettraient de préciser le parcours de ces deux femmes.
+
+Sources · [APC10](https://saulnois.juvelize.com/index.php/histoire/temoignages-37-45?start=3) · [APC11](https://de.geneanet.org/auswertungen/view/2187501/11?individu_filter=54663843) · [APC27](https://www.filae.com/search?ln=Crouvoisier&fn=Jean&pln=Robert&pfn=Felicie&sy=1944&ey=1944&yf=5) · [APC28](https://www.filae.com/search?ln=Crouvoisier&pln=Demange&sy=1943&ey=1943&yf=5) · [APC29](https://www.filae.com/search?ln=Demange&fn=Appoline&pln=Crouvoisier&pfn=Victor&sy=1943&ey=1943&yf=5)
 
 ## [La famille Hübsch à Riedseltz](https://racines.pieper.fr/#hubsch)
 

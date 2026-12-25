@@ -227,7 +227,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MD10 | [AD Moselle • Merlebach, décès de Victorine Müller le 15 septembre 1888, n° 13, à droite · 9 NUM /462EC4, vue 795](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/795) | 2 |
 | MD11 | [AD Moselle • Merlebach, décès de Franz Müller le 9 octobre 1888, n° 14 du 10 octobre, à gauche · 9 NUM /462EC4, vue 797](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/797) | 3 |
 | CJ8 | [AD Moselle • Juvelize, table des actes, mariage de Marie Germaine Crouvoisier et Adrien Humbert, 19 juin 1920, n° 1, à gauche · 9 NUM /8E358, vue 59](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/59) | 3 |
-| CJ9 | [AD Moselle • Juvelize, table des actes, naissances d’Eugen Hubert Crouvoisier en 1905 et d’Eugen Crouvoisier en 1911, n° 7 chacune, à droite · 9 NUM /8E358, vue 53](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) | 3 |
+| CJ9 | [AD Moselle • Juvelize, table des actes, naissances d’Eugen Hubert Crouvoisier en 1905 et d’Eugen Crouvoisier en 1911, n° 7 chacune, à droite · 9 NUM /8E358, vue 53, et naissance de Marie Lucie le 24 novembre 1906, n° 6](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) | 3 |
 | CJ10 | [AD Moselle • Juvelize, naissance d’Adèle Crouvoisier, 23 février 1917, n° 1, et décès d’Alfons Robert, 22 mars 1911, n° 2 · 9 NUM /8E358, vue 57](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/57) | 4 |
 | MD12 | [AD Moselle • Merlebach, naissance de Marie Dor, 21 juin 1845, n° 24, et rectification en marge du 16 octobre 1872 · 9 NUM /462EC3, vue 12](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/12) | 3 |
 | MD13 | [AD Moselle • Merlebach, table annuelle de 1845, Jacques Dor, le 21 juin, à droite · 9 NUM /462EC3, vue 18](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/18) | 1 |
@@ -3033,6 +3033,88 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SF4181 | [Geneanet • Kurt Grathwohl, Johann Georg Schmidt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=1&p=johann+georg) | 0 |
 | SF4182 | [Geneanet • Kurt Grathwohl, Nikolaus Schmidt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=15&p=nikolaus) | 0 |
 | SF4183 | [Geneanet • Kurt Grathwohl, Johann Schmitt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=28&p=johann) | 0 |
+| CJC1 | [Geneanet • hthomas, les sept enfants attribués à François Germain Joseph Crouvoisier et Marguerite Victoire Poste](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois+germain+joseph) | 3 |
+| CJC2 | [AD Moselle • Geistkirch, mariages n° 1 du 29 octobre 1895 et du 21 janvier 1896, page de droite, 9 NUM /8E358, vue 49](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/49) | 3 |
+| CJC3 | [AD Moselle • Juvelize, témoins et signatures de Victor Crouvoisier et Appoline Demange, acte n° 1 de 1895, 9 NUM /358EC11, vue 11](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/11) | 0 |
+| CJC4 | [AD Moselle • Juvelize, Marie Crouvoisier, naissance n° 4 de 1896, 9 NUM /358EC12, vue 26](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/26) | 0 |
+| CJC5 | [AD Moselle • Juvelize, Constance Crouvoisier, naissance n° 4 de 1900, 9 NUM /358EC12, vue 51](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/51) | 0 |
+| CJC6 | [AD Moselle • Juvelize, naissances de Marie et Constance Crouvoisier, page de droite, 9 NUM /8E358, vue 47](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/47) | 0 |
+| GHC40 | [Geneanet • hthomas, Hippolyte CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hippolyte) | 0 |
+| GHC40_36 | [Geneanet • hthomas, Marie-Christine PORGERONT](https://gw.geneanet.org/hthomas?lang=en&n=porgeront&p=marie+christine) | 0 |
+| GHC40_38 | [Geneanet • hthomas, Marie-Victorine CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=marie+victorine) | 0 |
+| GHC40_39 | [Geneanet • hthomas, Jules Joseph CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=jules+joseph) | 0 |
+| GHC41 | [Geneanet • hthomas, Louis CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=louis) | 1 |
+| GHC41_36 | [Geneanet • hthomas, Marie Louise CHAMANT](https://gw.geneanet.org/hthomas?lang=en&n=chamant&p=marie+louise) | 0 |
+| GHC41_37 | [Geneanet • hthomas, Joseph Émile CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=joseph+emile) | 0 |
+| GHC41_39 | [Geneanet • hthomas, Louise Florestine CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=louise+florestine) | 0 |
+| GHC41_40 | [Geneanet • hthomas, Jean-Baptiste Émile CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=jean+baptiste+emile) | 0 |
+| GHC41_41 | [Geneanet • hthomas, André Jules CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=andre+jules) | 0 |
+| GHC41_42 | [Geneanet • hthomas, Louis Nicolas CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=louis+nicolas) | 0 |
+| GHC41_43 | [Geneanet • hthomas, Marie Louise Joséphine CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=marie+louise) | 0 |
+| GHC42 | [Geneanet • hthomas, François CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois) | 0 |
+| GHC42_36 | [Geneanet • hthomas, Marie-Louise KISSEL](https://gw.geneanet.org/hthomas?lang=en&n=kissel&p=marie+louise) | 0 |
+| GHC42_38 | [Geneanet • hthomas, Marie-Adélaïde Victoire CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=marie+adelaide+victoire) | 0 |
+| GHC42_39 | [Geneanet • hthomas, Camille CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=camille) | 0 |
+| GHC42_40 | [Geneanet • hthomas, Paul Victor CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=paul+victor) | 0 |
+| GHCV | [Geneanet • hthomas, Victor CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=victor) | 0 |
+| GHC36 | [Geneanet • hthomas, Appoline DEMANGE](https://gw.geneanet.org/hthomas?lang=en&n=demange&oc=1&p=appoline) | 0 |
+| GHC38 | [Geneanet • hthomas, Marie CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=marie) | 0 |
+| GHC38_36 | [Geneanet • hthomas, Léon Joseph GENIN](https://gw.geneanet.org/hthomas?lang=en&n=genin&p=leon+joseph) | 0 |
+| GHC38_37 | [Geneanet • hthomas, Marie Amélie GENIN](https://gw.geneanet.org/hthomas?lang=en&n=genin&p=marie+amelie) | 0 |
+| GHC39 | [Geneanet • hthomas, Victor Marie Stanislas CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=victor+marie+stanislas) | 0 |
+| GHC39_36 | [Geneanet • hthomas, Berthe Marie LÉONARD](https://gw.geneanet.org/hthomas?lang=en&n=leonard&p=berthe+marie) | 0 |
+| GHC44 | [Geneanet • hthomas, Émile CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=emile) | 0 |
+| GHC44_36 | [Geneanet • hthomas, Anne-Marie Adèle NICLAUS](https://gw.geneanet.org/hthomas?lang=en&n=niclaus&p=anne+marie+adele) | 0 |
+| GHC44_37 | [Geneanet • hthomas, Paul François CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=paul+francois) | 0 |
+| GHC44_38 | [Geneanet • hthomas, Émile Paul CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=emile+paul) | 0 |
+| GHC45 | [Geneanet • hthomas, Marie-Clémentine CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=marie+clementine) | 0 |
+| GHC45_36 | [Geneanet • hthomas, Louis MERCY](https://gw.geneanet.org/hthomas?lang=en&n=mercy&p=louis) | 0 |
+| GHC45_37 | [Geneanet • hthomas, Marguerite MERCY](https://gw.geneanet.org/hthomas?lang=en&n=mercy&oc=3&p=marguerite) | 0 |
+| DGC38 | [Geneanet • Dominique Graffard, Marie Crouvoisier](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=marie) | 0 |
+| DGC48 | [Geneanet • Dominique Graffard, Victor Crouvoisier et ses sept enfants](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=victor) | 0 |
+| DGC49 | [Geneanet • Dominique Graffard, Appoline Demange](https://gw.geneanet.org/domnaute?lang=en&n=demange&p=appoline) | 0 |
+| DGC50 | [Geneanet • Dominique Graffard, Victor Marie Stanislas Crouvoisier](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=victor+marie+stanislas) | 0 |
+| DGC52 | [Geneanet • Dominique Graffard, Léa Appoline Crouvoisier](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=lea+appoline) | 0 |
+| DGC53 | [Geneanet • Dominique Graffard, Magdeleine Crouvoisier](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=magdeleine) | 0 |
+| DGC55 | [Geneanet • Dominique Graffard, Eugénie Crouvoisier](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=eugenie) | 0 |
+| DGC56 | [Geneanet • Dominique Graffard, Lucie Crouvoisier](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=lucie) | 0 |
+| DGC58 | [Geneanet • Dominique Graffard, Constance Crouvoisier](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=constance) | 0 |
+| DGC56_39 | [Geneanet • Dominique Graffard, Lucien Crouvoisier](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=lucien) | 0 |
+| DGC55_37 | [Geneanet • Dominique Graffard, Michel Pougetoux](https://gw.geneanet.org/domnaute?lang=en&n=pougetoux&p=eugene+michel) | 0 |
+| APC1 | [Archives de Paris • XIVᵉ, mariage Genin–Crouvoisier du 9 juillet 1921, n° 1515, en bas à droite, 14M 272, vue 24 de la tranche du 27 juin au 7 juillet](https://archives.paris.fr/_recherche-images/show/449269/image/326390/23/full/full/0/default.jpg) | 0 |
+| APC2 | [Archives de Paris • VIᵉ, mariages Pougetoux–Crouvoisier et Chambourg–Crouvoisier du 9 mai 1925, n° 435 et 436, 6M 260_B, vue 3, folio 66](https://archives.paris.fr/_recherche-images/show/437269/image/314390/2/full/full/0/default.jpg) | 0 |
+| APC3 | [Archives de Paris • XIVᵉ, décès d’Eugénie Crouvoisier, épouse Pougetoux, n° 1504 du 24 avril 1974, 14D 605, vue 22 à gauche](https://archives.paris.fr/_recherche-images/show/425289/image/302410/21/full/full/0/default.jpg) | 0 |
+| APC4 | [Archives de Paris • XIVᵉ, décès de François Chambourg, n° 1798 du 3 mai 1973, 14D 600, vue 21 à droite](https://archives.paris.fr/_recherche-images/show/425271/image/302392/20/full/full/0/default.jpg) | 0 |
+| APC5 | [Insee • Michel Pougetoux, décès n° 707 à Clamart en 1978, relevé Acte-Décès](https://www.acte-deces.fr/acte-de-deces-clamart-1978) | 0 |
+| APC6 | [Insee • Marie Amélie Genin, décès n° 245 à Dreux en 2003, relevé Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-genin-2003) | 0 |
+| APC7 | [AD Moselle • Juvelize, naissance d’Eugénie le 19 mai 1901, n° 2, en haut à gauche, 9 NUM /8E358, vue 48](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/48) | 0 |
+| APC8 | [Mémoire des hommes • Lucien Crouvoisier, garde, mort pour la France à Kampot le 15 février 1952, notice n° 1090860](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=1090860) | 0 |
+| APC9 | [Juvelize • Photo de classe en 1937, Joseph Panon et ses élèves, légende nominative](https://saulnois.juvelize.com/index.php/histoire/temoignages-37-45/ecole-de-juvelize-en-1937) | 0 |
+| APC10 | [Juvelize • Les expulsions du 16 novembre 1940, témoins et familles envoyées à Muret](https://saulnois.juvelize.com/index.php/histoire/temoignages-37-45?start=3) | 2 |
+| APC11 | [AD Moselle • Expulsés du train n° 27 vers la Haute-Garonne le 16 novembre 1940, NUM/3W70/28, index Geneanet du registre, graphie Courvoisier](https://de.geneanet.org/auswertungen/view/2187501/11?individu_filter=54663843) | 2 |
+| APC12 | [Geneanet • Dominique Graffard, Marie Amélie Genin, petite-fille de Victor](https://gw.geneanet.org/domnaute?lang=en&n=genin&p=marie+amelie) | 0 |
+| APC13 | [Le Messin, 24 juillet 1931, p. 2 • Médailles d’argent, Victor Crouvoisier, chauffeur à la saline de Salées-Eaux](https://kiosque.limedia.fr/ark:/79345/df6tq8m87s7v7pdp/p2) | 0 |
+| APC14 | [Le Lorrain, 25 juillet 1931, p. 5 • Médaille d’honneur du travail, Victor Crouvoisier](https://kiosque.limedia.fr/ark:/79345/dnfccn04kbstpwx4/p5) | 0 |
+| APC15 | [Metzer freies Journal, 25 juillet 1931, p. 4 • Décoration pour ancienneté, Victor Crouvoisier](https://kiosque.limedia.fr/ark:/79345/ds2qd61zh1bgfbgl/p4) | 0 |
+| APC16 | [Image’Est • Saline de Lezey, histoire de Salées-Eaux et photographies de la famille Rosart](https://www.image-est.fr/etapes-d-itineraire-saline-de-lezey-1148-131-115-0.html) | 0 |
+| APC17 | [Mémorial des gendarmes français victimes du devoir • Lucien Crouvoisier, 15 février 1952, récit du mémorial non officiel](https://gendarmeriehommage.blogspot.com/1970/01/lucien-crouvoisier-15-fevrier-1952.html) | 0 |
+| APC18 | [Bibliographie de l’histoire de la gendarmerie • Référence de l’article de Fredy Sanglier, « Hommage au garde Crouvoisier », L’Essor, n° 427, août-septembre 2010, p. 32-33](https://www.force-publique.net/wp-content/uploads/2025/07/2025_10_20-bibliographie-histoire-GN.pdf#page=70) | 0 |
+| APC19 | [Mémoire des hommes • Victimes de la répression allemande, Jules Joseph Crouvoisier, SHD Caen, AC 21 P 439 648](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=3367226) | 0 |
+| APC20 | [Le Républicain lorrain, 12 septembre 1951, p. 2 • Avis du retour de Jules Crouvoisier à Thionville](https://kiosque.limedia.fr/ark:/79345/dsjz005q3lq9zjfn/p2) | 0 |
+| APC21 | [Le Messin, 19 juin 1926, p. 4 • Donnelay, troisième liste de la contribution volontaire](https://kiosque.limedia.fr/ark:/79345/dqv14ngdhwg4p3nk/p4) | 0 |
+| APC22 | [L. Fontaine, Pages d’histoire de l’Est, 23 mars 2019 • Sous-officiers FFI du maquis de La Salle](https://memoires52.blogspot.com/2019/03/sous-officiers-ffi-3-le-maquis-de-la.html) | 0 |
+| APC23 | [Le Lorrain, 3 avril 1936, p. 2 • Tableau de concours pour la Médaille militaire, Alphonse Edmond Crouvoisier](https://kiosque.limedia.fr/ark:/79345/d5x338c18ndx3p8t/p2) | 0 |
+| APC24 | [Le Lorrain, 19 décembre 1936, p. 9 • Décret du 10 décembre 1936, gendarmerie, légion d’Alsace et de Lorraine](https://kiosque.limedia.fr/ark:/79345/dt9xpbjxt9nbjr00/p9) | 0 |
+| APC25 | [Le Messin, 8 janvier 1937, p. 3 • Remise de la Médaille militaire au gendarme Crouvoisier](https://kiosque.limedia.fr/ark:/79345/d4h0l2dm77j1k377/p3) | 0 |
+| APC26 | [Le Républicain lorrain, 8 janvier 1937, p. 2 • Après la revue de la place de la République, les gendarmes de Metz fêtent leur camarade Crouvoisier](https://kiosque.limedia.fr/ark:/79345/drb7bdmj4l669qv9/p2) | 0 |
+| APC27 | [Filae • Aperçu des tables de successions de Haute-Garonne, 1944, Jean Crouvoisier, conjoint de Robert, avec le prénom Félicie en filtre](https://www.filae.com/search?ln=Crouvoisier&fn=Jean&pln=Robert&pfn=Felicie&sy=1944&ey=1944&yf=5) | 2 |
+| APC28 | [Filae • Aperçu des tables de successions de Haute-Garonne, 1943, Victor Crouvoisier cité comme conjoint, nom Demange en filtre](https://www.filae.com/search?ln=Crouvoisier&pln=Demange&sy=1943&ey=1943&yf=5) | 0 |
+| APC29 | [Filae • Aperçu des tables de successions de Haute-Garonne, 1943, Appoline Demange, résidence en Moselle, conjoint Victor Crouvoisier en filtre](https://www.filae.com/search?ln=Demange&fn=Appoline&pln=Crouvoisier&pfn=Victor&sy=1943&ey=1943&yf=5) | 0 |
+| APD27 | [Archives de Paris • XIVᵉ, décès de Marie Lucie Crouvoisier, épouse de Pierre Martinie, acte n° 4188 du 1ᵉʳ octobre 1963, 14D 543, vue 22 en haut à droite](https://archives.paris.fr/_recherche-images/show/425065/image/302186/21/full/full/0/default.jpg) | 0 |
+| APD28 | [Archives de Paris • XIVᵉ, table des décès de 1955 à 1964, V11E 460, page 461, vue 3, n° 4188](https://archives.paris.fr/_recherche-images/show/90194/image/84729/2/full/full/0/default.jpg) | 0 |
+| APD29 | [Le Messin, 10 octobre 1939, p. 2 • Carnet rose de Thionville, naissance d’un fils chez Jules Crouvoisier, rue Stoll](https://kiosque.limedia.fr/ark:/79345/d4dp7vs1n5pxdb0l/p2) | 0 |
+| APD30 | [Le Lorrain, 17 octobre 1939, p. 3 • Naissances à Thionville, André Marcel, fils de Jules Joseph Crouvoisier](https://kiosque.limedia.fr/ark:/79345/d4d42cf6w8xh5rct/p3) | 0 |
+| APD31 | [Le Messin, 18 octobre 1939, p. 2 • État civil de Thionville, André Marcel Crouvoisier et son père Jules Joseph, retraité](https://kiosque.limedia.fr/ark:/79345/dk9csldp69l50pq6/p2) | 0 |
 
 ## Pistes annexes
 

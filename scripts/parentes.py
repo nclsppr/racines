@@ -99,7 +99,7 @@ people.extend([
  (960050,7,True,'Marie-Thérèse Élisabeth','CROUVOISIER','F',('5 MAR 1931',D),('19 APR 2008','Cocheren'),'','L3 L4 L5 CF1 CF4 CF20 CPR8','La table des naissances semble porter le n° 12. Le Messin compte quatorze naissances au premier trimestre. Décès n° 10. Les prénoms, le lieu et l’année concordent avec le résultat de la recherche par parents.'),
  (960051,7,True,'François Laurent','CROUVOISIER','M',('17 NOV 1933',D),('19 DEC 1944','Freistroff (Froistroff dans Mémoire des Hommes)'),'','DEF1 CF2 CF6 CF7 CF8 L3 L5 CPR9 CPR10','La table de Dieuze date l’acte du 17 novembre. Le Messin félicite un garde républicain nommé Crouvoisier le 25 novembre et publie les prénoms de François Laurent le 6 décembre. Victime civile à onze ans, dossier AC 21 P 329660 à Caen. La référence n° 12/1953 à Bouzonville correspond au même nom et au même jour de décès. La filiation reste à vérifier. Aucun de ces relevés ne donne le prénom Sylvain.'),
  (960052,7,True,'Denise Antoinette','CROUVOISIER','F',('21 JAN 1935',D),('4 AUG 1999',FM),'','CF2 CF4 L3 L4 L5 CPR11 CIN1999','Le Lorrain publie le nom dans les naissances de janvier. La table de Dieuze donne le 22 janvier pour l’acte. Le fichier des décès situe la naissance la veille. Décès n° 206.'),
- (960053,7,True,'Bernard René','CROUVOISIER','M',('24 FEB 1936',D),('1 MAY 2025','Forbach'),'','CF2 CF4 CF5 L3 L4 L5','Décès n° 233. Les parents ne figurent pas dans l’avis familial.'),
+ (960053,7,True,'Bernard René','CROUVOISIER','M',('24 FEB 1936',D),('1 MAY 2025','Forbach'),'','CF2 CF4 CF5 L3 L4 L5','Décès n° 233. L’avis familial nomme Bernadette Weber, son épouse, ses filles Linda et Corinne et son gendre Pasquale Pinelli. La bénédiction est annoncée pour le 6 mai à la chapelle du Pax de Forbach. Les parents de Bernard restent à confirmer.'),
  (960054,7,True,'Roland Alfred','CROUVOISIER','M',('12 JUL 1941',D),('1 JAN 2021','Thionville'),'','CF2 CF4 L3 L4 L5 CPR12','En septembre 1955, le journal de Freyming relate la chute d’un garçon nommé Roland Crouvoisier. L’identification reste à vérifier. La date de juillet 1941 est corrigée dans la table. Le fichier des décès donne le 12. Décès n° 11.'),
  (960055,7,True,'Jean Marie','CROUVOISIER','M',('4 SEP 1946','Creutzwald'),('15 MAY 2002',FM),'','CF3 CF4 L3 L4 L5','Naissance n° 162 à Creutzwald, décès n° 146 à Freyming-Merlebach.'),
  (960056,None,False,'Nicolas','KLING','M',('23 OCT 1741',PB),('3 JUN 1805',PB),'','PET2 PET11','Frère de Johannes dans le décès de 1798. Les dates proposées viennent de Marlyse Kauffmann.'),
@@ -179,7 +179,7 @@ people.extend([
 ])
 unions.append((960025,960040,960041,'4 MAY 1929',R,'CF60 CF61'))
 people.extend([
- (965077,14,True,'Eugène','CROUVOISIER','M',('17 OCT 1911','Juvelize'),('10 AUG 1995','Metz'),'','CJ9 DEF2 CF4 CIN1995 L3 L4','Naissance n° 7. Le dossier GR 16 P 151738 à Vincennes, classé sous les Forces françaises de l’intérieur, donne le 17 octobre 1911 à Juvelize. Le sergent-chef Eugène Hubert né en 1905 est un autre homme. Décès n° 1289. Le lien avec Joseph reste à confirmer.'),
+ (965077,14,True,'Eugène','CROUVOISIER','M',('17 OCT 1911','Juvelize'),('10 AUG 1995','Metz'),'Adjudant FFI au maquis de La Salle selon L. Fontaine','CJ9 DEF2 APC22 CF4 CIN1995 L3 L4','Naissance n° 7. Le dossier GR 16 P 151738 à Vincennes, classé sous les Forces françaises de l’intérieur, donne le 17 octobre 1911 à Juvelize. L. Fontaine le situe au maquis de La Salle en Haute-Marne du 28 août au 30 septembre 1944. Le sergent-chef Eugène Hubert né en 1905 est un autre homme. Décès n° 1289. Le lien avec Joseph reste à confirmer.'),
  (965078,14,True,'Adèle','CROUVOISIER','F',('23 FEB 1917','Juvelize'),None,'','CJ10 L3 L4','La table porte son nom sous le n° 1. Sa place dans la fratrie de Joseph vient des arbres et reste à vérifier dans l’acte.'),
  (965079,None,False,'Adrien','HUMBERT','M',None,None,'','CJ4 CJ8','Mariage avec Marie Germaine Crouvoisier à Juvelize le 19 juin 1920, acte n° 1. Le 25 août 1922 correspond à l’ajout de la mention.'),
  (965080,None,False,'Suzanne Marie','ADAM','F',None,None,'','CJ5 CPR15','Domiciliée à Nancy, rue du Grand-Verger, lors de la publication des bans à Metz le 20 janvier 1925. Le mariage est inscrit en marge de la naissance de son époux Alphonse Edmond.'),
@@ -902,6 +902,88 @@ unions.extend([
  (964140,965447,965407,'12 FEB 1809',WA,'SF4181 SF4103'),
 ])
 
+
+# Donnelay et Juvelize. Les fratries proposées sont distinguées des filiations
+# lisibles dans les actes de naissance de Moselle ou les mariages parisiens.
+people.extend([
+ (965450,28,True,'Hippolyte','CROUVOISIER','M',('2 FEB 1858', 'Bourdonnay'),('19 FEB 1930', 'Donnelay'),'','CJC1 GHC40 APC21','La naissance proposée précède le mariage des parents. Vérifier la filiation et une éventuelle légitimation en 1860. En 1926, la troisième liste des souscriptions de Donnelay mentionne un Hippolyte Crouvoisier pour 50 francs.'),
+ (965451,None,False,'Marie-Christine','PORGERONT','F',('3 AUG 1860', 'Ley'),None,'','GHC40 GHC40_36',''),
+ (965452,964141,True,'Marie-Victorine','CROUVOISIER','F',('25 FEB 1888', 'Ley'),None,'','GHC40 GHC40_38','Le relevé signale un mariage avec Henri Pierron le 27 janvier 1913 à Donnelay.'),
+ (965453,964141,True,'Jules Joseph','CROUVOISIER','M',('11 MAR 1890', 'Donnelay'),('21 FEB 1943', 'Glatz (Silésie)'),'','GHC40 GHC40_39 APC19 APC20','Le Service historique de la Défense conserve à Caen le dossier AC 21 P 439 648. En septembre 1951, sa veuve et ses enfants annoncent le retour de son corps et l’inhumation à Thionville-Saint-François. Les noms de ses parents restent à confirmer.'),
+ (965454,28,True,'Louis','CROUVOISIER','M',('26 JUL 1860', 'Donnelay'),None,'Journalier','CJC1 CJ3 GHC41 CJ2','À Juvelize, le 21 janvier 1896, le mariage de Jean-Baptiste et Marie-Félicie a pour témoin Ludwig Crouvoisier, journalier de 35 ans à Donnelay. Il signe Louis. L’âge, le métier et le village concordent avec ce frère proposé par hthomas. Le registre ne précise pas la parenté.'),
+ (965455,None,False,'Marie Louise','CHAMANT','F',('8 DEC 1864', 'Donnelay'),None,'','GHC41 GHC41_36',''),
+ (965456,964142,True,'Joseph Émile','CROUVOISIER','M',('12 FEB 1888', 'Donnelay'),('14 FEB 1888', 'Donnelay'),'','GHC41 GHC41_37',''),
+ (965457,964142,True,'Louise Florestine','CROUVOISIER','F',('4 NOV 1889', 'Donnelay'),None,'','GHC41 GHC41_39',''),
+ (965458,964142,True,'Jean-Baptiste Émile','CROUVOISIER','M',('21 SEP 1890', 'Donnelay'),None,'','GHC41 GHC41_40',''),
+ (965459,964142,True,'André Jules','CROUVOISIER','M',('4 MAY 1894', 'Donnelay'),('28 JAN 1974', 'Saint-Dizier'),'','GHC41 CF4 GHC41_41','Décès n° 50.'),
+ (965460,964142,True,'Louis Nicolas','CROUVOISIER','M',('7 NOV 1901', 'Donnelay'),None,'','GHC41 GHC41_42',''),
+ (965461,964142,True,'Marie Louise Joséphine','CROUVOISIER','F',('15 MAY 1907', 'Donnelay'),('17 FEB 2008', 'Givors'),'','GHC41 CF4 GHC41_43','L’arbre indique Marie-Louise. À la même date et dans la même commune, le fichier des décès donne trois prénoms. Elle est morte à cent ans à Givors, acte n° 46.'),
+ (965462,28,True,'François','CROUVOISIER','M',('15 JAN 1862', 'Donnelay'),('25 DEC 1933', 'Donnelay'),'','CJC1 GHC42',''),
+ (965463,None,False,'Marie-Louise','KISSEL','F',('1862', 'Leintrey (Meurthe-et-Moselle)'),None,'','GHC42 GHC42_36',''),
+ (965464,964143,True,'Marie-Adélaïde Victoire','CROUVOISIER','F',('28 MAR 1889', 'Donnelay'),None,'','GHC42 GHC42_38',''),
+ (965465,964143,True,'Camille','CROUVOISIER','F',('12 AUG 1893', 'Donnelay'),None,'','GHC42 GHC42_39','Le relevé lui attribue pour époux Émile Coiffier.'),
+ (965466,964143,True,'Paul Victor','CROUVOISIER','M',('14 JUL 1899', 'Donnelay'),('10 MAR 1977', 'Vandœuvre-lès-Nancy'),'','GHC42 CF4 GHC42_40','Décès n° 308.'),
+ (965467,28,True,'Victor','CROUVOISIER','M',('29 SEP 1863', 'Donnelay'),('7 AUG 1950', 'Juvelize'),'Journalier en 1900, ouvrier de saline en 1921, journalier en 1925','APC1 APC2 APC3 APC10 APC11 DGC48 CJC1 CJC2 CJC3 CJC4 CJC5 GHCV APC13 APC14 APC15 APC16 APC28 APC29','Le mariage n° 1 du 29 octobre 1895 avec Appoline Demange précède de moins de trois mois celui de Jean-Baptiste et de Marie-Félicie. En 1921, il consent au mariage de sa fille Marie par acte authentique. En 1925, sa signature figure au mariage d’Eugénie à Paris. Son lien de frère avec Jean-Baptiste et son jour de naissance, identique à deux ans près, restent à vérifier.'),
+ (965468,None,False,'Appoline','DEMANGE','F',('28 DEC 1871', 'Juvelize'),('14 AUG 1943', 'Muret (Haute-Garonne)'),'Ménagère en 1921, journalière en 1925','APC1 APC2 APC3 APC10 APC11 DGC49 CJC2 CJC3 CJC4 CJC5 GHC36 APC28 APC29','Elle signe Appoline à son mariage. Les actes parisiens des filles emploient Apolline. Lors du mariage d’Eugénie, elle signe de son nom de naissance, Demange. Deux relevés situent son décès à Muret après l’expulsion des familles de Juvelize. L’acte reste à vérifier.'),
+ (965469,964144,False,'Marie','CROUVOISIER','F',('29 APR 1896', 'Juvelize'),('28 FEB 1981', 'Clamart'),'Ménagère en 1921. Cultivatrice selon Dominique Graffard','APC1 DGC38 CJC4 CJC6 CF4 GHC38','Le 2 mai 1896, Victor déclare la naissance de Marie, fille d’Appoline Demange. À 25 ans, elle épouse Léon Joseph Genin, pâtissier, le 9 juillet 1921 à 11 h 15 dans le XIVᵉ arrondissement. La mention du Xᵉ dans un arbre est une erreur. Ses parents ont consenti par acte authentique. Décès n° 180.'),
+ (965470,964155,False,'Léon Joseph','GENIN','M',('29 SEP 1893', 'Culoz (Ain)'),('10 SEP 1953', ''),'Pâtissier à Paris en 1921','APC1 APC2 GHC38 GHC38_36','Fils de Joseph François Genin, charron, et de Marie Rey, ménagère. Le 9 mai 1925, un Léon Genin, pâtissier à Malakoff, est témoin au mariage de sa belle-sœur Constance. Le rapprochement est probable.'),
+ (965471,964145,True,'Marie Amélie','GENIN','F',('18 JAN 1915', 'Juvelize'),('18 APR 2003', 'Dreux'),'Charcutière selon l’arbre','APC6 APC12 GHC38 GHC38_36 GHC38_37','Le fichier des décès confirme sa naissance à Juvelize et son décès à Dreux, n° 245. Née avant le mariage des époux Genin, elle leur est rattachée par Dominique Graffard. Le mariage avec André Graffard donné au 1ᵉʳ avril 1937 à Paris XIVᵉ reste à retrouver.'),
+ (965472,964144,False,'Constance','CROUVOISIER','F',('12 APR 1900', 'Juvelize'),('13 APR 1973', 'Houdan (Yvelines)'),'Domestique à Paris en 1925','APC2 APC4 DGC58 CJC5 CJC6 CF4','Victor déclare le 13 avril 1900 que son épouse Appoline Demange a donné naissance à Constance la veille. À 25 ans, Constance réside rue du Vieux-Colombier. Son mariage suit celui d’Eugénie de cinq minutes. En marge, le jugement de divorce du tribunal civil de la Seine en juin 1936 est suivi de sa transcription le 4 février 1937. Elle meurt le lendemain de ses 73 ans, acte n° 31.'),
+ (965473,964144,True,'Victor Marie Stanislas','CROUVOISIER','M',('10 MAR 1904', 'Juvelize'),('15 JUN 1983', 'Vandœuvre-lès-Nancy'),'Ouvrier de saline en 1933 selon Dominique Graffard','DGC50 CJ9 CF4 GHC39 APC13 APC14 APC15 APC16','La table de Juvelize et le fichier de décès donnent le 10 mars 1904. Le 10 avril 1904 et le 10 mai 1905 des arbres contredisent ces deux sources. Naissance n° 2, décès n° 726. Parents à confirmer.'),
+ (965474,None,False,'Berthe Marie','LÉONARD','F',('1904', 'Donnelay'),None,'','GHC39 GHC39_36','Autre graphie du relevé, Léonnard.'),
+ (965475,28,True,'Émile','CROUVOISIER','M',('11 JUN 1869', 'Donnelay'),None,'','CJC1 GHC44',''),
+ (965476,None,False,'Anne-Marie Adèle','NICLAUS','F',('26 JUL 1873', 'Donnelay'),None,'','GHC44 GHC44_36','Autre graphie du relevé, Niclas.'),
+ (965477,964147,True,'Paul François','CROUVOISIER','M',('20 SEP 1897', 'Donnelay'),None,'','GHC44 CF4 GHC44_37','La fiche propose Anne Claire Romac pour épouse, mariage le 10 septembre 1919 à Donnelay. Le fichier des décès indique à la même date et dans la même commune un Charles François. Contrôler les actes avant de les rapprocher.'),
+ (965478,964147,True,'Émile Paul','CROUVOISIER','M',('4 AUG 1904', 'Donnelay'),('3 FEB 1990', 'Donnelay'),'','GHC44 CF4 GHC44_38','Décès n° 1.'),
+ (965479,28,True,'Marie-Clémentine','CROUVOISIER','F',('11 APR 1875', 'Donnelay'),('24 OCT 1961', 'Vic-sur-Seille'),'','CJC1 GHC45',''),
+ (965480,None,False,'Louis','MERCY','M',('25 MAR 1876', 'Haraucourt-sur-Seille'),None,'','GHC45 GHC45_36',''),
+ (965481,964148,True,'Marguerite','MERCY','F',('8 DEC 1903', 'Haraucourt-sur-Seille'),('22 JUN 1984', 'Vic-sur-Seille'),'','GHC45 GHC45_37','Le relevé lui attribue pour époux Paul, dit Léon, Clasquin.'),
+ (965482,964144,False,'Eugénie','CROUVOISIER','F',('19 MAY 1901', 'Juvelize'),('20 APR 1974', 'Paris 14ᵉ'),'Domestique à Paris en 1925','APC2 APC3 APC7 CF4 DGC55','Née à Juvelize, acte n° 2, elle travaille à Paris et réside rue de Rennes. Victor et Apolline, journaliers à Juvelize, signent à son mariage. L’acte de décès n° 1504 la dit épouse de Michel Pougetoux. Elle résidait à Fontenay-aux-Roses et meurt à Paris à 12 h 20.'),
+ (965483,964156,False,'Michel','POUGETOUX','M',('16 MAR 1898', 'Saint-Exupéry-les-Roches (Corrèze)'),('28 AUG 1978', 'Clamart'),'Employé d’autobus en 1925','APC2 APC3 APC5 DGC55_37','Il vit à Montrouge à son mariage. Ses parents, Jean Baptiste Pougetoux et Marie Coudert, sont cultivateurs à Saint-Exupéry. L’acte de mariage et le fichier des décès donnent le seul prénom Michel et le 16 mars 1898. Décès n° 707.'),
+ (965484,964157,False,'François','CHAMBOURG','M',('12 FEB 1901', 'Chamboulive (Corrèze)'),('27 APR 1973', 'Paris 14ᵉ'),'Employé de tramways en 1925, forain en 1973','APC2 APC4','Fils de Pierre Chambourg et de Catherine Colin, cultivateurs à Seilhac en 1925. Le 27 avril 1973 à 14 h, François meurt à Paris, quatorze jours après son ancienne épouse Constance. L’acte de décès n° 1798 le dit divorcé.'),
+ (965485,964144,False,'Marie Lucie','CROUVOISIER','F',('24 NOV 1906','Juvelize'),('28 SEP 1963','Paris 14ᵉ'),'Sans profession en 1963','APD27 APD28 CJ9 DGC56 DGC48','Son acte de décès la dit fille de Victor Crouvoisier et d’Apolline Demange, épouse de Pierre Martinie, domiciliée à Verrières-le-Buisson. La table indique le 20 septembre. L’acte n° 4188 donne le 28 septembre à 16 h 30. L’arbre de Dominique Graffard attribue à Lucie un fils prénommé Lucien. Cette maternité reste à vérifier.'),
+ (965486,964151,True,'Lucien','CROUVOISIER','M',('16 MAR 1926', 'Juvelize'),('15 FEB 1952', 'Kampot (Cambodge)'),'Garde à la 1ʳᵉ légion de marche de la garde républicaine','APC8 APC9 DGC56 DGC56_39 APC17 APC18','La légende de la photo de classe de 1937 à Juvelize situe un Lucien Crouvoisier au rang du haut, septième en comptant l’instituteur. Lucien aurait alors onze ans. Le service historique de la Défense donne le matricule 2871 et la mention « Mort pour la France ». Il meurt à l’hôpital de Kampot des suites de ses blessures. Le nom de sa mère provient de l’arbre de Dominique Graffard. Le mémorial des gendarmes signale trois décorations à titre posthume.'),
+ (965487,964144,True,'Apolline Léa','CROUVOISIER','F',('9 JUL 1914', 'Juvelize'),('3 FEB 2000', 'Mallemort (Bouches-du-Rhône)'),'','CF4 DGC52 DGC48','Le fichier de décès donne Apolline Léa, acte n° 4. Dominique Graffard inverse les prénoms et propose un mariage Courteau. Filiation à confirmer.'),
+ (965488,964144,True,'Magdeleine','CROUVOISIER','F',None,None,'','DGC53 DGC48 CJ9','L’arbre de Dominique Graffard cite Magdeleine. À Juvelize, une Victoire Magdalena naît le 7 septembre 1910, acte n° 4. La correspondance reste à vérifier avant toute attribution.'),
+ (965489,None,False,'Bernadette','WEBER','F',None,None,'','CF5','L’avis de la famille la nomme comme épouse de Bernard. La notice publiée par Le Républicain lorrain précise son nom de naissance.'),
+ (965490,964153,False,'Linda','','F',None,None,'','CF5','Fille de Bernard Crouvoisier, citée avec sa sœur Corinne dans l’avis de mai 2025. Son nom de naissance et le nom de sa mère ne sont pas précisés.'),
+ (965491,964153,False,'Corinne','','F',None,None,'','CF5','L’avis de Bernard la cite comme sa fille, aux côtés de Pasquale Pinelli, son gendre. Son nom de naissance et le nom de sa mère ne sont pas précisés.'),
+ (965492,None,False,'Pasquale','PINELLI','M',None,None,'','CF5','Nommé avec Corinne dans l’avis familial de mai 2025, en qualité de gendre de Bernard.'),
+ (965493,None,False,'Joseph François','GENIN','M',None,None,'Charron','APC1','Avec son épouse Marie Rey, il réside à Ceyzérieu dans l’Ain. Il consent au mariage de leur fils Léon par acte authentique.'),
+ (965494,None,False,'Marie','REY','F',None,None,'Ménagère','APC1','Le 9 juillet 1921, elle est présente à Paris pour le mariage de son fils Léon Joseph Genin et de Marie Crouvoisier.'),
+ (965495,None,False,'Jean Baptiste','POUGETOUX','M',None,None,'Cultivateur','APC2','L’acte de mariage de Michel le situe à Saint-Exupéry en Corrèze avec Marie Coudert.'),
+ (965496,None,False,'Marie','COUDERT','F',None,None,'Cultivatrice','APC2','Avec son mari Jean Baptiste Pougetoux, elle réside à Saint-Exupéry en Corrèze au mariage de son fils Michel.'),
+ (965497,None,False,'Pierre','CHAMBOURG','M',None,None,'Cultivateur','APC2','Il réside à Seilhac en Corrèze et donne son consentement au mariage de François par acte authentique.'),
+ (965498,None,False,'Catherine','COLIN','F',None,None,'Cultivatrice','APC2','Avec son mari Pierre Chambourg, elle réside à Seilhac en Corrèze en mai 1925.'),
+])
+unions.extend([
+ (964141, 965450, 965451, '17 JAN 1888', 'Ley', 'GHC40 GHC40_36'),
+ (964142, 965454, 965455, '8 NOV 1887', 'Donnelay', 'GHC41 GHC41_36'),
+ (964143, 965462, 965463, '6 NOV 1888', 'Donnelay', 'GHC42 GHC42_36'),
+ (964144, 965467, 965468, '29 OCT 1895', 'Juvelize', 'CJC2 CJC3 GHCV GHC36'),
+ (964145, 965470, 965469, '9 JUL 1921', 'Paris 14ᵉ', 'APC1 DGC38 CJC4 GHC38 GHC38_36'),
+ (964146, 965473, 965474, '24 APR 1933', 'Donnelay', 'GHC39 GHC39_36'),
+ (964147, 965475, 965476, '19 FEB 1895', 'Ley', 'GHC44 GHC44_36'),
+ (964148, 965480, 965479, '8 NOV 1898', 'Donnelay', 'GHC45 GHC45_36'),
+ (964149, 965483, 965482, '9 MAY 1925', 'Paris 6ᵉ', 'APC2 APC3'),
+ (964150, 965484, 965472, '9 MAY 1925', 'Paris 6ᵉ', 'APC2 APC4'),
+ (964151,None,965485,None,None,'DGC56 DGC56_39'),
+ (964152,960053,965489,None,None,'CF5'),
+ (964153,960053,None,None,None,'CF5'),
+ (964154,965492,965491,None,None,'CF5'),
+ (964155,965493,965494,None,None,'APC1'),
+ (964156,965495,965496,None,None,'APC2'),
+ (964157,965497,965498,None,None,'APC2')
+])
+
+people.extend([
+ (965499,None,False,'Pierre','MARTINIE','M',None,None,'','APD27','L’acte de décès de Marie Lucie Crouvoisier, dressé à Paris le 1ᵉʳ octobre 1963, nomme Pierre Martinie comme son époux.'),
+ (965500,964159,True,'André Marcel','CROUVOISIER','M',('8 OCT 1939','Thionville'),('24 JUN 2006','Basse-Ham'),'','APD29 APD30 APD31 CF4','Le Messin et Le Lorrain publient en octobre 1939 la naissance à Thionville du fils de Jules Joseph, retraité rue Stoll. L’index national donne la date de naissance et le décès à Basse-Ham, acte n° 15. Il reste à établir par l’acte de naissance que son père est bien le Jules Joseph né à Donnelay en 1890.')
+])
+unions.extend([
+ (964158,965499,965485,None,None,'APD27'),
+ (964159,965453,None,None,None,'APD29 APD30 APD31')
+])
 import siewiller
 people.extend(siewiller.people)
 unions.extend(siewiller.unions)
