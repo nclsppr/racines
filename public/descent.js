@@ -1,13 +1,13 @@
 // Living engravings. On the tree page the banner becomes a descent: the mine and an oak at ground level,
 // then the real family roots, where depth follows birth years. Other pages get a lamp-lit banner.
 const memories=[
- {at:1986,src:'W07-01',title:'Le magasin de Willy',text:'Willy et sa sœur Maria devant la vitrine. Après lui, sa fille Marie-Jeanne dirige la maison de couvreurs. La Société Pieper Associés ferme en 2012.',link:'data-dossier="atelier" data-section="6"'},
+ {at:1986,src:'W07-01',title:'Le magasin de Willy',text:'Willy et sa sœur Maria devant la vitrine. Dans la mémoire familiale, sa fille Marie-Jeanne dirige ensuite la maison de couvreurs. La Société Pieper Associés ferme en 2012.',link:'data-dossier="atelier" data-section="6"'},
  {at:1962,src:'metier-13',title:'Vingt-six heures sous terre',text:'En avril 1962, Lucien Leydinger et René Pfeiffer remontent vivants du puits Reumaux.',link:'data-act="story"'},
  {at:1927,src:'W07-05',title:'Le mariage de 1927',text:'Auguste Pieper et Madeleine réunissent la famille.'},
  {at:1866,src:'3-0',title:'Auguste, le plombier',text:'Né à Sarrelouis en 1866, il s’installe à Merlebach en 1903.',link:'data-id="8"'},
  {at:1822,src:'metier-3',title:'Les cloutiers Muller',text:'Pierre, François, puis un autre Pierre, qui finira mineur.',link:'data-dossier="muller"'},
  {at:1787,src:'metier-7',title:'Jean Dor, tisserand de lin',text:'Il naît à Freistroff en 1787.',link:'data-id="76"'},
- {at:1687,src:'metier-18',title:'Mathias Becker',text:'Marchand, il est maire de Saint-Avold en 1687.',link:'data-id="1174"'},
+ {at:1727,src:'metier-18',title:'La boutique de François Mathieu',text:'Toiles, dentelle, clous et pipes en terre, dans le magasin d’un ancien maire de Saint-Avold.',link:'data-dossier="muller" data-section="12"'},
  {at:1620,src:'metier-17',title:'Didier Bonhomme, verrier',text:'Né à Creutzwald en 1620 selon des arbres encore à vérifier.',link:'data-dossier="bonhomme"'}
 ];
 const GROUND='#0a1724',calm=matchMedia('(prefers-reduced-motion:reduce)');

@@ -376,7 +376,7 @@ dossiers.atelier = {
 dossiers.muller = {
   title: 'Les quatorze enfants Muller',
   subtitle: 'Un enfant reconnu au mariage, un père cloutier puis mineur et deux jumeaux nés à douze heures d’intervalle.',
-  ids: [9,18,19,36,37,38,39,72,73,76,77,78,79,157],
+  ids: [9,18,19,36,37,38,39,72,73,76,77,78,79,157,146,292,584,1168,1169],
   sections: [
     ['Pourquoi la table appelle Marie « Jacques »',
      'Le 21 juin 1845 à neuf heures, Victorine Manque donne naissance à un enfant. À dix heures, son mari Jacques Dor, maçon de vingt ans, se présente à la mairie. Dans la table de 1845, on chercherait Marie en vain. Le registre a inscrit un garçon prénommé Jacques. Le tribunal de Sarreguemines ordonne en septembre 1872 de remplacer « masculin » par « féminin » et « Jacques » par « Marie ». La correction est portée en marge le 16 octobre, deux jours avant le mariage de Marie. Elle occupe aussi une place à part dans le registre de 1872, au numéro 34. La table annuelle conserve le premier prénom.',
@@ -413,7 +413,13 @@ dossiers.muller = {
      ['MD15','MD16','MD14','MD7','LEX2','GEO1']],
     ['Chez le maçon, en mai 1880',
      'Au matin du 9 mai, à cinq heures et demie, Nicolas Manck meurt chez Johann Dor, le maçon qui déclare son décès le lendemain. Nicolas est alors pensionné et veuf de Catherine Bour. Le registre donne le nom de sa mère, Anne-Marie Manck. Il laisse celui de son père en suspens.',
-     ['MD9','MD7']]
+     ['MD9','MD7']],
+    ['La boutique de François Mathieu en 1727',
+     'Catherine Mathieu, qui épouse le cloutier Pierre Muller, descend selon la liste familiale d’un marchand de Saint-Avold, François Mathieu. Dans sa thèse sur la ville, Denis Schneider ouvre la porte de la boutique d’un François Mathieu, dont la succession date d’août 1727. On y vend plus de 180 aunes de toile, du lin, du chanvre, des rubans, de la dentelle, des boucles de souliers, une centaine de pipes en terre, de la vaisselle, des outils, quelques épices et des clous par centaines de milliers. L’homme a été maire et prenait à ferme la gabelle du vin, principal impôt de la ville. Il laisse trois maisons à Saint-Avold, une autre à Porcelette avec son pressoir et ses vignes, et aucune dette. Vingt-sept clients lui doivent encore de l’argent, certains depuis 1711. Son fils Nicolas reprend la boutique.',
+     ['SAV2','E']],
+    ['Est-ce le même François ?',
+     'Le nom, la ville, le métier et la charge de maire concordent. L’inventaire de 1727 parle d’une veuve, et la liste fait mourir Catherine Rapp, l’épouse de François, en 1743. La liste place sa charge en 1696, la thèse au début du XVIIIᵉ siècle. Un homonyme reste possible. La thèse nomme un fils, Nicolas, alors que la famille descend de Jean Georges. Le partage de 1727 devrait citer tous les héritiers. Les inventaires après décès de Saint-Avold sont aux Archives de la Moselle, cotes B 6376 à B 6394. Une recherche par mots dans les deux volumes de la thèse n’y retrouve ni Mathias Becker ni Jean Georges Mathieu.',
+     ['SAV2','SAV1','E']],
   ], letters: [5]
 };
 

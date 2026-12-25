@@ -10873,10 +10873,14 @@
 2 GIVN François
 2 SURN MATHIEU
 1 SEX M
+1 DEAT
+2 DATE ABT 1727
 1 FAMS @F584@
-1 NOTE Marchand, maire de la Justice de Saint-Avold et échevin de Justice en 1696.
+1 NOTE Marchand, maire de la Justice de Saint-Avold et échevin de Justice en 1696 selon la liste familiale. Une thèse sur la ville décrit la succession, en août 1727, d’un François Mathieu qui fut l’un de ses plus gros commerçants e
+2 CONC t son maire au début du siècle. Le nom, le métier, la charge et la veuve encore en vie concordent. Les actes restent à lire.
 1 NOTE Liste Muller, numéro d’origine 1680. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+1 SOUR @SSAV2@
 0 @I1169@ INDI
 1 NAME Catherine /RAPP/
 2 GIVN Catherine
@@ -10888,9 +10892,10 @@
 2 DATE 1743
 1 FAMC @F1169@
 1 FAMS @F584@
-1 NOTE Autre graphie RAPPE. Selon la liste, morte à 83 ans dans l’église paroissiale de Saint-Avold.
+1 NOTE Autre graphie RAPPE. Selon la liste, morte à 83 ans dans l’église paroissiale de Saint-Avold. Une veuve de François Mathieu est citée dans la succession de 1727.
 1 NOTE Liste Muller, numéro d’origine 1681. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+1 SOUR @SSAV2@
 0 @I1170@ INDI
 1 NAME Antoine /CHATILLON/
 2 GIVN Antoine
@@ -32738,6 +32743,7 @@
 1 WIFE @I1169@
 1 CHIL @I584@
 1 SOUR @SE@
+1 SOUR @SSAV2@
 0 @F585@ FAM
 1 HUSB @I1170@
 1 CHIL @I585@
@@ -40484,7 +40490,7 @@
 1 TITL Matricula • Duisburg-Hamborn, St. Johann, notice de la paroisse et accès aux registres du diocèse d’Essen
 1 NOTE https://data.matricula-online.eu/en/deutschland/essen/BE-HBStJ/
 0 @SSAV1@ SOUR
-1 TITL Denis Schneider • Saint-Avold aux XVIIIe et XIXe siècles, thèse de 1998, université de Lorraine, à consulter
+1 TITL Denis Schneider • Saint-Avold aux XVIIIe et XIXe siècles, thèse, université de Metz, 1998, première partie
 1 NOTE https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_1.pdf
 0 @SLV1@ SOUR
 1 TITL Livret de famille Pieper–Leydinger • p. 8–9, mariage n° 73/1979 à Freyming-Merlebach et filiation des deux époux
@@ -40510,4 +40516,7 @@
 0 @SLV8@ SOUR
 1 TITL Observatoire royal de Belgique • Dimanche de Pâques, 16 avril 1995
 1 NOTE https://www.astro.oma.be/fr/informations/renseignements/quand-tombe-paques/les-dates-de-paques-de-1583-3000/
+0 @SSAV2@ SOUR
+1 TITL Denis Schneider • La succession de François Mathieu, août 1727, thèse de 1998, pages 351, 352 et 385, vues 39, 40 et 73
+1 NOTE https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=39
 0 TRLR

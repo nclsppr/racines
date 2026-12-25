@@ -730,6 +730,18 @@ Au matin du 9 mai, à cinq heures et demie, Nicolas Manck meurt chez Johann Dor,
 
 Sources · [MD9](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/380) · [MD7](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/856)
 
+### La boutique de François Mathieu en 1727
+
+Catherine Mathieu, qui épouse le cloutier Pierre Muller, descend selon la liste familiale d’un marchand de Saint-Avold, François Mathieu. Dans sa thèse sur la ville, Denis Schneider ouvre la porte de la boutique d’un François Mathieu, dont la succession date d’août 1727. On y vend plus de 180 aunes de toile, du lin, du chanvre, des rubans, de la dentelle, des boucles de souliers, une centaine de pipes en terre, de la vaisselle, des outils, quelques épices et des clous par centaines de milliers. L’homme a été maire et prenait à ferme la gabelle du vin, principal impôt de la ville. Il laisse trois maisons à Saint-Avold, une autre à Porcelette avec son pressoir et ses vignes, et aucune dette. Vingt-sept clients lui doivent encore de l’argent, certains depuis 1711. Son fils Nicolas reprend la boutique.
+
+Sources · [SAV2](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=39) · [E](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md)
+
+### Est-ce le même François ?
+
+Le nom, la ville, le métier et la charge de maire concordent. L’inventaire de 1727 parle d’une veuve, et la liste fait mourir Catherine Rapp, l’épouse de François, en 1743. La liste place sa charge en 1696, la thèse au début du XVIIIᵉ siècle. Un homonyme reste possible. La thèse nomme un fils, Nicolas, alors que la famille descend de Jean Georges. Le partage de 1727 devrait citer tous les héritiers. Les inventaires après décès de Saint-Avold sont aux Archives de la Moselle, cotes B 6376 à B 6394. Une recherche par mots dans les deux volumes de la thèse n’y retrouve ni Mathias Becker ni Jean Georges Mathieu.
+
+Sources · [SAV2](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=39) · [SAV1](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_1.pdf) · [E](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md)
+
 ## [Les enfants de Willy et Yvette](https://racines.pieper.fr/#famille)
 
 Quatre enfants et les foyers des familles Pieper, Mager et Leydinger.
