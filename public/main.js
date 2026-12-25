@@ -38,7 +38,7 @@ const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800,stacked=()=
 let tab=0,mode=0,root=1,selected=1,depth=small()?4:6,pistes=true,hist=[],album=0,archive=0;
 const allowed=id=>id&&(pistes||!uncertain(P[id]));
 function modal(label,content,cls=''){A.className=cls;box.innerHTML=`<div class="mhead line"><h2>${label}</h2><button class="ib" data-act="close" aria-label="Fermer">${ic('x')}</button></div><div class="mbody">${content}</div>`;if(!A.open)A.showModal();A.scrollTop=0;address(null,true)}
-const fact=(ico,k,desc)=>`<div class="fact">${ic(ico)}<div><small>${e(k)}</small><b>${e(desc)}</b></div></div>`;
+const fact=(ico,k,desc,note)=>`<div class="fact">${ic(ico)}<div><small>${e(k)}</small><b>${e(desc)}</b>${note?'<small>'+e(note)+'</small>':''}</div></div>`;
 // The four children come first and on equal footing.
 function kinProfile(){
  $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération 1</div><div class="portrait" style="--tone:#f3cf86">${ic('mark')}</div>
@@ -50,7 +50,7 @@ function kinProfile(){
 function profile(){
  if(selected===1)return kinProfile();
  const p=P[selected],c=Array.from(kids[selected]||[]),spouses=[...new Set(c.flatMap(i=>[P[i].father,P[i].mother].filter(n=>n&&n!==selected)))],pic=pics[selected];
- let details=[p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):'',p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',deathOf(p)):'',p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):'',p.occupation?fact('tool','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('rings','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
+ let details=[p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):'',p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',deathOf(p)):'',p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):'',p.occupation?fact('tool','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('rings','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding,P[i].wedding_comment))].join('');
  $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération${new Set(paths[selected].map(r=>r.length)).size>1?'s':''} ${[...new Set(paths[selected].map(r=>r.length))].sort((a,b)=>a-b).join(' et ')} · Sosa ${selected}</div>
  <div class="portrait" style="--tone:${color[branches[selected]]}">${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
  <h2>${e(p.id===1?short(p):nameOf(p))}</h2><small>${[p.generation<5?rel(p):'',dates(p)].filter(Boolean).join(' · ')}${selected===4?' · dit Willy':selected===5?' · dite Yvette':''}</small></div>

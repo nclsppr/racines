@@ -48,6 +48,31 @@ for(const [a,b] of [[960040,960041],[960073,960082],[960069,960080]]){
  assert(!link.possible);
  assert.equal(entries.filter(x=>x.type==='Mariage'&&x.p.id===a&&x.other?.id===b).length,1);
 }
+for(const id of [72,120,126,204]){
+ selected=id;
+ profile();
+ const child=P[id].child;
+ assert(P[child].wedding_comment && $('#profile').innerHTML.includes(e(P[child].wedding_comment)),id);
+}
+const bernards=expandKin(...passagesDirects.bernardprintz);
+for (const n of [902107,902136,902142,902144]){
+ assert(bernards.includes('data-relative="'+n+'"'));
+ assert(bernards.includes(e(nameOf(relatives[n])+' · '+dates(relatives[n]))));
+}
+assert(disputed.has(72));
+assert.equal(P[60].wedding,'20 novembre 1796 à Riedseltz (Bas-Rhin)');
+assert(P[63].wedding_comment.includes('probable'));
+for(const [a,b] of [[967003,967004],[967017,967015],[967016,967018],[960045,960046],[967030,967029]]){
+ assert.equal(kinship.get(a).get(b).role,'Union');
+}
+for(const [a,b] of [[967017,967018],[967015,967016],[967029,126],[967034,960060],[960046,967031],[967005,120],[967042,15]]){
+ assert(kinship.get(a).get(b).possible);
+}
+assert.equal(relatives[967034].birthName,'GRIMM');
+assert.equal(relatives[960046].born,'1826');
+assert.equal(relatives[967045].born,'août 1891');
+assert.equal(relatives[967003].born,'11 juillet 1800');
+assert.equal(P[60].born,'5 novembre 1801');
 assert.equal(P[185].birth,'21 MAY 1783');
 assert.equal(relatives[960001].born,'19 février 1906');
 assert.equal(relatives[960157].surname,'BINAUD');

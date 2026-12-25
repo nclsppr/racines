@@ -89,12 +89,12 @@ people.extend([
  (960040,14,True,'Eugène Hubert','CROUVOISIER','M',('14 JUN 1905','Juvelize'),('15 AUG 1976',H),'Sergent-chef au 146ᵉ régiment d’infanterie en 1931','CF61 CF60 CJ9 CF4 CF29 CF30 CF31 CF32 CPR1 CPR2 CPR3 CPR4 CPR5 CPR6 CPR7','Eugen Hubert à Juvelize, n° 7. Le prénom Hubert est placé en premier dans l’arbre. De 1931 à 1935, les annonces des naissances d’Odette, André et Liliane Marie Adrienne le situent au 2 bis, rue Gaudrée à Metz. Le prénom Hubert, le grade de sous-officier et l’âge concordent avec la liste du train n° 55. Son décès porte le n° 465.'),
  (960041,960014,False,'Anne Cécile','BERINGER','F',('20 JAN 1906',R),('27 SEP 1996',H),'','CF60 CF61 CF34 CF35 CF32 CF29 CF33','Anna Cäcilia naît à vingt heures. Le lendemain, son père signe la déclaration n° 5. Le mariage n’est pas noté en marge. La table de Riedseltz lui donne le même numéro et la même date qu’à Eugène Hubert Crouvoisier. À Haguenau, son décès porte le n° 606.'),
  (960042,964038,False,'Odette Marie Suzanne','CROUVOISIER','F',('10 NOV 1931','Metz'),('10 OCT 2010','Dauendorf (Bas-Rhin)'),'','CF70 CF4 CF29 CPR1 CPR2 CIN2010','Deux journaux de Metz et la table du 12 novembre donnent Suzanne. Son père, Eugène, est sergent-chef au 146ᵉ régiment d’infanterie. Le fichier des décès écrit Zusane et situe la naissance le 10. Elle a neuf ans et onze jours au passage du train n° 55, comme pourrait l’avoir l’Odette du groupe de Dieuze. Le décès porte le n° 29.'),
- (960043,960015,False,'Aloïs','BERINGER','M',('15 MAY 1869',R),('26 APR 1944',R),'Cultivateur','CF38 CF34 CF37 CF41 CF44 CF45','Né à une heure du matin, déclaré à seize heures par Pierre, lui-même témoin de la naissance précédente. Aloys est dit Ackerer dans la naissance de sa fille en 1906. Le décès est donné par Eva Heimgärtner.'),
- (960044,960018,False,'Thérèse','JUD','F',('7 MAR 1873',R),('6 APR 1953',R),'','CF34 CF37 CF39 CF42 CF44 CF45','Theresia dans son acte de naissance n° 9, Therese dans celui de sa fille Anne. Née à dix heures, déclarée à dix-huit heures. La date de décès vient de la généalogie Heimgärtner.'),
- (960045,None,False,'Pierre','BERINGER','M',('18 DEC 1818',R),None,'Cultivateur','CF38 CF37 CF44','Déjà décédé au mariage de son fils en novembre 1893. À 50 ans, il signe l’acte de naissance de son fils Aloïs et celui du petit Michel Hummel. Sa date de naissance exacte vient du relevé familial.'),
- (960046,960016,True,'Madeleine','HUEBSCH','F',('6 FEB 1826',R),None,'','CF38 CF37 CF44','Le 15 mai 1869, l’acte de naissance d’Aloïs la donne épouse de Pierre Beringer et âgée de 43 ans. Le relevé familial cite également Joseph Martin, mort en 1855.'),
- (960047,None,False,'Jacques Conrad','HUEBSCH','M',('26 NOV 1788',R),None,'','CF37','Père de Madeleine selon le relevé Buckenmeyer. Un lien avec la famille d’Élise Hubsch reste à établir.'),
- (960048,None,False,'Marie Ève','BUCKENMEYER','F',('16 JUN 1795',R),('15 APR 1842',''),'','CF37','Dans la généalogie Buckenmeyer, son mariage avec Jacques Conrad date du 10 juillet 1817.'),
+ (960043,960015,False,'Aloïs','BERINGER','M',('15 MAY 1869',R),('26 APR 1944',R),'Cultivateur','CF38 CF34 CF37 CF41 CF44 CF45 RZT961 RZT639','Né à une heure du matin, déclaré à seize heures par Pierre, lui-même témoin de la naissance précédente. Aloys est dit Ackerer dans la naissance de sa fille en 1906. Le décès est donné par Eva Heimgärtner.'),
+ (960044,960018,False,'Thérèse','JUD','F',('7 MAR 1873',R),('6 APR 1953',R),'','CF34 CF37 CF39 CF42 CF44 CF45 RZT961 RZT669','Theresia dans son acte de naissance n° 9, Therese dans celui de sa fille Anne. Née à dix heures, déclarée à dix-huit heures. La date de décès vient de la généalogie Heimgärtner.'),
+ (960045,None,False,'Pierre','BERINGER','M',('DEC 1818',R),None,'Cultivateur','CF38 CF37 CF44 RZH29 RZT639','Déjà décédé au mariage de son fils en novembre 1893. À 50 ans, il signe l’acte de naissance de son fils Aloïs et celui du petit Michel Hummel. Le relevé Buckenmeyer le fait naître le 18 décembre 1818 et Eva Heimgärtner le 12. Pierre est inscrit Berringer dans le relevé de mariage du 16 avril 1857.'),
+ (960046,960016,True,'Madeleine','HUEBSCH','F',('1826',R),None,'','CF38 CF37 CF44 RZH28 RZT612 RZT639','Le 15 mai 1869, l’acte de naissance d’Aloïs la donne épouse de Pierre Beringer et âgée de 43 ans. Le relevé Buckenmeyer la fait naître le 6 février 1826, Eva Heimgärtner le 2 juin. Les 43 ans déclarés en mai 1869 favorisent février. Au mariage de 1857, le relevé écrit Hübsh. Il faudrait vérifier si la mariée est veuve de Joseph Martin.'),
+ (960047,967515,True,'Jacques Conrad','HUEBSCH','M',('26 NOV 1788',R),('27 JUL 1856',R),'','CF37 RZH26 RZT265','Le relevé donne Jacques au mariage de 1817. Eva Heimgärtner l’appelle Jakob Conrad et fournit la date de décès. Un lien avec la famille d’Élise Hubsch reste à établir.'),
+ (960048,None,False,'Marie Ève','BUCKENMEYER','F',('16 JUN 1795',R),('15 APR 1842',R),'','CF37 RZH27 RZT265','Dans la généalogie Buckenmeyer, son mariage avec Jacques Conrad date du 10 juillet 1817.'),
  (960049,7,True,'Roger Joseph','CROUVOISIER','M',('19 AUG 1924','Seltz (Bas-Rhin)'),('11 JUL 1997','Montauban'),'','CF63 L5 CF4','L’acte de naissance n° 21 à Seltz et le décès n° 530 à Montauban concordent sur la date. La table ne nomme pas les parents. Seltz et Riedseltz sont deux communes distinctes.'),
  (960050,7,True,'Marie-Thérèse Élisabeth','CROUVOISIER','F',('5 MAR 1931',D),('19 APR 2008','Cocheren'),'','L3 L4 L5 CF1 CF4 CF20 CPR8','La table des naissances semble porter le n° 12. Le Messin compte quatorze naissances au premier trimestre. Décès n° 10. Les prénoms, le lieu et l’année concordent avec le résultat de la recherche par parents.'),
  (960051,7,True,'François Laurent','CROUVOISIER','M',('17 NOV 1933',D),('19 DEC 1944','Freistroff (Froistroff dans Mémoire des Hommes)'),'','DEF1 CF2 CF6 CF7 CF8 L3 L5 CPR9 CPR10','La table de Dieuze date l’acte du 17 novembre. Le Messin félicite un garde républicain nommé Crouvoisier le 25 novembre et publie les prénoms de François Laurent le 6 décembre. Victime civile à onze ans, dossier AC 21 P 329660 à Caen. La référence n° 12/1953 à Bouzonville correspond au même nom et au même jour de décès. La filiation reste à vérifier. Aucun de ces relevés ne donne le prénom Sylvain.'),
@@ -109,8 +109,8 @@ people.extend([
 ])
 unions.extend([
  (960014,960043,960044,'15 NOV 1893',R,'CF44 CF45 CF34 CF37 CF41 CF42'),
- (960015,960045,960046,None,None,'CF38 CF37'),
- (960016,960047,960048,'10 JUL 1817','','CF37'),
+ (960015,960045,960046,'16 APR 1857',R,'RZT639 CF38 CF37'),
+ (960016,960047,960048,'10 JUL 1817',R,'RZT265 CF37 RZH26 RZH27'),
  (960017,960059,960058,'26 SEP 1804',PB,'PET3 PET4 PET15 PET18')
 ])
 relations.extend([
@@ -121,10 +121,10 @@ relations.extend([
 ])
 
 people.extend([
- (960060,None,False,'François','JUD','M',('17 OCT 1832',R),('26 FEB 1912',R),'Employé du chemin de fer','CF39 CF43 CF44','Franz dans la naissance de Thérèse en 1873, natif et habitant de Riedseltz, âgé de 40 ans. Eva Heimgärtner le dit poseur de voies et garde-barrière. Les dates viennent de son arbre.'),
- (960061,None,False,'Thérèse','GRIMM','F',('7 APR 1831',''),None,'','CF39 CF43 CF44','L’acte de sa fille la nomme Theresia et la dit âgée de 42 ans. Le nom de famille peut se lire Grim. La date proposée par l’arbre la placerait à un mois de ses 42 ans.')
+ (960060,967514,True,'François','JUD','M',('17 OCT 1832',R),('26 FEB 1912',R),'Employé du chemin de fer','CF39 CF43 CF44 RZT669 RZT268 RZH31','Franz dans la naissance de Thérèse en 1873, natif et habitant de Riedseltz, âgé de 40 ans. Eva Heimgärtner le dit poseur de voies et garde-barrière. Son arbre mentionne le n° 45 de 1832 et situe le mariage au 20 août 1857. Le relevé de la table donne le 30 août.'),
+ (960061,None,False,'Thérèse','GRIMM','F',('7 APR 1831',R),None,'Journalière selon Eva Heimgärtner','CF39 CF43 CF44 RZH30 RZT669','L’acte de sa fille la nomme Theresia et la dit âgée de 42 ans. Le nom de famille peut se lire Grim. Eva Heimgärtner cite l’acte n° 10 de 1831. La date proposée la placerait à un mois de ses 42 ans. Le décès reste à chercher à Ribeauvillé ou à Saint-Jean-de-Bassel.')
 ])
-unions.append((960018,960060,960061,'20 AUG 1857',R,'CF39 CF43'))
+unions.append((960018,960060,960061,'AUG 1857',R,'CF39 CF43 RZT669'))
 
 # Les Beringer de Riedseltz. Réserver les liens directs à ceux que la source énonce.
 SJ='Saint-Jean-de-Bassel'
@@ -164,13 +164,13 @@ people.append((960083,None,False,'Catherine','BOGNER','F',('4 FEB 1909','Ingolsh
 unions.append((960022,960068,960083,'15 MAY 1933','Ingolsheim (Bas-Rhin)','CF47 BER21'))
 
 people.extend([
- (960084,None,False,'André','KOPP','M',None,None,'Cultivateur','CF58 BER23','Andreas dans la déclaration de naissance de son fils en août 1895.'),
- (960085,None,False,'Élisabeth','HÜBSCH','F',None,None,'','CF58 BER23','Mère d’André Joseph Kopp. Sa parenté éventuelle avec Madeleine Hübsch reste à établir.'),
+ (960084,None,False,'André','KOPP','M',None,None,'Cultivateur','CF58 BER23 RZT1005','Andreas dans la déclaration de naissance de son fils en août 1895.'),
+ (960085,None,False,'Élisabeth','HÜBSCH','F',None,None,'','CF58 BER23 RZT1005','Mère d’André Joseph Kopp. Sa parenté éventuelle avec Madeleine Hübsch reste à établir.'),
  (960086,None,False,'Joseph Théodore','KOPP','M',None,None,'Cultivateur','CF59 BER24','Josef Theodor dans la déclaration de naissance de sa fille en mars 1910.'),
  (960087,None,False,'Catherine','KLEIN','F',None,None,'','CF59 BER24','Katharina dans l’acte de naissance de Maria Katharina en 1910.')
 ])
 unions.extend([
- (960023,960084,960085,None,None,'CF58'),
+ (960023,960084,960085,'26 NOV 1894',R,'RZT1005 CF58'),
  (960024,960086,960087,None,None,'CF59')
 ])
 people.extend([
@@ -566,3 +566,158 @@ people.extend([
  (960394, 390, False, 'Jean', 'ENGLER', 'M', None, None, 'Tisserand', 'FK17 FK18', 'Il signe comme témoin au mariage de son frère André en 1777.'),
 ])
 unions.append((960090,960388,960387,'5 FEB 1810','Falck','FK3'))
+
+
+# Riedseltz. Les tables donnent les époux, les arbres proposent les filiations.
+people.extend([
+ (967001,120,True,'Michel','HÜBSCH','M',('9 AUG 1769',R),('20 APR 1833',R),'Cultivateur, identification probable','CH19 RZH1 RZH37','Le frère de Pierre proposé par scmwaltertran aurait 57 ans au mariage de 1827. C’est l’âge de Michel le Vieux, oncle du marié.'),
+ (967002,None,False,'Ève','KOLB','F',('1769',R),('30 JUN 1815',R),'','RZH19 RZH1 RZH18','Mère du Michel marié en 1825 selon scmwaltertran. Une autre Kolb, Marie Ève, épouse en 1827 le Michel né en 1801.'),
+ (967003,967501,True,'Michel','HÜBSCH','M',('11 JUL 1800',R),('11 MAR 1860',R),'','RZT361 H8 RZH18','Époux de Marguerite Kübler. Sa naissance en juillet 1800 le distingue du tisserand marié en 1827. Leurs pères seraient frères.'),
+ (967004,None,False,'Marguerite','KÜBLER','F',('2 FEB 1795',R),('29 JAN 1848',R),'','RZT361 H8 RZH18','Le relevé donne le 9 mai 1825 pour son mariage. Ses dates de naissance et de décès viennent de la généalogie Kolb.'),
+ (967005,None,False,'Catherine','STECKMEYER','F',('17 JAN 1790',R),('30 OCT 1834',R),'','RZT264 RZH17 RZH37','Le relevé de 1814 confirme les noms des époux. Vérifier si Pierre Hubsch est veuf de Madeleine Frison.'),
+ (967006,967503,True,'Jacques','HÜBSCH','M',('16 AUG 1815',R),None,'','RZH14 RZH17','Premier enfant attribué au couple Hübsch et Steckmeyer.'),
+ (967007,967503,True,'Catherine','HÜBSCH','F',('1 JUN 1817',R),('22 NOV 1819',R),'','RZH15 RZH17','Décédée à deux ans selon scmwaltertran. Une autre Catherine est proposée en 1821.'),
+ (967008,967503,True,'Catherine','HÜBSCH','F',('6 APR 1821',R),None,'','RZH16 RZH17','Deuxième Catherine attribuée au même couple. Les deux actes de naissance restent à lire.'),
+ (967009,967503,True,'Odile','HÜBSCH','F',('11 OCT 1828',R),None,'','RZH11 RZT581 RZH17','Les noms des époux et la date du mariage concordent dans la table relevée et dans l’arbre.'),
+ (967010,None,False,'Charles','HEINTZ','M',None,None,'','RZT581 RZH11','Marié à Odile Hübsch le 27 août 1850. Le relevé ne nomme pas ses parents.'),
+ (967011,60,True,'Balthasar','HÜBSCH','M',('9 JUL 1800',R),('10 APR 1883',R),'','RZH6 RZT364 RZH37','Balthazard au relevé de son mariage avec Élisabeth Siegfried.'),
+ (967012,None,False,'Élisabeth','SIEGFRIED','F',('3 JUL 1808',R),('30 MAR 1886',R),'','RZH21 RZT364','Lisabeth dans l’arbre de scmwaltertran. Son mariage du 5 mai 1828 est relevé sous le prénom Elisabeth.'),
+ (967013,60,True,'Jean','HÜBSCH','M',('26 JUN 1803',R),None,'','RZH7 RZT468 RZH37','L’arbre lui attribue le mariage du 12 décembre 1833 avec Anne Marie Lux.'),
+ (967014,None,False,'Anne Marie','LUX','F',('1806',''),('1852',''),'','RZT468 RZH7','Le relevé confirme les noms des époux. Les années de naissance et de décès viennent de scmwaltertran.'),
+ (967015,60,True,'Madeleine','HÜBSCH','F',('10 JUL 1805',R),None,'','RZH8 RZH37 RZT375','Madelaine dans le relevé de 1829. Son frère présumé Pierre aurait épousé la sœur de son mari.'),
+ (967016,60,True,'Pierre','HÜBSCH','M',('2 NOV 1807',R),None,'','RZH9 RZH37 RZT470','Époux d’Anne Marie Kolb. Les deux noces des familles Kolb et Hübsch sont espacées de près de huit ans.'),
+ (967017,967508,True,'Jacques','KOLB','M',('25 MAY 1804',R),None,'','RZH20 RZH23 RZT375','Fils présumé de Jacques Kolb et de Joséphine Jung. À distinguer de l’instituteur, fils de Marguerite Heintz.'),
+ (967018,967508,True,'Anne Marie','KOLB','F',('10 AUG 1809',R),None,'','RZH22 RZH23 RZT470','Son mariage du 10 janvier 1837 tombe dix ans jour pour jour après celui de Michel Hübsch et de Marie Ève Kolb.'),
+ (967019,None,False,'Jacques','KOLB','M',None,('17 JAN 1835',R),'','RZH23 RZT163','L’arbre lui donne deux enfants, Jacques et Anne Marie. Le relevé du 20 pluviôse an XI nomme les époux.'),
+ (967020,None,False,'Joséphine','JUNG','F',('1779',''),None,'','RZH24 RZT163','Le prénom est Josepha dans le relevé du mariage de 1803. La date de naissance vient de scmwaltertran.'),
+ (967021,30,True,'Marguerite','HÜBSCH','F',('31 MAR 1828',R),('30 OCT 1875',R),'','H8 RZH3 RZT540','Épouse de François Joseph Becker selon le relevé. Deux généalogies la rattachent à Michel et Marie Ève.'),
+ (967022,None,False,'François Joseph','BECKER','M',('1811',''),('1856',''),'','RZT540 RZH3 H8','Mariage le 29 mai 1852. Années de naissance et de décès proposées par scmwaltertran.'),
+ (967023,30,True,'Marie Ève','HÜBSCH','F',('10 FEB 1830',R),('18 FEB 1908',R),'','H8 RZH4 RZT699','Épouse de Joseph Stephan. Les deux généalogies donnent les mêmes dates de naissance et de décès.'),
+ (967024,None,False,'Joseph','STEPHAN','M',('1829',''),None,'','RZT699 RZH4 H8','Mariage le 28 mai 1858. Son année de naissance vient de scmwaltertran.'),
+ (967025,30,True,'Jean','HÜBSCH','M',('31 JAN 1835',R),('22 JUN 1915',R),'','H8 RZH5 RZT758','Époux de Catherine Wendecker. La date de décès vient de la généalogie Kolb.'),
+ (967026,None,False,'Catherine','WENDECKER','F',('1839',''),None,'','RZT758 RZH5 H8','Mariage le 5 avril 1866. Son année de naissance vient de scmwaltertran.'),
+ (967027,30,True,'Jacques','HÜBSCH','M',('31 AUG 1839',R),('16 OCT 1912',R),'','H8 RZH35 RZT760','Marié à Thérèse Diebold le 2 octobre 1872. La généalogie Kolb donne la date de décès.'),
+ (967028,None,False,'Thérèse','DIEBOLD','F',('1851',''),None,'','RZT760 RZH35 H8','Le relevé et les deux généalogies concordent sur la date du mariage.'),
+ (967029,63,True,'Marie Anne','KLEIN','F',None,None,'','RZT560 CH15','Son époux pourrait être le gendre de Marie Anne Siegfried, témoin du décès de cette dernière en 1849. Vérifier ses parents dans le mariage de 1843.'),
+ (967030,None,False,'François Charles','FIX','M',None,None,'','RZT560 CH15','Charles Fix, tisserand et gendre de la défunte, déclare en 1849 le décès de Marie Anne Siegfried. Vérifier si François Charles et Charles sont le même homme.'),
+ (967031,None,False,'Joseph','MARTIN','M',('23 JAN 1806',R),('9 JUN 1855',''),'','RZT612 CF37','Époux de Madelaine Hübsch en 1849. La généalogie Buckenmeyer le dit second mari, alors que le mariage avec Pierre Berringer date de 1857. Vérifier si les deux épouses sont la même femme.'),
+ (967032,None,False,'Michel','JUD','M',('3 JUL 1788',R),('17 JAN 1834','Altenstadt (Bas-Rhin)'),'Laboureur selon Eva Heimgärtner','RZT268 RZH31 CF43','Eva Heimgärtner situe le décès à Altenstadt et sa transcription à Riedseltz. Le mariage est relevé à Riedseltz le 15 janvier 1819.'),
+ (967033,None,False,'Marguerite','STEPHAN','F',('10 NOV 1797',R),('12 DEC 1860',R),'Journalière selon Eva Heimgärtner','RZT268 RZH32 CF43','Eva Heimgärtner distingue la publication des bans le 3 janvier des noces du 15 janvier 1819.'),
+ (967034,960018,True,'Rosine','JUD','F',('26 APR 1856',R),None,'','RZH34 RZH30 CF43 RZT669','Née Grimm selon Eva Heimgärtner. Sa note de famille rapporte une reconnaissance par François Jud et Thérèse Grimm au mariage de 1857. L’acte reste à lire.'),
+ (967035,None,False,'Balthasar','HÜBSCH','M',None,None,'','RZH26 RZH28','Père de Jacques Conrad selon Eva Heimgärtner. Le relevé du mariage de 1817 ne précise pas les parents.'),
+ (967036,None,False,'Élisabeth','SCHREINER','F',None,None,'','RZH26 RZH28','Mère de Jacques Conrad selon Eva Heimgärtner.'),
+ (967037,960016,True,'Marguerite','HÜBSCH','F',('30 MAY 1819',R),None,'','CF37 RZT421','La généalogie Buckenmeyer la donne pour sœur de Madeleine. Le relevé confirme le mariage du 27 novembre 1842.'),
+ (967038,None,False,'Joseph','BAUER','M',('ABT 1813',''),('15 DEC 1864',''),'','CF37 RZT421','Époux de Marguerite Hübsch. La généalogie Buckenmeyer situe sa naissance vers 1813.'),
+ (967039,960016,True,'Ève','HÜBSCH','F',('25 SEP 1823',R),None,'','CF37 RZT558','Sœur présumée de Madeleine. Le mariage avec Jacques Fath apparaît dans le relevé de la table décennale.'),
+ (967040,None,False,'Jacques','FATH','M',('9 MAY 1828',R),None,'','CF37 RZT558','Mariage du 27 novembre 1850. La naissance est donnée par la généalogie Buckenmeyer.'),
+ (967041,15,True,'Joseph','HÜBSCH','M',('17 MAY 1880',R),('16 MAY 1960','Hœrdt (Bas-Rhin)'),'','CH2 H8','Les deux généalogies proposent les mêmes dates. Vérifier le mariage avec Marie Monique Schaub à Hagondange, le 10 juin 1910.'),
+ (967042,15,True,'Anne Marie','HÜBSCH','F',('18 MAR 1882',R),('1973',H),'','CH3 H8 RZH25 RZH73','Les arbres proposent le 10 septembre 1912 pour le mariage avec Michel Burkhardt. Le décès du 21 janvier 1973 à Haguenau n’a pas été retrouvé dans le fichier national. L’année et le lieu viennent des arbres.'),
+ (967043,15,True,'Marguerite','HÜBSCH','F',('MAY 1884',R),('26 JAN 1960',''),'','CH4 H8','Le 8 mai pour la généalogie Kolb, le 11 pour Colette Joeckel, qui donne aussi le décès.'),
+ (967044,15,True,'Jacques','HÜBSCH','M',('10 MAR 1890',R),None,'','CH6 H8','Les deux arbres donnent cette date. Une autre naissance sous le même prénom est proposée en 1895.'),
+ (967045,15,True,'Marie Catherine','HÜBSCH','F',('AUG 1891',R),('3 MAY 1954','Saint-Ouen'),'','CH7 H8','Née le 3 ou le 13 août selon les arbres. Ils proposent tous deux le 16 février 1914 pour le mariage avec Guillaume Höschler. Le décès vient de la généalogie Kolb.'),
+ (967046,15,True,'Laurent','HÜBSCH','M',('1 APR 1894',R),('23 DEC 1970','Crosne (Essonne)'),'','H8','La généalogie Kolb situe son mariage avec Alice Germaine Haniel à Paris le 29 mai 1923. Le registre de mariage permettrait de contrôler sa filiation.'),
+ (967047,15,True,'Jacques','HÜBSCH','M',('21 OCT 1895',R),None,'','H8','Seule la généalogie Kolb le cite sous cette date parmi les sources consultées. La naissance et celle de 1890 restent à vérifier séparément.'),
+ (967048,61,True,'Jacques','KOLB','M',('ABT 1806',R),None,'Instituteur à Schœnenbourg en 1834','CH20 H8','L’acte de décès de Marguerite Heintz nomme son fils de 27 ans. Le rattachement à Georges Kolb est proposé par la généalogie Kolb. Aucun rapprochement avec le marié de 1829.'),
+ (967049,127,True,'Jacques','SIEGFRIED','M',('ABT 1789',''),None,'Journalier en 1809','CH18 CH15 RZT195','Âgé de vingt ans lorsqu’il épouse Marguerite Lux. Le mariage mentionne ses parents Jacques et Élisabeth Borst, probablement les mêmes que ceux de Marie Anne.'),
+ (967050,None,False,'Marguerite','LUX','F',None,None,'','CH18 RZT195','Épouse de Jacques Siegfried le 28 juillet 1809 à Riedseltz.'),
+])
+unions.extend([
+ (967501,967001,967002,None,None,'RZH1 RZH19 RZH18'),
+ (967502,967003,967004,'9 MAY 1825',R,'RZT361 H8 RZH18'),
+ (967503,120,967005,'27 JAN 1814',R,'RZT264 RZH17 RZH37'),
+ (967504,967010,967009,'27 AUG 1850',R,'RZT581 RZH11'),
+ (967505,967011,967012,'5 MAY 1828',R,'RZT364 RZH6 RZH21'),
+ (967506,967013,967014,'12 DEC 1833',R,'RZT468 RZH7'),
+ (967507,967017,967015,'18 FEB 1829',R,'RZT375 RZH8 RZH20'),
+ (967508,967019,967020,'9 FEB 1803',R,'RZT163 RZH23 RZH24'),
+ (967509,967016,967018,'10 JAN 1837',R,'RZT470 RZH9 RZH22'),
+ (967510,967022,967021,'29 MAY 1852',R,'RZT540 RZH3 H8'),
+ (967511,967024,967023,'28 MAY 1858',R,'RZT699 RZH4 H8'),
+ (967512,967025,967026,'5 APR 1866',R,'RZT758 RZH5 H8'),
+ (967513,967027,967028,'2 OCT 1872',R,'RZT760 RZH35 H8'),
+ (967514,967032,967033,'15 JAN 1819',R,'RZT268 RZH31 RZH32'),
+ (967515,967035,967036,None,None,'RZH26 RZH28'),
+ (967516,967038,967037,'27 NOV 1842',R,'RZT421 CF37'),
+ (967517,967040,967039,'27 NOV 1850',R,'RZT558 CF37'),
+ (967518,967049,967050,'28 JUL 1809',R,'CH18 RZT195'),
+ (967519,967030,967029,'29 JAN 1843',R,'RZT560 CH15')
+])
+relations.append((120,967005,'Union possible','Union possible','RZT264 RZH17 RZH37'))
+relations.append((960046,967031,'Époux possible','Épouse possible','RZT612 RZT639 CF37'))
+
+
+# Foyers 2153, 2156 et 3121 de Thalexweiler et rapprochements avec l’index de Bous.
+people.extend([
+ (966001,102,True,'Maria','WEIS','F',('27 MAR 1823','Ensdorf (Sarre)'),('28 JAN 1894','Schwarzenholz (Sarre)'),'','RSRT374 RSRT544 RSRMARIA1823 SW11','Le livre de Thalexweiler écrit Weiß. Il nomme Johann Peter et Maria Josephine Jager comme parents. Le rattachement de son frère présumé Peter à ce foyer reste à vérifier.'),
+ (966002,966102,False,'Johann','ROLLAR','M',('26 DEC 1819','Thalexweiler (Sarre)'),('20 MAY 1893','Schwarzenholz (Sarre)'),'Tuilier et journalier','RSRT374 RSRROLLAR','Rollar ou Rollard. Le foyer 2156 distingue le mariage civil à Eppelborn le 12 janvier 1844 du mariage religieux à Hülzweiler le 24 février.'),
+ (966003,None,False,'Nikolaus','ROLLAR','M',('25 MAY 1791','Thalexweiler (Sarre)'),('15 JAN 1854','Thalexweiler (Sarre)'),'Cultivateur et journalier','RSRT374 RSRROLLAR','Le foyer 2153 le dit fils de Johann Rollar et Elisabeth Wagner. Sept enfants y figurent.'),
+ (966004,None,False,'Apollonia','BRUTSCHER','F',('ABT 1797','Weiskirchen (Sarre)'),('2 DEC 1864','Thalexweiler (Sarre)'),'Domestique','RSRT374 RSRROLLAR','La cérémonie religieuse a lieu le 7 janvier 1819 à Thalexweiler. Elle serait la fille de Peter Johann Brutscher et Catharina Muth.'),
+ (966005,205,True,'Anna Maria','JÄGER','F',('1 NOV 1795','Blieskastel (Sarre)'),('13 SEP 1868','Schwalbach (Sarre)'),'','RSRANNA1795 RSRB183 RSRB129 RSRB124 RSR410 RSR411 SW11','Sœur proposée pour Anna Maria Josefine, épouse de Weis. L’index de Bous mentionne aussi une seconde union en 1834 avec Mathias Gärtner.'),
+ (966006,None,False,'Johann Georg','GEBER','M',('21 APR 1782','Derlen (Sarre)'),('2 NOV 1827','Griesborn (Sarre)'),'','RSRGEBER RSRANNA1795 RSRB129 RSRB183','Le même index situe son premier mariage avec Katharina Rupp en 1809 et le second avec Anna Maria Jager en 1826.'),
+ (966007,102,True,'Elisabeth','WEIS','F',('1821',''),None,'','RSRELI1821 RSRB503 RSRB55 SW11','L’index de Bous indique Thalexweiler, la généalogie de go2sellef Schwarzenholz. Les deux donnent Sebastian Bommersbach pour époux. La naissance proposée précède de quatre ans le mariage de ses parents présumés. Vérifier la filiation dans son acte de mariage.'),
+ (966008,None,False,'Sebastian','BOMMERSBACH','M',('19 OCT 1803','Schwarzenholz (Sarre)'),('10 NOV 1861','Gravelotte'),'','RSRBOMMER RSRB55 RSRB503 RSRELI1821','Le relevé de go2sellef donne d’abord Katharina Folz puis Elisabeth Weis pour épouses.')
+])
+unions.extend([
+ (966101,966002,966001,'12 JAN 1844','Eppelborn (Sarre)','RSRT374 RSRROLLAR RSRMARIA1823'),
+ (966102,966003,966004,'31 DEC 1818','Eppelborn (Sarre)','RSRT374'),
+ (966103,966006,966005,'23 MAY 1826','Bous (Sarre)','RSRGEBER RSRANNA1795 RSRB129 RSRB183'),
+ (966104,966008,966007,'28 JUL 1841','Saarwellingen (Sarre)','RSRBOMMER RSRELI1821 RSRB55 RSRB503')
+])
+
+# La famille de Willy Pieper. Les rattachements tirés des arbres restent à vérifier.
+people.extend([
+    (902101, 18, True, 'Madeleine', 'MULLER', 'F', ('21 NOV 1842', 'Saint-Avold'), ('23 SEP 1843', 'Saint-Avold'), '', 'PMH12 M7', 'Madeleine serait morte en septembre 1843, onze mois avant la naissance de son frère présumé Pierre.'),
+    (902102, 18, True, 'Jean', 'MULLER', 'M', ('26 APR 1846', 'Saint-Avold'), ('12 NOV 1846', 'Saint-Avold'), '', 'PMH13 M7', 'Le relevé de Saint-Avold lui donne six mois à son décès.'),
+    (902103, 902102, True, 'Marie Anne', 'NOUSSE', 'F', ('15 JUL 1815', 'Loupershouse'), None, '', 'PMH4 PMH5 PMH6 PMH7 PMH8 MD11', 'Seconde épouse de François Muller, veuf de Catherine Foltz. Jacobs indique le 1er avril 1878 à Merlebach pour son décès. Gengro reprend pour le décès la date et le lieu des noces de 1850. Le registre de Merlebach reste à vérifier.'),
+    (902104, None, False, 'Jean', 'NOUSSE', 'M', ('19 APR 1757', 'Guebenhouse'), ('21 MAR 1833', 'Loupershouse'), 'Manœuvre et charretier', 'PMH7 PMH9 PMH10', 'Veuf d’Anne Marie Becker au mariage avec Anne Portha en octobre 1814.'),
+    (902105, None, False, 'Anne', 'PORTHA', 'F', ('19 DEC 1779', 'Loupershouse'), ('25 FEB 1860', 'Folkling'), '', 'PMH7 PMH9 PMH11', 'Le relevé du mariage emploie la graphie Portha. La filiation de Marie Anne reste à vérifier.'),
+    (902106, 36, True, 'Magdeleine', 'MULLER', 'F', ('22 JUL 1818', 'Saint-Avold'), ('18 SEP 1898', 'Henrichemont, Cher, France'), '', 'PMH14 PMH15 PMH16 M11', 'La transcription de la naissance nomme Pierre, cloutier, et Catherine Mathieu. Les parents auraient donné leur consentement au mariage devant un notaire de Saint-Avold le 18 avril 1843.'),
+    (902107, 36, True, 'Bernard', 'MULLER', 'M', ('29 OCT 1820', 'Saint-Avold'), ('25 AUG 1898', 'Paris'), 'Cloutier', 'PMH17 PMH18 M11', 'Le père et un fils portent le même prénom. Le décès parisien de 1898 est attribué au père, celui de 1891 au fils né en 1858.'),
+    (902108, 36, True, 'Marguerite', 'MULLER', 'F', ('4 SEP 1822', 'Saint-Avold'), None, '', 'PMH21 M11', 'Épouse présumée de Jean Besier. Une autre Marguerite naît dans la famille six ans après elle.'),
+    (902109, 36, True, 'Gaspard', 'MULLER', 'M', ('25 SEP 1824', 'Saint-Avold'), ('11 JUL 1871', 'Saint-Avold'), '', 'PMH23 M11', 'Les deux arbres le placent entre Marguerite et Marie Anne.'),
+    (902110, 36, True, 'Marie Anne', 'MULLER', 'F', ('18 AUG 1826', 'Saint-Avold'), ('23 APR 1893', 'Henrichemont, Cher, France'), '', 'PMH24 PMH25 M11', 'Maria Anne chez Roland Berthe. Elle aurait rejoint sa sœur Magdeleine à Henrichemont.'),
+    (902111, 36, True, 'Marguerite', 'MULLER', 'F', ('4 NOV 1828', 'Saint-Avold'), ('31 OCT 1831', 'Saint-Avold'), '', 'PMH27 M11', 'La plus jeune des deux Marguerite serait morte avant ses trois ans.'),
+    (902112, None, False, 'Étienne Félix', 'GUENIN', 'M', ('21 OCT 1816', 'Henrichemont, Cher, France'), ('17 NOV 1882', 'Henrichemont, Cher, France'), 'Voiturier', 'PMH14 PMH15 PMH16', 'Félix dans les recensements cités par Roland Berthe.'),
+    (902113, None, False, 'Marguerite', 'PRINTZ', 'F', ('17 NOV 1834', 'Saint-Avold'), ('31 JAN 1891', 'Paris'), '', 'PMH19 PMH20', 'Les deux arbres indiquent le 17 novembre 1834 et un mariage à Saint-Avold en 1857.'),
+    (902114, None, False, 'Jean', 'BESIER', 'M', ('15 JUN 1827', 'Saint-Avold'), ('25 JUL 1870', 'Saint-Avold'), 'Maçon', 'PMH21 PMH22', 'Le nom est aussi écrit Bezier. La descendance varie d’un relevé à l’autre.'),
+    (902115, None, False, 'Étienne', 'VIALLARD', 'M', ('23 OCT 1822', 'Saint-Clément, Allier, France'), ('17 JAN 1879', 'Henrichemont, Cher, France'), '', 'PMH24 PMH25 PMH26', 'Également écrit Vialard.'),
+    (902116, 38, True, 'Pierre Louis', 'DOR', 'M', ('25 AUG 1823', 'Hestroff'), None, '', 'PMH28 PMH29 PMH36', 'L’index de mariage n° 1381416 associe Pierre Louis Dor à Marguerite Osbild et cite Jean Dor et Anne Kieffer comme parents. Le jour de naissance vient de l’arbre de bejoke.'),
+    (902117, 38, True, 'Jean Jacques', 'DOR', 'M', ('8 OCT 1830', 'Hestroff'), None, '', 'PMH28 PMH30 PMH33 PMH34 PMH36', 'Sa déclaration d’option du 26 avril 1872 à Verdun donne le 8 octobre. L’arbre de bejoke donne le 7. Barbe Gusse le nomme comme mari. La filiation, absente des options, reste à vérifier.'),
+    (902118, 38, True, 'Jean Pierre', 'DOR', 'M', ('4 MAR 1833', 'Hestroff'), None, '', 'PMH28 PMH31 PMH36', 'L’index des naissances n° 7085987 réunit Jean Pierre Dor et le couple Dor et Kieffer. La date vient de bejoke.'),
+    (902119, 38, True, 'François', 'DOR', 'M', ('1 APR 1835', 'Hestroff'), None, 'Cocher à Paris en 1872', 'PMH28 PMH32 PMH35 PMH36', 'Le 1er juillet 1872, il déclare dans le 9ᵉ arrondissement de Paris habiter au 13 rue Duperré. Son option confirme le jour et le lieu de naissance donnés par bejoke.'),
+    (902120, None, False, 'Barbe', 'GUSSE', 'F', ('1835', 'Metz'), None, '', 'PMH34 PMH33', 'Le 26 avril 1872 à Verdun, Barbe déclare être née à Metz. La fiche semble porter le 5 février, l’index donne le 5 mars. La naissance reste à vérifier. Son mari Jean Jacques Dor l’assiste et signe aussi sa déclaration.'),
+    (902121, 8, True, 'Ludwig', 'PIEPER', 'M', ('12 FEB 1856', 'Sarrelouis (Saarlouis)'), ('12 JAN 1938', 'Sarrelouis (Saarlouis)'), 'Commerçant', 'PMH45 PMH46 PMH48', 'Louis en français. La maison de Sarrelouis donne le nom de Ludwig Pieper et la date de 1885. Le rattachement à la fratrie d’Auguste est proposé par sichel57 et reste à vérifier sur acte.'),
+    (902122, None, False, 'Johanna', 'FUHRMANN', 'F', ('1861', ''), None, '', 'PMH46 PMH47', 'L’arbre de sichel57 la donne pour épouse de Ludwig en 1882. Lieu du mariage à retrouver.'),
+    (902123, 73, True, 'Anne Élisabeth', 'MATHIEU', 'F', ('3 JAN 1775', 'Saint-Avold'), None, '', 'PMH51 PMH38 PMH39', 'Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.'),
+    (902124, 73, True, 'Apolline', 'MATHIEU', 'F', ('10 JAN 1777', 'Saint-Avold'), ('19 MAR 1814', 'Saint-Avold'), '', 'PMH52 PMH38 PMH39', 'Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.'),
+    (902125, 73, True, 'Christian', 'MATHIEU', 'M', ('9 MAR 1779', 'Saint-Avold'), ('3 FEB 1788', 'Saint-Avold'), '', 'PMH53 PMH38 PMH39', 'Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.'),
+    (902126, 73, True, 'Joseph', 'MATHIEU', 'M', ('30 JUN 1781', 'Saint-Avold'), None, '', 'PMH54 PMH38 PMH39', 'Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.'),
+    (902127, 73, True, 'Anne Marie', 'MATHIEU', 'F', ('31 AUG 1783', 'Saint-Avold'), ('30 JUL 1784', 'Saint-Avold'), '', 'PMH55 PMH38 PMH39', 'Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.'),
+    (902128, 73, True, 'Jean Philippe', 'MATHIEU', 'M', ('4 JUN 1785', 'Saint-Avold'), ('2 JUL 1788', 'Saint-Avold'), '', 'PMH56 PMH38 PMH39', 'Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.'),
+    (902129, 902103, True, 'Marie Anne Isabelle', 'GUENIN', 'F', ('22 FEB 1848', 'Henrichemont, Cher, France'), None, '', 'PMH57 PMH14 PMH16', 'Maria dans le relevé du recensement de 1856.'),
+    (902130, 902103, True, 'Catherine Émilienne', 'GUENIN', 'F', ('12 FEB 1850', 'Henrichemont, Cher, France'), ('5 MAR 1916', 'Henrichemont, Cher, France'), '', 'PMH58 PMH14 PMH16', 'Émilienne dans le relevé du recensement de 1856.'),
+    (902131, 902103, True, 'Pauline', 'GUENIN', 'F', ('22 JUN 1852', 'Henrichemont, Cher, France'), None, 'Chemisière', 'PMH59 PMH14 PMH16', 'Pauline figure dans le relevé du recensement de 1856.'),
+    (902132, 902103, True, 'Madeleine Armanda', 'GUENIN', 'F', ('18 NOV 1854', 'Henrichemont, Cher, France'), ('28 NOV 1858', 'Henrichemont, Cher, France'), '', 'PMH60 PMH14 PMH16', 'Amanda dans le relevé du recensement de 1856.'),
+    (902133, 902103, True, 'Étienne Athanase Désiré', 'GUENIN', 'M', ('29 DEC 1857', 'Henrichemont, Cher, France'), ('28 OCT 1894', 'Henrichemont, Cher, France'), 'Tonnelier', 'PMH61 PMH14 PMH16', 'Le prénom Athanase est aussi transcrit Anasthase.'),
+    (902134, 902103, True, 'Félicité Rosalie', 'GUENIN', 'F', ('24 FEB 1860', 'Henrichemont, Cher, France'), ('9 JUL 1935', 'Henrichemont, Cher, France'), '', 'PMH62 PMH14 PMH16', 'Rose dans le relevé du recensement de 1861.'),
+    (902135, 902104, True, 'Marguerite', 'MULLER', 'F', ('3 APR 1857', 'Saint-Avold'), None, '', 'PMH63 PMH17 PMH18', 'L’aînée des deux Marguerite. La seconde naît en 1874.'),
+    (902136, 902104, True, 'Bernard', 'MULLER', 'M', ('18 DEC 1858', 'Saint-Avold'), ('24 DEC 1891', 'Paris'), '', 'PMH64 PMH17 PMH50', 'Son décès à Paris précède de sept ans celui de son père, lui aussi prénommé Bernard.'),
+    (902137, 902104, True, 'Pierre', 'MULLER', 'M', ('11 APR 1861', 'Saint-Avold'), None, '', 'PMH65 PMH17 PMH18', 'Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.'),
+    (902138, 902104, True, 'Anne', 'MULLER', 'F', ('20 MAY 1863', 'Saint-Avold'), None, '', 'PMH66 PMH17 PMH18', 'Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.'),
+    (902139, 902104, True, 'Jean', 'MULLER', 'M', ('6 JUL 1865', 'Saint-Avold'), None, '', 'PMH67 PMH17 PMH18', 'Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.'),
+    (902140, 902104, True, 'Marie Anne', 'MULLER', 'F', ('24 MAR 1867', 'Saint-Avold'), ('12 JAN 1871', 'Saint-Avold'), '', 'PMH68 PMH17 PMH18', 'Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.'),
+    (902141, 902104, True, 'Henry', 'MULLER', 'M', ('13 JAN 1870', 'Saint-Avold'), ('30 NOV 1870', 'Saint-Avold'), '', 'PMH69 PMH17 PMH18', 'Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.'),
+    (902142, 902104, True, 'Marie', 'MULLER', 'F', ('23 JAN 1873', 'Saint-Avold'), ('23 JAN 1873', 'Saint-Avold'), '', 'PMH70 PMH17 PMH18', 'Selon Jacobs, cette première Marie naît et meurt le même jour.'),
+    (902143, 902104, True, 'Marguerite', 'MULLER', 'F', ('13 JAN 1874', 'Saint-Avold'), None, '', 'PMH71 PMH17 PMH18', 'La seconde Marguerite de la fratrie.'),
+    (902144, 902104, True, 'Marie', 'MULLER', 'F', ('10 JUN 1876', 'Saint-Avold'), ('16 AUG 1879', 'Saint-Avold'), '', 'PMH72 PMH17 PMH18', 'Seconde Marie, trois ans après celle de 1873.'),
+])
+unions.extend([
+    (902101, 36, 902103, '7 JAN 1850', 'Loupershouse', 'PMH4 PMH5 PMH6 M7'),
+    (902102, 902104, 902105, '3 OCT 1814', 'Loupershouse', 'PMH9 PMH10 PMH11'),
+    (902103, 902112, 902106, '2 MAY 1843', 'Henrichemont, Cher, France', 'PMH14 PMH15 PMH16'),
+    (902104, 902107, 902113, '27 JAN 1857', 'Saint-Avold', 'PMH17 PMH18 PMH19'),
+    (902105, 902114, 902108, '15 NOV 1854', 'Saint-Avold', 'PMH21 PMH22'),
+    (902106, 902115, 902110, '23 FEB 1856', 'Henrichemont, Cher, France', 'PMH24 PMH25 PMH26'),
+    (902107, 902117, 902120, 'BEF 27 APR 1872', '', 'PMH33 PMH34'),
+    (902108, 902121, 902122, '1882', '', 'PMH46 PMH47'),
+])

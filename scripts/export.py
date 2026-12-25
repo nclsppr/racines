@@ -83,6 +83,19 @@ marriage_refs.update({10:['KG7','KG8','LB1'],21:['KG9','KG10','SF1'],43:['SF2','
  690:['SF10'],692:['SF15','SF16','KG26','KG27'],693:['SF20','SF14'],695:['KG27','KG28'],1382:['SF17','SF18'],1383:['SF28','SF19'],708:['VH10'],709:['VH12','VH13'],710:['VH11','BK1'],1355:['TJ1355','TJ2710'],
  2766:['SF28','SF32','SF37'],2689:['TJ5378','TJ5379'],5532:['SF29','SF33'],11065:['SF29','SF30'],22128:['SF29']})
 marriage_refs.update({337:['KG31','KG32','SFB193','SFK158','SFP60'],693:['SFL16','SFK155','SF20','SF14'],674:['SFB86','SF3600','SF3601'],675:['SFB194','SF3617','SFP62'],1382:['SF17','SFP79','SFL15'],2764:['SFB235','SFL24'],2765:['SFP79'],5530:['SFL32','SFP79','SFP122'],5548:['SFP79','SFP124','SF3620'],11057:['SFL39'],11061:['SFL39','SFSCH9'],22192:['SFL42','SFP80','SF3628'],44385:['SFL47','SFP126']})
+# Les dates des généalogies sarroises restent à vérifier dans les registres.
+for n,p in ppl.items():
+    record='RSR'+str(n)
+    if record in p['sources']:
+        birth_refs[n]=death_refs[n]=[record]
+birth_refs[1388]=['RSRP113','RSR1388']
+birth_refs[3297]=['RSRB290','RSR3297']
+marriage_refs.update({102:['RSRT544','SW10','SW11'],205:['RSR410','RSR411'],411:['RSR822','RSR823'],
+    823:['RSR1646','RSR1647'],412:['RSR824','RSR825'],824:['RSRB247','RSRP75','RSR1648','RSR1649'],
+    1648:['RSRB246','RSRB290','RSR3296','RSR3297'],415:['RSR830','RSR831'],
+    694:['RSR1388','RSR1389','RSRP41','RSRP113'],1389:['RSRP41','RSRB146','SFB270'],
+    1390:['RSR2780','RSR2781','RSRP68','RSRP138'],2780:['RSR5560','RSR5561','RSRP68','SFP35'],
+    685:['RSR1370','RSR1371'],1370:['RSR2740','RSR2741'],2740:['RSR5480','RSR5481']})
 birth_refs.update({196:['SC10'],197:['SC10'],198:['SC12'],199:['SC12']})
 death_refs.update({396:['SC22','SC12'],397:['SC20','SC21','SC12'],11354:['BT8','BT12']})
 marriage_refs.update({98:['SC10','SC11'],99:['SC12','SC13']})
@@ -365,6 +378,10 @@ death_refs.update({188:['ESC7','ESC4'],191:['EYW9','ESC4'],376:['NIE2'],377:['TH
 marriage_refs.update({47:['ESC4','ESC5'],94:['ESC8'],95:['EYW7','ESC4'],754:['KUT3','KUT1']})
 birth_refs.update({6038:['BCH9'],6039:['BCH10','KUT11']})
 death_refs.update({3018:['KUT6','BCH11'],3019:['KUT7','BCH8'],6038:['KUT10','BCH9'],6039:['KUT11','BCH10']})
+marriage_refs.update({60:['RZT32','RZH37'],63:['RZT159','CH13','CH16']})
+birth_refs.update({72:['PMH1','M11'],146:['PMH38','PMH42'],147:['PMH39','PMH41','PMH43']})
+death_refs.update({72:['M11'],146:['PMH38','PMH40'],147:['PMH39','PMH41','PMH43']})
+marriage_refs.update({36:['M11','PMH3','SAVM2','SAVM3'],18:['M7','PMH4','PMH5'],73:['PMH38','PMH39','PMH42'],146:['PMH44']})
 def extra_unions(n):
     for a,b,first,second,ref in parentes.relations:
         if n==a:association(b,first,ref.split())
@@ -502,6 +519,13 @@ for n in sorted(ppl):
     if n==711:event('BAPM','MAR 1707','Ormersviller',['VH15'])
     if n==1419:event('BURI','23 DEC 1737','Volmunster',['VH14'])
     if n in (337,674):event('BAPM',datefr(p['baptism']),p['baptismPlace'],['SFK158'])
+    if n==204:
+        occupation('Instituteur',['RSRT544'],'FROM 17 MAR 1846','Thalexweiler (Sarre)')
+        occupation('Sacristain',['RSRT544'],'FROM 2 APR 1849','Thalexweiler (Sarre)')
+    if n in (830,2780,2781,5560):
+        event('BAPM',datefr(p['baptism']),p['baptismPlace'],['RSR'+str(n)])
+    if n in (830,2778,2779,11121):
+        event('BURI',datefr(p['burial']),p['burialPlace'],['RSR'+str(n)])
     if n==1349:event('BURI',datefr(p['burial']),p['burialPlace'],['SF3601'])
     if n==693:event('BAPM','18 FEB 1720','Völklingen (Sarre)',['SF12'])
     if n in (696,697):
@@ -657,7 +681,8 @@ for n in sorted(ppl):
     if n==36:occupation('Cloutier',['MD2','MD11'])
     if n==38:occupation('Maçon',['MD12','MD2','MD7','MD8'])
     if n in (56,58):occupation('Journalier',['CJ2'],'1896','Donnelay' if n==56 else 'Juvelize')
-    if n==72:occupation('Cloutier',['MD11'])
+    if n==72:occupation('Cloutier',['MD11','PMH1'])
+    if n==146:occupation('Militaire et tailleur d’habits',['E','PMH38','PMH40'])
     if n==76:occupation('Tisserand de lin',['MD8'])
     if n==78:
         occupation('Charpentier',['MD15'],'1816','Merlebach')
@@ -675,7 +700,7 @@ for n in sorted(ppl):
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (51,102,103,204,205,206,207,412,413,356,357,713,714,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,12,13,179,192,358,359,384,716,717,1432,4229,5029) or p.get('epAssumed') or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
+        if n in (51,72,102,103,204,205,206,207,411,412,413,415,823,824,1648,356,357,713,714,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,12,13,179,192,358,359,384,716,717,1432,4229,5029) or p.get('epAssumed') or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
@@ -845,6 +870,12 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not birth) and not death)
+    if i==967034:
+        text_line(1,'NAME',g+' /GRIMM/')
+        raw('2 TYPE birth')
+        text_line(2,'GIVN',g)
+        raw('2 SURN GRIMM')
+        cite(['RZH34','CF43'],2)
     if i==965072:
         text_line(1,'NAME',g+' /KUPPER/')
         raw('2 TYPE birth')
@@ -862,6 +893,15 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
     if i in parentes.baptisms_thalexweiler:event('BAPM',parentes.baptisms_thalexweiler[i],'Thalexweiler (Sarre)',refs)
+    if i in (902117,902119,902120):
+        where,when,record={902117:('Verdun, Meuse, France','26 APR 1872','PMH33'),
+                           902119:('Paris 9ᵉ, France','1 JUL 1872','PMH35'),
+                           902120:('Verdun, Meuse, France','26 APR 1872','PMH34')}[i]
+        raw('1 EVEN')
+        text_line(2,'TYPE','Option pour la nationalité française')
+        raw('2 DATE '+when)
+        text_line(2,'PLAC',where)
+        cite([record],2)
     if i==960245:event('BAPM','11 OCT 1788','Mittersheim',['MIT8'])
     if i==960254:event('BAPM','17 MAY 1701','Kuttolsheim (Bas-Rhin)',['KUT8'])
     if i==960228:event('BAPM','27 JUN 1791','Niederstinzel',['NIE3'])
@@ -1126,6 +1166,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
     raw(f'0 @F{f}@ FAM')
     if dad:raw(f'1 HUSB @I{dad}@')
     if mum:raw(f'1 WIFE @I{mum}@')
+    if f==967503:
+        text_line(1,'NOTE','Le relevé donne les deux époux. Vérifier si Pierre est le veuf de Madeleine Frison avant de réunir les deux foyers.')
     if f==964040:event('MARB','20 JAN 1925','Metz',['CPR15'])
     extra_children(f)
     if when or f in (960081,960082,960083,964025):event('MARR',when,where,ref.split())
@@ -1330,6 +1372,13 @@ assert '2 STAT challenged' not in records['@I370@']
 assert '2 SOUR @SEYW5@' in records['@F185@'] and '2 SOUR @SEYW1@' in records['@F92@']
 assert '2 PLAC Sarreguemines' in records['@F960050@'] and '2 DATE 8 APR 1931' in records['@F960037@']
 assert '1 MARR' not in records['@F13@']
+for n in (205,411,412,415,823,824,1648,678,685,694,1389,1390,2710):
+    assert '2 STAT challenged' in records[f'@I{n}@']
+for n in (204,205):
+    assert {'2 DATE 3 JAN 1797','2 DATE 23 MAY 1802','2 DATE 25 JUL 1800','2 DATE 26 JUL 1801'}.isdisjoint(records[f'@I{n}@'])
+assert '2 DATE 16 MAY 1825' in records['@F102@'] and '1 CHIL @I966001@' in records['@F102@']
+assert '2 DATE 12 JAN 1844' in records['@F966101@']
+assert '1 BURI' in records['@I2779@'] and '1 DEAT' not in records['@I2779@']
 assert '2 SURN WUSSLER' in records['@I27@']
 assert '2 STAT challenged' in records['@I13@']
 assert {'1 HUSB @I1338@','1 CHIL @I669@','1 CHIL @I671@'} <= set(records['@F669@'])
@@ -1377,6 +1426,11 @@ added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
 added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930029))
 added_families+=sum(f'@F{i}@' in records for i in range(930001,930011))
 assert (added_relatives,added_families)==(35,14)
+assert {'1 HUSB @I36@','1 WIFE @I902103@','2 DATE 7 JAN 1850','2 SOUR @SPMH4@'} <= set(records['@F902101@'])
+assert '1 CHIL @I18@' in records['@F18@'] and '1 CHIL @I18@' not in records['@F902101@']
+assert '2 STAT challenged' in records['@I902117@'] and '2 SOUR @SPMH33@' in records['@I902117@']
+assert {'2 SOUR @SPMH1@','2 STAT challenged'} <= set(records['@I72@'])
+assert {'2 DATE 29 APR 1815','2 SOUR @SSAVM2@','2 SOUR @SSAVM3@'} <= set(records['@F36@'])
 added_relatives+=6+len(vallee.people)+len(parentes.people)
 added_families+=3+len(vallee.families)+len(parentes.unions)
 for i,f,doubt,*_ in parentes.people:

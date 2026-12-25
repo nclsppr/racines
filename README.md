@@ -74,9 +74,16 @@ Les [trente dossiers](archives/Familles.md) regroupent les photographies, les m�
 
 - [Le magasin de Willy](https://racines.pieper.fr/#magasin) · [Le mariage de 1952](https://racines.pieper.fr/#mariage) · [Les enfants de Willy et Yvette](https://racines.pieper.fr/#famille) · [Micheline et Albert](https://racines.pieper.fr/#memoire)
 
+## Pistes de recherche
+
+- [Le matricule du cloutier Pierre Muller](https://racines.pieper.fr/#matriculemuller) · [Les deux mariages de François](https://racines.pieper.fr/#loupershouse) · [Deux sœurs à Henrichemont](https://racines.pieper.fr/#henrichemont) · [Les deux Jean Jacques Dor](https://racines.pieper.fr/#deuxdor) · [Les deux Bernard Muller](https://racines.pieper.fr/#bernardprintz) · [Ludwig et Auguste Pieper](https://racines.pieper.fr/#ludwigpieper)
+- [Les noces de Madeleine Hübsch](https://racines.pieper.fr/#madeleinehubsch) · [Les trois Michel](https://racines.pieper.fr/#troismichel) · [Les mariages Kolb](https://racines.pieper.fr/#noceskolb) · [Balthasar Hübsch](https://racines.pieper.fr/#balthasarhubsch) · [Les Siegfrit](https://racines.pieper.fr/#siegfrit)
+- [L’instituteur de Thalexweiler](https://racines.pieper.fr/#instituteurweis) · [Le mariage de Lisdorf](https://racines.pieper.fr/#lisdorfweis) · [Les deux cérémonies de Maria](https://racines.pieper.fr/#mariarollar)
+- [De Laupen à Völklingen](https://racines.pieper.fr/#laupen) · [Trois générations de Klicker](https://racines.pieper.fr/#troisklicker) · [Hans de Sarralbe](https://racines.pieper.fr/#langhans)
+
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 455 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 104 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 477 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 118 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -94,8 +101,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 2442 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1835 personnes, dont 1095 fiches dans l’ascendance et 740 proches, réparties sur 772 familles
+- [Index des 2656 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1973 personnes, dont 1131 fiches dans l’ascendance et 842 proches, réparties sur 821 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
@@ -104,6 +111,6 @@ Les scripts Python utilisent la bibliothèque standard de Python 3.9 ou ultérie
 
 ## Sources
 
-Les fiches distinguent l’état civil, les documents de famille, les témoignages et les arbres publiés. Plusieurs branches restent des pistes. Pour les sources, les précautions de lecture et les licences des bibliothèques, voir « Méthode et crédits » dans le site. Les illustrations de métiers et de paysages sont des scènes imaginées. Les [nouvelles illustrations](archives/Illustrations-metiers.md) concernent la maçonnerie, le travail rural et la couverture. Les [six gravures des bannières](archives/Illustrations-bannieres.md) accompagnent les pages et la fin de la descente. Le [logo](archives/Logo.md) est un R en forme de chêne, avec quatre feuilles et deux racines. Vingt-trois tirages proviennent des documents familiaux. La [photographie du puits Reumaux](https://commons.wikimedia.org/wiki/File:Puits_de_Reumaux.jpg), prise le 3 octobre 2017 par Alain meier, est diffusée au format réduit sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Les photographies du journal restent consultables chez l’éditeur.
+Les fiches distinguent l’état civil, les documents de famille, les témoignages et les arbres publiés. Plusieurs branches restent des pistes. Pour les sources, les précautions de lecture et les licences des bibliothèques, voir « Méthode et crédits » dans le site. Les illustrations de métiers et de paysages sont des scènes imaginées. La [revue des illustrations](archives/Revue-illustrations.md) permet de comparer les 17 scènes reprises et les [versions sauvegardées](backup/README.md). Les [six gravures des bannières](archives/Illustrations-bannieres.md) accompagnent les pages et la fin de la descente. Le [logo](archives/Logo.md) est un R en forme de chêne, avec quatre feuilles et deux racines. Vingt-trois tirages proviennent des documents familiaux. La [photographie du puits Reumaux](https://commons.wikimedia.org/wiki/File:Puits_de_Reumaux.jpg), prise le 3 octobre 2017 par Alain meier, est diffusée au format réduit sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Les photographies du journal restent consultables chez l’éditeur.
 
 Ce dépôt est public. Le site autorise l’indexation par les moteurs de recherche. Le fonds contient des extraits d’état civil. Le livret de famille reste dans les archives personnelles et seules ses informations figurent dans l’arbre. Les copies intégrales et la correspondance originale restent dans les archives personnelles.

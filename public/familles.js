@@ -47,6 +47,15 @@ for(const n of pending){
  }
 }
 const kinSections={
+ enfantsmathieu:[902123,902124,902125,902126,902127,902128],
+ henrichemont:[902106,902112,902110,902115,902129,902130,902131,902132,902133,902134],
+ loupershouse:[902101,902102,902103,902104,902105],
+ deuxdor:[902116,902117,902120,902118,902119],
+ fratriefrancois:[902106,902107,902108,902114,902109,902110,902111],
+ bernardprintz:[902107,902113,902135,902136,902137,902138,902139,902140,902141,902142,902143,902144],
+ ludwigpieper:[902121,902122],
+ balthasarhubsch:[967011,967012,967013,967014],
+ instituteurweis:[966001,966007,966008],mariarollar:[966001,966002,966003,966004],deuxjager:[966005,966006],
  boulangers:[960324,960325,960326,960327,960328,960329,960330,960331,960332,960333,960334,960335,960336,960337,960347,960348,960349,960350],michel:[960351,960352,960353,960354,960355,960356,960357,960358,960359,960360,960338,960339,960340,960341,960342,960343,960344,960345,960346],pachten:[960321,960322,960323],decembre1813:[960320],germinal1801:[960391,960387,960388,960384],dispense1742:[960390,960391],noce1818:[960386,960383],cousinesgaudron:[960161,960021],rosselange:[960361,960364,960320,960362,960368,960373],mangenot:[960382,960373,960378],
  louiseallemagne:[960275],enfantswussler:[940006,940007,940008,940009],
  emmametz:[960279],emmaflaus:[960279,960275,960276],
@@ -81,6 +90,16 @@ const kinSections={
  hubert:[960040,960041],odette:[960089,960042,960049],deuxeugene:[960040,965077],adelejuvelize:[965078],humbertjuvelize:[900101,965079],alphonsejuvelize:[900102,965080],
  ruegaudree:[960040,960042,960132,960133],garderepublicain:[960051],naissancesdieuze:[960050,960052],rolandfreyming:[960054],gendarme:[900102,965080],
  erick:[960005,960007],francoislaurent:[960051],dieuzemarie:[960050],rogerseltz:[960049],
+ madeleinehubsch:[960045,960046,967031],
+ rosinegrimm:[967034,960060,960061,967032,967033],
+ buckenmeyer:[960047,960048,967035,967036,967037,967038,967039,967040],
+ troismichel:[967001,967002,967003,967004],
+ deuxfoyerspierre:[967005,967006,967007,967008,967009,967010],
+ noceskolb:[967017,967015,967016,967018,967019,967020,967048],
+ fratriehubsch:[967021,967022,967023,967024,967025,967026,967027,967028],
+ gendreklein:[967029,967030],
+ hubschaines:[967041,967042],hubschmarguerite:[967043,920006],hubschelisabeth:[920007],hubschlaurent:[967046,967047],hubschjacques:[967044,967045],
+ siegfriedlux:[967049,967050],
  alois:[960043,960045,960046],cheminot:[960044,960060,960061],
  beringer:[960041,960043,960044,960045,960046,960047,960048],
  messidor:[960056,960057],beitz:[960058,960059],
@@ -129,7 +148,12 @@ const kinSections={
 function expandKin(key,i){
  const found=Object.entries(kinSections).find(([name])=>passagesDirects[name][0]===key&&passagesDirects[name][1]===i);
  if(!found)return '';
- return '<div class="kin-jumps">'+found[1].map(n=>`<button class="pill" data-relative="${n}">${ic('people')}${e(nameOf(relatives[n]))}</button>`).join('')+'</div>';
+ const names=found[1].map(n=>nameOf(relatives[n]));
+ return '<div class="kin-jumps">'+found[1].map((n,j)=>{
+  const name=names[j], homonym=names.indexOf(name)!==names.lastIndexOf(name);
+  const label=homonym?[name,dates(relatives[n])].filter(Boolean).join(' · '):name;
+  return `<button class="pill" data-relative="${n}">${ic('people')}${e(label)}</button>`;
+ }).join('')+'</div>';
 }
 const around=p=>'Autour '+ofName(circle(p));
 const kinList=Object.values(relatives).sort((a,b)=>
