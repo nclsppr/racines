@@ -113,6 +113,20 @@ for(const id of [960271,960272]){
 assert.equal(kinship.get(960271).get(960272).role,'Fratrie');
 assert(relativeMatches(['celine','popiela','bros']).some(p=>p.id===960263));
 for(const nom of ['bros','popiela'])assert(relativeMatches(['celine',nom]).some(p=>p.id===960263));
+for(const id of [930010,930011,930012]){
+ assert(!disputed.has(id));
+ for(const parent of [22,23])assert(!kinship.get(id).get(parent).possible);
+}
+assert.equal(kinship.get(960256).get(960257).role,'Union');
+for(const parent of [960273,960274])assert.equal(kinship.get(960025).get(parent).role,'Parents');
+const pagesPresse=Object.values(passagesDirects).filter(([d])=>d==='journaux');
+assert.equal(new Set(pagesPresse.map(([,i])=>i)).size,dossiers.journaux.sections.length);
+const choixPresse=dossiers.journaux.paths.flatMap(([,liens])=>liens.map(([i])=>i));
+assert.equal(new Set(choixPresse).size,dossiers.journaux.sections.length);
+for(const entry of entries.filter(x=>x.dossier==='journaux')){
+ assert(dossiers.journaux.sections[entry.section]);
+ assert(kinName(entry.p.id));
+}
 assert(disputed.has(960256));
 assert.equal(kinship.get(960256).get(960258).possible,true);
 assert(disputed.has(930003));

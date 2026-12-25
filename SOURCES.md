@@ -1833,8 +1833,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BMP15 | [Insee via MatchID • Jean Kupper, né à Merlebach le 26 octobre 1908, décès à Freyming-Merlebach le 25 octobre 1995, n° 317](https://deces.matchid.io/id/nVj8ZtU3Cpxu) | 1 |
 | BMP16 | [Insee via MatchID • Robert Kupper, né le 16 juillet 1936 à Freyming, décès à Fréjus le 2 décembre 2007, n° 810](https://deces.matchid.io/id/0nXuqLatUywp) | 0 |
 | BMP17 | [Limédia • Metzer freies Journal, 10 avril 1934, p. 6 · Freyming, annonce des noces de Jean Kupper et Joséphine Adt](https://kiosque.limedia.fr/ark:/79345/dhs60brd99r4jhf6/p6) | 1 |
-| BMP18 | [AD Moselle • Merlebach, table des naissances, Johann Kupper le 26 octobre 1908 et Julie Kupper le 8 septembre 1905 · 9 NUM /8E462, vue 153, à gauche](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153) | 1 |
-| BMP19 | [AD Moselle • Freyming, table des naissances, Robert Kupper, 16 juillet 1936 · 9 NUM /8E243, vue 357, à droite](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/357) | 0 |
+| BMP18 | [AD Moselle • Merlebach, table des naissances, Johann Kupper le 26 octobre 1908 n° 129 et Julia Kupper le 8 septembre 1905 n° 76 · 9 NUM /8E462, vue 153, à gauche](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153) | 1 |
+| BMP19 | [AD Moselle • Freyming, table des naissances, Robert Kupper, 16 juillet 1936 n° 104 · 9 NUM /8E243, vue 357, à droite](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/357) | 0 |
 | BMP20 | [AD Moselle • Freyming, table des naissances de 1903 à 1912, fin de la lettre K · 9 NUM /8E243, vue 123, à gauche](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/123) | 0 |
 | FOS1 | Témoignage de Nicolas Pieper • Patrick, frère de Chantal, et souvenir des obsèques à Fos-sur-Mer | 3 |
 | LV9 | [Ville de Hombourg-Haut • Histoire de la cité de la Chapelle, à proximité de Freyming-Merlebach](https://www.hombourg-haut.fr/Ma-commune/Histoire.html) | 2 |
@@ -1865,6 +1865,62 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MZ11 | [Geneanet • Philippe Pillet, Marie Marguerite Metzinger et Valentin Feibel, mariés à Saint-Avold le 9 juin 1716](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+margaretha) | 1 |
 | MZ12 | [Geneanet • Philippe Pillet, Margaretha Feibel (Saint-Avold, 1723 − Sarrelouis, 1783) et ses quinze enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=feibel&p=margaretha) | 2 |
 | MZ13 | [Geneanet • Philippe Pillet, Mathias Kreutzer, maître boulanger à Sarrelouis](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=mathias) | 1 |
+| PPM1 | [Limédia • Metzer freies Journal, 11 septembre 1931, p. 4 · exposition artisanale de Merlebach, médaille de bronze de Guillaume Pieper](https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4) | 1 |
+| PPM2 | [Limédia • Metzer freies Journal, 21 avril 1932, p. 7 · offres pour la nouvelle mairie de Merlebach, lot de ferblanterie](https://kiosque.limedia.fr/ark:/79345/d8f7qm2fz88hrx39/p7) | 0 |
+| PPM3 | [Limédia • Metzer freies Journal, 31 décembre 1933, p. 10 · vœux de W. Pieper, ferblantier-installateur de la rue de Forbach](https://kiosque.limedia.fr/ark:/79345/dljgmcqf54bwq0rk/p10) | 1 |
+| PPM4 | [Limédia • Metzer freies Journal, 1ᵉʳ janvier 1935, p. 8 · W. Pieper, ferblantier-installateur à Merlebach](https://kiosque.limedia.fr/ark:/79345/d95d90wkbdgx9420/p8) | 0 |
+| PPM5 | [Limédia • Metzer freies Journal, 18 avril 1937, p. 6 · réouverture de l’atelier, annonce C 494-867 et chronique de Merlebach](https://kiosque.limedia.fr/ark:/79345/d3n1n2pvkks0v72b/p6) | 1 |
+| PPM6 | [Limédia • Le Républicain lorrain, 1ᵉʳ janvier 1938, p. 9 · quincaillerie et ferblanterie de Willy Pieper, rue de Forbach](https://kiosque.limedia.fr/ark:/79345/d5178vm7rjvpv9bk/p9) | 1 |
+| PPM7 | [Limédia • Le Républicain lorrain, 9 février 1939, p. 7 · comité de l’Union des artisans de Merlebach et Freyming](https://kiosque.limedia.fr/ark:/79345/dfn5qqnp1dtswcc9/p7) | 1 |
+| PPM8 | [Limédia • Le Républicain lorrain, 19 juillet 1949, p. 5 · deux apprentis recherchés par Guillaume Pieper, annonce 23-932](https://kiosque.limedia.fr/ark:/79345/dnz00tg7h5b3tf3v/p5) | 1 |
+| PPM9 | [Limédia • Le Républicain lorrain, 20 juillet 1949, p. 5 · seconde parution de l’annonce 23-932](https://kiosque.limedia.fr/ark:/79345/dq51fm2rg6t2vg7h/p5) | 0 |
+| PPM10 | [Limédia • Le Républicain lorrain, 22 juin 1950, p. 8 · G. Pieper recrute trois ouvriers, annonce 23-1470](https://kiosque.limedia.fr/ark:/79345/d42rs9hdchst6z33/p8) | 0 |
+| PPM11 | [Limédia • Le Républicain lorrain, 5 juillet 1951, p. 7 · couvreurs-plombiers au 11, rue de Forbach, annonce 338-674](https://kiosque.limedia.fr/ark:/79345/dg7bk541f1rwcrrb/p7) | 1 |
+| PPM12 | [Limédia • Le Républicain lorrain, 7 juillet 1951, p. 7 · nouvelle parution de l’annonce 338-674 au 11, rue de Forbach](https://kiosque.limedia.fr/ark:/79345/d1n96wbvcc84fsvq/p7) | 0 |
+| PPM13 | [Limédia • Le Républicain lorrain, 5 avril 1953, p. 10 · deux couvreurs et un logement, annonce 371-275](https://kiosque.limedia.fr/ark:/79345/dhx4933qr4bchvw2/p10) | 1 |
+| PPM14 | [Limédia • Le Républicain lorrain, 22 septembre 1954, p. 10 · couverture, charpente et zinguerie chez Guillaume Pieper, annonce 371-1622](https://kiosque.limedia.fr/ark:/79345/dlhqlsb158zmsjk4/p10) | 1 |
+| PPM15 | [Limédia • Le Républicain lorrain, 26 janvier 1955, p. 10 · les métiers du magasin et de l’atelier, annonce 371-57](https://kiosque.limedia.fr/ark:/79345/d75nm26vzr374h63/p10) | 1 |
+| PPM16 | [Limédia • Metzer freies Journal, 23 mars 1933, p. 6 · naissance d’Albert Michel Auguste chez Auguste Pieper, gendre de M. Babilon](https://kiosque.limedia.fr/ark:/79345/dq7msvrrlrbv9rg9/p6) | 0 |
+| PPM17 | [Limédia • Le Républicain lorrain, 28 janvier 1954, p. 2 · faire-part d’Élisabeth Pieper à Merlebach](https://kiosque.limedia.fr/ark:/79345/d2s9q9csb24pqqfx/p2) | 0 |
+| BUC1 | [L’Écho de Cocheren • N° 45, décembre 2022, p. 11 · Lucien Leydinger parmi les défunts de la commune](https://cocheren.fr/wp-content/uploads/2021/09/ECHO-45.pdf#page=11) | 1 |
+| BUC2 | [Vivre à Freyming-Merlebach • N° 68, octobre 2016, p. 10 · Gérard Pieper, 57 ans, 23 août](https://www.freyming-merlebach.fr/view_document.php?id=8#page=10) | 1 |
+| BUC3 | [Vivre à Freyming-Merlebach • N° 81, juin 2021, p. 17 · Albert Pieper, 88 ans, date à comparer avec le décès de Sarreguemines](https://www.freyming-merlebach.fr/view_document.php?id=147#page=17) | 0 |
+| BUC4 | [Vivre à Freyming-Merlebach • N° 90, mai 2024, p. 8 · Monique Suzanne Houdart, veuve Pieper](https://www.freyming-merlebach.fr/view_document.php?id=299#page=8) | 0 |
+| BUC5 | [Vivre à Freyming-Merlebach • N° 87, juin 2023, p. 18 · Herbert Pawlak dans la rubrique des décès](https://www.freyming-merlebach.fr/view_document.php?id=257#page=18) | 0 |
+| MKP1 | [AD Moselle • Freyming, table des naissances, Léon Mank, ajout en rouge du 25 juillet 1917 · 9 NUM /8E243, vue 166](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/166) | 0 |
+| MKP2 | [AD Moselle • Freyming, table des mariages, Jakob Mank, 5 avril 1910, n° 3 · 9 NUM /8E243, vue 133](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/133) | 0 |
+| MKP3 | [AD Moselle • Freyming, table des mariages, Maria Mercier, 5 avril 1910, n° 3 · 9 NUM /8E243, vue 134](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/134) | 0 |
+| MKP4 | [Filae • État civil, relevés associatifs, Léon Mank en 1938, recherche avec Anne Walter, Jacques Mank et Marie Mercier](https://www.filae.com/search?ln=Mank&fn=L%C3%A9on&ffn=Jacques&fln=Mank&sy=1938&ey=1938&yf=5&tab=0&mln=Mercier&mfn=Marie&pln=Walter&pfn=Anne) | 0 |
+| MKP5 | [AD Moselle • Freyming, table des décès, Jacques Mank, 14 novembre 1948, n° 137 · 9 NUM /8E243, vue 520](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/520) | 0 |
+| MKP6 | [Limédia • Le Républicain lorrain, 16 novembre 1948, p. 3 · Freyming, faire-part de Jacques Mank, annonce 2-462](https://kiosque.limedia.fr/ark:/79345/d06swcqqvl7wrxxl/p3.item.r=Mank) | 0 |
+| MKP7 | [Limédia • Le Républicain lorrain, 11 mai 1950, p. 4 · médaille de bronze de la famille française, Marie Mank née Mercier à Freyming](https://kiosque.limedia.fr/ark:/79345/d9vr7379pscv9tg3/p4.item.r=Mank) | 0 |
+| MKP8 | [Limédia • Le Républicain lorrain, 27 juillet 1952, p. 6 · liste des coureurs à Sarreguemines, VCP Freyming, n° 21](https://kiosque.limedia.fr/ark:/79345/dj5j4zbqljrn17rl/p6.item.r=Crouvoisier) | 0 |
+| MKP9 | [Limédia • Le Républicain lorrain, 3 mai 1953, p. 9 · premier Grand Prix du Républicain lorrain à Forbach, n° 72 et carte du parcours](https://kiosque.limedia.fr/ark:/79345/dp2c1c2730cj69gd/p9.item.r=Pigeon) | 0 |
+| MKP10 | [Limédia • Le Républicain lorrain, 5 septembre 1953, p. 6 · premier Grand Prix des Magasins modernes à Sarreguemines, n° 31](https://kiosque.limedia.fr/ark:/79345/dt0fnh8mncbtd6pj/p6.item.r=Crouvoisier) | 0 |
+| MKP11 | [Limédia • Le Républicain lorrain, 25 avril 1954, p. 5 · deuxième Grand Prix de l’Hôtel de Nancy à Morhange, n° 24](https://kiosque.limedia.fr/ark:/79345/d54bldfsscwqlg89/p5.item.r=Crouvoisier) | 0 |
+| MKP12 | [Limédia • Metzer freies Journal, 1ᵉʳ octobre 1938, p. 4 · Freyming, annonce du mariage de Léon Mank, boucher, et d’Anne Marie Welter](https://kiosque.limedia.fr/ark:/79345/dbjlvbg972wqn8h8/p4.item.r=Mank) | 1 |
+| MKP13 | [Limédia • Le Républicain lorrain, 2 octobre 1938, p. 5 · nouvelles de Freyming, Léon Mank et Anne-Marie Welter de Merlebach](https://kiosque.limedia.fr/ark:/79345/dn03fcdkkddn7z25/p5.item.r=Mank) | 1 |
+| MKP14 | [Limédia • Metzer freies Journal, 2 août 1932, p. 5 · Merlebach, mariage du mineur Louis Rinner et de Sophie Walter](https://kiosque.limedia.fr/ark:/79345/dp110mdz84173h41/p5.item.r=Rinner) | 1 |
+| KPF1 | [AD Moselle • Freyming, table des mariages, Joséphine Marie Adt, 19 avril 1934, n° 20 · 9 NUM /8E243, vue 372](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/372) | 0 |
+| KPF2 | [Filae • Relevés associatifs, Jean, Marie et les autres enfants de Nicolas Kupper et Anne Pfeiffer](https://www.filae.com/search?ln=Kupper&ffn=Nicolas&fln=Kupper&mfn=Anne&mln=Pfeiffer) | 3 |
+| KPF3 | [Filae • Relevés associatifs, Jean Kupper né en 1908, mariage, recherche avec les deux parents et Joséphine Marie Adt](https://www.filae.com/search?ln=Kupper&fn=Jean&ffn=Nicolas&fln=Kupper&mfn=Anne&mln=Pfeiffer&pfn=Jos%C3%A9phine+Marie&pln=Adt) | 3 |
+| KPF4 | [Filae • Relevés associatifs, Joséphine Marie Adt, née en 1906 en Allemagne, recherche par conjoint Jean Kupper](https://www.filae.com/search?ln=Adt&fn=Jos%C3%A9phine+Marie&pln=Kupper&pfn=Jean) | 0 |
+| KPF5 | [Filae • Relevés associatifs, Julie Kupper née en 1905, recherche par les parents Nicolas Kupper et Anne Pfeiffer](https://www.filae.com/search?ln=Kupper&fn=Julie&ffn=Nicolas&fln=Kupper&mfn=Anne&mln=Pfeiffer) | 3 |
+| KPF6 | [Filae • Relevés associatifs, Marie Kupper, née en 1899, mariage et décès, recherche avec les parents et Guillaume Breyer](https://www.filae.com/search?ln=Kupper&ffn=Nicolas&fln=Kupper&mfn=Anne&mln=Pfeiffer&pfn=Guillaume&pln=Breyer) | 4 |
+| BRE1 | [AD Moselle • Merlebach, table des décès, Joséphine Marie Breyer, 5 février 1923, n° 7 · 9 NUM /8E462, vue 324](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/324) | 0 |
+| BRE2 | [AD Moselle • Merlebach, table des décès, lettre B, 1933 à 1942 · 9 NUM /8E462, vue 410](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/410) | 1 |
+| BRE3 | [AD Moselle • Merlebach, table des décès, Anne Marie Breyer, 4 mai 1941, n° 41 · 9 NUM /8E462, vue 411](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/411) | 1 |
+| BRE4 | [AD Moselle • Freyming, table des décès, lettre B, 1933 à 1942 · 9 NUM /8E243, vue 395](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/395) | 1 |
+| BRE5 | [AD Moselle • Freyming, table des décès, Elfriede Hildegarde Breyer le 26 février 1938, n° 14 · 9 NUM /8E243, vue 396](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/396) | 1 |
+| KPF7 | [AD Moselle • Merlebach, naissance de Paul Kupper, 6 février 1895, n° 2, à gauche · 9 NUM /462EC9, vue 195](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/195) | 2 |
+| KPF8 | [AD Moselle • Merlebach, naissance de Elisabeth Kupper, 12 décembre 1896, n° 39 et mention de décès, à droite · 9 NUM /462EC9, vue 232](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/232) | 2 |
+| KPF9 | [AD Moselle • Merlebach, naissance de Margaretha Kupper, 20 décembre 1901, n° 35, à droite · 9 NUM /462EC9, vue 40](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/40) | 2 |
+| KPF10 | [AD Moselle • Merlebach, table des naissances de Paul, Elisabeth, Maria et Margaretha Kupper, à droite · 9 NUM /8E462, vue 124](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/124) | 2 |
+| PIS1 | [Sirene • Anne Rose Leydinger épouse Pister, établissement de la rue Nationale à Forbach, SIRET 779 961 614 00020](https://recherche-entreprises.api.gouv.fr/search?q=779961614) | 0 |
+| PIS2 | [Insee • Nomenclature des activités et des produits, 1973, activité 67.01](https://www.insee.fr/fr/information/3582824) | 0 |
+| PIS3 | [Insee • Tableau de la nomenclature 1973–1993, restaurants et cafés-restaurants sans hébergement](https://www.insee.fr/fr/statistiques/fichier/3582824/NAP%201973_1993.xls) | 0 |
+| CEL1 | [Sirene • Céline Popiela (Bros), activité déclarée à compter du 2 janvier 2012](https://recherche-entreprises.api.gouv.fr/search?q=538940354) | 0 |
+| CEL2 | [Medicalib • Céline Popiela, infirmière à Carling](https://www.medicalib.fr/annuaire/celine_popiela_10106640781) | 0 |
 
 ## Pistes annexes
 

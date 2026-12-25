@@ -152,9 +152,9 @@ Sources · LV1 · LV5 · J1 · [B](https://github.com/nclsppr/racines/blob/main/
 
 ### Christiane et André Bros
 
-Christiane Leydinger et André Bros ont trois enfants, Céline Popiela-Bros, Marc Bros et Luc Bros. Céline est mère de deux enfants, Alexis et Clémence. Par leur mère, ils sont les arrière-petits-enfants de Lucien Leydinger et de Liliane Crouvoisier.
+Christiane Leydinger et André Bros ont trois enfants, Céline Popiela-Bros, Marc Bros et Luc Bros. Céline est mère de deux enfants, Alexis et Clémence. Par leur mère, ils sont les arrière-petits-enfants de Lucien Leydinger et de Liliane Crouvoisier. Le répertoire Sirene associe les noms Popiela et Bros à une Céline dont l’activité débute en janvier 2012. L’annuaire professionnel la donne infirmière.
 
-Sources · FAM4 · FAM3 · FAM2
+Sources · FAM4 · FAM3 · FAM2 · [CEL1](https://recherche-entreprises.api.gouv.fr/search?q=538940354) · [CEL2](https://www.medicalib.fr/annuaire/celine_popiela_10106640781)
 
 ### Murielle et Bernard Bon
 
@@ -3186,9 +3186,9 @@ Sources · LV4 · [B](https://github.com/nclsppr/racines/blob/main/archives/fond
 
 ### De la cité La Chapelle à Saint-Maurice
 
-Gérard et Chantal se marient aussi à l’église Notre-Dame de la cité La Chapelle, le 21 juillet 1979. La paroisse de la Nativité à Merlebach inscrit le baptême de Nicolas le 18 octobre 1992, acte n° 88. Elisabeth est baptisée à Saint-Maurice de Freyming-Merlebach le dimanche de Pâques, 16 avril 1995. Son numéro d’acte semble être le 16, mais la signature traverse le dernier chiffre.
+Gérard et Chantal se marient aussi à l’église Notre-Dame de la cité La Chapelle, le 21 juillet 1979. Le cachet de la paroisse de la cité porte le nom de Freyming-Merlebach. La ville voisine de Hombourg-Haut retrace aussi l’histoire de cette cité. La paroisse de la Nativité à Merlebach inscrit le baptême de Nicolas le 18 octobre 1992, acte n° 88. Elisabeth est baptisée à Saint-Maurice de Freyming-Merlebach le dimanche de Pâques, 16 avril 1995. Son numéro d’acte semble être le 16, mais la signature traverse le dernier chiffre.
 
-Sources · LV5 · LV1 · [LV7](https://www.freyming-merlebach.fr/Votre-mairie/Infos-pratiques/Tous-contacts-utiles/Cultes.html) · [LV8](https://www.astro.oma.be/fr/informations/renseignements/quand-tombe-paques/les-dates-de-paques-de-1583-3000/)
+Sources · LV5 · LV1 · [LV7](https://www.freyming-merlebach.fr/Votre-mairie/Infos-pratiques/Tous-contacts-utiles/Cultes.html) · [LV8](https://www.astro.oma.be/fr/informations/renseignements/quand-tombe-paques/les-dates-de-paques-de-1583-3000/) · [LV9](https://www.hombourg-haut.fr/Ma-commune/Histoire.html)
 
 ### Les baptêmes d’Emilie et de Magali
 
@@ -3241,3 +3241,283 @@ Sources · [MZ11](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+
 Les dates de François Metzinger et de sa femme concordent entre l’arbre en ligne et l’étude sur le peintre. Celle-ci ne nomme pourtant ni Marie Marguerite ni Valentin Gout, et parle seulement d’une fille d’échevin. Une notice en anglais appelle la mère Maria Magdalena Valentini, ce qui peut se lire en latin « fille de Valentin ». Un second Valentin Gout, tabellion, c’est-à-dire notaire, apparaît dans un inventaire de février 1720. Son lien avec l’aubergiste n’est pas connu. L’arbre place la naissance de Marie Marguerite à Sarrelouis le 29 novembre 1691, alors que la famille vit à Saint-Avold. Ce baptême et le mariage du 9 juin 1716 à Saint-Avold sont les deux actes à lire en priorité.
 
 Sources · [MZ1](http://shpn.fr/histoire_pays_naborien/metzinger.html) · [MZ2](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois) · [MZ5](https://en.wikipedia.org/wiki/Valentin_Metzinger) · [SAV4](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=234) · [MZ11](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+margaretha)
+
+## [La famille dans les journaux](https://racines.pieper.fr/#journaux)
+
+La cigogne chez les Leydinger, les deux pigeons de Guillaume Breyer et la première médaille de Willy. Les nouvelles de Merlebach et de Freyming, au fil des années.
+
+### La cigogne passe à Merlebach
+
+Le 2 septembre 1936, le Metzer freies Journal raconte en allemand la tournée de la cigogne. Elle a déposé une petite fille chez les Flauder, une autre chez les Thiry et un garçon dans le berceau des Leydinger-Walter. Quatre jours plus tard, la rubrique d’état civil donne les prénoms du garçon. Dans la liste des naissances d’août, le nom de Lucien Armand Leydinger se lit juste avant ceux des deux petites filles. La table de Merlebach donne le 30 août, au n° 116.
+
+Sources · [LMP1](https://kiosque.limedia.fr/ark:/79345/d1jx0206c0mrsrkz/p6.item.r=Leydinger) · [LMP2](https://kiosque.limedia.fr/ark:/79345/ddg9dtkq0w45nx70/p6.item.r=Leydinger) · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+
+### Émile René et Anne Rose dans le journal
+
+Émile René naît à Merlebach le 16 décembre 1931. En janvier, le journal le présente comme le fils d’Émile Leydinger. La mère n’est pas nommée. En mai 1933, la même rubrique donne les deux prénoms d’Anne Rose Leydinger, inscrite le 15 avril à Merlebach. Cette fois, le journal énumère uniquement les enfants. Son avis de décès de 2025 la fait connaître sous le nom d’Anne Rose Pister.
+
+Sources · [LMP3](https://kiosque.limedia.fr/ark:/79345/dprqmnpbrdmh949k/p7.item.r=Leydinger) · [LY7](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/275) · [LMP4](https://kiosque.limedia.fr/ark:/79345/drzlvdm4czhzm14p/p6.item.r=Leydinger) · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [LY9](https://avis-de-deces.pompes-funebres-burkhard.fr/avis-de-deces/anne-rose-pister-forbach-735fd2b5)
+
+### Hildegarde, fille de mineur
+
+La table de Merlebach inscrit Hildegarde Leydinger le 27 octobre 1937. Le 4 novembre, la chronique des naissances lui donne un second prénom, Émilie, et précise le métier de son père Émile Leydinger. Il est mineur. Le journal écrit Hildegard sans e final. La ligne ne donne ni le nom de sa mère ni celui de son futur époux. Le lien avec la famille Carreau reste à vérifier.
+
+Sources · [LMP5](https://kiosque.limedia.fr/ark:/79345/d1s8b1gg698z29fp/p6.item.r=Leydinger) · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [MH10](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Leydinger+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Rose+ln.Walter&qrelatives=List)
+
+### Sept mois pour Hélène
+
+Hélène Leydinger apparaît deux fois dans les chroniques de Merlebach de 1935. En avril, le journal l’inscrit parmi les enfants nés en mars. En décembre, il annonce qu’elle est morte à sept mois. La table des décès donne le 4 novembre, au n° 58. Aucune des deux annonces ne nomme ses parents.
+
+Sources · [LMP6](https://kiosque.limedia.fr/ark:/79345/dnrrj6jptdq009v2/p6.item.r=Leydinger) · [LMP7](https://kiosque.limedia.fr/ark:/79345/d6d8ngg62vjtmtz3/p6.item.r=Leydinger) · [LY3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368) · [LY12](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/420)
+
+### La médaille de Rose, de Merlebach à Freyming
+
+Le 13 août 1938, Le Messin inscrit Rose Walter, épouse d’Émile Leydinger, parmi les mères décorées de la médaille de bronze de la Famille française. Le journal indique Merlebach et six enfants. À Freyming, la commune invite les habitants le dimanche 14 mai 1939 à 11 heures, salle Gabrys, au 36 rue Principale. L’harmonie municipale joue et les classes de filles participent à la fête. Après le discours du maire, Mme Leydinger-Walter figure parmi les mères qui reçoivent le bronze. Deux autres articles donnent le nom du maire de Freyming à cette époque, Jean Muller.
+
+Sources · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) · [LMP8](https://kiosque.limedia.fr/ark:/79345/dj36wl8qkflkbkjl/p5.item.r=Leydinger) · [LMP9](https://kiosque.limedia.fr/ark:/79345/dzfwp4xs5vlhm0tt/p6.item.r=Mutterfest) · [LMP10](https://kiosque.limedia.fr/ark:/79345/dgctz3mjlzqgtvmx/p6.item.r=Leydinger) · [LMP11](https://kiosque.limedia.fr/ark:/79345/dbr2qnzn2c2551h0/p10.item.r=Freyming) · [LMP12](https://kiosque.limedia.fr/ark:/79345/dw4qdm1wk4f53pbb/p6.item.r=Freyming)
+
+### Les fiançailles de Louis et Émilie
+
+Le 2 octobre 1936, la chronique de Freyming annonce les fiançailles de Louis Leydinger avec Émilie Kaczmarek, de Creutzwald. Le 30 octobre, les deux noms apparaissent au n° 47 de la table des mariages de Freyming. Le 4 novembre, le journal de langue allemande publie à son tour la liste des mariages d’octobre. Louis et Émilie y figurent tout à la fin.
+
+Sources · [LMP13](https://kiosque.limedia.fr/ark:/79345/dzwr8p7hbpcc1pkp/p6.item.r=Leydinger) · [LY14](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382) · [LY64](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/380) · [LMP14](https://kiosque.limedia.fr/ark:/79345/d68x85b191vfsxgv/p6.item.r=Leydinger)
+
+### Jacques, machiniste chez de Wendel
+
+En février 1925, Le Messin publie le nom de Jacques Leydinger parmi les ouvriers et employés qui reçoivent la médaille d’honneur. Il est machiniste dans la maison de Wendel et Cie à Moyeuvre-Grande. Treize ans plus tard, Le Républicain lorrain cite un Jacques Leydinger, même métier et même commune, parmi les ouvriers et employés du commerce et de l’industrie décorés de la médaille d’honneur en vermeil. La fiche militaire d’un Jacques Leydinger né en 1876 le situe comme ouvrier à Moyeuvre-Grande. Il pourrait s’agir du même homme. Le journal ne donne pas sa date de naissance.
+
+Sources · [LMP15](https://kiosque.limedia.fr/ark:/79345/d4h9slcrwnlvnn2q/p3.item.r=Leydinger) · [LMP16](https://kiosque.limedia.fr/ark:/79345/dlhqrstzbc03tw08/p7.item.r=Leydinger) · [JFB4](https://nl.geneanet.org/registers/view/297847/157) · [LF2](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/99)
+
+### Aux Gourmands, rue de la Gare
+
+Emma Houllé et Charles Jacques Leydinger se marient à Merlebach en 1931. En novembre 1948, le registre du commerce de Metz inscrit sous le n° 27.598 une boutique de Creutzwald, Aux Gourmands. La propriétaire est Emma Houllé, épouse Leydinger. Au 118 rue de la Gare, elle vend des confiseries, des glaces, des saucissons, des marrons chauds et des fruits.
+
+Sources · [LY13](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) · [LY71](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/306) · [LMP17](https://kiosque.limedia.fr/ark:/79345/dvqc05xxb1vvr0jk/p6.item.r=Leydinger)
+
+### Mathilde à son tour
+
+En décembre 1954, Le Républicain lorrain publie une nouvelle liste de médaillées de bronze de la Famille française. À Freyming, on y lit le nom de Mathilde Bossenmeyer, épouse Leydinger. Le relevé du mariage de 1931 à Oberdorf-Spachbach donne à son mari les prénoms François Adam. La liste de 1954 ne précise pas le nombre de leurs enfants.
+
+Sources · [LY55](https://gedbas.genealogy.net/person/show/1400729737) · [LY58](https://www.geneanet.org/archives/actes/actesenligne/2287940) · [LMP18](https://kiosque.limedia.fr/ark:/79345/dgrc4td1q5gbt3rn/p2.item.r=Leydinger)
+
+### De Bordeaux à Merlebach, deux pigeons en tête
+
+En août 1936, le Metzer freies Journal raconte comment Merlebach a remporté les deux premiers prix d’un concours de pigeons voyageurs. Les deux oiseaux, lâchés à Bordeaux à 750 kilomètres de là selon le journal, appartiennent au même éleveur, désigné par « Breyer Guill. ». En septembre, lors du concours de la société colombophile L’Avenir, c’est un jeune pigeon de Jean Kupper qui arrive le premier à Merlebach. Lâché à Châlons à 8 heures, il est enregistré à 10 h 31. Les deux hommes portent les noms de l’époux et du frère probable de Marie Kupper. Les palmarès ne donnent ni l’âge ni les noms de leurs proches.
+
+Sources · [BMP1](https://kiosque.limedia.fr/ark:/79345/db9btthqtfdgt4sj/p6) · [BMP2](https://kiosque.limedia.fr/ark:/79345/dwhrlw41587pgrjn/p6) · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [BR5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) · [BMP18](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153)
+
+### La bague n° 211 037
+
+Le 10 avril 1937, le journal signale qu’un pigeon voyageur portant cette bague s’est posé chez Guillaume Breyer, au 39, rue Longue à Merlebach. Huit ans plus tôt, le même journal donnait cette adresse pour un M. Kupper. En mars 1929, Le Messin présentait Paul Kupper, président de la nouvelle section locale des anciens combattants d’Orient, au 39, « rue de Long ». Les annonces ne précisent pas si les deux familles ont habité là en même temps.
+
+Sources · [BMP3](https://kiosque.limedia.fr/ark:/79345/djc6df4xjtz44pj6/p6) · [BMP4](https://kiosque.limedia.fr/ark:/79345/df3rp4m5h0jtqlr3/p4) · [BMP5](https://kiosque.limedia.fr/ark:/79345/dm40wx44mjnx8f9w/p5)
+
+### Guillaume, Paul et Jean dans la même association
+
+En février 1937, Guillaume Breyer est assesseur de la section de Merlebach de l’Œuvre des vieux militaires. Paul Kupper la préside et Jean Kupper en est le secrétaire. En janvier 1938, la section se réunit salle François Nivoix. Le journal rapporte que Paul est nommé officier. Jean et Guillaume figurent parmi les membres nommés chevaliers qui reçoivent une médaille et un diplôme. Le journal ne précise pas s’ils sont parents.
+
+Sources · [BMP6](https://kiosque.limedia.fr/ark:/79345/dkxmn61044pz37sn/p7) · [BMP7](https://kiosque.limedia.fr/ark:/79345/dwf2g8dd7p8ncp89/p6)
+
+### À Merlebach, on connaissait Anne pour son art de soigner
+
+Quand Anne Pfeiffer, épouse de Nicolas Kupper, meurt à Merlebach le 17 juillet 1937, le journal de langue allemande rappelle qu’elle venait de Siewiller. Installée depuis longtemps à Merlebach, elle y était estimée pour ses connaissances dans l’art de soigner. Le journal ne lui donne aucun titre médical. Son faire-part indique 64 ans, tandis que les chroniques locales lui en donnent 65. Née le 6 août 1872 selon son mariage, elle aurait fêté ses 65 ans trois semaines plus tard.
+
+Sources · [BMP8](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p3) · [BMP9](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p9) · [BMP10](https://kiosque.limedia.fr/ark:/79345/d6n99w1rcfcb4ccz/p6) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18)
+
+### Deux fils et quatre filles
+
+Les chroniques française et allemande annoncent qu’Anne laisse deux fils et quatre filles, tous adultes. Le faire-part cite son mari Nicolas, puis les enfants sans les nommer. Le relevé d’Édouard Jacobs ne donne qu’un fils, Paul, aux côtés d’Élisabeth, Marie, Marguerite et Julie. Le mariage de Jean Kupper avec Joséphine Marie Adt fournit une piste pour retrouver le second fils. Le lundi 19 juillet, les proches ont rendez-vous à 9 h 30 au 12, rue de Forbach. Le journal du mercredi rapporte qu’une grande partie de la population a assisté aux obsèques.
+
+Sources · [BMP8](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p3) · [BMP9](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p9) · [BMP10](https://kiosque.limedia.fr/ark:/79345/d6n99w1rcfcb4ccz/p6) · [BMP11](https://kiosque.limedia.fr/ark:/79345/dd5bqn28cv706lbc/p6) · [KP12](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=paul) · [KP13](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=elisabeth) · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [KP14](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=marguerite) · [KP15](https://gw.geneanet.org/ejacobs?lang=en&n=kupper&p=julie) · [KPF1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/372) · [KPF3](https://www.filae.com/search?ln=Kupper&fn=Jean&ffn=Nicolas&fln=Kupper&mfn=Anne&mln=Pfeiffer&pfn=Jos%C3%A9phine+Marie&pln=Adt)
+
+### Robert, fils de Jean Kupper
+
+La table des naissances de Freyming inscrit Robert Kupper le 16 juillet 1936. Le 7 août, dans sa chronique des naissances de juillet, le Metzer freies Journal nomme Robert et donne le prénom du père, Jean. La mère n’est pas citée. Le fichier des décès reprend la date de naissance de Robert et situe sa mort à Fréjus le 2 décembre 2007.
+
+Sources · [BMP19](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/357) · [BMP1](https://kiosque.limedia.fr/ark:/79345/db9btthqtfdgt4sj/p6) · [BMP16](https://deces.matchid.io/id/0nXuqLatUywp)
+
+### Deux numéros rue de Forbach
+
+Le 25 mai 1938, le journal rapporte l’agression d’un mineur retraité, Nicolas Kupper, en rentrant chez lui. Il donne le 10, rue de Forbach, à deux numéros de la maison mortuaire d’Anne. Le journal lui attribue 67 ans. Le père de Marie, né le 15 novembre 1871, en avait alors 66. Le prénom, l’ancien métier et la rue rendent le rapprochement plausible, sans suffire à l’établir.
+
+Sources · [BMP12](https://kiosque.limedia.fr/ark:/79345/djz50763fhgthqln/p6) · [BMP8](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p3) · [NK1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/836) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18)
+
+### La quatrième naissance de janvier 1935
+
+Le 12 février, le journal donne les naissances du mois précédent à Merlebach. Catherine Irène Breyer y figure en quatrième position. La table de Merlebach indique précisément le n° 4, à la date du 10 janvier. Le journal complète ainsi le prénom de la table, sans indiquer qui sont ses parents.
+
+Sources · [BMP13](https://kiosque.limedia.fr/ark:/79345/dqfg4zw7dh8nmfx9/p8) · [BR6](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/350)
+
+### De Johann à Jean, un mariage à Freyming
+
+Dans la table de Merlebach, Johann Kupper, né le 26 octobre 1908, figure juste au-dessus de Julie. Le fichier des décès reprend la même date et le même lieu sous le prénom Jean. Il meurt à Freyming-Merlebach le 25 octobre 1995. À Freyming, la table de la même décennie ne donne pas d’autre Johann Kupper. Le 10 avril 1934, la presse annonce les noces de Jean Kupper, employé de bureau à Merlebach, et de Joséphine Adt. À Freyming, les deux époux sont inscrits le 19 avril sous le même numéro, le 20. Le 17 mai, en récapitulant les bans d’avril, le journal donne les deux prénoms de Joséphine Marie et son métier d’employée de maison. Le relevé du mariage situe la naissance de la mariée en Allemagne en 1906.
+
+Sources · [BMP18](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153) · [BMP15](https://deces.matchid.io/id/nVj8ZtU3Cpxu) · [BMP20](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/123) · [BMP17](https://kiosque.limedia.fr/ark:/79345/dhs60brd99r4jhf6/p6) · [LY14](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382) · [BMP14](https://kiosque.limedia.fr/ark:/79345/d9tq09pdmgc74tw4/p6) · [KPF1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/372) · [KPF4](https://www.filae.com/search?ln=Adt&fn=Jos%C3%A9phine+Marie&pln=Kupper&pfn=Jean)
+
+### Jean, mineur à Stiring-Wendel
+
+Le Journal de Forbach parle en mars 1927 d’un Jean Leydinger de vingt-deux ans, originaire de « Marie-aux-Chênes » et en pension à Stiring-Wendel. En juillet, le journal le dit mineur. Johann, le fils de Jean Leydinger et de Marguerite Mohr, est né à Sainte-Marie-aux-Chênes le 9 août 1904. Le lieu et l’âge concordent, mais le journal ne donne ni ses parents ni sa date de naissance. Son père, de la classe 1899, portait le même prénom.
+
+Sources · [JFB1](https://gallica.bnf.fr/ark:/12148/bd6t54545325h/f3.image.r=Leydinger) · [JFB2](https://gallica.bnf.fr/ark:/12148/bd6t545454179/f3.image.r=Leydinger) · [JFB5](https://francearchives.gouv.fr/fr/basedenoms/93a4c0b7f58280b07635f90503c55f7f4e7b30c9) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57)
+
+### Jacques, matricule 654
+
+À Thionville, le registre de la classe 1896 donne à Jacques Leydinger le numéro 654 et le situe au 15ᵉ rang de la liste de Moyeuvre-Grande. Né à Stiring-Wendel le 5 novembre 1876, il est ouvrier. Son père s’appelle Pierre. Pour sa mère, le registre indique Marie Schmitt, alors que l’acte de naissance donne Marguerite. La fiche porte le cachet de réintégration de plein droit dans la nationalité française et la mention de réforme définitive du 16 décembre 1921.
+
+Sources · [JFB3](https://francearchives.gouv.fr/fr/basedenoms/0274ca079e6ef1fb74925a098a2743a6be74e1ba) · [JFB4](https://nl.geneanet.org/registers/view/297847/157) · [LF2](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/99) · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44)
+
+### Les noces d’or de Marie-Claire et Charles
+
+Le 12 octobre 1974, Marie-Claire Pieper épouse Charles Mager. Cinquante ans et huit jours plus tard, la feuille paroissiale annonce leurs noces d’or à l’église de la Nativité de Merlebach, le dimanche 20 octobre 2024 à 9 h 45. Le 17 novembre, à la même heure, la paroisse annonce une intention pour les familles Pieper et Mager.
+
+Sources · [PWR1](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2024-10-05.pdf#page=2) · [PWR2](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2024-11-16.pdf#page=2) · [W01](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w01)
+
+### À Hochwald et à la Nativité
+
+Le dimanche 2 février 2025 à 10 heures, la feuille paroissiale de Saint-Joseph du Hochwald mentionne Herbert Pawlak et la famille Leydinger-Pawlak. Pour le 23 août 2026 à la même heure, la paroisse annonce une intention pour Monique et Albert Pieper à l’église de la Nativité. Ces annonces gardent la trace de la mémoire des familles dans les deux paroisses.
+
+Sources · [PWR3](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2025-01-18-.pdf#page=2) · [PWR4](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2026-08-01.pdf#page=2) · [LY33](https://commune-betting.fr/PDF/planning-vie-paroissiale-10-25.pdf#page=2) · [PP10](https://www.libramemoria.com/defunts/pieper-monique-/03b113f2ec244976af4c7541bfde871f) · [PP9](https://www.libramemoria.com/defunts/pieper-albert-/9bbfb306037e4923bc21e773b443313b)
+
+### À dix-sept ans, le bronze à Merlebach
+
+Du 15 au 24 août 1931, les artisans exposent leurs travaux dans la salle P. Kraemer à Merlebach. Le palmarès, publié le 11 septembre, distingue les apprentis des compagnons et des maîtres. Parmi les apprentis ferblantiers, Guillaume Pieper et Guillaume Seidel, tous deux de Merlebach, obtiennent chacun une médaille de bronze. Willy a alors dix-sept ans. Le journal ne donne pas le nom de son maître d’apprentissage.
+
+Sources · [PPM1](https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4) · [PP1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/212)
+
+### Une offre pour la mairie
+
+En avril 1932, la commune ouvre les offres pour les travaux de la nouvelle mairie. Pour la ferblanterie, la moins chère des quatre propositions publiées s’élève à 1 197,50 francs. Elle porte le nom de Pieper, à Merlebach. Sans prénom, il est difficile de l’attribuer à Willy. Le journal ne dit pas qui a obtenu le chantier.
+
+Sources · [PPM2](https://kiosque.limedia.fr/ark:/79345/d8f7qm2fz88hrx39/p7)
+
+### Les vœux du ferblantier
+
+Le 31 décembre 1933, les commerçants et artisans de Merlebach présentent leurs vœux à leur clientèle dans le journal. Parmi eux, W. Pieper se dit ferblantier-installateur, rue de Forbach. Le même nom, la même adresse et les deux métiers reparaissent le 1ᵉʳ janvier 1935.
+
+Sources · [PPM3](https://kiosque.limedia.fr/ark:/79345/dljgmcqf54bwq0rk/p10) · [PPM4](https://kiosque.limedia.fr/ark:/79345/d95d90wkbdgx9420/p8)
+
+### De retour du service militaire
+
+Le 18 avril 1937, Willy Pieper annonce en allemand aux habitants de Merlebach qu’il a rouvert sa ferblanterie après son service militaire. Il promet un travail rapide et soigné à des prix modestes. La chronique des artisans reprend l’information sur la même page et renvoie à son annonce. Le 1ᵉʳ janvier 1938, son nom figure en toutes lettres au-dessus de la mention « Quincaillerie-Ferblanterie », rue de Forbach. Les ustensiles exposés sur la photo familiale illustrent ce que l’on pouvait y acheter.
+
+Sources · [PPM5](https://kiosque.limedia.fr/ark:/79345/d3n1n2pvkks0v72b/p6) · [PPM6](https://kiosque.limedia.fr/ark:/79345/d5178vm7rjvpv9bk/p9) · [W07](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07)
+
+### Parmi les artisans de Merlebach et Freyming
+
+Le 9 février 1939, Le Républicain lorrain annonce le banquet et le bal annuels de l’Union des artisans de Merlebach et Freyming à l’Hôtel Moderne. Dans la liste du comité, on retrouve « Pieper W. » parmi les assesseurs.
+
+Sources · [PPM7](https://kiosque.limedia.fr/ark:/79345/dfn5qqnp1dtswcc9/p7)
+
+### Deux places d’apprentis
+
+Les 19 et 20 juillet 1949, Guillaume Pieper passe la même annonce pour deux apprentis ferblantiers-installateurs à Merlebach. Son neveu Albert, né en mars 1933, a alors seize ans. La famille se souvient qu’il a appris son métier chez son oncle. L’annonce ne donne ni les noms des jeunes retenus ni la date à laquelle Albert a commencé.
+
+Sources · [PPM8](https://kiosque.limedia.fr/ark:/79345/dnz00tg7h5b3tf3v/p5) · [PPM9](https://kiosque.limedia.fr/ark:/79345/dq51fm2rg6t2vg7h/p5) · [W07](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) · [PP8](https://www.acte-deces.fr/recherche-deces-famille-pieper) · [PPM16](https://kiosque.limedia.fr/ark:/79345/dq7msvrrlrbv9rg9/p6)
+
+### Du 1 au 11, rue de Forbach
+
+En juin 1950, l’entreprise G. Pieper cherche un ferblantier, un couvreur et un manœuvre de seize à dix-huit ans. Le journal imprime le n° 1, rue de Forbach. Les 5 et 7 juillet 1951, l’annonce pour des couvreurs-plombiers donne le n° 11, que l’on retrouve dans les annonces de 1954 et 1955, puis dans le répertoire Sirene. Ces deux numéros ne suffisent pas à établir un déménagement.
+
+Sources · [PPM10](https://kiosque.limedia.fr/ark:/79345/d42rs9hdchst6z33/p8) · [PPM11](https://kiosque.limedia.fr/ark:/79345/dg7bk541f1rwcrrb/p7) · [PPM12](https://kiosque.limedia.fr/ark:/79345/d1n96wbvcc84fsvq/p7) · [PPM14](https://kiosque.limedia.fr/ark:/79345/dlhqlsb158zmsjk4/p10) · [PPM15](https://kiosque.limedia.fr/ark:/79345/d75nm26vzr374h63/p10) · [ENT2](https://recherche-entreprises.api.gouv.fr/search?q=655972875)
+
+### Au comptoir et sur les toits
+
+En avril 1953, Guillaume Pieper propose un logement aux deux couvreurs qu’il recherche. En septembre 1954, il énumère les spécialités de l’entreprise, couverture, charpente et zinguerie, et cherche un apprenti et un jeune manœuvre. Le 26 janvier 1955, une seule annonce réunit les deux côtés de son activité. Il lui faut une apprentie vendeuse, un apprenti ferblantier et un jeune manœuvre.
+
+Sources · [PPM13](https://kiosque.limedia.fr/ark:/79345/dhx4933qr4bchvw2/p10) · [PPM14](https://kiosque.limedia.fr/ark:/79345/dlhqlsb158zmsjk4/p10) · [PPM15](https://kiosque.limedia.fr/ark:/79345/d75nm26vzr374h63/p10)
+
+### La cigogne chez Auguste et Madeleine
+
+Le 23 mars 1933, le journal raconte en allemand que la cigogne vient de passer chez Auguste Pieper. Il annonce les trois prénoms du garçon, Albert, Michel et Auguste. Il présente le père comme le gendre de M. Babilon, employé des chemins de fer. Les tables de Merlebach donnent les prénoms de la mère, Madeleine Catherine, à son mariage avec Auguste en mai 1927.
+
+Sources · [PPM16](https://kiosque.limedia.fr/ark:/79345/dq7msvrrlrbv9rg9/p6) · [PP2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/313) · [PP3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/298) · [W02](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w02)
+
+### Un faire-part signé des sœurs Pieper
+
+À Merlebach, le faire-part d’Élisabeth Pieper annonce son décès le 26 janvier 1954 à quarante-six ans, après une longue maladie. Il invite les proches à se réunir le vendredi 29 janvier à 9 h 30 au 11, rue de Forbach, l’adresse que les annonces de Guillaume donnent aussi pour son entreprise. Le prénom, l’âge et l’adresse concordent avec ce que l’on sait d’Élise, la sœur de Willy. Le faire-part ne nomme pas ses parents.
+
+Sources · [PPM17](https://kiosque.limedia.fr/ark:/79345/d2s9q9csb24pqqfx/p2) · [PPM11](https://kiosque.limedia.fr/ark:/79345/dg7bk541f1rwcrrb/p7) · [PPM14](https://kiosque.limedia.fr/ark:/79345/dlhqlsb158zmsjk4/p10) · [BR9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07)
+
+### Lucien dans L’Écho de Cocheren
+
+En décembre 2022, le bulletin municipal de Cocheren inscrit Lucien Leydinger parmi les défunts de la commune. La date du 2 février et l’âge de 85 ans concordent avec son acte de décès à Sarreguemines. Trois ans plus tôt, la famille avait annoncé à Belle-Roche une messe en souvenir de Patrick, le fils de Lucien et de Liliane.
+
+Sources · [BUC1](https://cocheren.fr/wp-content/uploads/2021/09/ECHO-45.pdf#page=11) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md) · [LY4](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) · FOS1
+
+### Le 23 août dans le bulletin de Freyming-Merlebach
+
+Dans le numéro d’octobre 2016, la Ville mentionne Gérard Pieper, 57 ans, à la date du 23 août. Le livret de famille précise le lieu du décès, Forbach, et le numéro de l’acte, 375.
+
+Sources · [BUC2](https://www.freyming-merlebach.fr/view_document.php?id=8#page=10) · LV2 · [F](https://www.libramemoria.com/defunts/pieper-gerard/81e67f6fbb2c4f71a8bb9e31945afec3)
+
+### Albert et Monique dans les registres et le bulletin
+
+La famille annonce la mort d’Albert Pieper à Sarreguemines le 3 mai 2021. Le relevé de l’Insee donne la même date, acte n° 249. Le bulletin municipal indique le 5 mai. En mai 2024, il cite aussi Monique Suzanne Houdart, veuve Pieper, et lui donne 91 ans. Née le 26 décembre 1933 à Moussy, elle venait de fêter ses 90 ans lorsqu’elle est morte à Forbach le 3 janvier 2024.
+
+Sources · [BUC3](https://www.freyming-merlebach.fr/view_document.php?id=147#page=17) · [PP8](https://www.acte-deces.fr/recherche-deces-famille-pieper) · [PP9](https://www.libramemoria.com/defunts/pieper-albert-/9bbfb306037e4923bc21e773b443313b) · [BUC4](https://www.freyming-merlebach.fr/view_document.php?id=299#page=8) · [PP10](https://www.libramemoria.com/defunts/pieper-monique-/03b113f2ec244976af4c7541bfde871f) · [PP11](https://www.acte-deces.fr/recherche-deces-famille-houdart)
+
+### L’âge d’Herbert Pawlak
+
+Le bulletin de juin 2023 donne 82 ans à Herbert Pawlak. La table des naissances de Merlebach le situe au 18 octobre 1941. À son décès à Saint-Avold, le 29 janvier 2023, il avait donc 81 ans, comme l’indique l’avis qui nomme son épouse Elfriede Leydinger.
+
+Sources · [BUC5](https://www.freyming-merlebach.fr/view_document.php?id=257#page=18) · [LY11](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/375) · [LY10](https://www.acte-deces.fr/recherche-deces-famille-pawlak) · [LY6](https://www.libramemoria.com/defunts/pawlak-herbert/fc9d86cd368745f8a8abbb3d2f0af3bc)
+
+### Les parents de Léon, à l’encre rouge
+
+Dans la table des naissances de Freyming, une main a glissé entre deux lignes le nom de Léon Mank, à la date du 25 juillet 1917. L’ajout en rouge donne aussi les noms de ses parents, Jacques et Marie Mercier. On retrouve leur mariage sept ans plus tôt. En bas de la page de droite, Jakob Mank figure au 5 avril 1910 sous le n° 3. À la page suivante, Maria Mercier porte la même date et le même numéro. En recherchant ces deux parents et Anne Walter dans les relevés de 1938, on retrouve un seul Léon Mank, né en 1917. La table de Merlebach situe le mariage de Léon et Anne au 27 septembre.
+
+Sources · [MKP1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/166) · [MKP2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/133) · [MKP3](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/134) · [MKP4](https://www.filae.com/search?ln=Mank&fn=L%C3%A9on&ffn=Jacques&fln=Mank&sy=1938&ey=1938&yf=5&tab=0&mln=Mercier&mfn=Marie&pln=Walter&pfn=Anne) · [LY68](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/401) · [LY72](https://deces.matchid.io/id/Nx2X-4Q8VHJR)
+
+### Un rendez-vous rue Principale
+
+Jacques Mank meurt à Freyming le 14 novembre 1948, à 64 ans. Pour ses obsèques le 17 novembre, la famille donne rendez-vous à neuf heures et quart au 362, rue Principale. La messe commence un quart d’heure plus tard à l’église de Freyming. Les Walter figurent parmi les sept familles qui signent le faire-part. Le 11 mai 1950, le journal cite Marie Mank, née Mercier, parmi les mères de Freyming décorées de la médaille de bronze de la famille française.
+
+Sources · [MKP5](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/520) · [MKP6](https://kiosque.limedia.fr/ark:/79345/d06swcqqvl7wrxxl/p3.item.r=Mank) · [MKP7](https://kiosque.limedia.fr/ark:/79345/d9vr7379pscv9tg3/p4.item.r=Mank)
+
+### Un Crouvoisier au Vélo-Club Pigeon de Freyming
+
+Le 3 mai 1953, le départ du premier Grand Prix du Républicain lorrain est prévu à quatorze heures devant la mairie de Forbach. Au-dessus de la carte du parcours, la liste des engagés du Vélo-Club Pigeon de Freyming porte au n° 72 le nom de « Crouvoisier B. ». On lit la même initiale à Sarreguemines en juillet 1952 et en septembre 1953, puis à Morhange en avril 1954. Bernard René Crouvoisier, né à Dieuze en 1936, aurait eu seize à dix-huit ans pendant ces trois saisons. Le prénom du coureur reste à vérifier.
+
+Sources · [MKP8](https://kiosque.limedia.fr/ark:/79345/dj5j4zbqljrn17rl/p6.item.r=Crouvoisier) · [MKP9](https://kiosque.limedia.fr/ark:/79345/dp2c1c2730cj69gd/p9.item.r=Pigeon) · [MKP10](https://kiosque.limedia.fr/ark:/79345/dt0fnh8mncbtd6pj/p6.item.r=Crouvoisier) · [MKP11](https://kiosque.limedia.fr/ark:/79345/d54bldfsscwqlg89/p5.item.r=Crouvoisier) · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CF5](https://www.libramemoria.com/defunts/crouvoisier-bernard/fc30e675c0824543a980979cb00836fc)
+
+### Léon Mank, boucher à l’époque de son mariage
+
+Le 1ᵉʳ octobre 1938, la chronique de Freyming annonce en allemand que Léon Mank et Anne Marie de Merlebach vont passer devant l’autel. Le lendemain, l’édition française reprend la nouvelle. On apprend que Léon est boucher, « Metzger » en allemand. Les deux éditions écrivent Welter. La table de Merlebach donne Walter et date le mariage civil du 27 septembre, quelques jours avant l’annonce. Les deux articles ne précisent pas la date de la cérémonie religieuse.
+
+Sources · [MKP12](https://kiosque.limedia.fr/ark:/79345/dbjlvbg972wqn8h8/p4.item.r=Mank) · [MKP13](https://kiosque.limedia.fr/ark:/79345/dn03fcdkkddn7z25/p5.item.r=Mank) · [LY68](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/401) · [FI10](https://www.filae.com/search?ln=Walter&pln=Mank) · [FI11](https://www.filae.com/search?ln=Mank&pln=Walter)
+
+### Louis Rinner, mineur à son mariage
+
+À Merlebach, le mariage de Sophie Walter ouvre la liste des unions célébrées entre le 25 juin et le 25 juillet 1932. Le journal du 2 août nomme son époux Louis Rinner et précise son métier, « Bergmann », mineur. La table des mariages permet de retrouver le jour de la cérémonie, le 2 juillet, sous le n° 33. Pour vérifier si Sophie était la sœur de Rose, il reste à comparer les noms des parents dans les deux actes de mariage.
+
+Sources · [MKP14](https://kiosque.limedia.fr/ark:/79345/dp110mdz84173h41/p5.item.r=Rinner) · [LY42](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/319) · [LY43](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/314) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [FI9](https://www.filae.com/search?ln=Walter&pln=Rinner) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2)
+
+### Les quatre premières signatures de Nicolas
+
+À chaque naissance, Nicolas Kupper, mineur à Merlebach, se présente à l’état civil et signe sa déclaration. Paul est né le 6 février 1895, Élisabeth le 12 décembre 1896, Marie le 14 mai 1899 et Marguerite le 20 décembre 1901. Les quatre actes nomment leur mère Anne, dont le nom s’écrit aussi Pfeifer. Les prénoms de Marie et de Marguerite sont inscrits en allemand, Maria et Margaretha. En marge de l’acte d’Élisabeth figure son décès à Merlebach le 2 mai 1968.
+
+Sources · [KPF7](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/195) · [KPF8](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/232) · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) · [KPF9](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/40) · [KPF10](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/124)
+
+### Jean serait le sixième enfant
+
+La table de Merlebach donne encore Julia, le 8 septembre 1905, n° 76, et Johann, le 26 octobre 1908, n° 129. Avec Nicolas Kupper et Anne Pfeiffer comme parents, les relevés associatifs retrouvent Julie et Jean aux bonnes années. En ajoutant le nom de l’épouse de Jean, Joséphine Marie Adt, il ne reste qu’un mariage. La même recherche pour Marie avec Guillaume Breyer retrouve une naissance en 1899 dans deux relevés. Les six enfants correspondent aux deux fils et quatre filles annoncés en 1937. Les filiations de Julie et de Jean restent à lire dans les actes.
+
+Sources · [BMP18](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153) · [KPF2](https://www.filae.com/search?ln=Kupper&ffn=Nicolas&fln=Kupper&mfn=Anne&mln=Pfeiffer) · [KPF3](https://www.filae.com/search?ln=Kupper&fn=Jean&ffn=Nicolas&fln=Kupper&mfn=Anne&mln=Pfeiffer&pfn=Jos%C3%A9phine+Marie&pln=Adt) · [KPF5](https://www.filae.com/search?ln=Kupper&fn=Julie&ffn=Nicolas&fln=Kupper&mfn=Anne&mln=Pfeiffer) · [KPF6](https://www.filae.com/search?ln=Kupper&ffn=Nicolas&fln=Kupper&mfn=Anne&mln=Pfeiffer&pfn=Guillaume&pln=Breyer) · [KPF1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/372) · [LY14](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/382) · [BMP9](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p9)
+
+### Marie et Joséphine Marie Breyer
+
+Le 3 avril 1921, une Marie Breyer est inscrite à Merlebach sous le n° 51. La recherche par les parents Guillaume Breyer et Marie Kupper retrouve une naissance cette année-là. Le 5 février 1923, la table des décès donne Joséphine Marie Breyer, n° 7. S’agit-il de la même enfant ? La table ne donne ni l’âge ni les parents de la défunte. Les deux actes permettraient de comparer les prénoms et les filiations.
+
+Sources · [BR16](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/196) · [FI3](https://www.filae.com/search?ln=Breyer&ffn=Guillaume&fln=Breyer&mfn=Marie&mln=Kupper) · [BRE1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/324)
+
+### Où est mort Guillaume Breyer ?
+
+Une piste sur MyHeritage situe son décès en 1940. Dans les deux tables consultées pour la période de 1933 à 1942, on trouve notamment Anne Marie Breyer à Merlebach en 1941 et Elfriede Hildegarde Breyer à Freyming en 1938. Dans ces deux communes, aucune ligne ne donne Guillaume ou Wilhelm Breyer. La date de 1940 et le lieu de son décès restent à établir.
+
+Sources · [MH8](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Guillaume+fnmo.1+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) · [BRE2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/410) · [BRE3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/411) · [BRE4](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/395) · [BRE5](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/396)
+
+### Anne Rose, rue Nationale à Forbach
+
+Dans le répertoire Sirene, une entreprise au nom de Leydinger est enregistrée avec les mentions Anne Rose et épouse Pister. Son établissement se trouvait rue Nationale à Forbach. Le code d’activité 67.01 désignait les restaurants et cafés-restaurants sans hébergement. Le répertoire donne le 25 décembre 1984 comme date de fermeture administrative. L’enseigne reste à retrouver.
+
+Sources · [PIS1](https://recherche-entreprises.api.gouv.fr/search?q=779961614) · [PIS2](https://www.insee.fr/fr/information/3582824) · [PIS3](https://www.insee.fr/fr/statistiques/fichier/3582824/NAP%201973_1993.xls) · [LY9](https://avis-de-deces.pompes-funebres-burkhard.fr/avis-de-deces/anne-rose-pister-forbach-735fd2b5) · [LY51](https://www.libramemoria.com/defunts/pister-robert/6a007a4cdbb149f789770c14624196fd)

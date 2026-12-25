@@ -47,6 +47,8 @@ for(const n of pending){
  }
 }
 const kinSections={
+ journalrene:[960038,930004],hildegarde:[960255],fiancailles:[960004,960028],machiniste:[960016],gourmands:[960027,960001],mathildefreyming:[960012],pigeons:[960256],ruelongue:[930010],chevaliers:[930010,960256],sixkupper:[930010,930011,930012,930013,960256],robertkupper:[960256,960258],jeankupper:[960256,960257],jeanmineur:[940010],jacquesmatricule:[960016],nocesor:[910003,910004],messes:[930007,901009,901011],
+ deuxapprentis:[901009],albertmichel:[901002,901007,901009],elisepieper:[901005],bulletinalbert:[901009,901011],bulletinherbert:[930007],parentsmank:[960025,960273,960274],mercier:[960273,960274],velo:[960053],boucher:[960025,940008],rinnerjournal:[960026,940006],signatureskupper:[930010,930011,930012],dernierkupper:[930013,960256],restaurant:[930004,930005],
  grandcerf:[960313,960314,960315,960316],charrue:[960301,960302,960303,960304,960305,960306,960307,960308,960309,960310,960311,960312],metzinger:[960306],melling:[960301],
  bros:[960260,960262,960263,960264,960265,960271,960272],bon:[960261,960266,960267],emmanuel:[960259,960268,960269,960270],
  elisabethemilie:[900011,900001],magali:[900021],nativite:[900011],baptemespieper:[900001,900021],
@@ -224,5 +226,9 @@ for(const f of entourage.families){
   // Le lien de la chronologie doit alors ouvrir la fiche du proche.
   addWedding(...(P[f.adults[0]]?[...f.adults].reverse():f.adults).map(kinName),f.wedding);
 }
+entries.push(
+ {p:relatives[960027],dt:'12 février 1949',type:'Commerce',loc:'Parution de l’inscription d’Aux Gourmands · Creutzwald',dossier:'journaux',section:7},
+ {p:relatives[930004],dt:'25 décembre 1984',type:'Entreprise',loc:'Fermeture administrative · Restauration à Forbach',dossier:'journaux',section:45}
+);
 entries.sort((a,b)=>sortD(b.dt)-sortD(a.dt));
 for(const t of Object.values(towns))t.events.sort((a,b)=>sortD(b[2]||'')-sortD(a[2]||''));

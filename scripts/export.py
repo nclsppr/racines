@@ -216,22 +216,22 @@ assert aschild[14] == 14 and 14 in links[28,29]
 pieper = [
     (901001,'Marie Marguerite','PIEPER','F','10 DEC 1901','Sarreguemines','','','C D BR9',
      'Dite Maria, épouse de Karl Bechtel. Une légende la situe devant le magasin de son frère Willy.'),
-    (901002,'Pierre Auguste','PIEPER','M','23 JAN 1903','Sarrelouis (Saarlouis)','7 JUL 1990','Freyming-Merlebach','C D PP8 PP2',
+    (901002,'Pierre Auguste','PIEPER','M','23 JAN 1903','Sarrelouis (Saarlouis)','7 JUL 1990','Freyming-Merlebach','C D PP8 PP2 PPM16',
      'Dit Auguste. Le relevé du décès indique l’Allemagne, le tableau familial précise Sarrelouis.'),
     (901003,'Frédéric','PIEPER','M','23 JAN 1903','Sarrelouis (Saarlouis)','23 JAN 1903','Sarrelouis (Saarlouis)','C D',
      'Jumeau mort-né de Pierre Auguste. Prénom de mémoire familiale. Le tableau simplifié précise qu’il n’avait pas reçu de prénom à la naissance.'),
     (901004,'Pauline Marie','PIEPER','F','OCT 1905','Merlebach','5 OCT 1997','Freyming-Merlebach','C D PP8',
      'Dite Paula, épouse de Jacob Kreuz. Le relevé du décès donne une naissance le 9, les tableaux familiaux le 7.'),
-    (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','','','C D','Dite Élise.'),
+    (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','','','C D PPM17','Dite Élise. Le décès d’une Élisabeth Pieper à 46 ans en 1954 est une piste à vérifier.'),
     (901006,'Paula Jeanne','PIEPER','F','22 SEP 1917','Merlebach','16 FEB 2006','Freyming-Merlebach','C D PP8',
      'Dite Jeanne ou Jeannelé. Les enfants du premier mariage de son époux ne sont pas inscrits comme ses enfants.'),
-    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','','21 FEB 1983','','BR9 PP3 PP9','Dates du tableau familial.'),
+    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','','21 FEB 1983','','BR9 PP3 PP9 PPM16','À la naissance d’Albert, le journal indique que son père Auguste est le gendre de M. Babilon, employé des chemins de fer.'),
     (901008,'Micheline Catherine Madeleine Augustine','PIEPER','F','18 MAR 1928','Merlebach','6 MAY 2026','Freyming-Merlebach','PP4 PP8 PP12 BR9 D2',
      'Camarade de classe puis nièce par alliance d’Yvette Breyer. Naissance n° 66 et décès n° 87.'),
-    (901009,'Albert Michel Auguste','PIEPER','M','18 MAR 1933','Merlebach','3 MAY 2021','Sarreguemines','BR9 PP8 PP9',
-     'Apprenti chez son oncle Willy. Décès n° 249.'),
+    (901009,'Albert Michel Auguste','PIEPER','M','18 MAR 1933','Merlebach','3 MAY 2021','Sarreguemines','BR9 PP8 PP9 PPM16 BUC3',
+     'La chronique du 23 mars 1933 annonce ses trois prénoms. Apprenti chez son oncle Willy. Décès n° 249, daté du 3 mai dans le relevé de l’Insee et dans l’avis de la famille.'),
     (901010,'Adrien','THOMAS','M','20 MAY 1924','','30 DEC 1999','','BR9 PP5 PP12','Dates du tableau familial.'),
-    (901011,'Monique Suzanne','HOUDART','F','26 DEC 1933','Moussy (Marne)','3 JAN 2024','Forbach','PP10 PP11 BR9',
+    (901011,'Monique Suzanne','HOUDART','F','26 DEC 1933','Moussy (Marne)','3 JAN 2024','Forbach','PP10 PP11 BR9 BUC4',
      'Son avis et celui de son époux confirment la graphie Houdart. Décès n° 10.'),
     (901012,'Jean-Marc Georges Auguste','PIEPER','M','7 AUG 1958','Épernay (Marne)','10 MAR 2021','Moussy (Marne)','PP8 PP9 PP10',
      'Décès n° 1. Une activité viticole est inscrite au nom de Jean-Marc Pieper à Moussy le 18 décembre 1998. Identité à contrôler.'),
@@ -381,6 +381,12 @@ for n in sorted(ppl):
         text_line(2,'NOTE','Acte de baptême n° 88.')
     if n==2:occupation('Installateur sanitaire',['A'],'SEP 1992')
     if n==4:
+        occupation('Apprenti ferblantier',['PPM1'],'1931','Merlebach')
+        event('EVEN','11 SEP 1931','Merlebach',['PPM1'])
+        text_line(2,'NOTE','Publication du palmarès de l’exposition artisanale. Médaille de bronze parmi les apprentis ferblantiers.')
+        occupation('Ferblantier-installateur',['PPM3','PPM4','PPM5','PPM6'],'1933','Merlebach')
+        event('EVEN','18 APR 1937','Merlebach',['PPM5'])
+        text_line(2,'NOTE','Annonce de réouverture de la ferblanterie après le service militaire.')
         occupation('Plombier et commerçant',['P10','ENT2','ENT7'])
         text_line(2,'NOTE','Métier indiqué par André Thomas. Sirene enregistre une entreprise de couverture et plomberie au nom de Guillaume Pieper.')
     if n==5:
@@ -706,6 +712,8 @@ event('DEAT','16 FEB 2025','Forbach',['LY9','LY60'])
 raw('1 FAMS @F930002@')
 association(6,'Frère possible',['MH10','LY51','LY9'])
 text_line(1,'NOTE','Vérifier la filiation de l’épouse de Robert Pister dans le décès n° 101 de Forbach.')
+occupation('Restauration, rue Nationale',['PIS1','PIS2','PIS3'],location='Forbach')
+text_line(2,'NOTE','Le répertoire Sirene enregistre la fermeture de l’établissement au 25 décembre 1984.')
 cite(['LY51','LY9','LY60','PI1'])
 person(930005,'Robert Joseph','PISTER','M',private=False)
 event('BIRT','25 JUN 1929','Freyming',['LY59'])
@@ -744,7 +752,7 @@ event('DEAT','29 JAN 2023','Saint-Avold',['LY6','LY10'])
 raw('1 FAMS @F930003@')
 raw('1 FAMS @F930004@')
 text_line(1,'NOTE','L’avis de 2023 cite Lukas et Amélie, ses petits-enfants. Le bulletin paroissial de 2025 nomme son petit-fils Jérôme.')
-cite(['LY6','LY33','PWR3','T1','T2'])
+cite(['LY6','LY33','PWR3','BUC5','T1','T2'])
 for i,given in [(930008,'Fabrice'),(930009,'Hervé')]:
     person(i,given,'PAWLAK' if i==930009 else '','M')
     raw('1 FAMC @F930004@')
@@ -783,17 +791,18 @@ collateral=[
     (930018,45,'Catherine','F','11 MAR 1843','','','KP22'),
     (930019,45,'Pierre','M','13 DEC 1844','','','KP23')
 ]
+documented_children={930010,930011,930012,930019}
 for i,f,given,sex,birth,death,town,ref in collateral:
     person(i,given,'VACHS' if f==45 else 'KUPPER',sex,private=False)
-    refs={930010:[ref,'BMP5','BMP6','BMP7'],930013:[ref,'KP10','BMP18'],930019:['VA5','VA6',ref]}.get(i,[ref])
+    refs={930010:[ref,'KPF7','BMP5','BMP6','BMP7'],930011:[ref,'KPF8'],930012:[ref,'KPF9'],930013:[ref,'KP10','BMP18','KPF5'],930019:['VA5','VA6',ref]}.get(i,[ref])
     event('BIRT',birth,'Merlebach',refs)
     if death:event('DEAT',death,town,refs)
     if i==930014:occupation('Pâtre et journalier',[ref])
     raw(f'1 FAMC @F{f}@')
-    if i!=930019:raw('2 STAT challenged')
+    if i not in documented_children:raw('2 STAT challenged')
     if i==930013:raw('1 FAMS @F930005@')
     if i==930014:raw('1 FAMS @F930006@')
-    text_line(1,'NOTE',('Naissance déclarée par son père. ' if i==930019 else 'Filiation proposée par Édouard Jacobs. ')+'La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.')
+    text_line(1,'NOTE',('Naissance déclarée par son père. ' if i in documented_children else 'Filiation proposée par Édouard Jacobs. ')+'La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.')
     cite(refs)
 for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     person(i,given,surname,sex,private=False)
@@ -1353,12 +1362,14 @@ assert '1 WIFE @I970027@' in records['@F970006@'] and '1 WIFE @I970032@' in reco
 assert '1 CHIL @I960013@' in records['@F960003@']
 assert '1 CHIL @I960013@' not in records['@F6@']
 assert '2 SOUR @SJO9@' in records['@I25@']
-assert '2 STAT challenged' not in records['@I930019@']
+for i in documented_children:assert '2 STAT challenged' not in records[f'@I{i}@']
+assert '2 DATE 19 APR 1934' in records['@F960085@']
+assert '2 DATE 5 APR 1910' in records['@F960086@']
 for i in [930001,960259,960260,960261]:
     assert '2 STAT challenged' not in records[f'@I{i}@']
     assert f'1 CHIL @I{i}@' in records['@F3@']
 for i in [960038,960255,960256]:assert '2 STAT challenged' in records[f'@I{i}@']
-for i in [930003,*[r[0] for r in collateral if r[0]!=930019]]:
+for i in [930003,*[r[0] for r in collateral if r[0] not in documented_children]]:
     assert '2 STAT challenged' in records[f'@I{i}@']
 for i in [930004,930006]:
     assert f'1 ASSO @I{i}@' in records['@I6@']

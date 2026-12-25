@@ -35,8 +35,8 @@ people=[
  (960022,960008,True,'Catherine','LEIDINGER','F',('1 MAR 1857',F),None,'','MV29 MV30','Première fille du second mariage de Pierre.'),
  (960023,960008,True,'Jean','LEIDINGER','M',('16 OCT 1858',F),None,'','MV29 MV31','Fils attribué à Pierre et Catherine Decker.'),
  (960024,960008,True,'Anne Catherine','LEIDINGER','F',('28 JAN 1862',F),None,'','MV29 MV32','À distinguer de Catherine, née en 1857.'),
- (960025,None,False,'Léon','MANK','M',('25 JUL 1917','Freyming'),('18 APR 2002','Forbach'),'','FI11 LY68 LY72','Époux d’Anne Walter en 1938. L’année de naissance figurant dans le relevé correspond à celle du défunt de Forbach, n° 185.'),
- (960026,None,False,'Louis','RINNER','M',None,None,'','LY42 LY43 FI9','Le 2 juillet 1932, Sophie Walter et Louis Rinner figurent au même n° 33 à Merlebach. L’index renvoie à une Sophie née en 1913.'),
+ (960025,960086,False,'Léon','MANK','M',('25 JUL 1917','Freyming'),('18 APR 2002','Forbach'),'Boucher à Freyming en 1938','FI11 LY68 LY72 MKP1 MKP4 MKP12 MKP13','Fils de Jacques Mank et de Marie Mercier selon la table des naissances de Freyming. Époux d’Anne Walter en 1938. L’année de naissance figurant dans le relevé correspond à celle du défunt de Forbach, n° 185.'),
+ (960026,None,False,'Louis','RINNER','M',None,None,'Mineur en 1932','LY42 LY43 FI9 MKP14','Le 2 juillet 1932, Sophie Walter et Louis Rinner figurent au même n° 33 à Merlebach. L’index renvoie à une Sophie née en 1913.'),
  (960027,None,False,'Emma','HOULLÉ','F',('20 JUL 1908',SW),('16 MAR 2000','Creutzwald'),'Commerçante à Creutzwald','LY13 LY71 FI12 FI13 EG1 LMP17','Elle tient Aux Gourmands au 118 rue de la Gare. Elle épouse Charles Jacques à Merlebach. À Creutzwald, le décès n° 37 porte son nom de naissance, sans accent dans le fichier de l’Insee.'),
  (960028,None,False,'Émilie','KACZMAREK','F',('28 OCT 1912','Brambauer, Allemagne'),('6 JUN 1998',FM),'','LY64 LY14 FI7 EG2 EG3 LMP13 LMP14','L’épouse de Louis et la défunte de Freyming portent le même nom. Brambauer figure dans le relevé de GénéaFrance. L’acte de décès n° 163 permettrait de vérifier le nom du conjoint.'),
  (960029,960012,True,'René Louis','LEYDINGER','M',('5 JUL 1937','Freyming'),('16 FEB 2017','Forbach'),'Correspondant du Républicain Lorrain à Guenviller, attribution probable','LY50 LY62 FI6 FI7 LY65 LY74','L’Insee donne le 16 février, l’avis le 17. L’inhumation est annoncée au cimetière de Guenviller. Le relevé par les deux parents le distingue d’Émile René, né à Merlebach en 1931.'),
@@ -61,8 +61,8 @@ unions=[
  (960006,960014,960013,'28 APR 1950','Freyming','LY80 LY81'),
  (960007,960017,49,'7 JAN 1886',SW,'LF3 LF4 MV20 MV21'),
  (960008,96,960021,'12 MAY 1856',F,'LF7 LF8 MV24 MV29'),
- (960009,960025,940008,'27 SEP 1938','Merlebach','LY68 FI10 FI11'),
- (960010,960026,940006,'2 JUL 1932','Merlebach','LY42 LY43 FI9'),
+ (960009,960025,940008,'27 SEP 1938','Merlebach','LY68 FI10 FI11 MKP12 MKP13'),
+ (960010,960026,940006,'2 JUL 1932','Merlebach','LY42 LY43 FI9 MKP14'),
  (960011,960001,960027,'10 APR 1931','Merlebach','LY13 LY71 FI12 FI13'),
  (960012,960004,960028,'30 OCT 1936','Freyming','LY14 LY64 FI7 LMP13 LMP14'),
  (960013,960029,None,None,None,'LY65')
@@ -218,12 +218,11 @@ relations.extend(beauraing.relations)
 # Les annonces de naissance donnent un père, mais laissent la mère à vérifier.
 people.extend([
  (960255,6,True,'Hildegarde Émilie','LEYDINGER','F',('27 OCT 1937','Merlebach'),None,'','LY3 LMP5','Le journal écrit Hildegard Emilie et la dit fille du mineur Émile Leydinger. La mère reste à vérifier. Son nom d’épouse est inconnu.'),
- (960256,11,True,'Jean','KUPPER','M',('26 OCT 1908','Merlebach'),('25 OCT 1995',FM),'Probablement employé de bureau en 1934','BMP18 BMP15 BMP20 BMP17 BMP14 BMP9 BMP10 LY14','Johann à la naissance. Candidat pour le deuxième fils de Nicolas et Anne. Le mariage n° 20 du 19 avril 1934 doit confirmer le lien avec le marié.'),
- (960257,None,False,'Joséphine Marie','ADT','F',None,None,'Employée de maison à Merlebach','BMP14 BMP17 LY14','Les bans annoncent son mariage avec Jean Kupper. La table de Freyming mentionne ce dernier le 19 avril 1934.'),
+ (960256,11,True,'Jean','KUPPER','M',('26 OCT 1908','Merlebach'),('25 OCT 1995',FM),'Employé de bureau en 1934','BMP18 BMP15 BMP20 BMP17 BMP14 BMP9 BMP10 LY14 KPF1 KPF2 KPF3','Johann à la naissance, n° 129. Époux de Joséphine Marie Adt. Le relevé du mariage retrouvé par le nom des deux parents fait de Jean le second fils probable de Nicolas Kupper et Anne Pfeiffer.'),
+ (960257,None,False,'Joséphine Marie','ADT','F',('1906','Allemagne'),None,'Employée de maison à Merlebach','BMP14 BMP17 LY14 KPF1 KPF4','Épouse de Jean Kupper. L’année et le pays de naissance proviennent du relevé de mariage.'),
  (960258,None,False,'Robert','KUPPER','M',('16 JUL 1936','Freyming'),('2 DEC 2007','Fréjus'),'','BMP19 BMP1 BMP16','Fils d’un Jean Kupper selon la chronique des naissances de juillet 1936. La mère n’est pas donnée.'),
 ])
 relations.extend([
- (960256,960257,'Épouse possible','Époux possible','BMP14 BMP17 LY14'),
  (960256,960258,'Fils possible','Père possible','BMP19 BMP1 BMP15'),
 ])
 
@@ -239,7 +238,7 @@ people.extend([
 married_names[960263]='POPIELA-BROS'
 people.extend([
  (960262,None,False,'André','BROS','M',None,None,'','FAM3','Époux de Christiane Leydinger et père de Céline, Marc et Luc.'),
- (960263,960081,False,'Céline','BROS','F',None,None,'','FAM3 FAM4','Céline Popiela-Bros est la fille de Christiane Leydinger et d’André Bros. Elle est la sœur de Marc et Luc et la mère d’Alexis et de Clémence.'),
+ (960263,960081,False,'Céline','BROS','F',None,None,'Infirmière, identification probable','FAM3 FAM4 CEL1 CEL2','Céline Popiela-Bros est la fille de Christiane Leydinger et d’André Bros. Elle est la sœur de Marc et Luc et la mère d’Alexis et de Clémence.'),
  (960264,960081,False,'Marc','BROS','M',None,None,'','FAM3','Fils de Christiane Leydinger et d’André Bros. Frère de Céline et de Luc.'),
  (960265,960081,False,'Luc','BROS','M',None,None,'','FAM3','Fils de Christiane Leydinger et d’André Bros. Frère de Céline et de Marc.'),
  (960266,None,False,'Bernard','BON','M',None,None,'','FAM3','Époux de Murielle Leydinger et père d’Hélène.'),
@@ -279,4 +278,14 @@ people.extend([
  (960314,543,False,'Anne Barbe','GOUT','F',('1668',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.'),
  (960315,543,False,'Suzanne','GOUT','F',('1673',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.'),
  (960316,543,False,'Anne Elisabeth','GOUT','F',('1676',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.')
+])
+
+# L’ajout marginal dans la table de Freyming nomme les deux parents de Léon Mank.
+people.extend([
+ (960273,None,False,'Jacques','MANK','M',None,('14 NOV 1948','Freyming'),'','MKP1 MKP2 MKP3 MKP5 MKP6','Jakob au mariage. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.'),
+ (960274,None,False,'Marie','MERCIER','F',None,None,'','MKP1 MKP2 MKP3 MKP7','Maria lors de son mariage avec Jakob Mank en 1910. Décorée de la médaille de bronze de la Famille française en 1950.'),
+])
+unions.extend([
+ (960085,960256,960257,'19 APR 1934','Freyming','LY14 KPF1 KPF3 KPF4 BMP17 BMP14'),
+ (960086,960273,960274,'5 APR 1910','Freyming','MKP2 MKP3 MKP1'),
 ])
