@@ -1848,7 +1848,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | PWR3 | [Sainte-Barbe-du-Warndt • Feuille paroissiale p. 2, 2 février 2025, Herbert et la famille Leydinger-Pawlak à Hochwald](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2025-01-18-.pdf#page=2) | 1 |
 | PWR4 | [Sainte-Barbe-du-Warndt • Feuille paroissiale p. 2, 23 août 2026, Monique et Albert Pieper à Merlebach](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2026-08-01.pdf#page=2) | 1 |
 | FAM2 | Témoignage de Nicolas Pieper • La fratrie de Chantal Leydinger et les noms d’épouse de Christiane et de Murielle | 3 |
-| FAM3 | Témoignage de Nicolas Pieper • Les couples de Christiane, Murielle et Emmanuel et leurs six enfants, dont Céline Popiella | 3 |
+| FAM3 | Témoignage de Nicolas Pieper • Les couples de Christiane, Murielle et Emmanuel et leurs six enfants, dont Céline Popiela-Bros | 3 |
 | SAV3 | [Denis Schneider • Valentin Goutt à l’auberge du Grand-Cerf, juillet 1706, thèse de 1998, pages 348 et 349, vues 36 et 37](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=37) | 1 |
 | SAV4 | [Denis Schneider • Le tabellion Valentin Gout, février 1720, thèse de 1998, page 546, vue 234](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=234) | 0 |
 | MZ1 | [David Krašovec • La formation artistique de Valentin Metzinger, extraits du Cahier du Pays naborien n° 17, Société d’histoire du pays naborien](http://shpn.fr/histoire_pays_naborien/metzinger.html) | 2 |
@@ -1937,6 +1937,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | WUS14 | [Filae • Recherche d’Anne Wussler avec un conjoint Walter entre 1880 et 1912, sans résultat lors de la consultation](https://www.filae.com/search?ln=Wussler&fn=Anne&pln=Walter&sy=1880&ey=1912&yf=5) | 2 |
 | WUS15 | [Filae • État civil, relevés associatifs, variante Anne Wüssler au mariage de Rose Walter en 1928](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=W%C3%BCssler) | 2 |
 | WUS16 | [Filae • Louise Walter née en Allemagne en 1905, recherche par Georges Walter et Anne Wussler, filtre sur l’année 1956](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Louise&sy=1956&ey=1956) | 1 |
+| FAM5 | Témoignage de Nicolas Pieper • Carine Reif, épouse d’Emmanuel Leydinger et mère de Jonathan et Laura | 1 |
 
 ## Pistes annexes
 

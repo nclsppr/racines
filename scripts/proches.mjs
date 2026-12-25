@@ -101,7 +101,10 @@ for(const [a,b,kids] of [[960260,960262,[960263,960264,960265]],[960261,960266,[
   assert(relatives[id].sources.includes('FAM3'));
  }
 }
-assert.equal(relatives[960268].surname,'');
+assert.equal(nameOf(relatives[960268]),'Carine Reif');
+assert.equal(relatives[960268].marriedName,'LEYDINGER');
+for(const nom of ['reif','leydinger'])assert(relativeMatches(['carine',nom]).some(p=>p.id===960268));
+assert(relatives[960268].sources.includes('FAM5'));
 assert.equal(nameOf(relatives[960263]),'Céline Popiela-Bros');
 assert.equal(relatives[960263].surname,'BROS');
 for(const id of [960271,960272]){

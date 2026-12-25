@@ -106,10 +106,12 @@
 1 FAMS @F1@
 1 NOTE Le mariage n° 73 du 21 juillet 1979 donne les quatre prénoms de Chantal et nomme son père Lucien Armand Leydinger et sa mère Liliane Marguerite Crouvoisier. Aux pages suivantes du livret figurent ses quatre enfants avec Gérard, tou
 2 CONC s nés à Saint-Avold. Son frère Patrick Jean Pierre Leydinger est mort à Fos-sur-Mer le 26 novembre 2019. Nicolas, son neveu, était présent à ses obsèques. Avec Patrick, Emmanuel et leurs sœurs Christiane et Murielle, ils sont ci
-2 CONC nq. Christiane et André Bros ont trois enfants, Céline, Marc et Luc. Céline Popiela-Bros est mère d’Alexis et de Clémence. Murielle et Bernard Bon ont une fille, Hélène. Emmanuel et Karine sont les parents de Jonathan et Laura.
+2 CONC nq. Christiane et André Bros ont trois enfants, Céline, Marc et Luc. Céline Popiela-Bros est mère d’Alexis et de Clémence. Murielle et Bernard Bon ont une fille, Hélène. Emmanuel Leydinger et Carine Reif sont les parents de Jona
+2 CONC than et Laura.
 1 SOUR @SFAM2@
 1 SOUR @SFAM3@
 1 SOUR @SFAM4@
+1 SOUR @SFAM5@
 1 SOUR @SLV9@
 1 SOUR @SFOS1@
 1 SOUR @SLY4@
@@ -27010,9 +27012,10 @@
 1 SEX M
 1 FAMC @F3@
 1 FAMS @F960083@
-1 NOTE Frère de Chantal, Patrick, Christiane et Murielle. Avec Karine, son épouse, il a deux enfants, Jonathan et Laura.
+1 NOTE Frère de Chantal, Patrick, Christiane et Murielle. Avec Carine Reif, son épouse, il a deux enfants, Jonathan et Laura.
 1 SOUR @SFAM2@
 1 SOUR @SFAM3@
+1 SOUR @SFAM5@
 1 SOUR @SLY4@
 1 SOUR @SLV1@
 0 @I960260@ INDI
@@ -27121,12 +27124,19 @@
 1 SOUR @SFAM3@
 0 @I960268@ INDI
 1 RESN privacy
-1 NAME Karine
-2 GIVN Karine
+1 NAME Carine /REIF/
+2 GIVN Carine
+2 SURN REIF
 1 SEX F
+1 NAME Carine /LEYDINGER/
+2 TYPE married
+2 GIVN Carine
+2 SURN LEYDINGER
+2 SOUR @SFAM5@
 1 FAMS @F960083@
-1 NOTE Épouse d’Emmanuel Leydinger et mère de Jonathan et Laura. Son nom de naissance reste à préciser.
+1 NOTE Carine Leydinger, née Reif, est l’épouse d’Emmanuel et la mère de Jonathan et Laura.
 1 SOUR @SFAM3@
+1 SOUR @SFAM5@
 0 @I960269@ INDI
 1 RESN privacy
 1 NAME Jonathan /LEYDINGER/
@@ -27134,8 +27144,9 @@
 2 SURN LEYDINGER
 1 SEX M
 1 FAMC @F960083@
-1 NOTE Fils d’Emmanuel Leydinger et de Karine. Frère de Laura.
+1 NOTE Fils d’Emmanuel Leydinger et de Carine Reif. Frère de Laura.
 1 SOUR @SFAM3@
+1 SOUR @SFAM5@
 0 @I960270@ INDI
 1 RESN privacy
 1 NAME Laura /LEYDINGER/
@@ -27143,8 +27154,9 @@
 2 SURN LEYDINGER
 1 SEX F
 1 FAMC @F960083@
-1 NOTE Fille d’Emmanuel Leydinger et de Karine. Sœur de Jonathan.
+1 NOTE Fille d’Emmanuel Leydinger et de Carine Reif. Sœur de Jonathan.
 1 SOUR @SFAM3@
+1 SOUR @SFAM5@
 0 @I960271@ INDI
 1 RESN privacy
 1 NAME Alexis
@@ -30456,7 +30468,9 @@
 1 CHIL @I960270@
 1 MARR Y
 2 SOUR @SFAM3@
+2 SOUR @SFAM5@
 1 SOUR @SFAM3@
+1 SOUR @SFAM5@
 0 @F960084@ FAM
 1 WIFE @I960263@
 1 CHIL @I960271@
@@ -41795,7 +41809,7 @@
 0 @SFAM2@ SOUR
 1 TITL Témoignage de Nicolas Pieper • La fratrie de Chantal Leydinger et les noms d’épouse de Christiane et de Murielle
 0 @SFAM3@ SOUR
-1 TITL Témoignage de Nicolas Pieper • Les couples de Christiane, Murielle et Emmanuel et leurs six enfants, dont Céline Popiella
+1 TITL Témoignage de Nicolas Pieper • Les couples de Christiane, Murielle et Emmanuel et leurs six enfants, dont Céline Popiela-Bros
 0 @SSAV3@ SOUR
 1 TITL Denis Schneider • Valentin Goutt à l’auberge du Grand-Cerf, juillet 1706, thèse de 1998, pages 348 et 349, vues 36 et 37
 1 NOTE https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=37
@@ -42059,4 +42073,6 @@
 0 @SWUS16@ SOUR
 1 TITL Filae • Louise Walter née en Allemagne en 1905, recherche par Georges Walter et Anne Wussler, filtre sur l’année 1956
 1 NOTE https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Louise&sy=1956&ey=1956
+0 @SFAM5@ SOUR
+1 TITL Témoignage de Nicolas Pieper • Carine Reif, épouse d’Emmanuel Leydinger et mère de Jonathan et Laura
 0 TRLR

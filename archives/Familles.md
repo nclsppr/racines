@@ -162,11 +162,11 @@ Murielle Leydinger et Bernard Bon ont une fille unique, Hélène Bon. Elle est l
 
 Sources · FAM3 · FAM2 · LV2 · LV3 · LV4
 
-### Emmanuel et Karine
+### Emmanuel et Carine
 
-Emmanuel Leydinger est le frère de Patrick, Chantal, Christiane et Murielle. Avec son épouse Karine, il a deux enfants, Jonathan et Laura Leydinger.
+Emmanuel Leydinger est le frère de Patrick, Chantal, Christiane et Murielle. Son épouse Carine Leydinger est née Reif. Ils ont deux enfants, Jonathan et Laura Leydinger.
 
-Sources · FAM3 · FAM2
+Sources · FAM5 · FAM3 · FAM2
 
 ## [Émile Pierre et Rose](https://racines.pieper.fr/#walter)
 

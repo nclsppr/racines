@@ -227,9 +227,9 @@ relations.extend([
 ])
 
 # Témoignage familial. Les noms d’usage sont indexés en plus des noms de naissance.
-married_names={960260:'BROS',960261:'BON'}
+married_names={960260:'BROS',960261:'BON',960268:'LEYDINGER'}
 people.extend([
- (960259,3,False,'Emmanuel','LEYDINGER','M',None,None,'','FAM2 FAM3 LY4 LV1','Frère de Chantal, Patrick, Christiane et Murielle. Avec Karine, son épouse, il a deux enfants, Jonathan et Laura.'),
+ (960259,3,False,'Emmanuel','LEYDINGER','M',None,None,'','FAM2 FAM3 FAM5 LY4 LV1','Frère de Chantal, Patrick, Christiane et Murielle. Avec Carine Reif, son épouse, il a deux enfants, Jonathan et Laura.'),
  (960260,3,False,'Christiane','LEYDINGER','F',None,None,'','FAM2 FAM3 LY4 LV1','Christiane Bros, née Leydinger, est la sœur de Chantal, Patrick, Emmanuel et Murielle. Elle et André ont trois enfants, Céline, Marc et Luc.'),
  (960261,3,False,'Murielle','LEYDINGER','F',None,None,'','FAM2 FAM3 LY4 LV1','Murielle Bon, née Leydinger, est la sœur de Chantal, Patrick, Emmanuel et Christiane. Elle et Bernard ont une fille, Hélène.'),
 ])
@@ -243,14 +243,14 @@ people.extend([
  (960265,960081,False,'Luc','BROS','M',None,None,'','FAM3','Fils de Christiane Leydinger et d’André Bros. Frère de Céline et de Marc.'),
  (960266,None,False,'Bernard','BON','M',None,None,'','FAM3','Époux de Murielle Leydinger et père d’Hélène.'),
  (960267,960082,False,'Hélène','BON','F',None,None,'','FAM3','Fille unique de Murielle Leydinger et de Bernard Bon.'),
- (960268,None,False,'Karine','','F',None,None,'','FAM3','Épouse d’Emmanuel Leydinger et mère de Jonathan et Laura. Son nom de naissance reste à préciser.'),
- (960269,960083,False,'Jonathan','LEYDINGER','M',None,None,'','FAM3','Fils d’Emmanuel Leydinger et de Karine. Frère de Laura.'),
- (960270,960083,False,'Laura','LEYDINGER','F',None,None,'','FAM3','Fille d’Emmanuel Leydinger et de Karine. Sœur de Jonathan.'),
+ (960268,None,False,'Carine','REIF','F',None,None,'','FAM3 FAM5','Carine Leydinger, née Reif, est l’épouse d’Emmanuel et la mère de Jonathan et Laura.'),
+ (960269,960083,False,'Jonathan','LEYDINGER','M',None,None,'','FAM3 FAM5','Fils d’Emmanuel Leydinger et de Carine Reif. Frère de Laura.'),
+ (960270,960083,False,'Laura','LEYDINGER','F',None,None,'','FAM3 FAM5','Fille d’Emmanuel Leydinger et de Carine Reif. Sœur de Jonathan.'),
 ])
 unions.extend([
  (960081,960262,960260,None,None,'FAM3'),
  (960082,960266,960261,None,None,'FAM3'),
- (960083,960259,960268,None,None,'FAM3'),
+ (960083,960259,960268,None,None,'FAM3 FAM5'),
 ])
 
 # Seule la mère est identifiée dans le témoignage.

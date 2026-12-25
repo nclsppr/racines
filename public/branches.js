@@ -72,7 +72,7 @@ const dossiers = {
     subtitle: 'Autour de Chantal, ses frères Patrick et Emmanuel et ses sœurs Christiane et Murielle. Leurs enfants font le lien entre les familles Pieper, Bros, Bon et Leydinger.',
     ids: [3,6,7,2], side:'mother',
     paths:[
-      ['Les cinq enfants de Lucien et Liliane',[[1,'La fratrie'],[0,'Patrick et Kalidja'],[4,'Chantal et Gérard'],[5,'Christiane et André'],[6,'Murielle et Bernard'],[7,'Emmanuel et Karine']]],
+      ['Les cinq enfants de Lucien et Liliane',[[1,'La fratrie'],[0,'Patrick et Kalidja'],[4,'Chantal et Gérard'],[5,'Christiane et André'],[6,'Murielle et Bernard'],[7,'Emmanuel et Carine']]],
       ['Lucien à la mine',[[2,'Les retrouvailles'],[3,'L’apprentissage']]]
     ],
     sections: [
@@ -93,7 +93,7 @@ const dossiers = {
        ['LV1','LV5','J1','B','F','A']],
       ['Christiane et André Bros','Christiane Leydinger et André Bros ont trois enfants, Céline Popiela-Bros, Marc Bros et Luc Bros. Céline est mère de deux enfants, Alexis et Clémence. Par leur mère, ils sont les arrière-petits-enfants de Lucien Leydinger et de Liliane Crouvoisier. Le répertoire Sirene associe les noms Popiela et Bros à une Céline dont l’activité débute en janvier 2012. L’annuaire professionnel la donne infirmière.',['FAM4','FAM3','FAM2','CEL1','CEL2']],
       ['Murielle et Bernard Bon','Murielle Leydinger et Bernard Bon ont une fille unique, Hélène Bon. Elle est la cousine de Nicolas, Elisabeth, Emilie et Magali Pieper.',['FAM3','FAM2','LV2','LV3','LV4']],
-      ['Emmanuel et Karine','Emmanuel Leydinger est le frère de Patrick, Chantal, Christiane et Murielle. Avec son épouse Karine, il a deux enfants, Jonathan et Laura Leydinger.',['FAM3','FAM2']]
+      ['Emmanuel et Carine','Emmanuel Leydinger est le frère de Patrick, Chantal, Christiane et Murielle. Son épouse Carine Leydinger est née Reif. Ils ont deux enfants, Jonathan et Laura Leydinger.',['FAM5','FAM3','FAM2']]
     ], letters: [13]
   },
   walter: {
