@@ -122,6 +122,10 @@ for(const id of [930010,930011,930012]){
 }
 assert.equal(kinship.get(960256).get(960257).role,'Union');
 for(const parent of [960273,960274])assert.equal(kinship.get(960025).get(parent).role,'Parents');
+const kinzig=kinzigMap();
+assert(kinzig.includes('Berghaupten') && kinzig.includes('19,4 km'));
+assert.equal((kinzig.match(/type="checkbox"/g)||[]).length,3);
+assert.equal((kinzig.match(/r="100"/g)||[]).length,3);
 const pagesPresse=Object.values(passagesDirects).filter(([d])=>d==='journaux');
 assert.equal(new Set(pagesPresse.map(([,i])=>i)).size,dossiers.journaux.sections.length);
 const choixPresse=dossiers.journaux.paths.flatMap(([,liens])=>liens.map(([i])=>i));
@@ -134,6 +138,11 @@ assert.equal(P[27].surname,'WUSSLER');
 assert(P[27].walter && !P[27].death);
 assert.equal(kinship.get(960275).get(13).possible,true);
 assert(kinship.get(960275).get(27).possible);
+assert.equal(kinship.get(960275).get(960276).role,'Union');
+assert(!kinship.get(960275).get(960276).possible);
+for(const child of [960277,960278,960279]){
+ for(const id of [960275,960276])assert(kinship.get(child).get(id).possible);
+}
 assert.equal(dossiers.parentsrose.sections[passagesDirects.annewussler[1]][2][1],'WUS1');
 assert(disputed.has(960256));
 assert.equal(kinship.get(960256).get(960258).possible,true);

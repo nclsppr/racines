@@ -291,7 +291,14 @@ unions.extend([
 ])
 
 # Les critères de l’index orientent vers une fille de Georges Walter et Anne Wussler.
-people.append((960275,13,True,'Louise','WALTER','F',('1905','Allemagne'),None,'','WUS11 WUS12 WUS13 WUS16 WUS2','Sœur aînée possible de Rose. Le mariage ressort avec le filtre de 1928 et le décès avec celui de 1956, en Moselle. Les noms des parents restent masqués dans les relevés.'))
+people.extend([
+ (960275,13,True,'Louise','WALTER','F',('1905','Allemagne'),None,'','FLP1 FLP2 FLP4 FLP12 FLP17 FLP18 WUS11 WUS12 WUS13 WUS16 WUS2 BHU11 BHU2 BHU3 BHU4','Sœur aînée possible de Rose. Louise épouse Jacques Pierre Flaus à Forbach le 14 mai 1928. Les relevés orientent vers Berghaupten pour sa naissance et le secteur de Forbach pour un décès en 1956. Les filiations restent à vérifier dans les actes.'),
+ (960276,None,False,'Jacques Pierre','FLAUS','M',('9 JUL 1904','Forbach'),('8 DEC 1972','Forbach'),'','FLP1 FLP2 FLP3 FLP4 FLP5 FLP11 FLP14 FLI1972 FLP9','Jakob Peter Flauss dans la table des naissances, n° 162. Le mariage avec Louise Walter est inscrit sous Flaus le 14 mai 1928. Le journal de 1937 désigne Jacques Flaus comme le père de Jacqueline Odile. Le fichier des décès ne retient que le prénom Jacques, acte n° 470.'),
+ (960279,964001,True,'Emma Louise Marie','FLAUS','F',('24 SEP 1926','Metz'),('19 JUL 1973','Forbach'),'','EMF1 EMF2 EMF4 EMF5 FLI1973 FLP11 FLP1 FLP2','Inscrite à Metz sous Walter et Flaus deux ans avant le mariage de Louise et de Jacques Pierre. Le n° 1788 se lit à la lettre W et 788 à la lettre F. Le fichier des décès confirme la date et le lieu de naissance, décès n° 301 à Forbach. Sa filiation reste à vérifier.'),
+ (960277,964001,True,'Robert Jacques','FLAUS','M',('29 JUL 1933','Forbach'),('27 MAR 1935','Forbach'),'','FLP6 FLP7 FLP8 FLP10 FLP15','Le décès n° 57 figure aussi dans le journal sous la graphie Flauss. La presse lui donne dix-huit mois, les tables presque vingt. Les noms de Jacques Pierre Flaus et Louise Walter permettent de retrouver son décès dans les relevés.'),
+ (960278,964001,True,'Jacqueline Odile','FLAUS','F',('8 JUN 1937','Forbach'),('5 SEP 2018','Forbach'),'','FLP6 FLP9 FLP11 FLP10 FLP16 FLI2018','Le journal de juillet 1937 indique le prénom de son père, Jacques. Naissance n° 90 et décès n° 402 à Forbach. Le nom de Louise Walter pour sa mère reste à vérifier dans l’acte.'),
+])
+unions.append((964001,960276,960275,'14 MAY 1928','Forbach','FLP1 FLP2 FLP4 FLP5'))
 
 # Fratries de Sarrelouis selon les fiches de Philippe Pillet.
 people.extend([

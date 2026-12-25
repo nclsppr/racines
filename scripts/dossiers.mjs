@@ -15,6 +15,11 @@ const numbers = new Set(requests.map(r=>r[0]));
 assert.equal(numbers.size, requests.length);
 assert.equal(numbers.size, letters.length);
 for(const [i] of requests) assert(letters[i]?.trim(), 'Lettre '+i);
+assert.match(letters[26],/mariage n° 29/);
+assert.match(sources.BR31.title,/mariages de Paul/);
+assert.match(letters[30],/1788.*Emma Louise Marie/);
+assert.match(letters[29],/Berghaupten.*1905.*1908/);
+assert(dossiers.parentsrose.sections[passagesDirects.mariagelouise[1]][2].includes('FLP2'));
 assert.match(letters[18],/Wilhelm Breyer.*Hamborn/);
 assert.match(letters[19],/BB\/11\/9444.*15270 X 26/);
 for(const [route,[key,i]] of Object.entries(passagesDirects)){

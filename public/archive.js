@@ -1,8 +1,10 @@
 let civic='https://www.freyming-merlebach.fr/',forbach='https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html',saar='https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/';
 const requests=[
- [27,'Völklingen · Allemagne','Rose Walter est-elle née à Großrosseln ?','Naissance en 1908. La commune masquée compte onze lettres, comme Großrosseln. Demander aussi où sont conservés les registres.','standesamt@voelklingen.de',S.VK1.url],
+ [30,'Metz · Archives municipales','Emma Louise Marie, le 24 septembre 1926','Naissance sous Walter et Flaus dans la table de Metz. Vérifier le numéro, la filiation et les mentions marginales.','Archives municipales de Metz',S.EMF7.url],
+ [29,'Berghaupten · Allemagne','Les naissances de Louise et de Rose Walter','Rechercher Luise en 1905 et Rosa en 1908. Les deux filles pourraient être nées à Berghaupten de Georg Walter et Anna Wußler.','Standesamt Berghaupten',S.BHU10.url],
+ [27,'Völklingen · Allemagne','Rose Walter est-elle née à Großrosseln ?','Ancienne piste en Sarre pour la naissance de 1908. Les recherches sur les deux filles orientent d’abord vers Berghaupten.','standesamt@voelklingen.de',S.VK1.url],
  [28,'Saint-Avold · CAITM','La fiche du mineur Guillaume Breyer','Chercher une fiche familiale mise à jour après la naissance d’Yvette, un portrait ou des affectations de logement.','archives@moselle.fr',S.HBL3.url],
- [26,'Freyming-Merlebach','Quel Chrétien Breyer est mort en 1936 ?','Décès n° 29 à Freyming. Relever son âge, ses parents et le nom de son épouse.','État civil de Freyming-Merlebach',civic],
+ [26,'Freyming-Merlebach','Le mariage de Chrétien Breyer en 1936','Mariage n° 29 à Freyming. Vérifier le nom des parents et une éventuelle union antérieure.','État civil de Freyming-Merlebach',civic],
  [25,'Freyming-Merlebach','Les parents de Sophie à sa naissance','Merlebach, 19 avril 1913. Vérifier la graphie du nom de la mère et le domicile des parents.','État civil de Freyming-Merlebach',civic],
  [17,'Forbach','La filiation d’Irène Hewener née Leydinger','Décès n° 86 du 16 février 2015. Comparer les noms des parents à ceux de Lucien.','État civil de Forbach',forbach],
  [16,'Poitiers · Archives de la Vienne','Merlebach et les évacués de 1939','Comparer les deux dossiers Nicolas Kupper, puis vérifier les foyers Breyer, Walter et Leidinger.','Archives départementales de la Vienne',S.EV5.url],
@@ -227,13 +229,13 @@ Merci de me prévenir avant tout frais.
 
 Bien cordialement,
 Nicolas Pieper`);
-data.letters.push(`Objet — Freyming, décès n° 29 du 15 juin 1936
+data.letters.push(`Objet — Freyming, mariage n° 29 du 15 juin 1936
 
 Madame, Monsieur,
 
-La table des décès de Freyming indique un Chrétien Breyer le 15 juin 1936, acte n° 29. Pourriez-vous me transmettre une copie de cet acte ou me préciser les prénoms, l’âge, le lieu de naissance du défunt, les noms de ses parents et de son épouse éventuelle ?
+La table des mariages de Freyming indique Chrétien Breyer et Anne Marie Adt le 15 juin 1936, acte n° 29. Pourriez-vous me transmettre une copie de cet acte ou me préciser les prénoms, l’âge et le lieu de naissance de l’époux, les noms de ses parents et celui de son épouse ?
 
-Je cherche à distinguer deux homonymes et à vérifier si le défunt était le mari de Joséphine Sabine Trunzler. Merci de me prévenir avant tout frais.
+Je cherche à distinguer plusieurs homonymes. Toute mention d’une précédente union serait précieuse. Merci de me prévenir avant tout frais.
 
 Bien cordialement,
 Nicolas Pieper`);
@@ -260,6 +262,28 @@ Conservez-vous une fiche à son nom dans les fonds des compagnies minières ou d
 Je m’intéresse aussi à ses postes, à ses logements et à l’existence éventuelle d’un portrait. Pourriez-vous m’indiquer les références, les modalités de consultation et les possibilités de reproduction pour la famille ?
 
 Merci de me prévenir avant tout frais.
+
+Bien cordialement,
+Nicolas Pieper`);
+data.letters.push(`Betreff — Geburten der Familie Walter in Berghaupten, 1905 und 1908
+
+Sehr geehrte Damen und Herren,
+
+für meine Familienforschung suche ich die Geburtseinträge von Luise (Louise) Walter, geboren 1905, und Rose (Rosa) Walter, geboren 1908. Als Eltern kommen Georg Walter und Anna Wußler (Wussler, Wüssler) in Frage. Die beiden Frauen heirateten 1928 in Lothringen, Louise am 14. Mai in Forbach und Rose am 22. August in Freyming.
+
+Könnten Sie bitte prüfen, ob diese Geburten im Namensverzeichnis von Berghaupten verzeichnet sind? Falls möglich, interessieren mich die genauen Geburtsdaten, die Eintragsnummern sowie die Namen, Berufe und Herkunftsorte der Eltern. Gibt es einen Hinweis auf die Eheschließung der Eltern?
+
+Sollte ein Archiv zuständig sein, wäre ich für einen Hinweis dankbar. Bitte informieren Sie mich vorab über etwaige Kosten und warten Sie meine Zustimmung ab.
+
+Herzlichen Dank für Ihre Hilfe und freundliche Grüße
+Nicolas Pieper`);
+data.letters.push(`Objet — Metz, naissance d’Emma Louise Marie Walter du 24 septembre 1926
+
+Madame, Monsieur,
+
+Je souhaite consulter l’acte de naissance n° 1788 d’Emma Louise Marie Walter, née à Metz le 24 septembre 1926, y compris les mentions marginales. La table décennale 9 NUM /8E467/23 donne son nom à la vue 409 et un ajout sous Flaus à la vue 127.
+
+Pourriez-vous m’indiquer où consulter ce registre ou comment obtenir une reproduction à distance de cet acte ? Merci de ne pas engager de frais sans mon accord.
 
 Bien cordialement,
 Nicolas Pieper`);

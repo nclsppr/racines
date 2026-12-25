@@ -344,6 +344,19 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .lineages li button{border:0}
 .lineages small,.lineages b{display:block}.lineages b{font-weight:500}
 .passage{padding:20px 0 22px;border-top:1px solid var(--line)}
+.kinzig{max-width:510px;margin:18px auto;color:#edf6ff;background:#0a1b2c;border-radius:8px;padding:12px;break-inside:avoid}
+.kinzig fieldset{display:flex;flex-wrap:wrap;justify-content:center;gap:0 12px;border:0;padding:0 0 4px;margin:0;min-width:0}
+.kinzig legend{margin:auto;padding:2px 0 5px;color:#ffce71;font-weight:600}
+.kinzig label{display:flex;align-items:center;gap:5px;font:500 14px Barlow,Arial,sans-serif;cursor:pointer;min-height:36px;color:var(--zone)}
+.kinzig input{width:17px;height:17px;accent-color:var(--zone);color-scheme:dark;margin:0}
+.kinzig input:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.kinzig svg{display:block;width:100%;height:auto;max-height:405px;font:16px Barlow,Arial,sans-serif;text-anchor:middle;fill:currentColor}
+.kinzig svg text{stroke:#0a1b2c;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}
+.kinzig:has([name=sundheim]:not(:checked)) .sundheim,
+.kinzig:has([name=ettenheim]:not(:checked)) .ettenheim,
+.kinzig:has([name=hausach]:not(:checked)) .hausach{display:none}
+.kinzig figcaption{font-size:14px;line-height:1.45;color:#d0dfed;border-top:1px solid #354c5f;padding:10px 4px 1px}
+@media print{.kinzig{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 .passage h3{font-size:28px;outline:none}
 .passage details{font-size:14px;margin-top:12px;color:var(--link)}
 .prints{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
