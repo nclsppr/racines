@@ -270,7 +270,7 @@ Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD0
 
 ### Bernard René Crouvoisier
 
-Né à Dieuze le 24 février 1936, il meurt le 1er mai 2025 à Forbach, à 89 ans, acte n° 233. Sa notice et la table de Dieuze concordent. L’avis de sa famille ne nomme pas ses parents.
+Né à Dieuze le 24 février 1936, il meurt le 1er mai 2025 à Forbach, à 89 ans, acte n° 233. L’avis de la famille nomme son épouse Bernadette, née Weber, ses filles Linda et Corinne et son gendre Pasquale Pinelli. La bénédiction est annoncée pour le mardi 6 mai à 11 h, à la chapelle du Pax. L’avis regroupe les petits-enfants et leurs conjoints, Sabrina et Guillaume, Jessica, Julien et Sabrina, Raphaël et Nikita. Il cite aussi six arrière-petits-enfants. Les parents de Bernard restent inconnus dans cet avis. Son rattachement à la fratrie de Liliane vient des arbres familiaux.
 
 Sources · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [CF5](https://www.libramemoria.com/defunts/crouvoisier-bernard/fc30e675c0824543a980979cb00836fc)
 
@@ -442,11 +442,11 @@ Pour Anne Claudine, le relevé de 1754 nomme Gabriel Guépratte et Françoise Le
 
 Sources · [LRM756](https://www.geneanet.org/releves-collaboratifs/view/110988/756) · [LRM472](https://www.geneanet.org/releves-collaboratifs/view/110988/472) · [LRM172](https://www.geneanet.org/releves-collaboratifs/view/110988/172) · [LRM184](https://www.geneanet.org/releves-collaboratifs/view/110988/184) · [LRTB41](https://gw.geneanet.org/ggg?lang=en&n=guepratte&oc=3&p=jean+baptiste&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on)
 
-## [Les enfants Crouvoisier et Robert](https://racines.pieper.fr/#crouvoisier)
+## [Les Crouvoisier de Juvelize](https://racines.pieper.fr/#crouvoisier)
 
-À Juvelize, les actes distinguent plusieurs familles du même nom.
+Deux signatures à Juvelize, deux mariages à cinq minutes d’intervalle à Paris et un train vers la Haute-Garonne.
 
-Le rattachement de cette famille à Liliane Crouvoisier reste à confirmer.
+**Parenté à vérifier.** Le mariage de 1896 nomme les parents de Jean-Baptiste. Sa fratrie à Donnelay est proposée par des généalogistes. Le lien entre Joseph et Liliane reste à confirmer.
 
 ### Le foyer de Jean-Baptiste et Marie-Félicie
 
@@ -495,6 +495,198 @@ Sources · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53)
 Le 23 février 1917, la table de Juvelize porte Adèle Crouvoisier au numéro 1. Des arbres la donnent pour sœur de Joseph. Comme pour les deux Eugène, la table ne donne aucune filiation.
 
 Sources · [CJ10](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/57) · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L4](https://gw.geneanet.org/jetienne?lang=en&n=crouvoizier&p=liliane+marguerite)
+
+### Deux sœurs, cinq minutes d’intervalle
+
+Le samedi 9 mai 1925, à la mairie du VIᵉ arrondissement de Paris, deux actes de mariage se suivent sur la même page. À 10 h, Eugénie Crouvoisier épouse Michel Pougetoux, employé d’autobus. À 10 h 05, sa sœur Constance épouse François Chambourg, employé de tramways. Originaires de Juvelize, les deux sœurs sont domestiques à Paris. Eugénie habite au 102 de la rue de Rennes, Constance au 16 de la rue du Vieux-Colombier. Leurs parents, Victor et Apolline, journaliers à Juvelize, ont fait le voyage. Leurs signatures figurent au bas du premier acte. Les deux mariages portent les numéros 435 et 436.
+
+Sources · [APC2](https://archives.paris.fr/_recherche-images/show/437269/image/314390/2/full/full/0/default.jpg) · [CJC5](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/51) · [APC7](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/48)
+
+### Le pâtissier de la famille
+
+Quatre ans avant ses deux sœurs, Marie Crouvoisier s’est mariée à Paris. Le 9 juillet 1921 à 11 h 15, elle épouse Léon Joseph Genin, pâtissier né à Culoz dans l’Ain. Tous deux habitent au 20 de la rue Bénard, dans le XIVᵉ arrondissement. Les parents de Marie, domiciliés à Juvelize, ont donné leur consentement par acte authentique. Au mariage de Constance en 1925, un Léon Genin signe comme témoin. Il est pâtissier à Malakoff. Son nom et son métier laissent penser que c’est le beau-frère de la mariée. Marie Rey, mère de Léon, est présente en 1921. Son mari, Joseph François Genin, est charron dans l’Ain.
+
+Sources · [CJC4](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/26) · [APC1](https://archives.paris.fr/_recherche-images/show/449269/image/326390/23/full/full/0/default.jpg) · [APC2](https://archives.paris.fr/_recherche-images/show/437269/image/314390/2/full/full/0/default.jpg)
+
+### Deux Victor à la saline
+
+Au mariage de Marie en 1921, son père Victor Crouvoisier est ouvrier de saline. Dix ans plus tard, la presse annonce une médaille d’honneur du travail en argent pour un Victor Crouvoisier, chauffeur à la saline de Salées-Eaux à Juvelize. Le journal de langue allemande évoque de longs services. Le père aurait alors 67 ans et son fils homonyme, 27. Le fils est lui aussi donné comme ouvrier de saline en 1933. Les journaux ne donnent ni l’âge ni les autres prénoms du médaillé, ce qui empêche de l’identifier avec certitude. Les photographies de la collection Rosart montrent les bâtiments et le transport des sacs de sel.
+
+Sources · [APC1](https://archives.paris.fr/_recherche-images/show/449269/image/326390/23/full/full/0/default.jpg) · [APC13](https://kiosque.limedia.fr/ark:/79345/df6tq8m87s7v7pdp/p2) · [APC14](https://kiosque.limedia.fr/ark:/79345/dnfccn04kbstpwx4/p5) · [APC15](https://kiosque.limedia.fr/ark:/79345/ds2qd61zh1bgfbgl/p4) · [DGC50](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=victor+marie+stanislas) · [APC16](https://www.image-est.fr/etapes-d-itineraire-saline-de-lezey-1148-131-115-0.html)
+
+### Quatre prénoms dans le train n° 27
+
+Le 16 novembre 1940, entre 7 h 30 et 8 h, des familles sont expulsées de Juvelize. La chronique du village cite parmi les foyers envoyés à Muret ceux de Jean-Baptiste et de Victor Crouvoisier. Dans l’index du train n° 27 vers la Haute-Garonne, deux lettres du nom sont inversées. Sous « Courvoisier », Jean et Félicie se suivent. Plus loin, Victor est suivi d’Appoline. Les quatre prénoms concordent avec les deux couples de Juvelize. Les registres de départ restent à examiner pour confirmer leur identité.
+
+Sources · [APC10](https://saulnois.juvelize.com/index.php/histoire/temoignages-37-45?start=3) · [APC11](https://de.geneanet.org/auswertungen/view/2187501/11?individu_filter=54663843) · [CJC2](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/49) · [CJ2](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/12) · [DGC49](https://gw.geneanet.org/domnaute?lang=en&n=demange&p=appoline) · [APC27](https://www.filae.com/search?ln=Crouvoisier&fn=Jean&pln=Robert&pfn=Felicie&sy=1944&ey=1944&yf=5) · [APC28](https://www.filae.com/search?ln=Crouvoisier&pln=Demange&sy=1943&ey=1943&yf=5) · [APC29](https://www.filae.com/search?ln=Demange&fn=Appoline&pln=Crouvoisier&pfn=Victor&sy=1943&ey=1943&yf=5)
+
+### À Juvelize, deux mariages et deux signatures
+
+Le 29 octobre 1895, Victor Crouvoisier épouse Appoline Demange. Moins de trois mois plus tard, le 21 janvier 1896, Jean-Baptiste Crouvoisier épouse Marie-Félicie Robert. Dans la table de Juvelize, les deux mariages portent le n° 1, chacun dans son année. Un témoin du second se nomme Ludwig dans le texte allemand et signe Louis Crouvoisier. Journalier à Donnelay, il a 35 ans. L’arbre hthomas donne à Jean-Baptiste un frère Louis dont l’âge et le village concordent, ainsi qu’un frère Victor. Le registre ne précise pas leur parenté.
+
+Sources · [CJC2](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/49) · [CJC3](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/11) · [CJ2](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/12) · [CJ3](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/13) · [CJC1](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois+germain+joseph) · [GHC41](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=louis)
+
+### La classe de Juvelize en 1937
+
+Sur la photographie de classe de 1937, le nom de Lucien Crouvoisier figure au rang du haut, en septième position depuis la gauche en comptant l’instituteur Joseph Panon. Le Lucien né à Juvelize en mars 1926 aurait alors onze ans. Dominique Graffard le présente comme le fils de Lucie et le petit-fils de Victor Crouvoisier et d’Appoline Demange. Il reste à vérifier cette filiation et l’identité de l’écolier.
+
+Sources · [APC9](https://saulnois.juvelize.com/index.php/histoire/temoignages-37-45/ecole-de-juvelize-en-1937) · [DGC56](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=lucie) · [DGC56_39](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=lucien) · [APC8](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=1090860)
+
+### Lucien, garde en Indochine
+
+Le 15 février 1952, Lucien Crouvoisier sert dans la 1ʳᵉ légion de marche de la garde républicaine. D’après le mémorial des gendarmes, il repère un engin piégé pendant une patrouille près de Hà Tiên, sur la route de Rạch Giá. Il ordonne à ses hommes de se mettre à l’abri avant d’être grièvement blessé dans l’explosion. Le Service historique de la Défense situe sa mort à l’hôpital de Kampot, au Cambodge. Il avait 25 ans. Sa fiche porte le matricule 2871 et la mention « Mort pour la France ». Le mémorial associatif lui attribue à titre posthume la Médaille militaire, la croix de guerre des théâtres d’opérations extérieurs avec palme de bronze et la croix de la Vaillance.
+
+Sources · [APC8](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=1090860) · [APC17](https://gendarmeriehommage.blogspot.com/1970/01/lucien-crouvoisier-15-fevrier-1952.html) · [APC18](https://www.force-publique.net/wp-content/uploads/2025/07/2025_10_20-bibliographie-histoire-GN.pdf#page=70)
+
+### Le retour de Jules à Thionville
+
+Jules Joseph Crouvoisier, né à Donnelay le 11 mars 1890, meurt en déportation à Glatz, en Silésie, le 21 février 1943. Plus de huit ans après, sa veuve et ses enfants annoncent dans Le Républicain lorrain le retour de son corps. L’inhumation est prévue pour le jeudi 13 septembre 1951 à Thionville-Saint-François. Son dossier est conservé à Caen sous la cote AC 21 P 439 648. L’arbre de hthomas le rattache à Hippolyte et à Marie-Christine Porgeront.
+
+Sources · [APC19](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=3367226) · [APC20](https://kiosque.limedia.fr/ark:/79345/dsjz005q3lq9zjfn/p2) · [GHC40_39](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=jules+joseph)
+
+### Eugène au maquis de La Salle
+
+Deux Eugène Crouvoisier ont un acte de naissance n° 7 à Juvelize, l’un en 1905 et l’autre en 1911. Le dossier de résistance conservé à Vincennes donne pour le second la date du 17 octobre 1911. Dans la liste des sous-officiers du maquis de La Salle, également appelé maquis d’Auberive ou maquis Max en Haute-Marne, L. Fontaine relève un adjudant Eugène Crouvoisier né en 1911 à Juvelize. Il indique pour cet homme une période de service du 28 août au 30 septembre 1944.
+
+Sources · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) · [DEF2](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=4198363) · [APC22](https://memoires52.blogspot.com/2019/03/sous-officiers-ffi-3-le-maquis-de-la.html)
+
+### La Médaille militaire à Metz
+
+En avril 1936, Le Lorrain publie le tableau de concours pour la Médaille militaire. Alphonse Edmond Crouvoisier y figure parmi les gendarmes de la légion d’Alsace et de Lorraine. En décembre, le journal reprend le décret du 10 décembre et nomme le gendarme Crouvoisier au milieu des mêmes collègues. Le 7 janvier 1937, après la revue de la place de la République à Metz, la brigade se réunit pour fêter son camarade décoré. Les articles de décembre et de janvier ne donnent plus ses prénoms. Il s’agit très probablement d’Alphonse Edmond.
+
+Sources · [CPR15](https://kiosque.limedia.fr/ark:/79345/dxc84vhjmsbmmkcb/p2) · [APC23](https://kiosque.limedia.fr/ark:/79345/d5x338c18ndx3p8t/p2) · [APC24](https://kiosque.limedia.fr/ark:/79345/dt9xpbjxt9nbjr00/p9) · [APC25](https://kiosque.limedia.fr/ark:/79345/d4h0l2dm77j1k377/p3) · [APC26](https://kiosque.limedia.fr/ark:/79345/drb7bdmj4l669qv9/p2)
+
+### François Chambourg, des tramways au métier de forain
+
+Dans la marge du mariage de Constance Crouvoisier et François Chambourg, célébré en 1925, une annotation consigne le jugement de divorce de juin 1936 et sa transcription du 4 février 1937. François, qui travaillait dans les tramways à son mariage, est devenu forain. Leurs vies se terminent à quatorze jours d’intervalle en avril 1973. Constance meurt à Houdan le 13, au lendemain de ses 73 ans, François à Paris le 27. L’année suivante, l’acte de décès de la sœur de Constance, Eugénie, distingue son domicile, Fontenay-aux-Roses, du lieu où elle s’est éteinte, Paris.
+
+Sources · [CJC5](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/51) · [APC2](https://archives.paris.fr/_recherche-images/show/437269/image/314390/2/full/full/0/default.jpg) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [APC4](https://archives.paris.fr/_recherche-images/show/425271/image/302392/20/full/full/0/default.jpg) · [APC3](https://archives.paris.fr/_recherche-images/show/425289/image/302410/21/full/full/0/default.jpg)
+
+### Sept enfants entre Bourdonnay et Donnelay
+
+Le mariage de Jean-Baptiste à Juvelize en 1896 donne les noms de ses parents, Franz Crouvoisier et Viktoria Poste. Dans l’arbre de hthomas, Jean-Baptiste est le cinquième de sept enfants. Hippolyte, le premier, serait né à Bourdonnay en 1858, avant le mariage des parents en 1860. Les six suivants sont tous situés à Donnelay. Le 29 septembre revient deux fois, en 1863 pour Victor et en 1865 pour Jean-Baptiste. Pour les reconnaître comme frères, il reste à retrouver la filiation de Victor dans un acte.
+
+Sources · [CJ2](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/12) · [CJ3](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/13) · [CJC1](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois+germain+joseph) · [GHC40](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hippolyte) · [GHC41](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=louis) · [GHC42](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois) · [GHCV](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=victor) · [GHC44](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=emile) · [GHC45](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=marie+clementine)
+
+### Les témoins des deux mariages parisiens
+
+Dans le premier acte du 9 mai, l’un des témoins, employé des transports en commun, habite au 102 de la rue de Rennes, comme la mariée. L’autre, Charles Demange, garde au bois de Boulogne et médaillé militaire, porte le nom de sa mère. Dans le second acte, Joseph Pougetoux, employé d’autobus, indique la même adresse à Montrouge que Michel Pougetoux, marié cinq minutes plus tôt. Le registre ne précise pas leur lien. Les parents des deux mariés vivent en Corrèze, à Saint-Exupéry et à Seilhac.
+
+Sources · [APC2](https://archives.paris.fr/_recherche-images/show/437269/image/314390/2/full/full/0/default.jpg)
+
+### Une date de naissance pour Victor fils
+
+Pour le fils présumé de Victor et Appoline, deux arbres proposent le 10 avril 1904 ou le 10 mai 1905. La table de Juvelize et le fichier des décès indiquent tous deux le 10 mars 1904. Le second donne ses trois prénoms, Victor Marie Stanislas. Un autre nom reste en suspens. Magdeleine, citée par Dominique Graffard, pourrait être Victoire Magdalena, née en septembre 1910. Les tables donnent les dates, sans nommer les parents.
+
+Sources · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [DGC48](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=victor) · [DGC50](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=victor+marie+stanislas) · [GHC39](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=victor+marie+stanislas) · [DGC53](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=magdeleine) · [DGC56](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=lucie)
+
+### Deux couples à Donnelay, un mariage à Ley
+
+Le 8 novembre 1887 à Donnelay, Louis aurait épousé Marie Louise Chamant. François et Marie-Louise Kissel se marient dans le même village le 6 novembre de l’année suivante selon la même généalogie. Entre ces deux dates, elle situe le mariage d’Hippolyte et de Marie-Christine Porgeront à Ley. Une fille de Louis, appelée Marie-Louise dans l’arbre, a laissé une trace jusqu’à Givors. Le fichier des décès indique les prénoms Marie Louise Joséphine et la date du 17 février 2008. Elle avait cent ans.
+
+Sources · [GHC40](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hippolyte) · [GHC40_36](https://gw.geneanet.org/hthomas?lang=en&n=porgeront&p=marie+christine) · [GHC41](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=louis) · [GHC41_36](https://gw.geneanet.org/hthomas?lang=en&n=chamant&p=marie+louise) · [GHC42](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois) · [GHC42_36](https://gw.geneanet.org/hthomas?lang=en&n=kissel&p=marie+louise) · [GHC41_43](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=marie+louise) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
+
+### Le 20 ou le 28 septembre ?
+
+Dans la table des décès du 14ᵉ arrondissement de Paris, une ligne donne le nom de Marie Lucie Crouvoisier et la date du 20 septembre 1963. Le numéro 4188 conduit au registre. L’officier d’état civil y a écrit en toutes lettres le 28 septembre, à 16 h 30. Il précise aussi que Marie Lucie était née à Juvelize, fille de Victor Crouvoisier et d’Apolline Demange. Elle avait 56 ans, était mariée à Pierre Martinie et habitait Verrières-le-Buisson.
+
+Sources · [APD27](https://archives.paris.fr/_recherche-images/show/425065/image/302186/21/full/full/0/default.jpg) · [APD28](https://archives.paris.fr/_recherche-images/show/90194/image/84729/2/full/full/0/default.jpg) · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53)
+
+### Une naissance rue Stoll
+
+À Thionville, le 10 octobre 1939, Le Messin félicite les Crouvoisier de la rue Stoll pour la naissance d’un garçon. Huit jours plus tard, la rubrique d’état civil donne les prénoms du nouveau-né, André Marcel, et ceux de son père, Jules Joseph, déjà retraité. André Marcel était né le 8 octobre. L’index des décès permet de le retrouver à Basse-Ham en juin 2006. Il reste à vérifier que son père est le Jules Joseph originaire de Donnelay.
+
+Sources · [APD29](https://kiosque.limedia.fr/ark:/79345/d4dp7vs1n5pxdb0l/p2) · [APD30](https://kiosque.limedia.fr/ark:/79345/d4d42cf6w8xh5rct/p3) · [APD31](https://kiosque.limedia.fr/ark:/79345/dk9csldp69l50pq6/p2) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
+
+### Deux familles de Juvelize en Haute-Garonne
+
+En 1940, la chronique de Juvelize cite deux foyers Crouvoisier parmi les familles envoyées à Muret. On retrouve ces noms dans les tables de successions de la Haute-Garonne. En 1943, l’index mentionne Appoline Demange, née vers 1871, et distingue un décès en Haute-Garonne d’une résidence en Moselle. Victor Crouvoisier apparaît comme conjoint. En 1944, la recherche au nom de Félicie Robert fait apparaître Jean Crouvoisier comme conjoint. Les actes de décès permettraient de préciser le parcours de ces deux femmes.
+
+Sources · [APC10](https://saulnois.juvelize.com/index.php/histoire/temoignages-37-45?start=3) · [APC11](https://de.geneanet.org/auswertungen/view/2187501/11?individu_filter=54663843) · [APC27](https://www.filae.com/search?ln=Crouvoisier&fn=Jean&pln=Robert&pfn=Felicie&sy=1944&ey=1944&yf=5) · [APC28](https://www.filae.com/search?ln=Crouvoisier&pln=Demange&sy=1943&ey=1943&yf=5) · [APC29](https://www.filae.com/search?ln=Demange&fn=Appoline&pln=Crouvoisier&pfn=Victor&sy=1943&ey=1943&yf=5)
+
+### Le feu près de l’église de Donnelay
+
+Le dimanche 2 décembre 1866, à 10 h 15, une maison qui abrite cinq ménages prend feu près de l’église. À l’alarme, les fidèles quittent l’office pour prêter main-forte aux pompiers. Quand les pompes de Gélucourt et d’Ommeray arrivent, les maisons voisines sont déjà hors de danger. Un témoin de Donnelay remercie par lettre dix hommes pour leur dévouement. L’un d’eux est nommé « F. Crouvoisier ». François, père de Jean-Baptiste, vivait alors au village. La seule initiale ne permet pas de reconnaître avec certitude l’homme qui a aidé ce jour-là.
+
+Sources · [PTD1](https://kiosque.limedia.fr/ark:/31124/d1bxjm5b6kvk782q/p3) · [FTD2](https://www.filae.com/search?ln=Crouvoisier&mln=Poste&ffn=Francois) · [CJ2](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/12)
+
+### Une fratrie entre Bourdonnay et Donnelay
+
+En 1858, Hippolyte ouvre la fratrie attribuée à François Crouvoisier et à Victoire Poste. Deux ans séparent sa naissance du mariage proposé pour ses parents. Dans les relevés d’état civil, il faut aussi chercher « Hypolite » pour retrouver sa trace. Les naissances de Louis, François, Victor, Jean-Baptiste et Émile se succèdent ensuite de 1860 à 1869. Marie Clémentine naît en 1875. Un point reste à éclaircir dans le registre du mariage de 1860, à rechercher d’abord à Bourdonnay. Les époux y ont-ils reconnu leur aîné ?
+
+Sources · [FTD2](https://www.filae.com/search?ln=Crouvoisier&mln=Poste&ffn=Francois) · [FTD3](https://www.filae.com/search?ln=Crouvoisier&fn=Clementine&ffn=Francois&mln=Poste) · [FTD4](https://www.filae.com/search?ln=Crouvoisier&fn=Hypolite&ffn=Francois&mln=Poste) · [FTD5](https://www.filae.com/search?ln=Crouvoisier&fn=Francois&pln=Poste&pfn=Marguerite+Victoire&sy=1860&ey=1860&yf=5) · [FTD19](https://www.filae.com/search?ln=Poste&fn=Marguerite+Victoire&pln=Crouvoisier&pfn=Francois&sy=1860&ey=1860&yf=5) · [FTD20](https://www.filae.com/search?ln=Crouvoisier&fn=Francois&pln=Poste&pfn=Marguerite+Victoire&sy=1860&ey=1860&yf=5&ay=&lon=&lat=&longmin=5.85159&latmin=48.56116&longmax=7.60941&latmax=48.92340&gid=&fc=&di=&ri=&pn=&mfn=&mln=&ffn=&fln=&tab=2&nf=0&fnf=0&fnvf=true&mp=false&cpf=2&dpf=3&pf=0&img=false&src=false&hka=false&rf=0&ord=0&srt=0&ps=50&pi=0&sp=&spi=&sl=&mz=10&uid=&hmtr=true&gmsr=true&fnr=&pe=&idf=true&ef=&sf=&pid=&fdi=) · [CJC1](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois+germain+joseph)
+
+### Trois prénoms et deux années de naissance
+
+Un relevé de naissance sous les noms de Germain Crouvoisier et de Mercy donne à leur fils François Germain Joseph l’année 1830. Une notice de mariage sous les mêmes noms de parents situe la naissance d’un François en 1833. Les naissances des enfants donnent à leur père les trois prénoms et un âge qui ramène vers 1830. Le registre de Donnelay doit permettre de vérifier si ces mentions désignent le même homme.
+
+Sources · [FTD1](https://www.filae.com/search?ln=Crouvoisier&fn=Francois&ffn=Germain&mln=Mercy) · [FTD5](https://www.filae.com/search?ln=Crouvoisier&fn=Francois&pln=Poste&pfn=Marguerite+Victoire&sy=1860&ey=1860&yf=5) · [GTD1](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=germain) · [GTD2](https://gw.geneanet.org/hthomas?lang=en&n=mercy&oc=1&p=marguerite)
+
+### Deux façons de nommer Catherine
+
+Dans les relevés du mariage de 1821 avec Joseph Poste, les noms de Catherine apparaissent dans l’ordre Rousselot Girard. L’arbre de Jean-Louis Strauss les donne dans l’ordre inverse, Girard-Rousselot. Le relevé du mariage situe aussi sa naissance en 1798. Les deux formes du nom seront utiles pour retrouver son acte. Elles ne suffisent pas à établir l’identité de son père.
+
+Sources · [FTD6](https://www.filae.com/search?ln=Rousselot&fn=Catherine&pln=Poste&pfn=Joseph&sy=1821&ey=1821&yf=5) · [C1](https://gw.geneanet.org/straussjeanloui?lang=en&m=A&n=crouvoisier&p=liliane+marguerite&t=Z&v=16&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) · [C3](https://gw.geneanet.org/chocoline?lang=en&m=A&n=crouvoisier&p=joseph&t=Z&v=10&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on)
+
+### Suzanne, employée de commerce à Nancy
+
+Le 20 janvier 1925, deux journaux de Nancy annoncent le projet de mariage de Suzanne Marie Adam et d’Alphonse Edmond Crouvoisier. Elle travaille dans le commerce et habite au 8 rue du Grand-Verger. Lui est gendarme à pied à Metz. Une précision relie le couple au village des Crouvoisier. Avant Metz, Alphonse habitait Juvelize.
+
+Sources · [PTD2](https://kiosque.limedia.fr/ark:/31124/d5r3g121tdpxp2vs/p3) · [PTD3](https://kiosque.limedia.fr/ark:/31124/dq4542pj8cst6d6p/p3) · [CJ5](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/52) · [CPR15](https://kiosque.limedia.fr/ark:/79345/dxc84vhjmsbmmkcb/p2)
+
+### Deux frères nés le même jour ?
+
+À Donnelay, l’arbre hthomas donne le 24 novembre 1870 pour la naissance de Paul et de Victor, les deux fils de Paul Crouvoisier et de Marie-Louise Vanière. Les relevés d’état civil donnent bien le même millésime pour les deux frères. Il faudrait lire les deux actes pour les dire jumeaux avec certitude. Vingt-neuf ans après, on retrouve leurs familles à Toul. Georges, le fils de Paul, y naît en août 1899 et Pierre, celui de Victor, en juillet 1900.
+
+Sources · [GTD10](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&oc=1&p=victor) · [GTD13](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&oc=1&p=paul) · [FTD9](https://www.filae.com/search?ln=Crouvoisier&ffn=Paul&mln=Vaniere) · [FTD23](https://www.filae.com/search?ln=Crouvoisier&fn=Paul&ffn=Paul&mln=Vaniere) · [GTD15](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&oc=1&p=georges) · [GTD12](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=pierre+marie+joseph) · [VPT1](https://www.filae.com/search?ln=Crouvoisier&fn=Paul&mln=Vaniere&ffn=Paul&sy=1870&ey=1870&yf=5) · [VPT2](https://www.filae.com/search?ln=Crouvoisier&fn=Victor&mln=Vaniere&ffn=Paul&sy=1870&ey=1870&yf=5) · [VPT3](https://www.filae.com/search?ln=Crouvoisier&fn=Victor&pln=Oberle&sy=1899&ey=1899&yf=5) · [VPT6](https://www.filae.com/search?ln=Crouvoisier&fn=Paul&mln=Vaniere&pln=Thiebaut)
+
+### Une maraîchère entre Toul et Nancy
+
+Le 11 mars 1924, L’Est républicain donne deux adresses pour la famille d’Eugénie Thiébaut, veuve Crouvoisier. L’une est à Nancy, au 17 rue du Téméraire. L’autre est route de la Folie, à Toul-Saint-Evre. Le faire-part dit qu’Eugénie était maraîchère. Elle est morte le 9 mars à Nancy, à 48 ans. Ses enfants annoncent le service du 13 mars à 11 h dans son église de Toul. Deux ans plus tard, la même adresse de Nancy et les cinq prénoms des enfants apparaissent dans le journal à la mort d’Amélie Richard, veuve Thiébaut.
+
+Sources · [PTD4](https://kiosque.limedia.fr/ark:/31124/dxmnm2qk834bq0kj/p2) · [PTD5](https://kiosque.limedia.fr/ark:/31124/d426vxfwn7x11m59/p2) · [PTD6](https://kiosque.limedia.fr/ark:/31124/d4vblftw435r1h9g/p3) · [FTD24](https://www.filae.com/search?ln=Thiebaut&fn=Marie&ffn=Benoit&mln=Richard&pln=Crouvoisier)
+
+### Trois métiers au 17 rue du Téméraire
+
+Dans les publications de mariage de Nancy, la même adresse revient trois fois. En avril 1925, René Armand Crouvoisier, télégraphiste, y habite quand paraissent ses bans avec Eugénie Hurel. En juin 1926, c’est au tour de Marcel Louis, chauffeur d’automobile. En juillet, Georgette, employée de commerce, réside au même numéro tout en gardant son domicile à Toul, où André Sérier est menuisier. Une petite annonce d’avril 1925 donnait déjà cette adresse et le nom Crouvoisier. Un conducteur d’automobile cherchait une place à Nancy, sans préciser son prénom.
+
+Sources · [PTD8](https://kiosque.limedia.fr/ark:/31124/dcz0zmwb9fkpsf5q/p4) · [PTD9](https://kiosque.limedia.fr/ark:/31124/d15pb4nr8p323974/p4) · [PTD10](https://kiosque.limedia.fr/ark:/31124/d9cgqr46s3csphhr/p3) · [PTD11](https://kiosque.limedia.fr/ark:/31124/dm24mmwlcg6sdn6f/p6) · [FTD21](https://www.filae.com/search?ln=Hurel&pln=Crouvoisier&pfn=Rene) · [VPT20](https://www.filae.com/search?ln=Hurel&pln=Crouvoisier&fn=Eugenie&sy=1925&ey=1925&yf=5)
+
+### Louis ou Léon à Toul
+
+À la rubrique des naissances de Toul du 12 au 19 décembre 1907, L’Est républicain annonce Louis Crouvoisier. Le prénom Louis revient dans les faire-part de 1924 et 1926, aux côtés de Georges, René, Marcel et Georgette. Les relevés de naissance donnent sous les mêmes noms de parents un Louis et un Léon en 1907. L’arbre hthomas retient Léon, le 13 décembre. Le registre permettra de voir si deux enfants sont nés ou si le même prénom a été lu de deux façons.
+
+Sources · [PTD7](https://kiosque.limedia.fr/ark:/31124/dh3rxzv8j43kvz8v/p3) · [PTD4](https://kiosque.limedia.fr/ark:/31124/dxmnm2qk834bq0kj/p2) · [PTD6](https://kiosque.limedia.fr/ark:/31124/d4vblftw435r1h9g/p3) · [FTD14](https://www.filae.com/search?ln=Crouvoisier&fn=Louis&ffn=Paul&mln=Thiebaut) · [FTD15](https://www.filae.com/search?ln=Crouvoisier&fn=Leon&ffn=Paul&mln=Thiebaut) · [GTD19](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=leon)
+
+### Deux bicyclettes à la fête de Vic
+
+En août 1928, Le Messin raconte une mésaventure arrivée à un Victor Crouvoisier de Juvelize. À la sortie de la fête de Vic-sur-Seille, il ne retrouve plus son vélo chez le cafetier. Il repart avec le seul qui reste et le rapporte le lendemain à la gendarmerie. À Château-Salins, il retrouve le propriétaire de la bicyclette. Celui-ci l’avait prêtée à un jeune homme pour aller à la même fête. En repartant, celui-ci avait pris le premier vélo venu. Le journal annonce un arrangement à l’amiable. À Juvelize, le père et le fils portent le prénom Victor. Lequel des deux était à la fête ?
+
+Sources · [VPT12](https://kiosque.limedia.fr/ark:/79345/dnz0hp5ktdpznkzm/p4) · [CJC2](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/49) · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) · [APC2](https://archives.paris.fr/_recherche-images/show/437269/image/314390/2/full/full/0/default.jpg)
+
+### Georgette au palmarès de l’école Jules-Ferry
+
+Le samedi 3 août 1912, à dix heures du matin, les écoliers de Toul se retrouvent au théâtre municipal. Les musiciens du 156ᵉ participent à la distribution des prix et les élèves de l’école Paul-Bert chantent en chœur. Le lendemain, le journal publie les noms de cinq petites filles du cours préparatoire de Jules-Ferry distinguées par un prix d’honneur. La dernière de la liste s’appelle Georgette Crouvoisier. Le nom, la ville et l’âge concordent avec la fille de Paul et d’Eugénie, qui vient d’avoir six ans.
+
+Sources · [VPT11](https://kiosque.limedia.fr/ark:/31124/dq81cnsdt0tsbhd0/p4) · [PTD4](https://kiosque.limedia.fr/ark:/31124/dxmnm2qk834bq0kj/p2) · [GTD18](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=georgette+marie+emelie)
+
+### Un jardinier et une maraîchère à Toul
+
+En janvier 1898, l’état civil de Toul annonce le mariage prochain de Paul Crouvoisier, jardinier, et de Marie Eugénie Thiébaut, alors sans profession déclarée. Un quart de siècle plus tard, Eugénie est veuve. La famille la dit maraîchère dans son faire-part et la rubrique d’état civil emploie le mot « jardinière », le métier qui figurait à côté du nom de Paul lors des bans.
+
+Sources · [VPT7](https://kiosque.limedia.fr/ark:/31124/dhtx3llrqhmc9vdg/p3) · [PTD4](https://kiosque.limedia.fr/ark:/31124/dxmnm2qk834bq0kj/p2) · [PTD5](https://kiosque.limedia.fr/ark:/31124/d426vxfwn7x11m59/p2) · [PTD6](https://kiosque.limedia.fr/ark:/31124/d4vblftw435r1h9g/p3)
+
+### Marie Camille, de mère en fille
+
+À Dombasle-sur-Meurthe, le mariage de Suzanne Marie Camille Crouvoisier et de François Antoine est daté du 28 novembre 1885. Dès l’année suivante, on retrouve les deux derniers prénoms de Suzanne chez leur fille, Marguerite Marie Camille. Les relevés des naissances de Meurthe-et-Moselle font ensuite apparaître Paul Victor en 1889 et Léon en 1895.
+
+Sources · [VPT15](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=suzanne+marie+camille) · [VPT16](https://www.filae.com/search?ln=Crouvoisier&fn=Suzanne&pln=Antoine) · [VPT17](https://gw.geneanet.org/straussjeanloui?lang=en&n=antoine&oc=11&p=francois) · [VPT18](https://www.filae.com/search?ln=Antoine&mln=Crouvoisier&mfn=Suzanne&ffn=Francois) · [VPT19](https://www.filae.com/search?ln=Antoine&pln=Crouvoisier&pfn=Suzanne)
+
+### Quatre foyers autour de Germain et Marguerite
+
+Dans les relevés de Donnelay, quatre prénoms reviennent avec les noms de Germain Crouvoisier et de Marguerite Mercy. Paul est né en 1835, Christine en 1837, Jean-Pierre en 1840 et Appoline Catherine en 1844. Les descendants de Christine se retrouvent à Bourdonnay et à Ley, ceux de Jean-Pierre à Bezange-la-Petite et à Dombasle. Les actes de naissance sont à comparer à celui de François, qui serait leur aîné.
+
+Sources · [FTD1](https://www.filae.com/search?ln=Crouvoisier&fn=Francois&ffn=Germain&mln=Mercy) · [FTD7](https://www.filae.com/search?ln=Crouvoisier&ffn=Germain&mln=Mercy&mfn=Marguerite) · [FTD8](https://www.filae.com/search?ln=Crouvoisier&fn=Paul&ffn=Germain&mln=Mercy) · [GTD1](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=germain) · [GTD2](https://gw.geneanet.org/hthomas?lang=en&n=mercy&oc=1&p=marguerite) · [GTD20](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=christine) · [GTD3](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=jean+pierre) · [GTD24](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=appoline) · [GTD8](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=paul) · [VPT15](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=suzanne+marie+camille)
 
 ## [La famille Hübsch à Riedseltz](https://racines.pieper.fr/#hubsch)
 
@@ -1000,7 +1192,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 512 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 527 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -2016,6 +2208,54 @@ Anna Maria Spad, épouse du cordonnier Peter Leinenbach, porte les mêmes préno
 
 Sources · [SW7](https://gw.geneanet.org/ejacobs?lang=fr&n=spad&oc=1&p=anna+maria) · [SW15](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spath&p=annae+mariae) · [SW16](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spad&p=anna+maria) · [RSR830](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spadt&p=peter) · [RSR831](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=65&p=katharina)
 
+### Deux instituteurs à ne pas confondre
+
+Dans son histoire de l’école de Thalexweiler, Erwin Grimm reproduit la nécrologie d’un Johann Weis, né à Trèves en 1808. Quelques lignes plus bas, il nomme aussi Johann Peter Weiß. C’est ce dernier qui a épousé Maria Josephine Jager et réclamé une augmentation pour sa nombreuse famille. Les dates de son entrée à l’école et à la sacristie viennent du même livre des familles. La nécrologie ne renseigne donc pas le décès du mari de Maria Josephine.
+
+Sources · [TWE1](https://www.besse.de/thomas/heimatverein/Schriften/6_Geschichte-Geschichten-Grimm_2021_kl.pdf#page=28) · [RSRT544](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=544) · [TWE2](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-huelzweiler.pdf#page=457)
+
+### À quel Rémering est-il né ?
+
+Le livre de Thalexweiler donne « Rémering/Moselle » et le 23 mai 1802. L’index de Hülzweiler cite le même village et la même année. À Rémering-lès-Puttelange, le relevé d’une naissance en 1802 fait apparaître Jean-Pierre Weiss quand on recherche un père prénommé Charles et une mère appelée Ève Peterman. Un arbre donne pourtant le 11 juin pour le fils Pierre. Dix-neuf jours séparent les deux dates. Rien ne permet encore de trancher entre ce foyer et celui de Karl Weis et Eva Schwarzbach proposé pour 1797.
+
+Sources · [RSRT544](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=544) · [TWE2](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-huelzweiler.pdf#page=457) · [TWE4](https://www.filae.com/search?ln=Weiss&fn=Jean+Pierre&sy=1802&ey=1802&yf=5&ffn=Charles&mln=Peterman&mfn=Eve&lon=6.93783&lat=49.03638&gid=2984069&fc=PPL&di=2991627&ri=11071622&pn=R%C3%A9mering-l%C3%A8s-Puttelange%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [TWE6](https://gw.geneanet.org/schweikert?lang=fr&n=weiss&p=pierre) · [SW10](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=1&p=johann+peter) · [RSR408](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&p=karl) · [RSR409](https://gw.geneanet.org/go2sellef?lang=nl&n=schwarzbach&p=eva)
+
+### Les six naissances de Rémering-lès-Puttelange
+
+De 1797 à 1809, les relevés font apparaître Jean, Nicolas, Jean-Pierre, Jean-Nicolas, Charles et Catherine sous le nom de Weiss. La généalogie de la famille Petermann cite un père cantonnier et berger, Charles Georges, originaire de Valmont. Elle fait de Jean, né en 1797, un maréchal-ferrant marié sur place en 1816. Pour reconnaître l’instituteur parmi ces garçons, la pièce décisive serait son mariage à Lisdorf le 16 mai 1825. Le registre de prairial an X permettrait de départager les deux dates de 1802.
+
+Sources · [TWE5](https://www.filae.com/search?ln=Weiss&sy=1790&ey=1811&yf=5&mln=Peter*&mfn=Eve&lon=6.93783&lat=49.03638&gid=2984069&fc=PPL&di=2991627&ri=11071622&pn=R%C3%A9mering-l%C3%A8s-Puttelange%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [TWE7](https://gw.geneanet.org/schweikert?lang=fr&n=weiss&p=charles+georges) · [TWE8](https://gw.geneanet.org/schweikert?lang=fr&n=weiss&p=jean) · [TWE9](https://gw.geneanet.org/schweikert?lang=fr&n=petermann&oc=4&p=eve) · [TWE10](https://www.mairie-remeringlesputtelange.fr/sites/default/files/bulletin_municipal/rem3-2.pdf#page=5) · [TWE11](https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/) · [RSRT544](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=544)
+
+### Deux garçons nés un 14 mars
+
+Dans la famille du tuilier Johann Rollar, époux de Maria Weis, deux Peter sont nés un 14 mars. L’oncle, né en 1801, était cultivateur. Le frère, né en 1830, a exercé les métiers de tailleur et de mineur. On les distingue aussi par leurs mariages, l’un avec Angela Schäfer en 1827 à Eppelborn, l’autre avec Elisabeth Fritz en 1859 à Schwarzenholz. Les deux frères Johann et Peter occupent deux notices consécutives du livre de Schwarzenholz, les numéros 696 et 697, selon les renvois de Thalexweiler.
+
+Sources · [RSRT374](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=374) · [TWE2](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-huelzweiler.pdf#page=457) · [TWE3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-huelzweiler.pdf#page=328)
+
+### Une maison pour 33 thalers
+
+Le 25 février 1764, le journalier Theodor Dietrich Rollar achète une maison à Thalexweiler. Trois semaines plus tard, une seconde mention concerne les hypothèques. Les auteurs renvoient à deux pièces du notariat de Schaumburg. Les trois enfants du couple sont nés à Kostenbach. Johann, le garçon de dix ans au moment de la vente, se mariera au village avec Elisabeth Wagner en 1790. Leur premier enfant, Nikolaus, deviendra le père du tuilier.
+
+Sources · [TSR373](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=373) · [RSRT374](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=374)
+
+### Deux enfants en partance pour la Hongrie
+
+Le 5 mai 1733, Michael Wagner et Johanna Schu vendent leurs terres pour trente thalers avant leur départ pour la Hongrie. Peter a deux ans et Maria six mois. Le livre donne leur destination sans nommer le village d’arrivée. Peter, le frère de Michael, reste dans la région et devient échevin. Sa petite-fille Elisabeth Wagner épouse Johann Rollar à Thalexweiler. La famille entre dans l’histoire des Weis deux générations plus tard, lorsque le tuilier épouse Maria en 1844.
+
+Sources · [TSR528](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=528) · [TSR529](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=529) · [TSR373](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=373) · [RSRT374](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=374)
+
+### Au moulin d’Aschbach, une vente entre proches
+
+À Aschbach, Peter Schweitzer et Maria Theis confient le moulin pour quatorze ans à Michel Sause de Bouzonville en 1716. En 1729, les frères Wilhelm et Johann Adam Schmitt leur achètent des terres, puis une prairie. Johann Adam a épousé leur fille Barbara. La sœur de Johann Adam, Apollonia, a épousé le forgeron Nikolaus Wagner. Les deux branches se rejoignent dans le couple formé par Johann Wagner et Anna Maria Schweitzer. Un doute subsiste sur l’âge des grands-parents du côté Schweitzer.
+
+Sources · [TSR479](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=479) · [TSR480](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=480) · [TSR407](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=407) · [TSR409](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=409) · [TSR528](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=528) · [TSR529](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=529)
+
+### Ce que comptait une ferme en 1708
+
+À Schellenbach, le dénombrement repris dans le livre de Thalexweiler distingue les biens de Peter Schmitt de ceux de Matthias, son fils marié qui habite sous son toit. Du côté de Peter, le relevé compte quatre chevaux, quatre vaches, vingt-huit moutons et quinze porcs. À Aschbach, son fils Johann Adam ne possède qu’une vache. Il loge chez son beau-père Peter Schweitzer avec Barbara et leur petite fille. C’est par Apollonia, sœur de Johann Adam, que cette histoire rejoint la famille du tuilier.
+
+Sources · [TSR407](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=407) · [TSR409](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=409) · [TSR480](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=480) · [TSR528](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=528)
+
 ### Deux dates pour les noces de Jakob et Anna
 
 Le mercredi 18 janvier 1882 à Saarwellingen, ou le lundi 23 à Schwarzenholz ? Les deux arbres donnent les mêmes jours de naissance et de décès pour le mineur Jakob Mohr. Mickael Vogt cite lui-même jlec03, qui retient le 18. Le relevé de rfalk1 indique le 23 et renvoie au livre des familles de Schwarzenholz. Les cinq jours d’écart pourraient séparer la cérémonie civile du mariage religieux. Pour le savoir, comparer le registre civil de Saarwellingen avec le Kb 7 de Saint-Barthélemy. Dans la même paroisse, le Kb 3 couvre les baptêmes de 1858 et 1859. Ils permettraient de comparer les noms des parents des époux.
@@ -2708,9 +2948,9 @@ Sources · [SB1](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-beru
 
 ### Du champ à l’atelier de couture
 
-Anna Maria est la fille de Matthias Mang, tailleur d’habits de Schaffhausen, et d’Anna Eva Burg, née à Fürstenhausen. Le mariage est situé à Wadgassen en 1770. Le père et le grand-père de Matthias, Johannes et Michael, sont donnés comme cultivateurs. Le relevé remonte à Markus Mang, né en 1639, et Maria Löw, née vers 1645. En comptant Yvette, ce sont dix générations possibles.
+Anna Maria est la fille de Matthias Mang, tailleur d’habits de Schaffhausen, et d’Anna Eva Burg, née à Fürstenhausen. Le mariage est situé à Wadgassen en 1770. Le père et le grand-père de Matthias, Johannes et Michael, sont donnés comme cultivateurs. Les relevés remontent à Markus Mang et Maria Löw. Le baptême d’un Marcus en avril 1640 à Umhausen ouvre une piste au Tyrol.
 
-Sources · [TJ169](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=anna+maria) · [TJ338](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=matthias) · [TJ339](https://gw.geneanet.org/ejacobs?lang=fr&n=burg&p=anna+eva) · [TJ676](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=johannes) · [TJ677](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=4&p=anna) · [TJ1352](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=michael) · [TJ1353](https://gw.geneanet.org/ejacobs?lang=fr&n=klein&p=agnes)
+Sources · [TJ169](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=anna+maria) · [TJ338](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=matthias) · [TJ339](https://gw.geneanet.org/ejacobs?lang=fr&n=burg&p=anna+eva) · [TJ676](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=johannes) · [TJ677](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=4&p=anna) · [TJ1352](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=michael) · [TJ1353](https://gw.geneanet.org/ejacobs?lang=fr&n=klein&p=agnes) · [SFT68](https://matriken.tirol.gv.at/view/699369) · [SFB283](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283)
 
 ### Un tisserand de Beeden à Völklingen
 
@@ -3131,6 +3371,132 @@ Sources · [KG22](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=7&p
 À Bous, Georg Kirch épouse Gertrud Luxenburger en 1684. Deux Michael Kirch apparaissent à la même page de l’index. Celui qui se marie en 1704 avec Anna Margaretha Speicher est né en 1678, six ans seulement avant le mariage de Georg. L’autre, né vers 1614 et marié à Katharina, correspond au couple proposé par Édouard Jacobs. L’âge permet d’écarter le plus jeune. Le lien avec l’aîné reste à confirmer.
 
 Sources · [RSRB205](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=205) · [TJ2710](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=georg) · [TJ1355](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=catherine+elisabeth) · [RSR5420](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&oc=1&p=michael) · [RSR5421](https://gw.geneanet.org/ejacobs?lang=fr&n=n&oc=1&p=katharina)
+
+### Le baptême de Marcus dans le Tyrol
+
+Sur la page de droite du registre d’Umhausen, la cinquième inscription d’avril 1640 nomme Marcus, fils de Philipp Mang et d’Elisabeth Santer. Une tache empêche de lire le jour. Le 1ᵉʳ avril 1639 donné dans plusieurs arbres reste sans confirmation. Hermann Mang raconte que Markus a quitté le Tyrol pour Schaffhausen en 1664. Quatre ans plus tard, les relevés de Sarre signalent le mariage de Markus Mang avec Maria Löw. Il reste à établir que le mari de Maria est bien l’enfant d’Umhausen.
+
+Sources · [SFT68](https://matriken.tirol.gv.at/view/699369) · [SFT67](https://matriken.tirol.gv.at/view/699359) · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SFW2](https://www.werbeln.de/app/download/32236114/Ahnentafel%2BPeter%2BMang.pdf) · [SFB283](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283) · [SF3823](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=markus) · [SF3824](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=low&oc=1&p=maria) · [SFW4](https://www.wikitree.com/wiki/Mang-235)
+
+### Deux registres et trois noms
+
+À la fin des mariages de 1631, le prêtre d’Umhausen dit Philipp Mang veuf. Il inscrit Elisabeth sous la forme Santerin. Hans et Peter Mang sont témoins. Le jour semble être le 29 avril, tandis que des relevés donnent le 26. Dans le livre des morts, la ligne du 5 novembre 1654 clôt la page avec le nom de Philipp. Dix ans plus tard, deux décès se suivent de près. Abraham Schöpf meurt le 27 janvier 1665. Elisabeth Santer, sa veuve, meurt le 1ᵉʳ février.
+
+Sources · [SFT205](https://matriken.tirol.gv.at/view/701312) · [SFT241](https://matriken.tirol.gv.at/view/700376) · [SFT246](https://matriken.tirol.gv.at/view/700311) · [SF3855](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=philipp) · [SF3856](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=santer&p=elisabeth) · [SFW5](https://gw.geneanet.org/hbetting?lang=en&n=santer&p=elisabeth)
+
+### Huit florins à Völklingen
+
+En 1503, Rupert d’Ensdorf vend sa part d’un bien à Völklingen pour huit florins. À Lisdorf, on le retrouve chez les tonneliers et parmi les échevins. Dans une autre transaction, il échange sa part d’une maison et d’une cour à Ensdorf avec Thiell de Roden, présenté comme le frère de sa femme Katharina. La notice de König donne la cote du document de 1503. Ces récits nous parviennent par les relevés des généalogistes. La filiation proposée passe par Margaretha Rupert et les Kiefer de Werbeln, puis par Susanna Kiefer, la mère présumée de Maria Löw.
+
+Sources · [SFR1](https://www.koenig-inter.net/ahnenp/122816.htm) · [SFR7](https://gw.geneanet.org/rzender?lang=en&n=von+ensdorf&p=rupert) · [SFB363](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=363) · [SFB362](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=362) · [SF3870](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupert&p=margaretha) · [SFR4](https://gw.geneanet.org/rzender?lang=en&n=rupert&p=margaretha) · [SFB200](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=200) · [SFB202](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=202) · [SFB257](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=257) · [SF3858](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&p=susanna)
+
+### Le nom d’un échevin en 1519
+
+Gerstlis, Gertlis ou Gerslois. Derrière ces graphies, des généalogistes reconnaissent un échevin cité en 1519 dans le registre judiciaire de Lisdorf et d’Ensdorf. Ils proposent d’en faire le père de Rupert. L’index de Bous estime sa naissance vers 1470, une autre généalogie vers 1455. En remontant encore, on trouve un Gerst donné pour mort vers 1480 et inscrit dans une corporation en 1556. L’arbre s’arrête à Gerstlis en attendant de pouvoir distinguer ces hommes.
+
+Sources · [SFR1](https://www.koenig-inter.net/ahnenp/122816.htm) · [SFR2](https://gw.geneanet.org/rzender?lang=en&n=von+ensdorf&p=gerstlis) · [SFR7](https://gw.geneanet.org/rzender?lang=en&n=von+ensdorf&p=rupert) · [SFR8](https://gw.geneanet.org/rzender?lang=en&n=von+ensdorf&p=gerst) · [SFB135](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=135)
+
+### Dix personnes sur la photographie de Werbeln
+
+Hermann Mang a conservé les noms de chacun, jusqu’à leur place sur la photo. Au premier rang, Anna Hamm est assise entre ses jumeaux Christoph et Anna Maria, nés trois jours avant Noël 1881. À côté d’eux se trouvent Peter, le père, et Johann. Cinq fils sont debout. Le relevé de famille compte deux autres enfants. Adam meurt en avril 1892 avant ses quatre mois et Katharina en juillet, à cinq ans.
+
+Sources · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SFW3](https://www.werbeln.de/app/download/32236111/Stammbaum%2BPeter%2BMang.pdf) · [SF3901](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=peter) · [SF3916](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hamm&p=anna) · [SF3922](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=christoph) · [SF3923](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=anna+maria) · [SF3924](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=katharina) · [SF3926](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=adam)
+
+### Cinq portes dans la même rue
+
+Dans la Ludweilerstraße à Werbeln, on pouvait passer de chez Peter au n° 95 à chez son frère Christoph au 97. En redescendant la rue, on trouvait Wilhelm au 59, Anna dans l’ancienne auberge Robine au 47 et Nikolaus au 31. Hermann Mang situe Paul à Differten, Franz à Friedrichweiler et Johann à Merten. Huit enfants de la même famille, ceux que l’on voit autour de leurs parents sur le portrait.
+
+Sources · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SFW3](https://www.werbeln.de/app/download/32236111/Stammbaum%2BPeter%2BMang.pdf) · [SF3917](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=7&p=peter) · [SF3918](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=wilhelm) · [SF3919](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=paul) · [SF3920](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=franz) · [SF3921](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=johann) · [SF3922](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=christoph) · [SF3923](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=anna+maria) · [SF3925](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=10&p=nikolaus)
+
+### Deux chemins vers Peter Mang
+
+Le père de Peter porte le même nom que lui. Sa mère s’appelle Elisabeth Abel. Pourtant, en remontant par elle aussi, on retrouve les Mang. Sa grand-mère Anna Margarethe est la sœur d’Anna Maria Mang, l’épouse du maître d’école de la branche Breyer. Le schéma suit les deux lignées que proposent les relevés. La date de naissance de la mère attribuée à Andreas soulève une difficulté dans la branche paternelle.
+
+Sources · [SFW2](https://www.werbeln.de/app/download/32236114/Ahnentafel%2BPeter%2BMang.pdf) · [SF3806](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=michael) · [SF3807](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klein&p=agnes) · [SF3713](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=joes) · [SF3940](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=matthias) · [SF3937](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=anna+margarethe) · [SF3942](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&p=johann) · [SF3904](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=5&p=elisabeth) · [SF3759](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=johannes+wilhelm) · [SF3797](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=andreas) · [SF3902](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=nikolaus) · [SF3900](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=peter) · [SF3901](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=peter)
+
+### Trois fils du même prénom
+
+À Werbeln, le relevé de Peter Mang et d’Elisabeth Abel donne le prénom Peter à trois garçons nés en 1832, 1836 et 1846. Les mariages permettent de séparer les deux derniers. En 1866, celui de 1836 épouse Elisabeth Tabellion à Hostenbach. Les mères des époux seraient deux sœurs Abel. Six ans plus tard, celui de 1846 se marie à Ludweiler avec Anna Hamm. C’est lui qui figure sur le portrait de Werbeln. Le sort de l’aîné reste inconnu.
+
+Sources · [SF3900](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=peter) · [SF3904](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=5&p=elisabeth) · [SF3905](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=peter) · [SF3907](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=georg) · [SF3908](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=5&p=peter) · [SF3901](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=peter) · [SF3916](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hamm&p=anna) · [SF4074](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=tabellion&oc=4&p=elisabeth) · [SF3955](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=1&p=anna+katharina) · [SF3937](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=anna+margarethe) · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SFW2](https://www.werbeln.de/app/download/32236114/Ahnentafel%2BPeter%2BMang.pdf)
+
+### Deux frères Eberhard, deux mariées Mang
+
+À Völklingen, le 26 septembre 1797, Johannes Peter Eberhard épouse Anna Maria Mang. Son frère Johannes épouse Elisabeth Mang. Anna Maria a 43 ans et le relevé lui attribue déjà dix enfants avec Johann Peter Kiefer. Elisabeth a 17 ans. Les deux femmes descendraient des frères Johannes et Johannes Wilhelm Mang, l’une par son père, l’autre par son grand-père. À Hostenbach, le 6 août 1800, le petit Konrad, fils d’Elisabeth, meurt à onze mois. Trois jours après naît son cousin Georg, fils d’Anna Maria. Il meurt à son tour le 29 octobre.
+
+Sources · [SF3694](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=johannes+peter) · [SF3700](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=anna+maria) · [SF3709](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=johannes) · [SF3712](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=5&p=elisabeth) · [SFJEL](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=elisabeth) · [SFJGE](https://gw.geneanet.org/ejacobs?lang=en&n=eberhard&oc=2&p=georg) · [SFK83](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=83) · [SFB86](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=86) · [SFB283](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283) · [SF3759](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=johannes+wilhelm) · [SF3713](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=joes) · [SF3742](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=paul) · [SF3806](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=michael) · [SF3780](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=konrad) · [SF3701](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=2&p=georg)
+
+### Un seul grand-père pour les deux mariés
+
+Le 21 juillet 1817 à Wadgassen, Anna Kiefer épouse Nikolaus Mang. Le père de Nikolaus, Georg, serait né du premier mariage de Johannes Mang avec Anna Fischer. La mère d’Anna, Anna Maria, serait issue du second mariage de Johannes avec Anna Maria Kircher. Dans cette reconstitution, les époux sont petits-enfants du même cultivateur de Schaffhausen.
+
+Sources · [SF3754](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&p=anna) · [SF3778](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=nikolaus) · [SF3733](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=joes+georgius) · [SF3713](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=joes) · [SF3714](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kircher&p=anna+maria) · [SFJAM](https://gw.geneanet.org/ejacobs?lang=de&n=mang&oc=4&p=maria) · [SF3700](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=anna+maria) · [SF3767](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wirtz&p=margarethe) · [SF3715](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=1&p=johann+peter)
+
+### Le même jour, à sept ans d’intervalle
+
+Le 12 janvier 1819, Anna Margarete Truntzler épouse Paul Ahr à Wadgassen. Le 12 janvier 1826, sa sœur Elisabeth y épouse Johann Fritz. Les deux maris ont la même mère, Anna Danner. En avril 1799, elle a perdu son premier mari, Paul Ahr. Leur fils est né en octobre et a reçu le prénom du défunt. Anna a épousé Jakob Fritz en janvier 1800, puis donné naissance à Johann en mars 1802. Les deux sœurs sont les filles du maître d’école Johann Truntzler.
+
+Sources · [SF3964](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=6&p=johann) · [SF3943](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=anna+maria) · [SF3967](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=anna+margarete) · [SF3969](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=4&p=elisabeth) · [SF4070](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=ahr&oc=1&p=paul) · [SF4072](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&oc=6&p=johann) · [SF4102](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=ahr&p=paul) · [SF4103](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=danner&oc=1&p=anna) · [SF4104](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&p=jakob)
+
+### Dix-huit jours après la mort de Paul
+
+Joséphine Sabine, la mère de Guillaume Breyer, aurait eu quatre aînés et trois cadets. Le 1ᵉʳ décembre 1871, la petite Elisabeth Karoline meurt peu après son premier anniversaire. Son père Paul meurt le 12 février 1872. Dix-huit jours plus tard, le 1ᵉʳ mars, naît Nikolaus à Schaffhausen. Joséphine a alors quatre ans et demi. À l’autre bout de la fratrie, la naissance de Sophia précède d’un mois le mariage de Paul et Margaretha. Il faudra lire l’acte de Völklingen pour confirmer sa filiation.
+
+Sources · [KG9](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=paul) · [KG10](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=forster&p=margaretha+karolina) · [SF1](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=182) · [SF4082](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=sophia) · [SF4084](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=2&p=johann) · [SF4087](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=karl) · [SF4088](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=margarethe+mathilde) · [SF4089](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=6&p=elisabeth) · [SF4090](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=elisabeth+karoline) · [SF4091](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=10&p=nikolaus) · [DU4](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370)
+
+### Thiery à Wehrden, Thiry à Wadgassen
+
+Margarethe Mathilde, sœur aînée de Joséphine, épouse Johann Thiery en 1886. Leurs deux premiers enfants sont inscrits dans la généalogie à Wehrden sous le nom de Thiery. À partir de 1889, à Wadgassen, on rencontre aussi Thiry. Il y a seize entrées jusqu’en 1906. Ce nombre appelle une vérification. Battis, daté de 1898 sans jour ni mois, pourrait être un prénom familier de Johann Baptist, né trois ans plus tôt. Les deux entrées restent signalées.
+
+Sources · [SF4088](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=margarethe+mathilde) · [SF4159](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=1&p=johann) · [SF4160](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=2&p=johann) · [SF4161](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&p=august) · [SF4162](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=georg) · [SF4166](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=johann+baptist) · [SF4169](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&p=battis) · [SF4175](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=2&p=anna)
+
+### De la Vieille-Verrerie aux métiers à tisser
+
+Le 13 janvier 1778 à Forbach, Madeleine Brockheiser, de la Vieille-Verrerie, épouse Jean Adam Folmer. Deux dates circulent pour sa naissance en octobre 1746, le 14 et le 17. Jean Adam est tisserand. Leur fils Jean, né à Petite-Rosselle à la fin de 1778, exerce à son tour ce métier. Il y épouse Marguerite Hubig en 1799, puis Suzanne Bredinger en 1818. La mère de Madeleine est Anna Eva Karrenbauer, sœur d’Anna Katharina de la branche Truntzler.
+
+Sources · [SFG62](https://www.genealogie-lorraine.fr/file/revue/062%20Genealogie%20Lorraine%20index%C3%A9.pdf#page=55) · [SFBE4](https://gw.geneanet.org/dahlem?lang=en&n=brockheiser&p=madeleine) · [SFBE5](https://gw.geneanet.org/schweikert?lang=en&n=folmer&oc=1&p=jean) · [SFBE6](https://gw.geneanet.org/schweikert?lang=en&n=hubig&p=marguerite) · [SF3705](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=brockheiser&p=madeleine) · [SF3688](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bruchhelker&p=johannes) · [SF3677](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+eva) · [SFK156](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=156) · [SFK159](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=159)
+
+### Quel père pour Marie Catherine ?
+
+À Forbach en 1758, la mariée de Jean Nicolas Beyrend est dite fille des défunts Bruchheiser et Anna Eva Kadebauer. Une naissance à Saint-Jean de Sarrebruck en 1736 donne le nom de sa mère à une Marie Catherine, avec un autre père possible. Les deux lectures du mariage et la piste de 1736 sont réunies ici sans attribuer un père à Marie Catherine. Deux générations plus tard, Marguerite Beyrend épouse à Petite-Rosselle Georges Giron, préposé à la surveillance de la frontière.
+
+Sources · [SFBE1](https://gw.geneanet.org/straric?lang=en&n=karrenbauer+brockheiser+brockhauser+brockhause&p=maria+katharina+marie+catherine) · [SFBE2](https://gw.geneanet.org/straric?lang=en&n=beyrent+beyrend+beyrendt&p=hans+nickel+johann+nicolaus+jean+nicolas) · [SFBE3](https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?t=35320) · [SF3702](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=marie+catherine) · [SF3730](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=jean+nicolas) · [SF3739](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=jean) · [SF3802](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=margaretha) · [SF3822](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=giron&p=georg) · [SFGIR1](https://gw.geneanet.org/straric?lang=en&n=beyrend+beyrendt&p=marguerite) · [SFGIR2](https://gw.geneanet.org/straric?lang=en&n=giron&p=georges)
+
+### Deux Johann Georg et une seule date de décès
+
+Dans les foyers successifs de Valentin Karrenbauer, les relevés donnent un Johann Georg né en 1698 et un autre en 1713. Selon la source, Anna Elisabeth Klein aurait épousé le premier ou le second. Le mariage est situé en 1731 ou en 1738. Le décès du 25 juin 1786 apparaît pour les deux. Ni ce mariage ni ce décès ne sont attribués à l’un des demi-frères en attendant les actes.
+
+Sources · [SFK156](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=156) · [SFK157](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=157) · [SF3680](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=johann+sebastian) · [SF3623](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&oc=1&p=johann+georg) · [SFP61](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=61)
+
+### Deux sœurs épousent un oncle et son neveu
+
+Anna Margarethe et Anna Katharina sont deux filles de la famille Everhard, aussi écrite Eberhard, à Völklingen. Le mari de la première, Johann Peter Truntzler, est fils de Johann Nikolaus. Le mari de la seconde, Johannes Truntzler, serait le frère cadet de Johann Nikolaus. En avril 1774, Anna Katharina donne naissance à Peter. Il n’a que quatre mois quand son père meurt à Wehrden. En 1776, sa mère se remarie avec Johann Georg Köhler.
+
+Sources · [TJ336](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&oc=1&p=joes+petrus) · [TJ337](https://gw.geneanet.org/ejacobs?lang=fr&n=everhard&p=anna+margarethe) · [TJ672](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=joes+nikolaus) · [TJ1344](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=joes+samuel) · [SFK158](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=158) · [SFK82](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=82) · [SF3608](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=anna+katharina) · [SF3618](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=9&p=johannes) · [SF3674](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kohler&p=johann+georg)
+
+### Les deux filles de Marianne
+
+En mai 2012, le faire-part de Marianne Wucher née Breyer nomme ses deux filles. Valérie Wucher est l’épouse de François Zieger et Marianne Wucher celle de Jean-Philippe Griette. Viennent ensuite les prénoms de quatre petits-enfants, Marnie, Johnny, Clara et Carole. Le faire-part ne précise pas qui sont leurs parents. Il mentionne aussi Robert Wucher, son épouse et leurs enfants. La famille annonce la cérémonie du 4 mai à 14 h 30 à Notre-Dame de la Confiance, à la Grange-aux-Bois, puis l’inhumation au cimetière de l’Est à Metz.
+
+Sources · [BRX6](https://www.libramemoria.com/defunts/wucher-marianne/215cc814cc444688b00a9e4d448ad8da) · [YKM13](https://www.libramemoria.com/defunts/wucher-robert/feb5be034ed64587b131b90fbd605f9e)
+
+### Robert, Valérie et les deux Marianne
+
+Robert Arthur Wucher naît à Merlebach le 16 juin 1938. Il meurt à Bouzonville le 10 mars 2026. Son épouse, Anne-Marie Kaufmann, figure en tête du faire-part. Suivent Valérie, Marianne, Cindy et Philippe, ses enfants, puis ses petits-enfants et arrière-petits-enfants, sans leurs prénoms. La famille rappelle le souvenir de son fils Alain, mort en 2007, et de Marianne, morte en 2012. Les deux premiers prénoms des enfants et le rappel de 2012 rendent très probable le lien de Robert avec les deux filles de Marianne Breyer. L’avis ne précise pas qui est la mère de chacun des enfants.
+
+Sources · [YKM13](https://www.libramemoria.com/defunts/wucher-robert/feb5be034ed64587b131b90fbd605f9e) · [YKM14](https://www.acte-deces.fr/recherche-deces-famille-wucher) · [BRX6](https://www.libramemoria.com/defunts/wucher-marianne/215cc814cc444688b00a9e4d448ad8da) · [WUC26](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260407-152846/deces-2026-m03.txt)
+
+### Le fils nommé dans le souvenir de 2026
+
+L’avis de Robert Wucher donne le prénom de son fils Alain et l’année de sa mort. Le fichier des décès contient un Alain Robert Wucher né le 14 février 1957 à Freyming-Merlebach et mort à Nancy le 17 janvier 2007, à 49 ans. Son acte de décès, le n° 114, permettrait de vérifier le nom de ses deux parents. Le prénom et l’année concordent, mais le faire-part ne donne pas sa date de naissance.
+
+Sources · [YKM13](https://www.libramemoria.com/defunts/wucher-robert/feb5be034ed64587b131b90fbd605f9e) · [YKM14](https://www.acte-deces.fr/recherche-deces-famille-wucher)
+
+### Le nom de Valérie dans le registre du commerce
+
+À Metz, en juin 2017, une annonce au Bulletin officiel des annonces civiles et commerciales donne à Valérie Zieger, née Wucher, et François Zieger la gérance de la SCI Princesse Colombe. Leurs deux noms apparaissaient ensemble cinq ans auparavant dans le faire-part de Marianne. Les documents de la société citent également une Clara Zieger. Le prénom figure parmi les petits-enfants de Marianne. Cette concordance seule ne permet pas de lui attribuer des parents.
+
+Sources · [YKM15](https://www.bodacc.fr/annonce/detail-annonce/B/20170122/737) · [YKM16](https://www.pappers.fr/entreprise/sci-princesse-colombe-501259782) · [BRX6](https://www.libramemoria.com/defunts/wucher-marianne/215cc814cc444688b00a9e4d448ad8da)
 
 ### Un baptême pour départager deux notices
 
@@ -3581,6 +3947,12 @@ Sources · [BGE23](https://www.landesarchiv-bw.de/plink/?f=5-482259-269) · [BGE
 Le 10 mars 1858, à Schwärzenbach, Benedikt Wüßler meurt à 80 ans. Le prêtre le dit veuf d’Anna Maria Späth. Il est inhumé le 13 mars. Au mariage de son fils Andreas, en 1831, Benedikt était cultivateur. Sur la ligne qui suit son nom en 1858, on lit vraisemblablement « Leibgedinger ». Le mot désigne quelqu’un qui reçoit de quoi vivre jusqu’à sa mort. Dans les fermes de la Forêt-Noire, les parents pouvaient garder un logement après avoir cédé l’exploitation. Le registre ne dit ni à qui Benedikt l’aurait cédée, ni ce qu’il recevait.
 
 Sources · [BGE25](https://www.landesarchiv-bw.de/plink/?f=5-482264-207) · [BGE24](https://www.landesarchiv-bw.de/plink/?f=5-482264-187) · [BGE27](https://www.filae.com/search?ln=Spath&fn=Anna+Maria&pln=Wussler&pfn=Benedikt&yf=5&sy=1858&ey=1858) · [BGE20](https://www.filae.com/search?ln=Wussler&fn=Benedikt&pln=Spath) · [BGE21](https://www.filae.com/search?ln=Spath&fn=Anna+Maria&pln=Wussler&pfn=Benedikt) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BGE28](https://fwb-online.de/lemma/leibdinger.s.0m) · [BGE29](https://www.planet-schule.de/schwerpunkt/der-schwarzwald/die-schwarzwaldbauern-hintergrund-100.html)
+
+### Deux actes n° 18 à Berghaupten en 1869
+
+Dans le registre de Berghaupten, la naissance de Georg Walter le 27 avril porte le n° 18. Le même numéro se retrouve dans les décès de l’année, à la ligne Walter. L’acte commence au bas de la page 91 et renvoie à un autre registre. À Gengenbach, le n° 83 nomme Franz Walter, né à Berghaupten, mort le 12 juillet à 76 ans et dix mois, et inhumé le 14. La table de Gengenbach donne elle aussi le prénom Franz. L’âge exclut le petit Georg, fils de Johann Walter et Theresia Späth. Son destin après son baptême et son éventuel lien avec Rose restent à établir.
+
+Sources · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [RWG1](https://www.landesarchiv-bw.de/plink/?f=5-482250-433) · [RWG2](https://www.landesarchiv-bw.de/plink/?f=5-482250-429) · [RWG3](https://www.landesarchiv-bw.de/plink/?f=5-482265-603) · [RWG4](https://www.landesarchiv-bw.de/plink/?f=5-482265-621)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
@@ -4640,3 +5012,45 @@ Sources · [CPR13](https://kiosque.limedia.fr/ark:/79345/d8rt6rc7nmql3f01/p8) ·
 Le 20 janvier 1925, les bans d’Alphonse Edmond Crouvoisier et de Suzanne Marie Adam sont publiés à Metz. Le Messin précise que le frère de Joseph est gendarme à pied. Il habite au 14, rue d’Asfeld. Suzanne vit à Nancy, rue du Grand-Verger. Vingt-cinq jours après la publication, ils se marient à Nancy. La date du 14 février se lit en marge de la naissance d’Alphonse à Juvelize.
 
 Sources · [CJ5](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/52) · [CPR15](https://kiosque.limedia.fr/ark:/79345/dxc84vhjmsbmmkcb/p2) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
+
+### Une moto à vendre rue Longue
+
+Les 23 et 24 avril 1930, le Metzer freies Journal publie deux fois la petite annonce J 15483. On propose une moto d’occasion de trois chevaux, de marque « Rowin ». Les acheteurs peuvent s’adresser à Guillaume Breyer, au deuxième étage du 2, rue Longue à Merlebach. Sept ans plus tard, quand un pigeon bagué se pose chez un Guillaume Breyer, le journal indique le 39 de la même rue. On ignore si ces deux annonces concernent le même homme et s’il s’agit du mari de Marie Kupper.
+
+Sources · [YKM1](https://kiosque.limedia.fr/ark:/79345/d0flfqdnmbdjhn35/p8) · [YKM2](https://kiosque.limedia.fr/ark:/79345/ddwsxfnqr863q7kb/p7) · [BMP3](https://kiosque.limedia.fr/ark:/79345/djc6df4xjtz44pj6/p6)
+
+### Deux adresses pour rejoindre les anciens militaires
+
+En février 1934, les nouveaux membres de l’Œuvre des vieux militaires de Merlebach peuvent s’inscrire chez Jean Kupper, au 12, rue de Forbach, ou chez Paul Kupper, au deuxième étage du 39, rue Longue. Paul, chevalier et chef de groupe, tient les statuts à leur disposition. En mars, deux journaux donnent de nouveau ces adresses. Trois ans plus tard, on les retrouve toutes deux dans la presse. Le cortège funèbre d’Anne Pfeiffer part du 12, rue de Forbach. Pour Guillaume Breyer, on lit le 39, rue Longue. Les annonces ne précisent ni les liens de famille ni qui vivait sous le même toit.
+
+Sources · [YKM3](https://kiosque.limedia.fr/ark:/79345/dshm5ng4b2wfjw8k/p7) · [YKM4](https://kiosque.limedia.fr/ark:/79345/d753fbxp82bzg6cc/p6) · [YKM5](https://kiosque.limedia.fr/ark:/79345/dbx8rfvb8z27sx0k/p5) · [BMP8](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p3) · [BMP3](https://kiosque.limedia.fr/ark:/79345/djc6df4xjtz44pj6/p6)
+
+### Trois prix pour le vol de Neufchâteau
+
+Au printemps 1938, la société colombophile L’Avenir de Merlebach se réunit chez Georges Kraemer. Un secrétaire du nom de Kupper lit le procès-verbal. Vient ensuite la distribution des prix pour les vols de 1937. Au départ de Neufchâteau, Guillaume Breyer remporte les deuxième, troisième et cinquième prix. Il reçoit trente francs. Pour le vol de Lyon, le journal cite « Breyer G. » en troisième position. Pour celui d’Orange, il écrit seulement « Breyer » aux quatrième et cinquième places. Rien ne permet d’attribuer tous ces résultats au mari de Marie.
+
+Sources · [YKM6](https://kiosque.limedia.fr/ark:/79345/dwvn3z5624p4b4z7/p6)
+
+### L’âge d’Anne dans la rubrique d’état civil
+
+Le 12 août 1937, le Metzer freies Journal publie un extrait des registres de Merlebach pour le mois de juillet. La première des trois personnes décédées est Anne Pfeiffer, épouse de Nicolas Kupper, âgée de 64 ans. C’est aussi l’âge indiqué sur son faire-part. Les chroniques locales lui donnaient 65 ans. Née le 6 août 1872, Anne est morte le 17 juillet, vingt jours avant son anniversaire.
+
+Sources · [YKM7](https://kiosque.limedia.fr/ark:/79345/drtfrj7qv91jbgcx/p6) · [BMP8](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p3) · [BMP9](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p9) · [BMP10](https://kiosque.limedia.fr/ark:/79345/d6n99w1rcfcb4ccz/p6) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4)
+
+### Le retour de Nicolas rue de Forbach
+
+En mai 1938, deux journaux signalent une agression à Merlebach. Le Lorrain raconte qu’un passant a trouvé Nicolas Kupper inconscient alors qu’il rentrait chez lui vers minuit. Les gens d’un restaurant voisin lui portent les premiers secours. Le droguiste Heintz le conduit à l’hôpital des mines de Freyming. Le journal donne au mineur retraité du 10, rue de Forbach, 67 ans. Le père de Marie, né le 15 novembre 1871, en avait alors 66. L’identification reste probable.
+
+Sources · [YKM8](https://kiosque.limedia.fr/ark:/79345/dmqm3kndjlgb25db/p5) · [BMP12](https://kiosque.limedia.fr/ark:/79345/djz50763fhgthqln/p6) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18)
+
+### Le restaurateur de Saint-Avold
+
+Le 4 août 1937, Julie Kupper épouse Jacques Albrecht à Saint-Avold. La table donne le numéro 28. Trois jours après la noce, Le Messin félicite le couple dans son « Carnet blanc » et précise le métier de Jacques. Il est restaurateur à Saint-Avold. Dans Le Lorrain du 3 septembre, leurs noms ouvrent la liste des quatre mariages du mois d’août.
+
+Sources · [YKM9](https://kiosque.limedia.fr/ark:/79345/dgskw53g3dwbcts6/p4) · [YKM10](https://kiosque.limedia.fr/ark:/79345/dmsjvgscb4clj8rw/p5) · [KAV485](https://www.archives57.com/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad57.diffusion%2Fimages%2FTD%2FSAINTAVOLD%2F8E609_2%2FFRAD057_8E609_2_0485.jpg&HEI=920&QLT=80&CVT=JPG) · [KAV497](https://www.archives57.com/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad57.diffusion%2Fimages%2FTD%2FSAINTAVOLD%2F8E609_2%2FFRAD057_8E609_2_0497.jpg&HEI=920&QLT=80&CVT=JPG)
+
+### La médaille du président
+
+Le 9 décembre 1937, le journal de Merlebach rapporte que Paul Kupper, président de la section locale de l’Œuvre des vieux militaires, a ouvert la réunion chez Nivoix à trois heures devant vingt-sept membres. Quatre nouveaux adhérents sont admis. En novembre 1938, lors de la commémoration de l’Armistice, le maire, M. Colson, remet à Paul Kupper la médaille de la Reconnaissance française. Le journal précise sa fonction dans l’association. Pour vérifier qu’il s’agit bien du frère de Marie, il reste à retrouver sa date de naissance dans un dossier de décoration ou d’adhésion.
+
+Sources · [YKM11](https://kiosque.limedia.fr/ark:/79345/dmr1f1bnp3r8qtvs/p6) · [YKM12](https://kiosque.limedia.fr/ark:/79345/d249gkbhx0rpr8nb/p6)

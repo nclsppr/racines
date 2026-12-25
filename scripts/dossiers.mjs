@@ -87,6 +87,11 @@ assert.equal(people[2780].father,5560);
 assert(dossiers.originesleydinger.sections[passagesDirects.instituteurweis[1]][2].includes('RSRT544'));
 assert(dossiers.sarre.sections[passagesDirects.troisklicker[1]][2].includes('RSRP68'));
 assert.equal(people[44385].given,'');
+assert.equal(people[2704].baptism,'avril 1640');
+assert(!people[2704].birth);
+for(const [anchor,source] of Object.entries({umhausen:'SFT68',santer:'SFT241',ensdorf:'SFR1',werbeln:'SFW1',deuxmang:'SFW2',nocesmang:'SFJEL',fratriejosephine:'SF4091'})) {
+  assert(dossiers.sarre.sections[passagesDirects[anchor][1]][2].includes(source));
+}
 assert(dossiers.sarre.sections[passagesDirects.pecheurs[1]][2].includes('SFVOL'));
 assert.deepEqual(lengths(5,1338),[9,9]);
 assert.equal(people[669].father,people[671].father);

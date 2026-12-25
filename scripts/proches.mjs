@@ -10,6 +10,37 @@ const document={
 };
 const script=['data','images','icons','main','pages','branches','archive','proches','familles'].map(k=>read(k+'.js')).join('\n');
 const check=`
+assert.equal(kinship.get(965485).get(965467).possible,false);
+assert.equal(kinship.get(965486).get(965485).possible,true);
+assert(!kinship.get(965486).has(965499));
+assert(kinship.get(965467).get(28).possible);
+for(const child of [965469,965472,965482]) {
+  for(const id of [965467,965468])assert.equal(kinship.get(child).get(id).possible,false);
+}
+assert.equal(kinship.get(965490).get(960053).role,'Parents');
+assert(!kinship.get(965490).has(965489));
+assert.equal(kinship.get(965491).get(965492).role,'Union');
+assert(familyDocument('crouvoisier',8).includes(data.sources.APC2.url));
+assert(familyDocument('liliane',5).includes(data.sources.CF5.url));
+assert.equal(kinship.get(965501).get(112).possible,true);
+assert(kinship.get(965595).get(965523).possible);
+assert.equal(kinship.get(965531).get(966003).role,'Enfants');
+assert(!P[204].mother&&!P[204].father);
+assert(familyDocument('crouvoisier',35).includes(data.sources.VPT12.url));
+for(const id of [965596,965598]){
+  assert.equal(kinship.get(id).get(960287).possible,false);
+  assert.equal(kinship.get(id).get(965600).possible,true);
+}
+for(const id of [965605,965606,965607,965608]){
+  assert.equal(kinship.get(id).get(960287).role,'Grand-mère');
+  assert.equal(kinship.get(id).size,1);
+}
+assert(!kinship.get(965602).has(965601));
+assert(!kinship.get(965603).has(960287));
+assert.equal(relatives[930020].occupation,'Restaurateur');
+const portrait=werbelnPortrait();
+assert.deepEqual([...portrait.matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1])),[965310,965312,965317,965309,965311,965314,965308,965315,965307,965313]);
+assert.equal((mangPaths().match(/data-(?:relative|id)=/g)||[]).length,11);
 const markup=relativesIndex();
 assert(kinList.length>100);
 assert.equal((markup.match(/data-relative=/g)||[]).length,kinList.length);
@@ -32,7 +63,11 @@ for(const p of kinList){
 for (const key of Object.keys(kinSections)){
  const [d,i]=passagesDirects[key];
  assert(dossiers[d].sections[i]);
- assert(expandKin(d,i).includes('data-relative='));
+ const buttons=expandKin(d,i);
+ for(const id of kinSections[key]){
+   assert(kinName(id),key);
+   assert(buttons.includes((P[id]?'data-id=':'data-relative=')+'"'+id+'"'),key);
+ }
 }
 for (const p of people){
  selected=p.id;

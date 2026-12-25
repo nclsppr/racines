@@ -82,6 +82,7 @@ marriage_refs.update({10:['KG7','KG8','LB1'],21:['KG9','KG10','SF1'],43:['SF2','
  344:['SF7'],345:['SF9'],346:['SF12','SF13'],347:['KG28','KG29'],348:['HZ348','HZ696'],677:['TJ1354','TJ1355'],
  690:['SF10'],692:['SF15','SF16','KG26','KG27'],693:['SF20','SF14'],695:['KG27','KG28'],1382:['SF17','SF18'],1383:['SF28','SF19'],708:['VH10'],709:['VH12','VH13'],710:['VH11','BK1'],1355:['TJ1355','TJ2710'],
  2766:['SF28','SF32','SF37'],2689:['TJ5378','TJ5379'],5532:['SF29','SF33'],11065:['SF29','SF30'],22128:['SF29']})
+marriage_refs.update({1352:['SF3823','SF3824','SFB283'],2704:['SFT205','SF3855','SF3856'],2705:['SFB257','SFB202'],43290:['SFR1','SFB363','SFR7']})
 marriage_refs.update({337:['KG31','KG32','SFB193','SFK158','SFP60'],693:['SFL16','SFK155','SF20','SF14'],674:['SFB86','SF3600','SF3601'],675:['SFB194','SF3617','SFP62'],1382:['SF17','SFP79','SFL15'],2764:['SFB235','SFL24'],2765:['SFP79'],5530:['SFL32','SFP79','SFP122'],5548:['SFP79','SFP124','SF3620'],11057:['SFL39'],11061:['SFL39','SFSCH9'],22192:['SFL42','SFP80','SF3628'],44385:['SFL47','SFP126']})
 # Les dates des généalogies sarroises restent à vérifier dans les registres.
 for n,p in ppl.items():
@@ -123,7 +124,9 @@ birth_refs.update({97:['GA1'],199:['SC30']})
 death_refs.update({24:['LY26','MV1'],96:['LF10','MV24'],97:['GA2'],193:['LF9','MV33'],195:['LY31'],398:['SC31'],399:['SC32'],392:['SC33'],394:['SC34','SC35']})
 for n in (50,51,102,103,204,205,206,207,412,413,415):
     birth_refs[n]=death_refs[n]=[k for k in ppl[n]['sources'] if k.startswith(('SW','MV'))]
-marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['SW10','SW11'],103:['SW6','SW7'],206:['SW12','SW13','SW14']})
+marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['RSRT544','SW10','SW11','TWE2'],103:['SW6','SW7'],206:['SW12','SW13','SW14']})
+birth_refs.update({56:['C1','C2','FTD1'],115:['C1','C3','FTD6']})
+marriage_refs.update({28:['C1','FTD5','FTD19','FTD20'],57:['C1','FTD6']})
 birth_refs.update({92:['VEC1','SIE3'],93:['SIE8','SIE14'],186:['SIE10'],187:['SIE20']})
 death_refs.update({185:['VEC2','VEC3','VEC4','SIE3'],186:['SIE10','SIE3']})
 birth_refs.update({372:['PET2'],744:['PET10']})
@@ -421,7 +424,7 @@ marriage_refs.update({59: ['LRTC30', 'LRTC40'], 118: ['LRM681', 'LRTB41'], 119: 
 # Le statut porte sur le lien entre l’enfant et ses parents. Une union peut
 # être établie même si le rattachement de la génération suivante reste ouvert.
 uncertain_parentage = {
-    *prh_doubt, 5,7,12,13,51,72,90,102,103,179,180,181,192,204,205,206,207,
+    *prh_doubt, 5,7,12,13,51,56,72,90,102,103,179,180,181,192,204,205,206,207,
     356,357,358,359,360,361,362,363,384,392,411,412,413,415,713,714,716,717,
     722,723,724,725,726,727,823,824,1432,1455,1542,1648,2910,2911,4229,5029,
     # De Schwarzenholz aux familles de Herchenbach et de Bietschied
@@ -473,6 +476,7 @@ for n in sorted(ppl):
         raw('2 PLAC Merlebach')
         cite(['R1','R2','R4'],2)
     if n==8:occupation('Plombier',['D'])
+    if n==2704:event('BAPM','APR 1640',p['baptismPlace'],['SFT68'])
     if n==10:
         event('BAPM','9 SEP 1897','Hamborn (Allemagne)',['DU4'])
         text_line(2,'NOTE','RBO 193, p. 403, n° 544. Wilhelm, fils de Christian Breyer et de Josephine Sabine Trunzler. Domicile des parents à Fahrn.')
@@ -569,8 +573,8 @@ for n in sorted(ppl):
     if n==1419:event('BURI','23 DEC 1737','Volmunster',['VH14'])
     if n in (337,674):event('BAPM',datefr(p['baptism']),p['baptismPlace'],['SFK158'])
     if n==204:
-        occupation('Instituteur',['RSRT544'],'FROM 17 MAR 1846','Thalexweiler (Sarre)')
-        occupation('Sacristain',['RSRT544'],'FROM 2 APR 1849','Thalexweiler (Sarre)')
+        occupation('Instituteur',['RSRT544','TWE1'],'FROM 17 MAR 1846','Thalexweiler (Sarre)')
+        occupation('Sacristain',['RSRT544','TWE1'],'FROM 2 APR 1849','Thalexweiler (Sarre)')
     if n in (830,2780,2781,5560):
         event('BAPM',datefr(p['baptism']),p['baptismPlace'],['RSR'+str(n)])
     if n in (830,2778,2779,11121):
@@ -885,6 +889,10 @@ for i,f,given,sex,birth,death,town,ref in collateral:
     refs={930010:[ref,'KPF7','BMP5','BMP6','BMP7','NK3','KAV3'],930011:[ref,'KPF8','KFM2'],930012:[ref,'KPF9','KFM9'],930013:[ref,'KP10','BMP18','KPF5'],930019:['VA5','VA6',ref]}.get(i,[ref])
     event('BIRT',birth,'Merlebach',refs)
     if death:event('DEAT',death,town,refs)
+    if i==930010:
+        text_line(1,'NOTE','Un Paul Kupper dirige la section de Merlebach de l’Œuvre des vieux militaires et reçoit une médaille en novembre 1938. L’adresse de 1934 concorde avec celle de Guillaume Breyer en 1937, mais les articles ne donnent pas sa filiation.')
+        cite(['YKM3','YKM4','YKM5','YKM11','YKM12'])
+    if i==930013:cite(['YKM9','YKM10'])
     if i==930014:occupation('Pâtre et journalier',[ref])
     raw(f'1 FAMC @F{f}@')
     if i not in documented_children:raw('2 STAT challenged')
@@ -927,7 +935,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     cite(refs.split())
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not birth) and not death)
     if i==967034:
         text_line(1,'NAME',g+' /GRIMM/')
         raw('2 TYPE birth')
@@ -946,10 +954,14 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         raw('2 TYPE married')
         text_line(2,'GIVN',g)
         text_line(2,'SURN',married)
-        cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',960242:'BRX1'}.get(i,'FAM2')],2)
+        cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
+    if i in parentes.baptisms_voelklingen:event('BAPM',parentes.baptisms_voelklingen[i],parentes.VO,refs)
+    if i==965098:event('BAPM','11 OCT 1742','Köllerbach (Sarre)',['SF3692'])
+    if i==965150:event('BAPM','24 FEB 1747',parentes.PU,['SFK161'])
+    if i==965293:event('BAPM','17 FEB 1684',parentes.WA,['SF3718'])
     if i in parentes.baptisms_thalexweiler:event('BAPM',parentes.baptisms_thalexweiler[i],'Thalexweiler (Sarre)',refs)
     if i in (902117,902119,902120):
         where,when,record={902117:('Verdun, Meuse, France','26 APR 1872','PMH33'),
@@ -960,6 +972,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         raw('2 DATE '+when)
         text_line(2,'PLAC',where)
         cite([record],2)
+    if i==965077:
+        event('EVEN','FROM 28 AUG 1944 TO 30 SEP 1944','Haute-Marne',['APC22'])
+        text_line(2,'TYPE','Maquis de La Salle, période proposée par L. Fontaine')
     if i==960245:event('BAPM','11 OCT 1788','Mittersheim',['MIT8'])
     if i==960254:event('BAPM','17 MAY 1701','Kuttolsheim (Bas-Rhin)',['KUT8'])
     if i==960228:event('BAPM','27 JUN 1791','Niederstinzel',['NIE3'])
@@ -998,7 +1013,8 @@ person(930020,'Jacques','ALBRECHT','M',private=False)
 text_line(1,'NOTE','Jacobs donne le 7 juillet 1895 pour son baptême à Guerting. La table de Guerting mentionne en juillet un Jakob Albrecht au n° 11. Les deux jours visibles, 15 et 17, sont postérieurs à ce baptême. Vérifier les originaux.')
 event('DEAT','9 MAY 1968','Saint-Avold',['KP16'])
 raw('1 FAMS @F930005@')
-cite(['KP16','GUE59'])
+occupation('Restaurateur',['YKM9'],'AUG 1937','Saint-Avold')
+cite(['KP16','GUE59','YKM9','YKM10'])
 person(930021,'Madeleine','BECKER','F',private=False)
 event('BIRT','28 JUN 1867','Zwalbach (Sarre)',['KP18'])
 raw('1 FAMS @F930006@')
@@ -1062,8 +1078,9 @@ for i,given,sex,birth,source,death,town,number,note in crouvoisier:
     extra_unions(i)
     if i==900101:cite(['CJ8','CIN1974'])
     if i==900102:
-        occupation('Gendarme à pied',['CPR15'],'20 JAN 1925','Metz')
-        cite(['CPR15','CIN1984'])
+        occupation('Gendarme à pied',['CPR15','PTD2','PTD3'],'20 JAN 1925','Metz')
+        text_line(1,'NOTE','Le tableau de concours de 1936 pour la Médaille militaire le nomme en toutes lettres. En janvier 1937, la brigade de Metz fête un gendarme Crouvoisier, très probablement Alphonse Edmond.')
+        cite(['CPR15','CIN1984','APC23','APC24','APC25','APC26'])
 
 # The margin repeats the father's name. The text names the child Joseph.
 assert aschild[63] == 63 and 63 in links[126,127]
@@ -1185,7 +1202,7 @@ for family,h,w,refs in [
     (930010,930027,930028,['PA1','PA2']),
     (930003,930007,930006,['LY6']),
     (930004,930007,None,['LY6']),
-    (930005,930020,930013,['KAV485','KAV497','KP15','KP16']),
+    (930005,930020,930013,['KAV485','KAV497','KP15','KP16','YKM9','YKM10']),
     (930006,930014,930021,['KP17','KP18'])
 ]:
     raw(f'0 @F{family}@ FAM')
@@ -1226,9 +1243,32 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if mum:raw(f'1 WIFE @I{mum}@')
     if f==967503:
         text_line(1,'NOTE','Le relevé donne les deux époux. Vérifier si Pierre est le veuf de Madeleine Frison avant de réunir les deux foyers.')
-    if f==964040:event('MARB','20 JAN 1925','Metz',['CPR15'])
+    if f in (964152,964153,964154,964195,964196,964197,964198,964199):raw('1 RESN privacy')
+    if f==964078:
+        raw('1 EVEN')
+        raw('2 TYPE Mariage religieux')
+        raw('2 DATE 13 JUL 1802')
+        text_line(2,'PLAC',place(parentes.VO))
+        cite(['SFK83'],2)
+    if f==964040:
+        event('MARB','20 JAN 1925','Metz',['CPR15'])
+        event('MARB','20 JAN 1925','Nancy',['PTD2','PTD3'])
+    if f==964165:event('MARB','17 JAN 1898','Toul',['VPT7'])
+    if f==964167:event('MARB','24 APR 1925','Nancy',['PTD8'])
+    if f==964168:event('MARB','20 JUL 1926','Nancy',['PTD10'])
+    if f in (966101,966102):
+        raw('1 EVEN')
+        raw('2 TYPE Mariage religieux')
+        raw('2 DATE '+('24 FEB 1844' if f==966101 else '7 JAN 1819'))
+        text_line(2,'PLAC',place('Hülzweiler (Sarre)' if f==966101 else 'Thalexweiler (Sarre)'))
+        cite(['RSRT374'],2)
     extra_children(f)
-    if when or f in (960081,960082,960083,964025):event('MARR',when,where,ref.split())
+    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198):event('MARR',when,where,ref.split())
+    if f in (964145,964149,964150):
+        text_line(2,'NOTE',{964145:'Acte n° 1515 à 11 h 15.',964149:'Acte n° 435 à 10 h.',964150:'Acte n° 436 à 10 h 05.'}[f])
+    if f==964150:
+        event('DIV','JUN 1936','Tribunal civil de la Seine',['APC2'])
+        text_line(2,'NOTE','Mention marginale du mariage. Transcription le 4 février 1937.')
     cite(ref.split())
 raw('0 @F940036@ FAM')
 raw('1 HUSB @I940036@')
@@ -1406,6 +1446,9 @@ for ptr,props in records.items():
         if tag=='FAMC':assert '1 CHIL '+ptr in records[dst]
         if tag=='FAMS':assert any('1 '+t+' '+ptr in records[dst] for t in ('HUSB','WIFE'))
 assert '2 SOUR @SLV1@' in records['@F1@'] and '2 SOUR @SLV5@' in records['@F1@']
+assert {'1 DIV','2 DATE JUN 1936','2 SOUR @SAPC2@'} <= set(records['@F964150@'])
+assert all('2 STAT challenged' not in records[f'@I{i}@'] for i in [965469,965472,965482,965485])
+assert '2 STAT challenged' in records['@I965467@']
 assert '2 DATE 18 OCT 1992' in records['@I1@']
 for i,*_ in sisters:
     assert '2 SURN PIEPER' in records[f'@I{i}@']
@@ -1501,6 +1544,11 @@ added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
 added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930029))
 added_families+=sum(f'@F{i}@' in records for i in range(930001,930011))
 assert (added_relatives,added_families)==(35,14)
+for child in range(965605,965609):
+    assert not any(line.startswith('1 FAMC') for line in records[f'@I{child}@'])
+    assert '1 ASSO @I960287@' in records[f'@I{child}@']
+assert '1 HUSB @I965600@' not in records['@F964195@']
+assert not any(x.startswith('1 WIFE') for x in records['@F964199@'])
 assert {'1 HUSB @I36@','1 WIFE @I902103@','2 DATE 7 JAN 1850','2 SOUR @SPMH4@'} <= set(records['@F902101@'])
 assert '1 CHIL @I18@' in records['@F18@'] and '1 CHIL @I18@' not in records['@F902101@']
 assert '2 STAT challenged' in records['@I902117@'] and '2 SOUR @SPMH33@' in records['@I902117@']
