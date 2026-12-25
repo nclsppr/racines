@@ -75,6 +75,8 @@ kbd{font:12px Barlow;padding:0 6px;border:1px solid #ffffff47;border-radius:3px;
 #sky .view{position:relative;isolation:isolate;overflow:hidden;height:100%;display:flex;align-items:flex-end;padding-top:76px}
 #sky .view:before,#sky .view:after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none}
 #sky .view:before{background:var(--art) center 34%/cover no-repeat;z-index:-3}
+/* Keep the lanterns and the people below them together on wide screens. */
+#sky[data-page="1"] .view:before{inset:auto 0 0 auto;height:114%;aspect-ratio:1859/846;background-position:right bottom;mask-image:linear-gradient(90deg,transparent,#000 38%)}
 #sky canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2;opacity:0;transition:opacity .9s}
 #sky.live canvas{opacity:1}
 #hud{transition:opacity .6s}#sky:not(.live) #hud{opacity:0}
@@ -462,6 +464,11 @@ body.expanded #profile{overflow:auto}
  #tree{grid-template-columns:minmax(0,1fr)}#profile .four,#profile .group{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 28px}#profile .group>.hint{grid-column:1/-1}#profile :is(.four,.group) .member{border-top:0;border-bottom:1px solid var(--line)}
  .quartet{grid-template-columns:repeat(2,minmax(0,1fr))}
  .trio:not(.crafts),.letters{grid-template-columns:repeat(2,minmax(0,1fr))}.letters{grid-template-columns:1fr}
+ .crafts .tile{aspect-ratio:auto;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;gap:0}
+ .crafts .tile img{position:static;height:auto;aspect-ratio:3/2;transform:none}
+ .crafts .tile:after{display:none}
+ .crafts .tile .cap{position:static;padding:11px}
+ .crafts .cap b{font-size:20px;overflow-wrap:anywhere}
  .kin .tile{aspect-ratio:1/1}
  .reader{grid-template-columns:minmax(0,1fr);gap:18px}.reader .aside{position:static;max-height:none;padding:0}
  .tools .back{display:none}
@@ -486,6 +493,9 @@ body.expanded #profile{overflow:auto}
  body.expanded #workspace{flex:1;min-height:270px}body.expanded #profile{max-height:29vh;flex:none}
 }
 @media(max-width:570px){
+ #sky[data-page="1"]{height:305px}
+ #sky[data-page="1"] .view:before{top:0;bottom:auto;height:214px}
+ #sky[data-page="1"] .view:after{background:linear-gradient(#0a1724b0,#0a17241a 32%,#0a172425 52%,var(--ground) 70%)}
  #legend>button{display:none}
  .limb{padding:4px 8px 5px}.limb b{font-size:20px}.limb span{font-size:12px}.limb.bole b{font-size:17px}
  .spring{right:var(--pad);max-width:none;bottom:calc(132px + env(safe-area-inset-bottom) + var(--bars,0px))}.stats b{font-size:36px}.stats{gap:6px 24px}
@@ -502,8 +512,7 @@ body.expanded #profile{overflow:auto}
  .tools .sel select{padding-left:10px;padding-right:28px}
  #legend{gap:10px 12px;font-size:12px}
  .trailers,.trio:not(.crafts){grid-template-columns:1fr}
- .crafts{grid-template-columns:1fr 1fr}
- .crafts .tile{aspect-ratio:1/1}.crafts .cap b{font-size:20px}.crafts .cap{padding:11px}
+ .crafts{grid-template-columns:repeat(2,minmax(0,1fr))}
  .trailers .tile{aspect-ratio:16/10}
  .kin .tile{aspect-ratio:5/4}
  .tile.feature{aspect-ratio:4/5}
