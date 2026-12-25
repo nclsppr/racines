@@ -14,8 +14,6 @@ function medianYear(ids){
  const years=ids.filter(Boolean).map(id=>+yr(kinName(id).born)).filter(Boolean).sort((a,b)=>a-b);
  return years.length?years[years.length>>1]:'';
 }
-// Relatives take the colour of the branch they belong to.
-const toneOf=id=>color[branches[P[id]?id:familyTrail.get(id).anchor]];
 const link=id=>P[id]?`data-id="${id}"`:`data-relative="${id}"`;
 const firstOf=id=>{const p=kinName(id);return {4:'Willy',5:'Yvette'}[id]||p.given.split(' ')[0]||caps(p.surname||'?')};
 const spoken=id=>nameOf(kinName(id))+' '+dates(kinName(id));
@@ -223,28 +221,6 @@ function miniature(){
  line.slice(1).forEach((id,k)=>{const c=(a+b)/2;if(P[line[k]].father===id)b=c;else a=c;if(k<7)lit+=`<path d="${ann(a,b,k*RING,(k+1)*RING)}"/>`});
  const m=(a+b)/2,g=line.length-1,[x,y]=pos(m,Math.min(g,7)*RING-RING/2),[x2,y2]=pos(m,7*RING+Math.min(9,(g-7)*2));
  return `<svg viewBox="-68 -24 136 92" aria-hidden="true"><path d="M-21 0A7 7 0 0 1 -19 -11A9 9 0 0 1 -6 -20A9 9 0 0 1 8 -19A9 9 0 0 1 20 -10A7 7 0 0 1 21 0Z" fill="#f3cf86"/>${base}<g fill="#fff3d6">${lit}</g>${g>7?`<path d="M${x} ${y}L${x2} ${y2}" stroke="#fff3d6" stroke-width="1.4"/><circle cx="${x2}" cy="${y2}" r="3.2" fill="#fff3d6"/>`:''}<path d="M-64 0H64" stroke="#f0b84a" stroke-width="1"/></svg><span>Toute la famille</span>`;
-}
-// Shortcuts to the far ends of some branches, shown on the card.
-function shortcuts(id){
-  let out='';
-  if(id===5&&pistes)out+='<button class="under" data-branch="183">Branche Bonhomme · 11 générations →</button>';
-  if(id===5&&pistes)out+='<button class="under" data-branch="44">Branche Kupper · 13 générations →</button>';
-  if(id===5&&pistes)out+='<button class="under" data-branch="21">Branche Trunzler · 16 générations possibles →</button>';
-  if(id===5&&pistes)out+='<button class="under" data-branch="41">Les deux sœurs Metzen →</button>';
-  if(id===41)out+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre" data-section="54">Les deux sœurs Metzen</button>';
-  if(id===21&&pistes)out+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre">Les Breyer en Sarre</button><button class="under" data-branch="168">Les ancêtres du maître d’école →</button>';
-  if(id===21&&pistes)out+='<button class="under" data-branch="86">Les Forster et les Kurtz →</button>';
-  if(id===86)out+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-branch="1383">Les verriers et la Saxe →</button><button class="under" data-dossier="sarre" data-section="20">Les deux Catharina</button>';
-  if(id===21||id===86)out+='<button class="under" data-dossier="sarre" data-section="66">Les deux branches Karrenbauer</button><button class="under" data-dossier="sarre" data-section="71">Les pêcheurs de 1572</button>';
-  if(id===1383)out+='<button class="under" data-branch="86">← Les Forster</button><button class="under" data-dossier="sarre" data-section="16">La piste de Lengefeld</button><button class="under" data-show="88512">Les trois chemins vers Asmus</button>';
-  if(id===168)out+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-dossier="sarre" data-section="9">Le maître d’école</button>';
-  if(id===6&&pistes)out+='<button class="under" data-branch="192">Falck et Téterchen · 10 générations →</button>';
-  if(id===192)out+='<button class="under" data-branch="6">← Lucien</button><button class="under" data-dossier="originesleydinger" data-section="19">Kieffer ou Leydinger</button>';
-  if(id===44&&pistes)out+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-branch="354">Huth et Meyer · jusqu’à la 13ᵉ génération →</button>';
-  if(id===354)out+='<button class="under" data-branch="44">← André Kupper</button><button class="under" data-dossier="siersthal">Les familles du pays de Bitche</button>';
-  if(id===6)out+='<button class="under" data-dossier="originesleydinger" data-section="17">Les parents d’Émile</button><button class="under" data-dossier="parentsrose">Les parents de Rose</button><button class="under" data-dossier="fratries">Les fratries</button>';
-  if(id===183)out+='<button class="under" data-branch="5">← Revenir à Yvette</button><button class="under" data-dossier="bonhomme">Lire le récit des verriers</button>';
-  return out&&'<div class="further">'+out+'</div>';
 }
 function renderTree(){
  $('#mode0').className=mode?'':'active';$('#mode1').className=mode?'active':'';

@@ -105,12 +105,12 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SR11 | [Geneanet • Hans-Martin Rupp, Brunnick von Ensdorf, FB Ensdorf 50](https://gw.geneanet.org/hrupp1?lang=en&n=von+ensdorf&p=brunnick) | 2 |
 | SR12 | [Geneanet • Hans-Martin Rupp, Guerst von Ensdorf, FB Altforweiler 413](https://gw.geneanet.org/hrupp1?lang=en&n=von+ensdorf&p=guerst) | 1 |
 | SR13 | [Geneanet • Hans-Martin Rupp, Gerstlis von Ensdorf, renvoi à FamilySearch GM6G-PFJ](https://gw.geneanet.org/hrupp1?lang=en&n=von+ensdorf&oc=1&p=gerstlis) | 1 |
-| SW2 | [Geneanet • ejacobs, Peter Weis à Schwarzenholz](https://gw.geneanet.org/ejacobs?lang=fr&n=weis&p=peter) | 3 |
-| SW5 | [Geneanet • kurtgrathwohl, Anna Maria Leinenbach](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=5&p=anna+maria) | 4 |
-| SW6 | [Geneanet • ejacobs, Peter Leinenbach](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=peter) | 5 |
-| SW7 | [Geneanet • ejacobs, Anna Maria Spad](https://gw.geneanet.org/ejacobs?lang=fr&n=spad&oc=1&p=anna+maria) | 3 |
-| SW8 | [Geneanet • go2sellef, Peter Weis et ses deux unions](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=4&p=peter) | 5 |
-| SW9 | [Geneanet • go2sellef, Anna Maria Leinenbach, décès de 1892](https://gw.geneanet.org/go2sellef?lang=nl&n=leinenbach&oc=9&p=anna+maria) | 4 |
+| SW2 | [Geneanet • ejacobs, Peter Weis à Schwarzenholz](https://gw.geneanet.org/ejacobs?lang=fr&n=weis&p=peter) | 2 |
+| SW5 | [Geneanet • kurtgrathwohl, Anna Maria Leinenbach](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=5&p=anna+maria) | 2 |
+| SW6 | [Geneanet • ejacobs, Peter Leinenbach](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=peter) | 4 |
+| SW7 | [Geneanet • ejacobs, Anna Maria Spad](https://gw.geneanet.org/ejacobs?lang=fr&n=spad&oc=1&p=anna+maria) | 2 |
+| SW8 | [Geneanet • go2sellef, Peter Weis et ses deux unions](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=4&p=peter) | 4 |
+| SW9 | [Geneanet • go2sellef, Anna Maria Leinenbach, décès de 1892](https://gw.geneanet.org/go2sellef?lang=nl&n=leinenbach&oc=9&p=anna+maria) | 2 |
 | R4 | [De nieuwe Limburger • Maastricht, 12 avril 1962, n° 187, p. 15, col. 2. Brève sans nom, collection Delpher.](https://resolver.kb.nl/resolve?urn=MMCC01:048078010:mpeg21:a00191) | 1 |
 | R5 | [FranceArchives • Centre des archives industrielles et techniques de la Moselle, Saint-Avold](https://francearchives.gouv.fr/fr/service/33901#service-33902) | 1 |
 | BR1 | [Ville de Freyming-Merlebach • Fusion des deux communes en 1971](https://www.freyming-merlebach.fr/Ville/Une-ville-son-histoire/Bienfaits-fusion.html) | 1 |
@@ -202,7 +202,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LY10 | [Insee • Herbert Pierre Pawlak, décès à Saint-Avold en 2023, n° 61, relevé Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-pawlak) | 3 |
 | BR19 | [AD Moselle • Merlebach, table des mariages, Marcel Lucas et Juliette Breyer, 26 avril 1946, n° 27 · 9 NUM /8E462, vue 499](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/499) | 1 |
 | CH18 | [Archives d’Alsace • Riedseltz, mariage de Jacques Siegfried et Marguerite Lux, le 28 juillet 1809, vue 8](https://archives67.alsace.eu/ark:/78665/2060061/img:FRAD067_0098NUM40000920_08) | 3 |
-| CH19 | [Archives d’Alsace • Riedseltz, mariage de Michel Hübsch et Marie Ève Kolb le 10 janvier 1827, n° 1, vue 3](https://archives67.alsace.eu/ark:/78665/2060080/img:FRAD067_0098NUM40001780_03) | 7 |
+| CH19 | [Archives d’Alsace • Riedseltz, mariage de Michel Hübsch et Marie Ève Kolb le 10 janvier 1827, n° 1, vue 3](https://archives67.alsace.eu/ark:/78665/2060080/img:FRAD067_0098NUM40001780_03) | 8 |
 | LY11 | [AD Moselle • Merlebach, naissance de Herbert Pawlak, 18 octobre 1941, n° 223 · 9 NUM /8E462, vue 375](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/375) | 3 |
 | LY12 | [AD Moselle • Merlebach, décès d’Hélène Leydinger, 4 novembre 1935, n° 58 · 9 NUM /8E462, vue 420](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/420) | 3 |
 | LY13 | [AD Moselle • Merlebach, mariage de Charles Jacques Leydinger, 10 avril 1931, n° 23 · 9 NUM /8E462, vue 309](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309) | 3 |
@@ -763,7 +763,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | TJ1354 | [Geneanet • Édouard Jacobs, Peter Fischer](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=1&p=peter) | 4 |
 | TJ1355 | [Geneanet • Édouard Jacobs, Catherine Elisabeth Kirch](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=catherine+elisabeth) | 4 |
 | TJ2708 | [Geneanet • Édouard Jacobs, Joes Petrus Fischer](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&p=joes+petrus) | 3 |
-| TJ2710 | [Geneanet • Édouard Jacobs, Georg Kirch](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=georg) | 3 |
+| TJ2710 | [Geneanet • Édouard Jacobs, Georg Kirch](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=georg) | 5 |
 | TJ5378 | [Geneanet • Édouard Jacobs, Hans Peter Kurtz](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=hans+peter) | 2 |
 | TJ5379 | [Geneanet • Édouard Jacobs, Engel Brück](https://gw.geneanet.org/ejacobs?lang=fr&n=bruck&p=engel) | 2 |
 | HZ174 | [Geneanet • Andreas Zewe, Georg Friedrich Huppert](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=georg+friedrich) | 5 |
@@ -826,7 +826,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KG19 | [Geneanet • Kurt Grathwohl, Andreas Haen, OFB Wadgassen I, nos 1454 et 1630](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&p=andreas) | 5 |
 | KG20 | [Geneanet • Kurt Grathwohl, Margarethe Thiel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiel&p=margarethe) | 4 |
 | KG21 | [Geneanet • Kurt Grathwohl, Johann Haen, OFB Lisdorf n° 1277, Wadgassen n° 1453](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&oc=1&p=johann) | 3 |
-| KG22 | [Geneanet • Kurt Grathwohl, Maria Schmitt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=7&p=maria) | 3 |
+| KG22 | [Geneanet • Kurt Grathwohl, Maria Schmitt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=7&p=maria) | 5 |
 | KG23 | [Geneanet • Kurt Grathwohl, Johann Thiel, OFB Wadgassen n° 3875](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiel&p=johann) | 3 |
 | KG24 | [Geneanet • Kurt Grathwohl, Eva Fritz, OFB Wadgassen n° 1188](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&p=eva) | 3 |
 | SF39 | [Rudolf Klein • Ahnen im Saarland, livre Forster, n° 69, p. 8, note sur l’âge de la mère en 1822](https://ahnen-im-saarland.de/Familienbuecher/FB%20Forster%20Benedikt%201570-.pdf#page=8) | 3 |
@@ -839,7 +839,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KG26 | [Geneanet • Kurt Grathwohl, Maria Johanetta Kurtz, OFB Völklingen I, n° 187](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=maria+johanetta) | 3 |
 | KG27 | [Geneanet • Kurt Grathwohl, Anna Elisabeth Kurtz, épouse Klicker](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=anna+elisabeth) | 5 |
 | KG28 | [Geneanet • Kurt Grathwohl, Maria Catharina Klicker, OFB Völklingen I, n° 1568](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=maria+catharina) | 7 |
-| KG29 | [Geneanet • Kurt Grathwohl, Johann Nicolaus Rupprecht](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+nicolaus) | 3 |
+| KG29 | [Geneanet • Kurt Grathwohl, Johann Nicolaus Rupprecht](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+nicolaus) | 5 |
 | CF31 | [Geneanet • hthomas, Hubert Eugène Crouvoisier](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hubert+eugene) | 0 |
 | CF32 | [Geneanet • hthomas, Anne Beringer](https://gw.geneanet.org/hthomas?lang=en&n=beringer&p=anne) | 0 |
 | CF33 | [Fichier des décès • Famille Beringer, personnes nées à Riedseltz et à Wissembourg, dont Anne Cécile, décédée à Haguenau en 1996, n° 606](https://www.acte-deces.fr/recherche-deces-famille-beringer) | 1 |
@@ -847,7 +847,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KG31 | [Geneanet • Kurt Grathwohl, Johann Peter Everhard, Völklingen I n° 319](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=everhard&p=johann+peter) | 3 |
 | KG32 | [Geneanet • Kurt Grathwohl, Anna Katharina Karrenbauer, Wadgassen I n° 858](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+katharina) | 3 |
 | KG33 | [Geneanet • Kurt Grathwohl, Anna Eva Burg, Wadgassen II n° 2451](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=anna+eva) | 4 |
-| KG34 | [Geneanet • Kurt Grathwohl, Paul Burg, Völklingen I n° 209](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=paul) | 3 |
+| KG34 | [Geneanet • Kurt Grathwohl, Paul Burg, Völklingen I n° 209](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=paul) | 5 |
 | KG35 | [Geneanet • Kurt Grathwohl, Anna Meyer, Wadgassen I n° 527](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=meyer&oc=3&p=anna) | 3 |
 | KG36 | [Geneanet • Kurt Grathwohl, Anna Fischer, Wadgassen II n° 2446](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=7&p=anna) | 1 |
 | KG37 | [Geneanet • Kurt Grathwohl, Peter Fischer, Wadgassen I n° 1055](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=4&p=peter) | 4 |
@@ -1067,12 +1067,12 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SW3 | [Geneanet • ejacobs, Anna Maria Leinenbach](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=anna+maria) | 3 |
 | SW4 | [Geneanet • kurtgrathwohl, Peter Weis, mineur](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=weis&oc=4&p=peter) | 2 |
 | SW10 | [Geneanet • go2sellef, Johann Peter Weis](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=1&p=johann+peter) | 2 |
-| SW11 | [Geneanet • go2sellef, Anna Maria Josefine Jager](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria+josefine) | 2 |
+| SW11 | [Geneanet • go2sellef, Anna Maria Josefine Jager](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria+josefine) | 4 |
 | SW12 | [Geneanet • ejacobs, Johann Leinenbach](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=1&p=johann) | 2 |
-| SW13 | [Geneanet • kurtgrathwohl, Johann Leinenbach, tailleur](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=2&p=johann) | 3 |
+| SW13 | [Geneanet • kurtgrathwohl, Johann Leinenbach, tailleur](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=2&p=johann) | 5 |
 | SW14 | [Geneanet • kurtgrathwohl, Elisabeth Becker](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=becker&oc=10&p=elisabeth) | 3 |
 | SW15 | [Geneanet • kurtgrathwohl, Anna Maria Spath](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spath&p=annae+mariae) | 2 |
-| SW16 | [Geneanet • kurtgrathwohl, Anna Maria Spad de Brotdorf](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spad&p=anna+maria) | 2 |
+| SW16 | [Geneanet • kurtgrathwohl, Anna Maria Spad de Brotdorf](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spad&p=anna+maria) | 4 |
 | JO9 | [Journal officiel • 4 mai 1949, p. 198 F. F., deuxième colonne, Leidinger née Mohr, sept enfants à Freyming · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/38/9593504f-9798-4ce2-afda-11da6f7468fc) | 2 |
 | JO10 | [Journal officiel • 4 mai 1949, p. 196 F. F., liste de Moselle, début des médailles de bronze au milieu · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/36/9593504f-9798-4ce2-afda-11da6f7468fc) | 2 |
 | JO11 | [Journal officiel • 4 mai 1949, p. 197 F. F., suite de la liste de Moselle · RetroNews, BnF](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/37/9593504f-9798-4ce2-afda-11da6f7468fc) | 1 |
@@ -2418,7 +2418,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SFL37 | [Rudolf Klein • Vorfahrenliste, p. 37, nos 2160 à 2162, corvées et héritage de Merten, Schaftbuch de 1622, f. 127](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=37) | 7 |
 | SFL42 | [Rudolf Klein • Vorfahrenliste, p. 42, nos 4320 et 4321, la fille d’Endres en 1542 et dans le Schaftbuch de 1622, f. 143 verso](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=42) | 4 |
 | SFL47 | [Rudolf Klein • Vorfahrenliste, p. 47, nos 8642 et 8643, Endres et Greth](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=47) | 2 |
-| SFP35 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 35, Apollonia et Sinn Frantz](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=35) | 1 |
+| SFP35 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 35, Apollonia et Sinn Frantz, Anna Maria Führer et Hans dit « Lang-Hans »](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=35) | 5 |
 | SFP60 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 60, Anna Gertrud, Anna Katharina, Chun et Frantz Karrenbauer](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=60) | 5 |
 | SFP61 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 61, les deux Johann et les enfants Karrenbauer](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=61) | 0 |
 | SFP62 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 62, les trois épouses de Valentin](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=62) | 3 |
@@ -2438,8 +2438,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SFL43 | [Rudolf Klein • Vorfahrenliste, p. 43, nos 4864 à 4867, Hans Kurtz dit Fischer et Hans Peden](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=43) | 5 |
 | SFB86 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 86, Augustin Eberhard](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=86) | 3 |
 | SFB194 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 194, les trois épouses de Valentin](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=194) | 3 |
-| SFB235 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 235, les Kurtz de Völklingen](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) | 5 |
-| SFB270 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 270, Daniel et Elisabeth Lützenburger](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=270) | 2 |
+| SFB235 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 235, les Kurtz de Völklingen, Maria Kurtz et Hartmann Gretz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) | 6 |
+| SFB270 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 270, Daniel et Elisabeth Lützenburger, Anna Katharina et Hans Georg Gretz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=270) | 4 |
 | SFB362 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 362, Katharina Rücken et Konrad Kurtz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=362) | 2 |
 | SFP122 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 122, Else Schneider](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=122) | 2 |
 | SFVOL | [Völklingen im Wandel • Die Geschichte der Stadt Völklingen, 1569–1572, les 57 paysans](https://www.voelklingen-im-wandel.de/voelklingen/die-geschichte-der-stadt-voelklingen/7/) | 2 |
@@ -2448,6 +2448,220 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SFFSKK | [FamilySearch • Konrad Kurtz, LRFQ-Q6W, fils de Caspar et de Catherina Rücken](https://ancestors.familysearch.org/de/LRFQ-Q6W/konrad-kurtz-1610-1697) | 4 |
 | SFK157 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 157, n° 1280, les enfants de Johann Sebastian et Margarethe](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=157) | 2 |
 | SFK159 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 159, nos 1286 et 1287, mariages à Varsberg et à St. Johann](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=159) | 0 |
+| RZT32 | [Riedseltz • Mariages, Pierre Hubsch et Madelaine Frison, 30 brumaire an V, corrections de walter67 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/32) | 3 |
+| RZT159 | [Riedseltz • Mariages, Georges Klein et Marie Siegfrit, 16 janvier 1806 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/159) | 4 |
+| RZT163 | [Riedseltz • Mariages, Jacques Kolb et Josepha Jung, 20 pluviôse an XI • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/163) | 0 |
+| RZT179 | [Riedseltz • Mariages, Frédéric Leyser et Marie Eve Siegfrit, 5ᵉ jour complémentaire de l’an XIII • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/179) | 1 |
+| RZT195 | [Riedseltz • Mariages, Jacques Siegfried et Marguerite Lux, 28 juillet 1809 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/195) | 0 |
+| RZT264 | [Riedseltz • Mariages, Pierre Hubsch et Catherine Steckmeyer, 27 janvier 1814 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/264) | 1 |
+| RZT265 | [Riedseltz • Mariages, Jacques Hubsch et Marie Eve Buckenmeyer, 10 juillet 1817 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/265) | 0 |
+| RZT268 | [Riedseltz • Mariages, Michel Jud et Marguerite Stephan, 15 janvier 1819 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/268) | 0 |
+| RZT361 | [Riedseltz • Mariages, Michel Hübsch et Marguerite Kübler, 9 mai 1825 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/361) | 1 |
+| RZT364 | [Riedseltz • Mariages, Balthazard Hübsch et Elisabeth Siegfried, 5 mai 1828 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/364) | 0 |
+| RZT375 | [Riedseltz • Mariages, Jacques Kolb et Madelaine Hübsch, 18 février 1829 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/375) | 0 |
+| RZT421 | [Riedseltz • Mariages, Joseph Bauer et Marguerite Hübsch, 27 novembre 1842 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/421) | 0 |
+| RZT468 | [Riedseltz • Mariages, Jean Hübsch et Anne Marie Lux, 12 décembre 1833 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/468) | 0 |
+| RZT470 | [Riedseltz • Mariages, Pierre Hübsch et Anne Marie Kolb, 10 janvier 1837 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/470) | 0 |
+| RZT540 | [Riedseltz • Mariages, François Joseph Becker et Marguerite Hübsch, 29 mai 1852 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/540) | 2 |
+| RZT558 | [Riedseltz • Mariages, Jacques Fath et Eve Hübsch, 27 novembre 1850 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/558) | 0 |
+| RZT560 | [Riedseltz • Mariages, François Charles Fix et Marie Anne Klein, 29 janvier 1843 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/560) | 3 |
+| RZT581 | [Riedseltz • Mariages, Charles Heintz et Odile Hübsch, 27 août 1850 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/581) | 0 |
+| RZT612 | [Riedseltz • Mariages, Joseph Martin et Madelaine Hübsch, 8 février 1849 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/612) | 0 |
+| RZT639 | [Riedseltz • Mariages, Pierre Berringer et Madelaine Hübsh, 16 avril 1857 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/639) | 0 |
+| RZT669 | [Riedseltz • Mariages, François Jud et Thérèse Grim, 30 août 1857 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/669) | 0 |
+| RZT699 | [Riedseltz • Mariages, Joseph Stephan et Marie Eve Hübsch, 28 mai 1858 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/699) | 2 |
+| RZT758 | [Riedseltz • Mariages, Jean Hübsch et Catherine Wendecker, 5 avril 1866 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/758) | 2 |
+| RZT760 | [Riedseltz • Mariages, Jacques Hübsch et Thérèse Diebold, 2 octobre 1872 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/760) | 2 |
+| RZT961 | [Riedseltz • Mariages, Aloyse Beringer et Thérèse Jud, 7 novembre 1893, date en désaccord avec l’acte • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/961) | 0 |
+| RZT1005 | [Riedseltz • Mariages, André Kopp et Elisabeth Hübsch, 26 novembre 1894 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/1005) | 0 |
+| RZH1 | [Geneanet • Michel Hubsch, 1769–1833, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=michel) | 4 |
+| RZH3 | [Geneanet • Marguerite Hubsch et François Joseph Becker, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=2&p=marguerite) | 0 |
+| RZH4 | [Geneanet • Marie Eve Hubsch et Joseph Stephan, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=4&p=marie+eve) | 0 |
+| RZH5 | [Geneanet • Jean Hubsch et Catherine Wendecker, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=5&p=jean) | 0 |
+| RZH6 | [Geneanet • Balthasar Hubsch et Lisabeth Siegfried, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=1&p=balthasar) | 0 |
+| RZH7 | [Geneanet • Jean Hubsch et Anne Marie Lux, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=3&p=jean) | 0 |
+| RZH8 | [Geneanet • Madeleine Hubsch, née en 1805, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=3&p=madeleine) | 0 |
+| RZH9 | [Geneanet • Pierre Hubsch, né en 1807, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=1&p=pierre) | 0 |
+| RZH11 | [Geneanet • Odile Hubsch et Charles Heintz, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=odile) | 0 |
+| RZH14 | [Geneanet • Jacques Hubsch, né en 1815, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=12&p=jacques) | 0 |
+| RZH15 | [Geneanet • Catherine Hubsch, 1817–1819, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=6&p=catherine) | 0 |
+| RZH16 | [Geneanet • Catherine Hubsch, née en 1821, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=8&p=catherine) | 0 |
+| RZH17 | [Geneanet • Catherine Steckmeyer, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=steckmeyer&p=catherine) | 0 |
+| RZH18 | [Geneanet • Michel Hubsch, 1800–1860, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=3&p=michel) | 1 |
+| RZH19 | [Geneanet • Eve Kolb, 1769–1815, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&p=eve) | 0 |
+| RZH20 | [Geneanet • Jacques Kolb, né en 1804, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&oc=2&p=jacques) | 0 |
+| RZH21 | [Geneanet • Lisabeth Siegfried, 1808–1886, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=siegfried&p=lisabeth) | 0 |
+| RZH22 | [Geneanet • Anne Marie Kolb, née en 1809, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&oc=2&p=anne+marie) | 0 |
+| RZH23 | [Geneanet • Jacques Kolb, décédé en 1835, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&p=jacques) | 0 |
+| RZH24 | [Geneanet • Joséphine Jung, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=jung&p=josephine) | 0 |
+| RZH25 | [Geneanet • Anne Marie Hubsch, 1882–1973, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=anne+marie) | 1 |
+| RZH26 | [Geneanet • Jakob Conrad Huebsch, arbre d’Eva Heimgärtner](https://gw.geneanet.org/heimgaertner?lang=en&n=huebsch&p=jakob+conrad) | 0 |
+| RZH27 | [Geneanet • Maria Eva Buckenmeyer, arbre d’Eva Heimgärtner](https://gw.geneanet.org/heimgaertner?lang=en&n=buckenmeyer&p=maria+eva) | 0 |
+| RZH28 | [Geneanet • Magdalena Huebsch, née en 1826, arbre d’Eva Heimgärtner](https://gw.geneanet.org/heimgaertner?lang=en&n=huebsch&p=magdalena) | 0 |
+| RZH29 | [Geneanet • Peter Berringer, né en 1818, arbre d’Eva Heimgärtner](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=peter) | 0 |
+| RZH30 | [Geneanet • Thérèse Grimm, acte de naissance cité et reconnaissance de Rosine, arbre d’Eva Heimgärtner](https://gw.geneanet.org/heimgaertner?lang=en&n=grimm&p=theresia+ou+therese) | 0 |
+| RZH31 | [Geneanet • Michel Jud, décès à Altenstadt, arbre d’Eva Heimgärtner](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=michael+le+pere) | 0 |
+| RZH32 | [Geneanet • Margaretha Stephan et les témoins de 1819, arbre d’Eva Heimgärtner](https://gw.geneanet.org/heimgaertner?lang=en&n=stephan&p=margaretha) | 0 |
+| RZH34 | [Geneanet • Rosine Jud, née Grimm, arbre d’Eva Heimgärtner](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=rosine) | 0 |
+| RZH35 | [Geneanet • Jacques Hubsch et Thérèse Diebold, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=16&p=jacques) | 0 |
+| RZH37 | [Geneanet • Pierre Hubsch, 1772–1830, ses deux foyers, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=pierre) | 5 |
+| RZH38 | [Geneanet • Michel Hubsch et Maria Eva Kolb, arbre de scmwaltertran](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=1&p=michel) | 3 |
+| RZH73 | [Insee • Décès de 1973, contrôle du 21 janvier à Haguenau (67180), sans correspondance pour Anne Marie Hübsch](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt) | 1 |
+| RSRT544 | [G. Storb, J. Naumann et G. Naumann • Die Einwohner der Pfarrei St. Albanus Thalexweiler, 2002, vue 544, p. 1115, foyer 3121, le maître d’école Johann Peter Weiß, Maria Josephine Jager et leur fille Maria](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=544) | 3 |
+| RSRT374 | [G. Storb, J. Naumann et G. Naumann • Die Einwohner der Pfarrei St. Albanus Thalexweiler, 2002, vue 374, p. 778–779, foyers 2153 et 2156, les deux mariages de la famille Rollar à Eppelborn et la filiation de Maria Weiß](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=374) | 3 |
+| RSRB55 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 55, Sebastian Bommersbach, de Schwarzenholz, et Elisabeth Weiss](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=55) | 0 |
+| RSRB104 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 104, Elisabeth Fischbach et Johann Jager, région de Blieskastel](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=104) | 3 |
+| RSRB124 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 124, Mathias Gärtner et Anna Maria Jager en 1834](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=124) | 0 |
+| RSRB129 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 129, Johann Georg Geber, né à Derlen, second mariage en 1826](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=129) | 0 |
+| RSRB181 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 181, Maria Josefine Jacher et Johann Peter Weiss](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=181) | 3 |
+| RSRB183 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 183, les deux unions d’Anna Maria Jager, née en 1795, et le ménage Jager et Fischbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=183) | 3 |
+| RSRB503 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 503, Johann Peter Weiss et Maria Josefine Jacher ou Jager, Elisabeth Weiss et Sebastian Bommersbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=503) | 3 |
+| RSRB140 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 140, Anna Gill et Simon Leinenbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=140) | 1 |
+| RSRB246 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 246, Hermann Leinenbach et ses deux unions, Johann Leinenbach et Anna Maria Neu](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=246) | 4 |
+| RSRB247 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 247, les deux unions de Simon Leinenbach, avec Margaretha Thönes puis Anna Gill](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=247) | 3 |
+| RSRB290 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 290, Elisabeth Mayer et Hermann Leinenbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=290) | 2 |
+| RSRB146 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 146, les deux épouses de Hans Georg Gretz et la date problématique du mariage de Hartmann](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=146) | 3 |
+| RSRB212 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 212, les Klicker de Sarrebruck et les unions de 1661 et 1685](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=212) | 4 |
+| RSRB119 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 119, Anna Maria Führer et les deux unions de Hans, originaire de Sarralbe](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=119) | 3 |
+| RSRB205 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 205, Georg Kirch et Gertrud Luxenburger, les deux Michael Kirch](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=205) | 4 |
+| RSRP39 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 39, Anna Katharina Gill, épouse de Simon Leinenbach](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=39) | 1 |
+| RSRP75 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 75, Simon Leinenbach à Schwarzenholz](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=75) | 3 |
+| RSRP41 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 41, Elisabeth Catharina Gretz et Hans Heinrich Rupprecht, les deux unions de Hans Georg Gretz](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41) | 5 |
+| RSRP113 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 113, Hans Heinrich Rupprecht de Laupen, mariage en 1718](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=113) | 3 |
+| RSRP68 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 68, les Johann Andreas Klicker de Sarrebruck et leurs épouses](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=68) | 6 |
+| RSRP138 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 138, Anna Dorothea Thomae, d’Enkirch, mariage en 1700](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=138) | 2 |
+| RSRP95 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 95, Maria, seconde épouse de Hans Führer](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=95) | 1 |
+| RSRANNA1795 | [Geneanet • go2sellef, Anna Maria Jäger née à Blieskastel en 1795, mariage à Bous en 1826](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria) | 3 |
+| RSRMARIA1823 | [Geneanet • go2sellef, Maria Weis née en 1823 à Ensdorf, fille de Johann Peter et d’Anna Maria Josefine](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=2&p=maria) | 0 |
+| RSRELI1821 | [Geneanet • go2sellef, Elisabeth Weis, mariage à Saarwellingen en 1841](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=2&p=elisabeth) | 0 |
+| RSRGEBER | [Geneanet • go2sellef, Johann Georg Geber, époux d’Anna Maria Jäger](https://gw.geneanet.org/go2sellef?lang=nl&n=geber&oc=1&p=johann+georg) | 0 |
+| RSRROLLAR | [Geneanet • go2sellef, Johann Rollar, mariage à Eppelborn le 12 janvier 1844](https://gw.geneanet.org/go2sellef?lang=nl&n=rollar&p=johann) | 0 |
+| RSRBOMMER | [Geneanet • go2sellef, Sebastian Bommersbach, second mariage avec Elisabeth Weis](https://gw.geneanet.org/go2sellef?lang=nl&n=bommersbach&p=sebastian) | 0 |
+| RSR408 | [Geneanet • go2sellef, Karl Weis, père proposé pour Johann Peter](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&p=karl) | 1 |
+| RSR409 | [Geneanet • go2sellef, Eva Schwarzbach, mère proposée pour Johann Peter](https://gw.geneanet.org/go2sellef?lang=nl&n=schwarzbach&p=eva) | 1 |
+| RSR410 | [Geneanet • go2sellef, Johann Anton Jäger, mariage de 1793 à Blieskastel](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=johann+anton) | 3 |
+| RSR411 | [Geneanet • go2sellef, Elisabeth Fischbach et ses deux filles](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=elisabeth) | 5 |
+| RSR822 | [Geneanet • go2sellef, Peter Fischbach, mariage de 1763 à Kölln](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=peter) | 3 |
+| RSR823 | [Geneanet • go2sellef, Anna Margaretha Meyer de Hilschbach](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=2&p=anna+margaretha) | 5 |
+| RSR1646 | [Geneanet • go2sellef, Johann Meyer, mariage de 1729 à Forbach à retrouver](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=6&p=johann) | 3 |
+| RSR1647 | [Geneanet • go2sellef, Susanne Wolff, donnée originaire de Schœneck](https://gw.geneanet.org/go2sellef?lang=nl&n=wolff&p=susanne) | 3 |
+| RSR824 | [Geneanet • Kurt Grathwohl, Johann Leinenbach, les enfants des deux unions à Schwarzenholz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=5&p=johann) | 5 |
+| RSR825 | [Geneanet • Kurt Grathwohl, Margarethe Engstler, mère du tailleur](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=engstler&p=margarethe) | 3 |
+| RSR1648 | [Geneanet • Kurt Grathwohl, Simon Leinenbach à Schwarzenholz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&p=simon) | 5 |
+| RSR1649 | [Geneanet • Kurt Grathwohl, Katharina Gertrud Gill et ses huit enfants](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gill&p=katharina+gertrud) | 3 |
+| RSR3296 | [Geneanet • Kurt Grathwohl, Hermann Leinenbach et les prénoms de ses six enfants](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=1&p=hermann) | 3 |
+| RSR3297 | [Geneanet • Kurt Grathwohl, Elisabeth Mayer, mère de Simon](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mayer&oc=3&p=elisabeth) | 3 |
+| RSR830 | [Geneanet • Kurt Grathwohl, Peter Spadt, baptême et inhumation à Brotdorf](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spadt&p=peter) | 3 |
+| RSR831 | [Geneanet • Kurt Grathwohl, Katharina Schmitt et les cinq enfants de Peter Spadt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=65&p=katharina) | 3 |
+| RSR1388 | [Geneanet • Kurt Grathwohl, Johann Heinrich Rupprecht de Laupen, famille de Völklingen I n° 1567](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+heinrich) | 3 |
+| RSR1389 | [Geneanet • Kurt Grathwohl, Elisabeth Catharina Gretz et ses quatre enfants](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=elisabeth+catharina) | 5 |
+| RSR2778 | [Geneanet • Kurt Grathwohl, Hans Georg Gretz et ses deux familles](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hans+georg) | 3 |
+| RSR2779 | [Geneanet • Kurt Grathwohl, Anna Catharina Lützenburger, inhumation de 1730](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=anna+catharina) | 3 |
+| RSR5556 | [Geneanet • Kurt Grathwohl, Hartmann Gretz, famille de Völklingen I n° 508](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hartmann) | 1 |
+| RSR5557 | [Geneanet • Kurt Grathwohl, Mergen Kurtz, dates incompatibles avec celles de son père supposé](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=mergen) | 1 |
+| RSR11114 | [Geneanet • Kurt Grathwohl, Theobald Kurtz, décès vers 1610 et fille prénommée Mergen](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=theobald) | 1 |
+| RSR1390 | [Geneanet • Kurt Grathwohl, Johann Andreas Klicker, époux d’Anna Elisabeth Kurtz en 1727](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&oc=2&p=johann+andreas) | 3 |
+| RSR2780 | [Geneanet • Kurt Grathwohl, Johann Andreas Klicker, baptisé en 1662 à Sarrebruck, trois mariages](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&oc=1&p=johann+andreas) | 5 |
+| RSR2781 | [Geneanet • Kurt Grathwohl, Anna Dorothea Thomas, baptisée à Enkirch](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thomas&p=anna+dorothea) | 3 |
+| RSR5560 | [Geneanet • Kurt Grathwohl, Johann Andreas Klicker, baptisé en 1634, famille de Völklingen I n° 814](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=johann+andreas) | 5 |
+| RSR5561 | [Geneanet • Kurt Grathwohl, Anna Maria Führer, fille de Hans et Maria](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fuhrer&p=anna+maria) | 5 |
+| RSR11120 | [Geneanet • Kurt Grathwohl, Johann Georg Klicker, père de Johann Andreas](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=johann+georg) | 3 |
+| RSR11121 | [Geneanet • Kurt Grathwohl, Barbara, appelée Klickerin](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klickerin&p=barbara) | 3 |
+| RSR11122 | [Geneanet • Kurt Grathwohl, Hans Führer de Sarralbe, deux unions](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fuhrer&p=hans) | 3 |
+| RSR11123 | [Geneanet • Kurt Grathwohl, Maria, appelée Lang, mère d’Anna Maria](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lang&p=maria) | 3 |
+| RSR1370 | [Geneanet • Kurt Grathwohl, Andreas Schmidt, famille de Lisdorf n° 2665 et Wadgassen II n° 3410](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=3&p=andreas) | 5 |
+| RSR1371 | [Geneanet • Kurt Grathwohl, Katharina Schmidt, de Knorscheid, épouse d’Andreas](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=9&p=katharina) | 3 |
+| RSR2740 | [Geneanet • Kurt Grathwohl, Jakob Schmidt, famille de Wadgassen II n° 3403](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=2&p=jakob) | 5 |
+| RSR2741 | [Geneanet • Kurt Grathwohl, Maria Katharina Knauber, mère d’Andreas](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=knauber&p=maria+katharina) | 3 |
+| RSR5480 | [Geneanet • Kurt Grathwohl, Nikolaus Schmitt, tailleur et échevin, famille de Wadgassen II n° 3399](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=12&p=nikolaus) | 3 |
+| RSR5481 | [Geneanet • Kurt Grathwohl, Katharina Bietzer et ses deux fils](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bietzer&oc=1&p=katharina) | 3 |
+| RSR1356 | [Geneanet • Kurt Grathwohl, Johann Nikolaus Burg de Fürstenhausen, famille de Wadgassen I n° 524](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=johann+nikolaus) | 3 |
+| RSR1357 | [Geneanet • Kurt Grathwohl, Anna Angela Brautgen et les huit enfants Burg](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=brautgen&p=anna+angela) | 3 |
+| RSR5420 | [Geneanet • Édouard Jacobs, Michael Kirch, père de Georg à Bous](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&oc=1&p=michael) | 3 |
+| RSR5421 | [Geneanet • Édouard Jacobs, Katharina et ses deux fils Kirch](https://gw.geneanet.org/ejacobs?lang=fr&n=n&oc=1&p=katharina) | 3 |
+| RSRG57628 | [API Géo • Centre de la commune de Sarralbe, Moselle](https://geo.api.gouv.fr/communes/57628?fields=nom,centre) | 0 |
+| RSRG2930053 | [GeoNames • Enkirch (Allemagne), repère géographique](https://www.geonames.org/2930053) | 0 |
+| RSRG2659998 | [GeoNames • Laupen (Suisse), repère géographique](https://www.geonames.org/2659998) | 0 |
+| RSRG2887048 | [GeoNames • Knorscheid (Sarre), repère géographique](https://www.geonames.org/2887048) | 0 |
+| RSRG2871832 | [GeoNames • Merchweiler (Sarre), repère géographique](https://www.geonames.org/2871832) | 0 |
+| RSRG2875831 | [GeoNames • Losheim (Sarre), repère géographique](https://www.geonames.org/2875831) | 0 |
+| RSRG2812071 | [GeoNames • Weiskirchen (Sarre), repère géographique](https://www.geonames.org/2812071) | 0 |
+| RSRG2897753 | [GeoNames • Hülzweiler (Sarre), repère géographique](https://www.geonames.org/2897753) | 0 |
+| PMH1 | [Service historique de la Défense • 22ᵉ régiment d’infanterie de ligne, GR 21 YC 201, vue 56, quatrième ligne, Pierre Muller, matricule 5 116](https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e0052ab9ca318d83/5e46c310ad60b) | 3 |
+| PMH2 | [Geneanet • Matricules napoléoniens, relevé de grimler, Pierre Muller, n° 5 116, né à Morsbach le 11 mai 1789](https://www.geneanet.org/cercles/view/colgnecmatriculesnap/595733) | 3 |
+| PMH3 | [Geneanet • Roland Berthe, Pierre Muller, ses parents et les sept enfants du couple Muller et Mathieu](https://gw.geneanet.org/rberthe?lang=fr&n=muller&oc=1&p=pierre) | 3 |
+| PMH4 | [Geneanet • Loupershouse, mariages, janvier 1850, François Muller, veuf de Catherine Foltz, et Marie Anne Nousse, relevé mhou1 n° 203, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/48827/203) | 2 |
+| PMH5 | [Geneanet • rmuller57, les deux mariages de François Muller, d’après les familles de Loupershouse et Ellviller](https://gw.geneanet.org/rmuller57?lang=fr&n=muller&oc=5&p=francois) | 2 |
+| PMH6 | [Geneanet • Édouard Jacobs, Marie Anne Nousse, de Loupershouse à Merlebach, d’après Gérard et Solange Wack](https://gw.geneanet.org/ejacobs?lang=fr&n=nousse&oc=1&p=marie+anne) | 1 |
+| PMH7 | [Geneanet • rmuller57, Marie Anne Nousse, fille de Jean Nousse et Anne Portha](https://gw.geneanet.org/rmuller57?lang=fr&n=nousse&p=marie+anne) | 0 |
+| PMH8 | [Geneanet • gengro, Marie Anne Nousse, même jour indiqué pour le mariage et le décès, à vérifier](https://gw.geneanet.org/gengro?lang=fr&n=nousse&p=marie+anne) | 0 |
+| PMH9 | [Geneanet • Loupershouse, mariages, octobre 1814, Jean Nousse et Anne Portha, relevé mhou1 n° 64, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/48827/64) | 0 |
+| PMH10 | [Geneanet • rmuller57, Jean Nousse, manœuvre et charretier, deux unions](https://gw.geneanet.org/rmuller57?lang=fr&n=nousse&p=jean) | 0 |
+| PMH11 | [Geneanet • rmuller57, Anne Portha, épouse de Jean Nousse, et leurs quatre enfants](https://gw.geneanet.org/rmuller57?lang=fr&n=portha&oc=2&p=anne) | 0 |
+| PMH12 | [Geneanet • Édouard Jacobs, Madeleine Muller, fille de François et Catherine Foltz, 1842–1843](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=40&p=madeleine) | 3 |
+| PMH13 | [Geneanet • Édouard Jacobs, Jean Muller, fils de François et Catherine Foltz, 1846](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=186&p=jean) | 3 |
+| PMH14 | [Geneanet • Roland Berthe, Magdeleine Muller, naissance à Saint-Avold et mariage à Henrichemont, renvois à 9 NUM /609EC5, p. 281, et 3 E 2274, vue 12](https://gw.geneanet.org/rberthe?lang=fr&n=muller&p=magdeleine) | 0 |
+| PMH15 | [Geneanet • sfrelat, Madeleine Muller et Étienne Félix Guenin à Henrichemont en 1843](https://gw.geneanet.org/sfrelat?lang=fr&n=muller&p=madeleine) | 0 |
+| PMH16 | [Geneanet • Roland Berthe, Étienne Félix Guenin, fils de Claude et Julie Damourette](https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=etienne+felix) | 0 |
+| PMH17 | [Geneanet • Édouard Jacobs, Bernard Muller, cloutier, époux de Marguerite Printz](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=3&p=bernard) | 0 |
+| PMH18 | [Geneanet • lionelp78, Bernard Muller, ses dix enfants et le décès de 1898 à Paris](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&p=bernard) | 0 |
+| PMH19 | [Geneanet • Édouard Jacobs, Marguerite Printz, mariage du 27 janvier 1857 à Saint-Avold](https://gw.geneanet.org/ejacobs?lang=fr&n=printz&oc=2&p=marguerite) | 0 |
+| PMH20 | [Geneanet • lionelp78, Marguerite Printz, décès à Paris le 31 janvier 1891](https://gw.geneanet.org/lionelp78?lang=fr&n=printz&p=marguerite) | 0 |
+| PMH21 | [Geneanet • Édouard Jacobs, Marguerite Muller, née en 1822, épouse de Jean Besier](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=5&p=marguerite) | 0 |
+| PMH22 | [Geneanet • Édouard Jacobs, Jean Besier, maçon à Saint-Avold](https://gw.geneanet.org/ejacobs?lang=fr&n=besier&p=jean) | 0 |
+| PMH23 | [Geneanet • Roland Berthe, Gaspard Müller, de 1824 à 1871 à Saint-Avold](https://gw.geneanet.org/rberthe?lang=fr&n=muller&p=gaspard) | 0 |
+| PMH24 | [Geneanet • Roland Berthe, Maria Anne Muller, mariage à Henrichemont en 1856 et recensement de 1866](https://gw.geneanet.org/rberthe?lang=fr&n=muller&p=maria+anne) | 0 |
+| PMH25 | [Geneanet • lionelp78, Marie Anne Muller et Étienne Viallard](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=1&p=marie+anne) | 0 |
+| PMH26 | [Geneanet • lionelp78, Étienne Viallard, de Saint-Clément à Henrichemont](https://gw.geneanet.org/lionelp78?lang=fr&n=viallard&p=etienne) | 0 |
+| PMH27 | [Geneanet • Roland Berthe, la seconde Marguerite Müller, de 1828 à 1831](https://gw.geneanet.org/rberthe?lang=fr&n=muller&oc=1&p=marguerite) | 0 |
+| PMH28 | [Geneanet • bejoke, Jean Dor, tisserand, et les enfants du couple Dor et Kieffer à Hestroff](https://gw.geneanet.org/bejoke?lang=fr&n=dor&p=jean) | 5 |
+| PMH29 | [Geneanet • bejoke, Pierre Louis Dor, né en 1823 à Hestroff](https://gw.geneanet.org/bejoke?lang=fr&n=dor&p=pierre+louis) | 0 |
+| PMH30 | [Geneanet • bejoke, Jean Jacques Dor, né en 1830 à Hestroff](https://gw.geneanet.org/bejoke?lang=fr&n=dor&oc=1&p=jean+jacques) | 1 |
+| PMH31 | [Geneanet • bejoke, Jean Pierre Dor, né en 1833 à Hestroff](https://gw.geneanet.org/bejoke?lang=fr&n=dor&p=jean+pierre) | 0 |
+| PMH32 | [Geneanet • bejoke, François Dor, né en 1835 à Hestroff](https://gw.geneanet.org/bejoke?lang=fr&n=dor&oc=1&p=francois) | 0 |
+| PMH33 | [Archives nationales • BB/31/111, option pour la nationalité française de Jean Jacques Dor, Verdun, 26 avril 1872, vue 371 sur Geneanet](https://www.geneanet.org/registres/view/2090064/371?individu_filter=38199246) | 1 |
+| PMH34 | [Archives nationales • BB/31/185, option de Barbe Gusse, épouse de Jean Jacques Dor, Verdun, 26 avril 1872, vue 418 sur Geneanet](https://www.geneanet.org/registres/view/2033072/418?individu_filter=35072283) | 1 |
+| PMH35 | [Archives nationales • BB/31/111, option de François Dor, cocher, Paris 9ᵉ, 1ᵉʳ juillet 1872, vue 369 sur Geneanet](https://www.geneanet.org/registres/view/2090064/369?individu_filter=38199244) | 0 |
+| PMH36 | [Geneanet • Résultats publics Dor à Hestroff, index FamilySearch des mariages 1381284, 1382853 et 1381416 et des naissances, noms et rôles seuls](https://en.geneanet.org/fonds/individus/?go=1&nom=DOR&place__0__=Hestroff&size=50) | 5 |
+| PMH37 | [Geneanet • Résultats publics Manck à Hestroff, index FamilySearch 1382853, Nicolas Manck et Catherine Bour comme parents](https://en.geneanet.org/fonds/individus/?go=1&nom=MANCK&place__0__=Hestroff&size=50) | 4 |
+| PMH38 | [Geneanet • Édouard Jacobs, Jean Henri Mathieu et ses sept enfants à Saint-Avold](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&p=jean+henri) | 4 |
+| PMH39 | [Geneanet • Édouard Jacobs, Anne Marie Durand, née le 22 janvier 1752, décès indiqué au 18 juin 1829](https://gw.geneanet.org/ejacobs?lang=fr&n=durand&oc=1&p=anne+marie) | 2 |
+| PMH40 | [Geneanet • nadine35135, Jean Henri Mathieu, hussard puis tailleur selon l’arbre](https://gw.geneanet.org/nadine35135?lang=fr&n=mathieu&p=jean+henri) | 1 |
+| PMH41 | [Geneanet • nadine35135, Anne Marie Durand, épouse Mathieu, décès indiqué au 19 juin 1829](https://gw.geneanet.org/nadine35135?lang=fr&n=durand&oc=1&p=anne+marie) | 1 |
+| PMH42 | [Geneanet • André Thomas, Jean Henri dit Henry Mathieu, militaire, mariage du 17 mai 1774](https://gw.geneanet.org/anthomas?lang=fr&n=mathieu&p=jean+henri+dit+henry) | 4 |
+| PMH43 | [Geneanet • André Thomas, Anne-Marie Durand, née le 22 janvier 1752 à Saint-Avold](https://gw.geneanet.org/anthomas?lang=fr&n=durand&p=anne+marie) | 1 |
+| PMH44 | [Geneanet • Édouard Jacobs, Antoine Mathieu, époux de Marie Barbe Simonin, mariage à Metz, paroisse Saint-Eucaire](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=1&p=antoine) | 3 |
+| PMH45 | [Geneanet • sichel57, Guillaume Pieper et les deux fils proposés, Ludwig et Auguste](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=wilhem+guillaume) | 3 |
+| PMH46 | [Geneanet • sichel57, Ludwig Pieper, commerçant à Sarrelouis, époux de Johanna Fuhrmann](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=ludwig+louis) | 3 |
+| PMH47 | [Geneanet • sichel57, Johanna Fuhrmann, mariage indiqué en 1882](https://gw.geneanet.org/sichel57?lang=fr&n=fuhrmann&p=johanna) | 0 |
+| PMH48 | [Maison Pieper de Sarrelouis • Ludwig Pieper et la date de 1885, histoire commerciale](https://www.pieper-saarlouis.de/) | 0 |
+| PMH49 | [Geneanet • sichel57, Anne Marie Muller, années de naissance et de décès proposées, 1826 et 1866](https://gw.geneanet.org/sichel57?lang=fr&n=muller&p=anne+marie) | 1 |
+| PMH50 | [Geneanet • lionelp78, Bernard Muller, fils du cloutier, mort à Paris en 1891](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=1&p=bernard) | 0 |
+| PMH51 | [Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Anne Élisabeth (1775)](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=2&p=anne+elisabeth) | 0 |
+| PMH52 | [Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Apolline (1777)](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&p=apolline) | 0 |
+| PMH53 | [Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Christian (1779)](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=2&p=christian) | 0 |
+| PMH54 | [Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Joseph (1781)](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=1&p=joseph) | 0 |
+| PMH55 | [Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Anne Marie (1783)](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=4&p=anne+marie) | 0 |
+| PMH56 | [Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Jean Philippe (1785)](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&p=jean+philippe) | 0 |
+| PMH57 | [Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Marie Anne Isabelle (1848)](https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=marie+anne+isabelle) | 0 |
+| PMH58 | [Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Catherine Émilienne (1850)](https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=catherine+emilienne) | 0 |
+| PMH59 | [Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Pauline (1852)](https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=pauline) | 0 |
+| PMH60 | [Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Madeleine Armanda (1854)](https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=madeleine+armanda) | 0 |
+| PMH61 | [Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Étienne Athanase Désiré (1857)](https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=etienne+athanase+desire) | 0 |
+| PMH62 | [Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Félicité Rosalie (1860)](https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=felicite+rosalie+rose) | 0 |
+| PMH63 | [Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Marguerite (1857)](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=109&p=marguerite) | 0 |
+| PMH64 | [Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Bernard (1858)](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=4&p=bernard) | 0 |
+| PMH65 | [Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Pierre (1861)](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=111&p=pierre) | 0 |
+| PMH66 | [Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Anne (1863)](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=49&p=anne) | 0 |
+| PMH67 | [Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Jean (1865)](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=187&p=jean) | 0 |
+| PMH68 | [Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Marie Anne (1867)](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=34&p=marie+anne) | 0 |
+| PMH69 | [Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Henry (1870)](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&p=henry) | 0 |
+| PMH70 | [Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Marie (1873)](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=81&p=marie) | 0 |
+| PMH71 | [Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Marguerite (1874)](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=110&p=marguerite) | 0 |
+| PMH72 | [Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Marie (1876)](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=82&p=marie) | 0 |
+| SAVM1 | [Ville de Saint-Avold • Archives municipales, registres paroissiaux et d’état civil sur microfiches, 1645–1900](https://www.saint-avold.fr/decouvrir/archives-municipales/) | 0 |
+| SAVM2 | [Geneanet • André Thomas, Pierre Muller, cloutier, fils de Nicolas et d’Elisabeth Muller, mariage avec Catherine Mathieu](https://gw.geneanet.org/anthomas?lang=fr&n=muller&oc=1&p=pierre) | 5 |
+| SAVM3 | [Geneanet • lionelp78, Pierre Muller, mariage du 29 avril 1815 et six enfants, d’après nadine35135](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=4&p=pierre) | 5 |
 
 ## Pistes annexes
 

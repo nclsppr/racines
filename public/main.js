@@ -38,7 +38,7 @@ const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800,stacked=()=
 let tab=0,mode=0,root=1,selected=1,depth=small()?4:6,pistes=true,hist=[],album=0,archive=0;
 const allowed=id=>id&&(pistes||!P[id]||!uncertain(P[id]));
 function modal(label,content,cls=''){A.className=cls;box.innerHTML=`<div class="mhead line"><h2>${label}</h2><button class="ib" data-act="close" aria-label="Fermer">${ic('x')}</button></div><div class="mbody">${content}</div>`;if(!A.open)A.showModal();A.scrollTop=0;address(null,true)}
-const fact=(ico,k,desc)=>`<div class="fact">${ic(ico)}<div><small>${e(k)}</small><b>${e(desc)}</b></div></div>`;
+const fact=(ico,k,desc,note)=>`<div class="fact">${ic(ico)}<div><small>${e(k)}</small><b>${e(desc)}</b>${note?'<small>'+e(note)+'</small>':''}</div></div>`;
 // The four children come first and on equal footing.
 function kinProfile(){
  $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération 1</div><div class="portrait" style="--tone:#f3cf86">${ic('mark')}</div>
@@ -47,11 +47,33 @@ function kinProfile(){
  <div class="group"><div class="hint">Leurs parents</div>${[2,3].map(i=>member(P[i])).join('')}</div>
  ${dossierLinks(1)}<button data-source="1" class="pill wide mt">${ic('file')} Consulter les sources (${P[1].sources.length}) ${ic('next')}</button></div>`;$('#profile').scrollTop=0;
 }
+// Shortcuts to the far ends of some branches, shown on the card.
+function shortcuts(id){
+  let out='';
+  if(id===5&&pistes)out+='<button class="under" data-branch="183">Branche Bonhomme · 11 générations →</button>';
+  if(id===5&&pistes)out+='<button class="under" data-branch="44">Branche Kupper · 13 générations →</button>';
+  if(id===5&&pistes)out+='<button class="under" data-branch="21">Branche Trunzler · 16 générations possibles →</button>';
+  if(id===5&&pistes)out+='<button class="under" data-branch="41">Les deux sœurs Metzen →</button>';
+  if(id===41)out+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre" data-section="54">Les deux sœurs Metzen</button>';
+  if(id===21&&pistes)out+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre">Les Breyer en Sarre</button><button class="under" data-branch="168">Les ancêtres du maître d’école →</button>';
+  if(id===21&&pistes)out+='<button class="under" data-branch="86">Les Forster et les Kurtz →</button>';
+  if(id===86)out+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-branch="1383">Les verriers et la Saxe →</button><button class="under" data-dossier="sarre" data-section="20">Les deux Catharina</button>';
+  if(id===21||id===86)out+='<button class="under" data-dossier="sarre" data-section="66">Les deux branches Karrenbauer</button><button class="under" data-dossier="sarre" data-section="71">Les pêcheurs de 1572</button>';
+  if(id===1383)out+='<button class="under" data-branch="86">← Les Forster</button><button class="under" data-dossier="sarre" data-section="16">La piste de Lengefeld</button><button class="under" data-show="88512">Les trois chemins vers Asmus</button>';
+  if(id===168)out+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-dossier="sarre" data-section="9">Le maître d’école</button>';
+  if(id===6&&pistes)out+='<button class="under" data-branch="192">Falck et Téterchen · 10 générations →</button>';
+  if(id===192)out+='<button class="under" data-branch="6">← Lucien</button><button class="under" data-dossier="originesleydinger" data-section="19">Kieffer ou Leydinger</button>';
+  if(id===44&&pistes)out+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-branch="354">Huth et Meyer · jusqu’à la 13ᵉ génération →</button>';
+  if(id===354)out+='<button class="under" data-branch="44">← André Kupper</button><button class="under" data-dossier="siersthal">Les familles du pays de Bitche</button>';
+  if(id===6)out+='<button class="under" data-dossier="originesleydinger" data-section="17">Les parents d’Émile</button><button class="under" data-dossier="parentsrose">Les parents de Rose</button><button class="under" data-dossier="fratries">Les fratries</button>';
+  if(id===183)out+='<button class="under" data-branch="5">← Revenir à Yvette</button><button class="under" data-dossier="bonhomme">Lire le récit des verriers</button>';
+  return out&&'<div class="further">'+out+'</div>';
+}
 function profile(){
  if(selected===1)return kinProfile();
  if(!P[selected])return relativeCard(selected);
  const p=P[selected],c=Array.from(kids[selected]||[]),spouses=[...new Set(c.flatMap(i=>[P[i].father,P[i].mother].filter(n=>n&&n!==selected)))],pic=pics[selected];
- let details=[p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):'',p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',deathOf(p)):'',p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):'',p.occupation?fact('tool','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('rings','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
+ let details=[p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):'',p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',deathOf(p)):'',p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):'',p.occupation?fact('tool','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('rings','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding,P[i].wedding_comment))].join('');
  $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération${new Set(paths[selected].map(r=>r.length)).size>1?'s':''} ${[...new Set(paths[selected].map(r=>r.length))].sort((a,b)=>a-b).join(' et ')} · Sosa ${selected}</div>
  <div class="portrait" style="--tone:${color[branches[selected]]}">${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
  <h2>${e(p.id===1?short(p):nameOf(p))}</h2><small>${[p.generation<5?rel(p):'',dates(p)].filter(Boolean).join(' · ')}${selected===4?' · dit Willy':selected===5?' · dite Yvette':''}</small></div>

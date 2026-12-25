@@ -508,7 +508,10 @@
 2 SOUR @SD@
 1 FAMC @F8@
 1 FAMS @F4@
-1 NOTE Plombier. Selon le tableau familial, en France depuis 1884, installé à Merlebach le 3 juin 1903. Son mariage de 1901 et sa naissance à Sarrelouis sont à rechercher.
+1 NOTE Plombier. Selon le tableau familial, en France depuis 1884, installé à Merlebach le 3 juin 1903. Son mariage de 1901 et sa naissance à Sarrelouis sont à rechercher. L’arbre de sichel57 lui donne un frère, Ludwig, commerçant à Sa
+2 CONC rrelouis. Les actes de naissance des deux hommes restent à comparer.
+1 SOUR @SPMH45@
+1 SOUR @SPMH46@
 1 SOUR @SPWR4@
 1 SOUR @SW02@
 1 SOUR @SW04@
@@ -984,7 +987,8 @@
 1 FAMS @F7@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Inscrite Elisabeth Hübsch à Riedseltz et Élise Hubsch dans l’index des décès (n° 190). Née à deux heures du matin au domicile familial, elle est déclarée le lendemain par son père Lorenz, cultivateur, époux de Margaretha St
-2 CONC übel. La mention de son mariage porte une date incohérente. Celle de Joseph donne le 22 mai 1923. Le même jour est inscrit dans la table de Riedseltz à la lettre C, acte n° 6.
+2 CONC übel. La mention de son mariage porte une date incohérente. Celle de Joseph donne le 22 mai 1923. Le même jour est inscrit dans la table de Riedseltz à la lettre C, acte n° 6. L’index national de 1973 ne permet pas de confirmer l
+2 CONC e décès attribué à sa sœur présumée Anne Marie le 21 janvier à Haguenau.
 1 SOUR @SCF61@
 1 SOUR @SCF20@
 1 SOUR @SCF21@
@@ -1010,6 +1014,8 @@
 1 SOUR @SCH7@
 1 SOUR @SCH23@
 1 SOUR @SCH24@
+1 SOUR @SRZH25@
+1 SOUR @SRZH73@
 0 @I16@ INDI
 1 NAME Guillaume /PIEPER/
 2 GIVN Guillaume
@@ -1024,6 +1030,8 @@
 1 FAMS @F8@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Né à Sarrelouis. Mariage indiqué le 8 janvier 1852 avec Anna Maria Müller.
+1 SOUR @SPMH45@
+1 SOUR @SPMH46@
 1 SOUR @SP1@
 1 SOUR @SP2@
 0 @I17@ INDI
@@ -1036,7 +1044,10 @@
 1 FAMC @F17@
 1 FAMS @F8@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Aussi prénommée Ana Maria. À distinguer de Marguerite Muller, sa belle-fille.
+1 NOTE Aussi prénommée Ana Maria. À distinguer de Marguerite Muller, sa belle-fille. L’arbre de sichel57 indique 1826 et 1866, sans acte à l’appui. Le décès de Catherine Egless en 1866 concerne la génération précédente.
+1 SOUR @SPMH49@
+1 SOUR @SPMH45@
+1 SOUR @SPMH46@
 1 SOUR @SP1@
 1 SOUR @SP2@
 0 @I18@ INDI
@@ -1074,8 +1085,10 @@
 1 FAMC @F18@
 1 FAMS @F9@
 1 NOTE Le 18 octobre 1872, Pierre et Marie reconnaissent Nicolas. Dans cet acte et à la naissance de Marguerite, Pierre est dit Nagelschmied, cloutier, comme son père François. Il est mineur, Bergmann, en 1882, 1888 et 1890. Le tableau famil
-2 CONC ial lui attribue aussi un emploi de garde champêtre, encore à documenter.
+2 CONC ial lui attribue aussi un emploi de garde champêtre, encore à documenter. Deux enfants morts en bas âge, Madeleine et Jean, encadrent sa naissance dans la reconstitution de Saint-Avold.
 1 NOTE Liste Muller, numéro d’origine 26. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH12@
+1 SOUR @SPMH13@
 1 SOUR @SC@
 1 SOUR @SMD2@
 1 SOUR @SLEX2@
@@ -1639,7 +1652,7 @@
 1 FAMS @F15@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Lorenz Hübsch, cultivateur célibataire à Riedseltz, épouse Margaretha Stübel le 4 octobre 1879. Le registre confirme sa naissance le 5 juillet 1844 et nomme son père Michael, tisserand, et sa mère Maria Eva Kolb. Il déclare sa fi
-2 CONC lle Elisabeth le 26 août 1898.
+2 CONC lle Elisabeth le 26 août 1898. Les mariages de deux sœurs et deux frères présumés figurent dans les relevés de Riedseltz entre 1852 et 1872. Les actes devront confirmer leurs parents.
 1 SOUR @SCH1@
 1 SOUR @SCH25@
 1 SOUR @SCH26@
@@ -1654,6 +1667,11 @@
 1 SOUR @SH10@
 1 SOUR @SH11@
 1 SOUR @SH6@
+1 SOUR @SRZH38@
+1 SOUR @SRZT540@
+1 SOUR @SRZT699@
+1 SOUR @SRZT758@
+1 SOUR @SRZT760@
 0 @I31@ INDI
 1 NAME Marguerite /STÜBEL/
 2 GIVN Marguerite
@@ -1700,10 +1718,6 @@
 1 SOUR @SP2@
 1 SOUR @SP7@
 1 SOUR @SP11@
-1 SOUR @SSW2@
-1 SOUR @SSW6@
-1 SOUR @SSW7@
-1 SOUR @SSW9@
 0 @I33@ INDI
 1 NAME Suzanne /MICHEL/
 2 GIVN Suzanne
@@ -1733,7 +1747,6 @@
 2 CONC 5 avant tout rapprochement.
 1 SOUR @SP1@
 1 SOUR @SP15@
-1 SOUR @SSW5@
 0 @I35@ INDI
 1 NAME Catherine /EGLESS/
 2 GIVN Catherine
@@ -1747,7 +1760,6 @@
 1 NOTE Piste distincte chez Rupp, Claude Alexandre Müller, né en 1777, et Marie Catherine Egless, mariés en 1821. Contrôler la naissance de leur fille présumée Anna Maria à Sarrelouis vers 1825 avant tout rapprochement.
 1 SOUR @SP1@
 1 SOUR @SP15@
-1 SOUR @SSW5@
 0 @I36@ INDI
 1 NAME François /MULLER/
 2 GIVN François
@@ -1760,20 +1772,28 @@
 2 DATE 9 OCT 1888
 2 PLAC Merlebach
 2 SOUR @SMD11@
+1 FAMS @F902101@
 1 OCCU Cloutier
 2 SOUR @SMD2@
 2 SOUR @SMD11@
 1 FAMC @F36@
 1 FAMS @F18@
-1 NOTE Dans le mariage de son fils Pierre, le 18 octobre 1872, père et fils sont tous deux dits Nagelschmied, cloutier. À son décès à 72 ans, il est dit veuf d’une Marie. Cette union reste à retrouver. Catherine Foltz, mère de Pierre
-2 CONC , est déjà décédée en 1872.
+1 NOTE Le relevé des mariages de Loupershouse retrouve en janvier 1850 François Muller, cloutier, veuf de Catherine Foltz, son épouse du 27 avril 1842. La seconde épouse est Marie Anne Nousse. Deux reconstitutions situent le mariage au 7 ja
+2 CONC nvier. Le décès de François, à 72 ans, le dit veuf d’une Marie. Au mariage de Pierre en 1872, père et fils sont dits Nagelschmied, cloutier.
 1 NOTE Liste Muller, numéro d’origine 52. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH4@
+1 SOUR @SPMH5@
+1 SOUR @SPMH6@
+1 SOUR @SPMH12@
+1 SOUR @SPMH13@
 1 SOUR @SMD2@
 1 SOUR @SLEX2@
 1 SOUR @SMD11@
 1 SOUR @SE@
 1 SOUR @SM7@
 1 SOUR @SM11@
+1 SOUR @SSAVM2@
+1 SOUR @SSAVM3@
 0 @I37@ INDI
 1 NAME Catherine /FOLTZ/
 2 GIVN Catherine
@@ -1789,6 +1809,10 @@
 1 FAMS @F18@
 1 NOTE Jacobs donne 1806, contre 1808 dans la liste familiale. À vérifier dans le registre de Betting. Elle est dite décédée au mariage de Pierre en 1872.
 1 NOTE Liste Muller, numéro d’origine 53. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH4@
+1 SOUR @SPMH5@
+1 SOUR @SPMH12@
+1 SOUR @SPMH13@
 1 SOUR @SMD2@
 1 SOUR @SE@
 1 SOUR @SM8@
@@ -1813,8 +1837,15 @@
 1 FAMC @F38@
 1 FAMS @F19@
 1 NOTE Johann Jakob Dorr à la mort de sa femme en 1889, Jakob Dor dans son propre acte de décès. Maçon né à Hestroff. Mort le 27 février 1895 entre 9 h et 14 h, décès inscrit le 14 mars après avis du parquet de Sarreguemines. Il décl
-2 CONC are sa fille à dix heures le 21 juin 1845. Il est alors maçon, âgé de vingt ans. La famille le dit né en 1825, les arbres Jacobs et bejoke indiquent 1826. L’âge au décès est à confronter à la naissance.
+2 CONC are sa fille à dix heures le 21 juin 1845. Il est alors maçon, âgé de vingt ans. La famille le dit né en 1825, les arbres Jacobs et bejoke indiquent 1826. L’âge au décès est à confronter à la naissance. Ne pas le confondre av
+2 CONC ec Jean Jacques Dor, né en octobre 1830 à Hestroff, époux de Barbe Gusse à Verdun. En avril 1845, celui-ci n’avait encore que quatorze ans.
 1 NOTE Liste Muller, numéro d’origine 54. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH30@
+1 SOUR @SPMH33@
+1 SOUR @SPMH34@
+1 SOUR @SPMH37@
+1 SOUR @SPMH28@
+1 SOUR @SPMH36@
 1 SOUR @SMD12@
 1 SOUR @SMD8@
 1 SOUR @SMD7@
@@ -1840,6 +1871,7 @@
 1 NOTE Victoire Manque au mariage de Marie, Viktorin Manck dans la déclaration de son mari le 26 janvier 1889. Elle meurt à Merlebach à 7 h. L’acte confirme Apach comme lieu de naissance et nomme ses parents, Nicolas Manck et Catherine Bou
 2 CONC r. L’âge indiqué et les années proposées, 1821 et 1823, demandent une vérification à Apach. Le mariage de ses parents est daté du 31 décembre dans l’acte, du 30 dans les relevés.
 1 NOTE Liste Muller, numéro d’origine 55. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH37@
 1 SOUR @SMD12@
 1 SOUR @SMD7@
 1 SOUR @SMD15@
@@ -2435,7 +2467,8 @@
 1 FAMC @F60@
 1 FAMS @F30@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Tisserand. Le registre de son mariage avec Marie Ève Kolb, le 10 janvier 1827 à Riedseltz, le fait naître le 5 novembre 1801. Cette date a été préférée au 4 décembre de la généalogie Kolb.
+1 NOTE Tisserand. Le registre de son mariage avec Marie Ève Kolb, le 10 janvier 1827 à Riedseltz, le fait naître le 5 novembre 1801. Cette date a été préférée au 4 décembre de la généalogie Kolb. Le Michel marié à Marguerite Küble
+2 CONC r en 1825 est vraisemblablement un homonyme. Selon scmwaltertran, ce serait le fils de Michel le Vieux, témoin de la noce de 1827.
 1 SOUR @SCH19@
 1 SOUR @SCH9@
 1 SOUR @SH4@
@@ -2443,6 +2476,12 @@
 1 SOUR @SH6@
 1 SOUR @SH8@
 1 SOUR @SH11@
+1 SOUR @SRZT32@
+1 SOUR @SRZH37@
+1 SOUR @SRZH38@
+1 SOUR @SRZH1@
+1 SOUR @SRZH18@
+1 SOUR @SRZT361@
 0 @I61@ INDI
 1 NAME Marie Ève /KOLB/
 2 GIVN Marie Ève
@@ -2470,6 +2509,11 @@
 1 SOUR @SH11@
 1 SOUR @SH17@
 1 SOUR @SH7@
+1 SOUR @SRZH38@
+1 SOUR @SRZT540@
+1 SOUR @SRZT699@
+1 SOUR @SRZT758@
+1 SOUR @SRZT760@
 0 @I62@ INDI
 1 NAME Jean /STÜBEL/
 2 GIVN Jean
@@ -2507,7 +2551,8 @@
 1 FAMS @F31@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Née à onze heures du soir, elle est déclarée à huit heures le lendemain. Son père, tisserand, signe Georg Klein. Le registre de naissance donne Appolonie, le mariage Apolonie. L’acte de mariage la dit domiciliée à Riedseltz e
-2 CONC t sans profession. Les âges du couple indiqués à la naissance de Marguerite en 1859 ne concordent pas avec les dates de naissance des époux. Son frère Joseph, né en 1820, est prénommé Georges dans la marge de son acte.
+2 CONC t sans profession. Les âges du couple indiqués à la naissance de Marguerite en 1859 ne concordent pas avec les dates de naissance des époux. Son frère Joseph, né en 1820, est prénommé Georges dans la marge de son acte. Le relev
+2 CONC é de 1806 propose une piste pour le mariage de ses parents sous la graphie Siegfrit. Une Marie Anne Klein, épouse de François Charles Fix, pourrait être sa sœur.
 1 SOUR @SCH13@
 1 SOUR @SCH12@
 1 SOUR @SCH11@
@@ -2515,6 +2560,8 @@
 1 SOUR @SH3@
 1 SOUR @SCH16@
 1 SOUR @SCH17@
+1 SOUR @SRZT159@
+1 SOUR @SRZT560@
 0 @I64@ INDI
 1 NAME Christian /PIEPER/
 2 GIVN Christian
@@ -2541,8 +2588,6 @@
 1 SOUR @SP11@
 1 SOUR @SP13@
 1 SOUR @SP14@
-1 SOUR @SSW8@
-1 SOUR @SSW9@
 0 @I66@ INDI
 1 NAME Antoine /MICHEL/
 2 GIVN Antoine
@@ -2587,19 +2632,30 @@
 1 BIRT
 2 DATE 11 MAY 1789
 2 PLAC Morsbach
+2 SOUR @SPMH1@
+2 SOUR @SM11@
 1 DEAT
 2 DATE 31 JUL 1860
 2 PLAC Saint-Avold
+2 SOUR @SM11@
 1 OCCU Cloutier
 2 SOUR @SMD11@
+2 SOUR @SPMH1@
 1 FAMC @F72@
+2 STAT challenged
 1 FAMS @F36@
-1 NOTE Cloutier. Les sources divergent sur le nom de sa mère. Vérifier son mariage à Saint-Avold le 29 avril 1815. Le décès de François en 1888 donne Peter Müller, cloutier, et Katharina Mathieu comme parents.
+1 NOTE Le matricule 5 116 du 22ᵉ de ligne décrit un cloutier né à Morsbach le 11 mai 1789, fils de Nicolas et d’Élisabeth Muller. Il entre au corps le 24 avril 1808. Le décès de François en 1888 donne Peter Müller, cloutier, et Kath
+2 CONC arina Mathieu comme parents. Pour relier le soldat au père de François, il reste à contrôler le mariage du 29 avril 1815 à Saint-Avold.
 1 NOTE Liste Muller, numéro d’origine 104. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH1@
+1 SOUR @SPMH2@
+1 SOUR @SPMH3@
 1 SOUR @SMD11@
 1 SOUR @SLEX2@
 1 SOUR @SE@
 1 SOUR @SM11@
+1 SOUR @SSAVM2@
+1 SOUR @SSAVM3@
 0 @I73@ INDI
 1 NAME Catherine /MATHIEU/
 2 GIVN Catherine
@@ -2613,11 +2669,16 @@
 2 PLAC Saint-Avold
 1 FAMC @F73@
 1 FAMS @F36@
-1 NOTE Katharina née Mathieu dans le décès de son fils en 1888.
+1 NOTE Katharina née Mathieu dans le décès de son fils en 1888. La reconstitution de Saint-Avold la place au dernier rang de sept enfants de Jean Henri Mathieu et Anne Marie Durand.
 1 NOTE Liste Muller, numéro d’origine 105. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH38@
+1 SOUR @SPMH39@
+1 SOUR @SPMH42@
 1 SOUR @SMD11@
 1 SOUR @SE@
 1 SOUR @SM12@
+1 SOUR @SSAVM2@
+1 SOUR @SSAVM3@
 0 @I74@ INDI
 1 NAME Jean /FOLTZ/
 2 GIVN Jean
@@ -2669,6 +2730,8 @@
 1 FAMS @F38@
 1 NOTE Tisserand de lin, Leinweber dans l’acte de décès de son fils Jakob en 1895. Aussi Dorr ou Dohr. Dernier domicile à Hestroff.
 1 NOTE Liste Muller, numéro d’origine 108. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH28@
+1 SOUR @SPMH36@
 1 SOUR @SMD8@
 1 SOUR @SE@
 1 SOUR @SM15@
@@ -2688,6 +2751,8 @@
 1 FAMS @F38@
 1 NOTE Anna Kiefer dans l’acte de décès de son fils en 1895. Son dernier domicile était Hestroff.
 1 NOTE Liste Muller, numéro d’origine 109. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH28@
+1 SOUR @SPMH36@
 1 SOUR @SMD8@
 1 SOUR @SE@
 1 SOUR @SM16@
@@ -2719,6 +2784,7 @@
 1 NOTE Charpentier à 24 ans au mariage de 1816, pensionnaire des douanes en 1862. Le décès de sa fille en 1889 le dit Grenzaufseher, garde-frontière. Nicolas meurt à 5 h 30 chez le maçon Johann Dor. L’acte cite sa mère Anne-Marie Manck
 2 CONC , sans nommer son père.
 1 NOTE Liste Muller, numéro d’origine 110. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH37@
 1 SOUR @SMD15@
 1 SOUR @SMD16@
 1 SOUR @SMD14@
@@ -2744,6 +2810,7 @@
 1 NOTE Âgée de 24 ans à son mariage en 1816. Son mari et son fils Simon déclarent sa mort à Merlebach le 20 octobre 1862 à 13 h. On lit « Nasswiller, Prusse » dans le décès. Le rapprochement avec Naßweiler, dans la Sarre actuelle, re
 2 CONC pose aussi sur le mariage. Les parents, Jean Bour et Anne-Marie Virig, sont tous deux dits décédés dans cette localité.
 1 NOTE Liste Muller, numéro d’origine 111. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH37@
 1 SOUR @SMD14@
 1 SOUR @SMD15@
 1 SOUR @SMD16@
@@ -3455,7 +3522,12 @@
 2 STAT challenged
 1 FAMS @F51@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mineur de Schwarzenholz, veuf de Katharina Ziegler au moment du mariage proposé avec Anna Maria. L’identité de leur fille Anne est à contrôler en 1859.
+1 NOTE Mineur de Schwarzenholz, veuf de Katharina Ziegler au moment du mariage proposé avec Anna Maria. L’identité de leur fille Anne est à contrôler en 1859. Le livre de Thalexweiler donne à ses parents présumés une fille Maria né
+2 CONC e à Ensdorf en 1823. Il renvoie aux livres d’Ensdorf et de Lisdorf pour les autres enfants.
+1 SOUR @SRSRT544@
+1 SOUR @SRSRT374@
+1 SOUR @SRSRB503@
+1 SOUR @SRSRB181@
 1 SOUR @SMV4@
 1 SOUR @SMV5@
 1 SOUR @SSW2@
@@ -3644,6 +3716,12 @@
 1 DEAT
 2 DATE 24 JUL 1830
 2 PLAC Riedseltz, Bas-Rhin, France
+1 ASSO @I967005@
+2 RELA Union possible
+2 SOUR @SRZT264@
+2 SOUR @SRZH17@
+2 SOUR @SRZH37@
+1 FAMS @F967503@
 1 OCCU Cultivateur
 2 DATE 10 JAN 1827
 2 PLAC Riedseltz, Bas-Rhin, France
@@ -3651,10 +3729,15 @@
 1 FAMC @F120@
 1 FAMS @F60@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Cultivateur. Il assiste à la noce de son fils Michel le 10 janvier 1827 à Riedseltz.
+1 NOTE Cultivateur. Il assiste à la noce de son fils Michel le 10 janvier 1827 à Riedseltz. Le relevé corrigé le marie à Madelaine Frison le 30 brumaire an V, soit le 20 novembre 1796. Un autre mariage de Pierre Hubsch avec Catherine Steck
+2 CONC meyer le 27 janvier 1814 pourrait être le sien. La qualité de veuf reste à vérifier.
 1 SOUR @SCH19@
 1 SOUR @SH4@
 1 SOUR @SH11@
+1 SOUR @SRZT32@
+1 SOUR @SRZT264@
+1 SOUR @SRZH37@
+1 SOUR @SRZH1@
 0 @I121@ INDI
 1 NAME Madeleine /FRISON/
 2 GIVN Madeleine
@@ -3669,10 +3752,13 @@
 1 FAMC @F121@
 1 FAMS @F60@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Née en 1777 ou 1778 selon les arbres. Le mariage de Michel la dit déjà décédée en janvier 1827.
+1 NOTE Née en 1777 ou 1778 selon les arbres. Le mariage de Michel la dit déjà décédée en janvier 1827. Le relevé corrigé porte Frison au lieu de Rassonne. La date républicaine correspond à novembre 1796, tandis que l’arbre de scmwal
+2 CONC tertran donne 1797.
 1 SOUR @SCH19@
 1 SOUR @SH4@
 1 SOUR @SH11@
+1 SOUR @SRZT32@
+1 SOUR @SRZH37@
 0 @I122@ INDI
 1 NAME Georges /KOLB/
 2 GIVN Georges
@@ -3715,7 +3801,7 @@
 1 FAMS @F61@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Le mariage du 29 fructidor an XIII à Riedseltz nomme son père Michel Heintz, cultivateur, et sa mère défunte Marie Ève Müller. Le nom de la mère était inconnu des déclarants au décès de Marguerite. L’acte n° 8 confirme la d
-2 CONC ate du 13 février 1834. Les âges aux deux actes divergent de la date de naissance proposée dans les relevés.
+2 CONC ate du 13 février 1834. Les âges aux deux actes divergent de la date de naissance proposée dans les relevés. Son fils Jacques, instituteur à Schœnenbourg, a 27 ans en février 1834. Il serait donc né vers 1806.
 1 SOUR @SCH21@
 1 SOUR @SCH20@
 1 SOUR @SCH19@
@@ -3785,13 +3871,16 @@
 1 FAMS @F63@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Tisserand né à Riedseltz. Il déclare sa fille en 1823 et signe Georg Klein. Le 11 janvier 1845, il meurt à une heure du matin. Son gendre, lui aussi tisserand, et son voisin Jacques Müller, garde champêtre, déclarent le décè
-2 CONC s à huit heures. Trente-sept ans en 1820, quarante ans en 1823 et soixante-quatre ans en 1845 selon les trois actes. Année de naissance à vérifier.
+2 CONC s à huit heures. Trente-sept ans en 1820, quarante ans en 1823 et soixante-quatre ans en 1845 selon les trois actes. Année de naissance à vérifier. Le 16 janvier 1806, le relevé de Riedseltz associe Georges Klein et Marie Siegfrit
+2 CONC . Le nom de la mère du marié serait à comparer à celui de Sara dans le décès de 1845.
 1 SOUR @SCH14@
 1 SOUR @SCH12@
 1 SOUR @SCH13@
 1 SOUR @SCH15@
 1 SOUR @SCH16@
 1 SOUR @SCH17@
+1 SOUR @SRZT159@
+1 SOUR @SRZT560@
 0 @I127@ INDI
 1 NAME Marie Anne /SIEGFRIED/
 2 GIVN Marie Anne
@@ -3808,7 +3897,7 @@
 1 FAMS @F63@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Veuve de Georges Klein. Elle meurt à dix heures du soir, à environ 63 ans. Son fils et son gendre Charles Fix, tous deux tisserands, font la déclaration le lendemain à huit heures. La graphie Siegfried est celle du mariage de sa fill
-2 CONC e.
+2 CONC e. Le relevé du 16 janvier 1806 ne donne que Marie Siegfrit. Un autre mariage, en septembre 1805, nomme Marie Ève Siegfrit. Rien ne permet de confondre les deux mariées.
 1 SOUR @SCH22@
 1 SOUR @SCH18@
 1 SOUR @SCH15@
@@ -3817,6 +3906,9 @@
 1 SOUR @SCH14@
 1 SOUR @SCH16@
 1 SOUR @SCH17@
+1 SOUR @SRZT159@
+1 SOUR @SRZT179@
+1 SOUR @SRZT560@
 0 @I132@ INDI
 1 NAME Charles Alexandre /MICHEL/
 2 GIVN Charles Alexandre
@@ -3898,31 +3990,58 @@
 2 SURN MULLER
 1 SEX M
 1 FAMS @F72@
+1 NOTE Nicolas est le père du cloutier Pierre Muller dans le registre du 22ᵉ de ligne et dans la liste familiale. Le mariage de Pierre avec Catherine Mathieu reste à lire.
 1 NOTE Liste Muller, numéro d’origine 208. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH1@
+1 SOUR @SPMH2@
+1 SOUR @SPMH3@
 1 SOUR @SE@
+1 SOUR @SSAVM2@
+1 SOUR @SSAVM3@
 0 @I145@ INDI
 1 NAME Elisabeth /MULLER/
 2 GIVN Elisabeth
 2 SURN MULLER
 1 SEX F
 1 FAMS @F72@
-1 NOTE La famille indique Élisabeth Muller. L’arbre rberthe nomme Marguerite Wielf. Identification incertaine.
+1 NOTE La ligne 5 116 du registre militaire donne Élisabeth Muller pour mère de Pierre, né à Morsbach le 11 mai 1789. La liste familiale donne le même nom. Marguerite Wielf figure dans l’arbre de Roland Berthe. À confronter au mariage d
+2 CONC e 1815. Les arbres d’André Thomas et de lionelp78 rattachent aussi Élisabeth à l’époux de Catherine Mathieu. Le second cite nadine35135.
 1 NOTE Liste Muller, numéro d’origine 209. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH1@
+1 SOUR @SPMH2@
+1 SOUR @SPMH3@
 1 SOUR @SE@
 1 SOUR @SM18@
+1 SOUR @SSAVM2@
+1 SOUR @SSAVM3@
 0 @I146@ INDI
 1 NAME Jean Henri /MATHIEU/
 2 GIVN Jean Henri
 2 SURN MATHIEU
 1 SEX M
 1 BIRT
-2 DATE 1748
+2 DATE 21 MAR 1748
+2 PLAC Saint-Avold
+2 SOUR @SPMH38@
+2 SOUR @SPMH42@
 1 DEAT
-2 DATE 1788
+2 DATE 1 OCT 1788
+2 PLAC Saint-Avold
+2 SOUR @SPMH38@
+2 SOUR @SPMH40@
+1 OCCU Militaire et tailleur d’habits
+2 SOUR @SE@
+2 SOUR @SPMH38@
+2 SOUR @SPMH40@
 1 FAMC @F146@
 1 FAMS @F73@
-1 NOTE Militaire. Le document indique « Jean Henri ou Henry ».
+1 NOTE La famille écrit Jean Henri ou Henry et le dit militaire. Édouard Jacobs le donne aussi tailleur d’habits. Le rattachement au régiment de hussards de Berchény, proposé par nadine35135, reste à contrôler. Les dates précises et l
+2 CONC e mariage de ses parents à Metz viennent des arbres.
 1 NOTE Liste Muller, numéro d’origine 210. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH38@
+1 SOUR @SPMH40@
+1 SOUR @SPMH42@
+1 SOUR @SPMH44@
 1 SOUR @SE@
 0 @I147@ INDI
 1 NAME Anne-Marie /DURAND/
@@ -3930,13 +4049,24 @@
 2 SURN DURAND
 1 SEX F
 1 BIRT
-2 DATE 1752
+2 DATE 22 JAN 1752
+2 PLAC Saint-Avold
+2 SOUR @SPMH39@
+2 SOUR @SPMH41@
+2 SOUR @SPMH43@
 1 DEAT
-2 DATE 1829
+2 DATE JUN 1829
+2 PLAC Saint-Avold
+2 SOUR @SPMH39@
+2 SOUR @SPMH41@
+2 SOUR @SPMH43@
 1 FAMC @F147@
 1 FAMS @F73@
-1 NOTE Variante du nom de famille DURANT.
+1 NOTE Également Durant. Les arbres s’accordent sur le 22 janvier 1752 à Saint-Avold. Pour le décès, Jacobs et Thomas donnent le 18 juin 1829 et nadine35135 le 19. Comparer les dates de mort et de déclaration dans le registre.
 1 NOTE Liste Muller, numéro d’origine 211. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH39@
+1 SOUR @SPMH41@
+1 SOUR @SPMH43@
 1 SOUR @SE@
 0 @I148@ INDI
 1 NAME Michel /FOLTZ/
@@ -3974,7 +4104,10 @@
 1 FAMC @F152@
 1 FAMS @F76@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par un arbre en ligne. À vérifier sur acte.
+1 NOTE L’index du mariage Dor et Kieffer à Hestroff donne Jean Dor et Catherine Dodler comme parents du marié. Les formes longues Jean François et Anne Catherine Dodeller viennent des arbres. Vérifier les prénoms et l’orthographe dan
+2 CONC s le mariage de 1820.
+1 SOUR @SPMH28@
+1 SOUR @SPMH36@
 1 SOUR @SM2@
 0 @I153@ INDI
 1 NAME Anne Catherine /DODELLER/
@@ -3988,7 +4121,10 @@
 1 FAMC @F153@
 1 FAMS @F76@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par un arbre en ligne. À vérifier sur acte.
+1 NOTE L’index du mariage Dor et Kieffer à Hestroff donne Jean Dor et Catherine Dodler comme parents du marié. Les formes longues Jean François et Anne Catherine Dodeller viennent des arbres. Vérifier les prénoms et l’orthographe dan
+2 CONC s le mariage de 1820.
+1 SOUR @SPMH28@
+1 SOUR @SPMH36@
 1 SOUR @SM2@
 0 @I154@ INDI
 1 NAME Jean /KIEFFER/
@@ -5405,20 +5541,30 @@
 2 GIVN Johann Peter
 2 SURN WEIS
 1 SEX M
-1 BIRT
-2 DATE 3 JAN 1797
-2 SOUR @SSW10@
-2 SOUR @SSW8@
-2 SOUR @SSW1@
 1 DEAT
 2 DATE 9 FEB 1887
 2 PLAC Schwarzenholz, Sarre, Allemagne
 2 SOUR @SSW10@
 2 SOUR @SSW8@
 2 SOUR @SSW1@
+1 OCCU Instituteur
+2 DATE FROM 17 MAR 1846
+2 PLAC Thalexweiler, Sarre, Allemagne
+2 SOUR @SRSRT544@
+1 OCCU Sacristain
+2 DATE FROM 2 APR 1849
+2 PLAC Thalexweiler, Sarre, Allemagne
+2 SOUR @SRSRT544@
 1 FAMS @F102@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le relevé donne Rémering. La commune exacte reste à déterminer.
+1 NOTE Les deux relevés donnent Rémering et le même mariage à Lisdorf. Le livre de Thalexweiler retient le 23 mai 1802, l’arbre de go2sellef le 3 janvier 1797. Les parents proposés par ce dernier, Karl Weis et Eva Schwarzbach, resten
+2 CONC t à vérifier dans le mariage. Le décès de 1887 vient également de cet arbre.
+1 SOUR @SRSRT544@
+1 SOUR @SRSRT374@
+1 SOUR @SRSRB503@
+1 SOUR @SRSRB181@
+1 SOUR @SRSR408@
+1 SOUR @SRSR409@
 1 SOUR @SSW10@
 1 SOUR @SSW8@
 1 SOUR @SSW1@
@@ -5428,7 +5574,6 @@
 2 SURN JAGER
 1 SEX F
 1 BIRT
-2 DATE 25 JUL 1800
 2 PLAC Blieskastel, Sarre, Allemagne
 2 SOUR @SSW11@
 2 SOUR @SSW8@
@@ -5439,9 +5584,21 @@
 2 SOUR @SSW11@
 2 SOUR @SSW8@
 2 SOUR @SSW1@
+1 FAMC @F205@
+2 STAT challenged
 1 FAMS @F102@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le mariage est situé à Lisdorf dans la reconstitution de la famille.
+1 NOTE Maria Josephine Jager dans le livre de Thalexweiler, Maria Josefine Jacher ou Jager dans l’index de Bous. Deux dates de naissance à Blieskastel sont proposées, le 25 juillet 1800 et le 26 juillet 1801. La filiation proposée par go2s
+2 CONC ellef reste à contrôler au mariage de 1825.
+1 SOUR @SRSR410@
+1 SOUR @SRSR411@
+1 SOUR @SRSRT544@
+1 SOUR @SRSRT374@
+1 SOUR @SRSRB181@
+1 SOUR @SRSRB503@
+1 SOUR @SRSRANNA1795@
+1 SOUR @SRSRB183@
+1 SOUR @SRSRB104@
 1 SOUR @SSW11@
 1 SOUR @SSW8@
 1 SOUR @SSW1@
@@ -5687,8 +5844,12 @@
 1 FAMC @F240@
 1 FAMS @F120@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 NOTE Michel Hübsch le Vieux, témoin en janvier 1827, pourrait être un autre de ses fils. L’âge de 57 ans concorde avec le 9 août 1769 proposé par scmwaltertran.
 1 SOUR @SH4@
 1 SOUR @SH11@
+1 SOUR @SCH19@
+1 SOUR @SRZH1@
+1 SOUR @SRZH37@
 0 @I241@ INDI
 1 NAME Catherine /BOHN/
 2 GIVN Catherine
@@ -5703,6 +5864,8 @@
 1 SOUR @SH4@
 1 SOUR @SH11@
 1 SOUR @SH16@
+1 SOUR @SRZH1@
+1 SOUR @SRZH37@
 0 @I242@ INDI
 1 NAME Jean-Caspar /FRISON/
 2 GIVN Jean-Caspar
@@ -5853,8 +6016,9 @@
 1 SEX F
 1 FAMS @F126@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Décédée avant son fils Georges. Lecture du patronyme à confirmer par un deuxième acte.
+1 NOTE Décédée avant son fils Georges. Lecture du patronyme à confirmer par un deuxième acte. Le mariage possible de son fils le 16 janvier 1806 est une piste pour cette seconde lecture. Le relevé ne cite pas les parents.
 1 SOUR @SCH14@
+1 SOUR @SRZT159@
 0 @I254@ INDI
 1 NAME Jacques /SIEGFRIED/
 2 GIVN Jacques
@@ -6020,8 +6184,11 @@
 2 DATE 1779
 1 FAMC @F292@
 1 FAMS @F146@
-1 NOTE Bourgeois de Saint-Avold.
+1 NOTE Bourgeois de Saint-Avold. Édouard Jacobs le dit tanneur et situe son mariage avec Marie Barbe Simonin le 7 mai 1737 à Saint-Eucaire de Metz. Acte à contrôler.
 1 NOTE Liste Muller, numéro d’origine 420. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH44@
+1 SOUR @SPMH38@
+1 SOUR @SPMH42@
 1 SOUR @SE@
 0 @I293@ INDI
 1 NAME Marie Barbe /SIMONIN/
@@ -6034,7 +6201,11 @@
 2 DATE 1760
 1 FAMC @F293@
 1 FAMS @F146@
+1 NOTE La liste familiale la fait naître vers 1719. Les arbres consultés proposent 1716. Le mariage indiqué à Metz en 1737 pourrait préciser son origine.
 1 NOTE Liste Muller, numéro d’origine 421. Filiation familiale à vérifier par les actes.
+1 SOUR @SPMH44@
+1 SOUR @SPMH38@
+1 SOUR @SPMH42@
 1 SOUR @SE@
 0 @I294@ INDI
 1 NAME Pierre /DURAND/
@@ -8151,6 +8322,45 @@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
+0 @I410@ INDI
+1 NAME Johann Anton /JÄGER/
+2 GIVN Johann Anton
+2 SURN JÄGER
+1 SEX M
+1 DEAT
+2 DATE BEF 7 AUG 1813
+2 PLAC Merchweiler, Sarre, Allemagne
+2 SOUR @SRSR410@
+1 FAMS @F205@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Johann dans l’index de Bous. Le rapprochement repose sur le nom d’Elisabeth Fischbach et la naissance d’Anna Maria à Blieskastel en 1795. Le couple est proposé pour parents de sa cadette Josefine.
+1 SOUR @SRSR410@
+1 SOUR @SSW11@
+1 SOUR @SRSR411@
+1 SOUR @SRSRANNA1795@
+1 SOUR @SRSRB183@
+1 SOUR @SRSRB104@
+0 @I411@ INDI
+1 NAME Elisabeth /FISCHBACH/
+2 GIVN Elisabeth
+2 SURN FISCHBACH
+1 SEX F
+1 BIRT
+2 DATE 21 OCT 1769
+2 SOUR @SRSR411@
+1 FAMC @F411@
+2 STAT challenged
+1 FAMS @F205@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé situe la naissance à la tuilerie de Hilschbach. L’index de Bous associe Elisabeth à Johann Jager sans préciser les parents de Josefine.
+1 SOUR @SRSR822@
+1 SOUR @SRSR823@
+1 SOUR @SRSR411@
+1 SOUR @SSW11@
+1 SOUR @SRSR410@
+1 SOUR @SRSRANNA1795@
+1 SOUR @SRSRB183@
+1 SOUR @SRSRB104@
 0 @I412@ INDI
 1 NAME Johann /LEINENBACH/
 2 GIVN Johann
@@ -8173,9 +8383,13 @@
 1 OCCU Tailleur
 2 SOUR @SSW12@
 2 SOUR @SSW13@
+1 FAMC @F412@
+2 STAT challenged
 1 FAMS @F206@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Né à Schwarzenholz, ce tailleur est installé à Saarwellingen selon les reconstitutions.
+1 SOUR @SRSR824@
+1 SOUR @SRSR825@
 1 SOUR @SSW12@
 1 SOUR @SSW13@
 1 SOUR @SSW14@
@@ -8218,9 +8432,13 @@
 2 PLAC Bachem, Sarre, Allemagne
 2 SOUR @SSW16@
 2 SOUR @SSW15@
+1 FAMC @F415@
+2 STAT challenged
 1 FAMS @F207@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE La mère et la fille portent les mêmes prénoms. Relevé de Kurt Grathwohl.
+1 SOUR @SRSR830@
+1 SOUR @SRSR831@
 1 SOUR @SSW16@
 1 SOUR @SSW15@
 0 @I448@ INDI
@@ -9516,10 +9734,14 @@
 2 SOUR @SKG33@
 2 SOUR @SKG34@
 2 SOUR @SKG35@
+1 FAMC @F678@
+2 STAT challenged
 1 FAMS @F339@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Père de la mariée de Wadgassen selon les relevés.
+1 SOUR @SRSR1357@
+1 SOUR @SRSR1356@
 1 SOUR @SKG33@
 1 SOUR @SKG34@
 1 SOUR @SKG35@
@@ -9578,6 +9800,7 @@
 1 SEX F
 1 BIRT
 2 DATE 11 FEB 1734
+2 PLAC Lisdorf, Sarre, Allemagne
 2 SOUR @SKG22@
 2 SOUR @SKG21@
 2 SOUR @SKG19@
@@ -9587,10 +9810,14 @@
 2 SOUR @SKG22@
 2 SOUR @SKG21@
 2 SOUR @SKG19@
+1 FAMC @F685@
+2 STAT challenged
 1 FAMS @F342@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mariage en janvier 1755, naissance du fils en décembre.
+1 SOUR @SRSR1370@
+1 SOUR @SRSR1371@
 1 SOUR @SKG22@
 1 SOUR @SKG21@
 1 SOUR @SKG19@
@@ -9823,10 +10050,16 @@
 2 SOUR @SKG28@
 2 SOUR @SKG5@
 2 SOUR @SKG6@
+1 FAMC @F694@
+2 STAT challenged
 1 FAMS @F347@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Les parents de Catharina Margaretha sont ceux proposés par Grathwohl.
+1 SOUR @SRSR1388@
+1 SOUR @SRSR1389@
+1 SOUR @SRSRP41@
+1 SOUR @SRSRP113@
 1 SOUR @SKG29@
 1 SOUR @SKG28@
 1 SOUR @SKG5@
@@ -11666,6 +11899,133 @@
 1 SOUR @SVSO6@
 1 SOUR @SVSO1@
 1 SOUR @SVSO4@
+0 @I822@ INDI
+1 NAME Peter /FISCHBACH/
+2 GIVN Peter
+2 SURN FISCHBACH
+1 SEX M
+1 BIRT
+2 DATE ABT 1740
+2 PLAC Eppelborn, Sarre, Allemagne
+2 SOUR @SRSR822@
+1 DEAT
+2 DATE 25 AUG 1783
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SRSR822@
+1 FAMS @F411@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE D’après go2sellef, deux enfants au moins portent le nom Fischbach, Elisabeth et Peter, né en 1777.
+1 SOUR @SRSR822@
+1 SOUR @SRSR411@
+1 SOUR @SRSR823@
+0 @I823@ INDI
+1 NAME Anna Margaretha /MEYER/
+2 GIVN Anna Margaretha
+2 SURN MEYER
+1 SEX F
+1 BIRT
+2 DATE 8 NOV 1745
+2 PLAC Hilschbach, Sarre, Allemagne
+2 SOUR @SRSR823@
+1 DEAT
+2 DATE 7 JUL 1809
+2 PLAC Merchweiler, Sarre, Allemagne
+2 SOUR @SRSR823@
+1 FAMC @F823@
+2 STAT challenged
+1 FAMS @F411@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Fille présumée de Johann Meyer et Susanne Wolff. La date de leur mariage donne une piste dans les registres de Forbach.
+1 SOUR @SRSR1646@
+1 SOUR @SRSR1647@
+1 SOUR @SRSR823@
+1 SOUR @SRSR411@
+1 SOUR @SRSR822@
+0 @I824@ INDI
+1 NAME Johann /LEINENBACH/
+2 GIVN Johann
+2 SURN LEINENBACH
+1 SEX M
+1 BIRT
+2 DATE ABT 1695
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSR824@
+1 DEAT
+2 DATE BEF SEP 1756
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSR824@
+1 FAMC @F824@
+2 STAT challenged
+1 FAMS @F412@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’index de Bous cite une union avec Anna Maria Neu. Le tailleur né en 1750 serait issu de l’union suivante, avec Margarethe Engstler.
+1 SOUR @SRSRB247@
+1 SOUR @SRSRP75@
+1 SOUR @SRSR1648@
+1 SOUR @SRSR1649@
+1 SOUR @SRSR824@
+1 SOUR @SSW13@
+1 SOUR @SRSR825@
+1 SOUR @SRSRB246@
+0 @I825@ INDI
+1 NAME Margarethe /ENGSTLER/
+2 GIVN Margarethe
+2 SURN ENGSTLER
+1 SEX F
+1 BIRT
+2 DATE 27 FEB 1718
+2 SOUR @SRSR825@
+1 DEAT
+2 DATE 5 JUN 1783
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSR825@
+1 FAMS @F412@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé de Kurt Grathwohl donne quatre enfants à Margarethe et Johann, trois filles puis le futur tailleur.
+1 SOUR @SRSR825@
+1 SOUR @SSW13@
+1 SOUR @SRSR824@
+0 @I830@ INDI
+1 NAME Peter /SPADT/
+2 GIVN Peter
+2 SURN SPADT
+1 SEX M
+1 DEAT
+2 DATE 27 FEB 1785
+2 PLAC Brotdorf, Sarre, Allemagne
+2 SOUR @SRSR830@
+1 BAPM
+2 DATE 12 MAY 1728
+2 PLAC Brotdorf, Sarre, Allemagne
+2 SOUR @SRSR830@
+1 BURI
+2 DATE 28 FEB 1785
+2 PLAC Brotdorf, Sarre, Allemagne
+2 SOUR @SRSR830@
+1 FAMS @F415@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le 12 mai 1728 est la date de baptême proposée à Brotdorf. La date de naissance exacte reste à vérifier.
+1 SOUR @SRSR830@
+1 SOUR @SSW16@
+1 SOUR @SRSR831@
+0 @I831@ INDI
+1 NAME Katharina /SCHMITT/
+2 GIVN Katharina
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 PLAC Weiskirchen, Sarre, Allemagne
+2 SOUR @SRSR831@
+1 DEAT
+2 DATE 16 MAY 1758
+2 PLAC Brotdorf, Sarre, Allemagne
+2 SOUR @SRSR831@
+1 FAMS @F415@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le décès est situé en 1758, l’année de naissance proposée pour sa fille Anna Maria. Vérifier les deux actes de Brotdorf.
+1 SOUR @SRSR831@
+1 SOUR @SSW16@
+1 SOUR @SRSR830@
 0 @I900@ INDI
 1 NAME André /FRICHE/
 2 GIVN André
@@ -13057,6 +13417,77 @@
 1 SOUR @STJ1355@
 1 SOUR @STJ677@
 1 SOUR @STJ2710@
+0 @I1356@ INDI
+1 NAME Johann Nikolaus /BURG/
+2 GIVN Johann Nikolaus
+2 SURN BURG
+1 SEX M
+1 BIRT
+2 PLAC Fürstenhausen, Sarre, Allemagne
+2 SOUR @SRSR1356@
+1 FAMS @F678@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Grathwohl rattache Paul, né en 1695, à la fratrie de Fürstenhausen et cite le livre des familles de Wadgassen.
+1 SOUR @SRSR1356@
+1 SOUR @SKG34@
+1 SOUR @SRSR1357@
+0 @I1357@ INDI
+1 NAME Anna Angela /BRAUTGEN/
+2 GIVN Anna Angela
+2 SURN BRAUTGEN
+1 SEX F
+1 FAMS @F678@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le même relevé cite huit enfants, de Joes Claudius en 1693 à Joes Valentin en 1708.
+1 SOUR @SRSR1357@
+1 SOUR @SKG34@
+1 SOUR @SRSR1356@
+0 @I1370@ INDI
+1 NAME Andreas /SCHMIDT/
+2 GIVN Andreas
+2 SURN SCHMIDT
+1 SEX M
+1 BIRT
+2 DATE 22 FEB 1705
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR1370@
+1 DEAT
+2 DATE 6 DEC 1767
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR1370@
+1 FAMC @F1370@
+2 STAT challenged
+1 FAMS @F685@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé rattache Maria Schmitt à ce couple Schmidt. Il renvoie aux familles de Lisdorf et de Wadgassen.
+1 SOUR @SRSR2740@
+1 SOUR @SRSR2741@
+1 SOUR @SRSR1370@
+1 SOUR @SKG22@
+1 SOUR @SRSR1371@
+0 @I1371@ INDI
+1 NAME Katharina /SCHMIDT/
+2 GIVN Katharina
+2 SURN SCHMIDT
+1 SEX F
+1 BIRT
+2 DATE 13 MAY 1706
+2 PLAC Knorscheid, Sarre, Allemagne
+2 SOUR @SRSR1371@
+1 DEAT
+2 DATE 21 DEC 1783
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR1371@
+1 FAMS @F685@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Née à Knorscheid selon le relevé. Les deux époux portent le même nom. Aucune parenté entre eux n’est établie.
+1 SOUR @SRSR1371@
+1 SOUR @SKG22@
+1 SOUR @SRSR1370@
 0 @I1376@ INDI
 1 NAME Lorentz /FORSTER/
 2 GIVN Lorentz
@@ -13333,19 +13764,80 @@
 1 SOUR @SSF12@
 1 SOUR @SSF24@
 1 SOUR @SSF25@
+0 @I1388@ INDI
+1 NAME Johann Heinrich /RUPPRECHT/
+2 GIVN Johann Heinrich
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 1693
+2 PLAC Laupen, Suisse
+2 SOUR @SRSRP113@
+2 SOUR @SRSR1388@
+1 DEAT
+2 DATE 25 JAN 1738
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRSR1388@
+1 FAMS @F694@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hans Heinrich dans l’index de Püttlingen. L’année et le lieu de naissance viennent de cet index. La généalogie de Grathwohl précise le canton de Berne.
+1 SOUR @SRSR1388@
+1 SOUR @SKG29@
+1 SOUR @SRSR1389@
+1 SOUR @SRSRP113@
+1 SOUR @SRSRP41@
+0 @I1389@ INDI
+1 NAME Elisabeth Catharina /GRETZ/
+2 GIVN Elisabeth Catharina
+2 SURN GRETZ
+1 SEX F
+1 BIRT
+2 DATE 18 FEB 1691
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRSR1389@
+1 DEAT
+2 DATE 19 FEB 1757
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRSR1389@
+1 FAMC @F1389@
+2 STAT challenged
+1 FAMS @F694@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La date de naissance est celle de Grathwohl. L’index signale un baptême en 1691. Le couple aurait eu quatre enfants, dont Johann Nicolaus en 1725.
+1 SOUR @SRSRP41@
+1 SOUR @SRSRB146@
+1 SOUR @SSFB270@
+1 SOUR @SRSR2779@
+1 SOUR @SRSR2778@
+1 SOUR @SRSR1389@
+1 SOUR @SKG29@
+1 SOUR @SRSR1388@
+1 SOUR @SRSRP113@
 0 @I1390@ INDI
 1 NAME Johann Andreas /KLICKER/
 2 GIVN Johann Andreas
 2 SURN KLICKER
 1 SEX M
+1 BIRT
+2 DATE 25 MAR 1705
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRSR1390@
 1 DEAT
-2 DATE 1778
-2 SOUR @SKG27@
-2 SOUR @SKG28@
+2 DATE 25 OCT 1778
+2 SOUR @SRSR1390@
+1 FAMC @F1390@
+2 STAT challenged
 1 FAMS @F695@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Son mariage et sa fille sont donnés dans les relevés de Grathwohl.
+1 NOTE Le troisième Johann Andreas de cette lignée épouse Anna Elisabeth Kurtz en 1727. Les dates proviennent de Grathwohl et restent à vérifier dans les registres de Völklingen.
+1 SOUR @SRSR2780@
+1 SOUR @SRSR2781@
+1 SOUR @SRSRP68@
+1 SOUR @SRSRP138@
+1 SOUR @SRSR1390@
 1 SOUR @SKG27@
 1 SOUR @SKG28@
 0 @I1391@ INDI
@@ -15232,6 +15724,86 @@
 1 NOTE Mère de François selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
 1 SOUR @SFKG25@
 1 SOUR @SFKG24@
+0 @I1646@ INDI
+1 NAME Johann /MEYER/
+2 GIVN Johann
+2 SURN MEYER
+1 SEX M
+1 BIRT
+2 DATE ABT 1705
+2 PLAC Hombourg-Haut
+2 SOUR @SRSR1646@
+1 DEAT
+2 DATE 24 APR 1766
+2 SOUR @SRSR1646@
+1 FAMS @F823@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le même relevé situe sa mort à la tuilerie de Hilschbach, où naîtrait sa petite-fille Elisabeth trois ans plus tard. Il faut retrouver la famille dans les registres.
+1 SOUR @SRSR1646@
+1 SOUR @SRSR823@
+1 SOUR @SRSR1647@
+0 @I1647@ INDI
+1 NAME Susanne /WOLFF/
+2 GIVN Susanne
+2 SURN WOLFF
+1 SEX F
+1 BIRT
+2 DATE ABT 1705
+2 PLAC Schœneck
+2 SOUR @SRSR1647@
+1 DEAT
+2 DATE AFT 1766
+2 SOUR @SRSR1647@
+1 FAMS @F823@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le mariage serait célébré à Forbach le 30 mai 1729. Rechercher la filiation dans l’acte avant de remonter davantage.
+1 SOUR @SRSR1647@
+1 SOUR @SRSR823@
+1 SOUR @SRSR1646@
+0 @I1648@ INDI
+1 NAME Simon /LEINENBACH/
+2 GIVN Simon
+2 SURN LEINENBACH
+1 SEX M
+1 BIRT
+2 DATE ABT 1660
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSR1648@
+1 DEAT
+2 DATE ABT 1720
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSR1648@
+1 FAMC @F1648@
+2 STAT challenged
+1 FAMS @F824@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Bous lui attribue deux unions, avec Margaretha Thönes puis une femme nommée Gill. Le relevé de Grathwohl rattache Johann à la seconde.
+1 SOUR @SRSRB246@
+1 SOUR @SRSRB290@
+1 SOUR @SRSR3296@
+1 SOUR @SRSR3297@
+1 SOUR @SRSR1648@
+1 SOUR @SRSR824@
+1 SOUR @SRSR1649@
+1 SOUR @SRSRB247@
+1 SOUR @SRSRP75@
+0 @I1649@ INDI
+1 NAME /GILL/
+2 SURN GILL
+1 SEX F
+1 BIRT
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSR1649@
+1 FAMS @F824@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Anna à Bous, Anna Katharina à Püttlingen et Katharina Gertrud chez Grathwohl. Le prénom et la date de naissance restent ouverts.
+1 SOUR @SRSR1649@
+1 SOUR @SRSR824@
+1 SOUR @SRSR1648@
+1 SOUR @SRSRB140@
+1 SOUR @SRSRB247@
+1 SOUR @SRSRP39@
+1 SOUR @SRSRP75@
 0 @I1800@ INDI
 1 NAME Nicolas /FRICHE/
 2 GIVN Nicolas
@@ -16349,6 +16921,7 @@
 1 SEX M
 1 BIRT
 2 DATE BEF 1652
+2 PLAC Bous, Sarre, Allemagne
 2 SOUR @STJ2710@
 2 SOUR @STJ1355@
 1 DEAT
@@ -16359,10 +16932,15 @@
 1 OCCU Propriétaire
 2 SOUR @STJ2710@
 2 SOUR @STJ1355@
+1 FAMC @F2710@
+2 STAT challenged
 1 FAMS @F1355@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Édouard Jacobs. Les actes paroissiaux restent à consulter.
+1 SOUR @SRSRB205@
+1 SOUR @SRSR5421@
+1 SOUR @SRSR5420@
 1 SOUR @STJ2710@
 1 SOUR @STJ1355@
 0 @I2711@ INDI
@@ -16378,8 +16956,52 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Filiation proposée par Édouard Jacobs. Les actes paroissiaux restent à consulter.
+1 SOUR @SRSRB205@
 1 SOUR @STJ2710@
 1 SOUR @STJ1355@
+0 @I2740@ INDI
+1 NAME Jakob /SCHMIDT/
+2 GIVN Jakob
+2 SURN SCHMIDT
+1 SEX M
+1 BIRT
+2 DATE BEF 1670
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR2740@
+1 DEAT
+2 DATE 28 FEB 1710
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR2740@
+1 FAMC @F2740@
+2 STAT challenged
+1 FAMS @F1370@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Andreas et Johann sont tous deux placés en 1705 dans le relevé. Les actes de baptême restent à comparer.
+1 SOUR @SRSR5480@
+1 SOUR @SRSR5481@
+1 SOUR @SRSR2740@
+1 SOUR @SRSR1370@
+1 SOUR @SRSR2741@
+0 @I2741@ INDI
+1 NAME Maria Katharina /KNAUBER/
+2 GIVN Maria Katharina
+2 SURN KNAUBER
+1 SEX F
+1 BIRT
+2 DATE BEF 1670
+2 SOUR @SRSR2741@
+1 DEAT
+2 DATE 28 JAN 1733
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR2741@
+1 FAMS @F1370@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE D’après Grathwohl, elle aurait eu six garçons. Deux d’entre eux portent le prénom Nikolaus.
+1 SOUR @SRSR2741@
+1 SOUR @SRSR1370@
+1 SOUR @SRSR2740@
 0 @I2760@ INDI
 1 NAME Matthias /BÜCH/
 2 GIVN Matthias
@@ -16677,6 +17299,103 @@
 1 SOUR @SSF25@
 1 SOUR @SSF24@
 1 SOUR @SSF21@
+0 @I2778@ INDI
+1 NAME Hans Georg /GRETZ/
+2 GIVN Hans Georg
+2 SURN GRETZ
+1 SEX M
+1 BIRT
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRSR2778@
+1 BURI
+2 DATE 25 MAR 1714
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRSR2778@
+1 FAMS @F1389@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les estimations de naissance divergent, vers 1654 à Bous et vers 1664 à Püttlingen. Les deux index placent Gertrud avant Anna Catharina parmi les épouses. Les incohérences sur les parents de Hans Georg empêchent de les rattacher.
+1 SOUR @SRSR2778@
+1 SOUR @SRSR1389@
+1 SOUR @SRSR2779@
+1 SOUR @SRSRB146@
+1 SOUR @SRSRP41@
+1 SOUR @SRSR5556@
+1 SOUR @SRSR5557@
+1 SOUR @SRSR11114@
+1 SOUR @SSFB235@
+0 @I2779@ INDI
+1 NAME Anna Catharina /LÜTZENBURGER/
+2 GIVN Anna Catharina
+2 SURN LÜTZENBURGER
+1 SEX F
+1 BIRT
+2 DATE ABT 1670
+2 SOUR @SRSR2779@
+1 BURI
+2 DATE 19 JAN 1730
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRSR2779@
+1 FAMS @F1389@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’index de Bous écrit Anna Katharina. Son mariage suit celui de Gertrud. Le patronyme seul ne la relie à aucune des autres lignées Lützenburger.
+1 SOUR @SRSR2779@
+1 SOUR @SRSR1389@
+1 SOUR @SRSR2778@
+1 SOUR @SRSRB146@
+1 SOUR @SRSRP41@
+1 SOUR @SSFB270@
+0 @I2780@ INDI
+1 NAME Johann Andreas /KLICKER/
+2 GIVN Johann Andreas
+2 SURN KLICKER
+1 SEX M
+1 DEAT
+2 DATE 22 JUL 1736
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRSR2780@
+1 BAPM
+2 DATE 28 APR 1662
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SRSR2780@
+1 FAMC @F2780@
+2 STAT challenged
+1 FAMS @F1390@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le 28 avril 1662 est la date du baptême. Grathwohl place aussi la naissance ce jour-là. La première union avec Maria Catharina Becker est datée de 1680 chez lui et de 1685 dans les deux index. Les deux unions suivantes concordent e
+2 CONC n 1690 et 1700.
+1 SOUR @SRSR5560@
+1 SOUR @SRSR5561@
+1 SOUR @SRSRB212@
+1 SOUR @SRSRP68@
+1 SOUR @SSFP35@
+1 SOUR @SRSR2780@
+1 SOUR @SRSR1390@
+1 SOUR @SRSR2781@
+0 @I2781@ INDI
+1 NAME Anna Dorothea /THOMAE/
+2 GIVN Anna Dorothea
+2 SURN THOMAE
+1 SEX F
+1 DEAT
+2 DATE 18 OCT 1744
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRSR2781@
+1 BAPM
+2 DATE 18 DEC 1668
+2 PLAC Enkirch, Allemagne
+2 SOUR @SRSR2781@
+1 FAMS @F1390@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Thomae dans l’index et Thomas dans la reconstitution de Grathwohl. Troisième épouse de Johann Andreas, elle aurait eu deux fils.
+1 SOUR @SRSR2781@
+1 SOUR @SRSR1390@
+1 SOUR @SRSR2780@
+1 SOUR @SRSRP68@
+1 SOUR @SRSRP138@
 0 @I2832@ INDI
 1 NAME Georges /HUTH/
 2 GIVN Georges
@@ -17964,6 +18683,47 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mère d’Élisabeth selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
 1 SOUR @SFKG25@
+0 @I3296@ INDI
+1 NAME Hermann /LEINENBACH/
+2 GIVN Hermann
+2 SURN LEINENBACH
+1 SEX M
+1 BIRT
+2 DATE ABT 1625
+2 SOUR @SRSR3296@
+1 DEAT
+2 DATE BEF 1688
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSR3296@
+1 FAMS @F1648@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La première épouse est Elisabeth Mayer. L’index de Bous donne une seconde épouse à Hermann, Barbara, vers 1673.
+1 SOUR @SRSR3296@
+1 SOUR @SRSR1648@
+1 SOUR @SRSR3297@
+1 SOUR @SRSRB246@
+0 @I3297@ INDI
+1 NAME Elisabeth /MAYER/
+2 GIVN Elisabeth
+2 SURN MAYER
+1 SEX F
+1 BIRT
+2 DATE ABT 1630
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSRB290@
+2 SOUR @SRSR3297@
+1 DEAT
+2 DATE ABT 1672
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSR3297@
+1 FAMS @F1648@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La naissance est estimée vers 1630 à Bous et vers 1628 dans l’arbre de Grathwohl. Celui-ci lui donne un fils Simon.
+1 SOUR @SRSR3297@
+1 SOUR @SRSR1648@
+1 SOUR @SRSR3296@
+1 SOUR @SRSRB246@
+1 SOUR @SRSRB290@
 0 @I3600@ INDI
 1 NAME François /FRICHE/
 2 GIVN François
@@ -18578,6 +19338,79 @@
 1 NOTE Filiation proposée par Édouard Jacobs. Les actes paroissiaux restent à consulter.
 1 SOUR @STJ5379@
 1 SOUR @STJ2689@
+0 @I5420@ INDI
+1 NAME Michael /KIRCH/
+2 GIVN Michael
+2 SURN KIRCH
+1 SEX M
+1 BIRT
+2 PLAC Bous, Sarre, Allemagne
+2 SOUR @SRSR5420@
+1 DEAT
+2 DATE AFT 6 JUL 1674
+2 PLAC Bous, Sarre, Allemagne
+2 SOUR @SRSR5420@
+1 FAMS @F2710@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Jacobs le situe en 1612, l’index de Bous vers 1614. Le Michael né en 1678 qui épouse Anna Margaretha Speicher est trop jeune pour être le père de Georg.
+1 SOUR @SRSR5420@
+1 SOUR @STJ2710@
+1 SOUR @SRSR5421@
+1 SOUR @SRSRB205@
+0 @I5421@ INDI
+1 NAME Katharina
+2 GIVN Katharina
+1 SEX F
+1 FAMS @F2710@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Deux fils selon Édouard Jacobs, Johann Michael et Georg. La génération précédente présente les mêmes prénoms de conjoints et mérite une vérification séparée.
+1 SOUR @SRSR5421@
+1 SOUR @STJ2710@
+1 SOUR @SRSR5420@
+1 SOUR @SRSRB205@
+0 @I5480@ INDI
+1 NAME Nikolaus /SCHMITT/
+2 GIVN Nikolaus
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR5480@
+1 DEAT
+2 DATE 26 MAR 1722
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR5480@
+1 OCCU Tailleur et échevin
+2 SOUR @SRSR5480@
+1 FAMS @F2740@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé indique Schneider et Gerichts-Schöffe. La graphie Schmidt apparaît à la génération suivante.
+1 SOUR @SRSR5480@
+1 SOUR @SRSR2740@
+1 SOUR @SRSR5481@
+0 @I5481@ INDI
+1 NAME Katharina /BIETZER/
+2 GIVN Katharina
+2 SURN BIETZER
+1 SEX F
+1 BIRT
+2 DATE ABT 1640
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR5481@
+1 DEAT
+2 DATE 26 JAN 1717
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR5481@
+1 FAMS @F2740@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La mère proposée dans le même arbre serait née vers 1610 et morte en 1754. Ces dates ne sont pas compatibles avec une durée de vie plausible. La branche s’arrête ici.
+1 SOUR @SRSR5481@
+1 SOUR @SRSR2740@
+1 SOUR @SRSR5480@
 0 @I5520@ INDI
 1 NAME Hans Velten /BÜCH/
 2 GIVN Hans Velten
@@ -18800,6 +19633,62 @@
 1 SOUR @SSFP94@
 1 SOUR @SSF3613@
 1 SOUR @SSF3614@
+0 @I5560@ INDI
+1 NAME Johann Andreas /KLICKER/
+2 GIVN Johann Andreas
+2 SURN KLICKER
+1 SEX M
+1 BIRT
+2 DATE 18 MAY 1634
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SRSR5560@
+1 DEAT
+2 DATE 23 MAR 1674
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SRSR5560@
+1 BAPM
+2 DATE 19 MAY 1634
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SRSR5560@
+1 FAMC @F5560@
+2 STAT challenged
+1 FAMS @F2780@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le relevé distingue la naissance du baptême, le lendemain. Dans l’index, le mariage avec Anna Maria Führer distingue ce Johann Andreas de son fils homonyme.
+1 SOUR @SRSR11121@
+1 SOUR @SRSR11120@
+1 SOUR @SRSR5560@
+1 SOUR @SRSR2780@
+1 SOUR @SRSR5561@
+1 SOUR @SRSRP68@
+1 SOUR @SRSRB212@
+0 @I5561@ INDI
+1 NAME Anna Maria /FÜHRER/
+2 GIVN Anna Maria
+2 SURN FÜHRER
+1 SEX F
+1 BIRT
+2 DATE 4 JUN 1634
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SRSR5561@
+1 DEAT
+2 DATE 1 MAR 1674
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SRSR5561@
+1 FAMC @F5561@
+2 STAT challenged
+1 FAMS @F2780@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’index de Püttlingen donne le baptême en 1634 et le mariage en 1661. Les jours exacts et la filiation sont à vérifier à Sarrebruck.
+1 SOUR @SRSR11123@
+1 SOUR @SRSR11122@
+1 SOUR @SRSR5561@
+1 SOUR @SRSR2780@
+1 SOUR @SRSR5560@
+1 SOUR @SSFP35@
+1 SOUR @SRSRB119@
 0 @I5668@ INDI
 1 NAME Gaspard /LEIBHAM/
 2 GIVN Gaspard
@@ -19985,6 +20874,80 @@
 1 SOUR @SSF3621@
 1 SOUR @SSF3613@
 1 SOUR @SSFL37@
+0 @I11120@ INDI
+1 NAME Johann Georg /KLICKER/
+2 GIVN Johann Georg
+2 SURN KLICKER
+1 SEX M
+1 BIRT
+2 DATE ABT 1600
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SRSR11120@
+1 DEAT
+2 DATE 8 MAR 1646
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SRSR11120@
+1 FAMS @F5560@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les index situent son décès avant 1651. Il faut le distinguer d’un autre Johann Georg venu d’Untertürkheim et marié à Eva.
+1 SOUR @SRSR11120@
+1 SOUR @SRSR5560@
+1 SOUR @SRSR11121@
+1 SOUR @SRSRP68@
+1 SOUR @SRSRB212@
+0 @I11121@ INDI
+1 NAME Barbara
+2 GIVN Barbara
+1 SEX F
+1 BIRT
+2 DATE ABT 1600
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SRSR11121@
+1 BURI
+2 DATE 24 MAR 1671
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SRSR11121@
+1 FAMS @F5560@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Bärbel dans l’index de Püttlingen, Barbara dans celui de Bous. La forme Klickerin ne permet pas de retrouver son nom de naissance.
+1 SOUR @SRSR11121@
+1 SOUR @SRSR5560@
+1 SOUR @SRSR11120@
+1 SOUR @SRSRP68@
+1 SOUR @SRSRB212@
+0 @I11122@ INDI
+1 NAME Hans /FÜHRER/
+2 GIVN Hans
+2 SURN FÜHRER
+1 SEX M
+1 BIRT
+2 PLAC Sarralbe
+2 SOUR @SRSR11122@
+1 FAMS @F5561@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Surnommé « Lang-Hans » dans l’index de Püttlingen. Les deux index donnent Sarralbe, avec des années de naissance estimées différentes.
+1 SOUR @SRSR11122@
+1 SOUR @SRSR5561@
+1 SOUR @SRSR11123@
+1 SOUR @SSFP35@
+1 SOUR @SRSRB119@
+0 @I11123@ INDI
+1 NAME Maria
+2 GIVN Maria
+1 SEX F
+1 FAMS @F5561@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les index donnent le prénom de la seconde épouse de Hans. Lang, proposé comme nom par Grathwohl, figure aussi dans le surnom du mari. Son nom de naissance reste ouvert.
+1 SOUR @SRSR11123@
+1 SOUR @SRSR5561@
+1 SOUR @SRSR11122@
+1 SOUR @SSFP35@
+1 SOUR @SRSRP95@
+1 SOUR @SRSRB119@
 0 @I11352@ INDI
 1 NAME Nicolas Frédéric /MEYER/
 2 GIVN Nicolas Frédéric
@@ -23515,6 +24478,8 @@
 2 SOUR @SCF41@
 2 SOUR @SCF44@
 2 SOUR @SCF45@
+2 SOUR @SRZT961@
+2 SOUR @SRZT639@
 1 DEAT
 2 DATE 26 APR 1944
 2 PLAC Riedseltz, Bas-Rhin, France
@@ -23524,6 +24489,8 @@
 2 SOUR @SCF41@
 2 SOUR @SCF44@
 2 SOUR @SCF45@
+2 SOUR @SRZT961@
+2 SOUR @SRZT639@
 1 OCCU Cultivateur
 2 SOUR @SCF38@
 2 SOUR @SCF34@
@@ -23531,6 +24498,8 @@
 2 SOUR @SCF41@
 2 SOUR @SCF44@
 2 SOUR @SCF45@
+2 SOUR @SRZT961@
+2 SOUR @SRZT639@
 1 FAMC @F960015@
 1 FAMS @F960014@
 1 NOTE Né à une heure du matin, déclaré à seize heures par Pierre, lui-même témoin de la naissance précédente. Aloys est dit Ackerer dans la naissance de sa fille en 1906. Le décès est donné par Eva Heimgärtner.
@@ -23540,6 +24509,8 @@
 1 SOUR @SCF41@
 1 SOUR @SCF44@
 1 SOUR @SCF45@
+1 SOUR @SRZT961@
+1 SOUR @SRZT639@
 0 @I960044@ INDI
 1 NAME Thérèse /JUD/
 2 GIVN Thérèse
@@ -23554,6 +24525,8 @@
 2 SOUR @SCF42@
 2 SOUR @SCF44@
 2 SOUR @SCF45@
+2 SOUR @SRZT961@
+2 SOUR @SRZT669@
 1 DEAT
 2 DATE 6 APR 1953
 2 PLAC Riedseltz, Bas-Rhin, France
@@ -23563,6 +24536,8 @@
 2 SOUR @SCF42@
 2 SOUR @SCF44@
 2 SOUR @SCF45@
+2 SOUR @SRZT961@
+2 SOUR @SRZT669@
 1 FAMC @F960018@
 1 FAMS @F960014@
 1 NOTE Theresia dans son acte de naissance n° 9, Therese dans celui de sa fille Anne. Née à dix heures, déclarée à dix-huit heures. La date de décès vient de la généalogie Heimgärtner.
@@ -23572,44 +24547,65 @@
 1 SOUR @SCF42@
 1 SOUR @SCF44@
 1 SOUR @SCF45@
+1 SOUR @SRZT961@
+1 SOUR @SRZT669@
 0 @I960045@ INDI
 1 NAME Pierre /BERINGER/
 2 GIVN Pierre
 2 SURN BERINGER
 1 SEX M
 1 BIRT
-2 DATE 18 DEC 1818
+2 DATE DEC 1818
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF38@
 2 SOUR @SCF37@
 2 SOUR @SCF44@
+2 SOUR @SRZH29@
+2 SOUR @SRZT639@
 1 OCCU Cultivateur
 2 SOUR @SCF38@
 2 SOUR @SCF37@
 2 SOUR @SCF44@
+2 SOUR @SRZH29@
+2 SOUR @SRZT639@
 1 FAMS @F960015@
-1 NOTE Déjà décédé au mariage de son fils en novembre 1893. À 50 ans, il signe l’acte de naissance de son fils Aloïs et celui du petit Michel Hummel. Sa date de naissance exacte vient du relevé familial.
+1 NOTE Déjà décédé au mariage de son fils en novembre 1893. À 50 ans, il signe l’acte de naissance de son fils Aloïs et celui du petit Michel Hummel. Le relevé Buckenmeyer le fait naître le 18 décembre 1818 et Eva Heimgärtner le 12
+2 CONC . Pierre est inscrit Berringer dans le relevé de mariage du 16 avril 1857.
 1 SOUR @SCF38@
 1 SOUR @SCF37@
 1 SOUR @SCF44@
+1 SOUR @SRZH29@
+1 SOUR @SRZT639@
 0 @I960046@ INDI
 1 NAME Madeleine /HUEBSCH/
 2 GIVN Madeleine
 2 SURN HUEBSCH
 1 SEX F
 1 BIRT
-2 DATE 6 FEB 1826
+2 DATE 1826
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF38@
 2 SOUR @SCF37@
 2 SOUR @SCF44@
+2 SOUR @SRZH28@
+2 SOUR @SRZT612@
+2 SOUR @SRZT639@
 1 FAMC @F960016@
 2 STAT challenged
+1 ASSO @I967031@
+2 RELA Époux possible
+2 SOUR @SRZT612@
+2 SOUR @SRZT639@
+2 SOUR @SCF37@
 1 FAMS @F960015@
-1 NOTE Le 15 mai 1869, l’acte de naissance d’Aloïs la donne épouse de Pierre Beringer et âgée de 43 ans. Le relevé familial cite également Joseph Martin, mort en 1855.
+1 NOTE Le 15 mai 1869, l’acte de naissance d’Aloïs la donne épouse de Pierre Beringer et âgée de 43 ans. Le relevé Buckenmeyer la fait naître le 6 février 1826, Eva Heimgärtner le 2 juin. Les 43 ans déclarés en mai 1869 favorisen
+2 CONC t février. Au mariage de 1857, le relevé écrit Hübsh. Il faudrait vérifier si la mariée est veuve de Joseph Martin.
 1 SOUR @SCF38@
 1 SOUR @SCF37@
 1 SOUR @SCF44@
+1 SOUR @SRZH28@
+1 SOUR @SRZT612@
+1 SOUR @SRZT639@
 0 @I960047@ INDI
 1 NAME Jacques Conrad /HUEBSCH/
 2 GIVN Jacques Conrad
@@ -23619,9 +24615,21 @@
 2 DATE 26 NOV 1788
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF37@
+2 SOUR @SRZH26@
+2 SOUR @SRZT265@
+1 DEAT
+2 DATE 27 JUL 1856
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF37@
+2 SOUR @SRZH26@
+2 SOUR @SRZT265@
+1 FAMC @F967515@
+2 STAT challenged
 1 FAMS @F960016@
-1 NOTE Père de Madeleine selon le relevé Buckenmeyer. Un lien avec la famille d’Élise Hubsch reste à établir.
+1 NOTE Le relevé donne Jacques au mariage de 1817. Eva Heimgärtner l’appelle Jakob Conrad et fournit la date de décès. Un lien avec la famille d’Élise Hubsch reste à établir.
 1 SOUR @SCF37@
+1 SOUR @SRZH26@
+1 SOUR @SRZT265@
 0 @I960048@ INDI
 1 NAME Marie Ève /BUCKENMEYER/
 2 GIVN Marie Ève
@@ -23631,12 +24639,19 @@
 2 DATE 16 JUN 1795
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF37@
+2 SOUR @SRZH27@
+2 SOUR @SRZT265@
 1 DEAT
 2 DATE 15 APR 1842
+2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF37@
+2 SOUR @SRZH27@
+2 SOUR @SRZT265@
 1 FAMS @F960016@
 1 NOTE Dans la généalogie Buckenmeyer, son mariage avec Jacques Conrad date du 10 juillet 1817.
 1 SOUR @SCF37@
+1 SOUR @SRZH27@
+1 SOUR @SRZT265@
 0 @I960049@ INDI
 1 NAME Roger Joseph /CROUVOISIER/
 2 GIVN Roger Joseph
@@ -23978,21 +24993,36 @@
 2 SOUR @SCF39@
 2 SOUR @SCF43@
 2 SOUR @SCF44@
+2 SOUR @SRZT669@
+2 SOUR @SRZT268@
+2 SOUR @SRZH31@
 1 DEAT
 2 DATE 26 FEB 1912
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF39@
 2 SOUR @SCF43@
 2 SOUR @SCF44@
+2 SOUR @SRZT669@
+2 SOUR @SRZT268@
+2 SOUR @SRZH31@
 1 OCCU Employé du chemin de fer
 2 SOUR @SCF39@
 2 SOUR @SCF43@
 2 SOUR @SCF44@
+2 SOUR @SRZT669@
+2 SOUR @SRZT268@
+2 SOUR @SRZH31@
+1 FAMC @F967514@
+2 STAT challenged
 1 FAMS @F960018@
-1 NOTE Franz dans la naissance de Thérèse en 1873, natif et habitant de Riedseltz, âgé de 40 ans. Eva Heimgärtner le dit poseur de voies et garde-barrière. Les dates viennent de son arbre.
+1 NOTE Franz dans la naissance de Thérèse en 1873, natif et habitant de Riedseltz, âgé de 40 ans. Eva Heimgärtner le dit poseur de voies et garde-barrière. Son arbre mentionne le n° 45 de 1832 et situe le mariage au 20 août 1857. Le rel
+2 CONC evé de la table donne le 30 août.
 1 SOUR @SCF39@
 1 SOUR @SCF43@
 1 SOUR @SCF44@
+1 SOUR @SRZT669@
+1 SOUR @SRZT268@
+1 SOUR @SRZH31@
 0 @I960061@ INDI
 1 NAME Thérèse /GRIMM/
 2 GIVN Thérèse
@@ -24000,14 +25030,26 @@
 1 SEX F
 1 BIRT
 2 DATE 7 APR 1831
+2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF39@
 2 SOUR @SCF43@
 2 SOUR @SCF44@
+2 SOUR @SRZH30@
+2 SOUR @SRZT669@
+1 OCCU Journalière selon Eva Heimgärtner
+2 SOUR @SCF39@
+2 SOUR @SCF43@
+2 SOUR @SCF44@
+2 SOUR @SRZH30@
+2 SOUR @SRZT669@
 1 FAMS @F960018@
-1 NOTE L’acte de sa fille la nomme Theresia et la dit âgée de 42 ans. Le nom de famille peut se lire Grim. La date proposée par l’arbre la placerait à un mois de ses 42 ans.
+1 NOTE L’acte de sa fille la nomme Theresia et la dit âgée de 42 ans. Le nom de famille peut se lire Grim. Eva Heimgärtner cite l’acte n° 10 de 1831. La date proposée la placerait à un mois de ses 42 ans. Le décès reste à cherche
+2 CONC r à Ribeauvillé ou à Saint-Jean-de-Bassel.
 1 SOUR @SCF39@
 1 SOUR @SCF43@
 1 SOUR @SCF44@
+1 SOUR @SRZH30@
+1 SOUR @SRZT669@
 0 @I960062@ INDI
 1 NAME Thérèse /BERINGER/
 2 GIVN Thérèse
@@ -24588,10 +25630,12 @@
 1 OCCU Cultivateur
 2 SOUR @SCF58@
 2 SOUR @SBER23@
+2 SOUR @SRZT1005@
 1 FAMS @F960023@
 1 NOTE Andreas dans la déclaration de naissance de son fils en août 1895.
 1 SOUR @SCF58@
 1 SOUR @SBER23@
+1 SOUR @SRZT1005@
 0 @I960085@ INDI
 1 RESN privacy
 1 NAME Élisabeth /HÜBSCH/
@@ -24602,6 +25646,7 @@
 1 NOTE Mère d’André Joseph Kopp. Sa parenté éventuelle avec Madeleine Hübsch reste à établir.
 1 SOUR @SCF58@
 1 SOUR @SBER23@
+1 SOUR @SRZT1005@
 0 @I960086@ INDI
 1 RESN privacy
 1 NAME Joseph Théodore /KOPP/
@@ -33150,6 +34195,2075 @@
 1 NOTE Il signe comme témoin au mariage de son frère André en 1777.
 1 SOUR @SFK17@
 1 SOUR @SFK18@
+0 @I967001@ INDI
+1 NAME Michel /HÜBSCH/
+2 GIVN Michel
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 9 AUG 1769
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH19@
+2 SOUR @SRZH1@
+2 SOUR @SRZH37@
+1 DEAT
+2 DATE 20 APR 1833
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH19@
+2 SOUR @SRZH1@
+2 SOUR @SRZH37@
+1 OCCU Cultivateur, identification probable
+2 SOUR @SCH19@
+2 SOUR @SRZH1@
+2 SOUR @SRZH37@
+1 FAMC @F120@
+2 STAT challenged
+1 FAMS @F967501@
+1 NOTE Le frère de Pierre proposé par scmwaltertran aurait 57 ans au mariage de 1827. C’est l’âge de Michel le Vieux, oncle du marié.
+1 SOUR @SCH19@
+1 SOUR @SRZH1@
+1 SOUR @SRZH37@
+0 @I967002@ INDI
+1 NAME Ève /KOLB/
+2 GIVN Ève
+2 SURN KOLB
+1 SEX F
+1 BIRT
+2 DATE 1769
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH19@
+2 SOUR @SRZH1@
+2 SOUR @SRZH18@
+1 DEAT
+2 DATE 30 JUN 1815
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH19@
+2 SOUR @SRZH1@
+2 SOUR @SRZH18@
+1 FAMS @F967501@
+1 NOTE Mère du Michel marié en 1825 selon scmwaltertran. Une autre Kolb, Marie Ève, épouse en 1827 le Michel né en 1801.
+1 SOUR @SRZH19@
+1 SOUR @SRZH1@
+1 SOUR @SRZH18@
+0 @I967003@ INDI
+1 NAME Michel /HÜBSCH/
+2 GIVN Michel
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 11 JUL 1800
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT361@
+2 SOUR @SH8@
+2 SOUR @SRZH18@
+1 DEAT
+2 DATE 11 MAR 1860
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT361@
+2 SOUR @SH8@
+2 SOUR @SRZH18@
+1 FAMC @F967501@
+2 STAT challenged
+1 FAMS @F967502@
+1 NOTE Époux de Marguerite Kübler. Sa naissance en juillet 1800 le distingue du tisserand marié en 1827. Leurs pères seraient frères.
+1 SOUR @SRZT361@
+1 SOUR @SH8@
+1 SOUR @SRZH18@
+0 @I967004@ INDI
+1 NAME Marguerite /KÜBLER/
+2 GIVN Marguerite
+2 SURN KÜBLER
+1 SEX F
+1 BIRT
+2 DATE 2 FEB 1795
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT361@
+2 SOUR @SH8@
+2 SOUR @SRZH18@
+1 DEAT
+2 DATE 29 JAN 1848
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT361@
+2 SOUR @SH8@
+2 SOUR @SRZH18@
+1 FAMS @F967502@
+1 NOTE Le relevé donne le 9 mai 1825 pour son mariage. Ses dates de naissance et de décès viennent de la généalogie Kolb.
+1 SOUR @SRZT361@
+1 SOUR @SH8@
+1 SOUR @SRZH18@
+0 @I967005@ INDI
+1 NAME Catherine /STECKMEYER/
+2 GIVN Catherine
+2 SURN STECKMEYER
+1 SEX F
+1 BIRT
+2 DATE 17 JAN 1790
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT264@
+2 SOUR @SRZH17@
+2 SOUR @SRZH37@
+1 DEAT
+2 DATE 30 OCT 1834
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT264@
+2 SOUR @SRZH17@
+2 SOUR @SRZH37@
+1 ASSO @I120@
+2 RELA Union possible
+2 SOUR @SRZT264@
+2 SOUR @SRZH17@
+2 SOUR @SRZH37@
+1 FAMS @F967503@
+1 NOTE Le relevé de 1814 confirme les noms des époux. Vérifier si Pierre Hubsch est veuf de Madeleine Frison.
+1 SOUR @SRZT264@
+1 SOUR @SRZH17@
+1 SOUR @SRZH37@
+0 @I967006@ INDI
+1 NAME Jacques /HÜBSCH/
+2 GIVN Jacques
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 16 AUG 1815
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH14@
+2 SOUR @SRZH17@
+1 FAMC @F967503@
+2 STAT challenged
+1 NOTE Premier enfant attribué au couple Hübsch et Steckmeyer.
+1 SOUR @SRZH14@
+1 SOUR @SRZH17@
+0 @I967007@ INDI
+1 NAME Catherine /HÜBSCH/
+2 GIVN Catherine
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE 1 JUN 1817
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH15@
+2 SOUR @SRZH17@
+1 DEAT
+2 DATE 22 NOV 1819
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH15@
+2 SOUR @SRZH17@
+1 FAMC @F967503@
+2 STAT challenged
+1 NOTE Décédée à deux ans selon scmwaltertran. Une autre Catherine est proposée en 1821.
+1 SOUR @SRZH15@
+1 SOUR @SRZH17@
+0 @I967008@ INDI
+1 NAME Catherine /HÜBSCH/
+2 GIVN Catherine
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE 6 APR 1821
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH16@
+2 SOUR @SRZH17@
+1 FAMC @F967503@
+2 STAT challenged
+1 NOTE Deuxième Catherine attribuée au même couple. Les deux actes de naissance restent à lire.
+1 SOUR @SRZH16@
+1 SOUR @SRZH17@
+0 @I967009@ INDI
+1 NAME Odile /HÜBSCH/
+2 GIVN Odile
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE 11 OCT 1828
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH11@
+2 SOUR @SRZT581@
+2 SOUR @SRZH17@
+1 FAMC @F967503@
+2 STAT challenged
+1 FAMS @F967504@
+1 NOTE Les noms des époux et la date du mariage concordent dans la table relevée et dans l’arbre.
+1 SOUR @SRZH11@
+1 SOUR @SRZT581@
+1 SOUR @SRZH17@
+0 @I967010@ INDI
+1 RESN privacy
+1 NAME Charles /HEINTZ/
+2 GIVN Charles
+2 SURN HEINTZ
+1 SEX M
+1 FAMS @F967504@
+1 NOTE Marié à Odile Hübsch le 27 août 1850. Le relevé ne nomme pas ses parents.
+1 SOUR @SRZT581@
+1 SOUR @SRZH11@
+0 @I967011@ INDI
+1 NAME Balthasar /HÜBSCH/
+2 GIVN Balthasar
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 9 JUL 1800
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH6@
+2 SOUR @SRZT364@
+2 SOUR @SRZH37@
+1 DEAT
+2 DATE 10 APR 1883
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH6@
+2 SOUR @SRZT364@
+2 SOUR @SRZH37@
+1 FAMC @F60@
+2 STAT challenged
+1 FAMS @F967505@
+1 NOTE Balthazard au relevé de son mariage avec Élisabeth Siegfried.
+1 SOUR @SRZH6@
+1 SOUR @SRZT364@
+1 SOUR @SRZH37@
+0 @I967012@ INDI
+1 NAME Élisabeth /SIEGFRIED/
+2 GIVN Élisabeth
+2 SURN SIEGFRIED
+1 SEX F
+1 BIRT
+2 DATE 3 JUL 1808
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH21@
+2 SOUR @SRZT364@
+1 DEAT
+2 DATE 30 MAR 1886
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH21@
+2 SOUR @SRZT364@
+1 FAMS @F967505@
+1 NOTE Lisabeth dans l’arbre de scmwaltertran. Son mariage du 5 mai 1828 est relevé sous le prénom Elisabeth.
+1 SOUR @SRZH21@
+1 SOUR @SRZT364@
+0 @I967013@ INDI
+1 NAME Jean /HÜBSCH/
+2 GIVN Jean
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 26 JUN 1803
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH7@
+2 SOUR @SRZT468@
+2 SOUR @SRZH37@
+1 FAMC @F60@
+2 STAT challenged
+1 FAMS @F967506@
+1 NOTE L’arbre lui attribue le mariage du 12 décembre 1833 avec Anne Marie Lux.
+1 SOUR @SRZH7@
+1 SOUR @SRZT468@
+1 SOUR @SRZH37@
+0 @I967014@ INDI
+1 NAME Anne Marie /LUX/
+2 GIVN Anne Marie
+2 SURN LUX
+1 SEX F
+1 BIRT
+2 DATE 1806
+2 SOUR @SRZT468@
+2 SOUR @SRZH7@
+1 DEAT
+2 DATE 1852
+2 SOUR @SRZT468@
+2 SOUR @SRZH7@
+1 FAMS @F967506@
+1 NOTE Le relevé confirme les noms des époux. Les années de naissance et de décès viennent de scmwaltertran.
+1 SOUR @SRZT468@
+1 SOUR @SRZH7@
+0 @I967015@ INDI
+1 NAME Madeleine /HÜBSCH/
+2 GIVN Madeleine
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE 10 JUL 1805
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH8@
+2 SOUR @SRZH37@
+2 SOUR @SRZT375@
+1 FAMC @F60@
+2 STAT challenged
+1 FAMS @F967507@
+1 NOTE Madelaine dans le relevé de 1829. Son frère présumé Pierre aurait épousé la sœur de son mari.
+1 SOUR @SRZH8@
+1 SOUR @SRZH37@
+1 SOUR @SRZT375@
+0 @I967016@ INDI
+1 NAME Pierre /HÜBSCH/
+2 GIVN Pierre
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 2 NOV 1807
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH9@
+2 SOUR @SRZH37@
+2 SOUR @SRZT470@
+1 FAMC @F60@
+2 STAT challenged
+1 FAMS @F967509@
+1 NOTE Époux d’Anne Marie Kolb. Les deux noces des familles Kolb et Hübsch sont espacées de près de huit ans.
+1 SOUR @SRZH9@
+1 SOUR @SRZH37@
+1 SOUR @SRZT470@
+0 @I967017@ INDI
+1 NAME Jacques /KOLB/
+2 GIVN Jacques
+2 SURN KOLB
+1 SEX M
+1 BIRT
+2 DATE 25 MAY 1804
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH20@
+2 SOUR @SRZH23@
+2 SOUR @SRZT375@
+1 FAMC @F967508@
+2 STAT challenged
+1 FAMS @F967507@
+1 NOTE Fils présumé de Jacques Kolb et de Joséphine Jung. À distinguer de l’instituteur, fils de Marguerite Heintz.
+1 SOUR @SRZH20@
+1 SOUR @SRZH23@
+1 SOUR @SRZT375@
+0 @I967018@ INDI
+1 NAME Anne Marie /KOLB/
+2 GIVN Anne Marie
+2 SURN KOLB
+1 SEX F
+1 BIRT
+2 DATE 10 AUG 1809
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH22@
+2 SOUR @SRZH23@
+2 SOUR @SRZT470@
+1 FAMC @F967508@
+2 STAT challenged
+1 FAMS @F967509@
+1 NOTE Son mariage du 10 janvier 1837 tombe dix ans jour pour jour après celui de Michel Hübsch et de Marie Ève Kolb.
+1 SOUR @SRZH22@
+1 SOUR @SRZH23@
+1 SOUR @SRZT470@
+0 @I967019@ INDI
+1 NAME Jacques /KOLB/
+2 GIVN Jacques
+2 SURN KOLB
+1 SEX M
+1 DEAT
+2 DATE 17 JAN 1835
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH23@
+2 SOUR @SRZT163@
+1 FAMS @F967508@
+1 NOTE L’arbre lui donne deux enfants, Jacques et Anne Marie. Le relevé du 20 pluviôse an XI nomme les époux.
+1 SOUR @SRZH23@
+1 SOUR @SRZT163@
+0 @I967020@ INDI
+1 NAME Joséphine /JUNG/
+2 GIVN Joséphine
+2 SURN JUNG
+1 SEX F
+1 BIRT
+2 DATE 1779
+2 SOUR @SRZH24@
+2 SOUR @SRZT163@
+1 FAMS @F967508@
+1 NOTE Le prénom est Josepha dans le relevé du mariage de 1803. La date de naissance vient de scmwaltertran.
+1 SOUR @SRZH24@
+1 SOUR @SRZT163@
+0 @I967021@ INDI
+1 NAME Marguerite /HÜBSCH/
+2 GIVN Marguerite
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE 31 MAR 1828
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SH8@
+2 SOUR @SRZH3@
+2 SOUR @SRZT540@
+1 DEAT
+2 DATE 30 OCT 1875
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SH8@
+2 SOUR @SRZH3@
+2 SOUR @SRZT540@
+1 FAMC @F30@
+2 STAT challenged
+1 FAMS @F967510@
+1 NOTE Épouse de François Joseph Becker selon le relevé. Deux généalogies la rattachent à Michel et Marie Ève.
+1 SOUR @SH8@
+1 SOUR @SRZH3@
+1 SOUR @SRZT540@
+0 @I967022@ INDI
+1 NAME François Joseph /BECKER/
+2 GIVN François Joseph
+2 SURN BECKER
+1 SEX M
+1 BIRT
+2 DATE 1811
+2 SOUR @SRZT540@
+2 SOUR @SRZH3@
+2 SOUR @SH8@
+1 DEAT
+2 DATE 1856
+2 SOUR @SRZT540@
+2 SOUR @SRZH3@
+2 SOUR @SH8@
+1 FAMS @F967510@
+1 NOTE Mariage le 29 mai 1852. Années de naissance et de décès proposées par scmwaltertran.
+1 SOUR @SRZT540@
+1 SOUR @SRZH3@
+1 SOUR @SH8@
+0 @I967023@ INDI
+1 NAME Marie Ève /HÜBSCH/
+2 GIVN Marie Ève
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE 10 FEB 1830
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SH8@
+2 SOUR @SRZH4@
+2 SOUR @SRZT699@
+1 DEAT
+2 DATE 18 FEB 1908
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SH8@
+2 SOUR @SRZH4@
+2 SOUR @SRZT699@
+1 FAMC @F30@
+2 STAT challenged
+1 FAMS @F967511@
+1 NOTE Épouse de Joseph Stephan. Les deux généalogies donnent les mêmes dates de naissance et de décès.
+1 SOUR @SH8@
+1 SOUR @SRZH4@
+1 SOUR @SRZT699@
+0 @I967024@ INDI
+1 NAME Joseph /STEPHAN/
+2 GIVN Joseph
+2 SURN STEPHAN
+1 SEX M
+1 BIRT
+2 DATE 1829
+2 SOUR @SRZT699@
+2 SOUR @SRZH4@
+2 SOUR @SH8@
+1 FAMS @F967511@
+1 NOTE Mariage le 28 mai 1858. Son année de naissance vient de scmwaltertran.
+1 SOUR @SRZT699@
+1 SOUR @SRZH4@
+1 SOUR @SH8@
+0 @I967025@ INDI
+1 NAME Jean /HÜBSCH/
+2 GIVN Jean
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 31 JAN 1835
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SH8@
+2 SOUR @SRZH5@
+2 SOUR @SRZT758@
+1 DEAT
+2 DATE 22 JUN 1915
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SH8@
+2 SOUR @SRZH5@
+2 SOUR @SRZT758@
+1 FAMC @F30@
+2 STAT challenged
+1 FAMS @F967512@
+1 NOTE Époux de Catherine Wendecker. La date de décès vient de la généalogie Kolb.
+1 SOUR @SH8@
+1 SOUR @SRZH5@
+1 SOUR @SRZT758@
+0 @I967026@ INDI
+1 NAME Catherine /WENDECKER/
+2 GIVN Catherine
+2 SURN WENDECKER
+1 SEX F
+1 BIRT
+2 DATE 1839
+2 SOUR @SRZT758@
+2 SOUR @SRZH5@
+2 SOUR @SH8@
+1 FAMS @F967512@
+1 NOTE Mariage le 5 avril 1866. Son année de naissance vient de scmwaltertran.
+1 SOUR @SRZT758@
+1 SOUR @SRZH5@
+1 SOUR @SH8@
+0 @I967027@ INDI
+1 NAME Jacques /HÜBSCH/
+2 GIVN Jacques
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 31 AUG 1839
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SH8@
+2 SOUR @SRZH35@
+2 SOUR @SRZT760@
+1 DEAT
+2 DATE 16 OCT 1912
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SH8@
+2 SOUR @SRZH35@
+2 SOUR @SRZT760@
+1 FAMC @F30@
+2 STAT challenged
+1 FAMS @F967513@
+1 NOTE Marié à Thérèse Diebold le 2 octobre 1872. La généalogie Kolb donne la date de décès.
+1 SOUR @SH8@
+1 SOUR @SRZH35@
+1 SOUR @SRZT760@
+0 @I967028@ INDI
+1 NAME Thérèse /DIEBOLD/
+2 GIVN Thérèse
+2 SURN DIEBOLD
+1 SEX F
+1 BIRT
+2 DATE 1851
+2 SOUR @SRZT760@
+2 SOUR @SRZH35@
+2 SOUR @SH8@
+1 FAMS @F967513@
+1 NOTE Le relevé et les deux généalogies concordent sur la date du mariage.
+1 SOUR @SRZT760@
+1 SOUR @SRZH35@
+1 SOUR @SH8@
+0 @I967029@ INDI
+1 RESN privacy
+1 NAME Marie Anne /KLEIN/
+2 GIVN Marie Anne
+2 SURN KLEIN
+1 SEX F
+1 FAMC @F63@
+2 STAT challenged
+1 FAMS @F967519@
+1 NOTE Son époux pourrait être le gendre de Marie Anne Siegfried, témoin du décès de cette dernière en 1849. Vérifier ses parents dans le mariage de 1843.
+1 SOUR @SRZT560@
+1 SOUR @SCH15@
+0 @I967030@ INDI
+1 RESN privacy
+1 NAME François Charles /FIX/
+2 GIVN François Charles
+2 SURN FIX
+1 SEX M
+1 FAMS @F967519@
+1 NOTE Charles Fix, tisserand et gendre de la défunte, déclare en 1849 le décès de Marie Anne Siegfried. Vérifier si François Charles et Charles sont le même homme.
+1 SOUR @SRZT560@
+1 SOUR @SCH15@
+0 @I967031@ INDI
+1 NAME Joseph /MARTIN/
+2 GIVN Joseph
+2 SURN MARTIN
+1 SEX M
+1 BIRT
+2 DATE 23 JAN 1806
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT612@
+2 SOUR @SCF37@
+1 DEAT
+2 DATE 9 JUN 1855
+2 SOUR @SRZT612@
+2 SOUR @SCF37@
+1 ASSO @I960046@
+2 RELA Épouse possible
+2 SOUR @SRZT612@
+2 SOUR @SRZT639@
+2 SOUR @SCF37@
+1 NOTE Époux de Madelaine Hübsch en 1849. La généalogie Buckenmeyer le dit second mari, alors que le mariage avec Pierre Berringer date de 1857. Vérifier si les deux épouses sont la même femme.
+1 SOUR @SRZT612@
+1 SOUR @SCF37@
+0 @I967032@ INDI
+1 NAME Michel /JUD/
+2 GIVN Michel
+2 SURN JUD
+1 SEX M
+1 BIRT
+2 DATE 3 JUL 1788
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT268@
+2 SOUR @SRZH31@
+2 SOUR @SCF43@
+1 DEAT
+2 DATE 17 JAN 1834
+2 PLAC Altenstadt, Bas-Rhin, France
+2 SOUR @SRZT268@
+2 SOUR @SRZH31@
+2 SOUR @SCF43@
+1 OCCU Laboureur selon Eva Heimgärtner
+2 SOUR @SRZT268@
+2 SOUR @SRZH31@
+2 SOUR @SCF43@
+1 FAMS @F967514@
+1 NOTE Eva Heimgärtner situe le décès à Altenstadt et sa transcription à Riedseltz. Le mariage est relevé à Riedseltz le 15 janvier 1819.
+1 SOUR @SRZT268@
+1 SOUR @SRZH31@
+1 SOUR @SCF43@
+0 @I967033@ INDI
+1 NAME Marguerite /STEPHAN/
+2 GIVN Marguerite
+2 SURN STEPHAN
+1 SEX F
+1 BIRT
+2 DATE 10 NOV 1797
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT268@
+2 SOUR @SRZH32@
+2 SOUR @SCF43@
+1 DEAT
+2 DATE 12 DEC 1860
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT268@
+2 SOUR @SRZH32@
+2 SOUR @SCF43@
+1 OCCU Journalière selon Eva Heimgärtner
+2 SOUR @SRZT268@
+2 SOUR @SRZH32@
+2 SOUR @SCF43@
+1 FAMS @F967514@
+1 NOTE Eva Heimgärtner distingue la publication des bans le 3 janvier des noces du 15 janvier 1819.
+1 SOUR @SRZT268@
+1 SOUR @SRZH32@
+1 SOUR @SCF43@
+0 @I967034@ INDI
+1 NAME Rosine /JUD/
+2 GIVN Rosine
+2 SURN JUD
+1 SEX F
+1 NAME Rosine /GRIMM/
+2 TYPE birth
+2 GIVN Rosine
+2 SURN GRIMM
+2 SOUR @SRZH34@
+2 SOUR @SCF43@
+1 BIRT
+2 DATE 26 APR 1856
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZH34@
+2 SOUR @SRZH30@
+2 SOUR @SCF43@
+2 SOUR @SRZT669@
+1 FAMC @F960018@
+2 STAT challenged
+1 NOTE Née Grimm selon Eva Heimgärtner. Sa note de famille rapporte une reconnaissance par François Jud et Thérèse Grimm au mariage de 1857. L’acte reste à lire.
+1 SOUR @SRZH34@
+1 SOUR @SRZH30@
+1 SOUR @SCF43@
+1 SOUR @SRZT669@
+0 @I967035@ INDI
+1 RESN privacy
+1 NAME Balthasar /HÜBSCH/
+2 GIVN Balthasar
+2 SURN HÜBSCH
+1 SEX M
+1 FAMS @F967515@
+1 NOTE Père de Jacques Conrad selon Eva Heimgärtner. Le relevé du mariage de 1817 ne précise pas les parents.
+1 SOUR @SRZH26@
+1 SOUR @SRZH28@
+0 @I967036@ INDI
+1 RESN privacy
+1 NAME Élisabeth /SCHREINER/
+2 GIVN Élisabeth
+2 SURN SCHREINER
+1 SEX F
+1 FAMS @F967515@
+1 NOTE Mère de Jacques Conrad selon Eva Heimgärtner.
+1 SOUR @SRZH26@
+1 SOUR @SRZH28@
+0 @I967037@ INDI
+1 NAME Marguerite /HÜBSCH/
+2 GIVN Marguerite
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE 30 MAY 1819
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF37@
+2 SOUR @SRZT421@
+1 FAMC @F960016@
+2 STAT challenged
+1 FAMS @F967516@
+1 NOTE La généalogie Buckenmeyer la donne pour sœur de Madeleine. Le relevé confirme le mariage du 27 novembre 1842.
+1 SOUR @SCF37@
+1 SOUR @SRZT421@
+0 @I967038@ INDI
+1 NAME Joseph /BAUER/
+2 GIVN Joseph
+2 SURN BAUER
+1 SEX M
+1 BIRT
+2 DATE ABT 1813
+2 SOUR @SCF37@
+2 SOUR @SRZT421@
+1 DEAT
+2 DATE 15 DEC 1864
+2 SOUR @SCF37@
+2 SOUR @SRZT421@
+1 FAMS @F967516@
+1 NOTE Époux de Marguerite Hübsch. La généalogie Buckenmeyer situe sa naissance vers 1813.
+1 SOUR @SCF37@
+1 SOUR @SRZT421@
+0 @I967039@ INDI
+1 NAME Ève /HÜBSCH/
+2 GIVN Ève
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE 25 SEP 1823
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF37@
+2 SOUR @SRZT558@
+1 FAMC @F960016@
+2 STAT challenged
+1 FAMS @F967517@
+1 NOTE Sœur présumée de Madeleine. Le mariage avec Jacques Fath apparaît dans le relevé de la table décennale.
+1 SOUR @SCF37@
+1 SOUR @SRZT558@
+0 @I967040@ INDI
+1 NAME Jacques /FATH/
+2 GIVN Jacques
+2 SURN FATH
+1 SEX M
+1 BIRT
+2 DATE 9 MAY 1828
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCF37@
+2 SOUR @SRZT558@
+1 FAMS @F967517@
+1 NOTE Mariage du 27 novembre 1850. La naissance est donnée par la généalogie Buckenmeyer.
+1 SOUR @SCF37@
+1 SOUR @SRZT558@
+0 @I967041@ INDI
+1 NAME Joseph /HÜBSCH/
+2 GIVN Joseph
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 17 MAY 1880
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH2@
+2 SOUR @SH8@
+1 DEAT
+2 DATE 16 MAY 1960
+2 PLAC Hœrdt, Bas-Rhin, France
+2 SOUR @SCH2@
+2 SOUR @SH8@
+1 FAMC @F15@
+2 STAT challenged
+1 NOTE Les deux généalogies proposent les mêmes dates. Vérifier le mariage avec Marie Monique Schaub à Hagondange, le 10 juin 1910.
+1 SOUR @SCH2@
+1 SOUR @SH8@
+0 @I967042@ INDI
+1 NAME Anne Marie /HÜBSCH/
+2 GIVN Anne Marie
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE 18 MAR 1882
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH3@
+2 SOUR @SH8@
+2 SOUR @SRZH25@
+2 SOUR @SRZH73@
+1 DEAT
+2 DATE 1973
+2 PLAC Haguenau, Bas-Rhin, France
+2 SOUR @SCH3@
+2 SOUR @SH8@
+2 SOUR @SRZH25@
+2 SOUR @SRZH73@
+1 FAMC @F15@
+2 STAT challenged
+1 NOTE Les arbres proposent le 10 septembre 1912 pour le mariage avec Michel Burkhardt. Le décès du 21 janvier 1973 à Haguenau n’a pas été retrouvé dans le fichier national. L’année et le lieu viennent des arbres.
+1 SOUR @SCH3@
+1 SOUR @SH8@
+1 SOUR @SRZH25@
+1 SOUR @SRZH73@
+0 @I967043@ INDI
+1 NAME Marguerite /HÜBSCH/
+2 GIVN Marguerite
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE MAY 1884
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH4@
+2 SOUR @SH8@
+1 DEAT
+2 DATE 26 JAN 1960
+2 SOUR @SCH4@
+2 SOUR @SH8@
+1 FAMC @F15@
+2 STAT challenged
+1 NOTE Le 8 mai pour la généalogie Kolb, le 11 pour Colette Joeckel, qui donne aussi le décès.
+1 SOUR @SCH4@
+1 SOUR @SH8@
+0 @I967044@ INDI
+1 NAME Jacques /HÜBSCH/
+2 GIVN Jacques
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 10 MAR 1890
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH6@
+2 SOUR @SH8@
+1 FAMC @F15@
+2 STAT challenged
+1 NOTE Les deux arbres donnent cette date. Une autre naissance sous le même prénom est proposée en 1895.
+1 SOUR @SCH6@
+1 SOUR @SH8@
+0 @I967045@ INDI
+1 NAME Marie Catherine /HÜBSCH/
+2 GIVN Marie Catherine
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE AUG 1891
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH7@
+2 SOUR @SH8@
+1 DEAT
+2 DATE 3 MAY 1954
+2 PLAC Saint-Ouen
+2 SOUR @SCH7@
+2 SOUR @SH8@
+1 FAMC @F15@
+2 STAT challenged
+1 NOTE Née le 3 ou le 13 août selon les arbres. Ils proposent tous deux le 16 février 1914 pour le mariage avec Guillaume Höschler. Le décès vient de la généalogie Kolb.
+1 SOUR @SCH7@
+1 SOUR @SH8@
+0 @I967046@ INDI
+1 NAME Laurent /HÜBSCH/
+2 GIVN Laurent
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 1 APR 1894
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SH8@
+1 DEAT
+2 DATE 23 DEC 1970
+2 PLAC Crosne (Essonne)
+2 SOUR @SH8@
+1 FAMC @F15@
+2 STAT challenged
+1 NOTE La généalogie Kolb situe son mariage avec Alice Germaine Haniel à Paris le 29 mai 1923. Le registre de mariage permettrait de contrôler sa filiation.
+1 SOUR @SH8@
+0 @I967047@ INDI
+1 NAME Jacques /HÜBSCH/
+2 GIVN Jacques
+2 SURN HÜBSCH
+1 SEX M
+1 BIRT
+2 DATE 21 OCT 1895
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SH8@
+1 FAMC @F15@
+2 STAT challenged
+1 NOTE Seule la généalogie Kolb le cite sous cette date parmi les sources consultées. La naissance et celle de 1890 restent à vérifier séparément.
+1 SOUR @SH8@
+0 @I967048@ INDI
+1 NAME Jacques /KOLB/
+2 GIVN Jacques
+2 SURN KOLB
+1 SEX M
+1 BIRT
+2 DATE ABT 1806
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH20@
+2 SOUR @SH8@
+1 OCCU Instituteur à Schœnenbourg en 1834
+2 SOUR @SCH20@
+2 SOUR @SH8@
+1 FAMC @F61@
+2 STAT challenged
+1 NOTE L’acte de décès de Marguerite Heintz nomme son fils de 27 ans. Le rattachement à Georges Kolb est proposé par la généalogie Kolb. Aucun rapprochement avec le marié de 1829.
+1 SOUR @SCH20@
+1 SOUR @SH8@
+0 @I967049@ INDI
+1 NAME Jacques /SIEGFRIED/
+2 GIVN Jacques
+2 SURN SIEGFRIED
+1 SEX M
+1 BIRT
+2 DATE ABT 1789
+2 SOUR @SCH18@
+2 SOUR @SCH15@
+2 SOUR @SRZT195@
+1 OCCU Journalier en 1809
+2 SOUR @SCH18@
+2 SOUR @SCH15@
+2 SOUR @SRZT195@
+1 FAMC @F127@
+2 STAT challenged
+1 FAMS @F967518@
+1 NOTE Âgé de vingt ans lorsqu’il épouse Marguerite Lux. Le mariage mentionne ses parents Jacques et Élisabeth Borst, probablement les mêmes que ceux de Marie Anne.
+1 SOUR @SCH18@
+1 SOUR @SCH15@
+1 SOUR @SRZT195@
+0 @I967050@ INDI
+1 RESN privacy
+1 NAME Marguerite /LUX/
+2 GIVN Marguerite
+2 SURN LUX
+1 SEX F
+1 FAMS @F967518@
+1 NOTE Épouse de Jacques Siegfried le 28 juillet 1809 à Riedseltz.
+1 SOUR @SCH18@
+1 SOUR @SRZT195@
+0 @I966001@ INDI
+1 NAME Maria /WEIS/
+2 GIVN Maria
+2 SURN WEIS
+1 SEX F
+1 BIRT
+2 DATE 27 MAR 1823
+2 PLAC Ensdorf, Sarre, Allemagne
+2 SOUR @SRSRT374@
+2 SOUR @SRSRT544@
+2 SOUR @SRSRMARIA1823@
+2 SOUR @SSW11@
+1 DEAT
+2 DATE 28 JAN 1894
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSRT374@
+2 SOUR @SRSRT544@
+2 SOUR @SRSRMARIA1823@
+2 SOUR @SSW11@
+1 FAMC @F102@
+2 STAT challenged
+1 FAMS @F966101@
+1 NOTE Le livre de Thalexweiler écrit Weiß. Il nomme Johann Peter et Maria Josephine Jager comme parents. Le rattachement de son frère présumé Peter à ce foyer reste à vérifier.
+1 SOUR @SRSRT374@
+1 SOUR @SRSRT544@
+1 SOUR @SRSRMARIA1823@
+1 SOUR @SSW11@
+0 @I966002@ INDI
+1 NAME Johann /ROLLAR/
+2 GIVN Johann
+2 SURN ROLLAR
+1 SEX M
+1 BIRT
+2 DATE 26 DEC 1819
+2 PLAC Thalexweiler, Sarre, Allemagne
+2 SOUR @SRSRT374@
+2 SOUR @SRSRROLLAR@
+1 DEAT
+2 DATE 20 MAY 1893
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSRT374@
+2 SOUR @SRSRROLLAR@
+1 OCCU Tuilier et journalier
+2 SOUR @SRSRT374@
+2 SOUR @SRSRROLLAR@
+1 FAMC @F966102@
+1 FAMS @F966101@
+1 NOTE Rollar ou Rollard. Le foyer 2156 distingue le mariage civil à Eppelborn le 12 janvier 1844 du mariage religieux à Hülzweiler le 24 février.
+1 SOUR @SRSRT374@
+1 SOUR @SRSRROLLAR@
+0 @I966003@ INDI
+1 NAME Nikolaus /ROLLAR/
+2 GIVN Nikolaus
+2 SURN ROLLAR
+1 SEX M
+1 BIRT
+2 DATE 25 MAY 1791
+2 PLAC Thalexweiler, Sarre, Allemagne
+2 SOUR @SRSRT374@
+2 SOUR @SRSRROLLAR@
+1 DEAT
+2 DATE 15 JAN 1854
+2 PLAC Thalexweiler, Sarre, Allemagne
+2 SOUR @SRSRT374@
+2 SOUR @SRSRROLLAR@
+1 OCCU Cultivateur et journalier
+2 SOUR @SRSRT374@
+2 SOUR @SRSRROLLAR@
+1 FAMS @F966102@
+1 NOTE Le foyer 2153 le dit fils de Johann Rollar et Elisabeth Wagner. Sept enfants y figurent.
+1 SOUR @SRSRT374@
+1 SOUR @SRSRROLLAR@
+0 @I966004@ INDI
+1 NAME Apollonia /BRUTSCHER/
+2 GIVN Apollonia
+2 SURN BRUTSCHER
+1 SEX F
+1 BIRT
+2 DATE ABT 1797
+2 PLAC Weiskirchen, Sarre, Allemagne
+2 SOUR @SRSRT374@
+2 SOUR @SRSRROLLAR@
+1 DEAT
+2 DATE 2 DEC 1864
+2 PLAC Thalexweiler, Sarre, Allemagne
+2 SOUR @SRSRT374@
+2 SOUR @SRSRROLLAR@
+1 OCCU Domestique
+2 SOUR @SRSRT374@
+2 SOUR @SRSRROLLAR@
+1 FAMS @F966102@
+1 NOTE La cérémonie religieuse a lieu le 7 janvier 1819 à Thalexweiler. Elle serait la fille de Peter Johann Brutscher et Catharina Muth.
+1 SOUR @SRSRT374@
+1 SOUR @SRSRROLLAR@
+0 @I966005@ INDI
+1 NAME Anna Maria /JÄGER/
+2 GIVN Anna Maria
+2 SURN JÄGER
+1 SEX F
+1 BIRT
+2 DATE 1 NOV 1795
+2 PLAC Blieskastel, Sarre, Allemagne
+2 SOUR @SRSRANNA1795@
+2 SOUR @SRSRB183@
+2 SOUR @SRSRB129@
+2 SOUR @SRSRB124@
+2 SOUR @SRSR410@
+2 SOUR @SRSR411@
+2 SOUR @SSW11@
+1 DEAT
+2 DATE 13 SEP 1868
+2 PLAC Schwalbach, Sarre, Allemagne
+2 SOUR @SRSRANNA1795@
+2 SOUR @SRSRB183@
+2 SOUR @SRSRB129@
+2 SOUR @SRSRB124@
+2 SOUR @SRSR410@
+2 SOUR @SRSR411@
+2 SOUR @SSW11@
+1 FAMC @F205@
+2 STAT challenged
+1 FAMS @F966103@
+1 NOTE Sœur proposée pour Anna Maria Josefine, épouse de Weis. L’index de Bous mentionne aussi une seconde union en 1834 avec Mathias Gärtner.
+1 SOUR @SRSRANNA1795@
+1 SOUR @SRSRB183@
+1 SOUR @SRSRB129@
+1 SOUR @SRSRB124@
+1 SOUR @SRSR410@
+1 SOUR @SRSR411@
+1 SOUR @SSW11@
+0 @I966006@ INDI
+1 NAME Johann Georg /GEBER/
+2 GIVN Johann Georg
+2 SURN GEBER
+1 SEX M
+1 BIRT
+2 DATE 21 APR 1782
+2 PLAC Derlen, Sarre, Allemagne
+2 SOUR @SRSRGEBER@
+2 SOUR @SRSRANNA1795@
+2 SOUR @SRSRB129@
+2 SOUR @SRSRB183@
+1 DEAT
+2 DATE 2 NOV 1827
+2 PLAC Griesborn, Sarre, Allemagne
+2 SOUR @SRSRGEBER@
+2 SOUR @SRSRANNA1795@
+2 SOUR @SRSRB129@
+2 SOUR @SRSRB183@
+1 FAMS @F966103@
+1 NOTE Le même index situe son premier mariage avec Katharina Rupp en 1809 et le second avec Anna Maria Jager en 1826.
+1 SOUR @SRSRGEBER@
+1 SOUR @SRSRANNA1795@
+1 SOUR @SRSRB129@
+1 SOUR @SRSRB183@
+0 @I966007@ INDI
+1 NAME Elisabeth /WEIS/
+2 GIVN Elisabeth
+2 SURN WEIS
+1 SEX F
+1 BIRT
+2 DATE 1821
+2 SOUR @SRSRELI1821@
+2 SOUR @SRSRB503@
+2 SOUR @SRSRB55@
+2 SOUR @SSW11@
+1 FAMC @F102@
+2 STAT challenged
+1 FAMS @F966104@
+1 NOTE L’index de Bous indique Thalexweiler, la généalogie de go2sellef Schwarzenholz. Les deux donnent Sebastian Bommersbach pour époux. La naissance proposée précède de quatre ans le mariage de ses parents présumés. Vérifier la fil
+2 CONC iation dans son acte de mariage.
+1 SOUR @SRSRELI1821@
+1 SOUR @SRSRB503@
+1 SOUR @SRSRB55@
+1 SOUR @SSW11@
+0 @I966008@ INDI
+1 NAME Sebastian /BOMMERSBACH/
+2 GIVN Sebastian
+2 SURN BOMMERSBACH
+1 SEX M
+1 BIRT
+2 DATE 19 OCT 1803
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SRSRBOMMER@
+2 SOUR @SRSRB55@
+2 SOUR @SRSRB503@
+2 SOUR @SRSRELI1821@
+1 DEAT
+2 DATE 10 NOV 1861
+2 PLAC Gravelotte
+2 SOUR @SRSRBOMMER@
+2 SOUR @SRSRB55@
+2 SOUR @SRSRB503@
+2 SOUR @SRSRELI1821@
+1 FAMS @F966104@
+1 NOTE Le relevé de go2sellef donne d’abord Katharina Folz puis Elisabeth Weis pour épouses.
+1 SOUR @SRSRBOMMER@
+1 SOUR @SRSRB55@
+1 SOUR @SRSRB503@
+1 SOUR @SRSRELI1821@
+0 @I902101@ INDI
+1 NAME Madeleine /MULLER/
+2 GIVN Madeleine
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 21 NOV 1842
+2 PLAC Saint-Avold
+2 SOUR @SPMH12@
+2 SOUR @SM7@
+1 DEAT
+2 DATE 23 SEP 1843
+2 PLAC Saint-Avold
+2 SOUR @SPMH12@
+2 SOUR @SM7@
+1 FAMC @F18@
+2 STAT challenged
+1 NOTE Madeleine serait morte en septembre 1843, onze mois avant la naissance de son frère présumé Pierre.
+1 SOUR @SPMH12@
+1 SOUR @SM7@
+0 @I902102@ INDI
+1 NAME Jean /MULLER/
+2 GIVN Jean
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 26 APR 1846
+2 PLAC Saint-Avold
+2 SOUR @SPMH13@
+2 SOUR @SM7@
+1 DEAT
+2 DATE 12 NOV 1846
+2 PLAC Saint-Avold
+2 SOUR @SPMH13@
+2 SOUR @SM7@
+1 FAMC @F18@
+2 STAT challenged
+1 NOTE Le relevé de Saint-Avold lui donne six mois à son décès.
+1 SOUR @SPMH13@
+1 SOUR @SM7@
+0 @I902103@ INDI
+1 NAME Marie Anne /NOUSSE/
+2 GIVN Marie Anne
+2 SURN NOUSSE
+1 SEX F
+1 BIRT
+2 DATE 15 JUL 1815
+2 PLAC Loupershouse
+2 SOUR @SPMH4@
+2 SOUR @SPMH5@
+2 SOUR @SPMH6@
+2 SOUR @SPMH7@
+2 SOUR @SPMH8@
+2 SOUR @SMD11@
+1 FAMC @F902102@
+2 STAT challenged
+1 FAMS @F902101@
+1 NOTE Seconde épouse de François Muller, veuf de Catherine Foltz. Jacobs indique le 1er avril 1878 à Merlebach pour son décès. Gengro reprend pour le décès la date et le lieu des noces de 1850. Le registre de Merlebach reste à vérifie
+2 CONC r.
+1 SOUR @SPMH4@
+1 SOUR @SPMH5@
+1 SOUR @SPMH6@
+1 SOUR @SPMH7@
+1 SOUR @SPMH8@
+1 SOUR @SMD11@
+0 @I902104@ INDI
+1 NAME Jean /NOUSSE/
+2 GIVN Jean
+2 SURN NOUSSE
+1 SEX M
+1 BIRT
+2 DATE 19 APR 1757
+2 PLAC Guebenhouse
+2 SOUR @SPMH7@
+2 SOUR @SPMH9@
+2 SOUR @SPMH10@
+1 DEAT
+2 DATE 21 MAR 1833
+2 PLAC Loupershouse
+2 SOUR @SPMH7@
+2 SOUR @SPMH9@
+2 SOUR @SPMH10@
+1 OCCU Manœuvre et charretier
+2 SOUR @SPMH7@
+2 SOUR @SPMH9@
+2 SOUR @SPMH10@
+1 FAMS @F902102@
+1 NOTE Veuf d’Anne Marie Becker au mariage avec Anne Portha en octobre 1814.
+1 SOUR @SPMH7@
+1 SOUR @SPMH9@
+1 SOUR @SPMH10@
+0 @I902105@ INDI
+1 NAME Anne /PORTHA/
+2 GIVN Anne
+2 SURN PORTHA
+1 SEX F
+1 BIRT
+2 DATE 19 DEC 1779
+2 PLAC Loupershouse
+2 SOUR @SPMH7@
+2 SOUR @SPMH9@
+2 SOUR @SPMH11@
+1 DEAT
+2 DATE 25 FEB 1860
+2 PLAC Folkling
+2 SOUR @SPMH7@
+2 SOUR @SPMH9@
+2 SOUR @SPMH11@
+1 FAMS @F902102@
+1 NOTE Le relevé du mariage emploie la graphie Portha. La filiation de Marie Anne reste à vérifier.
+1 SOUR @SPMH7@
+1 SOUR @SPMH9@
+1 SOUR @SPMH11@
+0 @I902106@ INDI
+1 NAME Magdeleine /MULLER/
+2 GIVN Magdeleine
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 22 JUL 1818
+2 PLAC Saint-Avold
+2 SOUR @SPMH14@
+2 SOUR @SPMH15@
+2 SOUR @SPMH16@
+2 SOUR @SM11@
+1 DEAT
+2 DATE 18 SEP 1898
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH14@
+2 SOUR @SPMH15@
+2 SOUR @SPMH16@
+2 SOUR @SM11@
+1 FAMC @F36@
+2 STAT challenged
+1 FAMS @F902103@
+1 NOTE La transcription de la naissance nomme Pierre, cloutier, et Catherine Mathieu. Les parents auraient donné leur consentement au mariage devant un notaire de Saint-Avold le 18 avril 1843.
+1 SOUR @SPMH14@
+1 SOUR @SPMH15@
+1 SOUR @SPMH16@
+1 SOUR @SM11@
+0 @I902107@ INDI
+1 NAME Bernard /MULLER/
+2 GIVN Bernard
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 29 OCT 1820
+2 PLAC Saint-Avold
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+2 SOUR @SM11@
+1 DEAT
+2 DATE 25 AUG 1898
+2 PLAC Paris
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+2 SOUR @SM11@
+1 OCCU Cloutier
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+2 SOUR @SM11@
+1 FAMC @F36@
+2 STAT challenged
+1 FAMS @F902104@
+1 NOTE Le père et un fils portent le même prénom. Le décès parisien de 1898 est attribué au père, celui de 1891 au fils né en 1858.
+1 SOUR @SPMH17@
+1 SOUR @SPMH18@
+1 SOUR @SM11@
+0 @I902108@ INDI
+1 NAME Marguerite /MULLER/
+2 GIVN Marguerite
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 4 SEP 1822
+2 PLAC Saint-Avold
+2 SOUR @SPMH21@
+2 SOUR @SM11@
+1 FAMC @F36@
+2 STAT challenged
+1 FAMS @F902105@
+1 NOTE Épouse présumée de Jean Besier. Une autre Marguerite naît dans la famille six ans après elle.
+1 SOUR @SPMH21@
+1 SOUR @SM11@
+0 @I902109@ INDI
+1 NAME Gaspard /MULLER/
+2 GIVN Gaspard
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 25 SEP 1824
+2 PLAC Saint-Avold
+2 SOUR @SPMH23@
+2 SOUR @SM11@
+1 DEAT
+2 DATE 11 JUL 1871
+2 PLAC Saint-Avold
+2 SOUR @SPMH23@
+2 SOUR @SM11@
+1 FAMC @F36@
+2 STAT challenged
+1 NOTE Les deux arbres le placent entre Marguerite et Marie Anne.
+1 SOUR @SPMH23@
+1 SOUR @SM11@
+0 @I902110@ INDI
+1 NAME Marie Anne /MULLER/
+2 GIVN Marie Anne
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 18 AUG 1826
+2 PLAC Saint-Avold
+2 SOUR @SPMH24@
+2 SOUR @SPMH25@
+2 SOUR @SM11@
+1 DEAT
+2 DATE 23 APR 1893
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH24@
+2 SOUR @SPMH25@
+2 SOUR @SM11@
+1 FAMC @F36@
+2 STAT challenged
+1 FAMS @F902106@
+1 NOTE Maria Anne chez Roland Berthe. Elle aurait rejoint sa sœur Magdeleine à Henrichemont.
+1 SOUR @SPMH24@
+1 SOUR @SPMH25@
+1 SOUR @SM11@
+0 @I902111@ INDI
+1 NAME Marguerite /MULLER/
+2 GIVN Marguerite
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 4 NOV 1828
+2 PLAC Saint-Avold
+2 SOUR @SPMH27@
+2 SOUR @SM11@
+1 DEAT
+2 DATE 31 OCT 1831
+2 PLAC Saint-Avold
+2 SOUR @SPMH27@
+2 SOUR @SM11@
+1 FAMC @F36@
+2 STAT challenged
+1 NOTE La plus jeune des deux Marguerite serait morte avant ses trois ans.
+1 SOUR @SPMH27@
+1 SOUR @SM11@
+0 @I902112@ INDI
+1 NAME Étienne Félix /GUENIN/
+2 GIVN Étienne Félix
+2 SURN GUENIN
+1 SEX M
+1 BIRT
+2 DATE 21 OCT 1816
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH14@
+2 SOUR @SPMH15@
+2 SOUR @SPMH16@
+1 DEAT
+2 DATE 17 NOV 1882
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH14@
+2 SOUR @SPMH15@
+2 SOUR @SPMH16@
+1 OCCU Voiturier
+2 SOUR @SPMH14@
+2 SOUR @SPMH15@
+2 SOUR @SPMH16@
+1 FAMS @F902103@
+1 NOTE Félix dans les recensements cités par Roland Berthe.
+1 SOUR @SPMH14@
+1 SOUR @SPMH15@
+1 SOUR @SPMH16@
+0 @I902113@ INDI
+1 NAME Marguerite /PRINTZ/
+2 GIVN Marguerite
+2 SURN PRINTZ
+1 SEX F
+1 BIRT
+2 DATE 17 NOV 1834
+2 PLAC Saint-Avold
+2 SOUR @SPMH19@
+2 SOUR @SPMH20@
+1 DEAT
+2 DATE 31 JAN 1891
+2 PLAC Paris
+2 SOUR @SPMH19@
+2 SOUR @SPMH20@
+1 FAMS @F902104@
+1 NOTE Les deux arbres indiquent le 17 novembre 1834 et un mariage à Saint-Avold en 1857.
+1 SOUR @SPMH19@
+1 SOUR @SPMH20@
+0 @I902114@ INDI
+1 NAME Jean /BESIER/
+2 GIVN Jean
+2 SURN BESIER
+1 SEX M
+1 BIRT
+2 DATE 15 JUN 1827
+2 PLAC Saint-Avold
+2 SOUR @SPMH21@
+2 SOUR @SPMH22@
+1 DEAT
+2 DATE 25 JUL 1870
+2 PLAC Saint-Avold
+2 SOUR @SPMH21@
+2 SOUR @SPMH22@
+1 OCCU Maçon
+2 SOUR @SPMH21@
+2 SOUR @SPMH22@
+1 FAMS @F902105@
+1 NOTE Le nom est aussi écrit Bezier. La descendance varie d’un relevé à l’autre.
+1 SOUR @SPMH21@
+1 SOUR @SPMH22@
+0 @I902115@ INDI
+1 NAME Étienne /VIALLARD/
+2 GIVN Étienne
+2 SURN VIALLARD
+1 SEX M
+1 BIRT
+2 DATE 23 OCT 1822
+2 PLAC Saint-Clément, Allier, France
+2 SOUR @SPMH24@
+2 SOUR @SPMH25@
+2 SOUR @SPMH26@
+1 DEAT
+2 DATE 17 JAN 1879
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH24@
+2 SOUR @SPMH25@
+2 SOUR @SPMH26@
+1 FAMS @F902106@
+1 NOTE Également écrit Vialard.
+1 SOUR @SPMH24@
+1 SOUR @SPMH25@
+1 SOUR @SPMH26@
+0 @I902116@ INDI
+1 NAME Pierre Louis /DOR/
+2 GIVN Pierre Louis
+2 SURN DOR
+1 SEX M
+1 BIRT
+2 DATE 25 AUG 1823
+2 PLAC Hestroff
+2 SOUR @SPMH28@
+2 SOUR @SPMH29@
+2 SOUR @SPMH36@
+1 FAMC @F38@
+2 STAT challenged
+1 NOTE L’index de mariage n° 1381416 associe Pierre Louis Dor à Marguerite Osbild et cite Jean Dor et Anne Kieffer comme parents. Le jour de naissance vient de l’arbre de bejoke.
+1 SOUR @SPMH28@
+1 SOUR @SPMH29@
+1 SOUR @SPMH36@
+0 @I902117@ INDI
+1 NAME Jean Jacques /DOR/
+2 GIVN Jean Jacques
+2 SURN DOR
+1 SEX M
+1 BIRT
+2 DATE 8 OCT 1830
+2 PLAC Hestroff
+2 SOUR @SPMH28@
+2 SOUR @SPMH30@
+2 SOUR @SPMH33@
+2 SOUR @SPMH34@
+2 SOUR @SPMH36@
+1 EVEN
+2 TYPE Option pour la nationalité française
+2 DATE 26 APR 1872
+2 PLAC Verdun, Meuse, France
+2 SOUR @SPMH33@
+1 FAMC @F38@
+2 STAT challenged
+1 FAMS @F902107@
+1 NOTE Sa déclaration d’option du 26 avril 1872 à Verdun donne le 8 octobre. L’arbre de bejoke donne le 7. Barbe Gusse le nomme comme mari. La filiation, absente des options, reste à vérifier.
+1 SOUR @SPMH28@
+1 SOUR @SPMH30@
+1 SOUR @SPMH33@
+1 SOUR @SPMH34@
+1 SOUR @SPMH36@
+0 @I902118@ INDI
+1 NAME Jean Pierre /DOR/
+2 GIVN Jean Pierre
+2 SURN DOR
+1 SEX M
+1 BIRT
+2 DATE 4 MAR 1833
+2 PLAC Hestroff
+2 SOUR @SPMH28@
+2 SOUR @SPMH31@
+2 SOUR @SPMH36@
+1 FAMC @F38@
+2 STAT challenged
+1 NOTE L’index des naissances n° 7085987 réunit Jean Pierre Dor et le couple Dor et Kieffer. La date vient de bejoke.
+1 SOUR @SPMH28@
+1 SOUR @SPMH31@
+1 SOUR @SPMH36@
+0 @I902119@ INDI
+1 NAME François /DOR/
+2 GIVN François
+2 SURN DOR
+1 SEX M
+1 BIRT
+2 DATE 1 APR 1835
+2 PLAC Hestroff
+2 SOUR @SPMH28@
+2 SOUR @SPMH32@
+2 SOUR @SPMH35@
+2 SOUR @SPMH36@
+1 OCCU Cocher à Paris en 1872
+2 SOUR @SPMH28@
+2 SOUR @SPMH32@
+2 SOUR @SPMH35@
+2 SOUR @SPMH36@
+1 EVEN
+2 TYPE Option pour la nationalité française
+2 DATE 1 JUL 1872
+2 PLAC Paris 9ᵉ, France
+2 SOUR @SPMH35@
+1 FAMC @F38@
+2 STAT challenged
+1 NOTE Le 1er juillet 1872, il déclare dans le 9ᵉ arrondissement de Paris habiter au 13 rue Duperré. Son option confirme le jour et le lieu de naissance donnés par bejoke.
+1 SOUR @SPMH28@
+1 SOUR @SPMH32@
+1 SOUR @SPMH35@
+1 SOUR @SPMH36@
+0 @I902120@ INDI
+1 NAME Barbe /GUSSE/
+2 GIVN Barbe
+2 SURN GUSSE
+1 SEX F
+1 BIRT
+2 DATE 1835
+2 PLAC Metz
+2 SOUR @SPMH34@
+2 SOUR @SPMH33@
+1 EVEN
+2 TYPE Option pour la nationalité française
+2 DATE 26 APR 1872
+2 PLAC Verdun, Meuse, France
+2 SOUR @SPMH34@
+1 FAMS @F902107@
+1 NOTE Le 26 avril 1872 à Verdun, Barbe déclare être née à Metz. La fiche semble porter le 5 février, l’index donne le 5 mars. La naissance reste à vérifier. Son mari Jean Jacques Dor l’assiste et signe aussi sa déclaration.
+1 SOUR @SPMH34@
+1 SOUR @SPMH33@
+0 @I902121@ INDI
+1 NAME Ludwig /PIEPER/
+2 GIVN Ludwig
+2 SURN PIEPER
+1 SEX M
+1 BIRT
+2 DATE 12 FEB 1856
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SPMH45@
+2 SOUR @SPMH46@
+2 SOUR @SPMH48@
+1 DEAT
+2 DATE 12 JAN 1938
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SPMH45@
+2 SOUR @SPMH46@
+2 SOUR @SPMH48@
+1 OCCU Commerçant
+2 SOUR @SPMH45@
+2 SOUR @SPMH46@
+2 SOUR @SPMH48@
+1 FAMC @F8@
+2 STAT challenged
+1 FAMS @F902108@
+1 NOTE Louis en français. La maison de Sarrelouis donne le nom de Ludwig Pieper et la date de 1885. Le rattachement à la fratrie d’Auguste est proposé par sichel57 et reste à vérifier sur acte.
+1 SOUR @SPMH45@
+1 SOUR @SPMH46@
+1 SOUR @SPMH48@
+0 @I902122@ INDI
+1 NAME Johanna /FUHRMANN/
+2 GIVN Johanna
+2 SURN FUHRMANN
+1 SEX F
+1 BIRT
+2 DATE 1861
+2 SOUR @SPMH46@
+2 SOUR @SPMH47@
+1 FAMS @F902108@
+1 NOTE L’arbre de sichel57 la donne pour épouse de Ludwig en 1882. Lieu du mariage à retrouver.
+1 SOUR @SPMH46@
+1 SOUR @SPMH47@
+0 @I902123@ INDI
+1 NAME Anne Élisabeth /MATHIEU/
+2 GIVN Anne Élisabeth
+2 SURN MATHIEU
+1 SEX F
+1 BIRT
+2 DATE 3 JAN 1775
+2 PLAC Saint-Avold
+2 SOUR @SPMH51@
+2 SOUR @SPMH38@
+2 SOUR @SPMH39@
+1 FAMC @F73@
+2 STAT challenged
+1 NOTE Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.
+1 SOUR @SPMH51@
+1 SOUR @SPMH38@
+1 SOUR @SPMH39@
+0 @I902124@ INDI
+1 NAME Apolline /MATHIEU/
+2 GIVN Apolline
+2 SURN MATHIEU
+1 SEX F
+1 BIRT
+2 DATE 10 JAN 1777
+2 PLAC Saint-Avold
+2 SOUR @SPMH52@
+2 SOUR @SPMH38@
+2 SOUR @SPMH39@
+1 DEAT
+2 DATE 19 MAR 1814
+2 PLAC Saint-Avold
+2 SOUR @SPMH52@
+2 SOUR @SPMH38@
+2 SOUR @SPMH39@
+1 FAMC @F73@
+2 STAT challenged
+1 NOTE Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.
+1 SOUR @SPMH52@
+1 SOUR @SPMH38@
+1 SOUR @SPMH39@
+0 @I902125@ INDI
+1 NAME Christian /MATHIEU/
+2 GIVN Christian
+2 SURN MATHIEU
+1 SEX M
+1 BIRT
+2 DATE 9 MAR 1779
+2 PLAC Saint-Avold
+2 SOUR @SPMH53@
+2 SOUR @SPMH38@
+2 SOUR @SPMH39@
+1 DEAT
+2 DATE 3 FEB 1788
+2 PLAC Saint-Avold
+2 SOUR @SPMH53@
+2 SOUR @SPMH38@
+2 SOUR @SPMH39@
+1 FAMC @F73@
+2 STAT challenged
+1 NOTE Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.
+1 SOUR @SPMH53@
+1 SOUR @SPMH38@
+1 SOUR @SPMH39@
+0 @I902126@ INDI
+1 NAME Joseph /MATHIEU/
+2 GIVN Joseph
+2 SURN MATHIEU
+1 SEX M
+1 BIRT
+2 DATE 30 JUN 1781
+2 PLAC Saint-Avold
+2 SOUR @SPMH54@
+2 SOUR @SPMH38@
+2 SOUR @SPMH39@
+1 FAMC @F73@
+2 STAT challenged
+1 NOTE Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.
+1 SOUR @SPMH54@
+1 SOUR @SPMH38@
+1 SOUR @SPMH39@
+0 @I902127@ INDI
+1 NAME Anne Marie /MATHIEU/
+2 GIVN Anne Marie
+2 SURN MATHIEU
+1 SEX F
+1 BIRT
+2 DATE 31 AUG 1783
+2 PLAC Saint-Avold
+2 SOUR @SPMH55@
+2 SOUR @SPMH38@
+2 SOUR @SPMH39@
+1 DEAT
+2 DATE 30 JUL 1784
+2 PLAC Saint-Avold
+2 SOUR @SPMH55@
+2 SOUR @SPMH38@
+2 SOUR @SPMH39@
+1 FAMC @F73@
+2 STAT challenged
+1 NOTE Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.
+1 SOUR @SPMH55@
+1 SOUR @SPMH38@
+1 SOUR @SPMH39@
+0 @I902128@ INDI
+1 NAME Jean Philippe /MATHIEU/
+2 GIVN Jean Philippe
+2 SURN MATHIEU
+1 SEX M
+1 BIRT
+2 DATE 4 JUN 1785
+2 PLAC Saint-Avold
+2 SOUR @SPMH56@
+2 SOUR @SPMH38@
+2 SOUR @SPMH39@
+1 DEAT
+2 DATE 2 JUL 1788
+2 PLAC Saint-Avold
+2 SOUR @SPMH56@
+2 SOUR @SPMH38@
+2 SOUR @SPMH39@
+1 FAMC @F73@
+2 STAT challenged
+1 NOTE Filiation proposée par la reconstitution de Saint-Avold citée par Édouard Jacobs.
+1 SOUR @SPMH56@
+1 SOUR @SPMH38@
+1 SOUR @SPMH39@
+0 @I902129@ INDI
+1 NAME Marie Anne Isabelle /GUENIN/
+2 GIVN Marie Anne Isabelle
+2 SURN GUENIN
+1 SEX F
+1 BIRT
+2 DATE 22 FEB 1848
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH57@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 FAMC @F902103@
+2 STAT challenged
+1 NOTE Maria dans le relevé du recensement de 1856.
+1 SOUR @SPMH57@
+1 SOUR @SPMH14@
+1 SOUR @SPMH16@
+0 @I902130@ INDI
+1 NAME Catherine Émilienne /GUENIN/
+2 GIVN Catherine Émilienne
+2 SURN GUENIN
+1 SEX F
+1 BIRT
+2 DATE 12 FEB 1850
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH58@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 DEAT
+2 DATE 5 MAR 1916
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH58@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 FAMC @F902103@
+2 STAT challenged
+1 NOTE Émilienne dans le relevé du recensement de 1856.
+1 SOUR @SPMH58@
+1 SOUR @SPMH14@
+1 SOUR @SPMH16@
+0 @I902131@ INDI
+1 NAME Pauline /GUENIN/
+2 GIVN Pauline
+2 SURN GUENIN
+1 SEX F
+1 BIRT
+2 DATE 22 JUN 1852
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH59@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 OCCU Chemisière
+2 SOUR @SPMH59@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 FAMC @F902103@
+2 STAT challenged
+1 NOTE Pauline figure dans le relevé du recensement de 1856.
+1 SOUR @SPMH59@
+1 SOUR @SPMH14@
+1 SOUR @SPMH16@
+0 @I902132@ INDI
+1 NAME Madeleine Armanda /GUENIN/
+2 GIVN Madeleine Armanda
+2 SURN GUENIN
+1 SEX F
+1 BIRT
+2 DATE 18 NOV 1854
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH60@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 DEAT
+2 DATE 28 NOV 1858
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH60@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 FAMC @F902103@
+2 STAT challenged
+1 NOTE Amanda dans le relevé du recensement de 1856.
+1 SOUR @SPMH60@
+1 SOUR @SPMH14@
+1 SOUR @SPMH16@
+0 @I902133@ INDI
+1 NAME Étienne Athanase Désiré /GUENIN/
+2 GIVN Étienne Athanase Désiré
+2 SURN GUENIN
+1 SEX M
+1 BIRT
+2 DATE 29 DEC 1857
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH61@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 DEAT
+2 DATE 28 OCT 1894
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH61@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 OCCU Tonnelier
+2 SOUR @SPMH61@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 FAMC @F902103@
+2 STAT challenged
+1 NOTE Le prénom Athanase est aussi transcrit Anasthase.
+1 SOUR @SPMH61@
+1 SOUR @SPMH14@
+1 SOUR @SPMH16@
+0 @I902134@ INDI
+1 NAME Félicité Rosalie /GUENIN/
+2 GIVN Félicité Rosalie
+2 SURN GUENIN
+1 SEX F
+1 BIRT
+2 DATE 24 FEB 1860
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH62@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 DEAT
+2 DATE 9 JUL 1935
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH62@
+2 SOUR @SPMH14@
+2 SOUR @SPMH16@
+1 FAMC @F902103@
+2 STAT challenged
+1 NOTE Rose dans le relevé du recensement de 1861.
+1 SOUR @SPMH62@
+1 SOUR @SPMH14@
+1 SOUR @SPMH16@
+0 @I902135@ INDI
+1 NAME Marguerite /MULLER/
+2 GIVN Marguerite
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 3 APR 1857
+2 PLAC Saint-Avold
+2 SOUR @SPMH63@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 FAMC @F902104@
+2 STAT challenged
+1 NOTE L’aînée des deux Marguerite. La seconde naît en 1874.
+1 SOUR @SPMH63@
+1 SOUR @SPMH17@
+1 SOUR @SPMH18@
+0 @I902136@ INDI
+1 NAME Bernard /MULLER/
+2 GIVN Bernard
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 18 DEC 1858
+2 PLAC Saint-Avold
+2 SOUR @SPMH64@
+2 SOUR @SPMH17@
+2 SOUR @SPMH50@
+1 DEAT
+2 DATE 24 DEC 1891
+2 PLAC Paris
+2 SOUR @SPMH64@
+2 SOUR @SPMH17@
+2 SOUR @SPMH50@
+1 FAMC @F902104@
+2 STAT challenged
+1 NOTE Son décès à Paris précède de sept ans celui de son père, lui aussi prénommé Bernard.
+1 SOUR @SPMH64@
+1 SOUR @SPMH17@
+1 SOUR @SPMH50@
+0 @I902137@ INDI
+1 NAME Pierre /MULLER/
+2 GIVN Pierre
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 11 APR 1861
+2 PLAC Saint-Avold
+2 SOUR @SPMH65@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 FAMC @F902104@
+2 STAT challenged
+1 NOTE Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.
+1 SOUR @SPMH65@
+1 SOUR @SPMH17@
+1 SOUR @SPMH18@
+0 @I902138@ INDI
+1 NAME Anne /MULLER/
+2 GIVN Anne
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 20 MAY 1863
+2 PLAC Saint-Avold
+2 SOUR @SPMH66@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 FAMC @F902104@
+2 STAT challenged
+1 NOTE Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.
+1 SOUR @SPMH66@
+1 SOUR @SPMH17@
+1 SOUR @SPMH18@
+0 @I902139@ INDI
+1 NAME Jean /MULLER/
+2 GIVN Jean
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 6 JUL 1865
+2 PLAC Saint-Avold
+2 SOUR @SPMH67@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 FAMC @F902104@
+2 STAT challenged
+1 NOTE Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.
+1 SOUR @SPMH67@
+1 SOUR @SPMH17@
+1 SOUR @SPMH18@
+0 @I902140@ INDI
+1 NAME Marie Anne /MULLER/
+2 GIVN Marie Anne
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 24 MAR 1867
+2 PLAC Saint-Avold
+2 SOUR @SPMH68@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 DEAT
+2 DATE 12 JAN 1871
+2 PLAC Saint-Avold
+2 SOUR @SPMH68@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 FAMC @F902104@
+2 STAT challenged
+1 NOTE Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.
+1 SOUR @SPMH68@
+1 SOUR @SPMH17@
+1 SOUR @SPMH18@
+0 @I902141@ INDI
+1 NAME Henry /MULLER/
+2 GIVN Henry
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 13 JAN 1870
+2 PLAC Saint-Avold
+2 SOUR @SPMH69@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 DEAT
+2 DATE 30 NOV 1870
+2 PLAC Saint-Avold
+2 SOUR @SPMH69@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 FAMC @F902104@
+2 STAT challenged
+1 NOTE Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.
+1 SOUR @SPMH69@
+1 SOUR @SPMH17@
+1 SOUR @SPMH18@
+0 @I902142@ INDI
+1 NAME Marie /MULLER/
+2 GIVN Marie
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 23 JAN 1873
+2 PLAC Saint-Avold
+2 SOUR @SPMH70@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 DEAT
+2 DATE 23 JAN 1873
+2 PLAC Saint-Avold
+2 SOUR @SPMH70@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 FAMC @F902104@
+2 STAT challenged
+1 NOTE Selon Jacobs, cette première Marie naît et meurt le même jour.
+1 SOUR @SPMH70@
+1 SOUR @SPMH17@
+1 SOUR @SPMH18@
+0 @I902143@ INDI
+1 NAME Marguerite /MULLER/
+2 GIVN Marguerite
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 13 JAN 1874
+2 PLAC Saint-Avold
+2 SOUR @SPMH71@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 FAMC @F902104@
+2 STAT challenged
+1 NOTE La seconde Marguerite de la fratrie.
+1 SOUR @SPMH71@
+1 SOUR @SPMH17@
+1 SOUR @SPMH18@
+0 @I902144@ INDI
+1 NAME Marie /MULLER/
+2 GIVN Marie
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 10 JUN 1876
+2 PLAC Saint-Avold
+2 SOUR @SPMH72@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 DEAT
+2 DATE 16 AUG 1879
+2 PLAC Saint-Avold
+2 SOUR @SPMH72@
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+1 FAMC @F902104@
+2 STAT challenged
+1 NOTE Seconde Marie, trois ans après celle de 1873.
+1 SOUR @SPMH72@
+1 SOUR @SPMH17@
+1 SOUR @SPMH18@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -35220,16 +38334,32 @@
 1 HUSB @I960045@
 1 WIFE @I960046@
 1 CHIL @I960043@
+1 MARR
+2 DATE 16 APR 1857
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT639@
+2 SOUR @SCF38@
+2 SOUR @SCF37@
+1 SOUR @SRZT639@
 1 SOUR @SCF38@
 1 SOUR @SCF37@
 0 @F960016@ FAM
 1 HUSB @I960047@
 1 WIFE @I960048@
 1 CHIL @I960046@
+1 CHIL @I967037@
+1 CHIL @I967039@
 1 MARR
 2 DATE 10 JUL 1817
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT265@
 2 SOUR @SCF37@
+2 SOUR @SRZH26@
+2 SOUR @SRZH27@
+1 SOUR @SRZT265@
 1 SOUR @SCF37@
+1 SOUR @SRZH26@
+1 SOUR @SRZH27@
 0 @F960017@ FAM
 1 HUSB @I960059@
 1 WIFE @I960058@
@@ -35248,13 +38378,16 @@
 1 HUSB @I960060@
 1 WIFE @I960061@
 1 CHIL @I960044@
+1 CHIL @I967034@
 1 MARR
-2 DATE 20 AUG 1857
+2 DATE AUG 1857
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF39@
 2 SOUR @SCF43@
+2 SOUR @SRZT669@
 1 SOUR @SCF39@
 1 SOUR @SCF43@
+1 SOUR @SRZT669@
 0 @F960019@ FAM
 1 HUSB @I960074@
 1 WIFE @I960072@
@@ -35326,6 +38459,12 @@
 1 HUSB @I960084@
 1 WIFE @I960085@
 1 CHIL @I960075@
+1 MARR
+2 DATE 26 NOV 1894
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT1005@
+2 SOUR @SCF58@
+1 SOUR @SRZT1005@
 1 SOUR @SCF58@
 0 @F960024@ FAM
 1 HUSB @I960086@
@@ -36722,6 +39861,375 @@
 2 PLAC Falck
 2 SOUR @SFK3@
 1 SOUR @SFK3@
+0 @F967501@ FAM
+1 HUSB @I967001@
+1 WIFE @I967002@
+1 CHIL @I967003@
+1 SOUR @SRZH1@
+1 SOUR @SRZH19@
+1 SOUR @SRZH18@
+0 @F967502@ FAM
+1 HUSB @I967003@
+1 WIFE @I967004@
+1 MARR
+2 DATE 9 MAY 1825
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT361@
+2 SOUR @SH8@
+2 SOUR @SRZH18@
+1 SOUR @SRZT361@
+1 SOUR @SH8@
+1 SOUR @SRZH18@
+0 @F967503@ FAM
+1 HUSB @I120@
+1 WIFE @I967005@
+1 NOTE Le relevé donne les deux époux. Vérifier si Pierre est le veuf de Madeleine Frison avant de réunir les deux foyers.
+1 CHIL @I967006@
+1 CHIL @I967007@
+1 CHIL @I967008@
+1 CHIL @I967009@
+1 MARR
+2 DATE 27 JAN 1814
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT264@
+2 SOUR @SRZH17@
+2 SOUR @SRZH37@
+1 SOUR @SRZT264@
+1 SOUR @SRZH17@
+1 SOUR @SRZH37@
+0 @F967504@ FAM
+1 HUSB @I967010@
+1 WIFE @I967009@
+1 MARR
+2 DATE 27 AUG 1850
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT581@
+2 SOUR @SRZH11@
+1 SOUR @SRZT581@
+1 SOUR @SRZH11@
+0 @F967505@ FAM
+1 HUSB @I967011@
+1 WIFE @I967012@
+1 MARR
+2 DATE 5 MAY 1828
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT364@
+2 SOUR @SRZH6@
+2 SOUR @SRZH21@
+1 SOUR @SRZT364@
+1 SOUR @SRZH6@
+1 SOUR @SRZH21@
+0 @F967506@ FAM
+1 HUSB @I967013@
+1 WIFE @I967014@
+1 MARR
+2 DATE 12 DEC 1833
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT468@
+2 SOUR @SRZH7@
+1 SOUR @SRZT468@
+1 SOUR @SRZH7@
+0 @F967507@ FAM
+1 HUSB @I967017@
+1 WIFE @I967015@
+1 MARR
+2 DATE 18 FEB 1829
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT375@
+2 SOUR @SRZH8@
+2 SOUR @SRZH20@
+1 SOUR @SRZT375@
+1 SOUR @SRZH8@
+1 SOUR @SRZH20@
+0 @F967508@ FAM
+1 HUSB @I967019@
+1 WIFE @I967020@
+1 CHIL @I967017@
+1 CHIL @I967018@
+1 MARR
+2 DATE 9 FEB 1803
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT163@
+2 SOUR @SRZH23@
+2 SOUR @SRZH24@
+1 SOUR @SRZT163@
+1 SOUR @SRZH23@
+1 SOUR @SRZH24@
+0 @F967509@ FAM
+1 HUSB @I967016@
+1 WIFE @I967018@
+1 MARR
+2 DATE 10 JAN 1837
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT470@
+2 SOUR @SRZH9@
+2 SOUR @SRZH22@
+1 SOUR @SRZT470@
+1 SOUR @SRZH9@
+1 SOUR @SRZH22@
+0 @F967510@ FAM
+1 HUSB @I967022@
+1 WIFE @I967021@
+1 MARR
+2 DATE 29 MAY 1852
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT540@
+2 SOUR @SRZH3@
+2 SOUR @SH8@
+1 SOUR @SRZT540@
+1 SOUR @SRZH3@
+1 SOUR @SH8@
+0 @F967511@ FAM
+1 HUSB @I967024@
+1 WIFE @I967023@
+1 MARR
+2 DATE 28 MAY 1858
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT699@
+2 SOUR @SRZH4@
+2 SOUR @SH8@
+1 SOUR @SRZT699@
+1 SOUR @SRZH4@
+1 SOUR @SH8@
+0 @F967512@ FAM
+1 HUSB @I967025@
+1 WIFE @I967026@
+1 MARR
+2 DATE 5 APR 1866
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT758@
+2 SOUR @SRZH5@
+2 SOUR @SH8@
+1 SOUR @SRZT758@
+1 SOUR @SRZH5@
+1 SOUR @SH8@
+0 @F967513@ FAM
+1 HUSB @I967027@
+1 WIFE @I967028@
+1 MARR
+2 DATE 2 OCT 1872
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT760@
+2 SOUR @SRZH35@
+2 SOUR @SH8@
+1 SOUR @SRZT760@
+1 SOUR @SRZH35@
+1 SOUR @SH8@
+0 @F967514@ FAM
+1 HUSB @I967032@
+1 WIFE @I967033@
+1 CHIL @I960060@
+1 MARR
+2 DATE 15 JAN 1819
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT268@
+2 SOUR @SRZH31@
+2 SOUR @SRZH32@
+1 SOUR @SRZT268@
+1 SOUR @SRZH31@
+1 SOUR @SRZH32@
+0 @F967515@ FAM
+1 HUSB @I967035@
+1 WIFE @I967036@
+1 CHIL @I960047@
+1 SOUR @SRZH26@
+1 SOUR @SRZH28@
+0 @F967516@ FAM
+1 HUSB @I967038@
+1 WIFE @I967037@
+1 MARR
+2 DATE 27 NOV 1842
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT421@
+2 SOUR @SCF37@
+1 SOUR @SRZT421@
+1 SOUR @SCF37@
+0 @F967517@ FAM
+1 HUSB @I967040@
+1 WIFE @I967039@
+1 MARR
+2 DATE 27 NOV 1850
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT558@
+2 SOUR @SCF37@
+1 SOUR @SRZT558@
+1 SOUR @SCF37@
+0 @F967518@ FAM
+1 HUSB @I967049@
+1 WIFE @I967050@
+1 MARR
+2 DATE 28 JUL 1809
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH18@
+2 SOUR @SRZT195@
+1 SOUR @SCH18@
+1 SOUR @SRZT195@
+0 @F967519@ FAM
+1 HUSB @I967030@
+1 WIFE @I967029@
+1 MARR
+2 DATE 29 JAN 1843
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT560@
+2 SOUR @SCH15@
+1 SOUR @SRZT560@
+1 SOUR @SCH15@
+0 @F966101@ FAM
+1 HUSB @I966002@
+1 WIFE @I966001@
+1 MARR
+2 DATE 12 JAN 1844
+2 PLAC Eppelborn, Sarre, Allemagne
+2 SOUR @SRSRT374@
+2 SOUR @SRSRROLLAR@
+2 SOUR @SRSRMARIA1823@
+1 SOUR @SRSRT374@
+1 SOUR @SRSRROLLAR@
+1 SOUR @SRSRMARIA1823@
+0 @F966102@ FAM
+1 HUSB @I966003@
+1 WIFE @I966004@
+1 CHIL @I966002@
+1 MARR
+2 DATE 31 DEC 1818
+2 PLAC Eppelborn, Sarre, Allemagne
+2 SOUR @SRSRT374@
+1 SOUR @SRSRT374@
+0 @F966103@ FAM
+1 HUSB @I966006@
+1 WIFE @I966005@
+1 MARR
+2 DATE 23 MAY 1826
+2 PLAC Bous, Sarre, Allemagne
+2 SOUR @SRSRGEBER@
+2 SOUR @SRSRANNA1795@
+2 SOUR @SRSRB129@
+2 SOUR @SRSRB183@
+1 SOUR @SRSRGEBER@
+1 SOUR @SRSRANNA1795@
+1 SOUR @SRSRB129@
+1 SOUR @SRSRB183@
+0 @F966104@ FAM
+1 HUSB @I966008@
+1 WIFE @I966007@
+1 MARR
+2 DATE 28 JUL 1841
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SRSRBOMMER@
+2 SOUR @SRSRELI1821@
+2 SOUR @SRSRB55@
+2 SOUR @SRSRB503@
+1 SOUR @SRSRBOMMER@
+1 SOUR @SRSRELI1821@
+1 SOUR @SRSRB55@
+1 SOUR @SRSRB503@
+0 @F902101@ FAM
+1 HUSB @I36@
+1 WIFE @I902103@
+1 MARR
+2 DATE 7 JAN 1850
+2 PLAC Loupershouse
+2 SOUR @SPMH4@
+2 SOUR @SPMH5@
+2 SOUR @SPMH6@
+2 SOUR @SM7@
+1 SOUR @SPMH4@
+1 SOUR @SPMH5@
+1 SOUR @SPMH6@
+1 SOUR @SM7@
+0 @F902102@ FAM
+1 HUSB @I902104@
+1 WIFE @I902105@
+1 CHIL @I902103@
+1 MARR
+2 DATE 3 OCT 1814
+2 PLAC Loupershouse
+2 SOUR @SPMH9@
+2 SOUR @SPMH10@
+2 SOUR @SPMH11@
+1 SOUR @SPMH9@
+1 SOUR @SPMH10@
+1 SOUR @SPMH11@
+0 @F902103@ FAM
+1 HUSB @I902112@
+1 WIFE @I902106@
+1 CHIL @I902129@
+1 CHIL @I902130@
+1 CHIL @I902131@
+1 CHIL @I902132@
+1 CHIL @I902133@
+1 CHIL @I902134@
+1 MARR
+2 DATE 2 MAY 1843
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH14@
+2 SOUR @SPMH15@
+2 SOUR @SPMH16@
+1 SOUR @SPMH14@
+1 SOUR @SPMH15@
+1 SOUR @SPMH16@
+0 @F902104@ FAM
+1 HUSB @I902107@
+1 WIFE @I902113@
+1 CHIL @I902135@
+1 CHIL @I902136@
+1 CHIL @I902137@
+1 CHIL @I902138@
+1 CHIL @I902139@
+1 CHIL @I902140@
+1 CHIL @I902141@
+1 CHIL @I902142@
+1 CHIL @I902143@
+1 CHIL @I902144@
+1 MARR
+2 DATE 27 JAN 1857
+2 PLAC Saint-Avold
+2 SOUR @SPMH17@
+2 SOUR @SPMH18@
+2 SOUR @SPMH19@
+1 SOUR @SPMH17@
+1 SOUR @SPMH18@
+1 SOUR @SPMH19@
+0 @F902105@ FAM
+1 HUSB @I902114@
+1 WIFE @I902108@
+1 MARR
+2 DATE 15 NOV 1854
+2 PLAC Saint-Avold
+2 SOUR @SPMH21@
+2 SOUR @SPMH22@
+1 SOUR @SPMH21@
+1 SOUR @SPMH22@
+0 @F902106@ FAM
+1 HUSB @I902115@
+1 WIFE @I902110@
+1 MARR
+2 DATE 23 FEB 1856
+2 PLAC Henrichemont, Cher, France
+2 SOUR @SPMH24@
+2 SOUR @SPMH25@
+2 SOUR @SPMH26@
+1 SOUR @SPMH24@
+1 SOUR @SPMH25@
+1 SOUR @SPMH26@
+0 @F902107@ FAM
+1 HUSB @I902117@
+1 WIFE @I902120@
+1 MARR
+2 DATE BEF 27 APR 1872
+2 SOUR @SPMH33@
+2 SOUR @SPMH34@
+1 SOUR @SPMH33@
+1 SOUR @SPMH34@
+0 @F902108@ FAM
+1 HUSB @I902121@
+1 WIFE @I902122@
+1 MARR
+2 DATE 1882
+2 SOUR @SPMH46@
+2 SOUR @SPMH47@
+1 SOUR @SPMH46@
+1 SOUR @SPMH47@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -36933,12 +40441,16 @@
 0 @F8@ FAM
 1 HUSB @I16@
 1 WIFE @I17@
+1 CHIL @I902121@
 1 CHIL @I8@
 1 MARR
 2 DATE 8 JAN 1852
 2 SOUR @SP1@
+1 SOUR @SPMH45@
+1 SOUR @SPMH46@
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SPMH49@
 0 @F9@ FAM
 1 HUSB @I18@
 1 WIFE @I19@
@@ -37236,6 +40748,13 @@
 0 @F15@ FAM
 1 HUSB @I30@
 1 WIFE @I31@
+1 CHIL @I967041@
+1 CHIL @I967042@
+1 CHIL @I967043@
+1 CHIL @I967044@
+1 CHIL @I967045@
+1 CHIL @I967046@
+1 CHIL @I967047@
 1 CHIL @I920006@
 1 CHIL @I920007@
 1 CHIL @I15@
@@ -37259,6 +40778,11 @@
 1 SOUR @SH10@
 1 SOUR @SH11@
 1 SOUR @SH6@
+1 SOUR @SRZH38@
+1 SOUR @SRZT540@
+1 SOUR @SRZT699@
+1 SOUR @SRZT758@
+1 SOUR @SRZT760@
 1 SOUR @SCH11@
 1 SOUR @SCH12@
 1 SOUR @SH3@
@@ -37275,31 +40799,37 @@
 1 SOUR @SP2@
 1 SOUR @SP7@
 1 SOUR @SP11@
-1 SOUR @SSW2@
-1 SOUR @SSW6@
-1 SOUR @SSW7@
-1 SOUR @SSW9@
 0 @F17@ FAM
 1 HUSB @I34@
 1 WIFE @I35@
 1 CHIL @I17@
 1 SOUR @SP1@
 1 SOUR @SP15@
-1 SOUR @SSW5@
 0 @F18@ FAM
 1 HUSB @I36@
 1 WIFE @I37@
+1 CHIL @I902101@
+1 CHIL @I902102@
 1 CHIL @I18@
 1 MARR
 2 DATE 27 APR 1842
 2 PLAC Saint-Avold
 2 SOUR @SM7@
+2 SOUR @SPMH4@
+2 SOUR @SPMH5@
+1 SOUR @SPMH4@
+1 SOUR @SPMH5@
+1 SOUR @SPMH6@
+1 SOUR @SPMH12@
+1 SOUR @SPMH13@
 1 SOUR @SMD2@
 1 SOUR @SLEX2@
 1 SOUR @SMD11@
 1 SOUR @SE@
 1 SOUR @SM7@
 1 SOUR @SM11@
+1 SOUR @SSAVM2@
+1 SOUR @SSAVM3@
 1 SOUR @SM8@
 1 SOUR @SM13@
 0 @F19@ FAM
@@ -37310,6 +40840,12 @@
 2 DATE 3 APR 1845
 2 PLAC Hestroff
 2 SOUR @SM9@
+1 SOUR @SPMH30@
+1 SOUR @SPMH33@
+1 SOUR @SPMH34@
+1 SOUR @SPMH37@
+1 SOUR @SPMH28@
+1 SOUR @SPMH36@
 1 SOUR @SMD12@
 1 SOUR @SMD8@
 1 SOUR @SMD7@
@@ -37536,6 +41072,10 @@
 0 @F30@ FAM
 1 HUSB @I60@
 1 WIFE @I61@
+1 CHIL @I967021@
+1 CHIL @I967023@
+1 CHIL @I967025@
+1 CHIL @I967027@
 1 CHIL @I30@
 1 MARR
 2 DATE 10 JAN 1827
@@ -37549,11 +41089,21 @@
 1 SOUR @SH6@
 1 SOUR @SH8@
 1 SOUR @SH11@
+1 SOUR @SRZT32@
+1 SOUR @SRZH37@
+1 SOUR @SRZH38@
+1 SOUR @SRZH1@
+1 SOUR @SRZH18@
+1 SOUR @SRZT361@
 1 SOUR @SCH20@
 1 SOUR @SCH21@
 1 SOUR @SH5@
 1 SOUR @SH17@
 1 SOUR @SH7@
+1 SOUR @SRZT540@
+1 SOUR @SRZT699@
+1 SOUR @SRZT758@
+1 SOUR @SRZT760@
 0 @F31@ FAM
 1 HUSB @I62@
 1 WIFE @I63@
@@ -37570,6 +41120,8 @@
 1 SOUR @SCH13@
 1 SOUR @SCH16@
 1 SOUR @SCH17@
+1 SOUR @SRZT159@
+1 SOUR @SRZT560@
 0 @F32@ FAM
 1 HUSB @I64@
 1 WIFE @I65@
@@ -37580,8 +41132,6 @@
 1 SOUR @SP12@
 1 SOUR @SP13@
 1 SOUR @SP14@
-1 SOUR @SSW8@
-1 SOUR @SSW9@
 0 @F33@ FAM
 1 HUSB @I66@
 1 WIFE @I67@
@@ -37598,15 +41148,33 @@
 0 @F36@ FAM
 1 HUSB @I72@
 1 WIFE @I73@
+1 CHIL @I902106@
+1 CHIL @I902107@
+1 CHIL @I902108@
+1 CHIL @I902109@
+1 CHIL @I902110@
+1 CHIL @I902111@
 1 CHIL @I36@
 1 MARR
 2 DATE 29 APR 1815
 2 PLAC Saint-Avold
 2 SOUR @SM11@
+2 SOUR @SPMH3@
+2 SOUR @SSAVM2@
+2 SOUR @SSAVM3@
+2 NOTE La date et les noms des époux concordent dans les généalogies. Vérifier la filiation de Pierre dans l’acte de mariage et la comparer au matricule 5 116.
+1 SOUR @SPMH1@
+1 SOUR @SPMH2@
+1 SOUR @SPMH3@
 1 SOUR @SMD11@
 1 SOUR @SLEX2@
 1 SOUR @SE@
 1 SOUR @SM11@
+1 SOUR @SSAVM2@
+1 SOUR @SSAVM3@
+1 SOUR @SPMH38@
+1 SOUR @SPMH39@
+1 SOUR @SPMH42@
 1 SOUR @SM12@
 0 @F37@ FAM
 1 HUSB @I74@
@@ -37623,11 +41191,17 @@
 0 @F38@ FAM
 1 HUSB @I76@
 1 WIFE @I77@
+1 CHIL @I902116@
+1 CHIL @I902117@
+1 CHIL @I902118@
+1 CHIL @I902119@
 1 CHIL @I38@
 1 MARR
 2 DATE 16 MAY 1820
 2 PLAC Hestroff
 2 SOUR @SM15@
+1 SOUR @SPMH28@
+1 SOUR @SPMH36@
 1 SOUR @SMD8@
 1 SOUR @SE@
 1 SOUR @SM15@
@@ -37644,6 +41218,7 @@
 2 SOUR @SMD15@
 2 SOUR @SMD16@
 2 NOTE Le corps du mariage donne le 31, le relevé familial le 30.
+1 SOUR @SPMH37@
 1 SOUR @SMD15@
 1 SOUR @SMD16@
 1 SOUR @SMD14@
@@ -37925,6 +41500,10 @@
 2 SOUR @SSW8@
 2 SOUR @SSW9@
 2 NOTE Le 23 à Saarwellingen ou le 27 à Schwarzenholz selon les relevés. Vérifier si deux cérémonies ont eu lieu.
+1 SOUR @SRSRT544@
+1 SOUR @SRSRT374@
+1 SOUR @SRSRB503@
+1 SOUR @SRSRB181@
 1 SOUR @SMV4@
 1 SOUR @SMV5@
 1 SOUR @SSW2@
@@ -37983,13 +41562,28 @@
 0 @F60@ FAM
 1 HUSB @I120@
 1 WIFE @I121@
+1 CHIL @I967011@
+1 CHIL @I967013@
+1 CHIL @I967015@
+1 CHIL @I967016@
 1 CHIL @I60@
+1 MARR
+2 DATE 20 NOV 1796
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT32@
+2 SOUR @SRZH37@
+2 NOTE Date du relevé corrigé par walter67. La mention du 30 brumaire an V et les noms des époux restent à vérifier dans le registre.
 1 SOUR @SCH19@
 1 SOUR @SH4@
 1 SOUR @SH11@
+1 SOUR @SRZT32@
+1 SOUR @SRZT264@
+1 SOUR @SRZH37@
+1 SOUR @SRZH1@
 0 @F61@ FAM
 1 HUSB @I122@
 1 WIFE @I123@
+1 CHIL @I967048@
 1 CHIL @I61@
 1 MARR
 2 DATE 16 SEP 1805
@@ -38021,8 +41615,16 @@
 0 @F63@ FAM
 1 HUSB @I126@
 1 WIFE @I127@
+1 CHIL @I967029@
 1 CHIL @I63@
 1 CHIL @I900104@
+1 MARR
+2 DATE 16 JAN 1806
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SRZT159@
+2 SOUR @SCH13@
+2 SOUR @SCH16@
+2 NOTE Mariage probable. Le relevé donne Georges Klein et Marie Siegfrit. Vérifier les prénoms de la mariée et les parents des deux époux dans l’acte.
 1 SOUR @SCH12@
 1 SOUR @SCH13@
 1 SOUR @SCH16@
@@ -38078,13 +41680,37 @@
 1 HUSB @I144@
 1 WIFE @I145@
 1 CHIL @I72@
+1 SOUR @SPMH1@
+1 SOUR @SPMH2@
+1 SOUR @SPMH3@
 1 SOUR @SE@
+1 SOUR @SSAVM2@
+1 SOUR @SSAVM3@
 1 SOUR @SM18@
 0 @F73@ FAM
 1 HUSB @I146@
 1 WIFE @I147@
+1 CHIL @I902123@
+1 CHIL @I902124@
+1 CHIL @I902125@
+1 CHIL @I902126@
+1 CHIL @I902127@
+1 CHIL @I902128@
 1 CHIL @I73@
+1 MARR
+2 DATE 17 MAY 1774
+2 PLAC Saint-Avold
+2 SOUR @SPMH38@
+2 SOUR @SPMH39@
+2 SOUR @SPMH42@
+1 SOUR @SPMH38@
+1 SOUR @SPMH40@
+1 SOUR @SPMH42@
+1 SOUR @SPMH44@
 1 SOUR @SE@
+1 SOUR @SPMH39@
+1 SOUR @SPMH41@
+1 SOUR @SPMH43@
 0 @F74@ FAM
 1 HUSB @I148@
 1 WIFE @I149@
@@ -38094,6 +41720,8 @@
 1 HUSB @I152@
 1 WIFE @I153@
 1 CHIL @I76@
+1 SOUR @SPMH28@
+1 SOUR @SPMH36@
 1 SOUR @SM2@
 0 @F77@ FAM
 1 HUSB @I154@
@@ -38558,15 +42186,29 @@
 0 @F102@ FAM
 1 HUSB @I204@
 1 WIFE @I205@
+1 CHIL @I966001@
+1 CHIL @I966007@
 1 CHIL @I102@
 1 MARR
 2 DATE 16 MAY 1825
 2 PLAC Lisdorf, Sarre, Allemagne
 2 SOUR @SSW10@
 2 SOUR @SSW11@
+2 NOTE La date et le lieu concordent dans deux relevés. Le foyer 3121 ne détaille que leur fille Maria. Vérifier la filiation de Peter à sa naissance en 1828.
+1 SOUR @SRSRT544@
+1 SOUR @SRSRT374@
+1 SOUR @SRSRB503@
+1 SOUR @SRSRB181@
+1 SOUR @SRSR408@
+1 SOUR @SRSR409@
 1 SOUR @SSW10@
 1 SOUR @SSW8@
 1 SOUR @SSW1@
+1 SOUR @SRSR410@
+1 SOUR @SRSR411@
+1 SOUR @SRSRANNA1795@
+1 SOUR @SRSRB183@
+1 SOUR @SRSRB104@
 1 SOUR @SSW11@
 0 @F103@ FAM
 1 HUSB @I206@
@@ -38640,9 +42282,13 @@
 0 @F120@ FAM
 1 HUSB @I240@
 1 WIFE @I241@
+1 CHIL @I967001@
 1 CHIL @I120@
 1 SOUR @SH4@
 1 SOUR @SH11@
+1 SOUR @SCH19@
+1 SOUR @SRZH1@
+1 SOUR @SRZH37@
 1 SOUR @SH16@
 0 @F121@ FAM
 1 HUSB @I242@
@@ -38684,9 +42330,11 @@
 1 WIFE @I253@
 1 CHIL @I126@
 1 SOUR @SCH14@
+1 SOUR @SRZT159@
 0 @F127@ FAM
 1 HUSB @I254@
 1 WIFE @I255@
+1 CHIL @I967049@
 1 CHIL @I127@
 1 SOUR @SCH22@
 1 SOUR @SCH18@
@@ -38768,6 +42416,13 @@
 1 HUSB @I292@
 1 WIFE @I293@
 1 CHIL @I146@
+1 MARR
+2 DATE 7 MAY 1737
+2 PLAC Metz
+2 SOUR @SPMH44@
+1 SOUR @SPMH44@
+1 SOUR @SPMH38@
+1 SOUR @SPMH42@
 1 SOUR @SE@
 0 @F147@ FAM
 1 HUSB @I294@
@@ -39409,6 +43064,25 @@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
 1 SOUR @SSC32@
+0 @F205@ FAM
+1 HUSB @I410@
+1 WIFE @I411@
+1 CHIL @I966005@
+1 CHIL @I205@
+1 MARR
+2 DATE 18 JUL 1793
+2 PLAC Blieskastel, Sarre, Allemagne
+2 SOUR @SRSR410@
+2 SOUR @SRSR411@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR410@
+1 SOUR @SSW11@
+1 SOUR @SRSR411@
+1 SOUR @SRSRANNA1795@
+1 SOUR @SRSRB183@
+1 SOUR @SRSRB104@
+1 SOUR @SRSR822@
+1 SOUR @SRSR823@
 0 @F206@ FAM
 1 HUSB @I412@
 1 WIFE @I413@
@@ -39419,6 +43093,8 @@
 2 SOUR @SSW12@
 2 SOUR @SSW13@
 2 SOUR @SSW14@
+1 SOUR @SRSR824@
+1 SOUR @SRSR825@
 1 SOUR @SSW12@
 1 SOUR @SSW13@
 1 SOUR @SSW14@
@@ -39426,6 +43102,8 @@
 0 @F207@ FAM
 1 WIFE @I415@
 1 CHIL @I207@
+1 SOUR @SRSR830@
+1 SOUR @SRSR831@
 1 SOUR @SSW16@
 1 SOUR @SSW15@
 0 @F224@ FAM
@@ -39792,6 +43470,8 @@
 1 HUSB @I678@
 1 WIFE @I679@
 1 CHIL @I339@
+1 SOUR @SRSR1357@
+1 SOUR @SRSR1356@
 1 SOUR @SKG33@
 1 SOUR @SKG34@
 1 SOUR @SKG35@
@@ -39807,6 +43487,8 @@
 1 SOUR @SKG21@
 1 SOUR @SKG22@
 1 SOUR @SKG19@
+1 SOUR @SRSR1370@
+1 SOUR @SRSR1371@
 0 @F343@ FAM
 1 HUSB @I686@
 1 WIFE @I687@
@@ -39868,6 +43550,10 @@
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SKG28@
 2 SOUR @SKG29@
+1 SOUR @SRSR1388@
+1 SOUR @SRSR1389@
+1 SOUR @SRSRP41@
+1 SOUR @SRSRP113@
 1 SOUR @SKG29@
 1 SOUR @SKG28@
 1 SOUR @SKG5@
@@ -40465,6 +44151,51 @@
 1 SOUR @SVSO6@
 1 SOUR @SVSO1@
 1 SOUR @SVSO4@
+0 @F411@ FAM
+1 HUSB @I822@
+1 WIFE @I823@
+1 CHIL @I411@
+1 MARR
+2 DATE 2 NOV 1763
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SRSR822@
+2 SOUR @SRSR823@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR822@
+1 SOUR @SRSR411@
+1 SOUR @SRSR823@
+1 SOUR @SRSR1646@
+1 SOUR @SRSR1647@
+0 @F412@ FAM
+1 HUSB @I824@
+1 WIFE @I825@
+1 CHIL @I412@
+1 MARR
+2 DATE 1742
+2 SOUR @SRSR824@
+2 SOUR @SRSR825@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSRB247@
+1 SOUR @SRSRP75@
+1 SOUR @SRSR1648@
+1 SOUR @SRSR1649@
+1 SOUR @SRSR824@
+1 SOUR @SSW13@
+1 SOUR @SRSR825@
+1 SOUR @SRSRB246@
+0 @F415@ FAM
+1 HUSB @I830@
+1 WIFE @I831@
+1 CHIL @I415@
+1 MARR
+2 DATE 11 FEB 1749
+2 PLAC Losheim, Sarre, Allemagne
+2 SOUR @SRSR830@
+2 SOUR @SRSR831@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR830@
+1 SOUR @SSW16@
+1 SOUR @SRSR831@
 0 @F450@ FAM
 1 HUSB @I900@
 1 WIFE @I901@
@@ -40816,6 +44547,28 @@
 1 SOUR @STJ2708@
 1 SOUR @STJ1355@
 1 SOUR @STJ2710@
+0 @F678@ FAM
+1 HUSB @I1356@
+1 WIFE @I1357@
+1 CHIL @I678@
+1 SOUR @SRSR1356@
+1 SOUR @SKG34@
+1 SOUR @SRSR1357@
+0 @F685@ FAM
+1 HUSB @I1370@
+1 WIFE @I1371@
+1 CHIL @I685@
+1 MARR
+2 DATE 7 FEB 1730
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR1370@
+2 SOUR @SRSR1371@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR2740@
+1 SOUR @SRSR2741@
+1 SOUR @SRSR1370@
+1 SOUR @SKG22@
+1 SOUR @SRSR1371@
 0 @F688@ FAM
 1 HUSB @I1376@
 1 WIFE @I1377@
@@ -40883,6 +44636,27 @@
 1 SOUR @SSF21@
 1 SOUR @SSF24@
 1 SOUR @SSF25@
+0 @F694@ FAM
+1 HUSB @I1388@
+1 WIFE @I1389@
+1 CHIL @I694@
+1 MARR
+2 DATE 19 APR 1718
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRSR1388@
+2 SOUR @SRSR1389@
+2 SOUR @SRSRP41@
+2 SOUR @SRSRP113@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR1388@
+1 SOUR @SKG29@
+1 SOUR @SRSR1389@
+1 SOUR @SRSRP113@
+1 SOUR @SRSRP41@
+1 SOUR @SRSRB146@
+1 SOUR @SSFB270@
+1 SOUR @SRSR2779@
+1 SOUR @SRSR2778@
 0 @F695@ FAM
 1 HUSB @I1390@
 1 WIFE @I1391@
@@ -40892,6 +44666,11 @@
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SKG27@
 2 SOUR @SKG28@
+1 SOUR @SRSR2780@
+1 SOUR @SRSR2781@
+1 SOUR @SRSRP68@
+1 SOUR @SRSRP138@
+1 SOUR @SRSR1390@
 1 SOUR @SKG27@
 1 SOUR @SKG28@
 1 SOUR @SSF15@
@@ -41472,6 +45251,41 @@
 1 SOUR @SFKG24@
 1 SOUR @SFKG22@
 1 SOUR @SFKG25@
+0 @F823@ FAM
+1 HUSB @I1646@
+1 WIFE @I1647@
+1 CHIL @I823@
+1 MARR
+2 DATE 30 MAY 1729
+2 PLAC Forbach
+2 SOUR @SRSR1646@
+2 SOUR @SRSR1647@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR1646@
+1 SOUR @SRSR823@
+1 SOUR @SRSR1647@
+0 @F824@ FAM
+1 HUSB @I1648@
+1 WIFE @I1649@
+1 CHIL @I824@
+1 MARR
+2 DATE ABT 1690
+2 SOUR @SRSRB247@
+2 SOUR @SRSRP75@
+2 SOUR @SRSR1648@
+2 SOUR @SRSR1649@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSRB246@
+1 SOUR @SRSRB290@
+1 SOUR @SRSR3296@
+1 SOUR @SRSR3297@
+1 SOUR @SRSR1648@
+1 SOUR @SRSR824@
+1 SOUR @SRSR1649@
+1 SOUR @SRSRB247@
+1 SOUR @SRSRP75@
+1 SOUR @SRSRB140@
+1 SOUR @SRSRP39@
 0 @F900@ FAM
 1 HUSB @I1800@
 1 WIFE @I1801@
@@ -41760,8 +45574,26 @@
 2 PLAC Bous, Sarre, Allemagne
 2 SOUR @STJ1355@
 2 SOUR @STJ2710@
+1 SOUR @SRSRB205@
+1 SOUR @SRSR5421@
+1 SOUR @SRSR5420@
 1 SOUR @STJ2710@
 1 SOUR @STJ1355@
+0 @F1370@ FAM
+1 HUSB @I2740@
+1 WIFE @I2741@
+1 CHIL @I1370@
+1 MARR
+2 DATE BEF 1698
+2 PLAC Lisdorf, Sarre, Allemagne
+2 SOUR @SRSR2740@
+2 SOUR @SRSR2741@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR5480@
+1 SOUR @SRSR5481@
+1 SOUR @SRSR2740@
+1 SOUR @SRSR1370@
+1 SOUR @SRSR2741@
 0 @F1380@ FAM
 1 HUSB @I2760@
 1 WIFE @I2761@
@@ -41830,6 +45662,47 @@
 1 SOUR @SSFP60@
 1 SOUR @SSF3598@
 1 SOUR @SSFL23@
+0 @F1389@ FAM
+1 HUSB @I2778@
+1 WIFE @I2779@
+1 CHIL @I1389@
+1 MARR
+2 DATE AFT 1690
+2 SOUR @SRSRP41@
+2 SOUR @SRSRB146@
+2 SOUR @SSFB270@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR2778@
+1 SOUR @SRSR1389@
+1 SOUR @SRSR2779@
+1 SOUR @SRSRB146@
+1 SOUR @SRSRP41@
+1 SOUR @SRSR5556@
+1 SOUR @SRSR5557@
+1 SOUR @SRSR11114@
+1 SOUR @SSFB235@
+1 SOUR @SSFB270@
+0 @F1390@ FAM
+1 HUSB @I2780@
+1 WIFE @I2781@
+1 CHIL @I1390@
+1 MARR
+2 DATE 30 NOV 1700
+2 PLAC Enkirch, Allemagne
+2 SOUR @SRSR2780@
+2 SOUR @SRSR2781@
+2 SOUR @SRSRP68@
+2 SOUR @SRSRP138@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR5560@
+1 SOUR @SRSR5561@
+1 SOUR @SRSRB212@
+1 SOUR @SRSRP68@
+1 SOUR @SSFP35@
+1 SOUR @SRSR2780@
+1 SOUR @SRSR1390@
+1 SOUR @SRSR2781@
+1 SOUR @SRSRP138@
 0 @F1416@ FAM
 1 HUSB @I2832@
 1 WIFE @I2833@
@@ -42233,6 +46106,22 @@
 1 WIFE @I3131@
 1 CHIL @I1565@
 1 SOUR @SFKG25@
+0 @F1648@ FAM
+1 HUSB @I3296@
+1 WIFE @I3297@
+1 CHIL @I1648@
+1 MARR
+2 DATE ABT 1650
+2 SOUR @SRSRB246@
+2 SOUR @SRSRB290@
+2 SOUR @SRSR3296@
+2 SOUR @SRSR3297@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR3296@
+1 SOUR @SRSR1648@
+1 SOUR @SRSR3297@
+1 SOUR @SRSRB246@
+1 SOUR @SRSRB290@
 0 @F1800@ FAM
 1 HUSB @I3600@
 1 WIFE @I3601@
@@ -42394,6 +46283,26 @@
 1 SOUR @STJ5378@
 1 SOUR @STJ2689@
 1 SOUR @STJ5379@
+0 @F2710@ FAM
+1 HUSB @I5420@
+1 WIFE @I5421@
+1 CHIL @I2710@
+1 SOUR @SRSR5420@
+1 SOUR @STJ2710@
+1 SOUR @SRSR5421@
+1 SOUR @SRSRB205@
+0 @F2740@ FAM
+1 HUSB @I5480@
+1 WIFE @I5481@
+1 CHIL @I2740@
+1 MARR
+2 DATE ABT 1660
+2 SOUR @SRSR5480@
+2 SOUR @SRSR5481@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR5480@
+1 SOUR @SRSR2740@
+1 SOUR @SRSR5481@
 0 @F2760@ FAM
 1 HUSB @I5520@
 1 WIFE @I5521@
@@ -42456,6 +46365,29 @@
 1 SOUR @SSFP94@
 1 SOUR @SSF3613@
 1 SOUR @SSF3614@
+0 @F2780@ FAM
+1 HUSB @I5560@
+1 WIFE @I5561@
+1 CHIL @I2780@
+1 MARR
+2 DATE 11 JUN 1661
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SRSR5560@
+2 SOUR @SRSR5561@
+2 SOUR @SRSRP68@
+2 SOUR @SSFP35@
+2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SRSR11121@
+1 SOUR @SRSR11120@
+1 SOUR @SRSR5560@
+1 SOUR @SRSR2780@
+1 SOUR @SRSR5561@
+1 SOUR @SRSRP68@
+1 SOUR @SRSRB212@
+1 SOUR @SRSR11123@
+1 SOUR @SRSR11122@
+1 SOUR @SSFP35@
+1 SOUR @SRSRB119@
 0 @F2834@ FAM
 1 HUSB @I5668@
 1 CHIL @I2834@
@@ -42805,6 +46737,25 @@
 1 SOUR @SSF3627@
 1 SOUR @SSFP124@
 1 SOUR @SSF3621@
+0 @F5560@ FAM
+1 HUSB @I11120@
+1 WIFE @I11121@
+1 CHIL @I5560@
+1 SOUR @SRSR11120@
+1 SOUR @SRSR5560@
+1 SOUR @SRSR11121@
+1 SOUR @SRSRP68@
+1 SOUR @SRSRB212@
+0 @F5561@ FAM
+1 HUSB @I11122@
+1 WIFE @I11123@
+1 CHIL @I5561@
+1 SOUR @SRSR11122@
+1 SOUR @SRSR5561@
+1 SOUR @SRSR11123@
+1 SOUR @SSFP35@
+1 SOUR @SRSRB119@
+1 SOUR @SRSRP95@
 0 @F5676@ FAM
 1 HUSB @I11352@
 1 WIFE @I11353@
@@ -50607,7 +54558,7 @@
 1 TITL Rudolf Klein • Vorfahrenliste, p. 47, nos 8642 et 8643, Endres et Greth
 1 NOTE https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=47
 0 @SSFP35@ SOUR
-1 TITL Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 35, Apollonia et Sinn Frantz
+1 TITL Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 35, Apollonia et Sinn Frantz, Anna Maria Führer et Hans dit « Lang-Hans »
 1 NOTE https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=35
 0 @SSFP60@ SOUR
 1 TITL Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 60, Anna Gertrud, Anna Katharina, Chun et Frantz Karrenbauer
@@ -50667,10 +54618,10 @@
 1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 194, les trois épouses de Valentin
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=194
 0 @SSFB235@ SOUR
-1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 235, les Kurtz de Völklingen
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 235, les Kurtz de Völklingen, Maria Kurtz et Hartmann Gretz
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235
 0 @SSFB270@ SOUR
-1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 270, Daniel et Elisabeth Lützenburger
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 270, Daniel et Elisabeth Lützenburger, Anna Katharina et Hans Georg Gretz
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=270
 0 @SSFB362@ SOUR
 1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 362, Katharina Rücken et Konrad Kurtz
@@ -50696,4 +54647,646 @@
 0 @SSFK159@ SOUR
 1 TITL Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 159, nos 1286 et 1287, mariages à Varsberg et à St. Johann
 1 NOTE https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=159
+0 @SRZT32@ SOUR
+1 TITL Riedseltz • Mariages, Pierre Hubsch et Madelaine Frison, 30 brumaire an V, corrections de walter67 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/32
+0 @SRZT159@ SOUR
+1 TITL Riedseltz • Mariages, Georges Klein et Marie Siegfrit, 16 janvier 1806 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/159
+0 @SRZT163@ SOUR
+1 TITL Riedseltz • Mariages, Jacques Kolb et Josepha Jung, 20 pluviôse an XI • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/163
+0 @SRZT179@ SOUR
+1 TITL Riedseltz • Mariages, Frédéric Leyser et Marie Eve Siegfrit, 5ᵉ jour complémentaire de l’an XIII • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/179
+0 @SRZT195@ SOUR
+1 TITL Riedseltz • Mariages, Jacques Siegfried et Marguerite Lux, 28 juillet 1809 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/195
+0 @SRZT264@ SOUR
+1 TITL Riedseltz • Mariages, Pierre Hubsch et Catherine Steckmeyer, 27 janvier 1814 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/264
+0 @SRZT265@ SOUR
+1 TITL Riedseltz • Mariages, Jacques Hubsch et Marie Eve Buckenmeyer, 10 juillet 1817 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/265
+0 @SRZT268@ SOUR
+1 TITL Riedseltz • Mariages, Michel Jud et Marguerite Stephan, 15 janvier 1819 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/268
+0 @SRZT361@ SOUR
+1 TITL Riedseltz • Mariages, Michel Hübsch et Marguerite Kübler, 9 mai 1825 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/361
+0 @SRZT364@ SOUR
+1 TITL Riedseltz • Mariages, Balthazard Hübsch et Elisabeth Siegfried, 5 mai 1828 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/364
+0 @SRZT375@ SOUR
+1 TITL Riedseltz • Mariages, Jacques Kolb et Madelaine Hübsch, 18 février 1829 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/375
+0 @SRZT421@ SOUR
+1 TITL Riedseltz • Mariages, Joseph Bauer et Marguerite Hübsch, 27 novembre 1842 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/421
+0 @SRZT468@ SOUR
+1 TITL Riedseltz • Mariages, Jean Hübsch et Anne Marie Lux, 12 décembre 1833 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/468
+0 @SRZT470@ SOUR
+1 TITL Riedseltz • Mariages, Pierre Hübsch et Anne Marie Kolb, 10 janvier 1837 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/470
+0 @SRZT540@ SOUR
+1 TITL Riedseltz • Mariages, François Joseph Becker et Marguerite Hübsch, 29 mai 1852 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/540
+0 @SRZT558@ SOUR
+1 TITL Riedseltz • Mariages, Jacques Fath et Eve Hübsch, 27 novembre 1850 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/558
+0 @SRZT560@ SOUR
+1 TITL Riedseltz • Mariages, François Charles Fix et Marie Anne Klein, 29 janvier 1843 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/560
+0 @SRZT581@ SOUR
+1 TITL Riedseltz • Mariages, Charles Heintz et Odile Hübsch, 27 août 1850 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/581
+0 @SRZT612@ SOUR
+1 TITL Riedseltz • Mariages, Joseph Martin et Madelaine Hübsch, 8 février 1849 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/612
+0 @SRZT639@ SOUR
+1 TITL Riedseltz • Mariages, Pierre Berringer et Madelaine Hübsh, 16 avril 1857 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/639
+0 @SRZT669@ SOUR
+1 TITL Riedseltz • Mariages, François Jud et Thérèse Grim, 30 août 1857 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/669
+0 @SRZT699@ SOUR
+1 TITL Riedseltz • Mariages, Joseph Stephan et Marie Eve Hübsch, 28 mai 1858 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/699
+0 @SRZT758@ SOUR
+1 TITL Riedseltz • Mariages, Jean Hübsch et Catherine Wendecker, 5 avril 1866 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/758
+0 @SRZT760@ SOUR
+1 TITL Riedseltz • Mariages, Jacques Hübsch et Thérèse Diebold, 2 octobre 1872 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/760
+0 @SRZT961@ SOUR
+1 TITL Riedseltz • Mariages, Aloyse Beringer et Thérèse Jud, 7 novembre 1893, date en désaccord avec l’acte • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/961
+0 @SRZT1005@ SOUR
+1 TITL Riedseltz • Mariages, André Kopp et Elisabeth Hübsch, 26 novembre 1894 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/110373/1005
+0 @SRZH1@ SOUR
+1 TITL Geneanet • Michel Hubsch, 1769–1833, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=michel
+0 @SRZH3@ SOUR
+1 TITL Geneanet • Marguerite Hubsch et François Joseph Becker, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=2&p=marguerite
+0 @SRZH4@ SOUR
+1 TITL Geneanet • Marie Eve Hubsch et Joseph Stephan, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=4&p=marie+eve
+0 @SRZH5@ SOUR
+1 TITL Geneanet • Jean Hubsch et Catherine Wendecker, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=5&p=jean
+0 @SRZH6@ SOUR
+1 TITL Geneanet • Balthasar Hubsch et Lisabeth Siegfried, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=1&p=balthasar
+0 @SRZH7@ SOUR
+1 TITL Geneanet • Jean Hubsch et Anne Marie Lux, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=3&p=jean
+0 @SRZH8@ SOUR
+1 TITL Geneanet • Madeleine Hubsch, née en 1805, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=3&p=madeleine
+0 @SRZH9@ SOUR
+1 TITL Geneanet • Pierre Hubsch, né en 1807, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=1&p=pierre
+0 @SRZH11@ SOUR
+1 TITL Geneanet • Odile Hubsch et Charles Heintz, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=odile
+0 @SRZH14@ SOUR
+1 TITL Geneanet • Jacques Hubsch, né en 1815, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=12&p=jacques
+0 @SRZH15@ SOUR
+1 TITL Geneanet • Catherine Hubsch, 1817–1819, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=6&p=catherine
+0 @SRZH16@ SOUR
+1 TITL Geneanet • Catherine Hubsch, née en 1821, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=8&p=catherine
+0 @SRZH17@ SOUR
+1 TITL Geneanet • Catherine Steckmeyer, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=steckmeyer&p=catherine
+0 @SRZH18@ SOUR
+1 TITL Geneanet • Michel Hubsch, 1800–1860, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=3&p=michel
+0 @SRZH19@ SOUR
+1 TITL Geneanet • Eve Kolb, 1769–1815, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&p=eve
+0 @SRZH20@ SOUR
+1 TITL Geneanet • Jacques Kolb, né en 1804, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&oc=2&p=jacques
+0 @SRZH21@ SOUR
+1 TITL Geneanet • Lisabeth Siegfried, 1808–1886, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=siegfried&p=lisabeth
+0 @SRZH22@ SOUR
+1 TITL Geneanet • Anne Marie Kolb, née en 1809, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&oc=2&p=anne+marie
+0 @SRZH23@ SOUR
+1 TITL Geneanet • Jacques Kolb, décédé en 1835, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&p=jacques
+0 @SRZH24@ SOUR
+1 TITL Geneanet • Joséphine Jung, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=jung&p=josephine
+0 @SRZH25@ SOUR
+1 TITL Geneanet • Anne Marie Hubsch, 1882–1973, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=anne+marie
+0 @SRZH26@ SOUR
+1 TITL Geneanet • Jakob Conrad Huebsch, arbre d’Eva Heimgärtner
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=huebsch&p=jakob+conrad
+0 @SRZH27@ SOUR
+1 TITL Geneanet • Maria Eva Buckenmeyer, arbre d’Eva Heimgärtner
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=buckenmeyer&p=maria+eva
+0 @SRZH28@ SOUR
+1 TITL Geneanet • Magdalena Huebsch, née en 1826, arbre d’Eva Heimgärtner
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=huebsch&p=magdalena
+0 @SRZH29@ SOUR
+1 TITL Geneanet • Peter Berringer, né en 1818, arbre d’Eva Heimgärtner
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=peter
+0 @SRZH30@ SOUR
+1 TITL Geneanet • Thérèse Grimm, acte de naissance cité et reconnaissance de Rosine, arbre d’Eva Heimgärtner
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=grimm&p=theresia+ou+therese
+0 @SRZH31@ SOUR
+1 TITL Geneanet • Michel Jud, décès à Altenstadt, arbre d’Eva Heimgärtner
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=michael+le+pere
+0 @SRZH32@ SOUR
+1 TITL Geneanet • Margaretha Stephan et les témoins de 1819, arbre d’Eva Heimgärtner
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=stephan&p=margaretha
+0 @SRZH34@ SOUR
+1 TITL Geneanet • Rosine Jud, née Grimm, arbre d’Eva Heimgärtner
+1 NOTE https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=rosine
+0 @SRZH35@ SOUR
+1 TITL Geneanet • Jacques Hubsch et Thérèse Diebold, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=16&p=jacques
+0 @SRZH37@ SOUR
+1 TITL Geneanet • Pierre Hubsch, 1772–1830, ses deux foyers, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=pierre
+0 @SRZH38@ SOUR
+1 TITL Geneanet • Michel Hubsch et Maria Eva Kolb, arbre de scmwaltertran
+1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=1&p=michel
+0 @SRZH73@ SOUR
+1 TITL Insee • Décès de 1973, contrôle du 21 janvier à Haguenau (67180), sans correspondance pour Anne Marie Hübsch
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt
+0 @SRSRT544@ SOUR
+1 TITL G. Storb, J. Naumann et G. Naumann • Die Einwohner der Pfarrei St. Albanus Thalexweiler, 2002, vue 544, p. 1115, foyer 3121, le maître d’école Johann Peter Weiß, Maria Josephine Jager et leur fille Maria
+1 NOTE https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=544
+0 @SRSRT374@ SOUR
+1 TITL G. Storb, J. Naumann et G. Naumann • Die Einwohner der Pfarrei St. Albanus Thalexweiler, 2002, vue 374, p. 778–779, foyers 2153 et 2156, les deux mariages de la famille Rollar à Eppelborn et la filiation de Maria Weiß
+1 NOTE https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=374
+0 @SRSRB55@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 55, Sebastian Bommersbach, de Schwarzenholz, et Elisabeth Weiss
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=55
+0 @SRSRB104@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 104, Elisabeth Fischbach et Johann Jager, région de Blieskastel
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=104
+0 @SRSRB124@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 124, Mathias Gärtner et Anna Maria Jager en 1834
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=124
+0 @SRSRB129@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 129, Johann Georg Geber, né à Derlen, second mariage en 1826
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=129
+0 @SRSRB181@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 181, Maria Josefine Jacher et Johann Peter Weiss
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=181
+0 @SRSRB183@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 183, les deux unions d’Anna Maria Jager, née en 1795, et le ménage Jager et Fischbach
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=183
+0 @SRSRB503@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 503, Johann Peter Weiss et Maria Josefine Jacher ou Jager, Elisabeth Weiss et Sebastian Bommersbach
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=503
+0 @SRSRB140@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 140, Anna Gill et Simon Leinenbach
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=140
+0 @SRSRB246@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 246, Hermann Leinenbach et ses deux unions, Johann Leinenbach et Anna Maria Neu
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=246
+0 @SRSRB247@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 247, les deux unions de Simon Leinenbach, avec Margaretha Thönes puis Anna Gill
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=247
+0 @SRSRB290@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 290, Elisabeth Mayer et Hermann Leinenbach
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=290
+0 @SRSRB146@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 146, les deux épouses de Hans Georg Gretz et la date problématique du mariage de Hartmann
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=146
+0 @SRSRB212@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 212, les Klicker de Sarrebruck et les unions de 1661 et 1685
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=212
+0 @SRSRB119@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 119, Anna Maria Führer et les deux unions de Hans, originaire de Sarralbe
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=119
+0 @SRSRB205@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 205, Georg Kirch et Gertrud Luxenburger, les deux Michael Kirch
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=205
+0 @SRSRP39@ SOUR
+1 TITL Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 39, Anna Katharina Gill, épouse de Simon Leinenbach
+1 NOTE https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=39
+0 @SRSRP75@ SOUR
+1 TITL Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 75, Simon Leinenbach à Schwarzenholz
+1 NOTE https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=75
+0 @SRSRP41@ SOUR
+1 TITL Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 41, Elisabeth Catharina Gretz et Hans Heinrich Rupprecht, les deux unions de Hans Georg Gretz
+1 NOTE https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41
+0 @SRSRP113@ SOUR
+1 TITL Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 113, Hans Heinrich Rupprecht de Laupen, mariage en 1718
+1 NOTE https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=113
+0 @SRSRP68@ SOUR
+1 TITL Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 68, les Johann Andreas Klicker de Sarrebruck et leurs épouses
+1 NOTE https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=68
+0 @SRSRP138@ SOUR
+1 TITL Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 138, Anna Dorothea Thomae, d’Enkirch, mariage en 1700
+1 NOTE https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=138
+0 @SRSRP95@ SOUR
+1 TITL Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 95, Maria, seconde épouse de Hans Führer
+1 NOTE https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=95
+0 @SRSRANNA1795@ SOUR
+1 TITL Geneanet • go2sellef, Anna Maria Jäger née à Blieskastel en 1795, mariage à Bous en 1826
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria
+0 @SRSRMARIA1823@ SOUR
+1 TITL Geneanet • go2sellef, Maria Weis née en 1823 à Ensdorf, fille de Johann Peter et d’Anna Maria Josefine
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=2&p=maria
+0 @SRSRELI1821@ SOUR
+1 TITL Geneanet • go2sellef, Elisabeth Weis, mariage à Saarwellingen en 1841
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=2&p=elisabeth
+0 @SRSRGEBER@ SOUR
+1 TITL Geneanet • go2sellef, Johann Georg Geber, époux d’Anna Maria Jäger
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=geber&oc=1&p=johann+georg
+0 @SRSRROLLAR@ SOUR
+1 TITL Geneanet • go2sellef, Johann Rollar, mariage à Eppelborn le 12 janvier 1844
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=rollar&p=johann
+0 @SRSRBOMMER@ SOUR
+1 TITL Geneanet • go2sellef, Sebastian Bommersbach, second mariage avec Elisabeth Weis
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=bommersbach&p=sebastian
+0 @SRSR408@ SOUR
+1 TITL Geneanet • go2sellef, Karl Weis, père proposé pour Johann Peter
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=weis&p=karl
+0 @SRSR409@ SOUR
+1 TITL Geneanet • go2sellef, Eva Schwarzbach, mère proposée pour Johann Peter
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=schwarzbach&p=eva
+0 @SRSR410@ SOUR
+1 TITL Geneanet • go2sellef, Johann Anton Jäger, mariage de 1793 à Blieskastel
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=johann+anton
+0 @SRSR411@ SOUR
+1 TITL Geneanet • go2sellef, Elisabeth Fischbach et ses deux filles
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=elisabeth
+0 @SRSR822@ SOUR
+1 TITL Geneanet • go2sellef, Peter Fischbach, mariage de 1763 à Kölln
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=peter
+0 @SRSR823@ SOUR
+1 TITL Geneanet • go2sellef, Anna Margaretha Meyer de Hilschbach
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=2&p=anna+margaretha
+0 @SRSR1646@ SOUR
+1 TITL Geneanet • go2sellef, Johann Meyer, mariage de 1729 à Forbach à retrouver
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=6&p=johann
+0 @SRSR1647@ SOUR
+1 TITL Geneanet • go2sellef, Susanne Wolff, donnée originaire de Schœneck
+1 NOTE https://gw.geneanet.org/go2sellef?lang=nl&n=wolff&p=susanne
+0 @SRSR824@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Leinenbach, les enfants des deux unions à Schwarzenholz
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=5&p=johann
+0 @SRSR825@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Margarethe Engstler, mère du tailleur
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=engstler&p=margarethe
+0 @SRSR1648@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Simon Leinenbach à Schwarzenholz
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&p=simon
+0 @SRSR1649@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Katharina Gertrud Gill et ses huit enfants
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gill&p=katharina+gertrud
+0 @SRSR3296@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Hermann Leinenbach et les prénoms de ses six enfants
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=1&p=hermann
+0 @SRSR3297@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Elisabeth Mayer, mère de Simon
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mayer&oc=3&p=elisabeth
+0 @SRSR830@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Peter Spadt, baptême et inhumation à Brotdorf
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spadt&p=peter
+0 @SRSR831@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Katharina Schmitt et les cinq enfants de Peter Spadt
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=65&p=katharina
+0 @SRSR1388@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Heinrich Rupprecht de Laupen, famille de Völklingen I n° 1567
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+heinrich
+0 @SRSR1389@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Elisabeth Catharina Gretz et ses quatre enfants
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=elisabeth+catharina
+0 @SRSR2778@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Hans Georg Gretz et ses deux familles
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hans+georg
+0 @SRSR2779@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Catharina Lützenburger, inhumation de 1730
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=anna+catharina
+0 @SRSR5556@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Hartmann Gretz, famille de Völklingen I n° 508
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hartmann
+0 @SRSR5557@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Mergen Kurtz, dates incompatibles avec celles de son père supposé
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=mergen
+0 @SRSR11114@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Theobald Kurtz, décès vers 1610 et fille prénommée Mergen
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=theobald
+0 @SRSR1390@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Andreas Klicker, époux d’Anna Elisabeth Kurtz en 1727
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&oc=2&p=johann+andreas
+0 @SRSR2780@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Andreas Klicker, baptisé en 1662 à Sarrebruck, trois mariages
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&oc=1&p=johann+andreas
+0 @SRSR2781@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Dorothea Thomas, baptisée à Enkirch
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thomas&p=anna+dorothea
+0 @SRSR5560@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Andreas Klicker, baptisé en 1634, famille de Völklingen I n° 814
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=johann+andreas
+0 @SRSR5561@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Maria Führer, fille de Hans et Maria
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fuhrer&p=anna+maria
+0 @SRSR11120@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Georg Klicker, père de Johann Andreas
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=johann+georg
+0 @SRSR11121@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Barbara, appelée Klickerin
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klickerin&p=barbara
+0 @SRSR11122@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Hans Führer de Sarralbe, deux unions
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fuhrer&p=hans
+0 @SRSR11123@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Maria, appelée Lang, mère d’Anna Maria
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lang&p=maria
+0 @SRSR1370@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Andreas Schmidt, famille de Lisdorf n° 2665 et Wadgassen II n° 3410
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=3&p=andreas
+0 @SRSR1371@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Katharina Schmidt, de Knorscheid, épouse d’Andreas
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=9&p=katharina
+0 @SRSR2740@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Jakob Schmidt, famille de Wadgassen II n° 3403
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=2&p=jakob
+0 @SRSR2741@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Maria Katharina Knauber, mère d’Andreas
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=knauber&p=maria+katharina
+0 @SRSR5480@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Nikolaus Schmitt, tailleur et échevin, famille de Wadgassen II n° 3399
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=12&p=nikolaus
+0 @SRSR5481@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Katharina Bietzer et ses deux fils
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bietzer&oc=1&p=katharina
+0 @SRSR1356@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Nikolaus Burg de Fürstenhausen, famille de Wadgassen I n° 524
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=johann+nikolaus
+0 @SRSR1357@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Angela Brautgen et les huit enfants Burg
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=brautgen&p=anna+angela
+0 @SRSR5420@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Michael Kirch, père de Georg à Bous
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&oc=1&p=michael
+0 @SRSR5421@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Katharina et ses deux fils Kirch
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=n&oc=1&p=katharina
+0 @SRSRG57628@ SOUR
+1 TITL API Géo • Centre de la commune de Sarralbe, Moselle
+1 NOTE https://geo.api.gouv.fr/communes/57628?fields=nom,centre
+0 @SRSRG2930053@ SOUR
+1 TITL GeoNames • Enkirch (Allemagne), repère géographique
+1 NOTE https://www.geonames.org/2930053
+0 @SRSRG2659998@ SOUR
+1 TITL GeoNames • Laupen (Suisse), repère géographique
+1 NOTE https://www.geonames.org/2659998
+0 @SRSRG2887048@ SOUR
+1 TITL GeoNames • Knorscheid (Sarre), repère géographique
+1 NOTE https://www.geonames.org/2887048
+0 @SRSRG2871832@ SOUR
+1 TITL GeoNames • Merchweiler (Sarre), repère géographique
+1 NOTE https://www.geonames.org/2871832
+0 @SRSRG2875831@ SOUR
+1 TITL GeoNames • Losheim (Sarre), repère géographique
+1 NOTE https://www.geonames.org/2875831
+0 @SRSRG2812071@ SOUR
+1 TITL GeoNames • Weiskirchen (Sarre), repère géographique
+1 NOTE https://www.geonames.org/2812071
+0 @SRSRG2897753@ SOUR
+1 TITL GeoNames • Hülzweiler (Sarre), repère géographique
+1 NOTE https://www.geonames.org/2897753
+0 @SPMH1@ SOUR
+1 TITL Service historique de la Défense • 22ᵉ régiment d’infanterie de ligne, GR 21 YC 201, vue 56, quatrième ligne, Pierre Muller, matricule 5 116
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e0052ab9ca318d83/5e46c310ad60b
+0 @SPMH2@ SOUR
+1 TITL Geneanet • Matricules napoléoniens, relevé de grimler, Pierre Muller, n° 5 116, né à Morsbach le 11 mai 1789
+1 NOTE https://www.geneanet.org/cercles/view/colgnecmatriculesnap/595733
+0 @SPMH3@ SOUR
+1 TITL Geneanet • Roland Berthe, Pierre Muller, ses parents et les sept enfants du couple Muller et Mathieu
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=muller&oc=1&p=pierre
+0 @SPMH4@ SOUR
+1 TITL Geneanet • Loupershouse, mariages, janvier 1850, François Muller, veuf de Catherine Foltz, et Marie Anne Nousse, relevé mhou1 n° 203, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/48827/203
+0 @SPMH5@ SOUR
+1 TITL Geneanet • rmuller57, les deux mariages de François Muller, d’après les familles de Loupershouse et Ellviller
+1 NOTE https://gw.geneanet.org/rmuller57?lang=fr&n=muller&oc=5&p=francois
+0 @SPMH6@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Marie Anne Nousse, de Loupershouse à Merlebach, d’après Gérard et Solange Wack
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=nousse&oc=1&p=marie+anne
+0 @SPMH7@ SOUR
+1 TITL Geneanet • rmuller57, Marie Anne Nousse, fille de Jean Nousse et Anne Portha
+1 NOTE https://gw.geneanet.org/rmuller57?lang=fr&n=nousse&p=marie+anne
+0 @SPMH8@ SOUR
+1 TITL Geneanet • gengro, Marie Anne Nousse, même jour indiqué pour le mariage et le décès, à vérifier
+1 NOTE https://gw.geneanet.org/gengro?lang=fr&n=nousse&p=marie+anne
+0 @SPMH9@ SOUR
+1 TITL Geneanet • Loupershouse, mariages, octobre 1814, Jean Nousse et Anne Portha, relevé mhou1 n° 64, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/48827/64
+0 @SPMH10@ SOUR
+1 TITL Geneanet • rmuller57, Jean Nousse, manœuvre et charretier, deux unions
+1 NOTE https://gw.geneanet.org/rmuller57?lang=fr&n=nousse&p=jean
+0 @SPMH11@ SOUR
+1 TITL Geneanet • rmuller57, Anne Portha, épouse de Jean Nousse, et leurs quatre enfants
+1 NOTE https://gw.geneanet.org/rmuller57?lang=fr&n=portha&oc=2&p=anne
+0 @SPMH12@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Madeleine Muller, fille de François et Catherine Foltz, 1842–1843
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=40&p=madeleine
+0 @SPMH13@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Jean Muller, fils de François et Catherine Foltz, 1846
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=186&p=jean
+0 @SPMH14@ SOUR
+1 TITL Geneanet • Roland Berthe, Magdeleine Muller, naissance à Saint-Avold et mariage à Henrichemont, renvois à 9 NUM /609EC5, p. 281, et 3 E 2274, vue 12
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=muller&p=magdeleine
+0 @SPMH15@ SOUR
+1 TITL Geneanet • sfrelat, Madeleine Muller et Étienne Félix Guenin à Henrichemont en 1843
+1 NOTE https://gw.geneanet.org/sfrelat?lang=fr&n=muller&p=madeleine
+0 @SPMH16@ SOUR
+1 TITL Geneanet • Roland Berthe, Étienne Félix Guenin, fils de Claude et Julie Damourette
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=etienne+felix
+0 @SPMH17@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Bernard Muller, cloutier, époux de Marguerite Printz
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=3&p=bernard
+0 @SPMH18@ SOUR
+1 TITL Geneanet • lionelp78, Bernard Muller, ses dix enfants et le décès de 1898 à Paris
+1 NOTE https://gw.geneanet.org/lionelp78?lang=fr&n=muller&p=bernard
+0 @SPMH19@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Marguerite Printz, mariage du 27 janvier 1857 à Saint-Avold
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=printz&oc=2&p=marguerite
+0 @SPMH20@ SOUR
+1 TITL Geneanet • lionelp78, Marguerite Printz, décès à Paris le 31 janvier 1891
+1 NOTE https://gw.geneanet.org/lionelp78?lang=fr&n=printz&p=marguerite
+0 @SPMH21@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Marguerite Muller, née en 1822, épouse de Jean Besier
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=5&p=marguerite
+0 @SPMH22@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Jean Besier, maçon à Saint-Avold
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=besier&p=jean
+0 @SPMH23@ SOUR
+1 TITL Geneanet • Roland Berthe, Gaspard Müller, de 1824 à 1871 à Saint-Avold
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=muller&p=gaspard
+0 @SPMH24@ SOUR
+1 TITL Geneanet • Roland Berthe, Maria Anne Muller, mariage à Henrichemont en 1856 et recensement de 1866
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=muller&p=maria+anne
+0 @SPMH25@ SOUR
+1 TITL Geneanet • lionelp78, Marie Anne Muller et Étienne Viallard
+1 NOTE https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=1&p=marie+anne
+0 @SPMH26@ SOUR
+1 TITL Geneanet • lionelp78, Étienne Viallard, de Saint-Clément à Henrichemont
+1 NOTE https://gw.geneanet.org/lionelp78?lang=fr&n=viallard&p=etienne
+0 @SPMH27@ SOUR
+1 TITL Geneanet • Roland Berthe, la seconde Marguerite Müller, de 1828 à 1831
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=muller&oc=1&p=marguerite
+0 @SPMH28@ SOUR
+1 TITL Geneanet • bejoke, Jean Dor, tisserand, et les enfants du couple Dor et Kieffer à Hestroff
+1 NOTE https://gw.geneanet.org/bejoke?lang=fr&n=dor&p=jean
+0 @SPMH29@ SOUR
+1 TITL Geneanet • bejoke, Pierre Louis Dor, né en 1823 à Hestroff
+1 NOTE https://gw.geneanet.org/bejoke?lang=fr&n=dor&p=pierre+louis
+0 @SPMH30@ SOUR
+1 TITL Geneanet • bejoke, Jean Jacques Dor, né en 1830 à Hestroff
+1 NOTE https://gw.geneanet.org/bejoke?lang=fr&n=dor&oc=1&p=jean+jacques
+0 @SPMH31@ SOUR
+1 TITL Geneanet • bejoke, Jean Pierre Dor, né en 1833 à Hestroff
+1 NOTE https://gw.geneanet.org/bejoke?lang=fr&n=dor&p=jean+pierre
+0 @SPMH32@ SOUR
+1 TITL Geneanet • bejoke, François Dor, né en 1835 à Hestroff
+1 NOTE https://gw.geneanet.org/bejoke?lang=fr&n=dor&oc=1&p=francois
+0 @SPMH33@ SOUR
+1 TITL Archives nationales • BB/31/111, option pour la nationalité française de Jean Jacques Dor, Verdun, 26 avril 1872, vue 371 sur Geneanet
+1 NOTE https://www.geneanet.org/registres/view/2090064/371?individu_filter=38199246
+0 @SPMH34@ SOUR
+1 TITL Archives nationales • BB/31/185, option de Barbe Gusse, épouse de Jean Jacques Dor, Verdun, 26 avril 1872, vue 418 sur Geneanet
+1 NOTE https://www.geneanet.org/registres/view/2033072/418?individu_filter=35072283
+0 @SPMH35@ SOUR
+1 TITL Archives nationales • BB/31/111, option de François Dor, cocher, Paris 9ᵉ, 1ᵉʳ juillet 1872, vue 369 sur Geneanet
+1 NOTE https://www.geneanet.org/registres/view/2090064/369?individu_filter=38199244
+0 @SPMH36@ SOUR
+1 TITL Geneanet • Résultats publics Dor à Hestroff, index FamilySearch des mariages 1381284, 1382853 et 1381416 et des naissances, noms et rôles seuls
+1 NOTE https://en.geneanet.org/fonds/individus/?go=1&nom=DOR&place__0__=Hestroff&size=50
+0 @SPMH37@ SOUR
+1 TITL Geneanet • Résultats publics Manck à Hestroff, index FamilySearch 1382853, Nicolas Manck et Catherine Bour comme parents
+1 NOTE https://en.geneanet.org/fonds/individus/?go=1&nom=MANCK&place__0__=Hestroff&size=50
+0 @SPMH38@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Jean Henri Mathieu et ses sept enfants à Saint-Avold
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&p=jean+henri
+0 @SPMH39@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Anne Marie Durand, née le 22 janvier 1752, décès indiqué au 18 juin 1829
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=durand&oc=1&p=anne+marie
+0 @SPMH40@ SOUR
+1 TITL Geneanet • nadine35135, Jean Henri Mathieu, hussard puis tailleur selon l’arbre
+1 NOTE https://gw.geneanet.org/nadine35135?lang=fr&n=mathieu&p=jean+henri
+0 @SPMH41@ SOUR
+1 TITL Geneanet • nadine35135, Anne Marie Durand, épouse Mathieu, décès indiqué au 19 juin 1829
+1 NOTE https://gw.geneanet.org/nadine35135?lang=fr&n=durand&oc=1&p=anne+marie
+0 @SPMH42@ SOUR
+1 TITL Geneanet • André Thomas, Jean Henri dit Henry Mathieu, militaire, mariage du 17 mai 1774
+1 NOTE https://gw.geneanet.org/anthomas?lang=fr&n=mathieu&p=jean+henri+dit+henry
+0 @SPMH43@ SOUR
+1 TITL Geneanet • André Thomas, Anne-Marie Durand, née le 22 janvier 1752 à Saint-Avold
+1 NOTE https://gw.geneanet.org/anthomas?lang=fr&n=durand&p=anne+marie
+0 @SPMH44@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Antoine Mathieu, époux de Marie Barbe Simonin, mariage à Metz, paroisse Saint-Eucaire
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=1&p=antoine
+0 @SPMH45@ SOUR
+1 TITL Geneanet • sichel57, Guillaume Pieper et les deux fils proposés, Ludwig et Auguste
+1 NOTE https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=wilhem+guillaume
+0 @SPMH46@ SOUR
+1 TITL Geneanet • sichel57, Ludwig Pieper, commerçant à Sarrelouis, époux de Johanna Fuhrmann
+1 NOTE https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=ludwig+louis
+0 @SPMH47@ SOUR
+1 TITL Geneanet • sichel57, Johanna Fuhrmann, mariage indiqué en 1882
+1 NOTE https://gw.geneanet.org/sichel57?lang=fr&n=fuhrmann&p=johanna
+0 @SPMH48@ SOUR
+1 TITL Maison Pieper de Sarrelouis • Ludwig Pieper et la date de 1885, histoire commerciale
+1 NOTE https://www.pieper-saarlouis.de/
+0 @SPMH49@ SOUR
+1 TITL Geneanet • sichel57, Anne Marie Muller, années de naissance et de décès proposées, 1826 et 1866
+1 NOTE https://gw.geneanet.org/sichel57?lang=fr&n=muller&p=anne+marie
+0 @SPMH50@ SOUR
+1 TITL Geneanet • lionelp78, Bernard Muller, fils du cloutier, mort à Paris en 1891
+1 NOTE https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=1&p=bernard
+0 @SPMH51@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Anne Élisabeth (1775)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=2&p=anne+elisabeth
+0 @SPMH52@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Apolline (1777)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&p=apolline
+0 @SPMH53@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Christian (1779)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=2&p=christian
+0 @SPMH54@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Joseph (1781)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=1&p=joseph
+0 @SPMH55@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Anne Marie (1783)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=4&p=anne+marie
+0 @SPMH56@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Mathieu et Durand à Saint-Avold, Jean Philippe (1785)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&p=jean+philippe
+0 @SPMH57@ SOUR
+1 TITL Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Marie Anne Isabelle (1848)
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=marie+anne+isabelle
+0 @SPMH58@ SOUR
+1 TITL Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Catherine Émilienne (1850)
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=catherine+emilienne
+0 @SPMH59@ SOUR
+1 TITL Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Pauline (1852)
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=pauline
+0 @SPMH60@ SOUR
+1 TITL Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Madeleine Armanda (1854)
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=madeleine+armanda
+0 @SPMH61@ SOUR
+1 TITL Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Étienne Athanase Désiré (1857)
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=etienne+athanase+desire
+0 @SPMH62@ SOUR
+1 TITL Geneanet • Roland Berthe, famille Guenin et Muller à Henrichemont, Félicité Rosalie (1860)
+1 NOTE https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=felicite+rosalie+rose
+0 @SPMH63@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Marguerite (1857)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=109&p=marguerite
+0 @SPMH64@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Bernard (1858)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=4&p=bernard
+0 @SPMH65@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Pierre (1861)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=111&p=pierre
+0 @SPMH66@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Anne (1863)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=49&p=anne
+0 @SPMH67@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Jean (1865)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=187&p=jean
+0 @SPMH68@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Marie Anne (1867)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=34&p=marie+anne
+0 @SPMH69@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Henry (1870)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&p=henry
+0 @SPMH70@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Marie (1873)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=81&p=marie
+0 @SPMH71@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Marguerite (1874)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=110&p=marguerite
+0 @SPMH72@ SOUR
+1 TITL Geneanet • Édouard Jacobs, famille Muller et Printz à Saint-Avold, Marie (1876)
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=82&p=marie
+0 @SSAVM1@ SOUR
+1 TITL Ville de Saint-Avold • Archives municipales, registres paroissiaux et d’état civil sur microfiches, 1645–1900
+1 NOTE https://www.saint-avold.fr/decouvrir/archives-municipales/
+0 @SSAVM2@ SOUR
+1 TITL Geneanet • André Thomas, Pierre Muller, cloutier, fils de Nicolas et d’Elisabeth Muller, mariage avec Catherine Mathieu
+1 NOTE https://gw.geneanet.org/anthomas?lang=fr&n=muller&oc=1&p=pierre
+0 @SSAVM3@ SOUR
+1 TITL Geneanet • lionelp78, Pierre Muller, mariage du 29 avril 1815 et six enfants, d’après nadine35135
+1 NOTE https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=4&p=pierre
 0 TRLR

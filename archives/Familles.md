@@ -330,15 +330,33 @@ Sources · [CF38](https://archives67.alsace.eu/ark:/78665/2059918/img:FRAD067_00
 
 ### La fille du cheminot
 
-Le 7 mars 1873 à Riedseltz, François Jud et Thérèse Grimm donnent à leur fille le prénom de sa mère. Le père travaille au chemin de fer. D’après Eva Heimgärtner, il a posé des voies et tenu un passage à niveau. En 1906, sa fille Thérèse est à son tour la mère d’Anne Beringer. Son mariage du 15 novembre 1893 avec Aloïs Beringer nous apprend que Pierre, le père du marié, est déjà décédé. Après les deux époux, Jakob Kolb et Joseph Stephan, cultivateurs de Riedseltz, signent comme témoins. Le mariage des parents de Thérèse, le 20 août 1857, reste à contrôler.
+Le 7 mars 1873 à Riedseltz, François Jud et Thérèse Grimm donnent à leur fille le prénom de sa mère. Le père travaille au chemin de fer. D’après Eva Heimgärtner, il a posé des voies et tenu un passage à niveau. En 1906, sa fille Thérèse est à son tour la mère d’Anne Beringer. Son mariage du 15 novembre 1893 avec Aloïs Beringer nous apprend que Pierre, le père du marié, est déjà décédé. Après les deux époux, Jakob Kolb et Joseph Stephan, cultivateurs de Riedseltz, signent comme témoins. Un relevé de la table donne le 7 novembre pour les noces de 1893. L’acte n° 10 fait retenir le 15.
 
-Sources · [CF39](https://archives67.alsace.eu/ark:/78665/2059923/img:FRAD067_0098NUM40003600_05) · [CF34](https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03) · [CF40](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=anne) · [CF41](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=alois) · [CF42](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=theresia) · [CF43](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=franz+ou+francois) · [CF44](https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_10) · [CF45](https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_11)
+Sources · [CF39](https://archives67.alsace.eu/ark:/78665/2059923/img:FRAD067_0098NUM40003600_05) · [CF34](https://archives67.alsace.eu/ark:/78665/2059959/img:FRAD067_0098NUM40004920_03) · [CF40](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=anne) · [CF41](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=alois) · [CF42](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=theresia) · [CF43](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=franz+ou+francois) · [CF44](https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_10) · [CF45](https://archives67.alsace.eu/ark:/78665/2060151/img:FRAD067_0098NUM40004420_11) · [RZT961](https://www.geneanet.org/releves-collaboratifs/view/110373/961)
 
 ### La petite Liliane du train
 
 À Metz, deux lignes se suivent à la lettre C. André Gérard Hubert Charles Crouvoisier, acte n° 1550 du 14 août 1933, puis Liliane Marie Adrienne Crouvoisier, n° 582 du 23 mars 1935. Ils auraient sept et cinq ans lors du passage du train n° 55. La plus jeune du groupe, Bernadette, a un an. À Dieuze, la table porte Bernadette Marie-Thérèse au 6 octobre 1939. Avec Monique à Riedseltz et Odette à Metz, les cinq prénoms et les cinq âges concordent. Dans les annonces de naissance de Metz, Odette, André et Liliane Marie Adrienne ont le même père, le sergent-chef Eugène Crouvoisier. Le prénom Hubert apparaît aussi en 1935. La liste du train ne donne que les premiers prénoms des enfants. L’épouse de Lucien Leydinger se prénomme Liliane Marguerite.
 
 Sources · [CF69](https://www.archives57.com/ark:/23948/1205508.1899063/img:FRAD057_8E467_25_0113) · [CF70](https://www.archives57.com/ark:/23948/1206418.1899061/img:FRAD057_8E467_23_0085) · [CPR1](https://kiosque.limedia.fr/ark:/79345/d5mn497scpzkm7x2/p2) · [CPR3](https://kiosque.limedia.fr/ark:/79345/d8lsjxcbfxl5x9wr/p2) · [CPR6](https://kiosque.limedia.fr/ark:/79345/dvp40pk8d9nzs60d/p3) · [CF2](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) · [CF62](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_02) · [CF29](https://es.geneanet.org/registros/view/2187529/44) · [CF60](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_07) · [CF61](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_08) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+
+### Dans quel ordre Madeleine s’est-elle mariée ?
+
+À Riedseltz, le relevé de 1849 unit Joseph Martin et Madelaine Hübsch le 8 février. Huit ans plus tard, le 16 avril 1857, les noms sont écrits Pierre Berringer et Madelaine Hübsh. La généalogie Buckenmeyer présente Joseph comme le second mari tout en plaçant son décès en 1855. Si les deux mariées sont la même femme, Joseph précède Pierre. Il faut chercher la mention du veuvage en 1857. À la naissance d’Aloïs Beringer le 15 mai 1869, les 43 ans de sa mère s’accordent mieux avec une naissance le 6 février 1826 qu’avec le 2 juin proposé par Eva Heimgärtner.
+
+Sources · [RZT612](https://www.geneanet.org/releves-collaboratifs/view/110373/612) · [RZT639](https://www.geneanet.org/releves-collaboratifs/view/110373/639) · [CF37](https://www.zionismisfreedom.com/buckenmeyer-family-genealogy) · [RZH28](https://gw.geneanet.org/heimgaertner?lang=en&n=huebsch&p=magdalena) · [CF38](https://archives67.alsace.eu/ark:/78665/2059918/img:FRAD067_0098NUM40003440_07)
+
+### Rosine avant le mariage
+
+Selon la note de famille d’Eva Heimgärtner, François Jud et Thérèse Grimm reconnaissent à leur mariage une fille née le 26 avril 1856 et inscrite sous le nom de Rosine Grimm. La généalogiste donne le 20 août 1857 pour les noces. Le relevé de la table donne le 30 et écrit Grim. Seul le mois est retenu en attendant la lecture de l’acte. Une génération plus tôt, le mariage de Michel Jud et Marguerite Stephan est relevé le 15 janvier 1819, douze jours après les bans que signale la généalogiste. L’acte n° 45 de 1832 qu’elle cite pour François permettrait de vérifier cette filiation.
+
+Sources · [CF43](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=franz+ou+francois) · [RZH30](https://gw.geneanet.org/heimgaertner?lang=en&n=grimm&p=theresia+ou+therese) · [RZH34](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=rosine) · [RZT669](https://www.geneanet.org/releves-collaboratifs/view/110373/669) · [RZT268](https://www.geneanet.org/releves-collaboratifs/view/110373/268) · [RZH31](https://gw.geneanet.org/heimgaertner?lang=en&n=jud&p=michael+le+pere) · [RZH32](https://gw.geneanet.org/heimgaertner?lang=en&n=stephan&p=margaretha)
+
+### Les trois sœurs présumées de Riedseltz
+
+Le 10 juillet 1817, le relevé de Riedseltz donne Jacques Hubsch et Marie Ève Buckenmeyer. Eva Heimgärtner appelle le marié Jakob Conrad et lui donne pour parents Balthasar Huebsch et Élisabeth Schreiner. La généalogie Buckenmeyer place Marguerite, Ève et Madeleine dans le foyer de 1817. On retrouve les deux premières sous la forme Hübsch, mariées à Joseph Bauer le 27 novembre 1842 et à Jacques Fath le 27 novembre 1850. Pour Madeleine, la forme Hübsh mène aux noces de 1857. Les tables ne précisent pas les parents des mariées.
+
+Sources · [RZT265](https://www.geneanet.org/releves-collaboratifs/view/110373/265) · [RZH26](https://gw.geneanet.org/heimgaertner?lang=en&n=huebsch&p=jakob+conrad) · [RZH27](https://gw.geneanet.org/heimgaertner?lang=en&n=buckenmeyer&p=maria+eva) · [RZH28](https://gw.geneanet.org/heimgaertner?lang=en&n=huebsch&p=magdalena) · [CF37](https://www.zionismisfreedom.com/buckenmeyer-family-genealogy) · [RZT421](https://www.geneanet.org/releves-collaboratifs/view/110373/421) · [RZT558](https://www.geneanet.org/releves-collaboratifs/view/110373/558) · [RZT639](https://www.geneanet.org/releves-collaboratifs/view/110373/639)
 
 ## [De Juvelize à Riedseltz](https://racines.pieper.fr/#juvelize)
 
@@ -450,13 +468,13 @@ Sources · [CH1](https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_009
 
 ### Joseph Hübsch et Anne Marie Hübsch
 
-Joseph serait né le 17 mai 1880. L’arbre le marie à Marie Monique Schaub à Hagondange le 10 juin 1910 et situe son décès le 16 mai 1960 à Hœrdt. Pour Anne Marie, il propose une naissance en 1882, un mariage avec Michel Burckardt à Riedseltz en 1912 et un décès à Haguenau en 1973.
+Joseph serait né le 17 mai 1880. L’arbre le marie à Marie Monique Schaub à Hagondange le 10 juin 1910 et situe son décès le 16 mai 1960 à Hœrdt. Pour Anne Marie, la généalogie Kolb et celle de scmwaltertran donnent le 18 mars 1882 à Riedseltz et un mariage avec Michel Burkhardt le 10 septembre 1912. À Haguenau, le 21 janvier 1973, le fichier national des décès contient deux lignes, les actes n° 75 et 77. Aucune ne correspond à Anne Marie. Le registre communal reste à consulter, le fichier ne donne pas une suite complète des numéros.
 
-Sources · [CH2](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&p=joseph) · [CH3](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&p=anne+marie)
+Sources · [CH2](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&p=joseph) · [CH3](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&p=anne+marie) · [H8](https://www.zionismisfreedom.com/kolb-family-genealogy) · [RZH25](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=anne+marie) · [RZH73](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt)
 
 ### Marguerite et Alphonse Hübsch
 
-Joeckel donne pour Marguerite les dates du 11 mai 1884 et du 26 janvier 1960. Pour Alphonse, le 18 décembre 1886 proposé par son arbre ne concorde pas avec le registre. L’acte n° 12 situe la naissance d’Alfons le 14 avril 1886 à 8 h 30 chez ses parents, Lorenz Hübsch, cultivateur, et Margaretha Stübel. En marge, on lit son mariage avec Catherine Heisser à Riedseltz le 6 janvier 1925 et son décès à Wissembourg en février 1957.
+Colette Joeckel fait naître Marguerite le 11 mai 1884 et la généalogie Kolb le 8. La première donne son décès le 26 janvier 1960. Pour Alphonse, le 18 décembre 1886 proposé par son arbre ne concorde pas avec le registre. L’acte n° 12 situe la naissance d’Alfons le 14 avril 1886 à 8 h 30 chez ses parents, Lorenz Hübsch, cultivateur, et Margaretha Stübel. En marge, on lit son mariage avec Catherine Heisser à Riedseltz le 6 janvier 1925 et son décès à Wissembourg en février 1957.
 
 Sources · [CH25](https://archives67.alsace.eu/ark:/78665/2059937/img:FRAD067_0098NUM40004120_07) · [CH4](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&oc=1&p=marguerite) · [CH5](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&p=alphonse) · [H8](https://www.zionismisfreedom.com/kolb-family-genealogy) · [CH23](https://archives67.alsace.eu/ark:/78665/2059937/img:FRAD067_0098NUM40004120_22) · [CH24](https://archives67.alsace.eu/ark:/78665/2059937/img:FRAD067_0098NUM40004120_23)
 
@@ -474,9 +492,39 @@ Sources · [H8](https://www.zionismisfreedom.com/kolb-family-genealogy) · [CH6]
 
 ### Jacques et Marie Catherine Hübsch
 
-L’arbre situe la naissance de Jacques le 10 mars 1890 et celle de Marie Catherine le 3 août 1891. Il donne pour cette dernière un mariage avec Guillaume Höschler le 16 février 1914 à Neunkirch-lès-Sarreguemines.
+Les deux arbres situent la naissance de Jacques le 10 mars 1890 et le mariage de Marie Catherine avec Guillaume Höschler à Neunkirch-lès-Sarreguemines le 16 février 1914. Pour la naissance de Marie Catherine, Colette Joeckel donne le 3 août 1891 et la généalogie Kolb le 13.
 
-Sources · [CH6](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&p=jacques) · [CH7](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&p=marie+catherine)
+Sources · [CH6](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&p=jacques) · [CH7](https://gw.geneanet.org/cjoeckel?lang=en&n=hubsch&p=marie+catherine) · [H8](https://www.zionismisfreedom.com/kolb-family-genealogy)
+
+### Les trois Michel Hübsch
+
+Au mariage du tisserand Michel Hübsch et de Marie Ève Kolb le 10 janvier 1827, le registre distingue l’époux, né en novembre 1801, de son oncle Michel le Vieux, âgé de 57 ans. L’arbre de scmwaltertran propose pour l’oncle une naissance le 9 août 1769 et lui donne à son tour un fils Michel, né en juillet 1800. Dans le relevé des mariages, ce troisième Michel épouse Marguerite Kübler le 9 mai 1825. Vérifier dans l’acte de 1825 le nom des parents du marié aiderait à déterminer si les deux jeunes Michel étaient cousins germains.
+
+Sources · [CH19](https://archives67.alsace.eu/ark:/78665/2060080/img:FRAD067_0098NUM40001780_03) · [H6](https://www.geneanet.org/releves-collaboratifs/view/110373/362) · [RZT361](https://www.geneanet.org/releves-collaboratifs/view/110373/361) · [RZH1](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=michel) · [RZH19](https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&p=eve) · [RZH18](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=3&p=michel) · [RZH37](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=pierre) · [H8](https://www.zionismisfreedom.com/kolb-family-genealogy)
+
+### Les deux foyers de Pierre
+
+Sur le relevé du 30 brumaire an V, un lecteur, walter67, a corrigé Victor en Pierre et Rassonne en Frison. Le 20 novembre 1796, on retrouve ainsi un couple qui porte les noms des parents du tisserand. Madeleine Frison serait morte en avril 1813. Le 27 janvier 1814, un Pierre Hubsch épouse Catherine Steckmeyer. L’arbre de scmwaltertran lui attribue quatre enfants, Jacques, deux Catherine et Odile. Les deux Catherine seraient nées en 1817 et 1821, la première étant morte en 1819. Le relevé du 27 août 1850 associe Odile à Charles Heintz. Pour relier les deux foyers, il reste à vérifier le veuvage dans les noces de 1814.
+
+Sources · [RZT32](https://www.geneanet.org/releves-collaboratifs/view/110373/32) · [CH19](https://archives67.alsace.eu/ark:/78665/2060080/img:FRAD067_0098NUM40001780_03) · [RZT264](https://www.geneanet.org/releves-collaboratifs/view/110373/264) · [RZH37](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=pierre) · [RZH17](https://gw.geneanet.org/scmwaltertran?lang=en&n=steckmeyer&p=catherine) · [RZH14](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=12&p=jacques) · [RZH15](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=6&p=catherine) · [RZH16](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=8&p=catherine) · [RZH11](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=odile) · [RZT581](https://www.geneanet.org/releves-collaboratifs/view/110373/581)
+
+### Un frère et une sœur dans chaque famille ?
+
+Le 18 février 1829, Jacques Kolb épouse Madelaine Hübsch. Le 10 janvier 1837, Pierre Hübsch épouse Anne Marie Kolb. Selon scmwaltertran, Jacques et Anne Marie seraient les enfants de Jacques Kolb et de Joséphine Jung, un couple que le relevé nomme Jacques et Josepha le 20 pluviôse an XI. Les deux Hübsch seraient les enfants de Pierre et Madeleine Frison. Les relevés confirment les trois mariages. Les actes de 1829 et 1837 permettraient de vérifier cette double fratrie. Un autre Jacques Kolb est l’instituteur de Schœnenbourg, fils de Marguerite Heintz.
+
+Sources · [RZT375](https://www.geneanet.org/releves-collaboratifs/view/110373/375) · [RZT470](https://www.geneanet.org/releves-collaboratifs/view/110373/470) · [RZT163](https://www.geneanet.org/releves-collaboratifs/view/110373/163) · [RZH8](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=3&p=madeleine) · [RZH9](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=1&p=pierre) · [RZH20](https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&oc=2&p=jacques) · [RZH22](https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&oc=2&p=anne+marie) · [RZH23](https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&p=jacques) · [RZH24](https://gw.geneanet.org/scmwaltertran?lang=en&n=jung&p=josephine) · [CH20](https://archives67.alsace.eu/ark:/78665/2060216/img:FRAD067_0098NUM40002070_04) · [H8](https://www.zionismisfreedom.com/kolb-family-genealogy)
+
+### Quatre noces avant celles de Laurent
+
+Les relevés de Riedseltz donnent le 29 mai 1852 pour Marguerite Hübsch et François Joseph Becker, le 28 mai 1858 pour Marie Ève et Joseph Stephan, le 5 avril 1866 pour Jean et Catherine Wendecker et le 2 octobre 1872 pour Jacques et Thérèse Diebold. La généalogie Kolb et celle de scmwaltertran placent ces quatre Hübsch dans la fratrie de Laurent, futur époux de Marguerite Stübel. Les actes devraient nommer le tisserand Michel Hübsch et Marie Ève Kolb pour établir ces liens.
+
+Sources · [RZT540](https://www.geneanet.org/releves-collaboratifs/view/110373/540) · [RZT699](https://www.geneanet.org/releves-collaboratifs/view/110373/699) · [RZT758](https://www.geneanet.org/releves-collaboratifs/view/110373/758) · [RZT760](https://www.geneanet.org/releves-collaboratifs/view/110373/760) · [RZH3](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=2&p=marguerite) · [RZH4](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=4&p=marie+eve) · [RZH5](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=5&p=jean) · [RZH35](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=16&p=jacques) · [RZH38](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=1&p=michel) · [H8](https://www.zionismisfreedom.com/kolb-family-genealogy) · [CH9](https://archives67.alsace.eu/ark:/78665/2060135/img:FRAD067_0098NUM40003860_10)
+
+### Les noces de Balthasar et de Jean
+
+Dans le relevé des mariages de Riedseltz, le prénom de Balthasar prend un d final. Balthazard Hübsch épouse Elisabeth Siegfried le 5 mai 1828. Cinq ans plus tard, le 12 décembre 1833, Jean Hübsch se marie avec Anne Marie Lux. L’arbre de scmwaltertran les donne pour fils de Pierre Hübsch et de Madeleine Frison. Les relevés permettent de retrouver les deux mariages. Seuls les actes permettront de vérifier si les mariés sont frères.
+
+Sources · [RZT364](https://www.geneanet.org/releves-collaboratifs/view/110373/364) · [RZT468](https://www.geneanet.org/releves-collaboratifs/view/110373/468) · [RZH6](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=1&p=balthasar) · [RZH7](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=3&p=jean) · [RZH21](https://gw.geneanet.org/scmwaltertran?lang=en&n=siegfried&p=lisabeth) · [RZH37](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=pierre)
 
 ## [Tisserands et maçons en Alsace](https://racines.pieper.fr/#altenstadt)
 
@@ -543,6 +591,18 @@ Sources · [CH13](https://archives67.alsace.eu/ark:/78665/2059870/img:FRAD067_00
 Georges Klein meurt à Riedseltz le 11 janvier 1845 à une heure du matin. Son gendre et un garde champêtre se présentent à huit heures. Le 31 octobre 1849 à la même heure, deux tisserands, le fils et le gendre de Marie Anne Siegfried, déclarent son décès survenu la veille à vingt-deux heures. Les actes nomment les parents de Georges, Georges Pierre Klein et Sara, et ceux de Marie Anne, Jacques Siegfried et Élisabeth. Le mariage de 1809 conforte la lecture Borst pour Élisabeth. Le patronyme de Sara reste à vérifier.
 
 Sources · [CH14](https://archives67.alsace.eu/ark:/78665/2060228/img:FRAD067_0098NUM40002510_03) · [CH15](https://archives67.alsace.eu/ark:/78665/2060232/img:FRAD067_0098NUM40002670_11) · [CH12](https://archives67.alsace.eu/ark:/78665/1870690/img:FRAD067_0098NUM00704950_5) · [CH18](https://archives67.alsace.eu/ark:/78665/2060061/img:FRAD067_0098NUM40000920_08)
+
+### Deux mariées sous le nom de Siegfrit
+
+Dans le relevé de Riedseltz, Marie Ève Siegfrit épouse Frédéric Leyser le 22 septembre 1805. Le 16 janvier 1806, c’est Marie Siegfrit qui épouse Georges Klein. Cette seconde ligne conduit au mariage probable des parents de Joseph et Catherine Apolonie Klein. Le relevé ne donne ni le second prénom Anne ni les parents des époux. C’est dans le texte du mariage qu’il faut chercher le nom de Sara, mère de Georges, lu provisoirement Felger à son décès.
+
+Sources · [RZT179](https://www.geneanet.org/releves-collaboratifs/view/110373/179) · [CH22](https://archives67.alsace.eu/ark:/78665/2060057/img:FRAD067_0098NUM40000740_7) · [RZT159](https://www.geneanet.org/releves-collaboratifs/view/110373/159) · [CH13](https://archives67.alsace.eu/ark:/78665/2059870/img:FRAD067_0098NUM40001580_04) · [CH16](https://archives67.alsace.eu/ark:/78665/2059867/img:FRAD067_0098NUM40001430_05) · [CH14](https://archives67.alsace.eu/ark:/78665/2060228/img:FRAD067_0098NUM40002510_03)
+
+### Le gendre de 1849
+
+Quand Marie Anne Siegfried meurt en octobre 1849, son gendre Charles Fix, tisserand, se présente avec le fils de la défunte. Six ans plus tôt, le 29 janvier 1843, un François Charles Fix épouse une Marie Anne Klein à Riedseltz. Les prénoms du mari et le nom de la mariée concordent avec le lien de parenté indiqué en 1849. L’acte de mariage permettrait de vérifier que la mariée est bien la fille de Georges Klein et de Marie Anne Siegfried.
+
+Sources · [CH15](https://archives67.alsace.eu/ark:/78665/2060232/img:FRAD067_0098NUM40002670_11) · [RZT560](https://www.geneanet.org/releves-collaboratifs/view/110373/560) · [CH13](https://archives67.alsace.eu/ark:/78665/2059870/img:FRAD067_0098NUM40001580_04) · [CH16](https://archives67.alsace.eu/ark:/78665/2059867/img:FRAD067_0098NUM40001430_05)
 
 ## [Les frères et sœurs de Willy](https://racines.pieper.fr/#pieper)
 
@@ -760,6 +820,48 @@ Le nom, la ville, le métier et la charge de maire concordent. L’inventaire de
 
 Sources · [SAV2](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=39) · [SAV1](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_1.pdf) · [E](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md)
 
+### Un cloutier de dix-huit ans au 22ᵉ de ligne
+
+Le 24 avril 1808, Pierre Muller rejoint le 22ᵉ régiment d’infanterie de ligne. Il mesure un mètre cinquante-huit, a le visage ovale et les yeux gris. Son matricule, le 5 116, donne son métier de cloutier et son domicile à Morsbach. Il y est né le 11 mai 1789. Le registre le porte rayé des contrôles le 31 mars 1813. À la quatrième ligne de la vue 56, sous le nom du soldat, on lit les prénoms de son père et de sa mère, Nicolas et Élisabeth. Le nom de la mère est Muller, comme dans la liste familiale. Pour l’époux de Catherine Mathieu, André Thomas et lionelp78 donnent aussi Élisabeth Muller. Roland Berthe donne Marguerite Wielf. Les arbres peuvent avoir repris les mêmes sources. Le soldat est-il bien le mari de Catherine Mathieu ? Pour le vérifier, on pourra comparer les noms des parents à ceux du mariage célébré à Saint-Avold le 29 avril 1815.
+
+Sources · [PMH1](https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e0052ab9ca318d83/5e46c310ad60b) · [PMH2](https://www.geneanet.org/cercles/view/colgnecmatriculesnap/595733) · [E](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md) · [PMH3](https://gw.geneanet.org/rberthe?lang=fr&n=muller&oc=1&p=pierre) · [M11](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=110&p=pierre) · [MD11](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/797) · [SAVM2](https://gw.geneanet.org/anthomas?lang=fr&n=muller&oc=1&p=pierre) · [SAVM3](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=4&p=pierre) · [SAVM1](https://www.saint-avold.fr/decouvrir/archives-municipales/)
+
+### Les sept enfants du tailleur de Saint-Avold
+
+D’après les familles de Saint-Avold relevées par Édouard Jacobs, Jean Henri Mathieu, militaire et tailleur d’habits, épouse Anne Marie Durand le 17 mai 1774. De 1775 à 1787, ils ont sept enfants. Catherine, la future épouse du cloutier, est la dernière. Elle a moins d’un an lorsque la famille perd Christian en février 1788, Jean Philippe en juillet et leur père en octobre. Pour leur mère, les arbres donnent le 18 ou le 19 juin 1829. Le registre permettrait de distinguer le jour du décès de celui de la déclaration.
+
+Sources · [PMH38](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&p=jean+henri) · [PMH39](https://gw.geneanet.org/ejacobs?lang=fr&n=durand&oc=1&p=anne+marie) · [PMH42](https://gw.geneanet.org/anthomas?lang=fr&n=mathieu&p=jean+henri+dit+henry) · [PMH53](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=2&p=christian) · [PMH56](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&p=jean+philippe) · [M12](https://gw.geneanet.org/ejacobs?lang=fr&n=mathieu&oc=2&p=catherine) · [PMH41](https://gw.geneanet.org/nadine35135?lang=fr&n=durand&oc=1&p=anne+marie) · [PMH43](https://gw.geneanet.org/anthomas?lang=fr&n=durand&p=anne+marie)
+
+### Deux sœurs de Saint-Avold à Henrichemont
+
+François, fils de Pierre Muller et de Catherine Mathieu, aurait six frères et sœurs. Deux de ses sœurs se marient à Henrichemont, dans le Cher. Au mariage de Magdeleine avec Étienne Félix Guenin, le 2 mai 1843, un acte notarié remplace la présence de ses parents. D’après le relevé de Roland Berthe, ils ont donné leur consentement le 18 avril chez maître Nicaise à Saint-Avold. Le même relevé situe le couple en 1856 au quartier des Boutiques avec quatre filles. Cette année-là, le 23 février, Marie Anne Muller épouse à son tour un Étienne, de la famille Viallard.
+
+Sources · [M11](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=110&p=pierre) · [PMH3](https://gw.geneanet.org/rberthe?lang=fr&n=muller&oc=1&p=pierre) · [PMH14](https://gw.geneanet.org/rberthe?lang=fr&n=muller&p=magdeleine) · [PMH15](https://gw.geneanet.org/sfrelat?lang=fr&n=muller&p=madeleine) · [PMH16](https://gw.geneanet.org/rberthe?lang=fr&n=guenin&p=etienne+felix) · [PMH24](https://gw.geneanet.org/rberthe?lang=fr&n=muller&p=maria+anne) · [PMH25](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=1&p=marie+anne) · [PMH26](https://gw.geneanet.org/lionelp78?lang=fr&n=viallard&p=etienne)
+
+### Les deux mariages de François Muller
+
+En 1888, à Merlebach, le décès de François le dit veuf d’une Marie. Pourtant la mère de son fils Pierre s’appelle Catherine Foltz. Le relevé de Loupershouse indique qu’en janvier 1850, le cloutier François Muller épouse Marie Anne Nousse. Le relevé précise le nom de sa première femme, Catherine Foltz, et même la date de leurs noces à Saint-Avold, le 27 avril 1842. Les reconstitutions donnent le 7 janvier pour le remariage. Pour le décès de Marie Anne, une piste mène à Merlebach le 1er avril 1878. Un autre arbre reprend le jour des noces. L’acte de décès reste à lire.
+
+Sources · [MD11](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/797) · [MD2](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/8) · [PMH4](https://www.geneanet.org/releves-collaboratifs/view/48827/203) · [PMH5](https://gw.geneanet.org/rmuller57?lang=fr&n=muller&oc=5&p=francois) · [PMH6](https://gw.geneanet.org/ejacobs?lang=fr&n=nousse&oc=1&p=marie+anne) · [PMH8](https://gw.geneanet.org/gengro?lang=fr&n=nousse&p=marie+anne) · [M7](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=41&p=francois)
+
+### Les deux Jean Jacques Dor d’Hestroff
+
+En 1872, deux hommes nés à Hestroff signent une déclaration pour conserver la nationalité française. Le 26 avril à Verdun, Jean Jacques Dor se dit né le 8 octobre 1830. Il signe aussi la déclaration de Barbe Gusse, qui le désigne comme son mari. Ce Jean Jacques avait quatorze ans quand son homonyme, le maçon de Merlebach, épousait Victoire Manck. Le 1er juillet, à Paris, François Dor se dit cocher au 13 rue Duperré et donne le 1er avril 1835 pour date de naissance. L’arbre de bejoke les présente tous deux comme des frères du maçon. Il donne le 7 octobre pour la naissance de Jean Jacques, un jour avant la date inscrite à Verdun. Les déclarations ne nomment pas les parents. Il faut encore comparer les naissances d’Hestroff.
+
+Sources · [PMH33](https://www.geneanet.org/registres/view/2090064/371?individu_filter=38199246) · [PMH34](https://www.geneanet.org/registres/view/2033072/418?individu_filter=35072283) · [PMH35](https://www.geneanet.org/registres/view/2090064/369?individu_filter=38199244) · [PMH28](https://gw.geneanet.org/bejoke?lang=fr&n=dor&p=jean) · [PMH30](https://gw.geneanet.org/bejoke?lang=fr&n=dor&oc=1&p=jean+jacques) · [PMH32](https://gw.geneanet.org/bejoke?lang=fr&n=dor&oc=1&p=francois) · [PMH36](https://en.geneanet.org/fonds/individus/?go=1&nom=DOR&place__0__=Hestroff&size=50) · [PMH37](https://en.geneanet.org/fonds/individus/?go=1&nom=MANCK&place__0__=Hestroff&size=50) · [MD8](https://www.archives57.com/ark:/23948/1494953.1825805/dao/0/34) · [M19](https://gw.geneanet.org/bejoke?lang=fr&n=dor&p=jean+jacques)
+
+### Deux Marguerite dans la fratrie de François
+
+Les arbres de Roland Berthe et d’Édouard Jacobs donnent à Pierre Muller et Catherine Mathieu sept enfants nés à Saint-Avold de 1816 à 1828. Après François viennent Magdeleine, Bernard, Marguerite, Gaspard, Marie Anne, puis une seconde Marguerite. La première, née en 1822, aurait épousé le maçon Jean Besier en 1854. La plus jeune serait morte le 31 octobre 1831, quatre jours avant ses trois ans. Les deux actes de naissance restent à comparer.
+
+Sources · [M11](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=110&p=pierre) · [PMH3](https://gw.geneanet.org/rberthe?lang=fr&n=muller&oc=1&p=pierre) · [PMH14](https://gw.geneanet.org/rberthe?lang=fr&n=muller&p=magdeleine) · [PMH17](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=3&p=bernard) · [PMH21](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=5&p=marguerite) · [PMH22](https://gw.geneanet.org/ejacobs?lang=fr&n=besier&p=jean) · [PMH23](https://gw.geneanet.org/rberthe?lang=fr&n=muller&p=gaspard) · [PMH24](https://gw.geneanet.org/rberthe?lang=fr&n=muller&p=maria+anne) · [PMH27](https://gw.geneanet.org/rberthe?lang=fr&n=muller&oc=1&p=marguerite)
+
+### Deux Bernard Muller à Paris
+
+Le cloutier Bernard Muller, né en 1820, aurait épousé Marguerite Printz à Saint-Avold le 27 janvier 1857. Les généalogies leur attribuent dix enfants. Le deuxième porte le prénom du père. À Paris, les décès proposés pour les deux Bernard sont séparés de près de sept ans. Celui du 24 décembre 1891 concernerait le fils, né en 1858, celui du 25 août 1898 le père. Vérifier les filiations dans les deux actes. Deux filles du couple portent aussi le même prénom, Marie. La première serait née et morte le 23 janvier 1873, la seconde aurait vécu de 1876 à 1879.
+
+Sources · [PMH17](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=3&p=bernard) · [PMH18](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&p=bernard) · [PMH19](https://gw.geneanet.org/ejacobs?lang=fr&n=printz&oc=2&p=marguerite) · [PMH20](https://gw.geneanet.org/lionelp78?lang=fr&n=printz&p=marguerite) · [PMH50](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=1&p=bernard) · [PMH63](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=109&p=marguerite) · [PMH64](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=4&p=bernard) · [PMH65](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=111&p=pierre) · [PMH66](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=49&p=anne) · [PMH67](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=187&p=jean) · [PMH68](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=34&p=marie+anne) · [PMH69](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&p=henry) · [PMH70](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=81&p=marie) · [PMH71](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=110&p=marguerite) · [PMH72](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=82&p=marie)
+
 ## [Les enfants de Willy et Yvette](https://racines.pieper.fr/#famille)
 
 Quatre enfants et les foyers des familles Pieper, Mager et Leydinger.
@@ -838,7 +940,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 455 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 477 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -1793,6 +1895,48 @@ Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57
 Bernd Gauer a rassemblé les familles de Schwarzenholz dans un ouvrage publié en 2016 par la société d’histoire locale de Sarrelouis. Le catalogue signale aussi une édition sur disque. Pour les familles Mohr et Weis, les notices de l’ouvrage donnent une piste de lecture. Seules les pages consacrées aux familles ou les pièces d’état civil permettront de vérifier les filiations proposées dans les arbres en ligne.
 
 Sources · [SW1](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906/) · [SWM2](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906-2/) · [SWM3](https://www.saarwellingen.de/kultur-und-tourismus/gemeindearchiv-geschichte/gemeindearchiv) · [MV3](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=jakob) · [MV4](https://gw.geneanet.org/mickaelvo?lang=en&n=weiss&p=anne) · [SW2](https://gw.geneanet.org/ejacobs?lang=fr&n=weis&p=peter)
+
+### Un instituteur demande une augmentation
+
+Johann Peter Weiß enseigne à Thalexweiler à partir du 17 mars 1846. Le 2 avril 1849, il devient aussi sacristain. Pour demander une augmentation, il invoque le nombre de ses enfants. Le livre des familles ne détaille pourtant que sa fille Maria. Pour les autres, il renvoie aux foyers 1294 d’Ensdorf et 3298 de Lisdorf. C’est là qu’il faut chercher Peter, le mineur de Schwarzenholz, père présumé d’Anna Weis.
+
+Sources · [RSRT544](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=544) · [RSRT374](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=374) · [SW8](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=4&p=peter) · [SW10](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=1&p=johann+peter) · [SW11](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria+josefine)
+
+### Même mariage, deux dates de naissance pour chacun
+
+À Lisdorf, le livre de Thalexweiler et la généalogie de go2sellef s’accordent sur le mariage du 16 mai 1825. Pour Johann Peter, de Rémering en Moselle, le premier donne le 23 mai 1802 et la seconde le 3 janvier 1797. Pour Maria Josephine Jager, de Blieskastel, les dates sont le 26 juillet 1801 et le 25 juillet 1800. L’index de Bous renvoie à la région de Derlen et donne deux graphies, Jacher et Jager. L’acte de mariage permettrait de contrôler les dates et de vérifier si Johann Peter est bien le fils de Karl Weis et d’Eva Schwarzbach.
+
+Sources · [RSRT544](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=544) · [RSRB181](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=181) · [RSRB503](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=503) · [SW10](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=1&p=johann+peter) · [SW11](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria+josefine) · [RSR408](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&p=karl) · [RSR409](https://gw.geneanet.org/go2sellef?lang=nl&n=schwarzbach&p=eva)
+
+### Une fille née deux ans avant les noces
+
+À la page 779 du livre de Thalexweiler, on retrouve Maria, née à Ensdorf le 27 mars 1823. Les auteurs nomment son père, le maître d’école, et sa mère, Maria Josephine Jager. Le 12 janvier 1844, Maria épouse civilement le tuilier Johann Rollar à Eppelborn. La cérémonie religieuse a lieu le 24 février à Hülzweiler. Les deux époux meurent à Schwarzenholz à huit mois d’intervalle, lui en mai 1893, elle en janvier 1894.
+
+Sources · [RSRT374](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=374) · [RSRT544](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=544) · [RSRMARIA1823](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=2&p=maria) · [RSRROLLAR](https://gw.geneanet.org/go2sellef?lang=nl&n=rollar&p=johann)
+
+### Les deux filles de Blieskastel
+
+Une Anna Maria Jager née en 1795 à Blieskastel épouse Johann Georg Geber en 1826 puis Mathias Gärtner en 1834 selon l’index de Bous. La généalogie de go2sellef en fait la sœur aînée de la femme de l’instituteur et les rattache toutes deux à Johann Anton Jäger et Elisabeth Fischbach. L’index retrouve le couple sous les noms de Johann Jager et Elisabeth Fischbach. Les mariages des deux filles à Bous et Lisdorf restent à comparer pour vérifier cette parenté.
+
+Sources · [RSRB183](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=183) · [RSRB129](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=129) · [RSRB124](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=124) · [RSRB104](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=104) · [RSRANNA1795](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria) · [SW11](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=anna+maria+josefine) · [RSR410](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=johann+anton) · [RSR411](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=elisabeth)
+
+### De Forbach à la tuilerie de Hilschbach
+
+Une piste ramène la famille en Moselle. Suivant la généalogie de go2sellef, Elisabeth Fischbach serait née en 1769 à la tuilerie de Hilschbach, trois ans après la mort de son grand-père Johann Meyer au même endroit. Ses parents seraient Peter Fischbach et Anna Margaretha Meyer, mariés à Kölln en 1763. Pour vérifier ce chemin, deux mariages sont à retrouver, celui d’Elisabeth à Blieskastel le 18 juillet 1793 et celui de Johann Meyer avec Susanne Wolff à Forbach le 30 mai 1729.
+
+Sources · [RSR411](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=elisabeth) · [RSR410](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=johann+anton) · [RSR822](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=peter) · [RSR823](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=2&p=anna+margaretha) · [RSR1646](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=6&p=johann) · [RSR1647](https://gw.geneanet.org/go2sellef?lang=nl&n=wolff&p=susanne)
+
+### Trois prénoms pour Madame Gill
+
+Vers 1690, Simon Leinenbach de Schwarzenholz épouse une femme du nom de Gill. Elle se prénomme Anna dans l’index de Bous, Anna Katharina dans celui de Püttlingen et Katharina Gertrud chez Kurt Grathwohl. Ce dernier leur attribue un fils Johann, puis un petit-fils du même prénom, le tailleur né en 1750. Il place la naissance de ce dernier dans la famille de Margarethe Engstler, la seconde épouse de Johann. Le mariage de Simon ne suffit pas à vérifier ces deux filiations.
+
+Sources · [RSRB247](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=247) · [RSRB140](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=140) · [RSRP39](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=39) · [RSRP75](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=75) · [RSR1648](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&p=simon) · [RSR1649](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gill&p=katharina+gertrud) · [RSR824](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=5&p=johann) · [RSR825](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=engstler&p=margarethe) · [SW13](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=2&p=johann) · [RSRB246](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=246) · [RSRB290](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=290)
+
+### Le prénom de la grand-mère
+
+Anna Maria Spad, épouse du cordonnier Peter Leinenbach, porte les mêmes prénoms que sa mère. Celle-ci serait la dernière des cinq enfants de Peter Spadt et de Katharina Schmitt. Le relevé de Kurt Grathwohl situe à Brotdorf en 1758 deux événements à comparer, la naissance de la fille et le décès de Katharina le 16 mai. Il ne donne pas le jour de la naissance.
+
+Sources · [SW7](https://gw.geneanet.org/ejacobs?lang=fr&n=spad&oc=1&p=anna+maria) · [SW15](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spath&p=annae+mariae) · [SW16](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spad&p=anna+maria) · [RSR830](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spadt&p=peter) · [RSR831](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=65&p=katharina)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -2838,6 +2982,42 @@ D’après la généalogie de Klein, Konrad Kurtz part à la guerre en 1636. Il 
 
 Sources · [SFL24](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=24) · [SFL32](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=32) · [SFB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) · [SFB362](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=362) · [SFFSKK](https://ancestors.familysearch.org/de/LRFQ-Q6W/konrad-kurtz-1610-1697) · [SFSCH9](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=9)
 
+### De Laupen à Völklingen
+
+À la lettre R de l’index de Püttlingen, Hans Heinrich Rupprecht est donné natif de Laupen en 1693. À la lettre G, le nom de sa femme, Elisabeth Catharina Gretz, ramène à Völklingen. Les deux entrées donnent 1718 pour leur mariage. Kurt Grathwohl situe Laupen dans le canton de Berne et donne le 19 avril pour les noces. Il rattache au couple Johann Nicolaus, père présumé de Catharina Margaretha Rupprecht.
+
+Sources · [RSRP113](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=113) · [RSRP41](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41) · [RSR1388](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+heinrich) · [RSR1389](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=elisabeth+catharina) · [KG29](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+nicolaus) · [KG28](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=maria+catharina) · [KG5](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=catharina+margaretha)
+
+### Dix ans après la mort de son père ?
+
+Les index de Bous et de Püttlingen donnent deux épouses à Hans Georg Gretz, Gertrud puis Anna Catharina Lützenburger. Selon Kurt Grathwohl, Elisabeth Catharina serait issue de la seconde union. En remontant encore, on rencontre une anomalie. La mère proposée pour Hans Georg, Mergen Kurtz, serait née en 1620, dix ans après la mort présumée de son père Theobald. Bous place en outre le mariage de Hartmann Gretz avec Maria Kurtz avant 1622, quand Grathwohl donne 1640 et le prénom Mergen. La lignée s’arrête à Hans Georg.
+
+Sources · [RSRB146](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=146) · [RSRP41](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41) · [SFB270](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=270) · [SFB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) · [RSR2778](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hans+georg) · [RSR2779](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=anna+catharina) · [RSR5556](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hartmann) · [RSR5557](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=mergen) · [RSR11114](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=theobald)
+
+### Trois générations sous le même prénom
+
+Les deux premiers Johann Andreas Klicker figurent côte à côte dans l’index de Püttlingen. Celui de 1634 épouse Anna Maria Führer en 1661. Celui de 1662 a trois épouses. Pour Maria Catharina Becker, Bous et Püttlingen donnent 1685, Grathwohl 1680. Pour Anna Christine Leber et Anna Dorothea Thomae, les dates concordent, 1690 et 1700. Grathwohl attribue à la dernière union un troisième Johann Andreas, celui qui épouse Anna Elisabeth Kurtz en 1727. Les actes de baptême restent à comparer pour vérifier les trois générations.
+
+Sources · [RSRP68](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=68) · [RSRB212](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=212) · [RSRP138](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=138) · [RSR5560](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=johann+andreas) · [RSR5561](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fuhrer&p=anna+maria) · [RSR2780](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&oc=1&p=johann+andreas) · [RSR2781](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thomas&p=anna+dorothea) · [RSR1390](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&oc=2&p=johann+andreas) · [KG27](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=anna+elisabeth) · [KG28](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=maria+catharina)
+
+### Hans de Sarralbe et le nom de sa femme
+
+Dans l’index de Püttlingen, Hans Führer est appelé « Lang-Hans ». Les deux index donnent Sarralbe pour origine et citent Elisabeth puis Maria comme épouses. La généalogie de Grathwohl appelle la seconde Maria Lang et la donne pour mère d’Anna Maria Führer. Sans acte précisant son nom de naissance, le surnom du mari invite à la prudence.
+
+Sources · [SFP35](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=35) · [RSRP95](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=95) · [RSRB119](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=119) · [RSR5561](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fuhrer&p=anna+maria) · [RSR11122](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fuhrer&p=hans) · [RSR11123](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lang&p=maria)
+
+### Six garçons et deux graphies
+
+À Lisdorf, Maria Schmitt épouse Johann Haen le 28 janvier 1755. Dans le relevé de Grathwohl, son père Andreas et sa mère Katharina portent tous deux le nom Schmidt. D’après les notices qu’il cite, le grand-père Jakob aurait eu six garçons. Son propre père, le tailleur et échevin Nikolaus, est inscrit sous Schmitt. Remonter plus haut pose un problème. La mère proposée pour Katharina Bietzer, épouse de Nikolaus, aurait vécu près de 144 ans. Ses dates et sa filiation demandent une nouvelle lecture.
+
+Sources · [KG22](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=7&p=maria) · [KG21](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&oc=1&p=johann) · [RSR1370](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=3&p=andreas) · [RSR1371](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=9&p=katharina) · [RSR2740](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=2&p=jakob) · [RSR2741](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=knauber&p=maria+katharina) · [RSR5480](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=12&p=nikolaus) · [RSR5481](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bietzer&oc=1&p=katharina)
+
+### Lequel des deux Michael ?
+
+À Bous, Georg Kirch épouse Gertrud Luxenburger en 1684. Deux Michael Kirch apparaissent à la même page de l’index. Celui qui se marie en 1704 avec Anna Margaretha Speicher est né en 1678, six ans seulement avant le mariage de Georg. L’autre, né vers 1614 et marié à Katharina, correspond au couple proposé par Édouard Jacobs. L’âge permet d’écarter le plus jeune. Le lien avec l’aîné reste à confirmer.
+
+Sources · [RSRB205](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=205) · [TJ2710](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=georg) · [TJ1355](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=catherine+elisabeth) · [RSR5420](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&oc=1&p=michael) · [RSR5421](https://gw.geneanet.org/ejacobs?lang=fr&n=n&oc=1&p=katharina)
+
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
 Une noce rassemble sept frères et sœurs. Deux générations plus tard, la famille compte un peintre qui signe Trévisse.
@@ -3242,9 +3422,9 @@ Sources · [BER21](https://www.paroisses-plainealsacenord.fr/IMG/pdf/bulletin_20
 
 ### Deux mariages Kopp, quatre parents différents
 
-Deux enfants d’Aloïs Beringer et de Thérèse Jud ont épousé des Kopp à Riedseltz. Thérèse et Joseph auraient eu quatre filles, Thérèse, Marie, Élise et Odile. Dans le registre des décès, une Thérèse Kopp née à Riedseltz en 1924 y meurt en 2004. Charles Beringer épouse Marie Catherine Kopp le 14 mai 1934. Le greffe inscrit le mariage en marge de la naissance de Karl en 1935. Les deux années données pour elle correspondent à une femme née à Riedseltz le 27 mars 1910 et morte à Wissembourg le 5 octobre 1992. Leurs actes de naissance permettent de distinguer les deux foyers. André Joseph est le fils d’André Kopp et d’Élisabeth Hübsch. Marie Catherine est la fille de Joseph Théodore Kopp et de Catherine Klein. Les deux pères sont cultivateurs à Riedseltz.
+Deux enfants d’Aloïs Beringer et de Thérèse Jud ont épousé des Kopp à Riedseltz. Thérèse et Joseph auraient eu quatre filles, Thérèse, Marie, Élise et Odile. Dans le registre des décès, une Thérèse Kopp née à Riedseltz en 1924 y meurt en 2004. Charles Beringer épouse Marie Catherine Kopp le 14 mai 1934. Le greffe inscrit le mariage en marge de la naissance de Karl en 1935. Les deux années données pour elle correspondent à une femme née à Riedseltz le 27 mars 1910 et morte à Wissembourg le 5 octobre 1992. Leurs actes de naissance permettent de distinguer les deux foyers. André Joseph est le fils d’André Kopp et d’Élisabeth Hübsch. Le relevé des mariages réunit ces deux noms le 26 novembre 1894, neuf mois avant la déclaration de naissance de leur fils. Marie Catherine est la fille de Joseph Théodore Kopp et de Catherine Klein. Les deux pères sont cultivateurs à Riedseltz.
 
-Sources · [CF49](https://archives67.alsace.eu/ark:/78665/2059946/img:FRAD067_0098NUM40004440_11) · [CF58](https://archives67.alsace.eu/ark:/78665/2059947/img:FRAD067_0098NUM40004480_15) · [CF55](https://archives67.alsace.eu/ark:/78665/2059954/img:FRAD067_0098NUM40004760_07) · [CF59](https://archives67.alsace.eu/ark:/78665/2059963/img:FRAD067_0098NUM40005080_06) · [BER23](https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=josef) · [BER24](https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=marie+catherine) · [BER1](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=therese) · [BER8](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=charles) · [BER19](https://www.acte-de-naissance.fr/acte-de-naissance-riedseltz) · [BER20](https://www.acte-deces.fr/acte-de-deces-riedseltz) · [BER22](https://www.acte-deces.fr/recherche-deces-famille-kopp)
+Sources · [CF49](https://archives67.alsace.eu/ark:/78665/2059946/img:FRAD067_0098NUM40004440_11) · [CF58](https://archives67.alsace.eu/ark:/78665/2059947/img:FRAD067_0098NUM40004480_15) · [RZT1005](https://www.geneanet.org/releves-collaboratifs/view/110373/1005) · [CF55](https://archives67.alsace.eu/ark:/78665/2059954/img:FRAD067_0098NUM40004760_07) · [CF59](https://archives67.alsace.eu/ark:/78665/2059963/img:FRAD067_0098NUM40005080_06) · [BER23](https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=josef) · [BER24](https://gw.geneanet.org/heimgaertner?lang=en&n=kopp&p=marie+catherine) · [BER1](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=therese) · [BER8](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=charles) · [BER19](https://www.acte-de-naissance.fr/acte-de-naissance-riedseltz) · [BER20](https://www.acte-deces.fr/acte-de-deces-riedseltz) · [BER22](https://www.acte-deces.fr/recherche-deces-famille-kopp)
 
 ### Quel Laurent Beringer ?
 
@@ -3922,6 +4102,12 @@ Sources · [SAL28](https://gw.geneanet.org/pilou1964?lang=fr&n=pieper&p=gertrude
 Appoline Michel, la fille de Gertrude, épouse François Mangenot à Rosselange en 1885. Leur fils Félix y naît le 30 mai 1895. La Moselle est alors allemande et il porte l’uniforme de l’Allemagne pendant la guerre. Il meurt le 18 avril 1918 dans un hôpital militaire d’Ath, en Belgique, à vingt-deux ans. Le relevé le rattache au dépôt de recrues de la 81e division d’infanterie. Sa mère était la cousine germaine d’Auguste Pieper.
 
 Sources · [SAL33](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=appoline) · [SAL34](https://gw.geneanet.org/pilou1964?lang=fr&n=mangenot&p=felix)
+
+### Ludwig et Auguste Pieper, deux frères à Sarrelouis ?
+
+À Sarrelouis, la maison Pieper associe son histoire au nom de Ludwig Pieper et à la date de 1885. Un arbre lui donne pour parents Guillaume Pieper et Anne Marie Muller, le couple auquel il rattache aussi Auguste, le futur plombier de Merlebach. Ludwig serait né le 12 février 1856, dix ans avant Auguste. Le magasin documente l’activité du commerçant. Pour établir la parenté, il faut comparer les deux naissances de Sarrelouis et le mariage de Ludwig avec Johanna Fuhrmann, indiqué en 1882.
+
+Sources · [PMH48](https://www.pieper-saarlouis.de/) · [PMH45](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=wilhem+guillaume) · [PMH46](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=ludwig+louis) · [PMH47](https://gw.geneanet.org/sichel57?lang=fr&n=fuhrmann&p=johanna) · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on)
 
 ## [La famille dans les journaux](https://racines.pieper.fr/#journaux)
 
