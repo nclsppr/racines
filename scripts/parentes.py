@@ -13,7 +13,7 @@ K='Kaltenhouse'
 people=[
  (960001,12,True,'Charles Jacques','LEYDINGER','M',('19 FEB 1906',ST),('6 DEC 1999','Creutzwald'),'','LY20 LY105 MV8 CB2 LY8 MID1 LY13','La table des naissances donne Karl Jakob au 19 février 1906, n° 5. Le fichier des décès porte le 6 décembre 1906, même jour et même mois que le décès en 1999, n° 155. L’acte de naissance permettra de lever cette divergence. Il épouse Emma Houllé le 10 avril 1931 à Merlebach, n° 23.'),
  (960002,12,True,'François Adam','LEYDINGER','M',('24 AUG 1908','Roncourt'),('9 FEB 1994','Haguenau'),'','LY22 MV9 LY55 LY58 LY8 MID1','Franz Adam dans la table de Roncourt, acte n° 15. Le relevé du mariage dans le Bas-Rhin désigne Jean et Marguerite Mohr comme parents. Décès n° 94.'),
- (960003,12,True,'Anne','LEYDINGER','F',('23 MAR 1910',ST),('20 SEP 2003','Saint-Avold'),'','LY20 MV10 CB1 LY8 MID1 EG10','Anna dans la table de Sainte-Marie. Décès n° 316 à Saint-Avold.'),
+ (960003,12,True,'Anne','LEYDINGER','F',('23 MAR 1910',ST),('20 SEP 2003','Saint-Avold'),'','LY20 MV10 CB1 LY8 MID1 EG10 LY1 FI34 FI35','Anna dans la table de Sainte-Marie. Le filtre sur le nom des deux parents fait ressortir un mariage en 1927 pour Anne née en 1910. Probablement celui du 21 septembre à Freyming, n° 62. Décès n° 316 à Saint-Avold.'),
  (960004,12,True,'Louis','LEYDINGER','M',('28 OCT 1911',ST),('4 MAY 1989',FM),'','LY20 MV11 CB1 LY8 MID1 LY14 EG9','Ludwig dans la table de Sainte-Marie. Le mariage n° 47 de Freyming est l’union probable de ce Louis avec Émilie Kaczmarek. Décès n° 142.'),
  (960005,12,True,'Erich','LEYDINGER','M',('13 JUN 1915',ST),('8 DEC 1944','Environs d’Aix-la-Chapelle, Allemagne'),'Militaire incorporé de force','LY84 AE1 CB3 MV12 MV14','Aussi prénommé Erick. Mort pour la France. Le dossier AC 21 P 226629 est conservé par le Service historique de la Défense. Décès transcrit à Puttelange-aux-Lacs.'),
  (960006,960004,True,'Sophie','PORTA','F',('16 NOV 1904','Morsbach'),('8 FEB 1976',FM),'','LY25 MV13 SPT1','Son nom et le mariage du 26 septembre 1927 figurent dans la marge de la naissance de Johann. Le fichier des décès donne le n° 59.'),
@@ -191,6 +191,22 @@ people.extend([
  (960161,None,False,'Élisabeth','GAUDRON','F',None,('30 OCT 1837',F),'','LF8','Le mariage de sa fille Catherine en 1856 indique sa date de décès. Aucun lien avec Marguerite Gaudron, la première épouse de Pierre, n’est établi.')
 ])
 unions.append((960040,960160,960161,None,None,'LF8'))
+# Familles Breyer et Trunzler. Les identifications par rapprochement restent signalées.
+people.extend([
+ (960236,10,True,'Anne','BREYER','F',('1895',''),None,'','BR28 BR39 FI27 FI24 FI25 BR40','Elle épouse Jean Heinz à Freyming la veille du mariage de Guillaume à Merlebach. L’index avec le nom de mère Trunzler donne 1895. Sa filiation et le pays de naissance restent à lire dans l’acte.'),
+ (960237,None,False,'Jean','HEINZ','M',None,None,'','BR39 BR28 BR40 FI27','Mariage n° 36 à Freyming en 1920. La table des naissances de 1921 nomme Jean et Anne auprès de leur fils Jacques Herbert.'),
+ (960238,960071,False,'Jacques Herbert','HEINZ','M',('24 OCT 1921','Freyming'),None,'','BR40 FI28','La mention ajoutée en rouge au n° 197 donne les prénoms de ses parents et le nom de jeune fille de sa mère Anne Breyer.'),
+ (960239,None,False,'Jean','MULLER','M',('1902','L’Hôpital'),None,'Mineur selon le relevé','BR44 BR45 FI29 FI30 LB1 LB2','Il épouse Joséphine Breyer le 19 février 1925 à Béning-lès-Saint-Avold, n° 2. Le relevé la nomme Anne. Le lien avec Josephina Maria née aux Pays-Bas est probable.'),
+ (960240,None,False,'Aloyse','RAUSCHENBERGER','M',('1905','Allemagne'),None,'','BR41 BR42 FI32','Les deux entrées du mariage n° 75 à Freyming correspondent. L’année et le pays de naissance proviennent de l’index.'),
+ (960241,10,True,'Chrétien','BREYER','M',('1905',''),None,'','BR43 BR41 FI31 FI24 FI25','Né en 1905 selon l’index qui mentionne Trunzler comme nom de la mère. Le mariage est inscrit à Freyming en 1927, n° 64. Son rattachement à la fratrie de Guillaume reste probable.'),
+ (960242,None,False,'Marie Catherine','KNOEPFLY','F',('1908',''),None,'','BR43 FI33','Épouse de Chrétien Breyer en 1927. La table semble porter Knœpfley. La graphie de l’index et l’année de naissance restent à contrôler.')
+])
+unions.extend([
+ (960071,960237,960236,'1 JUN 1920','Freyming','BR28 BR39 FI27'),
+ (960072,960240,940003,'20 DEC 1928','Freyming','BR41 BR42 FI31 FI32'),
+ (960073,960241,960242,'24 SEP 1927','Freyming','BR43 FI31 FI33')
+])
+relations.append((940002,960239,'Époux probable','Épouse probable','BR44 BR45 FI29 FI30 LB1 NL1'))
 import siewiller
 people.extend(siewiller.people)
 unions.extend(siewiller.unions)

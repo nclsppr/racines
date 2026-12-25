@@ -808,7 +808,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 397 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 404 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -1064,9 +1064,9 @@ Sources · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_00
 
 ### Marguerite Reeb, fille de tisserand
 
-Marguerite naît le 28 mai 1847 à Eschwiller. Le mariage nomme Georges Reeb et Marguerite Schneider. Le 1er septembre 1884, à Siewiller, Nicolas vient déclarer que sa femme est morte la veille. Le texte allemand donne le métier de son beau-père, Weber, tisserand à Eschwiller. Anne Catherine vient d’avoir douze ans. La petite Cécile, que le relevé familial donne pour sa dernière sœur, a treize mois.
+Marguerite naît le 28 mai 1847 à cinq heures du soir à Eschwiller. À huit heures le lendemain, son père Jean Georges Reeb, tisserand de 28 ans, déclare cette fille née de son épouse Marguerite Schneider, 21 ans. Parmi les témoins figure Frédéric Siegrist, instituteur à Eywiller. Le 1er septembre 1884, à Siewiller, Nicolas vient déclarer que sa femme est morte la veille. Le texte allemand donne le métier de son beau-père, Weber, tisserand à Eschwiller. Anne Catherine vient d’avoir douze ans. La petite Cécile, que le relevé familial donne pour sa dernière sœur, a treize mois.
 
-Sources · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2) · [SIE24](https://archives67.alsace.eu/ark:/78665/2091656/img:FRAD067_0098NUM46704000_06) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4) · [EP47](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=marguerite) · [EP960097](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=cecile+catherine)
+Sources · [ESC6](https://archives67.alsace.eu/ark:/78665/1931692/img:FRAD067_0098NUM13402750_2) · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2) · [SIE24](https://archives67.alsace.eu/ark:/78665/2091656/img:FRAD067_0098NUM46704000_06) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4) · [EP47](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=marguerite) · [EP960097](https://gw.geneanet.org/pfeiffer27?lang=fr&n=pfeiffer&p=cecile+catherine)
 
 ### Un autre Nicolas meurt en 1885
 
@@ -1076,9 +1076,9 @@ Sources · [SIE23](https://archives67.alsace.eu/ark:/78665/2091288/img:FRAD067_0
 
 ### Deux villages, deux familles Schneider
 
-Éric Pfeiffer situe le mariage de Georges Reeb et de Marguerite Schneider à Eschwiller le 4 janvier 1846. La mère de la mariée s’appellerait Catherine Schneider, son père Antoine Schneider. Le grand-père paternel de Georges serait tisserand à Niederstinzel. Celui de Marguerite aurait enseigné à Eywiller. La naissance de Marguerite en 1825 est à chercher au village voisin, Eywiller.
+Le 4 janvier 1846, à Eschwiller, le mariage de Jean Georges Reeb et de Marguerite Schneider livre les noms des quatre grands-parents de la jeune femme. Le père de la mariée, Antoine, et sa mère, Catherine, étaient tous deux des Schneider. Leur propre mariage à Eywiller, le 21 avril 1812, indique le métier des deux pères. Laurent était tailleur d’habits, Nicolas laboureur.
 
-Sources · [EP94](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+georges) · [EP95](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=marguerite) · [EP188](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=chretien+blaise) · [EP190](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=antoine) · [EP191](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=catherine) · [EP376](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=joseph) · [EP380](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=laurent) · [GEO67134](https://geo.api.gouv.fr/communes/67134?fields=nom,code,centre) · [GEO67136](https://geo.api.gouv.fr/communes/67136?fields=nom,code,centre)
+Sources · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [EYW7](https://archives67.alsace.eu/ark:/78665/1932691/img:FRAD067_0098NUM13601010_3) · [EYW8](https://archives67.alsace.eu/ark:/78665/1932555/img:FRAD067_0098NUM13601640_3) · [EYW9](https://archives67.alsace.eu/ark:/78665/1932846/img:FRAD067_0098NUM13602230_4) · [EP94](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+georges) · [EP95](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=marguerite) · [GEO67134](https://geo.api.gouv.fr/communes/67134?fields=nom,code,centre) · [GEO67136](https://geo.api.gouv.fr/communes/67136?fields=nom,code,centre)
 
 ### Les années de menuiserie et la forêt
 
@@ -1157,6 +1157,84 @@ Sources · [EYW1](https://archives67.alsace.eu/ark:/78665/1932680/img:FRAD067_00
 Le 15 novembre 1871 à midi, André Kupper, journalier à Merlebach, déclare que son fils Nicolas est né deux heures plus tôt. Il donne le nom de sa femme, Suzanne Vachs. Bien plus tard, un employé de l’état civil ajoute en marge la date du décès de Nicolas. Dans la table, deux Nicolas Kupper meurent à cinq ans d’intervalle. La mention en marge désigne celui du 4 juillet 1946, n° 45. On peut ainsi écarter le décès du 12 avril 1951.
 
 Sources · [NK1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/836) · [NK2](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/837) · [NK3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/533) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [BR15](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/19)
+
+### L’unique mariage de 1846 à Eschwiller
+
+Le registre des mariages d’Eschwiller pour 1846 ne compte qu’un couple. Le 4 janvier, Jean Georges Reeb, 27 ans, épouse Marguerite Schneider, 20 ans. Les bans ont été publiés les dimanches 21 et 28 décembre. Entre ces deux dates, le 27, la famille de Marguerite s’est réunie pour consentir à son mariage. Elle n’a plus ni parents ni grands-parents. L’acte qui renvoie à cet accord prend soin de nommer les quatre grands-parents. On peut ainsi remonter deux branches Schneider sans les confondre.
+
+Sources · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [ESC5](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_2) · [EYW7](https://archives67.alsace.eu/ark:/78665/1932691/img:FRAD067_0098NUM13601010_3) · [EYW9](https://archives67.alsace.eu/ark:/78665/1932846/img:FRAD067_0098NUM13602230_4)
+
+### La petite Marguerite de la maison n° 20
+
+Le 8 juin 1825 à sept heures du soir, dans la maison n° 20 à Eywiller, Catherine Schneider met au monde une fille. Antoine, son mari, déclare Marguerite le lendemain. Dans la pièce se trouve aussi un Laurent Schneider de 44 ans. Le prénom évoque le grand-père paternel de l’enfant. L’âge les distingue et le relevé familial situe déjà la mort du grand-père en 1813. Antoine meurt en 1828. Lorsque Catherine s’éteint le 2 juin 1839, à dix heures du soir, c’est son gendre Jacques Sager, charron, qui vient le déclarer. Il reste six jours avant le quatorzième anniversaire de Marguerite.
+
+Sources · [EYW8](https://archives67.alsace.eu/ark:/78665/1932555/img:FRAD067_0098NUM13601640_3) · [EYW9](https://archives67.alsace.eu/ark:/78665/1932846/img:FRAD067_0098NUM13602230_4) · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [EP190](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=antoine) · [EP380](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=laurent)
+
+### Le tailleur, son fils et le laboureur
+
+À Eywiller en 1812, Antoine Schneider est tailleur d’habits comme son père Laurent. Sa mère Élisabeth, déjà décédée, apparaît sous les graphies Barta, Bartha et Barda. En face d’eux, Catherine Schneider est accompagnée de Nicolas, laboureur, et de Jeanne Karbon. Vingt-sept ans plus tard, la déclaration de décès de Catherine nomme sa mère Jeannette Karbung et la dit née à Eschwiller. Devenu père, Antoine est inscrit comme journalier en 1825.
+
+Sources · [EYW7](https://archives67.alsace.eu/ark:/78665/1932691/img:FRAD067_0098NUM13601010_3) · [EYW8](https://archives67.alsace.eu/ark:/78665/1932555/img:FRAD067_0098NUM13601640_3) · [EYW9](https://archives67.alsace.eu/ark:/78665/1932846/img:FRAD067_0098NUM13602230_4) · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [EP380](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=laurent) · [EP381](https://gw.geneanet.org/pfeiffer27?lang=fr&n=barda&p=elisabeth) · [EP383](https://gw.geneanet.org/pfeiffer27?lang=fr&n=karbon&p=jeannette)
+
+### Marie Anne, Marie Gertrude ou Christine ?
+
+Le mariage de 1846 situe la naissance de Jean Georges Reeb au 31 août 1818 et nomme sa mère Christine Meyer. Au mariage de Blaise Chrétien Reb en 1813, la jeune femme se prénomme Marie Anne. Elle est née à Eschwiller le 4 août 1792, de Laurent Meyer, manœuvre, et de Gertrude Gossé. Pour cette même date, Éric Pfeiffer propose Marie Gertrude. L’acte du fils et le baptême de la mère pourraient expliquer ces trois prénoms. La branche est présentée comme une hypothèse.
+
+Sources · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [ESC8](https://archives67.alsace.eu/ark:/78665/1931807/img:FRAD067_0098NUM13401290_2) · [ESC7](https://archives67.alsace.eu/ark:/78665/1931948/img:FRAD067_0098NUM13401980_3) · [EP94](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+georges) · [EP189](https://gw.geneanet.org/pfeiffer27?lang=fr&n=meyer&p=marie+gertrude)
+
+### Né la veille à dix heures du soir
+
+À Niederstinzel, le 5 février 1790 à deux heures de l’après-midi, le curé baptise Blaise Christian Reb. Il écrit que l’enfant est né la veille à dix heures du soir. En janvier 1813, le mariage du jeune maçon reprend le jour du baptême comme date de naissance. Le 9 juin 1827 à une heure du matin, il meurt au n° 15 à Eschwiller. Son beau-frère François Meyer et un voisin le déclarent le lendemain. Ils le disent maître maçon et pensionnaire de l’État. Le registre ne précise pas le motif de cette pension. L’âge de 34 ans indiqué au décès est inférieur de trois ans à celui que donne le baptême.
+
+Sources · [NIE1](https://www.archives57.com/ark:/23948/1350340.1826671/dao/0/54) · [ESC8](https://archives67.alsace.eu/ark:/78665/1931807/img:FRAD067_0098NUM13401290_2) · [ESC7](https://archives67.alsace.eu/ark:/78665/1931948/img:FRAD067_0098NUM13401980_3)
+
+### Le tisserand de Niederstinzel
+
+Joseph Reb, père de Blaise, signe encore le 27 juin 1791, au baptême de Jean Joseph Ladislas. Le parrain de ce second enfant est Jean Bach, que le curé désigne comme son oncle maternel. Joseph, maître tisserand, meurt chez lui à neuf heures du soir le 3 avril 1800. Son épouse est Christine Bach. Le même nom et une signature très proche figurent au baptême d’Anne en 1787, dont la mère s’appelle Barbe Geisbihl. Pour rattacher au tisserand les parents du marié de 1782, Jean Reeb et Marguerite Götz, il faudrait encore retrouver une preuve du remariage.
+
+Sources · [NIE1](https://www.archives57.com/ark:/23948/1350340.1826671/dao/0/54) · [NIE2](https://www.archives57.com/ark:/23948/1350657.1826675/dao/0/34) · [NIE3](https://www.archives57.com/ark:/23948/1350340.1826671/dao/0/67) · [NIE4](https://www.archives57.com/ark:/23948/1350340.1826671/dao/0/39) · [NIE5](https://www.archives57.com/ark:/23948/1350339.1826670/dao/0/127)
+
+### Les sœurs Bach à Thal
+
+Le 25 novembre 1814 à dix heures du soir, au n° 20 à Thal, Christine Bach meurt à 55 ans et trois mois. Son fils Joseph Reeb, tisserand, vient le déclarer. Le même couple de parents, Michel Bach et Christine Lutz, est nommé le 14 août 1823 au décès de Marie Barbe Bach, épouse de Chrétien Gerold. Son nom rappelle celui du parrain de Blaise en 1790, Christian Gerold de Thal. Le mariage du frère de Blaise cite précisément Chrétien Gerold parmi ses oncles. Le lieu de naissance de Marie Barbe reste à éclaircir. Le registre de décès indique Thal et la généalogie Dupéré-Lang propose Eywiller.
+
+Sources · [THA1](https://archives67.alsace.eu/ark:/78665/2105597/img:FRAD067_0098NUM48801180_5) · [THA3](https://archives67.alsace.eu/ark:/78665/2105606/img:FRAD067_0098NUM48801630_4) · [THA6](https://archives67.alsace.eu/ark:/78665/2105467/img:FRAD067_0098NUM48801070_5) · [NIE1](https://www.archives57.com/ark:/23948/1350340.1826671/dao/0/54) · [BCH6](https://gw.geneanet.org/anniedupere1?lang=en&n=bach&oc=4&p=marie+barbe) · [EP377](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bach&p=christine)
+
+### Le maçon de Thal est-il né à Kuttolsheim ?
+
+Deux décès à Thal donnent à Michel Bach, père de Christine et de Marie Barbe, le métier de maçon. Un maçon du même nom est mort à Thal le 25 vendémiaire an XIV, soit le 17 octobre 1805, à trois heures du matin. Le registre lui donne 72 ans et un mois. Les familles Pfeiffer et Dupéré-Lang le rattachent à un Michel Bach baptisé à Kuttolsheim le jour de sa naissance, le 26 septembre 1736. Il aurait eu 69 ans en octobre 1805. Cet écart de trois ans laisse une incertitude sur toute la suite de la branche.
+
+Sources · [THA1](https://archives67.alsace.eu/ark:/78665/2105597/img:FRAD067_0098NUM48801180_5) · [THA2](https://archives67.alsace.eu/ark:/78665/2105589/img:FRAD067_0098NUM48800830_3) · [THA3](https://archives67.alsace.eu/ark:/78665/2105606/img:FRAD067_0098NUM48801630_4) · [KUT1](https://archives67.alsace.eu/ark:/78665/1988152/img:FRAD067_0098NUM25300050_090) · [EP754](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bach&p=michel) · [BCH1](https://gw.geneanet.org/anniedupere1?lang=en&n=bach&oc=9&p=michel)
+
+### Deux pères signent à Kuttolsheim
+
+Le 3 juillet 1725, les deux pères sont présents au mariage de Christophe Bach et de Catherine Hauswald. Le premier, Jean Hugues, vient de Rahling, où les bans ont été publiés. Il signe Hanß Hugo Bach. Le second s’appelle Michel Hauswald et habite Kuttolsheim. Les mères des mariés ne sont pas nommées. L’arbre Dupéré-Lang propose Jeanne Neu et Catherine Prefach. Le 26 septembre 1736, au baptême de leur fils Michel, Christophe est qualifié de bourgeois et de boucher. Le rapprochement avec le maçon de Thal reste à vérifier.
+
+Sources · [KUT3](https://archives67.alsace.eu/ark:/78665/1988155/img:FRAD067_0098NUM25300010_30) · [KUT1](https://archives67.alsace.eu/ark:/78665/1988152/img:FRAD067_0098NUM25300050_090) · [BCH2](https://gw.geneanet.org/anniedupere1?lang=en&n=bach&oc=1&p=christophe) · [BCH3](https://gw.geneanet.org/anniedupere1?lang=en&n=hauswald&p=catherine)
+
+### Catherine Hauswald se remarie
+
+Christophe Bach, boucher, meurt le 23 octobre 1738. Cinq ans plus tard Catherine Hauswald se remarie avec un veuf, François Reinhard Hans. Le registre porte le 26 novembre 1743. La date de 1742 du relevé familial s’écarte d’une année du latin de l’acte. Le 6 décembre 1750, Catherine meurt à son tour. Le lendemain, son second mari assiste à son inhumation et signe au bas de la page.
+
+Sources · [KUT2](https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_80) · [KUT4](https://archives67.alsace.eu/ark:/78665/1988155/img:FRAD067_0098NUM25300010_68) · [KUT5](https://archives67.alsace.eu/ark:/78665/1988158/img:FRAD067_0098NUM25300060_34) · [BCH3](https://gw.geneanet.org/anniedupere1?lang=en&n=hauswald&p=catherine)
+
+### Anne, sa mère et son beau-père
+
+À Rahling, le 3 novembre 1744, Anne Bach épouse Simon Ackermann, fils de Conrad. L’acte donne le nom de ses deux parents de Kuttolsheim, feu Christophe Bach et Catherine Hauswald. Un troisième nom se retrouve au bas du mariage, celui de François Reinhard Hans. Il a épousé Catherine l’année précédente. Cette signature relie les registres de deux paroisses, l’une en Alsace et l’autre en Lorraine.
+
+Sources · [RAH3](https://www.archives57.com/ark:/23948/1150041.1827399/dao/0/80) · [KUT4](https://archives67.alsace.eu/ark:/78665/1988155/img:FRAD067_0098NUM25300010_68) · [BCH7](https://gw.geneanet.org/anniedupere1?lang=en&n=bach&oc=7&p=anne)
+
+### Sous l’année 1739 à Rahling
+
+Le registre de Rahling ouvre l’année 1739 avec Jean Hugo Bach. Il est mort le 24 mars et on l’inhume le 25. Ses 92 ans placeraient sa naissance vers 1647. La veuve Jeanne Neu meurt le 3 septembre 1750 et est inhumée le 4. Le curé ne donne pas le nom de son époux. C’est la généalogie Dupéré-Lang qui réunit ces deux personnes et propose encore une génération, Walter Bach, né vers 1609. Ces deux liens restent à documenter.
+
+Sources · [RAH1](https://www.archives57.com/ark:/23948/1150041.1827399/dao/0/86) · [RAH2](https://www.archives57.com/ark:/23948/1150041.1827399/dao/0/87) · [KUT3](https://archives67.alsace.eu/ark:/78665/1988155/img:FRAD067_0098NUM25300010_30) · [BCH4](https://gw.geneanet.org/anniedupere1?lang=en&n=bach&p=jean+hugo) · [BCH5](https://gw.geneanet.org/anniedupere1?lang=en&n=bach&p=walter)
+
+### Deux oncles témoins du mariage
+
+À Thal, le 22 juin 1812, le tisserand Joseph Reb épouse Marguerite Féré, née à Mittersheim. Le marié est né le 27 juin 1791 à Niederstinzel. La date et le lieu ramènent au baptême de Jean Joseph Ladislas. Les deux premiers témoins sont dits oncles de l’époux. Jean Strauch a épousé Marguerite Bach le 6 septembre 1807 à Thal. Chrétien Gerold a épousé Marie Barbe Bach. Les actes des trois sœurs réunissent les mêmes parents, Michel Bach et Christine Lutz. Ils éclairent aussi le choix du parrain de Blaise en 1790.
+
+Sources · [THA6](https://archives67.alsace.eu/ark:/78665/2105467/img:FRAD067_0098NUM48801070_5) · [NIE3](https://www.archives57.com/ark:/23948/1350340.1826671/dao/0/67) · [NIE2](https://www.archives57.com/ark:/23948/1350657.1826675/dao/0/34) · [THA4](https://archives67.alsace.eu/ark:/78665/2105462/img:FRAD067_0098NUM48800860_4) · [THA5](https://archives67.alsace.eu/ark:/78665/2105462/img:FRAD067_0098NUM48800860_5) · [THA3](https://archives67.alsace.eu/ark:/78665/2105606/img:FRAD067_0098NUM48801630_4) · [THA1](https://archives67.alsace.eu/ark:/78665/2105597/img:FRAD067_0098NUM48801180_5) · [NIE1](https://www.archives57.com/ark:/23948/1350340.1826671/dao/0/54)
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
@@ -2114,13 +2192,13 @@ Sources · [BR28](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/18
 
 ### Le 27 février 1907 à Heerlen
 
-Dans le Limbourg néerlandais, à Heerlen, l’index de la naissance n° 70 donne Christian Breijer et Josephine Sabine Trunzler comme parents de Josephina Maria. Le relevé du mariage du mineur Jean Muller, né en 1902 à L’Hôpital, donne une épouse appelée Anne Breyer, exactement la même date de naissance et des parents de mêmes noms. Le lieu transcrit Harlem pourrait renvoyer à Heerlen. Les prénoms de l’enfant diffèrent. On conserve les deux mentions séparément en attendant de lire les actes.
+Dans le Limbourg néerlandais, à Heerlen, l’index de la naissance n° 70 donne Christian Breijer et Josephine Sabine Trunzler comme parents de Josephina Maria. À Béning-lès-Saint-Avold en 1925, le mineur Jean Muller, né en 1902 à L’Hôpital selon le relevé, épouse une Joséphine Breyer. Le relevé du mariage donne le prénom Anne, exactement la même date de naissance et des parents de mêmes noms. Le lieu transcrit Harlem pourrait renvoyer à Heerlen. Les prénoms de l’enfant diffèrent. On conserve les deux mentions séparément en attendant de lire les actes.
 
-Sources · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [FI26](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Anne&sy=1885&ey=1955&mfn=Jos%C3%A9phine&ffn=Christian+Chr%C3%A9tien&fln=Breyer&yf=5)
+Sources · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) · [BR44](https://www.archives57.com/ark:/23948/1160546.1897932/dao/0/91) · [BR45](https://www.archives57.com/ark:/23948/1160546.1897932/dao/0/93) · [FI29](https://www.filae.com/search?ln=Breyer&mln=Trunzler&sy=1925&ey=1925&yf=5&pf=2&pln=Muller&pfn=Jean) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [FI26](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Anne&sy=1885&ey=1955&mfn=Jos%C3%A9phine&ffn=Christian+Chr%C3%A9tien&fln=Breyer&yf=5)
 
-### Les enfants de Freyming
+### Les homonymes de Freyming
 
-Le 15 novembre 1909 puis le 18 septembre 1911, les naissances de Catherine et Paul à Freyming donnent Christian Breyer pour père et Joséphine Sabine Trunzler pour mère, d’après les relevés du Groupement des cercles généalogiques de Moselle cités par Luca Breyer. Le père serait né vers 1859. Philippe, né le 26 août 1915, apparaît aussi dans les résultats. Un autre Chrétien apparaît en 1905. Qui meurt en 1936 ? La table donne le 15 juin pour Chrétien Breyer, n° 29, et le 4 mars 1919 pour Chrétien Brayer, n° 28. Elle recense aussi deux décès de Philippe en 1936 et 1938, et deux de Paul en 1934 et 1945. Seuls les actes permettront de distinguer les homonymes.
+Dans les relevés, les fils de Christian Breyer et Joséphine Sabine Trunzler portent des prénoms que l’on retrouve plusieurs fois dans les décès de Freyming. Quel Chrétien meurt en 1936 ? La table donne le 15 juin pour Chrétien Breyer, n° 29, et le 4 mars 1919 pour Chrétien Brayer, n° 28. Elle recense aussi deux décès de Philippe en 1936 et 1938, et deux de Paul en 1934 et 1945. Seuls les actes permettront de distinguer les homonymes.
 
 Sources · [BR31](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/374) · [BR32](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/204) · [BR33](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/505) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [FI24](https://www.filae.com/search?ln=Breyer&ffn=Christian&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI25](https://www.filae.com/search?ln=Breyer&ffn=Chr%C3%A9tien&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [MID1](https://deces.matchid.io/)
 
@@ -2243,6 +2321,36 @@ Sources · [KG30](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=1&
 Un arbre propose un autre lien entre les deux familles de Katharina Elisabeth Huppert. Par sa mère, on remonterait à Johann Friedrich Klas. Par son père, on passerait par Maria Elisabeth Krebs, fille d’Anna Maria Klas. Johann Friedrich et Anna Maria seraient frère et sœur. Ils auraient pour parents Hans Matthias Kläs et Margaretha Elisabeth Krämer, mariés le 21 janvier 1721 à Kölln. Cette piste provient d’un arbre qui s’appuie sur FamilySearch. Les actes sont encore à trouver.
 
 Sources · [KG39](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klas&p=katharina+elisabetha) · [KG40](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=krebs&p=maria+elisabeth) · [KG41](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klas&p=hans+matthais) · [HZ174](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=georg+friedrich) · [HZ175](https://gw.geneanet.org/andreaszewe?lang=en&n=klas&oc=1&p=katharina+elisabeth) · [HZ349](https://gw.geneanet.org/andreaszewe?lang=en&n=krebs&oc=1&p=maria+elisabeth)
+
+### La veille du mariage de Guillaume
+
+Le 1ᵉʳ juin 1920 à Freyming, Anne Breyer épouse Jean Heinz. Le lendemain dans la commune voisine de Merlebach, Guillaume Breyer épouse Marie Kupper. La recherche qui associe Anne à Jean Heinz et au nom de mère Trunzler fait apparaître une femme née en 1895. La parenté avec Guillaume est plausible. L’indication du Chili comme pays de naissance dans l’index reste isolée et doit être vérifiée dans l’acte n° 36.
+
+Sources · [BR28](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/186) · [BR39](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/189) · [FI27](https://www.filae.com/search?ln=Breyer&fn=Anne&mln=Trunzler&sy=1920&ey=1920&yf=5&pf=2&pln=Heinz&pfn=Jean) · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [BR5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) · [FI21](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&ffn=Chr%C3%A9tien&fln=Breyer&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI22](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&pfn=Marie&pln=Kupper&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2)
+
+### Une parenté écrite en rouge
+
+À gauche de la table des naissances de Freyming, une main a ajouté en rouge les noms des parents de Jacques Herbert Heinz. Son père se prénomme Jean et sa mère s’appelle Anne Breyer. La date, le 24 octobre 1921, et le numéro 197 permettent maintenant de retrouver son acte. Ces trois noms ensemble font le lien avec le mariage du 1ᵉʳ juin 1920. Si Anne est bien la sœur de Guillaume et celui-ci le père d’Yvette, Jacques Herbert est un cousin germain d’Yvette.
+
+Sources · [BR40](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/158) · [BR28](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/186) · [BR39](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/189) · [FI28](https://www.filae.com/search?ln=Heinz&mln=Breyer&mfn=Anne&ffn=Jean&sy=1919&ey=1980&yf=5&pf=2) · [FI27](https://www.filae.com/search?ln=Breyer&fn=Anne&mln=Trunzler&sy=1920&ey=1920&yf=5&pf=2&pln=Heinz&pfn=Jean)
+
+### Joséphine à Béning, Josephina à Heerlen
+
+À Béning-lès-Saint-Avold, le 19 février 1925, le mariage n° 2 figure deux fois. La lettre B donne Joséphine Breyer et la lettre M Jean Muller. La recherche au nom de Trunzler pour la mère donne une épouse née aux Pays-Bas en 1907, appelée Anne dans l’index. Le relevé cité par Luca Breyer donne le 27 février, jour de naissance de Josephina Maria Breijer à Heerlen. La concordance est forte. Il manque encore le texte du mariage pour résoudre l’écart de prénom.
+
+Sources · [BR44](https://www.archives57.com/ark:/23948/1160546.1897932/dao/0/91) · [BR45](https://www.archives57.com/ark:/23948/1160546.1897932/dao/0/93) · [FI29](https://www.filae.com/search?ln=Breyer&mln=Trunzler&sy=1925&ey=1925&yf=5&pf=2&pln=Muller&pfn=Jean) · [FI30](https://www.filae.com/search?ln=Muller&fn=Jean&sy=1925&ey=1925&yf=5&pf=2&pln=Breyer) · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine)
+
+### Deux mariages à Freyming
+
+En septembre 1927 puis en décembre 1928, deux autres mariages Breyer apparaissent avec le nom de mère Trunzler. Chrétien, né en 1905 selon l’index, épouse Marie Catherine Knoepfly le 24 septembre 1927, n° 64. Catherine épouse Aloyse Rauschenberger le 20 décembre 1928, n° 75. Sa naissance remonterait à 1909. La table de Freyming porte bien une Catharina Breyer cette année-là. L’identité de ses parents est à vérifier dans les actes.
+
+Sources · [BR43](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/292) · [BR41](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/283) · [BR42](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/302) · [FI31](https://www.filae.com/search?ln=Breyer&mln=Trunzler&sy=1927&ey=1928&yf=5&pf=2) · [FI32](https://www.filae.com/search?ln=Rauschenberger&sy=1928&ey=1928&yf=5&pf=2&pln=Breyer) · [FI33](https://www.filae.com/search?ln=Knoepfly&sy=1927&ey=1927&yf=5&pf=2&pln=Breyer) · [BR37](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/118)
+
+### Trois naissances à Freyming
+
+À la lettre B, la table de Freyming donne Catharina le 15 novembre 1909, n° 54, puis Paul le 18 septembre 1911, n° 104. La table suivante porte Philippe le 26 août 1915, n° 115. Les trois dates concordent avec les relevés. Les tables ne donnent pas les parents. Pour les deux aînés, la filiation proposée s’appuie aussi sur les relevés du cercle de généalogie cités par Luca Breyer.
+
+Sources · [BR37](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/118) · [BR38](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/150) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [FI24](https://www.filae.com/search?ln=Breyer&ffn=Christian&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI25](https://www.filae.com/search?ln=Breyer&ffn=Chr%C3%A9tien&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2)
 
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
@@ -2774,9 +2882,9 @@ Sources · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_009
 
 ### Douze naissances à Eschwiller
 
-Chez les Reeb, Marguerite est l’aînée des douze enfants que recense Éric Pfeiffer. Le relevé couvre seize ans, de mai 1847 à décembre 1863. Deux petits Georges se succèdent. Le premier vit seize jours en août 1862. Le second naît en décembre 1863, perd sa mère en mars et meurt en mai 1864. Il faut chercher les actes de ces enfants à Eschwiller. Leur mère, Marguerite Schneider, était née à Eywiller.
+Chez les Reeb, Marguerite est l’aînée des douze enfants que recense Éric Pfeiffer. Le relevé couvre seize ans, de mai 1847 à décembre 1863. Deux petits Georges se succèdent. Le premier vit seize jours en août 1862. Le second naît en décembre 1863, perd sa mère en mars et meurt en mai 1864. Le premier acte est retrouvé à Eschwiller, sous le n° 4 de 1847. Leur mère, Marguerite Schneider, était née à Eywiller.
 
-Sources · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2) · [EP47](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=marguerite) · [EP94](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+georges) · [EP95](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=marguerite) · [EP960188](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=anne) · [EP960189](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=georges) · [EP960190](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=2&p=georges)
+Sources · [ESC6](https://archives67.alsace.eu/ark:/78665/1931692/img:FRAD067_0098NUM13402750_2) · [EYW8](https://archives67.alsace.eu/ark:/78665/1932555/img:FRAD067_0098NUM13601640_3) · [ESC1](https://archives67.alsace.eu/ark:/78665/1931866/img:FRAD067_0098NUM13403730_2) · [EP47](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=marguerite) · [EP94](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+georges) · [EP95](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=marguerite) · [EP960188](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=anne) · [EP960189](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=1&p=georges) · [EP960190](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&oc=2&p=georges)
 
 ### Chez Jacques et Célestine, au numéro 12
 
@@ -2915,3 +3023,9 @@ Sources · [PFD22](https://archives.paris.fr/_recherche-images/show/442995/image
 En août 2020, l’avis de décès de Charles Albert Tholé nomme Annie, son épouse, leurs enfants et leurs petits-enfants. Deux ans plus tard, l’avis d’Annie Tholé née Pfeiffer fait aussi mention d’arrière-petits-enfants. Les obsèques sont annoncées à Siewiller le 23 décembre 2022. Un avis plus ancien, celui de Joseph Pfeiffer, réunit les noms Tholé, Pfeiffer et Michalski. Rien n’y précise de qui Joseph était le frère.
 
 Sources · [PFD48](https://www.libramemoria.com/defunts/thole-charles-albert/79c99f91a21b4827be8c27e354ec676a) · [PFD49](https://www.libramemoria.com/defunts/thole-annie/9d8d7dc4579246b8bc60c5647d03addf) · [PFD50](https://www.acte-deces.fr/recherche-deces-famille-thole) · [PFD51](https://www.libramemoria.com/defunts/pfeiffer-joseph/4fdcf2ab03f04ee6af64d0b42f721ce9) · [PFD17](https://www.dna.fr/edition-de-sarre-union/2019/05/12/annie-thole-nouvelle-octogenaire) · [PFD9](https://www.acte-deces.fr/acte-de-deces-siewiller)
+
+### Deux Joseph Pfeiffer la même année
+
+En 1918 à Merlebach, deux garçons s’appellent Joseph Pfeiffer. Pour les distinguer, une main a noté les noms de Georges et de Léonie Gothier à côté du n° 87. Le jour a été rectifié du 24 au 22 septembre, date que confirme le fichier des décès à Saint-Avold en 1975. L’autre garçon est né le 24 mars. La même table et les relevés associatifs font apparaître deux autres fils probables de Georges et Léonie, Georges Paul en juin 1913 et Georges le 6 novembre 1916.
+
+Sources · [PFD64](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/212) · [PFD65](https://www.filae.com/search?ln=Pfeiffer&ffn=Georges&mln=Gothier&mfn=L%C3%A9onie&sy=1913&ey=1918&yf=5&pf=2) · [PFD66](https://www.geneafrance.net/france/deces/?deces=38173837) · [PFDC](https://www.acte-deces.fr/recherche-deces-famille-pfeiffer)

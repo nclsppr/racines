@@ -327,10 +327,10 @@ other_children = [
     (940020,10,'Johann','BREYER','M','13 JUN 1887','Wadgassen (Sarre)','KG7 KG8 KG14',True,'Le premier Johann meurt en août 1887. Un second enfant reçoit le même prénom en 1888.'),
     (940021,10,'Johann','BREYER','M','6 APR 1888','Wadgassen (Sarre)','KG7 KG8 KG15',True,'Second Johann dans la notice n° 4596. La naissance de Karl Johann à Falck en 1903 est distincte.'),
     (940001,10,'Karl Johann','BREYER','M','13 JUN 1903','Falck','BR29 BR30',False,'Déclaré le 19 juin. Le père Christian, mineur, signe.'),
-    (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','NL1',False,'Index de la naissance n° 70. Identification avec Anne Breyer à vérifier.'),
-    (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','LB1 FI24',True,'Relevé de naissance cité dans la généalogie de Luca Breyer.'),
-    (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','LB1 FI24',True,'Relevé de naissance cité dans la généalogie de Luca Breyer.'),
-    (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','LB1 FI24 MID1',True,'Naissance et filiation à comparer au registre.'),
+    (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','NL1 BR44 BR45 FI29 LB1 LB2',False,'Naissance n° 70 aux Pays-Bas. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.'),
+    (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','BR37 LB1 FI24 BR41 BR42 FI31',True,'Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer.'),
+    (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24',True,'La table de Freyming confirme la date. La filiation vient du relevé de naissance cité par Luca Breyer.'),
+    (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','BR38 LB1 FI24 MID1',True,'Naissance n° 115 dans la table de Freyming. La filiation reste à contrôler dans l’acte.'),
     (940006,13,'Sophie','WALTER','F','19 APR 1913','Merlebach','FI17 LY66 LY42 LY43',True,'Mariage probable avec Louis Rinner en 1932.'),
     (940007,13,'Alfred','WALTER','M','13 JUN 1914','Merlebach','FI17 LY66 LY67',True,'Le décès du 10 septembre 1914 au même nom reste à contrôler.'),
     (940008,13,'Anne Marie','WALTER','F','17 JUL 1918','Merlebach','FI17 LY66 LY68 FI10 FI11',True,'Mariage probable avec Léon Mank en 1938.'),
@@ -358,6 +358,9 @@ death_refs.update({2954:['VEC44'],2955:['VEC43'],1472:['VEC38'],1473:['VEC39'],1
 marriage_refs.update({23:['ESC1','ESC2','ESC3'],371:['MIT4','MIT5'],368:['VEC37','EP736','EP737'],184:['VEC15'],369:['VEC20','VEC21']})
 birth_refs.update({185:['EYW2','EYW1']})
 marriage_refs.update({92:['EYW1'],185:['EYW5']})
+birth_refs.update({47:['ESC6','ESC1'],94:['ESC4'],95:['EYW8','ESC4'],188:['NIE1','ESC8'],189:['ESC8','EP189'],190:['EYW7'],191:['EYW7'],376:['NIE2','EP376'],377:['THA1'],754:['KUT1','BCH1'],1508:['BCH2'],1509:['BCH3'],3016:['RAH1','BCH4'],3017:['BCH4'],3018:['BCH3'],3019:['BCH3'],6032:['BCH5']})
+death_refs.update({188:['ESC7','ESC4'],191:['EYW9','ESC4'],376:['NIE2'],377:['THA1'],754:['THA2','BCH1'],1508:['KUT2','KUT4'],1509:['KUT5'],3016:['RAH1'],3017:['RAH2','BCH4'],3018:['BCH3'],3019:['BCH3'],6032:['BCH5']})
+marriage_refs.update({47:['ESC4','ESC5'],94:['ESC8'],95:['EYW7','ESC4'],754:['KUT3','KUT1']})
 def extra_unions(n):
     for a,b,first,second,ref in parentes.relations:
         if n==a:association(b,first,ref.split())
@@ -565,11 +568,36 @@ for n in sorted(ppl):
     if n==738:
         occupation('Soldat du duché de Lorraine',['VEC20','VEC21'],'20 JAN 1750','Veckersviller')
         occupation('Laboureur',['VEC15','VEC24'],'18 NOV 1786','Veckersviller')
+    if n==94:occupation('Tisserand',['ESC6'],'29 MAY 1847','Eschwiller (Bas-Rhin)')
+    if n==188:
+        event('BAPM','5 FEB 1790','Niederstinzel',['NIE1'])
+        occupation('Maçon',['ESC8'],'10 JAN 1813','Thal-Drulingen (Bas-Rhin)')
+        occupation('Maître maçon, pensionnaire de l’État',['ESC7'],'9 JUN 1827','Eschwiller (Bas-Rhin)')
+    if n==190:
+        occupation('Tailleur d’habits',['EYW7'],'21 APR 1812','Eywiller (Bas-Rhin)')
+        occupation('Journalier',['EYW8'],'9 JUN 1825','Eywiller (Bas-Rhin)')
+        occupation('Laboureur',['EP190'])
+    if n==376:
+        occupation('Tisserand',['NIE1'],'5 FEB 1790','Niederstinzel')
+        occupation('Maître tisserand',['NIE2'],'3 APR 1800','Niederstinzel')
+    if n==378:occupation('Manœuvre',['ESC8'])
+    if n==380:
+        occupation('Tailleur d’habits',['EYW7'],'21 APR 1812','Eywiller (Bas-Rhin)')
+        occupation('Maître d’école',['EP380'])
+    if n==382:occupation('Laboureur',['EYW7','EYW9'],'21 APR 1812','Eywiller (Bas-Rhin)')
+    if n==754:
+        event('BAPM','26 SEP 1736','Kuttolsheim (Bas-Rhin)',['KUT1','BCH1'])
+        occupation('Maître d’école',['EP754'])
+        occupation('Maçon',['THA1','THA2','THA3'])
+    if n==1508:occupation('Boucher',['KUT3','KUT1','KUT2'],'3 JUL 1725','Kuttolsheim (Bas-Rhin)')
+    if n==1509:event('BURI','7 DEC 1750','Kuttolsheim (Bas-Rhin)',['KUT5'])
+    if n==3016:event('BURI','25 MAR 1739','Rahling',['RAH1'])
+    if n==3017:event('BURI','4 SEP 1750','Rahling',['RAH2'])
     if n==94:occupation('Tisserand',['SIE24'],'1 SEP 1884','Eschwiller (Bas-Rhin)')
     if n==92:
         occupation('Maçon',['SIE3'],'1 FEB 1837','Siewiller (Bas-Rhin)')
         occupation('Tailleur de pierre',['ESC1'],'14 NOV 1871','Eschwiller (Bas-Rhin)')
-    if n not in (46,92,94,184,368,374,736,738,742) and p.get('occupation') and 'EP'+str(n) in p['sources']:
+    if n not in (46,92,94,184,188,190,368,374,376,378,380,382,736,738,742,754) and p.get('occupation') and 'EP'+str(n) in p['sources']:
         occupation(p['occupation'],['EP'+str(n)])
     if n==184:
         occupation('Menuisier',['VEC1'],'21 DEC 1809','Veckersviller')
@@ -781,6 +809,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
+    if i==960228:event('BAPM','27 JUN 1791','Niederstinzel',['NIE3'])
     if i==960112:event('BURI','15 MAR 1967','Siewiller (Bas-Rhin)',['EP960112'])
     if i==960144:event('BURI','13 DEC 1958','Siewiller (Bas-Rhin)',['EP960144'])
     if i==960158:event('BAPM','15 APR 1730','Mittersheim',['MIT4','MIT5'])
