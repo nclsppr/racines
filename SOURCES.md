@@ -1852,7 +1852,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SAV3 | [Denis Schneider • Valentin Goutt à l’auberge du Grand-Cerf, juillet 1706, thèse de 1998, pages 348 et 349, vues 36 et 37](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=37) | 1 |
 | SAV4 | [Denis Schneider • Le tabellion Valentin Gout, février 1720, thèse de 1998, page 546, vue 234](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=234) | 0 |
 | MZ1 | [David Krašovec • La formation artistique de Valentin Metzinger, extraits du Cahier du Pays naborien n° 17, Société d’histoire du pays naborien](http://shpn.fr/histoire_pays_naborien/metzinger.html) | 2 |
-| MZ2 | [Geneanet • Philippe Pillet, François Metzinger, Marie Madeleine Gout et leurs treize enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois) | 3 |
+| MZ2 | [Geneanet • Philippe Pillet, François Metzinger, Marie Madeleine Gout et leurs treize enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois) | 4 |
 | MZ3 | [Geneanet • Philippe Pillet, Valentin Gout, échevin, mort le 15 mai 1706 à Saint-Avold](https://gw.geneanet.org/pilou1964?lang=fr&n=gout&p=valentin) | 1 |
 | MZ4 | [Galerie nationale de Slovénie • Valentin Metzinger (Saint-Avold, 1699 − Ljubljana, 1759)](https://www.ng-slo.si/en/permanent-collection/1700-1800/valentin-metzinger?tab=collections&authorId=515) | 0 |
 | MZ5 | [Wikipédia en anglais • Valentin Metzinger](https://en.wikipedia.org/wiki/Valentin_Metzinger) | 0 |
@@ -1862,6 +1862,9 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MZ9 | [Wikipédia • Antoine Ignace Melling (Karlsruhe, 1763 − Paris, 1831)](https://fr.wikipedia.org/wiki/Antoine-Ignace_Melling) | 0 |
 | MZ10 | [Antoine Ignace Melling • Le palais de Hatice Sultan sur le Bosphore, Wikimedia Commons, domaine public](https://commons.wikimedia.org/wiki/File:Hatice_Sultan_saray_Melling.jpg) | 0 |
 | FAM4 | Témoignage de Nicolas Pieper • Céline Popiela-Bros et ses deux enfants, Alexis et Clémence | 3 |
+| MZ11 | [Geneanet • Philippe Pillet, Marie Marguerite Metzinger et Valentin Feibel, mariés à Saint-Avold le 9 juin 1716](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+margaretha) | 1 |
+| MZ12 | [Geneanet • Philippe Pillet, Margaretha Feibel (Saint-Avold, 1723 − Sarrelouis, 1783) et ses quinze enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=feibel&p=margaretha) | 2 |
+| MZ13 | [Geneanet • Philippe Pillet, Mathias Kreutzer, maître boulanger à Sarrelouis](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=mathias) | 1 |
 
 ## Pistes annexes
 

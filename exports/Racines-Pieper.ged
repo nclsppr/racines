@@ -2381,6 +2381,7 @@
 1 NOTE Aussi prénommée Appoline.
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SMZ12@
 0 @I72@ INDI
 1 NAME Pierre /MULLER/
 2 GIVN Pierre
@@ -3584,30 +3585,37 @@
 2 SURN KREUTZER
 1 SEX M
 1 BIRT
-2 DATE 1716
+2 DATE 19 NOV 1716
+2 PLAC Saarlouis, Sarre, Allemagne
 1 DEAT
-2 DATE 1773
+2 DATE 31 OCT 1773
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMC @F134@
 1 FAMS @F67@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Maître boulanger à Sarrelouis selon Philippe Pillet.
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SMZ13@
 0 @I135@ INDI
 1 NAME Margaretha /FEIBEL/
 2 GIVN Margaretha
 2 SURN FEIBEL
 1 SEX F
 1 BIRT
-2 DATE 1723
+2 DATE 8 APR 1723
+2 PLAC Saint-Avold
 1 DEAT
-2 DATE 1783
+2 DATE 24 SEP 1783
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMC @F135@
 1 FAMS @F67@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Marguerite chez André Thomas.
+1 NOTE Marguerite chez André Thomas. Nièce du peintre Valentin Metzinger. Elle quitte Saint-Avold pour Sarrelouis, où elle a quinze enfants avec le boulanger Mathias Kreutzer.
 1 SOUR @SP1@
 1 SOUR @SP2@
 1 SOUR @SP5@
+1 SOUR @SMZ12@
 0 @I144@ INDI
 1 NAME Nicolas /MULLER/
 2 GIVN Nicolas
@@ -5519,14 +5527,16 @@
 2 SURN METZINGER
 1 SEX F
 1 BIRT
-2 DATE 1691
+2 DATE 29 NOV 1691
+2 PLAC Saarlouis, Sarre, Allemagne
 1 FAMC @F271@
 1 FAMS @F135@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Sœur du peintre Valentin Metzinger selon l’arbre de Philippe Pillet. Son mariage avec Valentin Feibel reste à retrouver dans les registres.
+1 NOTE Sœur du peintre Valentin Metzinger selon l’arbre de Philippe Pillet. Il la fait naître à Sarrelouis, alors que ses parents vivent à Saint-Avold. Le baptême est à lire. Elle épouse Valentin Feibel à Saint-Avold le 9 juin 1716.
 1 SOUR @SP2@
 1 SOUR @SP5@
 1 SOUR @SMZ2@
+1 SOUR @SMZ11@
 0 @I292@ INDI
 1 NAME Antoine /MATHIEU/
 2 GIVN Antoine
@@ -10936,11 +10946,13 @@
 2 SURN METZINGER
 1 SEX M
 1 DEAT
-2 DATE 1675
+2 DATE 15 MAR 1675
+2 PLAC Saint-Avold
 1 FAMS @F542@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Ascendance écartée pour incohérence chronologique. Homonymie possible avec la branche Muller. Deux Nicolas Metzinger sont dits morts en 1675. Les deux fiches restent distinctes.
 1 SOUR @SP5@
+1 SOUR @SMZ2@
 0 @I1085@ INDI
 1 NAME Marie Barbe Marguerite /BALLEVRE/
 2 GIVN Marie Barbe Marguerite
@@ -30996,6 +31008,7 @@
 2 SOUR @SP2@
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SMZ12@
 0 @F36@ FAM
 1 HUSB @I72@
 1 WIFE @I73@
@@ -31419,9 +31432,17 @@
 1 HUSB @I134@
 1 WIFE @I135@
 1 CHIL @I67@
+1 MARR
+2 DATE 23 JAN 1743
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SP1@
+2 SOUR @SP2@
+2 SOUR @SMZ12@
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SMZ13@
 1 SOUR @SP5@
+1 SOUR @SMZ12@
 0 @F72@ FAM
 1 HUSB @I144@
 1 WIFE @I145@
@@ -31990,9 +32011,17 @@
 1 HUSB @I270@
 1 WIFE @I271@
 1 CHIL @I135@
+1 MARR
+2 DATE 9 JUN 1716
+2 PLAC Saint-Avold
+2 SOUR @SP1@
+2 SOUR @SP2@
+2 SOUR @SP5@
+2 SOUR @SMZ12@
 1 SOUR @SP2@
 1 SOUR @SP5@
 1 SOUR @SMZ2@
+1 SOUR @SMZ11@
 0 @F146@ FAM
 1 HUSB @I292@
 1 WIFE @I293@
@@ -32680,6 +32709,7 @@
 2 SOUR @SP2@
 2 SOUR @SP5@
 2 SOUR @SMZ2@
+2 SOUR @SMZ11@
 1 SOUR @SP2@
 1 SOUR @SP5@
 1 SOUR @SMZ2@
@@ -33502,6 +33532,7 @@
 1 WIFE @I1085@
 1 CHIL @I542@
 1 SOUR @SP5@
+1 SOUR @SMZ2@
 0 @F543@ FAM
 1 HUSB @I1086@
 1 WIFE @I1087@
@@ -41483,4 +41514,13 @@
 1 NOTE https://commons.wikimedia.org/wiki/File:Hatice_Sultan_saray_Melling.jpg
 0 @SFAM4@ SOUR
 1 TITL Témoignage de Nicolas Pieper • Céline Popiela-Bros et ses deux enfants, Alexis et Clémence
+0 @SMZ11@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Marguerite Metzinger et Valentin Feibel, mariés à Saint-Avold le 9 juin 1716
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+margaretha
+0 @SMZ12@ SOUR
+1 TITL Geneanet • Philippe Pillet, Margaretha Feibel (Saint-Avold, 1723 − Sarrelouis, 1783) et ses quinze enfants
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=feibel&p=margaretha
+0 @SMZ13@ SOUR
+1 TITL Geneanet • Philippe Pillet, Mathias Kreutzer, maître boulanger à Sarrelouis
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=mathias
 0 TRLR
