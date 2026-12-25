@@ -5075,8 +5075,9 @@
 2 SOUR @SLY31@
 1 FAMC @F194@
 1 FAMS @F97@
-1 NOTE Tisserand. Il épouse Angélique Engler le 30 décembre 1809, alors qu’ils ont déjà deux filles. Lui signe, elle trace une croix. Il meurt à six heures du matin chez son gendre Jean Keffe, trois mois et demi après sa fille Margueri
-2 CONC te. L’acte lui donne 75 ans. Il en a 77.
+1 NOTE Tisserand. Né à deux heures de l’après-midi et baptisé le lendemain. Son père et ses parrain et marraine viennent des familles Gaudron de Falck et Borr de Hargarten. Il épouse Angélique Engler le 30 décembre 1809, alors qu’il
+2 CONC s ont déjà deux filles. Lui signe, elle trace une croix. Il meurt à six heures du matin chez son gendre Jean Keffe, trois mois et demi après sa fille Marguerite. L’acte lui donne 75 ans. Il en a 77.
+1 SOUR @SFK18@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SFK5@
@@ -5100,8 +5101,10 @@
 2 SOUR @SLY31@
 1 FAMC @F195@
 1 FAMS @F97@
-1 NOTE Elle perd ses deux parents le même jour, le 11 avril 1801. Elle a 23 ans. Elle meurt à midi le 29 mai 1832, à 54 ans. Son mari et Gaspard Zimmer, beau-frère, déclarent le décès. Le mariage de sa fille en 1848 donnait à tort le 2
-2 CONC 4 mai.
+1 NOTE Née vers cinq heures du soir. Sa marraine est sa tante Angélique Zimmer. Le 12 avril 1801, à 23 ans, elle vient déclarer la mort de son père et de sa mère, survenue la veille à sept heures d’intervalle. Elle meurt à midi le 2
+2 CONC 9 mai 1832, à 54 ans. Son mari et Gaspard Zimmer, beau-frère, déclarent le décès. Le mariage de sa fille en 1848 donnait à tort le 24 mai.
+1 SOUR @SFK19@
+1 SOUR @SFK13@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SFK4@
@@ -7602,9 +7605,12 @@
 1 DEAT
 2 DATE 16 NOV 1807
 2 PLAC Falck
+1 FAMC @F386@
 1 FAMS @F193@
-1 NOTE Mineur à Falck, il meurt à trois heures du matin à l’âge déclaré de 56 ans. Son fils Henry et son beau-frère Jean Gaudron viennent le déclarer.
+1 NOTE Mineur à Falck comme son père Michel, ouvrier des mines de fer. Il épouse Catherine Gaudron le 15 novembre 1774. Il meurt à trois heures du matin à l’âge déclaré de 56 ans. Son fils Henry et son beau-frère Jean Gaudron viennen
+2 CONC t le déclarer.
 1 SOUR @SFK6@
+1 SOUR @SFK16@
 1 SOUR @SLF9@
 0 @I387@ INDI
 1 NAME Catherine /GAUDRON/
@@ -7618,9 +7624,10 @@
 2 PLAC Falck
 1 FAMC @F387@
 1 FAMS @F193@
-1 NOTE Elle meurt à trois heures, à l’âge déclaré de 60 ans. Son fils Henry Nessler et son frère Jean Gaudron signalent le décès. La date de naissance et les parents viennent d’un arbre en ligne. Selon les arbres, elle est la cousin
-2 CONC e germaine de Catherine Zimmer, la grand-mère de Marguerite Gaudron.
+1 NOTE Fille de Mathias Gaudron, manœuvre, et de Marguerite Wagner, sage-femme, selon son mariage de 1774. Elle meurt à trois heures, à l’âge déclaré de 60 ans. Son fils Henry Nessler et son frère Jean Gaudron signalent le décès. Ell
+2 CONC e est la cousine germaine de Catherine Zimmer, la grand-mère de Marguerite Gaudron. Sa date de naissance vient d’un arbre en ligne.
 1 SOUR @SFK7@
+1 SOUR @SFK16@
 1 SOUR @SFKG33@
 1 SOUR @SLF9@
 0 @I388@ INDI
@@ -7636,7 +7643,11 @@
 1 FAMC @F388@
 1 FAMS @F194@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Présent au mariage de son fils Étienne en 1809, où il fait une marque. L’acte lui donne 67 ans. Les dates de naissance et de décès viennent d’un arbre en ligne.
+1 NOTE Fils de feu Jean Gaudron, laboureur, à son mariage en 1773. Il est manœuvre en 1777, puis cultivateur. Il ne sait pas écrire et fait une marque. En 1809, au mariage de son fils Étienne, l’acte lui donne 67 ans. Les dates viennent d
+2 CONC ’un arbre en ligne.
+1 SOUR @SFK15@
+1 SOUR @SFK18@
+1 SOUR @SFK12@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SFK5@
@@ -7647,15 +7658,18 @@
 2 SURN BORR
 1 SEX F
 1 BIRT
-2 DATE ABT 1750
+2 DATE ABT 1751
 2 PLAC Hargarten-aux-Mines
 1 DEAT
 2 DATE 25 MAR 1801
 2 PLAC Falck
 1 FAMC @F389@
 1 FAMS @F194@
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Marie Bor ou Borr dans les actes. Le mariage de son fils date sa mort du 4 germinal an IX. Sa naissance à Hargarten vient d’un arbre en ligne.
+1 NOTE Orpheline de père et de mère à son mariage en 1773. Elle meurt à Falck à huit heures du matin, le 4 germinal an IX, à 49 ans. L’acte la dit née à Hargarten-aux-Mines. Son mari Christophe et un cousin, Georges Gaudron, déclaren
+2 CONC t le décès.
+1 SOUR @SFK12@
+1 SOUR @SFK15@
+1 SOUR @SFK18@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SFK5@
@@ -7666,15 +7680,17 @@
 2 SURN ENGLER
 1 SEX M
 1 BIRT
-2 DATE ABT 1756
+2 DATE ABT 1755
 2 PLAC Berviller-en-Moselle
 1 DEAT
 2 DATE 11 APR 1801
 2 PLAC Falck
 1 FAMC @F390@
 1 FAMS @F195@
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mort le même jour que sa femme, le 21 germinal an IX. Les mariages de leurs filles Angélique et Catherine le répètent tous deux. Sa naissance vient d’un arbre en ligne.
+1 NOTE Il a 22 ans à son mariage, le 10 février 1777. Son père et son frère sont tisserands comme lui et il signe de son nom. Il meurt à sept heures du matin le 21 germinal an IX, à 45 ans. Sa femme meurt le même jour, à deux heures d
+2 CONC e l’après-midi.
+1 SOUR @SFK13@
+1 SOUR @SFK17@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SFK3@
@@ -7692,7 +7708,10 @@
 1 FAMC @F391@
 1 FAMS @F195@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Morte le même jour que son mari, le 21 germinal an IX. Son frère François, cordonnier, assiste au mariage d’Angélique en 1809. Sa naissance et ses parents viennent d’un arbre en ligne.
+1 NOTE Elle a une douzaine d’années de plus que son mari. Son père est mort quand elle se marie en 1777. Elle meurt à deux heures de l’après-midi le 21 germinal an IX, sept heures après lui. L’acte lui donne 56 ans. Son frère Franç
+2 CONC ois, cordonnier, déclare les deux décès avec Angélique. Sa date de naissance vient d’un arbre en ligne.
+1 SOUR @SFK13@
+1 SOUR @SFK17@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SFK3@
@@ -11024,9 +11043,25 @@
 1 SOUR @STE23@
 1 SOUR @STE4@
 1 SOUR @STE16@
+0 @I772@ INDI
+1 NAME Michel /NESSELER/
+2 GIVN Michel
+2 SURN NESSELER
+1 SEX M
+1 FAMS @F386@
+1 NOTE Présent au mariage de son fils Jean Pierre à Falck en 1774. L’acte latin le dit ouvrier dans les mines de fer.
+1 SOUR @SFK16@
+0 @I773@ INDI
+1 NAME Marie /FERRIER/
+2 GIVN Marie
+2 SURN FERRIER
+1 SEX F
+1 FAMS @F386@
+1 NOTE Nommée au mariage de son fils en 1774.
+1 SOUR @SFK16@
 0 @I774@ INDI
-1 NAME Mathis /GAUDRON/
-2 GIVN Mathis
+1 NAME Mathias /GAUDRON/
+2 GIVN Mathias
 2 SURN GAUDRON
 1 SEX M
 1 BIRT
@@ -11038,7 +11073,9 @@
 1 FAMC @F774@
 1 FAMS @F387@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Catherine selon l’arbre pampaloma. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Il a environ 24 ans à son mariage, le 16 novembre 1745. L’acte le nomme Mathias Gaudiron, fils de feu Simon et de Catherine Sacksteder. Il trace une croix. Les dates viennent d’un arbre en ligne.
+1 SOUR @SFK23@
+1 SOUR @SFK16@
 1 SOUR @SFKG34@
 1 SOUR @SFKG33@
 0 @I775@ INDI
@@ -11054,7 +11091,9 @@
 1 FAMC @F775@
 1 FAMS @F387@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Catherine selon le même arbre. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Originaire de Porcelette, elle a environ 24 ans à son mariage en 1745. Le mariage de sa fille en 1774 la dit sage-femme, « obstetrix » en latin. Sa date de décès vient d’un arbre en ligne.
+1 SOUR @SFK23@
+1 SOUR @SFK16@
 1 SOUR @SFKG35@
 1 SOUR @SFKG34@
 0 @I776@ INDI
@@ -11069,7 +11108,9 @@
 1 FAMC @F776@
 1 FAMS @F388@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Christophe et frère de Simon selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Jean dans les actes de Falck, Jean Henry dans l’arbre en ligne. Laboureur, il est déjà mort au mariage de son fils Christophe en 1773. Le même arbre en fait un frère de Simon. Les dates viennent d’un arbre en ligne.
+1 SOUR @SFK15@
+1 SOUR @SFK18@
 1 SOUR @SFKG3@
 1 SOUR @SFKG1@
 0 @I777@ INDI
@@ -11084,7 +11125,9 @@
 1 FAMC @F777@
 1 FAMS @F388@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Christophe selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Baston dans les registres de Falck. Elle est nommée au mariage de son fils Christophe en 1773. Les dates viennent d’un arbre en ligne.
+1 SOUR @SFK15@
+1 SOUR @SFK18@
 1 SOUR @SFKG4@
 1 SOUR @SFKG3@
 0 @I778@ INDI
@@ -11101,7 +11144,9 @@
 1 FAMC @F778@
 1 FAMS @F389@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Né à Téterchen comme les Leidinger, il se marie à Hargarten. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Mort avant le mariage de sa fille Marie en 1773. Il habitait Hargarten. Les dates viennent d’un arbre en ligne.
+1 SOUR @SFK15@
+1 SOUR @SFK18@
 1 SOUR @SFKG5@
 1 SOUR @SFKG2@
 0 @I779@ INDI
@@ -11111,8 +11156,9 @@
 1 SEX F
 1 FAMC @F779@
 1 FAMS @F389@
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Son nom est aussi celui d’un village voisin de Falck. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Morte avant le mariage de sa fille Marie en 1773. Son nom est aussi celui d’un village voisin de Falck.
+1 SOUR @SFK15@
+1 SOUR @SFK18@
 1 SOUR @SFKG6@
 1 SOUR @SFKG5@
 0 @I780@ INDI
@@ -11121,8 +11167,8 @@
 2 SURN ENGLER
 1 SEX M
 1 FAMS @F390@
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père d’André selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Tisserand à Berviller. Il assiste au mariage de son fils en 1777 et trace une croix.
+1 SOUR @SFK17@
 1 SOUR @SFKG20@
 0 @I781@ INDI
 1 NAME Anne /SCHNEIDER/
@@ -11130,8 +11176,8 @@
 2 SURN SCHNEIDER
 1 SEX F
 1 FAMS @F390@
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère d’André selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Nommée au mariage de son fils André en 1777.
+1 SOUR @SFK17@
 1 SOUR @SFKG20@
 0 @I782@ INDI
 1 NAME François /ZIMMER/
@@ -11145,7 +11191,11 @@
 1 FAMC @F782@
 1 FAMS @F391@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Catherine selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Il doit demander une dispense à l’évêque de Metz pour épouser Anne Élisabeth, sa parente au troisième degré. Il est déjà mort en 1777. Les dates viennent d’un arbre en ligne.
+1 SOUR @SFK20@
+1 SOUR @SFK21@
+1 SOUR @SFK17@
+1 SOUR @SFK19@
 1 SOUR @SFKG22@
 1 SOUR @SFKG21@
 0 @I783@ INDI
@@ -11160,7 +11210,11 @@
 1 FAMC @F774@
 1 FAMS @F391@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Fille de Simon Gaudron et sœur de Mathis. Par elle, les deux familles du mariage de 1848 ont les mêmes ancêtres. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Anne Élisabeth Gaudiron dans la dispense de 1742. Fille de Simon, elle est la sœur de Mathias. Par elle, les deux familles du mariage de 1848 ont les mêmes ancêtres. Les dates viennent d’un arbre en ligne.
+1 SOUR @SFK20@
+1 SOUR @SFK21@
+1 SOUR @SFK17@
+1 SOUR @SFK19@
 1 SOUR @SFKG23@
 1 SOUR @SFKG21@
 0 @I784@ INDI
@@ -14397,7 +14451,9 @@
 1 FAMC @F776@
 1 FAMS @F774@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Il figure deux fois parmi les ancêtres de Lucien, par son fils Mathis et par sa fille Anne Élisabeth. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Déjà mort au mariage de son fils Mathias en 1745. Il figure deux fois parmi les ancêtres de Lucien, par ce fils et par sa fille Anne Élisabeth. Les dates viennent d’un arbre en ligne.
+1 SOUR @SFK23@
+1 SOUR @SFK21@
 1 SOUR @SFKG26@
 1 SOUR @SFKG34@
 0 @I1549@ INDI
@@ -14412,7 +14468,9 @@
 1 FAMC @F1542@
 1 FAMS @F774@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Les arbres la font naître vers 1692 ou vers 1698. Ses parents portent les prénoms du couple qui baptise un François à Falck en 1692. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Présente au mariage de son fils Mathias en 1745, elle trace une croix. Les arbres la font naître vers 1692 ou vers 1698. Ils la donnent pour fille de Benoît Sacksteder et Catherine Zimmer. Il reste à lire son baptême.
+1 SOUR @SFK23@
+1 SOUR @SFK21@
 1 SOUR @SFKG27@
 1 SOUR @SFKG34@
 0 @I1550@ INDI
@@ -14421,8 +14479,8 @@
 2 SURN WAGNER
 1 SEX M
 1 FAMS @F775@
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Marguerite selon l’arbre pampaloma, peut-être né en 1695. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Déjà mort au mariage de sa fille Marguerite en 1745.
+1 SOUR @SFK23@
 1 SOUR @SFKG35@
 0 @I1551@ INDI
 1 NAME Anne Marie /SIMON/
@@ -14430,8 +14488,8 @@
 2 SURN SIMON
 1 SEX F
 1 FAMS @F775@
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Marguerite selon l’arbre pampaloma, peut-être née en 1701. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE L’acte de 1745 la nomme Anne Simon. Veuve et habitant Porcelette, elle assiste au mariage de sa fille et trace une croix.
+1 SOUR @SFK23@
 1 SOUR @SFKG35@
 0 @I1552@ INDI
 1 NAME Jean Gaspard /GAUDIRON/
@@ -30080,9 +30138,11 @@
 1 BIRT
 2 DATE 9 MAR 1802
 2 PLAC Falck
+2 SOUR @SFK14@
 2 SOUR @SFK2@
 1 FAMC @F97@
-1 NOTE Née le 18 ventôse an X, sept ans avant le mariage de ses parents.
+1 NOTE Née à trois heures du matin. Née le 18 ventôse an X, sept ans avant le mariage de ses parents.
+1 SOUR @SFK14@
 1 SOUR @SFK2@
 0 @I960385@ INDI
 1 NAME Louise Élisabeth /GAUDRON/
@@ -30158,6 +30218,70 @@
 1 NOTE Il déclare la mort de son beau-frère en 1807, puis celle de sa sœur Catherine en 1810.
 1 SOUR @SFK6@
 1 SOUR @SFK7@
+0 @I960390@ INDI
+1 NAME Angélique /ZIMMER/
+2 GIVN Angélique
+2 SURN ZIMMER
+1 SEX F
+1 BIRT
+2 DATE 30 JUL 1745
+2 PLAC Falck
+2 SOUR @SFK22@
+2 SOUR @SFK19@
+1 FAMC @F391@
+1 NOTE Anne Angélique au baptême. À 32 ans, elle est la marraine de sa nièce Angélique Engler, qui porte son prénom.
+1 SOUR @SFK22@
+1 SOUR @SFK19@
+0 @I960391@ INDI
+1 NAME François /ZIMMER/
+2 GIVN François
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE ABT 1752
+2 SOUR @SFK13@
+2 SOUR @SFK1@
+2 SOUR @SFK2@
+1 OCCU Cordonnier
+2 SOUR @SFK13@
+2 SOUR @SFK1@
+2 SOUR @SFK2@
+1 FAMC @F391@
+1 NOTE Il déclare la mort de sa sœur et de son beau-frère en 1801. En 1809, à 57 ans, il assiste au mariage de sa nièce Angélique.
+1 SOUR @SFK13@
+1 SOUR @SFK1@
+1 SOUR @SFK2@
+0 @I960392@ INDI
+1 RESN privacy
+1 NAME Étienne /BORR/
+2 GIVN Étienne
+2 SURN BORR
+1 SEX M
+1 FAMC @F389@
+1 NOTE Parrain d’Étienne Gaudron en 1777. Encore mineur, il vit à Hargarten-aux-Mines.
+1 SOUR @SFK18@
+0 @I960393@ INDI
+1 RESN privacy
+1 NAME Barbe /GAUDRON/
+2 GIVN Barbe
+2 SURN GAUDRON
+1 SEX F
+1 FAMC @F388@
+1 NOTE Marraine d’Étienne en 1777. Elle signe en capitales BARBARA CAUDIRON.
+1 SOUR @SFK18@
+0 @I960394@ INDI
+1 RESN privacy
+1 NAME Jean /ENGLER/
+2 GIVN Jean
+2 SURN ENGLER
+1 SEX M
+1 OCCU Tisserand
+2 SOUR @SFK17@
+2 SOUR @SFK18@
+1 FAMC @F390@
+1 NOTE Il signe comme témoin au mariage de son frère André en 1777.
+1 SOUR @SFK17@
+1 SOUR @SFK18@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -35128,6 +35252,7 @@
 2 SOUR @SMV25@
 2 SOUR @SLY29@
 2 SOUR @SLY53@
+1 SOUR @SFK18@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SFK5@
@@ -35137,6 +35262,8 @@
 1 SOUR @SGA2@
 1 SOUR @SMV25@
 1 SOUR @SLY30@
+1 SOUR @SFK19@
+1 SOUR @SFK13@
 1 SOUR @SFK3@
 1 SOUR @SFKG31@
 0 @F98@ FAM
@@ -35889,6 +36016,7 @@
 1 CHIL @I193@
 1 MARR
 2 DATE 15 NOV 1774
+2 PLAC Falck
 2 SOUR @SFK9@
 2 SOUR @SFK10@
 2 SOUR @SFK8@
@@ -35905,6 +36033,7 @@
 2 SOUR @SLY32@
 2 SOUR @SLY30@
 1 SOUR @SFK6@
+1 SOUR @SFK16@
 1 SOUR @SLF9@
 1 SOUR @SFK7@
 1 SOUR @SFKG33@
@@ -35916,6 +36045,7 @@
 1 MARR
 2 DATE 23 FEB 1773
 2 PLAC Falck
+2 SOUR @SFK18@
 2 SOUR @SFK1@
 2 SOUR @SFK2@
 2 SOUR @SFK5@
@@ -35925,6 +36055,9 @@
 2 SOUR @SGA2@
 2 SOUR @SMV25@
 2 SOUR @SLY30@
+1 SOUR @SFK15@
+1 SOUR @SFK18@
+1 SOUR @SFK12@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SFK5@
@@ -35937,6 +36070,9 @@
 1 CHIL @I195@
 1 MARR
 2 DATE 10 FEB 1777
+2 PLAC Falck
+2 SOUR @SFK19@
+2 SOUR @SFK13@
 2 SOUR @SFK1@
 2 SOUR @SFK2@
 2 SOUR @SFK4@
@@ -35946,6 +36082,8 @@
 2 SOUR @SGA1@
 2 SOUR @SGA2@
 2 SOUR @SLY30@
+1 SOUR @SFK13@
+1 SOUR @SFK17@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SFK3@
@@ -36910,6 +37048,11 @@
 1 SOUR @STE34@
 1 SOUR @STE35@
 1 SOUR @STE23@
+0 @F386@ FAM
+1 HUSB @I772@
+1 WIFE @I773@
+1 CHIL @I386@
+1 SOUR @SFK16@
 0 @F387@ FAM
 1 HUSB @I774@
 1 WIFE @I775@
@@ -36917,48 +37060,72 @@
 1 CHIL @I387@
 1 MARR
 2 DATE 16 NOV 1745
+2 PLAC Falck
 2 SOUR @SFK7@
+2 SOUR @SFK16@
 2 SOUR @SFKG33@
 2 SOUR @SLF9@
+1 SOUR @SFK23@
+1 SOUR @SFK16@
 1 SOUR @SFKG34@
 1 SOUR @SFKG33@
 1 SOUR @SFKG35@
 0 @F388@ FAM
 1 HUSB @I776@
 1 WIFE @I777@
+1 CHIL @I960393@
 1 CHIL @I388@
+1 SOUR @SFK15@
+1 SOUR @SFK18@
 1 SOUR @SFKG3@
 1 SOUR @SFKG1@
 1 SOUR @SFKG4@
 0 @F389@ FAM
 1 HUSB @I778@
 1 WIFE @I779@
+1 CHIL @I960392@
 1 CHIL @I389@
 1 MARR
 2 DATE 28 NOV 1741
 2 PLAC Hargarten-aux-Mines
+2 SOUR @SFK12@
+2 SOUR @SFK15@
+2 SOUR @SFK18@
 2 SOUR @SFK1@
 2 SOUR @SFK2@
 2 SOUR @SFK5@
 2 SOUR @SFKG2@
+1 SOUR @SFK15@
+1 SOUR @SFK18@
 1 SOUR @SFKG5@
 1 SOUR @SFKG2@
 1 SOUR @SFKG6@
 0 @F390@ FAM
 1 HUSB @I780@
 1 WIFE @I781@
+1 CHIL @I960394@
 1 CHIL @I390@
+1 SOUR @SFK17@
 1 SOUR @SFKG20@
 0 @F391@ FAM
 1 HUSB @I782@
 1 WIFE @I783@
+1 CHIL @I960390@
+1 CHIL @I960391@
 1 CHIL @I391@
 1 MARR
 2 DATE 6 NOV 1742
+2 PLAC Falck
+2 SOUR @SFK13@
+2 SOUR @SFK17@
 2 SOUR @SFK1@
 2 SOUR @SFK2@
 2 SOUR @SFK3@
 2 SOUR @SFKG21@
+1 SOUR @SFK20@
+1 SOUR @SFK21@
+1 SOUR @SFK17@
+1 SOUR @SFK19@
 1 SOUR @SFKG22@
 1 SOUR @SFKG21@
 1 SOUR @SFKG23@
@@ -37855,8 +38022,12 @@
 1 CHIL @I783@
 1 MARR
 2 DATE 1 FEB 1717
+2 SOUR @SFK23@
+2 SOUR @SFK16@
 2 SOUR @SFKG34@
 2 SOUR @SFKG33@
+1 SOUR @SFK23@
+1 SOUR @SFK21@
 1 SOUR @SFKG26@
 1 SOUR @SFKG34@
 1 SOUR @SFKG27@
@@ -37864,6 +38035,7 @@
 1 HUSB @I1550@
 1 WIFE @I1551@
 1 CHIL @I775@
+1 SOUR @SFK23@
 1 SOUR @SFKG35@
 0 @F776@ FAM
 1 HUSB @I1552@
@@ -37872,6 +38044,8 @@
 1 CHIL @I1548@
 1 MARR
 2 DATE 13 NOV 1685
+2 SOUR @SFK15@
+2 SOUR @SFK18@
 2 SOUR @SFKG3@
 2 SOUR @SFKG1@
 1 SOUR @SFKG7@
@@ -37888,6 +38062,8 @@
 1 CHIL @I778@
 1 MARR
 2 DATE ABT 1700
+2 SOUR @SFK15@
+2 SOUR @SFK18@
 2 SOUR @SFKG5@
 2 SOUR @SFKG2@
 1 SOUR @SFKG9@
@@ -37899,6 +38075,8 @@
 1 CHIL @I779@
 1 MARR
 2 DATE 1 JUN 1717
+2 SOUR @SFK15@
+2 SOUR @SFK18@
 2 SOUR @SFKG6@
 2 SOUR @SFKG5@
 1 SOUR @SFKG11@
@@ -38599,6 +38777,8 @@
 1 CHIL @I1549@
 1 MARR
 2 DATE 1676
+2 SOUR @SFK23@
+2 SOUR @SFK21@
 2 SOUR @SFKG27@
 2 SOUR @SFKG34@
 1 SOUR @SFKG28@
@@ -46061,4 +46241,40 @@
 0 @SLGF3@ SOUR
 1 TITL Geneanet • betiur01, Maria Langenfeld et ses grands-parents
 1 NOTE https://gw.geneanet.org/betiur01?lang=fr&n=langenfeld&oc=3&p=maria
+0 @SFK12@ SOUR
+1 TITL AD Moselle • Falck, décès de Marie Bor, 4 germinal an IX, n° 4, à gauche · 9 NUM /208EC1, vue 236
+1 NOTE https://www.archives57.com/ark:/23948/1467337.1822192/dao/0/236
+0 @SFK13@ SOUR
+1 TITL AD Moselle • Falck, décès d’André Engler, n° 8, à gauche, et de Catherine Zimmer, n° 9, à droite, 21 germinal an IX · 9 NUM /208EC1, vue 238
+1 NOTE https://www.archives57.com/ark:/23948/1467337.1822192/dao/0/238
+0 @SFK14@ SOUR
+1 TITL AD Moselle • Falck, naissance de Catherine Gaudron, 18 ventôse an X, n° 10, en bas à droite · 9 NUM /208EC1, vue 252
+1 NOTE https://www.archives57.com/ark:/23948/1467337.1822192/dao/0/252
+0 @SFK15@ SOUR
+1 TITL AD Moselle • Falck, mariage de Christophe Gaudron et Marie Borr, 23 février 1773, n° 270, en haut à gauche · 9 NUM /208ED/GG3, vue 40
+1 NOTE https://www.archives57.com/ark:/23948/1150183.1822199/dao/0/40
+0 @SFK16@ SOUR
+1 TITL AD Moselle • Falck, mariage de Jean Pierre Nesseler et Catherine Gaudron, 15 novembre 1774, n° 313, en bas à gauche · 9 NUM /208ED/GG3, vue 43
+1 NOTE https://www.archives57.com/ark:/23948/1150183.1822199/dao/0/43
+0 @SFK17@ SOUR
+1 TITL AD Moselle • Falck, mariage d’André Engler et Catherine Zimmer, 10 février 1777, en bas à droite · 9 NUM /208ED/GG3, vue 51
+1 NOTE https://www.archives57.com/ark:/23948/1150183.1822199/dao/0/51
+0 @SFK18@ SOUR
+1 TITL AD Moselle • Falck, signatures du mariage Engler et Zimmer, puis baptême d’Étienne Gaudron, né le 1er mars 1777, à gauche · 9 NUM /208ED/GG3, vue 52
+1 NOTE https://www.archives57.com/ark:/23948/1150183.1822199/dao/0/52
+0 @SFK19@ SOUR
+1 TITL AD Moselle • Falck, baptême d’Angélique Engler, née le 15 novembre 1777, n° 397, à droite · 9 NUM /208ED/GG3, vue 54
+1 NOTE https://www.archives57.com/ark:/23948/1150183.1822199/dao/0/54
+0 @SFK20@ SOUR
+1 TITL AD Moselle • Falck, dispense de l’évêque de Metz pour François Zimmer et Anne Élisabeth Gaudiron, 13 octobre 1742 · 9 NUM /208ED/GG2, vue 31
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/31
+0 @SFK21@ SOUR
+1 TITL AD Moselle • Falck, mariage de François Zimmer et Anne Élisabeth Gaudiron, 1742, n° 272, à gauche, en partie caché par la dispense · 9 NUM /208ED/GG2, vue 32
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/32
+0 @SFK22@ SOUR
+1 TITL AD Moselle • Falck, naissance d’Anne Angélique Zimmer, 30 juillet 1745, à droite · 9 NUM /208ED/GG2, vue 40
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/40
+0 @SFK23@ SOUR
+1 TITL AD Moselle • Falck, mariage de Mathias Gaudiron et Marguerite Wagner, 16 novembre 1745, n° 329, à droite · 9 NUM /208ED/GG2, vue 42
+1 NOTE https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/42
 0 TRLR

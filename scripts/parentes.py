@@ -412,11 +412,18 @@ unions.extend([
 # Falck, les Nessler, les Gaudron et les Engler.
 people.extend([
  (960383, 96, False, 'Élisabeth', 'LEIDINGER', 'F', ('6 DEC 1817', 'Falck'), ('14 MAR 1832', 'Falck'), '', 'TE12 FK9 FK10 FK11', 'Reconnue par Pierre Kieffer ou Leydinger, puis au mariage de ses parents en 1818. Elle meurt à cinq heures, à 14 ans et 3 mois.'),
- (960384, 97, False, 'Catherine', 'GAUDRON', 'F', ('9 MAR 1802', 'Falck'), None, '', 'FK2', 'Née le 18 ventôse an X, sept ans avant le mariage de ses parents.'),
+ (960384, 97, False, 'Catherine', 'GAUDRON', 'F', ('9 MAR 1802', 'Falck'), None, '', 'FK14 FK2', 'Née à trois heures du matin. Née le 18 ventôse an X, sept ans avant le mariage de ses parents.'),
  (960385, 97, False, 'Louise Élisabeth', 'GAUDRON', 'F', ('10 AUG 1807', 'Falck'), None, '', 'FK2', 'Née deux ans avant le mariage de ses parents.'),
  (960386, 193, False, 'Henry', 'NESSLER', 'M', ('ABT 1782', ''), ('16 FEB 1818', 'Falck'), 'Tisserand', 'FK8 FK9 FK6 FK7', 'Il déclare la mort de son père en 1807, puis celle de sa mère en 1810. Il meurt à 36 ans, dix jours avant le mariage de sa sœur Élisabeth. Son futur beau-frère Pierre Leydinger déclare le décès.'),
  (960387, 195, False, 'Catherine', 'ENGLER', 'F', ('27 FEB 1783', 'Falck'), None, '', 'FK3', 'Elle a 18 ans à la mort de ses deux parents.'),
  (960388, None, False, 'Jean', 'SCHLITTER', 'M', None, None, 'Ancien soldat du 85e régiment d’infanterie de ligne', 'FK3', ''),
  (960389, 387, False, 'Jean', 'GAUDRON', 'M', None, None, '', 'FK6 FK7', 'Il déclare la mort de son beau-frère en 1807, puis celle de sa sœur Catherine en 1810.'),
+])
+people.extend([
+ (960390, 391, False, 'Angélique', 'ZIMMER', 'F', ('30 JUL 1745', 'Falck'), None, '', 'FK22 FK19', 'Anne Angélique au baptême. À 32 ans, elle est la marraine de sa nièce Angélique Engler, qui porte son prénom.'),
+ (960391, 391, False, 'François', 'ZIMMER', 'M', ('ABT 1752', ''), None, 'Cordonnier', 'FK13 FK1 FK2', 'Il déclare la mort de sa sœur et de son beau-frère en 1801. En 1809, à 57 ans, il assiste au mariage de sa nièce Angélique.'),
+ (960392, 389, False, 'Étienne', 'BORR', 'M', None, None, '', 'FK18', 'Parrain d’Étienne Gaudron en 1777. Encore mineur, il vit à Hargarten-aux-Mines.'),
+ (960393, 388, False, 'Barbe', 'GAUDRON', 'F', None, None, '', 'FK18', 'Marraine d’Étienne en 1777. Elle signe en capitales BARBARA CAUDIRON.'),
+ (960394, 390, False, 'Jean', 'ENGLER', 'M', None, None, 'Tisserand', 'FK17 FK18', 'Il signe comme témoin au mariage de son frère André en 1777.'),
 ])
 unions.append((960090,960388,960387,'5 FEB 1810','Falck','FK3'))

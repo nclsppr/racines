@@ -1622,7 +1622,7 @@ Sources · [LF5](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/328
 
 ### Jean Pierre Nessler et Catherine Gaudron
 
-Le 13 mars 1860 à cinq heures du soir, Pierre Leidinger, charpentier, vient déclarer la mort de son épouse. Élisabeth Nessler est morte chez elle à Falck, quatre heures plus tôt. Elle avait 73 ans selon la déclaration, 69 en réalité. L’acte nomme ses parents, Jean Pierre Nessler et Catherine Gaudron, tous deux morts avant elle. Le nom Gaudron revient dans la famille de sa belle-fille Marguerite. Selon les arbres en ligne, les grands-mères des mariés de 1848 étaient cousines germaines. Jean Pierre, mineur, était mort à Falck le 16 novembre 1807 et Catherine le 29 janvier 1810.
+Le 13 mars 1860 à cinq heures du soir, Pierre Leidinger, charpentier, vient déclarer la mort de son épouse. Élisabeth Nessler est morte chez elle à Falck, quatre heures plus tôt. Elle avait 73 ans selon la déclaration, 69 en réalité. L’acte nomme ses parents, Jean Pierre Nessler et Catherine Gaudron, tous deux morts avant elle. Le nom Gaudron revient dans la famille de sa belle-fille Marguerite. Les grands-mères des mariés de 1848 étaient cousines germaines. Jean Pierre, mineur, était mort à Falck le 16 novembre 1807 et Catherine le 29 janvier 1810.
 
 Sources · [FK6](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/33) · [FK7](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/70) · [LF9](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/125) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [GA1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193)
 
@@ -1694,9 +1694,9 @@ Sources · [TE36](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/37
 
 ### Morts le même jour à Falck
 
-Le 21 germinal an IX, un 11 avril 1801, le tisserand André Engler et sa femme Catherine Zimmer meurent tous les deux à Falck. Leur fille Angélique a 23 ans et Catherine, la cadette, en a 18. Ni l’un ni l’autre des mariages des deux sœurs n’explique ce double décès. Maladie, accident ? L’acte de 1801 pourrait le dire. Le 30 décembre 1809, Angélique épouse Étienne Gaudron, tisserand lui aussi. Leurs filles Catherine et Louise Élisabeth ont déjà sept et deux ans. Son oncle François Zimmer, cordonnier, est là à la place des parents. Cinq semaines plus tard, Catherine épouse à son tour un ancien soldat du 85e régiment de ligne, Jean Schlitter.
+Le 11 avril 1801, 21 germinal an IX, le tisserand André Engler meurt à sept heures du matin. Il a 45 ans. Sa femme Catherine Zimmer meurt à son tour à deux heures de l’après-midi. Le lendemain, leur fille Angélique, 23 ans, se présente à la mairie avec son oncle François, cordonnier. Le maire remplit deux actes à la suite. Aucun ne donne la cause. Le registre laisse pourtant deviner quelque chose. Le village compte treize décès cette année-là, et sept tombent entre le 25 mars et le 15 avril. La première de ces victimes est Marie Bor, 49 ans, la mère d’Étienne Gaudron. Une maladie contagieuse est donc probable. Étienne et Angélique perdent ainsi trois parents en dix-sept jours. Leur fille Catherine naît onze mois plus tard. Ils ne se marient que le 30 décembre 1809. La sœur d’Angélique, orpheline à 18 ans, épouse cinq semaines après eux un ancien soldat du 85e régiment de ligne, Jean Schlitter.
 
-Sources · [FK1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/65) · [FK2](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/66) · [FK3](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/71)
+Sources · [FK12](https://www.archives57.com/ark:/23948/1467337.1822192/dao/0/236) · [FK13](https://www.archives57.com/ark:/23948/1467337.1822192/dao/0/238) · [FK14](https://www.archives57.com/ark:/23948/1467337.1822192/dao/0/252) · [FK1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/65) · [FK2](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/66) · [FK3](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/71)
 
 ### Dix jours entre un deuil et une noce
 
@@ -1706,9 +1706,21 @@ Sources · [FK8](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/46)
 
 ### Des cousines des deux côtés du mariage
 
-En 1848, Pierre Leidinger épouse Marguerite Gaudron. Selon deux arbres en ligne, Catherine Gaudron, la grand-mère de Pierre, et Catherine Zimmer, celle de Marguerite, étaient cousines germaines. Toutes deux descendaient de Simon Gaudron, laboureur, et de Catherine Sacksteder, mariés en 1717. Ce couple figure donc deux fois parmi les ancêtres de Lucien. Après la mort de Marguerite, Pierre épouse Catherine Decker. Sa mère Élisabeth Gaudron serait la sœur d’Étienne, ce qui ferait des deux épouses des cousines germaines. Les registres de Falck antérieurs à la Révolution peuvent confirmer ces liens.
+En 1848, Pierre Leidinger épouse Marguerite Gaudron. Savaient-ils qu’ils étaient parents ? Catherine Gaudron, la grand-mère de Pierre, est la fille de Mathias. Catherine Zimmer, celle de Marguerite, est la fille d’Anne Élisabeth. Mathias et Anne Élisabeth sont frère et sœur, enfants de Simon Gaudron et de Catherine Sacksteder. Les mariages de 1742, 1745, 1774 et 1777 permettent de le suivre acte par acte. Ce couple figure donc deux fois parmi les ancêtres de Lucien. Après la mort de Marguerite, Pierre épouse Catherine Decker. Selon un arbre en ligne, la mère de celle-ci serait la sœur d’Étienne Gaudron. Les deux épouses seraient alors cousines germaines.
 
-Sources · [FKG26](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&p=simon) · [FKG34](https://gw.geneanet.org/pampaloma?lang=fr&n=gaudron&oc=1&p=mathis) · [FKG33](https://gw.geneanet.org/pampaloma?lang=fr&n=gaudron&oc=3&p=anne+catherine) · [FKG23](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&oc=2&p=anne+elisabeth) · [FKG21](https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=15&p=catherine) · [FKG30](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&oc=1&p=elisabeth) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LF7](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/59)
+Sources · [FK21](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/32) · [FK23](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/42) · [FK16](https://www.archives57.com/ark:/23948/1150183.1822199/dao/0/43) · [FK17](https://www.archives57.com/ark:/23948/1150183.1822199/dao/0/51) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LF7](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/59) · [FKG30](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&oc=1&p=elisabeth)
+
+### La permission de l’évêque
+
+François Zimmer veut épouser Anne Élisabeth Gaudiron, mais ils sont parents au troisième degré. Ils ont donc les mêmes arrière-grands-parents. Il leur faut l’accord de l’évêque de Metz, Claude de Saint-Simon. La demande est examinée le 8 octobre 1742. Le 12, le curé de Hargarten mène son enquête. La réponse part de Metz le 13. C’est un formulaire en latin où l’on a ajouté les noms à la plume. La partie imprimée précise que les demandeurs sont de condition très humble et pauvre. Le mariage a lieu à Falck quelques semaines plus tard. Le curé a gardé la feuille dans son registre. Elle y est encore, et cache une partie de l’acte.
+
+Sources · [FK20](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/31) · [FK21](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/32) · [FKG22](https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=4&p=francois)
+
+### Un ouvrier du fer et une sage-femme
+
+Le 15 novembre 1774, Jean Pierre Nesseler épouse Catherine Gaudron à Falck. Le vicaire écrit en latin et note les métiers. Michel Nesseler, le père du marié, travaille dans les mines de fer. Marguerite Wagner, la mère de la mariée, est sage-femme. Elle est veuve d’un manœuvre. Parmi les témoins, on trouve un charron du nom de Nicolas Gaudron, cousin de la mariée, et un marchand de tabac de Merzig, Georges la Roche. Jean Pierre devient mineur à son tour. Cent trente ans avant Jean Leydinger à Sainte-Marie-aux-Chênes, la famille travaillait déjà le minerai de fer.
+
+Sources · [FK16](https://www.archives57.com/ark:/23948/1150183.1822199/dao/0/43) · [FK23](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/42) · [FK6](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/33) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
