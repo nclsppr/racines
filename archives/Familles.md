@@ -2786,15 +2786,39 @@ Sources · [FLP11](https://www.acte-deces.fr/recherche-deces-famille-flaus) · [
 
 ### Les deux Georg Walter de Berghaupten
 
-Le 27 avril 1869, Johann Walter et Theresia ont un fils, Georg. Le 29, un cultivateur du village qui porte lui aussi le nom de Georg Walter est son parrain. La collection de cette paroisse sur Matricula s’arrête en 1869. Aucun des actes consultés ne permet encore de reconnaître dans cet enfant le futur époux d’Anne Wussler. Il faudrait retrouver le mariage Walter et Wussler ou un acte qui donne l’âge et le lieu de naissance du père de Rose.
+Le 27 avril 1869, Johann Walter et Theresia Späth ont un fils, Georg. Le 29, un cultivateur du village qui porte lui aussi le nom de Georg Walter est son parrain. La collection de cette paroisse sur Matricula s’arrête en 1869. Aucun des actes consultés ne permet encore de reconnaître dans cet enfant le futur époux d’Anne Wussler. Il faudrait retrouver le mariage Walter et Wussler ou un acte qui donne l’âge et le lieu de naissance du père de Rose.
 
-Sources · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [BGW4](https://www.landesarchiv-bw.de/plink/?f=5-482250-416) · [BGW5](https://www.landesarchiv-bw.de/de/recherche/rechercheratgeber/57481) · [BHU12](https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-10427/)
+Sources · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [BGW4](https://www.landesarchiv-bw.de/plink/?f=5-482250-416) · [BGW5](https://www.landesarchiv-bw.de/de/recherche/rechercheratgeber/57481) · [BHU12](https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-10427/) · [BGW6](https://www.filae.com/search?ln=Walter&fn=Georg&mln=Sp%C3%A4th&ffn=Johann&mfn=Theresia)
 
 ### Deux sœurs Späth et deux mariages en 1859
 
 Le 31 janvier, Franziska Späth épouse Georg Walter à Berghaupten. Le 10 mars, sa sœur Theresia y épouse Johann Walter. L’acte de mariage lui donne le 6 août 1841 pour date de naissance. Les deux actes désignent le même père, Magnus Späth, cultivateur, et la même mère. Ces mariages aident à lire le nom de la mère du petit Georg et suggèrent que son parrain pourrait être son oncle par alliance. Le baptême ne précise pas ce lien.
 
 Sources · [BGW3](https://www.landesarchiv-bw.de/plink/?f=5-482250-100) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405)
+
+### Anna Wüssler, née en 1882 selon le relevé
+
+Dans l’index des baptêmes de Berghaupten, une seule des 44 entrées consultées sous le nom Wussler concerne la naissance d’une Anna. Le numéro 14092905 renvoie à une enfant prénommée Anna et à des parents nommés Josef Wüssler et Theresia Brüderle. La recherche par les deux parents sur Filae situe la naissance en 1882. Ces deux index peuvent dériver du même relevé. On ignore encore si Anna est l’Anne Wussler des actes de Moselle.
+
+Sources · [BAW1](https://en.geneanet.org/fonds/individus/?go=1&nom=WUSSLER&place__0__=Berghaupten+%28A.+Offenburg%29%2C+Baden&size=50) · [BAW2](https://en.geneanet.org/cercles/view/colgnecm1473000/14092905) · [BAW12](https://www.filae.com/search?ln=Wussler&fln=Wussler&mln=Bruderle&ffn=Josef&mfn=Theresia) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler)
+
+### Du hameau de Schwärzenbach à Berghaupten
+
+Le 19 août 1867, Joseph Wüßler, journalier originaire de Reichenbach, épouse Theresia Brüderle à Berghaupten. Le registre de Gengenbach situe sa naissance à Schwärzenbach le 22 octobre 1841, chez Andreas Wüßler, cultivateur, et Maria Anna Armbruster. La mariée figure dans le registre de Berghaupten sous les prénoms de Maria Theresia. Née le 13 juillet 1848, elle est fille de Karl Brüderle, journalier, et de Maria Anna Groß. Son père était déjà mort lors du mariage.
+
+Sources · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351) · [BAW15](https://www.landesarchiv-bw.de/plink/?f=5-482261-131) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209)
+
+### Deux baptêmes sous le prénom de Theresia
+
+Joseph Wüßler et Theresia Brüderle ont une fille à Berghaupten le 27 juillet 1868. Baptisée le lendemain, elle reçoit le prénom de sa mère. Les relevés mentionnent une autre Theresia en 1885. Entre les deux figurent Franziska en 1871, Joseph en 1875, Euphrosina en 1876, Luise en 1879, Andreas en 1881 et Anna en 1882. Deux autres notices concernent Karolina et Katharina. Le registre de 1868 confirme le lieu et la filiation de la première enfant. Pour les autres, ces rapprochements reposent sur les index.
+
+Sources · [BAW14](https://www.landesarchiv-bw.de/plink/?f=5-482250-370) · [BAW17](https://www.filae.com/search?ln=Wussler&mln=Bruderle&sy=1865&ey=1900&yf=5&lon=8.23944&lat=48.7606&gid=2953504&fc=PPL&di=2892794&ri=2953481&pn=Baden-Baden%2C+District+de+Karlsruhe%2C+Bade-Wurtemberg%2C+Allemagne&pf=2) · [BAW1](https://en.geneanet.org/fonds/individus/?go=1&nom=WUSSLER&place__0__=Berghaupten+%28A.+Offenburg%29%2C+Baden&size=50) · [BAW2](https://en.geneanet.org/cercles/view/colgnecm1473000/14092905) · [BAW3](https://en.geneanet.org/cercles/view/colgnecm1473000/14098938) · [BAW4](https://en.geneanet.org/cercles/view/colgnecm1473000/14098694) · [BAW5](https://en.geneanet.org/cercles/view/colgnecm1473000/14085516) · [BAW6](https://en.geneanet.org/cercles/view/colgnecm1473000/14091453) · [BAW7](https://en.geneanet.org/cercles/view/colgnecm1473000/14094123) · [BAW8](https://en.geneanet.org/cercles/view/colgnecm1473000/14089874) · [BAW9](https://en.geneanet.org/cercles/view/colgnecm1473000/14095691) · [BAW10](https://en.geneanet.org/cercles/view/colgnecm1473000/14089303) · [BAW11](https://en.geneanet.org/cercles/view/colgnecm1473000/14095330)
+
+### Bruder et Brüderle, à une génération d’écart
+
+Dans l’arbre d’Éric Thisse, la mère de Rose est née Bruder. Les recherches autour du mariage de Rose orientent vers Wussler. À Berghaupten, on retrouve les deux noms presque côte à côte, mais à deux générations différentes. La fille s’appelle Anna Wüssler, sa mère Theresia Brüderle. La ressemblance des noms justifie de comparer les actes. La table de Merlebach signale le décès d’Anne Wussler le 1ᵉʳ juillet 1952, sous le n° 61. Si l’acte donne son lieu de naissance et ses parents, il permettra de départager ces pistes.
+
+Sources · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [WUS1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/550) · [LY70](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/549) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler) · [WUS3](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Bruder) · [WUS4](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Brueder) · [BAW1](https://en.geneanet.org/fonds/individus/?go=1&nom=WUSSLER&place__0__=Berghaupten+%28A.+Offenburg%29%2C+Baden&size=50) · [BAW2](https://en.geneanet.org/cercles/view/colgnecm1473000/14092905) · [BAW12](https://www.filae.com/search?ln=Wussler&fln=Wussler&mln=Bruderle&ffn=Josef&mfn=Theresia) · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 

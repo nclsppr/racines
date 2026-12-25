@@ -2063,6 +2063,24 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BRR30 | [AD Moselle • Merlebach, table des naissances, Jakob Schneider, 17 novembre 1911 n° 174, à droite · 9 NUM /8E462, vue 160](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/160) | 0 |
 | BRR31 | [AD Moselle • Freyming, table des naissances, lettre S, vérification des Schneider en 1911 · 9 NUM /8E243, vue 127](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/127) | 0 |
 | BRR32 | [Le Républicain lorrain • 30 juin 2015, avis de décès de Mathilde Schwarz née Rauschenberger, paroisse Jeanne-d’Arc](https://www.libramemoria.com/defunts/schwarz-mathilde/f7849344b6c04fd594c0ca48ce160b67) | 0 |
+| BAW1 | [Geneanet • Index FamilySearch, Allemagne, naissances et baptêmes 1558–1898, 44 entrées sous Wussler et Wüssler à Berghaupten (A. Offenburg), Bade](https://en.geneanet.org/fonds/individus/?go=1&nom=WUSSLER&place__0__=Berghaupten+%28A.+Offenburg%29%2C+Baden&size=50) | 0 |
+| BAW2 | [Geneanet • Index FamilySearch, Berghaupten, WÜSSLER Anna, parents WÜSSLER Josef et BRÜDERLE Theresia · colgnecm1473000 n° 14092905](https://en.geneanet.org/cercles/view/colgnecm1473000/14092905) | 0 |
+| BAW3 | [Geneanet • Index FamilySearch, Berghaupten, WÜSSLER Franziska, parents WÜSSLER Josef et BRÜDERLE Theresia · colgnecm1473000 n° 14098938](https://en.geneanet.org/cercles/view/colgnecm1473000/14098938) | 0 |
+| BAW4 | [Geneanet • Index FamilySearch, Berghaupten, WÜSSLER Andreas, parents WÜSSLER Joseph et BRÜDERLE Theresia · colgnecm1473000 n° 14098694](https://en.geneanet.org/cercles/view/colgnecm1473000/14098694) | 0 |
+| BAW5 | [Geneanet • Index FamilySearch, Berghaupten, WÜSSLER Euphrosina, parents WÜSSLER Joseph et BRÜDERLE Theresia · colgnecm1473000 n° 14085516](https://en.geneanet.org/cercles/view/colgnecm1473000/14085516) | 0 |
+| BAW6 | [Geneanet • Index FamilySearch, Berghaupten, WÜSSLER Joseph, parents WÜSSLER Joseph et BRÜDERLE Theres · colgnecm1473000 n° 14091453](https://en.geneanet.org/cercles/view/colgnecm1473000/14091453) | 0 |
+| BAW7 | [Geneanet • Index FamilySearch, Berghaupten, WÜSSLER Karolina, parents WÜSSLER Joseph et BRÜDERLE Theresia · colgnecm1473000 n° 14094123](https://en.geneanet.org/cercles/view/colgnecm1473000/14094123) | 0 |
+| BAW8 | [Geneanet • Index FamilySearch, Berghaupten, WÜSSLER Katharina, parents WÜSSLER Josef et BRÜDERLE Theresia · colgnecm1473000 n° 14089874](https://en.geneanet.org/cercles/view/colgnecm1473000/14089874) | 0 |
+| BAW9 | [Geneanet • Index FamilySearch, Berghaupten, WUSSLER Luise, parents WUSSLER Joseph et BRÜDERLE Theresia · colgnecm1473000 n° 14095691](https://en.geneanet.org/cercles/view/colgnecm1473000/14095691) | 0 |
+| BAW10 | [Geneanet • Index FamilySearch, Berghaupten, WÜSSLER Theresia, parents WÜSSLER Joseph et BRÜDERLE Theresia · colgnecm1473000 n° 14089303](https://en.geneanet.org/cercles/view/colgnecm1473000/14089303) | 0 |
+| BAW11 | [Geneanet • Index FamilySearch, Berghaupten, WÜSSLER Theresia, parents WÜSSLER Joseph et BRÜDERLE Theresia · colgnecm1473000 n° 14095330](https://en.geneanet.org/cercles/view/colgnecm1473000/14095330) | 0 |
+| BAW12 | [Filae • Naissances et baptêmes d’Allemagne, recherche par les parents Josef Wussler et Theresia Bruderle](https://www.filae.com/search?ln=Wussler&fln=Wussler&mln=Bruderle&ffn=Josef&mfn=Theresia) | 0 |
+| BAW13 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, mariages de 1867, p. 150, n° 4 · Joseph Wüßler et Theresia Brüderle](https://www.landesarchiv-bw.de/plink/?f=5-482250-351) | 0 |
+| BAW14 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, naissances de 1868, p. 93, n° 33 · Theresia Wüßler](https://www.landesarchiv-bw.de/plink/?f=5-482250-370) | 0 |
+| BAW15 | [Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, naissances de 1841, p. 534, n° 204 · Joseph Wüßler à Schwärzenbach](https://www.landesarchiv-bw.de/plink/?f=5-482261-131) | 0 |
+| BAW16 | [Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, naissances de 1848, p. 268, n° 25 · Maria Theresia Brüderle](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) | 0 |
+| BAW17 | [Filae • Naissances et baptêmes d’Allemagne, enfants Wussler de mère Bruderle, 1865–1900. Le filtre géographique Baden-Baden regroupe aussi des entrées de Berghaupten.](https://www.filae.com/search?ln=Wussler&mln=Bruderle&sy=1865&ey=1900&yf=5&lon=8.23944&lat=48.7606&gid=2953504&fc=PPL&di=2892794&ri=2953481&pn=Baden-Baden%2C+District+de+Karlsruhe%2C+Bade-Wurtemberg%2C+Allemagne&pf=2) | 0 |
+| BGW6 | [Filae • Georg Walter, parents Johann Walter et Theresia Späth, relevés de 1869](https://www.filae.com/search?ln=Walter&fn=Georg&mln=Sp%C3%A4th&ffn=Johann&mfn=Theresia) | 0 |
 
 ## Pistes annexes
 

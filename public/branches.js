@@ -875,6 +875,7 @@ dossiers.parentsrose={
  paths:[
   ['De la table des décès au mariage de Rose',[[17,'Anne Walter et Anne Wussler'],[18,'Les parents de Rose'],[19,'Louise, née en 1905'],[20,'Les naissances de Merlebach'],[21,'Une inscription de 1920']]],
   ['Du pays de Bade à la Moselle',[[22,'Les trois recherches autour de Berghaupten'],[23,'La mine dans la vallée de la Kinzig']]],
+  ['Une famille Wüssler à Berghaupten',[[33,'Anna en 1882'],[34,'Les parents et grands-parents'],[35,'Les autres enfants'],[36,'Bruder et Brüderle']]],
   ['Les homonymes de Berghaupten',[[31,'Georg et son parrain en 1869'],[32,'Les mariages des sœurs Späth']]],
   ['Louise et Jacques à Forbach',[[24,'Le mariage de 1928'],[25,'Flaus ou Flauss'],[29,'Emma sous deux noms'],[30,'Une sœur aînée probable'],[26,'Robert Jacques'],[27,'Jacqueline Odile'],[28,'Deux décès à Forbach et dans les environs']]],
   ['De Lucien à ses grands-parents',[[0,'Les deux parents de Lucien'],[1,'Rose en 1908'],[2,'Les prénoms de ses parents'],[3,'Le nom de sa mère']]],
@@ -915,8 +916,12 @@ dossiers.parentsrose={
  ["À Forbach, le décès de Jacques sous un seul prénom", "En limitant la recherche à 1956 et en indiquant le nom de Jacques Pierre Flauss, on retrouve dans le secteur de Forbach un décès de Louise Walter née en 1905. Dans le sens inverse, le relevé présente Jacques Pierre comme « ex-conjoint ». Cette qualification seule ne suffit pas à établir un divorce. Le lieu exact du décès de Louise reste à vérifier. Avec Louise Walter pour conjointe, le relevé de 1972 retrouve Jacques Pierre Flauss né en 1904. Dans le fichier des décès de l’Insee, il figure sous le seul prénom de Jacques et le nom de Flaus. Né le 9 juillet 1904 à Forbach, date qui concorde avec la table de Jakob Peter Flauss, il meurt dans la même ville le 8 décembre 1972, à 68 ans, acte n° 470.", ["FLP12", "FLP13", "FLP14", "FLP11", "FLP3", "FLP1", "FLP2", "FLP6", "FLI1972", "FLP18"]],
  ["Emma, inscrite sous deux noms à Metz", "La table des naissances de Metz inscrit Emma Louise Marie Walter le 24 septembre 1926 sous le n° 1788. À la lettre F, une ligne ajoutée entre Flauder et Flaus reprend ses trois prénoms et la même date sous le nom de Flaus. On y lit 788, avec un chiffre de moins. Pour retrouver l’acte, le n° 1788 est le plus vraisemblable. La table donne déjà le n° 774 à une naissance d’avril 1926.", ["EMF1", "EMF2"]],
  ["Une sœur aînée probable de Robert et Jacqueline", "Emma Louise Marie Flaus, née à Metz le 24 septembre 1926, meurt à Forbach le 19 juillet 1973 à 46 ans, acte n° 301. Dans les relevés associatifs de 1973, la recherche croisée sur les époux retrouve Jacques Pierre Flaus comme père et Louise Walter comme mère dans un décès en Moselle. Le prénom de l’enfant reste masqué. Les deux noms de la table de Metz et la concordance des dates font d’Emma une fille probable du couple, née avant son mariage du 14 mai 1928. Les actes de naissance, de mariage ou de décès permettraient de vérifier cette filiation et de préciser quand Emma a pris le nom de Flaus.", ["FLP11", "FLI1973", "EMF4", "EMF5", "EMF1", "EMF2", "FLP1", "FLP2", "FLP6"]],
- ["Les deux Georg Walter de Berghaupten", "Le 27 avril 1869, Johann Walter et Theresia ont un fils, Georg. Le 29, un cultivateur du village qui porte lui aussi le nom de Georg Walter est son parrain. La collection de cette paroisse sur Matricula s’arrête en 1869. Aucun des actes consultés ne permet encore de reconnaître dans cet enfant le futur époux d’Anne Wussler. Il faudrait retrouver le mariage Walter et Wussler ou un acte qui donne l’âge et le lieu de naissance du père de Rose.", ["BGW1", "BGW4", "BGW5", "BHU12"]],
- ["Deux sœurs Späth et deux mariages en 1859", "Le 31 janvier, Franziska Späth épouse Georg Walter à Berghaupten. Le 10 mars, sa sœur Theresia y épouse Johann Walter. L’acte de mariage lui donne le 6 août 1841 pour date de naissance. Les deux actes désignent le même père, Magnus Späth, cultivateur, et la même mère. Ces mariages aident à lire le nom de la mère du petit Georg et suggèrent que son parrain pourrait être son oncle par alliance. Le baptême ne précise pas ce lien.", ["BGW3", "BGW2", "BGW1"]]
+ ["Les deux Georg Walter de Berghaupten", "Le 27 avril 1869, Johann Walter et Theresia Späth ont un fils, Georg. Le 29, un cultivateur du village qui porte lui aussi le nom de Georg Walter est son parrain. La collection de cette paroisse sur Matricula s’arrête en 1869. Aucun des actes consultés ne permet encore de reconnaître dans cet enfant le futur époux d’Anne Wussler. Il faudrait retrouver le mariage Walter et Wussler ou un acte qui donne l’âge et le lieu de naissance du père de Rose.", ["BGW1", "BGW4", "BGW5", "BHU12", "BGW6"]],
+ ["Deux sœurs Späth et deux mariages en 1859", "Le 31 janvier, Franziska Späth épouse Georg Walter à Berghaupten. Le 10 mars, sa sœur Theresia y épouse Johann Walter. L’acte de mariage lui donne le 6 août 1841 pour date de naissance. Les deux actes désignent le même père, Magnus Späth, cultivateur, et la même mère. Ces mariages aident à lire le nom de la mère du petit Georg et suggèrent que son parrain pourrait être son oncle par alliance. Le baptême ne précise pas ce lien.", ["BGW3", "BGW2", "BGW1"]],
+ ["Anna Wüssler, née en 1882 selon le relevé", "Dans l’index des baptêmes de Berghaupten, une seule des 44 entrées consultées sous le nom Wussler concerne la naissance d’une Anna. Le numéro 14092905 renvoie à une enfant prénommée Anna et à des parents nommés Josef Wüssler et Theresia Brüderle. La recherche par les deux parents sur Filae situe la naissance en 1882. Ces deux index peuvent dériver du même relevé. On ignore encore si Anna est l’Anne Wussler des actes de Moselle.", ["BAW1", "BAW2", "BAW12", "WUS2"]],
+ ["Du hameau de Schwärzenbach à Berghaupten", "Le 19 août 1867, Joseph Wüßler, journalier originaire de Reichenbach, épouse Theresia Brüderle à Berghaupten. Le registre de Gengenbach situe sa naissance à Schwärzenbach le 22 octobre 1841, chez Andreas Wüßler, cultivateur, et Maria Anna Armbruster. La mariée figure dans le registre de Berghaupten sous les prénoms de Maria Theresia. Née le 13 juillet 1848, elle est fille de Karl Brüderle, journalier, et de Maria Anna Groß. Son père était déjà mort lors du mariage.", ["BAW13", "BAW15", "BAW16"]],
+ ["Deux baptêmes sous le prénom de Theresia", "Joseph Wüßler et Theresia Brüderle ont une fille à Berghaupten le 27 juillet 1868. Baptisée le lendemain, elle reçoit le prénom de sa mère. Les relevés mentionnent une autre Theresia en 1885. Entre les deux figurent Franziska en 1871, Joseph en 1875, Euphrosina en 1876, Luise en 1879, Andreas en 1881 et Anna en 1882. Deux autres notices concernent Karolina et Katharina. Le registre de 1868 confirme le lieu et la filiation de la première enfant. Pour les autres, ces rapprochements reposent sur les index.", ["BAW14", "BAW17", "BAW1", "BAW2", "BAW3", "BAW4", "BAW5", "BAW6", "BAW7", "BAW8", "BAW9", "BAW10", "BAW11"]],
+ ["Bruder et Brüderle, à une génération d’écart", "Dans l’arbre d’Éric Thisse, la mère de Rose est née Bruder. Les recherches autour du mariage de Rose orientent vers Wussler. À Berghaupten, on retrouve les deux noms presque côte à côte, mais à deux générations différentes. La fille s’appelle Anna Wüssler, sa mère Theresia Brüderle. La ressemblance des noms justifie de comparer les actes. La table de Merlebach signale le décès d’Anne Wussler le 1ᵉʳ juillet 1952, sous le n° 61. Si l’acte donne son lieu de naissance et ses parents, il permettra de départager ces pistes.", ["MH11", "WUS1", "LY70", "WUS2", "WUS3", "WUS4", "BAW1", "BAW2", "BAW12", "BAW13"]]
  ]};
 
 dossiers.riedseltz={
@@ -1344,6 +1349,7 @@ function dossierGrid() {
 const illustrations={
   BRR32:'Le faire-part de Mathilde',BRR30:'Jakob en 1911',
   BRV1:'Christian à Wallerchen',BR31:'Les cinq mariages',BRAD1:'Anne Marie Adt, à droite',BRR3:'Zina Cavallini',BRR4:'Schmitt et Schneider',BRR5:'Alphonsine Martine',BRE5:'Elfriede sous Breyer',BRR7:'Elfriede sous Schmitt',BRR9:'Lire le récit de 1933',BRR10:'Paul, chanteur de l’Union chorale',BRR11:'La sérénade de la chorale',BRR20:'Mathilde et Paul à gauche',BRR24:'Les mariages de septembre',BRR25:'Les obsèques de Françoise',
+  BAW13:'Le mariage de 1867',BAW14:'Theresia au n° 33',BAW15:'Joseph au n° 204',BAW16:'Maria Theresia au n° 25',
   BGW1:'Georg Walter, acte n° 18',BGW2:'Le mariage de Theresia',BGW3:'Le mariage de Franziska',
   EMF1:'Emma à la lettre W',EMF2:'Emma ajoutée à la lettre F',
   FLP1:'Louise Walter à la lettre W',FLP2:'Jacques Pierre Flaus à la lettre F',FLP3:'Jakob Peter en 1904',FLP6:'Les deux naissances à Forbach',FLP7:'Robert Jacques en 1935',FLP8:'Le décès dans la presse',FLP9:'La naissance de Jacqueline Odile',
@@ -1404,6 +1410,7 @@ function lineageGuide(d){
   </div>`;
 }
 const passagesDirects={
+  annawussler:['parentsrose',33],schwarzenbach:['parentsrose',34],baptemeswussler:['parentsrose',35],bruderle:['parentsrose',36],
   georgberghaupten:['parentsrose',31],soeursspaeth:['parentsrose',32],
   emmametz:['parentsrose',29],emmaflaus:['parentsrose',30],
   berghaupten:['parentsrose',22],houillebade:['parentsrose',23],mariagelouise:['parentsrose',24],flauss:['parentsrose',25],robertflaus:['parentsrose',26],jacquelineflaus:['parentsrose',27],decesflaus:['parentsrose',28],
@@ -1572,6 +1579,24 @@ function dossierMembers(ids) {
     `<details class="contents mt" ${i===0?'open':''}><summary>Génération ${gen} · ${list.length} ${list.length===1?'fiche':'fiches'}</summary>${members(list)}</details>`
   ).join('');
 }
+function familyWussler(){
+  return `<figure class="local-tree">
+    <figcaption><strong>La famille d’Anna à Berghaupten</strong>
+    <span>Le lien avec Rose Walter reste à établir.</span></figcaption>
+    <div class="local-branches">
+      <div>
+        <span>Andreas Wüßler<br>et Maria Anna Armbruster</span>
+        <a href="${e(S.BAW15.url)}" rel="noopener noreferrer" target="_blank">Joseph Wüßler<small>22 octobre 1841</small></a>
+      </div>
+      <div>
+        <span>Karl Brüderle<br>et Maria Anna Groß</span>
+        <a href="${e(S.BAW16.url)}" rel="noopener noreferrer" target="_blank">Maria Theresia Brüderle<small>13 juillet 1848</small></a>
+      </div>
+    </div>
+    <a href="${e(S.BAW13.url)}" rel="noopener noreferrer" target="_blank">Mariage à Berghaupten<small>19 août 1867</small></a>
+    <div class="local-child">Anna Wüssler<small>1882, d’après les relevés</small></div>
+  </figure>`;
+}
 function kinzigMap(){
   // Coordonnées des centres de recherche BHU1 à BHU4. Nord en haut, 5 unités par km.
   const places=[
@@ -1640,6 +1665,10 @@ function dossier(key,section) {
        ${key==='originesbreyer'&&i===23?dossierLink('journaux','Les six enfants de Nicolas et Anne',41):''}
        ${key==='parentsrose'&&[2,3,9].includes(i)?dossierLink('parentsrose','Un seul numéro pour Anne Walter et Anne Wussler',17):''}
        ${key==='parentsrose'&&i===23?dossierLink('parentsrose','Un Georg Walter à Berghaupten en 1869',31):''}
+       ${key==='parentsrose'&&[17,22,31].includes(i)?dossierLink('parentsrose','Anna Wüssler et ses parents à Berghaupten',33):''}
+       ${key==='parentsrose'&&i===33?familyWussler():''}
+       ${key==='parentsrose'&&[3,33].includes(i)?dossierLink('parentsrose','Comparer les noms Bruder et Brüderle',36):''}
+       ${key==='parentsrose'&&i===36?dossierLink('parentsrose','Le décès d’Anne en 1952 à Merlebach',17):''}
        ${key==='parentsrose'&&i===22?kinzigMap():''}
        ${key==='parentsrose'&&i===24?dossierLink('parentsrose','Emma, deux ans avant le mariage',29):''}
        ${key==='parentsrose'&&i===29?dossierLink('parentsrose','Le décès d’Emma à Forbach',30):''}

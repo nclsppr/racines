@@ -122,6 +122,10 @@ for(const id of [930010,930011,930012]){
 }
 assert.equal(kinship.get(960256).get(960257).role,'Union');
 for(const parent of [960273,960274])assert.equal(kinship.get(960025).get(parent).role,'Parents');
+const berghaupten=familyWussler();
+for(const k of ['BAW13','BAW15','BAW16'])assert(berghaupten.includes(S[k].url));
+assert(berghaupten.includes('Le lien avec Rose Walter reste à établir.'));
+assert(!P[27].father && !P[27].mother);
 const kinzig=kinzigMap();
 assert(kinzig.includes('Berghaupten') && kinzig.includes('19,4 km'));
 assert.equal((kinzig.match(/type="checkbox"/g)||[]).length,3);
