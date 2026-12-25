@@ -1071,8 +1071,8 @@ raw('1 FAMC @F6@')
 raw('2 STAT challenged')
 raw('1 FAMS @F920002@')
 raw('1 FAMS @F920003@')
-text_line(1,'NOTE','Sœur probable de Lucien. La naissance Walter n° 74 et la reconnaissance n° 110 sont à comparer au décès n° 86 à Forbach. Les recherches croisées sur les décès de 2015 à Forbach citent Émile Pierre comme père et Rose comme mère. Le nom de leur enfant reste masqué dans ces deux aperçus.')
-cite(['LY38','LY39','LY40','LY45','LY46','FI1','FI2','MH3','MH7'])
+text_line(1,'NOTE','Sœur probable de Lucien. La naissance Walter n° 74 et la reconnaissance n° 110 sont à comparer au décès n° 86 à Forbach. Dans l’index de 2015, les recherches avec Rose Walter et Gauthier Hewener concordent aussi bien avec Pierre qu’avec Émile comme prénom du père. Le nom des parents d’Irène reste à lire dans l’acte.')
+cite(['LY38','LY39','LY40','LY45','LY46','FI1','FI2','MH3','MH7','WLC38','WLC39','WLC40','WLC41','WLC42','WLC43'])
 
 person(920003,'Gauthier Frédéric Jean','HEWENER','M',private=False)
 event('BIRT','24 APR 1922','Freyming',['LY41'])
@@ -1396,7 +1396,7 @@ for (dad,mum),kids in links.items():
         if ppl[ch].get('wedding_comment'):text_line(2,'NOTE',ppl[ch]['wedding_comment'])
     if key==3 and not used:event('MARR',refs=['L9'])
     if key==6:
-        text_line(1,'NOTE','Filiation de Lucien établie par son acte de décès. Les annonces d’Émile René et d’Hildegarde Émilie nomment le père seul. Les filiations d’Irène, Pierre Jean, Émile René et Hildegarde Émilie restent à vérifier dans les actes.')
+        text_line(1,'NOTE','Filiation de Lucien établie par son acte de décès. Sa fille Chantal confirme que Rose Walter était sa mère. Les annonces d’Émile René et d’Hildegarde Émilie nomment le père seul. Les filiations d’Irène, Pierre Jean, Émile René et Hildegarde Émilie restent à vérifier dans les actes.')
         cite(['FI1','MH3','LY46','LY49','MH14','MH10','LMP3','LMP5'])
     if key==3:
         text_line(1,'NOTE','Le livret confirme les parents de Chantal. Nicolas nomme aussi Patrick, Emmanuel, Christiane et Murielle dans la fratrie. L’avis de Patrick cite son frère et ses sœurs.')
@@ -1416,7 +1416,7 @@ for (dad,mum),kids in links.items():
     if key==5029:text_line(1,'NOTE','Parents de Marie Merchen Manck incertains.')
     if any(ppl[k].get('fragile') for k in [dad,mum,*kids] if k):
         text_line(1,'NOTE','Filiation incertaine dans la branche de Mayeten Breinings. Vérifier la chronologie et les actes.')
-    refs={1:['LV1','LV2','LV3','LV4','LV5','LV6','A','J1','B','C'],2:['LV1','B','BR3'],3:['LV1','L1','L9'],4:['C','D','PP1'],5:['BR4','BR5','MH8','MH9','BR26','MH1','MH13','YFF1','YFF2','YFF3'],6:['L9','LY1','LY2','LY3'],
+    refs={1:['LV1','LV2','LV3','LV4','LV5','LV6','A','J1','B','C'],2:['LV1','B','BR3'],3:['LV1','L1','L9'],4:['C','D','PP1'],5:['BR4','BR5','MH8','MH9','BR26','MH1','MH13','YFF1','YFF2','YFF3'],6:['L9','FAMR1','LY1','LY2','LY3'],
           7:['L3','L4','L5','CJ1','CH1'],9:['MD2','MD1','MD3','MD4','MD5','MD6','MD10','C'],14:['CJ1','CJ2','CJ3','CJ4','CJ5','CJ6'],
           63:['CH12','CH13','CH16']}.get(key)
     if refs is None:refs=[s for k in [dad,mum] if k for s in ppl[k]['sources'] if s not in ('L6','L2','L7','T1','T2')]

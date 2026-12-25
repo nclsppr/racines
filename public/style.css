@@ -428,6 +428,23 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .local-tree>a::before{order:-2}
 .local-child{font:600 22px/1.15 var(--big);margin:7px auto 0}
 .local-child::before{border-left-style:dashed;margin-bottom:5px}
+.rose-family .rose-proof{display:block;width:fit-content;margin:14px auto;font-size:14px}
+.rose-family .rose-proof:before,.rose-family .rose-proof:after{display:none}
+.rose-family .rose-proof svg{width:15px;height:15px;vertical-align:middle}
+.rose-family .rose-level{margin:7px auto;display:grid;justify-items:center;gap:3px;color:var(--text);font-size:14px;font-weight:600}
+.rose-family .rose-level:before,.rose-family .rose-level:after{content:'';border-left:2px solid currentColor;height:12px}
+.rose-family .rose-level.probable{color:var(--muted)}
+.rose-family .rose-level.probable:before,.rose-family .rose-level.probable:after{border-left-style:dashed}
+.rose-trails{margin-top:16px;padding:14px 0 0;border-top:1px solid var(--line)}
+.rose-trails small{margin:5px 0 9px}
+.rose-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.rose-pair button,.rose-cousins button{display:block;width:100%;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--link);font-size:15px;line-height:1.28;padding:10px 4px;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+.rose-pair small{margin:4px 0 0}
+.rose-cousins .local-branches>div>div{display:grid;gap:6px}
+.rose-acts{border-collapse:collapse;width:100%;margin:12px 0;font-size:clamp(13px,3.8vw,15px);text-align:left;overflow-wrap:anywhere}
+.rose-acts th,.rose-acts td{border-bottom:1px solid var(--line);vertical-align:middle;padding:8px 3px}
+.rose-acts tbody tr:nth-child(n+2){background:var(--field)}
+.rose-acts a{text-align:center;padding:8px 2px}
 .kinzig{max-width:510px;margin:18px auto;color:#edf6ff;background:#0a1b2c;border-radius:8px;padding:12px;break-inside:avoid}
 .kinzig fieldset{display:flex;flex-wrap:wrap;justify-content:center;gap:0 12px;border:0;padding:0 0 4px;margin:0;min-width:0}
 .kinzig legend{margin:auto;padding:2px 0 5px;color:#ffce71;font-weight:600}
@@ -438,6 +455,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .kinzig svg text{stroke:#0a1b2c;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}
 .kinzig:has([name=sundheim]:not(:checked)) .sundheim,
 .kinzig:has([name=ettenheim]:not(:checked)) .ettenheim,
+.kinzig:has([name=dottelbach]:not(:checked)) .dottelbach,
 .kinzig:has([name=hausach]:not(:checked)) .hausach{display:none}
 .kinzig figcaption{font-size:14px;line-height:1.45;color:#d0dfed;border-top:1px solid #354c5f;padding:10px 4px 1px}
 @media print{.kinzig{print-color-adjust:exact;-webkit-print-color-adjust:exact}}

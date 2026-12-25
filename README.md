@@ -56,6 +56,7 @@ Chaque génération renvoie aux sources consultées. Les familles dont le lien r
 - [Les Leidinger de Falck et Téterchen](https://racines.pieper.fr/#arbrefalck) · [Kieffer ou Leydinger](https://racines.pieper.fr/#kieffer) · [Anne Possert](https://racines.pieper.fr/#possert) · [Le mariage de 1718](https://racines.pieper.fr/#crauser) · [Les Rimelin à Heimsbrunn](https://racines.pieper.fr/#lucerne)
 - [Anna Wüssler en 1882](https://racines.pieper.fr/#annawussler) · [Le mariage de Joseph et Theresia en 1867](https://racines.pieper.fr/#schwarzenbach) · [Deux baptêmes sous le même prénom](https://racines.pieper.fr/#baptemeswussler) · [Bruder et Brüderle](https://racines.pieper.fr/#bruderle)
 - [Les naissances autour de Berghaupten](https://racines.pieper.fr/#berghaupten) · [Georg et son parrain en 1869](https://racines.pieper.fr/#georgberghaupten) · [Le mariage de Louise Walter et Jacques Pierre Flaus](https://racines.pieper.fr/#mariagelouise) · [Emma sous deux noms à Metz](https://racines.pieper.fr/#emmametz) · [Robert Jacques](https://racines.pieper.fr/#robertflaus) · [Jacqueline Odile](https://racines.pieper.fr/#jacquelineflaus)
+- [Lucien et sa mère, Rose Walter](https://racines.pieper.fr/#rosewalter) · [La carte des quatre recherches](https://racines.pieper.fr/#berghaupten) · [Les cousins de Berghaupten](https://racines.pieper.fr/#magnuswalter) · [Maria Anna Zopf](https://racines.pieper.fr/#mariaannazopf)
 - [Deux noms pour un décès à Merlebach](https://racines.pieper.fr/#annewussler) · [Georges Walter et Anne Wussler](https://racines.pieper.fr/#wussler) · [Louise Walter, née en Allemagne en 1905](https://racines.pieper.fr/#louiseallemagne)
 - [Arbre de Lucien](https://racines.pieper.fr/#arbrelucien) · [Les parents probables d’Émile](https://racines.pieper.fr/#parentsemile) · [Les parents probables de Rose](https://racines.pieper.fr/#parentsrose) · [Les deux tables de mariage](https://racines.pieper.fr/#freyming)
 - [Les Kupper de Siersthal](https://racines.pieper.fr/#arbrekupper) · [La famille de Gaspard](https://racines.pieper.fr/#ormersviller) · [Le moulin de Seingbouse](https://racines.pieper.fr/#moulin) · [La branche Meyer jusqu’à la 13ᵉ génération](https://racines.pieper.fr/#arbremeyer)
@@ -122,7 +123,7 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 3809 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 3870 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2823 personnes, dont 1350 fiches dans l’ascendance et 1473 proches, réparties sur 1139 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
