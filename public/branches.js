@@ -456,11 +456,12 @@ dossiers.memoire={
 dossiers.originesbreyer={
  title:'Sur les traces d’Yvette Breyer',
  subtitle:'Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.',
- ids:[5,10,11,22,44,45,90,91,182,183,186,372,373,744,745,366,367,1508,1509,3016,3017,3018,3019,6032,6038,6039,...people.filter(p=>p.sources.includes('EP'+p.id)).map(p=>p.id)],side:'father',research:true,letters:[8,1,0,18,19,16,28,38],
+ ids:[5,10,11,22,44,45,90,91,182,183,186,372,373,744,745,366,367,1508,1509,3016,3017,3018,3019,6032,6038,6039,...people.filter(p=>p.sources.includes('EP'+p.id)).map(p=>p.id)],side:'father',research:true,letters:[8,1,0,18,19,16,28,38,39,40],
  warning:'Filiation probable. Les '+people.filter(p=>p.breyer).length+' fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.',
  paths:[
   ['La piste de Marie Kupper',[[0,'Merlebach · 1928'],[7,'Parents probables d’Yvette'],[75,'Marie, citée comme mère'],[76,'Ce que masquent les index'],[8,'Parents de Marie'],[9,'Parents de Nicolas'],[10,'Parents de Suzanne Vachs'],[11,'Parents de Suzanne Wirig'],[12,'Parents de Suzanne Bonhomme']]],
-  ['Trois fratries à Merlebach',[[23,'Marie, son frère et ses sœurs'],[24,'Julie Kupper et Jacques Albrecht'],[25,'Les aînés de Nicolas'],[26,'Les quatre Vachs']]],
+  ['Trois fratries à Merlebach',[[23,'Marie, ses frères et ses sœurs'],[24,'Julie Kupper et Jacques Albrecht'],[25,'Les aînés de Nicolas'],[26,'Les quatre Vachs']]],
+  ['Les sœurs de Marie Kupper',[[78,'Trois mariages à Merlebach'],[79,'Les enfants Muller'],[80,'Les deux noms de Marguerite Julie'],[81,'Un jour d’écart pour Guillaume'],[82,'Les mariages de 1937 et 1942'],[83,'Les deux années de Jean Joseph']]],
   ['Guillaume, Marie et leurs enfants',[[18,'5 janvier 1927 · Deux décrets'],[19,'Juliette et Marie'],[77,'Le décès de Juliette'],[20,'À Hamborn · La naissance de Guillaume']]],
   ['Les Pfeiffer de Siewiller',[[8,'Le mariage de 1894'],[21,'Nicolas Pfeiffer, tailleur de pierre'],[22,'Georges Pfeiffer et Catherine Kling'],[29,'Catherine, née en 1818'],[30,'Le mariage de 1808'],[31,'Marguerite, sa sœur'],[32,'Le charpentier de Petersbach']]],
   ['Les Reeb entre Eywiller et Niederstinzel',[[58,'Le mariage de l’année'],[59,'Dans la maison n° 20'],[60,'Deux générations de tailleurs'],[61,'Trois prénoms pour une mère'],[62,'Le baptême du maçon'],[63,'Les deux Joseph']]],
@@ -557,7 +558,13 @@ dossiers.originesbreyer={
  ["Mathieu et Anne à Kuttolsheim", "En avril 1711, Anne Weber, épouse de Mathieu Pravach, meurt à 64 ans. Au bas de la page, deux hommes signent, Mathieu et Hans Brava. Cinq ans plus tard, le 5 avril 1716, Mathieu meurt à son tour. Sylvain Schaming réunit les variantes sous le nom Prefach et propose ce couple comme parents de Catherine. Les sépultures établissent l’existence du couple. Le lien avec la mère de Catherine Hauswald reste une piste.", ["KUT11", "KUT10", "KUT7", "KUT9", "BCH8", "BCH9", "BCH10"]],
  ["Marie Kupper citée comme mère à Forbach", "Le 16 octobre 1997, Yvette meurt à Forbach. Son acte porte le n° 379. Dans tout le fichier national de cette année, une seule personne porte le nom de naissance Breyer. C’est Marguerite Yvette, née le 30 janvier 1928. En limitant la recherche aux décès de 1997 à Forbach, le nom de Frédéric Guillaume Nicolas Pieper associé à celui de Marguerite Yvette Breyer donne un seul relevé. La recherche sur Marie Kupper, avec Guillaume Breyer pour époux, y retrouve une seule mention de Marie comme mère.", ["BR26", "BR8", "I", "YFF2", "YFF1"]],
  ["Ce que les index laissent encore dans l’ombre", "Le prénom et le nom de l’enfant sont masqués dans l’aperçu au nom de Marie. En commençant par Guillaume, la recherche ne donne aucun résultat pour 1997. Sur MyHeritage, en revanche, la recherche des enfants Breyer par le nom de leur mère, Marie Kupper, retrouve bien Marguerite Yvette, 1928–1997. Ces sites peuvent reprendre le même relevé. Le rapprochement est très solide, mais il manque encore la ligne de l’acte de décès qui nomme les parents.", ["YFF1", "YFF3", "MH13", "MH1", "FI5", "BR26", "BR2"]],
- ["Les deux noms recherchés pour Juliette", "Juliette Breyer est née à Merlebach le 9 novembre 1924. Le décret de 1927 la relie à Guillaume. Son décès du 3 juillet 2008 à Creutzwald porte le n° 90. Si cet acte nomme sa mère, on pourra vérifier la piste Marie Kupper. Le nom de son conjoint permettrait aussi de savoir si c’est elle qui a épousé Marcel Lucas le 26 avril 1946 à Merlebach.", ["AN1", "AN5", "BR2", "BR36", "EG8", "BR19", "JULC1"]]
+ ["Les deux noms recherchés pour Juliette", "Juliette Breyer est née à Merlebach le 9 novembre 1924. Le décret de 1927 la relie à Guillaume. Son décès du 3 juillet 2008 à Creutzwald porte le n° 90. Si cet acte nomme sa mère, on pourra vérifier la piste Marie Kupper. Le nom de son conjoint permettrait aussi de savoir si c’est elle qui a épousé Marcel Lucas le 26 avril 1946 à Merlebach.", ["AN1", "AN5", "BR2", "BR36", "EG8", "BR19", "JULC1"]],
+ ["Trois sœurs sur une même page", "À la lettre K, la table de Merlebach rassemble trois mariages de la famille. Élise Kupper épouse Jacob Muller le 9 février 1916, Marie épouse Guillaume Breyer le 2 juin 1920 et Marguerite épouse Philippe Mundanjohl le 30 novembre 1922. À la page suivante, deux Jacob Muller se marient en 1916. Le numéro 1 désigne celui de février. Le relevé du mariage emploie les prénoms Élisabeth et Jacques et situe leurs naissances en 1896 et 1891. Les recherches avec Nicolas Kupper et Anne Pfeiffer comme parents retrouvent les trois sœurs.", ["BR5", "BR4", "KFM1", "KFM2", "KFM3", "KFM9", "KPF6", "KPF8", "KPF9", "BR12"]],
+ ["Les trois naissances de la famille Muller", "Avec Jacques Muller et Élisabeth Kupper comme parents, les relevés font ressortir trois naissances. La table de Merlebach donne Ambrosius le 23 octobre 1916, n° 64, Marguerite le 29 mai 1918, n° 46, et Élisabeth Anne le 2 décembre 1919, n° 98. Juste sous la première Marguerite, on en trouve une autre, née le 14 mars 1919. La date de mai 1918 est celle que porte aussi le fichier des décès pour Marguerite, morte en 1996 à Vandœuvre-lès-Nancy. Ambroise meurt à Saint-Avold en 2001, au lendemain de ses 85 ans. Les filiations restent à vérifier dans les actes.", ["KFM2", "KFM3", "KFM4", "KFM5", "KFM6", "KFM7", "KFM8"]],
+ ["Marguerite Julie, inscrite sous deux noms", "À Merlebach, la naissance de Marguerite Julie figure sous le nom de Kupper le 19 mars 1922, acte n° 39. Huit mois plus tard, Marguerite Kupper et Philippe Mundanjohl s’y marient. La recherche avec leurs deux noms comme parents donne une Marguerite Julie Mundanjohl née Kupper. À Saint-Avold, le fichier des décès donne le même jour de naissance et le nom de Mundanjohl. Elle y est morte le 23 juillet 1992. L’acte de naissance et sa marge permettraient de savoir quand et comment son nom a changé.", ["BR5", "KFM1", "KFM9", "KFM10", "KFM11", "KFM12", "KFM13"]],
+ ["Guillaume Auguste, le 5 ou le 6 août ?", "La table de Merlebach inscrit Guillaume Auguste Mundanjohl le 5 août 1929, n° 160. Le fichier des décès indique le lendemain, 6 août. Guillaume meurt à Saint-Avold le 13 septembre 1982, acte n° 216. Sa naissance est donc affichée au mois près. Ni la commune ni le nom de famille ne suffisent à faire de lui le frère de Marguerite Julie. Un relevé des parents dans les deux décès permettrait de vérifier cette piste.", ["KFM14", "KFM15", "MUN16", "KFM10", "SAVK1"]],
+ ["Marguerite et Ambroise se marient à Merlebach", "Marguerite Muller épouse Jean Joseph Fluck le 26 novembre 1937, mariage n° 55. La recherche avec les noms de son père Jacques et de sa mère Kupper retrouve la Marguerite née en 1918. Moins de cinq ans après sa sœur, Ambroise se marie avec Marianne Tomczak le 22 août 1942, n° 63. Leurs noms se retrouvent ensemble dans un relevé de décès de 2007. Marianne, née en Allemagne le 16 octobre 1920, est morte le 21 avril de cette année-là à Sarralbe.", ["MRGA", "MRGC", "KFM6", "MRGB", "MRGF", "MRGG", "MRGI"]],
+ ["Quelle année pour Jean Joseph Fluck ?", "Avec les mêmes noms d’époux, le relevé du mariage donne 1904 et celui du décès 1906. Le fichier des décès enregistre Jean Joseph Fluck, né le 24 juin 1906 à Thannenkirch, dans le Haut-Rhin, et mort le 6 juin 1972 à Forbach, n° 228. Le nom de Marguerite Muller figure aussi dans les résultats de ce décès. La collection numérisée de Colmar s’arrête en 1902 pour l’état civil. Il reste à vérifier si la marge de l’acte de 1906 porte le mariage de Merlebach.", ["MRGD", "MRGE", "MRGH", "FLU70", "FLU68", "FLU69"]]
  ]};
 
 dossiers.originesleydinger={
@@ -1036,6 +1043,7 @@ const evacuation = [
   ["Breyer Mathilde", "Pressac", "Freyming-Merlebach", 91, "EV7"],
   ["Carreau Pierre", "Availles-Limouzine", "Freyming-Merlebach", 6, "EV28"],
   ["Drui Frédéric", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV29"],
+  ["Flausse Marie", "Civray", "Freyming-Merlebach", 32, "EVC136"],
   ["Houllé Marie-Louise", "Civray", "Freyming-Merlebach", 33, "EV30"],
   ["Kaczmarek Casimir", "Saint-Savin", "Creutzwald", 120, "EV31"],
   ["Kaczmarek Casimir", "La Trimouille", "Creutzwald", 124, "EV31"],
@@ -1043,6 +1051,9 @@ const evacuation = [
   ["Kaczmarek Czeslas", "Saint-Savin", "Creutzwald", 120, "EV31"],
   ["Kaczmarek François", "Saint-Savin", "Creutzwald", 120, "EV31"],
   ["Kaczmarek François", "Saint-Savin", "Creutzwald", 372, "EV54"],
+  ["Knoepfly Paul", "Saint-Gaudent", "Freyming-Merlebach", 106, "EVC244"],
+  ["Knoepfly Paul", "Saint-Romain", "Freyming-Merlebach", 116, "EVC244"],
+  ["Kopp Léon", "Savigné", "Freyming-Merlebach", 101, "EVC248"],
   ["Kupper Eugène", "Charroux", "Freyming-Merlebach", 22, "EV8"],
   ["Kupper Joséphine", "Saint-Romain", "Freyming-Merlebach", 116, "EV8"],
   ["Kupper Nicolas", "Civray", "Freyming-Merlebach", 33, "EV8"],
@@ -1053,8 +1064,23 @@ const evacuation = [
   ["Leidinger Jean", "Thollet", "Freyming-Merlebach", 121, "EV9"],
   ["Leidinger Mathilde", "Thollet", "Creutzwald", 121, "EV9"],
   ["Leidinger Sophie", "Pressac", "Freyming-Merlebach", 91, "EV9"],
+  ["Mang Louise", "Luchapt", "Freyming-Merlebach", 60, "EVC291"],
+  ["Mang Pierre", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EVC291"],
   ["Mank Anny", "Joussé", "Freyming-Merlebach", 49, "EV22"],
   ["Mank Marie", "Civray", "Freyming-Merlebach", 33, "EV22"],
+  ["Mercier Emile", "Charroux", "Freyming-Merlebach", 22, "EVC306"],
+  ["Mercier Georges", "Availles-Limouzine", "Freyming-Merlebach", 6, "EVC306"],
+  ["Metzinger Antoine", "Saint-Pierre-d’Exideuil", "Freyming-Merlebach", 113, "EVC310"],
+  ["Metzinger Emma", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EVC310"],
+  ["Metzinger Etienne", "Civray", "Freyming-Merlebach", 33, "EVC310"],
+  ["Metzinger Eugéne", "Availles-Limouzine", "Freyming-Merlebach", 6, "EVC310"],
+  ["Metzinger François", "Availles-Limouzine", "Freyming-Merlebach", 6, "EVC310"],
+  ["Metzinger Irène", "Availles-Limouzine", "Freyming-Merlebach", 6, "EVC310"],
+  ["Metzinger Irine", "Civray", "Freyming-Merlebach", 33, "EVC310"],
+  ["Metzinger Jean", "Saint-Gaudent", "Freyming-Merlebach", 106, "EVC310"],
+  ["Metzinger Marie", "Availles-Limouzine", "Freyming-Merlebach", 6, "EVC310"],
+  ["Metzinger Nicolas", "Availles-Limouzine", "Freyming-Merlebach", 6, "EVC310"],
+  ["Metzinger Raymond", "Civray", "Freyming-Merlebach", 33, "EVC310"],
   ["Mohr Appoline", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV32"],
   ["Mohr Iles-Marie", "Civray", "Freyming-Merlebach", 33, "EV32"],
   ["Mohr Joseph", "Mauprévoir", "Freyming-Merlebach", 67, "EV32"],
@@ -1077,9 +1103,9 @@ const evacuation = [
   ["Muller Catherine", "Le Vigeant", "Freyming-Merlebach", 134, "EV35"],
   ["Muller Clémentine", "Luchapt", "Freyming-Merlebach", 60, "EV36"],
   ["Muller Gabriel", "Asnières-sur-Blour", "Freyming-Merlebach", 5, "EV36"],
+  ["Muller Hélène", "Luchapt", "Freyming-Merlebach", 60, "EV37"],
   ["Muller henri", "Savigné", "Freyming-Merlebach", 101, "EV37"],
   ["Muller Henri", "Civray", "Freyming-Merlebach", 33, "EV41"],
-  ["Muller Hélène", "Luchapt", "Freyming-Merlebach", 60, "EV37"],
   ["Muller Ida", "La Chapelle-Bâton", "Freyming-Merlebach", 21, "EV37"],
   ["Muller Jean", "L’Isle-Jourdain", "Freyming-Merlebach", 47, "EV37"],
   ["Muller Jean", "Savigné", "Freyming-Merlebach", 101, "EV38"],
@@ -1104,6 +1130,7 @@ const evacuation = [
   ["Muller Pierre", "Civray", "Freyming-Merlebach", 33, "EV41", "né le 21 septembre 1880"],
   ["Muller Pierre", "Civray", "Freyming-Merlebach", 33, "EV41", "né le 25/08/1911"],
   ["Muller Sophie", "Blanzay", "Freyming-Merlebach", 11, "EV40"],
+  ["Mundanjohl Marguerite", "Saint-Romain", "Freyming-Merlebach", 116, "EV41"],
   ["Pawlak Elise", "Anché", "Freyming-Merlebach", 2, "EV42"],
   ["Pfeiffer Angeline", "Blanzay", "Freyming-Merlebach", 11, "EV43"],
   ["Pfeiffer Catherine", "Civray", "Freyming-Merlebach", 34, "EV43"],
@@ -1146,9 +1173,24 @@ const evacuation = [
   ["Schmitt Rosalie", "Millac", "Freyming-Merlebach", 68, "EV53"],
   ["Schmitt Walpurga", "Coulombiers", "Freyming-Merlebach", 37, "EV53"],
   ["Schmitt · prénom non précisé", "Civray", "Freyming-Merlebach", 34, "EV52"],
+  ["Schneider Adam", "Availles-Limouzine", "Freyming-Merlebach", 6, "EVC416"],
+  ["Schneider Alfred", "Availles-Limouzine", "Freyming-Merlebach", 6, "EVC416"],
+  ["Schneider Berthe", "Asnois", "Freyming-Merlebach", 5, "EVC416"],
+  ["Schneider Caroline", "Savigné", "Freyming-Merlebach", 101, "EVC416"],
+  ["Schneider Catherine", "Savigné", "Freyming-Merlebach", 101, "EVC416"],
+  ["Schneider Charles", "Linazay", "Freyming-Merlebach", 58, "EVC416"],
+  ["Schneider Emile", "Savigné", "Freyming-Merlebach", 101, "EVC416"],
+  ["Schneider Emilie", "Charroux", "Freyming-Merlebach", 22, "EVC416"],
+  ["Schneider Jacques", "Savigné", "Freyming-Merlebach", 101, "EVC417"],
+  ["Schneider Marie", "Civray", "Freyming-Merlebach", 34, "EVC418"],
+  ["Schwarz Claire", "Mouterre-sur-Blourde", "Freyming-Merlebach", 74, "EVC427"],
+  ["Schwarz Hélène", "Charroux", "Freyming-Merlebach", 22, "EVC427"],
+  ["Tomczak Stanislas", "Civray", "Merlebach", 207, "EVC386"],
   ["Walter Alfred", "Joussé", "Freyming-Merlebach", 49, "EV23"],
   ["Walter Georges", "Joussé", "Freyming-Merlebach", 49, "EV24"],
-  ["Walter Odile", "Joussé", "Freyming-Merlebach", 49, "EV24"]
+  ["Walter Odile", "Joussé", "Freyming-Merlebach", 49, "EV24"],
+  ["Wucher Joseph", "Charroux", "Freyming-Merlebach", 22, "EVC506"],
+  ["Wucher Louise", "Joussé", "Freyming-Merlebach", 49, "EVC507"]
 ];
 const evacPeriod=k=>S[k].url.includes('1940-1944')?'1940–1944':'1939–1940';
 const evacPage=k=>S[k].url.split('#page=')[1];
@@ -1172,6 +1214,10 @@ function evacResults(q=''){
 }
 function evacIndex(){
  return `<label class="find mt">${ic('search')}<input type="search" autocomplete="off" id="evac-query" placeholder="Nom, commune ou cote" aria-label="Filtrer les évacués"></label>
+ <div class="evac-quick" role="group" aria-label="Recherches dans les dossiers des évacués">
+   ${['Saint-Romain','Joussé','Savigné','Leydinger','Kupper'].map(place=>`<button data-evac="${place}">${place}</button>`).join('')}
+   <button data-evac="">Tout voir</button>
+ </div>
  <div id="evac-results">${evacResults()}</div>`;
 }
 
@@ -1180,7 +1226,7 @@ dossiers.civray={
  ids:[5,6,12,13],side:'both',letters:[16],
  paths:[
   ['Dans les cartons de la Vienne',[[9,'Chercher par nom ou par lieu'],[0,'Yvette et Lucien'],[4,'Les communes d’accueil'],[1,'Les recensements'],[2,'Les cotes de Civray'],[3,'Montmorillon']]],
-  ['Les noms de la famille',[[6,'Walter, Breyer et Leidinger'],[10,'Thollet et La Trimouille'],[5,'Les Kupper'],[11,'Les Bonhomme et les Pfeiffer'],[12,'Les Pister'],[13,'Les Schmitt et les Muller'],[7,'Les Pieper'],[8,'Le retour en Moselle']]]
+  ['Les noms de la famille',[[6,'Walter, Breyer et Leidinger'],[10,'Thollet et La Trimouille'],[5,'Les Kupper'],[14,'Les deux Marguerite'],[15,'Les Schneider à Savigné'],[16,'Les onze Metzinger'],[11,'Les Bonhomme et les Pfeiffer'],[12,'Les Pister'],[13,'Les Schmitt et les Muller'],[7,'Les Pieper'],[8,'Le retour en Moselle']]]
  ],
  sections:[
  ['Onze ans et trois ans','Joe Rohr rapporte que le 1ᵉʳ septembre 1939, les habitants de Merlebach sont évacués vers Civray, dans la Vienne. Yvette Breyer a onze ans. Lucien Leydinger vient de fêter ses trois ans, deux jours plus tôt. Le récit retrace le déplacement de la commune. Le trajet personnel des deux enfants et de leurs parents reste inconnu.',['EV1','EV4','BR2','LY3']],
@@ -1192,11 +1238,14 @@ dossiers.civray={
  ['Jean à Thollet et Sophie à Pressac','Les deux index de 1939 à 1944 ne donnent pas Leydinger avec un y. Sous la graphie Leidinger, Jean et Sophie viennent de Freyming-Merlebach. Jean est à Thollet, Sophie à Pressac où figure aussi Mathilde Breyer. À Joussé, Alfred, Georges et Odile Walter viennent également de Freyming-Merlebach. L’index est établi au nom du chef de famille. L’absence de Lucien, d’Émile et de Rose ne permet pas de savoir où ils ont passé ces mois.',['EV9','EV11','EV24','EV12','EV17','EV18','EV7']],
  ['Deux Pieper dans la Vienne','Catherine Pieper, originaire de Freyming-Merlebach, est inscrite à Payroux. Fréderic Pieper vient de Creutzwald et figure à La Trimouille. La liste ne fournit ni âge ni second prénom. On ne peut pas identifier cet homme à Willy sur ce seul indice.',['EV10','EV15','EV16']],
  ['En juillet 1946, le voyage en sens inverse','Maurice Bailly, maire de Civray, se rend à Merlebach pour l’inauguration de la rue de Civray. Les Archives de la Vienne décrivent trois photographies conservées dans la collection Ginette Marrant. Elles gardent la trace du lien entre les deux communes. Aucune personne de la famille n’y a été identifiée.',['EV19']],
- ['Les noms retrouvés dans les deux index','Cette sélection rassemble 131 mentions de 21 noms de famille dans 30 communes d’accueil. Les deux index couvrent 1939–1940 et 1940–1944. Chaque ligne mène à la page du répertoire où figure la cote du carton. Il faut ensuite consulter le dossier pour savoir qui vivait sous le même toit. Un même nom peut revenir plusieurs fois. La présence dans cette liste ne prouve aucune parenté.',['EV21','EV7','EV12']],
+ ['Les noms retrouvés dans les deux index','Cette sélection rassemble 166 mentions de 32 noms de famille dans 31 communes d’accueil. Les deux index couvrent 1939–1940 et 1940–1944. Chaque ligne mène à la page du répertoire où figure la cote du carton. Il faut ensuite consulter le dossier pour savoir qui vivait sous le même toit. Un même nom peut revenir plusieurs fois. La présence dans cette liste ne prouve aucune parenté.',['EV21','EV7','EV12']],
  ['Deux Leidinger à Thollet','Jean vient de Freyming-Merlebach et Mathilde de Creutzwald. Les deux lignes renvoient à Thollet, dans le carton 22 W 121. Un autre habitant de Creutzwald, Charles Leidinger, figure à La Trimouille. Charles Jacques Leydinger, époux d’Emma Houllé, y a-t-il séjourné ? Il meurt à Creutzwald en 1999. Soixante ans séparent ces mentions. Pour Sophie, inscrite à Pressac, on pourra chercher si le dossier mentionne son nom de naissance, Porta, et son mariage à Schœneck en 1927.',['EV9','EV16','EV17','EV18','LY25','MV13','LY13','CB2','MID1']],
  ['Un carton pour Blanzay','Au même numéro, 22 W 11, on trouve Angeline Pfeiffer, Paul Kupper et trois Bonhomme, Catherine, Nicolas et Pierre. Les cinq lignes donnent Freyming-Merlebach comme commune d’origine. Paul Kupper apparaît aussi à Saint-Romain. Barbe Bonhomme figure à la fois à Civray et à Saint-Pierre-d’Exideuil. Ces doublons apparents pourraient correspondre à des déplacements ou à deux personnes portant les mêmes nom et prénom.',['EV43','EV8','EV26','EV27']],
  ['Six Pister à Availles-Limouzine','Anne, Cécile, Jean, Joseph Nicolas, Josephine et Rose figurent tous les six au numéro 22 W 6, comme Pierre Carreau. Le répertoire suivant distingue Élise et Joseph Pister au numéro 22 W 148. Il donne Freyming pour commune d’origine, là où le premier répertoire écrivait Freyming-Merlebach. En septembre 1939, Robert Joseph Pister, futur époux d’Anne Rose Leydinger, n’avait que dix ans. Son nom est à chercher parmi les enfants rattachés à un foyer.',['EV44','EV28','EV57','EV21','LY59','PI1','PI2']],
- ['Trois Jean Schmitt à Civray','Dans le carton 22 W 34, trois hommes portent le même nom et viennent tous de Freyming-Merlebach. Une observation les distingue. Le premier est né le 23 janvier 1885, un autre le 3 octobre 1916 et le dernier le 27 mai 1898. À Pressac, deux Pierre Muller se distinguent par leurs naissances de 1901 et 1913. Deux autres Pierre Muller, nés en 1880 et 1911, figurent à Civray.',['EV49','EV40','EV41']]
+ ['Trois Jean Schmitt à Civray','Dans le carton 22 W 34, trois hommes portent le même nom et viennent tous de Freyming-Merlebach. Une observation les distingue. Le premier est né le 23 janvier 1885, un autre le 3 octobre 1916 et le dernier le 27 mai 1898. À Pressac, deux Pierre Muller se distinguent par leurs naissances de 1901 et 1913. Deux autres Pierre Muller, nés en 1880 et 1911, figurent à Civray.',['EV49','EV40','EV41']],
+ ["Deux Marguerite pour une seule ligne", "À Saint-Romain, l’index de 1939–1940 mentionne Marguerite Mundanjohl, de Freyming-Merlebach. En septembre 1939, Marguerite Kupper, épouse Mundanjohl, a 37 ans et sa fille présumée Marguerite Julie, 17 ans. La ligne ne donne ni âge ni second prénom. Le carton 22 W 116 contient aussi des dossiers aux noms de Nicolas, Joséphine et Paul Kupper, d’Anne Breyer et de Paul Knoepfly. Ce numéro regroupe les évacués de la commune d’accueil. Il ne prouve pas qu’ils logeaient ensemble.", ["EV41", "EV8", "EV7", "EVC244", "BR5", "KFM9", "KFM11", "KFM13"]],
+ ["Jacques et Catherine à Savigné", "En septembre 1935, le journal cite Jacques Schneider, mineur à Merlebach, et Catherine Breyer à l’occasion de leur mariage à Freyming. Quatre ans plus tard, l’index des évacués à Savigné donne quatre Schneider venus de Freyming-Merlebach. Caroline, Catherine et Émile figurent sur une page, Jacques sur la suivante. Pour savoir si ce sont bien les époux, il faudrait comparer les adresses et les dates de naissance dans le carton 22 W 101.", ["BR31", "BRR4", "BRR19", "BRR24", "EVC416", "EVC417"]],
+ ["D’Availles-Limouzine à Civray", "Les onze lignes Metzinger de Freyming-Merlebach se répartissent entre quatre communes. Cinq personnes sont dirigées vers Availles-Limouzine et trois vers Civray. Une Irène figure dans le premier groupe, une Irine dans le second. La différence d’une lettre ne dit pas s’il s’agit de deux personnes ou de deux étapes du même trajet. Jean est à Saint-Gaudent, Antoine à Saint-Pierre-d’Exideuil et Emma à L’Isle-Jourdain. Leurs dossiers sont classés par commune.", ["EVC310"]]
  ]};
 
 dossiers.pfeiffer={
@@ -1396,6 +1445,7 @@ const illustrations={
   BRV1:'Christian à Wallerchen',BR31:'Les cinq mariages',BRAD1:'Anne Marie Adt, à droite',BRR3:'Zina Cavallini',BRR4:'Schmitt et Schneider',BRR5:'Alphonsine Martine',BRE5:'Elfriede sous Breyer',BRR7:'Elfriede sous Schmitt',BRR9:'Lire le récit de 1933',BRR10:'Paul, chanteur de l’Union chorale',BRR11:'La sérénade de la chorale',BRR20:'Mathilde et Paul à gauche',BRR24:'Les mariages de septembre',BRR25:'Les obsèques de Françoise',
   BAW13:'Le mariage de 1867',BAW14:'Theresia au n° 33',BAW15:'Joseph au n° 204',BAW16:'Maria Theresia au n° 25',
   THAL14:'Maria et Matthias',THAL64:'Le foyer des Brill',THAL65:'Les huit enfants et les mariages',THAL66:'Nikolaus et Michael',THAL97:'Les quatre baptêmes',THAL112:'Le charron de Theley',THAL131:'Gertrud et Michael',THAL132:'Le moulin et les départs',THAL281:'La famille Metzen',THAL522:'Le meunier et le bail',THAL523:'Le mariage d’Angelica',THALH3:'Vers Groß-Jetscha',THALH2:'Les deux versions',THALH1:'Le départ des Groß',
+  KFM1:'Muller et Mundanjohl',KFM2:'Élisabeth et Jacques',KFM3:'Le mariage de 1916',KFM4:'Ambrosius, n° 64',KFM5:'Marguerite et Élisabeth',KFM6:'Les naissances',KFM9:'Marguerite et Philippe',KFM10:'Les deux mentions de Philippe',KFM11:'Kupper, n° 39',KFM12:'Les deux noms',KFM14:'Naissance n° 160',EVC416:'Catherine à Savigné',EVC417:'Jacques à Savigné',EVC310:'Les onze Metzinger',
   KAV485:'Jacques Albrecht',KAV497:'Julie Kupper',KAV3:'Paul en 1943',BRP11:'Charles dans le journal',BRP12:'François et Madeleine',BRP13:'Le comité en 1937',BRP14:'Le comité en 1939',
   LAGF1:'Les deux foyers de Nikolaus',LIMB234:'Maria et Katharina',LIMB235:'Nikolaus et Peter',LIMB129:'Eva Heck',LIMB131:'Peter et Agnes',LIMB54:'Les mariages d’Agnes',KONF112:'Johann Langenfeld',KONF15:'Anna Bernardi',KONF113:'Les Nikolaus de Rappweiler',
   BWJ1:'Johann, acte n° 39',BWJ2:'L’index de 1837',BWJ3:'La sœur de Johann',BWJ4:'Theresia Späth, acte n° 154',BWJ9:'Franziska Späth, acte n° 107',BWJ10:'Anton et Barbara en 1821',BWJ11:'Le répertoire de 1821',BWJ12:'Magnus et Theresia en 1828',
@@ -1607,6 +1657,8 @@ const passagesDirects={
   meyer:['siersthal',16], meuniers:['siersthal',19], lambach:['siersthal',20],
   georgeswalter:['parentsrose',2], bruder:['parentsrose',3], rinner:['parentsrose',4],
   deuxalfred:['parentsrose',5], mank:['parentsrose',6], jousse:['parentsrose',8],
+  soeurskupper:['originesbreyer',78],enfantsmuller:['originesbreyer',79],margueritejulie:['originesbreyer',80],guillaumeauguste:['originesbreyer',81],flucktomczak:['originesbreyer',82],thannenkirch:['originesbreyer',83],
+  saintromain:['civray',14],savigne:['civray',15],metzingervienne:['civray',16],
   kupper:['originesbreyer',23], julie:['originesbreyer',24], vachs:['originesbreyer',26],
   pierrejean:['fratries',1], rene:['fratries',2], carreau:['fratries',3], fratrierose:['fratries',4],
   alain:['fratries',17],
@@ -1726,6 +1778,16 @@ function dossier(key,section) {
     `<section id="passage-${i}" class="passage">
        <h3>${e(label)}</h3><p>${e(body)}</p>
        ${photos?`<div class="prints">${photos.map(j=>`<button data-photo="${j}" data-from="${key}" data-passage="${i}">${img(gallery[j][0],gallery[j][1],'loading="lazy"')}<small>${e(gallery[j][1])}</small></button>`).join('')}</div>`:''}
+       ${key==='originesbreyer'&&i===23?dossierLink('originesbreyer','Les mariages de trois sœurs',78):''}
+       ${key==='journaux'&&i===42?dossierLink('originesbreyer','Élisabeth, Marie et Marguerite se marient',78):''}
+       ${key==='originesbreyer'&&i===78?dossierLink('originesbreyer','Ambroise et ses deux sœurs',79)+dossierLink('originesbreyer','Les deux noms de Marguerite Julie',80):''}
+       ${key==='originesbreyer'&&i===79?dossierLink('originesbreyer','Les mariages de Marguerite et d’Ambroise',82):''}
+       ${key==='originesbreyer'&&i===82?dossierLink('originesbreyer','Jean Joseph à Thannenkirch',83):''}
+       ${key==='originesbreyer'&&i===80?dossierLink('civray','Qui était à Saint-Romain en 1939 ?',14)+dossierLink('originesbreyer','Guillaume, un frère possible',81):''}
+       ${key==='civray'&&i===14?dossierLink('originesbreyer','La naissance de Marguerite Julie',80):''}
+       ${key==='civray'&&i===15?dossierLink('sarre','Le mariage de Catherine et Jacques',35):''}
+       ${key==='civray'&&[14,15,16].includes(i)?`<button class="btn mt" data-evac="${({14:'Saint-Romain',15:'Savigné',16:'Metzinger'})[i]}" data-to-index>Comparer les mentions de l’index</button>`:''}
+       ${key==='sarre'&&i===35?dossierLink('civray','Deux noms retrouvés à Savigné',15):''}
        ${key==='originesbreyer'&&i===27?dossierLink('sarre','Voir le baptême et le mariage de Guillaume'):''}
        ${key==='sarre'&&i===14?'<button class="btn mt" data-show="1383">Les trois chemins jusqu’à Anna</button>':''}
        ${key==='sarre'&&i===15?'<button class="btn mt" data-branch="1383">Les ancêtres de la fille du verrier</button>':''}

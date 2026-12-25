@@ -348,6 +348,26 @@ baptisms_thalexweiler={
  965059:'9 SEP 1709',965060:'9 AUG 1715',965063:'24 APR 1720',965064:'30 APR 1722',965065:'16 JUL 1724',965066:'15 JAN 1726'
 }
 
+# Deux sœurs de Marie Kupper, les premières naissances et les mariages de Merlebach.
+people.extend([
+ (965067,None,False,'Jacques','MULLER','M',('1891',''),None,'','KFM1 KFM2 KFM3 BR5','Jacob dans la table, Jacques dans le relevé. Son mariage du 9 février 1916 avec Élise Kupper porte le n° 1. Un autre Jacob Muller se marie en octobre.'),
+ (965068,None,False,'Philippe','MUNDANJOHL','M',('1901','Allemagne'),None,'','KFM1 KFM9 KFM10 BR5','Le relevé situe sa naissance en Allemagne. Son mariage avec Marguerite Kupper porte le numéro 52 à Merlebach.'),
+ (965069,964034,True,'Ambroise','MULLER','M',('23 OCT 1916','Merlebach'),('24 OCT 2001','Saint-Avold'),'','KFM4 KFM6 KFM7','Inscrit sous le prénom Ambrosius dans la table de Merlebach, n° 64. Son décès est enregistré le lendemain de ses 85 ans à Saint-Avold, n° 347.'),
+ (965070,964034,True,'Marguerite','MULLER','F',('29 MAY 1918','Merlebach'),('5 SEP 1996','Vandœuvre-lès-Nancy (Meurthe-et-Moselle)'),'','KFM5 KFM6 KFM8','Acte de naissance n° 46. La date de naissance du fichier des décès la distingue d’une autre Marguerite Muller née en mars 1919.'),
+ (965071,964034,True,'Élisabeth Anne','MULLER','F',('2 DEC 1919','Merlebach'),None,'','KFM5 KFM6','Naissance n° 98. La recherche par Jacques Muller et Élisabeth Kupper donne trois naissances. La filiation d’Élisabeth Anne reste à lire dans l’acte.'),
+ (965072,964035,True,'Marguerite Julie','MUNDANJOHL','F',('19 MAR 1922','Merlebach'),('23 JUL 1992','Saint-Avold'),'','KFM11 KFM12 KFM13 KFM9','Née Kupper, n° 39 à Merlebach, elle est inscrite dans le fichier des décès sous le nom de Mundanjohl. La date de naissance est identique. Le mariage de ses parents présumés est postérieur de huit mois à sa naissance.'),
+ (965073,964035,True,'Guillaume Auguste','MUNDANJOHL','M',('AUG 1929','Merlebach'),('13 SEP 1982','Saint-Avold'),'','KFM14 KFM15 MUN16','La table donne le 5 août, acte n° 160, et le fichier des décès le 6 août. Candidat pour ce foyer en raison du patronyme rare et de la commune. Aucune filiation n’est indiquée par ces deux sources.'),
+ (965074,None,False,'Jean Joseph','FLUCK','M',None,None,'','MRGA MRGC MRGD MRGE MRGH FLU70','Le mariage le donne né en 1904, le décès en 1906. Un Jean Joseph né à Thannenkirch le 24 juin 1906 et mort à Forbach le 6 juin 1972 correspond aux noms des époux. Vérifier la marge de l’acte de naissance.'),
+ (965075,None,False,'Marianne','TOMCZAK','F',('16 OCT 1920','Allemagne'),('21 APR 2007','Sarralbe'),'','MRGB MRGF MRGG MRGI','Le relevé du décès la retrouve avec le nom d’Ambroise Muller. Son année de naissance et le lieu de décès concordent avec le fichier national.'),
+])
+unions.extend([
+ (964036,965074,965070,'26 NOV 1937','Merlebach','MRGA MRGC MRGD KFM6'),
+ (964037,965069,965075,'22 AUG 1942','Merlebach','MRGB MRGF MRGG'),
+
+ (964034,965067,930011,'9 FEB 1916','Merlebach','BR5 KFM1 KFM2 KFM3'),
+ (964035,965068,930012,'30 NOV 1922','Merlebach','BR5 KFM1 KFM9 KFM10'),
+])
+
 import siewiller
 people.extend(siewiller.people)
 unions.extend(siewiller.unions)

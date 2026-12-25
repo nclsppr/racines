@@ -524,6 +524,9 @@ body.expanded #profile{overflow:auto}
 @media(max-width:380px){.timefilters{grid-template-columns:1fr}}
 
 /* Répertoires des dossiers d’évacuation de la Vienne */
+.evac-quick{display:flex;flex-wrap:wrap;gap:4px 12px;margin:6px 0}
+.evac-quick button{min-height:36px;font-size:15px;color:var(--link);text-decoration:underline;text-underline-offset:3px;padding:2px 0}
+.evac-quick button:hover{color:var(--ink)}
 .evac-total{font:500 14px/1.45 Barlow,sans-serif;color:var(--muted);margin:14px 0 8px}
 .evac-list{max-height:min(65vh,31rem);overflow:auto;border-block:1px solid var(--line);font:16px/1.35 Barlow,sans-serif}
 .evac-list a{display:grid;grid-template-columns:minmax(0,1fr) max-content 18px;gap:12px;align-items:center;padding:11px 6px;text-decoration:none}

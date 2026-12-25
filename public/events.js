@@ -59,6 +59,16 @@ document.addEventListener('click',ev=>{
    pane.scrollTop=(pane.scrollHeight-pane.clientHeight)/2;
    return;
  }
+ if(d.evac!==undefined){
+   const input=$('#evac-query');
+   input.value=d.evac;
+   input.dispatchEvent(new Event('input',{bubbles:true}));
+   if(b.hasAttribute('data-to-index')){
+     input.scrollIntoView({block:'center'});
+     input.focus({preventScroll:true});
+   }
+   return;
+ }
  if(d.dossier)return dossier(d.dossier,d.section);
  if(d.kin!==undefined){familyTab=+d.kin;return go(1)}
  if(d.relative)return relativePage(+d.relative);

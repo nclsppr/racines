@@ -1308,6 +1308,42 @@ Juliette Breyer est née à Merlebach le 9 novembre 1924. Le décret de 1927 la 
 
 Sources · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true) · [BR2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) · [BR36](https://deces.matchid.io/id/flFgchf_vQkZ) · [EG8](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191225/deces-2008.txt) · [BR19](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/499) · [JULC1](https://www.creutzwald.fr/fr/contact.html)
 
+### Trois sœurs sur une même page
+
+À la lettre K, la table de Merlebach rassemble trois mariages de la famille. Élise Kupper épouse Jacob Muller le 9 février 1916, Marie épouse Guillaume Breyer le 2 juin 1920 et Marguerite épouse Philippe Mundanjohl le 30 novembre 1922. À la page suivante, deux Jacob Muller se marient en 1916. Le numéro 1 désigne celui de février. Le relevé du mariage emploie les prénoms Élisabeth et Jacques et situe leurs naissances en 1896 et 1891. Les recherches avec Nicolas Kupper et Anne Pfeiffer comme parents retrouvent les trois sœurs.
+
+Sources · [BR5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [KFM1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/229) · [KFM2](https://www.filae.com/search?ln=Kupper&fn=Elisabeth&mln=Pfeiffer&ffn=Nicolas&sy=1916&ey=1916&yf=5&pfn=Jacques&pln=Muller&mfn=Anne) · [KFM3](https://www.filae.com/search?ln=Muller&fn=Jacques&pln=Kupper&pfn=Elisabeth&sy=1916&ey=1916&yf=5) · [KFM9](https://www.filae.com/search?ln=Kupper&fn=Marguerite&mln=Pfeiffer&ffn=Nicolas&sy=1922&ey=1922&yf=5&pfn=Philippe&pln=Mundanjohl&mfn=Anne) · [KPF6](https://www.filae.com/search?ln=Kupper&ffn=Nicolas&fln=Kupper&mfn=Anne&mln=Pfeiffer&pfn=Guillaume&pln=Breyer) · [KPF8](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/232) · [KPF9](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/40) · [BR12](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285)
+
+### Les trois naissances de la famille Muller
+
+Avec Jacques Muller et Élisabeth Kupper comme parents, les relevés font ressortir trois naissances. La table de Merlebach donne Ambrosius le 23 octobre 1916, n° 64, Marguerite le 29 mai 1918, n° 46, et Élisabeth Anne le 2 décembre 1919, n° 98. Juste sous la première Marguerite, on en trouve une autre, née le 14 mars 1919. La date de mai 1918 est celle que porte aussi le fichier des décès pour Marguerite, morte en 1996 à Vandœuvre-lès-Nancy. Ambroise meurt à Saint-Avold en 2001, au lendemain de ses 85 ans. Les filiations restent à vérifier dans les actes.
+
+Sources · [KFM2](https://www.filae.com/search?ln=Kupper&fn=Elisabeth&mln=Pfeiffer&ffn=Nicolas&sy=1916&ey=1916&yf=5&pfn=Jacques&pln=Muller&mfn=Anne) · [KFM3](https://www.filae.com/search?ln=Muller&fn=Jacques&pln=Kupper&pfn=Elisabeth&sy=1916&ey=1916&yf=5) · [KFM4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/210) · [KFM5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/211) · [KFM6](https://www.filae.com/search?ln=Muller&ffn=Jacques&mln=Kupper&mfn=Elisabeth&sy=1916&ey=1940&yf=5) · [KFM7](https://deces.matchid.io/id/mx3rsEkuvk44) · [KFM8](https://deces.matchid.io/id/d9HyJTr37gRj)
+
+### Marguerite Julie, inscrite sous deux noms
+
+À Merlebach, la naissance de Marguerite Julie figure sous le nom de Kupper le 19 mars 1922, acte n° 39. Huit mois plus tard, Marguerite Kupper et Philippe Mundanjohl s’y marient. La recherche avec leurs deux noms comme parents donne une Marguerite Julie Mundanjohl née Kupper. À Saint-Avold, le fichier des décès donne le même jour de naissance et le nom de Mundanjohl. Elle y est morte le 23 juillet 1992. L’acte de naissance et sa marge permettraient de savoir quand et comment son nom a changé.
+
+Sources · [BR5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) · [KFM1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/229) · [KFM9](https://www.filae.com/search?ln=Kupper&fn=Marguerite&mln=Pfeiffer&ffn=Nicolas&sy=1922&ey=1922&yf=5&pfn=Philippe&pln=Mundanjohl&mfn=Anne) · [KFM10](https://www.filae.com/search?ln=Mundanjohl&fn=Philippe&pln=Kupper) · [KFM11](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/207) · [KFM12](https://www.filae.com/search?ln=Mundanjohl&ffn=Philippe&mln=Kupper&mfn=Marguerite) · [KFM13](https://deces.matchid.io/id/3wycNyuEy98L)
+
+### Guillaume Auguste, le 5 ou le 6 août ?
+
+La table de Merlebach inscrit Guillaume Auguste Mundanjohl le 5 août 1929, n° 160. Le fichier des décès indique le lendemain, 6 août. Guillaume meurt à Saint-Avold le 13 septembre 1982, acte n° 216. Sa naissance est donc affichée au mois près. Ni la commune ni le nom de famille ne suffisent à faire de lui le frère de Marguerite Julie. Un relevé des parents dans les deux décès permettrait de vérifier cette piste.
+
+Sources · [KFM14](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/280) · [KFM15](https://deces.matchid.io/id/kZkE_YMIXM4h) · [MUN16](https://www.acte-deces.fr/recherche-deces-famille-mundanjohl) · [KFM10](https://www.filae.com/search?ln=Mundanjohl&fn=Philippe&pln=Kupper) · [SAVK1](https://www.intramuros.org/saint-avold/annuaire/4045/commune)
+
+### Marguerite et Ambroise se marient à Merlebach
+
+Marguerite Muller épouse Jean Joseph Fluck le 26 novembre 1937, mariage n° 55. La recherche avec les noms de son père Jacques et de sa mère Kupper retrouve la Marguerite née en 1918. Moins de cinq ans après sa sœur, Ambroise se marie avec Marianne Tomczak le 22 août 1942, n° 63. Leurs noms se retrouvent ensemble dans un relevé de décès de 2007. Marianne, née en Allemagne le 16 octobre 1920, est morte le 21 avril de cette année-là à Sarralbe.
+
+Sources · [MRGA](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/396) · [MRGC](https://www.filae.com/search?ln=Muller&fn=Marguerite&pln=Fluck&mln=Kupper&ffn=Jacques) · [KFM6](https://www.filae.com/search?ln=Muller&ffn=Jacques&mln=Kupper&mfn=Elisabeth&sy=1916&ey=1940&yf=5) · [MRGB](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/402) · [MRGF](https://www.filae.com/search?ln=Tomczak&fn=Marianne&pln=Muller&pfn=Ambroise&sy=2007&ey=2007&yf=5) · [MRGG](https://www.filae.com/search?ln=Muller&fn=Ambroise&pln=Tomczak&pfn=Marianne&sy=2007&ey=2007&yf=5) · [MRGI](https://www.acte-deces.fr/recherche-deces-famille-tomczak)
+
+### Quelle année pour Jean Joseph Fluck ?
+
+Avec les mêmes noms d’époux, le relevé du mariage donne 1904 et celui du décès 1906. Le fichier des décès enregistre Jean Joseph Fluck, né le 24 juin 1906 à Thannenkirch, dans le Haut-Rhin, et mort le 6 juin 1972 à Forbach, n° 228. Le nom de Marguerite Muller figure aussi dans les résultats de ce décès. La collection numérisée de Colmar s’arrête en 1902 pour l’état civil. Il reste à vérifier si la marge de l’acte de 1906 porte le mariage de Merlebach.
+
+Sources · [MRGD](https://www.filae.com/search?ln=Fluck&fn=Jean+Joseph&pln=Muller&pfn=Marguerite) · [MRGE](https://www.filae.com/search?ln=Fluck&fn=Jean+Joseph&pln=Muller&pfn=Marguerite&sy=1972&ey=1972&lon=6.89255&lat=49.18848&gid=3017805&fc=PPLA3&di=2991627&ri=11071622&pn=Forbach%2C+Moselle%2C+Grand+Est%2C+France&pf=2) · [MRGH](https://www.filae.com/search?ln=Muller&fn=Marguerite&pln=Fluck&pfn=Jean+Joseph&sy=1972&ey=1972&yf=5) · [FLU70](https://www.acte-deces.fr/recherche-deces-famille-fluck) · [FLU68](https://archives68.alsace.eu/search/form/f4ed0a71-fe36-42d4-81bd-780da14c2125) · [FLU69](https://lannuaire.service-public.gouv.fr/grand-est/haut-rhin/8658e48e-5c75-4eb9-9280-f39aebb7a0e1)
+
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
 Ses parents sont Émile Pierre Leydinger et Rose Walter. Les mariages de Freyming et de Merlebach donnent une piste pour chacun de ses quatre grands-parents.
@@ -3252,7 +3288,7 @@ Sources · [EV19](https://archives-deux-sevres-vienne.fr/ark:/28387/vta76e67703a
 
 ### Les noms retrouvés dans les deux index
 
-Cette sélection rassemble 131 mentions de 21 noms de famille dans 30 communes d’accueil. Les deux index couvrent 1939–1940 et 1940–1944. Chaque ligne mène à la page du répertoire où figure la cote du carton. Il faut ensuite consulter le dossier pour savoir qui vivait sous le même toit. Un même nom peut revenir plusieurs fois. La présence dans cette liste ne prouve aucune parenté.
+Cette sélection rassemble 166 mentions de 32 noms de famille dans 31 communes d’accueil. Les deux index couvrent 1939–1940 et 1940–1944. Chaque ligne mène à la page du répertoire où figure la cote du carton. Il faut ensuite consulter le dossier pour savoir qui vivait sous le même toit. Un même nom peut revenir plusieurs fois. La présence dans cette liste ne prouve aucune parenté.
 
 Sources · [EV21](https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_22W) · [EV7](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=63) · [EV12](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf)
 
@@ -3276,6 +3312,7 @@ Sources · [EV21](https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_2
 | Breyer Mathilde | Freyming-Merlebach | Pressac | 22 W 91 | [1939–1940 · p. 63](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=63) |
 | Carreau Pierre | Freyming-Merlebach | Availles-Limouzine | 22 W 6 | [1939–1940 · p. 72](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=72) |
 | Drui Frédéric | Freyming-Merlebach | L’Isle-Jourdain | 22 W 47 | [1939–1940 · p. 113](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=113) |
+| Flausse Marie | Freyming-Merlebach | Civray | 22 W 32 | [1939–1940 · p. 136](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=136) |
 | Houllé Marie-Louise | Freyming-Merlebach | Civray | 22 W 33 | [1939–1940 · p. 205](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=205) |
 | Kaczmarek Casimir | Creutzwald | Saint-Savin | 22 W 120 | [1939–1940 · p. 223](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=223) |
 | Kaczmarek Casimir | Creutzwald | La Trimouille | 22 W 124 | [1939–1940 · p. 223](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=223) |
@@ -3283,6 +3320,9 @@ Sources · [EV21](https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_2
 | Kaczmarek Czeslas | Creutzwald | Saint-Savin | 22 W 120 | [1939–1940 · p. 223](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=223) |
 | Kaczmarek François | Creutzwald | Saint-Savin | 22 W 120 | [1939–1940 · p. 223](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=223) |
 | Kaczmarek François | Creutzwald | Saint-Savin | 22 W 372 | [1940–1944 · p. 203](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf#page=203) |
+| Knoepfly Paul | Freyming-Merlebach | Saint-Gaudent | 22 W 106 | [1939–1940 · p. 244](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=244) |
+| Knoepfly Paul | Freyming-Merlebach | Saint-Romain | 22 W 116 | [1939–1940 · p. 244](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=244) |
+| Kopp Léon | Freyming-Merlebach | Savigné | 22 W 101 | [1939–1940 · p. 248](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=248) |
 | Kupper Eugène | Freyming-Merlebach | Charroux | 22 W 22 | [1939–1940 · p. 255](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255) |
 | Kupper Joséphine | Freyming-Merlebach | Saint-Romain | 22 W 116 | [1939–1940 · p. 255](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255) |
 | Kupper Nicolas | Freyming-Merlebach | Civray | 22 W 33 | [1939–1940 · p. 255](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255) |
@@ -3293,8 +3333,23 @@ Sources · [EV21](https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_2
 | Leidinger Jean | Freyming-Merlebach | Thollet | 22 W 121 | [1939–1940 · p. 270](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=270) |
 | Leidinger Mathilde | Creutzwald | Thollet | 22 W 121 | [1939–1940 · p. 270](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=270) |
 | Leidinger Sophie | Freyming-Merlebach | Pressac | 22 W 91 | [1939–1940 · p. 270](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=270) |
+| Mang Louise | Freyming-Merlebach | Luchapt | 22 W 60 | [1939–1940 · p. 291](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=291) |
+| Mang Pierre | Freyming-Merlebach | L’Isle-Jourdain | 22 W 47 | [1939–1940 · p. 291](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=291) |
 | Mank Anny | Freyming-Merlebach | Joussé | 22 W 49 | [1939–1940 · p. 292](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=292) |
 | Mank Marie | Freyming-Merlebach | Civray | 22 W 33 | [1939–1940 · p. 292](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=292) |
+| Mercier Emile | Freyming-Merlebach | Charroux | 22 W 22 | [1939–1940 · p. 306](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=306) |
+| Mercier Georges | Freyming-Merlebach | Availles-Limouzine | 22 W 6 | [1939–1940 · p. 306](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=306) |
+| Metzinger Antoine | Freyming-Merlebach | Saint-Pierre-d’Exideuil | 22 W 113 | [1939–1940 · p. 310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310) |
+| Metzinger Emma | Freyming-Merlebach | L’Isle-Jourdain | 22 W 47 | [1939–1940 · p. 310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310) |
+| Metzinger Etienne | Freyming-Merlebach | Civray | 22 W 33 | [1939–1940 · p. 310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310) |
+| Metzinger Eugéne | Freyming-Merlebach | Availles-Limouzine | 22 W 6 | [1939–1940 · p. 310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310) |
+| Metzinger François | Freyming-Merlebach | Availles-Limouzine | 22 W 6 | [1939–1940 · p. 310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310) |
+| Metzinger Irène | Freyming-Merlebach | Availles-Limouzine | 22 W 6 | [1939–1940 · p. 310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310) |
+| Metzinger Irine | Freyming-Merlebach | Civray | 22 W 33 | [1939–1940 · p. 310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310) |
+| Metzinger Jean | Freyming-Merlebach | Saint-Gaudent | 22 W 106 | [1939–1940 · p. 310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310) |
+| Metzinger Marie | Freyming-Merlebach | Availles-Limouzine | 22 W 6 | [1939–1940 · p. 310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310) |
+| Metzinger Nicolas | Freyming-Merlebach | Availles-Limouzine | 22 W 6 | [1939–1940 · p. 310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310) |
+| Metzinger Raymond | Freyming-Merlebach | Civray | 22 W 33 | [1939–1940 · p. 310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310) |
 | Mohr Appoline | Freyming-Merlebach | L’Isle-Jourdain | 22 W 47 | [1939–1940 · p. 317](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=317) |
 | Mohr Iles-Marie | Freyming-Merlebach | Civray | 22 W 33 | [1939–1940 · p. 317](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=317) |
 | Mohr Joseph | Freyming-Merlebach | Mauprévoir | 22 W 67 | [1939–1940 · p. 317](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=317) |
@@ -3317,9 +3372,9 @@ Sources · [EV21](https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_2
 | Muller Catherine | Freyming-Merlebach | Le Vigeant | 22 W 134 | [1939–1940 · p. 324](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=324) |
 | Muller Clémentine | Freyming-Merlebach | Luchapt | 22 W 60 | [1939–1940 · p. 325](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=325) |
 | Muller Gabriel | Freyming-Merlebach | Asnières-sur-Blour | 22 W 5 | [1939–1940 · p. 325](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=325) |
+| Muller Hélène | Freyming-Merlebach | Luchapt | 22 W 60 | [1939–1940 · p. 326](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=326) |
 | Muller henri | Freyming-Merlebach | Savigné | 22 W 101 | [1939–1940 · p. 326](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=326) |
 | Muller Henri | Freyming-Merlebach | Civray | 22 W 33 | [1939–1940 · p. 331](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=331) |
-| Muller Hélène | Freyming-Merlebach | Luchapt | 22 W 60 | [1939–1940 · p. 326](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=326) |
 | Muller Ida | Freyming-Merlebach | La Chapelle-Bâton | 22 W 21 | [1939–1940 · p. 326](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=326) |
 | Muller Jean | Freyming-Merlebach | L’Isle-Jourdain | 22 W 47 | [1939–1940 · p. 326](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=326) |
 | Muller Jean | Freyming-Merlebach | Savigné | 22 W 101 | [1939–1940 · p. 327](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=327) |
@@ -3344,6 +3399,7 @@ Sources · [EV21](https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_2
 | Muller Pierre · né le 21 septembre 1880 | Freyming-Merlebach | Civray | 22 W 33 | [1939–1940 · p. 331](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=331) |
 | Muller Pierre · né le 25/08/1911 | Freyming-Merlebach | Civray | 22 W 33 | [1939–1940 · p. 331](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=331) |
 | Muller Sophie | Freyming-Merlebach | Blanzay | 22 W 11 | [1939–1940 · p. 330](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=330) |
+| Mundanjohl Marguerite | Freyming-Merlebach | Saint-Romain | 22 W 116 | [1939–1940 · p. 331](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=331) |
 | Pawlak Elise | Freyming-Merlebach | Anché | 22 W 2 | [1939–1940 · p. 351](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=351) |
 | Pfeiffer Angeline | Freyming-Merlebach | Blanzay | 22 W 11 | [1939–1940 · p. 358](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=358) |
 | Pfeiffer Catherine | Freyming-Merlebach | Civray | 22 W 34 | [1939–1940 · p. 358](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=358) |
@@ -3386,9 +3442,24 @@ Sources · [EV21](https://archives-deux-sevres-vienne.fr/archive/fonds/FRAD086_2
 | Schmitt Rosalie | Freyming-Merlebach | Millac | 22 W 68 | [1939–1940 · p. 415](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=415) |
 | Schmitt Walpurga | Freyming-Merlebach | Coulombiers | 22 W 37 | [1939–1940 · p. 415](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=415) |
 | Schmitt · prénom non précisé | Freyming-Merlebach | Civray | 22 W 34 | [1939–1940 · p. 414](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=414) |
+| Schneider Adam | Freyming-Merlebach | Availles-Limouzine | 22 W 6 | [1939–1940 · p. 416](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=416) |
+| Schneider Alfred | Freyming-Merlebach | Availles-Limouzine | 22 W 6 | [1939–1940 · p. 416](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=416) |
+| Schneider Berthe | Freyming-Merlebach | Asnois | 22 W 5 | [1939–1940 · p. 416](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=416) |
+| Schneider Caroline | Freyming-Merlebach | Savigné | 22 W 101 | [1939–1940 · p. 416](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=416) |
+| Schneider Catherine | Freyming-Merlebach | Savigné | 22 W 101 | [1939–1940 · p. 416](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=416) |
+| Schneider Charles | Freyming-Merlebach | Linazay | 22 W 58 | [1939–1940 · p. 416](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=416) |
+| Schneider Emile | Freyming-Merlebach | Savigné | 22 W 101 | [1939–1940 · p. 416](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=416) |
+| Schneider Emilie | Freyming-Merlebach | Charroux | 22 W 22 | [1939–1940 · p. 416](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=416) |
+| Schneider Jacques | Freyming-Merlebach | Savigné | 22 W 101 | [1939–1940 · p. 417](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=417) |
+| Schneider Marie | Freyming-Merlebach | Civray | 22 W 34 | [1939–1940 · p. 418](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=418) |
+| Schwarz Claire | Freyming-Merlebach | Mouterre-sur-Blourde | 22 W 74 | [1939–1940 · p. 427](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=427) |
+| Schwarz Hélène | Freyming-Merlebach | Charroux | 22 W 22 | [1939–1940 · p. 427](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=427) |
+| Tomczak Stanislas | Merlebach | Civray | 22 W 207 | [1940–1944 · p. 386](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf#page=386) |
 | Walter Alfred | Freyming-Merlebach | Joussé | 22 W 49 | [1939–1940 · p. 483](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=483) |
 | Walter Georges | Freyming-Merlebach | Joussé | 22 W 49 | [1939–1940 · p. 484](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=484) |
 | Walter Odile | Freyming-Merlebach | Joussé | 22 W 49 | [1939–1940 · p. 484](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=484) |
+| Wucher Joseph | Freyming-Merlebach | Charroux | 22 W 22 | [1939–1940 · p. 506](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=506) |
+| Wucher Louise | Freyming-Merlebach | Joussé | 22 W 49 | [1939–1940 · p. 507](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=507) |
 
 ### Deux Leidinger à Thollet
 
@@ -3413,6 +3484,24 @@ Sources · [EV44](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffu
 Dans le carton 22 W 34, trois hommes portent le même nom et viennent tous de Freyming-Merlebach. Une observation les distingue. Le premier est né le 23 janvier 1885, un autre le 3 octobre 1916 et le dernier le 27 mai 1898. À Pressac, deux Pierre Muller se distinguent par leurs naissances de 1901 et 1913. Deux autres Pierre Muller, nés en 1880 et 1911, figurent à Civray.
 
 Sources · [EV49](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=411) · [EV40](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=330) · [EV41](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=331)
+
+### Deux Marguerite pour une seule ligne
+
+À Saint-Romain, l’index de 1939–1940 mentionne Marguerite Mundanjohl, de Freyming-Merlebach. En septembre 1939, Marguerite Kupper, épouse Mundanjohl, a 37 ans et sa fille présumée Marguerite Julie, 17 ans. La ligne ne donne ni âge ni second prénom. Le carton 22 W 116 contient aussi des dossiers aux noms de Nicolas, Joséphine et Paul Kupper, d’Anne Breyer et de Paul Knoepfly. Ce numéro regroupe les évacués de la commune d’accueil. Il ne prouve pas qu’ils logeaient ensemble.
+
+Sources · [EV41](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=331) · [EV8](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255) · [EV7](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=63) · [EVC244](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=244) · [BR5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) · [KFM9](https://www.filae.com/search?ln=Kupper&fn=Marguerite&mln=Pfeiffer&ffn=Nicolas&sy=1922&ey=1922&yf=5&pfn=Philippe&pln=Mundanjohl&mfn=Anne) · [KFM11](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/207) · [KFM13](https://deces.matchid.io/id/3wycNyuEy98L)
+
+### Jacques et Catherine à Savigné
+
+En septembre 1935, le journal cite Jacques Schneider, mineur à Merlebach, et Catherine Breyer à l’occasion de leur mariage à Freyming. Quatre ans plus tard, l’index des évacués à Savigné donne quatre Schneider venus de Freyming-Merlebach. Caroline, Catherine et Émile figurent sur une page, Jacques sur la suivante. Pour savoir si ce sont bien les époux, il faudrait comparer les adresses et les dates de naissance dans le carton 22 W 101.
+
+Sources · [BR31](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/374) · [BRR4](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/389) · [BRR19](https://kiosque.limedia.fr/ark:/79345/dj9m66c5qwx4224n/p6) · [BRR24](https://kiosque.limedia.fr/ark:/79345/dwj8lgq0dz726c79/p6.item.r=Breyer) · [EVC416](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=416) · [EVC417](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=417)
+
+### D’Availles-Limouzine à Civray
+
+Les onze lignes Metzinger de Freyming-Merlebach se répartissent entre quatre communes. Cinq personnes sont dirigées vers Availles-Limouzine et trois vers Civray. Une Irène figure dans le premier groupe, une Irine dans le second. La différence d’une lettre ne dit pas s’il s’agit de deux personnes ou de deux étapes du même trajet. Jean est à Saint-Gaudent, Antoine à Saint-Pierre-d’Exideuil et Emma à L’Isle-Jourdain. Leurs dossiers sont classés par commune.
+
+Sources · [EVC310](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310)
 
 ## [Les Pfeiffer de Siewiller à Paris](https://racines.pieper.fr/#pfeiffer)
 

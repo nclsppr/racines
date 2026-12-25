@@ -142,9 +142,12 @@ for(const [key,d] of Object.entries(dossiers)){
       assert.equal(evacMatches('jousse walter').length,3);
       assert.equal(evacMatches('jean schmitt civray').length,3);
       assert.equal(evacMatches('1944 pister').length,2);
-      assert.equal(new Set(evacuation.map(row=>row[1])).size,30);
-      assert.equal(new Set(evacuation.map(row=>row[0].split(' ')[0])).size,21);
-      assert.equal(evacuation.length,131);
+      assert.equal(new Set(evacuation.map(row=>row[1])).size,31);
+      assert.equal(new Set(evacuation.map(row=>row[0].split(' ')[0])).size,32);
+      assert.equal(evacuation.length,166);
+      assert.equal(evacMatches('mundanjohl saint-romain')[0][3],116);
+      assert.equal(evacMatches('metzinger').length,11);
+      assert.equal(evacMatches('schneider savigne').length,4);
       lines.push('| Nom | Origine | Accueil | Carton | Répertoire |','| --- | --- | --- | --- | --- |');
       for(const [who,where,from,box,k,note] of evacuation){
         assert(sources[k].url.includes('22W_liste_') && Number(evacPage(k))>0);

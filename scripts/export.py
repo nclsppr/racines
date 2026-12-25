@@ -796,12 +796,13 @@ collateral=[
 documented_children={930010,930011,930012,930019}
 for i,f,given,sex,birth,death,town,ref in collateral:
     person(i,given,'VACHS' if f==45 else 'KUPPER',sex,private=False)
-    refs={930010:[ref,'KPF7','BMP5','BMP6','BMP7','NK3','KAV3'],930011:[ref,'KPF8'],930012:[ref,'KPF9'],930013:[ref,'KP10','BMP18','KPF5'],930019:['VA5','VA6',ref]}.get(i,[ref])
+    refs={930010:[ref,'KPF7','BMP5','BMP6','BMP7','NK3','KAV3'],930011:[ref,'KPF8','KFM2'],930012:[ref,'KPF9','KFM9'],930013:[ref,'KP10','BMP18','KPF5'],930019:['VA5','VA6',ref]}.get(i,[ref])
     event('BIRT',birth,'Merlebach',refs)
     if death:event('DEAT',death,town,refs)
     if i==930014:occupation('Pâtre et journalier',[ref])
     raw(f'1 FAMC @F{f}@')
     if i not in documented_children:raw('2 STAT challenged')
+    extra_unions(i)
     if i==930013:raw('1 FAMS @F930005@')
     if i==930014:raw('1 FAMS @F930006@')
     text_line(1,'NOTE',('Naissance déclarée par son père. ' if i in documented_children else 'Filiation proposée par Édouard Jacobs. ')+'La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.')
@@ -841,6 +842,12 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not birth) and not death)
+    if i==965072:
+        text_line(1,'NAME',g+' /KUPPER/')
+        raw('2 TYPE birth')
+        text_line(2,'GIVN',g)
+        text_line(2,'SURN','KUPPER')
+        cite(['KFM11','KFM12'],2)
     if i in parentes.married_names:
         married=parentes.married_names[i]
         text_line(1,'NAME',g+' /'+married+'/')
@@ -1113,7 +1120,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if dad:raw(f'1 HUSB @I{dad}@')
     if mum:raw(f'1 WIFE @I{mum}@')
     extra_children(f)
-    if when or f in (960081,960082,960083):event('MARR',when,where,ref.split())
+    if when or f in (960081,960082,960083,964025):event('MARR',when,where,ref.split())
     cite(ref.split())
 raw('0 @F940036@ FAM')
 raw('1 HUSB @I940036@')

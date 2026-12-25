@@ -1,5 +1,7 @@
 let civic='https://www.freyming-merlebach.fr/',forbach='https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html',saar='https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/';
 const requests=[
+ [39,'Saint-Avold · Moselle','Les filiations Mundanjohl et Muller','Comparer les noms des parents de Guillaume Auguste, de Marguerite Julie et d’Ambroise dans les actes de décès.','État civil de Saint-Avold',S.SAVK1.url],
+ [40,'Thannenkirch · Haut-Rhin','Les deux dates de Jean Joseph Fluck','Rechercher une mention du mariage avec Marguerite Muller en marge de la naissance de juin 1906.','Mairie de Thannenkirch',S.FLU69.url],
  [36,'Holz · Sarre','La naissance de Christian Breyer en 1858','Chercher le mariage de Nikolaus Breyer et de Maria Langenfeld en 1852 et vérifier la naissance de Christian le 31 octobre 1858.','État civil de Heusweiler',S.HSB1.url],
  [37,'Wadgassen · Sarre','Deux mariages et la naissance de Joséphine','Rechercher Joséphine en 1867, son mariage en 1885 et celui de ses parents en 1862. Quel frère Forster était son grand-père ?','État civil de Wadgassen',S.WDB1.url],
  [38,'Creutzwald · Moselle','Les parents et le conjoint de Juliette Breyer','Décès du 3 juillet 2008, n° 90. Comparer les noms à ceux du dossier de naturalisation et du mariage de 1946.','État civil de Creutzwald',S.JULC1.url],
@@ -414,6 +416,31 @@ Je recherche le décès de Juliette Breyer, survenu à Creutzwald le 3 juillet 2
 Une copie numérique ou simplement le relevé des noms et prénoms de ses parents et de son conjoint, si ces indications figurent dans l’acte, me permettrait de vérifier une filiation. Merci de ne pas engager de frais sans mon accord.
 
 Je vous remercie de votre aide.
+
+Bien cordialement,
+Nicolas Pieper`);
+data.letters.push(`Objet — Saint-Avold, décès des familles Mundanjohl et Muller
+
+Madame, Monsieur,
+
+Je cherche à vérifier les filiations de la famille Kupper de Merlebach. Pourriez-vous m’adresser par courriel une copie des actes de décès suivants, enregistrés à Saint-Avold, ou m’indiquer les dates de naissance et les noms et prénoms des parents ?
+
+• Guillaume Auguste Mundanjohl, le 13 septembre 1982, acte n° 216.
+• Marguerite Julie Mundanjohl, le 23 juillet 1992, acte n° 252.
+• Ambroise Muller, le 24 octobre 2001, acte n° 347.
+
+Merci de ne pas engager de frais sans mon accord et de m’indiquer si une autre démarche est nécessaire.
+
+Bien cordialement,
+Nicolas Pieper`,`Objet — Thannenkirch, naissance de Jean Joseph Fluck le 24 juin 1906
+
+Madame, Monsieur,
+
+Je cherche à identifier Jean Joseph Fluck, époux de Marguerite Muller à Merlebach le 26 novembre 1937, acte n° 55. La date de naissance varie selon les relevés.
+
+Pourriez-vous m’adresser une copie de la naissance de Jean Joseph ou Johann Joseph Fluck à Thannenkirch le 24 juin 1906, avec sa marge, ou me dire si ce mariage y figure et quels sont les noms de ses parents ?
+
+Merci de me prévenir avant toute reproduction payante.
 
 Bien cordialement,
 Nicolas Pieper`);

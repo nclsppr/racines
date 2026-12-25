@@ -20700,15 +20700,19 @@
 2 PLAC Merlebach
 2 SOUR @SKP13@
 2 SOUR @SKPF8@
+2 SOUR @SKFM2@
 1 DEAT
 2 DATE 2 MAY 1968
 2 PLAC Merlebach
 2 SOUR @SKP13@
 2 SOUR @SKPF8@
+2 SOUR @SKFM2@
 1 FAMC @F11@
+1 FAMS @F964034@
 1 NOTE Naissance déclarée par son père. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 SOUR @SKP13@
 1 SOUR @SKPF8@
+1 SOUR @SKFM2@
 0 @I930012@ INDI
 1 NAME Marguerite /KUPPER/
 2 GIVN Marguerite
@@ -20719,15 +20723,19 @@
 2 PLAC Merlebach
 2 SOUR @SKP14@
 2 SOUR @SKPF9@
+2 SOUR @SKFM9@
 1 DEAT
 2 DATE 27 AUG 1966
 2 PLAC Sarreguemines
 2 SOUR @SKP14@
 2 SOUR @SKPF9@
+2 SOUR @SKFM9@
 1 FAMC @F11@
+1 FAMS @F964035@
 1 NOTE Naissance déclarée par son père. La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 SOUR @SKP14@
 1 SOUR @SKPF9@
+1 SOUR @SKFM9@
 0 @I930013@ INDI
 1 NAME Julie /KUPPER/
 2 GIVN Julie
@@ -25577,6 +25585,198 @@
 1 FAMC @F964023@
 1 NOTE Filleule de Bernard Hübscher et de Maria Groß.
 1 SOUR @STHAL97@
+0 @I965067@ INDI
+1 NAME Jacques /MULLER/
+2 GIVN Jacques
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 1891
+2 SOUR @SKFM1@
+2 SOUR @SKFM2@
+2 SOUR @SKFM3@
+2 SOUR @SBR5@
+1 FAMS @F964034@
+1 NOTE Jacob dans la table, Jacques dans le relevé. Son mariage du 9 février 1916 avec Élise Kupper porte le n° 1. Un autre Jacob Muller se marie en octobre.
+1 SOUR @SKFM1@
+1 SOUR @SKFM2@
+1 SOUR @SKFM3@
+1 SOUR @SBR5@
+0 @I965068@ INDI
+1 NAME Philippe /MUNDANJOHL/
+2 GIVN Philippe
+2 SURN MUNDANJOHL
+1 SEX M
+1 BIRT
+2 DATE 1901
+2 PLAC Allemagne
+2 SOUR @SKFM1@
+2 SOUR @SKFM9@
+2 SOUR @SKFM10@
+2 SOUR @SBR5@
+1 FAMS @F964035@
+1 NOTE Le relevé situe sa naissance en Allemagne. Son mariage avec Marguerite Kupper porte le numéro 52 à Merlebach.
+1 SOUR @SKFM1@
+1 SOUR @SKFM9@
+1 SOUR @SKFM10@
+1 SOUR @SBR5@
+0 @I965069@ INDI
+1 NAME Ambroise /MULLER/
+2 GIVN Ambroise
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 23 OCT 1916
+2 PLAC Merlebach
+2 SOUR @SKFM4@
+2 SOUR @SKFM6@
+2 SOUR @SKFM7@
+1 DEAT
+2 DATE 24 OCT 2001
+2 PLAC Saint-Avold
+2 SOUR @SKFM4@
+2 SOUR @SKFM6@
+2 SOUR @SKFM7@
+1 FAMC @F964034@
+2 STAT challenged
+1 FAMS @F964037@
+1 NOTE Inscrit sous le prénom Ambrosius dans la table de Merlebach, n° 64. Son décès est enregistré le lendemain de ses 85 ans à Saint-Avold, n° 347.
+1 SOUR @SKFM4@
+1 SOUR @SKFM6@
+1 SOUR @SKFM7@
+0 @I965070@ INDI
+1 NAME Marguerite /MULLER/
+2 GIVN Marguerite
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 29 MAY 1918
+2 PLAC Merlebach
+2 SOUR @SKFM5@
+2 SOUR @SKFM6@
+2 SOUR @SKFM8@
+1 DEAT
+2 DATE 5 SEP 1996
+2 PLAC Vandœuvre-lès-Nancy, Meurthe-et-Moselle, France
+2 SOUR @SKFM5@
+2 SOUR @SKFM6@
+2 SOUR @SKFM8@
+1 FAMC @F964034@
+2 STAT challenged
+1 FAMS @F964036@
+1 NOTE Acte de naissance n° 46. La date de naissance du fichier des décès la distingue d’une autre Marguerite Muller née en mars 1919.
+1 SOUR @SKFM5@
+1 SOUR @SKFM6@
+1 SOUR @SKFM8@
+0 @I965071@ INDI
+1 NAME Élisabeth Anne /MULLER/
+2 GIVN Élisabeth Anne
+2 SURN MULLER
+1 SEX F
+1 BIRT
+2 DATE 2 DEC 1919
+2 PLAC Merlebach
+2 SOUR @SKFM5@
+2 SOUR @SKFM6@
+1 FAMC @F964034@
+2 STAT challenged
+1 NOTE Naissance n° 98. La recherche par Jacques Muller et Élisabeth Kupper donne trois naissances. La filiation d’Élisabeth Anne reste à lire dans l’acte.
+1 SOUR @SKFM5@
+1 SOUR @SKFM6@
+0 @I965072@ INDI
+1 NAME Marguerite Julie /MUNDANJOHL/
+2 GIVN Marguerite Julie
+2 SURN MUNDANJOHL
+1 SEX F
+1 NAME Marguerite Julie /KUPPER/
+2 TYPE birth
+2 GIVN Marguerite Julie
+2 SURN KUPPER
+2 SOUR @SKFM11@
+2 SOUR @SKFM12@
+1 BIRT
+2 DATE 19 MAR 1922
+2 PLAC Merlebach
+2 SOUR @SKFM11@
+2 SOUR @SKFM12@
+2 SOUR @SKFM13@
+2 SOUR @SKFM9@
+1 DEAT
+2 DATE 23 JUL 1992
+2 PLAC Saint-Avold
+2 SOUR @SKFM11@
+2 SOUR @SKFM12@
+2 SOUR @SKFM13@
+2 SOUR @SKFM9@
+1 FAMC @F964035@
+2 STAT challenged
+1 NOTE Née Kupper, n° 39 à Merlebach, elle est inscrite dans le fichier des décès sous le nom de Mundanjohl. La date de naissance est identique. Le mariage de ses parents présumés est postérieur de huit mois à sa naissance.
+1 SOUR @SKFM11@
+1 SOUR @SKFM12@
+1 SOUR @SKFM13@
+1 SOUR @SKFM9@
+0 @I965073@ INDI
+1 NAME Guillaume Auguste /MUNDANJOHL/
+2 GIVN Guillaume Auguste
+2 SURN MUNDANJOHL
+1 SEX M
+1 BIRT
+2 DATE AUG 1929
+2 PLAC Merlebach
+2 SOUR @SKFM14@
+2 SOUR @SKFM15@
+2 SOUR @SMUN16@
+1 DEAT
+2 DATE 13 SEP 1982
+2 PLAC Saint-Avold
+2 SOUR @SKFM14@
+2 SOUR @SKFM15@
+2 SOUR @SMUN16@
+1 FAMC @F964035@
+2 STAT challenged
+1 NOTE La table donne le 5 août, acte n° 160, et le fichier des décès le 6 août. Candidat pour ce foyer en raison du patronyme rare et de la commune. Aucune filiation n’est indiquée par ces deux sources.
+1 SOUR @SKFM14@
+1 SOUR @SKFM15@
+1 SOUR @SMUN16@
+0 @I965074@ INDI
+1 RESN privacy
+1 NAME Jean Joseph /FLUCK/
+2 GIVN Jean Joseph
+2 SURN FLUCK
+1 SEX M
+1 FAMS @F964036@
+1 NOTE Le mariage le donne né en 1904, le décès en 1906. Un Jean Joseph né à Thannenkirch le 24 juin 1906 et mort à Forbach le 6 juin 1972 correspond aux noms des époux. Vérifier la marge de l’acte de naissance.
+1 SOUR @SMRGA@
+1 SOUR @SMRGC@
+1 SOUR @SMRGD@
+1 SOUR @SMRGE@
+1 SOUR @SMRGH@
+1 SOUR @SFLU70@
+0 @I965075@ INDI
+1 NAME Marianne /TOMCZAK/
+2 GIVN Marianne
+2 SURN TOMCZAK
+1 SEX F
+1 BIRT
+2 DATE 16 OCT 1920
+2 PLAC Allemagne
+2 SOUR @SMRGB@
+2 SOUR @SMRGF@
+2 SOUR @SMRGG@
+2 SOUR @SMRGI@
+1 DEAT
+2 DATE 21 APR 2007
+2 PLAC Sarralbe
+2 SOUR @SMRGB@
+2 SOUR @SMRGF@
+2 SOUR @SMRGG@
+2 SOUR @SMRGI@
+1 FAMS @F964037@
+1 NOTE Le relevé du décès la retrouve avec le nom d’Ambroise Muller. Son année de naissance et le lieu de décès concordent avec le fichier national.
+1 SOUR @SMRGB@
+1 SOUR @SMRGF@
+1 SOUR @SMRGG@
+1 SOUR @SMRGI@
 0 @I960090@ INDI
 1 NAME Marie Anne /PFEIFFER/
 2 GIVN Marie Anne
@@ -34358,6 +34558,9 @@
 0 @F964025@ FAM
 1 HUSB @I965045@
 1 WIFE @I965040@
+1 MARR Y
+2 SOUR @STHAL522@
+2 SOUR @SLIMB371@
 1 SOUR @STHAL522@
 1 SOUR @SLIMB371@
 0 @F964026@ FAM
@@ -34435,6 +34638,65 @@
 2 SOUR @STHAL132@
 1 SOUR @STHAL131@
 1 SOUR @STHAL132@
+0 @F964036@ FAM
+1 HUSB @I965074@
+1 WIFE @I965070@
+1 MARR
+2 DATE 26 NOV 1937
+2 PLAC Merlebach
+2 SOUR @SMRGA@
+2 SOUR @SMRGC@
+2 SOUR @SMRGD@
+2 SOUR @SKFM6@
+1 SOUR @SMRGA@
+1 SOUR @SMRGC@
+1 SOUR @SMRGD@
+1 SOUR @SKFM6@
+0 @F964037@ FAM
+1 HUSB @I965069@
+1 WIFE @I965075@
+1 MARR
+2 DATE 22 AUG 1942
+2 PLAC Merlebach
+2 SOUR @SMRGB@
+2 SOUR @SMRGF@
+2 SOUR @SMRGG@
+1 SOUR @SMRGB@
+1 SOUR @SMRGF@
+1 SOUR @SMRGG@
+0 @F964034@ FAM
+1 HUSB @I965067@
+1 WIFE @I930011@
+1 CHIL @I965069@
+1 CHIL @I965070@
+1 CHIL @I965071@
+1 MARR
+2 DATE 9 FEB 1916
+2 PLAC Merlebach
+2 SOUR @SBR5@
+2 SOUR @SKFM1@
+2 SOUR @SKFM2@
+2 SOUR @SKFM3@
+1 SOUR @SBR5@
+1 SOUR @SKFM1@
+1 SOUR @SKFM2@
+1 SOUR @SKFM3@
+0 @F964035@ FAM
+1 HUSB @I965068@
+1 WIFE @I930012@
+1 CHIL @I965072@
+1 CHIL @I965073@
+1 MARR
+2 DATE 30 NOV 1922
+2 PLAC Merlebach
+2 SOUR @SBR5@
+2 SOUR @SKFM1@
+2 SOUR @SKFM9@
+2 SOUR @SKFM10@
+1 SOUR @SBR5@
+1 SOUR @SKFM1@
+1 SOUR @SKFM9@
+1 SOUR @SKFM10@
 0 @F960027@ FAM
 1 HUSB @I960091@
 1 WIFE @I960110@
@@ -42038,7 +42300,7 @@
 1 TITL AD Moselle • Merlebach, table des mariages, Guillaume Breyer, 2 juin 1920, n° 39 · 9 NUM /8E462, vue 222
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222
 0 @SBR5@ SOUR
-1 TITL AD Moselle • Merlebach, table des mariages, Marie Kupper, 2 juin 1920, n° 39 · 9 NUM /8E462, vue 228
+1 TITL AD Moselle • Merlebach, mariages d’Élise Kupper en 1916 n° 1, de Marie Kupper en 1920 n° 39 et de Marguerite Kupper en 1922 n° 52 · 9 NUM /8E462, vue 228
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228
 0 @SBR6@ SOUR
 1 TITL AD Moselle • Merlebach, table des naissances, Catherine Breyer, 10 janvier 1935, n° 4 · 9 NUM /8E462, vue 350
@@ -45215,7 +45477,7 @@
 1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 330, Muller
 1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=330
 0 @SEV41@ SOUR
-1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 331, Muller
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 331, Muller et Marguerite Mundanjohl à Saint-Romain
 1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=331
 0 @SEV42@ SOUR
 1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 351, Pawlak
@@ -48444,4 +48706,130 @@
 0 @STHALH3@ SOUR
 1 TITL Johann Engel • Auswanderungen aus der Bürgermeisterei Tholey im 18. und 19. Jahrhundert, Heimatbuch des Kreises St. Wendel 1963–1964, p. 94, départ de Nikolaus Groß de Lindscheid
 1 NOTE https://www.landkreis-st-wendel.de/fileadmin/user_upload/4-Heimat-und-Regionalentwicklung/Unser_Landkreis/Heimatbuch/1963-64.pdf#page=48
+0 @SKFM1@ SOUR
+1 TITL AD Moselle • Merlebach, mariages de Philippe Mundanjohl le 30 novembre 1922, n° 52, et Jacob Muller le 9 février 1916, n° 1, à droite · 9 NUM /8E462, vue 229
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/229
+0 @SKFM2@ SOUR
+1 TITL Filae • Mariage de 1916, Élisabeth Kupper née en 1896, avec les noms de Nicolas Kupper, Anne Pfeiffer et Jacques Muller
+1 NOTE https://www.filae.com/search?ln=Kupper&fn=Elisabeth&mln=Pfeiffer&ffn=Nicolas&sy=1916&ey=1916&yf=5&pfn=Jacques&pln=Muller&mfn=Anne
+0 @SKFM3@ SOUR
+1 TITL Filae • Mariage et naissance de 1916, Jacques Muller né en 1891 et Élisabeth Kupper
+1 NOTE https://www.filae.com/search?ln=Muller&fn=Jacques&pln=Kupper&pfn=Elisabeth&sy=1916&ey=1916&yf=5
+0 @SKFM4@ SOUR
+1 TITL AD Moselle • Merlebach, naissance d’Ambrosius Muller le 23 octobre 1916, n° 64, en bas à droite · 9 NUM /8E462, vue 210
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/210
+0 @SKFM5@ SOUR
+1 TITL AD Moselle • Merlebach, naissances de Marguerite Muller en 1918, n° 46, et d’Élisabeth Anne Muller en 1919, n° 98, à gauche · 9 NUM /8E462, vue 211
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/211
+0 @SKFM6@ SOUR
+1 TITL Filae • Trois naissances et un mariage avec les parents Jacques Muller et Élisabeth Kupper, de 1916 à 1940
+1 NOTE https://www.filae.com/search?ln=Muller&ffn=Jacques&mln=Kupper&mfn=Elisabeth&sy=1916&ey=1940&yf=5
+0 @SKFM7@ SOUR
+1 TITL Insee via MatchID • Ambroise Muller, né le 23 octobre 1916, décès à Saint-Avold le 24 octobre 2001, n° 347
+1 NOTE https://deces.matchid.io/id/mx3rsEkuvk44
+0 @SKFM8@ SOUR
+1 TITL Insee via MatchID • Marguerite Muller, née le 29 mai 1918, décès à Vandœuvre-lès-Nancy le 5 septembre 1996, n° 1197
+1 NOTE https://deces.matchid.io/id/d9HyJTr37gRj
+0 @SKFM9@ SOUR
+1 TITL Filae • Mariage de 1922, Marguerite Kupper née en 1901, avec les noms de Nicolas Kupper, Anne Pfeiffer et Philippe Mundanjohl
+1 NOTE https://www.filae.com/search?ln=Kupper&fn=Marguerite&mln=Pfeiffer&ffn=Nicolas&sy=1922&ey=1922&yf=5&pfn=Philippe&pln=Mundanjohl&mfn=Anne
+0 @SKFM10@ SOUR
+1 TITL Filae • Philippe Mundanjohl né en 1901 en Allemagne, époux de Marguerite Kupper, et un père du même nom
+1 NOTE https://www.filae.com/search?ln=Mundanjohl&fn=Philippe&pln=Kupper
+0 @SKFM11@ SOUR
+1 TITL AD Moselle • Merlebach, naissance de Marguerite Julie Kupper le 19 mars 1922, n° 39, à droite · 9 NUM /8E462, vue 207
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/207
+0 @SKFM12@ SOUR
+1 TITL Filae • Marguerite Julie Mundanjohl née Kupper en 1922, recherche avec Philippe Mundanjohl et Marguerite Kupper pour parents
+1 NOTE https://www.filae.com/search?ln=Mundanjohl&ffn=Philippe&mln=Kupper&mfn=Marguerite
+0 @SKFM13@ SOUR
+1 TITL Insee via MatchID • Marguerite Julie Mundanjohl, née le 19 mars 1922, décès à Saint-Avold le 23 juillet 1992, n° 252
+1 NOTE https://deces.matchid.io/id/3wycNyuEy98L
+0 @SKFM14@ SOUR
+1 TITL AD Moselle • Merlebach, naissance de Guillaume Auguste Mundanjohl le 5 août 1929, n° 160, en haut à gauche · 9 NUM /8E462, vue 280
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/280
+0 @SKFM15@ SOUR
+1 TITL Insee via MatchID • Guillaume Auguste Mundanjohl, naissance au 6 août 1929, décès à Saint-Avold le 13 septembre 1982, n° 216
+1 NOTE https://deces.matchid.io/id/kZkE_YMIXM4h
+0 @SSAVK1@ SOUR
+1 TITL Ville de Saint-Avold • Coordonnées du service de l’état civil
+1 NOTE https://www.intramuros.org/saint-avold/annuaire/4045/commune
+0 @SMUN16@ SOUR
+1 TITL Insee • Les décès enregistrés sous le nom Mundanjohl et les trois dates de naissance à Merlebach, par Acte-Décès
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-mundanjohl
+0 @SEVC136@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 136, Flausse
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=136
+0 @SEVC244@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 244, Knoepfly
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=244
+0 @SEVC248@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 248, Kopp
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=248
+0 @SEVC291@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 291, Mang
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=291
+0 @SEVC306@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 306, Mercier
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=306
+0 @SEVC310@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 310, Metzinger
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=310
+0 @SEVC416@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 416, Schneider
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=416
+0 @SEVC417@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 417, Schneider
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=417
+0 @SEVC418@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 418, Schneider
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=418
+0 @SEVC427@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 427, Schwarz
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=427
+0 @SEVC506@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 506, Wucher
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=506
+0 @SEVC507@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1939 à 1940, p. 507, Wucher
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=507
+0 @SEVC386@ SOUR
+1 TITL Archives de la Vienne • Index des dossiers 22 W de 1940 à 1944, p. 386, Stanislas Tomczak à Civray
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf#page=386
+0 @SFLU68@ SOUR
+1 TITL Archives d’Alsace • Site de Colmar, couverture des actes d’état civil numérisés et des tables décennales du Haut-Rhin jusqu’en 1902
+1 NOTE https://archives68.alsace.eu/search/form/f4ed0a71-fe36-42d4-81bd-780da14c2125
+0 @SFLU69@ SOUR
+1 TITL Service public • Annuaire de la mairie de Thannenkirch
+1 NOTE https://lannuaire.service-public.gouv.fr/grand-est/haut-rhin/8658e48e-5c75-4eb9-9280-f39aebb7a0e1
+0 @SFLU70@ SOUR
+1 TITL Insee via Acte-Décès • Jean Joseph Fluck, né le 24 juin 1906 à Thannenkirch, mort le 6 juin 1972 à Forbach, n° 228
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-fluck
+0 @SMRGA@ SOUR
+1 TITL AD Moselle • Merlebach, Jean Fluck, n° 55 du 26 novembre 1937, à gauche · 9 NUM /8E462, vue 396
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/396
+0 @SMRGB@ SOUR
+1 TITL AD Moselle • Merlebach, Marianne Tomczak, mariage du 22 août 1942, n° 63, à gauche · 9 NUM /8E462, vue 402
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/402
+0 @SMRGC@ SOUR
+1 TITL Filae • Marguerite Muller, née en 1918, recherchée avec Fluck et ses parents Jacques et Kupper
+1 NOTE https://www.filae.com/search?ln=Muller&fn=Marguerite&pln=Fluck&mln=Kupper&ffn=Jacques
+0 @SMRGD@ SOUR
+1 TITL Filae • Jean Joseph Fluck recherché avec Marguerite Muller, deux années de naissance
+1 NOTE https://www.filae.com/search?ln=Fluck&fn=Jean+Joseph&pln=Muller&pfn=Marguerite
+0 @SMRGE@ SOUR
+1 TITL Filae • Décès à Forbach en 1972, Jean Joseph Fluck recherché avec Marguerite Muller
+1 NOTE https://www.filae.com/search?ln=Fluck&fn=Jean+Joseph&pln=Muller&pfn=Marguerite&sy=1972&ey=1972&lon=6.89255&lat=49.18848&gid=3017805&fc=PPLA3&di=2991627&ri=11071622&pn=Forbach%2C+Moselle%2C+Grand+Est%2C+France&pf=2
+0 @SMRGF@ SOUR
+1 TITL Filae • Marianne Tomczak recherchée avec Ambroise Muller, décès en 2007
+1 NOTE https://www.filae.com/search?ln=Tomczak&fn=Marianne&pln=Muller&pfn=Ambroise&sy=2007&ey=2007&yf=5
+0 @SMRGG@ SOUR
+1 TITL Filae • Ambroise Muller cité dans le décès de Marianne Tomczak en 2007
+1 NOTE https://www.filae.com/search?ln=Muller&fn=Ambroise&pln=Tomczak&pfn=Marianne&sy=2007&ey=2007&yf=5
+0 @SMRGH@ SOUR
+1 TITL Filae • Marguerite Muller citée dans le décès de Jean Joseph Fluck en 1972
+1 NOTE https://www.filae.com/search?ln=Muller&fn=Marguerite&pln=Fluck&pfn=Jean+Joseph&sy=1972&ey=1972&yf=5
+0 @SMRGI@ SOUR
+1 TITL Insee via Acte-Décès • Marianne Tomczak, née en Allemagne en octobre 1920, décès à Sarralbe le 21 avril 2007, n° 45
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-tomczak
 0 TRLR
