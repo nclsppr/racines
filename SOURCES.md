@@ -2016,7 +2016,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | EMF5 | [Filae • État civil, relevés associatifs, Louise Walter citée comme mère dans un décès en 1973 en Moselle, recherche avec Jacques Pierre Flaus](https://www.filae.com/search?ln=Walter&fn=Louise&pln=Flaus&pfn=Jacques+Pierre&yf=5&sy=1973&ey=1973) | 0 |
 | EMF6 | [Ville de Metz • Accès aux actes de naissance de plus de cent ans](https://metz.fr/demarches/etat-civil.php) | 0 |
 | EMF7 | [Archives municipales de Metz • Contact pour la consultation des registres](https://metz.fr/lieux/lieu-58.php) | 0 |
-| BGW1 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, naissances de 1869, p. 109, n° 18 · Georg Walter](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) | 0 |
+| BGW1 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, naissances de 1869, p. 109, n° 18 · Georg Walter](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) | 1 |
 | BGW2 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, mariages de 1859, p. 91, n° 6 · Johann Walter et Theresia Späth](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) | 0 |
 | BGW3 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, mariages de 1859, p. 89, n° 3 · Georg Walter et Franziska Späth](https://www.landesarchiv-bw.de/plink/?f=5-482250-100) | 0 |
 | BGW4 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table alphabétique des naissances de 1869](https://www.landesarchiv-bw.de/plink/?f=5-482250-416) | 0 |
@@ -3227,6 +3227,27 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | TSR480 | [G. Storb, J. Naumann et G. Naumann • Thalexweiler, 2002, p. 988–989, foyers 2756 à 2759, la famille du meunier d’Aschbach](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=480) | 0 |
 | TSR528 | [G. Storb, J. Naumann et G. Naumann • Thalexweiler, 2002, p. 1083, foyer 3024, le forgeron Nikolaus Wagner et les siens](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=528) | 0 |
 | TSR529 | [G. Storb, J. Naumann et G. Naumann • Thalexweiler, 2002, p. 1084–1085, foyers 3027 à 3029, les deux frères Wagner et la naissance d’Elisabeth](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=529) | 0 |
+| YKM1 | [Metzer freies Journal, 23 avril 1930, p. 8 • La moto de trois chevaux, annonce J 15483](https://kiosque.limedia.fr/ark:/79345/d0flfqdnmbdjhn35/p8) | 1 |
+| YKM2 | [Metzer freies Journal, 24 avril 1930, p. 7 • Guillaume Breyer au 2, rue Longue à Merlebach](https://kiosque.limedia.fr/ark:/79345/ddwsxfnqr863q7kb/p7) | 1 |
+| YKM3 | [Metzer freies Journal, 8 février 1934, p. 7 • Jean Kupper, Paul Kupper et les statuts de l’Œuvre des vieux militaires](https://kiosque.limedia.fr/ark:/79345/dshm5ng4b2wfjw8k/p7) | 2 |
+| YKM4 | [Metzer freies Journal, 24 mars 1934, p. 6 • Jean, secrétaire, et Paul, chevalier, reçoivent les adhésions](https://kiosque.limedia.fr/ark:/79345/d753fbxp82bzg6cc/p6) | 1 |
+| YKM5 | [Le Lorrain, 24 mars 1934, p. 5 • Les adresses de Jean et de Paul Kupper à Merlebach](https://kiosque.limedia.fr/ark:/79345/dbx8rfvb8z27sx0k/p5) | 1 |
+| YKM6 | [Metzer freies Journal, 7 avril 1938, p. 6 • Merlebach, L’Avenir et la remise des prix pour les vols de 1937](https://kiosque.limedia.fr/ark:/79345/dwvn3z5624p4b4z7/p6) | 2 |
+| YKM7 | [Metzer freies Journal, 12 août 1937, p. 6 • Anne Pfeiffer, épouse de Nicolas Kupper, dans les décès de juillet](https://kiosque.limedia.fr/ark:/79345/drtfrj7qv91jbgcx/p6) | 1 |
+| YKM8 | [Le Lorrain, 28 mai 1938, p. 5 • Merlebach, les secours portés à Nicolas Kupper](https://kiosque.limedia.fr/ark:/79345/dmqm3kndjlgb25db/p5) | 1 |
+| YKM9 | [Le Messin, 7 août 1937, p. 4 • Saint-Avold, le mariage de Jacques Albrecht, restaurateur, et Julie Kupper](https://kiosque.limedia.fr/ark:/79345/dgskw53g3dwbcts6/p4) | 0 |
+| YKM10 | [Le Lorrain, 3 septembre 1937, p. 5 • Saint-Avold, les quatre mariages du mois d’août](https://kiosque.limedia.fr/ark:/79345/dmsjvgscb4clj8rw/p5) | 0 |
+| YKM11 | [Metzer freies Journal, 9 décembre 1937, p. 6 • Paul Kupper ouvre la séance de la section de Merlebach](https://kiosque.limedia.fr/ark:/79345/dmr1f1bnp3r8qtvs/p6) | 0 |
+| YKM12 | [Metzer freies Journal, 13 novembre 1938, p. 6 • Le maire Colson remet une médaille à Paul Kupper](https://kiosque.limedia.fr/ark:/79345/d249gkbhx0rpr8nb/p6) | 0 |
+| YKM13 | [Le Républicain Lorrain, 11 mars 2026 • Avis familial de Robert Wucher et obsèques à Bouzonville](https://www.libramemoria.com/defunts/wucher-robert/feb5be034ed64587b131b90fbd605f9e) | 0 |
+| YKM14 | [Insee via Acte-Décès • Robert Arthur Wucher, Bouzonville n° 15, et Alain Robert Wucher, Nancy n° 114](https://www.acte-deces.fr/recherche-deces-famille-wucher) | 0 |
+| YKM15 | [Bodacc B, 28 juin 2017, n° 20170122, annonce 737 • Valérie Zieger née Wucher et François Zieger à Metz](https://www.bodacc.fr/annonce/detail-annonce/B/20170122/737) | 0 |
+| YKM16 | [Pappers • SCI Princesse Colombe, dirigeants et annonces du Bodacc de 2008 et 2017](https://www.pappers.fr/entreprise/sci-princesse-colombe-501259782) | 0 |
+| RWG1 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, décès de 1869, table à la lettre W, n° 18 renvoyant à la page 91](https://www.landesarchiv-bw.de/plink/?f=5-482250-433) | 0 |
+| RWG2 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, décès de 1869, p. 91 et 92, n° 18, transcription du n° 83 de Gengenbach](https://www.landesarchiv-bw.de/plink/?f=5-482250-429) | 1 |
+| RWG3 | [Staatsarchiv Freiburg • L 10 n° 1633, Gengenbach, décès de 1869, p. 127, n° 83, Franz Walter en bas à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482265-603) | 1 |
+| RWG4 | [Staatsarchiv Freiburg • L 10 n° 1633, Gengenbach, table des décès de 1869, ligne 167, Walter Franz, page 127](https://www.landesarchiv-bw.de/plink/?f=5-482265-621) | 0 |
+| WUC26 | [Insee • Fichier des décès de mars 2026, Robert Arthur Wucher, Bouzonville, n° 15](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260407-152846/deces-2026-m03.txt) | 0 |
 
 ## Pistes annexes
 

@@ -3360,6 +3360,30 @@ Anna Margarethe et Anna Katharina sont deux filles de la famille Everhard, aussi
 
 Sources · [TJ336](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&oc=1&p=joes+petrus) · [TJ337](https://gw.geneanet.org/ejacobs?lang=fr&n=everhard&p=anna+margarethe) · [TJ672](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=joes+nikolaus) · [TJ1344](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=joes+samuel) · [SFK158](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=158) · [SFK82](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=82) · [SF3608](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=anna+katharina) · [SF3618](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=9&p=johannes) · [SF3674](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kohler&p=johann+georg)
 
+### Les deux filles de Marianne
+
+En mai 2012, le faire-part de Marianne Wucher née Breyer nomme ses deux filles. Valérie Wucher est l’épouse de François Zieger et Marianne Wucher celle de Jean-Philippe Griette. Viennent ensuite les prénoms de quatre petits-enfants, Marnie, Johnny, Clara et Carole. Le faire-part ne précise pas qui sont leurs parents. Il mentionne aussi Robert Wucher, son épouse et leurs enfants. La famille annonce la cérémonie du 4 mai à 14 h 30 à Notre-Dame de la Confiance, à la Grange-aux-Bois, puis l’inhumation au cimetière de l’Est à Metz.
+
+Sources · [BRX6](https://www.libramemoria.com/defunts/wucher-marianne/215cc814cc444688b00a9e4d448ad8da) · [YKM13](https://www.libramemoria.com/defunts/wucher-robert/feb5be034ed64587b131b90fbd605f9e)
+
+### Robert, Valérie et les deux Marianne
+
+Robert Arthur Wucher naît à Merlebach le 16 juin 1938. Il meurt à Bouzonville le 10 mars 2026. Son épouse, Anne-Marie Kaufmann, figure en tête du faire-part. Suivent Valérie, Marianne, Cindy et Philippe, ses enfants, puis ses petits-enfants et arrière-petits-enfants, sans leurs prénoms. La famille rappelle le souvenir de son fils Alain, mort en 2007, et de Marianne, morte en 2012. Les deux premiers prénoms des enfants et le rappel de 2012 rendent très probable le lien de Robert avec les deux filles de Marianne Breyer. L’avis ne précise pas qui est la mère de chacun des enfants.
+
+Sources · [YKM13](https://www.libramemoria.com/defunts/wucher-robert/feb5be034ed64587b131b90fbd605f9e) · [YKM14](https://www.acte-deces.fr/recherche-deces-famille-wucher) · [BRX6](https://www.libramemoria.com/defunts/wucher-marianne/215cc814cc444688b00a9e4d448ad8da) · [WUC26](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260407-152846/deces-2026-m03.txt)
+
+### Le fils nommé dans le souvenir de 2026
+
+L’avis de Robert Wucher donne le prénom de son fils Alain et l’année de sa mort. Le fichier des décès contient un Alain Robert Wucher né le 14 février 1957 à Freyming-Merlebach et mort à Nancy le 17 janvier 2007, à 49 ans. Son acte de décès, le n° 114, permettrait de vérifier le nom de ses deux parents. Le prénom et l’année concordent, mais le faire-part ne donne pas sa date de naissance.
+
+Sources · [YKM13](https://www.libramemoria.com/defunts/wucher-robert/feb5be034ed64587b131b90fbd605f9e) · [YKM14](https://www.acte-deces.fr/recherche-deces-famille-wucher)
+
+### Le nom de Valérie dans le registre du commerce
+
+À Metz, en juin 2017, une annonce au Bulletin officiel des annonces civiles et commerciales donne à Valérie Zieger, née Wucher, et François Zieger la gérance de la SCI Princesse Colombe. Leurs deux noms apparaissaient ensemble cinq ans auparavant dans le faire-part de Marianne. Les documents de la société citent également une Clara Zieger. Le prénom figure parmi les petits-enfants de Marianne. Cette concordance seule ne permet pas de lui attribuer des parents.
+
+Sources · [YKM15](https://www.bodacc.fr/annonce/detail-annonce/B/20170122/737) · [YKM16](https://www.pappers.fr/entreprise/sci-princesse-colombe-501259782) · [BRX6](https://www.libramemoria.com/defunts/wucher-marianne/215cc814cc444688b00a9e4d448ad8da)
+
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
 Une noce rassemble sept frères et sœurs. Deux générations plus tard, la famille compte un peintre qui signe Trévisse.
@@ -3725,6 +3749,12 @@ Sources · [BGE23](https://www.landesarchiv-bw.de/plink/?f=5-482259-269) · [BGE
 Le 10 mars 1858, à Schwärzenbach, Benedikt Wüßler meurt à 80 ans. Le prêtre le dit veuf d’Anna Maria Späth. Il est inhumé le 13 mars. Au mariage de son fils Andreas, en 1831, Benedikt était cultivateur. Sur la ligne qui suit son nom en 1858, on lit vraisemblablement « Leibgedinger ». Le mot désigne quelqu’un qui reçoit de quoi vivre jusqu’à sa mort. Dans les fermes de la Forêt-Noire, les parents pouvaient garder un logement après avoir cédé l’exploitation. Le registre ne dit ni à qui Benedikt l’aurait cédée, ni ce qu’il recevait.
 
 Sources · [BGE25](https://www.landesarchiv-bw.de/plink/?f=5-482264-207) · [BGE24](https://www.landesarchiv-bw.de/plink/?f=5-482264-187) · [BGE27](https://www.filae.com/search?ln=Spath&fn=Anna+Maria&pln=Wussler&pfn=Benedikt&yf=5&sy=1858&ey=1858) · [BGE20](https://www.filae.com/search?ln=Wussler&fn=Benedikt&pln=Spath) · [BGE21](https://www.filae.com/search?ln=Spath&fn=Anna+Maria&pln=Wussler&pfn=Benedikt) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BGE28](https://fwb-online.de/lemma/leibdinger.s.0m) · [BGE29](https://www.planet-schule.de/schwerpunkt/der-schwarzwald/die-schwarzwaldbauern-hintergrund-100.html)
+
+### Deux actes n° 18 à Berghaupten en 1869
+
+Dans le registre de Berghaupten, la naissance de Georg Walter le 27 avril porte le n° 18. Le même numéro se retrouve dans les décès de l’année, à la ligne Walter. L’acte commence au bas de la page 91 et renvoie à un autre registre. À Gengenbach, le n° 83 nomme Franz Walter, né à Berghaupten, mort le 12 juillet à 76 ans et dix mois, et inhumé le 14. La table de Gengenbach donne elle aussi le prénom Franz. L’âge exclut le petit Georg, fils de Johann Walter et Theresia Späth. Son destin après son baptême et son éventuel lien avec Rose restent à établir.
+
+Sources · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [RWG1](https://www.landesarchiv-bw.de/plink/?f=5-482250-433) · [RWG2](https://www.landesarchiv-bw.de/plink/?f=5-482250-429) · [RWG3](https://www.landesarchiv-bw.de/plink/?f=5-482265-603) · [RWG4](https://www.landesarchiv-bw.de/plink/?f=5-482265-621)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
@@ -4766,3 +4796,45 @@ Sources · [CPR13](https://kiosque.limedia.fr/ark:/79345/d8rt6rc7nmql3f01/p8) ·
 Le 20 janvier 1925, les bans d’Alphonse Edmond Crouvoisier et de Suzanne Marie Adam sont publiés à Metz. Le Messin précise que le frère de Joseph est gendarme à pied. Il habite au 14, rue d’Asfeld. Suzanne vit à Nancy, rue du Grand-Verger. Vingt-cinq jours après la publication, ils se marient à Nancy. La date du 14 février se lit en marge de la naissance d’Alphonse à Juvelize.
 
 Sources · [CJ5](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/52) · [CPR15](https://kiosque.limedia.fr/ark:/79345/dxc84vhjmsbmmkcb/p2) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
+
+### Une moto à vendre rue Longue
+
+Les 23 et 24 avril 1930, le Metzer freies Journal publie deux fois la petite annonce J 15483. On propose une moto d’occasion de trois chevaux, de marque « Rowin ». Les acheteurs peuvent s’adresser à Guillaume Breyer, au deuxième étage du 2, rue Longue à Merlebach. Sept ans plus tard, quand un pigeon bagué se pose chez un Guillaume Breyer, le journal indique le 39 de la même rue. On ignore si ces deux annonces concernent le même homme et s’il s’agit du mari de Marie Kupper.
+
+Sources · [YKM1](https://kiosque.limedia.fr/ark:/79345/d0flfqdnmbdjhn35/p8) · [YKM2](https://kiosque.limedia.fr/ark:/79345/ddwsxfnqr863q7kb/p7) · [BMP3](https://kiosque.limedia.fr/ark:/79345/djc6df4xjtz44pj6/p6)
+
+### Deux adresses pour rejoindre les anciens militaires
+
+En février 1934, les nouveaux membres de l’Œuvre des vieux militaires de Merlebach peuvent s’inscrire chez Jean Kupper, au 12, rue de Forbach, ou chez Paul Kupper, au deuxième étage du 39, rue Longue. Paul, chevalier et chef de groupe, tient les statuts à leur disposition. En mars, deux journaux donnent de nouveau ces adresses. Trois ans plus tard, on les retrouve toutes deux dans la presse. Le cortège funèbre d’Anne Pfeiffer part du 12, rue de Forbach. Pour Guillaume Breyer, on lit le 39, rue Longue. Les annonces ne précisent ni les liens de famille ni qui vivait sous le même toit.
+
+Sources · [YKM3](https://kiosque.limedia.fr/ark:/79345/dshm5ng4b2wfjw8k/p7) · [YKM4](https://kiosque.limedia.fr/ark:/79345/d753fbxp82bzg6cc/p6) · [YKM5](https://kiosque.limedia.fr/ark:/79345/dbx8rfvb8z27sx0k/p5) · [BMP8](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p3) · [BMP3](https://kiosque.limedia.fr/ark:/79345/djc6df4xjtz44pj6/p6)
+
+### Trois prix pour le vol de Neufchâteau
+
+Au printemps 1938, la société colombophile L’Avenir de Merlebach se réunit chez Georges Kraemer. Un secrétaire du nom de Kupper lit le procès-verbal. Vient ensuite la distribution des prix pour les vols de 1937. Au départ de Neufchâteau, Guillaume Breyer remporte les deuxième, troisième et cinquième prix. Il reçoit trente francs. Pour le vol de Lyon, le journal cite « Breyer G. » en troisième position. Pour celui d’Orange, il écrit seulement « Breyer » aux quatrième et cinquième places. Rien ne permet d’attribuer tous ces résultats au mari de Marie.
+
+Sources · [YKM6](https://kiosque.limedia.fr/ark:/79345/dwvn3z5624p4b4z7/p6)
+
+### L’âge d’Anne dans la rubrique d’état civil
+
+Le 12 août 1937, le Metzer freies Journal publie un extrait des registres de Merlebach pour le mois de juillet. La première des trois personnes décédées est Anne Pfeiffer, épouse de Nicolas Kupper, âgée de 64 ans. C’est aussi l’âge indiqué sur son faire-part. Les chroniques locales lui donnaient 65 ans. Née le 6 août 1872, Anne est morte le 17 juillet, vingt jours avant son anniversaire.
+
+Sources · [YKM7](https://kiosque.limedia.fr/ark:/79345/drtfrj7qv91jbgcx/p6) · [BMP8](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p3) · [BMP9](https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p9) · [BMP10](https://kiosque.limedia.fr/ark:/79345/d6n99w1rcfcb4ccz/p6) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18) · [KP1](https://archives67.alsace.eu/ark:/78665/2091375/img:FRAD067_0098NUM46703490_4)
+
+### Le retour de Nicolas rue de Forbach
+
+En mai 1938, deux journaux signalent une agression à Merlebach. Le Lorrain raconte qu’un passant a trouvé Nicolas Kupper inconscient alors qu’il rentrait chez lui vers minuit. Les gens d’un restaurant voisin lui portent les premiers secours. Le droguiste Heintz le conduit à l’hôpital des mines de Freyming. Le journal donne au mineur retraité du 10, rue de Forbach, 67 ans. Le père de Marie, né le 15 novembre 1871, en avait alors 66. L’identification reste probable.
+
+Sources · [YKM8](https://kiosque.limedia.fr/ark:/79345/dmqm3kndjlgb25db/p5) · [BMP12](https://kiosque.limedia.fr/ark:/79345/djz50763fhgthqln/p6) · [BR14](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18)
+
+### Le restaurateur de Saint-Avold
+
+Le 4 août 1937, Julie Kupper épouse Jacques Albrecht à Saint-Avold. La table donne le numéro 28. Trois jours après la noce, Le Messin félicite le couple dans son « Carnet blanc » et précise le métier de Jacques. Il est restaurateur à Saint-Avold. Dans Le Lorrain du 3 septembre, leurs noms ouvrent la liste des quatre mariages du mois d’août.
+
+Sources · [YKM9](https://kiosque.limedia.fr/ark:/79345/dgskw53g3dwbcts6/p4) · [YKM10](https://kiosque.limedia.fr/ark:/79345/dmsjvgscb4clj8rw/p5) · [KAV485](https://www.archives57.com/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad57.diffusion%2Fimages%2FTD%2FSAINTAVOLD%2F8E609_2%2FFRAD057_8E609_2_0485.jpg&HEI=920&QLT=80&CVT=JPG) · [KAV497](https://www.archives57.com/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad57.diffusion%2Fimages%2FTD%2FSAINTAVOLD%2F8E609_2%2FFRAD057_8E609_2_0497.jpg&HEI=920&QLT=80&CVT=JPG)
+
+### La médaille du président
+
+Le 9 décembre 1937, le journal de Merlebach rapporte que Paul Kupper, président de la section locale de l’Œuvre des vieux militaires, a ouvert la réunion chez Nivoix à trois heures devant vingt-sept membres. Quatre nouveaux adhérents sont admis. En novembre 1938, lors de la commémoration de l’Armistice, le maire, M. Colson, remet à Paul Kupper la médaille de la Reconnaissance française. Le journal précise sa fonction dans l’association. Pour vérifier qu’il s’agit bien du frère de Marie, il reste à retrouver sa date de naissance dans un dossier de décoration ou d’adhésion.
+
+Sources · [YKM11](https://kiosque.limedia.fr/ark:/79345/dmr1f1bnp3r8qtvs/p6) · [YKM12](https://kiosque.limedia.fr/ark:/79345/d249gkbhx0rpr8nb/p6)

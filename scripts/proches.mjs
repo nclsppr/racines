@@ -27,6 +27,17 @@ assert(kinship.get(965595).get(965523).possible);
 assert.equal(kinship.get(965531).get(966003).role,'Enfants');
 assert(!P[204].mother&&!P[204].father);
 assert(familyDocument('crouvoisier',35).includes(data.sources.VPT12.url));
+for(const id of [965596,965598]){
+  assert.equal(kinship.get(id).get(960287).possible,false);
+  assert.equal(kinship.get(id).get(965600).possible,true);
+}
+for(const id of [965605,965606,965607,965608]){
+  assert.equal(kinship.get(id).get(960287).role,'Grand-mère');
+  assert.equal(kinship.get(id).size,1);
+}
+assert(!kinship.get(965602).has(965601));
+assert(!kinship.get(965603).has(960287));
+assert.equal(relatives[930020].occupation,'Restaurateur');
 const portrait=werbelnPortrait();
 assert.deepEqual([...portrait.matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1])),[965310,965312,965317,965309,965311,965314,965308,965315,965307,965313]);
 assert.equal((mangPaths().match(/data-(?:relative|id)=/g)||[]).length,11);

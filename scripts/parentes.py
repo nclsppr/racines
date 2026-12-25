@@ -234,7 +234,7 @@ unions.extend([
 relations.append((940003,960286,'Époux possible','Épouse possible','BR31 BRR4 BRR19 BRR22 BRR23 BRR24'))
 # La fille probable de Philippe et d’Elfriede et la famille de Zina, épouse de Paul.
 people.extend([
- (960287,964004,True,'Marie Anne','BREYER','F',('28 JAN 1938','Freyming'),('1 MAY 2012','Metz'),'','BRX3 BRX4 BRX5 BRX6 BRX7 BRR4 BRE5 BRR7','Marianne Wucher née Breyer dans le faire-part du 3 mai 2012. Le fichier des décès confirme l’âge, la date et la commune du décès n° 961. L’arbre de Philippe Breyer la rattache vraisemblablement à Philippe et Elfriede Hildegarde Schmitt.'),
+ (960287,964004,True,'Marie Anne','BREYER','F',('28 JAN 1938','Freyming'),('1 MAY 2012','Metz'),'','BRX3 BRX4 BRX5 BRX6 BRX7 BRR4 BRE5 BRR7 YKM13','Marianne Wucher née Breyer dans le faire-part du 3 mai 2012. Le fichier des décès confirme l’âge, la date et la commune du décès n° 961. L’arbre de Philippe Breyer la rattache vraisemblablement à Philippe et Elfriede Hildegarde Schmitt. Le faire-part de 2012 cite Valérie, Marianne et quatre petits-enfants. Les obsèques sont annoncées à la Grange-aux-Bois le 4 mai, avant l’inhumation au cimetière de l’Est à Metz.'),
  (960288,None,False,'Egisto','CAVALLINI','M',('1880',''),None,'','CAV1 CAV2 CAV3 CAV9 CAV15 CAV16 CAV18 CAV19 CAV20','Père probable de Zina. Son prénom revient pour trois mariages à Freyming. Les arbres de Caroline Maury et Perotin – Allbach donnent 1880 pour sa naissance. L’identité de la mère reste à établir.'),
  (960289,964006,True,'Alba Marie','CAVALLINI','F',('20 MAR 1911','Modène, Italie'),('3 OCT 2000','Biot'),'','CAV3 CAV4 CAV5 CAV6 CAV8 CAV15 CAV18 BRR27','Le mariage n° 9 est inscrit deux fois sur la même page, pour Charles et Alba Marie. Le décès à Biot porte le n° 43. Le prénom du père et sa naissance à Modène suggèrent une sœur de Zina.'),
  (960290,964006,True,'Charles Otello Mario','CAVALLINI','M',('1908','Italie'),None,'','CAV3 CAV7 CAV9 BRR3 CAV13 CAV19','Carlo dans l’arbre Perotin – Allbach. La table de Freyming inscrit son mariage au n° 18 le 29 mars 1933, juste au-dessus de celui de Zina. Egisto est le père probable des deux.'),
@@ -1141,7 +1141,7 @@ relations.extend(beauraing.relations)
 # Les annonces de naissance donnent un père, mais laissent la mère à vérifier.
 people.extend([
  (960255,6,True,'Hildegarde Émilie','LEYDINGER','F',('27 OCT 1937','Merlebach'),None,'','LY3 LMP5','Le journal écrit Hildegard Emilie et la dit fille du mineur Émile Leydinger. La mère reste à vérifier. Son nom d’épouse est inconnu.'),
- (960256,11,True,'Jean','KUPPER','M',('26 OCT 1908','Merlebach'),('25 OCT 1995',FM),'Employé de bureau en 1934','BMP18 BMP15 BMP20 BMP17 BMP14 BMP9 BMP10 LY14 KPF1 KPF2 KPF3','Johann à la naissance, n° 129. Époux de Joséphine Marie Adt. Le relevé du mariage retrouvé par le nom des deux parents fait de Jean le second fils probable de Nicolas Kupper et Anne Pfeiffer.'),
+ (960256,11,True,'Jean','KUPPER','M',('26 OCT 1908','Merlebach'),('25 OCT 1995',FM),'Employé de bureau en 1934','YKM3 YKM4 YKM5 BMP18 BMP15 BMP20 BMP17 BMP14 BMP9 BMP10 LY14 KPF1 KPF2 KPF3','Johann à la naissance, n° 129. Époux de Joséphine Marie Adt. Le relevé du mariage retrouvé par le nom des deux parents fait de Jean le second fils probable de Nicolas Kupper et Anne Pfeiffer. En 1934, le secrétaire de l’Œuvre des vieux militaires au 12 rue de Forbach porte le même nom. Ce sera l’adresse du faire-part d’Anne en 1937.'),
  (960257,None,False,'Joséphine Marie','ADT','F',('1906','Allemagne'),None,'Employée de maison à Merlebach','BMP14 BMP17 LY14 KPF1 KPF4','Épouse de Jean Kupper. L’année et le pays de naissance proviennent du relevé de mariage.'),
  (960258,None,False,'Robert','KUPPER','M',('16 JUL 1936','Freyming'),('2 DEC 2007','Fréjus'),'','BMP19 BMP1 BMP16','Fils d’un Jean Kupper selon la chronique des naissances de juillet 1936. La mère n’est pas donnée.'),
 ])
@@ -1156,6 +1156,35 @@ people.extend([
  (960260,3,False,'Christiane','LEYDINGER','F',None,None,'','FAM2 FAM3 LY4 LV1','Christiane Bros, née Leydinger, est la sœur de Chantal, Patrick, Emmanuel et Murielle. Elle et André ont trois enfants, Céline, Marc et Luc.'),
  (960261,3,False,'Murielle','LEYDINGER','F',None,None,'','FAM2 FAM3 LY4 LV1','Murielle Bon, née Leydinger, est la sœur de Chantal, Patrick, Emmanuel et Christiane. Elle et Bernard ont une fille, Hélène.'),
 ])
+
+
+# Les avis de 2012 et 2026 identifient les filles et les autres enfants
+# de Robert. Aucun parent intermédiaire n’est donné aux petits-enfants.
+people.extend([
+ (965596,964195,False,'Valérie','WUCHER','F',None,None,'Cogérante de la SCI Princesse Colombe en 2017','BRX6 YKM13 YKM15 YKM16','L’avis de Marianne Breyer la cite avec son mari François. Son nom de naissance apparaît dans l’annonce de la société. Robert est son père probable.'),
+ (965597,None,False,'François','ZIEGER','M',None,None,'Cogérant de la SCI Princesse Colombe en 2017','BRX6 YKM15 YKM16','Il figure aux côtés de son épouse Valérie dans l’avis familial de mai 2012 et dans une annonce légale en juin 2017.'),
+ (965598,964195,False,'Marianne','WUCHER','F',None,None,'','BRX6 YKM13','Elle porte le prénom usuel de sa mère. Son nom de naissance et celui de son époux figurent dans le faire-part de 2012. Le lien avec Robert reste probable.'),
+ (965599,None,False,'Jean-Philippe','GRIETTE','M',None,None,'','BRX6','Nommé avec Marianne Wucher, son épouse, dans l’avis de décès de sa belle-mère en 2012.'),
+ (965600,None,False,'Robert Arthur','WUCHER','M',('16 JUN 1938','Merlebach'),('10 MAR 2026','Bouzonville'),'','YKM13 WUC26 YKM14 BRX6','Décès n° 15. La famille annonce la cérémonie du 13 mars à Sainte-Croix de Bouzonville. Elle nomme Valérie et Marianne en tête des enfants et évoque une Marianne décédée en 2012. Le rapprochement avec les filles de Marie Anne Breyer est probable.'),
+ (965601,None,False,'Anne-Marie','KAUFMANN','F',None,None,'','YKM13','Épouse de Robert Wucher au moment de son décès. La mère de ses enfants n’est pas précisée.'),
+ (965602,964199,False,'Cindy','','U',None,None,'','YKM13','Le faire-part de mars 2026 cite Cindy parmi les enfants de Robert. Le nom de naissance et la mère ne sont pas précisés.'),
+ (965603,964199,False,'Philippe','','U',None,None,'','YKM13','Le faire-part de mars 2026 cite Philippe parmi les enfants de Robert. Le nom de naissance et la mère ne sont pas précisés.'),
+ (965604,964199,True,'Alain Robert','WUCHER','M',('14 FEB 1957','Freyming-Merlebach'),('17 JAN 2007','Nancy'),'','YKM13 YKM14','En 2026, la famille de Robert cite un fils prénommé Alain décédé en 2007. L’identification avec Alain Robert, mort à Nancy à 49 ans, reste à contrôler dans l’acte n° 114.'),
+])
+for i,prenom in enumerate(('Marnie','Johnny','Clara','Carole'),965605):
+    people.append((i,None,False,prenom,'','U',None,None,'','BRX6','Le faire-part de Marianne Breyer donne quatre prénoms de petits-enfants, sans nom de famille ni indication des parents.'))
+    relations.append((960287,i,'Petits-enfants','Grand-mère','BRX6'))
+unions.extend([
+ (964195,None,960287,None,None,'BRX6'),
+ (964196,965597,965596,None,None,'BRX6 YKM15'),
+ (964197,965599,965598,None,None,'BRX6'),
+ (964198,965600,965601,None,None,'YKM13'),
+ (964199,965600,None,None,None,'YKM13')
+])
+for i in (965596,965598):
+    relations.append((965600,i,'Fille possible','Père possible','BRX6 YKM13'))
+married_names.update({965596:'ZIEGER',965598:'GRIETTE',965601:'WUCHER'})
+
 
 # Trois foyers et six cousins de Nicolas. Les mariages ne sont pas datés.
 married_names[960263]='POPIELA-BROS'
