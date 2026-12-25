@@ -8,6 +8,7 @@ const memories=[
  {at:1822,src:'metier-3',title:'Les cloutiers Muller',text:'Pierre, François, puis un autre Pierre, qui finira mineur.',link:'data-dossier="muller"'},
  {at:1787,src:'metier-7',title:'Jean Dor, tisserand de lin',text:'Il naît à Freistroff en 1787.',link:'data-id="76"'},
  {at:1727,src:'metier-18',title:'La boutique de François Mathieu',text:'Toiles, dentelle, clous et pipes en terre, dans le magasin d’un ancien maire de Saint-Avold.',link:'data-dossier="muller" data-section="12"'},
+ {at:1699,src:'saint-valentin-detail',title:'Valentin, le peintre',text:'Né à Saint-Avold dans une famille d’aubergistes, il part peindre les églises de Slovénie.',link:'data-dossier="peintre" data-section="3"'},
  {at:1620,src:'metier-17',title:'Didier Bonhomme, verrier',text:'Né à Creutzwald en 1620 selon des arbres encore à vérifier.',link:'data-dossier="bonhomme"'}
 ];
 const GROUND='#0a1724',calm=matchMedia('(prefers-reduced-motion:reduce)');

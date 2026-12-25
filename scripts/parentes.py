@@ -253,3 +253,23 @@ unions.extend([
  (960082,960266,960261,None,None,'FAM3'),
  (960083,960259,960268,None,None,'FAM3'),
 ])
+
+# Frères et sœurs de Marie Marguerite Metzinger, puis de sa mère, selon Philippe Pillet.
+people.extend([
+ (960301,271,False,'Agnès','METZINGER','F',('1685',''),('1748', ''),'','MZ2 MZ1','Aînée des treize enfants. Elle épouse le sculpteur Nicolas Melling.'),
+ (960302,271,False,'François Caspar','METZINGER','M',('1687',''),('1749', ''),'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
+ (960303,271,False,'Jean','METZINGER','M',('1689',''),('1746', ''),'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
+ (960304,271,False,'Jean Pierre','METZINGER','M',('1693',''),('1754', ''),'','MZ2 MZ1','Probablement le frère nommé Pierre qui reçoit la moitié de la maison en 1721.'),
+ (960305,271,False,'Jean Nicolas','METZINGER','M',('1696',''),('1762', ''),'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
+ (960306,271,False,'Valentin','METZINGER','M',('19 APR 1699','Saint-Avold'),('MAR 1759', 'Ljubljana, Slovénie'),'Peintre','MZ2 MZ1 MZ4 MZ5','Peintre baroque établi à Ljubljana, où son nom apparaît en 1727. Mort le 12 ou le 22 mars 1759 selon les auteurs. Il n’a pas eu d’enfant.'),
+ (960307,271,False,'Jean-Philippe','METZINGER','M',('19 APR 1699','Saint-Avold'),None,'','MZ2 MZ1','Jumeau du peintre Valentin, baptisé le même jour.'),
+ (960308,271,False,'Marie Barbe','METZINGER','F',('1701',''),None,'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
+ (960309,271,False,'Marie','METZINGER','F',('1704',''),('1722', ''),'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
+ (960310,271,False,'Charlotte','METZINGER','F',('1707',''),None,'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
+ (960311,271,False,'Henri','METZINGER','M',('1709',''),('1728', ''),'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
+ (960312,271,False,'Apolline','METZINGER','F',('1714',''),None,'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
+ (960313,543,False,'Marie Anne','GOUT','F',('1666',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.'),
+ (960314,543,False,'Anne Barbe','GOUT','F',('1668',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.'),
+ (960315,543,False,'Suzanne','GOUT','F',('1673',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.'),
+ (960316,543,False,'Anne Elisabeth','GOUT','F',('1676',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.')
+])

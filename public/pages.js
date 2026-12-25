@@ -36,6 +36,8 @@ const gallery=[
  ["W07-04", "Le jardin, une autre pose", 4, "Cinquième photographie de la communion d’Albert. Elle figure également dans le montage de son oncle.", null, "W11"],
  ["W09-01", "Un portrait du dossier d’Auguste", 8, "Portrait reproduit sur une page blanche. La pièce est classée sous le nom du père de Willy. La datation reste à établir.", null, "D2"],
  ["W05-01", "Le couple du tableau Muller–Dorr", 18, "Le tableau de la descendance de Pierre Muller et Marie Dorr contient cette photographie. L’identité de chacun est à confirmer sur le tirage d’origine.", null, "C"],
+ ['saint-valentin','Le Triomphe de saint Valentin',271,'Tableau de Valentin Metzinger, né à Saint-Avold en 1699 et mort à Ljubljana en 1759. Il est le frère de Marie Marguerite Metzinger selon l’arbre de Philippe Pillet.',{alt:'Saint Valentin en chasuble rouge et or, entouré d’anges, au-dessus d’un malade et de son père',credit:'Valentin Metzinger · Wikimedia Commons',source:'https://commons.wikimedia.org/wiki/File:Valentin_Metzinger_-_Sv._Valentin.jpg',license:'https://creativecommons.org/publicdomain/mark/1.0/',terms:'Domaine public'},'MZ6'],
+ ['palais-bosphore','Le palais de Hatice Sultan',542,'Gravure d’après Antoine Ignace Melling, architecte du sultan Selim III. Il appartient à la famille du sculpteur Nicolas Melling, le mari d’Agnès Metzinger.',{alt:'Un palais au bord du Bosphore et des barques à rames',credit:'Antoine Ignace Melling · Wikimedia Commons',source:'https://commons.wikimedia.org/wiki/File:Hatice_Sultan_saray_Melling.jpg',license:'https://creativecommons.org/publicdomain/mark/1.0/',terms:'Domaine public'},'MZ10']
 ];
 const jobs=[
  ['Ingénieur en informatique et manager',10,[1],'Nicolas décrit les deux volets de son métier, l’ingénierie informatique et le management.'],
@@ -75,7 +77,7 @@ function minePhotos(){
  </section>`
 }
 function photoCredit(info){
- return `<small class="photo-credit"><a href="${info.source}" target="_blank" rel="noopener noreferrer">${e(info.credit)}</a> · <a href="${info.license}" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · Format réduit</small>`
+ return `<small class="photo-credit"><a href="${info.source}" target="_blank" rel="noopener noreferrer">${e(info.credit)}</a> · <a href="${info.license}" target="_blank" rel="noopener noreferrer">${info.terms||'CC BY-SA 4.0'}</a> · Format réduit</small>`
 }
 function story(){
  const [src,,,caption,info]=reumauxPhoto;
@@ -95,7 +97,7 @@ ${minePhotos()}
 <p>Les éditions des 11 et 12 avril du <em>Républicain Lorrain</em> permettent de dater l’accident et la remontée. Celle du 12 présente Lucien comme un père de trois enfants habitant Freyming, avec douze ans de mine. Elle lui donne 26 ans. Né le 30 août 1936, il en avait encore 25. La brève néerlandaise du 12 avril relate les signaux sans nommer les hommes. Nicolas a reconnu dans ce récit l’histoire de son grand-père.</p>
 ${member(P[6])}<button class="btn mt" data-letter="10">Demander le rapport de sauvetage</button><h3 class="mt">Les sources du récit</h3>${['R1','R4','R2','LY3','L9','MIN2','MIN3'].map(ref).join('')}`,'story')}
 // Les références de tirages restent stables quelle que soit la présentation.
-const albumOrder=[10,11,7,8,5,6,4,0,1,2,3,22,23,13,14,15,12,16,17,18,19,20,21,9];
+const albumOrder=[10,11,7,8,5,6,4,0,1,2,3,22,23,13,14,15,12,16,17,18,19,20,21,9,24,25];
 function photoIndex(i){
  const current=Number(A.dataset.photo),step=i-current;
  return albumOrder[(albumOrder.indexOf(current)+step+albumOrder.length)%albumOrder.length];
@@ -128,12 +130,12 @@ function familyPage(){
  return tabs+(familyTab===2?relativesIndex():familyTab?dossierGrid():`<div class="quartet mt">${kinOrder.map(i=>{const [name,other,job,ch,pic]=family[i];return `<article class="fam" id="fam${i}"><button data-job="${kinJob(i)}" class="wide" aria-label="Métier de ${name}">${img('metier-'+pic,'Illustration · '+job)}</button><div class="pad"><h2>${name}</h2>${childRecord(i)}<button class="under" data-job="${kinJob(i)}">${job} ${ic('next')}</button>${other?`<div class="hint">Avec ${other}</div>`:''}${ch.map(([n,d])=>`<div class="child"><b>${ic('birth')} ${n}</b>${d}</div>`).join('')}</div></article>`}).join('')}</div><p class="sm mt">Le livret de famille donne les prénoms, les naissances et les baptêmes. Nicolas a renseigné les métiers et les familles de chacun. Les illustrations de métiers sont imaginaires.</p><button class="btn mt" data-dossier="livret">${ic('book')} Du mariage aux quatre baptêmes</button> <button class="btn mt" data-kin="1">Découvrir les autres générations ${ic('arrow')}</button>`)}
 const segments=(name,labels,sel)=>`<div class="seg">${labels.map((x,i)=>`<button class="${i===sel?'active':''}" data-${name}="${i}">${x}</button>`).join('')}</div>`;
 function albumPage(){
- const stories=[[8,'Le plombier de Sarrelouis','De la Sarre à Merlebach, le parcours d’Auguste dans le tableau familial.','metier-1'],[5,'Yvette et Micheline','Camarades de classe à Sainte-Barbe, elles deviennent tante et nièce en 1952.','W03-01','yvette'],[1168,'La boutique de 1727','Toiles, dentelle, clous et pipes en terre chez François Mathieu, marchand à Saint-Avold.','metier-18','muller',12]];
+ const stories=[[8,'Le plombier de Sarrelouis','De la Sarre à Merlebach, le parcours d’Auguste dans le tableau familial.','metier-1'],[5,'Yvette et Micheline','Camarades de classe à Sainte-Barbe, elles deviennent tante et nièce en 1952.','W03-01','yvette'],[1168,'La boutique de 1727','Toiles, dentelle, clous et pipes en terre chez François Mathieu, marchand à Saint-Avold.','metier-18','muller',12],[271,'Le peintre de Saint-Avold','Son frère Valentin Metzinger peint les églises de Slovénie.','saint-valentin-detail','peintre',3],[542,'Des Melling au Bosphore','La famille d’Agnès, sa fille aînée, mène jusqu’au palais d’une sultane.','palais-bosphore','peintre',4],[1086,'À l’enseigne du Grand-Cerf','Treize hottes de vin et soixante serviettes dans une auberge de 1706.','metier-6','peintre']];
  return segments('album',['Récits','Métiers','Photos'],album)+[
  ()=>`<button class="tile feature mt" data-act="story">${img('mine','Illustration de la mine','loading="lazy"')}<span class="cap"><small>Merlebach · Avril 1962</small><b>Vingt-six heures sous terre</b><span>Lucien Leydinger et René Pfeiffer ont un moyen de dire aux sauveteurs qu’ils sont en vie. Ils frappent.</span></span></button><div class="trio mt">${stories.map(([n,t,d,src,key,part])=>`<button class="tile" ${key?`data-dossier="${key}"${part?` data-section="${part}"`:''}`:`data-id="${n}"`}>${img(src,'','loading="lazy"')}<span class="cap"><small>${short(P[n])}</small><b>${t}</b><span>${d}</span></span></button>`).join('')}</div>`,
  ()=>`<div class="trio crafts mt">${jobs.map(([t,p,ids],i)=>`<button class="tile" data-job="${i}">${img('metier-'+(p<0?13:p),'','loading="lazy"')}<span class="cap"><b>${t}</b><small>${i<4?['Nicolas','Emilie','Elisabeth','Magali'][i]:ids.length===1?'1 personne citée':ids.length+' personnes citées'}</small></span></button>`).join('')}</div>`,
  ()=>`<div class="wall mt">${albumOrder.map(i=>{const [src,t,,,info]=gallery[i];return `<button data-photo="${i}">${img(src,info?.alt||t,'loading="lazy"')}<b>${e(t)}</b><small>${e(info?.credit||'Fonds familial')}</small></button>`}).join('')}</div>`
- ][album]()+`<p class="sm mt">${album===2?'Les tirages de famille proviennent des documents transmis les 15 et 21 décembre 2014. La photographie du puits Reumaux date de 2017.':'Les illustrations de métiers et de récits sont des scènes imaginées. Les portraits de famille se trouvent dans Photos.'}</p>`;
+ ][album]()+`<p class="sm mt">${album===2?'Les tirages de famille proviennent des documents transmis les 15 et 21 décembre 2014. La photographie du puits Reumaux date de 2017. Le tableau et la gravure appartiennent au domaine public.':'Les illustrations de métiers et de récits sont des scènes imaginées. Les portraits de famille se trouvent dans Photos.'}</p>`;
 }
 const entries=[];
 entries.push(

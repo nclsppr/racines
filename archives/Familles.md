@@ -3195,3 +3195,49 @@ Sources · LV5 · LV1 · [LV7](https://www.freyming-merlebach.fr/Votre-mairie/In
 Comme Elisabeth, Emilie est baptisée à Saint-Maurice de Freyming-Merlebach. Son baptême est inscrit le 23 février 1997 sous le numéro 4. Le 11 juillet 1999, vingt-trois jours après sa naissance, Magali est baptisée à l’église de Betting-lès-Saint-Avold. Aucun numéro d’acte n’est visible pour ce dernier baptême.
 
 Sources · LV6 · LV4 · [LV7](https://www.freyming-merlebach.fr/Votre-mairie/Infos-pratiques/Tous-contacts-utiles/Cultes.html)
+
+## [Le peintre de Saint-Avold](https://racines.pieper.fr/#peintre)
+
+Une auberge, treize enfants et un frère qui peint les églises de Slovénie.
+
+### À l’enseigne du Grand-Cerf
+
+En juillet 1706 à Saint-Avold, on dresse l’inventaire de l’auberge « où pend l’enseigne du grand-cerf ». Son propriétaire, Valentin Goutt, laisse dix à douze pièces meublées, 29 draps, 26 nappes et 60 serviettes. À la cave, treize hottes de vin de trois sortes. À l’écurie, deux chevaux. Il a aussi quatre vaches, dont deux en pension à Host, quatorze jardins et du chanvre, que sa femme et sa servante préparent et filent. Des clients lui doivent encore leurs dettes de boisson. L’arbre de Philippe Pillet fait mourir l’échevin Valentin Gout le 15 mai 1706 à Saint-Avold, deux mois plus tôt. Tout indique qu’il s’agit du même homme.
+
+Sources · [SAV3](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=37) · [MZ3](https://gw.geneanet.org/pilou1964?lang=fr&n=gout&p=valentin)
+
+### Treize enfants à l’hôtel de la Charrue
+
+Marie Madeleine, fille de Valentin Gout, épouse François Metzinger le 30 janvier 1684. Il est boucher. Sa famille tient la Charrue, l’un des deux grands hôtels de la ville, avec des écuries pour cent chevaux. Treize enfants naissent entre 1685 et 1714. Marie Marguerite, l’ancêtre des Pieper, vient au monde en 1691. Le 19 avril 1699, jour de Pâques, on baptise les jumeaux Valentin et Jean-Philippe. Plusieurs des enfants deviennent bouchers, aubergistes ou brasseurs. Valentin choisit les pinceaux.
+
+Sources · [MZ1](http://shpn.fr/histoire_pays_naborien/metzinger.html) · [MZ2](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois)
+
+### Six jours en octobre 1721
+
+François meurt le 18 octobre 1721, Marie Madeleine le 24. Deux jours après, leurs biens sont vendus à l’un des fils et la moitié de la maison revient à Pierre. Valentin est absent. On agit en son nom, avec son accord. L’historien David Krašovec en déduit qu’il était déjà trop loin pour revenir enterrer ses parents.
+
+Sources · [MZ1](http://shpn.fr/histoire_pays_naborien/metzinger.html) · [MZ2](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois)
+
+### Valentin peint à Ljubljana
+
+En 1727, Valentin figure parmi les nouveaux venus dans un registre d’impôts de Ljubljana, alors capitale de la Carniole. Il se marie en 1731 et dirige un atelier dans la ville jusqu’à sa mort, en mars 1759. Plus de cinq cents œuvres lui sont attribuées, à lui ou à ses aides. Ses tableaux se trouvent dans des églises et des musées de Slovénie, dont la Galerie nationale. Il a peint le Triomphe de saint Valentin, le saint dont il porte le prénom, comme son grand-père avant lui. Sa mort est datée du 12 ou du 22 mars selon les auteurs.
+
+Sources · [MZ1](http://shpn.fr/histoire_pays_naborien/metzinger.html) · [MZ4](https://www.ng-slo.si/en/permanent-collection/1700-1800/valentin-metzinger?tab=collections&authorId=515) · [MZ5](https://en.wikipedia.org/wiki/Valentin_Metzinger) · [MZ6](https://commons.wikimedia.org/wiki/File:Valentin_Metzinger_-_Sv._Valentin.jpg)
+
+### Des Melling jusqu’au Bosphore
+
+Agnès, l’aînée des treize, épouse le sculpteur Nicolas Melling. Joseph Melling, fils de Nicolas, naît à Saint-Avold en 1724. Il remporte le grand prix de peinture à Paris en 1750, puis travaille à la cour de Bade et ouvre une école de dessin à Strasbourg. Des biographes font de Valentin Metzinger son oncle. Joseph a lui-même un neveu, Antoine Ignace Melling, qui part pour Constantinople et devient architecte du sultan Selim III. Il aménage le palais de sa sœur Hatice et publie un grand recueil de vues du Bosphore. Il reste à lire les actes pour établir que tous descendent bien d’Agnès.
+
+Sources · [MZ1](http://shpn.fr/histoire_pays_naborien/metzinger.html) · [MZ7](https://www.alsace-histoire.org/netdba/melling-joseph/) · [MZ8](https://en.wikipedia.org/wiki/Joseph_Melling) · [MZ9](https://fr.wikipedia.org/wiki/Antoine-Ignace_Melling) · [MZ10](https://commons.wikimedia.org/wiki/File:Hatice_Sultan_saray_Melling.jpg)
+
+### De Marie Marguerite à Gérard
+
+La famille ne descend pas du peintre, qui n’a pas eu d’enfant, mais de sa sœur Marie Marguerite. Avec Valentin Feibel, elle a pour fille Marguerite, née en 1723. Viennent ensuite Apolline Kreutzer, Suzanne Michel, couturière à Sarrelouis, puis Guillaume Pieper, le père d’Auguste. Gérard est l’arrière-petit-fils de Guillaume par Auguste et Willy.
+
+Sources · [P5](https://gw.geneanet.org/pilou1964?lang=en&m=A&t=T&v=6&n=feibel&p=margaretha&image=on&marriage=on&full=on) · [P2](https://gw.geneanet.org/pilou1964?lang=en&m=A&n=pieper&p=guillaume&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [MZ2](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois)
+
+### Ce qui reste à vérifier
+
+Les dates de François Metzinger et de sa femme concordent entre l’arbre en ligne et l’étude sur le peintre. Celle-ci ne nomme pourtant ni Marie Marguerite ni Valentin Gout, et parle seulement d’une fille d’échevin. Une notice en anglais appelle la mère Maria Magdalena Valentini, ce qui peut se lire en latin « fille de Valentin ». Un second Valentin Gout, tabellion, c’est-à-dire notaire, apparaît dans un inventaire de février 1720. Son lien avec l’aubergiste n’est pas connu. Le baptême de 1691 et le mariage avec Valentin Feibel sont les deux actes à lire en priorité.
+
+Sources · [MZ1](http://shpn.fr/histoire_pays_naborien/metzinger.html) · [MZ2](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois) · [MZ5](https://en.wikipedia.org/wiki/Valentin_Metzinger) · [SAV4](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=234) · [P5](https://gw.geneanet.org/pilou1964?lang=en&m=A&t=T&v=6&n=feibel&p=margaretha&image=on&marriage=on&full=on)

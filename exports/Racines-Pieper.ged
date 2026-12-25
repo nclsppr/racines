@@ -5520,8 +5520,10 @@
 1 FAMC @F271@
 1 FAMS @F135@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Sœur du peintre Valentin Metzinger selon l’arbre de Philippe Pillet. Son mariage avec Valentin Feibel reste à retrouver dans les registres.
 1 SOUR @SP2@
 1 SOUR @SP5@
+1 SOUR @SMZ2@
 0 @I292@ INDI
 1 NAME Antoine /MATHIEU/
 2 GIVN Antoine
@@ -7971,14 +7973,19 @@
 2 SURN METZINGER
 1 SEX M
 1 BIRT
-2 DATE 1658
+2 DATE 1 AUG 1658
+2 PLAC Saint-Avold
 1 DEAT
-2 DATE 1721
+2 DATE 18 OCT 1721
+2 PLAC Saint-Avold
 1 FAMC @F542@
 1 FAMS @F271@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Boucher à Saint-Avold. Sa famille tient l’hôtel de la Charrue. Père de treize enfants, dont le peintre Valentin Metzinger.
 1 SOUR @SP2@
 1 SOUR @SP5@
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
 0 @I543@ INDI
 1 NAME Marie Madeleine /GOUT/
 2 GIVN Marie Madeleine
@@ -7987,12 +7994,16 @@
 1 BIRT
 2 DATE 1671
 1 DEAT
-2 DATE 1721
+2 DATE 24 OCT 1721
+2 PLAC Saint-Avold
 1 FAMC @F543@
 1 FAMS @F271@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Elle meurt six jours après son mari. Les travaux sur le peintre Valentin Metzinger la nomment Marie Goutt, fille d’un échevin.
 1 SOUR @SP2@
 1 SOUR @SP5@
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
 0 @I584@ INDI
 1 NAME Jean Georges /MATHIEU/
 2 GIVN Jean Georges
@@ -10944,11 +10955,15 @@
 2 SURN GOUT
 1 SEX M
 1 DEAT
-2 DATE 1706
+2 DATE 15 MAY 1706
+2 PLAC Saint-Avold
 1 FAMC @F1086@
 1 FAMS @F543@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Échevin selon Philippe Pillet. En juillet 1706, deux mois après sa mort, un inventaire décrit les biens de Valentin Goutt à l’auberge du Grand-Cerf de Saint-Avold. Le nom, la ville et la date concordent.
 1 SOUR @SP5@
+1 SOUR @SMZ3@
+1 SOUR @SSAV3@
 0 @I1087@ INDI
 1 NAME Barbe Jeanne de Trèves /HOLLANT/
 2 GIVN Barbe Jeanne de Trèves
@@ -26927,6 +26942,252 @@
 1 FAMC @F960083@
 1 NOTE Fille d’Emmanuel Leydinger et de Karine. Sœur de Jonathan.
 1 SOUR @SFAM3@
+0 @I960301@ INDI
+1 NAME Agnès /METZINGER/
+2 GIVN Agnès
+2 SURN METZINGER
+1 SEX F
+1 BIRT
+2 DATE 1685
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 DEAT
+2 DATE 1748
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 FAMC @F271@
+1 NOTE Aînée des treize enfants. Elle épouse le sculpteur Nicolas Melling.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+0 @I960302@ INDI
+1 NAME François Caspar /METZINGER/
+2 GIVN François Caspar
+2 SURN METZINGER
+1 SEX M
+1 BIRT
+2 DATE 1687
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 DEAT
+2 DATE 1749
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 FAMC @F271@
+1 NOTE Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+0 @I960303@ INDI
+1 NAME Jean /METZINGER/
+2 GIVN Jean
+2 SURN METZINGER
+1 SEX M
+1 BIRT
+2 DATE 1689
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 DEAT
+2 DATE 1746
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 FAMC @F271@
+1 NOTE Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+0 @I960304@ INDI
+1 NAME Jean Pierre /METZINGER/
+2 GIVN Jean Pierre
+2 SURN METZINGER
+1 SEX M
+1 BIRT
+2 DATE 1693
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 DEAT
+2 DATE 1754
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 FAMC @F271@
+1 NOTE Probablement le frère nommé Pierre qui reçoit la moitié de la maison en 1721.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+0 @I960305@ INDI
+1 NAME Jean Nicolas /METZINGER/
+2 GIVN Jean Nicolas
+2 SURN METZINGER
+1 SEX M
+1 BIRT
+2 DATE 1696
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 DEAT
+2 DATE 1762
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 FAMC @F271@
+1 NOTE Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+0 @I960306@ INDI
+1 NAME Valentin /METZINGER/
+2 GIVN Valentin
+2 SURN METZINGER
+1 SEX M
+1 BIRT
+2 DATE 19 APR 1699
+2 PLAC Saint-Avold
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+2 SOUR @SMZ4@
+2 SOUR @SMZ5@
+1 DEAT
+2 DATE MAR 1759
+2 PLAC Ljubljana, Slovénie
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+2 SOUR @SMZ4@
+2 SOUR @SMZ5@
+1 OCCU Peintre
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+2 SOUR @SMZ4@
+2 SOUR @SMZ5@
+1 FAMC @F271@
+1 NOTE Peintre baroque établi à Ljubljana, où son nom apparaît en 1727. Mort le 12 ou le 22 mars 1759 selon les auteurs. Il n’a pas eu d’enfant.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+1 SOUR @SMZ4@
+1 SOUR @SMZ5@
+0 @I960307@ INDI
+1 NAME Jean-Philippe /METZINGER/
+2 GIVN Jean-Philippe
+2 SURN METZINGER
+1 SEX M
+1 BIRT
+2 DATE 19 APR 1699
+2 PLAC Saint-Avold
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 FAMC @F271@
+1 NOTE Jumeau du peintre Valentin, baptisé le même jour.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+0 @I960308@ INDI
+1 NAME Marie Barbe /METZINGER/
+2 GIVN Marie Barbe
+2 SURN METZINGER
+1 SEX F
+1 BIRT
+2 DATE 1701
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 FAMC @F271@
+1 NOTE Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+0 @I960309@ INDI
+1 NAME Marie /METZINGER/
+2 GIVN Marie
+2 SURN METZINGER
+1 SEX F
+1 BIRT
+2 DATE 1704
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 DEAT
+2 DATE 1722
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 FAMC @F271@
+1 NOTE Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+0 @I960310@ INDI
+1 NAME Charlotte /METZINGER/
+2 GIVN Charlotte
+2 SURN METZINGER
+1 SEX F
+1 BIRT
+2 DATE 1707
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 FAMC @F271@
+1 NOTE Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+0 @I960311@ INDI
+1 NAME Henri /METZINGER/
+2 GIVN Henri
+2 SURN METZINGER
+1 SEX M
+1 BIRT
+2 DATE 1709
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 DEAT
+2 DATE 1728
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 FAMC @F271@
+1 NOTE Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+0 @I960312@ INDI
+1 NAME Apolline /METZINGER/
+2 GIVN Apolline
+2 SURN METZINGER
+1 SEX F
+1 BIRT
+2 DATE 1714
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
+1 FAMC @F271@
+1 NOTE Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
+0 @I960313@ INDI
+1 NAME Marie Anne /GOUT/
+2 GIVN Marie Anne
+2 SURN GOUT
+1 SEX F
+1 BIRT
+2 DATE 1666
+2 SOUR @SMZ3@
+1 FAMC @F543@
+1 NOTE Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ3@
+0 @I960314@ INDI
+1 NAME Anne Barbe /GOUT/
+2 GIVN Anne Barbe
+2 SURN GOUT
+1 SEX F
+1 BIRT
+2 DATE 1668
+2 SOUR @SMZ3@
+1 FAMC @F543@
+1 NOTE Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ3@
+0 @I960315@ INDI
+1 NAME Suzanne /GOUT/
+2 GIVN Suzanne
+2 SURN GOUT
+1 SEX F
+1 BIRT
+2 DATE 1673
+2 SOUR @SMZ3@
+1 FAMC @F543@
+1 NOTE Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ3@
+0 @I960316@ INDI
+1 NAME Anne Elisabeth /GOUT/
+2 GIVN Anne Elisabeth
+2 SURN GOUT
+1 SEX F
+1 BIRT
+2 DATE 1676
+2 SOUR @SMZ3@
+1 FAMC @F543@
+1 NOTE Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.
+1 SOUR @SMZ3@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -31705,6 +31966,7 @@
 1 CHIL @I135@
 1 SOUR @SP2@
 1 SOUR @SP5@
+1 SOUR @SMZ2@
 0 @F146@ FAM
 1 HUSB @I292@
 1 WIFE @I293@
@@ -32373,9 +32635,29 @@
 0 @F271@ FAM
 1 HUSB @I542@
 1 WIFE @I543@
+1 CHIL @I960301@
+1 CHIL @I960302@
+1 CHIL @I960303@
+1 CHIL @I960304@
+1 CHIL @I960305@
+1 CHIL @I960306@
+1 CHIL @I960307@
+1 CHIL @I960308@
+1 CHIL @I960309@
+1 CHIL @I960310@
+1 CHIL @I960311@
+1 CHIL @I960312@
 1 CHIL @I271@
+1 MARR
+2 DATE 30 JAN 1684
+2 PLAC Saint-Avold
+2 SOUR @SP2@
+2 SOUR @SP5@
+2 SOUR @SMZ2@
 1 SOUR @SP2@
 1 SOUR @SP5@
+1 SOUR @SMZ2@
+1 SOUR @SMZ1@
 0 @F292@ FAM
 1 HUSB @I584@
 1 WIFE @I585@
@@ -33197,8 +33479,21 @@
 0 @F543@ FAM
 1 HUSB @I1086@
 1 WIFE @I1087@
+1 CHIL @I960313@
+1 CHIL @I960314@
+1 CHIL @I960315@
+1 CHIL @I960316@
 1 CHIL @I543@
+1 MARR
+2 DATE 24 OCT 1665
+2 PLAC Saint-Avold
+2 SOUR @SP2@
+2 SOUR @SP5@
+2 SOUR @SMZ2@
+2 SOUR @SMZ1@
 1 SOUR @SP5@
+1 SOUR @SMZ3@
+1 SOUR @SSAV3@
 0 @F584@ FAM
 1 HUSB @I1168@
 1 WIFE @I1169@
@@ -41124,4 +41419,40 @@
 1 TITL Témoignage de Nicolas Pieper • La fratrie de Chantal Leydinger et les noms d’épouse de Christiane et de Murielle
 0 @SFAM3@ SOUR
 1 TITL Témoignage de Nicolas Pieper • Les couples de Christiane, Murielle et Emmanuel et leurs six enfants, dont Céline Popiella
+0 @SSAV3@ SOUR
+1 TITL Denis Schneider • Valentin Goutt à l’auberge du Grand-Cerf, juillet 1706, thèse de 1998, pages 348 et 349, vues 36 et 37
+1 NOTE https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=37
+0 @SSAV4@ SOUR
+1 TITL Denis Schneider • Le tabellion Valentin Gout, février 1720, thèse de 1998, page 546, vue 234
+1 NOTE https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=234
+0 @SMZ1@ SOUR
+1 TITL David Krašovec • La formation artistique de Valentin Metzinger, extraits du Cahier du Pays naborien n° 17, Société d’histoire du pays naborien
+1 NOTE http://shpn.fr/histoire_pays_naborien/metzinger.html
+0 @SMZ2@ SOUR
+1 TITL Geneanet • Philippe Pillet, François Metzinger, Marie Madeleine Gout et leurs treize enfants
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois
+0 @SMZ3@ SOUR
+1 TITL Geneanet • Philippe Pillet, Valentin Gout, échevin, mort le 15 mai 1706 à Saint-Avold
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=gout&p=valentin
+0 @SMZ4@ SOUR
+1 TITL Galerie nationale de Slovénie • Valentin Metzinger (Saint-Avold, 1699 − Ljubljana, 1759)
+1 NOTE https://www.ng-slo.si/en/permanent-collection/1700-1800/valentin-metzinger?tab=collections&authorId=515
+0 @SMZ5@ SOUR
+1 TITL Wikipédia en anglais • Valentin Metzinger
+1 NOTE https://en.wikipedia.org/wiki/Valentin_Metzinger
+0 @SMZ6@ SOUR
+1 TITL Valentin Metzinger • Le Triomphe de saint Valentin, Wikimedia Commons, domaine public
+1 NOTE https://commons.wikimedia.org/wiki/File:Valentin_Metzinger_-_Sv._Valentin.jpg
+0 @SMZ7@ SOUR
+1 TITL Fédération des sociétés d’histoire et d’archéologie d’Alsace • Joseph Melling (Saint-Avold, 1724 − Strasbourg, 1796)
+1 NOTE https://www.alsace-histoire.org/netdba/melling-joseph/
+0 @SMZ8@ SOUR
+1 TITL Wikipédia en anglais • Joseph Melling, neveu de Valentin Metzinger
+1 NOTE https://en.wikipedia.org/wiki/Joseph_Melling
+0 @SMZ9@ SOUR
+1 TITL Wikipédia • Antoine Ignace Melling (Karlsruhe, 1763 − Paris, 1831)
+1 NOTE https://fr.wikipedia.org/wiki/Antoine-Ignace_Melling
+0 @SMZ10@ SOUR
+1 TITL Antoine Ignace Melling • Le palais de Hatice Sultan sur le Bosphore, Wikimedia Commons, domaine public
+1 NOTE https://commons.wikimedia.org/wiki/File:Hatice_Sultan_saray_Melling.jpg
 0 TRLR

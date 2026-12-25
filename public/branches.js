@@ -1179,6 +1179,20 @@ dossiers.livret={
   ["Les baptêmes d’Emilie et de Magali", "Comme Elisabeth, Emilie est baptisée à Saint-Maurice de Freyming-Merlebach. Son baptême est inscrit le 23 février 1997 sous le numéro 4. Le 11 juillet 1999, vingt-trois jours après sa naissance, Magali est baptisée à l’église de Betting-lès-Saint-Avold. Aucun numéro d’acte n’est visible pour ce dernier baptême.", ["LV6", "LV4", "LV7"]]
  ]};
 
+dossiers.peintre={
+ title:'Le peintre de Saint-Avold', subtitle:'Une auberge, treize enfants et un frère qui peint les églises de Slovénie.',
+ ids:[1086,1087,542,543,271,270,135,67,33,16],side:'father',letters:[],
+ paths:[['De l’auberge au Bosphore',[[0,'Valentin Gout, 1706'],[1,'Les Metzinger, 1684 à 1714'],[2,'Octobre 1721'],[3,'Valentin, 1699 à 1759'],[4,'Les Melling, 1724 à 1831'],[5,'De Marie Marguerite à Gérard']]]],
+ sections:[
+  ['À l’enseigne du Grand-Cerf','En juillet 1706 à Saint-Avold, on dresse l’inventaire de l’auberge « où pend l’enseigne du grand-cerf ». Son propriétaire, Valentin Goutt, laisse dix à douze pièces meublées, 29 draps, 26 nappes et 60 serviettes. À la cave, treize hottes de vin de trois sortes. À l’écurie, deux chevaux. Il a aussi quatre vaches, dont deux en pension à Host, quatorze jardins et du chanvre, que sa femme et sa servante préparent et filent. Des clients lui doivent encore leurs dettes de boisson. L’arbre de Philippe Pillet fait mourir l’échevin Valentin Gout le 15 mai 1706 à Saint-Avold, deux mois plus tôt. Tout indique qu’il s’agit du même homme.',['SAV3','MZ3']],
+  ['Treize enfants à l’hôtel de la Charrue','Marie Madeleine, fille de Valentin Gout, épouse François Metzinger le 30 janvier 1684. Il est boucher. Sa famille tient la Charrue, l’un des deux grands hôtels de la ville, avec des écuries pour cent chevaux. Treize enfants naissent entre 1685 et 1714. Marie Marguerite, l’ancêtre des Pieper, vient au monde en 1691. Le 19 avril 1699, jour de Pâques, on baptise les jumeaux Valentin et Jean-Philippe. Plusieurs des enfants deviennent bouchers, aubergistes ou brasseurs. Valentin choisit les pinceaux.',['MZ1','MZ2']],
+  ['Six jours en octobre 1721','François meurt le 18 octobre 1721, Marie Madeleine le 24. Deux jours après, leurs biens sont vendus à l’un des fils et la moitié de la maison revient à Pierre. Valentin est absent. On agit en son nom, avec son accord. L’historien David Krašovec en déduit qu’il était déjà trop loin pour revenir enterrer ses parents.',['MZ1','MZ2']],
+  ['Valentin peint à Ljubljana','En 1727, Valentin figure parmi les nouveaux venus dans un registre d’impôts de Ljubljana, alors capitale de la Carniole. Il se marie en 1731 et dirige un atelier dans la ville jusqu’à sa mort, en mars 1759. Plus de cinq cents œuvres lui sont attribuées, à lui ou à ses aides. Ses tableaux se trouvent dans des églises et des musées de Slovénie, dont la Galerie nationale. Il a peint le Triomphe de saint Valentin, le saint dont il porte le prénom, comme son grand-père avant lui. Sa mort est datée du 12 ou du 22 mars selon les auteurs.',['MZ1','MZ4','MZ5','MZ6'],[24]],
+  ['Des Melling jusqu’au Bosphore','Agnès, l’aînée des treize, épouse le sculpteur Nicolas Melling. Joseph Melling, fils de Nicolas, naît à Saint-Avold en 1724. Il remporte le grand prix de peinture à Paris en 1750, puis travaille à la cour de Bade et ouvre une école de dessin à Strasbourg. Des biographes font de Valentin Metzinger son oncle. Joseph a lui-même un neveu, Antoine Ignace Melling, qui part pour Constantinople et devient architecte du sultan Selim III. Il aménage le palais de sa sœur Hatice et publie un grand recueil de vues du Bosphore. Il reste à lire les actes pour établir que tous descendent bien d’Agnès.',['MZ1','MZ7','MZ8','MZ9','MZ10'],[25]],
+  ['De Marie Marguerite à Gérard','La famille ne descend pas du peintre, qui n’a pas eu d’enfant, mais de sa sœur Marie Marguerite. Avec Valentin Feibel, elle a pour fille Marguerite, née en 1723. Viennent ensuite Apolline Kreutzer, Suzanne Michel, couturière à Sarrelouis, puis Guillaume Pieper, le père d’Auguste. Gérard est l’arrière-petit-fils de Guillaume par Auguste et Willy.',['P5','P2','P1','MZ2']],
+  ['Ce qui reste à vérifier','Les dates de François Metzinger et de sa femme concordent entre l’arbre en ligne et l’étude sur le peintre. Celle-ci ne nomme pourtant ni Marie Marguerite ni Valentin Gout, et parle seulement d’une fille d’échevin. Une notice en anglais appelle la mère Maria Magdalena Valentini, ce qui peut se lire en latin « fille de Valentin ». Un second Valentin Gout, tabellion, c’est-à-dire notaire, apparaît dans un inventaire de février 1720. Son lien avec l’aubergiste n’est pas connu. Le baptême de 1691 et le mariage avec Valentin Feibel sont les deux actes à lire en priorité.',['MZ1','MZ2','MZ5','SAV4','P5']]
+ ]};
+
 function dossierLinks(id) {
   const keys=Object.keys(dossiers).filter(key=>dossiers[key].ids.includes(id));
   return keys.length ? `<div class="group"><div class="hint">Histoires et parentés</div>${keys.map(k=>dossierLink(k)).join('')}</div>` : '';
@@ -1193,9 +1207,9 @@ function dossierResults(terms) {
 }
 
 let familySide='all';
-const covers={livret:'gravure-faubourg',pfeiffer:'metier-14',riedseltz:'gravure-vigne',beauraing:'gravure-ardennes',moyeuvre:'metier-3',sarre:'metier-13',siersthal:'metier-5',parentsrose:'gravure-faubourg',yvette:'W03-01',breyer:'metier-13',chantal:'reumaux',walter:'mine',liliane:'metier-14',juvelize:'metier-15',crouvoisier:'metier-8',hubsch:'metier-6',altenstadt:'metier-7',
+const covers={peintre:'saint-valentin',livret:'gravure-faubourg',pfeiffer:'metier-14',riedseltz:'gravure-vigne',beauraing:'gravure-ardennes',moyeuvre:'metier-3',sarre:'metier-13',siersthal:'metier-5',parentsrose:'gravure-faubourg',yvette:'W03-01',breyer:'metier-13',chantal:'reumaux',walter:'mine',liliane:'metier-14',juvelize:'metier-15',crouvoisier:'metier-8',hubsch:'metier-6',altenstadt:'metier-7',
  pieper:'W07-05',atelier:'W07-01',muller:'metier-3',famille:'W01-01',memoire:'W04-01',originesbreyer:'metier-5',originesleydinger:'metier-4',bonhomme:'metier-17',fratries:'metier-12',civray:'lorraine'};
-const coverCredit=src=>src==='reumaux'?'Alain meier · CC BY-SA 4.0':/^(metier|mine|lorraine|gravure)/.test(src)?'Illustration':'Fonds familial';
+const coverCredit=src=>src==='saint-valentin'?'Valentin Metzinger · Domaine public':src==='reumaux'?'Alain meier · CC BY-SA 4.0':/^(metier|mine|lorraine|gravure)/.test(src)?'Illustration':'Fonds familial';
 // Same treatment for every family: closest generation first, then alphabetical order.
 const nearest=d=>Math.min(...d.ids.map(id=>P[id].generation));
 const dossierOrder=()=>Object.keys(dossiers).sort((a,b)=>nearest(dossiers[a])-nearest(dossiers[b])||dossiers[a].title.localeCompare(dossiers[b].title,'fr'));
@@ -1209,7 +1223,7 @@ function dossierGrid() {
     </div>
     <div class="trio mt">${shown.map(key=>{
       const d=dossiers[key],src=covers[key]||'lorraine';
-      return `<button class="tile" data-dossier="${key}">${img(src,'','loading="lazy"')}
+      return `<button class="tile" data-dossier="${key}">${img(src==='saint-valentin'?'saint-valentin-detail':src,'','loading="lazy"')}
         <span class="cap"><b>${e(d.title)}</b><span>${e(d.subtitle)}</span><small>${d.research?'Parenté à vérifier · ':''}${coverCredit(src)}</small></span></button>`}).join('')}</div></section>`;
 }
 
@@ -1268,7 +1282,7 @@ function lineageGuide(d){
 }
 const passagesDirects={
   fratriechantal:['chantal',1], bros:['chantal',5], bon:['chantal',6], emmanuel:['chantal',7],
-  nocespieper:['livret',0], nicolas:['livret',1], elisabethemilie:['livret',2], magali:['livret',3], nativite:['livret',4], baptemespieper:['livret',5],
+  grandcerf:['peintre',0], charrue:['peintre',1], metzinger:['peintre',3], melling:['peintre',4], nocespieper:['livret',0], nicolas:['livret',1], elisabethemilie:['livret',2], magali:['livret',3], nativite:['livret',4], baptemespieper:['livret',5],
   annefreyming:['originesleydinger',59],johann:['originesleydinger',60],roncourt:['originesleydinger',61],valleeorne:['originesleydinger',62],briey:['originesleydinger',63],brebach:['originesleydinger',64],
   georgwalter:['parentsrose',13],kufergasse:['parentsrose',14],peintres:['parentsrose',15],foyerwalter:['parentsrose',16],
   bachrahling:['originesbreyer',71],fery:['originesbreyer',72],deuxhauswald:['originesbreyer',73],prefach:['originesbreyer',74],
@@ -1426,14 +1440,14 @@ function dossier(key,section) {
        ${d.paths?`<div class="line"><button class="under to-lineages" data-index>↑ ${['civray','livret'].includes(key)?'Revenir au sommaire':'Revenir aux générations'}</button>${passageLink(key,i)}</div>`:''}
      </section>`).join('');
   const neighbours={
-    livret:['famille','chantal','yvette','walter'],
+    peintre:['muller','pieper','atelier'],    livret:['famille','chantal','yvette','walter'],
     sarre:['originesbreyer','siersthal','civray'],siersthal:['originesbreyer','bonhomme','civray'],parentsrose:['originesleydinger','fratries','civray'],
     bonhomme:['originesbreyer','muller','atelier'],originesbreyer:['sarre','bonhomme','breyer','yvette','civray'],originesleydinger:['moyeuvre','fratries','walter','chantal','civray'],fratries:['originesleydinger','chantal','walter','civray'],
     breyer:['originesbreyer','yvette','atelier'],walter:['originesleydinger','chantal','civray'],
-    riedseltz:['liliane','juvelize','hubsch'],liliane:['riedseltz','crouvoisier','juvelize'],beauraing:['originesleydinger','fratries'],civray:['originesbreyer','originesleydinger'],yvette:['originesbreyer','famille','atelier'],atelier:['famille','memoire','pieper'],famille:['yvette','atelier','chantal'],memoire:['atelier','pieper','yvette'],chantal:['walter','liliane','famille'],pieper:['muller','memoire','atelier']};
+    riedseltz:['liliane','juvelize','hubsch'],liliane:['riedseltz','crouvoisier','juvelize'],beauraing:['originesleydinger','fratries'],civray:['originesbreyer','originesleydinger'],yvette:['originesbreyer','famille','atelier'],atelier:['famille','memoire','pieper'],famille:['yvette','atelier','chantal'],memoire:['atelier','pieper','yvette'],chantal:['walter','liliane','famille'],pieper:['peintre','muller','memoire']};
   const related=neighbours[key]||Object.keys(dossiers).filter(k=>k!==key&&dossiers[k].ids.some(i=>d.ids.includes(i))).slice(0,3);
   // Family photographs are shown whole, on a blurred copy of themselves.
-  const cover=covers[key]||'lorraine',print=coverCredit(cover)==='Fonds familial';
+  const cover=covers[key]||'lorraine',print=!/^(metier|mine|lorraine|gravure|reumaux)/.test(cover);
   modal(e(d.title),`<figure class="banner${print?' print':''}">${print?img(cover,'','class="haze" aria-hidden="true"'):''}${img(cover,'')}<figcaption>${coverCredit(cover)}</figcaption></figure>
    <div class="reader"><div class="aside">
     ${d.research?`<p class="alert mt">${e(d.warning||'Parentés à vérifier. Les rapprochements proposés restent distincts des liens établis.')}</p>`:''}
