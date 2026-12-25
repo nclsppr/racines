@@ -196,8 +196,8 @@ people.extend([
  (960237,None,False,'Jean','HEINZ','M',None,None,'','BR39 BR28 BR40 FI27','Mariage n° 36 à Freyming en 1920. La table des naissances de 1921 nomme Jean et Anne auprès de leur fils Jacques Herbert.'),
  (960238,960071,False,'Jacques Herbert','HEINZ','M',('24 OCT 1921','Freyming'),None,'','BR40 FI28','La mention ajoutée en rouge au n° 197 donne les prénoms de ses parents et le nom de jeune fille de sa mère Anne Breyer.'),
  (960239,None,False,'Jean','MULLER','M',('1902','L’Hôpital'),None,'Mineur selon le relevé','BR44 BR45 FI29 FI30 LB1 LB2','Il épouse Joséphine Breyer le 19 février 1925 à Béning-lès-Saint-Avold, n° 2. Le relevé la nomme Anne. Le lien avec Josephina Maria née aux Pays-Bas est probable.'),
- (960240,None,False,'Aloyse','RAUSCHENBERGER','M',('1905','Allemagne'),None,'','BR41 BR42 FI32','Les deux entrées du mariage n° 75 à Freyming correspondent. L’année et le pays de naissance proviennent de l’index.'),
- (960241,10,True,'Chrétien','BREYER','M',('1905',''),None,'','BR43 BR41 FI31 FI24 FI25','Né en 1905 selon l’index qui mentionne Trunzler comme nom de la mère. Le mariage est inscrit à Freyming en 1927, n° 64. Son rattachement à la fratrie de Guillaume reste probable.'),
+ (960240,None,False,'Aloyse','RAUSCHENBERGER','M',('1905','Allemagne'),('23 JUL 1933','Freyming'),'','BR41 BR42 FI32 BRR8 BRR9 BRR20','Le mariage n° 75 du 20 décembre 1928 nomme Catherine Breyer. Le journal de 1933 situe sa mort rue de la Montagne à 28 ans. Il laisse sa femme et deux enfants dont les prénoms restent à vérifier.'),
+ (960241,10,True,'Chrétien','BREYER','M',('14 APR 1905','Vaudreching'),None,'','BRV1 BRV2 BRV3 BR43 BR41 BR31 BRAD1 FI31 FI24 FI25 BRR14 BRR18','La naissance de Christian Breyer figure au n° 5 de la table de Wallerchen. Le nom de la mère et l’année des deux relevés de mariage concordent. Les mariages de Freyming le relient à Marie Catherine Knoepfly en 1927 puis à Anne Marie Adt en 1936. Son rattachement à la fratrie de Guillaume reste probable.'),
  (960242,None,False,'Marie Catherine','KNOEPFLY','F',('1908',''),None,'','BR43 FI33','Épouse de Chrétien Breyer en 1927. La table semble porter Knœpfley. La graphie de l’index et l’année de naissance restent à contrôler.')
 ])
 unions.extend([
@@ -206,6 +206,23 @@ unions.extend([
  (960073,960241,960242,'24 SEP 1927','Freyming','BR43 FI31 FI33')
 ])
 relations.append((940002,960239,'Époux probable','Épouse probable','BR44 BR45 FI29 FI30 LB1 NL1'))
+# Mariages de Freyming et descendants de Catherine Breyer.
+people.extend([
+ (960280,None,False,'Anne Marie','ADT','F',None,None,'','BR31 BRAD1 BRR14 BRR18','Mariage n° 29 avec Chrétien Breyer le 15 juin 1936 à Freyming. Sa parenté avec Joséphine Marie Adt, épouse de Jean Kupper, reste inconnue.'),
+ (960281,None,False,'Zina','CAVALLINI','F',None,None,'','BR31 BRR3 BRR10 BRR11 BRR15 BRR27 BREI2004','Le journal la nomme Zina lors de l’annonce de son mariage avec Paul puis Dina lors de la sérénade. La table donne Zina. Une homonyme née à Modène en 1915 et morte à Moyeuvre-Grande en 2004 reste à identifier.'),
+ (960282,None,False,'Elfriede Hildegarde','SCHMITT','F',None,('26 FEB 1938','Freyming'),'','BR31 BRR4 BRR12 BRR16 BRE5 BRR7','Première épouse de Philippe Breyer. Son décès n° 14 est inscrit sous Schmitt et sous Breyer.'),
+ (960283,None,False,'Alphonsine Françoise','MARTINE','F',('8 MAR 1920','Petite-Rosselle'),('16 NOV 2011','Grostenquin'),'','BR31 BRR5 BRR13 BRR17 BREI2011 BRR25 BRR26','De Béning au mariage de 1938 avec Philippe. La famille la nomme Françoise Breyer née Martiné dans son faire-part de 2011. La messe était annoncée pour le 19 novembre à Hombourg-Haut, suivie de l’inhumation au cimetière de la Cité des Chênes.'),
+ (960284,960072,True,'Mathilde','RAUSCHENBERGER','F',('27 APR 1929','Freyming'),('29 JUN 2015','Saint-Avold'),'','BRR20 BRR21 BREI2015 BRR28 BRR9 BR41 BR42 BRR32','Naissance n° 87 et décès n° 320. Son faire-part du 30 juin 2015 la nomme Mathilde Schwarz née Rauschenberger. Elle pourrait être l’un des deux enfants que le journal mentionne à la mort d’Aloyse.'),
+ (960285,960072,True,'Paul','RAUSCHENBERGER','M',('3 JAN 1931','Freyming'),('4 APR 2003',FM),'','BRR20 BRR21 BREI2003 BRR29 BRR9 BR41 BR42','Naissance n° 3 et décès n° 102. Le même patronyme et la même commune de naissance que Mathilde orientent vers les enfants d’Aloyse et Catherine.'),
+ (960286,None,False,'Jacques','SCHNEIDER','M',('1911',''),None,'Mineur à Merlebach','BR31 BRR4 BRR19 BRR22 BRR23 BRR24 BRR30 BRR31','Il pourrait s’agir de Jakob Schneider, né le 17 novembre 1911 à Merlebach, n° 174. Il épouse une Catherine Breyer à Freyming le 2 septembre 1935, n° 37. Le relevé du mariage avec le nom d’Aloyse Rauschenberger suggère que la mariée est sa veuve.'),
+])
+unions.extend([
+ (964002,960241,960280,'15 JUN 1936','Freyming','BR31 BRAD1 BRR14 BRR18'),
+ (964003,940004,960281,'29 DEC 1934','Freyming','BR31 BRR3 BRR10 BRR11 BRR15'),
+ (964004,940005,960282,'8 FEB 1936','Freyming','BR31 BRR4 BRR12 BRR16'),
+ (964005,940005,960283,'23 SEP 1938','Freyming','BR31 BRR5 BRR13 BRR17'),
+])
+relations.append((940003,960286,'Époux possible','Épouse possible','BR31 BRR4 BRR19 BRR22 BRR23 BRR24'))
 import siewiller
 people.extend(siewiller.people)
 unions.extend(siewiller.unions)
@@ -227,7 +244,7 @@ relations.extend([
 ])
 
 # Témoignage familial. Les noms d’usage sont indexés en plus des noms de naissance.
-married_names={960260:'BROS',960261:'BON',960268:'LEYDINGER'}
+married_names={960283:'BREYER',960284:'SCHWARZ',960260:'BROS',960261:'BON',960268:'LEYDINGER'}
 people.extend([
  (960259,3,False,'Emmanuel','LEYDINGER','M',None,None,'','FAM2 FAM3 FAM5 LY4 LV1','Frère de Chantal, Patrick, Christiane et Murielle. Avec Carine Reif, son épouse, il a deux enfants, Jonathan et Laura.'),
  (960260,3,False,'Christiane','LEYDINGER','F',None,None,'','FAM2 FAM3 LY4 LV1','Christiane Bros, née Leydinger, est la sœur de Chantal, Patrick, Emmanuel et Murielle. Elle et André ont trois enfants, Céline, Marc et Luc.'),

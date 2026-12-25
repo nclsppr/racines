@@ -120,7 +120,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BR4 | [AD Moselle • Merlebach, table des mariages, Guillaume Breyer, 2 juin 1920, n° 39 · 9 NUM /8E462, vue 222](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) | 3 |
 | BR5 | [AD Moselle • Merlebach, table des mariages, Marie Kupper, 2 juin 1920, n° 39 · 9 NUM /8E462, vue 228](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) | 3 |
 | BR6 | [AD Moselle • Merlebach, table des naissances, Catherine Breyer, 10 janvier 1935, n° 4 · 9 NUM /8E462, vue 350](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/350) | 1 |
-| BR7 | [Insee • Décès de Juliette et Catherine Irène Breyer, relevés par Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-breyer) | 1 |
+| BR7 | [Insee via Acte-Décès • Décès de Philippe Breyer à Boulay-Moselle en 1994, de Catherine à Freyming-Merlebach en 2000, de Juliette et de Catherine Irène](https://www.acte-deces.fr/recherche-deces-famille-breyer) | 1 |
 | BR8 | [Insee • Décès de 1997, fichier texte, entrée BREYER*MARGUERITE YVETTE, Forbach n° 00379](https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/) | 1 |
 | BR9 | [Famille • Tableaux Pieper–Babilon et Thomas–Pieper et montage photographique de Willy, 15 décembre 2014](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) | 4 |
 | LY1 | [AD Moselle • Freyming, table des mariages, Émile Pierre Leydinger, 22 août 1928, n° 50, à gauche · 9 NUM /8E243, vue 295](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) | 6 |
@@ -712,7 +712,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | TE33 | [Geneanet • Édouard Jacobs, Gertrude Altmayer](https://gw.geneanet.org/ejacobs?lang=en&n=altmayer&p=gertrude) | 1 |
 | TE34 | [Geneanet • Édouard Jacobs, Marguerite Sacksteder, née en 1724](https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&oc=5&p=marguerite) | 1 |
 | TE35 | [Geneanet • Édouard Jacobs, Anne Marguerite Sacksteder, née en 1737](https://gw.geneanet.org/ejacobs?lang=en&n=sacksteder&oc=1&p=anne+marguerite) | 1 |
-| BR31 | [AD Moselle • Freyming, mariages de Paul Breyer en 1934, Chrétien Breyer le 15 juin 1936 n° 29 et Philippe Breyer en 1936 et 1938 · 9 NUM /8E243, vue 374](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/374) | 1 |
+| BR31 | [AD Moselle • Freyming, mariages de Catherine, Chrétien, Paul et Philippe Breyer de 1934 à 1938, à droite · 9 NUM /8E243, vue 374](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/374) | 1 |
 | BR32 | [AD Moselle • Freyming, décès de Chrétien Brayer le 4 mars 1919 n° 28 et de Charles Breyer le 10 décembre 1918 n° 141 · 9 NUM /8E243, vue 204](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/204) | 1 |
 | BR33 | [AD Moselle • Freyming, décès de Paul Breyer, 21 décembre 1945, n° 147 · 9 NUM /8E243, vue 505](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/505) | 1 |
 | BR34 | [AD Moselle • Merlebach, naissances Lucas, Marcel en 1947 et Jocelyne en 1949, page de gauche · 9 NUM /8E462, vue 462](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/462) | 0 |
@@ -1659,10 +1659,10 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LY93 | [AD Moselle • Marange-Silvange, table des naissances, 1903 à 1912, vue 143](https://www.archives57.com/ark:/23948/1205488.1898978/dao/0/143) | 0 |
 | LY94 | [AD Moselle • Rombas, table des naissances, 1903 à 1912, vue 349](https://www.archives57.com/ark:/23948/1203849.1899442/dao/0/349) | 0 |
 | LY95 | [AD Moselle • Rombas, table des naissances, 1903 à 1912, vue 350](https://www.archives57.com/ark:/23948/1203849.1899442/dao/0/350) | 0 |
-| LY96 | [AD Moselle • Freyming, table des décès de 1933 à 1942, contrôle des noms Leydinger et Walter · 9 NUM /8E243, vue 383](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/383) | 0 |
-| LY97 | [AD Moselle • Freyming, table des décès de 1933 à 1942, contrôle des noms Leydinger et Walter · 9 NUM /8E243, vue 392](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/392) | 0 |
-| LY98 | [AD Moselle • Freyming, table des décès de 1943 à 1952, contrôle des noms Leydinger et Walter · 9 NUM /8E243, vue 519](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/519) | 0 |
-| LY99 | [AD Moselle • Freyming, table des décès de 1943 à 1952, contrôle des noms Leydinger et Walter · 9 NUM /8E243, vue 533](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/533) | 0 |
+| LY96 | [AD Moselle • Freyming, table des décès de 1933 à 1942, contrôle des noms Leidinger et Leydinger à gauche · 9 NUM /8E243, vue 404](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/404) | 0 |
+| LY97 | [AD Moselle • Freyming, table des décès de 1933 à 1942, Jacques Walter, 28 décembre 1935 n° 107, dernière ligne de gauche · 9 NUM /8E243, vue 412](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/412) | 0 |
+| LY98 | [AD Moselle • Freyming, table des décès de 1943 à 1952, Joseph Leininger, 25 avril 1952 n° 46 · 9 NUM /8E243, vue 519](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/519) | 0 |
+| LY99 | [AD Moselle • Freyming, table des décès de 1943 à 1952, Pierre Walter, 21 février 1947 n° 23 et Victor René Walter, 2 octobre 1952 n° 104 · 9 NUM /8E243, vue 533](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/533) | 0 |
 | LY100 | [AD Moselle • Merlebach, table des décès de 1933 à 1942, contrôle des noms Leydinger et Walter · 9 NUM /8E462, vue 420](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/420) | 0 |
 | LY101 | [AD Moselle • Merlebach, table des décès de 1933 à 1942, contrôle des noms Leydinger et Walter · 9 NUM /8E462, vue 430](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/430) | 0 |
 | LY102 | [AD Moselle • Merlebach, table des décès de 1943 à 1952, contrôle des noms Leydinger et Walter · 9 NUM /8E462, vue 534](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/534) | 0 |
@@ -1708,7 +1708,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BR38 | [AD Moselle • Freyming, naissance de Philippe Breyer, 26 août 1915, n° 115, page droite · 9 NUM /8E243, vue 150](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/150) | 2 |
 | BR39 | [AD Moselle • Freyming, mariage de Jean Heinz, 1ᵉʳ juin 1920, n° 36, page droite · 9 NUM /8E243, vue 189](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/189) | 0 |
 | BR40 | [AD Moselle • Freyming, naissance de Jacques Herbert Heinz le 24 octobre 1921, n° 197 et mention des parents, deuxième ligne à gauche · 9 NUM /8E243, vue 158](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/158) | 0 |
-| BR41 | [AD Moselle • Freyming, mariage de Catherine Breyer, 20 décembre 1928, n° 75, à droite · 9 NUM /8E243, vue 283](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/283) | 0 |
+| BR41 | [AD Moselle • Freyming, mariage de Catherine Breyer, 20 décembre 1928, n° 75, à droite · 9 NUM /8E243, vue 283](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/283) | 2 |
 | BR42 | [AD Moselle • Freyming, mariage d’Aloyse Rauschenberger, 20 décembre 1928, n° 75, à gauche · 9 NUM /8E243, vue 302](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/302) | 0 |
 | BR43 | [AD Moselle • Freyming, mariage de Marie Catherine Knoepfly, 24 septembre 1927, n° 64, en bas à droite · 9 NUM /8E243, vue 292](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/292) | 0 |
 | BR44 | [AD Moselle • Béning-lès-Saint-Avold, mariage n° 2 du 19 février 1925, Joséphine Breyer, en bas à droite · 9 NUM /8E64, vue 91](https://www.archives57.com/ark:/23948/1160546.1897932/dao/0/91) | 0 |
@@ -2022,7 +2022,47 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BGW4 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table alphabétique des naissances de 1869](https://www.landesarchiv-bw.de/plink/?f=5-482250-416) | 0 |
 | BGW5 | [Landesarchiv Baden-Württemberg • Registres paroissiaux et état civil badois à partir de 1870](https://www.landesarchiv-bw.de/de/recherche/rechercheratgeber/57481) | 0 |
 | BHU12 | [Matricula • Berghaupten, registres de la paroisse, de 1810 à 1869](https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-10427/) | 0 |
-| BRAD1 | [AD Moselle • Freyming, table des mariages, Anne Marie Adt le 15 juin 1936 n° 29, Joséphine Marie Adt le 19 avril 1934 n° 20 · 9 NUM /8E243, vue 372](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/372) | 0 |
+| BRAD1 | [AD Moselle • Freyming, en-tête des mariages de 1933 à 1942, Anne Marie Adt le 15 juin 1936 n° 29 et Joséphine Marie Adt le 19 avril 1934 n° 20 · 9 NUM /8E243, vue 372](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/372) | 1 |
+| BRR2 | [AD Moselle • Freyming, début de la table des décès de 1933 à 1942, en-tête à droite · 9 NUM /8E243, vue 394](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/394) | 0 |
+| BRR3 | [AD Moselle • Freyming, mariage de Zina Cavallini, 29 décembre 1934, n° 59, à gauche · 9 NUM /8E243, vue 375](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/375) | 0 |
+| BRR4 | [AD Moselle • Freyming, mariages de Jacques Schneider, 2 septembre 1935, n° 37, et d’Elfriede Hildegarde Schmitt, 8 février 1936, n° 9, à gauche · 9 NUM /8E243, vue 389](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/389) | 0 |
+| BRR5 | [AD Moselle • Freyming, mariage d’Alphonsine Françoise Martine, 23 septembre 1938, n° 66, à droite · 9 NUM /8E243, vue 383](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/383) | 0 |
+| BRR7 | [AD Moselle • Freyming, décès d’Elfriede Hildegarde, 26 février 1938, n° 14, sous Schmitt à droite · 9 NUM /8E243, vue 409](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/409) | 0 |
+| BRR8 | [AD Moselle • Freyming, décès d’Aloyse Rauschenberger, 23 juillet 1933, n° 68, en haut à droite · 9 NUM /8E243, vue 408](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/408) | 2 |
+| BRR9 | [Limédia • Metzer freies Journal, 28 juillet 1933, p. 6 · mort à 28 ans du gendre de la veuve Breyer, rue de la Montagne](https://kiosque.limedia.fr/ark:/79345/dsnvs48p1wdbwwv5/p6) | 2 |
+| BRR10 | [Limédia • Metzer freies Journal, 10 novembre 1934, p. 6 · Paul Breyer, chanteur de l’Union chorale, et Zina Cavallini](https://kiosque.limedia.fr/ark:/79345/dn6p69813lnbg0b1/p6) | 0 |
+| BRR11 | [Limédia • Metzer freies Journal, 3 janvier 1935, p. 8 · la sérénade de noces pour Paul Breyer et Dina Cavallini](https://kiosque.limedia.fr/ark:/79345/dx3bdtb71lxd4cld/p8) | 0 |
+| BRR12 | [Limédia • Metzer freies Journal, 6 mars 1936, p. 7 · mariages de février à Freyming, Philippe Breyer et Elfriede Schmitt](https://kiosque.limedia.fr/ark:/79345/dkwl2233mb838cj8/p7) | 0 |
+| BRR13 | [Limédia • Metzer freies Journal, 15 septembre 1938, p. 6 · annonce du mariage de Philippe Breyer et d’Alphonsine Martine de Béning](https://kiosque.limedia.fr/ark:/79345/dl73bxc7s6lm6lvn/p6) | 0 |
+| BRR14 | [Filae • Freyming, mariage de 1936, Chrétien Breyer né en 1905, mère Trunzler, épouse Anne Marie Adt](https://www.filae.com/search?ln=Breyer&fn=Chr%C3%A9tien&mln=Trunzler&pln=Adt&pfn=Anne+Marie&sy=1936&ey=1936&yf=5) | 2 |
+| BRR15 | [Filae • Mariage de 1934, Paul Breyer né en 1911, mère Trunzler, épouse Zina Cavallini](https://www.filae.com/search?ln=Breyer&fn=Paul&mln=Trunzler&pln=Cavallini&pfn=Zina&sy=1934&ey=1934&yf=5) | 2 |
+| BRR16 | [Filae • Mariage de 1936, Philippe Breyer né en 1915, mère Trunzler, épouse Elfriede Schmitt](https://www.filae.com/search?ln=Breyer&fn=Philippe&mln=Trunzler&pln=Schmitt&pfn=Elfriede&sy=1936&ey=1936&yf=5) | 2 |
+| BRR17 | [Filae • Mariage de 1938, Philippe Breyer né en 1915, mère Trunzler, épouse Alphonsine Martine, deux conjointes](https://www.filae.com/search?ln=Breyer&fn=Philippe&mln=Trunzler&pln=Martine&pfn=Alphonsine&sy=1938&ey=1938&yf=5) | 2 |
+| BRR18 | [Filae • Chrétien Breyer né en 1905, mère Trunzler, recherche du mariage de 1936 avec le nom de sa première épouse Knoepfly](https://www.filae.com/search?ln=Breyer&fn=Chr%C3%A9tien&sy=1936&ey=1936&yf=5&mln=Trunzler&pln=Knoepfly) | 0 |
+| BRR19 | [Limédia • Metzer freies Journal, 19 septembre 1935, p. 6 · bans de Jacques Schneider, mineur de Merlebach, et Catherine Breyer, de Freyming](https://kiosque.limedia.fr/ark:/79345/dj9m66c5qwx4224n/p6) | 0 |
+| BREI1994 | [Insee • Fichier des personnes décédées en 1994, Philippe Breyer, né en 1915, Boulay-Moselle n° 83](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185711/deces-1994.txt) | 0 |
+| BREI2000 | [Insee • Fichier des personnes décédées en 2000, Catherine Breyer, née en 1909, Freyming-Merlebach n° 164](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190504/deces-2000.txt) | 0 |
+| BREI2003 | [Insee • Fichier des personnes décédées en 2003, Paul Rauschenberger, Freyming-Merlebach n° 102](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190755/deces-2003.txt) | 0 |
+| BREI2015 | [Insee • Fichier des personnes décédées en 2015, Mathilde Rauschenberger, Saint-Avold n° 320](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192119/deces-2015.txt) | 0 |
+| BREI2011 | [Insee • Fichier des personnes décédées en 2011, Alphonsine Françoise Martine, Grostenquin n° 14](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191745/deces-2011.txt) | 0 |
+| BREI2004 | [Insee • Fichier des personnes décédées en 2004, Zina Cavallini, Moyeuvre-Grande n° 66](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190852/deces-2004.txt) | 0 |
+| BRR20 | [AD Moselle • Freyming, table des naissances, Mathilde Rauschenberger, 27 avril 1929, n° 87 et Paul Rauschenberger, 3 janvier 1931, n° 3, à gauche · 9 NUM /8E243, vue 265](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/265) | 0 |
+| BRR21 | [Insee via Acte-Décès • Décès de Mathilde et de Paul Rauschenberger, nés à Freyming en 1929 et 1931](https://www.acte-deces.fr/recherche-deces-famille-rauschenberger) | 0 |
+| BRR22 | [Filae • Freyming, mariage de 1935 avec les noms d’Aloyse Rauschenberger et de Catherine Breyer](https://www.filae.com/search?ln=Rauschenberger&fn=Aloyse&pln=Breyer&pfn=Catherine&yf=5&sy=1935&ey=1935) | 0 |
+| BRR23 | [Filae • Mariage en 1935 de Jacques Schneider, né en 1911, et de Catherine Breyer](https://www.filae.com/search?ln=Schneider&fn=Jacques&pln=Breyer&pfn=Catherine&yf=5&sy=1935&ey=1935) | 0 |
+| BRR24 | [Limédia • Metzer freies Journal, 5 octobre 1935, p. 6, mariages de septembre à Freyming](https://kiosque.limedia.fr/ark:/79345/dwj8lgq0dz726c79/p6.item.r=Breyer) | 0 |
+| BRR25 | [Le Républicain lorrain • 18 novembre 2011, avis de décès de Françoise Breyer née Martiné, messe à Hombourg-Haut](https://www.libramemoria.com/defunts/breyer-francoise/9e564ce30e524ed4abe15be52940e215) | 0 |
+| BRR26 | [Insee via Acte-Décès • Alphonsine Françoise Martine, décédée à Grostenquin le 16 novembre 2011](https://www.acte-deces.fr/recherche-deces-famille-martine) | 0 |
+| BRR27 | [Insee via Acte-Décès • À distinguer, Zina Cavallini, morte en Moselle, et Dina Gina Maria Cavallini, morte à Martigues en 2004](https://www.acte-deces.fr/recherche-deces-famille-cavallini) | 0 |
+| BRR28 | [Libra Memoria • Mathilde Rauschenberger, décès en 2015, Saint-Avold et Freyming-Merlebach](https://www.libramemoria.com/defunts/rauschenberger-mathilde/761524a9918e4bfbb989c328d8c861c8) | 0 |
+| BRR29 | [Libra Memoria • Paul Rauschenberger, décès en 2003 à Freyming-Merlebach](https://www.libramemoria.com/defunts/rauschenberger-paul/d70686788a0947feab3478000958e273) | 0 |
+| LF14A | [Annuaire de l’administration • Archives départementales de la Moselle, site de Saint-Julien-lès-Metz](https://lannuaire.service-public.gouv.fr/grand-est/moselle/3783ec06-a130-4cfb-b0e6-98fc814e33a9) | 1 |
+| BRV1 | [AD Moselle • Vaudreching, table des naissances de Wallerchen, Christian Breyer, 14 avril 1905 n° 5, en bas à droite · 9 NUM /8E703, vue 81](https://www.archives57.com/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad57.diffusion%2Fimages%2FTD%2FVAUDRECHING%2F8E703%2FFRAD057_8E703_0081.jpg&HEI=1800&QLT=80&CVT=JPG) | 0 |
+| BRV2 | [Filae • Environs de Bouzonville, Chrétien Breyer né en 1905, mère Trunzler](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Chr%C3%A9tien&sy=1905&ey=1905&yf=5&lon=6.53386&lat=49.29188&gid=3030668&fc=PPL&di=2991627&ri=11071622&pn=Bouzonville%2C+Moselle%2C+Grand+Est%2C+France&pf=2) | 0 |
+| BRV3 | [Commune de Vaudreching • Les noms du village au fil des siècles, Wallerchen en 1871](https://vaudreching.fr/historique-de-vaudreching/) | 0 |
+| BRR30 | [AD Moselle • Merlebach, table des naissances, Jakob Schneider, 17 novembre 1911 n° 174, à droite · 9 NUM /8E462, vue 160](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/160) | 0 |
+| BRR31 | [AD Moselle • Freyming, table des naissances, lettre S, vérification des Schneider en 1911 · 9 NUM /8E243, vue 127](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/127) | 0 |
+| BRR32 | [Le Républicain lorrain • 30 juin 2015, avis de décès de Mathilde Schwarz née Rauschenberger, paroisse Jeanne-d’Arc](https://www.libramemoria.com/defunts/schwarz-mathilde/f7849344b6c04fd594c0ca48ce160b67) | 0 |
 
 ## Pistes annexes
 

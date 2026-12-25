@@ -1,5 +1,6 @@
 let civic='https://www.freyming-merlebach.fr/',forbach='https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html',saar='https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/';
 const requests=[
+ [31,'Saint-Julien-lès-Metz · Archives de la Moselle','Les sept enfants de Marguerite Mohr','Le fonds 1675 W de la médaille de la Famille française pourrait donner les noms des enfants. La liste de 1949 mentionne sept enfants à Freyming.','Archives départementales de la Moselle',S.LF14A.url],
  [30,'Metz · Archives municipales','Emma Louise Marie, le 24 septembre 1926','Naissance sous Walter et Flaus dans la table de Metz. Vérifier le numéro, la filiation et les mentions marginales.','Archives municipales de Metz',S.EMF7.url],
  [29,'Berghaupten · Allemagne','Les naissances de Louise et de Rose Walter','Rechercher Luise en 1905 et Rosa en 1908. Les deux filles pourraient être nées à Berghaupten de Georg Walter et Anna Wußler.','Standesamt Berghaupten',S.BHU10.url],
  [27,'Völklingen · Allemagne','Rose Walter est-elle née à Großrosseln ?','Ancienne piste en Sarre pour la naissance de 1908. Les recherches sur les deux filles orientent d’abord vers Berghaupten.','standesamt@voelklingen.de',S.VK1.url],
@@ -284,6 +285,18 @@ Madame, Monsieur,
 Je souhaite consulter l’acte de naissance n° 1788 d’Emma Louise Marie Walter, née à Metz le 24 septembre 1926, y compris les mentions marginales. La table décennale 9 NUM /8E467/23 donne son nom à la vue 409 et un ajout sous Flaus à la vue 127.
 
 Pourriez-vous m’indiquer où consulter ce registre ou comment obtenir une reproduction à distance de cet acte ? Merci de ne pas engager de frais sans mon accord.
+
+Bien cordialement,
+Nicolas Pieper`);
+data.letters.push(`Objet — Fonds 1675 W, médaille de la Famille française à Freyming en 1949
+
+Madame, Monsieur,
+
+Le Journal officiel du 4 mai 1949, page 198 F. F., mentionne à Freyming Mme Leidinger, née Mohr, mère de sept enfants. Il s’agit vraisemblablement de Marguerite Mohr, épouse de Jean Leydinger ou Leidinger. Leur mariage a eu lieu le 2 janvier 1904 à Sainte-Marie-aux-Chênes.
+
+Le versement 1675 W du service de la médaille de la Famille française conserve-t-il son dossier ? S’il est communicable, serait-il possible d’obtenir la copie du feuillet énumérant les enfants ou de savoir si Émile Pierre Leydinger, époux de Rose Walter, y figure avec sa date et son lieu de naissance ?
+
+Je recherche aussi la référence d’un éventuel fonds pour la distinction reçue en 1938 par Mme Leydinger, née Rose Walter, à Merlebach. Merci de m’indiquer les modalités de consultation et de ne pas engager de frais sans mon accord.
 
 Bien cordialement,
 Nicolas Pieper`);

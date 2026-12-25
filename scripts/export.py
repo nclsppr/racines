@@ -328,9 +328,9 @@ other_children = [
     (940021,10,'Johann','BREYER','M','6 APR 1888','Wadgassen (Sarre)','KG7 KG8 KG15',True,'Second Johann dans la notice n° 4596. La naissance de Karl Johann à Falck en 1903 est distincte.'),
     (940001,10,'Karl Johann','BREYER','M','13 JUN 1903','Falck','BR29 BR30',False,'Déclaré le 19 juin. Le père Christian, mineur, signe.'),
     (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','NL1 BR44 BR45 FI29 LB1 LB2',False,'Naissance n° 70 aux Pays-Bas. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.'),
-    (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','BR37 LB1 FI24 BR41 BR42 FI31',True,'Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer.'),
-    (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24',True,'La table de Freyming confirme la date. La filiation vient du relevé de naissance cité par Luca Breyer.'),
-    (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','BR38 LB1 FI24 MID1',True,'Naissance n° 115 dans la table de Freyming. La filiation reste à contrôler dans l’acte.'),
+    (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','BR37 LB1 FI24 BR41 BR42 FI31 BRR8 BRR9 BRR20 BRR22 BRR23 BREI2000 BR7',True,'Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer.'),
+    (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24 BR31 BRR3 BRR10 BRR11 BRR15',True,'Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer.'),
+    (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','BR38 LB1 FI24 MID1 BR31 BRR4 BRR5 BRR16 BRR17 BR7 BREI1994',True,'Naissance n° 115 dans la table de Freyming. Les deux mariages avec Elfriede Hildegarde Schmitt puis Alphonsine Françoise Martine ressortent avec le nom Trunzler pour sa mère. La filiation reste à contrôler dans les actes.'),
     (940006,13,'Sophie','WALTER','F','19 APR 1913','Merlebach','WUS6 WUS7 FI17 LY66 LY42 LY43 MKP14',True,'Mariage probable avec Louis Rinner en 1932.'),
     (940007,13,'Alfred','WALTER','M','13 JUN 1914','Merlebach','WUS6 FI17 LY66 LY67',True,'Le décès du 10 septembre 1914 au même nom reste à contrôler.'),
     (940008,13,'Anne Marie','WALTER','F','17 JUL 1918','Merlebach','WUS6 WUS8 FI17 LY66 LY68 FI10 FI11 MKP12 MKP13',True,'Mariage probable avec Léon Mank en 1938.'),
@@ -824,6 +824,8 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     if i==940017:event('BAPM','OCT 1698',town,['RM15'])
     if i==940019:event('DEAT','27 JUL 1886',town,['KG13'])
     if i==940020:event('DEAT','5 AUG 1887',town,['KG14'])
+    if i==940003:event('DEAT','24 MAY 2000','Freyming-Merlebach',['BREI2000','BR7','BR37'])
+    if i==940005:event('DEAT','10 DEC 1994','Boulay-Moselle',['BREI1994','BR7','BR38'])
     if i==940009:event('DEAT','7 DEC 2008','Freyming-Merlebach',['WA1','EG8'])
     if i==940010:
         event('DEAT','24 JUL 1962','Freyming',['LY25'])
@@ -843,7 +845,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         raw('2 TYPE married')
         text_line(2,'GIVN',g)
         text_line(2,'SURN',married)
-        cite([{960263:'FAM4',960268:'FAM5'}.get(i,'FAM2')],2)
+        cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)

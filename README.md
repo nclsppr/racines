@@ -48,6 +48,7 @@ Chaque génération renvoie aux sources consultées. Les familles dont le lien r
 - [Les Hewener et Thisse](https://racines.pieper.fr/#thisse) · [Les Pister](https://racines.pieper.fr/#pister) · [Les Pawlak](https://racines.pieper.fr/#pawlak) · [Patrick et Kalidja](https://racines.pieper.fr/#patrick)
 - [Les enfants Kupper](https://racines.pieper.fr/#kupper) · [Julie et Jacques](https://racines.pieper.fr/#julie) · [Les Vachs](https://racines.pieper.fr/#vachs)
 - [Le baptême de Guillaume à Hamborn](https://racines.pieper.fr/#wilhelm) · [Les dossiers du personnel des Houillères](https://racines.pieper.fr/#houilleres)
+- [Christian à Vaudreching](https://racines.pieper.fr/#vaudreching) · [La sérénade de Paul et Zina](https://racines.pieper.fr/#serenade) · [Catherine et ses proches](https://racines.pieper.fr/#rauschenberger) · [Les mariages de Philippe](https://racines.pieper.fr/#philippebreyer) · [Françoise à Hombourg-Haut](https://racines.pieper.fr/#francoisebreyer)
 - [Les parents de Guillaume Breyer](https://racines.pieper.fr/#parentsguillaume) · [Le mineur de Falck en 1903](https://racines.pieper.fr/#karl) · [Les Breijer à Heerlen](https://racines.pieper.fr/#heerlen) · [Les Trunzler de Sarre](https://racines.pieper.fr/#arbresarre) · [Les ancêtres du maître d’école](https://racines.pieper.fr/#arbretrunzler)
 - [Les Leidinger de Falck et Téterchen](https://racines.pieper.fr/#arbrefalck) · [Kieffer ou Leydinger](https://racines.pieper.fr/#kieffer) · [Anne Possert](https://racines.pieper.fr/#possert) · [Le mariage de 1718](https://racines.pieper.fr/#crauser) · [Les Rimelin à Heimsbrunn](https://racines.pieper.fr/#lucerne)
 - [Les naissances autour de Berghaupten](https://racines.pieper.fr/#berghaupten) · [Georg et son parrain en 1869](https://racines.pieper.fr/#georgberghaupten) · [Le mariage de Louise Walter et Jacques Pierre Flaus](https://racines.pieper.fr/#mariagelouise) · [Emma sous deux noms à Metz](https://racines.pieper.fr/#emmametz) · [Robert Jacques](https://racines.pieper.fr/#robertflaus) · [Jacqueline Odile](https://racines.pieper.fr/#jacquelineflaus)
@@ -89,8 +90,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 2017 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1633 personnes, dont 1000 fiches dans l’ascendance et 633 proches, réparties sur 682 familles
+- [Index des 2057 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1640 personnes, dont 1000 fiches dans l’ascendance et 640 proches, réparties sur 686 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
