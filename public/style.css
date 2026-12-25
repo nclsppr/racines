@@ -455,6 +455,9 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .rose-acts{border-collapse:collapse;width:100%;margin:12px 0;font-size:clamp(13px,3.8vw,15px);text-align:left;overflow-wrap:anywhere}
 .rose-acts th,.rose-acts td{border-bottom:1px solid var(--line);vertical-align:middle;padding:8px 3px}
 .rose-acts tbody tr:nth-child(n+2){background:var(--field)}
+.walter-births td:last-child{width:26%}
+.walter-births td a{display:flex;align-items:center;justify-content:center;gap:3px;white-space:nowrap;min-height:44px}
+.walter-births a svg{width:13px;height:13px}
 .rose-acts a{text-align:center;padding:8px 2px}
 .kinzig{max-width:510px;margin:18px auto;color:#edf6ff;background:#0a1b2c;border-radius:8px;padding:12px;break-inside:avoid}
 .kinzig fieldset{display:flex;flex-wrap:wrap;justify-content:center;gap:0 12px;border:0;padding:0 0 4px;margin:0;min-width:0}

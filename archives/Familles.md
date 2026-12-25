@@ -2568,6 +2568,30 @@ Les listes de prisonniers français publiées en 1940 et 1941 ne livrent dans l�
 
 Sources · [EMT9](https://www.filae.com/recherche-genealogique/prisonniers-francais-1939-1945-51.html) · [EMT10](https://www.filae.com/search?ln=Leydinger&spi=3%2F17%2F51&tab=1&sl=3) · [EMT11](https://www.filae.com/search?ln=Leidinger&spi=3%2F17%2F51&tab=1&sl=3) · [EMT12](https://www.filae.com/search?ln=Ledinger&spi=3%2F17%2F51&tab=1&sl=3) · [EMT13](https://www.filae.com/search?ln=Mohr&fn=Emile&spi=3%2F17%2F51&tab=1&sl=3) · [EMT21](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?arko_default_66fa612acbc0d--ficheFocus=&arko_default_66fa612acbc0d--filtreGroupes%5Bmode%5D=simple&arko_default_66fa612acbc0d--filtreGroupes%5Bop%5D=AND&arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bop%5D=AND&arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bq%5D%5B%5D=LEYDINGER&arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bextras%5D%5Bmode%5D=input&arko_default_66fa612acbc0d--from=0&arko_default_66fa612acbc0d--resultSize=25&arko_default_66fa612acbc0d--contenuIds%5B%5D=6832929&arko_default_66fa612acbc0d--modeRestit=arko_default_66fa643d403bd) · [DEF3](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=1016267) · [LY84](https://francearchives.gouv.fr/fr/facomponent/7f541e8c5d9de8105ef2fb15c789e795dca97583)
 
+### Neuf jours avant le mariage
+
+Sur la page de droite de la table des naissances de Sainte-Marie-aux-Chênes, à la huitième ligne, Anne Barbe Mohr est inscrite le 7 juin 1934. La colonne porte le titre « Date des actes ». Trois journaux de juillet précisent qu’il s’agit d’une reconnaissance. Le journal de langue allemande n’en compte qu’une dans la commune au deuxième trimestre. Neuf jours après cet acte, une Anne Barbe Mohr épouse Georges Henri Poirier à Paris. Elle a dix-neuf ans. Son acte de mariage la dit née le 21 décembre 1914 à Sarrebruck et domiciliée, comme sa mère Anne Mohr, à Sainte-Marie-aux-Chênes. Seul le texte de la reconnaissance permettrait de vérifier qu’il s’agit de la même jeune femme et de savoir qui l’a reconnue.
+
+Sources · [MMX1](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/151) · [MMX2](https://kiosque.limedia.fr/ark:/79345/dhvvp2s5m834h2hj/p4.item.r=Mohr) · [MMX3](https://kiosque.limedia.fr/ark:/79345/dxw6s7ccdnrcbv0g/p4.item.r=Mohr) · [MMX4](https://kiosque.limedia.fr/ark:/79345/dmd5v23g0wr301wl/p7.item.r=Mohr) · [MZMPARIS](https://archives.paris.fr/_recherche-images/show/444118/image/321239/19/full/2900,/0/default.jpg) · [MZM2003](https://www.acte-deces.fr/recherche-deces-famille-mohr)
+
+### Deux Marguerite Mohr en 1931
+
+Le 14 février 1931, Le Messin cite à Freyming Marguerite Mohr, épouse de Jean Leidinger, mère de sept enfants. Le 12 août, le même journal cite une Marguerite Mohr à Sainte-Marie-aux-Chênes, là où Jean et Margareta se sont mariés en 1904. Le nom du mari permet de distinguer les deux foyers. La seconde liste donne Pierre Berg et cinq enfants.
+
+Sources · [MMX5](https://kiosque.limedia.fr/ark:/79345/d01dhgft8tll1xjc/p2.item.r=Mohr) · [LMP19](https://kiosque.limedia.fr/ark:/79345/dptc0xv3wj0vgcwh/p6.item.r=Mohr) · [J31F41](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f41.item) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57)
+
+### Les deux mariages de 1828 à Saarwellingen
+
+Un arbre attribue à Pierre Mohr, né à Schwarzenholz le 12 février 1794, un mariage avec Barbe Wolf le 25 janvier 1828 à Saarwellingen. Sa sœur Barbara y aurait épousé Jakob Wilhelm le 10 novembre de la même année. Le relevé de Wolfgang Scherer rattache Barbara à la famille 549.5. Pierre serait mort le 30 avril 1848, dix ans avant la naissance de Jakob Mohr. L’arbre lui donne deux filles, Catherine en 1837 et Marie en 1844. Aucun document consulté ne relie encore la naissance de Jakob à ce foyer.
+
+Sources · [MMX6](https://gw.geneanet.org/cdrevici?lang=en&n=mohr&oc=55&p=jean) · [MMX7](https://gw.geneanet.org/cdrevici?lang=en&n=mohr&oc=52&p=pierre) · [MMX8](https://gw.geneanet.org/cdrevici?lang=en&n=wolf&oc=7&p=barbe) · [MMX9](https://gw.geneanet.org/cdrevici?lang=en&n=mohr&oc=85&p=catherine) · [MMX10](https://gw.geneanet.org/cdrevici?lang=en&n=mohr&oc=53&p=marie) · [MMX11](https://gedbas.genealogy.net/person/show/1221392515) · [MMX12](https://gedbas.genealogy.net/person/show/1401488285) · [MZM549](https://gedbas.genealogy.net/person/show/1181704843) · [MZM1788](https://gedbas.genealogy.net/person/show/1370110817) · [MZM1794](https://gedbas.genealogy.net/person/show/1370106162) · [KBJAKOBR](https://gw.geneanet.org/rfalk1?lang=fr&n=mohr&p=jakob) · [MMX14](https://www.vfh-saarlouis.de/publikationen/unsere-heimat-1992-heft-1/)
+
+### Les Leinenbach en photographies
+
+Vers 1910, un photographe réunit Peter Leinenbach, Margaretha Heckmann et leur famille à Schwarzenholz. Une autre vue montre la maison de Jakob Leinenbach et Maria Magdalena Schweitzer. En 1925, Benedikt Leinenbach et Rosa Pfeifer posent à leur mariage. Ces trois photographies conservées à Saarwellingen donnent un aperçu du village de Jakob Mohr et Anna Weis. Pour retrouver Anna Maria Leinenbach, mère possible d’Anna Weis, une étude de Klaus Mayer parue en 1994 offre une piste. La parenté des personnes photographiées avec elle reste inconnue.
+
+Sources · [MMX20](https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Leinenbach&bild_id=1729) · [MMX21](https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Leinenbach&bild_id=1730) · [MMX22](https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Leinenbach&bild_id=1731) · [MMX13](https://www.vfh-saarlouis.de/publikationen/unsere-heimat-1994-heft-2/) · [SW1](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906/) · [KBJAKOBR](https://gw.geneanet.org/rfalk1?lang=fr&n=mohr&p=jakob)
+
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
 De Suzanne Bonhomme à deux foyers situés vers 1590. En suivant sa mère, on retrouve aussi les meuniers de Ditschwiller.
@@ -4148,9 +4172,9 @@ Sources · [BHU1](https://www.filae.com/search?ln=Walter&mln=Wussler&sy=1900&ey=
 
 ### La mine de Berghaupten
 
-Sur les hauteurs de Berghaupten, un lieu-dit porte encore le nom de Barack. C’est là que se dressaient les baraquements des mineurs. De 1753 à 1923, on a extrait de la houille dans cette partie de la vallée de la Kinzig. À certaines périodes, la mine employait plus de cent ouvriers. On ignore si un membre de la famille Walter y a travaillé.
+Sur les hauteurs de Berghaupten, un lieu-dit porte encore le nom de Barack. C’est là que se dressaient les baraquements des mineurs. De 1753 à 1923, on a extrait de la houille dans cette partie de la vallée de la Kinzig. À certaines périodes, la mine employait plus de cent ouvriers. En 1848 et en 1859, le curé de Berghaupten donne le métier de mineur à Georg Walter, époux de Karolina Biedermann. Les actes ne précisent pas le nom de la mine.
 
-Sources · [BHU8](https://www.berghaupten.de/gemeinde--politik/infos-zur-gemeinde/geschichtliches/kohlebergwerk) · [BHU9](https://bergwerk-berghaupten.de/bergwerk/)
+Sources · [BHU8](https://www.berghaupten.de/gemeinde--politik/infos-zur-gemeinde/geschichtliches/kohlebergwerk) · [BHU9](https://bergwerk-berghaupten.de/bergwerk/) · [GWB8](https://www.landesarchiv-bw.de/plink/?f=5-482249-219) · [GWB13](https://www.landesarchiv-bw.de/plink/?f=5-482250-84)
 
 ### Louise se marie trois mois avant Rose
 
@@ -4499,6 +4523,66 @@ Sources · [HAG3](https://www.landesarchiv-bw.de/plink/?f=5-482249-125) · [HAG4
 Le 2 avril 1844 à trois heures du matin, à Berghaupten, le journalier Karl Brüderle et Maria Anna Zapf ont une fille. Le prêtre la baptise à deux heures de l’après-midi. Sœur aînée de Maria Theresia, elle reçoit le prénom de sa marraine, Franziska Zapf, épouse d’Andreas Wüßler d’Ohlsbach. Son parrain, Josef Brüderle, est charron. La table de l’année mentionne deux Franziska Brüderle. Celle qui naît en janvier et meurt le 16 du même mois est la fille de Maria Anna Brüderle.
 
 Sources · [AWZ33](https://www.landesarchiv-bw.de/plink/?f=5-482249-114) · [AWZ34](https://www.landesarchiv-bw.de/plink/?f=5-482249-118) · [AWZ35](https://www.landesarchiv-bw.de/plink/?f=5-482249-113) · [AWZ36](https://www.landesarchiv-bw.de/plink/?f=5-482249-123) · [AWZ21](https://www.landesarchiv-bw.de/plink/?f=5-482246-161) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209)
+
+### Les six enfants retrouvés d’Anton et de Barbara
+
+Au fil des registres de Berghaupten, les noms du journalier Anton Walter et de Barbara Brüderle apparaissent au moins six fois comme père et mère. Entre Joseph, l’aîné retrouvé, et Theresia, la plus jeune, dix-neuf ans se sont écoulés. Leurs fils Georg et Johann ont tous deux fondé une famille au village. C’est chez Johann que naît en 1869 le Georg dont on cherche encore le lien avec Rose.
+
+Sources · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [HAG1](https://www.landesarchiv-bw.de/plink/?f=5-482246-61) · [GWB1](https://www.landesarchiv-bw.de/plink/?f=5-482246-86) · [GWB3](https://www.landesarchiv-bw.de/plink/?f=5-482246-116) · [GWB6](https://www.landesarchiv-bw.de/plink/?f=5-482246-134) · [BWJ1](https://www.landesarchiv-bw.de/plink/?f=5-482246-163) · [BWJ3](https://www.landesarchiv-bw.de/plink/?f=5-482249-43) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [GWB16](https://www.filae.com/search?ln=Walter&ffn=Anton&fln=Walter&mfn=Barbara&mln=Bruderle&sy=1821&ey=1850&yf=5)
+
+### Franziska en mars, Franziska en juillet
+
+Le répertoire de Berghaupten pour 1829 inscrit deux fois Franziska Walter sur deux lignes qui se suivent. Au n° 11, la petite fille née le 28 mars a pour père Martin Walter. Au n° 22, quatre mois plus tard, le curé nomme Anton Walter et Barbara Brüderle. C’est cette seconde Franziska qui est la sœur de Georg, Xaver et Johann. Une trentaine d’années plus tard, une autre Franziska entre dans la famille. Elle se nomme Späth et épouse un Georg Walter.
+
+Sources · [GWB5](https://www.landesarchiv-bw.de/plink/?f=5-482246-120) · [GWB4](https://www.landesarchiv-bw.de/plink/?f=5-482246-112) · [GWB3](https://www.landesarchiv-bw.de/plink/?f=5-482246-116) · [GWB1](https://www.landesarchiv-bw.de/plink/?f=5-482246-86) · [GWB6](https://www.landesarchiv-bw.de/plink/?f=5-482246-134) · [BWJ1](https://www.landesarchiv-bw.de/plink/?f=5-482246-163) · [BGW3](https://www.landesarchiv-bw.de/plink/?f=5-482250-100)
+
+### Georg, frère de Johann et mineur à 22 ans
+
+Le 27 avril 1848 à dix heures du matin, Georg Walter épouse Karolina Biedermann à Berghaupten. Le prêtre le dit « Bergmann », mineur. Il nomme ses parents, Anton Walter et Barbara Brüderle, et précise qu’il est né le 16 février 1826. Au n° 7 de cette année, l’acte de naissance reprend les mêmes noms. Le marié est bien le frère aîné de Johann. Leur frère Josef est mort quatre ans plus tôt à la mine de Hagenbach. On ignore dans quelle mine travaillait Georg.
+
+Sources · [GWB8](https://www.landesarchiv-bw.de/plink/?f=5-482249-219) · [GWB9](https://www.landesarchiv-bw.de/plink/?f=5-482249-222) · [GWB1](https://www.landesarchiv-bw.de/plink/?f=5-482246-86) · [GWB2](https://www.landesarchiv-bw.de/plink/?f=5-482246-93) · [GWB17](https://www.filae.com/search?ln=Walter&fn=Georg&ffn=Anton&fln=Walter&mfn=Barbara&mln=Bruderle&pln=Biedermann&pfn=Karolina&sy=1844&ey=1870&yf=5) · [HAG3](https://www.landesarchiv-bw.de/plink/?f=5-482249-125) · [BWJ1](https://www.landesarchiv-bw.de/plink/?f=5-482246-163)
+
+### Luise Wilhelmine change de nom dans la marge
+
+Le 27 novembre 1847 à onze heures du soir, Karolina Biedermann met au monde une fille à Berghaupten. Le curé la baptise le lendemain sous les prénoms de Luise Wilhelmine. Le nom qu’il inscrit dans la marge est d’abord Biedermann. Plus bas, sur la même marge, il ajoute le mariage de Georg Walter et Karolina Biedermann. L’enfant y apparaît désormais comme Luise Wilhelmine Walter. Les parents se sont mariés cinq mois jour pour jour après sa naissance.
+
+Sources · [GWB12](https://www.landesarchiv-bw.de/plink/?f=5-482249-187) · [GWB8](https://www.landesarchiv-bw.de/plink/?f=5-482249-219) · [GWB9](https://www.landesarchiv-bw.de/plink/?f=5-482249-222) · [GWB18](https://www.filae.com/search?ln=Walter&ffn=Georg&fln=Walter&mfn=Karolina&mln=Biedermann&sy=1844&ey=1898&yf=5)
+
+### Deux Georg Walter le même jour
+
+Le 31 janvier 1859 au matin, à Berghaupten, Georg Walter, fils de Martin, épouse Franziska Späth. Le soir, à six heures et demie, naît Euphrosina Walter. Son père aussi s’appelle Georg. Mais c’est le mineur marié à Karolina Biedermann depuis 1848, fils d’Anton. Le lendemain, le prêtre baptise Euphrosina. Dix ans plus tard, quand Johann donne le prénom de Georg à son fils, le registre cite comme parrain un cultivateur du même nom. Le lien du parrain avec l’enfant n’est pas précisé.
+
+Sources · [GWB13](https://www.landesarchiv-bw.de/plink/?f=5-482250-84) · [GWB14](https://www.landesarchiv-bw.de/plink/?f=5-482250-97) · [BGW3](https://www.landesarchiv-bw.de/plink/?f=5-482250-100) · [GWB8](https://www.landesarchiv-bw.de/plink/?f=5-482249-219) · [GWB18](https://www.filae.com/search?ln=Walter&ffn=Georg&fln=Walter&mfn=Karolina&mln=Biedermann&sy=1844&ey=1898&yf=5) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405)
+
+### Cent marks pour la mémoire de Karolina
+
+Le 23 avril 1884, le bulletin de l’archevêché de Fribourg publie les dons aux paroisses. À la page 253, l’entrée 354 signale que Georg Walter a donné cent marks à Berghaupten pour une messe à la mémoire de sa femme Karolina, née Biedermann, et pour lui-même après sa mort. Le mariage de 1848 permet de retrouver Karolina parmi deux petites filles du même nom nées en 1824. C’est celle du 8 septembre, fille de Martin, baptisée le lendemain. L’autre est née le 11 août. Le bulletin ne donne pas la date de décès de Karolina.
+
+Sources · [GWB15](https://www.kirchenrecht-ebfr.de/kabl/7635.pdf#page=13) · [GWB8](https://www.landesarchiv-bw.de/plink/?f=5-482249-219) · [GWB10](https://www.landesarchiv-bw.de/plink/?f=5-482246-76) · [GWB11](https://www.landesarchiv-bw.de/plink/?f=5-482246-75)
+
+### Magdalena, la sœur d’Andreas
+
+Le 13 août 1827 à Gengenbach, Johann Paul Braun, 23 ans, épouse Magdalena Wüßler. Le prêtre lui donne 18 ans et la dit fille de Benedikt Wüßler, cultivateur à Schwärzenbach, et de la défunte Maria Anna Späth. Quatre ans plus tard, le registre donne ces mêmes parents à Andreas Wüßler. Parmi les témoins de Magdalena figure Jakob Wüßler, lui aussi cultivateur à Schwärzenbach. Son lien de parenté avec la mariée reste à établir.
+
+Sources · [AWZ37](https://www.landesarchiv-bw.de/plink/?f=5-482258-206) · [AWZ38](https://www.landesarchiv-bw.de/plink/?f=5-482258-209) · [AWZ39](https://www.landesarchiv-bw.de/plink/?f=5-482258-211) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BGE22](https://www.landesarchiv-bw.de/plink/?f=5-482259-259)
+
+### Trois baptêmes avec le même parrain
+
+Le 6 septembre 1813, Benedikt Wüßler, cultivateur à Schwärzenbach, est le parrain de Theres Armbruster. L’année suivante, le 8 septembre, il accompagne Magnus au baptême. Le 13 août 1815, c’est au tour de Bernhard. Tous trois sont les enfants d’Andreas Armbruster et de Magdalena Brüderle. Ce foyer est distinct de celui de Johannes Armbruster et de Christina, les parents de la jeune femme qu’Andreas Wüßler épousera en 1831.
+
+Sources · [AWZ40](https://www.landesarchiv-bw.de/plink/?f=5-482256-124) · [AWZ41](https://www.landesarchiv-bw.de/plink/?f=5-482256-148) · [AWZ42](https://www.landesarchiv-bw.de/plink/?f=5-482256-168) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BGE22](https://www.landesarchiv-bw.de/plink/?f=5-482259-259)
+
+### Deux A. Maria Armbruster de Mittelbach
+
+En 1831, à Gengenbach, A. Maria Armbruster, 22 ans, fille de Johannes, épouse Andreas Wüßler. Parmi les témoins figure Georg Wüßler, cultivateur à Mittelbach. Le 14 janvier 1839, une autre A. Maria Armbruster, âgée de 24 ans, se marie dans la même paroisse. Elle est elle aussi fille de Johannes, cultivateur à Mittelbach. L’espace réservé au nom de la mère est resté vide. Cette fois les témoins sont Andreas Wüßler de Schwärzenbach et Georg Wüßler de Mittelbach. Ces noms suggèrent des liens entre les familles sans préciser la parenté des deux jeunes femmes.
+
+Sources · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [AWZ43](https://www.landesarchiv-bw.de/plink/?f=5-482258-357) · [AWZ44](https://www.landesarchiv-bw.de/plink/?f=5-482258-370) · [AWZ45](https://www.landesarchiv-bw.de/plink/?f=5-482258-371)
+
+### Deux dossiers de Schwärzenbach à un an d’intervalle
+
+À Fribourg, les archives du tribunal de Gengenbach conservent un dossier de succession ouvert en 1870 pour Andreas Wussler à Schwärzenbach. L’année suivante, une transmission de biens est enregistrée au nom de Maria Anna Wussler du même hameau. Les prénoms et le lieu concordent avec ceux du couple rencontré en 1831. L’inventaire ne dit pas si Maria Anna est la veuve d’Andreas. Les actes conservés dans ces deux dossiers pourraient préciser les noms des héritiers.
+
+Sources · [AWZ46](https://www.landesarchiv-bw.de/plink/?f=5-482209) · [AWZ47](https://www.landesarchiv-bw.de/plink/?f=5-482289) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BAW15](https://www.landesarchiv-bw.de/plink/?f=5-482261-131)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 

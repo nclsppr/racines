@@ -4,6 +4,8 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## Les familles
 
+[Les parents de Lucien, génération par génération](archives/Lucien-Leydinger.md) · [Les six enfants d’Anton et Barbara](https://racines.pieper.fr/#enfantsanton) · [Les deux Georg du 31 janvier 1859](https://racines.pieper.fr/#deuxgeorg)
+
 [Gérard, Chantal et leurs quatre enfants](https://racines.pieper.fr/#livret) · [Le mariage de 1979](https://racines.pieper.fr/#nocespieper)
 
 [De Falck à Beauraing](https://racines.pieper.fr/#beauraing) · [Deux frères et deux sœurs](https://racines.pieper.fr/#winenne) · [Les six générations de la branche Bartiaux](https://racines.pieper.fr/#bartiaux)
@@ -139,7 +141,7 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 4216 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 4262 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2962 personnes, dont 1366 fiches dans l’ascendance et 1596 proches, réparties sur 1186 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)

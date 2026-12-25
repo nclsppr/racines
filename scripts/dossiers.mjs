@@ -16,7 +16,8 @@ const renvois = read('branches.js').split('\n').map(l=>l.trim())
   .filter(l=>l.startsWith('${key===') && l.includes('dossierLink('));
 assert.equal(new Set(renvois).size,renvois.length,'Renvoi en double dans les dossiers');
 for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',franziska1844:'AWZ33',
-    ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
+    enfantsanton:'GWB6',georgmineur:'GWB8',deuxgeorg:'GWB13',karolinabiedermann:'GWB15',magdalenawussler:'AWZ37',
+    reconnaissancemohr:'MMX1',photosleinenbach:'MMX20',ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
   const [key,i]=passagesDirects[alias];
   assert(dossiers[key].sections[i][2].includes(ref),alias);
   assert(dossiers[key].paths.some(([,rows])=>rows.some(([n])=>n===i)),alias);

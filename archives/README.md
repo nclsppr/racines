@@ -2,6 +2,7 @@
 
 ## Parcourir les documents
 
+- [Lucien, Rose et Émile, les filiations et les actes à comparer](Lucien-Leydinger.md)
 - [Documents de famille](fonds/Famille/README.md) · [Galerie des 23 tirages](fonds/Famille/Photographies.md) · [Extraits des deux actes d’état civil](fonds/Famille/Filiation.pdf)
 - [Inventaire des 886 fichiers](fonds/Inventaire.csv) · [Guide des dossiers et des relevés](fonds/README.md)
 - [Familles et récits du site](Familles.md) · [Breyer](Breyer.md) · [Sarre](Sarre.json) · [Brandebourg](Brandebourg.json)

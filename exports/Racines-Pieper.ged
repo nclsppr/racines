@@ -55778,10 +55778,15 @@
 2 NOTE Domicile déclaré au mariage à Paris.
 1 FAMC @F966118@
 1 FAMS @F966119@
-1 NOTE La mariée réside à Paris en 1934 et reste domiciliée en Moselle. Sa mère Anne consent par acte authentique. L’acte ne nomme pas le père. Décès parisien n° 2364.
+1 NOTE À Sainte-Marie-aux-Chênes, une reconnaissance porte le nom d’Anne Barbe Mohr le 7 juin 1934, neuf jours avant ce mariage. L’identité de la personne reconnue reste à vérifier. La mariée réside à Paris en 1934 et reste domicili
+2 CONC ée en Moselle. Sa mère Anne consent par acte authentique. L’acte ne nomme pas le père. Décès parisien n° 2364.
 1 SOUR @SMZMPARIS@
 1 SOUR @SEG10@
 1 SOUR @SMZM2003@
+1 SOUR @SMMX1@
+1 SOUR @SMMX2@
+1 SOUR @SMMX3@
+1 SOUR @SMMX4@
 0 @I966050@ INDI
 1 NAME Georges Henri /POIRIER/
 2 GIVN Georges Henri
@@ -85895,4 +85900,142 @@
 0 @SVRN2@ SOUR
 1 TITL Ville de Freyming-Merlebach • Verronnais, Freyming en 1844 (PDF)
 1 NOTE https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_frey_1844.pdf
+0 @SAWZ37@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, 13 août 1827, mariage n° 24, p. 11, Johann Paul Braun et Magdalena Wüßler, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-206
+0 @SAWZ38@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, table des mariages de 1827, Braun Joh. Paul, p. 11, à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-209
+0 @SAWZ39@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, table des mariages de 1827, Wüßler Magdalena, p. 11, en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-211
+0 @SAWZ40@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, 6 septembre 1813, baptême de Theres Armbruster, n° 110, p. 29 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-124
+0 @SAWZ41@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, 8 septembre 1814, baptême de Magnus Armbruster, n° 103, p. 26 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-148
+0 @SAWZ42@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, 13 août 1815, baptême de Bernhard Armbruster, n° 107, p. 21 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-168
+0 @SAWZ43@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, 14 janvier 1839, mariage n° 4, p. 130–131, A. Maria Armbruster, du bas à gauche au haut de la page de droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-357
+0 @SAWZ44@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, table des mariages de 1839, A. Maria Armbruster, p. 130, en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-370
+0 @SAWZ45@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, table des mariages de 1839, colonne S, Jakob, p. 130, en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-371
+0 @SAWZ46@ SOUR
+1 TITL Staatsarchiv Freiburg • B 20/1 n° 8121, Amtsgericht Gengenbach, succession d’Andreas Wussler, Schwärzenbach, 1870
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482209
+0 @SAWZ47@ SOUR
+1 TITL Staatsarchiv Freiburg • B 20/1 n° 8133, Amtsgericht Gengenbach, transmission de biens de Maria Anna Wussler, Schwärzenbach, 1871–1872
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482289
+0 @SMMX1@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des actes de naissance de 1933 à 1942, Mohr Anne Barbe, 7 juin 1934, à droite, huitième ligne · 9 NUM /8E612, vue 151
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/151
+0 @SMMX2@ SOUR
+1 TITL Le Messin, 14 juillet 1934, p. 4 • Sainte-Marie-aux-Chênes, état civil du mois de juin, reconnaissance de Mohr Anne-Barbe
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dhvvp2s5m834h2hj/p4.item.r=Mohr
+0 @SMMX3@ SOUR
+1 TITL Metzer freies Journal, 18 juillet 1934, p. 4 • Sainte-Marie-aux-Chênes, « Standesamt vom Monat Juni », une seule reconnaissance au deuxième trimestre de 1934
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dxw6s7ccdnrcbv0g/p4.item.r=Mohr
+0 @SMMX4@ SOUR
+1 TITL Le Lorrain, 21 juillet 1934, p. 7 • Sainte-Marie-aux-Chênes, « Reconnaissance », Mohr Anne-Barbe, après les décès de juin
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dmd5v23g0wr301wl/p7.item.r=Mohr
+0 @SMMX5@ SOUR
+1 TITL Le Messin, 12 août 1931, p. 2 • Autre Marguerite Mohr à Sainte-Marie-aux-Chênes, épouse de Pierre Berg, cinq enfants
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d01dhgft8tll1xjc/p2.item.r=Mohr
+0 @SMMX6@ SOUR
+1 TITL Geneanet • cdrevici, Jean Mohr, 1765–1827, et Suzanne Weisgerber, leurs enfants à Schwarzenholz
+1 NOTE https://gw.geneanet.org/cdrevici?lang=en&n=mohr&oc=55&p=jean
+0 @SMMX7@ SOUR
+1 TITL Geneanet • cdrevici, Pierre Mohr, du 12 février 1794 au 30 avril 1848, mariage en 1828 à Saarwellingen avec Barbe Wolf
+1 NOTE https://gw.geneanet.org/cdrevici?lang=en&n=mohr&oc=52&p=pierre
+0 @SMMX8@ SOUR
+1 TITL Geneanet • cdrevici, Barbe Wolf, du 1ᵉʳ octobre 1807 au 7 septembre 1884, épouse de Pierre Mohr
+1 NOTE https://gw.geneanet.org/cdrevici?lang=en&n=wolf&oc=7&p=barbe
+0 @SMMX9@ SOUR
+1 TITL Geneanet • cdrevici, Catherine Mohr, du 15 juillet 1837 au 4 mai 1896 à Schwarzenholz
+1 NOTE https://gw.geneanet.org/cdrevici?lang=en&n=mohr&oc=85&p=catherine
+0 @SMMX10@ SOUR
+1 TITL Geneanet • cdrevici, Marie Mohr, du 4 août 1844 à Schwarzenholz au 25 février 1894 à Saarwellingen
+1 NOTE https://gw.geneanet.org/cdrevici?lang=en&n=mohr&oc=53&p=marie
+0 @SMMX11@ SOUR
+1 TITL GEDBAS • Wolfgang Scherer, Barbara Mohr, fille de Johann Mohr et de Susanna Weisgerber, références B038a/549.5 et B003a/1006
+1 NOTE https://gedbas.genealogy.net/person/show/1221392515
+0 @SMMX12@ SOUR
+1 TITL GEDBAS • M. Broßmann, Barbara Mohr et Jakob Wilhelm, mariage du 10 novembre 1828 à Saarwellingen
+1 NOTE https://gedbas.genealogy.net/person/show/1401488285
+0 @SMMX13@ SOUR
+1 TITL Unsere Heimat, 2/1994, p. 69–72 • Klaus Mayer, « Leinenbach – eine alte Schwarzenholzer Familie », notice bibliographique
+1 NOTE https://www.vfh-saarlouis.de/publikationen/unsere-heimat-1994-heft-2/
+0 @SMMX14@ SOUR
+1 TITL Unsere Heimat, 1/1992, p. 1–8 • Klaus Mayer, « Die Weisgerber aus Schwarzenholz », notice bibliographique
+1 NOTE https://www.vfh-saarlouis.de/publikationen/unsere-heimat-1992-heft-1/
+0 @SMMX20@ SOUR
+1 TITL Commune de Saarwellingen • Archives photographiques, Schwarzenholz, famille de Peter Leinenbach et Margaretha Heckmann vers 1910, 006299_SHZ
+1 NOTE https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Leinenbach&bild_id=1729
+0 @SMMX21@ SOUR
+1 TITL Commune de Saarwellingen • Archives photographiques, maison de Jakob Leinenbach et de Maria Magdalena Schweitzer vers 1910, 006300_SHZ
+1 NOTE https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Leinenbach&bild_id=1730
+0 @SMMX22@ SOUR
+1 TITL Commune de Saarwellingen • Archives photographiques, mariage de Benedikt Leinenbach et de Rosa Pfeifer le 11 novembre 1925, 006301_SHZ
+1 NOTE https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Leinenbach&bild_id=1731
+0 @SGWB1@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Georg Walter, 16 février 1826, n° 7, p. 2, à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-86
+0 @SGWB2@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, index des naissances de 1826, Georg Walter n° 7
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-93
+0 @SGWB3@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Franziska Walter en juillet 1829, fille d’Anton et de Barbara, n° 22, à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-116
+0 @SGWB4@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Franziska Walter le 28 mars 1829, fille de Martin et de Marianna, n° 11, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-112
+0 @SGWB5@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, index des naissances de 1829, les deux Franziska Walter, n° 11 et 22, à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-120
+0 @SGWB6@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Xaver Walter le 8 septembre 1833, n° 16, à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-134
+0 @SGWB7@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, index des naissances de 1833, Xaver Walter n° 16, à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-137
+0 @SGWB8@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, mariage de Georg Walter et Karolina Biedermann, 27 avril 1848, n° 3 p. 39, en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-219
+0 @SGWB9@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table des mariages de 1848, dernière ligne, Walter Georg, n° 3 p. 39
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-222
+0 @SGWB10@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance le 8 septembre 1824 et baptême le lendemain de Karolina Biedermann, n° 31, p. 8, à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-76
+0 @SGWB11@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, l’autre Carolina Biedermann, née le 11 août 1824, n° 26, p. 7, à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-75
+0 @SGWB12@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, Luise Wilhelmine Biedermann, naissance du 27 novembre 1847, n° 33, p. 258, avec mention en marge du mariage de ses parents
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-187
+0 @SGWB13@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, Euphrosina Walter, née le 31 janvier 1859, baptisée le 1ᵉʳ février, n° 6, p. 412, en bas à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-84
+0 @SGWB14@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table de 1859, naissances, Walter Euphrosina, p. 412, à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-97
+0 @SGWB15@ SOUR
+1 TITL Archevêché de Fribourg • Anzeigeblatt für die Erzdiöcese Freiburg, n° 6 du 23 avril 1884, p. 253, n° 354, fondation de Georg Walter à Berghaupten pour Karolina née Biedermann
+1 NOTE https://www.kirchenrecht-ebfr.de/kabl/7635.pdf#page=13
+0 @SGWB16@ SOUR
+1 TITL Filae • Enfants d’Anton Walter et de Barbara Brüderle dans les registres du pays de Bade, 1821–1850
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Anton&fln=Walter&mfn=Barbara&mln=Bruderle&sy=1821&ey=1850&yf=5
+0 @SGWB17@ SOUR
+1 TITL Filae • Le mariage de Georg Walter né en 1826, fils d’Anton et de Barbara, avec Karolina Biedermann
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Georg&ffn=Anton&fln=Walter&mfn=Barbara&mln=Bruderle&pln=Biedermann&pfn=Karolina&sy=1844&ey=1870&yf=5
+0 @SGWB18@ SOUR
+1 TITL Filae • Baptêmes de Luise Wilhelmine et Euphrosina, père Georg Walter et mère Karolina Biedermann
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Georg&fln=Walter&mfn=Karolina&mln=Biedermann&sy=1844&ey=1898&yf=5
 0 TRLR
