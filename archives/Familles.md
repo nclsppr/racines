@@ -400,6 +400,48 @@ Ces deux actes établissent le couple et ses deux filiations. Aucun ne donne la 
 
 Sources · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md) · [L3](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=liliane+marguerite) · [L4](https://gw.geneanet.org/jetienne?lang=en&n=crouvoizier&p=liliane+marguerite) · [L5](https://gw.geneanet.org/karanat57?lang=en&n=crouvoisier&p=liliane+marguerite)
 
+### Le charron de Moncourt et les deux Masson
+
+Le 31 mai 1695, le curé de Moncourt marie Charles Bagard et Barbe. Le bord droit de la reproduction est coupé, mais les noms des quatre parents se lisent encore. Charles, charron, est fils d’Antoine Bagard et de Jeanne Masson, du village de Serres. Barbe est fille de feu Louis Boubelle et de Marguerite Masson. Rien ici ne dit si les deux mères sont parentes. Le 5 février 1743, Charles meurt à 72 ans. Le 13 octobre 1750, c’est au tour de Barbe Boubel, âgée de 75 ans. Le curé rapporte dans les deux cas l’inhumation le lendemain, sans nommer le conjoint. Pour rattacher le couple à Liliane, il reste notamment à vérifier que Christine Bagard, qui épouse Gaspard Louis à Moncourt en 1728 selon Michel Dalloz, est bien leur fille.
+
+Sources · [LRAL1](https://www.geneanet.org/archives/actes/actesenligne/3244560) · [LRAL2](https://www.geneanet.org/archives/actes/actesenligne/3244561) · [LRAL6](https://www.geneanet.org/archives/actes/actesenligne/3244562) · [LRTE10](https://gw.geneanet.org/midal?lang=en&n=louis&p=gaspar+gaspard) · [LRTE11](https://gw.geneanet.org/midal?lang=en&n=bagard&p=charles)
+
+### Une ligne presque effacée à Serres
+
+Le village indiqué à Moncourt donne une piste trente-sept ans plus tôt. À Serres, la ligne du 10 novembre 1658 est très pâle. L’index y identifie Antoine Bagard et Jeanne Masson. Le 20 avril 1702, à Crévic, Marie Bagard se fiance avec Louis Removille. Le texte la dit fille d’Antoine Bagard et de défunte Jeanne Masson. Les noms concordent, mais le lien avec Charles reste à établir. Quant au meunier Antoine Bagard qui meurt à Vincey en 1711, le curé cite ses gendres, sans nommer Charles ni Jeanne. Cette date reste hors de la fiche de décès.
+
+Sources · [LRAL1](https://www.geneanet.org/archives/actes/actesenligne/3244560) · [LRAL3](https://www.geneanet.org/archives/actes/actesenligne/3244574) · [LRAL5](https://www.geneanet.org/archives/actes/actesenligne/3244572) · [LRAL4](https://www.geneanet.org/archives/actes/actesenligne/3244577)
+
+### Deux Joseph Robert à Juvelize
+
+Le premier Joseph, né à Marsal en 1770, serait le fils de Sébastien Robert et de Barbe Harman. Les arbres le disent dragon en 1803, quand il épouse Élisabeth Kalpe à Juvelize. Son fils Joseph y naîtrait en 1805 et épouserait Luce Humbert en 1836. Pour les distinguer, Michel Dalloz renvoie aux pages 466 et 503 du registre 9 NUM /358EC1. Le second mariage avec Jeanne Massey en 1824 est attribué au père. Ces renvois restent à contrôler sur les originaux.
+
+Sources · [LRTC50](https://gw.geneanet.org/midal?lang=en&n=robert&oc=1&p=joseph) · [LRTB51](https://gw.geneanet.org/straussjeanloui?lang=en&n=robert&oc=1&p=joseph&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) · [LRTD5](https://gw.geneanet.org/midal?lang=en&n=robert&p=joseph) · [LRTD3](https://gw.geneanet.org/midal?lang=en&n=robert&p=sebastien+grandpre) · [LRTE7](https://gw.geneanet.org/lorrainsdubanat?lang=en&n=robert&p=sebastien&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on)
+
+### Kalpe, Calpe ou Kalb ?
+
+Les arbres donnent à Élisabeth les mêmes parents sous deux graphies, Jean Kalpe ou Calps et Jeanne Louis. Dalloz renvoie à leur mariage à Lezey le 6 mai 1760. Pour la génération précédente, Oswald et Dalloz citent la même page du registre de Guéblange-lès-Dieuze et les mêmes témoins au mariage du charpentier Sébastien Calpe avec Marguerite Masson en 1720. La piste de Wolfurt en Autriche demande encore de relier le fils de Melchior et de Marie Koebin au charpentier installé en Lorraine.
+
+Sources · [LRTD1](https://gw.geneanet.org/midal?lang=en&n=calpe&p=marie+elizabeth+elisabeth) · [LRTD18](https://gw.geneanet.org/straussjeanloui?lang=en&n=calps&p=elisabeth&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) · [LRTE8](https://gw.geneanet.org/midal?lang=en&n=kalpe&p=jean) · [LRTE9](https://gw.geneanet.org/midal?lang=en&n=calpe&p=sebastien+sebastianus) · [LRTH1](https://gw.geneanet.org/goswald1?lang=en&n=calpe&p=sebastien) · [LRTD17](https://gw.geneanet.org/midal?lang=en&n=calpe&p=marie+elizabeth+elisabeth&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on)
+
+### Le vigneron et la domestique
+
+Le 20 janvier 1836 à Moncourt, le vigneron Jean Baptiste Guépratte épouse Marguerite Boileau. Michel Dalloz les situe tous deux à Emberménil et cite la page 572 du registre de Moncourt. Les tableaux leur donnent pour parents Claude Guépratte et Marie Martin d’un côté, Nicolas Boileau et Marguerite Vogin de l’autre. À Arnaville, on retrouve bien le mariage de Claude et de Marie le 18 novembre 1783. La table ne nomme aucun enfant. Il reste à vérifier la naissance de Jean Baptiste en 1804 à Bathelémont, registre 5 Mi 49/R 7, page 54.
+
+Sources · [LRTC40](https://gw.geneanet.org/midal?lang=en&n=guepratte&p=jean+baptiste) · [LRTC30](https://gw.geneanet.org/midal?lang=en&n=boileau&p=marguerite) · [LRTB31](https://gw.geneanet.org/lorrainsdubanat?lang=en&n=boileau&oc=1&p=marguerite&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) · [LRTB32](https://gw.geneanet.org/ggg?lang=en&n=boileau&p=marguerite&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) · [LRTB41](https://gw.geneanet.org/ggg?lang=en&n=guepratte&oc=3&p=jean+baptiste&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) · [LRM681](https://www.geneanet.org/releves-collaboratifs/view/83251/681)
+
+### Deux Guépratte à la même noce
+
+À Ancy-sur-Moselle, les deux époux de 1754 portent le même nom. Christophe Étienne serait né à Arnaville, Anne Claudine à Ancy. Le relevé date le mariage du 26 novembre, dix jours après la date de l’arbre de Guillaume Guépratte. Il nomme Dominique Guépratte et Françoise Lamarque pour parents de l’époux. À Arnaville, le 17 novembre 1727, la mariée s’appelle Françoise Lamare. Le baptême du fils en août 1728 permettrait de contrôler la lecture.
+
+Sources · [LRM756](https://www.geneanet.org/releves-collaboratifs/view/110988/756) · [LRTB41](https://gw.geneanet.org/ggg?lang=en&n=guepratte&oc=3&p=jean+baptiste&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) · [LRM284](https://www.geneanet.org/releves-collaboratifs/view/83251/284)
+
+### Les parents de Barbe Folliot
+
+Pour Anne Claudine, le relevé de 1754 nomme Gabriel Guépratte et Françoise Lemoine. Leur mariage de 1724 cite les deux couples de parents. Les relevés de 1689 et 1690 mentionnent à leur tour Gabriel, né en 1700, et Françoise, née en 1705. Pour Georges Guépratte, père de Gabriel, la naissance estimée vers 1664 donnerait environ quinze ans à sa mère Jeanne Ditte. Il reste à retrouver le baptême de Georges. Les sources divergent aussi sur les parents de sa femme. Le relevé de 1689 donne pour parents de Barbe Folliot Dominique et Barbe Jenot. Guillaume Guépratte propose Denis Folliot et Nicole Broche. La première lecture est retenue à titre provisoire, en attendant de relire la page 104.
+
+Sources · [LRM756](https://www.geneanet.org/releves-collaboratifs/view/110988/756) · [LRM472](https://www.geneanet.org/releves-collaboratifs/view/110988/472) · [LRM172](https://www.geneanet.org/releves-collaboratifs/view/110988/172) · [LRM184](https://www.geneanet.org/releves-collaboratifs/view/110988/184) · [LRTB41](https://gw.geneanet.org/ggg?lang=en&n=guepratte&oc=3&p=jean+baptiste&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on)
+
 ## [Les enfants Crouvoisier et Robert](https://racines.pieper.fr/#crouvoisier)
 
 À Juvelize, les actes distinguent plusieurs familles du même nom.
@@ -862,6 +904,24 @@ Le cloutier Bernard Muller, né en 1820, aurait épousé Marguerite Printz à Sa
 
 Sources · [PMH17](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=3&p=bernard) · [PMH18](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&p=bernard) · [PMH19](https://gw.geneanet.org/ejacobs?lang=fr&n=printz&oc=2&p=marguerite) · [PMH20](https://gw.geneanet.org/lionelp78?lang=fr&n=printz&p=marguerite) · [PMH50](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=1&p=bernard) · [PMH63](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=109&p=marguerite) · [PMH64](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=4&p=bernard) · [PMH65](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=111&p=pierre) · [PMH66](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=49&p=anne) · [PMH67](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=187&p=jean) · [PMH68](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=34&p=marie+anne) · [PMH69](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&p=henry) · [PMH70](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=81&p=marie) · [PMH71](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=110&p=marguerite) · [PMH72](https://gw.geneanet.org/ejacobs?lang=fr&n=muller&oc=82&p=marie)
 
+### De Pierre Louis à Philipp Luy
+
+Quand Marie Louis épouse Jean Kieffer à Hestroff en 1796, sa mère Anne Gelminger est déjà morte selon les arbres. Son père Pierre, couvreur de paille, aurait été baptisé le 10 février 1733 à Kerprich, aujourd’hui Hemmersdorf. Le père de ce Pierre est appelé Pierre Philippe Louis par Jean-Pierre Conter, Philipp Luy par Jean-Marie Stourm. La naissance à Rammelfangen le 9 décembre 1705 et le baptême à Ihn le lendemain permettent de les rapprocher. Une généalogie qui cite les familles 851 et 853 du livre de Hans-Gerd Dauster propose Paul Ludwig et Barbara Lanio comme parents. Pour contrôler le passage d’un village à l’autre, il faut lire le mariage de Pierre et Anne du 11 mai 1756 à Hestroff.
+
+Sources · [PRHL42](https://gw.geneanet.org/jconter?lang=fr&n=louis&oc=1&p=marie) · [PRHL1](https://gw.geneanet.org/jconter?lang=fr&n=louis&p=pierre) · [PRHL3](https://gw.geneanet.org/jconter?lang=fr&n=louis&p=pierre+philippe) · [PRHL8](https://gw.geneanet.org/jeanstourm?lang=fr&n=louis&p=philipp) · [PRHL5](https://gw.geneanet.org/riedheim?lang=fr&n=louis&oc=4&p=philipp) · [PRHL9](https://gw.geneanet.org/riedheim?lang=fr&n=lanio&p=barbara) · [PRHL10](https://gw.geneanet.org/riedheim?lang=fr&n=ludwig&p=paul) · [PRHG4](https://de.wikipedia.org/wiki/Rammelfangen) · [PRHG7](https://de.wikipedia.org/wiki/Ihn_(Wallerfangen)) · [PRHG9](https://de.wikipedia.org/wiki/Hemmersdorf)
+
+### Une dette de quatre ans à Vaudrevange
+
+Du côté d’Anne Catherine Grevers, épouse de Philipp Louis, une piste mène à Anna Maria Geel. Veuve de Ludwig Hardt, elle aurait épousé Leonhard Graeber en 1704 à Großhemmersdorf. Les arbres donnent à son père Anton un père nommé Philipp Gehl et un grand-père nommé Peter. Ce dernier apparaît sous la forme Peter Geel dans un extrait du tabellionage du 12 octobre 1624. Boucher et bourgeois de Wallerfangen, aujourd’hui Vaudrevange en français, il reconnaît avec plusieurs autres personnes une dette de 473 francs. Des parcelles de Lisdorf sont engagées pour quatre ans. Hans-Martin Rupp et Stefan Graf reproduisent le même extrait, tome II, n° 1655. Il éclaire le métier de Peter. Pour vérifier le lien avec Philipp, il faudra consulter d’autres pièces.
+
+Sources · [PRHL2](https://gw.geneanet.org/jconter?lang=fr&n=grevers&p=anne+catherine) · [PRHL6](https://gw.geneanet.org/jeanstourm?lang=fr&n=grever&p=anna+catharina) · [PRHL11](https://gw.geneanet.org/jeanstourm?lang=fr&n=geel&p=anna+maria) · [PRHL12](https://gw.geneanet.org/jeanstourm?lang=fr&n=graeber&p=leonhard) · [PRHL13](https://gw.geneanet.org/jeanstourm?lang=fr&n=geel&p=anton) · [PRHL16](https://gw.geneanet.org/jeanstourm?lang=fr&n=gehl&p=philipp) · [PRHL22](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&p=philipp) · [PRHL23](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&oc=18&p=peter) · [PRHL24](https://gw.geneanet.org/joster61?lang=fr&n=gehl&p=peter) · [PRHL30](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&p=anton) · [PRHG6](https://de.wikipedia.org/wiki/Wallerfangen)
+
+### Deux générations de tonneliers à Lisdorf
+
+Les livres de familles cités par Hans-Martin Rupp et Stefan Graf suggèrent que Peter Gehl était fils de Ruprecht, tonnelier et maire de Lisdorf, et d’Anna Altmaier. Le père présumé de Ruprecht, Hans, aurait participé le 25 février 1557 à la fondation de la corporation des tonneliers. La notice le nomme Gelen Hans. Un autre Hans, mort en 1526, est donné pour son père. Les dates de naissance proposées, vers 1490 et vers 1500, les sépareraient de dix ans seulement. Ce dernier lien reste hors de l’arbre.
+
+Sources · [PRHL23](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&oc=18&p=peter) · [PRHL24](https://gw.geneanet.org/joster61?lang=fr&n=gehl&p=peter) · [PRHL31](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&p=ruprecht) · [PRHL32](https://gw.geneanet.org/hrupp1?lang=fr&n=altmaier&oc=2&p=anna) · [PRHL33](https://gw.geneanet.org/joster61?lang=fr&n=gehl&p=ruprecht) · [PRHL37](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&oc=2&p=hans) · [PRHL43](https://gw.geneanet.org/hrupp1?lang=fr&n=nn&oc=29&p=margaretha) · [PRHL45](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&oc=1&p=hans)
+
 ## [Les enfants de Willy et Yvette](https://racines.pieper.fr/#famille)
 
 Quatre enfants et les foyers des familles Pieper, Mager et Leydinger.
@@ -940,7 +1000,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 477 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 512 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -1452,6 +1512,24 @@ En juin 1938, le journal de Merlebach publie les naissances de mai. À la ligne 
 
 Sources · [FLU71](https://kiosque.limedia.fr/ark:/79345/dzlrdzmt1wcg9d78/p6) · [FLU72](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192304/deces-2017.txt) · [FLU73](https://www.acte-deces.fr/acte-de-deces-freyming-merlebach-2017) · [MRGA](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/396) · [MRGC](https://www.filae.com/search?ln=Muller&fn=Marguerite&pln=Fluck&mln=Kupper&ffn=Jacques) · [KFM6](https://www.filae.com/search?ln=Muller&ffn=Jacques&mln=Kupper&mfn=Elisabeth&sy=1916&ey=1940&yf=5)
 
+### Les parents de Barbe à Farébersviller
+
+Par Suzanne Vachs, la piste de Marie Kupper mène à Barbe Bauer, mère présumée de Catherine Becker. Deux généalogies placent le mariage des parents de Barbe le 28 octobre 1692 à Farébersviller. Michel porte le nom de Bauer chez Albrecht et de Baur chez schweikert. Tous deux lui donnent pour épouse Anne Marie Juncker et pour fille Barbe, née en 1703. Ces arbres peuvent avoir repris le même relevé. La priorité est de retrouver les témoins et les parents dans le mariage.
+
+Sources · [WX35](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=barbe) · [WX39](https://gw.geneanet.org/schweikert?lang=fr&n=baur&p=barbe) · [YR2910](https://gw.geneanet.org/schweikert?lang=fr&n=baur&p=michel) · [YR2911](https://gw.geneanet.org/schweikert?lang=fr&n=juncker&p=anne+marie) · [YRSAND0](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=michel) · [YRSAND1](https://gw.geneanet.org/jjsand?lang=no&n=juncker&p=anne+marie)
+
+### Deux jours d’écart en août 1698
+
+Le père de Michel serait Mathias Bauer, laboureur à Farébersviller. Albrecht et schweikert donnent le 5 décembre 1697 pour son décès. Pour sa femme, les noms et les jours diffèrent. On lit Catharina Fausse au 16 août 1698 et Catherine Fausseur au 18. Deux jours peuvent séparer le décès de la sépulture. La lecture des deux dates dans le registre permettrait de tester cette explication.
+
+Sources · [YR2910](https://gw.geneanet.org/schweikert?lang=fr&n=baur&p=michel) · [YRSAND0](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=michel) · [YR5820](https://gw.geneanet.org/schweikert?lang=fr&n=bauer&oc=5&p=mathias) · [YRSAND4](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=mathias) · [YR5821](https://gw.geneanet.org/schweikert?lang=fr&n=fausse&p=catharina) · [YRSAND5](https://gw.geneanet.org/jjsand?lang=no&n=fausseur&p=catherine)
+
+### Un nom en suspens
+
+Anne Marie serait fille de Jean Nicolas Juncker et de Marguerite. Le décès du meunier est placé le 20 novembre ou le 20 décembre 1706. Pour Marguerite, les deux relevés donnent précisément le 17 septembre 1737. L’un l’appelle Bläss, l’autre Lessi. Il faudra lire la sépulture de Marguerite et le mariage de sa fille avant de remonter cette lignée. Le seul nom Juncker ne permet pas de la relier à Catherine Juncker de Mittersheim.
+
+Sources · [YR2911](https://gw.geneanet.org/schweikert?lang=fr&n=juncker&p=anne+marie) · [YRSAND1](https://gw.geneanet.org/jjsand?lang=no&n=juncker&p=anne+marie) · [YR5822](https://gw.geneanet.org/schweikert?lang=fr&n=juncker&p=jean+nicolas) · [YRSAND6](https://gw.geneanet.org/jjsand?lang=no&n=juncker&p=jean+nicolas) · [YR5823](https://gw.geneanet.org/schweikert?lang=fr&n=blass&p=marguerite) · [YRSAND7](https://gw.geneanet.org/jjsand?lang=no&n=lessi&p=marguerite) · [EP743](https://gw.geneanet.org/pfeiffer27?lang=fr&n=juncker&p=catherine)
+
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
 Ses parents sont Émile Pierre Leydinger et Rose Walter. Les mariages de Freyming et de Merlebach donnent une piste pour chacun de ses quatre grands-parents.
@@ -1718,7 +1796,7 @@ Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57
 
 ### De Schwarzenholz à Pflugscheid
 
-Au début de 1904, le mineur Jakob Mohr et Anna Weis habitent Pflugscheid. Selon Mickael Vogt, tous deux viennent de Schwarzenholz. Lui serait né en juin 1858, elle en août 1859. Leur mariage serait à chercher le 18 janvier 1882 à Saarwellingen. L’arbre donne aussi deux dates pour vérifier leur présence à Pflugscheid au soir de leur vie, le 28 avril 1933 pour Anna et le 14 octobre 1937 pour Jakob.
+Au début de 1904, le mineur Jakob Mohr et Anna Weis habitent Pflugscheid. Selon Mickael Vogt, tous deux viennent de Schwarzenholz. Lui serait né en juin 1858, elle en août 1859. Vogt situe leur mariage à Saarwellingen le 18 janvier 1882. Une autre date, le 23 janvier à Schwarzenholz, reste à contrôler. L’arbre donne aussi deux dates pour vérifier leur présence à Pflugscheid au soir de leur vie, le 28 avril 1933 pour Anna et le 14 octobre 1937 pour Jakob.
 
 Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [MV2](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=marguerite) · [MV3](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=jakob) · [MV4](https://gw.geneanet.org/mickaelvo?lang=en&n=weiss&p=anne) · [MO1](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/) · [MO4](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=347)
 
@@ -1937,6 +2015,42 @@ Sources · [RSRB247](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-
 Anna Maria Spad, épouse du cordonnier Peter Leinenbach, porte les mêmes prénoms que sa mère. Celle-ci serait la dernière des cinq enfants de Peter Spadt et de Katharina Schmitt. Le relevé de Kurt Grathwohl situe à Brotdorf en 1758 deux événements à comparer, la naissance de la fille et le décès de Katharina le 16 mai. Il ne donne pas le jour de la naissance.
 
 Sources · [SW7](https://gw.geneanet.org/ejacobs?lang=fr&n=spad&oc=1&p=anna+maria) · [SW15](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spath&p=annae+mariae) · [SW16](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spad&p=anna+maria) · [RSR830](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spadt&p=peter) · [RSR831](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=65&p=katharina)
+
+### Deux dates pour les noces de Jakob et Anna
+
+Le mercredi 18 janvier 1882 à Saarwellingen, ou le lundi 23 à Schwarzenholz ? Les deux arbres donnent les mêmes jours de naissance et de décès pour le mineur Jakob Mohr. Mickael Vogt cite lui-même jlec03, qui retient le 18. Le relevé de rfalk1 indique le 23 et renvoie au livre des familles de Schwarzenholz. Les cinq jours d’écart pourraient séparer la cérémonie civile du mariage religieux. Pour le savoir, comparer le registre civil de Saarwellingen avec le Kb 7 de Saint-Barthélemy. Dans la même paroisse, le Kb 3 couvre les baptêmes de 1858 et 1859. Ils permettraient de comparer les noms des parents des époux.
+
+Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [MV3](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=jakob) · [KBJAKOBJ](https://gw.geneanet.org/jlec03?n=mohr&p=jakob&oc=0) · [KBJAKOBR](https://gw.geneanet.org/rfalk1?lang=fr&n=mohr&p=jakob) · [KBANNAR](https://gw.geneanet.org/rfalk1?n=weis&p=anna+katharina&oc=0) · [KBT382](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=382) · [SWM1](https://www.saarwellingen.de/rathaus-und-buergerdienste/rathaus-verwaltung/standesamt) · [SW1](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906/)
+
+### De la tuilerie au village de Lebach
+
+Sur la piste d’Elisabeth Fischbach, deux générations portent le prénom Peter. Le père proposé est né vers 1740 à Eppelborn. La paroisse de Köllerbach conserve dans le Kb 1 les mariages de 1711 à 1787. À la date du 2 novembre 1763, il faudrait chercher le nom de sa femme, Anna Margaretha Meyer, et ceux des parents donnés par la généalogie de go2sellef, Johann Peter Fischbach et Christina Schlang. Ce Johann Peter serait né à Lebach le 16 février 1710. Le nom de sa mère présumée, Katharina Leidinger, ne suffit pas à la rattacher aux Leidinger de Téterchen.
+
+Sources · [RSR411](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=elisabeth) · [RSR822](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=peter) · [RSR823](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=2&p=anna+margaretha) · [MO6](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=199) · [KBT96](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=96) · [KB1644](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&p=johann+peter) · [KB1645](https://gw.geneanet.org/go2sellef?lang=nl&n=schlang&p=christina) · [KBT221](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=221) · [KB3288](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&p=michael) · [KB3289](https://gw.geneanet.org/go2sellef?lang=nl&n=leidinger&oc=1&p=katharina)
+
+### Quatre noms à chercher à Forbach
+
+Dans la même généalogie, Johann Meyer et Susanne Wolff se marient à Forbach le 30 mai 1729. Les parents proposés pour le marié sont Hubert Meyer et Maria Dings. Ceux de la mariée seraient Johann Paul Wolff et Maria Becker. Il faudrait vérifier si le curé donne les deux filiations et si les lieux de Hombourg-Haut et de Schœneck permettent de distinguer les époux de leurs homonymes.
+
+Sources · [RSR823](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=2&p=anna+margaretha) · [RSR1646](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=6&p=johann) · [RSR1647](https://gw.geneanet.org/go2sellef?lang=nl&n=wolff&p=susanne) · [KB3292](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&p=hubert) · [KB3293](https://gw.geneanet.org/go2sellef?lang=nl&n=dings&p=maria) · [KB3294](https://gw.geneanet.org/go2sellef?lang=nl&n=wolff&p=johann+paul) · [KB3295](https://gw.geneanet.org/go2sellef?lang=nl&n=becker&oc=50&p=maria)
+
+### Anna et son frère Theobald
+
+Le 20 mars 1683, une transaction portant sur un gage de vingt florins désigne Anna comme épouse de Peter Schlang d’Engelfangen et sœur de Theobald. L’extrait rapporté par go2sellef renvoie à la cote PP 22/2410, feuillet 84. Les index de Bous et de Püttlingen placent avant Peter un premier mari, Hans Velten Folz. Le texte cite aussi un grand-père, Jacob Karren, et un gage de 1626. Une mort de Jacob en 1621, proposée dans l’arbre, oblige à revoir la date ou l’identité sur l’original. Le lien avec Christina passe par Johann Schlang, que l’arbre distingue de son frère Johann Peter, mari de Maria Margaretha Dürck.
+
+Sources · [KB6581](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&p=anna) · [KB6580](https://gw.geneanet.org/go2sellef?lang=nl&n=schlang&p=peter) · [KBB66](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=66) · [KBB392](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=392) · [KBP23](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=23) · [KBP117](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=117) · [KB1645](https://gw.geneanet.org/go2sellef?lang=nl&n=schlang&p=christina) · [KB3290](https://gw.geneanet.org/go2sellef?lang=nl&n=schlang&oc=5&p=johann) · [KB3291](https://gw.geneanet.org/go2sellef?lang=nl&n=muller&p=anna+eva) · [KB26326](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&p=jacob)
+
+### Deux Velten dans une vente de pré
+
+La transcription du 2 octobre 1666 mentionne Hans Velten Büch de Völklingen. Il représente son frère Hans et rappelle la vente d’une part de pré, cinq ans plus tôt, à Velten Büch et à sa femme Margarethe de Herchenbach. Les index distinguent aussi deux foyers. À Rittenhofen, Hans Velten a épousé Elisabeth Herrmann. À Herchenbach, Velten est le mari de Margarethe Karren. Ce dernier couple serait celui des parents d’Anna, la femme de Peter Schlang. Le premier pourrait correspondre aux parents de Matthias dans la famille de Völklingen.
+
+Sources · [KB13162](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&p=velten) · [KB13163](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&oc=1&p=margarethe) · [KB6581](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&p=anna) · [KBB66](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=66) · [SB4](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=67) · [KBB166](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=166) · [KBB192](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=192) · [KBP23](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=23) · [SFP60](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=60) · [KB5520](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=hans+velten) · [KB5521](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=herrmann&p=elisabeth)
+
+### Jusqu’où remonter à Hilschbach ?
+
+Les index nomment Jakob Karren et Gertrud. Deux généalogies leur donnent une fille, Margarethe, épouse de Velten Büch. Elles font de Jakob un fils de Velten Karren et d’Engel, couple cité à Bous. Au-delà, Peter Karren serait mort vers 1557 à Hilschbach. Sa naissance varie de dix ans et change de village selon les auteurs. L’un et l’autre remontent à un Hans situé vers 1440, mais Grathwohl renvoie encore à un autre arbre. Sans pièce nommant le père de Peter, Hans reste une piste à part.
+
+Sources · [KB26326](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&p=jacob) · [KB26327](https://gw.geneanet.org/go2sellef?lang=nl&n=karrenin&p=gertrud) · [KBKGJ](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karren&p=jakob) · [KB52652](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&p=velten) · [KB52653](https://gw.geneanet.org/go2sellef?lang=nl&n=karrenin&p=engel) · [KB22090](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karren&p=velten) · [KB22091](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenin&p=engel) · [KBB192](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=192) · [SFP60](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=60) · [KB105304](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&p=peter) · [KBKGPK](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karren&p=peter) · [KB210608](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&p=hans) · [KBKGHK](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karren&p=hans)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -2636,9 +2750,9 @@ Sources · [SF2](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20H
 
 ### Un chasseur de Schaffhausen
 
-En 1737 à Wadgassen, Anna Fischer épouse Johannes Mang. Selon Édouard Jacobs, son père Peter est fils du chasseur Joes Petrus Fischer et de Maria Kupfermuller. Sa mère Catherine Elisabeth Kirch aurait pour parents Georg Kirch et Gertrud Luxenburger, mariés à Bous en 1684. Jacobs situe la naissance du chasseur vers 1650, Grathwohl en 1666. Du côté Trunzler, le nom Kurtz apparaît aussi à Wehrden avec Hans Peter et Engel Brück. Rien ne suffit encore pour les rapprocher des Kurtz de Völklingen.
+En 1737 à Wadgassen, Anna Fischer épouse Johannes Mang. Selon Édouard Jacobs, son père Peter est fils du chasseur Joes Petrus Fischer et de Maria Kupfermuller. Sa mère Catherine Elisabeth Kirch aurait pour parents Georg Kirch et Gertrud Luxenburger, mariés à Bous en 1684. Jacobs situe la naissance du chasseur vers 1650, Grathwohl en 1666. Du côté Trunzler, le nom Kurtz apparaît aussi à Wehrden avec Hans Peter et Engel Brück. Deux généalogies désignent désormais le tisserand de Völklingen comme le père possible de Hans Peter.
 
-Sources · [TJ676](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=johannes) · [TJ677](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=4&p=anna) · [KG36](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=7&p=anna) · [KG37](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=4&p=peter) · [KG38](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kirch&p=elisabeth) · [TJ1354](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=1&p=peter) · [TJ1355](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=catherine+elisabeth) · [TJ2708](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&p=joes+petrus) · [TJ2710](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=georg) · [TJ1353](https://gw.geneanet.org/ejacobs?lang=fr&n=klein&p=agnes) · [TJ2689](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=anna+barbara) · [TJ5378](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=hans+peter) · [TJ5379](https://gw.geneanet.org/ejacobs?lang=fr&n=bruck&p=engel)
+Sources · [YR10756](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=konrad) · [YRZKON](https://gw.geneanet.org/rzender?lang=en&n=kurtz&oc=1&p=konrad) · [TJ676](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=johannes) · [TJ677](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=4&p=anna) · [KG36](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=7&p=anna) · [KG37](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=4&p=peter) · [KG38](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kirch&p=elisabeth) · [TJ1354](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=1&p=peter) · [TJ1355](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=catherine+elisabeth) · [TJ2708](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&p=joes+petrus) · [TJ2710](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=georg) · [TJ1353](https://gw.geneanet.org/ejacobs?lang=fr&n=klein&p=agnes) · [TJ2689](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=anna+barbara) · [TJ5378](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=hans+peter) · [TJ5379](https://gw.geneanet.org/ejacobs?lang=fr&n=bruck&p=engel)
 
 ### Quels registres ouvrir en Sarre ?
 
@@ -3017,6 +3131,90 @@ Sources · [KG22](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=7&p
 À Bous, Georg Kirch épouse Gertrud Luxenburger en 1684. Deux Michael Kirch apparaissent à la même page de l’index. Celui qui se marie en 1704 avec Anna Margaretha Speicher est né en 1678, six ans seulement avant le mariage de Georg. L’autre, né vers 1614 et marié à Katharina, correspond au couple proposé par Édouard Jacobs. L’âge permet d’écarter le plus jeune. Le lien avec l’aîné reste à confirmer.
 
 Sources · [RSRB205](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=205) · [TJ2710](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=georg) · [TJ1355](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=catherine+elisabeth) · [RSR5420](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&oc=1&p=michael) · [RSR5421](https://gw.geneanet.org/ejacobs?lang=fr&n=n&oc=1&p=katharina)
+
+### Un baptême pour départager deux notices
+
+Le 28 octobre 1697, Johann Dietrich Huppert aurait été baptisé à Kölln. Andreas Zewe lui donne pour parents Johannes Huppert et Margarethe Schumacher. Dans le même arbre, un Johannes Peter de Walpershofen, lui aussi né vers 1657 et mort en 1732, épouse une Margarethe Schuster. Püttlingen donne à celle-ci le même village, Hilschbach, et le même âge que la première. Le registre de Kölln permettrait de vérifier les prénoms du père et la graphie du nom maternel avant de conclure à un doublon.
+
+Sources · [HZ696](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=johann+dietrich) · [YR1392](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&oc=2&p=johannes) · [YR1393](https://gw.geneanet.org/andreaszewe?lang=en&n=schumacher&oc=1&p=margarethe) · [YRJHP](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=johannes+peter) · [YRP54](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=54) · [SFP124](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=124)
+
+### Les deux graphies de Maria Elisabeth
+
+Les deux notices de Johannes remontent au même couple. Joachim Huppert aurait épousé Maria Elisabeth vers 1655. L’index de Bous donne les deux graphies, Polster et Bolster. Il place la naissance de Maria Elisabeth en 1630 à Sarrebruck. La génération précédente est plus incertaine. Zewe donne pour parents à Joachim un Hans Huppert de Herchenbach et Johannett. À Bous, un couple de ces noms figure à la même page que Joachim, sans lien de parenté explicite.
+
+Sources · [YR2784](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=joachim) · [YR2785](https://gw.geneanet.org/andreaszewe?lang=en&n=bolster&p=maria+elisabetha) · [YRP16](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=16) · [YRP54](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=54) · [YRB340](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=340) · [YRB180](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=180) · [YR5568](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=hans) · [YR5569](https://gw.geneanet.org/andreaszewe?lang=en&n=&p=johannett)
+
+### Une Huppert dans la famille Hubig
+
+À Kölln, le 9 janvier 1703, Christian Hubig épouse Elisabeth Huppert selon les relevés de Zewe et Grathwohl. Zewe la donne pour fille de Joachim et de Maria Elisabeth. L’index de Püttlingen mentionne pour elle deux unions, avec Hans Diel puis avec Christian. Le tisserand Johann Theobald Hubig, né vers 1686, était déjà adolescent à la seconde noce. Cette alliance rapproche les deux familles sans faire d’Elisabeth sa mère.
+
+Sources · [YREHP](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=elisabeth) · [YRP54](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=54) · [SF22](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hubig&p=christian) · [SF20](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hubig&p=johann+theobald)
+
+### Un quatrième chemin vers le tisserand
+
+Chez Jacobs et rzender, les frères Hans Peter et Christoph ont pour père Konrad Kurtz, tisserand de lin et échevin mort le 29 juin 1697. Les lieux du décès divergent, mais le second arbre rapporte aussi la mise en gage de 1636 et la reprise des biens en 1659 que relève Klein. Trois chemins passaient déjà par Christoph. Un quatrième passerait par Anna Barbara, fille de Hans Peter et d’Engel Brück. Rzender la fait naître vers 1668, ce qui lui donnerait tout au plus treize ans à son mariage avant 1682. La naissance de 1661 proposée par Jacobs s’accorde mieux avec cette union. Les deux index divergent aussi sur sa mort. Püttlingen la situe avant 1691 et donne Angela pour seconde épouse à Johann Jacob. Bous la place après 1709 et distingue deux notices, l’une pour Johann Jakob et l’autre pour Jakob. Un remariage reste à vérifier.
+
+Sources · [YRP73](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=73) · [YRP139](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=139) · [YR10756](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=konrad) · [YR10757](https://gw.geneanet.org/ejacobs?lang=fr&n=nn&oc=3&p=catharina) · [YRZKON](https://gw.geneanet.org/rzender?lang=en&n=kurtz&oc=1&p=konrad) · [SFL24](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=24) · [YRZHP](https://gw.geneanet.org/rzender?lang=en&n=kurtz&p=hans+peter) · [YRB63](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=63) · [SFB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) · [YRZABIS](https://gw.geneanet.org/rzender?lang=en&n=kurtz&p=anna+barbara) · [TJ2689](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=anna+barbara) · [SB2](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=470)
+
+### Un pré entre quatre bornes
+
+Le 24 juin 1664, deux frères de Wahlschied reconnaissent avoir reçu chacun la moitié des dix-huit florins prêtés par Hans Brück et son épouse Engel. Jusqu’au remboursement, le couple peut exploiter un pré délimité par quatre pierres à Bietschied. Monique Amann renvoie au feuillet 409 du registre LAS 22-2408/I. L’épouse est appelée Engel, comme la fille qui aurait épousé Hans Peter Kurtz. Le résumé du gage nomme le couple de Berschweiler sans donner le prénom des enfants. La filiation vient des généalogies.
+
+Sources · [YRMOBH](https://gw.geneanet.org/moniama?lang=fr&n=bruck&p=hans) · [YRMOBL](https://gw.geneanet.org/moniama?lang=fr&n=loew&p=angela) · [YRZ10758](https://gw.geneanet.org/rzender?lang=en&n=bruck&oc=2&p=hans) · [YRZEB](https://gw.geneanet.org/rzender?lang=en&n=bruck&p=engel) · [YRMOEB](https://gw.geneanet.org/moniama?lang=fr&n=bruck&p=engel) · [TJ5379](https://gw.geneanet.org/ejacobs?lang=fr&n=bruck&p=engel)
+
+### Deux couples proposés pour les mêmes parents
+
+Qui étaient les parents d’Engel Löw, la mère présumée d’Engel Brück ? Monique Amann propose Hans Loew et Anna von Hirtel. Rzender donne Wolff Löw et Else Even. Cette seconde piste place leur mariage après 1626 mais celui de leur fille vers 1630. Avant de remonter par l’un ou l’autre couple, il faudrait trouver un partage qui nomme Engel et ses parents.
+
+Sources · [YRMOBL](https://gw.geneanet.org/moniama?lang=fr&n=loew&p=angela) · [YRZEL](https://gw.geneanet.org/rzender?lang=en&n=low&p=engel) · [YRZ10758](https://gw.geneanet.org/rzender?lang=en&n=bruck&oc=2&p=hans)
+
+### Quatre prénoms à Berschweiler
+
+Hans Brück, le prêteur de 1664, serait fils de Peter Brück et de Merg Clesen. Leur notice cite le livre des familles du Köllerbachtal et le n° 616 de Ludwig Luckenbill. Le même arbre propose Nikolaus pour père de Peter et le donne pour fils de Hanß Brück et de Gertrud de Rittenhofen. Il situe la naissance de Hanß vers 1515 et son décès le 9 mai 1587. Cette partie de la lignée repose sur une seule reconstitution. Les renvois aux livres restent à contrôler.
+
+Sources · [YRZ10758](https://gw.geneanet.org/rzender?lang=en&n=bruck&oc=2&p=hans) · [YR21516](https://gw.geneanet.org/rzender?lang=en&n=bruck&oc=3&p=peter) · [YR21517](https://gw.geneanet.org/rzender?lang=en&n=clesen&p=merg) · [YR43032](https://gw.geneanet.org/rzender?lang=en&n=bruck&oc=2&p=nikolaus) · [YR86064](https://gw.geneanet.org/rzender?lang=en&n=bruck&p=hansz) · [YR86065](https://gw.geneanet.org/rzender?lang=en&n=n&oc=5&p=gertrud)
+
+### Que date le 10 novembre 1609 ?
+
+À Reisweiler, la généalogie de rzender place au 10 novembre 1609 la mort d’Engel Clesen et un héritage de ses enfants au domaine du Heinzengut. La note ne donne pas leur nom. Y retrouver Merg aiderait à vérifier son lien avec Engel. La même généalogie propose Heintzen Kläs et Elß Peters pour parents d’Engel. Un obstacle empêche de poursuivre. Elß serait née vers 1540, cinq ans après la mort de la femme donnée pour sa mère.
+
+Sources · [YR21517](https://gw.geneanet.org/rzender?lang=en&n=clesen&p=merg) · [YR43035](https://gw.geneanet.org/rzender?lang=en&n=clesen&p=engel) · [YR86070](https://gw.geneanet.org/rzender?lang=en&n=klas&p=heintzen) · [YR86071](https://gw.geneanet.org/rzender?lang=en&n=peters&p=elsz) · [YR172143](https://gw.geneanet.org/rzender?lang=en&n=weber+von+sellerbach&p=aubry)
+
+### Christian, fils d’un second mariage ?
+
+Les deux généalogies placent la naissance de Christian Hubig en 1657, l’une à Mainzweiler et l’autre à Niedersalbach. Andreas Zewe renvoie aux foyers 1316 et 1318 du livre des familles de Dirmingen. Le père proposé, Johann Georg, est charpentier. Christian serait le premier des neuf enfants de sa seconde union avec Anna Maria Tobie. Il a aussi un frère prénommé Johann Christian, né en 1671. La piste mène ensuite au forgeron Jakob Hubig et à Margaretha Schepp, originaires selon cet arbre d’Ottweiler.
+
+Sources · [SF22](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hubig&p=christian) · [KB2772](https://gw.geneanet.org/andreaszewe?lang=en&n=hubig&p=christian) · [KB5544](https://gw.geneanet.org/andreaszewe?lang=en&n=hubig&p=johann+georg) · [KB5545](https://gw.geneanet.org/andreaszewe?lang=en&n=tobie&oc=2&p=anna+maria) · [KB11088](https://gw.geneanet.org/andreaszewe?lang=en&n=hubig&oc=1&p=jakob) · [KB11089](https://gw.geneanet.org/andreaszewe?lang=en&n=schepp&p=margaretha)
+
+### Deux chemins vers Matthias et Anna Eva
+
+Johann Sebastian Büch et la première femme de Christian Hubig pourraient être frère et sœur. Les relevés les font tous deux enfants de Matthias et d’Anna Eva Schweitzer. Mais deux versions de l’identité de l’épouse subsistent. Grathwohl donne Anna Maria Magdalena, morte le 10 avril 1701. Chez Klein on trouve Anna Catharina et le 19 avril. Zewe donne Catharina et le 10 avril. Les index confortent le prénom Catharina. Le second chemin vers les parents est indiqué comme hypothèse en attendant le mariage ou la sépulture.
+
+Sources · [SF11](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=83) · [SF14](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=84) · [SF23](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=anna+maria+magdalena) · [SF22](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hubig&p=christian) · [KBCATHO](https://gw.geneanet.org/andreaszewe?lang=en&n=buch&p=catharina) · [KB2760](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=mathias) · [KB2761](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schweitzer&p=anna+eva) · [KBP23](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=23) · [KBP53](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=53)
+
+### Deux maris du même nom à Völklingen
+
+Dans l’index de Bous, Elisabeth Unbehend figure comme seconde épouse de Johann Büch. Grathwohl les appelle Hans et Elisabeth et leur attribue notamment Hans Velten. Pour la génération précédente, la même difficulté se répète. Une Anna se marie d’abord avec Nickel Unbehend puis avec Henchen Unbehend. Faute de nom de naissance sûr, la mère présumée d’Elisabeth garde son seul prénom. Les deux notices qui proposent chacune un père nommé Niklas ne permettent pas de confondre ces hommes.
+
+Sources · [KBB66](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=66) · [SB4](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=67) · [KBB472](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=472) · [KBB471](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=471) · [KB11040](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=hans) · [KB11041](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=unbehend&p=elisabeth) · [KB22082](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=unbehend&p=nickel) · [KB22083](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=unbehend&p=anna) · [KB5520](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=hans+velten)
+
+### Trente et un ans au moins entre le mariage et la naissance
+
+Selon Grathwohl, Peter Schweitzer serait né en 1620 de Sixt et de Sinn Karren. L’index de Bous place déjà le mariage de Sixtus et Sinn avant 1589. Il date aussi d’une époque bien plus ancienne le couple Peter Schweitzer et Anna Maria Weissgeld. Un homonyme ou une génération manquante expliquerait ce décalage. Le couple Sixtus et Sinn reste dans ce dossier en attendant une preuve de la filiation de Peter.
+
+Sources · [KB5522](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schweitzer&p=peter) · [KB5523](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=weissgeld&p=maria) · [KB11044](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schweitzer&p=sixt) · [KB11045](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karren&p=sinn) · [KBB192](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=192) · [KBB422](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=422) · [KBB423](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=423)
+
+### Une parenté possible entre Yvette et Lucien
+
+À Bietschied, un couple réunit Hans Büch et Sinchen Haimann. Grathwohl leur donne deux fils, Hans, mari d’Elisabeth Unbehend, et Peter, mari d’Else. Le premier chemin passerait par les Büch de Völklingen dans la branche d’Yvette. Le second passerait par Anna Büch, puis Christina Schlang, dans celle de Lucien. Les index retrouvent les couples, sans établir la fraternité. L’autre arbre donne aussi Hans et Sinchen pour parents de Peter, mais les fait naître vers 1551. Ce serait trop tard pour un fils Hans en 1560. Ces dates ne sont pas retenues. Les liens avec Yvette et Émile restent eux-mêmes à confirmer.
+
+Sources · [KB22080](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buchen&p=hans) · [KB22081](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haimann&p=sinnchen) · [KB11040](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=hans) · [KBKGP](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=peter) · [KB26324](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&p=peter) · [KB26325](https://gw.geneanet.org/go2sellef?lang=nl&n=nn&p=else) · [KB52648](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&oc=1&p=hans) · [KB52649](https://gw.geneanet.org/go2sellef?lang=nl&n=haimann&p=sinchen) · [KBB66](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=66) · [SB4](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=67) · [KBP23](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=23) · [KBP45](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=45)
+
+### Hans Haimann de Bietschied
+
+L’index de Püttlingen donne à Bietschied un Hans Haimann né vers 1520. Les deux arbres en font le père de Sinchen. Grathwohl situe la naissance de ce Hans en 1520 mais la mort de son père présumé en 1517. On s’arrête à Hans. Du côté de son gendre, Theobald Büch serait le père de Hans selon go2sellef et son frère selon Grathwohl. Il faudrait d’abord retrouver un partage ou une succession qui nomme ensemble les deux générations.
+
+Sources · [KBP45](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=45) · [KB105298](https://gw.geneanet.org/go2sellef?lang=nl&n=haimann&p=hans) · [KBKGHH](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haimann&p=hans) · [KB22081](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haimann&p=sinnchen) · [KB52649](https://gw.geneanet.org/go2sellef?lang=nl&n=haimann&p=sinchen) · [KB52648](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&oc=1&p=hans) · [KB22080](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buchen&p=hans) · [KBKGT](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&oc=2&p=theobald)
 
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
@@ -4051,6 +4249,12 @@ Les dates de François Metzinger et de sa femme concordent entre l’arbre en li
 
 Sources · [MZ1](http://shpn.fr/histoire_pays_naborien/metzinger.html) · [MZ2](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=francois) · [MZ5](https://en.wikipedia.org/wiki/Valentin_Metzinger) · [SAV4](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_2.pdf#page=234) · [MZ11](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+margaretha)
 
+### Feibel ou Feipel, le mari de Marie Metzinger
+
+Pour retrouver les parents de Valentin, le meilleur repère est le mariage de Saint-Avold du 9 juin 1716. Trois généalogistes lui donnent pour père Jean Feibel et pour mère Marguerite Dourbecker. Tous relient le couple à la même petite-fille, Marguerite, née en 1723. Bernard Koeberlé signale aussi la forme Feipel. Jean-Pierre List cite précisément Koeberlé, de sorte que leur accord ne vaut pas deux témoignages indépendants. Reste à déchiffrer les noms des parents du marié dans le registre.
+
+Sources · [PRHF1](https://gw.geneanet.org/jplist?lang=fr&n=feibel&p=valentin) · [PRHF2](https://gw.geneanet.org/sichel57?lang=fr&n=feibel&p=valentin) · [PRHF3](https://gw.geneanet.org/koebern?lang=fr&n=feibel+feibel&p=valentin) · [PRHF4](https://gw.geneanet.org/koebern?lang=fr&n=dourbecker&p=marguerite) · [PRHF5](https://gw.geneanet.org/koebern?lang=fr&n=feibel+feibel&p=jean)
+
 ## [La ville en étoile](https://racines.pieper.fr/#sarrelouis)
 
 Cinq boulangers, un tanneur et un cordonnier dans la forteresse de Sarrelouis.
@@ -4108,6 +4312,18 @@ Sources · [SAL33](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=appoline
 À Sarrelouis, la maison Pieper associe son histoire au nom de Ludwig Pieper et à la date de 1885. Un arbre lui donne pour parents Guillaume Pieper et Anne Marie Muller, le couple auquel il rattache aussi Auguste, le futur plombier de Merlebach. Ludwig serait né le 12 février 1856, dix ans avant Auguste. Le magasin documente l’activité du commerçant. Pour établir la parenté, il faut comparer les deux naissances de Sarrelouis et le mariage de Ludwig avec Johanna Fuhrmann, indiqué en 1882.
 
 Sources · [PMH48](https://www.pieper-saarlouis.de/) · [PMH45](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=wilhem+guillaume) · [PMH46](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=ludwig+louis) · [PMH47](https://gw.geneanet.org/sichel57?lang=fr&n=fuhrmann&p=johanna) · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on)
+
+### Du moulin de Nalbach au nom de Müller
+
+Angela Paulus se marie à Nalbach en 1688. Son fils Jean Augustin naît à Diefflen trois ans plus tard. Pour les parents d’Angela, Adam Paulus et Anna Müller, deux généalogistes renvoient à la même page du livre des familles de la vallée de Nalbach, celle où les familles 1071 et 1072 se suivent. Du côté d’Anna, la piste mène de Clas à Michael puis à Johann, qui aurait tenu le moulin banal de Nalbach. À Piesbach, le père présumé de Johann s’appelle Adam Meiers. Son métier, Müller en allemand, serait devenu le nom de ses enfants. Lode Meiers, situé vers 1490, reste une hypothèse. Pour avancer, il faudrait retrouver la trace des meuniers successifs dans les comptes du moulin.
+
+Sources · [PRHP1](https://gw.geneanet.org/hrupp1?lang=fr&n=paulus&p=angela) · [PRHP2](https://gw.geneanet.org/michaelhilt?lang=fr&n=paulus&p=angela) · [PRHP4](https://gw.geneanet.org/rschober?lang=fr&n=paulus&oc=1&p=angela) · [PRHP9](https://gw.geneanet.org/kastellan?lang=fr&n=paulus&p=adam) · [PRHP10](https://gw.geneanet.org/andreaszewe?lang=fr&n=paulus&p=adam) · [PRHP14](https://gw.geneanet.org/kastellan?lang=fr&n=muller&p=anna) · [PRHP16](https://gw.geneanet.org/kastellan?lang=fr&n=paulus&p=michel) · [PRHP19](https://gw.geneanet.org/kastellan?lang=fr&n=muller&p=clas) · [PRHP21](https://gw.geneanet.org/kastellan?lang=fr&n=muller&p=michael) · [PRHP25](https://gw.geneanet.org/kastellan?lang=fr&n=muller&oc=5&p=johann) · [PRHP26](https://gw.geneanet.org/rschober?lang=fr&n=meiers&oc=3&p=adam) · [PRHP27](https://gw.geneanet.org/rschober?lang=fr&n=meiers&p=lode) · [PRHP28](https://gw.geneanet.org/kkasten?lang=fr&n=meiers&p=adam)
+
+### Deux dates à démêler chez les Reuter de Pachten
+
+À Pachten, le 31 octobre 1690 est donné pour le baptême d’Agnès Reuter dans un arbre et pour le mariage de ses parents dans un autre. Avant d’attribuer cette date, il faut rechercher les deux actes. Les généalogies remontent ensuite de Nikolaus à son père de même prénom, puis à Johannes et à Nickel, messager de Pachten. Plus haut encore, un arbre fait mourir Theiss en 1567. Un relevé qui cite A. Deynet signale un Theiss Reuter de 1567 à 1595 et un Jakob en 1567. L’article du deuxième numéro de 1984 d’Unsere Heimat permettrait de vérifier s’ils apparaissent ensemble et si la parenté est dite.
+
+Sources · [PRHR4](https://gw.geneanet.org/barnemann?lang=fr&n=reuter&p=agnes) · [PRHR1](https://gw.geneanet.org/rmichely?lang=fr&n=reuter&oc=3&p=nikolaus) · [PRHR5](https://gw.geneanet.org/andreaszewe?lang=fr&n=reuter&p=agnes) · [PRHR7](https://gw.geneanet.org/barnemann?lang=fr&n=reuter&oc=5&p=nikolaus) · [PRHR6](https://gw.geneanet.org/barnemann?lang=fr&n=reuter&oc=10&p=nikolaus) · [PRHR11](https://gw.geneanet.org/hrupp1?lang=fr&n=reuter&p=johannes) · [PRHR21](https://gw.geneanet.org/thomas1805?lang=fr&n=reuter&p=nikolaus+nickel) · [PRHR14](https://gw.geneanet.org/barnemann?lang=fr&n=reuter&p=theiss) · [PRHR17](https://gw.geneanet.org/thomas1805?lang=fr&n=reuter&p=theiss) · [PRHR18](https://gw.geneanet.org/dilo061?lang=fr&n=reuter&p=theiss) · [PRHR19](https://gw.geneanet.org/thomas1805?lang=fr&n=reuter&p=jakob) · [PRHR20](https://gw.geneanet.org/dilo061?lang=fr&n=reuter&p=jakob)
 
 ## [La famille dans les journaux](https://racines.pieper.fr/#journaux)
 

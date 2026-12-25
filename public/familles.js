@@ -230,7 +230,8 @@ function sharedWith(id,trail){
 }
 function bondOf(id){
  if(P[id]){
-  const g=P[id].generation,a=paths[id][0],F=femaleOf(id);
+  if(P[id].breyer&&P[id].leydinger)return 'Deux lignées proposées, l’une par Yvette et l’autre par Lucien. Les numéros Sosa indiquent les différentes places dans l’arbre.';
+  const a=pathFor(id),g=a.length,F=femaleOf(id);
   const role=['','',F?'Mère':'Père',F?'Grand-mère':'Grand-père',F?'Arrière-grand-mère':'Arrière-grand-père',F?'Arrière-arrière-grand-mère':'Arrière-arrière-grand-père'][g]||(F?'Aïeule directe':'Aïeul direct')+', '+(g-1)+' générations au-dessus de la fratrie';
   return role+(g>3?', du côté '+ofName(P[a[1]].given.split(' ')[0])+(g>4?' par '+short(P[a[2]]):''):'');
  }
@@ -241,7 +242,7 @@ function bondOf(id){
 }
 // The same path in words, from the four children down to this person.
 function trailTo(id){
- const steps=P[id]?paths[id].find(r=>r.includes(root))||paths[id][0]:[...paths[familyTrail.get(id).anchor][0],...routeToKin(id).map(l=>l.id)];
+ const steps=P[id]?pathFor(id):[...paths[familyTrail.get(id).anchor][0],...routeToKin(id).map(l=>l.id)];
  return steps.map(n=>n===id?`<b aria-current="true">${e(n===1?'La fratrie':short(kinName(n)))}</b>`:`<span><button ${P[n]?'data-id':'data-relative'}="${n}">${e(n===1?'La fratrie':short(kinName(n)))}</button>${ic('next')}</span>`).join('');
 }
 function lineage(id){
@@ -293,7 +294,7 @@ function relativeBody(id){
   <div class="kin-jumps"><button data-kin="2" class="under">${ic('people')} Tous les proches</button><a class="under" href="#proche-${id}">Lien vers la fiche ${ic('external')}</a></div>`;
 }
 // Relatives take the colour of the branch they belong to.
-const toneOf=id=>color[branches[P[id]?id:familyTrail.get(id).anchor]];
+const toneOf=id=>color[P[id]?sideOf(sosaFor(id)):branches[familyTrail.get(id).anchor]];
 // The same card in the side panel when the person stands at the centre of the tree.
 function relativeCard(id){
  const p=relatives[id],anchor=P[familyTrail.get(id).anchor];

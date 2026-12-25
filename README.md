@@ -76,6 +76,19 @@ Les [trente dossiers](archives/Familles.md) regroupent les photographies, les m�
 
 ## Pistes de recherche
 
+### Les nouvelles remontées
+
+| Branche | À lire |
+| --- | --- |
+| Willy Pieper | [Le moulin de Nalbach](https://racines.pieper.fr/#piesbach) · [Les Reuter de Pachten](https://racines.pieper.fr/#reuterpachten) · [Les deux Pierre Louis](https://racines.pieper.fr/#hemmersdorf) · [Le boucher de Vaudrevange](https://racines.pieper.fr/#gehl) |
+| Yvette | [Les Brück de Berschweiler](https://racines.pieper.fr/#bruckberschweiler) · [Les quatre chemins vers les Kurtz](https://racines.pieper.fr/#frereskurtz) · [Les Huppert](https://racines.pieper.fr/#joachimhuppert) · [Barbe Bauer](https://racines.pieper.fr/#bauerfarebersviller) · [La famille Hubig](https://racines.pieper.fr/#hubigmainzweiler) |
+| Lucien Leydinger | [Le mariage Mohr–Weis](https://racines.pieper.fr/#deuxdatesmohr) · [Les Fischbach](https://racines.pieper.fr/#fischbachlebach) · [Le gage de 1683](https://racines.pieper.fr/#gageschlang) · [Les deux Velten Büch](https://racines.pieper.fr/#deuxvelten) · [Les Karren de Hilschbach](https://racines.pieper.fr/#karrenhilschbach) |
+| Liliane | [Le mariage de 1695 à Moncourt](https://racines.pieper.fr/#moncourtbagard) · [La ligne de 1658 à Serres](https://racines.pieper.fr/#serresbagard) · [Les deux Joseph Robert](https://racines.pieper.fr/#deuxjosephrobert) · [Les Guépratte à Ancy](https://racines.pieper.fr/#deuxguepratte) |
+
+Un [rapprochement à vérifier à Bietschied](https://racines.pieper.fr/#bietschied) concerne trois fiches communes aux lignées présumées d’Yvette et de Lucien. Chaque ancêtre ne compte qu’une fois dans l’export. La recherche reconnaît tous les numéros Sosa de ses différents chemins. Par exemple, 22080, 44368 et 52648 ouvrent la [même fiche de Hans Büch](https://racines.pieper.fr/#personne-22080). Le fait que les deux fils proposés soient frères reste à établir.
+
+### Autres dossiers
+
 - [Le matricule du cloutier Pierre Muller](https://racines.pieper.fr/#matriculemuller) · [Les deux mariages de François](https://racines.pieper.fr/#loupershouse) · [Deux sœurs à Henrichemont](https://racines.pieper.fr/#henrichemont) · [Les deux Jean Jacques Dor](https://racines.pieper.fr/#deuxdor) · [Les deux Bernard Muller](https://racines.pieper.fr/#bernardprintz) · [Ludwig et Auguste Pieper](https://racines.pieper.fr/#ludwigpieper)
 - [Les noces de Madeleine Hübsch](https://racines.pieper.fr/#madeleinehubsch) · [Les trois Michel](https://racines.pieper.fr/#troismichel) · [Les mariages Kolb](https://racines.pieper.fr/#noceskolb) · [Balthasar Hübsch](https://racines.pieper.fr/#balthasarhubsch) · [Les Siegfrit](https://racines.pieper.fr/#siegfrit)
 - [L’instituteur de Thalexweiler](https://racines.pieper.fr/#instituteurweis) · [Le mariage de Lisdorf](https://racines.pieper.fr/#lisdorfweis) · [Les deux cérémonies de Maria](https://racines.pieper.fr/#mariarollar)
@@ -83,7 +96,7 @@ Les [trente dossiers](archives/Familles.md) regroupent les photographies, les m�
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 477 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 118 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 512 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 142 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 263 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -101,8 +114,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 2656 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1973 personnes, dont 1131 fiches dans l’ascendance et 842 proches, réparties sur 821 familles
+- [Index des 2913 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2121 personnes, dont 1279 fiches dans l’ascendance et 842 proches, réparties sur 901 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

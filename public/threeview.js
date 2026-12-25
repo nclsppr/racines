@@ -8,29 +8,31 @@ function draw3(){
   if(!renderer){renderer=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});renderer.setPixelRatio(Math.min(window.devicePixelRatio,2))}
  }catch(err){space.innerHTML='<div class="no3">La 3D requiert WebGL. Active l’accélération graphique dans le navigateur ou utilise l’éventail.<button class="pill" data-mode="0">Voir l’éventail</button></div>';return}
  const HEIGHT=215,RADIUS=215,scene=new T.Scene(),group=new T.Group(),cam=new T.PerspectiveCamera(34,1,1,4000);
- const path=paths[selected].find(r=>r.includes(root))||[],label=document.createElement('div'),trash=[],dots=[],segs=[];
+ const path=new Set();
+ for(let n=sosaFor(selected);n;n=Math.floor(n/2))path.add(n);
+ const label=document.createElement('div'),trash=[],dots=[],segs=[];
  const keep=x=>(trash.push(x),x);
  label.className='labels';space.replaceChildren(renderer.domElement,label);scene.add(group);
  function walk(id,i=0){const children=i+1<spaceDepth?[P[id].father,P[id].mother].filter(allowed).map(n=>walk(n,i+1)):[];return {id,i,children,mass:children.length?children.reduce((s,n)=>s+n.mass,0):1}}
  const tree=walk(root);let maxI=1;const levels=[];
  (function measure(n){maxI=Math.max(n.i,maxI);(levels[n.i]??=[]).push(n.id);n.children.forEach(measure)})(tree);
  const depthOf=i=>-HEIGHT*i/maxI,radiusOf=i=>i?34+(RADIUS-34)*Math.pow(i/maxI,.72):0;
- function place(node,lo,hi,from){
+ function place(node,lo,hi,from,sosa){
   const {id,i,children}=node,a=(lo+hi)/2*rad,r=radiusOf(i)*(i>3?1+Math.sin(id*7.31)*.07:1),pos=new T.Vector3(Math.sin(a)*r,depthOf(i),Math.cos(a)*r);
-  const on=path.includes(id),dot={id,pos,i,on};dots.push(dot);
+  const branch=sideOf(sosa),on=path.has(sosa),dot={id,pos,i,on,branch,sosa};dots.push(dot);
   if(from){
    const mid=(pos.y+from.y)/2,c=new T.CubicBezierCurve3(from,new T.Vector3(from.x,mid,from.z),new T.Vector3(pos.x,mid,pos.z),pos);
-   segs.push({c,i,id,on});
+   segs.push({c,i,id,on,branch});
   }
   let at=lo;const total=children.reduce((s,c)=>s+c.mass,0);
-  children.forEach(c=>{const share=children.length===1?1:.7*c.mass/total+.15,w=(hi-lo)*share;place(c,at,at+w,pos);at+=w});
+  children.forEach(c=>{const share=children.length===1?1:.7*c.mass/total+.15,w=(hi-lo)*share;place(c,at,at+w,pos,sosa*2+(c.id===P[id].mother?1:0));at+=w});
  }
- place(tree,-180,180,null);
+ place(tree,-180,180,null,sosaFor(root));
  segs.sort((a,b)=>a.i-b.i);
  // All links in one buffer, ordered from the surface down so they can be revealed progressively.
  const pts=[],cols=[],tint=new T.Color(),ground=new T.Color('#0a1724'),STEPS=14,upto=[];
  for(const s of segs){
-  tint.set(color[branches[s.id]]).lerp(ground,s.on?0:uncertain(P[s.id])?.52:.08+.22*s.i/maxI);
+  tint.set(color[s.branch]).lerp(ground,s.on?0:uncertain(P[s.id])?.52:.08+.22*s.i/maxI);
   const p=s.c.getPoints(STEPS);
   for(let k=0;k<STEPS;k++){pts.push(...p[k].toArray(),...p[k+1].toArray());cols.push(tint.r,tint.g,tint.b,tint.r,tint.g,tint.b)}
   upto[s.i]=pts.length/3;
@@ -46,14 +48,15 @@ function draw3(){
  function cloud(list,size){
   if(!list.length)return;list.sort((a,b)=>a.i-b.i);
   const g=keep(new T.BufferGeometry()),p=[],c=[];
-  for(const d of list){p.push(...d.pos.toArray());tint.set(d.on?'#ffe3a6':color[branches[d.id]]);if(!d.on&&uncertain(P[d.id]))tint.lerp(ground,.45);c.push(tint.r,tint.g,tint.b)}
+  for(const d of list){p.push(...d.pos.toArray());tint.set(d.on?'#ffe3a6':color[d.branch]);if(!d.on&&uncertain(P[d.id]))tint.lerp(ground,.45);c.push(tint.r,tint.g,tint.b)}
   g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setAttribute('color',new T.Float32BufferAttribute(c,3));
   group.add(new T.Points(g,keep(new T.PointsMaterial({size,map:sprite,vertexColors:true,transparent:true,depthWrite:false}))));
   clouds.push({g,list});
  }
- cloud(dots.filter(d=>d.id===selected||d.i===0),30);
- cloud(dots.filter(d=>d.id!==selected&&d.i&&(d.on||d.i<3)),18);
- cloud(dots.filter(d=>d.id!==selected&&!d.on&&d.i>2),9.5);
+ const current=d=>d.on&&d.id===selected;
+ cloud(dots.filter(d=>current(d)||d.i===0),30);
+ cloud(dots.filter(d=>!current(d)&&d.i&&(d.on||d.i<3)),18);
+ cloud(dots.filter(d=>!d.on&&d.i>2),9.5);
  // One horizontal circle per level, with its median birth year.
  const every=maxI>11?3:maxI>7?2:1,rings=[],circle=Array.from({length:97},(_,k)=>new T.Vector3(Math.cos(k*Math.PI/48),0,Math.sin(k*Math.PI/48)));
  const ringGeo=keep(new T.BufferGeometry().setFromPoints(circle)),surface=keep(new T.LineBasicMaterial({color:'#f0b84a',transparent:true,opacity:.75})),level=keep(new T.LineBasicMaterial({color:'#5f86a8',transparent:true,opacity:.34}));
@@ -62,8 +65,8 @@ function draw3(){
   const r=i?radiusOf(i)+9:RADIUS+9,m=new T.LineLoop(ringGeo,i?level:surface);m.position.y=depthOf(i);m.scale.setScalar(r);scene.add(m);
   const year=medianYear(levels[i]);rings.push({at:new T.Vector3(-r,depthOf(i),0),i,text:(space.clientWidth<520?'G':'Génération ')+(P[root].generation+i)+(i&&year?' · '+year:'')});
  }
- const halo=dots.filter(d=>d.i<3||d.id===selected);
- label.innerHTML=halo.map(o=>`<button class="lbl ${o.id===selected?'current':''}" data-id="${o.id}">${e(who(P[o.id]))}</button>`).join('')+rings.map(r=>`<span class="lvl">${r.text}</span>`).join('');
+ const halo=dots.filter(d=>d.i<3||current(d));
+ label.innerHTML=halo.map(o=>`<button class="lbl ${o.id===selected?'current':''}" data-id="${o.id}" data-sosa="${o.sosa}">${e(who(P[o.id]))}</button>`).join('')+rings.map(r=>`<span class="lvl">${r.text}</span>`).join('');
  const names=[...label.querySelectorAll('.lbl')],marks=[...label.querySelectorAll('.lvl')],center=new T.Vector3(0,-HEIGHT*.6,0);
  let shown=maxI;
  function reveal(v){
@@ -89,7 +92,7 @@ function draw3(){
    const hide=r.i>shown||y<4||y>h-6||taken.some(([a,b,c])=>Math.abs(y-8-b)<22&&left<a+c&&a<left+el.offsetWidth);
    el.style.visibility=hide?'hidden':'visible';el.style.transform=`translate(${left}px,${y-(r.i?9:22)}px)`;if(!hide)taken.push([left,y-9,el.offsetWidth])});
  }
- active3={paint,hit(ev){if(ev.target.closest('[data-id]'))return;const r=space.getBoundingClientRect();let best=ev.pointerType==='touch'?18:10,id;for(const n of dots){const d=Math.hypot(n.x-ev.clientX+r.left,n.y-ev.clientY+r.top);if(d<best){best=d;id=n.id}}space.style.cursor=id?'pointer':'grab';return id},
+ active3={paint,hit(ev,withPlace=false){if(ev.target.closest('[data-id]'))return;const r=space.getBoundingClientRect();let best=ev.pointerType==='touch'?18:10,id;for(const n of dots){const d=Math.hypot(n.x-ev.clientX+r.left,n.y-ev.clientY+r.top);if(d<best){best=d;id=withPlace?n:n.id}}space.style.cursor=id?'pointer':'grab';return id},
  dispose(){trash.forEach(x=>x.dispose());scene.clear()}};
  if(grow3&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
   const start=performance.now(),mine=active3;

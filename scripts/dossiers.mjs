@@ -5,10 +5,10 @@ import assert from 'node:assert/strict';
 
 const base = new URL('../public/', import.meta.url);
 const read = file => readFileSync(new URL(file,base),'utf8');
-const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches} = runInNewContext([
+const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf} = runInNewContext([
   read('data.js'),read('icons.js'),read('main.js'),
   read('pages.js'), read('branches.js'), read('archive.js'),
-  '({data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches})'
+  '({data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf})'
 ].join('\n'),{innerWidth:1000,document:{querySelector:()=>({}),querySelectorAll:()=>[]}});
 const {people,sources,letters}=data;
 const numbers = new Set(requests.map(r=>r[0]));
@@ -66,6 +66,15 @@ function lengths(n,goal){
 for(const n of [2700,2701])assert.deepEqual(lengths(5,n).sort((a,b)=>a-b),[10,11]);
 for(const n of [22192,22193])assert.deepEqual(lengths(5,n).sort((a,b)=>a-b),[13,13,13,14]);
 assert.deepEqual(lengths(5,88770).sort((a,b)=>a-b),[15,15,15,16]);
+assert.equal(people[5378].father,people[2764].father);
+assert.equal(people[5378].mother,people[2764].mother);
+assert.deepEqual(lengths(5,5528).sort((a,b)=>a-b),[11,11,12,12]);
+assert.equal(people[10759].mother,null);
+assert.equal(people[21516].mother,null);
+assert.equal(people[86071].mother,null);
+assert.equal(people[5823].surname,'');
+assert(dossiers.sarre.sections[passagesDirects.prebietschied[1]][2].includes('YRMOBH'));
+assert(dossiers.originesbreyer.sections[passagesDirects.meunierjuncker[1]][2].includes('YRSAND7'));
 assert.equal(people[2774].mother,null);
 assert.equal(people[2778].father,null);
 assert.equal(people[2779].father,null);
@@ -102,7 +111,32 @@ assert(!people[11064].mother);
 assert.equal(dossiers.sarre.sections[passagesDirects.lengefeld[1]][0].includes('1482'),true);
 const leydinger=Object.values(people).filter(p=>p.leydinger||p.walter);
 assert(leydinger.every(p=>dossiers.originesleydinger.ids.includes(p.id)));
-assert.equal(Math.max(...leydinger.map(p=>p.generation))-people[6].generation+1,11);
+assert.equal(Math.max(...leydinger.map(p=>p.generation))-people[6].generation+1,15);
+assert.deepEqual(lengths(5,22080).sort((a,b)=>a-b),[13,14]);
+assert.deepEqual(lengths(6,22080),[14]);
+assert(people[44162].leydinger && people[44162].breyer);
+assert.equal(people[5522].father,null);
+assert.equal(people[105304].father,null);
+assert.equal(people[25].wedding,'janvier 1882');
+assert.equal(people[2772].bp,'');
+assert.equal(sosaNumbers(22080),'22080, 44368, 52648');
+assert.equal(sosaNumbers(44162),'44162, 88738, 105298');
+assert.equal(personBySosa.get('52648'),22080);
+assert.equal(personBySosa.get('5546'),2760);
+for(const p of Object.values(people))assert.equal(personBySosa.get(String(p.id)),p.id);
+// Une même fiche peut figurer dans plusieurs branches. La navigation doit rester sur le trajet demandé.
+for(const [number,id] of personBySosa){
+  const n=Number(number);
+  assert.equal(sosaFor(id,n),n);
+  assert.equal(sideOf(n),Number(number<4?number:Math.floor(n/2**(Math.floor(Math.log2(n))-2))));
+  if(n===1)continue;
+  const child=personBySosa.get(String(Math.floor(n/2)));
+  assert.equal(sosaFor(child,n),Math.floor(n/2));
+  assert.equal(sosaFor(id,Math.floor(n/2)),n);
+  assert.equal(people[child][n%2?'mother':'father'],id);
+}
+assert(dossiers.sarre.sections[passagesDirects.bietschied[1]][2].includes('KBKGP'));
+assert(dossiers.originesleydinger.sections[passagesDirects.gageschlang[1]][2].includes('KB6581'));
 for (const n of [10,12,13]) {
   const p=people[n];
   assert(people[p.father].child===n && people[p.mother].child===n);

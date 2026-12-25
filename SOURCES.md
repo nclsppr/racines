@@ -765,12 +765,12 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | TJ2708 | [Geneanet • Édouard Jacobs, Joes Petrus Fischer](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&p=joes+petrus) | 3 |
 | TJ2710 | [Geneanet • Édouard Jacobs, Georg Kirch](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=georg) | 5 |
 | TJ5378 | [Geneanet • Édouard Jacobs, Hans Peter Kurtz](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=hans+peter) | 2 |
-| TJ5379 | [Geneanet • Édouard Jacobs, Engel Brück](https://gw.geneanet.org/ejacobs?lang=fr&n=bruck&p=engel) | 2 |
+| TJ5379 | [Geneanet • Édouard Jacobs, Engel Brück](https://gw.geneanet.org/ejacobs?lang=fr&n=bruck&p=engel) | 4 |
 | HZ174 | [Geneanet • Andreas Zewe, Georg Friedrich Huppert](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=georg+friedrich) | 5 |
 | HZ175 | [Geneanet • Andreas Zewe, Katharina Elisabeth Kläs](https://gw.geneanet.org/andreaszewe?lang=en&n=klas&oc=1&p=katharina+elisabeth) | 2 |
 | HZ348 | [Geneanet • Andreas Zewe, Johann Jakob Huppert](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=johann+jakob) | 5 |
 | HZ349 | [Geneanet • Andreas Zewe, Maria Elisabeth Krebs](https://gw.geneanet.org/andreaszewe?lang=en&n=krebs&oc=1&p=maria+elisabeth) | 3 |
-| HZ696 | [Geneanet • Andreas Zewe, Johann Dietrich Huppert](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=johann+dietrich) | 2 |
+| HZ696 | [Geneanet • Andreas Zewe, Johann Dietrich Huppert](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=johann+dietrich) | 4 |
 | HZ697 | [Geneanet • Andreas Zewe, Anna Katharina Schmidt](https://gw.geneanet.org/andreaszewe?lang=en&n=schmidt&oc=8&p=anna+katharina) | 2 |
 | VH7 | [AD Moselle • Volmunster, baptêmes n° 646 et n° 647 de Nicolas Huth et Nicolas Persem, mai et juin 1710 · 9 NUM /735ED1E2, vue 8](https://www.archives57.com/ark:/23948/1472837.1829556/dao/0/8) | 2 |
 | VH8 | [AD Moselle • Volmunster, baptême de Marie Madeleine Hullard, n° 831, le 17 mai 1714, en bas à gauche · 9 NUM /735ED1E2, vue 27](https://www.archives57.com/ark:/23948/1472837.1829556/dao/0/27) | 3 |
@@ -830,7 +830,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KG23 | [Geneanet • Kurt Grathwohl, Johann Thiel, OFB Wadgassen n° 3875](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiel&p=johann) | 3 |
 | KG24 | [Geneanet • Kurt Grathwohl, Eva Fritz, OFB Wadgassen n° 1188](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&p=eva) | 3 |
 | SF39 | [Rudolf Klein • Ahnen im Saarland, livre Forster, n° 69, p. 8, note sur l’âge de la mère en 1822](https://ahnen-im-saarland.de/Familienbuecher/FB%20Forster%20Benedikt%201570-.pdf#page=8) | 3 |
-| SB4 | [Verein für Heimatkunde im Kreis Saarlouis • Index du livre de Bous, Bürtin et Haen, p. 67](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=67) | 3 |
+| SB4 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 67, Bürtin et Haen, Johann Büch, le couple Peter et Else à Bietschied et Velten à Herchenbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=67) | 10 |
 | VH14 | [AD Moselle • Volmunster, sépulture d’Élisabeth Mayer, femme de Nicolas Hullar, le 23 décembre 1737, n° 3297 en bas à gauche · 9 NUM /735ED1E3, vue 173](https://www.archives57.com/ark:/23948/1472838.1829557/dao/0/173) | 2 |
 | VH15 | [AD Moselle • Volmunster, baptême d’Anne Odile Klein, n° 438 en mars 1707, page de droite · 9 NUM /735ED1E1, vue 56](https://www.archives57.com/ark:/23948/1472836.1829555/dao/0/56) | 3 |
 | CF29 | [AD Moselle via Geneanet • Train n° 55 arrivé de Lorraine le 21 novembre 1940, dirigé sur le Tarn-et-Garonne, NUM/3W70/56, vue 44 sur 56 à droite, sous Poison](https://es.geneanet.org/registros/view/2187529/44) | 1 |
@@ -899,7 +899,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | DBT2 | [Geneanet • Arbre dbrauncourtot, Marguerite Lespingier, testament signalé à Hanviller en 1685](https://gw.geneanet.org/dbrauncourtot?lang=en&n=lespingier&p=marguerite) | 2 |
 | DBT3 | [Geneanet • Arbre dbrauncourtot, Marie Mischler ou Mist](https://gw.geneanet.org/dbrauncourtot?lang=en&n=mischler+mist&p=marie) | 1 |
 | DBT4 | [Geneanet • Arbre dbrauncourtot, Apolline Meyer, mariages en 1702 et 1708](https://gw.geneanet.org/dbrauncourtot?lang=en&n=meyer&p=appoline) | 0 |
-| MO6 | [Archives diocésaines de Trèves • Köllerbach, Herz Jesu, inventaire p. 197, registres Kb 5 et 6, livre de familles OFb 2](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=199) | 1 |
+| MO6 | [Archives diocésaines de Trèves • Köllerbach, Herz Jesu, inventaire de mars 2026, p. 197, registres Kb 1 (mariages de 1711 à 1787), Kb 5 et 6, livres de familles OFb 1 et 2](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=199) | 3 |
 | SC10 | [AD Moselle • Forbach, mariage du 9 octobre 1822, Charles Schmitt et Anne Élisabeth Bodot, n° 202 · 9 NUM /230EC9, vue 85](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/85) | 7 |
 | SC11 | [AD Moselle • Forbach, marques des mariés, fin du n° 202 · 9 NUM /230EC9, vue 86](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/86) | 7 |
 | SC12 | [AD Moselle • Forbach, mariage du 2 septembre 1823 de Guillaume Arnould et Louise Walter, n° 173 · 9 NUM /230EC9, vue 191](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/191) | 7 |
@@ -963,7 +963,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | VS99 | [Insee • Décès de Jean-Louis Schmitt le 12 décembre 1998 à Briey, acte n° 442, enregistré dans le fichier annuel 1999](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190038/deces-1999.txt) | 0 |
 | WX33 | [Raymond Starck • Anna Margarethe Zimmer, comparaison des dates de 1710 et 1781](https://gw.geneanet.org/poupy7?lang=no&n=zimmer&oc=1&p=anna+margarethe) | 3 |
 | WX34 | [Jean Jacques Albrecht • Jacob Becker à Petite-Rosselle](https://gw.geneanet.org/jjsand?lang=no&n=becker&p=jacob) | 2 |
-| WX35 | [Jean Jacques Albrecht • Barbe Bauer à Farébersviller](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=barbe) | 2 |
+| WX35 | [Jean Jacques Albrecht • Barbe Bauer à Farébersviller](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=barbe) | 4 |
 | RW1 | [AD Moselle • Rohrbach-lès-Bitche, baptême d’Agnès Wecker, 6 septembre 1676 · 9 NUM /592ED1E1, vue 7](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/7) | 3 |
 | RW2 | [Geneanet • Dominique Braun Courtot, décès d’une Agnès Wecker épouse de Jean Keller, relevé du Groupement des cercles généalogiques de Moselle](https://gw.geneanet.org/dbrauncourtot?lang=en&n=wecker&p=agnes) | 2 |
 | RW3 | [AD Moselle • Rohrbach-lès-Bitche, Anne Élisabeth Wecker, naissance le 15 et baptême le 16 janvier 1716 · 9 NUM /592ED1E1, vue 79](https://www.archives57.com/ark:/23948/1480325.1827761/dao/0/79) | 3 |
@@ -986,7 +986,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | WX36 | [Geneanet • Arbre schweikert, Michel Piette, tisserand à Vieille-Verrerie](https://gw.geneanet.org/schweikert?lang=fr&n=piette&oc=1&p=michel) | 3 |
 | WX37 | [Geneanet • Arbre schweikert, Jean Nicolas Piette, scieur de long](https://gw.geneanet.org/schweikert?lang=fr&n=piette&p=jean+nicolas) | 4 |
 | WX38 | [Geneanet • Arbre schweikert, Catherine Becker](https://gw.geneanet.org/schweikert?lang=fr&n=becker&oc=42&p=catherine) | 4 |
-| WX39 | [Geneanet • Arbre schweikert, Barbe Baur ou Bauer](https://gw.geneanet.org/schweikert?lang=fr&n=baur&p=barbe) | 3 |
+| WX39 | [Geneanet • Arbre schweikert, Barbe Baur ou Bauer](https://gw.geneanet.org/schweikert?lang=fr&n=baur&p=barbe) | 5 |
 | WX40 | [Geneanet • Arbre genede, Susanne Denne de Spiesen](https://gw.geneanet.org/genede?lang=en&n=denne&p=susanne) | 4 |
 | WX41 | [Geneanet • Arbre kraeuter2, Johann Konrad Wachs](https://gw.geneanet.org/kraeuter2?lang=en&n=wachs&p=johann+konrad) | 2 |
 | WX42 | [Geneanet • Arbre genede, Peter Denne, laboureur](https://gw.geneanet.org/genede?lang=en&n=denne&oc=4&p=peter) | 4 |
@@ -2419,13 +2419,13 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SFL42 | [Rudolf Klein • Vorfahrenliste, p. 42, nos 4320 et 4321, la fille d’Endres en 1542 et dans le Schaftbuch de 1622, f. 143 verso](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=42) | 4 |
 | SFL47 | [Rudolf Klein • Vorfahrenliste, p. 47, nos 8642 et 8643, Endres et Greth](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=47) | 2 |
 | SFP35 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 35, Apollonia et Sinn Frantz, Anna Maria Führer et Hans dit « Lang-Hans »](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=35) | 5 |
-| SFP60 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 60, Anna Gertrud, Anna Katharina, Chun et Frantz Karrenbauer](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=60) | 5 |
+| SFP60 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 60, Anna Gertrud, Anna Katharina, Chun et Frantz Karrenbauer, Jakob Karren et Gertrud, Margaretha et Velten Büch](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=60) | 9 |
 | SFP61 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 61, les deux Johann et les enfants Karrenbauer](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=61) | 0 |
 | SFP62 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 62, les trois épouses de Valentin](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=62) | 3 |
 | SFP79 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 79, les Lützenburger de Völklingen](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=79) | 7 |
 | SFP80 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 80, Jacob, Kaspar, Merten et leurs épouses](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=80) | 5 |
 | SFP94 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 94, Magdalena et Kaspar](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=94) | 2 |
-| SFP124 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 124, Dorothea Schuh et Hans Lützenburger](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=124) | 1 |
+| SFP124 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 124, Dorothea Schuh et Hans Lützenburger, Margarethe Schuster et Johannes Peter Huppert](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=124) | 2 |
 | SFP126 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 126, Endres Sienen](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=126) | 2 |
 | SFB193 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 193, unions Karrenbauer et Eberhard](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=193) | 3 |
 | SFL15 | [Rudolf Klein • Vorfahrenliste, p. 15, nos 304 et 305, Christoph Kurtz et Elisabeth Lützenburger](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=15) | 3 |
@@ -2438,7 +2438,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SFL43 | [Rudolf Klein • Vorfahrenliste, p. 43, nos 4864 à 4867, Hans Kurtz dit Fischer et Hans Peden](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=43) | 5 |
 | SFB86 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 86, Augustin Eberhard](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=86) | 3 |
 | SFB194 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 194, les trois épouses de Valentin](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=194) | 3 |
-| SFB235 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 235, les Kurtz de Völklingen, Maria Kurtz et Hartmann Gretz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) | 6 |
+| SFB235 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 235, les Kurtz de Völklingen, Maria Kurtz et Hartmann Gretz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) | 10 |
 | SFB270 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 270, Daniel et Elisabeth Lützenburger, Anna Katharina et Hans Georg Gretz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=270) | 4 |
 | SFB362 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 362, Katharina Rücken et Konrad Kurtz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=362) | 2 |
 | SFP122 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 122, Else Schneider](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=122) | 2 |
@@ -2541,10 +2541,10 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RSR409 | [Geneanet • go2sellef, Eva Schwarzbach, mère proposée pour Johann Peter](https://gw.geneanet.org/go2sellef?lang=nl&n=schwarzbach&p=eva) | 1 |
 | RSR410 | [Geneanet • go2sellef, Johann Anton Jäger, mariage de 1793 à Blieskastel](https://gw.geneanet.org/go2sellef?lang=nl&n=jager&p=johann+anton) | 3 |
 | RSR411 | [Geneanet • go2sellef, Elisabeth Fischbach et ses deux filles](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=elisabeth) | 5 |
-| RSR822 | [Geneanet • go2sellef, Peter Fischbach, mariage de 1763 à Kölln](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=peter) | 3 |
-| RSR823 | [Geneanet • go2sellef, Anna Margaretha Meyer de Hilschbach](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=2&p=anna+margaretha) | 5 |
-| RSR1646 | [Geneanet • go2sellef, Johann Meyer, mariage de 1729 à Forbach à retrouver](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=6&p=johann) | 3 |
-| RSR1647 | [Geneanet • go2sellef, Susanne Wolff, donnée originaire de Schœneck](https://gw.geneanet.org/go2sellef?lang=nl&n=wolff&p=susanne) | 3 |
+| RSR822 | [Geneanet • go2sellef, Peter Fischbach, mariage de 1763 à Kölln](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&oc=1&p=peter) | 5 |
+| RSR823 | [Geneanet • go2sellef, Anna Margaretha Meyer de Hilschbach](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=2&p=anna+margaretha) | 9 |
+| RSR1646 | [Geneanet • go2sellef, Johann Meyer, mariage de 1729 à Forbach à retrouver](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&oc=6&p=johann) | 5 |
+| RSR1647 | [Geneanet • go2sellef, Susanne Wolff, donnée originaire de Schœneck](https://gw.geneanet.org/go2sellef?lang=nl&n=wolff&p=susanne) | 5 |
 | RSR824 | [Geneanet • Kurt Grathwohl, Johann Leinenbach, les enfants des deux unions à Schwarzenholz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&oc=5&p=johann) | 5 |
 | RSR825 | [Geneanet • Kurt Grathwohl, Margarethe Engstler, mère du tailleur](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=engstler&p=margarethe) | 3 |
 | RSR1648 | [Geneanet • Kurt Grathwohl, Simon Leinenbach à Schwarzenholz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=leinenbach&p=simon) | 5 |
@@ -2662,6 +2662,263 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SAVM1 | [Ville de Saint-Avold • Archives municipales, registres paroissiaux et d’état civil sur microfiches, 1645–1900](https://www.saint-avold.fr/decouvrir/archives-municipales/) | 0 |
 | SAVM2 | [Geneanet • André Thomas, Pierre Muller, cloutier, fils de Nicolas et d’Elisabeth Muller, mariage avec Catherine Mathieu](https://gw.geneanet.org/anthomas?lang=fr&n=muller&oc=1&p=pierre) | 5 |
 | SAVM3 | [Geneanet • lionelp78, Pierre Muller, mariage du 29 avril 1815 et six enfants, d’après nadine35135](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=4&p=pierre) | 5 |
+| YRB63 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 63, Engel Brück et Hans Peter Kurtz dans la région de Wehrden](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=63) | 2 |
+| YRB180 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 180, Hans et Johannet, Joachim et Maria Elisabeth Polster ou Bolster](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=180) | 5 |
+| YRB340 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 340, Maria Elisabeth Polster, née en 1630 à Sarrebruck, et Joachim Huppert](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=340) | 1 |
+| YRP16 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 16, Maria Elisabeth Bolster et Joachim Huppert](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=16) | 2 |
+| YRP54 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 54, les ménages Huppert de Walpershofen et les deux unions d’Elisabeth](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=54) | 3 |
+| YR1392 | [Geneanet • Andreas Zewe, Johannes Huppert, sépulture à Kölln le 5 janvier 1732](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&oc=2&p=johannes) | 5 |
+| YR1393 | [Geneanet • Andreas Zewe, Margarethe Schumacher, sépulture à Hilschbach](https://gw.geneanet.org/andreaszewe?lang=en&n=schumacher&oc=1&p=margarethe) | 3 |
+| YRJHP | [Geneanet • Andreas Zewe, Johannes Peter Huppert et Margarethe Schuster, seconde notice à comparer](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=johannes+peter) | 4 |
+| YREHP | [Geneanet • Andreas Zewe, Elisabeth Huppert et Christian Hubig, Kölln, 9 janvier 1703](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=elisabeth) | 1 |
+| YR2784 | [Geneanet • Andreas Zewe, Joachim Huppert de Walpershofen et ses enfants](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=joachim) | 5 |
+| YR2785 | [Geneanet • Andreas Zewe, Maria Elisabetha Bolster de Sarrebruck](https://gw.geneanet.org/andreaszewe?lang=en&n=bolster&p=maria+elisabetha) | 3 |
+| YR5568 | [Geneanet • Andreas Zewe, Hans Huppert de Herchenbach](https://gw.geneanet.org/andreaszewe?lang=en&n=huppert&p=hans) | 3 |
+| YR5569 | [Geneanet • Andreas Zewe, Johannett, mère proposée de Joachim](https://gw.geneanet.org/andreaszewe?lang=en&n=&p=johannett) | 3 |
+| YR10756 | [Geneanet • Édouard Jacobs, Konrad Kurtz, tisserand et échevin, Hans Peter et Christoph](https://gw.geneanet.org/ejacobs?lang=fr&n=kurtz&p=konrad) | 3 |
+| YR10757 | [Geneanet • Édouard Jacobs, Catharina, épouse de Konrad et mère de trois enfants](https://gw.geneanet.org/ejacobs?lang=fr&n=nn&oc=3&p=catharina) | 2 |
+| YRZKON | [Geneanet • rzender, Konrad Kurtz, RZ 4832, biens engagés en 1636 et récupérés en 1659](https://gw.geneanet.org/rzender?lang=en&n=kurtz&oc=1&p=konrad) | 4 |
+| YRZHP | [Geneanet • rzender, Hans Peter Kurtz, RZ 2416, Völklingen-Wehrden n° 1005](https://gw.geneanet.org/rzender?lang=en&n=kurtz&p=hans+peter) | 2 |
+| YRZABIS | [Geneanet • rzender, Anna Barbara Kurtz, naissance estimée vers 1668](https://gw.geneanet.org/rzender?lang=en&n=kurtz&p=anna+barbara) | 1 |
+| YRZEB | [Geneanet • rzender, Engel Brück, RZ 2417, et sa sœur Katharina](https://gw.geneanet.org/rzender?lang=en&n=bruck&p=engel) | 4 |
+| YRZEL | [Geneanet • rzender, Engel Löw, parents proposés et famille de Heusweiler n° 616](https://gw.geneanet.org/rzender?lang=en&n=low&p=engel) | 1 |
+| YRZ10758 | [Geneanet • rzender, Hans Brück, les deux filles et le gage de 1664, Heusweiler n° 616](https://gw.geneanet.org/rzender?lang=en&n=bruck&oc=2&p=hans) | 3 |
+| YRMOBH | [Geneanet • Monique Amann, Hans Brück, actes cités de 1661 à 1666, LAS 22-2408/I, f. 409 et II, p. 127 et f. 154](https://gw.geneanet.org/moniama?lang=fr&n=bruck&p=hans) | 2 |
+| YRMOEB | [Geneanet • Monique Amann, Engel Brück, fille de Hans et d’Angela Loew](https://gw.geneanet.org/moniama?lang=fr&n=bruck&p=engel) | 4 |
+| YRMOBL | [Geneanet • Monique Amann, Angela Loew, graphie Engel dans les relevés des transactions du couple](https://gw.geneanet.org/moniama?lang=fr&n=loew&p=angela) | 1 |
+| YR21516 | [Geneanet • rzender, Peter Brück de Berschweiler, référence à Ludwig Luckenbill, 1969, n° 616](https://gw.geneanet.org/rzender?lang=en&n=bruck&oc=3&p=peter) | 4 |
+| YR21517 | [Geneanet • rzender, Merg Clesen de Reisweiler, Hans et Mathias Brück](https://gw.geneanet.org/rzender?lang=en&n=clesen&p=merg) | 4 |
+| YR43032 | [Geneanet • rzender, Nikolaus Brück et son fils Peter, renvoi à l’OFB Oberamt Ottweiler-Köllerbachtal](https://gw.geneanet.org/rzender?lang=en&n=bruck&oc=2&p=nikolaus) | 4 |
+| YR43035 | [Geneanet • rzender, Engel Clesen et l’héritage du 10 novembre 1609 au Heinzengut](https://gw.geneanet.org/rzender?lang=en&n=clesen&p=engel) | 4 |
+| YR86064 | [Geneanet • rzender, Hanß Brück, décès proposé le 9 mai 1587 à Berschweiler](https://gw.geneanet.org/rzender?lang=en&n=bruck&p=hansz) | 3 |
+| YR86065 | [Geneanet • rzender, Gertrud de Rittenhofen et son fils Nikolaus](https://gw.geneanet.org/rzender?lang=en&n=n&oc=5&p=gertrud) | 3 |
+| YR86070 | [Geneanet • rzender, Heintzen Kläs et Elß Peters, union proposée en 1564](https://gw.geneanet.org/rzender?lang=en&n=klas&p=heintzen) | 3 |
+| YR86071 | [Geneanet • rzender, Elß Peters, née vers 1540 selon la notice](https://gw.geneanet.org/rzender?lang=en&n=peters&p=elsz) | 3 |
+| YR172143 | [Geneanet • rzender, Aubry Weber von Sellerbach, décès incompatible avec la naissance d’Elß](https://gw.geneanet.org/rzender?lang=en&n=weber+von+sellerbach&p=aubry) | 1 |
+| YR2910 | [Geneanet • arbre schweikert, Michel Baur, mariage de Farébersviller du 28 octobre 1692](https://gw.geneanet.org/schweikert?lang=fr&n=baur&p=michel) | 4 |
+| YR2911 | [Geneanet • arbre schweikert, Anne Marie Juncker et ses filles Barbe et Suzanne](https://gw.geneanet.org/schweikert?lang=fr&n=juncker&p=anne+marie) | 4 |
+| YR5820 | [Geneanet • arbre schweikert, Mathias Bauer, laboureur, décès du 5 décembre 1697](https://gw.geneanet.org/schweikert?lang=fr&n=bauer&oc=5&p=mathias) | 2 |
+| YR5821 | [Geneanet • arbre schweikert, Catharina Fausse, décès proposé le 16 août 1698](https://gw.geneanet.org/schweikert?lang=fr&n=fausse&p=catharina) | 2 |
+| YR5822 | [Geneanet • arbre schweikert, Jean Nicolas Juncker, le meunier, décès en novembre 1706](https://gw.geneanet.org/schweikert?lang=fr&n=juncker&p=jean+nicolas) | 2 |
+| YR5823 | [Geneanet • arbre schweikert, Marguerite Bläss, décès du 17 septembre 1737](https://gw.geneanet.org/schweikert?lang=fr&n=blass&p=marguerite) | 2 |
+| YRSAND0 | [Geneanet • Jean Jacques Albrecht, Michel Bauer, parents et union de 1692](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=michel) | 4 |
+| YRSAND1 | [Geneanet • Jean Jacques Albrecht, Anne Marie Juncker, épouse de Michel et mère de Barbe](https://gw.geneanet.org/jjsand?lang=no&n=juncker&p=anne+marie) | 4 |
+| YRSAND4 | [Geneanet • Jean Jacques Albrecht, Mathias Bauer, décès du 5 décembre 1697](https://gw.geneanet.org/jjsand?lang=no&n=bauer&p=mathias) | 2 |
+| YRSAND5 | [Geneanet • Jean Jacques Albrecht, Catherine Fausseur, décès proposé le 18 août 1698](https://gw.geneanet.org/jjsand?lang=no&n=fausseur&p=catherine) | 2 |
+| YRSAND6 | [Geneanet • Jean Jacques Albrecht, Jean Nicolas Juncker, décès en décembre 1706](https://gw.geneanet.org/jjsand?lang=no&n=juncker&p=jean+nicolas) | 2 |
+| YRSAND7 | [Geneanet • Jean Jacques Albrecht, Marguerite Lessi, épouse de Jean Nicolas, décès du 17 septembre 1737](https://gw.geneanet.org/jjsand?lang=no&n=lessi&p=marguerite) | 2 |
+| YRG2814491 | [GeoNames • Walpershofen (Sarre), repère géographique](https://www.geonames.org/2814491) | 3 |
+| YRG2906165 | [GeoNames • Herchenbach (Sarre), repère géographique](https://www.geonames.org/2906165) | 1 |
+| YRG2949911 | [GeoNames • Berschweiler (Sarre), repère géographique](https://www.geonames.org/2949911) | 5 |
+| YRG2848509 | [GeoNames • Reisweiler (Sarre), repère géographique](https://www.geonames.org/2848509) | 2 |
+| YRP73 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 73, Anna Barbara Kurtz, décès avant 1691](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=73) | 2 |
+| YRP139 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 139, les deux unions attribuées à Johann Jacob Trunzler](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=139) | 2 |
+| PRHF1 | [Geneanet • Jean-Pierre List, Valentin Feibel, dit Feipel, source déclarée Bernard Koeberlé](https://gw.geneanet.org/jplist?lang=fr&n=feibel&p=valentin) | 2 |
+| PRHF2 | [Geneanet • sichel57, Valentin Feibel, ses parents et sa fille Margarètha](https://gw.geneanet.org/sichel57?lang=fr&n=feibel&p=valentin) | 4 |
+| PRHF3 | [Geneanet • Bernard Koeberlé, Valentin Feibel et Marie Metzinger, mariage de 1716 à Saint-Avold](https://gw.geneanet.org/koebern?lang=fr&n=feibel+feibel&p=valentin) | 4 |
+| PRHF4 | [Geneanet • Bernard Koeberlé, Marguerite Dourbecker, mère de Valentin](https://gw.geneanet.org/koebern?lang=fr&n=dourbecker&p=marguerite) | 1 |
+| PRHF5 | [Geneanet • Bernard Koeberlé, Jean Feibel ou Feipel et Marguerite Dourbecker](https://gw.geneanet.org/koebern?lang=fr&n=feibel+feibel&p=jean) | 1 |
+| PRHP1 | [Geneanet • Hans-Martin Rupp, Angela Paulus, mariage à Nalbach en 1688](https://gw.geneanet.org/hrupp1?lang=fr&n=paulus&p=angela) | 2 |
+| PRHP2 | [Geneanet • Michael Hilt, Angela Paulus et son fils Jean Augustin, né en 1691](https://gw.geneanet.org/michaelhilt?lang=fr&n=paulus&p=angela) | 2 |
+| PRHP4 | [Geneanet • Roland Schober, Angela Paulus, née en 1666 selon cet arbre](https://gw.geneanet.org/rschober?lang=fr&n=paulus&oc=1&p=angela) | 3 |
+| PRHP8 | [Geneanet • Roland Schober, Clas Müller, décès indiqué après 1624](https://gw.geneanet.org/rschober?lang=fr&n=muller&p=clas) | 1 |
+| PRHP9 | [Geneanet • Stefan Klein, Adam Paulus, renvoi à H.-P. Klauck, familles de la vallée de Nalbach, p. 380, n° 1072](https://gw.geneanet.org/kastellan?lang=fr&n=paulus&p=adam) | 3 |
+| PRHP10 | [Geneanet • Andreas Zewe, Adam Paulus et ses enfants, famille 1072 de Nalbach](https://gw.geneanet.org/andreaszewe?lang=fr&n=paulus&p=adam) | 3 |
+| PRHP14 | [Geneanet • Stefan Klein, Anna Müller, épouse Paulus, renvoi à Klauck, p. 380, n° 1072](https://gw.geneanet.org/kastellan?lang=fr&n=muller&p=anna) | 2 |
+| PRHP15 | [Geneanet • Andreas Zewe, Michel Paulus de Körprich, père d’Adam et Friedrich](https://gw.geneanet.org/andreaszewe?lang=fr&n=paulus&oc=2&p=michel) | 1 |
+| PRHP16 | [Geneanet • Stefan Klein, Michel Paulus, habitant de Körprich en 1632 selon la fiche, renvoi à Klauck, n° 1071](https://gw.geneanet.org/kastellan?lang=fr&n=paulus&p=michel) | 1 |
+| PRHP18 | [Geneanet • Andreas Zewe, Clas Müller, Gertrud et leurs deux filles](https://gw.geneanet.org/andreaszewe?lang=fr&n=muller&p=clas) | 3 |
+| PRHP19 | [Geneanet • Stefan Klein, Clas Müller, père d’Anna à Nalbach](https://gw.geneanet.org/kastellan?lang=fr&n=muller&p=clas) | 2 |
+| PRHP20 | [Geneanet • Andreas Zewe, Michael Müller, mort à Nalbach le 30 octobre 1632](https://gw.geneanet.org/andreaszewe?lang=fr&n=muller&oc=11&p=michael) | 1 |
+| PRHP21 | [Geneanet • Stefan Klein, Michael Müller, fils de Johann](https://gw.geneanet.org/kastellan?lang=fr&n=muller&p=michael) | 2 |
+| PRHP22 | [Geneanet • Roland Schober, Johann Müller et le nom Meiers à Piesbach](https://gw.geneanet.org/rschober?lang=fr&n=muller&oc=35&p=johann) | 2 |
+| PRHP23 | [Geneanet • Roland Michely, Clas Müller, date de décès incompatible avec la naissance proposée pour Anna](https://gw.geneanet.org/rmichely?lang=fr&n=muller&p=clas) | 1 |
+| PRHP24 | [Geneanet • smalbernard, Clas Müller, né à Nalbach selon cet arbre](https://gw.geneanet.org/smalbernard?lang=fr&n=muller&p=clas) | 1 |
+| PRHP25 | [Geneanet • Stefan Klein, Johann Müller, meunier à Nalbach](https://gw.geneanet.org/kastellan?lang=fr&n=muller&oc=5&p=johann) | 1 |
+| PRHP26 | [Geneanet • Roland Schober, Adam Meiers, meunier de Piesbach](https://gw.geneanet.org/rschober?lang=fr&n=meiers&oc=3&p=adam) | 2 |
+| PRHP27 | [Geneanet • Roland Schober, Lode Meiers, datation estimée vers 1490](https://gw.geneanet.org/rschober?lang=fr&n=meiers&p=lode) | 1 |
+| PRHP28 | [Geneanet • Klemens Kasten, Adam Meiers, changement de nom signalé pour les enfants](https://gw.geneanet.org/kkasten?lang=fr&n=meiers&p=adam) | 2 |
+| PRHR1 | [Geneanet • Roland Michely, Nikolaus Reuter et Engel Baltzer, mariage ou baptême en 1690 ?](https://gw.geneanet.org/rmichely?lang=fr&n=reuter&oc=3&p=nikolaus) | 3 |
+| PRHR2 | [Geneanet • Roland Michely, Nicolaus Reuter et Maria, limite du 22 mars 1691](https://gw.geneanet.org/rmichely?lang=fr&n=reuter&oc=1&p=nicolaus) | 2 |
+| PRHR4 | [Geneanet • Bernd Arnemann, Agnes Reuter, baptême proposé le 31 octobre 1690](https://gw.geneanet.org/barnemann?lang=fr&n=reuter&p=agnes) | 2 |
+| PRHR5 | [Geneanet • Andreas Zewe, Agnes Reuter, année de naissance proposée en 1692](https://gw.geneanet.org/andreaszewe?lang=fr&n=reuter&p=agnes) | 1 |
+| PRHR6 | [Geneanet • Bernd Arnemann, Nikolaus Reuter et Maria, les parents du Nikolaus né en 1653](https://gw.geneanet.org/barnemann?lang=fr&n=reuter&oc=10&p=nikolaus) | 4 |
+| PRHR7 | [Geneanet • Bernd Arnemann, Nikolaus Reuter, mort en 1716, et Angelika Baltzer](https://gw.geneanet.org/barnemann?lang=fr&n=reuter&oc=5&p=nikolaus) | 4 |
+| PRHR9 | [Geneanet • Bernd Arnemann, Johannes Reuter et Agnes à Pachten](https://gw.geneanet.org/barnemann?lang=fr&n=reuter&oc=1&p=johannes) | 2 |
+| PRHR10 | [Geneanet • Bernd Arnemann, Nikolaus Reuter, père de Johannes à Pachten](https://gw.geneanet.org/barnemann?lang=fr&n=reuter&oc=7&p=nikolaus) | 1 |
+| PRHR11 | [Geneanet • Hans-Martin Rupp, Johannes Reuter et Agnes, décès entre 1626 et 1634](https://gw.geneanet.org/hrupp1?lang=fr&n=reuter&p=johannes) | 5 |
+| PRHR12 | [Geneanet • Wolfgang Weber, Nickel Reuter et Maria à Pachten](https://gw.geneanet.org/funken?lang=fr&n=reuter&p=nickel) | 2 |
+| PRHR13 | [Geneanet • Andreas Zewe, Nickel Reuter et son fils Johannes, datation divergente](https://gw.geneanet.org/andreaszewe?lang=fr&n=reuter&p=nickel) | 1 |
+| PRHR14 | [Geneanet • Bernd Arnemann, Theiss Reuter, décès proposé en 1567](https://gw.geneanet.org/barnemann?lang=fr&n=reuter&p=theiss) | 1 |
+| PRHR15 | [Geneanet • Bernd Arnemann, Jacob Reuter, décès proposé en 1576](https://gw.geneanet.org/barnemann?lang=fr&n=reuter&oc=2&p=jacob) | 1 |
+| PRHR17 | [Geneanet • Thomas Schmitt, Theiss Reuter à Pachten, renvois KBT 5406.1 et 5414](https://gw.geneanet.org/thomas1805?lang=fr&n=reuter&p=theiss) | 2 |
+| PRHR18 | [Geneanet • dilo061, Theiss Reuter, mentions de 1567 à 1595 d’après A. Deynet, Unsere Heimat, 2/1984](https://gw.geneanet.org/dilo061?lang=fr&n=reuter&p=theiss) | 1 |
+| PRHR19 | [Geneanet • Thomas Schmitt, Jakob Reuter, renvoi KBT 5406](https://gw.geneanet.org/thomas1805?lang=fr&n=reuter&p=jakob) | 1 |
+| PRHR20 | [Geneanet • dilo061, Jakob Reuter en 1567 d’après A. Deynet, Unsere Heimat, 2/1984](https://gw.geneanet.org/dilo061?lang=fr&n=reuter&p=jakob) | 1 |
+| PRHR21 | [Geneanet • Thomas Schmitt, Nikolaus dit Nickel, messager de Pachten, renvois KBT 5414.1 et 5410](https://gw.geneanet.org/thomas1805?lang=fr&n=reuter&p=nikolaus+nickel) | 4 |
+| PRHL1 | [Geneanet • Jean-Pierre Conter, Pierre Louis, baptême de 1733 et deux unions](https://gw.geneanet.org/jconter?lang=fr&n=louis&p=pierre) | 5 |
+| PRHL2 | [Geneanet • Jean-Pierre Conter, Anne-Catherine Grevers, baptême à Grosshemmersdorf](https://gw.geneanet.org/jconter?lang=fr&n=grevers&p=anne+catherine) | 1 |
+| PRHL3 | [Geneanet • Jean-Pierre Conter, Pierre Philippe Louis, de Rammelfangen à Hemmersdorf](https://gw.geneanet.org/jconter?lang=fr&n=louis&p=pierre+philippe) | 1 |
+| PRHL5 | [Geneanet • riedheim, Philipp Louis, renvoi à H.-G. Dauster, familles d’Ihn et Rammelfangen, nos 851.5 et 853](https://gw.geneanet.org/riedheim?lang=fr&n=louis&oc=4&p=philipp) | 3 |
+| PRHL6 | [Geneanet • Jean-Marie Stourm, Anna Catharina Grever ou Greber, fille de Leonhard et Anna Maria](https://gw.geneanet.org/jeanstourm?lang=fr&n=grever&p=anna+catharina) | 3 |
+| PRHL7 | [Geneanet • domburlett, Anna Catharina Grever, renvoi à Jean-Marie Stourm](https://gw.geneanet.org/domburlett?lang=fr&n=grever+greber&p=anna+catharina) | 2 |
+| PRHL8 | [Geneanet • Jean-Marie Stourm, Philipp Louis ou Luy, baptême à Ihn](https://gw.geneanet.org/jeanstourm?lang=fr&n=louis&p=philipp) | 1 |
+| PRHL9 | [Geneanet • riedheim, Barbara Lanio ou Weissgerber, Dauster, nos 851 et 858](https://gw.geneanet.org/riedheim?lang=fr&n=lanio&p=barbara) | 2 |
+| PRHL10 | [Geneanet • riedheim, Paul Ludwig ou Louis, Dauster, nos 851 et 858](https://gw.geneanet.org/riedheim?lang=fr&n=ludwig&p=paul) | 2 |
+| PRHL11 | [Geneanet • Jean-Marie Stourm, Anna Maria Geel, ses mariages de 1699 et 1704](https://gw.geneanet.org/jeanstourm?lang=fr&n=geel&p=anna+maria) | 3 |
+| PRHL12 | [Geneanet • Jean-Marie Stourm, Leonhard Graeber, Graever ou Grewer, décès en 1744](https://gw.geneanet.org/jeanstourm?lang=fr&n=graeber&p=leonhard) | 1 |
+| PRHL13 | [Geneanet • Jean-Marie Stourm, Anton Geel, fils de Philipp et Johannetta](https://gw.geneanet.org/jeanstourm?lang=fr&n=geel&p=anton) | 1 |
+| PRHL14 | [Geneanet • Jean-Marie Stourm, Margaretha Bischoffs à Grosshemmersdorf](https://gw.geneanet.org/jeanstourm?lang=fr&n=bischoffs&p=margaretha) | 1 |
+| PRHL15 | [Geneanet • domburlett, Anna Maria Gehl, renvoi à Lorraine 3 Frontières](https://gw.geneanet.org/domburlett?lang=fr&n=gehl&oc=2&p=anna+maria) | 2 |
+| PRHL16 | [Geneanet • Jean-Marie Stourm, Philipp Gehl, père d’Anton](https://gw.geneanet.org/jeanstourm?lang=fr&n=gehl&p=philipp) | 1 |
+| PRHL17 | [Geneanet • Jean-Marie Stourm, Johannetta Altmeier, fille d’Adam et Christina](https://gw.geneanet.org/jeanstourm?lang=fr&n=altmeier&p=johannetta) | 3 |
+| PRHL18 | [Geneanet • Jean-Marie Stourm, Peter Gehl, décès après le 30 octobre 1635](https://gw.geneanet.org/jeanstourm?lang=fr&n=gehl&oc=1&p=peter) | 1 |
+| PRHL20 | [Geneanet • Jean-Marie Stourm, Christina Juncker, fille de Hans et Maria](https://gw.geneanet.org/jeanstourm?lang=fr&n=juncker&p=christina) | 3 |
+| PRHL21 | [Geneanet • Jean-Marie Stourm, Adam Altmeyers, en vie en décembre 1634](https://gw.geneanet.org/jeanstourm?lang=fr&n=altmeyers&p=adam) | 1 |
+| PRHL22 | [Geneanet • Hans-Martin Rupp, Philipp Gehl, livre de familles de Lisdorf n° 1110.1](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&p=philipp) | 2 |
+| PRHL23 | [Geneanet • Hans-Martin Rupp, Peter Gehl à Wallerfangen, extrait du tabellionage du 12 octobre 1624, tome II, n° 1655](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&oc=18&p=peter) | 4 |
+| PRHL24 | [Geneanet • Stefan Graf, Peter Gehl, même extrait du tabellionage et renvois aux livres de familles](https://gw.geneanet.org/joster61?lang=fr&n=gehl&p=peter) | 3 |
+| PRHL26 | [Geneanet • Jean-Marie Stourm, Hans Juncker, limites de décès entre 1600 et 1605](https://gw.geneanet.org/jeanstourm?lang=fr&n=juncker&p=hans) | 2 |
+| PRHL27 | [Geneanet • bousb, Johannetta Altmeier, dates divergentes du mariage et du décès](https://gw.geneanet.org/bousb?lang=fr&n=altmeier&p=johannetta) | 5 |
+| PRHL29 | [Geneanet • domburlett, Philipp Gehl, date de mariage et décès d’Anton à contrôler](https://gw.geneanet.org/domburlett?lang=fr&n=gehl&oc=1&p=philipp) | 2 |
+| PRHL30 | [Geneanet • Hans-Martin Rupp, Anton Gehl, fils de Philipp, décès proposé en 1731](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&p=anton) | 3 |
+| PRHL31 | [Geneanet • Hans-Martin Rupp, Ruprecht Gehl, livre de familles de Lisdorf n° 1107](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&p=ruprecht) | 3 |
+| PRHL32 | [Geneanet • Hans-Martin Rupp, Anna Altmaier, dite Altmaiers Engen](https://gw.geneanet.org/hrupp1?lang=fr&n=altmaier&oc=2&p=anna) | 1 |
+| PRHL33 | [Geneanet • Stefan Graf, Ruprecht Gehl, tonnelier de Lisdorf](https://gw.geneanet.org/joster61?lang=fr&n=gehl&p=ruprecht) | 3 |
+| PRHL34 | [Geneanet • Hans-Martin Rupp, Weyrich Geider et sa fille Anna](https://gw.geneanet.org/hrupp1?lang=fr&n=geider&p=weyrich) | 1 |
+| PRHL35 | [Geneanet • Hans-Martin Rupp, Gertrud Arnual, Meyer ou Arnold](https://gw.geneanet.org/hrupp1?lang=fr&n=arnual&p=gertrud) | 3 |
+| PRHL37 | [Geneanet • Hans-Martin Rupp, Hans Gehl, tonneliers de 1557 et livre de familles de Lisdorf n° 1104](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&oc=2&p=hans) | 1 |
+| PRHL38 | [Geneanet • Hans-Martin Rupp, Johannetta Altmaier, livre de familles de Lisdorf n° 1110.1](https://gw.geneanet.org/hrupp1?lang=fr&n=altmaier&p=johannetta) | 2 |
+| PRHL39 | [Geneanet • Stefan Graf, Gertrud Arnold et la maison de Wallerfangen](https://gw.geneanet.org/joster61?lang=fr&n=arnold&p=gertrud) | 3 |
+| PRHL40 | [Geneanet • Hans-Martin Rupp, Heinzen Arnual Meyer et les familles de Bous](https://gw.geneanet.org/hrupp1?lang=fr&n=meyer&p=heinzen+arnual) | 3 |
+| PRHL41 | [Geneanet • Stefan Graf, Weyrich Geider, dit Altmeyer](https://gw.geneanet.org/joster61?lang=fr&n=geider&p=weyrich) | 1 |
+| PRHL42 | [Geneanet • Jean-Pierre Conter, Marie Louis, épouse de Jean Kieffer à Hestroff](https://gw.geneanet.org/jconter?lang=fr&n=louis&oc=1&p=marie) | 5 |
+| PRHL43 | [Geneanet • Hans-Martin Rupp, Margaretha et Hans Gehl, réserve sur la date du mariage](https://gw.geneanet.org/hrupp1?lang=fr&n=nn&oc=29&p=margaretha) | 1 |
+| PRHL44 | [Geneanet • Stefan Graf, Anna Altmayer, renvois à Lisdorf nos 1107 et 1104.2](https://gw.geneanet.org/joster61?lang=fr&n=altmayer&p=anna) | 2 |
+| PRHL45 | [Geneanet • Hans-Martin Rupp, Hans Gehl, mort en 1526, chronologie à vérifier](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&oc=1&p=hans) | 1 |
+| PRHL46 | [Geneanet • Hans-Martin Rupp, Adam Altmayer, fils de Hein et Maria](https://gw.geneanet.org/hrupp1?lang=fr&n=altmayer&p=adam) | 3 |
+| PRHL47 | [Geneanet • Hans-Martin Rupp, Hein Altmayer et ses deux unions, renvoi au livre de familles de Hemmersdorf](https://gw.geneanet.org/hrupp1?lang=fr&n=altmayer&p=hein) | 2 |
+| PRHL48 | [Geneanet • Hans-Martin Rupp, Christine Juncker et Adam Altmayer](https://gw.geneanet.org/hrupp1?lang=fr&n=juncker&p=christine) | 1 |
+| PRHL49 | [Geneanet • Hans-Martin Rupp, Heinz Meyer et Margareth Acker, renvoi à Bous](https://gw.geneanet.org/hrupp1?lang=fr&n=meyer&p=heinz) | 2 |
+| PRHL50 | [Geneanet • Hans-Martin Rupp, Margareth Acker, dates à contrôler](https://gw.geneanet.org/hrupp1?lang=fr&n=acker&p=margareth) | 2 |
+| PRHL52 | [Geneanet • Jean-Marie Stourm, Maria, épouse de Hans Juncker](https://gw.geneanet.org/jeanstourm?lang=fr&n=inconnu&oc=8&p=maria) | 1 |
+| PRHL53 | [Geneanet • Hans-Martin Rupp, Catharina, épouse de Heinzen Arnual Meyer](https://gw.geneanet.org/hrupp1?lang=fr&n=nn&oc=5&p=catharina) | 1 |
+| PRHG1 | [Wikipédia en allemand • Körprich, repère géographique](https://de.wikipedia.org/wiki/K%C3%B6rprich) | 1 |
+| PRHG2 | [Wikipédia en allemand • Piesbach, repère géographique](https://de.wikipedia.org/wiki/Piesbach) | 3 |
+| PRHG4 | [Wikipédia en allemand • Rammelfangen, repère géographique](https://de.wikipedia.org/wiki/Rammelfangen) | 2 |
+| PRHG6 | [Wikipédia en allemand • Wallerfangen, Vaudrevange, repère géographique](https://de.wikipedia.org/wiki/Wallerfangen) | 2 |
+| PRHG7 | [Wikipédia en allemand • Ihn, repère géographique](https://de.wikipedia.org/wiki/Ihn_%28Wallerfangen%29) | 1 |
+| PRHG9 | [Wikipédia en allemand • Hemmersdorf, anciens villages de Kerprichhemmersdorf et Großhemmersdorf, repère géographique](https://de.wikipedia.org/wiki/Hemmersdorf) | 2 |
+| LRM756 | [Ancy-sur-Moselle • Mariages, Christophe Étienne Guépratte et Anne Claudine Guépratte, 26 novembre 1754, p. 61 • Relevé famille57950, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110988/756) | 7 |
+| LRM472 | [Ancy-sur-Moselle • Mariages, Gabriel Guépratte et Françoise Lemoine, 11 janvier 1724, p. 27 • Relevé famille57950, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110988/472) | 7 |
+| LRM172 | [Ancy-sur-Moselle • Mariages, Georges Guépratte et Barbe Folliot, 11 janvier 1689, p. 104 • Relevé famille57950, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110988/172) | 7 |
+| LRM184 | [Ancy-sur-Moselle • Mariages, Jean Lemoine et Anne Jérôme, 10 juin 1690, p. 115 • Relevé famille57950, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110988/184) | 5 |
+| LRM157 | [Ancy-sur-Moselle • Mariages, Jean Guépratte et Anne Courouve, 25 août 1686, première épouse Jeanne Ditte, p. 79 • Relevé famille57950, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110988/157) | 2 |
+| LRM681 | [Arnaville • Mariages, Claude Guépratte et Marie Martin, 18 novembre 1783 • Relevé pvoyaux, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/83251/681) | 3 |
+| LRM437 | [Arnaville • Mariages, Christophe Martin et Barbe François, 24 novembre 1750 • Relevé pvoyaux, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/83251/437) | 3 |
+| LRM284 | [Arnaville • Mariages, Dominique Guépratte et Françoise Lamare, 17 novembre 1727 • Relevé pvoyaux, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/83251/284) | 3 |
+| LRM127 | [Arnaville • Mariages, François Guépratte et Marie Michel, 3 août 1700 • Relevé pvoyaux, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/83251/127) | 3 |
+| LRAL1 | [Moncourt • Registre paroissial, mariage de Charles Bagard et Barbe Boubelle, 31 mai 1695, image publiée par fpisaroni sur Geneanet](https://www.geneanet.org/archives/actes/actesenligne/3244560) | 7 |
+| LRAL2 | [Moncourt • Registre paroissial, décès de Charles Bagard le 5 février 1743 et inhumation le lendemain, image publiée par fpisaroni sur Geneanet](https://www.geneanet.org/archives/actes/actesenligne/3244561) | 1 |
+| LRTC40 | [Geneanet • Arbre de Michel Dalloz, Jean Baptiste Guépratte, Bathelémont 5 Mi 49/R 7 p. 54 et Moncourt 9 NUM /477EC1 p. 572](https://gw.geneanet.org/midal?lang=en&n=guepratte&p=jean+baptiste) | 3 |
+| LRTC30 | [Geneanet • Arbre de Michel Dalloz, Marguerite Boileau, Moncourt 9 NUM /477EC1 p. 228 et 572](https://gw.geneanet.org/midal?lang=en&n=boileau&p=marguerite) | 5 |
+| LRTB41 | [Geneanet • Arbre de Guillaume Guépratte, ascendance de Jean Baptiste Guépratte, Arnaville et Ancy](https://gw.geneanet.org/ggg?lang=en&n=guepratte&oc=3&p=jean+baptiste&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) | 20 |
+| LRTB42 | [Geneanet • Arbre de Jacques Joubert, ascendance de Jean Baptiste Guépratte](https://gw.geneanet.org/jjmtbauz?lang=en&n=guepratte&p=jean+baptiste&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) | 8 |
+| LRTB31 | [Geneanet • Arbre de Lorrains du Banat, ascendance de Marguerite Boileau](https://gw.geneanet.org/lorrainsdubanat?lang=en&n=boileau&oc=1&p=marguerite&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) | 5 |
+| LRTB32 | [Geneanet • Arbre de Guillaume Guépratte, parents de Marguerite Boileau](https://gw.geneanet.org/ggg?lang=en&n=boileau&p=marguerite&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) | 3 |
+| LRTD5 | [Geneanet • Arbre de Michel Dalloz, Joseph Robert né en 1805, Juvelize 9 NUM /358EC1 p. 503 et 9 NUM /358EC3 p. 59](https://gw.geneanet.org/midal?lang=en&n=robert&p=joseph) | 1 |
+| LRTC50 | [Geneanet • Arbre de Michel Dalloz, Joseph Robert né en 1770, Marsal 9 NUM /5E307/1 p. 365 et Juvelize 9 NUM /358EC1 p. 466](https://gw.geneanet.org/midal?lang=en&n=robert&oc=1&p=joseph) | 4 |
+| LRTB51 | [Geneanet • Arbre de Jean-Louis Strauss, ascendance de Joseph Robert, époux d’Elisabeth Calps](https://gw.geneanet.org/straussjeanloui?lang=en&n=robert&oc=1&p=joseph&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) | 3 |
+| LRTD3 | [Geneanet • Arbre de Michel Dalloz, Sébastien Robert et Barbe Harman, Marsal 9 NUM /453ED/GG19 p. 8](https://gw.geneanet.org/midal?lang=en&n=robert&p=sebastien+grandpre) | 5 |
+| LRTE7 | [Geneanet • Arbre de Lorrains du Banat, ascendance de Sébastien Robert](https://gw.geneanet.org/lorrainsdubanat?lang=en&n=robert&p=sebastien&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) | 5 |
+| LRTD4 | [Geneanet • Arbre de Michel Dalloz, Pierre Robert et Jeanne Simonin, Blanche-Église 9 NUM /1MIE93/1 p. 186](https://gw.geneanet.org/midal?lang=en&n=robert&p=pierre) | 3 |
+| LRTD1 | [Geneanet • Arbre de Michel Dalloz, Marie Élisabeth Calpe, Juvelize 9 NUM /358EC1 p. 466 et 709](https://gw.geneanet.org/midal?lang=en&n=calpe&p=marie+elizabeth+elisabeth) | 4 |
+| LRTD18 | [Geneanet • Arbre de Jean-Louis Strauss, ascendance d’Elisabeth Calps](https://gw.geneanet.org/straussjeanloui?lang=en&n=calps&p=elisabeth&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) | 3 |
+| LRTD17 | [Geneanet • Arbre de Michel Dalloz, ascendance de Marie Élisabeth Calpe, de Juvelize à Wolfurt](https://gw.geneanet.org/midal?lang=en&n=calpe&p=marie+elizabeth+elisabeth&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) | 10 |
+| LRTE8 | [Geneanet • Arbre de Michel Dalloz, Jean Kalpe, Guéblange 9 NUM /269ED1E2 p. 7 et Lezey 9 NUM /5E270 p. 145](https://gw.geneanet.org/midal?lang=en&n=kalpe&p=jean) | 7 |
+| LRTE9 | [Geneanet • Arbre de Michel Dalloz, Sébastien Calpe, Guéblange 9 NUM /269ED1E2 p. 6 et 81](https://gw.geneanet.org/midal?lang=en&n=calpe&p=sebastien+sebastianus) | 5 |
+| LRTH1 | [Geneanet • Arbre de Gérard Oswald, Sébastien Calpe et Marguerite Masson à Guéblange](https://gw.geneanet.org/goswald1?lang=en&n=calpe&p=sebastien) | 5 |
+| LRTE10 | [Geneanet • Arbre de Michel Dalloz, Gaspard Louis et Christine Bagard, Moncourt 9 NUM /5E339 p. 58](https://gw.geneanet.org/midal?lang=en&n=louis&p=gaspar+gaspard) | 5 |
+| LRTE11 | [Geneanet • Arbre de Michel Dalloz, Charles Bagard et sa fille Christine, Moncourt 9 NUM /5E339 p. 4 et 90](https://gw.geneanet.org/midal?lang=en&n=bagard&p=charles) | 3 |
+| LRTE12 | [Geneanet • Arbre de Michel Dalloz, Charles Louis et Charlette Simon, Tarquimpol 9 NUM /667ED1E1 p. 49](https://gw.geneanet.org/midal?lang=en&n=louis&p=charles) | 3 |
+| LRTB50 | [Geneanet • Arbre de Michel Dalloz, ascendance de Joseph Robert de Marsal](https://gw.geneanet.org/midal?lang=en&n=robert&oc=1&p=joseph&m=A&t=Z&v=8&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) | 1 |
+| LRAL3 | [Serres • Antoine Bagard et Jeanne Masson, mariage indexé au 10 novembre 1658, registre paroissial, image publiée par fpisaroni sur Geneanet](https://www.geneanet.org/archives/actes/actesenligne/3244574) | 3 |
+| LRAL4 | [Vincey • Antoine Bagard, meunier, décès du 4 juin 1711, identité à vérifier, registre paroissial, image publiée par fpisaroni sur Geneanet](https://www.geneanet.org/archives/actes/actesenligne/3244577) | 1 |
+| LRAL5 | [Crévic • Fiançailles de Marie Bagard et de Louis Removille, 20 avril 1702, registre paroissial, image publiée par fpisaroni sur Geneanet](https://www.geneanet.org/archives/actes/actesenligne/3244572) | 1 |
+| LRAL6 | [Moncourt • Décès de Barbe Boubel le 13 octobre 1750 et inhumation le lendemain, registre paroissial, image publiée par fpisaroni sur Geneanet](https://www.geneanet.org/archives/actes/actesenligne/3244562) | 1 |
+| KBJAKOBJ | [Geneanet • jlec03, Jakob Mohr et Anne Weiss, Saarwellingen le 18 janvier 1882](https://gw.geneanet.org/jlec03?n=mohr&p=jakob&oc=0) | 2 |
+| KBJAKOBR | [Geneanet • rfalk1, Jakob Mohr, références 551 et 552 du livre de Schwarzenholz et 1405 chez B. Gauer](https://gw.geneanet.org/rfalk1?lang=fr&n=mohr&p=jakob) | 3 |
+| KBANNAR | [Geneanet • rfalk1, Anna-Katharina Weis, ses parents et le mariage du 23 janvier 1882 à Schwarzenholz](https://gw.geneanet.org/rfalk1?n=weis&p=anna+katharina&oc=0) | 2 |
+| KB1644 | [Geneanet • go2sellef, Johann Peter Fischbach de Lebach et ses deux enfants avec Christina Schlang](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&p=johann+peter) | 5 |
+| KB1645 | [Geneanet • go2sellef, Christina Schlang de Dilsburg, fille de Johann et Anna Eva](https://gw.geneanet.org/go2sellef?lang=nl&n=schlang&p=christina) | 5 |
+| KB3288 | [Geneanet • go2sellef, Michael Fischbach, père proposé de Johann Peter](https://gw.geneanet.org/go2sellef?lang=nl&n=fischbach&p=michael) | 3 |
+| KB3289 | [Geneanet • go2sellef, Katharina Leidinger, mère proposée de Johann Peter](https://gw.geneanet.org/go2sellef?lang=nl&n=leidinger&oc=1&p=katharina) | 3 |
+| KB3290 | [Geneanet • go2sellef, Johann Schlang, mari d’Anna Eva Müller, et son frère Johann Peter](https://gw.geneanet.org/go2sellef?lang=nl&n=schlang&oc=5&p=johann) | 5 |
+| KB3291 | [Geneanet • go2sellef, Anna Eva Müller, décès à Überhofen et inhumation signalée à Lisdorf](https://gw.geneanet.org/go2sellef?lang=nl&n=muller&p=anna+eva) | 3 |
+| KB3292 | [Geneanet • go2sellef, Hubert Meyer, père proposé de Johann](https://gw.geneanet.org/go2sellef?lang=nl&n=meyer&p=hubert) | 3 |
+| KB3293 | [Geneanet • go2sellef, Maria Dings, mère proposée de Johann Meyer](https://gw.geneanet.org/go2sellef?lang=nl&n=dings&p=maria) | 3 |
+| KB3294 | [Geneanet • go2sellef, Johann Paul Wolff, père proposé de Susanne](https://gw.geneanet.org/go2sellef?lang=nl&n=wolff&p=johann+paul) | 3 |
+| KB3295 | [Geneanet • go2sellef, Maria Becker, mère proposée de Susanne Wolff](https://gw.geneanet.org/go2sellef?lang=nl&n=becker&oc=50&p=maria) | 3 |
+| KB6580 | [Geneanet • go2sellef, Peter Schlang, deux fils et mention de Geldern près de Sötern](https://gw.geneanet.org/go2sellef?lang=nl&n=schlang&p=peter) | 3 |
+| KB6581 | [Geneanet • go2sellef, Anna Büch, deux unions et extrait du 20 mars 1683, PP 22/2410, f. 84](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&p=anna) | 6 |
+| KB13162 | [Geneanet • go2sellef, Velten Büch, extrait du 2 octobre 1666, PP 22/2408, p. 227, les prés de Rittenhofen](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&p=velten) | 6 |
+| KB13163 | [Geneanet • go2sellef, Margarethe Karren, fille de Jacob et Gertrud selon cet arbre](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&oc=1&p=margarethe) | 5 |
+| KB26324 | [Geneanet • go2sellef, Peter Büch de Bietschied, époux d’Else, fils proposé de Hans et Sinchen](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&p=peter) | 5 |
+| KB26325 | [Geneanet • go2sellef, Else, mère proposée de Velten Büch](https://gw.geneanet.org/go2sellef?lang=nl&n=nn&p=else) | 3 |
+| KB26326 | [Geneanet • go2sellef, Jacob Karren à Herchenbach, sa fille Margarethe et sa sœur homonyme](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&p=jacob) | 5 |
+| KB26327 | [Geneanet • go2sellef, Gertrud, épouse de Jacob Karren](https://gw.geneanet.org/go2sellef?lang=nl&n=karrenin&p=gertrud) | 3 |
+| KB52648 | [Geneanet • go2sellef, Hans Büch, de Bietschied, et l’hypothèse Theobald](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&oc=1&p=hans) | 3 |
+| KB52649 | [Geneanet • go2sellef, Sinchen Haimann, épouse de Hans Büch](https://gw.geneanet.org/go2sellef?lang=nl&n=haimann&p=sinchen) | 4 |
+| KB52652 | [Geneanet • go2sellef, Velten Karren, frère d’Endres selon cet arbre](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&p=velten) | 4 |
+| KB52653 | [Geneanet • go2sellef, Engel, épouse de Velten Karren, enfants Margarethe, Jacob et Sinn](https://gw.geneanet.org/go2sellef?lang=nl&n=karrenin&p=engel) | 3 |
+| KB105298 | [Geneanet • go2sellef, Hans Haimann, père proposé de Sinchen](https://gw.geneanet.org/go2sellef?lang=nl&n=haimann&p=hans) | 1 |
+| KB105304 | [Geneanet • go2sellef, Peter Karren, Hilschbach, vers 1480 à 1557](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&p=peter) | 2 |
+| KB210608 | [Geneanet • go2sellef, Hans Karren, mention de Guichenbach vers 1440, filiation à établir](https://gw.geneanet.org/go2sellef?lang=nl&n=karren&p=hans) | 1 |
+| KBKGP | [Geneanet • Kurt Grathwohl, Peter Büch, fils de Hans Büchen et Sinnchen Haimann, père de Velten](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=peter) | 6 |
+| KBKGJ | [Geneanet • Kurt Grathwohl, Jakob Karren et Gertrud, parents proposés de Margarethe](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karren&p=jakob) | 5 |
+| KBKGPK | [Geneanet • Kurt Grathwohl, Peter Karren entre Güchenbach et Hilschbach, vers 1470 à 1557](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karren&p=peter) | 1 |
+| KBKGHK | [Geneanet • Kurt Grathwohl, Hans Karren, vers 1440, indication d’un autre arbre comme source](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karren&p=hans) | 1 |
+| KBKGHH | [Geneanet • Kurt Grathwohl, Hans Haimann à Bietschied, père proposé de Sinnchen](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haimann&p=hans) | 2 |
+| KBKGT | [Geneanet • Kurt Grathwohl, Theobald Büch, ici frère de Hans Büchen](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&oc=2&p=theobald) | 1 |
+| KBCATHO | [Geneanet • Andreas Zewe, Catharina Büch, épouse de Christian Hubig, référence Dirmingen 1318 I](https://gw.geneanet.org/andreaszewe?lang=en&n=buch&p=catharina) | 2 |
+| KB2760 | [Geneanet • Kurt Grathwohl, Mathias Büch et ses quatre enfants dont Johann Sebastian et Anna Maria Magdalena](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=mathias) | 4 |
+| KB2761 | [Geneanet • Kurt Grathwohl, Anna Eva Schweitzer, parents proposés et décès de 1708](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schweitzer&p=anna+eva) | 4 |
+| KB2772 | [Geneanet • Andreas Zewe, Christian Hubig, de Mainzweiler à Niedersalbach, référence Dirmingen 1318](https://gw.geneanet.org/andreaszewe?lang=en&n=hubig&p=christian) | 3 |
+| KB5520 | [Geneanet • Kurt Grathwohl, Hans Velten Büch de Rittenhofen, sa sœur Catharina et son fils Mathias](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=hans+velten) | 5 |
+| KB5521 | [Geneanet • Kurt Grathwohl, Elisabeth Herrmann, ses unions avec Hans Velten Büch et Wendel Barth](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=herrmann&p=elisabeth) | 5 |
+| KB5522 | [Geneanet • Kurt Grathwohl, Peter Schweitzer, naissance proposée en 1620 à Niedersalbach](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schweitzer&p=peter) | 2 |
+| KB5523 | [Geneanet • Kurt Grathwohl, Maria Weissgeld, épouse de Peter Schweitzer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=weissgeld&p=maria) | 2 |
+| KB5544 | [Geneanet • Andreas Zewe, Johann Georg Hubig, charpentier, deux unions, référence Dirmingen 1316](https://gw.geneanet.org/andreaszewe?lang=en&n=hubig&p=johann+georg) | 5 |
+| KB5545 | [Geneanet • Andreas Zewe, Anna Maria Tobie, référence Dirmingen 1316 II](https://gw.geneanet.org/andreaszewe?lang=en&n=tobie&oc=2&p=anna+maria) | 3 |
+| KB11040 | [Geneanet • Kurt Grathwohl, Hans Büch, fils de Hans Büchen, mari d’Elisabeth Unbehend et frère de Peter](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=hans) | 5 |
+| KB11041 | [Geneanet • Kurt Grathwohl, Elisabeth Unbehend, mère de Hans Velten Büch](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=unbehend&p=elisabeth) | 5 |
+| KB11042 | [Geneanet • Kurt Grathwohl, Johann Herrmann, époux de Mariechen Oster](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=herrmann&p=johann) | 3 |
+| KB11043 | [Geneanet • Kurt Grathwohl, Mariechen Oster de Rittenhofen et sa fille Elisabeth](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=oster&p=mariechen) | 3 |
+| KB11044 | [Geneanet • Kurt Grathwohl, Sixt Schweitzer, filiation de Peter à vérifier](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schweitzer&p=sixt) | 1 |
+| KB11045 | [Geneanet • Kurt Grathwohl, Sinn Karren, épouse de Sixt Schweitzer, dates à confronter à l’index de Bous](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karren&p=sinn) | 1 |
+| KB11088 | [Geneanet • Andreas Zewe, Jakob Hubig, forgeron à Mainzweiler](https://gw.geneanet.org/andreaszewe?lang=en&n=hubig&oc=1&p=jakob) | 3 |
+| KB11089 | [Geneanet • Andreas Zewe, Margaretha Schepp d’Ottweiler, mère présumée de Johann Georg](https://gw.geneanet.org/andreaszewe?lang=en&n=schepp&p=margaretha) | 3 |
+| KB22080 | [Geneanet • Kurt Grathwohl, Hans Büchen, père de Peter, Catharina et Hans à Bietschied](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buchen&p=hans) | 4 |
+| KB22081 | [Geneanet • Kurt Grathwohl, Sinnchen Haimann, les trois enfants et la date de 1624](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haimann&p=sinnchen) | 5 |
+| KB22082 | [Geneanet • Kurt Grathwohl, Nickel Unbehend, père proposé d’Elisabeth](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=unbehend&p=nickel) | 3 |
+| KB22083 | [Geneanet • Kurt Grathwohl, Anna, épouse de Nickel Unbehend et mère proposée d’Elisabeth](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=unbehend&p=anna) | 3 |
+| KB22090 | [Geneanet • Kurt Grathwohl, Velten Karren, deux unions proposées dont celle avec Engel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karren&p=velten) | 3 |
+| KB22091 | [Geneanet • Kurt Grathwohl, Engel et les enfants Karren de Herchenbach](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenin&p=engel) | 1 |
+| KBB66 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 66, Anna Büch et ses deux maris, Hans de Bietschied, Hans Velten de Rittenhofen et Johann du Köllertal](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=66) | 8 |
+| KBB166 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 166, Elisabeth Herrmann et Hans Velten Büch, Johann Herrmann et Maria Oster](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=166) | 5 |
+| KBB192 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 192, Jakob et Gertrud, les deux Margaretha Karren, Sinn et le couple Velten et Engel](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=192) | 7 |
+| KBB392 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 392, Peter Schlang et Anna Büch, Johann Peter Schlang et Maria Margaretha Dürck](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=392) | 2 |
+| KBB422 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 422, Peter Schweitzer et Anna Maria Weissgeld, région de Niedersalbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=422) | 2 |
+| KBB423 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 423, Sixtus Schweitzer et Sinn Karren, avant 1589](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=423) | 1 |
+| KBB471 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 471, les deux unions d’Anna Unbehend à Völklingen](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=471) | 2 |
+| KBB472 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 472, Elisabeth Unbehend, épouse de Johann Büch, et Nickel, époux d’Anna](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=472) | 4 |
+| KBP23 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 23, les deux époux d’Anna Büch, Velten et Margaretha, Hans et Sinchen](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=23) | 7 |
+| KBP45 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 45, Hans Haimann, Johannet et Sinchen de Bietschied](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=45) | 2 |
+| KBP53 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 53, les deux épouses de Christian Hubich ou Hubig, Anna Catharina et Elisabeth](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=53) | 2 |
+| KBP117 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 117, Peter Schlang de Geldern près de Sötern et Anna Büch](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=117) | 1 |
+| KBT96 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 94, Eppelborn, Saint-Sébastien, livre des familles OFb 1 pour 1700–1820](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=96) | 1 |
+| KBT221 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 219, Lebach, Dreifaltigkeit und St. Marien, OFb 1 et 2, copie Kb 9 à partir de 1764](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=221) | 3 |
+| KBT382 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 380, Schwarzenholz, Saint-Barthélemy, Kb 3, 4 et 7, répertoire OFb 3 de Bernd Gauer](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=382) | 4 |
 
 ## Pistes annexes
 
