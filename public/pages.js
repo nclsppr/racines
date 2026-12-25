@@ -163,6 +163,23 @@ function eventButton(a){
   pendingLink(a.p)||a.other&&pendingLink(a.other)?'Lien à vérifier':a.p.online?'À vérifier':''].filter(Boolean).join(' · ');
  return `<button ${action} style="--tone:${color[branches[firstAncestor(a.p)]]}"><span class="when">${e(a.dt)}</span><span><b>${e(title)}</b><small>${e(detail)}</small></span>${ic('next')}</button>`;
 }
+// The next dates among direct ancestors, closest generations first. Living people and recent deaths are left out.
+function comingDates(now=new Date()){
+ const today=new Date(now.getFullYear(),now.getMonth(),now.getDate()),near=new Map();
+ for(const a of entries){
+  const m=/^(\d{1,2})(?:er)? (\S+) (\d{4})$/.exec(a.dt),month=m?months.indexOf(m[2]):-1;
+  if(month<0||!P[a.p.id]||uncertain(a.p)||[a.p,a.other].some(p=>p&&!p.died&&!(+yr(p.born)<1916)))continue;
+  if(a.type==='Décès'&&now.getFullYear()-m[3]<30)continue;
+  const next=new Date(today.getFullYear(),month,+m[1]);if(next<today)next.setFullYear(next.getFullYear()+1);
+  const wait=Math.round((next-today)/864e5),rank=a.p.generation,key=a.type+a.dt+(a.p.id);
+  if(wait<=45&&!near.has(key))near.set(key,{...a,wait,rank,years:next.getFullYear()-m[3]});
+ }
+ return [...near.values()].sort((a,b)=>a.rank-b.rank||a.wait-b.wait).slice(0,3).sort((a,b)=>a.wait-b.wait);
+}
+function comingBlock(){
+ const list=comingDates();if(!list.length)return '';
+ return `<h2 class="coming">Bientôt dans la famille</h2><div class="timeline soon">${list.map(a=>eventButton({...a,dt:(a.wait?a.wait===1?'Demain':'Dans '+a.wait+' jours':'Aujourd’hui'),loc:[a.dt,a.years+' ans',a.loc].filter(Boolean).join(' · ')})).join('')}</div>`;
+}
 function decades(list){
  if(!list.length)return '<p class="mt">Aucun événement pour ces filtres.</p>';
  const groups=new Map();

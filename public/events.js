@@ -9,7 +9,7 @@ function go(n){
  $('#title').textContent=titles[n];document.title=n?titles[n]+' · Racines':homepageTitle;
  $('#sub').innerHTML=[`<span>L’arbre de</span>${kinOrder.map(i=>`<button data-family="${i}">${family[i][0]}</button>`).join('')}`,familyTab===2?kinList.length+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, Elisabeth, Emilie, Magali et leurs familles',Object.keys(towns).length+' lieux dans l’histoire familiale','L’ascendance et les proches, des dates les plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives][n]():'';
- if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${people.length}</b> fiches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button></div><div class="trailers">
+ if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${people.length}</b> fiches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button></div>${comingBlock()}<div class="trailers">
  <button class="tile" data-act="story">${img('metier-13','','loading="lazy"')}<span class="cap"><b>Les emmurés de Merlebach</b><small>Le récit d’avril 1962</small></span></button>
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
  <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} tirages de famille et de lieux</small></span></button></div>
@@ -99,6 +99,8 @@ document.addEventListener('click',ev=>{
  }
  case 'dossiers':familySide='all';familyTab=1;go(1);break;case 'story':story();break;case 'tree':toTree();break;case 'descend':sky3?sky3.dive(1986):toTree();break;case 'surface':scrollTo({top:0,behavior:'smooth'});break;
  case 'motion':{const off=!sky3.paused;sky3.pause(off);b.innerHTML=ic(off?'play':'pause');b.setAttribute('aria-pressed',off);b.ariaLabel=b.title=off?'Relancer l’animation':'Arrêter l’animation';break}
+ case 'skip':{const goal=$(tab?'#page':'#workspace');goal.tabIndex=-1;goal.focus({preventScroll:true});goal.scrollIntoView({block:'start'});break}
+ case 'print':window.print();break;
  case 'copy-link':{const url=siteUrl+'#personne-'+selected;navigator.clipboard?.writeText?navigator.clipboard.writeText(url).then(()=>{b.textContent='Lien copié'},()=>{b.textContent=url}):b.textContent=url;break}
  case 'path':modal('Chemin de parenté',ancestors(selected));break;case 'about':about();break;case 'search':search();break;case 'help':help();break;case 'close':A.close();break;
  case 'copy':{let input=$('#model');input.focus();input.select();try{b.textContent=document.execCommand('copy')?'Copié':'Copier la sélection'}catch{b.textContent='Copier la sélection'}break}

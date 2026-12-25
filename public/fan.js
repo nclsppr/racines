@@ -73,7 +73,7 @@ function renderTree(){
  if(root===6)bar.innerHTML+='<button class="under" data-dossier="originesleydinger" data-section="17">Les parents d’Émile</button><button class="under" data-dossier="parentsrose">Les parents de Rose</button><button class="under" data-dossier="fratries">Les fratries</button>';
  if(root===183)bar.innerHTML+='<button class="under" data-branch="5">← Revenir à Yvette</button><button class="under" data-dossier="bonhomme">Lire le récit des verriers</button>';
  fan.hidden=!!mode;space.hidden=!mode;tip.hidden=true;
- $('#legend').innerHTML=`${mode?'<span>Glisser pour tourner · choisir un point</span>':'<span><i class="sw"></i>À identifier</span><span><i class="sw striped"></i>Lien incertain</span>'}<label><input id="pistes" class="switch" type="checkbox" ${pistes?'checked':''}>Pistes fragiles</label><button data-act="help" aria-label="Lire la légende">${ic('help')}</button>`;
+ $('#legend').innerHTML=`${mode?'<span>Glisser pour tourner · choisir un point</span>':'<span><i class="sw"></i>À identifier</span><span><i class="sw striped"></i>Lien incertain</span>'}<label><input id="pistes" class="switch" type="checkbox" ${pistes?'checked':''}>Pistes fragiles</label>${mode?'':'<button class="under" data-act="print">Imprimer l’éventail</button>'}<button data-act="help" aria-label="Lire la légende">${ic('help')}</button>`;
  profile();if(mode)draw3();else drawFan();move();
 }
 function move(){

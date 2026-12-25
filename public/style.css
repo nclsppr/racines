@@ -258,7 +258,7 @@ h1{font-size:clamp(46px,6.3vw,104px);line-height:.88;letter-spacing:0;max-width:
 .wall small{display:block}
 .timeline{margin-top:30px}
 .timeline section{display:grid;grid-template-columns:clamp(130px,20vw,330px) 1fr;border-top:1px solid var(--line)}
-.timeline h2{position:sticky;top:0;align-self:start;font-size:clamp(56px,8.4vw,136px);line-height:.9;padding:16px 0;color:#36587a;letter-spacing:-.02em}
+.timeline h2{position:sticky;top:0;align-self:start;font-size:clamp(56px,8.4vw,136px);line-height:.9;padding:16px 0;color:#5f86ab;letter-spacing:-.02em}
 .timeline section:hover h2{color:var(--accent)}
 .timeline section>div{border-left:1px solid var(--line);padding:8px 0}
 .timeline button{display:grid;grid-template-columns:165px 1fr 18px;gap:20px;width:100%;text-align:left;padding:11px 8px 11px 26px;position:relative}
@@ -480,4 +480,44 @@ body.expanded #profile{overflow:auto}
  .evac-list span+span{text-align:left}
  .evac-list span+span small{display:inline;margin-left:10px}
  .evac-list .icon{grid-area:1/2/3/3;width:16px}
+}
+
+/* Shortcut to the content, visible with the keyboard only */
+.skip{position:absolute;left:16px;top:-80px;z-index:20}
+.skip:focus{top:16px}
+main :focus:not(:focus-visible){outline:none}
+.soon{margin:0 0 34px}
+.coming{font-size:30px;margin-bottom:12px}
+.soon button{border-bottom:1px solid var(--line)}
+.soon button:before{display:none}
+.soon button{padding-left:0}
+@media(pointer:coarse){
+ .under,footer button{min-height:34px}
+ p .under{min-height:0}
+}
+
+/* On paper: the fan alone, or the open window alone */
+@media print{
+ @page{margin:12mm}
+ @page fan{size:landscape}
+ :root,body{background:#fff;color:#10243a;color-scheme:light}
+ *{animation:none!important;transition:none!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ header,footer,.skip,#sky,#nav,.tools,#legend,#focusbar,#tip,#extra,#profile{display:none!important}
+ main.wrap{padding:0;max-width:none}
+ #tree{display:block;padding:0;page:fan}
+ #workspace:before{content:"La famille de Gérard et Chantal Pieper";font:600 34px/1.1 var(--title);text-align:center;margin-bottom:8mm}
+ #stage{aspect-ratio:auto;height:auto;overflow:visible}
+ #fan{position:static}
+ #fan>svg{height:auto;max-height:150mm}
+ #fan .ring>g:not([class]) path{fill:#f3f6f9;stroke:#fff}
+ #fan .sector[data-gap] path:first-child{fill:#e3eaf1;stroke:#fff}
+ #fan .rule,#fan .rule.soft{fill:#6b5320}
+ body:has(#page:not([hidden])){--ink:#10243a;--muted:#4d6378;--line:#cbd7e2;--link:#1a5585;--raised:#eef2f6;--field:#fff}
+ body:has(dialog[open]){overflow:visible}
+ body:has(dialog[open])>:not(dialog){display:none!important}
+ dialog::backdrop{display:none}
+ .mhead{position:static!important}
+ dialog[open]{position:absolute;inset:0 auto auto 0;margin:0;width:100%;height:auto;max-width:none;max-height:none;overflow:visible;box-shadow:none;background:#fff}
+ dialog .ib,dialog button.btn,dialog .contents,dialog .to-lineages{display:none!important}
+ .passage,.member,.timeline button{break-inside:avoid}
 }
