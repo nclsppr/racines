@@ -2,7 +2,7 @@
 
 Le R est un chêne. Ses quatre feuilles sont les quatre enfants, Nicolas, Elisabeth, Emilie et Magali. Ses deux racines sont leurs parents, Gérard et Chantal. L’une des deux passe sous tout le mot.
 
-Le dessin de départ a été réalisé avec l’application ChatGPT en décembre 2026. Il a ensuite été redessiné en vectoriel. Il reste donc net à toutes les tailles et son fond est vraiment transparent. Les lettres n’appartiennent à aucune police.
+Le dessin de départ date de décembre 2026. Il a ensuite été redessiné en vectoriel. Il reste donc net à toutes les tailles et son fond est vraiment transparent. Les lettres n’appartiennent à aucune police.
 
 ## Fichiers
 

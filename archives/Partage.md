@@ -17,7 +17,7 @@ Messages sur iPhone juxtaposait le carré et le paysage. Les balises Open Graph,
 
 ## Au sujet de l’illustration
 
-Trois dessins originaux créés avec ImageGen intégré évoquent la Moselle. Le paysage et son recadrage pour X reprennent le même dessin. Le chêne, le clocher et le chevalement forment un paysage imaginaire. Le [logo de Racines](Logo.md) et les inscriptions ont été composés après la génération avec les caractères du site. Le carré et la story portent l’adresse du site pour pouvoir circuler seuls.
+Trois dessins originaux évoquent la Moselle. Le paysage et son recadrage pour X reprennent le même dessin. Le chêne, le clocher et le chevalement forment un paysage imaginaire. Le [logo de Racines](Logo.md) et les inscriptions ont été composés ensuite avec les caractères du site. Le carré et la story portent l’adresse du site pour pouvoir circuler seuls.
 
 L’accueil contient directement le titre, les descriptions, les balises Open Graph et X et les données structurées WebSite et CollectionPage. Les vues de l’arbre et les dossiers utilisent des fragments de la même page et partagent son aperçu. Le plan du site répertorie cette page une seule fois.
 

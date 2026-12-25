@@ -1,6 +1,6 @@
 # Six gravures pour les bannières
 
-Ces gravures ont été réalisées avec l’application ChatGPT en décembre 2026. Les personnes, les lieux et les objets sont imaginaires. Deux gravures du site ont servi de références de style. Les consignes d’origine sont en anglais.
+Ces gravures ont été réalisées pour Racines en décembre 2026. Les personnes, les lieux et les objets sont imaginaires. Deux gravures du site ont servi de références de style. Les consignes d’origine sont en anglais.
 
 ## Style commun
 

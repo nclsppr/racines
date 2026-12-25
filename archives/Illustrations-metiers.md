@@ -1,6 +1,6 @@
 # Cinq métiers en images
 
-Ces gravures sont des évocations réalisées avec l’outil intégré ImageGen. Les personnes, le matériel et les lieux représentés sont imaginaires. Les professions et les dates figurent dans les documents cités sur les fiches. Le nom de la commune situe la scène et ne garantit aucune ressemblance avec un bâtiment réel.
+Ces gravures sont des évocations réalisées pour Racines. Les personnes, le matériel et les lieux représentés sont imaginaires. Les professions et les dates figurent dans les documents cités sur les fiches. Le nom de la commune situe la scène et ne garantit aucune ressemblance avec un bâtiment réel.
 
 ## [Maçon à Altenstadt](../public/assets/metier-14.webp)
 

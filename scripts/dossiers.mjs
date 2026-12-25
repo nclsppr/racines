@@ -58,6 +58,11 @@ for (const n of [10,12,13]) {
   const p=people[n];
   assert(people[p.father].child===n && people[p.mother].child===n);
 }
+// Le site ne mentionne jamais l'IA, à la demande de la famille.
+for(const file of ['index.html','site.webmanifest','data.js','images.js','icons.js','main.js','fan.js','threeview.js','pages.js','branches.js','archive.js','proches.js','familles.js','descent.js','events.js']){
+  const found=read(file).match(/.{0,60}(?:\bIA\b|\bAI\b|intelligence artificielle|ImageGen|ChatGPT|OpenAI|Midjourney|DALL-E|\bCodex\b|\bClaude (?:Code|AI)\b).{0,40}/);
+  assert(!found, file+' mentionne l’IA : '+found?.[0]);
+}
 assert.equal(jobs[17][0],'Verrerie');
 for(const [key,path] of Object.entries(images)){
   assert(path.startsWith('assets/') && !path.includes('..') && existsSync(new URL(path,base)), key);

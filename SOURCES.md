@@ -190,6 +190,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | ENT4 | [Répertoire Sirene • Monique Suzanne Pieper née Houdart, viticulture à Moussy, SIREN 380852269](https://recherche-entreprises.api.gouv.fr/search?q=380852269) | 3 |
 | ENT5 | [Répertoire Sirene • Jean-Marc Pieper, viticulture à Moussy, SIREN 422771485](https://recherche-entreprises.api.gouv.fr/search?q=422771485) | 3 |
 | ENT6 | [Insee • Nomenclatures d’activités, NAF rév. 1, rubriques 45.2J et 01.1G](https://www.insee.fr/fr/statistiques/fichier/2408180/CITI_NACE_NAFrev1_2003.pdf) | 4 |
+| VK1 | [Ville de Völklingen • État civil de Völklingen et Großrosseln](https://www.voelklingen.de/standesamt) | 0 |
 | ENT7 | [Légifrance • Convention nationale du bâtiment du 8 octobre 1990, rubrique 55.72, couverture et plomberie](https://www.legifrance.gouv.fr/conv_coll/id/KALISCTA000005735937/) | 3 |
 | PP8 | [Insee • Décès de la famille Pieper, relevés par Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-pieper) | 4 |
 | PP9 | [Le Républicain Lorrain • Albert Pieper, avis, portrait et souvenir de clients, 5 mai 2021](https://www.libramemoria.com/defunts/pieper-albert-/9bbfb306037e4923bc21e773b443313b) | 3 |
