@@ -4164,6 +4164,24 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | GOU56 | [Geneanet • Roger Ladrat, Vincent Poinsignon, paroisse Saint-Livier](https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&oc=1&p=vincent) | 0 |
 | GOU57 | [Geneanet • Roger Ladrat, Marguerite Lhuillier et le mariage de Saint-Georges](https://gw.geneanet.org/roro55?lang=fr&n=lhuillier&oc=2&p=marguerite) | 0 |
 | GOU58 | [Geneanet • Roger Ladrat, Pierre Ernest Poinsignon, de Metz à Gorze](https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&p=pierre+ernest) | 0 |
+| J31F41 | [Journal officiel • 9 et 10 février 1931, n° 34, p. 1745, colonne centrale, Jean Leidinger et Marguerite Mohr à Freyming, sept enfants · Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f41.item) | 3 |
+| J31F38 | [Journal officiel • 9 et 10 février 1931, n° 34, p. 1742, Moselle, début des médailles de bronze · Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f38.item) | 2 |
+| J31F36 | [Journal officiel • 9 et 10 février 1931, n° 34, p. 1740, début de la liste de Moselle · Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f36.item) | 2 |
+| J31F13 | [Journal officiel • 9 et 10 février 1931, n° 34, p. 1717, ministère de la Santé publique, médaille de la Famille française, article premier · Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f13.item) | 2 |
+| J31F71 | [Journal officiel • 9 et 10 février 1931, n° 34, p. 1775, article 2, décret du 6 février signé à Paris · Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f71.item) | 2 |
+| J31F1 | [Journal officiel • 9 et 10 février 1931, n° 34, p. 1705, sommaire du numéro double des 9 et 10 février · Gallica, BnF](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f1.item) | 2 |
+| LMP19 | [Le Messin • 14 février 1931, p. 6, deuxième colonne, médaille de bronze de la Famille française, Marguerite Mohr, épouse de Jean Leidinger, sept enfants à Freyming](https://kiosque.limedia.fr/ark:/79345/dptc0xv3wj0vgcwh/p6.item.r=Mohr) | 2 |
+| EMT1 | [Neogenea • Couverture des classes, Moselle 1893–1921, Meurthe-et-Moselle 1887–1921, Meuse et Ardennes 1878–1925](https://neogenea.fr/couverture.html) | 0 |
+| EMT2 | [Neogenea • Jacques Leydinger, Thionville, classe 1896](https://neogenea.fr/search.html?nom=Leydinger) | 0 |
+| EMT3 | [Neogenea • Leidinger, dont Jean à Metz en 1899, aucun Émile](https://neogenea.fr/search.html?nom=Leidinger) | 0 |
+| EMT5 | [Neogenea • Mohr, prénom Émile, dont Émile Nicolas à Thionville](https://neogenea.fr/search.html?nom=Mohr&prenom=Emile) | 0 |
+| EMT6 | [AD Moselle via Geneanet • Thionville, classe 1920, répertoire du volume 2 R 512, Émile Nicolas Mohr. La vue ouverte appartient au volume et ne doit pas servir de numéro pour cette fiche.](https://www.geneanet.org/registres/view/297789/164?individu_filter=4187966) | 0 |
+| EMT9 | [Filae • Listes officielles des prisonniers français de 1940 à 1941, 957 839 individus](https://www.filae.com/recherche-genealogique/prisonniers-francais-1939-1945-51.html) | 0 |
+| EMT10 | [Filae • Prisonniers français de 1940 à 1941, Leydinger](https://www.filae.com/search?ln=Leydinger&spi=3%2F17%2F51&tab=1&sl=3) | 0 |
+| EMT11 | [Filae • Prisonniers français de 1940 à 1941, Leidinger](https://www.filae.com/search?ln=Leidinger&spi=3%2F17%2F51&tab=1&sl=3) | 0 |
+| EMT12 | [Filae • Prisonniers français de 1940 à 1941, Ledinger](https://www.filae.com/search?ln=Ledinger&spi=3%2F17%2F51&tab=1&sl=3) | 0 |
+| EMT13 | [Filae • Prisonniers français de 1940 à 1941, Mohr Emile](https://www.filae.com/search?ln=Mohr&fn=Emile&spi=3%2F17%2F51&tab=1&sl=3) | 0 |
+| EMT21 | [Mémoire des Hommes • Recherche nominative, LEYDINGER](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?arko_default_66fa612acbc0d--ficheFocus=&arko_default_66fa612acbc0d--filtreGroupes%5Bmode%5D=simple&arko_default_66fa612acbc0d--filtreGroupes%5Bop%5D=AND&arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bop%5D=AND&arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bq%5D%5B%5D=LEYDINGER&arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bextras%5D%5Bmode%5D=input&arko_default_66fa612acbc0d--from=0&arko_default_66fa612acbc0d--resultSize=25&arko_default_66fa612acbc0d--contenuIds%5B%5D=6832929&arko_default_66fa612acbc0d--modeRestit=arko_default_66fa643d403bd) | 0 |
 
 ## Pistes annexes
 

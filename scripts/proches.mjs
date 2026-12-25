@@ -385,7 +385,11 @@ assert(kinship.get(960013).get(960002).possible);
 assert(!kinship.get(6).has(960013));
 assert.equal(kinship.get(940010).get(960006).role,'Union');
 assert.equal(entries.filter(a=>a.p.id===960021&&a.other?.id===96).length,1);
-assert.equal(entries.find(a=>a.p.id===25&&a.type==='Distinction').section,passagesDirects.septenfants[1]);
+assert.equal(entries.find(a=>a.p.id===25&&a.type==='Distinction'&&a.dt==='6 février 1931').section,passagesDirects.mohr1931[1]);
+assert.equal(entries.find(a=>a.p.id===25&&a.type==='Publication'&&a.dt==='4 mai 1949').section,passagesDirects.septenfants[1]);
+for (const ref of ['J31F41','J31F38','J31F71','LMP19']) {
+  assert(dossiers.originesleydinger.sections[passagesDirects.mohr1931[1]][2].includes(ref));
+}
 relativePage(960115);
 for(const i of [2,4,5])assert(box.innerHTML.includes('data-dossier="pfeiffer" data-section="'+i+'"'));
 assert.equal(kinship.get(960115).get(960091).possible,false);

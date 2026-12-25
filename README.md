@@ -57,7 +57,7 @@ Chaque génération renvoie aux sources consultées. Les familles dont le lien r
 - [Anna Wüssler en 1882](https://racines.pieper.fr/#annawussler) · [Le mariage de Joseph et Theresia en 1867](https://racines.pieper.fr/#schwarzenbach) · [Deux baptêmes sous le même prénom](https://racines.pieper.fr/#baptemeswussler) · [Bruder et Brüderle](https://racines.pieper.fr/#bruderle)
 - [Les naissances autour de Berghaupten](https://racines.pieper.fr/#berghaupten) · [Georg et son parrain en 1869](https://racines.pieper.fr/#georgberghaupten) · [Le mariage de Louise Walter et Jacques Pierre Flaus](https://racines.pieper.fr/#mariagelouise) · [Emma sous deux noms à Metz](https://racines.pieper.fr/#emmametz) · [Robert Jacques](https://racines.pieper.fr/#robertflaus) · [Jacqueline Odile](https://racines.pieper.fr/#jacquelineflaus)
 - [Lucien, Rose et les deux pistes de Berghaupten](https://racines.pieper.fr/#rosewalter) · [Le remariage d’Anton](https://racines.pieper.fr/#remariageanton) · [Les registres avant 1810](https://racines.pieper.fr/#registresbade)
-- [Émile à la mine en 1937](https://racines.pieper.fr/#mineuremile) · [Jean et Marguerite dans l’index de 1931](https://racines.pieper.fr/#mohr1931)
+- [Émile à la mine en 1937](https://racines.pieper.fr/#mineuremile) · [Marguerite et ses sept enfants à Freyming dès 1931](https://racines.pieper.fr/#mohr1931)
 - [Les trois Jacques Albrecht](https://racines.pieper.fr/#troisjacques) · [Le café de Saint-Avold](https://racines.pieper.fr/#cafealbrecht) · [Le vol de Moulins en 1936](https://racines.pieper.fr/#volmoulins)
 - [Jean Marie Émile à Puttelange](https://racines.pieper.fr/#jeanmarieemile) · [Le Carnaval Club et Eugène](https://racines.pieper.fr/#eugeneley) · [La famille de Gries](https://racines.pieper.fr/#jeancharlesgries)
 - [Lucien et sa mère, Rose Walter](https://racines.pieper.fr/#rosewalter) · [La carte des quatre recherches](https://racines.pieper.fr/#berghaupten) · [Les cousins de Berghaupten](https://racines.pieper.fr/#magnuswalter) · [Maria Anna Zopf](https://racines.pieper.fr/#mariaannazopf)
@@ -137,7 +137,7 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 4158 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 4176 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2924 personnes, dont 1350 fiches dans l’ascendance et 1574 proches, réparties sur 1171 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)

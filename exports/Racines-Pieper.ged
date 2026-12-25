@@ -770,9 +770,12 @@
 2 CONC . Le décès est antérieur à celui de Lucien, sans date plus précise. La stèle de Hochwald ne donne aucun prénom pour ces deux patronymes. Le Journal officiel du 10 août 1938 cite Rose, épouse d’Émile, à Merlebach parmi les m
 2 CONC édaillées de bronze de la Famille française, avec six enfants. Le décret est daté du 28 juillet 1938. Le décès de Gilbert Charles Émile à Creutzwald en mars 1935 précède de dix-sept mois la naissance de Lucien. Il faut écarte
 2 CONC r cette identification du père dans l’arbre Thisse. Jean Leydinger et Marguerite Mohr sont les parents probables d’Émile. Le relevé du mariage de 1928 et les deux tables décennales concordent. L’acte n° 50 doit encore confirme
-2 CONC r leur identité. Les sept enfants de Marguerite sont dénombrés en 1949. Six sont connus par leur prénom dans les relevés. Le septième reste à identifier. Deux naissances de Merlebach citent Émile comme père. Le journal de janvie
-2 CONC r 1932 nomme Émile René et celui du 4 novembre 1937 Hildegarde Émilie. Le second précise son métier, Bergmann, mineur. Un dossier de personnel à Saint-Avold pourrait donner son lieu de naissance et ses parents. Son employeur rest
-2 CONC e à identifier. Les deux annonces ne donnent pas le nom de la mère. À Forbach en 2015, les recherches au nom d’Émile et de Rose comme parents concordent avec le décès d’Irène, née en 1926.
+2 CONC r leur identité. Les sept enfants de Marguerite sont déjà dénombrés à Freyming en février 1931, puis à nouveau en mai 1949. Six sont connus par leur prénom dans les relevés. Le septième reste à identifier. Deux naissances d
+2 CONC e Merlebach citent Émile comme père. Le journal de janvier 1932 nomme Émile René et celui du 4 novembre 1937 Hildegarde Émilie. Le second précise son métier, Bergmann, mineur. Un dossier de personnel à Saint-Avold pourrait donne
+2 CONC r son lieu de naissance et ses parents. Son employeur reste à identifier. Les deux annonces ne donnent pas le nom de la mère. À Forbach en 2015, les recherches au nom d’Émile et de Rose comme parents concordent avec le décès d’
+2 CONC Irène, née en 1926.
+1 SOUR @SJ31F41@
+1 SOUR @SJO9@
 1 SOUR @SHBL3@
 1 SOUR @SHBL1@
 1 SOUR @SHBL2@
@@ -789,7 +792,6 @@
 1 SOUR @SLY20@
 1 SOUR @SLY22@
 1 SOUR @SLY24@
-1 SOUR @SJO9@
 1 SOUR @SJO10@
 1 SOUR @SMV1@
 1 SOUR @SMV2@
@@ -1463,9 +1465,16 @@
 1 FAMS @F12@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Père probable d’Émile. Son père déclare la naissance de Johann à sept heures du matin et signe Leidinger. Au mariage de 1904, Jean signe avec un y. Son matricule 538 le décrit blond aux yeux bleus, mesurant 1,67 m. Un fils Johan
-2 CONC n naît en août 1904. Au mariage il habite déjà Sainte-Marie-aux-Chênes, comme Margareta. Le 20 juin se lit en marge de la naissance de Johann. Le relevé de Mickael Vogt donne l’année 1957 et situe la mort dans l’actuelle Freym
-2 CONC ing-Merlebach. Pour retrouver son employeur, on peut chercher les deux orthographes dans les registres de paie des mines de fer et les registres de secours. Les inventaires ne le citent pas personnellement. Un index du Journal officie
-2 CONC l de 1931 associe Jean Leidinger et Marguerite Mohr. On ignore encore le motif de cette publication et s’il s’agit des époux de Sainte-Marie-aux-Chênes.
+2 CONC n naît en août 1904. En février 1931, le Journal officiel cite Jean Leidinger comme mari de Marguerite Mohr à Freyming. Le Messin reproduit la mention du couple et de ses sept enfants le 14 février. Au mariage il habite déjà Saint
+2 CONC e-Marie-aux-Chênes, comme Margareta. Le 20 juin se lit en marge de la naissance de Johann. Le relevé de Mickael Vogt donne l’année 1957 et situe la mort dans l’actuelle Freyming-Merlebach. Pour retrouver son employeur, on peut che
+2 CONC rcher les deux orthographes dans les registres de paie des mines de fer et les registres de secours. Les inventaires ne le citent pas personnellement.
+1 SOUR @SJ31F41@
+1 SOUR @SLMP19@
+1 SOUR @SJ31F38@
+1 SOUR @SJ31F36@
+1 SOUR @SJ31F13@
+1 SOUR @SJ31F71@
+1 SOUR @SJ31F1@
 1 SOUR @SEPI19@
 1 SOUR @SEPI20@
 1 SOUR @SJFB5@
@@ -1505,7 +1514,18 @@
 2 PLAC Sainte-Marie-aux-Chênes
 2 SOUR @SLY23@
 1 EVEN
-2 TYPE Publication de la médaille de bronze de la Famille française
+2 TYPE Médaille de bronze de la Famille française
+2 DATE 6 FEB 1931
+2 PLAC Freyming
+2 NOTE Le décret du 6 février 1931 paraît au Journal officiel des 9 et 10 février, p. 1745. Jean Leidinger et Marguerite Mohr ont sept enfants. Le Messin reprend cette liste le 14 février.
+2 SOUR @SJ31F41@
+2 SOUR @SJ31F38@
+2 SOUR @SJ31F36@
+2 SOUR @SJ31F13@
+2 SOUR @SJ31F71@
+2 SOUR @SLMP19@
+1 EVEN
+2 TYPE Nouvelle publication de la liste de bronze de la Famille française
 2 DATE 4 MAY 1949
 2 PLAC Freyming
 2 NOTE Journal officiel, p. 198 F. F., sept enfants. La liste ne les nomme pas.
@@ -1517,10 +1537,16 @@
 1 FAMS @F12@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Mère probable d’Émile. Domestique à Sainte-Marie-aux-Chênes, elle signe « Margareta Leydinger geb. Mohr » en janvier 1904. Ses parents sont à Pflugscheid. Le couple déclare son fils Johann en août. Les mots allemands « neun u
-2 CONC nd zwanzig » dans le mariage indiquent le 29 septembre et diffèrent du 21 proposé par Mickael Vogt. En 1949, le Journal officiel mentionne à Freyming Marguerite Mohr sous le nom de Leidinger, avec sept enfants, parmi les médaillée
-2 CONC s de bronze. Le fonds 1675 W des Archives de la Moselle couvre cette année. La présence d’un dossier à son nom reste à vérifier. Le mariage d’Anne Barbe Mohr à Paris en 1934 situe sa mère Anne à Sainte-Marie-aux-Chênes. La p
-2 CONC arenté de cette Anne avec Marguerite reste à vérifier. Un index du Journal officiel de 1931 associe Jean Leidinger et Marguerite Mohr. On ignore encore le motif de cette publication et s’il s’agit des époux de Sainte-Marie-aux-Ch
-2 CONC ênes.
+2 CONC nd zwanzig » dans le mariage indiquent le 29 septembre et diffèrent du 21 proposé par Mickael Vogt. Le décret du 6 février 1931 lui décerne la médaille de bronze de la Famille française. La liste donne le prénom Jean pour son ma
+2 CONC ri, la commune de Freyming et le nombre de sept enfants. Le 4 mai 1949, Marguerite figure à nouveau dans une liste de bronze, avec sept enfants. Le fonds 1675 W des Archives de la Moselle couvre cette seconde publication. La présence d
+2 CONC ’un dossier à son nom reste à vérifier. Le mariage d’Anne Barbe Mohr à Paris en 1934 situe sa mère Anne à Sainte-Marie-aux-Chênes. La parenté de cette Anne avec Marguerite reste à vérifier.
+1 SOUR @SJ31F41@
+1 SOUR @SLMP19@
+1 SOUR @SJ31F38@
+1 SOUR @SJ31F36@
+1 SOUR @SJ31F13@
+1 SOUR @SJ31F71@
+1 SOUR @SJ31F1@
 1 SOUR @SEPI19@
 1 SOUR @SEPI20@
 1 SOUR @SJO9@
@@ -63866,6 +63892,13 @@
 1 SOUR @SFI18@
 1 SOUR @SFI19@
 1 SOUR @SFI20@
+1 SOUR @SJ31F41@
+1 SOUR @SLMP19@
+1 SOUR @SJ31F38@
+1 SOUR @SJ31F36@
+1 SOUR @SJ31F13@
+1 SOUR @SJ31F71@
+1 SOUR @SJ31F1@
 1 SOUR @SEPI19@
 1 SOUR @SEPI20@
 1 SOUR @SJFB5@
@@ -84982,4 +85015,61 @@
 0 @SGOU58@ SOUR
 1 TITL Geneanet • Roger Ladrat, Pierre Ernest Poinsignon, de Metz à Gorze
 1 NOTE https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&p=pierre+ernest
+0 @SJ31F41@ SOUR
+1 TITL Journal officiel • 9 et 10 février 1931, n° 34, p. 1745, colonne centrale, Jean Leidinger et Marguerite Mohr à Freyming, sept enfants · Gallica, BnF
+1 NOTE https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f41.item
+0 @SJ31F38@ SOUR
+1 TITL Journal officiel • 9 et 10 février 1931, n° 34, p. 1742, Moselle, début des médailles de bronze · Gallica, BnF
+1 NOTE https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f38.item
+0 @SJ31F36@ SOUR
+1 TITL Journal officiel • 9 et 10 février 1931, n° 34, p. 1740, début de la liste de Moselle · Gallica, BnF
+1 NOTE https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f36.item
+0 @SJ31F13@ SOUR
+1 TITL Journal officiel • 9 et 10 février 1931, n° 34, p. 1717, ministère de la Santé publique, médaille de la Famille française, article premier · Gallica, BnF
+1 NOTE https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f13.item
+0 @SJ31F71@ SOUR
+1 TITL Journal officiel • 9 et 10 février 1931, n° 34, p. 1775, article 2, décret du 6 février signé à Paris · Gallica, BnF
+1 NOTE https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f71.item
+0 @SJ31F1@ SOUR
+1 TITL Journal officiel • 9 et 10 février 1931, n° 34, p. 1705, sommaire du numéro double des 9 et 10 février · Gallica, BnF
+1 NOTE https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f1.item
+0 @SLMP19@ SOUR
+1 TITL Le Messin • 14 février 1931, p. 6, deuxième colonne, médaille de bronze de la Famille française, Marguerite Mohr, épouse de Jean Leidinger, sept enfants à Freyming
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dptc0xv3wj0vgcwh/p6.item.r=Mohr
+0 @SEMT1@ SOUR
+1 TITL Neogenea • Couverture des classes, Moselle 1893–1921, Meurthe-et-Moselle 1887–1921, Meuse et Ardennes 1878–1925
+1 NOTE https://neogenea.fr/couverture.html
+0 @SEMT2@ SOUR
+1 TITL Neogenea • Jacques Leydinger, Thionville, classe 1896
+1 NOTE https://neogenea.fr/search.html?nom=Leydinger
+0 @SEMT3@ SOUR
+1 TITL Neogenea • Leidinger, dont Jean à Metz en 1899, aucun Émile
+1 NOTE https://neogenea.fr/search.html?nom=Leidinger
+0 @SEMT5@ SOUR
+1 TITL Neogenea • Mohr, prénom Émile, dont Émile Nicolas à Thionville
+1 NOTE https://neogenea.fr/search.html?nom=Mohr&prenom=Emile
+0 @SEMT6@ SOUR
+1 TITL AD Moselle via Geneanet • Thionville, classe 1920, répertoire du volume 2 R 512, Émile Nicolas Mohr. La vue ouverte appartient au volume et ne doit pas servir de numéro pour cette fiche.
+1 NOTE https://www.geneanet.org/registres/view/297789/164?individu_filter=4187966
+0 @SEMT9@ SOUR
+1 TITL Filae • Listes officielles des prisonniers français de 1940 à 1941, 957 839 individus
+1 NOTE https://www.filae.com/recherche-genealogique/prisonniers-francais-1939-1945-51.html
+0 @SEMT10@ SOUR
+1 TITL Filae • Prisonniers français de 1940 à 1941, Leydinger
+1 NOTE https://www.filae.com/search?ln=Leydinger&spi=3%2F17%2F51&tab=1&sl=3
+0 @SEMT11@ SOUR
+1 TITL Filae • Prisonniers français de 1940 à 1941, Leidinger
+1 NOTE https://www.filae.com/search?ln=Leidinger&spi=3%2F17%2F51&tab=1&sl=3
+0 @SEMT12@ SOUR
+1 TITL Filae • Prisonniers français de 1940 à 1941, Ledinger
+1 NOTE https://www.filae.com/search?ln=Ledinger&spi=3%2F17%2F51&tab=1&sl=3
+0 @SEMT13@ SOUR
+1 TITL Filae • Prisonniers français de 1940 à 1941, Mohr Emile
+1 NOTE https://www.filae.com/search?ln=Mohr&fn=Emile&spi=3%2F17%2F51&tab=1&sl=3
+0 @SEMT21@ SOUR
+1 TITL Mémoire des Hommes • Recherche nominative, LEYDINGER
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?arko_default_66fa612acbc0d--ficheFocus=&arko_default_66fa612acbc0d--filtreGroupes%5Bmode%5D=simple&arko_default_66fa612acbc0d--filtreGr
+2 CONC oupes%5Bop%5D=AND&arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bop%5D=AND&arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bq%5D%5B%5D=LEYDI
+2 CONC NGER&arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bextras%5D%5Bmode%5D=input&arko_default_66fa612acbc0d--from=0&arko_default_66fa612acbc0d--resultSize=25&arko_default_66fa612acbc0d--cont
+2 CONC enuIds%5B%5D=6832929&arko_default_66fa612acbc0d--modeRestit=arko_default_66fa643d403bd
 0 TRLR

@@ -17,7 +17,7 @@ const requests=[
  [34,'Püttlingen · Sarre','La naissance de Margareta Mohr','Vérifier le jour de septembre 1883 et le domicile des parents. Retrouver la table des naissances pour Émile Pierre Leydinger.','État civil de Püttlingen',S.PUM1.url],
  [35,'Pflugscheid · Sarre','Les décès d’Anna Weis et de Jakob Mohr','Chercher les décès de 1933 et 1937, les déclarants et la fiche de résidence du foyer.','État civil de Riegelsberg',S.RIE1.url],
  [32,'Vaudreching · Moselle','La naissance de Christian Breyer','Le 14 avril 1905, n° 5 à Wallerchen. Comparer les noms des parents à ceux de Guillaume et relever les mariages en marge.','Mairie de Vaudreching',S.BRV4.url],
- [31,'Saint-Julien-lès-Metz · Archives de la Moselle','Les sept enfants de Marguerite Mohr','Le fonds 1675 W de la médaille de la Famille française pourrait donner les noms des enfants. La liste de 1949 mentionne sept enfants à Freyming.','Archives départementales de la Moselle',S.LF14A.url],
+ [31,'Saint-Julien-lès-Metz · Archives de la Moselle','Les sept enfants de Marguerite Mohr','Le fonds 1675 W de la médaille de la Famille française pourrait donner les noms des enfants. Les listes de 1931 et 1949 comptent sept enfants à Freyming.','Archives départementales de la Moselle',S.LF14A.url],
  [30,'Metz · Archives municipales','Emma Louise Marie, le 24 septembre 1926','Naissance sous Walter et Flaus dans la table de Metz. Vérifier le numéro, la filiation et les mentions marginales.','Archives municipales de Metz',S.EMF7.url],
  [29,'Berghaupten · Allemagne','Les naissances de Louise et de Rose Walter','Rechercher Luise en 1905 et Rosa en 1908. Les deux filles pourraient être nées à Berghaupten de Georg Walter et Anna Wußler.','Standesamt Berghaupten',S.BHU10.url],
  [27,'Völklingen · Allemagne','Rose Walter est-elle née à Großrosseln ?','Ancienne piste en Sarre pour la naissance de 1908. Les recherches sur les deux filles orientent d’abord vers Berghaupten.','standesamt@voelklingen.de',S.VK1.url],
@@ -312,11 +312,11 @@ data.letters.push(`Objet — Fonds 1675 W, médaille de la Famille française à
 
 Madame, Monsieur,
 
-Le Journal officiel du 4 mai 1949, page 198 F. F., mentionne à Freyming Mme Leidinger, née Mohr, mère de sept enfants. Il s’agit vraisemblablement de Marguerite Mohr, épouse de Jean Leydinger ou Leidinger. Leur mariage a eu lieu le 2 janvier 1904 à Sainte-Marie-aux-Chênes.
+Le Journal officiel du 4 mai 1949, page 198 F. F., mentionne à Freyming Mme Leidinger, née Mohr, mère de sept enfants. Un premier décret du 6 février 1931 nomme déjà, dans la même commune et avec le même nombre d’enfants, Marguerite Mohr et son mari Jean Leidinger (Journal officiel des 9 et 10 février, page 1745). Le mariage du couple a eu lieu le 2 janvier 1904 à Sainte-Marie-aux-Chênes.
 
 Le versement 1675 W du service de la médaille de la Famille française conserve-t-il son dossier ? S’il est communicable, serait-il possible d’obtenir la copie du feuillet énumérant les enfants ou de savoir si Émile Pierre Leydinger, époux de Rose Walter, y figure avec sa date et son lieu de naissance ?
 
-Je recherche aussi la référence d’un éventuel fonds pour la distinction reçue en 1938 par Mme Leydinger, née Rose Walter, à Merlebach. Merci de m’indiquer les modalités de consultation et de ne pas engager de frais sans mon accord.
+Je recherche aussi la référence d’un éventuel fonds pour la médaille de Marguerite en 1931 et celle de Mme Leydinger, née Rose Walter, à Merlebach en 1938. Merci de m’indiquer les modalités de consultation et de ne pas engager de frais sans mon accord.
 
 Bien cordialement,
 Nicolas Pieper`);

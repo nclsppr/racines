@@ -657,7 +657,13 @@ for n in sorted(ppl):
     if n==207:event('BURI','2 JAN 1849','Schwarzenholz (Sarre)',['SW15'])
     if n==25:
         raw('1 EVEN')
-        raw('2 TYPE Publication de la médaille de bronze de la Famille française')
+        raw('2 TYPE Médaille de bronze de la Famille française')
+        raw('2 DATE 6 FEB 1931')
+        raw('2 PLAC Freyming')
+        text_line(2,'NOTE','Le décret du 6 février 1931 paraît au Journal officiel des 9 et 10 février, p. 1745. Jean Leidinger et Marguerite Mohr ont sept enfants. Le Messin reprend cette liste le 14 février.')
+        cite(['J31F41','J31F38','J31F36','J31F13','J31F71','LMP19'],2)
+        raw('1 EVEN')
+        raw('2 TYPE Nouvelle publication de la liste de bronze de la Famille française')
         raw('2 DATE 4 MAY 1949')
         raw('2 PLAC Freyming')
         text_line(2,'NOTE','Journal officiel, p. 198 F. F., sept enfants. La liste ne les nomme pas.')
@@ -1731,6 +1737,9 @@ assert '1 WIFE @I970027@' in records['@F970006@'] and '1 WIFE @I970032@' in reco
 assert '1 CHIL @I960013@' in records['@F960003@']
 assert '1 CHIL @I960013@' not in records['@F6@']
 assert '2 SOUR @SJO9@' in records['@I25@']
+assert '2 DATE 6 FEB 1931' in records['@I25@']
+assert '2 SOUR @SJ31F41@' in records['@I25@']
+assert '2 SOUR @SLMP19@' in records['@I25@']
 for i in documented_children:assert '2 STAT challenged' not in records[f'@I{i}@']
 assert '2 DATE 19 APR 1934' in records['@F960085@']
 assert '2 DATE 5 APR 1910' in records['@F960086@']
