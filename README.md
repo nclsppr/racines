@@ -87,6 +87,7 @@ Deux actes de 1890 nomment Gertrude Pieper à Rosselange. [Son mari meurt en avr
 
 - [À Rombas, les trois Valérie](https://racines.pieper.fr/#valeriemichel) · [Marie Michel](https://racines.pieper.fr/#mariemichel) · [Stanislas Lucien Kieffer](https://racines.pieper.fr/#stanislaskieffer) · [Le mariage de Riche](https://racines.pieper.fr/#michelriche)
 - [Les Goussier de Valognes](https://racines.pieper.fr/#charlottegoussier) · [Anne Hentz à Paris](https://racines.pieper.fr/#anneparis) · [Son remariage à Metz](https://racines.pieper.fr/#annemetz) · [Ferdinand au Sig](https://racines.pieper.fr/#ferdinandpoinsignon)
+- [Claudius, ou Claude Alexandre Müller](https://racines.pieper.fr/#claudiusmuller) · [Un même meunier des deux côtés](https://racines.pieper.fr/#deuxbommersbach) · [La façade du maître ferblantier](https://racines.pieper.fr/#ludwigferblantier) · [Toute la ville en 1846](https://racines.pieper.fr/#habitants1846)
 - [Anna Maria Müller et Catherine Egless](https://racines.pieper.fr/#annamariamuller) · [La boutique de 1911](https://racines.pieper.fr/#louismercerie) · [Ludwig dans l’annuaire de 1927](https://racines.pieper.fr/#ludwigannuaire)
 - [Les deux dates de Joachim](https://racines.pieper.fr/#joachimpieper) · [Le baptême à rechercher](https://racines.pieper.fr/#baptemelenzen) · [Christian Pieper](https://racines.pieper.fr/#christianpieper)
 - [Les films de Rheinsberg](https://racines.pieper.fr/#rheinsberg) · [Trois homonymes](https://racines.pieper.fr/#pieperrheinsberg) · [Les ouvrages de Metz](https://racines.pieper.fr/#livrespieper) · [Journal de recherche](archives/Pieper-Lenzen.md)
@@ -113,6 +114,7 @@ Un [rapprochement à vérifier à Bietschied](https://racines.pieper.fr/#bietsch
 ### Autres dossiers
 
 - [Le matricule du cloutier Pierre Muller](https://racines.pieper.fr/#matriculemuller) · [Les deux mariages de François](https://racines.pieper.fr/#loupershouse) · [Deux sœurs à Henrichemont](https://racines.pieper.fr/#henrichemont) · [Les deux Jean Jacques Dor](https://racines.pieper.fr/#deuxdor) · [Les deux Bernard Muller](https://racines.pieper.fr/#bernardprintz) · [Ludwig et Auguste Pieper](https://racines.pieper.fr/#ludwigpieper)
+- [Guillaume Breyer, blessé à vingt ans](https://racines.pieper.fr/#blesse1918) · [Marguerite Wirig](https://racines.pieper.fr/#margueritewirig) · [Un décès à Waldwisse](https://racines.pieper.fr/#waldwisse) · [Les actes de Sulzbach](https://racines.pieper.fr/#dudweiler) · [Du sable et des clous](https://racines.pieper.fr/#clous1844) · [Le Franklin, mai 1835](https://racines.pieper.fr/#franklin)
 - [Les noces de Madeleine Hübsch](https://racines.pieper.fr/#madeleinehubsch) · [Les trois Michel](https://racines.pieper.fr/#troismichel) · [Les mariages Kolb](https://racines.pieper.fr/#noceskolb) · [Balthasar Hübsch](https://racines.pieper.fr/#balthasarhubsch) · [Les Siegfrit](https://racines.pieper.fr/#siegfrit)
 - [L’instituteur de Thalexweiler](https://racines.pieper.fr/#instituteurweis) · [Le mariage de Lisdorf](https://racines.pieper.fr/#lisdorfweis) · [Les deux cérémonies de Maria](https://racines.pieper.fr/#mariarollar)
 - [De Laupen à Völklingen](https://racines.pieper.fr/#laupen) · [Trois générations de Klicker](https://racines.pieper.fr/#troisklicker) · [Hans de Sarralbe](https://racines.pieper.fr/#langhans)
@@ -137,8 +139,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 4196 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2924 personnes, dont 1350 fiches dans l’ascendance et 1574 proches, réparties sur 1171 familles
+- [Index des 4216 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2962 personnes, dont 1366 fiches dans l’ascendance et 1596 proches, réparties sur 1186 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

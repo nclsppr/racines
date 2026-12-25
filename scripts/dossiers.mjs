@@ -36,6 +36,15 @@ for (const [anchor,ref] of Object.entries({joachimpieper:'PLJ5',baptemelenzen:'P
   assert(dossiers[key].sections[index][2].includes(ref),anchor);
   assert(dossiers[key].paths.some(([,rows])=>rows.some(([i])=>i===index)),anchor);
 }
+// Le lot du 25 décembre 2026.
+for (const [anchor,ref] of Object.entries({claudiusmuller:'MEG7',deuxbommersbach:'MEG5',ludwigferblantier:'SLA1',habitants1846:'SLA3',
+    blesse1918:'VLW1',margueritewirig:'WRN1',waldwisse:'KLB1',dudweiler:'DUD1',franklin:'SMR1',clous1844:'VRN1'})){
+  const [key,index]=passagesDirects[anchor];
+  assert(dossiers[key].sections[index][2].includes(ref),anchor);
+}
+assert.equal(people[1115].father,people[1057].father);
+assert.match(letters[50],/Sulzbach.*1\. September 1821/);
+assert.match(letters[51],/B 03\. 04\.3/);
 const numbers = new Set(requests.map(r=>r[0]));
 assert.equal(numbers.size, requests.length);
 assert.equal(numbers.size, letters.length);

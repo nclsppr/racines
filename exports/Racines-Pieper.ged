@@ -624,15 +624,22 @@
 2 SOUR @SAN5@
 2 NOTE Décret BB/34/458, document 11. Dossier 15270 X 26, BB/11/9444.
 1 FAMS @F920001@
+1 EVEN
+2 TYPE Cité dans une liste de pertes de l’armée allemande
+2 DATE 3 JUN 1918
+2 NOTE Liste prussienne n° 1153, page 23993. Breyer, Wilhelm, 22 août, Hamborn, Ruhrort, légèrement blessé. Ni l’année de naissance, ni le régiment, ni le lieu de la blessure ne sont imprimés.
+2 SOUR @SVLW1@
+2 SOUR @SVLW2@
 1 FAMC @F10@
 1 FAMS @F5@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Wilhelm naît le 22 août 1897 et reçoit le baptême le 9 septembre à Saint-Jean de Hamborn. L’inscription n° 544 le dit fils de Christian Breyer, mineur originaire de Holz près de Sarrebruck, et de Josephine Sabine Trunzler. Ses p
-2 CONC arents habitent Fahrn. Les Archives nationales donnent la même date et le même lieu de naissance à Guillaume, mineur à Merlebach, naturalisé le 5 janvier 1927. Son dossier 15270 X 26 est aussi celui de Marie Kupper. Le décret nomm
-2 CONC e sa fille Juliette, née le 9 novembre 1924. Le nom de Guillaume associé à celui de Marie Kupper permet de retrouver une mention de la mère en 1997 à Forbach, l’année du décès d’Yvette. Le lien avec Yvette reste à confirme
-2 CONC r sur l’acte. Le décès de Guillaume en 1940 est une indication de MyHeritage à vérifier. En 1936, la presse attribue deux prix de colombophilie à un Guillaume Breyer de Merlebach. L’année suivante, un Guillaume Breyer habite a
-2 CONC u 39 rue Longue et siège au comité de l’Œuvre des vieux militaires. Les chroniques ne donnent pas sa date de naissance. En 1930, une moto est à vendre chez un Guillaume Breyer de la rue Longue. Au palmarès de 1936, Guillaume Breye
-2 CONC r reçoit 28 francs pour le vol de Moulins dans la catégorie des pigeons adultes. En 1938, L’Avenir récompense un colombophile de ce nom pour trois prix en 1937.
+2 CONC arents habitent Fahrn. En juin 1918, une liste de pertes de l’armée allemande cite Wilhelm Breyer, né un 22 août à Hamborn, légèrement blessé. Les Archives nationales donnent la même date et le même lieu de naissance à Guilla
+2 CONC ume, mineur à Merlebach, naturalisé le 5 janvier 1927. Son dossier 15270 X 26 est aussi celui de Marie Kupper. Le décret nomme sa fille Juliette, née le 9 novembre 1924. Le nom de Guillaume associé à celui de Marie Kupper permet d
+2 CONC e retrouver une mention de la mère en 1997 à Forbach, l’année du décès d’Yvette. Le lien avec Yvette reste à confirmer sur l’acte. Le décès de Guillaume en 1940 est une indication de MyHeritage à vérifier. En 1936, la pre
+2 CONC sse attribue deux prix de colombophilie à un Guillaume Breyer de Merlebach. L’année suivante, un Guillaume Breyer habite au 39 rue Longue et siège au comité de l’Œuvre des vieux militaires. Les chroniques ne donnent pas sa dat
+2 CONC e de naissance. En 1930, une moto est à vendre chez un Guillaume Breyer de la rue Longue. Au palmarès de 1936, Guillaume Breyer reçoit 28 francs pour le vol de Moulins dans la catégorie des pigeons adultes. En 1938, L’Avenir récom
+2 CONC pense un colombophile de ce nom pour trois prix en 1937.
 1 SOUR @SYKM21@
 1 SOUR @SYKM1@
 1 SOUR @SYKM2@
@@ -684,6 +691,8 @@
 1 SOUR @SMH8@
 1 SOUR @SMH9@
 1 SOUR @SBR27@
+1 SOUR @SVLW1@
+1 SOUR @SVLW2@
 0 @I11@ INDI
 1 NAME Marie /KUPPER/
 2 GIVN Marie
@@ -1075,8 +1084,8 @@
 2 STAT challenged
 1 FAMS @F8@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Anna ou Ana Maria, Anne Marie en français. André Thomas la dit née en 1825, fille de Claudius Müller et Catherine Egless, mariée à Guillaume Pieper le 8 janvier 1852. Sichel57 propose 1826 et un décès en 1866. André Thomas attri
-2 CONC bue à la mère un décès le 16 février 1866. À distinguer aussi de Marguerite Muller, sa belle-fille.
+1 NOTE Anna ou Ana Maria, Anne Marie en français. André Thomas la dit née en 1825, fille de Claudius Müller et Catherine Egless, mariée à Guillaume Pieper le 8 janvier 1852. Sichel57 propose 1826 et un décès en 1866. Son fils Auguste na
+2 CONC ît le 10 mars 1866. Le décès du 16 février 1866, qu’André Thomas attribue à Catherine Egless, ne peut donc pas être le sien. À distinguer aussi de Marguerite Muller, sa belle-fille.
 1 SOUR @SPMH49@
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
@@ -1086,6 +1095,7 @@
 1 SOUR @SPLU6@
 1 SOUR @SPLU7@
 1 SOUR @SPLS1@
+1 SOUR @SMEG7@
 0 @I18@ INDI
 1 NAME Pierre /MULLER/
 2 GIVN Pierre
@@ -1920,21 +1930,33 @@
 1 SOUR @SPLS3@
 1 SOUR @SCGPM54@
 0 @I34@ INDI
-1 NAME Claudius /MÜLLER/
-2 GIVN Claudius
+1 NAME Claude Alexandre /MÜLLER/
+2 GIVN Claude Alexandre
 2 SURN MÜLLER
 1 SEX M
+1 BIRT
+2 DATE 24 APR 1777
+2 PLAC Saarlouis, Sarre, Allemagne
+1 BAPM
+2 DATE 24 APR 1777
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SP15@
+1 FAMS @F968501@
+1 FAMC @F34@
 1 FAMS @F17@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Maréchal-ferrant d’après André Thomas. Piste distincte chez Rupp, Claude Alexandre Müller, né en 1777, et Marie Catherine Egless, mariés en 1821. Contrôler la naissance de leur fille présumée Anna Maria à Sarrelouis vers 182
-2 CONC 5 avant tout rapprochement.
+1 NOTE Claudius chez André Thomas, qui le dit maréchal-ferrant. Il s’agit très probablement de Claude Alexandre Müller, né et baptisé à Sarrelouis le 24 avril 1777, que Hans-Martin Rupp marie en 1821 à Marie Catherine Egless. La ville
+2 CONC , le nom rare de l’épouse et la date concordent. Il avait d’abord épousé Anne Elisabeth Schuler en 1803. À la naissance d’Anna Maria, il avait 47 ou 48 ans. L’acte de 1821 devrait nommer ses parents.
 1 SOUR @SP1@
 1 SOUR @SP15@
 1 SOUR @SPLU6@
 1 SOUR @SPLU5@
+1 SOUR @SMEG1@
+1 SOUR @SMEG7@
+1 SOUR @SMEG6@
 0 @I35@ INDI
-1 NAME Catherine /EGLESS/
-2 GIVN Catherine
+1 NAME Marie Catherine /EGLESS/
+2 GIVN Marie Catherine
 2 SURN EGLESS
 1 SEX F
 1 DEAT
@@ -1943,11 +1965,12 @@
 2 SOUR @SPLU7@
 1 FAMS @F17@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Piste distincte chez Rupp, Claude Alexandre Müller, né en 1777, et Marie Catherine Egless, mariés en 1821. Contrôler la naissance de leur fille présumée Anna Maria à Sarrelouis vers 1825 avant tout rapprochement.
+1 NOTE Catherine chez André Thomas, Marie Catherine chez Hans-Martin Rupp. Elle épouse Claude Alexandre Müller en 1821. Le décès du 16 février 1866 à Sarrelouis vient d’André Thomas. Son acte peut nommer ses parents.
 1 SOUR @SP1@
 1 SOUR @SP15@
 1 SOUR @SPLU7@
 1 SOUR @SPLU5@
+1 SOUR @SMEG7@
 0 @I36@ INDI
 1 NAME François /MULLER/
 2 GIVN François
@@ -2090,11 +2113,12 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Père de Christian selon les arbres cités par Luca Breyer. Il est très probablement le Nikolaus Breyer, mineur né à Sulzbach, qui épouse Maria Langenfeld en 1852. Christian avait alors six ans à la mort de son père. L’identit
-2 CONC é reste probable tant que la naissance de Christian n’est pas lue.
+2 CONC é reste probable tant que la naissance de Christian n’est pas lue. De 1799 à 1865, l’état civil de Sulzbach était tenu à Dudweiler.
 1 SOUR @SLGF1@
 1 SOUR @STR5@
 1 SOUR @SLB1@
 1 SOUR @SSB3@
+1 SOUR @SDUD1@
 0 @I41@ INDI
 1 NAME Marie /LANGENFELD/
 2 GIVN Marie
@@ -2899,6 +2923,52 @@
 1 SOUR @SP1@
 1 SOUR @SP2@
 1 SOUR @SMZ12@
+0 @I68@ INDI
+1 NAME Simon /MÜLLER/
+2 GIVN Simon
+2 SURN MÜLLER
+1 SEX M
+1 BIRT
+2 DATE 1735
+2 PLAC Bedersdorf, Sarre, Allemagne
+1 DEAT
+2 DATE 18 MAR 1798
+2 PLAC Saarlouis, Sarre, Allemagne
+1 BAPM
+2 DATE 24 FEB 1735
+2 PLAC Bedersdorf, Sarre, Allemagne
+2 SOUR @SMEG2@
+1 FAMC @F68@
+1 FAMS @F34@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Baptisé à Bedersdorf le 24 février 1735 et mort à Sarrelouis à 63 ans selon Hans-Martin Rupp. L’arbre de fredgardant donne les mêmes parents et les mêmes années. Aucun acte n’a encore été lu.
+1 SOUR @SMEG2@
+1 SOUR @SP15@
+1 SOUR @SMEG1@
+1 SOUR @SMEG6@
+0 @I69@ INDI
+1 NAME Anne Marguerite /RUMPELER/
+2 GIVN Anne Marguerite
+2 SURN RUMPELER
+1 SEX F
+1 BIRT
+2 DATE 17 MAR 1750
+2 PLAC Saarlouis, Sarre, Allemagne
+1 DEAT
+2 DATE 25 OCT 1813
+2 PLAC Saarlouis, Sarre, Allemagne
+1 BAPM
+2 DATE 18 MAR 1750
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SMEG3@
+1 FAMC @F69@
+1 FAMS @F34@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Baptisée à Sarrelouis le lendemain de sa naissance selon Hans-Martin Rupp. Elle a 27 ans à la naissance de Claude Alexandre et meurt à 63 ans.
+1 SOUR @SMEG3@
+1 SOUR @SP15@
+1 SOUR @SMEG1@
+1 SOUR @SMEG6@
 0 @I72@ INDI
 1 NAME Pierre /MULLER/
 2 GIVN Pierre
@@ -4333,6 +4403,67 @@
 1 SOUR @SP2@
 1 SOUR @SP5@
 1 SOUR @SMZ12@
+0 @I136@ INDI
+1 NAME Christian /MÜLLER/
+2 GIVN Christian
+2 SURN MÜLLER
+1 SEX M
+1 FAMS @F68@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Simon dans les arbres de Hans-Martin Rupp et de fredgardant, sans date ni lieu.
+1 SOUR @SMEG2@
+1 SOUR @SP15@
+1 SOUR @SMEG1@
+0 @I137@ INDI
+1 NAME Marguerite /GÜDGEN/
+2 GIVN Marguerite
+2 SURN GÜDGEN
+1 SEX F
+1 FAMS @F68@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Simon dans les arbres de Hans-Martin Rupp et de fredgardant, sans date ni lieu.
+1 SOUR @SMEG2@
+1 SOUR @SP15@
+1 SOUR @SMEG1@
+0 @I138@ INDI
+1 NAME Jacques /RUMPELER/
+2 GIVN Jacques
+2 SURN RUMPELER
+1 SEX M
+1 BIRT
+2 DATE 1714
+1 DEAT
+2 DATE 1792
+1 FAMC @F138@
+1 FAMS @F69@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hans-Martin Rupp ne donne que les années de naissance et de décès.
+1 SOUR @SMEG3@
+1 SOUR @SP15@
+1 SOUR @SMEG6@
+0 @I139@ INDI
+1 NAME Anne Marie /WEBER/
+2 GIVN Anne Marie
+2 SURN WEBER
+1 SEX F
+1 BIRT
+2 DATE 29 JAN 1712
+2 PLAC Saarlouis, Sarre, Allemagne
+1 DEAT
+2 DATE 9 MAR 1794
+2 PLAC Saarlouis, Sarre, Allemagne
+1 BAPM
+2 DATE 29 JAN 1712
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SMEG4@
+1 FAMC @F139@
+1 FAMS @F69@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Baptisée à Sarrelouis le jour de sa naissance selon Hans-Martin Rupp. Elle a 38 ans à la naissance d’Anne Marguerite et meurt à 82 ans.
+1 SOUR @SMEG4@
+1 SOUR @SMEG3@
+1 SOUR @SP15@
+1 SOUR @SMEG6@
 0 @I144@ INDI
 1 NAME Nicolas /MULLER/
 2 GIVN Nicolas
@@ -4819,6 +4950,8 @@
 1 SOUR @SKG18@
 1 SOUR @SKG16@
 1 SOUR @SSB4@
+1 SOUR @SKLB1@
+1 SOUR @SKLB2@
 0 @I171@ INDI
 1 NAME Barbara /HAEN/
 2 GIVN Barbara
@@ -4847,6 +4980,7 @@
 1 SOUR @SKG17@
 1 SOUR @SKG19@
 1 SOUR @SSB4@
+1 SOUR @SKLB2@
 0 @I172@ INDI
 1 NAME Johann Georg /FORSTER/
 2 GIVN Johann Georg
@@ -6474,9 +6608,11 @@
 2 PLAC Riedseltz, Bas-Rhin, France
 1 FAMS @F122@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 NOTE La généalogie Kolb place aussi dans ce foyer une Katharina née vers 1765. Pierre aurait eu 17 ans. L’une des deux années est à revoir.
 1 SOUR @SCH21@
 1 SOUR @SH5@
 1 SOUR @SH11@
+1 SOUR @SH8@
 0 @I245@ INDI
 1 NAME Catherine /LUX/
 2 GIVN Catherine
@@ -6489,7 +6625,7 @@
 2 PLAC Riedseltz, Bas-Rhin, France
 1 FAMS @F122@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE La date du décès varie selon les compilations. Seule l’année est retenue.
+1 NOTE La date du décès varie selon les compilations. Seule l’année est retenue. Une fille née vers 1765, citée par la généalogie Kolb, supposerait une naissance plus ancienne.
 1 SOUR @SCH21@
 1 SOUR @SH5@
 1 SOUR @SH8@
@@ -6751,6 +6887,52 @@
 1 SOUR @SP5@
 1 SOUR @SMZ2@
 1 SOUR @SMZ11@
+0 @I276@ INDI
+1 NAME Jean George /RUMPELER/
+2 GIVN Jean George
+2 SURN RUMPELER
+1 SEX M
+1 FAMS @F138@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Jacques selon le seul arbre de Hans-Martin Rupp.
+1 SOUR @SMEG3@
+0 @I277@ INDI
+1 NAME Anne Catherine /KRAMER/
+2 GIVN Anne Catherine
+2 SURN KRAMER
+1 SEX F
+1 FAMS @F138@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Jacques selon le seul arbre de Hans-Martin Rupp.
+1 SOUR @SMEG3@
+0 @I278@ INDI
+1 NAME Michael /WEBER/
+2 GIVN Michael
+2 SURN WEBER
+1 SEX M
+1 DEAT
+2 DATE 1748
+1 FAMC @F278@
+1 FAMS @F139@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’année du décès vient de Hans-Martin Rupp, qui donne aussi 1748 pour le père de Michael. L’une des deux dates a pu être recopiée.
+1 SOUR @SMEG4@
+1 SOUR @SMEG3@
+1 SOUR @SMEG6@
+0 @I279@ INDI
+1 NAME Angelika /KIEFER/
+2 GIVN Angelika
+2 SURN KIEFER
+1 SEX F
+1 DEAT
+2 DATE 1762
+1 FAMC @F279@
+1 FAMS @F139@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’année du décès vient de Hans-Martin Rupp.
+1 SOUR @SMEG4@
+1 SOUR @SMEG3@
+1 SOUR @SMEG6@
 0 @I292@ INDI
 1 NAME Antoine /MATHIEU/
 2 GIVN Antoine
@@ -7361,11 +7543,19 @@
 2 GIVN Johann Baptist
 2 SURN BÜRTIN
 1 SEX M
+1 BIRT
+2 DATE ABT 1750
+2 SOUR @SKG17@
+1 DEAT
+2 DATE 11 FEB 1805
+2 PLAC Waldwisse
+2 SOUR @SKG17@
 1 FAMS @F170@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Joseph dans la reconstitution de Wadgassen.
+1 NOTE Père de Joseph dans la reconstitution de Wadgassen. Rudolf Klein estime sa naissance vers 1750 et place son décès à « Waldwies », très probablement Waldwisse en Moselle. L’acte du 22 pluviôse an XIII reste à lire.
 1 SOUR @SKG17@
+1 SOUR @SKLB1@
 0 @I341@ INDI
 1 NAME Katharina /SATTO/
 2 GIVN Katharina
@@ -7374,8 +7564,9 @@
 1 FAMS @F170@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Joseph dans la reconstitution de Wadgassen.
+1 NOTE Mère de Joseph dans la reconstitution de Wadgassen. Aussi appelée Sartor chez Rudolf Klein.
 1 SOUR @SKG17@
+1 SOUR @SKLB1@
 0 @I342@ INDI
 1 NAME Andreas /HAEN/
 2 GIVN Andreas
@@ -9993,6 +10184,50 @@
 1 SOUR @SP2@
 1 SOUR @SP5@
 1 SOUR @SSAL22@
+0 @I556@ INDI
+1 NAME Johann /WEBER/
+2 GIVN Johann
+2 SURN WEBER
+1 SEX M
+1 FAMS @F278@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hans-Martin Rupp place son décès en 1748, la même année que celui de son fils. La date n’est pas reprise ici.
+1 SOUR @SMEG4@
+1 SOUR @SMEG6@
+0 @I557@ INDI
+1 NAME Anna /RUPP/
+2 GIVN Anna
+2 SURN RUPP
+1 SEX F
+1 DEAT
+2 DATE 1728
+1 FAMC @F557@
+1 FAMS @F278@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le tableau de Hans-Martin Rupp lui donne pour parents Nikolaus Rupp et Christina Bommersbach. Ce lien ouvre un second chemin vers le meunier Bernhard Bommersbach.
+1 SOUR @SMEG4@
+1 SOUR @SMEG6@
+0 @I558@ INDI
+1 NAME Heinrich /KIEFER/
+2 GIVN Heinrich
+2 SURN KIEFER
+1 SEX M
+1 DEAT
+2 DATE 1720
+1 FAMS @F279@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’année du décès vient de Hans-Martin Rupp.
+1 SOUR @SMEG4@
+1 SOUR @SMEG6@
+0 @I559@ INDI
+1 NAME Catharina /LANG/
+2 GIVN Catharina
+2 SURN LANG
+1 SEX F
+1 FAMS @F279@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère d’Angelika selon le seul arbre de Hans-Martin Rupp.
+1 SOUR @SMEG4@
 0 @I584@ INDI
 1 NAME Jean Georges /MATHIEU/
 2 GIVN Jean Georges
@@ -14048,6 +14283,34 @@
 1 FAMS @F543@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 SOUR @SP5@
+0 @I1114@ INDI
+1 NAME Nikolaus /RUPP/
+2 GIVN Nikolaus
+2 SURN RUPP
+1 SEX M
+1 DEAT
+2 DATE 1701
+1 FAMS @F557@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Époux de Christina Bommersbach dans le tableau de Hans-Martin Rupp.
+1 SOUR @SMEG6@
+0 @I1115@ INDI
+1 NAME Christina /BOMMERSBACH/
+2 GIVN Christina
+2 SURN BOMMERSBACH
+1 SEX F
+1 BIRT
+2 DATE 1628
+2 PLAC Lisdorf, Sarre, Allemagne
+1 DEAT
+2 DATE 1675
+2 PLAC Lisdorf, Sarre, Allemagne
+1 FAMC @F1057@
+1 FAMS @F557@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Fille du meunier Bernhard Bommersbach et d’Anna Entgen Kremer selon Hans-Martin Rupp. Elle serait la sœur de Gertrude, dont descendent les Michel de Sarrelouis.
+1 SOUR @SMEG5@
+1 SOUR @SMEG6@
 0 @I1168@ INDI
 1 NAME François /MATHIEU/
 2 GIVN François
@@ -28845,10 +29108,13 @@
 2 PLAC Ormersviller
 2 SOUR @SOR3@
 2 SOUR @SOR4@
+2 SOUR @SWRN2@
+1 FAMS @F968505@
 1 FAMC @F88@
-1 NOTE Épouse Frédéric Bour en 1814. Sa mère Cécile et elle font une croix au mariage.
+1 NOTE Épouse Frédéric Bour en 1814. Sa mère Cécile et elle font une croix au mariage. Albert Buchheit la fait naître vers 1786 et mourir à Ormersviller le 4 février 1868.
 1 SOUR @SOR3@
 1 SOUR @SOR4@
+1 SOUR @SWRN2@
 0 @I940018@ INDI
 1 NAME Anne Marie /LEIDINGER/
 2 GIVN Anne Marie
@@ -56715,6 +56981,292 @@
 1 SOUR @SGOU38@
 1 SOUR @SGOU53@
 1 SOUR @SGOU58@
+0 @I968401@ INDI
+1 RESN privacy
+1 NAME Anne Elisabeth /SCHULER/
+2 GIVN Anne Elisabeth
+2 SURN SCHULER
+1 SEX F
+1 FAMS @F968501@
+1 NOTE Première épouse de Claude Alexandre Müller en 1803 selon Hans-Martin Rupp, qui ne donne ni ses dates ni le lieu du mariage.
+1 SOUR @SP15@
+0 @I968402@ INDI
+1 NAME Anna /BÜRTIN/
+2 GIVN Anna
+2 SURN BÜRTIN
+1 SEX F
+1 BIRT
+2 DATE ABT 1790
+2 SOUR @SKLB1@
+2 SOUR @SKLB2@
+1 DEAT
+2 DATE 23 JAN 1832
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SKLB1@
+2 SOUR @SKLB2@
+1 FAMC @F170@
+2 STAT challenged
+1 FAMS @F968502@
+1 NOTE Morte à Sankt Johann, alors ville voisine de Sarrebruck, selon Rudolf Klein. L’année de naissance est une estimation.
+1 SOUR @SKLB1@
+1 SOUR @SKLB2@
+0 @I968403@ INDI
+1 RESN privacy
+1 NAME Laurent /HAEN/
+2 GIVN Laurent
+2 SURN HAEN
+1 SEX M
+1 FAMS @F968502@
+1 NOTE Son lien de parenté avec Barbara Haen, la femme de son beau-frère Joseph, reste à chercher.
+1 SOUR @SKLB1@
+1 SOUR @SKLB2@
+0 @I968404@ INDI
+1 NAME Bartholomeus /HAEN/
+2 GIVN Bartholomeus
+2 SURN HAEN
+1 SEX M
+1 BIRT
+2 DATE 24 AUG 1819
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKLB2@
+2 SOUR @SKLB1@
+1 OCCU Cultivateur
+2 SOUR @SKLB2@
+2 SOUR @SKLB1@
+1 FAMC @F968502@
+2 STAT challenged
+1 FAMS @F968503@
+1 NOTE Ackerer, cultivateur, chez Rudolf Klein.
+1 SOUR @SKLB2@
+1 SOUR @SKLB1@
+0 @I968405@ INDI
+1 RESN privacy
+1 NAME Margarethe /ZANG/
+2 GIVN Margarethe
+2 SURN ZANG
+1 SEX F
+1 FAMS @F968503@
+1 NOTE Épouse de Bartholomeus Haen selon Rudolf Klein.
+1 SOUR @SKLB2@
+0 @I968406@ INDI
+1 NAME Helena /BÜRTIN/
+2 GIVN Helena
+2 SURN BÜRTIN
+1 SEX F
+1 BIRT
+2 DATE 23 MAR 1803
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKLB1@
+2 SOUR @SKLB2@
+1 DEAT
+2 DATE 14 APR 1835
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKLB1@
+2 SOUR @SKLB2@
+1 FAMC @F85@
+2 STAT challenged
+1 FAMS @F968504@
+1 NOTE Elle meurt à 32 ans, neuf ans après son mariage. Rudolf Klein lui donne un fils, prénommé Peter comme son père.
+1 SOUR @SKLB1@
+1 SOUR @SKLB2@
+0 @I968407@ INDI
+1 RESN privacy
+1 NAME Peter /ABEL/
+2 GIVN Peter
+2 SURN ABEL
+1 SEX M
+1 FAMS @F968504@
+1 NOTE Un Peter Abel, né à Werbeln en 1795, s’est marié en 1816. Rien ne dit s’il s’agit du même homme.
+1 SOUR @SKLB1@
+0 @I968408@ INDI
+1 NAME Marguerite /WIRIG/
+2 GIVN Marguerite
+2 SURN WIRIG
+1 SEX F
+1 BIRT
+2 DATE 18 OCT 1812
+2 PLAC Seingbouse
+2 SOUR @SWRN1@
+1 DEAT
+2 DATE 6 NOV 1869
+2 PLAC Hombourg-Haut
+2 SOUR @SWRN1@
+1 FAMC @F91@
+2 STAT challenged
+1 FAMS @F968506@
+1 NOTE Engelbert Steinbach lui donne les mêmes parents qu’à Suzanne, le meunier Balthasar Wirig et Suzanne Bonhomme. Elle perd son père avant l’âge de deux ans.
+1 SOUR @SWRN1@
+0 @I968409@ INDI
+1 RESN privacy
+1 NAME Pierre /NIESER/
+2 GIVN Pierre
+2 SURN NIESER
+1 SEX M
+1 FAMS @F968506@
+1 NOTE Époux de Marguerite Wirig selon Engelbert Steinbach.
+1 SOUR @SWRN1@
+0 @I968410@ INDI
+1 NAME Pierre /NIESER/
+2 GIVN Pierre
+2 SURN NIESER
+1 SEX M
+1 BIRT
+2 DATE 20 DEC 1843
+2 SOUR @SWRN1@
+1 FAMC @F968506@
+2 STAT challenged
+1 SOUR @SWRN1@
+0 @I968411@ INDI
+1 NAME Marguerite /NIESER/
+2 GIVN Marguerite
+2 SURN NIESER
+1 SEX F
+1 BIRT
+2 DATE 15 FEB 1846
+2 SOUR @SWRN1@
+1 FAMC @F968506@
+2 STAT challenged
+1 SOUR @SWRN1@
+0 @I968412@ INDI
+1 NAME Catherine /NIESER/
+2 GIVN Catherine
+2 SURN NIESER
+1 SEX F
+1 BIRT
+2 DATE 12 SEP 1848
+2 SOUR @SWRN1@
+1 FAMC @F968506@
+2 STAT challenged
+1 SOUR @SWRN1@
+0 @I968413@ INDI
+1 NAME Anne /NIESER/
+2 GIVN Anne
+2 SURN NIESER
+1 SEX F
+1 BIRT
+2 DATE 14 AUG 1850
+2 SOUR @SWRN1@
+1 FAMC @F968506@
+2 STAT challenged
+1 SOUR @SWRN1@
+0 @I968414@ INDI
+1 NAME François /NIESER/
+2 GIVN François
+2 SURN NIESER
+1 SEX M
+1 BIRT
+2 DATE 19 FEB 1852
+2 SOUR @SWRN1@
+1 FAMC @F968506@
+2 STAT challenged
+1 SOUR @SWRN1@
+0 @I968415@ INDI
+1 RESN privacy
+1 NAME Frédéric /BOUR/
+2 GIVN Frédéric
+2 SURN BOUR
+1 SEX M
+1 FAMS @F968505@
+1 NOTE Friedrich Bour ou Bur chez Albert Buchheit.
+1 SOUR @SOR3@
+1 SOUR @SWRN2@
+0 @I968416@ INDI
+1 NAME Christine /BOUR/
+2 GIVN Christine
+2 SURN BOUR
+1 SEX F
+1 BIRT
+2 DATE 30 APR 1824
+2 SOUR @SWRN2@
+1 FAMC @F968505@
+2 STAT challenged
+1 SOUR @SWRN2@
+0 @I968417@ INDI
+1 NAME Madelaine /HÜBSCH/
+2 GIVN Madelaine
+2 SURN HÜBSCH
+1 SEX F
+1 BIRT
+2 DATE 22 APR 1803
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SSMR1@
+1 FAMC @F967501@
+2 STAT challenged
+1 FAMS @F968507@
+1 NOTE Son mariage la dit fille de Michel Hübsch et d’Ève Kolb. Si ce sont bien l’oncle et la tante du tisserand Michel, elle est sa cousine germaine. À distinguer de Madeleine, née en 1805, qui épouse Jacques Kolb.
+1 SOUR @SSMR1@
+0 @I968418@ INDI
+1 NAME Nicolas /BRAUNER/
+2 GIVN Nicolas
+2 SURN BRAUNER
+1 SEX M
+1 BIRT
+2 DATE 28 NOV 1803
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SSMR1@
+1 DEAT
+2 DATE 30 JUL 1883
+2 PLAC Sheldon, État de New York
+2 SOUR @SSMR1@
+1 FAMS @F968507@
+1 NOTE Fils de Nicolas Brauner et de Madelaine Heintz. Il débarque à New York avec sa famille le 12 mai 1835.
+1 SOUR @SSMR1@
+0 @I968419@ INDI
+1 NAME Ferdinand /BRAUNER/
+2 GIVN Ferdinand
+2 SURN BRAUNER
+1 SEX M
+1 BIRT
+2 DATE ABT 1829
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SSMR1@
+1 DEAT
+2 DATE 17 SEP 1833
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SSMR1@
+1 FAMC @F968507@
+2 STAT challenged
+1 NOTE Le relevé imprime « 18 avril 182 », sans le dernier chiffre. L’année 1829 convient entre le mariage de 1828 et la naissance de Marguerite en 1830.
+1 SOUR @SSMR1@
+0 @I968420@ INDI
+1 NAME Marguerite /BRAUNER/
+2 GIVN Marguerite
+2 SURN BRAUNER
+1 SEX F
+1 BIRT
+2 DATE 21 SEP 1830
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SSMR1@
+1 FAMC @F968507@
+2 STAT challenged
+1 NOTE Quatre ans et demi sur la liste des passagers du Franklin.
+1 SOUR @SSMR1@
+0 @I968421@ INDI
+1 NAME Madelaine /BRAUNER/
+2 GIVN Madelaine
+2 SURN BRAUNER
+1 SEX F
+1 BIRT
+2 DATE 23 OCT 1832
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SSMR1@
+1 FAMC @F968507@
+2 STAT challenged
+1 NOTE Deux ans sur la liste des passagers du Franklin.
+1 SOUR @SSMR1@
+0 @I968422@ INDI
+1 NAME Ferdinand /BRAUNER/
+2 GIVN Ferdinand
+2 SURN BRAUNER
+1 SEX M
+1 BIRT
+2 DATE 19 JUL 1834
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SSMR1@
+1 FAMC @F968507@
+2 STAT challenged
+1 NOTE Il porte le prénom de son frère mort dix mois plus tôt. La liste du Franklin lui donne six mois.
+1 SOUR @SSMR1@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -62712,6 +63264,7 @@
 1 HUSB @I967001@
 1 WIFE @I967002@
 1 CHIL @I967003@
+1 CHIL @I968417@
 1 SOUR @SRZH1@
 1 SOUR @SRZH19@
 1 SOUR @SRZH18@
@@ -63481,6 +64034,70 @@
 2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
 1 SOUR @SGOU56@
 1 SOUR @SGOU57@
+0 @F968501@ FAM
+1 HUSB @I34@
+1 WIFE @I968401@
+1 MARR
+2 DATE 1803
+2 SOUR @SP15@
+1 SOUR @SP15@
+0 @F968502@ FAM
+1 HUSB @I968403@
+1 WIFE @I968402@
+1 CHIL @I968404@
+1 MARR
+2 DATE 1815
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SKLB1@
+1 SOUR @SKLB1@
+0 @F968503@ FAM
+1 HUSB @I968404@
+1 WIFE @I968405@
+1 SOUR @SKLB2@
+0 @F968504@ FAM
+1 HUSB @I968407@
+1 WIFE @I968406@
+1 MARR
+2 DATE 20 NOV 1825
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SKLB1@
+1 SOUR @SKLB1@
+0 @F968505@ FAM
+1 HUSB @I968415@
+1 WIFE @I940016@
+1 CHIL @I968416@
+1 MARR
+2 DATE 16 AUG 1814
+2 PLAC Ormersviller
+2 SOUR @SOR3@
+2 SOUR @SWRN2@
+1 SOUR @SOR3@
+1 SOUR @SWRN2@
+0 @F968506@ FAM
+1 HUSB @I968409@
+1 WIFE @I968408@
+1 CHIL @I968410@
+1 CHIL @I968411@
+1 CHIL @I968412@
+1 CHIL @I968413@
+1 CHIL @I968414@
+1 MARR
+2 DATE 12 MAY 1843
+2 PLAC Hombourg-Haut
+2 SOUR @SWRN1@
+1 SOUR @SWRN1@
+0 @F968507@ FAM
+1 HUSB @I968418@
+1 WIFE @I968417@
+1 CHIL @I968419@
+1 CHIL @I968420@
+1 CHIL @I968421@
+1 CHIL @I968422@
+1 MARR
+2 DATE 10 JUL 1828
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SSMR1@
+1 SOUR @SSMR1@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -63712,6 +64329,7 @@
 1 SOUR @SPLU6@
 1 SOUR @SPLU7@
 1 SOUR @SPLS1@
+1 SOUR @SMEG7@
 0 @F9@ FAM
 1 HUSB @I18@
 1 WIFE @I19@
@@ -64104,10 +64722,18 @@
 1 HUSB @I34@
 1 WIFE @I35@
 1 CHIL @I17@
+1 MARR
+2 DATE 1821
+2 SOUR @SP15@
+2 SOUR @SMEG7@
+2 NOTE Mariage de Claude Alexandre Müller et de Marie Catherine Egless selon Hans-Martin Rupp. L’acte de Sarrelouis reste à lire.
 1 SOUR @SP1@
 1 SOUR @SP15@
 1 SOUR @SPLU6@
 1 SOUR @SPLU5@
+1 SOUR @SMEG1@
+1 SOUR @SMEG7@
+1 SOUR @SMEG6@
 1 SOUR @SPLU7@
 0 @F18@ FAM
 1 HUSB @I36@
@@ -64177,6 +64803,7 @@
 1 SOUR @STR5@
 1 SOUR @SLB1@
 1 SOUR @SSB3@
+1 SOUR @SDUD1@
 1 SOUR @SLIMB234@
 1 SOUR @SLIMB235@
 1 SOUR @SLIMB129@
@@ -64510,6 +65137,15 @@
 1 SOUR @SP2@
 1 SOUR @SSAL1@
 1 SOUR @SMZ12@
+0 @F34@ FAM
+1 HUSB @I68@
+1 WIFE @I69@
+1 CHIL @I34@
+1 SOUR @SMEG2@
+1 SOUR @SP15@
+1 SOUR @SMEG1@
+1 SOUR @SMEG6@
+1 SOUR @SMEG3@
 0 @F36@ FAM
 1 HUSB @I72@
 1 WIFE @I73@
@@ -65110,6 +65746,21 @@
 1 SOUR @SPRHF3@
 1 SOUR @SP5@
 1 SOUR @SMZ12@
+0 @F68@ FAM
+1 HUSB @I136@
+1 WIFE @I137@
+1 CHIL @I68@
+1 SOUR @SMEG2@
+1 SOUR @SP15@
+1 SOUR @SMEG1@
+0 @F69@ FAM
+1 HUSB @I138@
+1 WIFE @I139@
+1 CHIL @I69@
+1 SOUR @SMEG3@
+1 SOUR @SP15@
+1 SOUR @SMEG6@
+1 SOUR @SMEG4@
 0 @F72@ FAM
 1 HUSB @I144@
 1 WIFE @I145@
@@ -65255,6 +65906,7 @@
 0 @F85@ FAM
 1 HUSB @I170@
 1 WIFE @I171@
+1 CHIL @I968406@
 1 CHIL @I85@
 1 MARR
 2 DATE 19 FEB 1798
@@ -65266,6 +65918,8 @@
 1 SOUR @SKG18@
 1 SOUR @SKG16@
 1 SOUR @SSB4@
+1 SOUR @SKLB1@
+1 SOUR @SKLB2@
 1 SOUR @SKG19@
 0 @F86@ FAM
 1 HUSB @I172@
@@ -65386,6 +66040,7 @@
 0 @F91@ FAM
 1 HUSB @I182@
 1 WIFE @I183@
+1 CHIL @I968408@
 1 CHIL @I91@
 1 MARR
 2 DATE 5 FEB 1805
@@ -65953,6 +66608,18 @@
 1 SOUR @SP5@
 1 SOUR @SMZ2@
 1 SOUR @SMZ11@
+0 @F138@ FAM
+1 HUSB @I276@
+1 WIFE @I277@
+1 CHIL @I138@
+1 SOUR @SMEG3@
+0 @F139@ FAM
+1 HUSB @I278@
+1 WIFE @I279@
+1 CHIL @I139@
+1 SOUR @SMEG4@
+1 SOUR @SMEG3@
+1 SOUR @SMEG6@
 0 @F146@ FAM
 1 HUSB @I292@
 1 WIFE @I293@
@@ -66109,8 +66776,10 @@
 0 @F170@ FAM
 1 HUSB @I340@
 1 WIFE @I341@
+1 CHIL @I968402@
 1 CHIL @I170@
 1 SOUR @SKG17@
+1 SOUR @SKLB1@
 0 @F171@ FAM
 1 HUSB @I342@
 1 WIFE @I343@
@@ -66977,6 +67646,18 @@
 1 SOUR @SMZ2@
 1 SOUR @SMZ1@
 1 SOUR @SSAL22@
+0 @F278@ FAM
+1 HUSB @I556@
+1 WIFE @I557@
+1 CHIL @I278@
+1 SOUR @SMEG4@
+1 SOUR @SMEG6@
+0 @F279@ FAM
+1 HUSB @I558@
+1 WIFE @I559@
+1 CHIL @I279@
+1 SOUR @SMEG4@
+1 SOUR @SMEG6@
 0 @F292@ FAM
 1 HUSB @I584@
 1 WIFE @I585@
@@ -68199,6 +68880,12 @@
 1 SOUR @SP5@
 1 SOUR @SMZ3@
 1 SOUR @SSAV3@
+0 @F557@ FAM
+1 HUSB @I1114@
+1 WIFE @I1115@
+1 CHIL @I557@
+1 SOUR @SMEG6@
+1 SOUR @SMEG5@
 0 @F584@ FAM
 1 HUSB @I1168@
 1 WIFE @I1169@
@@ -69548,6 +70235,7 @@
 1 HUSB @I2114@
 1 WIFE @I2115@
 1 CHIL @I1057@
+1 CHIL @I1115@
 1 SOUR @SP3@
 1 SOUR @SP6@
 1 SOUR @SSR2@
@@ -85147,4 +85835,64 @@
 0 @SHAG8@ SOUR
 1 TITL Filae • Registres du pays de Bade, Joseph Walter, naissance et baptême de 1822 et décès de Josef avec les mêmes noms de parents
 1 NOTE https://www.filae.com/search?ln=Walter&fn=Joseph&ffn=Anton&fln=Walter&mfn=Barbara&mln=Bruderle&sy=1819&ey=1844&yf=5
+0 @SMEG1@ SOUR
+1 TITL Geneanet • fredgardant, Claude Alexandre Müller, né à Sarrelouis en 1777
+1 NOTE https://gw.geneanet.org/fredgardant?lang=en&n=muller&p=claude+alexandre
+0 @SMEG2@ SOUR
+1 TITL Geneanet • Hans-Martin Rupp, Simon Müller, 1735–1798
+1 NOTE https://gw.geneanet.org/hrupp1?lang=en&n=muller&p=simon
+0 @SMEG3@ SOUR
+1 TITL Geneanet • Hans-Martin Rupp, Anne Marguerite Rumpeler, 1750–1813
+1 NOTE https://gw.geneanet.org/hrupp1?lang=en&n=rumpeler&p=anne+marguerite
+0 @SMEG4@ SOUR
+1 TITL Geneanet • Hans-Martin Rupp, Anne Marie Weber, 1712–1794
+1 NOTE https://gw.geneanet.org/hrupp1?lang=en&n=weber&p=anne+marie
+0 @SMEG5@ SOUR
+1 TITL Geneanet • Hans-Martin Rupp, Christina Bommersbach, 1628–1675
+1 NOTE https://gw.geneanet.org/hrupp1?lang=en&n=bommersbach&p=christina
+0 @SMEG6@ SOUR
+1 TITL Geneanet • Hans-Martin Rupp, ascendance de Claude Alexandre Müller sur six générations
+1 NOTE https://gw.geneanet.org/hrupp1?lang=en&m=A&n=muller&p=claude+alexandre&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on
+0 @SMEG7@ SOUR
+1 TITL Geneanet • Hans-Martin Rupp, Marie Catherine Egless, mariage de 1821
+1 NOTE https://gw.geneanet.org/hrupp1?lang=en&n=egless&p=marie+catherine
+0 @SVLW1@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 1153 du 3 juin 1918, Wilhelm Breyer, de Hamborn
+1 NOTE https://des.genealogy.net/search/show/8111006
+0 @SVLW2@ SOUR
+1 TITL Verein für Computergenealogie • Listes de pertes de 1914 à 1919, page 23993, image
+1 NOTE https://files.genealogy.net/verlustlisten/23993.jpeg
+0 @SKLB1@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, personnes de Böhner à Clanche, la famille Bürtin, version archivée en 2016
+1 NOTE https://web.archive.org/web/20160617040256/http://ahnen-im-saarland.de/FAM-UEBERSICHT/d0000002/f0000176.html
+0 @SKLB2@ SOUR
+1 TITL Rudolf Klein • Ahnen im Saarland, la famille Haen, version archivée en 2016
+1 NOTE https://web.archive.org/web/20160412040239/http://ahnen-im-saarland.de/FAM-UEBERSICHT/d0000006/f0000249.html
+0 @SDUD1@ SOUR
+1 TITL Ville de Sarrebruck • Où sont les registres d’état civil de chaque commune, Sulzbach à Dudweiler de 1799 à 1865, p. 11
+1 NOTE https://www.saarbruecken.de/media/download-68c3bbb316460#page=11
+0 @SSLA1@ SOUR
+1 TITL Deutsche Digitale Bibliothek • Stadtarchiv Saarlouis, dossiers de construction de 1904, la façade de Ludwig Pieper en 1896
+1 NOTE https://www.deutsche-digitale-bibliothek.de/item/AIE3J4NTMTF2NNKR6HSP5KN5SJKWXR5C
+0 @SSLA2@ SOUR
+1 TITL Deutsche Digitale Bibliothek • Stadtarchiv Saarlouis, dossiers de construction de 1902, l’atelier de Johann Peter Pieper
+1 NOTE https://www.deutsche-digitale-bibliothek.de/item/MI7YCXZOCIVOU7PEITEUSHX3DQTUDE7T
+0 @SSLA3@ SOUR
+1 TITL Deutsche Digitale Bibliothek • Stadtarchiv Saarlouis, liste de tous les habitants civils au 3 décembre 1846
+1 NOTE https://www.deutsche-digitale-bibliothek.de/item/XYAKTJVNAM5YU3K4VWR5WQV4QRCGSHVV
+0 @SSMR1@ SOUR
+1 TITL Smith Ancestry • Riedseltz, les familles parties en Amérique, Brauner et Hübsch
+1 NOTE https://smithancestry.com/places/alsace/towns/riedseltz.htm
+0 @SWRN1@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Marguerite Wirig, épouse de Pierre Nieser
+1 NOTE https://gedbas.genealogy.net/person/show/1403791907
+0 @SWRN2@ SOUR
+1 TITL GEDBAS • Albert Buchheit, Catherine Kupper, épouse de Frédéric Bour
+1 NOTE https://gedbas.genealogy.net/person/show/1199858168
+0 @SVRN1@ SOUR
+1 TITL Ville de Freyming-Merlebach • Verronnais, Merlebach en 1844 (PDF)
+1 NOTE https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1844.pdf
+0 @SVRN2@ SOUR
+1 TITL Ville de Freyming-Merlebach • Verronnais, Freyming en 1844 (PDF)
+1 NOTE https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_frey_1844.pdf
 0 TRLR

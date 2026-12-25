@@ -55,7 +55,7 @@ H4;Geneanet • Ascendance de Michel Huebsch, arbre de Didier Ott;https://gw.gen
 H5;Geneanet • Ascendance de Marie Ève Kolb, arbre de Didier Ott;https://gw.geneanet.org/dott?lang=en&m=A&n=kolb&oc=1&p=marie+eve&t=Z&v=10&birth=on&death=on&birth_place=on&death_place=on;6;61, 122, 123, 244, 245, 246
 H6;Riedseltz • Mariages, 1827, relevé cfechting1, Geneanet, CC BY-NC-SA 2.0;https://www.geneanet.org/releves-collaboratifs/view/110373/362;3;30, 60, 61
 H7;Riedseltz • Mariages, 1805, relevé cfechting1, Geneanet, CC BY-NC-SA 2.0;https://www.geneanet.org/releves-collaboratifs/view/110373/168;3;61, 122, 123
-H8;Kolb Family Genealogy • Descendance de Peter Kolb à Riedseltz;https://www.zionismisfreedom.com/kolb-family-genealogy;9;7, 15, 30, 31, 60, 61, 122, 123, 245
+H8;Kolb Family Genealogy • Descendance de Peter Kolb à Riedseltz;https://www.zionismisfreedom.com/kolb-family-genealogy;10;7, 15, 30, 31, 60, 61, 122, 123, 244, 245
 H9;Geneanet • Foyer Hübsch–Stübel, arbre de Colette Joeckel;https://gw.geneanet.org/cjoeckel?n=hubsch&p=laurent&oc=1;2;30, 31
 H10;Geneanet • Parents d’Élise Hübsch, arbre de Michel Dalloz;https://gw.geneanet.org/midal?n=hubsch&p=elise+elisabeth&oc=0;3;15, 30, 31
 H11;Geneanet • Ascendance de Laurent Hubsch, arbre scmwaltertran;https://gw.geneanet.org/scmwaltertran?lang=en&m=A&n=hubsch&oc=1&p=laurent&t=Z&v=12&birth=on&death=on&birth_place=on&death_place=on;15;30, 60, 61, 120, 121, 122, 123, 240, 241, 242, 243, 244, 245, 480, 481
@@ -84,7 +84,7 @@ P11;Archion • Lenzen, baptêmes 1763–1793, cote 24139/1 et registre généra
 P12;Geneanet • sichel57, Christian Pieper;https://gw.geneanet.org/sichel57?lang=en&n=pieper&p=christian;1;64
 P13;Geneanet • laureu, Elisabeth Köhn;https://gw.geneanet.org/laureu?lang=en&n=kohn&p=elisabeth;1;65
 P14;Geneanet • sichel57, Elisabeth Köhn;https://gw.geneanet.org/sichel57?lang=en&n=kohn&p=elisabeth;1;65
-P15;Geneanet • Rupp, piste Claude Alexandre Müller et Marie Catherine Egless;https://gw.geneanet.org/hrupp1?lang=en&n=muller&p=claude+alexandre;2;34, 35
+P15;Geneanet • Rupp, piste Claude Alexandre Müller et Marie Catherine Egless;https://gw.geneanet.org/hrupp1?lang=en&n=muller&p=claude+alexandre;8;34, 35, 68, 69, 136, 137, 138, 139
 SR1;Geneanet • Hans-Martin Rupp, Gertrud Bommersbach;https://gw.geneanet.org/hrupp1?lang=en&n=bommersbach&p=gertrud;1;1057
 SR2;Geneanet • Hans-Martin Rupp, Bernhard Bommersbach, FB Ensdorf 40 et Lisdorf 390;https://gw.geneanet.org/hrupp1?lang=en&n=bommersbach&p=bernhard;1;2114
 SR3;Geneanet • Hans-Martin Rupp, Anna Entgen Krämer, FB Lisdorf 390;https://gw.geneanet.org/hrupp1?lang=en&n=kramer&p=anna+entgen;1;2115
@@ -4195,3 +4195,23 @@ HAG5;Gustav Leonhard • Geognostische Skizze des Grossherzogthums Baden, Stuttg
 HAG6;Badische Landesbibliothek • Steinkohlenformation, p. 26, accidents dans les mines de la région de Berghaupten, grisou au cinquième niveau de Hagenbach en 1843;https://digital.blb-karlsruhe.de/download/pdf/1365969.pdf#page=11;0;
 HAG7;Zunsweier • Chronique du village, l’exploitation du charbon à Hagenbach;https://www.zunsweier.de/unser-ortsteil/historisches-chronik/;0;
 HAG8;Filae • Registres du pays de Bade, Joseph Walter, naissance et baptême de 1822 et décès de Josef avec les mêmes noms de parents;https://www.filae.com/search?ln=Walter&fn=Joseph&ffn=Anton&fln=Walter&mfn=Barbara&mln=Bruderle&sy=1819&ey=1844&yf=5;0;
+MEG1;Geneanet • fredgardant, Claude Alexandre Müller, né à Sarrelouis en 1777;https://gw.geneanet.org/fredgardant?lang=en&n=muller&p=claude+alexandre;5;34, 68, 69, 136, 137
+MEG2;Geneanet • Hans-Martin Rupp, Simon Müller, 1735–1798;https://gw.geneanet.org/hrupp1?lang=en&n=muller&p=simon;3;68, 136, 137
+MEG3;Geneanet • Hans-Martin Rupp, Anne Marguerite Rumpeler, 1750–1813;https://gw.geneanet.org/hrupp1?lang=en&n=rumpeler&p=anne+marguerite;7;69, 138, 139, 276, 277, 278, 279
+MEG4;Geneanet • Hans-Martin Rupp, Anne Marie Weber, 1712–1794;https://gw.geneanet.org/hrupp1?lang=en&n=weber&p=anne+marie;7;139, 278, 279, 556, 557, 558, 559
+MEG5;Geneanet • Hans-Martin Rupp, Christina Bommersbach, 1628–1675;https://gw.geneanet.org/hrupp1?lang=en&n=bommersbach&p=christina;1;1115
+MEG6;Geneanet • Hans-Martin Rupp, ascendance de Claude Alexandre Müller sur six générations;https://gw.geneanet.org/hrupp1?lang=en&m=A&n=muller&p=claude+alexandre&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on;12;34, 68, 69, 138, 139, 278, 279, 556, 557, 558, 1114, 1115
+MEG7;Geneanet • Hans-Martin Rupp, Marie Catherine Egless, mariage de 1821;https://gw.geneanet.org/hrupp1?lang=en&n=egless&p=marie+catherine;3;17, 34, 35
+VLW1;Verein für Computergenealogie • Liste de pertes prussienne n° 1153 du 3 juin 1918, Wilhelm Breyer, de Hamborn;https://des.genealogy.net/search/show/8111006;1;10
+VLW2;Verein für Computergenealogie • Listes de pertes de 1914 à 1919, page 23993, image;https://files.genealogy.net/verlustlisten/23993.jpeg;1;10
+KLB1;Rudolf Klein • Ahnen im Saarland, personnes de Böhner à Clanche, la famille Bürtin, version archivée en 2016;https://web.archive.org/web/20160617040256/http://ahnen-im-saarland.de/FAM-UEBERSICHT/d0000002/f0000176.html;3;170, 340, 341
+KLB2;Rudolf Klein • Ahnen im Saarland, la famille Haen, version archivée en 2016;https://web.archive.org/web/20160412040239/http://ahnen-im-saarland.de/FAM-UEBERSICHT/d0000006/f0000249.html;2;170, 171
+DUD1;Ville de Sarrebruck • Où sont les registres d’état civil de chaque commune, Sulzbach à Dudweiler de 1799 à 1865, p. 11;https://www.saarbruecken.de/media/download-68c3bbb316460#page=11;1;40
+SLA1;Deutsche Digitale Bibliothek • Stadtarchiv Saarlouis, dossiers de construction de 1904, la façade de Ludwig Pieper en 1896;https://www.deutsche-digitale-bibliothek.de/item/AIE3J4NTMTF2NNKR6HSP5KN5SJKWXR5C;0;
+SLA2;Deutsche Digitale Bibliothek • Stadtarchiv Saarlouis, dossiers de construction de 1902, l’atelier de Johann Peter Pieper;https://www.deutsche-digitale-bibliothek.de/item/MI7YCXZOCIVOU7PEITEUSHX3DQTUDE7T;0;
+SLA3;Deutsche Digitale Bibliothek • Stadtarchiv Saarlouis, liste de tous les habitants civils au 3 décembre 1846;https://www.deutsche-digitale-bibliothek.de/item/XYAKTJVNAM5YU3K4VWR5WQV4QRCGSHVV;0;
+SMR1;Smith Ancestry • Riedseltz, les familles parties en Amérique, Brauner et Hübsch;https://smithancestry.com/places/alsace/towns/riedseltz.htm;0;
+WRN1;GEDBAS • Engelbert Steinbach, Marguerite Wirig, épouse de Pierre Nieser;https://gedbas.genealogy.net/person/show/1403791907;0;
+WRN2;GEDBAS • Albert Buchheit, Catherine Kupper, épouse de Frédéric Bour;https://gedbas.genealogy.net/person/show/1199858168;0;
+VRN1;Ville de Freyming-Merlebach • Verronnais, Merlebach en 1844 (PDF);https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1844.pdf;0;
+VRN2;Ville de Freyming-Merlebach • Verronnais, Freyming en 1844 (PDF);https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_frey_1844.pdf;0;

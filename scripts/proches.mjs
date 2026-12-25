@@ -127,12 +127,15 @@ for(const [a,b] of [[967017,967018],[967015,967016],[967029,126],[967034,960060]
  assert(kinship.get(a).get(b).possible);
 }
 for(const id of [968201,968224,968225])assert.equal(kinship.get(968202).get(id).role,'Union');
-const anne=relativeBody(968202);
+// L’affichage lie les jours à leur mois par des espaces insécables.
+const plain=s=>s.replace(/\u00a0/g,' ');
+const anne=plain(relativeBody(968202));
 assert(anne.includes('24 mars 1795 · Paris') && anne.includes('Divorce'));
 for(const id of [968201,968224,968225])assert(anne.includes(e(nameOf(kinName(id)))));
 assert(anne.indexOf('3 mars 1794')<anne.indexOf('24 mars 1795'));
 assert(anne.indexOf('24 mars 1795')<anne.indexOf('27 janvier 1797'));
-assert(!relativeBody(968225).includes('24 mars 1795'));
+assert(!plain(relativeBody(968225)).includes('24 mars 1795'));
+assert(relativeBody(968202).includes('24\u00a0mars 1795'));
 assert.equal(kinship.get(968228).get(968202).possible,false);
 assert.equal(kinship.get(968228).get(968225).role,'Parents');
 assert(!kinship.get(968228).has(968224));

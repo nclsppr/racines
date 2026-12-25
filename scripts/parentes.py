@@ -1821,3 +1821,38 @@ unions.extend([
     (968310, 968226, 968227, None, None, 'GOU46 GOU50 GOU52'),
     (968311, 968229, 968230, '19 JUL 1757', 'Metz', 'GOU56 GOU57'),
 ])
+
+# Müller, Bürtin, Wirig, Kupper et Hübsch, le lot du 25 décembre 2026.
+people.extend([
+    (968401, None, False, 'Anne Elisabeth', 'SCHULER', 'F', None, None, '', 'P15', 'Première épouse de Claude Alexandre Müller en 1803 selon Hans-Martin Rupp, qui ne donne ni ses dates ni le lieu du mariage.'),
+    (968402, 170, True, 'Anna', 'BÜRTIN', 'F', ('ABT 1790', ''), ('23 JAN 1832', 'Sarrebruck (Sarre)'), '', 'KLB1 KLB2', 'Morte à Sankt Johann, alors ville voisine de Sarrebruck, selon Rudolf Klein. L’année de naissance est une estimation.'),
+    (968403, None, False, 'Laurent', 'HAEN', 'M', None, None, '', 'KLB1 KLB2', 'Son lien de parenté avec Barbara Haen, la femme de son beau-frère Joseph, reste à chercher.'),
+    (968404, 968502, True, 'Bartholomeus', 'HAEN', 'M', ('24 AUG 1819', 'Wadgassen (Sarre)'), None, 'Cultivateur', 'KLB2 KLB1', 'Ackerer, cultivateur, chez Rudolf Klein.'),
+    (968405, None, False, 'Margarethe', 'ZANG', 'F', None, None, '', 'KLB2', 'Épouse de Bartholomeus Haen selon Rudolf Klein.'),
+    (968406, 85, True, 'Helena', 'BÜRTIN', 'F', ('23 MAR 1803', 'Wadgassen (Sarre)'), ('14 APR 1835', 'Wadgassen (Sarre)'), '', 'KLB1 KLB2', 'Elle meurt à 32 ans, neuf ans après son mariage. Rudolf Klein lui donne un fils, prénommé Peter comme son père.'),
+    (968407, None, False, 'Peter', 'ABEL', 'M', None, None, '', 'KLB1', 'Un Peter Abel, né à Werbeln en 1795, s’est marié en 1816. Rien ne dit s’il s’agit du même homme.'),
+    (968408, 91, True, 'Marguerite', 'WIRIG', 'F', ('18 OCT 1812', 'Seingbouse'), ('6 NOV 1869', 'Hombourg-Haut'), '', 'WRN1', 'Engelbert Steinbach lui donne les mêmes parents qu’à Suzanne, le meunier Balthasar Wirig et Suzanne Bonhomme. Elle perd son père avant l’âge de deux ans.'),
+    (968409, None, False, 'Pierre', 'NIESER', 'M', None, None, '', 'WRN1', 'Époux de Marguerite Wirig selon Engelbert Steinbach.'),
+    (968410, 968506, True, 'Pierre', 'NIESER', 'M', ('20 DEC 1843', ''), None, '', 'WRN1', ''),
+    (968411, 968506, True, 'Marguerite', 'NIESER', 'F', ('15 FEB 1846', ''), None, '', 'WRN1', ''),
+    (968412, 968506, True, 'Catherine', 'NIESER', 'F', ('12 SEP 1848', ''), None, '', 'WRN1', ''),
+    (968413, 968506, True, 'Anne', 'NIESER', 'F', ('14 AUG 1850', ''), None, '', 'WRN1', ''),
+    (968414, 968506, True, 'François', 'NIESER', 'M', ('19 FEB 1852', ''), None, '', 'WRN1', ''),
+    (968415, None, False, 'Frédéric', 'BOUR', 'M', None, None, '', 'OR3 WRN2', 'Friedrich Bour ou Bur chez Albert Buchheit.'),
+    (968416, 968505, True, 'Christine', 'BOUR', 'F', ('30 APR 1824', ''), None, '', 'WRN2', ''),
+    (968417, 967501, True, 'Madelaine', 'HÜBSCH', 'F', ('22 APR 1803', 'Riedseltz (Bas-Rhin)'), None, '', 'SMR1', 'Son mariage la dit fille de Michel Hübsch et d’Ève Kolb. Si ce sont bien l’oncle et la tante du tisserand Michel, elle est sa cousine germaine. À distinguer de Madeleine, née en 1805, qui épouse Jacques Kolb.'),
+    (968418, None, False, 'Nicolas', 'BRAUNER', 'M', ('28 NOV 1803', 'Riedseltz (Bas-Rhin)'), ('30 JUL 1883', 'Sheldon, État de New York'), '', 'SMR1', 'Fils de Nicolas Brauner et de Madelaine Heintz. Il débarque à New York avec sa famille le 12 mai 1835.'),
+    (968419, 968507, True, 'Ferdinand', 'BRAUNER', 'M', ('ABT 1829', 'Riedseltz (Bas-Rhin)'), ('17 SEP 1833', 'Riedseltz (Bas-Rhin)'), '', 'SMR1', 'Le relevé imprime « 18 avril 182 », sans le dernier chiffre. L’année 1829 convient entre le mariage de 1828 et la naissance de Marguerite en 1830.'),
+    (968420, 968507, True, 'Marguerite', 'BRAUNER', 'F', ('21 SEP 1830', 'Riedseltz (Bas-Rhin)'), None, '', 'SMR1', 'Quatre ans et demi sur la liste des passagers du Franklin.'),
+    (968421, 968507, True, 'Madelaine', 'BRAUNER', 'F', ('23 OCT 1832', 'Riedseltz (Bas-Rhin)'), None, '', 'SMR1', 'Deux ans sur la liste des passagers du Franklin.'),
+    (968422, 968507, True, 'Ferdinand', 'BRAUNER', 'M', ('19 JUL 1834', 'Riedseltz (Bas-Rhin)'), None, '', 'SMR1', 'Il porte le prénom de son frère mort dix mois plus tôt. La liste du Franklin lui donne six mois.'),
+])
+unions.extend([
+    (968501, 34, 968401, '1803', '', 'P15'),
+    (968502, 968403, 968402, '1815', 'Sarrebruck (Sarre)', 'KLB1'),
+    (968503, 968404, 968405, None, None, 'KLB2'),
+    (968504, 968407, 968406, '20 NOV 1825', 'Wadgassen (Sarre)', 'KLB1'),
+    (968505, 968415, 940016, '16 AUG 1814', 'Ormersviller', 'OR3 WRN2'),
+    (968506, 968409, 968408, '12 MAY 1843', 'Hombourg-Haut', 'WRN1'),
+    (968507, 968418, 968417, '10 JUL 1828', 'Riedseltz (Bas-Rhin)', 'SMR1'),
+])

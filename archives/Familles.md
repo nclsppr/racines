@@ -850,6 +850,12 @@ Dans le relevé des mariages de Riedseltz, le prénom de Balthasar prend un d fi
 
 Sources · [RZT364](https://www.geneanet.org/releves-collaboratifs/view/110373/364) · [RZT468](https://www.geneanet.org/releves-collaboratifs/view/110373/468) · [RZH6](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=1&p=balthasar) · [RZH7](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=3&p=jean) · [RZH21](https://gw.geneanet.org/scmwaltertran?lang=en&n=siegfried&p=lisabeth) · [RZH37](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=pierre)
 
+### Le Franklin, mai 1835
+
+Le 12 mai 1835, le Franklin arrive à New York. À son bord, une famille de Riedseltz, Nicolas Brauner, Madelaine Hübsch et trois enfants. La liste des passagers donne quatre ans et demi à Marguerite, deux ans à la petite Madelaine et six mois à Ferdinand. Un premier Ferdinand était mort au village en 1833. Mariée le 10 juillet 1828, Madelaine est dite fille de Michel Hübsch et d’Ève Kolb. Ce sont les noms de l’oncle et de la tante du tisserand Michel. S’il s’agit bien d’eux, elle est sa cousine germaine. Michel Brauner, le frère de Nicolas, a dix-sept ans et voyage avec eux. Barbe Schweighart, de Riedseltz elle aussi, est sur le même bateau. Selon les arbres américains, il l’épouse en Amérique. Nicolas meurt en 1883 à Sheldon, dans l’État de New York.
+
+Sources · [SMR1](https://smithancestry.com/places/alsace/towns/riedseltz.htm) · [RZH1](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=michel) · [RZH19](https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&p=eve) · [CH19](https://archives67.alsace.eu/ark:/78665/2060080/img:FRAD067_0098NUM40001780_03)
+
 ## [Tisserands et maçons en Alsace](https://racines.pieper.fr/#altenstadt)
 
 Dans les registres de Riedseltz et d’Altenstadt, les métiers se retrouvent d’une génération à la suivante.
@@ -1203,6 +1209,12 @@ Sources · [PRHL2](https://gw.geneanet.org/jconter?lang=fr&n=grevers&p=anne+cath
 Les livres de familles cités par Hans-Martin Rupp et Stefan Graf suggèrent que Peter Gehl était fils de Ruprecht, tonnelier et maire de Lisdorf, et d’Anna Altmaier. Le père présumé de Ruprecht, Hans, aurait participé le 25 février 1557 à la fondation de la corporation des tonneliers. La notice le nomme Gelen Hans. Un autre Hans, mort en 1526, est donné pour son père. Les dates de naissance proposées, vers 1490 et vers 1500, les sépareraient de dix ans seulement. Ce dernier lien reste hors de l’arbre.
 
 Sources · [PRHL23](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&oc=18&p=peter) · [PRHL24](https://gw.geneanet.org/joster61?lang=fr&n=gehl&p=peter) · [PRHL31](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&p=ruprecht) · [PRHL32](https://gw.geneanet.org/hrupp1?lang=fr&n=altmaier&oc=2&p=anna) · [PRHL33](https://gw.geneanet.org/joster61?lang=fr&n=gehl&p=ruprecht) · [PRHL37](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&oc=2&p=hans) · [PRHL43](https://gw.geneanet.org/hrupp1?lang=fr&n=nn&oc=29&p=margaretha) · [PRHL45](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&oc=1&p=hans)
+
+### Du sable et des clous
+
+En 1844, l’année où Pierre Muller naît à Saint-Avold, une monographie décrit Merlebach, où il passera sa vie. Le village compte 670 habitants. « Le ban est extrêmement pauvre, il n’y a rien que du sable inculte que le vent enlève. » Pour vivre, on y forge des clous. La clouterie occupe 88 personnes, sans parler des colporteurs qui les vendent. À Freyming, un kilomètre plus loin, huit fabriques travaillent pour 580 habitants. Pierre, cloutier comme son père et son grand-père, se marie à Merlebach en 1872. Dix ans plus tard, les actes le disent mineur.
+
+Sources · [VRN1](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1844.pdf) · [VRN2](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_frey_1844.pdf) · [MD2](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/8) · [MD3](https://www.archives57.com/ark:/23948/1460640.1825804/dao/0/51) · [MD4](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/436)
 
 ## [Les enfants de Willy et Yvette](https://racines.pieper.fr/#famille)
 
@@ -1847,6 +1859,18 @@ Sources · [YKM33](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&p=jacques) 
 L’avis paru le 1er août 2019 cite Luciana, son mari Jacques, leurs fils Jean-Jacques et Fabrice, leurs belles-filles Sandrine et Claire et cinq petits-enfants, Pierre-Malo, Rafael, Chloé, Faustine et Pol-Louis. Jean-Jacques nomme dans son arbre son épouse Sandrine Rapp et leurs enfants Rafael et Faustine. L’avis ne répartit pas les cinq petits-enfants entre les deux foyers. La fiche de Fabrice donne ses parents et ses grands-parents, mais ne précise pas sa descendance.
 
 Sources · [YKM34](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&p=jean+jacques) · [YKM35](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&p=fabrice+albino+norbert) · [YKM36](https://www.libramemoria.com/defunts/albrecht-jacques/7f96d7ace4084ef88c6e521f9cf9cb80) · [YKM33](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&p=jacques) · [YKM44](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&p=rafael+henri+jacques)
+
+### Blessé à vingt ans
+
+Le 3 juin 1918, la liste de pertes n° 1153 de l’armée prussienne imprime « Breyer, Wilhelm », un 22 août, puis « Hamborn, Ruhrort » et deux mots abrégés, « l. verw. », légèrement blessé. Le jour et la ville sont ceux de la naissance de Guillaume. Il a vingt ans. Sur les 417 lignes au nom de Breyer que compte la base des listes de pertes, c’est le seul Wilhelm de Hamborn. L’année de naissance, le régiment et le lieu de la blessure ne sont pas imprimés. Deux ans plus tard, Guillaume se marie à Merlebach. En janvier 1927, un décret le fait français.
+
+Sources · [VLW1](https://des.genealogy.net/search/show/8111006) · [VLW2](https://files.genealogy.net/verlustlisten/23993.jpeg) · [DU4](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370) · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222)
+
+### Marguerite Wirig à Hombourg-Haut
+
+Suzanne Wirig avait une sœur cadette. Marguerite naît à Seingbouse le 18 octobre 1812, dix-neuf mois après elle. Leur père, le meunier Balthasar, meurt en février 1814. Marguerite épouse Pierre Nieser à Hombourg-Haut le 12 mai 1843. L’arbre d’Engelbert Steinbach donne au couple cinq enfants en un peu plus de huit ans, Pierre, Marguerite, Catherine, Anne et François. Elle meurt à Hombourg-Haut le 6 novembre 1869, neuf ans avant sa sœur de Merlebach. Les actes restent à lire.
+
+Sources · [WRN1](https://gedbas.genealogy.net/person/show/1403791907) · [WR6](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/264) · [WR5](https://www.archives57.com/ark:/23948/1448605.1828450/dao/0/265)
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
@@ -3894,6 +3918,18 @@ Deux avis de la région de Saint-Avold permettent de distinguer la famille du Ph
 
 Sources · [YKM23](https://www.libramemoria.com/defunts/breyer-jean-marc/0c7ce23fdf5848e2acfd8e3b0caa7390) · [YKM24](https://www.libramemoria.com/defunts/breyer-franck/2d67acd2d6854e9ea1dc8e70252ad21e) · [YKM26](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192304/deces-2017.txt) · [YKM27](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191205-191652/deces-2018.txt)
 
+### Un décès à Waldwisse en 1805
+
+La base de Rudolf Klein complète la famille Bürtin. Johann Baptist y meurt le 11 février 1805 à « Waldwies ». C’est très probablement Waldwisse, un village de Moselle à moins de trente kilomètres de Wadgassen. Une de ses filles, Anna, épouse Laurent Haen à Sarrebruck en 1815. Dix-sept ans plus tôt, son frère Joseph avait épousé Barbara Haen. Les deux Haen étaient peut-être parents, la base ne le dit pas. Helena, une sœur de Katharina, naît à Wadgassen le 23 mars 1803. Elle y épouse Peter Abel en novembre 1825 et y meurt à 32 ans.
+
+Sources · [KLB1](https://web.archive.org/web/20160617040256/http://ahnen-im-saarland.de/FAM-UEBERSICHT/d0000002/f0000176.html) · [KLB2](https://web.archive.org/web/20160412040239/http://ahnen-im-saarland.de/FAM-UEBERSICHT/d0000006/f0000249.html) · [KG17](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burtin&p=joseph) · [KG18](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&p=barbara)
+
+### Les actes de Sulzbach sont à Dudweiler
+
+Nikolaus Breyer serait né à Sulzbach le 1ᵉʳ septembre 1821 et mort le 1ᵉʳ mars 1865. On chercherait en vain ses actes à Sulzbach. La ville de Sarrebruck a publié la liste des registres de chaque commune. De 1799 à 1865, l’état civil de Sulzbach était tenu à Dudweiler, aujourd’hui un quartier de Sarrebruck. Sulzbach n’ouvre ses propres registres que le 1ᵉʳ janvier 1866, dix mois après la mort de Nikolaus. Sa naissance donnerait enfin le nom de ses parents. Un modèle de demande en allemand est prêt.
+
+Sources · [DUD1](https://www.saarbruecken.de/media/download-68c3bbb316460#page=11) · [SB3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=53) · [LGF1](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria)
+
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
 Une noce rassemble sept frères et sœurs. Deux générations plus tard, la famille compte un peintre qui signe Trévisse.
@@ -5362,6 +5398,30 @@ Sources · [PLU2](https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_
 En 1927, la liste des habitants de Sarrelouis donne Ludwig Pieper, Kaufmann, commerçant, au numéro 4 de la General-Wildstraße. Cette fois, la rubrique recense les habitants. La différence avec l’adresse commerciale de 1911 ne permet donc pas de conclure à un déménagement. Pour savoir si Louis et Ludwig désignent le même homme et s’il était le frère d’Auguste, il reste à relier le commerçant au couple Pieper et Fuhrmann par les actes de Sarrelouis.
 
 Sources · [PLU3](https://digital.sulb.uni-saarland.de/viewer/!image/870582461_1927/945/-/) · [PLU4](https://adressbuecher.genealogy.net/entry/af059af4-5185-4c08-8b0e-1f4f739ab667) · [PLU1](https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/32/-/) · [PMH45](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=wilhem+guillaume) · [PMH46](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=ludwig+louis) · [PMH47](https://gw.geneanet.org/sichel57?lang=fr&n=fuhrmann&p=johanna)
+
+### Claudius, ou Claude Alexandre
+
+André Thomas donne pour parents à Anna Maria Müller le maréchal-ferrant Claudius et Catherine Egless. Dans les arbres de Hans-Martin Rupp et de fredgardant, on trouve à Sarrelouis un Claude Alexandre Müller, né et baptisé le 24 avril 1777. Rupp le marie en 1821 à Marie Catherine Egless, quatre ans avant la naissance d’Anna Maria. Claudius est la forme latine de Claude. La même ville, une épouse au nom rare et une date qui convient rendent le rapprochement très probable. Claude Alexandre avait d’abord épousé Anne Elisabeth Schuler en 1803. Il reste à lire le mariage de 1821, qui devrait nommer les parents des deux époux.
+
+Sources · [P15](https://gw.geneanet.org/hrupp1?lang=en&n=muller&p=claude+alexandre) · [MEG1](https://gw.geneanet.org/fredgardant?lang=en&n=muller&p=claude+alexandre) · [MEG7](https://gw.geneanet.org/hrupp1?lang=en&n=egless&p=marie+catherine) · [PLU6](https://gw.geneanet.org/anthomas?lang=en&n=muller&p=claudius) · [PLU5](https://gw.geneanet.org/anthomas?lang=en&n=muller&p=anna+maria) · [PLU7](https://gw.geneanet.org/anthomas?lang=en&n=egless&p=catherine)
+
+### Un même meunier des deux côtés
+
+Par sa mère Anne Marguerite Rumpeler, Claude Alexandre Müller descendrait des Weber et des Kiefer de Sarrelouis, puis d’Anna Rupp, morte en 1728. Hans-Martin Rupp donne pour mère à Anna une Christina Bommersbach, née à Lisdorf en 1628. Christina serait une fille de Bernhard, le meunier du moulin de Bommersbach. Or l’arbre atteint déjà ce meunier par une autre de ses filles, Gertrude, aïeule des Michel. Guillaume Pieper et Anna Maria Müller, mariés en 1852, auraient donc eu chacun l’une des deux sœurs parmi leurs ancêtres, six générations plus haut. Pour Christina, tout repose sur un seul arbre.
+
+Sources · [MEG5](https://gw.geneanet.org/hrupp1?lang=en&n=bommersbach&p=christina) · [MEG6](https://gw.geneanet.org/hrupp1?lang=en&m=A&n=muller&p=claude+alexandre&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [MEG4](https://gw.geneanet.org/hrupp1?lang=en&n=weber&p=anne+marie) · [MEG3](https://gw.geneanet.org/hrupp1?lang=en&n=rumpeler&p=anne+marguerite) · [SR1](https://gw.geneanet.org/hrupp1?lang=en&n=bommersbach&p=gertrud) · [SR2](https://gw.geneanet.org/hrupp1?lang=en&n=bommersbach&p=bernhard) · [P3](https://gw.geneanet.org/pilou1964?lang=en&m=A&t=T&v=6&n=michel&p=charles+alexandre&image=on&marriage=on&full=on)
+
+### La façade du maître ferblantier
+
+Le 29 septembre 1896, Ludwig Pieper demande à la ville de Sarrelouis l’autorisation de refaire la façade de sa maison, à l’angle de la Gefängnisstraße et du Schweinemarkt. Le dossier l’appelle Klempnermeister, maître ferblantier. La réponse arrive en huit jours. Deux ans plus tard, il fait surélever le bâtiment arrière, dans la Bierstraße. Auguste, son frère selon un arbre, sera plombier à Merlebach. Les deux métiers sont voisins et l’indice va dans le bon sens, mais seules les naissances de 1856 et de 1866 peuvent établir la parenté. En 1902, au 11 de la Bierstraße, un maître serrurier, Johann Peter Pieper, fait construire un atelier. Sa place dans la famille reste à trouver.
+
+Sources · [SLA1](https://www.deutsche-digitale-bibliothek.de/item/AIE3J4NTMTF2NNKR6HSP5KN5SJKWXR5C) · [SLA2](https://www.deutsche-digitale-bibliothek.de/item/MI7YCXZOCIVOU7PEITEUSHX3DQTUDE7T) · [PMH45](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=wilhem+guillaume) · [PMH46](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=ludwig+louis) · [PMH48](https://www.pieper-saarlouis.de/)
+
+### Toute la ville en décembre 1846
+
+Le 3 décembre 1846, l’adjoint Nikolaus Dimel-Beaumont certifie la liste de tous les habitants civils de Sarrelouis. Elle compte 1 028 foyers et 4 365 personnes. Pour chacune, on lit le numéro de la maison, l’âge, le métier et la religion. Joachim Pieper a alors 53 ans, Suzanne Michel 46 et leur fils Guillaume 23. Anna Maria Müller a une vingtaine d’années et habite peut-être encore chez sa mère. Ce document dirait si Joachim, venu de Lenzen, était protestant et de quoi il vivait. Il est conservé aux archives municipales sous la cote B 03. 04.3 et n’est pas en ligne.
+
+Sources · [SLA3](https://www.deutsche-digitale-bibliothek.de/item/XYAKTJVNAM5YU3K4VWR5WQV4QRCGSHVV) · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [PLU5](https://gw.geneanet.org/anthomas?lang=en&n=muller&p=anna+maria) · [PLJ5](https://gw.geneanet.org/lionelp78?lang=en&n=pieper&p=joachim)
 
 ## [La famille dans les journaux](https://racines.pieper.fr/#journaux)
 

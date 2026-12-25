@@ -132,6 +132,7 @@ death_refs.update({185:['VEC2','VEC3','VEC4','SIE3'],186:['SIE10','SIE3']})
 birth_refs.update({372:['PET2'],744:['PET10']})
 death_refs.update({372:['PET1','PET2','PET8'],744:['PET10']})
 marriage_refs[93]=['SIE11','SIE12']
+marriage_refs[17]=['P15','MEG7']
 # Herchenbach, Rittenhofen et Bietschied. Les index ne prouvent pas les filiations.
 for n,p in ppl.items():
     record='KB'+str(n)
@@ -395,7 +396,7 @@ other_children = [
     (940013,768,'Anne Marguerite','LEIDINGER','F','','Téterchen','TE10',False,'Baptême de 1718, à distinguer de celui de Simon en 1721.'),
     (940014,384,'Marguerite','LEIDINGER','F','11 OCT 1754','Téterchen','TE9',False,'Fille du cordonnier Simon et de Marguerite Schneider.'),
     (940015,385,'Jean Nicolas','POSSERT','M','','Falck','TE21 TE4 TE16',False,'Tisserand et témoin des mariages de sa sœur Anne.'),
-    (940016,88,'Catherine','KUPPER','F','','Ormersviller','OR3 OR4',False,'Épouse Frédéric Bour en 1814. Sa mère Cécile et elle font une croix au mariage.'),
+    (940016,88,'Catherine','KUPPER','F','','Ormersviller','OR3 OR4 WRN2',False,'Épouse Frédéric Bour en 1814. Sa mère Cécile et elle font une croix au mariage. Albert Buchheit la fait naître vers 1786 et mourir à Ormersviller le 4 février 1868.'),
     (940018,192,'Anne Marie','LEIDINGER','F','11 SEP 1789','Téterchen','TE25 TE26',False,'Son père Peter Leidinger signe le baptême le jour même.'),
     (940017,716,'Anna Maria','RIMELIN','F','','Heimsbrunn (Haut-Rhin)','RM15',False,'Même couple de parents au baptême de Vincent en 1702.')
 ]
@@ -610,6 +611,7 @@ for n in sorted(ppl):
     if n==711:event('BAPM','MAR 1707','Ormersviller',['VH15'])
     if n==1419:event('BURI','23 DEC 1737','Volmunster',['VH14'])
     if n in (337,674):event('BAPM',datefr(p['baptism']),p['baptismPlace'],['SFK158'])
+    if n in (34,68,69,139):event('BAPM',datefr(p['baptism']),p['baptismPlace'],[{34:'P15',68:'MEG2',69:'MEG3',139:'MEG4'}[n]])
     if n==204:
         occupation('Instituteur',['RSRT544','TWE1'],'FROM 17 MAR 1846','Thalexweiler (Sarre)')
         occupation('Sacristain',['RSRT544','TWE1'],'FROM 2 APR 1849','Thalexweiler (Sarre)')
@@ -655,6 +657,12 @@ for n in sorted(ppl):
     if n==206:occupation('Cordonnier',['SW6','SW3'])
     if n==412:occupation('Tailleur',['SW12','SW13'])
     if n==207:event('BURI','2 JAN 1849','Schwarzenholz (Sarre)',['SW15'])
+    if n==10:
+        raw('1 EVEN')
+        raw('2 TYPE Cité dans une liste de pertes de l’armée allemande')
+        raw('2 DATE 3 JUN 1918')
+        text_line(2,'NOTE','Liste prussienne n° 1153, page 23993. Breyer, Wilhelm, 22 août, Hamborn, Ruhrort, légèrement blessé. Ni l’année de naissance, ni le régiment, ni le lieu de la blessure ne sont imprimés.')
+        cite(['VLW1','VLW2'],2)
     if n==25:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
