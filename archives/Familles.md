@@ -5147,9 +5147,9 @@ En 1815, Sarrelouis passe de la France à la Prusse. Le 19 juillet 1820, Suzanne
 
 Sources · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [P2](https://gw.geneanet.org/pilou1964?lang=en&m=A&n=pieper&p=guillaume&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [P7](https://gw.geneanet.org/laureu?lang=en&n=pieper&p=joachim+friedrich+balthazar) · [P11](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen) · [SAL25](https://fr.wikipedia.org/wiki/Sarrelouis)
 
-### Gertrude épouse son cousin de Rosselange
+### Gertrude et son époux de Rosselange
 
-Suzanne a un frère, Jacques. Il se marie à Thionville en 1810, quand Sarrelouis et Thionville appartiennent encore au même département. Il devient forgeron à Rosselange, dans la vallée de l’Orne. La nouvelle frontière de 1815 sépare le frère et la sœur, sans rompre le lien. Le 8 avril 1848, Jacques Charles, le fils de Jacques, épouse à Sarrelouis Gertrude Pieper, la fille de Suzanne. Les arbres les donnent pour cousins germains. Gertrude aurait alors dix-sept ans. Elle part vivre à Rosselange, où son mari travaille aux forges. Ils ont dix enfants. L’une de leurs filles s’appelle Appoline, comme l’arrière-grand-mère morte en 1813. Les arbres situent la mort de Gertrude en février 1903, l’année où son neveu Auguste s’installe à Merlebach. La famille avait donc des cousins en Moselle bien avant l’arrivée du plombier.
+Suzanne a un frère, Jacques. Il se marie à Thionville en 1810, quand Sarrelouis et Thionville appartiennent encore au même département. Il devient forgeron à Rosselange, dans la vallée de l’Orne. La nouvelle frontière de 1815 sépare le frère et la sœur, sans rompre le lien. Les arbres situent le mariage de Jacques Charles, fils de Jacques, et de Gertrude Pieper le 8 avril 1848 à Sarrelouis. Si Gertrude est bien la fille de Suzanne, elle épouse son cousin germain. Gertrude aurait alors dix-sept ans. Elle part vivre à Rosselange, où son mari travaille aux forges. Philippe Pillet leur attribue dix enfants. L’une de leurs filles s’appelle Appoline, comme l’arrière-grand-mère morte en 1813. Les arbres situent la mort de Gertrude en février 1903, l’année où son neveu Auguste s’installe à Merlebach. La famille avait donc des cousins en Moselle bien avant l’arrivée du plombier.
 
 Sources · [SAL28](https://gw.geneanet.org/pilou1964?lang=fr&n=pieper&p=gertrude) · [SAL29](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacques) · [SAL30](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacques+charles) · [SAL31](https://gw.geneanet.org/pilou1964?lang=fr&n=goussier&p=charlotte+louise+nicole) · [SAL33](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=appoline) · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on)
 
@@ -5215,15 +5215,111 @@ Sources · [CGPM54](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/0
 
 ### Louis déclare la mort de son père
 
-À Rosselange, le 15 avril 1890, Louis Michel, ouvrier aux forges, vient déclarer que son père Jacques Charles est mort chez lui le 13, à huit heures du soir. Gertrude Pieper y figure comme épouse du défunt. Les parents de Jacques Charles, Jacques Michel et Louise Charlotte Nicole Goussier, sont tous deux décédés. L’acte donne à Jacques Charles soixante-neuf ans. Avec la naissance du 24 juillet 1821 proposée par Philippe Pillet, il en aurait eu soixante-huit. Il reste à comparer ce renseignement à l’acte de naissance.
+À Rosselange, le 15 avril 1890, Louis Michel, ouvrier aux forges, vient déclarer que son père Jacques Charles est mort chez lui le 13, à huit heures du soir. Gertrude Pieper y figure comme épouse du défunt. Les parents de Jacques Charles, Jacques Michel et Louise Charlotte Nicole Goussier, sont tous deux décédés. L’acte donne à Jacques Charles soixante-neuf ans. Avec la naissance du 24 juillet 1821 proposée par Philippe Pillet, il en aurait eu soixante-huit. Le décès le dit né à Rosselange. Pour le même 24 juillet, laureu indique Boulange. Il reste à comparer les deux registres.
 
-Sources · [PLG4](https://gw.geneanet.org/public/img/media/deposits/44/11/53820934/normal.jpg?t=1699189551) · [PLG3](https://gw.geneanet.org/laureu?lang=fr&n=pieper&p=gertrude) · [SAL30](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacques+charles) · [SAL31](https://gw.geneanet.org/pilou1964?lang=fr&n=goussier&p=charlotte+louise+nicole)
+Sources · [PLG4](https://gw.geneanet.org/public/img/media/deposits/44/11/53820934/normal.jpg?t=1699189551) · [PLG3](https://gw.geneanet.org/laureu?lang=fr&n=pieper&p=gertrude) · [SAL30](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacques+charles) · [SAL31](https://gw.geneanet.org/pilou1964?lang=fr&n=goussier&p=charlotte+louise+nicole) · [ROS61](https://gw.geneanet.org/laureu?lang=fr&n=michel&p=jacques+charles)
 
 ### Huit mois plus tard, la même famille
 
 Le 12 décembre 1890, Louis Michel revient à l’état civil de Rosselange. Sa sœur Catherine Félicie est morte la veille à six heures du soir. Elle avait trente-neuf ans. L’acte la dit fille de Jacques Charles Michel, ouvrier aux forges décédé, et de « la survivante Gertrude Michel », née Pieper. On sait ainsi que Gertrude vivait encore en décembre. Ces actes confirment que Gertrude était l’épouse de Jacques Charles et la mère de Catherine Félicie. Pour chercher la trace de sa propre mort, située en 1903, on trouve un livre sur les familles de Rosselange à Metz, cote E6. Il reste à vérifier dans les registres de Sarrelouis que Gertrude et Guillaume Pieper avaient les mêmes parents.
 
 Sources · [PLG5](https://gw.geneanet.org/public/img/media/deposits/fe/5c/53820384/normal.jpg?t=1699188740) · [PLG4](https://gw.geneanet.org/public/img/media/deposits/44/11/53820934/normal.jpg?t=1699189551) · [PLG2](https://gw.geneanet.org/nadine35135?lang=en&n=pieper&p=gertrude) · [PLG1](https://gw.geneanet.org/nadine35135?lang=en&n=pieper&p=guillaume) · [SAL35](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=catherine+felicie) · [PLS1](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=362) · [CGPM53](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=53) · [PLG6](https://cgy3f.fr/la-bibliotheque/livres-des-familles-57-a-a-z.html)
+
+### Trois filles à Rombas
+
+Chez les Michel de Rombas, le prénom de Valérie revient trois fois. Philippe Pillet attribue à Félix Auguste Michel, forgeron, et à Anne Schmit une première fille, Maria Julie Valérie, née en 1884. Il donne presque les mêmes prénoms à Marie Julie Valérie, née en octobre 1889 et morte en mars 1892. En décembre de cette année-là naît une autre Valérie. La première aurait épousé Stanislas Lucien Kieffer à Rombas le 31 juillet 1906. C’est le mariage à retrouver pour vérifier si elle était bien une petite-fille de Gertrude Pieper.
+
+Sources · [ROS2](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=maria+julie+valerie) · [ROS1](https://gw.geneanet.org/pilou1964?lang=fr&n=schmit&p=anne+marie+marguerite+augustine) · [SAL32](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=felix+auguste) · [ROS4](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=marie+julie+valerie) · [ROS5](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=valerie) · [ROS6](https://gw.geneanet.org/pilou1964?lang=fr&n=kieffer&p=stanislas+lucien) · [ROS69](https://gw.geneanet.org/ckieffer4?lang=en&n=michel&p=maria)
+
+### Marie Michel, née le 27 août 1884
+
+À Caen, le Service historique de la Défense conserve sous la cote AC 21 P 468 833 le dossier de Marie Kieffer, née Michel. La notice donne Rombas, le 27 août 1884, et Ravensbrück, le 23 janvier 1945. Le 25 août apparaît dans un mémorial et le 23 mars dans deux arbres. L’arrêté du 10 novembre 1994, qui porte la mention « Mort en déportation » sur les actes de décès, permet de trancher. Publié en janvier 1995, il donne les mêmes dates que la notice de Caen.
+
+Sources · [ROS63](https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005eb0063d355f5) · [ROS65](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000001975201) · [ROS72](https://huggingface.co/datasets/Nicolas-BZRD/JORF_opendata/viewer/default/train/3196674) · [ROS68](https://www.memorialgenweb.org/memorial3/deportes/complement.php?id=47660) · [ROS69](https://gw.geneanet.org/ckieffer4?lang=en&n=michel&p=maria) · [ROS70](https://gw.geneanet.org/touvet?lang=en&n=michel&p=maria)
+
+### Stanislas au dossier, Lucien au registre
+
+Dans l’arrêté, juste après Marie, on lit les deux prénoms de Stanislas Lucien Kieffer. Né à Metz le 15 avril 1882, il est mort à Dachau le 13 février 1945. La notice de Caen donne seulement Stanislas. Dans le Livre-Mémorial, on le retrouve sous le prénom de Lucien, avec les deux mêmes dates et le même lieu de décès. La ligne du matricule 7078 donne le 22 janvier 1944 pour son entrée au camp de Natzweiler. Le parcours de Marie reste à documenter séparément.
+
+Sources · [ROS66](https://www.bddm.org/liv/details.php?id=II.18.) · [ROS64](https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005eb0063d3fefb) · [ROS65](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000001975201) · [ROS72](https://huggingface.co/datasets/Nicolas-BZRD/JORF_opendata/viewer/default/train/3196674) · [ROS67](https://www.memorialgenweb.org/memorial3/deportes/complement.php?id=46731) · [ROS6](https://gw.geneanet.org/pilou1964?lang=fr&n=kieffer&p=stanislas+lucien)
+
+### Deux entrées pour un mariage à Riche
+
+Le 6 avril 1926, à Riche, Ernest Michel épouse Marie Thérèse Caroline Grunwald. Les entrées G et M de la même table portent toutes deux le numéro 1. La table ne donne pas les parents. Deux arbres font d’Ernest un fils de François Charles Michel et Marie Marguerite Jacquin. Le fichier des décès confirme pour Ernest une naissance à Rosselange le 15 décembre 1899 et un décès à Marly le 14 mars 1976. Pour sa femme, les dates avancées correspondent à une Marie Henriette Rosaline Grunwald. Seul le mariage est retenu pour elle en attendant les actes.
+
+Sources · [ROS52](https://gw.geneanet.org/public/img/media/deposits/29/f8/60732848/normal.jpg?t=1715352370) · [ROS51](https://gw.geneanet.org/public/img/media/deposits/26/78/60732672/normal.jpg?t=1715352255) · [ROS23](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=ernest) · [ROS43](https://gw.geneanet.org/laureu?lang=fr&n=michel&p=ernest) · [ROS25](https://gw.geneanet.org/laureu?lang=fr&n=grunwald&oc=4&p=marie) · [ROS53](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183230/deces-1976.txt) · [ROS54](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184602/deces-1984.txt) · [SAL39](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=francois+charles) · [ROS40](https://gw.geneanet.org/laureu?lang=fr&n=jacquin&p=marie+marguerite)
+
+### Une voyelle et trois jours
+
+Dans la descendance proposée de Gertrude, deux femmes apparaissent sous des renseignements un peu différents selon les sources. L’épouse présumée de Jules Michel est appelée Catherine Bristiel. Pour la même naissance à Rombas le 17 février 1897 et le même décès à Brumath le 6 octobre 1975, le fichier de l’Insee écrit Briestiel. Pour Pauline Julienne Donnen, donnée pour épouse de François Mangenot, les prénoms concordent. La différence porte sur le décès à Villerupt. L’Insee donne le 26 novembre 1973, trois jours après la date indiquée dans l’arbre.
+
+Sources · [ROS19](https://gw.geneanet.org/pilou1964?lang=fr&n=bristiel&p=catherine) · [ROS71](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183159/deces-1975.txt) · [ROS15](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jules) · [ROS29](https://gw.geneanet.org/pilou1964?lang=fr&n=donnen&p=pauline+julienne) · [ROS47](https://gw.geneanet.org/pilou1964?lang=fr&n=mangenot&oc=1&p=francois) · [ROS58](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt)
+
+### Louise ou Charlotte en premier ?
+
+À Rosselange, en 1890, le décès de Jacques Charles Michel donne à sa mère les prénoms de Louise Charlotte Nicole. Roger Ladrat place Charlotte en tête. Il donne le 3 janvier 1786 pour sa naissance à Valognes et cite le baptême. Il renvoie au mariage avec Jacques Michel à Thionville le 7 mai 1810. Les deux actes permettraient de vérifier que la mariée est bien la fille de Pierre Marie Goussier et d’Anne Hentz. Pour sa mort à Rosselange, les arbres hésitent entre le 5 février et le 5 mai 1860. Seule l’année figure sur sa fiche.
+
+Sources · [PLG4](https://gw.geneanet.org/public/img/media/deposits/44/11/53820934/normal.jpg?t=1699189551) · [GOU18](https://gw.geneanet.org/roro55?lang=fr&n=goussier&p=charlotte+louise+nicole) · [SAL31](https://gw.geneanet.org/pilou1964?lang=fr&n=goussier&p=charlotte+louise+nicole) · [SAL29](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacques) · [GOU19](https://gw.geneanet.org/sichel57?lang=fr&n=goussier&p=charlotte+louise+nicole) · [GOU20](https://gw.geneanet.org/laureu?lang=fr&n=goussier&p=louise+charlotte+nicole)
+
+### De Goussiez à Goussier
+
+Le 27 août 1783 à Thionville, le relevé du mariage d’Anne Marie Hentz donne à son époux le nom de Pierre Marie Goussiez. Il est fils de Charles et d’Anne Jeanne Lemoine. Le 19 août 1789, on retrouve à Thionville un couple aux mêmes prénoms dans le relevé du décès de Reine Françoise Goussier, âgée de cinq mois. Son père présumé serait mort à Valognes dès le mois de mars. L’âge de la petite fille ne suffit pas à dire si elle a connu son père.
+
+Sources · [GOU2](https://en.geneanet.org/collaborative-indexes/view/122568/860) · [GOU1](https://en.geneanet.org/collaborative-indexes/view/122480/453) · [GOU21](https://gw.geneanet.org/roro55?lang=fr&n=goussier&p=pierre+marie) · [GOU22](https://gw.geneanet.org/sichel57?lang=fr&n=goussier&p=pierre+marie) · [GOU18](https://gw.geneanet.org/roro55?lang=fr&n=goussier&p=charlotte+louise+nicole) · [GOU26](https://gw.geneanet.org/sichel57?lang=fr&n=goussier&p=louis+charles)
+
+### Les enfants de Christine Bayer
+
+À Thionville, le 21 août 1759, Nicolas Hentz, fils de Nicolas et d’Anne Marie Vonner, épouse Christine Bayer, fille de François et d’Anne Sales. Au fil des relevés des enfants, le nom de la mère devient Boeyer, Beyer ou Beier. Il aide pourtant à distinguer deux petits Nicolas. Celui du 12 décembre 1772 a pour mère Christine Boeyer. Celui du 26 mai 1773 a pour mère Marie Schlinker. Quand un Nicolas de cinq ans meurt en mars 1778, le relevé donne le nom de Christine Beyer.
+
+Sources · [GOU3](https://en.geneanet.org/collaborative-indexes/view/122365/153) · [GOU4](https://en.geneanet.org/collaborative-indexes/view/122364/988) · [GOU9](https://en.geneanet.org/collaborative-indexes/view/122364/1968) · [GOU11](https://en.geneanet.org/collaborative-indexes/view/122364/2180) · [GOU14](https://en.geneanet.org/collaborative-indexes/view/122479/507) · [GOU16](https://en.geneanet.org/collaborative-indexes/view/122479/600) · [GOU15](https://en.geneanet.org/collaborative-indexes/view/122481/1380) · [GOU17](https://en.geneanet.org/collaborative-indexes/view/121614/419)
+
+### Deux lignes dans la table de Paris
+
+À la lettre H, dans la dernière colonne de la table des épouses, quelques mots relient Paris à Thionville. Anne Hentz est veuve de Pierre Marie Goussier. Ses parents sont Nicolas et Christine Bayer. Le 13 ventôse an II, soit le 3 mars 1794, elle épouse Louis François Demorlant. La ligne suivante répète les noms, avec un D et la date du 4 germinal an III. Un relevé de la table des hommes classe aussi cette ligne parmi les mariages. L’acte suivant d’Anne lève le doute. C’est son divorce, le 24 mars 1795.
+
+Sources · [GOU51](https://www.geneanet.org/registres/view/33676/333) · [GOU44](https://en.geneanet.org/collaborative-indexes/view/106672/7729) · [GOU45](https://en.geneanet.org/collaborative-indexes/view/106672/7730) · [GOU50](https://gw.geneanet.org/public/img/media/deposits/79/56/29821574/normal.jpg?t=1618063474) · [GOU52](https://www.geneanet.org/registres/view/32797/158) · [GOU46](https://en.geneanet.org/collaborative-indexes/view/54777/3691) · [GOU47](https://en.geneanet.org/collaborative-indexes/view/54777/3692) · [GOU39](https://gw.geneanet.org/public/img/media/deposits/95/be/29822353/normal.jpg?t=1618064725) · [GOU1](https://en.geneanet.org/collaborative-indexes/view/122480/453)
+
+### Louis François ou François Louis ?
+
+Dans la table parisienne des époux, Louis François Demorlant a pour parents Jean Pierre et Élisabeth Debonnay. À Souilly, dans la Meuse, le registre du mois de juin 1771 donne un Jean Pierre de Morlan et une Élisabeth de Bonnay. Leur fils naît le 11 et reçoit au baptême le lendemain les prénoms de François Louis. Il faut tourner la page pour lire la fin du nom de la mère. Les prénoms du fils changent d’ordre entre Souilly et Paris. La date de naissance reste en attente sur la fiche du marié.
+
+Sources · [GOU50](https://gw.geneanet.org/public/img/media/deposits/79/56/29821574/normal.jpg?t=1618063474) · [GOU52](https://www.geneanet.org/registres/view/32797/158) · [GOU46](https://en.geneanet.org/collaborative-indexes/view/54777/3691) · [GOU48](https://gw.geneanet.org/public/img/media/deposits/8a/ee/29820552/normal.jpg?t=1618062744) · [GOU49](https://gw.geneanet.org/public/img/media/deposits/1b/7f/29820551/normal.jpg?t=1618062744)
+
+### Le 6 août dans le mariage de janvier
+
+Le 8 pluviôse an V, soit le 27 janvier 1797, Anne Hentz et Jean Baptiste Vincent Cyprien Poinsignon se marient à Metz. Elle a trente-six ans. Son père Nicolas, marchand à Thionville, est mort. L’officier public lit les pièces fournies par les époux, dont l’acte de naissance d’Anne à Thionville. Il en donne le jour, le 6 août 1760, comme le relevé de la paroisse. On peut ainsi écarter le 10 août proposé dans un arbre. Vient ensuite le divorce d’avec Louis François Demorlant, à la même date que dans les tables de Paris.
+
+Sources · [GOU39](https://gw.geneanet.org/public/img/media/deposits/95/be/29822353/normal.jpg?t=1618064725) · [GOU37](https://gw.geneanet.org/public/img/media/deposits/53/3c/29822350/normal.jpg?t=1618064725) · [GOU38](https://gw.geneanet.org/public/img/media/deposits/e3/fe/29822352/normal.jpg?t=1618064725) · [GOU40](https://gw.geneanet.org/public/img/media/deposits/42/72/29822351/normal.jpg?t=1618064725) · [GOU4](https://en.geneanet.org/collaborative-indexes/view/122364/988) · [GOU24](https://gw.geneanet.org/roro55?lang=fr&n=hentz&p=marie+anne) · [GOU25](https://gw.geneanet.org/sichel57?lang=fr&n=hentz&p=anne+marie) · [GOU43](https://gw.geneanet.org/arcdetriomphe?lang=fr&n=hentz&p=anne) · [GOU45](https://en.geneanet.org/collaborative-indexes/view/106672/7730)
+
+### Pierre Ernest, témoin à trente-quatre ans
+
+Le marié est conservateur des hypothèques à Thionville. L’acte de Metz nomme son père Vincent Poinsignon et sa mère, Marguerite Lhuillier, déjà décédée. Parmi les quatre témoins figure Pierre Ernest Poinsignon, frère du marié. Il a trente-quatre ans, un âge compatible avec le baptême du 23 février 1762 que Roger Ladrat situe à Saint-Georges de Metz. Le même généalogiste y place le mariage de leurs parents le 19 juillet 1757.
+
+Sources · [GOU38](https://gw.geneanet.org/public/img/media/deposits/e3/fe/29822352/normal.jpg?t=1618064725) · [GOU53](https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&p=jean+baptiste+vincent+cyprien) · [GOU56](https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&oc=1&p=vincent) · [GOU57](https://gw.geneanet.org/roro55?lang=fr&n=lhuillier&oc=2&p=marguerite) · [GOU58](https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&p=pierre+ernest) · [GOU42](https://gw.geneanet.org/sichel57?lang=fr&n=poinsignon&p=jean+baptiste+cyprien)
+
+### Ferdinand Ernest à Saint-Denis-du-Sig
+
+Le 29 novembre 1858 à huit heures du matin, deux employés de l’administration viennent déclarer un décès à Saint-Denis-du-Sig, dans l’actuelle Algérie. Ferdinand Ernest Poinsignon est mort la veille, à cinq heures du soir, à l’hôpital. Il avait cinquante-cinq ans. L’acte n° 186 le dit né à Thionville et nomme son père Jean Baptiste Ciprien Vincent et sa mère Marie Anne Hentz. On retrouve les époux de Metz, avec les prénoms dans un autre ordre. Le 22 octobre 1803 proposé pour la naissance de Ferdinand reste à vérifier à Thionville.
+
+Sources · [GOU54](https://www.geneanet.org/registres/view/348935/46) · [GOU55](https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&p=ferdinand+ernest) · [GOU38](https://gw.geneanet.org/public/img/media/deposits/e3/fe/29822352/normal.jpg?t=1618064725) · [GOU53](https://gw.geneanet.org/roro55?lang=fr&n=poinsignon&p=jean+baptiste+vincent+cyprien)
+
+### Anna Maria et Catherine, deux générations
+
+André Thomas donne à Anna Maria Müller, épouse de Guillaume Pieper, une naissance en 1825. Il la dit fille de Claudius, maréchal-ferrant, et de Catherine Egless. Un autre arbre situe sa naissance en 1826 et son décès en 1866. Or André Thomas donne aussi un décès en 1866, le 16 février, pour Catherine. Si la famille fréquentait Saint-Louis de Sarrelouis, le mariage du 8 janvier 1852 serait à chercher dans le registre Kb 26. Les baptêmes de 1825 et 1826 se trouvent dans les Kb 11 et 12, les décès de 1866 dans le Kb 36.
+
+Sources · [PLS1](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=362) · [PLU5](https://gw.geneanet.org/anthomas?lang=en&n=muller&p=anna+maria) · [PLU6](https://gw.geneanet.org/anthomas?lang=en&n=muller&p=claudius) · [PLU7](https://gw.geneanet.org/anthomas?lang=en&n=egless&p=catherine) · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [PMH49](https://gw.geneanet.org/sichel57?lang=fr&n=muller&p=anne+marie) · [P15](https://gw.geneanet.org/hrupp1?lang=en&n=muller&p=claude+alexandre) · [CGPM54](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=54)
+
+### Les jouets de la Schlächterstraße
+
+En 1911, à Sarrelouis, on trouve deux fois Louis Pieper au numéro 2 de la Schlächterstraße. À la page 23 de l’annuaire, son nom figure dans la rubrique des articles de fantaisie, de la mercerie et de la maroquinerie. Six pages plus loin, le nom et l’adresse reviennent parmi les marchands de jouets. Les deux inscriptions décrivent les activités d’une même adresse.
+
+Sources · [PLU2](https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/38/-/) · [PLU1](https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/32/-/) · [PMH48](https://www.pieper-saarlouis.de/)
+
+### Ludwig au numéro 4
+
+En 1927, la liste des habitants de Sarrelouis donne Ludwig Pieper, Kaufmann, commerçant, au numéro 4 de la General-Wildstraße. Cette fois, la rubrique recense les habitants. La différence avec l’adresse commerciale de 1911 ne permet donc pas de conclure à un déménagement. Pour savoir si Louis et Ludwig désignent le même homme et s’il était le frère d’Auguste, il reste à relier le commerçant au couple Pieper et Fuhrmann par les actes de Sarrelouis.
+
+Sources · [PLU3](https://digital.sulb.uni-saarland.de/viewer/!image/870582461_1927/945/-/) · [PLU4](https://adressbuecher.genealogy.net/entry/af059af4-5185-4c08-8b0e-1f4f739ab667) · [PLU1](https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/32/-/) · [PMH45](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=wilhem+guillaume) · [PMH46](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=ludwig+louis) · [PMH47](https://gw.geneanet.org/sichel57?lang=fr&n=fuhrmann&p=johanna)
 
 ## [La famille dans les journaux](https://racines.pieper.fr/#journaux)
 

@@ -77,6 +77,9 @@ def publish_relatives(records,ancestors,sources,path):
         families.append(dict(id=int(key[2:-1]),adults=adults,children=children,
             married=any(s.startswith('1 MARR') for s in lines),wedding=' · '.join(filter(None,[date,town])),
             sources=references(lines)))
+        # Ne présenter un divorce dans la chronologie que si sa date est lisible.
+        divorce,place=event_data(lines,'DIV')
+        if divorce:families[-1]['divorce']=' · '.join(filter(None,[divorce,place]))
     covered={n for f in families for n in f['adults']+f['children']}
     # ASSO préserve les générations intermédiaires inconnues et les liens proposés.
     associations=[]

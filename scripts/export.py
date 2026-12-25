@@ -21,7 +21,7 @@ src = data['sources']
 marriage_refs = {
     1:['LV1','J1'], 2:['BR3','B'], 3:['L9'], 4:['D'], 6:['LY1','LY2'],
     5:['BR4','BR5'], 11:['BR14','BR15'], 22:['KP4','KP5'], 45:['KP6','KP7'], 91:['KP8','KP9'],
-    7:['CF61','CJ1','CH1','L8','H8','CH8'], 8:['P1'], 9:['MD2'], 14:['CJ2','CJ3'],
+    7:['CF61','CJ1','CH1','L8','H8','CH8'], 8:['P1','PLU5'], 9:['MD2'], 14:['CJ2','CJ3'],
     15:['CH9','CH10','H1'], 16:['P2'], 18:['M7'], 19:['M9'], 30:['CH19','H6'], 31:['CH12','H3'],
     33:['P2'], 36:['M11'], 37:['M13'], 38:['M15'], 39:['MD15','MD16'],
     61:['CH21','H7'], 62:['H3'], 124:['H3'],
@@ -437,7 +437,10 @@ marriage_refs.update({59: ['LRTC30', 'LRTC40'], 118: ['LRM681', 'LRTB41'], 119: 
 
 # Le statut porte sur le lien entre l’enfant et ses parents. Une union peut
 # être établie même si le rattachement de la génération suivante reste ouvert.
+birth_refs[17]=['PLU5']
+death_refs[35]=['PLU7']
 uncertain_parentage = {
+    17,  # Le mariage de 1852 et les baptêmes de 1825 et 1826 restent à lire.
     32,  # Le baptême de Joachim et les pièces de son mariage restent à lire.
     # Familles proposées au-delà des Weis de Schwarzenholz
     207,410,413,825,826,827,1649,1650,1651,1652,1653,1654,1655,3297,3299,3302,3303,6594,6595,13188,13189,13190,13191,26378,
@@ -978,6 +981,37 @@ for i,records in {960320:['SAL29','SAL21'],960362:['SAL31','SAL29'],960361:['SAL
                   960364:['SAL30'],960369:['SAL35']}.items():
     relative_birth_refs[i]=relative_death_refs[i]=records
 relative_death_refs.update({960364:['PLG4'],960369:['PLG5']})
+# Relevés de Thionville. Pour l’épouse de Jacques Michel, garder les versions de février et de mai.
+relative_birth_refs.update({
+    960362:['SAL31','GOU18','GOU19','GOU20'],
+    968201:['GOU22','GOU23'], 968202:['GOU39','GOU4','GOU24'], 968203:['GOU26','GOU27'],
+    968205:['GOU28','GOU35'], 968206:['GOU29'], 968207:['GOU30'],
+    968209:['GOU5'], 968210:['GOU7'], 968211:['GOU9'], 968212:['GOU11'], 968213:['GOU12'], 968214:['GOU14'],
+    968225:['GOU39','GOU53','GOU42'], 968228:['GOU55']
+})
+relative_death_refs.update({
+    960362:['SAL31','GOU19','GOU20'],
+    968201:['GOU21','GOU22'], 968202:['GOU24','GOU25'], 968203:['GOU26'], 968204:['GOU2'],
+    968205:['GOU28','GOU35'], 968206:['GOU29','GOU36'], 968207:['GOU30'],
+    968209:['GOU6'], 968210:['GOU8'], 968211:['GOU10'], 968213:['GOU13'], 968214:['GOU15'],
+    968217:['GOU33'], 968218:['GOU34'], 968221:['GOU17'],
+    968225:['GOU53','GOU42'], 968228:['GOU54']
+})
+
+relative_birth_refs.update({968229:['GOU56'],968230:['GOU57'],968231:['GOU58']})
+relative_death_refs.update({968229:['GOU56'],968230:['GOU38'],968231:['GOU58']})
+# Isoler les sources des événements des références aux parents ou au conjoint.
+for i,codes in {
+    902121:['PMH46'], 960364:['SAL30','PLG4','ROS61'], 960371:['ROS49','ROS59'],
+    960375:['SAL39','ROS62'], 960376:['ROS50','ROS60'], 960378:['ROS48'],
+    960379:['ROS45'], 960380:['ROS47'], 960381:['ROS46'],
+    **{968000+k:['ROS'+str(k)] for k in range(1,33)},
+    968002:['ROS63','ROS65'], 968006:['ROS64','ROS65'], 968007:['ROS55'],
+    968010:['ROS57'], 968019:['ROS71'], 968022:['ROS54'], 968023:['ROS53'],
+    968027:['ROS56'], 968029:['ROS58']
+}.items():
+    relative_birth_refs[i]=codes
+    if i!=960364:relative_death_refs[i]=codes
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965716 and not birth) and not death)
@@ -1010,7 +1044,17 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if death:event('DEAT',*death,relative_death_refs.get(i,refs))
     if i==960364:text_line(2,'NOTE','Mort à 20 h. Acte n° 9 du 15 avril 1890.')
     if i==960369:text_line(2,'NOTE','Morte à 18 h. Acte n° 35 du 12 décembre 1890.')
-    if job:occupation(job,{966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29']}.get(i,refs))
+    if i==968006:
+        event('EVEN','22 JAN 1944','Natzweiler-Struthof (Bas-Rhin)',['ROS66','ROS67'])
+        text_line(2,'TYPE','Immatriculation au camp de Natzweiler')
+        text_line(2,'NOTE','Matricule 7078 sous le prénom Lucien.')
+    if i==968228:text_line(2,'NOTE','Décès à 17 h à l’hôpital. Acte n° 186 du 29 novembre 1858.')
+    if job:occupation(job,{
+        966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48'],
+        960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
+        968028:['ROS28'],968031:['ROS31'],968201:['GOU22'],968203:['GOU26'],
+        968217:['GOU33'],968225:['GOU38']
+    }.get(i,refs))
     if i in (966048,966049):
         event('RESI','16 JUN 1934','Sainte-Marie-aux-Chênes',['MZMPARIS'])
         text_line(2,'NOTE','Domicile déclaré au mariage à Paris.')
@@ -1328,6 +1372,14 @@ for f,dad,mum,when,where,ref in parentes.unions:
         cite(['RSRT374'],2)
     extra_children(f)
     if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235):event('MARR',when,where,ref.split())
+    if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311)):
+        text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.')
+    if f==968107:text_line(2,'NOTE','Table décennale de Riche, n° 1, entrées Michel et Grunwald.')
+    if f==968308:
+        text_line(2,'NOTE','13 ventôse an II. Anne Hentz est veuve de Pierre Marie Goussier.')
+        event('DIV','24 MAR 1795','Paris',['GOU51','GOU50','GOU45','GOU39'])
+        text_line(2,'NOTE','4 germinal an III. La pièce de divorce est citée dans le mariage de Metz.')
+    if f==968309:text_line(2,'NOTE','8 pluviôse an V.')
     if f==964236:text_line(2,'NOTE','Mariage à confirmer sur le registre de Varsberg.')
     if f in (964231,964232):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. L’année est proposée par deux arbres.')
@@ -1658,6 +1710,15 @@ added_families+=3+len(vallee.families)+len(parentes.unions)
 for i,f,doubt,*_ in parentes.people:
     assert ('2 STAT challenged' in records[f'@I{i}@'])==doubt
     if f:assert f'1 CHIL @I{i}@' in records[f'@F{f}@']
+# Les trois unions d’Anne Hentz et le divorce sont des événements distincts.
+for fid,day in [(968301,'27 AUG 1783'),(968308,'3 MAR 1794'),(968309,'27 JAN 1797')]:
+    assert {'1 WIFE @I968202@','2 DATE '+day} <= set(records[f'@F{fid}@'])
+assert {'1 DIV','2 DATE 24 MAR 1795','2 SOUR @SGOU39@'} <= set(records['@F968308@'])
+assert '1 CHIL @I968228@' in records['@F968309@']
+assert '2 DATE 6 AUG 1760' in records['@I968202@']
+assert {'2 DATE 23 JAN 1945','2 SOUR @SROS63@'} <= set(records['@I968002@'])
+assert {'2 DATE 22 JAN 1944','2 DATE 13 FEB 1945','2 SOUR @SROS66@'} <= set(records['@I968006@'])
+assert {'2 DATE 6 APR 1926','2 SOUR @SROS51@','2 SOUR @SROS52@'} <= set(records['@F968107@'])
 for a,b,first,second,ref in parentes.relations:
     for source,dest,role in [(a,b,first),(b,a,second)]:
         row=records[f'@I{source}@']

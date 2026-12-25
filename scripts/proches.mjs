@@ -126,6 +126,19 @@ for(const [a,b] of [[967003,967004],[967017,967015],[967016,967018],[960045,9600
 for(const [a,b] of [[967017,967018],[967015,967016],[967029,126],[967034,960060],[960046,967031],[967005,120],[967042,15]]){
  assert(kinship.get(a).get(b).possible);
 }
+for(const id of [968201,968224,968225])assert.equal(kinship.get(968202).get(id).role,'Union');
+const anne=relativeBody(968202);
+assert(anne.includes('24 mars 1795 · Paris') && anne.includes('Divorce'));
+for(const id of [968201,968224,968225])assert(anne.includes(e(nameOf(kinName(id)))));
+assert(anne.indexOf('3 mars 1794')<anne.indexOf('24 mars 1795'));
+assert(anne.indexOf('24 mars 1795')<anne.indexOf('27 janvier 1797'));
+assert(!relativeBody(968225).includes('24 mars 1795'));
+assert.equal(kinship.get(968228).get(968202).possible,false);
+assert.equal(kinship.get(968228).get(968225).role,'Parents');
+assert(!kinship.get(968228).has(968224));
+assert(kinship.get(968002).get(960368).possible);
+assert(kinship.get(960362).get(968202).possible);
+assert(kinship.get(902121).get(17).possible);
 assert.equal(relatives[967034].birthName,'GRIMM');
 assert.equal(relatives[960046].born,'1826');
 assert.equal(relatives[967045].born,'août 1891');

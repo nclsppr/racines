@@ -60,6 +60,15 @@ const kinSections={
  fratriefrancois:[902106,902107,902108,902114,902109,902110,902111],
  bernardprintz:[902107,902113,902135,902136,902137,902138,902139,902140,902141,902142,902143,902144],
  ludwigpieper:[902121,902122],
+ gertrudepieper:[960361,960364,960320,960362],catherinefelicie:[960369,960361,960364],
+ valeriemichel:[960368,968001,968002,968004,968005],mariemichel:[968002,968006],
+ stanislaskieffer:[968006,968002],michelriche:[968023,968025,960375,968020],
+ briestiel:[968019,968015,968029,960380],charlottegoussier:[960362,960320,960364],
+ reinegoussier:[968201,968202,968204,960362],nicolashentz:[968207,968208,968214,968202],
+ anneparis:[968202,968201,968224],demorlant:[968224,968226,968227],
+ annemetz:[968202,968225,968224],poinsignon:[968225,968229,968230,968231],
+ ferdinandpoinsignon:[968228,968225,968202],annamariamuller:[17,34,35,16],
+ louismercerie:[902121],ludwigannuaire:[902121,902122,8],
  balthasarhubsch:[967011,967012,967013,967014],
  instituteurweis:[966001,966007,966008],mariarollar:[966001,966002,966003,966004],deuxjager:[966005,966006],
  boulangers:[960324,960325,960326,960327,960328,960329,960330,960331,960332,960333,960334,960335,960336,960337,960347,960348,960349,960350],michel:[960351,960352,960353,960354,960355,960356,960357,960358,960359,960360,960338,960339,960340,960341,960342,960343,960344,960345,960346],pachten:[960321,960322,960323],decembre1813:[960320],germinal1801:[960391,960387,960388,960384],dispense1742:[960390,960391],noce1818:[960386,960383],cousinesgaudron:[960161,960021],rosselange:[960361,960364,960320,960362,960368,960373],mangenot:[960382,960373,960378],
@@ -373,7 +382,13 @@ function kinWarning(t){
 function relativeBody(id){
  const p=relatives[id],t=familyTrail.get(id),anchor=P[t.anchor],families=households.get(id)||[];
  const refs=[...new Set([...p.sources,...families.flatMap(f=>f.sources)])];
- const marriages=families.filter(f=>f.adults.includes(id)&&f.wedding).map(f=>fact('rings','Mariage',f.wedding));
+ const unions=families.filter(f=>f.adults.includes(id)&&f.wedding);
+ const marriages=unions.map(f=>{
+  const spouse=f.adults.find(n=>n!==id);
+  const partner=spouse&&(unions.length>1||f.divorce)?nameOf(kinName(spouse)):'';
+  return fact('rings','Mariage',f.wedding,partner)+
+   (f.divorce?fact('book','Divorce',f.divorce,partner):'');
+ });
  const stories=Object.keys(kinSections).filter(k=>kinSections[k].includes(id));
  if(!stories.length&&id>=970001&&id<=970117)stories.push('defesche');
  const context=stories.map(story=>{

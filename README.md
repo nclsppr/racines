@@ -85,6 +85,9 @@ Les [trente dossiers](archives/Familles.md) regroupent les photographies, les m�
 
 Deux actes de 1890 nomment Gertrude Pieper à Rosselange. [Son mari meurt en avril](https://racines.pieper.fr/#gertrudepieper) et [sa fille Catherine Félicie en décembre](https://racines.pieper.fr/#catherinefelicie). La filiation de Joachim reste à vérifier dans les registres de Sarrelouis et de Lenzen.
 
+- [À Rombas, les trois Valérie](https://racines.pieper.fr/#valeriemichel) · [Marie Michel](https://racines.pieper.fr/#mariemichel) · [Stanislas Lucien Kieffer](https://racines.pieper.fr/#stanislaskieffer) · [Le mariage de Riche](https://racines.pieper.fr/#michelriche)
+- [Les Goussier de Valognes](https://racines.pieper.fr/#charlottegoussier) · [Anne Hentz à Paris](https://racines.pieper.fr/#anneparis) · [Son remariage à Metz](https://racines.pieper.fr/#annemetz) · [Ferdinand au Sig](https://racines.pieper.fr/#ferdinandpoinsignon)
+- [Anna Maria Müller et Catherine Egless](https://racines.pieper.fr/#annamariamuller) · [La boutique de 1911](https://racines.pieper.fr/#louismercerie) · [Ludwig dans l’annuaire de 1927](https://racines.pieper.fr/#ludwigannuaire)
 - [Les deux dates de Joachim](https://racines.pieper.fr/#joachimpieper) · [Le baptême à rechercher](https://racines.pieper.fr/#baptemelenzen) · [Christian Pieper](https://racines.pieper.fr/#christianpieper)
 - [Les films de Rheinsberg](https://racines.pieper.fr/#rheinsberg) · [Trois homonymes](https://racines.pieper.fr/#pieperrheinsberg) · [Les ouvrages de Metz](https://racines.pieper.fr/#livrespieper) · [Journal de recherche](archives/Pieper-Lenzen.md)
 
@@ -134,8 +137,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 4028 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2861 personnes, dont 1350 fiches dans l’ascendance et 1511 proches, réparties sur 1148 familles
+- [Index des 4158 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2924 personnes, dont 1350 fiches dans l’ascendance et 1574 proches, réparties sur 1171 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
