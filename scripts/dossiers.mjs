@@ -128,7 +128,9 @@ for(const p of Object.values(people))assert.equal(personBySosa.get(String(p.id))
 for(const [number,id] of personBySosa){
   const n=Number(number);
   assert.equal(sosaFor(id,n),n);
-  assert.equal(sideOf(n),Number(number<4?number:Math.floor(n/2**(Math.floor(Math.log2(n))-2))));
+  let side=n;
+  while(side>7)side=Math.floor(side/2);
+  assert.equal(sideOf(n),side);
   if(n===1)continue;
   const child=personBySosa.get(String(Math.floor(n/2)));
   assert.equal(sosaFor(child,n),Math.floor(n/2));

@@ -135,7 +135,7 @@ function pick(id,sosa){
  if(document.body.classList.contains('expanded'))return;
  // Bring the drawing into view, never past it.
  const box=stage.getBoundingClientRect(),bottom=innerHeight-(small()?62:0);
- if(box.top<0||box.top>bottom*.45||stacked()&&box.bottom>bottom+40)$('#workspace').scrollIntoView({block:'start',behavior:was?'auto':'smooth'});
+ if(box.top<0||box.top>bottom*.45||stacked()&&box.bottom>bottom+40)$('#workspace').scrollIntoView({block:'start',behavior:was||routing||matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
 }
 function sources(n){let p=P[n];modal(e(nameOf(p)),`<p>${e(p.note||'Les références ci-dessous indiquent l’origine de cette fiche.')}</p>${tag(p)?'<p class="alert">'+tag(p)+'</p>':''}<h3 class="mt">Références</h3>${p.sources.map(ref).join('')}<button class="pill mt" data-show="${n}">Voir le chemin jusqu’à la fratrie</button>`)}
 function search(){modal('Rechercher',`<label class="find">${ic('search')}<input type="search" id="q" autocomplete="off" placeholder="Nom, lieu, métier, année ou n° Sosa"></label><div id="results"></div>`);$('#q').focus();$('#q').oninput=results;results()}
