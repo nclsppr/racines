@@ -1360,7 +1360,7 @@ unions.append((964001,960276,960275,'14 MAY 1928','Forbach','FLP1 FLP2 FLP4 FLP5
 
 # Fratries de Sarrelouis selon les fiches de Philippe Pillet.
 people.extend([
- (960320, 33, False, 'Jacques', 'MICHEL', 'M', ('27 MAR 1791', 'Sarrelouis (Saarlouis)'), ('22 JUN 1857', 'Rosselange'), 'Forgeron', 'SAL29 SAL21', 'Frère de Suzanne Michel. Il se marie à Thionville en 1810 et s’établit à Rosselange. Il a vingt-deux ans à la mort de ses parents.'),
+ (960320, 33, False, 'Jacques', 'MICHEL', 'M', ('27 MAR 1791', 'Sarrelouis (Saarlouis)'), ('22 JUN 1857', 'Rosselange'), 'Forgeron', 'SAL29 SAL21 PLG4', 'Le décès de Jacques Charles en 1890 nomme son père Jacques Michel. Frère de Suzanne Michel selon les arbres. Il se marie à Thionville en 1810 et s’établit à Rosselange. Il a vingt-deux ans à la mort de ses parents.'),
  (960321, 66, False, 'Jacques', 'MICHEL', 'M', ('1750', ''), None, '', 'SAL1', 'Enfant de Charles Alexandre Michel et d’Angélique Augustin selon Philippe Pillet.'),
  (960322, 66, False, 'Catharina', 'MICHEL', 'F', ('1760', ''), None, '', 'SAL1', 'Enfant de Charles Alexandre Michel et d’Angélique Augustin selon Philippe Pillet.'),
  (960323, 66, False, 'Magdalena', 'MICHEL', 'F', ('ABT 1766', ''), ('26 NOV 1831', ''), '', 'SAL1', 'Fille de Charles Alexandre Michel selon Philippe Pillet. Sa mère aurait eu environ quarante-sept ans à sa naissance. L’année est à vérifier.'),
@@ -1405,15 +1405,15 @@ people.extend([
 
 # Gertrude Pieper et les Michel de Rosselange.
 people.extend([
- (960361, 16, False, 'Gertrude', 'PIEPER', 'F', ('19 JUN 1830', 'Sarrelouis (Saarlouis)'), ('1 FEB 1903', 'Rosselange'), '', 'SAL28', 'Sœur de Guillaume Pieper et tante d’Auguste. À dix-sept ans, elle épouse son cousin germain Jacques Charles Michel.'),
- (960362, None, False, 'Charlotte Louise Nicole', 'GOUSSIER', 'F', ('3 JAN 1786', 'Valognes'), ('5 MAY 1860', 'Rosselange'), '', 'SAL31 SAL29', 'Fille de Pierre Marie Goussier, officier au régiment de la Reine, selon Philippe Pillet.'),
+ (960361, 16, True, 'Gertrude', 'PIEPER', 'F', ('19 JUN 1830', 'Sarrelouis (Saarlouis)'), ('1 FEB 1903', 'Rosselange'), '', 'SAL28 PLG2 PLG3 PLG4 PLG5 CGPM53 PLG6', 'Les actes de Rosselange la nomment épouse de Jacques Charles Michel en avril 1890 et mère survivante de Catherine Félicie en décembre. Les arbres la disent sœur de Guillaume, mariée le 8 avril 1848 à son cousin et morte le 1er février 1903. Ces trois points restent à vérifier.'),
+ (960362, None, False, 'Charlotte Louise Nicole', 'GOUSSIER', 'F', ('3 JAN 1786', 'Valognes'), ('5 MAY 1860', 'Rosselange'), '', 'SAL31 SAL29 PLG4', 'L’acte de décès de son fils la nomme Louise Charlotte Nicole Goussier. Son premier prénom est Charlotte chez Philippe Pillet, qui la dit fille de Pierre Marie Goussier, officier au régiment de la Reine.'),
  (960363, 960087, False, 'Christophe', 'MICHEL', 'M', ('1819', ''), ('1849', ''), '', 'SAL29', ''),
- (960364, 960087, False, 'Jacques Charles', 'MICHEL', 'M', ('24 JUL 1821', 'Rosselange'), ('13 APR 1890', 'Rosselange'), 'Ouvrier aux forges', 'SAL30 SAL28', 'Neveu de Suzanne Michel. Il épouse à Sarrelouis sa cousine germaine Gertrude Pieper.'),
+ (960364, 960087, False, 'Jacques Charles', 'MICHEL', 'M', ('24 JUL 1821', 'Rosselange'), ('13 APR 1890', 'Rosselange'), 'Ouvrier aux forges', 'SAL30 SAL28 PLG4 PLG5', 'Louis déclare la mort de son père le 15 avril 1890. Le décès a eu lieu le 13 à 20 h. Jacques Charles, époux de Gertrude Pieper, est fils de Jacques Michel et de Louise Charlotte Nicole Goussier. L’acte lui donne 69 ans, contre 68 si la date de naissance proposée est exacte. Sans profession dans cet acte, il est dit ouvrier aux forges dans celui de sa fille.'),
  (960365, 960087, False, 'Félix', 'MICHEL', 'M', ('1824', ''), None, '', 'SAL29', ''),
  (960366, 960087, False, 'Nicolas Joseph', 'MICHEL', 'M', None, ('1827', ''), '', 'SAL29', ''),
  (960367, 960087, False, 'Marie', 'MICHEL', 'F', None, ('1841', ''), '', 'SAL29', ''),
  (960368, 960088, False, 'Félix Auguste', 'MICHEL', 'M', ('26 DEC 1848', 'Rosselange'), ('17 JAN 1919', 'Rombas'), 'Forgeron', 'SAL32 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
- (960369, 960088, False, 'Catherine Félicie', 'MICHEL', 'F', ('2 AUG 1851', 'Rosselange'), ('11 DEC 1890', 'Rosselange'), '', 'SAL35 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
+ (960369, 960088, False, 'Catherine Félicie', 'MICHEL', 'F', ('2 AUG 1851', 'Rosselange'), ('11 DEC 1890', 'Rosselange'), '', 'SAL35 SAL28 PLG5', 'L’acte n° 35 la dit née à Rosselange, célibataire, fille de feu Jacques Charles Michel et de Gertrude Pieper, encore en vie. Son frère Louis Michel déclare le 12 décembre 1890 le décès de la veille à 18 h. Elle avait 39 ans.'),
  (960370, 960088, False, 'Caroline Louise', 'MICHEL', 'F', ('19 NOV 1853', 'Rosselange'), ('16 NOV 1919', 'Rosselange'), '', 'SAL36 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
  (960371, 960088, False, 'Hyacinthe', 'MICHEL', 'M', ('1855', ''), ('1861', ''), '', 'SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
  (960372, 960088, False, 'Louis Charles', 'MICHEL', 'M', ('29 NOV 1857', 'Rosselange'), ('22 NOV 1915', 'Rosselange'), '', 'SAL37 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),

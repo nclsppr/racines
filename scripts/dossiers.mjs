@@ -11,6 +11,17 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
   '({data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf})'
 ].join('\n'),{innerWidth:1000,document:{querySelector:()=>({}),querySelectorAll:()=>[]}});
 const {people,sources,letters}=data;
+// Les deux dates de Joachim restent visibles, les homonymes de Rheinsberg restent hors de l’arbre.
+assert.equal(people[32].birth,'1793');
+assert.match(people[32].note,/6 janvier 1793.*6 juin/);
+assert.match(letters[9],/24139\/1 und 24138/);
+for (const [anchor,ref] of Object.entries({joachimpieper:'PLJ5',baptemelenzen:'PLZ3',christianpieper:'PLZ12',
+    rheinsberg:'PLR2',pieperrheinsberg:'PLR7',livrespieper:'CGPM54',gertrudepieper:'PLG4',catherinefelicie:'PLG5'})){
+  const [key,index]=passagesDirects[anchor];
+  assert.equal(key,'sarrelouis');
+  assert(dossiers[key].sections[index][2].includes(ref),anchor);
+  assert(dossiers[key].paths.some(([,rows])=>rows.some(([i])=>i===index)),anchor);
+}
 const numbers = new Set(requests.map(r=>r[0]));
 assert.equal(numbers.size, requests.length);
 assert.equal(numbers.size, letters.length);

@@ -77,6 +77,13 @@ Les [trente dossiers](archives/Familles.md) regroupent les photographies, les m�
 
 ## Pistes de recherche
 
+### Les Pieper, de Lenzen à Rosselange
+
+Deux actes de 1890 nomment Gertrude Pieper à Rosselange. [Son mari meurt en avril](https://racines.pieper.fr/#gertrudepieper) et [sa fille Catherine Félicie en décembre](https://racines.pieper.fr/#catherinefelicie). La filiation de Joachim reste à vérifier dans les registres de Sarrelouis et de Lenzen.
+
+- [Les deux dates de Joachim](https://racines.pieper.fr/#joachimpieper) · [Le baptême à rechercher](https://racines.pieper.fr/#baptemelenzen) · [Christian Pieper](https://racines.pieper.fr/#christianpieper)
+- [Les films de Rheinsberg](https://racines.pieper.fr/#rheinsberg) · [Trois homonymes](https://racines.pieper.fr/#pieperrheinsberg) · [Les ouvrages de Metz](https://racines.pieper.fr/#livrespieper) · [Journal de recherche](archives/Pieper-Lenzen.md)
+
 ### De Schwarzenholz à Sainte-Marie-aux-Chênes
 
 Le [mariage du 16 juin 1934 à Paris](https://racines.pieper.fr/#annemohrparis) identifie la mère d’Anne Barbe Mohr. Son lien avec Margareta, mariée en 1904 à Sainte-Marie-aux-Chênes, reste à établir. Pour [Jakob Mohr et Anna Weis](https://racines.pieper.fr/#livremohr), le renvoi au foyer 1405 du livre de Bernd Gauer vient du relevé de Rainer Falk. Les deux tomes sont répertoriés à la cote F4 du Cercle généalogique du Pays messin.
@@ -123,7 +130,7 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 3870 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 3912 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 2823 personnes, dont 1350 fiches dans l’ascendance et 1473 proches, réparties sur 1139 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
