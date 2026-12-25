@@ -200,7 +200,7 @@ h1{font-size:clamp(46px,6.3vw,104px);line-height:.88;letter-spacing:0;max-width:
 .halves{display:flex;flex-wrap:wrap;gap:8px 24px}.halves label{display:inline-flex;align-items:center;gap:9px;min-height:28px;font-size:14px;font-weight:500;color:var(--ink);cursor:pointer}.halves span,.way h3 span{color:var(--muted);font-weight:400}
 #legend span,#legend label{display:flex;align-items:center;gap:8px}
 #legend label{margin-left:auto;cursor:pointer}
-.sw{width:14px;height:14px;border-radius:2px;background:#132638;border:1px solid #47698a}
+.sw{width:14px;height:14px;border-radius:2px;background:#132638;border:1px solid #47698a}.sign{width:18px;height:18px}
 .sw.striped{background:repeating-linear-gradient(-55deg,#5f9ed0,#5f9ed0 3px,#2c5474 3px,#2c5474 5px)}
 .switch{appearance:none;width:34px;height:20px;border-radius:20px;background:#3a546c;padding:3px;margin:0;cursor:pointer}
 .switch:after{content:'';display:block;width:14px;height:14px;border-radius:50%;background:#fff;transition:transform .18s}
