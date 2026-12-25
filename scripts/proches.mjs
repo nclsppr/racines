@@ -246,6 +246,19 @@ assert.equal(P[6].mother,13);
 assert(P[6].sources.includes('FAMR1') && P[13].sources.includes('FAMR1'));
 assert(!P[26].father && !P[26].mother);
 assert(roseLineage().includes('Parents probables'));
+assert.equal((kinzigGenerations().match(/<summary>/g)||[]).length,2);
+assert(!kinzigGenerations().includes('data-id='));
+assert(kinzigGenerations().includes('Viktoria Geppert'));
+assert(kinzigGenerations().includes('Parents probables de Maria Anna'));
+for (const [,n] of kinzigGenerations().matchAll(/data-section="([0-9]+)"/g)) {
+  assert(dossiers.parentsrose.sections[n]?.[2].length>0);
+}
+for(const [alias,ref] of Object.entries({remariageanton:'RWG30',decesanton:'RWG34',barbarabruderle:'RWG38',
+    deceskranz:'AWZ31',registresbade:'BXF1',mohr1931:'EPI20',mineuremile:'HBL3',minesbriey:'EPI2',recensementbriey:'EPI4'})) {
+  const [book,n]=passagesDirects[alias];
+  assert(dossiers[book].sections[n][2].includes(ref));
+  assert(dossiers[book].paths.some(([,rows])=>rows.some(([i])=>i===n)));
+}
 assert(walterTable().includes(S.WUS1.url));
 assert(berghaupten.includes('Maria Anna Zopf'));
 assert(dossiers.parentsrose.sections[passagesDirects.mariaannazopf[1]][2].includes('AWZ4'));

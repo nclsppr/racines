@@ -771,8 +771,11 @@
 2 CONC édaillées de bronze de la Famille française, avec six enfants. Le décret est daté du 28 juillet 1938. Le décès de Gilbert Charles Émile à Creutzwald en mars 1935 précède de dix-sept mois la naissance de Lucien. Il faut écarte
 2 CONC r cette identification du père dans l’arbre Thisse. Jean Leydinger et Marguerite Mohr sont les parents probables d’Émile. Le relevé du mariage de 1928 et les deux tables décennales concordent. L’acte n° 50 doit encore confirme
 2 CONC r leur identité. Les sept enfants de Marguerite sont dénombrés en 1949. Six sont connus par leur prénom dans les relevés. Le septième reste à identifier. Deux naissances de Merlebach citent Émile comme père. Le journal de janvie
-2 CONC r 1932 nomme Émile René et celui du 4 novembre 1937 Hildegarde Émilie. Le second précise son métier, Bergmann, mineur. Les deux annonces ne donnent pas le nom de la mère. À Forbach en 2015, les recherches au nom d’Émile et de R
-2 CONC ose comme parents concordent avec le décès d’Irène, née en 1926.
+2 CONC r 1932 nomme Émile René et celui du 4 novembre 1937 Hildegarde Émilie. Le second précise son métier, Bergmann, mineur. Un dossier de personnel à Saint-Avold pourrait donner son lieu de naissance et ses parents. Son employeur rest
+2 CONC e à identifier. Les deux annonces ne donnent pas le nom de la mère. À Forbach en 2015, les recherches au nom d’Émile et de Rose comme parents concordent avec le décès d’Irène, née en 1926.
+1 SOUR @SHBL3@
+1 SOUR @SHBL1@
+1 SOUR @SHBL2@
 1 SOUR @SIRF1@
 1 SOUR @SIRF2@
 1 SOUR @SFI1@
@@ -1454,7 +1457,10 @@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Père probable d’Émile. Son père déclare la naissance de Johann à sept heures du matin et signe Leidinger. Au mariage de 1904, Jean signe avec un y. Son matricule 538 le décrit blond aux yeux bleus, mesurant 1,67 m. Un fils Johan
 2 CONC n naît en août 1904. Au mariage il habite déjà Sainte-Marie-aux-Chênes, comme Margareta. Le 20 juin se lit en marge de la naissance de Johann. Le relevé de Mickael Vogt donne l’année 1957 et situe la mort dans l’actuelle Freym
-2 CONC ing-Merlebach. Pour retrouver son employeur, on peut chercher les deux orthographes dans les registres de paie des mines de fer et les registres de secours. Les inventaires ne le citent pas personnellement.
+2 CONC ing-Merlebach. Pour retrouver son employeur, on peut chercher les deux orthographes dans les registres de paie des mines de fer et les registres de secours. Les inventaires ne le citent pas personnellement. Un index du Journal officie
+2 CONC l de 1931 associe Jean Leidinger et Marguerite Mohr. On ignore encore le motif de cette publication et s’il s’agit des époux de Sainte-Marie-aux-Chênes.
+1 SOUR @SEPI19@
+1 SOUR @SEPI20@
 1 SOUR @SJFB5@
 1 SOUR @SJFB1@
 1 SOUR @SJFB2@
@@ -1506,7 +1512,10 @@
 1 NOTE Mère probable d’Émile. Domestique à Sainte-Marie-aux-Chênes, elle signe « Margareta Leydinger geb. Mohr » en janvier 1904. Ses parents sont à Pflugscheid. Le couple déclare son fils Johann en août. Les mots allemands « neun u
 2 CONC nd zwanzig » dans le mariage indiquent le 29 septembre et diffèrent du 21 proposé par Mickael Vogt. En 1949, le Journal officiel mentionne à Freyming Marguerite Mohr sous le nom de Leidinger, avec sept enfants, parmi les médaillée
 2 CONC s de bronze. Le fonds 1675 W des Archives de la Moselle couvre cette année. La présence d’un dossier à son nom reste à vérifier. Le mariage d’Anne Barbe Mohr à Paris en 1934 situe sa mère Anne à Sainte-Marie-aux-Chênes. La p
-2 CONC arenté de cette Anne avec Marguerite reste à vérifier.
+2 CONC arenté de cette Anne avec Marguerite reste à vérifier. Un index du Journal officiel de 1931 associe Jean Leidinger et Marguerite Mohr. On ignore encore le motif de cette publication et s’il s’agit des époux de Sainte-Marie-aux-Ch
+2 CONC ênes.
+1 SOUR @SEPI19@
+1 SOUR @SEPI20@
 1 SOUR @SJO9@
 1 SOUR @SLF11@
 1 SOUR @SLF14A@
@@ -62332,6 +62341,8 @@
 1 SOUR @SFI18@
 1 SOUR @SFI19@
 1 SOUR @SFI20@
+1 SOUR @SEPI19@
+1 SOUR @SEPI20@
 1 SOUR @SJFB5@
 1 SOUR @SJFB1@
 1 SOUR @SJFB2@
@@ -82957,4 +82968,100 @@
 0 @SRWG29@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1627, Gengenbach, table des décès de 1813 · Späth, Felix, renvoi à la page 16
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-71
+0 @SRWG30@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, mariages de 1851, p. 55, n° 6 · Anton Walter, veuf de Barbara Brüderle, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-282
+0 @SRWG31@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table des mariages de 1851 · Walter Anton, n° 6, renvoi à la page 55
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-283
+0 @SRWG32@ SOUR
+1 TITL Filae • Bade, mariage d’Anton Walter et Magdalena Haberer en 1851
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Anton&pln=Haberer&pfn=Magdalena&sy=1851&ey=1851&yf=5
+0 @SRWG33@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • LEO-BW, Ortslexikon n° 10430, Heiligenreute, hameau de Berghaupten au-dessus de Bottenbach
+1 NOTE https://www.leo-bw.de/en/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/10430/Heiligenreute%2B%2BBerghaupten%2BOG
+0 @SRWG34@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, décès de 1859, p. 466, n° 3 · Anton Walter, en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-107
+0 @SRWG35@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des décès de 1859 · Walter Anton, renvoi à la page 466
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-113
+0 @SRWG36@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1 n° 2499, partages et successions de Berghaupten · dossier au nom d’Anton Walter, 1859
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-462902
+0 @SRWG37@ SOUR
+1 TITL Filae • Bade, décès de 1859 d’Anton Walter avec les noms de Joseph Walter, Viktoria Geppert et Magdalena Haberer
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Anton&pln=Haberer&pfn=Magdalena&sy=1859&ey=1859&fln=Walter&ffn=Joseph&mln=Geppert&mfn=Viktoria&yf=5
+0 @SRWG38@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, décès de 1849, p. 363, n° 13 · Barbara Brüderle, épouse d’Anton Walter, en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-239
+0 @SRWG39@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table des décès de 1849 · ligne 6 à la lettre B, renvoi au n° 12
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-243
+0 @SRWG40@ SOUR
+1 TITL Filae • Bade, décès de Barbara Brüderle en 1849 avec le nom de son époux Anton Walter, âge correspondant à une naissance vers 1802
+1 NOTE https://www.filae.com/search?ln=Br%C3%BCderle&fn=Barbara&pln=Walter&pfn=Anton&sy=1849&ey=1849&yf=5
+0 @SAWZ31@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, 30 mai 1831, décès n° 12 de Katharina Kranz, à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-108
+0 @SAWZ32@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table des décès de 1831, Kranz Katharina, n° 12 en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-109
+0 @SEPI1@ SOUR
+1 TITL AD Meurthe-et-Moselle • État civil du greffe, Auboué, 2 E 28 6 et 2 E 28 TD 2, p. 18
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/2_E_greffe.pdf#page=18
+0 @SEPI2@ SOUR
+1 TITL AD Meurthe-et-Moselle • État civil du greffe, Homécourt, 2 E 261 6 et 2 E 261 TD 2, p. 161–162
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/2_E_greffe.pdf#page=161
+0 @SEPI3@ SOUR
+1 TITL AD Meurthe-et-Moselle • État civil du greffe, Jœuf, 2 E 278 8 et 2 E 278 TD 2, p. 172–173
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/2_E_greffe.pdf#page=172
+0 @SEPI4@ SOUR
+1 TITL AD Meurthe-et-Moselle • Inventaire des listes nominatives de la préfecture, 6 M 33/28, 6 M 33/261-1 et 6 M 33/278-1
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/06_M_33_export.pdf
+0 @SEPI5@ SOUR
+1 TITL AD Meurthe-et-Moselle • État des recensements conservés dans les fonds de la préfecture et des communes, Auboué, Homécourt et Joeuf
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Fichier/Archives_En_Ligne/Recensementpop_pref-communes_etat_AD54.pdf
+0 @SEPI6@ SOUR
+1 TITL Filae • Leydinger en Meurthe-et-Moselle en 1911
+1 NOTE https://www.filae.com/search?ln=Leydinger&sy=1911&ey=1911&yf=5&lon=6.1566&lat=48.65082&gid=2994111&fc=ADM2&di=2994111&ri=11071622&pn=Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=3
+0 @SEPI7@ SOUR
+1 TITL Filae • Leidinger en Meurthe-et-Moselle en 1911
+1 NOTE https://www.filae.com/search?ln=Leidinger&sy=1911&ey=1911&yf=5&lon=6.1566&lat=48.65082&gid=2994111&fc=ADM2&di=2994111&ri=11071622&pn=Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=3
+0 @SEPI8@ SOUR
+1 TITL Filae • Ledinger en Meurthe-et-Moselle en 1911
+1 NOTE https://www.filae.com/search?ln=Ledinger&sy=1911&ey=1911&yf=5&lon=6.1566&lat=48.65082&gid=2994111&fc=ADM2&di=2994111&ri=11071622&pn=Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=3
+0 @SEPI28@ SOUR
+1 TITL Filae • Leydinger aux environs d’Homécourt en 1911, dont Louis Leydinger en Moselle
+1 NOTE https://www.filae.com/search?ln=Leydinger&sy=1911&ey=1911&yf=5&lon=5.99242&lat=49.22071&gid=3013195&fc=PPL&di=2994111&ri=11071622&pn=Hom%C3%A9court%2C+Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=2
+0 @SEPI19@ SOUR
+1 TITL Filae • Jean Leidinger et Marguerite Mohr, Journal officiel, Lois et décrets, année 1931
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Jean&pln=Mohr&pfn=Marguerite&yf=5&sy=1931&ey=1931
+0 @SEPI20@ SOUR
+1 TITL Filae • Marguerite Mohr et Jean Leidinger, Journal officiel, Lois et décrets, année 1931
+1 NOTE https://www.filae.com/search?ln=Mohr&fn=Marguerite&pln=Leidinger&pfn=Jean&yf=5&sy=1931&ey=1931
+0 @SEPI12@ SOUR
+1 TITL Filae • Marguerite Mohr en Meurthe-et-Moselle en 1911, une femme née en 1868
+1 NOTE https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1911&ey=1911&yf=5&lon=6.1566&lat=48.65082&gid=2994111&fc=ADM2&di=2994111&ri=11071622&pn=Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=3
+0 @SEPI21@ SOUR
+1 TITL Filae • Marguerite Leidinger, nom du conjoint Mohr, Journal officiel, Lois et décrets, année 1930
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Marguerite&pln=Mohr&yf=5&sy=1930&ey=1930
+0 @SBXF1@ SOUR
+1 TITL Hermann Franz • Die Kirchenbücher in Baden, 3ᵉ édition, Karlsruhe, 1957, p. 63, Berghaupten, registres de 1736 et rattachement à Zunsweier
+1 NOTE https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil1_Seite1-67.pdf#page=76
+0 @SBXF2@ SOUR
+1 TITL Hermann Franz • Die Kirchenbücher in Baden, 3ᵉ édition, Karlsruhe, 1957, p. 109, Gengenbach et ses villages, dont Reichenbach
+1 NOTE https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil2_Seite68-147.pdf#page=42
+0 @SBXF3@ SOUR
+1 TITL Hermann Franz • Die Kirchenbücher in Baden, 3ᵉ édition, Karlsruhe, 1957, p. 278, Zunsweier, registres et familles à partir de 1736
+1 NOTE https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil4_Seite228-296.pdf#page=51
+0 @SBXF4@ SOUR
+1 TITL Archives de l’archevêché de Fribourg • Microfilms des originaux paroissiaux, période couverte et accès à la salle de lecture
+1 NOTE https://www.ebfr.de/erzdioezese-freiburg/erzbischoefliches-ordinariat/stabsstelle-archive-bibliotheken-schriftgutverwaltung/erzb-archiv/familienforschung/
+0 @SBXF5@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • Les doubles des registres paroissiaux du pays de Bade à partir de 1810
+1 NOTE https://www.landesarchiv-bw.de/de/recherche/rechercheratgeber/59009
+0 @SBXF6@ SOUR
+1 TITL LEO-BW • Berghaupten, notice historique sur le village et l’église Saint-Georges en 1736
+1 NOTE https://www.leo-bw.de/en/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/10428/Berghaupten%2BOG
 0 TRLR

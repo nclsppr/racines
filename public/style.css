@@ -440,6 +440,17 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .rose-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
 .rose-pair button,.rose-cousins button{display:block;width:100%;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--link);font-size:15px;line-height:1.28;padding:10px 4px;min-height:44px;text-decoration:underline;text-underline-offset:3px}
 .rose-pair small{margin:4px 0 0}
+.rose-trails .kinzig-line{background:var(--field);border:1px solid var(--line);border-radius:7px;text-align:left;overflow-wrap:anywhere}
+.kinzig-line summary{padding:12px 14px;min-height:44px;font:600 19px/1.2 var(--big)}
+.kinzig-line[open] summary{border-bottom:1px solid var(--line)}
+.kinzig-line button{display:block;width:100%;text-align:left;color:var(--link);font-size:15px;line-height:1.26;font-weight:600;min-height:44px;padding:10px 12px}
+.kinzig-line button:hover,.kinzig-line summary:hover{background:var(--raised)}
+.kinzig-line button small{margin:3px 0 0;font-size:14px}
+.kinzig-path{margin:0 10px 12px 16px;padding-left:9px;border-left:2px solid var(--line)}
+.kinzig-path>button{background:var(--raised);border-radius:4px}
+.kinzig-path>div{margin:4px 0 0 12px;border-left:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+.kinzig-path>div button{position:relative}
+.kinzig-path>div button:before{content:'';position:absolute;top:19px;left:0;width:8px;border-top:1px solid var(--line)}
 .rose-cousins .local-branches>div>div{display:grid;gap:6px}
 .rose-acts{border-collapse:collapse;width:100%;margin:12px 0;font-size:clamp(13px,3.8vw,15px);text-align:left;overflow-wrap:anywhere}
 .rose-acts th,.rose-acts td{border-bottom:1px solid var(--line);vertical-align:middle;padding:8px 3px}

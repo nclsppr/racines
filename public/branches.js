@@ -692,8 +692,8 @@ dossiers.originesleydinger={
  ids:[6,12,13,24,25,26,27,3,48,49,50,51,102,103,204,205,206,207,412,413,415,410,411,822,823,824,825,830,831,1646,1647,1648,1649,3296,3297,414,820,821,6594,6595,13188,13189,13190,13191,26376,26378,26379,52756,26380,26381,26382,3298,3299,6598,1650,1651,3300,3301,3302,3303,6604,6605,6606,6607,826,827,1652,1653,1654,1655,3304,3305,3306,3307,3308,3309,3310,1644,1645,3288,3289,3290,3291,3292,3293,3294,3295,6580,6581,13162,13163,26324,26325,26326,26327,52652,52653,105304,22080,22081,44162,96,97,98,99,196,197,198,199,392,393,394,395,396,397,398,399,784,192,193,194,195,386,387,384,385,1540,1541,1542,1543,3084,3085,768,769,770,771,1536,1537,1538,1539,3072,3073,3074,3075,774,775,1548,1549,1550,1551,388,389,776,777,778,779,1552,1553,1554,1555,1556,1557,1558,1559,3104,3105,3106,3107,3114,3115,3116,3117,6212,6213,6232,6233,390,391,780,781,782,783,1564,1565,3130,3131,6168,6169,772,773],side:'mother',research:true,letters:[12,31,17,1,2,16,10,33,34,35,43],
  paths:[['Le foyer de Lucien',[[0,'Merlebach · 1936'],[8,'Le frère de Lucien en 1962'],[1,'Parents de Lucien'],[17,'Les parents probables d’Émile'],[40,'Les sept enfants de Marguerite'],[7,'Les prénoms dans les tables'],[18,'Le contrôle des deux communes'],[15,'Naissance d’Émile Pierre à retrouver']]],
         ['Les enfants de Jean et Marguerite',[[59,'Les deux Anne'],[60,'Le prénom de Johann']]],
-        ['La naissance d’Émile à retrouver',[[61,'Roncourt et Metz'],[62,'Les villages voisins'],[63,'De Briey à Homécourt'],[64,'Deux Emil en Sarre'],[108,'Cinq tables de 1907'],[107,'Helene, née Walter']]],
-        ["Les recherches sur Jean et Marguerite", [[50, "Le dossier de la médaille"], [51, "Les registres des mineurs"], [56, "Les naissances du bassin minier"], [57, "Après le mariage de 1928"], [58, "La date de Karl Jakob"]]],
+        ['La naissance d’Émile à retrouver',[[61,'Roncourt et Metz'],[62,'Les villages voisins'],[63,'De Briey à Homécourt'],[109,'Les tables de 1907'],[110,'Le recensement de 1911'],[64,'Deux Emil en Sarre'],[108,'Cinq tables de 1907'],[107,'Helene, née Walter']]],
+        ["Les recherches sur Jean et Marguerite", [[111, "Le Journal officiel de 1931"], [50, "Le dossier de la médaille"], [51, "Les registres des mineurs"], [112, "Émile, mineur en 1937"], [56, "Les naissances du bassin minier"], [57, "Après le mariage de 1928"], [58, "La date de Karl Jakob"]]],
         ["Les familles de Stiring et de Falck", [[52, "Le remariage de Marguerite"], [53, "Deux décès à comparer"], [54, "Les parents d’Élisabeth"], [55, "La seconde épouse de Pierre"], [66, "Le double décès de 1801"], [67, "Le deuil et la noce de 1818"], [68, "Les cousines Gaudron"], [69, "La dispense de 1742"], [70, "Le mariage de 1774"]]],
         ['Autour de Rose Walter',[[10,'La médaille de Rose'],[11,'Sœur probable de Lucien'],[14,'La famille d’Irène'],[12,'Sœur et mère possibles de Rose'],[13,'Désaccord sur le prénom du père']]],
         ['Les charpentiers de Falck · lien probable avec Émile',[[2,'Sainte-Marie-aux-Chênes · 1904'],[3,'Parents de Johann'],[4,'Parents du marié de 1904'],[5,'Parents de Pierre, né en 1848'],[46,'La naissance de Marguerite'],[47,'Deux fratries à Falck'],[6,'Parents de Pierre, né en 1819'],[9,'Parents du charpentier de Falck'],[16,'Téterchen · 1787 et 1792']]],
@@ -817,7 +817,11 @@ dossiers.originesleydinger={
  ["Treize naissances sous deux noms", "Le 27 novembre 1883, à Schwarzenholz, Barbara Weis aurait épousé le mineur Peter Maas. Deux enfants les précèdent, Barbara en 1881 et Mathias en janvier 1883. Falk écrit que Peter les a légitimés. Il appelle pourtant la fille Maas et le garçon Weiss. Parmi les treize enfants qu’il rattache au foyer 1223 de Gauer, deux Maria et deux Georg demandent aussi de regarder les dates. La première Maria meurt en 1886, la seconde en 1916. Le premier Georg meurt en 1897 et le second naît en 1900. Les actes de Schwarzenholz, de Sprengen et de Püttlingen permettraient de vérifier les noms au fil des déménagements.", ["TWZ966022", "TWZ966030", "TWZ966035", "TWZ966036", "TWZ966038", "TWZ966042", "TWZ966044", "TWZ966046"]],
  ["Antonie ou Antonia de Petite-Rosselle", "Selon Rainer Falk, Heinrich Weis épouse Antonie Bartosch le 15 juin 1886 à Altenkessel. Il meurt le 15 janvier 1887. L’index de Püttlingen et d’Altenkessel mentionne une Antonia Bartosch née, elle aussi, à Petite-Rosselle en 1868. Son mari en 1889 est Johann Alt, qui avait épousé Elisabeth Raubuch en 1883. Pour savoir si les deux notices parlent de la même femme, il faut rechercher dans l’acte de 1889 la mention d’un veuvage et les noms des parents de la mariée. Le second couple reste donc en note.", ["TWZ966023", "TWZ966031", "TWZP60", "TWZP7"]],
  ["À Sarrebruck, une autre famille Leidinger et Walter", "Dans la table des décès de Sarrebruck, une femme porte les deux noms recherchés. Le n° 1516 de 1955 est celui d’Helene Elise Martha Leidinger, née Walter. Aucun de ses prénoms ne correspond à Rose. Sur cette même page, le seul Peter est inscrit sous les prénoms Peter Adolf. Ni Emil ni Émile n’apparaît parmi ces Leidinger. Cette table couvre le centre de Sarrebruck de 1941 à 1980. Les communes voisines ont leurs propres registres.", ["EML16", "SAW9", "LY1", "LY2"]],
- ["Quelle naissance en Sarre en 1907 ?", "À Altenkessel, le n° 6 de 1907 porte le nom de Leidinger. Le prénom est Margareta. À Brebach, les Leidinger inscrits entre 1901 et 1910 se prénomment August Jakob et Maria Gertraud. Les tables de cette période à Dudweiler, Ensheim et Gersweiler ne livrent pas non plus d’Emil Peter. Ces cinq tables ne couvrent ni toute la ville de Sarrebruck ni Püttlingen, où Margareta Mohr est née. L’année 1907 n’est encore qu’une hypothèse pour Émile.", ["EML17", "EML18", "EML19", "EML20", "EML21", "SAW9", "LY23", "LY20", "LY22"]]
+ ["Quelle naissance en Sarre en 1907 ?", "À Altenkessel, le n° 6 de 1907 porte le nom de Leidinger. Le prénom est Margareta. À Brebach, les Leidinger inscrits entre 1901 et 1910 se prénomment August Jakob et Maria Gertraud. Les tables de cette période à Dudweiler, Ensheim et Gersweiler ne livrent pas non plus d’Emil Peter. Ces cinq tables ne couvrent ni toute la ville de Sarrebruck ni Püttlingen, où Margareta Mohr est née. L’année 1907 n’est encore qu’une hypothèse pour Émile.", ["EML17", "EML18", "EML19", "EML20", "EML21", "SAW9", "LY23", "LY20", "LY22"]],
+ ["Les trois registres de 1907", "Entre la naissance de Karl Jakob en 1906 à Sainte-Marie-aux-Chênes et celle de Franz Adam en 1908 à Roncourt, où trouver Émile ? Ses parents présumés vivaient près de la frontière. Côté français, les registres du greffe couvrent bien 1907. Aux archives de Meurthe-et-Moselle, celui d’Auboué porte la cote 2 E 28 6, celui d’Homécourt 2 E 261 6 et celui de Jœuf 2 E 278 8. Chacun a sa table décennale. Aucun acte de naissance d’Émile n’y a encore été identifié.", ["EPI1", "EPI2", "EPI3", "LY20", "LY22", "LY129", "LY134"]],
+ ["Un recensement cinq ans plus tard", "À Auboué, Homécourt et Jœuf, la série des recensements passe de 1891 à 1911. Il manque donc la liste de 1906, la plus proche de la naissance supposée d’Émile. Pour le recensement de 1911, la recherche dans l’index de Meurthe-et-Moselle ne donne aucun résultat sous les noms de Leydinger, Leidinger ou Ledinger. La Marguerite Mohr qui y apparaît est née en 1868, quinze ans avant celle qui a épousé Jean. En 1911, la table de Sainte-Marie-aux-Chênes, de l’autre côté de la frontière, enregistre la naissance de Ludwig Leydinger.", ["EPI4", "EPI5", "EPI6", "EPI7", "EPI8", "EPI28", "LY20", "LY23", "LY135", "EPI12"]],
+ ["Jean et Marguerite dans l’index de 1931", "Une recherche dans l’index du Journal officiel de 1931 au nom de Jean Leidinger, avec Marguerite Mohr comme épouse, donne deux notices. En inversant les noms, on retrouve Marguerite, qualifiée de conjointe. Ces entrées peuvent renvoyer à la même publication. L’index ne dit ni pourquoi le couple est cité ni où il vivait. Une autre entrée de 1930 concerne une Marguerite Leidinger avec un conjoint Mohr. Les noms sont inversés. On ne peut pas réunir ces notices. En revanche, la liste de 1949 situe à Freyming une mère de sept enfants, Mme Leidinger née Mohr.", ["EPI19", "EPI20", "LY23", "JO9", "JO10", "JO11", "EPI21"]],
+ ["Le dossier du mineur Émile", "En novembre 1937, le Metzer freies Journal annonce la naissance de Hildegard Émilie à Merlebach. À côté du nom de son père Émile Leydinger, on lit « Bergmann », mineur. À Saint-Avold, le centre des archives industrielles conserve des dossiers de mineurs de charbon nés avant 1943. Certaines fiches comportent une photographie, le lieu de naissance et les noms des parents, de l’épouse et des enfants. Le nom de Rose Walter permettrait de reconnaître son mari parmi les homonymes. On ignore encore quelle compagnie employait Émile.", ["LMP5", "HBL1", "HBL2", "LY1", "LY2", "JO3", "HBL3"]]
  ]};
 
 dossiers.bonhomme={
@@ -1159,7 +1163,8 @@ dossiers.parentsrose={
   ['De la table des décès au mariage de Rose',[[17,'Anne Walter et Anne Wussler'],[18,'Les parents de Rose'],[19,'Louise, née en 1905'],[20,'Les naissances de Merlebach'],[21,'Une inscription de 1920']]],
   ['Du pays de Bade à la Moselle',[[22,'Les quatre recherches autour de Berghaupten'],[57,'Döttelbach et Mitteltal'],[53,'Vérifier le lieu'],[23,'La mine dans la vallée de la Kinzig']]],
   ['Une famille Wüssler à Berghaupten',[[33,'Anna en 1882'],[34,'Les parents et grands-parents'],[35,'Les autres enfants'],[36,'Bruder et Brüderle'],[54,'Maria Anna Zopf'],[64,'Deux épouses aux mêmes prénoms'],[65,'Les parents de la mariée'],[66,'Les parents de Carl'],[67,'Le frère aîné possible'],[55,'La succession de Karl']]],
-  ['Les parrains et marraines de Berghaupten',[[70,'Karl et Karolina'],[71,'Josef, parrain en 1841'],[72,'La piste Kranz'],[73,'La marraine de Theresia']]],
+  ['Les parrains et marraines de Berghaupten',[[70,'Karl et Karolina'],[71,'Josef, parrain en 1841'],[72,'La piste Kranz'],[73,'La marraine de Theresia'],[77,'Le décès de Katharina en 1831']]],
+  ['Les Walter à Heiligenreute',[[76,'Barbara, en 1849'],[74,'Le remariage d’Anton'],[75,'Sept semaines avant les noces'],[78,'Les registres avant 1810']]],
   ['Les homonymes de Berghaupten',[[31,'Georg et son parrain en 1869'],[48,'Deux actes n° 18'],[32,'Les mariages des sœurs Späth']]],
   ['Les cousins de Berghaupten',[[50,'Franziska en 1863'],[51,'Sebastian en novembre'],[52,'Le filleul de Theresia'],[49,'Le petit Magnus'],[60,'La mine de Hesselbach']]],
   ['Deux mariages le même matin',[[42,'Les frères Walter en 1821'],[43,'Les deux sœurs Brüderle']]],
@@ -1245,7 +1250,12 @@ dossiers.parentsrose={
  ["Un petit Karl, puis Karolina", "Le 28 juillet 1835 à Berghaupten, Karl Brüderle et Maria Anna Zapf donnent à un garçon le prénom du père. À son baptême, le lendemain, le registre nomme deux témoins célibataires, Josef Brüderle et Franziska Zapf. Le petit Karl meurt le 6 mars 1836. En 1837, le 11 avril au soir, les mêmes parents ont une fille, Karolina. On retrouve les deux témoins au baptême du 12 avril. Franziska est désormais désignée par le nom de son mari, Andreas, journalier à Ohlsbach.", ["AWZ19", "AWZ20", "AWZ21", "AWZ22"]],
  ["Les noms que le prêtre ajoute au baptême de Franz Carl", "Le 17 février 1841, le prêtre baptise Franz Carl, né la veille. Il précise cette fois que le parrain, Josef Brüderle, célibataire, est le fils du défunt Josef Brüderle et de Maria Anna Zapf. Ces noms concordent avec ceux du premier mariage de Carl et avec l’extrait de décès de Gengenbach en 1863. La marraine, Franziska Zapf, est mariée à un journalier d’Ohlsbach. En juillet 1848, la même mention accompagne son nom au baptême de Maria Theresia.", ["AWZ3", "AWZ7", "AWZ17", "AWZ18", "AWZ21", "BAW16"]],
  ["Un autre fils de Josef Zapf et de Katharina Kranz", "Le 17 mars 1827, à Berghaupten, un Josef Zapf meurt à neuf heures du matin. Le curé l’inscrit sous le n° 12 comme fils du journalier Josef Zapf et de Katharina Kranz. Ces mêmes prénoms et noms figurent dans les baptêmes de Bernardus en 1810 et de Magdalena en 1815. Le nom de la mère au mariage de Maria Anna en 1832 s’éclaire à la lumière de ces trois actes.", ["AWZ23", "AWZ24", "AWZ13", "AWZ14", "AWZ1"]],
- ["Le mariage de Franziska, marraine de Theresia", "Au baptême de Maria Theresia en 1848, la marraine Franziska Zapf est désignée comme l’épouse d’Andreas Wüßler, journalier à Ohlsbach. Leur mariage figure dans le registre de Gengenbach. Le 2 mai 1836, à dix heures du matin, Andreas, 27 ans, d’Ohlsbach, épouse Franziska, 26 ans, de Berghaupten. Elle est fille de Joseph Zapf, bourgeois de Berghaupten, et de Katharina Kranz. Dix mois avant ces noces, une Franziska Zapf encore célibataire avait assisté au baptême du petit Karl. Le nom de ses parents et sa présence à plusieurs baptêmes font d’elle une sœur très probable de Maria Anna, la mère de Theresia. Cet Andreas d’Ohlsbach, fils de Michael, se distingue de l’Andreas Wüßler de Schwärzenbach qui épouse Maria Anna Armbruster en 1831.", ["AWZ29", "AWZ30", "AWZ1", "AWZ19", "AWZ21", "AWZ3", "BAW16", "BGE4"]]
+ ["Le mariage de Franziska, marraine de Theresia", "Au baptême de Maria Theresia en 1848, la marraine Franziska Zapf est désignée comme l’épouse d’Andreas Wüßler, journalier à Ohlsbach. Leur mariage figure dans le registre de Gengenbach. Le 2 mai 1836, à dix heures du matin, Andreas, 27 ans, d’Ohlsbach, épouse Franziska, 26 ans, de Berghaupten. Elle est fille de Joseph Zapf, bourgeois de Berghaupten, et de Katharina Kranz. Dix mois avant ces noces, une Franziska Zapf encore célibataire avait assisté au baptême du petit Karl. Le nom de ses parents et sa présence à plusieurs baptêmes font d’elle une sœur très probable de Maria Anna, la mère de Theresia. Cet Andreas d’Ohlsbach, fils de Michael, se distingue de l’Andreas Wüßler de Schwärzenbach qui épouse Maria Anna Armbruster en 1831.", ["AWZ29", "AWZ30", "AWZ1", "AWZ19", "AWZ21", "AWZ3", "BAW16", "BGE4"]],
+ ["Anton Walter, journalier à Heiligenreute", "Le 11 décembre 1851 à huit heures du matin, Anton Walter épouse Magdalena Haberer à Berghaupten. Il travaille à la journée à Heiligenreute, un hameau au-dessus de Bottenbach. Le curé l’appelle « veuf de Barbara Brüderle » et donne sa date de naissance, le 31 janvier 1799. D’après cette date, Anton venait d’avoir 22 ans lorsqu’il avait épousé Barbara en 1821. Le premier acte lui en donnait 21. Magdalena est née le 15 avril 1794.", ["RWG30", "RWG31", "RWG32", "RWG33", "BWJ10", "BWJ1", "BGW2"]],
+ ["Sept semaines avant le mariage de Johann", "Le 20 janvier 1859 à six heures du matin, Anton Walter meurt à Berghaupten. Il aurait eu 60 ans onze jours plus tard. Le prêtre cite Joseph Walter et Viktoria Geppert, les parents d’Anton, puis Magdalena Haberer, sa seconde épouse. Le 10 mars, sept semaines jour pour jour après le décès, son fils Johann épouse Theresia Späth dans la même paroisse. Cette fois, le registre associe de nouveau les noms d’Anton Walter et de Barbara Brüderle, les parents du marié, tous deux décédés.", ["RWG34", "RWG35", "RWG36", "RWG37", "RWG30", "BWJ10", "BWJ1", "BGW2"]],
+ ["Barbara Brüderle, à la page 363", "À Berghaupten, le répertoire de 1849 donne deux indications contradictoires. À la lettre B, elle renvoie au n° 12 et à la page 363 sans citer le prénom de Barbara. Sur cette page, le décès de Barbara Brüderle porte le n° 13. Le 4 avril à huit heures du matin, Barbara, épouse du journalier Anton Walter, meurt à 47 ans à Heiligenreute. On l’inhume le 6 avril. Son fils Johann a alors onze ans et sa fille Theresia en a sept.", ["RWG38", "RWG39", "RWG40", "BWJ1", "BWJ3", "RWG30", "RWG33"]],
+ ["Katharina Kranz, née vers 1772", "Le 30 mai 1831 à Berghaupten, Katharina Kranz meurt à 59 ans. Le curé la désigne comme l’épouse de Josef Zapf, journalier. Son âge situe sa naissance vers 1771 ou 1772. Le registre ne nomme ni ses parents ni son lieu de naissance. En juillet 1832, Maria Anna Zopf, qui pourrait être sa fille, épouse le veuf Carl Brüderle. En mai 1836, le mariage de Franziska Zapf à Gengenbach donne de nouveau les noms du couple et indique que Katharina est décédée.", ["AWZ31", "AWZ32", "AWZ1", "AWZ29", "AWZ23"]],
+ ["Où lire le baptême d’Anton en 1799 ?", "La date du 31 janvier 1799 vient du remariage d’Anton, plus de cinquante ans après sa naissance. Les doubles de Berghaupten accessibles en ligne commencent en 1810. Les registres de la paroisse remontent à 1736, selon l’inventaire d’Hermann Franz. Ses notices orientent aussi vers Zunsweier et Gengenbach pour les générations plus anciennes. Une difficulté subsiste à Zunsweier, dont les registres recensés commencent eux aussi en 1736. À Gengenbach, en revanche, l’inventaire signale des baptêmes dès 1587 et des mariages dès 1625. Les microfilms de l’archevêché de Fribourg permettraient de chercher le baptême d’Anton puis, à l’autre bout du siècle, celui d’Anna Wüssler en 1882.", ["RWG30", "BHU12", "BXF1", "BXF2", "BXF3", "BXF4", "BXF5", "BXF6", "BAW2", "BAW12"]]
  ]};
 
 dossiers.riedseltz={
@@ -2084,6 +2094,15 @@ const passagesDirects={
   parrainjosef:['parentsrose',71],
   katharinakranz:['parentsrose',72],
   marrainezapf:['parentsrose',73],
+  remariageanton:['parentsrose',74],
+  decesanton:['parentsrose',75],
+  barbarabruderle:['parentsrose',76],
+  deceskranz:['parentsrose',77],
+  registresbade:['parentsrose',78],
+  minesbriey:['originesleydinger',109],
+  recensementbriey:['originesleydinger',110],
+  mohr1931:['originesleydinger',111],
+  mineuremile:['originesleydinger',112],
   nocesparis:['crouvoisier',8],
   genin:['crouvoisier',9],
   saline:['crouvoisier',10],
@@ -2313,6 +2332,41 @@ function lowerKinzig(kind){
     <figcaption><span>Le lien de cette famille avec Rose Walter reste à établir.</span></figcaption>
   </figure>`;
 }
+// Familles locales étudiées à part. Les boutons ouvrent des relevés et jamais une fiche d’ascendant de Rose.
+function kinzigGenerations(){
+  const family=(name,origin,parents)=>{
+    const link=([title,n,hint])=>`<button data-dossier="parentsrose" data-section="${n}">${e(title)}<small>${e(hint)}</small></button>`;
+    return `<details class="kinzig-line">
+      <summary>${e(name)}</summary>
+      ${link(origin)}
+      ${parents.map(([parent,grandparents])=>`<div class="kinzig-path">
+        ${link(parent)}
+        ${grandparents.map(([couple,ancestors])=>`<div>${link(couple)}${link(ancestors)}</div>`).join('')}
+      </div>`).join('')}
+    </details>`;
+  };
+  return family('Georg Walter · 1869',['Georg et son parrain',31,'Berghaupten, 27 avril 1869'],[
+    [['Son père, Johann Walter',37,'Né le 11 novembre 1837'],[
+      [['Anton Walter',40,'Premier mariage en 1821'],['Joseph Walter et Viktoria Geppert',75,'Parents d’Anton']],
+      [['Barbara Brüderle',76,'Morte en 1849'],['Johannes Brüderle et Ursula Billian',43,'Parents de Barbara']]
+    ]],
+    [['Sa mère, Theresia Späth',39,'Née le 6 août 1841 à Haigerach'],[
+      [['Magnus Späth',61,'Dispense de parenté en 1828'],['Michael Späth et Theresia Suhm',69,'Parents de Magnus']],
+      [['Theresia Suhm',62,'Morte en 1864'],['Michael Suhm et Magdalena',41,'Parents de Theresia']]
+    ]]
+  ])+family('Anna Wüssler · 1882',['Anna Wüssler dans les relevés',33,'Baptême à vérifier à Berghaupten'],[
+    [['Son père selon l’index, Joseph Wüßler',34,'Né le 22 octobre 1841 à Schwärzenbach'],[
+      [['Andreas Wüßler',44,'Cultivateur à Schwärzenbach'],['Benedikt Wüßler et Anna Maria Späth',47,'Parents d’Andreas']],
+      [['Maria Anna Armbruster',45,'Mariée en 1831'],['Johannes Armbruster et Christina',44,'Parents de Maria Anna']]
+    ]],
+    [['Sa mère selon l’index, Theresia Brüderle',54,'Née le 13 juillet 1848'],[
+      [['Carl Brüderle',64,'Veuf en 1832'],['Josef Brüderle et Maria Anna Zapf',66,'Nom de la mère à vérifier']],
+      [['Maria Anna Zopf',65,'Mariée en 1832'],['Josef Zapf et Katharina Kranz',77,'Parents probables de Maria Anna']]
+    ]]
+  ]);
+}
+
+
 function roseLineage(){
   return `<figure class="local-tree metzen rose-family">
     <figcaption><strong>De Lucien à ses grands-parents</strong>
@@ -2326,11 +2380,8 @@ function roseLineage(){
       <button data-id="27">Anne Wussler<small>Acte à vérifier · 1952</small></button>
     </div>
     <a class="rose-proof" href="${e(S.L9.url)}" target="_blank" rel="noopener noreferrer">Lire la filiation de Lucien, extrait A02 ${ic('external')}</a>
-    <div class="rose-trails"><b>Deux pistes en Forêt-Noire</b><small>Les familles de Berghaupten sont étudiées séparément. Le lien avec la Moselle reste à établir.</small>
-      <div class="rose-pair">
-        <button data-dossier="parentsrose" data-section="37">Georg Walter<small>Né en 1869</small></button>
-        <button data-dossier="parentsrose" data-section="33">Anna Wüssler<small>Relevé de 1882</small></button>
-      </div>
+    <div class="rose-trails"><b>Deux pistes en Forêt-Noire</b><small>Déplier quatre générations à Berghaupten. Le lien de ces familles avec Rose reste à établir.</small>
+      ${kinzigGenerations()}
     </div>
   </figure>`;
 }
@@ -2504,6 +2555,18 @@ function dossier(key,section) {
        ${key==='journaux'&&i===54?dossierLink('journaux','La remise des prix de l’année précédente',61):''}
        ${key==='sarre'&&i===37?dossierLink('sarre','Deux hommes prénommés Philippe',118):''}
        ${key==='sarre'&&i===118?dossierLink('sarre','Comparer les deux faire-part',119):''}
+       ${key==='parentsrose'&&i===40?dossierLink('parentsrose','Comment retrouver le décès de Barbara',76):''}
+       ${key==='parentsrose'&&i===76?dossierLink('parentsrose','Le second mariage d’Anton en 1851',74):''}
+       ${key==='parentsrose'&&i===74?dossierLink('parentsrose','Sept semaines avant le mariage de son fils',75)+dossierLink('parentsrose','Les registres du XVIIIᵉ siècle',78):''}
+       ${key==='parentsrose'&&i===75?dossierLink('parentsrose','La famille de Johann et de Theresia',37):''}
+       ${key==='parentsrose'&&i===78?dossierLink('parentsrose','Les deux pistes de Berghaupten',0):''}
+       ${key==='parentsrose'&&[72,73].includes(i)?dossierLink('parentsrose','Le décès de Katharina Kranz',77):''}
+       ${key==='parentsrose'&&i===77?dossierLink('parentsrose','Les deux épouses de Carl Brüderle',64):''}
+       ${key==='originesleydinger'&&i===63?dossierLink('originesleydinger','Les cotes des trois registres du greffe',109):''}
+       ${key==='originesleydinger'&&i===109?dossierLink('originesleydinger','Le recensement de 1911',110):''}
+       ${key==='originesleydinger'&&i===40?dossierLink('originesleydinger','Une mention en 1931',111):''}
+       ${key==='originesleydinger'&&i===111?dossierLink('originesleydinger','La médaille de Marguerite en 1949',50):''}
+       ${key==='originesleydinger'&&[1,51].includes(i)?dossierLink('originesleydinger','Émile, mineur à Merlebach',112):''}
        ${key==='parentsrose'&&i===65?dossierLink('parentsrose','La signature de Josef Brüderle',66):''}
        ${key==='parentsrose'&&i===66?dossierLink('parentsrose','Le décès de Josef à Gengenbach',67):''}
        ${key==='fratries'&&[14,21].includes(i)?dossierLink('fratries','Jean naît trois jours après la mort d’Erich',29):''}
