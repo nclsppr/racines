@@ -74,7 +74,7 @@ Les [trente dossiers](archives/Familles.md) regroupent les photographies, les m�
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 406 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 58 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 414 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 102 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -92,8 +92,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 2103 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1648 personnes, dont 1000 fiches dans l’ascendance et 648 proches, réparties sur 689 familles
+- [Index des 2153 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1707 personnes, dont 1052 fiches dans l’ascendance et 655 proches, réparties sur 716 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

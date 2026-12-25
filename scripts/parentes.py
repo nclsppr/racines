@@ -187,7 +187,7 @@ people.extend([
 relations.extend((960040,i,'Même convoi possible','Même convoi possible',refs) for i,refs in [(960132,'CF69 CF29'),(960133,'CF69 CF29'),(960134,'CF2 CF29')])
 people.extend([
  (960160,None,False,'Jean','DECKER','M',None,None,'Tisserand','LF8','Il habite Falck lorsque sa fille Catherine épouse le charpentier Pierre Leidinger.'),
- (960161,None,False,'Élisabeth','GAUDRON','F',None,('30 OCT 1837',F),'','LF8','Le mariage de sa fille Catherine en 1856 indique sa date de décès. Aucun lien avec Marguerite Gaudron, la première épouse de Pierre, n’est établi.')
+ (960161,194,True,'Élisabeth','GAUDRON','F',('7 DEC 1786',''),('30 OCT 1837',F),'','LF8 FKG30','Le mariage de sa fille Catherine en 1856 indique sa date de décès. Un arbre en ligne en fait la sœur d’Étienne Gaudron. Les deux épouses de Pierre Leidinger seraient alors cousines germaines.')
 ])
 unions.append((960040,960160,960161,None,None,'LF8'))
 # Familles Breyer et Trunzler. Les identifications par rapprochement restent signalées.
@@ -408,3 +408,15 @@ unions.extend([
  (960088,960364,960361,'8 APR 1848','Sarrelouis (Saarlouis)','SAL28 SAL30'),
  (960089,960378,960373,'14 SEP 1885','Rosselange','SAL33'),
 ])
+
+# Falck, les Nessler, les Gaudron et les Engler.
+people.extend([
+ (960383, 96, False, 'Élisabeth', 'LEIDINGER', 'F', ('6 DEC 1817', 'Falck'), ('14 MAR 1832', 'Falck'), '', 'TE12 FK9 FK10 FK11', 'Reconnue par Pierre Kieffer ou Leydinger, puis au mariage de ses parents en 1818. Elle meurt à cinq heures, à 14 ans et 3 mois.'),
+ (960384, 97, False, 'Catherine', 'GAUDRON', 'F', ('9 MAR 1802', 'Falck'), None, '', 'FK2', 'Née le 18 ventôse an X, sept ans avant le mariage de ses parents.'),
+ (960385, 97, False, 'Louise Élisabeth', 'GAUDRON', 'F', ('10 AUG 1807', 'Falck'), None, '', 'FK2', 'Née deux ans avant le mariage de ses parents.'),
+ (960386, 193, False, 'Henry', 'NESSLER', 'M', ('ABT 1782', ''), ('16 FEB 1818', 'Falck'), 'Tisserand', 'FK8 FK9 FK6 FK7', 'Il déclare la mort de son père en 1807, puis celle de sa mère en 1810. Il meurt à 36 ans, dix jours avant le mariage de sa sœur Élisabeth. Son futur beau-frère Pierre Leydinger déclare le décès.'),
+ (960387, 195, False, 'Catherine', 'ENGLER', 'F', ('27 FEB 1783', 'Falck'), None, '', 'FK3', 'Elle a 18 ans à la mort de ses deux parents.'),
+ (960388, None, False, 'Jean', 'SCHLITTER', 'M', None, None, 'Ancien soldat du 85e régiment d’infanterie de ligne', 'FK3', ''),
+ (960389, 387, False, 'Jean', 'GAUDRON', 'M', None, None, '', 'FK6 FK7', 'Il déclare la mort de son beau-frère en 1807, puis celle de sa sœur Catherine en 1810.'),
+])
+unions.append((960090,960388,960387,'5 FEB 1810','Falck','FK3'))

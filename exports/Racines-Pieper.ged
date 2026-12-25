@@ -1132,6 +1132,8 @@
 1 NOTE Le baptême de Wilhelm à Hamborn le présente comme mineur originaire de Holz près de Sarrebruck. La famille habite alors Fahrn. En 1903, Christian signe la naissance de son fils Karl Johann à Falck. Le registre le donne encore mineur
 2 CONC . À Heerlen en 1907, son nom est écrit Breijer. À la mort d’Aloyse Rauschenberger en juillet 1933, la presse parle de sa belle-mère comme de la veuve Breyer. Si cette femme est Joséphine Sabine, Christian serait donc mort avant ce
 2 CONC tte date.
+1 SOUR @SLGF1@
+1 SOUR @SLGF2@
 1 SOUR @SBRR9@
 1 SOUR @SBRR8@
 1 SOUR @SBR41@
@@ -1834,10 +1836,22 @@
 2 GIVN Johann Nicolaus
 2 SURN BREYER
 1 SEX M
+1 BIRT
+2 DATE 1 SEP 1821
+2 PLAC Sulzbach, Sarre, Allemagne
+2 SOUR @SLB1@
+2 SOUR @SSB3@
+1 DEAT
+2 DATE 1 MAR 1865
+2 PLAC Sulzbach, Sarre, Allemagne
+2 SOUR @SLB1@
+2 SOUR @SSB3@
 1 FAMS @F20@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Christian selon les arbres cités par Luca Breyer. L’index de Limbach donne un Nikolaus Breyer né à Sulzbach en 1821 et marié en 1852 à Maria Langenfeld. Leur identité reste à établir.
+1 NOTE Père de Christian selon les arbres cités par Luca Breyer. Il est très probablement le Nikolaus Breyer, mineur né à Sulzbach, qui épouse Maria Langenfeld en 1852. Christian avait alors six ans à la mort de son père. L’identit
+2 CONC é reste probable tant que la naissance de Christian n’est pas lue.
+1 SOUR @SLGF1@
 1 SOUR @STR5@
 1 SOUR @SLB1@
 1 SOUR @SSB3@
@@ -1846,10 +1860,25 @@
 2 GIVN Marie
 2 SURN LANGENFELD
 1 SEX F
+1 BIRT
+2 DATE 8 MAY 1822
+2 PLAC Limbach, Sarre, Allemagne
+2 SOUR @SLB1@
+2 SOUR @SSB3@
+1 DEAT
+2 DATE 6 NOV 1881
+2 PLAC Holz, Sarre, Allemagne
+2 SOUR @SLB1@
+2 SOUR @SSB3@
+1 FAMC @F41@
+2 STAT challenged
 1 FAMS @F20@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Christian selon la même source. Une Maria Langenfeld née à Limbach en 1822 épouse Nikolaus Breyer en 1852. Il manque la naissance du fils pour les identifier.
+1 NOTE Mère de Christian. Une Maria Langenfeld née à Limbach épouse Nikolaus Breyer en 1852 et meurt à Holz, le village natal de Christian. Un second arbre la fait naître le 7 mai. L’identité reste probable tant que la naissance de Chr
+2 CONC istian n’est pas lue.
+1 SOUR @SLGF2@
+1 SOUR @SLGF3@
 1 SOUR @STR5@
 1 SOUR @SLB1@
 1 SOUR @SSB3@
@@ -2689,6 +2718,41 @@
 1 SOUR @SMD9@
 1 SOUR @SMD7@
 1 SOUR @SE@
+0 @I82@ INDI
+1 NAME Peter /LANGENFELD/
+2 GIVN Peter
+2 SURN LANGENFELD
+1 SEX M
+1 BIRT
+2 DATE 1796
+2 PLAC Rappweiler, Sarre, Allemagne
+1 DEAT
+2 DATE 1835
+2 PLAC Holz, Sarre, Allemagne
+1 FAMC @F82@
+2 STAT challenged
+1 FAMS @F41@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Maria selon deux arbres en ligne. Il meurt lui aussi à Holz.
+1 SOUR @SLGF2@
+1 SOUR @SLGF3@
+0 @I83@ INDI
+1 NAME Eva /HECK/
+2 GIVN Eva
+2 SURN HECK
+1 SEX F
+1 BIRT
+2 DATE 1791
+1 DEAT
+2 DATE 1865
+1 FAMC @F83@
+2 STAT challenged
+1 FAMS @F41@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Maria selon un arbre en ligne. Elle est veuve à quarante-quatre ans environ.
+1 SOUR @SLGF2@
 0 @I84@ INDI
 1 NAME Johann /TRUNZLER/
 2 GIVN Johann
@@ -3207,6 +3271,8 @@
 1 FAMS @F48@
 1 NOTE Marguerite naît le 18 mars 1820 à onze heures du soir. Son père la déclare le 19 à quatre heures de l’après-midi. Son mariage indique le 28 mars. Repasseuse en 1848, elle meurt le 22 janvier 1854 à trois heures de l’après-mid
 2 CONC i, dix-sept jours après la naissance de sa fille Anne. Son époux Pierre et un voisin déclarent le décès.
+1 SOUR @SFK1@
+1 SOUR @SFK2@
 1 SOUR @SGA1@
 1 SOUR @SLY30@
 1 SOUR @SLY31@
@@ -3933,6 +3999,56 @@
 1 SOUR @SMD15@
 1 SOUR @SMD14@
 1 SOUR @SE@
+0 @I164@ INDI
+1 NAME Nikolaus /LANGENFELD/
+2 GIVN Nikolaus
+2 SURN LANGENFELD
+1 SEX M
+1 FAMS @F82@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Peter selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SLGF3@
+0 @I165@ INDI
+1 NAME Barbara /BARTH/
+2 GIVN Barbara
+2 SURN BARTH
+1 SEX F
+1 FAMS @F82@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Peter selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SLGF3@
+0 @I166@ INDI
+1 NAME Peter /HECK/
+2 GIVN Peter
+2 SURN HECK
+1 SEX M
+1 BIRT
+2 DATE 1753
+1 DEAT
+2 DATE 1815
+1 FAMS @F83@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père d’Eva selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SLGF2@
+0 @I167@ INDI
+1 NAME Agnes /BRILL/
+2 GIVN Agnes
+2 SURN BRILL
+1 SEX F
+1 BIRT
+2 DATE ABT 1751
+1 DEAT
+2 DATE 1817
+1 FAMC @F167@
+2 STAT challenged
+1 FAMS @F83@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère d’Eva selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SLGF2@
 0 @I168@ INDI
 1 NAME Johann /TRUNZLER/
 2 GIVN Johann
@@ -4865,6 +4981,7 @@
 2 SURN LEIDINGER
 1 SEX M
 1 BIRT
+2 DATE 2 DEC 1792
 2 PLAC Téterchen
 2 SOUR @SLY36@
 1 DEAT
@@ -4883,9 +5000,12 @@
 1 FAMC @F192@
 2 STAT challenged
 1 FAMS @F96@
-1 NOTE À la naissance de son fils en 1819, il fait une marque. Veuf, il meurt chez lui à cinq heures du matin à l’âge déclaré de 79 ans. Le 6 décembre 1817, il reconnaît Élisabeth, fille d’Élisabeth Nesseler. L’acte le nomme Pie
-2 CONC rre Kieffer ou Leydinger. La table inscrit le bébé sous Kieffer. Son acte de naissance à lui reste à retrouver. En 1830, sa mère, veuve Kieffer, meurt dans sa maison à Falck. En mars 1860, il déclare le décès de son épouse Éli
-2 CONC sabeth Nessler.
+1 NOTE Né le 2 décembre 1792 à quatre heures et demie de l’après-midi et baptisé le lendemain. Le curé l’inscrit comme fils légitime de feu Pierre Leidinger, fileur de laine, mort le 18 février, soit 288 jours plus tôt. Sa marrain
+2 CONC e est Anne Kieffer, fille de Jean Kieffer, que sa mère épouse six semaines après. En 1817, il reconnaît sa fille Élisabeth sous le nom de Kieffer ou Leydinger. Il ne sait pas écrire et fait une marque. En 1830, sa mère meurt dan
+2 CONC s sa maison à Falck. Veuf en 1860, il meurt chez lui à cinq heures du matin, quelques jours avant ses 79 ans.
+1 SOUR @STE36@
+1 SOUR @SFK9@
+1 SOUR @SFK10@
 1 SOUR @SLF9@
 1 SOUR @SLF7@
 1 SOUR @STE17@
@@ -4906,6 +5026,9 @@
 2 GIVN Élisabeth
 2 SURN NESSELER
 1 SEX F
+1 BIRT
+2 DATE 8 OCT 1790
+2 PLAC Falck
 1 DEAT
 2 DATE 13 MAR 1860
 2 PLAC Falck
@@ -4913,8 +5036,12 @@
 2 SOUR @SMV33@
 1 FAMC @F193@
 1 FAMS @F96@
-1 NOTE Nesler, Nesseler ou Nessler. Son mari Pierre Leidinger, charpentier, déclare son décès à Falck le 13 mars 1860 à une heure de l’après-midi. L’acte lui donne 73 ans et nomme ses parents défunts, Jean Pierre Nessler et Catherin
-2 CONC e Gaudron.
+1 NOTE Nesler, Nesseler ou Nessler. À son mariage, le 26 février 1818, elle a 27 ans et 4 mois. L’arbre pampaloma donne le 8 octobre 1790, ce qui concorde. L’acte de décès lui prête donc à tort 73 ans en 1860. Elle en avait 69. Son fr
+2 CONC ère Henry, tisserand, est mort dix jours avant ses noces. Le couple avait déjà une fille, Élisabeth, morte à 14 ans en 1832.
+1 SOUR @SFK9@
+1 SOUR @SFK10@
+1 SOUR @SFK8@
+1 SOUR @SFKG32@
 1 SOUR @SLF9@
 1 SOUR @SLF7@
 1 SOUR @SLF10@
@@ -4931,6 +5058,12 @@
 2 GIVN Étienne
 2 SURN GAUDRON
 1 SEX M
+1 BIRT
+2 DATE 1 MAR 1777
+2 PLAC Falck
+1 DEAT
+2 DATE 5 MAY 1854
+2 PLAC Falck
 1 OCCU Tisserand
 2 DATE 19 MAR 1820
 2 PLAC Falck
@@ -4940,8 +5073,14 @@
 2 PLAC Falck
 2 SOUR @SLY30@
 2 SOUR @SLY31@
+1 FAMC @F194@
 1 FAMS @F97@
-1 NOTE Tisserand à Falck. Étienne a 43 ans à la naissance de sa fille en 1820 et 71 ans à son mariage en 1848. Le décès de Marguerite en 1854 lui en donne seulement 65. Il est alors encore en vie.
+1 NOTE Tisserand. Il épouse Angélique Engler le 30 décembre 1809, alors qu’ils ont déjà deux filles. Lui signe, elle trace une croix. Il meurt à six heures du matin chez son gendre Jean Keffe, trois mois et demi après sa fille Margueri
+2 CONC te. L’acte lui donne 75 ans. Il en a 77.
+1 SOUR @SFK1@
+1 SOUR @SFK2@
+1 SOUR @SFK5@
+1 SOUR @SFK4@
 1 SOUR @SGA1@
 1 SOUR @SLY31@
 1 SOUR @SGA2@
@@ -4952,12 +5091,22 @@
 2 GIVN Angélique
 2 SURN ENGLER
 1 SEX F
+1 BIRT
+2 DATE 15 NOV 1777
+2 PLAC Falck
 1 DEAT
-2 DATE 24 MAY 1832
+2 DATE 29 MAY 1832
 2 PLAC Falck
 2 SOUR @SLY31@
+1 FAMC @F195@
 1 FAMS @F97@
-1 NOTE L’acte de mariage de sa fille Marguerite donne le 24 mai 1832 à Falck pour le décès d’Angélique. Étienne, son veuf, assiste au mariage.
+1 NOTE Elle perd ses deux parents le même jour, le 11 avril 1801. Elle a 23 ans. Elle meurt à midi le 29 mai 1832, à 54 ans. Son mari et Gaspard Zimmer, beau-frère, déclarent le décès. Le mariage de sa fille en 1848 donnait à tort le 2
+2 CONC 4 mai.
+1 SOUR @SFK1@
+1 SOUR @SFK2@
+1 SOUR @SFK4@
+1 SOUR @SFK3@
+1 SOUR @SFKG31@
 1 SOUR @SLY31@
 1 SOUR @SGA1@
 1 SOUR @SGA2@
@@ -5979,6 +6128,34 @@
 1 FAMS @F159@
 1 NOTE Liste Muller, numéro d’origine 447. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I334@ INDI
+1 NAME Johannes /BRILL/
+2 GIVN Johannes
+2 SURN BRILL
+1 SEX M
+1 BIRT
+2 DATE 1709
+1 DEAT
+2 DATE 1765
+1 FAMS @F167@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père d’Agnes selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SLGF2@
+0 @I335@ INDI
+1 NAME Susanna /TRAUT/
+2 GIVN Susanna
+2 SURN TRAUT
+1 SEX F
+1 BIRT
+2 DATE 1707
+1 DEAT
+2 DATE 1792
+1 FAMS @F167@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère d’Agnes selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SLGF2@
 0 @I336@ INDI
 1 NAME Johann Peter /TRUNTZLER/
 2 GIVN Johann Peter
@@ -7366,7 +7543,8 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Veuf d’Anne Petit, le fileur de laine de 36 ans signe Peter Leidinger à son mariage avec Anne Possert en 1787. François Schneider, manœuvre de Téterchen, est son oncle maternel. Sa sépulture mentionne le même métier. Le décè
 2 CONC s de son fils en 1871 le dit charpentier. Le baptême du 2 février 1750 présente une variante du prénom de sa mère. Le lien avec Simon demeure probable. Au baptême d’Anne Marie en septembre 1789, il est dit journalier et signe Pet
-2 CONC er Leidinger comme en 1787.
+2 CONC er Leidinger comme en 1787. Il meurt neuf mois et demi avant la naissance de Pierre.
+1 SOUR @STE36@
 1 SOUR @STE25@
 1 SOUR @STE26@
 1 SOUR @STE16@
@@ -7400,6 +7578,7 @@
 1 FAMS @F192@
 1 NOTE Âgée de 29 ans en janvier 1787, elle appose une croix à son mariage. Jean Nicolas Possert, tisserand, est son frère et Gaspard Sackstetter, laboureur, son oncle maternel. Ses deux parents sont alors décédés. Née vers dix heures d
 2 CONC u soir, baptisée le lendemain. Veuve en 1792, elle épouse Jean Kieffer en 1793. Elle meurt chez son fils Pierre à Falck. Le décès lui donne 75 ans, elle en a 72.
+1 SOUR @STE36@
 1 SOUR @STE25@
 1 SOUR @STE26@
 1 SOUR @STE16@
@@ -7418,17 +7597,106 @@
 2 GIVN Jean Pierre
 2 SURN NESSLER
 1 SEX M
+1 BIRT
+2 DATE ABT 1751
+1 DEAT
+2 DATE 16 NOV 1807
+2 PLAC Falck
 1 FAMS @F193@
-1 NOTE Le décès de sa fille Élisabeth en 1860 le nomme parmi les défunts et indique qu’il habitait Falck de son vivant.
+1 NOTE Mineur à Falck, il meurt à trois heures du matin à l’âge déclaré de 56 ans. Son fils Henry et son beau-frère Jean Gaudron viennent le déclarer.
+1 SOUR @SFK6@
 1 SOUR @SLF9@
 0 @I387@ INDI
 1 NAME Catherine /GAUDRON/
 2 GIVN Catherine
 2 SURN GAUDRON
 1 SEX F
+1 BIRT
+2 DATE 20 APR 1749
+1 DEAT
+2 DATE 29 JAN 1810
+2 PLAC Falck
+1 FAMC @F387@
 1 FAMS @F193@
-1 NOTE Déjà morte en 1860, lorsque son gendre déclare le décès de sa fille Élisabeth. Son lien éventuel avec les autres Gaudron de Falck reste inconnu.
+1 NOTE Elle meurt à trois heures, à l’âge déclaré de 60 ans. Son fils Henry Nessler et son frère Jean Gaudron signalent le décès. La date de naissance et les parents viennent d’un arbre en ligne. Selon les arbres, elle est la cousin
+2 CONC e germaine de Catherine Zimmer, la grand-mère de Marguerite Gaudron.
+1 SOUR @SFK7@
+1 SOUR @SFKG33@
 1 SOUR @SLF9@
+0 @I388@ INDI
+1 NAME Christophe /GAUDRON/
+2 GIVN Christophe
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 13 MAY 1741
+1 DEAT
+2 DATE 19 APR 1814
+2 PLAC Falck
+1 FAMC @F388@
+1 FAMS @F194@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Présent au mariage de son fils Étienne en 1809, où il fait une marque. L’acte lui donne 67 ans. Les dates de naissance et de décès viennent d’un arbre en ligne.
+1 SOUR @SFK1@
+1 SOUR @SFK2@
+1 SOUR @SFK5@
+1 SOUR @SFKG1@
+0 @I389@ INDI
+1 NAME Anne Marie /BORR/
+2 GIVN Anne Marie
+2 SURN BORR
+1 SEX F
+1 BIRT
+2 DATE ABT 1750
+2 PLAC Hargarten-aux-Mines
+1 DEAT
+2 DATE 25 MAR 1801
+2 PLAC Falck
+1 FAMC @F389@
+1 FAMS @F194@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Marie Bor ou Borr dans les actes. Le mariage de son fils date sa mort du 4 germinal an IX. Sa naissance à Hargarten vient d’un arbre en ligne.
+1 SOUR @SFK1@
+1 SOUR @SFK2@
+1 SOUR @SFK5@
+1 SOUR @SFKG2@
+0 @I390@ INDI
+1 NAME André /ENGLER/
+2 GIVN André
+2 SURN ENGLER
+1 SEX M
+1 BIRT
+2 DATE ABT 1756
+2 PLAC Berviller-en-Moselle
+1 DEAT
+2 DATE 11 APR 1801
+2 PLAC Falck
+1 FAMC @F390@
+1 FAMS @F195@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mort le même jour que sa femme, le 21 germinal an IX. Les mariages de leurs filles Angélique et Catherine le répètent tous deux. Sa naissance vient d’un arbre en ligne.
+1 SOUR @SFK1@
+1 SOUR @SFK2@
+1 SOUR @SFK3@
+1 SOUR @SFKG20@
+0 @I391@ INDI
+1 NAME Catherine /ZIMMER/
+2 GIVN Catherine
+2 SURN ZIMMER
+1 SEX F
+1 BIRT
+2 DATE 8 OCT 1743
+1 DEAT
+2 DATE 11 APR 1801
+2 PLAC Falck
+1 FAMC @F391@
+1 FAMS @F195@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Morte le même jour que son mari, le 21 germinal an IX. Son frère François, cordonnier, assiste au mariage d’Angélique en 1809. Sa naissance et ses parents viennent d’un arbre en ligne.
+1 SOUR @SFK1@
+1 SOUR @SFK2@
+1 SOUR @SFK3@
+1 SOUR @SFKG21@
 0 @I392@ INDI
 1 NAME Eugène /SCHMITT/
 2 GIVN Eugène
@@ -10756,6 +11024,145 @@
 1 SOUR @STE23@
 1 SOUR @STE4@
 1 SOUR @STE16@
+0 @I774@ INDI
+1 NAME Mathis /GAUDRON/
+2 GIVN Mathis
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 6 JAN 1721
+2 PLAC Falck
+1 DEAT
+2 DATE 21 FEB 1758
+2 PLAC Falck
+1 FAMC @F774@
+1 FAMS @F387@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Catherine selon l’arbre pampaloma. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG34@
+1 SOUR @SFKG33@
+0 @I775@ INDI
+1 NAME Marguerite /WAGNER/
+2 GIVN Marguerite
+2 SURN WAGNER
+1 SEX F
+1 BIRT
+2 DATE ABT 1721
+2 PLAC Porcelette
+1 DEAT
+2 DATE 29 AUG 1793
+1 FAMC @F775@
+1 FAMS @F387@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Catherine selon le même arbre. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG35@
+1 SOUR @SFKG34@
+0 @I776@ INDI
+1 NAME Jean Henry /GAUDRON/
+2 GIVN Jean Henry
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 28 OCT 1698
+1 DEAT
+2 DATE 15 MAY 1748
+1 FAMC @F776@
+1 FAMS @F388@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Christophe et frère de Simon selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG3@
+1 SOUR @SFKG1@
+0 @I777@ INDI
+1 NAME Anne Élisabeth /BASTONG/
+2 GIVN Anne Élisabeth
+2 SURN BASTONG
+1 SEX F
+1 BIRT
+2 DATE 17 JUL 1709
+1 DEAT
+2 DATE 14 MAY 1785
+1 FAMC @F777@
+1 FAMS @F388@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Christophe selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG4@
+1 SOUR @SFKG3@
+0 @I778@ INDI
+1 NAME Pierre /BORR/
+2 GIVN Pierre
+2 SURN BORR
+1 SEX M
+1 BIRT
+2 DATE 7 MAR 1715
+2 PLAC Téterchen
+1 DEAT
+2 DATE 29 OCT 1759
+2 PLAC Hargarten-aux-Mines
+1 FAMC @F778@
+1 FAMS @F389@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Né à Téterchen comme les Leidinger, il se marie à Hargarten. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG5@
+1 SOUR @SFKG2@
+0 @I779@ INDI
+1 NAME Marie /BERVILLER/
+2 GIVN Marie
+2 SURN BERVILLER
+1 SEX F
+1 FAMC @F779@
+1 FAMS @F389@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Son nom est aussi celui d’un village voisin de Falck. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG6@
+1 SOUR @SFKG5@
+0 @I780@ INDI
+1 NAME Jean /ENGLER/
+2 GIVN Jean
+2 SURN ENGLER
+1 SEX M
+1 FAMS @F390@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père d’André selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG20@
+0 @I781@ INDI
+1 NAME Anne /SCHNEIDER/
+2 GIVN Anne
+2 SURN SCHNEIDER
+1 SEX F
+1 FAMS @F390@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère d’André selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG20@
+0 @I782@ INDI
+1 NAME François /ZIMMER/
+2 GIVN François
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE 22 OCT 1714
+1 DEAT
+2 DATE 9 APR 1752
+1 FAMC @F782@
+1 FAMS @F391@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Catherine selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG22@
+1 SOUR @SFKG21@
+0 @I783@ INDI
+1 NAME Anne Élisabeth /GAUDRON/
+2 GIVN Anne Élisabeth
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE 1 NOV 1717
+1 DEAT
+2 DATE 3 JAN 1786
+1 FAMC @F774@
+1 FAMS @F391@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Fille de Simon Gaudron et sœur de Mathis. Par elle, les deux familles du mariage de 1848 ont les mêmes ancêtres. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG23@
+1 SOUR @SFKG21@
 0 @I784@ INDI
 1 NAME Martin /SCHMID/
 2 GIVN Martin
@@ -13978,6 +14385,194 @@
 1 SOUR @STE33@
 1 SOUR @STE21@
 1 SOUR @STE22@
+0 @I1548@ INDI
+1 NAME Simon /GAUDRON/
+2 GIVN Simon
+2 SURN GAUDRON
+1 SEX M
+1 BIRT
+2 DATE 6 JUN 1694
+1 DEAT
+2 DATE 7 JAN 1733
+1 FAMC @F776@
+1 FAMS @F774@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Il figure deux fois parmi les ancêtres de Lucien, par son fils Mathis et par sa fille Anne Élisabeth. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG26@
+1 SOUR @SFKG34@
+0 @I1549@ INDI
+1 NAME Catherine /SACKSTEDER/
+2 GIVN Catherine
+2 SURN SACKSTEDER
+1 SEX F
+1 BIRT
+2 DATE ABT 1698
+1 DEAT
+2 DATE 28 NOV 1753
+1 FAMC @F1542@
+1 FAMS @F774@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Les arbres la font naître vers 1692 ou vers 1698. Ses parents portent les prénoms du couple qui baptise un François à Falck en 1692. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG27@
+1 SOUR @SFKG34@
+0 @I1550@ INDI
+1 NAME Nicolas /WAGNER/
+2 GIVN Nicolas
+2 SURN WAGNER
+1 SEX M
+1 FAMS @F775@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Marguerite selon l’arbre pampaloma, peut-être né en 1695. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG35@
+0 @I1551@ INDI
+1 NAME Anne Marie /SIMON/
+2 GIVN Anne Marie
+2 SURN SIMON
+1 SEX F
+1 FAMS @F775@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Marguerite selon l’arbre pampaloma, peut-être née en 1701. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG35@
+0 @I1552@ INDI
+1 NAME Jean Gaspard /GAUDIRON/
+2 GIVN Jean Gaspard
+2 SURN GAUDIRON
+1 SEX M
+1 BIRT
+2 DATE 1660
+2 PLAC Coume
+1 DEAT
+2 DATE 10 NOV 1726
+2 PLAC Falck
+1 FAMC @F1552@
+1 FAMS @F776@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le nom Gaudiron devient Gaudron à la génération suivante. Il est le père de Simon et de Jean Henry. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG7@
+1 SOUR @SFKG3@
+0 @I1553@ INDI
+1 NAME Marie Marguerite /ZIMMER/
+2 GIVN Marie Marguerite
+2 SURN ZIMMER
+1 SEX F
+1 BIRT
+2 DATE 1660
+1 DEAT
+2 DATE 1720
+1 FAMC @F1553@
+1 FAMS @F776@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Sœur de Catherine Zimmer, l’épouse de Benoît Sacksteder, selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG8@
+1 SOUR @SFKG7@
+0 @I1554@ INDI
+1 NAME Nicolas /BASTONG/
+2 GIVN Nicolas
+2 SURN BASTONG
+1 SEX M
+1 FAMS @F777@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père d’Anne Élisabeth selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG4@
+0 @I1555@ INDI
+1 NAME Anne Angélique /GILBERT/
+2 GIVN Anne Angélique
+2 SURN GILBERT
+1 SEX F
+1 FAMS @F777@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère d’Anne Élisabeth selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG4@
+0 @I1556@ INDI
+1 NAME Nicolas /BORR/
+2 GIVN Nicolas
+2 SURN BORR
+1 SEX M
+1 BIRT
+2 DATE 1676
+1 DEAT
+2 DATE 26 FEB 1742
+2 PLAC Téterchen
+1 FAMS @F778@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Pierre selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG9@
+1 SOUR @SFKG5@
+0 @I1557@ INDI
+1 NAME Anne /THEOBALD/
+2 GIVN Anne
+2 SURN THEOBALD
+1 SEX F
+1 BIRT
+2 DATE 1672
+1 DEAT
+2 DATE 6 SEP 1742
+1 FAMC @F1557@
+1 FAMS @F778@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Elle survit six mois à son mari. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG10@
+1 SOUR @SFKG9@
+0 @I1558@ INDI
+1 NAME Jacques /BERVILLER/
+2 GIVN Jacques
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 10 DEC 1689
+2 PLAC Téterchen
+1 DEAT
+2 DATE 30 SEP 1765
+2 PLAC Hargarten-aux-Mines
+1 FAMC @F1558@
+1 FAMS @F779@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Marie selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG11@
+1 SOUR @SFKG6@
+0 @I1559@ INDI
+1 NAME Élisabeth /MEYER/
+2 GIVN Élisabeth
+2 SURN MEYER
+1 SEX F
+1 BIRT
+2 DATE 1693
+1 DEAT
+2 DATE 24 JAN 1763
+1 FAMS @F779@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Marie selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG12@
+1 SOUR @SFKG11@
+0 @I1564@ INDI
+1 NAME Adam /ZIMMER/
+2 GIVN Adam
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE 1667
+1 DEAT
+2 DATE 28 MAY 1747
+1 FAMS @F782@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de François selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG24@
+1 SOUR @SFKG22@
+0 @I1565@ INDI
+1 NAME Élisabeth /REINERT/
+2 GIVN Élisabeth
+2 SURN REINERT
+1 SEX F
+1 BIRT
+2 DATE 1684
+1 DEAT
+2 DATE 1740
+1 FAMC @F1565@
+1 FAMS @F782@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de François selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG25@
+1 SOUR @SFKG24@
 0 @I1800@ INDI
 1 NAME Nicolas /FRICHE/
 2 GIVN Nicolas
@@ -16419,20 +17014,154 @@
 2 GIVN Benoît
 2 SURN SACKSTEDER
 1 SEX M
+1 BIRT
+2 DATE ABT 1650
+1 DEAT
+2 DATE 19 JAN 1716
+1 FAMC @F3084@
 1 FAMS @F1542@
-1 NOTE Parent de François au baptême de 1692. Il reste à établir que cet enfant est bien le marié du 22 janvier 1721.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Benoît et Catherine font baptiser un François à Falck en 1692. Un arbre en ligne nomme Benedict Sacksteder, venu de Bavière, né vers 1650 ou 1654, mort en 1716 et marié à Catherine Zimmer en 1676. Les prénoms, le lieu et l’épo
+2 CONC que désignent sans doute le même couple. Il reste à établir que ce François est bien le marié du 22 janvier 1721.
+1 SOUR @SFKG28@
 1 SOUR @STE29@
 1 SOUR @STE27@
 1 SOUR @STE32@
 0 @I3085@ INDI
-1 NAME Catherine
+1 NAME Catherine /ZIMMER/
 2 GIVN Catherine
+2 SURN ZIMMER
 1 SEX F
+1 FAMC @F1553@
 1 FAMS @F1542@
-1 NOTE Parent de François au baptême de 1692. Il reste à établir que cet enfant est bien le marié du 22 janvier 1721.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le baptême de 1692 donne seulement son prénom. Un arbre en ligne la nomme Catherine Zimmer, fille de Johann.
+1 SOUR @SFKG29@
 1 SOUR @STE29@
 1 SOUR @STE27@
 1 SOUR @STE32@
+0 @I3104@ INDI
+1 NAME Jean Henri /GADIRON/
+2 GIVN Jean Henri
+2 SURN GADIRON
+1 SEX M
+1 DEAT
+2 DATE 1689
+2 PLAC Coume
+1 FAMS @F1552@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La forme la plus ancienne du nom Gaudron dans cette lignée. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG13@
+1 SOUR @SFKG7@
+0 @I3105@ INDI
+1 NAME Catherine /BORR/
+2 GIVN Catherine
+2 SURN BORR
+1 SEX F
+1 DEAT
+2 DATE 1689
+1 FAMS @F1552@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Sa mort est située la même année que celle de son mari. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG13@
+0 @I3106@ INDI
+1 NAME Johann /ZIMMER/
+2 GIVN Johann
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE 1622
+2 PLAC Überherrn, Sarre, Allemagne
+1 DEAT
+2 DATE 4 SEP 1688
+2 PLAC Falck
+1 FAMC @F3106@
+1 FAMS @F1553@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de deux ancêtres de la famille, Marie Marguerite et Catherine. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG14@
+1 SOUR @SFKG8@
+0 @I3107@ INDI
+1 NAME Marie
+2 GIVN Marie
+1 SEX F
+1 BIRT
+2 DATE 1630
+1 DEAT
+2 DATE 1716
+1 FAMS @F1553@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Épouse de Johann Zimmer, sans nom de famille connu. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG14@
+0 @I3114@ INDI
+1 NAME Henri /THEOBALD/
+2 GIVN Henri
+2 SURN THEOBALD
+1 SEX M
+1 BIRT
+2 DATE 1640
+1 DEAT
+2 DATE 17 JAN 1717
+2 PLAC Bliesbruck
+1 FAMS @F1557@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Maire selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG15@
+1 SOUR @SFKG10@
+0 @I3115@ INDI
+1 NAME Catherine /HELSTROFFER/
+2 GIVN Catherine
+2 SURN HELSTROFFER
+1 SEX F
+1 FAMS @F1557@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère d’Anne selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG15@
+0 @I3116@ INDI
+1 NAME Jean /BERVILLER/
+2 GIVN Jean
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1669
+1 DEAT
+2 DATE 1733
+2 PLAC Brettnach
+1 FAMC @F3116@
+1 FAMS @F1558@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Jacques selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG16@
+1 SOUR @SFKG11@
+0 @I3117@ INDI
+1 NAME Marguerite /LIFF/
+2 GIVN Marguerite
+2 SURN LIFF
+1 SEX F
+1 FAMS @F1558@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Jacques selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG16@
+0 @I3130@ INDI
+1 NAME Hubricht /REINERT/
+2 GIVN Hubricht
+2 SURN REINERT
+1 SEX M
+1 DEAT
+2 DATE 1721
+1 FAMS @F1565@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père d’Élisabeth selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG25@
+0 @I3131@ INDI
+1 NAME Barbara /WINTER/
+2 GIVN Barbara
+2 SURN WINTER
+1 SEX F
+1 FAMS @F1565@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère d’Élisabeth selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG25@
 0 @I3600@ INDI
 1 NAME François /FRICHE/
 2 GIVN François
@@ -17665,6 +18394,72 @@
 1 SOUR @SKUT10@
 1 SOUR @SBCH8@
 1 SOUR @SBCH10@
+0 @I6168@ INDI
+1 NAME Georges /SACKSTEDER/
+2 GIVN Georges
+2 SURN SACKSTEDER
+1 SEX M
+1 FAMS @F3084@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Benoît selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG28@
+0 @I6169@ INDI
+1 NAME Marie
+2 GIVN Marie
+1 SEX F
+1 FAMS @F3084@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère de Benoît selon l’arbre consulté, sans nom de famille connu. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG28@
+0 @I6212@ INDI
+1 NAME Jean /ZIMMER/
+2 GIVN Jean
+2 SURN ZIMMER
+1 SEX M
+1 BIRT
+2 DATE 1600
+1 DEAT
+2 DATE 18 APR 1654
+1 FAMS @F3106@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Johann selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG17@
+1 SOUR @SFKG14@
+0 @I6213@ INDI
+1 NAME Marguerite
+2 GIVN Marguerite
+1 SEX F
+1 FAMS @F3106@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Épouse de Jean Zimmer, sans nom de famille connu. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG17@
+0 @I6232@ INDI
+1 NAME Nicolas /BERVILLER/
+2 GIVN Nicolas
+2 SURN BERVILLER
+1 SEX M
+1 DEAT
+2 DATE 27 DEC 1698
+2 PLAC Brettnach
+1 FAMS @F3116@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Jean selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG18@
+1 SOUR @SFKG16@
+0 @I6233@ INDI
+1 NAME Catherine /KUNTZ/
+2 GIVN Catherine
+2 SURN KUNTZ
+1 SEX F
+1 BIRT
+2 DATE 1619
+1 DEAT
+2 DATE 29 JUN 1699
+1 FAMS @F3116@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Née en 1619, elle aurait eu Jean à cinquante ans. L’âge ou la filiation est donc à revoir. Données d’un arbre en ligne, à vérifier dans les registres.
+1 SOUR @SFKG19@
+1 SOUR @SFKG18@
 0 @I7200@ INDI
 1 NAME Thibault /FRICHE/
 2 GIVN Thibault
@@ -22489,13 +23284,21 @@
 2 GIVN Élisabeth
 2 SURN GAUDRON
 1 SEX F
+1 BIRT
+2 DATE 7 DEC 1786
+2 SOUR @SLF8@
+2 SOUR @SFKG30@
 1 DEAT
 2 DATE 30 OCT 1837
 2 PLAC Falck
 2 SOUR @SLF8@
+2 SOUR @SFKG30@
+1 FAMC @F194@
+2 STAT challenged
 1 FAMS @F960040@
-1 NOTE Le mariage de sa fille Catherine en 1856 indique sa date de décès. Aucun lien avec Marguerite Gaudron, la première épouse de Pierre, n’est établi.
+1 NOTE Le mariage de sa fille Catherine en 1856 indique sa date de décès. Un arbre en ligne en fait la sœur d’Étienne Gaudron. Les deux épouses de Pierre Leidinger seraient alors cousines germaines.
 1 SOUR @SLF8@
+1 SOUR @SFKG30@
 0 @I960236@ INDI
 1 NAME Anne /BREYER/
 2 GIVN Anne
@@ -29244,6 +30047,117 @@
 1 FAMC @F960089@
 1 NOTE Soldat de l’armée allemande, au dépôt de recrues de la 81e division d’infanterie. Il meurt à l’hôpital 668 d’Ath, à vingt-deux ans.
 1 SOUR @SSAL34@
+0 @I960383@ INDI
+1 NAME Élisabeth /LEIDINGER/
+2 GIVN Élisabeth
+2 SURN LEIDINGER
+1 SEX F
+1 BIRT
+2 DATE 6 DEC 1817
+2 PLAC Falck
+2 SOUR @STE12@
+2 SOUR @SFK9@
+2 SOUR @SFK10@
+2 SOUR @SFK11@
+1 DEAT
+2 DATE 14 MAR 1832
+2 PLAC Falck
+2 SOUR @STE12@
+2 SOUR @SFK9@
+2 SOUR @SFK10@
+2 SOUR @SFK11@
+1 FAMC @F96@
+1 NOTE Reconnue par Pierre Kieffer ou Leydinger, puis au mariage de ses parents en 1818. Elle meurt à cinq heures, à 14 ans et 3 mois.
+1 SOUR @STE12@
+1 SOUR @SFK9@
+1 SOUR @SFK10@
+1 SOUR @SFK11@
+0 @I960384@ INDI
+1 NAME Catherine /GAUDRON/
+2 GIVN Catherine
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE 9 MAR 1802
+2 PLAC Falck
+2 SOUR @SFK2@
+1 FAMC @F97@
+1 NOTE Née le 18 ventôse an X, sept ans avant le mariage de ses parents.
+1 SOUR @SFK2@
+0 @I960385@ INDI
+1 NAME Louise Élisabeth /GAUDRON/
+2 GIVN Louise Élisabeth
+2 SURN GAUDRON
+1 SEX F
+1 BIRT
+2 DATE 10 AUG 1807
+2 PLAC Falck
+2 SOUR @SFK2@
+1 FAMC @F97@
+1 NOTE Née deux ans avant le mariage de ses parents.
+1 SOUR @SFK2@
+0 @I960386@ INDI
+1 NAME Henry /NESSLER/
+2 GIVN Henry
+2 SURN NESSLER
+1 SEX M
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @SFK8@
+2 SOUR @SFK9@
+2 SOUR @SFK6@
+2 SOUR @SFK7@
+1 DEAT
+2 DATE 16 FEB 1818
+2 PLAC Falck
+2 SOUR @SFK8@
+2 SOUR @SFK9@
+2 SOUR @SFK6@
+2 SOUR @SFK7@
+1 OCCU Tisserand
+2 SOUR @SFK8@
+2 SOUR @SFK9@
+2 SOUR @SFK6@
+2 SOUR @SFK7@
+1 FAMC @F193@
+1 NOTE Il déclare la mort de son père en 1807, puis celle de sa mère en 1810. Il meurt à 36 ans, dix jours avant le mariage de sa sœur Élisabeth. Son futur beau-frère Pierre Leydinger déclare le décès.
+1 SOUR @SFK8@
+1 SOUR @SFK9@
+1 SOUR @SFK6@
+1 SOUR @SFK7@
+0 @I960387@ INDI
+1 NAME Catherine /ENGLER/
+2 GIVN Catherine
+2 SURN ENGLER
+1 SEX F
+1 BIRT
+2 DATE 27 FEB 1783
+2 PLAC Falck
+2 SOUR @SFK3@
+1 FAMC @F195@
+1 FAMS @F960090@
+1 NOTE Elle a 18 ans à la mort de ses deux parents.
+1 SOUR @SFK3@
+0 @I960388@ INDI
+1 RESN privacy
+1 NAME Jean /SCHLITTER/
+2 GIVN Jean
+2 SURN SCHLITTER
+1 SEX M
+1 OCCU Ancien soldat du 85e régiment d’infanterie de ligne
+2 SOUR @SFK3@
+1 FAMS @F960090@
+1 SOUR @SFK3@
+0 @I960389@ INDI
+1 RESN privacy
+1 NAME Jean /GAUDRON/
+2 GIVN Jean
+2 SURN GAUDRON
+1 SEX M
+1 FAMC @F387@
+1 NOTE Il déclare la mort de son beau-frère en 1807, puis celle de sa sœur Catherine en 1810.
+1 SOUR @SFK6@
+1 SOUR @SFK7@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -32438,6 +33352,14 @@
 2 PLAC Rosselange
 2 SOUR @SSAL33@
 1 SOUR @SSAL33@
+0 @F960090@ FAM
+1 HUSB @I960388@
+1 WIFE @I960387@
+1 MARR
+2 DATE 5 FEB 1810
+2 PLAC Falck
+2 SOUR @SFK3@
+1 SOUR @SFK3@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -32711,6 +33633,8 @@
 1 SOUR @SFI23@
 1 SOUR @SBR29@
 1 SOUR @SNL1@
+1 SOUR @SLGF1@
+1 SOUR @SLGF2@
 1 SOUR @SBRR9@
 1 SOUR @SBRR8@
 1 SOUR @SBR41@
@@ -33034,9 +33958,53 @@
 1 HUSB @I40@
 1 WIFE @I41@
 1 CHIL @I20@
+1 MARR
+2 DATE 25 AUG 1852
+2 PLAC Heusweiler, Sarre, Allemagne
+2 SOUR @SLGF1@
+2 SOUR @SLGF2@
+2 SOUR @SBRR9@
+2 SOUR @SBRR8@
+2 SOUR @SBR41@
+2 SOUR @SBRAD1@
+2 SOUR @SBRR14@
+2 SOUR @SBRR15@
+2 SOUR @SBRR16@
+2 SOUR @SBRR17@
+2 SOUR @SDU4@
+2 SOUR @SDU5@
+2 SOUR @SHBL1@
+2 SOUR @SHBL2@
+2 SOUR @SBR37@
+2 SOUR @SBR38@
+2 SOUR @SFI27@
+2 SOUR @SFI29@
+2 SOUR @SFI31@
+2 SOUR @SKG7@
+2 SOUR @SKG8@
+2 SOUR @SSB3@
+2 SOUR @STR6@
+2 SOUR @STR4@
+2 SOUR @SBR31@
+2 SOUR @SBR32@
+2 SOUR @SBR33@
+2 SOUR @SBR29@
+2 SOUR @SBR30@
+2 SOUR @SFI21@
+2 SOUR @SFI23@
+2 SOUR @STR1@
+2 SOUR @STR2@
+2 SOUR @SFI26@
+2 SOUR @SNL1@
+2 SOUR @SFI24@
+2 SOUR @SLB1@
+2 SOUR @SFI25@
+1 SOUR @SLGF1@
 1 SOUR @STR5@
 1 SOUR @SLB1@
 1 SOUR @SSB3@
+1 SOUR @SLGF2@
+1 SOUR @SLGF3@
 0 @F21@ FAM
 1 HUSB @I42@
 1 WIFE @I43@
@@ -33348,6 +34316,19 @@
 1 SOUR @SE@
 1 SOUR @SM17@
 1 SOUR @SGEO1@
+0 @F41@ FAM
+1 HUSB @I82@
+1 WIFE @I83@
+1 CHIL @I41@
+1 MARR
+2 DATE 1816
+2 SOUR @SLGF2@
+2 SOUR @SLGF3@
+2 SOUR @STR5@
+2 SOUR @SLB1@
+2 SOUR @SSB3@
+1 SOUR @SLGF2@
+1 SOUR @SLGF3@
 0 @F42@ FAM
 1 HUSB @I84@
 1 WIFE @I85@
@@ -33553,6 +34534,8 @@
 1 SOUR @SLY29@
 1 SOUR @SLY27@
 1 SOUR @SLY36@
+1 SOUR @SFK1@
+1 SOUR @SFK2@
 1 SOUR @SGA1@
 1 SOUR @SLF6@
 1 SOUR @SLY53@
@@ -33789,6 +34772,19 @@
 1 SOUR @SMD15@
 1 SOUR @SMD14@
 1 SOUR @SE@
+0 @F82@ FAM
+1 HUSB @I164@
+1 WIFE @I165@
+1 CHIL @I82@
+1 SOUR @SLGF3@
+0 @F83@ FAM
+1 HUSB @I166@
+1 WIFE @I167@
+1 CHIL @I83@
+1 MARR
+2 DATE 1786
+2 SOUR @SLGF2@
+1 SOUR @SLGF2@
 0 @F84@ FAM
 1 HUSB @I168@
 1 WIFE @I169@
@@ -34081,6 +35077,7 @@
 0 @F96@ FAM
 1 HUSB @I192@
 1 WIFE @I193@
+1 CHIL @I960383@
 1 CHIL @I940011@
 1 CHIL @I940012@
 1 CHIL @I96@
@@ -34088,6 +35085,9 @@
 2 DATE 26 FEB 1818
 2 PLAC Falck
 2 SOUR @SLY34@
+1 SOUR @STE36@
+1 SOUR @SFK9@
+1 SOUR @SFK10@
 1 SOUR @SLF9@
 1 SOUR @SLF7@
 1 SOUR @STE17@
@@ -34103,17 +35103,42 @@
 1 SOUR @STE14@
 1 SOUR @SLY30@
 1 SOUR @SLY37@
+1 SOUR @SFK8@
+1 SOUR @SFKG32@
 1 SOUR @SLF10@
 1 SOUR @SMV33@
 0 @F97@ FAM
 1 HUSB @I194@
 1 WIFE @I195@
+1 CHIL @I960384@
+1 CHIL @I960385@
 1 CHIL @I97@
+1 MARR
+2 DATE 30 DEC 1809
+2 PLAC Falck
+2 SOUR @SFK1@
+2 SOUR @SFK2@
+2 SOUR @SGA1@
+2 SOUR @SLY30@
+2 SOUR @SLY31@
+2 SOUR @SLF6@
+2 SOUR @SGA2@
+2 SOUR @SLF7@
+2 SOUR @SBEX4@
+2 SOUR @SMV25@
+2 SOUR @SLY29@
+2 SOUR @SLY53@
+1 SOUR @SFK1@
+1 SOUR @SFK2@
+1 SOUR @SFK5@
+1 SOUR @SFK4@
 1 SOUR @SGA1@
 1 SOUR @SLY31@
 1 SOUR @SGA2@
 1 SOUR @SMV25@
 1 SOUR @SLY30@
+1 SOUR @SFK3@
+1 SOUR @SFKG31@
 0 @F98@ FAM
 1 HUSB @I196@
 1 WIFE @I197@
@@ -34424,6 +35449,11 @@
 1 WIFE @I319@
 1 CHIL @I159@
 1 SOUR @SE@
+0 @F167@ FAM
+1 HUSB @I334@
+1 WIFE @I335@
+1 CHIL @I167@
+1 SOUR @SLGF2@
 0 @F168@ FAM
 1 HUSB @I336@
 1 WIFE @I337@
@@ -34833,7 +35863,8 @@
 2 DATE 16 JAN 1787
 2 PLAC Falck
 2 SOUR @STE4@
-2 NOTE Union établie, rattachement au fils Pierre fondé sur son décès en 1871. Vérifier la double identité Kieffer ou Leydinger.
+2 NOTE Le baptême du 3 décembre 1792 le dit fils légitime de feu Pierre Leidinger, mort 288 jours avant sa naissance. L’acte de 1817 le nomme Pierre Kieffer ou Leydinger.
+1 SOUR @STE36@
 1 SOUR @STE25@
 1 SOUR @STE26@
 1 SOUR @STE16@
@@ -34854,8 +35885,72 @@
 0 @F193@ FAM
 1 HUSB @I386@
 1 WIFE @I387@
+1 CHIL @I960386@
 1 CHIL @I193@
+1 MARR
+2 DATE 15 NOV 1774
+2 SOUR @SFK9@
+2 SOUR @SFK10@
+2 SOUR @SFK8@
+2 SOUR @SFKG32@
+2 SOUR @SLF9@
+2 SOUR @SLF7@
+2 SOUR @SLF10@
+2 SOUR @SLY36@
+2 SOUR @SMV33@
+2 SOUR @STE18@
+2 SOUR @STE12@
+2 SOUR @STE13@
+2 SOUR @SLY34@
+2 SOUR @SLY32@
+2 SOUR @SLY30@
+1 SOUR @SFK6@
 1 SOUR @SLF9@
+1 SOUR @SFK7@
+1 SOUR @SFKG33@
+0 @F194@ FAM
+1 HUSB @I388@
+1 WIFE @I389@
+1 CHIL @I960161@
+1 CHIL @I194@
+1 MARR
+2 DATE 23 FEB 1773
+2 PLAC Falck
+2 SOUR @SFK1@
+2 SOUR @SFK2@
+2 SOUR @SFK5@
+2 SOUR @SFK4@
+2 SOUR @SGA1@
+2 SOUR @SLY31@
+2 SOUR @SGA2@
+2 SOUR @SMV25@
+2 SOUR @SLY30@
+1 SOUR @SFK1@
+1 SOUR @SFK2@
+1 SOUR @SFK5@
+1 SOUR @SFKG1@
+1 SOUR @SFKG2@
+0 @F195@ FAM
+1 HUSB @I390@
+1 WIFE @I391@
+1 CHIL @I960387@
+1 CHIL @I195@
+1 MARR
+2 DATE 10 FEB 1777
+2 SOUR @SFK1@
+2 SOUR @SFK2@
+2 SOUR @SFK4@
+2 SOUR @SFK3@
+2 SOUR @SFKG31@
+2 SOUR @SLY31@
+2 SOUR @SGA1@
+2 SOUR @SGA2@
+2 SOUR @SLY30@
+1 SOUR @SFK1@
+1 SOUR @SFK2@
+1 SOUR @SFK3@
+1 SOUR @SFKG20@
+1 SOUR @SFKG21@
 0 @F196@ FAM
 1 HUSB @I392@
 1 WIFE @I393@
@@ -35815,6 +36910,58 @@
 1 SOUR @STE34@
 1 SOUR @STE35@
 1 SOUR @STE23@
+0 @F387@ FAM
+1 HUSB @I774@
+1 WIFE @I775@
+1 CHIL @I960389@
+1 CHIL @I387@
+1 MARR
+2 DATE 16 NOV 1745
+2 SOUR @SFK7@
+2 SOUR @SFKG33@
+2 SOUR @SLF9@
+1 SOUR @SFKG34@
+1 SOUR @SFKG33@
+1 SOUR @SFKG35@
+0 @F388@ FAM
+1 HUSB @I776@
+1 WIFE @I777@
+1 CHIL @I388@
+1 SOUR @SFKG3@
+1 SOUR @SFKG1@
+1 SOUR @SFKG4@
+0 @F389@ FAM
+1 HUSB @I778@
+1 WIFE @I779@
+1 CHIL @I389@
+1 MARR
+2 DATE 28 NOV 1741
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SFK1@
+2 SOUR @SFK2@
+2 SOUR @SFK5@
+2 SOUR @SFKG2@
+1 SOUR @SFKG5@
+1 SOUR @SFKG2@
+1 SOUR @SFKG6@
+0 @F390@ FAM
+1 HUSB @I780@
+1 WIFE @I781@
+1 CHIL @I390@
+1 SOUR @SFKG20@
+0 @F391@ FAM
+1 HUSB @I782@
+1 WIFE @I783@
+1 CHIL @I391@
+1 MARR
+2 DATE 6 NOV 1742
+2 SOUR @SFK1@
+2 SOUR @SFK2@
+2 SOUR @SFK3@
+2 SOUR @SFKG21@
+1 SOUR @SFKG22@
+1 SOUR @SFKG21@
+1 SOUR @SFKG23@
 0 @F392@ FAM
 1 HUSB @I784@
 1 CHIL @I392@
@@ -36701,6 +37848,69 @@
 1 SOUR @STE22@
 1 SOUR @STE30@
 1 SOUR @STE33@
+0 @F774@ FAM
+1 HUSB @I1548@
+1 WIFE @I1549@
+1 CHIL @I774@
+1 CHIL @I783@
+1 MARR
+2 DATE 1 FEB 1717
+2 SOUR @SFKG34@
+2 SOUR @SFKG33@
+1 SOUR @SFKG26@
+1 SOUR @SFKG34@
+1 SOUR @SFKG27@
+0 @F775@ FAM
+1 HUSB @I1550@
+1 WIFE @I1551@
+1 CHIL @I775@
+1 SOUR @SFKG35@
+0 @F776@ FAM
+1 HUSB @I1552@
+1 WIFE @I1553@
+1 CHIL @I776@
+1 CHIL @I1548@
+1 MARR
+2 DATE 13 NOV 1685
+2 SOUR @SFKG3@
+2 SOUR @SFKG1@
+1 SOUR @SFKG7@
+1 SOUR @SFKG3@
+1 SOUR @SFKG8@
+0 @F777@ FAM
+1 HUSB @I1554@
+1 WIFE @I1555@
+1 CHIL @I777@
+1 SOUR @SFKG4@
+0 @F778@ FAM
+1 HUSB @I1556@
+1 WIFE @I1557@
+1 CHIL @I778@
+1 MARR
+2 DATE ABT 1700
+2 SOUR @SFKG5@
+2 SOUR @SFKG2@
+1 SOUR @SFKG9@
+1 SOUR @SFKG5@
+1 SOUR @SFKG10@
+0 @F779@ FAM
+1 HUSB @I1558@
+1 WIFE @I1559@
+1 CHIL @I779@
+1 MARR
+2 DATE 1 JUN 1717
+2 SOUR @SFKG6@
+2 SOUR @SFKG5@
+1 SOUR @SFKG11@
+1 SOUR @SFKG6@
+1 SOUR @SFKG12@
+0 @F782@ FAM
+1 HUSB @I1564@
+1 WIFE @I1565@
+1 CHIL @I782@
+1 SOUR @SFKG24@
+1 SOUR @SFKG22@
+1 SOUR @SFKG25@
 0 @F900@ FAM
 1 HUSB @I1800@
 1 WIFE @I1801@
@@ -37386,9 +38596,46 @@
 1 HUSB @I3084@
 1 WIFE @I3085@
 1 CHIL @I1542@
+1 CHIL @I1549@
+1 MARR
+2 DATE 1676
+2 SOUR @SFKG27@
+2 SOUR @SFKG34@
+1 SOUR @SFKG28@
 1 SOUR @STE29@
 1 SOUR @STE27@
 1 SOUR @STE32@
+1 SOUR @SFKG29@
+0 @F1552@ FAM
+1 HUSB @I3104@
+1 WIFE @I3105@
+1 CHIL @I1552@
+1 SOUR @SFKG13@
+1 SOUR @SFKG7@
+0 @F1553@ FAM
+1 HUSB @I3106@
+1 WIFE @I3107@
+1 CHIL @I1553@
+1 CHIL @I3085@
+1 SOUR @SFKG14@
+1 SOUR @SFKG8@
+0 @F1557@ FAM
+1 HUSB @I3114@
+1 WIFE @I3115@
+1 CHIL @I1557@
+1 SOUR @SFKG15@
+1 SOUR @SFKG10@
+0 @F1558@ FAM
+1 HUSB @I3116@
+1 WIFE @I3117@
+1 CHIL @I1558@
+1 SOUR @SFKG16@
+1 SOUR @SFKG11@
+0 @F1565@ FAM
+1 HUSB @I3130@
+1 WIFE @I3131@
+1 CHIL @I1565@
+1 SOUR @SFKG25@
 0 @F1800@ FAM
 1 HUSB @I3600@
 1 WIFE @I3601@
@@ -37738,6 +38985,24 @@
 1 SOUR @SBCH8@
 1 SOUR @SBCH9@
 1 SOUR @SBCH10@
+0 @F3084@ FAM
+1 HUSB @I6168@
+1 WIFE @I6169@
+1 CHIL @I3084@
+1 SOUR @SFKG28@
+0 @F3106@ FAM
+1 HUSB @I6212@
+1 WIFE @I6213@
+1 CHIL @I3106@
+1 SOUR @SFKG17@
+1 SOUR @SFKG14@
+0 @F3116@ FAM
+1 HUSB @I6232@
+1 WIFE @I6233@
+1 CHIL @I3116@
+1 SOUR @SFKG18@
+1 SOUR @SFKG16@
+1 SOUR @SFKG19@
 0 @F3600@ FAM
 1 HUSB @I7200@
 1 WIFE @I7201@
@@ -44646,4 +45911,154 @@
 0 @SCAV20@ SOUR
 1 TITL Filae • Egisto Cavallini cité dans trois mariages, recherche avec le prénom Marie pour la conjointe
 1 NOTE https://www.filae.com/search?ln=Cavallini&fn=Egisto&pfn=Marie
+0 @STE36@ SOUR
+1 TITL AD Moselle • Téterchen, naissance le 2 et baptême le 3 décembre 1792 de Pierre, fils de feu Pierre Leidinger et d’Anne Possert, à droite · 9 NUM /5E461, vue 37
+1 NOTE https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/37
+0 @SFK1@ SOUR
+1 TITL AD Moselle • Falck, mariage d’Étienne Gaudron et Angélique Engler, 30 décembre 1809, n° 26 · 9 NUM /1MIE208/1, vue 65
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/65
+0 @SFK2@ SOUR
+1 TITL AD Moselle • Falck, mariage d’Étienne Gaudron et Angélique Engler, n° 26, suite · 9 NUM /1MIE208/1, vue 66
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/66
+0 @SFK3@ SOUR
+1 TITL AD Moselle • Falck, mariage de Jean Schlitter et Catherine Engler, 5 février 1810, n° 7 · 9 NUM /1MIE208/1, vue 71
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/71
+0 @SFK4@ SOUR
+1 TITL AD Moselle • Falck, décès d’Angélique Engler, 29 mai 1832, n° 21 · 9 NUM /1MIE208/1, vue 382
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/382
+0 @SFK5@ SOUR
+1 TITL AD Moselle • Falck, décès d’Étienne Gaudron, 5 mai 1854, n° 7 · 9 NUM /1MIE208/2, vue 23
+1 NOTE https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/23
+0 @SFK6@ SOUR
+1 TITL AD Moselle • Falck, décès de Jean Pierre Nessler, 16 novembre 1807, n° 30 · 9 NUM /1MIE208/1, vue 33
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/33
+0 @SFK7@ SOUR
+1 TITL AD Moselle • Falck, décès de Catherine Gaudron, veuve Nessler, 29 janvier 1810, n° 5 · 9 NUM /1MIE208/1, vue 70
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/70
+0 @SFK8@ SOUR
+1 TITL AD Moselle • Falck, décès de Henry Nessler, 16 février 1818, n° 5 · 9 NUM /1MIE208/1, vue 46
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/46
+0 @SFK9@ SOUR
+1 TITL AD Moselle • Falck, suite du décès de Henry Nessler et mariage de Pierre Leydinger et Élisabeth Nesseler, 26 février 1818, n° 6 · 9 NUM /1MIE208/1, vue 47
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/47
+0 @SFK10@ SOUR
+1 TITL AD Moselle • Falck, mariage de Pierre Leydinger et Élisabeth Nesseler, n° 6, suite · 9 NUM /1MIE208/1, vue 48
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/48
+0 @SFK11@ SOUR
+1 TITL AD Moselle • Falck, décès d’Élisabeth Leidinger, 14 mars 1832, n° 12 · 9 NUM /1MIE208/1, vue 379
+1 NOTE https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/379
+0 @SFKG1@ SOUR
+1 TITL Geneanet • anniekorzen, Christophe Gaudron
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&p=christophe
+0 @SFKG2@ SOUR
+1 TITL Geneanet • anniekorzen, Anne Marie Borr
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=borr&oc=1&p=anne+marie
+0 @SFKG3@ SOUR
+1 TITL Geneanet • anniekorzen, Jean Henry Gaudron
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&p=jean+henry
+0 @SFKG4@ SOUR
+1 TITL Geneanet • anniekorzen, Anne Élisabeth Bastong
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=bastong&p=anne+elisabeth
+0 @SFKG5@ SOUR
+1 TITL Geneanet • anniekorzen, Pierre Borr
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=borr&oc=1&p=pierre
+0 @SFKG6@ SOUR
+1 TITL Geneanet • anniekorzen, Marie Berviller
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=berviller&oc=2&p=marie
+0 @SFKG7@ SOUR
+1 TITL Geneanet • anniekorzen, Jean Gaspard Gaudiron
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudiron&p=jean+gaspard
+0 @SFKG8@ SOUR
+1 TITL Geneanet • anniekorzen, Marie Marguerite Zimmer
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&p=marie+marguerite
+0 @SFKG9@ SOUR
+1 TITL Geneanet • anniekorzen, Nicolas Borr
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=borr&p=nicolas
+0 @SFKG10@ SOUR
+1 TITL Geneanet • anniekorzen, Anne Theobald
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=theobald&p=anne
+0 @SFKG11@ SOUR
+1 TITL Geneanet • anniekorzen, Jacques Berviller
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=berviller&oc=3&p=jacques
+0 @SFKG12@ SOUR
+1 TITL Geneanet • anniekorzen, Élisabeth Meyer
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=meyer&p=elisabeth
+0 @SFKG13@ SOUR
+1 TITL Geneanet • anniekorzen, Jean Henri Gadiron
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=gadiron&p=jean+henri
+0 @SFKG14@ SOUR
+1 TITL Geneanet • anniekorzen, Johann Zimmer
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&p=johann
+0 @SFKG15@ SOUR
+1 TITL Geneanet • anniekorzen, Henri Theobald
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=theobald&p=henri
+0 @SFKG16@ SOUR
+1 TITL Geneanet • anniekorzen, Jean Berviller
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=berviller&p=jean
+0 @SFKG17@ SOUR
+1 TITL Geneanet • anniekorzen, Jean Zimmer
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=30&p=jean
+0 @SFKG18@ SOUR
+1 TITL Geneanet • anniekorzen, Nicolas Berviller
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=berviller&oc=1&p=nicolas
+0 @SFKG19@ SOUR
+1 TITL Geneanet • anniekorzen, Catherine Kuntz
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=kuntz&p=catherine
+0 @SFKG20@ SOUR
+1 TITL Geneanet • anniekorzen, André Engler
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=engler&oc=1&p=andre
+0 @SFKG21@ SOUR
+1 TITL Geneanet • anniekorzen, Catherine Zimmer
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=15&p=catherine
+0 @SFKG22@ SOUR
+1 TITL Geneanet • anniekorzen, François Zimmer
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=4&p=francois
+0 @SFKG23@ SOUR
+1 TITL Geneanet • anniekorzen, Anne Élisabeth Gaudron
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&oc=2&p=anne+elisabeth
+0 @SFKG24@ SOUR
+1 TITL Geneanet • anniekorzen, Adam Zimmer
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=2&p=adam
+0 @SFKG25@ SOUR
+1 TITL Geneanet • anniekorzen, Élisabeth Reinert
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=reinert&oc=1&p=elisabeth
+0 @SFKG26@ SOUR
+1 TITL Geneanet • anniekorzen, Simon Gaudron
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&p=simon
+0 @SFKG27@ SOUR
+1 TITL Geneanet • anniekorzen, Catherine Sacksteder
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=sacksteder&p=catherine
+0 @SFKG28@ SOUR
+1 TITL Geneanet • anniekorzen, Benedict Sacksteder
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=sacksteder&p=benedict
+0 @SFKG29@ SOUR
+1 TITL Geneanet • anniekorzen, Catherine Zimmer, épouse Sacksteder
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=1&p=catherine
+0 @SFKG30@ SOUR
+1 TITL Geneanet • anniekorzen, Élisabeth Gaudron, épouse Decker
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&oc=1&p=elisabeth
+0 @SFKG31@ SOUR
+1 TITL Geneanet • anniekorzen, Angélique Engler
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=fr&n=engler&p=angelique
+0 @SFKG32@ SOUR
+1 TITL Geneanet • pampaloma, Élisabeth Nessler
+1 NOTE https://gw.geneanet.org/pampaloma?lang=fr&n=nessler&p=elisabeth
+0 @SFKG33@ SOUR
+1 TITL Geneanet • pampaloma, Anne Catherine Gaudron
+1 NOTE https://gw.geneanet.org/pampaloma?lang=fr&n=gaudron&oc=3&p=anne+catherine
+0 @SFKG34@ SOUR
+1 TITL Geneanet • pampaloma, Mathis Gaudron
+1 NOTE https://gw.geneanet.org/pampaloma?lang=fr&n=gaudron&oc=1&p=mathis
+0 @SFKG35@ SOUR
+1 TITL Geneanet • pampaloma, Marguerite Wagner
+1 NOTE https://gw.geneanet.org/pampaloma?lang=fr&n=wagner&oc=17&p=marguerite
+0 @SLGF1@ SOUR
+1 TITL Geneanet • nadette57880, Nikolaus Breyer, de Sulzbach
+1 NOTE https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus
+0 @SLGF2@ SOUR
+1 TITL Geneanet • nadette57880, Maria Langenfeld, de Limbach
+1 NOTE https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria
+0 @SLGF3@ SOUR
+1 TITL Geneanet • betiur01, Maria Langenfeld et ses grands-parents
+1 NOTE https://gw.geneanet.org/betiur01?lang=fr&n=langenfeld&oc=3&p=maria
 0 TRLR

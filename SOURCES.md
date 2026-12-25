@@ -2109,6 +2109,56 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CAV18 | [Filae • Alba Marie Cavallini, recherche du mariage en 1929 avec les prénoms Egisto et Marie](https://www.filae.com/search?ln=Cavallini&fn=Alba&ffn=Egisto&mfn=Marie&sy=1929&ey=1929) | 0 |
 | CAV19 | [Filae • Charles Otello Mario Cavallini, recherche du mariage en 1933 avec les prénoms Egisto et Marie](https://www.filae.com/search?ln=Cavallini&fn=Charles&ffn=Egisto&mfn=Marie&sy=1933&ey=1933) | 0 |
 | CAV20 | [Filae • Egisto Cavallini cité dans trois mariages, recherche avec le prénom Marie pour la conjointe](https://www.filae.com/search?ln=Cavallini&fn=Egisto&pfn=Marie) | 0 |
+| TE36 | [AD Moselle • Téterchen, naissance le 2 et baptême le 3 décembre 1792 de Pierre, fils de feu Pierre Leidinger et d’Anne Possert, à droite · 9 NUM /5E461, vue 37](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/37) | 3 |
+| FK1 | [AD Moselle • Falck, mariage d’Étienne Gaudron et Angélique Engler, 30 décembre 1809, n° 26 · 9 NUM /1MIE208/1, vue 65](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/65) | 7 |
+| FK2 | [AD Moselle • Falck, mariage d’Étienne Gaudron et Angélique Engler, n° 26, suite · 9 NUM /1MIE208/1, vue 66](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/66) | 7 |
+| FK3 | [AD Moselle • Falck, mariage de Jean Schlitter et Catherine Engler, 5 février 1810, n° 7 · 9 NUM /1MIE208/1, vue 71](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/71) | 3 |
+| FK4 | [AD Moselle • Falck, décès d’Angélique Engler, 29 mai 1832, n° 21 · 9 NUM /1MIE208/1, vue 382](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/382) | 2 |
+| FK5 | [AD Moselle • Falck, décès d’Étienne Gaudron, 5 mai 1854, n° 7 · 9 NUM /1MIE208/2, vue 23](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/23) | 3 |
+| FK6 | [AD Moselle • Falck, décès de Jean Pierre Nessler, 16 novembre 1807, n° 30 · 9 NUM /1MIE208/1, vue 33](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/33) | 1 |
+| FK7 | [AD Moselle • Falck, décès de Catherine Gaudron, veuve Nessler, 29 janvier 1810, n° 5 · 9 NUM /1MIE208/1, vue 70](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/70) | 1 |
+| FK8 | [AD Moselle • Falck, décès de Henry Nessler, 16 février 1818, n° 5 · 9 NUM /1MIE208/1, vue 46](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/46) | 1 |
+| FK9 | [AD Moselle • Falck, suite du décès de Henry Nessler et mariage de Pierre Leydinger et Élisabeth Nesseler, 26 février 1818, n° 6 · 9 NUM /1MIE208/1, vue 47](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/47) | 2 |
+| FK10 | [AD Moselle • Falck, mariage de Pierre Leydinger et Élisabeth Nesseler, n° 6, suite · 9 NUM /1MIE208/1, vue 48](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/48) | 2 |
+| FK11 | [AD Moselle • Falck, décès d’Élisabeth Leidinger, 14 mars 1832, n° 12 · 9 NUM /1MIE208/1, vue 379](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/379) | 0 |
+| FKG1 | [Geneanet • anniekorzen, Christophe Gaudron](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&p=christophe) | 2 |
+| FKG2 | [Geneanet • anniekorzen, Anne Marie Borr](https://gw.geneanet.org/anniekorzen?lang=fr&n=borr&oc=1&p=anne+marie) | 2 |
+| FKG3 | [Geneanet • anniekorzen, Jean Henry Gaudron](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&p=jean+henry) | 3 |
+| FKG4 | [Geneanet • anniekorzen, Anne Élisabeth Bastong](https://gw.geneanet.org/anniekorzen?lang=fr&n=bastong&p=anne+elisabeth) | 3 |
+| FKG5 | [Geneanet • anniekorzen, Pierre Borr](https://gw.geneanet.org/anniekorzen?lang=fr&n=borr&oc=1&p=pierre) | 3 |
+| FKG6 | [Geneanet • anniekorzen, Marie Berviller](https://gw.geneanet.org/anniekorzen?lang=fr&n=berviller&oc=2&p=marie) | 2 |
+| FKG7 | [Geneanet • anniekorzen, Jean Gaspard Gaudiron](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudiron&p=jean+gaspard) | 3 |
+| FKG8 | [Geneanet • anniekorzen, Marie Marguerite Zimmer](https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&p=marie+marguerite) | 2 |
+| FKG9 | [Geneanet • anniekorzen, Nicolas Borr](https://gw.geneanet.org/anniekorzen?lang=fr&n=borr&p=nicolas) | 2 |
+| FKG10 | [Geneanet • anniekorzen, Anne Theobald](https://gw.geneanet.org/anniekorzen?lang=fr&n=theobald&p=anne) | 2 |
+| FKG11 | [Geneanet • anniekorzen, Jacques Berviller](https://gw.geneanet.org/anniekorzen?lang=fr&n=berviller&oc=3&p=jacques) | 3 |
+| FKG12 | [Geneanet • anniekorzen, Élisabeth Meyer](https://gw.geneanet.org/anniekorzen?lang=fr&n=meyer&p=elisabeth) | 1 |
+| FKG13 | [Geneanet • anniekorzen, Jean Henri Gadiron](https://gw.geneanet.org/anniekorzen?lang=fr&n=gadiron&p=jean+henri) | 2 |
+| FKG14 | [Geneanet • anniekorzen, Johann Zimmer](https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&p=johann) | 3 |
+| FKG15 | [Geneanet • anniekorzen, Henri Theobald](https://gw.geneanet.org/anniekorzen?lang=fr&n=theobald&p=henri) | 2 |
+| FKG16 | [Geneanet • anniekorzen, Jean Berviller](https://gw.geneanet.org/anniekorzen?lang=fr&n=berviller&p=jean) | 3 |
+| FKG17 | [Geneanet • anniekorzen, Jean Zimmer](https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=30&p=jean) | 2 |
+| FKG18 | [Geneanet • anniekorzen, Nicolas Berviller](https://gw.geneanet.org/anniekorzen?lang=fr&n=berviller&oc=1&p=nicolas) | 2 |
+| FKG19 | [Geneanet • anniekorzen, Catherine Kuntz](https://gw.geneanet.org/anniekorzen?lang=fr&n=kuntz&p=catherine) | 1 |
+| FKG20 | [Geneanet • anniekorzen, André Engler](https://gw.geneanet.org/anniekorzen?lang=fr&n=engler&oc=1&p=andre) | 3 |
+| FKG21 | [Geneanet • anniekorzen, Catherine Zimmer](https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=15&p=catherine) | 3 |
+| FKG22 | [Geneanet • anniekorzen, François Zimmer](https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=4&p=francois) | 2 |
+| FKG23 | [Geneanet • anniekorzen, Anne Élisabeth Gaudron](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&oc=2&p=anne+elisabeth) | 1 |
+| FKG24 | [Geneanet • anniekorzen, Adam Zimmer](https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=2&p=adam) | 2 |
+| FKG25 | [Geneanet • anniekorzen, Élisabeth Reinert](https://gw.geneanet.org/anniekorzen?lang=fr&n=reinert&oc=1&p=elisabeth) | 3 |
+| FKG26 | [Geneanet • anniekorzen, Simon Gaudron](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&p=simon) | 1 |
+| FKG27 | [Geneanet • anniekorzen, Catherine Sacksteder](https://gw.geneanet.org/anniekorzen?lang=fr&n=sacksteder&p=catherine) | 1 |
+| FKG28 | [Geneanet • anniekorzen, Benedict Sacksteder](https://gw.geneanet.org/anniekorzen?lang=fr&n=sacksteder&p=benedict) | 3 |
+| FKG29 | [Geneanet • anniekorzen, Catherine Zimmer, épouse Sacksteder](https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=1&p=catherine) | 1 |
+| FKG30 | [Geneanet • anniekorzen, Élisabeth Gaudron, épouse Decker](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&oc=1&p=elisabeth) | 0 |
+| FKG31 | [Geneanet • anniekorzen, Angélique Engler](https://gw.geneanet.org/anniekorzen?lang=fr&n=engler&p=angelique) | 1 |
+| FKG32 | [Geneanet • pampaloma, Élisabeth Nessler](https://gw.geneanet.org/pampaloma?lang=fr&n=nessler&p=elisabeth) | 1 |
+| FKG33 | [Geneanet • pampaloma, Anne Catherine Gaudron](https://gw.geneanet.org/pampaloma?lang=fr&n=gaudron&oc=3&p=anne+catherine) | 2 |
+| FKG34 | [Geneanet • pampaloma, Mathis Gaudron](https://gw.geneanet.org/pampaloma?lang=fr&n=gaudron&oc=1&p=mathis) | 4 |
+| FKG35 | [Geneanet • pampaloma, Marguerite Wagner](https://gw.geneanet.org/pampaloma?lang=fr&n=wagner&oc=17&p=marguerite) | 3 |
+| LGF1 | [Geneanet • nadette57880, Nikolaus Breyer, de Sulzbach](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus) | 2 |
+| LGF2 | [Geneanet • nadette57880, Maria Langenfeld, de Limbach](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria) | 8 |
+| LGF3 | [Geneanet • betiur01, Maria Langenfeld et ses grands-parents](https://gw.geneanet.org/betiur01?lang=fr&n=langenfeld&oc=3&p=maria) | 4 |
 
 ## Pistes annexes
 

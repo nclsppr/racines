@@ -838,7 +838,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 406 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 414 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -1412,9 +1412,9 @@ Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295
 
 ### Kieffer ou Leydinger
 
-Le 15 janvier 1793, Anne Possert, veuve de Pierre, se remarie à Téterchen avec un autre fileur de laine, Jean Kieffer. En 1817, un charpentier de 25 ans reconnaît à Falck une fille prénommée Élisabeth, née d’Élisabeth Nesseler. Le registre le nomme trois fois Pierre Kieffer ou Leydinger. La table n’a gardé que Kieffer. En juillet 1830, Anne meurt chez son fils Pierre Leidinger à Falck. Le décès la désigne précisément comme veuve de Jean Kieffer. La naissance de Pierre reste à retrouver pour comprendre à quel moment les deux noms ont été employés.
+Le 15 janvier 1793, Anne Possert, veuve de Pierre, se remarie à Téterchen avec un autre fileur de laine, Jean Kieffer. En 1817, un charpentier de 25 ans reconnaît à Falck une fille prénommée Élisabeth, née d’Élisabeth Nesseler. Le registre le nomme trois fois Pierre Kieffer ou Leydinger. La table n’a gardé que Kieffer. En juillet 1830, Anne meurt chez son fils Pierre Leidinger à Falck. Le décès la désigne précisément comme veuve de Jean Kieffer. Son baptême, retrouvé depuis à Téterchen, donne une explication possible à ce double nom.
 
-Sources · [TE16](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/50) · [TE12](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/175) · [TE13](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/176) · [TE17](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/354) · [TE18](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/352) · [LY34](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/8) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298)
+Sources · [TE36](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/37) · [TE16](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/50) · [TE12](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/175) · [TE13](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/176) · [TE17](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/354) · [TE18](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/352) · [LY34](https://www.archives57.com/ark:/23948/1158235.1898338/dao/0/8) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298)
 
 ### La fille d’un mineur de Falck
 
@@ -1574,9 +1574,9 @@ Sources · [SW6](https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=pet
 
 ### À Falck, deux actes corrigent une lecture
 
-À quatre heures de l’après-midi le 19 mars 1820, Étienne Gaudron déclare que Marguerite est née la veille à onze heures du soir. Le mariage de 1848 donne le 28 mars. La page suivante nomme Étienne, tisserand, et Angélique Engler, morte à Falck le 24 mai 1832. Étienne a 43 ans en 1820 et 71 en 1848. En 1854 pourtant, à la mort de sa fille, on ne lui en donne que 65.
+À quatre heures de l’après-midi le 19 mars 1820, Étienne Gaudron déclare que Marguerite est née la veille à onze heures du soir. Le mariage de 1848 donne le 28 mars. La page suivante nomme Étienne, tisserand, et Angélique Engler, morte à Falck selon l’acte le 24 mai 1832. Le registre des décès corrige aussi cette date, c’est le 29 mai à midi. Étienne a 43 ans en 1820 et 71 en 1848. En 1854 pourtant, à la mort de sa fille, on ne lui en donne que 65. Son mariage de 1809 tranche. Il est né à Falck le 1er mars 1777.
 
-Sources · [GA1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LY31](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/603) · [GA2](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22)
+Sources · [GA1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LY31](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/603) · [GA2](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22) · [FK1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/65) · [FK4](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/382)
 
 ### Les deux familles du charpentier
 
@@ -1622,9 +1622,9 @@ Sources · [LF5](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/328
 
 ### Jean Pierre Nessler et Catherine Gaudron
 
-Le 13 mars 1860 à cinq heures du soir, Pierre Leidinger, charpentier, vient déclarer la mort de son épouse. Élisabeth Nessler est morte chez elle à Falck, quatre heures plus tôt. Elle avait 73 ans selon la déclaration. L’acte nomme ses parents, Jean Pierre Nessler et Catherine Gaudron, tous deux morts avant elle. Le nom Gaudron revient dans la famille de sa belle-fille Marguerite. Aucun acte ne relie encore les deux femmes par le sang.
+Le 13 mars 1860 à cinq heures du soir, Pierre Leidinger, charpentier, vient déclarer la mort de son épouse. Élisabeth Nessler est morte chez elle à Falck, quatre heures plus tôt. Elle avait 73 ans selon la déclaration, 69 en réalité. L’acte nomme ses parents, Jean Pierre Nessler et Catherine Gaudron, tous deux morts avant elle. Le nom Gaudron revient dans la famille de sa belle-fille Marguerite. Selon les arbres en ligne, les grands-mères des mariés de 1848 étaient cousines germaines. Jean Pierre, mineur, était mort à Falck le 16 novembre 1807 et Catherine le 29 janvier 1810.
 
-Sources · [LF9](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/125) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [GA1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193)
+Sources · [FK6](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/33) · [FK7](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/70) · [LF9](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/125) · [LY36](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/298) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [GA1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/193)
 
 ### Catherine Decker, née le jour de Noël
 
@@ -1685,6 +1685,30 @@ Sources · [LY129](https://geneabriey.fr/patronymes/livresDesFamilles.php) · [L
 À Brebach, en Sarre, deux naissances au nom d’Emil Mohr figurent à la même page, n° 57 en 1903 et n° 583 en 1907. L’index ne donne pas de second prénom. Un Emil Mohr y épouse Maria Luise Pitz en 1929, et un décès du même nom est inscrit en 1989. Rien ne permet d’attribuer l’une de ces mentions à l’époux de Rose Walter. Ces pistes restent en dehors de l’arbre.
 
 Sources · [SAW19](https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf#page=77) · [SAW20](https://scopearchiv.saarbruecken.de/Dateien/69/D349904.pdf#page=29) · [SAW21](https://scopearchiv.saarbruecken.de/Dateien/69/D349902.pdf#page=57) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
+
+### Né neuf mois et demi après la mort de son père
+
+Pierre Leidinger, fileur de laine à Téterchen, meurt le 18 février 1792. Le 2 décembre, à quatre heures et demie de l’après-midi, sa veuve Anne Possert met au monde un garçon. On le baptise le lendemain. Le registre est plein et le maire a dû y ajouter une feuille. Le curé écrit que l’enfant, prénommé Pierre, est le fils légitime du défunt. Il s’est pourtant écoulé 288 jours, ce qui est long pour une grossesse, sans être impossible. La marraine s’appelle Anne Kieffer. Son père Jean est veuf de Catherine Petit. Six semaines plus tard, le 15 janvier 1793, Jean Kieffer épouse Anne Possert. Vingt-cinq ans après, quand Pierre reconnaît sa propre fille à Falck, on l’inscrit comme Kieffer ou Leydinger. A-t-il porté le nom du beau-père qui l’a élevé, ou savait-on autre chose au village ? Les actes ne le disent pas. Tous les Leydinger de cette branche descendent de cet enfant.
+
+Sources · [TE36](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/37) · [TE3](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/23) · [TE16](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/50) · [TE12](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/175) · [FK9](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/47) · [FK10](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/48)
+
+### Morts le même jour à Falck
+
+Le 21 germinal an IX, un 11 avril 1801, le tisserand André Engler et sa femme Catherine Zimmer meurent tous les deux à Falck. Leur fille Angélique a 23 ans et Catherine, la cadette, en a 18. Ni l’un ni l’autre des mariages des deux sœurs n’explique ce double décès. Maladie, accident ? L’acte de 1801 pourrait le dire. Le 30 décembre 1809, Angélique épouse Étienne Gaudron, tisserand lui aussi. Leurs filles Catherine et Louise Élisabeth ont déjà sept et deux ans. Son oncle François Zimmer, cordonnier, est là à la place des parents. Cinq semaines plus tard, Catherine épouse à son tour un ancien soldat du 85e régiment de ligne, Jean Schlitter.
+
+Sources · [FK1](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/65) · [FK2](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/66) · [FK3](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/71)
+
+### Dix jours entre un deuil et une noce
+
+Le 16 février 1818, à six heures du soir, Henry Nessler meurt à 36 ans. Il était tisserand. C’est Pierre Leydinger, le compagnon de sa sœur Élisabeth, qui vient déclarer le décès. Dix jours plus tard, le 26, Pierre et Élisabeth se marient dans la même mairie. Ils reconnaissent leur petite Élisabeth, née en décembre. Elle meurt le 14 mars 1832, à 14 ans. Angélique Engler, la mère de leur future belle-fille Marguerite, meurt en mai de la même année.
+
+Sources · [FK8](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/46) · [FK9](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/47) · [FK10](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/48) · [FK11](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/379) · [FK4](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/382)
+
+### Des cousines des deux côtés du mariage
+
+En 1848, Pierre Leidinger épouse Marguerite Gaudron. Selon deux arbres en ligne, Catherine Gaudron, la grand-mère de Pierre, et Catherine Zimmer, celle de Marguerite, étaient cousines germaines. Toutes deux descendaient de Simon Gaudron, laboureur, et de Catherine Sacksteder, mariés en 1717. Ce couple figure donc deux fois parmi les ancêtres de Lucien. Après la mort de Marguerite, Pierre épouse Catherine Decker. Sa mère Élisabeth Gaudron serait la sœur d’Étienne, ce qui ferait des deux épouses des cousines germaines. Les registres de Falck antérieurs à la Révolution peuvent confirmer ces liens.
+
+Sources · [FKG26](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&p=simon) · [FKG34](https://gw.geneanet.org/pampaloma?lang=fr&n=gaudron&oc=1&p=mathis) · [FKG33](https://gw.geneanet.org/pampaloma?lang=fr&n=gaudron&oc=3&p=anne+catherine) · [FKG23](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&oc=2&p=anne+elisabeth) · [FKG21](https://gw.geneanet.org/anniekorzen?lang=fr&n=zimmer&oc=15&p=catherine) · [FKG30](https://gw.geneanet.org/anniekorzen?lang=fr&n=gaudron&oc=1&p=elisabeth) · [LY30](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/602) · [LF7](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/59)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -2294,9 +2318,9 @@ Sources · [BR31](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/37
 
 ### De Holz à Wadgassen
 
-Le livre des familles de Wadgassen, tome III, notice 4596 citée par Kurt Grathwohl, et les arbres cités par Luca Breyer donnent le 31 octobre 1858 à Holz pour Christian et le 28 octobre 1885 à Wadgassen pour son mariage avec Joséphine. Les parents de Christian seraient Johann Nicolaus Breyer et Marie Langenfeld. L’index des familles de Limbach donne un mariage en 1852 entre Nikolaus Breyer de Sulzbach et Maria Langenfeld de Limbach. La naissance de Christian devra confirmer que ce sont les mêmes personnes. À Holz, les baptêmes conservés ne commencent qu’en 1897. L’inventaire de Trèves oriente vers la mairie de Heusweiler et le registre de baptêmes Kb 3 de la paroisse de Heusweiler pour l’année 1858.
+Le livre des familles de Wadgassen, tome III, notice 4596 citée par Kurt Grathwohl, et les arbres cités par Luca Breyer donnent le 31 octobre 1858 à Holz pour Christian et le 28 octobre 1885 à Wadgassen pour son mariage avec Joséphine. Les parents de Christian seraient Johann Nicolaus Breyer et Marie Langenfeld. L’index des familles de Limbach donne un mariage en 1852 entre Nikolaus Breyer de Sulzbach et Maria Langenfeld de Limbach. Cette Maria meurt à Holz le 6 novembre 1881. C’est le village natal de Christian et l’indice le plus fort pour les identifier. Nikolaus, mineur, meurt dès 1865 à Sulzbach. La naissance de Christian devra confirmer que ce sont les mêmes personnes. À Holz, les baptêmes conservés ne commencent qu’en 1897. L’inventaire de Trèves oriente vers la mairie de Heusweiler et le registre de baptêmes Kb 3 de la paroisse de Heusweiler pour l’année 1858.
 
-Sources · [KG7](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&p=christian) · [KG8](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=josephine+sabine) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [SB3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=53) · [TR1](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=152) · [TR2](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=146)
+Sources · [KG7](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&p=christian) · [KG8](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=josephine+sabine) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [SB3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=53) · [LGF1](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria) · [TR1](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=152) · [TR2](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=146)
 
 ### Orpheline de père à quatre ans
 

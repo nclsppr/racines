@@ -63,7 +63,7 @@ assert(!people[11064].mother);
 assert.equal(dossiers.sarre.sections[passagesDirects.lengefeld[1]][0].includes('1482'),true);
 const leydinger=Object.values(people).filter(p=>p.leydinger||p.walter);
 assert(leydinger.every(p=>dossiers.originesleydinger.ids.includes(p.id)));
-assert.equal(Math.max(...leydinger.map(p=>p.generation))-people[6].generation+1,10);
+assert.equal(Math.max(...leydinger.map(p=>p.generation))-people[6].generation+1,11);
 for (const n of [10,12,13]) {
   const p=people[n];
   assert(people[p.father].child===n && people[p.mother].child===n);
