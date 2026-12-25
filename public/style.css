@@ -351,10 +351,6 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .prints img{display:block;width:100%;aspect-ratio:1.4;object-fit:contain;background:var(--raised);border-radius:var(--round);margin-bottom:6px}
 .doclink{display:flex;align-items:center;gap:8px;width:fit-content;font-weight:500;font-size:15px;margin:12px 0}.doclink .icon{width:16px}
 .to-lineages{margin-top:12px}
-.prints.proofs{grid-template-columns:1fr}
-.proofs button{width:100%;cursor:zoom-in}
-.proofs img{aspect-ratio:3/4;max-height:min(480px,58dvh);object-fit:contain}
-.proofs small{display:flex;align-items:center;justify-content:center;gap:6px;color:var(--link)}
 .child-record{font-size:15px;margin:6px 0 14px;overflow-wrap:anywhere}
 .child-record small{display:block}
 .child-record button{display:flex;gap:7px;align-items:flex-start;text-align:left;min-height:40px;padding:8px 0;color:var(--link)}

@@ -174,7 +174,7 @@ assert(!datesInScope().some(a=>a.p.id===930004||a.p.id===49));
 assert(!chrono().includes('Lien à vérifier'));
 assert(!kinLinks(6).includes('930004'));
 assert(kinLinks(1).includes('900001'));
-assert.equal(livretPhotos.length,6);
+assert(!Object.values(images).some(path=>path.includes('livret')));
 assert.equal(dossiers.livret.sections.length,6);
 for(const [i,pair] of Object.entries(livretSection)){
  const p=kinName(+i);

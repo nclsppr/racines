@@ -65,7 +65,7 @@ function openReference(){
  const leaf=/^livret-([1-6])$/.exec(key);
  if(leaf){
    const passage=Number(leaf[1])-1;
-   album=2;go(4);light(livretPhotos[passage],{key:'livret',passage});return;
+   familyTab=1;familySide='all';go(1);return dossier('livret',passage);
  }
  if(key==='magasin'||key==='mariage'){album=2;go(4);light(key==='magasin'?11:10);return}
  if(key==='metiers'||key==='photos'){album=key==='metiers'?1:2;go(4);return}

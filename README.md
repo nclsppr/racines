@@ -4,7 +4,7 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## Les familles
 
-[Le livret de famille de Gérard et Chantal](https://racines.pieper.fr/#livret) · [Le mariage de 1979](https://racines.pieper.fr/#nocespieper) · [Les six photographies et leur transcription](archives/fonds/Famille/Livret.md)
+[Gérard, Chantal et leurs quatre enfants](https://racines.pieper.fr/#livret) · [Le mariage de 1979](https://racines.pieper.fr/#nocespieper)
 
 [De Falck à Beauraing](https://racines.pieper.fr/#beauraing) · [Deux frères et deux sœurs](https://racines.pieper.fr/#winenne) · [Les six générations de la branche Bartiaux](https://racines.pieper.fr/#bartiaux)
 
@@ -97,4 +97,4 @@ Les scripts Python utilisent la bibliothèque standard de Python 3.9 ou ultérie
 
 Les fiches distinguent l’état civil, les documents de famille, les témoignages et les arbres publiés. Plusieurs branches restent des pistes. Pour les sources, les précautions de lecture et les licences des bibliothèques, voir « Méthode et crédits » dans le site. Les illustrations de métiers et de paysages sont des scènes imaginées. Les [nouvelles illustrations](archives/Illustrations-metiers.md) concernent la maçonnerie, le travail rural et la couverture. Les [six gravures des bannières](archives/Illustrations-bannieres.md) accompagnent les pages et la fin de la descente. Le [logo](archives/Logo.md) est un R en forme de chêne, avec quatre feuilles et deux racines. Vingt-trois tirages proviennent des documents familiaux. La [photographie du puits Reumaux](https://commons.wikimedia.org/wiki/File:Puits_de_Reumaux.jpg), prise le 3 octobre 2017 par Alain meier, est diffusée au format réduit sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Les photographies du journal restent consultables chez l’éditeur.
 
-Ce dépôt est public. Le site autorise l’indexation par les moteurs de recherche. Le fonds contient des extraits d’état civil. Les six photographies du livret de famille sont publiées telles que Nicolas les a confiées. Les autres copies intégrales et la correspondance originale restent dans les archives personnelles.
+Ce dépôt est public. Le site autorise l’indexation par les moteurs de recherche. Le fonds contient des extraits d’état civil. Le livret de famille reste dans les archives personnelles et seules ses informations figurent dans l’arbre. Les copies intégrales et la correspondance originale restent dans les archives personnelles.
