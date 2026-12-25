@@ -3318,6 +3318,18 @@ En 1815, Sarrelouis passe de la France à la Prusse. Le 19 juillet 1820, Suzanne
 
 Sources · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [P2](https://gw.geneanet.org/pilou1964?lang=en&m=A&n=pieper&p=guillaume&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [P7](https://gw.geneanet.org/laureu?lang=en&n=pieper&p=joachim+friedrich+balthazar) · [P11](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen) · [SAL25](https://fr.wikipedia.org/wiki/Sarrelouis)
 
+### Gertrude épouse son cousin de Rosselange
+
+Suzanne a un frère, Jacques. Il se marie à Thionville en 1810, quand Sarrelouis et Thionville appartiennent encore au même département. Il devient forgeron à Rosselange, dans la vallée de l’Orne. La nouvelle frontière de 1815 sépare le frère et la sœur, sans rompre le lien. Le 8 avril 1848, Jacques Charles, le fils de Jacques, épouse à Sarrelouis Gertrude Pieper, la fille de Suzanne. Les mariés sont cousins germains et Gertrude a dix-sept ans. Elle part vivre à Rosselange, où son mari travaille aux forges. Ils ont dix enfants. L’une de leurs filles s’appelle Appoline, comme l’arrière-grand-mère morte en 1813. Gertrude meurt en février 1903, l’année où son neveu Auguste s’installe à Merlebach. La famille avait donc des cousins en Moselle bien avant l’arrivée du plombier.
+
+Sources · [SAL28](https://gw.geneanet.org/pilou1964?lang=fr&n=pieper&p=gertrude) · [SAL29](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacques) · [SAL30](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacques+charles) · [SAL31](https://gw.geneanet.org/pilou1964?lang=fr&n=goussier&p=charlotte+louise+nicole) · [SAL33](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=appoline) · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on)
+
+### Félix Mangenot, soldat de 1918
+
+Appoline Michel, la fille de Gertrude, épouse François Mangenot à Rosselange en 1885. Leur fils Félix y naît le 30 mai 1895. La Moselle est alors allemande et il porte l’uniforme de l’Allemagne pendant la guerre. Il meurt le 18 avril 1918 dans un hôpital militaire d’Ath, en Belgique, à vingt-deux ans. Le relevé le rattache au dépôt de recrues de la 81e division d’infanterie. Sa mère était la cousine germaine d’Auguste Pieper.
+
+Sources · [SAL33](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=appoline) · [SAL34](https://gw.geneanet.org/pilou1964?lang=fr&n=mangenot&p=felix)
+
 ## [La famille dans les journaux](https://racines.pieper.fr/#journaux)
 
 La cigogne chez les Leydinger, les deux pigeons de Guillaume Breyer et la première médaille de Willy. Les nouvelles de Merlebach et de Freyming, au fil des années.

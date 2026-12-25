@@ -27551,13 +27551,22 @@
 2 SURN MICHEL
 1 SEX M
 1 BIRT
-2 DATE 1791
+2 DATE 27 MAR 1791
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SSAL29@
 2 SOUR @SSAL21@
 1 DEAT
-2 DATE 1857
+2 DATE 22 JUN 1857
+2 PLAC Rosselange
+2 SOUR @SSAL29@
+2 SOUR @SSAL21@
+1 OCCU Forgeron
+2 SOUR @SSAL29@
 2 SOUR @SSAL21@
 1 FAMC @F33@
-1 NOTE Frère de Suzanne Michel selon Philippe Pillet. Il a vingt-deux ans environ à la mort de ses parents.
+1 FAMS @F960087@
+1 NOTE Frère de Suzanne Michel. Il se marie à Thionville en 1810 et s’établit à Rosselange. Il a vingt-deux ans à la mort de ses parents.
+1 SOUR @SSAL29@
 1 SOUR @SSAL21@
 0 @I960321@ INDI
 1 NAME Jacques /MICHEL/
@@ -28117,6 +28126,355 @@
 1 FAMC @F264@
 1 NOTE Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.
 1 SOUR @SSAL8@
+0 @I960361@ INDI
+1 NAME Gertrude /PIEPER/
+2 GIVN Gertrude
+2 SURN PIEPER
+1 SEX F
+1 BIRT
+2 DATE 19 JUN 1830
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SSAL28@
+1 DEAT
+2 DATE 1 FEB 1903
+2 PLAC Rosselange
+2 SOUR @SSAL28@
+1 FAMC @F16@
+1 FAMS @F960088@
+1 NOTE Sœur de Guillaume Pieper et tante d’Auguste. À dix-sept ans, elle épouse son cousin germain Jacques Charles Michel.
+1 SOUR @SSAL28@
+0 @I960362@ INDI
+1 NAME Charlotte Louise Nicole /GOUSSIER/
+2 GIVN Charlotte Louise Nicole
+2 SURN GOUSSIER
+1 SEX F
+1 BIRT
+2 DATE 3 JAN 1786
+2 PLAC Valognes
+2 SOUR @SSAL31@
+2 SOUR @SSAL29@
+1 DEAT
+2 DATE 5 MAY 1860
+2 PLAC Rosselange
+2 SOUR @SSAL31@
+2 SOUR @SSAL29@
+1 FAMS @F960087@
+1 NOTE Fille de Pierre Marie Goussier, officier au régiment de la Reine, selon Philippe Pillet.
+1 SOUR @SSAL31@
+1 SOUR @SSAL29@
+0 @I960363@ INDI
+1 NAME Christophe /MICHEL/
+2 GIVN Christophe
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1819
+2 SOUR @SSAL29@
+1 DEAT
+2 DATE 1849
+2 SOUR @SSAL29@
+1 FAMC @F960087@
+1 SOUR @SSAL29@
+0 @I960364@ INDI
+1 NAME Jacques Charles /MICHEL/
+2 GIVN Jacques Charles
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 24 JUL 1821
+2 PLAC Rosselange
+2 SOUR @SSAL30@
+2 SOUR @SSAL28@
+1 DEAT
+2 DATE 13 APR 1890
+2 PLAC Rosselange
+2 SOUR @SSAL30@
+2 SOUR @SSAL28@
+1 OCCU Ouvrier aux forges
+2 SOUR @SSAL30@
+2 SOUR @SSAL28@
+1 FAMC @F960087@
+1 FAMS @F960088@
+1 NOTE Neveu de Suzanne Michel. Il épouse à Sarrelouis sa cousine germaine Gertrude Pieper.
+1 SOUR @SSAL30@
+1 SOUR @SSAL28@
+0 @I960365@ INDI
+1 NAME Félix /MICHEL/
+2 GIVN Félix
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1824
+2 SOUR @SSAL29@
+1 FAMC @F960087@
+1 SOUR @SSAL29@
+0 @I960366@ INDI
+1 NAME Nicolas Joseph /MICHEL/
+2 GIVN Nicolas Joseph
+2 SURN MICHEL
+1 SEX M
+1 DEAT
+2 DATE 1827
+2 SOUR @SSAL29@
+1 FAMC @F960087@
+1 SOUR @SSAL29@
+0 @I960367@ INDI
+1 NAME Marie /MICHEL/
+2 GIVN Marie
+2 SURN MICHEL
+1 SEX F
+1 DEAT
+2 DATE 1841
+2 SOUR @SSAL29@
+1 FAMC @F960087@
+1 SOUR @SSAL29@
+0 @I960368@ INDI
+1 NAME Félix Auguste /MICHEL/
+2 GIVN Félix Auguste
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 26 DEC 1848
+2 PLAC Rosselange
+2 SOUR @SSAL32@
+2 SOUR @SSAL28@
+1 DEAT
+2 DATE 17 JAN 1919
+2 PLAC Rombas
+2 SOUR @SSAL32@
+2 SOUR @SSAL28@
+1 OCCU Forgeron
+2 SOUR @SSAL32@
+2 SOUR @SSAL28@
+1 FAMC @F960088@
+1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 SOUR @SSAL32@
+1 SOUR @SSAL28@
+0 @I960369@ INDI
+1 NAME Catherine Félicie /MICHEL/
+2 GIVN Catherine Félicie
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 2 AUG 1851
+2 PLAC Rosselange
+2 SOUR @SSAL35@
+2 SOUR @SSAL28@
+1 DEAT
+2 DATE 11 DEC 1890
+2 PLAC Rosselange
+2 SOUR @SSAL35@
+2 SOUR @SSAL28@
+1 FAMC @F960088@
+1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 SOUR @SSAL35@
+1 SOUR @SSAL28@
+0 @I960370@ INDI
+1 NAME Caroline Louise /MICHEL/
+2 GIVN Caroline Louise
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 19 NOV 1853
+2 PLAC Rosselange
+2 SOUR @SSAL36@
+2 SOUR @SSAL28@
+1 DEAT
+2 DATE 16 NOV 1919
+2 PLAC Rosselange
+2 SOUR @SSAL36@
+2 SOUR @SSAL28@
+1 FAMC @F960088@
+1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 SOUR @SSAL36@
+1 SOUR @SSAL28@
+0 @I960371@ INDI
+1 NAME Hyacinthe /MICHEL/
+2 GIVN Hyacinthe
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1855
+2 SOUR @SSAL28@
+1 DEAT
+2 DATE 1861
+2 SOUR @SSAL28@
+1 FAMC @F960088@
+1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 SOUR @SSAL28@
+0 @I960372@ INDI
+1 NAME Louis Charles /MICHEL/
+2 GIVN Louis Charles
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 29 NOV 1857
+2 PLAC Rosselange
+2 SOUR @SSAL37@
+2 SOUR @SSAL28@
+1 DEAT
+2 DATE 22 NOV 1915
+2 PLAC Rosselange
+2 SOUR @SSAL37@
+2 SOUR @SSAL28@
+1 FAMC @F960088@
+1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 SOUR @SSAL37@
+1 SOUR @SSAL28@
+0 @I960373@ INDI
+1 NAME Appoline /MICHEL/
+2 GIVN Appoline
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 26 JAN 1860
+2 PLAC Rosselange
+2 SOUR @SSAL33@
+2 SOUR @SSAL28@
+1 DEAT
+2 DATE 26 MAY 1940
+2 PLAC Dieuze
+2 SOUR @SSAL33@
+2 SOUR @SSAL28@
+1 FAMC @F960088@
+1 FAMS @F960089@
+1 NOTE Elle porte le prénom de son arrière-grand-mère Apolline Kreutzer, morte à Sarrelouis en 1813.
+1 SOUR @SSAL33@
+1 SOUR @SSAL28@
+0 @I960374@ INDI
+1 NAME Joseph Hyacinthe /MICHEL/
+2 GIVN Joseph Hyacinthe
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 19 SEP 1862
+2 PLAC Rosselange
+2 SOUR @SSAL38@
+2 SOUR @SSAL28@
+1 DEAT
+2 DATE 19 MAY 1937
+2 PLAC Rosselange
+2 SOUR @SSAL38@
+2 SOUR @SSAL28@
+1 FAMC @F960088@
+1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 SOUR @SSAL38@
+1 SOUR @SSAL28@
+0 @I960375@ INDI
+1 NAME François Charles /MICHEL/
+2 GIVN François Charles
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 13 JAN 1865
+2 PLAC Rosselange
+2 SOUR @SSAL39@
+2 SOUR @SSAL28@
+1 DEAT
+2 DATE 5 AUG 1920
+2 PLAC Rosselange
+2 SOUR @SSAL39@
+2 SOUR @SSAL28@
+1 FAMC @F960088@
+1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 SOUR @SSAL39@
+1 SOUR @SSAL28@
+0 @I960376@ INDI
+1 NAME Charles Louis /MICHEL/
+2 GIVN Charles Louis
+2 SURN MICHEL
+1 SEX M
+1 BIRT
+2 DATE 1869
+2 SOUR @SSAL28@
+1 DEAT
+2 DATE 1875
+2 SOUR @SSAL28@
+1 FAMC @F960088@
+1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 SOUR @SSAL28@
+0 @I960377@ INDI
+1 NAME Marie Caroline /MICHEL/
+2 GIVN Marie Caroline
+2 SURN MICHEL
+1 SEX F
+1 BIRT
+2 DATE 12 SEP 1872
+2 PLAC Rosselange
+2 SOUR @SSAL40@
+2 SOUR @SSAL28@
+1 FAMC @F960088@
+1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 SOUR @SSAL40@
+1 SOUR @SSAL28@
+0 @I960378@ INDI
+1 NAME François /MANGENOT/
+2 GIVN François
+2 SURN MANGENOT
+1 SEX M
+1 BIRT
+2 DATE 1858
+2 SOUR @SSAL33@
+2 SOUR @SSAL34@
+1 DEAT
+2 DATE 1918
+2 SOUR @SSAL33@
+2 SOUR @SSAL34@
+1 FAMS @F960089@
+1 SOUR @SSAL33@
+1 SOUR @SSAL34@
+0 @I960379@ INDI
+1 NAME Ernest Constant /MANGENOT/
+2 GIVN Ernest Constant
+2 SURN MANGENOT
+1 SEX M
+1 BIRT
+2 DATE 1886
+2 SOUR @SSAL33@
+1 DEAT
+2 DATE 1964
+2 SOUR @SSAL33@
+1 FAMC @F960089@
+1 SOUR @SSAL33@
+0 @I960380@ INDI
+1 NAME François /MANGENOT/
+2 GIVN François
+2 SURN MANGENOT
+1 SEX M
+1 BIRT
+2 DATE 1888
+2 SOUR @SSAL33@
+1 FAMC @F960089@
+1 SOUR @SSAL33@
+0 @I960381@ INDI
+1 NAME Ernestine Marie Louise /MANGENOT/
+2 GIVN Ernestine Marie Louise
+2 SURN MANGENOT
+1 SEX F
+1 BIRT
+2 DATE 1890
+2 SOUR @SSAL33@
+1 DEAT
+2 DATE 1971
+2 SOUR @SSAL33@
+1 FAMC @F960089@
+1 SOUR @SSAL33@
+0 @I960382@ INDI
+1 NAME Félix /MANGENOT/
+2 GIVN Félix
+2 SURN MANGENOT
+1 SEX M
+1 BIRT
+2 DATE 30 MAY 1895
+2 PLAC Rosselange
+2 SOUR @SSAL34@
+1 DEAT
+2 DATE 18 APR 1918
+2 PLAC Ath, Belgique
+2 SOUR @SSAL34@
+1 FAMC @F960089@
+1 NOTE Soldat de l’armée allemande, au dépôt de recrues de la 81e division d’infanterie. Il meurt à l’hôpital 668 d’Ath, à vingt-deux ans.
+1 SOUR @SSAL34@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -31152,6 +31510,53 @@
 1 SOUR @SMKP2@
 1 SOUR @SMKP3@
 1 SOUR @SMKP1@
+0 @F960087@ FAM
+1 HUSB @I960320@
+1 WIFE @I960362@
+1 CHIL @I960363@
+1 CHIL @I960364@
+1 CHIL @I960365@
+1 CHIL @I960366@
+1 CHIL @I960367@
+1 MARR
+2 DATE 7 MAY 1810
+2 PLAC Thionville
+2 SOUR @SSAL29@
+2 SOUR @SSAL31@
+1 SOUR @SSAL29@
+1 SOUR @SSAL31@
+0 @F960088@ FAM
+1 HUSB @I960364@
+1 WIFE @I960361@
+1 CHIL @I960368@
+1 CHIL @I960369@
+1 CHIL @I960370@
+1 CHIL @I960371@
+1 CHIL @I960372@
+1 CHIL @I960373@
+1 CHIL @I960374@
+1 CHIL @I960375@
+1 CHIL @I960376@
+1 CHIL @I960377@
+1 MARR
+2 DATE 8 APR 1848
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SSAL28@
+2 SOUR @SSAL30@
+1 SOUR @SSAL28@
+1 SOUR @SSAL30@
+0 @F960089@ FAM
+1 HUSB @I960378@
+1 WIFE @I960373@
+1 CHIL @I960379@
+1 CHIL @I960380@
+1 CHIL @I960381@
+1 CHIL @I960382@
+1 MARR
+2 DATE 14 SEP 1885
+2 PLAC Rosselange
+2 SOUR @SSAL33@
+1 SOUR @SSAL33@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -31672,6 +32077,7 @@
 0 @F16@ FAM
 1 HUSB @I32@
 1 WIFE @I33@
+1 CHIL @I960361@
 1 CHIL @I16@
 1 MARR
 2 DATE 19 JUL 1820
@@ -42909,4 +43315,43 @@
 0 @SSAL27@ SOUR
 1 TITL Friedrich Prinzing • Epidemics Resulting from Wars, le typhus à Metz en 1813, pages 155 et 156, Projet Gutenberg
 1 NOTE https://www.gutenberg.org/files/59822/59822-h/59822-h.htm
+0 @SSAL28@ SOUR
+1 TITL Geneanet • Philippe Pillet, Gertrude Pieper (Sarrelouis, 1830 − Rosselange, 1903) et ses dix enfants
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=pieper&p=gertrude
+0 @SSAL29@ SOUR
+1 TITL Geneanet • Philippe Pillet, Jacques Michel, forgeron, de Sarrelouis à Rosselange
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacques
+0 @SSAL30@ SOUR
+1 TITL Geneanet • Philippe Pillet, Jacques Charles Michel, ouvrier aux forges de Rosselange
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacques+charles
+0 @SSAL31@ SOUR
+1 TITL Geneanet • Philippe Pillet, Charlotte Louise Nicole Goussier, née à Valognes en 1786
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=goussier&p=charlotte+louise+nicole
+0 @SSAL32@ SOUR
+1 TITL Geneanet • Philippe Pillet, Félix Auguste Michel, forgeron
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=felix+auguste
+0 @SSAL33@ SOUR
+1 TITL Geneanet • Philippe Pillet, Appoline Michel et François Mangenot
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=appoline
+0 @SSAL34@ SOUR
+1 TITL Geneanet • Philippe Pillet, Félix Mangenot, mort à Ath le 18 avril 1918
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=mangenot&p=felix
+0 @SSAL35@ SOUR
+1 TITL Geneanet • Philippe Pillet, Catherine Félicie Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=catherine+felicie
+0 @SSAL36@ SOUR
+1 TITL Geneanet • Philippe Pillet, Caroline Louise Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=caroline+louise
+0 @SSAL37@ SOUR
+1 TITL Geneanet • Philippe Pillet, Louis Charles Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=louis+charles
+0 @SSAL38@ SOUR
+1 TITL Geneanet • Philippe Pillet, Joseph Hyacinthe Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=joseph+hyacinthe
+0 @SSAL39@ SOUR
+1 TITL Geneanet • Philippe Pillet, François Charles Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=francois+charles
+0 @SSAL40@ SOUR
+1 TITL Geneanet • Philippe Pillet, Marie Caroline Michel
+1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=marie+caroline
 0 TRLR

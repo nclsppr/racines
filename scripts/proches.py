@@ -7,7 +7,8 @@ MONTHS = dict(zip("JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split(),
 
 def date_text(value):
     translations = {**MONTHS, 'ABT':'vers','BEF':'avant','AFT':'après','BET':'entre','AND':'et','FROM':'de','TO':'à'}
-    return ' '.join(translations.get(token,token) for token in value.split())
+    text=' '.join(translations.get(token,token) for token in value.split())
+    return re.sub(r'\b1 (?=(?:%s)\b)'%'|'.join(MONTHS.values()),'1er ',text)
 
 def event_data(rows,tag):
     inside=False
@@ -17,7 +18,9 @@ def event_data(rows,tag):
             inside=line.split()[1]==tag
         elif inside and line.startswith(('2 DATE ','2 PLAC ')):
             data[line[2:6]]=line[7:]
-    return date_text(data.get('DATE','')),data.get('PLAC','')
+    # The GEDCOM keeps the German name, the site shows the French one.
+    place=data.get('PLAC','').replace('Saarlouis, Sarre, Allemagne','Sarrelouis (Saarlouis)')
+    return date_text(data.get('DATE','')),place
 
 def field(rows,tag):
     return next((x[len(tag)+1:] for x in rows if x.startswith(tag+' ')),'')

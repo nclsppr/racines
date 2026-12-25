@@ -295,7 +295,7 @@ people.append((960275,13,True,'Louise','WALTER','F',('1905','Allemagne'),None,''
 
 # Fratries de Sarrelouis selon les fiches de Philippe Pillet.
 people.extend([
- (960320, 33, False, 'Jacques', 'MICHEL', 'M', ('1791', ''), ('1857', ''), '', 'SAL21', 'Frère de Suzanne Michel selon Philippe Pillet. Il a vingt-deux ans environ à la mort de ses parents.'),
+ (960320, 33, False, 'Jacques', 'MICHEL', 'M', ('27 MAR 1791', 'Sarrelouis (Saarlouis)'), ('22 JUN 1857', 'Rosselange'), 'Forgeron', 'SAL29 SAL21', 'Frère de Suzanne Michel. Il se marie à Thionville en 1810 et s’établit à Rosselange. Il a vingt-deux ans à la mort de ses parents.'),
  (960321, 66, False, 'Jacques', 'MICHEL', 'M', ('1750', ''), None, '', 'SAL1', 'Enfant de Charles Alexandre Michel et d’Angélique Augustin selon Philippe Pillet.'),
  (960322, 66, False, 'Catharina', 'MICHEL', 'F', ('1760', ''), None, '', 'SAL1', 'Enfant de Charles Alexandre Michel et d’Angélique Augustin selon Philippe Pillet.'),
  (960323, 66, False, 'Magdalena', 'MICHEL', 'F', ('ABT 1766', ''), ('26 NOV 1831', ''), '', 'SAL1', 'Fille de Charles Alexandre Michel selon Philippe Pillet. Sa mère aurait eu environ quarante-sept ans à sa naissance. L’année est à vérifier.'),
@@ -336,4 +336,35 @@ people.extend([
  (960358, 264, False, 'Anne Marie', 'MICHEL', 'F', ('1701', ''), ('1705', ''), '', 'SAL8', 'Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.'),
  (960359, 264, False, 'Dieudonnée Antoinette', 'MICHEL', 'F', ('1704', ''), ('1762', ''), '', 'SAL8', 'Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.'),
  (960360, 264, False, 'Marie Catherine', 'MICHEL', 'F', ('1706', ''), ('1709', ''), '', 'SAL8', 'Enfant de Paul Jacob Michel et de Margareth Haas selon Philippe Pillet.'),
+])
+
+# Gertrude Pieper et les Michel de Rosselange.
+people.extend([
+ (960361, 16, False, 'Gertrude', 'PIEPER', 'F', ('19 JUN 1830', 'Sarrelouis (Saarlouis)'), ('1 FEB 1903', 'Rosselange'), '', 'SAL28', 'Sœur de Guillaume Pieper et tante d’Auguste. À dix-sept ans, elle épouse son cousin germain Jacques Charles Michel.'),
+ (960362, None, False, 'Charlotte Louise Nicole', 'GOUSSIER', 'F', ('3 JAN 1786', 'Valognes'), ('5 MAY 1860', 'Rosselange'), '', 'SAL31 SAL29', 'Fille de Pierre Marie Goussier, officier au régiment de la Reine, selon Philippe Pillet.'),
+ (960363, 960087, False, 'Christophe', 'MICHEL', 'M', ('1819', ''), ('1849', ''), '', 'SAL29', ''),
+ (960364, 960087, False, 'Jacques Charles', 'MICHEL', 'M', ('24 JUL 1821', 'Rosselange'), ('13 APR 1890', 'Rosselange'), 'Ouvrier aux forges', 'SAL30 SAL28', 'Neveu de Suzanne Michel. Il épouse à Sarrelouis sa cousine germaine Gertrude Pieper.'),
+ (960365, 960087, False, 'Félix', 'MICHEL', 'M', ('1824', ''), None, '', 'SAL29', ''),
+ (960366, 960087, False, 'Nicolas Joseph', 'MICHEL', 'M', None, ('1827', ''), '', 'SAL29', ''),
+ (960367, 960087, False, 'Marie', 'MICHEL', 'F', None, ('1841', ''), '', 'SAL29', ''),
+ (960368, 960088, False, 'Félix Auguste', 'MICHEL', 'M', ('26 DEC 1848', 'Rosselange'), ('17 JAN 1919', 'Rombas'), 'Forgeron', 'SAL32 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
+ (960369, 960088, False, 'Catherine Félicie', 'MICHEL', 'F', ('2 AUG 1851', 'Rosselange'), ('11 DEC 1890', 'Rosselange'), '', 'SAL35 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
+ (960370, 960088, False, 'Caroline Louise', 'MICHEL', 'F', ('19 NOV 1853', 'Rosselange'), ('16 NOV 1919', 'Rosselange'), '', 'SAL36 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
+ (960371, 960088, False, 'Hyacinthe', 'MICHEL', 'M', ('1855', ''), ('1861', ''), '', 'SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
+ (960372, 960088, False, 'Louis Charles', 'MICHEL', 'M', ('29 NOV 1857', 'Rosselange'), ('22 NOV 1915', 'Rosselange'), '', 'SAL37 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
+ (960373, 960088, False, 'Appoline', 'MICHEL', 'F', ('26 JAN 1860', 'Rosselange'), ('26 MAY 1940', 'Dieuze'), '', 'SAL33 SAL28', 'Elle porte le prénom de son arrière-grand-mère Apolline Kreutzer, morte à Sarrelouis en 1813.'),
+ (960374, 960088, False, 'Joseph Hyacinthe', 'MICHEL', 'M', ('19 SEP 1862', 'Rosselange'), ('19 MAY 1937', 'Rosselange'), '', 'SAL38 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
+ (960375, 960088, False, 'François Charles', 'MICHEL', 'M', ('13 JAN 1865', 'Rosselange'), ('5 AUG 1920', 'Rosselange'), '', 'SAL39 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
+ (960376, 960088, False, 'Charles Louis', 'MICHEL', 'M', ('1869', ''), ('1875', ''), '', 'SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
+ (960377, 960088, False, 'Marie Caroline', 'MICHEL', 'F', ('12 SEP 1872', 'Rosselange'), None, '', 'SAL40 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
+ (960378, None, False, 'François', 'MANGENOT', 'M', ('1858', ''), ('1918', ''), '', 'SAL33 SAL34', ''),
+ (960379, 960089, False, 'Ernest Constant', 'MANGENOT', 'M', ('1886', ''), ('1964', ''), '', 'SAL33', ''),
+ (960380, 960089, False, 'François', 'MANGENOT', 'M', ('1888', ''), None, '', 'SAL33', ''),
+ (960381, 960089, False, 'Ernestine Marie Louise', 'MANGENOT', 'F', ('1890', ''), ('1971', ''), '', 'SAL33', ''),
+ (960382, 960089, False, 'Félix', 'MANGENOT', 'M', ('30 MAY 1895', 'Rosselange'), ('18 APR 1918', 'Ath, Belgique'), '', 'SAL34', 'Soldat de l’armée allemande, au dépôt de recrues de la 81e division d’infanterie. Il meurt à l’hôpital 668 d’Ath, à vingt-deux ans.'),
+])
+unions.extend([
+ (960087,960320,960362,'7 MAY 1810','Thionville','SAL29 SAL31'),
+ (960088,960364,960361,'8 APR 1848','Sarrelouis (Saarlouis)','SAL28 SAL30'),
+ (960089,960378,960373,'14 SEP 1885','Rosselange','SAL33'),
 ])
