@@ -221,7 +221,7 @@ const dossiers = {
 dossiers.crouvoisier = {
   title: 'Les Crouvoisier de Juvelize',
   subtitle: 'Deux signatures à Juvelize, deux mariages à cinq minutes d’intervalle à Paris et un train vers la Haute-Garonne.',
-  ids: [14,28,29,56,57,58,59], research:true,
+  ids: [14,28,29,56,57,58,59,114,115,228,229,231,456,457,458,459,462,463,924,925,926,927,1848,1849,1852,1853,1854,1855,3708,3709,3710,3711], research:true,
   warning:'Le mariage de 1896 nomme les parents de Jean-Baptiste. Sa fratrie à Donnelay est proposée par des généalogistes. Le lien entre Joseph et Liliane reste à confirmer.',
   paths:[
     ['Les familles de Juvelize',[[0,'Les quatre naissances'],[1,'Les signatures du père'],[12,'Les mariages de 1895 et 1896'],[19,'Les parents de Jean-Baptiste'],[22,'Trois foyers proposés'],[5,'La table de Mulcey']]],
@@ -229,6 +229,9 @@ dossiers.crouvoisier = {
     ['Victor, Appoline et leurs enfants',[[10,'Le travail à la saline'],[21,'La date de Victor'],[35,'Les vélos de la fête'],[23,'Le décès de Marie Lucie'],[9,'Marie se marie en 1921'],[8,'Eugénie et Constance en 1925'],[20,'Les témoins dans les deux actes'],[18,'La mention marginale']]],
     ['Les familles de Donnelay',[[26,'Le feu pendant la messe'],[27,'Sept enfants'],[28,'François, en 1830 ou 1833'],[29,'Les noms de Catherine'],[39,'Les quatre foyers'],[38,'De Bezange à Dombasle']]],
     ['De Toul à la rue du Téméraire',[[31,'Les deux frères de 1870'],[37,'Le jardinier de Toul'],[36,'Le prix de Georgette'],[32,'L’avis de 1924'],[33,'Trois métiers à Nancy'],[34,'Louis ou Léon']]],
+    ['Les Girard et les Caquelet',[[40,'Les maçons de Moncourt'],[41,'Les deux Marguerite'],[42,'Les noces de Charlotte'],[43,'Le tuilier et le berger'],[44,'1745 ou 1754 ?'],[45,'Les mariages de Catherine'],[46,'Vers Château-Voué']]],
+    ['Les enfants de Joseph Poste et de Catherine',[[47,'Les six mariages'],[48,'L’âge de Marie-Rose'],[49,'Le frère de Joseph'],[53,'Les aînés d’Azoudange']]],
+    ['Les familles de Lindre',[[50,'La mère d’Eustache'],[51,'Deux communes'],[52,'Les orphelins de 1814'],[54,'Trois Catherine']]],
     ['La classe, le convoi et les mémoriaux',[[13,'Lucien en 1937'],[11,'Les familles expulsées'],[25,'Les tables de Haute-Garonne'],[15,'Jules en Silésie'],[24,'Un garçon à Thionville'],[14,'Le garde de Juvelize']]]
   ],
   sections: [
@@ -291,6 +294,22 @@ dossiers.crouvoisier = {
     ["Un jardinier et une maraîchère à Toul", "En janvier 1898, l’état civil de Toul annonce le mariage prochain de Paul Crouvoisier, jardinier, et de Marie Eugénie Thiébaut, alors sans profession déclarée. Un quart de siècle plus tard, Eugénie est veuve. La famille la dit maraîchère dans son faire-part et la rubrique d’état civil emploie le mot « jardinière », le métier qui figurait à côté du nom de Paul lors des bans.", ["VPT7", "PTD4", "PTD5", "PTD6"]],
     ["Marie Camille, de mère en fille", "À Dombasle-sur-Meurthe, le mariage de Suzanne Marie Camille Crouvoisier et de François Antoine est daté du 28 novembre 1885. Dès l’année suivante, on retrouve les deux derniers prénoms de Suzanne chez leur fille, Marguerite Marie Camille. Les relevés des naissances de Meurthe-et-Moselle font ensuite apparaître Paul Victor en 1889 et Léon en 1895.", ["VPT15", "VPT16", "VPT17", "VPT18", "VPT19"]],
     ["Quatre foyers autour de Germain et Marguerite", "Dans les relevés de Donnelay, quatre prénoms reviennent avec les noms de Germain Crouvoisier et de Marguerite Mercy. Paul est né en 1835, Christine en 1837, Jean-Pierre en 1840 et Appoline Catherine en 1844. Les descendants de Christine se retrouvent à Bourdonnay et à Ley, ceux de Jean-Pierre à Bezange-la-Petite et à Dombasle. Les actes de naissance sont à comparer à celui de François, qui serait leur aîné.", ["FTD1", "FTD7", "FTD8", "GTD1", "GTD2", "GTD20", "GTD3", "GTD24", "GTD8", "VPT15"]]
+,
+    ["Les maçons de Moncourt et de Bourdonnay", "En novembre 1759, le mariage de Nicolas Girard et de Marguerite Caquelet réunit deux familles de maçons. D’après Michel Burckel, Nicolas exerce le métier de son père Jean, né à Moncourt en 1701. Chez Marguerite, c’est son grand-père Georges Caquelet qui est maçon. Les relevés du mariage permettent de retrouver les deux couples de parents. Pour le jour des noces à Bourdonnay, les arbres hésitent entre le 6 et le 7 novembre.", ["SGR7", "SGR8", "SGR9", "SGR10", "SGR11", "SGR15", "SGR23", "SGR47", "SGR48", "SGR52", "SGR54", "CGPM9", "CGPM42"]],
+    ["Deux Marguerite et une Catherine", "En 1774, Nicolas Girard et Marguerite Caquelet donnent à une fille le prénom de sa mère. Cette seconde Marguerite est à son tour la mère présumée de Catherine, née à Viller en 1798. Deux arbres écrivent Girard et Gérard. Au mariage de Catherine avec Joseph Poste, les relevés donnent Rousselot Girard. En 1814, Marguerite avait épousé Jean Claude Milot. Le mariage, seize ans après la naissance de Catherine, ne permet pas de lui attribuer la paternité de la jeune fille.", ["SGR1", "SGR2", "SGR3", "SGR4", "SGR5", "SGR49", "SGR50", "SGR51", "CGPM63", "PST101"]],
+    ["Quarante-six jours à Bourdonnay", "Le 7 juillet 1783, Charlotte Girard épouse Louis Marchal. Le 22 août, quarante-six jours après les noces, la jeune femme meurt à Bourdonnay selon Michel Burckel. Elle vient d’avoir vingt-trois ans. Sa mère, Marguerite Caquelet, meurt le 11 décembre de la même année. Le 2 novembre 1784, Nicolas Girard, le père de Charlotte, se remarie au village avec Anne Marie Husson.", ["SGR7", "SGR8", "SGR35", "SGR37", "SGR38", "SGR60", "SGR61", "CGPM9"]],
+    ["De la tuile aux troupeaux", "Parmi les sœurs présumées de Marguerite Girard, deux se marient à quelques années d’intervalle dans le Saulnois. En 1795, à Dieuze, Agathe épouse Joseph Poisson. En 1801, à Mulcey, Catherine épouse Christophe Notin. Hubert Betting dit Joseph tuilier et Christophe berger. Il situe les naissances de deux fils d’Agathe à Léning, celle de la fille de Catherine à Kerprich-lès-Dieuze.", ["SGR39", "SGR40", "SGR41", "SGR42", "SGR43", "SGR45", "SGR46", "SGR72"]],
+    ["Le 15 avril à Moncourt", "Pour Marie Lhuillier, deux généalogistes donnent le même jour de décès, le 15 avril, et la même commune, Moncourt. Michel Burckel écrit 1754, Hubert Betting 1745. Une recherche dans les relevés des décès de 1745 retrouve Marie avec le nom de son mari, Jean Michel Girard. Cette concordance fait préférer 1745 en attendant de lire le registre.", ["SGR19", "SGR20", "SGR21", "SGR22", "SGR55", "SGR70", "CGPM42"]],
+    ["Catherine Gérard à Blanche-Église puis à Bourdonnay", "En 1732, à Blanche-Église, Catherine Gérard épouse Gabriel Caquelet. Les relevés de Moselle distinguent un second mariage en 1762, cette fois avec Bernard Crampel. Michel Burckel fixe les noces au 15 juin à Bourdonnay. Entre les deux mariages de Catherine, sa fille Marguerite a épousé Nicolas Girard. Gabriel était déjà mort, d’après la même généalogie.", ["SGR15", "SGR16", "SGR17", "SGR18", "SGR36", "SGR47", "SGR54", "SGR57", "SGR59"]],
+    ["Une piste à Château-Voué au XVIIᵉ siècle", "À Domnom-lès-Dieuze, deux généalogistes situent le mariage de Claude Gérard et Catherine Clave au 8 février 1706. Pour remonter au-delà de cette union, Hubert Betting propose Sébastien Girard et Mathilde Pisserille comme parents de Claude. Il présente Sébastien comme laboureur et maire de « Soltzeling ». Le catalogue des généalogistes de la Nied renvoie de Sotzeling à Château-Voué, où commence en 1682 le relevé de Pierre Canteneur. Le décès de Sébastien, proposé au 27 février 1684, est un point de départ pour vérifier cette branche. Du côté de Catherine Clave, deux arbres nomment Pierre et Frémine. Le nom de famille de Frémine, Betting, reste à vérifier.", ["SGR27", "SGR28", "SGR29", "SGR30", "SGR31", "SGR32", "SGR63", "SGR64", "SGR68", "SGR69", "SGR71", "SGR65", "SGR34"]],
+    ["Les six mariages des enfants Poste", "Les relevés de mariage permettent de suivre les six enfants que Jean-Louis Strauss attribue à Joseph Poste et Catherine Girard-Rousselot. Jean épouse Madeleine Bientz à Tarquimpol en 1855 et François épouse Marie Goeury à Moussey en 1856. À Gélucourt, Marie-Rose se marie avec François Humbert le 11 janvier 1859. Six semaines plus tard, Agathe épouse Louis Fremy. En janvier 1860, Victoire épouse François Crouvoisier. En septembre, c’est au tour d’Anne et de Jean-Baptiste Lhote. Il reste à départager Bourdonnay et Donnelay pour les noces de Victoire.", ["PST1", "PST19", "PST25", "PST27", "PST33", "PST36", "PST96", "PST97", "PST98", "PST99", "PST100", "PST101", "CGPM9", "CGPM17", "FTD5", "FTD19", "FTD20"]],
+    ["Les deux dates de Marie-Rose", "Pour Marie-Rose Poste, les sources sont d’accord sur un mariage en 1859 avec François Humbert. Elles la font naître à dix ans d’écart. Jean-Louis Strauss écrit le 2 novembre 1823. Le relevé du mariage, retrouvé avec le prénom Joseph pour le père et le nom Girard pour la mère, donne 1833. Si cette seconde année se confirme, Marie-Rose aura été la benjamine des six enfants connus du couple, après Victoire.", ["PST1", "PST25", "PST26", "PST68", "PST69", "PST96"]],
+    ["Un même jour pour deux frères", "Dans la généalogie de Jean-Louis Strauss, Joseph Poste naît le 17 mars 1794 à Bourdonnay. Dans celle de Michel Burckel, cette date apparaît aussi pour son frère François, à Lindre-Haute. Un autre indice vient du mariage de François avec Catherine Grandidier, en 1823 à Languimberg. Le relevé le fait naître vers 1798. C’est aussi l’année retenue par Strauss. Les deux actes de naissance permettraient de comprendre ce décalage.", ["PST1", "PST2", "PST4", "PST13", "PST14", "PST59", "PST64"]],
+    ["Deux prénoms pour la mère d’Eustache", "Les arbres se séparent au sujet de la mère d’Eustache Poste. Jean-Louis Strauss retient Marie-Anne Genin. Michel Burckel nomme Françoise. Un mariage de Jean Claude Poste et de Françoise Génin figure bien en 1765 dans l’index des registres paroissiaux de la Moselle. Les relevés permettent d’aller plus loin sur cette mariée. Elle serait née en 1737 de Michel Genin, manœuvre selon Burckel, et de Claudine Signe. La naissance d’Eustache à Vergaville pourrait donner le prénom de sa mère. Autre piste à Vergaville, une Catherine Poste est attribuée à Jean-Claude et à deux mères différentes. La fiche de Catherine conserve le seul père proposé par les deux auteurs.", ["PST2", "PST4", "PST6", "PST7", "PST8", "PST9", "PST61", "PST62", "PST63", "PST85", "PST52", "PST54", "PST55", "PST83"]],
+    ["Lindre-Haute, Lindre-Basse", "Les deux arbres placent les noces d’Eustache Poste et de Marie Vary au 8 janvier 1794. Strauss retient Lindre-Haute, Burckel Lindre-Basse. Les deux noms se retrouvent dans la famille. D’après Burckel, Catherine, sœur de Marie, épouse Augustin Breton à Lindre-Basse en 1788 puis François Hinzelin à Lindre-Haute en 1803. Après la mort de Marie le 6 mars 1809, Eustache épouse Marie Anne Lair le 6 juin à Lindre-Haute. L’index de la Moselle confirme l’année de ce second mariage.", ["PST2", "PST3", "PST4", "PST5", "PST10", "PST38", "PST39", "PST40", "PST58", "PST60", "PST81"]],
+    ["Quatre jeunes Vary en janvier 1814", "Michel Burckel situe les décès d’Anne Madeleine Jacques et de Jean Claude Vary au début de la même année. Elle meurt le 1er janvier 1814 et lui le 18 du même mois. Des relevés de mariage et de décès permettent de retrouver quatre enfants avec ces noms de parents. François, le plus jeune des quatre, aurait alors environ neuf ans. André se marie à Blanche-Église en 1823, Jean à Assenoncourt en 1832.", ["PST43", "PST44", "PST45", "PST46", "PST47", "PST82"]],
+    ["Deux enfants avant les noces à Azoudange", "Anne Lucie Poste et Charles Nicolas Gérard, journalier, se seraient mariés à Azoudange le 11 février 1869. Dans les relevés, on trouve déjà les deux noms associés à Auguste, né en 1861, et à Marie Lucie, née en 1865. Catherine Lucie naît en septembre 1869, puis Marie Augustine en 1871 selon Michel Burckel. L’acte de mariage permettrait de vérifier si les deux aînés y sont nommés.", ["PST17", "PST18", "PST65", "PST86", "PST87", "PST88", "PST89", "PST90"]],
+    ["Trois générations de Catherine", "Catherine Cuny est la mère présumée de Marie Vary et de sa sœur Catherine. Celle-ci épouse Augustin Breton à Lindre-Basse en 1788 et donne à sa fille le prénom de sa propre mère, Catherine. Le 30 avril 1816, à Lindre-Haute, cette troisième Catherine épouse François Brickler. Si les dates de Michel Burckel sont justes, les deux époux avaient déjà perdu leur père et leur mère.", ["PST5", "PST38", "PST39", "PST41", "PST42", "PST81"]]
   ], letters: [15]
 };
 
@@ -671,7 +690,7 @@ dossiers.originesleydinger={
         ["Les familles de Stiring et de Falck", [[52, "Le remariage de Marguerite"], [53, "Deux décès à comparer"], [54, "Les parents d’Élisabeth"], [55, "La seconde épouse de Pierre"], [66, "Le double décès de 1801"], [67, "Le deuil et la noce de 1818"], [68, "Les cousines Gaudron"], [69, "La dispense de 1742"], [70, "Le mariage de 1774"]]],
         ['Autour de Rose Walter',[[10,'La médaille de Rose'],[11,'Sœur probable de Lucien'],[14,'La famille d’Irène'],[12,'Sœur et mère possibles de Rose'],[13,'Désaccord sur le prénom du père']]],
         ['Les charpentiers de Falck · lien probable avec Émile',[[2,'Sainte-Marie-aux-Chênes · 1904'],[3,'Parents de Johann'],[4,'Parents du marié de 1904'],[5,'Parents de Pierre, né en 1848'],[46,'La naissance de Marguerite'],[47,'Deux fratries à Falck'],[6,'Parents de Pierre, né en 1819'],[9,'Parents du charpentier de Falck'],[16,'Téterchen · 1787 et 1792']]],
-        ['De Marguerite Mohr à la Sarre',[[41,'Jean à Stiring'],[42,'Margareta à Püttlingen'],[43,'Les Mohr et Weis'],[71,'Trois communes pour une famille'],[72,'Le livre de Schwarzenholz'],[44,'Les parents possibles d’Anna'],[45,'Les artisans de Saarwellingen']]],
+        ['De Marguerite Mohr à la Sarre',[[41,'Jean à Stiring'],[42,'Margareta à Püttlingen'],[43,'Les Mohr et Weis'],[71,'Trois communes pour une famille'],[72,'Le livre de Schwarzenholz'],[94,'Jakob et Anna retrouvés'],[44,'Les parents possibles d’Anna'],[45,'Les artisans de Saarwellingen']]],
   ['L’instituteur et ses enfants',[[73,'Une augmentation'],[80,'Les deux maîtres'],[74,'Les dates à départager'],[81,'Quel Rémering ?'],[82,'Les six naissances'],[75,'Les deux cérémonies de Maria']]],
   ['Les Rollar, famille du mari de Maria Weis',[[83,'Deux Peter du 14 mars'],[84,'La maison de Thalexweiler'],[85,'La Hongrie en 1733'],[86,'Au moulin d’Aschbach'],[87,'Une ferme en 1708']]],
   ['Les familles de Peter et Anna Maria',[[76,'Les deux Anna Maria'],[77,'La piste de Forbach'],[78,'Les noms de Madame Gill'],[79,'Deux générations de Spad']]],
@@ -773,7 +792,8 @@ dossiers.originesleydinger={
  ["Quatre noms à chercher à Forbach", "Dans la même généalogie, Johann Meyer et Susanne Wolff se marient à Forbach le 30 mai 1729. Les parents proposés pour le marié sont Hubert Meyer et Maria Dings. Ceux de la mariée seraient Johann Paul Wolff et Maria Becker. Il faudrait vérifier si le curé donne les deux filiations et si les lieux de Hombourg-Haut et de Schœneck permettent de distinguer les époux de leurs homonymes.", ["RSR823", "RSR1646", "RSR1647", "KB3292", "KB3293", "KB3294", "KB3295"]],
  ["Anna et son frère Theobald", "Le 20 mars 1683, une transaction portant sur un gage de vingt florins désigne Anna comme épouse de Peter Schlang d’Engelfangen et sœur de Theobald. L’extrait rapporté par go2sellef renvoie à la cote PP 22/2410, feuillet 84. Les index de Bous et de Püttlingen placent avant Peter un premier mari, Hans Velten Folz. Le texte cite aussi un grand-père, Jacob Karren, et un gage de 1626. Une mort de Jacob en 1621, proposée dans l’arbre, oblige à revoir la date ou l’identité sur l’original. Le lien avec Christina passe par Johann Schlang, que l’arbre distingue de son frère Johann Peter, mari de Maria Margaretha Dürck.", ["KB6581", "KB6580", "KBB66", "KBB392", "KBP23", "KBP117", "KB1645", "KB3290", "KB3291", "KB26326"]],
  ["Deux Velten dans une vente de pré", "La transcription du 2 octobre 1666 mentionne Hans Velten Büch de Völklingen. Il représente son frère Hans et rappelle la vente d’une part de pré, cinq ans plus tôt, à Velten Büch et à sa femme Margarethe de Herchenbach. Les index distinguent aussi deux foyers. À Rittenhofen, Hans Velten a épousé Elisabeth Herrmann. À Herchenbach, Velten est le mari de Margarethe Karren. Ce dernier couple serait celui des parents d’Anna, la femme de Peter Schlang. Le premier pourrait correspondre aux parents de Matthias dans la famille de Völklingen.", ["KB13162", "KB13163", "KB6581", "KBB66", "SB4", "KBB166", "KBB192", "KBP23", "SFP60", "KB5520", "KB5521"]],
- ["Jusqu’où remonter à Hilschbach ?", "Les index nomment Jakob Karren et Gertrud. Deux généalogies leur donnent une fille, Margarethe, épouse de Velten Büch. Elles font de Jakob un fils de Velten Karren et d’Engel, couple cité à Bous. Au-delà, Peter Karren serait mort vers 1557 à Hilschbach. Sa naissance varie de dix ans et change de village selon les auteurs. L’un et l’autre remontent à un Hans situé vers 1440, mais Grathwohl renvoie encore à un autre arbre. Sans pièce nommant le père de Peter, Hans reste une piste à part.", ["KB26326", "KB26327", "KBKGJ", "KB52652", "KB52653", "KB22090", "KB22091", "KBB192", "SFP60", "KB105304", "KBKGPK", "KB210608", "KBKGHK"]]
+ ["Jusqu’où remonter à Hilschbach ?", "Les index nomment Jakob Karren et Gertrud. Deux généalogies leur donnent une fille, Margarethe, épouse de Velten Büch. Elles font de Jakob un fils de Velten Karren et d’Engel, couple cité à Bous. Au-delà, Peter Karren serait mort vers 1557 à Hilschbach. Sa naissance varie de dix ans et change de village selon les auteurs. L’un et l’autre remontent à un Hans situé vers 1440, mais Grathwohl renvoie encore à un autre arbre. Sans pièce nommant le père de Peter, Hans reste une piste à part.", ["KB26326", "KB26327", "KBKGJ", "KB52652", "KB52653", "KB22090", "KB22091", "KBB192", "SFP60", "KB105304", "KBKGPK", "KB210608", "KBKGHK"]],
+ ["Une famille retrouvée dans le livre de Schwarzenholz", "Les deux volumes de Bernd Gauer classent les familles de Schwarzenholz par ordre alphabétique. Le 25 décembre 2026, la société d’histoire de Sarrelouis a confirmé que Jakob Mohr et Anna Weis y figurent ensemble. Elle signale des ancêtres de Jakob jusque vers 1730 et d’Anna au moins jusqu’en 1797. Le catalogue du Pays messin situe le volume M–Z à la cote F4. La première vérification à y faire concerne les parents de Jakob. Pour Anna, il faudra ensuite comparer la notice à celle de la famille Weis de Rémering. L’année 1797, à elle seule, ne permet pas de choisir entre les deux origines proposées pour l’instituteur.", ["SWM5", "SW1", "SWM4", "CGPM57", "CGPM54", "CGPM52", "SWM2", "RSRT544", "TWE4", "SW10"]]
  ]};
 
 dossiers.bonhomme={
@@ -1906,6 +1926,22 @@ const passagesDirects={
   alainwucher:['sarre',101],
   valerie:['sarre',102],
   deuxnumeros:['parentsrose',48],
+  maconsmoncourt:['crouvoisier',40],
+  deuxmarguerite:['crouvoisier',41],
+  quarantejours:['crouvoisier',42],
+  tuilierberger:['crouvoisier',43],
+  quinzeavril:['crouvoisier',44],
+  blancheeglise:['crouvoisier',45],
+  chateauvoue:['crouvoisier',46],
+  sixposte:['crouvoisier',47],
+  marierose:['crouvoisier',48],
+  freresposte:['crouvoisier',49],
+  mereeustache:['crouvoisier',50],
+  lindres:['crouvoisier',51],
+  janvier1814:['crouvoisier',52],
+  azoudange:['crouvoisier',53],
+  troiscatherine:['crouvoisier',54],
+  livremohr:['originesleydinger',94],
   nocesparis:['crouvoisier',8],
   genin:['crouvoisier',9],
   saline:['crouvoisier',10],
@@ -2011,6 +2047,8 @@ function familyDocument(key,i){
     33:['PTD11','Lire la petite annonce de 1925'],
     35:['VPT12','Lire « Histoire de bécanes » dans Le Messin'],
     36:['VPT11','Voir le palmarès de l’école'],
+    40:['CGPM42','Retrouver le livre de Moncourt au catalogue'],
+    46:['SGR68','Consulter le catalogue de la Nied'],
     8:['APC2','Ouvrir les deux mariages de 1925, page de droite'],
     9:['APC1','Voir l’acte n° 1515, en bas à droite'],
     10:['APC16','Voir les photographies de la saline'],
@@ -2023,7 +2061,7 @@ function familyDocument(key,i){
     18:['APC4','Voir l’acte de décès de François à Paris'],
     23:['APD27','Ouvrir l’acte n° 4188, en haut à droite'],
     20:['APC2','Lire les noms des témoins dans les actes']
-  })[i]:null;
+  })[i]:key==='originesleydinger'&&i===94?['CGPM57','Voir les volumes de Schwarzenholz à la cote F4']:null;
   if(!entry)return '';
   const [ref,label]=entry;
   return `<p class="mt"><a class="under" target="_blank" rel="noopener noreferrer" href="${e(S[ref].url)}">${e(label)} ${ic('external')}</a></p>`;
@@ -2037,6 +2075,19 @@ function werbelnPortrait(){
     <div><small>Assis</small>
     ${row([[314,'Christoph'],[308,'Anna, la mère'],[315,'Anna, la fille'],[307,'Peter, le père'],[313,'Johann']])}</div></div>
     <div><a class="under" rel="noopener noreferrer" target="_blank" href="${e(S.SFW1.url)}#:~:text=Die%20alten%20Werbelner">Voir le portrait sur le site de Werbeln ${ic('external')}</a></div>
+  </figure>`;
+}
+function saulnoisPaths(chateau){
+  const labels={1848:'Manouvrier',924:'Maçon · Moncourt',462:'Maçon · Moncourt',1852:'Maçon · Bourdonnay',926:'Né en 1707',463:'Décédée en 1783',3708:'Château-Voué',3710:'Vers 1650',1854:'Décédé en 1751',1855:'Vergaville'};
+  const node=id=>`<button class="under" data-id="${id}">${e(nameOf(P[id]))}${labels[id]?`<small>${labels[id]}</small>`:''}</button>`;
+  const line=ids=>`<div>${ids.map(id=>`<div>${node(id)}</div>`).join('')}</div>`;
+  const [a,b]=chateau?[[3708,1854],[3710,1855]]:[[1848,924,462],[1852,926,463]];
+  return `<figure class="local-tree metzen saar-paths">
+    <figcaption><strong>${chateau?'Les parents de Catherine':'Les deux familles de maçons'}</strong>
+    <span>Filiations proposées dans le Saulnois<br>Ouvrir un nom pour lire sa fiche</span></figcaption>
+    <div class="saar-pair">${line(a)}${line(b)}</div>
+    <div class="metzen-union">${chateau?'8 février 1706 · Domnom-lès-Dieuze':'Novembre 1759 · Bourdonnay'}</div>
+    <div class="local-child">${node(chateau?927:231)}<small>${chateau?'Épouse de Gabriel Caquelet':'Mère présumée de Catherine Girard-Rousselot'}</small></div>
   </figure>`;
 }
 function mangPaths(){
@@ -2348,6 +2399,13 @@ function dossier(key,section) {
        ${key==='journaux'&&i===10?dossierLink('journaux','La même adresse en 1934',53):''}
        ${key==='journaux'&&i===12?dossierLink('journaux','L’extrait d’état civil du 12 août',55):''}
        ${key==='journaux'&&i===15?dossierLink('journaux','Le témoignage du Lorrain',56):''}
+       ${key==='crouvoisier'&&i===29?dossierLink('crouvoisier','La mère de Catherine',41):''}
+       ${key==='crouvoisier'&&i===40?saulnoisPaths(false)+dossierLink('crouvoisier','La branche de Château-Voué',46):''}
+       ${key==='crouvoisier'&&i===41?dossierLink('crouvoisier','Les six mariages de la famille Poste',47):''}
+       ${key==='crouvoisier'&&i===46?saulnoisPaths(true)+dossierLink('crouvoisier','Les mariages de leur fille',45):''}
+       ${key==='crouvoisier'&&i===47?dossierLink('crouvoisier','Les sept enfants de Victoire Poste',27):''}
+       ${key==='originesleydinger'&&i===72?dossierLink('originesleydinger','La réponse de Sarrelouis',94):''}
+       ${key==='originesleydinger'&&i===94?dossierLink('originesleydinger','Comparer les deux dates de Rémering',81):''}
        ${familyDocument(key,i)}
        ${key==='crouvoisier'&&i===3?dossierLink('journaux','Le mariage du gendarme',51):''}
        ${key==='crouvoisier'&&i===6?dossierLink('journaux','Le sergent-chef de Metz',46):''}

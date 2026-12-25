@@ -1056,7 +1056,7 @@ GA2;AD Moselle • Falck, fin de la naissance d’Anne Leidinger à gauche et d�
 OBR1;Archives d’Alsace • Oberbronn, paroisse catholique, 3 E 340 /12, baptême de Marie Madeleine Diedehever le 12 mai 1692, folio 52, vue 29 en bas à gauche;https://archives67.alsace.eu/ark:/78665/2032005/img:FRAD067_0098NUM34000010_29;3;713, 1426, 1427
 OBR2;Archives d’Alsace • Inventaire d’Oberbronn et des paroisses annexes, dont Uhrwiller;https://archives67.alsace.eu/ark:/78665/2109877;1;713
 OBR3;Geneanet • dahlem, Madeleine Diedenhoffer et ses deux mariages;https://gw.geneanet.org/dahlem?lang=en&n=diedenhoffer&p=madeleine;2;713, 1426
-SW1;Verein für Heimatkunde im Kreis Saarlouis • Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, vol. 56, 2016, notice de l’ouvrage cité dans les relevés;https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906/;5;51, 102, 103, 204, 205
+SW1;Verein für Heimatkunde im Kreis Saarlouis • Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, vol. 56, 2016, notice de l’ouvrage cité dans les relevés;https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906/;6;50, 51, 102, 103, 204, 205
 SW3;Geneanet • ejacobs, Anna Maria Leinenbach;https://gw.geneanet.org/ejacobs?lang=fr&n=leinenbach&oc=2&p=anna+maria;3;51, 103, 206
 SW4;Geneanet • kurtgrathwohl, Peter Weis, mineur;https://gw.geneanet.org/kurtgrathwohl?lang=en&n=weis&oc=4&p=peter;2;51, 102
 SW10;Geneanet • go2sellef, Johann Peter Weis;https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=1&p=johann+peter;2;102, 204
@@ -3241,6 +3241,188 @@ RWG2;Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, décès de 1869, p. 9
 RWG3;Staatsarchiv Freiburg • L 10 n° 1633, Gengenbach, décès de 1869, p. 127, n° 83, Franz Walter en bas à gauche;https://www.landesarchiv-bw.de/plink/?f=5-482265-603;1;26
 RWG4;Staatsarchiv Freiburg • L 10 n° 1633, Gengenbach, table des décès de 1869, ligne 167, Walter Franz, page 127;https://www.landesarchiv-bw.de/plink/?f=5-482265-621;0;
 WUC26;Insee • Fichier des décès de mars 2026, Robert Arthur Wucher, Bouzonville, n° 15;https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260407-152846/deces-2026-m03.txt;0;
+SGR1;Geneanet • Michel Burckel, Catherine GIRARD;https://gw.geneanet.org/mburckel?lang=fr&n=girard&oc=7&p=catherine;3;57, 115, 231
+SGR2;Geneanet • Jean-Louis Strauss, Catherine GIRARD-ROUSSELOT;https://gw.geneanet.org/straussjeanloui?lang=en&n=girard+rousselot&p=catherine;2;115, 231
+SGR3;Geneanet • Hubert Betting, Catherine GERARD;https://gw.geneanet.org/hbetting?lang=en&n=gerard&oc=21&p=catherine;2;115, 231
+SGR4;Geneanet • Michel Burckel, Marguerite GIRARD;https://gw.geneanet.org/mburckel?lang=fr&n=girard&oc=7&p=marguerite;2;115, 231
+SGR5;Geneanet • Hubert Betting, Marguerite GERARD;https://gw.geneanet.org/hbetting?lang=en&n=gerard&oc=20&p=marguerite;2;115, 231
+SGR6;Geneanet • Michel Burckel, Jean Claude MILOT;https://gw.geneanet.org/mburckel?lang=fr&n=milot&p=jean+claude;1;231
+SGR7;Geneanet • Michel Burckel, Nicolas GIRARD;https://gw.geneanet.org/mburckel?lang=fr&n=girard&oc=7&p=nicolas;4;462, 463, 924, 925
+SGR8;Geneanet • Michel Burckel, Marguerite CAQUELET;https://gw.geneanet.org/mburckel?lang=fr&n=caquelet&oc=3&p=marguerite;4;462, 463, 926, 927
+SGR9;Geneanet • Hubert Betting, Nicolas GERARD;https://gw.geneanet.org/hbetting?lang=en&n=gerard&oc=17&p=nicolas;4;462, 463, 924, 925
+SGR10;Geneanet • Hubert Betting, Marguerite CAQUELET;https://gw.geneanet.org/hbetting?lang=en&n=caquelet&p=marguerite;4;462, 463, 926, 927
+SGR11;Geneanet • Michel Burckel, Jean GIRARD;https://gw.geneanet.org/mburckel?lang=fr&n=girard&oc=20&p=jean;3;924, 1848, 1849
+SGR12;Geneanet • Michel Burckel, Odile ADRIAN;https://gw.geneanet.org/mburckel?lang=fr&n=adrian&oc=5&p=odile;1;925
+SGR13;Geneanet • Hubert Betting, Jean GERARD;https://gw.geneanet.org/hbetting?lang=en&n=gerard&oc=29&p=jean;3;924, 1848, 1849
+SGR14;Geneanet • Hubert Betting, Odile ADRIAN;https://gw.geneanet.org/hbetting?lang=en&n=adrian&p=odile;1;925
+SGR15;Geneanet • Michel Burckel, Gabriel CAQUELET;https://gw.geneanet.org/mburckel?lang=fr&n=caquelet&p=gabriel;4;463, 926, 1852, 1853
+SGR16;Geneanet • Michel Burckel, Catherine GERARD;https://gw.geneanet.org/mburckel?lang=fr&n=gerard&oc=26&p=catherine;4;463, 927, 1854, 1855
+SGR17;Geneanet • Hubert Betting, Gabriel CAQUELET;https://gw.geneanet.org/hbetting?lang=en&n=caquelet&p=gabriel;3;926, 1852, 1853
+SGR18;Geneanet • Hubert Betting, Catherine GIRARD;https://gw.geneanet.org/hbetting?lang=en&n=girard&oc=18&p=catherine;3;927, 1854, 1855
+SGR19;Geneanet • Michel Burckel, Jean Michel GIRARD;https://gw.geneanet.org/mburckel?lang=fr&n=girard&p=jean+michel;1;1848
+SGR20;Geneanet • Michel Burckel, Marie LHUILLIER;https://gw.geneanet.org/mburckel?lang=fr&n=lhuillier&oc=11&p=marie;1;1849
+SGR21;Geneanet • Hubert Betting, Jean Michel GERARD;https://gw.geneanet.org/hbetting?lang=en&n=gerard&oc=10&p=jean+michel;1;1848
+SGR22;Geneanet • Hubert Betting, Marie LHUILLIER;https://gw.geneanet.org/hbetting?lang=en&n=lhuillier&oc=2&p=marie;1;1849
+SGR23;Geneanet • Michel Burckel, Georges CAQUELET;https://gw.geneanet.org/mburckel?lang=fr&n=caquelet&oc=1&p=georges;1;1852
+SGR24;Geneanet • Michel Burckel, Marie ANGE;https://gw.geneanet.org/mburckel?lang=fr&n=ange&p=marie;1;1853
+SGR25;Geneanet • Hubert Betting, Georges CAQUELET;https://gw.geneanet.org/hbetting?lang=en&n=caquelet&p=georges;1;1852
+SGR26;Geneanet • Hubert Betting, Marie ANGE;https://gw.geneanet.org/hbetting?lang=en&n=ange&p=marie;1;1853
+SGR27;Geneanet • Michel Burckel, Claude GERARD;https://gw.geneanet.org/mburckel?lang=fr&n=gerard&oc=19&p=claude;1;1854
+SGR28;Geneanet • Michel Burckel, Catherine CLAVE;https://gw.geneanet.org/mburckel?lang=fr&n=clave&p=catherine;3;1855, 3710, 3711
+SGR29;Geneanet • Hubert Betting, Claude GIRARD;https://gw.geneanet.org/hbetting?lang=en&n=girard&p=claude;3;1854, 3708, 3709
+SGR30;Geneanet • Hubert Betting, Catherine CLAVE;https://gw.geneanet.org/hbetting?lang=en&n=clave&oc=5&p=catherine;3;1855, 3710, 3711
+SGR31;Geneanet • Hubert Betting, Sébastien GIRARD;https://gw.geneanet.org/hbetting?lang=en&n=girard&oc=2&p=sebastien;3;1854, 3708, 3709
+SGR32;Geneanet • Hubert Betting, Mathilde PISSERILLE;https://gw.geneanet.org/hbetting?lang=en&n=pisserille&p=mathilde;3;1854, 3708, 3709
+SGR33;Geneanet • Hubert Betting, Pierre CLAVE;https://gw.geneanet.org/hbetting?lang=en&n=clave&oc=3&p=pierre;3;1855, 3710, 3711
+SGR34;Geneanet • Hubert Betting, Fremine BETTING;https://gw.geneanet.org/hbetting?lang=en&n=betting&p=fremine;3;1855, 3710, 3711
+SGR35;Geneanet • Michel Burckel, Anne Marie HUSSON;https://gw.geneanet.org/mburckel?lang=fr&n=husson&p=anne+marie;1;462
+SGR36;Geneanet • Michel Burckel, Bernard CRAMPEL;https://gw.geneanet.org/mburckel?lang=fr&n=crampel&p=bernard;1;927
+SGR37;Geneanet • Michel Burckel, Charlotte GIRARD;https://gw.geneanet.org/mburckel?lang=fr&n=girard&p=charlotte;0;
+SGR38;Geneanet • Michel Burckel, Louis MARCHAL;https://gw.geneanet.org/mburckel?lang=fr&n=marchal&oc=9&p=louis;0;
+SGR39;Geneanet • Hubert Betting, Agathe GERARD;https://gw.geneanet.org/hbetting?lang=en&n=gerard&oc=2&p=agathe;0;
+SGR40;Geneanet • Hubert Betting, Joseph POISSON;https://gw.geneanet.org/hbetting?lang=en&n=poisson&oc=3&p=joseph;0;
+SGR41;Geneanet • Hubert Betting, Catherine GERARD;https://gw.geneanet.org/hbetting?lang=en&n=gerard&oc=23&p=catherine;0;
+SGR42;Geneanet • Hubert Betting, Christophe NOTIN;https://gw.geneanet.org/hbetting?lang=en&n=notin&p=christophe;0;
+SGR43;Geneanet • Hubert Betting, Francois POISSON;https://gw.geneanet.org/hbetting?lang=en&n=poisson&p=francois;0;
+SGR44;Geneanet • Hubert Betting, Madeleine POISSON;https://gw.geneanet.org/hbetting?lang=en&n=poisson&p=madeleine;0;
+SGR45;Geneanet • Hubert Betting, Claude POISSON;https://gw.geneanet.org/hbetting?lang=en&n=poisson&oc=3&p=claude;0;
+SGR46;Geneanet • Hubert Betting, Félicitée NOTIN;https://gw.geneanet.org/hbetting?lang=en&n=notin&p=felicitee;0;
+SGR47;Filae • Bourdonnay, mariage de Marguerite Caquelet et Nicolas Girard en 1759, registres paroissiaux de la Moselle et relevés associatifs;https://www.filae.com/search?ln=Caquelet&pln=Girard&fn=Marguerite&sy=1759&ey=1759&yf=5;2;462, 463
+SGR48;Filae • Nicolas Girard et Marguerite Caquelet en 1759, registres paroissiaux de la Moselle et relevés associatifs;https://www.filae.com/search?ln=Girard&fn=Nicolas&pln=Caquelet&sy=1759&ey=1759&yf=5;2;462, 463
+SGR49;Filae • Marguerite Girard, née en 1774, père Nicolas et mère Caquelet, relevés associatifs;https://www.filae.com/search?ln=Girard&fn=Marguerite&mln=Caquelet&ffn=Nicolas;1;231
+SGR50;Filae • Marguerite Girard et Jean Claude Milot en 1814, index des actes des AD57 et relevés associatifs;https://www.filae.com/search?ln=Girard&fn=Marguerite&pln=Milot&sy=1814&ey=1814&yf=5;1;231
+SGR51;Filae • Marguerite Girard née en 1774, mariage Milot et mère Caquelet, relevé associatif;https://www.filae.com/search?ln=Girard&fn=Marguerite&pln=Milot&mln=Caquelet;1;231
+SGR52;Filae • Nicolas Girard né en 1738, mariage Caquelet, père Jean et mère Adrian, relevés associatifs;https://www.filae.com/search?ln=Girard&fn=Nicolas&pln=Caquelet&mln=Adrian&ffn=Jean;3;462, 924, 925
+SGR53;Filae • Nicolas Girard né en 1738, père Jean et mère Adrian, relevés associatifs;https://www.filae.com/search?ln=Girard&fn=Nicolas&mln=Adrian&ffn=Jean&sy=1738&ey=1738&yf=5;3;462, 924, 925
+SGR54;Filae • Marguerite Caquelet, mariage Girard, père Gabriel et mère Gérard, relevés associatifs du mariage et du décès;https://www.filae.com/search?ln=Caquelet&fn=Marguerite&mln=Gerard&ffn=Gabriel&pln=Girard;3;463, 926, 927
+SGR55;Filae • Jean Girard, 1701, père Jean Michel et mère Lhuillier, relevés associatifs de Moselle;https://www.filae.com/search?ln=Girard&fn=Jean&ffn=Jean+Michel&mln=Lhuillier&sy=1701&ey=1701&yf=5;3;924, 1848, 1849
+SGR56;Filae • Gabriel Caquelet, 1707, père Georges et mère Ange, relevé associatif;https://www.filae.com/search?ln=Caquelet&fn=Gabriel&mln=Ange&ffn=Georges;3;926, 1852, 1853
+SGR57;Filae • Catherine Gérard et Gabriel Caquelet en 1732, relevé associatif;https://www.filae.com/search?ln=Gerard&fn=Catherine&pln=Caquelet&sy=1732&ey=1732&yf=5;2;926, 927
+SGR58;Filae • Catherine Gérard, père Claude et mère Clave, relevé associatif du mariage;https://www.filae.com/search?ln=Gerard&fn=Catherine&mln=Clave&ffn=Claude;3;927, 1854, 1855
+SGR59;Filae • Catherine Gérard, mariage Crampel de 1762 et année de naissance proposée en 1712, relevé associatif;https://www.filae.com/search?ln=Gerard&fn=Catherine&pln=Crampel&sy=1762&ey=1762&yf=5;1;927
+SGR60;Filae • Mariage Girard et Husson en 1784, relevé associatif;https://www.filae.com/search?ln=Girard&fn=Nicolas&pln=Husson&sy=1784&ey=1784&yf=5;1;462
+SGR61;Filae • Mariage de Charlotte Girard et Louis Marchal en 1783, relevés associatifs;https://www.filae.com/search?ln=Girard&fn=Charlotte&pln=Marchal&sy=1783&ey=1783&yf=5;0;
+SGR62;Filae • Naissances Girard avec une mère Caquelet en Moselle, relevés associatifs;https://www.filae.com/search?ln=Girard&mln=Caquelet;0;
+SGR63;Filae • Alexandre Panier, Claude Girard et la piste Pisserille;https://www.filae.com/search?ln=Girard&fn=Claude&mln=Pisserille;3;1854, 3708, 3709
+SGR64;Filae • Alexandre Panier, Sébastien Girard et Mathilde Pisserille;https://www.filae.com/search?ln=Girard&fn=Sebastien&pln=Pisserille;2;3708, 3709
+SGR65;Filae • Pierre Clave avec un conjoint du nom de Betting, arbres dont celui d’Alexandre Panier;https://www.filae.com/search?ln=Clave&fn=Pierre&pln=Betting;3;1855, 3710, 3711
+SGR66;Filae • Naissances Caquelet avec une mère Ange, relevés associatifs;https://www.filae.com/search?ln=Caquelet&mln=Ange;2;1852, 1853
+SGR67;Filae • Fratrie Girard, père Claude et mère Clave, relevés associatifs;https://www.filae.com/search?ln=Girard&mln=Clave&ffn=Claude;2;1854, 1855
+SGR68;Cercle généalogique de la Nied • Catalogue, Château-Voué et Sotzeling de 1682 à 1903, Pierre Canteneur, 2003;https://www.geneanied.fr/Biblioth%C3%A8que_en_Fra%C3%A7ais.php;2;3708, 3709
+SGR69;Insee • Domnom-lès-Dieuze, commune de Moselle;https://www.insee.fr/fr/metadonnees/geographie/commune/57181-domnom-les-dieuze;1;1855
+SGR70;Filae • Décès en Moselle de Marie Lhuillier, conjointe de Jean Michel Girard, filtre 1745, relevé associatif;https://www.filae.com/search?ln=Lhuillier&fn=Marie&pln=Girard&pfn=Jean+Michel&sy=1745&ey=1745&yf=5;2;1848, 1849
+SGR71;Filae • Mariage de Claude Gérard et Catherine Clave en 1706 en Moselle, relevé associatif;https://www.filae.com/search?ln=Gerard&fn=Claude&pln=Clave&sy=1706&ey=1706&yf=5;2;1854, 1855
+SGR72;Filae • Mariage d’Agathe Girard avec Poisson, mère Caquelet, relevé associatif;https://www.filae.com/search?ln=Girard&fn=Agathe&pln=Poisson&mln=Caquelet;0;
+PST1;Geneanet • Jean-Louis Strauss, Joseph POSTE;https://gw.geneanet.org/straussjeanloui?lang=en&n=poste&p=joseph;4;57, 114, 228, 229
+PST2;Geneanet • Jean-Louis Strauss, Eustace POSTE;https://gw.geneanet.org/straussjeanloui?lang=en&n=poste&p=eustace;4;114, 228, 456, 457
+PST3;Geneanet • Jean-Louis Strauss, Marie VARY;https://gw.geneanet.org/straussjeanloui?lang=en&n=vary&oc=1&p=marie;4;114, 229, 458, 459
+PST4;Geneanet • Michel Burckel, Eustache POSTE;https://gw.geneanet.org/mburckel?lang=fr&n=poste&oc=2&p=eustache;5;114, 228, 229, 456, 457
+PST5;Geneanet • Michel Burckel, Marie VARY;https://gw.geneanet.org/mburckel?lang=fr&n=vary&p=marie;5;114, 228, 229, 458, 459
+PST6;Geneanet • Michel Burckel, Jean-Claude POSTE;https://gw.geneanet.org/mburckel?lang=fr&n=poste&p=jean+claude;2;456, 457
+PST7;Geneanet • Michel Burckel, Françoise GENIN;https://gw.geneanet.org/mburckel?lang=fr&n=genin&p=francoise;2;456, 457
+PST8;Geneanet • Michel Burckel, Michel GENIN;https://gw.geneanet.org/mburckel?lang=fr&n=genin&p=michel;1;457
+PST9;Geneanet • Michel Burckel, Claudine SIGNE;https://gw.geneanet.org/mburckel?lang=fr&n=signe&p=claudine;1;457
+PST10;Geneanet • Michel Burckel, Marie Anne LAIR;https://gw.geneanet.org/mburckel?lang=fr&n=lair&oc=3&p=marie+anne;1;228
+PST11;Geneanet • Michel Burckel, Joseph GUERRE;https://gw.geneanet.org/mburckel?lang=fr&n=guerre&oc=15&p=joseph;0;
+PST12;Geneanet • Michel Burckel, Rosalie GUERRE;https://gw.geneanet.org/mburckel?lang=fr&n=guerre&p=rosalie;0;
+PST13;Geneanet • Jean-Louis Strauss, François POSTE;https://gw.geneanet.org/straussjeanloui?lang=en&n=poste&p=francois;0;
+PST14;Geneanet • Michel Burckel, François POSTE;https://gw.geneanet.org/mburckel?lang=fr&n=poste&p=francois;1;114
+PST15;Geneanet • Jean-Louis Strauss, Catherine GRANDIDIER;https://gw.geneanet.org/straussjeanloui?lang=en&n=grandidier&oc=4&p=catherine;0;
+PST16;Geneanet • Michel Burckel, Catherine GRANDIDIER;https://gw.geneanet.org/mburckel?lang=fr&n=grandidier&p=catherine;0;
+PST17;Geneanet • Michel Burckel, Anne Lucie POSTE;https://gw.geneanet.org/mburckel?lang=fr&n=poste&oc=1&p=anne+lucie;0;
+PST18;Geneanet • Michel Burckel, Charles Nicolas GERARD;https://gw.geneanet.org/mburckel?lang=fr&n=gerard&p=charles+nicolas;0;
+PST19;Geneanet • Jean-Louis Strauss, François POSTE;https://gw.geneanet.org/straussjeanloui?lang=en&n=poste&oc=1&p=francois;0;
+PST20;Geneanet • Michel Burckel, François POSTE;https://gw.geneanet.org/mburckel?lang=fr&n=poste&oc=1&p=francois;0;
+PST21;Geneanet • Jean-Louis Strauss, Marie GOEURY;https://gw.geneanet.org/straussjeanloui?lang=en&n=goeury&p=marie;0;
+PST22;Geneanet • Michel Burckel, Marie GUERY;https://gw.geneanet.org/mburckel?lang=fr&n=guery&oc=2&p=marie;0;
+PST23;Geneanet • Michel Burckel, Marie POSTE;https://gw.geneanet.org/mburckel?lang=fr&n=poste&p=marie;0;
+PST24;Geneanet • Michel Burckel, François MEYER;https://gw.geneanet.org/mburckel?lang=fr&n=meyer&oc=2&p=francois;0;
+PST25;Geneanet • Jean-Louis Strauss, Marie-Rose POSTE;https://gw.geneanet.org/straussjeanloui?lang=en&n=poste&p=marie+rose;0;
+PST26;Geneanet • Jean-Louis Strauss, François HUMBERT;https://gw.geneanet.org/straussjeanloui?lang=en&n=humbert&oc=38&p=francois;0;
+PST27;Geneanet • Jean-Louis Strauss, Jean POSTE;https://gw.geneanet.org/straussjeanloui?lang=en&n=poste&p=jean;0;
+PST28;Geneanet • Michel Burckel, Jean POSTE;https://gw.geneanet.org/mburckel?lang=fr&n=poste&p=jean;0;
+PST29;Geneanet • Jean-Louis Strauss, Madeleine BIENTZ;https://gw.geneanet.org/straussjeanloui?lang=en&n=bientz&oc=4&p=madeleine;0;
+PST30;Geneanet • Michel Burckel, Madeleine BIENTZ;https://gw.geneanet.org/mburckel?lang=fr&n=bientz&oc=6&p=madeleine;0;
+PST31;Geneanet • Michel Burckel, Charles POSTE;https://gw.geneanet.org/mburckel?lang=fr&n=poste&p=charles;0;
+PST32;Geneanet • Michel Burckel, Victorine KEREANOFF;https://gw.geneanet.org/mburckel?lang=fr&n=kereanoff&p=victorine;0;
+PST33;Geneanet • Jean-Louis Strauss, Agathe POSTE;https://gw.geneanet.org/straussjeanloui?lang=en&n=poste&p=agathe;0;
+PST34;Geneanet • Jean-Louis Strauss, Louis FREMY;https://gw.geneanet.org/straussjeanloui?lang=en&n=fremy&p=louis;0;
+PST35;Geneanet • Jean-Louis Strauss, Sophie HUMBERT;https://gw.geneanet.org/straussjeanloui?lang=en&n=humbert&p=sophie;0;
+PST36;Geneanet • Jean-Louis Strauss, Anne POSTE;https://gw.geneanet.org/straussjeanloui?lang=en&n=poste&p=anne;0;
+PST37;Geneanet • Jean-Louis Strauss, Jean-Baptiste LHOTE;https://gw.geneanet.org/straussjeanloui?lang=en&n=lhote&oc=1&p=jean+baptiste;0;
+PST38;Geneanet • Michel Burckel, Catherine VARY;https://gw.geneanet.org/mburckel?lang=fr&n=vary&p=catherine;2;458, 459
+PST39;Geneanet • Michel Burckel, Augustin BRETON;https://gw.geneanet.org/mburckel?lang=fr&n=breton&p=augustin;0;
+PST40;Geneanet • Michel Burckel, François HINZELIN;https://gw.geneanet.org/mburckel?lang=fr&n=hinzelin&p=francois;0;
+PST41;Geneanet • Michel Burckel, Catherine BRETON;https://gw.geneanet.org/mburckel?lang=fr&n=breton&oc=3&p=catherine;0;
+PST42;Geneanet • Michel Burckel, François BRICKLER;https://gw.geneanet.org/mburckel?lang=fr&n=brickler&p=francois;0;
+PST43;Geneanet • Michel Burckel, Jean Claude VARY;https://gw.geneanet.org/mburckel?lang=fr&n=vary&p=jean+claude;2;458, 459
+PST44;Geneanet • Michel Burckel, Anne Madeleine JACQUES;https://gw.geneanet.org/mburckel?lang=fr&n=jacques&oc=2&p=anne+madeleine;0;
+PST45;Geneanet • Michel Burckel, André VARY;https://gw.geneanet.org/mburckel?lang=fr&n=vary&p=andre;0;
+PST46;Geneanet • Michel Burckel, Jean VARY;https://gw.geneanet.org/mburckel?lang=fr&n=vary&p=jean;0;
+PST47;Geneanet • Michel Burckel, François VARY;https://gw.geneanet.org/mburckel?lang=fr&n=vary&p=francois;0;
+PST48;Geneanet • Michel Burckel, Thérèse ADMANT;https://gw.geneanet.org/mburckel?lang=fr&n=admant&p=therese;0;
+PST49;Geneanet • Michel Burckel, Françoise MARTIN;https://gw.geneanet.org/mburckel?lang=fr&n=martin&oc=2&p=francoise;0;
+PST50;Geneanet • Michel Burckel, Marie HUMBERT;https://gw.geneanet.org/mburckel?lang=fr&n=humbert&oc=1&p=marie;0;
+PST51;Geneanet • Michel Burckel, Catherine GUERBEUR;https://gw.geneanet.org/mburckel?lang=fr&n=guerbeur&p=catherine;0;
+PST52;Geneanet • Jean-Louis Strauss, Catherine POSTE;https://gw.geneanet.org/straussjeanloui?lang=en&n=poste&p=catherine;0;
+PST53;Geneanet • Jean-Louis Strauss, Pierre BOURGEOIS;https://gw.geneanet.org/straussjeanloui?lang=en&n=bourgeois&p=pierre;0;
+PST54;Geneanet • Michel Burckel, Marie Françoise DESCHER;https://gw.geneanet.org/mburckel?lang=fr&n=descher&p=marie+francoise;1;456
+PST55;Geneanet • Michel Burckel, Catherine POSTE;https://gw.geneanet.org/mburckel?lang=fr&n=poste&p=catherine;0;
+PST56;Geneanet • Michel Burckel, François LEGROS;https://gw.geneanet.org/mburckel?lang=fr&n=legros&oc=1&p=francois;0;
+PST57;Geneanet • Michel Burckel, Madeleine LEGROS;https://gw.geneanet.org/mburckel?lang=fr&n=legros&p=madeleine;0;
+PST58;Filae • Marie Vary et Eustache Poste, relevés associatifs du mariage et du décès;https://www.filae.com/search?ln=Vary&pln=Poste;2;228, 229
+PST59;Filae • Mariages de Joseph et de François Poste, mère Vary, relevés associatifs;https://www.filae.com/search?ln=Poste&mln=Vary;3;57, 114, 229
+PST60;Filae • Mariage d’Eustache Poste et de Marie Anne Lair, index des actes des AD57, recherche en 1809;https://www.filae.com/search?ln=Poste&fn=Eustache&pln=Lair&sy=1809&ey=1809&yf=5;1;228
+PST61;Filae • Jean Claude Poste et Genin, registres paroissiaux de la Moselle et relevés associatifs, 1765;https://www.filae.com/search?ln=Poste&fn=Jean+Claude&pln=Genin&sy=1765&ey=1765&yf=5;3;228, 456, 457
+PST62;Filae • Françoise Génin et Poste, registres paroissiaux de la Moselle et relevés associatifs, 1765;https://www.filae.com/search?ln=Genin&fn=Francoise&pln=Poste&sy=1765&ey=1765&yf=5;3;228, 456, 457
+PST63;Filae • Naissance et mariage de Françoise Genin, née en 1737, père Michel et mère Signe, relevés associatifs;https://www.filae.com/search?ln=Genin&fn=Francoise&mln=Signe&ffn=Michel;1;457
+PST64;Filae • François Poste et Catherine Grandidier, mère Vary, recherche en 1823, relevé associatif;https://www.filae.com/search?ln=Poste&fn=Francois&pln=Grandidier&mln=Vary&sy=1823&ey=1823&yf=5;1;114
+PST65;Filae • Anne Lucie et Joseph Félix Poste, enfants de François et de Catherine Grandidier, relevés de Moselle;https://www.filae.com/search?ln=Poste&ffn=Francois&mln=Grandidier&mfn=Catherine;0;
+PST66;Filae • Mariage de François Poste et de Marie Goeury, index des actes des AD57 et relevés associatifs;https://www.filae.com/search?ln=Poste&fn=Francois&pln=Goeury;0;
+PST67;Filae • Marie Poste, mariage Meyer avec une mère Goeury, relevé associatif;https://www.filae.com/search?ln=Poste&fn=Marie&pln=Meyer&mln=Goeury;0;
+PST68;Filae • Marie Rose Poste, mariage Humbert, index des actes des AD57 et relevés associatifs;https://www.filae.com/search?ln=Poste&fn=Marie+Rose&pln=Humbert;0;
+PST69;Filae • Marie Rose Poste née en 1833, mariage Humbert, père Joseph et mère Girard, relevé associatif;https://www.filae.com/search?ln=Poste&fn=Marie+Rose&ffn=Joseph&mln=Girard&pln=Humbert;0;
+PST70;Filae • Enfants de François Humbert et Rose Poste, arbre Genealogie_4693554 et autres pistes en Moselle;https://www.filae.com/search?ln=Humbert&ffn=Francois&mln=Poste&mfn=Rose;0;
+PST71;Filae • Jean Poste et Madeleine Bientz, mariage indexé aux AD57 et relevés associatifs;https://www.filae.com/search?ln=Poste&fn=Jean&pln=Bientz;0;
+PST72;Filae • Charles Poste, mariage Kereanoff, relevé associatif;https://www.filae.com/search?ln=Poste&fn=Charles&pln=Kereanoff;0;
+PST73;Filae • Victor Poste né en 1860, arbre d’Aurélie Rollet, père Jean et mère Madeleine Bientz;https://www.filae.com/search?ln=Poste&ffn=Jean&mln=Bientz&mfn=Madeleine;0;
+PST74;Filae • Agathe Poste née en 1826, mariage Fremy, mère Girard, relevé associatif;https://www.filae.com/search?ln=Poste&fn=Agathe&pln=Fremy&mln=Girard;0;
+PST75;Filae • Louis Émile et Marie Marguerite Fremy, recherche par Louis et Agathe Poste, relevé associatif et arbre de Damien.L642;https://www.filae.com/search?ln=Fremy&ffn=Louis&mln=Poste&mfn=Agathe;0;
+PST76;Filae • Sophie Humbert et Louis Fremy, index des actes des AD57 et relevés associatifs;https://www.filae.com/search?ln=Humbert&fn=Sophie&pln=Fremy;0;
+PST77;Filae • Anne Poste, mariage Lhote, index des actes des AD57 et relevés associatifs;https://www.filae.com/search?ln=Poste&fn=Anne&pln=Lhote;0;
+PST78;Filae • Anne Poste née en 1828, mariage Lhote avec une mère Girard, relevé associatif;https://www.filae.com/search?ln=Poste&fn=Anne&pln=Lhote&mln=Girard;0;
+PST79;Filae • François, Joseph et Alphonse Lhote en Moselle, mère Anne Poste, relevés associatifs;https://www.filae.com/search?ln=Lhote&mln=Poste&mfn=Anne;0;
+PST80;Filae • Joseph Lhote, né en Moselle en 1862, recherche avec Jean et Poste, relevés associatifs;https://www.filae.com/search?ln=Lhote&ffn=Jean&mln=Poste;0;
+PST81;Filae • Catherine Vary, mariage Breton et mère Cuny, relevé associatif;https://www.filae.com/search?ln=Vary&fn=Catherine&pln=Breton&mln=Cuny;2;458, 459
+PST82;Filae • André, Marie Rose, Jean et François Vary, père Jean Claude et mère Anne Madeleine Jacques, relevés associatifs;https://www.filae.com/search?ln=Vary&ffn=Jean+Claude&mln=Jacques&mfn=Anne+Madeleine;0;
+PST83;Filae • Catherine Poste et Pierre Bourgeois, mariage en Moselle en 1791, relevé associatif;https://www.filae.com/search?ln=Poste&fn=Catherine&pln=Bourgeois&sy=1791&ey=1791&yf=5;0;
+PST84;Filae • Sophie Humbert, mariage Fremy avec une mère Caps, relevé associatif;https://www.filae.com/search?ln=Humbert&fn=Sophie&pln=Fremy&mln=Caps;0;
+PST85;Filae • Françoise Genin au mariage avec Poste, père Michel et mère Signe, relevé associatif;https://www.filae.com/search?ln=Genin&fn=Francoise&mln=Signe&pln=Poste&ffn=Michel;2;456, 457
+PST86;Filae • Auguste, Marie Lucie et Catherine Lucie Gérard, père Charles et mère Anne Lucie Poste, relevés associatifs;https://www.filae.com/search?ln=Gerard&mln=Poste&mfn=Anne+Lucie&ffn=Charles;0;
+PST87;Geneanet • Michel Burckel, Joseph Sébastien Auguste GERARD;https://gw.geneanet.org/mburckel?lang=fr&n=gerard&p=joseph+sebastien+auguste;0;
+PST88;Geneanet • Michel Burckel, Marie Lucie GERARD;https://gw.geneanet.org/mburckel?lang=fr&n=gerard&p=marie+lucie;0;
+PST89;Geneanet • Michel Burckel, Catherine Lucie GERARD;https://gw.geneanet.org/mburckel?lang=fr&n=gerard&p=catherine+lucie;0;
+PST90;Geneanet • Michel Burckel, Marie Augustine GERARD;https://gw.geneanet.org/mburckel?lang=fr&n=gerard&oc=2&p=marie+augustine;0;
+PST91;Geneanet • Michel Burckel, Alcide VARY;https://gw.geneanet.org/mburckel?lang=fr&n=vary&p=alcide;0;
+PST92;Geneanet • Jean-Louis Strauss, Nicolas HUMBERT;https://gw.geneanet.org/straussjeanloui?lang=en&n=humbert&oc=47&p=nicolas;0;
+PST93;Geneanet • Jean-Louis Strauss, Marguerite CAPS;https://gw.geneanet.org/straussjeanloui?lang=en&n=caps&oc=2&p=marguerite;0;
+PST94;Filae • Alcide Vary, né en 1829, père André et mère Admant, relevés associatifs;https://www.filae.com/search?ln=Vary&fn=Alcide&mln=Admant&ffn=Andre;0;
+PST95;Filae • Marie Poste et Meyer, mariage de 1869 en Moselle, relevé associatif;https://www.filae.com/search?ln=Poste&fn=Marie&pln=Meyer&sy=1869&ey=1869&yf=5;0;
+PST96;Filae • Marie Rose Poste et Humbert en 1859, index des actes des AD57 et relevé associatif;https://www.filae.com/search?ln=Poste&fn=Marie+Rose&pln=Humbert&sy=1859&ey=1859&yf=5;0;
+PST97;Filae • François Poste et Goeury en 1856, index des actes des AD57;https://www.filae.com/search?ln=Poste&fn=Francois&pln=Goeury&sy=1856&ey=1856&yf=5;0;
+PST98;Filae • Jean Poste et Bientz en 1855, index des actes des AD57 et relevé associatif;https://www.filae.com/search?ln=Poste&fn=Jean&pln=Bientz&sy=1855&ey=1855&yf=5;0;
+PST99;Filae • Anne Poste et Lhote en 1860, index des actes des AD57 et relevé associatif;https://www.filae.com/search?ln=Poste&fn=Anne&pln=Lhote&sy=1860&ey=1860&yf=5;0;
+PST100;Filae • Agathe Poste et Fremy en 1859, relevé associatif;https://www.filae.com/search?ln=Poste&fn=Agathe&pln=Fremy&sy=1859&ey=1859&yf=5;0;
+PST101;Filae • Catherine Rousselot Girard et Poste en 1821, index des actes des AD57 et relevés associatifs;https://www.filae.com/search?ln=Girard&fn=Catherine&pln=Poste&sy=1821&ey=1821&yf=5;3;57, 114, 115
+CGPM9;Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 9 · Michel Rassemusse, Bourdonnay à travers ses familles, 1692–1940 et liste des expulsés, 2015, cote A5;https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=9;5;28, 56, 462, 463, 1852
+CGPM17;Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 17 · Michel Rassemusse, Livre des familles de Donnelay, 1673–1906, 2008, cote B3;https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=17;3;28, 56, 57
+CGPM42;Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 42 · Michel Rassemusse, Moncourt à travers ses familles, 1694–1905 et liste des expulsés, 2005, cote E1;https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=42;3;462, 924, 925
+CGPM63;Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 63 · Viller, deux reconstitutions des familles, 1669–1951 et 1680–1902, cote G1;https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=63;1;115
+CGPM52;Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 52 · Rémering-lès-Puttelange, familles avant 1806 et habitants de 1650 à 1949, cote E6;https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=52;1;204
+CGPM57;Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 57 · Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, A–L et M–Z, cote F4;https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=57;2;50, 51
+CGPM54;Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 54 · Klaus Mayer et Thomas Webers, Saarwellingen vor 1905, tome 2, M–Z, cote F2;https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=54;1;50
+SWM5;Verein für Heimatkunde im Landkreis Saarlouis • Renseignement écrit du 25 décembre 2026 sur la famille Mohr et Weis à Schwarzenholz, tome 56, correspondance familiale;;2;50, 51
+SWM4;Deutsche Nationalbibliothek • Bibliographie nationale 2017, série B, n° 11, p. 29, ISBN 978-3-939326-68-5;https://d-nb.info/112774223X/34#page=29;2;50, 51
 YRB63;Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 63, Engel Brück et Hans Peter Kurtz dans la région de Wehrden;https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=63;2;5378, 5379
 YRB180;Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 180, Hans et Johannet, Joachim et Maria Elisabeth Polster ou Bolster;https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=180;5;1392, 2784, 2785, 5568, 5569
 YRB340;Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 340, Maria Elisabeth Polster, née en 1630 à Sarrebruck, et Joachim Huppert;https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=340;1;2785
