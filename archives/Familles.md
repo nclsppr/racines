@@ -562,6 +562,90 @@ En 1940, la chronique de Juvelize cite deux foyers Crouvoisier parmi les famille
 
 Sources · [APC10](https://saulnois.juvelize.com/index.php/histoire/temoignages-37-45?start=3) · [APC11](https://de.geneanet.org/auswertungen/view/2187501/11?individu_filter=54663843) · [APC27](https://www.filae.com/search?ln=Crouvoisier&fn=Jean&pln=Robert&pfn=Felicie&sy=1944&ey=1944&yf=5) · [APC28](https://www.filae.com/search?ln=Crouvoisier&pln=Demange&sy=1943&ey=1943&yf=5) · [APC29](https://www.filae.com/search?ln=Demange&fn=Appoline&pln=Crouvoisier&pfn=Victor&sy=1943&ey=1943&yf=5)
 
+### Le feu près de l’église de Donnelay
+
+Le dimanche 2 décembre 1866, à 10 h 15, une maison qui abrite cinq ménages prend feu près de l’église. À l’alarme, les fidèles quittent l’office pour prêter main-forte aux pompiers. Quand les pompes de Gélucourt et d’Ommeray arrivent, les maisons voisines sont déjà hors de danger. Un témoin de Donnelay remercie par lettre dix hommes pour leur dévouement. L’un d’eux est nommé « F. Crouvoisier ». François, père de Jean-Baptiste, vivait alors au village. La seule initiale ne permet pas de reconnaître avec certitude l’homme qui a aidé ce jour-là.
+
+Sources · [PTD1](https://kiosque.limedia.fr/ark:/31124/d1bxjm5b6kvk782q/p3) · [FTD2](https://www.filae.com/search?ln=Crouvoisier&mln=Poste&ffn=Francois) · [CJ2](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/12)
+
+### Une fratrie entre Bourdonnay et Donnelay
+
+En 1858, Hippolyte ouvre la fratrie attribuée à François Crouvoisier et à Victoire Poste. Deux ans séparent sa naissance du mariage proposé pour ses parents. Dans les relevés d’état civil, il faut aussi chercher « Hypolite » pour retrouver sa trace. Les naissances de Louis, François, Victor, Jean-Baptiste et Émile se succèdent ensuite de 1860 à 1869. Marie Clémentine naît en 1875. Un point reste à éclaircir dans le registre du mariage de 1860, à rechercher d’abord à Bourdonnay. Les époux y ont-ils reconnu leur aîné ?
+
+Sources · [FTD2](https://www.filae.com/search?ln=Crouvoisier&mln=Poste&ffn=Francois) · [FTD3](https://www.filae.com/search?ln=Crouvoisier&fn=Clementine&ffn=Francois&mln=Poste) · [FTD4](https://www.filae.com/search?ln=Crouvoisier&fn=Hypolite&ffn=Francois&mln=Poste) · [FTD5](https://www.filae.com/search?ln=Crouvoisier&fn=Francois&pln=Poste&pfn=Marguerite+Victoire&sy=1860&ey=1860&yf=5) · [FTD19](https://www.filae.com/search?ln=Poste&fn=Marguerite+Victoire&pln=Crouvoisier&pfn=Francois&sy=1860&ey=1860&yf=5) · [FTD20](https://www.filae.com/search?ln=Crouvoisier&fn=Francois&pln=Poste&pfn=Marguerite+Victoire&sy=1860&ey=1860&yf=5&ay=&lon=&lat=&longmin=5.85159&latmin=48.56116&longmax=7.60941&latmax=48.92340&gid=&fc=&di=&ri=&pn=&mfn=&mln=&ffn=&fln=&tab=2&nf=0&fnf=0&fnvf=true&mp=false&cpf=2&dpf=3&pf=0&img=false&src=false&hka=false&rf=0&ord=0&srt=0&ps=50&pi=0&sp=&spi=&sl=&mz=10&uid=&hmtr=true&gmsr=true&fnr=&pe=&idf=true&ef=&sf=&pid=&fdi=) · [CJC1](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=francois+germain+joseph)
+
+### Trois prénoms et deux années de naissance
+
+Un relevé de naissance sous les noms de Germain Crouvoisier et de Mercy donne à leur fils François Germain Joseph l’année 1830. Une notice de mariage sous les mêmes noms de parents situe la naissance d’un François en 1833. Les naissances des enfants donnent à leur père les trois prénoms et un âge qui ramène vers 1830. Le registre de Donnelay doit permettre de vérifier si ces mentions désignent le même homme.
+
+Sources · [FTD1](https://www.filae.com/search?ln=Crouvoisier&fn=Francois&ffn=Germain&mln=Mercy) · [FTD5](https://www.filae.com/search?ln=Crouvoisier&fn=Francois&pln=Poste&pfn=Marguerite+Victoire&sy=1860&ey=1860&yf=5) · [GTD1](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=germain) · [GTD2](https://gw.geneanet.org/hthomas?lang=en&n=mercy&oc=1&p=marguerite)
+
+### Deux façons de nommer Catherine
+
+Dans les relevés du mariage de 1821 avec Joseph Poste, les noms de Catherine apparaissent dans l’ordre Rousselot Girard. L’arbre de Jean-Louis Strauss les donne dans l’ordre inverse, Girard-Rousselot. Le relevé du mariage situe aussi sa naissance en 1798. Les deux formes du nom seront utiles pour retrouver son acte. Elles ne suffisent pas à établir l’identité de son père.
+
+Sources · [FTD6](https://www.filae.com/search?ln=Rousselot&fn=Catherine&pln=Poste&pfn=Joseph&sy=1821&ey=1821&yf=5) · [C1](https://gw.geneanet.org/straussjeanloui?lang=en&m=A&n=crouvoisier&p=liliane+marguerite&t=Z&v=16&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on) · [C3](https://gw.geneanet.org/chocoline?lang=en&m=A&n=crouvoisier&p=joseph&t=Z&v=10&birth=on&birth_place=on&marr=on&marr_date=on&marr_place=on&death=on&death_place=on&occu=on)
+
+### Suzanne, employée de commerce à Nancy
+
+Le 20 janvier 1925, deux journaux de Nancy annoncent le projet de mariage de Suzanne Marie Adam et d’Alphonse Edmond Crouvoisier. Elle travaille dans le commerce et habite au 8 rue du Grand-Verger. Lui est gendarme à pied à Metz. Une précision relie le couple au village des Crouvoisier. Avant Metz, Alphonse habitait Juvelize.
+
+Sources · [PTD2](https://kiosque.limedia.fr/ark:/31124/d5r3g121tdpxp2vs/p3) · [PTD3](https://kiosque.limedia.fr/ark:/31124/dq4542pj8cst6d6p/p3) · [CJ5](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/52) · [CPR15](https://kiosque.limedia.fr/ark:/79345/dxc84vhjmsbmmkcb/p2)
+
+### Deux frères nés le même jour ?
+
+À Donnelay, l’arbre hthomas donne le 24 novembre 1870 pour la naissance de Paul et de Victor, les deux fils de Paul Crouvoisier et de Marie-Louise Vanière. Les relevés d’état civil donnent bien le même millésime pour les deux frères. Il faudrait lire les deux actes pour les dire jumeaux avec certitude. Vingt-neuf ans après, on retrouve leurs familles à Toul. Georges, le fils de Paul, y naît en août 1899 et Pierre, celui de Victor, en juillet 1900.
+
+Sources · [GTD10](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&oc=1&p=victor) · [GTD13](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&oc=1&p=paul) · [FTD9](https://www.filae.com/search?ln=Crouvoisier&ffn=Paul&mln=Vaniere) · [FTD23](https://www.filae.com/search?ln=Crouvoisier&fn=Paul&ffn=Paul&mln=Vaniere) · [GTD15](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&oc=1&p=georges) · [GTD12](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=pierre+marie+joseph) · [VPT1](https://www.filae.com/search?ln=Crouvoisier&fn=Paul&mln=Vaniere&ffn=Paul&sy=1870&ey=1870&yf=5) · [VPT2](https://www.filae.com/search?ln=Crouvoisier&fn=Victor&mln=Vaniere&ffn=Paul&sy=1870&ey=1870&yf=5) · [VPT3](https://www.filae.com/search?ln=Crouvoisier&fn=Victor&pln=Oberle&sy=1899&ey=1899&yf=5) · [VPT6](https://www.filae.com/search?ln=Crouvoisier&fn=Paul&mln=Vaniere&pln=Thiebaut)
+
+### Une maraîchère entre Toul et Nancy
+
+Le 11 mars 1924, L’Est républicain donne deux adresses pour la famille d’Eugénie Thiébaut, veuve Crouvoisier. L’une est à Nancy, au 17 rue du Téméraire. L’autre est route de la Folie, à Toul-Saint-Evre. Le faire-part dit qu’Eugénie était maraîchère. Elle est morte le 9 mars à Nancy, à 48 ans. Ses enfants annoncent le service du 13 mars à 11 h dans son église de Toul. Deux ans plus tard, la même adresse de Nancy et les cinq prénoms des enfants apparaissent dans le journal à la mort d’Amélie Richard, veuve Thiébaut.
+
+Sources · [PTD4](https://kiosque.limedia.fr/ark:/31124/dxmnm2qk834bq0kj/p2) · [PTD5](https://kiosque.limedia.fr/ark:/31124/d426vxfwn7x11m59/p2) · [PTD6](https://kiosque.limedia.fr/ark:/31124/d4vblftw435r1h9g/p3) · [FTD24](https://www.filae.com/search?ln=Thiebaut&fn=Marie&ffn=Benoit&mln=Richard&pln=Crouvoisier)
+
+### Trois métiers au 17 rue du Téméraire
+
+Dans les publications de mariage de Nancy, la même adresse revient trois fois. En avril 1925, René Armand Crouvoisier, télégraphiste, y habite quand paraissent ses bans avec Eugénie Hurel. En juin 1926, c’est au tour de Marcel Louis, chauffeur d’automobile. En juillet, Georgette, employée de commerce, réside au même numéro tout en gardant son domicile à Toul, où André Sérier est menuisier. Une petite annonce d’avril 1925 donnait déjà cette adresse et le nom Crouvoisier. Un conducteur d’automobile cherchait une place à Nancy, sans préciser son prénom.
+
+Sources · [PTD8](https://kiosque.limedia.fr/ark:/31124/dcz0zmwb9fkpsf5q/p4) · [PTD9](https://kiosque.limedia.fr/ark:/31124/d15pb4nr8p323974/p4) · [PTD10](https://kiosque.limedia.fr/ark:/31124/d9cgqr46s3csphhr/p3) · [PTD11](https://kiosque.limedia.fr/ark:/31124/dm24mmwlcg6sdn6f/p6) · [FTD21](https://www.filae.com/search?ln=Hurel&pln=Crouvoisier&pfn=Rene) · [VPT20](https://www.filae.com/search?ln=Hurel&pln=Crouvoisier&fn=Eugenie&sy=1925&ey=1925&yf=5)
+
+### Louis ou Léon à Toul
+
+À la rubrique des naissances de Toul du 12 au 19 décembre 1907, L’Est républicain annonce Louis Crouvoisier. Le prénom Louis revient dans les faire-part de 1924 et 1926, aux côtés de Georges, René, Marcel et Georgette. Les relevés de naissance donnent sous les mêmes noms de parents un Louis et un Léon en 1907. L’arbre hthomas retient Léon, le 13 décembre. Le registre permettra de voir si deux enfants sont nés ou si le même prénom a été lu de deux façons.
+
+Sources · [PTD7](https://kiosque.limedia.fr/ark:/31124/dh3rxzv8j43kvz8v/p3) · [PTD4](https://kiosque.limedia.fr/ark:/31124/dxmnm2qk834bq0kj/p2) · [PTD6](https://kiosque.limedia.fr/ark:/31124/d4vblftw435r1h9g/p3) · [FTD14](https://www.filae.com/search?ln=Crouvoisier&fn=Louis&ffn=Paul&mln=Thiebaut) · [FTD15](https://www.filae.com/search?ln=Crouvoisier&fn=Leon&ffn=Paul&mln=Thiebaut) · [GTD19](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=leon)
+
+### Deux bicyclettes à la fête de Vic
+
+En août 1928, Le Messin raconte une mésaventure arrivée à un Victor Crouvoisier de Juvelize. À la sortie de la fête de Vic-sur-Seille, il ne retrouve plus son vélo chez le cafetier. Il repart avec le seul qui reste et le rapporte le lendemain à la gendarmerie. À Château-Salins, il retrouve le propriétaire de la bicyclette. Celui-ci l’avait prêtée à un jeune homme pour aller à la même fête. En repartant, celui-ci avait pris le premier vélo venu. Le journal annonce un arrangement à l’amiable. À Juvelize, le père et le fils portent le prénom Victor. Lequel des deux était à la fête ?
+
+Sources · [VPT12](https://kiosque.limedia.fr/ark:/79345/dnz0hp5ktdpznkzm/p4) · [CJC2](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/49) · [CJ9](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/53) · [APC2](https://archives.paris.fr/_recherche-images/show/437269/image/314390/2/full/full/0/default.jpg)
+
+### Georgette au palmarès de l’école Jules-Ferry
+
+Le samedi 3 août 1912, à dix heures du matin, les écoliers de Toul se retrouvent au théâtre municipal. Les musiciens du 156ᵉ participent à la distribution des prix et les élèves de l’école Paul-Bert chantent en chœur. Le lendemain, le journal publie les noms de cinq petites filles du cours préparatoire de Jules-Ferry distinguées par un prix d’honneur. La dernière de la liste s’appelle Georgette Crouvoisier. Le nom, la ville et l’âge concordent avec la fille de Paul et d’Eugénie, qui vient d’avoir six ans.
+
+Sources · [VPT11](https://kiosque.limedia.fr/ark:/31124/dq81cnsdt0tsbhd0/p4) · [PTD4](https://kiosque.limedia.fr/ark:/31124/dxmnm2qk834bq0kj/p2) · [GTD18](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=georgette+marie+emelie)
+
+### Un jardinier et une maraîchère à Toul
+
+En janvier 1898, l’état civil de Toul annonce le mariage prochain de Paul Crouvoisier, jardinier, et de Marie Eugénie Thiébaut, alors sans profession déclarée. Un quart de siècle plus tard, Eugénie est veuve. La famille la dit maraîchère dans son faire-part et la rubrique d’état civil emploie le mot « jardinière », le métier qui figurait à côté du nom de Paul lors des bans.
+
+Sources · [VPT7](https://kiosque.limedia.fr/ark:/31124/dhtx3llrqhmc9vdg/p3) · [PTD4](https://kiosque.limedia.fr/ark:/31124/dxmnm2qk834bq0kj/p2) · [PTD5](https://kiosque.limedia.fr/ark:/31124/d426vxfwn7x11m59/p2) · [PTD6](https://kiosque.limedia.fr/ark:/31124/d4vblftw435r1h9g/p3)
+
+### Marie Camille, de mère en fille
+
+À Dombasle-sur-Meurthe, le mariage de Suzanne Marie Camille Crouvoisier et de François Antoine est daté du 28 novembre 1885. Dès l’année suivante, on retrouve les deux derniers prénoms de Suzanne chez leur fille, Marguerite Marie Camille. Les relevés des naissances de Meurthe-et-Moselle font ensuite apparaître Paul Victor en 1889 et Léon en 1895.
+
+Sources · [VPT15](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=suzanne+marie+camille) · [VPT16](https://www.filae.com/search?ln=Crouvoisier&fn=Suzanne&pln=Antoine) · [VPT17](https://gw.geneanet.org/straussjeanloui?lang=en&n=antoine&oc=11&p=francois) · [VPT18](https://www.filae.com/search?ln=Antoine&mln=Crouvoisier&mfn=Suzanne&ffn=Francois) · [VPT19](https://www.filae.com/search?ln=Antoine&pln=Crouvoisier&pfn=Suzanne)
+
+### Quatre foyers autour de Germain et Marguerite
+
+Dans les relevés de Donnelay, quatre prénoms reviennent avec les noms de Germain Crouvoisier et de Marguerite Mercy. Paul est né en 1835, Christine en 1837, Jean-Pierre en 1840 et Appoline Catherine en 1844. Les descendants de Christine se retrouvent à Bourdonnay et à Ley, ceux de Jean-Pierre à Bezange-la-Petite et à Dombasle. Les actes de naissance sont à comparer à celui de François, qui serait leur aîné.
+
+Sources · [FTD1](https://www.filae.com/search?ln=Crouvoisier&fn=Francois&ffn=Germain&mln=Mercy) · [FTD7](https://www.filae.com/search?ln=Crouvoisier&ffn=Germain&mln=Mercy&mfn=Marguerite) · [FTD8](https://www.filae.com/search?ln=Crouvoisier&fn=Paul&ffn=Germain&mln=Mercy) · [GTD1](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=germain) · [GTD2](https://gw.geneanet.org/hthomas?lang=en&n=mercy&oc=1&p=marguerite) · [GTD20](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=christine) · [GTD3](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=jean+pierre) · [GTD24](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=appoline) · [GTD8](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=paul) · [VPT15](https://gw.geneanet.org/straussjeanloui?lang=en&n=crouvoisier&p=suzanne+marie+camille)
+
 ## [La famille Hübsch à Riedseltz](https://racines.pieper.fr/#hubsch)
 
 Deux enfants portent le prénom d’Élisabeth. Les actes de 1886, 1897 et 1898 nomment les mêmes parents.
@@ -2045,6 +2129,54 @@ Sources · [RSRB247](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-
 Anna Maria Spad, épouse du cordonnier Peter Leinenbach, porte les mêmes prénoms que sa mère. Celle-ci serait la dernière des cinq enfants de Peter Spadt et de Katharina Schmitt. Le relevé de Kurt Grathwohl situe à Brotdorf en 1758 deux événements à comparer, la naissance de la fille et le décès de Katharina le 16 mai. Il ne donne pas le jour de la naissance.
 
 Sources · [SW7](https://gw.geneanet.org/ejacobs?lang=fr&n=spad&oc=1&p=anna+maria) · [SW15](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spath&p=annae+mariae) · [SW16](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spad&p=anna+maria) · [RSR830](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=spadt&p=peter) · [RSR831](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=65&p=katharina)
+
+### Deux instituteurs à ne pas confondre
+
+Dans son histoire de l’école de Thalexweiler, Erwin Grimm reproduit la nécrologie d’un Johann Weis, né à Trèves en 1808. Quelques lignes plus bas, il nomme aussi Johann Peter Weiß. C’est ce dernier qui a épousé Maria Josephine Jager et réclamé une augmentation pour sa nombreuse famille. Les dates de son entrée à l’école et à la sacristie viennent du même livre des familles. La nécrologie ne renseigne donc pas le décès du mari de Maria Josephine.
+
+Sources · [TWE1](https://www.besse.de/thomas/heimatverein/Schriften/6_Geschichte-Geschichten-Grimm_2021_kl.pdf#page=28) · [RSRT544](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=544) · [TWE2](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-huelzweiler.pdf#page=457)
+
+### À quel Rémering est-il né ?
+
+Le livre de Thalexweiler donne « Rémering/Moselle » et le 23 mai 1802. L’index de Hülzweiler cite le même village et la même année. À Rémering-lès-Puttelange, le relevé d’une naissance en 1802 fait apparaître Jean-Pierre Weiss quand on recherche un père prénommé Charles et une mère appelée Ève Peterman. Un arbre donne pourtant le 11 juin pour le fils Pierre. Dix-neuf jours séparent les deux dates. Rien ne permet encore de trancher entre ce foyer et celui de Karl Weis et Eva Schwarzbach proposé pour 1797.
+
+Sources · [RSRT544](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=544) · [TWE2](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-huelzweiler.pdf#page=457) · [TWE4](https://www.filae.com/search?ln=Weiss&fn=Jean+Pierre&sy=1802&ey=1802&yf=5&ffn=Charles&mln=Peterman&mfn=Eve&lon=6.93783&lat=49.03638&gid=2984069&fc=PPL&di=2991627&ri=11071622&pn=R%C3%A9mering-l%C3%A8s-Puttelange%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [TWE6](https://gw.geneanet.org/schweikert?lang=fr&n=weiss&p=pierre) · [SW10](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&oc=1&p=johann+peter) · [RSR408](https://gw.geneanet.org/go2sellef?lang=nl&n=weis&p=karl) · [RSR409](https://gw.geneanet.org/go2sellef?lang=nl&n=schwarzbach&p=eva)
+
+### Les six naissances de Rémering-lès-Puttelange
+
+De 1797 à 1809, les relevés font apparaître Jean, Nicolas, Jean-Pierre, Jean-Nicolas, Charles et Catherine sous le nom de Weiss. La généalogie de la famille Petermann cite un père cantonnier et berger, Charles Georges, originaire de Valmont. Elle fait de Jean, né en 1797, un maréchal-ferrant marié sur place en 1816. Pour reconnaître l’instituteur parmi ces garçons, la pièce décisive serait son mariage à Lisdorf le 16 mai 1825. Le registre de prairial an X permettrait de départager les deux dates de 1802.
+
+Sources · [TWE5](https://www.filae.com/search?ln=Weiss&sy=1790&ey=1811&yf=5&mln=Peter*&mfn=Eve&lon=6.93783&lat=49.03638&gid=2984069&fc=PPL&di=2991627&ri=11071622&pn=R%C3%A9mering-l%C3%A8s-Puttelange%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [TWE7](https://gw.geneanet.org/schweikert?lang=fr&n=weiss&p=charles+georges) · [TWE8](https://gw.geneanet.org/schweikert?lang=fr&n=weiss&p=jean) · [TWE9](https://gw.geneanet.org/schweikert?lang=fr&n=petermann&oc=4&p=eve) · [TWE10](https://www.mairie-remeringlesputtelange.fr/sites/default/files/bulletin_municipal/rem3-2.pdf#page=5) · [TWE11](https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/) · [RSRT544](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=544)
+
+### Deux garçons nés un 14 mars
+
+Dans la famille du tuilier Johann Rollar, époux de Maria Weis, deux Peter sont nés un 14 mars. L’oncle, né en 1801, était cultivateur. Le frère, né en 1830, a exercé les métiers de tailleur et de mineur. On les distingue aussi par leurs mariages, l’un avec Angela Schäfer en 1827 à Eppelborn, l’autre avec Elisabeth Fritz en 1859 à Schwarzenholz. Les deux frères Johann et Peter occupent deux notices consécutives du livre de Schwarzenholz, les numéros 696 et 697, selon les renvois de Thalexweiler.
+
+Sources · [RSRT374](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=374) · [TWE2](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-huelzweiler.pdf#page=457) · [TWE3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-huelzweiler.pdf#page=328)
+
+### Une maison pour 33 thalers
+
+Le 25 février 1764, le journalier Theodor Dietrich Rollar achète une maison à Thalexweiler. Trois semaines plus tard, une seconde mention concerne les hypothèques. Les auteurs renvoient à deux pièces du notariat de Schaumburg. Les trois enfants du couple sont nés à Kostenbach. Johann, le garçon de dix ans au moment de la vente, se mariera au village avec Elisabeth Wagner en 1790. Leur premier enfant, Nikolaus, deviendra le père du tuilier.
+
+Sources · [TSR373](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=373) · [RSRT374](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=374)
+
+### Deux enfants en partance pour la Hongrie
+
+Le 5 mai 1733, Michael Wagner et Johanna Schu vendent leurs terres pour trente thalers avant leur départ pour la Hongrie. Peter a deux ans et Maria six mois. Le livre donne leur destination sans nommer le village d’arrivée. Peter, le frère de Michael, reste dans la région et devient échevin. Sa petite-fille Elisabeth Wagner épouse Johann Rollar à Thalexweiler. La famille entre dans l’histoire des Weis deux générations plus tard, lorsque le tuilier épouse Maria en 1844.
+
+Sources · [TSR528](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=528) · [TSR529](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=529) · [TSR373](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=373) · [RSRT374](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=374)
+
+### Au moulin d’Aschbach, une vente entre proches
+
+À Aschbach, Peter Schweitzer et Maria Theis confient le moulin pour quatorze ans à Michel Sause de Bouzonville en 1716. En 1729, les frères Wilhelm et Johann Adam Schmitt leur achètent des terres, puis une prairie. Johann Adam a épousé leur fille Barbara. La sœur de Johann Adam, Apollonia, a épousé le forgeron Nikolaus Wagner. Les deux branches se rejoignent dans le couple formé par Johann Wagner et Anna Maria Schweitzer. Un doute subsiste sur l’âge des grands-parents du côté Schweitzer.
+
+Sources · [TSR479](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=479) · [TSR480](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=480) · [TSR407](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=407) · [TSR409](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=409) · [TSR528](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=528) · [TSR529](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=529)
+
+### Ce que comptait une ferme en 1708
+
+À Schellenbach, le dénombrement repris dans le livre de Thalexweiler distingue les biens de Peter Schmitt de ceux de Matthias, son fils marié qui habite sous son toit. Du côté de Peter, le relevé compte quatre chevaux, quatre vaches, vingt-huit moutons et quinze porcs. À Aschbach, son fils Johann Adam ne possède qu’une vache. Il loge chez son beau-père Peter Schweitzer avec Barbara et leur petite fille. C’est par Apollonia, sœur de Johann Adam, que cette histoire rejoint la famille du tuilier.
+
+Sources · [TSR407](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=407) · [TSR409](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=409) · [TSR480](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=480) · [TSR528](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=528)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 

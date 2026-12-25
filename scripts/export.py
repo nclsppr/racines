@@ -118,7 +118,9 @@ birth_refs.update({97:['GA1'],199:['SC30']})
 death_refs.update({24:['LY26','MV1'],96:['LF10','MV24'],97:['GA2'],193:['LF9','MV33'],195:['LY31'],398:['SC31'],399:['SC32'],392:['SC33'],394:['SC34','SC35']})
 for n in (50,51,102,103,204,205,206,207,412,413,415):
     birth_refs[n]=death_refs[n]=[k for k in ppl[n]['sources'] if k.startswith(('SW','MV'))]
-marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['SW10','SW11'],103:['SW6','SW7'],206:['SW12','SW13','SW14']})
+marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['RSRT544','SW10','SW11','TWE2'],103:['SW6','SW7'],206:['SW12','SW13','SW14']})
+birth_refs.update({56:['C1','C2','FTD1'],115:['C1','C3','FTD6']})
+marriage_refs.update({28:['C1','FTD5','FTD19','FTD20'],57:['C1','FTD6']})
 birth_refs.update({92:['VEC1','SIE3'],93:['SIE8','SIE14'],186:['SIE10'],187:['SIE20']})
 death_refs.update({185:['VEC2','VEC3','VEC4','SIE3'],186:['SIE10','SIE3']})
 birth_refs.update({372:['PET2'],744:['PET10']})
@@ -522,8 +524,8 @@ for n in sorted(ppl):
     if n==1419:event('BURI','23 DEC 1737','Volmunster',['VH14'])
     if n in (337,674):event('BAPM',datefr(p['baptism']),p['baptismPlace'],['SFK158'])
     if n==204:
-        occupation('Instituteur',['RSRT544'],'FROM 17 MAR 1846','Thalexweiler (Sarre)')
-        occupation('Sacristain',['RSRT544'],'FROM 2 APR 1849','Thalexweiler (Sarre)')
+        occupation('Instituteur',['RSRT544','TWE1'],'FROM 17 MAR 1846','Thalexweiler (Sarre)')
+        occupation('Sacristain',['RSRT544','TWE1'],'FROM 2 APR 1849','Thalexweiler (Sarre)')
     if n in (830,2780,2781,5560):
         event('BAPM',datefr(p['baptism']),p['baptismPlace'],['RSR'+str(n)])
     if n in (830,2778,2779,11121):
@@ -702,7 +704,7 @@ for n in sorted(ppl):
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (51,72,102,103,204,205,206,207,411,412,413,415,823,824,1648,356,357,713,714,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,12,13,179,192,358,359,384,716,717,1432,4229,5029) or p.get('epAssumed') or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
+        if n in (51,56,72,102,103,204,205,206,207,411,412,413,415,823,824,1648,356,357,713,714,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,12,13,179,192,358,359,384,716,717,1432,4229,5029) or p.get('epAssumed') or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
@@ -871,7 +873,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     cite(refs.split())
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965449 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not birth) and not death)
     if i==967034:
         text_line(1,'NAME',g+' /GRIMM/')
         raw('2 TYPE birth')
@@ -1013,7 +1015,7 @@ for i,given,sex,birth,source,death,town,number,note in crouvoisier:
     extra_unions(i)
     if i==900101:cite(['CJ8','CIN1974'])
     if i==900102:
-        occupation('Gendarme à pied',['CPR15'],'20 JAN 1925','Metz')
+        occupation('Gendarme à pied',['CPR15','PTD2','PTD3'],'20 JAN 1925','Metz')
         text_line(1,'NOTE','Le tableau de concours de 1936 pour la Médaille militaire le nomme en toutes lettres. En janvier 1937, la brigade de Metz fête un gendarme Crouvoisier, très probablement Alphonse Edmond.')
         cite(['CPR15','CIN1984','APC23','APC24','APC25','APC26'])
 
@@ -1185,9 +1187,20 @@ for f,dad,mum,when,where,ref in parentes.unions:
         raw('2 DATE 13 JUL 1802')
         text_line(2,'PLAC',place(parentes.VO))
         cite(['SFK83'],2)
-    if f==964040:event('MARB','20 JAN 1925','Metz',['CPR15'])
+    if f==964040:
+        event('MARB','20 JAN 1925','Metz',['CPR15'])
+        event('MARB','20 JAN 1925','Nancy',['PTD2','PTD3'])
+    if f==964165:event('MARB','17 JAN 1898','Toul',['VPT7'])
+    if f==964167:event('MARB','24 APR 1925','Nancy',['PTD8'])
+    if f==964168:event('MARB','20 JUL 1926','Nancy',['PTD10'])
+    if f in (966101,966102):
+        raw('1 EVEN')
+        raw('2 TYPE Mariage religieux')
+        raw('2 DATE '+('24 FEB 1844' if f==966101 else '7 JAN 1819'))
+        text_line(2,'PLAC',place('Hülzweiler (Sarre)' if f==966101 else 'Thalexweiler (Sarre)'))
+        cite(['RSRT374'],2)
     extra_children(f)
-    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158):event('MARR',when,where,ref.split())
+    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168):event('MARR',when,where,ref.split())
     if f in (964145,964149,964150):
         text_line(2,'NOTE',{964145:'Acte n° 1515 à 11 h 15.',964149:'Acte n° 435 à 10 h.',964150:'Acte n° 436 à 10 h 05.'}[f])
     if f==964150:

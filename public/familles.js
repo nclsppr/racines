@@ -114,6 +114,28 @@ const kinSections={
  fratriesdonnelay:[965454,965455,965461,965462,965463,965450,965451],
  marielucie:[965485,965499,965467,965468],ruestoll:[965500,965453],muret:[965467,965468],
  famillebernard:[960053,965489,965490,965491,965492],
+ feudonnelay:[56,57],
+ septcrouvoisier:[56,57,28,965450,965454,965462,965467,965475,965479],
+ francoisgermain:[56,112,113],
+ rousselot:[114,115,231],
+ suzanneadam:[965080,900102],
+ frerestoul:[965501,965502,965515,965517,965522,965519],
+ maraichere:[965518,965517,965528,965527,965522,965523,965524,965525,965526],
+ temeraire:[965523,965529,965524,965525,965530,965595],
+ louistoul:[965526,965517,965518],
+ velosvic:[965467,965473],
+ ecolejulesferry:[965525,965517,965518],
+ jardiniertoul:[965517,965518],
+ dombasle:[965512,965591,965592,965593,965594],
+ enfantsgermain:[112,113,56,965501,965503,965505,965507],
+ deuxinstituteurs:[204,205],
+ remering:[204,102],
+ peterman:[204,205],
+ tuilier:[966001,966002,966003,966004,965569,965574,965561,965564],
+ maisonrollar:[965535,965536,965575,965531,965576,965532,966003],
+ departwagner:[965544,965545,965577,965578,965579,965580,965540,965538,965532],
+ aschbach:[965552,965553,965582,965581,965583,965545,965544,965538,965539],
+ schellenbach:[965551,965581,965582,965587,965552,965545],
  fratriecl:[960049,960050,960051,960052,960053,960054,960055],convoi:[960040,960041,960089,960132,960042,960133,960134],
  deuxliliane:[960089,960042,960132,960133,960134],
  hubert:[960040,960041],odette:[960089,960042,960049],deuxeugene:[960040,965077],adelejuvelize:[965078],humbertjuvelize:[900101,965079],alphonsejuvelize:[900102,965080],
@@ -177,11 +199,11 @@ const kinSections={
 function expandKin(key,i){
  const found=Object.entries(kinSections).find(([name])=>passagesDirects[name][0]===key&&passagesDirects[name][1]===i);
  if(!found)return '';
- const names=found[1].map(n=>nameOf(relatives[n]));
+ const names=found[1].map(n=>nameOf(kinName(n)));
  return '<div class="kin-jumps">'+found[1].map((n,j)=>{
   const name=names[j], homonym=names.indexOf(name)!==names.lastIndexOf(name);
-  const label=homonym?[name,dates(relatives[n])].filter(Boolean).join(' · '):name;
-  return `<button class="pill" data-relative="${n}">${ic('people')}${e(label)}</button>`;
+  const label=homonym?[name,dates(kinName(n))].filter(Boolean).join(' · '):name;
+  return `<button class="pill" data-${P[n]?'id':'relative'}="${n}">${ic('people')}${e(label)}</button>`;
  }).join('')+'</div>';
 }
 const around=p=>'Autour '+ofName(circle(p));
