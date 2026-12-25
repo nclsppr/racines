@@ -11,6 +11,16 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
   '({data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf})'
 ].join('\n'),{innerWidth:1000,document:{querySelector:()=>({}),querySelectorAll:()=>[]}});
 const {people,sources,letters}=data;
+// Chaque renvoi conditionnel du lecteur ne doit apparaître qu’une fois.
+const renvois = read('branches.js').split('\n').map(l=>l.trim())
+  .filter(l=>l.startsWith('${key===') && l.includes('dossierLink('));
+assert.equal(new Set(renvois).size,renvois.length,'Renvoi en double dans les dossiers');
+for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',franziska1844:'AWZ33',
+    ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
+  const [key,i]=passagesDirects[alias];
+  assert(dossiers[key].sections[i][2].includes(ref),alias);
+  assert(dossiers[key].paths.some(([,rows])=>rows.some(([n])=>n===i)),alias);
+}
 // Les deux dates de Joachim restent visibles, les homonymes de Rheinsberg restent hors de l’arbre.
 assert.equal(people[32].birth,'1793');
 assert.match(people[32].note,/6 janvier 1793.*6 juin/);

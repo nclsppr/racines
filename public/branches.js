@@ -2711,17 +2711,6 @@ function dossier(key,section) {
        ${key==='parentsrose'&&[17,22,31].includes(i)?dossierLink('parentsrose','Anna Wüssler et ses parents à Berghaupten',33):''}
        ${key==='parentsrose'&&[31,32].includes(i)?dossierLink('parentsrose','Les quatre grands-parents du petit Georg',37):''}
        ${key==='parentsrose'&&i===37?familyWalter():''}
-       ${key==='parentsrose'&&[37,40,76].includes(i)?dossierLink('parentsrose','Josef, le frère aîné de Johann',79):''}
-       ${key==='parentsrose'&&i===79?dossierLink('parentsrose','Les derniers jours de 1843 à la mine',80):''}
-       ${key==='parentsrose'&&i===80?dossierLink('parentsrose','Joseph dans le registre de 1822',79)+dossierLink('parentsrose','Son frère Johann en 1837',37):''}
-       ${key==='parentsrose'&&[70,73].includes(i)?dossierLink('parentsrose','Les deux Franziska Brüderle de 1844',81):''}
-       ${key==='parentsrose'&&i===81?dossierLink('parentsrose','Le mariage de la marraine',73):''}
-       ${key==='civray'&&[6,10].includes(i)?dossierLink('civray','Les 31 dossiers de Thollet',17):''}
-       ${key==='civray'&&i===17?dossierLink('civray','Où sont partis les mineurs en 1939 ?',18):''}
-       ${key==='civray'&&i===18?dossierLink('originesleydinger','Émile, mineur à Merlebach',112):''}
-       ${key==='originesleydinger'&&i===112?dossierLink('civray','Les familles de mineurs en 1939',18):''}
-       ${key==='originesleydinger'&&i===40?dossierLink('journaux','Une mention bien pour Erich',62):''}
-       ${key==='journaux'&&i===62?dossierLink('originesleydinger','Les sept enfants de Jean et Marguerite',40):''}
        ${key==='parentsrose'&&i===40?dossierLink('parentsrose','Les deux mariages du 5 février',42):''}
        ${key==='parentsrose'&&i===42?lowerKinzig('walter')+dossierLink('parentsrose','Les deux Ursula du mariage de Zözilia',43):''}
        ${key==='parentsrose'&&i===43?dossierLink('parentsrose','La naissance de Johann Walter',37):''}
