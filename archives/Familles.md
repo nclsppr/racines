@@ -626,7 +626,7 @@ Sources · [ENT1](https://recherche-entreprises.api.gouv.fr/search?q=349922526) 
 
 ### Marie-Jeanne à la tête de l’entreprise
 
-Marie-Jeanne, née le 21 août 1953, est l’aînée des quatre enfants de Willy et Yvette. Nicolas raconte qu’elle a dirigé l’entreprise après la mort de son père. Il se souvient d’une grande maison de couvreurs, avec le magasin à Merlebach. Le registre Sirene inscrit l’activité au nom d’Yvette, du 26 octobre 1988 au 31 mars 1993, et ne dit pas qui la conduit au quotidien. Les deux informations peuvent donc aller ensemble. Aucun document retrouvé ne nomme encore Marie-Jeanne dans ce rôle.
+Marie-Jeanne, née en 1953, est l’aînée des quatre enfants de Willy et Yvette. Nicolas raconte qu’elle a dirigé l’entreprise après la mort de son père. Il se souvient d’une grande maison de couvreurs, avec le magasin à Merlebach. Le registre Sirene inscrit l’activité au nom d’Yvette, du 26 octobre 1988 au 31 mars 1993, et ne dit pas qui la conduit au quotidien. Les deux informations peuvent donc aller ensemble. Aucun document retrouvé ne nomme encore Marie-Jeanne dans ce rôle.
 
 Sources · MAG3 · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · [ENT1](https://recherche-entreprises.api.gouv.fr/search?q=349922526)
 
@@ -742,13 +742,13 @@ Sources · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famil
 
 ### Les quatre enfants
 
-Dans le tableau de 2014, Marie-Jeanne, née le 21 août 1953, est l’aînée. Henri naît le 21 octobre 1955, Marie-Claire le 25 septembre 1956 et Gérard le 13 août 1959. Pour Marie-Jeanne et Henri, l’absence d’autres noms dans cette source ne permet pas de conclure sur leur descendance.
+Dans le tableau de 2014, Marie-Jeanne, née en 1953, est l’aînée. Henri naît en 1955, Marie-Claire en 1956 et Gérard le 13 août 1959. Pour Marie-Jeanne et Henri, l’absence d’autres noms dans cette source ne permet pas de conclure sur leur descendance.
 
 Sources · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · [C](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w05)
 
 ### Le foyer Mager–Pieper
 
-Le 12 octobre 1974, Marie-Claire Pieper épouse Charles Mager, né le 12 juillet 1951. Les documents les placent à Merlebach et nomment trois enfants, Fabrice, né le 14 août 1976, Angèle, née le 10 avril 1979 et Sandrine, née le 24 novembre 1980. Ce sont les cousins germains de Nicolas du côté de Gérard.
+Le 12 octobre 1974, Marie-Claire Pieper épouse Charles Mager, né en 1951. Les documents les placent à Merlebach et nomment trois enfants, Fabrice, né en 1976, Angèle, née en 1979 et Sandrine, née en 1980. Ce sont les cousins germains de Nicolas du côté de Gérard.
 
 Sources · [W01](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w01) · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03)
 
@@ -776,7 +776,7 @@ Sources · [BR9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Fam
 
 ### Micheline et Adrien Thomas
 
-Adrien est né le 20 mai 1924 et s’est éteint le 30 décembre 1999. De leur mariage descendent Monique, née le 28 août 1949, Michel, né le 11 décembre 1953 et mort à trois ans, André dit Dédé, né le 6 janvier 1955, et Alain, né le 23 avril 1963. Monique est la fille de la camarade de classe d’Yvette. C’est elle qui a transmis les tableaux à Nicolas.
+Adrien est né le 20 mai 1924 et s’est éteint le 30 décembre 1999. De leur mariage descendent Monique, née en 1949, Michel, né le 11 décembre 1953 et mort à trois ans, André dit Dédé, né en 1955, et Alain, né en 1963. Monique est la fille de la camarade de classe d’Yvette. C’est elle qui a transmis les tableaux à Nicolas.
 
 Sources · [W04](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w04) · [PP5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/508) · [PP12](https://www.libramemoria.com/defunts/thomas-micheline/7ea3e50fa81a4ba0a155d48669848101)
 
