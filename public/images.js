@@ -23,6 +23,9 @@ const lite={
   "W11-01":"assets/v/W11-01.webp",
   "W11-02":"assets/v/W11-02.webp",
   "W15-03":"assets/v/W15-03.webp",
+  "gravure-ardennes":"assets/v/gravure-ardennes.webp",
+  "gravure-faubourg":"assets/v/gravure-faubourg.webp",
+  "gravure-vigne":"assets/v/gravure-vigne.webp",
   "lorraine":"assets/v/lorraine.webp",
   "metier-0":"assets/v/metier-0.webp",
   "metier-1":"assets/v/metier-1.webp",
@@ -34,6 +37,7 @@ const lite={
   "metier-15":"assets/v/metier-15.webp",
   "metier-16":"assets/v/metier-16.webp",
   "metier-17":"assets/v/metier-17.webp",
+  "metier-18":"assets/v/metier-18.webp",
   "metier-2":"assets/v/metier-2.webp",
   "metier-3":"assets/v/metier-3.webp",
   "metier-4":"assets/v/metier-4.webp",
@@ -43,7 +47,8 @@ const lite={
   "metier-8":"assets/v/metier-8.webp",
   "metier-9":"assets/v/metier-9.webp",
   "mine":"assets/v/mine.webp",
-  "reumaux":"assets/v/reumaux.webp"
+  "reumaux":"assets/v/reumaux.webp",
+  "source":"assets/v/source.webp"
 };
 // One banner per page: tree, families, atlas, timeline, album, archives.
 const banners=[

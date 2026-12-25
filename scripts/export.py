@@ -195,9 +195,9 @@ assert set(paths)==set(ppl)
 # of each child are deliberately left unspecified. No marriage assumed.
 sisters=[
   (900001,'Emilie','Aide à domicile','Lino','Lohez',
-    [('Sohan','2 MAY 2014'),('Inès','3 OCT 2016'),('Mila','23 FEB 2020')]),
-  (900011,'Elisabeth','Travaille à la caisse de retraites de Forbach','Jérôme','Bender',[('Nathan','26 NOV 2025')]),
-  (900021,'Magali','Infirmière','Florian','Minaux',[('Maël','16 FEB 2025')])
+    [('Sohan','2014'),('Inès','2016'),('Mila','2020')]),
+  (900011,'Elisabeth','Travaille à la caisse de retraites de Forbach','Jérôme','Bender',[('Nathan','2025')]),
+  (900021,'Magali','Infirmière','Florian','Minaux',[('Maël','2025')])
 ]
 # The four Juvelize birth records name the same parents. Only Joseph has
 # a Sosa number. The three other children are linked to his family of origin.

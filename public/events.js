@@ -14,7 +14,7 @@ function go(n){
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
  <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} tirages de famille et de lieux</small></span></button></div>
  <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Yvette Breyer, d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').insertAdjacentHTML('afterbegin',extra)}}
- if(n===2)mapInit();skyPage(n);window.scrollTo(0,0);
+ if(n===2)mapInit();skyPage(n);window.scrollTo(0,0);address(pageKey());
 }
 function toTree(smooth){$('#tree').scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'})}
 function expand(on){const back=!on&&document.body.classList.contains('expanded');document.body.classList.toggle('expanded',on);if(back)toTree();$('#expand').innerHTML=ic(on?'x':'expand');$('#expand').ariaLabel=on?'Réduire la vue':'Plein écran';$('#expand').title=$('#expand').ariaLabel}
@@ -99,6 +99,7 @@ document.addEventListener('click',ev=>{
  }
  case 'dossiers':familySide='all';familyTab=1;go(1);break;case 'story':story();break;case 'tree':toTree();break;case 'descend':sky3?sky3.dive(1986):toTree();break;case 'surface':scrollTo({top:0,behavior:'smooth'});break;
  case 'motion':{const off=!sky3.paused;sky3.pause(off);b.innerHTML=ic(off?'play':'pause');b.setAttribute('aria-pressed',off);b.ariaLabel=b.title=off?'Relancer l’animation':'Arrêter l’animation';break}
+ case 'copy-link':{const url=siteUrl+'#personne-'+selected;navigator.clipboard?.writeText?navigator.clipboard.writeText(url).then(()=>{b.textContent='Lien copié'},()=>{b.textContent=url}):b.textContent=url;break}
  case 'path':modal('Chemin de parenté',ancestors(selected));break;case 'about':about();break;case 'search':search();break;case 'help':help();break;case 'close':A.close();break;
  case 'copy':{let input=$('#model');input.focus();input.select();try{b.textContent=document.execCommand('copy')?'Copié':'Copier la sélection'}catch{b.textContent='Copier la sélection'}break}
  case 'back':if(hist.length){[root,selected,mode,depth,pistes]=hist.pop();spaceDepth=18;fit(false);renderTree()}break;
@@ -126,52 +127,3 @@ document.addEventListener('keydown',ev=>{
 });
 A.onclick=ev=>{if(ev.target===A)A.close()};
 for(let k of Object.keys(images).filter(k=>k.startsWith('metier-')))document.documentElement.style.setProperty('--'+k,'url("'+(lite[k]||images[k])+'")');
-go(0);
-
-// Les liens vers un dossier ouvrent la bonne rubrique, y compris hors ligne.
-function openReference(){
- const key=location.hash.slice(1);
- if(key==='atlas')return go(2);
- if(['chrono','chronoyvette','chronolucien','chronowilly','chronoliliane','chronoproches'].includes(key)){
-  scope=key==='chronoproches'?'kin':key.slice(6)||'all';century=0;kind='';return go(3);
- }
- if(key==='proches'||(/^proche-\d+$/.test(key)&&Object.hasOwn(relatives,key.slice(7)))){
-   familyTab=2;go(1);
-   if(key!=='proches')relativePage(+key.slice(7));
-   return;
- }
- if(key==='arbreyvette')return branchTree();
- if(key==='arbresarre')return branchTree(21);
- if(key==='arbreverriers')return branchTree(1383);
- if(key==='arbreforster')return branchTree(86);
- if(key==='arbretrunzler')return branchTree(168);
- if(key==='arbrefalck')return branchTree(192);
- if(key==='arbrereeb')return branchTree(47);
- if(key==='arbrepfeiffer')return branchTree(92);
- if(key==='arbregosse')return branchTree(187);
- if(key==='arbrekling')return branchTree(23);
- if(key==='arbrekupper')return branchTree(44);
- if(key==='arbremeyer')return branchTree(354);
- if(key==='arbremohr')return branchTree(25);
- if(key==='arbreagnes')return branchTree(711);
- if(key==='arbrewecker')return branchTree(357);
- if(key==='arbrewachs')return branchTree(90);
- if(key==='arbreschmitt')return branchTree(49);
- if(key==='arbrelucien')return branchTree(6);
- if(key==='arbrebonhomme')return branchTree(183);
- if(Object.hasOwn(passagesDirects,key)){
-   const [file,i]=passagesDirects[key];
-   familyTab=1;familySide='all';go(1);return dossier(file,i);
- }
- if(key==='magasin'||key==='mariage'){album=2;go(4);light(key==='magasin'?11:10);return}
- if(key==='metiers'||key==='photos'){album=key==='metiers'?1:2;go(4);return}
- if(key==='sources'||key==='demarches'){archive=key==='sources'?1:0;go(5);return}
- if(key==='lucien'){album=0; go(4); story(); return}
- if(key==='dossiers'||Object.hasOwn(dossiers,key)){
-   familyTab=1; familySide='all';
-   go(1);
-   if(key!=='dossiers')dossier(key);
- }
-}
-window.addEventListener('hashchange',openReference);
-openReference();

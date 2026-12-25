@@ -175,4 +175,4 @@ assert(!chrono().includes('Lien à vérifier'));
 assert(!kinLinks(6).includes('930004'));
 assert(kinLinks(1).includes('900001'));
 kinList.length`;
-console.log(runInNewContext(script+'\n'+check,{document,assert,innerWidth:1000}),'fiches de proches vérifiées.');
+console.log(runInNewContext(script+'\nfunction address(){}\n'+check,{document,assert,innerWidth:1000}),'fiches de proches vérifiées.');

@@ -1,4 +1,4 @@
-const family=[['Emilie','Lino Lohez','Aide à domicile',[['Sohan','2 mai 2014'],['Inès','3 octobre 2016'],['Mila','23 février 2020']],0],['Elisabeth','Jérôme Bender','Caisse de retraites de Forbach',[['Nathan','26 novembre 2025']],11],['Magali','Florian Minaux','Infirmière',[['Maël','16 février 2025']],9]];
+const family=[['Emilie','Lino Lohez','Aide à domicile',[['Sohan','2014'],['Inès','2016'],['Mila','2020']],0],['Elisabeth','Jérôme Bender','Caisse de retraites de Forbach',[['Nathan','2025']],11],['Magali','Florian Minaux','Infirmière',[['Maël','2025']],9]];
 const gallery=[
  ['3-0','Auguste Pieper',8,'Le document donne ses dates de naissance et de décès, du 10 mars 1866 au 3 juin 1920.'],
  ['2-2','Marguerite Muller',9,'Portrait d’atelier conservé dans le document « Marguerite Pieper, née Muller ».'],

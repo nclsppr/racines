@@ -1,6 +1,6 @@
 // Vérifier les renvois et préparer une version lisible directement sur GitHub.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { runInNewContext } from 'node:vm';
+import {Script,runInNewContext} from 'node:vm';
 import assert from 'node:assert/strict';
 
 const base = new URL('../public/', import.meta.url);
@@ -58,8 +58,13 @@ for (const n of [10,12,13]) {
   const p=people[n];
   assert(people[p.father].child===n && people[p.mother].child===n);
 }
+// Les scripts partagent le même espace de noms : un nom déclaré deux fois bloque la page.
+{
+  const files=[...read('index.html').matchAll(/<script src="([^"]+)"/g)].map(m=>m[1]).filter(f=>!f.includes('three'));
+  new Script(files.map(read).join('\n;'));
+}
 // Le site ne mentionne jamais l'IA, à la demande de la famille.
-for(const file of ['index.html','site.webmanifest','data.js','images.js','icons.js','main.js','fan.js','threeview.js','pages.js','branches.js','archive.js','proches.js','familles.js','descent.js','events.js']){
+for(const file of ['index.html','site.webmanifest','data.js','images.js','icons.js','main.js','fan.js','threeview.js','pages.js','branches.js','archive.js','proches.js','familles.js','descent.js','events.js','route.js']){
   const found=read(file).match(/.{0,60}(?:\bIA\b|\bAI\b|intelligence artificielle|ImageGen|ChatGPT|OpenAI|Midjourney|DALL-E|\bCodex\b|\bClaude (?:Code|AI)\b).{0,40}/);
   assert(!found, file+' mentionne l’IA : '+found?.[0]);
 }

@@ -22,7 +22,7 @@ const ref=k=>{let s=S[k];return `<div class="ref"><b>${k}</b><div>${s.url?`<a hr
 const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800,stacked=()=>innerWidth<=980;
 let tab=0,mode=0,root=1,selected=1,depth=small()?4:6,pistes=true,hist=[],album=0,archive=0;
 const allowed=id=>id&&(pistes||!uncertain(P[id]));
-function modal(label,content,cls=''){A.className=cls;box.innerHTML=`<div class="mhead line"><h2>${label}</h2><button class="ib" data-act="close" aria-label="Fermer">${ic('x')}</button></div><div class="mbody">${content}</div>`;if(!A.open)A.showModal();A.scrollTop=0}
+function modal(label,content,cls=''){A.className=cls;box.innerHTML=`<div class="mhead line"><h2>${label}</h2><button class="ib" data-act="close" aria-label="Fermer">${ic('x')}</button></div><div class="mbody">${content}</div>`;if(!A.open)A.showModal();A.scrollTop=0;address(null,true)}
 const fact=(ico,k,desc)=>`<div class="fact">${ic(ico)}<div><small>${e(k)}</small><b>${e(desc)}</b></div></div>`;
 // The four children come first and on equal footing.
 function kinProfile(){
@@ -47,6 +47,7 @@ function profile(){
  ${pair.length?`<div class="group"><div class="hint">${([5,7,12,13,51,179,192,384].includes(selected)||p.online)?'Parents présumés':'Parents'}</div>${pair.map(i=>member(P[i])).join('')}</div>`:`<p class="sm mt">${p.father||p.mother?'Pistes masquées.':'Parents non identifiés dans les sources réunies.'}</p>`}
  ${drill?`<button class="btn wide" data-center="${selected}">${ic('center')} Explorer cette ascendance</button>`:''}
  ${paths[selected].length>1?`<button class="under mt" data-show="${selected}">Voir les ${paths[selected].length} chemins de parenté ${ic('arrow')}</button>`:''}
+ <button class="under mt" data-act="copy-link">${ic('external')} Copier le lien vers cette fiche</button>
  ${dossierLinks(selected)}
  ${kinLinks(selected)}
  ${spouses.length?`<div class="group"><div class="hint">${c.some(i=>P[i].wedding)||[6,7].includes(selected)?'Union':'Autre parent'}</div>${spouses.map(i=>member(P[i])).join('')}</div>`:''}
@@ -64,6 +65,7 @@ function pick(id,center=false){
  let path=paths[id].find(r=>r.includes(root)&&(mode||r.length-r.indexOf(root)<=depth));
  if(center||!path){let a=paths[id][0];root=center?id:(mode?1:a[Math.max(0,a.length-3)]);fit(false)}
  A.close(); if(was)go(0);else renderTree();
+ address(id===1?'':'personne-'+id);
  if(stacked()&&!document.body.classList.contains('expanded'))$('#profile').scrollIntoView({block:'start'});else if(!stacked()&&(top=>top<0||top>innerHeight*.6)($('#workspace').getBoundingClientRect().top))$('#workspace').scrollIntoView({block:'start'});
 }
 function sources(n){let p=P[n];modal(e(nameOf(p)),`<p>${e(p.note||'Les références ci-dessous indiquent l’origine de cette fiche.')}</p>${tag(p)?'<p class="alert">'+tag(p)+'</p>':''}<h3 class="mt">Références</h3>${p.sources.map(ref).join('')}<button class="pill mt" data-show="${n}">Voir le chemin jusqu’à la fratrie</button>`)}

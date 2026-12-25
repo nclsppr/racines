@@ -1,4 +1,4 @@
-const family=[['Emilie','Lino Lohez','Aide à domicile',[['Sohan','2 mai 2014'],['Inès','3 octobre 2016'],['Mila','23 février 2020']],0],['Elisabeth','Jérôme Bender','Caisse de retraites de Forbach',[['Nathan','26 novembre 2025']],11],['Magali','Florian Minaux','Infirmière',[['Maël','16 février 2025']],9],['Nicolas','','Ingénieur en informatique et manager',[],10]];
+const family=[['Emilie','Lino Lohez','Aide à domicile',[['Sohan','2014'],['Inès','2016'],['Mila','2020']],0],['Elisabeth','Jérôme Bender','Caisse de retraites de Forbach',[['Nathan','2025']],11],['Magali','Florian Minaux','Infirmière',[['Maël','2025']],9],['Nicolas','','Ingénieur en informatique et manager',[],10]];
 // Display order, and the matching entry in the list of occupations.
 const kinOrder=[3,1,0,2],kinJob=i=>(i+1)%4;
 const reumauxPhoto=[
@@ -79,7 +79,7 @@ function photoCredit(info){
 }
 function story(){
  const [src,,,caption,info]=reumauxPhoto;
- modal('Les emmurés de Merlebach',`<div class="eyebrow">Avril 1962 · Moselle</div>${img('mine','Évocation de deux mineurs à la surface','class="cover mt"')}<small>Illustration générée pour ce récit. Les silhouettes sont imaginaires.</small>
+ modal('Les emmurés de Merlebach',`<div class="eyebrow">Avril 1962 · Moselle</div>${img('mine','Évocation de deux mineurs à la surface','class="cover mt"')}<small>Illustration de ce récit. Les silhouettes sont imaginaires.</small>
 <p class="lead">Mardi 10 avril 1962, vers midi. Lucien Leydinger et René Pfeiffer entendent la roche craquer au puits Reumaux. Ils se réfugient au fond de la galerie. Derrière eux, le passage s’effondre.</p>
 <p>À l’étage 686, dans la veine 2 ouest, l’équipe se compte. Deux hommes manquent. Vers 14 heures, les mineurs perçoivent une réponse à leurs appels. Lucien et René frappent sur les tuyaux d’air.</p>
 <h3>La nuit dans la galerie</h3>
@@ -122,7 +122,7 @@ const segments=(name,labels,sel)=>`<div class="seg">${labels.map((x,i)=>`<button
 function albumPage(){
  const stories=[[8,'Le plombier de Sarrelouis','De la Sarre à Merlebach, le parcours d’Auguste dans le tableau familial.','metier-1'],[5,'Yvette et Micheline','Camarades de classe à Sainte-Barbe, elles deviennent tante et nièce en 1952.','W03-01','yvette'],[1174,'Saint-Avold en 1687','La liste Muller donne Mathias Becker, marchand, comme maire de la ville.','metier-18']];
  return segments('album',['Récits','Métiers','Photos'],album)+[
- ()=>`<button class="tile feature mt" data-act="story"><img src="${images.mine}" alt="Illustration de la mine"><span class="cap"><small>Merlebach · Avril 1962</small><b>Vingt-six heures sous terre</b><span>Lucien Leydinger et René Pfeiffer ont un moyen de dire aux sauveteurs qu’ils sont en vie. Ils frappent.</span></span></button><div class="trio mt">${stories.map(([n,t,d,src,key])=>`<button class="tile" ${key?`data-dossier="${key}"`:`data-id="${n}"`}>${img(src,'','loading="lazy"')}<span class="cap"><small>${short(P[n])}</small><b>${t}</b><span>${d}</span></span></button>`).join('')}</div>`,
+ ()=>`<button class="tile feature mt" data-act="story">${img('mine','Illustration de la mine','loading="lazy"')}<span class="cap"><small>Merlebach · Avril 1962</small><b>Vingt-six heures sous terre</b><span>Lucien Leydinger et René Pfeiffer ont un moyen de dire aux sauveteurs qu’ils sont en vie. Ils frappent.</span></span></button><div class="trio mt">${stories.map(([n,t,d,src,key])=>`<button class="tile" ${key?`data-dossier="${key}"`:`data-id="${n}"`}>${img(src,'','loading="lazy"')}<span class="cap"><small>${short(P[n])}</small><b>${t}</b><span>${d}</span></span></button>`).join('')}</div>`,
  ()=>`<div class="trio crafts mt">${jobs.map(([t,p,ids],i)=>`<button class="tile" data-job="${i}">${img('metier-'+(p<0?13:p),'','loading="lazy"')}<span class="cap"><b>${t}</b><small>${i<4?['Nicolas','Emilie','Elisabeth','Magali'][i]:ids.length===1?'1 personne citée':ids.length+' personnes citées'}</small></span></button>`).join('')}</div>`,
  ()=>`<div class="wall mt">${albumOrder.map(i=>{const [src,t,,,info]=gallery[i];return `<button data-photo="${i}">${img(src,info?.alt||t,'loading="lazy"')}<b>${e(t)}</b><small>${e(info?.credit||'Fonds familial')}</small></button>`}).join('')}</div>`
  ][album]()+`<p class="sm mt">${album===2?'Les tirages de famille proviennent des documents transmis les 15 et 21 décembre 2014. La photographie du puits Reumaux date de 2017.':'Les illustrations de métiers et de récits sont des scènes imaginées. Les portraits de famille se trouvent dans Photos.'}</p>`;

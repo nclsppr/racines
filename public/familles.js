@@ -193,6 +193,7 @@ function relativePage(id){
   ${kinRoute(id)}${kinLinks(id)}${context}
   <details class="mt"><summary>Sources (${refs.length})</summary>${refs.map(ref).join('')}</details>
   <div class="kin-jumps"><button data-kin="2" class="under">${ic('people')} Tous les proches</button><a class="under" href="#proche-${id}">Lien vers la fiche ${ic('external')}</a></div>`);
+ address('proche-'+id,true);
  A.querySelector('[data-act="close"]').focus({preventScroll:true});
 }
 function relativeResults(query=''){

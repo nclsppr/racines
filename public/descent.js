@@ -247,7 +247,7 @@ function mountSky(){
     vec3 c=texture2D(uMap,uv).rgb;float lum=dot(c,vec3(.3,.59,.11));c*=.86+.16*sin(uTime*.9)*lum;
     c+=GOLD*smoothstep(.5,.9,lum)*water*.18*noise(uv*60.+uTime*.6);
     float side=smoothstep(0.,.16,vUv.x)*smoothstep(1.,.84,vUv.x);
-    gl_FragColor=vec4(c,smoothstep(.98,.7,vUv.y+noise(vUv*14.)*.06)*side);}`},{uMap:{value:texture(images.source)},uMouse:mouse}));
+    gl_FragColor=vec4(c,smoothstep(.98,.7,vUv.y+noise(vUv*14.)*.06)*side);}`},{uMap:{value:texture(lite.source||images.source)},uMouse:mouse}));
   scene.add(spring);
 
   /* Pictures buried at their own date */

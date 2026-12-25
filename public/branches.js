@@ -1434,6 +1434,7 @@ function dossier(key,section) {
     ${d.letters.map(i=>`<button class="member" data-letter="${i}">${ic('file')}${e(requests.find(r=>r[0]===i)[2])}${ic('next')}</button>`).join('')}
     <div class="line mt"><button class="pill" data-act="dossiers">Tous les dossiers</button>
     <a class="under" href="#${key}">Lien direct ${ic('external')}</a></div></article></div>`,'story');
+  address(key,true);
   if(section!==undefined)jumpToPassage(section);
 }
 
