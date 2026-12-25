@@ -105,9 +105,10 @@
 1 FAMS @F1@
 1 NOTE Le mariage n° 73 du 21 juillet 1979 donne les quatre prénoms de Chantal et nomme son père Lucien Armand Leydinger et sa mère Liliane Marguerite Crouvoisier. Aux pages suivantes du livret figurent ses quatre enfants avec Gérard, tou
 2 CONC s nés à Saint-Avold. Son frère Patrick Jean Pierre Leydinger est mort à Fos-sur-Mer le 26 novembre 2019. Nicolas, son neveu, était présent à ses obsèques. Avec Patrick, Emmanuel et leurs sœurs Christiane et Murielle, ils sont ci
-2 CONC nq. Christiane et André Bros ont trois enfants, Céline, Marc et Luc. Murielle et Bernard Bon ont une fille, Hélène. Emmanuel et Karine sont les parents de Jonathan et Laura.
+2 CONC nq. Christiane et André Bros ont trois enfants, Céline, Marc et Luc. Céline Popiela-Bros est mère d’Alexis et de Clémence. Murielle et Bernard Bon ont une fille, Hélène. Emmanuel et Karine sont les parents de Jonathan et Laura.
 1 SOUR @SFAM2@
 1 SOUR @SFAM3@
+1 SOUR @SFAM4@
 1 SOUR @SLV9@
 1 SOUR @SFOS1@
 1 SOUR @SLY4@
@@ -333,6 +334,7 @@
 2 CONC n 2019 à Fos-sur-Mer. Nicolas nomme les cinq enfants de Lucien et Liliane, Chantal, Patrick, Emmanuel, Christiane et Murielle Leydinger.
 1 SOUR @SFAM2@
 1 SOUR @SFAM3@
+1 SOUR @SFAM4@
 1 SOUR @SPWR3@
 1 SOUR @SLMP1@
 1 SOUR @SLMP2@
@@ -418,6 +420,7 @@
 2 CONC e les parents de Chantal et l’avis de Patrick cite M. et Mme Lucien Leydinger. La fratrie de Chantal comprend aussi Emmanuel Leydinger, Christiane Bros et Murielle Bon.
 1 SOUR @SFAM2@
 1 SOUR @SFAM3@
+1 SOUR @SFAM4@
 1 SOUR @SFOS1@
 1 SOUR @SLY4@
 1 SOUR @SLY61@
@@ -26872,14 +26875,16 @@
 2 GIVN Céline
 2 SURN BROS
 1 SEX F
-1 NAME Céline /POPIELLA/
+1 NAME Céline /POPIELA-BROS/
 2 TYPE married
 2 GIVN Céline
-2 SURN POPIELLA
-2 SOUR @SFAM3@
+2 SURN POPIELA-BROS
+2 SOUR @SFAM4@
 1 FAMC @F960081@
-1 NOTE Fille de Christiane Leydinger et d’André Bros. Nicolas la connaît sous son nom d’épouse, Céline Popiella. Le nom de naissance Bros est déduit de la famille et reste à confirmer.
+1 FAMS @F960084@
+1 NOTE Céline Popiela-Bros est la fille de Christiane Leydinger et d’André Bros. Elle est la sœur de Marc et Luc et la mère d’Alexis et de Clémence.
 1 SOUR @SFAM3@
+1 SOUR @SFAM4@
 0 @I960264@ INDI
 1 RESN privacy
 1 NAME Marc /BROS/
@@ -26942,6 +26947,22 @@
 1 FAMC @F960083@
 1 NOTE Fille d’Emmanuel Leydinger et de Karine. Sœur de Jonathan.
 1 SOUR @SFAM3@
+0 @I960271@ INDI
+1 RESN privacy
+1 NAME Alexis
+2 GIVN Alexis
+1 SEX U
+1 FAMC @F960084@
+1 NOTE Enfant de Céline Popiela-Bros. Christiane Leydinger et André Bros sont ses grands-parents maternels.
+1 SOUR @SFAM4@
+0 @I960272@ INDI
+1 RESN privacy
+1 NAME Clémence
+2 GIVN Clémence
+1 SEX F
+1 FAMC @F960084@
+1 NOTE Fille de Céline Popiela-Bros. Christiane Leydinger et André Bros sont ses grands-parents maternels.
+1 SOUR @SFAM4@
 0 @I960301@ INDI
 1 NAME Agnès /METZINGER/
 2 GIVN Agnès
@@ -30162,6 +30183,11 @@
 1 MARR Y
 2 SOUR @SFAM3@
 1 SOUR @SFAM3@
+0 @F960084@ FAM
+1 WIFE @I960263@
+1 CHIL @I960271@
+1 CHIL @I960272@
+1 SOUR @SFAM4@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -41455,4 +41481,6 @@
 0 @SMZ10@ SOUR
 1 TITL Antoine Ignace Melling • Le palais de Hatice Sultan sur le Bosphore, Wikimedia Commons, domaine public
 1 NOTE https://commons.wikimedia.org/wiki/File:Hatice_Sultan_saray_Melling.jpg
+0 @SFAM4@ SOUR
+1 TITL Témoignage de Nicolas Pieper • Céline Popiela-Bros et ses deux enfants, Alexis et Clémence
 0 TRLR

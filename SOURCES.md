@@ -1861,6 +1861,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MZ8 | [Wikipédia en anglais • Joseph Melling, neveu de Valentin Metzinger](https://en.wikipedia.org/wiki/Joseph_Melling) | 0 |
 | MZ9 | [Wikipédia • Antoine Ignace Melling (Karlsruhe, 1763 − Paris, 1831)](https://fr.wikipedia.org/wiki/Antoine-Ignace_Melling) | 0 |
 | MZ10 | [Antoine Ignace Melling • Le palais de Hatice Sultan sur le Bosphore, Wikimedia Commons, domaine public](https://commons.wikimedia.org/wiki/File:Hatice_Sultan_saray_Melling.jpg) | 0 |
+| FAM4 | Témoignage de Nicolas Pieper • Céline Popiela-Bros et ses deux enfants, Alexis et Clémence | 3 |
 
 ## Pistes annexes
 

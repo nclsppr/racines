@@ -152,9 +152,9 @@ Sources · LV1 · LV5 · J1 · [B](https://github.com/nclsppr/racines/blob/main/
 
 ### Christiane et André Bros
 
-Christiane Leydinger et André Bros ont trois enfants. Céline, la sœur de Marc et Luc Bros, porte le nom de Popiella depuis son mariage.
+Christiane Leydinger et André Bros ont trois enfants, Céline Popiela-Bros, Marc Bros et Luc Bros. Céline est mère de deux enfants, Alexis et Clémence. Par leur mère, ils sont les arrière-petits-enfants de Lucien Leydinger et de Liliane Crouvoisier.
 
-Sources · FAM3 · FAM2
+Sources · FAM4 · FAM3 · FAM2
 
 ### Murielle et Bernard Bon
 

@@ -102,8 +102,17 @@ for(const [a,b,kids] of [[960260,960262,[960263,960264,960265]],[960261,960266,[
  }
 }
 assert.equal(relatives[960268].surname,'');
-assert.equal(relatives[960263].marriedName,'POPIELLA');
-for(const nom of ['bros','popiella'])assert(relativeMatches(['celine',nom]).some(p=>p.id===960263));
+assert.equal(nameOf(relatives[960263]),'Céline Popiela-Bros');
+assert.equal(relatives[960263].surname,'BROS');
+for(const id of [960271,960272]){
+ assert.equal(relatives[id].surname,'');
+ assert.equal(kinship.get(id).get(960263).role,'Parents');
+ assert.equal(kinship.get(960263).get(id).role,'Enfants');
+ assert.equal([...kinship.get(id).values()].filter(e=>e.role==='Parents').length,1);
+}
+assert.equal(kinship.get(960271).get(960272).role,'Fratrie');
+assert(relativeMatches(['celine','popiela','bros']).some(p=>p.id===960263));
+for(const nom of ['bros','popiela'])assert(relativeMatches(['celine',nom]).some(p=>p.id===960263));
 assert(disputed.has(960256));
 assert.equal(kinship.get(960256).get(960258).possible,true);
 assert(disputed.has(930003));

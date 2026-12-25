@@ -236,10 +236,10 @@ people.extend([
 ])
 
 # Trois foyers et six cousins de Nicolas. Les mariages ne sont pas datés.
-married_names[960263]='POPIELLA'
+married_names[960263]='POPIELA-BROS'
 people.extend([
  (960262,None,False,'André','BROS','M',None,None,'','FAM3','Époux de Christiane Leydinger et père de Céline, Marc et Luc.'),
- (960263,960081,False,'Céline','BROS','F',None,None,'','FAM3','Fille de Christiane Leydinger et d’André Bros. Nicolas la connaît sous son nom d’épouse, Céline Popiella. Le nom de naissance Bros est déduit de la famille et reste à confirmer.'),
+ (960263,960081,False,'Céline','BROS','F',None,None,'','FAM3 FAM4','Céline Popiela-Bros est la fille de Christiane Leydinger et d’André Bros. Elle est la sœur de Marc et Luc et la mère d’Alexis et de Clémence.'),
  (960264,960081,False,'Marc','BROS','M',None,None,'','FAM3','Fils de Christiane Leydinger et d’André Bros. Frère de Céline et de Luc.'),
  (960265,960081,False,'Luc','BROS','M',None,None,'','FAM3','Fils de Christiane Leydinger et d’André Bros. Frère de Céline et de Marc.'),
  (960266,None,False,'Bernard','BON','M',None,None,'','FAM3','Époux de Murielle Leydinger et père d’Hélène.'),
@@ -253,6 +253,13 @@ unions.extend([
  (960082,960266,960261,None,None,'FAM3'),
  (960083,960259,960268,None,None,'FAM3'),
 ])
+
+# Seule la mère est identifiée dans le témoignage.
+people.extend([
+ (960271,960084,False,'Alexis','','U',None,None,'','FAM4','Enfant de Céline Popiela-Bros. Christiane Leydinger et André Bros sont ses grands-parents maternels.'),
+ (960272,960084,False,'Clémence','','F',None,None,'','FAM4','Fille de Céline Popiela-Bros. Christiane Leydinger et André Bros sont ses grands-parents maternels.'),
+])
+unions.append((960084,None,960263,None,None,'FAM4'))
 
 # Frères et sœurs de Marie Marguerite Metzinger, puis de sa mère, selon Philippe Pillet.
 people.extend([

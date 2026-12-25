@@ -834,7 +834,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         raw('2 TYPE married')
         text_line(2,'GIVN',g)
         text_line(2,'SURN',married)
-        cite(['FAM3' if i==960263 else 'FAM2'],2)
+        cite(['FAM4' if i==960263 else 'FAM2'],2)
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)

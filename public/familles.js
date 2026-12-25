@@ -47,8 +47,8 @@ for(const n of pending){
  }
 }
 const kinSections={
- bros:[960260,960262,960263,960264,960265],bon:[960261,960266,960267],emmanuel:[960259,960268,960269,960270],
  grandcerf:[960313,960314,960315,960316],charrue:[960301,960302,960303,960304,960305,960306,960307,960308,960309,960310,960311,960312],metzinger:[960306],melling:[960301],
+ bros:[960260,960262,960263,960264,960265,960271,960272],bon:[960261,960266,960267],emmanuel:[960259,960268,960269,960270],
  elisabethemilie:[900011,900001],magali:[900021],nativite:[900011],baptemespieper:[900001,900021],
   bachrahling:[960250,960252,960251,960253],fery:[960245,960246,960247,960248,960249,960228],deuxhauswald:[960254],annefreyming:[960003],johann:[940010],
   onclesbach:[960228,960245,960230,960231,960243,960244,960246],
@@ -118,14 +118,14 @@ const kinList=Object.values(relatives).sort((a,b)=>
 function relativeMatches(terms,withKin=false){
  return kinList.filter(p=>{
   const names=withKin?[...kinship.get(p.id).keys()].map(n=>nameOf(kinName(n))):[];
-  const text=fold([nameOf(p),p.marriedName,p.bp,p.born,p.dp,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,...names].join(' '));
+  const text=fold([nameOf(p),p.surname,p.marriedName,p.bp,p.born,p.dp,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,...names].join(' '));
   return terms.every(t=>text.includes(t));
  });
 }
 function relativeMember(id,detail,withYears=true){
  const p=relatives[id],t=familyTrail.get(id),anchor=P[t.anchor],b=branches[t.anchor];
  const title=detail===undefined?around(anchor):detail;
- const subtitle=[p.marriedName?'Épouse '+caps(p.marriedName):'',title,withYears?dates(p):'',detail===undefined&&t.possible?(t.localDoubt?'Lien à vérifier':tag(anchor)):''].filter(Boolean).join(' · ');
+ const subtitle=[p.marriedName?(p.marriedName.includes('-')?'Née '+caps(p.surname):'Épouse '+caps(p.marriedName)):'',title,withYears?dates(p):'',detail===undefined&&t.possible?(t.localDoubt?'Lien à vérifier':tag(anchor)):''].filter(Boolean).join(' · ');
  return `<button class="member" data-relative="${id}"><span class="avatar" style="background:${color[b]}">${e(initials(p))}</span><span><b>${e(nameOf(p))}</b><small>${e(subtitle||'Proche')}</small></span>${ic('next')}</button>`;
 }
 function kinLinks(id){
@@ -181,7 +181,7 @@ function relativePage(id){
  const clue=kinWarning(t);
  modal(e(nameOf(p)),`<div class="hint">Famille · ${e(around(anchor))}</div>${clue}
   <div class="events">
-   ${p.marriedName?fact('rings','Nom d’épouse',p.given+' '+caps(p.marriedName)):''}
+   ${p.marriedName?.includes('-')?fact('birth','Nom de naissance',caps(p.surname)):p.marriedName?fact('rings','Nom d’épouse',p.given+' '+caps(p.marriedName)):''}
    ${p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):''}
    ${p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):''}
    ${marriages.join('')}

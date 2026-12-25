@@ -91,7 +91,7 @@ const dossiers = {
       ['Chantal et Gérard',
        'Chantal Leydinger et Gérard Pieper se marient à Freyming-Merlebach le 21 juillet 1979. L’acte n° 73 du livret de famille donne l’heure de la cérémonie, 16 h 15. Il nomme Lucien Armand Leydinger et Liliane Marguerite Crouvoisier comme parents de Chantal.',
        ['LV1','LV5','J1','B','F','A']],
-      ['Christiane et André Bros','Christiane Leydinger et André Bros ont trois enfants. Céline, la sœur de Marc et Luc Bros, porte le nom de Popiella depuis son mariage.',['FAM3','FAM2']],
+      ['Christiane et André Bros','Christiane Leydinger et André Bros ont trois enfants, Céline Popiela-Bros, Marc Bros et Luc Bros. Céline est mère de deux enfants, Alexis et Clémence. Par leur mère, ils sont les arrière-petits-enfants de Lucien Leydinger et de Liliane Crouvoisier.',['FAM4','FAM3','FAM2']],
       ['Murielle et Bernard Bon','Murielle Leydinger et Bernard Bon ont une fille unique, Hélène Bon. Elle est la cousine de Nicolas, Elisabeth, Emilie et Magali Pieper.',['FAM3','FAM2','LV2','LV3','LV4']],
       ['Emmanuel et Karine','Emmanuel Leydinger est le frère de Patrick, Chantal, Christiane et Murielle. Avec son épouse Karine, il a deux enfants, Jonathan et Laura Leydinger.',['FAM3','FAM2']]
     ], letters: [13]
