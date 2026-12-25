@@ -126,6 +126,19 @@ death_refs.update({185:['VEC2','VEC3','VEC4','SIE3'],186:['SIE10','SIE3']})
 birth_refs.update({372:['PET2'],744:['PET10']})
 death_refs.update({372:['PET1','PET2','PET8'],744:['PET10']})
 marriage_refs[93]=['SIE11','SIE12']
+marriage_refs.update({
+    57:['C1', 'FTD6', 'PST1', 'PST59', 'PST101', 'SGR1'],
+    114:['C1', 'PST1', 'PST2', 'PST4', 'PST5', 'PST58'],
+    231:['SGR7', 'SGR8', 'SGR9', 'SGR10', 'SGR47', 'SGR48', 'SGR52', 'SGR54'],
+    462:['SGR11', 'SGR12', 'SGR13', 'SGR14', 'SGR52'],
+    463:['SGR15', 'SGR16', 'SGR17', 'SGR18', 'SGR57'],
+    927:['SGR27', 'SGR28', 'SGR29', 'SGR30', 'SGR69', 'SGR71'],
+    1854:['SGR31', 'SGR32', 'SGR63', 'SGR64'],
+})
+birth_refs.update({114:['PST1','PST4','PST59','FTD6'],115:['C1','C3','FTD6','SGR1','SGR2','SGR3','PST101'],
+                   228:['PST2','PST4'],231:['SGR4','SGR5','SGR49'],462:['SGR7','SGR9','SGR53'],463:['SGR8','SGR10','SGR54'],
+                   924:['SGR11','SGR13','SGR55'],926:['SGR15','SGR17','SGR56'],927:['SGR16','SGR18','SGR59']})
+death_refs.update({458:['PST5','PST43'],463:['SGR8','SGR10','SGR54'],1849:['SGR20','SGR22','SGR70']})
 month = dict(zip("janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
                  "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()))
 month.update(vers='ABT', avant='BEF', après='AFT', entre='BET', et='AND', **{'1er':'1'})
@@ -678,6 +691,7 @@ for n in sorted(ppl):
         for title,dates in [('Cloutier', [('1872','MD2'),('1873','MD3')]),
                             ('Mineur', [('1882','MD4 MD5'),('1888','MD10'),('1890','MD6')])]:
             for year,refs in dates:occupation(title,refs.split(),year,'Merlebach')
+    if n in (462,924,1848,1852,3708):occupation(p["occupation"],p["sources"])
     if n==28:
         occupation('Domestique',['CJ2'],'21 JAN 1896','Donnelay')
         for year,ref in [('1896','CJ1'),('1898','CJ4'),('1900','CJ5'),('1902','CJ6')]:
@@ -704,7 +718,7 @@ for n in sorted(ppl):
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (51,56,72,102,103,204,205,206,207,411,412,413,415,823,824,1648,356,357,713,714,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,12,13,179,192,358,359,384,716,717,1432,4229,5029) or p.get('epAssumed') or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
+        if n in (57,114,115,228,229,231,462,463,924,926,927,1854,1855,51,56,72,102,103,204,205,206,207,411,412,413,415,823,824,1648,356,357,713,714,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,12,13,179,192,358,359,384,716,717,1432,4229,5029) or p.get('epAssumed') or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
@@ -877,7 +891,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     cite(refs.split())
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not birth) and not death)
     if i==967034:
         text_line(1,'NAME',g+' /GRIMM/')
         raw('2 TYPE birth')
@@ -1205,7 +1219,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'PLAC',place('Hülzweiler (Sarre)' if f==966101 else 'Thalexweiler (Sarre)'))
         cite(['RSRT374'],2)
     extra_children(f)
-    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198):event('MARR',when,where,ref.split())
+    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228):event('MARR',when,where,ref.split())
     if f in (964145,964149,964150):
         text_line(2,'NOTE',{964145:'Acte n° 1515 à 11 h 15.',964149:'Acte n° 435 à 10 h.',964150:'Acte n° 436 à 10 h 05.'}[f])
     if f==964150:
