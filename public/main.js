@@ -36,7 +36,7 @@ const member=(p,desc='')=>`<button class="member" data-id="${p.id}">${avatar(p)}
 const ref=k=>{let s=S[k];return `<div class="ref"><b>${k}</b><div>${s.url?`<a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)} ${ic('external')}</a>`:e(s.title)}${s.url.includes('mail.google')?'<small>Gmail privé · compte du destinataire requis</small>':''}</div></div>`};
 const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800,stacked=()=>innerWidth<=980;
 let tab=0,mode=0,root=1,selected=1,depth=small()?4:6,pistes=true,hist=[],album=0,archive=0;
-const allowed=id=>id&&(pistes||!uncertain(P[id]));
+const allowed=id=>id&&(pistes||!P[id]||!uncertain(P[id]));
 function modal(label,content,cls=''){A.className=cls;box.innerHTML=`<div class="mhead line"><h2>${label}</h2><button class="ib" data-act="close" aria-label="Fermer">${ic('x')}</button></div><div class="mbody">${content}</div>`;if(!A.open)A.showModal();A.scrollTop=0;address(null,true)}
 const fact=(ico,k,desc)=>`<div class="fact">${ic(ico)}<div><small>${e(k)}</small><b>${e(desc)}</b></div></div>`;
 // The four children come first and on equal footing.
@@ -49,6 +49,7 @@ function kinProfile(){
 }
 function profile(){
  if(selected===1)return kinProfile();
+ if(!P[selected])return relativeCard(selected);
  const p=P[selected],c=Array.from(kids[selected]||[]),spouses=[...new Set(c.flatMap(i=>[P[i].father,P[i].mother].filter(n=>n&&n!==selected)))],pic=pics[selected];
  let details=[p.baptism?fact('book','Baptême',[p.baptism,p.baptismPlace].filter(Boolean).join(' · ')):'',p.born||p.bp?fact('birth','Naissance',[p.born,p.bp].filter(Boolean).join(' · ')):'',p.died||p.dp?fact('death','Décès',deathOf(p)):'',p.burial?fact('book','Inhumation',[p.burial,p.burialPlace].filter(Boolean).join(' · ')):'',p.occupation?fact('tool','Activité',p.occupation):'',...c.filter(i=>P[i].wedding).map(i=>fact('rings','Mariage'+(i===7?' · date à vérifier':''),P[i].wedding))].join('');
  $('#profile').innerHTML=`<div class="head"><div class="eyebrow">Génération${new Set(paths[selected].map(r=>r.length)).size>1?'s':''} ${[...new Set(paths[selected].map(r=>r.length))].sort((a,b)=>a-b).join(' et ')} · Sosa ${selected}</div>
@@ -58,6 +59,7 @@ function profile(){
  ${tag(p)?`<div class="alert">${tag(p)}${p.leydinger?' · Le lien entre Émile et le couple Leydinger et Mohr repose sur les tables et l’index du mariage de 1928.'+([768,769,1536,1537,1538,1539,3072,3073,3074,3075].includes(p.id)?' Le baptême de 1750 porte le prénom Magdelaine au lieu de Marguerite pour la mère de Pierre.':p.online?' Certaines données de cette fiche proviennent d’arbres en ligne.':''):p.walter?' · La recherche par les parents retrouve le mariage de 1928. Leur identité complète reste à vérifier sur l’acte.':p.breyer?' · L’index de MyHeritage concorde avec le fichier Insee. Il manque le texte de l’acte d’Yvette.'+(p.saar||p.id===10?' Le baptême de Guillaume nomme ses deux parents.':'')+(p.online?' Certaines données de cette fiche proviennent de relevés généalogiques.':''):p.fragile?' · Le mariage attribué à Mayeten vers 1560 la ferait se marier vers dix ans.':p.hyp?' · Toute cette lignée dépend de ses parents présumés.':''}</div>`:''}
  ${details?'<div class="events">'+details+'</div>':''}
  ${selected===6?`<button class="btn wide mt" data-act="story">Merlebach, avril 1962 ${ic('arrow')}</button>`:''}
+ ${shortcuts(selected)}
  ${p.note?`<p class="sm mt">${e(p.note)}</p>`:''}
  ${lineage(selected)}
  ${kinLinks(selected)}
@@ -71,14 +73,20 @@ function profile(){
 }
 function ancestors(id){return paths[id].map((r,i)=>`<h3>${paths[id].length>1?'Chemin '+(i+1):'De la fratrie à '+(id===2838?nameOf(P[id]):short(P[id]))}</h3>${r.map((v,n)=>member(P[v],'G'+(n+1))).join('')}`).join('')}
 function remember(){hist.push([root,selected,mode,depth,pistes]);if(hist.length>80)hist.shift()}
-function pick(id,center=false){
- if(!P[id])return;remember();let was=tab;selected=id;if(uncertain(P[id]))pistes=true;
- const below=paths[id].some(r=>r.includes(root)&&(mode||r.length-r.indexOf(root)<=depth)),above=id!==1&&heirsShown()&&paths[root].some(r=>r.includes(id));
- // A person out of sight takes the centre: ancestors below, descendants above.
- if(center||!below&&!above){root=mode&&!center?1:id;fit(false)}
- A.close(); if(was)go(0);else renderTree();
- address(id===1?'':'personne-'+id);
- if(stacked()&&!document.body.classList.contains('expanded'))$('#profile').scrollIntoView({block:'start'});else if(!stacked()&&(top=>top<0||top>innerHeight*.6)($('#workspace').getBoundingClientRect().top))$('#workspace').scrollIntoView({block:'start'});
+// One click is enough: the person takes the centre, with the ancestors below and the way up to us above.
+const personKey=id=>id===1?'':(P[id]?'personne-':'arbre-')+id;
+function pick(id){
+ if(!kinName(id))return;
+ const was=tab,held=stage.contains(document.activeElement);remember();
+ if(mode&&P[id])selected=id;else{mode=0;root=selected=id;fit(false)}
+ if(P[id]&&uncertain(P[id]))pistes=true;
+ A.close();if(was)go(0);else renderTree();
+ if(held&&!mode)fan.querySelector('.ring .sector')?.focus({preventScroll:true});
+ address(personKey(id));
+ if(document.body.classList.contains('expanded'))return;
+ // Bring the drawing into view, never past it.
+ const box=stage.getBoundingClientRect(),bottom=innerHeight-(small()?62:0);
+ if(box.top<0||box.top>bottom*.45||stacked()&&box.bottom>bottom+40)$('#workspace').scrollIntoView({block:'start',behavior:was?'auto':'smooth'});
 }
 function sources(n){let p=P[n];modal(e(nameOf(p)),`<p>${e(p.note||'Les références ci-dessous indiquent l’origine de cette fiche.')}</p>${tag(p)?'<p class="alert">'+tag(p)+'</p>':''}<h3 class="mt">Références</h3>${p.sources.map(ref).join('')}<button class="pill mt" data-show="${n}">Voir le chemin jusqu’à la fratrie</button>`)}
 function search(){modal('Rechercher',`<label class="find">${ic('search')}<input type="search" id="q" autocomplete="off" placeholder="Nom, lieu, métier, année ou n° Sosa"></label><div id="results"></div>`);$('#q').focus();$('#q').oninput=results;results()}

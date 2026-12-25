@@ -1,7 +1,7 @@
 // Every page, person and window has an address, so the back button and shared links work.
 // Calls made during one action are merged into a single history entry.
 let shown='',routing=false,queued=null,routed=location.hash;
-const pageKey=()=>['',['familles','dossiers','proches'][familyTab],'atlas','chrono',['album','metiers','photos'][album],['demarches','sources','incertitudes'][archive]][tab]||'';
+const pageKey=()=>[personKey(selected),['familles','dossiers','proches'][familyTab],'atlas','chrono',['album','metiers','photos'][album],['demarches','sources','incertitudes'][archive]][tab]||'';
 function address(key,dialog=false){
  if(!dialog)shown=key;
  if(routing)return;
@@ -25,9 +25,10 @@ A.addEventListener('close',()=>{
 // Direct links open the right page, offline too.
 function openReference(){
  const key=location.hash.slice(1);
- if(!key)return go(0);
+ if(!key){root=selected=1;mode=0;return go(0)}
  if(key==='atlas')return go(2);
  const person=/^personne-(\d+)$/.exec(key);if(person&&P[person[1]])return pick(+person[1]);
+ const someone=/^arbre-(\d+)$/.exec(key);if(someone&&Object.hasOwn(relatives,someone[1]))return pick(+someone[1]);
  if(key==='familles'){familyTab=0;return go(1)}
  if(key==='album'){album=0;return go(4)}
  if(key==='incertitudes'){archive=2;return go(5)}

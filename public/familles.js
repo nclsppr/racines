@@ -171,8 +171,7 @@ function routeToKin(id){
  }
  return trail;
 }
-/* One block for everyone: the path to the four children, then ancestors and descendants, each with its switch. */
-const ways={up:true,down:true};
+/* One block for everyone: the path to the four children, then ancestors and descendants. */
 const linked=(id,role)=>[...kinship.get(id)?.values()||[]].filter(l=>l.role===role&&(pistes||!l.possible)).map(l=>l.id);
 const parentsOf=id=>P[id]?[P[id].father,P[id].mother].filter(allowed):linked(id,'Parents');
 // Number 1 answers for Nicolas and his three sisters, so their children are listed together.
@@ -225,13 +224,12 @@ function lineage(id){
  const up=levels(id,parentsOf),down=levels(id,childrenOf),size=all=>all.reduce((n,r)=>n+r.length,0);
  const line=new Set(P[id]?paths[id].flat():[]),parents=m=>sexed(m,'Père','Mère');
  const upText=(m,n,i)=>parents(m)+(i?' '+ofName(firstName(n)):''),downText=(m,n,i)=>[i?'Enfant '+ofName(firstName(n)):'',line.has(m)&&m!==1?'Notre lignée':''].filter(Boolean).join(' · ');
- const block=(way,all,title,text,name,none)=>`<section class="way ${way}" ${ways[way]?'':'hidden'}><h3>${name}</h3>${all.length?levelRows(all,title,text,0,way==='up'?2:1):`<p class="sm">${none}</p>`}${all.length>(way==='up'?2:1)?`<details><summary>${way==='up'?'Remonter plus haut':'Descendre plus bas'} (${size(all.slice(way==='up'?2:1))})</summary>${levelRows(all,title,text,way==='up'?2:1,way==='up'?6:99)}</details>`:''}</section>`;
+ const block=(way,all,title,text,name,none)=>`<section class="way ${way}"><h3>${name}${all.length?` <span>${size(all)}</span>`:''}</h3>${all.length?levelRows(all,title,text,0,way==='up'?2:1):`<p class="sm">${none}</p>`}${all.length>(way==='up'?2:1)?`<details><summary>${way==='up'?'Remonter plus haut':'Descendre plus bas'} (${size(all.slice(way==='up'?2:1))})</summary>${levelRows(all,title,text,way==='up'?2:1,way==='up'?6:99)}</details>`:''}</section>`;
  return `<div class="lineage"><h3>Ce qui nous relie</h3><p>${e(bondOf(id))}</p><div class="trail">${trailTo(id)}</div>
- ${P[id]&&id!==root?`<button class="btn wide mt" data-center="${id}">${ic('center')} Mettre au centre de l’arbre</button>`:''}
+ ${id!==root||mode?`<button class="btn wide mt" data-center="${id}">${ic('center')} Voir au centre de l’arbre</button>`:''}
  ${P[id]&&paths[id].length>1?`<button class="under" data-show="${id}">Voir les ${paths[id].length} chemins de parenté ${ic('arrow')}</button>`:''}
- <div class="ways" role="group" aria-label="Afficher"><label><input type="checkbox" class="switch" data-way="up" ${ways.up?'checked':''}>Ascendants <span>${size(up)}</span></label><label><input type="checkbox" class="switch" data-way="down" ${ways.down?'checked':''}>Descendants <span>${size(down)}</span></label></div>
- ${block('up',up,upTitle,upText,'Ascendants',P[id]&&(P[id].father||P[id].mother)?'Pistes masquées.':'Ses parents ne sont pas identifiés dans les sources réunies.')}
- ${block('down',down,downTitle,downText,'Descendants','Aucun descendant connu dans les sources réunies.')}</div>`;
+ ${block('up',up,upTitle,upText,'Ses ancêtres',P[id]&&(P[id].father||P[id].mother)?'Pistes masquées.':'Ses parents ne sont pas identifiés dans les sources réunies.')}
+ ${block('down',down,downTitle,downText,'Ses descendants','Aucun descendant connu dans les sources réunies.')}</div>`;
 }
 function kinWarning(t){
  if(!t.possible)return '';
@@ -240,9 +238,8 @@ function kinWarning(t){
  if(uncertain(anchor))notes.push(tag(anchor)+'.');
  return `<p class="alert">${e(notes.join(' '))}</p>`;
 }
-function relativePage(id){
- const p=relatives[id];if(!p)return;
- const t=familyTrail.get(id),anchor=P[t.anchor],families=households.get(id)||[];
+function relativeBody(id){
+ const p=relatives[id],t=familyTrail.get(id),anchor=P[t.anchor],families=households.get(id)||[];
  const refs=[...new Set([...p.sources,...families.flatMap(f=>f.sources)])];
  const marriages=families.filter(f=>f.adults.includes(id)&&f.wedding).map(f=>fact('rings','Mariage',f.wedding));
  const stories=Object.keys(kinSections).filter(k=>kinSections[k].includes(id));
@@ -251,8 +248,7 @@ function relativePage(id){
   const [key,i]=passagesDirects[story];
   return dossierLink(key,dossiers[key].sections[i][0],i);
  }).join('');
- const clue=kinWarning(t);
- modal(e(nameOf(p)),`<div class="hint">Famille · ${e(around(anchor))}</div>${clue}
+ return `${kinWarning(t)}
   <div class="events">
    ${p.birthName?fact('birth','Nom de naissance',caps(p.birthName)):''}
    ${p.marriedName?.includes('-')?fact('birth','Nom de naissance',caps(p.surname)):p.marriedName?fact('rings','Nom d’épouse',p.given+' '+caps(p.marriedName)):''}
@@ -270,7 +266,17 @@ function relativePage(id){
   ${id===930022?`<a class="under mt" href="${e(S.PI3.url)}" target="_blank" rel="noopener noreferrer">Voir le portrait dans le bulletin de Spicheren ${ic('external')}</a>`:''}
   ${lineage(id)}${kinLinks(id)}${context}
   <details class="mt"><summary>Sources (${refs.length})</summary>${refs.map(ref).join('')}</details>
-  <div class="kin-jumps"><button data-kin="2" class="under">${ic('people')} Tous les proches</button><a class="under" href="#proche-${id}">Lien vers la fiche ${ic('external')}</a></div>`);
+  <div class="kin-jumps"><button data-kin="2" class="under">${ic('people')} Tous les proches</button><a class="under" href="#proche-${id}">Lien vers la fiche ${ic('external')}</a></div>`;
+}
+// The same card in the side panel when the person stands at the centre of the tree.
+function relativeCard(id){
+ const p=relatives[id],anchor=P[familyTrail.get(id).anchor];
+ $('#profile').innerHTML=`<div class="head"><div class="eyebrow">${e(around(anchor))}</div><div class="portrait" style="--tone:${toneOf(id)}"><b>${e(initials(p))}</b></div>
+ <h2>${e(nameOf(p))}</h2><small>${e(dates(p))}</small></div><div class="body">${relativeBody(id)}</div>`;$('#profile').scrollTop=0;
+}
+function relativePage(id){
+ const p=relatives[id];if(!p)return;
+ modal(e(nameOf(p)),`<div class="hint">Famille · ${e(around(P[familyTrail.get(id).anchor]))}</div>${relativeBody(id)}`);
  address('proche-'+id,true);
  A.querySelector('[data-act="close"]').focus({preventScroll:true});
 }

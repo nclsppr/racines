@@ -163,6 +163,7 @@ h1{font-size:clamp(46px,6.3vw,104px);line-height:.88;letter-spacing:0;max-width:
 #fan>svg,#space canvas,#map>svg{display:block;width:100%;height:100%}
 #fan svg{font-family:Barlow,Arial,sans-serif}
 #fan .big{font-family:var(--big);font-weight:600}
+#fan .word{transition:opacity .22s}#fan .moving .word{opacity:0}
 #fan .rule{fill:#f0b84a;font-family:var(--big);font-weight:500}
 #fan .rule.soft{fill:#8fa6bb}
 .sector{cursor:pointer}.sector:focus{outline:none}.sector text{pointer-events:none}
@@ -173,6 +174,17 @@ h1{font-size:clamp(46px,6.3vw,104px);line-height:.88;letter-spacing:0;max-width:
 .reveal .ring{animation:sink .55s calc(var(--i)*75ms) cubic-bezier(.2,.7,.2,1) backwards}
 .reveal .crown{animation:unfold .8s cubic-bezier(.2,.8,.2,1) backwards}
 @keyframes unfold{from{opacity:0;transform:scale(.5)}}
+.ghost{pointer-events:none;animation:leave .42s ease-in forwards}
+@keyframes leave{to{opacity:0}}
+.leaves .sprout{animation:unfold .5s calc(.34s + var(--i)*55ms) cubic-bezier(.2,1.3,.4,1) backwards}
+.leaves .twig{animation:appear .4s .3s backwards}
+/* The whole fan in miniature: the way back. And how far this person stands from the four children. */
+#mini{position:absolute;left:0;top:0;z-index:1;display:grid;gap:2px;justify-items:center;width:128px;padding:7px 6px 6px;border-radius:var(--round);font-size:13px;font-weight:500;color:var(--link)}
+#mini svg{width:100%}#mini:hover{background:var(--raised)}
+#far{position:absolute;right:0;top:4px;max-width:150px;text-align:right;font-size:14px;line-height:1.25;color:var(--muted);pointer-events:none}
+.further{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
+#far.guide{max-width:170px}
+#far b{display:block;font:600 58px/.8 var(--title);color:var(--accent)}
 #space{background:radial-gradient(ellipse at 50% 0,#173754,transparent 72%)}
 .labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .lbl{position:absolute;left:0;top:0;pointer-events:all;font-size:13px;font-weight:500;padding:3px 8px;border-radius:var(--round);background:#0a1724d9;border:1px solid #3b5a75;white-space:nowrap}
@@ -183,6 +195,7 @@ h1{font-size:clamp(46px,6.3vw,104px);line-height:.88;letter-spacing:0;max-width:
 #legend,#focusbar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;font-size:13px;color:var(--muted);padding:14px 0}
 #focusbar{padding:0 0 14px}
 #focusbar button{color:var(--link);font-weight:500}
+.halves{display:flex;flex-wrap:wrap;gap:8px 24px}.halves label{display:inline-flex;align-items:center;gap:9px;min-height:28px;font-size:14px;font-weight:500;color:var(--ink);cursor:pointer}.halves span,.way h3 span{color:var(--muted);font-weight:400}
 #legend span,#legend label{display:flex;align-items:center;gap:8px}
 #legend label{margin-left:auto;cursor:pointer}
 .sw{width:14px;height:14px;border-radius:2px;background:#132638;border:1px solid #47698a}
@@ -214,15 +227,13 @@ h1{font-size:clamp(46px,6.3vw,104px);line-height:.88;letter-spacing:0;max-width:
 .member:hover b{color:var(--link)}
 .avatar{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:var(--round);font:600 17px var(--big);color:#0a1724;overflow:hidden}
 .avatar img{width:100%;height:100%;object-fit:cover}
-/* The path to the four children, then ancestors and descendants with their switches */
-.lineage{margin:22px 0;padding-top:18px;border-top:1px solid var(--line)}
+/* The path to the four children, then ancestors and descendants */
+.lineage{margin:22px 0;padding-top:18px;border-top:1px solid var(--line)}.events+.lineage{border-top:0;margin-top:4px}
 .lineage h3{font-size:23px}.lineage>p{margin:5px 0 10px}
 .trail{display:flex;flex-wrap:wrap;align-items:center;gap:4px 5px;font-size:14px;line-height:1.35}
 .trail span{display:inline-flex;align-items:center;gap:5px}.trail b{color:var(--ink)}
 .trail button{color:var(--link);font-weight:500;padding:4px 0;text-align:left}.trail button:hover{text-decoration:underline;text-underline-offset:4px}
 .trail .icon{width:12px;height:12px;color:var(--muted)}
-.ways{display:flex;flex-wrap:wrap;gap:10px 26px;margin:18px 0 4px;padding:13px 0;border-block:1px solid var(--line)}
-.ways label{display:inline-flex;align-items:center;gap:9px;min-height:28px;font-weight:500;cursor:pointer}.ways span{color:var(--muted);font-weight:400}
 .way{margin-top:18px}.level{margin-top:10px}.level h4{margin:0;font-size:13px;font-weight:500;color:var(--muted)}
 .way summary{padding:12px 0;font-weight:500;color:var(--link)}
 .group{margin:20px 0 12px}.group .hint{margin-bottom:4px}
@@ -465,6 +476,8 @@ body.expanded #profile{overflow:auto}
  .kin .tile{aspect-ratio:1/1}
  .reader{grid-template-columns:minmax(0,1fr);gap:18px}.reader .aside{position:static;max-height:none;padding:0}
  .tools .back{display:none}
+ body.expanded #tree{display:flex;flex-direction:column;padding:10px 10px calc(10px + env(safe-area-inset-bottom))}
+ body.expanded #workspace{flex:1}body.expanded #profile{display:none}
 }
 @media(max-width:800px){
  #focusbar .trail{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap}
@@ -482,8 +495,6 @@ body.expanded #profile{overflow:auto}
  .timeline h2{position:static;font-size:64px;padding:12px 0 0}
  .timeline section>div{margin-left:5px}
  .timeline button{grid-template-columns:112px 1fr;gap:12px;padding:11px 0 11px 18px}.timeline button>.icon{display:none}
- body.expanded #tree{display:flex;flex-direction:column;overflow:auto;padding:10px;gap:10px}
- body.expanded #workspace{flex:1;min-height:270px}body.expanded #profile{max-height:29vh;flex:none}
 }
 @media(max-width:570px){
  #legend>button{display:none}
@@ -501,6 +512,7 @@ body.expanded #profile{overflow:auto}
  .tools .seg .icon,.tools .zoom{display:none}
  .tools .sel select{padding-left:10px;padding-right:28px}
  #legend{gap:10px 12px;font-size:12px}
+ #far.guide{right:auto;left:0;max-width:104px;text-align:left}#mini{width:92px;font-size:11px;padding:4px 2px}#far{font-size:11.5px;max-width:84px}#far b{font-size:40px}
  .trailers,.trio:not(.crafts){grid-template-columns:1fr}
  .crafts{grid-template-columns:1fr 1fr}
  .crafts .tile{aspect-ratio:1/1}.crafts .cap b{font-size:20px}.crafts .cap{padding:11px}
@@ -583,10 +595,10 @@ main :focus:not(:focus-visible){outline:none}
  @page fan{size:landscape}
  :root,body{background:#fff;color:#10243a;color-scheme:light}
  *{animation:none!important;transition:none!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
- header,footer,.skip,#sky,#nav,.tools,#legend,#focusbar,#tip,#extra,#profile{display:none!important}
+ header,footer,.skip,#sky,#nav,.tools,#legend,#focusbar,#tip,#mini,#far,#extra,#profile{display:none!important}
  main.wrap{padding:0;max-width:none}
  #tree{display:block;padding:0;page:fan}
- #workspace:before{content:"La famille de Gérard et Chantal Pieper";font:600 34px/1.1 var(--title);text-align:center;margin-bottom:8mm}
+ #workspace:before{content:attr(data-title);font:600 34px/1.1 var(--title);text-align:center;margin-bottom:8mm}
  #stage{aspect-ratio:auto;height:auto;overflow:visible}
  #fan{position:static}
  #fan>svg{height:auto;max-height:150mm}

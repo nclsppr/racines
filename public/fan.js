@@ -1,6 +1,8 @@
-let fanTop=46,fanHigh=616,zoom=1,offX=0,offY=0,turn=0,tilt=0,active3=null,fanKey='';
+let fanTop=46,fanHigh=616,zoom=1,offX=0,offY=0,turn=0,tilt=0,active3=null,fanKey='',before=null,morphing=0;
 const fan=$('#fan'),space=$('#space'),stage=$('#stage'),tip=$('#tip'),rad=Math.PI/180;
-// The fan opens downwards: the four children at ground level, each generation one step deeper.
+/* One drawing for everyone. The person chosen stands at ground level.
+   Below, the fan opens on the ancestors, one generation per ring.
+   Above, a trunk climbs from child to child up to the four children, and the brothers and sisters are its leaves. */
 const pos=(a,r)=>[-Math.cos(a*rad)*r,Math.sin(a*rad)*r].map(v=>+v.toFixed(3)),arc=(a,b,r)=>`M${pos(a,r)} A${r} ${r} 0 0 0 ${pos(b,r)}`;
 const ann=(a,b,r,R)=>arc(a,b,R)+(r?`L${pos(b,r)} A${r} ${r} 0 0 1 ${pos(a,r)}Z`:'L0 0Z');
 const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
@@ -9,108 +11,259 @@ const mix=(hex,t)=>rgb(hex).map((v,i)=>Math.round(v*(1-t)+[10,23,36][i]*t));
 const strata=(hex,i)=>mix(hex,[0,.06,.12,.3,.43,.54,.63,.7][Math.min(7,i)]);
 const inkOn=c=>c[0]*.299+c[1]*.587+c[2]*.114>118?'#081420':'#f2f6fa';
 function medianYear(ids){
- const years=ids.filter(Boolean).map(id=>+yr(P[id].born)).filter(Boolean).sort((a,b)=>a-b);
+ const years=ids.filter(Boolean).map(id=>+yr(kinName(id).born)).filter(Boolean).sort((a,b)=>a-b);
  return years.length?years[years.length>>1]:'';
 }
-/* Above the ground: the four children as foliage, their own children as new leaves at the edge. */
-function crown(C){
- const up=(a,r)=>[-Math.cos(a*rad)*r,-Math.sin(a*rad)*r].map(v=>+v.toFixed(2)),turnTo=m=>m>90?m-180:m;
+// Relatives take the colour of the branch they belong to.
+const toneOf=id=>color[branches[P[id]?id:familyTrail.get(id).anchor]];
+const link=id=>P[id]?`data-id="${id}"`:`data-relative="${id}"`;
+const firstOf=id=>{const p=kinName(id);return {4:'Willy',5:'Yvette'}[id]||p.given.split(' ')[0]||caps(p.surname||'?')};
+const spoken=id=>nameOf(kinName(id))+' '+dates(kinName(id));
+// Father first. Relatives keep their parents as links.
+function couple(id){
+ if(P[id])return [P[id].father,P[id].mother].map(n=>allowed(n)?n:null);
+ const all=linked(id,'Parents'),father=all.find(n=>!femaleOf(n));
+ return [father,all.find(n=>n!==father)].map(n=>n||null);
+}
+/* Foliage: one lobed sector per child, their own children as new leaves at the edge. Leaves too thin to read become a single one. */
+function foliage(C,items,open=180,least=0){
+ const up=(a,r)=>[-Math.cos(a*rad)*r,-Math.sin(a*rad)*r].map(v=>+v.toFixed(2)),turnTo=m=>m>90?m-180:m,S=open/items.length,start=90-open/2;
  // A wedge whose outer edge swells into n lobes.
  const leaf=(a,b,r,R,n)=>{let d=`M${up(a,r)}L${up(a,R)}`;for(let k=1;k<=n;k++){const s=(1.12*R*Math.sin((b-a)/n/2*rad)).toFixed(2);d+=`A${s} ${s} 0 0 1 ${up(a+(b-a)*k/n,R)}`}return d+(r?`L${up(b,r)}A${r} ${r} 0 0 0 ${up(a,r)}Z`:'Z')};
- const plate=(n,label,d,fill,m,r,size,name)=>`<g class="sector" role="button" tabindex="0" data-family="${n}" aria-label="${e(label)}"><path d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="2.5"/><g class="big" fill="#081420" font-size="${size.toFixed(1)}" transform="translate(${up(m,r)})rotate(${turnTo(m)})"><text y="${(size*.33).toFixed(1)}">${name}</text></g></g>`;
- return kinOrder.map((n,j)=>{const [name,,job,kids]=family[n],a=j*45,w=Math.min(22,45/Math.max(1,kids.length)),from=a+22.5-w*kids.length/2,r=C*1.12,R=C*1.62;
-  return kids.map(([kid],k)=>{const s=from+k*w;return `<path d="M${up(s+w/2,C*.9)}L${up(s+w/2,r+4)}" stroke="#f3cf86" stroke-width="${(C*.035).toFixed(1)}"/>`+plate(n,kid+', enfant '+ofName(name),leaf(s,s+w,r,R,1),'#fbe9c2',s+w/2,(r+R)/2+C*.02,Math.min(C*.16,C/kid.length),kid)}).join('')
-   +plate(n,name+', '+job,leaf(a,a+45,0,C,3),'#f3cf86',a+22.5,C*.62,C*.185,name)}).join('');
+ const plate=(o,d,fill,m,r,size,flat)=>`<g class="sector" role="button" tabindex="0" ${o.key} aria-label="${e(o.label)}"><path d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="2.5"/><g class="big" fill="${o.ink||'#081420'}" font-size="${size.toFixed(1)}" transform="translate(${up(m,r)})rotate(${flat?m-90:turnTo(m)})"><text y="${(size*.33).toFixed(1)}">${e(o.name)}</text></g></g>`;
+ const print=(kid,w)=>Math.min(C*.16,C/kid.name.length,C*1.37*w*rad*.8);
+ return items.map((o,j)=>{const a=start+j*S,m=a+S/2;let kids=o.kids||[];
+  if(kids.some(kid=>print(kid,Math.min(22,S/kids.length))<least))kids=[{name:'+'+kids.length,key:`data-more="${o.id}"`,label:`Les ${kids.length} enfants ${ofName(o.name)}`,fill:kids[0].fill,ink:kids[0].ink}];
+  const w=Math.min(22,S/Math.max(1,kids.length)),from=m-w*kids.length/2,r=C*1.12,R=C*1.62,flat=S>75;
+  return kids.map((kid,k)=>{const s=from+k*w;return `<path d="M${up(s+w/2,C*.9)}L${up(s+w/2,r+4)}" stroke="${o.fill||'#f3cf86'}" stroke-width="${(C*.035).toFixed(1)}"/>`+plate(kid,leaf(s,s+w,r,R,1),kid.fill||'#fbe9c2',s+w/2,(r+R)/2+C*.02,print(kid,w))}).join('')
+   +plate(o,leaf(a,a+S,0,C,Math.max(1,Math.min(3,Math.round(S/15)))),o.fill||'#f3cf86',m,C*(flat?.55:.62),Math.min(C*.185,C*1.62/o.name.length,C*.6*S*rad*.8),flat)}).join('');
 }
-/* Above the ground, for anyone but the four children: descendants up to them, like a trunk between its side shoots. */
-let rising=true;
-const heirsShown=()=>rising&&root!==1;
-function heirs(from){
- const line=[...paths[root].reduce((a,b)=>b.length<a.length?b:a)].reverse(),n=line.length-1;
- const step=Math.min(62,(505-from)/n),up=(a,r)=>[-Math.cos(a*rad)*r,-Math.sin(a*rad)*r].map(v=>+v.toFixed(2));
- const wedge=(a,b,r,R)=>`M${up(a,r)}L${up(a,R)}A${R} ${R} 0 0 1 ${up(b,R)}L${up(b,r)}A${r} ${r} 0 0 0 ${up(a,r)}Z`;
- const leaves=(id,left)=>left?Math.max(1,childrenOf(id).reduce((s,k)=>s+leaves(k,left-1),0)):1;
- const rings=Array.from({length:n},()=>'');let mark='';
- const place=(id,a,b,i)=>{
-  const direct=id===line[i],p=kinName(id),r=from+(i-1)*step,R=r+step,m=(a+b)/2,w=b-a,chord=(r+R)*rad*w/2;
-  const tone=id===1?[243,207,134]:direct?strata(color[branches[id]],0):strata(color[branches[P[id]?id:familyTrail.get(id).anchor]],4),name=id===1?'La fratrie':short(p),first=id===1?name:p.given.split(' ')[0]||name;
-  const along=t=>Math.min(26,step*.5,Math.min(chord*.86,R*1.25)*2.1/t.length),across=Math.min(15,chord*.75,step*1.8/first.length);
-  const [size,text,flat]=along(name)>=Math.max(9,across)?[along(name),name,true]:along(first)>=across?[along(first),first,true]:[across,first,false];
-  rings[i-1]+=`<g class="sector" role="button" tabindex="0" ${P[id]?'data-id':'data-relative'}="${id}" aria-label="${e(name+(id===1?'':' '+dates(p)))}"><path d="${wedge(a,b,r,R)}" fill="rgb(${tone})" stroke="#0a1724" stroke-width="${w<3?.8:2}"/>${size>=8?`<g class="big" fill="${inkOn(tone)}" font-size="${size.toFixed(1)}" transform="translate(${up(m,(r+R)/2)})rotate(${flat?m-90:m>90?m-180:m})"><text y="${(size*.34).toFixed(1)}">${e(text)}</text></g>`:''}</g>`;
-  if(id===selected)mark=`<path pointer-events="none" d="${wedge(a,b,r,R)}" fill="none" stroke="#fff3d6" stroke-width="4"/>`;
-  if(i<n&&id!==1)spread(id,a,b,i+1);
- };
- // The direct line keeps the middle. Its brothers and sisters share what is left on both sides.
- const spread=(id,a,b,i)=>{
-  const all=childrenOf(id),main=id===line[i-1]?line[i]:0,rest=all.filter(k=>k!==main),wide=b-a;
-  const keep=main?(rest.length?wide*(wide>60?.72:.84):wide):0;
-  const share=(list,from,to)=>{const total=list.reduce((s,k)=>s+leaves(k,n-i),0);let at=from;for(const k of list)place(k,at,at+=leaves(k,n-i)/total*(to-from),i)};
-  if(!main)return share(rest,a,b);
-  const half=Math.ceil(rest.length/2),side=(wide-keep)/2;
-  share(rest.slice(0,half),a,a+side);place(main,a+side,b-side,i);share(rest.slice(half),b-side,b);
- };
- spread(root,14,166,1);
- return {code:rings.map((g,i)=>`<g class="ring heirs" style="--i:${i+1}">${g}</g>`).join(''),mark,reach:from+n*step};
+const theFour=()=>kinOrder.map(n=>{const [name,,job,kids]=family[n],to=root===1?`data-family="${n}"`:'data-id="1"';
+ return {name,key:to,label:root===1?name+', '+job:name+', revenir à toute la famille',kids:kids.map(([kid])=>({name:kid,key:to,label:kid+', enfant '+ofName(name)}))}});
+const sprig=(id,i)=>{const c=strata(toneOf(id),i);return {name:firstOf(id),key:link(id),label:spoken(id),fill:`rgb(${c})`,ink:inkOn(c)}};
+// The trunk follows our own line. For anyone else it follows the longest descent, and stops where two generations are left.
+function trunkLine(id){
+ if(P[id])return [...paths[id].reduce((a,b)=>b.length<a.length?b:a)].reverse().slice(1,-1);
+ for(let line=[],n=id;;){
+  const [next,below]=childrenOf(n).map(k=>[k,levels(k,childrenOf).length]).sort((a,b)=>b[1]-a[1])[0]||[];
+  if(!(below>1))return line;
+  line.push(n=next);
+ }
+}
+const halves={trunk:true,roots:true};
+/* Leaves of one side of the trunk, tier by tier. A brother alone on his twig also shows his children. */
+function twigs(list,tiers,room,phone){
+ const long=(id,small)=>firstOf(id).length*(small?5.1:phone?5.5:6.2)+(phone?24:30),MORE=phone?25:30,out=[];
+ if(list.length<=tiers)for(const id of list){
+  const twig=[{id,long:Math.min(room,long(id))}],kids=childrenOf(id);let left=room-twig[0].long;
+  kids.forEach((k,i)=>{if(left<0)return;const l=long(k,true),last=i===kids.length-1;
+   if(l+(last?0:MORE)<=left){twig.push({id:k,long:l,small:true});left-=l}else{if(left>=MORE)twig.push({more:kids.length-i,of:id,long:MORE,small:true});left=-1}});
+  out.push(twig);
+ }else for(let t=0,i=0;t<tiers&&i<list.length;t++){
+  const twig=[];let left=room;
+  while(i<list.length){
+   const rest=t===tiers-1&&i<list.length-1?MORE:0,l=twig.length?long(list[i]):Math.min(room-rest,long(list[i]));
+   if(twig.length&&l+rest>left){if(t===tiers-1)twig.push({more:list.length-i,long:MORE});break}
+   twig.push({id:list[i++],long:l});left-=l;
+  }
+  out.push(twig);
+ }
+ return out;
+}
+/* Heights in real pixels, so that names stay readable on a phone. The trunk and the fan share the height of the window. */
+function measure(line,rows,rings,top,W,phone){
+ const room=document.body.classList.contains('expanded')?stage.clientHeight:Math.max(phone?430:520,innerHeight-stage.offsetTop-(phone?160:22));
+ const n=line.length,r0=phone?54:76,strip=!n?0:phone?3:16,max=phone?n<4?3:n<7?2:1:n<3?4:n<5?3:n<8?2:1;
+ let R=rings?Math.min(W*.4475,r0+rings*(phone?56:92)):r0,C=!top?0:phone?Math.min(W*.275,62+Math.max(0,top-5)*6):Math.min(160,98+Math.max(0,top-6)*10);
+ const wanted=C,spread=c=>Math.sqrt(Math.max(0,(c*1.78)**2-(W/2-(phone?98:134))**2));
+ const w0=r0,w1=r0*(phone?.92:.84),wide=k=>W/2-(w0+(w1-w0)*k/Math.max(1,n))-(phone?5:10);
+ const sides=rows.map((list,k)=>{const half=k%2?list.length>>1:Math.ceil(list.length/2);let t=1;
+  while(t<max&&[list.slice(0,half),list.slice(half)].some(s=>twigs(s,t,wide(k),phone).flat().some(o=>o.more||0)))t++;
+  return [list.slice(0,half),list.slice(half)].map(s=>twigs(s,t,wide(k),phone))});
+ const tier=phone?21:24,dated=phone?29:30,need=sides.map(s=>Math.max(s[0].length,s[1].length)*tier+3),tall=phone?30:35,low=phone?21:n>13?22:25;
+ const sum=h=>need.reduce((s,v)=>s+Math.max(h,v),0),above=(h,c)=>strip+sum(h)+(n?phone?7:12:0)+Math.max(c*1.78+3,spread(c)&&spread(c)+(phone?84:112)),floor=phone?84:124;
+ const total=(h,c,q)=>Math.max(floor,above(h,c))+(rings?q+(phone?25:34):r0+10);
+ let h=tall;
+ const least=rings?Math.min(R,Math.max(r0+rings*(phone?33:44),phone?R*.92:W*.33)):R,over=()=>total(h,C,R)-room,crop=low=>{while(C>low*wanted/(phone?62:98)&&over()>0)C-=1};
+ if(over()>0)R=Math.max(least+(R-least)*.4,R-over());
+ crop(phone?56:84);
+ if(over()>0)R=Math.max(least,R-over());
+ while(n&&h>low&&over()>0)h-=.5;
+ crop(phone?50:76);
+ const y=[strip];need.forEach(v=>y.push(y.at(-1)+Math.max(h,v)));
+ return {R,C,r0,w0,w1,y,sides,dated:h>=dated,U:Math.max(floor,above(h,C)),D:rings?R+(phone?25:34):r0+10};
+}
+/* Above the ground: the trunk, its leaves, then the foliage. All sizes come in pixels and are scaled by u. */
+function drawTrunk(line,g,u,phone){
+ const n=line.length,H=g.y[n],f=v=>+(v*u).toFixed(2),w=y=>g.w0+(g.w1-g.w0)*Math.max(0,y)/Math.max(1,H),lift=phone?3:5,bump=phone?1.5:3;
+ const longest=Math.max(1,...g.sides.flat(2).map(twig=>twig.reduce((s,o)=>s+o.long,0))),slope=Math.min(phone?7:8,Math.atan((phone?14:28)/longest)/rad);
+ let code='';
+ g.sides.forEach((pairOf,k)=>{const yb=g.y[k],yt=g.y[k+1];
+  pairOf.forEach((tiers,s)=>{const dir=s?1:-1,reachable=Math.min(32,(yt-yb)/Math.max(1,tiers.length));
+   tiers.forEach((twig,t)=>{
+    const middle=yb+(yt-yb)*(tiers.length-t-.5)/tiers.length,x=w(middle)-2,y=middle-(phone?4:6);let at=phone?4:7,inner='';
+    twig.forEach((o,q)=>{
+     const h=o.small?phone?15:18:phone?18:22,l=o.long-3,tone=strata(toneOf(o.id||o.of||line[k]),o.more?6:o.id&&P[o.id]?1:o.small?5:4),name=o.id?firstOf(o.id):'+'+o.more,size=Math.min(o.small?phone?9.5:10.5:phone?11:12.5,(o.long-(phone?14:18))/(name.length*.5));
+     const d=`M0 0C${f(dir*l*.1)} ${f(-h*.64)} ${f(dir*l*.64)} ${f(-h*.68)} ${f(dir*l)} ${f(-h*.05)}C${f(dir*l*.74)} ${f(h*.55)} ${f(dir*l*.14)} ${f(h*.6)} 0 0Z`;
+     const act=o.id?link(o.id):`data-more="${o.of||(k?line[k-1]:root)}"`,label=o.id?spoken(o.id):o.more+' autres enfants';
+     inner+=`<g transform="translate(${f(dir*at)},0)"><g class="sprout" style="--i:${k+q}"><g class="sector" role="button" tabindex="0" ${act} aria-label="${e(label)}"><rect x="${f(dir>0?-2:-o.long)}" y="${f(-reachable/2)}" width="${f(o.long+2)}" height="${f(reachable)}" fill="transparent"/><path d="${d}" fill="rgb(${tone})" stroke="#0a1724" stroke-width="${f(1)}"/><text class="big" x="${f(dir*l*.5)}" y="${f(size*.31)}" fill="${inkOn(tone)}" font-size="${f(size)}">${e(name)}</text></g></g></g>`;
+     at+=o.long;
+    });
+    const last=twig.at(-1),reach=at-last.long+4;
+    code+=`<g transform="translate(${f(dir*x)},${f(-y)})rotate(${(-dir*slope).toFixed(2)})"><path d="M0 0H${f(dir*reach)}" stroke="#b98a3c" stroke-width="${f(1.6)}" class="twig"/>${inner}</g>`;
+   });
+  });
+ });
+ line.forEach((id,k)=>{
+  const p=kinName(id),yb=g.y[k]-(k?0:g.y[0]),yt=g.y[k+1],mid=(yb+yt)/2,tone=strata(toneOf(id),0),name=short(p);
+  let under=dates(p).replace('· environ ','· ~');
+  // Too long for the trunk: years alone.
+  if(under.length*(phone?3.9:4.4)>w(mid)*2-12)under=under.replace(/(vers |avant |après |[a-zûé]+ )+(?=\d{4})/g,'');
+  const side=y=>w(y)+bump,d=`M${f(-side(yb))} ${f(-yb)}Q${f(-w(mid)+bump*.6)} ${f(-mid)} ${f(-side(yt))} ${f(-yt)}Q0 ${f(-yt-lift*2)} ${f(side(yt))} ${f(-yt)}Q${f(w(mid)-bump*.6)} ${f(-mid)} ${f(side(yb))} ${f(-yb)}${k?`Q0 ${f(-yb-lift*2)} ${f(-side(yb))} ${f(-yb)}`:''}Z`;
+  const wide=w(mid)*2-12,two=under&&g.dated,h=yt-yb,size=Math.min(phone?12.5:two?h*.43:15,15,wide/(name.length*.47)),small=Math.min(phone?9.5:Math.max(9.5,h*.315),11,wide/(under.length*.46)),c=mid+lift*.8+(k?0:g.y[0]*.2);
+  code+=`<g class="sector" role="button" tabindex="0" ${link(id)} aria-label="${e(spoken(id))}"><path d="${d}" fill="rgb(${tone})" stroke="#0a1724" stroke-width="${f(1.5)}"/>${P[id]&&uncertain(p)?`<path d="${d}" fill="url(#hatch)" pointer-events="none" opacity=".4"/>`:''}<text class="big" y="${f(-c+(two?-size*.12:size*.33))}" fill="${inkOn(tone)}" font-size="${f(size)}">${e(name)}</text>${two?`<text y="${f(-c+size*.12+small*.95)}" fill="${inkOn(tone)}" opacity=".78" font-size="${f(small)}">${e(under)}</text>`:''}</g>`;
+ });
+ return code;
 }
 function drawFan(){
- let rings=root===1?depth-1:Math.min(depth-1,Math.max(2,levels(root,parentsOf).length+1)),phone=stage.clientWidth<620,top=root===1,C=phone?196:rings<4?150:138,reach=top?C*1.77:0,r0=top?0:rings<4?123:85,step=(512-r0)/rings,slots=[[root]],code='',deco='';
- const sky=heirsShown()?heirs(r0):null;
- fanTop=top?Math.round(reach)+10:sky?Math.round(sky.reach)+12:46;fanHigh=fanTop+570;stage.style.setProperty('--fan',fanHigh);
- for(let i=1;i<=rings;i++)slots[i]=slots[i-1].flatMap(n=>n?[P[n].father,P[n].mother].map(k=>allowed(k)?k:null):[null,null]);
- for(let i=0;i<=rings;i++){
- let ids=slots[i],w=180/ids.length,r=i===0?0:r0+step*(i-1),R=i===0?r0:r+step;
- code+=`<g class="ring" style="--i:${i}">`;
- if(!i&&top){code+=`<g class="crown">${crown(C)}</g></g>`;continue}
- ids.forEach((id,j)=>{
- let a=j*w,b=a+w,m=(a+b)/2,d=ann(a,b,r,R),missing=!id,par=i?slots[i-1][j>>1]:0,p=P[id],tone=missing?null:strata(color[branches[id]],i),fill=missing?(par?'#132638':'#0d1c2b'):`rgb(${tone})`,ink=tone?inkOn(tone):'',label='',s=id===selected&&i>0,click=missing?par?id||'gap':'':id;
- if(!i){let main=short(p).split(' ');label=`<g fill="#081420"><text y="${r0*.42}" class="big" font-size="${Math.min(36,r0*2.7/Math.max(7,main[0].length))}">${e(main[0])}</text><text y="${r0*.66}" font-size="${Math.min(18,r0*2/Math.max(6,main[1]?.length||1))}" font-weight="500">${e(main.slice(1).join(' '))}</text></g>`}
- else if(!missing&&i<=6){
- let nm=short(p).split(' '),wide=i<=2,rows=i===6?[nm.at(-1)]:nm.length>=2?[nm[0],nm.slice(1).join(' ')]:nm,angle=wide?90-m:(m>90?180-m:-m),l=wide?r?Math.min((r*.75+R*.25)*w*rad*.86,R*1.1):R*.9:step*.9;
- let size=Math.min(wide?step*.32:step*.28,depth<=4?(i===1?38:i===2?35:32):i===1?30:i===2?27:i===3?21:i===4?19:i===5?16:13,l*2.3/Math.max(...rows.map(n=>n.length),1),wide?99:(r+R)/2*w*rad*.9/rows.length);
- if(size>=7)label=`<g class="big" transform="translate(${pos(m,r?(R+r)/2:R*.6)})rotate(${angle})" fill="${ink}" font-size="${size}">${rows.map((n,k)=>`<text y="${size*(.34+1.04*(k-(rows.length-1)/2))}">${e(n)}</text>`).join('')}</g>`;
- }else if(missing&&par&&i<=5)label=`<g transform="translate(${pos(m,(r+R)/2)})" stroke="#7f97ab" stroke-width="1.6" fill="none"><path d="M-6 0H6M0 -6V6"/></g>`;
- code+=`<g ${click?`class="sector" role="button" tabindex="0" ${missing?`data-gap="${par}" data-sex="${j%2}"`:`data-id="${id}"`} aria-label="${missing?'Parent à identifier de '+e(nameOf(P[par])):e(nameOf(p)+' '+dates(p))}"`:''}><path d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="${i>6?.8:2}"/>${p&&uncertain(p)?`<path d="${d}" fill="url(#hatch)" pointer-events="none" ${(p.walter||p.leydinger)?'stroke="#fff" stroke-dasharray="3 4" stroke-width="2"':''}/>`:''}${label}</g>`;
- if(s)deco+=`<path pointer-events="none" d="${d}" fill="none" stroke="#fff3d6" stroke-width="4"/>`;
- });
- code+='</g>';
- // Median birth year of each ring, written along the ground line.
- if(i){const y=medianYear(ids),x=r+step/2;if(y&&x>reach+24&&(!phone||rings<6))deco+=`<text class="rule" x="${x}" y="-12" font-size="${phone?27:16}">${y}</text>`+(phone?'':`<text class="rule soft" x="${-x}" y="-12" font-size="16">G${P[root].generation+i}</text>`)}
+ drawnIn=place();
+ const W=stage.clientWidth||820,u=1144/W,phone=W<620,top=root===1,f=v=>+(v*u).toFixed(2),person=kinName(root);
+ const crowned=top||halves.trunk,rooted=top||halves.roots,known=levels(root,parentsOf).length,rings=top?depth-1:rooted?Math.min(depth-1,known+(known<3?1:0)):0;
+ const line=top||!crowned?[]:trunkLine(root),path=[root,...line],rows=line.map((id,k)=>childrenOf(path[k]).filter(n=>n!==id));
+ const items=!crowned?[]:P[root]?theFour():childrenOf(path.at(-1)).map(id=>({id,...sprig(id,0),kids:childrenOf(id).map(k=>sprig(k,2))}));
+ const g=top?null:measure(line,rows,rings,items.length,W,phone),C=top?phone?196:rings<4?150:138:g.C*u,r0=top?0:g.r0*u,rim=top?512:g.R*u,step=rings?(rim-r0)/rings:0,rise=top?0:(g.y[line.length]+(line.length?phone?7:12:0))*u,reach=C*1.77;
+ fanTop=Math.round(top?reach+10:g.U*u);fanHigh=fanTop+Math.round(top?570:g.D*u);stage.style.setProperty('--fan',fanHigh);
+ const slots=[[root]];for(let i=1;i<=rings;i++)slots[i]=slots[i-1].flatMap(n=>n?couple(n):[null,null]);
+ // Without a trunk the foliage rests on the ground, and the years begin after it.
+ const clear=top?reach+24:line.length||!items.length?0:C*(items.at(-1).kids.length?1.66:1.08)+18*u;
+ let code='',deco='';
+ for(let i=top?1:0;i<=rings;i++){
+  const ids=slots[i],w=180/ids.length,r=i?r0+step*(i-1):0,R=i?r+step:r0;
+  code+=`<g class="ring" style="--i:${i}">`;
+  ids.forEach((id,j)=>{
+   const a=j*w,b=a+w,m=(a+b)/2,d=ann(a,b,r,R),missing=!id,par=i?slots[i-1][j>>1]:0,p=kinName(id),tone=missing?null:strata(toneOf(id),i),fill=missing?(par?'#132638':'#0d1c2b'):`rgb(${tone})`,ink=tone?inkOn(tone):'';
+   let label='';
+   if(!i){
+    const [first,...rest]=short(p).split(' '),last=rest.join(' '),years=[yr(p.born||p.baptism),yr(p.died||p.burial)],when=years[0]&&years[1]?years.join('-'):years[0]||(years[1]?'† '+years[1]:''),q=r0/u;
+    label=`<g fill="${ink}" class="word"><text y="${f(q*.36)}" class="big" font-size="${f(Math.min(phone?20:27,q*1.7/(first.length*.47)))}">${e(first)}</text><text y="${f(q*.61)}" font-size="${f(Math.min(phone?12.5:16,q*1.4/(Math.max(1,last.length)*.52)))}" font-weight="500">${e(last)}</text><text y="${f(q*.82)}" font-size="${f(phone?10:12)}" opacity=".78">${when}</text></g>`;
+   }else if(!missing&&i<=6){
+    // Across the ring or along the radius: whichever gives the larger name.
+    const nm=short(p).split(' '),plain=i===6?[nm.at(-1)]:nm.length>=2?[nm[0],nm.slice(1).join(' ')]:nm;
+    const cap=top?depth<=4?i===1?38:i===2?35:32:[30,27,21,19,16,13][i-1]:[21,18,16,14,12.5,11][i-1]*u;
+    let s=0,names,flat;
+    for(const lines of [plain,plain.flatMap(n=>n.split(/(?<=-)/))])for(const across of i>2?[false,true]:[true]){
+     const long=across?r?Math.min((r*.75+R*.25)*w*rad*.86,R*1.1):R*.9:step*.9,size=Math.min(step*(across?.64:.56)/Math.max(2,lines.length),cap,long*2.3/Math.max(...lines.map(n=>n.length),1),across?99*u:(r+R)/2*w*rad*.9/lines.length);
+     if(size>s*1.06)s=size,names=lines,flat=across;
+    }
+    const angle=flat?90-m:m>90?180-m:-m;
+    if(s>=(top?7:7*u))label=`<g class="big word" transform="translate(${pos(m,r?(R+r)/2:R*.6)})rotate(${angle})" fill="${ink}" font-size="${s.toFixed(1)}">${names.map((n,k)=>`<text y="${(s*(.34+1.04*(k-(names.length-1)/2))).toFixed(1)}">${e(n)}</text>`).join('')}</g>`;
+   }else if(missing&&i===1)label=`<g class="word" transform="translate(${pos(m,(r+R)/2)})rotate(${90-m})" fill="#a3b6c8"><text y="${f(4)}" font-size="${f(phone?11:13)}">${j?'Mère':'Père'} ?</text></g>`;
+   else if(missing&&par&&i<=5)label=`<g class="word" transform="translate(${pos(m,(r+R)/2)})" stroke="#7f97ab" stroke-width="1.6" fill="none"><path d="M-6 0H6M0 -6V6"/></g>`;
+   const act=!missing?link(id)+` aria-label="${e(spoken(id))}"`:par&&P[par]?`data-gap="${par}" data-sex="${j%2}" aria-label="Parent à identifier de ${e(nameOf(P[par]))}"`:'';
+   code+=`<g ${act?'class="sector" role="button" tabindex="0" '+act:''}><path data-w="${i},${j}" d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="${i>6?.8:2}"/>${p&&P[id]&&uncertain(p)?`<path data-w="${i},${j}" d="${d}" fill="url(#hatch)" pointer-events="none" ${(p.walter||p.leydinger)&&i?'stroke="#fff" stroke-dasharray="3 4" stroke-width="2"':''}/>`:''}${label}</g>`;
+   if(!i)deco+=`<path data-w="0,0" pointer-events="none" d="${d}" fill="none" stroke="#fff3d6" stroke-width="${f(phone?1.5:2.5)}"/>`;
+  });
+  code+='</g>';
+  // Median birth year of each ring, written along the ground line.
+  if(i&&(top||!phone)){const y=medianYear(ids),x=r+step/2;if(y&&x>clear&&(!phone||rings<6))deco+=`<text class="rule word" x="${x.toFixed(1)}" y="${top?-12:f(-5)}" font-size="${top?phone?27:16:f(12)}">${y}</text>`+(phone||!top?'':`<text class="rule soft" x="${-x}" y="-12" font-size="16">G${i+1}</text>`)}
  }
- if(sky){code=sky.code+code;deco+=sky.mark}
- let count=depth>=3?4:2;
+ // The names of the four or two families, around the fan.
+ const count=rings>1?4:rings?2:0,gap=top?9:5*u,far=top?35:phone?14.5*u:21*u;
  for(let j=0;j<count;j++){
- let n=slots[count===4?2:1][j],a=180/count*j,b=a+180/count,col=color[branches[n]]||'#6d8296';
- let title=n?caps(P[n].surname)||P[n].given:'';
- deco+=`<path id="arc${j}" d="${arc(a+1,b-1,547)}" fill="none"/><path d="${arc(a+.8,b-.8,521)}" fill="none" stroke="${col}" stroke-width="2"/><text class="big" fill="${col}" font-size="${phone?30:23}"><textPath href="#arc${j}" startOffset="50%">${e(title)}</textPath></text>`
+  const n=slots[count/2>1?2:1][j],a=180/count*j,b=a+180/count,col=n?toneOf(n):'#6d8296',title=n?caps(kinName(n).surname||'')||kinName(n).given:'';
+  deco+=`<g class="word"><path id="arc${j}" d="${arc(a+1,b-1,rim+far)}" fill="none"/><path d="${arc(a+.8,b-.8,rim+gap)}" fill="none" stroke="${col}" stroke-width="2"/><text class="big" fill="${col}" font-size="${top?phone?30:23:f(phone?11.5:16.5)}"><textPath href="#arc${j}" startOffset="50%">${e(title)}</textPath></text></g>`;
  }
- const key=[root,depth,pistes,rising].join(),fresh=key!==fanKey&&!document.hidden;fanKey=key;
- fan.innerHTML=`<svg viewBox="-572 ${-fanTop} 1144 ${fanHigh}" text-anchor="middle" aria-label="Éventail de ${e(who(P[root]))}" role="group"><defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V9" stroke="#0a1724" opacity=".34" stroke-width="3"/></pattern><radialGradient id="dawn" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="${fanTop}" gradientTransform="scale(${(560/fanTop).toFixed(3)} 1)"><stop stop-color="#f0b84a" stop-opacity=".34"/><stop offset="1" stop-color="#f0b84a" stop-opacity="0"/></radialGradient></defs><g id="drawing" class="${fresh?'reveal':''}">${top||sky?`<rect x="-572" y="${-fanTop}" width="1144" height="${fanTop}" fill="url(#dawn)" pointer-events="none"/>`:''}${code}<path d="M-560 0H560" stroke="#f0b84a" stroke-width="1.5" pointer-events="none"/>${deco}</g></svg>`;
+ const sky=`<g id="trunk"${line.length?' clip-path="url(#growth)"':''}>${line.length?drawTrunk(line,g,u,phone):''}</g>`+(items.length?`<g id="canopy" transform="translate(0,${-rise})"><g class="crown">${foliage(C,items,!line.length?180:P[root]?194:172,P[root]?0:8*u)}</g></g>`:'');
+ const now={root,slots,r0,step,rise:items.length?rise:0,C,fanTop,line:line.length},state=[root,depth,pistes,halves.trunk,halves.roots].join(),fresh=state!==fanKey&&!document.hidden,from=fresh&&wayBetween(before,now);
+ fanKey=state;
+ // The view left behind fades under the new one.
+ const ghost=from?[...fan.querySelectorAll('#scene>.ring')].map(g=>g.innerHTML).join('').replace(/ (class="sector"|data-\w+="[^"]*"|role="button"|tabindex="0"|aria-label="[^"]*")/g,''):'';
+ fan.innerHTML=`<svg viewBox="-572 ${-fanTop} 1144 ${fanHigh}" text-anchor="middle" aria-label="${e(top?'Éventail de la famille':'Arbre de '+who(person)+', ses ancêtres en bas et ses descendants en haut')}" role="group"><defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V9" stroke="#0a1724" opacity=".34" stroke-width="3"/></pattern><radialGradient id="dawn" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="${fanTop}" gradientTransform="scale(${(560/fanTop).toFixed(3)} 1)"><stop stop-color="#f0b84a" stop-opacity=".34"/><stop offset="1" stop-color="#f0b84a" stop-opacity="0"/></radialGradient><clipPath id="growth"><rect x="-572" y="${-fanTop}" width="1144" height="${fanTop+2}"/></clipPath></defs><g id="drawing" class="${fresh?from?'leaves':'reveal leaves':''}"><rect x="-572" y="${-fanTop}" width="1144" height="${fanTop}" fill="url(#dawn)" pointer-events="none"/><g id="scene">${ghost?`<g class="ghost" aria-hidden="true">${ghost}</g>`:''}${sky}${code}<path d="M-560 0H560" stroke="#f0b84a" stroke-width="1.5" pointer-events="none"/>${deco}</g></g></svg>`;
+ if(fresh)grow(before,now,from);
+ before=now;
+}
+/* Moving from one person to another. If one is an ancestor of the other, the wedge chosen opens until it fills the fan. */
+function wayBetween(old,now){
+ if(!old||old.root===now.root)return null;
+ for(const [a,b,down] of [[old,now,true],[now,old,false]])for(let L=1;L<a.slots.length;L++){const J=a.slots[L].indexOf(b.root);if(J>=0)return {down,L,at:J*180/2**L,wide:180/2**L}}
+ return null;
+}
+function grow(old,now,from){
+ cancelAnimationFrame(morphing);
+ if(!old||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const inner=(s,i)=>i<=0?0:s.r0+s.step*(i-1),outer=(s,i)=>i<0?0:i?s.r0+s.step*i:s.r0,scene=$('#scene'),canopy=$('#canopy'),clip=$('#growth rect'),drawing=$('#drawing');
+ const cells=from?[...fan.querySelectorAll('#scene>.ring [data-w],#scene>[data-w]')].map(el=>{
+  const [i,j]=el.dataset.w.split(',').map(Number),w=180/2**i,to=[j*w,(j+1)*w,inner(now,i),outer(now,i)],bound=v=>Math.max(0,Math.min(180,v)),turnBack=v=>from.down?from.at+v/180*from.wide:bound((v-from.at)/from.wide*180),k=from.down?from.L+i:i-from.L;
+  return {el,to,from:[turnBack(to[0]),turnBack(to[1]),inner(old,k),outer(old,k)],end:el.getAttribute('d')};
+ }):[];
+ const start=performance.now(),span=from?760:620,lerp=(a,b,k)=>a+(b-a)*k;
+ drawing.classList.add('moving');
+ const frame=t=>{
+  const x=Math.min(1,Math.max(0,(t-start)/span)),k=x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+  scene.setAttribute('transform',`translate(0,${lerp(old.fanTop-now.fanTop,0,k).toFixed(2)})`);
+  for(const c of cells){const [a,b,r,R]=c.from.map((v,n)=>lerp(v,c.to[n],k));c.el.setAttribute('d',x<1?ann(a,Math.max(b,a+.01),r,Math.max(R,.01)):c.end)}
+  const height=lerp(old.rise,now.rise,k);
+  canopy?.setAttribute('transform',`translate(0,${-height.toFixed(2)})`+(x<1?`scale(${lerp(old.C/now.C||1,1,k).toFixed(3)})`:''));
+  if(now.line){clip.setAttribute('y',x<1?-height:-fanTop);clip.setAttribute('height',(x<1?height:fanTop)+2)}
+  if(x<1)morphing=requestAnimationFrame(frame);else{scene.removeAttribute('transform');drawing.classList.remove('moving');$('#scene .ghost')?.remove()}
+ };
+ frame(start);
+ // A page in the background never draws its frames: finish anyway.
+ setTimeout(()=>{if(before===now&&drawing.classList.contains('moving')){cancelAnimationFrame(morphing);frame(start+span)}},span+500);
+}
+// The whole fan in miniature, with the place of the person chosen. It leads back to the four children.
+function miniature(){
+ const at=P[root]?root:familyTrail.get(root).anchor,line=paths[at].reduce((a,b)=>b.length<a.length?b:a),RING=8;
+ let base='',lit='',a=0,b=180;
+ (function walk(id,i,a,b){
+  if(!id||i>7)return;
+  if(i)base+=`<path d="${ann(a,b,(i-1)*RING,i*RING)}" fill="rgb(${strata(toneOf(id),Math.min(4,i-1))})"/>`;
+  const [f,m]=couple(id),c=(a+b)/2;walk(f,i+1,a,c);walk(m,i+1,c,b);
+ })(1,0,0,180);
+ line.slice(1).forEach((id,k)=>{const c=(a+b)/2;if(P[line[k]].father===id)b=c;else a=c;if(k<7)lit+=`<path d="${ann(a,b,k*RING,(k+1)*RING)}"/>`});
+ const m=(a+b)/2,g=line.length-1,[x,y]=pos(m,Math.min(g,7)*RING-RING/2),[x2,y2]=pos(m,7*RING+Math.min(9,(g-7)*2));
+ return `<svg viewBox="-68 -24 136 92" aria-hidden="true"><path d="M-21 0A7 7 0 0 1 -19 -11A9 9 0 0 1 -6 -20A9 9 0 0 1 8 -19A9 9 0 0 1 20 -10A7 7 0 0 1 21 0Z" fill="#f3cf86"/>${base}<g fill="#fff3d6">${lit}</g>${g>7?`<path d="M${x} ${y}L${x2} ${y2}" stroke="#fff3d6" stroke-width="1.4"/><circle cx="${x2}" cy="${y2}" r="3.2" fill="#fff3d6"/>`:''}<path d="M-64 0H64" stroke="#f0b84a" stroke-width="1"/></svg><span>Toute la famille</span>`;
+}
+// Shortcuts to the far ends of some branches, shown on the card.
+function shortcuts(id){
+  let out='';
+  if(id===5&&pistes)out+='<button class="under" data-branch="183">Branche Bonhomme · 11 générations →</button>';
+  if(id===5&&pistes)out+='<button class="under" data-branch="44">Branche Kupper · 13 générations →</button>';
+  if(id===5&&pistes)out+='<button class="under" data-branch="21">Branche Trunzler · 16 générations possibles →</button>';
+  if(id===5&&pistes)out+='<button class="under" data-branch="41">Les deux sœurs Metzen →</button>';
+  if(id===41)out+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre" data-section="54">Les deux sœurs Metzen</button>';
+  if(id===21&&pistes)out+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre">Les Breyer en Sarre</button><button class="under" data-branch="168">Les ancêtres du maître d’école →</button>';
+  if(id===21&&pistes)out+='<button class="under" data-branch="86">Les Forster et les Kurtz →</button>';
+  if(id===86)out+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-branch="1383">Les verriers et la Saxe →</button><button class="under" data-dossier="sarre" data-section="20">Les deux Catharina</button>';
+  if(id===21||id===86)out+='<button class="under" data-dossier="sarre" data-section="66">Les deux branches Karrenbauer</button><button class="under" data-dossier="sarre" data-section="71">Les pêcheurs de 1572</button>';
+  if(id===1383)out+='<button class="under" data-branch="86">← Les Forster</button><button class="under" data-dossier="sarre" data-section="16">La piste de Lengefeld</button><button class="under" data-show="88512">Les trois chemins vers Asmus</button>';
+  if(id===168)out+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-dossier="sarre" data-section="9">Le maître d’école</button>';
+  if(id===6&&pistes)out+='<button class="under" data-branch="192">Falck et Téterchen · 10 générations →</button>';
+  if(id===192)out+='<button class="under" data-branch="6">← Lucien</button><button class="under" data-dossier="originesleydinger" data-section="19">Kieffer ou Leydinger</button>';
+  if(id===44&&pistes)out+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-branch="354">Huth et Meyer · jusqu’à la 13ᵉ génération →</button>';
+  if(id===354)out+='<button class="under" data-branch="44">← André Kupper</button><button class="under" data-dossier="siersthal">Les familles du pays de Bitche</button>';
+  if(id===6)out+='<button class="under" data-dossier="originesleydinger" data-section="17">Les parents d’Émile</button><button class="under" data-dossier="parentsrose">Les parents de Rose</button><button class="under" data-dossier="fratries">Les fratries</button>';
+  if(id===183)out+='<button class="under" data-branch="5">← Revenir à Yvette</button><button class="under" data-dossier="bonhomme">Lire le récit des verriers</button>';
+  return out&&'<div class="further">'+out+'</div>';
 }
 function renderTree(){
  $('#mode0').className=mode?'':'active';$('#mode1').className=mode?'active':'';
  $('.back').disabled=!hist.length;$('#gens').innerHTML=Array.from({length:mode?17:8},(_,i)=>`<option value="${i+2}" ${(mode?spaceDepth:depth)===i+2?'selected':''}>${i+2} générations</option>`).join('');
- let bar=$('#focusbar');bar.hidden=root===1;bar.innerHTML=`<div class="trail">${root===1?'':trailTo(root)}</div>`;
- if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="183">Branche Bonhomme · 11 générations →</button>';
- if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="44">Branche Kupper · 13 générations →</button>';
- if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="21">Branche Trunzler · 16 générations possibles →</button>';
- if(root===5&&pistes)bar.innerHTML+='<button class="under" data-branch="41">Les deux sœurs Metzen →</button>';
- if(root===41)bar.innerHTML+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre" data-section="54">Les deux sœurs Metzen</button>';
- if(root===21&&pistes)bar.innerHTML+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-dossier="sarre">Les Breyer en Sarre</button><button class="under" data-branch="168">Les ancêtres du maître d’école →</button>';
- if(root===21&&pistes)bar.innerHTML+='<button class="under" data-branch="86">Les Forster et les Kurtz →</button>';
- if(root===86)bar.innerHTML+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-branch="1383">Les verriers et la Saxe →</button><button class="under" data-dossier="sarre" data-section="20">Les deux Catharina</button>';
- if(root===21||root===86)bar.innerHTML+='<button class="under" data-dossier="sarre" data-section="66">Les deux branches Karrenbauer</button><button class="under" data-dossier="sarre" data-section="71">Les pêcheurs de 1572</button>';
- if(root===1383)bar.innerHTML+='<button class="under" data-branch="86">← Les Forster</button><button class="under" data-dossier="sarre" data-section="16">La piste de Lengefeld</button><button class="under" data-show="88512">Les trois chemins vers Asmus</button>';
- if(root===168)bar.innerHTML+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-dossier="sarre" data-section="9">Le maître d’école</button>';
- if(root===6&&pistes)bar.innerHTML+='<button class="under" data-branch="192">Falck et Téterchen · 10 générations →</button>';
- if(root===192)bar.innerHTML+='<button class="under" data-branch="6">← Lucien</button><button class="under" data-dossier="originesleydinger" data-section="19">Kieffer ou Leydinger</button>';
- if(root===44&&pistes)bar.innerHTML+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-branch="354">Huth et Meyer · jusqu’à la 13ᵉ génération →</button>';
- if(root===354)bar.innerHTML+='<button class="under" data-branch="44">← André Kupper</button><button class="under" data-dossier="siersthal">Les familles du pays de Bitche</button>';
- if(root===6)bar.innerHTML+='<button class="under" data-dossier="originesleydinger" data-section="17">Les parents d’Émile</button><button class="under" data-dossier="parentsrose">Les parents de Rose</button><button class="under" data-dossier="fratries">Les fratries</button>';
- if(root===183)bar.innerHTML+='<button class="under" data-branch="5">← Revenir à Yvette</button><button class="under" data-dossier="bonhomme">Lire le récit des verriers</button>';
+ const bar=$('#focusbar'),up=tally(childrenOf),down=tally(parentsOf);
+ bar.innerHTML=root===1?'':mode?`<div class="trail">${trailTo(root)}</div>`:up&&down?`<div class="halves" role="group" aria-label="Afficher dans l’arbre">${[['trunk','Ses descendants',up],['roots','Ses ancêtres',down]].map(([half,label,n])=>`<label><input type="checkbox" class="switch" data-half="${half}" ${halves[half]?'checked':''}>${label} <span>${n}</span></label>`).join('')}</div>`:'';bar.hidden=!bar.innerHTML;
  fan.hidden=!!mode;space.hidden=!mode;tip.hidden=true;
- $('#legend').innerHTML=`${mode?'<span>Glisser pour tourner · choisir un point</span>':'<span><i class="sw"></i>À identifier</span><span><i class="sw striped"></i>Lien incertain</span>'}<label><input id="pistes" class="switch" type="checkbox" ${pistes?'checked':''}>Pistes fragiles</label>${mode||root===1?'':`<label><input id="rising" class="switch" type="checkbox" ${rising?'checked':''}>Descendants</label>`}${mode?'':'<button class="under" data-act="print">Imprimer l’éventail</button>'}<button data-act="help" aria-label="Lire la légende">${ic('help')}</button>`;
+ $('#legend').innerHTML=`${mode?'<span>Glisser pour tourner · choisir un point</span>':'<span><i class="sw"></i>À identifier</span><span><i class="sw striped"></i>Lien incertain</span>'}<label><input id="pistes" class="switch" type="checkbox" ${pistes?'checked':''}>Pistes fragiles</label>${mode?'':'<button class="under" data-act="print">Imprimer cette vue</button>'}<button data-act="help" aria-label="Lire la légende">${ic('help')}</button>`;
+ const away=root!==1&&!mode,mini=$('#mini'),far=$('#far'),gen=P[root]?.generation;
+ mini.hidden=!away;far.hidden=!!mode;far.classList.toggle('guide',root===1);$('#workspace').dataset.title=away?'La famille '+ofName(nameOf(kinName(root))):'La famille de Gérard et Chantal Pieper';
+ if(away){mini.innerHTML=miniature();far.innerHTML=!gen?e(bondOf(root).split(/[,.·]/)[0]):gen>3?`<b>${gen-1}</b> générations<br>jusqu’à nous`:rel(P[root])}else far.textContent='Choisis un nom pour voir ses ancêtres et ses descendants.';
  profile();if(mode)draw3();else drawFan();move();
 }
+// Sizes are in real pixels, so the drawing is measured again when its place changes. A phone hiding its address bar changes nothing.
+let drawnIn='';
+const place=()=>[stage.clientWidth,document.body.classList.contains('expanded')?stage.clientHeight:stacked()?0:innerHeight].join();
+function remeasure(){if(tab||!drawnIn)return;if(mode)active3?.paint();else if(place()!==drawnIn){drawFan();move()}}
+new ResizeObserver(remeasure).observe(stage);addEventListener('resize',remeasure);
+const tally=next=>levels(root,next).reduce((n,row)=>n+row.length,0);
 function move(){
  $('#ratio').textContent=Math.round(zoom*100)+' %';
  if(mode){active3?.paint();return}
@@ -128,7 +281,7 @@ const distance=()=>{let [a,b]=[...pointers.values()];return Math.hypot(a.x-b.x,a
 stage.addEventListener('pointerdown',ev=>{if(!pointers.size)drag=false;pointers.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});if(pointers.size===2)prevDist=distance()});
 stage.addEventListener('pointermove',ev=>{
  let el=ev.target.closest('.sector'),pt=pointers.get(ev.pointerId);
- if(!pt){if(ev.pointerType==='mouse')hint(ev,mode?active3?.hit(ev):el?.dataset.id,el?.dataset.gap?'Parent à identifier':null);return}
+ if(!pt){if(ev.pointerType==='mouse')hint(ev,mode?active3?.hit(ev):el?.dataset.id||el?.dataset.relative,el?.dataset.gap?'Parent à identifier':el?.dataset.more?'Voir toute la fratrie':null);return}
  let x=ev.clientX,y=ev.clientY,dx=x-pt.x,dy=y-pt.y;
  if(!drag&&Math.hypot(dx,dy)<4)return;drag=true;tip.hidden=true;stage.setPointerCapture(ev.pointerId);pointers.set(ev.pointerId,{x,y});
  if(pointers.size===2){let d=distance();scaleBy(d/(prevDist||d));prevDist=d;return}

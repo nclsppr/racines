@@ -100,4 +100,3 @@ function draw3(){
  }else paint();
  grow3=false;
 }
-new ResizeObserver(()=>{if(!tab&&mode)active3?.paint()}).observe(stage);

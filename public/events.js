@@ -18,6 +18,8 @@ function go(n){
 }
 function toTree(smooth){$('#tree').scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'})}
 function expand(on){const back=!on&&document.body.classList.contains('expanded');document.body.classList.toggle('expanded',on);if(back)toTree();$('#expand').innerHTML=ic(on?'x':'expand');$('#expand').ariaLabel=on?'Réduire la vue':'Plein écran';$('#expand').title=$('#expand').ariaLabel}
+// The person at the centre leads to their card, which leaves the full screen on a phone.
+function toCard(){if(stacked())expand(false);$('#profile').scrollIntoView({block:stacked()?'start':'nearest',behavior:'smooth'})}
 function home(){remember();root=selected=1;mode=0;fit(false);go(0)}
 // Opens the fan on another ancestor, for the links kept in the dossiers.
 function branchTree(id=5){
@@ -26,7 +28,7 @@ function branchTree(id=5){
 }
 function gap(id,sex){let i=({5:8,12:12,13:12,34:4,35:4,64:9,65:9})[id];modal((sex?'Mère':'Père')+' à identifier',`<p>La filiation de ${e(nameOf(P[id]))} reste à établir. ${id===5?'À Merlebach, comparer la naissance n° 24 de 1928 au mariage n° 80 de 1952, puis au décès n° 379 de Forbach.':id===12||id===13?'Lire le mariage n° 50 du 22 août 1928 à Freyming et la naissance de Lucien, n° 116 de 1936 à Merlebach.':'Chercher en priorité une naissance ou un mariage citant les deux parents.'}</p>${member(P[id])}${id===5?dossierLink('originesbreyer'):[12,13].includes(id)?dossierLink('originesleydinger'):''}<button class="btn mt" ${i!==undefined?'data-letter="'+i+'"':'data-nav="5"'}>Voir les démarches</button>`)}
 document.addEventListener('click',ev=>{
- let b=ev.target.closest('button,[data-gap],[data-id],[data-relative],[data-town],[data-family]');if(!b)return;
+ let b=ev.target.closest('button,[data-gap],[data-id],[data-relative],[data-more],[data-town],[data-family]');if(!b)return;
  let d=b.dataset;
  if('home'in d)return home();
  if('index' in d){
@@ -71,12 +73,14 @@ document.addEventListener('click',ev=>{
  }
  if(d.dossier)return dossier(d.dossier,d.section);
  if(d.kin!==undefined){familyTab=+d.kin;return go(1)}
- if(d.relative)return relativePage(+d.relative);
- // A second click on the selected sector brings it to the centre.
- if(d.id)return pick(+d.id,b.matches('.sector')&&+d.id===selected&&selected!==root);
+ // From the tree and the search, everyone takes the centre. Elsewhere, relatives open their card.
+ const person=+(d.id||d.relative);
+ if(person&&(d.id||b.closest('#tree,#results,.siblings')))return person===root&&b.matches('.sector')?toCard():pick(person);
+ if(person)return relativePage(person);
+ if(d.more)return modal('Les enfants '+ofName(short(kinName(+d.more))),'<div class="siblings">'+childrenOf(+d.more).map(n=>personLink(n)).join('')+'</div>');
  if(d.gap)return gap(+d.gap,+d.sex);
  if(d.branch)return branchTree(+d.branch);
- if(d.center)return pick(+d.center,true);
+ if(d.center){mode=0;return pick(+d.center)}
  if(d.show)return modal('Chemin de parenté',ancestors(+d.show));
  if(d.source)return sources(+d.source);
  if(d.album){album=+d.album;return go(4)}
@@ -86,7 +90,7 @@ document.addEventListener('click',ev=>{
  if(d.photos)return light(gallery.findIndex(t=>t[2]===+d.photos));
  if(d.job)return jobCard(+d.job);
  if(d.family){familyTab=0;go(1);let card=$('#fam'+d.family);card.scrollIntoView({block:'center'});card.classList.add('spot');return}
- if(d.mode){if(mode===+d.mode)return;remember();mode=+d.mode;let a=paths[selected][0];if(mode){root=1;spaceDepth=18;grow3=true}else if(!paths[selected].some(r=>r.includes(root)&&r.length-r.indexOf(root)<=depth))root=a[Math.max(0,a.length-3)];fit(false);return renderTree()}
+ if(d.mode){if(mode===+d.mode)return;remember();mode=+d.mode;if(mode){if(!P[selected])selected=familyTrail.get(selected).anchor;root=1;spaceDepth=18;grow3=true}else root=selected;fit(false);renderTree();return address(personKey(selected))}
  if(d.town){town=d.town;drawMap();$('#towns').scrollTop=0;if(!ev.detail)$('#map [aria-pressed=true]').focus({preventScroll:true});return}
  if(d.map){if(+d.map===0){tx=ty=0;mapScale=1}else{let old=mapScale;mapScale=Math.min(8,Math.max(1,mapScale*+d.map));tx*=mapScale/old;ty*=mapScale/old}drawMap();return}
  switch(d.act){
@@ -117,19 +121,18 @@ document.addEventListener('click',ev=>{
  case 'motion':{const off=!sky3.paused;sky3.pause(off);b.innerHTML=ic(off?'play':'pause');b.setAttribute('aria-pressed',off);b.ariaLabel=b.title=off?'Relancer l’animation':'Arrêter l’animation';break}
  case 'skip':{const goal=$(tab?'#page':'#workspace');goal.tabIndex=-1;goal.focus({preventScroll:true});goal.scrollIntoView({block:'start'});break}
  case 'print':window.print();break;
- case 'copy-link':{const url=siteUrl+'#personne-'+selected;navigator.clipboard?.writeText?navigator.clipboard.writeText(url).then(()=>{b.textContent='Lien copié'},()=>{b.textContent=url}):b.textContent=url;break}
+ case 'copy-link':{const url=siteUrl+'#'+personKey(selected);navigator.clipboard?.writeText?navigator.clipboard.writeText(url).then(()=>{b.textContent='Lien copié'},()=>{b.textContent=url}):b.textContent=url;break}
  case 'path':modal('Chemin de parenté',ancestors(selected));break;case 'about':about();break;case 'search':search();break;case 'help':help();break;case 'close':A.close();break;
  case 'copy':{let input=$('#model');input.focus();input.select();try{b.textContent=document.execCommand('copy')?'Copié':'Copier la sélection'}catch{b.textContent='Copier la sélection'}break}
- case 'back':if(hist.length){[root,selected,mode,depth,pistes]=hist.pop();spaceDepth=18;fit(false);renderTree()}break;
+ case 'back':if(hist.length){[root,selected,mode,depth,pistes]=hist.pop();spaceDepth=18;fit(false);renderTree();address(personKey(selected))}break;
  case 'in':scaleBy(1.34);break; case 'out':scaleBy(1/1.34);break;case 'fit':fit();break;case 'expand':expand(!document.body.classList.contains('expanded'));break
  }
 });
 document.addEventListener('change',ev=>{
  let {id,value,checked}=ev.target;
- const way=ev.target.dataset.way;
- if(way){ways[way]=checked;ev.target.closest('.lineage').querySelector('.'+way).hidden=!checked;return}
- if(id==='gens'){remember();if(mode)spaceDepth=+value;else depth=+value;if(!paths[selected].some(r=>r.includes(root)&&r.length-r.indexOf(root)<=+value))selected=root;fit(false);renderTree()}
- if(id==='rising'){rising=checked;fit(false);return renderTree()}
+ if(id==='gens'){remember();if(mode)spaceDepth=+value;else depth=+value;if(mode&&!paths[selected].some(r=>r.length<=+value))selected=root;fit(false);renderTree()}
+ const half=ev.target.dataset.half;
+ if(half){halves[half]=checked;if(!checked)halves[half==='trunk'?'roots':'trunk']=true;fit(false);renderTree();return $(`[data-half="${half}"]`)?.focus({preventScroll:true})}
  if(id==='pistes'){remember();pistes=checked;if(!allowed(root))root=1;if(!allowed(selected))selected=root;renderTree()}
  if(id==='town'){town=value;tx=ty=0;mapScale=1;drawMap();$('#towns').scrollTop=0}
  if(['when','etype','scope'].includes(id)){
