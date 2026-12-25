@@ -121,7 +121,7 @@ kbd{font:12px Barlow;padding:0 6px;border:1px solid #ffffff47;border-radius:3px;
 .memory,.root-name{position:absolute;left:0;top:0;pointer-events:auto;text-align:left;visibility:hidden}
 .memory{display:grid;gap:3px;justify-items:start;justify-content:start;padding:10px 12px;background:#0a1724e0;border-radius:var(--round)}
 .memory b{font:600 25px/1.02 var(--big)}.memory span{color:#c6d3df;line-height:1.35}
-.memory:hover b{color:var(--accent)}
+.memory:hover b{color:var(--accent)}.memory small{font-size:12px;color:var(--muted)}
 .root-name{display:block;padding:3px 7px;font-size:13px;line-height:20px;font-weight:500;white-space:nowrap;border-radius:var(--round);background:#0a1724b3}
 .root-name small{font-size:12px;color:var(--accent)}
 .root-name:hover{background:var(--accent);color:var(--on-accent)}.root-name:hover small{color:inherit}

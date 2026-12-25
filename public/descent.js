@@ -274,7 +274,7 @@ function mountSky(){
 
  /* Overlay: captions, names, year, century scale */
  const deepest=depthAt(1405),marks=[1900,1800,1700,1600,1500];
- hud.innerHTML=`<div class="shade"></div>`+kinOrder.map(i=>`<button class="limb" data-family="${i}"><b>${family[i][0]}</b>${family[i][3].length?`<span>${ic('birth')}${family[i][3].map(x=>x[0]).join(', ')}</span>`:''}</button>`).join('')+`<button class="limb bole" data-dossier="famille"><b>Gérard et Chantal</b></button>`+memories.map((m,i)=>`<button class="memory" ${m.link||`data-photo="${gallery.findIndex(g=>g[0]===m.src)}"`} tabindex="-1"><b>${e(m.title)}</b><span>${e(m.text)}</span></button>`).join('')+
+ hud.innerHTML=`<div class="shade"></div>`+kinOrder.map(i=>`<button class="limb" data-family="${i}"><b>${family[i][0]}</b>${family[i][3].length?`<span>${ic('birth')}${family[i][3].map(x=>x[0]).join(', ')}</span>`:''}</button>`).join('')+`<button class="limb bole" data-dossier="famille"><b>Gérard et Chantal</b></button>`+memories.map((m,i)=>`<button class="memory" ${m.link||`data-photo="${gallery.findIndex(g=>g[0]===m.src)}"`} tabindex="-1"><b>${e(m.title)}</b><span>${e(m.text)}</span>${/^metier/.test(m.src)?'<small>Illustration</small>':''}</button>`).join('')+
   Array.from({length:12},()=>'<button class="root-name" tabindex="-1"></button>').join('')+
   `<div class="when" aria-hidden="true"><b></b><small></small></div><div class="scale">${marks.map(y=>`<button data-depth="${y}">${y}</button>`).join('')}<i></i></div><div class="spring"><h2>Vers 1410, le fil se perd</h2><p>Gerstlis von Ensdorf n’apparaît que dans un arbre en ligne. Plus haut, chaque acte retrouvé rend une racine plus sûre.</p><button class="btn" data-id="135344">Voir cette piste</button><button class="pill" data-act="surface">Remonter à la surface</button></div>`;
  const caps=[...hud.querySelectorAll('.memory')],names=[...hud.querySelectorAll('.root-name')],plates=[...hud.querySelectorAll('.limb')],finale=hud.querySelector('.spring'),when=hud.querySelector('.when'),scale=hud.querySelector('.scale'),needle=scale.querySelector('i');
@@ -319,8 +319,9 @@ function mountSky(){
  let tied=[];const spot=d=>{at.copy(d.pos).applyMatrix4(home.roots.matrixWorld);const z=at.z;return {d,z,p:flat(part(at))}};
  function overlay(choose){
   const tall=w/h<.8,taken=[],end=Math.min(1,Math.max(0,1-(y-END())/(half*.55))),down=Math.min(1,Math.max(0,(20-y)/40));hud.style.setProperty('--down',down);hud.classList.toggle('deep',down>.5);
+  // The year leaves before the last words arrive: they share the same corner.
   const nowYear=Math.round(Math.min(1992,Math.max(1410,yearAt(y))));when.firstChild.textContent=nowYear;when.lastChild.textContent='il y a '+(new Date().getFullYear()-nowYear)+' ans';needle.style.top=Math.min(100,Math.max(0,(y-START)/(deepest-START)*100))+'%';
-  when.style.opacity=scale.style.opacity=down*(1-end);scale.style.visibility=down>.05&&end<.95?'visible':'hidden';finale.style.opacity=end;finale.style.visibility=end>.05?'visible':'hidden';
+  const shown=Math.max(0,end*2-1);when.style.opacity=scale.style.opacity=down*Math.max(0,1-end*2);scale.style.visibility=down>.05&&end<.47?'visible':'hidden';finale.style.opacity=shown;finale.style.visibility=shown>.05?'visible':'hidden';
   const up=Math.max(0,Math.min(1,(y-4)/14));
   const spots=plates.map((el,i)=>{el.style.opacity=up;el.style.visibility=up>.05?'visible':'hidden';if(!up)return;
    if(i<4){at.copy(home.hearts[i]);at.x+=[-13,-7,7,13][i];at.y+=tall?(i%3?1:-9):i%3?13:-5}else at.set(0,14,9);at.applyMatrix4(home.oak.matrixWorld);const p=flat(at);

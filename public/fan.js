@@ -99,7 +99,7 @@ function measure(line,rows,rings,top,W,phone){
  const sum=h=>need.reduce((s,v)=>s+Math.max(h,v),0),above=(h,c)=>strip+sum(h)+(n?phone?7:12:0)+Math.max(c*1.78+3,spread(c)&&spread(c)+(phone?84:112)),floor=phone?84:124;
  const total=(h,c,q)=>Math.max(floor,above(h,c))+q+(phone?22:28);
  let h=tall;
- const least=rings?Math.min(R,Math.max(r0+rings*(phone?33:44),phone?R*.92:W*.33)):R,over=()=>total(h,C,R)-room,crop=low=>{while(C>low*wanted/(phone?62:98)&&over()>0)C-=1};
+ const least=rings?Math.min(R,Math.max(r0+rings*(phone?33:44),phone?R*.92:Math.min(W*.33,room*.47))):R,over=()=>total(h,C,R)-room,crop=low=>{while(C>low*wanted/(phone?62:98)&&over()>0)C-=1};
  if(over()>0)R=Math.max(least+(R-least)*.4,R-over());
  crop(phone?56:84);
  if(over()>0)R=Math.max(least,R-over());
