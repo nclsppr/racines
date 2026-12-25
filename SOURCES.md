@@ -274,7 +274,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LY22 | [AD Moselle • Roncourt, table des naissances, Franz Adam Leydinger, 24 août 1908, n° 15, vue 48](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) | 2 |
 | LY23 | [AD Moselle • Sainte-Marie-aux-Chênes, mariage Johann Leydinger et Margareta Mohr, 2 janvier 1904, n° 1, vue 57](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) | 7 |
 | LY24 | [AD Moselle • Sainte-Marie-aux-Chênes, table des mariages, Leydinger et Mohr, vue 83](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/83) | 3 |
-| LY25 | [AD Moselle • Sainte-Marie-aux-Chênes, naissance de Johann Leydinger, 9 août 1904, n° 52, mariage et décès en marge, vue 164](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) | 2 |
+| LY25 | [AD Moselle • Sainte-Marie-aux-Chênes, naissance de Johann Leydinger, 9 août 1904, n° 32, mariage et décès en marge, vue 164](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) | 2 |
 | LY26 | [AD Moselle • Stiring-Wendel, naissance de Johann Leidinger le 6 juin 1879, n° 79, signature de son père, vue 628](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) | 3 |
 | LY27 | [AD Moselle • Stiring-Wendel, mariage de Peter Leidinger et Margaretha Schmitt, 12 février 1874, n° 5, vue 44](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44) | 5 |
 | LY28 | [AD Moselle • Stiring-Wendel, table des mariages, Leidinger et Schmitt en 1874, vue 135](https://www.archives57.com/ark:/23948/1204984.1899698/dao/0/135) | 2 |
@@ -1725,6 +1725,69 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | THA4 | [Archives d’Alsace • Thal-Drulingen, mariage de Marguerite Bach avec Jean Strauch, 6 septembre 1807, vue 4 à la fin](https://archives67.alsace.eu/ark:/78665/2105462/img:FRAD067_0098NUM48800860_4) | 2 |
 | THA5 | [Archives d’Alsace • Thal-Drulingen, mariage de Marguerite Bach et Jean Strauch, suite et témoins, vue 5](https://archives67.alsace.eu/ark:/78665/2105462/img:FRAD067_0098NUM48800860_5) | 2 |
 | THA6 | [Archives d’Alsace • Thal-Drulingen, mariage de Joseph Reb et Marguerite Féré, 22 juin 1812, vue 5 à droite](https://archives67.alsace.eu/ark:/78665/2105467/img:FRAD067_0098NUM48801070_5) | 3 |
+| LY106 | [AD Moselle • Sainte-Marie-aux-Chênes, naissances n° 30 et 31 précédant celle de Johann en 1904, vue 163](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/163) | 2 |
+| LY107 | [AD Moselle • Roncourt, table des naissances de 1903 à 1912, vue 49, lettre M](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/49) | 0 |
+| LY108 | [AD Moselle • Roncourt, table des naissances de 1903 à 1912, vue 50, suite de la table](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/50) | 0 |
+| LY109 | [AD Moselle • Metz, table des naissances de 1903 à 1912, vue 178, lettres Lei](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/178) | 0 |
+| LY110 | [AD Moselle • Metz, table des naissances de 1903 à 1912, vue 182, lettres Ley](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/182) | 0 |
+| LY111 | [AD Moselle • Metz, table des naissances de 1903 à 1912, vue 208, lettres Moh](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/208) | 0 |
+| LY112 | [AD Moselle • Metz, table des naissances de 1903 à 1912, vue 209, suite de Mohr](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/209) | 0 |
+| LY113 | [AD Moselle • Metz, table des naissances de 1903 à 1912, vue 323, lettres Wei](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/323) | 0 |
+| LY114 | [AD Moselle • Metz, table des naissances de 1903 à 1912, vue 324, suite de Weiss](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/324) | 0 |
+| LY115 | [AD Moselle • Moyeuvre-Grande, table des naissances de 1903 à 1912, vue 260, Anna Leidinger, 22 juillet 1912, n° 183](https://www.archives57.com/ark:/23948/1225166.1899151/dao/0/260) | 0 |
+| LY116 | [AD Moselle • Moyeuvre-Grande, table des naissances de 1903 à 1912, vue 267, lettre M](https://www.archives57.com/ark:/23948/1225166.1899151/dao/0/267) | 0 |
+| LY117 | [AD Moselle • Vernéville, table des naissances de 1903 à 1912, vue 110](https://www.archives57.com/ark:/23948/1206668.1899819/dao/0/110) | 0 |
+| LY118 | [AD Moselle • Vernéville, table des naissances de 1903 à 1912, vue 111](https://www.archives57.com/ark:/23948/1206668.1899819/dao/0/111) | 0 |
+| LY119 | [AD Moselle • Bronvaux, table des naissances de 1903 à 1912, vue 39](https://www.archives57.com/ark:/23948/1160076.1898072/dao/0/39) | 0 |
+| LY120 | [AD Moselle • Norroy-le-Veneur, table des naissances de 1903 à 1912, vue 118](https://www.archives57.com/ark:/23948/1205519.1899208/dao/0/118) | 0 |
+| LY121 | [AD Moselle • Pierrevillers, table des naissances de 1903 à 1912, vue 114](https://www.archives57.com/ark:/23948/1207804.1899311/dao/0/114) | 0 |
+| LY122 | [AD Moselle • Rosselange, table des naissances de 1903 à 1912, vue 139](https://www.archives57.com/ark:/23948/1203854.1899456/dao/0/139) | 0 |
+| LY123 | [AD Moselle • Hagondange, table des naissances de 1903 à 1912, vue 50](https://www.archives57.com/ark:/23948/1204904.1898550/dao/0/50) | 0 |
+| LY124 | [AD Moselle • Talange, table des naissances de 1903 à 1912, vue 73](https://www.archives57.com/ark:/23948/1204134.1899708/dao/0/73) | 0 |
+| LY125 | [AD Moselle • Maizières-lès-Metz, table des naissances de 1903 à 1912, vue 158](https://www.archives57.com/ark:/23948/1205479.1898953/dao/0/158) | 0 |
+| LY126 | [AD Moselle • Amnéville, table des naissances de 1903 à 1912, vue 25](https://www.archives57.com/ark:/23948/1160280.1897808/dao/0/25) | 0 |
+| LY127 | [AD Moselle • Amnéville, table des naissances de 1903 à 1912, vue 26](https://www.archives57.com/ark:/23948/1160280.1897808/dao/0/26) | 0 |
+| LY128 | [AD Moselle • Amnéville, table des naissances de 1903 à 1912, vue 27](https://www.archives57.com/ark:/23948/1160280.1897808/dao/0/27) | 0 |
+| SAW11 | [Stadtarchiv Saarbrücken • AB 17, annuaire de 1907, p. 284, les Walter](https://scopearchiv.saarbruecken.de/Dateien/68/D340363.pdf#page=305) | 0 |
+| SAW12 | [Stadtarchiv Saarbrücken • AB 18, annuaire de 1908, p. 297, les Walter](https://scopearchiv.saarbruecken.de/Dateien/68/D340362.pdf#page=318) | 0 |
+| SAW13 | [Stadtarchiv Saarbrücken • AB 19, annuaire de 1909, les Walter](https://scopearchiv.saarbruecken.de/Dateien/68/D340364.pdf#page=360) | 0 |
+| SAW14 | [Stadtarchiv Saarbrücken • AB 19, annuaire de 1909, p. 539, Küfergasse 4](https://scopearchiv.saarbruecken.de/Dateien/68/D340364.pdf#page=562) | 0 |
+| SAW15 | [Stadtarchiv Saarbrücken • AB 20, annuaire de 1911, les Walter](https://scopearchiv.saarbruecken.de/Dateien/68/D340366.pdf#page=526) | 0 |
+| SAW16 | [Stadtarchiv Saarbrücken • AB 20, annuaire de 1911, p. 799, Schloßstraße 6](https://scopearchiv.saarbruecken.de/Dateien/68/D340366.pdf#page=840) | 0 |
+| SAW17 | [Stadtarchiv Saarbrücken • AB 21, annuaire de 1913, les Walter](https://scopearchiv.saarbruecken.de/Dateien/68/D340367.pdf#page=426) | 0 |
+| SAW18 | [Stadtarchiv Saarbrücken • mariages de 1871 à 1900, trois Georg Walter, p. 287](https://scopearchiv.saarbruecken.de/Dateien/69/D349908.pdf#page=287) | 0 |
+| SAW19 | [Stadtarchiv Saarbrücken • Brebach, naissances d’Emil Mohr en 1903 et 1907, p. 77](https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf#page=77) | 0 |
+| SAW20 | [Stadtarchiv Saarbrücken • Brebach, mariage d’Emil Mohr et de Maria Luise Pitz en 1929, p. 29](https://scopearchiv.saarbruecken.de/Dateien/69/D349904.pdf#page=29) | 0 |
+| SAW21 | [Stadtarchiv Saarbrücken • Brebach, décès d’Emil Mohr en 1989, p. 57](https://scopearchiv.saarbruecken.de/Dateien/69/D349902.pdf#page=57) | 0 |
+| SAW22 | [Stadtarchiv Saarbrücken • Fonds MK, fiches individuelles de domicile à partir de 1900](https://scopearchiv.saarbruecken.de/detail.aspx?ID=144890) | 0 |
+| LY129 | [Cercle généalogique de Briey • Livres des familles, localités et périodes](https://geneabriey.fr/patronymes/livresDesFamilles.php) | 0 |
+| LY130 | [Cercle généalogique de Briey • Répartition et périodes des mentions LEIDINGER](https://geneabriey.fr/comm/carto.php?rech=LEIDINGER) | 0 |
+| LY131 | [Cercle généalogique de Briey • Répartition et périodes des mentions LEDINGER](https://geneabriey.fr/comm/carto.php?rech=LEDINGER) | 0 |
+| LY132 | [Cercle généalogique de Briey • Répartition et périodes des mentions MOHR](https://geneabriey.fr/comm/carto.php?rech=MOHR) | 0 |
+| LY133 | [Groupement des cercles généalogiques de Meurthe-et-Moselle • Catalogue des tables et communes](https://www.genealogie54.fr/tables-a-lachat/) | 0 |
+| LY134 | [GCG 54 • Inventaire des relevés de naissance, N54263 à Homécourt, N54280 à Jœuf et N54028 à Auboué](https://www.genealogie54.fr/wp-content/uploads/sites/2249/2026/10/tables-de-meuthe-et-moselle-tarif.xlsx) | 0 |
+| LY135 | [Filae • Recherche des Leydinger en Meurthe-et-Moselle entre 1903 et 1912](https://www.filae.com/search?ln=Leydinger&sy=1903&ey=1912&yf=5&lon=6.1566&lat=48.65082&gid=2994111&fc=ADM2&di=2994111&ri=11071622&pn=Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=3) | 0 |
+| LY136 | [Filae • Recherche des enfants d’un Jean Leydinger entre 1903 et 1912](https://www.filae.com/search?ln=Leydinger&sy=1903&ey=1912&yf=5&ffn=Jean&fln=Leydinger) | 0 |
+| REC57 | [Archives départementales de la Moselle • Dénombrements et recensements de population, p. 3, doubles communaux](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/denombrements.pdf#page=4) | 0 |
+| HBL1 | [Laetitia Gigault • Les archives des Houillères du bassin de Lorraine, Généalogie Lorraine n° 157, septembre 2010, p. 3, exemple de la série 62 HBL](https://www.genealogie-lorraine.fr/file/revue/157%20Genealogie%20Lorraine.pdf#page=5) | 2 |
+| HBL2 | [Archives de la Moselle • Se servir des archives industrielles pour enrichir sa généalogie, dossiers du personnel des Houillères, p. 1](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/industries.pdf#page=2) | 2 |
+| HBL3 | [Département de la Moselle • Centre des archives industrielles et techniques de Saint-Avold, collections et accueil du public](https://moselle-culture.fr/site/centre-des-archives-industrielles-et-techniques/) | 1 |
+| RAH4 | [AD Moselle • Rahling, mariages de Nicolas Bach et Catherine Lang, puis Pierre Bach et Marguerite Lambert, avril 1722, à droite · 9 NUM /565ED1E1, vue 27](https://www.archives57.com/ark:/23948/1150041.1827399/dao/0/27) | 2 |
+| MIT8 | [AD Moselle • Mittersheim, baptême de Marguerite Fery, 11 octobre 1788, en haut à gauche · 9 NUM /473ED/GG2, vue 122](https://www.archives57.com/ark:/23948/1159422.1826257/dao/0/122) | 0 |
+| MIT9 | [AD Moselle • Mittersheim, décès de Jeanne Féré le 13 novembre 1808, en bas à droite, vue 623](https://www.archives57.com/ark:/23948/1445321.1826243/dao/0/623) | 0 |
+| MIT10 | [AD Moselle • Mittersheim, table des décès de 1808, Jeanne Féré, n° 11, vue 624](https://www.archives57.com/ark:/23948/1445321.1826243/dao/0/624) | 0 |
+| KUT6 | [Archives d’Alsace • Kuttolsheim, 3 E 252 /7, décès de Michel Hauswald, 14 janvier 1738, vue 77, deuxième acte à gauche](https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_77) | 1 |
+| KUT7 | [Archives d’Alsace • Kuttolsheim, 3 E 252 /7, sépulture de Catherine, épouse de Michel Hauswald, 5 mai 1722, vue 19 en bas à droite](https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_19) | 2 |
+| KUT8 | [Archives d’Alsace • Kuttolsheim, 3 E 252 /1, baptême d’Anne Marie Hauswald, 17 mai 1701, vue 35 à gauche](https://archives67.alsace.eu/ark:/78665/1988151/img:FRAD067_0098NUM25300020_35) | 2 |
+| KUT9 | [Archives d’Alsace • Kuttolsheim, 3 E 252 /5, mariage de Jean Prava et Anne Catherine Hauswald, 23 octobre 1706, vue 10 en haut à droite](https://archives67.alsace.eu/ark:/78665/1988155/img:FRAD067_0098NUM25300010_10) | 2 |
+| KUT10 | [Archives d’Alsace • Kuttolsheim, 3 E 252 /7, décès de Mathieu le 5 avril 1716, vue 14 à droite](https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_14) | 2 |
+| KUT11 | [Archives d’Alsace • Kuttolsheim, 3 E 252 /7, sépulture d’Anne Weber, avril 1711, vue 10, avant-dernier acte à gauche](https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_10) | 3 |
+| BCH8 | [Geneanet • Sylvain Schaming, Catherine Prefach et ses parents](https://gw.geneanet.org/sschaming?lang=en&n=prefach&p=catherine) | 3 |
+| BCH9 | [Geneanet • Sylvain Schaming, Mathieu Prefach](https://gw.geneanet.org/sschaming?lang=en&n=prefach&p=mathieu) | 2 |
+| BCH10 | [Geneanet • Sylvain Schaming, Anne Weber, épouse de Mathieu](https://gw.geneanet.org/sschaming?lang=en&n=weber&oc=14&p=anne) | 2 |
+| BCH11 | [Geneanet • Sylvain Schaming, Michel Hauswald, aubergiste](https://gw.geneanet.org/sschaming?lang=en&n=hauswald&p=michel) | 1 |
+| DU4 | [Diocèse d’Essen • Duisburg-Hamborn, St. Johann, RBO 193, Taufen 1884–1898, vue 406 sur 438, p. 403, n° 544, Wilhelm Breyer, 9 septembre 1897](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370) | 3 |
+| DU5 | [Matricula • Duisburg-Hamborn, St. Johann, notice de la paroisse et accès aux registres du diocèse d’Essen](https://data.matricula-online.eu/en/deutschland/essen/BE-HBStJ/) | 3 |
 
 ## Pistes annexes
 

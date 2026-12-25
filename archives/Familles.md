@@ -808,7 +808,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 404 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 406 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -930,11 +930,11 @@ Le relevé des Archives nationales donne à Guillaume une fille, Juliette, née 
 
 Sources · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true) · [BR2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) · [FI3](https://www.filae.com/search?ln=Breyer&ffn=Guillaume&fln=Breyer&mfn=Marie&mln=Kupper) · [BR16](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/196)
 
-### De Hamborn à Merlebach
+### Le baptême de Wilhelm à Hamborn
 
-Sur la rive droite du Rhin, Hamborn appartient aujourd’hui à Duisbourg. Le 22 août 1897, date de naissance de Guillaume, le quartier avait déjà son propre bureau d’état civil. Aux archives de Duisbourg, les registres et leurs index annuels constituent le fonds 315. Les pièces complémentaires sont classées dans le fonds 316. Il faut y chercher Guillaume sous les prénoms Guillaume et Wilhelm pour retrouver ses parents.
+Le registre de Saint-Jean à Hamborn, aujourd’hui un quartier de Duisbourg, a conservé le prénom allemand de Guillaume. Wilhelm est né le 22 août 1897. Le 9 septembre, il est baptisé sous le n° 544. Ses parents sont Christian Breyer, mineur de Holz près de Sarrebruck, et Josephine Sabine Trunzler. Ils habitent Fahrn. Dans le lecteur du diocèse d’Essen, saisis 406 dans le champ de page sur 438 et valide. Sur la page manuscrite 403, cherche l’avant-dernière ligne. Les Archives nationales françaises donnent le même jour et le même lieu de naissance pour Guillaume Breyer, mineur à Merlebach.
 
-Sources · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [DU1](https://www.archive.nrw.de/sites/default/files/media/files/zuordnung_stadtteile_standes%C3%A4mter_1.pdf#page=2) · [DU2](https://www.archive.nrw.de/en/node/12633) · [DU3](https://www.duisburg.de/vv/oe/dezernat-VI/41/4/stadtarchiv)
+Sources · [DU4](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370) · [DU5](https://data.matricula-online.eu/en/deutschland/essen/BE-HBStJ/) · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true) · [DU1](https://www.archive.nrw.de/sites/default/files/media/files/zuordnung_stadtteile_standes%C3%A4mter_1.pdf#page=2) · [DU2](https://www.archive.nrw.de/en/node/12633) · [DU3](https://www.duisburg.de/vv/oe/dezernat-VI/41/4/stadtarchiv)
 
 ### Nicolas Pfeiffer, né le 25 et déclaré le 26
 
@@ -974,9 +974,9 @@ Sources · [VA4](https://www.archives57.com/ark:/23948/1440722.1825800/dao/0/772
 
 ### Chrétien Breyer et Joséphine Sabine Trunzler
 
-Deux recherches dans les mariages de 1920 désignent ce couple comme parents probables de Guillaume, époux de Marie Kupper. À Falck en 1903, l’acte de naissance de Karl Johann, leur fils, indique que Christian est mineur et que le nom de jeune fille de Joséphine Sabine est Trunzler. En 1907, on retrouve les deux parents aux Pays-Bas sous les noms de Breijer et Trunzler.
+À Hamborn en 1897, le registre du baptême de Guillaume donne les noms de ses deux parents. Les relevés du mariage de 1920 à Merlebach retrouvent le même couple. À Falck en 1903, l’acte de naissance de Karl Johann, leur fils, indique que Christian est mineur et que le nom de jeune fille de Joséphine Sabine est Trunzler. En 1907, on retrouve les deux parents aux Pays-Bas sous les noms de Breijer et Trunzler.
 
-Sources · [FI21](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&ffn=Chr%C3%A9tien&fln=Breyer&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI22](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&pfn=Marie&pln=Kupper&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI23](https://www.filae.com/search?ln=Trunzler&fn=Jos%C3%A9phine+Sabine&pln=Breyer&pfn=Chr%C3%A9tien&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [BR29](https://www.archives57.com/ark:/23948/1487315.1822196/dao/0/107) · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine)
+Sources · [DU4](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370) · [FI21](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&ffn=Chr%C3%A9tien&fln=Breyer&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI22](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&pfn=Marie&pln=Kupper&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI23](https://www.filae.com/search?ln=Trunzler&fn=Jos%C3%A9phine+Sabine&pln=Breyer&pfn=Chr%C3%A9tien&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [BR29](https://www.archives57.com/ark:/23948/1487315.1822196/dao/0/107) · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine)
 
 ### Les enfants de Christian et Joséphine
 
@@ -1236,6 +1236,30 @@ Sources · [RAH1](https://www.archives57.com/ark:/23948/1150041.1827399/dao/0/86
 
 Sources · [THA6](https://archives67.alsace.eu/ark:/78665/2105467/img:FRAD067_0098NUM48801070_5) · [NIE3](https://www.archives57.com/ark:/23948/1350340.1826671/dao/0/67) · [NIE2](https://www.archives57.com/ark:/23948/1350657.1826675/dao/0/34) · [THA4](https://archives67.alsace.eu/ark:/78665/2105462/img:FRAD067_0098NUM48800860_4) · [THA5](https://archives67.alsace.eu/ark:/78665/2105462/img:FRAD067_0098NUM48800860_5) · [THA3](https://archives67.alsace.eu/ark:/78665/2105606/img:FRAD067_0098NUM48801630_4) · [THA1](https://archives67.alsace.eu/ark:/78665/2105597/img:FRAD067_0098NUM48801180_5) · [NIE1](https://www.archives57.com/ark:/23948/1350340.1826671/dao/0/54)
 
+### Deux fois la signature du père
+
+Sur la même page du registre de Rahling en avril 1722, Nicolas Bach épouse Catherine Lang et Pierre Bach épouse Marguerite Lambert. Dans les deux actes, leurs parents sont Jean Hugo Bach et Jeanne. Le père ajoute à sa signature les mots allemands als Vatter, en qualité de père. Trois ans plus tard, son écriture se retrouve au mariage de Christophe à Kuttolsheim. Le prénom de Jeanne est désormais attesté, mais il manque encore son nom de naissance et la preuve qu’elle est aussi la mère de Christophe.
+
+Sources · [RAH4](https://www.archives57.com/ark:/23948/1150041.1827399/dao/0/27) · [KUT3](https://archives67.alsace.eu/ark:/78665/1988155/img:FRAD067_0098NUM25300010_30) · [RAH1](https://www.archives57.com/ark:/23948/1150041.1827399/dao/0/86) · [RAH2](https://www.archives57.com/ark:/23948/1150041.1827399/dao/0/87) · [BCH2](https://gw.geneanet.org/anniedupere1?lang=en&n=bach&oc=1&p=christophe) · [BCH4](https://gw.geneanet.org/anniedupere1?lang=en&n=bach&p=jean+hugo)
+
+### Une correction au baptême de Marguerite
+
+Le 11 octobre 1788 à Mittersheim, à deux heures de l’après-midi, Jeanne Fery donne naissance à Marguerite. Le vicaire inscrit le baptême le jour même et signale avoir barré deux fois le prénom Jeanne. Il donne trois générations sur une ligne, depuis Gabriel Fery, journalier, et Suzanne Berg jusqu’à leur petite-fille. La mère meurt à cinq heures du soir le 13 novembre 1808. Le lendemain, date reprise au mariage de Marguerite avec le tisserand Joseph Reb, est le jour de la déclaration.
+
+Sources · [MIT8](https://www.archives57.com/ark:/23948/1159422.1826257/dao/0/122) · [MIT9](https://www.archives57.com/ark:/23948/1445321.1826243/dao/0/623) · [MIT10](https://www.archives57.com/ark:/23948/1445321.1826243/dao/0/624) · [THA6](https://archives67.alsace.eu/ark:/78665/2105467/img:FRAD067_0098NUM48801070_5)
+
+### Le nom de la mère de Catherine
+
+Le 17 mai 1701, le baptême d’Anne Marie Hauswald donne pour parents Michel et Catherine. En mai 1722, à l’inhumation de la femme de Michel, son frère Jean est présent. Son nom se lit comme Brava. En 1706, le mariage de Jean Prava nomme son père Mathieu. Ces rapprochements donnent une piste pour retrouver la naissance de Catherine Hauswald, épouse de Christophe Bach. Son père Michel est connu par les noces de 1725. À la sépulture de Michel en janvier 1738, on retrouve la signature de Christophe.
+
+Sources · [KUT8](https://archives67.alsace.eu/ark:/78665/1988151/img:FRAD067_0098NUM25300020_35) · [KUT7](https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_19) · [KUT9](https://archives67.alsace.eu/ark:/78665/1988155/img:FRAD067_0098NUM25300010_10) · [KUT3](https://archives67.alsace.eu/ark:/78665/1988155/img:FRAD067_0098NUM25300010_30) · [KUT6](https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_77) · [BCH11](https://gw.geneanet.org/sschaming?lang=en&n=hauswald&p=michel)
+
+### Mathieu et Anne à Kuttolsheim
+
+En avril 1711, Anne Weber, épouse de Mathieu Pravach, meurt à 64 ans. Au bas de la page, deux hommes signent, Mathieu et Hans Brava. Cinq ans plus tard, le 5 avril 1716, Mathieu meurt à son tour. Sylvain Schaming réunit les variantes sous le nom Prefach et propose ce couple comme parents de Catherine. Les sépultures établissent l’existence du couple. Le lien avec la mère de Catherine Hauswald reste une piste.
+
+Sources · [KUT11](https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_10) · [KUT10](https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_14) · [KUT7](https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_19) · [KUT9](https://archives67.alsace.eu/ark:/78665/1988155/img:FRAD067_0098NUM25300010_10) · [BCH8](https://gw.geneanet.org/sschaming?lang=en&n=prefach&p=catherine) · [BCH9](https://gw.geneanet.org/sschaming?lang=en&n=prefach&p=mathieu) · [BCH10](https://gw.geneanet.org/sschaming?lang=en&n=weber&oc=14&p=anne)
+
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
 Ses parents sont Émile Pierre Leydinger et Rose Walter. Les mariages de Freyming et de Merlebach donnent une piste pour chacun de ses quatre grands-parents.
@@ -1256,9 +1280,9 @@ Sources · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295
 
 ### Johann Leydinger, né en 1904
 
-Pourquoi examiner cette famille ? Un Johann Leydinger est né le 9 août 1904 à Sainte-Marie-aux-Chênes et mort le 24 juillet 1962 à Freyming. Son acte de naissance n° 52, déclaré le 10 août, porte aussi un mariage à Schœneck en septembre 1927. C’est un autre homme que le mari de Rose. Si Jean et Marguerite sont bien les parents d’Émile, les deux hommes sont frères.
+Pourquoi examiner cette famille ? Un Johann Leydinger est né le 9 août 1904 à Sainte-Marie-aux-Chênes et mort le 24 juillet 1962 à Freyming. Son acte de naissance n° 32, dressé le 10 août, porte aussi un mariage à Schœneck en septembre 1927. C’est un autre homme que le mari de Rose. Si Jean et Marguerite sont bien les parents d’Émile, les deux hommes sont frères.
 
-Sources · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [GNF](https://github.com/nclsppr/racines/blob/main/archives/fonds/Fiches-Geneanet.csv)
+Sources · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [LY106](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/163) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [GNF](https://github.com/nclsppr/racines/blob/main/archives/fonds/Fiches-Geneanet.csv)
 
 ### Johann Leydinger et Margareta Mohr
 
@@ -1595,6 +1619,42 @@ Sources · [LY87](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/43
 À Sainte-Marie-aux-Chênes, la table porte quatre naissances sous le nom de Leydinger. Johann le 9 août 1904, Karl Jakob le 19 février 1906, Anna le 23 mars 1910 et Ludwig le 28 octobre 1911. Le fichier des décès donne à Charles Jacques une autre date de naissance, le 6 décembre 1906. C’est aussi un 6 décembre qu’il meurt en 1999. En attendant l’acte n° 5, la fiche retient la date du registre local. Entre février 1906 et la naissance de Franz Adam à Roncourt en août 1908, deux ans et demi s’écoulent. L’année 1907 mérite donc une attention particulière dans les recherches sur Émile. Cet intervalle ne prouve ni sa date de naissance ni sa filiation.
 
 Sources · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY105](https://www.acte-deces.fr/acte-de-deces-creutzwald-1999) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY24](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/83) · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) · [FI19](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
+
+### Une Anne à Freyming, une autre à Moyeuvre
+
+La table de Sainte-Marie-aux-Chênes porte Anna Leydinger, née le 23 mars 1910. Quand on recherche un mariage en 1927 avec Jean Leydinger et Marguerite Mohr pour parents, l’index retrouve une Anne née en 1910 et la situe à Freyming-Merlebach. À Freyming, le 21 septembre 1927, la table inscrit Anne au n° 62, onze mois avant le mariage d’Émile et Rose. À Moyeuvre-Grande, une autre Anna Leidinger est née le 22 juillet 1912. La date de naissance permet de distinguer les deux femmes.
+
+Sources · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [FI34](https://www.filae.com/search?ln=Leydinger&fn=Anne&sy=1927&ey=1927&yf=5&mfn=Marguerite&mln=Mohr&ffn=Jean&fln=Leydinger&tab=0) · [FI35](https://www.filae.com/search?ln=Leydinger&sy=1904&ey=1957&yf=5&mfn=Marguerite&mln=Mohr&ffn=Jean&fln=Leydinger&tab=0) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY115](https://www.archives57.com/ark:/23948/1225166.1899151/dao/0/260)
+
+### Que dit l’acte de Johann ?
+
+Le 10 août 1904, à Sainte-Marie-aux-Chênes, Johann Leydinger fait inscrire son fils Johann, né la veille. Les deux actes de la page précédente portent les numéros 30 et 31. Le numéro 32 de la naissance correspond à celui de la table. Dans la recherche nationale par le nom du père, une fiche de 1904 porte le prénom Jeanne. Elle peut venir d’une lecture différente de Johann. Le mariage avec Sophie Porta, noté en marge, permet de suivre le garçon. Le résultat Jeanne ne sert donc pas à créer un enfant supplémentaire.
+
+Sources · [LY106](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/163) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [FI35](https://www.filae.com/search?ln=Leydinger&sy=1904&ey=1957&yf=5&mfn=Marguerite&mln=Mohr&ffn=Jean&fln=Leydinger&tab=0) · [LY136](https://www.filae.com/search?ln=Leydinger&sy=1903&ey=1912&yf=5&ffn=Jean&fln=Leydinger)
+
+### De Roncourt à Metz
+
+Entre les naissances de Karl Jakob en 1906 et de Franz Adam en 1908, une naissance d’Émile en 1907 serait possible. Ce créneau est une hypothèse. Les douze naissances de 1907 à Roncourt ne donnent pas son nom. À Metz, les tables de la ville pour 1903 à 1912 ont été consultées aux graphies Leidinger et Leydinger, ainsi qu’aux noms Mohr, Weis et Weiss, sans qu’un Émile Pierre ait pu être identifié. Ce contrôle ne couvre pas les communes périphériques.
+
+Sources · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY107](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/49) · [LY108](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/50) · [LY109](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/178) · [LY110](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/182) · [LY111](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/208) · [LY112](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/209) · [LY113](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/323) · [LY114](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/324)
+
+### Les autres communes du bassin minier
+
+La recherche a suivi les villages autour de Sainte-Marie-aux-Chênes, puis la vallée de l’Orne. Pour 1903 à 1912, les tables consultées à Vernéville, Bronvaux, Norroy-le-Veneur, Pierrevillers, Rosselange, Hagondange, Talange, Maizières-lès-Metz et Amnéville ne donnent pas de naissance identifiée à celle d’Émile. À Moyeuvre-Grande, la mention Leidinger de 1912 concerne Anna. Les liens permettent de reprendre les recherches si une nouvelle graphie du nom apparaît.
+
+Sources · [LY115](https://www.archives57.com/ark:/23948/1225166.1899151/dao/0/260) · [LY116](https://www.archives57.com/ark:/23948/1225166.1899151/dao/0/267) · [LY117](https://www.archives57.com/ark:/23948/1206668.1899819/dao/0/110) · [LY118](https://www.archives57.com/ark:/23948/1206668.1899819/dao/0/111) · [LY119](https://www.archives57.com/ark:/23948/1160076.1898072/dao/0/39) · [LY120](https://www.archives57.com/ark:/23948/1205519.1899208/dao/0/118) · [LY121](https://www.archives57.com/ark:/23948/1207804.1899311/dao/0/114) · [LY122](https://www.archives57.com/ark:/23948/1203854.1899456/dao/0/139) · [LY123](https://www.archives57.com/ark:/23948/1204904.1898550/dao/0/50) · [LY124](https://www.archives57.com/ark:/23948/1204134.1899708/dao/0/73) · [LY125](https://www.archives57.com/ark:/23948/1205479.1898953/dao/0/158) · [LY126](https://www.archives57.com/ark:/23948/1160280.1897808/dao/0/25) · [LY127](https://www.archives57.com/ark:/23948/1160280.1897808/dao/0/26) · [LY128](https://www.archives57.com/ark:/23948/1160280.1897808/dao/0/27)
+
+### À la limite du département
+
+Le bassin des mines de fer s’étend aussi en Meurthe-et-Moselle. Les noms Ledinger à Briey et Leidinger à Puxieux apparaissent dans le répertoire du cercle de Briey. Ces mentions ne suffisent pas à les rattacher à Jean et Marguerite. Pour les naissances, le catalogue du groupement départemental donne des relevés jusqu’en 1911 à Homécourt, en 1906 à Auboué et en 1902 à Jœuf. Une recherche de 1907 doit tenir compte de ces limites. Aucun Émile Pierre n’a été identifié dans les résultats accessibles.
+
+Sources · [LY129](https://geneabriey.fr/patronymes/livresDesFamilles.php) · [LY130](https://geneabriey.fr/comm/carto.php?rech=LEIDINGER) · [LY131](https://geneabriey.fr/comm/carto.php?rech=LEDINGER) · [LY132](https://geneabriey.fr/comm/carto.php?rech=MOHR) · [LY133](https://www.genealogie54.fr/tables-a-lachat/) · [LY134](https://www.genealogie54.fr/wp-content/uploads/sites/2249/2026/10/tables-de-meuthe-et-moselle-tarif.xlsx) · [LY135](https://www.filae.com/search?ln=Leydinger&sy=1903&ey=1912&yf=5&lon=6.1566&lat=48.65082&gid=2994111&fc=ADM2&di=2994111&ri=11071622&pn=Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=3)
+
+### Les deux Emil Mohr de Brebach
+
+À Brebach, en Sarre, deux naissances au nom d’Emil Mohr figurent à la même page, n° 57 en 1903 et n° 583 en 1907. L’index ne donne pas de second prénom. Un Emil Mohr y épouse Maria Luise Pitz en 1929, et un décès du même nom est inscrit en 1989. Rien ne permet d’attribuer l’une de ces mentions à l’époux de Rose Walter. Ces pistes restent en dehors de l’arbre.
+
+Sources · [SAW19](https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf#page=77) · [SAW20](https://scopearchiv.saarbruecken.de/Dateien/69/D349904.pdf#page=29) · [SAW21](https://scopearchiv.saarbruecken.de/Dateien/69/D349902.pdf#page=57) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -2168,15 +2228,15 @@ Sources · [OBR1](https://archives67.alsace.eu/ark:/78665/2032005/img:FRAD067_00
 
 ## [Les Breyer, de la Sarre au Limbourg](https://racines.pieper.fr/#sarre)
 
-À Falck, le mineur Christian Breyer signe la naissance de Karl Johann. À Heerlen, le nom de famille devient Breijer. À Merlebach, le mariage de Guillaume met sur la piste de ses parents.
+En 1897, le baptême de Guillaume à Hamborn nomme ses deux parents. Six ans plus tard, son père signe à Falck. En 1907, à Heerlen, le nom devient Breijer.
 
-**Parenté à vérifier.** Deux liens restent à vérifier. Guillaume Breyer et Marie Kupper sont les parents probables d’Yvette. Les relevés du mariage de Guillaume désignent Chrétien Breyer et Joséphine Sabine Trunzler. Les actes de leurs autres enfants confirment l’existence du couple.
+**Parenté à vérifier.** Guillaume Breyer et Marie Kupper sont les parents probables d’Yvette. La filiation de Guillaume avec Christian Breyer et Josephine Sabine Trunzler est établie par le baptême de 1897. Le lien avec Yvette reste à vérifier.
 
 ### Les parents de Guillaume Breyer
 
-À Merlebach, le 2 juin 1920, Guillaume Breyer épouse Marie Kupper. Dans les relevés associatifs de Filae, une recherche avec Chrétien Breyer comme père et Joséphine Sabine Trunzler comme mère retrouve un seul Guillaume pour cette année, né en 1897. En conservant la mère et en ajoutant Marie Kupper comme épouse, on retrouve le même résultat. La date de naissance de Guillaume à Hamborn, le 22 août 1897, vient des Archives nationales. Il reste à comparer les noms des parents au mariage n° 39.
+À Merlebach, le 2 juin 1920, Guillaume Breyer épouse Marie Kupper. Dans les relevés associatifs de Filae, une recherche avec Chrétien Breyer comme père et Joséphine Sabine Trunzler comme mère retrouve un seul Guillaume pour cette année, né en 1897. En conservant la mère et en ajoutant Marie Kupper comme épouse, on retrouve le même résultat. La date de naissance conservée aux Archives nationales, le 22 août 1897 à Hamborn, figure aussi dans le registre du baptême. La ligne n° 544 y donne en toutes lettres les noms du père et de la mère.
 
-Sources · [FI21](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&ffn=Chr%C3%A9tien&fln=Breyer&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI22](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&pfn=Marie&pln=Kupper&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI23](https://www.filae.com/search?ln=Trunzler&fn=Jos%C3%A9phine+Sabine&pln=Breyer&pfn=Chr%C3%A9tien&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [BR5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true)
+Sources · [DU4](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370) · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [FI21](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&ffn=Chr%C3%A9tien&fln=Breyer&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI22](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&pfn=Marie&pln=Kupper&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI23](https://www.filae.com/search?ln=Trunzler&fn=Jos%C3%A9phine+Sabine&pln=Breyer&pfn=Chr%C3%A9tien&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [BR5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true)
 
 ### Un mineur à Falck
 
@@ -2352,6 +2412,18 @@ Sources · [BR43](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/29
 
 Sources · [BR37](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/118) · [BR38](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/150) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [FI24](https://www.filae.com/search?ln=Breyer&ffn=Christian&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) · [FI25](https://www.filae.com/search?ln=Breyer&ffn=Chr%C3%A9tien&fln=Breyer&sy=1880&ey=1950&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2)
 
+### Page 403, avant-dernière ligne
+
+Dans le registre des baptêmes de Saint-Jean de Hamborn, à la date du 9 septembre 1897, le n° 544 concerne Wilhelm, né le 22 août. Son père Christian Breyer vient de Holz près de Sarrebruck. La colonne du métier porte le mot allemand Bergmann. La mère s’appelle Josephine Sabine Trunzler et vient de Wadgassen, près de Sarrelouis. La dernière lettre de son deuxième prénom peut également se lire comme un a. La famille habite à Fahrn. Pour suivre la ligne sur le registre, ouvre RBO 193 dans le portail d’Essen et remplace le numéro de la vue par 406 sur 438. Le chiffre inscrit à la main au haut de la page est 403.
+
+Sources · [DU4](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370) · [DU5](https://data.matricula-online.eu/en/deutschland/essen/BE-HBStJ/) · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true)
+
+### Une fiche de mineur peut-elle donner le nom d’Yvette ?
+
+Les archives de Saint-Avold comprennent des dossiers du personnel des anciennes compagnies minières. Les fiches peuvent indiquer les parents du salarié, son conjoint, ses enfants, ses postes, ses logements et parfois conserver un portrait. Celle que reproduit l’archiviste Laetitia Gigault est un exemple de la série 62 HBL. Il reste à vérifier si un dossier existe pour le mineur Guillaume Breyer. La mention de sa fille Juliette dans la naturalisation de janvier 1927 fournit un repère. Pour retrouver aussi Yvette dans ce foyer, il faudrait une pièce mise à jour après le 30 janvier 1928.
+
+Sources · [HBL1](https://www.genealogie-lorraine.fr/file/revue/157%20Genealogie%20Lorraine.pdf#page=5) · [HBL2](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/industries.pdf#page=2) · [HBL3](https://moselle-culture.fr/site/centre-des-archives-industrielles-et-techniques/) · [AN1](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d) · [AN5](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/consultationIR.action?irId=FRAN_IR_057667&udId=c1cqudcmuptu--uzb1ukhwzly6&details=true) · [BR2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257)
+
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
 Une noce rassemble sept frères et sœurs. Deux générations plus tard, la famille compte un peintre qui signe Trévisse.
@@ -2507,6 +2579,30 @@ Sources · [SAW1](https://scopearchiv.saarbruecken.de/Dateien/69/D349907.pdf#pag
 L’index des évacués donne des noms, sans année de naissance. En 1939, un Georges Walter né le 1ᵉʳ février 1915 à Merlebach avait 24 ans. Il est mort à Wœrth en 1989. Trop jeune pour être le père de Rose, il pourrait être l’homme accueilli à Joussé. Une Odile Walter née à Merlebach le 31 mai 1924 avait alors quinze ans. Elle meurt à Stiring-Wendel en 2006. Alfred Georges Walter, né à Merlebach le 26 mai 1921, porte le troisième prénom de la liste. Les trois évacués ont donc chacun un homonyme né dans la commune entre 1915 et 1924. Leurs actes de décès et les fiches du carton 22 W 49 diraient s’ils sont frères et sœur. Aucun lien de parenté n’est encore établi entre eux.
 
 Sources · [EV24](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=484) · [EV23](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=483) · [EV22](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=292) · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [LY85](https://deces.matchid.io/id/gloHB33lG0vM) · [LY86](https://deces.matchid.io/id/rLliM3dgoOHL) · [LY70](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/549)
+
+### Trois Georg Walter dans les mariages
+
+Pour savoir si les parents possibles de Rose s’étaient mariés à Sarrebruck, il fallait aussi lire les tables antérieures à 1901. Trois époux prénommés Georg apparaissent à la lettre W. Leurs épouses sont Elisabeth Schwarz en 1885, Karoline Dorothea Burgemeister en 1889 et Josefine Foßen en 1894. Aucune ne porte le prénom Anne ni le nom Bruder. Il reste à chercher la commune exacte de naissance de Rose dans le mariage de Freyming.
+
+Sources · [SAW18](https://scopearchiv.saarbruecken.de/Dateien/69/D349908.pdf#page=287) · [SAW1](https://scopearchiv.saarbruecken.de/Dateien/69/D349907.pdf#page=392) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [FI16](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2)
+
+### Au 4 de la Küfergasse
+
+À Sarrebruck, un Georg Walter est inscrit comme manœuvre en 1907 au 4 de la Küfergasse. En 1908, année indiquée pour la naissance de Rose, l’annuaire nomme à cette adresse l’épouse de Georg, sans son prénom. En 1909, l’épouse et un peintre nommé Ludwig Walter figurent au deuxième étage. Un autre habitant de la ville, Georg Philipp Walter, est journalier et habite au 8 de l’Arnulfstraße. Il faut distinguer ces deux hommes. Rien ne relie encore l’un d’eux à Rose.
+
+Sources · [SAW11](https://scopearchiv.saarbruecken.de/Dateien/68/D340363.pdf#page=305) · [SAW12](https://scopearchiv.saarbruecken.de/Dateien/68/D340362.pdf#page=318) · [SAW13](https://scopearchiv.saarbruecken.de/Dateien/68/D340364.pdf#page=360) · [SAW14](https://scopearchiv.saarbruecken.de/Dateien/68/D340364.pdf#page=562) · [FI14](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5)
+
+### Deux métiers à la même adresse
+
+En 1911, on retrouve à Sarrebruck les prénoms Georg et Ludwig Walter et les mêmes métiers, manœuvre et peintre, cette fois au deuxième étage du 6 de la Schloßstraße. Un autre peintre, Karl, est également inscrit. Deux ans plus tard, Ludwig y figure encore. L’absence de Georg à cette adresse en 1913 ne permet de conclure ni à un départ pour Merlebach ni à un lien de parenté. Les fiches de domicile du fonds MK permettraient de comparer les dates de naissance et la composition des foyers.
+
+Sources · [SAW15](https://scopearchiv.saarbruecken.de/Dateien/68/D340366.pdf#page=526) · [SAW16](https://scopearchiv.saarbruecken.de/Dateien/68/D340366.pdf#page=840) · [SAW17](https://scopearchiv.saarbruecken.de/Dateien/68/D340367.pdf#page=426) · [SAW22](https://scopearchiv.saarbruecken.de/detail.aspx?ID=144890)
+
+### Comment retrouver tout le foyer ?
+
+Une liste d’habitants réunissant Rose, Sophie, Anne Marie et leurs parents serait particulièrement utile. Le guide des archives de la Moselle signale que les recensements de l’entre-deux-guerres ont disparu de la série M. Des doubles communaux peuvent subsister, à vérifier pour Merlebach. Pour les années de guerre, les dossiers de 1916 et 1917 portent les cotes 3 AL 403 à 405. Leur couverture est incomplète.
+
+Sources · [EV3](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/denombrements.pdf#page=2) · [REC57](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/denombrements.pdf#page=4) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 

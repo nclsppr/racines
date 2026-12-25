@@ -490,6 +490,7 @@
 1 BIRT
 2 DATE 22 AUG 1897
 2 PLAC Hamborn, Allemagne
+2 SOUR @SDU4@
 2 SOUR @SAN1@
 2 SOUR @SAN5@
 2 SOUR @SGNF@
@@ -497,6 +498,11 @@
 1 DEAT
 2 DATE 1940
 2 SOUR @SMH8@
+1 BAPM
+2 DATE 9 SEP 1897
+2 PLAC Hamborn, Allemagne
+2 SOUR @SDU4@
+2 NOTE RBO 193, p. 403, n° 544. Wilhelm, fils de Christian Breyer et de Josephine Sabine Trunzler. Domicile des parents à Fahrn.
 1 OCCU Mineur
 2 DATE 5 JAN 1927
 2 PLAC Merlebach
@@ -510,13 +516,18 @@
 2 NOTE Décret BB/34/458, document 11. Dossier 15270 X 26, BB/11/9444.
 1 FAMS @F920001@
 1 FAMC @F10@
-2 STAT challenged
 1 FAMS @F5@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Né à Hamborn, en Allemagne, le 22 août 1897. Le décret de naturalisation du 5 janvier 1927 le donne mineur à Merlebach et nomme sa fille Juliette, née le 9 novembre 1924. Le dossier 15270 X 26 est aussi celui de Marie Kupper. Une f
-2 CONC iche de MyHeritage avance 1940 pour sa mort. Le lieu et la date restent à vérifier. Guillaume Breyer et Marie Kupper sont proposés comme parents. Dans l’index de MyHeritage, les recherches au nom de chacun renvoient à un enfant n
-2 CONC é en 1928 et décédé en 1997. Le fichier national des décès de 1997 ne contient qu’une entrée Breyer, Marguerite Yvette. Les noms sont partiellement masqués dans l’index. Vérifier la filiation sur un acte intégral. Au mariag
-2 CONC e de 1920, les filtres de l’index désignent Chrétien Breyer et Joséphine Sabine Trunzler comme parents probables. Le texte du mariage n° 39 reste à vérifier.
+1 NOTE Wilhelm naît le 22 août 1897 et reçoit le baptême le 9 septembre à Saint-Jean de Hamborn. L’inscription n° 544 le dit fils de Christian Breyer, mineur originaire de Holz près de Sarrebruck, et de Josephine Sabine Trunzler. Ses p
+2 CONC arents habitent Fahrn. Les Archives nationales donnent la même date et le même lieu de naissance à Guillaume, mineur à Merlebach, naturalisé le 5 janvier 1927. Son dossier 15270 X 26 est aussi celui de Marie Kupper. Le décret nomm
+2 CONC e sa fille Juliette, née le 9 novembre 1924. Le lien avec Yvette, née en 1928, reste à confirmer par un acte. Le décès de Guillaume en 1940 est une indication de MyHeritage à vérifier.
+1 SOUR @SDU4@
+1 SOUR @SDU5@
+1 SOUR @SAN1@
+1 SOUR @SAN5@
+1 SOUR @SHBL1@
+1 SOUR @SHBL2@
+1 SOUR @SHBL3@
 1 SOUR @SBR29@
 1 SOUR @SBR28@
 1 SOUR @SFI24@
@@ -530,8 +541,6 @@
 1 SOUR @SLB2@
 1 SOUR @SNL1@
 1 SOUR @SMH13@
-1 SOUR @SAN1@
-1 SOUR @SAN5@
 1 SOUR @SAN3@
 1 SOUR @SAN6@
 1 SOUR @SBR2@
@@ -939,6 +948,10 @@
 2 SOUR @SSB3@
 2 SOUR @SLB1@
 1 OCCU Mineur
+2 DATE 9 SEP 1897
+2 PLAC Fahrn, Allemagne
+2 SOUR @SDU4@
+1 OCCU Mineur
 2 DATE 19 JUN 1903
 2 PLAC Falck
 2 SOUR @SBR29@
@@ -947,8 +960,12 @@
 1 FAMS @F10@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le couple figure dans la notice n° 4596 du livre des familles de Wadgassen citée par Grathwohl. Christian est aussi appelé Chrétien. À Heerlen en 1907, son nom est écrit Breijer. Vérifier son décès à Freyming et la filiation d
-2 CONC e Guillaume en 1920.
+1 NOTE Le baptême de Wilhelm à Hamborn le présente comme mineur originaire de Holz près de Sarrebruck. La famille habite alors Fahrn. En 1903, Christian signe la naissance de son fils Karl Johann à Falck. Le registre le donne encore mineur
+2 CONC . À Heerlen en 1907, son nom est écrit Breijer. Son décès reste à distinguer de ceux des homonymes de Freyming.
+1 SOUR @SDU4@
+1 SOUR @SDU5@
+1 SOUR @SHBL1@
+1 SOUR @SHBL2@
 1 SOUR @SBR37@
 1 SOUR @SBR38@
 1 SOUR @SFI27@
@@ -1002,7 +1019,10 @@
 1 FAMS @F10@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le nom est écrit Trunzler dans les relevés de Moselle et du Limbourg, Truntzler dans plusieurs recueils allemands. Le lieu de décès est donné comme Emmersweiler chez Jacobs et Emweiler chez Grathwohl. Il reste à identifier.
+1 NOTE Le baptême de Wilhelm à Hamborn nomme sa mère Josephine Sabine Trunzler et la dit originaire de Wadgassen, dans le secteur de Sarrelouis. Le second prénom peut aussi se lire Sabina. C’est aussi la graphie des relevés de Moselle e
+2 CONC t du Limbourg. Des recueils allemands écrivent Truntzler. Le lieu de décès est donné comme Emmersweiler chez Jacobs et Emweiler chez Grathwohl. Il reste à identifier.
+1 SOUR @SDU4@
+1 SOUR @SDU5@
 1 SOUR @SFI27@
 1 SOUR @SFI29@
 1 SOUR @SFI31@
@@ -1133,6 +1153,8 @@
 1 NOTE Père probable d’Émile. Son père déclare la naissance de Johann à sept heures du matin et signe Leidinger. Au mariage de 1904, Jean signe avec un y. Son matricule 538 le décrit blond aux yeux bleus, mesurant 1,67 m. Un fils Johan
 2 CONC n naît en août 1904. Au mariage il habite déjà Sainte-Marie-aux-Chênes, comme Margareta. Le 20 juin se lit en marge de la naissance de Johann. Le relevé de Mickael Vogt donne l’année 1957 et situe la mort dans l’actuelle Freym
 2 CONC ing-Merlebach. Pour retrouver son employeur, on peut chercher les deux orthographes dans les registres de paie des mines de fer et les registres de secours. Les inventaires ne le citent pas personnellement.
+1 SOUR @SLY25@
+1 SOUR @SLY106@
 1 SOUR @SFI34@
 1 SOUR @SFI35@
 1 SOUR @SLY23@
@@ -1144,7 +1166,6 @@
 1 SOUR @SMV20@
 1 SOUR @SLY84@
 1 SOUR @SLY24@
-1 SOUR @SLY25@
 1 SOUR @SFI18@
 1 SOUR @SFI19@
 1 SOUR @SFI20@
@@ -1176,6 +1197,8 @@
 1 NOTE Mère probable d’Émile. Domestique à Sainte-Marie-aux-Chênes, elle signe « Margareta Leydinger geb. Mohr » en janvier 1904. Ses parents sont à Pflugscheid. Le couple déclare son fils Johann en août. Les mots allemands « neun u
 2 CONC nd zwanzig » dans le mariage indiquent le 29 septembre et diffèrent du 21 proposé par Mickael Vogt. En 1949, le Journal officiel mentionne à Freyming Marguerite Mohr sous le nom de Leidinger, avec sept enfants, parmi les médaillée
 2 CONC s de bronze. Le fonds 1675 W des Archives de la Moselle couvre cette année. La présence d’un dossier à son nom reste à vérifier.
+1 SOUR @SLY25@
+1 SOUR @SLY106@
 1 SOUR @SFI34@
 1 SOUR @SFI35@
 1 SOUR @SMO7@
@@ -1194,7 +1217,6 @@
 1 SOUR @SMO3@
 1 SOUR @SMO2@
 1 SOUR @SLY24@
-1 SOUR @SLY25@
 1 SOUR @SFI19@
 1 SOUR @SFI18@
 1 SOUR @SFI20@
@@ -15891,8 +15913,9 @@
 1 FAMS @F1508@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le 3 juillet 1725, ce bourgeois de Rahling signe Hanß Hugo Bach au mariage de Christophe à Kuttolsheim. À Rahling, Jean Hugo Bach est inhumé le 25 mars 1739, au lendemain de sa mort, à l’âge déclaré de 92 ans. Son épouse Jeann
-2 CONC e Neu et son père Walter sont proposés par la famille Dupéré-Lang.
+1 NOTE En avril 1722, Jean Hugo Bach signe les mariages de ses fils Nicolas et Pierre à Rahling. Son épouse se prénomme Jeanne. La même signature se retrouve à Kuttolsheim au mariage de Christophe en 1725. Jean Hugo meurt à Rahling le 2
+2 CONC 4 mars 1739 à 92 ans selon le registre. Son père Walter est proposé par la généalogie Dupéré-Lang.
+1 SOUR @SRAH4@
 1 SOUR @SRAH1@
 1 SOUR @SKUT3@
 1 SOUR @SBCH5@
@@ -15918,8 +15941,9 @@
 1 FAMS @F1508@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le registre de Rahling donne la mort de la veuve Jeanne Neu le 3 septembre 1750 et son inhumation le lendemain. Il ne précise ni son âge ni le nom du défunt mari. Le lien avec les Bach et l’année de naissance restent ceux du relev
-2 CONC é Dupéré-Lang.
+1 NOTE L’épouse de Jean Hugo Bach, mère de Nicolas et de Pierre, est prénommée Jeanne dans les deux mariages de 1722. Le nom Neu et la maternité de Christophe restent à vérifier. Le 3 septembre 1750, une veuve Jeanne Neu meurt à Rahli
+2 CONC ng. Le curé l’inhume le 4 sans nommer son mari.
+1 SOUR @SRAH4@
 1 SOUR @SRAH2@
 1 SOUR @SBCH2@
 1 SOUR @SBCH4@
@@ -15932,12 +15956,21 @@
 2 DATE ABT 1675
 2 SOUR @SBCH3@
 1 DEAT
-2 DATE 1738
-2 SOUR @SBCH3@
+2 DATE 14 JAN 1738
+2 PLAC Kuttolsheim, Bas-Rhin, France
+2 SOUR @SKUT6@
+2 SOUR @SBCH11@
+1 OCCU Aubergiste selon Sylvain Schaming
+2 SOUR @SBCH11@
 1 FAMS @F1509@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Bourgeois de Kuttolsheim, il est présent au mariage de sa fille Catherine en juillet 1725. Ses années de naissance et de décès viennent du relevé familial.
+1 NOTE Bourgeois de Kuttolsheim, Michel Hauswald assiste aux noces de sa fille Catherine en juillet 1725. En janvier 1738, on reconnaît les noms de Christophe Bach et de Théobald Adam au bas de sa sépulture. Sylvain Schaming le dit aubergist
+2 CONC e.
+1 SOUR @SBCH11@
+1 SOUR @SKUT6@
+1 SOUR @SKUT7@
+1 SOUR @SKUT8@
 1 SOUR @SKUT3@
 1 SOUR @SBCH3@
 0 @I3019@ INDI
@@ -15949,12 +15982,28 @@
 2 DATE ABT 1675
 2 SOUR @SBCH3@
 1 DEAT
-2 DATE 1722
-2 SOUR @SBCH3@
+2 DATE 4 MAY 1722
+2 PLAC Kuttolsheim, Bas-Rhin, France
+2 SOUR @SKUT7@
+2 SOUR @SBCH8@
+1 BURI
+2 DATE 5 MAY 1722
+2 PLAC Kuttolsheim, Bas-Rhin, France
+2 SOUR @SKUT7@
+1 FAMC @F3019@
+2 STAT challenged
 1 FAMS @F1509@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère proposée par la généalogie Dupéré-Lang. Elle ne figure pas dans le mariage de 1725.
+1 NOTE À Kuttolsheim, l’épouse de Michel Hauswald, prénommée Catherine, meurt le 4 mai 1722. Son mari et son frère Jean assistent à l’inhumation le 5. Son nom se lit plutôt Brava. La généalogie Dupéré-Lang propose Prefach. Le bap
+2 CONC tême de la fille mariée en 1725 reste à retrouver pour vérifier cette maternité. Sylvain Schaming propose Mathieu Prefach et Anne Weber comme parents. Le nom varie dans les actes.
+1 SOUR @SBCH8@
+1 SOUR @SBCH9@
+1 SOUR @SBCH10@
+1 SOUR @SKUT11@
+1 SOUR @SKUT7@
+1 SOUR @SKUT8@
+1 SOUR @SKUT9@
 1 SOUR @SBCH3@
 0 @I3072@ INDI
 1 NAME Albert /LEIDINGER/
@@ -17198,6 +17247,54 @@
 1 NOTE La généalogie Dupéré-Lang propose cet homme comme père de Jean Hugo. Elle situe sa mort avant février 1668 à Rahling. Cette branche ancienne reste à démontrer.
 1 SOUR @SBCH5@
 1 SOUR @SBCH4@
+0 @I6038@ INDI
+1 NAME Mathieu /PREFACH/
+2 GIVN Mathieu
+2 SURN PREFACH
+1 SEX M
+1 BIRT
+2 DATE ABT 1645
+2 SOUR @SBCH9@
+1 DEAT
+2 DATE 5 APR 1716
+2 PLAC Kuttolsheim, Bas-Rhin, France
+2 SOUR @SKUT10@
+2 SOUR @SBCH9@
+1 BURI
+2 DATE 7 APR 1716
+2 PLAC Kuttolsheim, Bas-Rhin, France
+2 SOUR @SKUT10@
+1 FAMS @F3019@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le veuf Mathieu meurt le 5 avril 1716. Il est inhumé le 7 à Kuttolsheim. Possible père de Catherine et de Jean. On retrouve les formes Prava, Pravach et Prefach. Le rattachement repose sur le relevé Schaming et les signatures.
+1 SOUR @SKUT10@
+1 SOUR @SKUT11@
+1 SOUR @SKUT9@
+1 SOUR @SBCH8@
+1 SOUR @SBCH9@
+0 @I6039@ INDI
+1 NAME Anne /WEBER/
+2 GIVN Anne
+2 SURN WEBER
+1 SEX F
+1 BIRT
+2 DATE ABT 1647
+2 SOUR @SBCH10@
+2 SOUR @SKUT11@
+1 DEAT
+2 DATE APR 1711
+2 PLAC Kuttolsheim, Bas-Rhin, France
+2 SOUR @SKUT11@
+2 SOUR @SBCH10@
+1 FAMS @F3019@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Épouse de Mathieu Pravach, âgée de 64 ans en avril 1711. Le relevé propose le 9 avril. Il reste à départager le jour de la mort de celui de l’inhumation et à confirmer le lien avec Catherine.
+1 SOUR @SKUT11@
+1 SOUR @SKUT10@
+1 SOUR @SBCH8@
+1 SOUR @SBCH10@
 0 @I7200@ INDI
 1 NAME Thibault /FRICHE/
 2 GIVN Thibault
@@ -24645,19 +24742,128 @@
 2 DATE 11 OCT 1788
 2 PLAC Mittersheim
 2 SOUR @STHA6@
+2 SOUR @SMIT8@
+2 SOUR @SMIT9@
+2 SOUR @SMIT10@
+1 BAPM
+2 DATE 11 OCT 1788
+2 PLAC Mittersheim
+2 SOUR @SMIT8@
 1 FAMC @F960076@
 1 FAMS @F960075@
-1 NOTE Fille de Jeanne Féré, elle épouse le tisserand Joseph Reb en juin 1812 à Thal.
+1 NOTE Marguerite Fery au baptême, Féré au mariage. Née à deux heures de l’après-midi et baptisée à Mittersheim le même jour. Le curé cite ses grands-parents maternels Gabriel Fery et Suzanne Berg.
 1 SOUR @STHA6@
+1 SOUR @SMIT8@
+1 SOUR @SMIT9@
+1 SOUR @SMIT10@
 0 @I960246@ INDI
-1 RESN privacy
 1 NAME Jeanne /FÉRÉ/
 2 GIVN Jeanne
 2 SURN FÉRÉ
 1 SEX F
+1 DEAT
+2 DATE 13 NOV 1808
+2 PLAC Mittersheim
+2 SOUR @STHA6@
+2 SOUR @SMIT8@
+2 SOUR @SMIT9@
+2 SOUR @SMIT10@
+1 FAMC @F960077@
 1 FAMS @F960076@
-1 NOTE Mère de Marguerite, nommée au mariage de sa fille en 1812.
+1 FAMS @F960078@
+1 NOTE Le registre du baptême de Marguerite la donne fille de Gabriel Fery et de Suzanne Berg. À son décès à 46 ans, on la dit née à Markirch. Le 14 novembre repris au mariage de sa fille correspond au jour de la déclaration.
 1 SOUR @STHA6@
+1 SOUR @SMIT8@
+1 SOUR @SMIT9@
+1 SOUR @SMIT10@
+0 @I960247@ INDI
+1 RESN privacy
+1 NAME Gabriel /FERY/
+2 GIVN Gabriel
+2 SURN FERY
+1 SEX M
+1 OCCU Journalier
+2 SOUR @SMIT8@
+1 FAMS @F960077@
+1 NOTE Le registre de Mittersheim le nomme au baptême de sa petite-fille Marguerite.
+1 SOUR @SMIT8@
+0 @I960248@ INDI
+1 RESN privacy
+1 NAME Suzanne /BERG/
+2 GIVN Suzanne
+2 SURN BERG
+1 SEX F
+1 FAMS @F960077@
+1 NOTE Mère de Jeanne et grand-mère de Marguerite, nommée au baptême de 1788.
+1 SOUR @SMIT8@
+0 @I960249@ INDI
+1 RESN privacy
+1 NAME François /BERG/
+2 GIVN François
+2 SURN BERG
+1 SEX M
+1 FAMS @F960078@
+1 NOTE L’acte de décès de Jeanne Féré le nomme comme époux. Le nom admet la lecture Berge. Le registre de 1788 ne lui attribue aucune paternité.
+1 SOUR @SMIT9@
+1 SOUR @SMIT10@
+0 @I960250@ INDI
+1 RESN privacy
+1 NAME Nicolas /BACH/
+2 GIVN Nicolas
+2 SURN BACH
+1 SEX M
+1 FAMC @F1508@
+2 STAT challenged
+1 FAMS @F960079@
+1 NOTE Le premier des deux fils de Jean Hugo et Jeanne à se marier en avril 1722 à Rahling. Le nom de naissance de leur mère reste à vérifier.
+1 SOUR @SRAH4@
+1 SOUR @SKUT3@
+0 @I960251@ INDI
+1 RESN privacy
+1 NAME Pierre /BACH/
+2 GIVN Pierre
+2 SURN BACH
+1 SEX M
+1 FAMC @F1508@
+2 STAT challenged
+1 FAMS @F960080@
+1 NOTE Comme à la noce de son frère, leur père Jean Hugo signe en indiquant sa qualité de père. Le nom de naissance de Jeanne reste à vérifier.
+1 SOUR @SRAH4@
+1 SOUR @SKUT3@
+0 @I960252@ INDI
+1 RESN privacy
+1 NAME Catherine /LANG/
+2 GIVN Catherine
+2 SURN LANG
+1 SEX F
+1 FAMS @F960079@
+1 NOTE Épouse de Nicolas Bach en avril 1722 à Rahling.
+1 SOUR @SRAH4@
+0 @I960253@ INDI
+1 RESN privacy
+1 NAME Marguerite /LAMBERT/
+2 GIVN Marguerite
+2 SURN LAMBERT
+1 SEX F
+1 FAMS @F960080@
+1 NOTE Épouse de Pierre Bach en avril 1722 à Rahling.
+1 SOUR @SRAH4@
+0 @I960254@ INDI
+1 RESN privacy
+1 NAME Anne Marie /HAUSWALD/
+2 GIVN Anne Marie
+2 SURN HAUSWALD
+1 SEX F
+1 BAPM
+2 DATE 17 MAY 1701
+2 PLAC Kuttolsheim, Bas-Rhin, France
+2 SOUR @SKUT8@
+1 FAMC @F1509@
+2 STAT challenged
+1 NOTE Baptisée le 17 mai 1701. Les prénoms de ses parents concordent mais le baptême de Catherine, future épouse de Christophe Bach, reste à identifier.
+1 SOUR @SKUT8@
+1 SOUR @SKUT7@
+1 SOUR @SKUT3@
 0 @I970001@ INDI
 1 NAME Henri Jean Joseph /DEFESCHE/
 2 GIVN Henri Jean Joseph
@@ -28858,6 +29064,32 @@
 1 WIFE @I960246@
 1 CHIL @I960245@
 1 SOUR @STHA6@
+0 @F960077@ FAM
+1 HUSB @I960247@
+1 WIFE @I960248@
+1 CHIL @I960246@
+1 SOUR @SMIT8@
+0 @F960078@ FAM
+1 HUSB @I960249@
+1 WIFE @I960246@
+1 SOUR @SMIT9@
+1 SOUR @SMIT10@
+0 @F960079@ FAM
+1 HUSB @I960250@
+1 WIFE @I960252@
+1 MARR
+2 DATE APR 1722
+2 PLAC Rahling
+2 SOUR @SRAH4@
+1 SOUR @SRAH4@
+0 @F960080@ FAM
+1 HUSB @I960251@
+1 WIFE @I960253@
+1 MARR
+2 DATE APR 1722
+2 PLAC Rahling
+2 SOUR @SRAH4@
+1 SOUR @SRAH4@
 0 @F970001@ FAM
 1 HUSB @I970001@
 1 WIFE @I960019@
@@ -29390,8 +29622,10 @@
 2 SOUR @SKG7@
 2 SOUR @SKG8@
 2 SOUR @SLB1@
-2 NOTE Date et lieu du relevé de Luca Breyer. Contrôler le lien de Guillaume avec ce couple en 1920.
-1 NOTE Guillaume est rattaché à ce couple par les filtres du mariage de 1920. Contrôler le texte de l’acte n° 39.
+2 NOTE Le baptême de Guillaume nomme ses deux parents. Leur date de mariage vient du livre des familles de Wadgassen et des relevés généalogiques.
+1 NOTE Le registre de Saint-Jean de Hamborn nomme les parents de Guillaume au baptême du 9 septembre 1897. Sa date de naissance concorde avec le dossier français de naturalisation.
+1 SOUR @SDU4@
+1 SOUR @SAN1@
 1 SOUR @SBR4@
 1 SOUR @SBR5@
 1 SOUR @SFI21@
@@ -29399,6 +29633,10 @@
 1 SOUR @SFI23@
 1 SOUR @SBR29@
 1 SOUR @SNL1@
+1 SOUR @SDU4@
+1 SOUR @SDU5@
+1 SOUR @SHBL1@
+1 SOUR @SHBL2@
 1 SOUR @SBR37@
 1 SOUR @SBR38@
 1 SOUR @SFI27@
@@ -29497,6 +29735,8 @@
 1 SOUR @SFI18@
 1 SOUR @SFI19@
 1 SOUR @SFI20@
+1 SOUR @SLY25@
+1 SOUR @SLY106@
 1 SOUR @SFI34@
 1 SOUR @SFI35@
 1 SOUR @SLY23@
@@ -29508,7 +29748,6 @@
 1 SOUR @SMV20@
 1 SOUR @SLY84@
 1 SOUR @SLY24@
-1 SOUR @SLY25@
 1 SOUR @SFI18@
 1 SOUR @SFI19@
 1 SOUR @SFI20@
@@ -33808,7 +34047,10 @@
 0 @F1508@ FAM
 1 HUSB @I3016@
 1 WIFE @I3017@
+1 CHIL @I960250@
+1 CHIL @I960251@
 1 CHIL @I1508@
+1 SOUR @SRAH4@
 1 SOUR @SRAH1@
 1 SOUR @SKUT3@
 1 SOUR @SBCH5@
@@ -33818,9 +34060,19 @@
 0 @F1509@ FAM
 1 HUSB @I3018@
 1 WIFE @I3019@
+1 CHIL @I960254@
 1 CHIL @I1509@
+1 SOUR @SBCH11@
+1 SOUR @SKUT6@
+1 SOUR @SKUT7@
+1 SOUR @SKUT8@
 1 SOUR @SKUT3@
 1 SOUR @SBCH3@
+1 SOUR @SBCH8@
+1 SOUR @SBCH9@
+1 SOUR @SBCH10@
+1 SOUR @SKUT11@
+1 SOUR @SKUT9@
 0 @F1536@ FAM
 1 HUSB @I3072@
 1 WIFE @I3073@
@@ -34181,6 +34433,16 @@
 1 CHIL @I3016@
 1 SOUR @SBCH5@
 1 SOUR @SBCH4@
+0 @F3019@ FAM
+1 HUSB @I6038@
+1 WIFE @I6039@
+1 CHIL @I3019@
+1 SOUR @SKUT10@
+1 SOUR @SKUT11@
+1 SOUR @SKUT9@
+1 SOUR @SBCH8@
+1 SOUR @SBCH9@
+1 SOUR @SBCH10@
 0 @F3600@ FAM
 1 HUSB @I7200@
 1 WIFE @I7201@
@@ -35582,7 +35844,7 @@
 1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des mariages, Leydinger et Mohr, vue 83
 1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/83
 0 @SLY25@ SOUR
-1 TITL AD Moselle • Sainte-Marie-aux-Chênes, naissance de Johann Leydinger, 9 août 1904, n° 52, mariage et décès en marge, vue 164
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, naissance de Johann Leydinger, 9 août 1904, n° 32, mariage et décès en marge, vue 164
 1 NOTE https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164
 0 @SLY26@ SOUR
 1 TITL AD Moselle • Stiring-Wendel, naissance de Johann Leidinger le 6 juin 1879, n° 79, signature de son père, vue 628
@@ -39945,4 +40207,193 @@
 0 @STHA6@ SOUR
 1 TITL Archives d’Alsace • Thal-Drulingen, mariage de Joseph Reb et Marguerite Féré, 22 juin 1812, vue 5 à droite
 1 NOTE https://archives67.alsace.eu/ark:/78665/2105467/img:FRAD067_0098NUM48801070_5
+0 @SLY106@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, naissances n° 30 et 31 précédant celle de Johann en 1904, vue 163
+1 NOTE https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/163
+0 @SLY107@ SOUR
+1 TITL AD Moselle • Roncourt, table des naissances de 1903 à 1912, vue 49, lettre M
+1 NOTE https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/49
+0 @SLY108@ SOUR
+1 TITL AD Moselle • Roncourt, table des naissances de 1903 à 1912, vue 50, suite de la table
+1 NOTE https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/50
+0 @SLY109@ SOUR
+1 TITL AD Moselle • Metz, table des naissances de 1903 à 1912, vue 178, lettres Lei
+1 NOTE https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/178
+0 @SLY110@ SOUR
+1 TITL AD Moselle • Metz, table des naissances de 1903 à 1912, vue 182, lettres Ley
+1 NOTE https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/182
+0 @SLY111@ SOUR
+1 TITL AD Moselle • Metz, table des naissances de 1903 à 1912, vue 208, lettres Moh
+1 NOTE https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/208
+0 @SLY112@ SOUR
+1 TITL AD Moselle • Metz, table des naissances de 1903 à 1912, vue 209, suite de Mohr
+1 NOTE https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/209
+0 @SLY113@ SOUR
+1 TITL AD Moselle • Metz, table des naissances de 1903 à 1912, vue 323, lettres Wei
+1 NOTE https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/323
+0 @SLY114@ SOUR
+1 TITL AD Moselle • Metz, table des naissances de 1903 à 1912, vue 324, suite de Weiss
+1 NOTE https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/324
+0 @SLY115@ SOUR
+1 TITL AD Moselle • Moyeuvre-Grande, table des naissances de 1903 à 1912, vue 260, Anna Leidinger, 22 juillet 1912, n° 183
+1 NOTE https://www.archives57.com/ark:/23948/1225166.1899151/dao/0/260
+0 @SLY116@ SOUR
+1 TITL AD Moselle • Moyeuvre-Grande, table des naissances de 1903 à 1912, vue 267, lettre M
+1 NOTE https://www.archives57.com/ark:/23948/1225166.1899151/dao/0/267
+0 @SLY117@ SOUR
+1 TITL AD Moselle • Vernéville, table des naissances de 1903 à 1912, vue 110
+1 NOTE https://www.archives57.com/ark:/23948/1206668.1899819/dao/0/110
+0 @SLY118@ SOUR
+1 TITL AD Moselle • Vernéville, table des naissances de 1903 à 1912, vue 111
+1 NOTE https://www.archives57.com/ark:/23948/1206668.1899819/dao/0/111
+0 @SLY119@ SOUR
+1 TITL AD Moselle • Bronvaux, table des naissances de 1903 à 1912, vue 39
+1 NOTE https://www.archives57.com/ark:/23948/1160076.1898072/dao/0/39
+0 @SLY120@ SOUR
+1 TITL AD Moselle • Norroy-le-Veneur, table des naissances de 1903 à 1912, vue 118
+1 NOTE https://www.archives57.com/ark:/23948/1205519.1899208/dao/0/118
+0 @SLY121@ SOUR
+1 TITL AD Moselle • Pierrevillers, table des naissances de 1903 à 1912, vue 114
+1 NOTE https://www.archives57.com/ark:/23948/1207804.1899311/dao/0/114
+0 @SLY122@ SOUR
+1 TITL AD Moselle • Rosselange, table des naissances de 1903 à 1912, vue 139
+1 NOTE https://www.archives57.com/ark:/23948/1203854.1899456/dao/0/139
+0 @SLY123@ SOUR
+1 TITL AD Moselle • Hagondange, table des naissances de 1903 à 1912, vue 50
+1 NOTE https://www.archives57.com/ark:/23948/1204904.1898550/dao/0/50
+0 @SLY124@ SOUR
+1 TITL AD Moselle • Talange, table des naissances de 1903 à 1912, vue 73
+1 NOTE https://www.archives57.com/ark:/23948/1204134.1899708/dao/0/73
+0 @SLY125@ SOUR
+1 TITL AD Moselle • Maizières-lès-Metz, table des naissances de 1903 à 1912, vue 158
+1 NOTE https://www.archives57.com/ark:/23948/1205479.1898953/dao/0/158
+0 @SLY126@ SOUR
+1 TITL AD Moselle • Amnéville, table des naissances de 1903 à 1912, vue 25
+1 NOTE https://www.archives57.com/ark:/23948/1160280.1897808/dao/0/25
+0 @SLY127@ SOUR
+1 TITL AD Moselle • Amnéville, table des naissances de 1903 à 1912, vue 26
+1 NOTE https://www.archives57.com/ark:/23948/1160280.1897808/dao/0/26
+0 @SLY128@ SOUR
+1 TITL AD Moselle • Amnéville, table des naissances de 1903 à 1912, vue 27
+1 NOTE https://www.archives57.com/ark:/23948/1160280.1897808/dao/0/27
+0 @SSAW11@ SOUR
+1 TITL Stadtarchiv Saarbrücken • AB 17, annuaire de 1907, p. 284, les Walter
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340363.pdf#page=305
+0 @SSAW12@ SOUR
+1 TITL Stadtarchiv Saarbrücken • AB 18, annuaire de 1908, p. 297, les Walter
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340362.pdf#page=318
+0 @SSAW13@ SOUR
+1 TITL Stadtarchiv Saarbrücken • AB 19, annuaire de 1909, les Walter
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340364.pdf#page=360
+0 @SSAW14@ SOUR
+1 TITL Stadtarchiv Saarbrücken • AB 19, annuaire de 1909, p. 539, Küfergasse 4
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340364.pdf#page=562
+0 @SSAW15@ SOUR
+1 TITL Stadtarchiv Saarbrücken • AB 20, annuaire de 1911, les Walter
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340366.pdf#page=526
+0 @SSAW16@ SOUR
+1 TITL Stadtarchiv Saarbrücken • AB 20, annuaire de 1911, p. 799, Schloßstraße 6
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340366.pdf#page=840
+0 @SSAW17@ SOUR
+1 TITL Stadtarchiv Saarbrücken • AB 21, annuaire de 1913, les Walter
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340367.pdf#page=426
+0 @SSAW18@ SOUR
+1 TITL Stadtarchiv Saarbrücken • mariages de 1871 à 1900, trois Georg Walter, p. 287
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349908.pdf#page=287
+0 @SSAW19@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Brebach, naissances d’Emil Mohr en 1903 et 1907, p. 77
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349903.pdf#page=77
+0 @SSAW20@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Brebach, mariage d’Emil Mohr et de Maria Luise Pitz en 1929, p. 29
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349904.pdf#page=29
+0 @SSAW21@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Brebach, décès d’Emil Mohr en 1989, p. 57
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349902.pdf#page=57
+0 @SSAW22@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Fonds MK, fiches individuelles de domicile à partir de 1900
+1 NOTE https://scopearchiv.saarbruecken.de/detail.aspx?ID=144890
+0 @SLY129@ SOUR
+1 TITL Cercle généalogique de Briey • Livres des familles, localités et périodes
+1 NOTE https://geneabriey.fr/patronymes/livresDesFamilles.php
+0 @SLY130@ SOUR
+1 TITL Cercle généalogique de Briey • Répartition et périodes des mentions LEIDINGER
+1 NOTE https://geneabriey.fr/comm/carto.php?rech=LEIDINGER
+0 @SLY131@ SOUR
+1 TITL Cercle généalogique de Briey • Répartition et périodes des mentions LEDINGER
+1 NOTE https://geneabriey.fr/comm/carto.php?rech=LEDINGER
+0 @SLY132@ SOUR
+1 TITL Cercle généalogique de Briey • Répartition et périodes des mentions MOHR
+1 NOTE https://geneabriey.fr/comm/carto.php?rech=MOHR
+0 @SLY133@ SOUR
+1 TITL Groupement des cercles généalogiques de Meurthe-et-Moselle • Catalogue des tables et communes
+1 NOTE https://www.genealogie54.fr/tables-a-lachat/
+0 @SLY134@ SOUR
+1 TITL GCG 54 • Inventaire des relevés de naissance, N54263 à Homécourt, N54280 à Jœuf et N54028 à Auboué
+1 NOTE https://www.genealogie54.fr/wp-content/uploads/sites/2249/2026/10/tables-de-meuthe-et-moselle-tarif.xlsx
+0 @SLY135@ SOUR
+1 TITL Filae • Recherche des Leydinger en Meurthe-et-Moselle entre 1903 et 1912
+1 NOTE https://www.filae.com/search?ln=Leydinger&sy=1903&ey=1912&yf=5&lon=6.1566&lat=48.65082&gid=2994111&fc=ADM2&di=2994111&ri=11071622&pn=Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=3
+0 @SLY136@ SOUR
+1 TITL Filae • Recherche des enfants d’un Jean Leydinger entre 1903 et 1912
+1 NOTE https://www.filae.com/search?ln=Leydinger&sy=1903&ey=1912&yf=5&ffn=Jean&fln=Leydinger
+0 @SREC57@ SOUR
+1 TITL Archives départementales de la Moselle • Dénombrements et recensements de population, p. 3, doubles communaux
+1 NOTE https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/denombrements.pdf#page=4
+0 @SHBL1@ SOUR
+1 TITL Laetitia Gigault • Les archives des Houillères du bassin de Lorraine, Généalogie Lorraine n° 157, septembre 2010, p. 3, exemple de la série 62 HBL
+1 NOTE https://www.genealogie-lorraine.fr/file/revue/157%20Genealogie%20Lorraine.pdf#page=5
+0 @SHBL2@ SOUR
+1 TITL Archives de la Moselle • Se servir des archives industrielles pour enrichir sa généalogie, dossiers du personnel des Houillères, p. 1
+1 NOTE https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/industries.pdf#page=2
+0 @SHBL3@ SOUR
+1 TITL Département de la Moselle • Centre des archives industrielles et techniques de Saint-Avold, collections et accueil du public
+1 NOTE https://moselle-culture.fr/site/centre-des-archives-industrielles-et-techniques/
+0 @SRAH4@ SOUR
+1 TITL AD Moselle • Rahling, mariages de Nicolas Bach et Catherine Lang, puis Pierre Bach et Marguerite Lambert, avril 1722, à droite · 9 NUM /565ED1E1, vue 27
+1 NOTE https://www.archives57.com/ark:/23948/1150041.1827399/dao/0/27
+0 @SMIT8@ SOUR
+1 TITL AD Moselle • Mittersheim, baptême de Marguerite Fery, 11 octobre 1788, en haut à gauche · 9 NUM /473ED/GG2, vue 122
+1 NOTE https://www.archives57.com/ark:/23948/1159422.1826257/dao/0/122
+0 @SMIT9@ SOUR
+1 TITL AD Moselle • Mittersheim, décès de Jeanne Féré le 13 novembre 1808, en bas à droite, vue 623
+1 NOTE https://www.archives57.com/ark:/23948/1445321.1826243/dao/0/623
+0 @SMIT10@ SOUR
+1 TITL AD Moselle • Mittersheim, table des décès de 1808, Jeanne Féré, n° 11, vue 624
+1 NOTE https://www.archives57.com/ark:/23948/1445321.1826243/dao/0/624
+0 @SKUT6@ SOUR
+1 TITL Archives d’Alsace • Kuttolsheim, 3 E 252 /7, décès de Michel Hauswald, 14 janvier 1738, vue 77, deuxième acte à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_77
+0 @SKUT7@ SOUR
+1 TITL Archives d’Alsace • Kuttolsheim, 3 E 252 /7, sépulture de Catherine, épouse de Michel Hauswald, 5 mai 1722, vue 19 en bas à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_19
+0 @SKUT8@ SOUR
+1 TITL Archives d’Alsace • Kuttolsheim, 3 E 252 /1, baptême d’Anne Marie Hauswald, 17 mai 1701, vue 35 à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/1988151/img:FRAD067_0098NUM25300020_35
+0 @SKUT9@ SOUR
+1 TITL Archives d’Alsace • Kuttolsheim, 3 E 252 /5, mariage de Jean Prava et Anne Catherine Hauswald, 23 octobre 1706, vue 10 en haut à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/1988155/img:FRAD067_0098NUM25300010_10
+0 @SKUT10@ SOUR
+1 TITL Archives d’Alsace • Kuttolsheim, 3 E 252 /7, décès de Mathieu le 5 avril 1716, vue 14 à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_14
+0 @SKUT11@ SOUR
+1 TITL Archives d’Alsace • Kuttolsheim, 3 E 252 /7, sépulture d’Anne Weber, avril 1711, vue 10, avant-dernier acte à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/1988157/img:FRAD067_0098NUM25300030_10
+0 @SBCH8@ SOUR
+1 TITL Geneanet • Sylvain Schaming, Catherine Prefach et ses parents
+1 NOTE https://gw.geneanet.org/sschaming?lang=en&n=prefach&p=catherine
+0 @SBCH9@ SOUR
+1 TITL Geneanet • Sylvain Schaming, Mathieu Prefach
+1 NOTE https://gw.geneanet.org/sschaming?lang=en&n=prefach&p=mathieu
+0 @SBCH10@ SOUR
+1 TITL Geneanet • Sylvain Schaming, Anne Weber, épouse de Mathieu
+1 NOTE https://gw.geneanet.org/sschaming?lang=en&n=weber&oc=14&p=anne
+0 @SBCH11@ SOUR
+1 TITL Geneanet • Sylvain Schaming, Michel Hauswald, aubergiste
+1 NOTE https://gw.geneanet.org/sschaming?lang=en&n=hauswald&p=michel
+0 @SDU4@ SOUR
+1 TITL Diocèse d’Essen • Duisburg-Hamborn, St. Johann, RBO 193, Taufen 1884–1898, vue 406 sur 438, p. 403, n° 544, Wilhelm Breyer, 9 septembre 1897
+1 NOTE https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370
+0 @SDU5@ SOUR
+1 TITL Matricula • Duisburg-Hamborn, St. Johann, notice de la paroisse et accès aux registres du diocèse d’Essen
+1 NOTE https://data.matricula-online.eu/en/deutschland/essen/BE-HBStJ/
 0 TRLR

@@ -43,6 +43,7 @@ Chaque génération renvoie aux sources consultées. Les familles dont le lien r
 - [Les fratries de Lucien et de Rose](https://racines.pieper.fr/#fratries) · [Pierre Jean](https://racines.pieper.fr/#pierrejean) · [Les deux René](https://racines.pieper.fr/#rene) · [Les sept Walter](https://racines.pieper.fr/#fratrierose)
 - [Les Hewener et Thisse](https://racines.pieper.fr/#thisse) · [Les Pister](https://racines.pieper.fr/#pister) · [Les Pawlak](https://racines.pieper.fr/#pawlak) · [Patrick et Kalidja](https://racines.pieper.fr/#patrick)
 - [Les enfants Kupper](https://racines.pieper.fr/#kupper) · [Julie et Jacques](https://racines.pieper.fr/#julie) · [Les Vachs](https://racines.pieper.fr/#vachs)
+- [Le baptême de Guillaume à Hamborn](https://racines.pieper.fr/#wilhelm) · [Les dossiers du personnel des Houillères](https://racines.pieper.fr/#houilleres)
 - [Les parents de Guillaume Breyer](https://racines.pieper.fr/#parentsguillaume) · [Le mineur de Falck en 1903](https://racines.pieper.fr/#karl) · [Les Breijer à Heerlen](https://racines.pieper.fr/#heerlen) · [Les Trunzler de Sarre](https://racines.pieper.fr/#arbresarre) · [Les ancêtres du maître d’école](https://racines.pieper.fr/#arbretrunzler)
 - [Les Leidinger de Falck et Téterchen](https://racines.pieper.fr/#arbrefalck) · [Kieffer ou Leydinger](https://racines.pieper.fr/#kieffer) · [Anne Possert](https://racines.pieper.fr/#possert) · [Le mariage de 1718](https://racines.pieper.fr/#crauser) · [Les Rimelin à Heimsbrunn](https://racines.pieper.fr/#lucerne)
 - [Arbre de Lucien](https://racines.pieper.fr/#arbrelucien) · [Les parents probables d’Émile](https://racines.pieper.fr/#parentsemile) · [Les parents probables de Rose](https://racines.pieper.fr/#parentsrose) · [Les deux tables de mariage](https://racines.pieper.fr/#freyming)
@@ -64,7 +65,7 @@ Les [vingt-six dossiers](archives/Familles.md) regroupent les photographies, les
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 404 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 58 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 406 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 58 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 215 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ## Site statique
 
@@ -82,8 +83,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 1718 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1519 personnes, dont 998 fiches dans l’ascendance et 521 proches, réparties sur 667 familles
+- [Index des 1782 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 1529 personnes, dont 1000 fiches dans l’ascendance et 529 proches, réparties sur 672 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

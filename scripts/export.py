@@ -35,7 +35,7 @@ birth_refs = {1:['A'], 2:['A','G'], 3:['A'], 4:['PP1','H','B'], 5:['BR2','BR8','
 death_refs = {2:['G','F'], 4:['H'], 5:['BR8','I'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
               9:['MD3','PP6','PP7'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
 
-birth_refs.update({10:['AN1','AN5','GNF','BR11'],11:['BR12'],22:['NK1','NK2','BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
+birth_refs.update({10:['DU4','AN1','AN5','GNF','BR11'],11:['BR12'],22:['NK1','NK2','BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 death_refs.update({10:['MH8'],11:['BR12'],22:['NK1','NK2','NK3','KP2'],44:['KP4'],45:['KP5'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 
 marriage_refs.update({46:['SIE3'],183:['BG1','BG2','BG3','BG4'],367:['BG9','BG10','BG11','BG12'],732:['BG13','BG14','BG35','BG36'],734:['BG24','BG25'],1464:['BG15','BG16','BG32']})
@@ -361,6 +361,8 @@ marriage_refs.update({92:['EYW1'],185:['EYW5']})
 birth_refs.update({47:['ESC6','ESC1'],94:['ESC4'],95:['EYW8','ESC4'],188:['NIE1','ESC8'],189:['ESC8','EP189'],190:['EYW7'],191:['EYW7'],376:['NIE2','EP376'],377:['THA1'],754:['KUT1','BCH1'],1508:['BCH2'],1509:['BCH3'],3016:['RAH1','BCH4'],3017:['BCH4'],3018:['BCH3'],3019:['BCH3'],6032:['BCH5']})
 death_refs.update({188:['ESC7','ESC4'],191:['EYW9','ESC4'],376:['NIE2'],377:['THA1'],754:['THA2','BCH1'],1508:['KUT2','KUT4'],1509:['KUT5'],3016:['RAH1'],3017:['RAH2','BCH4'],3018:['BCH3'],3019:['BCH3'],6032:['BCH5']})
 marriage_refs.update({47:['ESC4','ESC5'],94:['ESC8'],95:['EYW7','ESC4'],754:['KUT3','KUT1']})
+birth_refs.update({6038:['BCH9'],6039:['BCH10','KUT11']})
+death_refs.update({3018:['KUT6','BCH11'],3019:['KUT7','BCH8'],6038:['KUT10','BCH9'],6039:['KUT11','BCH10']})
 def extra_unions(n):
     for a,b,first,second,ref in parentes.relations:
         if n==a:association(b,first,ref.split())
@@ -395,6 +397,8 @@ for n in sorted(ppl):
         cite(['R1','R2','R4'],2)
     if n==8:occupation('Plombier',['D'])
     if n==10:
+        event('BAPM','9 SEP 1897','Hamborn (Allemagne)',['DU4'])
+        text_line(2,'NOTE','RBO 193, p. 403, n° 544. Wilhelm, fils de Christian Breyer et de Josephine Sabine Trunzler. Domicile des parents à Fahrn.')
         occupation('Mineur',['AN1','AN5'],'5 JAN 1927','Merlebach')
         event('NATU','5 JAN 1927',refs=['AN1','AN3','AN5'])
         text_line(2,'NOTE','Décret BB/34/458, document 11. Dossier 15270 X 26, BB/11/9444.')
@@ -435,7 +439,9 @@ for n in sorted(ppl):
     if n==89:occupation('Journalière',['KA7','KA5'])
     if n in (96,97,194):occupation(p['occupation'],['LY30','LY31'],'1848','Falck')
     if n==192:occupation('Charpentier',['LY32'],'1819','Falck')
-    if n==20:occupation('Mineur',['BR29'],'19 JUN 1903','Falck')
+    if n==20:
+        occupation('Mineur',['DU4'],'9 SEP 1897','Fahrn (Allemagne)')
+        occupation('Mineur',['BR29'],'19 JUN 1903','Falck')
     if n in (84,168,338,676,1352):occupation(p['occupation'],['TJ'+str(n)])
     if n==181:occupation('Ménagère',['VA7'],'1844','Großrosseln (Sarre)')
     if n in (358,359):occupation(p['occupation'],['RM4'])
@@ -592,6 +598,9 @@ for n in sorted(ppl):
     if n==1508:occupation('Boucher',['KUT3','KUT1','KUT2'],'3 JUL 1725','Kuttolsheim (Bas-Rhin)')
     if n==1509:event('BURI','7 DEC 1750','Kuttolsheim (Bas-Rhin)',['KUT5'])
     if n==3016:event('BURI','25 MAR 1739','Rahling',['RAH1'])
+    if n==3018:occupation('Aubergiste selon Sylvain Schaming',['BCH11'])
+    if n==3019:event('BURI','5 MAY 1722','Kuttolsheim (Bas-Rhin)',['KUT7'])
+    if n==6038:event('BURI','7 APR 1716','Kuttolsheim (Bas-Rhin)',['KUT10'])
     if n==3017:event('BURI','4 SEP 1750','Rahling',['RAH2'])
     if n==94:occupation('Tisserand',['SIE24'],'1 SEP 1884','Eschwiller (Bas-Rhin)')
     if n==92:
@@ -644,7 +653,7 @@ for n in sorted(ppl):
     if n==126:occupation('Tisserand',['CH13','CH14'],'','Riedseltz (Bas-Rhin)')
     if n in aschild:
         raw(f'1 FAMC @F{aschild[n]}@')
-        if n in (51,102,103,204,205,206,207,412,413,356,357,713,714,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,10,12,13,179,192,358,359,384,716,717,1432,4229,5029) or p.get('epAssumed') or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
+        if n in (51,102,103,204,205,206,207,412,413,356,357,713,714,361,722,723,726,724,725,727,90,180,181,360,362,363,392,5,7,12,13,179,192,358,359,384,716,717,1432,4229,5029) or p.get('epAssumed') or p.get('saar') or n==1542 or (n not in (177,354,355,708,709,710,711,1421) and 'HB'+str(n) in p['sources']):raw('2 STAT challenged')
     for f in asspouse.get(n,[]):raw(f'1 FAMS @F{f}@')
     if n==1:
         occupation('Ingénieur en informatique et manager',['FAM'])
@@ -809,6 +818,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
+    if i==960245:event('BAPM','11 OCT 1788','Mittersheim',['MIT8'])
+    if i==960254:event('BAPM','17 MAY 1701','Kuttolsheim (Bas-Rhin)',['KUT8'])
     if i==960228:event('BAPM','27 JUN 1791','Niederstinzel',['NIE3'])
     if i==960112:event('BURI','15 MAR 1967','Siewiller (Bas-Rhin)',['EP960112'])
     if i==960144:event('BURI','13 DEC 1958','Siewiller (Bas-Rhin)',['EP960144'])
@@ -1142,8 +1153,8 @@ for (dad,mum),kids in links.items():
         text_line(1,'NOTE','La filiation de Patrick reste à comparer à celle de Chantal.')
         cite(['LY4','LY61'])
     if key==10:
-        text_line(1,'NOTE','Guillaume est rattaché à ce couple par les filtres du mariage de 1920. Contrôler le texte de l’acte n° 39.')
-        cite(['BR4','BR5','FI21','FI22','FI23','BR29','NL1'])
+        text_line(1,'NOTE','Le registre de Saint-Jean de Hamborn nomme les parents de Guillaume au baptême du 9 septembre 1897. Sa date de naissance concorde avec le dossier français de naturalisation.')
+        cite(['DU4','AN1','BR4','BR5','FI21','FI22','FI23','BR29','NL1'])
     if key==12:
         text_line(1,'NOTE','Seul le mariage du couple en 1904 est établi. Parents probables d’Émile selon les tables et les rôles dans les mariages de 1928.')
         cite(['LY1','LY73','FI18','FI19','FI20'])
@@ -1249,7 +1260,10 @@ assert '1 MARR' not in records['@F13@']
 for child,flag in [(12,'leydinger'),(13,'walter')]:
     assert '2 STAT challenged' in records[f'@I{child}@']
     assert {n for n,p in ppl.items() if p.get(flag)}==set(ancestry(child,set()))-{child}
-for child in (10,43,192,384,716):
+assert '2 STAT challenged' not in records['@I10@']
+assert '2 STAT challenged' in records['@I5@']
+assert '2 DATE 9 SEP 1897' in records['@I10@'] and '2 SOUR @SDU4@' in records['@I10@']
+for child in (43,192,384,716):
     assert '2 STAT challenged' in records[f'@I{child}@']
 for ch in (177,354,355,708,709,710,711,1421):assert '2 STAT challenged' not in records[f'@I{ch}@']
 assert '2 STAT challenged' in records['@I1542@']

@@ -131,8 +131,16 @@ people = [
     (960235, None, False, 'François Reinhard', 'HANS', 'M', None, None, '', 'KUT4 KUT5 RAH3', 'Veuf en 1743, il épouse Catherine Hauswald. Il signe en 1744 au mariage de sa belle-fille Anne, puis en 1750 à la sépulture de Catherine.'),
     (960243, 377, False, 'Marguerite', 'BACH', 'F', ('ABT 1769', ''), None, '', 'THA4 THA5 THA6', 'Fille de Michel Bach et Christine Lutz, décédés tous les deux avant ses noces à Thal. Elle a 38 ans et six mois au mariage.'),
     (960244, None, False, 'Jean', 'STRAUCH', 'M', None, None, '', 'THA4 THA5 THA6', 'Cinq ans après ses noces à Thal, il figure comme oncle du marié au mariage de Joseph Reb.'),
-    (960245, 960076, False, 'Marguerite', 'FÉRÉ', 'F', ('11 OCT 1788', 'Mittersheim'), None, '', 'THA6', 'Fille de Jeanne Féré, elle épouse le tisserand Joseph Reb en juin 1812 à Thal.'),
-    (960246, None, False, 'Jeanne', 'FÉRÉ', 'F', None, None, '', 'THA6', 'Mère de Marguerite, nommée au mariage de sa fille en 1812.'),
+    (960245, 960076, False, 'Marguerite', 'FÉRÉ', 'F', ('11 OCT 1788', 'Mittersheim'), None, '', 'THA6 MIT8 MIT9 MIT10', 'Marguerite Fery au baptême, Féré au mariage. Née à deux heures de l’après-midi et baptisée à Mittersheim le même jour. Le curé cite ses grands-parents maternels Gabriel Fery et Suzanne Berg.'),
+    (960246, 960077, False, 'Jeanne', 'FÉRÉ', 'F', None, ('13 NOV 1808', 'Mittersheim'), '', 'THA6 MIT8 MIT9 MIT10', 'Le registre du baptême de Marguerite la donne fille de Gabriel Fery et de Suzanne Berg. À son décès à 46 ans, on la dit née à Markirch. Le 14 novembre repris au mariage de sa fille correspond au jour de la déclaration.'),
+    (960247, None, False, 'Gabriel', 'FERY', 'M', None, None, 'Journalier', 'MIT8', 'Le registre de Mittersheim le nomme au baptême de sa petite-fille Marguerite.'),
+    (960248, None, False, 'Suzanne', 'BERG', 'F', None, None, '', 'MIT8', 'Mère de Jeanne et grand-mère de Marguerite, nommée au baptême de 1788.'),
+    (960249, None, False, 'François', 'BERG', 'M', None, None, '', 'MIT9 MIT10', 'L’acte de décès de Jeanne Féré le nomme comme époux. Le nom admet la lecture Berge. Le registre de 1788 ne lui attribue aucune paternité.'),
+    (960250, 1508, True, 'Nicolas', 'BACH', 'M', None, None, '', 'RAH4 KUT3', 'Le premier des deux fils de Jean Hugo et Jeanne à se marier en avril 1722 à Rahling. Le nom de naissance de leur mère reste à vérifier.'),
+    (960251, 1508, True, 'Pierre', 'BACH', 'M', None, None, '', 'RAH4 KUT3', 'Comme à la noce de son frère, leur père Jean Hugo signe en indiquant sa qualité de père. Le nom de naissance de Jeanne reste à vérifier.'),
+    (960252, None, False, 'Catherine', 'LANG', 'F', None, None, '', 'RAH4', 'Épouse de Nicolas Bach en avril 1722 à Rahling.'),
+    (960253, None, False, 'Marguerite', 'LAMBERT', 'F', None, None, '', 'RAH4', 'Épouse de Pierre Bach en avril 1722 à Rahling.'),
+    (960254, 1509, True, 'Anne Marie', 'HAUSWALD', 'F', None, None, '', 'KUT8 KUT7 KUT3', 'Baptisée le 17 mai 1701. Les prénoms de ses parents concordent mais le baptême de Catherine, future épouse de Christophe Bach, reste à identifier.'),
 ]
 
 unions = [
@@ -178,6 +186,10 @@ unions = [
     (960074, 960244, 960243, '6 SEP 1807', 'Thal-Drulingen (Bas-Rhin)', 'THA4 THA5'),
     (960075, 960228, 960245, '22 JUN 1812', 'Thal-Drulingen (Bas-Rhin)', 'THA6'),
     (960076, None, 960246, None, None, 'THA6'),
+    (960077, 960247, 960248, None, None, 'MIT8'),
+    (960078, 960249, 960246, None, None, 'MIT9 MIT10'),
+    (960079, 960250, 960252, 'APR 1722', 'Rahling', 'RAH4'),
+    (960080, 960251, 960253, 'APR 1722', 'Rahling', 'RAH4'),
 ]
 
 relations = [

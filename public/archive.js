@@ -1,5 +1,7 @@
 let civic='https://www.freyming-merlebach.fr/',forbach='https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html',saar='https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/';
 const requests=[
+ [27,'Völklingen · Allemagne','Rose Walter est-elle née à Großrosseln ?','Naissance en 1908. La commune masquée compte onze lettres, comme Großrosseln. Demander aussi où sont conservés les registres.','standesamt@voelklingen.de',S.VK1.url],
+ [28,'Saint-Avold · CAITM','La fiche du mineur Guillaume Breyer','Chercher une fiche familiale mise à jour après la naissance d’Yvette, un portrait ou des affectations de logement.','archives@moselle.fr',S.HBL3.url],
  [26,'Freyming-Merlebach','Quel Chrétien Breyer est mort en 1936 ?','Décès n° 29 à Freyming. Relever son âge, ses parents et le nom de son épouse.','État civil de Freyming-Merlebach',civic],
  [25,'Freyming-Merlebach','Les parents de Sophie à sa naissance','Merlebach, 19 avril 1913. Vérifier la graphie du nom de la mère et le domicile des parents.','État civil de Freyming-Merlebach',civic],
  [17,'Forbach','La filiation d’Irène Hewener née Leydinger','Décès n° 86 du 16 février 2015. Comparer les noms des parents à ceux de Lucien.','État civil de Forbach',forbach],
@@ -8,7 +10,6 @@ const requests=[
  [0,'Forbach','Parents d’Yvette Breyer','Décès du 16 octobre 1997, acte n° 379. Comparer les noms des parents à la naissance.','03 87 84 31 33',forbach],
  [1,'Freyming-Merlebach','Naissance de Lucien et mariage de Willy','Merlebach, naissance n° 116 de 1936 et mariage n° 80 de 1952.','03 87 29 69 60',civic],
  [12,'Freyming-Merlebach','Mariage Leydinger et Walter','Freyming, acte n° 50 du 22 août 1928. Rechercher les quatre parents des époux.','État civil de Freyming-Merlebach',civic],
- [27,'Völklingen · Allemagne','Rose Walter est-elle née à Großrosseln ?','Naissance en 1908. La commune masquée compte onze lettres, comme Großrosseln. Demander aussi où sont conservés les registres.','standesamt@voelklingen.de',S.VK1.url],
  [20,'Freyming-Merlebach','Pierre Jean Leydinger et Marie Rose Moser','Comparer la naissance n° 248 de 1928 et le mariage n° 104 de 1949 à Freyming.','État civil de Freyming-Merlebach',civic],
  [21,'Creutzwald','Quel âge avait Gilbert Leydinger ?','Décès n° 18 du 23 mars 1935. Relever son âge et ses parents.','État civil de Creutzwald','https://www.creutzwald.fr/'],
  [22,'Freyming-Merlebach','Les parents de Sophie Walter','Merlebach, mariage n° 33 du 2 juillet 1932. Comparer les parents de Sophie et de Rose.','État civil de Freyming-Merlebach',civic],
@@ -25,7 +26,7 @@ const requests=[
  [5,'Freyming-Merlebach','Henri Müller et Marie Dorr','Vérifier leurs décès en 1911 et 1920 et les professions inscrites.','03 87 29 69 60',civic],
  [6,'Riedseltz','Mariage Crouvoisier et Hubsch','Consulter l’acte n° 6 du 22 mai 1923 pour relever les témoins et vérifier les prénoms complets des époux.','État civil de Riedseltz','https://www.service-public.fr/particuliers/vosdroits/F1432'],
  [15,'Juvelize','Les enfants Crouvoisier et les époux Robert','Contrôler trois naissances et deux décès dans les registres de Juvelize.','Mairie de Juvelize','https://lannuaire.service-public.gouv.fr/grand-est/moselle/51398bb3-bc43-4479-92c1-2bdcb518dcd8'],
- [18,'Duisbourg · Allemagne','Naissance de Guillaume Breyer','Hamborn, le 22 août 1897. Rechercher Wilhelm ou Guillaume dans les fonds 315 et 316.','Stadtarchiv Duisburg',S.DU3.url],
+ [18,'Duisbourg · Allemagne','Naissance de Guillaume Breyer','Hamborn, le 22 août 1897. Comparer le baptême n° 544 aux fonds 315 et 316 de l’état civil.','Stadtarchiv Duisburg',S.DU3.url],
  [19,'Pierrefitte-sur-Seine','Le dossier Breyer–Kupper','BB/11/9444, n° 15270 X 26. Les deux décrets du 5 janvier 1927 renvoient au même dossier.','Archives nationales',S.AN7.url],
  [7,'Forbach','Décès de Gérard','Acte n° 375 du 23 août 2016.','03 87 84 31 33',forbach]];
 data.letters.push(`Objet — Fonds des Houillères de Lorraine, sauvetage de Merlebach, avril 1962
@@ -139,6 +140,8 @@ Sehr geehrte Damen und Herren,
 
 für meine Familienforschung suche ich den Geburtseintrag von Wilhelm Breyer, in Frankreich Guillaume Breyer genannt. Laut den französischen Archives nationales wurde er am 22. August 1897 in Hamborn geboren. 1920 heiratete er in Merlebach in Lothringen Marie Kupper. 1927 war er dort als Bergmann wohnhaft.
 
+Der Taufeintrag Nr. 544 vom 9. September 1897 in St. Johann, Hamborn, nennt Christian Breyer und Josephine Sabine Trunzler als Eltern. Die Familie wohnte in Fahrn.
+
 Könnten Sie bitte im Geburtsregister des Standesamtes Hamborn (Bestand 315) nachsehen und mir mitteilen, ob auch Belegakten (Bestand 316) erhalten sind? Ich suche insbesondere die vollständigen Namen seiner Eltern, ihren Beruf, ihren Wohnort und etwaige Randvermerke.
 
 Bitte teilen Sie mir vorab die Kosten für die Recherche und eine digitale Kopie mit.
@@ -245,6 +248,20 @@ Könnten Sie bitte im Namensverzeichnis der Geburten von 1908 für Großrosseln 
 Bitte teilen Sie mir vorab mit, ob Kosten entstehen.
 
 Mit freundlichen Grüßen
+Nicolas Pieper`);
+data.letters.push(`Objet — Dossier du personnel de Guillaume Breyer, mineur à Merlebach en 1927
+
+Madame, Monsieur,
+
+Je recherche le dossier professionnel de Wilhelm dit Guillaume Breyer, né le 22 août 1897 à Hamborn en Allemagne. Son baptême à Saint-Jean de Hamborn nomme Christian Breyer et Josephine Sabine Trunzler. Il épouse Marie Kupper à Merlebach le 2 juin 1920. Les Archives nationales le disent mineur à Merlebach en janvier 1927, dossier de naturalisation 15270 X 26.
+
+Conservez-vous une fiche à son nom dans les fonds des compagnies minières ou des Houillères du bassin de Lorraine ? Je cherche en priorité la composition du foyer après janvier 1928. Parmi les enfants, je voudrais vérifier les mentions de Juliette, née le 9 novembre 1924, et de Marguerite Yvette, également écrite Ivette, née le 30 janvier 1928.
+
+Je m’intéresse aussi à ses postes, à ses logements et à l’existence éventuelle d’un portrait. Pourriez-vous m’indiquer les références, les modalités de consultation et les possibilités de reproduction pour la famille ?
+
+Merci de me prévenir avant tout frais.
+
+Bien cordialement,
 Nicolas Pieper`);
 function letter(i){let [,where,t,why,contact,url]=requests.find(r=>r[0]===i);modal(t,`<div class="eyebrow">${where}</div><p class="mt">${why}</p><p class="mt"><b>${contact}</b> · <a href="${url}" target="_blank" rel="noreferrer">Service ${ic('external')}</a></p><textarea id="model" rows="15" class="mt" aria-label="Demande modifiable">${e(data.letters[i])}</textarea><div class="row"><button class="btn" data-act="copy">Copier le texte</button><small>À compléter · aucun envoi automatique</small></div>`)}
 function archives(){return segments('archive',['Démarches','Sources','À vérifier'],archive)+[
