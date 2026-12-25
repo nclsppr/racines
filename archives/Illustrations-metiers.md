@@ -1,6 +1,6 @@
-# Quatre métiers en images
+# Cinq métiers en images
 
-Ces quatre gravures sont des évocations réalisées avec l’outil intégré ImageGen. Les personnes, le matériel et les lieux représentés sont imaginaires. Les professions et les dates figurent dans les documents cités sur les fiches. Le nom de la commune situe la scène et ne garantit aucune ressemblance avec un bâtiment réel.
+Ces gravures sont des évocations réalisées avec l’outil intégré ImageGen. Les personnes, le matériel et les lieux représentés sont imaginaires. Les professions et les dates figurent dans les documents cités sur les fiches. Le nom de la commune situe la scène et ne garantit aucune ressemblance avec un bâtiment réel.
 
 ## [Maçon à Altenstadt](../public/assets/metier-14.webp)
 
@@ -17,3 +17,7 @@ Illustration éditoriale originale pour un album de métiers en Lorraine et en A
 ## [Verrier en Lorraine](../public/assets/metier-17.webp)
 
 Illustration éditoriale originale pour un album de métiers en Lorraine et en Alsace. Une gravure sur bois ancienne, format paysage 3:2, pleine page à bords perdus. Bichromie stricte bleu de Prusse très sombre et ocre doré sur papier crème. Gravure au trait très fine, riche en tailles parallèles et hachures croisées, très lisible en vignette, forts contrastes et reflets du four. Aucun mot, cadre, logo, signature ou bord blanc. Costume et outils du milieu du XVIIᵉ siècle, chemise ample et tablier de cuir. Le personnage est anonyme, visage discret, anatomie naturelle, mains au travail, expression concentrée. Aucun élément moderne. Dans une verrerie forestière de Lorraine vers 1650. Au premier plan gauche un maître verrier adulte de profil souffle dans sa longue canne métallique continue légèrement inclinée, dont l’extrémité droite porte une petite bulle de verre ambrée lumineuse en train de s’arrondir. Sa bouche touche l’embout et ses mains gantées soutiennent le tube, loin de la boule de verre. Au second plan à droite, four maçonné à arche basse éclairée et pilettes de bois. Une étroite ouverture au fond laisse deviner la forêt. L’accent visuel est sur la bulle et le regard de l’artisan.
+
+## [Marchand à Saint-Avold](../public/assets/metier-18.webp)
+
+Gravure sur bois ancienne, format paysage 3:2, pleine page à bords perdus, bichromie stricte bleu de Prusse très sombre et ocre doré sur papier crème, trait très fin, tailles parallèles et hachures croisées, lisible en vignette, forts contrastes, soleil d'or rasant. Aucun mot, lettre, chiffre, cadre, logo, signature ou bord blanc. Personnage anonyme, visage discret, anatomie naturelle, aucun élément moderne. Saint-Avold en Lorraine en 1687, un marchand notable d'âge mûr, de trois quarts, chapeau à large bord, justaucorps sombre et rabat blanc, pèse des pièces sur une petite balance derrière un comptoir de bois chargé de rouleaux de drap et d'un registre fermé. Par la fenêtre, une petite ville lorraine et son abbaye. La balance éclairée est le point focal.

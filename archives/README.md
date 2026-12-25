@@ -11,7 +11,7 @@ Les documents accessibles dans ce dépôt sont en clair. Le site Cloudflare util
 
 ## Les illustrations
 
-Les [quatre nouvelles gravures de métiers](Illustrations-metiers.md) sont disponibles directement dans le dépôt, en complément des volumes ci-dessous.
+Les [cinq nouvelles gravures de métiers](Illustrations-metiers.md) sont disponibles directement dans le dépôt, en complément des volumes ci-dessous.
 
 Les 31 volumes non chiffrés `Illustrations-Racines.7z.001` à `.031` contiennent les 19 images originales, dont les 14 gravures de métiers, les deux décors et trois essais. Placer toutes les parties dans le même dossier puis ouvrir la première avec 7-Zip, Keka ou un lecteur compatible. Pour vérifier les parties sur macOS, exécuter `shasum -a 256 -c SHA256SUMS` depuis le dossier `archives`.
 

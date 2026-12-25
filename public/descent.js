@@ -7,7 +7,7 @@ const memories=[
  {at:1866,src:'3-0',title:'Auguste, le plombier',text:'Né à Sarrelouis en 1866, il s’installe à Merlebach en 1903.',link:'data-id="8"'},
  {at:1822,src:'metier-3',title:'Les cloutiers Muller',text:'Pierre, François, puis un autre Pierre, qui finira mineur.',link:'data-dossier="muller"'},
  {at:1787,src:'metier-7',title:'Jean Dor, tisserand de lin',text:'Il naît à Freistroff en 1787.',link:'data-id="76"'},
- {at:1687,src:'lorraine',title:'Mathias Becker',text:'Marchand, il est maire de Saint-Avold en 1687.',link:'data-id="1174"'},
+ {at:1687,src:'metier-18',title:'Mathias Becker',text:'Marchand, il est maire de Saint-Avold en 1687.',link:'data-id="1174"'},
  {at:1620,src:'metier-17',title:'Didier Bonhomme, verrier',text:'Né à Creutzwald en 1620 selon des arbres encore à vérifier.',link:'data-dossier="bonhomme"'}
 ];
 const GROUND='#0a1724',calm=matchMedia('(prefers-reduced-motion:reduce)');
@@ -252,13 +252,12 @@ function mountSky(){
 
   /* Pictures buried at their own date */
   const frames=memories.map((m,i)=>{
-   const u={uMap:{value:texture(lite[m.src]||images[m.src],t=>{const a=t.image.width/t.image.height;u.uCrop.value.set(Math.min(1,1.25/a),Math.min(1,a/1.25))})},uCrop:{value:new T.Vector2(1,1)},uOn:{value:0},uDuo:{value:m.src==='lorraine'?1:0}};
+   const u={uMap:{value:texture(lite[m.src]||images[m.src],t=>{const a=t.image.width/t.image.height;u.uCrop.value.set(Math.min(1,1.25/a),Math.min(1,a/1.25))})},uCrop:{value:new T.Vector2(1,1)},uOn:{value:0}};
    const f=new T.Mesh(new T.PlaneGeometry(1.65,1.4),shader({transparent:true,depthTest:false,depthWrite:false,vertexShader:'varying vec2 vQ;varying vec3 vP;void main(){vQ=position.xy;vec4 p=modelMatrix*vec4(position,1.);vP=p.xyz;gl_Position=projectionMatrix*viewMatrix*p;}',fragmentShader:`
-    uniform sampler2D uMap;uniform vec2 uCrop;uniform float uOn,uDuo;varying vec2 vQ;varying vec3 vP;
+    uniform sampler2D uMap;uniform vec2 uCrop;uniform float uOn;varying vec2 vQ;varying vec3 vP;
     void main(){vec2 at=vQ/vec2(1.25,1.)+.5,e=min(at,1.-at)*vec2(1.25,1.);float edge=min(e.x,e.y);
      if(edge<.006+.008*noise(at*34.)){float far=length(max(-e,0.));gl_FragColor=vec4(INK*.5,uOn*.72*pow(1.-smoothstep(0.,.2,far),1.6));return;}
      vec2 uv=(at-.5)*uCrop+vec2(.5,1.-uCrop.y*.5-(1.-uCrop.y)*.28);vec3 c=texture2D(uMap,uv).rgb;float lum=dot(c,vec3(.3,.59,.11));
-     c=mix(c,mix(INK,mix(BLUE,GOLD,at.y),lum)*(.5+lum),uDuo);
      float d=length(uLamp.xy-vP.xy);c*=.5+.62/(1.+d*d*.0005);
      c=mix(c,INK*.7,step(edge,.03));c=mix(c,GOLD,step(.018,edge)*step(edge,.026));
      gl_FragColor=vec4(c,uOn);}`},u));

@@ -1,6 +1,6 @@
 # Racines
 
-Arbre généalogique de la famille Pieper et Leydinger.
+Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## Les familles
 
