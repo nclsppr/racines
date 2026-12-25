@@ -60,6 +60,8 @@ Chaque génération renvoie aux sources consultées. Les familles dont le lien r
 - [Les naissances autour de Berghaupten](https://racines.pieper.fr/#berghaupten) · [Georg et son parrain en 1869](https://racines.pieper.fr/#georgberghaupten) · [Le mariage de Louise Walter et Jacques Pierre Flaus](https://racines.pieper.fr/#mariagelouise) · [Emma sous deux noms à Metz](https://racines.pieper.fr/#emmametz) · [Robert Jacques](https://racines.pieper.fr/#robertflaus) · [Jacqueline Odile](https://racines.pieper.fr/#jacquelineflaus)
 - [Lucien, Rose et les deux pistes de Berghaupten](https://racines.pieper.fr/#rosewalter) · [Le remariage d’Anton](https://racines.pieper.fr/#remariageanton) · [Les registres avant 1810](https://racines.pieper.fr/#registresbade)
 - [Émile à la mine en 1937](https://racines.pieper.fr/#mineuremile) · [Marguerite et ses sept enfants à Freyming dès 1931](https://racines.pieper.fr/#mohr1931)
+- [La mère de Theresia Suhm](https://racines.pieper.fr/#magdalenabayer) · [Le plan des prés de Schwärzenbach](https://racines.pieper.fr/#eausuhm) · [Les sept enfants Wüßler](https://racines.pieper.fr/#filleulswussler)
+- [Erich au concours de Noël](https://racines.pieper.fr/#noelerich) · [Les bordereaux des mineurs](https://racines.pieper.fr/#salairesmine) · [Le tribunal de Gengenbach](https://racines.pieper.fr/#registre219)
 - [Deux Pierre Kupper](https://racines.pieper.fr/#deuxpierrekupper) · [Les six enfants de Suzanne Hector](https://racines.pieper.fr/#sixhector) · [Deux Nicolas et une annonce en 1939](https://racines.pieper.fr/#cuvelette1939)
 - [Léon Pfeiffer en 1916](https://racines.pieper.fr/#leonpfeiffer) · [Paul et les anciens combattants](https://racines.pieper.fr/#betting1930) · [Les pigeons de Jean](https://racines.pieper.fr/#diplomejean)
 - [Les trois Jacques Albrecht](https://racines.pieper.fr/#troisjacques) · [Le café de Saint-Avold](https://racines.pieper.fr/#cafealbrecht) · [Le vol de Moulins en 1936](https://racines.pieper.fr/#volmoulins)
@@ -143,7 +145,7 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 4484 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 4548 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3037 personnes, dont 1374 fiches dans l’ascendance et 1663 proches, réparties sur 1204 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)

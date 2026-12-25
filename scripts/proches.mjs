@@ -287,6 +287,9 @@ for(const [alias,ref] of Object.entries({remariageanton:'RWG30',decesanton:'RWG3
   assert(dossiers[book].paths.some(([,rows])=>rows.some(([i])=>i===n)));
 }
 assert(walterTable().includes(S.WUS1.url));
+for(const code of ['SWN1','SWN5','SWN7','SWN9','SWN11','BAW15','SWN12'])assert(wusslerBirths().includes(S[code].url));
+assert(kinzigGenerations().includes('Magdalena Bayer'));
+assert(wusslerBirths().includes('Acte n° 204'));
 assert(berghaupten.includes('Maria Anna Zopf'));
 assert(dossiers.parentsrose.sections[passagesDirects.mariaannazopf[1]][2].includes('AWZ4'));
 assert(dossiers.parentsrose.sections[passagesDirects.rosewalter[1]][2].includes('L9'));

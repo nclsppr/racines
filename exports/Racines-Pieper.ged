@@ -839,6 +839,9 @@
 1 SOUR @SLY14@
 1 SOUR @SLY15@
 1 SOUR @SLY16@
+1 SOUR @SEXN6@
+1 SOUR @SEXN7@
+1 SOUR @SEXN8@
 0 @I13@ INDI
 1 NAME Rose /WALTER/
 2 GIVN Rose
@@ -1615,7 +1618,8 @@
 2 CONC évrier. La recherche Filae avec Georges comme père retrouve son mariage avec Émile Pierre Leydinger et les mariages de Sophie et d’Anne Marie. La table de Merlebach inscrit un acte au nom de Georges Walter le 2 août 1951, sous le n
 2 CONC ° 97. Neuf jours après, le journal de Gengenbach annonce à Berghaupten une messe pour Georg Walter, mineur mort en Lorraine. Le second journal le dit du village. L’acte de décès permettrait de vérifier le nom de son épouse et ce
 2 CONC lui de ses parents. Les homonymes ne sont pas réunis. À Joussé, l’index ne donne pas l’âge de Georges Walter. Un homme du même nom né en 1915 à Merlebach avait alors 24 ans. À Berghaupten, le décès n° 18 de 1869 renvoi
-2 CONC e à un homme de 76 ans. Il ne concerne pas l’enfant né en avril sous le même numéro. Le lien avec cet enfant reste à démontrer.
+2 CONC e à un homme de 76 ans. Il ne concerne pas l’enfant né en avril sous le même numéro. Le lien avec cet enfant reste à démontrer. La forme « Merlenbach » des annonces est celle de Merlebach dans l’annuaire allemand Meyers. Le t
+2 CONC ribunal compétent pour la commune se trouvait à Forbach.
 1 SOUR @SBLB16@
 1 SOUR @SBLB17@
 1 SOUR @SWUS2@
@@ -1652,6 +1656,10 @@
 1 SOUR @SFI15@
 1 SOUR @SLY1@
 1 SOUR @SLY2@
+1 SOUR @SKCP6@
+1 SOUR @SKCP7@
+1 SOUR @SKCP8@
+1 SOUR @SKCP3@
 0 @I27@ INDI
 1 NAME Anne /WUSSLER/
 2 GIVN Anne
@@ -1695,6 +1703,9 @@
 1 SOUR @SWA1@
 1 SOUR @SLY2@
 1 SOUR @SLY66@
+1 SOUR @SKCP6@
+1 SOUR @SKCP7@
+1 SOUR @SKCP8@
 0 @I28@ INDI
 1 NAME Jean-Baptiste /CROUVOISIER/
 2 GIVN Jean-Baptiste
@@ -29614,6 +29625,8 @@
 2 SOUR @SMV14@
 2 SOUR @SEMV1@
 2 SOUR @SRO1@
+2 SOUR @SEXN5@
+2 SOUR @SEXN1@
 1 DEAT
 2 DATE 8 DEC 1944
 2 PLAC Environs d’Aix-la-Chapelle, Allemagne
@@ -29625,6 +29638,8 @@
 2 SOUR @SMV14@
 2 SOUR @SEMV1@
 2 SOUR @SRO1@
+2 SOUR @SEXN5@
+2 SOUR @SEXN1@
 1 OCCU Militaire incorporé de force
 2 SOUR @SLY84@
 2 SOUR @SDEF3@
@@ -29634,11 +29649,14 @@
 2 SOUR @SMV14@
 2 SOUR @SEMV1@
 2 SOUR @SRO1@
+2 SOUR @SEXN5@
+2 SOUR @SEXN1@
 1 FAMC @F12@
 2 STAT challenged
 1 FAMS @F960002@
-1 NOTE Un Erich Leidinger obtient le certificat d’études avec mention bien à Merlebach en juillet 1929. Il pourrait s’agir de lui. Nommé Erick dans la fiche de Mémoire des Hommes, qui précise son grade de soldat. Mort pour la France. L
-2 CONC e dossier AC 21 P 226629 est conservé par le Service historique de la Défense. Décès transcrit à Puttelange-aux-Lacs.
+1 NOTE Le palmarès du concours de Noël mentionne un écolier nommé Erich Leidinger à Freyming en janvier 1925. Le garçon né en juin 1915 aurait alors neuf ans et demi. Un Erich Leidinger obtient le certificat d’études avec mention bie
+2 CONC n à Merlebach en juillet 1929. Il pourrait s’agir de lui. Nommé Erick dans la fiche de Mémoire des Hommes, qui précise son grade de soldat. Mort pour la France. Le dossier AC 21 P 226629 est conservé par le Service historique de l
+2 CONC a Défense. Décès transcrit à Puttelange-aux-Lacs.
 1 SOUR @SLY84@
 1 SOUR @SDEF3@
 1 SOUR @SAE1@
@@ -29647,6 +29665,8 @@
 1 SOUR @SMV14@
 1 SOUR @SEMV1@
 1 SOUR @SRO1@
+1 SOUR @SEXN5@
+1 SOUR @SEXN1@
 0 @I960006@ INDI
 1 NAME Sophie /PORTA/
 2 GIVN Sophie
@@ -66437,6 +66457,10 @@
 1 SOUR @SFI15@
 1 SOUR @SLY1@
 1 SOUR @SLY2@
+1 SOUR @SKCP6@
+1 SOUR @SKCP7@
+1 SOUR @SKCP8@
+1 SOUR @SKCP3@
 1 SOUR @SBLB4@
 1 SOUR @SBAW2@
 1 SOUR @SBAW12@
@@ -88719,4 +88743,196 @@
 0 @SKUX85@ SOUR
 1 TITL Metzer freies Journal, 11 février 1936, p. 6 • Assemblée générale de la section de Saint-Avold, élection d’Engler à la présidence et d’Albrecht à la vice-présidence
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dk47p7h7g8xd2x1p/p6.item.r=Albrecht
+0 @SSWN1@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissance de Magdalena Wüßler le 4 mai 1839, n° 83, p. 343, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-345
+0 @SSWN2@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1839, Wüßler Magdalena, p. 343, colonne de droite sur la page de gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-378
+0 @SSWN3@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, baptême de Magdalena Wüßler le 22 avril 1836, n° 79, p. 27, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-226
+0 @SSWN4@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1836, Wüßler Magdalena, p. 27, colonne de droite sur la page de gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-253
+0 @SSWN5@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, Franziska Wüßler, naissance le 27 et baptême le 28 février 1832, n° 26, p. 7 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-67
+0 @SSWN6@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1832, Wüßler Franziska, p. 7, dernière colonne
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-87
+0 @SSWN7@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissance et baptême de M. Anna Wüßler le 8 avril 1833, n° 34, p. 12 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-95
+0 @SSWN8@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1833, Wüßler M. Anna, p. 12, à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-122
+0 @SSWN9@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissance et baptême de Wilhelm Wüßler le 8 mai 1834, n° 75, p. 26 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-137
+0 @SSWN10@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1834, Wüßler Wilhelm, p. 26, dernière colonne
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-169
+0 @SGSU1@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1627, Gengenbach, décès de Magdalena, épouse du cultivateur Michael Suhm, 21 juin 1819, p. 19, n° 83, à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-179
+0 @SGSU2@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1627, Gengenbach, table de 1819, lettre B à droite, Magdalena, juste après Georg Brüderle, p. 19
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-189
+0 @SGSU3@ SOUR
+1 TITL Generallandesarchiv Karlsruhe • 229 n° 84912, requête d’Ignaz Wöhrle contre Michael Suhm de Schwärzenbach, en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=4-4466476-2
+0 @SGSU4@ SOUR
+1 TITL Generallandesarchiv Karlsruhe • 229 n° 84912, signature d’Ignaz Wöhrle à Reichenbach en décembre 1818 et début du procès-verbal de 1819
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=4-4466476-3
+0 @SGSU5@ SOUR
+1 TITL Generallandesarchiv Karlsruhe • 229 n° 84912, dossier du droit d’irrigation, plan à la plume, à droite, nom de Michael Suhm en haut à gauche du dessin
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=4-4466476-4
+0 @SGSU6@ SOUR
+1 TITL Generallandesarchiv Karlsruhe • 229 n° 38001, Michael Späth de Haigerach et le curé Freistetter, Gengenbach, octobre 1831, feuillet de droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=4-4274009-2
+0 @SGSU7@ SOUR
+1 TITL Filae • Registres du pays de Bade, Michael Suhm cité comme conjoint dans un décès en 1819 avec Magdalena Bayer comme épouse en critères de recherche
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&pfn=Magdalena&sy=1819&ey=1819
+0 @SGSU8@ SOUR
+1 TITL Filae • Registres du pays de Bade, mariage de Theresia Suhm avec les noms de Michael Suhm, Magdalena Bayer et Späth en critères, année 1828
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Michael&mln=Bayer&mfn=Magdalena&pln=Spath&sy=1828&ey=1828&yf=5
+0 @SGSU9@ SOUR
+1 TITL Filae • Magdalena Bayer, recherche par le nom de Michael Suhm, une mention de mère dans les registres du pays de Bade et un mariage dans les relevés allemands
+1 NOTE https://www.filae.com/search?ln=Bayer&fn=Magdalena&pln=Suhm&pfn=Michael
+0 @SGSU10@ SOUR
+1 TITL Commune de Gengenbach • La vallée de Reichenbach et ses hameaux
+1 NOTE https://www.stadt-gengenbach.de/unsere-stadt/ortschaften/reichenbach
+0 @SGSU11@ SOUR
+1 TITL Wikipédia en allemand • Reichenbach, liste des maires, Michael Suhm de 1814 à 1818, relevé à vérifier aux archives municipales
+1 NOTE https://de.wikipedia.org/wiki/Reichenbach_(Gengenbach)#B%C3%BCrgermeister_und_Ortsvorsteher
+0 @SGSU12@ SOUR
+1 TITL Staatsarchiv Freiburg • B 704/1 n° 1050, demande de Michael Späth de Haigerach pour ouvrir son moulin privé à la clientèle, dossier 1817–1838
+1 NOTE https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?bestand=7468&sprungId=1158023
+0 @SGSU13@ SOUR
+1 TITL Staatsarchiv Freiburg • B 20/1 n° 7936, transmission de biens de Michael Suhm à Reichenbach, dossier 1846–1849
+1 NOTE https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?bestand=7117&sprungId=2121138
+0 @SKCP1@ SOUR
+1 TITL Badische Landesbibliothek • Règlement des registres du pays de Bade du 2 janvier 1900, Annexe 1, §§ 12 et 13, en-tête du registre et distinction des homonymes, p. 37
+1 NOTE https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/789688
+0 @SKCP2@ SOUR
+1 TITL Badische Landesbibliothek • Règlement des registres du pays de Bade du 2 janvier 1900, Annexe 1, §§ 14 à 16, observations sur une copie destinée à une nouvelle inscription, p. 38
+1 NOTE https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/789689
+0 @SKCP3@ SOUR
+1 TITL Badische Landesbibliothek • Règlement des registres du pays de Bade du 2 janvier 1900, Formulaire du registre des régimes matrimoniaux, p. 42
+1 NOTE https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/789693
+0 @SKCP4@ SOUR
+1 TITL Badische Landesbibliothek • Règlement des registres du pays de Bade du 2 janvier 1900, § 13, références du dossier à porter au registre, p. 4
+1 NOTE https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/789655
+0 @SKCP5@ SOUR
+1 TITL Badische Landesbibliothek • Règlement des registres du pays de Bade du 2 janvier 1900, § 20, les références omises dans la publication, p. 6
+1 NOTE https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/789657
+0 @SKCP6@ SOUR
+1 TITL Meyers Orts- und Verkehrs-Lexikon, t. II, p. 172 • Merlenbach, localité n° 1, colonne de gauche, état civil et tribunal de Forbach
+1 NOTE https://www.meyersgaz.org/entrypdf/20172014
+0 @SKCP7@ SOUR
+1 TITL Meyers Gazetteer • Merlenbach en Lorraine, transcription et clé des abréviations
+1 NOTE https://www.meyersgaz.org/place/20172014
+0 @SKCP8@ SOUR
+1 TITL Brockhaus • Merlenbach, nom allemand de Merlebach
+1 NOTE https://brockhaus.de/ecs/enzy/article/merlenbach
+0 @SKCP9@ SOUR
+1 TITL Karlsruher Zeitung, supplément du 25 mai 1905 • Josef Vetter et Luise née Walter, Berghaupten, registre I, p. 232
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1783226
+0 @SKCP10@ SOUR
+1 TITL Amtsgericht Gengenbach • Les registres tenus par le tribunal, dont le Güterrechtsregister
+1 NOTE https://amtsgericht-gengenbach.justiz-bw.de/pb/,Lde/Startseite/Amtsgericht/Zustaendigkeit
+0 @SKCP11@ SOUR
+1 TITL Le Courrier de Metz du 27 juillet 1912 • Naissances de Metz, Louise, fille du surveillant Georges Walter · p. 5
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dwmwhn98crsb7fng/p5.item.r=Walter
+0 @SKCP12@ SOUR
+1 TITL Le Messin du 30 juillet 1912 • État civil de Metz, Louise Walter · p. 3
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d1d578zmx5wtlgc9/p3.item.r=Walter
+0 @SKCP13@ SOUR
+1 TITL Le Courrier de Metz du 6 septembre 1913 • Naissances de Metz, Sophie, fille du surveillant Georges Walter · p. 5
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dl43hwn6j869hmpt/p5.item.r=Walter
+0 @SKCP14@ SOUR
+1 TITL Le Messin du 8 septembre 1913 • État civil de Metz, Sophie Walter · p. 3
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dbvph4lkwqv229vt/p3.item.r=Walter
+0 @SEXN1@ SOUR
+1 TITL Metzer freies Journal, 18 décembre 1924 • En haut à gauche, règlement du concours de Noël des enfants, les joies de l’hiver en français et en allemand · p. 2
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d8jxpmz58qlt927c/p2.item.r=Freunde
+0 @SEXN2@ SOUR
+1 TITL Metzer freies Journal, 25 décembre 1924 • Rappel du concours de Noël · p. 1
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dgfhwtgr3k8r9q2f/p1.item.r=Weihnachtspreisausschreiben
+0 @SEXN3@ SOUR
+1 TITL Metzer freies Journal, 30 décembre 1924 • Clôture du concours · p. 2
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dzcq0rgs2tzjrjms/p2.item.r=Einsendungen
+0 @SEXN4@ SOUR
+1 TITL Metzer freies Journal, 3 janvier 1925 • Début du palmarès de Noël · p. 2
+1 NOTE https://kiosque.limedia.fr/ark:/79345/df776h084dqp0gth/p2.item.r=Preise
+0 @SEXN5@ SOUR
+1 TITL Metzer freies Journal, supplément du 4 janvier 1925 • Suite du palmarès de Noël, quatrième colonne, Erich Leidinger de Freyming · p. 2
+1 NOTE https://kiosque.limedia.fr/ark:/79345/ddw095b5jrv3jlh2/p2.item.r=Leidinger
+0 @SEXN6@ SOUR
+1 TITL Archives nationales • Fiches de comptes individuels, périmètre des caisses locales d’Alsace et de Moselle, p. 6
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_061781#page=6
+0 @SEXN7@ SOUR
+1 TITL Archives nationales • Bordereaux de cotisations des mines, 1914–1966, versement 19980541, p. 4
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_009891#page=4
+0 @SEXN8@ SOUR
+1 TITL Archives nationales • Sarre et Moselle, n° 576, 19980541/571 à 578, p. 25
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_009891#page=25
+0 @SEXN9@ SOUR
+1 TITL Archives nationales • Petite-Rosselle, n° 892, 19980541/599 à 605, p. 28
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_009891#page=28
+0 @SEXN10@ SOUR
+1 TITL Archives nationales • Houillères du bassin de Lorraine, direction générale du personnel, n° 1551, 19980541/651 à 654, p. 35
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_009891#page=35
+0 @SEXN11@ SOUR
+1 TITL Archives nationales • Bordereaux complémentaires, Sarre et Moselle, 19980541/664, p. 37
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_009891#page=37
+0 @SEXN12@ SOUR
+1 TITL Archives nationales • Bordereaux complémentaires, Petite-Rosselle et Houillères du bassin de Lorraine, 19980541/668, p. 38
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_009891#page=38
+0 @SEXN13@ SOUR
+1 TITL Archives nationales • Salle des microfilms de Pierrefitte-sur-Seine, modalités de consultation
+1 NOTE https://www.archives-nationales.culture.gouv.fr/salle-des-microfilms
+0 @SGSU14@ SOUR
+1 TITL Filae • Mariages en Allemagne, 1558–1929, recherche de Michael Suhm avec Magdalena Bayer comme épouse en 1805
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&pfn=Magdalena&sy=1805&ey=1805&yf=5
+0 @SGSU15@ SOUR
+1 TITL Filae • Mariages en Allemagne, 1558–1929, recherche de Magdalena Bayer avec Michael Suhm comme époux en 1805
+1 NOTE https://www.filae.com/search?ln=Bayer&fn=Magdalena&pln=Suhm&pfn=Michael&sy=1805&ey=1805&yf=5
+0 @SEXN14@ SOUR
+1 TITL Houillères du bassin de Lorraine • L’épopée du charbon à Freyming-Merlebach, septembre 2003, p. 8, la cité Reumaux et les sièges d’exploitation de Sarre et Moselle
+1 NOTE https://www.declic-communication.fr/wp-content/uploads/2021/10/BrochureFinDuCharbonAFreymingMerlebachHistoireDhommes_compressed.pdf#page=10
+0 @SEXN15@ SOUR
+1 TITL Archives nationales • Hommes et femmes de la mine, correspondance des années de naissance et des bobines du versement 19980542, tableau XLSX, lignes 96 à 106
+1 NOTE https://girophares.archives-nationales.culture.gouv.fr/ressources/hommes-et-femmes-de-la-mine/832
+0 @SEXN16@ SOUR
+1 TITL Archives nationales • Hommes et femmes de la mine, campagne de transcription des comptes individuels
+1 NOTE https://girophares.archives-nationales.culture.gouv.fr/hommes-et-femmes-de-la-mine
+0 @SGSU16@ SOUR
+1 TITL Archevêché de Fribourg • Registres paroissiaux, microfilms et modalités de consultation
+1 NOTE https://www.ebfr.de/erzdioezese-freiburg/erzbischoefliches-ordinariat/stabsstelle-archive-bibliotheken-schriftgutverwaltung/erzb-archiv/familienforschung/
+0 @SSWN11@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, Carolina Wüßler, naissance le 15 et baptême le 16 janvier 1836, n° 15, p. 6 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-213
+0 @SSWN12@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, naissance et baptême de Catharina Wüßler le 22 octobre 1843, n° 175, p. 648 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-284
+0 @SSWN13@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, table alphabétique des naissances de 1843, Wüßler Catharina, n° 175, en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-312
+0 @SGSU17@ SOUR
+1 TITL Kastners • Notes des mariages de Gengenbach, registres catholiques de 1773 à 1832, film 891256, DGS 8098171, lot M94363-4
+1 NOTE https://www.kastners.info/schwarzwald.html#F5811
+0 @SGSU18@ SOUR
+1 TITL FamilySearch • Recherche à mener dans les mariages de Gengenbach en 1805, lot M94363-4, noms Suhm et Bayer, consultation selon les droits d’accès
+1 NOTE https://www.familysearch.org/search/record/results?count=50&q.batchNumber=M943634&q.surname=Suhm&q.spouseSurname=Bayer&q.marriageLikeDate.from=1805&q.marriageLikeDate.to=1805
+0 @SGSU19@ SOUR
+1 TITL Generallandesarchiv Karlsruhe • 229 n° 84912, partage de l’eau du Thalbach, 150 et 18 heures par semaine, fin du dossier
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=4-4466476-8
+0 @SGSU20@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, acte n° 117, Theres Suhm née le 15 octobre 1812 à Ohlsbach, baptisée le 16, en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-98
+0 @SGSU21@ SOUR
+1 TITL Ancestry • Theresia Suhm, fille de Michael Suhm et Christina Kaufeisen, date donnée au 16 octobre 1812
+1 NOTE https://www.ancestry.com/genealogy/records/theresia-suhm-24-2p6qwm
 0 TRLR
