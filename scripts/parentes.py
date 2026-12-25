@@ -239,6 +239,28 @@ unions.extend([
  (964007,960291,960289,'4 FEB 1929','Freyming','CAV5 CAV8 CAV15'),
  (964008,960290,None,None,None,'CAV7 CAV10 CAV11 CAV13')
 ])
+# Les deux unions de Nikolaus Langenfeld et les couples de Limbach.
+people.extend([
+ (965001,82,True,'Anna','LANGENFELD','F',('20 FEB 1788','Rappweiler (Sarre)'),('4 MAR 1824','Mühlfeld'),'','LAGF1 LIMB235','Aînée des quatre enfants cités dans le relevé pour Nikolaus et Barbara. Les dates précises restent à vérifier.'),
+ (965002,82,True,'Barbara','LANGENFELD','F',('26 MAY 1789','Rappweiler (Sarre)'),('2 DEC 1821','Rappweiler (Sarre)'),'','LAGF1 KONF112','Barbara est aussi le prénom de sa mère. Le relevé date sa mort de 1821, comme celle de son père.'),
+ (965003,82,True,'Maria','LANGENFELD','F',('23 FEB 1801','Rappweiler (Sarre)'),('10 JUL 1854','Mettnich (Sarre)'),'','LAGF1 LIMB235','Sœur proposée pour Peter. Elle serait la tante de Maria Langenfeld, née en 1822 à Limbach.'),
+ (965004,None,False,'Maria','OSWALD','F',('14 FEB 1778','Zwalbach (Sarre)'),('13 NOV 1830','Rappweiler (Sarre)'),'','LAGF1 LIMB269 KONF157 LIMB108','Fille de Johann Oswald et de Magdalena Lauer selon le relevé familial. L’index de Limbach la donne pour épouse de Peter Görgen puis de Nikolaus Langenfeld.'),
+ (965005,964009,True,'Katharina','LANGENFELD','F',('3 OCT 1811','Rappweiler (Sarre)'),('5 MAR 1858','Limbach (Sarre)'),'','LAGF1 LIMB234 LIMB129 LIMB69','Demi-sœur possible de Peter. L’index de Limbach lui donne deux époux, Johann Willibrord Heck et Anton Busche.'),
+ (965006,964009,True,'Johann','LANGENFELD','M',('1817','Rappweiler (Sarre)'),None,'','LAGF1 KONF112','Le relevé familial le rattache au second mariage de Nikolaus, avec Maria Oswald. Même prénom que son grand-père présumé.'),
+ (965007,None,False,'Peter','GÖRGEN','M',('23 FEB 1771','Rappweiler (Sarre)'),('24 JAN 1809','Rappweiler (Sarre)'),'','LAGF1 LIMB108 LIMB269','Premier époux de Maria Oswald. Mariage en 1799 à Weierweiler selon le relevé familial.'),
+ (965008,None,False,'Johann Willibrord','HECK','M',('1811','Limbach (Sarre)'),None,'','LIMB129 LIMB234','Premier époux de Katharina Langenfeld, en 1834. Le lien avec Eva Heck reste inconnu.'),
+ (965009,None,False,'Anton','BUSCHE','M',('1806','Holz (Sarre)'),None,'','LIMB69 LIMB234','Après son mariage de 1829 avec Johannetta Dräger, il se remarie avec Katharina Langenfeld après 1846.'),
+ (965010,None,False,'Johann','KLINKNER','M',('1754','Limbach (Sarre)'),None,'','LIMB207 LIMB54','Premier époux d’Agnes Brill selon l’index de Limbach.'),
+ (965011,None,False,'Johannetta','DRÄGER','F',('1810','Dirmingen (Sarre)'),None,'','LIMB69 LIMB79','Première épouse d’Anton Busche en 1829.'),
+])
+unions.extend([
+ (964009,164,965004,'1811','Weierweiler (Sarre)','LAGF1 LIMB235 LIMB269 KONF113 KONF157'),
+ (964010,965007,965004,'1799','Weierweiler (Sarre)','LAGF1 LIMB108 LIMB269'),
+ (964011,965008,965005,'1834','','LIMB129 LIMB234'),
+ (964012,965009,965005,'AFT 1846','','LIMB69 LIMB234'),
+ (964013,965010,167,'1775','','LIMB54 LIMB207'),
+ (964014,965009,965011,'1829','','LIMB69 LIMB79')
+])
 import siewiller
 people.extend(siewiller.people)
 unions.extend(siewiller.unions)

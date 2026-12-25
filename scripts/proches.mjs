@@ -58,6 +58,8 @@ for(const [child,parent] of [[960094,46],[960117,960091],[960125,960094],[960124
 }
 assert.equal(kinship.get(960128).get(960154).role,'Union');
 assert.equal(P[187].birth,'25 MAR 1783');
+for (const [a,b] of [[965001,164],[965002,165],[965003,164],[965005,164],[965006,965004]])assert(kinship.get(a).get(b).possible);
+assert.equal(kinship.get(965010).get(167).role,'Union');
 assert(kinship.get(187).get(960088).possible);
 assert.equal(kinship.get(960075).get(960084).role,'Parents');
 assert.equal(kinship.get(960080).get(960087).role,'Parents');

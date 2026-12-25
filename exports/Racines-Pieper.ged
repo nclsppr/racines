@@ -1128,6 +1128,8 @@
 1 BIRT
 2 DATE 31 OCT 1858
 2 PLAC Holz, Sarre, Allemagne
+2 SOUR @SLGF1@
+2 SOUR @SLGF2@
 2 SOUR @SKG7@
 2 SOUR @SKG8@
 2 SOUR @SSB3@
@@ -1855,11 +1857,13 @@
 1 BIRT
 2 DATE 1 SEP 1821
 2 PLAC Sulzbach, Sarre, Allemagne
+2 SOUR @SLGF1@
 2 SOUR @SLB1@
 2 SOUR @SSB3@
 1 DEAT
 2 DATE 1 MAR 1865
 2 PLAC Sulzbach, Sarre, Allemagne
+2 SOUR @SLGF1@
 2 SOUR @SLB1@
 2 SOUR @SSB3@
 1 FAMS @F20@
@@ -1879,25 +1883,38 @@
 1 BIRT
 2 DATE 8 MAY 1822
 2 PLAC Limbach, Sarre, Allemagne
-2 SOUR @SLB1@
+2 SOUR @SLIMB234@
 2 SOUR @SSB3@
+2 SOUR @SLIMB235@
+2 SOUR @SLIMB129@
+2 SOUR @SLGF2@
+2 SOUR @SLGF3@
+2 SOUR @SLB1@
 1 DEAT
 2 DATE 6 NOV 1881
 2 PLAC Holz, Sarre, Allemagne
-2 SOUR @SLB1@
+2 SOUR @SLIMB234@
 2 SOUR @SSB3@
+2 SOUR @SLIMB235@
+2 SOUR @SLIMB129@
+2 SOUR @SLGF2@
+2 SOUR @SLGF3@
+2 SOUR @SLB1@
 1 FAMC @F41@
 2 STAT challenged
 1 FAMS @F20@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mère de Christian. Une Maria Langenfeld née à Limbach épouse Nikolaus Breyer en 1852 et meurt à Holz, le village natal de Christian. Un second arbre la fait naître le 7 mai. L’identité reste probable tant que la naissance de Chr
-2 CONC istian n’est pas lue.
+2 CONC istian n’est pas lue. Les époux sont inscrits tous les deux dans l’index de Limbach. À la lettre L, Maria est donnée comme née sur place en 1822.
+1 SOUR @SLIMB234@
+1 SOUR @SSB3@
+1 SOUR @SLIMB235@
+1 SOUR @SLIMB129@
 1 SOUR @SLGF2@
 1 SOUR @SLGF3@
 1 SOUR @STR5@
 1 SOUR @SLB1@
-1 SOUR @SSB3@
 0 @I42@ INDI
 1 NAME Paul /TRUNZLER/
 2 GIVN Paul
@@ -2740,17 +2757,31 @@
 2 SURN LANGENFELD
 1 SEX M
 1 BIRT
-2 DATE 1796
+2 DATE 29 APR 1796
 2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLIMB235@
+2 SOUR @SLIMB129@
+2 SOUR @SLAGF1@
+2 SOUR @SLGF2@
+2 SOUR @SLGF3@
 1 DEAT
-2 DATE 1835
+2 DATE 19 FEB 1835
 2 PLAC Holz, Sarre, Allemagne
+2 SOUR @SLIMB235@
+2 SOUR @SLIMB129@
+2 SOUR @SLAGF1@
+2 SOUR @SLGF2@
+2 SOUR @SLGF3@
 1 FAMC @F82@
 2 STAT challenged
 1 FAMS @F41@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Maria selon deux arbres en ligne. Il meurt lui aussi à Holz.
+1 NOTE Le relevé d’aschum place la naissance de Peter à Rappweiler le 29 avril 1796 et sa mort à Holz le 19 février 1835. Il donne Nikolaus Langenfeld et Barbara Barth pour parents. Le répertoire de Limbach confirme le lieu et l’anné
+2 CONC e de naissance et le mariage avec Eva Heck en 1816. Les jours précis restent à contrôler.
+1 SOUR @SLIMB235@
+1 SOUR @SLIMB129@
+1 SOUR @SLAGF1@
 1 SOUR @SLGF2@
 1 SOUR @SLGF3@
 0 @I83@ INDI
@@ -2760,14 +2791,29 @@
 1 SEX F
 1 BIRT
 2 DATE 1791
+2 PLAC Limbach, Sarre, Allemagne
+2 SOUR @SLIMB129@
+2 SOUR @SLIMB235@
+2 SOUR @SLIMB131@
+2 SOUR @SLIMB54@
+2 SOUR @SLGF2@
 1 DEAT
 2 DATE 1865
+2 SOUR @SLIMB129@
+2 SOUR @SLIMB235@
+2 SOUR @SLIMB131@
+2 SOUR @SLIMB54@
+2 SOUR @SLGF2@
 1 FAMC @F83@
 2 STAT challenged
 1 FAMS @F41@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Maria selon un arbre en ligne. Elle est veuve à quarante-quatre ans environ.
+1 NOTE À la lettre H de l’index de Limbach, Eva est née dans cette localité en 1791 et a épousé Peter Langenfeld en 1816. Leur fille présumée Maria est née en 1822. À la mort de Peter en 1835, Eva avait environ 44 ans.
+1 SOUR @SLIMB129@
+1 SOUR @SLIMB235@
+1 SOUR @SLIMB131@
+1 SOUR @SLIMB54@
 1 SOUR @SLGF2@
 0 @I84@ INDI
 1 NAME Johann /TRUNZLER/
@@ -4020,20 +4066,73 @@
 2 GIVN Nikolaus
 2 SURN LANGENFELD
 1 SEX M
+1 BIRT
+2 DATE 8 APR 1766
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLIMB235@
+2 SOUR @SKONF113@
+2 SOUR @SLAGF1@
+2 SOUR @SLGF3@
+2 SOUR @SKONF112@
+2 SOUR @SKONF15@
+2 SOUR @SLIMB17@
+1 DEAT
+2 DATE 24 MAR 1821
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLIMB235@
+2 SOUR @SKONF113@
+2 SOUR @SLAGF1@
+2 SOUR @SLGF3@
+2 SOUR @SKONF112@
+2 SOUR @SKONF15@
+2 SOUR @SLIMB17@
+1 FAMS @F964009@
+1 FAMC @F164@
+2 STAT challenged
 1 FAMS @F82@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Peter selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Le relevé familial donne le 8 avril 1766 et le 24 mars 1821 à Rappweiler. Les index permettent de distinguer Nikolaus par ses deux mariages, avec Barbara Barth en 1787 puis avec Maria Oswald en 1811. La filiation avec Johann et Anna Be
+2 CONC rnardi reste à vérifier.
+1 SOUR @SLIMB235@
+1 SOUR @SKONF113@
+1 SOUR @SLAGF1@
 1 SOUR @SLGF3@
+1 SOUR @SKONF112@
+1 SOUR @SKONF15@
+1 SOUR @SLIMB17@
 0 @I165@ INDI
 1 NAME Barbara /BARTH/
 2 GIVN Barbara
 2 SURN BARTH
 1 SEX F
+1 BIRT
+2 DATE ABT 1763
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLIMB17@
+2 SOUR @SLIMB235@
+2 SOUR @SKONF9@
+2 SOUR @SLAGF1@
+2 SOUR @SLGF3@
+1 DEAT
+2 DATE 18 DEC 1809
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLIMB17@
+2 SOUR @SLIMB235@
+2 SOUR @SKONF9@
+2 SOUR @SLAGF1@
+2 SOUR @SLGF3@
+1 FAMC @F165@
+2 STAT challenged
 1 FAMS @F82@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Peter selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Première épouse de Nikolaus Langenfeld. L’index de Limbach estime sa naissance vers 1763 et celui de Konfeld vers 1759. Les deux dates sont approximatives. Le décès à Rappweiler est donné au 18 décembre 1809 dans le relevé fami
+2 CONC lial, qui propose Johann Barth et Maria Zimmer comme parents.
+1 SOUR @SLIMB17@
+1 SOUR @SLIMB235@
+1 SOUR @SKONF9@
+1 SOUR @SLAGF1@
 1 SOUR @SLGF3@
 0 @I166@ INDI
 1 NAME Peter /HECK/
@@ -4042,12 +4141,21 @@
 1 SEX M
 1 BIRT
 2 DATE 1753
+2 PLAC Bettingen, Sarre, Allemagne
+2 SOUR @SLIMB131@
+2 SOUR @SLIMB54@
+2 SOUR @SLGF2@
 1 DEAT
 2 DATE 1815
+2 SOUR @SLIMB131@
+2 SOUR @SLIMB54@
+2 SOUR @SLGF2@
 1 FAMS @F83@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père d’Eva selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Les Peter Heck sont nombreux dans les pages de Limbach. Celui qui épouse Agnes Brill en 1786 est donné comme né à Bettingen en 1753. Le lien avec Eva est proposé dans l’arbre de nadette57880.
+1 SOUR @SLIMB131@
+1 SOUR @SLIMB54@
 1 SOUR @SLGF2@
 0 @I167@ INDI
 1 NAME Agnes /BRILL/
@@ -4056,14 +4164,33 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1751
+2 PLAC Lindscheid, Sarre, Allemagne
+2 SOUR @SLIMB54@
+2 SOUR @SLIMB131@
+2 SOUR @SLIMB207@
+2 SOUR @SLIMB56@
+2 SOUR @SLIMB371@
+2 SOUR @SLGF2@
 1 DEAT
 2 DATE 1817
+2 SOUR @SLIMB54@
+2 SOUR @SLIMB131@
+2 SOUR @SLIMB207@
+2 SOUR @SLIMB56@
+2 SOUR @SLIMB371@
+2 SOUR @SLGF2@
+1 FAMS @F964013@
 1 FAMC @F167@
 2 STAT challenged
 1 FAMS @F83@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère d’Eva selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE L’index de Limbach situe la naissance d’Agnes vers 1751 à Lindscheid. Elle épouse Johann Klinkner en 1775, puis Peter Heck en 1786. Son ascendance et sa descendance sont à vérifier dans les registres.
+1 SOUR @SLIMB54@
+1 SOUR @SLIMB131@
+1 SOUR @SLIMB207@
+1 SOUR @SLIMB56@
+1 SOUR @SLIMB371@
 1 SOUR @SLGF2@
 0 @I168@ INDI
 1 NAME Johann /TRUNZLER/
@@ -6147,6 +6274,60 @@
 1 FAMS @F159@
 1 NOTE Liste Muller, numéro d’origine 447. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+0 @I328@ INDI
+1 NAME Johann /LANGENFELD/
+2 GIVN Johann
+2 SURN LANGENFELD
+1 SEX M
+1 BIRT
+2 DATE ABT 1736
+2 SOUR @SKONF112@
+2 SOUR @SKONF15@
+2 SOUR @SLAGF1@
+1 FAMS @F164@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE L’index situe le couple dans le secteur de Rappweiler et estime la naissance de Johann vers 1736. Son rattachement à Nikolaus vient du relevé d’aschum.
+1 SOUR @SKONF112@
+1 SOUR @SKONF15@
+1 SOUR @SLAGF1@
+0 @I329@ INDI
+1 NAME Anna /BERNARDI/
+2 GIVN Anna
+2 SURN BERNARDI
+1 SEX F
+1 BIRT
+2 DATE ABT 1736
+2 SOUR @SKONF15@
+2 SOUR @SKONF112@
+2 SOUR @SLAGF1@
+1 FAMS @F164@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Bernardi dans les deux entrées de l’index, Bernardy dans le relevé familial. L’année de naissance est estimée pour le secteur de Rappweiler.
+1 SOUR @SKONF15@
+1 SOUR @SKONF112@
+1 SOUR @SLAGF1@
+0 @I330@ INDI
+1 NAME Johann /BARTH/
+2 GIVN Johann
+2 SURN BARTH
+1 SEX M
+1 FAMS @F165@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père proposé pour Barbara Barth par le relevé familial. La naissance de Barbara et son mariage avec Nikolaus Langenfeld sont à rechercher dans les registres.
+1 SOUR @SLAGF1@
+0 @I331@ INDI
+1 NAME Maria /ZIMMER/
+2 GIVN Maria
+2 SURN ZIMMER
+1 SEX F
+1 FAMS @F165@
+1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère proposée pour Barbara Barth dans le relevé de Rappweiler. Sa filiation avec Barbara reste à vérifier.
+1 SOUR @SLAGF1@
 0 @I334@ INDI
 1 NAME Johannes /BRILL/
 2 GIVN Johannes
@@ -6154,12 +6335,21 @@
 1 SEX M
 1 BIRT
 2 DATE 1709
+2 PLAC Lindscheid, Sarre, Allemagne
+2 SOUR @SLIMB56@
+2 SOUR @SLIMB371@
+2 SOUR @SLGF2@
 1 DEAT
 2 DATE 1765
+2 SOUR @SLIMB56@
+2 SOUR @SLIMB371@
+2 SOUR @SLGF2@
 1 FAMS @F167@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père d’Agnes selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Johann dans l’index de Limbach. Un second Johann Brill, lui aussi de Lindscheid et né vers 1710, épouse Barbara Wilhelm en 1742. Le nom de Susanna Traut permet de distinguer les deux foyers.
+1 SOUR @SLIMB56@
+1 SOUR @SLIMB371@
 1 SOUR @SLGF2@
 0 @I335@ INDI
 1 NAME Susanna /TRAUT/
@@ -6168,12 +6358,21 @@
 1 SEX F
 1 BIRT
 2 DATE 1707
+2 PLAC Neipel, Sarre, Allemagne
+2 SOUR @SLIMB371@
+2 SOUR @SLIMB56@
+2 SOUR @SLGF2@
 1 DEAT
 2 DATE 1792
+2 SOUR @SLIMB371@
+2 SOUR @SLIMB56@
+2 SOUR @SLGF2@
 1 FAMS @F167@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère d’Agnes selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE L’index de Limbach indique une naissance à Neipel en 1707 et une union avec Johann Brill avant 1734. Le lien avec Agnes provient de l’arbre familial.
+1 SOUR @SLIMB371@
+1 SOUR @SLIMB56@
 1 SOUR @SLGF2@
 0 @I336@ INDI
 1 NAME Johann Peter /TRUNTZLER/
@@ -24017,6 +24216,214 @@
 1 SOUR @SCAV13@
 1 SOUR @SBRR27@
 1 SOUR @SCAV7@
+0 @I965001@ INDI
+1 NAME Anna /LANGENFELD/
+2 GIVN Anna
+2 SURN LANGENFELD
+1 SEX F
+1 BIRT
+2 DATE 20 FEB 1788
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB235@
+1 DEAT
+2 DATE 4 MAR 1824
+2 PLAC Mühlfeld
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB235@
+1 FAMC @F82@
+2 STAT challenged
+1 NOTE Aînée des quatre enfants cités dans le relevé pour Nikolaus et Barbara. Les dates précises restent à vérifier.
+1 SOUR @SLAGF1@
+1 SOUR @SLIMB235@
+0 @I965002@ INDI
+1 NAME Barbara /LANGENFELD/
+2 GIVN Barbara
+2 SURN LANGENFELD
+1 SEX F
+1 BIRT
+2 DATE 26 MAY 1789
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SKONF112@
+1 DEAT
+2 DATE 2 DEC 1821
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SKONF112@
+1 FAMC @F82@
+2 STAT challenged
+1 NOTE Barbara est aussi le prénom de sa mère. Le relevé date sa mort de 1821, comme celle de son père.
+1 SOUR @SLAGF1@
+1 SOUR @SKONF112@
+0 @I965003@ INDI
+1 NAME Maria /LANGENFELD/
+2 GIVN Maria
+2 SURN LANGENFELD
+1 SEX F
+1 BIRT
+2 DATE 23 FEB 1801
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB235@
+1 DEAT
+2 DATE 10 JUL 1854
+2 PLAC Mettnich, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB235@
+1 FAMC @F82@
+2 STAT challenged
+1 NOTE Sœur proposée pour Peter. Elle serait la tante de Maria Langenfeld, née en 1822 à Limbach.
+1 SOUR @SLAGF1@
+1 SOUR @SLIMB235@
+0 @I965004@ INDI
+1 NAME Maria /OSWALD/
+2 GIVN Maria
+2 SURN OSWALD
+1 SEX F
+1 BIRT
+2 DATE 14 FEB 1778
+2 PLAC Zwalbach, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB269@
+2 SOUR @SKONF157@
+2 SOUR @SLIMB108@
+1 DEAT
+2 DATE 13 NOV 1830
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB269@
+2 SOUR @SKONF157@
+2 SOUR @SLIMB108@
+1 FAMS @F964009@
+1 FAMS @F964010@
+1 NOTE Fille de Johann Oswald et de Magdalena Lauer selon le relevé familial. L’index de Limbach la donne pour épouse de Peter Görgen puis de Nikolaus Langenfeld.
+1 SOUR @SLAGF1@
+1 SOUR @SLIMB269@
+1 SOUR @SKONF157@
+1 SOUR @SLIMB108@
+0 @I965005@ INDI
+1 NAME Katharina /LANGENFELD/
+2 GIVN Katharina
+2 SURN LANGENFELD
+1 SEX F
+1 BIRT
+2 DATE 3 OCT 1811
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB234@
+2 SOUR @SLIMB129@
+2 SOUR @SLIMB69@
+1 DEAT
+2 DATE 5 MAR 1858
+2 PLAC Limbach, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB234@
+2 SOUR @SLIMB129@
+2 SOUR @SLIMB69@
+1 FAMC @F964009@
+2 STAT challenged
+1 FAMS @F964011@
+1 FAMS @F964012@
+1 NOTE Demi-sœur possible de Peter. L’index de Limbach lui donne deux époux, Johann Willibrord Heck et Anton Busche.
+1 SOUR @SLAGF1@
+1 SOUR @SLIMB234@
+1 SOUR @SLIMB129@
+1 SOUR @SLIMB69@
+0 @I965006@ INDI
+1 NAME Johann /LANGENFELD/
+2 GIVN Johann
+2 SURN LANGENFELD
+1 SEX M
+1 BIRT
+2 DATE 1817
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SKONF112@
+1 FAMC @F964009@
+2 STAT challenged
+1 NOTE Le relevé familial le rattache au second mariage de Nikolaus, avec Maria Oswald. Même prénom que son grand-père présumé.
+1 SOUR @SLAGF1@
+1 SOUR @SKONF112@
+0 @I965007@ INDI
+1 NAME Peter /GÖRGEN/
+2 GIVN Peter
+2 SURN GÖRGEN
+1 SEX M
+1 BIRT
+2 DATE 23 FEB 1771
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB108@
+2 SOUR @SLIMB269@
+1 DEAT
+2 DATE 24 JAN 1809
+2 PLAC Rappweiler, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB108@
+2 SOUR @SLIMB269@
+1 FAMS @F964010@
+1 NOTE Premier époux de Maria Oswald. Mariage en 1799 à Weierweiler selon le relevé familial.
+1 SOUR @SLAGF1@
+1 SOUR @SLIMB108@
+1 SOUR @SLIMB269@
+0 @I965008@ INDI
+1 NAME Johann Willibrord /HECK/
+2 GIVN Johann Willibrord
+2 SURN HECK
+1 SEX M
+1 BIRT
+2 DATE 1811
+2 PLAC Limbach, Sarre, Allemagne
+2 SOUR @SLIMB129@
+2 SOUR @SLIMB234@
+1 FAMS @F964011@
+1 NOTE Premier époux de Katharina Langenfeld, en 1834. Le lien avec Eva Heck reste inconnu.
+1 SOUR @SLIMB129@
+1 SOUR @SLIMB234@
+0 @I965009@ INDI
+1 NAME Anton /BUSCHE/
+2 GIVN Anton
+2 SURN BUSCHE
+1 SEX M
+1 BIRT
+2 DATE 1806
+2 PLAC Holz, Sarre, Allemagne
+2 SOUR @SLIMB69@
+2 SOUR @SLIMB234@
+1 FAMS @F964012@
+1 FAMS @F964014@
+1 NOTE Après son mariage de 1829 avec Johannetta Dräger, il se remarie avec Katharina Langenfeld après 1846.
+1 SOUR @SLIMB69@
+1 SOUR @SLIMB234@
+0 @I965010@ INDI
+1 NAME Johann /KLINKNER/
+2 GIVN Johann
+2 SURN KLINKNER
+1 SEX M
+1 BIRT
+2 DATE 1754
+2 PLAC Limbach, Sarre, Allemagne
+2 SOUR @SLIMB207@
+2 SOUR @SLIMB54@
+1 FAMS @F964013@
+1 NOTE Premier époux d’Agnes Brill selon l’index de Limbach.
+1 SOUR @SLIMB207@
+1 SOUR @SLIMB54@
+0 @I965011@ INDI
+1 NAME Johannetta /DRÄGER/
+2 GIVN Johannetta
+2 SURN DRÄGER
+1 SEX F
+1 BIRT
+2 DATE 1810
+2 PLAC Dirmingen, Sarre, Allemagne
+2 SOUR @SLIMB69@
+2 SOUR @SLIMB79@
+1 FAMS @F964014@
+1 NOTE Première épouse d’Anton Busche en 1829.
+1 SOUR @SLIMB69@
+1 SOUR @SLIMB79@
 0 @I960090@ INDI
 1 NAME Marie Anne /PFEIFFER/
 2 GIVN Marie Anne
@@ -32618,6 +33025,72 @@
 1 SOUR @SCAV10@
 1 SOUR @SCAV11@
 1 SOUR @SCAV13@
+0 @F964009@ FAM
+1 HUSB @I164@
+1 WIFE @I965004@
+1 CHIL @I965005@
+1 CHIL @I965006@
+1 MARR
+2 DATE 1811
+2 PLAC Weierweiler, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB235@
+2 SOUR @SLIMB269@
+2 SOUR @SKONF113@
+2 SOUR @SKONF157@
+1 SOUR @SLAGF1@
+1 SOUR @SLIMB235@
+1 SOUR @SLIMB269@
+1 SOUR @SKONF113@
+1 SOUR @SKONF157@
+0 @F964010@ FAM
+1 HUSB @I965007@
+1 WIFE @I965004@
+1 MARR
+2 DATE 1799
+2 PLAC Weierweiler, Sarre, Allemagne
+2 SOUR @SLAGF1@
+2 SOUR @SLIMB108@
+2 SOUR @SLIMB269@
+1 SOUR @SLAGF1@
+1 SOUR @SLIMB108@
+1 SOUR @SLIMB269@
+0 @F964011@ FAM
+1 HUSB @I965008@
+1 WIFE @I965005@
+1 MARR
+2 DATE 1834
+2 SOUR @SLIMB129@
+2 SOUR @SLIMB234@
+1 SOUR @SLIMB129@
+1 SOUR @SLIMB234@
+0 @F964012@ FAM
+1 HUSB @I965009@
+1 WIFE @I965005@
+1 MARR
+2 DATE AFT 1846
+2 SOUR @SLIMB69@
+2 SOUR @SLIMB234@
+1 SOUR @SLIMB69@
+1 SOUR @SLIMB234@
+0 @F964013@ FAM
+1 HUSB @I965010@
+1 WIFE @I167@
+1 MARR
+2 DATE 1775
+2 SOUR @SLIMB54@
+2 SOUR @SLIMB207@
+1 SOUR @SLIMB54@
+1 SOUR @SLIMB207@
+0 @F964014@ FAM
+1 HUSB @I965009@
+1 WIFE @I965011@
+1 MARR
+2 DATE 1829
+2 SOUR @SLIMB69@
+2 SOUR @SLIMB79@
+1 SOUR @SLIMB69@
+1 SOUR @SLIMB79@
 0 @F960027@ FAM
 1 HUSB @I960091@
 1 WIFE @I960110@
@@ -34112,46 +34585,15 @@
 2 PLAC Heusweiler, Sarre, Allemagne
 2 SOUR @SLGF1@
 2 SOUR @SLGF2@
-2 SOUR @SBRR9@
-2 SOUR @SBRR8@
-2 SOUR @SBR41@
-2 SOUR @SBRAD1@
-2 SOUR @SBRR14@
-2 SOUR @SBRR15@
-2 SOUR @SBRR16@
-2 SOUR @SBRR17@
-2 SOUR @SDU4@
-2 SOUR @SDU5@
-2 SOUR @SHBL1@
-2 SOUR @SHBL2@
-2 SOUR @SBR37@
-2 SOUR @SBR38@
-2 SOUR @SFI27@
-2 SOUR @SFI29@
-2 SOUR @SFI31@
-2 SOUR @SKG7@
-2 SOUR @SKG8@
 2 SOUR @SSB3@
-2 SOUR @STR6@
-2 SOUR @STR4@
-2 SOUR @SBR31@
-2 SOUR @SBR32@
-2 SOUR @SBR33@
-2 SOUR @SBR29@
-2 SOUR @SBR30@
-2 SOUR @SFI21@
-2 SOUR @SFI23@
-2 SOUR @STR1@
-2 SOUR @STR2@
-2 SOUR @SFI26@
-2 SOUR @SNL1@
-2 SOUR @SFI24@
-2 SOUR @SLB1@
-2 SOUR @SFI25@
+2 SOUR @SLIMB234@
 1 SOUR @SLGF1@
 1 SOUR @STR5@
 1 SOUR @SLB1@
 1 SOUR @SSB3@
+1 SOUR @SLIMB234@
+1 SOUR @SLIMB235@
+1 SOUR @SLIMB129@
 1 SOUR @SLGF2@
 1 SOUR @SLGF3@
 0 @F21@ FAM
@@ -34471,13 +34913,16 @@
 1 CHIL @I41@
 1 MARR
 2 DATE 1816
+2 SOUR @SLIMB235@
+2 SOUR @SLIMB129@
 2 SOUR @SLGF2@
-2 SOUR @SLGF3@
-2 SOUR @STR5@
-2 SOUR @SLB1@
-2 SOUR @SSB3@
+1 SOUR @SLIMB235@
+1 SOUR @SLIMB129@
+1 SOUR @SLAGF1@
 1 SOUR @SLGF2@
 1 SOUR @SLGF3@
+1 SOUR @SLIMB131@
+1 SOUR @SLIMB54@
 0 @F42@ FAM
 1 HUSB @I84@
 1 WIFE @I85@
@@ -34924,16 +35369,38 @@
 0 @F82@ FAM
 1 HUSB @I164@
 1 WIFE @I165@
+1 CHIL @I965001@
+1 CHIL @I965002@
+1 CHIL @I965003@
 1 CHIL @I82@
+1 MARR
+2 DATE 1787
+2 PLAC Konfeld, Sarre, Allemagne
+2 SOUR @SLIMB17@
+2 SOUR @SLIMB235@
+2 SOUR @SLAGF1@
+1 SOUR @SLIMB235@
+1 SOUR @SKONF113@
+1 SOUR @SLAGF1@
 1 SOUR @SLGF3@
+1 SOUR @SKONF112@
+1 SOUR @SKONF15@
+1 SOUR @SLIMB17@
+1 SOUR @SKONF9@
 0 @F83@ FAM
 1 HUSB @I166@
 1 WIFE @I167@
 1 CHIL @I83@
 1 MARR
 2 DATE 1786
-2 SOUR @SLGF2@
+2 SOUR @SLIMB54@
+2 SOUR @SLIMB131@
+1 SOUR @SLIMB131@
+1 SOUR @SLIMB54@
 1 SOUR @SLGF2@
+1 SOUR @SLIMB207@
+1 SOUR @SLIMB56@
+1 SOUR @SLIMB371@
 0 @F84@ FAM
 1 HUSB @I168@
 1 WIFE @I169@
@@ -35601,10 +36068,28 @@
 1 WIFE @I319@
 1 CHIL @I159@
 1 SOUR @SE@
+0 @F164@ FAM
+1 HUSB @I328@
+1 WIFE @I329@
+1 CHIL @I164@
+1 SOUR @SKONF112@
+1 SOUR @SKONF15@
+1 SOUR @SLAGF1@
+0 @F165@ FAM
+1 HUSB @I330@
+1 WIFE @I331@
+1 CHIL @I165@
+1 SOUR @SLAGF1@
 0 @F167@ FAM
 1 HUSB @I334@
 1 WIFE @I335@
 1 CHIL @I167@
+1 MARR
+2 DATE BEF 1734
+2 SOUR @SLIMB56@
+2 SOUR @SLIMB371@
+1 SOUR @SLIMB56@
+1 SOUR @SLIMB371@
 1 SOUR @SLGF2@
 0 @F168@ FAM
 1 HUSB @I336@
@@ -46396,4 +46881,82 @@
 0 @SJULC1@ SOUR
 1 TITL Ville de Creutzwald • Accueil de la mairie et service des actes de décès
 1 NOTE https://www.creutzwald.fr/fr/contact.html
+0 @SLAGF1@ SOUR
+1 TITL Geneanet • Forum « Langenfeld Jean », réponse d’aschum du 9 septembre 2026 à 20 h 58 sur les deux foyers de Nikolaus à Rappweiler
+1 NOTE https://www.geneanet.org/forum/viewtopic.php?p=3025487
+0 @SLIMB17@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 17, Barbara Barth, décès à Rappweiler et union de 1787
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=17
+0 @SLIMB54@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 54, Agnes Brill, mariages de 1775 et de 1786
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=54
+0 @SLIMB56@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 56, Johann Brill de Lindscheid et Susanna Traut
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=56
+0 @SLIMB69@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 69, Anton Busche de Holz, deux mariages
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=69
+0 @SLIMB108@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 108, Peter Görgen et Maria Oswald
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=108
+0 @SLIMB129@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 129, Eva Heck et Johann Willibrord Heck
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=129
+0 @SLIMB131@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 131, Peter Heck de Bettingen et Agnes Brill
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=131
+0 @SLIMB207@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 207, Johann Klinkner et Agnes Brill
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=207
+0 @SLIMB234@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 234, Katharina et Maria Langenfeld, les époux Heck, Busche et Breyer
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=234
+0 @SLIMB235@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 235, Nikolaus et Peter Langenfeld, les deux mariages de Nikolaus
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=235
+0 @SLIMB269@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 269, Maria Oswald, épouse Görgen puis Langenfeld
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=269
+0 @SLIMB371@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 371, Susanna Traut de Neipel, épouse de Johann Brill
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=371
+0 @SKONF9@ SOUR
+1 TITL Westdeutsche Gesellschaft für Familienkunde • Index de Konfeld et Morscholz, 1801–1899, p. 9, Barbara Barth et Nikolaus Langenfeld, estimation de la naissance de Barbara
+1 NOTE https://www.wgff.de/trier/download/ABC/Konfeld.pdf#page=9
+0 @SKONF15@ SOUR
+1 TITL Westdeutsche Gesellschaft für Familienkunde • Index de Konfeld et Morscholz, 1801–1899, p. 15, Anna Bernardi du secteur de Rappweiler
+1 NOTE https://www.wgff.de/trier/download/ABC/Konfeld.pdf#page=15
+0 @SKONF112@ SOUR
+1 TITL Westdeutsche Gesellschaft für Familienkunde • Index de Konfeld et Morscholz, 1801–1899, p. 112, Johann et Anna Bernardi, Barbara en 1789 et Johann en 1817
+1 NOTE https://www.wgff.de/trier/download/ABC/Konfeld.pdf#page=112
+0 @SKONF113@ SOUR
+1 TITL Westdeutsche Gesellschaft für Familienkunde • Index de Konfeld et Morscholz, 1801–1899, p. 113, Les homonymes de Nikolaus Langenfeld à Rappweiler
+1 NOTE https://www.wgff.de/trier/download/ABC/Konfeld.pdf#page=113
+0 @SKONF157@ SOUR
+1 TITL Westdeutsche Gesellschaft für Familienkunde • Index de Konfeld et Morscholz, 1801–1899, p. 157, Maria Oswald de Zwalbach, mariage de 1811
+1 NOTE https://www.wgff.de/trier/download/ABC/Konfeld.pdf#page=157
+0 @SGN2877117@ SOUR
+1 TITL GeoNames • Lindscheid en Sarre, repère cartographique du village
+1 NOTE https://www.geonames.org/2877117/lindscheid.html
+0 @SGN2866582@ SOUR
+1 TITL GeoNames • Neipel en Sarre, repère cartographique du village
+1 NOTE https://www.geonames.org/2866582/neipel.html
+0 @SGN2949699@ SOUR
+1 TITL GeoNames • Bettingen en Sarre, repère cartographique du village
+1 NOTE https://www.geonames.org/2949699/bettingen.html
+0 @SGN2886009@ SOUR
+1 TITL GeoNames • Konfeld en Sarre, repère cartographique du village
+1 NOTE https://www.geonames.org/2886009/konfeld.html
+0 @SGN2812866@ SOUR
+1 TITL GeoNames • Weierweiler en Sarre, repère cartographique du village
+1 NOTE https://www.geonames.org/2812866/weierweiler.html
+0 @SGN2803639@ SOUR
+1 TITL GeoNames • Zwalbach en Sarre, repère cartographique du village
+1 NOTE https://www.geonames.org/2803639/zwalbach.html
+0 @SLIMB130@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 130, le mariage Heck et Pusse de 1785
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=130
+0 @SLIMB79@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 79, Johannetta Dräger, née à Dirmingen en 1810
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=79
 0 TRLR

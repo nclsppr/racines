@@ -838,7 +838,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 414 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 418 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -2621,6 +2621,42 @@ Sources · [CAV3](https://www.filae.com/search?ln=Cavallini&fln=Cavallini&ffn=Eg
 Iris Jeanne Marie Cavallini naît à Freyming le 5 décembre 1934. La recherche dans l’arbre Perotin – Allbach avec Carlo Otello Mario pour le père donne une seule réponse, celle d’Iris. Elle pourrait être la nièce de Zina. Le relevé du décès n° 9 à Vence, en 2005, donne la même date de naissance. Juste sous Iris, la table mentionne un autre enfant né en 1933, Lucien Pierre Cavallini. La proximité des deux noms dans une table alphabétique ne suffit pas à en faire son frère.
 
 Sources · [CAV11](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/348) · [CAV10](https://www.filae.com/search?ln=Cavallini&fn=Iris&ffn=Carlo) · [CAV7](https://www.filae.com/search?ln=Cavallini&fn=Charles&fln=Cavallini&ffn=Egisto) · [CAV13](https://www.filae.com/search?ln=Cavallini&fn=Iris&ffn=Carlo+Otello+Mario&fln=Cavallini&sy=2005&ey=2005) · [BRR3](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/375) · [BRR27](https://www.acte-deces.fr/recherche-deces-famille-cavallini) · [CAV17](https://www.filae.com/search?ln=Cavallini&fn=Lucien&sy=1933&ey=1933)
+
+### Maria, de Limbach à Holz
+
+Pour retrouver les parents de Christian Breyer, la table de Limbach se lit dans les deux sens. À la lettre B, Nikolaus Breyer, né en 1821 à Sulzbach, épouse Maria Langenfeld en 1852. À la lettre L, on apprend que la mariée est née à Limbach en 1822. L’arbre de nadette57880 situe le mariage à Heusweiler le 25 août 1852. Deux généalogies proposent Peter Langenfeld pour père de Maria. L’une d’elles nomme aussi sa mère, Eva Heck. L’index cite bien le mariage de Peter et Eva en 1816. Il ne donne pas les noms de leurs enfants.
+
+Sources · [SB3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=53) · [LIMB234](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=234) · [LGF1](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria) · [LGF3](https://gw.geneanet.org/betiur01?lang=fr&n=langenfeld&oc=3&p=maria) · [LIMB129](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=129) · [LIMB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=235) · [HSB1](https://www.heusweiler.de/rathaus-service/verwaltung/aemterverzeichnis/?cHash=674858802dc9c2773538a9b24b4fe9fc&tx_buergerservice14v_buergerservicelisting%5Baction%5D=show&tx_buergerservice14v_buergerservicelisting%5Baddress%5D=476&tx_buergerservice14v_buergerservicelisting%5Bcontroller%5D=Address)
+
+### Les deux foyers de Nikolaus à Rappweiler
+
+Peter Langenfeld serait né le 29 avril 1796 à Rappweiler et mort le 19 février 1835 à Holz. Dans le relevé d’aschum, il a deux sœurs aînées, Anna et Barbara, et une cadette, Maria. Leur mère, Barbara Barth, meurt en décembre 1809. Peter a alors treize ans. Leur père, Nikolaus, épouse Maria Oswald en 1811. Elle aussi a perdu son premier conjoint, Peter Görgen. Les deux unions de Nikolaus se retrouvent dans le livre de Limbach. Konfeld mentionne plusieurs Nikolaus Langenfeld de Rappweiler. C’est le nom de la seconde épouse qui permet de retrouver celui de 1766.
+
+Sources · [LAGF1](https://www.geneanet.org/forum/viewtopic.php?p=3025487) · [LIMB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=235) · [LIMB17](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=17) · [LIMB269](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=269) · [LIMB108](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=108) · [KONF113](https://www.wgff.de/trier/download/ABC/Konfeld.pdf#page=113) · [KONF157](https://www.wgff.de/trier/download/ABC/Konfeld.pdf#page=157) · [GN2886009](https://www.geonames.org/2886009/konfeld.html) · [GN2812866](https://www.geonames.org/2812866/weierweiler.html) · [GN2803639](https://www.geonames.org/2803639/zwalbach.html)
+
+### Anna Bernardi, aussi écrite Bernardy
+
+Le relevé familial donne à Nikolaus deux parents, Johann Langenfeld et Anna Bernardy. Dans l’index de Konfeld, on retrouve ces deux époux au nom du mari puis à celui de la femme. Anna y est inscrite Bernardi. Le répertoire estime leur naissance vers 1736 dans le secteur de Rappweiler. Le même relevé propose Johann Barth et Maria Zimmer comme parents de Barbara. Les deux filiations restent à vérifier. Les livres ne s’accordent même pas sur l’âge de Barbara, née vers 1759 ou vers 1763.
+
+Sources · [LAGF1](https://www.geneanet.org/forum/viewtopic.php?p=3025487) · [KONF112](https://www.wgff.de/trier/download/ABC/Konfeld.pdf#page=112) · [KONF15](https://www.wgff.de/trier/download/ABC/Konfeld.pdf#page=15) · [KONF9](https://www.wgff.de/trier/download/ABC/Konfeld.pdf#page=9) · [LIMB17](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=17)
+
+### Deux enfants du second mariage
+
+Le relevé de Rappweiler cite Katharina, née en 1811, et Johann, né en 1817, parmi les enfants de Nikolaus et Maria Oswald. Ils seraient donc les demi-sœur et demi-frère de Peter. L’index de Limbach attribue deux mariages à Katharina. Le premier l’unit à Johann Willibrord Heck en 1834. Après 1846, elle épouse Anton Busche, de Holz, qui avait lui-même épousé Johannetta Dräger en 1829. Le nom Heck apparaît aussi dans le couple formé par Peter et Eva. Il manque un acte pour dire si Eva et Johann Willibrord sont parents.
+
+Sources · [LAGF1](https://www.geneanet.org/forum/viewtopic.php?p=3025487) · [KONF112](https://www.wgff.de/trier/download/ABC/Konfeld.pdf#page=112) · [LIMB234](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=234) · [LIMB129](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=129) · [LIMB69](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=69) · [LIMB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=235)
+
+### Les deux Peter Heck de 1785 et 1786
+
+Les pages de l’index de Limbach sont remplies de Peter Heck. L’un, né à Limbach en 1746, se marie en 1785 avec Eva Pusse. Un autre, né à Bettingen en 1753, épouse Agnes Brill en 1786. C’est ce dernier que l’arbre de nadette57880 donne pour père d’Eva Heck, née à Limbach en 1791. Pour Agnes, c’est un second mariage. Onze ans plus tôt, elle avait épousé Johann Klinkner, de Limbach.
+
+Sources · [LIMB130](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=130) · [LIMB131](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=131) · [LIMB54](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=54) · [LIMB207](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=207) · [LIMB129](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=129) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria) · [GN2949699](https://www.geonames.org/2949699/bettingen.html)
+
+### De Neipel à Lindscheid
+
+Pour Johann Brill et Susanna Traut, le même répertoire indique un mariage avant 1734. Susanna est née en 1707 à Neipel, Johann en 1709 à Lindscheid. Un autre Johann Brill de Lindscheid, né vers 1710, se marie avec Barbara Wilhelm en 1742. Le nom de l’épouse distingue les deux couples. La place d’Agnes, née vers 1751, dans la famille de Susanna reste à confirmer par un baptême.
+
+Sources · [LIMB56](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=56) · [LIMB371](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=371) · [LIMB54](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=54) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria) · [GN2866582](https://www.geonames.org/2866582/neipel.html) · [GN2877117](https://www.geonames.org/2877117/lindscheid.html)
 
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 

@@ -74,9 +74,10 @@ marriage_refs.update({10:['LB1','LB2'],21:['TJ42','TJ43','SF1'],42:['TJ84','TJ85
                       716:['RM14'],768:['TE5'],1344:['TJ2688','SB1','SB2']})
 for n,p in ppl.items():
     if p.get('saar'):
-        refs=[ref for ref in p['sources'] if ref.startswith(('TJ','LB','SB','SF','HZ','KG'))]
+        refs=[ref for ref in p['sources'] if ref.startswith(('TJ','LB','SB','SF','HZ','KG','LGF','LAGF','LIMB','KONF','THAL'))]
         birth_refs[n]=refs
         death_refs[n]=refs
+marriage_refs.update({20:['LGF1','LGF2','SB3','LIMB234'],41:['LIMB235','LIMB129','LGF2'],82:['LIMB17','LIMB235','LAGF1'],83:['LIMB54','LIMB131'],167:['LIMB56','LIMB371']})
 marriage_refs.update({10:['KG7','KG8','LB1'],21:['KG9','KG10','SF1'],43:['SF2','SF7','KG11'],85:['KG16','KG17','SB4'],171:['KG19','KG20'],342:['KG21','KG22'],337:['KG30','KG31','KG32'],349:['KG40'],350:['KG41'],86:['KG1','KG2','SF6','SF7'],87:['HZ174','HZ175'],172:['SF7'],173:['KG4','KG5'],174:['HZ174','HZ348'],
  344:['SF7'],345:['SF9'],346:['SF12','SF13'],347:['KG28','KG29'],348:['HZ348','HZ696'],677:['TJ1354','TJ1355'],
  690:['SF10'],692:['SF15','SF16','KG26','KG27'],693:['SF20','SF14'],695:['KG27','KG28'],1382:['SF17','SF18'],1383:['SF28','SF19'],708:['VH10'],709:['VH12','VH13'],710:['VH11','BK1'],1355:['TJ1355','TJ2710'],
