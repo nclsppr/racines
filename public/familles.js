@@ -14,7 +14,7 @@ for(const f of entourage.families){
   households.get(id).push(f);
  }
  for(const id of f.adults){
-  for(const spouse of f.adults)linkKin(id,spouse,f.married?'Union':'Autre parent');
+  for(const spouse of f.adults)linkKin(id,spouse,f.married?'Union':'Autre parent',!!f.uncertainCouple);
   for(const child of f.children){
    linkKin(id,child,'Enfants',disputed.has(child));
    linkKin(child,id,'Parents',disputed.has(child));
@@ -213,6 +213,25 @@ const kinSections={
  ecoleerich:[960005,24,25], dossierthollet:[24,25,940010,960006], evacuationmines:[12,13,6],
  reconnaissancemohr:[966049,966048,966050], deuxmargueritemohr:[24,25], mohr1828:[50], photosleinenbach:[51,103],
  contratwalter:[26,27,13,960275], georg1951:[26], anna1952:[27], departberghaupten:[26,13,940006],
+ cadetskupper:[22, 44, 45, 965717, 965718, 965719, 965720, 965723],
+ deuxpierrekupper:[930014, 930021, 965721, 965718, 965722, 44, 45],
+ sixhector:[965722, 965718, 965724, 965725, 965726, 965727, 965728, 965729],
+ sworacki:[965724, 965730, 965733],
+ neveunicolas:[22, 11, 965726, 965731],
+ deuxfilskupper:[965726, 965731, 965734, 965725, 965732, 965735],
+ cuvelette1939:[22, 965726, 965731],
+ jacob1916:[930020],
+ leonpfeiffer:[960096, 23],
+ menage36:[23, 46, 47, 960092, 960093, 960094, 960097],
+ jacques496:[960091],
+ registrespfeiffer:[960092, 960094, 930010],
+ mecanicienpaul:[930010, 11, 10],
+ demissionpaul:[930010, 960256],
+ diplomejean:[960256],
+ chevalierpaul:[930010],
+ betting1930:[930010],
+ baguesjean:[960256],
+ sectionalbrecht:[930013, 930020],
  fratriecl:[960049,960050,960051,960052,960053,960054,960055],convoi:[960040,960041,960089,960132,960042,960133,960134],
  deuxliliane:[960089,960042,960132,960133,960134],
  hubert:[960040,960041],odette:[960089,960042,960049],deuxeugene:[960040,965077],adelejuvelize:[965078],humbertjuvelize:[900101,965079],alphonsejuvelize:[900102,965080],

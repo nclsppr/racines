@@ -1276,8 +1276,8 @@ people.extend([
  (965705,964235,True,'Rafael Henri Jacques','ALBRECHT','M',None,None,'','YKM34 YKM36 YKM44','Petit-enfant de Jacques dans le faire-part. L’arbre de Jean-Jacques permet de le situer parmi ses enfants.'),
  (965706,964235,True,'Faustine Marie-Pia Luciana','ALBRECHT','F',None,None,'','YKM34 YKM36 YKM44','Petite-fille de Jacques dans le faire-part. Jean-Jacques la mentionne parmi ses enfants.'),
  (965710,None,False,'Jacques','ALBRECHT','M',('10 MAR 1844','Guerting'),('26 OCT 1917','Guerting'),'Cultivateur, journalier puis employé ferroviaire selon Édouard Jacobs','YKM39 YKM31 YKM41 YKM42','Père probable du restaurateur de Saint-Avold. Les annonces de novembre 1937 désignent Marie Anne Thiel comme veuve de Jacques Albrecht.'),
- (965711,964237,True,'Marie Anne','THIEL','F',('19 DEC 1863','Varsberg'),('NOV 1937','Moselle'),'Journalière selon Édouard Jacobs','YKM41 YKM42 YKM43 YKM31 YKM39','Les deux journaux donnent les prénoms Marie-Anne et Anne-Marie. La chronique en allemand la présente comme la mère de l’aubergiste Albrecht de Saint-Avold. Le jour exact de sa mort à l’hospice Sainte-Élisabeth reste incertain.'),
- (965712,964238,True,'Auguste','ALBRECHT','M',('8 JUL 1887','Varsberg'),('28 APR 1898','Guerting'),'','YKM39 YKM40 YKM31','Né avant le mariage de Marie Anne Thiel. Le nom donné par les deux généalogistes ne suffit pas à lui attribuer le père de Jacques.'),
+ (965711,964237,True,'Marie Anne','THIEL','F',('19 DEC 1863','Varsberg'),('9 NOV 1937','Merlebach'),'Journalière selon Édouard Jacobs','KUX19 KUX20 KUX66 KUX67 YKM41 YKM42 YKM43 YKM31 YKM39','Les deux journaux donnent les prénoms Marie-Anne et Anne-Marie. La chronique en allemand la présente comme la mère de l’aubergiste Albrecht de Saint-Avold. La table de Merlebach réunit ses deux noms, Thiel et Albrecht, au n° 76 du 9 novembre 1937. Ce mardi correspond au jour indiqué dans la presse pour sa mort à l’hospice Sainte-Élisabeth.'),
+ (965712,964238,True,'Auguste','ALBRECHT','M',('8 JUL 1887','Varsberg'),('28 APR 1898','Guerting'),'','YKM39 YKM40 YKM31 KUX68 KUX69','Les recherches par les noms de Jacques Albrecht et de Marie Anne Thiel retrouvent une naissance en 1887 et un décès en 1898. Auguste est né sept ans avant le mariage. Les actes permettraient de vérifier le lien paternel et une éventuelle reconnaissance.'),
  (965713,None,False,'Mathieu','THIEL','M',None,None,'','YKM43','Père proposé pour Marie Anne Thiel, née à Varsberg en décembre 1863.'),
  (965714,None,False,'Marie Thérèse','RIHM','F',None,None,'','YKM43','Mère proposée pour Marie Anne Thiel par Édouard Jacobs.'),
  (965715,None,False,'Sophie','BECKER','F',None,None,'','YKM31','Une première union du restaurateur de Saint-Avold est donnée à Cologne le 28 juin 1922. Le registre reste à retrouver.'),
@@ -1294,10 +1294,51 @@ relations.extend([
 unions.extend([
  (964234,965699,965700,None,None,'YKM36 YKM34 YKM35'),
  (964235,965701,965703,None,None,'YKM34 YKM36'),
- (964236,965710,965711,'30 JUL 1894','Varsberg','YKM39 YKM43 YKM31 YKM41 YKM42'),
+ (964236,965710,965711,'30 JUL 1894','Varsberg','KUX67 YKM39 YKM43 YKM31 YKM41 YKM42'),
  (964237,965713,965714,None,None,'YKM43'),
  (964238,None,965711,None,None,'YKM40 YKM43')
 ])
+
+# Les enfants possibles d’André Kupper et Suzanne Vachs après Nicolas (famille 22).
+# Les noms des parents et conjoints saisis dans les recherches Filae restent masqués.
+people.extend([
+ (965717,22,True,'André','KUPPER','M',('1874',''),None,'','KUX10','En cherchant les enfants d’André Kupper et de Suzanne Vachs, on retrouve un décès au nom d’André, né en 1874. Le lien avec le couple reste à vérifier dans l’acte.'),
+ (965718,22,True,'Pierre','KUPPER','M',('1875',''),('27 NOV 1947','Merlebach'),'','KUX11 KUX16 KUX28 KUX29 KUX30 KUX31 KUX27','Le relevé du décès de 1947 est le seul à réunir les noms proposés pour ses parents et son épouse Suzanne Hector. Le mariage de 1907 se retrouve par les deux époux seuls. La table de Merlebach donne le décès n° 96. La filiation reste à confirmer, car un autre Pierre, né en 1863, est aussi rattaché à André et Suzanne Vachs.'),
+ (965719,22,True,'Élisabeth','KUPPER','F',('1877',''),('1953',''),'','KUX12 KUX17 KUX50 KUX51','Les recherches par André Kupper et Suzanne Vachs retrouvent une Élisabeth née en 1877. Avec les prénoms Jean Pierre pour son mari, on retrouve un mariage en 1907 et un décès en 1953. Les actes permettraient de vérifier cette filiation et de connaître le nom de famille de l’époux.'),
+ (965720,22,True,'Barbe','KUPPER','F',('1878',''),None,'','KUX13','Le relevé de décès retrouvé par les noms d’André Kupper et de Suzanne Vachs donne 1878 comme année de naissance de Barbe. Sa filiation reste à confirmer.'),
+ # La famille 930006 réunit déjà Pierre, né en 1863, et Madeleine Becker.
+ (965721,930006,True,'Anne','KUPPER','F',('1908',''),None,'','KUX15 KUX49 KUX48 KUX14','Une naissance de 1908 au prénom d’Anne se retrouve avec Pierre Kupper et Madeleine Becker comme parents, y compris en cherchant les deux prénoms Madeleine Hélène. L’acte reste à lire pour confirmer cette filiation.'),
+ (965722,None,False,'Suzanne','HECTOR','F',('1874',''),('7 JUL 1951','Merlebach'),'','KUX29 KUX28 KUX30 KUX31 KUX32 KUX33 KUX27 KUX80 KUX34','En 1934, Le Messin compte six enfants chez Pierre Kupper et Suzanne, inscrite sous le nom de Hecktor parmi les mères décorées de la médaille de bronze de la Famille française. Son décès figure deux fois dans la table de Merlebach, sous Hector et sous Kupper, au même n° 88.'),
+ (965723,None,False,'Jean Pierre','','M',None,None,'','KUX17 KUX50 KUX51','Époux possible d’Élisabeth Kupper. Les recherches sur le mariage de 1907 et le décès de 1953 aboutissent avec ces deux prénoms pour le conjoint. Les résultats publics ne donnent pas son nom de famille.'),
+])
+
+# Les six enfants proposés pour le foyer de Pierre Kupper et Suzanne Hector.
+# Les dates complètes du fichier des décès reposent sur le rapprochement des prénoms et années.
+people.extend([
+ (965724,964239,True,'Amélie','KUPPER','F',('12 MAY 1908','Hoste'),('11 NOV 1986',FM),'','KUX34 KUX41 KUX42 KUX43 KUX44 KUX40','Les bans paraissent le 21 août 1929. Deux jours plus tard, la table de Merlebach inscrit Amélie et Casimir Léon Sworacki sous le n° 31. Le relevé du mariage suggère une fille de Pierre Kupper et de Suzanne Hector. L’année 1908 concorde avec celle de la défunte de Freyming-Merlebach, acte n° 367. Ce rapprochement reste à vérifier.'),
+ (965725,964239,True,'Eugène','KUPPER','M',('16 SEP 1909','Loupershouse'),('30 MAR 1981',FM),'','KUX34 KUX45 KUX46 KUX40','Le mariage n° 46 avec Catherine Walczak se retrouve en cherchant Pierre Kupper et une mère du nom de Hector. Le prénom et l’année de naissance concordent avec ceux du défunt de Freyming-Merlebach, acte n° 123. Les actes permettraient de confirmer la filiation et l’identité du défunt.'),
+ (965726,964239,True,'Nicolas','KUPPER','M',('25 DEC 1910','Merlebach'),('27 MAR 1975',FM),'Mineur à Merlebach en 1933','KUX5 KUX6 KUX7 KUX34 KUX35 KUX40 KP11 KUX79','Les bans du 11 novembre 1933 donnent son métier. Le mariage n° 57 avec Marie Hedwige Momper est relevé pour un Nicolas né en 1910. Sa filiation avec Pierre Kupper et Suzanne Hector reste à confirmer. En juillet 1939, il signe une annonce à la cité Cuvelette et nomme son épouse. L’année de naissance concorde avec celle du défunt de Freyming-Merlebach, acte n° 111.'),
+ (965727,964239,True,'Aloyse','KUPPER','M',('1 MAY 1912','Loupershouse'),('14 NOV 1986','Metz'),'','KUX34 KUX40','La recherche par Pierre Kupper et Suzanne Hector donne un Aloyse né en 1912. Le fichier des décès porte la forme Aloys pour le défunt de Metz, acte n° 2049. L’identité et la filiation restent à vérifier.'),
+ (965728,964239,True,'Auguste','KUPPER','M',('1914',''),None,'','KUX34','En cherchant les enfants de Pierre Kupper et de Suzanne Hector, on retrouve un Auguste né en 1914. Sa filiation reste à vérifier dans les registres.'),
+ (965729,964239,True,'Étienne','KUPPER','M',('14 DEC 1916','Merlebach'),('11 MAR 1989','Saint-Avold'),'','KUX34 KUX40','La recherche par les noms de Pierre Kupper et de Suzanne Hector retrouve un Étienne né en 1916. L’année concorde avec celle du défunt de Saint-Avold, acte n° 115. La filiation et le rapprochement restent à confirmer.'),
+])
+
+people.extend([
+ (965730,None,False,'Casimir Léon','SWORACKI','M',None,None,'Mineur en 1929','KUX42 KUX43 KUX44','La publication des bans avec Amélie Kupper donne son métier. Les deux époux figurent dans la table de Merlebach le 23 août 1929, sous le n° 31.'),
+ (965731,None,False,'Marie Hedwige','MOMPER','F',('10 SEP 1917','Merlebach'),('18 DEC 2015',FM),'','KUX5 KUX6 KUX36 KUX37 KUX38 KUX79','Marie Hedwig dans la table des naissances de Merlebach et dans le fichier des décès. Les bans de 1933 la disent de Freyming. En juillet 1939, son époux Nicolas Kupper la nomme Hedwig, née Momper. Elle meurt le jour du 82ᵉ anniversaire de leur mariage, acte n° 207.'),
+ (965732,None,False,'Catherine','WALCZAK','F',None,None,'','KUX45 KUX46 KUX54','Le mariage de Catherine et d’Eugène Kupper porte le n° 46 à Merlebach. Un relevé de décès suggère que leur fils, né en 1938, portait le prénom de son père.'),
+ (965733,964241,True,'Romain','SWORACKI','M',('11 JUL 1928','Merlebach'),('24 OCT 2014','Forbach'),'','KUX52 KUX53 KUX43 KUX44','Le relevé de décès retrouvé avec Casimir Sworacki et Amélie Kupper comme parents donne 1928 pour année de naissance. Le défunt de Forbach, acte n° 359, est né à Merlebach avant leur mariage. Son acte de naissance permettrait de vérifier sa filiation.'),
+ (965734,964242,True,'Marcel Nicolas','KUPPER','M',('28 SEP 1936','Merlebach'),('16 JUN 2018','Forbach'),'','KUX8 KUX9 KUX39','La table des naissances donne Marcel au n° 138. Le fichier des décès donne les deux prénoms et la même date de naissance, acte n° 281 à Forbach. Le relevé retrouvé par les noms de Nicolas Kupper et de Marie Hedwige Momper suggère une filiation à confirmer.'),
+ (965735,964243,True,'Eugène','KUPPER','M',('13 MAY 1938','Merlebach'),('14 JUN 2010','Sarreguemines'),'','KUX54 KUX40','Un décès d’Eugène, né en 1938, se retrouve en cherchant Eugène Kupper et Catherine Walczak comme parents. L’année correspond à celle du défunt de Sarreguemines, acte n° 244. Sa filiation reste à vérifier.'),
+])
+unions.extend([
+ (964239,965718,965722,'1907',None,'KUX28 KUX29 KUX30 KUX27'),
+ (964240,965723,965719,'1907',None,'KUX50 KUX51 KUX17'),
+ (964241,965730,965724,'23 AUG 1929','Merlebach','KUX43 KUX44 KUX42 KUX41'),
+ (964242,965726,965731,'18 DEC 1933','Merlebach','KUX6 KUX5 KUX35 KUX36'),
+ (964243,965725,965732,'31 OCT 1934','Merlebach','KUX46 KUX45'),
+])
+
 
 import siewiller
 people.extend(siewiller.people)
@@ -1311,7 +1352,7 @@ relations.extend(beauraing.relations)
 # Les annonces de naissance donnent un père, mais laissent la mère à vérifier.
 people.extend([
  (960255,6,True,'Hildegarde Émilie','LEYDINGER','F',('27 OCT 1937','Merlebach'),None,'','LY3 LMP5','Le journal écrit Hildegard Emilie et la dit fille du mineur Émile Leydinger. La mère reste à vérifier. Son nom d’épouse est inconnu.'),
- (960256,11,True,'Jean','KUPPER','M',('26 OCT 1908','Merlebach'),('25 OCT 1995',FM),'Employé de bureau en 1934','YKM3 YKM4 YKM5 BMP18 BMP15 BMP20 BMP17 BMP14 BMP9 BMP10 LY14 KPF1 KPF2 KPF3','Johann à la naissance, n° 129. Époux de Joséphine Marie Adt. Le relevé du mariage retrouvé par le nom des deux parents fait de Jean le second fils probable de Nicolas Kupper et Anne Pfeiffer. En 1934, le secrétaire de l’Œuvre des vieux militaires au 12 rue de Forbach porte le même nom. Ce sera l’adresse du faire-part d’Anne en 1937.'),
+ (960256,11,True,'Jean','KUPPER','M',('26 OCT 1908','Merlebach'),('25 OCT 1995',FM),'Employé de bureau en 1934','KUX3 KUX4 KUX18 KUX24 KUX25 KUX26 YKM3 YKM4 YKM5 BMP18 BMP15 BMP20 BMP17 BMP14 BMP9 BMP10 LY14 KPF1 KPF2 KPF3','Johann à la naissance, n° 129. Époux de Joséphine Marie Adt. Le relevé du mariage retrouvé par le nom des deux parents fait de Jean le second fils probable de Nicolas Kupper et Anne Pfeiffer. En 1934, le secrétaire de l’Œuvre des vieux militaires au 12 rue de Forbach porte le même nom. Ce sera l’adresse du faire-part d’Anne en 1937. Un Jean Kupper est aussi secrétaire des colombophiles de Merlebach. Son âge manque pour l’identifier avec certitude.'),
  (960257,None,False,'Joséphine Marie','ADT','F',('1906','Allemagne'),None,'Employée de maison à Merlebach','BMP14 BMP17 LY14 KPF1 KPF4','Épouse de Jean Kupper. L’année et le pays de naissance proviennent du relevé de mariage.'),
  (960258,None,False,'Robert','KUPPER','M',('16 JUL 1936','Freyming'),('2 DEC 2007','Fréjus'),'','BMP19 BMP1 BMP16','Fils d’un Jean Kupper selon la chronique des naissances de juillet 1936. La mère n’est pas donnée.'),
 ])

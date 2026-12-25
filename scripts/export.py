@@ -945,9 +945,13 @@ for i,f,given,sex,birth,death,town,ref in collateral:
     if death:event('DEAT',death,town,refs)
     if i==930010:
         text_line(1,'NOTE','Un Paul Kupper dirige la section de Merlebach de l’Œuvre des vieux militaires et reçoit une médaille en novembre 1938. L’adresse de 1934 concorde avec celle de Guillaume Breyer en 1937, mais les articles ne donnent pas sa filiation.')
-        cite(['YKM3','YKM4','YKM5','YKM11','YKM12'])
+        text_line(1,'NOTE','Le journal donne le métier de mécanicien et le titre de chevalier de l’association à ce Paul Kupper dès 1933.')
+        cite(['YKM3','YKM4','YKM5','YKM11','YKM12','KUX1','KUX2','KUX18','KUX21','KUX22','KUX23'])
     if i==930013:cite(['YKM9','YKM10','YKM31','YKM32','YKM33'])
-    if i==930014:occupation('Pâtre et journalier',[ref])
+    if i==930014:
+        occupation('Pâtre et journalier',[ref])
+        text_line(1,'NOTE','Le relevé du décès de 1916 concorde avec le mariage de 1906 avec Madeleine Becker. Un second Pierre, peut-être son frère, a épousé Suzanne Hector et meurt en 1947.')
+        cite(['KUX14','KUX16','KUX47','KUX30'])
     raw(f'1 FAMC @F{f}@')
     if i not in documented_children:raw('2 STAT challenged')
     extra_unions(i)
@@ -1013,6 +1017,11 @@ relative_death_refs.update({
 })
 
 relative_birth_refs.update({968229:['GOU56'],968230:['GOU57'],968231:['GOU58']})
+relative_death_refs.update({
+    965711:['KUX19','KUX20','YKM41','YKM42'],965718:['KUX30','KUX31'],965719:['KUX51'],965722:['KUX31','KUX32','KUX33'],
+    965731:['KUX38'],965733:['KUX52','KUX53'],965734:['KUX8','KUX39'],965735:['KUX54','KUX40'],
+    **{i:['KUX40'] for i in [965724,965725,965726,965727,965729]},
+})
 relative_death_refs.update({968229:['GOU56'],968230:['GOU38'],968231:['GOU58']})
 # Isoler les sources des événements des références aux parents ou au conjoint.
 for i,codes in {
@@ -1028,7 +1037,7 @@ for i,codes in {
     if i!=960364:relative_death_refs[i]=codes
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965716 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965735 and not birth) and not death)
     if i==965680:
         raw('1 EVEN')
         raw('2 TYPE Membre honoraire du Carnaval Club')
@@ -1133,11 +1142,13 @@ extra_unions(930020)
 event('BIRT','JUL 1895','Guerting',['YKM31','GUE59'])
 text_line(1,'NOTE','Son petit-fils donne le 17 juillet, qui est aussi l’un des deux jours inscrits à la table de Guerting. Il lui attribue des emplois de chauffeur de taxi et de gérant d’économat. En novembre 1937, la chronique de Merlebach signale la mort de la mère du restaurateur de Saint-Avold.')
 occupation('Restaurateur',['YKM9'],'AUG 1937','Saint-Avold')
-cite(['KP16','GUE59','YKM9','YKM10','YKM31','YKM32','YKM39','YKM41','YKM42','YKM43','YKM17','YKM18'])
+text_line(1,'NOTE','En 1935, J. Albrecht reçoit les demandes de pension des invalides de guerre à Saint-Avold. Les comptes rendus du café ne donnent pas son prénom en entier.')
+cite(['KUX19','KUX20','KUX70','KUX81','KUX84','KUX85','KP16','GUE59','YKM9','YKM10','YKM31','YKM32','YKM39','YKM41','YKM42','YKM43','YKM17','YKM18'])
 person(930021,'Madeleine','BECKER','F',private=False)
 event('BIRT','28 JUN 1867','Zwalbach (Sarre)',['KP18'])
 raw('1 FAMS @F930006@')
-cite(['KP18'])
+text_line(1,'NOTE','Madeleine chez Édouard Jacobs. Les recherches sur le mariage avec Pierre en 1906 et sur la naissance d’Anne en 1908 aboutissent aussi sous les prénoms de Madeleine Hélène.')
+cite(['KP18','KUX48','KUX49','KUX15'])
 
 person(920001,'Juliette','BREYER','F',private=False)
 extra_unions(920001)
@@ -1343,7 +1354,9 @@ for family,h,w,refs in [
     elif family==930005:
         raw('1 CHIL @I965699@')
         event('MARR','4 AUG 1937','Saint-Avold',refs)
-    elif family==930006:event('MARR','24 APR 1906','Merlebach',refs)
+    elif family==930006:
+        raw('1 CHIL @I965721@')
+        event('MARR','24 APR 1906','Merlebach',refs+['KUX14','KUX48'])
     else:event('MARR',refs=refs)
     cite(refs)
 
@@ -1394,6 +1407,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
         event('DIV','24 MAR 1795','Paris',['GOU51','GOU50','GOU45','GOU39'])
         text_line(2,'NOTE','4 germinal an III. La pièce de divorce est citée dans le mariage de Metz.')
     if f==968309:text_line(2,'NOTE','8 pluviôse an V.')
+    if f in (964239,964240):text_line(2,'NOTE','Mariage à confirmer sur le registre.')
     if f==964236:text_line(2,'NOTE','Mariage à confirmer sur le registre de Varsberg.')
     if f in (964231,964232):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. L’année est proposée par deux arbres.')

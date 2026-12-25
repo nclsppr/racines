@@ -38,6 +38,17 @@ for(const id of [965605,965606,965607,965608]){
 assert(!kinship.get(965602).has(965601));
 assert(!kinship.get(965603).has(960287));
 assert.equal(relatives[930020].occupation,'Restaurateur');
+assert.equal(relatives[965711].died,'9 novembre 1937');
+assert(relatives[960096].occupation.includes('service de santé'));
+for(const [a,b] of [[965718,965722],[965719,965723],[965721,930014],[965721,930021],[965726,965718],[965733,965724]]){
+  assert(kinship.get(a).get(b).possible&&kinship.get(b).get(a).possible);
+}
+for(const [a,b] of [[965724,965730],[965725,965732],[965726,965731]]){
+  assert.equal(kinship.get(a).get(b).role,'Union');
+  assert(!kinship.get(a).get(b).possible);
+}
+assert(!kinship.get(965721).has(965718));
+assert(!kinship.get(965726).has(930014));
 assert(!P[115].father && P[115].mother===231);
 assert.equal(P[1854].mother,3709);
 assert.equal(P[1855].father,3710);
