@@ -48915,4 +48915,91 @@
 0 @SHVS7@ SOUR
 1 TITL Inge Riedel • Die Einwohner von Außen, Bettingen, Goldbach und Gresaubach vor 1815, catalogue de la Vereinigung für die Heimatkunde im Landkreis Saarlouis
 1 NOTE https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-aussen-bettingen-goldbach-und-gresaubach-vor-1815/
+0 @SBGE1@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariages de 1821, p. 1 · Georg Walter et Franziska, à droite, deuxième acte
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-25
+0 @SBGE2@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariages de 1827, p. 20, n° 3 · Georg Ehret et Zözilia Brüderle, en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-39
+0 @SBGE3@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, table des mariages de 1827 · Georg Ehret, n° 3
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-40
+0 @SBGE4@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, mariages de 1831, p. 2–3, n° 5 · Andreas Wüßler et A. Maria Armbruster, du bas à gauche au haut de la page de droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-248
+0 @SBGE5@ SOUR
+1 TITL Filae • Bade, mariage d’Anton Walter et Barbara Brüderle en 1821, parents Joseph Walter et Viktoria Geppert
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Anton&ffn=Joseph&mfn=Viktoria&mln=Geppert&pln=Bruderle&pfn=Barbara&sy=1821&ey=1821&yf=5
+0 @SBGE6@ SOUR
+1 TITL Filae • Bade, mariage de Georg Walter et Franziska en 1821, parents Joseph Walter et Viktoria Geppert
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Georg&ffn=Joseph&mfn=Viktoria&mln=Geppert&sy=1821&ey=1821&yf=5&pfn=Franziska
+0 @SBGE7@ SOUR
+1 TITL Filae • Bade, Viktoria Geppert, mère à deux mariages avec Joseph Walter
+1 NOTE https://www.filae.com/search?ln=Geppert&fn=Viktoria&pln=Walter&pfn=Joseph
+0 @SBGE8@ SOUR
+1 TITL Filae • Bade, mariage de Barbara Brüderle en 1821, parents Johannes et Ursula Billian
+1 NOTE https://www.filae.com/search?ln=Bruderle&fn=Barbara&ffn=Johannes&mfn=Ursula&mln=Billian&pln=Walter&sy=1821&ey=1821&yf=5
+0 @SBGE9@ SOUR
+1 TITL Filae • Bade, Ursula Billian, mère à deux mariages avec Johannes Brüderle
+1 NOTE https://www.filae.com/search?ln=Billian&fn=Ursula&pln=Bruderle&pfn=Johannes
+0 @SBGE10@ SOUR
+1 TITL Filae • Bade, Zözilia Brüderle, mère Billian et conjoint Georg Ehret en 1827
+1 NOTE https://www.filae.com/search?ln=Bruderle&fn=Zozilia&mln=Billian&sy=1827&ey=1827&yf=5&pfn=Georg&pln=Ehret
+0 @SBGE11@ SOUR
+1 TITL Filae • Bade, Zözilia et Barbara, toutes deux retrouvées avec les noms de Johannes Brüderle et Ursula Billian
+1 NOTE https://www.filae.com/search?ln=Bruderle&ffn=Johannes&mfn=Ursula&sy=1810&ey=1840&mln=Billian
+0 @SBGE12@ SOUR
+1 TITL Filae • Bade, Andreas Wussler, mariage de 1831 avec Armbruster, mère A. Maria Späth
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Andreas&pln=Armbruster&sy=1831&ey=1831&yf=5&mfn=A+Maria&mln=Spath
+0 @SBGE13@ SOUR
+1 TITL Filae • Bade, A. Maria Späth, citée comme mère au mariage de 1831
+1 NOTE https://www.filae.com/search?ln=Spath&fn=A+Maria&pln=Wussler&sy=1831&ey=1831&yf=5
+0 @SBGE14@ SOUR
+1 TITL Filae • Bade, mariage de 1831, A. Maria Armbruster, fille de Johannes et Christina, épouse d’Andreas Wussler
+1 NOTE https://www.filae.com/search?ln=Armbruster&fn=Anna+Maria&pln=Wussler&pfn=Andreas&sy=1831&ey=1831&yf=5&ffn=Johannes&mfn=Christina
+0 @SBGE15@ SOUR
+1 TITL Filae • Bade, Benedikt Wussler, cité comme père avec A. Maria Späth en 1831
+1 NOTE https://www.filae.com/search?ln=Wussler&pln=Spath&pfn=A+Maria&sy=1831&ey=1831&yf=5
+0 @SBGE16@ SOUR
+1 TITL Filae • Bade, Andreas, fils de Benedikt Wussler et A. Maria Späth au mariage de 1831
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Andreas&pln=Armbruster&sy=1831&ey=1831&yf=5&mfn=A+Maria&mln=Spath&ffn=Benedikt
+0 @SBGE17@ SOUR
+1 TITL Filae • Bade, Georg Ehret, fils de Johannes et d’Ursula, au mariage de 1827
+1 NOTE https://www.filae.com/search?ln=Ehret&fn=Georg&pln=Bruderle&ffn=Johannes&mfn=Ursula&sy=1827&ey=1827&yf=5
+0 @SBGE18@ SOUR
+1 TITL Filae • Bade, Ursula Walter, citée comme mère au mariage de 1827 avec le nom Ehret
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Ursula&pln=Ehret&sy=1827&ey=1827&yf=5
+0 @SBGE19@ SOUR
+1 TITL Filae • Bade, Georg Ehret et Zözilia Brüderle, recherche par le nom de la mère du marié, Ursula Walter
+1 NOTE https://www.filae.com/search?ln=Ehret&fn=Georg&pln=Bruderle&mfn=Ursula&mln=Walter&sy=1827&ey=1827&yf=5
+0 @SBGE20@ SOUR
+1 TITL Filae • Bade, Benedikt Wussler et Späth, deux mentions dans les décès et une au mariage de leur fils
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Benedikt&pln=Spath
+0 @SBGE21@ SOUR
+1 TITL Filae • Bade, Späth et Benedikt Wussler, les variantes Anna Maria, M. Anna et A. Maria
+1 NOTE https://www.filae.com/search?ln=Spath&fn=Anna+Maria&pln=Wussler&pfn=Benedikt
+0 @SBGE22@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1627, Gengenbach, décès de 1823, p. 33, n° 82 · M. Anna Späth, épouse de Benedikt Wüßler, en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-259
+0 @SBGE23@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1627, Gengenbach, table des décès de 1823 · Späth M. Anna, renvoi à la page 33
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-269
+0 @SBGE24@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1632, Gengenbach, décès de 1858, p. 336, n° 36 · Benedikt Wüßler, veuf d’Anna Maria Späth, en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-187
+0 @SBGE25@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1632, Gengenbach, table des décès de 1858 · Wüßler Benedikt, renvoi à la page 336
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-207
+0 @SBGE26@ SOUR
+1 TITL Filae • Bade, M. Anna Späth, née vers 1769, décès de 1823 avec le nom de Benedikt Wussler
+1 NOTE https://www.filae.com/search?ln=Spath&fn=Anna+Maria&pln=Wussler&pfn=Benedikt&yf=5&sy=1823&ey=1823
+0 @SBGE27@ SOUR
+1 TITL Filae • Bade, Anna Maria Späth, citée comme épouse au décès de Benedikt Wussler en 1858
+1 NOTE https://www.filae.com/search?ln=Spath&fn=Anna+Maria&pln=Wussler&pfn=Benedikt&yf=5&sy=1858&ey=1858
+0 @SBGE28@ SOUR
+1 TITL Frühneuhochdeutsches Wörterbuch • Leibdinger et Leibgedinger, personne qui reçoit une rente ou une prestation en nature à vie
+1 NOTE https://fwb-online.de/lemma/leibdinger.s.0m
+0 @SBGE29@ SOUR
+1 TITL Planet Schule • Die Schwarzwaldbauern, la transmission de la ferme et le logement des parents en Forêt-Noire
+1 NOTE https://www.planet-schule.de/schwerpunkt/der-schwarzwald/die-schwarzwaldbauern-hintergrund-100.html
 0 TRLR

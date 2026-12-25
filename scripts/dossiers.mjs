@@ -29,7 +29,7 @@ assert(dossiers.fratries.sections[passagesDirects.ireneforbach[1]][2].includes('
 assert.match(letters[33],/18\. Januar 1882/);
 assert.match(letters[34],/29\. September 1883/);
 assert.match(letters[35],/Güchenbach/);
-for (const [anchor,ref] of Object.entries({johannwalter:'BWJ1',haigerach:'BWJ9',deuxtheresia:'BWJ3',antonwalter:'BWJ10',suhm:'BWJ12',troisregistres:'PUM1',livreschwarzenholz:'SWM2'})) {
+for (const [anchor,ref] of Object.entries({frereswalter:'BGE1',billian:'BGE2',armbruster:'BGE4',annamariaspaeth:'BGE13',deces1823:'BGE22',benedikt:'BGE24',johannwalter:'BWJ1',haigerach:'BWJ9',deuxtheresia:'BWJ3',antonwalter:'BWJ10',suhm:'BWJ12',troisregistres:'PUM1',livreschwarzenholz:'SWM2'})) {
   const [key,section]=passagesDirects[anchor];
   assert(dossiers[key].sections[section][2].includes(ref),anchor);
 }

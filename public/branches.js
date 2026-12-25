@@ -925,6 +925,8 @@ dossiers.parentsrose={
   ['Du pays de Bade à la Moselle',[[22,'Les trois recherches autour de Berghaupten'],[23,'La mine dans la vallée de la Kinzig']]],
   ['Une famille Wüssler à Berghaupten',[[33,'Anna en 1882'],[34,'Les parents et grands-parents'],[35,'Les autres enfants'],[36,'Bruder et Brüderle']]],
   ['Les homonymes de Berghaupten',[[31,'Georg et son parrain en 1869'],[32,'Les mariages des sœurs Späth']]],
+  ['Deux mariages le même matin',[[42,'Les frères Walter en 1821'],[43,'Les deux sœurs Brüderle']]],
+  ['Les fermes de Schwärzenbach et de Mittelbach',[[44,'La noce de 1831'],[45,'Les deux A. Maria'],[46,'Le décès de 1823'],[47,'Benedikt à 80 ans']]],
   ['Les quatre grands-parents de Georg',[[37,'Johann, fils d’un journalier'],[38,'Les deux filles de Haigerach'],[39,'Deux Theresia en neuf jours'],[40,'Anton et Barbara en 1821'],[41,'Les deux Theresia Suhm']]],
   ['Louise et Jacques à Forbach',[[24,'Le mariage de 1928'],[25,'Flaus ou Flauss'],[29,'Emma sous deux noms'],[30,'Une sœur aînée probable'],[26,'Robert Jacques'],[27,'Jacqueline Odile'],[28,'Deux décès à Forbach et dans les environs']]],
   ['De Lucien à ses grands-parents',[[0,'Les deux parents de Lucien'],[1,'Rose en 1908'],[2,'Les prénoms de ses parents'],[3,'Le nom de sa mère']]],
@@ -974,8 +976,14 @@ dossiers.parentsrose={
  ["Johann, fils d’un journalier de Berghaupten", "Dans la marge du registre de Berghaupten, le curé a inscrit deux prénoms pour le fils d’Anton Walter et de Barbara Brüderle. Johann Evangelist est né le 11 novembre 1837 et a été baptisé le lendemain. Anton travaille à la journée. Quand Johann épouse Theresia Späth le 10 mars 1859, le curé reprend la date de naissance et les noms des deux parents. On peut ainsi remonter jusqu’aux quatre grands-parents du petit Georg né en 1869. Le lien entre ce Georg et Rose reste à établir.", ["BWJ1", "BWJ2", "BGW2", "BGW1", "BWJ5"]],
  ["Les deux filles du cultivateur de Haigerach", "Dans la vallée de la Haigerach, les fermes sont dispersées. C’est à Gengenbach que le curé a inscrit les naissances de deux filles de Magnus Späth, cultivateur, et de Theresia Suhm. Franziska est née le 2 juin 1839 et Theresia le 6 août 1841. En 1859, les deux dates reparaissent dans les mariages de Berghaupten. L’un des témoins du mariage de Franziska s’appelle Johann Walter, comme l’homme que sa sœur va épouser quelques semaines plus tard.", ["BWJ9", "BWJ4", "BGW3", "BGW2", "BWJ8", "BWJ6", "BWJ7"]],
  ["Deux petites Theresia à neuf jours d’intervalle", "Le 6 août 1841 naît Theresia Späth à Haigerach. Le lendemain, on la baptise à Gengenbach. Le 15 août, Anton Walter et Barbara Brüderle ont à leur tour une fille qu’ils prénomment Theresia. Ils la font baptiser le 16 à Berghaupten. Quand la première épouse Johann Walter en 1859, on peut alors la confondre avec la sœur de son mari. Les deux actes de naissance permettent de les distinguer.", ["BWJ4", "BWJ3", "BGW2", "BWJ1"]],
- ["Anton et Barbara, un mariage à dix heures du matin", "En février 1821 à Berghaupten, Anton Walter a 21 ans et Barbara Brüderle 18 ans et demi. Le prêtre précise l’heure du mariage, dix heures du matin. Anton est le fils de Joseph Walter, cultivateur, et de Viktoria, déjà décédée. Barbara a perdu ses deux parents, Johannes Brüderle et Ursula. Le nom de naissance des deux mères demande une seconde lecture. Seize ans après le mariage, le couple fait baptiser Johann Evangelist.", ["BWJ10", "BWJ11", "BWJ13", "BWJ14", "BWJ1"]],
- ["Deux générations de Theresia Suhm", "Le 12 mai 1828, à six heures du matin, Magnus Späth et Theresia Suhm se marient à Gengenbach. Chacun a pour père un cultivateur prénommé Michael. Celui de Magnus, Michael Späth, vit à Haigerach. Celui de la mariée, Michael Suhm, est de Schwärzenbach. La mère de la mariée se prénomme Magdalena. Dans la filiation de Magnus, on lit pour sa mère le même prénom et le même nom que ceux de son épouse, Theresia Suhm. Le relevé du mariage retrouve aussi les deux noms. On ignore encore si ces deux femmes sont parentes.", ["BWJ12", "BWJ15", "BWJ16", "BWJ4", "BWJ9"]]
+ ["Anton et Barbara, un mariage à dix heures du matin", "Le 5 février 1821 à Berghaupten, Anton Walter a 21 ans et Barbara Brüderle 18 ans et demi. Le prêtre précise l’heure du mariage, dix heures du matin. Anton est le fils de Joseph Walter, cultivateur, et de Viktoria Geppert, déjà décédée. Barbara a perdu ses deux parents, Johannes Brüderle et Ursula Billian. Le mariage du frère d’Anton et celui de la sœur de Barbara permettent de préciser les deux noms de naissance, Geppert et Billian. Seize ans après le mariage, le couple fait baptiser Johann Evangelist.", ["BWJ10", "BWJ11", "BWJ13", "BWJ14", "BWJ1", "BGE1", "BGE2", "BGE5", "BGE7", "BGE8", "BGE9"]],
+ ["Deux générations de Theresia Suhm", "Le 12 mai 1828, à six heures du matin, Magnus Späth et Theresia Suhm se marient à Gengenbach. Chacun a pour père un cultivateur prénommé Michael. Celui de Magnus, Michael Späth, vit à Haigerach. Celui de la mariée, Michael Suhm, est de Schwärzenbach. La mère de la mariée se prénomme Magdalena. Dans la filiation de Magnus, on lit pour sa mère le même prénom et le même nom que ceux de son épouse, Theresia Suhm. Le relevé du mariage retrouve aussi les deux noms. On ignore encore si ces deux femmes sont parentes.", ["BWJ12", "BWJ15", "BWJ16", "BWJ4", "BWJ9"]],
+ ["Deux frères se marient le même matin", "Le lundi 5 février 1821, à dix heures du matin, le prêtre de Berghaupten inscrit deux mariages de suite. Sur la première page, Georg Walter, 26 ans, épouse Franziska. On tourne la page et on retrouve la même date et la même heure pour Anton Walter, 21 ans, et Barbara Brüderle. Les actes nomment les mêmes parents pour les deux frères, Joseph Walter, cultivateur, et Viktoria Geppert, déjà décédée. Parmi les témoins de Georg, on relève un Franz Geppert. Le registre ne précise pas son lien avec la mère des mariés.", ["BGE1", "BWJ10", "BWJ11", "BGE5", "BGE6", "BGE7"]],
+ ["Deux sœurs Brüderle et deux mères prénommées Ursula", "Les parents de Barbara Brüderle, Johannes et Ursula Billian, sont déjà morts quand elle se marie en 1821. Six ans plus tard, le 16 juillet 1827, on retrouve leurs noms dans le mariage de leur fille Zözilia avec Georg Ehret. Le prénom Ursula revient deux fois dans ce dernier acte. La mère de Zözilia est née Billian et celle de Georg est née Walter. Les parents du marié sont Johannes Ehret et Ursula Walter. On ignore encore si elle est parente d’Anton.", ["BWJ10", "BGE2", "BGE3", "BGE8", "BGE9", "BGE10", "BGE11", "BGE17", "BGE18", "BGE19"]],
+ ["Une noce entre Schwärzenbach et Mittelbach", "L’acte n° 5 de Gengenbach commence tout en bas de la page de gauche et se poursuit en haut à droite. Le 14 février 1831, Andreas Wüßler, 26 ans, épouse A. Maria Armbruster, 22 ans. Le père du marié, Benedikt Wüßler, exploite une ferme à Schwärzenbach. Celui de la mariée, Johannes Armbruster, est cultivateur à Mittelbach. Parmi les témoins figurent Michael Späth et Georg Wüßler. Dix ans plus tard naît à Schwärzenbach Joseph, le futur époux de Maria Theresia Brüderle.", ["BGE4", "BGE12", "BGE13", "BGE14", "BGE15", "BGE16", "BAW15", "BAW13"]],
+ ["Les deux prénoms de la mère d’Andreas", "Dans le mariage de 1831, le prêtre écrit « A. Maria » pour la mariée et pour la mère du marié. La première est une Armbruster, fille de Johannes et de Christina. La seconde est une Späth. Son décès et celui de son mari donnent ses prénoms dans les deux ordres. Le nom Späth revient aussi chez Magnus, à Haigerach. On ignore si les deux familles sont parentes.", ["BGE4", "BGE12", "BGE13", "BGE14", "BGE16", "BGE22", "BGE24", "BWJ12", "BWJ4"]],
+ ["La mère d’Andreas dans la table des décès", "Dans la table de 1823, à la lettre S, une ligne au nom de « Späth M. Anna » renvoie à la page 33. C’est là que le prêtre a inscrit le décès de l’épouse de Benedikt Wüßler. Elle est morte le 5 septembre à six heures et demie du matin, à 54 ans. Elle a été inhumée le 7 septembre. Quand son fils Andreas se marie en février 1831, cela fait près de huit ans qu’il a perdu sa mère.", ["BGE23", "BGE22", "BGE26", "BGE4", "BGE16"]],
+ ["De cultivateur à « Leibgedinger » ?", "Le 10 mars 1858, à Schwärzenbach, Benedikt Wüßler meurt à 80 ans. Le prêtre le dit veuf d’Anna Maria Späth. Il est inhumé le 13 mars. Au mariage de son fils Andreas, en 1831, Benedikt était cultivateur. Sur la ligne qui suit son nom en 1858, on lit vraisemblablement « Leibgedinger ». Le mot désigne quelqu’un qui reçoit de quoi vivre jusqu’à sa mort. Dans les fermes de la Forêt-Noire, les parents pouvaient garder un logement après avoir cédé l’exploitation. Le registre ne dit ni à qui Benedikt l’aurait cédée, ni ce qu’il recevait.", ["BGE25", "BGE24", "BGE27", "BGE20", "BGE21", "BGE4", "BGE28", "BGE29"]]
  ]};
 
 dossiers.riedseltz={
@@ -1452,6 +1460,7 @@ const illustrations={
   GUE59:'Jakob à Guerting',MOS1:'Fichier Insee de 2008',MOS2:'Décès à Carling',MOS3:'Mairie de Carling',FLU71:'Les naissances de mai',FLU72:'Fichier Insee de 2017',FLU73:'Acte n° 53',HVS1:'Guide des registres',HVS2:'Baptêmes de Bettingen',HVS3:'Registres de Limbach',HVS4:'Film de Bettingen',HVS5:'Film de Limbach',HVS6:'Société d’histoire',HVS7:'Recueil de Bettingen',
   KAV485:'Jacques Albrecht',KAV497:'Julie Kupper',KAV3:'Paul en 1943',BRP11:'Charles dans le journal',BRP12:'François et Madeleine',BRP13:'Le comité en 1937',BRP14:'Le comité en 1939',
   LAGF1:'Les deux foyers de Nikolaus',LIMB234:'Maria et Katharina',LIMB235:'Nikolaus et Peter',LIMB129:'Eva Heck',LIMB131:'Peter et Agnes',LIMB54:'Les mariages d’Agnes',KONF112:'Johann Langenfeld',KONF15:'Anna Bernardi',KONF113:'Les Nikolaus de Rappweiler',
+  BGE1:'Georg, 5 février 1821',BGE2:'Zözilia, n° 3',BGE3:'Table de 1827',BGE4:'Andreas, n° 5',BGE5:'Les parents d’Anton',BGE6:'Les parents de Georg',BGE7:'Viktoria Geppert',BGE8:'La mère de Barbara',BGE9:'Ursula Billian',BGE10:'Zözilia et Georg',BGE11:'Les sœurs Brüderle',BGE12:'La mère d’Andreas',BGE13:'A. Maria Späth',BGE14:'Les parents de la mariée',BGE15:'Benedikt, père',BGE16:'Les parents d’Andreas',BGE17:'Les parents de Georg Ehret',BGE18:'Ursula Walter',BGE19:'Le nom Walter',BGE20:'Benedikt et sa femme',BGE21:'Les deux ordres des prénoms',BGE22:'Acte n° 82',BGE23:'Table de 1823',BGE24:'Acte n° 36',BGE25:'Table de 1858',BGE26:'L’âge de M. Anna',BGE27:'Anna Maria en 1858',BGE28:'Sens du mot allemand',BGE29:'La vie à la ferme',
   BWJ1:'Johann, acte n° 39',BWJ2:'L’index de 1837',BWJ3:'La sœur de Johann',BWJ4:'Theresia Späth, acte n° 154',BWJ9:'Franziska Späth, acte n° 107',BWJ10:'Anton et Barbara en 1821',BWJ11:'Le répertoire de 1821',BWJ12:'Magnus et Theresia en 1828',
   YFF1:'Marie Kupper, mère',YFF2:'Willy et Yvette',YFF3:'La recherche par Guillaume',YFF4:'Le décès de Marie',IRF1:'Émile cité comme père',IRF2:'Rose citée comme mère',IRF3:'Les décès de 2015',HSB1:'État civil de Heusweiler',WDB1:'État civil de Wadgassen',JULC1:'Ville de Creutzwald',
   SWM1:'État civil de Saarwellingen',SWM2:'L’édition sur disque',SWM3:'Les archives communales',PUM1:'État civil de Püttlingen',RIE1:'État civil de Riegelsberg',
@@ -1516,6 +1525,7 @@ function lineageGuide(d){
 }
 const passagesDirects={
   annawussler:['parentsrose',33],schwarzenbach:['parentsrose',34],baptemeswussler:['parentsrose',35],bruderle:['parentsrose',36],
+  frereswalter:['parentsrose',42],billian:['parentsrose',43],armbruster:['parentsrose',44],annamariaspaeth:['parentsrose',45],deces1823:['parentsrose',46],benedikt:['parentsrose',47],
   johannwalter:['parentsrose',37],haigerach:['parentsrose',38],deuxtheresia:['parentsrose',39],antonwalter:['parentsrose',40],suhm:['parentsrose',41],
   georgberghaupten:['parentsrose',31],soeursspaeth:['parentsrose',32],
   emmametz:['parentsrose',29],emmaflaus:['parentsrose',30],
@@ -1714,6 +1724,28 @@ function familyMetzen(){
     <button class="btn mt" data-show="1338">Voir les deux chemins de parenté</button>
   </figure>`;
 }
+function lowerKinzig(kind){
+  const walter=kind==='walter';
+  const [title,legend,left,right,union,date,child,birth,act,record]=walter?[
+    'Les parents d’Anton et de Barbara','Le mariage de Georg et celui de Zözilia confirment les noms des deux mères.',
+    ['Joseph Walter','Viktoria Geppert','Anton Walter','21 ans','BGE1'],
+    ['Johannes Brüderle','Ursula Billian','Barbara Brüderle','18 ans et demi','BGE2'],
+    'Mariage à Berghaupten','5 février 1821','Johann Evangelist Walter','11 novembre 1837','BWJ10','BWJ1'
+  ]:[
+    'Les grands-parents de Joseph','Deux fermes, l’une à Schwärzenbach, l’autre à Mittelbach.',
+    ['Benedikt Wüßler','A. Maria Späth','Andreas Wüßler','26 ans','BGE24'],
+    ['Johannes Armbruster','Christina','A. Maria Armbruster','22 ans','BGE4'],
+    'Mariage à Gengenbach','14 février 1831','Joseph Wüßler','22 octobre 1841','BGE4','BAW15'
+  ];
+  const link=(code,name,sub)=>`<a href="${e(S[code].url)}" rel="noopener noreferrer" target="_blank">${e(name)}<small>${e(sub)}</small></a>`;
+  return `<figure class="local-tree kinzig-parents">
+    <figcaption><strong>${title}</strong><span>${legend}</span></figcaption>
+    <div class="local-branches">${[left,right].map(([a,b,c,age,source])=>`<div><span><a href="${e(S[source].url)}" target="_blank" rel="noopener noreferrer">${e(a)}<br>et ${e(b)}</a></span>${link(act,c,age)}</div>`).join('')}</div>
+    ${link(act,union,date)}
+    <div class="local-child">${link(record,child,birth)}</div>
+    <figcaption><span>Le lien de cette famille avec Rose Walter reste à établir.</span></figcaption>
+  </figure>`;
+}
 function familyWalter(){
   return `<figure class="local-tree">
     <figcaption><strong>La famille de Georg à Berghaupten</strong>
@@ -1860,6 +1892,14 @@ function dossier(key,section) {
        ${key==='parentsrose'&&[17,22,31].includes(i)?dossierLink('parentsrose','Anna Wüssler et ses parents à Berghaupten',33):''}
        ${key==='parentsrose'&&[31,32].includes(i)?dossierLink('parentsrose','Les quatre grands-parents du petit Georg',37):''}
        ${key==='parentsrose'&&i===37?familyWalter():''}
+       ${key==='parentsrose'&&i===40?dossierLink('parentsrose','Les deux mariages du 5 février',42):''}
+       ${key==='parentsrose'&&i===42?lowerKinzig('walter')+dossierLink('parentsrose','Les deux Ursula du mariage de Zözilia',43):''}
+       ${key==='parentsrose'&&i===43?dossierLink('parentsrose','La naissance de Johann Walter',37):''}
+       ${key==='parentsrose'&&i===34?dossierLink('parentsrose','Le mariage des parents de Joseph',44):''}
+       ${key==='parentsrose'&&i===44?lowerKinzig('wussler')+dossierLink('parentsrose','Deux femmes appelées A. Maria',45):''}
+       ${key==='parentsrose'&&i===45?dossierLink('parentsrose','La mort de la mère d’Andreas',46):''}
+       ${key==='parentsrose'&&i===46?dossierLink('parentsrose','Les dernières années de Benedikt',47):''}
+       ${key==='parentsrose'&&i===47?dossierLink('parentsrose','Le petit-fils de Benedikt se marie en 1867',34):''}
        ${key==='parentsrose'&&i===37?dossierLink('parentsrose','Le mariage d’Anton et de Barbara en 1821',40):''}
        ${key==='parentsrose'&&i===38?dossierLink('parentsrose','Le mariage de Magnus et de Theresia en 1828',41):''}
        ${key==='parentsrose'&&i===39?dossierLink('parentsrose','Les mariages des sœurs Späth',32):''}

@@ -3098,15 +3098,51 @@ Sources · [BWJ4](https://www.landesarchiv-bw.de/plink/?f=5-482261-123) · [BWJ3
 
 ### Anton et Barbara, un mariage à dix heures du matin
 
-En février 1821 à Berghaupten, Anton Walter a 21 ans et Barbara Brüderle 18 ans et demi. Le prêtre précise l’heure du mariage, dix heures du matin. Anton est le fils de Joseph Walter, cultivateur, et de Viktoria, déjà décédée. Barbara a perdu ses deux parents, Johannes Brüderle et Ursula. Le nom de naissance des deux mères demande une seconde lecture. Seize ans après le mariage, le couple fait baptiser Johann Evangelist.
+Le 5 février 1821 à Berghaupten, Anton Walter a 21 ans et Barbara Brüderle 18 ans et demi. Le prêtre précise l’heure du mariage, dix heures du matin. Anton est le fils de Joseph Walter, cultivateur, et de Viktoria Geppert, déjà décédée. Barbara a perdu ses deux parents, Johannes Brüderle et Ursula Billian. Le mariage du frère d’Anton et celui de la sœur de Barbara permettent de préciser les deux noms de naissance, Geppert et Billian. Seize ans après le mariage, le couple fait baptiser Johann Evangelist.
 
-Sources · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [BWJ11](https://www.landesarchiv-bw.de/plink/?f=5-482247-27) · [BWJ13](https://www.filae.com/search?ln=Walter&fn=Anton&ffn=Joseph&mfn=Viktoria&pln=Bruderle&sy=1821&ey=1821) · [BWJ14](https://www.filae.com/search?ln=Bruderle&fn=Barbara&ffn=Johannes&mfn=Ursula&pln=Walter&sy=1821&ey=1821) · [BWJ1](https://www.landesarchiv-bw.de/plink/?f=5-482246-163)
+Sources · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [BWJ11](https://www.landesarchiv-bw.de/plink/?f=5-482247-27) · [BWJ13](https://www.filae.com/search?ln=Walter&fn=Anton&ffn=Joseph&mfn=Viktoria&pln=Bruderle&sy=1821&ey=1821) · [BWJ14](https://www.filae.com/search?ln=Bruderle&fn=Barbara&ffn=Johannes&mfn=Ursula&pln=Walter&sy=1821&ey=1821) · [BWJ1](https://www.landesarchiv-bw.de/plink/?f=5-482246-163) · [BGE1](https://www.landesarchiv-bw.de/plink/?f=5-482247-25) · [BGE2](https://www.landesarchiv-bw.de/plink/?f=5-482247-39) · [BGE5](https://www.filae.com/search?ln=Walter&fn=Anton&ffn=Joseph&mfn=Viktoria&mln=Geppert&pln=Bruderle&pfn=Barbara&sy=1821&ey=1821&yf=5) · [BGE7](https://www.filae.com/search?ln=Geppert&fn=Viktoria&pln=Walter&pfn=Joseph) · [BGE8](https://www.filae.com/search?ln=Bruderle&fn=Barbara&ffn=Johannes&mfn=Ursula&mln=Billian&pln=Walter&sy=1821&ey=1821&yf=5) · [BGE9](https://www.filae.com/search?ln=Billian&fn=Ursula&pln=Bruderle&pfn=Johannes)
 
 ### Deux générations de Theresia Suhm
 
 Le 12 mai 1828, à six heures du matin, Magnus Späth et Theresia Suhm se marient à Gengenbach. Chacun a pour père un cultivateur prénommé Michael. Celui de Magnus, Michael Späth, vit à Haigerach. Celui de la mariée, Michael Suhm, est de Schwärzenbach. La mère de la mariée se prénomme Magdalena. Dans la filiation de Magnus, on lit pour sa mère le même prénom et le même nom que ceux de son épouse, Theresia Suhm. Le relevé du mariage retrouve aussi les deux noms. On ignore encore si ces deux femmes sont parentes.
 
 Sources · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) · [BWJ15](https://www.filae.com/search?ln=Spath&fn=Magnus&ffn=Michael&mfn=Theresia&mln=Suhm&pln=Suhm&sy=1828&ey=1828) · [BWJ16](https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Michael&mfn=Magdalena&pln=Spath&sy=1828&ey=1828) · [BWJ4](https://www.landesarchiv-bw.de/plink/?f=5-482261-123) · [BWJ9](https://www.landesarchiv-bw.de/plink/?f=5-482257-349)
+
+### Deux frères se marient le même matin
+
+Le lundi 5 février 1821, à dix heures du matin, le prêtre de Berghaupten inscrit deux mariages de suite. Sur la première page, Georg Walter, 26 ans, épouse Franziska. On tourne la page et on retrouve la même date et la même heure pour Anton Walter, 21 ans, et Barbara Brüderle. Les actes nomment les mêmes parents pour les deux frères, Joseph Walter, cultivateur, et Viktoria Geppert, déjà décédée. Parmi les témoins de Georg, on relève un Franz Geppert. Le registre ne précise pas son lien avec la mère des mariés.
+
+Sources · [BGE1](https://www.landesarchiv-bw.de/plink/?f=5-482247-25) · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [BWJ11](https://www.landesarchiv-bw.de/plink/?f=5-482247-27) · [BGE5](https://www.filae.com/search?ln=Walter&fn=Anton&ffn=Joseph&mfn=Viktoria&mln=Geppert&pln=Bruderle&pfn=Barbara&sy=1821&ey=1821&yf=5) · [BGE6](https://www.filae.com/search?ln=Walter&fn=Georg&ffn=Joseph&mfn=Viktoria&mln=Geppert&sy=1821&ey=1821&yf=5&pfn=Franziska) · [BGE7](https://www.filae.com/search?ln=Geppert&fn=Viktoria&pln=Walter&pfn=Joseph)
+
+### Deux sœurs Brüderle et deux mères prénommées Ursula
+
+Les parents de Barbara Brüderle, Johannes et Ursula Billian, sont déjà morts quand elle se marie en 1821. Six ans plus tard, le 16 juillet 1827, on retrouve leurs noms dans le mariage de leur fille Zözilia avec Georg Ehret. Le prénom Ursula revient deux fois dans ce dernier acte. La mère de Zözilia est née Billian et celle de Georg est née Walter. Les parents du marié sont Johannes Ehret et Ursula Walter. On ignore encore si elle est parente d’Anton.
+
+Sources · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [BGE2](https://www.landesarchiv-bw.de/plink/?f=5-482247-39) · [BGE3](https://www.landesarchiv-bw.de/plink/?f=5-482247-40) · [BGE8](https://www.filae.com/search?ln=Bruderle&fn=Barbara&ffn=Johannes&mfn=Ursula&mln=Billian&pln=Walter&sy=1821&ey=1821&yf=5) · [BGE9](https://www.filae.com/search?ln=Billian&fn=Ursula&pln=Bruderle&pfn=Johannes) · [BGE10](https://www.filae.com/search?ln=Bruderle&fn=Zozilia&mln=Billian&sy=1827&ey=1827&yf=5&pfn=Georg&pln=Ehret) · [BGE11](https://www.filae.com/search?ln=Bruderle&ffn=Johannes&mfn=Ursula&sy=1810&ey=1840&mln=Billian) · [BGE17](https://www.filae.com/search?ln=Ehret&fn=Georg&pln=Bruderle&ffn=Johannes&mfn=Ursula&sy=1827&ey=1827&yf=5) · [BGE18](https://www.filae.com/search?ln=Walter&fn=Ursula&pln=Ehret&sy=1827&ey=1827&yf=5) · [BGE19](https://www.filae.com/search?ln=Ehret&fn=Georg&pln=Bruderle&mfn=Ursula&mln=Walter&sy=1827&ey=1827&yf=5)
+
+### Une noce entre Schwärzenbach et Mittelbach
+
+L’acte n° 5 de Gengenbach commence tout en bas de la page de gauche et se poursuit en haut à droite. Le 14 février 1831, Andreas Wüßler, 26 ans, épouse A. Maria Armbruster, 22 ans. Le père du marié, Benedikt Wüßler, exploite une ferme à Schwärzenbach. Celui de la mariée, Johannes Armbruster, est cultivateur à Mittelbach. Parmi les témoins figurent Michael Späth et Georg Wüßler. Dix ans plus tard naît à Schwärzenbach Joseph, le futur époux de Maria Theresia Brüderle.
+
+Sources · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BGE12](https://www.filae.com/search?ln=Wussler&fn=Andreas&pln=Armbruster&sy=1831&ey=1831&yf=5&mfn=A+Maria&mln=Spath) · [BGE13](https://www.filae.com/search?ln=Spath&fn=A+Maria&pln=Wussler&sy=1831&ey=1831&yf=5) · [BGE14](https://www.filae.com/search?ln=Armbruster&fn=Anna+Maria&pln=Wussler&pfn=Andreas&sy=1831&ey=1831&yf=5&ffn=Johannes&mfn=Christina) · [BGE15](https://www.filae.com/search?ln=Wussler&pln=Spath&pfn=A+Maria&sy=1831&ey=1831&yf=5) · [BGE16](https://www.filae.com/search?ln=Wussler&fn=Andreas&pln=Armbruster&sy=1831&ey=1831&yf=5&mfn=A+Maria&mln=Spath&ffn=Benedikt) · [BAW15](https://www.landesarchiv-bw.de/plink/?f=5-482261-131) · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351)
+
+### Les deux prénoms de la mère d’Andreas
+
+Dans le mariage de 1831, le prêtre écrit « A. Maria » pour la mariée et pour la mère du marié. La première est une Armbruster, fille de Johannes et de Christina. La seconde est une Späth. Son décès et celui de son mari donnent ses prénoms dans les deux ordres. Le nom Späth revient aussi chez Magnus, à Haigerach. On ignore si les deux familles sont parentes.
+
+Sources · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BGE12](https://www.filae.com/search?ln=Wussler&fn=Andreas&pln=Armbruster&sy=1831&ey=1831&yf=5&mfn=A+Maria&mln=Spath) · [BGE13](https://www.filae.com/search?ln=Spath&fn=A+Maria&pln=Wussler&sy=1831&ey=1831&yf=5) · [BGE14](https://www.filae.com/search?ln=Armbruster&fn=Anna+Maria&pln=Wussler&pfn=Andreas&sy=1831&ey=1831&yf=5&ffn=Johannes&mfn=Christina) · [BGE16](https://www.filae.com/search?ln=Wussler&fn=Andreas&pln=Armbruster&sy=1831&ey=1831&yf=5&mfn=A+Maria&mln=Spath&ffn=Benedikt) · [BGE22](https://www.landesarchiv-bw.de/plink/?f=5-482259-259) · [BGE24](https://www.landesarchiv-bw.de/plink/?f=5-482264-187) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) · [BWJ4](https://www.landesarchiv-bw.de/plink/?f=5-482261-123)
+
+### La mère d’Andreas dans la table des décès
+
+Dans la table de 1823, à la lettre S, une ligne au nom de « Späth M. Anna » renvoie à la page 33. C’est là que le prêtre a inscrit le décès de l’épouse de Benedikt Wüßler. Elle est morte le 5 septembre à six heures et demie du matin, à 54 ans. Elle a été inhumée le 7 septembre. Quand son fils Andreas se marie en février 1831, cela fait près de huit ans qu’il a perdu sa mère.
+
+Sources · [BGE23](https://www.landesarchiv-bw.de/plink/?f=5-482259-269) · [BGE22](https://www.landesarchiv-bw.de/plink/?f=5-482259-259) · [BGE26](https://www.filae.com/search?ln=Spath&fn=Anna+Maria&pln=Wussler&pfn=Benedikt&yf=5&sy=1823&ey=1823) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BGE16](https://www.filae.com/search?ln=Wussler&fn=Andreas&pln=Armbruster&sy=1831&ey=1831&yf=5&mfn=A+Maria&mln=Spath&ffn=Benedikt)
+
+### De cultivateur à « Leibgedinger » ?
+
+Le 10 mars 1858, à Schwärzenbach, Benedikt Wüßler meurt à 80 ans. Le prêtre le dit veuf d’Anna Maria Späth. Il est inhumé le 13 mars. Au mariage de son fils Andreas, en 1831, Benedikt était cultivateur. Sur la ligne qui suit son nom en 1858, on lit vraisemblablement « Leibgedinger ». Le mot désigne quelqu’un qui reçoit de quoi vivre jusqu’à sa mort. Dans les fermes de la Forêt-Noire, les parents pouvaient garder un logement après avoir cédé l’exploitation. Le registre ne dit ni à qui Benedikt l’aurait cédée, ni ce qu’il recevait.
+
+Sources · [BGE25](https://www.landesarchiv-bw.de/plink/?f=5-482264-207) · [BGE24](https://www.landesarchiv-bw.de/plink/?f=5-482264-187) · [BGE27](https://www.filae.com/search?ln=Spath&fn=Anna+Maria&pln=Wussler&pfn=Benedikt&yf=5&sy=1858&ey=1858) · [BGE20](https://www.filae.com/search?ln=Wussler&fn=Benedikt&pln=Spath) · [BGE21](https://www.filae.com/search?ln=Spath&fn=Anna+Maria&pln=Wussler&pfn=Benedikt) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BGE28](https://fwb-online.de/lemma/leibdinger.s.0m) · [BGE29](https://www.planet-schule.de/schwerpunkt/der-schwarzwald/die-schwarzwaldbauern-hintergrund-100.html)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 

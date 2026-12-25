@@ -366,6 +366,15 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .metzen .local-branches>div>button{display:block;width:100%;padding:9px 3px;background:var(--field);color:var(--link);font-size:inherit;border:1px solid var(--line);border-radius:5px;text-decoration:underline;text-underline-offset:3px}
 .metzen-union{position:relative;padding-top:17px}
 .metzen-union:before{top:0;border-width:0 1px 1px}
+.kinzig-parents{overflow-wrap:anywhere}
+.kinzig-parents .local-branches span a{padding:0 2px;background:none;border:0;color:inherit;text-decoration-style:dotted;text-decoration-color:var(--muted);font-weight:400}
+@supports(grid-template-rows:subgrid){
+  .kinzig-parents .local-branches{grid-template-rows:auto 16px auto;row-gap:0}
+  .kinzig-parents .local-branches>div{grid-row:1/4;grid-template-rows:subgrid}
+  .kinzig-parents .local-branches span{align-self:center}
+}
+.kinzig-parents .local-child::before{border-left-style:solid}
+.kinzig-parents figcaption:last-child{margin-top:10px;font-size:14px}
 .local-tree figcaption strong{font:600 23px/1.1 var(--big)}
 .local-tree figcaption span{display:block;color:var(--muted);padding-top:5px}
 .local-branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-top:16px}
