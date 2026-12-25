@@ -15,7 +15,7 @@ people=[
  (960002,12,True,'François Adam','LEYDINGER','M',('24 AUG 1908','Roncourt'),('9 FEB 1994','Haguenau'),'','LY22 MV9 LY55 LY58 LY8 MID1','Franz Adam dans la table de Roncourt, acte n° 15. Le relevé du mariage dans le Bas-Rhin désigne Jean et Marguerite Mohr comme parents. Décès n° 94.'),
  (960003,12,True,'Anne','LEYDINGER','F',('23 MAR 1910',ST),('20 SEP 2003','Saint-Avold'),'','LY20 MV10 CB1 LY8 MID1 EG10 LY1 FI34 FI35','Anna dans la table de Sainte-Marie. Le filtre sur le nom des deux parents fait ressortir un mariage en 1927 pour Anne née en 1910. Probablement celui du 21 septembre à Freyming, n° 62. Décès n° 316 à Saint-Avold.'),
  (960004,12,True,'Louis','LEYDINGER','M',('28 OCT 1911',ST),('4 MAY 1989',FM),'','LY20 MV11 CB1 LY8 MID1 LY14 EG9 LMP13 LMP14','Ludwig dans la table de Sainte-Marie. Le mariage n° 47 de Freyming est l’union probable de ce Louis avec Émilie Kaczmarek. Décès n° 142.'),
- (960005,12,True,'Erich','LEYDINGER','M',('13 JUN 1915',ST),('8 DEC 1944','Environs d’Aix-la-Chapelle, Allemagne'),'Militaire incorporé de force','LY84 AE1 CB3 MV12 MV14','Aussi prénommé Erick. Mort pour la France. Le dossier AC 21 P 226629 est conservé par le Service historique de la Défense. Décès transcrit à Puttelange-aux-Lacs.'),
+ (960005,12,True,'Erich','LEYDINGER','M',('13 JUN 1915',ST),('8 DEC 1944','Environs d’Aix-la-Chapelle, Allemagne'),'Militaire incorporé de force','LY84 DEF3 AE1 CB3 MV12 MV14','Nommé Erick dans la fiche de Mémoire des Hommes, qui précise son grade de soldat. Mort pour la France. Le dossier AC 21 P 226629 est conservé par le Service historique de la Défense. Décès transcrit à Puttelange-aux-Lacs.'),
  (960006,960004,True,'Sophie','PORTA','F',('16 NOV 1904','Morsbach'),('8 FEB 1976',FM),'','LY25 MV13 SPT1','Son nom et le mariage du 26 septembre 1927 figurent dans la marge de la naissance de Johann. Le fichier des décès donne le n° 59.'),
  (960007,960005,True,'Emma','RITCHEN','F',('1 JAN 1923',DP),('21 FEB 1953','Sarreguemines'),'','MV14 MV12','Le relevé cite la table de Puttelange, vue 464, et indique un remariage en 1951 avec Charles Videau.'),
  (960008,None,False,'Pierre','PORTA','M',('13 NOV 1880','Forbach'),('31 MAR 1954','Saint-Avold'),'','MV13 MV17','Père de Sophie selon Mickael Vogt.'),
@@ -86,9 +86,9 @@ H='Haguenau (Bas-Rhin)'
 D='Dieuze'
 PB='Petersbach (Bas-Rhin)'
 people.extend([
- (960040,14,True,'Eugène Hubert','CROUVOISIER','M',('14 JUN 1905','Juvelize'),('15 AUG 1976',H),'','CF61 CF60 CJ9 CF4 CF29 CF30 CF31 CF32','Eugen Hubert à Juvelize, n° 7. Le prénom Hubert est placé en premier dans l’arbre. L’âge correspond au sous-officier du train n° 55. Son décès porte le n° 465.'),
+ (960040,14,True,'Eugène Hubert','CROUVOISIER','M',('14 JUN 1905','Juvelize'),('15 AUG 1976',H),'Sergent-chef au 146ᵉ régiment d’infanterie en 1931','CF61 CF60 CJ9 CF4 CF29 CF30 CF31 CF32 CPR1 CPR2 CPR3 CPR4 CPR5 CPR6 CPR7','Eugen Hubert à Juvelize, n° 7. Le prénom Hubert est placé en premier dans l’arbre. De 1931 à 1935, les annonces des naissances d’Odette, André et Liliane Marie Adrienne le situent au 2 bis, rue Gaudrée à Metz. Le prénom Hubert, le grade de sous-officier et l’âge concordent avec la liste du train n° 55. Son décès porte le n° 465.'),
  (960041,960014,False,'Anne Cécile','BERINGER','F',('20 JAN 1906',R),('27 SEP 1996',H),'','CF60 CF61 CF34 CF35 CF32 CF29 CF33','Anna Cäcilia naît à vingt heures. Le lendemain, son père signe la déclaration n° 5. Le mariage n’est pas noté en marge. La table de Riedseltz lui donne le même numéro et la même date qu’à Eugène Hubert Crouvoisier. À Haguenau, son décès porte le n° 606.'),
- (960042,None,False,'Odette Marie Zusane','CROUVOISIER','F',('10 NOV 1931','Metz'),('10 OCT 2010','Dauendorf (Bas-Rhin)'),'','CF70 CF4 CF29','La table de Metz au 12 novembre donne Suzanne. Le fichier des décès écrit Zusane et situe la naissance le 10. Elle a neuf ans et onze jours au passage du train n° 55, comme pourrait l’avoir l’Odette du groupe de Dieuze. Le décès porte le n° 29.'),
+ (960042,964038,False,'Odette Marie Suzanne','CROUVOISIER','F',('10 NOV 1931','Metz'),('10 OCT 2010','Dauendorf (Bas-Rhin)'),'','CF70 CF4 CF29 CPR1 CPR2 CIN2010','Deux journaux de Metz et la table du 12 novembre donnent Suzanne. Son père, Eugène, est sergent-chef au 146ᵉ régiment d’infanterie. Le fichier des décès écrit Zusane et situe la naissance le 10. Elle a neuf ans et onze jours au passage du train n° 55, comme pourrait l’avoir l’Odette du groupe de Dieuze. Le décès porte le n° 29.'),
  (960043,960015,False,'Aloïs','BERINGER','M',('15 MAY 1869',R),('26 APR 1944',R),'Cultivateur','CF38 CF34 CF37 CF41 CF44 CF45','Né à une heure du matin, déclaré à seize heures par Pierre, lui-même témoin de la naissance précédente. Aloys est dit Ackerer dans la naissance de sa fille en 1906. Le décès est donné par Eva Heimgärtner.'),
  (960044,960018,False,'Thérèse','JUD','F',('7 MAR 1873',R),('6 APR 1953',R),'','CF34 CF37 CF39 CF42 CF44 CF45','Theresia dans son acte de naissance n° 9, Therese dans celui de sa fille Anne. Née à dix heures, déclarée à dix-huit heures. La date de décès vient de la généalogie Heimgärtner.'),
  (960045,None,False,'Pierre','BERINGER','M',('18 DEC 1818',R),None,'Cultivateur','CF38 CF37 CF44','Déjà décédé au mariage de son fils en novembre 1893. À 50 ans, il signe l’acte de naissance de son fils Aloïs et celui du petit Michel Hummel. Sa date de naissance exacte vient du relevé familial.'),
@@ -96,11 +96,11 @@ people.extend([
  (960047,None,False,'Jacques Conrad','HUEBSCH','M',('26 NOV 1788',R),None,'','CF37','Père de Madeleine selon le relevé Buckenmeyer. Un lien avec la famille d’Élise Hubsch reste à établir.'),
  (960048,None,False,'Marie Ève','BUCKENMEYER','F',('16 JUN 1795',R),('15 APR 1842',''),'','CF37','Dans la généalogie Buckenmeyer, son mariage avec Jacques Conrad date du 10 juillet 1817.'),
  (960049,7,True,'Roger Joseph','CROUVOISIER','M',('19 AUG 1924','Seltz (Bas-Rhin)'),('11 JUL 1997','Montauban'),'','CF63 L5 CF4','L’acte de naissance n° 21 à Seltz et le décès n° 530 à Montauban concordent sur la date. La table ne nomme pas les parents. Seltz et Riedseltz sont deux communes distinctes.'),
- (960050,7,True,'Marie-Thérèse Élisabeth','CROUVOISIER','F',('5 MAR 1931',D),('19 APR 2008','Cocheren'),'','L3 L4 L5 CF1 CF4 CF20','Naissance n° 18, décès n° 10. Les prénoms, le lieu et l’année concordent avec le résultat de la recherche par parents.'),
- (960051,7,True,'François Laurent','CROUVOISIER','M',('1933',D),('19 DEC 1944','Freistroff'),'','CF2 CF6 CF7 CF8 L3 L5','La table de Dieuze date l’acte du 17 novembre. La concordance avec la transcription du décès n° 12 de 1953 à Bouzonville reste à vérifier. Aucun de ces relevés ne donne le prénom Sylvain.'),
- (960052,7,True,'Denise Antoinette','CROUVOISIER','F',('21 JAN 1935',D),('4 AUG 1999',FM),'','CF2 CF4 L3 L4 L5','La table de Dieuze donne le 22 janvier pour l’acte. Le fichier des décès situe la naissance la veille. Décès n° 206.'),
+ (960050,7,True,'Marie-Thérèse Élisabeth','CROUVOISIER','F',('5 MAR 1931',D),('19 APR 2008','Cocheren'),'','L3 L4 L5 CF1 CF4 CF20 CPR8','La table des naissances semble porter le n° 12. Le Messin compte quatorze naissances au premier trimestre. Décès n° 10. Les prénoms, le lieu et l’année concordent avec le résultat de la recherche par parents.'),
+ (960051,7,True,'François Laurent','CROUVOISIER','M',('17 NOV 1933',D),('19 DEC 1944','Freistroff (Froistroff dans Mémoire des Hommes)'),'','DEF1 CF2 CF6 CF7 CF8 L3 L5 CPR9 CPR10','La table de Dieuze date l’acte du 17 novembre. Le Messin félicite un garde républicain nommé Crouvoisier le 25 novembre et publie les prénoms de François Laurent le 6 décembre. Victime civile à onze ans, dossier AC 21 P 329660 à Caen. La référence n° 12/1953 à Bouzonville correspond au même nom et au même jour de décès. La filiation reste à vérifier. Aucun de ces relevés ne donne le prénom Sylvain.'),
+ (960052,7,True,'Denise Antoinette','CROUVOISIER','F',('21 JAN 1935',D),('4 AUG 1999',FM),'','CF2 CF4 L3 L4 L5 CPR11 CIN1999','Le Lorrain publie le nom dans les naissances de janvier. La table de Dieuze donne le 22 janvier pour l’acte. Le fichier des décès situe la naissance la veille. Décès n° 206.'),
  (960053,7,True,'Bernard René','CROUVOISIER','M',('24 FEB 1936',D),('1 MAY 2025','Forbach'),'','CF2 CF4 CF5 L3 L4 L5','Décès n° 233. Les parents ne figurent pas dans l’avis familial.'),
- (960054,7,True,'Roland Alfred','CROUVOISIER','M',('12 JUL 1941',D),('1 JAN 2021','Thionville'),'','CF2 CF4 L3 L4 L5','La date de juillet 1941 est corrigée dans la table. Le fichier des décès donne le 12. Décès n° 11.'),
+ (960054,7,True,'Roland Alfred','CROUVOISIER','M',('12 JUL 1941',D),('1 JAN 2021','Thionville'),'','CF2 CF4 L3 L4 L5 CPR12','En septembre 1955, le journal de Freyming relate la chute d’un garçon nommé Roland Crouvoisier. L’identification reste à vérifier. La date de juillet 1941 est corrigée dans la table. Le fichier des décès donne le 12. Décès n° 11.'),
  (960055,7,True,'Jean Marie','CROUVOISIER','M',('4 SEP 1946','Creutzwald'),('15 MAY 2002',FM),'','CF3 CF4 L3 L4 L5','Naissance n° 162 à Creutzwald, décès n° 146 à Freyming-Merlebach.'),
  (960056,None,False,'Nicolas','KLING','M',('23 OCT 1741',PB),('3 JUN 1805',PB),'','PET2 PET11','Frère de Johannes dans le décès de 1798. Les dates proposées viennent de Marlyse Kauffmann.'),
  (960057,None,False,'Philippe','KLING','M',('1738',PB),('15 NOV 1811',PB),'Caporal d’artillerie en retraite','PET2 PET12','Frère de Johannes, cité avec Nicolas en 1798. Le grade et les dates sont ceux du relevé généalogique de Petersbach.'),
@@ -115,7 +115,6 @@ unions.extend([
 ])
 relations.extend([
  (960040,960089,'Même convoi possible','Même convoi possible','CF29 CF62'),
- (960040,960042,'Même convoi possible','Même convoi possible','CF29 CF4'),
  (372,960056,'Frère','Frère','PET2'),
  (372,960057,'Frère','Frère','PET2'),
  (186,960058,'Sœur possible','Frère possible','PET3 PET4 SIE11 PET2')
@@ -180,11 +179,21 @@ people.extend([
 ])
 unions.append((960025,960040,960041,'4 MAY 1929',R,'CF60 CF61'))
 people.extend([
- (960132,None,False,'André Gérard Hubert Charles','CROUVOISIER','M',None,None,'','CF69 CF29','La table de Metz mentionne le 14 août 1933, n° 1550. L’âge correspond au garçon de sept ans inscrit dans le train n° 55. La parenté reste à établir.'),
- (960133,None,False,'Liliane Marie Adrienne','CROUVOISIER','F',None,None,'','CF69 CF29 L9','La table de Metz donne le 23 mars 1935, n° 582. Elle serait âgée de cinq ans le 21 novembre 1940. Les prénoms la distinguent de Liliane Marguerite, épouse de Lucien Leydinger.'),
+ (965077,14,True,'Eugène','CROUVOISIER','M',('17 OCT 1911','Juvelize'),('10 AUG 1995','Metz'),'','CJ9 DEF2 CF4 CIN1995 L3 L4','Naissance n° 7. Le dossier GR 16 P 151738 à Vincennes, classé sous les Forces françaises de l’intérieur, donne le 17 octobre 1911 à Juvelize. Le sergent-chef Eugène Hubert né en 1905 est un autre homme. Décès n° 1289. Le lien avec Joseph reste à confirmer.'),
+ (965078,14,True,'Adèle','CROUVOISIER','F',('23 FEB 1917','Juvelize'),None,'','CJ10 L3 L4','La table porte son nom sous le n° 1. Sa place dans la fratrie de Joseph vient des arbres et reste à vérifier dans l’acte.'),
+ (965079,None,False,'Adrien','HUMBERT','M',None,None,'','CJ4 CJ8','Mariage avec Marie Germaine Crouvoisier à Juvelize le 19 juin 1920, acte n° 1. Le 25 août 1922 correspond à l’ajout de la mention.'),
+ (965080,None,False,'Suzanne Marie','ADAM','F',None,None,'','CJ5 CPR15','Domiciliée à Nancy, rue du Grand-Verger, lors de la publication des bans à Metz le 20 janvier 1925. Le mariage est inscrit en marge de la naissance de son époux Alphonse Edmond.'),
+ (960132,964038,False,'André Gérard Hubert Charles','CROUVOISIER','M',None,None,'','CF69 CF29 CPR3 CPR4 CPR5','La table de Metz mentionne le 14 août 1933, n° 1550. Trois journaux de Metz donnent son père, le sergent-chef Eugène Crouvoisier, domicilié rue Gaudrée. L’âge correspond au garçon de sept ans inscrit dans le train n° 55.'),
+ (960133,964038,False,'Liliane Marie Adrienne','CROUVOISIER','F',None,None,'','CF69 CF29 L9 CPR6 CPR7','La table de Metz donne le 23 mars 1935, n° 582. Son père est nommé Eugène Hubert dans deux journaux de Metz. Elle serait âgée de cinq ans le 21 novembre 1940. Les prénoms la distinguent de Liliane Marguerite, épouse de Lucien Leydinger.'),
  (960134,None,False,'Bernadette Marie-Thérèse','CROUVOISIER','F',None,None,'','CF2 CF29','Inscription du 6 octobre 1939 à Dieuze. Le prénom, la commune et l’âge concordent avec la plus jeune des sept personnes citées ensemble dans le train n° 55.')
 ])
-relations.extend((960040,i,'Même convoi possible','Même convoi possible',refs) for i,refs in [(960132,'CF69 CF29'),(960133,'CF69 CF29'),(960134,'CF2 CF29')])
+relations.append((960040,960134,'Même convoi possible','Même convoi possible','CF2 CF29'))
+# Les annonces de Metz donnent le père. La filiation maternelle reste à établir.
+unions.extend([
+ (964039,965079,900101,'19 JUN 1920','Juvelize','CJ4 CJ8'),
+ (964040,900102,965080,'14 FEB 1925','Nancy','CJ5 CPR15')
+])
+unions.append((964038,960040,None,None,None,'CPR1 CPR2 CPR3 CPR4 CPR5 CPR6 CPR7 CF69 CF70'))
 people.extend([
  (960160,None,False,'Jean','DECKER','M',None,None,'Tisserand','LF8','Il habite Falck lorsque sa fille Catherine épouse le charpentier Pierre Leidinger.'),
  (960161,194,True,'Élisabeth','GAUDRON','F',('7 DEC 1786',''),('30 OCT 1837',F),'','LF8 FKG30','Le mariage de sa fille Catherine en 1856 indique sa date de décès. Un arbre en ligne en fait la sœur d’Étienne Gaudron. Les deux épouses de Pierre Leidinger seraient alors cousines germaines.')

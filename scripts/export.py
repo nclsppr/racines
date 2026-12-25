@@ -958,7 +958,11 @@ for i,given,sex,birth,source,death,town,number,note in crouvoisier:
     raw('1 FAMC @F14@')
     text_line(1,'NOTE',note)
     cite([source,'CF4'])
-    if i==900101:cite(['CJ8'])
+    extra_unions(i)
+    if i==900101:cite(['CJ8','CIN1974'])
+    if i==900102:
+        occupation('Gendarme à pied',['CPR15'],'20 JAN 1925','Metz')
+        cite(['CPR15','CIN1984'])
 
 # The margin repeats the father's name. The text names the child Joseph.
 assert aschild[63] == 63 and 63 in links[126,127]
@@ -1119,6 +1123,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     raw(f'0 @F{f}@ FAM')
     if dad:raw(f'1 HUSB @I{dad}@')
     if mum:raw(f'1 WIFE @I{mum}@')
+    if f==964040:event('MARB','20 JAN 1925','Metz',['CPR15'])
     extra_children(f)
     if when or f in (960081,960082,960083,964025):event('MARR',when,where,ref.split())
     cite(ref.split())
@@ -1358,6 +1363,8 @@ assert all(records['@F9@'].count(f'1 CHIL @I{i}@')==1 for i,*_ in muller)
 assert records['@I910006@'].count('1 FAMS @F910003@')==1
 assert all(sum(t.startswith('1 CHIL ') for t in records[f'@F{i}@'])==4 for i in [1,2])
 assert '2 STAT challenged' in records['@I920002@'] and '1 CHIL @I920002@' in records['@F6@']
+assert {'1 HUSB @I960040@','1 CHIL @I960042@','1 CHIL @I960132@','1 CHIL @I960133@'} <= set(records['@F964038@'])
+assert not any(item.startswith(('1 WIFE','1 MARR')) for item in records['@F964038@'])
 assert not any(item.startswith('1 WIFE') for item in records['@F920001@'])
 added_relatives=sum(f'@I{i}@' in records for i in range(920001,920008))
 added_families=sum(f'@F{i}@' in records for i in range(920001,920005))

@@ -189,7 +189,22 @@ assert(!disputed.has(960019));
 assert.deepEqual([...routeToKin(960047)].map(x=>x.id),[960040,960041,960043,960046,960047]);
 assert.equal(dossiers.liliane.sections[passagesDirects.convoi[1]][0],'Sept Crouvoisier dans le train n° 55');
 assert(dossiers.originesbreyer.sections[passagesDirects.messidor[1]][1].includes('18 juillet 1798'));
-for(const i of [960089,960042,960132,960133,960134]){
+for(const i of [960042,960132,960133]){
+ assert.equal(kinship.get(i).get(960040).role,'Parents');
+ assert(!kinship.get(i).get(960040).possible);
+ assert(!kinship.get(i).has(960041));
+ assert(familyTrail.get(i).localDoubt);
+}
+assert(relatives[960042].given.includes('Suzanne'));
+assert(kinship.get(900101).get(965079).role==='Union');
+assert(kinship.get(900102).get(965080).role==='Union');
+assert(kinship.get(14).get(965077).possible);
+assert(kinship.get(14).get(965078).possible);
+assert.equal(relatives[960051].born,'17 novembre 1933');
+assert(relatives[965077].sources.includes('DEF2'));
+assert(!kinship.get(965077).has(960133));
+assert(relatives[960042].note.includes('Zusane'));
+for(const i of [960089,960134]){
  assert(kinship.get(i).get(960040).possible);
  assert(!kinship.get(i).has(960041));
 }

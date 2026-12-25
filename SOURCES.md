@@ -2338,6 +2338,37 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BGE27 | [Filae • Bade, Anna Maria Späth, citée comme épouse au décès de Benedikt Wussler en 1858](https://www.filae.com/search?ln=Spath&fn=Anna+Maria&pln=Wussler&pfn=Benedikt&yf=5&sy=1858&ey=1858) | 0 |
 | BGE28 | [Frühneuhochdeutsches Wörterbuch • Leibdinger et Leibgedinger, personne qui reçoit une rente ou une prestation en nature à vie](https://fwb-online.de/lemma/leibdinger.s.0m) | 0 |
 | BGE29 | [Planet Schule • Die Schwarzwaldbauern, la transmission de la ferme et le logement des parents en Forêt-Noire](https://www.planet-schule.de/schwerpunkt/der-schwarzwald/die-schwarzwaldbauern-hintergrund-100.html) | 0 |
+| RMB1 | [Insee • Fichier des décès de 1985, Pierre Leidinger, né à Rombas (57591), décès à Metz (57463), acte n° 442](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184643/deces-1985.txt) | 0 |
+| RMB2 | [GénéaFrance • Pierre Leidinger, Rombas 1909 et Metz 1985, d’après les décès de l’Insee](https://www.geneafrance.com/france/deces/?deces=8822979) | 0 |
+| RMB3 | [Ville de Rombas • Demande d’acte d’état civil](https://www.rombas.com/fr/rb/2265005/demande-dacte-detat-civil-10) | 0 |
+| CRM1 | [Annuaire de l’administration • Mairie de Dieuze](https://lannuaire.service-public.gouv.fr/grand-est/moselle/b7b559c0-2b4b-42e2-b0d4-40c8a202df60) | 0 |
+| CRM2 | [Ville de Bouzonville • Secrétariat de l’hôtel de ville](https://www.bouzonville.fr/nous-contacter/) | 0 |
+| CRM3 | [Ville de Seltz • Accueil de la mairie](https://www.seltz.fr/Infos-pratiques/Renseignements/Horaires-mairie.html) | 0 |
+| CPR1 | [Le Lorrain, 15 novembre 1931, p. 2 • Metz, naissance d’Odette Marie Suzanne, fille d’Eugène, sergent-chef au 146ᵉ régiment d’infanterie](https://kiosque.limedia.fr/ark:/79345/d5mn497scpzkm7x2/p2) | 0 |
+| CPR2 | [Metzer freies Journal, 19 novembre 1931, p. 3 • Naissances du 12 novembre à Metz, Odette et le domicile du sergent-chef](https://kiosque.limedia.fr/ark:/79345/dptv9gblcrgj7gdz/p3) | 0 |
+| CPR3 | [Le Messin, 18 août 1933, p. 2 • Metz, naissances du 14 août, André Gérard Hubert Charles, fils d’Eugène](https://kiosque.limedia.fr/ark:/79345/d8lsjxcbfxl5x9wr/p2) | 0 |
+| CPR4 | [Le Lorrain, 19 août 1933, p. 3 • État civil de Metz, André Gérard Hubert Charles Crouvoisier](https://kiosque.limedia.fr/ark:/79345/dcd9kks5xgzh748v/p3) | 0 |
+| CPR5 | [Metzer freies Journal, 20 août 1933, p. 3 • Metz, le sergent-chef et son fils André](https://kiosque.limedia.fr/ark:/79345/dnzv93xldxz0tt1h/p3) | 0 |
+| CPR6 | [Le Lorrain, 27 mars 1935, p. 3 • Metz, Liliane Marie Adrienne, fille du sergent-chef Eugène Hubert Crouvoisier](https://kiosque.limedia.fr/ark:/79345/dvp40pk8d9nzs60d/p3) | 0 |
+| CPR7 | [Metzer freies Journal, 28 mars 1935, p. 3 • Metz, la famille d’Eugène Hubert Crouvoisier rue Gaudrée](https://kiosque.limedia.fr/ark:/79345/d5pdkh0qr23l22g0/p3) | 0 |
+| CPR8 | [Le Messin, 7 avril 1931, p. 4 • Dieuze, bilan du premier trimestre et naissances de mars, Marie-Thérèse Élisabeth Crouvoisier](https://kiosque.limedia.fr/ark:/79345/dgr8vt3nb1v9crq8/p4) | 0 |
+| CPR9 | [Le Messin, 25 novembre 1933, p. 4 • Dieuze, félicitations à la famille d’un garde républicain](https://kiosque.limedia.fr/ark:/79345/drdp800s06r9qqp6/p4) | 0 |
+| CPR10 | [Le Messin, 6 décembre 1933, p. 5 • Dieuze, François-Laurent Crouvoisier parmi les naissances de novembre](https://kiosque.limedia.fr/ark:/79345/djlk10276tx3bk64/p5) | 0 |
+| CPR11 | [Le Lorrain, 3 février 1935, p. 5 • Dieuze, état civil du mois de janvier, Crouvoisier et Chaudeur](https://kiosque.limedia.fr/ark:/79345/d0jnpj6pb9cs1rpb/p5) | 0 |
+| CPR12 | [Le Républicain lorrain, 13 septembre 1955, p. 4 • À travers le département, Roland Crouvoisier à Freyming](https://kiosque.limedia.fr/ark:/79345/dl13bd37hjqcn568/p4) | 0 |
+| CPR13 | [Le Républicain lorrain, 15 février 1953, p. 8 • Cross-country du bassin de charbon, juniors du puits Cuvelette](https://kiosque.limedia.fr/ark:/79345/d8rt6rc7nmql3f01/p8) | 0 |
+| CPR14 | [Le Républicain lorrain, 19 mars 1954, p. 7 • Finale départementale de cross-country, classement individuel des juniors](https://kiosque.limedia.fr/ark:/79345/dfxpn386x5jjmb96/p7) | 0 |
+| CRM4 | [Annuaire de l’administration • Mairie de Dauendorf](https://lannuaire.service-public.gouv.fr/grand-est/bas-rhin/023f1a9e-6c84-4c0f-97d4-98c53749e6c3) | 0 |
+| CRM5 | [Service historique de la Défense • Formulaire de recherche au Centre des archives de Caen, démarche n° 126484](https://demarche.numerique.gouv.fr/commencer/demande-shd-davcc) | 0 |
+| DEF1 | [Ministère des Armées, Mémoire des Hommes • Victimes civiles de 1939-1945, François Laurent Crouvoisier, SHD Caen, AC 21 P 329660, consultation du 25 décembre 2026](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=2542286) | 0 |
+| DEF2 | [Ministère des Armées, Mémoire des Hommes • Titres et services pour faits de résistance, Eugène Crouvoisier, FFI, SHD Vincennes, GR 16 P 151738, consultation du 25 décembre 2026](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=4198363) | 0 |
+| DEF3 | [Ministère des Armées, Mémoire des Hommes • Alsaciens-Mosellans incorporés de force, soldat Erick Leydinger, SHD Caen, consultation du 25 décembre 2026](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=1016267) | 0 |
+| CPR15 | [Le Messin, 22 janvier 1925, p. 2 • Publications du 20 janvier, Alphonse Edmond Crouvoisier, gendarme à pied, et Suzanne Marie Adam](https://kiosque.limedia.fr/ark:/79345/dxc84vhjmsbmmkcb/p2) | 0 |
+| CIN1974 | [Insee • Fichier des décès de 1974, CROUVOISIER*MARIE HERMINE GERMAINE, Dieuze, n° 8](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183125/deces-1974.txt) | 0 |
+| CIN1984 | [Insee • Fichier des décès de 1984, CROUVOISIER*ALPHONSE EDMOND, Nancy, n° 1074](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184602/deces-1984.txt) | 0 |
+| CIN2010 | [Insee • Fichier des décès de 2010, CROUVOISIER*ODETTE MARIE ZUSANE, Dauendorf, n° 29](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191659/deces-2010.txt) | 0 |
+| CIN1995 | [Insee • Fichier des décès de 1995, CROUVOISIER*EUGENE, Metz, n° 1289](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185755/deces-1995.txt) | 0 |
+| CIN1999 | [Insee • Fichier des décès de 1999, CROUVOISIER*DENISE ANTOINETTE, Freyming-Merlebach, n° 206](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190038/deces-1999.txt) | 0 |
 
 ## Pistes annexes
 
