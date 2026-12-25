@@ -77,7 +77,7 @@ const dossiers = {
        ['LY4','LY5']],
       ['Un frère et plusieurs sœurs',
        'L’avis désigne M. et Mme Lucien Leydinger comme parents de Patrick. Il mentionne aussi son frère, ses sœurs et leurs familles, sans donner leurs prénoms. Patrick est probablement un frère de Chantal. Il reste à comparer les noms des deux parents dans son acte de décès à Fos-sur-Mer avec ceux de Chantal.',
-       ['LY4','L1','L9']],
+       ['LV1','LY4','L1','L9']],
       ['Une famille de mineurs',
        'En avril 1962, le journal situe Lucien à Freyming et le dit déjà père de trois enfants. Lorsqu’il remonte après le sauvetage, un cliché le montre auprès de son propre frère, lui aussi mineur. Ce frère de Lucien appartient à la génération au-dessus de Patrick. La légende ne donne pas son prénom.',
        ['R1','R2','MIN3'],[9]],
@@ -85,8 +85,8 @@ const dossiers = {
        'Les Houillères racontent comment les apprentis s’exerçaient à Cuvelette. Dans la « mine-image », des galeries reconstituées permettaient d’apprendre le boisage et le roulage. La brochure situe la première descente à seize ans et les postes en quartier-école à dix-sept ans. Elle montre les apprentis et le siège de Merlebach autour de 1960. Le parcours de formation personnel de Lucien reste à documenter.',
        ['MIN2','MIN5']],
       ['Chantal et Gérard',
-       'Chantal Leydinger et Gérard Pieper se marient à Freyming-Merlebach le 21 juillet 1979. Le tableau Pieper–Breyer, le document notarié et l’avis publié en 2016 relient les deux branches de la famille de Nicolas.',
-       ['J1','B','F','A']]
+       'Chantal Leydinger et Gérard Pieper se marient à Freyming-Merlebach le 21 juillet 1979. L’acte n° 73 du livret de famille donne l’heure de la cérémonie, 16 h 15. Il nomme Lucien Armand Leydinger et Liliane Marguerite Crouvoisier comme parents de Chantal.',
+       ['LV1','LV5','J1','B','F','A'],[24]]
     ], letters: [13]
   },
   walter: {
@@ -1152,6 +1152,20 @@ function dossierLink(key, label='', section) {
     ${ic('book')}<span><b>${e(label||d.title)}</b><small>${e(label?d.title:d.subtitle)}</small></span>${ic('next')}</button>`;
 }
 
+dossiers.livret={
+ title:'Le livret de famille de Gérard et Chantal',
+ subtitle:'De l’acte de mariage aux quatre baptêmes, six photographies du livret réunissent trois générations sur les mêmes pages.',
+ side:'both',ids:[1,2,3,4,5,6,7],letters:[],
+ paths:[['État civil',[[0,'21 juillet 1979'],[1,'1992 et 2016'],[2,'1995 et 1996'],[3,'1999']]],['Mentions du culte',[[4,'1979 à 1995'],[5,'1997 et 1999']]]],
+ sections:[
+  ["Le mariage de Gérard et Chantal", "Le samedi 21 juillet 1979 à 16 h 15, à Freyming-Merlebach, Gérard Léon Pieper et Chantal Michèle Elisabeth Rose Leydinger se marient. Il est né le 13 août 1959 à Merlebach, elle le 10 juin 1960 à Creutzwald. Les époux déclarent ne pas avoir fait de contrat de mariage. Sur la page de gauche, les parents de Gérard sont Frédéric Guillaume Nicolas Pieper et Marguerite Yvette Breyer. En face, sous le nom de Chantal, on lit Lucien Armand Leydinger et Liliane Marguerite Crouvoisier.", ["LV1", "J1", "BR3", "L9"], [24]],
+  ["Gérard et Nicolas, face à face", "À droite, Nicolas Patrick Henri Frank Pieper naît à Saint-Avold le 10 septembre 1992 à 13 h 25. L’extrait n° 1239, délivré le lendemain, porte le même numéro que la copie de 2013. À gauche, la page qui faisait face à la naissance du premier enfant a été remplie près de vingt-quatre ans plus tard. Le cachet de Forbach accompagne la date du décès de Gérard, le 23 août 2016, acte n° 375.", ["LV2", "A", "G", "F"], [25]],
+  ["Elisabeth et Emilie à Saint-Avold", "Le 10 mars 1995 à 11 h 23 naît Elisabeth Muriel Liliane Yvette Pieper, acte n° 284. Ses deux derniers prénoms sont ceux de ses grands-mères, Liliane et Yvette. La page de droite présente une autre écriture. Elle annonce la naissance d’Emilie Marthe Emmanuelle Pieper le 8 novembre 1996 à 9 h, acte n° 1440. Les deux extraits sont délivrés à Saint-Avold le jour de la naissance.", ["LV3", "LV1"], [26]],
+  ["Magali, quatrième enfant", "Magali Sandrine Bernadette Marie Pieper est née le 18 juin 1999 à Saint-Avold. Les deux chiffres de l’heure se touchent. On lit vraisemblablement 11 h 52. La mairie délivre l’extrait n° 802 le jour même. Sur la page de droite, la rubrique du cinquième enfant est restée vierge.", ["LV4", "B", "C"], [27]],
+  ["De la cité La Chapelle à Saint-Maurice", "Gérard et Chantal se marient aussi à l’église Notre-Dame de la cité La Chapelle, le 21 juillet 1979. Sous cette mention, la paroisse de la Nativité à Merlebach inscrit le baptême de Nicolas le 18 octobre 1992, acte n° 88. Elisabeth est baptisée à Saint-Maurice de Freyming-Merlebach le dimanche de Pâques, 16 avril 1995. Son numéro d’acte semble être le 16, mais la signature traverse le dernier chiffre.", ["LV5", "LV1", "LV7", "LV8"], [28]],
+  ["Les baptêmes d’Emilie et de Magali", "La page suivante s’ouvre sur le même cachet de Saint-Maurice que pour Elisabeth. Le baptême d’Emilie à Freyming-Merlebach y est inscrit le 23 février 1997 sous le numéro 4. Le 11 juillet 1999, vingt-trois jours après sa naissance, Magali est baptisée à l’église de Betting-lès-Saint-Avold. Aucun numéro d’acte n’est visible pour ce dernier baptême.", ["LV6", "LV4", "LV7"], [29]]
+ ]};
+
 function dossierLinks(id) {
   const keys=Object.keys(dossiers).filter(key=>dossiers[key].ids.includes(id));
   return keys.length ? `<div class="group"><div class="hint">Histoires et parentés</div>${keys.map(k=>dossierLink(k)).join('')}</div>` : '';
@@ -1166,7 +1180,7 @@ function dossierResults(terms) {
 }
 
 let familySide='all';
-const covers={pfeiffer:'metier-14',riedseltz:'gravure-vigne',beauraing:'gravure-ardennes',moyeuvre:'metier-3',sarre:'metier-13',siersthal:'metier-5',parentsrose:'gravure-faubourg',yvette:'W03-01',breyer:'metier-13',chantal:'reumaux',walter:'mine',liliane:'metier-14',juvelize:'metier-15',crouvoisier:'metier-8',hubsch:'metier-6',altenstadt:'metier-7',
+const covers={livret:'LV1',pfeiffer:'metier-14',riedseltz:'gravure-vigne',beauraing:'gravure-ardennes',moyeuvre:'metier-3',sarre:'metier-13',siersthal:'metier-5',parentsrose:'gravure-faubourg',yvette:'W03-01',breyer:'metier-13',chantal:'reumaux',walter:'mine',liliane:'metier-14',juvelize:'metier-15',crouvoisier:'metier-8',hubsch:'metier-6',altenstadt:'metier-7',
  pieper:'W07-05',atelier:'W07-01',muller:'metier-3',famille:'W01-01',memoire:'W04-01',originesbreyer:'metier-5',originesleydinger:'metier-4',bonhomme:'metier-17',fratries:'metier-12',civray:'lorraine'};
 const coverCredit=src=>src==='reumaux'?'Alain meier · CC BY-SA 4.0':/^(metier|mine|lorraine|gravure)/.test(src)?'Illustration':'Fonds familial';
 // Same treatment for every family: closest generation first, then alphabetical order.
@@ -1229,8 +1243,8 @@ function iconography(key,refs){
 function lineageGuide(d){
   if(!d.paths)return '';
   return `<div class="lineages" id="lineages">
-    <h3>${d===dossiers.civray?'Sur les traces des évacués':'De génération en génération'}</h3>
-    <p class="sm">${d===dossiers.civray?'Retrouve les dossiers et les communes d’accueil dans les deux index.':'Choisis une génération pour lire le récit et voir ses sources.'}</p>
+    <h3>${d===dossiers.livret?'Feuilleter le livret':d===dossiers.civray?'Sur les traces des évacués':'De génération en génération'}</h3>
+    <p class="sm">${d===dossiers.livret?'Ouvre une double page pour lire les actes et agrandir la photo.':d===dossiers.civray?'Retrouve les dossiers et les communes d’accueil dans les deux index.':'Choisis une génération pour lire le récit et voir ses sources.'}</p>
     ${d.paths.map(([label,rows],i)=>`<details ${i===0||i===1&&d.ids[0]===6?'open':''}>
       <summary>${e(label)}</summary>
       <ol>${rows.map(([index,relation])=>`<li><button data-jump="${index}">
@@ -1240,6 +1254,7 @@ function lineageGuide(d){
   </div>`;
 }
 const passagesDirects={
+  nocespieper:['livret',0], nicolas:['livret',1], elisabethemilie:['livret',2], magali:['livret',3], nativite:['livret',4], baptemes:['livret',5],
   annefreyming:['originesleydinger',59],johann:['originesleydinger',60],roncourt:['originesleydinger',61],valleeorne:['originesleydinger',62],briey:['originesleydinger',63],brebach:['originesleydinger',64],
   georgwalter:['parentsrose',13],kufergasse:['parentsrose',14],peintres:['parentsrose',15],foyerwalter:['parentsrose',16],
   bachrahling:['originesbreyer',71],fery:['originesbreyer',72],deuxhauswald:['originesbreyer',73],prefach:['originesbreyer',74],
@@ -1360,7 +1375,7 @@ function dossier(key,section) {
   const body=d.sections.map(([label,body,refs,photos],i)=>
     `<section id="passage-${i}" class="passage">
        <h3>${e(label)}</h3><p>${e(body)}</p>
-       ${photos?`<div class="prints">${photos.map(j=>`<button data-photo="${j}" data-from="${key}" data-passage="${i}">${img(gallery[j][0],gallery[j][1])}<small>${e(gallery[j][1])}</small></button>`).join('')}</div>`:''}
+       ${photos?`<div class="prints${key==='livret'?' proofs':''}">${photos.map(j=>`<button data-photo="${j}" data-from="${key}" data-passage="${i}">${img(gallery[j][0],gallery[j][1],'loading="lazy"')}<small>${key==='livret'?ic('search')+' Agrandir · '+e(gallery[j][3].split(' · ')[0]):e(gallery[j][1])}</small></button>`).join('')}</div>`:''}
        ${key==='originesbreyer'&&i===27?dossierLink('sarre','Voir le baptême et le mariage de Guillaume'):''}
        ${key==='sarre'&&i===14?'<button class="btn mt" data-show="1383">Les trois chemins jusqu’à Anna</button>':''}
        ${key==='sarre'&&i===15?'<button class="btn mt" data-branch="1383">Les ancêtres de la fille du verrier</button>':''}
@@ -1392,9 +1407,10 @@ function dossier(key,section) {
        ${expandKin(key,i)}
        ${iconography(key,refs)}
        <details><summary>Sources · ${refs.join(' · ')}</summary>${refs.map(ref).join('')}</details>
-       ${d.paths?`<div class="line"><button class="under to-lineages" data-index>↑ ${key==='civray'?'Revenir au sommaire':'Revenir aux générations'}</button>${passageLink(key,i)}</div>`:''}
+       ${d.paths?`<div class="line"><button class="under to-lineages" data-index>↑ ${['civray','livret'].includes(key)?'Revenir au sommaire':'Revenir aux générations'}</button>${passageLink(key,i)}</div>`:''}
      </section>`).join('');
   const neighbours={
+    livret:['famille','chantal','yvette','walter'],
     sarre:['originesbreyer','siersthal','civray'],siersthal:['originesbreyer','bonhomme','civray'],parentsrose:['originesleydinger','fratries','civray'],
     bonhomme:['originesbreyer','muller','atelier'],originesbreyer:['sarre','bonhomme','breyer','yvette','civray'],originesleydinger:['moyeuvre','fratries','walter','chantal','civray'],fratries:['originesleydinger','chantal','walter','civray'],
     breyer:['originesbreyer','yvette','atelier'],walter:['originesleydinger','chantal','civray'],
@@ -1434,7 +1450,8 @@ function dossier(key,section) {
     ${d.letters.map(i=>`<button class="member" data-letter="${i}">${ic('file')}${e(requests.find(r=>r[0]===i)[2])}${ic('next')}</button>`).join('')}
     <div class="line mt"><button class="pill" data-act="dossiers">Tous les dossiers</button>
     <a class="under" href="#${key}">Lien direct ${ic('external')}</a></div></article></div>`,'story');
-  address(key,true);
+  A.dataset.dossier=key;
+  address(Object.keys(passagesDirects).find(k=>passagesDirects[k][0]===key&&passagesDirects[k][1]===Number(section))||key,true);
   if(section!==undefined)jumpToPassage(section);
 }
 

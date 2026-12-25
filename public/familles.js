@@ -47,6 +47,7 @@ for(const n of pending){
  }
 }
 const kinSections={
+ elisabethemilie:[900011,900001],magali:[900021],nativite:[900011],baptemes:[900001,900021],
   bachrahling:[960250,960252,960251,960253],fery:[960245,960246,960247,960248,960249,960228],deuxhauswald:[960254],annefreyming:[960003],johann:[940010],
   onclesbach:[960228,960245,960230,960231,960243,960244,960246],
   josephpfeiffer:[960225,960226,960227],josephreb:[960228,960229],thal:[960230,960231],annebach:[960232,960233,960234,960235],hauswald:[960235],

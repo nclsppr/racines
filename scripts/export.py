@@ -19,7 +19,7 @@ ppl = {int(n):p for n,p in data['people'].items()}
 src = data['sources']
 # Marriage of the parents is recorded in the child's record in the local database.
 marriage_refs = {
-    1:['J1'], 2:['BR3','B'], 3:['L9'], 4:['D'], 6:['LY1','LY2'],
+    1:['LV1','J1'], 2:['BR3','B'], 3:['L9'], 4:['D'], 6:['LY1','LY2'],
     5:['BR4','BR5'], 11:['BR14','BR15'], 22:['KP4','KP5'], 45:['KP6','KP7'], 91:['KP8','KP9'],
     7:['CF61','CJ1','CH1','L8','H8','CH8'], 8:['P1'], 9:['MD2'], 14:['CJ2','CJ3'],
     15:['CH9','CH10','H1'], 16:['P2'], 18:['M7'], 19:['M9'], 30:['CH19','H6'], 31:['CH12','H3'],
@@ -29,10 +29,10 @@ marriage_refs = {
 for s, cc in [('C1',(28,29,56,57,112,113,114,225,226,451,452,453,907,1809,1813,3628,14504,29028)),
               ('C2',(900,1800,3601,3603,7206,7207)),('C3',(58,59,116,117,911))]:
     marriage_refs.update({ch:[s] for ch in cc})
-birth_refs = {1:['A'], 2:['A','G'], 3:['A'], 4:['PP1','H','B'], 5:['BR2','BR8','B'],
+birth_refs = {1:['LV2','A'], 2:['LV1','A','G'], 3:['LV1','A'], 4:['PP1','H','B'], 5:['BR2','BR8','B'],
               6:['LY3','L9'], 9:['MD3'], 19:['MD12'], 78:['MD15'], 14:['CJ1'], 15:['CH1'], 28:['CJ2'], 29:['CJ2'],
               30:['CH9'], 31:['CH11'], 60:['CH19'], 61:['CH19'], 62:['CH12'], 63:['CH13','CH12'], 126:['CH14'], 127:['CH15']}
-death_refs = {2:['G','F'], 4:['H'], 5:['BR8','I'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
+death_refs = {2:['LV2','G','F'], 4:['H'], 5:['BR8','I'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
               9:['MD3','PP6','PP7'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
 
 birth_refs.update({10:['DU4','AN1','AN5','GNF','BR11'],11:['BR12'],22:['NK1','NK2','BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
@@ -376,6 +376,9 @@ for n in sorted(ppl):
     for ev,field,loc,refs in [('BIRT','birth','bp',birth_refs),('DEAT','death','dp',death_refs)]:
         if p[field] or p[loc]:event(ev,p[field],p[loc],refs.get(n,()))
         elif ev=='DEAT' and n in (12,13):event('DEAT',refs=['L9'])
+    if n==1:
+        event('BAPM','18 OCT 1992','Merlebach (église de la Nativité)',['LV5'])
+        text_line(2,'NOTE','Acte de baptême n° 88.')
     if n==2:occupation('Installateur sanitaire',['A'],'SEP 1992')
     if n==4:
         occupation('Plombier et commerçant',['P10','ENT2','ENT7'])
@@ -1002,13 +1005,25 @@ for i,first,last,sex,birth,refs in sorted(recent):
     for f in unions[i]:raw(f'1 FAMS @F{f}@')
     cite(refs.split())
 
+# Les pages 12 à 14 du livret complètent les prénoms de la fratrie.
+livret = {
+    900011: ('Muriel Liliane Yvette','10 MAR 1995','LV3','Acte n° 284, à 11 h 23.','16 APR 1995','Freyming-Merlebach (église Saint-Maurice)','LV5','La signature recouvre en partie le numéro de baptême, probablement 16.'),
+    900001: ('Marthe Emmanuelle','8 NOV 1996','LV3','Acte n° 1440, à 9 h.','23 FEB 1997','Freyming-Merlebach (église Saint-Maurice)','LV6','Acte de baptême n° 4.'),
+    900021: ('Sandrine Bernadette Marie','18 JUN 1999','LV4','Acte n° 802. L’heure semble être 11 h 52.','11 JUL 1999','Betting-lès-Saint-Avold','LV6','Le cachet ne donne pas de numéro d’acte lisible.')
+}
 for i,sis,job,father,sname,kids in sisters:
-    person(i,sis,sex='F')
+    other_names,birth,birth_ref,birth_note,baptism,church,church_ref,church_note=livret[i]
+    person(i,sis+' '+other_names,'PIEPER','F')
+    event('BIRT',birth,'Saint-Avold',[birth_ref])
+    text_line(2,'NOTE',birth_note)
+    event('BAPM',baptism,church,[church_ref])
+    text_line(2,'NOTE',church_note)
+    text_line(1,'NOTE',birth_note+' '+church_note)
     if job:occupation(job,['FAM'])
     raw(f'1 FAMS @F{i}@')
     association(1,'Frère')
     raw('1 FAMC @F1@')
-    cite(['FAM','B','C'])
+    cite(['LV1','FAM','B','C'])
     person(i+1,father,sname,'M')
     raw(f'1 FAMS @F{i}@')
     cite(['FAM'])
@@ -1144,6 +1159,13 @@ for (dad,mum),kids in links.items():
         used=True
         when,_,where=wed.partition(' à ')
         event('MARR',datefr(when),where,marriage_refs.get(ch,ppl[ch]['sources']))
+        if key==1:
+            text_line(2,'NOTE','Mariage civil n° 73/1979 à 16 h 15. Les époux déclarent ne pas avoir fait de contrat de mariage.')
+            raw('1 EVEN')
+            raw('2 TYPE Mariage religieux')
+            raw('2 DATE 21 JUL 1979')
+            raw('2 PLAC Freyming-Merlebach (église Notre-Dame, cité La Chapelle)')
+            cite(['LV5'],2)
         if ppl[ch].get('wedding_comment'):text_line(2,'NOTE',ppl[ch]['wedding_comment'])
     if key==3 and not used:event('MARR',refs=['L9'])
     if key==6:
@@ -1167,7 +1189,7 @@ for (dad,mum),kids in links.items():
     if key==5029:text_line(1,'NOTE','Parents de Marie Merchen Manck incertains.')
     if any(ppl[k].get('fragile') for k in [dad,mum,*kids] if k):
         text_line(1,'NOTE','Filiation incertaine dans la branche de Mayeten Breinings. Vérifier la chronologie et les actes.')
-    refs={1:['A','J1','B','C'],2:['B','BR3'],3:['L1','L9'],4:['C','D','PP1'],5:['BR4','BR5','MH8','MH9','BR26','MH1'],6:['L9','LY1','LY2','LY3'],
+    refs={1:['LV1','LV2','LV3','LV4','LV5','LV6','A','J1','B','C'],2:['LV1','B','BR3'],3:['LV1','L1','L9'],4:['C','D','PP1'],5:['BR4','BR5','MH8','MH9','BR26','MH1'],6:['L9','LY1','LY2','LY3'],
           7:['L3','L4','L5','CJ1','CH1'],9:['MD2','MD1','MD3','MD4','MD5','MD6','MD10','C'],14:['CJ1','CJ2','CJ3','CJ4','CJ5','CJ6'],
           63:['CH12','CH13','CH16']}.get(key)
     if refs is None:refs=[s for k in [dad,mum] if k for s in ppl[k]['sources'] if s not in ('L6','L2','L7','T1','T2')]
@@ -1236,7 +1258,11 @@ for ptr,props in records.items():
             assert ('1 '+('FAMC' if tag=='CHIL' else 'FAMS')+' '+ptr) in records[dst],(ptr,dst)
         if tag=='FAMC':assert '1 CHIL '+ptr in records[dst]
         if tag=='FAMS':assert any('1 '+t+' '+ptr in records[dst] for t in ('HUSB','WIFE'))
+assert '2 SOUR @SLV1@' in records['@F1@'] and '2 SOUR @SLV5@' in records['@F1@']
+assert '2 DATE 18 OCT 1992' in records['@I1@']
 for i,*_ in sisters:
+    assert '2 SURN PIEPER' in records[f'@I{i}@']
+    assert '2 DATE '+livret[i][1] in records[f'@I{i}@'] and '2 DATE '+livret[i][4] in records[f'@I{i}@']
     assert '1 FAMC @F1@' in records[f'@I{i}@']
     assert not any(t.startswith('1 MARR') for t in records[f'@F{i}@'])
     assert '1 RESN privacy' in records[f'@F{i}@']

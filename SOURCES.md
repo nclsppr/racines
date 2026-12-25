@@ -1789,6 +1789,14 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | DU4 | [Diocèse d’Essen • Duisburg-Hamborn, St. Johann, RBO 193, Taufen 1884–1898, vue 406 sur 438, p. 403, n° 544, Wilhelm Breyer, 9 septembre 1897](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370) | 3 |
 | DU5 | [Matricula • Duisburg-Hamborn, St. Johann, notice de la paroisse et accès aux registres du diocèse d’Essen](https://data.matricula-online.eu/en/deutschland/essen/BE-HBStJ/) | 3 |
 | SAV1 | [Denis Schneider • Saint-Avold aux XVIIIe et XIXe siècles, thèse de 1998, université de Lorraine, à consulter](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_1.pdf) | 0 |
+| LV1 | [Livret de famille Pieper–Leydinger • p. 8–9, mariage n° 73/1979 à Freyming-Merlebach et filiation des deux époux](https://racines.pieper.fr/assets/livret/LV1.jpeg) | 7 |
+| LV2 | [Livret de famille Pieper–Leydinger • p. 10–11, décès de Gérard n° 375/2016 et naissance de Nicolas n° 1239 en 1992](https://racines.pieper.fr/assets/livret/LV2.jpeg) | 3 |
+| LV3 | [Livret de famille Pieper–Leydinger • p. 12–13, naissances à Saint-Avold d’Elisabeth n° 284 en 1995 et d’Emilie n° 1440 en 1996](https://racines.pieper.fr/assets/livret/LV3.jpeg) | 2 |
+| LV4 | [Livret de famille Pieper–Leydinger • p. 14–15, naissance de Magali à Saint-Avold n° 802 en 1999](https://racines.pieper.fr/assets/livret/LV4.jpeg) | 2 |
+| LV5 | [Livret de famille Pieper–Leydinger • p. 19, mariage religieux à la cité La Chapelle et baptêmes de Nicolas et d’Elisabeth](https://racines.pieper.fr/assets/livret/LV5.jpeg) | 3 |
+| LV6 | [Livret de famille Pieper–Leydinger • p. 20, baptêmes d’Emilie à Saint-Maurice et de Magali à Betting](https://racines.pieper.fr/assets/livret/LV6.jpeg) | 1 |
+| LV7 | [Ville de Freyming-Merlebach • Les églises de la Nativité, Saint-Maurice et La Chapelle](https://www.freyming-merlebach.fr/Votre-mairie/Infos-pratiques/Tous-contacts-utiles/Cultes.html) | 0 |
+| LV8 | [Observatoire royal de Belgique • Dimanche de Pâques, 16 avril 1995](https://www.astro.oma.be/fr/informations/renseignements/quand-tombe-paques/les-dates-de-paques-de-1583-3000/) | 0 |
 
 ## Pistes annexes
 

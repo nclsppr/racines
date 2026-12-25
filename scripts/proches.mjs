@@ -174,5 +174,26 @@ assert(!datesInScope().some(a=>a.p.id===930004||a.p.id===49));
 assert(!chrono().includes('Lien à vérifier'));
 assert(!kinLinks(6).includes('930004'));
 assert(kinLinks(1).includes('900001'));
+assert.equal(livretPhotos.length,6);
+assert.equal(dossiers.livret.sections.length,6);
+for(const [i,pair] of Object.entries(livretSection)){
+ const p=kinName(+i);
+ assert.equal(p.bp,'Saint-Avold');
+ assert.equal(p.surname,'PIEPER');
+ for(const [j,type] of ['Naissance','Baptême'].entries()){
+  const items=entries.filter(a=>a.p.id===+i&&a.type===type);
+  assert.equal(items.length,1);
+  assert.equal(items[0].section,pair[j]);
+  assert.equal(items[0].dossier,'livret');
+  assert(towns[townName(items[0].loc)].xy);
+ }
+}
+assert.equal(relatives[900011].born,'10 mars 1995');
+assert.equal(relatives[900001].baptism,'23 février 1997');
+assert.equal(relatives[900021].baptism,'11 juillet 1999');
+assert.equal(relatives[900003].born,'2014');
+assert.equal(entries.filter(a=>a.dossier==='livret').length,11);
+familyTab=0;
+assert(!familyPage().includes('undefined'));
 kinList.length`;
 console.log(runInNewContext(script+'\nfunction address(){}\n'+check,{document,assert,innerWidth:1000}),'fiches de proches vérifiées.');

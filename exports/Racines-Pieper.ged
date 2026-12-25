@@ -19,7 +19,13 @@
 1 BIRT
 2 DATE 10 SEP 1992
 2 PLAC Saint-Avold
+2 SOUR @SLV2@
 2 SOUR @SA@
+1 BAPM
+2 DATE 18 OCT 1992
+2 PLAC Merlebach (église de la Nativité)
+2 SOUR @SLV5@
+2 NOTE Acte de baptême n° 88.
 1 FAMC @F1@
 1 OCCU Ingénieur en informatique et manager
 2 SOUR @SFAM@
@@ -33,7 +39,14 @@
 2 RELA Sœur
 2 SOUR @SFAM@
 1 NOTE Les tableaux W03 et W06 rattachent les quatre enfants à Gérard Pieper et Chantal Leydinger.
-1 NOTE L’acte de naissance de 1992 nomme Gérard Léon Pieper et Chantal Leydinger comme parents. Ingénieur en informatique et manager, selon son témoignage.
+1 NOTE Le livret de famille et la copie de 2013 portent le même numéro de naissance, le 1239 de Saint-Avold. Nicolas naît le 10 septembre 1992 à 13 h 25. L’extrait du livret est délivré le lendemain. Il est baptisé le 18 octobre à l
+2 CONC ’église de la Nativité de Merlebach, acte n° 88. Il est le premier des quatre enfants de Gérard et Chantal. Il exerce le métier d’ingénieur en informatique et de manager.
+1 SOUR @SLV2@
+1 SOUR @SLV5@
+1 SOUR @SLV1@
+1 SOUR @SLV3@
+1 SOUR @SLV4@
+1 SOUR @SLV6@
 1 SOUR @SA@
 1 SOUR @SB@
 1 SOUR @SC@
@@ -47,11 +60,13 @@
 1 BIRT
 2 DATE 13 AUG 1959
 2 PLAC Merlebach
+2 SOUR @SLV1@
 2 SOUR @SA@
 2 SOUR @SG@
 1 DEAT
 2 DATE 23 AUG 2016
 2 PLAC Forbach
+2 SOUR @SLV2@
 2 SOUR @SG@
 2 SOUR @SF@
 1 OCCU Installateur sanitaire
@@ -59,8 +74,12 @@
 2 SOUR @SA@
 1 FAMC @F2@
 1 FAMS @F1@
-1 NOTE Le tableau familial le nomme après ses deux sœurs et son frère. L’avis de 2016 mentionne son épouse Chantal Leydinger, leurs quatre enfants et la fratrie de Gérard. Décès à Forbach, n° 375. L’acte de naissance de son fils e
-2 CONC n septembre 1992 le dit installateur sanitaire.
+1 NOTE Gérard est le fils de Frédéric Guillaume Nicolas Pieper et de Marguerite Yvette Breyer. Il épouse Chantal à Freyming-Merlebach le 21 juillet 1979 à 16 h 15, acte n° 73. Le mariage religieux est inscrit le même jour à la cité L
+2 CONC a Chapelle. L’acte de naissance de Nicolas le dit installateur sanitaire en 1992. Le livret porte le n° 375 du registre des décès de Forbach au 23 août 2016. L’avis familial cite Chantal, leurs quatre enfants et la fratrie de Gé
+2 CONC rard.
+1 SOUR @SLV1@
+1 SOUR @SLV2@
+1 SOUR @SLV5@
 1 SOUR @SA@
 1 SOUR @SB@
 1 SOUR @SG@
@@ -79,10 +98,17 @@
 1 BIRT
 2 DATE 10 JUN 1960
 2 PLAC Creutzwald
+2 SOUR @SLV1@
 2 SOUR @SA@
 1 FAMC @F3@
 1 FAMS @F1@
-1 NOTE Épouse de Gérard Pieper depuis le 21 juillet 1979. Nicolas identifie ses parents, Lucien et Liliane. L’avis de messe de Patrick, fils du couple Leydinger, mentionne un frère et plusieurs sœurs sans les nommer.
+1 NOTE Le mariage n° 73 du 21 juillet 1979 donne les quatre prénoms de Chantal et nomme son père Lucien Armand Leydinger et sa mère Liliane Marguerite Crouvoisier. Aux pages suivantes du livret figurent ses quatre enfants avec Gérard, tou
+2 CONC s nés à Saint-Avold. L’avis de messe de Patrick, fils du couple Leydinger, mentionne un frère et plusieurs sœurs sans les nommer.
+1 SOUR @SLV1@
+1 SOUR @SLV5@
+1 SOUR @SLV2@
+1 SOUR @SLV3@
+1 SOUR @SLV4@
 1 SOUR @SLY4@
 1 SOUR @SLY5@
 1 SOUR @SLY61@
@@ -117,7 +143,9 @@
 1 FAMS @F2@
 1 NOTE La table des naissances de Merlebach donne Friedrich Wilhelm et abrège le troisième prénom (n° 4). La table du mariage l’appelle Frédéric, sa famille Guillaume ou Willy, et le fichier de décès Friederic Guillaume Nicolas (act
 2 CONC e n° 301). Une légende le situe devant son magasin avec sa sœur Maria et précise que son neveu Albert a fait son apprentissage chez lui. André Thomas le dit plombier et commerçant. Une entreprise de couverture et plomberie au nom d
-2 CONC e Guillaume Pieper figure de 1959 à 1988 rue de Forbach. Celle d’Yvette est enregistrée à la même adresse. Nicolas situe le magasin au bout du terrain familial traversant du 10 rue Saint-Exupéry à Merlebach.
+2 CONC e Guillaume Pieper figure de 1959 à 1988 rue de Forbach. Celle d’Yvette est enregistrée à la même adresse. Nicolas situe le magasin au bout du terrain familial traversant du 10 rue Saint-Exupéry à Merlebach. Au mariage de son fil
+2 CONC s Gérard en 1979, le livret porte « Frédéric, Guillaume, Nicolas ».
+1 SOUR @SLV1@
 1 SOUR @SW02@
 1 SOUR @SW04@
 1 SOUR @SW11@
@@ -185,7 +213,9 @@
 2 CONC n avec Micheline Pieper. Onze ans plus tard, elle épouse l’oncle de Micheline. Le couple aura quatre enfants. Le 26 octobre 1988, au lendemain du décès de Willy, une entreprise individuelle de couverture est enregistrée à son nom
 2 CONC , rue de Forbach. Elle ferme le 31 mars 1993. Le décès à Forbach porte le n° 379. Guillaume Breyer et Marie Kupper sont proposés comme parents. Dans l’index de MyHeritage, les recherches au nom de chacun renvoient à un enfant n
 2 CONC é en 1928 et décédé en 1997. Les décrets de 1927 renvoient à un dossier commun aux époux, avant la naissance d’Yvette. Le fichier national des décès de 1997 ne contient qu’une entrée Breyer, Marguerite Yvette. En cherchan
-2 CONC t les Breyer avec Marie Kupper comme mère, l’index français sur MyHeritage renvoie à Marguerite Yvette, 1928–1997. Leurs noms restent masqués dans l’aperçu. Vérifier la filiation sur un acte intégral.
+2 CONC t les Breyer avec Marie Kupper comme mère, l’index français sur MyHeritage renvoie à Marguerite Yvette, 1928–1997. Leurs noms restent masqués dans l’aperçu. Vérifier la filiation sur un acte intégral. L’extrait du mariag
+2 CONC e de Gérard et Chantal donne bien « Marguerite, Yvette BREYER » à la ligne consacrée à la mère du marié.
+1 SOUR @SLV1@
 1 SOUR @SBR2@
 1 SOUR @SBR3@
 1 SOUR @SBR8@
@@ -282,10 +312,12 @@
 2 SOUR @SLY63@
 1 FAMC @F6@
 1 FAMS @F3@
-1 NOTE La table de Merlebach le nomme Lucien (n° 116). Son acte de décès n° 64, dressé le 3 février 2022, donne son second prénom Armand, ses parents Émile Pierre Leydinger et Rose Walter et son épouse Liliane Marguerite Crouvoisier. L
-2 CONC e 11 avril 1962, Lucien et René Pfeiffer retrouvent le jour au puits Reumaux. Le journal décrit Lucien comme un mineur de Freyming, marié et père de trois enfants. L’arbre d’Eric Thisse lui donne pour sœur Irène Hewener née Le
-2 CONC ydinger. Une recherche Filae aux noms des deux parents fait ressortir le décès d’Irène. Sa filiation est très probable et reste à vérifier dans l’acte n° 86 de Forbach en 2015. Pierre et René sont les deux frères que propos
-2 CONC e le même arbre. Il donne pour noms d’épouse à trois autres sœurs Carreau, Pawlak et Pister. La photo du sauvetage ne permet pas de choisir entre les deux frères.
+1 NOTE Le livret de Gérard et Chantal nomme Lucien Armand Leydinger et Liliane Marguerite Crouvoisier comme parents de la mariée. La table de Merlebach le nomme Lucien (n° 116). Son acte de décès n° 64, dressé le 3 février 2022, donne s
+2 CONC on second prénom Armand, ses parents Émile Pierre Leydinger et Rose Walter et son épouse Liliane Marguerite Crouvoisier. Le 11 avril 1962, Lucien et René Pfeiffer retrouvent le jour au puits Reumaux. Le journal décrit Lucien comme u
+2 CONC n mineur de Freyming, marié et père de trois enfants. L’arbre d’Eric Thisse lui donne pour sœur Irène Hewener née Leydinger. Une recherche Filae aux noms des deux parents fait ressortir le décès d’Irène. Sa filiation est tr
+2 CONC ès probable et reste à vérifier dans l’acte n° 86 de Forbach en 2015. Pierre et René sont les deux frères que propose le même arbre. Il donne pour noms d’épouse à trois autres sœurs Carreau, Pawlak et Pister. La photo du sa
+2 CONC uvetage ne permet pas de choisir entre les deux frères.
+1 SOUR @SLV1@
 1 SOUR @SPI1@
 1 SOUR @SLY75@
 1 SOUR @SLY76@
@@ -357,10 +389,11 @@
 1 FAMC @F7@
 2 STAT challenged
 1 FAMS @F3@
-1 NOTE La copie intégrale du décès de Lucien confirme les prénoms de Liliane et l’orthographe Crouvoisier. Trois arbres lui donnent les mêmes parents. Les actes de Joseph et d’Élisabeth confirment leur union. Il manque encore un act
-2 CONC e qui les nomme comme parents de Liliane. Nicolas se souvient de Sylvain, un frère cadet. Cette piste reste distincte des neuf noms proposés par les arbres. Une Liliane âgée de cinq ans figure sur la liste du train n° 55 en 1940 ave
-2 CONC c un groupe de sept Crouvoisier de Dieuze. L’acte de décès de Lucien donne à son épouse les prénoms Liliane Marguerite. La jeune voyageuse pourrait être Liliane Marie Adrienne, inscrite à Metz en mars 1935. Les deux identités r
-2 CONC estent distinctes.
+1 NOTE Le livret de Gérard et Chantal nomme Lucien Armand Leydinger et Liliane Marguerite Crouvoisier comme parents de la mariée. La copie intégrale du décès de Lucien confirme les prénoms de Liliane et l’orthographe Crouvoisier. Troi
+2 CONC s arbres lui donnent les mêmes parents. Les actes de Joseph et d’Élisabeth confirment leur union. Il manque encore un acte qui les nomme comme parents de Liliane. Nicolas se souvient de Sylvain, un frère cadet. Cette piste reste dis
+2 CONC tincte des neuf noms proposés par les arbres. Une Liliane âgée de cinq ans figure sur la liste du train n° 55 en 1940 avec un groupe de sept Crouvoisier de Dieuze. L’acte de décès de Lucien donne à son épouse les prénoms Lilia
+2 CONC ne Marguerite. La jeune voyageuse pourrait être Liliane Marie Adrienne, inscrite à Metz en mars 1935. Les deux identités restent distinctes.
+1 SOUR @SLV1@
 1 SOUR @SCF69@
 1 SOUR @SCF70@
 1 SOUR @SCF2@
@@ -27992,9 +28025,21 @@
 1 SOUR @SW02@
 0 @I900001@ INDI
 1 RESN privacy
-1 NAME Emilie
-2 GIVN Emilie
+1 NAME Emilie Marthe Emmanuelle /PIEPER/
+2 GIVN Emilie Marthe Emmanuelle
+2 SURN PIEPER
 1 SEX F
+1 BIRT
+2 DATE 8 NOV 1996
+2 PLAC Saint-Avold
+2 SOUR @SLV3@
+2 NOTE Acte n° 1440, à 9 h.
+1 BAPM
+2 DATE 23 FEB 1997
+2 PLAC Freyming-Merlebach (église Saint-Maurice)
+2 SOUR @SLV6@
+2 NOTE Acte de baptême n° 4.
+1 NOTE Acte n° 1440, à 9 h. Acte de baptême n° 4.
 1 OCCU Aide à domicile
 2 SOUR @SFAM@
 1 FAMS @F900001@
@@ -28002,6 +28047,7 @@
 2 RELA Frère
 2 SOUR @SFAM@
 1 FAMC @F1@
+1 SOUR @SLV1@
 1 SOUR @SFAM@
 1 SOUR @SB@
 1 SOUR @SC@
@@ -28042,9 +28088,21 @@
 1 SOUR @SFAM@
 0 @I900011@ INDI
 1 RESN privacy
-1 NAME Elisabeth
-2 GIVN Elisabeth
+1 NAME Elisabeth Muriel Liliane Yvette /PIEPER/
+2 GIVN Elisabeth Muriel Liliane Yvette
+2 SURN PIEPER
 1 SEX F
+1 BIRT
+2 DATE 10 MAR 1995
+2 PLAC Saint-Avold
+2 SOUR @SLV3@
+2 NOTE Acte n° 284, à 11 h 23.
+1 BAPM
+2 DATE 16 APR 1995
+2 PLAC Freyming-Merlebach (église Saint-Maurice)
+2 SOUR @SLV5@
+2 NOTE La signature recouvre en partie le numéro de baptême, probablement 16.
+1 NOTE Acte n° 284, à 11 h 23. La signature recouvre en partie le numéro de baptême, probablement 16.
 1 OCCU Travaille à la caisse de retraites de Forbach
 2 SOUR @SFAM@
 1 FAMS @F900011@
@@ -28052,6 +28110,7 @@
 2 RELA Frère
 2 SOUR @SFAM@
 1 FAMC @F1@
+1 SOUR @SLV1@
 1 SOUR @SFAM@
 1 SOUR @SB@
 1 SOUR @SC@
@@ -28074,9 +28133,21 @@
 1 SOUR @SFAM@
 0 @I900021@ INDI
 1 RESN privacy
-1 NAME Magali
-2 GIVN Magali
+1 NAME Magali Sandrine Bernadette Marie /PIEPER/
+2 GIVN Magali Sandrine Bernadette Marie
+2 SURN PIEPER
 1 SEX F
+1 BIRT
+2 DATE 18 JUN 1999
+2 PLAC Saint-Avold
+2 SOUR @SLV4@
+2 NOTE Acte n° 802. L’heure semble être 11 h 52.
+1 BAPM
+2 DATE 11 JUL 1999
+2 PLAC Betting-lès-Saint-Avold
+2 SOUR @SLV6@
+2 NOTE Le cachet ne donne pas de numéro d’acte lisible.
+1 NOTE Acte n° 802. L’heure semble être 11 h 52. Le cachet ne donne pas de numéro d’acte lisible.
 1 OCCU Infirmière
 2 SOUR @SFAM@
 1 FAMS @F900021@
@@ -28084,6 +28155,7 @@
 2 RELA Frère
 2 SOUR @SFAM@
 1 FAMC @F1@
+1 SOUR @SLV1@
 1 SOUR @SFAM@
 1 SOUR @SB@
 1 SOUR @SC@
@@ -29447,7 +29519,20 @@
 1 MARR
 2 DATE 21 JUL 1979
 2 PLAC Freyming-Merlebach
+2 SOUR @SLV1@
 2 SOUR @SJ1@
+2 NOTE Mariage civil n° 73/1979 à 16 h 15. Les époux déclarent ne pas avoir fait de contrat de mariage.
+1 EVEN
+2 TYPE Mariage religieux
+2 DATE 21 JUL 1979
+2 PLAC Freyming-Merlebach (église Notre-Dame, cité La Chapelle)
+2 SOUR @SLV5@
+1 SOUR @SLV1@
+1 SOUR @SLV2@
+1 SOUR @SLV3@
+1 SOUR @SLV4@
+1 SOUR @SLV5@
+1 SOUR @SLV6@
 1 SOUR @SA@
 1 SOUR @SJ1@
 1 SOUR @SB@
@@ -29465,6 +29550,7 @@
 2 PLAC Merlebach
 2 SOUR @SBR3@
 2 SOUR @SB@
+1 SOUR @SLV1@
 1 SOUR @SB@
 1 SOUR @SBR3@
 0 @F3@ FAM
@@ -29478,6 +29564,7 @@
 1 NOTE La filiation de Patrick reste à comparer à celle de Chantal.
 1 SOUR @SLY4@
 1 SOUR @SLY61@
+1 SOUR @SLV1@
 1 SOUR @SL1@
 1 SOUR @SL9@
 0 @F4@ FAM
@@ -40399,4 +40486,28 @@
 0 @SSAV1@ SOUR
 1 TITL Denis Schneider • Saint-Avold aux XVIIIe et XIXe siècles, thèse de 1998, université de Lorraine, à consulter
 1 NOTE https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1998/Schneider.Denis.LMZ9811_1.pdf
+0 @SLV1@ SOUR
+1 TITL Livret de famille Pieper–Leydinger • p. 8–9, mariage n° 73/1979 à Freyming-Merlebach et filiation des deux époux
+1 NOTE https://racines.pieper.fr/assets/livret/LV1.jpeg
+0 @SLV2@ SOUR
+1 TITL Livret de famille Pieper–Leydinger • p. 10–11, décès de Gérard n° 375/2016 et naissance de Nicolas n° 1239 en 1992
+1 NOTE https://racines.pieper.fr/assets/livret/LV2.jpeg
+0 @SLV3@ SOUR
+1 TITL Livret de famille Pieper–Leydinger • p. 12–13, naissances à Saint-Avold d’Elisabeth n° 284 en 1995 et d’Emilie n° 1440 en 1996
+1 NOTE https://racines.pieper.fr/assets/livret/LV3.jpeg
+0 @SLV4@ SOUR
+1 TITL Livret de famille Pieper–Leydinger • p. 14–15, naissance de Magali à Saint-Avold n° 802 en 1999
+1 NOTE https://racines.pieper.fr/assets/livret/LV4.jpeg
+0 @SLV5@ SOUR
+1 TITL Livret de famille Pieper–Leydinger • p. 19, mariage religieux à la cité La Chapelle et baptêmes de Nicolas et d’Elisabeth
+1 NOTE https://racines.pieper.fr/assets/livret/LV5.jpeg
+0 @SLV6@ SOUR
+1 TITL Livret de famille Pieper–Leydinger • p. 20, baptêmes d’Emilie à Saint-Maurice et de Magali à Betting
+1 NOTE https://racines.pieper.fr/assets/livret/LV6.jpeg
+0 @SLV7@ SOUR
+1 TITL Ville de Freyming-Merlebach • Les églises de la Nativité, Saint-Maurice et La Chapelle
+1 NOTE https://www.freyming-merlebach.fr/Votre-mairie/Infos-pratiques/Tous-contacts-utiles/Cultes.html
+0 @SLV8@ SOUR
+1 TITL Observatoire royal de Belgique • Dimanche de Pâques, 16 avril 1995
+1 NOTE https://www.astro.oma.be/fr/informations/renseignements/quand-tombe-paques/les-dates-de-paques-de-1583-3000/
 0 TRLR

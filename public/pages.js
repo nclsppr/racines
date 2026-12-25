@@ -35,7 +35,13 @@ const gallery=[
  ["W07-03", "Une pose en famille", 4, "Ce tirage de la communion d’Albert est aussi conservé dans le montage consacré à Willy.", null, "W11"],
  ["W07-04", "Le jardin, une autre pose", 4, "Cinquième photographie de la communion d’Albert. Elle figure également dans le montage de son oncle.", null, "W11"],
  ["W09-01", "Un portrait du dossier d’Auguste", 8, "Portrait reproduit sur une page blanche. La pièce est classée sous le nom du père de Willy. La datation reste à établir.", null, "D2"],
- ["W05-01", "Le couple du tableau Muller–Dorr", 18, "Le tableau de la descendance de Pierre Muller et Marie Dorr contient cette photographie. L’identité de chacun est à confirmer sur le tirage d’origine.", null, "C"]
+ ["W05-01", "Le couple du tableau Muller–Dorr", 18, "Le tableau de la descendance de Pierre Muller et Marie Dorr contient cette photographie. L’identité de chacun est à confirmer sur le tirage d’origine.", null, "C"],
+ ["LV1", "Le mariage de Gérard et Chantal", 2, "Pages 8 et 9 · Acte n° 73/1979. Le samedi 21 juillet 1979 à 16 h 15, à Freyming-Merlebach, Gérard Léon Pieper et Chantal Michèle Elisabeth Rose Leydinger se marient. Il est né le 13 août 1959 à Merlebach, elle le 10 juin 1960 à Creutzwald. Les époux déclarent ne pas avoir fait de contrat de mariage. Sur la page de gauche, les parents de Gérard sont Frédéric Guillaume Nicolas Pieper et Marguerite Yvette Breyer. En face, sous le nom de Chantal, on lit Lucien Armand Leydinger et Liliane Marguerite Crouvoisier.", null, "LV1"],
+ ["LV2", "Gérard et Nicolas, face à face", 2, "Pages 10 et 11 · Deux dates à près de vingt-quatre ans d’écart. À droite, Nicolas Patrick Henri Frank Pieper naît à Saint-Avold le 10 septembre 1992 à 13 h 25. L’extrait n° 1239, délivré le lendemain, porte le même numéro que la copie de 2013. À gauche, la page qui faisait face à la naissance du premier enfant a été remplie près de vingt-quatre ans plus tard. Le cachet de Forbach accompagne la date du décès de Gérard, le 23 août 2016, acte n° 375.", null, "LV2"],
+ ["LV3", "Elisabeth et Emilie à Saint-Avold", 1, "Pages 12 et 13 · Deux écritures. Le 10 mars 1995 à 11 h 23 naît Elisabeth Muriel Liliane Yvette Pieper, acte n° 284. Ses deux derniers prénoms sont ceux de ses grands-mères, Liliane et Yvette. La page de droite présente une autre écriture. Elle annonce la naissance d’Emilie Marthe Emmanuelle Pieper le 8 novembre 1996 à 9 h, acte n° 1440. Les deux extraits sont délivrés à Saint-Avold le jour de la naissance.", null, "LV3"],
+ ["LV4", "Magali, quatrième enfant", 1, "Pages 14 et 15 · Acte n° 802. Magali Sandrine Bernadette Marie Pieper est née le 18 juin 1999 à Saint-Avold. Les deux chiffres de l’heure se touchent. On lit vraisemblablement 11 h 52. La mairie délivre l’extrait n° 802 le jour même. Sur la page de droite, la rubrique du cinquième enfant est restée vierge.", null, "LV4"],
+ ["LV5", "De la cité La Chapelle à Saint-Maurice", 3, "Page 19 · Trois cachets du diocèse de Metz. Gérard et Chantal se marient aussi à l’église Notre-Dame de la cité La Chapelle, le 21 juillet 1979. Sous cette mention, la paroisse de la Nativité à Merlebach inscrit le baptême de Nicolas le 18 octobre 1992, acte n° 88. Elisabeth est baptisée à Saint-Maurice de Freyming-Merlebach le dimanche de Pâques, 16 avril 1995. Son numéro d’acte semble être le 16, mais la signature traverse le dernier chiffre.", null, "LV5"],
+ ["LV6", "Les baptêmes d’Emilie et de Magali", 1, "Page 20 · Saint-Maurice et Betting. La page suivante s’ouvre sur le même cachet de Saint-Maurice que pour Elisabeth. Le baptême d’Emilie à Freyming-Merlebach y est inscrit le 23 février 1997 sous le numéro 4. Le 11 juillet 1999, vingt-trois jours après sa naissance, Magali est baptisée à l’église de Betting-lès-Saint-Avold. Aucun numéro d’acte n’est visible pour ce dernier baptême.", null, "LV6"]
 ];
 const jobs=[
  ['Ingénieur en informatique et manager',10,[1],'Nicolas décrit les deux volets de son métier, l’ingénierie informatique et le management.'],
@@ -95,40 +101,55 @@ ${minePhotos()}
 <p>Les éditions des 11 et 12 avril du <em>Républicain Lorrain</em> permettent de dater l’accident et la remontée. Celle du 12 présente Lucien comme un père de trois enfants habitant Freyming, avec douze ans de mine. Elle lui donne 26 ans. Né le 30 août 1936, il en avait encore 25. La brève néerlandaise du 12 avril relate les signaux sans nommer les hommes. Nicolas a reconnu dans ce récit l’histoire de son grand-père.</p>
 ${member(P[6])}<button class="btn mt" data-letter="10">Demander le rapport de sauvetage</button><h3 class="mt">Les sources du récit</h3>${['R1','R4','R2','LY3','L9','MIN2','MIN3'].map(ref).join('')}`,'story')}
 // Les références de tirages restent stables quelle que soit la présentation.
-const albumOrder=[10,11,7,8,5,6,4,0,1,2,3,22,23,13,14,15,12,16,17,18,19,20,21,9];
+const albumOrder=[10,11,7,8,5,6,4,0,1,2,3,22,23,13,14,15,12,16,17,18,19,20,21,9,24,25,26,27,28,29];
+const livretPhotos=albumOrder.filter(i=>/^LV[1-6]$/.test(gallery[i][0]));
 function photoIndex(i){
  const current=Number(A.dataset.photo),step=i-current;
+ if(photoOrigin?.key==='livret'&&livretPhotos.includes(current))
+   return livretPhotos[(livretPhotos.indexOf(current)+step+livretPhotos.length)%livretPhotos.length];
  return albumOrder[(albumOrder.indexOf(current)+step+albumOrder.length)%albumOrder.length];
 }
 let photoOrigin;
 function light(i,origin){
  if(origin || !A.open || !A.classList.contains('photo'))photoOrigin=origin;
  const [src,t,id,desc,info,source='D2']=gallery[i];
+ const leaf=livretPhotos.indexOf(i);
  A.dataset.photo=i;
  modal(e(t),`<div class="zoom-print"><button class="wide" data-magnify aria-label="Agrandir la photographie" aria-pressed="false">${img(src,info?.alt||t,'class="original"')}</button></div>
  <button class="under print-toggle" data-magnify>${ic('search')} Agrandir la photographie</button>
- <div class="line"><button class="pill" data-photo="${photoIndex(i-1)}">← Avant</button><small>${albumOrder.indexOf(i)+1} / ${gallery.length}</small><button class="pill" data-photo="${photoIndex(i+1)}">Après →</button></div>
+ <div class="line"><button class="pill" data-photo="${photoIndex(i-1)}">← Avant</button><small>${photoOrigin?.key==='livret'?'Livret · '+(leaf+1)+' / '+livretPhotos.length:(albumOrder.indexOf(i)+1)+' / '+gallery.length}</small><button class="pill" data-photo="${photoIndex(i+1)}">Après →</button></div>
  <p class="mt">${e(desc)}</p>${info?photoCredit(info):''}
- ${photoOrigin?`<button class="pill mt" data-dossier="${photoOrigin.key}" data-section="${photoOrigin.passage}">← Revenir au passage</button>`:''}
- ${!info?`<a class="under mt" href="${images[src]}" download="Racines-${src}.jpeg">${ic('camera')} Télécharger le tirage original</a>`:''}
+ ${photoOrigin?`<button class="pill mt" data-dossier="${photoOrigin.key}" data-section="${photoOrigin.key==='livret'?leaf:photoOrigin.passage}">← Revenir au passage</button>`:''}
+ ${!info?`<a class="under mt" href="${images[src]}" download="Racines-${src}.jpeg">${ic('camera')} ${leaf<0?'Télécharger le tirage original':'Télécharger la photo du livret'}</a>`:''}
+ ${leaf>=0&&photoOrigin?.key!=='livret'?dossierLink('livret','Lire le passage du livret',leaf):''}
  ${src==='W07-01'?dossierLink('atelier'):i>=13&&i<=21?dossierLink('memoire'):i===12||i===10?dossierLink('famille'):i===23?dossierLink('muller'):id===5?dossierLink('yvette'):''}${member(P[id])}
  ${src==='reumaux'?`<button class="btn mt" data-act="story">Le sauvetage de Lucien ${ic('arrow')}</button>${minePhotos()}`:ref(source)+(src==='W07-01'?ref('MAG')+ref('ENT2'):'')}`,'photo');
+ if(leaf>=0)address('livret-'+(leaf+1),true);
 }
 let familyTab=1;
+const livretChild=[900001,900011,900021,1];
+const livretSection={1:[1,4],900011:[2,4],900001:[2,5],900021:[3,5]};
+function childRecord(i){
+ const p=kinName(livretChild[i]),[birth,baptism]=livretSection[p.id];
+ return `<div class="child-record"><small>${e(nameOf(p))}</small>
+ <button data-dossier="livret" data-section="${birth}">${ic('birth')}<span>${e(p.born)}<small>Saint-Avold</small></span></button>
+ <button data-dossier="livret" data-section="${baptism}">${ic('book')}<span>Baptême · ${e(p.baptism)}</span></button></div>`;
+}
 function familyPage(){
  const tabs=segments('kin',['Les quatre enfants','Autres générations','Proches'],familyTab);
- return tabs+(familyTab===2?relativesIndex():familyTab?dossierGrid():`<div class="quartet mt">${kinOrder.map(i=>{const [name,other,job,ch,pic]=family[i];return `<article class="fam" id="fam${i}"><button data-job="${kinJob(i)}" class="wide" aria-label="Métier de ${name}">${img('metier-'+pic,'Illustration · '+job)}</button><div class="pad"><h2>${name}</h2><button class="under" data-job="${kinJob(i)}">${job} ${ic('next')}</button>${other?`<div class="hint">Avec ${other}</div>`:''}${ch.map(([n,d])=>`<div class="child"><b>${ic('birth')} ${n}</b>${d}</div>`).join('')}</div></article>`}).join('')}</div><p class="sm mt">Témoignage de Nicolas. Les tableaux Pieper–Breyer et Pieper–Muller relient les quatre enfants à Gérard et Chantal. Les noms de famille qui ne figurent pas dans ces tableaux restent à préciser. Les illustrations de métiers sont imaginaires.</p><button class="btn mt" data-kin="1">Découvrir les autres générations ${ic('arrow')}</button>`)}
+ return tabs+(familyTab===2?relativesIndex():familyTab?dossierGrid():`<div class="quartet mt">${kinOrder.map(i=>{const [name,other,job,ch,pic]=family[i];return `<article class="fam" id="fam${i}"><button data-job="${kinJob(i)}" class="wide" aria-label="Métier de ${name}">${img('metier-'+pic,'Illustration · '+job)}</button><div class="pad"><h2>${name}</h2>${childRecord(i)}<button class="under" data-job="${kinJob(i)}">${job} ${ic('next')}</button>${other?`<div class="hint">Avec ${other}</div>`:''}${ch.map(([n,d])=>`<div class="child"><b>${ic('birth')} ${n}</b>${d}</div>`).join('')}</div></article>`}).join('')}</div><p class="sm mt">Le livret de famille donne les prénoms, les naissances et les baptêmes. Nicolas a renseigné les métiers et les familles de chacun. Les illustrations de métiers sont imaginaires.</p><button class="btn mt" data-dossier="livret">${ic('book')} Feuilleter le livret de famille</button> <button class="btn mt" data-kin="1">Découvrir les autres générations ${ic('arrow')}</button>`)}
 const segments=(name,labels,sel)=>`<div class="seg">${labels.map((x,i)=>`<button class="${i===sel?'active':''}" data-${name}="${i}">${x}</button>`).join('')}</div>`;
 function albumPage(){
  const stories=[[8,'Le plombier de Sarrelouis','De la Sarre à Merlebach, le parcours d’Auguste dans le tableau familial.','metier-1'],[5,'Yvette et Micheline','Camarades de classe à Sainte-Barbe, elles deviennent tante et nièce en 1952.','W03-01','yvette'],[1174,'Saint-Avold en 1687','La liste Muller donne Mathias Becker, marchand, comme maire de la ville.','metier-18']];
  return segments('album',['Récits','Métiers','Photos'],album)+[
  ()=>`<button class="tile feature mt" data-act="story">${img('mine','Illustration de la mine','loading="lazy"')}<span class="cap"><small>Merlebach · Avril 1962</small><b>Vingt-six heures sous terre</b><span>Lucien Leydinger et René Pfeiffer ont un moyen de dire aux sauveteurs qu’ils sont en vie. Ils frappent.</span></span></button><div class="trio mt">${stories.map(([n,t,d,src,key])=>`<button class="tile" ${key?`data-dossier="${key}"`:`data-id="${n}"`}>${img(src,'','loading="lazy"')}<span class="cap"><small>${short(P[n])}</small><b>${t}</b><span>${d}</span></span></button>`).join('')}</div>`,
  ()=>`<div class="trio crafts mt">${jobs.map(([t,p,ids],i)=>`<button class="tile" data-job="${i}">${img('metier-'+(p<0?13:p),'','loading="lazy"')}<span class="cap"><b>${t}</b><small>${i<4?['Nicolas','Emilie','Elisabeth','Magali'][i]:ids.length===1?'1 personne citée':ids.length+' personnes citées'}</small></span></button>`).join('')}</div>`,
- ()=>`<div class="wall mt">${albumOrder.map(i=>{const [src,t,,,info]=gallery[i];return `<button data-photo="${i}">${img(src,info?.alt||t,'loading="lazy"')}<b>${e(t)}</b><small>${e(info?.credit||'Fonds familial')}</small></button>`}).join('')}</div>`
- ][album]()+`<p class="sm mt">${album===2?'Les tirages de famille proviennent des documents transmis les 15 et 21 décembre 2014. La photographie du puits Reumaux date de 2017.':'Les illustrations de métiers et de récits sont des scènes imaginées. Les portraits de famille se trouvent dans Photos.'}</p>`;
+ ()=>`<button class="btn mt" data-dossier="livret">${ic('book')} Le livret de famille · 6 photos</button><div class="wall mt">${albumOrder.map(i=>{const [src,t,,,info]=gallery[i];return `<button data-photo="${i}">${img(src,info?.alt||t,'loading="lazy"')}<b>${e(t)}</b><small>${e(info?.credit||'Fonds familial')}</small></button>`}).join('')}</div>`
+ ][album]()+`<p class="sm mt">${album===2?'Les six photographies du livret ont été confiées par Nicolas. Les tirages de famille proviennent des documents transmis les 15 et 21 décembre 2014. La photographie du puits Reumaux date de 2017.':'Les illustrations de métiers et de récits sont des scènes imaginées. Les portraits de famille se trouvent dans Photos.'}</p>`;
 }
 const entries=[];
 entries.push(
+ {p:P[2],other:P[3],dt:'21 juillet 1979',type:'Mariage religieux',loc:'Église Notre-Dame, cité La Chapelle',dossier:'livret',section:4},
  {p:P[10],dt:'5 janvier 1927',type:'Décret',loc:'Naturalisation · Merlebach',dossier:'originesbreyer',section:18},
  {p:P[11],dt:'5 janvier 1927',type:'Décret',loc:'Réintégration · Merlebach',dossier:'originesbreyer',section:18},
  {p:P[13],dt:'28 juillet 1938',type:'Distinction',loc:'Médaille de bronze de la Famille française · Journal officiel du 10 août',dossier:'originesleydinger',section:10},
@@ -203,7 +224,10 @@ const townName=name=>name.split(/ \(|, /)[0].replace(/^Saarlouis$/,'Sarrelouis')
 const coordinates=new Map(Object.entries(data.coords).map(([k,xy])=>[townName(k),xy]));
 function addLifeEvents(p){
  for(const [type,dt,loc] of [['Naissance',p.born,p.bp],['Baptême',p.baptism,p.baptismPlace],['Décès',p.died,p.dp],['Inhumation',p.burial,p.burialPlace]]){
-  if(yr(dt))entries.push({type,dt,loc,p});
+  if(yr(dt)){
+   const page=type==='Décès'&&p.id===2?1:livretSection[p.id]?.[type==='Baptême'?1:0];
+   entries.push({type,dt,loc,p,...(page!==undefined?{dossier:'livret',section:page}:{})});
+  }
   if(!loc)continue;
   const name=townName(loc);
   (towns[name]??={xy:coordinates.get(name),events:[]}).events.push([p,type,dt]);
@@ -211,7 +235,7 @@ function addLifeEvents(p){
 }
 function addWedding(p,other,wedding){
  const [dt,loc]=wedding.split(/ à | · /);
- if(yr(dt))entries.push({type:'Mariage',dt,loc,p,other});
+ if(yr(dt))entries.push({type:'Mariage',dt,loc,p,other,...(p.id===2&&other.id===3?{loc:loc+' · 16 h 15',dossier:'livret',section:0}:{})});
 }
 let town='Merlebach',mapScale=1,tx=0,ty=0;
 function atlas(){let cities=Object.keys(towns).sort((a,b)=>a.localeCompare(b,'fr'));return `<div class="atlas"><section class="sheet mapbox"><div id="map"></div><div class="mapctrl"><button class="ib" data-map="1.55" aria-label="Zoom avant">${ic('plus')}</button><button class="ib" data-map=".645" aria-label="Zoom arrière">${ic('minus')}</button><button class="ib" data-map="0" aria-label="Réinitialiser la carte">${ic('center')}</button></div></section><aside class="sheet pad"><label class="sel"><select id="town" aria-label="Choisir un lieu">${cities.map(n=>`<option ${n===town?'selected':''} value="${e(n)}">${e(n)} (${towns[n].events.length})</option>`).join('')}</select><i>${ic('down')}</i></label><div id="towns"></div></aside></div><p class="sm mt">Naissances, baptêmes, décès et inhumations des ascendants et des proches. Un baptême peut être classé au village de la famille dans la paroisse. Les repères indiquent approximativement les centres des localités. Les lieux éloignés ou ambigus restent dans la liste. Fond de carte simplifié d’après l’API Géo et France GeoJSON. Coordonnées allemandes arrondies d’après <a class="under" href="https://www.geonames.org/export/" target="_blank" rel="noopener noreferrer">GeoNames</a> (<a class="under" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>).</p>`}

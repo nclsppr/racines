@@ -9,7 +9,7 @@ Dix-sept documents Word transmis en décembre 2014 et deux pièces d’état civ
 | Le magasin de Willy, les communions, les mariages et les portraits | [Album et légendes](album.md) |
 | Les liens documentés par les deux actes | [Relevés d’état civil](actes.md) |
 
-[Parcourir les 23 tirages](Photographies.md) · [Voir les extraits des deux actes](Filiation.pdf)
+[Feuilleter le livret de Gérard et Chantal](Livret.md) · [Parcourir les 23 tirages](Photographies.md) · [Voir les extraits des deux actes](Filiation.pdf)
 
 ## Texte des pièces
 

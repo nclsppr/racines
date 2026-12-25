@@ -9,10 +9,10 @@ function go(n){
  $('#title').textContent=titles[n];document.title=n?titles[n]+' · Racines':homepageTitle;
  $('#sub').innerHTML=[`<span>L’arbre de</span>${kinOrder.map(i=>`<button data-family="${i}">${family[i][0]}</button>`).join('')}`,familyTab===2?kinList.length+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, Elisabeth, Emilie, Magali et leurs familles',Object.keys(towns).length+' lieux dans l’histoire familiale','L’ascendance et les proches, des dates les plus récentes aux plus anciennes','Récits, métiers et photographies',Object.keys(S).length+' références et '+requests.length+' modèles de demandes'][n];
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives][n]():'';
- if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${people.length}</b> fiches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button></div>${comingBlock()}<div class="trailers">
+ if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${people.length}</b> fiches</button><button data-kin="2"><b>${kinList.length}</b> proches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button></div>${comingBlock()}<div class="trailers">
  <button class="tile" data-act="story">${img('metier-13','','loading="lazy"')}<span class="cap"><b>Les emmurés de Merlebach</b><small>Le récit d’avril 1962</small></span></button>
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
- <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} tirages de famille et de lieux</small></span></button></div>
+ <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} photos et documents</small></span></button></div>
  <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Yvette Breyer, d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').insertAdjacentHTML('afterbegin',extra)}}
  if(n===2)mapInit();skyPage(n);window.scrollTo(0,0);address(pageKey());
 }
@@ -36,7 +36,12 @@ document.addEventListener('click',ev=>{
  }
  if(d.nav){go(+d.nav);if(!+d.nav)toTree();return}
  if(d.depth)return sky3.dive(+d.depth);
- if(d.jump!==undefined)return jumpToPassage(d.jump);
+ if(d.jump!==undefined){
+   const key=A.dataset.dossier;
+   const link=Object.entries(passagesDirects).find(([,v])=>v[0]===key&&v[1]===+d.jump);
+   if(link)address(link[0],true);
+   return jumpToPassage(d.jump);
+ }
  if(d.side!==undefined){
    familySide=d.side;
    $('#page').innerHTML=familyPage();

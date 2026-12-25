@@ -130,7 +130,7 @@ Sources · [LY4](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0f
 
 L’avis désigne M. et Mme Lucien Leydinger comme parents de Patrick. Il mentionne aussi son frère, ses sœurs et leurs familles, sans donner leurs prénoms. Patrick est probablement un frère de Chantal. Il reste à comparer les noms des deux parents dans son acte de décès à Fos-sur-Mer avec ceux de Chantal.
 
-Sources · [LY4](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) · L1 · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+Sources · [LV1](https://racines.pieper.fr/assets/livret/LV1.jpeg) · [LY4](https://www.libramemoria.com/defunts/leydinger-patrick/eebc2d0fa9904948b44f167e1f91712c) · L1 · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
 
 ### Une famille de mineurs
 
@@ -146,9 +146,9 @@ Sources · [MIN2](https://www.declic-communication.fr/wp-content/uploads/2021/10
 
 ### Chantal et Gérard
 
-Chantal Leydinger et Gérard Pieper se marient à Freyming-Merlebach le 21 juillet 1979. Le tableau Pieper–Breyer, le document notarié et l’avis publié en 2016 relient les deux branches de la famille de Nicolas.
+Chantal Leydinger et Gérard Pieper se marient à Freyming-Merlebach le 21 juillet 1979. L’acte n° 73 du livret de famille donne l’heure de la cérémonie, 16 h 15. Il nomme Lucien Armand Leydinger et Liliane Marguerite Crouvoisier comme parents de Chantal.
 
-Sources · J1 · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · [F](https://www.libramemoria.com/defunts/pieper-gerard/81e67f6fbb2c4f71a8bb9e31945afec3) · [A](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+Sources · [LV1](https://racines.pieper.fr/assets/livret/LV1.jpeg) · [LV5](https://racines.pieper.fr/assets/livret/LV5.jpeg) · J1 · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · [F](https://www.libramemoria.com/defunts/pieper-gerard/81e67f6fbb2c4f71a8bb9e31945afec3) · [A](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
 
 ## [Émile Pierre et Rose](https://racines.pieper.fr/#walter)
 
@@ -3125,3 +3125,43 @@ Sources · [PFD48](https://www.libramemoria.com/defunts/thole-charles-albert/79c
 En 1918 à Merlebach, deux garçons s’appellent Joseph Pfeiffer. Pour les distinguer, une main a noté les noms de Georges et de Léonie Gothier à côté du n° 87. Le jour a été rectifié du 24 au 22 septembre, date que confirme le fichier des décès à Saint-Avold en 1975. L’autre garçon est né le 24 mars. La même table et les relevés associatifs font apparaître deux autres fils probables de Georges et Léonie, Georges Paul en juin 1913 et Georges le 6 novembre 1916.
 
 Sources · [PFD64](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/212) · [PFD65](https://www.filae.com/search?ln=Pfeiffer&ffn=Georges&mln=Gothier&mfn=L%C3%A9onie&sy=1913&ey=1918&yf=5&pf=2) · [PFD66](https://www.geneafrance.net/france/deces/?deces=38173837) · [PFDC](https://www.acte-deces.fr/recherche-deces-famille-pfeiffer)
+
+## [Le livret de famille de Gérard et Chantal](https://racines.pieper.fr/#livret)
+
+De l’acte de mariage aux quatre baptêmes, six photographies du livret réunissent trois générations sur les mêmes pages.
+
+### Le mariage de Gérard et Chantal
+
+Le samedi 21 juillet 1979 à 16 h 15, à Freyming-Merlebach, Gérard Léon Pieper et Chantal Michèle Elisabeth Rose Leydinger se marient. Il est né le 13 août 1959 à Merlebach, elle le 10 juin 1960 à Creutzwald. Les époux déclarent ne pas avoir fait de contrat de mariage. Sur la page de gauche, les parents de Gérard sont Frédéric Guillaume Nicolas Pieper et Marguerite Yvette Breyer. En face, sous le nom de Chantal, on lit Lucien Armand Leydinger et Liliane Marguerite Crouvoisier.
+
+Sources · [LV1](https://racines.pieper.fr/assets/livret/LV1.jpeg) · J1 · [BR3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/503) · [L9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+
+### Gérard et Nicolas, face à face
+
+À droite, Nicolas Patrick Henri Frank Pieper naît à Saint-Avold le 10 septembre 1992 à 13 h 25. L’extrait n° 1239, délivré le lendemain, porte le même numéro que la copie de 2013. À gauche, la page qui faisait face à la naissance du premier enfant a été remplie près de vingt-quatre ans plus tard. Le cachet de Forbach accompagne la date du décès de Gérard, le 23 août 2016, acte n° 375.
+
+Sources · [LV2](https://racines.pieper.fr/assets/livret/LV2.jpeg) · [A](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md) · [G](https://www.libramemoria.com/defunts/pieper-gerard/723603985c584c4ca5f65e83b6c13a33) · [F](https://www.libramemoria.com/defunts/pieper-gerard/81e67f6fbb2c4f71a8bb9e31945afec3)
+
+### Elisabeth et Emilie à Saint-Avold
+
+Le 10 mars 1995 à 11 h 23 naît Elisabeth Muriel Liliane Yvette Pieper, acte n° 284. Ses deux derniers prénoms sont ceux de ses grands-mères, Liliane et Yvette. La page de droite présente une autre écriture. Elle annonce la naissance d’Emilie Marthe Emmanuelle Pieper le 8 novembre 1996 à 9 h, acte n° 1440. Les deux extraits sont délivrés à Saint-Avold le jour de la naissance.
+
+Sources · [LV3](https://racines.pieper.fr/assets/livret/LV3.jpeg) · [LV1](https://racines.pieper.fr/assets/livret/LV1.jpeg)
+
+### Magali, quatrième enfant
+
+Magali Sandrine Bernadette Marie Pieper est née le 18 juin 1999 à Saint-Avold. Les deux chiffres de l’heure se touchent. On lit vraisemblablement 11 h 52. La mairie délivre l’extrait n° 802 le jour même. Sur la page de droite, la rubrique du cinquième enfant est restée vierge.
+
+Sources · [LV4](https://racines.pieper.fr/assets/livret/LV4.jpeg) · [B](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w03) · [C](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w05)
+
+### De la cité La Chapelle à Saint-Maurice
+
+Gérard et Chantal se marient aussi à l’église Notre-Dame de la cité La Chapelle, le 21 juillet 1979. Sous cette mention, la paroisse de la Nativité à Merlebach inscrit le baptême de Nicolas le 18 octobre 1992, acte n° 88. Elisabeth est baptisée à Saint-Maurice de Freyming-Merlebach le dimanche de Pâques, 16 avril 1995. Son numéro d’acte semble être le 16, mais la signature traverse le dernier chiffre.
+
+Sources · [LV5](https://racines.pieper.fr/assets/livret/LV5.jpeg) · [LV1](https://racines.pieper.fr/assets/livret/LV1.jpeg) · [LV7](https://www.freyming-merlebach.fr/Votre-mairie/Infos-pratiques/Tous-contacts-utiles/Cultes.html) · [LV8](https://www.astro.oma.be/fr/informations/renseignements/quand-tombe-paques/les-dates-de-paques-de-1583-3000/)
+
+### Les baptêmes d’Emilie et de Magali
+
+La page suivante s’ouvre sur le même cachet de Saint-Maurice que pour Elisabeth. Le baptême d’Emilie à Freyming-Merlebach y est inscrit le 23 février 1997 sous le numéro 4. Le 11 juillet 1999, vingt-trois jours après sa naissance, Magali est baptisée à l’église de Betting-lès-Saint-Avold. Aucun numéro d’acte n’est visible pour ce dernier baptême.
+
+Sources · [LV6](https://racines.pieper.fr/assets/livret/LV6.jpeg) · [LV4](https://racines.pieper.fr/assets/livret/LV4.jpeg) · [LV7](https://www.freyming-merlebach.fr/Votre-mairie/Infos-pratiques/Tous-contacts-utiles/Cultes.html)

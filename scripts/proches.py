@@ -45,8 +45,9 @@ def publish_relatives(records,ancestors,sources,path):
             else:merged.append(line)
         born,bp=event_data(merged,'BIRT')
         died,dp=event_data(merged,'DEAT')
-        # Public profiles of living relatives need no day or month of birth.
-        if '1 RESN privacy' in lines and not died:
+        # Le livret documente les dates complètes de la fratrie adulte.
+        # La règle sur l’année seule reste inchangée pour leurs enfants.
+        if '1 RESN privacy' in lines and not died and n not in (900011,900001,900021):
             born=born.split()[-1] if born else ''
         note=' '.join(s[7:] for s in merged if s.startswith('1 NOTE '))
         occupation=' · '.join(s[7:] for s in merged if s.startswith('1 OCCU '))

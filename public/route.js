@@ -62,6 +62,11 @@ function openReference(){
    const [file,i]=passagesDirects[key];
    familyTab=1;familySide='all';go(1);return dossier(file,i);
  }
+ const leaf=/^livret-([1-6])$/.exec(key);
+ if(leaf){
+   const passage=Number(leaf[1])-1;
+   album=2;go(4);light(livretPhotos[passage],{key:'livret',passage});return;
+ }
  if(key==='magasin'||key==='mariage'){album=2;go(4);light(key==='magasin'?11:10);return}
  if(key==='metiers'||key==='photos'){album=key==='metiers'?1:2;go(4);return}
  if(key==='sources'||key==='demarches'){archive=key==='sources'?1:0;go(5);return}
