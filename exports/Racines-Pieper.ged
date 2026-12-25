@@ -1043,11 +1043,15 @@
 1 FAMC @F16@
 1 FAMS @F8@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Né à Sarrelouis. Mariage indiqué le 8 janvier 1852 avec Anna Maria Müller.
+1 NOTE Né à Sarrelouis. Mariage indiqué le 8 janvier 1852 avec Anna Maria Müller. Gertrude, née en 1830, est donnée comme sa sœur.
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SPLG1@
+1 SOUR @SPLG2@
+1 SOUR @SPLJ3@
+1 SOUR @SPLJ4@
 0 @I17@ INDI
 1 NAME Anna Maria /MÜLLER/
 2 GIVN Anna Maria
@@ -1787,18 +1791,49 @@
 1 SEX M
 1 BIRT
 2 DATE 1793
+2 SOUR @SPLJ1@
+2 SOUR @SPLJ2@
+2 SOUR @SP7@
+2 SOUR @SPLJ3@
+2 SOUR @SPLJ4@
+2 SOUR @SPLJ5@
+2 SOUR @SPLJ6@
 1 DEAT
 2 DATE 6 OCT 1873
 2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SPLJ1@
+2 SOUR @SPLJ2@
+2 SOUR @SP7@
+2 SOUR @SPLJ3@
+2 SOUR @SPLJ4@
+2 SOUR @SPLJ5@
+2 SOUR @SPLJ6@
 1 FAMC @F32@
+2 STAT challenged
 1 FAMS @F16@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Naissance possiblement le 6 janvier à Lenzen (Elbe), Brandebourg, selon laureu. Autre date proposée le 6 juin. Marié le 19 juillet 1820 à Sarrelouis. Les deux dates proposées sont couvertes par le registre des baptêmes de Lenzen, c
-2 CONC ote 24139/1. La table nominative est lacunaire. Vérifier les pages de janvier et de juin, puis les comparer au mariage de 1820.
+1 NOTE Sept fiches donnent le mariage avec Suzanne Michel le 19 juillet 1820 et le décès le 6 octobre 1873. Pour la naissance, quatre indiquent le 6 janvier 1793 et trois le 6 juin. Certaines se recopient. Lenzen sur l’Elbe est proposé, Pi
+2 CONC llet mentionne aussi « Lensen ». Trois fiches nomment Christian Pieper et Elisabeth Köhn comme parents. Comparer les pièces du mariage aux baptêmes de Lenzen sous les cotes 24139/1 et 24138.
 1 SOUR @SP1@
 1 SOUR @SP2@
 1 SOUR @SP7@
 1 SOUR @SP11@
+1 SOUR @SPLJ1@
+1 SOUR @SPLJ2@
+1 SOUR @SPLJ3@
+1 SOUR @SPLJ4@
+1 SOUR @SPLJ5@
+1 SOUR @SPLJ6@
+1 SOUR @SPLZ3@
+1 SOUR @SPLZ5@
+1 SOUR @SPLZ6@
+1 SOUR @SPLZ7@
+1 SOUR @STWE11@
+1 SOUR @SPLS1@
+1 SOUR @SPLS2@
+1 SOUR @SPLS3@
+1 SOUR @SPLS4@
+1 SOUR @SCGPM54@
 0 @I33@ INDI
 1 NAME Suzanne /MICHEL/
 2 GIVN Suzanne
@@ -1807,16 +1842,35 @@
 1 BIRT
 2 DATE 29 MAR 1800
 2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SPLM1@
+2 SOUR @SPLM2@
+2 SOUR @SPLM3@
+2 SOUR @SPLM4@
+2 SOUR @SPLM5@
 1 DEAT
 2 DATE 1872
 2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SPLM1@
+2 SOUR @SPLM2@
+2 SOUR @SPLM3@
+2 SOUR @SPLM4@
+2 SOUR @SPLM5@
 1 FAMC @F33@
 1 FAMS @F16@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Couturière. Décès le 3 janvier selon Pillet, le 3 février selon Thomas. Mois à vérifier.
+1 NOTE Couturière, dite Nanette dans plusieurs arbres. Décès à Sarrelouis le 3 janvier 1872 selon Pillet et nadine35135, le 3 février selon Thomas, laureu et sichel57. L’acte reste à lire. À Saint-Louis, le registre des décès Kb 37 c
+2 CONC ouvre les deux mois.
 1 SOUR @SP1@
 1 SOUR @SP2@
 1 SOUR @SP7@
+1 SOUR @SPLM1@
+1 SOUR @SPLM2@
+1 SOUR @SPLM3@
+1 SOUR @SPLM4@
+1 SOUR @SPLM5@
+1 SOUR @SPLS1@
+1 SOUR @SPLS3@
+1 SOUR @SCGPM54@
 0 @I34@ INDI
 1 NAME Claudius /MÜLLER/
 2 GIVN Claudius
@@ -2719,11 +2773,23 @@
 1 SEX M
 1 FAMS @F32@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père présumé de Joachim selon Pillet. Chercher le mariage de 1820 à Sarrelouis. Un arbre le donne cordonnier et originaire de Lenzen. À vérifier.
+1 NOTE Père présumé de Joachim. Pillet, laureu et sichel57 le disent cordonnier et originaire de Lenzen. Aucun de ces arbres ne nomme ses parents. Vérifier son nom, son domicile et son métier au mariage de Joachim en 1820, puis chercher s
+2 CONC a propre union avec Elisabeth Köhn dans les mariages de Lenzen et de Rheinsberg.
 1 SOUR @SP2@
 1 SOUR @SP7@
 1 SOUR @SP11@
 1 SOUR @SP12@
+1 SOUR @SPLZ1@
+1 SOUR @SPLZ2@
+1 SOUR @SPLJ2@
+1 SOUR @SPLJ3@
+1 SOUR @SPLZ3@
+1 SOUR @SPLZ6@
+1 SOUR @SPLZ8@
+1 SOUR @SPLZ9@
+1 SOUR @SPLZ10@
+1 SOUR @SPLR2@
+1 SOUR @SPLR3@
 0 @I65@ INDI
 1 NAME Elisabeth /KÖHN/
 2 GIVN Elisabeth
@@ -2731,13 +2797,19 @@
 1 SEX F
 1 FAMS @F32@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère présumée de Joachim selon Pillet. Chercher le mariage de 1820 à Sarrelouis. Deux arbres proposent Rheinsberg, dans le Brandebourg, comme lieu de naissance. Aucun acte vérifié. À Rheinsberg, la cote 18831 couvre les baptême
-2 CONC s de 1768 à 1786. Registre non consulté.
+1 NOTE Mère présumée de Joachim. Deux arbres proposent Rheinsberg sans dater sa naissance. Les originaux des registres 18829 et 18831 ont disparu. Les films de Leipzig couvrent les mariages de 1768 à 1795. Y chercher le couple Pieper et Kö
+2 CONC hn avant de retenir un baptême au nom de Köhn, Koehn ou Kohn. Aucun acte familial de Rheinsberg vérifié.
 1 SOUR @SP2@
 1 SOUR @SP7@
 1 SOUR @SP11@
 1 SOUR @SP13@
 1 SOUR @SP14@
+1 SOUR @SPLJ2@
+1 SOUR @SPLJ3@
+1 SOUR @SPLR1@
+1 SOUR @SPLR2@
+1 SOUR @SPLR3@
+1 SOUR @SPLR4@
 0 @I66@ INDI
 1 NAME Antoine /MICHEL/
 2 GIVN Antoine
@@ -50781,12 +50853,12 @@
 2 SOUR @SSAL21@
 1 OCCU Forgeron
 2 SOUR @SSAL29@
-2 SOUR @SSAL21@
 1 FAMC @F33@
 1 FAMS @F960087@
-1 NOTE Frère de Suzanne Michel. Il se marie à Thionville en 1810 et s’établit à Rosselange. Il a vingt-deux ans à la mort de ses parents.
+1 NOTE Le décès de Jacques Charles en 1890 nomme son père Jacques Michel. Frère de Suzanne Michel selon les arbres. Il se marie à Thionville en 1810 et s’établit à Rosselange. Il a vingt-deux ans à la mort de ses parents.
 1 SOUR @SSAL29@
 1 SOUR @SSAL21@
+1 SOUR @SPLG4@
 0 @I960321@ INDI
 1 NAME Jacques /MICHEL/
 2 GIVN Jacques
@@ -51354,14 +51426,26 @@
 2 DATE 19 JUN 1830
 2 PLAC Saarlouis, Sarre, Allemagne
 2 SOUR @SSAL28@
+2 SOUR @SPLG2@
+2 SOUR @SPLG3@
 1 DEAT
 2 DATE 1 FEB 1903
 2 PLAC Rosselange
 2 SOUR @SSAL28@
+2 SOUR @SPLG2@
+2 SOUR @SPLG3@
 1 FAMC @F16@
+2 STAT challenged
 1 FAMS @F960088@
-1 NOTE Sœur de Guillaume Pieper et tante d’Auguste. À dix-sept ans, elle épouse son cousin germain Jacques Charles Michel.
+1 NOTE Les actes de Rosselange la nomment épouse de Jacques Charles Michel en avril 1890 et mère survivante de Catherine Félicie en décembre. Les arbres la disent sœur de Guillaume, mariée le 8 avril 1848 à son cousin et morte le 1er fé
+2 CONC vrier 1903. Ces trois points restent à vérifier.
 1 SOUR @SSAL28@
+1 SOUR @SPLG2@
+1 SOUR @SPLG3@
+1 SOUR @SPLG4@
+1 SOUR @SPLG5@
+1 SOUR @SCGPM53@
+1 SOUR @SPLG6@
 0 @I960362@ INDI
 1 NAME Charlotte Louise Nicole /GOUSSIER/
 2 GIVN Charlotte Louise Nicole
@@ -51378,9 +51462,10 @@
 2 SOUR @SSAL31@
 2 SOUR @SSAL29@
 1 FAMS @F960087@
-1 NOTE Fille de Pierre Marie Goussier, officier au régiment de la Reine, selon Philippe Pillet.
+1 NOTE L’acte de décès de son fils la nomme Louise Charlotte Nicole Goussier. Son premier prénom est Charlotte chez Philippe Pillet, qui la dit fille de Pierre Marie Goussier, officier au régiment de la Reine.
 1 SOUR @SSAL31@
 1 SOUR @SSAL29@
+1 SOUR @SPLG4@
 0 @I960363@ INDI
 1 NAME Christophe /MICHEL/
 2 GIVN Christophe
@@ -51403,20 +51488,21 @@
 2 DATE 24 JUL 1821
 2 PLAC Rosselange
 2 SOUR @SSAL30@
-2 SOUR @SSAL28@
 1 DEAT
 2 DATE 13 APR 1890
 2 PLAC Rosselange
-2 SOUR @SSAL30@
-2 SOUR @SSAL28@
+2 SOUR @SPLG4@
+2 NOTE Mort à 20 h. Acte n° 9 du 15 avril 1890.
 1 OCCU Ouvrier aux forges
-2 SOUR @SSAL30@
-2 SOUR @SSAL28@
+2 SOUR @SPLG5@
 1 FAMC @F960087@
 1 FAMS @F960088@
-1 NOTE Neveu de Suzanne Michel. Il épouse à Sarrelouis sa cousine germaine Gertrude Pieper.
+1 NOTE Louis déclare la mort de son père le 15 avril 1890. Le décès a eu lieu le 13 à 20 h. Jacques Charles, époux de Gertrude Pieper, est fils de Jacques Michel et de Louise Charlotte Nicole Goussier. L’acte lui donne 69 ans, contre 6
+2 CONC 8 si la date de naissance proposée est exacte. Sans profession dans cet acte, il est dit ouvrier aux forges dans celui de sa fille.
 1 SOUR @SSAL30@
 1 SOUR @SSAL28@
+1 SOUR @SPLG4@
+1 SOUR @SPLG5@
 0 @I960365@ INDI
 1 NAME Félix /MICHEL/
 2 GIVN Félix
@@ -51478,16 +51564,16 @@
 2 DATE 2 AUG 1851
 2 PLAC Rosselange
 2 SOUR @SSAL35@
-2 SOUR @SSAL28@
 1 DEAT
 2 DATE 11 DEC 1890
 2 PLAC Rosselange
-2 SOUR @SSAL35@
-2 SOUR @SSAL28@
+2 SOUR @SPLG5@
+2 NOTE Morte à 18 h. Acte n° 35 du 12 décembre 1890.
 1 FAMC @F960088@
-1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 NOTE L’acte n° 35 la dit née à Rosselange, célibataire, fille de feu Jacques Charles Michel et de Gertrude Pieper, encore en vie. Son frère Louis Michel déclare le 12 décembre 1890 le décès de la veille à 18 h. Elle avait 39 ans.
 1 SOUR @SSAL35@
 1 SOUR @SSAL28@
+1 SOUR @SPLG5@
 0 @I960370@ INDI
 1 NAME Caroline Louise /MICHEL/
 2 GIVN Caroline Louise
@@ -60472,6 +60558,7 @@
 2 PLAC Thionville
 2 SOUR @SSAL29@
 2 SOUR @SSAL31@
+1 SOUR @SPLG4@
 1 SOUR @SSAL29@
 1 SOUR @SSAL31@
 0 @F960088@ FAM
@@ -60492,6 +60579,8 @@
 2 PLAC Saarlouis, Sarre, Allemagne
 2 SOUR @SSAL28@
 2 SOUR @SSAL30@
+1 SOUR @SPLG4@
+1 SOUR @SPLG5@
 1 SOUR @SSAL28@
 1 SOUR @SSAL30@
 0 @F960089@ FAM
@@ -61222,6 +61311,10 @@
 1 SOUR @SPMH46@
 1 SOUR @SP1@
 1 SOUR @SP2@
+1 SOUR @SPLG1@
+1 SOUR @SPLG2@
+1 SOUR @SPLJ3@
+1 SOUR @SPLJ4@
 1 SOUR @SPMH49@
 0 @F9@ FAM
 1 HUSB @I18@
@@ -61590,11 +61683,18 @@
 1 MARR
 2 DATE 19 JUL 1820
 2 PLAC Saarlouis, Sarre, Allemagne
-2 SOUR @SP2@
-1 SOUR @SP1@
-1 SOUR @SP2@
-1 SOUR @SP7@
-1 SOUR @SP11@
+2 SOUR @SPLJ1@
+2 SOUR @SPLJ2@
+2 SOUR @SP7@
+2 SOUR @SPLJ3@
+2 SOUR @SPLJ4@
+2 SOUR @SPLJ5@
+2 SOUR @SPLJ6@
+1 SOUR @SPLJ3@
+1 SOUR @SPLJ4@
+1 SOUR @SPLG1@
+1 SOUR @SPLG2@
+1 SOUR @SPLG3@
 0 @F17@ FAM
 1 HUSB @I34@
 1 WIFE @I35@
@@ -61982,9 +62082,10 @@
 1 HUSB @I64@
 1 WIFE @I65@
 1 CHIL @I32@
-1 SOUR @SP2@
+1 NOTE Parents proposés de Joachim Pieper. Aucun acte familial de Lenzen ou de Rheinsberg vérifié.
+1 SOUR @SPLJ2@
 1 SOUR @SP7@
-1 SOUR @SP11@
+1 SOUR @SPLJ3@
 1 SOUR @SP12@
 1 SOUR @SP13@
 1 SOUR @SP14@
@@ -80285,7 +80386,7 @@
 1 TITL Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 57 · Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, A–L et M–Z, cote F4
 1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=57
 0 @SCGPM54@ SOUR
-1 TITL Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 54 · Klaus Mayer et Thomas Webers, Saarwellingen vor 1905, tome 2, M–Z, cote F2
+1 TITL Cercle généalogique du Pays messin • Catalogue de la bibliothèque, p. 54 · Klaus Mayer et Thomas Webers, Saarwellingen vor 1905, tome 2, M–Z, cote F2 · Hans Peter Klauck, Sarrelouis, 1816–1850 et 1851–1902, cote F1
 1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=54
 0 @SSWM5@ SOUR
 1 TITL Vereinigung für die Heimatkunde im Landkreis Saarlouis • Confirmation de la présence du couple Mohr et Weis au volume 56, renseignement du 25 décembre 2026
@@ -81652,4 +81753,135 @@
 0 @SAWZ11@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, 14 juin 1832, décès n° 23 de Josef Brüderle, à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-114
+0 @SPLJ1@ SOUR
+1 TITL Geneanet • André Thomas, Johann Joachim Friderich Baltazar Pieper, naissance en janvier
+1 NOTE https://gw.geneanet.org/anthomas?lang=en&n=pieper&p=johann+joachim+friderich+baltazar
+0 @SPLJ2@ SOUR
+1 TITL Geneanet • Philippe Pillet, Joachim Fiedrich Balthazar Pieper, naissance en janvier et mention de Lensen
+1 NOTE https://gw.geneanet.org/pilou1964?lang=en&n=pieper&p=joachim+fiedrich+balthazar
+0 @SPLJ3@ SOUR
+1 TITL Geneanet • sichel57, Johachim Friedrich Balthazar Pieper, naissance en janvier à Lenzen
+1 NOTE https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=johachim+friedrich+balthazar
+0 @SPLJ4@ SOUR
+1 TITL Geneanet • nadine35135, Joachim Pieper, naissance en juin
+1 NOTE https://gw.geneanet.org/nadine35135?lang=en&n=pieper&p=joachim
+0 @SPLJ5@ SOUR
+1 TITL Geneanet • lionelp78, Joachim Pieper, naissance en juin, d’après nadine35135
+1 NOTE https://gw.geneanet.org/lionelp78?lang=en&n=pieper&p=joachim
+0 @SPLJ6@ SOUR
+1 TITL Geneanet • antongeorgrossi, Joachim Pieper, naissance en juin, d’après un index des arbres Geneanet
+1 NOTE https://gw.geneanet.org/antongeorgrossi?lang=en&n=pieper&p=joachim
+0 @SPLM1@ SOUR
+1 TITL Geneanet • André Thomas, Suzanne Michel, décès en février
+1 NOTE https://gw.geneanet.org/anthomas?lang=en&n=michel&p=suzanne
+0 @SPLM2@ SOUR
+1 TITL Geneanet • Philippe Pillet, Suzanne Michel, décès en janvier
+1 NOTE https://gw.geneanet.org/pilou1964?lang=en&n=michel&p=suzanne
+0 @SPLM3@ SOUR
+1 TITL Geneanet • laureu, Suzanne Michel dite Nanette, décès en février
+1 NOTE https://gw.geneanet.org/laureu?lang=en&n=michel&p=suzanne
+0 @SPLM4@ SOUR
+1 TITL Geneanet • sichel57, Suzanne Michel dite Nanette, décès en février
+1 NOTE https://gw.geneanet.org/sichel57?lang=fr&n=michel&p=suzanne+nanette
+0 @SPLM5@ SOUR
+1 TITL Geneanet • nadine35135, Suzanne dite Nanette Michel, décès en janvier
+1 NOTE https://gw.geneanet.org/nadine35135?lang=en&n=michel&p=suzanne+dite+nanette
+0 @SPLG1@ SOUR
+1 TITL Geneanet • nadine35135, Guillaume Pieper, frère de Gertrude
+1 NOTE https://gw.geneanet.org/nadine35135?lang=en&n=pieper&p=guillaume
+0 @SPLG2@ SOUR
+1 TITL Geneanet • nadine35135, Gertrude Pieper, épouse de Jacques Charles Michel
+1 NOTE https://gw.geneanet.org/nadine35135?lang=en&n=pieper&p=gertrude
+0 @SPLZ1@ SOUR
+1 TITL Geneanet • Philippe Pillet, Christian Pieper, cordonnier, origine proposée à Lenzen
+1 NOTE https://gw.geneanet.org/pilou1964?lang=en&n=pieper&p=christian
+0 @SPLZ2@ SOUR
+1 TITL Geneanet • laureu, Christian Pieper et Elisabeth Köhn
+1 NOTE https://gw.geneanet.org/laureu?lang=en&n=pieper&p=christian
+0 @SPLZ3@ SOUR
+1 TITL Archives ecclésiastiques de Berlin • Inventaire du 4 décembre 2025, p. 927, Lenzen, Sainte-Catherine, Gandow, doubles et limites de la table des baptêmes
+1 NOTE https://www.landeskirchenarchivberlin.de/fileadmin/sites/bk-ekboarchiv/Fotos___Dateien/KB-Datenbank.pdf#page=927
+0 @SPLZ4@ SOUR
+1 TITL Archives ecclésiastiques de Berlin • Inventaire du 4 décembre 2025, p. 928, Lenzen, confirmations 24156 et sépultures 24150
+1 NOTE https://www.landeskirchenarchivberlin.de/fileadmin/sites/bk-ekboarchiv/Fotos___Dateien/KB-Datenbank.pdf#page=928
+0 @SPLR1@ SOUR
+1 TITL Archives ecclésiastiques de Berlin • Inventaire du 4 décembre 2025, p. 1080, Rheinsberg, pertes et copies des registres 18829 et 18831
+1 NOTE https://www.landeskirchenarchivberlin.de/fileadmin/sites/bk-ekboarchiv/Fotos___Dateien/KB-Datenbank.pdf#page=1080
+0 @SPLZ5@ SOUR
+1 TITL Archion • Catalogue de Lenzen, 24139/1, baptêmes de 1763 à octobre 1793
+1 NOTE https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347376?cHash=e34522325d99c908b08fcbd08b4a
+2 CONC a46c
+0 @SPLZ6@ SOUR
+1 TITL Archion • Catalogue de Lenzen, 24138, registre général de 1767 à 1803
+1 NOTE https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347374?cHash=ecf8c2b9efe454e0bd767b038d53
+2 CONC 3017
+0 @SPLZ7@ SOUR
+1 TITL Archion • Catalogue de Lenzen, 24156, confirmations de 1805 à 1880
+1 NOTE https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347398?cHash=0c705138de14820b8417e9a3582d
+2 CONC ee29
+0 @SPLZ8@ SOUR
+1 TITL Archion • Catalogue de Lenzen, 24150, sépultures à partir de 1804
+1 NOTE https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347390?cHash=04902e074beb3a3f4097bb22d446
+2 CONC cacf
+0 @SPLZ9@ SOUR
+1 TITL Archion • Catalogue de Lenzen, 24137, registre général de 1601 à 1767
+1 NOTE https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347373?cHash=8a5f7072e315169121d2382a4be6
+2 CONC 65ed
+0 @SPLZ10@ SOUR
+1 TITL Georg Grüneberg • Westprignitz, inventaire des sources de Lenzen, bourgeois, incendies et métiers
+1 NOTE https://www.grueneberg-lenzen.de/deutsch/archiv/westprignitz.html
+0 @SPLZ11@ SOUR
+1 TITL Brandenburgisches Landeshauptarchiv • 8 Lenzen 219, redevances des artisans à la paroisse, 1829 et 1855–1856
+1 NOTE https://blha-recherche.brandenburg.de/de/#/details?selectedId=1164422
+0 @SPLZ12@ SOUR
+1 TITL Brandenburgisches Landeshauptarchiv • 78 IV Privilegien 650, corporation des cordonniers de Lenzen, 1713–1715
+1 NOTE https://blha-recherche.brandenburg.de/de/#/details?selectedId=551029
+0 @SPLR2@ SOUR
+1 TITL Staatsarchiv Leipzig • Fonds 21962, AS 0670-3, Rheinsberg, mariages de 1787 à 1795, inventaire
+1 NOTE https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=6bd0615c-1d1d-47df-95cd-0c2f224c3667
+0 @SPLR3@ SOUR
+1 TITL Staatsarchiv Leipzig • Fonds 21962, AS 1171-3, Rheinsberg, mariages de 1768 à 1786, inventaire
+1 NOTE https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=c51b35cf-7427-4990-ae5a-d152b161bdd4
+0 @SPLR4@ SOUR
+1 TITL Staatsarchiv Leipzig • Fonds 21962, AS 1171-2, Rheinsberg, baptêmes de 1768 à 1786, inventaire
+1 NOTE https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=33633373-90c7-4417-9241-03b866a51477
+0 @SPLR5@ SOUR
+1 TITL GEDBAS • Base 68365, relevé du double des décès de Rheinsberg, Pieper, 25 mars 1804, n° 12
+1 NOTE https://gedbas.genealogy.net/person/show/1463761316
+0 @SPLR6@ SOUR
+1 TITL GEDBAS • Base 68365, relevé du double des décès de Rheinsberg, Pieper, 15 mai 1808, n° 24, conjoint Redlich
+1 NOTE https://gedbas.genealogy.net/person/show/1463761323
+0 @SPLR7@ SOUR
+1 TITL GEDBAS • Base 68365, relevé du double des décès de Rheinsberg, Juliane Pieper, 10 mai 1826, n° 29
+1 NOTE https://gedbas.genealogy.net/person/show/1463761700
+0 @SPLS1@ SOUR
+1 TITL Archives diocésaines de Trèves • Saint-Louis de Sarrelouis, inventaire de mars 2026, p. 360, registres Kb et répertoires OFb
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=362
+0 @SPLS2@ SOUR
+1 TITL Vereinigung für die Heimatkunde im Landkreis Saarlouis • Hans Peter Klauck, Sarrelouis, 1816–1850, vol. 45, 2010, notice
+1 NOTE https://www.vfh-saarlouis.de/publikationen/die-einwohner-der-stadt-saarlouis-1816-1850/
+0 @SPLS3@ SOUR
+1 TITL Vereinigung für die Heimatkunde im Landkreis Saarlouis • Hans Peter Klauck, Sarrelouis, 1851–1902, vol. 50, 2012, notice
+1 NOTE https://www.vfh-saarlouis.de/publikationen/die-einwohner-der-stadt-saarlouis-1851-1902/
+0 @SPLS4@ SOUR
+1 TITL Archives de l’Église protestante en Rhénanie • Inventaire de Boppard, p. 508, Sarrelouis, mariages 316/3 et décès 316/4
+1 NOTE https://redstorage.ekir.de/f/e47cd5caed9448bbb39a/?dl=1#page=508
+0 @SPLS5@ SOUR
+1 TITL Archives de l’Église protestante en Rhénanie • Garnison de Sarrelouis, répertoire d’avril 2026, p. 14–15, registres I/23b, I/23c et I/23f
+1 NOTE https://archiv.ekir.de/wp-content/uploads/2023/04/9KB_Kirchenbuecher_Boppard_Garnisonskirchenbuecher_April2026.pdf#page=15
+0 @SPLG3@ SOUR
+1 TITL Geneanet • laureu, Gertrude Pieper et les dix enfants du couple Michel, avec deux pièces de 1890
+1 NOTE https://gw.geneanet.org/laureu?lang=fr&n=pieper&p=gertrude
+0 @SPLG4@ SOUR
+1 TITL Rosselange • Décès n° 9 du 15 avril 1890, Jacques Charles Michel, mort le 13 avril. Copie du registre publiée par laureu.
+1 NOTE https://gw.geneanet.org/public/img/media/deposits/44/11/53820934/normal.jpg?t=1699189551
+0 @SPLG5@ SOUR
+1 TITL Rosselange • Décès n° 35 du 12 décembre 1890, Catherine Félicie Michel, morte le 11 décembre. Copie du registre publiée par laureu.
+1 NOTE https://gw.geneanet.org/public/img/media/deposits/fe/5c/53820384/normal.jpg?t=1699188740
+0 @SCGPM53@ SOUR
+1 TITL Cercle généalogique du Pays messin • Catalogue, p. 53, Carole Pochon, Rosselange, les familles, 2006, cote E6
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=53
+0 @SPLG6@ SOUR
+1 TITL Cercle généalogique de Yutz Trois Frontières • Catalogue des livres de familles, Rosselange, 1655–1906
+1 NOTE https://cgy3f.fr/la-bibliotheque/livres-des-familles-57-a-a-z.html
 0 TRLR

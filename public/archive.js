@@ -42,7 +42,7 @@ const requests=[
  [3,'Sarreguemines','Mariage Pieper et Muller','Acte du 8 février 1901 et mentions de filiation.','archives.municipales@mairie-sarreguemines.fr','https://www.sarreguemines.fr/page/28-archives-municipales'],
  [4,'Sarrelouis · Allemagne','Naissance d’Auguste','Demande en allemand aux archives municipales pour le 10 mars 1866.','stadtarchiv@saarlouis.de',saar],
  [11,'Sarrelouis · Allemagne','Mariage de Joachim et Suzanne','Demander les annexes de l’acte du 19 juillet 1820 pour vérifier les origines de Joachim.','stadtarchiv@saarlouis.de',saar],
- [9,'Lenzen · Allemagne','Baptême de Joachim','Les dates du 6 janvier et du 6 juin 1793 sont à contrôler. Les images Archion nécessitent un abonnement. Le texte en allemand est destiné à un chercheur sur place, les archives ne font pas la recherche.','Cotes 24139/1 et 24138',S.P11.url],
+ [9,'Lenzen · Allemagne','Baptême de Joachim','Comparer les deux registres de Sainte-Catherine en janvier et juin 1793. La table des baptêmes est lacunaire. Les images Archion nécessitent un abonnement. Le texte en allemand est destiné à un chercheur sur place, les archives ne font pas la recherche.','Cotes 24139/1 et 24138',S.P11.url],
  [49,'Saint-Avold · Archives municipales','Qui est la mère de Pierre Muller ?','Comparer le mariage du 29 avril 1815 et le décès du 31 juillet 1860 au matricule du cloutier de Morsbach.','Archives municipales de Saint-Avold',S.SAVM1.url],
  [5,'Freyming-Merlebach','Henri Müller et Marie Dorr','Vérifier leurs décès en 1911 et 1920 et les professions inscrites.','03 87 29 69 60',civic],
  [6,'Riedseltz','Mariage Crouvoisier et Hubsch','Consulter l’acte n° 6 du 22 mai 1923 pour relever les témoins et vérifier les prénoms complets des époux.','État civil de Riedseltz','https://www.service-public.fr/particuliers/vosdroits/F1432'],
@@ -69,7 +69,9 @@ Sehr geehrte Damen und Herren,
 
 für meine Familienforschung suche ich die Heiratsurkunde von Johann Joachim Friedrich Balthasar Pieper und Suzanne Michel, vermutlich vom 19. Juli 1820 in Saarlouis.
 
-Sind auch die Heiratsbeilagen erhalten, insbesondere ein Geburts- oder Taufschein des Bräutigams? Ich möchte seinen Geburtsort, das genaue Geburtsdatum und die Namen seiner Eltern überprüfen. Als Geburtsort wird Lenzen an der Elbe vermutet.
+Der Name des Bräutigams könnte auch als Piper, die Vornamen als Joachim Friderich Baltazar eingetragen sein. Als Geburtsort wird Lenzen an der Elbe vermutet. Die Angaben zum Geburtsdatum weichen voneinander ab (6. Januar oder 6. Juni 1793).
+
+Sind die Heiratsbeilagen erhalten, insbesondere ein Geburts- oder Taufschein des Bräutigams oder die Einwilligung seiner Eltern? Ich suche die vollständigen Namen, Berufe und Wohnorte der Eltern sowie gegebenenfalls Hinweise auf ihren Tod. Auch die Namen der Trauzeugen wären hilfreich.
 
 Könnten Sie mir bitte die Signatur und die Bedingungen für eine digitale Kopie mitteilen? Bitte kontaktieren Sie mich vorab, falls Kosten entstehen.
 
