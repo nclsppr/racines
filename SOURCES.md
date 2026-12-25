@@ -820,7 +820,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KG13 | [Geneanet • Kurt Grathwohl, Mathilde Breyer à Wadgassen](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&p=mathilde) | 0 |
 | KG14 | [Geneanet • Kurt Grathwohl, Johann Breyer à Wadgassen en 1887](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&p=johann) | 0 |
 | KG15 | [Geneanet • Kurt Grathwohl, Johann Breyer à Wadgassen en 1888](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=breyer&oc=1&p=johann) | 0 |
-| KG16 | [Geneanet • Kurt Grathwohl, Katharina Bürtin, OFB Wadgassen II, n° 3962](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burtin&p=katharina) | 2 |
+| KG16 | [Geneanet • Kurt Grathwohl, Katharina Bürtin, OFB Wadgassen II, n° 3962](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burtin&p=katharina) | 3 |
 | KG17 | [Geneanet • Kurt Grathwohl, Joseph Bürtin, OFB Wadgassen I, n° 517](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burtin&p=joseph) | 5 |
 | KG18 | [Geneanet • Kurt Grathwohl, Barbara Haen](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&p=barbara) | 3 |
 | KG19 | [Geneanet • Kurt Grathwohl, Andreas Haen, OFB Wadgassen I, nos 1454 et 1630](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=haen&p=andreas) | 5 |
@@ -846,7 +846,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KG30 | [Geneanet • Kurt Grathwohl, Anna Margarethe Eberhard, Wehrden n° 1889 et Wadgassen II n° 3940](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=1&p=anna+margarethe) | 4 |
 | KG31 | [Geneanet • Kurt Grathwohl, Johann Peter Everhard, Völklingen I n° 319](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=everhard&p=johann+peter) | 3 |
 | KG32 | [Geneanet • Kurt Grathwohl, Anna Katharina Karrenbauer, Wadgassen I n° 858](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+katharina) | 3 |
-| KG33 | [Geneanet • Kurt Grathwohl, Anna Eva Burg, Wadgassen II n° 2451](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=anna+eva) | 4 |
+| KG33 | [Geneanet • Kurt Grathwohl, Anna Eva Burg, Wadgassen II n° 2451](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=anna+eva) | 5 |
 | KG34 | [Geneanet • Kurt Grathwohl, Paul Burg, Völklingen I n° 209](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&p=paul) | 5 |
 | KG35 | [Geneanet • Kurt Grathwohl, Anna Meyer, Wadgassen I n° 527](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=meyer&oc=3&p=anna) | 3 |
 | KG36 | [Geneanet • Kurt Grathwohl, Anna Fischer, Wadgassen II n° 2446](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=7&p=anna) | 1 |
@@ -2385,7 +2385,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SF3613 | [Geneanet • rzender, Caspar Lützenburger](https://gw.geneanet.org/rzender?lang=en&n=lutzenburger&p=caspar) | 3 |
 | SF3614 | [Geneanet • rzender, Anna Margaretha, épouse présumée de Caspar Lützenburger](https://gw.geneanet.org/rzender?lang=en&n=n&oc=10&p=anna+margaretha) | 2 |
 | SF3617 | [Geneanet • Kurt Grathwohl, Martha Altmeyer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=altmeyer&p=martha) | 3 |
-| SF3618 | [Geneanet • Kurt Grathwohl, Johannes Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=9&p=johannes) | 0 |
+| SF3618 | [Geneanet • Kurt Grathwohl, Johannes Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=9&p=johannes) | 2 |
 | SF3593 | [Geneanet • Kurt Grathwohl, Johann Georg Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=3&p=johann+georg) | 0 |
 | SF3620 | [Geneanet • rzender, Hanß Lützenburger](https://gw.geneanet.org/rzender?lang=en&n=lutzenburger&p=hansz) | 2 |
 | SF3621 | [Geneanet • rzender, Dorothea Schuh](https://gw.geneanet.org/rzender?lang=en&n=schuh&p=dorothea) | 2 |
@@ -2401,15 +2401,14 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SF3632 | [Geneanet • rzender, Greth, épouse d’Endres Sienen](https://gw.geneanet.org/rzender?lang=en&n=n&p=greth) | 1 |
 | SF3633 | [Geneanet • Kurt Grathwohl, Maria Katharina Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=maria+katharina) | 0 |
 | SF3634 | [Geneanet • Kurt Grathwohl, Anna Gertrud Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=anna+gertrud) | 0 |
-| SF3635 | [Geneanet • Kurt Grathwohl, Johann Georg Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=3&p=johann+georg) | 0 |
-| SF3636 | [Geneanet • Kurt Grathwohl, Margarethe Elisabeth Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=margarethe+elisabeth) | 0 |
+| SF3636 | [Geneanet • Kurt Grathwohl, Margarethe Elisabeth Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=margarethe+elisabeth) | 2 |
 | SF3637 | [Geneanet • Kurt Grathwohl, Johann Kaspar Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=johann+kaspar) | 0 |
 | SF3638 | [Geneanet • Kurt Grathwohl, Margarethe Elisabeth Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=1&p=margarethe+elisabeth) | 0 |
 | SF3639 | [Geneanet • Kurt Grathwohl, Johann Theobald Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=johann+theobald) | 0 |
-| SFK82 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 82, nos 684 à 687, les Eberhard, Truntzler et Köhler](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=82) | 0 |
+| SFK82 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 82, nos 684 à 687, les Eberhard, Truntzler et Köhler](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=82) | 2 |
 | SFK155 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 155, nos 1268 à 1270, les enfants de Franz et les Lützenburger](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=155) | 8 |
 | SFK156 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 156, nos 1271 à 1274, Philipp et les trois foyers de Valentin](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=156) | 3 |
-| SFK158 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 158, nos 1285 et 1286, les familles Eberhard et Karrenbauer](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=158) | 6 |
+| SFK158 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 158, nos 1285 et 1286, les familles Eberhard et Karrenbauer](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=158) | 7 |
 | SFL13 | [Rudolf Klein • Vorfahrenliste, p. 13, n° 270, le legs d’Engel, PP 22/2409, 97 verso](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=13) | 2 |
 | SFL14 | [Rudolf Klein • Vorfahrenliste, p. 14, nos 270 et 271, gage du 16 avril 1705, LA 22/5475, p. 325](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=14) | 4 |
 | SFL22 | [Rudolf Klein • Vorfahrenliste, p. 22, nos 540 et 541, les trois prénoms de l’épouse de Caspar](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=22) | 2 |
@@ -2436,18 +2435,18 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SFL38 | [Rudolf Klein • Vorfahrenliste, p. 38, nos 2432 et 2433, les enfants d’Endreß et d’Anna](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=38) | 5 |
 | SFL39 | [Rudolf Klein • Vorfahrenliste, p. 39, nos 2434 à 2443, les Rücken et les deux fils de Merten](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=39) | 7 |
 | SFL43 | [Rudolf Klein • Vorfahrenliste, p. 43, nos 4864 à 4867, Hans Kurtz dit Fischer et Hans Peden](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=43) | 5 |
-| SFB86 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 86, Augustin Eberhard](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=86) | 3 |
+| SFB86 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 86, Augustin et Johann Eberhard](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=86) | 3 |
 | SFB194 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 194, les trois épouses de Valentin](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=194) | 3 |
-| SFB235 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 235, les Kurtz de Völklingen, Maria Kurtz et Hartmann Gretz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) | 6 |
+| SFB235 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 235, les Kurtz de Völklingen, Maria Kurtz et Hartmann Gretz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) | 8 |
 | SFB270 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 270, Daniel et Elisabeth Lützenburger, Anna Katharina et Hans Georg Gretz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=270) | 4 |
-| SFB362 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 362, Katharina Rücken et Konrad Kurtz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=362) | 2 |
+| SFB362 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 362, Katharina Rücken, Konrad Kurtz et les Rupert d’Ensdorf](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=362) | 6 |
 | SFP122 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 122, Else Schneider](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=122) | 2 |
 | SFVOL | [Völklingen im Wandel • Die Geschichte der Stadt Völklingen, 1569–1572, les 57 paysans](https://www.voelklingen-im-wandel.de/voelklingen/die-geschichte-der-stadt-voelklingen/7/) | 2 |
 | SFSCH9 | [Généalogie Schlimm • Vorfahren von Annika, Sophia und Christian Schlimm, p. 9, les deux branches de Johann Sebastian Kurtz](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=9) | 24 |
 | SFFSDL | [FamilySearch • Daniel Lützenburger, LDKT-P8Q, fils de Claus et d’Else](https://ancestors.familysearch.org/en/LDKT-P8Q/daniel-l%C3%BCtzenburger-1615-1705) | 3 |
 | SFFSKK | [FamilySearch • Konrad Kurtz, LRFQ-Q6W, fils de Caspar et de Catherina Rücken](https://ancestors.familysearch.org/de/LRFQ-Q6W/konrad-kurtz-1610-1697) | 4 |
-| SFK157 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 157, n° 1280, les enfants de Johann Sebastian et Margarethe](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=157) | 2 |
-| SFK159 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 159, nos 1286 et 1287, mariages à Varsberg et à St. Johann](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=159) | 0 |
+| SFK157 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 157, n° 1280, les enfants de Johann Sebastian et Margarethe](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=157) | 3 |
+| SFK159 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 159, nos 1286 à 1291, les enfants du forgeron et le mariage de Varsberg](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=159) | 0 |
 | RZT32 | [Riedseltz • Mariages, Pierre Hubsch et Madelaine Frison, 30 brumaire an V, corrections de walter67 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/32) | 3 |
 | RZT159 | [Riedseltz • Mariages, Georges Klein et Marie Siegfrit, 16 janvier 1806 • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/159) | 4 |
 | RZT163 | [Riedseltz • Mariages, Jacques Kolb et Josepha Jung, 20 pluviôse an XI • Relevé cfechting1, Geneanet, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/110373/163) | 0 |
@@ -2662,6 +2661,378 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SAVM1 | [Ville de Saint-Avold • Archives municipales, registres paroissiaux et d’état civil sur microfiches, 1645–1900](https://www.saint-avold.fr/decouvrir/archives-municipales/) | 0 |
 | SAVM2 | [Geneanet • André Thomas, Pierre Muller, cloutier, fils de Nicolas et d’Elisabeth Muller, mariage avec Catherine Mathieu](https://gw.geneanet.org/anthomas?lang=fr&n=muller&oc=1&p=pierre) | 5 |
 | SAVM3 | [Geneanet • lionelp78, Pierre Muller, mariage du 29 avril 1815 et six enfants, d’après nadine35135](https://gw.geneanet.org/lionelp78?lang=fr&n=muller&oc=4&p=pierre) | 5 |
+| SF3667 | [Geneanet • Kurt Grathwohl, Konrad Köhler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kohler&oc=2&p=konrad) | 0 |
+| SF3669 | [Geneanet • Kurt Grathwohl, Johann Peter Kohler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kohler&oc=1&p=johann+peter) | 0 |
+| SF3671 | [Geneanet • Kurt Grathwohl, Johann Georg Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=johann+georg) | 0 |
+| SF3673 | [Geneanet • Kurt Grathwohl, Anna Eva Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=anna+eva) | 0 |
+| SF3674 | [Geneanet • Kurt Grathwohl, Johann Georg Köhler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kohler&p=johann+georg) | 0 |
+| SF3675 | [Geneanet • Kurt Grathwohl, Johannes Karrenbauer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&oc=1&p=johannes) | 0 |
+| SF3676 | [Geneanet • Kurt Grathwohl, Maria Katharina Karrenbauer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=maria+katharina) | 0 |
+| SF3677 | [Geneanet • Kurt Grathwohl, Anna Eva Karrenbauer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+eva) | 0 |
+| SF3678 | [Geneanet • Kurt Grathwohl, Anna Margarethe Karrenbauer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+margarethe) | 0 |
+| SF3679 | [Geneanet • Kurt Grathwohl, Johann Caspar Karrenbauer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=johann+caspar) | 0 |
+| SF3680 | [Geneanet • Kurt Grathwohl, Johann Sebastian Karrenbauer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=johann+sebastian) | 1 |
+| SF3681 | [Geneanet • Kurt Grathwohl, Kaspar Mühlmann](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=muhlmann&p=kaspar) | 0 |
+| SF3682 | [Geneanet • Kurt Grathwohl, Georg Bonnaire](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bonnaire&p=georg) | 0 |
+| SF3683 | [Geneanet • Kurt Grathwohl, Anna Catharina Knopp](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=knopp&p=anna+catharina) | 0 |
+| SF3684 | [Geneanet • Kurt Grathwohl, Margaretha Hellenbrech](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hellenbrech&p=margaretha) | 0 |
+| SF3685 | [Geneanet • Kurt Grathwohl, Anna Elisabetha Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=anna+elisabetha) | 0 |
+| SF3686 | [Geneanet • Kurt Grathwohl, Johannes Karrenbauer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&oc=4&p=johannes) | 0 |
+| SF3688 | [Geneanet • Kurt Grathwohl, Johannes Bruchhelker](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bruchhelker&p=johannes) | 0 |
+| SF3690 | [Geneanet • Kurt Grathwohl, Anna Catharina Scheller](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=scheller&p=anna+catharina) | 0 |
+| SF3692 | [Geneanet • Kurt Grathwohl, Anna Katharina Albert](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=albert&p=anna+katharina) | 0 |
+| SF3694 | [Geneanet • Kurt Grathwohl, Johannes Peter Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=johannes+peter) | 0 |
+| SF3695 | [Geneanet • Kurt Grathwohl, Johann Trempler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=trempler&p=johann) | 0 |
+| SF3696 | [Geneanet • Kurt Grathwohl, Katharina Untersteller](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=untersteller&oc=1&p=katharina) | 0 |
+| SF3700 | [Geneanet • Kurt Grathwohl, Anna Maria Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=anna+maria) | 0 |
+| SF3701 | [Geneanet • Kurt Grathwohl, Georg Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=2&p=georg) | 0 |
+| SF3702 | [Geneanet • Kurt Grathwohl, Marie Catherine Karrenbauer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=marie+catherine) | 0 |
+| SF3703 | [Geneanet • Kurt Grathwohl, Johann Georg Bruchhelker](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bruchhelker&p=johann+georg) | 0 |
+| SF3704 | [Geneanet • Kurt Grathwohl, Anne Marthe Brockheiser](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=brockheiser&p=anne+marthe) | 0 |
+| SF3705 | [Geneanet • Kurt Grathwohl, Madeleine Brockheiser](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=brockheiser&p=madeleine) | 0 |
+| SF3706 | [Geneanet • Kurt Grathwohl, Anne Brockheiser](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=brockheiser&p=anne) | 0 |
+| SF3707 | [Geneanet • Kurt Grathwohl, Gertrud Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=gertrud) | 0 |
+| SF3708 | [Geneanet • Kurt Grathwohl, Anna Katharina Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=1&p=anna+katharina) | 0 |
+| SF3709 | [Geneanet • Kurt Grathwohl, Johannes Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=johannes) | 0 |
+| SF3710 | [Geneanet • Kurt Grathwohl, Elisabeth Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=elisabeth) | 0 |
+| SF3711 | [Geneanet • Kurt Grathwohl, Johann Jacob Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=johann+jacob) | 3 |
+| SF3712 | [Geneanet • Kurt Grathwohl, Elisabeth Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=5&p=elisabeth) | 0 |
+| SF3713 | [Geneanet • Kurt Grathwohl, Joes Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=joes) | 4 |
+| SF3714 | [Geneanet • Kurt Grathwohl, Anna Maria Kircher](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kircher&p=anna+maria) | 1 |
+| SF3715 | [Geneanet • Kurt Grathwohl, Johann Peter Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=1&p=johann+peter) | 0 |
+| SF3716 | [Geneanet • Kurt Grathwohl, Johannes Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=5&p=johannes) | 0 |
+| SF3717 | [Geneanet • Kurt Grathwohl, Johannes Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=8&p=johannes) | 0 |
+| SF3718 | [Geneanet • Kurt Grathwohl, Anna Katharina Trunzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=trunzler&p=anna+katharina) | 0 |
+| SF3720 | [Geneanet • Kurt Grathwohl, Anna Gertrud Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=anna+gertrud) | 0 |
+| SF3722 | [Geneanet • Kurt Grathwohl, Johannes Peter Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=johannes+peter) | 0 |
+| SF3724 | [Geneanet • Kurt Grathwohl, Angela Scherer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=scherer&p=angela) | 1 |
+| SF3726 | [Geneanet • Kurt Grathwohl, Johannes Jacob Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=johannes+jacob) | 0 |
+| SF3727 | [Geneanet • Kurt Grathwohl, Johann Claudius Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=johann+claudius) | 0 |
+| SF3728 | [Geneanet • Kurt Grathwohl, Maria Margaretha Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=maria+margaretha) | 0 |
+| SF3729 | [Geneanet • Kurt Grathwohl, Margarethe Elisabeth Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=margarethe+elisabeth) | 0 |
+| SF3730 | [Geneanet • Kurt Grathwohl, Jean Nicolas Beyrend](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=jean+nicolas) | 0 |
+| SF3731 | [Geneanet • Kurt Grathwohl, Jakob Schuler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schuler&oc=2&p=jakob) | 0 |
+| SF3732 | [Geneanet • Kurt Grathwohl, Johannes Gadjeli](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gadjeli&oc=1&p=johannes) | 0 |
+| SF3733 | [Geneanet • Kurt Grathwohl, Joes Georgius Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=joes+georgius) | 0 |
+| SF3734 | [Geneanet • Kurt Grathwohl, Anna Maria Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=2&p=anna+maria) | 0 |
+| SF3736 | [Geneanet • Kurt Grathwohl, Maria Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=maria) | 0 |
+| SF3737 | [Geneanet • Kurt Grathwohl, Jean- Nicolas Beyrend](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&oc=1&p=jean+nicolas) | 0 |
+| SF3738 | [Geneanet • Kurt Grathwohl, Michel Beyrend](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=michel) | 0 |
+| SF3739 | [Geneanet • Kurt Grathwohl, Jean Beyrend](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=jean) | 0 |
+| SF3740 | [Geneanet • Kurt Grathwohl, Henri Beyrend](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=henri) | 0 |
+| SF3741 | [Geneanet • Kurt Grathwohl, Elisabeth Beyrend](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=elisabeth) | 0 |
+| SF3742 | [Geneanet • Kurt Grathwohl, Paul Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=paul) | 0 |
+| SF3743 | [Geneanet • Kurt Grathwohl, Johann Paul Klein](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klein&p=johann+paul) | 0 |
+| SF3744 | [Geneanet • Kurt Grathwohl, Katharina Neubecker](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=neubecker&oc=1&p=katharina) | 0 |
+| SF3745 | [Geneanet • Kurt Grathwohl, Eva Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=4&p=eva) | 0 |
+| SF3746 | [Geneanet • Kurt Grathwohl, Peter Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=17&p=peter) | 0 |
+| SF3747 | [Geneanet • Kurt Grathwohl, Johannes Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=7&p=johannes) | 0 |
+| SF3748 | [Geneanet • Kurt Grathwohl, Michael Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=5&p=michael) | 0 |
+| SF3749 | [Geneanet • Kurt Grathwohl, Peter Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=18&p=peter) | 0 |
+| SF3750 | [Geneanet • Kurt Grathwohl, Katharina Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=12&p=katharina) | 0 |
+| SF3751 | [Geneanet • Kurt Grathwohl, Maria Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=14&p=maria) | 0 |
+| SF3752 | [Geneanet • Kurt Grathwohl, Mathias Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=5&p=mathias) | 0 |
+| SF3753 | [Geneanet • Kurt Grathwohl, Johannes Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=8&p=johannes) | 0 |
+| SF3754 | [Geneanet • Kurt Grathwohl, Anna Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&p=anna) | 0 |
+| SF3759 | [Geneanet • Kurt Grathwohl, Johannes Wilhelm Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=johannes+wilhelm) | 0 |
+| SF3760 | [Geneanet • Kurt Grathwohl, Anna Schmidt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=3&p=anna) | 0 |
+| SF3761 | [Geneanet • Kurt Grathwohl, Anna Maria Tabellion](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=tabellion&oc=4&p=anna+maria) | 0 |
+| SF3762 | [Geneanet • Kurt Grathwohl, Maria Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=9&p=maria) | 0 |
+| SF3763 | [Geneanet • Kurt Grathwohl, Christopherus Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=christopherus) | 0 |
+| SF3765 | [Geneanet • Kurt Grathwohl, Konrad Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=konrad) | 0 |
+| SF3766 | [Geneanet • Kurt Grathwohl, Johannes Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=johannes) | 0 |
+| SF3767 | [Geneanet • Kurt Grathwohl, Margarethe Wirtz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wirtz&p=margarethe) | 0 |
+| SF3769 | [Geneanet • Kurt Grathwohl, Maria Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=4&p=maria) | 0 |
+| SF3770 | [Geneanet • Kurt Grathwohl, Johann Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=3&p=johann) | 0 |
+| SF3771 | [Geneanet • Kurt Grathwohl, Margarethe Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=2&p=margarethe) | 0 |
+| SF3773 | [Geneanet • Kurt Grathwohl, Susanna Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=susanna) | 0 |
+| SF3774 | [Geneanet • Kurt Grathwohl, Katherine Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=katherine) | 0 |
+| SF3775 | [Geneanet • Kurt Grathwohl, Matthias Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=2&p=matthias) | 0 |
+| SF3776 | [Geneanet • Kurt Grathwohl, Maria Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=2&p=maria) | 0 |
+| SF3777 | [Geneanet • Kurt Grathwohl, Christopher Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=christopher) | 0 |
+| SF3778 | [Geneanet • Kurt Grathwohl, Nikolaus Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=nikolaus) | 0 |
+| SF3779 | [Geneanet • Kurt Grathwohl, Anna Katharina Bonenberger](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bonenberger&oc=3&p=anna+katharina) | 0 |
+| SF3780 | [Geneanet • Kurt Grathwohl, Konrad Eberhard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=konrad) | 0 |
+| SF3781 | [Geneanet • Kurt Grathwohl, Martin Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=martin) | 0 |
+| SF3782 | [Geneanet • Kurt Grathwohl, Nikolaus Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=nikolaus) | 0 |
+| SF3786 | [Geneanet • Kurt Grathwohl, Anna Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=anna) | 0 |
+| SF3788 | [Geneanet • Kurt Grathwohl, Matthias Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=matthias) | 0 |
+| SF3790 | [Geneanet • Kurt Grathwohl, Michael Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=5&p=michael) | 0 |
+| SF3792 | [Geneanet • Kurt Grathwohl, Maria Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=maria) | 0 |
+| SF3793 | [Geneanet • Kurt Grathwohl, Johannes Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=johannes) | 0 |
+| SF3794 | [Geneanet • Kurt Grathwohl, Anna Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=anna) | 0 |
+| SF3795 | [Geneanet • Kurt Grathwohl, Michael Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=michael) | 0 |
+| SF3796 | [Geneanet • Kurt Grathwohl, Anna Marie Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=anna+marie) | 0 |
+| SF3797 | [Geneanet • Kurt Grathwohl, Andreas Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=andreas) | 0 |
+| SF3798 | [Geneanet • Kurt Grathwohl, Michael Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=2&p=michael) | 0 |
+| SF3799 | [Geneanet • Kurt Grathwohl, Margarethe Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=margarethe) | 0 |
+| SF3800 | [Geneanet • Kurt Grathwohl, Anne Marguerite Schwartz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schwartz&p=anne+marguerite) | 0 |
+| SF3801 | [Geneanet • Kurt Grathwohl, Adam Beyrant](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrant&p=adam) | 0 |
+| SF3802 | [Geneanet • Kurt Grathwohl, Margaretha Beyrend](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=margaretha) | 0 |
+| SF3803 | [Geneanet • Kurt Grathwohl, Anne Elisabeth Barthel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=barthel&p=anne+elisabeth) | 0 |
+| SF3804 | [Geneanet • Kurt Grathwohl, Nicolas Becker](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=becker&oc=1&p=nicolas) | 0 |
+| SF3805 | [Geneanet • Kurt Grathwohl, Maria Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=10&p=maria) | 0 |
+| SF3806 | [Geneanet • Kurt Grathwohl, Michael Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=michael) | 2 |
+| SF3807 | [Geneanet • Kurt Grathwohl, Agnes Klein](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klein&p=agnes) | 2 |
+| SF3809 | [Geneanet • Kurt Grathwohl, Jakob Görgen](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gorgen&oc=2&p=jakob) | 0 |
+| SF3811 | [Geneanet • Kurt Grathwohl, Michael Reichrath](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=reichrath&p=michael) | 0 |
+| SF3813 | [Geneanet • Kurt Grathwohl, Maria Roth](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=roth&oc=2&p=maria) | 0 |
+| SF3815 | [Geneanet • Kurt Grathwohl, Stephan Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&p=stephan) | 0 |
+| SF3817 | [Geneanet • Kurt Grathwohl, Michael Huppert](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=huppert&p=michael) | 0 |
+| SF3818 | [Geneanet • Kurt Grathwohl, Jacob Altmeyer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=altmeyer&oc=10&p=jacob) | 0 |
+| SF3819 | [Geneanet • Kurt Grathwohl, Anna Margaretha Kurtz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&oc=8&p=anna+margaretha) | 0 |
+| SF3821 | [Geneanet • Kurt Grathwohl, Marie Anne Buchleitner](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buchleitner&p=marie+anne) | 0 |
+| SF3822 | [Geneanet • Kurt Grathwohl, Georg Giron](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=giron&p=georg) | 0 |
+| SF3823 | [Geneanet • Kurt Grathwohl, Markus Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=markus) | 4 |
+| SF3824 | [Geneanet • Kurt Grathwohl, Maria Löw](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=low&oc=1&p=maria) | 4 |
+| SF3825 | [Geneanet • Kurt Grathwohl, Matthias Klein](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klein&oc=5&p=matthias) | 5 |
+| SF3826 | [Geneanet • Kurt Grathwohl, Eva ?](https://gw.geneanet.org/kurtgrathwohl?i=41587&lang=en) | 2 |
+| SF3827 | [Geneanet • Kurt Grathwohl, Catherine Giron](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=giron&p=catherine) | 0 |
+| SF3829 | [Geneanet • Kurt Grathwohl, Apolline Giron](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=giron&p=apolline) | 0 |
+| SF3830 | [Geneanet • Kurt Grathwohl, George Giron](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=giron&p=george) | 0 |
+| SF3831 | [Geneanet • Kurt Grathwohl, Johannes Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=johannes) | 0 |
+| SF3832 | [Geneanet • Kurt Grathwohl, Johann Giron](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=giron&p=johann) | 0 |
+| SF3833 | [Geneanet • Kurt Grathwohl, Jakob Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=jakob) | 0 |
+| SF3834 | [Geneanet • Kurt Grathwohl, Marie Anne Giron](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=giron&p=marie+anne) | 0 |
+| SF3835 | [Geneanet • Kurt Grathwohl, Pierre Giron](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=giron&p=pierre) | 0 |
+| SF3836 | [Geneanet • Kurt Grathwohl, Margarethe Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=5&p=margarethe) | 0 |
+| SF3837 | [Geneanet • Kurt Grathwohl, Joseph Giron](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=giron&p=joseph) | 0 |
+| SF3838 | [Geneanet • Kurt Grathwohl, Elisabeth Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=elisabeth) | 0 |
+| SF3839 | [Geneanet • Kurt Grathwohl, Jacques Giron](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=giron&p=jacques) | 0 |
+| SF3840 | [Geneanet • Kurt Grathwohl, Anna Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=anna) | 0 |
+| SF3841 | [Geneanet • Kurt Grathwohl, Margarethe Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=margarethe) | 0 |
+| SF3842 | [Geneanet • Kurt Grathwohl, Catherine Trempler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=trempler&p=catherine) | 0 |
+| SF3843 | [Geneanet • Kurt Grathwohl, Matthias Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=matthias) | 0 |
+| SF3844 | [Geneanet • Kurt Grathwohl, Margaretha Trempler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=trempler&p=margaretha) | 0 |
+| SF3845 | [Geneanet • Kurt Grathwohl, Joes Petrus Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=joes+petrus) | 0 |
+| SF3846 | [Geneanet • Kurt Grathwohl, Anna Catharina Trempler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=trempler&p=anna+catharina) | 0 |
+| SF3847 | [Geneanet • Kurt Grathwohl, Barbara Orth](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=orth&oc=2&p=barbara) | 0 |
+| SF3848 | [Geneanet • Kurt Grathwohl, Sophia Trempler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=trempler&p=sophia) | 0 |
+| SF3849 | [Geneanet • Kurt Grathwohl, Johann Renkes](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=renkes&oc=3&p=johann) | 0 |
+| SF3850 | [Geneanet • Kurt Grathwohl, Michael Trempler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=trempler&p=michael) | 0 |
+| SF3851 | [Geneanet • Kurt Grathwohl, Johann König](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=konig&p=johann) | 0 |
+| SF3852 | [Geneanet • Kurt Grathwohl, Maria Catharina Trempler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=trempler&p=maria+catharina) | 0 |
+| SF3853 | [Geneanet • Kurt Grathwohl, Michael Remark](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=remark&oc=2&p=michael) | 0 |
+| SF3854 | [Geneanet • Kurt Grathwohl, Anna Maria Trempler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=trempler&p=anna+maria) | 0 |
+| SF3855 | [Geneanet • Kurt Grathwohl, Philipp Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=philipp) | 2 |
+| SF3856 | [Geneanet • Kurt Grathwohl, Elisabeth Santer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=santer&p=elisabeth) | 3 |
+| SF3857 | [Geneanet • Kurt Grathwohl, Joes Georg Löw](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=low&p=joes+georg) | 3 |
+| SF3858 | [Geneanet • Kurt Grathwohl, Susanna Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&p=susanna) | 3 |
+| SF3859 | [Geneanet • Kurt Grathwohl, Wendel Klein](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klein&p=wendel) | 2 |
+| SF3860 | [Geneanet • Kurt Grathwohl, Anna Heymes](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=heymes&p=anna) | 2 |
+| SF3861 | [Geneanet • Kurt Grathwohl, Peter Löw (1)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=low&oc=1&p=peter) | 2 |
+| SF3862 | [Geneanet • Kurt Grathwohl, Thomas Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&p=thomas) | 4 |
+| SF3869 | [Geneanet • Kurt Grathwohl, Hans Kiefer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&p=hans) | 2 |
+| SF3870 | [Geneanet • Kurt Grathwohl, Margaretha Rupert](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupert&p=margaretha) | 2 |
+| SF3877 | [Geneanet • Kurt Grathwohl, Thiel Rupert](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupert&p=thiel) | 1 |
+| SF3878 | [Geneanet • Kurt Grathwohl, Susanna, épouse de Thiel Rupert](https://gw.geneanet.org/kurtgrathwohl?i=29558&lang=en) | 1 |
+| SF3881 | [Geneanet • Kurt Grathwohl, Rupert von Ensdorf](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=von+ensdorf&p=rupert) | 1 |
+| SF3882 | [Geneanet • Kurt Grathwohl, Katharina, épouse de Rupert](https://gw.geneanet.org/kurtgrathwohl?i=5373&lang=en) | 1 |
+| SF3901 | [Geneanet • Kurt Grathwohl, Peter Mang (6)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=peter) | 0 |
+| SF3902 | [Geneanet • Kurt Grathwohl, Nikolaus Mang (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=nikolaus) | 0 |
+| SF3903 | [Geneanet • Kurt Grathwohl, Katharina Kiefer (2)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=2&p=katharina) | 0 |
+| SF3904 | [Geneanet • Kurt Grathwohl, Elisabeth Abel (5)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=5&p=elisabeth) | 0 |
+| SF3905 | [Geneanet • Kurt Grathwohl, Peter Mang (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=peter) | 0 |
+| SF3906 | [Geneanet • Kurt Grathwohl, Anna Maria Mang (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=anna+maria) | 0 |
+| SF3907 | [Geneanet • Kurt Grathwohl, Georg Mang (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=georg) | 0 |
+| SF3908 | [Geneanet • Kurt Grathwohl, Peter Mang (5)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=5&p=peter) | 0 |
+| SF3909 | [Geneanet • Kurt Grathwohl, Katherina Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=katherina) | 0 |
+| SF3916 | [Geneanet • Kurt Grathwohl, Anna Hamm](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hamm&p=anna) | 0 |
+| SF3917 | [Geneanet • Kurt Grathwohl, Peter Mang (7)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=7&p=peter) | 0 |
+| SF3918 | [Geneanet • Kurt Grathwohl, Wilhelm Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=wilhelm) | 0 |
+| SF3919 | [Geneanet • Kurt Grathwohl, Paul Mang (3)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=paul) | 0 |
+| SF3920 | [Geneanet • Kurt Grathwohl, Franz Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=franz) | 0 |
+| SF3921 | [Geneanet • Kurt Grathwohl, Johann Mang (6)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=johann) | 0 |
+| SF3922 | [Geneanet • Kurt Grathwohl, Christoph Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=christoph) | 0 |
+| SF3923 | [Geneanet • Kurt Grathwohl, Anna Maria Mang (6)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=anna+maria) | 0 |
+| SF3924 | [Geneanet • Kurt Grathwohl, Katharina Mang (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=katharina) | 0 |
+| SF3925 | [Geneanet • Kurt Grathwohl, Nikolaus Mang (10)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=10&p=nikolaus) | 0 |
+| SF3926 | [Geneanet • Kurt Grathwohl, Adam Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=adam) | 0 |
+| SF3927 | [Geneanet • Kurt Grathwohl, Margarethe Wolf (2)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wolf&oc=2&p=margarethe) | 0 |
+| SF3928 | [Geneanet • Kurt Grathwohl, Jakob Mang (6)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=jakob) | 0 |
+| SF3929 | [Geneanet • Kurt Grathwohl, Johann Mang (3)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=johann) | 0 |
+| SF3930 | [Geneanet • Kurt Grathwohl, Nikolaus Mang (2)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=2&p=nikolaus) | 0 |
+| SF3931 | [Geneanet • Kurt Grathwohl, Maria Mang (5)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=5&p=maria) | 0 |
+| SF3932 | [Geneanet • Kurt Grathwohl, Margarethe Mang (10)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=10&p=margarethe) | 0 |
+| SF3933 | [Geneanet • Kurt Grathwohl, Johann Petrus Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=johann+petrus) | 0 |
+| SF3934 | [Geneanet • Kurt Grathwohl, Johannetta Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=johannetta) | 0 |
+| SF3935 | [Geneanet • Kurt Grathwohl, Angelika Mang (1)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=angelika) | 0 |
+| SF3936 | [Geneanet • Kurt Grathwohl, Johannes Mang (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=johannes) | 0 |
+| SF3937 | [Geneanet • Kurt Grathwohl, Anna Margarethe Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=anna+margarethe) | 3 |
+| SF3940 | [Geneanet • Kurt Grathwohl, Matthias Mang (3)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=matthias) | 3 |
+| SF3942 | [Geneanet • Kurt Grathwohl, Johann Abel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&p=johann) | 0 |
+| SF3943 | [Geneanet • Kurt Grathwohl, Anna Maria Mang (3)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=anna+maria) | 5 |
+| SF3944 | [Geneanet • Kurt Grathwohl, Johannes Mang (2)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=2&p=johannes) | 0 |
+| SF3945 | [Geneanet • Kurt Grathwohl, Maria Margarethe Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=maria+margarethe) | 0 |
+| SF3946 | [Geneanet • Kurt Grathwohl, Peter Mang (2)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=2&p=peter) | 0 |
+| SF3947 | [Geneanet • Kurt Grathwohl, Paul Mang (1)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=paul) | 0 |
+| SF3948 | [Geneanet • Kurt Grathwohl, Anna Katharina Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=anna+katharina) | 0 |
+| SF3949 | [Geneanet • Kurt Grathwohl, Johann Abel (1)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=1&p=johann) | 0 |
+| SF3950 | [Geneanet • Kurt Grathwohl, Peter Abel (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=4&p=peter) | 0 |
+| SF3951 | [Geneanet • Kurt Grathwohl, Anna Maria Abel (2)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=2&p=anna+maria) | 0 |
+| SF3952 | [Geneanet • Kurt Grathwohl, Margarethe Abel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&p=margarethe) | 0 |
+| SF3953 | [Geneanet • Kurt Grathwohl, Paul Abel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&p=paul) | 0 |
+| SF3954 | [Geneanet • Kurt Grathwohl, Georg Abel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&p=georg) | 0 |
+| SF3955 | [Geneanet • Kurt Grathwohl, Anna Katharina Abel (1)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=1&p=anna+katharina) | 0 |
+| SF3956 | [Geneanet • Kurt Grathwohl, Michael Abel (1)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=1&p=michael) | 0 |
+| SF3957 | [Geneanet • Kurt Grathwohl, Barbara Abel (2)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=2&p=barbara) | 0 |
+| SF3958 | [Geneanet • Kurt Grathwohl, Wendel Abel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&p=wendel) | 0 |
+| SF3959 | [Geneanet • Kurt Grathwohl, Josef Abel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&p=josef) | 0 |
+| SF3960 | [Geneanet • Kurt Grathwohl, Johannes Abel (1)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=1&p=johannes) | 0 |
+| SF3961 | [Geneanet • Kurt Grathwohl, Johanna Abel (1)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=1&p=johanna) | 0 |
+| SF3962 | [Geneanet • Kurt Grathwohl, Johannetta Burg (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burg&oc=4&p=johannetta) | 0 |
+| SF3963 | [Geneanet • Kurt Grathwohl, Anna Wirtz (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wirtz&oc=4&p=anna) | 0 |
+| SF3964 | [Geneanet • Kurt Grathwohl, Johann Truntzler (6)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=6&p=johann) | 3 |
+| SF3965 | [Geneanet • Kurt Grathwohl, Joes Peter Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=joes+peter) | 0 |
+| SF3966 | [Geneanet • Kurt Grathwohl, Maria Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=maria) | 0 |
+| SF3967 | [Geneanet • Kurt Grathwohl, Anna Margarete Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=anna+margarete) | 0 |
+| SF3968 | [Geneanet • Kurt Grathwohl, Katharina Truntzler (6)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=6&p=katharina) | 0 |
+| SF3969 | [Geneanet • Kurt Grathwohl, Elisabeth Truntzler (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=4&p=elisabeth) | 0 |
+| SF3970 | [Geneanet • Kurt Grathwohl, Anna Truntzler (6)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=6&p=anna) | 0 |
+| SF3971 | [Geneanet • Kurt Grathwohl, Johanna Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=johanna) | 0 |
+| SF3972 | [Geneanet • Kurt Grathwohl, Paul Truntzler (1)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=1&p=paul) | 0 |
+| SF3973 | [Geneanet • Kurt Grathwohl, Johann Truntzler (7)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=7&p=johann) | 3 |
+| SF3974 | [Geneanet • Kurt Grathwohl, Peter Eisvogel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eisvogel&p=peter) | 0 |
+| SF3975 | [Geneanet • Kurt Grathwohl, Anna Renckes (14)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=renckes&oc=14&p=anna) | 0 |
+| SF3976 | [Geneanet • Kurt Grathwohl, Angelika Renckes (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=renckes&oc=4&p=angelika) | 0 |
+| SF3977 | [Geneanet • Kurt Grathwohl, Lorenz Nalbach](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=nalbach&p=lorenz) | 0 |
+| SF3978 | [Geneanet • Kurt Grathwohl, Barbara Remark (1)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=remark&oc=1&p=barbara) | 0 |
+| SF3979 | [Geneanet • Kurt Grathwohl, Nikolaus Decker (11)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=decker&oc=11&p=nikolaus) | 0 |
+| SF3980 | [Geneanet • Kurt Grathwohl, Johann Mathieu (2)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mathieu&oc=2&p=johann) | 0 |
+| SF3981 | [Geneanet • Kurt Grathwohl, Anna Maria Zang (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=zang&oc=4&p=anna+maria) | 0 |
+| SF3982 | [Geneanet • Kurt Grathwohl, Katharina Boullier](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=boullier&p=katharina) | 0 |
+| SF3983 | [Geneanet • Kurt Grathwohl, Nikolaus Tabellion (5)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=tabellion&oc=5&p=nikolaus) | 0 |
+| SF3984 | [Geneanet • Kurt Grathwohl, Katharina Fischer (4)](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=4&p=katharina) | 0 |
+| SF3985 | [Geneanet • Kurt Grathwohl, Johann Fritz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&p=johann) | 0 |
+| SF3986 | [Geneanet • Kurt Grathwohl, Angelika Quirin](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=quirin&p=angelika) | 0 |
+| SF3987 | [Geneanet • Kurt Grathwohl, Karl Gottfried Kirchberg](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kirchberg&p=karl+gottfried) | 0 |
+| SFBE1 | [Geneanet • Richard Stracka, Marie Catherine Karrenbauer et les variantes Brockheiser](https://gw.geneanet.org/straric?lang=en&n=karrenbauer+brockheiser+brockhauser+brockhause&p=maria+katharina+marie+catherine) | 0 |
+| SFBE2 | [Geneanet • Richard Stracka, Hans Nickel Beyrent ou Jean Nicolas Beyrend](https://gw.geneanet.org/straric?lang=en&n=beyrent+beyrend+beyrendt&p=hans+nickel+johann+nicolaus+jean+nicolas) | 0 |
+| SFBE4 | [Geneanet • Henri Charles Dahlem, Madeleine Brockheiser et les quatre enfants Folmer](https://gw.geneanet.org/dahlem?lang=en&n=brockheiser&p=madeleine) | 0 |
+| SFBE5 | [Geneanet • schweikert, le tisserand Jean Folmer et ses deux mariages](https://gw.geneanet.org/schweikert?lang=en&n=folmer&oc=1&p=jean) | 0 |
+| SFBE6 | [Geneanet • schweikert, Marguerite Hubig, épouse de Jean Folmer](https://gw.geneanet.org/schweikert?lang=en&n=hubig&p=marguerite) | 0 |
+| SFJAM | [Geneanet • Édouard Jacobs, Maria Mang née en 1749 et les deux foyers de Johannes](https://gw.geneanet.org/ejacobs?lang=de&n=mang&oc=4&p=maria) | 3 |
+| SFJGE | [Geneanet • Édouard Jacobs, Georg Joes Petrus Eberhard, d’après Burg et Treinen](https://gw.geneanet.org/ejacobs?lang=en&n=eberhard&oc=2&p=georg) | 0 |
+| SFJEL | [Geneanet • Édouard Jacobs, Elisabeth Mang, mariage de 1797 avec Johann Eberhard](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=elisabeth) | 0 |
+| SFJAN | [Geneanet • Édouard Jacobs, Maria Mang, Andreas né en 1737 et ses frères et sœurs](https://gw.geneanet.org/ejacobs?lang=de&n=mang&oc=14&p=maria) | 0 |
+| SFGIR1 | [Geneanet • Richard Stracka, Marguerite Beyrend, Georges Giron et leurs huit enfants](https://gw.geneanet.org/straric?lang=en&n=beyrend+beyrendt&p=marguerite) | 0 |
+| SFGIR2 | [Geneanet • Richard Stracka, Georges Giron de Piblange](https://gw.geneanet.org/straric?lang=en&n=giron&p=georges) | 0 |
+| SFW1 | [Hermann Mang • Die Mang’s, Werbelns älteste Familie, photographie légendée de Peter Mang et Anna Hamm avec huit de leurs enfants](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) | 2 |
+| SFW2 | [Hermann Mang • Ahnentafel Peter Mang, de Philipp et Elisabeth à Peter de Werbeln, 1846](https://www.werbeln.de/app/download/32236114/Ahnentafel%2BPeter%2BMang.pdf) | 6 |
+| SFW3 | [Hermann Mang • Stammbaum Peter Mang, les dix enfants du couple de Werbeln](https://www.werbeln.de/app/download/32236111/Stammbaum%2BPeter%2BMang.pdf) | 0 |
+| SFW4 | [WikiTree • Markus Mang, renvoi à Burg et Treinen, tome II, n° 2441, p. 903 et 904](https://www.wikitree.com/wiki/Mang-235) | 2 |
+| SFW5 | [Geneanet • Hubert Betting, Elisabeth Santer et le mariage de 1631](https://gw.geneanet.org/hbetting?lang=en&n=santer&p=elisabeth) | 2 |
+| SFW6 | [Matricula • Tiroler Landesarchiv, Umhausen, paroisse Saint-Guy, films 793/5–9 à 795/1–5](https://data.matricula-online.eu/it/oesterreich/tirol/umhausen-dioezese-innsbruck/) | 1 |
+| SF3900 | [Geneanet • Kurt Grathwohl, Peter Mang et Elisabeth Abel, mariés en 1832](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=peter) | 0 |
+| SFR1 | [König • Notice 122816, Rupert von Enstorf, vente de 1503, LAS 22-2397, f. 25b et registre judiciaire de Lisdorf-Ensdorf, n° 416](https://www.koenig-inter.net/ahnenp/122816.htm) | 5 |
+| SFR2 | [Geneanet • rzender, Gerstlis, échevin et tonnelier](https://gw.geneanet.org/rzender?lang=en&n=von+ensdorf&p=gerstlis) | 2 |
+| SFR3 | [Geneanet • rzender, Bastgen Rupp, fils de Thiel](https://gw.geneanet.org/rzender?lang=en&n=rupp&p=bastgen) | 0 |
+| SFR4 | [Geneanet • rzender, Margaretha Rupert et Hans Kiefer](https://gw.geneanet.org/rzender?lang=en&n=rupert&p=margaretha) | 3 |
+| SFR5 | [Geneanet • rzender, Thiel Augustin Rupp ou Rupert](https://gw.geneanet.org/rzender?lang=en&n=rupp&p=thiel+augustin) | 3 |
+| SFR6 | [Geneanet • rzender, Susanna Catharina, nom à vérifier](https://gw.geneanet.org/rzender?lang=en&n=buhrer&oc=1&p=susanna+catharina) | 2 |
+| SFR7 | [Geneanet • rzender, Rupert et Catharina de Roden](https://gw.geneanet.org/rzender?lang=en&n=von+ensdorf&p=rupert) | 3 |
+| SFR8 | [Geneanet • rzender, Gerst, chronologie contradictoire](https://gw.geneanet.org/rzender?lang=en&n=von+ensdorf&p=gerst) | 1 |
+| SFR9 | [Geneanet • rzender, Hans Kiefer, époux de Margaretha Rupert](https://gw.geneanet.org/rzender?lang=en&n=kiefer&p=hans) | 1 |
+| SFR10 | [Geneanet • rzender, Catharina et l’hypothèse de Roden](https://gw.geneanet.org/rzender?lang=en&n=von+roden&oc=6&p=catharina) | 1 |
+| SFBE3 | [Geneal-Forum • Famille de Maria Catharina Karrenbauer, confrontation des relevés de St. Johann n° 1321, Forbach n° 2422 et du mariage de 1758, avril à juin 2026](https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?t=35320) | 0 |
+| SFG62 | [Généalogie Lorraine • N° 62, Gabrielle Bedins-Cleman, p. 265, nos 122 et 123, Adam Folmer et Madeleine Brockheiser](https://www.genealogie-lorraine.fr/file/revue/062%20Genealogie%20Lorraine%20index%C3%A9.pdf#page=55) | 0 |
+| SFK83 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 83, nos 688 à 690, les familles Eberhard, Mang et Deutsch](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=83) | 1 |
+| SFK161 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 161, nos 1302 à 1304, foyers Sonnhalter, Hubig et mariage de Varsberg](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=161) | 0 |
+| SFK162 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 162, nos 1310 et 1311, Johann Georg et ses deux épouses](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=162) | 0 |
+| SFDECK | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 76, Margaretha Catharina Decker et Johann Peter Karrenbauer](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=76) | 0 |
+| SFB283 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 283, les familles Mang de Hostenbach et de Schaffhausen](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283) | 6 |
+| SFP21 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 21, Johannes Bruchhelker](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=21) | 0 |
+| SFB26 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 26, le remariage de Maria Loew avec Joes Baur](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=26) | 1 |
+| SFB135 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 135, Gerstlis à Ensdorf](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=135) | 1 |
+| SFB168 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 168, Anna Heymes à Hostenbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=168) | 3 |
+| SFB200 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 200, Hans Kiefer et Margaretha Rupert](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=200) | 1 |
+| SFB202 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 202, Susanne, épouse de Joes Georg Loew, et Thomas Kiefer](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=202) | 3 |
+| SFB206 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 206, Agnes Klein et Michael Mang](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=206) | 2 |
+| SFB211 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 211, Wendel Klein et Anna Heymes](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=211) | 3 |
+| SFB257 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 257, Joes Georg Loew et Susanne Kiefer](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=257) | 3 |
+| SFB260 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 260, les deux mariages de Maria Loew](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=260) | 1 |
+| SFB262 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 262, Peter Loew à Hostenbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=262) | 2 |
+| SFB363 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 363, Rupert von Ensdorf et Katharina](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=363) | 2 |
+| SFB379 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 379, Elisabeth Santer et Philipp Mang à Umhausen](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=379) | 1 |
+| SFTY | [Tiroler Landesarchiv • Paroisse d’Umhausen, baptêmes 1595–1690, microfilm 0793-5](https://matriken.tirol.gv.at/portal/searchresult.php?searcharea=portal&category=6396&mc=781862) | 1 |
+| SFT68 | [Tiroler Landesarchiv • Umhausen, Taufbuch 1595–1690, MF 0793-5, vue 68, avril 1640, page de droite, cinquième entrée, Marcus Mang](https://matriken.tirol.gv.at/view/699369) | 3 |
+| SFT67 | [Tiroler Landesarchiv • Umhausen, Taufbuch 1595–1690, MF 0793-5, vue 67, baptêmes du printemps 1639](https://matriken.tirol.gv.at/view/699359) | 1 |
+| SFT205 | [Tiroler Landesarchiv • Umhausen, Traubuch 1596–1687, MF 0793-5, vue 205, Philipp Mang et Elisabeth Santer, avant le titre de 1632](https://matriken.tirol.gv.at/view/701312) | 3 |
+| SFT241 | [Tiroler Landesarchiv • Umhausen, Totenbuch 1595–1687, MF 0793-5, vue 241, page de droite, dernière ligne, 5 novembre 1654](https://matriken.tirol.gv.at/view/700376) | 1 |
+| SFT246 | [Tiroler Landesarchiv • Umhausen, Totenbuch 1595–1687, MF 0793-5, vue 246, 27 janvier et 1ᵉʳ février 1665, page de droite](https://matriken.tirol.gv.at/view/700311) | 1 |
+| SF4061 | [Geneanet • Kurt Grathwohl, Joseph Trunzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=trunzler&p=joseph) | 1 |
+| SF4064 | [Geneanet • Kurt Grathwohl, Margarethe Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=5&p=margarethe) | 1 |
+| SF4065 | [Geneanet • Kurt Grathwohl, Wilhhelm Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=wilhhelm) | 0 |
+| SF4066 | [Geneanet • Kurt Grathwohl, Elisabeth Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=3&p=elisabeth) | 1 |
+| SF4067 | [Geneanet • Kurt Grathwohl, Joseph Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=3&p=joseph) | 0 |
+| SF4068 | [Geneanet • Kurt Grathwohl, Josephine Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=josephine) | 1 |
+| SF4069 | [Geneanet • Kurt Grathwohl, Wendelin Eisvogel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eisvogel&p=wendelin) | 0 |
+| SF4070 | [Geneanet • Kurt Grathwohl, Paul Ahr](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=ahr&oc=1&p=paul) | 0 |
+| SF4071 | [Geneanet • Kurt Grathwohl, Matthias Ahr](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=ahr&p=matthias) | 0 |
+| SF4072 | [Geneanet • Kurt Grathwohl, Johann Fritz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&oc=6&p=johann) | 0 |
+| SF4073 | [Geneanet • Kurt Grathwohl, Paul Wolf](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wolf&p=paul) | 0 |
+| SF4074 | [Geneanet • Kurt Grathwohl, Elisabeth Tabellion](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=tabellion&oc=4&p=elisabeth) | 0 |
+| SF4082 | [Geneanet • Kurt Grathwohl, Sophia Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=sophia) | 1 |
+| SF4084 | [Geneanet • Kurt Grathwohl, Johann Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=2&p=johann) | 1 |
+| SF4087 | [Geneanet • Kurt Grathwohl, Karl Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=karl) | 1 |
+| SF4088 | [Geneanet • Kurt Grathwohl, Margarethe Mathilde Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=margarethe+mathilde) | 1 |
+| SF4089 | [Geneanet • Kurt Grathwohl, Elisabeth Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=6&p=elisabeth) | 1 |
+| SF4090 | [Geneanet • Kurt Grathwohl, Elisabeth Karoline Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=elisabeth+karoline) | 1 |
+| SF4091 | [Geneanet • Kurt Grathwohl, Nikolaus Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=10&p=nikolaus) | 1 |
+| SF4092 | [Geneanet • Kurt Grathwohl, Johann Mathieu](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mathieu&oc=11&p=johann) | 0 |
+| SF4093 | [Geneanet • Kurt Grathwohl, Joseph Mathieu](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mathieu&oc=2&p=joseph) | 0 |
+| SF4094 | [Geneanet • Kurt Grathwohl, Karl Friedrich Fischer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&p=karl+friedrich) | 0 |
+| SF4095 | [Geneanet • Kurt Grathwohl, Paul Fischer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=1&p=paul) | 0 |
+| SF4096 | [Geneanet • Kurt Grathwohl, Peter Fischer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=22&p=peter) | 0 |
+| SF4097 | [Geneanet • Kurt Grathwohl, Friedrich Fischer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=3&p=friedrich) | 0 |
+| SF4098 | [Geneanet • Kurt Grathwohl, Margarethe Fischer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=16&p=margarethe) | 0 |
+| SF4099 | [Geneanet • Kurt Grathwohl, Barbara Fischer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=16&p=barbara) | 0 |
+| SF4100 | [Geneanet • Kurt Grathwohl, Anna Fischer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=22&p=anna) | 0 |
+| SF4101 | [Geneanet • Kurt Grathwohl, Johann Fischer](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fischer&oc=28&p=johann) | 0 |
+| SF4102 | [Geneanet • Kurt Grathwohl, Paul Ahr](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=ahr&p=paul) | 0 |
+| SF4103 | [Geneanet • Kurt Grathwohl, Anna Danner](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=danner&oc=1&p=anna) | 0 |
+| SF4104 | [Geneanet • Kurt Grathwohl, Jakob Fritz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&p=jakob) | 0 |
+| SF4106 | [Geneanet • Kurt Grathwohl, Maria Eisvogel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eisvogel&oc=3&p=maria) | 0 |
+| SF4107 | [Geneanet • Kurt Grathwohl, Elisabeth Eisvogel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eisvogel&oc=3&p=elisabeth) | 0 |
+| SF4108 | [Geneanet • Kurt Grathwohl, Elisabeth Mang](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=elisabeth) | 0 |
+| SF4146 | [Geneanet • Kurt Grathwohl, Margarethe Burgard](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=burgard&oc=2&p=margarethe) | 0 |
+| SF4147 | [Geneanet • Kurt Grathwohl, Johann Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=12&p=johann) | 0 |
+| SF4148 | [Geneanet • Kurt Grathwohl, Jakob Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=2&p=jakob) | 0 |
+| SF4149 | [Geneanet • Kurt Grathwohl, Mathilde Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=mathilde) | 0 |
+| SF4150 | [Geneanet • Kurt Grathwohl, Angela Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=angela) | 0 |
+| SF4151 | [Geneanet • Kurt Grathwohl, Friedrich Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=friedrich) | 0 |
+| SF4152 | [Geneanet • Kurt Grathwohl, Peter Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=13&p=peter) | 0 |
+| SF4153 | [Geneanet • Kurt Grathwohl, Katharina Thiel](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiel&p=katharina) | 0 |
+| SF4154 | [Geneanet • Kurt Grathwohl, Nikolaus Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=11&p=nikolaus) | 0 |
+| SF4155 | [Geneanet • Kurt Grathwohl, Peter Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=10&p=peter) | 0 |
+| SF4156 | [Geneanet • Kurt Grathwohl, Anna Katharina Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=4&p=anna+katharina) | 0 |
+| SF4157 | [Geneanet • Kurt Grathwohl, Margarethe Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=8&p=margarethe) | 0 |
+| SF4158 | [Geneanet • Kurt Grathwohl, Anna Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=9&p=anna) | 0 |
+| SF4159 | [Geneanet • Kurt Grathwohl, Johann Thiery](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=1&p=johann) | 0 |
+| SF4160 | [Geneanet • Kurt Grathwohl, Johann Thiery](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=2&p=johann) | 0 |
+| SF4161 | [Geneanet • Kurt Grathwohl, August Thiery](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&p=august) | 0 |
+| SF4162 | [Geneanet • Kurt Grathwohl, Georg Thiry](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=georg) | 0 |
+| SF4163 | [Geneanet • Kurt Grathwohl, Mathilde Thiry](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=mathilde) | 0 |
+| SF4164 | [Geneanet • Kurt Grathwohl, Nikolaus Thiry](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=nikolaus) | 0 |
+| SF4165 | [Geneanet • Kurt Grathwohl, Michel Thiry](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=michel) | 0 |
+| SF4166 | [Geneanet • Kurt Grathwohl, Johann Baptist Thiry](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=johann+baptist) | 0 |
+| SF4167 | [Geneanet • Kurt Grathwohl, Margarethe Thiry](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=margarethe) | 0 |
+| SF4168 | [Geneanet • Kurt Grathwohl, Joseph Thiry](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=joseph) | 0 |
+| SF4169 | [Geneanet • Kurt Grathwohl, Battis Thiery](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&p=battis) | 0 |
+| SF4170 | [Geneanet • Kurt Grathwohl, Adam Thiry](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=adam) | 0 |
+| SF4171 | [Geneanet • Kurt Grathwohl, Elisabeth Thiery](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&p=elisabeth) | 0 |
+| SF4172 | [Geneanet • Kurt Grathwohl, Maria Thiery](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&p=maria) | 0 |
+| SF4173 | [Geneanet • Kurt Grathwohl, Katharina Thiery](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&p=katharina) | 0 |
+| SF4174 | [Geneanet • Kurt Grathwohl, Nikolaus Thiery](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=1&p=nikolaus) | 0 |
+| SF4175 | [Geneanet • Kurt Grathwohl, Anna Thiery](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=2&p=anna) | 0 |
+| SF4176 | [Geneanet • Kurt Grathwohl, Elisabeth Bogenschütz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bogenschutz&oc=1&p=elisabeth) | 0 |
+| SF4177 | [Geneanet • Kurt Grathwohl, Johann Truntzler](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=13&p=johann) | 0 |
+| SF4178 | [Geneanet • Kurt Grathwohl, Johannes Ahr](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=ahr&oc=14&p=johannes) | 0 |
+| SF4179 | [Geneanet • Kurt Grathwohl, Georg Fritz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&oc=3&p=georg) | 0 |
+| SF4180 | [Geneanet • Kurt Grathwohl, Anna Maria Fritz](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&oc=5&p=anna+maria) | 0 |
+| SF4181 | [Geneanet • Kurt Grathwohl, Johann Georg Schmidt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=1&p=johann+georg) | 0 |
+| SF4182 | [Geneanet • Kurt Grathwohl, Nikolaus Schmidt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmidt&oc=15&p=nikolaus) | 0 |
+| SF4183 | [Geneanet • Kurt Grathwohl, Johann Schmitt](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=28&p=johann) | 0 |
 
 ## Pistes annexes
 

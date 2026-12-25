@@ -940,7 +940,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 477 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 492 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -2594,9 +2594,9 @@ Sources · [SB1](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-beru
 
 ### Du champ à l’atelier de couture
 
-Anna Maria est la fille de Matthias Mang, tailleur d’habits de Schaffhausen, et d’Anna Eva Burg, née à Fürstenhausen. Le mariage est situé à Wadgassen en 1770. Le père et le grand-père de Matthias, Johannes et Michael, sont donnés comme cultivateurs. Le relevé remonte à Markus Mang, né en 1639, et Maria Löw, née vers 1645. En comptant Yvette, ce sont dix générations possibles.
+Anna Maria est la fille de Matthias Mang, tailleur d’habits de Schaffhausen, et d’Anna Eva Burg, née à Fürstenhausen. Le mariage est situé à Wadgassen en 1770. Le père et le grand-père de Matthias, Johannes et Michael, sont donnés comme cultivateurs. Les relevés remontent à Markus Mang et Maria Löw. Le baptême d’un Marcus en avril 1640 à Umhausen ouvre une piste au Tyrol.
 
-Sources · [TJ169](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=anna+maria) · [TJ338](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=matthias) · [TJ339](https://gw.geneanet.org/ejacobs?lang=fr&n=burg&p=anna+eva) · [TJ676](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=johannes) · [TJ677](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=4&p=anna) · [TJ1352](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=michael) · [TJ1353](https://gw.geneanet.org/ejacobs?lang=fr&n=klein&p=agnes)
+Sources · [TJ169](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=anna+maria) · [TJ338](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&oc=1&p=matthias) · [TJ339](https://gw.geneanet.org/ejacobs?lang=fr&n=burg&p=anna+eva) · [TJ676](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=johannes) · [TJ677](https://gw.geneanet.org/ejacobs?lang=fr&n=fischer&oc=4&p=anna) · [TJ1352](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=michael) · [TJ1353](https://gw.geneanet.org/ejacobs?lang=fr&n=klein&p=agnes) · [SFT68](https://matriken.tirol.gv.at/view/699369) · [SFB283](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283)
 
 ### Un tisserand de Beeden à Völklingen
 
@@ -3017,6 +3017,108 @@ Sources · [KG22](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=schmitt&oc=7&p
 À Bous, Georg Kirch épouse Gertrud Luxenburger en 1684. Deux Michael Kirch apparaissent à la même page de l’index. Celui qui se marie en 1704 avec Anna Margaretha Speicher est né en 1678, six ans seulement avant le mariage de Georg. L’autre, né vers 1614 et marié à Katharina, correspond au couple proposé par Édouard Jacobs. L’âge permet d’écarter le plus jeune. Le lien avec l’aîné reste à confirmer.
 
 Sources · [RSRB205](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=205) · [TJ2710](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=georg) · [TJ1355](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&p=catherine+elisabeth) · [RSR5420](https://gw.geneanet.org/ejacobs?lang=fr&n=kirch&oc=1&p=michael) · [RSR5421](https://gw.geneanet.org/ejacobs?lang=fr&n=n&oc=1&p=katharina)
+
+### Le baptême de Marcus dans le Tyrol
+
+Sur la page de droite du registre d’Umhausen, la cinquième inscription d’avril 1640 nomme Marcus, fils de Philipp Mang et d’Elisabeth Santer. Une tache empêche de lire le jour. Le 1ᵉʳ avril 1639 donné dans plusieurs arbres reste sans confirmation. Hermann Mang raconte que Markus a quitté le Tyrol pour Schaffhausen en 1664. Quatre ans plus tard, les relevés de Sarre signalent le mariage de Markus Mang avec Maria Löw. Il reste à établir que le mari de Maria est bien l’enfant d’Umhausen.
+
+Sources · [SFT68](https://matriken.tirol.gv.at/view/699369) · [SFT67](https://matriken.tirol.gv.at/view/699359) · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SFW2](https://www.werbeln.de/app/download/32236114/Ahnentafel%2BPeter%2BMang.pdf) · [SFB283](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283) · [SF3823](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=markus) · [SF3824](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=low&oc=1&p=maria) · [SFW4](https://www.wikitree.com/wiki/Mang-235)
+
+### Deux registres et trois noms
+
+À la fin des mariages de 1631, le prêtre d’Umhausen dit Philipp Mang veuf. Il inscrit Elisabeth sous la forme Santerin. Hans et Peter Mang sont témoins. Le jour semble être le 29 avril, tandis que des relevés donnent le 26. Dans le livre des morts, la ligne du 5 novembre 1654 clôt la page avec le nom de Philipp. Dix ans plus tard, deux décès se suivent de près. Abraham Schöpf meurt le 27 janvier 1665. Elisabeth Santer, sa veuve, meurt le 1ᵉʳ février.
+
+Sources · [SFT205](https://matriken.tirol.gv.at/view/701312) · [SFT241](https://matriken.tirol.gv.at/view/700376) · [SFT246](https://matriken.tirol.gv.at/view/700311) · [SF3855](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=philipp) · [SF3856](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=santer&p=elisabeth) · [SFW5](https://gw.geneanet.org/hbetting?lang=en&n=santer&p=elisabeth)
+
+### Huit florins à Völklingen
+
+En 1503, Rupert d’Ensdorf vend sa part d’un bien à Völklingen pour huit florins. À Lisdorf, on le retrouve chez les tonneliers et parmi les échevins. Dans une autre transaction, il échange sa part d’une maison et d’une cour à Ensdorf avec Thiell de Roden, présenté comme le frère de sa femme Katharina. La notice de König donne la cote du document de 1503. Ces récits nous parviennent par les relevés des généalogistes. La filiation proposée passe par Margaretha Rupert et les Kiefer de Werbeln, puis par Susanna Kiefer, la mère présumée de Maria Löw.
+
+Sources · [SFR1](https://www.koenig-inter.net/ahnenp/122816.htm) · [SFR7](https://gw.geneanet.org/rzender?lang=en&n=von+ensdorf&p=rupert) · [SFB363](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=363) · [SFB362](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=362) · [SF3870](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupert&p=margaretha) · [SFR4](https://gw.geneanet.org/rzender?lang=en&n=rupert&p=margaretha) · [SFB200](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=200) · [SFB202](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=202) · [SFB257](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=257) · [SF3858](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&p=susanna)
+
+### Le nom d’un échevin en 1519
+
+Gerstlis, Gertlis ou Gerslois. Derrière ces graphies, des généalogistes reconnaissent un échevin cité en 1519 dans le registre judiciaire de Lisdorf et d’Ensdorf. Ils proposent d’en faire le père de Rupert. L’index de Bous estime sa naissance vers 1470, une autre généalogie vers 1455. En remontant encore, on trouve un Gerst donné pour mort vers 1480 et inscrit dans une corporation en 1556. L’arbre s’arrête à Gerstlis en attendant de pouvoir distinguer ces hommes.
+
+Sources · [SFR1](https://www.koenig-inter.net/ahnenp/122816.htm) · [SFR2](https://gw.geneanet.org/rzender?lang=en&n=von+ensdorf&p=gerstlis) · [SFR7](https://gw.geneanet.org/rzender?lang=en&n=von+ensdorf&p=rupert) · [SFR8](https://gw.geneanet.org/rzender?lang=en&n=von+ensdorf&p=gerst) · [SFB135](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=135)
+
+### Dix personnes sur la photographie de Werbeln
+
+Hermann Mang a conservé les noms de chacun, jusqu’à leur place sur la photo. Au premier rang, Anna Hamm est assise entre ses jumeaux Christoph et Anna Maria, nés trois jours avant Noël 1881. À côté d’eux se trouvent Peter, le père, et Johann. Cinq fils sont debout. Le relevé de famille compte deux autres enfants. Adam meurt en avril 1892 avant ses quatre mois et Katharina en juillet, à cinq ans.
+
+Sources · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SFW3](https://www.werbeln.de/app/download/32236111/Stammbaum%2BPeter%2BMang.pdf) · [SF3901](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=peter) · [SF3916](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hamm&p=anna) · [SF3922](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=christoph) · [SF3923](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=anna+maria) · [SF3924](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=katharina) · [SF3926](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=adam)
+
+### Cinq portes dans la même rue
+
+Dans la Ludweilerstraße à Werbeln, on pouvait passer de chez Peter au n° 95 à chez son frère Christoph au 97. En redescendant la rue, on trouvait Wilhelm au 59, Anna dans l’ancienne auberge Robine au 47 et Nikolaus au 31. Hermann Mang situe Paul à Differten, Franz à Friedrichweiler et Johann à Merten. Huit enfants de la même famille, ceux que l’on voit autour de leurs parents sur le portrait.
+
+Sources · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SFW3](https://www.werbeln.de/app/download/32236111/Stammbaum%2BPeter%2BMang.pdf) · [SF3917](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=7&p=peter) · [SF3918](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=wilhelm) · [SF3919](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=paul) · [SF3920](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=franz) · [SF3921](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=johann) · [SF3922](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=christoph) · [SF3923](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=anna+maria) · [SF3925](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=10&p=nikolaus)
+
+### Deux chemins vers Peter Mang
+
+Le père de Peter porte le même nom que lui. Sa mère s’appelle Elisabeth Abel. Pourtant, en remontant par elle aussi, on retrouve les Mang. Sa grand-mère Anna Margarethe est la sœur d’Anna Maria Mang, l’épouse du maître d’école de la branche Breyer. Le schéma suit les deux lignées que proposent les relevés. La date de naissance de la mère attribuée à Andreas soulève une difficulté dans la branche paternelle.
+
+Sources · [SFW2](https://www.werbeln.de/app/download/32236114/Ahnentafel%2BPeter%2BMang.pdf) · [SF3806](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=michael) · [SF3807](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klein&p=agnes) · [SF3713](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=joes) · [SF3940](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=matthias) · [SF3937](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=anna+margarethe) · [SF3942](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&p=johann) · [SF3904](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=5&p=elisabeth) · [SF3759](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=johannes+wilhelm) · [SF3797](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=andreas) · [SF3902](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=nikolaus) · [SF3900](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=peter) · [SF3901](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=peter)
+
+### Trois fils du même prénom
+
+À Werbeln, le relevé de Peter Mang et d’Elisabeth Abel donne le prénom Peter à trois garçons nés en 1832, 1836 et 1846. Les mariages permettent de séparer les deux derniers. En 1866, celui de 1836 épouse Elisabeth Tabellion à Hostenbach. Les mères des époux seraient deux sœurs Abel. Six ans plus tard, celui de 1846 se marie à Ludweiler avec Anna Hamm. C’est lui qui figure sur le portrait de Werbeln. Le sort de l’aîné reste inconnu.
+
+Sources · [SF3900](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=peter) · [SF3904](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=5&p=elisabeth) · [SF3905](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=peter) · [SF3907](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=4&p=georg) · [SF3908](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=5&p=peter) · [SF3901](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=6&p=peter) · [SF3916](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hamm&p=anna) · [SF4074](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=tabellion&oc=4&p=elisabeth) · [SF3955](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=abel&oc=1&p=anna+katharina) · [SF3937](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=anna+margarethe) · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SFW2](https://www.werbeln.de/app/download/32236114/Ahnentafel%2BPeter%2BMang.pdf)
+
+### Deux frères Eberhard, deux mariées Mang
+
+À Völklingen, le 26 septembre 1797, Johannes Peter Eberhard épouse Anna Maria Mang. Son frère Johannes épouse Elisabeth Mang. Anna Maria a 43 ans et le relevé lui attribue déjà dix enfants avec Johann Peter Kiefer. Elisabeth a 17 ans. Les deux femmes descendraient des frères Johannes et Johannes Wilhelm Mang, l’une par son père, l’autre par son grand-père. À Hostenbach, le 6 août 1800, le petit Konrad, fils d’Elisabeth, meurt à onze mois. Trois jours après naît son cousin Georg, fils d’Anna Maria. Il meurt à son tour le 29 octobre.
+
+Sources · [SF3694](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=johannes+peter) · [SF3700](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=anna+maria) · [SF3709](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=johannes) · [SF3712](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=5&p=elisabeth) · [SFJEL](https://gw.geneanet.org/ejacobs?lang=fr&n=mang&p=elisabeth) · [SFJGE](https://gw.geneanet.org/ejacobs?lang=en&n=eberhard&oc=2&p=georg) · [SFK83](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=83) · [SFB86](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=86) · [SFB283](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283) · [SF3759](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=johannes+wilhelm) · [SF3713](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=joes) · [SF3742](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=paul) · [SF3806](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=michael) · [SF3780](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=konrad) · [SF3701](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&oc=2&p=georg)
+
+### Un seul grand-père pour les deux mariés
+
+Le 21 juillet 1817 à Wadgassen, Anna Kiefer épouse Nikolaus Mang. Le père de Nikolaus, Georg, serait né du premier mariage de Johannes Mang avec Anna Fischer. La mère d’Anna, Anna Maria, serait issue du second mariage de Johannes avec Anna Maria Kircher. Dans cette reconstitution, les époux sont petits-enfants du même cultivateur de Schaffhausen.
+
+Sources · [SF3754](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&p=anna) · [SF3778](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=nikolaus) · [SF3733](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=joes+georgius) · [SF3713](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=joes) · [SF3714](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kircher&p=anna+maria) · [SFJAM](https://gw.geneanet.org/ejacobs?lang=de&n=mang&oc=4&p=maria) · [SF3700](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=1&p=anna+maria) · [SF3767](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=wirtz&p=margarethe) · [SF3715](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kiefer&oc=1&p=johann+peter)
+
+### Le même jour, à sept ans d’intervalle
+
+Le 12 janvier 1819, Anna Margarete Truntzler épouse Paul Ahr à Wadgassen. Le 12 janvier 1826, sa sœur Elisabeth y épouse Johann Fritz. Les deux maris ont la même mère, Anna Danner. En avril 1799, elle a perdu son premier mari, Paul Ahr. Leur fils est né en octobre et a reçu le prénom du défunt. Anna a épousé Jakob Fritz en janvier 1800, puis donné naissance à Johann en mars 1802. Les deux sœurs sont les filles du maître d’école Johann Truntzler.
+
+Sources · [SF3964](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=6&p=johann) · [SF3943](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=anna+maria) · [SF3967](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=anna+margarete) · [SF3969](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=4&p=elisabeth) · [SF4070](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=ahr&oc=1&p=paul) · [SF4072](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&oc=6&p=johann) · [SF4102](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=ahr&p=paul) · [SF4103](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=danner&oc=1&p=anna) · [SF4104](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&p=jakob)
+
+### Dix-huit jours après la mort de Paul
+
+Joséphine Sabine, la mère de Guillaume Breyer, aurait eu quatre aînés et trois cadets. Le 1ᵉʳ décembre 1871, la petite Elisabeth Karoline meurt peu après son premier anniversaire. Son père Paul meurt le 12 février 1872. Dix-huit jours plus tard, le 1ᵉʳ mars, naît Nikolaus à Schaffhausen. Joséphine a alors quatre ans et demi. À l’autre bout de la fratrie, la naissance de Sophia précède d’un mois le mariage de Paul et Margaretha. Il faudra lire l’acte de Völklingen pour confirmer sa filiation.
+
+Sources · [KG9](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=paul) · [KG10](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=forster&p=margaretha+karolina) · [SF1](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=182) · [SF4082](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=sophia) · [SF4084](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=2&p=johann) · [SF4087](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=karl) · [SF4088](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=margarethe+mathilde) · [SF4089](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=6&p=elisabeth) · [SF4090](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=elisabeth+karoline) · [SF4091](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=10&p=nikolaus) · [DU4](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370)
+
+### Thiery à Wehrden, Thiry à Wadgassen
+
+Margarethe Mathilde, sœur aînée de Joséphine, épouse Johann Thiery en 1886. Leurs deux premiers enfants sont inscrits dans la généalogie à Wehrden sous le nom de Thiery. À partir de 1889, à Wadgassen, on rencontre aussi Thiry. Il y a seize entrées jusqu’en 1906. Ce nombre appelle une vérification. Battis, daté de 1898 sans jour ni mois, pourrait être un prénom familier de Johann Baptist, né trois ans plus tôt. Les deux entrées restent signalées.
+
+Sources · [SF4088](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=margarethe+mathilde) · [SF4159](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=1&p=johann) · [SF4160](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=2&p=johann) · [SF4161](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&p=august) · [SF4162](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=georg) · [SF4166](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiry&p=johann+baptist) · [SF4169](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&p=battis) · [SF4175](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=2&p=anna)
+
+### De la Vieille-Verrerie aux métiers à tisser
+
+Le 13 janvier 1778 à Forbach, Madeleine Brockheiser, de la Vieille-Verrerie, épouse Jean Adam Folmer. Deux dates circulent pour sa naissance en octobre 1746, le 14 et le 17. Jean Adam est tisserand. Leur fils Jean, né à Petite-Rosselle à la fin de 1778, exerce à son tour ce métier. Il y épouse Marguerite Hubig en 1799, puis Suzanne Bredinger en 1818. La mère de Madeleine est Anna Eva Karrenbauer, sœur d’Anna Katharina de la branche Truntzler.
+
+Sources · [SFG62](https://www.genealogie-lorraine.fr/file/revue/062%20Genealogie%20Lorraine%20index%C3%A9.pdf#page=55) · [SFBE4](https://gw.geneanet.org/dahlem?lang=en&n=brockheiser&p=madeleine) · [SFBE5](https://gw.geneanet.org/schweikert?lang=en&n=folmer&oc=1&p=jean) · [SFBE6](https://gw.geneanet.org/schweikert?lang=en&n=hubig&p=marguerite) · [SF3705](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=brockheiser&p=madeleine) · [SF3688](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bruchhelker&p=johannes) · [SF3677](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=anna+eva) · [SFK156](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=156) · [SFK159](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=159)
+
+### Quel père pour Marie Catherine ?
+
+À Forbach en 1758, la mariée de Jean Nicolas Beyrend est dite fille des défunts Bruchheiser et Anna Eva Kadebauer. Une naissance à Saint-Jean de Sarrebruck en 1736 donne le nom de sa mère à une Marie Catherine, avec un autre père possible. Les deux lectures du mariage et la piste de 1736 sont réunies ici sans attribuer un père à Marie Catherine. Deux générations plus tard, Marguerite Beyrend épouse à Petite-Rosselle Georges Giron, préposé à la surveillance de la frontière.
+
+Sources · [SFBE1](https://gw.geneanet.org/straric?lang=en&n=karrenbauer+brockheiser+brockhauser+brockhause&p=maria+katharina+marie+catherine) · [SFBE2](https://gw.geneanet.org/straric?lang=en&n=beyrent+beyrend+beyrendt&p=hans+nickel+johann+nicolaus+jean+nicolas) · [SFBE3](https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?t=35320) · [SF3702](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=marie+catherine) · [SF3730](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=jean+nicolas) · [SF3739](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=jean) · [SF3802](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=beyrend&p=margaretha) · [SF3822](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=giron&p=georg) · [SFGIR1](https://gw.geneanet.org/straric?lang=en&n=beyrend+beyrendt&p=marguerite) · [SFGIR2](https://gw.geneanet.org/straric?lang=en&n=giron&p=georges)
+
+### Deux Johann Georg et une seule date de décès
+
+Dans les foyers successifs de Valentin Karrenbauer, les relevés donnent un Johann Georg né en 1698 et un autre en 1713. Selon la source, Anna Elisabeth Klein aurait épousé le premier ou le second. Le mariage est situé en 1731 ou en 1738. Le décès du 25 juin 1786 apparaît pour les deux. Ni ce mariage ni ce décès ne sont attribués à l’un des demi-frères en attendant les actes.
+
+Sources · [SFK156](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=156) · [SFK157](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=157) · [SF3680](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&p=johann+sebastian) · [SF3623](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=karrenbauer&oc=1&p=johann+georg) · [SFP61](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=61)
+
+### Deux sœurs épousent un oncle et son neveu
+
+Anna Margarethe et Anna Katharina sont deux filles de la famille Everhard, aussi écrite Eberhard, à Völklingen. Le mari de la première, Johann Peter Truntzler, est fils de Johann Nikolaus. Le mari de la seconde, Johannes Truntzler, serait le frère cadet de Johann Nikolaus. En avril 1774, Anna Katharina donne naissance à Peter. Il n’a que quatre mois quand son père meurt à Wehrden. En 1776, sa mère se remarie avec Johann Georg Köhler.
+
+Sources · [TJ336](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&oc=1&p=joes+petrus) · [TJ337](https://gw.geneanet.org/ejacobs?lang=fr&n=everhard&p=anna+margarethe) · [TJ672](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=joes+nikolaus) · [TJ1344](https://gw.geneanet.org/ejacobs?lang=fr&n=truntzler&p=joes+samuel) · [SFK158](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=158) · [SFK82](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=82) · [SF3608](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=eberhard&p=anna+katharina) · [SF3618](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=9&p=johannes) · [SF3674](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kohler&p=johann+georg)
 
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 

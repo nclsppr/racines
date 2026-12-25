@@ -10,6 +10,9 @@ const document={
 };
 const script=['data','images','icons','main','pages','branches','archive','proches','familles'].map(k=>read(k+'.js')).join('\n');
 const check=`
+const portrait=werbelnPortrait();
+assert.deepEqual([...portrait.matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1])),[965310,965312,965317,965309,965311,965314,965308,965315,965307,965313]);
+assert.equal((mangPaths().match(/data-(?:relative|id)=/g)||[]).length,11);
 const markup=relativesIndex();
 assert(kinList.length>100);
 assert.equal((markup.match(/data-relative=/g)||[]).length,kinList.length);

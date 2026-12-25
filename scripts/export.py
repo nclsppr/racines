@@ -82,6 +82,7 @@ marriage_refs.update({10:['KG7','KG8','LB1'],21:['KG9','KG10','SF1'],43:['SF2','
  344:['SF7'],345:['SF9'],346:['SF12','SF13'],347:['KG28','KG29'],348:['HZ348','HZ696'],677:['TJ1354','TJ1355'],
  690:['SF10'],692:['SF15','SF16','KG26','KG27'],693:['SF20','SF14'],695:['KG27','KG28'],1382:['SF17','SF18'],1383:['SF28','SF19'],708:['VH10'],709:['VH12','VH13'],710:['VH11','BK1'],1355:['TJ1355','TJ2710'],
  2766:['SF28','SF32','SF37'],2689:['TJ5378','TJ5379'],5532:['SF29','SF33'],11065:['SF29','SF30'],22128:['SF29']})
+marriage_refs.update({1352:['SF3823','SF3824','SFB283'],2704:['SFT205','SF3855','SF3856'],2705:['SFB257','SFB202'],43290:['SFR1','SFB363','SFR7']})
 marriage_refs.update({337:['KG31','KG32','SFB193','SFK158','SFP60'],693:['SFL16','SFK155','SF20','SF14'],674:['SFB86','SF3600','SF3601'],675:['SFB194','SF3617','SFP62'],1382:['SF17','SFP79','SFL15'],2764:['SFB235','SFL24'],2765:['SFP79'],5530:['SFL32','SFP79','SFP122'],5548:['SFP79','SFP124','SF3620'],11057:['SFL39'],11061:['SFL39','SFSCH9'],22192:['SFL42','SFP80','SF3628'],44385:['SFL47','SFP126']})
 # Les dates des généalogies sarroises restent à vérifier dans les registres.
 for n,p in ppl.items():
@@ -424,6 +425,7 @@ for n in sorted(ppl):
         raw('2 PLAC Merlebach')
         cite(['R1','R2','R4'],2)
     if n==8:occupation('Plombier',['D'])
+    if n==2704:event('BAPM','APR 1640',p['baptismPlace'],['SFT68'])
     if n==10:
         event('BAPM','9 SEP 1897','Hamborn (Allemagne)',['DU4'])
         text_line(2,'NOTE','RBO 193, p. 403, n° 544. Wilhelm, fils de Christian Breyer et de Josephine Sabine Trunzler. Domicile des parents à Fahrn.')
@@ -869,7 +871,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     cite(refs.split())
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965449 and not birth) and not death)
     if i==967034:
         text_line(1,'NAME',g+' /GRIMM/')
         raw('2 TYPE birth')
@@ -892,6 +894,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if birth:event('BIRT',*birth,refs)
     if death:event('DEAT',*death,refs)
     if job:occupation(job,refs)
+    if i in parentes.baptisms_voelklingen:event('BAPM',parentes.baptisms_voelklingen[i],parentes.VO,refs)
+    if i==965098:event('BAPM','11 OCT 1742','Köllerbach (Sarre)',['SF3692'])
+    if i==965150:event('BAPM','24 FEB 1747',parentes.PU,['SFK161'])
+    if i==965293:event('BAPM','17 FEB 1684',parentes.WA,['SF3718'])
     if i in parentes.baptisms_thalexweiler:event('BAPM',parentes.baptisms_thalexweiler[i],'Thalexweiler (Sarre)',refs)
     if i in (902117,902119,902120):
         where,when,record={902117:('Verdun, Meuse, France','26 APR 1872','PMH33'),
@@ -1168,9 +1174,15 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if mum:raw(f'1 WIFE @I{mum}@')
     if f==967503:
         text_line(1,'NOTE','Le relevé donne les deux époux. Vérifier si Pierre est le veuf de Madeleine Frison avant de réunir les deux foyers.')
+    if f==964078:
+        raw('1 EVEN')
+        raw('2 TYPE Mariage religieux')
+        raw('2 DATE 13 JUL 1802')
+        text_line(2,'PLAC',place(parentes.VO))
+        cite(['SFK83'],2)
     if f==964040:event('MARB','20 JAN 1925','Metz',['CPR15'])
     extra_children(f)
-    if when or f in (960081,960082,960083,964025):event('MARR',when,where,ref.split())
+    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079):event('MARR',when,where,ref.split())
     cite(ref.split())
 raw('0 @F940036@ FAM')
 raw('1 HUSB @I940036@')
