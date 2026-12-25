@@ -4362,6 +4362,9 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | FK76 | [AD Moselle • Merten, sépultures de 1721, à droite, sans Hubricht Reinert · 9 NUM /464ED/GG1, vue 2](https://www.archives57.com/ark:/23948/1265495.1825831/dao/0/2) | 2 |
 | FK116 | [AD Moselle • Falck, baptême du 5 juillet 1750, parrain Jean Nicolas, fils mineur du forgeron François Sackstetter, à gauche · 9 NUM /208ED/GG2, vue 73](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/73) | 0 |
 | FK117 | [AD Moselle • Falck, page de titre du registre, baptêmes de 1665 à 1698 recopiés par le curé Jean Bouse · 9 NUM /208ED/GG1, vue 1](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/1) | 0 |
+| FK118 | [Matricula • Gerzen, table des baptêmes de 1632 à 1669, lettre S, sans Sackstetter · Gerzen020, vue 54](https://data.matricula-online.eu/de/deutschland/regensburg/gerzen/Gerzen020/?pg=54) | 1 |
+| FK119 | [Matricula • Gangkofen, table des baptêmes de 1635 à 1682 par couples de parents, lettre S, sans Sackstetter · Gangkofen026, vue 27](https://data.matricula-online.eu/de/deutschland/regensburg/gangkofen/Gangkofen026/?pg=27) | 1 |
+| FK120 | [Matricula • Hölsbrunn, histoire de la paroisse et liste de ses hameaux, dont Sackstetten](https://data.matricula-online.eu/de/deutschland/regensburg/hoelsbrunn/) | 1 |
 
 ## Pistes annexes
 

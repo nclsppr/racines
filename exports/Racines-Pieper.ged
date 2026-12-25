@@ -24516,10 +24516,14 @@
 1 SEX M
 1 FAMS @F3084@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Père de Benoît et de Jacob. Leurs mariages de 1676 et 1678 le situent en Bavière, dans une paroisse dont le nom se lit peut-être Bampshing.
+1 NOTE Père de Benoît et de Jacob. Leurs mariages de 1676 et 1678 le situent en Bavière. Le nom de sa paroisse se lit mal, Bansching ou Bamphing. Son nom de famille vient peut-être de Sackstetten, un hameau de Basse-Bavière près de Gangko
+2 CONC fen. Pourtant, aucun Sackstetter n’apparaît dans les tables de baptêmes des deux paroisses voisines, Gerzen et Gangkofen, entre 1635 et 1669.
 1 SOUR @SFK28@
 1 SOUR @SFK29@
 1 SOUR @SFKG28@
+1 SOUR @SFK118@
+1 SOUR @SFK119@
+1 SOUR @SFK120@
 0 @I6169@ INDI
 1 NAME Marie
 2 GIVN Marie
@@ -73276,6 +73280,9 @@
 1 SOUR @SFK28@
 1 SOUR @SFK29@
 1 SOUR @SFKG28@
+1 SOUR @SFK118@
+1 SOUR @SFK119@
+1 SOUR @SFK120@
 0 @F3099@ FAM
 1 HUSB @I6198@
 1 WIFE @I6199@
@@ -87694,4 +87701,13 @@
 0 @SFK117@ SOUR
 1 TITL AD Moselle • Falck, page de titre du registre, baptêmes de 1665 à 1698 recopiés par le curé Jean Bouse · 9 NUM /208ED/GG1, vue 1
 1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/1
+0 @SFK118@ SOUR
+1 TITL Matricula • Gerzen, table des baptêmes de 1632 à 1669, lettre S, sans Sackstetter · Gerzen020, vue 54
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/gerzen/Gerzen020/?pg=54
+0 @SFK119@ SOUR
+1 TITL Matricula • Gangkofen, table des baptêmes de 1635 à 1682 par couples de parents, lettre S, sans Sackstetter · Gangkofen026, vue 27
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/gangkofen/Gangkofen026/?pg=27
+0 @SFK120@ SOUR
+1 TITL Matricula • Hölsbrunn, histoire de la paroisse et liste de ses hameaux, dont Sackstetten
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/hoelsbrunn/
 0 TRLR
