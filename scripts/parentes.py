@@ -1264,6 +1264,41 @@ for i,prenom in enumerate(('Timothé','Kenjy','Candice','Wendy'),965695):
     people.append((i,None,False,prenom,'','U',None,None,'','EML9','Le faire-part nomme les quatre arrière-petits-enfants d’Eugène sans préciser leurs noms de famille ni leurs parents.'))
     relations.append((965680,i,'Arrière-petits-enfants','Arrière-grand-père','EML9'))
 
+
+# Autour du restaurateur de Saint-Avold et de Julie Kupper.
+people.extend([
+ (965699,930005,True,'Jacques Albert','ALBRECHT','M',('23 JUL 1942','Saint-Avold'),('30 JUL 2019','Saint-Malo (Ille-et-Vilaine)'),'Adjudant-chef des sapeurs-pompiers professionnels','YKM33 YKM34 YKM35 YKM36 YKM37 YKM38 YKM32','Ses collègues saluent plus de quarante ans de service à Saint-Avold. Les prénoms de Luciana et de leurs deux fils dans le faire-part concordent avec la généalogie de Jean-Jacques. L’acte n° 785 de Saint-Malo permettrait de contrôler sa filiation.'),
+ (965700,None,False,'Luciana','DELLA PIETRA','F',None,None,'','YKM33 YKM34 YKM35 YKM36','Le faire-part nomme Luciana Albrecht, épouse de Jacques. Le nom de naissance vient de l’arbre de Jean-Jacques.'),
+ (965701,964234,False,'Jean-Jacques','ALBRECHT','M',None,None,'','YKM34 YKM35 YKM36 YKM33','L’avis de 2019 le nomme avec Fabrice. Son arbre décrit les métiers de son grand-père Jacques et ses deux mariages.'),
+ (965702,964234,False,'Fabrice Albino Norbert','ALBRECHT','M',None,None,'','YKM35 YKM34 YKM36 YKM33','Les trois prénoms sont ceux de la fiche de son frère. Le faire-part de 2019 ne donne que Fabrice.'),
+ (965703,None,False,'Sandrine Marie-Noëlle','RAPP','F',None,None,'','YKM34 YKM36 YKM44','Le faire-part nomme Sandrine. Les autres prénoms et son nom de famille figurent dans l’arbre de Jean-Jacques.'),
+ (965704,None,False,'Claire','','F',None,None,'','YKM34 YKM35 YKM36','Le faire-part cite les fils Jean-Jacques et Fabrice, puis leurs épouses Sandrine et Claire. Le lien avec Fabrice est déduit de cet ordre et du nom de la femme de Jean-Jacques.'),
+ (965705,964235,True,'Rafael Henri Jacques','ALBRECHT','M',None,None,'','YKM34 YKM36 YKM44','Petit-enfant de Jacques dans le faire-part. L’arbre de Jean-Jacques permet de le situer parmi ses enfants.'),
+ (965706,964235,True,'Faustine Marie-Pia Luciana','ALBRECHT','F',None,None,'','YKM34 YKM36 YKM44','Petite-fille de Jacques dans le faire-part. Jean-Jacques la mentionne parmi ses enfants.'),
+ (965710,None,False,'Jacques','ALBRECHT','M',('10 MAR 1844','Guerting'),('26 OCT 1917','Guerting'),'Cultivateur, journalier puis employé ferroviaire selon Édouard Jacobs','YKM39 YKM31 YKM41 YKM42','Père probable du restaurateur de Saint-Avold. Les annonces de novembre 1937 désignent Marie Anne Thiel comme veuve de Jacques Albrecht.'),
+ (965711,964237,True,'Marie Anne','THIEL','F',('19 DEC 1863','Varsberg'),('NOV 1937','Moselle'),'Journalière selon Édouard Jacobs','YKM41 YKM42 YKM43 YKM31 YKM39','Les deux journaux donnent les prénoms Marie-Anne et Anne-Marie. La chronique en allemand la présente comme la mère de l’aubergiste Albrecht de Saint-Avold. Le jour exact de sa mort à l’hospice Sainte-Élisabeth reste incertain.'),
+ (965712,964238,True,'Auguste','ALBRECHT','M',('8 JUL 1887','Varsberg'),('28 APR 1898','Guerting'),'','YKM39 YKM40 YKM31','Né avant le mariage de Marie Anne Thiel. Le nom donné par les deux généalogistes ne suffit pas à lui attribuer le père de Jacques.'),
+ (965713,None,False,'Mathieu','THIEL','M',None,None,'','YKM43','Père proposé pour Marie Anne Thiel, née à Varsberg en décembre 1863.'),
+ (965714,None,False,'Marie Thérèse','RIHM','F',None,None,'','YKM43','Mère proposée pour Marie Anne Thiel par Édouard Jacobs.'),
+ (965715,None,False,'Sophie','BECKER','F',None,None,'','YKM31','Une première union du restaurateur de Saint-Avold est donnée à Cologne le 28 juin 1922. Le registre reste à retrouver.'),
+ (965716,None,False,'Catherine','BAUER','F',None,None,'','YKM39','D’après Édouard Jacobs, elle aurait épousé Jacques Albrecht à Guerting en 1871, avant le mariage de celui-ci avec Marie Anne Thiel.')
+])
+for i,prenom in enumerate(('Pierre-Malo','Chloé','Pol-Louis'),965707):
+    people.append((i,None,False,prenom,'','U',None,None,'','YKM36','Le faire-part nomme les cinq petits-enfants de Jacques sans préciser leurs parents.'))
+    relations.append((965699,i,'Petits-enfants','Grand-père','YKM36'))
+relations.extend([
+ (965702,965704,'Épouse possible','Époux possible','YKM34 YKM36'),
+ (965710,965716,'Première épouse possible','Époux possible','YKM39'),
+ (930020,965715,'Première épouse possible','Époux possible','YKM31')
+])
+unions.extend([
+ (964234,965699,965700,None,None,'YKM36 YKM34 YKM35'),
+ (964235,965701,965703,None,None,'YKM34 YKM36'),
+ (964236,965710,965711,'30 JUL 1894','Varsberg','YKM39 YKM43 YKM31 YKM41 YKM42'),
+ (964237,965713,965714,None,None,'YKM43'),
+ (964238,None,965711,None,None,'YKM40 YKM43')
+])
+
 import siewiller
 people.extend(siewiller.people)
 unions.extend(siewiller.unions)
@@ -1304,7 +1339,7 @@ people.extend([
  (965601,None,False,'Anne-Marie','KAUFMANN','F',None,None,'','YKM13','Épouse de Robert Wucher au moment de son décès. La mère de ses enfants n’est pas précisée.'),
  (965602,964199,False,'Cindy','','U',None,None,'','YKM13','Le faire-part de mars 2026 cite Cindy parmi les enfants de Robert. Le nom de naissance et la mère ne sont pas précisés.'),
  (965603,964199,False,'Philippe','','U',None,None,'','YKM13','Le faire-part de mars 2026 cite Philippe parmi les enfants de Robert. Le nom de naissance et la mère ne sont pas précisés.'),
- (965604,964199,True,'Alain Robert','WUCHER','M',('14 FEB 1957','Freyming-Merlebach'),('17 JAN 2007','Nancy'),'','YKM13 YKM14','En 2026, la famille de Robert cite un fils prénommé Alain décédé en 2007. L’identification avec Alain Robert, mort à Nancy à 49 ans, reste à contrôler dans l’acte n° 114.'),
+ (965604,964199,True,'Alain Robert','WUCHER','M',('14 FEB 1957','Freyming-Merlebach'),('17 JAN 2007','Nancy'),'','YKM13 YKM14 YKM22','Sur les trois décès au nom de Wucher dans le fichier de 2007, un seul porte le prénom Alain. En 2026, la famille de Robert cite un fils prénommé Alain décédé en 2007. L’identification avec Alain Robert, mort à Nancy à 49 ans, reste à contrôler dans l’acte n° 114.'),
 ])
 for i,prenom in enumerate(('Marnie','Johnny','Clara','Carole'),965605):
     people.append((i,None,False,prenom,'','U',None,None,'','BRX6','Le faire-part de Marianne Breyer donne quatre prénoms de petits-enfants, sans nom de famille ni indication des parents.'))
@@ -1322,6 +1357,7 @@ married_names.update({965596:'ZIEGER',965598:'GRIETTE',965601:'WUCHER'})
 
 
 # Trois foyers et six cousins de Nicolas. Les mariages ne sont pas datés.
+married_names[965700]='ALBRECHT'
 married_names[960263]='POPIELA-BROS'
 people.extend([
  (960262,None,False,'André','BROS','M',None,None,'','FAM3','Époux de Christiane Leydinger et père de Céline, Marc et Luc.'),

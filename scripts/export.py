@@ -929,7 +929,7 @@ for i,f,given,sex,birth,death,town,ref in collateral:
     if i==930010:
         text_line(1,'NOTE','Un Paul Kupper dirige la section de Merlebach de l’Œuvre des vieux militaires et reçoit une médaille en novembre 1938. L’adresse de 1934 concorde avec celle de Guillaume Breyer en 1937, mais les articles ne donnent pas sa filiation.')
         cite(['YKM3','YKM4','YKM5','YKM11','YKM12'])
-    if i==930013:cite(['YKM9','YKM10'])
+    if i==930013:cite(['YKM9','YKM10','YKM31','YKM32','YKM33'])
     if i==930014:occupation('Pâtre et journalier',[ref])
     raw(f'1 FAMC @F{f}@')
     if i not in documented_children:raw('2 STAT challenged')
@@ -980,7 +980,7 @@ for i,records in {960320:['SAL29','SAL21'],960362:['SAL31','SAL29'],960361:['SAL
 relative_death_refs.update({960364:['PLG4'],960369:['PLG5']})
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965716 and not birth) and not death)
     if i==965680:
         raw('1 EVEN')
         raw('2 TYPE Membre honoraire du Carnaval Club')
@@ -1005,7 +1005,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         raw('2 TYPE married')
         text_line(2,'GIVN',g)
         text_line(2,'SURN',married)
-        cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',960242:'BRX1'}.get(i,'FAM2')],2)
+        cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',965700:'YKM36',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,relative_birth_refs.get(i,refs))
     if death:event('DEAT',*death,relative_death_refs.get(i,refs))
     if i==960364:text_line(2,'NOTE','Mort à 20 h. Acte n° 9 du 15 avril 1890.')
@@ -1069,8 +1069,13 @@ person(930020,'Jacques','ALBRECHT','M',private=False)
 text_line(1,'NOTE','Jacobs donne le 7 juillet 1895 pour son baptême à Guerting. La table de Guerting mentionne en juillet un Jakob Albrecht au n° 11. Les deux jours visibles, 15 et 17, sont postérieurs à ce baptême. Vérifier les originaux.')
 event('DEAT','9 MAY 1968','Saint-Avold',['KP16'])
 raw('1 FAMS @F930005@')
+raw('1 FAMC @F964236@')
+raw('2 STAT challenged')
+extra_unions(930020)
+event('BIRT','JUL 1895','Guerting',['YKM31','GUE59'])
+text_line(1,'NOTE','Son petit-fils donne le 17 juillet, qui est aussi l’un des deux jours inscrits à la table de Guerting. Il lui attribue des emplois de chauffeur de taxi et de gérant d’économat. En novembre 1937, la chronique de Merlebach signale la mort de la mère du restaurateur de Saint-Avold.')
 occupation('Restaurateur',['YKM9'],'AUG 1937','Saint-Avold')
-cite(['KP16','GUE59','YKM9','YKM10'])
+cite(['KP16','GUE59','YKM9','YKM10','YKM31','YKM32','YKM39','YKM41','YKM42','YKM43','YKM17','YKM18'])
 person(930021,'Madeleine','BECKER','F',private=False)
 event('BIRT','28 JUN 1867','Zwalbach (Sarre)',['KP18'])
 raw('1 FAMS @F930006@')
@@ -1277,7 +1282,9 @@ for family,h,w,refs in [
     elif family==930004:
         raw('1 CHIL @I930008@')
         raw('1 CHIL @I930009@')
-    elif family==930005:event('MARR','4 AUG 1937','Saint-Avold',refs)
+    elif family==930005:
+        raw('1 CHIL @I965699@')
+        event('MARR','4 AUG 1937','Saint-Avold',refs)
     elif family==930006:event('MARR','24 APR 1906','Merlebach',refs)
     else:event('MARR',refs=refs)
     cite(refs)
@@ -1297,9 +1304,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
     raw(f'0 @F{f}@ FAM')
     if dad:raw(f'1 HUSB @I{dad}@')
     if mum:raw(f'1 WIFE @I{mum}@')
+    if f==964236:raw('1 CHIL @I930020@')
     if f==967503:
         text_line(1,'NOTE','Le relevé donne les deux époux. Vérifier si Pierre est le veuf de Madeleine Frison avant de réunir les deux foyers.')
-    if f in (964152,964153,964154,964195,964196,964197,964198,964199,964230,964233):raw('1 RESN privacy')
+    if f in (964152,964153,964154,964195,964196,964197,964198,964199,964230,964233,964234,964235):raw('1 RESN privacy')
     if f==964078:
         raw('1 EVEN')
         raw('2 TYPE Mariage religieux')
@@ -1319,7 +1327,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'PLAC',place('Hülzweiler (Sarre)' if f==966101 else 'Thalexweiler (Sarre)'))
         cite(['RSRT374'],2)
     extra_children(f)
-    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230):event('MARR',when,where,ref.split())
+    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235):event('MARR',when,where,ref.split())
+    if f==964236:text_line(2,'NOTE','Mariage à confirmer sur le registre de Varsberg.')
     if f in (964231,964232):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. L’année est proposée par deux arbres.')
     if f==960087:cite(['PLG4'])
@@ -1621,6 +1630,13 @@ added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
 added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930029))
 added_families+=sum(f'@F{i}@' in records for i in range(930001,930011))
 assert (added_relatives,added_families)==(35,14)
+for child in (930020,965699,965711,965712):
+    assert '2 STAT challenged' in records[f'@I{child}@']
+assert '1 CHIL @I965699@' in records['@F930005@']
+assert '1 HUSB @I965710@' not in records['@F964238@']
+for child in range(965707,965710):
+    assert not any(line.startswith('1 FAMC') for line in records[f'@I{child}@'])
+    assert '1 ASSO @I965699@' in records[f'@I{child}@']
 for child in (965679,965680,965683,965685,965686,965687,965688,965690,965692):
     assert '2 STAT challenged' in records[f'@I{child}@']
 assert '1 WIFE @I965681@' not in records['@F964233@']

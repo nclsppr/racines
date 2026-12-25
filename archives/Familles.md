@@ -1812,6 +1812,42 @@ Anne Marie serait fille de Jean Nicolas Juncker et de Marguerite. Le décès du 
 
 Sources · [YR2911](https://gw.geneanet.org/schweikert?lang=fr&n=juncker&p=anne+marie) · [YRSAND1](https://gw.geneanet.org/jjsand?lang=no&n=juncker&p=anne+marie) · [YR5822](https://gw.geneanet.org/schweikert?lang=fr&n=juncker&p=jean+nicolas) · [YRSAND6](https://gw.geneanet.org/jjsand?lang=no&n=juncker&p=jean+nicolas) · [YR5823](https://gw.geneanet.org/schweikert?lang=fr&n=blass&p=marguerite) · [YRSAND7](https://gw.geneanet.org/jjsand?lang=no&n=lessi&p=marguerite) · [EP743](https://gw.geneanet.org/pfeiffer27?lang=fr&n=juncker&p=catherine)
 
+### Patricia Mundanjohl, de Merlebach à Diebling
+
+Parmi les trois personnes du fichier des décès qui portent le nom Mundanjohl et sont nées à Merlebach, la plus jeune est Patricia Catherine. Née le 25 novembre 1951, elle meurt le 20 mai 2021 à Sarreguemines. Le bulletin municipal de Diebling consigne ce décès au nom de Rosener. L’avis familial de Diebling et de Bordeaux cite son mari Jean-Claude Rosener. Il associe les noms de Grégory et Aude Rosener, puis ceux de Jonathan Rosener et Jennifer Mathis, ses fils et belles-filles. Les trois petits-fils se prénomment Paul, Auguste et Pierre. Les parents de Patricia ne sont pas nommés. Aucun lien avec Marguerite Julie ou Guillaume Auguste ne peut être retenu à partir de ces seules mentions.
+
+Sources · [MUN16](https://www.acte-deces.fr/recherche-deces-famille-mundanjohl) · [YKM28](https://www.libramemoria.com/defunts/rosener-patricia/ef918e2e084b422687a4a88fd77570d0) · [YKM29](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20220112-114131/deces-2021.txt) · [YKM30](https://diebling.fr/wp-content/uploads/2023/08/2022.pdf#page=22)
+
+### Trois générations de Jacques
+
+Le petit-fils de Julie, Jean-Jacques Albrecht, donne à son grand-père la date de naissance du 17 juillet 1895 à Guerting. C’est l’un des deux jours visibles à la table, au n° 11. Le 7 juillet donné pour son baptême par Édouard Jacobs reste à vérifier. Son père comme son fils se prénomment Jacques. Le futur mari de Julie a été chauffeur de taxi, restaurateur et gérant d’économat selon son petit-fils. Ce dernier mentionne aussi une première union avec Sophie Becker à Cologne le 28 juin 1922. Le mariage avec Julie, le 4 août 1937, est attesté à Saint-Avold.
+
+Sources · [YKM31](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&oc=1&p=jacques) · [GUE59](https://www.archives57.com/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad57.diffusion%2Fimages%2FTD%2FGUERTING%2F8E277%2FFRAD057_8E277_0059.jpg&HEI=2100&QLT=80&CVT=JPG) · [KP16](https://gw.geneanet.org/ejacobs?lang=en&n=albrecht&oc=21&p=jacques) · [YKM9](https://kiosque.limedia.fr/ark:/79345/dgskw53g3dwbcts6/p4) · [YKM32](https://gw.geneanet.org/jjsand?lang=en&n=kupper&p=julia+julie)
+
+### Les deux fils d’Anne-Marie Thiel
+
+Les arbres de Jean-Jacques Albrecht et d’Édouard Jacobs donnent à Jacques un frère, Auguste. D’après Jacobs, Auguste naît à Varsberg le 8 juillet 1887. Il a déjà sept ans lorsque sa mère, Anne-Marie Thiel, épouse Jacques Albrecht à Varsberg le 30 juillet 1894. Le père avait épousé Catherine Bauer à Guerting en 1871. Le lien paternel d’Auguste mérite donc d’être vérifié sur les actes. Auguste meurt à Guerting le 28 avril 1898 à dix ans.
+
+Sources · [YKM31](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&oc=1&p=jacques) · [YKM39](https://gw.geneanet.org/ejacobs?lang=en&n=albrecht&oc=5&p=jacques) · [YKM40](https://gw.geneanet.org/ejacobs?lang=en&n=albrecht&oc=1&p=auguste) · [YKM33](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&p=jacques)
+
+### La mère du restaurateur de Saint-Avold
+
+En novembre 1937, trois mois après la noce de Julie et de Jacques, deux chroniques de Merlebach annoncent la mort de la veuve de Jacques Albrecht, née Thiel, à 73 ans à l’hospice Sainte-Élisabeth. Le texte en allemand la nomme Marie-Anne et précise qu’elle est la mère de l’aubergiste Albrecht de Saint-Avold. La version française donne Anne-Marie. La date reste à vérifier. Le journal du samedi 13 évoque le mardi précédent, donc le 9 novembre. Édouard Jacobs indique le 11 à Freyming. Selon Édouard Jacobs, Marie Anne, journalière, était née le 19 décembre 1863 à Varsberg de Mathieu Thiel et de Marie Thérèse Rihm.
+
+Sources · [YKM41](https://kiosque.limedia.fr/ark:/79345/dc0p8v9ghzq4rh22/p6) · [YKM42](https://kiosque.limedia.fr/ark:/79345/d5zl63bdt0hl2jz5/p7) · [YKM43](https://gw.geneanet.org/ejacobs?lang=en&n=thiel&p=marie+anne) · [YKM31](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&oc=1&p=jacques) · [YKM9](https://kiosque.limedia.fr/ark:/79345/dgskw53g3dwbcts6/p4)
+
+### Quarante ans de secours à Saint-Avold
+
+Jean-Jacques Albrecht donne pour parents Jacques Albrecht et Luciana Della Pietra. D’après cet arbre, son père est le fils de Julie Kupper et de Jacques, le restaurateur de Saint-Avold. On retrouve les mêmes prénoms de l’épouse et des deux fils dans l’avis familial d’août 2019. Il s’agit très probablement de Jacques Albert Albrecht, né à Saint-Avold le 23 juillet 1942 et mort à Saint-Malo le 30 juillet 2019. Ses camarades racontent qu’il a servi plus de quarante ans au centre de secours de Saint-Avold. Il était adjudant-chef des sapeurs-pompiers professionnels.
+
+Sources · [YKM33](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&p=jacques) · [YKM32](https://gw.geneanet.org/jjsand?lang=en&n=kupper&p=julia+julie) · [YKM36](https://www.libramemoria.com/defunts/albrecht-jacques/7f96d7ace4084ef88c6e521f9cf9cb80) · [YKM37](https://www.libramemoria.com/defunts/albrecht-jacques/59fe89467e5b42318eb02028022db6ba) · [YKM38](https://www.acte-deces.fr/recherche-deces-famille-albrecht)
+
+### Les cinq petits-enfants de Jacques et de Luciana
+
+L’avis paru le 1er août 2019 cite Luciana, son mari Jacques, leurs fils Jean-Jacques et Fabrice, leurs belles-filles Sandrine et Claire et cinq petits-enfants, Pierre-Malo, Rafael, Chloé, Faustine et Pol-Louis. Jean-Jacques nomme dans son arbre son épouse Sandrine Rapp et leurs enfants Rafael et Faustine. L’avis ne répartit pas les cinq petits-enfants entre les deux foyers. La fiche de Fabrice donne ses parents et ses grands-parents, mais ne précise pas sa descendance.
+
+Sources · [YKM34](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&p=jean+jacques) · [YKM35](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&p=fabrice+albino+norbert) · [YKM36](https://www.libramemoria.com/defunts/albrecht-jacques/7f96d7ace4084ef88c6e521f9cf9cb80) · [YKM33](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&p=jacques) · [YKM44](https://gw.geneanet.org/jjsand?lang=en&n=albrecht&p=rafael+henri+jacques)
+
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
 Ses parents sont Émile Pierre Leydinger et Rose Walter. Les mariages de Freyming et de Merlebach donnent une piste pour chacun de ses quatre grands-parents.
@@ -3710,9 +3746,9 @@ Sources · [YKM13](https://www.libramemoria.com/defunts/wucher-robert/feb5be034e
 
 ### Le fils nommé dans le souvenir de 2026
 
-L’avis de Robert Wucher donne le prénom de son fils Alain et l’année de sa mort. Le fichier des décès contient un Alain Robert Wucher né le 14 février 1957 à Freyming-Merlebach et mort à Nancy le 17 janvier 2007, à 49 ans. Son acte de décès, le n° 114, permettrait de vérifier le nom de ses deux parents. Le prénom et l’année concordent, mais le faire-part ne donne pas sa date de naissance.
+L’avis de Robert Wucher donne le prénom de son fils Alain et l’année de sa mort. Le fichier des décès contient un Alain Robert Wucher né le 14 février 1957 à Freyming-Merlebach et mort à Nancy le 17 janvier 2007, à 49 ans. Son acte de décès, le n° 114, permettrait de vérifier le nom de ses deux parents. Parmi les trois décès au nom de Wucher dans tout le fichier de 2007, un seul porte le prénom Alain.
 
-Sources · [YKM13](https://www.libramemoria.com/defunts/wucher-robert/feb5be034ed64587b131b90fbd605f9e) · [YKM14](https://www.acte-deces.fr/recherche-deces-famille-wucher)
+Sources · [YKM13](https://www.libramemoria.com/defunts/wucher-robert/feb5be034ed64587b131b90fbd605f9e) · [YKM14](https://www.acte-deces.fr/recherche-deces-famille-wucher) · [YKM22](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191117/deces-2007.txt)
 
 ### Le nom de Valérie dans le registre du commerce
 
@@ -3809,6 +3845,18 @@ Sources · [KBP45](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=45) · [
 Le 11 juin 1697, Theobald Bich de Herchenbach vend pour six florins un pré de Niedersalbach. L’extrait du registre PP 22/2414, feuillet 427, nomme les acheteurs, Christian Hubig de Niedersalbach et sa femme « Anna Cett ». C’est le même Theobald qui figure sur cette fiche comme frère d’Anna, la veuve Schlang. Les deux familles auraient donc traité ensemble. La graphie Cett rejoint le prénom Catharina des index de Bous et de Püttlingen. L’extrait ne donne ni le nom de naissance de l’acheteuse ni celui de ses parents. La vente ne suffit pas à démontrer une parenté entre les familles.
 
 Sources · [BZTHE](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&p=theobald) · [BZ179](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=179) · [KBP53](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=53) · [KBP23](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=23) · [KBCATHO](https://gw.geneanet.org/andreaszewe?lang=en&n=buch&p=catharina) · [SF23](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=buch&p=anna+maria+magdalena) · [KB6581](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&p=anna)
+
+### Les deux Philippe Breyer de Freyming
+
+Le Philippe Breyer né à Freyming le 26 août 1915 meurt à Boulay-Moselle le 10 décembre 1994. Un second Philippe est né le 28 décembre 1940. Le fichier national désigne son lieu de naissance par le nom actuel de Freyming-Merlebach. Il y situe aussi son décès, le 31 août 1974, acte n° 270. Deux décès seulement portent le nom Breyer dans le fichier de 1974, un seul le prénom Philippe. Quand la famille de Jean-Marc Breyer rappelle en 2018 la mort de son père Philippe en 1974, il s’agit donc probablement du second homme. Aucune source consultée ne précise la parenté éventuelle entre les deux Philippe.
+
+Sources · [BR7](https://www.acte-deces.fr/recherche-deces-famille-breyer) · [YKM25](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183125/deces-1974.txt) · [YKM23](https://www.libramemoria.com/defunts/breyer-jean-marc/0c7ce23fdf5848e2acfd8e3b0caa7390)
+
+### La famille de Jean-Marc et de Franck
+
+Deux avis de la région de Saint-Avold permettent de distinguer la famille du Philippe mort en 1974. Jean-Marc Breyer, né à Hombourg-Haut le 19 mai 1969, meurt à Ars-Laquenexy le 9 décembre 2018. Sa famille nomme son fils Nicolas, sa mère Marie Schmitt, son beau-père René Moy, son père Philippe et son frère Franck. Franck est né à Creutzwald le 3 octobre 1974. À sa mort le 6 octobre 2017 à Saint-Avold, son avis cite sa mère Marie et ses deux enfants, Luca et Romane, avec leur maman Manuela. Il ne donne pas le nom de son père. Cette fratrie reste à distinguer de la branche d’Yvette tant que le lien entre les deux familles n’est pas établi.
+
+Sources · [YKM23](https://www.libramemoria.com/defunts/breyer-jean-marc/0c7ce23fdf5848e2acfd8e3b0caa7390) · [YKM24](https://www.libramemoria.com/defunts/breyer-franck/2d67acd2d6854e9ea1dc8e70252ad21e) · [YKM26](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192304/deces-2017.txt) · [YKM27](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191205-191652/deces-2018.txt)
 
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
@@ -4295,6 +4343,42 @@ Sources · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46) · [AWZ15
 Dans le registre de Berghaupten, une copie transmise par la paroisse de Gengenbach porte le n° 9a. Josef Brüderle y est dit mort le 2 mars 1863 à 62 ans. Il porte le prénom de son père, Josef Brüderle, bourgeois et journalier. Sa mère s’appelait Maria Anna Zapf. Tous deux étaient déjà décédés. Ces parents sont aussi ceux de Johannes Evangelista en 1810. Le rapprochement avec le premier mariage de Carl suggère que Josef était son frère aîné.
 
 Sources · [AWZ17](https://www.landesarchiv-bw.de/plink/?f=5-482250-210) · [AWZ18](https://www.landesarchiv-bw.de/plink/?f=5-482250-211) · [AWZ15](https://www.landesarchiv-bw.de/plink/?f=5-482245-51) · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46)
+
+### Le parrain venu de Schwärzenbach
+
+Le 29 août 1813, à cinq heures du matin, Felix Späth naît à Haigerach. On le baptise à trois heures de l’après-midi. Son parrain, Michael Suhm, est cultivateur à Schwärzenbach. Lorsque Felix meurt le 7 septembre à sept heures du matin, à neuf jours, le prêtre cite deux témoins, son père et son parrain. L’enfant est inhumé le 9 septembre. Quinze ans plus tard, l’acte de mariage de Magnus Späth donne les mêmes parents que ceux de Felix, Michael Späth et Theresia Suhm. Quant au père de la mariée, il porte le même nom que le parrain de Felix et exerce le même métier au même hameau.
+
+Sources · [RWG22](https://www.landesarchiv-bw.de/plink/?f=5-482256-124) · [RWG23](https://www.landesarchiv-bw.de/plink/?f=5-482256-132) · [RWG24](https://www.filae.com/search?ln=Sp%C3%A4th&fln=Sp%C3%A4th&ffn=Michael&mln=Suhm&mfn=Theresia&sy=1813&ey=1813&yf=5) · [RWG28](https://www.landesarchiv-bw.de/plink/?f=5-482259-62) · [RWG29](https://www.landesarchiv-bw.de/plink/?f=5-482259-71) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213)
+
+### Deux Theresia Suhm dans la famille de Magnus
+
+Le 12 janvier 1837 à trois heures et demie du matin, Theresia Suhm meurt à Haigerach. Le registre lui donne 68 ans, ce qui situe sa naissance vers 1768 ou 1769. Le prêtre de Gengenbach donne le nom de son mari, Michael Späth, cultivateur à Haigerach. Il cite aussi un témoin, Magnus Späth, du même hameau. Neuf ans plus tôt, le mariage de Magnus avait déjà réuni ces trois noms. La défunte était sa mère. Son épouse portait exactement les mêmes prénom et nom. C’est elle qui mourra à Berghaupten en 1864, vingt-sept ans après sa belle-mère.
+
+Sources · [RWG25](https://www.landesarchiv-bw.de/plink/?f=5-482260-217) · [RWG26](https://www.landesarchiv-bw.de/plink/?f=5-482260-218) · [RWG27](https://www.landesarchiv-bw.de/plink/?f=5-482260-241) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) · [RWG16](https://www.landesarchiv-bw.de/plink/?f=5-482250-248)
+
+### Un petit Karl, puis Karolina
+
+Le 28 juillet 1835 à Berghaupten, Karl Brüderle et Maria Anna Zapf donnent à un garçon le prénom du père. À son baptême, le lendemain, le registre nomme deux témoins célibataires, Josef Brüderle et Franziska Zapf. Le petit Karl meurt le 6 mars 1836. En 1837, le 11 avril au soir, les mêmes parents ont une fille, Karolina. On retrouve les deux témoins au baptême du 12 avril. Franziska est désormais désignée par le nom de son mari, Andreas, journalier à Ohlsbach.
+
+Sources · [AWZ19](https://www.landesarchiv-bw.de/plink/?f=5-482246-144) · [AWZ20](https://www.landesarchiv-bw.de/plink/?f=5-482248-129) · [AWZ21](https://www.landesarchiv-bw.de/plink/?f=5-482246-161) · [AWZ22](https://www.landesarchiv-bw.de/plink/?f=5-482246-164)
+
+### Les noms que le prêtre ajoute au baptême de Franz Carl
+
+Le 17 février 1841, le prêtre baptise Franz Carl, né la veille. Il précise cette fois que le parrain, Josef Brüderle, célibataire, est le fils du défunt Josef Brüderle et de Maria Anna Zapf. Ces noms concordent avec ceux du premier mariage de Carl et avec l’extrait de décès de Gengenbach en 1863. La marraine, Franziska Zapf, est mariée à un journalier d’Ohlsbach. En juillet 1848, la même mention accompagne son nom au baptême de Maria Theresia.
+
+Sources · [AWZ3](https://www.landesarchiv-bw.de/plink/?f=5-482249-34) · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46) · [AWZ17](https://www.landesarchiv-bw.de/plink/?f=5-482250-210) · [AWZ18](https://www.landesarchiv-bw.de/plink/?f=5-482250-211) · [AWZ21](https://www.landesarchiv-bw.de/plink/?f=5-482246-161) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209)
+
+### Un autre fils de Josef Zapf et de Katharina Kranz
+
+Le 17 mars 1827, à Berghaupten, un Josef Zapf meurt à neuf heures du matin. Le curé l’inscrit sous le n° 12 comme fils du journalier Josef Zapf et de Katharina Kranz. Ces mêmes prénoms et noms figurent dans les baptêmes de Bernardus en 1810 et de Magdalena en 1815. Le nom de la mère au mariage de Maria Anna en 1832 s’éclaire à la lumière de ces trois actes.
+
+Sources · [AWZ23](https://www.landesarchiv-bw.de/plink/?f=5-482248-85) · [AWZ24](https://www.landesarchiv-bw.de/plink/?f=5-482248-86) · [AWZ13](https://www.landesarchiv-bw.de/plink/?f=5-482245-43) · [AWZ14](https://www.landesarchiv-bw.de/plink/?f=5-482246-15) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48)
+
+### Le mariage de Franziska, marraine de Theresia
+
+Au baptême de Maria Theresia en 1848, la marraine Franziska Zapf est désignée comme l’épouse d’Andreas Wüßler, journalier à Ohlsbach. Leur mariage figure dans le registre de Gengenbach. Le 2 mai 1836, à dix heures du matin, Andreas, 27 ans, d’Ohlsbach, épouse Franziska, 26 ans, de Berghaupten. Elle est fille de Joseph Zapf, bourgeois de Berghaupten, et de Katharina Kranz. Dix mois avant ces noces, une Franziska Zapf encore célibataire avait assisté au baptême du petit Karl. Le nom de ses parents et sa présence à plusieurs baptêmes font d’elle une sœur très probable de Maria Anna, la mère de Theresia. Cet Andreas d’Ohlsbach, fils de Michael, se distingue de l’Andreas Wüßler de Schwärzenbach qui épouse Maria Anna Armbruster en 1831.
+
+Sources · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [AWZ30](https://www.landesarchiv-bw.de/plink/?f=5-482258-327) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ19](https://www.landesarchiv-bw.de/plink/?f=5-482246-144) · [AWZ21](https://www.landesarchiv-bw.de/plink/?f=5-482246-161) · [AWZ3](https://www.landesarchiv-bw.de/plink/?f=5-482249-34) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
@@ -5444,3 +5528,21 @@ Sources · [YKM9](https://kiosque.limedia.fr/ark:/79345/dgskw53g3dwbcts6/p4) · 
 Le 9 décembre 1937, le journal de Merlebach rapporte que Paul Kupper, président de la section locale de l’Œuvre des vieux militaires, a ouvert la réunion chez Nivoix à trois heures devant vingt-sept membres. Quatre nouveaux adhérents sont admis. En novembre 1938, lors de la commémoration de l’Armistice, le maire, M. Colson, remet à Paul Kupper la médaille de la Reconnaissance française. Le journal précise sa fonction dans l’association. Pour vérifier qu’il s’agit bien du frère de Marie, il reste à retrouver sa date de naissance dans un dossier de décoration ou d’adhésion.
 
 Sources · [YKM11](https://kiosque.limedia.fr/ark:/79345/dmr1f1bnp3r8qtvs/p6) · [YKM12](https://kiosque.limedia.fr/ark:/79345/d249gkbhx0rpr8nb/p6)
+
+### Un jeune cuisinier pour le 1er mai
+
+Le 26 avril 1938, une petite annonce paraît en français et en allemand. Le restaurant J. Albrecht, au 13, place du Colonel-Weiler à Saint-Avold, cherche un jeune cuisinier pour le 1er mai. Les deux journaux donnent le même numéro, C 390-573. Le nom, l’initiale, la ville et le métier concordent avec ceux de Jacques, le mari de Julie Kupper. Pour lui attribuer cette adresse avec certitude, il faudrait encore une pièce donnant son prénom en entier.
+
+Sources · [YKM17](https://kiosque.limedia.fr/ark:/79345/d55kbdw82jks1934/p10) · [YKM18](https://kiosque.limedia.fr/ark:/79345/dqw4lr4kznvtln4v/p10) · [YKM9](https://kiosque.limedia.fr/ark:/79345/dgskw53g3dwbcts6/p4)
+
+### Les dimanches du café Albrecht
+
+À Saint-Avold, le syndicat mosellan des éleveurs de chèvres donne rendez-vous au restaurant J. Albrecht le dimanche 23 juin 1935 à 14 heures. Le premier cours s’adresse aux éleveurs qui souhaitent devenir juges de concours. Deux ans plus tard, la section locale de l’Union nationale des combattants annonce une assemblée extraordinaire pour le dimanche 22 août 1937 à 15 heures, au café Albrecht, sur la même place. Le mariage de Julie et de Jacques, restaurateur dans cette ville, a eu lieu dix-huit jours plus tôt. Le lien du couple avec cet établissement reste à vérifier.
+
+Sources · [YKM19](https://kiosque.limedia.fr/ark:/79345/dcb7b30sz9l6pn1k/p6) · [YKM20](https://kiosque.limedia.fr/ark:/79345/dgrpcdf43schlc66/p5) · [YKM9](https://kiosque.limedia.fr/ark:/79345/dgskw53g3dwbcts6/p4)
+
+### Vingt-huit francs pour le vol de Moulins
+
+En janvier 1937, vingt membres de la société colombophile L’Avenir de Merlebach-Freyming se réunissent chez Georges Kraemer. Le président, M. Greff, distribue les prix de l’année précédente. Pour le vol de Moulins, dans la catégorie des pigeons adultes, Guillaume Breyer obtient le deuxième prix de la fédération. Le journal donne le détail de ses gains, dix-huit francs et dix francs, soit vingt-huit francs. En avril, la presse signale un pigeon bagué chez un Guillaume Breyer de la rue Longue. Ces deux mentions ne donnent ni l’âge ni le nom de l’épouse du colombophile.
+
+Sources · [YKM21](https://kiosque.limedia.fr/ark:/79345/dgbcdz674v8znkf0/p6) · [BMP3](https://kiosque.limedia.fr/ark:/79345/djc6df4xjtz44pj6/p6) · [YKM6](https://kiosque.limedia.fr/ark:/79345/dwvn3z5624p4b4z7/p6)
