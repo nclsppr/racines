@@ -1722,6 +1722,18 @@ Le 15 novembre 1774, Jean Pierre Nesseler épouse Catherine Gaudron à Falck. Le
 
 Sources · [FK16](https://www.archives57.com/ark:/23948/1150183.1822199/dao/0/43) · [FK23](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/42) · [FK6](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/33) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57)
 
+### La famille Mohr dans les registres de trois communes
+
+Le mariage de Margareta en 1904 situe ses parents à Pflugscheid, où un Jakob Mohr figure encore dans l’annuaire de 1927. Pour retrouver les grands-parents de Margareta, le premier acte à lire est le mariage de Jakob et d’Anna à Saarwellingen. Le registre de Püttlingen permettrait de savoir où ils habitaient à la naissance de leur fille. Enfin, les déclarants des deux décès à rechercher à Riegelsberg pourraient faire apparaître d’autres enfants du couple.
+
+Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [MV2](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=marguerite) · [MV3](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=jakob) · [MV4](https://gw.geneanet.org/mickaelvo?lang=en&n=weiss&p=anne) · [MO1](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/) · [SWM1](https://www.saarwellingen.de/rathaus-und-buergerdienste/rathaus-verwaltung/standesamt) · [PUM1](https://www.puettlingen.de/rathaus-service/stadtverwaltung/standesamt) · [RIE1](https://www.riegelsberg.eu/fragen-antworten/was-erledige-ich-wo/standesamt)
+
+### Les familles de Schwarzenholz avant 1906
+
+Bernd Gauer a rassemblé les familles de Schwarzenholz dans un ouvrage publié en 2016 par la société d’histoire locale de Sarrelouis. Le catalogue signale aussi une édition sur disque. Pour les familles Mohr et Weis, les notices de l’ouvrage donnent une piste de lecture. Seules les pages consacrées aux familles ou les pièces d’état civil permettront de vérifier les filiations proposées dans les arbres en ligne.
+
+Sources · [SW1](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906/) · [SWM2](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906-2/) · [SWM3](https://www.saarwellingen.de/kultur-und-tourismus/gemeindearchiv-geschichte/gemeindearchiv) · [MV3](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=jakob) · [MV4](https://gw.geneanet.org/mickaelvo?lang=en&n=weiss&p=anne) · [SW2](https://gw.geneanet.org/ejacobs?lang=fr&n=weis&p=peter)
+
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
 De Suzanne Bonhomme à deux foyers situés vers 1590. En suivant sa mère, on retrouve aussi les meuniers de Ditschwiller.
@@ -2858,9 +2870,9 @@ Sources · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [BGW4
 
 ### Deux sœurs Späth et deux mariages en 1859
 
-Le 31 janvier, Franziska Späth épouse Georg Walter à Berghaupten. Le 10 mars, sa sœur Theresia y épouse Johann Walter. L’acte de mariage lui donne le 6 août 1841 pour date de naissance. Les deux actes désignent le même père, Magnus Späth, cultivateur, et la même mère. Ces mariages aident à lire le nom de la mère du petit Georg et suggèrent que son parrain pourrait être son oncle par alliance. Le baptême ne précise pas ce lien.
+Le 31 janvier, Franziska Späth épouse Georg Walter à Berghaupten. Le 10 mars, sa sœur Theresia y épouse Johann Walter. L’acte de mariage lui donne le 6 août 1841 pour date de naissance. Les deux actes désignent les mêmes parents, le cultivateur Magnus Späth et Theresia Suhm. Ces mariages aident à lire le nom de la mère du petit Georg et suggèrent que son parrain pourrait être son oncle par alliance. Le baptême ne précise pas ce lien.
 
-Sources · [BGW3](https://www.landesarchiv-bw.de/plink/?f=5-482250-100) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405)
+Sources · [BGW3](https://www.landesarchiv-bw.de/plink/?f=5-482250-100) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [BWJ9](https://www.landesarchiv-bw.de/plink/?f=5-482257-349) · [BWJ4](https://www.landesarchiv-bw.de/plink/?f=5-482261-123)
 
 ### Anna Wüssler, née en 1882 selon le relevé
 
@@ -2885,6 +2897,36 @@ Sources · [BAW14](https://www.landesarchiv-bw.de/plink/?f=5-482250-370) · [BAW
 Dans l’arbre d’Éric Thisse, la mère de Rose est née Bruder. Les recherches autour du mariage de Rose orientent vers Wussler. À Berghaupten, on retrouve les deux noms presque côte à côte, mais à deux générations différentes. La fille s’appelle Anna Wüssler, sa mère Theresia Brüderle. La ressemblance des noms justifie de comparer les actes. La table de Merlebach signale le décès d’Anne Wussler le 1ᵉʳ juillet 1952, sous le n° 61. Si l’acte donne son lieu de naissance et ses parents, il permettra de départager ces pistes.
 
 Sources · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [WUS1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/550) · [LY70](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/549) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler) · [WUS3](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Bruder) · [WUS4](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Brueder) · [BAW1](https://en.geneanet.org/fonds/individus/?go=1&nom=WUSSLER&place__0__=Berghaupten+%28A.+Offenburg%29%2C+Baden&size=50) · [BAW2](https://en.geneanet.org/cercles/view/colgnecm1473000/14092905) · [BAW12](https://www.filae.com/search?ln=Wussler&fln=Wussler&mln=Bruderle&ffn=Josef&mfn=Theresia) · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351)
+
+### Johann, fils d’un journalier de Berghaupten
+
+Dans la marge du registre de Berghaupten, le curé a inscrit deux prénoms pour le fils d’Anton Walter et de Barbara Brüderle. Johann Evangelist est né le 11 novembre 1837 et a été baptisé le lendemain. Anton travaille à la journée. Quand Johann épouse Theresia Späth le 10 mars 1859, le curé reprend la date de naissance et les noms des deux parents. On peut ainsi remonter jusqu’aux quatre grands-parents du petit Georg né en 1869. Le lien entre ce Georg et Rose reste à établir.
+
+Sources · [BWJ1](https://www.landesarchiv-bw.de/plink/?f=5-482246-163) · [BWJ2](https://www.landesarchiv-bw.de/plink/?f=5-482246-164) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [BWJ5](https://www.filae.com/search?ln=Walter&ffn=Anton&mln=Bruderle&mfn=Barbara&fn=Johann&sy=1830&ey=1840)
+
+### Les deux filles du cultivateur de Haigerach
+
+Dans la vallée de la Haigerach, les fermes sont dispersées. C’est à Gengenbach que le curé a inscrit les naissances de deux filles de Magnus Späth, cultivateur, et de Theresia Suhm. Franziska est née le 2 juin 1839 et Theresia le 6 août 1841. En 1859, les deux dates reparaissent dans les mariages de Berghaupten. L’un des témoins du mariage de Franziska s’appelle Johann Walter, comme l’homme que sa sœur va épouser quelques semaines plus tard.
+
+Sources · [BWJ9](https://www.landesarchiv-bw.de/plink/?f=5-482257-349) · [BWJ4](https://www.landesarchiv-bw.de/plink/?f=5-482261-123) · [BGW3](https://www.landesarchiv-bw.de/plink/?f=5-482250-100) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BWJ8](https://www.leo-bw.de/en-GB/detail-gis/-/Detail/details/ORT/labw_ortslexikon/10575/Reichenbach%20-%20Altgemeinde~Teilort) · [BWJ6](https://www.filae.com/search?ln=Spath&ffn=Magnus&mfn=Theresia&mln=Suhm&fn=Franziska&sy=1839&ey=1839) · [BWJ7](https://www.filae.com/search?ln=Spath&ffn=Magnus&mfn=Theresia&mln=Suhm&fn=Theresia&sy=1841&ey=1841)
+
+### Deux petites Theresia à neuf jours d’intervalle
+
+Le 6 août 1841 naît Theresia Späth à Haigerach. Le lendemain, on la baptise à Gengenbach. Le 15 août, Anton Walter et Barbara Brüderle ont à leur tour une fille qu’ils prénomment Theresia. Ils la font baptiser le 16 à Berghaupten. Quand la première épouse Johann Walter en 1859, on peut alors la confondre avec la sœur de son mari. Les deux actes de naissance permettent de les distinguer.
+
+Sources · [BWJ4](https://www.landesarchiv-bw.de/plink/?f=5-482261-123) · [BWJ3](https://www.landesarchiv-bw.de/plink/?f=5-482249-43) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BWJ1](https://www.landesarchiv-bw.de/plink/?f=5-482246-163)
+
+### Anton et Barbara, un mariage à dix heures du matin
+
+En février 1821 à Berghaupten, Anton Walter a 21 ans et Barbara Brüderle 18 ans et demi. Le prêtre précise l’heure du mariage, dix heures du matin. Anton est le fils de Joseph Walter, cultivateur, et de Viktoria, déjà décédée. Barbara a perdu ses deux parents, Johannes Brüderle et Ursula. Le nom de naissance des deux mères demande une seconde lecture. Seize ans après le mariage, le couple fait baptiser Johann Evangelist.
+
+Sources · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [BWJ11](https://www.landesarchiv-bw.de/plink/?f=5-482247-27) · [BWJ13](https://www.filae.com/search?ln=Walter&fn=Anton&ffn=Joseph&mfn=Viktoria&pln=Bruderle&sy=1821&ey=1821) · [BWJ14](https://www.filae.com/search?ln=Bruderle&fn=Barbara&ffn=Johannes&mfn=Ursula&pln=Walter&sy=1821&ey=1821) · [BWJ1](https://www.landesarchiv-bw.de/plink/?f=5-482246-163)
+
+### Deux générations de Theresia Suhm
+
+Le 12 mai 1828, à six heures du matin, Magnus Späth et Theresia Suhm se marient à Gengenbach. Chacun a pour père un cultivateur prénommé Michael. Celui de Magnus, Michael Späth, vit à Haigerach. Celui de la mariée, Michael Suhm, est de Schwärzenbach. La mère de la mariée se prénomme Magdalena. Dans la filiation de Magnus, on lit pour sa mère le même prénom et le même nom que ceux de son épouse, Theresia Suhm. Le relevé du mariage retrouve aussi les deux noms. On ignore encore si ces deux femmes sont parentes.
+
+Sources · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) · [BWJ15](https://www.filae.com/search?ln=Spath&fn=Magnus&ffn=Michael&mfn=Theresia&mln=Suhm&pln=Suhm&sy=1828&ey=1828) · [BWJ16](https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Michael&mfn=Magdalena&pln=Spath&sy=1828&ey=1828) · [BWJ4](https://www.landesarchiv-bw.de/plink/?f=5-482261-123) · [BWJ9](https://www.landesarchiv-bw.de/plink/?f=5-482257-349)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 

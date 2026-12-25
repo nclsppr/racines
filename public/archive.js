@@ -1,5 +1,8 @@
 let civic='https://www.freyming-merlebach.fr/',forbach='https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html',saar='https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/';
 const requests=[
+ [33,'Saarwellingen · Sarre','Le mariage de Jakob Mohr et Anna Weis','Rechercher le mariage du 18 janvier 1882 et relever les parents de chaque époux.','État civil de Saarwellingen',S.SWM1.url],
+ [34,'Püttlingen · Sarre','La naissance de Margareta Mohr','Vérifier le jour de septembre 1883 et le domicile des parents. Retrouver la table des naissances pour Émile Pierre Leydinger.','État civil de Püttlingen',S.PUM1.url],
+ [35,'Pflugscheid · Sarre','Les décès d’Anna Weis et de Jakob Mohr','Chercher les décès de 1933 et 1937, les déclarants et la fiche de résidence du foyer.','État civil de Riegelsberg',S.RIE1.url],
  [32,'Vaudreching · Moselle','La naissance de Christian Breyer','Le 14 avril 1905, n° 5 à Wallerchen. Comparer les noms des parents à ceux de Guillaume et relever les mariages en marge.','Mairie de Vaudreching',S.BRV4.url],
  [31,'Saint-Julien-lès-Metz · Archives de la Moselle','Les sept enfants de Marguerite Mohr','Le fonds 1675 W de la médaille de la Famille française pourrait donner les noms des enfants. La liste de 1949 mentionne sept enfants à Freyming.','Archives départementales de la Moselle',S.LF14A.url],
  [30,'Metz · Archives municipales','Emma Louise Marie, le 24 septembre 1926','Naissance sous Walter et Flaus dans la table de Metz. Vérifier le numéro, la filiation et les mentions marginales.','Archives municipales de Metz',S.EMF7.url],
@@ -310,6 +313,60 @@ Dans le cadre de mes recherches familiales, je souhaiterais obtenir une copie, d
 Si une copie n’est pas possible, pourriez-vous m’indiquer les noms, prénoms, professions et lieux de résidence des parents, ainsi que les éventuelles mentions marginales de mariage et de décès ? Je cherche à vérifier si les parents sont Christian Breyer et Joséphine Sabine Trunzler, et si ce fils est le Chrétien Breyer qui s’est marié à Freyming en 1927 puis en 1936.
 
 Bien cordialement,
+Nicolas Pieper`);
+data.letters.push(`Betreff — Familienforschung – Heirat Mohr und Weis in Saarwellingen, 18. Januar 1882
+
+Sehr geehrte Damen und Herren,
+
+für meine Familienforschung möchte ich die Eltern eines Bergmanns aus Schwarzenholz ermitteln. Die Heiratsurkunde seiner Tochter Margareta Mohr vom 2. Januar 1904 in Sainte-Marie-aux-Chênes (Moselle), Nr. 1, nennt Jakob Mohr und Anna Weis in Pflugscheid.
+
+Ein Stammbaum nennt als mögliche Eheschließung dieses Paares den 18. Januar 1882 in Saarwellingen. Jakob soll am 3. Juni 1858, Anna am 13. August 1859 in Schwarzenholz geboren sein. Der Name der Braut kann auch Weiss oder Weiß geschrieben sein.
+
+Könnten Sie mir bitte mitteilen, ob der Heiratseintrag von 1882 vorhanden ist und welche Eltern der beiden Brautleute darin genannt werden? Eine einfache Auskunft mit Registernummer oder ein Hinweis auf das zuständige Archiv genügt mir. Ich bestelle keine beglaubigte Urkunde.
+
+Bitte teilen Sie mir etwaige Kosten vorab mit. Bitte beginnen Sie keine kostenpflichtige Recherche oder Reproduktion ohne meine ausdrückliche Zustimmung.
+
+Vielen Dank für Ihre Unterstützung.
+
+Mit freundlichen Grüßen
+Nicolas Pieper`);
+data.letters.push(`Betreff — Historisches Geburtsregister Püttlingen – Margareta Mohr, September 1883
+
+Sehr geehrte Damen und Herren,
+
+ich suche im historischen Geburtsregister von Püttlingen nach Margareta Mohr, Tochter des Bergmanns Jakob Mohr und seiner Ehefrau Anna Weis (auch Weiss oder Weiß).
+
+Ihre Heiratsurkunde vom 2. Januar 1904 in Sainte-Marie-aux-Chênes (Moselle), Nr. 1, nennt Püttlingen und den 29. September 1883. In einer Abschrift steht dagegen der 21. September. Könnten Sie mir bitte die Registernummer, den Geburtstag, die Namen und den damaligen Wohnort der Eltern sowie eventuelle Randvermerke mitteilen?
+
+Falls ein alphabetisches Namensverzeichnis vorliegt, interessiert mich auch ein möglicher Eintrag für Emil Peter Leydinger oder Leidinger um 1907, einen Sohn von Johann Leydinger und Margareta geb. Mohr. Er heiratete am 22. August 1928 in Freyming. Für diese zweite Frage genügt mir ein Hinweis auf ein zugängliches Register.
+
+Eine einfache Auskunft oder ein Verweis an das zuständige Archiv wäre sehr hilfreich. Ich bestelle keine beglaubigte Urkunde.
+
+Bitte teilen Sie mir etwaige Kosten vorab mit. Bitte beginnen Sie keine kostenpflichtige Recherche oder Reproduktion ohne meine ausdrückliche Zustimmung.
+
+Vielen Dank für Ihre Unterstützung.
+
+Mit freundlichen Grüßen
+Nicolas Pieper`);
+data.letters.push(`Betreff — Ahnenforschung in Pflugscheid – Anna Weis und Jakob Mohr, 1933 und 1937
+
+Sehr geehrte Damen und Herren,
+
+für meine Familienforschung möchte ich zwei Sterbeeinträge aus Pflugscheid, damals Güchenbach, überprüfen. Die Heiratsurkunde ihrer Tochter Margareta Mohr vom 2. Januar 1904 in Sainte-Marie-aux-Chênes (Moselle) nennt die Eheleute Jakob Mohr und Anna Weis in Pflugscheid.
+
+In einem Stammbaum finde ich folgende Angaben, die ich noch nicht durch die Originale belegen kann.
+
+Anna Weis (auch Weiss oder Weiß), Ehefrau von Jakob Mohr, geboren am 13. August 1859 in Schwarzenholz, soll am 28. April 1933 in Pflugscheid verstorben sein.
+
+Jakob Mohr, Bergmann, geboren am 3. Juni 1858 in Schwarzenholz, soll am 14. Oktober 1937 in Pflugscheid verstorben sein.
+
+Könnten Sie mir bitte die Registernummern sowie die Angaben zu Geburtsorten, Eltern, Ehepartner und anzeigender Person nennen, soweit sie aus den Einträgen hervorgehen? Falls erhalten, würde mir auch ein Hinweis auf eine historische Familienmeldekarte mit Kindern und Zu- oder Wegzügen helfen. Eine einfache Auskunft oder ein Verweis an das zuständige Archiv genügt mir.
+
+Bitte teilen Sie mir etwaige Kosten vorab mit. Bitte beginnen Sie keine kostenpflichtige Recherche oder Reproduktion ohne meine ausdrückliche Zustimmung.
+
+Vielen Dank für Ihre Unterstützung.
+
+Mit freundlichen Grüßen
 Nicolas Pieper`);
 function letter(i){let [,where,t,why,contact,url]=requests.find(r=>r[0]===i);modal(t,`<div class="eyebrow">${where}</div><p class="mt">${why}</p><p class="mt"><b>${contact}</b> · <a href="${url}" target="_blank" rel="noreferrer">Service ${ic('external')}</a></p><textarea id="model" rows="15" class="mt" aria-label="Demande modifiable">${e(data.letters[i])}</textarea><div class="row"><button class="btn" data-act="copy">Copier le texte</button><small>À compléter · aucun envoi automatique</small></div>`)}
 function archives(){return segments('archive',['Démarches','Sources','À vérifier'],archive)+[

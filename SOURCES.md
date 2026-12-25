@@ -2171,6 +2171,27 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | FK21 | [AD Moselle • Falck, mariage de François Zimmer et Anne Élisabeth Gaudiron, 1742, n° 272, à gauche, en partie caché par la dispense · 9 NUM /208ED/GG2, vue 32](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/32) | 4 |
 | FK22 | [AD Moselle • Falck, naissance d’Anne Angélique Zimmer, 30 juillet 1745, à droite · 9 NUM /208ED/GG2, vue 40](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/40) | 0 |
 | FK23 | [AD Moselle • Falck, mariage de Mathias Gaudiron et Marguerite Wagner, 16 novembre 1745, n° 329, à droite · 9 NUM /208ED/GG2, vue 42](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/42) | 6 |
+| SWM1 | [Commune de Saarwellingen • État civil, registres de mariages](https://www.saarwellingen.de/rathaus-und-buergerdienste/rathaus-verwaltung/standesamt) | 0 |
+| SWM2 | [Verein für Heimatkunde im Kreis Saarlouis • Bernd Gauer, Die Einwohner von Schwarzenholz vor 1906, édition sur CD n° 27, notice](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-schwarzenholz-vor-1906-2/) | 0 |
+| SWM3 | [Commune de Saarwellingen • Archives communales et bibliothèque d’histoire locale](https://www.saarwellingen.de/kultur-und-tourismus/gemeindearchiv-geschichte/gemeindearchiv) | 0 |
+| PUM1 | [Ville de Püttlingen • État civil, service des registres de naissance](https://www.puettlingen.de/rathaus-service/stadtverwaltung/standesamt) | 0 |
+| RIE1 | [Commune de Riegelsberg • État civil, service des registres de décès](https://www.riegelsberg.eu/fragen-antworten/was-erledige-ich-wo/standesamt) | 0 |
+| BWJ1 | [Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissances de 1837, p. 85, acte n° 39 · Johann Evangelist Walter, à droite](https://www.landesarchiv-bw.de/plink/?f=5-482246-163) | 0 |
+| BWJ2 | [Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, répertoire de 1837, Walter, Johann Evangelist à la lettre W](https://www.landesarchiv-bw.de/plink/?f=5-482246-164) | 0 |
+| BWJ3 | [Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, naissances des 15 et 16 août 1841 · Theresia Walter, fille d’Anton et de Barbara, à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482249-43) | 0 |
+| BWJ4 | [Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, naissances de 1841, n° 154 · Theresia Späth, de Haigerach, en bas à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482261-123) | 0 |
+| BWJ5 | [Filae • Bade, index des baptêmes, recherche Johann Walter, père Anton, mère Barbara Brüderle, 1830 à 1840](https://www.filae.com/search?ln=Walter&ffn=Anton&mln=Bruderle&mfn=Barbara&fn=Johann&sy=1830&ey=1840) | 0 |
+| BWJ6 | [Filae • Bade, Franziska Späth en 1839, recherche croisée sur les parents Magnus et Theresia Suhm](https://www.filae.com/search?ln=Spath&ffn=Magnus&mfn=Theresia&mln=Suhm&fn=Franziska&sy=1839&ey=1839) | 0 |
+| BWJ7 | [Filae • Bade, Theresia Späth en 1841, recherche croisée sur les parents Magnus et Theresia Suhm](https://www.filae.com/search?ln=Spath&ffn=Magnus&mfn=Theresia&mln=Suhm&fn=Theresia&sy=1841&ey=1841) | 0 |
+| BWJ8 | [LEO-BW • Reichenbach, les fermes isolées des vallées du Reichenbach et de la Haigerach](https://www.leo-bw.de/en-GB/detail-gis/-/Detail/details/ORT/labw_ortslexikon/10575/Reichenbach%20-%20Altgemeinde~Teilort) | 0 |
+| BWJ9 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1839, p. 651, n° 107 · Franziska Späth, de Haigerach, au milieu à droite](https://www.landesarchiv-bw.de/plink/?f=5-482257-349) | 0 |
+| BWJ10 | [Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariages, 1821, p. 2 · Anton Walter et Barbara Brüderle, en haut à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) | 0 |
+| BWJ11 | [Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, index des mariages de 1821 · Anton Walter, p. 2](https://www.landesarchiv-bw.de/plink/?f=5-482247-27) | 0 |
+| BWJ12 | [Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, mariages, 1828, p. 5, n° 9 · Magnus Späth et Theresia Suhm, en haut à droite](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) | 0 |
+| BWJ13 | [Filae • Bade, filtre croisé sur les parents et le conjoint de Anton Walter, fils de Joseph et Viktoria, mariage de 1821](https://www.filae.com/search?ln=Walter&fn=Anton&ffn=Joseph&mfn=Viktoria&pln=Bruderle&sy=1821&ey=1821) | 0 |
+| BWJ14 | [Filae • Bade, filtre croisé sur les parents et le conjoint de Barbara Brüderle, fille de Johannes et Ursula, mariage de 1821](https://www.filae.com/search?ln=Bruderle&fn=Barbara&ffn=Johannes&mfn=Ursula&pln=Walter&sy=1821&ey=1821) | 0 |
+| BWJ15 | [Filae • Bade, filtre croisé sur les parents et le conjoint de Magnus Späth, fils de Michael et Theresia Suhm, mariage de 1828](https://www.filae.com/search?ln=Spath&fn=Magnus&ffn=Michael&mfn=Theresia&mln=Suhm&pln=Suhm&sy=1828&ey=1828) | 0 |
+| BWJ16 | [Filae • Bade, filtre croisé sur les parents et le conjoint de Theresia Suhm, fille de Michael et Magdalena, mariage de 1828](https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Michael&mfn=Magdalena&pln=Spath&sy=1828&ey=1828) | 0 |
 
 ## Pistes annexes
 

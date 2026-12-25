@@ -17,6 +17,13 @@ assert.equal(numbers.size, letters.length);
 for(const [i] of requests) assert(letters[i]?.trim(), 'Lettre '+i);
 assert.match(letters[26],/mariage n° 29/);
 assert.match(sources.BR31.title,/mariages de .*Paul/);
+assert.match(letters[33],/18\. Januar 1882/);
+assert.match(letters[34],/29\. September 1883/);
+assert.match(letters[35],/Güchenbach/);
+for (const [anchor,ref] of Object.entries({johannwalter:'BWJ1',haigerach:'BWJ9',deuxtheresia:'BWJ3',antonwalter:'BWJ10',suhm:'BWJ12',troisregistres:'PUM1',livreschwarzenholz:'SWM2'})) {
+  const [key,section]=passagesDirects[anchor];
+  assert(dossiers[key].sections[section][2].includes(ref),anchor);
+}
 assert.match(letters[32],/Wallerchen.*14 avril 1905/);
 assert.match(sources.BRX6.url,/wucher-marianne/);
 assert.match(letters[31],/1675 W.*médaille/);
