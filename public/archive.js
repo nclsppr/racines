@@ -1,5 +1,7 @@
 let civic='https://www.freyming-merlebach.fr/',forbach='https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html',saar='https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/';
 const requests=[
+ [41,'Carling · Moselle','Le mariage de Marie Rose Moser','Vérifier si le décès du 2 avril 2008 donne le nom de Pierre Jean Leydinger.','État civil de Carling',S.MOS3.url],
+ [42,'Schmelz · Sarre','Les deux générations des Heck','Retrouver les parents de Peter et vérifier si Eva est sa fille dans les registres de Bettingen et Limbach.','Historischer Verein Schmelz',S.HVS6.url],
  [39,'Saint-Avold · Moselle','Les filiations Mundanjohl et Muller','Comparer les noms des parents de Guillaume Auguste, de Marguerite Julie et d’Ambroise dans les actes de décès.','État civil de Saint-Avold',S.SAVK1.url],
  [40,'Thannenkirch · Haut-Rhin','Les deux dates de Jean Joseph Fluck','Rechercher une mention du mariage avec Marguerite Muller en marge de la naissance de juin 1906.','Mairie de Thannenkirch',S.FLU69.url],
  [36,'Holz · Sarre','La naissance de Christian Breyer en 1858','Chercher le mariage de Nikolaus Breyer et de Maria Langenfeld en 1852 et vérifier la naissance de Christian le 31 octobre 1858.','État civil de Heusweiler',S.HSB1.url],
@@ -443,6 +445,29 @@ Pourriez-vous m’adresser une copie de la naissance de Jean Joseph ou Johann Jo
 Merci de me prévenir avant toute reproduction payante.
 
 Bien cordialement,
+Nicolas Pieper`);
+data.letters.push(`Objet — Carling, décès de Marie-Rose Moser le 2 avril 2008
+
+Madame, Monsieur,
+
+Je cherche à identifier Marie Rose Moser, qui a épousé Pierre Jean Leydinger à Freyming le 4 novembre 1949.
+
+Pourriez-vous m’adresser la copie de l’acte de décès n° 11 du 2 avril 2008 à Carling, au nom de Marie-Rose Moser, née le 1ᵉʳ avril 1928 à Freyming, ou me dire si cet acte nomme Pierre Jean Leydinger comme époux ?
+
+Merci de me prévenir avant toute reproduction payante.
+
+Bien cordialement,
+Nicolas Pieper`,`Betreff – Peter Heck und Agnes Brill in Bettingen und Limbach
+
+Sehr geehrte Damen und Herren,
+
+Peter Heck aus Bettingen, geboren 1753, heiratete am 25. April 1786 in Limbach Agnes Brill. Sie war zuvor mit Johann Klinkner verheiratet.
+
+Könnten Sie mir anhand der Schmelzer Einwohnerbücher oder des Traueintrags die Eltern dieses Peter Heck und möglichst sein Taufdatum nennen? Mich interessiert auch, ob Eva Heck, geboren 1791 in Limbach und 1816 mit Peter Langenfeld verheiratet, als Tochter dieses Paares verzeichnet ist.
+
+Schon eine kurze Auskunft mit der Familiennummer oder einer Seitenangabe wäre mir eine große Hilfe. Bitte beginnen Sie keine kostenpflichtige Recherche ohne meine Zustimmung.
+
+Vielen Dank und freundliche Grüße
 Nicolas Pieper`);
 function letter(i){let [,where,t,why,contact,url]=requests.find(r=>r[0]===i);modal(t,`<div class="eyebrow">${where}</div><p class="mt">${why}</p><p class="mt"><b>${contact}</b> · <a href="${url}" target="_blank" rel="noreferrer">Service ${ic('external')}</a></p><textarea id="model" rows="15" class="mt" aria-label="Demande modifiable">${e(data.letters[i])}</textarea><div class="row"><button class="btn" data-act="copy">Copier le texte</button><small>À compléter · aucun envoi automatique</small></div>`)}
 function archives(){return segments('archive',['Démarches','Sources','À vérifier'],archive)+[

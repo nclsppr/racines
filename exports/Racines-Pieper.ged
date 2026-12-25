@@ -22354,9 +22354,12 @@
 2 SOUR @SLY15@
 2 SOUR @SLY16@
 2 SOUR @SLY49@
-1 NOTE Épouse d’un Pierre Jean Leydinger le 4 novembre 1949 à Freyming. Le rapprochement avec le garçon né le 1ᵉʳ novembre 1928 reste à vérifier dans le mariage n° 104.
+1 NOTE Épouse d’un Pierre Jean Leydinger le 4 novembre 1949 à Freyming. Le rapprochement avec le garçon né le 1ᵉʳ novembre 1928 reste à vérifier dans le mariage n° 104. Une Marie-Rose Moser est née le 1ᵉʳ avril 1928 à Freymin
+2 CONC g et morte à Carling le 2 avril 2008. Il reste à identifier son époux dans l’acte de décès n° 11.
 1 SOUR @SLY15@
 1 SOUR @SLY16@
+1 SOUR @SMOS1@
+1 SOUR @SMOS2@
 0 @I960037@ INDI
 1 RESN privacy
 1 NAME Marcel /LUCAS/
@@ -25744,14 +25747,53 @@
 2 GIVN Jean Joseph
 2 SURN FLUCK
 1 SEX M
+1 OCCU Monteur en 1938, attribution probable
+2 SOUR @SMRGA@
+2 SOUR @SMRGC@
+2 SOUR @SMRGD@
+2 SOUR @SMRGE@
+2 SOUR @SMRGH@
+2 SOUR @SFLU70@
+2 SOUR @SFLU71@
 1 FAMS @F964036@
-1 NOTE Le mariage le donne né en 1904, le décès en 1906. Un Jean Joseph né à Thannenkirch le 24 juin 1906 et mort à Forbach le 6 juin 1972 correspond aux noms des époux. Vérifier la marge de l’acte de naissance.
+1 NOTE La chronique des naissances de mai 1938 donne un monteur de ce nom pour père de Claude Ambroise Antoine. Le mariage le donne né en 1904, le décès en 1906. Un Jean Joseph né à Thannenkirch le 24 juin 1906 et mort à Forbach le 6 jui
+2 CONC n 1972 correspond aux noms des époux. Vérifier la marge de l’acte de naissance.
 1 SOUR @SMRGA@
 1 SOUR @SMRGC@
 1 SOUR @SMRGD@
 1 SOUR @SMRGE@
 1 SOUR @SMRGH@
 1 SOUR @SFLU70@
+1 SOUR @SFLU71@
+0 @I965076@ INDI
+1 NAME Claude Ambroise Antoine /FLUCK/
+2 GIVN Claude Ambroise Antoine
+2 SURN FLUCK
+1 SEX M
+1 BIRT
+2 DATE 6 MAY 1938
+2 PLAC Merlebach
+2 SOUR @SFLU71@
+2 SOUR @SFLU72@
+2 SOUR @SFLU73@
+2 SOUR @SMRGA@
+2 SOUR @SMRGC@
+1 DEAT
+2 DATE 2 MAR 2017
+2 PLAC Freyming-Merlebach
+2 SOUR @SFLU71@
+2 SOUR @SFLU72@
+2 SOUR @SFLU73@
+2 SOUR @SMRGA@
+2 SOUR @SMRGC@
+1 FAMC @F964036@
+2 STAT challenged
+1 NOTE La chronique de mai nomme son père, le monteur Jean Joseph Fluck. Le mariage avec Marguerite Muller en novembre 1937 fait d’elle sa mère probable. Il reste à lire le nom des deux parents dans un acte.
+1 SOUR @SFLU71@
+1 SOUR @SFLU72@
+1 SOUR @SFLU73@
+1 SOUR @SMRGA@
+1 SOUR @SMRGC@
 0 @I965075@ INDI
 1 NAME Marianne /TOMCZAK/
 2 GIVN Marianne
@@ -32127,16 +32169,14 @@
 2 GIVN Jacques
 2 SURN ALBRECHT
 1 SEX M
-1 BAPM
-2 DATE 7 JUL 1895
-2 PLAC Guerting
-2 SOUR @SKP16@
+1 NOTE Jacobs donne le 7 juillet 1895 pour son baptême à Guerting. La table de Guerting mentionne en juillet un Jakob Albrecht au n° 11. Les deux jours visibles, 15 et 17, sont postérieurs à ce baptême. Vérifier les originaux.
 1 DEAT
 2 DATE 9 MAY 1968
 2 PLAC Saint-Avold
 2 SOUR @SKP16@
 1 FAMS @F930005@
 1 SOUR @SKP16@
+1 SOUR @SGUE59@
 0 @I930021@ INDI
 1 NAME Madeleine /BECKER/
 2 GIVN Madeleine
@@ -34641,6 +34681,7 @@
 0 @F964036@ FAM
 1 HUSB @I965074@
 1 WIFE @I965070@
+1 CHIL @I965076@
 1 MARR
 2 DATE 26 NOV 1937
 2 PLAC Merlebach
@@ -48832,4 +48873,46 @@
 0 @SMRGI@ SOUR
 1 TITL Insee via Acte-Décès • Marianne Tomczak, née en Allemagne en octobre 1920, décès à Sarralbe le 21 avril 2007, n° 45
 1 NOTE https://www.acte-deces.fr/recherche-deces-famille-tomczak
+0 @SMOS1@ SOUR
+1 TITL Insee • Fichier des décès de 2008, ligne MOSER*MARIE-ROSE, naissance à Freyming (57240) et décès à Carling (57123), acte n° 11
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191225/deces-2008.txt
+0 @SMOS2@ SOUR
+1 TITL Insee via Acte-Décès • Marie-Rose Moser, du 1ᵉʳ avril 1928 au 2 avril 2008
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-moser
+0 @SMOS3@ SOUR
+1 TITL Annuaire de l’administration • Mairie de Carling, Moselle
+1 NOTE https://lannuaire.service-public.gouv.fr/grand-est/moselle/cd0d8a65-5761-40de-8626-338072cbf5a3
+0 @SFLU71@ SOUR
+1 TITL Metzer freies Journal, 9 juin 1938, p. 6 • Merlebach, naissances de mai, Claude Ambroise Antoine et Jean Joseph Fluck, monteur
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dzlrdzmt1wcg9d78/p6
+0 @SFLU72@ SOUR
+1 TITL Insee • Fichier des décès de 2017, ligne FLUCK*CLAUDE AMBROISE ANTOINE, né à Merlebach (57458) et mort à Freyming-Merlebach (57240), acte n° 53
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192304/deces-2017.txt
+0 @SFLU73@ SOUR
+1 TITL Insee via Acte-Décès • Claude Ambroise Antoine Fluck, décès du 2 mars 2017 à Freyming-Merlebach, n° 53
+1 NOTE https://www.acte-deces.fr/acte-de-deces-freyming-merlebach-2017
+0 @SGUE59@ SOUR
+1 TITL AD Moselle • Guerting, Jakob Albrecht, juillet 1895, n° 11, première ligne de droite · 8E277, vue 59
+1 NOTE https://www.archives57.com/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad57.diffusion%2Fimages%2FTD%2FGUERTING%2F8E277%2FFRAD057_8E277_0059.jpg&HEI=2100&QLT=80&CVT=JPG
+0 @SHVS1@ SOUR
+1 TITL Historischer Verein Schmelz • Registres de Bettingen, Hüttersdorf et Limbach sur FamilySearch, guide du 8 juillet 2025
+1 NOTE https://historischer-verein-schmelz.de/index.php/aktuelles/146-kirchenbuecher-und-zivilstandsregister-bei-familysearch
+0 @SHVS2@ SOUR
+1 TITL Historischer Verein Schmelz • Baptêmes de Bettingen de 1747 à 1764, film 1 051 503, p. 1
+1 NOTE https://historischer-verein-schmelz.de/images/attachments/Kirchenb%C3%BCcher_-_Bettingen_-_H%C3%BCttersdorf_-_Limbach_-_Familysearch_-_Adressen.pdf#page=1
+0 @SHVS3@ SOUR
+1 TITL Historischer Verein Schmelz • Registres paroissiaux de Limbach, film 1 051 504, articles 1 à 5, p. 6
+1 NOTE https://historischer-verein-schmelz.de/images/attachments/Kirchenb%C3%BCcher_-_Bettingen_-_H%C3%BCttersdorf_-_Limbach_-_Familysearch_-_Adressen.pdf#page=6
+0 @SHVS4@ SOUR
+1 TITL FamilySearch • Paroisse catholique de Bettingen, baptêmes, groupe d’images 008112531
+1 NOTE https://www.familysearch.org/en/search/film/008112531?cat=68088&i=0
+0 @SHVS5@ SOUR
+1 TITL FamilySearch • Paroisse catholique de Limbach, mariages et baptêmes, groupe d’images 007992302
+1 NOTE https://www.familysearch.org/en/search/film/007992302?cat=68092&i=0
+0 @SHVS6@ SOUR
+1 TITL Historischer Verein Schmelz • Société d’histoire locale, contact de l’association
+1 NOTE https://historischer-verein-schmelz.de/index.php/der-verein/36-kontakt
+0 @SHVS7@ SOUR
+1 TITL Inge Riedel • Die Einwohner von Außen, Bettingen, Goldbach und Gresaubach vor 1815, catalogue de la Vereinigung für die Heimatkunde im Landkreis Saarlouis
+1 NOTE https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-aussen-bettingen-goldbach-und-gresaubach-vor-1815/
 0 TRLR

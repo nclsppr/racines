@@ -2295,6 +2295,20 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MRGG | [Filae • Ambroise Muller cité dans le décès de Marianne Tomczak en 2007](https://www.filae.com/search?ln=Muller&fn=Ambroise&pln=Tomczak&pfn=Marianne&sy=2007&ey=2007&yf=5) | 0 |
 | MRGH | [Filae • Marguerite Muller citée dans le décès de Jean Joseph Fluck en 1972](https://www.filae.com/search?ln=Muller&fn=Marguerite&pln=Fluck&pfn=Jean+Joseph&sy=1972&ey=1972&yf=5) | 0 |
 | MRGI | [Insee via Acte-Décès • Marianne Tomczak, née en Allemagne en octobre 1920, décès à Sarralbe le 21 avril 2007, n° 45](https://www.acte-deces.fr/recherche-deces-famille-tomczak) | 0 |
+| MOS1 | [Insee • Fichier des décès de 2008, ligne MOSER*MARIE-ROSE, naissance à Freyming (57240) et décès à Carling (57123), acte n° 11](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191225/deces-2008.txt) | 0 |
+| MOS2 | [Insee via Acte-Décès • Marie-Rose Moser, du 1ᵉʳ avril 1928 au 2 avril 2008](https://www.acte-deces.fr/recherche-deces-famille-moser) | 0 |
+| MOS3 | [Annuaire de l’administration • Mairie de Carling, Moselle](https://lannuaire.service-public.gouv.fr/grand-est/moselle/cd0d8a65-5761-40de-8626-338072cbf5a3) | 0 |
+| FLU71 | [Metzer freies Journal, 9 juin 1938, p. 6 • Merlebach, naissances de mai, Claude Ambroise Antoine et Jean Joseph Fluck, monteur](https://kiosque.limedia.fr/ark:/79345/dzlrdzmt1wcg9d78/p6) | 0 |
+| FLU72 | [Insee • Fichier des décès de 2017, ligne FLUCK*CLAUDE AMBROISE ANTOINE, né à Merlebach (57458) et mort à Freyming-Merlebach (57240), acte n° 53](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192304/deces-2017.txt) | 0 |
+| FLU73 | [Insee via Acte-Décès • Claude Ambroise Antoine Fluck, décès du 2 mars 2017 à Freyming-Merlebach, n° 53](https://www.acte-deces.fr/acte-de-deces-freyming-merlebach-2017) | 0 |
+| GUE59 | [AD Moselle • Guerting, Jakob Albrecht, juillet 1895, n° 11, première ligne de droite · 8E277, vue 59](https://www.archives57.com/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad57.diffusion%2Fimages%2FTD%2FGUERTING%2F8E277%2FFRAD057_8E277_0059.jpg&HEI=2100&QLT=80&CVT=JPG) | 0 |
+| HVS1 | [Historischer Verein Schmelz • Registres de Bettingen, Hüttersdorf et Limbach sur FamilySearch, guide du 8 juillet 2025](https://historischer-verein-schmelz.de/index.php/aktuelles/146-kirchenbuecher-und-zivilstandsregister-bei-familysearch) | 0 |
+| HVS2 | [Historischer Verein Schmelz • Baptêmes de Bettingen de 1747 à 1764, film 1 051 503, p. 1](https://historischer-verein-schmelz.de/images/attachments/Kirchenb%C3%BCcher_-_Bettingen_-_H%C3%BCttersdorf_-_Limbach_-_Familysearch_-_Adressen.pdf#page=1) | 0 |
+| HVS3 | [Historischer Verein Schmelz • Registres paroissiaux de Limbach, film 1 051 504, articles 1 à 5, p. 6](https://historischer-verein-schmelz.de/images/attachments/Kirchenb%C3%BCcher_-_Bettingen_-_H%C3%BCttersdorf_-_Limbach_-_Familysearch_-_Adressen.pdf#page=6) | 0 |
+| HVS4 | [FamilySearch • Paroisse catholique de Bettingen, baptêmes, groupe d’images 008112531](https://www.familysearch.org/en/search/film/008112531?cat=68088&i=0) | 0 |
+| HVS5 | [FamilySearch • Paroisse catholique de Limbach, mariages et baptêmes, groupe d’images 007992302](https://www.familysearch.org/en/search/film/007992302?cat=68092&i=0) | 0 |
+| HVS6 | [Historischer Verein Schmelz • Société d’histoire locale, contact de l’association](https://historischer-verein-schmelz.de/index.php/der-verein/36-kontakt) | 0 |
+| HVS7 | [Inge Riedel • Die Einwohner von Außen, Bettingen, Goldbach und Gresaubach vor 1815, catalogue de la Vereinigung für die Heimatkunde im Landkreis Saarlouis](https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-aussen-bettingen-goldbach-und-gresaubach-vor-1815/) | 0 |
 
 ## Pistes annexes
 

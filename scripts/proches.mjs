@@ -89,6 +89,12 @@ for(const id of [960038,960255]){
 assert.equal(kinship.get(6).get(960038).possible,true);
 assert.equal(kinship.get(920001).get(960037).possible,true);
 assert.equal(kinship.get(930003).get(960036).possible,true);
+assert.equal(relatives[960036].died,'');
+assert(relatives[960036].sources.includes('MOS1'));
+assert.equal(relatives[965076].born,'6 mai 1938');
+assert(kinship.get(965076).get(965070).possible);
+assert(relatives[965076].sources.includes('FLU71'));
+assert(!relatives[930020].baptism);
 assert.equal(kinship.get(930022).get(930004).role,'Parents');
 assert.equal(kinship.get(930004).get(6).possible,true);
 assert.equal(kinship.get(920001).get(5).possible,true);
