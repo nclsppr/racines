@@ -594,9 +594,9 @@ Sources · [APD27](https://archives.paris.fr/_recherche-images/show/425065/image
 
 ### Une naissance rue Stoll
 
-À Thionville, le 10 octobre 1939, Le Messin félicite les Crouvoisier de la rue Stoll pour la naissance d’un garçon. Huit jours plus tard, la rubrique d’état civil donne les prénoms du nouveau-né, André Marcel, et ceux de son père, Jules Joseph, déjà retraité. André Marcel était né le 8 octobre. L’index des décès permet de le retrouver à Basse-Ham en juin 2006. Il reste à vérifier que son père est le Jules Joseph originaire de Donnelay.
+À Thionville, le 10 octobre 1939, Le Messin félicite les Crouvoisier de la rue Stoll pour la naissance d’un garçon. Huit jours plus tard, la rubrique d’état civil donne les prénoms du nouveau-né, André Marcel, et ceux de son père, Jules Joseph, déjà retraité. Dans L’Est Républicain, on retrouve le bébé entre Marie-Claire Krebs et Gilbert-Gabriel Bouster, au même rang que dans Le Lorrain. Les journaux reprennent la même liste d’état civil. L’index des décès donne sa naissance le 8 octobre 1939 et son décès le 24 juin 2006 à Basse-Ham, acte n° 15. Il reste à vérifier que son père est le Jules Joseph originaire de Donnelay.
 
-Sources · [APD29](https://kiosque.limedia.fr/ark:/79345/d4dp7vs1n5pxdb0l/p2) · [APD30](https://kiosque.limedia.fr/ark:/79345/d4d42cf6w8xh5rct/p3) · [APD31](https://kiosque.limedia.fr/ark:/79345/dk9csldp69l50pq6/p2) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
+Sources · [APD29](https://kiosque.limedia.fr/ark:/79345/d4dp7vs1n5pxdb0l/p2) · [APD30](https://kiosque.limedia.fr/ark:/79345/d4d42cf6w8xh5rct/p3) · [APD31](https://kiosque.limedia.fr/ark:/79345/dk9csldp69l50pq6/p2) · [CJT1](https://kiosque.limedia.fr/ark:/31124/d4nkqk5wv84s6057/p4) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
 
 ### Deux familles de Juvelize en Haute-Garonne
 
@@ -843,6 +843,36 @@ Sources · [CIN1977](https://static.data.gouv.fr/resources/fichier-des-personnes
 Pour retrouver le gendarme à cheval dont se souvient la famille, il faudra peut-être ouvrir l’un des cartons revenus de Moscou. Pendant la guerre, les forces allemandes saisissent des archives françaises. L’Armée rouge les récupère en 1945. En novembre 2004, le service historique de la gendarmerie reçoit dix-neuf cartons et un fichier papier. À la page 18 de l’inventaire, la lettre C tient sur une ligne. La cote GD 2007 ZM 1/360056 réunit des dossiers de sous-officiers de la 4ᵉ légion de garde républicaine mobile pour les années 1931 à 1940. Cette légion avait une compagnie à Dieuze. Parmi les pièces conservées dans cette série, on trouve des états de service et des extraits de mariage. Si le dossier de Joseph y figure, deux dates permettront de le reconnaître. Sa naissance à Juvelize le 3 novembre 1896 et son mariage avec Élise Hübsch à Riedseltz le 22 mai 1923.
 
 Sources · [GRM5](https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGD_REP_GD_Fonds-MOSCOU.pdf#page=18) · [GRM6](https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGD_REP_GD_Fonds-MOSCOU.pdf#page=4) · [GRM3](http://garde.rep.mobile.57.free.fr/repargrm39.htm) · [GRM4](http://garde.rep.mobile.57.free.fr/implantation.html) · [GRM7](http://garde.rep.mobile.57.free.fr/organisation.htm) · GRM1 · [CJ1](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/27) · [CF61](https://archives67.alsace.eu/ark:/78665/2059837/img:FRAD067_0098NUM40000224_08)
+
+### Le 4, rue Stoll, avant et après la guerre
+
+Pour passer du carnet des naissances au registre du commerce de Thionville, gardez le numéro de la maison. En 1939, les journaux y situent le père d’André Marcel. En juin 1946, un autre Crouvoisier y installe le siège de son entreprise. S’agit-il d’un frère aîné d’André ? Il faudrait retrouver la composition du foyer dans un recensement et les noms des parents dans les actes de naissance.
+
+Sources · [APD30](https://kiosque.limedia.fr/ark:/79345/d4d42cf6w8xh5rct/p3) · [CJT1](https://kiosque.limedia.fr/ark:/31124/d4nkqk5wv84s6057/p4) · [CJT2](https://kiosque.limedia.fr/ark:/79345/dkvl0tf21fw54htg/p4) · [CJT3](https://kiosque.limedia.fr/ark:/79345/dfv4rw121pt0rl9b/p8) · [KTC20](https://deces.matchid.io/id/4em5Fz1qItR7) · [KTC21](https://deces.matchid.io/id/v6qq2VhVd5Hj) · [CF63](https://archives67.alsace.eu/ark:/78665/2089261/img:FRAD067_0098NUM46300264_02) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier)
+
+### Une Apolline parmi les onze élus
+
+Le lien avec notre famille reste à établir. Dans la rubrique « Canton de Dieuze » du 28 avril 1953, descendez jusqu’à Guéblange-lès-Dieuze. Le journal annonce les élus par « MM. ». Lisez pourtant les trois derniers noms. Entre André Voinot et Marcel Thomas, on trouve Apolline Crouvoisier. Sur les 74 inscrits, 68 ont voté, soit 91,9 % de participation. On compte autant de suffrages exprimés. Le journal ne donne pas le score d’Apolline. À Juvelize, Apolline Léa Crouvoisier est née le 9 juillet 1914. Elle aurait eu 38 ans au moment du scrutin. Il faudrait retrouver sa date de naissance dans la liste électorale de Guéblange. Son rattachement à la famille de Victor Crouvoisier reste lui aussi à vérifier.
+
+Sources · [CJA1](https://kiosque.limedia.fr/ark:/79345/dvr7cxgbhghg7pb5/p7) · [CF4](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) · [DGC52](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=lea+appoline) · [DGC48](https://gw.geneanet.org/domnaute?lang=en&n=crouvoisier&p=victor)
+
+### Une tombola pour assurer les joueurs
+
+À Falck, en janvier 1937, les commerçants et les amis du club ont offert des lots. La recette de la tombola doit servir surtout à assurer les joueurs en cas d’accident. Le journal félicite le président de l’A. S. Falck, M. Crouvoisier, préposé des douanes. Même nom, même métier que J.-J. Crouvoisier, le médaillé de Thionville. En novembre, le compte rendu de l’assemblée du club donne pour premier président « Crouvoisier A. ». Cette initiale invite à rechercher un autre douanier. Pour connaître le prénom du président de janvier, il faudrait retrouver le registre du club.
+
+Sources · [CJF1](https://kiosque.limedia.fr/ark:/79345/d2pq5b25jtm72gkm/p4) · [CJF2](https://kiosque.limedia.fr/ark:/79345/dhvggvp7hkwtx40k/p4) · [EVD1](https://kiosque.limedia.fr/ark:/79345/dw3szj19j79nq5cw/p3) · [EVD2](https://kiosque.limedia.fr/ark:/79345/dggmqd28x0hf4bhm/p2)
+
+### Les prestidigitateurs de la garde de Dieuze
+
+Le lendemain de Noël 1938, dans la salle du mess de Dieuze, la 7ᵉ compagnie a réuni les familles. Les enfants chantent, récitent et dansent. On entend les trompettes et l’orchestre. Les gardes chantent, eux aussi, et font des tours de magie. Une collecte est remise au maire pour les habitants dans le besoin. La matinée finit par une distribution de jouets et de friandises à 138 enfants. Le 30 décembre, Le Lorrain et Le Messin racontent la fête presque mot pour mot. Un seul chiffre change le montant de la collecte. À la septième colonne du Lorrain, on lit 135 francs et 35 centimes. À la cinquième du Messin, 139 francs et 35 centimes. Les deux journaux s’accordent sur le nombre d’enfants. Aucun ne donne leurs noms ni celui de Joseph Crouvoisier.
+
+Sources · [GRM9](https://kiosque.limedia.fr/ark:/79345/dv6wf9b44k6z33k3/p4) · [GRM8](https://kiosque.limedia.fr/ark:/79345/dmcp0pjq7nbrzs6b/p4) · [GRM3](http://garde.rep.mobile.57.free.fr/repargrm39.htm) · GRM1 · [CPR9](https://kiosque.limedia.fr/ark:/79345/drdp800s06r9qqp6/p4)
+
+### Des cors de chasse dans la forêt
+
+À Dieuze, en juillet 1933, le public entend la musique venir des bois. On y a installé des cors de chasse pour la fête hippique. Six gardes du 91ᵉ peloton croisent le sabre à cheval. Pour finir, les cavaliers de la garde de Dieuze battent au polo le 8ᵉ dragons de Lunéville. Quatre mois plus tard, la naissance d’un fils vaut au garde Crouvoisier quelques lignes dans Le Messin. La famille y reconnaît Joseph. Le récit du concours ne donne pas les noms des cavaliers.
+
+Sources · [GRM10](https://kiosque.limedia.fr/ark:/79345/d220bp83f8jqfjsn/p4) · [CPR9](https://kiosque.limedia.fr/ark:/79345/drdp800s06r9qqp6/p4) · GRM1 · [GRM4](http://garde.rep.mobile.57.free.fr/implantation.html)
 
 ## [La famille Hübsch à Riedseltz](https://racines.pieper.fr/#hubsch)
 

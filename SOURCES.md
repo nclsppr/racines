@@ -3114,7 +3114,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | APD27 | [Archives de Paris • XIVᵉ, décès de Marie Lucie Crouvoisier, épouse de Pierre Martinie, acte n° 4188 du 1ᵉʳ octobre 1963, 14D 543, vue 22 en haut à droite](https://archives.paris.fr/_recherche-images/show/425065/image/302186/21/full/full/0/default.jpg) | 0 |
 | APD28 | [Archives de Paris • XIVᵉ, table des décès de 1955 à 1964, V11E 460, page 461, vue 3, n° 4188](https://archives.paris.fr/_recherche-images/show/90194/image/84729/2/full/full/0/default.jpg) | 0 |
 | APD29 | [Le Messin, 10 octobre 1939, p. 2 • Carnet rose de Thionville, naissance d’un fils chez Jules Crouvoisier, rue Stoll](https://kiosque.limedia.fr/ark:/79345/d4dp7vs1n5pxdb0l/p2) | 0 |
-| APD30 | [Le Lorrain, 17 octobre 1939, p. 3 • Naissances à Thionville, André Marcel, fils de Jules Joseph Crouvoisier](https://kiosque.limedia.fr/ark:/79345/d4d42cf6w8xh5rct/p3) | 0 |
+| APD30 | [Le Lorrain, 17 octobre 1939, p. 3 • État civil de Thionville du 2 au 16 octobre, André Marcel, fils de Jules-Joseph Crouvoisier, retraité, 4, rue Stoll](https://kiosque.limedia.fr/ark:/79345/d4d42cf6w8xh5rct/p3) | 0 |
 | APD31 | [Le Messin, 18 octobre 1939, p. 2 • État civil de Thionville, André Marcel Crouvoisier et son père Jules Joseph, retraité](https://kiosque.limedia.fr/ark:/79345/dk9csldp69l50pq6/p2) | 0 |
 | GTD0 | [Geneanet • hthomas, Joseph CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&oc=1&p=joseph) | 0 |
 | GTD1 | [Geneanet • hthomas, Germain CROUVOISIER](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=germain) | 3 |
@@ -6679,6 +6679,15 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RFM5 | [Le Lorrain, 26 février 1939, p. 5, col. 2 et 3 • Cinq mères à Freyming, Ernestine Keller, Élisabeth Potier, Christine Schmidt, Louise Bertrand et Madeleine Blaumeiser](https://kiosque.limedia.fr/ark:/79345/ddxgr9fqmhvs3z46/p5) | 0 |
 | RFM6 | [Metzer freies Journal, n° 224 du 26 septembre 1937, vue 6, dernière colonne • Bal de la kermesse, reprise de l’ancienne salle Geschwind par le couple Gabrys](https://kiosque.limedia.fr/ark:/79345/dsmjccgxf16t310s/p6) | 0 |
 | RFM7 | [Le Républicain lorrain, 15 mai 1939, p. 9, col. 5 • Conseil municipal de Freyming, subvention de l’harmonie et uniformes des pompiers](https://kiosque.limedia.fr/ark:/79345/dg71mqlr5bfrw9wn/p9) | 0 |
+| CJT1 | [L’Est Républicain, 18 octobre 1939, p. 4 • Thionville, naissances, André-Marcel Crouvoisier au 4, rue Stoll, entre Marie-Claire Krebs et Gilbert-Gabriel Bouster](https://kiosque.limedia.fr/ark:/31124/d4nkqk5wv84s6057/p4) | 0 |
+| CJT2 | [Le Républicain lorrain, 25 août 1946, vue 4, col. 1 • Tribunal cantonal de Thionville, registre du commerce, juin 1946, A 4694, René-Henri Crouvoisier, 4, rue Stoll](https://kiosque.limedia.fr/ark:/79345/dkvl0tf21fw54htg/p4) | 0 |
+| CJT3 | [Le Républicain lorrain, 23 janvier 1953, p. 8, en haut à droite • Registre du commerce de Thionville, novembre 1952, A 8451, Roger Crouvoisier, rue des Cordiers](https://kiosque.limedia.fr/ark:/79345/dfv4rw121pt0rl9b/p8) | 0 |
+| CJA1 | [Le Républicain lorrain, 28 avril 1953, p. 7 • Canton de Dieuze, résultats de Guéblange-lès-Dieuze, Apolline Crouvoisier parmi les onze élus, avant Lindre-Haute](https://kiosque.limedia.fr/ark:/79345/dvr7cxgbhghg7pb5/p7) | 0 |
+| CJF1 | [Metzer freies Journal, 22 janvier 1937, vue 4 • Falck, Sportliches, la tombola de l’A. S. Falck et son président, M. Crouvoisier, préposé des douanes](https://kiosque.limedia.fr/ark:/79345/d2pq5b25jtm72gkm/p4) | 0 |
+| CJF2 | [Metzer freies Journal, 9 novembre 1937, vue 4 • Falck, Von der Versammlung der A. S. F., composition du nouveau bureau du club](https://kiosque.limedia.fr/ark:/79345/dhvggvp7hkwtx40k/p4) | 0 |
+| GRM8 | [Le Lorrain, 30 décembre 1938, p. 4, col. 7 • Dieuze, la fête de l’Arbre de Noël de la Garde républicaine, 7ᵉ compagnie, 138 enfants](https://kiosque.limedia.fr/ark:/79345/dmcp0pjq7nbrzs6b/p4) | 0 |
+| GRM9 | [Le Messin, 30 décembre 1938, p. 4, col. 5 • Dieuze, la fête de l’arbre de Noël de la Garde républicaine dans la salle du mess, 138 enfants](https://kiosque.limedia.fr/ark:/79345/dv6wf9b44k6z33k3/p4) | 0 |
+| GRM10 | [Le Lorrain, 11 juillet 1933, p. 4, col. 6 • Dieuze, six gardes du 91ᵉ peloton, match de polo contre le 8ᵉ dragons de Lunéville et cors de chasse dans la forêt](https://kiosque.limedia.fr/ark:/79345/d220bp83f8jqfjsn/p4) | 0 |
 
 ## Pistes annexes
 

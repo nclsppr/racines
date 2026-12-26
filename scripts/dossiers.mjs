@@ -231,6 +231,17 @@ assert(dossiers.journaux.sections[passagesDirects.garderepublicain[1]][2].includ
 assert(!people[14].sources.includes('GLZ1'));
 assert.match(letters[50],/Sulzbach.*1\. September 1821/);
 assert.match(letters[51],/B 03\. 04\.3/);
+// Les journaux identifient les lieux et les événements. Les parentés restent à vérifier.
+for(const [anchor,refs] of Object.entries({
+  quatrestoll:['CJT1','CJT2','CJT3','KTC20','KTC21','CF63'],
+  apolline1953:['CJA1','CF4'], tombolafalck:['CJF1','CJF2','EVD1'], noeldieuze:['GRM8','GRM9'], polodieuze:['GRM10','CPR9']
+})){
+  const [book,i]=passagesDirects[anchor];
+  assert.equal(book,'crouvoisier');
+  const dossier=dossiers[book];
+  assert(dossier.paths.some(([,rows])=>rows.some(([n])=>n===i)),anchor);
+  for(const ref of refs)assert(dossier.sections[i][2].includes(ref),anchor+' / '+ref);
+}
 // Les verriers de la Forêt-Noire et les trois récits Crouvoisier du 26 décembre 2026.
 for (const [anchor,ref] of Object.entries({"hansschmid": "ROT1", "quatrefreres": "ROT1", "peterschmid": "ROT1", "samuelschmid": "ROT1", "grunwald1660": "VSO17", "entlebuch": "SGW2", "achat1759": "VSO4", "potasse": "VSO18", "amende1763": "VSO19", "antoinette": "VSO15", "mariageseugene": "VSO16", "mersey1833": "SMF1", "flandre1918": "ICR1", "woippy1927": "GDM1", "evade1928": "EVD1"})){
   const [key,index]=passagesDirects[anchor];

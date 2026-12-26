@@ -44380,18 +44380,22 @@
 2 SOUR @SCF4@
 2 SOUR @SDGC52@
 2 SOUR @SDGC48@
+2 SOUR @SCJA1@
 1 DEAT
 2 DATE 3 FEB 2000
 2 PLAC Mallemort, Bouches-du-Rhône, France
 2 SOUR @SCF4@
 2 SOUR @SDGC52@
 2 SOUR @SDGC48@
+2 SOUR @SCJA1@
 1 FAMC @F964144@
 2 STAT challenged
-1 NOTE Le fichier de décès donne Apolline Léa, acte n° 4. Dominique Graffard inverse les prénoms et propose un mariage Courteau. Filiation à confirmer.
+1 NOTE Le fichier de décès donne Apolline Léa, acte n° 4. Dominique Graffard inverse les prénoms et propose un mariage Courteau. Sa filiation reste à vérifier. Est-ce elle que le journal cite parmi les élus de Guéblange-lès-Dieuze e
+2 CONC n avril 1953 ? La liste électorale de 1953 permettrait de comparer les dates de naissance.
 1 SOUR @SCF4@
 1 SOUR @SDGC52@
 1 SOUR @SDGC48@
+1 SOUR @SCJA1@
 0 @I965488@ INDI
 1 NAME Magdeleine /CROUVOISIER/
 2 GIVN Magdeleine
@@ -108594,7 +108598,7 @@
 1 TITL Le Messin, 10 octobre 1939, p. 2 • Carnet rose de Thionville, naissance d’un fils chez Jules Crouvoisier, rue Stoll
 1 NOTE https://kiosque.limedia.fr/ark:/79345/d4dp7vs1n5pxdb0l/p2
 0 @SAPD30@ SOUR
-1 TITL Le Lorrain, 17 octobre 1939, p. 3 • Naissances à Thionville, André Marcel, fils de Jules Joseph Crouvoisier
+1 TITL Le Lorrain, 17 octobre 1939, p. 3 • État civil de Thionville du 2 au 16 octobre, André Marcel, fils de Jules-Joseph Crouvoisier, retraité, 4, rue Stoll
 1 NOTE https://kiosque.limedia.fr/ark:/79345/d4d42cf6w8xh5rct/p3
 0 @SAPD31@ SOUR
 1 TITL Le Messin, 18 octobre 1939, p. 2 • État civil de Thionville, André Marcel Crouvoisier et son père Jules Joseph, retraité
@@ -119366,4 +119370,31 @@
 0 @SRFM7@ SOUR
 1 TITL Le Républicain lorrain, 15 mai 1939, p. 9, col. 5 • Conseil municipal de Freyming, subvention de l’harmonie et uniformes des pompiers
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dg71mqlr5bfrw9wn/p9
+0 @SCJT1@ SOUR
+1 TITL L’Est Républicain, 18 octobre 1939, p. 4 • Thionville, naissances, André-Marcel Crouvoisier au 4, rue Stoll, entre Marie-Claire Krebs et Gilbert-Gabriel Bouster
+1 NOTE https://kiosque.limedia.fr/ark:/31124/d4nkqk5wv84s6057/p4
+0 @SCJT2@ SOUR
+1 TITL Le Républicain lorrain, 25 août 1946, vue 4, col. 1 • Tribunal cantonal de Thionville, registre du commerce, juin 1946, A 4694, René-Henri Crouvoisier, 4, rue Stoll
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dkvl0tf21fw54htg/p4
+0 @SCJT3@ SOUR
+1 TITL Le Républicain lorrain, 23 janvier 1953, p. 8, en haut à droite • Registre du commerce de Thionville, novembre 1952, A 8451, Roger Crouvoisier, rue des Cordiers
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dfv4rw121pt0rl9b/p8
+0 @SCJA1@ SOUR
+1 TITL Le Républicain lorrain, 28 avril 1953, p. 7 • Canton de Dieuze, résultats de Guéblange-lès-Dieuze, Apolline Crouvoisier parmi les onze élus, avant Lindre-Haute
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dvr7cxgbhghg7pb5/p7
+0 @SCJF1@ SOUR
+1 TITL Metzer freies Journal, 22 janvier 1937, vue 4 • Falck, Sportliches, la tombola de l’A. S. Falck et son président, M. Crouvoisier, préposé des douanes
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d2pq5b25jtm72gkm/p4
+0 @SCJF2@ SOUR
+1 TITL Metzer freies Journal, 9 novembre 1937, vue 4 • Falck, Von der Versammlung der A. S. F., composition du nouveau bureau du club
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dhvggvp7hkwtx40k/p4
+0 @SGRM8@ SOUR
+1 TITL Le Lorrain, 30 décembre 1938, p. 4, col. 7 • Dieuze, la fête de l’Arbre de Noël de la Garde républicaine, 7ᵉ compagnie, 138 enfants
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dmcp0pjq7nbrzs6b/p4
+0 @SGRM9@ SOUR
+1 TITL Le Messin, 30 décembre 1938, p. 4, col. 5 • Dieuze, la fête de l’arbre de Noël de la Garde républicaine dans la salle du mess, 138 enfants
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dv6wf9b44k6z33k3/p4
+0 @SGRM10@ SOUR
+1 TITL Le Lorrain, 11 juillet 1933, p. 4, col. 6 • Dieuze, six gardes du 91ᵉ peloton, match de polo contre le 8ᵉ dragons de Lunéville et cors de chasse dans la forêt
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d220bp83f8jqfjsn/p4
 0 TRLR
