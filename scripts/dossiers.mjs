@@ -11,6 +11,16 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
   '({data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf})'
 ].join('\n'),{innerWidth:1000,document:{querySelector:()=>({}),querySelectorAll:()=>[]}});
 const {people,sources,letters}=data;
+// Distinguish the record, a later identification and the repository guide.
+for(const [alias,keys] of Object.entries({
+  deuxparoisses:['DIOW4','DIOW5'],hamborn:['DU4','DU6'],
+  louismercerie:['PLU8'],franklin:['SMR1','SMR2','SMR3','SMR4']
+})){
+  const [book,index]=passagesDirects[alias];
+  const [,text,refs]=dossiers[book].sections[index];
+  for(const key of keys)assert(sources[key]?.url&&refs.includes(key),alias+' · '+key);
+  if(alias==='franklin')assert.match(text,/Barbara Brauner.*Schweighart.*inexpliqué/);
+}
 // Un doublon dans un objet JavaScript masque la première destination.
 const aliases=read('branches.js').split('const passagesDirects={')[1].split('\n};')[0];
 const names=[...aliases.matchAll(/(\w+)\s*:\s*\[\s*['"]/g)].map(m=>m[1]);

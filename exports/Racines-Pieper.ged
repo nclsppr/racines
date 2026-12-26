@@ -1013,6 +1013,8 @@
 1 SOUR @SLY14@
 1 SOUR @SLY15@
 1 SOUR @SLY16@
+1 SOUR @SDIOW4@
+1 SOUR @SDIOW5@
 0 @I14@ INDI
 1 NAME Joseph Jean-Baptiste /CROUVOISIER/
 2 GIVN Joseph Jean-Baptiste
@@ -1319,6 +1321,7 @@
 1 SOUR @SBVL10@
 1 SOUR @SBVL21@
 1 SOUR @SBVL22@
+1 SOUR @SDU6@
 0 @I21@ INDI
 1 NAME Joséphine Sabine /TRUNZLER/
 2 GIVN Joséphine Sabine
@@ -59461,8 +59464,8 @@
 1 FAMC @F8@
 2 STAT challenged
 1 FAMS @F902108@
-1 NOTE La maison Pieper cite Ludwig et la date de 1885. L’annuaire de 1911 donne un Louis Pieper au 2 Schlächterstraße et celui de 1927 un Ludwig Pieper au 4 General-Wildstraße. Identité à vérifier, de même que la fraternité avec Augu
-2 CONC ste proposée par sichel57.
+1 NOTE La maison Pieper situe en 1885 la fondation du commerce par Ludwig et son épouse Johanna. Le tribunal de Sarrelouis inscrit la maison Ludwig Pieper sous le n° A 396 le 21 août 1911 et nomme son propriétaire Ludwig, commerçant. L’a
+2 CONC nnuaire de 1911 donne un Louis Pieper au 2 Schlächterstraße et celui de 1927 un Ludwig Pieper au 4 General-Wildstraße. Identité à vérifier, de même que la fraternité avec Auguste proposée par sichel57.
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
 1 SOUR @SPMH48@
@@ -59470,6 +59473,9 @@
 1 SOUR @SPLU2@
 1 SOUR @SPLU3@
 1 SOUR @SPLU4@
+1 SOUR @SPLU8@
+1 SOUR @SPLU9@
+1 SOUR @SPLU10@
 0 @I902122@ INDI
 1 NAME Johanna /FUHRMANN/
 2 GIVN Johanna
@@ -59479,10 +59485,14 @@
 2 DATE 1861
 2 SOUR @SPMH46@
 2 SOUR @SPMH47@
+2 SOUR @SPLU9@
+2 SOUR @SPLU10@
 1 FAMS @F902108@
-1 NOTE L’arbre de sichel57 la donne pour épouse de Ludwig en 1882. Lieu du mariage à retrouver.
+1 NOTE L’arbre de sichel57 la donne pour épouse de Ludwig en 1882. Les deux chroniques nomment Johanna sans préciser son nom de naissance. Le mariage reste à retrouver.
 1 SOUR @SPMH46@
 1 SOUR @SPMH47@
+1 SOUR @SPLU9@
+1 SOUR @SPLU10@
 0 @I902123@ INDI
 1 NAME Anne Élisabeth /MATHIEU/
 2 GIVN Anne Élisabeth
@@ -62034,13 +62044,16 @@
 2 DATE 28 NOV 1803
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
+2 SOUR @SSMR2@
 1 DEAT
 2 DATE 30 JUL 1883
 2 PLAC Sheldon, État de New York
 2 SOUR @SSMR1@
+2 SOUR @SSMR2@
 1 FAMS @F968507@
 1 NOTE Fils de Nicolas Brauner et de Madelaine Heintz. Il débarque à New York avec sa famille le 12 mai 1835.
 1 SOUR @SSMR1@
+1 SOUR @SSMR2@
 0 @I968419@ INDI
 1 NAME Ferdinand /BRAUNER/
 2 GIVN Ferdinand
@@ -62067,10 +62080,12 @@
 2 DATE 21 SEP 1830
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
+2 SOUR @SSMR2@
 1 FAMC @F968507@
 2 STAT challenged
 1 NOTE Quatre ans et demi sur la liste des passagers du Franklin.
 1 SOUR @SSMR1@
+1 SOUR @SSMR2@
 0 @I968421@ INDI
 1 NAME Madelaine /BRAUNER/
 2 GIVN Madelaine
@@ -62080,10 +62095,12 @@
 2 DATE 23 OCT 1832
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
+2 SOUR @SSMR2@
 1 FAMC @F968507@
 2 STAT challenged
 1 NOTE Deux ans sur la liste des passagers du Franklin.
 1 SOUR @SSMR1@
+1 SOUR @SSMR2@
 0 @I968422@ INDI
 1 NAME Ferdinand /BRAUNER/
 2 GIVN Ferdinand
@@ -62093,10 +62110,12 @@
 2 DATE 19 JUL 1834
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
+2 SOUR @SSMR2@
 1 FAMC @F968507@
 2 STAT challenged
 1 NOTE Il porte le prénom de son frère mort dix mois plus tôt. La liste du Franklin lui donne six mois.
 1 SOUR @SSMR1@
+1 SOUR @SSMR2@
 0 @I969004@ INDI
 1 NAME Anton /WALTER/
 2 GIVN Anton
@@ -80289,6 +80308,7 @@
 1 SOUR @SBVL10@
 1 SOUR @SBVL21@
 1 SOUR @SBVL22@
+1 SOUR @SDU6@
 1 SOUR @SJGT1@
 1 SOUR @SJGT2@
 1 SOUR @SJTR2@
@@ -107147,4 +107167,31 @@
 0 @SWAP70@ SOUR
 1 TITL Archevêché de Fribourg • Anzeigeblatt, 18 juin 1862, n° 8, p. 35, à gauche, Catharine Armbruster, veuve de Martin Biedermann
 1 NOTE https://www.kirchenrecht-ebfr.de/kabl/7194.pdf#page=5
+0 @SPLU8@ SOUR
+1 TITL Deutscher Reichsanzeiger • 1ᵉʳ septembre 1911, n° 206, p. 12, avis 49070, tribunal de Sarrelouis, registre du commerce A 396, 21 août 1911 · Université de Mannheim, film 110-9518, vue 0016, détail
+1 NOTE https://ub-backup.bib.uni-mannheim.de/iipsrv/iipsrv.fcgi?FIF=/reichsanzeiger/film/110-9518/0016.jp2&RGN=0.276,0.267,0.112,0.053&WID=1097&CVT=JPEG
+0 @SPLU9@ SOUR
+1 TITL Maison Pieper • Historisch wie Saarlouis, chronique illustrée dans le programme du Theater am Ring de Sarrelouis, automne 2023, p. 2
+1 NOTE https://www.saarlouis.de/media/yoyfogxp/theaterprogrammheft_2023_herbst_ly6_kl.pdf#page=2
+0 @SPLU10@ SOUR
+1 TITL Saarland-Lese • Kaufhaus Pieper, Ludwig, maître ferblantier, et son épouse Johanna à Sarrelouis
+1 NOTE https://www.saarland-lese.de/vorgestellt/unternehmen/kaufhaus-pieper/
+0 @SSMR2@ SOUR
+1 TITL Brian J. Smith • Relevé partiel des passagers du Franklin, Le Havre–New York, 12 mai 1835, famille Brauner
+1 NOTE https://smithancestry.com/sources/ships/ships18201850.htm#franklin1835
+0 @SSMR3@ SOUR
+1 TITL Brian J. Smith • Identification proposée de Barbara Brauner et difficulté sur le nom de famille, Franklin, 1835
+1 NOTE https://www.smithancestry.com/sources/ships/ships18201850notes.htm#franklin1835match
+0 @SSMR4@ SOUR
+1 TITL The Commercial Advertiser Directory for the City of Buffalo • 1855, p. 107, Michael Brauner, chaudronnier, 142 Oak · Internet Archive
+1 NOTE https://archive.org/download/commercialadvert00buff/page/107_w1150.jpg
+0 @SDU6@ SOUR
+1 TITL Stadtarchiv Duisburg • Familienkundliche Quellen, fonds 80, Hamborn, rôles fiscaux de 1898–1899, nos 1544 et 1545, vue 88 du guide
+1 NOTE https://www.archive.nrw.de/sites/default/files/media/files/familienkundliche_quellen.pdf#page=88
+0 @SDIOW4@ SOUR
+1 TITL Archevêché de Fribourg • Anzeigeblatt du 24 avril 1918, n° 11, vue 7, mention du mariage au registre des baptêmes, canon 1103 § 2
+1 NOTE https://www.kirchenrecht-ebfr.de/kabl/7975.pdf#page=7
+0 @SDIOW5@ SOUR
+1 TITL Vorderes Kinzigtal • Pfarrbüro St. Georg, Berghaupten, demandes orientées vers Gengenbach
+1 NOTE https://www.kathvk.de/wir-ueber-uns/kontakt-pfarrbueros/
 0 TRLR

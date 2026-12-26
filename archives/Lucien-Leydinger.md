@@ -1,8 +1,10 @@
 # Les parents de Lucien Leydinger et leurs familles
 
-[Ouvrir les deux branches de Rose](https://racines.pieper.fr/#rosewalter) · [Voir l’arbre de Lucien](https://racines.pieper.fr/#arbrelucien) · [Suivre la piste d’Émile](https://racines.pieper.fr/#parentsemile)
+[Arbre de Rose](https://racines.pieper.fr/#arbrerose) · [Dossier de Rose](https://racines.pieper.fr/#rosewalter) · [Voir l’arbre de Lucien](https://racines.pieper.fr/#arbrelucien) · [Suivre la piste d’Émile](https://racines.pieper.fr/#parentsemile)
 
 **Rose Walter et Émile Pierre Leydinger sont les parents de Lucien Armand Leydinger.** Le témoignage de Chantal, fille de Lucien, rejoint [l’acte de décès de son père, n° 64 de Sarreguemines](fonds/Famille/actes.md). Lucien, mineur retraité et époux de Liliane Marguerite Crouvoisier, est mort le 2 février 2022. Sa naissance figure au [n° 116 de Merlebach, le 30 août 1936](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368). Le journal local annonce [la naissance chez les Leydinger-Walter](https://kiosque.limedia.fr/ark:/79345/d1jx0206c0mrsrkz/p6.item.r=Leydinger), puis [les deux prénoms de Lucien](https://kiosque.limedia.fr/ark:/79345/ddg9dtkq0w45nx70/p6.item.r=Leydinger).
+
+L’éventail de Rose montre deux parents probables, puis 44 personnes distinctes si les deux identités proposées à Berghaupten se vérifient. Sur six générations, les 28 fiches du côté de Georg et les 26 du côté d’Anna ont dix personnes en commun. Plusieurs de ces liens anciens restent eux-mêmes à documenter.
 
 ## Le mariage qui départagera les deux lignées
 
@@ -104,6 +106,10 @@ Un autre Georg Walter, né en 1826, a fait [un don en mémoire de Karolina Biede
 Theresia Armbruster est née [le 18 mars 1823](https://www.landesarchiv-bw.de/plink/?f=5-482246-64) d’après l’acte dressé le jour même. Le mariage de 1866 indique le 15. Ses deux maris figurent ensemble dans [la fondation de cinquante florins à Berghaupten, entrée 137](https://www.kirchenrecht-ebfr.de/kabl/8476.pdf#page=11). Joseph Sandhas était mort [le 10 décembre 1865](https://www.landesarchiv-bw.de/plink/?f=5-482250-294). [Le mariage des parents de Theresia en 1816](https://www.landesarchiv-bw.de/plink/?f=5-482247-10) peut se lire avec les décès de ses deux grands-mères [Agatha Lienhard](https://www.landesarchiv-bw.de/plink/?f=5-482248-38) et [Luitgard Faist](https://www.landesarchiv-bw.de/plink/?f=5-482248-44).
 
 [Huit enfants à Ohlsbach](https://racines.pieper.fr/#huitohlsbach) ont pour parents le vigneron Wilhelm Wüßler et Theresia Wüßler. Le nom des témoins, leur métier, leur domicile et leurs parents permettent de suivre le même parrain de 1861 à 1869. [Le baptême de Caecilia en 1865](https://www.landesarchiv-bw.de/plink/?f=5-482265-193) fait exception et doit rester signalé. [Trois frères Duffner se marient en 1868](https://racines.pieper.fr/#freresduffner). Chez Joseph et Magdalena Wüßler, le [premier enfant en 1869](https://www.landesarchiv-bw.de/plink/?f=5-482265-559) est attesté dans le registre. Les [neuf autres baptêmes](https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1868&ey=1890) sont connus par les réponses aux critères de filiation. Les liens sont indiqués comme hypothèses.
+
+### Une mention possible au baptême de Rose
+
+Le [bulletin de Fribourg du 24 avril 1918](https://www.kirchenrecht-ebfr.de/kabl/7975.pdf#page=7) prévoit d’aviser la paroisse de baptême en cas de mariage religieux célébré ailleurs. Si Rose a été baptisée à Berghaupten et s’est mariée à l’église, une note au baptême pourrait indiquer son mariage. Le [secrétariat de Gengenbach](https://www.kathvk.de/wir-ueber-uns/kontakt-pfarrbueros/) reçoit les demandes pour Berghaupten. L’absence de mention ne permettrait pas d’écarter cette identité.
 
 ### Deux actes à chercher en Moselle
 
