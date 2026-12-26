@@ -140,6 +140,14 @@ document.addEventListener('click',ev=>{
  case 'in':scaleBy(1.34);break; case 'out':scaleBy(1/1.34);break;case 'fit':fit();break;case 'expand':expand(!document.body.classList.contains('expanded'));break
  }
 });
+// A tab that redraws its page drops the focus. From the keyboard, it goes back to the same button, or to the start of the page.
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest?.('button');
+ if(!b||ev.detail||b.isConnected||document.activeElement!==document.body)return;
+ const key=[...b.attributes].filter(a=>a.name.startsWith('data-')).map(a=>`[${a.name}="${CSS.escape(a.value)}"]`).join('');
+ const twin=key&&[...$$('button'+key)].find(x=>x.offsetParent);
+ if(twin)twin.focus({preventScroll:true});else{const page=$(tab?'#page':'#workspace');page.tabIndex=-1;page.focus({preventScroll:true})}
+});
 document.addEventListener('change',ev=>{
  let {id,value,checked}=ev.target;
  if(id==='gens'){remember();if(mode)spaceDepth=+value;else depth=+value;if(mode&&pathFor(selected).length>+value)activeSosa=selected=root;fit(false);renderTree()}

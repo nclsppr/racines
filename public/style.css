@@ -535,7 +535,7 @@ body.expanded #profile{overflow:auto}
  #hud .when{left:50%;right:auto;bottom:calc(76px + var(--bars,0px));transform:translateX(-50%);text-align:center;justify-items:center}
 }
 @media(max-width:1210px){
- #goSearch span,kbd{display:none}#goSearch{width:40px;padding:0}
+ #goSearch span,kbd{display:none}#goSearch{width:40px;flex:none;padding:0}
  #tree{grid-template-columns:minmax(0,1fr) 300px}
  .portrait{width:70px;height:86px}.portrait b{font-size:34px}
  .zoom #ratio{display:none}
@@ -556,6 +556,7 @@ body.expanded #profile{overflow:auto}
  body.expanded #tree{display:flex;flex-direction:column;padding:10px 10px calc(10px + env(safe-area-inset-bottom))}
  body.expanded #workspace{flex:1}body.expanded #profile{display:none}
 }
+@media(max-width:900px){nav{gap:12px}nav button{gap:5px}}
 @media(max-width:800px){
  #focusbar .trail{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap}
  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
@@ -608,6 +609,12 @@ body.expanded #profile{overflow:auto}
  .zoom-print.magnified button{width:310%}
  .seg button{padding:0 11px}
  #fan .rule{font-size:27px}
+}
+/* A phone held sideways: smaller words, and the pause button leaves the corner of the launch buttons. */
+@media(max-height:500px) and (min-width:571px){
+ #sky[data-page="0"] h1{font-size:clamp(34px,4.9vw,46px)}#sky[data-page="0"] .view{padding-top:78px}#sky[data-page="0"] #launch{margin-top:16px}
+ .limb{padding:4px 8px 5px}.limb b{font-size:20px}.limb span{font-size:12px}.limb.bole b{font-size:17px}
+ #sky:has(#hud:not(.deep)) #ride{left:auto;right:var(--pad);transform:none}
 }
 @media(max-width:379px){#launch button{padding:0 9px}#launch .btn>:first-child{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}

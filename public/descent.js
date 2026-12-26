@@ -333,9 +333,13 @@ function mountSky(){
    if(i<4){at.copy(home.hearts[i]);at.x+=[-13,-7,7,13][i];at.y+=tall?(i%3?1:-9):i%3?13:-5}else at.set(0,14,9);at.applyMatrix4(home.oak.matrixWorld);const p=flat(at);
    return {x:p[0]-el.offsetWidth/2,y:p[1]-el.offsetHeight/2,w:el.offsetWidth}});
   if(up){
-   // Small screens: the two middle names stay apart, and all four stay below the buttons.
-   if(tall){const clash=spots[1].x+spots[1].w+8-spots[2].x,low=$('#launch').getBoundingClientRect().bottom-view.getBoundingClientRect().top+10;
-    if(clash>0){spots[1].x-=clash/2;spots[2].x+=clash/2}spots.slice(0,4).forEach((o,i)=>o.y=Math.max(o.y,low+(i%3?0:48)))}
+   // The two middle names stay apart. On tall screens all four stay below the buttons, on wide ones below the menu.
+   const clash=spots[1].x+spots[1].w+8-spots[2].x;if(clash>0){spots[1].x-=clash/2;spots[2].x+=clash/2}
+   const low=tall?$('#launch').getBoundingClientRect().bottom-view.getBoundingClientRect().top+10:$('header').offsetHeight+4;
+   spots.slice(0,4).forEach((o,i)=>o.y=Math.max(o.y,low+(tall&&!(i%3)?48:0)));
+   // Nicolas hangs on the left: he gives way to the launch buttons.
+   if(!tall){const top=view.getBoundingClientRect(),b=$('#launch').lastElementChild.getBoundingClientRect(),n=spots[0],H=plates[0].offsetHeight;
+    if(n.x<b.right-top.left+6&&n.y+H>b.top-top.top-6&&n.y<b.bottom-top.top+6)n.y=b.top-top.top-6-H}
    spots.forEach((o,i)=>plates[i].style.transform=`translate(${Math.max(8,Math.min(w-o.w-8,o.x))}px,${o.y}px)`)}
   const floor=tall?Math.min(when.offsetTop,$('#ride').offsetTop)-6:h;
   home.frames.forEach((o,i)=>{
