@@ -1867,17 +1867,17 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MZ12 | [Geneanet • Philippe Pillet, Margaretha Feibel (Saint-Avold, 1723 − Sarrelouis, 1783) et ses quinze enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=feibel&p=margaretha) | 2 |
 | MZ13 | [Geneanet • Philippe Pillet, Mathias Kreutzer, maître boulanger à Sarrelouis](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=mathias) | 1 |
 | PPM1 | [Limédia • Metzer freies Journal, 11 septembre 1931, p. 4 · exposition artisanale de Merlebach, Guillaume Pieper classé bronze, voir aussi le rectificatif du 15 septembre](https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4) | 1 |
-| PPM2 | [Limédia • Metzer freies Journal, 21 avril 1932, p. 7 · offres pour la nouvelle mairie de Merlebach, lot de ferblanterie](https://kiosque.limedia.fr/ark:/79345/d8f7qm2fz88hrx39/p7) | 0 |
+| PPM2 | [Metzer freies Journal, 21 avril 1932, p. 7, colonnes 2 et 3 • Merlebach, ouverture des offres pour la mairie, lot 4, Klempnerarbeiten, Pieper en dernière ligne](https://kiosque.limedia.fr/ark:/79345/d8f7qm2fz88hrx39/p7) | 0 |
 | PPM3 | [Limédia • Metzer freies Journal, 31 décembre 1933, p. 10 · vœux de W. Pieper, ferblantier-installateur de la rue de Forbach](https://kiosque.limedia.fr/ark:/79345/dljgmcqf54bwq0rk/p10) | 1 |
 | PPM4 | [Limédia • Metzer freies Journal, 1ᵉʳ janvier 1935, p. 8 · W. Pieper, ferblantier-installateur à Merlebach](https://kiosque.limedia.fr/ark:/79345/d95d90wkbdgx9420/p8) | 0 |
 | PPM5 | [Limédia • Metzer freies Journal, 18 avril 1937, p. 6 · réouverture de l’atelier, annonce C 494-867 et chronique de Merlebach](https://kiosque.limedia.fr/ark:/79345/d3n1n2pvkks0v72b/p6) | 1 |
 | PPM6 | [Limédia • Le Républicain lorrain, 1ᵉʳ janvier 1938, p. 9 · quincaillerie et ferblanterie de Willy Pieper, rue de Forbach](https://kiosque.limedia.fr/ark:/79345/d5178vm7rjvpv9bk/p9) | 1 |
 | PPM7 | [Limédia • Le Républicain lorrain, 9 février 1939, p. 7 · comité de l’Union des artisans de Merlebach et Freyming](https://kiosque.limedia.fr/ark:/79345/dfn5qqnp1dtswcc9/p7) | 1 |
 | PPM8 | [Limédia • Le Républicain lorrain, 19 juillet 1949, p. 5 · deux apprentis recherchés par Guillaume Pieper, annonce 23-932](https://kiosque.limedia.fr/ark:/79345/dnz00tg7h5b3tf3v/p5) | 1 |
-| PPM9 | [Limédia • Le Républicain lorrain, 20 juillet 1949, p. 5 · seconde parution de l’annonce 23-932](https://kiosque.limedia.fr/ark:/79345/dq51fm2rg6t2vg7h/p5) | 0 |
+| PPM9 | [Limédia • Le Républicain lorrain, 20 juillet 1949, p. 5 · seconde parution de l’annonce 23-932](https://kiosque.limedia.fr/ark:/79345/dq51fm2rg6t2vg7h/p5) | 1 |
 | PPM10 | [Limédia • Le Républicain lorrain, 22 juin 1950, p. 8 · G. Pieper recrute trois ouvriers, annonce 23-1470](https://kiosque.limedia.fr/ark:/79345/d42rs9hdchst6z33/p8) | 0 |
 | PPM11 | [Limédia • Le Républicain lorrain, 5 juillet 1951, p. 7 · couvreurs-plombiers au 11, rue de Forbach, annonce 338-674](https://kiosque.limedia.fr/ark:/79345/dg7bk541f1rwcrrb/p7) | 1 |
-| PPM12 | [Limédia • Le Républicain lorrain, 7 juillet 1951, p. 7 · nouvelle parution de l’annonce 338-674 au 11, rue de Forbach](https://kiosque.limedia.fr/ark:/79345/d1n96wbvcc84fsvq/p7) | 0 |
+| PPM12 | [Limédia • Le Républicain lorrain, 7 juillet 1951, p. 7 · nouvelle parution de l’annonce 338-674 au 11, rue de Forbach](https://kiosque.limedia.fr/ark:/79345/d1n96wbvcc84fsvq/p7) | 1 |
 | PPM13 | [Limédia • Le Républicain lorrain, 5 avril 1953, p. 10 · deux couvreurs et un logement, annonce 371-275](https://kiosque.limedia.fr/ark:/79345/dhx4933qr4bchvw2/p10) | 1 |
 | PPM14 | [Limédia • Le Républicain lorrain, 22 septembre 1954, p. 10 · couverture, charpente et zinguerie chez Guillaume Pieper, annonce 371-1622](https://kiosque.limedia.fr/ark:/79345/dlhqlsb158zmsjk4/p10) | 1 |
 | PPM15 | [Limédia • Le Républicain lorrain, 26 janvier 1955, p. 10 · les métiers du magasin et de l’atelier, annonce 371-57](https://kiosque.limedia.fr/ark:/79345/d75nm26vzr374h63/p10) | 1 |
@@ -6756,6 +6756,13 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SRW5 | [Limédia • Le Lorrain du 20 octobre 1929, p. 3, 4ᵉ colonne, médaille de vermeil d’Eugène Rinner, employé des mines](https://kiosque.limedia.fr/ark:/79345/dhrz0wjdkfg89875/p3.item.r=Rinner) | 0 |
 | SRW6 | [Limédia • Metzer freies Journal, 21 septembre 1939, p. 3, liste des communes d’accueil du canton de Forbach](https://kiosque.limedia.fr/ark:/79345/d5mpjp7kv8bc72qj/p3.item.r=Stiring) | 0 |
 | SRW7 | [Limédia • Le Messin, 23 mai 1934, p. 3, l’homonyme de Wœlfling-lès-Sarreguemines](https://kiosque.limedia.fr/ark:/79345/dhsm1s7mx871hvwr/p3.item.r=Rothenmacher) | 0 |
+| PPM32 | [Ville de Merlebach, avis J 28229 du 29 mars 1932 • Metzer freies Journal, 6 avril 1932, p. 9, première colonne, transformation et agrandissement de l’ancien presbytère en hôtel de ville](https://kiosque.limedia.fr/ark:/79345/dzc8llhzbddnw4n1/p9) | 0 |
+| PPM33 | [Ville de Merlebach, même avis J 28229 • Metzer freies Journal, 8 avril 1932, p. 8, deuxième colonne, remise des plis au bureau 4 avant le 18 avril à 10 h](https://kiosque.limedia.fr/ark:/79345/dmhzpq0np7wgpszr/p8) | 0 |
+| PPM34 | [Metzer freies Journal, 1ᵉʳ janvier 1938, vue 9, quatrième colonne • Vœux en allemand, encart en français de Willy Pieper entre Staubes et Boeningen](https://kiosque.limedia.fr/ark:/79345/dfjgchr10ch36t61/p9) | 1 |
+| PPM35 | [Le Républicain lorrain, 21 juillet 1949, p. 5, première colonne • Annonce 23-932 de Guillaume Pieper pour deux apprentis, troisième jour consécutif](https://kiosque.limedia.fr/ark:/79345/dg60t475h2mpbgt6/p5) | 1 |
+| PPM36 | [Le Républicain lorrain, 6 juillet 1951, p. 7, première colonne • Annonce 338-674, l’entreprise G. Pieper cherche des couvreurs-plombiers au 11, rue de Forbach](https://kiosque.limedia.fr/ark:/79345/dtzxdgjdl6cmr4rw/p7) | 1 |
+| PIV1 | [Le Messin, 9 janvier 1930, p. 4, cinquième colonne • Creutzwald-la-Croix, mariages de décembre 1929, Frédéric Pieper et Anne Winzerich](https://kiosque.limedia.fr/ark:/79345/d4qmd2c1gk299nm3/p4) | 0 |
+| PIV2 | [Le Messin, 19 juillet 1935, p. 7, sixième colonne • Registre du commerce, inscriptions de juin, A 17 943, Anne Winzerich épouse Pieper, atelier de serrurerie et de nickelage, 83, rue de la Houve](https://kiosque.limedia.fr/ark:/79345/dxs4cv71cs0mm099/p7) | 0 |
 
 ## Pistes annexes
 

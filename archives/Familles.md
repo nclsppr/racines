@@ -8116,11 +8116,11 @@ Les deux index de 1939 à 1944 ne donnent pas Leydinger avec un y. Sous la graph
 
 Sources · [EV9](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=270) · [EV11](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=483) · [EV24](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=484) · [EV12](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf) · [EV17](https://archives-deux-sevres-vienne.fr/ark:/28387/vta4316b4890021cd07) · [EV18](https://archives-deux-sevres-vienne.fr/ark:/28387/vta4060c7dafdca4e00) · [EV7](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=63)
 
-### Deux Pieper dans la Vienne
+### Le Frédéric de Creutzwald
 
-Catherine Pieper, originaire de Freyming-Merlebach, est inscrite à Payroux. Fréderic Pieper vient de Creutzwald et figure à La Trimouille. La liste ne fournit ni âge ni second prénom. On ne peut pas identifier cet homme à Willy sur ce seul indice.
+Deux Pieper figurent à la page 360 de l’index des évacués. Catherine, de Freyming-Merlebach, est inscrite à Payroux. Fréderic, de Creutzwald, figure à La Trimouille. Willy portait aussi le prénom Frédéric. Mais à Creutzwald, une autre piste mène à Anne Winzerich. En décembre 1929, elle épouse Frédéric Pieper. Willy n’a alors que quinze ans. En juin 1935, au 83, rue de la Houve, le registre du commerce nomme deux fois Anne, d’abord sous la raison de commerce, puis comme propriétaire de l’atelier de serrurerie et de nickelage. À chaque fois, il précise le nom de son mari. Celui-ci pourrait être l’évacué. Dans le carton 22 W 124, une date de naissance, le nom d’Anne ou l’adresse de l’atelier permettraient de vérifier cette piste. Aucun lien de parenté avec Willy n’est établi.
 
-Sources · [EV10](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=360) · [EV15](https://archives-deux-sevres-vienne.fr/ark:/28387/vta442a534d8ef875fd) · [EV16](https://archives-deux-sevres-vienne.fr/ark:/28387/vta75e9e42daa765c01)
+Sources · [EV10](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=360) · [EV15](https://archives-deux-sevres-vienne.fr/ark:/28387/vta442a534d8ef875fd) · [EV16](https://archives-deux-sevres-vienne.fr/ark:/28387/vta75e9e42daa765c01) · [PIV1](https://kiosque.limedia.fr/ark:/79345/d4qmd2c1gk299nm3/p4) · [PIV2](https://kiosque.limedia.fr/ark:/79345/dxs4cv71cs0mm099/p7) · [PP1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/212)
 
 ### En juillet 1946, le voyage en sens inverse
 
@@ -9277,23 +9277,23 @@ Dans le palmarès du 11 septembre 1931, douze métiers figurent sous la rubrique
 
 Sources · [PPM1](https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4) · [PPM18](https://kiosque.limedia.fr/ark:/79345/dh2nm2nxxq1774t1/p5) · [PPM19](https://kiosque.limedia.fr/ark:/79345/dbjbkz6jz0qh2cxq/p5) · [PP1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/212)
 
-### Une offre pour la mairie
+### Un pli cacheté au bureau n° 4
 
-En avril 1932, la commune ouvre les offres pour les travaux de la nouvelle mairie. Pour la ferblanterie, la moins chère des quatre propositions publiées s’élève à 1 197,50 francs. Elle porte le nom de Pieper, à Merlebach. Sans prénom, il est difficile de l’attribuer à Willy. Le journal ne dit pas qui a obtenu le chantier.
+Le lundi 18 avril 1932 à dix heures, on ouvre les offres à la mairie de Merlebach. La ville veut agrandir l’ancien presbytère pour y installer son hôtel de ville. Les artisans ont pu consulter les plans chez l’architecte municipal. Pour la ferblanterie, le dossier coûtait cinq francs. Les offres devaient parvenir sous pli cacheté au bureau n° 4. Le 21 avril, le journal publie les montants. Tout en bas du lot n° 4, on lit « Pieper, Merlebach ». Willy vient d’avoir dix-huit ans. Est-ce lui qui a fait cette offre ? Le prénom manque. La ville se donnait quinze jours pour choisir. Il faudrait retrouver la soumission signée et le procès-verbal d’attribution.
 
-Sources · [PPM2](https://kiosque.limedia.fr/ark:/79345/d8f7qm2fz88hrx39/p7)
+Sources · [PPM32](https://kiosque.limedia.fr/ark:/79345/dzc8llhzbddnw4n1/p9) · [PPM33](https://kiosque.limedia.fr/ark:/79345/dmhzpq0np7wgpszr/p8) · [PPM2](https://kiosque.limedia.fr/ark:/79345/d8f7qm2fz88hrx39/p7) · [BG41](https://www.shpn.fr/histoire_pays_naborien/eglises_merlebach.html) · [PP1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/212)
 
-### Les vœux du ferblantier
+### Dans les deux langues du quartier
 
-Le 31 décembre 1933, les commerçants et artisans de Merlebach présentent leurs vœux à leur clientèle dans le journal. Parmi eux, W. Pieper se dit ferblantier-installateur, rue de Forbach. Le même nom, la même adresse et les deux métiers reparaissent le 1ᵉʳ janvier 1935.
+Le 31 décembre 1933, le ferblantier de la rue de Forbach signe ses vœux « Pieper W. ». Il vient juste après le maître boulanger Pierre Morscheidt. L’année suivante, on le retrouve juste sous l’annonce de Mme Gonigam, marchande de modes. Le 1ᵉʳ janvier 1938, on peut enfin lire « Willy » en toutes lettres. Ouvrez les deux journaux à la page 9. En haut à gauche, « Nos Annonceurs » devient « Unsere Inserenten ». Quatrième colonne, entre le droguiste Charles Staubes et le maître coiffeur Boeningen, rien ne change. Dans les deux éditions, Willy présente sa quincaillerie et sa ferblanterie en français.
 
-Sources · [PPM3](https://kiosque.limedia.fr/ark:/79345/dljgmcqf54bwq0rk/p10) · [PPM4](https://kiosque.limedia.fr/ark:/79345/d95d90wkbdgx9420/p8)
+Sources · [PPM3](https://kiosque.limedia.fr/ark:/79345/dljgmcqf54bwq0rk/p10) · [PPM4](https://kiosque.limedia.fr/ark:/79345/d95d90wkbdgx9420/p8) · [PPM6](https://kiosque.limedia.fr/ark:/79345/d5178vm7rjvpv9bk/p9) · [PPM34](https://kiosque.limedia.fr/ark:/79345/dfjgchr10ch36t61/p9)
 
 ### De retour du service militaire
 
 Le 18 avril 1937, Willy Pieper annonce en allemand aux habitants de Merlebach qu’il a rouvert sa ferblanterie après son service militaire. Il promet un travail rapide et soigné à des prix modestes. La chronique des artisans reprend l’information sur la même page et renvoie à son annonce. Le 1ᵉʳ janvier 1938, son nom figure en toutes lettres au-dessus de la mention « Quincaillerie-Ferblanterie », rue de Forbach. Les ustensiles exposés sur la photo familiale illustrent ce que l’on pouvait y acheter.
 
-Sources · [PPM5](https://kiosque.limedia.fr/ark:/79345/d3n1n2pvkks0v72b/p6) · [PPM6](https://kiosque.limedia.fr/ark:/79345/d5178vm7rjvpv9bk/p9) · [W07](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07)
+Sources · [PPM5](https://kiosque.limedia.fr/ark:/79345/d3n1n2pvkks0v72b/p6) · [PPM6](https://kiosque.limedia.fr/ark:/79345/d5178vm7rjvpv9bk/p9) · [PPM34](https://kiosque.limedia.fr/ark:/79345/dfjgchr10ch36t61/p9) · [W07](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07)
 
 ### De l’Union des artisans à Forbach
 
@@ -9303,15 +9303,15 @@ Sources · [PPM30](https://kiosque.limedia.fr/ark:/79345/dczs02xh69zv32qd/p7) ·
 
 ### Deux places d’apprentis
 
-Les 19 et 20 juillet 1949, Guillaume Pieper passe la même annonce pour deux apprentis ferblantiers-installateurs à Merlebach. Son neveu Albert, né en mars 1933, a alors seize ans. La famille se souvient qu’il a appris son métier chez son oncle. L’annonce ne donne ni les noms des jeunes retenus ni la date à laquelle Albert a commencé.
+Du mardi 19 au jeudi 21 juillet 1949, le même numéro revient trois jours de suite dans les petites annonces du Républicain lorrain. Sous la référence 23-932, Guillaume Pieper cherche deux apprentis ferblantiers-installateurs à Merlebach. Une seule offre, deux places. Son neveu Albert, né en mars 1933, a alors seize ans. La famille se souvient qu’il a appris son métier chez son oncle. L’annonce ne donne ni les noms des jeunes retenus ni la date à laquelle Albert a commencé.
 
-Sources · [PPM8](https://kiosque.limedia.fr/ark:/79345/dnz00tg7h5b3tf3v/p5) · [PPM9](https://kiosque.limedia.fr/ark:/79345/dq51fm2rg6t2vg7h/p5) · [W07](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) · [PP8](https://www.acte-deces.fr/recherche-deces-famille-pieper) · [PPM16](https://kiosque.limedia.fr/ark:/79345/dq7msvrrlrbv9rg9/p6)
+Sources · [PPM8](https://kiosque.limedia.fr/ark:/79345/dnz00tg7h5b3tf3v/p5) · [PPM9](https://kiosque.limedia.fr/ark:/79345/dq51fm2rg6t2vg7h/p5) · [PPM35](https://kiosque.limedia.fr/ark:/79345/dg60t475h2mpbgt6/p5) · [W07](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) · [PP8](https://www.acte-deces.fr/recherche-deces-famille-pieper) · [PPM16](https://kiosque.limedia.fr/ark:/79345/dq7msvrrlrbv9rg9/p6)
 
 ### Du 1 au 11, rue de Forbach
 
-En juin 1950, l’entreprise G. Pieper cherche un ferblantier, un couvreur et un manœuvre de seize à dix-huit ans. Le journal imprime le n° 1, rue de Forbach. Les 5 et 7 juillet 1951, l’annonce pour des couvreurs-plombiers donne le n° 11, que l’on retrouve dans les annonces de 1954 et 1955, puis dans le répertoire Sirene. Ces deux numéros ne suffisent pas à établir un déménagement.
+En juin 1950, l’entreprise G. Pieper cherche un ferblantier, un couvreur et un manœuvre de seize à dix-huit ans. Le journal imprime le n° 1, rue de Forbach. Les 5, 6 et 7 juillet 1951, la même annonce pour des couvreurs-plombiers, référence 338-674, donne le n° 11, que l’on retrouve dans les annonces de 1954 et 1955, puis dans le répertoire Sirene. Ces deux numéros ne suffisent pas à établir un déménagement.
 
-Sources · [PPM10](https://kiosque.limedia.fr/ark:/79345/d42rs9hdchst6z33/p8) · [PPM11](https://kiosque.limedia.fr/ark:/79345/dg7bk541f1rwcrrb/p7) · [PPM12](https://kiosque.limedia.fr/ark:/79345/d1n96wbvcc84fsvq/p7) · [PPM14](https://kiosque.limedia.fr/ark:/79345/dlhqlsb158zmsjk4/p10) · [PPM15](https://kiosque.limedia.fr/ark:/79345/d75nm26vzr374h63/p10) · [ENT2](https://recherche-entreprises.api.gouv.fr/search?q=655972875)
+Sources · [PPM10](https://kiosque.limedia.fr/ark:/79345/d42rs9hdchst6z33/p8) · [PPM11](https://kiosque.limedia.fr/ark:/79345/dg7bk541f1rwcrrb/p7) · [PPM36](https://kiosque.limedia.fr/ark:/79345/dtzxdgjdl6cmr4rw/p7) · [PPM12](https://kiosque.limedia.fr/ark:/79345/d1n96wbvcc84fsvq/p7) · [PPM14](https://kiosque.limedia.fr/ark:/79345/dlhqlsb158zmsjk4/p10) · [PPM15](https://kiosque.limedia.fr/ark:/79345/d75nm26vzr374h63/p10) · [ENT2](https://recherche-entreprises.api.gouv.fr/search?q=655972875)
 
 ### Au comptoir et sur les toits
 

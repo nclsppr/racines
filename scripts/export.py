@@ -553,7 +553,7 @@ for n in sorted(ppl):
         occupation('Apprenti ferblantier',['PPM1'],'1931','Merlebach')
         event('EVEN','11 SEP 1931','Merlebach',['PPM1','PPM18','PPM19'])
         text_line(2,'NOTE','Bronze parmi les apprentis ferblantiers. Le rectificatif du 15 septembre précise que seuls les diplômes indiquant le métal sont distribués.')
-        occupation('Ferblantier-installateur',['PPM3','PPM4','PPM5','PPM6'],'1933','Merlebach')
+        occupation('Ferblantier-installateur',['PPM3','PPM4','PPM5','PPM6','PPM34'],'1933','Merlebach')
         event('EVEN','18 APR 1937','Merlebach',['PPM5'])
         text_line(2,'NOTE','Annonce de réouverture de la ferblanterie après le service militaire.')
         event('EVEN','FEB 1939','Merlebach',['PPM7','PPM25'])

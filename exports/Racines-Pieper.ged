@@ -163,6 +163,7 @@
 2 SOUR @SPPM4@
 2 SOUR @SPPM5@
 2 SOUR @SPPM6@
+2 SOUR @SPPM34@
 1 EVEN
 2 DATE 18 APR 1937
 2 PLAC Merlebach
@@ -187,8 +188,8 @@
 2 CONC e Guillaume Pieper figure de 1959 à 1988 rue de Forbach. Celle d’Yvette est enregistrée à la même adresse. Nicolas situe le magasin au bout du terrain familial traversant du 10 rue Saint-Exupéry à Merlebach. Au mariage de son fil
 2 CONC s Gérard en 1979, le livret porte « Frédéric, Guillaume, Nicolas ». En octobre 2024, une messe est annoncée à la Nativité pour les noces d’or de sa fille Marie-Claire et de Charles Mager. À dix-sept ans, Willy remporte le bron
 2 CONC ze parmi les apprentis ferblantiers à l’exposition artisanale de Merlebach. Le rectificatif du 15 septembre 1931 précise que les lauréats reçoivent uniquement un diplôme portant la mention du métal. Il annonce la réouverture d
-2 CONC e son atelier en avril 1937, à son retour du service militaire. En février 1939, Le Messin le cite parmi les assesseurs élus de l’Union des artisans. En juillet 1949, il cherche deux apprentis à son tour. Une annonce de septembre 1
-2 CONC 955 situe le magasin en face de la place du Marché.
+2 CONC e son atelier en avril 1937, à son retour du service militaire. Le 1ᵉʳ janvier 1938, ses vœux paraissent dans les éditions française et allemande. En février 1939, Le Messin le cite parmi les assesseurs élus de l’Union des art
+2 CONC isans. Du 19 au 21 juillet 1949, il cherche deux apprentis à son tour. Du 5 au 7 juillet 1951, il recrute des couvreurs-plombiers au 11, rue de Forbach. Une annonce de septembre 1955 situe le magasin en face de la place du Marché.
 1 SOUR @SPPM1@
 1 SOUR @SPPM18@
 1 SOUR @SPPM19@
@@ -197,9 +198,14 @@
 1 SOUR @SPPM3@
 1 SOUR @SPPM5@
 1 SOUR @SPPM6@
+1 SOUR @SPPM34@
 1 SOUR @SPPM7@
 1 SOUR @SPPM8@
+1 SOUR @SPPM9@
+1 SOUR @SPPM35@
 1 SOUR @SPPM11@
+1 SOUR @SPPM36@
+1 SOUR @SPPM12@
 1 SOUR @SPPM13@
 1 SOUR @SPPM14@
 1 SOUR @SPPM15@
@@ -106400,7 +106406,7 @@
 1 TITL Limédia • Metzer freies Journal, 11 septembre 1931, p. 4 · exposition artisanale de Merlebach, Guillaume Pieper classé bronze, voir aussi le rectificatif du 15 septembre
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4
 0 @SPPM2@ SOUR
-1 TITL Limédia • Metzer freies Journal, 21 avril 1932, p. 7 · offres pour la nouvelle mairie de Merlebach, lot de ferblanterie
+1 TITL Metzer freies Journal, 21 avril 1932, p. 7, colonnes 2 et 3 • Merlebach, ouverture des offres pour la mairie, lot 4, Klempnerarbeiten, Pieper en dernière ligne
 1 NOTE https://kiosque.limedia.fr/ark:/79345/d8f7qm2fz88hrx39/p7
 0 @SPPM3@ SOUR
 1 TITL Limédia • Metzer freies Journal, 31 décembre 1933, p. 10 · vœux de W. Pieper, ferblantier-installateur de la rue de Forbach
@@ -121148,4 +121154,25 @@
 0 @SSRW7@ SOUR
 1 TITL Limédia • Le Messin, 23 mai 1934, p. 3, l’homonyme de Wœlfling-lès-Sarreguemines
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dhsm1s7mx871hvwr/p3.item.r=Rothenmacher
+0 @SPPM32@ SOUR
+1 TITL Ville de Merlebach, avis J 28229 du 29 mars 1932 • Metzer freies Journal, 6 avril 1932, p. 9, première colonne, transformation et agrandissement de l’ancien presbytère en hôtel de ville
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dzc8llhzbddnw4n1/p9
+0 @SPPM33@ SOUR
+1 TITL Ville de Merlebach, même avis J 28229 • Metzer freies Journal, 8 avril 1932, p. 8, deuxième colonne, remise des plis au bureau 4 avant le 18 avril à 10 h
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dmhzpq0np7wgpszr/p8
+0 @SPPM34@ SOUR
+1 TITL Metzer freies Journal, 1ᵉʳ janvier 1938, vue 9, quatrième colonne • Vœux en allemand, encart en français de Willy Pieper entre Staubes et Boeningen
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dfjgchr10ch36t61/p9
+0 @SPPM35@ SOUR
+1 TITL Le Républicain lorrain, 21 juillet 1949, p. 5, première colonne • Annonce 23-932 de Guillaume Pieper pour deux apprentis, troisième jour consécutif
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dg60t475h2mpbgt6/p5
+0 @SPPM36@ SOUR
+1 TITL Le Républicain lorrain, 6 juillet 1951, p. 7, première colonne • Annonce 338-674, l’entreprise G. Pieper cherche des couvreurs-plombiers au 11, rue de Forbach
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dtzxdgjdl6cmr4rw/p7
+0 @SPIV1@ SOUR
+1 TITL Le Messin, 9 janvier 1930, p. 4, cinquième colonne • Creutzwald-la-Croix, mariages de décembre 1929, Frédéric Pieper et Anne Winzerich
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d4qmd2c1gk299nm3/p4
+0 @SPIV2@ SOUR
+1 TITL Le Messin, 19 juillet 1935, p. 7, sixième colonne • Registre du commerce, inscriptions de juin, A 17 943, Anne Winzerich épouse Pieper, atelier de serrurerie et de nickelage, 83, rue de la Houve
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dxs4cv71cs0mm099/p7
 0 TRLR

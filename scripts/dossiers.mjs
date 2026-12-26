@@ -53,6 +53,11 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       assert(dossiers.journaux.sections[passagesDirects.meresfreyming[1]][2].includes(ref));
       assert(count>=5);
     }
+    const quotes=prixFerblanterie();
+    assert.equal(offresMairie.length,4);
+    assert.equal(offresMairie.filter(([,town])=>town==='Merlebach').length,3);
+    assert.equal(offresMairie.find(([name])=>name==='Pieper')[2],119750);
+    assert(quotes.includes('153,20 francs')&&quotes.includes(e(S.PPM2.url)));
     const notices=avisForbach();
     assert(notices.includes('8,8 m'));
     for(const ref of ['WRF1','BMP8','RFB11','RFB12'])assert(notices.includes(e(S[ref].url)));
@@ -237,6 +242,15 @@ assert(dossiers.journaux.sections[passagesDirects.garderepublicain[1]][2].includ
 assert(!people[14].sources.includes('GLZ1'));
 assert.match(letters[50],/Sulzbach.*1\. September 1821/);
 assert.match(letters[51],/B 03\. 04\.3/);
+// Une même annonce peut paraître plusieurs fois. Conserver les références de chaque numéro.
+for(const [anchor,refs] of Object.entries({
+  offremairie:['PPM32','PPM33','PPM2'], voeuxwilly:['PPM6','PPM34'],
+  deuxapprentis:['PPM8','PPM9','PPM35'], onzeferblantier:['PPM11','PPM36','PPM12'],
+  piepervienne:['EV10','EV16','PIV1','PIV2']
+})){
+  const [book,i]=passagesDirects[anchor];
+  for(const ref of refs)assert(dossiers[book].sections[i][2].includes(ref),anchor+' / '+ref);
+}
 // Les journaux identifient les lieux et les événements. Les parentés restent à vérifier.
 for(const [anchor,refs] of Object.entries({
   quatrestoll:['CJT1','CJT2','CJT3','KTC20','KTC21','CF63'],
