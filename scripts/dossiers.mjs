@@ -47,6 +47,8 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     parentswanlin:'BEN9',godfroid:'BEN20',emiliadelisee:'BEX6',enfantscompere:'BEN26',limiteswanlin:'BEN20',
     jacobperger:'SFT215',henricusmang:'SFT107',signaturedufils:'ESC11',enfantsmeyer:'ESC12',postroff:'ESC13',
     catherineeywiller:'EYW10',lorenzspaeth:'HGA1',marraineshaigerach:'HGA3',
+    emmamerlebach:'LY69', flaus1933:'FLP19', andreas1837:'WAP1', parrainskarolina:'WAP3', deuxjohannpaul:'WAP5', caecilia1865:'WAP7', katharina1865:'WAP9', nocesduffner:'WAP12', suhm1835:'WAP14', scieriereichenbach:'WAP16',
+    deuxparoisses:'DIOW1', deuxfrereswussler:'WAP29', theresia1823:'WAP34', huitohlsbach:'WAP4', parrainberghaupten:'WAP23', freresduffner:'WAP27', duffner1881:'WAP32', deuxgeorg1816:'WAP57', cinquanteflorins:'WAP68', messetheresia:'WAP69', messekarolina:'WAP70',
     reconnaissancemohr:'MMX1',photosleinenbach:'MMX20',ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
   const [key,i]=passagesDirects[alias];
   assert(dossiers[key].sections[i][2].includes(ref),alias);

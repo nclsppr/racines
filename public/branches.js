@@ -1313,7 +1313,7 @@ dossiers.parentsrose={
  side:'mother',research:true,ids:[13,26,27,12,6],letters:[29,12,30,22,24,25,16,27],
  warning:'L’acte de décès de Lucien et le témoignage de sa fille Chantal confirment que Rose était sa mère. Les parents de Rose sont probablement Georges Walter et Anne Wussler. Leur identité reste à vérifier dans le mariage n° 50 de Freyming.',
  paths:[
-  ['De Lucien à ses grands-parents',[[0,'Les deux parents de Lucien'],[1,'Rose en 1908'],[2,'Les prénoms de ses parents'],[3,'Le nom de sa mère'],[59,'Irène, sœur probable de Lucien'],[123,'Les déclarations de 1928'],[124,'La série 8 X']]],
+  ['De Lucien à ses grands-parents',[[0,'Les deux parents de Lucien'],[1,'Rose en 1908'],[2,'Les prénoms de ses parents'],[3,'Le nom de sa mère'],[282,'Les deux paroisses'],[59,'Irène, sœur probable de Lucien'],[123,'Les déclarations de 1928'],[124,'La série 8 X']]],
   ['Georg et Anna entre le Bade et la Lorraine',[[92,'Le contrat de 1905'],[113,'Le registre du tribunal'],[112,'Merlenbach et Merlebach'],[95,'La mine en 1910'],[93,'Georg en 1951'],[94,'Anna en 1952'],[96,'Les annonces des Walter et Späth']]],
   ['De la table des décès au mariage de Rose',[[17,'Anne Walter et Anne Wussler'],[18,'Les parents de Rose'],[19,'Louise, née en 1905'],[114,'Les deux filles du surveillant de Metz'],[20,'Les naissances de Merlebach'],[21,'Une inscription de 1920']]],
   ['Du pays de Bade à la Moselle',[[22,'Les quatre recherches autour de Berghaupten'],[57,'Döttelbach et Mitteltal'],[53,'Vérifier le lieu'],[23,'La mine dans la vallée de la Kinzig']]],
@@ -1345,10 +1345,13 @@ dossiers.parentsrose={
   ['Karolina, sa marraine et ses cousins',[[135,'La fille de Joseph et Theresia'],[136,'La sœur aînée de Theresia'],[137,'Les deux Georg Geppert'],[138,'Les enfants de Carolina'],[139,'La courte vie de Gregor']]],
   ['Des noms à vérifier dans les registres',[[140,'Trois Franziska Walter'],[141,'Johannes de Mittelbach']]],
   ['Chez Andreas et Maria Anna, de 1832 à 1855',[[142,'Deux Euphrosina'],[143,'Lorenz en 1851'],[144,'La mort de Franziska'],[145,'Georg en 1855']]],
+  ['Chez les frères et sœurs de Joseph',[[274,'Le frère retrouvé'],[275,'Karolina à Ohlsbach'],[276,'Les deux Johann Paul'],[277,'Le baptême de Caecilia'],[278,'La fille d’Euphrosina'],[279,'Les noces de Magdalena'],[280,'Le parrain de 1835'],[281,'Trois Joseph Duffner']]],
+  ['À l’église de Berghaupten',[[283,'Josef, le témoin'],[284,'Theresia Armbruster'],[289,'Ses grands-parents'],[290,'Cinquante florins'],[291,'Le don de Magnus'],[292,'Chez les Biedermann']]],
+  ['Les enfants et les mariages',[[285,'Huit enfants à Ohlsbach'],[286,'Le parrain change de village'],[287,'Les trois frères Duffner'],[288,'Quatre Joseph']]],
   ['Le mariage de Wilhelm Wüßler',[[146,'Deux époux Wüßler'],[147,'La naissance de Theresia'],[148,'Deux mariages en 1837']]],
   ['Les frères et sœurs de Magnus Späth',[[127,'Les sept enfants de Haigerach'],[128,'Le dernier jour de 1818'],[129,'Belle-mère et belle-sœur'],[130,'Le mariage de Jakobina'],[131,'Deux dates pour Benedict'],[132,'Michael et Franziska'],[133,'Le petit Benedikt'],[134,'Le départ pour l’Amérique']]],
   ['Les parents des deux Theresia',[[104,'Magdalena et Michael Suhm'],[105,'Le mariage de 1805'],[121,'Les registres de contrats'],[119,'Un maire pour parrain'],[120,'Le maître d’école'],[106,'Le plan pour le partage de l’eau'],[107,'Le moulin de Haigerach']]],
-  ['Les frères et sœurs de Joseph Wüßler',[[108,'Treize enfants à Schwärzenbach'],[109,'Une tante pour marraine'],[110,'L’autre Magdalena, en 1836'],[111,'Le parrain de Mittelbach'],[117,'Le prénom de Magdalena en 1845']]],
+  ['Les frères et sœurs de Joseph Wüßler',[[108,'Quatorze enfants à Schwärzenbach'],[109,'Une tante pour marraine'],[110,'L’autre Magdalena, en 1836'],[111,'Le parrain de Mittelbach'],[117,'Le prénom de Magdalena en 1845']]],
   ['De Peterstal à Mittelbach',[[155,'Anton, né en 1815'],[156,'Le baptême de mai 1812'],[157,'Le mariage de Theresia'],[158,'Un témoin dans quatre actes']]],
   ['Christina et les Armbruster de Mittelbach',[[115,'Christina Boschert en 1844'],[116,'Joseph et son beau-frère'],[118,'Le Joseph de 1811'],[149,'Georg, né en 1819'],[150,'Le mariage de Georg et Catharina']]],
   ['À Schwärzenbach et Mittelbach',[[88,'La sœur d’Andreas'],[101,'Le témoin de 1827'],[100,'La petite Magdalena'],[89,'Le parrain de quatre enfants'],[90,'Deux mariées de Mittelbach'],[91,'Les biens des Wussler']]],
@@ -1358,7 +1361,7 @@ dossiers.parentsrose={
   ['Deux mariages le même matin',[[42,'Les frères Walter en 1821'],[43,'Les deux sœurs Brüderle'],[102,'Un autre ménage Walter'],[103,'Deux Johannes Brüderle']]],
   ['Les fermes de Schwärzenbach et de Mittelbach',[[44,'La noce de 1831'],[45,'Les deux A. Maria'],[46,'Le décès de 1823'],[47,'Benedikt à 80 ans']]],
   ['Les quatre grands-parents de Georg',[[37,'Johann, fils d’un journalier'],[38,'Franziska et Theresia à Haigerach'],[39,'Deux Theresia en neuf jours'],[40,'Anton et Barbara en 1821'],[41,'Les deux Theresia Suhm'],[61,'La dispense de 1828'],[62,'Le décès de 1864'],[63,'Les successions'],[68,'Felix et son parrain'],[69,'La mère de Magnus']]],
-  ['Louise et Jacques à Forbach',[[24,'Le mariage de 1928'],[25,'Flaus ou Flauss'],[29,'Emma sous deux noms'],[30,'Une sœur aînée probable'],[26,'Robert Jacques'],[27,'Jacqueline Odile'],[28,'Deux décès à Forbach et dans les environs'],[56,'Louise en 1956']]],
+  ['Louise et Jacques à Forbach',[[24,'Le mariage de 1928'],[25,'Flaus ou Flauss'],[29,'Emma sous deux noms'],[272,'Emma à Merlebach'],[30,'Une sœur aînée probable'],[26,'Robert Jacques'],[273,'Le journal de 1933'],[27,'Jacqueline Odile'],[28,'Deux décès à Forbach et dans les environs'],[56,'Louise en 1956']]],
   ['Les enfants Walter à Merlebach',[[4,'Sophie et Louis Rinner'],[58,'Le pays natal de Louis'],[5,'Les deux Alfred'],[6,'Anne Marie et Léon Mank'],[7,'Les autres Walter']]],
   ['Une évacuation dans la Vienne',[[8,'Le carton de Joussé'],[9,'Deux décès à vérifier'],[12,'Les âges de Georges et Odile']]],
   ['Les adresses des Walter à Sarrebruck',[[13,'Les mariages avant 1901'],[14,'Les Walter de 1908'],[15,'Le peintre et le manœuvre'],[152,'Deux Ludwig Walter'],[153,'Le 38 de la Vorstadtstraße'],[16,'Retrouver le foyer']]],
@@ -1374,7 +1377,7 @@ dossiers.parentsrose={
  ['Sophie Walter, dix-neuf ans en 1932','Le 19 avril 1913 à Merlebach, la table inscrit Sophie Walter sous le n° 54. Filae situe en Moselle en 1913 la naissance de la Sophie Walter mariée à un Rinner. Le 2 juillet 1932, Sophie et Louis Rinner figurent au même n° 33 de la table des mariages. On retrouve cette union en recherchant les enfants de Georges Walter et d’Anne. La naissance et le mariage de Sophie offrent deux façons de contrôler la filiation de Rose.',['LY66','LY42','LY43','FI9','FI17','MH11']],
  ['Alfred et Alfred Georges','Un Alfred Walter est inscrit le 13 juin 1914, n° 85. Un décès au même nom figure le 10 septembre suivant, n° 50, sans âge dans la table. Le 26 mai 1921, un Alfred Georges Walter est inscrit au n° 96. L’Insee le retrouve à Freyming-Merlebach le 7 décembre 2008, acte de décès n° 361. Les deux naissances correspondent à la recherche par Georges et Anne. Ce décès récent pourrait donc aider à retrouver la commune d’origine de la famille.',['LY66','LY67','FI17','WA1']],
  ['Anne Marie Walter et Léon Mank','À Merlebach, la table donne Anne Marie Walter le 17 juillet 1918, n° 57. Un mariage n° 46 réunit Léon Mank et Anne Walter le 27 septembre 1938. Dans les deux sens, le relevé renvoie à une Anne Marie née en 1918 et à un Léon né en 1917. Un Léon Mank né le 25 juillet 1917 à Freyming est mort à Forbach le 18 avril 2002. En cherchant les mariages de Rose en 1928 et d’Anne Marie en 1938 avec les mêmes noms de parents, Georges Walter et Anne Wussler, on retrouve les deux couples dans l’index. Rose et Anne Marie seraient donc sœurs. La lecture des filiations dans les actes reste décisive.',['WUS8','WUS2','LY66','LY68','FI10','FI11','FI17','LY72']],
- ['Hélène, Jean et Emma','Pour trois des prénoms de l’arbre Thisse, les rapprochements sont plus fragiles. La table de Merlebach comporte notamment une mention de reconnaissance en 1928 avec le prénom Emma. Un tel acte peut avoir lieu après la naissance. Aucune de ces entrées ne donne à elle seule une sœur ou un frère de plus à Rose.',['MH11','LY69','FI17']],
+ ['Hélène, Jean et Emma','Pour trois des prénoms de l’arbre Thisse, les rapprochements sont plus fragiles. À Merlebach, la reconnaissance du 11 février 1928 au nom d’Emma Louise Mare Walter pourrait concerner une enfant née à Metz en 1926, probablement fille de Louise Walter. Cette mention ne permet donc pas de compter Emma parmi les sœurs de Rose.',['MH11','LY69','FI17','EMF1','EMF2','FLP1','FLP2']],
  ['Les Mosellans de Joussé','En 1939 et 1940, l’index des évacués de la Moselle renvoie au carton 22 W 49 pour Anny Mank, Alfred, Georges et Odile Walter. Tous viennent de Freyming-Merlebach et sont accueillis à Joussé dans la Vienne. Anny pourrait être Anne Marie, mariée l’année précédente. Pour départager les familles, il faut rechercher les âges, les adresses de départ et les personnes regroupées sur une même fiche. La cote est commune à la localité.',['EV22','EV23','EV24','EV21','LY68','LY69']],
  ['Les homonymes de Georges et d’Anne','Le 2 août 1951, un décès de Georges Walter est inscrit à Merlebach, n° 97. Le 1ᵉʳ juillet 1952, on trouve une Anne Walter, n° 61, inscrite aussi comme Anne Wussler. La table ne donne ni âge ni conjoint. Un autre décès de Georges Walter figure déjà en 1920. Aucune de ces dates n’est attribuée aux parents de Rose. Il faut comparer les actes avec le mariage de 1928.',['LY70','WUS1','LY67','LY2','FI16']],
  ["Jusqu’où mènent les tables de Sarrebruck", "Les index de naissance consultés pour 1908 à Altenkessel, Brebach, Dudweiler et Gersweiler n’ont pas livré de Rose ou Rosa Walter. À Ensheim, le n° 28 correspond à Rosa Adelheid Walter. Friedel Hary la donne pour fille de Paul Walter et Maria Elisabetha Keller et la marie à Ludwig Priester en 1949. Ces parents diffèrent de Georges et Anne, les prénoms qui ressortent des recherches sur le mariage de Rose. Cette piste est écartée pour le moment. Les index consultés ne couvrent pas le centre de Sarrebruck en 1908.", ["SAW3", "SAW4", "SAW5", "SAW6", "SAW7", "SAW9", "SAW10", "FI8"]],
@@ -1475,7 +1478,7 @@ dossiers.parentsrose={
   ["Un mariage à chercher en 1805", "Dans les relevés de mariages allemands, la recherche de Michael Suhm avec Magdalena Bayer comme épouse retrouve une seule entrée pour 1805. En partant du nom de la mariée, on retrouve aussi un mariage cette année-là. Ces résultats peuvent provenir du même acte. La paroisse et les noms des quatre parents sont masqués. Gengenbach est la première paroisse à vérifier, puisque la famille résidait ensuite à Schwärzenbach. L’inventaire signale des registres de mariages dès 1625 et des contrats de 1570 à 1812. L’inventaire de 1885 précise que les registres de la ville contiennent des contrats de mariage. Pour les mariages catholiques de 1773 à 1832, les notes de recherche de la famille Kastner citent le film 891256, groupe numérique 8098171. La comparaison des relevés de 1795 et de 1805 fait maintenant apparaître le même couple possible de parents. La recherche limitée à Gengenbach ne retrouve aucune des deux unions. Leur localisation reste à établir sur les registres.", ["GSU14", "GSU15", "GSU29", "GSU17", "GSU18", "GSU9", "BWJ12", "GSU1", "RWG25", "RWG26", "BXF1", "BXF2", "GSU16", "SKG7", "SKG11", "SKG40", "SKG41"]],
   ["Un plan dessiné pour un litige sur l’eau", "Le 21 décembre 1818, Ignaz Wöhrle, de Reichenbach, adresse une plainte au bureau de Gengenbach. Il réclame de l’eau pour ses prés et met en cause Michael Suhm, ancien maire, à Schwärzenbach. Parmi les témoins proposés à la fin de la plainte figure un Michael Späth. Son nom seul ne permet pas de reconnaître le père de Magnus. Le 25 janvier 1819, on examine les lieux. Sur le plan, la lettre B désigne le moulin de Michael et la lettre C la prairie de sa ferme. L’eau du Thalbach est partagée à l’heure. Wöhrle en dispose du samedi à 18 heures au dimanche à midi. Les 150 autres heures de la semaine reviennent à Suhm. Six mois après la plainte, le décès de Magdalena situe aussi un cultivateur de ce nom dans le hameau. Le dossier ne nomme pas son épouse. L’ancien maire et le cultivateur pourraient être le même homme.", ["GSU5", "GSU3", "GSU4", "GSU22", "BWJ12", "GSU19", "GSU1", "GSU10", "GSU11", "GSU13", "RWG22"]],
  ["Un moulin privé à Haigerach", "Dans un dossier ouvert en 1817, Michael Späth, de Haigerach, demande à pouvoir moudre pour des clients dans son moulin privé. L’inventaire suit cette affaire jusqu’en 1838 sans en indiquer l’issue. Une autre liasse, de 1831, oppose un Michael Späth du village au curé Freistetter à propos d’une prairie. Le père de Magnus porte ce nom et vit à Haigerach au mariage de son fils en 1828. Avant de lui attribuer le moulin, il reste à retrouver son épouse Theresia Suhm ou la désignation de sa ferme dans ces pièces.", ["GSU12", "GSU6", "BWJ12", "RWG25", "RWG26"]],
-  ["Les treize enfants retrouvés d’Andreas et Maria Anna", "Un an après le mariage d’Andreas Wüßler et de Maria Anna Armbruster, une fille naît à Schwärzenbach le 27 février 1832, à cinq heures du soir. Elle reçoit le lendemain le prénom de Franziska. Sa sœur Maria Anna naît le 8 avril 1833 et son frère Wilhelm le 8 mai 1834. Carolina les rejoint le 15 janvier 1836, Magdalena le 4 mai 1839 et Joseph le 22 octobre 1841. Le 22 octobre 1843, le jour des deux ans de Joseph, sa sœur Catharina naît à deux heures du matin. Le 2 février 1845, une petite fille reçoit à son tour le prénom de Magdalena. Sa sœur homonyme est morte trois ans plus tôt. Les huit premiers baptêmes ont le même parrain, Joseph Armbruster, et la même marraine, Magdalena Wüßler. À celui de Catharina, en 1843, Johannes Armbruster représente Joseph. Au fil des dix années suivantes, les registres de Gengenbach donnent encore les noms de cinq enfants du couple. Le dernier que nous ayons retrouvé, Georg, naît près de vingt-trois ans après Franziska.", ["WAI1", "WAI4", "WAI6", "WAI10", "WAI12", "SWN5", "SWN7", "SWN9", "SWN11", "SWN1", "BAW15", "SWN12", "SWN15", "SWN14", "SWN13", "SWN6", "SWN8", "SWN10", "BGE4"]],
+  ["Les quatorze enfants d’Andreas et Maria Anna", "Un an après le mariage d’Andreas Wüßler et de Maria Anna Armbruster, une fille naît à Schwärzenbach le 27 février 1832, à cinq heures du soir. Elle reçoit le lendemain le prénom de Franziska. Sa sœur Maria Anna naît le 8 avril 1833 et son frère Wilhelm le 8 mai 1834. Après Carolina, le 15 janvier 1836, viennent Andreas le 8 octobre 1837, Magdalena le 4 mai 1839 et Joseph le 22 octobre 1841. Le 22 octobre 1843, le jour des deux ans de Joseph, sa sœur Catharina naît à deux heures du matin. Le 2 février 1845, une petite fille reçoit à son tour le prénom de Magdalena. Sa sœur homonyme est morte trois ans plus tôt. Les neuf premiers baptêmes ont le même parrain, Joseph Armbruster, et la même marraine, Magdalena Wüßler. À celui de Catharina, en 1843, Johannes Armbruster représente Joseph. Au fil des dix années suivantes, les registres de Gengenbach donnent encore les noms de cinq enfants du couple. Le dernier que nous ayons retrouvé, Georg, naît près de vingt-trois ans après Franziska.", ["WAI1", "WAI4", "WAI6", "WAI10", "WAI12", "SWN5", "SWN7", "SWN9", "SWN11", "WAP1", "HGA6", "SWN1", "BAW15", "SWN12", "SWN15", "SWN14", "SWN13", "SWN6", "SWN8", "SWN10", "BGE4"]],
  ["Magdalena porte le prénom de sa tante", "Le 4 mai 1839, à Schwärzenbach, Andreas Wüßler et Maria Anna Armbruster ont une fille. Le lendemain, à Gengenbach, Josef Armbruster, de Mittelbach, et Magdalena Wüßler, épouse de Paul Braun, la tiennent sur les fonts baptismaux. La petite reçoit le prénom de sa marraine, la sœur de son père. Elle meurt le 3 février 1842, trois mois après la naissance de son frère Joseph.", ["SWN1", "SWN2", "AWZ37", "BGE4", "BLB29", "BAW15"]],
   ["Deux Magdalena dans le même hameau", "Une autre Magdalena Wüßler avait déjà été baptisée le 22 avril 1836. Les deux actes portent en tête le nom de Schwärzenbach. Pour distinguer les fillettes, il faut lire les noms des parents. Celle de 1836 est la fille de Jakob et d’Anastasia. Le registre note sa mort le 20 mai, quatre semaines après son baptême. Celle de 1839 est la fille d’Andreas et de Maria Anna. Elle meurt en 1842. Chez ce même couple, une troisième Magdalena naît le 2 février 1845.", ["SWN3", "SWN19", "SWN1", "BLB29", "SWN15", "SWN4", "BLB38"]],
   ["Joseph, frère de Maria Anna", "Aux baptêmes de Franziska, de Maria Anna, de Wilhelm et de Carolina, le prêtre précise qui est leur parrain. Joseph Armbruster est le fils célibataire de Johannes Armbruster, cultivateur à Mittelbach, et de Christina Boschert. On retrouve ce couple au mariage de la mère des enfants en 1831, puis à celui de Joseph en 1837. Au baptême de la petite Magdalena en 1839, Joseph est journalier à Mittelbach. Quatre ans plus tard, l’acte de Catharina le dit cultivateur à Reichenbach. Un Johannes Armbruster de Mittelbach tient l’enfant sur les fonts à sa place.", ["SWN17", "BGE4", "SWN20", "SWN11", "SWN12", "SWN13", "SWN5", "SWN7", "SWN9", "SWN1", "SWN2"]],
@@ -1638,7 +1641,28 @@ dossiers.parentsrose={
  ["Carolina et Andreas, les jumeaux du 8 septembre", "À sept heures du soir, le 8 septembre 1838, Jakob et Anastasia accueillent des jumeaux à Schwärzenbach. Le prêtre les baptise le lendemain à onze heures. La page s’achève au milieu de l’acte. En tournant le feuillet, on découvre que les deux couples de Mittelbach et de Pfaffenbach se sont partagé les rôles. Pour Carolina, Alois et Maria Anna. Pour Andreas, Georg et Agatha. Le sacristain est témoin pour les deux enfants.", ["WHK54", "WAI19", "WHK56", "WHK46", "WHK48", "WHK55"]],
  ["Trois pages entre les deux Andreas", "La table de 1838 donne deux Andreas Wüßler. À la page 293, le prénom vient juste après celui de Carolina. À la page 296, le second Andreas est inscrit au n° 165 sous le nom du village d’Ohlsbach. Il appartient à une autre famille. La même table renvoie à la page 292 pour Theresia, née à Ohlsbach en août 1838. La fille d’Augustin Wüßler et d’Ursula Baier est née en octobre 1837. C’est son propre acte de naissance qui la distingue.", ["WAI19", "WHK54", "WHK55", "WHK72", "WAI18", "WAI16"]],
  ["Laurentius dans l’acte, Lorenz dans la table", "Le 1ᵉʳ août 1833, à Haigerach, Theresia Suhm donne naissance à un garçon. Le soir même, on le baptise à Gengenbach. Le curé écrit deux fois Laurentius, dans la marge puis dans le texte de l’acte n° 88. À la fin du registre, la ligne « Späth Lorenz » ramène à cette même page 28. Sous ses deux prénoms, on retrouve donc un seul garçon, fils du cultivateur Magnus Späth et de Theresia Suhm. Deux petites sœurs naissent ensuite à Haigerach, Jakobina le 14 avril 1835 et Magdalena le 3 mai 1837. Avec Franziska et Theresia, les deux sœurs qui se marieront à Berghaupten en 1859, on connaît ainsi au moins cinq enfants du couple.", ["HGA1", "HGA2", "HGA3", "HGA4", "HGA5", "HGA6", "BWJ12", "BWJ9", "BWJ4", "BGW3", "BGW2"]],
- ["La petite Jakobina et sa marraine", "Le 14 avril 1835, le curé inscrit deux fois le nom de Jakobina Späth dans le même acte. La première est née le matin même à huit heures. La seconde, sa marraine, est la sœur de son père. Le curé la désigne comme l’épouse de Theodor Brüderle, qu’elle a épousé à Gengenbach en 1827. Son nom et celui de Michael Späth figurent aussi aux baptêmes de Laurentius en 1833 et de Magdalena en 1837. En 1839, c’est au tour de Theodor de tenir la petite Franziska sur les fonts. À ses côtés, la marraine s’appelle Franziska Wüßler, épouse de Michael Späth. En 1841, pour le baptême de Theresia, la tante Jakobina reprend sa place.", ["HGA3", "HSF5", "HGA1", "HGA5", "BWJ9", "HSF10", "BWJ4", "BWJ12"]]
+ ["La petite Jakobina et sa marraine", "Le 14 avril 1835, le curé inscrit deux fois le nom de Jakobina Späth dans le même acte. La première est née le matin même à huit heures. La seconde, sa marraine, est la sœur de son père. Le curé la désigne comme l’épouse de Theodor Brüderle, qu’elle a épousé à Gengenbach en 1827. Son nom et celui de Michael Späth figurent aussi aux baptêmes de Laurentius en 1833 et de Magdalena en 1837. En 1839, c’est au tour de Theodor de tenir la petite Franziska sur les fonts. À ses côtés, la marraine s’appelle Franziska Wüßler, épouse de Michael Späth. En 1841, pour le baptême de Theresia, la tante Jakobina reprend sa place.", ["HGA3", "HSF5", "HGA1", "HGA5", "BWJ9", "HSF10", "BWJ4", "BWJ12"]],
+ ["Une reconnaissance avant les noces de Louise", "À la lettre W de la table de Merlebach, le 11 février 1928, on lit « Emma Louise Mare » Walter. La dernière colonne porte « 39 Rec. ». À Metz, une Emma Louise Marie Walter est déjà inscrite le 24 septembre 1926. Les trois prénoms, à une lettre près, et la seconde inscription messine sous le nom de Flaus invitent à rapprocher ces deux enfants. Le mariage de Louise Walter et de Jacques Pierre Flaus suit à Forbach, 93 jours après la reconnaissance. Si les deux Emma sont la même personne et si Louise est bien la sœur de Rose, Emma serait sa nièce. La table de Merlebach ne dit pas qui a reconnu l’enfant.", ["LY69", "EMF1", "EMF2", "FLP1", "FLP2", "FLP11", "EMF4", "EMF5", "WUS11", "WUS2"]],
+ ["Un prénom inattendu dans le journal de Forbach", "Le 8 août 1933, le Metzer freies Journal publie les naissances de juillet. Au bas de la première colonne, la phrase qui réunit les noms de Louise et de Jacques Pierre Flaus commence par « Paul ». Dans la table de Forbach, la naissance du 29 juillet porte le prénom double Robert Jacques, au n° 125. La phrase du journal semble incomplète. Elle ne suffit pas à identifier un autre enfant. On y retrouve toutefois, à côté du nom de Jacques Pierre, la mention « invalide » que reprend le journal à la naissance de Jacqueline en 1937.", ["FLP19", "FLP6", "FLP9", "FLP10", "FLP1", "FLP2"]],
+ ["Le frère de Joseph retrouvé chez ses filleuls", "C’est à Ohlsbach, dans le baptême d’un neveu, qu’on retrouve Andreas. Le curé y nomme son père, lui aussi prénommé Andreas, cultivateur à Schwärzenbach, et sa mère, Maria Anna Armbruster. En revenant au registre de Gengenbach, on lit au n° 190 qu’Andreas est né le 8 octobre 1837 à dix heures du soir. Le lendemain, Joseph Armbruster et Magdalena Wüßler, épouse de Paul Braun, le tiennent sur les fonts. Andreas prend place entre Carolina et Magdalena. Il est le cinquième des quatorze enfants retrouvés, et son frère Joseph, le futur époux de Theresia Brüderle, le septième.", ["WAP1", "HGA6", "WAP5", "WAP6", "SWN11", "SWN1", "BAW15", "BGE4", "WAI16", "AWZ37"]],
+ ["Deux familles Wüßler autour de Karolina", "Le 19 décembre 1861 à deux heures de l’après-midi, Karolina naît à Ohlsbach. Son père Wilhelm y est vigneron. Sa mère Theresia est née Wüßler elle aussi. Le lendemain, pour présenter l’enfant au baptême, ils ont choisi deux proches qui portent encore le nom de Wüßler. Le prêtre prend soin de les distinguer. Andreas vient de la famille d’un cultivateur de Schwärzenbach et Helena de celle d’un cordonnier d’Ohlsbach. Le premier est le frère du père, la seconde est la sœur de la mère.", ["WAP3", "WAP4", "WAP1", "WAP5", "WAI24", "WAI25", "WAI16", "WAI17", "WAI18", "SWN9"]],
+ ["Un oncle et un neveu prénommés Johann Paul", "Le 1ᵉʳ juin 1863, un garçon naît chez le vigneron Wilhelm Wüßler et Theresia. Au baptême, le lendemain à deux heures et demie de l’après-midi, les noms d’Andreas et d’Helena reviennent. Cette fois le curé nomme aussi leurs mères respectives, Maria Anna Armbruster et Ursula. Le garçon reçoit les prénoms de l’un de ses oncles. Le premier Johann Paul, frère de Wilhelm, a treize ans. Il est né le 4 mars 1850 et a été baptisé le 5.", ["WAP5", "WAP6", "WAP3", "WAI4", "WAI5", "WAI16", "WAI18", "WAI24", "WAP1"]],
+ ["Les parrains de Caecilia", "Le 4 novembre 1865, au baptême de Caecilia à Ohlsbach, le curé présente Andreas et Helena Wüßler comme frère et sœur de la mère de l’enfant. Or les actes de Karolina en 1861 et de Johann Paul en 1863 placent le parrain du côté du père. Helena est bien une fille d’Augustin, le cordonnier. Pour Andreas, le prêtre a pu écrire trop vite, à moins que la famille ait choisi un autre parrain du même nom.", ["WAP7", "WAP8", "WAP3", "WAP5", "WAI24", "WAI16", "WAP1"]],
+ ["Le prénom d’Euphrosina dans la table des décès", "Euphrosina vient d’avoir dix-huit ans lorsque sa fille Katharina naît à Schwärzenbach, le 15 novembre 1865. Baptisée en urgence, la petite meurt une demi-heure après sa naissance. Elle est inhumée le 17. Dans la table des décès, au n° 149, on lit le prénom de sa mère. Les deux actes lèvent le doute. Celui de naissance renvoie à la page 670 des décès, et celui de décès à la page 189 des naissances. Tous deux nomment les grands-parents maternels de Katharina, Andreas Wüßler et Maria Anna Armbruster.", ["WAP9", "WAP10", "WAP11", "WAI1", "WAI2", "WAI3", "BGE4"]],
+ ["Magdalena épouse un scieur de Reichenbach", "Le 9 juillet 1868 à dix heures, Magdalena Wüßler épouse Joseph Duffner à Gengenbach. Le curé reprend le jour de sa naissance, le 2 février 1845. C’est la seconde des deux petites Magdalena de Schwärzenbach. La première est morte en 1842. Les témoins sont Anton Armbruster, vigneron à Reichenbach, et Georg Wüßler, cultivateur à Schwärzenbach. Le plus jeune frère de Magdalena porte ce prénom, mais il n’a que treize ans. Le couple s’installe à Reichenbach.", ["WAP12", "WAP13", "WAP20", "SWN15", "SWN16", "BLB29", "WAI12", "WAP16"]],
+ ["Michael Suhm, parrain chez les Duffner", "À Reichenbach, le 6 novembre 1835 à six heures et demie du soir, Joseph Duffner et Veronika Herzig ont un fils, Joseph. Le parrain vient de Schwärzenbach et s’appelle Michael Suhm. Il est cultivateur, comme le père de Theresia Suhm qui vit alors dans ce hameau. Le jour de naissance et les parents de l’enfant se retrouvent dans le mariage de 1868. Pour identifier le parrain avec certitude, il manquerait par exemple le nom de sa femme, Kreszentia Späth.", ["WAP14", "WAP15", "WAP12", "WSGQ48", "HSF1", "RWG16"]],
+ ["Trois générations de Joseph Duffner", "Le mariage de 1868 dit le père du marié déjà décédé et donne son métier, Sägmüller. Il faisait tourner un moulin à scie. Un an plus tard, le même métier est inscrit à côté du nom de son fils. Le 19 novembre 1869 à Reichenbach, Magdalena Wüßler met au monde un petit Joseph à trois heures de l’après-midi. La sage-femme Magdalena Suhm le baptise en urgence. Il meurt à trois heures et quarante-cinq minutes. Le registre indique son inhumation le 21 novembre.", ["WAP16", "WAP17", "WAP18", "WAP19", "WAP12", "WAP14"]],
+ ["Dans quelle église chercher la famille de Rose ?", "Le 22 août 1928, Émile et Rose se marient à la mairie de Freyming. Leurs noms figurent ensemble au n° 50. Pour retrouver les parents de Rose, il existe une autre piste. Si le couple a fait célébrer un mariage religieux, le prêtre a pu noter leur paroisse d’origine. Saint-Maurice est déjà debout à Freyming. La paroisse du Hochwald ne sera créée que l’année suivante. À Merlebach, Sophie et Anne Marie Walter, deux sœurs possibles de Rose, naissent en 1913 et en 1918, avant la construction de la nouvelle église de la Nativité. Les archives de catholicité de Metz couvrent ces deux périodes. La commune d’état civil ne permet pas de choisir à elle seule une paroisse.", ["DIOW1", "LY1", "LY2", "WUS2", "LY66", "DIOW2", "EMV4", "DIOW3"]],
+ ["Josef, le frère du marié", "À Berghaupten, le 2 août 1866, le prêtre écrit à côté du témoin Josef Wüßler trois mots qui permettent de raccorder deux maisons du village, « Bruder des Bräutigams ». Josef est le frère du marié, Andreas Wüßler. Le registre reprend la date de naissance exacte d’Andreas, le 8 octobre 1837, et les noms de ses parents, Andreas Wüßler et Maria Anna Armbruster. Le 19 août 1867, c’est au tour de Joseph, né le 22 octobre 1841, d’épouser Theresia Brüderle. Ce second couple porte les noms des parents que le relevé de 1882 donne à Anna. Reste à vérifier que cette Anna est bien celle qui a vécu à Merlebach.", ["WAP29", "WAP30", "WAP1", "BAW13", "BAW15", "BAW16", "BAW2", "WUS2"]],
+ ["Theresia et ses deux maris", "Au matin du 18 mars 1823, vers six heures, Theresia naît à Berghaupten. Elle est baptisée à cinq heures le soir même. Son second mariage lui donne trois jours de plus. Le 18 est la date inscrite en 1823, le 15 celle que le prêtre a recopiée en 1866. Son premier mari, Joseph Sandhas, meurt le 10 décembre 1865. Huit mois plus tard, le registre la dit veuve de Joseph et fille de Joseph Armbruster et de Klara Harter lorsqu’elle épouse Andreas Wüßler.", ["WAP34", "WAP35", "WAP29", "WAP30", "WAP55", "WAP56", "WAP54", "WAP52", "WAP53", "WAP57", "WAP68"]],
+ ["Deux berceaux la même année à Ohlsbach", "En ouvrant la table des baptêmes de 1861 à la lettre W, on trouve deux enfants du vigneron Wilhelm Wüßler et de Theresia Wüßler. Joseph naît le 14 janvier et Karolina le 19 décembre. Le même parrain et la même marraine reviennent onze mois plus tard. Le petit Johann Paul, né le 1ᵉʳ juin 1863, meurt le 26 octobre. Les registres donnent ensuite les prénoms de Theresia en 1864, Caecilia en 1865, Francisca en 1866, Karl en 1867 et Helena en 1869.", ["WAP4", "WAP21", "WAP3", "WAP5", "WAP22", "WAP37", "WAP23", "WAP38", "WAP7", "WAP24", "WAP39", "WAP25", "WAP40", "WAP26", "WAP41", "WAP33", "WAI16"]],
+ ["Le parrain change de village", "Au baptême de Theresia, en septembre 1864, Andreas est célibataire. Le curé cite les parents du parrain et de la marraine. Maria Anna Armbruster est la mère d’Andreas. Ursula Baier est celle d’Helena. Le 3 décembre 1866, pour le baptême de Francisca, Andreas vient de Berghaupten, où il s’est marié quatre mois plus tôt. Le registre y situe encore le parrain de Karl en 1867. Le 6 mai 1869, la petite dernière des huit enfants retrouvés reçoit le prénom de sa marraine Helena, fille d’Augustin Wüßler.", ["WAP23", "WAP38", "WAP5", "WAP7", "WAP29", "WAP24", "WAP25", "WAP26", "WAI24", "WAI18"]],
+ ["Trois frères se marient en 1868", "En janvier, les deux témoins de Wilhelm Duffner sont ses frères Josef et Gottfried, tous deux majeurs et célibataires. Wilhelm, le plus jeune des trois, épouse Waldburga Rothmann le 13 janvier. Six mois plus tard, le 9 juillet, Joseph se marie avec Magdalena Wüßler, la sœur de Joseph et d’Andreas. Enfin, le 22 octobre, Gottfried épouse Magdalena Benz. Les trois actes donnent au père le prénom Joseph et à la mère le nom de Veronika Herzig. Au mois d’octobre, il y a donc deux belles-sœurs prénommées Magdalena à Reichenbach.", ["WAP27", "WAP12", "WAP28", "WAP20", "WAP14", "SWN15"]],
+ ["Combien de Joseph chez les Duffner ?", "Le premier Joseph meurt en novembre 1869, trois quarts d’heure après sa naissance. Trois autres baptêmes au nom de Josef ou Joseph ressortent en 1870, 1874 et 1881 en cherchant les enfants de Joseph Duffner et de Magdalena Wüßler. Un arbre situe le dernier à Reichenbach le 30 juin 1881. Le même relevé de Gengenbach donne Karl en 1872, Magdalena en 1873, Luise en 1875, Wilhelm Emil en 1878, Amalia en 1879 et Franziska en 1883. Les noms des parents restent masqués dans les réponses. Les neuf rattachements restent donc à vérifier, de même que les dates de décès des homonymes.", ["WAP32", "WAP16", "WAP17", "WAP42", "WAP43", "WAP44", "WAP45", "WAP46", "WAP47", "WAP48", "WAP49", "WAP31", "WAP50", "WAP51"]],
+ ["Les deux grands-pères s’appelaient Georg", "Le 29 mai 1816 à huit heures du matin, Joseph Armbruster et Clara Harter se marient à Berghaupten. Leurs deux pères sont déjà morts. Les mères, Agatha Lienhard et Luitgard Faist, sont désignées comme veuves de Georg Armbruster et de Georg Harter. Leur petite-fille Maria Anna naît le 11 juillet et Magdalena le 4 juillet suivant. Maria Anna meurt en février 1818. Agatha disparaît à Noël, le 24 décembre à midi, puis Luitgard le 23 mars 1819. En juin, un petit Georg arrive dans la famille. C’est le frère aîné de Theresia, la future épouse d’Andreas Wüßler.", ["WAP57", "WAP58", "WFB3", "WAP60", "WAP61", "WAP62", "WFB2", "WAP64", "WAP65", "WAP34", "WAP66", "WAP67"]],
+ ["Cinquante florins pour une messe", "Dans la liste des dons à l’église de Berghaupten, Theresia née Armbruster a laissé une histoire de famille en quelques lignes. Elle donne cinquante florins pour faire dire une messe pour son premier mari défunt, Joseph Sandhas, pour le second, Andreas Wußler, et pour elle-même. La liste paraît en avril 1870 et regroupe les dons faits entre 1866 et 1868. Un autre Joseph Sandhas y figure à quelques lignes de distance. Sa femme s’appelait Katharina Gepert. Les noms des épouses permettent de les distinguer.", ["WAP68", "WAP55", "WAP29", "WAP34"]],
+ ["Le souvenir de Theresia à Berghaupten", "Le 7 avril 1886, près de vingt-deux ans jour pour jour après la mort de Theresia Suhm, son nom reparaît dans le bulletin de l’archevêché. Son mari Magnus Späth a donné cent marks au fonds de l’église de Berghaupten pour une messe anniversaire à leur intention. La croix imprimée devant le mot « Ehefrau » signale la mort de Theresia. Le bulletin ne date pas le versement. On sait qu’il s’agit de la femme de Magnus même si sa mère portait, elle aussi, le nom de Theresia Suhm. Leur fille Theresia Späth est la mère de Georg Walter né en 1869.", ["WAP69", "RWG16", "RWG17", "BWJ12", "RWG25", "BWJ4", "BGW2", "BGW1"]],
+ ["Deux générations de Biedermann à l’église", "En juin 1862, le bulletin de l’archevêché mentionne un don de trente-six florins de Catharine née Armbruster. Elle souhaite une messe anniversaire pour elle et son mari défunt, Martin Biedermann. Leurs noms figurent ensemble dans la naissance de Karolina le 8 septembre 1824. En avril 1884, c’est le nom de cette fille que l’on retrouve dans le même bulletin. Georg Walter, son mari, a lui aussi fait un don pour une messe. Ce Georg est le mineur né en 1826, un homonyme de celui que l’on recherche en Lorraine.", ["WAP70", "GWB10", "GWB8", "GWB11", "GWB15", "GWB1"]]
  ]};
 
 dossiers.riedseltz={
@@ -3036,6 +3060,27 @@ const passagesDirects={
   euphrosina1835:['parentsrose',267],
   jumeauxmaile:['parentsrose',268],
   deuxandreas:['parentsrose',269],
+  emmamerlebach:['parentsrose',272],
+  flaus1933:['parentsrose',273],
+  andreas1837:['parentsrose',274],
+  parrainskarolina:['parentsrose',275],
+  deuxjohannpaul:['parentsrose',276],
+  caecilia1865:['parentsrose',277],
+  katharina1865:['parentsrose',278],
+  nocesduffner:['parentsrose',279],
+  suhm1835:['parentsrose',280],
+  scieriereichenbach:['parentsrose',281],
+  deuxparoisses:['parentsrose',282],
+  deuxfrereswussler:['parentsrose',283],
+  theresia1823:['parentsrose',284],
+  huitohlsbach:['parentsrose',285],
+  parrainberghaupten:['parentsrose',286],
+  freresduffner:['parentsrose',287],
+  duffner1881:['parentsrose',288],
+  deuxgeorg1816:['parentsrose',289],
+  cinquanteflorins:['parentsrose',290],
+  messetheresia:['parentsrose',291],
+  messekarolina:['parentsrose',292],
   nocesparis:['crouvoisier',8],
   genin:['crouvoisier',9],
   saline:['crouvoisier',10],
@@ -3309,8 +3354,9 @@ function lowerKinzig(kind){
 }
 // Familles locales étudiées à part. Les boutons ouvrent des relevés et jamais une fiche d’ascendant de Rose.
 const kinzigChildren={
+  huitohlsbach:[969536,969528,969529,969537,969530,969538,969539,969540],
   autreswussler:[969352,969353,969354,969355,969356,969357,969358,969359,969360,969361],
-  filleulswussler:[969370,969371,969372,969373,969374,969350,969375,969376,969377,969378,969379,969380,969381],
+  filleulswussler:[969370,969371,969372,969373,969527,969374,969350,969375,969376,969377,969378,969379,969380,969381],
   fratriespath:[969336,969337,969338,969339,969318,969341,969343]
 };
 function kinzigName(id,label){
@@ -3337,6 +3383,33 @@ function lehmannFamily(){
     </div>`).join('')}</div>
     <button class="btn" data-center="969431">${ic('center')} Centrer l’arbre sur Françoise</button>
     <small>Le lien de Françoise avec la famille d’Anna reste hypothétique.</small>
+  </figure>`;
+}
+function parrainsVigneron(){
+  const pair=(side,parent,guest)=>`<div class="kinzig-couple">
+    <span>${side}</span>
+    ${kinzigName(parent)}
+    <small>${guest===969527?'Son frère, le parrain':'Sa sœur, la marraine'}</small>
+    ${kinzigName(guest)}
+  </div>`;
+  return `<figure class="local-tree kinzig-index">
+    <figcaption><strong>Le baptême de Karolina</strong><span>Ohlsbach, le 20 décembre 1861</span></figcaption>
+    <div class="kinzig-rank">
+      ${pair('Côté paternel',969372,969527)}
+      ${pair('Côté maternel',969382,969393)}
+    </div>
+    ${kinzigName(969528)}
+    <small>Les actes de 1861 et de 1863 distinguent les deux foyers Wüßler.</small>
+  </figure>`;
+}
+function emmasTroisVilles(){
+  const stops=[['1926','Metz','24 septembre · Naissance sous le nom de Walter.','EMF1'],['1928','Merlebach','11 février · Reconnaissance possible, n° 39.','LY69'],['1928','Forbach','14 mai · Mariage de Louise Walter et Jacques Pierre Flaus.','FLP1'],['1973','Forbach','19 juillet · Décès d’Emma Louise Marie Flaus.','FLP11']];
+  return `<figure class="local-tree walter-news wussler-births">
+    <figcaption><strong>Les quatre dates d’Emma</strong><span>Trois villes de Moselle, deux noms de famille</span></figcaption>
+    <ol>${stops.map(([year,place,note,ref])=>`<li><b>${year}</b><div>${place}<span>${note}</span>
+      <a target="_blank" rel="noopener noreferrer" href="${e(S[ref].url)}" aria-label="Source de ${place} en ${year}">Voir la source ${ic('external')}</a>
+    </div></li>`).join('')}</ol>
+    <small>Le lien avec la reconnaissance de Merlebach et les deux filiations restent à vérifier.</small>
   </figure>`;
 }
 function nocesSpath(){
@@ -3614,13 +3687,26 @@ function armbrusterWeddings(){
    <small>En 1839, Andreas est aussi témoin au mariage d’une autre A. Maria Armbruster. Le nom de la mère manque dans cet acte.</small>
   </figure>`;
 }
+function ohlsbachBirths(){
+  const refs=['WAP21','WAP3','WAP5','WAP23','WAP7','WAP24','WAP25','WAP26'];
+  const children=kinzigChildren.huitohlsbach.map((id,i)=>[id,refs[i]]);
+  return `<figure class="local-tree walter-news wussler-births">
+   <figcaption><strong>Les enfants de Wilhelm et Theresia</strong><span>Huit naissances à Ohlsbach de 1861 à 1869</span></figcaption>
+   <ol>${children.map(([id,ref])=>`<li>
+    <b>${relatives[id].born.slice(-4)}</b><div>${kinzigName(id)}<span>${e(relatives[id].born)}</span>
+    <a target="_blank" rel="noopener noreferrer" aria-label="Acte de naissance de ${e(nameOf(relatives[id]))}" href="${e(S[ref].url)}">Voir l’acte ${ic('external')}</a>
+    </div></li>`).join('')}</ol>
+   <small>Wilhelm et Theresia portaient déjà tous les deux le nom Wüßler avant leur mariage.</small>
+  </figure>`;
+}
 function wusslerBirths(){
-  const stories={1832:144,1834:146,1841:34,1847:142,1851:143,1855:145};
+  const stories={1832:144,1834:146,1837:274,1841:34,1845:279,1847:142,1850:276,1851:143,1855:145};
   const children=[
     ['1832','Franziska','27 février','SWN5','26'],
     ['1833','Maria Anna','8 avril','SWN7','34'],
     ['1834','Wilhelm','8 mai','SWN9','75'],
     ['1836','Carolina','15 janvier','SWN11','15'],
+    ['1837','Andreas','8 octobre','WAP1','190'],
     ['1839','Magdalena','4 mai','SWN1','83'],
     ['1841','Joseph','22 octobre','BAW15','204'],
     ['1843','Catharina','22 octobre','SWN12','175'],
@@ -3632,7 +3718,7 @@ function wusslerBirths(){
     ['1855','Georg','3 janvier','WAI12','1']
   ];
   return `<figure class="local-tree walter-news wussler-births">
-   <figcaption><strong>Treize naissances à Schwärzenbach</strong><span>Enfants d’Andreas Wüßler et Maria Anna Armbruster, relevés dans les registres de Gengenbach</span></figcaption>
+   <figcaption><strong>Quatorze naissances à Schwärzenbach</strong><span>Enfants d’Andreas Wüßler et Maria Anna Armbruster, relevés dans les registres de Gengenbach</span></figcaption>
    <ol>${children.map(([year,name,day,ref,num],i)=>`<li>
     <b>${year}</b><div>${kinzigName(kinzigChildren.filleulswussler[i],name)}<span>${day} ${year}</span>
     <a target="_blank" rel="noopener noreferrer" aria-label="Ouvrir l’acte de ${name} Wüßler en ${year}" href="${e(S[ref].url)}">${num?'Acte n° '+num:'Page 600'} ${ic('external')}</a>
@@ -3940,7 +4026,7 @@ function dossier(key,section) {
        ${key==='originesleydinger'&&i===132?dossierLink(key,'L’âge d’Émile à la demande',139)+dossierLink(key,'Le palmarès de 1931',111)+dossierLink(key,'Les registres du domicile',129):''}
        ${key==='parentsrose'&&[44,45,90,111].includes(i)?dossierLink(key,'Christina Boschert à Mittelbach',115):''}
        ${key==='parentsrose'&&i===115?dossierLink(key,'Le mariage de son fils Joseph',116)+dossierLink(key,'Le mariage de sa fille Maria Anna',44):''}
-       ${key==='parentsrose'&&i===116?dossierLink(key,'Vérifier l’identité de Joseph',118)+dossierLink(key,'Les treize enfants',108):''}
+       ${key==='parentsrose'&&i===116?dossierLink(key,'Vérifier l’identité de Joseph',118)+dossierLink(key,'Les quatorze enfants',108):''}
        ${key==='parentsrose'&&[108,109,110].includes(i)?dossierLink(key,'La seconde Magdalena, en 1845',117):''}
        ${key==='parentsrose'&&i===117?dossierLink(key,'La fratrie de Schwärzenbach',108):''}
        ${key==='parentsrose'&&i===118?dossierLink(key,'La famille du parrain',111):''}
@@ -4088,7 +4174,7 @@ function dossier(key,section) {
        ${key==='parentsrose'&&[72,77].includes(i)?dossierLink(key,'Le décès de Magdalena Zapf',151):''}
        ${key==='parentsrose'&&i===151?dossierLink(key,'Josef, fils de Katharina',72)+dossierLink(key,'Katharina Kranz',77):''}
        ${key==='parentsrose'&&i===142?dossierLink(key,'Un même prénom à Berghaupten',35):''}
-       ${key==='parentsrose'&&[142,143,144,145,146].includes(i)?dossierLink(key,'Les treize enfants de la famille',108):''}
+       ${key==='parentsrose'&&[142,143,144,145,146].includes(i)?dossierLink(key,'Les quatorze enfants de la famille',108):''}
        ${key==='parentsrose'&&i===145?dossierLink(key,'Le prénom de la marraine',117):''}
        ${key==='parentsrose'&&i===146?dossierLink(key,'La naissance de Theresia',147):''}
        ${key==='parentsrose'&&i===147?dossierLink(key,'Les parents de Theresia se marient',148):''}
@@ -4158,7 +4244,7 @@ function dossier(key,section) {
        ${key==='sarre'&&[128,129].includes(i)?dossierLink(key,'Les maisons de la cité',130):''}
        ${key==='sarre'&&[128,130].includes(i)?dossierLink(key,'Guillaume à Heerlen ?',131):''}
        ${key==='parentsrose'&&i===172?kinzigLine(969303)+dossierLink(key,'La famille d’Anna',173)+dossierLink(key,'La première fille du couple',174)+dossierLink(key,'Les deux Georg',31):''}
-       ${key==='parentsrose'&&i===173?kinzigLine(969359)+dossierLink(key,'La famille de Georg',172)+dossierLink(key,'Les dix enfants du couple',35)+dossierLink(key,'Treize naissances à Schwärzenbach',108):''}
+       ${key==='parentsrose'&&i===173?kinzigLine(969359)+dossierLink(key,'La famille de Georg',172)+dossierLink(key,'Les dix enfants du couple',35)+dossierLink(key,'Quatorze naissances à Schwärzenbach',108):''}
        ${key==='parentsrose'&&[31,37,50,82,127,164,174,175,176].includes(i)?dossierLink(key,'Sept générations autour de Georg',172):''}
        ${key==='parentsrose'&&[33,34,35,44,54,64,108,135,170].includes(i)?dossierLink(key,'Les générations d’Anna',173):''}
        ${key==='parentsrose'&&[32,39,164].includes(i)?dossierLink(key,'Theresia, née en juillet 1859',174):''}
@@ -4287,6 +4373,37 @@ function dossier(key,section) {
        ${key==='parentsrose'&&[247,248,249,258,259,262].includes(i)?dossierLink(key,'Les générations d’Anna',173):''}
        ${key==='parentsrose'&&[248,249,255].includes(i)?dossierLink(key,'Les générations de Georg',172):''}
        ${key==='parentsrose'&&[255,256,266].includes(i)?dossierLink(key,'Les deux mariages de 1847',235):''}
+       ${key==='parentsrose'&&[3,7,19,24,29,30,273].includes(i)?dossierLink(key,'Emma à Merlebach en 1928',272):''}
+       ${key==='parentsrose'&&[24,25,26,27,272].includes(i)?dossierLink(key,'La naissance publiée en 1933',273):''}
+       ${key==='parentsrose'&&[34,88,108,109,111,146,147,173,244,251,275,276,277,278,279].includes(i)?dossierLink(key,'Andreas, le frère de Joseph',274):''}
+       ${key==='parentsrose'&&[108,146,147,148,274,276,277].includes(i)?dossierLink(key,'Les parrains de Karolina',275):''}
+       ${key==='parentsrose'&&[108,143,146,274,275,277].includes(i)?dossierLink(key,'Les deux Johann Paul',276):''}
+       ${key==='parentsrose'&&[146,147,274,275,276,278].includes(i)?dossierLink(key,'La famille de Caecilia',277):''}
+       ${key==='parentsrose'&&[108,142,143,277,279].includes(i)?dossierLink(key,'Katharina, fille d’Euphrosina',278):''}
+       ${key==='parentsrose'&&[108,109,110,142,173,274,278,280,281].includes(i)?dossierLink(key,'Les noces de Magdalena',279):''}
+       ${key==='parentsrose'&&[108,229,231,234,279,281].includes(i)?dossierLink(key,'Michael Suhm chez les Duffner',280):''}
+       ${key==='parentsrose'&&[108,278,279,280].includes(i)?dossierLink(key,'Les scieurs de Reichenbach',281):''}
+       ${key==='parentsrose'&&i===275?parrainsVigneron():''}
+       ${key==='parentsrose'&&i===272?emmasTroisVilles():''}
+       ${key==='parentsrose'&&i===272?dossierLink(key,'Sous deux noms à Metz',29)+dossierLink(key,'Les parents d’Emma',30)+dossierLink(key,'Le mariage de Louise',24):''}
+       ${key==='parentsrose'&&i===273?dossierLink(key,'Robert Jacques',26)+dossierLink(key,'Jacqueline Odile',27):''}
+       ${key==='parentsrose'&&[274,275,276,277,278,279,280,281].includes(i)?dossierLink(key,'Les quatorze enfants',108):''}
+       ${key==='parentsrose'&&i===280?dossierLink(key,'Qui était Michael Suhm ?',231):''}
+       ${key==='parentsrose'&&[0,1,2,4,6,11,123,124].includes(i)?dossierLink(key,'Les églises de Freyming et de Merlebach',282):''}
+       ${key==='parentsrose'&&[34,108,173,274,284,286,290].includes(i)?dossierLink(key,'Josef, le frère du marié',283):''}
+       ${key==='parentsrose'&&[274,283,289,290].includes(i)?dossierLink(key,'Les deux mariages de Theresia',284):''}
+       ${key==='parentsrose'&&[146,147,275,276,277,286].includes(i)?dossierLink(key,'Les huit enfants d’Ohlsbach',285):''}
+       ${key==='parentsrose'&&[274,275,277,283,285].includes(i)?dossierLink(key,'Andreas et ses filleuls',286):''}
+       ${key==='parentsrose'&&[279,280,281,288].includes(i)?dossierLink(key,'Les trois frères Duffner',287):''}
+       ${key==='parentsrose'&&[279,281,287].includes(i)?dossierLink(key,'Les Joseph à distinguer',288):''}
+       ${key==='parentsrose'&&[284,290].includes(i)?dossierLink(key,'Les parents de Theresia',289):''}
+       ${key==='parentsrose'&&[283,284,289].includes(i)?dossierLink(key,'Le don de Theresia',290):''}
+       ${key==='parentsrose'&&[31,41,61,62,69,87,172,198,290,292].includes(i)?dossierLink(key,'Le don de Magnus Späth',291):''}
+       ${key==='parentsrose'&&[84,85,86,87,290,291].includes(i)?dossierLink(key,'Karolina et sa mère',292):''}
+       ${key==='parentsrose'&&i===282?dossierLink(key,'Le mariage de Rose',0)+dossierLink(key,'Sophie Walter',4)+dossierLink(key,'Anne Marie Walter',6):''}
+       ${key==='parentsrose'&&i===283?dossierLink(key,'Joseph et Theresia',34)+dossierLink(key,'Les quatorze enfants',108):''}
+       ${key==='parentsrose'&&i===285?ohlsbachBirths()+dossierLink(key,'Les deux Johann Paul',276):''}
+       ${key==='parentsrose'&&[287,288].includes(i)?dossierLink(key,'Les noces de Magdalena',279)+dossierLink(key,'Les scieurs de Reichenbach',281):''}
        ${key==='fratries'&&i===0?dossierLink('journaux','La naissance de Lucien dans le journal',0):''}
        ${key==='fratries'&&i===2?dossierLink('journaux','Émile René dans la presse',1):''}
        ${key==='fratries'&&i===7?dossierLink('journaux','La restauration à Forbach',45):''}

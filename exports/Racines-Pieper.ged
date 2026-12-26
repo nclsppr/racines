@@ -55650,6 +55650,7 @@
 2 SOUR @SFLP14@
 2 SOUR @SFLI1972@
 2 SOUR @SFLP9@
+2 SOUR @SFLP19@
 1 DEAT
 2 DATE 8 DEC 1972
 2 PLAC Forbach
@@ -55662,9 +55663,10 @@
 2 SOUR @SFLP14@
 2 SOUR @SFLI1972@
 2 SOUR @SFLP9@
+2 SOUR @SFLP19@
 1 FAMS @F964001@
-1 NOTE Jakob Peter Flauss dans la table des naissances, n° 162. Le mariage avec Louise Walter est inscrit sous Flaus le 14 mai 1928. Le journal de 1937 désigne Jacques Flaus comme le père de Jacqueline Odile. Le fichier des décès ne retien
-2 CONC t que le prénom Jacques, acte n° 470.
+1 NOTE Jakob Peter Flauss dans la table des naissances, n° 162. Le mariage avec Louise Walter est inscrit sous Flaus le 14 mai 1928. La presse le dit invalide en 1933 et en 1937. En 1937, le journal le nomme comme père de Jacqueline Odile. L
+2 CONC e fichier des décès ne retient que le prénom Jacques, acte n° 470.
 1 SOUR @SFLP1@
 1 SOUR @SFLP2@
 1 SOUR @SFLP3@
@@ -55674,6 +55676,7 @@
 1 SOUR @SFLP14@
 1 SOUR @SFLI1972@
 1 SOUR @SFLP9@
+1 SOUR @SFLP19@
 0 @I960279@ INDI
 1 NAME Emma Louise Marie /FLAUS/
 2 GIVN Emma Louise Marie
@@ -55684,6 +55687,7 @@
 2 PLAC Metz
 2 SOUR @SEMF1@
 2 SOUR @SEMF2@
+2 SOUR @SLY69@
 2 SOUR @SEMF4@
 2 SOUR @SEMF5@
 2 SOUR @SFLI1973@
@@ -55695,6 +55699,7 @@
 2 PLAC Forbach
 2 SOUR @SEMF1@
 2 SOUR @SEMF2@
+2 SOUR @SLY69@
 2 SOUR @SEMF4@
 2 SOUR @SEMF5@
 2 SOUR @SFLI1973@
@@ -55703,10 +55708,11 @@
 2 SOUR @SFLP2@
 1 FAMC @F964001@
 2 STAT challenged
-1 NOTE Inscrite à Metz sous Walter et Flaus deux ans avant le mariage de Louise et de Jacques Pierre. Le n° 1788 se lit à la lettre W et 788 à la lettre F. Le fichier des décès confirme la date et le lieu de naissance, décès n° 30
-2 CONC 1 à Forbach. Sa filiation reste à vérifier.
+1 NOTE La table des naissances de Metz la donne sous Walter, n° 1788, et sous Flaus, n° 788. La reconnaissance n° 39 du 11 février 1928 à Merlebach, au nom d’Emma Louise Mare Walter, pourrait la concerner. Le décès n° 301 à Forbach c
+2 CONC onfirme la date et le lieu de naissance. Sa filiation reste à vérifier.
 1 SOUR @SEMF1@
 1 SOUR @SEMF2@
+1 SOUR @SLY69@
 1 SOUR @SEMF4@
 1 SOUR @SEMF5@
 1 SOUR @SFLI1973@
@@ -62651,9 +62657,11 @@
 2 SOUR @SHGA1@
 2 SOUR @SHGA3@
 2 SOUR @SHGA5@
+2 SOUR @SWAP69@
 1 FAMC @F969307@
 1 FAMS @F969302@
-1 NOTE Cultivateur à Haigerach puis à Berghaupten. Une dispense pour parenté au deuxième degré est mentionnée dans le mariage. Sa mère et sa femme s’appellent toutes deux Theresia Suhm.
+1 NOTE Cultivateur à Haigerach puis à Berghaupten. Une dispense pour parenté au deuxième degré est mentionnée dans le mariage. Sa mère et sa femme s’appellent toutes deux Theresia Suhm. Le bulletin diocésain de 1886 signale son don d
+2 CONC e cent marks pour une messe anniversaire.
 1 SOUR @SBWJ12@
 1 SOUR @SBWJ4@
 1 SOUR @SBWJ9@
@@ -62663,6 +62671,7 @@
 1 SOUR @SHGA1@
 1 SOUR @SHGA3@
 1 SOUR @SHGA5@
+1 SOUR @SWAP69@
 0 @I969319@ INDI
 1 NAME Theresia /SUHM/
 2 GIVN Theresia
@@ -62690,6 +62699,7 @@
 1 SOUR @SHGA5@
 1 SOUR @SBWJ9@
 1 SOUR @SBWJ4@
+1 SOUR @SWAP69@
 0 @I969320@ INDI
 1 NAME Michael /SPÄTH/
 2 GIVN Michael
@@ -63098,12 +63108,14 @@
 2 DATE 9 SEP 1824
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SGWB10@
+1 FAMC @F969378@
 1 FAMS @F969311@
-1 NOTE Fille de Martin. En 1884, le bulletin du diocèse mentionne le don de cent marks fait par son mari pour une messe à sa mémoire.
+1 NOTE Fille de Martin Biedermann et de Catharina Armbruster. En 1884, le bulletin du diocèse mentionne le don de cent marks fait par son mari pour une messe à sa mémoire.
 1 SOUR @SGWB8@
 1 SOUR @SGWB10@
 1 SOUR @SGWB11@
 1 SOUR @SGWB15@
+1 SOUR @SWAP70@
 0 @I969334@ INDI
 1 NAME Luise Wilhelmine /WALTER/
 2 GIVN Luise Wilhelmine
@@ -63322,20 +63334,24 @@
 2 SOUR @SBAW14@
 2 SOUR @SKWA1@
 2 SOUR @SBLB27@
+2 SOUR @SWAP29@
 1 OCCU Journalier
 2 SOUR @SBAW15@
 2 SOUR @SBAW13@
 2 SOUR @SBAW14@
 2 SOUR @SKWA1@
 2 SOUR @SBLB27@
+2 SOUR @SWAP29@
 1 FAMC @F969317@
 1 FAMS @F969316@
-1 NOTE Le mariage le donne originaire de Reichenbach. Son acte de naissance situe la maison de ses parents dans le vallon de Schwärzenbach.
+1 NOTE Le mariage le donne originaire de Reichenbach. Son acte de naissance situe la maison de ses parents dans le vallon de Schwärzenbach. Au mariage d’Andreas en 1866, le curé précise que le témoin Josef Wüßler est le frère du marié
+2 CONC .
 1 SOUR @SBAW15@
 1 SOUR @SBAW13@
 1 SOUR @SBAW14@
 1 SOUR @SKWA1@
 1 SOUR @SBLB27@
+1 SOUR @SWAP29@
 0 @I969351@ INDI
 1 NAME Maria Theresia /BRÜDERLE/
 2 GIVN Maria Theresia
@@ -63911,18 +63927,48 @@
 2 SOUR @SWAI16@
 2 SOUR @SWAI17@
 2 SOUR @SWAI18@
+2 SOUR @SWAP3@
+2 SOUR @SWAP5@
+2 SOUR @SWAP7@
+2 SOUR @SWAP21@
+2 SOUR @SWAP23@
+2 SOUR @SWAP24@
+2 SOUR @SWAP25@
+2 SOUR @SWAP26@
+1 OCCU Vigneron
+2 SOUR @SSWN9@
+2 SOUR @SSWN10@
+2 SOUR @SWAI16@
+2 SOUR @SWAI17@
+2 SOUR @SWAI18@
+2 SOUR @SWAP3@
+2 SOUR @SWAP5@
+2 SOUR @SWAP7@
+2 SOUR @SWAP21@
+2 SOUR @SWAP23@
+2 SOUR @SWAP24@
+2 SOUR @SWAP25@
+2 SOUR @SWAP26@
 1 BAPM
 2 DATE 8 MAY 1834
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SSWN9@
 1 FAMC @F969317@
 1 FAMS @F969322@
-1 NOTE En 1860, il épouse une jeune femme du même nom de famille, originaire d’Ohlsbach.
+1 NOTE Originaire de Schwärzenbach, Wilhelm épouse Theresia Wüßler en 1860. Les actes de leurs enfants le disent vigneron à Ohlsbach.
 1 SOUR @SSWN9@
 1 SOUR @SSWN10@
 1 SOUR @SWAI16@
 1 SOUR @SWAI17@
 1 SOUR @SWAI18@
+1 SOUR @SWAP3@
+1 SOUR @SWAP5@
+1 SOUR @SWAP7@
+1 SOUR @SWAP21@
+1 SOUR @SWAP23@
+1 SOUR @SWAP24@
+1 SOUR @SWAP25@
+1 SOUR @SWAP26@
 0 @I969373@ INDI
 1 NAME Carolina /WÜSSLER/
 2 GIVN Carolina
@@ -63996,16 +64042,25 @@
 2 SOUR @SSWN16@
 2 SOUR @SBLB29@
 2 SOUR @SAWZ37@
+2 SOUR @SWAP12@
+2 SOUR @SWAP13@
+2 SOUR @SWAP16@
+2 SOUR @SWAP17@
 1 BAPM
 2 DATE 2 FEB 1845
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SSWN15@
 1 FAMC @F969317@
-1 NOTE À deux heures du matin, une seconde petite Magdalena naît dans la famille. Comme sa sœur avant elle, elle a pour marraine la sœur de son père.
+1 FAMS @F969370@
+1 NOTE Comme sa sœur homonyme, elle a pour marraine la sœur de son père. En 1868, elle épouse Joseph Duffner à Gengenbach. Ils habitent à Reichenbach.
 1 SOUR @SSWN15@
 1 SOUR @SSWN16@
 1 SOUR @SBLB29@
 1 SOUR @SAWZ37@
+1 SOUR @SWAP12@
+1 SOUR @SWAP13@
+1 SOUR @SWAP16@
+1 SOUR @SWAP17@
 0 @I969377@ INDI
 1 NAME Euphrosina /WÜSSLER/
 2 GIVN Euphrosina
@@ -64017,11 +64072,18 @@
 2 SOUR @SWAI1@
 2 SOUR @SWAI2@
 2 SOUR @SWAI3@
+2 SOUR @SWAP9@
+2 SOUR @SWAP10@
+2 SOUR @SWAP11@
 1 FAMC @F969317@
-1 NOTE L’acte commence à la page 217 et les signatures se trouvent au début de la suivante.
+1 FAMS @F969368@
+1 NOTE Quatre jours après ses dix-huit ans, elle met au monde Katharina. La table des décès de 1865 donne le prénom de la mère à la place de celui de l’enfant.
 1 SOUR @SWAI1@
 1 SOUR @SWAI2@
 1 SOUR @SWAI3@
+1 SOUR @SWAP9@
+1 SOUR @SWAP10@
+1 SOUR @SWAP11@
 0 @I969378@ INDI
 1 NAME Johann Paul /WÜSSLER/
 2 GIVN Johann Paul
@@ -64117,6 +64179,14 @@
 1 SOUR @SWAI18@
 1 SOUR @SWAI16@
 1 SOUR @SWAI20@
+1 SOUR @SWAP3@
+1 SOUR @SWAP5@
+1 SOUR @SWAP7@
+1 SOUR @SWAP21@
+1 SOUR @SWAP23@
+1 SOUR @SWAP24@
+1 SOUR @SWAP25@
+1 SOUR @SWAP26@
 0 @I969383@ INDI
 1 NAME Augustin /WÜSSLER/
 2 GIVN Augustin
@@ -64160,7 +64230,7 @@
 2 SOUR @SBGE4@
 2 SOUR @SSWN5@
 1 FAMC @F969320@
-1 NOTE Âgé de 26 ans à son mariage en 1837. Le parrain des huit premiers enfants retrouvés de Maria Anna est journalier en 1839, cultivateur en 1843.
+1 NOTE Âgé de 26 ans à son mariage en 1837. Le parrain des neuf premiers enfants retrouvés de Maria Anna est journalier en 1839, cultivateur en 1843.
 1 SOUR @SSWN17@
 1 SOUR @SSWN18@
 1 SOUR @SSWN1@
@@ -64318,11 +64388,27 @@
 2 SOUR @SWAI24@
 2 SOUR @SWAI25@
 2 SOUR @SWAI18@
+2 SOUR @SWAP3@
+2 SOUR @SWAP5@
+2 SOUR @SWAP7@
+2 SOUR @SWAP21@
+2 SOUR @SWAP23@
+2 SOUR @SWAP24@
+2 SOUR @SWAP25@
+2 SOUR @SWAP26@
 1 FAMC @F969323@
 1 NOTE Le même couple figure en 1844 à la naissance de la petite Helena, sœur cadette de Theresia.
 1 SOUR @SWAI24@
 1 SOUR @SWAI25@
 1 SOUR @SWAI18@
+1 SOUR @SWAP3@
+1 SOUR @SWAP5@
+1 SOUR @SWAP7@
+1 SOUR @SWAP21@
+1 SOUR @SWAP23@
+1 SOUR @SWAP24@
+1 SOUR @SWAP25@
+1 SOUR @SWAP26@
 0 @I969400@ INDI
 1 NAME Carl /BRÜDERLE/
 2 GIVN Carl
@@ -66660,6 +66746,726 @@
 1 SOUR @SBWJ12@
 1 SOUR @SHGA1@
 1 SOUR @SHGA3@
+0 @I969527@ INDI
+1 NAME Andreas /WÜSSLER/
+2 GIVN Andreas
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 8 OCT 1837
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWAP1@
+1 OCCU Cultivateur
+2 SOUR @SWAP29@
+2 SOUR @SWAP30@
+2 SOUR @SWAP24@
+2 SOUR @SWAP25@
+2 SOUR @SWAP26@
+2 SOUR @SWAP68@
+2 SOUR @SWAP1@
+2 SOUR @SHGA6@
+2 SOUR @SWAP3@
+2 SOUR @SWAP5@
+2 SOUR @SWAP7@
+2 SOUR @SBGE4@
+2 SOUR @SWAI16@
+1 BAPM
+2 DATE 9 OCT 1837
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAP1@
+1 FAMC @F969317@
+1 FAMS @F969371@
+1 NOTE Né à dix heures du soir, baptisé le 9 octobre. Son parrain est Joseph Armbruster de Mittelbach et sa marraine Magdalena Wüßler, épouse de Paul Braun. Devenu à son tour parrain à Ohlsbach, il est nommé avec ses deux parents en 18
+2 CONC 63. Il épouse Theresia Armbruster à Berghaupten en 1866. Son frère Josef est témoin.
+1 SOUR @SWAP29@
+1 SOUR @SWAP30@
+1 SOUR @SWAP24@
+1 SOUR @SWAP25@
+1 SOUR @SWAP26@
+1 SOUR @SWAP68@
+1 SOUR @SWAP1@
+1 SOUR @SHGA6@
+1 SOUR @SWAP3@
+1 SOUR @SWAP5@
+1 SOUR @SWAP7@
+1 SOUR @SBGE4@
+1 SOUR @SWAI16@
+0 @I969528@ INDI
+1 NAME Karolina /WÜSSLER/
+2 GIVN Karolina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 19 DEC 1861
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP3@
+1 BAPM
+2 DATE 20 DEC 1861
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP3@
+1 FAMC @F969322@
+1 NOTE Née à deux heures de l’après-midi. Son baptême distingue Andreas, fils d’un cultivateur de Schwärzenbach, et Helena, fille d’un cordonnier d’Ohlsbach.
+1 SOUR @SWAP3@
+1 SOUR @SWAP4@
+1 SOUR @SWAI16@
+1 SOUR @SWAP1@
+1 SOUR @SWAI24@
+0 @I969529@ INDI
+1 NAME Johann Paul /WÜSSLER/
+2 GIVN Johann Paul
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 1 JUN 1863
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP5@
+1 DEAT
+2 DATE 26 OCT 1863
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP22@
+1 BAPM
+2 DATE 2 JUN 1863
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP5@
+1 BURI
+2 DATE 28 OCT 1863
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAP22@
+1 FAMC @F969322@
+1 NOTE Né le 1ᵉʳ juin. L’acte, rédigé le 2 juin, nomme les parents de son parrain et de sa marraine. Un des frères de son père, né en 1850, s’appelle aussi Johann Paul. Le petit garçon meurt à Ohlsbach le 26 octobre.
+1 SOUR @SWAP5@
+1 SOUR @SWAP6@
+1 SOUR @SWAP22@
+1 SOUR @SWAP37@
+1 SOUR @SWAI16@
+1 SOUR @SWAI4@
+0 @I969530@ INDI
+1 NAME Caecilia /WÜSSLER/
+2 GIVN Caecilia
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 4 NOV 1865
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP7@
+1 BAPM
+2 DATE 4 NOV 1865
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP7@
+1 FAMC @F969322@
+1 NOTE Le prêtre donne Andreas et Helena pour frère et sœur de sa mère. Les deux baptêmes précédents distinguent les deux familles. Il pourrait s’agir d’une erreur ou d’un autre Andreas.
+1 SOUR @SWAP7@
+1 SOUR @SWAP8@
+1 SOUR @SWAP3@
+1 SOUR @SWAP5@
+1 SOUR @SWAI16@
+0 @I969531@ INDI
+1 NAME Katharina /WÜSSLER/
+2 GIVN Katharina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 15 NOV 1865
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWAP9@
+1 DEAT
+2 DATE 15 NOV 1865
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWAP10@
+1 BAPM
+2 DATE 15 NOV 1865
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWAP9@
+1 BURI
+2 DATE 17 NOV 1865
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAP10@
+1 FAMC @F969368@
+1 NOTE Fille d’Euphrosina, elle reçoit un baptême d’urgence et ne vit qu’une demi-heure. Les deux actes se renvoient l’un à l’autre et donnent les noms de ses grands-parents maternels. Son père n’est pas nommé.
+1 SOUR @SWAP9@
+1 SOUR @SWAP10@
+1 SOUR @SWAP11@
+1 SOUR @SWAI1@
+0 @I969532@ INDI
+1 NAME Joseph /DUFFNER/
+2 GIVN Joseph
+2 SURN DUFFNER
+1 SEX M
+1 BIRT
+2 DATE 6 NOV 1835
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SWAP14@
+2 SOUR @SWAP12@
+1 OCCU Scieur
+2 SOUR @SWAP14@
+2 SOUR @SWAP15@
+2 SOUR @SWAP12@
+2 SOUR @SWAP13@
+2 SOUR @SWAP16@
+1 BAPM
+2 DATE 7 NOV 1835
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAP14@
+1 FAMC @F969369@
+1 FAMS @F969370@
+1 NOTE Baptisé le 7 novembre. Son parrain s’appelle Michael Suhm et vient de Schwärzenbach. Le père et le fils exercent le même métier. Son mariage de 1868 donne le jour de sa naissance.
+1 SOUR @SWAP14@
+1 SOUR @SWAP15@
+1 SOUR @SWAP12@
+1 SOUR @SWAP13@
+1 SOUR @SWAP16@
+0 @I969533@ INDI
+1 NAME Joseph /DUFFNER/
+2 GIVN Joseph
+2 SURN DUFFNER
+1 SEX M
+1 OCCU Scieur
+2 SOUR @SWAP14@
+2 SOUR @SWAP12@
+1 FAMS @F969369@
+1 NOTE Père de Joseph, né en 1835 à Reichenbach. Son épouse est nommée au baptême puis au mariage de leur fils.
+1 SOUR @SWAP14@
+1 SOUR @SWAP12@
+0 @I969534@ INDI
+1 NAME Veronika /HERZIG/
+2 GIVN Veronika
+2 SURN HERZIG
+1 SEX F
+1 OCCU Scieur
+2 SOUR @SWAP14@
+2 SOUR @SWAP12@
+1 FAMS @F969369@
+1 NOTE Mère du scieur Joseph Duffner. On retrouve son nom à Gengenbach en novembre 1835 puis en juillet 1868.
+1 SOUR @SWAP14@
+1 SOUR @SWAP12@
+0 @I969535@ INDI
+1 NAME Joseph /DUFFNER/
+2 GIVN Joseph
+2 SURN DUFFNER
+1 SEX M
+1 BIRT
+2 DATE 19 NOV 1869
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SWAP16@
+1 DEAT
+2 DATE 19 NOV 1869
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SWAP17@
+1 BAPM
+2 DATE 19 NOV 1869
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SWAP16@
+1 BURI
+2 DATE 21 NOV 1869
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAP17@
+1 FAMC @F969370@
+1 NOTE La sage-femme Magdalena Suhm le baptise en urgence. Il porte le prénom de son père et de son grand-père paternel.
+1 SOUR @SWAP16@
+1 SOUR @SWAP17@
+1 SOUR @SWAP19@
+1 SOUR @SWAP18@
+1 SOUR @SWAP12@
+0 @I969536@ INDI
+1 NAME Joseph /WÜSSLER/
+2 GIVN Joseph
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 14 JAN 1861
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP21@
+1 BAPM
+2 DATE 15 JAN 1861
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP21@
+1 FAMC @F969322@
+1 NOTE Baptisé le 15 janvier à Ohlsbach. Andreas Wüßler et Helena Wüßler tiennent aussi sa sœur Karolina sur les fonts en décembre.
+1 SOUR @SWAP21@
+1 SOUR @SWAP4@
+1 SOUR @SWAP3@
+1 SOUR @SWAI16@
+0 @I969537@ INDI
+1 NAME Theresia /WÜSSLER/
+2 GIVN Theresia
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 19 SEP 1864
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP23@
+1 BAPM
+2 DATE 19 SEP 1864
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP23@
+1 FAMC @F969322@
+1 NOTE Au baptême de Theresia, le parrain Andreas, encore célibataire, est dit fils d’Andreas Wüßler et de Maria Anna Armbruster.
+1 SOUR @SWAP38@
+1 SOUR @SWAP23@
+1 SOUR @SWAP1@
+1 SOUR @SWAP5@
+1 SOUR @SWAI16@
+0 @I969538@ INDI
+1 NAME Francisca /WÜSSLER/
+2 GIVN Francisca
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 2 DEC 1866
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP24@
+1 BAPM
+2 DATE 3 DEC 1866
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP24@
+1 FAMC @F969322@
+1 NOTE Son parrain Andreas Wüßler est alors cultivateur à Berghaupten, où il s’est marié quatre mois auparavant.
+1 SOUR @SWAP39@
+1 SOUR @SWAP24@
+1 SOUR @SWAP29@
+1 SOUR @SWAI16@
+0 @I969539@ INDI
+1 NAME Karl /WÜSSLER/
+2 GIVN Karl
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 8 DEC 1867
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP25@
+1 BAPM
+2 DATE 9 DEC 1867
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP25@
+1 FAMC @F969322@
+1 NOTE Baptisé le 9 décembre. Une nouvelle fois, le prêtre note Berghaupten comme résidence du parrain.
+1 SOUR @SWAP40@
+1 SOUR @SWAP25@
+1 SOUR @SWAP24@
+1 SOUR @SWAI16@
+0 @I969540@ INDI
+1 NAME Helena /WÜSSLER/
+2 GIVN Helena
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 6 MAY 1869
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP26@
+1 BAPM
+2 DATE 6 MAY 1869
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAP26@
+1 FAMC @F969322@
+1 NOTE Née à six heures et demie du matin, elle reçoit le prénom de sa marraine Helena Wüßler, fille d’Augustin.
+1 SOUR @SWAP41@
+1 SOUR @SWAP26@
+1 SOUR @SWAI24@
+1 SOUR @SWAI16@
+0 @I969541@ INDI
+1 NAME Theresia /ARMBRUSTER/
+2 GIVN Theresia
+2 SURN ARMBRUSTER
+1 SEX F
+1 BIRT
+2 DATE 18 MAR 1823
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWAP34@
+1 BAPM
+2 DATE 18 MAR 1823
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWAP34@
+1 FAMC @F969374@
+1 FAMS @F969371@
+1 FAMS @F969375@
+1 NOTE Le registre de Berghaupten donne le 18 mars pour sa naissance et son baptême. Son mariage de 1866 donne le 15. Veuve de Joseph Sandhas, elle épouse Andreas Wüßler le 2 août 1866.
+1 SOUR @SWAP34@
+1 SOUR @SWAP35@
+1 SOUR @SWAP29@
+1 SOUR @SWAP30@
+1 SOUR @SWAP52@
+1 SOUR @SWAP55@
+1 SOUR @SWAP57@
+1 SOUR @SWAP68@
+0 @I969542@ INDI
+1 NAME Wilhelm /DUFFNER/
+2 GIVN Wilhelm
+2 SURN DUFFNER
+1 SEX M
+1 BIRT
+2 DATE 22 AUG 1839
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SWAP27@
+1 OCCU Vigneron
+2 SOUR @SWAP27@
+2 SOUR @SWAP12@
+2 SOUR @SWAP28@
+1 FAMC @F969369@
+1 FAMS @F969372@
+1 NOTE À son mariage, ses témoins sont ses frères Joseph et Gottfried. Tous deux se marient à leur tour en 1868.
+1 SOUR @SWAP27@
+1 SOUR @SWAP12@
+1 SOUR @SWAP28@
+0 @I969543@ INDI
+1 NAME Waldburga /ROTHMANN/
+2 GIVN Waldburga
+2 SURN ROTHMANN
+1 SEX F
+1 FAMS @F969372@
+1 NOTE Le mariage du 13 janvier 1868 donne Ohlsbach pour domicile du couple.
+1 SOUR @SWAP27@
+0 @I969544@ INDI
+1 NAME Gottfried /DUFFNER/
+2 GIVN Gottfried
+2 SURN DUFFNER
+1 SEX M
+1 BIRT
+2 DATE 12 JUL 1837
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SWAP28@
+1 FAMC @F969369@
+1 FAMS @F969373@
+1 NOTE En janvier 1868, il est le témoin de son frère Wilhelm. En octobre il épouse Magdalena Benz.
+1 SOUR @SWAP28@
+1 SOUR @SWAP27@
+1 SOUR @SWAP12@
+0 @I969545@ INDI
+1 NAME Magdalena /BENZ/
+2 GIVN Magdalena
+2 SURN BENZ
+1 SEX F
+1 FAMS @F969373@
+1 NOTE Elle rejoint la famille Duffner trois mois après son homonyme Magdalena Wüßler. Le domicile du couple est Reichenbach.
+1 SOUR @SWAP28@
+1 SOUR @SWAP12@
+0 @I969546@ INDI
+1 NAME Joseph /ARMBRUSTER/
+2 GIVN Joseph
+2 SURN ARMBRUSTER
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SWAP57@
+2 SOUR @SWAP58@
+2 SOUR @SWAP62@
+2 SOUR @SWAP64@
+2 SOUR @SWAP65@
+2 SOUR @SWAP34@
+2 SOUR @SWAP66@
+1 FAMC @F969376@
+1 FAMS @F969374@
+1 NOTE Fils de Georg Armbruster et d’Agatha Lienhard. Les actes de ses enfants le disent cultivateur à Berghaupten. On trouve aussi un Joseph Armbruster à Mittelbach.
+1 SOUR @SWAP57@
+1 SOUR @SWAP58@
+1 SOUR @SWAP62@
+1 SOUR @SWAP64@
+1 SOUR @SWAP65@
+1 SOUR @SWAP34@
+1 SOUR @SWAP66@
+0 @I969547@ INDI
+1 NAME Klara /HARTER/
+2 GIVN Klara
+2 SURN HARTER
+1 SEX F
+1 FAMC @F969377@
+1 FAMS @F969374@
+1 NOTE Son prénom s’écrit Clara le jour de son mariage et Klara dans les registres de ses enfants. Le mariage et les baptêmes aident à lire son nom dans celui de Theresia.
+1 SOUR @SWAP57@
+1 SOUR @SWAP58@
+1 SOUR @SWAP62@
+1 SOUR @SWAP64@
+1 SOUR @SWAP65@
+1 SOUR @SWAP34@
+1 SOUR @SWAP52@
+1 SOUR @SWAP60@
+0 @I969548@ INDI
+1 NAME Joseph /SANDHAS/
+2 GIVN Joseph
+2 SURN SANDHAS
+1 SEX M
+1 DEAT
+2 DATE 10 DEC 1865
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWAP55@
+1 OCCU Cultivateur
+2 SOUR @SWAP55@
+2 SOUR @SWAP56@
+2 SOUR @SWAP29@
+2 SOUR @SWAP54@
+2 SOUR @SWAP68@
+1 FAMS @F969375@
+1 NOTE Époux de Theresia Armbruster, il meurt à Berghaupten le 10 décembre 1865. On le retrouve dans le mariage de sa veuve en août 1866.
+1 SOUR @SWAP55@
+1 SOUR @SWAP56@
+1 SOUR @SWAP29@
+1 SOUR @SWAP54@
+1 SOUR @SWAP68@
+0 @I969558@ INDI
+1 NAME Georg /ARMBRUSTER/
+2 GIVN Georg
+2 SURN ARMBRUSTER
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SWAP57@
+2 SOUR @SWFB3@
+1 FAMS @F969376@
+1 NOTE Déjà décédé au mariage de Joseph, le 29 mai 1816. Son épouse Agatha lui survit jusqu’en décembre 1818.
+1 SOUR @SWAP57@
+1 SOUR @SWFB3@
+0 @I969559@ INDI
+1 NAME Agatha /LIENHARD/
+2 GIVN Agatha
+2 SURN LIENHARD
+1 SEX F
+1 DEAT
+2 DATE 24 DEC 1818
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWFB3@
+1 BURI
+2 DATE 26 DEC 1818
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWFB3@
+1 FAMS @F969376@
+1 NOTE Veuve de Georg Armbruster, elle meurt le jour du réveillon de Noël à midi. Le curé lui donne 65 ans et 11 mois. Les obsèques ont lieu le 26 décembre.
+1 SOUR @SWFB3@
+1 SOUR @SWAP57@
+1 SOUR @SWAP66@
+0 @I969560@ INDI
+1 NAME Georg /HARTER/
+2 GIVN Georg
+2 SURN HARTER
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SWAP57@
+2 SOUR @SWAP60@
+1 FAMS @F969377@
+1 NOTE Déjà décédé lorsque sa fille Clara se marie en mai 1816. Le registre de 1819 le nomme à nouveau au décès de sa veuve.
+1 SOUR @SWAP57@
+1 SOUR @SWAP60@
+0 @I969561@ INDI
+1 NAME Luitgard /FAIST/
+2 GIVN Luitgard
+2 SURN FAIST
+1 SEX F
+1 DEAT
+2 DATE 23 MAR 1819
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWAP60@
+1 BURI
+2 DATE 25 MAR 1819
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWAP60@
+1 FAMS @F969377@
+1 NOTE Veuve de Georg Harter. Le registre lui donne 69 ans et précise que ses obsèques ont eu lieu le 25 mars. La table de 1819 la classe sous la lettre F.
+1 SOUR @SWAP60@
+1 SOUR @SWAP61@
+1 SOUR @SWAP57@
+1 SOUR @SWAP67@
+0 @I969562@ INDI
+1 NAME Maria Anna /ARMBRUSTER/
+2 GIVN Maria Anna
+2 SURN ARMBRUSTER
+1 SEX F
+1 BIRT
+2 DATE 11 JUL 1816
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWAP62@
+1 DEAT
+2 DATE 27 FEB 1818
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWFB2@
+1 FAMC @F969374@
+1 NOTE Née en juillet, quelques semaines après le mariage de Joseph et Clara. Le registre de 1818 la dit fille de Joseph Armbruster et de Klara Harter.
+1 SOUR @SWAP62@
+1 SOUR @SWFB2@
+1 SOUR @SWAP57@
+0 @I969563@ INDI
+1 NAME Magdalena /ARMBRUSTER/
+2 GIVN Magdalena
+2 SURN ARMBRUSTER
+1 SEX F
+1 BIRT
+2 DATE 4 JUL 1817
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWAP64@
+1 FAMC @F969374@
+1 NOTE Née à Berghaupten, une semaine avant le premier anniversaire de sa sœur Maria Anna.
+1 SOUR @SWAP64@
+1 SOUR @SWAP57@
+0 @I969564@ INDI
+1 NAME Georg /ARMBRUSTER/
+2 GIVN Georg
+2 SURN ARMBRUSTER
+1 SEX M
+1 BIRT
+2 DATE JUN 1819
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWAP65@
+1 FAMC @F969374@
+1 NOTE Les deux grands-pères nommés au mariage de ses parents s’appelaient aussi Georg.
+1 SOUR @SWAP65@
+1 SOUR @SWAP57@
+0 @I969549@ INDI
+1 NAME Josef /DUFFNER/
+2 GIVN Josef
+2 SURN DUFFNER
+1 SEX M
+1 BIRT
+2 DATE 1870
+2 SOUR @SWAP42@
+2 SOUR @SWAP32@
+1 FAMC @F969370@
+2 STAT challenged
+1 NOTE Le relevé de baptême de 1870 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.
+1 SOUR @SWAP42@
+1 SOUR @SWAP32@
+0 @I969550@ INDI
+1 NAME Karl /DUFFNER/
+2 GIVN Karl
+2 SURN DUFFNER
+1 SEX M
+1 BIRT
+2 DATE 1872
+2 SOUR @SWAP43@
+2 SOUR @SWAP32@
+1 FAMC @F969370@
+2 STAT challenged
+1 NOTE Le relevé de baptême de 1872 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.
+1 SOUR @SWAP43@
+1 SOUR @SWAP32@
+0 @I969551@ INDI
+1 NAME Magdalena /DUFNER/
+2 GIVN Magdalena
+2 SURN DUFNER
+1 SEX F
+1 BIRT
+2 DATE 1873
+2 SOUR @SWAP44@
+2 SOUR @SWAP32@
+1 FAMC @F969370@
+2 STAT challenged
+1 NOTE Le relevé de baptême de 1873 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.
+1 SOUR @SWAP44@
+1 SOUR @SWAP32@
+0 @I969552@ INDI
+1 NAME Joseph /DUFNER/
+2 GIVN Joseph
+2 SURN DUFNER
+1 SEX M
+1 BIRT
+2 DATE 1874
+2 SOUR @SWAP45@
+2 SOUR @SWAP32@
+1 FAMC @F969370@
+2 STAT challenged
+1 NOTE Le relevé de baptême de 1874 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.
+1 SOUR @SWAP45@
+1 SOUR @SWAP32@
+0 @I969553@ INDI
+1 NAME Luise /DUFFNER/
+2 GIVN Luise
+2 SURN DUFFNER
+1 SEX F
+1 BIRT
+2 DATE 1875
+2 SOUR @SWAP46@
+2 SOUR @SWAP32@
+1 FAMC @F969370@
+2 STAT challenged
+1 NOTE Le relevé de baptême de 1875 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.
+1 SOUR @SWAP46@
+1 SOUR @SWAP32@
+0 @I969554@ INDI
+1 NAME Wilhelm Emil /DUFFNER/
+2 GIVN Wilhelm Emil
+2 SURN DUFFNER
+1 SEX M
+1 BIRT
+2 DATE 1878
+2 SOUR @SWAP47@
+2 SOUR @SWAP32@
+2 SOUR @SWAP50@
+1 FAMC @F969370@
+2 STAT challenged
+1 NOTE Le relevé de baptême de 1878 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.
+1 SOUR @SWAP47@
+1 SOUR @SWAP32@
+1 SOUR @SWAP50@
+0 @I969555@ INDI
+1 NAME Amalia /DUFFNER/
+2 GIVN Amalia
+2 SURN DUFFNER
+1 SEX F
+1 BIRT
+2 DATE 1879
+2 SOUR @SWAP48@
+2 SOUR @SWAP32@
+2 SOUR @SWAP50@
+1 FAMC @F969370@
+2 STAT challenged
+1 NOTE Le relevé de baptême de 1879 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.
+1 SOUR @SWAP48@
+1 SOUR @SWAP32@
+1 SOUR @SWAP50@
+0 @I969556@ INDI
+1 NAME Josef /DUFFNER/
+2 GIVN Josef
+2 SURN DUFFNER
+1 SEX M
+1 BIRT
+2 DATE 1881
+2 SOUR @SWAP49@
+2 SOUR @SWAP32@
+2 SOUR @SWAP50@
+2 SOUR @SWAP31@
+1 FAMC @F969370@
+2 STAT challenged
+1 NOTE Le relevé de baptême de 1881 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre. Un arbre donne le 30 juin à Reichenbach.
+1 SOUR @SWAP49@
+1 SOUR @SWAP32@
+1 SOUR @SWAP50@
+1 SOUR @SWAP31@
+0 @I969557@ INDI
+1 NAME Franziska /DUFFNER/
+2 GIVN Franziska
+2 SURN DUFFNER
+1 SEX F
+1 BIRT
+2 DATE 1883
+2 SOUR @SWAP51@
+2 SOUR @SWAP32@
+2 SOUR @SWAP50@
+1 FAMC @F969370@
+2 STAT challenged
+1 NOTE Le relevé de baptême de 1883 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.
+1 SOUR @SWAP51@
+1 SOUR @SWAP32@
+1 SOUR @SWAP50@
+0 @I969565@ INDI
+1 NAME Martin /BIEDERMANN/
+2 GIVN Martin
+2 SURN BIEDERMANN
+1 SEX M
+1 DEAT
+2 DATE BEF 18 JUN 1862
+2 SOUR @SWAP70@
+1 OCCU Mineur
+2 SOUR @SGWB10@
+2 SOUR @SGWB8@
+2 SOUR @SWAP70@
+1 FAMS @F969378@
+1 NOTE Nommé au mariage de sa fille Karolina avec le mineur Georg Walter. En 1862, le bulletin diocésain dit Catharine veuve de Martin Biedermann.
+1 SOUR @SGWB10@
+1 SOUR @SGWB8@
+1 SOUR @SWAP70@
+0 @I969566@ INDI
+1 NAME Catharina /ARMBRUSTER/
+2 GIVN Catharina
+2 SURN ARMBRUSTER
+1 SEX F
+1 FAMS @F969378@
+1 NOTE Le bulletin de 1862 la nomme Catharine. Elle fait un don de 36 florins pour une messe anniversaire à Berghaupten.
+1 SOUR @SGWB10@
+1 SOUR @SWAP70@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -77816,6 +78622,7 @@
 1 CHIL @I969371@
 1 CHIL @I969372@
 1 CHIL @I969373@
+1 CHIL @I969527@
 1 CHIL @I969374@
 1 CHIL @I969350@
 1 CHIL @I969375@
@@ -77902,6 +78709,14 @@
 0 @F969322@ FAM
 1 HUSB @I969372@
 1 WIFE @I969382@
+1 CHIL @I969536@
+1 CHIL @I969528@
+1 CHIL @I969529@
+1 CHIL @I969537@
+1 CHIL @I969530@
+1 CHIL @I969538@
+1 CHIL @I969539@
+1 CHIL @I969540@
 1 MARR
 2 DATE 19 APR 1860
 2 PLAC Gengenbach, Bade, Allemagne
@@ -78530,6 +79345,110 @@
 1 SOUR @SWHK82@
 1 SOUR @SWHK83@
 1 SOUR @SWHK89@
+0 @F969368@ FAM
+1 WIFE @I969377@
+1 CHIL @I969531@
+1 SOUR @SWAP9@
+1 SOUR @SWAP10@
+0 @F969369@ FAM
+1 HUSB @I969533@
+1 WIFE @I969534@
+1 CHIL @I969532@
+1 CHIL @I969544@
+1 CHIL @I969542@
+1 SOUR @SWAP14@
+1 SOUR @SWAP12@
+0 @F969370@ FAM
+1 HUSB @I969532@
+1 WIFE @I969376@
+1 CHIL @I969535@
+1 CHIL @I969549@
+1 CHIL @I969550@
+1 CHIL @I969551@
+1 CHIL @I969552@
+1 CHIL @I969553@
+1 CHIL @I969554@
+1 CHIL @I969555@
+1 CHIL @I969556@
+1 CHIL @I969557@
+1 MARR
+2 DATE 9 JUL 1868
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAP12@
+2 SOUR @SWAP13@
+2 SOUR @SWAP20@
+2 SOUR @SWAP14@
+2 SOUR @SSWN15@
+1 SOUR @SWAP12@
+1 SOUR @SWAP13@
+1 SOUR @SWAP20@
+1 SOUR @SWAP14@
+1 SOUR @SSWN15@
+0 @F969371@ FAM
+1 HUSB @I969527@
+1 WIFE @I969541@
+1 MARR
+2 DATE 2 AUG 1866
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWAP29@
+2 SOUR @SWAP30@
+2 SOUR @SWAP1@
+1 SOUR @SWAP29@
+1 SOUR @SWAP30@
+1 SOUR @SWAP1@
+0 @F969372@ FAM
+1 HUSB @I969542@
+1 WIFE @I969543@
+1 MARR
+2 DATE 13 JAN 1868
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAP27@
+1 SOUR @SWAP27@
+0 @F969373@ FAM
+1 HUSB @I969544@
+1 WIFE @I969545@
+1 MARR
+2 DATE 22 OCT 1868
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAP28@
+1 SOUR @SWAP28@
+0 @F969374@ FAM
+1 HUSB @I969546@
+1 WIFE @I969547@
+1 CHIL @I969562@
+1 CHIL @I969563@
+1 CHIL @I969564@
+1 CHIL @I969541@
+1 MARR
+2 DATE 29 MAY 1816
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWAP57@
+2 SOUR @SWAP58@
+1 SOUR @SWAP57@
+1 SOUR @SWAP58@
+0 @F969375@ FAM
+1 HUSB @I969548@
+1 WIFE @I969541@
+1 SOUR @SWAP55@
+1 SOUR @SWAP29@
+0 @F969376@ FAM
+1 HUSB @I969558@
+1 WIFE @I969559@
+1 CHIL @I969546@
+1 SOUR @SWAP57@
+1 SOUR @SWFB3@
+0 @F969377@ FAM
+1 HUSB @I969560@
+1 WIFE @I969561@
+1 CHIL @I969547@
+1 SOUR @SWAP57@
+1 SOUR @SWAP60@
+0 @F969378@ FAM
+1 HUSB @I969565@
+1 WIFE @I969566@
+1 CHIL @I969333@
+1 SOUR @SGWB10@
+1 SOUR @SWAP70@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -90200,7 +91119,7 @@
 1 TITL AD Moselle • Merlebach, table des mariages, Léon Mank et Anne Walter, 27 septembre 1938, n° 46 · 9 NUM /8E462, vue 401
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/401
 0 @SLY69@ SOUR
-1 TITL AD Moselle • Merlebach, table des naissances, Odile Walter et reconnaissances au nom Walter · 9 NUM /8E462, vue 294
+1 TITL AD Moselle • Merlebach, 11 février 1928, Emma Louise Mare Walter, n° 39 Rec. et 31 mai 1924, Odile Walter, n° 72 · 9 NUM /8E462, vue 294
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/294
 0 @SLY70@ SOUR
 1 TITL AD Moselle • Merlebach, table des décès, Georges Walter en 1951 et Anne Walter en 1952 · 9 NUM /8E462, vue 549
@@ -101381,7 +102300,7 @@
 1 TITL Le Lorrain, 30 juillet 1939, p. 5 • Palmarès de la maison de Wendel à Moyeuvre, Jacques Leydinger, médailles quarantenaires
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dfpfw0vqqrqm4sqm/p5.item.r=Leydinger
 0 @SEMV4@ SOUR
-1 TITL Ville de Freyming-Merlebach • Monographie de Merlebach, p. 2–3, école intercommunale Élie-Reumaux
+1 TITL Ville de Freyming-Merlebach • Joseph Rohr, Merlebach, 1957, p. 2 et 3, école Élie-Reumaux et églises de la Nativité
 1 NOTE https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=3
 0 @SEMV5@ SOUR
 1 TITL Archives de la Vienne • Répertoire nominatif 22 W des dossiers de 1939 à 1940, ensemble des 512 pages
@@ -103959,10 +104878,10 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, p. 5, décès de Magdalena Schmid le 28 mai 1817, en haut à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-31
 0 @SWFB2@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, p. 2, Michael Faist, époux d’Agnes Schmid, le 25 mars 1818, en bas à gauche
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, p. 2, Michael Faist, époux d’Agnes Schmid, le 25 mars 1818, en bas à gauche et Maria Anna Armbruster le 27 février
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-36
 0 @SWFB3@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table de 1818, Michael Faist, lettre F, renvoi à la page 2
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table de 1818, Michael Faist, lettre F, renvoi à la page 2 et décès d’Agatha Lienhard le 24 décembre, p. 7
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-38
 0 @SWFB4@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Josef Zapf, veuf, n° 48, 15 décembre 1837
@@ -105918,7 +106837,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1837, p. 214, n° 91 · Magdalena Späth, de Haigerach, en haut à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-269
 0 @SHGA6@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1837, à gauche · Magdalena Späth, renvoi à la page 214
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1837, à gauche · Magdalena Späth, renvoi à la page 214 et Andreas Wüßler, page 236
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-292
 0 @SCH27@ SOUR
 1 TITL Archives d’Alsace • Riedseltz, mariages de l’an XIV, 16 janvier 1806, Georg Klein et Maria Siegfrit, vue 9, à gauche puis en haut à droite
@@ -105977,4 +106896,214 @@
 0 @SVLW22@ SOUR
 1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 695 du 27 novembre 1916, page 16528, Nikolaus Hewener prisonnier
 1 NOTE https://files.genealogy.net/verlustlisten/16528.jpg
+0 @SWAP1@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Andreas Wüßler né le 8 octobre 1837 à Schwärzenbach, n° 190 p. 236, en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-281
+0 @SWAP3@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1632, Karolina Wüßler le 19 décembre 1861 à Ohlsbach, n° 197 p. 693 en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-469
+0 @SWAP4@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1632, table de 1861, Joseph Wüßler à la page 607 et Karolina à la page 693
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-473
+0 @SWAP5@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, Johann Paul Wüßler le 1ᵉʳ juin 1863 à Ohlsbach, n° 83 p. 48, les parents du parrain et de la marraine
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-21
+0 @SWAP6@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table des naissances de 1863, Johann Paul Wüßler à la page 48
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-45
+0 @SWAP7@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, Caecilia Wüßler le 4 novembre 1865 à Ohlsbach, n° 200 p. 187 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-193
+0 @SWAP8@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table des naissances de 1865, Caecilia Wüßler, n° 200
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-199
+0 @SWAP9@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, Katharina Wüßler, fille d’Euphrosina, à Schwärzenbach, 15 novembre 1865, n° 207 p. 189
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-194
+0 @SWAP10@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, décès de Katharina le 15 novembre et inhumation le 17, n° 149 p. 670 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-235
+0 @SWAP11@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table des décès de 1865, le n° 149 p. 670 porte le prénom de la mère
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-239
+0 @SWAP12@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, mariage de Joseph Duffner et Magdalena Wüßler le 9 juillet 1868, n° 29 p. 225 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-475
+0 @SWAP13@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table de 1868, mariage de Magdalena Wüßler à la page 225
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-467
+0 @SWAP14@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Joseph Duffner, né le 6 novembre 1835 à Reichenbach, n° 180 p. 57 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-201
+0 @SWAP15@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, table de 1835, Joseph à la lettre D
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-207
+0 @SWAP16@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, Joseph Duffner, fils de Magdalena Wüßler, né le 19 novembre 1869, n° 207 p. 476 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-559
+0 @SFLP19@ SOUR
+1 TITL Metzer freies Journal • Forbach, naissances de juillet 1933, Jacques Pierre Flaus, 8 août 1933, p. 6 en bas de la première colonne
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dk8wldxnwt8n1t44/p6.item.r=Flaus
+0 @SWAP17@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, décès de Joseph Duffner à Reichenbach le 19 novembre 1869, n° 155 p. 147, à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-615
+0 @SWAP18@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table des décès de 1869, Joseph Duffner, n° 155
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-619
+0 @SWAP19@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table des naissances de 1869, Joseph Duffner, n° 207
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-566
+0 @SWAP20@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table des mariages de 1868, Joseph Duffner à la lettre D
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-465
+0 @SWAP21@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1632, Joseph Wüßler né le 14 janvier 1861 à Ohlsbach, n° 13 p. 607
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-419
+0 @SWAP22@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, décès de Johann Paul à Ohlsbach le 26 octobre 1863, n° 108 p. 605
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-78
+0 @SWAP23@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, 19 septembre 1864, Theresia Wüßler, n° 160 p. 121 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-110
+0 @SWAP24@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, 2 décembre 1866, Francisca Wüßler à Ohlsbach, n° 247 p. 258
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-278
+0 @SWAP25@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, 8 décembre 1867, Karl Wüßler à Ohlsbach, n° 214 p. 328
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-367
+0 @SWAP26@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, 6 mai 1869, Helena Wüßler à Ohlsbach, n° 79 p. 431
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-534
+0 @SWAP27@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, Wilhelm Duffner et Waldburga Rothmann, 13 janvier 1868, n° 4 p. 212 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-469
+0 @SWAP28@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, Gottfried Duffner et Magdalena Benz, 22 octobre 1868, n° 54 p. 238 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-482
+0 @SWAP29@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, 2 août 1866, mariage d’Andreas Wüßler et Theresia Armbruster, n° 11 p. 145, en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-317
+0 @SWAP30@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des mariages de 1866, Andreas Wüßler, ligne 14
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-318
+0 @SWAP31@ SOUR
+1 TITL Ancestry • Arbre familial, Joseph Duffner, fils de Joseph et de Magdalena Wusler, Reichenbach, 30 juin 1881
+1 NOTE https://www.ancestry.com/genealogy/records/joseph-duffner-24-b8t0y6
+0 @SWAP32@ SOUR
+1 TITL Filae • Gengenbach, de 1868 à 1890, Dufner et Duffner avec les critères de parents Jos* et Magdalena Wu*ler
+1 NOTE https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1868&ey=1890
+0 @SWAP33@ SOUR
+1 TITL Filae • Gengenbach, de 1860 à 1890, les enfants de Wilhelm Wussler et Theresia Wussler dans les relevés
+1 NOTE https://www.filae.com/search?ln=Wu*ler&ffn=Wilhelm&mfn=Theresia&yf=5&mln=Wu*ler&sy=1860&ey=1890&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SDIOW1@ SOUR
+1 TITL Association des archivistes de l’Église de France • Diocèse de Metz, p. 2, registres de catholicité de 1808 à 1920 et de 1921 à 2013
+1 NOTE https://www.aaef-asso.fr/admin/aaef/Front/exportPdf/25#page=2
+0 @SDIOW2@ SOUR
+1 TITL Ville de Freyming-Merlebach • Joseph Rohr, Freyming, 1957, p. 3, Saint-Maurice en 1913 et le Hochwald en 1929
+1 NOTE https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_frey_1957.pdf#page=3
+0 @SDIOW3@ SOUR
+1 TITL Diocèse de Metz • La chancellerie et les archives de catholicité
+1 NOTE https://metz.catholique.fr/leveque-et-ses-collaborateurs/vicaires-generaux-et-collaborateurs/
+0 @SWAP34@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, Theresia Armbruster née le 18 mars 1823, n° 7 p. 3
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-64
+0 @SWAP35@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1823, n° 7
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-69
+0 @SWAP37@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table à la lettre W, décès de Johann Paul en 1863
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-83
+0 @SWAP38@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table à la lettre W, naissance de Theresia en 1864
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-124
+0 @SWAP39@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table à la lettre W, naissance de Francisca en 1866
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-284
+0 @SWAP40@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table à la lettre W, naissance de Karl en 1867
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-372
+0 @SWAP41@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table à la lettre W, naissance d’Helena en 1869
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-568
+0 @SWAP42@ SOUR
+1 TITL Filae • Gengenbach, baptêmes, Josef Duffner en 1870, parents recherchés Jos* et Magdalena Wu*ler
+1 NOTE https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&sy=1870&ey=1870&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWAP43@ SOUR
+1 TITL Filae • Gengenbach, baptêmes, Karl Duffner en 1872, parents recherchés Jos* et Magdalena Wu*ler
+1 NOTE https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&sy=1872&ey=1872&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWAP44@ SOUR
+1 TITL Filae • Gengenbach, baptêmes, Magdalena Dufner en 1873, parents recherchés Jos* et Magdalena Wu*ler
+1 NOTE https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&sy=1873&ey=1873&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWAP45@ SOUR
+1 TITL Filae • Gengenbach, baptêmes, Joseph Dufner en 1874, parents recherchés Jos* et Magdalena Wu*ler
+1 NOTE https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&sy=1874&ey=1874&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWAP46@ SOUR
+1 TITL Filae • Gengenbach, baptêmes, Luise Duffner en 1875, parents recherchés Jos* et Magdalena Wu*ler
+1 NOTE https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&sy=1875&ey=1875&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWAP47@ SOUR
+1 TITL Filae • Gengenbach, baptêmes, Wilhelm Emil Duffner en 1878, parents recherchés Jos* et Magdalena Wu*ler
+1 NOTE https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&sy=1878&ey=1878&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWAP48@ SOUR
+1 TITL Filae • Gengenbach, baptêmes, Amalia Duffner en 1879, parents recherchés Jos* et Magdalena Wu*ler
+1 NOTE https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&sy=1879&ey=1879&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWAP49@ SOUR
+1 TITL Filae • Gengenbach, baptêmes, Josef Duffner en 1881, parents recherchés Jos* et Magdalena Wu*ler
+1 NOTE https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&sy=1881&ey=1881&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWAP50@ SOUR
+1 TITL Filae • Gengenbach, baptêmes de 1877 à 1890, les quatre entrées dont Franziska Duffner en 1883
+1 NOTE https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1877&ey=1890
+0 @SWAP51@ SOUR
+1 TITL Filae • Gengenbach, baptême de Franziska Duffner en 1883, critères Jos* et Magdalena Wu*ler
+1 NOTE https://www.filae.com/search?ln=Duf*ner&ffn=Jos*&mln=Wu*ler&mfn=Magdalena&yf=5&sy=1883&ey=1883&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWAP52@ SOUR
+1 TITL Filae • Theresia Armbruster en 1823, père Joseph et mère Klara Harter
+1 NOTE https://www.filae.com/search?ln=Armbruster&fn=Theresia&ffn=Joseph&sy=1823&ey=1823&mln=Harter&mfn=Klara&yf=5
+0 @SWAP53@ SOUR
+1 TITL Filae • Theresia Armbruster en 1823, critère Herter sans résultat
+1 NOTE https://www.filae.com/search?ln=Armbruster&fn=Theresia&ffn=Joseph&sy=1823&ey=1823&mln=Herter&yf=5
+0 @SWAP54@ SOUR
+1 TITL Filae • Joseph Sandhas et Theresia Armbruster, mariages, baptêmes et décès dans les relevés du pays de Bade
+1 NOTE https://www.filae.com/search?ln=Sandha*&pln=Armbruster&pfn=Theresia&sy=1839&ey=1866&yf=5
+0 @SWAP55@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, décès de Joseph Sandhas, n° 48, 10 décembre 1865, p. 34 en bas à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-294
+0 @SWAP56@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des décès de 1865, Joseph Sandhas
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-295
+0 @SWAP57@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariage de Joseph Armbruster et Clara Harter, 29 mai 1816, p. 1 en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-10
+0 @SWAP58@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, table des mariages de 1816
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-13
+0 @SWAP60@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Luitgard Faist, veuve de Georg Harter, le 23 mars 1819, p. 2 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-44
+0 @SWAP61@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table des décès de 1819, à la lettre F
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-46
+0 @SWAP62@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Maria Anna Armbruster, 11 juillet 1816
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-24
+0 @SWAP64@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Magdalena Armbruster, 4 juillet 1817, n° 9
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-29
+0 @SWAP65@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Georg Armbruster, juin 1819
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-39
+0 @SWAP66@ SOUR
+1 TITL Filae • Mariage de Joseph Armbruster en 1816, critères Georg Armbruster et Agatha Lienhar*
+1 NOTE https://www.filae.com/search?ln=Armbruster&fn=Joseph&sy=1816&ey=1816&pln=Harter&ffn=Georg&mfn=Agatha&mln=Lienhar*&yf=5
+0 @SWAP67@ SOUR
+1 TITL Filae • Klara Harter et Armbruster, mariage en 1816, le relevé répond à Faist comme nom de la mère
+1 NOTE https://www.filae.com/search?ln=Harter&fn=Klara&sy=1816&ey=1816&pln=Armbruster&mln=Faist&yf=5
+0 @SWAP68@ SOUR
+1 TITL Archevêché de Fribourg • Anzeigeblatt, 13 avril 1870, n° 9, p. 55, n° 137, don de Theresia Armbruster à Berghaupten
+1 NOTE https://www.kirchenrecht-ebfr.de/kabl/8476.pdf#page=11
+0 @SWAP69@ SOUR
+1 TITL Archevêché de Fribourg • Anzeigeblatt, 7 avril 1886, n° 6, p. 139, n° 372, Magnus Späth et Theresia Suhm à Berghaupten
+1 NOTE https://www.kirchenrecht-ebfr.de/kabl/6128.pdf#page=15
+0 @SWAP70@ SOUR
+1 TITL Archevêché de Fribourg • Anzeigeblatt, 18 juin 1862, n° 8, p. 35, à gauche, Catharine Armbruster, veuve de Martin Biedermann
+1 NOTE https://www.kirchenrecht-ebfr.de/kabl/7194.pdf#page=5
 0 TRLR

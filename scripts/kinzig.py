@@ -40,8 +40,8 @@ people = [
     (969315,None,False,'Ursula','BILLIAN','F',None,('BEF 5 FEB 1821',''),'','BWJ10 BGE2 BGE8 BGE9','Le mariage de Zözilia nomme deux Ursula. La mère de la mariée est née Billian et celle du marié est née Walter.'),
     (969316,969305,False,'Zözilia','BRÜDERLE','F',None,None,'','BGE2 BGE3 BGE8 BWJ10','Son mariage du 16 juillet 1827 confirme les noms des parents de sa sœur Barbara.'),
     (969317,None,False,'Georg','EHRET','M',None,None,'','BGE2 BGE3 BGE8','Fils de Johannes Ehret et d’Ursula Walter. La parenté éventuelle de celle-ci avec Anton Walter reste à établir.'),
-    (969318,969307,False,'Magnus','SPÄTH','M',None,None,'Cultivateur','BWJ12 BWJ4 BWJ9 RWG15 RWG16 RWG25 HGA1 HGA3 HGA5','Cultivateur à Haigerach puis à Berghaupten. Une dispense pour parenté au deuxième degré est mentionnée dans le mariage. Sa mère et sa femme s’appellent toutes deux Theresia Suhm.'),
-    (969319,969308,False,'Theresia','SUHM','F',None,('8 APR 1864',B),'','RWG16 RWG17 BWJ12 GSU8 GSU1 HSF1 HGA1 HGA3 HGA5 BWJ9 BWJ4','Le registre lui donne 58 ans. Son père, Michael Suhm, est le cultivateur de Schwärzenbach qui épouse en secondes noces Kreszentia, sœur de Magnus.'),
+    (969318,969307,False,'Magnus','SPÄTH','M',None,None,'Cultivateur','BWJ12 BWJ4 BWJ9 RWG15 RWG16 RWG25 HGA1 HGA3 HGA5 WAP69','Cultivateur à Haigerach puis à Berghaupten. Une dispense pour parenté au deuxième degré est mentionnée dans le mariage. Sa mère et sa femme s’appellent toutes deux Theresia Suhm. Le bulletin diocésain de 1886 signale son don de cent marks pour une messe anniversaire.'),
+    (969319,969308,False,'Theresia','SUHM','F',None,('8 APR 1864',B),'','RWG16 RWG17 BWJ12 GSU8 GSU1 HSF1 HGA1 HGA3 HGA5 BWJ9 BWJ4 WAP69','Le registre lui donne 58 ans. Son père, Michael Suhm, est le cultivateur de Schwärzenbach qui épouse en secondes noces Kreszentia, sœur de Magnus.'),
     (969320,969342,True,'Michael','SPÄTH','M',('29 SEP 1773',''),('8 JAN 1850',H),'Cultivateur','WAI31 WSGQ4 WSGQ1 WSGQ2 RWG25 RWG26 BWJ12 HSF1 HSF3 HSF5 HSF8 HSF10 RWG22 SKG8 SKG9 SKG10 SKG80 SKG81 SKG43 SKG113','À Haigerach, sept de ses enfants apparaissent dans les registres de Gengenbach et de Nordrach. Veuf de Theresia Suhm, il se remarie avec Cäcilia Armbruster. Le remariage et le décès donnent le même jour de naissance. Le relevé du mariage de 1795 indique comme parents possibles Josephus Speth et Maria Anna Kauffeisen.'),
     (969321,969341,True,'Theresia','SUHM','F',None,('12 JAN 1837',H),'','RWG25 RWG26 BWJ12 HSF1 HSF3 HSF5 HSF8 HSF10 RWG22 SKG5 SKG6 SKG7 SKG15 SKG79 SKG73','Benoît Fichet donne le 13 octobre 1769 pour sa naissance, ce qui ferait 67 ans révolus à sa mort. Le mariage de 1795 renvoie à Georgius Suhm et à une Kaufeisen. Morte à 68 ans à trois heures et demie du matin. Le registre cite son mari Michael et un témoin nommé Magnus Späth, du même hameau.'),
     (969322,969341,True,'Michael','SUHM','M',('18 SEP 1784',''),('21 FEB 1851',S),'Cultivateur et Vogt à Reichenbach','GSU1 BWJ12 RWG16 HSF1 RWG22 SKG11 SKG12 SKG13 SKG17 SKG100 SKG112 WSGQ48 WSGQ49 WSGQ13 WSGQ15 WSGQ21 WSGQ17 WSGQ19 WSGQ10 WSGQ50','Parrain de Felix Späth en 1813. Devenu veuf, il épouse Kreszentia, sœur de son filleul. Les registres de leurs enfants donnent sa fonction de Vogt. En 1851, il est encore désigné comme le mari de Kreszentia. Le mariage de 1805 suggère les mêmes parents que pour Theresia, la mère de Magnus. Les prénoms proposés dans les arbres divergent.'),
@@ -55,7 +55,7 @@ people = [
     (969330,969007,False,'Xaver','WALTER','M',('8 SEP 1833',B),None,'','GWB6 BWJ10 GWB1 BWJ1','Le registre de Berghaupten inscrit sa naissance au n° 16 entre celles de Franziska et de Johann.'),
     (969331,969007,False,'Theresia','WALTER','F',('15 AUG 1841',B),None,'','BWJ3 RWG9 BWJ1 BWJ4','Sœur de Johann et de Franziska. En novembre 1863, quelques mois après la naissance de sa nièce Franziska, elle a un fils, Sebastian.'),
     (969332,969310,False,'Sebastian','WALTER','M',('9 NOV 1863',B),None,'','RWG9 BWJ3','Le registre nomme sa mère et ses deux grands-parents maternels, Anton Walter et Barbara Brüderle, déjà morts.'),
-    (969333,None,False,'Karolina','BIEDERMANN','F',('8 SEP 1824',B),('BEF 23 APR 1884',''),'','GWB8 GWB10 GWB11 GWB15','Fille de Martin. En 1884, le bulletin du diocèse mentionne le don de cent marks fait par son mari pour une messe à sa mémoire.'),
+    (969333,969378,False,'Karolina','BIEDERMANN','F',('8 SEP 1824',B),('BEF 23 APR 1884',''),'','GWB8 GWB10 GWB11 GWB15 WAP70','Fille de Martin Biedermann et de Catharina Armbruster. En 1884, le bulletin du diocèse mentionne le don de cent marks fait par son mari pour une messe à sa mémoire.'),
     (969334,969311,False,'Luise Wilhelmine','WALTER','F',('27 NOV 1847',B),None,'','GWB12 GWB8 GWB9','Le prénom est suivi en marge du nom Biedermann. Le curé y ajoute le mariage des parents et le nom Walter.'),
     (969335,969311,False,'Euphrosina','WALTER','F',('31 JAN 1859',B),None,'','GWB13 GWB14 GWB8 BGW3','Née à dix-huit heures trente, le soir même où un autre Georg Walter, fils de Martin, se marie à Berghaupten.'),
 
@@ -72,7 +72,7 @@ people = [
     (969345,969314,False,'Benedikt','SPÄTH','M',('31 MAR 1837',N),None,'','HSF12 HSF13 HSF8','Né à une heure du matin et baptisé le lendemain. Il porte le prénom de son père.'),
 
     # Branche de la petite Anna. Le relevé de 1882 ne démontre pas son identité à Merlebach.
-    (969350,969317,False,'Joseph','WÜSSLER','M',('22 OCT 1841',S),None,'Journalier','BAW15 BAW13 BAW14 KWA1 BLB27','Le mariage le donne originaire de Reichenbach. Son acte de naissance situe la maison de ses parents dans le vallon de Schwärzenbach.'),
+    (969350,969317,False,'Joseph','WÜSSLER','M',('22 OCT 1841',S),None,'Journalier','BAW15 BAW13 BAW14 KWA1 BLB27 WAP29','Le mariage le donne originaire de Reichenbach. Son acte de naissance situe la maison de ses parents dans le vallon de Schwärzenbach. Au mariage d’Andreas en 1866, le curé précise que le témoin Josef Wüßler est le frère du marié.'),
     (969351,969318,False,'Maria Theresia','BRÜDERLE','F',('13 JUL 1848',B),None,'','BAW16 BAW13 AWZ1 AWZ4 BAW14 KWA1','Dans l’acte de naissance, elle porte deux prénoms. On retrouve le second, Theresia, au baptême de ses enfants. Sa sœur Karolina est marraine en 1868 puis en 1869.'),
     (969352,969316,False,'Theresia','WÜSSLER','F',('27 JUL 1868',B),('26 MAY 1869',B),'','BAW14 BLB27 BLB28','Elle meurt la veille de ses dix mois. À la page des décès, le texte la dit âgée de dix mois et la marge lui donne un an.'),
     (969353,969316,False,'Karolina','WÜSSLER','F',('12 NOV 1869',B),None,'','KWA1 KWA2 BAW13 KWA3','Née à onze heures du soir, elle tient son prénom de sa marraine Karolina Brüderle, épouse de Georg Geppert.'),
@@ -97,20 +97,20 @@ people = [
     # Les enfants de Schwärzenbach et leurs proches d’Ohlsbach et de Mittelbach
     (969370,969317,False,'Franziska','WÜSSLER','F',('27 FEB 1832',S),('9 APR 1854',R),'','SWN5 SWN6 WAI14 WAI15','Née à dix-sept heures. La première enfant retrouvée d’Andreas et de Maria Anna meurt célibataire à 22 ans. Le curé écrit alors Franzisca.'),
     (969371,969317,False,'Maria Anna','WÜSSLER','F',('8 APR 1833',S),None,'','SWN7 SWN8','Elle porte les deux prénoms de sa mère. Joseph Armbruster et Magdalena Wüßler sont de nouveau parrain et marraine.'),
-    (969372,969317,False,'Wilhelm','WÜSSLER','M',('8 MAY 1834',S),None,'','SWN9 SWN10 WAI16 WAI17 WAI18','En 1860, il épouse une jeune femme du même nom de famille, originaire d’Ohlsbach.'),
+    (969372,969317,False,'Wilhelm','WÜSSLER','M',('8 MAY 1834',S),None,'Vigneron','SWN9 SWN10 WAI16 WAI17 WAI18 WAP3 WAP5 WAP7 WAP21 WAP23 WAP24 WAP25 WAP26','Originaire de Schwärzenbach, Wilhelm épouse Theresia Wüßler en 1860. Les actes de leurs enfants le disent vigneron à Ohlsbach.'),
     (969373,969317,False,'Carolina','WÜSSLER','F',('15 JAN 1836',S),None,'','SWN11 SWN17','Quatrième enfant de la fratrie à avoir son oncle Joseph pour parrain et sa tante Magdalena pour marraine.'),
     (969374,969317,False,'Magdalena','WÜSSLER','F',('4 MAY 1839',S),('3 FEB 1842',S),'','SWN1 SWN2 BLB29 SWN15','Prénommée comme sa tante et marraine. À la naissance d’une autre Magdalena dans la famille, elle est morte depuis près de trois ans.'),
     (969375,969317,False,'Catharina','WÜSSLER','F',('22 OCT 1843',S),None,'','SWN12 SWN13 BAW15','Née le jour des deux ans de son frère Joseph. Johannes Armbruster représente le parrain au baptême.'),
-    (969376,969317,False,'Magdalena','WÜSSLER','F',('2 FEB 1845',S),None,'','SWN15 SWN16 BLB29 AWZ37','À deux heures du matin, une seconde petite Magdalena naît dans la famille. Comme sa sœur avant elle, elle a pour marraine la sœur de son père.'),
-    (969377,969317,False,'Euphrosina','WÜSSLER','F',('11 NOV 1847',S),None,'','WAI1 WAI2 WAI3','L’acte commence à la page 217 et les signatures se trouvent au début de la suivante.'),
+    (969376,969317,False,'Magdalena','WÜSSLER','F',('2 FEB 1845',S),None,'','SWN15 SWN16 BLB29 AWZ37 WAP12 WAP13 WAP16 WAP17','Comme sa sœur homonyme, elle a pour marraine la sœur de son père. En 1868, elle épouse Joseph Duffner à Gengenbach. Ils habitent à Reichenbach.'),
+    (969377,969317,False,'Euphrosina','WÜSSLER','F',('11 NOV 1847',S),None,'','WAI1 WAI2 WAI3 WAP9 WAP10 WAP11','Quatre jours après ses dix-huit ans, elle met au monde Katharina. La table des décès de 1865 donne le prénom de la mère à la place de celui de l’enfant.'),
     (969378,969317,False,'Johann Paul','WÜSSLER','M',('4 MAR 1850',S),None,'','WAI4 WAI5','Né le 4 mars à Schwärzenbach et baptisé le lendemain à deux heures et demie de l’après-midi. Son parrain est Valerius Huber et sa marraine Magdalena Wüßler, épouse de Paul Braun.'),
     (969379,969317,False,'Lorenz','WÜSSLER','M',('14 NOV 1851',S),('14 NOV 1851',S),'','WAI6 WAI7 WAI8 WAI9','Né à huit heures et demie du matin, il reçoit un baptême d’urgence à la naissance. Le curé porte sa mort à la page 529 du registre des décès.'),
     (969380,969317,False,'Jakobina','WÜSSLER','F',('27 MAY 1853',S),None,'','WAI10 WAI11 WAI14','Inscrite sous la forme Jacobina dans la table. Elle n’a pas encore un an quand sa sœur Franziska meurt.'),
     (969381,969317,False,'Georg','WÜSSLER','M',('3 JAN 1855',S),None,'','WAI12 WAI13 AWZ37','Dernier enfant retrouvé du couple. Sa tante Magdalena est encore sa marraine, près de vingt-trois ans après le baptême de Franziska.'),
-    (969382,969323,False,'Theresia','WÜSSLER','F',('15 OCT 1837',O),None,'','WAI18 WAI16 WAI20','Deux Theresia figurent sur la même double page. Les noms des parents et le village permettent de reconnaître celle qui épouse Wilhelm en 1860.'),
+    (969382,969323,False,'Theresia','WÜSSLER','F',('15 OCT 1837',O),None,'','WAI18 WAI16 WAI20 WAP3 WAP5 WAP7 WAP21 WAP23 WAP24 WAP25 WAP26','Deux Theresia figurent sur la même double page. Les noms des parents et le village permettent de reconnaître celle qui épouse Wilhelm en 1860.'),
     (969383,None,False,'Augustin','WÜSSLER','M',None,None,'Maître cordonnier','SWN17 WAI20 WAI21 WAI18 WAI16','Âgé de 27 ans au mariage. Le jour des noces, Joseph Armbruster se marie aussi à Gengenbach.'),
     (969384,None,False,'Ursula','BAIER','F',None,None,'','SWN17 WAI20 WAI21 WAI18 WAI16','Le mariage lui donne 22 ans. En octobre de la même année, elle donne naissance à Theresia.'),
-    (969385,969320,False,'Joseph','ARMBRUSTER','M',None,None,'Journalier puis cultivateur','SWN17 SWN18 SWN1 SWN12 BGE4 SWN5','Âgé de 26 ans à son mariage en 1837. Le parrain des huit premiers enfants retrouvés de Maria Anna est journalier en 1839, cultivateur en 1843.'),
+    (969385,969320,False,'Joseph','ARMBRUSTER','M',None,None,'Journalier puis cultivateur','SWN17 SWN18 SWN1 SWN12 BGE4 SWN5','Âgé de 26 ans à son mariage en 1837. Le parrain des neuf premiers enfants retrouvés de Maria Anna est journalier en 1839, cultivateur en 1843.'),
     (969386,969320,False,'Anton','ARMBRUSTER','M',('18 JAN 1815','Peterstal, Bade, Allemagne'),None,'','PTR1 PTR2 PTR3 BGE4','Le mariage de septembre 1846 confirme le jour de sa naissance à Peterstal. Le jour de la cérémonie se lit tantôt 21, tantôt 24.'),
     (969387,None,False,'Kunegunde','SIEFERT','F',None,None,'','PTR3','Elle épouse Anton à Gengenbach en septembre 1846. Andreas Wüßler figure parmi les témoins.'),
     (969388,969320,False,'Georg','ARMBRUSTER','M',('28 FEB 1819',M),None,'Cultivateur','WAI28 WAI29 WAI30 WAI31 SWN20','Né à vingt-deux heures. Il épouse Catharina Wüßler quatre mois après la mort de sa mère.'),
@@ -119,7 +119,7 @@ people = [
     (969391,None,False,'Valerius','HUBER','M',('1812',''),None,'Cultivateur','PTR7 PTR9 WAI4 WAI10 WAI12','Les registres citent Valerius Huber, cultivateur de Hinterohlsbach, comme parrain chez Andreas Wüßler et Maria Anna Armbruster.'),
 
     (969392,969323,False,'Joseph','WÜSSLER','M',('FEB 1839',O),None,'','WAI22 WAI23 WAI18','À Ohlsbach, le registre donne de nouveau Augustin Wüßler et Ursula Baier pour parents du petit Joseph, inscrit au n° 38.'),
-    (969393,969323,False,'Helena','WÜSSLER','F',('4 MAY 1844',O),None,'','WAI24 WAI25 WAI18','Le même couple figure en 1844 à la naissance de la petite Helena, sœur cadette de Theresia.'),
+    (969393,969323,False,'Helena','WÜSSLER','F',('4 MAY 1844',O),None,'','WAI24 WAI25 WAI18 WAP3 WAP5 WAP7 WAP21 WAP23 WAP24 WAP25 WAP26','Le même couple figure en 1844 à la naissance de la petite Helena, sœur cadette de Theresia.'),
 
     # Les deux foyers de Carl et la famille des parrains
     (969400,969325,True,'Carl','BRÜDERLE','M',None,('23 SEP 1852',B),'Journalier','AWZ4 AWZ5 AWZ6 AWZ1 AWZ7 AWZ10 AWZ3 BAW16 BAW13','Mort à 46 ans. Le mariage de 1832 le dit veuf. Le prénom, la profession et la succession des actes suggèrent qu’il est le marié de 1831. La filiation et le premier mariage restent à confirmer ensemble.'),
@@ -196,7 +196,7 @@ relations = [
 # Ordre chronologique lorsque des enfants sont ajoutés à une fratrie déjà indexée.
 order = {
     969007: [969329,969008,969000,969330,969006,969331],
-    969317: [969370,969371,969372,969373,969374,969350,969375,969376,969377,969378,969379,969380,969381],
+    969317: [969370,969371,969372,969373,969527,969374,969350,969375,969376,969377,969378,969379,969380,969381],
     969318: [969415,969416,969417,969351],
 }
 
@@ -530,3 +530,119 @@ events.update({
     969591:[('BAPM','14 APR 1835',G,['HGA3'])],
     969592:[('BAPM','3 MAY 1837',G,['HGA5'])],
 })
+
+# À Ohlsbach, le parrain et la marraine portent le même nom. Leurs parents
+# sont nommés séparément dans le baptême de Johann Paul en 1863.
+people.extend([
+    (969527,969317,False,'Andreas','WÜSSLER','M',('8 OCT 1837',S),None,'Cultivateur','WAP29 WAP30 WAP24 WAP25 WAP26 WAP68 WAP1 HGA6 WAP3 WAP5 WAP7 BGE4 WAI16','Né à dix heures du soir, baptisé le 9 octobre. Son parrain est Joseph Armbruster de Mittelbach et sa marraine Magdalena Wüßler, épouse de Paul Braun. Devenu à son tour parrain à Ohlsbach, il est nommé avec ses deux parents en 1863. Il épouse Theresia Armbruster à Berghaupten en 1866. Son frère Josef est témoin.'),
+    (969528,969322,False,'Karolina','WÜSSLER','F',('19 DEC 1861',O),None,'','WAP3 WAP4 WAI16 WAP1 WAI24','Née à deux heures de l’après-midi. Son baptême distingue Andreas, fils d’un cultivateur de Schwärzenbach, et Helena, fille d’un cordonnier d’Ohlsbach.'),
+    (969529,969322,False,'Johann Paul','WÜSSLER','M',('1 JUN 1863',O),('26 OCT 1863',O),'','WAP5 WAP6 WAP22 WAP37 WAI16 WAI4','Né le 1ᵉʳ juin. L’acte, rédigé le 2 juin, nomme les parents de son parrain et de sa marraine. Un des frères de son père, né en 1850, s’appelle aussi Johann Paul. Le petit garçon meurt à Ohlsbach le 26 octobre.'),
+    (969530,969322,False,'Caecilia','WÜSSLER','F',('4 NOV 1865',O),None,'','WAP7 WAP8 WAP3 WAP5 WAI16','Le prêtre donne Andreas et Helena pour frère et sœur de sa mère. Les deux baptêmes précédents distinguent les deux familles. Il pourrait s’agir d’une erreur ou d’un autre Andreas.'),
+    (969531,969368,False,'Katharina','WÜSSLER','F',('15 NOV 1865',S),('15 NOV 1865',S),'','WAP9 WAP10 WAP11 WAI1','Fille d’Euphrosina, elle reçoit un baptême d’urgence et ne vit qu’une demi-heure. Les deux actes se renvoient l’un à l’autre et donnent les noms de ses grands-parents maternels. Son père n’est pas nommé.'),
+    (969532,969369,False,'Joseph','DUFFNER','M',('6 NOV 1835',R),None,'Scieur','WAP14 WAP15 WAP12 WAP13 WAP16','Baptisé le 7 novembre. Son parrain s’appelle Michael Suhm et vient de Schwärzenbach. Le père et le fils exercent le même métier. Son mariage de 1868 donne le jour de sa naissance.'),
+    (969533,None,False,'Joseph','DUFFNER','M',None,None,'Scieur','WAP14 WAP12','Père de Joseph, né en 1835 à Reichenbach. Son épouse est nommée au baptême puis au mariage de leur fils.'),
+    (969534,None,False,'Veronika','HERZIG','F',None,None,'Scieur','WAP14 WAP12','Mère du scieur Joseph Duffner. On retrouve son nom à Gengenbach en novembre 1835 puis en juillet 1868.'),
+    (969535,969370,False,'Joseph','DUFFNER','M',('19 NOV 1869',R),('19 NOV 1869',R),'','WAP16 WAP17 WAP19 WAP18 WAP12','La sage-femme Magdalena Suhm le baptise en urgence. Il porte le prénom de son père et de son grand-père paternel.'),
+])
+unions.extend([
+    (969368,None,969377,None,None,'WAP9 WAP10'),
+    (969369,969533,969534,None,None,'WAP14 WAP12'),
+    (969370,969532,969376,'9 JUL 1868',G,'WAP12 WAP13 WAP20 WAP14 SWN15'),
+])
+birth_refs.update({
+    969527:['WAP1'], 969528:['WAP3'], 969529:['WAP5'], 969530:['WAP7'],
+    969531:['WAP9'], 969532:['WAP14','WAP12'], 969535:['WAP16'],
+})
+death_refs.update({969531:['WAP10'], 969535:['WAP17']})
+events.update({
+    969527:[('BAPM','9 OCT 1837',G,['WAP1'])],
+    969528:[('BAPM','20 DEC 1861',O,['WAP3'])],
+    969529:[('BAPM','2 JUN 1863',O,['WAP5'])],
+    969530:[('BAPM','4 NOV 1865',O,['WAP7'])],
+    969531:[('BAPM','15 NOV 1865',S,['WAP9']),('BURI','17 NOV 1865',G,['WAP10'])],
+    969532:[('BAPM','7 NOV 1835',G,['WAP14'])],
+    969535:[('BAPM','19 NOV 1869',R,['WAP16']),('BURI','21 NOV 1869',G,['WAP17'])],
+})
+
+
+people.extend([
+    (969536,969322,False,'Joseph','WÜSSLER','M',('14 JAN 1861',O),None,'','WAP21 WAP4 WAP3 WAI16','Baptisé le 15 janvier à Ohlsbach. Andreas Wüßler et Helena Wüßler tiennent aussi sa sœur Karolina sur les fonts en décembre.'),
+    (969537,969322,False,'Theresia','WÜSSLER','F',('19 SEP 1864',O),None,'','WAP38 WAP23 WAP1 WAP5 WAI16','Au baptême de Theresia, le parrain Andreas, encore célibataire, est dit fils d’Andreas Wüßler et de Maria Anna Armbruster.'),
+    (969538,969322,False,'Francisca','WÜSSLER','F',('2 DEC 1866',O),None,'','WAP39 WAP24 WAP29 WAI16','Son parrain Andreas Wüßler est alors cultivateur à Berghaupten, où il s’est marié quatre mois auparavant.'),
+    (969539,969322,False,'Karl','WÜSSLER','M',('8 DEC 1867',O),None,'','WAP40 WAP25 WAP24 WAI16','Baptisé le 9 décembre. Une nouvelle fois, le prêtre note Berghaupten comme résidence du parrain.'),
+    (969540,969322,False,'Helena','WÜSSLER','F',('6 MAY 1869',O),None,'','WAP41 WAP26 WAI24 WAI16','Née à six heures et demie du matin, elle reçoit le prénom de sa marraine Helena Wüßler, fille d’Augustin.'),
+    (969541,969374,False,'Theresia','ARMBRUSTER','F',('18 MAR 1823',B),None,'','WAP34 WAP35 WAP29 WAP30 WAP52 WAP55 WAP57 WAP68','Le registre de Berghaupten donne le 18 mars pour sa naissance et son baptême. Son mariage de 1866 donne le 15. Veuve de Joseph Sandhas, elle épouse Andreas Wüßler le 2 août 1866.'),
+    (969542,969369,False,'Wilhelm','DUFFNER','M',('22 AUG 1839',R),None,'Vigneron','WAP27 WAP12 WAP28','À son mariage, ses témoins sont ses frères Joseph et Gottfried. Tous deux se marient à leur tour en 1868.'),
+    (969543,None,False,'Waldburga','ROTHMANN','F',None,None,'','WAP27','Le mariage du 13 janvier 1868 donne Ohlsbach pour domicile du couple.'),
+    (969544,969369,False,'Gottfried','DUFFNER','M',('12 JUL 1837',R),None,'','WAP28 WAP27 WAP12','En janvier 1868, il est le témoin de son frère Wilhelm. En octobre il épouse Magdalena Benz.'),
+    (969545,None,False,'Magdalena','BENZ','F',None,None,'','WAP28 WAP12','Elle rejoint la famille Duffner trois mois après son homonyme Magdalena Wüßler. Le domicile du couple est Reichenbach.'),
+])
+unions.extend([
+    (969371,969527,969541,'2 AUG 1866',B,'WAP29 WAP30 WAP1'),
+    (969372,969542,969543,'13 JAN 1868',G,'WAP27'),
+    (969373,969544,969545,'22 OCT 1868',G,'WAP28'),
+])
+order[969322]=[969536,969528,969529,969537,969530,969538,969539,969540]
+order[969369]=[969532,969544,969542]
+birth_refs.update({
+    969536:['WAP21'],969537:['WAP23'],969538:['WAP24'],969539:['WAP25'],969540:['WAP26'],
+    969541:['WAP34'],969542:['WAP27'],969544:['WAP28'],
+})
+death_refs[969529]=['WAP22']
+events[969529].append(('BURI','28 OCT 1863',G,['WAP22']))
+events.update({
+    969536:[('BAPM','15 JAN 1861',O,['WAP21'])],
+    969537:[('BAPM','19 SEP 1864',O,['WAP23'])],
+    969538:[('BAPM','3 DEC 1866',O,['WAP24'])],
+    969539:[('BAPM','9 DEC 1867',O,['WAP25'])],
+    969540:[('BAPM','6 MAY 1869',O,['WAP26'])],
+})
+
+people.extend([
+    (969546,969376,False,'Joseph','ARMBRUSTER','M',None,None,'Cultivateur','WAP57 WAP58 WAP62 WAP64 WAP65 WAP34 WAP66','Fils de Georg Armbruster et d’Agatha Lienhard. Les actes de ses enfants le disent cultivateur à Berghaupten. On trouve aussi un Joseph Armbruster à Mittelbach.'),
+    (969547,969377,False,'Klara','HARTER','F',None,None,'','WAP57 WAP58 WAP62 WAP64 WAP65 WAP34 WAP52 WAP60','Son prénom s’écrit Clara le jour de son mariage et Klara dans les registres de ses enfants. Le mariage et les baptêmes aident à lire son nom dans celui de Theresia.'),
+    (969548,None,False,'Joseph','SANDHAS','M',None,('10 DEC 1865',B),'Cultivateur','WAP55 WAP56 WAP29 WAP54 WAP68','Époux de Theresia Armbruster, il meurt à Berghaupten le 10 décembre 1865. On le retrouve dans le mariage de sa veuve en août 1866.'),
+    (969558,None,False,'Georg','ARMBRUSTER','M',None,None,'Cultivateur','WAP57 WFB3','Déjà décédé au mariage de Joseph, le 29 mai 1816. Son épouse Agatha lui survit jusqu’en décembre 1818.'),
+    (969559,None,False,'Agatha','LIENHARD','F',None,('24 DEC 1818',B),'','WFB3 WAP57 WAP66','Veuve de Georg Armbruster, elle meurt le jour du réveillon de Noël à midi. Le curé lui donne 65 ans et 11 mois. Les obsèques ont lieu le 26 décembre.'),
+    (969560,None,False,'Georg','HARTER','M',None,None,'Cultivateur','WAP57 WAP60','Déjà décédé lorsque sa fille Clara se marie en mai 1816. Le registre de 1819 le nomme à nouveau au décès de sa veuve.'),
+    (969561,None,False,'Luitgard','FAIST','F',None,('23 MAR 1819',B),'','WAP60 WAP61 WAP57 WAP67','Veuve de Georg Harter. Le registre lui donne 69 ans et précise que ses obsèques ont eu lieu le 25 mars. La table de 1819 la classe sous la lettre F.'),
+    (969562,969374,False,'Maria Anna','ARMBRUSTER','F',('11 JUL 1816',B),('27 FEB 1818',B),'','WAP62 WFB2 WAP57','Née en juillet, quelques semaines après le mariage de Joseph et Clara. Le registre de 1818 la dit fille de Joseph Armbruster et de Klara Harter.'),
+    (969563,969374,False,'Magdalena','ARMBRUSTER','F',('4 JUL 1817',B),None,'','WAP64 WAP57','Née à Berghaupten, une semaine avant le premier anniversaire de sa sœur Maria Anna.'),
+    (969564,969374,False,'Georg','ARMBRUSTER','M',('JUN 1819',B),None,'','WAP65 WAP57','Les deux grands-pères nommés au mariage de ses parents s’appelaient aussi Georg.'),
+])
+unions.extend([
+    (969374,969546,969547,'29 MAY 1816',B,'WAP57 WAP58'),
+    (969375,969548,969541,None,None,'WAP55 WAP29'),
+    (969376,969558,969559,None,None,'WAP57 WFB3'),
+    (969377,969560,969561,None,None,'WAP57 WAP60'),
+])
+order[969374]=[969562,969563,969564,969541]
+birth_refs.update({969562:['WAP62'],969563:['WAP64'],969564:['WAP65']})
+death_refs.update({969548:['WAP55'],969559:['WFB3'],969561:['WAP60'],969562:['WFB2']})
+events.update({
+    969541:[('BAPM','18 MAR 1823',B,['WAP34'])],
+    969559:[('BURI','26 DEC 1818',B,['WFB3'])],
+    969561:[('BURI','25 MAR 1819',B,['WAP60'])],
+})
+
+# Relevés de baptême. Les noms des deux parents restent masqués dans les
+# réponses aux filtres. Garder les filiations contestées jusque dans le GEDCOM.
+people.extend([
+    (969549,969370,True,'Josef','DUFFNER','M',('1870',''),None,'','WAP42 WAP32','Le relevé de baptême de 1870 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.'),
+    (969550,969370,True,'Karl','DUFFNER','M',('1872',''),None,'','WAP43 WAP32','Le relevé de baptême de 1872 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.'),
+    (969551,969370,True,'Magdalena','DUFNER','F',('1873',''),None,'','WAP44 WAP32','Le relevé de baptême de 1873 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.'),
+    (969552,969370,True,'Joseph','DUFNER','M',('1874',''),None,'','WAP45 WAP32','Le relevé de baptême de 1874 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.'),
+    (969553,969370,True,'Luise','DUFFNER','F',('1875',''),None,'','WAP46 WAP32','Le relevé de baptême de 1875 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.'),
+    (969554,969370,True,'Wilhelm Emil','DUFFNER','M',('1878',''),None,'','WAP47 WAP32 WAP50','Le relevé de baptême de 1878 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.'),
+    (969555,969370,True,'Amalia','DUFFNER','F',('1879',''),None,'','WAP48 WAP32 WAP50','Le relevé de baptême de 1879 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.'),
+    (969556,969370,True,'Josef','DUFFNER','M',('1881',''),None,'','WAP49 WAP32 WAP50 WAP31','Le relevé de baptême de 1881 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre. Un arbre donne le 30 juin à Reichenbach.'),
+    (969557,969370,True,'Franziska','DUFFNER','F',('1883',''),None,'','WAP51 WAP32 WAP50','Le relevé de baptême de 1883 à Gengenbach ressort avec les critères de parents Jos* et Magdalena Wu*ler. La filiation reste à vérifier dans le registre.'),
+])
+order[969370]=[969535,969549,969550,969551,969552,969553,969554,969555,969556,969557]
+
+people.extend([
+    (969565,None,False,'Martin','BIEDERMANN','M',None,('BEF 18 JUN 1862',''),'Mineur','GWB10 GWB8 WAP70','Nommé au mariage de sa fille Karolina avec le mineur Georg Walter. En 1862, le bulletin diocésain dit Catharine veuve de Martin Biedermann.'),
+    (969566,None,False,'Catharina','ARMBRUSTER','F',None,None,'','GWB10 WAP70','Le bulletin de 1862 la nomme Catharine. Elle fait un don de 36 florins pour une messe anniversaire à Berghaupten.'),
+])
+unions.append((969378,969565,969566,None,None,'GWB10 WAP70'))
+death_refs[969565]=['WAP70']

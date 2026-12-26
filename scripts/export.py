@@ -1154,7 +1154,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969526 and not 965812<=i<=965898
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969566 and not 965812<=i<=965898
             and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
@@ -1947,6 +1947,17 @@ assert {'1 HUSB @I969006@','1 WIFE @I969300@','1 CHIL @I969303@','2 DATE 10 MAR 
 assert {'1 HUSB @I969350@','1 WIFE @I969351@','1 CHIL @I969359@','2 DATE 19 AUG 1867'} <= set(records['@F969316@'])
 assert '1 BIRT\n2 DATE 4 MAR 1850' in '\n'.join(records['@I969378@'])
 assert '1 BAPM\n2 DATE 5 MAR 1850' in '\n'.join(records['@I969378@'])
+assert {'1 CHIL @I969527@','1 CHIL @I969350@'} <= set(records['@F969317@'])
+assert sum(line.startswith('1 CHIL ') for line in records['@F969317@'])==14
+assert {'1 WIFE @I969377@','1 CHIL @I969531@'} <= set(records['@F969368@'])
+assert not any(line.startswith(('1 MARR','1 HUSB')) for line in records['@F969368@'])
+assert {'1 HUSB @I969532@','1 WIFE @I969376@','1 CHIL @I969535@','2 DATE 9 JUL 1868'} <= set(records['@F969370@'])
+assert '1 BIRT\n2 DATE 8 OCT 1837' in '\n'.join(records['@I969527@'])
+assert '1 BAPM\n2 DATE 9 OCT 1837' in '\n'.join(records['@I969527@'])
+assert '2 STAT challenged' in records['@I960279@']
+assert {'1 HUSB @I969527@','1 WIFE @I969541@','2 DATE 2 AUG 1866'} <= set(records['@F969371@'])
+assert {'1 HUSB @I969546@','1 WIFE @I969547@','2 DATE 29 MAY 1816'} <= set(records['@F969374@'])
+for i in range(969549,969558):assert '2 STAT challenged' in records[f'@I{i}@']
 assert '1 CHIL @I965815@' in records['@F39@']
 assert '2 STAT challenged' in records['@I965815@']
 assert '1 CHIL @I965832@' in records['@F964277@'] and '1 CHIL @I969436@' not in records['@F964277@']

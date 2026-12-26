@@ -178,7 +178,7 @@ for(const [id,who,parents] of [[969303,26,[969006,969300]],[969359,27,[969350,96
  assert(kinWarning(familyTrail.get(id)).includes('Rose'));
  assert(bondOf(id).includes('pourrait concerner'));
 }
-for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969526||n>=969590&&n<=969592)){
+for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969566||n>=969590&&n<=969592)){
  assert(familyTrail.get(id).possible,'Lien à Rose à vérifier pour '+id);
  assert([...Object.values(kinSections),...Object.values(kinzigChildren)].some(ids=>ids.includes(id)),'Récit à relier pour '+id);
 }
@@ -190,7 +190,27 @@ assert.equal(relatives[969301].baptism,'21 juillet 1859');
 assert.equal(relatives[969378].baptism,'5 mars 1850');
 assert.equal(relatives[969378].born,'4 mars 1850');
 assert.equal(relatives[969309].died,'');
-assert.equal(childrenOf(969362).length,13);
+assert.deepEqual(childrenOf(969362),[969370,969371,969372,969373,969527,969374,969350,969375,969376,969377,969378,969379,969380,969381]);
+assert.deepEqual(childrenOf(969372),[969536,969528,969529,969537,969530,969538,969539,969540]);
+assert.deepEqual([...ohlsbachBirths().matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1])),childrenOf(969372));
+assert.deepEqual(parentsOf(969333),[969565,969566]);
+assert.deepEqual(parentsOf(969541),[969546,969547]);
+assert.deepEqual(parentsOf(969547),[969560,969561]);
+assert.deepEqual(parentsOf(969546),[969558,969559]);
+assert.equal(relatives[969529].died,'26 octobre 1863');
+assert.deepEqual(childrenOf(969376),[969535,969549,969550,969551,969552,969553,969554,969555,969556,969557]);
+for(let i=969549;i<=969557;i++)assert(disputed.has(i)&&kinship.get(i).get(969376).possible);
+assert.deepEqual(parentsOf(969531),[969377]);
+assert.deepEqual(parentsOf(969532),[969533,969534]);
+assert.deepEqual(parentsOf(969535),[969532,969376]);
+assert.equal(relatives[969527].born,'8 octobre 1837');
+assert.equal(relatives[969529].baptism,'2 juin 1863');
+assert.equal(relatives[969531].died,'15 novembre 1865');
+assert.equal(relatives[969535].died,'19 novembre 1869');
+assert.equal(relatives[969372].occupation,'Vigneron');
+assert(disputed.has(960279)&&relatives[960279].sources.includes('LY69'));
+assert.deepEqual([...parrainsVigneron().matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1])),[969372,969527,969382,969393,969528]);
+for(const id of ['EMF1','LY69','FLP1','FLP11'])assert(emmasTroisVilles().includes(e(S[id].url)));
 assert.equal(childrenOf(969350).length,10);
 assert.equal(childrenOf(969006).length,5);
 assert.equal(childrenOf(969320).length,7);
@@ -264,7 +284,7 @@ assert(kinship.get(965815).get(39).possible);
 assert(kinship.get(965819).get(965815).possible);
 assert(!kinship.get(969431).has(27));
 assert.equal(childrenOf(969004).length,6);
-assert.equal((wusslerBirths().match(/data-relative=/g)||[]).length,13);
+assert.equal((wusslerBirths().match(/data-relative=/g)||[]).length,14);
 assert.equal((annaSiblings().match(/data-relative=/g)||[]).length,10);
 assert.equal((spathFamily().match(/data-relative=/g)||[]).length,7);
 assert.deepEqual([...households.get(969001)[0].adults],[969000]);
@@ -417,8 +437,8 @@ assert(walterTable().includes(S.WUS1.url));
 for(const code of ['SWN1','SWN5','SWN7','SWN9','SWN11','BAW15','SWN12','SWN15'])assert(wusslerBirths().includes(S[code].url));
 assert.equal((armbrusterWeddings().match(/<li>/g)||[]).length,4);
 for(const code of ['SWN17','PTR7','WAI31','PTR3'])assert(armbrusterWeddings().includes(S[code].url));
-assert.equal((wusslerBirths().match(/<li>/g)||[]).length,13);
-for(const code of ['WAI1','WAI4','WAI6','WAI10','WAI12'])assert(wusslerBirths().includes(S[code].url));
+assert.equal((wusslerBirths().match(/<li>/g)||[]).length,14);
+for(const code of ['WAI1','WAI4','WAI6','WAI10','WAI12','WAP1'])assert(wusslerBirths().includes(S[code].url));
 assert(wusslerBirths().includes('<span>4 mars 1850</span>'));
 for(const code of ['JBV1','JBV2','JBV3','JBV4'])assert(breyerDecrees().includes(S[code].url));
 for(const code of ['RWG22','HSF3','HSF1','HSF5','BWJ12','HSF8','HSF10'])assert(spathFamily().includes(S[code].url));
