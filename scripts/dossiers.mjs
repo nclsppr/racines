@@ -6,13 +6,44 @@ import assert from 'node:assert/strict';
 const base = new URL('../public/', import.meta.url);
 const read = file => readFileSync(new URL(file,base),'utf8');
 const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf} = runInNewContext([
-  read('data.js'),read('icons.js'),read('main.js'),
-  read('pages.js'), read('branches.js'), read('archive.js'),
+  read('data.js'),read('images.js'),read('icons.js'),read('main.js'),
+  read('pages.js'), read('branches.js'), read('archive.js'), read('heritage.js'),
+  `{
+    const records={
+      1:{father:8,mother:9,wedding:'1er janvier 1900 à Merlebach'},
+      2:{father:8,mother:9,wedding:'1er janvier 1900'},
+      3:{father:9,mother:10,wedding:'29 février 1900'},
+      4:{father:10,mother:11,wedding:'avant 3 mars 1900'},
+      5:{father:8,mother:11,wedding:'1er janvier 1900'},
+      6:{father:10,mother:9,wedding:'1er février 1800'},
+      7:{father:10,mother:9,wedding:'2 février 1800'},
+      8:{},9:{},10:{},11:{}
+    };
+    const sample=heritageWeddings(records);
+    assert.equal(sample.length,2);
+    assert(sample.every(row=>row.weekday===0&&row.month===0));
+    const dates=heritageWeddings(P);
+    const eighteenth=heritageSeries(dates,17,'weekday');
+    assert.equal(eighteenth.bars[1].items.length,79,'Revoir le récit si les mariages du mardi évoluent');
+    assert.equal(eighteenth.rows.length,119);
+    assert.equal(heritageSeries(dates,0,'month').bars.flatMap(b=>b.items).length,dates.length);
+    assert.equal(dates.filter(r=>r.date.toISOString().startsWith('1737-02-12')).length,2);
+    const article=heritagePage();
+    assert(!article.includes('undefined'));
+    assert(!article.includes('mail.google'));
+    assert(article.includes(S.PPM18.url)&&article.includes(S.LMP20.url));
+    for(const [,book,i] of article.matchAll(/data-dossier="(\\w+)" data-section="(\\d+)"/g))
+      assert(dossiers[book].sections[i],book+' · '+i);
+    assert.match(dossiers.liliane.sections[passagesDirects.convoi[1]][0],/train n° 55/);
+  }`,
   '({data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf})'
-].join('\n'),{innerWidth:1000,document:{querySelector:()=>({}),querySelectorAll:()=>[]}});
+].join('\n'),{assert,innerWidth:1000,document:{querySelector:()=>({}),querySelectorAll:()=>[]}});
 const {people,sources,letters}=data;
 // Distinguish the record, a later identification and the repository guide.
 for(const [alias,keys] of Object.entries({
+  apprentiferblantier:['PPM1','PPM18','PPM19'],assesseur:['PPM25','PPM27'],
+  cinemakraemer:['PPM20','PPM23'],toitsmerlebach:['PPM29'],
+  medaillerose:['LMP20','LMP21','LMP10'],treizeminutes:['BMP21'],
   deuxparoisses:['DIOW4','DIOW5'],hamborn:['DU4','DU6'],
   louismercerie:['PLU8'],franklin:['SMR1','SMR2','SMR3','SMR4']
 })){

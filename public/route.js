@@ -1,7 +1,7 @@
 // Every page, person and window has an address, so the back button and shared links work.
 // Calls made during one action are merged into a single history entry.
 let shown='',routing=false,queued=null,routed=location.hash;
-const pageKey=()=>[personKey(selected),['familles','dossiers','proches'][familyTab],'atlas','chrono',['album','metiers','photos'][album],['demarches','sources','incertitudes'][archive]][tab]||'';
+const pageKey=()=>[personKey(selected),['familles','dossiers','proches'][familyTab],'atlas','chrono',['album','metiers','photos'][album],['demarches','sources','incertitudes'][archive],'heritage'][tab]||'';
 function address(key,dialog=false){
  if(!dialog)shown=key;
  if(routing)return;
@@ -26,6 +26,7 @@ A.addEventListener('close',()=>{
 function openReference(){
  const key=location.hash.slice(1);
  if(!key){activeSosa=root=selected=1;mode=0;return go(0)}
+ if(key==='heritage')return go(6);
  if(key==='atlas')return go(2);
  if(key==='film'){go(0);return film()}
  const person=/^personne-(\d+)$/.exec(key);if(person&&personBySosa.has(person[1]))return pick(personBySosa.get(person[1]),+person[1]);

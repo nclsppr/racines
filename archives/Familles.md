@@ -18,7 +18,7 @@ Sources · [BR2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257
 
 Sur la photo de classe de l’école Sainte-Barbe, la famille a reconnu Yvette Breyer et Micheline Pieper. Elles ont moins de deux mois d’écart. Elles se retrouvent sur le cliché de la communion solennelle du 9 juin 1941 à Merlebach. Yvette a treize ans. La photo de classe, elle, ne porte pas de date connue.
 
-Sources · [D2](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/Photographies.md) · [BR9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) · [PP4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/282)
+Sources · [ECO1](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w13) · [ECO2](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w10) · [D2](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/Photographies.md) · [BR9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) · [PP4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/282)
 
 ### L’école dans la cité
 
@@ -7661,7 +7661,7 @@ Sources · [ICR7](https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/15/
 
 ## [La famille dans les journaux](https://racines.pieper.fr/#journaux)
 
-La cigogne chez les Leydinger, les deux pigeons de Guillaume Breyer et la première médaille de Willy. Les nouvelles de Merlebach et de Freyming, au fil des années.
+La cigogne chez les Leydinger, les deux pigeons de Guillaume Breyer et le diplôme de bronze de Willy. Les nouvelles de Merlebach et de Freyming, au fil des années.
 
 ### La cigogne passe à Merlebach
 
@@ -7689,9 +7689,9 @@ Sources · [LMP6](https://kiosque.limedia.fr/ark:/79345/dnrrj6jptdq009v2/p6.item
 
 ### La médaille de Rose, de Merlebach à Freyming
 
-Entre Levy et Limbach, une ligne du Républicain lorrain du 11 août 1938 dit simplement « Leydinger, à Merlebach ». Le Journal officiel de la veille et Le Messin du 13 août donnent le reste de l’histoire. Rose Walter, épouse d’Émile Leydinger et mère de six enfants, reçoit la médaille de bronze de la Famille française. À Freyming, la commune invite les habitants le dimanche 14 mai 1939 à 11 heures, salle Gabrys, au 36 rue Principale. L’harmonie municipale joue et les classes de filles participent à la fête. Après le discours du maire, Mme Leydinger-Walter figure parmi les mères qui reçoivent le bronze. Deux autres articles donnent le nom du maire de Freyming à cette époque, Jean Muller.
+Entre Levy et Limbach, une ligne du Républicain lorrain du 11 août 1938 dit simplement « Leydinger, à Merlebach ». Le Journal officiel de la veille et Le Messin du 13 août donnent le reste de l’histoire. Rose Walter, épouse d’Émile Leydinger et mère de six enfants, reçoit la médaille de bronze de la Famille française. Le 11 mai 1939, deux colonnes voisines annoncent le report de la fête des mères à Merlebach et la répétition de l’harmonie de Freyming à 9 h 30, en uniforme. C’est à Freyming que la commune invite les habitants le dimanche 14 mai 1939 à 11 heures, salle Gabrys, au 36 rue Principale. L’harmonie municipale joue et les classes de filles participent à la fête. Après le discours du maire, quatorze mères sont à l’honneur. Une reçoit l’argent. Mme Leydinger-Walter est la huitième des treize citées pour le bronze, entre Mme Momper-Moy et Mme Nau-Schmidt. Deux autres articles donnent le nom du maire de Freyming à cette époque, Jean Muller.
 
-Sources · [EMV2](https://kiosque.limedia.fr/ark:/79345/d4wnm2pwwtkq890l/p3.item.r=Leydinger) · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) · [LMP8](https://kiosque.limedia.fr/ark:/79345/dj36wl8qkflkbkjl/p5.item.r=Leydinger) · [LMP9](https://kiosque.limedia.fr/ark:/79345/dzfwp4xs5vlhm0tt/p6.item.r=Mutterfest) · [LMP10](https://kiosque.limedia.fr/ark:/79345/dgctz3mjlzqgtvmx/p6.item.r=Leydinger) · [LMP11](https://kiosque.limedia.fr/ark:/79345/dbr2qnzn2c2551h0/p10.item.r=Freyming) · [LMP12](https://kiosque.limedia.fr/ark:/79345/dw4qdm1wk4f53pbb/p6.item.r=Freyming)
+Sources · [EMV2](https://kiosque.limedia.fr/ark:/79345/d4wnm2pwwtkq890l/p3.item.r=Leydinger) · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) · [LMP8](https://kiosque.limedia.fr/ark:/79345/dj36wl8qkflkbkjl/p5.item.r=Leydinger) · [LMP20](https://kiosque.limedia.fr/ark:/79345/dqz7ptcnbn37ht0f/p6) · [LMP21](https://kiosque.limedia.fr/ark:/79345/db4nq5j9phbhlm1j/p7) · [LMP9](https://kiosque.limedia.fr/ark:/79345/dzfwp4xs5vlhm0tt/p6.item.r=Mutterfest) · [LMP10](https://kiosque.limedia.fr/ark:/79345/dgctz3mjlzqgtvmx/p6.item.r=Leydinger) · [LMP11](https://kiosque.limedia.fr/ark:/79345/dbr2qnzn2c2551h0/p10.item.r=Freyming) · [LMP12](https://kiosque.limedia.fr/ark:/79345/dw4qdm1wk4f53pbb/p6.item.r=Freyming)
 
 ### Les fiançailles de Louis et Émilie
 
@@ -7719,7 +7719,7 @@ Sources · [LY55](https://gedbas.genealogy.net/person/show/1400729737) · [LY58]
 
 ### De Bordeaux à Merlebach, deux pigeons en tête
 
-En août 1936, le Metzer freies Journal raconte comment Merlebach a remporté les deux premiers prix d’un concours de pigeons voyageurs. Les deux oiseaux, lâchés à Bordeaux à 750 kilomètres de là selon le journal, appartiennent au même éleveur, désigné par « Breyer Guill. ». En septembre, lors du concours de la société colombophile L’Avenir, c’est un jeune pigeon de Jean Kupper qui arrive le premier à Merlebach. Lâché à Châlons à 8 heures, il est enregistré à 10 h 31. Les deux hommes portent les noms de l’époux et du frère probable de Marie Kupper. Les palmarès ne donnent ni l’âge ni les noms de leurs proches.
+Le vendredi 7 août 1936, le Metzer freies Journal raconte comment, le dimanche précédent, Merlebach a remporté les deux premiers prix d’un concours de pigeons voyageurs. Les deux oiseaux, lâchés à Bordeaux à 750 kilomètres de là selon le journal, appartiennent au même éleveur, désigné par « Breyer Guill. ». En septembre, lors du concours de la société colombophile L’Avenir, c’est un jeune pigeon de Jean Kupper qui arrive le premier à Merlebach. Lâché à Châlons à 8 heures, il est enregistré à 10 h 31. Les deux hommes portent les noms de l’époux et du frère probable de Marie Kupper. Les palmarès ne donnent ni l’âge ni les noms de leurs proches.
 
 Sources · [BMP1](https://kiosque.limedia.fr/ark:/79345/db9btthqtfdgt4sj/p6) · [BMP2](https://kiosque.limedia.fr/ark:/79345/dwhrlw41587pgrjn/p6) · [BR4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) · [BR5](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/228) · [BMP18](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153)
 
@@ -7795,11 +7795,11 @@ Le dimanche 2 février 2025 à 10 heures, la feuille paroissiale de Saint-Joseph
 
 Sources · [PWR3](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2025-01-18-.pdf#page=2) · [PWR4](http://www.sainte-barbe-du-warndt.fr/feuille-paroissiale/fp-2026-08-01.pdf#page=2) · [LY33](https://commune-betting.fr/PDF/planning-vie-paroissiale-10-25.pdf#page=2) · [PP10](https://www.libramemoria.com/defunts/pieper-monique-/03b113f2ec244976af4c7541bfde871f) · [PP9](https://www.libramemoria.com/defunts/pieper-albert-/9bbfb306037e4923bc21e773b443313b)
 
-### À dix-sept ans, le bronze à Merlebach
+### À dix-sept ans, le bronze sur papier
 
-Du 15 au 24 août 1931, les artisans exposent leurs travaux dans la salle P. Kraemer à Merlebach. Le palmarès, publié le 11 septembre, distingue les apprentis des compagnons et des maîtres. Parmi les apprentis ferblantiers, Guillaume Pieper et Guillaume Seidel, tous deux de Merlebach, obtiennent chacun une médaille de bronze. Willy a alors dix-sept ans. Le journal ne donne pas le nom de son maître d’apprentissage.
+Dans le palmarès du 11 septembre 1931, douze métiers figurent sous la rubrique des apprentis. En ferblanterie, deux Guillaume de Merlebach obtiennent le bronze, Pieper et Seidel. Le dernier paragraphe laisse croire que chacun recevra en plus un diplôme. Quatre jours plus tard, le journal se corrige. Seuls les diplômes seront distribués, avec la mention du métal. À l’hôtel Union, les artisans avaient décidé d’en commander environ 150. On ignore ce que Willy a exposé et ce qu’est devenu son diplôme.
 
-Sources · [PPM1](https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4) · [PP1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/212)
+Sources · [PPM1](https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4) · [PPM18](https://kiosque.limedia.fr/ark:/79345/dh2nm2nxxq1774t1/p5) · [PPM19](https://kiosque.limedia.fr/ark:/79345/dbjbkz6jz0qh2cxq/p5) · [PP1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/212)
 
 ### Une offre pour la mairie
 
@@ -7819,11 +7819,11 @@ Le 18 avril 1937, Willy Pieper annonce en allemand aux habitants de Merlebach qu
 
 Sources · [PPM5](https://kiosque.limedia.fr/ark:/79345/d3n1n2pvkks0v72b/p6) · [PPM6](https://kiosque.limedia.fr/ark:/79345/d5178vm7rjvpv9bk/p9) · [W07](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07)
 
-### Parmi les artisans de Merlebach et Freyming
+### De l’Union des artisans à Forbach
 
-Le 9 février 1939, Le Républicain lorrain annonce le banquet et le bal annuels de l’Union des artisans de Merlebach et Freyming à l’Hôtel Moderne. Dans la liste du comité, on retrouve « Pieper W. » parmi les assesseurs.
+En 1937 et 1938, le peintre Ripp et l’électricien Dolisy figurent à la tête des artisans. En février 1939, Le Républicain lorrain cite « Pieper W. » parmi les assesseurs de l’Union des artisans de Merlebach et Freyming. Le Messin donne son prénom, Guillaume. Fin juin, les artisans se réunissent chez Barbian. Le 4 juillet, le journal rapporte que cinq délégués ont été désignés pour rencontrer une commission parlementaire à Forbach. Dans la liste, Pieper suit Ripp et Dolisy, les deux dirigeants de février. Il s’agit probablement de Willy. Le compte rendu de la visite du 5 juillet ne suffit pas à établir sa présence.
 
-Sources · [PPM7](https://kiosque.limedia.fr/ark:/79345/dfn5qqnp1dtswcc9/p7)
+Sources · [PPM30](https://kiosque.limedia.fr/ark:/79345/dczs02xh69zv32qd/p7) · [PPM31](https://kiosque.limedia.fr/ark:/79345/d18p8w3t0km5hmcg/p5) · [PPM7](https://kiosque.limedia.fr/ark:/79345/dfn5qqnp1dtswcc9/p7) · [PPM25](https://kiosque.limedia.fr/ark:/79345/dmctq8cg7q8snllb/p5) · [PPM26](https://kiosque.limedia.fr/ark:/79345/d82x22plmvmx3851/p8) · [PPM27](https://kiosque.limedia.fr/ark:/79345/dfn9s5l0rtlrcstp/p6) · [PPM28](https://kiosque.limedia.fr/ark:/79345/drb7t10x6cx2nz2r/p5)
 
 ### Deux places d’apprentis
 
@@ -7839,9 +7839,9 @@ Sources · [PPM10](https://kiosque.limedia.fr/ark:/79345/d42rs9hdchst6z33/p8) ·
 
 ### Au comptoir et sur les toits
 
-En avril 1953, Guillaume Pieper propose un logement aux deux couvreurs qu’il recherche. En septembre 1954, il énumère les spécialités de l’entreprise, couverture, charpente et zinguerie, et cherche un apprenti et un jeune manœuvre. Le 26 janvier 1955, une seule annonce réunit les deux côtés de son activité. Il lui faut une apprentie vendeuse, un apprenti ferblantier et un jeune manœuvre.
+En avril 1953, Guillaume Pieper propose un logement aux deux couvreurs qu’il recherche. En septembre 1954, il énumère les spécialités de l’entreprise, couverture, charpente et zinguerie, et cherche un apprenti et un jeune manœuvre. Le 26 janvier 1955, une seule annonce réunit les deux côtés de son activité. Il lui faut une apprentie vendeuse, un apprenti ferblantier et un jeune manœuvre. Le 25 septembre, son annonce n° 371-755 précise où se présenter, en face de la place du Marché. Il cherche cette fois un apprenti ferblantier-installateur et une apprentie pour le magasin d’articles de ménage.
 
-Sources · [PPM13](https://kiosque.limedia.fr/ark:/79345/dhx4933qr4bchvw2/p10) · [PPM14](https://kiosque.limedia.fr/ark:/79345/dlhqlsb158zmsjk4/p10) · [PPM15](https://kiosque.limedia.fr/ark:/79345/d75nm26vzr374h63/p10)
+Sources · [PPM13](https://kiosque.limedia.fr/ark:/79345/dhx4933qr4bchvw2/p10) · [PPM14](https://kiosque.limedia.fr/ark:/79345/dlhqlsb158zmsjk4/p10) · [PPM15](https://kiosque.limedia.fr/ark:/79345/d75nm26vzr374h63/p10) · [PPM29](https://kiosque.limedia.fr/ark:/79345/d92b37n9b3qbl3s5/p12) · [W07](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07)
 
 ### La cigogne chez Auguste et Madeleine
 
@@ -8226,3 +8226,15 @@ Sources · [NMG3](https://www.filae.com/search?ln=Mank&fn=Jacques&ffn=Jacques&mf
 Entre Laurent, né en juin 1914, et Gauthier, né en avril 1922, il y a près de huit ans. La guerre y est sans doute pour beaucoup. Nicolas Hewener est soldat dans la 6ᵉ compagnie du 165ᵉ régiment allemand. À l’automne 1916, il est porté disparu. Les Britanniques le tiennent prisonnier. Leur liste du 9 décembre donne sa naissance, le 9 avril 1890 à Weiskirchen, et l’adresse de sa femme Maria, « Freimengen, Kolonie D, Str. 9 ». C’est Freyming. Il est d’abord dans la 26ᵉ compagnie de prisonniers, en France. Le 26 août 1918, il est inscrit au camp de Dorchester, dans le sud de l’Angleterre, sous le numéro 28608. La date de son retour reste à trouver.
 
 Sources · [ICR10](https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/15/01/C_G1_D_15_01_0543/C_G1_D_15_01_0543_0587_0.JPG) · [ICR11](https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/05/01/C_G1_D_05_01_0025/C_G1_D_05_01_0025_0007.JPG) · [ICR12](https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/05/01/C_G1_D_05_01_0117/C_G1_D_05_01_0117_0102.JPG) · [ICR13](https://grandeguerre.icrc.org/Content/help/glossary-fr.pdf) · [VLW21](https://files.genealogy.net/verlustlisten/16026.jpg) · [VLW22](https://files.genealogy.net/verlustlisten/16528.jpg) · [HWM2](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ069716_D-medium.jpg) · [HWM11](https://deces.matchid.io/id/9vsLcYHTZ2W0)
+
+### Les artisans au cinéma Kraemer
+
+À Merlebach, du 15 au 24 août 1931, l’exposition où concourt Willy occupe la salle Kraemer. La presse annonce plus de 700 objets, dont le mobilier d’un logement de cinq pièces. À l’ouverture, des artisans vont chercher les invités à la gare. Le chef de cabinet du préfet prend la parole en allemand. Dans la nuit du 17 au 18, des voleurs entrent par une fenêtre du cinéma. Ils ne trouvent pas d’argent dans le tiroir-caisse et emportent des billes et une montre de billard. Les deux journaux reprennent la même brève. Aucun des deux ne mentionne de pièce de l’exposition parmi les objets volés.
+
+Sources · [PPM1](https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4) · [PPM20](https://kiosque.limedia.fr/ark:/79345/dt8r9n54x95d85zc/p4) · [PPM21](https://kiosque.limedia.fr/ark:/79345/d4jj6dcq9xdc5tkd/p6) · [PPM22](https://kiosque.limedia.fr/ark:/79345/d5nmhp5s1kjmr4vb/p4) · [PPM23](https://kiosque.limedia.fr/ark:/79345/dwgcgwp84l3mc7nc/p4) · [PPM24](https://kiosque.limedia.fr/ark:/79345/dbs7zrzd2xw2f0ns/p4)
+
+### Treize minutes entre le premier et le dernier
+
+Le 18 septembre 1936, le journal rapporte les résultats du vol de Sainte-Menehould. Les pigeons ont été lâchés à 8 heures par vent de nord-ouest, à 145 kilomètres de l’arrivée. Le premier est rentré à 10 h 28 et le dernier à 10 h 41. Breyer, de Merlebach, figure en deuxième position. Il manque le prénom et l’heure de son pigeon. L’orthographe Brayer apparaît aussi dans la liste. On ne peut pas attribuer ce prix avec certitude au vainqueur du vol de Bordeaux.
+
+Sources · [BMP21](https://kiosque.limedia.fr/ark:/79345/dxnpf97ds5858gpn/p7) · [BMP1](https://kiosque.limedia.fr/ark:/79345/db9btthqtfdgt4sj/p6)

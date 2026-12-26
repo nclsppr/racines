@@ -1865,7 +1865,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MZ11 | [Geneanet • Philippe Pillet, Marie Marguerite Metzinger et Valentin Feibel, mariés à Saint-Avold le 9 juin 1716](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+margaretha) | 1 |
 | MZ12 | [Geneanet • Philippe Pillet, Margaretha Feibel (Saint-Avold, 1723 − Sarrelouis, 1783) et ses quinze enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=feibel&p=margaretha) | 2 |
 | MZ13 | [Geneanet • Philippe Pillet, Mathias Kreutzer, maître boulanger à Sarrelouis](https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=mathias) | 1 |
-| PPM1 | [Limédia • Metzer freies Journal, 11 septembre 1931, p. 4 · exposition artisanale de Merlebach, médaille de bronze de Guillaume Pieper](https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4) | 1 |
+| PPM1 | [Limédia • Metzer freies Journal, 11 septembre 1931, p. 4 · exposition artisanale de Merlebach, Guillaume Pieper classé bronze, voir aussi le rectificatif du 15 septembre](https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4) | 1 |
 | PPM2 | [Limédia • Metzer freies Journal, 21 avril 1932, p. 7 · offres pour la nouvelle mairie de Merlebach, lot de ferblanterie](https://kiosque.limedia.fr/ark:/79345/d8f7qm2fz88hrx39/p7) | 0 |
 | PPM3 | [Limédia • Metzer freies Journal, 31 décembre 1933, p. 10 · vœux de W. Pieper, ferblantier-installateur de la rue de Forbach](https://kiosque.limedia.fr/ark:/79345/dljgmcqf54bwq0rk/p10) | 1 |
 | PPM4 | [Limédia • Metzer freies Journal, 1ᵉʳ janvier 1935, p. 8 · W. Pieper, ferblantier-installateur à Merlebach](https://kiosque.limedia.fr/ark:/79345/d95d90wkbdgx9420/p8) | 0 |
@@ -5795,6 +5795,25 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | DU6 | [Stadtarchiv Duisburg • Familienkundliche Quellen, fonds 80, Hamborn, rôles fiscaux de 1898–1899, nos 1544 et 1545, vue 88 du guide](https://www.archive.nrw.de/sites/default/files/media/files/familienkundliche_quellen.pdf#page=88) | 1 |
 | DIOW4 | [Archevêché de Fribourg • Anzeigeblatt du 24 avril 1918, n° 11, vue 7, mention du mariage au registre des baptêmes, canon 1103 § 2](https://www.kirchenrecht-ebfr.de/kabl/7975.pdf#page=7) | 1 |
 | DIOW5 | [Vorderes Kinzigtal • Pfarrbüro St. Georg, Berghaupten, demandes orientées vers Gengenbach](https://www.kathvk.de/wir-ueber-uns/kontakt-pfarrbueros/) | 1 |
+| PPM18 | [Metzer freies Journal, 15 septembre 1931, p. 5 • Merlebach, dernière colonne, rectificatif du palmarès, seuls les diplômes sont distribués](https://kiosque.limedia.fr/ark:/79345/dh2nm2nxxq1774t1/p5) | 1 |
+| PPM19 | [Metzer freies Journal, 8 septembre 1931, p. 5 • Assemblée des artisans de Merlebach à l’hôtel Union, commande d’environ 150 diplômes](https://kiosque.limedia.fr/ark:/79345/dbjbkz6jz0qh2cxq/p5) | 1 |
+| PPM20 | [Le Messin, 14 août 1931, p. 4 • Merlebach, plus de 700 objets annoncés à l’exposition artisanale](https://kiosque.limedia.fr/ark:/79345/dt8r9n54x95d85zc/p4) | 0 |
+| PPM21 | [Metzer freies Journal, 15 août 1931, p. 6 • Merlebach, programme de l’exposition artisanale et mobilier de cinq pièces](https://kiosque.limedia.fr/ark:/79345/d4jj6dcq9xdc5tkd/p6) | 0 |
+| PPM22 | [Metzer freies Journal, 19 août 1931, p. 4 • Merlebach, ouverture de l’exposition, accueil à la gare et discours en allemand](https://kiosque.limedia.fr/ark:/79345/d5nmhp5s1kjmr4vb/p4) | 0 |
+| PPM23 | [Le Messin, 20 août 1931, p. 4 • Merlebach, vol au cinéma Kraemer dans la nuit du 17 au 18 août](https://kiosque.limedia.fr/ark:/79345/dwgcgwp84l3mc7nc/p4) | 0 |
+| PPM24 | [Le Lorrain, 20 août 1931, p. 4 • Merlebach, même brève sur le vol au cinéma Kraemer](https://kiosque.limedia.fr/ark:/79345/dbs7zrzd2xw2f0ns/p4) | 0 |
+| PPM25 | [Le Messin, n° 42 du 11 février 1939, vue 5, col. 1 • Union des artisans de Merlebach et Freyming, élection de Guillaume Pieper. Feuillet daté du 10 en haut de page](https://kiosque.limedia.fr/ark:/79345/dmctq8cg7q8snllb/p5) | 1 |
+| PPM26 | [Le Républicain lorrain, 27 juin 1939, p. 8 • Réunion des artisans au restaurant Barbian-Kraemer](https://kiosque.limedia.fr/ark:/79345/d82x22plmvmx3851/p8) | 0 |
+| PPM27 | [Metzer freies Journal, 4 juillet 1939, p. 6, col. 4 • Merlebach, cinq délégués désignés pour Forbach, dont Pieper sans prénom](https://kiosque.limedia.fr/ark:/79345/dfn9s5l0rtlrcstp/p6) | 0 |
+| PPM28 | [Le Républicain lorrain, 6 juillet 1939, p. 5 • La commission parlementaire à la mairie de Forbach](https://kiosque.limedia.fr/ark:/79345/drb7t10x6cx2nz2r/p5) | 0 |
+| PPM29 | [Le Républicain lorrain, 25 septembre 1955, p. 12, col. 3 • Annonce 371-755 des établissements Guill. Pieper face à la place du Marché, deux apprentissages](https://kiosque.limedia.fr/ark:/79345/d92b37n9b3qbl3s5/p12) | 1 |
+| BMP21 | [Metzer freies Journal, 18 septembre 1936, p. 7, col. 4 • Sainte-Menehould, Breyer de Merlebach au deuxième rang, sans prénom](https://kiosque.limedia.fr/ark:/79345/dxnpf97ds5858gpn/p7) | 0 |
+| LMP20 | [Metzer freies Journal, 11 mai 1939, p. 6, col. 4 et 5 • Report à Merlebach, répétition en uniforme à Freyming avant la fête des mères](https://kiosque.limedia.fr/ark:/79345/dqz7ptcnbn37ht0f/p6) | 1 |
+| LMP21 | [Le Républicain lorrain, 11 mai 1939, p. 7, col. 4 • Petites nouvelles, les horaires de l’harmonie et de la fête à Freyming](https://kiosque.limedia.fr/ark:/79345/db4nq5j9phbhlm1j/p7) | 1 |
+| ECO1 | [Fonds familial • W13, les deux noms et la parenté sur la légende de la classe de Sainte-Barbe](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w13) | 1 |
+| ECO2 | [Fonds familial • W10, la communion solennelle de Merlebach, panneau du 9 juin 1941](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w10) | 1 |
+| PPM30 | [Le Républicain lorrain, 12 janvier 1937, p. 7, col. 3 • Les métiers des membres du comité de l’Union des artisans](https://kiosque.limedia.fr/ark:/79345/dczs02xh69zv32qd/p7) | 0 |
+| PPM31 | [Le Messin, 17 février 1938, p. 5, col. 1 • Comité de l’Union des artisans de Merlebach et Freyming, Ripp et Dolisy](https://kiosque.limedia.fr/ark:/79345/d18p8w3t0km5hmcg/p5) | 0 |
 
 ## Pistes annexes
 

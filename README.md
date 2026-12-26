@@ -2,6 +2,14 @@
 
 Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
+## À lire en famille
+
+[La médaille de papier de Willy Pieper](https://racines.pieper.fr/#heritage) · Une chronique illustrée en six chapitres pour Nico, Émilie, Eli et Maga. Les boutons sous la devanture agrandissent le tirage d’origine. Chaque chapitre renvoie à ses pièces. « Imprimer le récit » prépare une version A4.
+
+Le [palmarès de 1931](https://racines.pieper.fr/#apprentiferblantier) et son rectificatif du 15 septembre expliquent ce que recevaient les lauréats. À lire aussi, [le cinéma Kraemer](https://racines.pieper.fr/#cinemakraemer), [les artisans de Merlebach](https://racines.pieper.fr/#assesseur), [le magasin face au marché](https://racines.pieper.fr/#toitsmerlebach), [les treize minutes du concours de pigeons](https://racines.pieper.fr/#treizeminutes) et [la fête de Rose Walter](https://racines.pieper.fr/#medaillerose).
+
+Le calendrier interactif compte les couples de l’ascendance dont le mariage est daté au jour près entre 1700 et 1999. Il utilise les identifiants des deux parents indiqués sur la fiche de l’enfant. Deux unions le même jour comptent séparément. Deux fiches donnant le même couple et la même date ne comptent qu’une fois. Les dates contradictoires sont exclues. Les liens proposés sont inclus au départ et peuvent être écartés. Ces fréquences portent sur les données recueillies et ne mesurent pas les habitudes de toute la région.
+
 ## Les familles
 
 [Les découvertes du 26 décembre 2026](archives/Registres-2026-12-26.md) · [Les quatre prénoms de Marie Gertrude Meyer](archives/Eschwiller-2026.md) · [Les enfants Späth à Haigerach](archives/Haigerach-2026.md) · [Les deux mariages d’Elisabeth Santer](archives/Umhausen-2026.md)
@@ -157,7 +165,7 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 5789 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 5808 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3640 personnes, dont 1392 fiches dans l’ascendance et 2248 proches, réparties sur 1396 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)

@@ -1,0 +1,229 @@
+'use strict';
+// A feature in the album. Keep evidence close to the passage it supports.
+const heritageTitle='La médaille de papier de Willy Pieper';
+const heritageDays=['lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche'];
+const heritagePhoto=(n,alt)=>`<button data-photo="${n}" aria-label="Agrandir · ${e(alt)}">${img(gallery[n][0],alt,'loading="lazy"')}</button>`;
+const heritageLink=(key,label)=>`<a href="${e(S[key].url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+const heritageProof=(title,keys)=>`<details class="h-proof"><summary>${title}</summary>${keys.split(' ').map(ref).join('')}</details>`;
+const heritagePassage=(key,label)=>{
+ const [book,i]=passagesDirects[key];
+ return `<button class="h-link" data-dossier="${book}" data-section="${i}">${label}</button>`;
+};
+
+// A child's wedding field describes their parents. Sosa slots can repeat.
+// Reject imprecise dates, invalid calendar days and inconsistent duplicates.
+function heritageWeddings(records){
+ const pairs=new Map();
+ for(const {father,mother,wedding} of Object.values(records)){
+  const match=/^(1er|[1-9]\d?) (\p{L}+) ((?:17|18|19)\d\d)(?: à .+)?$/u.exec(wedding);
+  if(!match||!records[father]||!records[mother]||father===mother)continue;
+  const day=parseInt(match[1],10),month=months.indexOf(match[2]),year=+match[3];
+  const date=new Date(Date.UTC(year,month,day));
+  if(month<0||date.getUTCDate()!==day)continue;
+  const key=father+'-'+mother;
+  if(!pairs.has(key))pairs.set(key,{father,mother,wedding,date,year,month,weekday:(date.getUTCDay()+6)%7});
+  else if(pairs.get(key)?.date.getTime()!==date.getTime())pairs.set(key,null);
+ }
+ return [...pairs.values()].filter(Boolean).sort((a,b)=>a.date-b.date);
+}
+function heritageSeries(unions,period,unit){
+ const rows=unions.filter(r=>!period||Math.floor(r.year/100)===period);
+ const bars=(unit==='month'?months:heritageDays).map((label,i)=>({label,items:rows.filter(r=>r[unit]===i)}));
+ return {rows,bars};
+}
+function heritageChart(unions,period=17,unit='weekday',pistes=true){
+ const {rows,bars}=heritageSeries(unions,period,unit);
+ const highest=Math.max(0,...bars.map(b=>b.items.length));
+ const first=bars.filter(b=>b.items.length===highest).map(b=>b.label);
+ const peak=first.length===1?(unit==='month'?'en ':'le ')+first[0]:first.join(' et ');
+ const noun=highest===1?'mariage':'mariages';
+ const scale=unit==='month'?'Mois':'Jour';
+ const choices=(key,values,selected)=>values.map(([k,label])=>`<button data-${key}="${k}" aria-pressed="${k===selected}">${label}</button>`).join('');
+ return `<div class="h-callout"><strong>${highest}<small> sur ${rows.length}</small></strong><span>${rows.length===0?'Aucune date':first.length===1?noun+' '+peak:noun+' par '+(unit==='month'?'mois':'jour')+' · '+peak}</span></div>
+ <div class="h-controls">
+ <div role="group" aria-label="Période">${choices('period',[[17,'1700–1799'],[18,'1800–1899'],[19,'1900–1999'],[0,'Ensemble']],period)}</div>
+ <div role="group" aria-label="Regrouper les dates">${choices('unit',[['weekday','Jour'],['month','Mois']],unit)}</div></div>
+ <button class="h-scope" data-scope-weddings aria-pressed="${pistes}"><span aria-hidden="true">${pistes?'✓':''}</span>Inclure les branches à confirmer</button>
+ <div class="h-chart-caption" role="status">${scale} du mariage · ${period?period+'00–'+period+'99':'1700–1999'} · ${rows.length} couples${pistes?'':' · Sans les branches à confirmer'}</div>
+ <div class="h-bars">${bars.map(({label,items},i)=>`<button data-bar="${i}" aria-expanded="false" aria-controls="h-unions" ${items.length?'':'disabled'} style="--pct:${100*items.length/(rows.length||1)}%">
+ <span>${label}</span><span class="h-track"><span></span></span><b>${items.length}</b><span>${(100*items.length/(rows.length||1)).toLocaleString('fr-FR',{maximumFractionDigits:1})} %</span></button>`).join('')}</div>
+ <div id="h-unions" hidden></div>
+ <div class="h-chart-note">Choisissez une ligne pour retrouver les couples et leurs dates.</div>`;
+}
+const heritageViews=[
+ ['Ensemble',1,50,50,'Willy et sa sœur Maria devant la boutique de Merlebach. La famille a conservé le tirage sans en préciser l’année.'],
+ ['L’affiche',7.4,36.3,64.4,'Du 20 août au 3 septembre, c’est la Grande Quinzaine Commerciale. On cherche toujours le millésime.'],
+ ['La vitrine',3.7,59,48,'Derrière les épaules de Willy, les louches sont suspendues par le manche. À gauche, des rangées de cafetières.'],
+ ['Le linteau',5,37,25,'1904, au-dessus de la porte. Willy est né dix ans plus tard. Cette date ne peut donc pas être celle de la photo.']
+];
+function heritagePage(){
+ const unions=heritageWeddings(P);
+ const counts=period=>heritageSeries(unions,period,'weekday').bars.map(b=>b.items.length);
+ const old=counts(17),middle=counts(18),all=counts(0);
+ const total=a=>a.reduce((x,y)=>x+y,0);
+ const badge=(i,text)=>`<div class="h-label"><span>0${i}</span>${text}</div>`;
+ return `<article class="heritage" aria-labelledby="h-title">
+ <section class="h-front">
+ <div class="h-mast"><span>Merlebach · Moselle</span><span>Chronique de la famille Pieper</span></div>
+ <div class="h-spread">
+ <div class="h-deck">
+ <div class="h-dedication">Pour Nico, Émilie, Eli et Maga</div>
+ <h1 id="h-title">La médaille<br> <em>de papier</em><br> de Willy Pieper</h1>
+ <p>Si l’un de vous retrouve un jour le bronze de votre grand-père, ce sera sans doute entre deux feuilles d’un classeur.</p>
+ <div class="h-tools"><button data-act="print">Imprimer le récit</button><button data-heritage-copy>Copier le lien</button><span role="status" id="h-status"></span></div>
+ </div>
+ <figure class="h-shop">
+ <div class="h-frame">${img('W07-01','Sous deux stores, Willy pose les mains sur les hanches devant la vaisselle exposée sur le trottoir.','fetchpriority="high"')}</div>
+ <div role="group" aria-label="Observer la devanture" class="h-loupe">${heritageViews.map(([name],i)=>`<button data-loupe="${i}" aria-pressed="${!i}">${name}</button>`).join('')}<button data-photo="11" aria-label="Ouvrir le tirage dans l’album">${ic('search')}</button></div>
+ <figcaption aria-live="polite">${heritageViews[0][4]}</figcaption><figcaption class="h-on-paper">${heritageViews[0][4]}</figcaption>
+ </figure>
+ </div>
+ <div class="h-intro"><p>Regardez tout en bas de la photo, à droite. Une marmite est couchée sur le flanc. Un peu plus haut, un homme en blouse claire pose les mains sur les hanches. C’est Willy. Sa sœur Maria est là aussi. Derrière eux, il reste si peu de place aux murs que les louches pendent en grappes.</p>
+ <p>On connaît cette devanture de deux côtés. Nico se souvient du terrain familial, rue Saint-Exupéry. En le traversant, on arrivait au magasin. Pour un client qui venait de l’autre rue, Willy avait donné un point de repère dans ${heritageLink('PPM29','une petite annonce de 1955')}. Il cherchait un apprenti pour la ferblanterie et une apprentie au magasin, rue de Forbach, «&nbsp;en face place du Marché&nbsp;».</p></div>
+ </section>
+
+ <section class="h-leaf">
+ ${badge(1,'Merlebach · Août 1931')}
+ <h2>Deux Guillaume et un billard</h2>
+ <p>À dix-sept ans, Willy apparaît dans le journal sous le prénom de Guillaume. Pour trouver son nom, il faut passer les électriciens et s’arrêter juste avant le forgeron. À la ligne des apprentis ferblantiers, il y a trois garçons. Louis Vervin, de Freyming, obtient l’or. Les deux autres viennent de Merlebach, s’appellent tous les deux Guillaume et remportent tous les deux le bronze. L’un s’appelle Seidel. L’autre, Pieper.</p>
+ <p>Qu’avait-il fabriqué&nbsp;? Une boîte, une gouttière, un arrosoir&nbsp;? Le palmarès ne le dit pas. On en sait curieusement plus sur ce qui a disparu de la salle.</p>
+ <p>Pour l’exposition, chez Kraemer, les journaux annoncent plus de sept cents objets. On pourra même y voir le mobilier d’un logement entier de cinq pièces. Dans la nuit du 17 au 18 août, des cambrioleurs brisent une fenêtre du cinéma Kraemer. Ils forcent le tiroir-caisse, n’y trouvent pas d’argent et repartent avec les billes et la montre du billard. ${heritagePassage('cinemakraemer','La brève du 20 août')} ne signale la disparition d’aucun des travaux exposés.</p>
+ <p>Le ${heritageLink('PPM1','11 septembre')}, le <i>Metzer freies Journal</i> publie enfin les résultats. Sa dernière phrase promet aussi un diplôme aux lauréats. Et puis, quatre jours plus tard, tout en haut de la dernière colonne, arrive cette petite phrase.</p>
+ <blockquote lang="de">«&nbsp;… doch Medaillen kommen keine zur Verteilung.&nbsp;»<span lang="fr">«&nbsp;… mais aucune médaille ne sera distribuée.&nbsp;»</span><cite>${heritageLink('PPM18','Metzer freies Journal · 15 septembre 1931, page 5')}</cite></blockquote>
+ <p>Sur chaque diplôme, on inscrira le nom du métal. À l’hôtel Union, les artisans ont déjà décidé d’en commander environ cent cinquante. Pour vérifier les comptes de l’exposition, ils ont choisi un pâtissier et un photographe.</p>
+ <p>Huit ans plus tard, le garçon de la liste siège à son tour au comité. ${heritageLink('PPM25','Le Messin')} donne son prénom en toutes lettres. En juillet, un Pieper figure parmi cinq délégués désignés pour rencontrer une commission parlementaire. Ripp le peintre et Dolisy l’électricien, les deux dirigeants de février, précèdent son nom. ${heritagePassage('assesseur','C’est très probablement Willy.')} On ignore s’il a fait le voyage à Forbach.</p>
+ ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
+ </section>
+
+ <section class="h-leaf">
+ ${badge(2,'Sainte-Barbe · Les années d’école')}
+ <h2>Le jour où Yvette est devenue la tante de sa camarade de classe</h2>
+ <figure class="h-diptych"><div>${heritagePhoto(7,'La classe de Sainte-Barbe')}${heritagePhoto(10,'Yvette et Willy en tenue de mariage')}</div>
+ <figcaption>À gauche, l’école Sainte-Barbe. À droite, le portrait du couple conservé avec le tableau de famille. Le mariage a eu lieu le 27 août 1952, la date de la pose reste inconnue.</figcaption></figure>
+ <p>Au premier rang de la classe de Sainte-Barbe, les filles sont assises par terre. Derrière elles, les rangs montent jusqu’aux carreaux de la fenêtre. La légende familiale donne deux noms, sans flèche pour identifier les visages. Micheline Pieper et Yvette Breyer. Quarante-huit jours séparent leurs naissances, en 1928.</p>
+ <p>Le <button class="h-link" data-photo="8">9 juin 1941</button>, les deux filles se retrouvent en blanc, à treize ans, sur la photo de communion de Merlebach. Cette fois, la date est écrite en gros, sur un panneau posé aux pieds du premier rang.</p>
+ <p>Onze ans après, un mercredi d’août, Yvette épouse Willy. Or le père de Micheline, Auguste, est le grand frère de Willy. À vingt-quatre ans, Yvette devient donc la tante de sa camarade de classe. Quelqu’un dans la famille a tenu à le préciser, entre parenthèses, sous les deux noms de la photo de classe.</p>
+ <p>Albert, le petit frère de Micheline, apprend le métier chez son oncle. En 1949, Willy cherche justement deux apprentis. Albert a seize ans. L’annonce, elle, ne donne aucun nom.</p>
+ <p>Des années plus tard, on retrouve le nom d’Yvette rue de Forbach, cette fois au registre des entreprises de couverture. Et quand Nico parle de la personne qui dirigeait la maison après la mort de Willy, c’est de leur fille Marie-Jeanne qu’il se souvient.</p>
+ ${heritageProof('Les deux écolières, le mariage et le magasin','ECO1 ECO2 BR2 PP4 D W02 BR3 B W07 MAG PPM8 PPM9 PP8 PPM29 ENT1 MAG3')}
+ </section>
+
+ <section class="h-leaf">
+ ${badge(3,'Merlebach et Freyming · 1936–1939')}
+ <h2>Deux pigeons et une cigogne</h2>
+ <p>Pour passer de la famille de Gérard à celle de Chantal, on peut rester à la même page du même journal. Page six, quatrième colonne. Il suffit de changer de numéro.</p>
+ <div class="h-news">
+ <div><h3>${heritageLink('BMP1','7 août 1936')}</h3><p>Le dimanche précédent, deux pigeons de Merlebach ont pris les deux premières places d’un concours depuis Bordeaux. Le journal donne la distance, 750 kilomètres, et le nom du propriétaire, «&nbsp;Breyer Guill.&nbsp;»</p></div>
+ <div><h3>${heritageLink('LMP1','2 septembre 1936')}</h3><p>Un autre oiseau arrive à Merlebach. C’est la cigogne. Elle laisse une petite fille chez les Flauder, une autre chez les Thiry. Chez Émile Leydinger et Rose Walter, elle dépose un garçon.</p></div>
+ </div>
+ <p>Le dimanche du concours, c’était le 2 août. Le garçon est né le 30. Quatre dimanches tout juste entre les deux arrivées. L’éleveur porte le même nom que le père présumé d’Yvette. Il manque encore de quoi assurer qu’il s’agit du même Guillaume.</p>
+ <p>Pour le garçon, il suffit d’attendre le ${heritageLink('LMP2','numéro du 6 septembre')}. Dans les dix-huit naissances du mois d’août, cherchez le troisième nom en partant de la fin, juste avant les deux petites filles. Vous y êtes.</p>
+ <div class="h-name">Lucien Armand Leydinger</div>
+ <p>Sa mère Rose, elle aussi, a son bronze. En août 1938, le <i>Journal officiel</i> lui compte six enfants. Pour retrouver la fête, il faut bien lire les deux colonnes voisines du 11 mai suivant. À Merlebach, la fête des mères est reportée. À Freyming, l’harmonie demande à ses musiciens de venir en uniforme à 9&nbsp;h&nbsp;30 pour répéter à l’école des garçons.</p>
+ <p>Le dimanche 14 mai 1939, rendez-vous à onze heures, salle Gabrys. Les écolières participent à la fête. Le ${heritageLink('LMP10','compte rendu')} nomme quatorze mères. Une reçoit l’argent. Parmi les treize noms du bronze, le huitième est celui de Mme Leydinger-Walter.</p>
+ <figure class="h-medals">
+  <div aria-hidden="true"><span>1</span>${Array.from({length:13},(_,i)=>`<span>${i+1}</span>`).join('')}</div>
+  <figcaption>Une médaille d’argent et treize de bronze, dans l’ordre du journal. ${heritagePassage('medaillerose','Retrouver Rose à Freyming')}</figcaption>
+ </figure>
+ ${heritageProof('Les concours, les dix-huit naissances et la fête de Rose','BMP1 BMP3 BR4 BR5 LMP1 LMP2 LY3 L9 JO3 LMP8 LMP20 LMP21 LMP9 LMP10')}
+ </section>
+
+ <section class="h-leaf h-mine">
+ ${badge(4,'Puits Reumaux · 10 et 11 avril 1962')}
+ <h2>Ce qu’on entend dans un tuyau</h2>
+ <figure class="h-landscape">${img('mine','Deux silhouettes devant le chevalement de la mine dans la lumière du matin','loading="lazy"')}<figcaption>Évocation illustrée du bassin minier. Les silhouettes sont imaginaires.</figcaption></figure>
+ <p>Le garçon de la page six est devenu mineur, comme son père. Le mardi 10 avril, vers midi, Lucien et son camarade René Pfeiffer entendent la roche craquer. Ils se réfugient au fond de la galerie. Derrière eux, elle s’effondre.</p>
+ <ol class="h-clock">
+ <li><b>14 h</b><span>Deux hommes manquent à l’appel. Vers deux heures de l’après-midi, les mineurs qui les cherchent entendent des coups contre les conduites d’air. De l’autre côté, Lucien et René leur répondent.</span></li>
+ <li><b>3 h</b><span>En pleine nuit, les sauveteurs leur font passer du lait par la conduite d’eau. Les deux hommes voient arriver un liquide blanc. Faute de savoir ce que c’est, ils n’y touchent pas.</span></li>
+ <li><b>13 h 55</b><span>Mercredi, retour au jour après près de vingt-six heures. Sur une photographie du journal, Lucien retrouve son frère. Lui aussi est mineur.</span></li>
+ </ol>
+ <p>Le quotidien lui donne vingt-six ans. Mais la cigogne de la page six permet de refaire le calcul. Son anniversaire tombe en août. Ce mercredi-là, votre grand-père a encore vingt-cinq ans.</p>
+ <p>C’est Nico qui a reconnu son grand-père dans ${heritageLink('R1','ce récit du Républicain Lorrain')}. Pour retrouver les deux hommes à la sortie du puits, on peut aussi <button class="h-link" data-act="story">ouvrir le dossier du sauvetage</button>.</p>
+ ${heritageProof('Le récit du sauvetage et la date de naissance','R1 R2 R4 LY3 LMP2 L9 LMP5')}
+ </section>
+
+ <section class="h-leaf">
+ ${badge(5,'Les jours de noce · 1700–1999')}
+ <h2>Et vous, vous diriez quel jour&nbsp;?</h2>
+ <p>Willy et Yvette se marient le mercredi 27 août 1952. Rose et Émile, les parents de Lucien, un mercredi d’août eux aussi, en 1928. Dans l’arbre de la famille, un autre jour revient beaucoup plus souvent.</p>
+ <figure class="h-calendar"><div class="h-data">${heritageChart(unions)}</div>
+ <figcaption>Une date complète par couple de l’arbre d’ascendance, en calendrier grégorien. Les ${unions.length} couples comprennent des filiations hypothétiques.<span class="h-digital"> Décochez la case pour écarter les couples dont au moins une fiche porte un avertissement de filiation ou de chronologie.</span></figcaption></figure>
+ <p>De 1700 à 1799, on compte ${old[1]} mardis et seulement ${old[5]} samedis sur ${total(old)} mariages datés, toutes branches comprises. Au siècle suivant, on compte encore ${middle[1]} mardis sur ${total(middle)} dates. Et les vendredis&nbsp;?</p>
+ <p>On en compte ${all[4]} parmi les ${unions.length} couples des trois siècles. Deux appartiennent à une mère et à sa fille. À Merlebach, le vendredi 18 octobre 1872, Marie Dor épouse Pierre Muller. Leur fille Marguerite se marie avec Auguste Pieper à Sarreguemines le vendredi 8 février 1901, d’après le tableau de famille. Ce sont les parents de Willy.</p>
+ <p>Il y a même deux noces le mardi 12 février 1737. À Volmunster, le registre donne Nicolas Persem et Odile Klein. À Béning, des arbres de famille proposent cette même date pour Nicolas Muller et Anne Élisabeth Mohr. Si la seconde date se confirme, les deux Nicolas auront un autre point commun. Chacun a une fille prénommée Anne Élisabeth.</p>
+ ${heritageProof('Les jours de noce et les deux Nicolas','MD2 MD3 D BR3 B LY1 LY2 VH6 BG9 BG10 BG11 BG12')}
+ </section>
+
+ <section class="h-leaf h-last">
+ ${badge(6,'Freyming-Merlebach · 21 juillet 1979')}
+ <h2>Les quatre noms dans le livret</h2>
+ <p>Gérard et Chantal, eux, ont choisi le samedi. À 16&nbsp;h&nbsp;15, toutes ces histoires tiennent dans les deux pages ouvertes d’un livret de famille.</p>
+ <div class="h-register"><div><b>Les parents de Gérard</b>Frédéric Guillaume Nicolas Pieper<br>Marguerite Yvette Breyer</div><div><b>Les parents de Chantal</b>Lucien Armand Leydinger<br>Liliane Marguerite Crouvoisier</div></div>
+ <p>Relisez les prénoms. Marguerite, c’est le premier d’Yvette et le deuxième de Liliane. Guillaume se cache au milieu de ceux de Willy. Son troisième prénom, Nicolas, est devenu le premier de l’aîné de votre fratrie.</p>
+ <p>Ce deuxième prénom de Liliane nous a évité de raconter trop vite une histoire. Sur la ${heritagePassage('convoi','liste du train n° 55')}, en novembre 1940, il y a une petite Liliane Crouvoisier, cinq ans. Son nom de famille tient en deux guillemets, sous ceux des voyageurs qui la précèdent. À Metz, on retrouve une enfant du même âge qui porte ce nom. Seulement, elle s’appelle Liliane Marie Adrienne. Rien ne permet encore de dire que votre grand-mère était dans ce train.</p>
+ <p>Et Chantal&nbsp;? Son quatrième prénom est Rose. La mère de Lucien, celle qu’on est allé chercher au huitième rang de la liste de bronze, est là aussi, dans le prénom de sa petite-fille.</p>
+ <p>Il reste une place à prendre dans l’album. Celle d’une feuille de papier, peut-être rangée sous un nom que personne ne pense à chercher. Si vous ouvrez un vieux carton et que vous tombez sur un diplôme d’apprenti ferblantier, regardez la date, puis le prénom.</p>
+ <p class="h-finish">Merlebach, 1931.<br>Cherchez Guillaume. C’est Willy.</p>
+ ${heritageProof('Le livret de famille et les prénoms','LV1 J1 L9 FAMR1 CF29 CF69 CPR6 BR3 PP1 PPM1 PPM18')}
+ <div class="h-end"><button data-dossier="livret" data-section="0">Le mariage de Gérard et Chantal ${ic('arrow')}</button><button data-nav="0">Retrouver l’arbre ${ic('tree')}</button><button data-act="print">Imprimer le récit</button></div>
+ <div class="h-imprint">Racines · Photographies du fonds familial Pieper · <a href="https://racines.pieper.fr/#heritage">racines.pieper.fr/#heritage</a></div>
+ </section></article>`;
+}
+
+function heritageAction(button){
+ const d=button.dataset;
+ if('heritageCopy' in d){
+  const url=siteUrl+'#heritage',status=$('#h-status');
+  const manual=()=>{status.innerHTML=`<a href="${e(url)}">${e(url)}</a>`};
+  if(navigator.clipboard?.writeText)navigator.clipboard.writeText(url).then(()=>{status.textContent='Lien copié.'},manual);
+  else manual();
+  return true;
+ }
+ if('loupe' in d){
+  const [,scale,x,y,text]=heritageViews[+d.loupe];
+  const photo=$('.h-frame img');
+  if(+d.loupe)photo.src=images['W07-01'];
+  // Coordinates are percentages in the original print, including its margins.
+  photo.style.transform=`translate(50%,50%) scale(${scale}) translate(-${x}%,-${y}%)`;
+  $('.h-shop [aria-live]').textContent=text;
+  $$('[data-loupe]').forEach(b=>b.setAttribute('aria-pressed',b===button));
+  return true;
+ }
+ const chart=button.closest('.h-data');
+ if(!chart)return false;
+ const period=Number(d.period??chart.querySelector('[data-period][aria-pressed=true]').dataset.period);
+ const unit=d.unit??chart.querySelector('[data-unit][aria-pressed=true]').dataset.unit;
+ const checked=chart.querySelector('[data-scope-weddings]').getAttribute('aria-pressed')==='true';
+ const include='scopeWeddings' in d?!checked:checked;
+ const unions=heritageWeddings(P).filter(r=>include||(!uncertain(P[r.father])&&!uncertain(P[r.mother])));
+ if('period' in d||'unit' in d||'scopeWeddings' in d){
+  chart.innerHTML=heritageChart(unions,period,unit,include);
+  chart.querySelector('scopeWeddings' in d?'[data-scope-weddings]':'period' in d?'[data-period][aria-pressed=true]':'[data-unit][aria-pressed=true]').focus({preventScroll:true});
+  return true;
+ }
+ if('bar' in d){
+  const show=button.getAttribute('aria-expanded')!=='true';
+  $$('[data-bar]').forEach(b=>b.setAttribute('aria-expanded',show&&button===b));
+  const result=$('#h-unions');
+  result.hidden=!show;
+  if(show){
+   const {items,label}=heritageSeries(unions,period,unit).bars[+d.bar];
+   const spouse=id=>`<button class="h-link" data-source="${id}">${e(nameOf(P[id]))}</button>`;
+   result.innerHTML=`<button class="h-clear" aria-label="Fermer la liste" data-clear-bar="${d.bar}">${ic('x')}</button>
+    <h3 tabindex="-1">${label} · ${items.length} ${items.length===1?'couple':'couples'}</h3>
+    <ol>${items.map(({father,mother,wedding})=>`<li><span>${e(wedding)}</span>${spouse(father)} et ${spouse(mother)}</li>`).join('')}</ol>`;
+   result.querySelector('h3').focus({preventScroll:true});
+   result.scrollIntoView({block:'nearest'});
+  }
+  return true;
+ }
+ if('clearBar' in d){
+  const selected=chart.querySelector(`[data-bar="${d.clearBar}"]`);
+  selected.setAttribute('aria-expanded',false);
+  $('#h-unions').hidden=true;
+  selected.focus();
+  return true;
+ }
+ return false;
+}

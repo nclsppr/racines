@@ -152,7 +152,9 @@
 2 DATE 11 SEP 1931
 2 PLAC Merlebach
 2 SOUR @SPPM1@
-2 NOTE Publication du palmarès de l’exposition artisanale. Médaille de bronze parmi les apprentis ferblantiers.
+2 SOUR @SPPM18@
+2 SOUR @SPPM19@
+2 NOTE Bronze parmi les apprentis ferblantiers. Le rectificatif du 15 septembre précise que seuls les diplômes indiquant le métal sont distribués.
 1 OCCU Ferblantier-installateur
 2 DATE 1933
 2 PLAC Merlebach
@@ -165,10 +167,17 @@
 2 PLAC Merlebach
 2 SOUR @SPPM5@
 2 NOTE Annonce de réouverture de la ferblanterie après le service militaire.
+1 EVEN
+2 DATE FEB 1939
+2 PLAC Merlebach
+2 SOUR @SPPM7@
+2 SOUR @SPPM25@
+2 NOTE Élection de Guillaume Pieper comme assesseur de l’Union des artisans de Merlebach et Freyming annoncée dans la presse.
 1 OCCU Plombier et commerçant
 2 SOUR @SP10@
 2 SOUR @SENT2@
 2 SOUR @SENT7@
+2 SOUR @SPPM29@
 2 NOTE Métier indiqué par André Thomas. Sirene enregistre une entreprise de couverture et plomberie au nom de Guillaume Pieper.
 1 FAMC @F4@
 1 FAMS @F2@
@@ -176,8 +185,14 @@
 2 CONC e n° 301). Une légende le situe devant son magasin avec sa sœur Maria et précise que son neveu Albert a fait son apprentissage chez lui. André Thomas le dit plombier et commerçant. Une entreprise de couverture et plomberie au nom d
 2 CONC e Guillaume Pieper figure de 1959 à 1988 rue de Forbach. Celle d’Yvette est enregistrée à la même adresse. Nicolas situe le magasin au bout du terrain familial traversant du 10 rue Saint-Exupéry à Merlebach. Au mariage de son fil
 2 CONC s Gérard en 1979, le livret porte « Frédéric, Guillaume, Nicolas ». En octobre 2024, une messe est annoncée à la Nativité pour les noces d’or de sa fille Marie-Claire et de Charles Mager. À dix-sept ans, Willy remporte le bron
-2 CONC ze parmi les apprentis ferblantiers à l’exposition artisanale de Merlebach. Il annonce la réouverture de son atelier en avril 1937, à son retour du service militaire. En juillet 1949, il cherche deux apprentis à son tour.
+2 CONC ze parmi les apprentis ferblantiers à l’exposition artisanale de Merlebach. Le rectificatif du 15 septembre 1931 précise que les lauréats reçoivent uniquement un diplôme portant la mention du métal. Il annonce la réouverture d
+2 CONC e son atelier en avril 1937, à son retour du service militaire. En février 1939, Le Messin le cite parmi les assesseurs élus de l’Union des artisans. En juillet 1949, il cherche deux apprentis à son tour. Une annonce de septembre 1
+2 CONC 955 situe le magasin en face de la place du Marché.
 1 SOUR @SPPM1@
+1 SOUR @SPPM18@
+1 SOUR @SPPM19@
+1 SOUR @SPPM25@
+1 SOUR @SPPM29@
 1 SOUR @SPPM3@
 1 SOUR @SPPM5@
 1 SOUR @SPPM6@
@@ -327,6 +342,8 @@
 1 SOUR @SBR19@
 1 SOUR @SPP12@
 1 SOUR @SPP8@
+1 SOUR @SECO1@
+1 SOUR @SECO2@
 0 @I6@ INDI
 1 NAME Lucien Armand /LEYDINGER/
 2 GIVN Lucien Armand
@@ -901,9 +918,11 @@
 2 TYPE Remise de la médaille de bronze
 2 DATE 14 MAY 1939
 2 PLAC Freyming
-2 NOTE Salle Gabrys, 36 rue Principale. La date découle de l’annonce du vendredi 12 et du compte rendu du 16 mai.
+2 NOTE Salle Gabrys, 36 rue Principale. Les annonces des 11 et 12 mai et le compte rendu du 16 situent la cérémonie à Freyming. Mme Leydinger-Walter est la huitième des treize mères citées pour le bronze.
 2 SOUR @SLMP9@
 2 SOUR @SLMP10@
+2 SOUR @SLMP20@
+2 SOUR @SLMP21@
 1 ASSO @I969006@
 2 RELA Grand-père paternel possible
 2 SOUR @SWUS2@
@@ -1015,6 +1034,8 @@
 1 SOUR @SLY16@
 1 SOUR @SDIOW4@
 1 SOUR @SDIOW5@
+1 SOUR @SLMP20@
+1 SOUR @SLMP21@
 0 @I14@ INDI
 1 NAME Joseph Jean-Baptiste /CROUVOISIER/
 2 GIVN Joseph Jean-Baptiste
@@ -95324,7 +95345,7 @@
 1 TITL Geneanet • Philippe Pillet, Mathias Kreutzer, maître boulanger à Sarrelouis
 1 NOTE https://gw.geneanet.org/pilou1964?lang=fr&n=kreutzer&p=mathias
 0 @SPPM1@ SOUR
-1 TITL Limédia • Metzer freies Journal, 11 septembre 1931, p. 4 · exposition artisanale de Merlebach, médaille de bronze de Guillaume Pieper
+1 TITL Limédia • Metzer freies Journal, 11 septembre 1931, p. 4 · exposition artisanale de Merlebach, Guillaume Pieper classé bronze, voir aussi le rectificatif du 15 septembre
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4
 0 @SPPM2@ SOUR
 1 TITL Limédia • Metzer freies Journal, 21 avril 1932, p. 7 · offres pour la nouvelle mairie de Merlebach, lot de ferblanterie
@@ -107194,4 +107215,61 @@
 0 @SDIOW5@ SOUR
 1 TITL Vorderes Kinzigtal • Pfarrbüro St. Georg, Berghaupten, demandes orientées vers Gengenbach
 1 NOTE https://www.kathvk.de/wir-ueber-uns/kontakt-pfarrbueros/
+0 @SPPM18@ SOUR
+1 TITL Metzer freies Journal, 15 septembre 1931, p. 5 • Merlebach, dernière colonne, rectificatif du palmarès, seuls les diplômes sont distribués
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dh2nm2nxxq1774t1/p5
+0 @SPPM19@ SOUR
+1 TITL Metzer freies Journal, 8 septembre 1931, p. 5 • Assemblée des artisans de Merlebach à l’hôtel Union, commande d’environ 150 diplômes
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dbjbkz6jz0qh2cxq/p5
+0 @SPPM20@ SOUR
+1 TITL Le Messin, 14 août 1931, p. 4 • Merlebach, plus de 700 objets annoncés à l’exposition artisanale
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dt8r9n54x95d85zc/p4
+0 @SPPM21@ SOUR
+1 TITL Metzer freies Journal, 15 août 1931, p. 6 • Merlebach, programme de l’exposition artisanale et mobilier de cinq pièces
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d4jj6dcq9xdc5tkd/p6
+0 @SPPM22@ SOUR
+1 TITL Metzer freies Journal, 19 août 1931, p. 4 • Merlebach, ouverture de l’exposition, accueil à la gare et discours en allemand
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d5nmhp5s1kjmr4vb/p4
+0 @SPPM23@ SOUR
+1 TITL Le Messin, 20 août 1931, p. 4 • Merlebach, vol au cinéma Kraemer dans la nuit du 17 au 18 août
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dwgcgwp84l3mc7nc/p4
+0 @SPPM24@ SOUR
+1 TITL Le Lorrain, 20 août 1931, p. 4 • Merlebach, même brève sur le vol au cinéma Kraemer
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dbs7zrzd2xw2f0ns/p4
+0 @SPPM25@ SOUR
+1 TITL Le Messin, n° 42 du 11 février 1939, vue 5, col. 1 • Union des artisans de Merlebach et Freyming, élection de Guillaume Pieper. Feuillet daté du 10 en haut de page
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dmctq8cg7q8snllb/p5
+0 @SPPM26@ SOUR
+1 TITL Le Républicain lorrain, 27 juin 1939, p. 8 • Réunion des artisans au restaurant Barbian-Kraemer
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d82x22plmvmx3851/p8
+0 @SPPM27@ SOUR
+1 TITL Metzer freies Journal, 4 juillet 1939, p. 6, col. 4 • Merlebach, cinq délégués désignés pour Forbach, dont Pieper sans prénom
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dfn9s5l0rtlrcstp/p6
+0 @SPPM28@ SOUR
+1 TITL Le Républicain lorrain, 6 juillet 1939, p. 5 • La commission parlementaire à la mairie de Forbach
+1 NOTE https://kiosque.limedia.fr/ark:/79345/drb7t10x6cx2nz2r/p5
+0 @SPPM29@ SOUR
+1 TITL Le Républicain lorrain, 25 septembre 1955, p. 12, col. 3 • Annonce 371-755 des établissements Guill. Pieper face à la place du Marché, deux apprentissages
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d92b37n9b3qbl3s5/p12
+0 @SBMP21@ SOUR
+1 TITL Metzer freies Journal, 18 septembre 1936, p. 7, col. 4 • Sainte-Menehould, Breyer de Merlebach au deuxième rang, sans prénom
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dxnpf97ds5858gpn/p7
+0 @SLMP20@ SOUR
+1 TITL Metzer freies Journal, 11 mai 1939, p. 6, col. 4 et 5 • Report à Merlebach, répétition en uniforme à Freyming avant la fête des mères
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dqz7ptcnbn37ht0f/p6
+0 @SLMP21@ SOUR
+1 TITL Le Républicain lorrain, 11 mai 1939, p. 7, col. 4 • Petites nouvelles, les horaires de l’harmonie et de la fête à Freyming
+1 NOTE https://kiosque.limedia.fr/ark:/79345/db4nq5j9phbhlm1j/p7
+0 @SECO1@ SOUR
+1 TITL Fonds familial • W13, les deux noms et la parenté sur la légende de la classe de Sainte-Barbe
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w13
+0 @SECO2@ SOUR
+1 TITL Fonds familial • W10, la communion solennelle de Merlebach, panneau du 9 juin 1941
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w10
+0 @SPPM30@ SOUR
+1 TITL Le Républicain lorrain, 12 janvier 1937, p. 7, col. 3 • Les métiers des membres du comité de l’Union des artisans
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dczs02xh69zv32qd/p7
+0 @SPPM31@ SOUR
+1 TITL Le Messin, 17 février 1938, p. 5, col. 1 • Comité de l’Union des artisans de Merlebach et Freyming, Ripp et Dolisy
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d18p8w3t0km5hmcg/p5
 0 TRLR
