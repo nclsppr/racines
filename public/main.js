@@ -143,12 +143,36 @@ function pick(id,sosa){
  if(box.top<0||box.top>bottom*.45||stacked()&&box.bottom>bottom+40)$('#workspace').scrollIntoView({block:'start',behavior:was||routing||matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
 }
 function sources(n){let p=P[n];modal(e(nameOf(p)),`<p>${e(p.note||'Les références ci-dessous indiquent l’origine de cette fiche.')}</p>${tag(p)?'<p class="alert">'+tag(p)+'</p>':''}<h3 class="mt">Références</h3>${p.sources.map(ref).join('')}<button class="pill mt" data-show="${n}">Voir le chemin jusqu’à la fratrie</button>`)}
+// A border family changes spelling with the clerk. Names also match by ear, and first names by their French or German twin.
+const twins=new Map('jean johann johannes joannes joes hans|pierre peter petrus|nicolas nikolaus nicolaus klaus|jacques jacob jakob|joseph josef|josephine josefine josephina|georges georg|guillaume wilhelm willy|francois franz franciscus|francoise franziska|charles karl carl|louis ludwig|henri henry heinrich|frederic friedrich|etienne stephan|andre andreas|antoine anton|michel michael|matthieu mathieu mathias matthias|laurent lorenz|chretien christian|conrad konrad|adam adamus|paul paulus|catherine katharina catharina|marguerite margaretha margarethe margareta margarete|elisabeth elisabetha elise|marie maria|anne anna|barbe barbara|madeleine magdalena|suzanne susanna|jeanne johanna|therese theresia|gertrude gertrud|eve eva|helene helena|agathe agatha'.split('|').flatMap((g,i)=>g.split(' ').map(w=>[fold(w),i])));
+const byEar=s=>[[/sch/g,'s'],[/ch/g,'x'],[/ck|q|c(?![eiy])/g,'k'],[/c/g,'s'],[/ph/g,'f'],[/t?h(?![aeiouy])/g,m=>m[0]==='t'?'t':''],[/th/g,'t'],[/dt|d$/g,'t'],[/tz|ts|z/g,'s'],[/w/g,'v'],[/y/g,'i'],[/ou/g,'u'],[/(.)\1+/g,'$1'],[/([ao])[eu]/g,'$1'],[/[ae]i/g,'e'],[/ie/g,'i'],[/ue/g,'u']].reduce((r,[a,b])=>r.replace(a,b),s);
+const heard=new WeakMap();
+function nameWords(p){
+ if(!heard.has(p)){const name=fold([p.given,p.surname,p.marriedName,p.birthName].filter(Boolean).join(' '));heard.set(p,{name,words:name.split(/\s+/).map(w=>[w,byEar(w)])})}
+ return heard.get(p);
+}
+// Three points for the name as typed, two for a close spelling, one for any other mention. No points, no result.
+function matchScore(p,terms,text){
+ const {name,words}=nameWords(p);let sum=0;
+ for(const t of terms){
+  const ear=t.length>3&&/^[a-z]+$/.test(t)&&byEar(t),twin=twins.get(t);
+  const s=name.includes(t)?3:ear&&ear.length>2&&words.some(([w,k])=>k.startsWith(ear))||twin!==undefined&&words.some(([w])=>twins.get(w)===twin)?2:text.includes(t)?1:0;
+  if(!s)return 0;
+  sum+=s;
+ }
+ return sum;
+}
+const byScore=(list,score)=>list.map(p=>[p,score(p)]).filter(([,s])=>s).sort((a,b)=>b[1]-a[1]);
 function search(){modal('Rechercher',`<label class="find">${ic('search')}<input type="search" id="q" autocomplete="off" placeholder="Nom, lieu, métier, année ou n° Sosa"></label><div id="results"></div>`);$('#q').focus();$('#q').oninput=results;results()}
 function results(){
- let q=fold($('#q').value.trim()),a=q.split(/\s+/),byNumber=personBySosa.get(q),all=q?people.filter(p=>a.every(t=>fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,p.id===1?FOUR+' ingénieur informatique manager':''].join(' ')).includes(t))||p.id===byNumber).sort((a,b)=>Number(b.id===byNumber)-Number(a.id===byNumber)||Number(fold(short(b))===q)-Number(fold(short(a))===q)||Number(fold(nameOf(b)).includes(q))-Number(fold(nameOf(a)).includes(q))):[1,2,3,4,5,6,7].map(i=>P[i]);
+ const q=fold($('#q').value.trim()),a=q.split(/\s+/),byNumber=personBySosa.get(q);
+ const all=q?byScore(people,p=>p.id===byNumber?99:matchScore(p,a,fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,p.id===1?FOUR+' ingénieur informatique manager':''].join(' '))))
+  .sort(([x,s],[y,t])=>t-s||Number(fold(short(y))===q)-Number(fold(short(x))===q)||Number(fold(nameOf(y)).includes(q))-Number(fold(nameOf(x)).includes(q))):[1,2,3,4,5,6,7].map(i=>[P[i],0]);
  const persons=q?relativeMatches(a):[];
  const passages=q?dossierResults(a):[];
- let proches=family.map((f,i)=>[f,i]).filter(([f])=>q&&a.every(t=>fold(f.flat(Infinity).join(' ')).includes(t)));
- $('#results').innerHTML=`<div class="hint mt">${q?all.length+' fiches · '+persons.length+' proches · '+proches.length+' foyers · '+passages.length+' passages':'La fratrie, les parents et les grands-parents'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${[f[0]+(f[1]?' et '+f[1]:''),f[3].map(x=>x[0]).join(', ')].filter(Boolean).join(' · ')}</button>`).join('')}${all.map(p=>member(p,'Sosa '+sosaNumbers(p.id),p.id===byNumber?+q:undefined)).join('')}${persons.map(p=>relativeMember(p.id)).join('')}${passages.join('')}${q&&!persons.length&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essaie un nom plus court ou une autre orthographe.</p>':''}`
+ const proches=family.map((f,i)=>[f,i]).filter(([f])=>q&&a.every(t=>fold(f.flat(Infinity).join(' ')).includes(t)));
+ // Whoever bears the name comes before those whose notes mention it, ancestors first when it is a tie.
+ const rows=[...all.map(([p,s])=>[s,()=>member(p,'Sosa '+sosaNumbers(p.id),p.id===byNumber?+q:undefined)]),...persons.map(([p,s])=>[s,()=>relativeMember(p.id)])].sort((x,y)=>y[0]-x[0]);
+ $('#results').innerHTML=`<div class="hint mt">${q?[[all,'fiche'],[persons,'proche'],[proches,'foyer'],[passages,'passage']].map(([l,w])=>l.length+' '+w+(l.length>1?'s':'')).join(' · '):'La fratrie, les parents et les grands-parents'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${[f[0]+(f[1]?' et '+f[1]:''),f[3].map(x=>x[0]).join(', ')].filter(Boolean).join(' · ')}</button>`).join('')}${rows.map(([,row])=>row()).join('')}${passages.join('')}${q&&!persons.length&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essaie un nom plus court ou une autre orthographe.</p>':''}`;
 }
 

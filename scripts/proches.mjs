@@ -294,7 +294,7 @@ assert(!relatives[965072].marriedName);
 assert.equal(relatives[965073].born,'août 1929');
 assert(kinship.get(965073).get(930012).possible);
 assert(kinship.get(965072).get(965068).possible);
-assert(relativeMatches(['marguerite','julie','kupper']).some(p=>p.id===965072));
+assert(relativeMatches(['marguerite','julie','kupper']).some(([p])=>p.id===965072));
 assert.equal(kinship.get(965010).get(167).role,'Union');
 for (const parent of [940004,960281])assert(kinship.get(965012).get(parent).possible);
 assert.equal(kinship.get(965020).get(334).role,'Fratrie');
@@ -344,7 +344,7 @@ for(const id of [930001,960259,960260,960261]){
 assert.equal(relatives[960260].marriedName,'BROS');
 assert.equal(relatives[960261].marriedName,'BON');
 for(const [id,first,alias] of [[960260,'christiane','bros'],[960261,'murielle','bon']]){
- for(const name of [alias,'leydinger'])assert(relativeMatches([first,name]).some(p=>p.id===id));
+ for(const name of [alias,'leydinger'])assert(relativeMatches([first,name]).some(([p])=>p.id===id));
 }
 for(const [a,b,kids] of [[960260,960262,[960263,960264,960265]],[960261,960266,[960267]],[960259,960268,[960269,960270]]]){
  assert.equal(kinship.get(a).get(b).role,'Union');
@@ -359,7 +359,7 @@ for(const [a,b,kids] of [[960260,960262,[960263,960264,960265]],[960261,960266,[
 }
 assert.equal(nameOf(relatives[960268]),'Carine Reif');
 assert.equal(relatives[960268].marriedName,'LEYDINGER');
-for(const nom of ['reif','leydinger'])assert(relativeMatches(['carine',nom]).some(p=>p.id===960268));
+for(const nom of ['reif','leydinger'])assert(relativeMatches(['carine',nom]).some(([p])=>p.id===960268));
 assert(relatives[960268].sources.includes('FAM5'));
 assert.equal(nameOf(relatives[960263]),'Céline Popiela-Bros');
 assert.equal(relatives[960263].surname,'BROS');
@@ -370,8 +370,8 @@ for(const id of [960271,960272]){
  assert.equal([...kinship.get(id).values()].filter(e=>e.role==='Parents').length,1);
 }
 assert.equal(kinship.get(960271).get(960272).role,'Fratrie');
-assert(relativeMatches(['celine','popiela','bros']).some(p=>p.id===960263));
-for(const nom of ['bros','popiela'])assert(relativeMatches(['celine',nom]).some(p=>p.id===960263));
+assert(relativeMatches(['celine','popiela','bros']).some(([p])=>p.id===960263));
+for(const nom of ['bros','popiela'])assert(relativeMatches(['celine',nom]).some(([p])=>p.id===960263));
 for(const id of [930010,930011,930012]){
  assert(!disputed.has(id));
  for(const parent of [22,23])assert(!kinship.get(id).get(parent).possible);
@@ -460,8 +460,8 @@ assert(wusslerBirths().includes('Acte n° 204'));
 assert(berghaupten.includes('Maria Anna Zopf'));
 assert(dossiers.parentsrose.sections[passagesDirects.mariaannazopf[1]][2].includes('AWZ4'));
 assert(dossiers.parentsrose.sections[passagesDirects.rosewalter[1]][2].includes('L9'));
-for(const name of ['schwarz','rauschenberger'])assert(relativeMatches(['mathilde',name]).some(p=>p.id===960284));
-for(const name of ['breyer','martine'])assert(relativeMatches(['francoise',name]).some(p=>p.id===960283));
+for(const name of ['schwarz','rauschenberger'])assert(relativeMatches(['mathilde',name]).some(([p])=>p.id===960284));
+for(const name of ['breyer','martine'])assert(relativeMatches(['francoise',name]).some(([p])=>p.id===960283));
 assert.equal(relatives[960241].bp,'Vaudreching');
 assert.equal(relatives[940005].dp,'Boulay-Moselle');
 assert.equal(relatives[940003].dp,'Freyming-Merlebach');
@@ -469,7 +469,7 @@ for(const [a,b] of [[960241,960280],[940004,960281],[940005,960282],[940005,9602
 for(const child of [960284,960285])assert(kinship.get(child).get(940003).possible);
 assert(kinship.get(940003).get(960286).possible);
 assert.equal(relatives[960242].died,'20 mars 1929');
-assert(relativeMatches(['marianne','wucher']).some(p=>p.id===960287));
+assert(relativeMatches(['marianne','wucher']).some(([p])=>p.id===960287));
 assert.equal(kinship.get(960291).get(960289).role,'Union');
 for(const [a,b] of [[960287,940005],[960287,960282],[960294,960290],[960290,960281],[960288,960281],[960289,960288]])assert(kinship.get(a).get(b).possible);
 const pagesPresse=Object.values(passagesDirects).filter(([d])=>d==='journaux');
@@ -522,8 +522,8 @@ assert(!disputed.has(960043) && !disputed.has(960044));
 for(const n of [960040,960041,960042,960043,960044,960049,960050,960051,960052,960053,960054,960055]){
  assert(familyTrail.get(n).localDoubt);
 }
-assert(relativeMatches(['pister','conseiller']).some(p=>p.id===930022));
-assert(relativeMatches(['alain','pister'],true).some(p=>p.id===930004));
+assert(relativeMatches(['pister','conseiller']).some(([p])=>p.id===930022));
+assert(relativeMatches(['alain','pister'],true).some(([p])=>p.id===930004));
 assert(dossiers.fratries.sections[passagesDirects.alain[1]][0].includes('Alain'));
 assert(dossiers.originesleydinger.sections[passagesDirects.sacksteder[1]][0].includes('sœurs'));
 assert.equal(kinship.get(49).get(950008).possible,false);
@@ -554,7 +554,11 @@ assert(kinWarning(familyTrail.get(950021)).includes('Émile'));
 assert(familyTrail.get(950021).possible);
 assert.equal(kinship.get(950019).get(950021).role,'Enfants');
 assert(!kinship.get(950018).has(950017));
-assert(relativeMatches(['trevisse']).some(p=>p.id===950021));
+// Une orthographe voisine ou un prénom traduit doit mener à la même personne, et le nom passe avant une simple mention.
+for(const q of [['trunzler','nikolaus'],['truntzler','nicolas'],['trunzler','1892']])assert(relativeMatches(q).some(([p])=>p.id===965420),q.join(' '));
+assert(relativeMatches(['pierre','mang']).some(([p])=>p.id===965309));
+assert.match(relativeMatches(['nikolaus','truntzler'])[0][0].given,/Nikolaus/);
+assert(relativeMatches(['trevisse']).some(([p])=>p.id===950021));
 assert.equal(P[49].birth,'16 MAR 1854');
 assert.equal(P[199].father,398);
 assert.equal(P[97].birth,'18 MAR 1820');

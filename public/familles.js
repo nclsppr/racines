@@ -570,11 +570,11 @@ const relativeDates=p=>!p.born&&p.baptism?['baptême en '+yr(p.baptism),dates(p)
 const around=p=>'Autour '+ofName(circle(p));
 const kinList=Object.values(relatives).sort((a,b)=>
  (a.surname||a.given).localeCompare(b.surname||b.given,'fr')||a.given.localeCompare(b.given,'fr')||a.id-b.id);
+// Pairs of a relative and a score, best names first.
 function relativeMatches(terms,withKin=false){
- return kinList.filter(p=>{
+ return byScore(kinList,p=>{
   const names=withKin?[...kinship.get(p.id).keys()].map(n=>nameOf(kinName(n))):[];
-  const text=fold([nameOf(p),p.surname,p.marriedName,p.birthName,p.bp,p.born,p.dp,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,...names].join(' '));
-  return terms.every(t=>text.includes(t));
+  return matchScore(p,terms,fold([nameOf(p),p.surname,p.marriedName,p.birthName,p.bp,p.born,p.dp,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,...names].join(' ')));
  });
 }
 function relativeMember(id,detail,withYears=true){
@@ -731,7 +731,7 @@ function relativePage(id){
 function relativeResults(query=''){
  const list=relativeMatches(fold(query.trim()).split(/\s+/),true);
  return `<p class="hint mt" role="status">${list.length} ${list.length===1?'proche':'proches'}${!list.length?' · Essaie un prénom ou un nom plus court.':''}</p>
- <div class="kin-list">${list.map(p=>relativeMember(p.id)).join('')}</div>`;
+ <div class="kin-list">${list.map(([p])=>relativeMember(p.id)).join('')}</div>`;
 }
 function relativesIndex(){
  return `<div class="kin-tools"><div><h2>Les proches</h2><p class="sm">Retrouve les frères, sœurs, conjoints et enfants qui prolongent les branches de l’arbre. Une fiche permet de passer d’une génération à l’autre.</p></div>
