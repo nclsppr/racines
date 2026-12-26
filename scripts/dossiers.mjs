@@ -25,6 +25,8 @@ const renvois = read('branches.js').split('\n').map(l=>l.trim())
 assert.equal(new Set(renvois).size,renvois.length,'Renvoi en double dans les dossiers');
 for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',franziska1844:'AWZ33',
     enfantsanton:'GWB6',georgmineur:'GWB8',deuxgeorgwalter:'GWB13',deuxgeorg:'SFK156',magdalenabayer:'GSU1',suhm1805:'GSU14',eausuhm:'GSU5',filleulswussler:'SWN5',merlenbach:'KCP6',noelerich:'EXN5',salairesmine:'EXN8',retraitesjean:'EXN15',deuxpierrekupper:'KUX30',sixhector:'KUX80',leonpfeiffer:'KUX55',cuvelette1939:'KUX79',sectionalbrecht:'KUX85',contratwalter:'BLB16',georg1951:'BLB1',anna1952:'BLB3',theresia1869:'BLB27',karolinabiedermann:'GWB15',magdalenawussler:'AWZ37',
+    christinaboschert:'SWN20',nocesarmbruster:'SWN17',magdalena1845:'SWN15',actearmbruster:'SWN27',mairesuhm:'GSU22',ecoleohlsbach:'GSU24',contratssuhm:'GSU29',permis1866:'GCH2',
+    registredomicile:'RXE3',mohr1930:'MND1',neudorf1883:'MND4',dossier23834:'MND2',
     reconnaissancemohr:'MMX1',photosleinenbach:'MMX20',ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
   const [key,i]=passagesDirects[alias];
   assert(dossiers[key].sections[i][2].includes(ref),alias);
