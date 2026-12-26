@@ -172,7 +172,7 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 6655 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 6665 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 4007 personnes, dont 1406 fiches dans l’ascendance et 2601 proches, réparties sur 1512 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)

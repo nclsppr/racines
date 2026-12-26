@@ -1051,7 +1051,7 @@ for i,f,given,sex,birth,death,town,ref in collateral:
     if i==930010:
         text_line(1,'NOTE','Un Paul Kupper dirige la section de Merlebach de l’Œuvre des vieux militaires et reçoit une médaille en novembre 1938. L’adresse de 1934 concorde avec celle de Guillaume Breyer en 1937, mais les articles ne donnent pas sa filiation.')
         text_line(1,'NOTE','Le journal donne le métier de mécanicien et le titre de chevalier de l’association à ce Paul Kupper dès 1933.')
-        cite(['YKM3','YKM4','YKM5','YKM11','YKM12','KUX1','KUX2','KUX18','KUX21','KUX22','KUX23'])
+        cite(['YKM3','YKM4','YKM5','RFB1','YKM11','YKM12','KUX1','KUX2','KUX18','KUX21','KUX22','KUX23'])
     if i==930013:cite(['YKM9','YKM10','YKM31','YKM32','YKM33'])
     if i==930014:
         occupation('Pâtre et journalier',[ref])

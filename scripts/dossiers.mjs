@@ -42,6 +42,9 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes(images.lichtenthal));
     for(const k of ['MZ35','MZ36','MZ38','MZ39'])assert(article.includes(S[k].url));
     assert(article.includes(S.ICR15.url)&&article.includes(S.ICR3.url));
+    const notices=avisForbach();
+    assert(notices.includes('8,8 m'));
+    for(const ref of ['WRF1','BMP8','RFB11','RFB12'])assert(notices.includes(e(S[ref].url)));
     const flandre=flandre1918();
     const feuillets=Array.from(flandre.matchAll(/>P (5389[789]|5390[01]) · (\\d+) noms/g));
     assert.equal(feuillets.map(m=>m[1]).join(','),'53897,53898,53899,53900,53901');
@@ -69,6 +72,8 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
 const {people,sources,letters}=data;
 // Distinguish the record, a later identification and the repository guide.
 for(const [alias,keys] of Object.entries({
+  deuxmaisons:['BMP8','WRF1','RFB1','RFB11','RFB12','YFF1','BR26','BR3','PPM6'],
+  colsonbour:['RFB2','RFB3','RFB4','RFB5','RFB6'],sagesfemmes:['RFB7','RFB8','LMP1','LMP2'],
   evaneuhausen:['FK146','FK147','FK145','FK122','FK121','FK123','FK124'],
   serafinelehmann:['VWL8','VWS2','VWS3'],asfreyming:['MFR35','ASF1','ASF2','ASF3','LMP8'],
   deuxfamilles1930:['HWM5','HWB1','HWB2'],

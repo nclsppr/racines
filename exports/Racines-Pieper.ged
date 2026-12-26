@@ -1585,8 +1585,9 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Anna Katharina naît à dix heures du matin. La déclaration, à quinze heures ce même jour, établit le 6 août et permet de corriger la date du 16 relevée dans l’arbre. Au mariage avec Nicolas Kupper, le 12 avril 1894, ses parent
 2 CONC s sont déjà morts. Dans le registre de Merlebach, le décès n° 54 du 17 juillet 1937 est inscrit sous le prénom Anne. Le faire-part indique le nom de son époux Nicolas Kupper et l’âge de 64 ans. La chronique évoque sa venue d
-2 CONC e Siewiller et sa réputation pour l’art de soigner. Les obsèques ont lieu le lundi 19 juillet à Merlebach. Les extraits d’état civil publiés le 12 août donnent 64 ans, comme le faire-part. Son anniversaire tombait vingt jours a
-2 CONC près sa mort. Anne Catherine a treize ans quand le recensement de Siewiller la situe chez son père en décembre 1885. Son frère Léon est devenu sous-officier du service de santé pendant la Grande Guerre.
+2 CONC e Siewiller et sa réputation pour l’art de soigner. Pour le convoi du lundi 19 juillet à 9 h 30, la famille se réunit au 12, rue de Forbach à Merlebach. Le mercredi, le journal rapporte que les habitants sont venus nombreux. Les ex
+2 CONC traits d’état civil publiés le 12 août donnent 64 ans, comme le faire-part. Son anniversaire tombait vingt jours après sa mort. Anne Catherine a treize ans quand le recensement de Siewiller la situe chez son père en décembre 1885
+2 CONC . Son frère Léon est devenu sous-officier du service de santé pendant la Grande Guerre.
 1 SOUR @SEP46@
 1 SOUR @SKUX55@
 1 SOUR @SKUX56@
@@ -30339,6 +30340,7 @@
 1 SOUR @SYKM3@
 1 SOUR @SYKM4@
 1 SOUR @SYKM5@
+1 SOUR @SRFB1@
 1 SOUR @SYKM11@
 1 SOUR @SYKM12@
 1 SOUR @SKUX1@
@@ -55030,6 +55032,7 @@
 2 SOUR @SYKM3@
 2 SOUR @SYKM4@
 2 SOUR @SYKM5@
+2 SOUR @SRFB1@
 2 SOUR @SBMP18@
 2 SOUR @SBMP15@
 2 SOUR @SBMP20@
@@ -55053,6 +55056,7 @@
 2 SOUR @SYKM3@
 2 SOUR @SYKM4@
 2 SOUR @SYKM5@
+2 SOUR @SRFB1@
 2 SOUR @SBMP18@
 2 SOUR @SBMP15@
 2 SOUR @SBMP20@
@@ -55074,6 +55078,7 @@
 2 SOUR @SYKM3@
 2 SOUR @SYKM4@
 2 SOUR @SYKM5@
+2 SOUR @SRFB1@
 2 SOUR @SBMP18@
 2 SOUR @SBMP15@
 2 SOUR @SBMP20@
@@ -55104,6 +55109,7 @@
 1 SOUR @SYKM3@
 1 SOUR @SYKM4@
 1 SOUR @SYKM5@
+1 SOUR @SRFB1@
 1 SOUR @SBMP18@
 1 SOUR @SBMP15@
 1 SOUR @SBMP20@
@@ -104714,7 +104720,7 @@
 1 TITL Limédia • Metzer freies Journal, 20 janvier 1938, p. 6 · assemblée et distinctions de l’Œuvre des vieux militaires
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dwf2g8dd7p8ncp89/p6
 0 @SBMP8@ SOUR
-1 TITL Limédia • Le Républicain lorrain, 18 juillet 1937, p. 3 · faire-part d’Anne Kupper née Pfeiffer
+1 TITL Limédia • Le Républicain lorrain, 18 juillet 1937, p. 3 · faire-part d’Anne Kupper née Pfeiffer · col. 4, avis C 194-1053, maison mortuaire au 12, rue de Forbach
 1 NOTE https://kiosque.limedia.fr/ark:/79345/d3gc70h68q77sdpd/p3
 0 @SBMP9@ SOUR
 1 TITL Limédia • Le Républicain lorrain, 18 juillet 1937, p. 9 · les six enfants d’Anne Pfeiffer et les obsèques à Merlebach
@@ -118181,7 +118187,7 @@
 1 TITL Archives archidiocésaines de Ljubljana • Saint-Nicolas, 01212, vue 147, p. 301, dernière entrée, Anna Maria, fille de Jean-Baptiste Melling, 16 septembre 1769
 1 NOTE https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01212/?pg=147
 0 @SWRF1@ SOUR
-1 TITL Limédia • Le Républicain lorrain, 10 janvier 1951, p. 2, avis mortuaire de la veuve Marguerite Pieper, famille Pieper-Muller, Merlebach
+1 TITL Limédia • Le Républicain lorrain, 10 janvier 1951, p. 2, avis mortuaire de la veuve Marguerite Pieper, famille Pieper-Muller, Merlebach · avis 338-21, maison mortuaire au 11, rue de Forbach
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dw965jq9dv361v80/p2
 0 @SWRF2@ SOUR
 1 TITL Limédia • Le Républicain lorrain, 7 décembre 1951, p. 8, annonce Radiola, Jean Meneghetti au 11, rue de Forbach à Merlebach
@@ -119305,4 +119311,34 @@
 0 @SMZ45@ SOUR
 1 TITL Stadtlexikon Karlsruhe • Joseph Melling, son départ pour Strasbourg et l’ouverture de son académie de dessin
 1 NOTE https://stadtlexikon2.karlsruhe.de/index.php/De%3ALexikon%3Abio-0452
+0 @SRFB1@ SOUR
+1 TITL Le Messin, 24 mars 1934, p. 4, bas de la col. 6 • Deux réunions à l’hôtel Métropole, Œuvre des vieux militaires, adhésions chez Jean Kupper au 12, rue de Forbach et Paul Kupper au 39, rue Longue
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dprqvs1bz5z5dj2k/p4
+0 @SRFB2@ SOUR
+1 TITL Metzer freies Journal, 6 juin 1935, vue 12 • Cafés de l’Homme de Fer, cadeaux et liste des dépôts, Colson-Bour au n° 3 à Merlebach, en haut à droite
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d3slq2g0pjw2w0g0/p12
+0 @SRFB3@ SOUR
+1 TITL Metzer freies Journal, 1ᵉʳ et 2 janvier 1936, vue 12, dernière colonne • Vœux des commerçants, Émile Colson-Bour, Louis Jenft et Jean Muller
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d2w9299h65ltcbwr/p12
+0 @SRFB4@ SOUR
+1 TITL Le Lorrain, 20 décembre 1936, vue 12, avant-dernière colonne • Florence Schmelzer née Cerf, commerçante au 10, rue de Forbach
+1 NOTE https://kiosque.limedia.fr/ark:/79345/djqz0dg554pfzxf1/p12
+0 @SRFB5@ SOUR
+1 TITL Metzer freies Journal, 21 mars 1937, vue 6, col. 2 • Œufs, lapins et chocolat chez Mme Schmelzer au n° 10
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d245qr0r9nthnk2f/p6
+0 @SRFB6@ SOUR
+1 TITL Geneanet • Carte postale n° 6513050, rue de Forbach, enseigne Colson-Bour. Collection de norbert5030, datation proposée incertaine, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/cartes-postales/view/6513050
+0 @SRFB7@ SOUR
+1 TITL Metzer freies Journal, n° 187 du 14 août 1934, vue 6, bas de la col. 2 • Merlebach, Cécile Haag née Egloff, 26 ans d’exercice selon le portrait
+1 NOTE https://kiosque.limedia.fr/ark:/79345/db8knrtn14n37tgf/p6
+0 @SRFB8@ SOUR
+1 TITL Metzer freies Journal, n° 205 du 5 septembre 1934, vue 6, haut de la col. 2 • Jubilé des sages-femmes à Merlebach, 25 ans selon le compte rendu
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d2j6qmwr2pf988n6/p6
+0 @SRFB11@ SOUR
+1 TITL Base Adresse Nationale via la Géoplateforme de l’IGN • 11, rue de Forbach, Freyming-Merlebach. Point 57240_0640_00011 consulté le 26 décembre 2026, coordonnées en Lambert-93
+1 NOTE https://data.geopf.fr/geocodage/search?q=11+rue+de+Forbach&citycode=57240&limit=1
+0 @SRFB12@ SOUR
+1 TITL Base Adresse Nationale via la Géoplateforme de l’IGN • 12, rue de Forbach, Freyming-Merlebach. Point 57240_0640_00012 consulté le 26 décembre 2026, coordonnées en Lambert-93
+1 NOTE https://data.geopf.fr/geocodage/search?q=12+rue+de+Forbach&citycode=57240&limit=1
 0 TRLR

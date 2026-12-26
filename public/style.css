@@ -439,6 +439,14 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 }
 .kinzig-parents .local-child::before{border-left-style:solid}
 .kinzig-parents figcaption:last-child{margin-top:10px;font-size:14px}
+.forbach-notice{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center;text-align:left;border-top:1px solid var(--line);margin-top:12px;padding:12px 4px 0}
+.forbach-notice b{font:600 36px/1.35 var(--big);text-align:center;border:1px solid var(--link);border-radius:4px;color:var(--link);background:var(--field)}
+.forbach-notice a{margin-top:4px}
+.forbach-today{border-top:1px solid var(--line);margin-top:12px;padding:9px 5px 0}
+.forbach-today strong{font:600 23px/1 var(--big);white-space:nowrap}
+.forbach-today span{display:block;color:var(--muted);font-size:14px;margin-top:8px}
+.forbach-today span a{display:inline-block;padding:6px 3px}
+@media(max-width:440px){.forbach-notice{grid-template-columns:38px 1fr;gap:9px;padding-inline:0}.forbach-notice b{font-size:28px}}
 .local-tree figcaption strong{font:600 23px/1.1 var(--big)}
 .local-tree figcaption span{display:block;color:var(--muted);padding-top:5px}
 .local-branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-top:16px}

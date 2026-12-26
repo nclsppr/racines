@@ -126,9 +126,10 @@ function heritagePage(){
  <p>Le <button class="h-link" data-photo="8">9 juin 1941</button>, les deux filles se retrouvent en blanc, à treize ans, sur la photo de communion de Merlebach. Cette fois, la date est écrite en gros, sur un panneau posé aux pieds du premier rang.</p>
  <p>Onze ans après, un mercredi d’août, Yvette épouse Willy. Or le père de Micheline, Auguste, est le grand frère de Willy. À vingt-quatre ans, Yvette devient donc la tante de sa camarade de classe. Quelqu’un dans la famille a tenu à le préciser, entre parenthèses, sous les deux noms de la photo de classe.</p>
  <p>Albert, le petit frère de Micheline, apprend le métier chez son oncle. En 1949, Willy cherche justement deux apprentis. Albert a seize ans. L’annonce, elle, ne donne aucun nom.</p>
- <p class="h-digital">En janvier 1951, le journal donne rendez-vous au 11, rue de Forbach à Merlebach pour dire adieu à ${heritagePassage('maisonmarguerite','Marguerite, la mère de Willy')}. En juillet, Willy y cherche des couvreurs. En décembre, on peut y acheter un poste de radio à crédit. Deux ans plus tard, dans une réclame pour ${heritagePassage('radiola','un tourne-disques en forme de valise')}, on reconnaît le nom du mari de Jeanne, la petite sœur de Willy. Il reste à vérifier que c’est bien lui.</p>
+ <p class="h-digital">Bien avant le mariage de Willy et d’Yvette, on retrouve déjà les deux familles ${heritagePassage('deuxmaisons','dans la même rue')}. En juillet 1937, pour les obsèques d’Anne Pfeiffer, la grand-mère présumée d’Yvette, rendez-vous au 12, rue de Forbach. En janvier 1951, pour ${heritagePassage('maisonmarguerite','Marguerite, la mère de Willy')}, rendez-vous au 11. Aujourd’hui, les deux numéros se font presque face.</p>
+ <p class="h-digital">En juillet 1951, Willy cherche des couvreurs au 11. En décembre, on peut y acheter un poste de radio à crédit. Deux ans plus tard, dans une réclame pour ${heritagePassage('radiola','un tourne-disques en forme de valise')}, on reconnaît le nom du mari de Jeanne, la petite sœur de Willy. Il reste à vérifier que c’est bien lui.</p>
  <p>Des années plus tard, on retrouve le nom d’Yvette rue de Forbach, cette fois au registre des entreprises de couverture. Dans les souvenirs de la famille, c’est leur fille Marie-Jeanne qui dirige la maison après la mort de Willy.</p>
- ${heritageProof('Les deux écolières, le mariage et le magasin','ECO1 ECO2 BR2 PP4 D W02 BR3 B W07 MAG PPM8 PPM9 PP8 PPM29 ENT1 MAG3 WRF1 MD3 PPM11 WRF2 WRF3')}
+ ${heritageProof('Les deux écolières, le mariage et le magasin','ECO1 ECO2 BR2 PP4 D W02 BR3 B W07 MAG PPM8 PPM9 PP8 PPM29 ENT1 MAG3 BMP8 BR12 YFF1 BR26 WRF1 MD3 PPM11 WRF2 WRF3')}
  </section>
 
  <section class="h-leaf" id="chapitre-2">
@@ -139,7 +140,8 @@ function heritagePage(){
  <div><h3>${heritageLink('LMP1','2 septembre 1936')}</h3><p>Un autre oiseau arrive à Merlebach. C’est la cigogne. Elle laisse une petite fille chez les Flauder, une autre chez les Thiry. Chez Émile Leydinger et Rose Walter, elle dépose un garçon.</p></div>
  </div>
  <p>Le dimanche du concours, c’était le 2 août. Le garçon est né le 30. Quatre dimanches tout juste entre les deux arrivées. L’éleveur porte le même nom que le père présumé d’Yvette. Il manque encore de quoi assurer qu’il s’agit du même Guillaume.</p>
- <p>Pour le garçon, il suffit d’attendre le ${heritageLink('LMP2','numéro du 6 septembre')}. Dans les dix-huit naissances du mois d’août, cherchez le troisième nom en partant de la fin, juste avant les deux petites filles. Vous y êtes.</p>
+ <p class="h-digital">Deux ans plus tôt, à Merlebach, on pouvait voir cette cigogne ${heritagePassage('sagesfemmes','grandeur nature à l’Hôtel Moderne')}. Un petit garçon dans le bec, elle accueillait les invités venus fêter trois sages-femmes. L’une d’elles, Cécile Haag, habitait justement ${heritagePassage('colsonbour','rue de Forbach')}.</p>
+ <p>Pour le garçon annoncé chez les Leydinger, il suffit d’attendre le ${heritageLink('LMP2','numéro du 6 septembre')}. Dans les dix-huit naissances du mois d’août, cherchez le troisième nom en partant de la fin, juste avant les deux petites filles. Vous y êtes.</p>
  <div class="h-name">Lucien Armand Leydinger</div>
  <p>Sa mère Rose, elle aussi, a son bronze. En août 1938, le <i>Journal officiel</i> lui compte six enfants. Pour retrouver la fête, il faut bien lire les deux colonnes voisines du 11 mai suivant. À Merlebach, la fête des mères est reportée. À Freyming, l’harmonie demande à ses musiciens de venir en uniforme à 9&nbsp;h&nbsp;30 pour répéter à l’école des garçons.</p>
  <p>Le dimanche 14 mai 1939, rendez-vous à onze heures, salle Gabrys. Les écolières participent à la fête. Le ${heritageLink('LMP10','compte rendu')} nomme quatorze mères. Une reçoit l’argent. Parmi les treize noms du bronze, le huitième est celui de Mme Leydinger-Walter.</p>
@@ -149,7 +151,7 @@ function heritagePage(){
  </figure>
  <p class="h-digital">Neuf mois plus tôt, le samedi 13 août 1938, on trouvait Rose à la ${heritageLink('LMP8','page 5 du Messin')}. À la ${heritageLink('ASF2','page 7')}, on pouvait préparer son dimanche. À 14 heures, départ du Grand Prix des commerçants de Merlebach, avec signature obligatoire à la cantine de la mine. À 14 h 30, les joueurs de la réserve de l’AS Freyming devaient partir jouer à Béning. Un des joueurs portait le nom du mari d’Anne Walter, sœur possible de Rose. ${heritagePassage('asfreyming','Qui était le footballeur Mank ?')}</p>
  <p class="h-digital">Six ans après la fête, le journal imprime quatre fois le nom de Merlebach dans une liste de Lorrains en Norvège. Au bas de la ${heritageLink('LYG1','colonne du Messin')}, un nom qui pourrait être celui d’un frère de Rose. ${heritagePassage('alfred','Qui est cet Alfred Walter qui attend sa libération à Lyngdal ?')}</p>
- ${heritageProof('Les concours, les dix-huit naissances et la fête de Rose','BMP1 BMP3 BR4 BR5 LMP1 LMP2 LY3 L9 JO3 LMP8 ASF2 ASF3 LMP20 LMP21 LMP9 LMP10')}
+ ${heritageProof('Les concours, les dix-huit naissances et la fête de Rose','BMP1 BMP3 BR4 BR5 LMP1 LMP2 RFB7 RFB8 LY3 L9 JO3 LMP8 ASF2 ASF3 LMP20 LMP21 LMP9 LMP10')}
  </section>
 
  <section class="h-leaf h-mine" id="chapitre-3">
