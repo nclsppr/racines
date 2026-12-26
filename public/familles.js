@@ -259,6 +259,8 @@ const kinSections={
  lorsong:[965742,965743,965748,965749,965750,965751,965758,965759], saintcharles:[965753,965755,965757], noceslorson:[965753,965754,965755,965756],
  georgtrunzler:[965752,965744,965742,965743], legionjoeuf:[965744,965747,965745], victorinekrebs:[965745,965760,965761,965744,965746,965747], pierreemile:[965747,965744,965745],
  declarations1928:[13,12], declarations8x:[13,26,27],
+ fratriespath:[13,26], kreszentiaspath:[26], benediktnordrach:[26], ameriquespath:[26], franziskawussler:[26,27],
+ emilemineur:[12,25], questionnaire1926:[12,25], domicile1918:[24,25], livresainte:[12,24,25], successionjean:[12,24],
  fratriecl:[960049,960050,960051,960052,960053,960054,960055],convoi:[960040,960041,960089,960132,960042,960133,960134],
  deuxliliane:[960089,960042,960132,960133,960134],
  hubert:[960040,960041],odette:[960089,960042,960049],deuxeugene:[960040,965077],adelejuvelize:[965078],humbertjuvelize:[900101,965079],alphonsejuvelize:[900102,965080],

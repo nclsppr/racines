@@ -305,6 +305,7 @@ assert(walterTable().includes(S.WUS1.url));
 for(const code of ['SWN1','SWN5','SWN7','SWN9','SWN11','BAW15','SWN12','SWN15'])assert(wusslerBirths().includes(S[code].url));
 assert.equal((wusslerBirths().match(/<li>/g)||[]).length,8);
 for(const code of ['JBV1','JBV2','JBV3','JBV4'])assert(breyerDecrees().includes(S[code].url));
+for(const code of ['RWG22','HSF3','HSF1','HSF5','BWJ12','HSF8','HSF10'])assert(spathFamily().includes(S[code].url));
 assert(kinzigGenerations().includes('Christina Boschert'));
 assert(dossiers.originesbreyer.sections[passagesDirects.decrets[1]][2].includes('JBV2'));
 assert(dossiers.originesbreyer.sections[passagesDirects.juliette[1]][2].includes('JBV2'));

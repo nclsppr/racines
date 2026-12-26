@@ -2690,9 +2690,9 @@ Sources · [LMP5](https://kiosque.limedia.fr/ark:/79345/d1s8b1gg698z29fp/p6.item
 
 ### La classe de 1927 reste à vérifier
 
-À Thionville, le répertoire de 1896 conduit à Jacques Leydinger, matricule 654. À Metz, celui de 1899 mène à Jean Leidinger, matricule 538. Les tables indexées par Neogenea pour la Moselle et la Meurthe-et-Moselle s’arrêtent en 1921. Si Émile est né en 1907, il appartiendrait en principe à la classe de 1927. Le répertoire de Thionville cite bien un Émile Nicolas Mohr, de la classe 1920. Rien ne le rattache à Rose Walter.
+À Thionville, le répertoire de 1896 conduit à Jacques Leydinger, matricule 654. À Metz, celui de 1899 mène à Jean Leidinger, matricule 538. Les tables indexées par Neogenea pour la Moselle et la Meurthe-et-Moselle s’arrêtent en 1921. Si Émile est né en 1907, il appartiendrait en principe à la classe de 1927. À partir de la classe 1926, la Moselle possède un répertoire départemental unique. Si Émile y habitait à ses vingt ans, c’est là qu’il faut chercher son matricule sous les deux graphies, Leydinger et Leidinger. Le répertoire de Thionville cite bien un Émile Nicolas Mohr, de la classe 1920. Rien ne le rattache à Rose Walter.
 
-Sources · [EMT1](https://neogenea.fr/couverture.html) · [EMT2](https://neogenea.fr/search.html?nom=Leydinger) · [EMT3](https://neogenea.fr/search.html?nom=Leidinger) · [EMT5](https://neogenea.fr/search.html?nom=Mohr&prenom=Emile) · [EMT6](https://www.geneanet.org/registres/view/297789/164?individu_filter=4187966) · [JFB4](https://nl.geneanet.org/registers/view/297847/157) · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
+Sources · [ELC4](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/service-militaire.pdf#page=4) · [EMT1](https://neogenea.fr/couverture.html) · [EMT2](https://neogenea.fr/search.html?nom=Leydinger) · [EMT3](https://neogenea.fr/search.html?nom=Leidinger) · [EMT5](https://neogenea.fr/search.html?nom=Mohr&prenom=Emile) · [EMT6](https://www.geneanet.org/registres/view/297789/164?individu_filter=4187966) · [JFB4](https://nl.geneanet.org/registers/view/297847/157) · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
 
 ### Les listes de prisonniers
 
@@ -2843,6 +2843,36 @@ Sources · [MLD6](https://drive.google.com/file/d/113208Xp-YvdZtK5CGbTcdSFvUVUvw
 En novembre 1938, le Sherbrooke Daily Record signale que John Bruhmuller, de Coaticook, est appelé à Boston après la mort de son frère Julius. Trois ans plus tard, sa nécrologie précise qu’il était né en Alsace-Lorraine en novembre 1880 et avait suivi ses parents en Amérique à cinq ans. Elle nomme son épouse Ethel Parker et plusieurs membres de la famille de Malden. Un acte de naissance au nom de Johann ou Johannes Brühmüller en novembre 1880 pourrait donner le nom de sa mère. Le journal ne précise pas la commune.
 
 Sources · [MLD11](https://numerique.banq.qc.ca/patrimoine/details/52327/3002708) · [MLD10](https://numerique.banq.qc.ca/patrimoine/details/52327/3004890) · [MLD6](https://drive.google.com/file/d/113208Xp-YvdZtK5CGbTcdSFvUVUvw-0S/view) · [MLD1](https://archive.org/details/14thcensusofpopu713unit/page/n781/mode/1up)
+
+### Quel âge avait Émile au dépôt de la demande ?
+
+Sur la feuille de 1930, le numéro du dossier de Marguerite se termine par « X 26 ». Il faut donc revenir à 1926 pour le début de la recherche. Si Émile est né en 1907, il avait alors dix-huit ou dix-neuf ans. La majorité civile était fixée à vingt et un ans. En 1930, il était déjà marié à Rose. C’est ce décalage qui rend le dossier intéressant. Les demandes pouvaient inclure des actes de naissance des enfants. On ignore encore si Marguerite a fourni ces pièces et si Émile y figure.
+
+Sources · [MND1](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ084286_D-medium.jpg) · [MND2](https://www.siv.archives-nationales.culture.gouv.fr/siv/UD/FRAN_IR_057681/c1cs0y52dj85-1qhhh8oqkzx31) · [MND3](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057681#page=542) · [R8X1](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/FRAN_ANX_013451.pdf#page=2) · [ELC5](https://criminocorpus.org/media/filer_public/61/7e/617e883f-946f-41e8-99e4-9558a6876940/farcy_guide_des_archives_judiciaires.pdf#page=150) · [ELC8](https://criminocorpus.org/fr/legislation/droit/civil/premier/xi/i/1927-10-26/) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2)
+
+### Les enfants dans le questionnaire de 1926
+
+Que demandait-on à une mère de famille en 1926 ? Laurent Gauci a comparé les formulaires utilisés dans les Alpes-Maritimes. Celui de 1926 s’intéressait en particulier aux enfants mineurs. Pour la Moselle, il reste à lire le formulaire versé au dossier 23834 X 26. Même si la demande ne donnait qu’un nombre d’enfants, il faudrait le comparer avec leur âge en 1926. Les sept enfants cités au Journal officiel en 1931 pouvaient déjà compter plusieurs adultes au moment de la demande.
+
+Sources · [ELC6](https://www.persee.fr/doc/camed_0395-9317_1999_num_58_1_1252) · [ELC13](https://www.persee.fr/renderPage/camed_0395-9317_1999_num_58_1_1252/camed_0395-9317_1999_num_58_1_T1_0198_0000_710.jpg) · [ELC5](https://criminocorpus.org/media/filer_public/61/7e/617e883f-946f-41e8-99e4-9558a6876940/farcy_guide_des_archives_judiciaires.pdf#page=150) · [MND2](https://www.siv.archives-nationales.culture.gouv.fr/siv/UD/FRAN_IR_057681/c1cs0y52dj85-1qhhh8oqkzx31) · [J31F41](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f41.item) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164)
+
+### Trois années de résidence après l’armistice
+
+Le premier article du décret de février 1930 renvoie à une disposition particulière du traité de Versailles. Pour les personnes visées, elle exigeait un domicile en Alsace-Lorraine avant le 3 août 1914 et trois années de résidence continue à partir du 11 novembre 1918. Une famille pouvait changer de commune au cours de cette période. On trouve les Leydinger à Sainte-Marie-aux-Chênes avant la guerre, puis le couple à Freyming dans la liste de 1931. Les justificatifs du dossier de Marguerite pourraient dater ce déplacement.
+
+Sources · [MND9](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ084284_D-medium.jpg) · [ELC7](https://mjp.univ-perp.fr/traites/1919versailles3.htm) · [RXE1](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=7) · [MND1](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ084286_D-medium.jpg) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [J31F41](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f41.item)
+
+### Le livre de Sainte-Marie s’arrête en 1908
+
+Michel Rassemusse a réuni les familles de Sainte-Marie-aux-Chênes de 1694 à 1908. La dernière période couvre le mariage de Jean et Marguerite en 1904 et l’année 1907 proposée pour la naissance d’Émile. Deux bibliothèques signalent le volume, à Metz et à Yutz. Pour savoir si l’auteur cite Émile, il faut lire la notice du couple et les renvois aux autres communes. Pour les plus jeunes enfants, les photographies du registre 7 E 612-9 couvrent les naissances de 1911 à 1920.
+
+Sources · [ELC1](https://www.cgy3f.fr/la-bibliotheque/livres-des-familles-57-a-a-z.html) · [ELC2](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=55) · [ELC3](https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Archives-numerisees-CG574.pdf#page=358) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean)
+
+### Qui étaient les héritiers de Jean ?
+
+La mention en marge de la naissance de Johann à Stiring-Wendel permet de lire le 20 juin. L’année 1957 reste à vérifier. Si une déclaration de succession a été déposée, elle pourrait nommer les héritiers, parfois avec leur domicile. Pour la retrouver, il faut connaître la dernière commune de résidence de Jean. À cette époque, Freyming et Merlebach relevaient de deux cantons différents. Les bureaux de Saint-Avold et de Forbach sont deux pistes à contrôler dans les tables de successions et absences, sous Leidinger et Leydinger.
+
+Sources · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean) · [ELC9](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_frey_1957.pdf#page=1) · [ELC10](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=1) · [ELC11](https://marques-ordinaires.fr/challenges-defis/challengeaz/la-sous-serie-3q-lenregistrement-en-moselle/) · [ELC12](https://archives.oise.fr/fileadmin/user_upload/archives/rechercher/aide-a-la-recherche/rechercher-une-personne/Notice_genealogie.pdf#page=18)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -5045,6 +5075,54 @@ Sources · [BWF1](https://www.landesarchiv-bw.de/plink/?f=5-482249-185) · [BWF2
 Le 30 janvier 1851, Luise Walter naît à trois heures du matin. Le curé de Berghaupten la baptise douze heures plus tard. Il nomme à nouveau Franziska Walter, fille d’Anton et de Barbara Brüderle. La mère est celle de Bernhard. Georg Walter apparaît cette fois comme témoin. Aucun des deux actes ne lui attribue la paternité. Une autre enfant, Luise Wilhelmine, est née en 1847 sous le nom de Biedermann. Le lien de cette famille avec Rose dépend encore de l’identification du Georg Walter né en 1869.
 
 Sources · [BWF3](https://www.landesarchiv-bw.de/plink/?f=5-482249-270) · [BWF4](https://www.landesarchiv-bw.de/plink/?f=5-482249-280) · [BWF1](https://www.landesarchiv-bw.de/plink/?f=5-482249-185) · [GWB8](https://www.landesarchiv-bw.de/plink/?f=5-482249-219) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BLB1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9195364)
+
+### Les sept enfants retrouvés de Haigerach
+
+Dans chaque acte ou presque, les mêmes noms reviennent, Michael Späth, cultivateur à Haigerach, et sa femme Theresia Suhm. Nous avons retrouvé sept de leurs enfants. Deux par leur décès, cinq par leur mariage. Parmi eux, Magnus est le père de Theresia Späth, qui épouse Johann Walter en 1859. C’est par elle que cette famille pourrait rejoindre celle de Rose. Il reste à vérifier que leur fils Georg est bien le mineur de Berghaupten marié à Anna Wußler et que ce couple est celui des parents de Rose.
+
+Sources · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) · [BWJ4](https://www.landesarchiv-bw.de/plink/?f=5-482261-123) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [RWG22](https://www.landesarchiv-bw.de/plink/?f=5-482256-124) · [HSF3](https://www.landesarchiv-bw.de/plink/?f=5-482259-167) · [HSF1](https://www.landesarchiv-bw.de/plink/?f=5-482258-125) · [HSF5](https://www.landesarchiv-bw.de/plink/?f=5-482258-204) · [HSF8](https://www.landesarchiv-bw.de/plink/?f=5-482267-67) · [HSF10](https://www.landesarchiv-bw.de/plink/?f=5-482258-270) · [RWG25](https://www.landesarchiv-bw.de/plink/?f=5-482260-217) · [HFI1](https://www.filae.com/search?ln=Spath&fln=Spath&ffn=Michael&mln=Suhm&mfn=Theresia&sy=1810&ey=1870&yf=5) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler)
+
+### Une sépulture à cheval sur deux années
+
+Pour retrouver Joseph Späth, il faut ouvrir le registre de Gengenbach à la fin de 1818. À Haigerach, le 31 décembre à quatre heures de l’après-midi, Joseph meurt à 21 ans. Il était célibataire. Le curé l’inscrit sous le numéro 123 et donne les noms de ses deux parents. La seconde date, celle de l’inhumation, appartient déjà à l’année suivante. Joseph est enterré le 2 janvier 1819 à dix heures du matin. Cinq ans plus tôt, le même couple avait perdu un autre fils, Felix, âgé de neuf jours.
+
+Sources · [HSF3](https://www.landesarchiv-bw.de/plink/?f=5-482259-167) · [HSF4](https://www.landesarchiv-bw.de/plink/?f=5-482259-170) · [RWG28](https://www.landesarchiv-bw.de/plink/?f=5-482259-62) · [RWG22](https://www.landesarchiv-bw.de/plink/?f=5-482256-124) · [HFI2](https://www.filae.com/search?ln=Spath&fln=Spath&ffn=Michael&mln=Suhm&mfn=Theresia&sy=1818&ey=1818&yf=5)
+
+### Kreszentia, belle-mère et belle-sœur
+
+À Schwärzenbach, le cultivateur Michael Suhm a perdu sa femme Magdalena en juin 1819. Le 9 octobre 1820, il épouse Kreszentia Späth, fille du cultivateur Michael Späth et de Theresia Suhm. Le 12 mai 1828, on retrouve ces deux familles devant le curé de Gengenbach. Cette fois, la mariée est Theresia, la fille de Michael Suhm et de Magdalena. Le marié est Magnus, le frère de Kreszentia. Par ce mariage, la seconde épouse de son père devient aussi la belle-sœur de Theresia. Le prêtre mentionne dans les deux actes une dispense pour parenté au deuxième degré.
+
+Sources · [HSF1](https://www.landesarchiv-bw.de/plink/?f=5-482258-125) · [HSF2](https://www.landesarchiv-bw.de/plink/?f=5-482258-129) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) · [GSU1](https://www.landesarchiv-bw.de/plink/?f=5-482259-179) · [GSU2](https://www.landesarchiv-bw.de/plink/?f=5-482259-189) · [RWG15](https://archives.bas-rhin.fr/eCommunityDocuments/996A4DC5-7B41-4352-A704-F3DF616B220D/805/Dispenses%20de%20consanguinit%C3%A9.pdf.pdf#page=1) · [HFI3](https://www.filae.com/search?ln=Spath&fn=Kreszentia&pln=Suhm&sy=1820&ey=1820&yf=5) · [HFI4](https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Spath&pfn=Kreszentia&sy=1820&ey=1820&yf=5)
+
+### Jakobina et Theodor, un an avant Magnus
+
+Le 30 avril 1827 à dix heures, Jakobina Späth épouse Theodor Brüderle à Gengenbach. Dans la table des mariages, son prénom conduit à la page 6. Au bas de la page, l’acte n° 12 cite les deux parents de Jakobina, Michael Späth et Theresia Suhm, et le père de Theodor, Andreas Brüderle. On y retrouve aussi une dispense du deuxième degré. Le curé ne dit pas de quels grands-parents les mariés descendent en commun.
+
+Sources · [HSF5](https://www.landesarchiv-bw.de/plink/?f=5-482258-204) · [HSF6](https://www.landesarchiv-bw.de/plink/?f=5-482258-210) · [HFI5](https://www.filae.com/search?ln=Bruderle&fn=Theodor&ffn=Andreas&pln=Spath&sy=1827&ey=1827&yf=5) · [HFI6](https://www.filae.com/search?ln=Bruderle&pln=Spath&pfn=Jakobina&sy=1827&ey=1827&yf=5) · [HSF1](https://www.landesarchiv-bw.de/plink/?f=5-482258-125) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213)
+
+### Les bans à Gengenbach, les noces à Nordrach
+
+Un même mariage a laissé deux traces dans la vallée. Le 20 juin 1831, à Gengenbach, l’inscription concernant Benedict Späth renvoie à la publication des bans. À Nordrach, la table de l’année conduit à la page 49. C’est là, au n° 11, que le curé a inscrit le mariage, célébré le 11 juillet avec Katharina Himbele. Benedict est fils de Michael Späth de Haigerach et de Theresia Suhm. Le père de Katharina se prénomme lui aussi Michael.
+
+Sources · [HSF7](https://www.landesarchiv-bw.de/plink/?f=5-482258-251) · [HSF8](https://www.landesarchiv-bw.de/plink/?f=5-482267-67) · [HSF9](https://www.landesarchiv-bw.de/plink/?f=5-482267-68) · [HFI7](https://www.filae.com/search?ln=Spath&fln=Spath&ffn=Michael&mln=Suhm&mfn=Theresia&sy=1831&ey=1831&yf=5) · [HFI8](https://www.filae.com/search?ln=Himbele&pln=Spath&sy=1831&ey=1831&yf=5)
+
+### De Mittelbach à Haigerach
+
+Le 6 mai 1833, le curé de Gengenbach inscrit le mariage de Michael Späth et de Franziska Wüßler de Mittelbach. Le marié tient son prénom de son père, le cultivateur de Haigerach. Sa mère est Theresia Suhm. Franziska est fille de Georg Wüßler. Quatre ans plus tard, à Nordrach, le couple reparaît dans un baptême de la famille Späth. La présence du nom Wüßler près de Gengenbach invite à la prudence. Le lien de Franziska avec la famille d’Anna Wußler reste à établir.
+
+Sources · [HSF10](https://www.landesarchiv-bw.de/plink/?f=5-482258-270) · [HSF11](https://www.landesarchiv-bw.de/plink/?f=5-482258-281) · [HSF12](https://www.landesarchiv-bw.de/plink/?f=5-482266-307) · [HFI10](https://www.filae.com/search?ln=Spath&fn=Michael&pln=Wussler&pfn=Franziska&fln=Spath&ffn=Michael&mfn=Theresia&mln=Suhm&sy=1833&ey=1833&yf=5) · [HFI11](https://www.filae.com/search?ln=Wussler&fn=Franziska&ffn=Georg&pln=Spath&sy=1833&ey=1833&yf=5)
+
+### À Nordrach, une tante au baptême
+
+Le 31 mars 1837, à une heure du matin, un garçon naît chez le cultivateur Benedikt Späth et Katharina Himbele. Le lendemain à huit heures, il reçoit au baptême le prénom de son père. Le curé nomme aussi Franziska Wüßler et prend soin de préciser qu’elle est l’épouse de Michael Späth, cultivateur à Haigerach. En suivant les deux actes de mariage, celui de 1831 à Nordrach et celui de 1833 à Gengenbach, on comprend pourquoi Franziska est là. Son mari est le frère du père de l’enfant.
+
+Sources · [HSF12](https://www.landesarchiv-bw.de/plink/?f=5-482266-307) · [HSF13](https://www.landesarchiv-bw.de/plink/?f=5-482266-316) · [HSF8](https://www.landesarchiv-bw.de/plink/?f=5-482267-67) · [HSF10](https://www.landesarchiv-bw.de/plink/?f=5-482258-270) · [HFI9](https://www.filae.com/search?ln=Spath&fn=Benedikt&pln=Himbele&sy=1830&ey=1855&yf=5)
+
+### Un frère et une sœur en route pour l’Amérique ?
+
+En octobre 1854, une liste des départs de Nordrach pour l’Amérique du Nord signale un cultivateur célibataire de 17 ans, Benedikt Späth. Son père, lui aussi prénommé Benedikt, est déjà mort. Son tuteur Anton Hildenbrand a donné son accord. Sa sœur Magdalena, majeure, l’accompagne. L’âge correspond au garçon né en mars 1837. Mais la notice ne donne ni sa date de naissance ni le nom de sa mère. En août 1833, on trouve bien une Magdalena Späth à Nordrach. Son acte désigne Elisabetha comme mère et ne permet pas de reconnaître en elle la sœur du voyageur.
+
+Sources · [HSF16](https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/18685/file/BLB_Ortenau_1968.pdf#page=148) · [HSF12](https://www.landesarchiv-bw.de/plink/?f=5-482266-307) · [HSF14](https://www.landesarchiv-bw.de/plink/?f=5-482266-249) · [HSF15](https://www.landesarchiv-bw.de/plink/?f=5-482266-256)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 

@@ -21,6 +21,12 @@ Le [mariage de Louise Walter à Forbach](https://www.archives57.com/cgi-bin/iips
 
 Le [guide de Jean-Claude Farcy, p. 147](https://criminocorpus.org/media/filer_public/61/7e/617e883f-946f-41e8-99e4-9558a6876940/farcy_guide_des_archives_judiciaires.pdf#page=151) explique pourquoi une déclaration intéresse la famille. Elle peut donner la filiation et être accompagnée d’actes. [L’inventaire de Petite-Rosselle](https://mairie-petiterosselle.fr/wp-content/uploads/2025/04/Annexe-point-02-Projet_convention_PER.pdf#page=2) décrit un registre de 1927 à 1946 dans cette commune voisine. Sa présence ne renseigne ni sur les nationalités des époux ni sur la conservation d’un registre analogue à Freyming ou Forbach.
 
+### Émile et les enfants du foyer de Sainte-Marie-aux-Chênes
+
+Le numéro [23834 X 26](https://www.siv.archives-nationales.culture.gouv.fr/siv/UD/FRAN_IR_057681/c1cs0y52dj85-1qhhh8oqkzx31) situe en 1926 la demande qui aboutit au [décret de février 1930](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ084286_D-medium.jpg). Avec l’année de naissance supposée de 1907, Émile serait encore [mineur en 1926](https://criminocorpus.org/fr/legislation/droit/civil/premier/xi/i/1927-10-26/). La mention des enfants dans [les formulaires des Alpes-Maritimes étudiés par Laurent Gauci](https://www.persee.fr/doc/camed_0395-9317_1999_num_58_1_1252) donne une indication sur les questions à poser. Le [guide de Jean-Claude Farcy](https://criminocorpus.org/media/filer_public/61/7e/617e883f-946f-41e8-99e4-9558a6876940/farcy_guide_des_archives_judiciaires.pdf#page=150) renseigne sur les pièces à chercher. Les documents réellement fournis par Marguerite restent inconnus.
+
+Le livre de Michel Rassemusse sur Sainte-Marie-aux-Chênes, 1694–1908, est signalé [à Yutz](https://www.cgy3f.fr/la-bibliotheque/livres-des-familles-57-a-a-z.html) et [à Metz](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=55). Le confronter aux [registres photographiés du Pays messin](https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Archives-numerisees-CG574.pdf#page=358). Pour la classe de 1927, consulter le [répertoire départemental unique](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/service-militaire.pdf#page=4) si Émile résidait en Moselle à 20 ans. Pour une succession en 1957, vérifier d’abord la date du décès de Jean et son dernier domicile. [Freyming](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_frey_1957.pdf#page=1) et [Merlebach](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=1) étaient alors dans deux cantons distincts.
+
 ## Rose, de Merlebach au pays de Bade
 
 En 1938, [le Journal officiel](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) nomme Rose Walter, épouse d’Émile Leydinger, à Merlebach et lui compte six enfants. [Le Messin](https://kiosque.limedia.fr/ark:/79345/dj36wl8qkflkbkjl/p5.item.r=Leydinger) reprend le palmarès. La cérémonie se retrouve [à Freyming en mai 1939](https://kiosque.limedia.fr/ark:/79345/dgctz3mjlzqgtvmx/p6.item.r=Leydinger). Dès 1937, une [annonce de naissance](https://kiosque.limedia.fr/ark:/79345/d1s8b1gg698z29fp/p6.item.r=Leydinger) donne à Émile le métier de mineur.
@@ -54,6 +60,22 @@ Le **volume I, page 219**, est un registre des régimes matrimoniaux. [Le modèl
 | Arrière-grands-parents | Joseph Walter et Viktoria Geppert. Johannes Brüderle et Ursula Billian. [Les six enfants d’Anton et de Barbara](https://racines.pieper.fr/#enfantsanton). | Michael Späth et Theresia Suhm. Michael Suhm et [Magdalena, relevée sous le nom de Bayer](https://racines.pieper.fr/#magdalenabayer). [Le mariage des enfants](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) distingue les deux Theresia. |
 
 [Les six enfants retrouvés d’Anton et Barbara](https://racines.pieper.fr/#enfantsanton) comptent deux frères de Johann qui travaillaient à la mine. [Josef meurt à Hagenbach en décembre 1843](https://www.landesarchiv-bw.de/plink/?f=5-482249-125). [Georg, né en 1826, est mineur à son mariage en 1848](https://www.landesarchiv-bw.de/plink/?f=5-482249-219). Le 31 janvier 1859, [ce dernier a une fille avec Karolina Biedermann](https://www.landesarchiv-bw.de/plink/?f=5-482250-84). Ce jour-là, [un autre Georg Walter épouse Franziska Späth](https://www.landesarchiv-bw.de/plink/?f=5-482250-100).
+
+#### Deux mariages entre les mêmes familles
+
+En rapprochant [les noces du 9 octobre 1820](https://www.landesarchiv-bw.de/plink/?f=5-482258-125) de [celles du 12 mai 1828](https://www.landesarchiv-bw.de/plink/?f=5-482258-213), on retrouve deux fois les enfants de Michael Späth et de Theresia Suhm. Kreszentia épouse le veuf Michael Suhm de Schwärzenbach. Huit ans plus tard, son frère Magnus épouse Theresia Suhm, fille de Michael et de la défunte Magdalena. Cette parenté par alliance peut se lire dans les actes. Les dispenses de consanguinité, elles, ne nomment pas les ancêtres communs.
+
+| Enfant du couple de Haigerach | Repère dans le registre |
+| --- | --- |
+| Felix | [Baptême du 29 août 1813, n° 108](https://www.landesarchiv-bw.de/plink/?f=5-482256-124), puis [décès le 7 septembre](https://www.landesarchiv-bw.de/plink/?f=5-482259-62). |
+| Joseph | [Mort à 21 ans, le 31 décembre 1818, inhumé le 2 janvier 1819](https://www.landesarchiv-bw.de/plink/?f=5-482259-167). |
+| Kreszentia | [Mariage de 1820, n° 23](https://www.landesarchiv-bw.de/plink/?f=5-482258-125). |
+| Jakobina | [Mariage avec Theodor Brüderle le 30 avril 1827](https://www.landesarchiv-bw.de/plink/?f=5-482258-204). |
+| Magnus | [Mariage de 1828, n° 9](https://www.landesarchiv-bw.de/plink/?f=5-482258-213). |
+| Benedict | [Bans à Gengenbach en juin](https://www.landesarchiv-bw.de/plink/?f=5-482258-251) puis [mariage avec Katharina Himbele le 11 juillet 1831 à Nordrach](https://www.landesarchiv-bw.de/plink/?f=5-482267-67). |
+| Michael | [Mariage avec Franziska Wüßler le 6 mai 1833](https://www.landesarchiv-bw.de/plink/?f=5-482258-270). |
+
+Franziska est citée comme épouse de Michael au [baptême de son neveu Benedikt à Nordrach le 1ᵉʳ avril 1837](https://www.landesarchiv-bw.de/plink/?f=5-482266-307). La [notice 19 des départs de 1854](https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/18685/file/BLB_Ortenau_1968.pdf#page=148) évoque un frère et une sœur, Benedikt, 17 ans, et Magdalena. L’âge du garçon et le prénom du père concordent. La [Magdalena née en août 1833](https://www.landesarchiv-bw.de/plink/?f=5-482266-249) est fille d’Elisabetha. L’identification des voyageurs reste ouverte. Aucune de ces filiations locales ne suffit à identifier le père de Rose avec l’enfant né à Berghaupten en 1869.
 
 #### La mère de Theresia Suhm
 
