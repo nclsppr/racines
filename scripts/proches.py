@@ -80,6 +80,7 @@ def publish_relatives(records,ancestors,sources,path):
         # Pour ces ménages, l’identité du conjoint elle-même est proposée.
         if (key in {'@F964310@','@F964304@','@F964305@','@F964278@','@F964283@','@F964239@','@F964240@','@F969216@','@F969217@','@F969327@'}
                 or 970047<=int(key[2:-1])<=970065
+                or 971700<=int(key[2:-1])<=971742 or int(key[2:-1]) in (2778,1389,694,964287,964288)
                 or 969343<=int(key[2:-1])<=969347 or 964244<=int(key[2:-1])<=964254 or 969120<=int(key[2:-1])<=969126):
             families[-1]['uncertainCouple']=True
         # Ne présenter un divorce dans la chronologie que si sa date est lisible.

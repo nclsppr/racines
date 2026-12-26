@@ -675,7 +675,7 @@ people.extend([
  (965297,None,False,'Katharina','NEUBECKER','F',('BEF 1690','Lisdorf (Sarre)'),('5 DEC 1738','Sarre'),'','SF3744 SF3722','Fille de Peter Neubecker et d’Apollonia Linn selon Grathwohl.'),
  (965298,1387,False,'Catharina Elisabetha','LÜTZENBURGER','F',('1680',VO),('7 MAR 1730','Klarenthal (Sarre)'),'','SFK155 SF3624','Le mariage avec Hans Leonhard Huber est daté du 21 septembre 1698.'),
  (965299,1387,False,'Anna Margaretha','LÜTZENBURGER','F',('1684',''),('3 MAR 1728',VO),'','SFK155','Confirmée en 1697, elle épouse Theobald Wagner le 3 juillet 1703 à Völklingen.'),
- (965300,1387,False,'Anna Elisabetha','LÜTZENBURGER','F',('1687',VO),None,'','SFK155','Le 7 novembre 1711, elle épouse Johann Nicolaus Gräser à Ottweiler. Une homonyme est signalée en 1702 dans le même foyer, après la date présumée de décès de sa mère.'),
+ (965300,1387,False,'Anna Elisabetha','LÜTZENBURGER','F',('1687',VO),None,'','SFK155 VRG23','Le 7 novembre 1711, elle épouse Johann Nicolaus Gräser à Ottweiler. Klein distingue une autre Anna Elisabetha née en 1702. Le relevé des Reutler confirme les prénoms de l’épouse de Hans Niclaus. La filiation de celle-ci reste réservée.'),
  (965301,1387,False,'Gertrud','LÜTZENBURGER','F',('ABT 1689',''),('11 MAY 1756',VO),'','SFK155 SFB270','Elle se marie à Völklingen le 23 novembre 1714 avec Johann Matthias Klicker.'),
 ])
 unions.extend([
@@ -2284,9 +2284,9 @@ people.extend([
  (965872,964285,True,'Anna Margaretha','SCHÄFER','F',('26 AUG 1802','Niedersalbach (Sarre)'),('10 FEB 1884',VO),'','SRX8','Baptisée le 1ᵉʳ septembre à Kölln. Mariée en 1827 à Johann Sebastian Rupprecht.'),
  (965873,None,False,'Konrad','SCHÄFER','M',('16 MAR 1772','Neuhaus (Sarre)'),('12 APR 1857',''),'','SRX8','Père d’Anna Margaretha dans la notice 2704.'),
  (965874,None,False,'Katharina Elisabeth','GROSS','F',('10 AUG 1781','Bietschied (Sarre)'),('11 MAY 1853',''),'','SRX8','Mère d’Anna Margaretha dans la notice 2704.'),
- (965875,964287,True,'Katharina Margaretha','REUTLER','F',('30 MAY 1789',VO),('28 JAN 1852',VO),'','SRX8','La notice 2705 énumère sept enfants de son mariage avec Johann Georg Friedrich.'),
- (965876,None,False,'Johann Sebastian','REUTLER','M',('29 APR 1758',VO),('20 MAR 1821',VO),'','SRX8','Père de Katharina Margaretha selon le relevé du mariage de 1815.'),
- (965877,None,False,'Anna Katharina Elisabetha','FRANZ','F',('29 SEP 1757','Geislautern (Sarre)'),('31 OCT 1810',''),'','SRX8','Le livre Reppert signale sa confirmation en 1772 à Völklingen.'),
+ (965875,964287,True,'Katharina Margaretha','REUTLER','F',('30 MAY 1789',VO),('28 JAN 1852',VO),'','SRX8 VRG45 VRG46','La notice 2705 énumère sept enfants de son mariage avec Johann Georg Friedrich. Le livre Reutler, n° 770, donne les parents des deux mariés du 10 octobre 1815.'),
+ (965876,971733,True,'Johann Sebastian','REUTLER','M',('29 APR 1758',VO),('20 MAR 1821',VO),'','SRX8 VRG25 VRG43 VRG45 VRG46','Père de Katharina Margaretha selon le relevé du mariage de 1815. Le mariage du 10 mai 1787 est cité dans les livres Reutler et Franz. Le n° 742 nomme ses parents.'),
+ (965877,None,False,'Anna Katharina Elisabetha','FRANZ','F',('29 SEP 1757','Geislautern (Sarre)'),('31 OCT 1810',''),'','SRX8 VRG45 VRG46 VRG47','Le livre Reppert signale sa confirmation en 1772 à Völklingen. Son fils Johann Sebastian, cultivateur et tisserand, se marie en décembre 1810, à peine plus d’un mois après sa mort.'),
  (965878,None,False,'Johann Nickel','GROSS','M',None,None,'','SRX7','Johann Nickel Groß dans la notice 2701, marié à Maria Catharina en 1814.'),
  (965879,964286,True,'Friedrich Sebastian','RUPPRECHT','M',('10 NOV 1827',VO),('11 NOV 1827',VO),'','SRX8','Baptisé le jour de sa naissance, mort le lendemain.'),
  (965880,964286,True,'Johann Friedrich','RUPPRECHT','M',('10 DEC 1829','Sellerbach (Sarre)'),('10 APR 1871',VO),'','SRX8','Né à Sellerbach, baptisé six jours plus tard à Völklingen où le livre relève son mariage avec Louisa Katharina Forster.'),
@@ -2313,8 +2313,8 @@ unions.extend([
  (964284,965865,965871,'19 JAN 1815',VO,'SRX7 SRX8'),
  (964285,965873,965874,None,None,'SRX8'),
  (964286,965867,965872,'22 FEB 1827',VO,'SRX7 SRX8'),
- (964287,965876,965877,None,None,'SRX8'),
- (964288,965868,965875,'10 OCT 1815',VO,'SRX7 SRX8'),
+ (964287,965876,965877,'10 MAY 1787',VO,'VRG45 VRG25 VRG43 SRX8'),
+ (964288,965868,965875,'10 OCT 1815',VO,'SRX7 SRX8 VRG46'),
  (964289,965878,965869,'10 NOV 1814',VO,'SRX7'),
  (964290,965880,965884,'15 JUN 1854',VO,'SRX8'),
  (964291,965881,965885,'19 JUN 1856',VO,'SRX8'),
@@ -2698,3 +2698,9 @@ unions.append((969415,969721,969719,'27 JAN 1750',TET,'AMW170 TE2 AMW216'))
 relations.append((969722,969720,'Marraine','Filleule','AMW216'))
 teterchen_events.update({969722:[('BAPM','22 JUN 1754',TET,['AMW216'])],969723:[('BAPM','25 NOV 1754',TET,['TE9'])]})
 kinzig.order[969412]=[969707,969724,969723]
+
+# Les fiches de Völklingen recoupent les fratries Kurtz, Lützenburger et Rupprecht.
+import voelklingen
+people.extend(voelklingen.people)
+unions.extend(voelklingen.unions)
+relations.extend(voelklingen.relations)

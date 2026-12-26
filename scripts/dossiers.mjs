@@ -140,6 +140,13 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     deuxcommunes1939:'AMW140', comptesvienne:'EMV5', ecolesevacuees:'AMW144', ouvriersvienne:'AMW138', freresleydinger:'AMW104', jeanpuits:'AMW111',
     roseaout1938:'AMW107', margueritemoyeuvre:'AMW108', mathildeacte:'LY83', galerie1833:'AMW280', planberghaupten:'AMW278', heritiersbillian:'AMW253',
     tailleursbilian:'AMW263', decesjohannes:'BLB11', franziskacredit:'AMW255', justinaveronica:'AMW275', scieur1830:'AMW286', decisiongalerie:'AMW297',
+    indexlaupen:'VRG1', margelaupen:'VRG2', deuxheinrich:'VRG3', laeupen:'VRG14', enfantsgretz:'VRG15', hartmanngretz:'VRG14',
+    wolffbarbel:'RSRB146', mariamerge:'VRG19', annadaniel:'SRX4', deuxfoyersgretz:'VRG36', fratriegretz:'RSRP41', gretzpetitepierre:'VRG29',
+    soeurskreis:'VRG26', saintsylvestre:'VRG41', fevriermaria:'VRG34', sixfranzwe:'VRG34', reutlersaanen:'VRG23', christophwehrden:'VRG23',
+    deuxannalutz:'SFK155', deuxconseillers:'VRG23', deuxnoces1780:'VRG24', jumeauxreutler:'VRG24', sixschneider:'VRG24', geislauternklas:'VRG24',
+    fillesklas:'VRG25', deuxjohanngeorg:'VRG44', soeursreutler:'VRG26', prenomfranz:'VRG27', huitwolf:'VRG44', schmidtschluckert:'VRG25',
+    tisserandreutler:'VRG47', temoinsumhausen:'SFT215', langenfeld1631:'SFT205', josephohlsbach:'JWO1', deuxfilleulsursula:'JWO3', deuxjosephohlsbach:'JWO9',
+    quatreousix:'AMW68', michaeldohlsbach:'AMW307',
     reconnaissancemohr:'MMX1',photosleinenbach:'MMX20',ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
   const [key,i]=passagesDirects[alias];
   assert(dossiers[key].sections[i][2].includes(ref),alias);
@@ -272,7 +279,17 @@ assert.equal(people[5823].surname,'');
 assert(dossiers.sarre.sections[passagesDirects.prebietschied[1]][2].includes('YRMOBH'));
 assert(dossiers.originesbreyer.sections[passagesDirects.meunierjuncker[1]][2].includes('YRSAND7'));
 assert.equal(people[2774].mother,null);
-assert.equal(people[2778].father,null);
+// Les dates des relevés Gretz et Kurtz ne sont pas conciliées.
+assert.equal(people[2778].father,5556);
+assert.equal(people[2778].mother,5557);
+assert.equal(people[5556].father,11112);
+assert.equal(people[5556].mother,11113);
+for(const id of [5556,5557,11112,11113]){
+ assert(people[id].saar && people[id].breyer);
+ assert.equal(people[id].birth,'');
+}
+assert.equal(people[5557].father,null);
+assert.equal(people[5557].mother,null);
 assert.equal(people[2779].father,null);
 assert.equal(people[11123].surname,'');
 assert.equal(people[204].birth,'');

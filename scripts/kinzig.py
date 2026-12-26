@@ -108,8 +108,8 @@ people = [
     (969380,969317,False,'Jakobina','WÜSSLER','F',('27 MAY 1853',S),None,'','WAI10 WAI11 WAI14','Inscrite sous la forme Jacobina dans la table. Elle n’a pas encore un an quand sa sœur Franziska meurt.'),
     (969381,969317,False,'Georg','WÜSSLER','M',('3 JAN 1855',S),None,'','WAI12 WAI13 AWZ37','Dernier enfant retrouvé du couple. Sa tante Magdalena est encore sa marraine, près de vingt-trois ans après le baptême de Franziska.'),
     (969382,969323,False,'Theresia','WÜSSLER','F',('15 OCT 1837',O),None,'','WAI18 WAI16 WAI20 RHG75 WAP3 WAP5 WAP7 WAP21 WAP23 WAP24 WAP25 WAP26','Deux Theresia figurent sur la même double page. Les noms des parents et le village permettent de reconnaître celle qui épouse Wilhelm en 1860.'),
-    (969383,969410,True,'Augustin','WÜSSLER','M',None,None,'Maître cordonnier','SWN17 WAI20 WAI21 WAI18 WAI16 AMW42 AMW43 AMW68 AMW70 AMW75 WHK72 AMW47 AMW53','Âgé de 27 ans au mariage. Le jour des noces, Joseph Armbruster se marie aussi à Gengenbach. Les noms des parents et le lieu suggèrent la famille du vigneron Michael Wüßler et de Theresia Bauer. La filiation reste à vérifier. Un Augustin Wüßler est parrain chez Andreas et Franziska en 1838 et 1839.'),
-    (969384,None,False,'Ursula','BAIER','F',None,None,'','SWN17 WAI20 WAI21 WAI18 WAI16','Le mariage lui donne 22 ans. En octobre de la même année, elle donne naissance à Theresia.'),
+    (969383,969410,True,'Augustin','WÜSSLER','M',None,None,'Maître cordonnier','SWN17 WAI20 WAI21 WAI18 WAI16 AMW42 AMW43 AMW68 AMW70 AMW75 WHK72 AMW47 AMW53 JWO3 JWO7','Âgé de 27 ans au mariage. Le jour des noces, Joseph Armbruster se marie aussi à Gengenbach. Les noms des parents et le lieu suggèrent la famille du vigneron Michael Wüßler et de Theresia Bauer. La filiation reste à vérifier. Un Augustin Wüßler est parrain chez Andreas et Franziska en 1838 et 1839. Sa femme Ursula est marraine chez Joseph Wüßler en 1845 et 1846.'),
+    (969384,None,False,'Ursula','BAIER','F',None,None,'','SWN17 WAI20 WAI21 WAI18 WAI16 JWO3 JWO7','Le mariage lui donne 22 ans. En octobre de la même année, elle donne naissance à Theresia. Elle est marraine de Wilhelm puis d’Elisabeth chez Joseph et Justina, en 1845 et 1846.'),
     (969385,969320,False,'Joseph','ARMBRUSTER','M',None,None,'Journalier puis cultivateur','SWN17 SWN18 SWN1 SWN12 BGE4 SWN5','Âgé de 26 ans à son mariage en 1837. Le parrain des neuf premiers enfants retrouvés de Maria Anna est journalier en 1839, cultivateur en 1843.'),
     (969386,969320,False,'Anton','ARMBRUSTER','M',('18 JAN 1815','Peterstal, Bade, Allemagne'),None,'','PTR1 PTR2 PTR3 BGE4','Le mariage de septembre 1846 confirme le jour de sa naissance à Peterstal. Le jour de la cérémonie se lit tantôt 21, tantôt 24.'),
     (969387,None,False,'Kunegunde','SIEFERT','F',None,None,'','PTR3','Elle épouse Anton à Gengenbach en septembre 1846. Andreas Wüßler figure parmi les témoins.'),
@@ -908,8 +908,8 @@ people.extend([
     (969666,969330,False,'Franziska','WÜSSLER','F',('4 NOV 1839',O),('9 DEC 1839',O),'','AMW47 SWN2 AMW49 AMW50 AMW53 AMW54','Née à sept heures, baptisée à quinze heures et demie. Le parrain et la marraine de sa sœur Theresia reviennent pour elle. Augustin Wüßler est aussi témoin au décès, cinq semaines plus tard.'),
     (969667,969330,False,'Carolina','WÜSSLER','F',('17 SEP 1840',O),('17 SEP 1840',O),'','AMW56 AMW57 AMW58 AMW59','La sage-femme la baptise en urgence. Son père déclare sa naissance. L’enfant meurt aussitôt et est inhumée le 19 septembre.'),
     (969668,969330,False,'Euphrosina','WÜSSLER','F',('24 JAN 1842',O),('19 MAR 1842',O),'','AMW60 AMW61 AMW62 BLB30','Née à vingt et une heures. Sa marraine est Maria Anna Zapf, épouse de Karl Brüderle. Le parrain est Joseph Wüßler, vigneron à Ohlsbach. Le curé lui donne sept semaines en mars.'),
-    (969669,None,False,'Michael','WÜSSLER','M',None,('BEF 15 FEB 1836',''),'Vigneron','AMW68 AMW70 AWZ29 SWN17 AMW45 AMW74 AMW307 RHG108','Le registre de Gengenbach le situe à Ohlsbach. Le mariage de Benedict le dit déjà décédé et l’acte de décès de Theresia le nomme comme époux. Le décès du 24 août 1821 à Ohlsbach ne nomme aucune épouse. Il demeure une piste.'),
-    (969670,None,False,'Theresia','BAUER','F',None,('2 AUG 1836',O),'','AMW68 AMW69 AMW70 AMW74 AMW42 AMW44 AMW45','Le curé la dit veuve de Michael Wüßler, vigneron à Ohlsbach. Morte à 64 ans et inhumée deux jours plus tard. Son patronyme se lit plus facilement dans le registre des décès que dans les mariages.'),
+    (969669,None,False,'Michael','WÜSSLER','M',None,('BEF 15 FEB 1836',''),'Vigneron','AMW68 AMW70 AWZ29 SWN17 AMW45 AMW74 AMW307 RHG108 JWO1 JWO12','Le registre de Gengenbach le situe à Ohlsbach. Le mariage de Benedict le dit déjà décédé et l’acte de décès de Theresia le nomme comme époux. Le décès du 24 août 1821 à Ohlsbach ne nomme aucune épouse. Il demeure une piste. Le mariage de Joseph, en 1842, donne le nom de sa femme. Le veuf d’une Magdalena, mort en 1823, correspond à un autre foyer.'),
+    (969670,None,False,'Theresia','BAUER','F',None,('2 AUG 1836',O),'','AMW68 AMW69 AMW70 AMW74 AMW42 AMW44 AMW45 JWO1 JWO11','Le curé la dit veuve de Michael Wüßler, vigneron à Ohlsbach. Morte à 64 ans et inhumée deux jours plus tard. Son patronyme se lit plus facilement dans le registre des décès que dans les mariages. Joseph Wüßler est le second témoin de son décès. L’acte ne précise pas le lien du témoin avec la défunte.'),
     (969671,969410,True,'Benedict','WÜSSLER','M',None,None,'Vigneron','AMW70 AWZ30 AMW68 AMW74 AMW197 AMW199 AMW201','Le mariage le dit fils de feu Michael et de Theresia. Le patronyme de sa mère est difficile à lire. Le décès de la veuve à Ohlsbach et le relevé du mariage appuient la lecture Bauer. La notice de succession couvre les années 1881 à 1911.'),
     (969672,969416,True,'Cäcilia','FICHT','F',('1810',O),('8 APR 1864',O),'','AMW70 AMW197 AMW199 AMW200 AMW202 AMW208 AMW224','Zezilia au mariage, Zäzilia dans le répertoire des partages. Elle meurt à 53 ans, épouse du vigneron Benedict Wüßler. Le nom Ficht est plus lisible au décès. Le rapprochement avec la fille de Martin, née probablement le 16 novembre 1810, reste à contrôler.'),
     (969673,969411,False,'Maria Anna','WÜSSLER','F',('8 JUN 1837',O),None,'','AMW197 HGA6 AMW70 AMW202','Née à Ohlsbach à dix heures du matin. Le registre cite Michael et Ursula Faller, épouse de Bernhard Ficht.'),
@@ -978,3 +978,24 @@ birth_refs[969683]=['AMW309']
 events[969683]=[('BAPM','10 JUL 1846',G,['AMW309'])]
 events[969393]=[('BAPM','5 MAY 1844',O,['WAI24'])]
 order[969411].append(969683)
+
+# Ohlsbach. Noms des parents de Joseph au mariage de 1842.
+people.extend([
+    (969684,969410,False,'Joseph','WÜSSLER','M',('7 JAN 1799',''),None,'Vigneron','JWO1 JWO2 JWO3 JWO5 JWO7 AMW68','Le mariage donne sa date de naissance et les noms de ses deux parents décédés. Un Andreas Wüßler, vigneron à Ohlsbach, assiste au mariage. Le lien avec le témoin du décès de Theresia en 1836 reste à vérifier.'),
+    (969685,969419,False,'Justina','ARMBRUSTER','F',('JUN 1805',''),None,'','JWO1 JWO3 JWO7 JWO14','Le jour de naissance porté au mariage semble être le 24. Le nom de son père se lit mieux que celui de sa mère. Les actes de Wilhelm et Elisabeth réunissent les noms des deux époux.'),
+    (969686,None,False,'Jakob','ARMBRUSTER','M',None,None,'Vigneron','JWO1','Le mariage de sa fille Justina le situe à Ohlsbach. Le nom de la mère pourrait se lire Benz, à confirmer.'),
+    (969687,969418,False,'Wilhelm','WÜSSLER','M',('27 SEP 1845',O),('30 OCT 1845',O),'','JWO3 SWN16 JWO5 JWO6 JWO14','Il est baptisé le jour de sa naissance. L’annotation en marge donne son décès du 30 octobre, confirmé par l’acte n° 128.'),
+    (969688,969418,False,'Elisabeth','WÜSSLER','F',('16 NOV 1846',O),None,'','JWO7 JWO3 JWO14','Son prénom est en partie couvert par un cachet. On lit Elisabetha dans l’index. Ursula Baier et le tisserand Andreas Harter sont à nouveau présents au baptême.'),
+    (969689,None,False,'Andreas','HARTER','M',None,None,'Tisserand','JWO3 JWO7','Le même nom accompagne celui d’Ursula Baier aux baptêmes des deux enfants de Joseph Wüßler et Justina Armbruster.')
+])
+unions.extend([
+    (969418,969684,969685,'10 NOV 1842',G,'JWO1 JWO2'),
+    (969419,969686,None,None,None,'JWO1')
+])
+birth_refs.update({969684:['JWO1'],969685:['JWO1'],969687:['JWO3'],969688:['JWO7']})
+death_refs[969687]=['JWO5']
+events[969687]=[('BAPM','27 SEP 1845',O,['JWO3'])]
+events[969688]=[('BAPM','16 NOV 1846',O,['JWO7'])]
+for child,source in [(969687,'JWO3'),(969688,'JWO7')]:
+    relations.append((child,969384,'Marraine','Filleul' if child==969687 else 'Filleule',source))
+    relations.append((child,969689,'Parrain','Filleul' if child==969687 else 'Filleule',source))

@@ -125,3 +125,15 @@ Le [registre de 1899](https://www.archives57.com/ark:/23948/1174168.1825807/dao/
 ## Autre indice sur Willy
 
 [L’arbre d’André Thomas](https://gw.geneanet.org/anthomas?lang=fr&n=pieper&p=frederic+guillaume+dit+willy) indique « Plombier et commerçant » pour Willy Pieper, né le 9 janvier 1914. Sa profession à la date du mariage reste à contrôler sur l’acte.
+
+## Les Gretz et les Reutler de Völklingen
+
+Pour remonter depuis [Elisabeth Catharina Gretz](https://racines.pieper.fr/#fratriegretz), on peut suivre deux autres enfants attribués à Hans Georg Gretz et à Anna Catharina Lützenburger. [Le livre des Kunkel](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kunkel%20Heinrich%201580-1623.pdf#page=129) nomme les parents de Johann Conrad. [Le livre des Reutler](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) donne les mêmes pour Maria Dorothea. Le frère et la sœur seraient morts à quatorze jours d’intervalle en novembre 1780. L’acte de baptême d’Elisabeth reste à consulter pour départager les deux épouses de Hans Georg.
+
+On retrouve les [deux Johann Georg Reutler](https://racines.pieper.fr/#deuxjohanngeorg) par leurs parents, leurs épouses et les villages de Völklingen et de Wehrden. La confirmation en 1735 attribuée à celui qui naît en 1739 est écartée. À la page 92, les mariages de [Johann Sebastian et Susanna Margaretha](https://racines.pieper.fr/#deuxnoces1780) portent tous deux la date du 28 avril 1780. Rien dans le relevé ne précise si le frère et la sœur se sont mariés au cours de la même cérémonie.
+
+[Hartmann Gretz et Maria Kurtz](https://racines.pieper.fr/#hartmanngretz), puis [Wolff et Barbel](https://racines.pieper.fr/#wolffbarbel), figurent comme ascendants possibles. [L’index de Bous](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=146) et [la liste Schlimm](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) aident à retrouver les couples. Les arbres publiés peuvent reprendre les mêmes travaux. La parenté proposée n’a donc pas la valeur d’un acte où l’enfant serait nommé avec ses parents.
+
+### Un Johann Heinrich à Laupen
+
+Dans [l’index des baptêmes de Laupen](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=181), le nom de Johann Heinrich Ruprecht conduit au [4 février 1683](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=129). La mention de décès en 1690 rend l’identification avec l’époux d’Elisabeth très improbable. Pour 1692 et 1693, [la liste donne Samuel puis Maria](https://racines.pieper.fr/#indexlaupen). La forme exacte du lieu d’origine indiquée au mariage de Völklingen en 1718 reste à établir.

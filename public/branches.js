@@ -1179,6 +1179,11 @@ dossiers.sarre={
   ['Autour de la famille de Joséphine Sabine',[[76,'Le marié de Laupen'],[77,'Une date impossible'],[78,'Trois Johann Andreas'],[79,'Le surnom de Sarralbe'],[80,'Les Schmidt de Lisdorf'],[81,'Les deux Michael Kirch']]],
   ['Les deux foyers d’Umhausen',[[135,'Philipp Mang'],[136,'Anna Frischmann'],[137,'Les deux 18 avril'],[138,'Elisabeth Santer'],[139,'Les deux Jacob'],[140,'La peste de 1635']]],
   ['Les Rupprecht de Laupen',[[141,'Deux années'],[142,'Les armoiries'],[143,'Le mariage de 1718'],[144,'Deux dates en décembre'],[145,'Les Klicker']]],
+  ["Les Ruprecht de Laupen", [[162, "L’index des baptêmes"], [163, "L’année en marge"], [164, "Un autre Hanns Heinrich"], [165, "Le lieu d’origine"], [166, "Les quatre enfants"]]],
+  ["Les parents d’Elisabeth Gretz", [[167, "Hartmann et Maria"], [168, "Wolff et Barbel"], [169, "Le prénom Mergen"], [170, "Anna Catharina"], [171, "Deux foyers"], [172, "Les sept baptêmes"]]],
+  ["Les Gretz autour de Völklingen", [[173, "La Petite-Pierre"], [174, "Les deux filles Kreis"], [175, "Le jour de l’an"], [176, "Un 29 février"], [177, "Six enfants Franz"]]],
+  ["Les Reutler de Suisse et de Sarre", [[178, "Le baptême à Saanen"], [179, "La mère inconnue"], [180, "Les deux Anna Elisabetha"], [181, "Le conseil paroissial"], [182, "Deux mariages en avril"], [183, "Jumeaux en 1751 ?"], [184, "Les Schneider"]]],
+  ["Les deux Johann Georg Reutler", [[185, "La justice du village"], [186, "Le deuil des Kläs"], [187, "Deux cousins"], [188, "Les sœurs Reutler"], [189, "Trois Georg Franz"], [190, "Huit baptêmes"], [191, "Les deux Anna Margaretha"], [192, "Le tisserand de lin"]]],
   ['Les doubles noces de Völklingen',[[146,'1740 et 1774'],[147,'Les cousines'],[148,'Les sept enfants'],[149,'Le frère de Catharina'],[150,'Le 10 septembre 1786']]],
   ['Les foyers Rupprecht',[[151,'Trois mariages'],[152,'Trois métiers'],[153,'Sellerbach'],[154,'Les frères'],[155,'Les sœurs']]],
   ['D’Umhausen à la Sarre',[[82,'Le registre du Tyrol'],[83,'Philipp et Elisabeth'],[84,'Les tonneliers d’Ensdorf'],[85,'La trace de Gerstlis']]],
@@ -1192,7 +1197,7 @@ dossiers.sarre={
   ['La branche de Joséphine Sabine',[[9,'Le charpentier et le maître d’école'],[10,'Six couples de la famille Trunzler'],[11,'Les Mang de Schaffhausen'],[18,'Fischer et Kirch'],[21,'Les Bürtin et les Haen'],[120,"Les Bürtin et le décès de 1805"],[22,'Trois enfants à Wadgassen'],[23,'Everhard et Burg']]],
   ['Les familles de Völklingen',[[12,'Le tisserand de Beeden'],[13,'Une double noce en 1740'],[14,'Trois chemins vers Anna'],[20,'La tante et la nièce'],[17,'Les Huppert à Güchenbach'],[24,'Les Kläs de Kölln']]],
   ['L’histoire des verriers',[[15,'La verrerie de 1662'],[16,'La piste saxonne vers 1482'],[19,'Les registres à consulter']]],
-  ["Les deux Jacob à Umhausen",[[159,"Deux mariés du nom de Jacob Mang"],[160,"Deux Henricus sur une même page"]]]
+  ["Les deux Jacob à Umhausen",[[159,"Deux mariés du nom de Jacob Mang"],[160,"Deux Henricus sur une même page"],[193,"Les témoins"],[194,"Längenfeld"]]]
  ],
  sections:[
  ['Les parents de Guillaume Breyer','À Merlebach, le 2 juin 1920, Guillaume Breyer épouse Marie Kupper. Dans les relevés associatifs de Filae, une recherche avec Chrétien Breyer comme père et Joséphine Sabine Trunzler comme mère retrouve un seul Guillaume pour cette année, né en 1897. En conservant la mère et en ajoutant Marie Kupper comme épouse, on retrouve le même résultat. La date de naissance conservée aux Archives nationales, le 22 août 1897 à Hamborn, figure aussi dans le registre du baptême. La ligne n° 544 y donne en toutes lettres les noms du père et de la mère.',['DU4','AN1','FI21','FI22','FI23','BR4','BR5','AN5']],
@@ -1272,7 +1277,7 @@ dossiers.sarre={
  ["Le métier et la grange", "Le 30 décembre 1739, Johann Sebastian Kurtz meurt à Völklingen. Le relevé de Klein rapporte qu’il est tombé d’une échelle dans une grange la veille. Le maître tailleur avait épousé Anna Reppert, fille de verrier, en novembre 1704. Moins de deux mois après sa mort, son fils Johann Sebastian et sa fille Anna Margaretha se marient le même jour avec deux enfants de Johann Theobald Hubig, lui aussi tailleur et maître tisserand de lin.", ["SFL16", "SF12", "SF13", "SF15", "SFSCH9", "SF20"]],
  ["Un tisserand parti à la guerre", "D’après la généalogie de Klein, Konrad Kurtz part à la guerre en 1636. Il met ses biens en gage et les récupère en 1659, vingt-trois ans plus tard. Il exerce deux fonctions à Völklingen, celle de tisserand de lin et celle d’échevin. Son décès est donné au 29 juin 1697. Les généalogies ne s’accordent ni sur son âge ni sur le nom de son épouse. L’une donne le même nom à sa mère et à sa femme.", ["SFL24", "SFL32", "SFB235", "SFB362", "SFFSKK", "SFSCH9"]],
  ["De Laupen à Völklingen", "À la lettre R de l’index de Püttlingen, Hans Heinrich Rupprecht est donné natif de Laupen en 1693. À la lettre G, le nom de sa femme, Elisabeth Catharina Gretz, ramène à Völklingen. Les deux entrées donnent 1718 pour leur mariage. Kurt Grathwohl situe Laupen dans le canton de Berne et donne le 19 avril pour les noces. Il rattache au couple Johann Nicolaus, père présumé de Catharina Margaretha Rupprecht.", ["RSRP113", "RSRP41", "RSR1388", "RSR1389", "KG29", "KG28", "KG5"]],
- ["Dix ans après la mort de son père ?", "Les index de Bous et de Püttlingen donnent deux épouses à Hans Georg Gretz, Gertrud puis Anna Catharina Lützenburger. Selon Kurt Grathwohl, Elisabeth Catharina serait issue de la seconde union. En remontant encore, on rencontre une anomalie. La mère proposée pour Hans Georg, Mergen Kurtz, serait née en 1620, dix ans après la mort présumée de son père Theobald. Bous place en outre le mariage de Hartmann Gretz avec Maria Kurtz avant 1622, quand Grathwohl donne 1640 et le prénom Mergen. La lignée s’arrête à Hans Georg.", ["RSRB146", "RSRP41", "SFB270", "SFB235", "RSR2778", "RSR2779", "RSR5556", "RSR5557", "RSR11114"]],
+ ["Dix ans après la mort de son père ?", "Les généalogies divergent sur les dates de Maria, dite Mergen. Grathwohl propose une naissance en 1620, dix ans après la mort présumée de son père Theobald. D’autres font naître Mergen en 1609 ou situent le décès du père après 1625. Ces versions permettent de comprendre comment les arbres ont été construits. Elles ne suffisent pas à relier Mergen à Theobald. Sa place auprès de Hartmann Gretz est une hypothèse distincte.", ["RSRB146", "RSRP41", "SFB270", "SFB235", "RSR2778", "RSR2779", "RSR5556", "RSR5557", "RSR11114", "VRG17", "VRG18", "VRG19", "VRG20", "SRX4"]],
  ["Trois générations sous le même prénom", "Les deux premiers Johann Andreas Klicker figurent côte à côte dans l’index de Püttlingen. Celui de 1634 épouse Anna Maria Führer en 1661. Celui de 1662 a trois épouses. Pour Maria Catharina Becker, Bous et Püttlingen donnent 1685, Grathwohl 1680. Pour Anna Christine Leber et Anna Dorothea Thomae, les dates concordent, 1690 et 1700. Grathwohl attribue à la dernière union un troisième Johann Andreas, celui qui épouse Anna Elisabeth Kurtz en 1727. Les actes de baptême restent à comparer pour vérifier les trois générations.", ["RSRP68", "RSRB212", "RSRP138", "RSR5560", "RSR5561", "RSR2780", "RSR2781", "RSR1390", "KG27", "KG28"]],
  ["Hans de Sarralbe et le nom de sa femme", "Dans l’index de Püttlingen, Hans Führer est appelé « Lang-Hans ». Les deux index donnent Sarralbe pour origine et citent Elisabeth puis Maria comme épouses. La généalogie de Grathwohl appelle la seconde Maria Lang et la donne pour mère d’Anna Maria Führer. Sans acte précisant son nom de naissance, le surnom du mari invite à la prudence.", ["SFP35", "RSRP95", "RSRB119", "RSR5561", "RSR11122", "RSR11123"]],
  ["Six garçons et deux graphies", "À Lisdorf, Maria Schmitt épouse Johann Haen le 28 janvier 1755. Dans le relevé de Grathwohl, son père Andreas et sa mère Katharina portent tous deux le nom Schmidt. D’après les notices qu’il cite, le grand-père Jakob aurait eu six garçons. Son propre père, le tailleur et échevin Nikolaus, est inscrit sous Schmitt. Remonter plus haut pose un problème. La mère proposée pour Katharina Bietzer, épouse de Nikolaus, aurait vécu près de 144 ans. Ses dates et sa filiation demandent une nouvelle lecture.", ["KG22", "KG21", "RSR1370", "RSR1371", "RSR2740", "RSR2741", "RSR5480", "RSR5481"]],
@@ -1336,7 +1341,7 @@ dossiers.sarre={
  ["Les frères et la sœur de Marcus", "À Umhausen, cinq baptêmes donnent les noms de Philipp Mang et d’Elisabeth Santer. D’abord Barbara le 30 août 1632, puis deux petits Jacob à dix-neuf mois d’intervalle. Vient ensuite Marcus, en avril 1640. Enfin, sur la page qui s’ouvre sur janvier 1643, le curé baptise Georgius le 22 février. Ce dernier porte le même prénom qu’un fils d’Anna Frischmann baptisé près de seize ans plus tôt.", ["SFT55", "SFT61", "SFT64", "SFT68", "SFT71", "SFT46", "SFT205"]],
  ["Deux baptêmes, le même parrain", "Le 10 juillet 1635, le prêtre inscrit le baptême d’un Jacobus. Le 14 février 1637, on lit à nouveau ce prénom, ceux des deux parents et le nom du parrain, Hans Finkh. Les pages sont distinctes et les années se suivent dans le registre. Aucun décès identifié ne permet encore de dire ce qu’est devenu le premier enfant.", ["SFT61", "SFT64"]],
  ["Deux filles sans prénom dans le registre", "En 1635, le prêtre d’Umhausen ouvre un passage consacré aux morts de la peste. Le 5 décembre 1635, quelques mots latins suffisent à signaler deux filles de Philipp Mang. Leurs prénoms, leur âge et le nom de leur mère manquent. Dans les registres de baptêmes on rencontre Apolonia et Barbara, mais ce serait aller trop loin que de leur attribuer ces décès.", ["SFT238", "SFT37", "SFT55"]],
- ["Un jour de novembre à Laupen", "La notice héraldique Rupprecht et deux généalogies donnent le 28 novembre 1692 pour la naissance de Johann Heinrich à Laupen, dans le canton de Berne. L’index de Püttlingen donne 1693. Les pages du registre bernois à la jonction des deux années sont difficiles à lire. On y voit le nom de Ruprecht dans plusieurs foyers. Il manque encore une entrée où l’on puisse lire ensemble le prénom de l’enfant, la date et les noms de ses parents.", ["SRX1", "SRX4", "SRX5", "RSRP113", "RSR1388", "SRX2", "SRX3"]],
+ ["Un jour de novembre à Laupen", "La notice héraldique Rupprecht et deux généalogies donnent le 28 novembre 1692 pour la naissance de Johann Heinrich à Laupen, dans le canton de Berne. L’index de Püttlingen donne 1693. Au répertoire de Laupen, les seuls Ruprecht de ces deux années se prénomment Samuel et Maria. Le baptême du futur époux d’Elisabeth Catharina reste introuvable dans cette paroisse.", ["SRX1", "SRX4", "SRX5", "RSRP113", "RSR1388", "SRX2", "SRX3", "VRG1", "VRG7"]],
  ["Une rose rouge et une colombe d’or", "En octobre 1984, Volker-Harald Rupprecht, négociant né à Völklingen, fait enregistrer des armoiries. Sur le fond d’or, une rose rouge recouvre le centre d’une croix noire dont les bras rappellent des clés. Au-dessus du casque, une colombe d’or s’envole avec un rameau d’olivier. Le texte nomme Hanß Heinrich, mort à Völklingen le 25 janvier 1738, comme le plus ancien aïeul connu de cette lignée masculine. Les armes datent de 1984. La notice limite leur usage à une descendance précise.", ["SRX1", "SRX5", "RSR1388"]],
  ["Avril 1718, deux lectures du mariage", "Pour les noces de Johann Heinrich et d’Elisabeth Catharina Gretz, Grathwohl donne le 19 avril, Schlimm le 29. Les deux entrées de l’index de Püttlingen s’accordent sur 1718. Le livre Reppert place la confirmation d’Elisabeth en 1705, quatorze ans après son baptême. Sa mort à Völklingen tombe en 1757, le 19 février selon Grathwohl et le 6 décembre selon Klein. Les fiches gardent la précision commune aux relevés.", ["SRX4", "RSR1388", "RSR1389", "RSRP41", "RSRP113", "SRX5", "SRX10"]],
  ["Le 12 ou le 16 décembre 1725 ?", "Pour Johann Nicolaus Rupprecht, le livre Reppert distingue le jour de naissance, le 12 décembre, de celui du baptême, le 16. Ce dernier jour est donné pour la naissance dans d’autres relevés. Le livre signale sa confirmation en 1740 et celle de sa future épouse, Maria Catharina Klicker, en 1742. Ils se marient à Völklingen le 14 mai 1748. Leur fils Johann Andreas et leur fille Catharina Margaretha se marieront eux aussi un même jour.", ["SRX5", "SRX6", "SRX4", "KG28", "KG29", "SF40"]],
@@ -1356,7 +1361,40 @@ dossiers.sarre={
  ["Trois frères de la photographie à la guerre", "Trois des fils debout sur le portrait de Werbeln se retrouvent dans les listes de pertes, tous légèrement blessés. Paul en octobre 1915, à 39 ans. Nikolaus en novembre 1916, à 26 ans, dans le 25ᵉ régiment. Franz en mai 1918, à 40 ans, alors qu’il est sergent. Pour Franz, le jour de naissance est imprimé, le 5 janvier, et c’est le bon. Pour ses frères, seuls le prénom et le village concordent. Un quatrième Mang de Werbeln, gravement blessé en novembre 1915, est cité sans prénom. Paul, Nikolaus et Franz sont tous rentrés.", ["VLW7", "VLW8", "VLW9", "SFW1", "SF3919", "SF3920", "SF3925"]],
  ["Deux mariés du nom de Jacob Mang", "Dans le registre d’Umhausen, deux mariages se suivent à quelques lignes de distance. En 1661, le fils de Johannes Mang épouse Maria Scheiber. En janvier 1662, le fils de feu Philipp Mang épouse Catharina Perger, fille d’un tailleur. Tous deux s’appellent Jacob. Le curé ne nomme pas la mère du second. Chez Philipp et Elisabeth Santer, on a baptisé un Jacob en 1635 et un autre en 1637. Lequel est devant le prêtre en 1662 ? Il manque un âge ou une sépulture pour le savoir.", ["SFT215", "SFT61", "SFT64", "SFT241"]],
  ["Deux Henricus sur une même page", "En juillet 1668, à Umhausen, Jacob Mang et Catharina Perger font baptiser Henricus. Le 26 août, un autre Henricus est baptisé sur la même page. Son père aussi s’appelle Jacob Mang. C’est le nom de sa mère, Maria Scheiber, qui permet de le distinguer. Chez Catharina, on retrouve Maria en septembre 1665, Daniel le 22 novembre 1666, un deuxième Henricus le 5 mars 1670 et Gertrudis le 1ᵉʳ mars 1674. Le second baptême au nom de Henricus ne donne pas la date de décès du premier.", ["SFT107", "SFT215", "SFT101", "SFT103", "SFT111", "SFT121"]],
- ["August Thiry, blessé deux fois", "À l’automne 1914, le 130ᵉ régiment de réserve se bat au sud-est de Verdun, autour de Combres et d’Herbeuville. August Thiry, réserviste de Wehrden, est légèrement blessé. La liste du 20 avril 1916 le cite encore, dans le même régiment et la même 14ᵉ compagnie, de nouveau légèrement blessé. August Thiery naît à Wehrden en 1888. Sa mère est Margarethe Mathilde, la sœur de Joséphine Sabine. Le prénom, le village et l’âge concordent, mais la liste ne donne pas sa naissance. Ce serait le quatrième petit-enfant de Paul Trunzler touché par cette guerre. Il meurt à 81 ans.", ["VLW15", "VLW16", "SF4161", "SF4159", "SF4088"]]
+ ["August Thiry, blessé deux fois", "À l’automne 1914, le 130ᵉ régiment de réserve se bat au sud-est de Verdun, autour de Combres et d’Herbeuville. August Thiry, réserviste de Wehrden, est légèrement blessé. La liste du 20 avril 1916 le cite encore, dans le même régiment et la même 14ᵉ compagnie, de nouveau légèrement blessé. August Thiery naît à Wehrden en 1888. Sa mère est Margarethe Mathilde, la sœur de Joséphine Sabine. Le prénom, le village et l’âge concordent, mais la liste ne donne pas sa naissance. Ce serait le quatrième petit-enfant de Paul Trunzler touché par cette guerre. Il meurt à 81 ans.", ["VLW15", "VLW16", "SF4161", "SF4159", "SF4088"]],
+ ["Le prénom qui manque à Laupen", "La table des baptêmes couvre les années 1675 à 1703. Dans la colonne de droite, à Ruprecht, une seule ligne porte le prénom abrégé « Joh. Henricus ». Elle renvoie à la page 17, en 1683. Au bas de la même liste, on passe d’Andreas en 1690 à Samuel en 1692, puis à Maria en 1693. Au registre, les deux derniers ont des parents différents. Ni l’un ni l’autre ne fournit le baptême recherché pour le marié de Völklingen. Une naissance dans les environs ou une omission dans le répertoire restent possibles.", ["VRG1", "VRG2", "SRX3", "VRG7", "SRX2", "SRX1", "RSRP113"]],
+ ["Le décès indiqué en marge", "Le dimanche 4 février 1683, Steffan Ruprecht et Maria Balmer font baptiser Hans Heinrich à Laupen. Les parents se sont mariés dans la paroisse le 3 octobre 1679. On retrouve le nom de Hans Heinrich chez un parrain, Balmer. À côté du baptême, une note serrée semble indiquer un décès le 24 août 1690. L’année reste à relire. Il serait imprudent d’attribuer ces parents à l’homme qui se marie en Sarre en 1718.", ["VRG2", "VRG1", "VRG3", "VRG4", "VRG7"]],
+ ["Hanns Heinrich est déjà marié en 1687", "À gauche de la double page, le mariage de Steffan et de Maria. À droite, sous avril 1687, un autre Hanns Heinrich Ruprecht se marie avec Ursula. Leurs prénoms se retrouvent aux baptêmes d’Abraham en juin 1696, d’Andreas en novembre 1697 et d’Anna Catherina en septembre 1699. Ce marié est déjà adulte cinq ans avant la naissance habituellement attribuée à l’époux d’Elisabeth Catharina Gretz.", ["VRG3", "VRG8", "VRG9", "VRG6", "SRX1"]],
+ ["Le village du marié, le nom du beau-père", "Une histoire des familles de Völklingen donne le 19 avril 1718. Elle écrit le village du marié « Läupen », en territoire bernois, et présente Elisabeth Catharina comme fille de Hans Georg Grätz, de Völklingen. Le 29 avril figure dans une autre généalogie. Le volume des mariages et le registre des sépultures signalés par Archion permettraient de contrôler le lieu d’origine et l’âge du mari à son décès. Pour ces deux livres, seul le catalogue a été consulté.", ["VRG14", "VRG11", "VRG12", "SRX4", "RSR1388", "RSRP41"]],
+ ["Deux enfants perdus en 1724 ?", "Un arbre public donne quatre enfants à Hans Heinrich et Elisabeth Catharina. Hanß Bastian, né en 1719, et Anna Gerdrauth, née en 1724, seraient tous deux morts en 1724. Johann Nicolaus naît l’année suivante. Une fille prénommée Anna Catharina suit en 1731. Les quatre noms forment une piste de lecture. En particulier, il reste à contrôler l’orthographe de Gerdrauth et à retrouver les deux sépultures de 1724. Le livre des morts signalé ici ne commence qu’en 1726.", ["VRG15", "RSR1389", "SRX5", "VRG12"]],
+ ["De Hans Georg à Hartmann", "L’étude de Völklingen donne Hartmann pour père possible de Hans Georg. Grathwohl et Schlimm proposent le même couple de parents, Hartmann Gretz et Maria Kurtz. Le livre de Klein les nomme à propos d’une autre enfant, Anna Catharina, épouse de Nickel Barthel. Cette fille apparaît aussi comme tante dans l’arbre de Johann Georg, baptisé en 1701. Les relevés peuvent avoir une source commune. La filiation de Hans Georg reste une hypothèse. Son métier de maître tailleur n’apparaît que dans l’une des généalogies consultées.", ["VRG14", "VRG19", "VRG16", "VRG17", "VRG18", "SRX4", "RSR5556", "RSRB146"]],
+ ["Wolff et Barbel à Völklingen", "Wolff Gretz et Barbel figurent côte à côte dans l’index de Bous. Le décès de Wolff est antérieur à 1646. Deux arbres les rattachent à Hartmann, l’un sous la forme Gretz et l’autre sous la forme Kretz. La liste Schlimm reprend cette parenté et appelle l’épouse Barbel Gretzin. Elle ne donne pas son nom de naissance. Le couple constitue la génération la plus ancienne proposée ici pour ce patronyme.", ["RSRB146", "VRG17", "VRG18", "SRX4"]],
+ ["Maria, appelée Mergen", "La notice du mariage de sa fille donne les deux prénoms sous la forme « Maria (Mergen) ». Reste une difficulté. L’index de Bous fait mourir Theobald Kurtz, dit Cläsen-Debold, avant 1610 à Burbach. Une naissance de Mergen en 1609 serait compatible, celle de 1620 ne le serait pas. Schlimm, de son côté, place la mort de Theobald après 1625. En l’absence d’un acte qui relie Mergen à Theobald et à Elisabeth Clesen, le chemin s’arrête ici.", ["VRG19", "VRG20", "VRG17", "VRG18", "RSR5557", "RSR11114", "SRX4", "SFB235"]],
+ ["Deux lectures de la place d’Anna Catharina", "Chez Schlimm, un tableau remonte d’Anna Catharina Lützenburger à Daniel et Margarethe. Un autre laisse la case 2651, voisine de Hans Georg Gretz, sans nom. Si le premier tableau est juste, Anna Catharina et Elisabeth Lützenburger, épouse de Christoph Kurtz, seraient sœurs. Deux relevés de Klein donnent bien Anna Catharina pour mère d’enfants Gretz, sans y nommer ses propres parents. Les deux lignées restent séparées à cet endroit.", ["SRX4", "VRG21", "VRG22", "VRG24", "VRG29", "SFSCH9", "SFL24", "SFB270"]],
+ ["Gertrud puis Anna Catharina", "À la fin du XVIIᵉ siècle, on rencontre deux fils appelés Conrad dans les relevés. Hans Conrad serait né vers 1676 dans le foyer de Gertrud. Suivent Anna Margaretha et Anna Catharina, futures épouses de Johann Sebastian Faust et de Johann Adam Lotz. Gertrud meurt en 1690 selon l’index. Le 1ᵉʳ mai 1698, un autre Conrad est baptisé. Sa mère est appelée Anna Catharina Lützenburger. La ressemblance des prénoms ne suffit pas à confondre les deux garçons.", ["VRG36", "RSRP41", "VRG16", "VRG17", "VRG29", "VRG37"]],
+ ["Sept baptêmes de 1691 à 1709", "Après Elisabeth Catharina, l’index donne les baptêmes de Johann Sebastian en 1693, Johann Roger en 1695, Johann Conrad en 1698, Johann Georg en 1701, Maria Elisabeth en 1704 et Maria Dorothea en 1709. La répartition entre les deux foyers suit l’arbre de Johann Georg. Le livre Kunkel et le livre Reutler nomment les mêmes parents pour Conrad et Dorothea. Leurs décès à Völklingen sont séparés de deux semaines, les 11 et 25 novembre 1780.", ["RSRP41", "VRG37", "VRG16", "VRG24", "VRG29", "VRG34"]],
+ ["Les trois Johann Adam Hausknecht", "La branche part de Johann Conrad Gretz et Johannetta Margaretha Kurtz, mariés en 1735. Leur fille Maria Johannetta épouse en 1758 Johann Adam Hausknecht, originaire de Lützelstein, aujourd’hui La Petite-Pierre, dans le Bas-Rhin. Leur fils porte les mêmes prénoms. Le livre Kunkel le fait naître à Lützelstein le 8 août 1763 et le retrouve à Völklingen pour sa confirmation de 1777. Devenu cultivateur, il appelle à son tour un fils Johann Adam en mai 1791.", ["VRG29", "VRG30", "VRG32", "VRG41"]],
+ ["Les sœurs Kreis à vingt ans d’écart", "Anna Magdalena est née en août 1745. Sa sœur Maria Katharina n’a que huit mois lorsqu’Anna Magdalena épouse Johann Georg Reutler à Völklingen, le 21 novembre 1766. Le 26 janvier 1790, Maria Katharina épouse Johann Adam Hausknecht. Les deux notices donnent les mêmes parents, Johann Nicolaus Kreis et Maria Catharina Altpeter. En suivant les hommes depuis les Gretz, on retrouve ces deux sœurs à des générations différentes.", ["VRG26", "VRG41", "VRG24", "VRG29", "VRG30"]],
+ ["Le baptême du jour de l’an", "Chez le cultivateur Hausknecht et Maria Katharina Kreis, cinq naissances se succèdent à Völklingen entre mai 1791 et mai 1797. Johann Conrad naît le 31 décembre 1793 et reçoit le baptême le lendemain. Pour sa sœur Catharina Margaretha, le relevé imprime deux décès possibles à soixante et un ans d’écart. Sa fiche conserve la naissance du 31 juillet 1792 et le baptême du 1ᵉʳ août.", ["VRG41", "VRG30"]],
+ ["Un fils né le 29 février", "Dans le livre des Franz, Maria Elisabeth Gretz porte un troisième prénom, Anna. En 1728, le fils de Hans Jacob et de Maria Elisabeth Anna vient au monde à Wehrden un 29 février. Johann Peter est baptisé le même jour à Völklingen. Sa sœur Anna Margaretha naît en juillet 1730. À l’âge adulte, elle forme un foyer avec Johann Ludwig Spring, tandis que Johann Peter épouse Anna Catharina Reutler le 15 mai 1753.", ["VRG34", "VRG33", "RSRP41", "VRG25", "VRG42"]],
+ ["De Wehrden à Fürstenhausen", "Les six naissances relevées dans le ménage de Johann Peter Franz se situent à Wehrden, de 1754 à 1765. Les deux derniers garçons meurent à Fürstenhausen. L’aîné, Johann Sebastian, devient cultivateur et se marie en 1790 avec Anna Catharina Schuhmacher, originaire de Herchenbach. Les deux grand-mères de cette fratrie portent des noms bien connus à Völklingen, Gretz et Lützenburger.", ["VRG34", "VRG42", "VRG23", "VRG33"]],
+ ["Un baptême dans l’Oberland bernois", "Benedikt Reutler arrive dans les relevés de Sarre avec un lieu et une date précis. Le livre de Rudolf Klein situe son baptême à Saanen, dans le canton de Berne, le 29 août 1659. Son père, Bendicht, aurait été baptisé dans la même paroisse le 16 décembre 1618. Sa mère se nomme Anna Annen. À la fin de sa vie, le 31 juillet 1735, le livre situe Benedikt à Wehrden. Ces dates ne disent pas quand il a quitté la Suisse.", ["VRG23", "VRG44", "VRG24"]],
+ ["La mère d’Anna Margarethe", "Benedikt a pour épouse Anna Margarethe Kurtz, morte à Wehrden le 2 février 1749. Le relevé la place chez Christoph Kurtz et Elisabeth Lützenburger. Une remarque interroge cependant une naissance de la première union de Christoph. La même hésitation se retrouve dans la liste des ascendants de Klein. On peut suivre les enfants d’Anna Margarethe dans la Sarre tout en laissant ouverte l’identité de sa mère.", ["VRG23", "VRG24", "VRG44", "SFL15", "SFB235"]],
+ ["Deux Anna Elisabetha chez Lorenz", "Le relevé Karrenbauer énumère deux filles prénommées Anna Elisabetha. La première, née en 1687, épouse Johann Nicolaus Gräser à Ottweiler en 1711. La seconde, baptisée en 1702 et confirmée en 1716 à Völklingen, épouse Hans Niclaus Reutler en 1721. Klein attribue aussi cette dernière à Lorenz Lützenburger et Anna Gertraud Karrenbauer dans le livre Reutler. Ce sont deux livres du même auteur. Il reste à comparer les baptêmes.", ["SFK155", "VRG23", "SFP79", "VRG34"]],
+ ["Le père et le fils au conseil paroissial", "Le 21 janvier 1721, Hans Niclaus épouse Anna Elisabetha. Le 2 décembre, à Fürstenhausen, naît Johann Sebastian. Le livre des familles qualifie les deux hommes de Kirchenvorsteher, membres du conseil de leur paroisse. En 1746, le fils épouse Anna Christina Schuhmacher. Sa mère à elle, Anna Katharina Büch, est née à Bietschied. Son nom ouvre une autre recherche dans ce village.", ["VRG23", "VRG24", "VRG43", "SFK155"]],
+ ["Deux mariages le 28 avril 1780", "Sur une même page, le livre des Reutler associe le 28 avril 1780 à deux mariages à Völklingen. Johann Sebastian, né en 1746, épouse Anna Katharina Laval. Sa sœur Susanna Margaretha épouse Christian Schneider, déjà marié une première fois à Maria Catharina Schultz. Les deux mariages sont datés du même jour. Le registre pourrait dire si le frère et la sœur ont aussi partagé leurs témoins.", ["VRG24", "VRG23"]],
+ ["Deux baptêmes le 15 août 1751", "À Fürstenhausen, la notice 739 donne à Johann Matthias et Susanna Margaretha la même date de naissance, le 10 août 1751. Leurs deux baptêmes sont placés le 15 août à Völklingen. L’hypothèse de jumeaux est séduisante. L’acte de baptême permettrait d’écarter une date répétée par erreur. Les deux enfants ont chacun leur fiche.", ["VRG24", "VRG43"]],
+ ["Les six baptêmes Schneider", "En janvier 1735, Anna Catharina Reutler épouse Nicolas Schneider. Leur premier fils, Johann Nicolaus, est baptisé le 1ᵉʳ septembre. Suivent Johann Jacob, Maria Elisabetha, Christian, Johann Philipp et Catharina Margaretha. Pour les deux derniers enfants, trois puis quatre jours séparent la naissance du baptême. Pour Catharina Margaretha, née à Fürstenhausen, c’est le dernier jour de l’année 1750.", ["VRG24", "VRG23"]],
+ ["De la justice locale à la paroisse", "Johann Matthias Reutler, époux de Maria Dorothea Gretz, est qualifié de Gerichtsmann et de Kirchenzensor. Il occupe une charge de justice locale et une autre dans la paroisse. Le 25 avril 1758, sa fille Maria Elisabetha épouse Johann Sebastian Kläs. À Geislautern, les relevés permettent ensuite de suivre la famille jusqu’en 1836, année de la mort de Jean Sebastian, l’un de leurs fils.", ["VRG24", "VRG25", "VRG26", "RSRP41"]],
+ ["Trois sœurs, de décembre à janvier", "Le 13 décembre 1813, Anna Magdalena Kläs meurt à Geislautern. Quatre jours plus tard, sa sœur Susanne Catharina y meurt également. Louisa Margaretha, qui avait épousé Johann Conrad Friedrich Röder en 1788, meurt le 25 janvier suivant. Le livre rapproche les noms et les dates. Il ne donne pas les causes des décès.", ["VRG25", "VRG26"]],
+ ["Deux cousins prénommés Johann Georg", "L’un est né à Völklingen le 8 janvier 1730 de Christian Reutler et d’Anna Gertrud Wolf. L’autre est né à Wehrden le 21 janvier 1739 de Johann Matthias Reutler et de Maria Dorothea Gretz. Les pères sont donnés comme frères. La confirmation en 1735 attribuée au plus jeune est impossible. Celle de 1743 appartient au fils de Christian.", ["VRG44", "VRG25", "VRG26", "VRG27", "VRG24"]],
+ ["Deux sœurs mariées à quatre mois d’intervalle", "Anna Margaretha, l’aînée des filles de Johann Georg et d’Anna Magdalena Kreis, devient le 27 octobre 1795 la seconde épouse de Georg Franz. Sa sœur Maria Catharina se marie le 1ᵉʳ mars 1796 avec Johann Peter Kreis. À peu près du même âge que sa femme, il vient lui aussi de Wehrden. Les parents du marié sont Matthias Kreis et Catharina Margaretha Zimmermann.", ["VRG26", "VRG27", "VRG28"]],
+ ["Georg Franz, de père en fils", "Le premier est né en 1726. Le second, né en 1766, épouse Anna Margaretha Reutler en 1795. Le 4 janvier 1808, la famille accueille un petit Georg Franz à Wehrden. Les mêmes prénoms et le même nom traversent trois générations. Entre 1796 et 1808, six enfants sont relevés dans le foyer de Georg et Anna Margaretha.", ["VRG27", "VRG28"]],
+ ["Huit baptêmes chez Anna Gertrud Wolf", "Christian Reutler, né à Wehrden, a épousé Anna Gertrud Wolf le 5 mars 1726. Les huit baptêmes relevés entre décembre 1726 et mai 1742 ont lieu à Völklingen. Parmi les enfants, Anna Katharina meurt en juin 1736 et Johann Balthasar en août de la même année. Le dernier garçon de la liste, Johann Nickel, est confirmé en 1758.", ["VRG44", "VRG25"]],
+ ["Deux femmes appelées Anna Margaretha", "Dans la notice 742, Anna Margaretha Schmidt est la mère de Johann Sebastian Reutler, né en 1758. Sa propre mère s’appellerait Anna Margaretha Schluckert. La notice 743 donne ce dernier nom à la mère d’une fille née en 1755 du même Johann Georg. Les femmes de 1730 et de la génération précédente ont pu porter les mêmes nom et prénoms. Le baptême de Catharina Elisabetha, le 14 décembre 1755, est la pièce à relire en priorité.", ["VRG25", "VRG44", "VRG45"]],
+ ["Un tisserand de lin dans la fratrie", "À Völklingen, Johann Sebastian Reutler et Anna Katharina Elisabetha Franz se marient le 10 mai 1787. Leur fils, lui aussi Johann Sebastian, devient cultivateur et tisserand de lin. Le 4 décembre 1810, trente-quatre jours après la mort de sa mère, il épouse Margaretha Elisabetha Kreis. Cinq ans plus tard, sa sœur Katharina Margaretha épouse Johann Georg Friedrich Rupprecht. Les deux relevés énumèrent les parents des quatre époux.", ["VRG47", "VRG46", "VRG45", "VRG25", "SRX8"]],
+ ["Jacob et Abraham changent de place", "En janvier 1662 à Umhausen, le mariage de Jacob Mang et de Catharina Perger compte parmi les témoins un Abraham Schöpff. C’est le nom du second mari d’Elisabeth Santer. Juste au-dessous, en février, le fils d’un Abraham Schöpff se marie. Il s’appelle Abraham et un Jacob Mang figure parmi ses témoins. Les deux mariages se répondent, mais on connaît déjà deux Jacob et deux Abraham. Rien ne précise lequel a servi de témoin à l’autre.", ["SFT215", "SFT212", "SFT205", "SFT241"]],
+ ["De Längenfeld à Umhausen", "Le 29 avril 1631, à Umhausen, le curé indique qu’Elisabeth Santer vient de Längenfeld. Dans le livre des mariages de cette dernière paroisse, on passe du 3 mars au 9 juin. Le mariage ne figure pas une seconde fois dans cette suite d’actes. Les baptêmes conservés à Längenfeld commencent en 1626. Le registre ne permet donc pas de nommer les parents d’Elisabeth à partir de sa seule paroisse d’origine.", ["SFT205", "VRG13", "VRG40", "SFT212"]]
  ]};
 
 dossiers.moyeuvre={
@@ -1438,6 +1476,7 @@ dossiers.parentsrose={
   ["Le scieur et ses deux épouses", [[378, "Trois cents florins"], [356, "Les secondes noces"], [357, "Deux deuils"], [358, "Les partages"], [359, "La famille d’Ottilia"], [360, "Les trois cadets"]]],
   ["Distinguer les foyers Walter", [[361, "Agnes Schmidt"], [362, "La succession de Franz"]]],
   ["Les filleules de Maria Anna Zapf", [[363, "Franziska en 1844"], [364, "Cinq fois marraine"], [365, "Les quatre aînées"], [377, "Justina et Veronica"], [366, "Theresia Bauer"], [367, "Cäcilia Ficht"]]],
+  ["Joseph Wüßler et Justina Armbruster", [[380, "Le vigneron"], [381, "La marraine"], [382, "Les homonymes"], [383, "L’âge de Theresia"], [384, "Les deux Michael"]]],
   ['Le mariage de Wilhelm Wüßler',[[146,'Deux époux Wüßler'],[147,'La naissance de Theresia'],[148,'Deux mariages en 1837']]],
   ['Les frères et sœurs de Magnus Späth',[[127,'Les sept enfants de Haigerach'],[128,'Le dernier jour de 1818'],[129,'Belle-mère et belle-sœur'],[130,'Le mariage de Jakobina'],[131,'Deux dates pour Benedict'],[132,'Michael et Franziska'],[133,'Le petit Benedikt'],[134,'Le départ pour l’Amérique']]],
   ['Les parents des deux Theresia',[[104,'Magdalena et Michael Suhm'],[105,'Le mariage de 1805'],[121,'Les registres de contrats'],[119,'Un maire pour parrain'],[120,'Le maître d’école'],[106,'Le plan pour le partage de l’eau'],[107,'Le moulin de Haigerach']]],
@@ -1839,7 +1878,12 @@ dossiers.parentsrose={
  ["Les 4 180 florins de Franziska", "Le livre foncier de Reichenbach signale au 18 décembre 1826 une dette de 4 180 florins du cultivateur Johann Räpple envers Franziska Brüderle. Tous deux habitent Berghaupten. Une Franziska apparaît déjà dans la liste des tutelles en 1820 et un partage au même nom est classé en 1865. Ni le livre foncier ni le titre du dossier ne donnent les parents. Il faut garder ces mentions distinctes.", ["AMW255", "WSGQ28", "WSGQ27", "AMW156", "AMW269"]],
  ["Justina et Veronica, les deux cadettes", "Après Euphrosina, Andreas Wüßler et Franziska Zapf font encore baptiser deux filles à Ohlsbach. Justina naît le 16 mai 1843, Veronica le 8 septembre 1844. Leur parrain est Joseph Wüßler, vigneron à Ohlsbach, et leur marraine Maria Anna Zapf, femme de Karl Brüderle à Berghaupten. En mai 1844, chez le cordonnier Augustin et Ursula Baier, une autre petite fille reçoit le prénom Helena. Ses parents permettent de distinguer les deux maisons.", ["AMW275", "AMW276", "AMW60", "WAI24", "SWN17", "AWZ29"]],
  ["Trois cents florins au nom du scieur", "Le 31 décembre 1830, à Zunsweier, le registre des garanties associe Franz Michael Vetter au scieur municipal Georg Walter de Berghaupten, créancier pour 300 florins. Quand l’avis paraît en novembre 1834, les créanciers doivent faire valoir leurs droits. La somme a pu être réglée entre-temps. En décembre 1824 déjà, un Georg Walter du village avait une créance de 275 florins sur Joseph Wegmann. Dans cette première ligne, il manque le métier qui permet de reconnaître le scieur en 1830.", ["AMW286", "AMW285", "AMW288", "AMW287", "RHG111", "AMW2"]],
- ["Le maire Walter et la décision du 5 décembre", "Lors de la visite du 2 décembre, les hommes envoyés à la ferme estiment que l’entrée, creusée dans la pente, est assez éloignée du passage pour que ni les gens ni les bêtes ne tombent dedans. Le 5 décembre 1833, la poursuite des travaux est autorisée. Les parties sous les chemins doivent être protégées et la question des dommages reste ouverte. Le maire Walter doit en avertir Franz. Quatre ans plus tard, le 25 septembre 1837, le témoin d’un mariage signe à Berghaupten. Le registre le nomme Philipp Walter, maire. En juillet 1844, un avis officiel annonce aussi l’élection de Philipp Walter. L’identité du maire en 1833 reste à établir.", ["AMW297", "AMW282", "AMW283", "AMW284", "AMW298", "AMW299", "AMW300"]]
+ ["Le maire Walter et la décision du 5 décembre", "Lors de la visite du 2 décembre, les hommes envoyés à la ferme estiment que l’entrée, creusée dans la pente, est assez éloignée du passage pour que ni les gens ni les bêtes ne tombent dedans. Le 5 décembre 1833, la poursuite des travaux est autorisée. Les parties sous les chemins doivent être protégées et la question des dommages reste ouverte. Le maire Walter doit en avertir Franz. Quatre ans plus tard, le 25 septembre 1837, le témoin d’un mariage signe à Berghaupten. Le registre le nomme Philipp Walter, maire. En juillet 1844, un avis officiel annonce aussi l’élection de Philipp Walter. L’identité du maire en 1833 reste à établir.", ["AMW297", "AMW282", "AMW283", "AMW284", "AMW298", "AMW299", "AMW300"]],
+ ["Le vigneron du 7 janvier 1799", "À Gengenbach, dans le dernier mariage de la table W de 1842, le curé nomme Joseph Wüßler, né le 7 janvier 1799, fils de Michael Wüßler et de Theresia Bauer. Le 10 novembre, il épouse Justina Armbruster. Son père à elle, Jakob, est vigneron à Ohlsbach, comme Joseph. Le même acte mentionne parmi les témoins un autre vigneron, Andreas Wüßler. Sa présence renforce la piste des trois autres fils de Michael et de Theresia.", ["JWO1", "JWO2", "AMW68", "AMW70", "AWZ29", "SWN17"]],
+ ["Ursula revient pour la petite Elisabeth", "À Ohlsbach, le 27 septembre 1845, Wilhelm reçoit le baptême le jour de sa naissance. La marraine est Ursula Baier, épouse du cordonnier Augustin Wüßler. La note en marge renvoie au 30 octobre, le jour où Wilhelm meurt. Le 16 novembre 1846, Joseph et Justina font baptiser Elisabeth. On retrouve Ursula et le tisserand Andreas Harter dans les deux actes.", ["JWO3", "JWO5", "JWO7", "SWN16", "JWO6", "JWO14"]],
+ ["Le même nom dans deux villages", "Dans la paroisse de Gengenbach, il y a aussi un Joseph Wüßler à Strohbach. Les baptêmes de 1843 et de 1850 nomment Katharina à ses côtés. Pour Wilhelm et Elisabeth à Ohlsbach, la mère s’appelle Justina Armbruster. Dans ce dernier village, l’acte de Carolina du 30 décembre 1843 donne encore une autre lecture pour la mère. Son nom reste à déchiffrer avant de lui attribuer une fratrie.", ["JWO9", "JWO10", "JWO8", "JWO3", "JWO7"]],
+ ["Les chiffres du curé", "Theresia Bauer est morte à quatre heures du matin le 2 août 1836. Ses obsèques ont lieu le 4. Les deux chiffres 4 fournissent un modèle pour relire son âge. Le dernier chiffre a la même forme, différente du 8 que l’on voit ailleurs dans le registre. La lecture retenue est 64 ans. Le second témoin porte le nom de Joseph Wüßler. Rien ne précise dans cet acte s’il est le fils qui se mariera en 1842.", ["AMW68", "JWO11", "JWO1", "AMW69"]],
+ ["Deux décès au nom de Michael", "En août 1821 à Ohlsbach, un Michael Wüßler est inhumé le 26, deux jours après sa mort. Le registre ne nomme pas d’épouse. En août 1823, le défunt de même nom est veuf d’une Magdalena. Le mariage de Joseph et l’acte de décès de sa mère nomment bien Michael et Theresia ensemble. Ils ne permettent pas de dater précisément la mort du père.", ["AMW307", "JWO12", "AMW68", "JWO1"]]
  ]};
 
 dossiers.riedseltz={
@@ -3451,6 +3495,44 @@ const passagesDirects={
   justinaveronica:['parentsrose',377],
   scieur1830:['parentsrose',378],
   decisiongalerie:['parentsrose',379],
+  indexlaupen:['sarre',162],
+  margelaupen:['sarre',163],
+  deuxheinrich:['sarre',164],
+  laeupen:['sarre',165],
+  enfantsgretz:['sarre',166],
+  hartmanngretz:['sarre',167],
+  wolffbarbel:['sarre',168],
+  mariamerge:['sarre',169],
+  annadaniel:['sarre',170],
+  deuxfoyersgretz:['sarre',171],
+  fratriegretz:['sarre',172],
+  gretzpetitepierre:['sarre',173],
+  soeurskreis:['sarre',174],
+  saintsylvestre:['sarre',175],
+  fevriermaria:['sarre',176],
+  sixfranzwe:['sarre',177],
+  reutlersaanen:['sarre',178],
+  christophwehrden:['sarre',179],
+  deuxannalutz:['sarre',180],
+  deuxconseillers:['sarre',181],
+  deuxnoces1780:['sarre',182],
+  jumeauxreutler:['sarre',183],
+  sixschneider:['sarre',184],
+  geislauternklas:['sarre',185],
+  fillesklas:['sarre',186],
+  deuxjohanngeorg:['sarre',187],
+  soeursreutler:['sarre',188],
+  prenomfranz:['sarre',189],
+  huitwolf:['sarre',190],
+  schmidtschluckert:['sarre',191],
+  tisserandreutler:['sarre',192],
+  temoinsumhausen:['sarre',193],
+  langenfeld1631:['sarre',194],
+  josephohlsbach:['parentsrose',380],
+  deuxfilleulsursula:['parentsrose',381],
+  deuxjosephohlsbach:['parentsrose',382],
+  quatreousix:['parentsrose',383],
+  michaeldohlsbach:['parentsrose',384],
   nocesparis:['crouvoisier',8],
   genin:['crouvoisier',9],
   saline:['crouvoisier',10],
@@ -3670,6 +3752,26 @@ function mangPaths(){
     <div class="saar-pair linked">${line([965230,965237,965303,965305])}${line([676,338,965333,965306])}</div>
     <div class="metzen-union">Mariés le 5 février 1832</div>
     <div class="local-child">${node(965307)}<small>Époux d’Anna Hamm</small></div>
+  </figure>`;
+}
+function reutlerPaths(index){
+  const node=([id,label])=>`<button class="under" data-relative="${id}">${e(nameOf(relatives[id]))}${label?`<small>${e(label)}</small>`:''}</button>`;
+  const line=steps=>`<div>${steps.map(step=>`<div>${step.map(node).join('')}</div>`).join('')}</div>`;
+  const [title,heads,left,right]=({
+    174:['Les maris des sœurs Kreis',null,
+      [[[971511,'Né en 1698']],[[971519,'Sa fille, 1736']],[[971521,'Son petit-fils, 1763'],[971525,'Mariage en 1790']]],
+      [[[971514,'Née en 1709']],[[971556,'Son fils, 1739'],[971524,'Mariage en 1766']]]],
+    182:['Mariés le même jour à Völklingen',[[971540],[971542]],
+      [[[971616,'Le frère, né en 1746'],[971621,'Son épouse']]],
+      [[[971554,'La sœur, née en 1751'],[971548,'Son époux']]]],
+    187:['Deux cousins de Völklingen et de Wehrden',[[971534],[971535]],
+      [[[971590,'Né en 1698']],[[971594,'Völklingen, 1730']],[[965876,'Né en 1758']],[[965875,'Épouse Rupprecht']]],
+      [[[971538,'Né en 1711']],[[971556,'Wehrden, 1739']],[[971567,'Née en 1769']],[[971576,'Épouse Menzler']]]]
+  })[index];
+  return `<figure class="local-tree metzen saar-paths">
+    <figcaption><strong>${title}</strong><span>${index===174?'Deux lignées issues de la fratrie Gretz':'Filiations proposées dans les relevés de Sarre'}</span></figcaption>
+    ${heads?`<div class="saar-head">${heads.map(node).join('')}</div>`:''}
+    <div class="saar-pair${heads?' linked':''}">${line(left)}${line(right)}</div>
   </figure>`;
 }
 function saarPaths(estate){
@@ -5155,6 +5257,70 @@ function dossier(key,section) {
        ${key==='parentsrose'&&i===371?lucienRecords('galerie1833'):''}
        ${key==='parentsrose'&&i===364?lucienRecords('cinqfilleuleszapf'):''}
        ${key==='originesleydinger'&&i===175?lucienRecords('jumellescrauser'):''}
+       ${key==='sarre'&&[166].includes(i)?dossierLink('sarre','Le répertoire',162):''}
+       ${key==='sarre'&&[162].includes(i)?dossierLink('sarre','La note en marge',163):''}
+       ${key==='sarre'&&[163].includes(i)?dossierLink('sarre','Un marié en 1687',164):''}
+       ${key==='sarre'&&[164].includes(i)?dossierLink('sarre','Le lieu d’origine',165):''}
+       ${key==='sarre'&&[165].includes(i)?dossierLink('sarre','Les quatre enfants',166):''}
+       ${key==='sarre'&&[170].includes(i)?dossierLink('sarre','Hartmann et Maria',167):''}
+       ${key==='sarre'&&[167].includes(i)?dossierLink('sarre','Wolff et Barbel',168):''}
+       ${key==='sarre'&&[168].includes(i)?dossierLink('sarre','Maria ou Mergen',169):''}
+       ${key==='sarre'&&[169].includes(i)?dossierLink('sarre','La mère d’Elisabeth',170):''}
+       ${key==='sarre'&&[175].includes(i)?dossierLink('sarre','Les deux foyers',171):''}
+       ${key==='sarre'&&[171].includes(i)?dossierLink('sarre','Les sept baptêmes',172):''}
+       ${key==='sarre'&&[172].includes(i)?dossierLink('sarre','La Petite-Pierre',173):''}
+       ${key==='sarre'&&[173].includes(i)?dossierLink('sarre','Les deux sœurs Kreis',174):''}
+       ${key==='sarre'&&[174].includes(i)?dossierLink('sarre','Le baptême du 1ᵉʳ janvier',175):''}
+       ${key==='sarre'&&[184].includes(i)?dossierLink('sarre','Le 29 février',176):''}
+       ${key==='sarre'&&[176].includes(i)?dossierLink('sarre','Les enfants Franz',177):''}
+       ${key==='sarre'&&[177].includes(i)?dossierLink('sarre','Deux Anna Elisabetha',180):''}
+       ${key==='sarre'&&[180].includes(i)?dossierLink('sarre','Le conseil paroissial',181):''}
+       ${key==='sarre'&&[181].includes(i)?dossierLink('sarre','Le 28 avril 1780',182):''}
+       ${key==='sarre'&&[182].includes(i)?dossierLink('sarre','Deux baptêmes en août',183):''}
+       ${key==='sarre'&&[183].includes(i)?dossierLink('sarre','Six enfants Schneider',184):''}
+       ${key==='sarre'&&[192].includes(i)?dossierLink('sarre','La piste de Saanen',178):''}
+       ${key==='sarre'&&[178].includes(i)?dossierLink('sarre','La mère à identifier',179):''}
+       ${key==='sarre'&&[179].includes(i)?dossierLink('sarre','Deux cousins',187):''}
+       ${key==='sarre'&&[187].includes(i)?dossierLink('sarre','Les huit baptêmes',190):''}
+       ${key==='sarre'&&[190].includes(i)?dossierLink('sarre','Les deux prénoms',191):''}
+       ${key==='sarre'&&[191].includes(i)?dossierLink('sarre','Le tisserand de lin',192):''}
+       ${key==='sarre'&&[189].includes(i)?dossierLink('sarre','Les enfants de Maria Dorothea',185):''}
+       ${key==='sarre'&&[185].includes(i)?dossierLink('sarre','Le deuil des Kläs',186):''}
+       ${key==='sarre'&&[186].includes(i)?dossierLink('sarre','Les noces de deux sœurs',188):''}
+       ${key==='sarre'&&[188].includes(i)?dossierLink('sarre','Trois Georg Franz',189):''}
+       ${key==='sarre'&&[141,76].includes(i)?dossierLink('sarre','Le répertoire de Laupen',162):''}
+       ${key==='sarre'&&[143].includes(i)?dossierLink('sarre','Le nom du beau-père',165):''}
+       ${key==='sarre'&&[144].includes(i)?dossierLink('sarre','La fratrie proposée',166):''}
+       ${key==='sarre'&&[76,77,165].includes(i)?dossierLink('sarre','Hartmann et Maria',167):''}
+       ${key==='sarre'&&[76,143,166].includes(i)?dossierLink('sarre','Les frères et sœurs d’Elisabeth',172):''}
+       ${key==='sarre'&&[71,77].includes(i)?dossierLink('sarre','Deux lectures pour Anna Catharina',170):''}
+       ${key==='sarre'&&[167].includes(i)?dossierLink('sarre','Les deux foyers',171):''}
+       ${key==='sarre'&&[172].includes(i)?dossierLink('sarre','Le fils de Maria Elisabeth',176):''}
+       ${key==='sarre'&&[172,174].includes(i)?dossierLink('sarre','Le foyer de Maria Dorothea',185):''}
+       ${key==='sarre'&&[173].includes(i)?dossierLink('sarre','Le jour de l’an',175):''}
+       ${key==='sarre'&&[174,185,188].includes(i)?dossierLink('sarre','Deux cousins à distinguer',187):''}
+       ${key==='sarre'&&[187].includes(i)?dossierLink('sarre','Le mariage des filles Kreis',174):''}
+       ${key==='sarre'&&[67,68].includes(i)?dossierLink('sarre','Les deux Anna Elisabetha',180):''}
+       ${key==='sarre'&&[174,181,185].includes(i)?dossierLink('sarre','Reutler en Suisse',178):''}
+       ${key==='sarre'&&[179].includes(i)?dossierLink('sarre','Deux pêcheurs de Völklingen',71):''}
+       ${key==='sarre'&&[178].includes(i)?dossierLink('sarre','Le conseil paroissial',181):''}
+       ${key==='sarre'&&[187].includes(i)?dossierLink('sarre','Les deux sœurs',188):''}
+       ${key==='sarre'&&[192].includes(i)?dossierLink('sarre','Les filles de Katharina',155):''}
+       ${key==='sarre'&&[151,153,155].includes(i)?dossierLink('sarre','Le frère tisserand',192):''}
+       ${key==='sarre'&&[182].includes(i)?dossierLink('sarre','Le premier mariage de Christian',184):''}
+       ${key==='sarre'&&[135,138,139,159,160,194].includes(i)?dossierLink('sarre','Les témoins en 1662',193):''}
+       ${key==='sarre'&&[82,135,138,193].includes(i)?dossierLink('sarre','Le registre de Längenfeld',194):''}
+       ${key==='sarre'&&[193].includes(i)?dossierLink('sarre','Les deux mariés du nom de Jacob',159):''}
+       ${key==='parentsrose'&&[384].includes(i)?dossierLink('parentsrose','Le mariage de Joseph',380):''}
+       ${key==='parentsrose'&&[380].includes(i)?dossierLink('parentsrose','Les filleuls d’Ursula',381):''}
+       ${key==='parentsrose'&&[381].includes(i)?dossierLink('parentsrose','Les homonymes',382):''}
+       ${key==='parentsrose'&&[382].includes(i)?dossierLink('parentsrose','Les chiffres du curé',383):''}
+       ${key==='parentsrose'&&[383].includes(i)?dossierLink('parentsrose','Les deux Michael',384):''}
+       ${key==='parentsrose'&&[366,367,377].includes(i)?dossierLink('parentsrose','Joseph, le fils né en 1799',380):''}
+       ${key==='parentsrose'&&[365,366].includes(i)?dossierLink('parentsrose','Les deux filleuls d’Ursula',381):''}
+       ${key==='parentsrose'&&[366].includes(i)?dossierLink('parentsrose','La lecture de l’âge',383):''}
+       ${key==='parentsrose'&&[380,383,384].includes(i)?dossierLink('parentsrose','Le foyer de Theresia Bauer',366):''}
+       ${key==='sarre'&&[174,182,187].includes(i)?reutlerPaths(i):''}
        ${key==='fratries'&&i===0?dossierLink('journaux','La naissance de Lucien dans le journal',0):''}
        ${key==='fratries'&&i===2?dossierLink('journaux','Émile René dans la presse',1):''}
        ${key==='fratries'&&i===7?dossierLink('journaux','La restauration à Forbach',45):''}

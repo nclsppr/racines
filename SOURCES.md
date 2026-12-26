@@ -2437,7 +2437,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SFL43 | [Rudolf Klein • Vorfahrenliste, p. 43, nos 4864 à 4867, Hans Kurtz dit Fischer et Hans Peden](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=43) | 5 |
 | SFB86 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 86, Augustin et Johann Eberhard](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=86) | 3 |
 | SFB194 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 194, les trois épouses de Valentin](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=194) | 3 |
-| SFB235 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 235, les Kurtz de Völklingen, Maria Kurtz et Hartmann Gretz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) | 10 |
+| SFB235 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 235, les Kurtz de Völklingen, Maria Kurtz et Hartmann Gretz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) | 11 |
 | SFB270 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 270, Daniel et Elisabeth Lützenburger, Anna Katharina et Hans Georg Gretz](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=270) | 4 |
 | SFB362 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 362, Katharina Rücken, Konrad Kurtz et les Rupert d’Ensdorf](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=362) | 6 |
 | SFP122 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 122, Else Schneider](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=122) | 2 |
@@ -2519,7 +2519,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RSRB246 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 246, Hermann Leinenbach et ses deux unions, Johann Leinenbach et Anna Maria Neu](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=246) | 4 |
 | RSRB247 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 247, les deux unions de Simon Leinenbach, avec Margaretha Thönes puis Anna Gill](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=247) | 3 |
 | RSRB290 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 290, Elisabeth Mayer et Hermann Leinenbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=290) | 2 |
-| RSRB146 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 146, les deux épouses de Hans Georg Gretz et la date problématique du mariage de Hartmann](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=146) | 3 |
+| RSRB146 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 146, les deux épouses de Hans Georg Gretz et la date problématique du mariage de Hartmann](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=146) | 7 |
 | RSRB212 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 212, les Klicker de Sarrebruck et les unions de 1661 et 1685](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=212) | 4 |
 | RSRB119 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 119, Anna Maria Führer et les deux unions de Hans, originaire de Sarralbe](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=119) | 3 |
 | RSRB205 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 205, Georg Kirch et Gertrud Luxenburger, les deux Michael Kirch](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=205) | 4 |
@@ -2556,8 +2556,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RSR1389 | [Geneanet • Kurt Grathwohl, Elisabeth Catharina Gretz et ses quatre enfants](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=elisabeth+catharina) | 5 |
 | RSR2778 | [Geneanet • Kurt Grathwohl, Hans Georg Gretz et ses deux familles](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hans+georg) | 3 |
 | RSR2779 | [Geneanet • Kurt Grathwohl, Anna Catharina Lützenburger, inhumation de 1730](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=anna+catharina) | 3 |
-| RSR5556 | [Geneanet • Kurt Grathwohl, Hartmann Gretz, famille de Völklingen I n° 508](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hartmann) | 1 |
-| RSR5557 | [Geneanet • Kurt Grathwohl, Mergen Kurtz, dates incompatibles avec celles de son père supposé](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=mergen) | 1 |
+| RSR5556 | [Geneanet • Kurt Grathwohl, Hartmann Gretz, famille de Völklingen I n° 508](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hartmann) | 2 |
+| RSR5557 | [Geneanet • Kurt Grathwohl, Mergen Kurtz, dates incompatibles avec celles de son père supposé](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=mergen) | 2 |
 | RSR11114 | [Geneanet • Kurt Grathwohl, Theobald Kurtz, décès vers 1610 et fille prénommée Mergen](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=theobald) | 1 |
 | RSR1390 | [Geneanet • Kurt Grathwohl, Johann Andreas Klicker, époux d’Anna Elisabeth Kurtz en 1727](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&oc=2&p=johann+andreas) | 3 |
 | RSR2780 | [Geneanet • Kurt Grathwohl, Johann Andreas Klicker, baptisé en 1662 à Sarrebruck, trois mariages](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&oc=1&p=johann+andreas) | 5 |
@@ -5484,7 +5484,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SRX1 | [Eherold • Rupprecht de Laupen, notice héraldique n° 85449, armes adoptées le 19 octobre 1984](https://eherold.org/emblem/wappen-rupprecht/) | 1 |
 | SRX2 | [Commune de Laupen • reproductions des registres du canton de Berne, rubrique Kultur](https://laupen.ch/leben/kultur/) | 1 |
 | SRX3 | [Staatsarchiv des Kantons Bern • K Laupen 1, baptêmes, vues 138 et 139, années 1692 et 1693, entrée à identifier](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=138) | 1 |
-| SRX4 | [Généalogie Schlimm • liste d’ascendance, p. 10, deux générations Rupprecht à Völklingen](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) | 3 |
+| SRX4 | [Généalogie Schlimm • liste d’ascendance, p. 10, deux générations Rupprecht à Völklingen](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) | 12 |
 | SRX5 | [Rudolf Klein • Descendance de Hans Conrad Reppert, p. 190, n° 1461, Maria Katharina Klicker, Johann Nicolaus Rupprecht et leurs parents](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190) | 7 |
 | SRX6 | [Rudolf Klein • Descendance de Hans Conrad Reppert, p. 248, n° 1870, les enfants du couple Kurtz et Rupprecht](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=248) | 5 |
 | SRX7 | [Rudolf Klein • Descendance de Hans Conrad Reppert, p. 355, n° 2701, les enfants de Johann Andreas Rupprecht et d’Anna Dorothea Kurtz](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=355) | 1 |
@@ -5688,7 +5688,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CH28 | [Archives d’Alsace • Riedseltz, mariage de François Charles Fix et Anne Marie Klein, 29 janvier 1843, acte n° 4, vue 4 à droite](https://archives67.alsace.eu/ark:/78665/2060096/dao/0/4) | 3 |
 | CH29 | [Archives d’Alsace • Riedseltz, naissance d’Anne Marie Klein, 11 mai 1809, acte n° 27, vue 7 en bas à droite](https://archives67.alsace.eu/ark:/78665/2059855/dao/0/7) | 3 |
 | SFT212 | [Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 212, mariages, 14 janvier 1655, Abraham Schöpff et Elisabeth Santerin, deuxième acte de janvier à gauche](https://matriken.tirol.gv.at/view/701337) | 2 |
-| SFT215 | [Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 215, mariages, deux Jacob Mang en 1661 et en janvier 1662, à droite, p. 69](https://matriken.tirol.gv.at/view/701344) | 1 |
+| SFT215 | [Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 215, mariages, deux Jacob Mang en 1661 et en janvier 1662, à droite, p. 69](https://matriken.tirol.gv.at/view/701344) | 2 |
 | SFT101 | [Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 101, baptême de Maria, septembre 1665, à droite](https://matriken.tirol.gv.at/view/699485) | 0 |
 | SFT103 | [Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 103, baptême de Daniel, 22 novembre 1666, à droite](https://matriken.tirol.gv.at/view/699487) | 0 |
 | SFT107 | [Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 107, baptêmes de deux Henricus Mang, juillet et août 1668, à gauche](https://matriken.tirol.gv.at/view/699501) | 0 |
@@ -6579,6 +6579,59 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | WYP14 | [Archives de la Moselle • Schalbach, film 1331653, repère 28, avril 1711, George Schirman et Margueritte Pieffer, veuve de Grégoire Onderainer · extrait du registre reproduit par Wm. L. Gann](https://houseofgann.com/genealogy/showmedia.php?mediaID=1422&medialinkID=1455) | 6 |
 | WYP15 | [Archives d’Alsace • Weyer, 3 E 528/1, vue 49, 14 octobre 1684, Georg Friderich et Elisabetha, deux pères appelés Oswalt · extrait du registre reproduit par Wm. L. Gann](https://houseofgann.com/genealogy/showmedia.php?mediaID=539&medialinkID=571) | 3 |
 | WYP16 | [Wm. L. Gann • Anne Marguerite Pfeiffer, deux mariages, la fiche indique le 14 avril 1711 et la transcription le 17](https://houseofgann.com/genealogy/getperson.php?personID=I2617&tree=WLGann) | 2 |
+| VRG1 | [Archives de l’État de Berne • Laupen, K Laupen 1, vue 181, index des baptêmes de 1675 à 1703, rubrique Ruprecht](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=181) | 1 |
+| VRG2 | [Archives de l’État de Berne • Laupen, K Laupen 1, vue 129, p. 17, Hans Heinrich Ruprecht, 4 février 1683 et mention en marge](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=129) | 1 |
+| VRG3 | [Archives de l’État de Berne • Laupen, K Laupen 1, vue 163, mariages de Steffan Ruprecht en 1679 et de Hanns Heinrich en 1687](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=163) | 1 |
+| VRG4 | [Archives de l’État de Berne • Laupen, K Laupen 1, Elisabeth, fille de Steffan et de Maria Balmer, 3 février 1688](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=134) | 0 |
+| VRG6 | [Archives de l’État de Berne • Laupen, K Laupen 1, vue 145, Anna Catherina, fille de Heinrich et Ursula, 3 septembre 1699](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=145) | 0 |
+| VRG7 | [Archives de l’État de Berne • Laupen, K Laupen 1, vue 139, p. 34, enfant de Stephan Ruprecht et Maria Balmer en 1693](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=139) | 1 |
+| VRG8 | [Archives de l’État de Berne • Laupen, K Laupen 1, vue 141, Abraham, 19 juin 1696](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=141) | 0 |
+| VRG9 | [Archives de l’État de Berne • Laupen, K Laupen 1, vue 142, Andreas, 7 novembre 1697](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=142) | 0 |
+| VRG11 | [Archion • Église évangélique de Rhénanie, Völklingen, volume 268717, mariages et confirmations, notice du registre](https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268717?cHash=36a9548f47743dd5a4aa21c6969b94e0) | 2 |
+| VRG12 | [Archion • Église évangélique de Rhénanie, Völklingen, volume 268718, sépultures de 1726 à 1784, notice du registre](https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268718?cHash=84022dfe5ffde54fa5ddbf5fc5064ff4) | 2 |
+| VRG13 | [Diocèse d’Innsbruck • Längenfeld, mariages, MF 0797-4, vue 4, année 1631](https://matriken.tirol.gv.at/view/371552) | 2 |
+| VRG40 | [Diocèse d’Innsbruck • Längenfeld, catalogue des registres, premier livre des baptêmes en 1626](https://matriken.tirol.gv.at/portal/searchresult.php?searcharea=portal&category=3251) | 1 |
+| VRG14 | [Saarstraßentreffen 2009 • Notice sur les familles Grätz et Rupprecht de Völklingen, mariage du 19 avril 1718 et origine suisse](https://www.yumpu.com/de/document/view/9933386/saarstrassentreffen-2009-saar-ahnen-klein) | 5 |
+| VRG15 | [Ancestry • Arbres publics, Hanß Heinrich Rupprecht et Elisabeth Catharina Gretz, liste des quatre enfants](https://www.ancestry.com/genealogy/records/han%C3%9F-heinrich-rupprecht-24-216lxth) | 3 |
+| VRG16 | [Geneanet • Kurt Grathwohl, Johann Georg Gretz baptisé en 1701, les deux foyers de son père](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=johann+georg) | 5 |
+| VRG17 | [Geneanet • rzender, Johann Georg Gretz dit Gretzinger et Gertrud, métier proposé et ascendance](https://gw.geneanet.org/rzender?lang=en&n=gretz&p=johann+georg) | 5 |
+| VRG18 | [Geneanet • dmw, Anna Catharina Gretz, sa fratrie et ses quatre grands-parents proposés](https://gw.geneanet.org/dmw?lang=en&n=gretz&p=anna+catharina) | 5 |
+| VRG19 | [Rudolf Klein • Familienbuch, p. 164, n° 2021, Nickel Barthel et Anna Catharina Gretz, fille de Hartmann et Maria](https://www.saar-ahnen-klein.de/Familienbuecher/FAM_%20BUCH_Alle_Personen.pdf#page=164) | 3 |
+| VRG20 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 236, Theobald Kurtz dit Cläsen-Debold et Elisabeth Clesen](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=236) | 1 |
+| VRG21 | [Généalogie Schlimm • Liste par numéros, p. 10, cases 2650 et 2651, époux Gretz](https://www.rschlimm.de/ahnen/Ahnen_Schlimm_n_Kekule.pdf#page=10) | 6 |
+| VRG22 | [Geneanet • Peter Iványi Lauterbach, index Anna, Lützenburger née en 1655, épouse Gretz](https://gw.geneanet.org/petur?lang=en&m=P&v=anna) | 4 |
+| VRG23 | [Rudolf Klein • Reutler, p. 90, nos 730 et 731, de Saanen à Wehrden, mariages Kurtz et Lützenburger](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) | 6 |
+| VRG24 | [Rudolf Klein • Reutler, p. 92, nos 737 à 740, les foyers Schneider, Gretz et Schuhmacher](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) | 6 |
+| VRG25 | [Rudolf Klein • Reutler, p. 93, notices 742 à 746, les deux Anna Margaretha, les Franz et les Kläs](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=93) | 0 |
+| VRG26 | [Rudolf Klein • Reutler, p. 94, n° 747, Johann Georg, Anna Magdalena Kreis et leurs enfants](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=94) | 0 |
+| VRG27 | [Rudolf Klein • Reutler, p. 96, nos 758 et 760, les sœurs Reutler, mariages Franz et Kreis](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=96) | 0 |
+| VRG28 | [Rudolf Klein • Franz, p. 198, n° 1595, deuxième union de Georg Franz et six enfants](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=198) | 0 |
+| VRG29 | [Rudolf Klein • Kunkel, p. 129, mariage de Johann Conrad Gretz le 12 avril 1735 et naissance de Maria Johannetta](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kunkel%20Heinrich%201580-1623.pdf#page=129) | 3 |
+| VRG30 | [Rudolf Klein • Kurtz, p. 96, n° 800, Maria Johannetta Gretz, ses parents et son mariage avec Johann Adam Hausknecht](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kurtz%20Hans%201510-.pdf#page=96) | 0 |
+| VRG32 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 158, Hausknecht, de Lützelstein à Völklingen](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=158) | 0 |
+| VRG33 | [Rudolf Klein • Franz, arbre descendant, p. 181, Hans Jacob, Maria Elisabeth Anna Gretz et deux de leurs enfants](https://www.ahnen-im-saarland.de/Nachfahren/Franz%20Cuntz-1570.pdf#page=181) | 0 |
+| VRG34 | [Rudolf Klein • Franz, p. 192, n° 1553, Johann Peter Franz et Anna Catharina Reutler, mariage du 15 mai 1753](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=192) | 3 |
+| VRG36 | [Verein für Heimatkunde im Landkreis Saarlouis • Püttlingen et Altenkessel, index p. 458, Gertrud épouse Gretz, morte en 1690](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=458) | 1 |
+| VRG37 | [Verein für Heimatkunde im Landkreis Saarlouis • Püttlingen et Altenkessel, index p. 226, les enfants Gretz et les noces de 1718](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=226) | 1 |
+| VRG41 | [Rudolf Klein • Kunkel, p. 59, n° 505, Johann Adam Hausknecht, cultivateur, Maria Katharina Kreis et leurs enfants](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kunkel%20Heinrich%201580-1623.pdf#page=59) | 0 |
+| VRG42 | [Rudolf Klein • Franz, p. 195, n° 1579, Johann Sebastian Franz et Anna Catharina Schuhmacher](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=195) | 0 |
+| VRG45 | [Rudolf Klein • Franz, p. 196, Anna Katharina Elisabetha Franz et Johann Sebastian Reutler, mariage de 1787](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=196) | 0 |
+| VRG43 | [Rudolf Klein • Reutler, p. 95, nos 753 et 754, deux Johann et deux foyers](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=95) | 0 |
+| VRG44 | [Rudolf Klein • Reutler, p. 91, famille 732, Christian Reutler, Anna Gertrud Wolf et leurs enfants](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) | 0 |
+| VRG46 | [Rudolf Klein • Reutler, p. 98, n° 770, les deux couples de parents des mariés du 10 octobre 1815](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=98) | 0 |
+| VRG47 | [Rudolf Klein • Reutler, p. 97, Johann Sebastian, cultivateur et tisserand, et son épouse Margaretha Elisabetha Kreis](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=97) | 0 |
+| JWO1 | [Staatsarchiv Freiburg • Gengenbach, n° 44, p. 224, mariage de Joseph Wüßler et Justina Armbruster, 10 novembre 1842](https://www.landesarchiv-bw.de/plink/?f=5-482261-245) | 0 |
+| JWO2 | [Staatsarchiv Freiburg • Gengenbach, table des mariages de 1842, Wüßler n° 44](https://www.landesarchiv-bw.de/plink/?f=5-482261-249) | 0 |
+| JWO3 | [Staatsarchiv Freiburg • Gengenbach, n° 164, p. 96, naissance et baptême de Wilhelm Wüßler, 27 septembre 1845](https://www.landesarchiv-bw.de/plink/?f=5-482261-444) | 0 |
+| JWO5 | [Staatsarchiv Freiburg • Gengenbach, n° 128, p. 145, décès de Wilhelm Wüßler, 30 octobre 1845](https://www.landesarchiv-bw.de/plink/?f=5-482261-479) | 0 |
+| JWO6 | [Staatsarchiv Freiburg • Gengenbach, table des décès de 1845, Wüßler](https://www.landesarchiv-bw.de/plink/?f=5-482261-483) | 0 |
+| JWO7 | [Staatsarchiv Freiburg • Gengenbach, n° 171, p. 153, Elisabeth, fille de Joseph Wüßler et Justina Armbruster, 16 novembre 1846](https://www.landesarchiv-bw.de/plink/?f=5-482262-29) | 0 |
+| JWO8 | [Staatsarchiv Freiburg • Gengenbach, n° 228, p. 61, Carolina Wüßler d’Ohlsbach, 30 décembre 1843](https://www.landesarchiv-bw.de/plink/?f=5-482261-291) | 0 |
+| JWO9 | [Staatsarchiv Freiburg • Gengenbach, n° 160, baptême de 1843, foyer homonyme à Strohbach](https://www.landesarchiv-bw.de/plink/?f=5-482261-309) | 0 |
+| JWO10 | [Staatsarchiv Freiburg • Gengenbach, n° 107, baptême de 1850, Strohbach](https://www.landesarchiv-bw.de/plink/?f=5-482262-533) | 0 |
+| JWO11 | [Staatsarchiv Freiburg • Gengenbach, p. 41, décès de 1836, comparaison des chiffres du rédacteur](https://www.landesarchiv-bw.de/plink/?f=5-482260-205) | 0 |
+| JWO12 | [Staatsarchiv Freiburg • Gengenbach, p. 29, n° 74, Michael Wüßler, 7 août 1823](https://www.landesarchiv-bw.de/plink/?f=5-482259-257) | 0 |
+| JWO14 | [Filae • Enfants Wüßler de Joseph et Justina Armbruster, 1842–1855, recherche complémentaire à l’état civil](https://www.filae.com/search?ln=W*ler&ffn=Jos*&mln=Armbruster&mfn=Justina&sy=1842&ey=1855) | 0 |
 
 ## Pistes annexes
 

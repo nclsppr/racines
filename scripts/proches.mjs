@@ -232,7 +232,7 @@ for(const [id,who,parents] of [[969303,26,[969006,969300]],[969359,27,[969350,96
  assert(kinWarning(familyTrail.get(id)).includes('Rose'));
  assert(bondOf(id).includes('pourrait concerner'));
 }
-for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969683)){
+for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969689)){
  assert(familyTrail.get(id).possible,'Lien à Rose à vérifier pour '+id);
  assert([...Object.values(kinSections),...Object.values(kinzigChildren)].some(ids=>ids.includes(id)),'Récit à relier pour '+id);
 }
@@ -285,6 +285,29 @@ assert.deepEqual(parentsOf(969649),[969548,969541]);
 assert.deepEqual(parentsOf(969636),[969629,969623]);
 assert.deepEqual(parentsOf(969656),[969400,969401]);
 assert.deepEqual(parentsOf(969664),[969400,969401]);
+
+// Une date de confirmation incompatible ne doit pas fusionner les deux cousins.
+assert.deepEqual(parentsOf(971594),[971590,971591]);
+assert.deepEqual(parentsOf(971556),[971538,971514]);
+assert.deepEqual(parentsOf(965876),[971594,971601]);
+assert.deepEqual(parentsOf(971539),[2774,2775]);
+assert.notEqual(relatives[971539].born,relatives[965300].born);
+assert.deepEqual(childrenOf(971524),[971567,971568,971569]);
+assert.deepEqual(childrenOf(965876),[971610,965875,971612,971614]);
+assert.deepEqual(parentsOf(971554),[971540,971542]);
+assert.deepEqual(parentsOf(969684),[969669,969670]);
+for(const id of [969687,969688]){
+  assert.deepEqual(parentsOf(id),[969684,969685]);
+  assert.equal(kinship.get(id).get(969384).role,'Marraine');
+  assert.equal(kinship.get(id).get(969689).role,'Parrain');
+}
+assert(!disputed.has(969684));
+for(const [lo,hi] of [[971500,971625],[969684,969689]]){
+  for(let id=lo;id<=hi;id++){
+    assert(Object.values(kinSections).some(ids=>ids.includes(id)),'Fiche sans récit pour '+id);
+    assert(familyTrail.get(id).possible,'Lien à vérifier pour '+id);
+  }
+}
 assert.deepEqual(parentsOf(969658),[969659,969660]);
 assert.deepEqual(parentsOf(969677),[969412,969411]);
 assert.deepEqual(parentsOf(969678),[969412,969411]);

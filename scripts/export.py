@@ -538,6 +538,7 @@ def extra_unions(n):
     for f,dad,mum,*_ in parentes.unions:
         if n in (dad,mum):raw(f'1 FAMS @F{f}@')
 
+death_refs[11112]=['RSRB146']
 for n in sorted(ppl):
     p=ppl[n]
     person(n,p['given'],p['surname'],'M' if n==1 or n%2==0 else 'F',n in (1,3,7),'Willy' if n==4 else '')
@@ -1199,7 +1200,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960471 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969683 and not 969700<=i<=969724 and not 965812<=i<=965948
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960471 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969724 and not 965812<=i<=965948 and not 971500<=i<=971625
             and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
@@ -1293,7 +1294,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==965863:event('BURI','19 MAR 1776',parentes.VO,['SRX6'])
     if i==965871:event('BAPM','25 JUN 1772','Malstatt (Sarre)',['SRX8'])
     if i==965872:event('BAPM','1 SEP 1802','Kölln (Sarre)',['SRX8'])
-    if i==965877:event('CONF','1772',parentes.VO,['SRX8'])
+    if i==965877:event('CONF','1772',parentes.VO,['SRX8','VRG46'])
+    for record in parentes.voelklingen.events.get(i,()):event(*record)
     for record in parentes.teterchen_events.get(i,()):event(*record)
     for record in parentes.kinzig.events.get(i,()):event(*record)
     if i==969001:event('BAPM','14 SEP 1847',birth[1],['BWF1'])
@@ -1605,6 +1607,10 @@ beauraing_order={
 }
 def extra_children(f):
     children=[i for i,parents,*_ in parentes.people if f==parents]
+    if f in parentes.voelklingen.order:
+        order=parentes.voelklingen.order[f]
+        assert sorted(children)==sorted(order)
+        children=list(order)
     if f in parentes.kinzig.order:
         order=parentes.kinzig.order[f]
         assert sorted(children)==sorted(order)
@@ -1652,6 +1658,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
         cite(['RSRT374'],2)
     extra_children(f)
     if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303):event('MARR',when,where,ref.split())
+    if when and (971700<=f<=971742 or f in (964287,964288)):
+        text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les relevés de Sarre.')
     if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.')
     if when and 970047<=f<=970065:

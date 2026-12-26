@@ -207,6 +207,14 @@ Dans [le baptême de Theresia en 1868](https://www.landesarchiv-bw.de/plink/?f=5
 
 À Mittelbach, [le décès n° 95 de Johannes Armbruster](https://www.landesarchiv-bw.de/plink/?f=5-482262-457), veuf de 70 ans le 29 mai 1850, correspond au nom et au hameau du mari de Christina Boschert. L’acte ne nomme ni sa femme ni ses parents. Le rattachement exige donc une autre pièce.
 
+### La famille du vigneron d’Ohlsbach
+
+[Le mariage du 10 novembre 1842](https://www.landesarchiv-bw.de/plink/?f=5-482261-245), n° 44 à Gengenbach, situe la naissance de Joseph Wüßler au 7 janvier 1799. Il est fils de Michael Wüßler et de Theresia Bauer, tous deux décédés. Sa femme Justina Armbruster est fille de Jakob, vigneron à Ohlsbach. Son acte de naissance reste à retrouver pour vérifier le nom de sa mère.
+
+[Le décès de Theresia Bauer](https://www.landesarchiv-bw.de/plink/?f=5-482260-203) le 2 août 1836 à quatre heures du matin est suivi de son inhumation le 4. Le tracé de ces deux chiffres permet de lire 64 ans. Le témoin Joseph Wüßler pourrait être son fils. Le registre ne le précise pas. Le prénom de Michael revient dans les décès de 1821 et 1823. Celui de 1823 est veuf de Magdalena.
+
+[Le baptême de Wilhelm](https://www.landesarchiv-bw.de/plink/?f=5-482261-444) le 27 septembre 1845 nomme Ursula Baier et le tisserand Andreas Harter. La mention en marge renvoie au [décès du 30 octobre](https://www.landesarchiv-bw.de/plink/?f=5-482261-479). Le 16 novembre 1846, on retrouve [les deux mêmes noms auprès d’Elisabeth](https://www.landesarchiv-bw.de/plink/?f=5-482262-29). La profession du mari d’Ursula, cordonnier, aide à retrouver son foyer. [Ces enfants](https://racines.pieper.fr/#deuxfilleulsursula) restent distincts de ceux du Joseph de Strohbach. Le rattachement de la famille à l’ascendance de Rose dépend encore de l’identification d’Anne Wussler.
+
 ### Les deux Michael de Haigerach et de Schwärzenbach
 
 Les deux familles se rejoignent au mariage de Magnus et de Theresia en 1828. La place de Georg Walter de Berghaupten dans l’ascendance de Rose attend encore une pièce donnant ses parents.

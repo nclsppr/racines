@@ -1390,7 +1390,7 @@ Sources · REC1
 
 Guillaume Breyer et Marie Kupper sont les parents les plus probables. Les actes remontent aux familles de Siersthal, Merlebach et Seingbouse. Par les ascendants de Joséphine, trois chemins mènent à une piste en Saxe, jusqu’à seize générations possibles en comptant Yvette.
 
-**Parenté à vérifier.** Filiation probable. Les 527 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
+**Parenté à vérifier.** Filiation probable. Les 531 fiches qui dépendent de ce lien sont hachurées dans l’arbre. Les générations les plus anciennes proviennent d’arbres à vérifier.
 
 ### Ce que l’on sait d’Yvette
 
@@ -4544,9 +4544,9 @@ Sources · [RSRP113](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=113) �
 
 ### Dix ans après la mort de son père ?
 
-Les index de Bous et de Püttlingen donnent deux épouses à Hans Georg Gretz, Gertrud puis Anna Catharina Lützenburger. Selon Kurt Grathwohl, Elisabeth Catharina serait issue de la seconde union. En remontant encore, on rencontre une anomalie. La mère proposée pour Hans Georg, Mergen Kurtz, serait née en 1620, dix ans après la mort présumée de son père Theobald. Bous place en outre le mariage de Hartmann Gretz avec Maria Kurtz avant 1622, quand Grathwohl donne 1640 et le prénom Mergen. La lignée s’arrête à Hans Georg.
+Les généalogies divergent sur les dates de Maria, dite Mergen. Grathwohl propose une naissance en 1620, dix ans après la mort présumée de son père Theobald. D’autres font naître Mergen en 1609 ou situent le décès du père après 1625. Ces versions permettent de comprendre comment les arbres ont été construits. Elles ne suffisent pas à relier Mergen à Theobald. Sa place auprès de Hartmann Gretz est une hypothèse distincte.
 
-Sources · [RSRB146](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=146) · [RSRP41](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41) · [SFB270](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=270) · [SFB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) · [RSR2778](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hans+georg) · [RSR2779](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=anna+catharina) · [RSR5556](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hartmann) · [RSR5557](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=mergen) · [RSR11114](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=theobald)
+Sources · [RSRB146](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=146) · [RSRP41](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41) · [SFB270](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=270) · [SFB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235) · [RSR2778](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hans+georg) · [RSR2779](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lutzenburger&p=anna+catharina) · [RSR5556](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hartmann) · [RSR5557](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=mergen) · [RSR11114](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=theobald) · [VRG17](https://gw.geneanet.org/rzender?lang=en&n=gretz&p=johann+georg) · [VRG18](https://gw.geneanet.org/dmw?lang=en&n=gretz&p=anna+catharina) · [VRG19](https://www.saar-ahnen-klein.de/Familienbuecher/FAM_%20BUCH_Alle_Personen.pdf#page=164) · [VRG20](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=236) · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10)
 
 ### Trois générations sous le même prénom
 
@@ -4928,9 +4928,9 @@ Sources · [SFT238](https://matriken.tirol.gv.at/view/700374) · [SFT37](https:/
 
 ### Un jour de novembre à Laupen
 
-La notice héraldique Rupprecht et deux généalogies donnent le 28 novembre 1692 pour la naissance de Johann Heinrich à Laupen, dans le canton de Berne. L’index de Püttlingen donne 1693. Les pages du registre bernois à la jonction des deux années sont difficiles à lire. On y voit le nom de Ruprecht dans plusieurs foyers. Il manque encore une entrée où l’on puisse lire ensemble le prénom de l’enfant, la date et les noms de ses parents.
+La notice héraldique Rupprecht et deux généalogies donnent le 28 novembre 1692 pour la naissance de Johann Heinrich à Laupen, dans le canton de Berne. L’index de Püttlingen donne 1693. Au répertoire de Laupen, les seuls Ruprecht de ces deux années se prénomment Samuel et Maria. Le baptême du futur époux d’Elisabeth Catharina reste introuvable dans cette paroisse.
 
-Sources · [SRX1](https://eherold.org/emblem/wappen-rupprecht/) · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) · [SRX5](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190) · [RSRP113](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=113) · [RSR1388](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+heinrich) · [SRX2](https://laupen.ch/leben/kultur/) · [SRX3](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=138)
+Sources · [SRX1](https://eherold.org/emblem/wappen-rupprecht/) · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) · [SRX5](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190) · [RSRP113](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=113) · [RSR1388](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+heinrich) · [SRX2](https://laupen.ch/leben/kultur/) · [SRX3](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=138) · [VRG1](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=181) · [VRG7](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=139)
 
 ### Une rose rouge et une colombe d’or
 
@@ -5051,6 +5051,204 @@ Sources · [SFT107](https://matriken.tirol.gv.at/view/699501) · [SFT215](https:
 À l’automne 1914, le 130ᵉ régiment de réserve se bat au sud-est de Verdun, autour de Combres et d’Herbeuville. August Thiry, réserviste de Wehrden, est légèrement blessé. La liste du 20 avril 1916 le cite encore, dans le même régiment et la même 14ᵉ compagnie, de nouveau légèrement blessé. August Thiery naît à Wehrden en 1888. Sa mère est Margarethe Mathilde, la sœur de Joséphine Sabine. Le prénom, le village et l’âge concordent, mais la liste ne donne pas sa naissance. Ce serait le quatrième petit-enfant de Paul Trunzler touché par cette guerre. Il meurt à 81 ans.
 
 Sources · [VLW15](https://files.genealogy.net/verlustlisten/02234.jpeg) · [VLW16](https://files.genealogy.net/verlustlisten/12141.jpg) · [SF4161](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&p=august) · [SF4159](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=1&p=johann) · [SF4088](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=margarethe+mathilde)
+
+### Le prénom qui manque à Laupen
+
+La table des baptêmes couvre les années 1675 à 1703. Dans la colonne de droite, à Ruprecht, une seule ligne porte le prénom abrégé « Joh. Henricus ». Elle renvoie à la page 17, en 1683. Au bas de la même liste, on passe d’Andreas en 1690 à Samuel en 1692, puis à Maria en 1693. Au registre, les deux derniers ont des parents différents. Ni l’un ni l’autre ne fournit le baptême recherché pour le marié de Völklingen. Une naissance dans les environs ou une omission dans le répertoire restent possibles.
+
+Sources · [VRG1](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=181) · [VRG2](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=129) · [SRX3](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=138) · [VRG7](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=139) · [SRX2](https://laupen.ch/leben/kultur/) · [SRX1](https://eherold.org/emblem/wappen-rupprecht/) · [RSRP113](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=113)
+
+### Le décès indiqué en marge
+
+Le dimanche 4 février 1683, Steffan Ruprecht et Maria Balmer font baptiser Hans Heinrich à Laupen. Les parents se sont mariés dans la paroisse le 3 octobre 1679. On retrouve le nom de Hans Heinrich chez un parrain, Balmer. À côté du baptême, une note serrée semble indiquer un décès le 24 août 1690. L’année reste à relire. Il serait imprudent d’attribuer ces parents à l’homme qui se marie en Sarre en 1718.
+
+Sources · [VRG2](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=129) · [VRG1](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=181) · [VRG3](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=163) · [VRG4](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=134) · [VRG7](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=139)
+
+### Hanns Heinrich est déjà marié en 1687
+
+À gauche de la double page, le mariage de Steffan et de Maria. À droite, sous avril 1687, un autre Hanns Heinrich Ruprecht se marie avec Ursula. Leurs prénoms se retrouvent aux baptêmes d’Abraham en juin 1696, d’Andreas en novembre 1697 et d’Anna Catherina en septembre 1699. Ce marié est déjà adulte cinq ans avant la naissance habituellement attribuée à l’époux d’Elisabeth Catharina Gretz.
+
+Sources · [VRG3](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=163) · [VRG8](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=141) · [VRG9](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=142) · [VRG6](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=145) · [SRX1](https://eherold.org/emblem/wappen-rupprecht/)
+
+### Le village du marié, le nom du beau-père
+
+Une histoire des familles de Völklingen donne le 19 avril 1718. Elle écrit le village du marié « Läupen », en territoire bernois, et présente Elisabeth Catharina comme fille de Hans Georg Grätz, de Völklingen. Le 29 avril figure dans une autre généalogie. Le volume des mariages et le registre des sépultures signalés par Archion permettraient de contrôler le lieu d’origine et l’âge du mari à son décès. Pour ces deux livres, seul le catalogue a été consulté.
+
+Sources · [VRG14](https://www.yumpu.com/de/document/view/9933386/saarstrassentreffen-2009-saar-ahnen-klein) · [VRG11](https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268717?cHash=36a9548f47743dd5a4aa21c6969b94e0) · [VRG12](https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268718?cHash=84022dfe5ffde54fa5ddbf5fc5064ff4) · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) · [RSR1388](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+heinrich) · [RSRP41](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41)
+
+### Deux enfants perdus en 1724 ?
+
+Un arbre public donne quatre enfants à Hans Heinrich et Elisabeth Catharina. Hanß Bastian, né en 1719, et Anna Gerdrauth, née en 1724, seraient tous deux morts en 1724. Johann Nicolaus naît l’année suivante. Une fille prénommée Anna Catharina suit en 1731. Les quatre noms forment une piste de lecture. En particulier, il reste à contrôler l’orthographe de Gerdrauth et à retrouver les deux sépultures de 1724. Le livre des morts signalé ici ne commence qu’en 1726.
+
+Sources · [VRG15](https://www.ancestry.com/genealogy/records/han%C3%9F-heinrich-rupprecht-24-216lxth) · [RSR1389](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=elisabeth+catharina) · [SRX5](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190) · [VRG12](https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268718?cHash=84022dfe5ffde54fa5ddbf5fc5064ff4)
+
+### De Hans Georg à Hartmann
+
+L’étude de Völklingen donne Hartmann pour père possible de Hans Georg. Grathwohl et Schlimm proposent le même couple de parents, Hartmann Gretz et Maria Kurtz. Le livre de Klein les nomme à propos d’une autre enfant, Anna Catharina, épouse de Nickel Barthel. Cette fille apparaît aussi comme tante dans l’arbre de Johann Georg, baptisé en 1701. Les relevés peuvent avoir une source commune. La filiation de Hans Georg reste une hypothèse. Son métier de maître tailleur n’apparaît que dans l’une des généalogies consultées.
+
+Sources · [VRG14](https://www.yumpu.com/de/document/view/9933386/saarstrassentreffen-2009-saar-ahnen-klein) · [VRG19](https://www.saar-ahnen-klein.de/Familienbuecher/FAM_%20BUCH_Alle_Personen.pdf#page=164) · [VRG16](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=johann+georg) · [VRG17](https://gw.geneanet.org/rzender?lang=en&n=gretz&p=johann+georg) · [VRG18](https://gw.geneanet.org/dmw?lang=en&n=gretz&p=anna+catharina) · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) · [RSR5556](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=hartmann) · [RSRB146](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=146)
+
+### Wolff et Barbel à Völklingen
+
+Wolff Gretz et Barbel figurent côte à côte dans l’index de Bous. Le décès de Wolff est antérieur à 1646. Deux arbres les rattachent à Hartmann, l’un sous la forme Gretz et l’autre sous la forme Kretz. La liste Schlimm reprend cette parenté et appelle l’épouse Barbel Gretzin. Elle ne donne pas son nom de naissance. Le couple constitue la génération la plus ancienne proposée ici pour ce patronyme.
+
+Sources · [RSRB146](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=146) · [VRG17](https://gw.geneanet.org/rzender?lang=en&n=gretz&p=johann+georg) · [VRG18](https://gw.geneanet.org/dmw?lang=en&n=gretz&p=anna+catharina) · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10)
+
+### Maria, appelée Mergen
+
+La notice du mariage de sa fille donne les deux prénoms sous la forme « Maria (Mergen) ». Reste une difficulté. L’index de Bous fait mourir Theobald Kurtz, dit Cläsen-Debold, avant 1610 à Burbach. Une naissance de Mergen en 1609 serait compatible, celle de 1620 ne le serait pas. Schlimm, de son côté, place la mort de Theobald après 1625. En l’absence d’un acte qui relie Mergen à Theobald et à Elisabeth Clesen, le chemin s’arrête ici.
+
+Sources · [VRG19](https://www.saar-ahnen-klein.de/Familienbuecher/FAM_%20BUCH_Alle_Personen.pdf#page=164) · [VRG20](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=236) · [VRG17](https://gw.geneanet.org/rzender?lang=en&n=gretz&p=johann+georg) · [VRG18](https://gw.geneanet.org/dmw?lang=en&n=gretz&p=anna+catharina) · [RSR5557](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=mergen) · [RSR11114](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=theobald) · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) · [SFB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235)
+
+### Deux lectures de la place d’Anna Catharina
+
+Chez Schlimm, un tableau remonte d’Anna Catharina Lützenburger à Daniel et Margarethe. Un autre laisse la case 2651, voisine de Hans Georg Gretz, sans nom. Si le premier tableau est juste, Anna Catharina et Elisabeth Lützenburger, épouse de Christoph Kurtz, seraient sœurs. Deux relevés de Klein donnent bien Anna Catharina pour mère d’enfants Gretz, sans y nommer ses propres parents. Les deux lignées restent séparées à cet endroit.
+
+Sources · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) · [VRG21](https://www.rschlimm.de/ahnen/Ahnen_Schlimm_n_Kekule.pdf#page=10) · [VRG22](https://gw.geneanet.org/petur?lang=en&m=P&v=anna) · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) · [VRG29](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kunkel%20Heinrich%201580-1623.pdf#page=129) · [SFSCH9](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=9) · [SFL24](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=24) · [SFB270](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=270)
+
+### Gertrud puis Anna Catharina
+
+À la fin du XVIIᵉ siècle, on rencontre deux fils appelés Conrad dans les relevés. Hans Conrad serait né vers 1676 dans le foyer de Gertrud. Suivent Anna Margaretha et Anna Catharina, futures épouses de Johann Sebastian Faust et de Johann Adam Lotz. Gertrud meurt en 1690 selon l’index. Le 1ᵉʳ mai 1698, un autre Conrad est baptisé. Sa mère est appelée Anna Catharina Lützenburger. La ressemblance des prénoms ne suffit pas à confondre les deux garçons.
+
+Sources · [VRG36](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=458) · [RSRP41](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41) · [VRG16](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=johann+georg) · [VRG17](https://gw.geneanet.org/rzender?lang=en&n=gretz&p=johann+georg) · [VRG29](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kunkel%20Heinrich%201580-1623.pdf#page=129) · [VRG37](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=226)
+
+### Sept baptêmes de 1691 à 1709
+
+Après Elisabeth Catharina, l’index donne les baptêmes de Johann Sebastian en 1693, Johann Roger en 1695, Johann Conrad en 1698, Johann Georg en 1701, Maria Elisabeth en 1704 et Maria Dorothea en 1709. La répartition entre les deux foyers suit l’arbre de Johann Georg. Le livre Kunkel et le livre Reutler nomment les mêmes parents pour Conrad et Dorothea. Leurs décès à Völklingen sont séparés de deux semaines, les 11 et 25 novembre 1780.
+
+Sources · [RSRP41](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41) · [VRG37](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=226) · [VRG16](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=johann+georg) · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) · [VRG29](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kunkel%20Heinrich%201580-1623.pdf#page=129) · [VRG34](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=192)
+
+### Les trois Johann Adam Hausknecht
+
+La branche part de Johann Conrad Gretz et Johannetta Margaretha Kurtz, mariés en 1735. Leur fille Maria Johannetta épouse en 1758 Johann Adam Hausknecht, originaire de Lützelstein, aujourd’hui La Petite-Pierre, dans le Bas-Rhin. Leur fils porte les mêmes prénoms. Le livre Kunkel le fait naître à Lützelstein le 8 août 1763 et le retrouve à Völklingen pour sa confirmation de 1777. Devenu cultivateur, il appelle à son tour un fils Johann Adam en mai 1791.
+
+Sources · [VRG29](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kunkel%20Heinrich%201580-1623.pdf#page=129) · [VRG30](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kurtz%20Hans%201510-.pdf#page=96) · [VRG32](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=158) · [VRG41](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kunkel%20Heinrich%201580-1623.pdf#page=59)
+
+### Les sœurs Kreis à vingt ans d’écart
+
+Anna Magdalena est née en août 1745. Sa sœur Maria Katharina n’a que huit mois lorsqu’Anna Magdalena épouse Johann Georg Reutler à Völklingen, le 21 novembre 1766. Le 26 janvier 1790, Maria Katharina épouse Johann Adam Hausknecht. Les deux notices donnent les mêmes parents, Johann Nicolaus Kreis et Maria Catharina Altpeter. En suivant les hommes depuis les Gretz, on retrouve ces deux sœurs à des générations différentes.
+
+Sources · [VRG26](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=94) · [VRG41](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kunkel%20Heinrich%201580-1623.pdf#page=59) · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) · [VRG29](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kunkel%20Heinrich%201580-1623.pdf#page=129) · [VRG30](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kurtz%20Hans%201510-.pdf#page=96)
+
+### Le baptême du jour de l’an
+
+Chez le cultivateur Hausknecht et Maria Katharina Kreis, cinq naissances se succèdent à Völklingen entre mai 1791 et mai 1797. Johann Conrad naît le 31 décembre 1793 et reçoit le baptême le lendemain. Pour sa sœur Catharina Margaretha, le relevé imprime deux décès possibles à soixante et un ans d’écart. Sa fiche conserve la naissance du 31 juillet 1792 et le baptême du 1ᵉʳ août.
+
+Sources · [VRG41](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kunkel%20Heinrich%201580-1623.pdf#page=59) · [VRG30](https://ahnen-im-saarland.de/Familienbuecher/FB%20Kurtz%20Hans%201510-.pdf#page=96)
+
+### Un fils né le 29 février
+
+Dans le livre des Franz, Maria Elisabeth Gretz porte un troisième prénom, Anna. En 1728, le fils de Hans Jacob et de Maria Elisabeth Anna vient au monde à Wehrden un 29 février. Johann Peter est baptisé le même jour à Völklingen. Sa sœur Anna Margaretha naît en juillet 1730. À l’âge adulte, elle forme un foyer avec Johann Ludwig Spring, tandis que Johann Peter épouse Anna Catharina Reutler le 15 mai 1753.
+
+Sources · [VRG34](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=192) · [VRG33](https://www.ahnen-im-saarland.de/Nachfahren/Franz%20Cuntz-1570.pdf#page=181) · [RSRP41](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41) · [VRG25](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=93) · [VRG42](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=195)
+
+### De Wehrden à Fürstenhausen
+
+Les six naissances relevées dans le ménage de Johann Peter Franz se situent à Wehrden, de 1754 à 1765. Les deux derniers garçons meurent à Fürstenhausen. L’aîné, Johann Sebastian, devient cultivateur et se marie en 1790 avec Anna Catharina Schuhmacher, originaire de Herchenbach. Les deux grand-mères de cette fratrie portent des noms bien connus à Völklingen, Gretz et Lützenburger.
+
+Sources · [VRG34](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=192) · [VRG42](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=195) · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) · [VRG33](https://www.ahnen-im-saarland.de/Nachfahren/Franz%20Cuntz-1570.pdf#page=181)
+
+### Un baptême dans l’Oberland bernois
+
+Benedikt Reutler arrive dans les relevés de Sarre avec un lieu et une date précis. Le livre de Rudolf Klein situe son baptême à Saanen, dans le canton de Berne, le 29 août 1659. Son père, Bendicht, aurait été baptisé dans la même paroisse le 16 décembre 1618. Sa mère se nomme Anna Annen. À la fin de sa vie, le 31 juillet 1735, le livre situe Benedikt à Wehrden. Ces dates ne disent pas quand il a quitté la Suisse.
+
+Sources · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) · [VRG44](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92)
+
+### La mère d’Anna Margarethe
+
+Benedikt a pour épouse Anna Margarethe Kurtz, morte à Wehrden le 2 février 1749. Le relevé la place chez Christoph Kurtz et Elisabeth Lützenburger. Une remarque interroge cependant une naissance de la première union de Christoph. La même hésitation se retrouve dans la liste des ascendants de Klein. On peut suivre les enfants d’Anna Margarethe dans la Sarre tout en laissant ouverte l’identité de sa mère.
+
+Sources · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) · [VRG44](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) · [SFL15](https://ahnen-im-saarland.de/Vorfahrenliste-KLEIN_6.pdf#page=15) · [SFB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=235)
+
+### Deux Anna Elisabetha chez Lorenz
+
+Le relevé Karrenbauer énumère deux filles prénommées Anna Elisabetha. La première, née en 1687, épouse Johann Nicolaus Gräser à Ottweiler en 1711. La seconde, baptisée en 1702 et confirmée en 1716 à Völklingen, épouse Hans Niclaus Reutler en 1721. Klein attribue aussi cette dernière à Lorenz Lützenburger et Anna Gertraud Karrenbauer dans le livre Reutler. Ce sont deux livres du même auteur. Il reste à comparer les baptêmes.
+
+Sources · [SFK155](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=155) · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) · [SFP79](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=79) · [VRG34](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=192)
+
+### Le père et le fils au conseil paroissial
+
+Le 21 janvier 1721, Hans Niclaus épouse Anna Elisabetha. Le 2 décembre, à Fürstenhausen, naît Johann Sebastian. Le livre des familles qualifie les deux hommes de Kirchenvorsteher, membres du conseil de leur paroisse. En 1746, le fils épouse Anna Christina Schuhmacher. Sa mère à elle, Anna Katharina Büch, est née à Bietschied. Son nom ouvre une autre recherche dans ce village.
+
+Sources · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) · [VRG43](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=95) · [SFK155](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=155)
+
+### Deux mariages le 28 avril 1780
+
+Sur une même page, le livre des Reutler associe le 28 avril 1780 à deux mariages à Völklingen. Johann Sebastian, né en 1746, épouse Anna Katharina Laval. Sa sœur Susanna Margaretha épouse Christian Schneider, déjà marié une première fois à Maria Catharina Schultz. Les deux mariages sont datés du même jour. Le registre pourrait dire si le frère et la sœur ont aussi partagé leurs témoins.
+
+Sources · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90)
+
+### Deux baptêmes le 15 août 1751
+
+À Fürstenhausen, la notice 739 donne à Johann Matthias et Susanna Margaretha la même date de naissance, le 10 août 1751. Leurs deux baptêmes sont placés le 15 août à Völklingen. L’hypothèse de jumeaux est séduisante. L’acte de baptême permettrait d’écarter une date répétée par erreur. Les deux enfants ont chacun leur fiche.
+
+Sources · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) · [VRG43](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=95)
+
+### Les six baptêmes Schneider
+
+En janvier 1735, Anna Catharina Reutler épouse Nicolas Schneider. Leur premier fils, Johann Nicolaus, est baptisé le 1ᵉʳ septembre. Suivent Johann Jacob, Maria Elisabetha, Christian, Johann Philipp et Catharina Margaretha. Pour les deux derniers enfants, trois puis quatre jours séparent la naissance du baptême. Pour Catharina Margaretha, née à Fürstenhausen, c’est le dernier jour de l’année 1750.
+
+Sources · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90)
+
+### De la justice locale à la paroisse
+
+Johann Matthias Reutler, époux de Maria Dorothea Gretz, est qualifié de Gerichtsmann et de Kirchenzensor. Il occupe une charge de justice locale et une autre dans la paroisse. Le 25 avril 1758, sa fille Maria Elisabetha épouse Johann Sebastian Kläs. À Geislautern, les relevés permettent ensuite de suivre la famille jusqu’en 1836, année de la mort de Jean Sebastian, l’un de leurs fils.
+
+Sources · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) · [VRG25](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=93) · [VRG26](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=94) · [RSRP41](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41)
+
+### Trois sœurs, de décembre à janvier
+
+Le 13 décembre 1813, Anna Magdalena Kläs meurt à Geislautern. Quatre jours plus tard, sa sœur Susanne Catharina y meurt également. Louisa Margaretha, qui avait épousé Johann Conrad Friedrich Röder en 1788, meurt le 25 janvier suivant. Le livre rapproche les noms et les dates. Il ne donne pas les causes des décès.
+
+Sources · [VRG25](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=93) · [VRG26](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=94)
+
+### Deux cousins prénommés Johann Georg
+
+L’un est né à Völklingen le 8 janvier 1730 de Christian Reutler et d’Anna Gertrud Wolf. L’autre est né à Wehrden le 21 janvier 1739 de Johann Matthias Reutler et de Maria Dorothea Gretz. Les pères sont donnés comme frères. La confirmation en 1735 attribuée au plus jeune est impossible. Celle de 1743 appartient au fils de Christian.
+
+Sources · [VRG44](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) · [VRG25](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=93) · [VRG26](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=94) · [VRG27](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=96) · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92)
+
+### Deux sœurs mariées à quatre mois d’intervalle
+
+Anna Margaretha, l’aînée des filles de Johann Georg et d’Anna Magdalena Kreis, devient le 27 octobre 1795 la seconde épouse de Georg Franz. Sa sœur Maria Catharina se marie le 1ᵉʳ mars 1796 avec Johann Peter Kreis. À peu près du même âge que sa femme, il vient lui aussi de Wehrden. Les parents du marié sont Matthias Kreis et Catharina Margaretha Zimmermann.
+
+Sources · [VRG26](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=94) · [VRG27](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=96) · [VRG28](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=198)
+
+### Georg Franz, de père en fils
+
+Le premier est né en 1726. Le second, né en 1766, épouse Anna Margaretha Reutler en 1795. Le 4 janvier 1808, la famille accueille un petit Georg Franz à Wehrden. Les mêmes prénoms et le même nom traversent trois générations. Entre 1796 et 1808, six enfants sont relevés dans le foyer de Georg et Anna Margaretha.
+
+Sources · [VRG27](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=96) · [VRG28](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=198)
+
+### Huit baptêmes chez Anna Gertrud Wolf
+
+Christian Reutler, né à Wehrden, a épousé Anna Gertrud Wolf le 5 mars 1726. Les huit baptêmes relevés entre décembre 1726 et mai 1742 ont lieu à Völklingen. Parmi les enfants, Anna Katharina meurt en juin 1736 et Johann Balthasar en août de la même année. Le dernier garçon de la liste, Johann Nickel, est confirmé en 1758.
+
+Sources · [VRG44](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) · [VRG25](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=93)
+
+### Deux femmes appelées Anna Margaretha
+
+Dans la notice 742, Anna Margaretha Schmidt est la mère de Johann Sebastian Reutler, né en 1758. Sa propre mère s’appellerait Anna Margaretha Schluckert. La notice 743 donne ce dernier nom à la mère d’une fille née en 1755 du même Johann Georg. Les femmes de 1730 et de la génération précédente ont pu porter les mêmes nom et prénoms. Le baptême de Catharina Elisabetha, le 14 décembre 1755, est la pièce à relire en priorité.
+
+Sources · [VRG25](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=93) · [VRG44](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) · [VRG45](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=196)
+
+### Un tisserand de lin dans la fratrie
+
+À Völklingen, Johann Sebastian Reutler et Anna Katharina Elisabetha Franz se marient le 10 mai 1787. Leur fils, lui aussi Johann Sebastian, devient cultivateur et tisserand de lin. Le 4 décembre 1810, trente-quatre jours après la mort de sa mère, il épouse Margaretha Elisabetha Kreis. Cinq ans plus tard, sa sœur Katharina Margaretha épouse Johann Georg Friedrich Rupprecht. Les deux relevés énumèrent les parents des quatre époux.
+
+Sources · [VRG47](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=97) · [VRG46](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=98) · [VRG45](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=196) · [VRG25](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=93) · [SRX8](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356)
+
+### Jacob et Abraham changent de place
+
+En janvier 1662 à Umhausen, le mariage de Jacob Mang et de Catharina Perger compte parmi les témoins un Abraham Schöpff. C’est le nom du second mari d’Elisabeth Santer. Juste au-dessous, en février, le fils d’un Abraham Schöpff se marie. Il s’appelle Abraham et un Jacob Mang figure parmi ses témoins. Les deux mariages se répondent, mais on connaît déjà deux Jacob et deux Abraham. Rien ne précise lequel a servi de témoin à l’autre.
+
+Sources · [SFT215](https://matriken.tirol.gv.at/view/701344) · [SFT212](https://matriken.tirol.gv.at/view/701337) · [SFT205](https://matriken.tirol.gv.at/view/701312) · [SFT241](https://matriken.tirol.gv.at/view/700376)
+
+### De Längenfeld à Umhausen
+
+Le 29 avril 1631, à Umhausen, le curé indique qu’Elisabeth Santer vient de Längenfeld. Dans le livre des mariages de cette dernière paroisse, on passe du 3 mars au 9 juin. Le mariage ne figure pas une seconde fois dans cette suite d’actes. Les baptêmes conservés à Längenfeld commencent en 1626. Le registre ne permet donc pas de nommer les parents d’Elisabeth à partir de sa seule paroisse d’origine.
+
+Sources · [SFT205](https://matriken.tirol.gv.at/view/701312) · [VRG13](https://matriken.tirol.gv.at/view/371552) · [VRG40](https://matriken.tirol.gv.at/portal/searchresult.php?searcharea=portal&category=3251) · [SFT212](https://matriken.tirol.gv.at/view/701337)
 
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
@@ -7409,6 +7607,36 @@ Sources · [AMW286](https://digital.blb-karlsruhe.de/i3f/v20/5427661/596,1802,20
 Lors de la visite du 2 décembre, les hommes envoyés à la ferme estiment que l’entrée, creusée dans la pente, est assez éloignée du passage pour que ni les gens ni les bêtes ne tombent dedans. Le 5 décembre 1833, la poursuite des travaux est autorisée. Les parties sous les chemins doivent être protégées et la question des dommages reste ouverte. Le maire Walter doit en avertir Franz. Quatre ans plus tard, le 25 septembre 1837, le témoin d’un mariage signe à Berghaupten. Le registre le nomme Philipp Walter, maire. En juillet 1844, un avis officiel annonce aussi l’élection de Philipp Walter. L’identité du maire en 1833 reste à établir.
 
 Sources · [AMW297](https://www.landesarchiv-bw.de/plink/?f=5-203914-9) · [AMW282](https://www.landesarchiv-bw.de/plink/?f=5-203914-6) · [AMW283](https://www.landesarchiv-bw.de/plink/?f=5-203914-7) · [AMW284](https://www.landesarchiv-bw.de/plink/?f=5-203914-8) · [AMW298](https://www.landesarchiv-bw.de/plink/?f=5-482247-65) · [AMW299](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5852784) · [AMW300](https://digital.blb-karlsruhe.de/i3f/v20/5852784/1893,790,1051,330/full/0/default.jpg)
+
+### Le vigneron du 7 janvier 1799
+
+À Gengenbach, dans le dernier mariage de la table W de 1842, le curé nomme Joseph Wüßler, né le 7 janvier 1799, fils de Michael Wüßler et de Theresia Bauer. Le 10 novembre, il épouse Justina Armbruster. Son père à elle, Jakob, est vigneron à Ohlsbach, comme Joseph. Le même acte mentionne parmi les témoins un autre vigneron, Andreas Wüßler. Sa présence renforce la piste des trois autres fils de Michael et de Theresia.
+
+Sources · [JWO1](https://www.landesarchiv-bw.de/plink/?f=5-482261-245) · [JWO2](https://www.landesarchiv-bw.de/plink/?f=5-482261-249) · [AMW68](https://www.landesarchiv-bw.de/plink/?f=5-482260-202) · [AMW70](https://www.landesarchiv-bw.de/plink/?f=5-482258-314) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [SWN17](https://www.landesarchiv-bw.de/plink/?f=5-482258-328)
+
+### Ursula revient pour la petite Elisabeth
+
+À Ohlsbach, le 27 septembre 1845, Wilhelm reçoit le baptême le jour de sa naissance. La marraine est Ursula Baier, épouse du cordonnier Augustin Wüßler. La note en marge renvoie au 30 octobre, le jour où Wilhelm meurt. Le 16 novembre 1846, Joseph et Justina font baptiser Elisabeth. On retrouve Ursula et le tisserand Andreas Harter dans les deux actes.
+
+Sources · [JWO3](https://www.landesarchiv-bw.de/plink/?f=5-482261-444) · [JWO5](https://www.landesarchiv-bw.de/plink/?f=5-482261-479) · [JWO7](https://www.landesarchiv-bw.de/plink/?f=5-482262-29) · [SWN16](https://www.landesarchiv-bw.de/plink/?f=5-482261-454) · [JWO6](https://www.landesarchiv-bw.de/plink/?f=5-482261-483) · [JWO14](https://www.filae.com/search?ln=W*ler&ffn=Jos*&mln=Armbruster&mfn=Justina&sy=1842&ey=1855)
+
+### Le même nom dans deux villages
+
+Dans la paroisse de Gengenbach, il y a aussi un Joseph Wüßler à Strohbach. Les baptêmes de 1843 et de 1850 nomment Katharina à ses côtés. Pour Wilhelm et Elisabeth à Ohlsbach, la mère s’appelle Justina Armbruster. Dans ce dernier village, l’acte de Carolina du 30 décembre 1843 donne encore une autre lecture pour la mère. Son nom reste à déchiffrer avant de lui attribuer une fratrie.
+
+Sources · [JWO9](https://www.landesarchiv-bw.de/plink/?f=5-482261-309) · [JWO10](https://www.landesarchiv-bw.de/plink/?f=5-482262-533) · [JWO8](https://www.landesarchiv-bw.de/plink/?f=5-482261-291) · [JWO3](https://www.landesarchiv-bw.de/plink/?f=5-482261-444) · [JWO7](https://www.landesarchiv-bw.de/plink/?f=5-482262-29)
+
+### Les chiffres du curé
+
+Theresia Bauer est morte à quatre heures du matin le 2 août 1836. Ses obsèques ont lieu le 4. Les deux chiffres 4 fournissent un modèle pour relire son âge. Le dernier chiffre a la même forme, différente du 8 que l’on voit ailleurs dans le registre. La lecture retenue est 64 ans. Le second témoin porte le nom de Joseph Wüßler. Rien ne précise dans cet acte s’il est le fils qui se mariera en 1842.
+
+Sources · [AMW68](https://www.landesarchiv-bw.de/plink/?f=5-482260-202) · [JWO11](https://www.landesarchiv-bw.de/plink/?f=5-482260-205) · [JWO1](https://www.landesarchiv-bw.de/plink/?f=5-482261-245) · [AMW69](https://www.landesarchiv-bw.de/plink/?f=5-482260-215)
+
+### Deux décès au nom de Michael
+
+En août 1821 à Ohlsbach, un Michael Wüßler est inhumé le 26, deux jours après sa mort. Le registre ne nomme pas d’épouse. En août 1823, le défunt de même nom est veuf d’une Magdalena. Le mariage de Joseph et l’acte de décès de sa mère nomment bien Michael et Theresia ensemble. Ils ne permettent pas de dater précisément la mort du père.
+
+Sources · [AMW307](https://www.landesarchiv-bw.de/plink/?f=5-482259-217) · [JWO12](https://www.landesarchiv-bw.de/plink/?f=5-482259-257) · [AMW68](https://www.landesarchiv-bw.de/plink/?f=5-482260-202) · [JWO1](https://www.landesarchiv-bw.de/plink/?f=5-482261-245)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
