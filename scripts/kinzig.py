@@ -1,7 +1,7 @@
 """Les foyers des deux pistes badoises de Rose. Aucun numéro Sosa n’est attribué ici.
 
-Les familles ont leurs propres preuves. Les deux questions d’identité portent sur
-Georg et Anna. Les parents, enfants et mariages sont ceux des personnes désignées
+Les familles ont leurs propres preuves. Les identifications de Georg, d’Anna et de
+ses éventuelles sœurs sont des rapprochements à vérifier. Les parents, enfants et mariages sont ceux des personnes désignées
 dans les actes de Bade. Les associations vers 26 et 27 restent conditionnelles.
 """
 B = 'Berghaupten, Bade, Allemagne'
@@ -75,7 +75,7 @@ people = [
     (969351,969318,False,'Maria Theresia','BRÜDERLE','F',('13 JUL 1848',B),None,'','BAW16 BAW13 AWZ1 AWZ4 BAW14 KWA1','Dans l’acte de naissance, elle porte deux prénoms. On retrouve le second, Theresia, au baptême de ses enfants. Sa sœur Karolina est marraine en 1868 puis en 1869.'),
     (969352,969316,False,'Theresia','WÜSSLER','F',('27 JUL 1868',B),('26 MAY 1869',B),'','BAW14 BLB27 BLB28','Elle meurt la veille de ses dix mois. À la page des décès, le texte la dit âgée de dix mois et la marge lui donne un an.'),
     (969353,969316,False,'Karolina','WÜSSLER','F',('12 NOV 1869',B),None,'','KWA1 KWA2 BAW13 KWA3','Née à onze heures du soir, elle tient son prénom de sa marraine Karolina Brüderle, épouse de Georg Geppert.'),
-    (969354,969316,True,'Franziska','WÜSSLER','F',('1871',B),None,'','BAW3 BAW17 BAW1','Signalée par les relevés des baptêmes. La filiation doit être vérifiée dans le registre.'),
+    (969354,969316,True,'Franziska','WÜSSLER','F',('1871',B),None,'','BAW3 BAW17 BAW1 LMW26 LMW28 LMW29','Les relevés des baptêmes la distinguent d’une Francisca de la même année. Reste à vérifier si elle est devenue la Françoise Wussler des relevés de Moselle.'),
     (969355,969316,True,'Joseph','WÜSSLER','M',('1875',B),None,'','BAW6 BAW17 BLB13 BLB14 BLB15','Les anniversaires du maître charron Josef Wußler indiquent une naissance le 17 juillet 1875. Un acte reste nécessaire pour savoir si le fils de Joseph a exercé ce métier.'),
     (969356,969316,True,'Euphrosina','WÜSSLER','F',('1876',B),None,'','BAW5 BAW17 WAI1','Le prénom apparaît déjà dans la génération précédente chez une sœur du père présumé, née en 1847.'),
     (969357,969316,True,'Luise','WÜSSLER','F',('1879',B),None,'','BAW9 BAW17 BAW1','Le relevé des baptêmes situe cette naissance entre Euphrosina et Andreas.'),
@@ -260,3 +260,44 @@ events = {
     969416:[('BAPM','12 APR 1837',B,['AWZ21'])],
     969417:[('BAPM','17 FEB 1841',B,['AWZ3'])],
 }
+
+# Deux familles ont fait le trajet de Berghaupten au bassin houiller.
+# Conserver séparément les actes badois et les personnes des relevés mosellans.
+people.extend([
+    (969430,None,False,'Adolphe','LEHMANN','M',None,('26 MAR 1925','Merlebach'),'Mineur','PXR1 PXR2 PXR3 PXR5 PXR7 PXR8 LMW6 LMW13 LMW30 LMF10','Adolf dans le journal de Bade. Il quitte Berghaupten en 1912, lorsque la mine du village ne donne plus de travail. Il périt avec son fils au puits Reumaux. L’âge donné dans le journal et un relevé de naissance orientent vers les années 1870. Aucun acte ne donne encore sa date de naissance exacte.'),
+    (969431,None,False,'Françoise','WUSSLER','F',None,None,'','LMW6 LMW13 LMW29 LMF5 LMF6 LMF8 LMW1 LMW2 LMW3 LMW26 BAW3','Les mariages de ses enfants et le décès de Berthe livrent son nom. La Franziska Lehmann née Wußler dont le village de Berghaupten commémore la mort en février 1952 pourrait être cette mère de famille. On ignore encore si elle est la fille de Joseph Wüßler et de Theresia Brüderle baptisée en 1871.'),
+    (969432,969335,True,'Berthe','LEHMANN','F',('1897','Allemagne'),('1966','Forbach'),'','LMW7 LMW13 LMW15 NMG26 KFM1 LMW24 LMF5 LY1 MFR19 LMF6 LMF7 LMF11 KFM11','Un baptême allemand donne Bertha. À Merlebach, Berthe épouse Nicolas Jacques Mank en 1918. La table de Freyming la cite de nouveau en 1930, cette fois avec François Mathis. Le relevé du décès la situe à Forbach et cite François comme ancien conjoint.'),
+    (969433,969335,True,'Charles','LEHMANN','M',('1901','Allemagne'),('26 MAR 1925','Merlebach'),'Mineur','LMW6 LMW13 LMW19 LMW20 LY1 LMW18 PXR1 PXR2 PXR3 PXR4 PXR5 PXR6 PXR7 PXR16','Karl dans la presse germanophone. Marié à Élisabeth Catherine Zart en juin 1924, il a 23 ans quand la cage du puits Reumaux tombe. Le Lorrain mentionne un enfant, tout en prévenant que les renseignements familiaux datent de plusieurs mois. Le décès figure aussi dans la table de Freyming.'),
+    (969434,969335,True,'Rose','LEHMANN','F',('1904','Allemagne'),None,'','LMW6 LMW13 LMW21 LMF8 LY13 LMW22','Elle épouse Jacques Loch à Merlebach en janvier 1925. Ses parents sont très probablement Adolphe Lehmann et Françoise Wussler. La Rose qui épouse Émile Leydinger en 1928 porte, elle, le nom de Walter.'),
+    (969435,969335,True,'Frédéric','LEHMANN','M',('28 JUL 1912','Merlebach'),('29 JUL 1991','Pont-du-Casse, Lot-et-Garonne, France'),'','BMP18 LMW6 PXR15 LMW10 LMF9 PXR1','Inscrit sous le prénom Friedrich à Merlebach, l’année du départ des mineurs de Berghaupten. Il meurt dans le Lot-et-Garonne le lendemain de ses 79 ans. Acte n° 29.'),
+    (969436,None,False,'Nicolas Jacques','MANK','M',('1893',''),None,'','KFM1 LMW15 LMW16 NMG1 NMG11 NMG27 NMG28 NMG13','Marié à Berthe Lehmann le 8 avril 1918 à Merlebach. Deux parents prénommés Nicolas et Catherine ressortent du relevé. Les mêmes prénoms et la même année de naissance reviennent à Freyming en 1921. Le nom de la mère ne concorde pas dans toutes les recherches.'),
+    (969437,None,False,'François','MATHIS','M',('1898',''),None,'','MFR19 LMW25 LMF5 LMF7 LMF11','Marié à Berthe Lehmann à Freyming. Le relevé de la naissance de Jean Charles en 1922 ressort aussi avec son nom comme père.'),
+    (969438,None,False,'Élisabeth Catherine','ZART','F',('1903','Allemagne'),None,'','LMW18 LMW20 LY1 PXR17 PXR6','La table la prénomme Élisabeth, le relevé ajoute Catherine. Entre le mariage du 2 juin 1924 et la mort de Charles à la mine, il s’écoule moins de dix mois.'),
+    (969439,None,False,'Jacques','LOCH','M',('1900',''),None,'','LY13 LMW21 LMW22 LMF8','La date du 19 janvier 1925 se lit à la fois sur sa ligne et sur celle de Rose. Il reste à vérifier le numéro du mariage.'),
+    (969440,969337,True,'Jean Charles','LEHMANN','M',('14 NOV 1922','Merlebach'),('14 DEC 1997','Saint-Avold'),'','KFM11 LMF11 LMF12 LMF14 LMF15 LMF5','Jean Charles porte le nom de sa mère dans la table de Merlebach et dans le fichier des décès. L’index de naissance cite François Mathis et Berthe Lehmann, mariés en 1930. La chronologie d’une éventuelle reconnaissance reste inconnue.'),
+    (969441,969335,True,'Francisca','LEHMANN','F',('1899','Allemagne'),None,'','PXR11 PXR12 PXR13 LMW7','Un baptême de 1899 ressort avec Adolf et Francisca Wussler. Deux ans plus tôt, le baptême de Bertha donne la forme Franziska pour la mère. La commune et le lien entre les deux enfants restent à vérifier.'),
+    (969442,None,False,'Luise','WUẞLER','F',None,None,'','LMW11 LMW12 BAW9','Citée comme épouse de Johann Göppert dans le registre des régimes matrimoniaux. Son nom et le lieu rappellent la Luise de 1879. Le journal ne donne ni son âge ni sa filiation.'),
+    (969443,None,False,'Johann','GÖPPERT','M',None,None,'Ouvrier du chemin de fer','LMW11 LMW12','Le tribunal de Gengenbach le situe à Berghaupten en 1903. Avec Luise née Wußler, il choisit la communauté universelle par contrat du 23 juillet.'),
+])
+unions.extend([
+    (969335,969430,969431,None,None,'LMW6 LMW13 LMF5 LMF6 LMF8 LMW7 PXR1'),
+    (969336,969436,969432,'8 APR 1918','Merlebach','KFM1 LMW15 LMW16 NMG26'),
+    (969337,969437,969432,'6 JAN 1930','Freyming','LY1 MFR19 LMF5 LMW25'),
+    (969338,969433,969438,'2 JUN 1924','Freyming','LY1 LMW18 LMW19 LMW20'),
+    (969339,969439,969434,'19 JAN 1925','Merlebach','LY13 LMW22 LMF8'),
+    (969340,969443,969442,None,None,'LMW11 LMW12'),
+])
+relations.extend([
+    (969354,969431,'Identité possible','Identité possible','BAW3 LMW1 LMW2 LMW6 LMW13 LMW26 LMW29'),
+    (969357,969442,'Identité possible','Identité possible','BAW9 LMW11 LMW12'),
+])
+order[969335]=[969432,969441,969433,969434,969435]
+birth_refs.update({
+    969432:['LMW7','LMW15','LMF5'], 969433:['LMW19','LMW13'], 969434:['LMF8','LMW13'],
+    969435:['BMP18','LMW10'], 969436:['LMW16','NMG27'], 969437:['LMW25'],
+    969438:['PXR17'], 969439:['LMW22'], 969440:['KFM11','LMF11','LMF14'], 969441:['PXR12'],
+})
+death_refs.update({
+    969430:['PXR3','PXR1','PXR5','PXR7'], 969432:['LMF6','LMF7'],
+    969433:['PXR3','PXR4','PXR5','PXR6','PXR7'], 969435:['LMW10','LMF9'], 969440:['LMF14','LMF15'],
+})

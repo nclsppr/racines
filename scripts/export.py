@@ -1094,7 +1094,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969424 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969443 and not 965812<=i<=965840 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -1510,6 +1510,12 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303):event('MARR',when,where,ref.split())
     if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.')
+    if f in (964276,964277):text_line(2,'NOTE','Mariage d’après les relevés familiaux. La date reste à vérifier dans le registre.')
+    if f==969339:text_line(2,'NOTE','La table porte le 19 janvier sur les deux lignes, avec deux numéros différents.')
+    if f==969340:
+        event('MARR',refs=['LMW11','LMW12'])
+        event('MARC','23 JUL 1903','',['LMW11','LMW12'])
+        text_line(2,'NOTE','Communauté universelle, Gengenbach, registre I, p. 163. La date de la cérémonie reste inconnue.')
     if f==969308:text_line(2,'NOTE','Mariage à confirmer sur le registre. Le millésime est celui des relevés des deux conjoints.')
     if f==969327:text_line(2,'NOTE','Mariage à confirmer pour le Carl Brüderle remarié en 1832. L’acte de 1831 nomme ses parents, celui de 1832 indique seulement son veuvage.')
     if f==969324:text_line(2,'NOTE','Les mentions du jour divergent entre le 21 et le 24 septembre dans le même acte.')
@@ -1855,6 +1861,14 @@ assert {'1 HUSB @I969006@','1 WIFE @I969300@','1 CHIL @I969303@','2 DATE 10 MAR 
 assert {'1 HUSB @I969350@','1 WIFE @I969351@','1 CHIL @I969359@','2 DATE 19 AUG 1867'} <= set(records['@F969316@'])
 assert {'1 BAPM','2 DATE 4 MAR 1850'} <= set(records['@I969378@'])
 assert '1 BIRT' not in records['@I969378@']
+assert '1 CHIL @I965815@' in records['@F39@']
+assert '2 STAT challenged' in records['@I965815@']
+assert '1 CHIL @I965832@' in records['@F964277@'] and '1 CHIL @I969436@' not in records['@F964277@']
+assert '1 HUSB @I969436@' in records['@F969336@']
+assert '1 CHIL @I969440@' in records['@F969337@']
+assert '1 MARC' in records['@F969340@'] and '1 MARR Y' in records['@F969340@']
+for miner in [969430,969433]:
+    assert {'2 DATE 26 MAR 1925','2 SOUR @SPXR3@'} <= set(records[f'@I{miner}@'])
 assert {'1 WIFE @I969000@','1 CHIL @I969001@','1 CHIL @I969002@'} <= set(records['@F969003@'])
 assert not any(item.startswith(('1 HUSB','1 MARR')) for item in records['@F969003@'])
 assert not any(item.startswith('1 FAMC') for item in records['@I26@'])

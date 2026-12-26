@@ -371,6 +371,26 @@ const kinSections={
  bruderamerique:[969308],
  deuxanniversaires:[969302],
  bansgeorg:[26,27],troiscontrats:[26,27],paroisse1821:[20],tablesbreyer:[20],johanetta:[20],
+ depart1912:[969430, 969435, 26],
+ puitsreumaux:[969430, 969433],
+ memoirelehmann:[969430, 969433],
+ gendrelehmann:[969430, 969433],
+ francoisewussler:[969431, 969354, 969359, 27, 969350, 969351],
+ franziska1871:[969354, 969431, 969430],
+ franciscalehmann:[969441, 969432],
+ zartlehmann:[969433, 969438],
+ roselehmann:[969434, 969439, 13],
+ berthelehmann:[969432, 969436, 969437],
+ jeancharleslehmann:[969440, 969432, 969437],
+ luisewussler:[969442, 969443, 969357],
+ leydinger1928:[12, 13, 24, 25],
+ sellerbach:[25, 50, 51],
+ deuxnicolasjacques:[969436, 965832, 969432],
+ manckbour:[78, 79, 965815, 965819, 965831],
+ fratrievictorine:[39, 965812, 965813, 965814, 965815, 965816, 965817],
+ manckbobitsch:[965815, 965818, 965819, 965820, 965821, 965822, 965823, 965824, 965825, 965826, 965827, 965828, 965829, 965830],
+ troisguenviller:[965819, 965831, 965832, 965833, 965834],
+ manknassweiler:[965795, 965796, 965835, 965836, 960273, 965837, 965838, 965839, 965840],
  fratriecl:[960049,960050,960051,960052,960053,960054,960055],convoi:[960040,960041,960089,960132,960042,960133,960134],
  deuxliliane:[960089,960042,960132,960133,960134],
  hubert:[960040,960041],odette:[960089,960042,960049],deuxeugene:[960040,965077],adelejuvelize:[965078],humbertjuvelize:[900101,965079],alphonsejuvelize:[900102,965080],
@@ -437,7 +457,8 @@ function expandKin(key,i){
  const names=found[1].map(n=>nameOf(kinName(n)));
  return '<div class="kin-jumps">'+found[1].map((n,j)=>{
   const name=names[j], homonym=names.indexOf(name)!==names.lastIndexOf(name);
-  const label=homonym?[name,dates(kinName(n))].filter(Boolean).join(' · '):name;
+  const manck=key==='journaux'&&i===87&&[969436,965832].includes(n);
+  const label=manck?name+' · '+(n===969436?'Merlebach 1918':'Guenviller 1893'):homonym?[name,dates(kinName(n))].filter(Boolean).join(' · '):name;
   return `<button class="pill" data-${P[n]?'id':'relative'}="${n}">${ic('people')}${e(label)}</button>`;
  }).join('')+'</div>';
 }

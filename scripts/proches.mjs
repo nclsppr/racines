@@ -169,7 +169,7 @@ for(const [id,who,parents] of [[969303,26,[969006,969300]],[969359,27,[969350,96
  assert(kinWarning(familyTrail.get(id)).includes('Rose'));
  assert(bondOf(id).includes('pourrait concerner'));
 }
-for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969424)){
+for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969443)){
  assert(familyTrail.get(id).possible,'Lien à Rose à vérifier pour '+id);
  assert([...Object.values(kinSections),...Object.values(kinzigChildren)].some(ids=>ids.includes(id)),'Récit à relier pour '+id);
 }
@@ -185,6 +185,22 @@ assert.equal(childrenOf(969362).length,13);
 assert.equal(childrenOf(969350).length,10);
 assert.equal(childrenOf(969006).length,5);
 assert.equal(childrenOf(969320).length,7);
+assert.equal(childrenOf(969430).length,5);
+assert.equal(childrenOf(965815).length,12);
+assert.equal(childrenOf(965795).length,7);
+assert.equal((lehmannFamily().match(/data-relative=/g)||[]).length,7);
+assert.equal(relatives[969433].died,'26 mars 1925');
+assert.equal(relatives[969430].died,relatives[969433].died);
+for(const [a,b] of [[969354,969431],[969357,969442],[965832,969436]]){
+ assert.equal(kinship.get(a).get(b).role,'Identité');
+ assert(kinship.get(a).get(b).possible&&kinship.get(b).get(a).possible);
+}
+assert(!kinship.get(965832).has(969432));
+assert(kinship.get(969436).has(969432));
+assert(kinship.get(969435).get(969431).possible);
+assert(kinship.get(965815).get(39).possible);
+assert(kinship.get(965819).get(965815).possible);
+assert(!kinship.get(969431).has(27));
 assert.equal(childrenOf(969004).length,6);
 assert.equal((wusslerBirths().match(/data-relative=/g)||[]).length,13);
 assert.equal((annaSiblings().match(/data-relative=/g)||[]).length,10);

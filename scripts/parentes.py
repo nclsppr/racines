@@ -1543,7 +1543,7 @@ people.extend([
 
 # L’ajout marginal dans la table de Freyming nomme les deux parents de Léon Mank.
 people.extend([
- (960273,964268,True,'Jacques','MANK','M',('1884','Allemagne'),('14 NOV 1948','Freyming'),'','MKP1 MKP2 MKP3 MKP5 MKP6 HWM5 HWM6 HWM7 HWM8 HWM13 MFR33 MFR34 MFR36 MFR47 MFR48','Jakob au mariage. Son père aurait le même prénom et sa mère s’appellerait Barbe. Les listes de mars 1938 citent un Jacques Mank, ouvrier piqueur chez Sarre-et-Moselle à Freyming. L’identité de cet ouvrier avec le père de Léon reste à vérifier. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.'),
+ (960273,964268,True,'Jacques','MANK','M',('1884','Allemagne'),('14 NOV 1948','Freyming'),'','MKP1 MKP2 MKP3 MKP5 MKP6 HWM5 HWM6 HWM7 HWM8 HWM13 MFR33 MFR34 MFR36 MFR47 MFR48 NMG3 NMG6 NMG5','Jakob au mariage. La carte des relevés de naissance indique Naßweiler. Son père aurait le même prénom et sa mère s’appellerait Barbe. Les listes de mars 1938 citent un Jacques Mank, ouvrier piqueur chez Sarre-et-Moselle à Freyming. L’identité de cet ouvrier avec le père de Léon reste à vérifier. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.'),
  (960274,964269,True,'Marie','MERCIER','F',('31 AUG 1888','Freyming'),('23 FEB 1967','Freyming'),'Servante','MKP1 MKP2 MKP3 MKP7 HWM5 MFR1 MFR37 MFR49 MFR50 MFR51 MFR54 MFR55 MFR56 MFR57','Maria lors de son mariage avec Jakob Mank en 1910. Les dates précises et la profession viennent de la généalogie d’Édouard Jacobs. L’année de naissance concorde avec le relevé de mariage. Le nom de naissance de sa mère reste à confirmer. Citée en 1930 avec sept enfants, puis à nouveau en 1950 dans les listes de la médaille de bronze de la Famille française.'),
 ])
 unions.extend([
@@ -1591,8 +1591,8 @@ unions.extend([
 _MFR_L='Lauterbach, Sarre, Allemagne'
 _MFR_U='Ludweiler, Sarre, Allemagne'
 people.extend([
- (965795,None,False,'Jacques','MANK','M',None,None,'','MFR47 MFR48 MKP2','Père probable du marié de 1910. Le relevé du mariage contient un Jacques comme époux et un Jacques dans le rôle du père.'),
- (965796,None,False,'Barbe','','F',None,None,'','MFR47 MFR48','Le prénom ressort des recherches sur le rôle du père et sur la mère du marié. Nom de naissance à vérifier.'),
+ (965795,None,False,'Jacques','MANK','M',('ABT 1849',''),None,'','MFR47 MFR48 MKP2 NMG4 NMG38 NMG6','Père probable du marié de 1910. Le relevé du mariage contient un Jacques comme époux et un Jacques dans le rôle du père.'),
+ (965796,None,False,'Barbe','','F',None,None,'','MFR47 MFR48 NMG5 NMG36 NMG37','Le prénom ressort des recherches sur le rôle du père et sur la mère du marié. Nom de naissance à vérifier.'),
  (965797,964270,True,'Pierre','MERCIER','M',('11 JAN 1864','Freyming'),('19 SEP 1937','Freyming'),'Forgeron, machiniste','MFR56 MFR54 MFR49 MFR58 MFR59','Le relevé familial cité par Édouard Jacobs donne onze enfants avec Maria Rouget. Il situe sa naissance neuf mois avant le mariage des parents, à vérifier sur l’acte de 1864.'),
  (965798,964271,True,'Maria','ROUGET','F',('29 NOV 1865',_MFR_L),None,'','MFR57 MFR54 MFR56 MFR49 MFR50 MFR51 MFR60 MFR61','Aussi transcrite Rouge. Ses prénoms et son nom proviennent du relevé familial de Lauterbach. L’index du mariage de Marie en 1910 retrouve le prénom Marie, sans confirmer les graphies Rouget ou Rouge.'),
  (965799,None,False,'Georges','MERCIER','M',('2 DEC 1820','Creutzwald'),('7 JUL 1889','Freyming'),'Jardinier','MFR58 MFR59 MFR56','D’après la généalogie d’Édouard Jacobs, fils de Joseph Mercier et de Marie Anne Renn.'),
@@ -2144,6 +2144,51 @@ import kinzig
 people.extend(kinzig.people)
 unions.extend(kinzig.unions)
 relations.extend(kinzig.relations)
+
+# Deux couples Nicolas Manck et Catherine Bour, à distinguer par les générations.
+# Les enfants rattachés par les seuls relevés restent signalés comme hypothèses.
+people.extend([
+ (965812,39,True,'Pierre','MANCK','M',('1816',''),('1816',''),'','NMG14 NMG15 MD15','Le relevé familial signale un enfant né et mort l’année du mariage de Nicolas et Catherine.'),
+ (965813,39,True,'Nicolas','MANCK','M',('1817',''),None,'','NMG14 MD15','Né selon la reconstitution familiale un an après Pierre. À distinguer de son père et de son neveu, également prénommés Nicolas.'),
+ (965814,39,True,'Anne Marie','MANCK','F',('1818',''),None,'','NMG14 NMG23 NMG15','Sa naissance ressort avec les noms de Nicolas Manck et de Catherine Bour. La grand-mère paternelle porte les mêmes prénoms.'),
+ (965815,39,True,'Charles Joseph','MANCK','M',('1824',''),('1889','Merlebach'),'','NMG14 NMG15 NMG16 NMG17 NMG29 NMG30 MD7','Charles Joseph au mariage, Charles au décès. Les deux relevés le rattachent aux parents de Victorine. Un arbre lui attribue douze enfants avec Catherine Bobitsch.'),
+ (965816,39,True,'Arnold','MANCK','M',('1826',''),('1826',''),'','NMG14','La courte vie d’Arnold n’est connue ici que par l’arbre d’Édouard Jacobs.'),
+ (965817,39,True,'Simon','MANCK','M',None,None,'','MD14 NMG34','En 1862, Simon est cité comme fils de Catherine Bour lors de la déclaration de son décès avec Nicolas. Sa propre naissance manque encore. Charles a eu un fils de même prénom, mort en 1859.'),
+ (965818,None,False,'Catherine','BOBITSCH','F',('ABT 1830',''),('1893',''),'','NMG14 NMG16 NMG30 NMG31','Le mariage de 1854 suggère une naissance vers 1831, le décès de 1893 vers 1830. Les enfants sont répertoriés sous le nom de Manck.'),
+ (965819,964276,True,'Nicolas','MANCK','M',('22 JUN 1855','Merlebach'),None,'','NMG9 NMG14 NMG18 NMG19 NMG20 NMG21 NMG32','Premier enfant relevé du couple Manck et Bobitsch. Sa femme et sa grand-mère paternelle s’appellent toutes deux Catherine Bour.'),
+ (965820,964276,True,'Victoire','MANCK','F',('1856',''),('1856',''),'','NMG14 NMG18','L’année de son décès vient du relevé familial.'),
+ (965821,964276,True,'Simon','MANCK','M',('1857',''),('1859',''),'','NMG14 NMG18 NMG34','L’index des décès de 1859 confirme le prénom des parents et le nom de Catherine Bobitsch.'),
+ (965822,964276,True,'Enfant sans prénom','MANCK','U',('1860',''),('1860',''),'','NMG14 NMG18','Une naissance sans prénom apparaît en 1860. Le sexe de cet enfant mort-né n’est pas indiqué dans les sources consultées.'),
+ (965823,964276,True,'Élisabeth','MANCK','F',('17 MAY 1861','Merlebach'),None,'','NMG14 NMG18','Sa notice cite le livre des familles de Merlebach de Gérard et Solange Wack et permet de retrouver les deux générations précédentes.'),
+ (965824,964276,True,'Suzanne','MANCK','F',('1863',''),('1865',''),'','NMG14 NMG18 NMG22','Les prénoms des deux parents et le nom Bobitsch ressortent à sa naissance et à son décès.'),
+ (965825,964276,True,'Auguste','MANCK','M',('1865',''),('1870',''),'','NMG14 NMG22','Les deux relevés concordent sur une naissance en 1865.'),
+ (965826,964276,True,'Pierre','MANCK','M',('1867',''),('1868',''),'','NMG14 NMG22','Le relevé du décès permet d’estimer sa naissance en 1867.'),
+ (965827,964276,True,'Jean','MANCK','M',('1869',''),('1869',''),'','NMG14 NMG22','Né et mort en 1869 selon le relevé familial.'),
+ (965828,964276,True,'Benoît','MANCK','M',('1870',''),('1870',''),'','NMG14 NMG22','Les recherches au nom de la mère retrouvent Benoît à la naissance et au décès.'),
+ (965829,964276,True,'Catherine','MANCK','F',('1873',''),('1873',''),'','NMG14 NMG22','Elle porte le prénom de sa mère. Les relevés retrouvent les deux événements en Moselle.'),
+ (965830,964276,True,'Marie','MANCK','F',('1876',''),None,'','NMG14 NMG33','Dernière enfant retrouvée de Charles et Catherine, vingt et un ans après Nicolas.'),
+ (965831,None,False,'Catherine','BOUR','F',('1865',''),None,'','NMG9 NMG20 NMG21 NMG32','Épouse de Nicolas Manck à Guenviller en 1892. L’année 1865 ressort au mariage. Elle porte le même nom que la grand-mère de Nicolas, morte en 1862.'),
+ (965832,964277,True,'Nicolas Jacques','MANCK','M',('1893','Guenviller'),None,'','NMG7 NMG8 NMG10 NMG12 NMG13 NMG27 NMG28 NMG11','La carte du relevé de naissance pointe vers Guenviller. Le mariage de 1921 ressort avec le nom Bour. Celui de 1918 avec Berthe Lehmann concorde sur les prénoms et l’année mais le nom Bour reste à vérifier. Les deux fiches restent distinctes.'),
+ (965833,964277,True,'Nicolas','MANCK','M',('1897',''),None,'','NMG10 NMG24','Le relevé d’Alain Bour distingue deux fils prénommés Nicolas à quatre ans d’intervalle. La date de décès du second est masquée.'),
+ (965834,964277,True,'Marie Joséphine','MANCK','F',('1899',''),None,'','NMG10 NMG25','Deux mentions sous les noms de ses parents concordent sur l’année de naissance.'),
+])
+unions.extend([
+ (964276,965815,965818,'1854','Merlebach','NMG16 NMG29 NMG30 NMG14'),
+ (964277,965819,965831,'6 DEC 1892','Guenviller','NMG9 NMG20 NMG21 NMG32'),
+])
+relations.append((965832,969436,'Identité possible','Identité possible','NMG27 NMG28 NMG11 KFM1 NMG13'))
+
+# Les Mank de Naßweiler, rattachés par le mariage de Jacques et Marie Mercier.
+people.extend([
+ (965835,964268,True,'Georges','MANK','M',('1881','Allemagne'),None,'','NMG37 NMG6 NMG5','Premier garçon retrouvé dans la série des naissances avec les prénoms Jacques et Barbe.'),
+ (965836,964268,True,'Frédéric','MANK','M',('1882','Allemagne'),None,'','NMG37 NMG6 NMG5','Les relevés citent sa naissance et son décès. L’année exacte du décès reste à préciser.'),
+ (965837,964268,True,'Jean','MANK','M',('1886','Allemagne'),None,'','NMG36 NMG6 NMG5','Sa naissance présumée suit celle de Jacques de deux ans.'),
+ (965838,964268,True,'Pierre','MANK','M',('1887','Allemagne'),None,'','NMG35 NMG36 NMG6','Deux relevés ressortent sous ces prénoms en 1887. Ils sont comptés ici pour une seule naissance.'),
+ (965839,964268,True,'Alfred','MANK','M',('1889','Allemagne'),None,'','NMG36 NMG39 NMG6','Un décès sous les mêmes noms ressort aussi de la recherche entre 1890 et 1903.'),
+ (965840,964268,True,'Guillaume','MANK','M',('1891','Allemagne'),None,'','NMG36 NMG39 NMG6','Les résultats de naissance et de décès reprennent la même année de naissance. Il reste à en lire les actes.'),
+])
+kinzig.order[964268]=[965835,965836,960273,965837,965838,965839,965840]
+
 
 # Hamann et Schmitt. Familles proposées à Seingbouse, Béning et Hombourg-Haut.
 people.extend([

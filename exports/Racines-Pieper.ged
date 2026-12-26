@@ -869,6 +869,10 @@
 1 SOUR @SELC8@
 1 SOUR @SLY52@
 1 SOUR @SJML2@
+1 SOUR @SSEL1@
+1 SOUR @SSEL2@
+1 SOUR @SSEL3@
+1 SOUR @SSEL4@
 0 @I13@ INDI
 1 NAME Rose /WALTER/
 2 GIVN Rose
@@ -1602,6 +1606,10 @@
 1 SOUR @SELC12@
 1 SOUR @SJML2@
 1 SOUR @SELC4@
+1 SOUR @SSEL1@
+1 SOUR @SSEL2@
+1 SOUR @SSEL3@
+1 SOUR @SSEL4@
 0 @I25@ INDI
 1 NAME Marguerite /MOHR/
 2 GIVN Marguerite
@@ -1702,6 +1710,10 @@
 1 SOUR @SELC6@
 1 SOUR @SELC7@
 1 SOUR @SELC13@
+1 SOUR @SSEL1@
+1 SOUR @SSEL2@
+1 SOUR @SSEL3@
+1 SOUR @SSEL4@
 0 @I26@ INDI
 1 NAME Georges /WALTER/
 2 GIVN Georges
@@ -2235,7 +2247,8 @@
 1 FAMS @F19@
 1 NOTE Victoire Manque au mariage de Marie, Viktorin Manck dans la déclaration de son mari le 26 janvier 1889. Elle meurt à Merlebach à 7 h. L’acte confirme Apach comme lieu de naissance et nomme ses parents, Nicolas Manck et Catherine Bou
 2 CONC r. L’âge indiqué et les années proposées, 1821 et 1823, demandent une vérification à Apach. Le mariage de ses parents est daté du 31 décembre dans l’acte, du 30 dans les relevés. Le relevé du décès sous le nom de Victorin
-2 CONC e Manck estime sa naissance vers 1821. Le Cercle de Metz conserve un ouvrage sur les familles d’Apach de 1680 à 1908, coté A1.
+2 CONC e Manck estime sa naissance vers 1821. Le Cercle de Metz conserve un ouvrage sur les familles d’Apach de 1680 à 1908, coté A1. Les relevés du mariage de Charles Joseph Manck en 1854 et de son décès en 1889 indiquent les mêmes par
+2 CONC ents que ceux de Victorine.
 1 NOTE Liste Muller, numéro d’origine 55. Filiation familiale à vérifier par les actes.
 1 SOUR @SPMH37@
 1 SOUR @SMD12@
@@ -2249,6 +2262,9 @@
 1 SOUR @SM17@
 1 SOUR @SGHM56@
 1 SOUR @SGHM50@
+1 SOUR @SNMG14@
+1 SOUR @SNMG16@
+1 SOUR @SNMG17@
 0 @I40@ INDI
 1 NAME Johann Nicolaus /BREYER/
 2 GIVN Johann Nicolaus
@@ -3336,7 +3352,7 @@
 1 FAMC @F78@
 1 FAMS @F39@
 1 NOTE Charpentier à 24 ans au mariage de 1816, pensionnaire des douanes en 1862. Le décès de sa fille en 1889 le dit Grenzaufseher, garde-frontière. Nicolas meurt à 5 h 30 chez le maçon Johann Dor. L’acte cite sa mère Anne-Marie Manck
-2 CONC , sans nommer son père.
+2 CONC , sans nommer son père. Son petit-fils Nicolas, fils de Charles et de Catherine Bobitsch, épouse lui aussi une Catherine Bour en 1892.
 1 NOTE Liste Muller, numéro d’origine 110. Filiation familiale à vérifier par les actes.
 1 SOUR @SPMH37@
 1 SOUR @SMD15@
@@ -3347,6 +3363,9 @@
 1 SOUR @SLEX2@
 1 SOUR @SE@
 1 SOUR @SM17@
+1 SOUR @SNMG14@
+1 SOUR @SNMG16@
+1 SOUR @SNMG17@
 0 @I79@ INDI
 1 NAME Catherine /BOUR/
 2 GIVN Catherine
@@ -3362,7 +3381,8 @@
 1 FAMC @F79@
 1 FAMS @F39@
 1 NOTE Âgée de 24 ans à son mariage en 1816. Son mari et son fils Simon déclarent sa mort à Merlebach le 20 octobre 1862 à 13 h. On lit « Nasswiller, Prusse » dans le décès. Le rapprochement avec Naßweiler, dans la Sarre actuelle, re
-2 CONC pose aussi sur le mariage. Les parents, Jean Bour et Anne-Marie Virig, sont tous deux dits décédés dans cette localité.
+2 CONC pose aussi sur le mariage. Les parents, Jean Bour et Anne-Marie Virig, sont tous deux dits décédés dans cette localité. Dans le relevé de la famille de Charles, un petit-fils prénommé Simon meurt dès 1859. Il faut le distinguer d
+2 CONC u fils qui déclare le décès de Catherine trois ans après.
 1 NOTE Liste Muller, numéro d’origine 111. Filiation familiale à vérifier par les actes.
 1 SOUR @SPMH37@
 1 SOUR @SMD14@
@@ -3372,6 +3392,9 @@
 1 SOUR @SMD9@
 1 SOUR @SMD7@
 1 SOUR @SE@
+1 SOUR @SNMG14@
+1 SOUR @SNMG16@
+1 SOUR @SNMG17@
 0 @I82@ INDI
 1 NAME Peter /LANGENFELD/
 2 GIVN Peter
@@ -53821,8 +53844,8 @@
 1 FAMC @F964268@
 2 STAT challenged
 1 FAMS @F960086@
-1 NOTE Jakob au mariage. Son père aurait le même prénom et sa mère s’appellerait Barbe. Les listes de mars 1938 citent un Jacques Mank, ouvrier piqueur chez Sarre-et-Moselle à Freyming. L’identité de cet ouvrier avec le père de Léo
-2 CONC n reste à vérifier. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.
+1 NOTE Jakob au mariage. La carte des relevés de naissance indique Naßweiler. Son père aurait le même prénom et sa mère s’appellerait Barbe. Les listes de mars 1938 citent un Jacques Mank, ouvrier piqueur chez Sarre-et-Moselle à Freymi
+2 CONC ng. L’identité de cet ouvrier avec le père de Léon reste à vérifier. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.
 1 SOUR @SMKP1@
 1 SOUR @SMKP2@
 1 SOUR @SMKP3@
@@ -53838,6 +53861,9 @@
 1 SOUR @SMFR36@
 1 SOUR @SMFR47@
 1 SOUR @SMFR48@
+1 SOUR @SNMG3@
+1 SOUR @SNMG6@
+1 SOUR @SNMG5@
 0 @I960274@ INDI
 1 NAME Marie /MERCIER/
 2 GIVN Marie
@@ -54180,16 +54206,26 @@
 1 SOUR @SMFR31@
 1 SOUR @SMFR41@
 0 @I965795@ INDI
-1 RESN privacy
 1 NAME Jacques /MANK/
 2 GIVN Jacques
 2 SURN MANK
 1 SEX M
+1 BIRT
+2 DATE ABT 1849
+2 SOUR @SMFR47@
+2 SOUR @SMFR48@
+2 SOUR @SMKP2@
+2 SOUR @SNMG4@
+2 SOUR @SNMG38@
+2 SOUR @SNMG6@
 1 FAMS @F964268@
 1 NOTE Père probable du marié de 1910. Le relevé du mariage contient un Jacques comme époux et un Jacques dans le rôle du père.
 1 SOUR @SMFR47@
 1 SOUR @SMFR48@
 1 SOUR @SMKP2@
+1 SOUR @SNMG4@
+1 SOUR @SNMG38@
+1 SOUR @SNMG6@
 0 @I965796@ INDI
 1 RESN privacy
 1 NAME Barbe
@@ -54199,6 +54235,9 @@
 1 NOTE Le prénom ressort des recherches sur le rôle du père et sur la mère du marié. Nom de naissance à vérifier.
 1 SOUR @SMFR47@
 1 SOUR @SMFR48@
+1 SOUR @SNMG5@
+1 SOUR @SNMG36@
+1 SOUR @SNMG37@
 0 @I965797@ INDI
 1 NAME Pierre /MERCIER/
 2 GIVN Pierre
@@ -62118,12 +62157,27 @@
 2 SOUR @SBAW3@
 2 SOUR @SBAW17@
 2 SOUR @SBAW1@
+2 SOUR @SLMW26@
+2 SOUR @SLMW28@
+2 SOUR @SLMW29@
 1 FAMC @F969316@
 2 STAT challenged
-1 NOTE Signalée par les relevés des baptêmes. La filiation doit être vérifiée dans le registre.
+1 ASSO @I969431@
+2 RELA Identité possible
+2 SOUR @SBAW3@
+2 SOUR @SLMW1@
+2 SOUR @SLMW2@
+2 SOUR @SLMW6@
+2 SOUR @SLMW13@
+2 SOUR @SLMW26@
+2 SOUR @SLMW29@
+1 NOTE Les relevés des baptêmes la distinguent d’une Francisca de la même année. Reste à vérifier si elle est devenue la Françoise Wussler des relevés de Moselle.
 1 SOUR @SBAW3@
 1 SOUR @SBAW17@
 1 SOUR @SBAW1@
+1 SOUR @SLMW26@
+1 SOUR @SLMW28@
+1 SOUR @SLMW29@
 0 @I969355@ INDI
 1 NAME Joseph /WÜSSLER/
 2 GIVN Joseph
@@ -62175,6 +62229,11 @@
 2 SOUR @SBAW1@
 1 FAMC @F969316@
 2 STAT challenged
+1 ASSO @I969442@
+2 RELA Identité possible
+2 SOUR @SBAW9@
+2 SOUR @SLMW11@
+2 SOUR @SLMW12@
 1 NOTE Le relevé des baptêmes situe cette naissance entre Euphrosina et Andreas.
 1 SOUR @SBAW9@
 1 SOUR @SBAW17@
@@ -63392,6 +63451,881 @@
 1 SOUR @SKWA15@
 1 SOUR @SKWA16@
 1 SOUR @SKWA17@
+0 @I969430@ INDI
+1 NAME Adolphe /LEHMANN/
+2 GIVN Adolphe
+2 SURN LEHMANN
+1 SEX M
+1 DEAT
+2 DATE 26 MAR 1925
+2 PLAC Merlebach
+2 SOUR @SPXR3@
+2 SOUR @SPXR1@
+2 SOUR @SPXR5@
+2 SOUR @SPXR7@
+1 OCCU Mineur
+2 SOUR @SPXR1@
+2 SOUR @SPXR2@
+2 SOUR @SPXR3@
+2 SOUR @SPXR5@
+2 SOUR @SPXR7@
+2 SOUR @SPXR8@
+2 SOUR @SLMW6@
+2 SOUR @SLMW13@
+2 SOUR @SLMW30@
+2 SOUR @SLMF10@
+1 FAMS @F969335@
+1 NOTE Adolf dans le journal de Bade. Il quitte Berghaupten en 1912, lorsque la mine du village ne donne plus de travail. Il périt avec son fils au puits Reumaux. L’âge donné dans le journal et un relevé de naissance orientent vers les an
+2 CONC nées 1870. Aucun acte ne donne encore sa date de naissance exacte.
+1 SOUR @SPXR1@
+1 SOUR @SPXR2@
+1 SOUR @SPXR3@
+1 SOUR @SPXR5@
+1 SOUR @SPXR7@
+1 SOUR @SPXR8@
+1 SOUR @SLMW6@
+1 SOUR @SLMW13@
+1 SOUR @SLMW30@
+1 SOUR @SLMF10@
+0 @I969431@ INDI
+1 NAME Françoise /WUSSLER/
+2 GIVN Françoise
+2 SURN WUSSLER
+1 SEX F
+1 ASSO @I969354@
+2 RELA Identité possible
+2 SOUR @SBAW3@
+2 SOUR @SLMW1@
+2 SOUR @SLMW2@
+2 SOUR @SLMW6@
+2 SOUR @SLMW13@
+2 SOUR @SLMW26@
+2 SOUR @SLMW29@
+1 FAMS @F969335@
+1 NOTE Les mariages de ses enfants et le décès de Berthe livrent son nom. La Franziska Lehmann née Wußler dont le village de Berghaupten commémore la mort en février 1952 pourrait être cette mère de famille. On ignore encore si elle es
+2 CONC t la fille de Joseph Wüßler et de Theresia Brüderle baptisée en 1871.
+1 SOUR @SLMW6@
+1 SOUR @SLMW13@
+1 SOUR @SLMW29@
+1 SOUR @SLMF5@
+1 SOUR @SLMF6@
+1 SOUR @SLMF8@
+1 SOUR @SLMW1@
+1 SOUR @SLMW2@
+1 SOUR @SLMW3@
+1 SOUR @SLMW26@
+1 SOUR @SBAW3@
+0 @I969432@ INDI
+1 NAME Berthe /LEHMANN/
+2 GIVN Berthe
+2 SURN LEHMANN
+1 SEX F
+1 BIRT
+2 DATE 1897
+2 PLAC Allemagne
+2 SOUR @SLMW7@
+2 SOUR @SLMW15@
+2 SOUR @SLMF5@
+1 DEAT
+2 DATE 1966
+2 PLAC Forbach
+2 SOUR @SLMF6@
+2 SOUR @SLMF7@
+1 FAMC @F969335@
+2 STAT challenged
+1 FAMS @F969336@
+1 FAMS @F969337@
+1 NOTE Un baptême allemand donne Bertha. À Merlebach, Berthe épouse Nicolas Jacques Mank en 1918. La table de Freyming la cite de nouveau en 1930, cette fois avec François Mathis. Le relevé du décès la situe à Forbach et cite Françoi
+2 CONC s comme ancien conjoint.
+1 SOUR @SLMW7@
+1 SOUR @SLMW13@
+1 SOUR @SLMW15@
+1 SOUR @SNMG26@
+1 SOUR @SKFM1@
+1 SOUR @SLMW24@
+1 SOUR @SLMF5@
+1 SOUR @SLY1@
+1 SOUR @SMFR19@
+1 SOUR @SLMF6@
+1 SOUR @SLMF7@
+1 SOUR @SLMF11@
+1 SOUR @SKFM11@
+0 @I969433@ INDI
+1 NAME Charles /LEHMANN/
+2 GIVN Charles
+2 SURN LEHMANN
+1 SEX M
+1 BIRT
+2 DATE 1901
+2 PLAC Allemagne
+2 SOUR @SLMW19@
+2 SOUR @SLMW13@
+1 DEAT
+2 DATE 26 MAR 1925
+2 PLAC Merlebach
+2 SOUR @SPXR3@
+2 SOUR @SPXR4@
+2 SOUR @SPXR5@
+2 SOUR @SPXR6@
+2 SOUR @SPXR7@
+1 OCCU Mineur
+2 SOUR @SLMW6@
+2 SOUR @SLMW13@
+2 SOUR @SLMW19@
+2 SOUR @SLMW20@
+2 SOUR @SLY1@
+2 SOUR @SLMW18@
+2 SOUR @SPXR1@
+2 SOUR @SPXR2@
+2 SOUR @SPXR3@
+2 SOUR @SPXR4@
+2 SOUR @SPXR5@
+2 SOUR @SPXR6@
+2 SOUR @SPXR7@
+2 SOUR @SPXR16@
+1 FAMC @F969335@
+2 STAT challenged
+1 FAMS @F969338@
+1 NOTE Karl dans la presse germanophone. Marié à Élisabeth Catherine Zart en juin 1924, il a 23 ans quand la cage du puits Reumaux tombe. Le Lorrain mentionne un enfant, tout en prévenant que les renseignements familiaux datent de plusieur
+2 CONC s mois. Le décès figure aussi dans la table de Freyming.
+1 SOUR @SLMW6@
+1 SOUR @SLMW13@
+1 SOUR @SLMW19@
+1 SOUR @SLMW20@
+1 SOUR @SLY1@
+1 SOUR @SLMW18@
+1 SOUR @SPXR1@
+1 SOUR @SPXR2@
+1 SOUR @SPXR3@
+1 SOUR @SPXR4@
+1 SOUR @SPXR5@
+1 SOUR @SPXR6@
+1 SOUR @SPXR7@
+1 SOUR @SPXR16@
+0 @I969434@ INDI
+1 NAME Rose /LEHMANN/
+2 GIVN Rose
+2 SURN LEHMANN
+1 SEX F
+1 BIRT
+2 DATE 1904
+2 PLAC Allemagne
+2 SOUR @SLMF8@
+2 SOUR @SLMW13@
+1 FAMC @F969335@
+2 STAT challenged
+1 FAMS @F969339@
+1 NOTE Elle épouse Jacques Loch à Merlebach en janvier 1925. Ses parents sont très probablement Adolphe Lehmann et Françoise Wussler. La Rose qui épouse Émile Leydinger en 1928 porte, elle, le nom de Walter.
+1 SOUR @SLMW6@
+1 SOUR @SLMW13@
+1 SOUR @SLMW21@
+1 SOUR @SLMF8@
+1 SOUR @SLY13@
+1 SOUR @SLMW22@
+0 @I969435@ INDI
+1 NAME Frédéric /LEHMANN/
+2 GIVN Frédéric
+2 SURN LEHMANN
+1 SEX M
+1 BIRT
+2 DATE 28 JUL 1912
+2 PLAC Merlebach
+2 SOUR @SBMP18@
+2 SOUR @SLMW10@
+1 DEAT
+2 DATE 29 JUL 1991
+2 PLAC Pont-du-Casse, Lot-et-Garonne, France
+2 SOUR @SLMW10@
+2 SOUR @SLMF9@
+1 FAMC @F969335@
+2 STAT challenged
+1 NOTE Inscrit sous le prénom Friedrich à Merlebach, l’année du départ des mineurs de Berghaupten. Il meurt dans le Lot-et-Garonne le lendemain de ses 79 ans. Acte n° 29.
+1 SOUR @SBMP18@
+1 SOUR @SLMW6@
+1 SOUR @SPXR15@
+1 SOUR @SLMW10@
+1 SOUR @SLMF9@
+1 SOUR @SPXR1@
+0 @I969436@ INDI
+1 NAME Nicolas Jacques /MANK/
+2 GIVN Nicolas Jacques
+2 SURN MANK
+1 SEX M
+1 BIRT
+2 DATE 1893
+2 SOUR @SLMW16@
+2 SOUR @SNMG27@
+1 ASSO @I965832@
+2 RELA Identité possible
+2 SOUR @SNMG27@
+2 SOUR @SNMG28@
+2 SOUR @SNMG11@
+2 SOUR @SKFM1@
+2 SOUR @SNMG13@
+1 FAMS @F969336@
+1 NOTE Marié à Berthe Lehmann le 8 avril 1918 à Merlebach. Deux parents prénommés Nicolas et Catherine ressortent du relevé. Les mêmes prénoms et la même année de naissance reviennent à Freyming en 1921. Le nom de la mère ne concord
+2 CONC e pas dans toutes les recherches.
+1 SOUR @SKFM1@
+1 SOUR @SLMW15@
+1 SOUR @SLMW16@
+1 SOUR @SNMG1@
+1 SOUR @SNMG11@
+1 SOUR @SNMG27@
+1 SOUR @SNMG28@
+1 SOUR @SNMG13@
+0 @I969437@ INDI
+1 NAME François /MATHIS/
+2 GIVN François
+2 SURN MATHIS
+1 SEX M
+1 BIRT
+2 DATE 1898
+2 SOUR @SLMW25@
+1 FAMS @F969337@
+1 NOTE Marié à Berthe Lehmann à Freyming. Le relevé de la naissance de Jean Charles en 1922 ressort aussi avec son nom comme père.
+1 SOUR @SMFR19@
+1 SOUR @SLMW25@
+1 SOUR @SLMF5@
+1 SOUR @SLMF7@
+1 SOUR @SLMF11@
+0 @I969438@ INDI
+1 NAME Élisabeth Catherine /ZART/
+2 GIVN Élisabeth Catherine
+2 SURN ZART
+1 SEX F
+1 BIRT
+2 DATE 1903
+2 PLAC Allemagne
+2 SOUR @SPXR17@
+1 FAMS @F969338@
+1 NOTE La table la prénomme Élisabeth, le relevé ajoute Catherine. Entre le mariage du 2 juin 1924 et la mort de Charles à la mine, il s’écoule moins de dix mois.
+1 SOUR @SLMW18@
+1 SOUR @SLMW20@
+1 SOUR @SLY1@
+1 SOUR @SPXR17@
+1 SOUR @SPXR6@
+0 @I969439@ INDI
+1 NAME Jacques /LOCH/
+2 GIVN Jacques
+2 SURN LOCH
+1 SEX M
+1 BIRT
+2 DATE 1900
+2 SOUR @SLMW22@
+1 FAMS @F969339@
+1 NOTE La date du 19 janvier 1925 se lit à la fois sur sa ligne et sur celle de Rose. Il reste à vérifier le numéro du mariage.
+1 SOUR @SLY13@
+1 SOUR @SLMW21@
+1 SOUR @SLMW22@
+1 SOUR @SLMF8@
+0 @I969440@ INDI
+1 NAME Jean Charles /LEHMANN/
+2 GIVN Jean Charles
+2 SURN LEHMANN
+1 SEX M
+1 BIRT
+2 DATE 14 NOV 1922
+2 PLAC Merlebach
+2 SOUR @SKFM11@
+2 SOUR @SLMF11@
+2 SOUR @SLMF14@
+1 DEAT
+2 DATE 14 DEC 1997
+2 PLAC Saint-Avold
+2 SOUR @SLMF14@
+2 SOUR @SLMF15@
+1 FAMC @F969337@
+2 STAT challenged
+1 NOTE Jean Charles porte le nom de sa mère dans la table de Merlebach et dans le fichier des décès. L’index de naissance cite François Mathis et Berthe Lehmann, mariés en 1930. La chronologie d’une éventuelle reconnaissance reste inc
+2 CONC onnue.
+1 SOUR @SKFM11@
+1 SOUR @SLMF11@
+1 SOUR @SLMF12@
+1 SOUR @SLMF14@
+1 SOUR @SLMF15@
+1 SOUR @SLMF5@
+0 @I969441@ INDI
+1 NAME Francisca /LEHMANN/
+2 GIVN Francisca
+2 SURN LEHMANN
+1 SEX F
+1 BIRT
+2 DATE 1899
+2 PLAC Allemagne
+2 SOUR @SPXR12@
+1 FAMC @F969335@
+2 STAT challenged
+1 NOTE Un baptême de 1899 ressort avec Adolf et Francisca Wussler. Deux ans plus tôt, le baptême de Bertha donne la forme Franziska pour la mère. La commune et le lien entre les deux enfants restent à vérifier.
+1 SOUR @SPXR11@
+1 SOUR @SPXR12@
+1 SOUR @SPXR13@
+1 SOUR @SLMW7@
+0 @I969442@ INDI
+1 NAME Luise /WUẞLER/
+2 GIVN Luise
+2 SURN WUẞLER
+1 SEX F
+1 ASSO @I969357@
+2 RELA Identité possible
+2 SOUR @SBAW9@
+2 SOUR @SLMW11@
+2 SOUR @SLMW12@
+1 FAMS @F969340@
+1 NOTE Citée comme épouse de Johann Göppert dans le registre des régimes matrimoniaux. Son nom et le lieu rappellent la Luise de 1879. Le journal ne donne ni son âge ni sa filiation.
+1 SOUR @SLMW11@
+1 SOUR @SLMW12@
+1 SOUR @SBAW9@
+0 @I969443@ INDI
+1 NAME Johann /GÖPPERT/
+2 GIVN Johann
+2 SURN GÖPPERT
+1 SEX M
+1 OCCU Ouvrier du chemin de fer
+2 SOUR @SLMW11@
+2 SOUR @SLMW12@
+1 FAMS @F969340@
+1 NOTE Le tribunal de Gengenbach le situe à Berghaupten en 1903. Avec Luise née Wußler, il choisit la communauté universelle par contrat du 23 juillet.
+1 SOUR @SLMW11@
+1 SOUR @SLMW12@
+0 @I965812@ INDI
+1 NAME Pierre /MANCK/
+2 GIVN Pierre
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1816
+2 SOUR @SNMG14@
+2 SOUR @SNMG15@
+2 SOUR @SMD15@
+1 DEAT
+2 DATE 1816
+2 SOUR @SNMG14@
+2 SOUR @SNMG15@
+2 SOUR @SMD15@
+1 FAMC @F39@
+2 STAT challenged
+1 NOTE Le relevé familial signale un enfant né et mort l’année du mariage de Nicolas et Catherine.
+1 SOUR @SNMG14@
+1 SOUR @SNMG15@
+1 SOUR @SMD15@
+0 @I965813@ INDI
+1 NAME Nicolas /MANCK/
+2 GIVN Nicolas
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1817
+2 SOUR @SNMG14@
+2 SOUR @SMD15@
+1 FAMC @F39@
+2 STAT challenged
+1 NOTE Né selon la reconstitution familiale un an après Pierre. À distinguer de son père et de son neveu, également prénommés Nicolas.
+1 SOUR @SNMG14@
+1 SOUR @SMD15@
+0 @I965814@ INDI
+1 NAME Anne Marie /MANCK/
+2 GIVN Anne Marie
+2 SURN MANCK
+1 SEX F
+1 BIRT
+2 DATE 1818
+2 SOUR @SNMG14@
+2 SOUR @SNMG23@
+2 SOUR @SNMG15@
+1 FAMC @F39@
+2 STAT challenged
+1 NOTE Sa naissance ressort avec les noms de Nicolas Manck et de Catherine Bour. La grand-mère paternelle porte les mêmes prénoms.
+1 SOUR @SNMG14@
+1 SOUR @SNMG23@
+1 SOUR @SNMG15@
+0 @I965815@ INDI
+1 NAME Charles Joseph /MANCK/
+2 GIVN Charles Joseph
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1824
+2 SOUR @SNMG14@
+2 SOUR @SNMG15@
+2 SOUR @SNMG16@
+2 SOUR @SNMG17@
+2 SOUR @SNMG29@
+2 SOUR @SNMG30@
+2 SOUR @SMD7@
+1 DEAT
+2 DATE 1889
+2 PLAC Merlebach
+2 SOUR @SNMG14@
+2 SOUR @SNMG15@
+2 SOUR @SNMG16@
+2 SOUR @SNMG17@
+2 SOUR @SNMG29@
+2 SOUR @SNMG30@
+2 SOUR @SMD7@
+1 FAMC @F39@
+2 STAT challenged
+1 FAMS @F964276@
+1 NOTE Charles Joseph au mariage, Charles au décès. Les deux relevés le rattachent aux parents de Victorine. Un arbre lui attribue douze enfants avec Catherine Bobitsch.
+1 SOUR @SNMG14@
+1 SOUR @SNMG15@
+1 SOUR @SNMG16@
+1 SOUR @SNMG17@
+1 SOUR @SNMG29@
+1 SOUR @SNMG30@
+1 SOUR @SMD7@
+0 @I965816@ INDI
+1 NAME Arnold /MANCK/
+2 GIVN Arnold
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1826
+2 SOUR @SNMG14@
+1 DEAT
+2 DATE 1826
+2 SOUR @SNMG14@
+1 FAMC @F39@
+2 STAT challenged
+1 NOTE La courte vie d’Arnold n’est connue ici que par l’arbre d’Édouard Jacobs.
+1 SOUR @SNMG14@
+0 @I965817@ INDI
+1 NAME Simon /MANCK/
+2 GIVN Simon
+2 SURN MANCK
+1 SEX M
+1 FAMC @F39@
+2 STAT challenged
+1 NOTE En 1862, Simon est cité comme fils de Catherine Bour lors de la déclaration de son décès avec Nicolas. Sa propre naissance manque encore. Charles a eu un fils de même prénom, mort en 1859.
+1 SOUR @SMD14@
+1 SOUR @SNMG34@
+0 @I965818@ INDI
+1 NAME Catherine /BOBITSCH/
+2 GIVN Catherine
+2 SURN BOBITSCH
+1 SEX F
+1 BIRT
+2 DATE ABT 1830
+2 SOUR @SNMG14@
+2 SOUR @SNMG16@
+2 SOUR @SNMG30@
+2 SOUR @SNMG31@
+1 DEAT
+2 DATE 1893
+2 SOUR @SNMG14@
+2 SOUR @SNMG16@
+2 SOUR @SNMG30@
+2 SOUR @SNMG31@
+1 FAMS @F964276@
+1 NOTE Le mariage de 1854 suggère une naissance vers 1831, le décès de 1893 vers 1830. Les enfants sont répertoriés sous le nom de Manck.
+1 SOUR @SNMG14@
+1 SOUR @SNMG16@
+1 SOUR @SNMG30@
+1 SOUR @SNMG31@
+0 @I965819@ INDI
+1 NAME Nicolas /MANCK/
+2 GIVN Nicolas
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 22 JUN 1855
+2 PLAC Merlebach
+2 SOUR @SNMG9@
+2 SOUR @SNMG14@
+2 SOUR @SNMG18@
+2 SOUR @SNMG19@
+2 SOUR @SNMG20@
+2 SOUR @SNMG21@
+2 SOUR @SNMG32@
+1 FAMC @F964276@
+2 STAT challenged
+1 FAMS @F964277@
+1 NOTE Premier enfant relevé du couple Manck et Bobitsch. Sa femme et sa grand-mère paternelle s’appellent toutes deux Catherine Bour.
+1 SOUR @SNMG9@
+1 SOUR @SNMG14@
+1 SOUR @SNMG18@
+1 SOUR @SNMG19@
+1 SOUR @SNMG20@
+1 SOUR @SNMG21@
+1 SOUR @SNMG32@
+0 @I965820@ INDI
+1 NAME Victoire /MANCK/
+2 GIVN Victoire
+2 SURN MANCK
+1 SEX F
+1 BIRT
+2 DATE 1856
+2 SOUR @SNMG14@
+2 SOUR @SNMG18@
+1 DEAT
+2 DATE 1856
+2 SOUR @SNMG14@
+2 SOUR @SNMG18@
+1 FAMC @F964276@
+2 STAT challenged
+1 NOTE L’année de son décès vient du relevé familial.
+1 SOUR @SNMG14@
+1 SOUR @SNMG18@
+0 @I965821@ INDI
+1 NAME Simon /MANCK/
+2 GIVN Simon
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1857
+2 SOUR @SNMG14@
+2 SOUR @SNMG18@
+2 SOUR @SNMG34@
+1 DEAT
+2 DATE 1859
+2 SOUR @SNMG14@
+2 SOUR @SNMG18@
+2 SOUR @SNMG34@
+1 FAMC @F964276@
+2 STAT challenged
+1 NOTE L’index des décès de 1859 confirme le prénom des parents et le nom de Catherine Bobitsch.
+1 SOUR @SNMG14@
+1 SOUR @SNMG18@
+1 SOUR @SNMG34@
+0 @I965822@ INDI
+1 NAME Enfant sans prénom /MANCK/
+2 GIVN Enfant sans prénom
+2 SURN MANCK
+1 SEX U
+1 BIRT
+2 DATE 1860
+2 SOUR @SNMG14@
+2 SOUR @SNMG18@
+1 DEAT
+2 DATE 1860
+2 SOUR @SNMG14@
+2 SOUR @SNMG18@
+1 FAMC @F964276@
+2 STAT challenged
+1 NOTE Une naissance sans prénom apparaît en 1860. Le sexe de cet enfant mort-né n’est pas indiqué dans les sources consultées.
+1 SOUR @SNMG14@
+1 SOUR @SNMG18@
+0 @I965823@ INDI
+1 NAME Élisabeth /MANCK/
+2 GIVN Élisabeth
+2 SURN MANCK
+1 SEX F
+1 BIRT
+2 DATE 17 MAY 1861
+2 PLAC Merlebach
+2 SOUR @SNMG14@
+2 SOUR @SNMG18@
+1 FAMC @F964276@
+2 STAT challenged
+1 NOTE Sa notice cite le livre des familles de Merlebach de Gérard et Solange Wack et permet de retrouver les deux générations précédentes.
+1 SOUR @SNMG14@
+1 SOUR @SNMG18@
+0 @I965824@ INDI
+1 NAME Suzanne /MANCK/
+2 GIVN Suzanne
+2 SURN MANCK
+1 SEX F
+1 BIRT
+2 DATE 1863
+2 SOUR @SNMG14@
+2 SOUR @SNMG18@
+2 SOUR @SNMG22@
+1 DEAT
+2 DATE 1865
+2 SOUR @SNMG14@
+2 SOUR @SNMG18@
+2 SOUR @SNMG22@
+1 FAMC @F964276@
+2 STAT challenged
+1 NOTE Les prénoms des deux parents et le nom Bobitsch ressortent à sa naissance et à son décès.
+1 SOUR @SNMG14@
+1 SOUR @SNMG18@
+1 SOUR @SNMG22@
+0 @I965825@ INDI
+1 NAME Auguste /MANCK/
+2 GIVN Auguste
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1865
+2 SOUR @SNMG14@
+2 SOUR @SNMG22@
+1 DEAT
+2 DATE 1870
+2 SOUR @SNMG14@
+2 SOUR @SNMG22@
+1 FAMC @F964276@
+2 STAT challenged
+1 NOTE Les deux relevés concordent sur une naissance en 1865.
+1 SOUR @SNMG14@
+1 SOUR @SNMG22@
+0 @I965826@ INDI
+1 NAME Pierre /MANCK/
+2 GIVN Pierre
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1867
+2 SOUR @SNMG14@
+2 SOUR @SNMG22@
+1 DEAT
+2 DATE 1868
+2 SOUR @SNMG14@
+2 SOUR @SNMG22@
+1 FAMC @F964276@
+2 STAT challenged
+1 NOTE Le relevé du décès permet d’estimer sa naissance en 1867.
+1 SOUR @SNMG14@
+1 SOUR @SNMG22@
+0 @I965827@ INDI
+1 NAME Jean /MANCK/
+2 GIVN Jean
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1869
+2 SOUR @SNMG14@
+2 SOUR @SNMG22@
+1 DEAT
+2 DATE 1869
+2 SOUR @SNMG14@
+2 SOUR @SNMG22@
+1 FAMC @F964276@
+2 STAT challenged
+1 NOTE Né et mort en 1869 selon le relevé familial.
+1 SOUR @SNMG14@
+1 SOUR @SNMG22@
+0 @I965828@ INDI
+1 NAME Benoît /MANCK/
+2 GIVN Benoît
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1870
+2 SOUR @SNMG14@
+2 SOUR @SNMG22@
+1 DEAT
+2 DATE 1870
+2 SOUR @SNMG14@
+2 SOUR @SNMG22@
+1 FAMC @F964276@
+2 STAT challenged
+1 NOTE Les recherches au nom de la mère retrouvent Benoît à la naissance et au décès.
+1 SOUR @SNMG14@
+1 SOUR @SNMG22@
+0 @I965829@ INDI
+1 NAME Catherine /MANCK/
+2 GIVN Catherine
+2 SURN MANCK
+1 SEX F
+1 BIRT
+2 DATE 1873
+2 SOUR @SNMG14@
+2 SOUR @SNMG22@
+1 DEAT
+2 DATE 1873
+2 SOUR @SNMG14@
+2 SOUR @SNMG22@
+1 FAMC @F964276@
+2 STAT challenged
+1 NOTE Elle porte le prénom de sa mère. Les relevés retrouvent les deux événements en Moselle.
+1 SOUR @SNMG14@
+1 SOUR @SNMG22@
+0 @I965830@ INDI
+1 NAME Marie /MANCK/
+2 GIVN Marie
+2 SURN MANCK
+1 SEX F
+1 BIRT
+2 DATE 1876
+2 SOUR @SNMG14@
+2 SOUR @SNMG33@
+1 FAMC @F964276@
+2 STAT challenged
+1 NOTE Dernière enfant retrouvée de Charles et Catherine, vingt et un ans après Nicolas.
+1 SOUR @SNMG14@
+1 SOUR @SNMG33@
+0 @I965831@ INDI
+1 NAME Catherine /BOUR/
+2 GIVN Catherine
+2 SURN BOUR
+1 SEX F
+1 BIRT
+2 DATE 1865
+2 SOUR @SNMG9@
+2 SOUR @SNMG20@
+2 SOUR @SNMG21@
+2 SOUR @SNMG32@
+1 FAMS @F964277@
+1 NOTE Épouse de Nicolas Manck à Guenviller en 1892. L’année 1865 ressort au mariage. Elle porte le même nom que la grand-mère de Nicolas, morte en 1862.
+1 SOUR @SNMG9@
+1 SOUR @SNMG20@
+1 SOUR @SNMG21@
+1 SOUR @SNMG32@
+0 @I965832@ INDI
+1 NAME Nicolas Jacques /MANCK/
+2 GIVN Nicolas Jacques
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1893
+2 PLAC Guenviller
+2 SOUR @SNMG7@
+2 SOUR @SNMG8@
+2 SOUR @SNMG10@
+2 SOUR @SNMG12@
+2 SOUR @SNMG13@
+2 SOUR @SNMG27@
+2 SOUR @SNMG28@
+2 SOUR @SNMG11@
+1 FAMC @F964277@
+2 STAT challenged
+1 ASSO @I969436@
+2 RELA Identité possible
+2 SOUR @SNMG27@
+2 SOUR @SNMG28@
+2 SOUR @SNMG11@
+2 SOUR @SKFM1@
+2 SOUR @SNMG13@
+1 NOTE La carte du relevé de naissance pointe vers Guenviller. Le mariage de 1921 ressort avec le nom Bour. Celui de 1918 avec Berthe Lehmann concorde sur les prénoms et l’année mais le nom Bour reste à vérifier. Les deux fiches resten
+2 CONC t distinctes.
+1 SOUR @SNMG7@
+1 SOUR @SNMG8@
+1 SOUR @SNMG10@
+1 SOUR @SNMG12@
+1 SOUR @SNMG13@
+1 SOUR @SNMG27@
+1 SOUR @SNMG28@
+1 SOUR @SNMG11@
+0 @I965833@ INDI
+1 NAME Nicolas /MANCK/
+2 GIVN Nicolas
+2 SURN MANCK
+1 SEX M
+1 BIRT
+2 DATE 1897
+2 SOUR @SNMG10@
+2 SOUR @SNMG24@
+1 FAMC @F964277@
+2 STAT challenged
+1 NOTE Le relevé d’Alain Bour distingue deux fils prénommés Nicolas à quatre ans d’intervalle. La date de décès du second est masquée.
+1 SOUR @SNMG10@
+1 SOUR @SNMG24@
+0 @I965834@ INDI
+1 NAME Marie Joséphine /MANCK/
+2 GIVN Marie Joséphine
+2 SURN MANCK
+1 SEX F
+1 BIRT
+2 DATE 1899
+2 SOUR @SNMG10@
+2 SOUR @SNMG25@
+1 FAMC @F964277@
+2 STAT challenged
+1 NOTE Deux mentions sous les noms de ses parents concordent sur l’année de naissance.
+1 SOUR @SNMG10@
+1 SOUR @SNMG25@
+0 @I965835@ INDI
+1 NAME Georges /MANK/
+2 GIVN Georges
+2 SURN MANK
+1 SEX M
+1 BIRT
+2 DATE 1881
+2 PLAC Allemagne
+2 SOUR @SNMG37@
+2 SOUR @SNMG6@
+2 SOUR @SNMG5@
+1 FAMC @F964268@
+2 STAT challenged
+1 NOTE Premier garçon retrouvé dans la série des naissances avec les prénoms Jacques et Barbe.
+1 SOUR @SNMG37@
+1 SOUR @SNMG6@
+1 SOUR @SNMG5@
+0 @I965836@ INDI
+1 NAME Frédéric /MANK/
+2 GIVN Frédéric
+2 SURN MANK
+1 SEX M
+1 BIRT
+2 DATE 1882
+2 PLAC Allemagne
+2 SOUR @SNMG37@
+2 SOUR @SNMG6@
+2 SOUR @SNMG5@
+1 FAMC @F964268@
+2 STAT challenged
+1 NOTE Les relevés citent sa naissance et son décès. L’année exacte du décès reste à préciser.
+1 SOUR @SNMG37@
+1 SOUR @SNMG6@
+1 SOUR @SNMG5@
+0 @I965837@ INDI
+1 NAME Jean /MANK/
+2 GIVN Jean
+2 SURN MANK
+1 SEX M
+1 BIRT
+2 DATE 1886
+2 PLAC Allemagne
+2 SOUR @SNMG36@
+2 SOUR @SNMG6@
+2 SOUR @SNMG5@
+1 FAMC @F964268@
+2 STAT challenged
+1 NOTE Sa naissance présumée suit celle de Jacques de deux ans.
+1 SOUR @SNMG36@
+1 SOUR @SNMG6@
+1 SOUR @SNMG5@
+0 @I965838@ INDI
+1 NAME Pierre /MANK/
+2 GIVN Pierre
+2 SURN MANK
+1 SEX M
+1 BIRT
+2 DATE 1887
+2 PLAC Allemagne
+2 SOUR @SNMG35@
+2 SOUR @SNMG36@
+2 SOUR @SNMG6@
+1 FAMC @F964268@
+2 STAT challenged
+1 NOTE Deux relevés ressortent sous ces prénoms en 1887. Ils sont comptés ici pour une seule naissance.
+1 SOUR @SNMG35@
+1 SOUR @SNMG36@
+1 SOUR @SNMG6@
+0 @I965839@ INDI
+1 NAME Alfred /MANK/
+2 GIVN Alfred
+2 SURN MANK
+1 SEX M
+1 BIRT
+2 DATE 1889
+2 PLAC Allemagne
+2 SOUR @SNMG36@
+2 SOUR @SNMG39@
+2 SOUR @SNMG6@
+1 FAMC @F964268@
+2 STAT challenged
+1 NOTE Un décès sous les mêmes noms ressort aussi de la recherche entre 1890 et 1903.
+1 SOUR @SNMG36@
+1 SOUR @SNMG39@
+1 SOUR @SNMG6@
+0 @I965840@ INDI
+1 NAME Guillaume /MANK/
+2 GIVN Guillaume
+2 SURN MANK
+1 SEX M
+1 BIRT
+2 DATE 1891
+2 PLAC Allemagne
+2 SOUR @SNMG36@
+2 SOUR @SNMG39@
+2 SOUR @SNMG6@
+1 FAMC @F964268@
+2 STAT challenged
+1 NOTE Les résultats de naissance et de décès reprennent la même année de naissance. Il reste à en lire les actes.
+1 SOUR @SNMG36@
+1 SOUR @SNMG39@
+1 SOUR @SNMG6@
 0 @I969100@ INDI
 1 NAME Marie /SCHWARTZ/
 2 GIVN Marie
@@ -70309,7 +71243,13 @@
 0 @F964268@ FAM
 1 HUSB @I965795@
 1 WIFE @I965796@
+1 CHIL @I965835@
+1 CHIL @I965836@
 1 CHIL @I960273@
+1 CHIL @I965837@
+1 CHIL @I965838@
+1 CHIL @I965839@
+1 CHIL @I965840@
 1 NOTE Prénoms du couple proposés à partir du relevé de 1910. Nom de Barbe à établir.
 1 SOUR @SMFR47@
 1 SOUR @SMFR48@
@@ -71820,6 +72760,135 @@
 1 SOUR @SVWL8@
 1 SOUR @SVWL9@
 1 SOUR @SVWL4@
+0 @F969335@ FAM
+1 HUSB @I969430@
+1 WIFE @I969431@
+1 CHIL @I969432@
+1 CHIL @I969441@
+1 CHIL @I969433@
+1 CHIL @I969434@
+1 CHIL @I969435@
+1 SOUR @SLMW6@
+1 SOUR @SLMW13@
+1 SOUR @SLMF5@
+1 SOUR @SLMF6@
+1 SOUR @SLMF8@
+1 SOUR @SLMW7@
+1 SOUR @SPXR1@
+0 @F969336@ FAM
+1 HUSB @I969436@
+1 WIFE @I969432@
+1 MARR
+2 DATE 8 APR 1918
+2 PLAC Merlebach
+2 SOUR @SKFM1@
+2 SOUR @SLMW15@
+2 SOUR @SLMW16@
+2 SOUR @SNMG26@
+1 SOUR @SKFM1@
+1 SOUR @SLMW15@
+1 SOUR @SLMW16@
+1 SOUR @SNMG26@
+0 @F969337@ FAM
+1 HUSB @I969437@
+1 WIFE @I969432@
+1 CHIL @I969440@
+1 MARR
+2 DATE 6 JAN 1930
+2 PLAC Freyming
+2 SOUR @SLY1@
+2 SOUR @SMFR19@
+2 SOUR @SLMF5@
+2 SOUR @SLMW25@
+1 SOUR @SLY1@
+1 SOUR @SMFR19@
+1 SOUR @SLMF5@
+1 SOUR @SLMW25@
+0 @F969338@ FAM
+1 HUSB @I969433@
+1 WIFE @I969438@
+1 MARR
+2 DATE 2 JUN 1924
+2 PLAC Freyming
+2 SOUR @SLY1@
+2 SOUR @SLMW18@
+2 SOUR @SLMW19@
+2 SOUR @SLMW20@
+1 SOUR @SLY1@
+1 SOUR @SLMW18@
+1 SOUR @SLMW19@
+1 SOUR @SLMW20@
+0 @F969339@ FAM
+1 HUSB @I969439@
+1 WIFE @I969434@
+1 MARR
+2 DATE 19 JAN 1925
+2 PLAC Merlebach
+2 SOUR @SLY13@
+2 SOUR @SLMW22@
+2 SOUR @SLMF8@
+2 NOTE La table porte le 19 janvier sur les deux lignes, avec deux numéros différents.
+1 SOUR @SLY13@
+1 SOUR @SLMW22@
+1 SOUR @SLMF8@
+0 @F969340@ FAM
+1 HUSB @I969443@
+1 WIFE @I969442@
+1 MARR Y
+2 SOUR @SLMW11@
+2 SOUR @SLMW12@
+1 MARC
+2 DATE 23 JUL 1903
+2 SOUR @SLMW11@
+2 SOUR @SLMW12@
+2 NOTE Communauté universelle, Gengenbach, registre I, p. 163. La date de la cérémonie reste inconnue.
+1 SOUR @SLMW11@
+1 SOUR @SLMW12@
+0 @F964276@ FAM
+1 HUSB @I965815@
+1 WIFE @I965818@
+1 CHIL @I965819@
+1 CHIL @I965820@
+1 CHIL @I965821@
+1 CHIL @I965822@
+1 CHIL @I965823@
+1 CHIL @I965824@
+1 CHIL @I965825@
+1 CHIL @I965826@
+1 CHIL @I965827@
+1 CHIL @I965828@
+1 CHIL @I965829@
+1 CHIL @I965830@
+1 MARR
+2 DATE 1854
+2 PLAC Merlebach
+2 SOUR @SNMG16@
+2 SOUR @SNMG29@
+2 SOUR @SNMG30@
+2 SOUR @SNMG14@
+2 NOTE Mariage d’après les relevés familiaux. La date reste à vérifier dans le registre.
+1 SOUR @SNMG16@
+1 SOUR @SNMG29@
+1 SOUR @SNMG30@
+1 SOUR @SNMG14@
+0 @F964277@ FAM
+1 HUSB @I965819@
+1 WIFE @I965831@
+1 CHIL @I965832@
+1 CHIL @I965833@
+1 CHIL @I965834@
+1 MARR
+2 DATE 6 DEC 1892
+2 PLAC Guenviller
+2 SOUR @SNMG9@
+2 SOUR @SNMG20@
+2 SOUR @SNMG21@
+2 SOUR @SNMG32@
+2 NOTE Mariage d’après les relevés familiaux. La date reste à vérifier dans le registre.
+1 SOUR @SNMG9@
+1 SOUR @SNMG20@
+1 SOUR @SNMG21@
+1 SOUR @SNMG32@
 0 @F969120@ FAM
 1 HUSB @I638@
 1 WIFE @I969100@
@@ -72414,6 +73483,10 @@
 1 SOUR @SELC12@
 1 SOUR @SJML2@
 1 SOUR @SELC4@
+1 SOUR @SSEL1@
+1 SOUR @SSEL2@
+1 SOUR @SSEL3@
+1 SOUR @SSEL4@
 1 SOUR @SMND1@
 1 SOUR @SMND4@
 1 SOUR @SMND2@
@@ -72678,6 +73751,9 @@
 1 SOUR @SM17@
 1 SOUR @SGHM56@
 1 SOUR @SGHM50@
+1 SOUR @SNMG14@
+1 SOUR @SNMG16@
+1 SOUR @SNMG17@
 0 @F20@ FAM
 1 HUSB @I40@
 1 WIFE @I41@
@@ -73130,6 +74206,12 @@
 0 @F39@ FAM
 1 HUSB @I78@
 1 WIFE @I79@
+1 CHIL @I965812@
+1 CHIL @I965813@
+1 CHIL @I965814@
+1 CHIL @I965815@
+1 CHIL @I965816@
+1 CHIL @I965817@
 1 CHIL @I39@
 1 MARR
 2 DATE 31 DEC 1816
@@ -73146,6 +74228,9 @@
 1 SOUR @SLEX2@
 1 SOUR @SE@
 1 SOUR @SM17@
+1 SOUR @SNMG14@
+1 SOUR @SNMG16@
+1 SOUR @SNMG17@
 1 SOUR @SGEO1@
 0 @F41@ FAM
 1 HUSB @I82@
@@ -81852,7 +82937,7 @@
 1 TITL Famille • Tableaux Pieper–Babilon et Thomas–Pieper et montage photographique de Willy, 15 décembre 2014
 1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07
 0 @SLY1@ SOUR
-1 TITL AD Moselle • Freyming, table des mariages, Émile Pierre Leydinger, 22 août 1928, n° 50, à gauche · 9 NUM /8E243, vue 295
+1 TITL AD Moselle • Freyming, table des mariages, Émile Pierre Leydinger, 22 août 1928, n° 50, à gauche · 9 NUM /8E243, vue 295 · Charles Lehmann, n° 29 du 2 juin 1924, et Berthe Lehmann, n° 1 du 6 janvier 1930
 1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295
 0 @SLY2@ SOUR
 1 TITL AD Moselle • Freyming, table des mariages, Rose Walter, 22 août 1928, n° 50, à droite · 9 NUM /8E243, vue 308
@@ -82098,7 +83183,7 @@
 1 TITL AD Moselle • Merlebach, décès d’Hélène Leydinger, 4 novembre 1935, n° 58 · 9 NUM /8E462, vue 420
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/420
 0 @SLY13@ SOUR
-1 TITL AD Moselle • Merlebach, mariage de Charles Jacques Leydinger, 10 avril 1931, n° 23 · 9 NUM /8E462, vue 309
+1 TITL AD Moselle • Merlebach, mariage de Charles Jacques Leydinger, 10 avril 1931, n° 23 · 9 NUM /8E462, vue 309 · Rose Lehmann et Jacques Loch, 19 janvier 1925
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/309
 0 @SLY14@ SOUR
 1 TITL AD Moselle • Freyming, mariages de Jean Kupper le 19 avril 1934, n° 20 et de Louis Leydinger, 30 octobre 1936, n° 47 · 9 NUM /8E243, vue 382
@@ -84117,7 +85202,7 @@
 1 TITL Archives diocésaines de Trèves • Inventaire des registres, Püttlingen, St. Sebastian, Kb 8, baptêmes 1881–1892, p. 328, et Püttlingen-Berg, livre des familles Fb 7
 1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=330
 0 @SMO4@ SOUR
-1 TITL Archives diocésaines de Trèves • Inventaire des registres, Riegelsberg-Güchenbach, St. Joseph, Kb 4 et Kb 6, mariages et décès, p. 345
+1 TITL Archives diocésaines de Trèves • Inventaire des registres, Riegelsberg-Güchenbach, St. Joseph, Kb 4 et Kb 6, mariages et décès, p. 345 · Baptêmes de 1887 à 1899 et de 1911 à 1933, Kb 1 et Kb 2
 1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=347
 0 @SMO5@ SOUR
 1 TITL Verein für Heimatkunde im Kreis Saarlouis • Püttlingen et Altenkessel, Jakob Mohr né en 1874, p. 435
@@ -86985,7 +88070,7 @@
 1 TITL Limédia • Metzer freies Journal, 10 avril 1934, p. 6 · Freyming, annonce des noces de Jean Kupper et Joséphine Adt
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dhs60brd99r4jhf6/p6
 0 @SBMP18@ SOUR
-1 TITL AD Moselle • Merlebach, table des naissances, Johann Kupper le 26 octobre 1908 n° 129 et Julia Kupper le 8 septembre 1905 n° 76 · 9 NUM /8E462, vue 153, à gauche
+1 TITL AD Moselle • Merlebach, table des naissances, Johann Kupper le 26 octobre 1908 n° 129 et Julia Kupper le 8 septembre 1905 n° 76 · 9 NUM /8E462, vue 153, à gauche · Friedrich Lehmann, 28 juillet 1912, à droite
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153
 0 @SBMP19@ SOUR
 1 TITL AD Moselle • Freyming, table des naissances, Robert Kupper, 16 juillet 1936 n° 104 · 9 NUM /8E243, vue 357, à droite
@@ -88244,7 +89329,8 @@
 1 TITL Johann Engel • Auswanderungen aus der Bürgermeisterei Tholey im 18. und 19. Jahrhundert, Heimatbuch des Kreises St. Wendel 1963–1964, p. 94, départ de Nikolaus Groß de Lindscheid
 1 NOTE https://www.landkreis-st-wendel.de/fileadmin/user_upload/4-Heimat-und-Regionalentwicklung/Unser_Landkreis/Heimatbuch/1963-64.pdf#page=48
 0 @SKFM1@ SOUR
-1 TITL AD Moselle • Merlebach, mariages de Philippe Mundanjohl le 30 novembre 1922, n° 52, et Jacob Muller le 9 février 1916, n° 1, à droite · 9 NUM /8E462, vue 229
+1 TITL AD Moselle • Merlebach, mariages de Philippe Mundanjohl le 30 novembre 1922, n° 52, et Jacob Muller le 9 février 1916, n° 1, à droite · 9 NUM /8E462, vue 229 · Berthe Lehmann et Nicolas Jacques Mank, n° 6 du 8 avril 1918, à gau
+2 CONC che
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/229
 0 @SKFM2@ SOUR
 1 TITL Filae • Mariage de 1916, Élisabeth Kupper née en 1896, avec les noms de Nicolas Kupper, Anne Pfeiffer et Jacques Muller
@@ -88274,7 +89360,7 @@
 1 TITL Filae • Philippe Mundanjohl né en 1901 en Allemagne, époux de Marguerite Kupper, et un père du même nom
 1 NOTE https://www.filae.com/search?ln=Mundanjohl&fn=Philippe&pln=Kupper
 0 @SKFM11@ SOUR
-1 TITL AD Moselle • Merlebach, naissance de Marguerite Julie Kupper le 19 mars 1922, n° 39, à droite · 9 NUM /8E462, vue 207
+1 TITL AD Moselle • Merlebach, naissance de Marguerite Julie Kupper le 19 mars 1922, n° 39, à droite · 9 NUM /8E462, vue 207 · Jean Charles Lehmann, 14 novembre 1922, en bas à droite
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/207
 0 @SKFM12@ SOUR
 1 TITL Filae • Marguerite Julie Mundanjohl née Kupper en 1922, recherche avec Philippe Mundanjohl et Marguerite Kupper pour parents
@@ -96457,7 +97543,7 @@
 1 TITL Filae • Les deux enfants de 1912 et 1916 dans les relevés nominatifs Mank et Mercier
 1 NOTE https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1912&ey=1916
 0 @SMFR19@ SOUR
-1 TITL AD Moselle • Freyming, mariages, Marie Marguerite Mank, 10 septembre 1931, n° 58 · 9 NUM /8E243, vue 296
+1 TITL AD Moselle • Freyming, mariages, Marie Marguerite Mank, 10 septembre 1931, n° 58 · 9 NUM /8E243, vue 296 · François Mathis, n° 1 du 6 janvier 1930
 1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/296
 0 @SMFR20@ SOUR
 1 TITL AD Moselle • Freyming, mariages, Gauthier Nicolas Ohlmann, 10 septembre 1931, n° 58 · 9 NUM /8E243, vue 299
@@ -97028,4 +98114,349 @@
 0 @SDSB6@ SOUR
 1 TITL Ahnenforschung • Itau, 26 mai 2013, famille de Martin Breyer, foyer 0577 du livre de Heusweiler et relevé de Hassel
 1 NOTE https://forum.ahnenforschung.net/forum/thread/63744-siebert-siefert-siver/
+0 @SLMW1@ SOUR
+1 TITL Der Kinzig-Bote • 9 février 1952, n° 17, vue 3, programme de Berghaupten pour la semaine du 10 au 16 février
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9196134
+0 @SLMW3@ SOUR
+1 TITL Offenburger Tageblatt • 9 février 1952, n° 22, vue 12, Berghaupten, office de Franziska Lehmann
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6401969
+0 @SLMW4@ SOUR
+1 TITL Badische Landesbibliothek • Offenburger Tageblatt, colonne de droite, Franziska née Wußler
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/6401969/1275,820,1655,1180/full/0/default.jpg
+0 @SLMW5@ SOUR
+1 TITL Filae • Recherche des mentions d’Adolphe Lehmann avec Françoise Wussler entre 1871 et 1952
+1 NOTE https://www.filae.com/search?ln=Lehmann&pln=Wussler&pfn=Fran%C3%A7oise&sy=1871&ey=1952
+0 @SLMW6@ SOUR
+1 TITL Filae • Les deux parents et les quatre enfants Lehmann, filtre Freyming-Merlebach
+1 NOTE https://www.filae.com/search?ln=Lehmann&mln=Wussler&mfn=Fran%C3%A7oise&ffn=Adolphe&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SLMW7@ SOUR
+1 TITL Filae • Bertha Lehmann, baptême allemand de 1897, filtres Adolf et Franziska Wussler
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Bertha&ffn=Adolf&mln=Wussler&mfn=Franziska
+0 @SLMW10@ SOUR
+1 TITL Insee via GénéaFrance • Frédéric Lehmann, 28 juillet 1912 à Merlebach et 29 juillet 1991 à Pont-du-Casse
+1 NOTE https://www.geneafrance.net/france/deces/?deces=13963336
+0 @SLMW11@ SOUR
+1 TITL Karlsruher Zeitung • 6 août 1903, avis C.773, Johann Göppert et Luise née Wußler, Gengenbach I, p. 163
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1778347
+0 @SLMW12@ SOUR
+1 TITL Badische Landesbibliothek • Le contrat de Johann et de Luise du 23 juillet 1903, extrait de la colonne
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/1778347/1325,3000,665,475/full/0/default.jpg
+0 @SLMW13@ SOUR
+1 TITL Filae • Berthe, Charles et Rose Lehmann, filtre dans la commune de Berghaupten, Adolphe et Françoise Wussler
+1 NOTE https://www.filae.com/search?ln=Lehmann&mln=Wussler&ffn=Adolphe&mfn=Fran%C3%A7oise&lon=7.98672&lat=48.40602&gid=2950492&fc=PPLA4&di=2925180&ri=2953481&pn=Berghaupten%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SLMW15@ SOUR
+1 TITL Filae • Berthe Lehmann, née en 1897, mariage de 1918, filtre sur le nom de la mère et du mari
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Berthe&pln=Mank&pfn=Nicolas+Jacques&mln=Wussler&sy=1918&ey=1918&yf=5
+0 @SLMW16@ SOUR
+1 TITL Filae • Nicolas Jacques Mank, né en 1893, mariage avec Berthe Lehmann, 1918
+1 NOTE https://www.filae.com/search?ln=Mank&pln=Lehmann&pfn=Berthe&sy=1918&ey=1918&yf=5
+0 @SLMW18@ SOUR
+1 TITL AD Moselle • Freyming, Élisabeth Zart, 2 juin 1924, n° 29, 9 NUM /8E243, vue 310
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/310
+0 @SLMW19@ SOUR
+1 TITL Filae • Charles Lehmann, mère Wussler et épouse Zart, mariage de 1924
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Charles&pln=Zart&pfn=Elisabeth&mln=Wussler&sy=1924&ey=1924&yf=5
+0 @SLMW20@ SOUR
+1 TITL Filae • Élisabeth Catherine Zart, née en 1903, mariage avec Charles Lehmann, 1924
+1 NOTE https://www.filae.com/search?ln=Zart&fn=Elisabeth&pln=Lehmann&pfn=Charles&sy=1924&ey=1924&yf=5
+0 @SLMW21@ SOUR
+1 TITL Filae • Rose Lehmann et Jacques Loch, mariage de 1925
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Rose&pln=Loch&pfn=Jacques&sy=1925&ey=1925&yf=5
+0 @SLMW22@ SOUR
+1 TITL Filae • Jacques Loch, né en 1900, mariage avec Rose Lehmann, 1925
+1 NOTE https://www.filae.com/search?ln=Loch&fn=Jacques&pln=Lehmann&pfn=Rose&sy=1925&ey=1925&yf=5
+0 @SLMW24@ SOUR
+1 TITL Filae • Berthe Lehmann, fille d’une Wussler, mariage avec François Mathis en 1930
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Berthe&pln=Mathis&pfn=Fran%C3%A7ois&mln=Wussler&sy=1930&ey=1930&yf=5
+0 @SLMW25@ SOUR
+1 TITL Filae • François Mathis, né en 1898, mariage avec Berthe Lehmann en 1930
+1 NOTE https://www.filae.com/search?ln=Mathis&fn=Fran%C3%A7ois&pln=Lehmann&pfn=Berthe&sy=1930&ey=1930&yf=5
+0 @SLMW26@ SOUR
+1 TITL Filae • Franziska Wüssler en 1871, baptême et naissance, recherche sur Josef et Theresia Brüderle
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Franziska&ffn=Josef&mln=Bruderle&mfn=Theresia&sy=1871&ey=1871&yf=5
+0 @SLMW27@ SOUR
+1 TITL Filae • Recherche de Franziska Wüssler avec une mère Brüderle pour 1870
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Franziska&sy=1870&ey=1870&yf=5&mln=Bruderle
+0 @SLMW28@ SOUR
+1 TITL Filae • Deux baptêmes sous les prénoms Francisca et Franziska en 1871, recherche de 1869 à 1875
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Franziska&sy=1869&ey=1875&yf=5
+0 @SLMW29@ SOUR
+1 TITL Filae • Françoise Wussler et Adolphe Lehmann, arbre Famille Pâques de Jfp51.Genea
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Fran%C3%A7oise&pln=Lehmann&pfn=Adolphe
+0 @SLMW30@ SOUR
+1 TITL Filae • Adolphe Lehmann, années proposées dans un arbre et dans un relevé de naissance
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Adolphe&pln=Wussler&pfn=Fran%C3%A7oise
+0 @SLMW31@ SOUR
+1 TITL Karlsruher Zeitung • 8 juin 1905, avis S.859, Bernhard Späth et Karolina née Wußler, Gengenbach I, p. 234
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1783286
+0 @SLMW32@ SOUR
+1 TITL Badische Landesbibliothek • Contrat du 19 mai 1905, Bernhard Späth et Karolina, détail
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/1783286/895,3245,704,498/full/0/default.jpg
+0 @SLMW33@ SOUR
+1 TITL Karlsruher Zeitung • 18 septembre 1902, avis B.214, Josef Huber et Theresia née Wußler, Gengenbach I, p. 121
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1776548
+0 @SLMW34@ SOUR
+1 TITL Badische Landesbibliothek • Contrat du 28 août 1902, Josef Huber et Theresia, détail
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/1776548/789,2220,738,500/full/0/default.jpg
+0 @SLMW2@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, les deux lignes du samedi pour Franziska, morte en Sarre
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9196134/2520,4700,1200,410/full/0/default.jpg
+0 @SLMF1@ SOUR
+1 TITL Filae • Enfants Lehmann et Wussler, rayon de 20 km autour de Berghaupten
+1 NOTE https://www.filae.com/search?ln=Lehmann&mln=Wussler&mfn=Fran%C3%A7oise&ffn=Adolphe&lon=7.98672&lat=48.40602&gid=2950492&fc=PPLA4&di=2925180&ri=2953481&pn=Berghaupten%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=2
+0 @SLMF2@ SOUR
+1 TITL Filae • Enfants Lehmann et Wussler, rayon de 20 km autour de Sundheim
+1 NOTE https://www.filae.com/search?ln=Lehmann&mln=Wussler&mfn=Fran%C3%A7oise&ffn=Adolphe&lon=7.84021&lat=48.55047&gid=2824639&fc=PPL&di=2925180&ri=2953481&pn=%28Sundheim%29+Kehl%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=2
+0 @SLMF3@ SOUR
+1 TITL Filae • Enfants Lehmann et Wussler, rayon de 20 km autour d’Ettenheimmünster
+1 NOTE https://www.filae.com/search?ln=Lehmann&mln=Wussler&mfn=Fran%C3%A7oise&ffn=Adolphe&lon=7.88583&lat=48.24136&gid=2928657&fc=PPL&di=2925180&ri=2953481&pn=%28Ettenheimm%C3%BCnster%29+Ettenheim%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+
+2 CONC Allemagne&pf=2
+0 @SLMF4@ SOUR
+1 TITL Filae • Enfants Lehmann et Wussler, rayon de 20 km autour de Hausach
+1 NOTE https://www.filae.com/search?ln=Lehmann&mln=Wussler&mfn=Fran%C3%A7oise&ffn=Adolphe&lon=8.17602&lat=48.28426&gid=2908974&fc=PPL&di=2925180&ri=2953481&pn=Hausach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=2
+0 @SLMF5@ SOUR
+1 TITL Filae • Mariage Lehmann et Mathis de 1930 avec les deux parents de Berthe
+1 NOTE https://www.filae.com/search?ln=Lehmann&mln=Wussler&mfn=Fran%C3%A7oise&ffn=Adolphe&fn=Berthe&pfn=Fran%C3%A7ois&pln=Mathis&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+F
+2 CONC rance&pf=1&sy=1930&ey=1930&yf=5
+0 @SLMF6@ SOUR
+1 TITL Filae • Décès de Berthe Lehmann, 1966, filtre sur Forbach, les deux parents et François Mathis
+1 NOTE https://www.filae.com/search?ln=Lehmann&mln=Wussler&mfn=Fran%C3%A7oise&ffn=Adolphe&fn=Berthe&pfn=Fran%C3%A7ois&pln=Mathis&lon=6.89255&lat=49.18848&gid=3017805&fc=PPLA3&di=2991627&ri=11071622&pn=Forbach%2C+Moselle%2C+Grand+Est%2C+France&
+2 CONC pf=1&sy=1966&ey=1966&yf=5
+0 @SLMF7@ SOUR
+1 TITL Filae • François Mathis au décès de Berthe, mention d’ex-conjoint en 1966
+1 NOTE https://www.filae.com/search?ln=Mathis&fn=Fran%C3%A7ois&pln=Lehmann&pfn=Berthe
+0 @SLMF8@ SOUR
+1 TITL Filae • Mariage de Rose Lehmann en 1925, filtres sur le mari et les deux parents
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Rose&pln=Loch&pfn=Jacques&mln=Wussler&mfn=Fran%C3%A7oise&ffn=Adolphe&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+2 CONC &sy=1925&ey=1925&yf=5
+0 @SLMF9@ SOUR
+1 TITL Insee via MatchID • Frédéric Lehmann, acte de décès n° 29 de Pont-du-Casse, 1991
+1 NOTE https://deces.matchid.io/deces/api/v1/search?lastName=Lehmann&firstName=Frederic&birthDate=1912
+0 @SLMF10@ SOUR
+1 TITL Filae • Baptême d’Adolf Lehmann, Berghaupten, recherche de 1870 à 1875
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Adolf&sy=1870&ey=1875&yf=5&lon=7.98672&lat=48.40602&gid=2950492&fc=PPLA4&di=2925180&ri=2953481&pn=Berghaupten%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SLMF11@ SOUR
+1 TITL Filae • Jean Charles Lehmann, né en 1922, sous les noms de François Mathis et Berthe Lehmann
+1 NOTE https://www.filae.com/search?ln=Lehmann&mln=Lehmann&mfn=Berthe&fln=Mathis&ffn=Fran%C3%A7ois
+0 @SLMF12@ SOUR
+1 TITL Filae • Naissance de Jean Charles Lehmann, 1922, mère Berthe, filtre Freyming-Merlebach
+1 NOTE https://www.filae.com/search?ln=Lehmann&mln=Lehmann&mfn=Berthe&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SLMF14@ SOUR
+1 TITL Insee via GénéaFrance • Jean Charles Lehmann, 14 novembre 1922 à Merlebach et 14 décembre 1997 à Saint-Avold
+1 NOTE https://geneafrance.net/france/deces/?deces=21150866
+0 @SLMF15@ SOUR
+1 TITL Insee via MatchID • Jean Charles Lehmann, acte de décès n° 405 de Saint-Avold, 1997
+1 NOTE https://deces.matchid.io/deces/api/v1/search?lastName=Lehmann&birthCity=Merlebach&birthDate=1922
+0 @SNMG1@ SOUR
+1 TITL Filae • Nicolas Jacques Mank et Berthe Lehmann, prénoms des parents du marié en 1918
+1 NOTE https://www.filae.com/search?ln=Mank&pln=Lehmann&pfn=Berthe&mfn=Catherine&ffn=Nicolas&sy=1918&ey=1918&yf=5
+0 @SNMG2@ SOUR
+1 TITL Filae • Deux mentions de Nicolas Mank en 1922, décès sans âge ni conjoint apparent
+1 NOTE https://www.filae.com/search?lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1&ln=Mank&fn=Nicolas&sy=1922&ey=1922&yf=5
+0 @SNMG3@ SOUR
+1 TITL Filae • Jacques Mank et Marie Mercier à Freyming, prénoms des parents du marié en 1910
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Jacques&ffn=Jacques&mfn=Barbe&pln=Mercier&sy=1910&ey=1910&yf=5
+0 @SNMG4@ SOUR
+1 TITL Filae • Jacques Mank et Barbe, père de l’enfant de 1884, naissance estimée vers 1849
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Jacques&pfn=Barbe&sy=1884&ey=1884&yf=5
+0 @SNMG5@ SOUR
+1 TITL Filae • Enfants Mank sous les prénoms de Jacques et de Barbe, recherche de 1878 à 1900
+1 NOTE https://www.filae.com/search?ln=Mank&ffn=Jacques&mfn=Barbe&sy=1878&ey=1900&yf=5
+0 @SNMG6@ SOUR
+1 TITL Filae • Carte des naissances Mank à Naßweiler, commune de Großrosseln, recherche avec les prénoms des deux parents
+1 NOTE https://www.filae.com/search?ln=Mank&ffn=Jacques&mfn=Barbe&sy=1878&ey=1900&yf=5&tab=2&longmin=6.33568&latmin=48.97391&longmax=7.19398&latmax=49.23464&mz=11
+0 @SNMG7@ SOUR
+1 TITL Filae • Naissance de Nicolas Jacques Manck en 1893, Nicolas et Catherine Bour
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Nicolas+Jacques&ffn=Nicolas&mfn=Catherine&mln=Bour&sy=1893&ey=1893&yf=5
+0 @SNMG8@ SOUR
+1 TITL Filae • Carte du relevé de 1893 pour Nicolas Manck et Catherine, Guenviller
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Nicolas&pfn=Catherine&sy=1893&ey=1893&yf=5&tab=2&longmin=5.90927&latmin=48.89181&longmax=7.62589&latmax=49.38058&mz=10
+0 @SNMG9@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Nicolas Manck né à Merlebach le 22 juin 1855 et marié le 6 décembre 1892 à Guenviller
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=manck&oc=6&p=nicolas
+0 @SNMG10@ SOUR
+1 TITL Filae • Trois naissances sous les noms de Nicolas Manck et Catherine Bour entre 1893 et 1920
+1 NOTE https://www.filae.com/search?ln=Manck&ffn=Nicolas&mfn=Catherine&mln=Bour&sy=1893&ey=1920&yf=5
+0 @SNMG11@ SOUR
+1 TITL Filae • Vérification du nom Bour au mariage Mank et Lehmann en 1918, sans résultat
+1 NOTE https://www.filae.com/search?ln=Mank&mln=Bour&pln=Lehmann&sy=1918&ey=1918&yf=5
+0 @SNMG12@ SOUR
+1 TITL Filae • Nicolas Jacques Manck en 1921, mère Bour
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Nicolas+Jacques&mln=Bour&sy=1921&ey=1921&yf=5
+0 @SNMG13@ SOUR
+1 TITL AD Moselle • Freyming, Nicolas Jacques Mank, 4 juin 1921, n° 28, 9 NUM /8E243, vue 192 à droite
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/192
+0 @SNMG14@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Élisabeth Manck, ses onze frères et sœurs et la famille de Charles, d’après Gérard et Solange Wack
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=manck&oc=3&p=elisabeth
+0 @SNMG15@ SOUR
+1 TITL Filae • Les enfants de Nicolas Manck et Catherine Bour de 1810 à 1860
+1 NOTE https://www.filae.com/search?ln=Manck&mln=Bour&mfn=Catherine&ffn=Nicolas&sy=1810&ey=1860&yf=5
+0 @SNMG16@ SOUR
+1 TITL Filae • Mariage de Charles Joseph Manck et Catherine Bobitsch en 1854 avec les deux parents du marié
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Charles&ffn=Nicolas&mln=Bour&mfn=Catherine&pln=Bobitsch&pfn=Catherine&sy=1854&ey=1854&yf=5
+0 @SNMG17@ SOUR
+1 TITL Filae • Décès de Charles Manck en 1889 avec les noms de ses deux parents et de Catherine Bobitsch
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Charles&ffn=Nicolas&mln=Bour&mfn=Catherine&pln=Bobitsch&pfn=Catherine&sy=1889&ey=1889&yf=5
+0 @SNMG18@ SOUR
+1 TITL Filae • Les enfants de Charles et de Catherine Bobitsch, 1850 à 1880
+1 NOTE https://www.filae.com/search?ln=Manck&ffn=Charles&mln=Bobitsch&mfn=Catherine&sy=1850&ey=1880&yf=5
+0 @SNMG19@ SOUR
+1 TITL Filae • Nicolas Manck, fils de Charles et Catherine Bobitsch, 1855
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Nicolas&ffn=Charles&mln=Bobitsch&mfn=Catherine&sy=1855&ey=1855&yf=5
+0 @SNMG20@ SOUR
+1 TITL Filae • Arbre d’Alain Bour, Nicolas Manck, mère Bobitsch, père Charles et épouse Catherine Bour en 1892
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Nicolas&ffn=Charles&mln=Bobitsch&mfn=Catherine&pln=Bour&pfn=Catherine&sy=1892&ey=1892&yf=5
+0 @SNMG21@ SOUR
+1 TITL Filae • Catherine Bour, née en 1865, épouse de Nicolas Manck au mariage de 1892
+1 NOTE https://www.filae.com/search?ln=Bour&fn=Catherine&pln=Manck&pfn=Nicolas&sy=1892&ey=1892&yf=5
+0 @SNMG22@ SOUR
+1 TITL Filae • Les enfants de Charles et de Catherine Bobitsch de 1864 à 1876
+1 NOTE https://www.filae.com/search?ln=Manck&ffn=Charles&mln=Bobitsch&mfn=Catherine&sy=1864&ey=1876&yf=5
+0 @SNMG23@ SOUR
+1 TITL Filae • Anne Marie Manck en 1818, parents Nicolas et Catherine Bour
+1 NOTE https://www.filae.com/search?ln=Manck&ffn=Nicolas&mln=Bour&mfn=Catherine&sy=1817&ey=1818&yf=5
+0 @SNMG24@ SOUR
+1 TITL Filae • Arbre d’Alain Bour, un autre Nicolas Manck, fils de Nicolas et Catherine Bour en 1897
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Nicolas&ffn=Nicolas&mln=Bour&mfn=Catherine&sy=1897&ey=1897&yf=5
+0 @SNMG25@ SOUR
+1 TITL Filae • Naissance de Marie Joséphine Manck en 1899, parents Nicolas et Catherine Bour
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Marie&ffn=Nicolas&mln=Bour&mfn=Catherine&sy=1899&ey=1899&yf=5
+0 @SNMG26@ SOUR
+1 TITL Filae • Berthe Lehmann au mariage de 1918, mère Wussler, mari Nicolas Mank
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Berthe&fln=Lehmann&mln=Wussler&pln=Mank&pfn=Nicolas&sy=1918&ey=1918&yf=5
+0 @SNMG27@ SOUR
+1 TITL Filae • Mariage de 1918, Nicolas Jacques Mank et Berthe Lehmann, prénoms des deux parents et filtre Guenviller
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Nicolas+Jacques&ffn=Nicolas&mfn=Catherine&pln=Lehmann&pfn=Berthe&sy=1918&ey=1918&yf=5&lon=6.7988&lat=49.10649&gid=3014397&fc=PPL&di=2991627&ri=11071622&pn=Guenviller%2C+Moselle%2C+Grand+Est%2C+Fra
+2 CONC nce&pf=1
+0 @SNMG28@ SOUR
+1 TITL Filae • Mariage de 1921, Nicolas Jacques Manck, nom de la mère et filtre Guenviller
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Nicolas+Jacques&ffn=Nicolas&mfn=Catherine&mln=Bour&sy=1921&ey=1921&yf=5&lon=6.7988&lat=49.10649&gid=3014397&fc=PPL&di=2991627&ri=11071622&pn=Guenviller%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SSEL1@ SOUR
+1 TITL Filae • Tous les Leydinger en 1928, filtre limité à la commune de Freyming-Merlebach
+1 NOTE https://www.filae.com/search?ln=Leydinger&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1928&ey=1928&yf=5
+0 @SSEL2@ SOUR
+1 TITL Filae • Jean Leydinger comme père, avec Marguerite Mohr, commune de Freyming-Merlebach, 1928
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Jean&pln=Mohr&pfn=Marguerite&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1928&ey=1928&yf=5
+0 @SSEL3@ SOUR
+1 TITL Filae • Marguerite Mohr comme mère, avec Jean Leydinger, commune de Freyming-Merlebach, 1928
+1 NOTE https://www.filae.com/search?ln=Mohr&fn=Marguerite&pln=Leydinger&pfn=Jean&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1928&ey=1928&yf=5
+0 @SSEL4@ SOUR
+1 TITL Filae • Rose Walter et Émile Pierre Leydinger, commune de Freyming-Merlebach, 1928
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Rose&pfn=Emile+Pierre&pln=Leydinger&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1928&ey=1928&yf=5
+0 @SSEL5@ SOUR
+1 TITL Filae • Recherche croisée d’Émile Pierre Leydinger en 1928, avec Rose et ses deux parents présumés
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Emile+Pierre&ffn=Jean&fln=Leydinger&mfn=Marguerite&mln=Mohr&pln=Walter&pfn=Rose&sy=1928&ey=1928&yf=5
+0 @SSEL6@ SOUR
+1 TITL Filae • Même recherche sous Leidinger, 1928
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Emile+Pierre&ffn=Jean&fln=Leidinger&mfn=Marguerite&mln=Mohr&pln=Walter&pfn=Rose&sy=1928&ey=1928&yf=5
+0 @SSEL7@ SOUR
+1 TITL Filae • Recherche au seul nom d’Émile Pierre Leydinger en 1928
+1 NOTE https://www.filae.com/search?ln=Leydinger&fn=Emile+Pierre&sy=1928&ey=1928&yf=5
+0 @SSEL9@ SOUR
+1 TITL Luxroots • Ortsverzeichnis, Güchenbach, état civil de Sellerbach de 1799 à juin 1936, p. 308
+1 NOTE https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=308
+0 @SSEL11@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Annuaire de 1907, AB 17
+1 NOTE https://scopearchiv.saarbruecken.de/detail.aspx?ID=139709
+0 @SSEL12@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Annuaire de 1907, rubrique de Püttlingen, p. 310
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340363.pdf#page=331
+0 @SSEL13@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Suite de la rubrique de Püttlingen, p. 311
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340363.pdf#page=332
+0 @SNMG29@ SOUR
+1 TITL Filae • Charles Joseph Manck et Catherine Bobitsch avec les parents du marié, filtre Freyming-Merlebach, 1854
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Charles&ffn=Nicolas&mln=Bour&mfn=Catherine&pln=Bobitsch&pfn=Catherine&sy=1854&ey=1854&yf=5&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Gran
+2 CONC d+Est%2C+France&pf=1
+0 @SNMG30@ SOUR
+1 TITL Filae • Catherine Bobitsch au mariage de 1854 avec Charles Manck
+1 NOTE https://www.filae.com/search?ln=Bobitsch&fn=Catherine&pln=Manck&pfn=Charles&sy=1854&ey=1854&yf=5
+0 @SNMG31@ SOUR
+1 TITL Filae • Catherine Bobitsch, épouse Manck, décès de 1893
+1 NOTE https://www.filae.com/search?ln=Bobitsch&fn=Catherine&pln=Manck&pfn=Charles&sy=1893&ey=1893&yf=5
+0 @SNMG32@ SOUR
+1 TITL Filae • Nicolas Manck et Catherine Bour en 1892, filtre Guenviller, arbre d’Alain Bour
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Nicolas&pln=Bour&sy=1892&ey=1892&yf=5&lon=6.7988&lat=49.10649&gid=3014397&fc=PPL&di=2991627&ri=11071622&pn=Guenviller%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SNMG33@ SOUR
+1 TITL Filae • Marie Manck, fille de Charles et de Catherine Bobitsch, naissance de 1876
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Marie&ffn=Charles&mln=Bobitsch&mfn=Catherine&sy=1876&ey=1876&yf=5
+0 @SNMG34@ SOUR
+1 TITL Filae • Simon Manck, fils de Charles et de Catherine Bobitsch, décès de 1859
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Simon&ffn=Charles&mln=Bobitsch&mfn=Catherine&sy=1859&ey=1859&yf=5
+0 @SPXR1@ SOUR
+1 TITL Volksfreund • 8 avril 1925, n° 83, p. 7, rubrique Berghaupten, les trois mineurs partis en 1912
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3660300
+0 @SPXR2@ SOUR
+1 TITL Badische Landesbibliothek • Adolphe Lehmann, son fils de 23 ans et le mineur Schnurr, colonne de droite
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/3660300/2280,1390,1060,766/full/0/default.jpg
+0 @SPXR3@ SOUR
+1 TITL AD Moselle • Merlebach, Adolphe et Charles Lehmann, décès du 26 mars 1925, n° 53 et 45, 9 NUM /8E462, vue 334 à gauche
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/334
+0 @SPXR4@ SOUR
+1 TITL AD Moselle • Freyming, Charles Lehmann, décès du 26 mars 1925, n° 107, 9 NUM /8E243, vue 326 en bas à gauche
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/326
+0 @SPXR5@ SOUR
+1 TITL Limédia • Metzer freies Journal, 28 mars 1925, p. 2, Karl Lehmann à Freyming, Joseph Schnur et Adolphe Lehmann à Merlebach
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dqhqgrd3qghf4msn/p2.item.r=Lehmann
+0 @SPXR6@ SOUR
+1 TITL Limédia • Le Lorrain, 28 mars 1925, p. 2, rubrique « Les morts », Charles Lehmann, Badois de 23 ans, marié, un enfant
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d99c80dwm5qrj3kc/p2.item.r=Lehmann
+0 @SPXR7@ SOUR
+1 TITL Limédia • Metzer freies Journal, 5 avril 1925, p. 3, tableau commémoratif et appel aux dons, colonne de droite
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d9hnk5cl4tmhzdhl/p3.item.r=Lehmann
+0 @SPXR8@ SOUR
+1 TITL Agence nationale pour la garantie des droits des mineurs • Le centenaire de la catastrophe du puits Reumaux du 26 mars 1925
+1 NOTE https://www.angdm.gouv.fr/puits-reumaux-en-moselle-l-ancien-carreau-houiller-commemore-les-100-ans-de-l-accident-minier-0
+0 @SPXR9@ SOUR
+1 TITL Badischer Beobachter • 31 mars 1925, n° 90, une, quatrième colonne, dépêche de Sarrebruck du 30 mars
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2460461
+0 @SPXR10@ SOUR
+1 TITL Badische Landesbibliothek • La dépêche signale la mort du père, du fils et du gendre de la famille Lehmann
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/2460461/2995,4880,830,730/full/0/default.jpg
+0 @SPXR11@ SOUR
+1 TITL Filae • Baptêmes et mentions Lehmann sous le nom de la mère Wussler, de 1890 à 1925
+1 NOTE https://www.filae.com/search?ln=Lehmann&mln=Wussler&sy=1890&ey=1925&yf=5
+0 @SPXR12@ SOUR
+1 TITL Filae • Francisca Lehmann en 1899, baptême sous les prénoms Adolf et Francisca, nom de la mère Wussler
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Francisca&mln=Wussler&mfn=Francisca&ffn=Adolf&sy=1899&ey=1899&yf=5
+0 @SPXR13@ SOUR
+1 TITL Filae • Recherche du même baptême sous la forme Franziska pour la mère, 1899
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Francisca&mln=Wussler&mfn=Franziska&ffn=Adolf&sy=1899&ey=1899&yf=5
+0 @SPXR14@ SOUR
+1 TITL Filae • Contrôle du baptême de Hermann en 1896 avec Adolf comme père, sans résultat
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Hermann&mln=Wussler&ffn=Adolf&sy=1896&ey=1896&yf=5
+0 @SPXR15@ SOUR
+1 TITL Filae • Les quatre enfants Lehmann avec Adolphe comme père, filtre Freyming-Merlebach, 1890–1925
+1 NOTE https://www.filae.com/search?ln=Lehmann&ffn=Adolphe&sy=1890&ey=1925&yf=5&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPXR16@ SOUR
+1 TITL Filae • Recherche d’enfants Lehmann sous les noms de Charles et d’Élisabeth Zart, sans résultat
+1 NOTE https://www.filae.com/search?ln=Lehmann&ffn=Charles&mln=Zart&mfn=Elisabeth
+0 @SPXR17@ SOUR
+1 TITL Filae • Mariage d’Élisabeth Catherine Zart, née en Allemagne en 1903, avec Charles Lehmann
+1 NOTE https://www.filae.com/search?ln=Zart&fn=Elisabeth&pln=Lehmann&pfn=Charles&sy=1924&ey=1968&yf=5
+0 @SNMG35@ SOUR
+1 TITL Filae • Pierre Mank, 1887, prénoms de Jacques et de Barbe
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Pierre&ffn=Jacques&mfn=Barbe&sy=1887&ey=1887&yf=5
+0 @SNMG36@ SOUR
+1 TITL Filae • Jean, Pierre, Alfred et Guillaume Mank, recherche de 1886 à 1902
+1 NOTE https://www.filae.com/search?ln=Mank&ffn=Jacques&mfn=Barbe&sy=1886&ey=1902&yf=5
+0 @SNMG37@ SOUR
+1 TITL Filae • Georges et Frédéric Mank, recherche de 1876 à 1883
+1 NOTE https://www.filae.com/search?ln=Mank&ffn=Jacques&mfn=Barbe&sy=1876&ey=1883&yf=5
+0 @SNMG38@ SOUR
+1 TITL Filae • Jacques Mank avec Barbe, plusieurs estimations de naissance vers 1849
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Jacques&pfn=Barbe&sy=1874&ey=1900&yf=5
+0 @SNMG39@ SOUR
+1 TITL Filae • Guillaume Mank, né en 1891 et décès d’Alfred et de Guillaume, relevés de 1890 à 1903
+1 NOTE https://www.filae.com/search?ln=Mank&ffn=Jacques&mfn=Barbe&sy=1890&ey=1903&yf=5
+0 @SNMG40@ SOUR
+1 TITL Filae • Nicolas Jacques Manck, fils de Nicolas et Catherine Bour, naissance de 1893, filtre Guenviller
+1 NOTE https://www.filae.com/search?ln=Manck&fn=Nicolas+Jacques&ffn=Nicolas&mfn=Catherine&mln=Bour&sy=1893&ey=1893&yf=5&lon=6.7988&lat=49.10649&gid=3014397&fc=PPL&di=2991627&ri=11071622&pn=Guenviller%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SNMG41@ SOUR
+1 TITL Filae • Nicolas Jacques Manck en 1921, prénom Marie pour une conjointe
+1 NOTE https://www.filae.com/search?lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1&ln=Manck&fn=Nicolas+Jacques&pfn=Marie&sy=1921&ey=1921&yf=5
+0 @SNMG42@ SOUR
+1 TITL Filae • Nicolas Mank au mariage de Berthe Lehmann en 1930, relevé avec deux conjoints
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Berthe&pfn=Nicolas&pln=Mank&sy=1930&ey=1930&yf=5
 0 TRLR
