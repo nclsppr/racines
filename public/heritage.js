@@ -145,6 +145,7 @@ function heritagePage(){
   <div aria-hidden="true"><span>1</span>${Array.from({length:13},(_,i)=>`<span>${i+1}</span>`).join('')}</div>
   <figcaption>Une médaille d’argent et treize de bronze, dans l’ordre du journal. ${heritagePassage('medaillerose','Retrouver Rose à Freyming')}</figcaption>
  </figure>
+ <p class="h-digital">Six ans après la fête, le journal imprime quatre fois le nom de Merlebach dans une liste de Lorrains en Norvège. Au bas de la ${heritageLink('LYG1','colonne du Messin')}, un nom qui pourrait être celui d’un frère de Rose. ${heritagePassage('alfred','Qui est cet Alfred Walter qui attend sa libération à Lyngdal ?')}</p>
  ${heritageProof('Les concours, les dix-huit naissances et la fête de Rose','BMP1 BMP3 BR4 BR5 LMP1 LMP2 LY3 L9 JO3 LMP8 LMP20 LMP21 LMP9 LMP10')}
  </section>
 
@@ -191,6 +192,7 @@ function heritagePage(){
  <p>De 1700 à 1799, on compte ${old[1]} mardis et seulement ${old[5]} samedis sur ${total(old)} mariages datés, toutes branches comprises. Au siècle suivant, on compte encore ${middle[1]} mardis sur ${total(middle)} dates. Et les vendredis&nbsp;?</p>
  <p>On en compte ${all[4]} parmi les ${unions.length} couples des trois siècles. Deux appartiennent à une mère et à sa fille. À Merlebach, le vendredi 18 octobre 1872, Marie Dor épouse Pierre Muller. Leur fille Marguerite se marie avec Auguste Pieper à Sarreguemines le vendredi 8 février 1901, d’après le tableau de famille. Ce sont les parents de Willy.</p>
  <p>Il y a même deux noces le mardi 12 février 1737. À Volmunster, le registre donne Nicolas Persem et Odile Klein. À Béning, des arbres de famille proposent cette même date pour Nicolas Muller et Anne Élisabeth Mohr. Si la seconde date se confirme, les deux Nicolas auront un autre point commun. Chacun a une fille prénommée Anne Élisabeth.</p>
+ <p class="h-digital">Dans une branche possible de Rose, à Berghaupten, deux frères se marient le même lundi à dix heures. Cinq ans plus tard, leur sœur et un autre frère font de même, à onze heures. En lisant les ${heritagePassage('cinqwalter','cinq actes de mariage de la fratrie')}, on découvre ce que les dix mariés avaient en commun. Tous avaient déjà perdu leur mère.</p>
  <p>En épousant Guillaume Breyer, Marie Kupper, la mère présumée d’Yvette, avait perdu la nationalité française. Le 5 janvier 1927, elle la retrouve le jour même où Guillaume l’obtient. En marge des ${heritagePassage('decrets','deux décrets')}, cherchez le même numéro, 15270 X 26.</p>
  ${heritageProof('Les jours de noce, les deux Nicolas et les décrets de 1927','JBV3 JBV4 JBV1 JBV2 BR4 BR5 MD2 MD3 D BR3 B LY1 LY2 VH6 BG9 BG10 BG11 BG12')}
  </section>

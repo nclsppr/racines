@@ -30537,9 +30537,12 @@
 2 PLAC Freyming-Merlebach
 2 SOUR @SWA1@
 2 SOUR @SEG8@
+1 SOUR @SLYG1@
+1 SOUR @SLYG2@
 1 FAMC @F13@
 2 STAT challenged
-1 NOTE Décès n° 361 de 2008. Comparer les noms des parents avec ceux du mariage de Rose.
+1 NOTE Frère possible de Rose. Comparer les parents au décès n° 361 de 2008 et au mariage de Rose. Un Alfred Walter de Merlebach figure dans la liste de Lyngdal publiée en 1945. Le journal ne donne pas son âge. L’identité reste à vér
+2 CONC ifier sur la liste nominative norvégienne.
 1 SOUR @SWUS6@
 1 SOUR @SWUS9@
 1 SOUR @SFI17@
@@ -68387,10 +68390,20 @@
 2 SURN LANGENSTEIN
 1 SEX F
 1 DEAT
-2 DATE BEF 17 OCT 1816
-2 SOUR @SRHG82@
+2 DATE 7 APR 1814
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SNOB1@
+2 SOUR @SRHG164@
+1 BURI
+2 DATE 10 APR 1814
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SNOB1@
 1 FAMS @F969387@
-1 NOTE Déjà décédée au remariage d’Anton Schirmeier. Son nom est repris cinq ans plus tard au mariage de sa fille Franziska.
+1 NOTE Décédée à 46 ans, le jeudi 7 avril à 23 heures. Inhumée le dimanche de Pâques, à neuf heures. Le registre nomme son mari Anton Schirmeijer. Le remariage d’Anton et les noces de leur fille Franziska confirment son nom de naissan
+2 CONC ce.
+1 SOUR @SNOB1@
+1 SOUR @SRHG164@
+1 SOUR @SNOB2@
 1 SOUR @SRHG82@
 1 SOUR @SBGE1@
 1 SOUR @SRHG78@
@@ -82778,6 +82791,7 @@
 1 HUSB @I969583@
 1 WIFE @I969584@
 1 CHIL @I969582@
+1 SOUR @SNOB1@
 1 SOUR @SRHG82@
 1 SOUR @SBGE1@
 0 @F969388@ FAM
@@ -111613,7 +111627,7 @@
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, Magdalena Linhart, épouse de Franz Brüderle, 21 janvier 1814, n° 12 en haut à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-14
 0 @SRHG164@ SOUR
-1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1814, Magdalena Linhart, et Maria Anna Zapf au n° 27
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table de 1814, Magdalena Linhart n° 12, Maria Anna Zapf n° 27 et Katharina Langenstein n° 44
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-20
 0 @SRHG166@ SOUR
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table des décès de 1852 à Berghaupten, Josef Walter
@@ -112411,4 +112425,22 @@
 0 @SFK145@ SOUR
 1 TITL Matricula • Mariaposching, noces à Neuhausen le 24 juillet 1667, lecture à vérifier pour la fille de Georg Sagstetter · Mariaposching008, vue 134, p. 262, à gauche
 1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=134
+0 @SNOB1@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, p. 8, n° 44, Katharina Langenstein, épouse d’Anton Schirmeijer, 7 et 10 avril 1814, deuxième acte à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-17
+0 @SNOB2@ SOUR
+1 TITL dasInternet • Calendrier grégorien de 1814, dimanche de Pâques le 10 avril, date également vérifiée par le calcul
+1 NOTE https://www.dasinternet.net/pfingsten_1700-1899.php
+0 @SLYG1@ SOUR
+1 TITL Le Messin • 19 septembre 1945, p. 2, col. 3, « Lorrains en instance de libération », camp français de Lyngdal, Walter Alfred, Merlebach
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d4x4v3gsfzmm08w4/p2
+0 @SLYG2@ SOUR
+1 TITL Nasjonalarkivet • Inventaire RA/RAFA-2197/D/Dl/L0122/0001, pp. 121–122, zone de Stavanger, listes de l’armée de terre du 24 juin 1945, dont Lyngdal
+1 NOTE https://www.nasjonalarkivet.no/content/uploads/2025/11/Arkivkatalog_RA_RAFA-2197.pdf#page=121
+0 @SLYG3@ SOUR
+1 TITL Nasjonalarkivet • Inventaire RA/RAFA-2197/D/Dlb/L0142/0001, p. 136, organisation des cinq camps du secteur de Lyngdal au 18 mai 1945
+1 NOTE https://www.nasjonalarkivet.no/content/uploads/2025/11/Arkivkatalog_RA_RAFA-2197.pdf#page=136
+0 @SLYG4@ SOUR
+1 TITL Le Républicain lorrain • 19 septembre 1945, p. 2, sélection messine du communiqué de libération, à comparer avec Le Messin
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d8n2q804n6p2cmxl/p2
 0 TRLR

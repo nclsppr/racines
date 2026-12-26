@@ -238,6 +238,32 @@ assert(disputed.has(969323)&&kinship.get(969567).get(969323).possible);
 assert.deepEqual(parentsOf(969340),[969575,969576]);
 assert.deepEqual(parentsOf(969577),[969498,969499]);
 assert.deepEqual(parentsOf(969582),[969583,969584]);
+assert.equal(relatives[969584].died,'7 avril 1814');
+{
+ const ids=[...walterWeddings().matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1]));
+ assert.equal(ids.shift(),969312);
+ const mothers=new Set([969312]),spouses=new Set();
+ assert.equal(ids.length,15);
+ while(ids.length){
+  const [child,partner,mother]=ids.splice(0,3);
+  assert.equal(parentsOf(child)[1],969312);
+  assert.equal(parentsOf(partner)[1],mother);
+  assert.equal(kinship.get(child).get(partner).role,'Union');
+  mothers.add(mother);
+  spouses.add(child).add(partner);
+ }
+ assert.equal(spouses.size,10);
+ assert.deepEqual([...mothers],[969312,969584,969315,969607,969627]);
+ for(const id of mothers)assert(relatives[id].died);
+}
+{
+ assert.deepEqual(kinSections.alfred,[940009]);
+ const marks=[...lyngdalList().split('lyngdal-key')[0].matchAll(/<i class="([^"]*)">(W?)</g)];
+ assert.equal(marks.length,100);
+ assert.deepEqual(marks.flatMap((m,i)=>m[1]==='merlebach'?[i+1]:[]),[46,84,93,97]);
+ assert.deepEqual(marks.flatMap((m,i)=>m[1]==='freyming'?[i+1]:[]),[28,58,62]);
+ assert.equal(marks[92][2],'W');
+}
 assert.deepEqual(parentsOf(969654),[969311,969312]);
 assert(disputed.has(969654));
 assert.deepEqual(parentsOf(969648),[969333]);

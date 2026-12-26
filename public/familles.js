@@ -687,7 +687,7 @@ const kinSections={
  julie:[930013,930014,930015,930016,930020,930021],vachs:[930017,930018,930019],
  kieffer:[940011,940012],possert:[940015],simon:[940013],cordonnier:[940014],
  teterchen:[940018],gaspard:[940016,968415,968416],heimsbrunn:[940017],mohr:[940010,960001,960002,960003,960004,960005],
- fratrierose:[940006,940007,940008,940009]
+ alfred:[940009],fratrierose:[940006,940007,940008,940009]
 };
 function expandKin(key,i){
  const found=Object.entries(kinSections).find(([name])=>passagesDirects[name][0]===key&&passagesDirects[name][1]===i);

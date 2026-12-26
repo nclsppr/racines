@@ -667,7 +667,7 @@ people.extend([
     (969581,969358,False,'Lorenz','SPÄTH','M',None,None,'','RHG67 RHG14 WHK7 WHK13 RHG45','Fils de Philipp Späth et Magdalena Wüßler. Le prêtre mentionne une dispense de parenté lors de son mariage avec Theres Brüderle.'),
     (969582,969387,False,'Franziska','SCHIRMEIER','F',None,None,'','BGE1 BGE6 RHG77 RHG78 RHG79 RHG82 HAG1','Âgée de 22 ans à son mariage. Le relevé écrit Schyrmeyer. Elle est la marraine de Joseph Walter, fils d’Anton et de Barbara Brüderle, en septembre 1822.'),
     (969583,None,False,'Anton','SCHIRMEIER','M',None,None,'Maître tailleur','RHG82 WAP58 RHG83 BGE1 RHG78','Le 17 octobre 1816, le maître tailleur de Berghaupten épouse Justina Hilberer. Sa première épouse, Katharina Langenstein, est nommée dans cet acte et au mariage de leur fille.'),
-    (969584,None,False,'Katharina','LANGENSTEIN','F',None,('BEF 17 OCT 1816',''),'','RHG82 BGE1 RHG78','Déjà décédée au remariage d’Anton Schirmeier. Son nom est repris cinq ans plus tard au mariage de sa fille Franziska.'),
+    (969584,None,False,'Katharina','LANGENSTEIN','F',None,('7 APR 1814',B),'','NOB1 RHG164 NOB2 RHG82 BGE1 RHG78','Décédée à 46 ans, le jeudi 7 avril à 23 heures. Inhumée le dimanche de Pâques, à neuf heures. Le registre nomme son mari Anton Schirmeijer. Le remariage d’Anton et les noces de leur fille Franziska confirment son nom de naissance.'),
     (969585,None,False,'Justina','HILBERER','F',None,None,'','RHG82 WAP58 RHG83','Âgée de 29 ans à son mariage avec Anton, veuf de Katharina Langenstein. En mai 1821, elle donne naissance à Georg.'),
     (969586,969388,False,'Georg','SCHIRMEIER','M',('MAY 1821',B),None,'','RHG83 RHG82 BGE1','Demi-frère de Franziska. Il naît à Berghaupten trois mois après son mariage avec Georg Walter.'),
     (969587,None,False,'Michael','BIEDERMANN','M',None,('BEF 8 JUL 1860',''),'','RHG69 RHG70 BLB11 RHG236 RHG237','L’acte de décès de son fils Martin le dit déjà décédé. Il est le grand-père paternel de Karolina Biedermann.'),
@@ -686,7 +686,7 @@ unions.extend([
     (969384,969577,969576,'17 OCT 1814',G,'RHG45 RHG46 RHG11'),
     (969385,969579,969578,'10 FEB 1812',G,'RHG65 RHG66 RHG13'),
     (969386,969581,969580,'28 JUL 1817',G,'RHG67 RHG14 RHG15'),
-    (969387,969583,969584,None,None,'RHG82 BGE1'),
+    (969387,969583,969584,None,None,'NOB1 RHG82 BGE1'),
     (969388,969583,969585,'17 OCT 1816',B,'RHG82 WAP58'),
     (969389,969313,969582,'5 FEB 1821',B,'BGE1 BGE6 RHG78 RHG79'),
     (969390,969587,969588,None,None,'RHG69 RHG70'),
@@ -695,7 +695,7 @@ unions.extend([
 birth_refs.update({969586:['RHG83'],969589:['RHG84'],969593:['WAP65']})
 death_refs.update({
     969546:['RHG69'],969547:['RHG71'],969565:['RHG69'],969569:['RHG37'],969570:['RHG36'],
-    969575:['RHG43'],969576:['RHG68'],969577:['RHG68'],969584:['RHG82'],969587:['RHG69'],969588:['RHG69'],
+    969575:['RHG43'],969576:['RHG68'],969577:['RHG68'],969584:['NOB1','RHG164'],969587:['RHG69'],969588:['RHG69'],
 })
 events.update({
     969329:[('BAPM','4 SEP 1822',B,['HAG1']),*events[969329]],
@@ -793,6 +793,7 @@ unions.extend([
 death_refs.update({969605:['RHG186'],969620:['AWZ31'],969626:['RHG178'],969627:['RHG192'],969628:['RHG188']})
 events.update({
     969605:[('BURI','2 FEB 1826',G,['RHG186'])],
+    969584:[('BURI','10 APR 1814',B,['NOB1'])],
     969627:[('BURI','29 APR 1823',B,['RHG192'])],
     969628:[('BURI','24 APR 1826',B,['RHG188'])],
 })

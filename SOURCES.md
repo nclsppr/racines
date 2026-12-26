@@ -5988,7 +5988,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RHG161 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, mariage de Joseph Brüderle et Franziska Walter le 24 novembre 1825, n° 9 p. 19, au-dessus de la table](https://www.landesarchiv-bw.de/plink/?f=5-482247-35) | 0 |
 | RHG162 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, mariage de Johannes Biedermann et Maria Anna Walter le 18 septembre 1826, n° 3 p. 17 en bas à droite](https://www.landesarchiv-bw.de/plink/?f=5-482247-36) | 0 |
 | RHG163 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, Magdalena Linhart, épouse de Franz Brüderle, 21 janvier 1814, n° 12 en haut à droite](https://www.landesarchiv-bw.de/plink/?f=5-482248-14) | 0 |
-| RHG164 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1814, Magdalena Linhart, et Maria Anna Zapf au n° 27](https://www.landesarchiv-bw.de/plink/?f=5-482248-20) | 0 |
+| RHG164 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table de 1814, Magdalena Linhart n° 12, Maria Anna Zapf n° 27 et Katharina Langenstein n° 44](https://www.landesarchiv-bw.de/plink/?f=5-482248-20) | 0 |
 | RHG166 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table des décès de 1852 à Berghaupten, Josef Walter](https://www.landesarchiv-bw.de/plink/?f=5-482249-317) | 0 |
 | RHG167 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, décès de Gertrud Brüderle, veuve de Josef Walter, 9 mars 1853, n° 10 p. 407 en haut à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482249-338) | 0 |
 | RHG168 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table des décès de 1853, Gertrud Brüderle](https://www.landesarchiv-bw.de/plink/?f=5-482249-345) | 0 |
@@ -6254,6 +6254,12 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MIN6 | [Université de la Sarre • Gerhild Krebs, Grube Luisenthal, dans Lieux de la mémoire transfrontalière, 3ᵉ édition, 2009, la catastrophe du 7 février 1962](https://www.memotransfront.uni-saarland.de/pdf/grube_luisenthal.pdf) | 0 |
 | FK144 | [Matricula • Mariaposching, remariage de Christoph Sagstetter, veuf à Hundldorf, et de Maria, février 1669 · Mariaposching008, vue 138, p. 270, à gauche](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=138) | 1 |
 | FK145 | [Matricula • Mariaposching, noces à Neuhausen le 24 juillet 1667, lecture à vérifier pour la fille de Georg Sagstetter · Mariaposching008, vue 134, p. 262, à gauche](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=134) | 1 |
+| NOB1 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, p. 8, n° 44, Katharina Langenstein, épouse d’Anton Schirmeijer, 7 et 10 avril 1814, deuxième acte à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482248-17) | 0 |
+| NOB2 | [dasInternet • Calendrier grégorien de 1814, dimanche de Pâques le 10 avril, date également vérifiée par le calcul](https://www.dasinternet.net/pfingsten_1700-1899.php) | 0 |
+| LYG1 | [Le Messin • 19 septembre 1945, p. 2, col. 3, « Lorrains en instance de libération », camp français de Lyngdal, Walter Alfred, Merlebach](https://kiosque.limedia.fr/ark:/79345/d4x4v3gsfzmm08w4/p2) | 0 |
+| LYG2 | [Nasjonalarkivet • Inventaire RA/RAFA-2197/D/Dl/L0122/0001, pp. 121–122, zone de Stavanger, listes de l’armée de terre du 24 juin 1945, dont Lyngdal](https://www.nasjonalarkivet.no/content/uploads/2025/11/Arkivkatalog_RA_RAFA-2197.pdf#page=121) | 0 |
+| LYG3 | [Nasjonalarkivet • Inventaire RA/RAFA-2197/D/Dlb/L0142/0001, p. 136, organisation des cinq camps du secteur de Lyngdal au 18 mai 1945](https://www.nasjonalarkivet.no/content/uploads/2025/11/Arkivkatalog_RA_RAFA-2197.pdf#page=136) | 0 |
+| LYG4 | [Le Républicain lorrain • 19 septembre 1945, p. 2, sélection messine du communiqué de libération, à comparer avec Le Messin](https://kiosque.limedia.fr/ark:/79345/d8n2q804n6p2cmxl/p2) | 0 |
 
 ## Pistes annexes
 

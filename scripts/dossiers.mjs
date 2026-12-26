@@ -73,6 +73,7 @@ for(const [alias,keys] of Object.entries({
   pauloucharles:['DNE4','DNE5','CIN1977','CIN1982','CIN2022','DNE6'],
   apprentiferblantier:['PPM1','PPM18','PPM19'],assesseur:['PPM25','PPM27'],
   cinemakraemer:['PPM20','PPM23'],toitsmerlebach:['PPM29'],
+  alfred:['LYG1','LYG2','LYG3','LYG4','WA1'],tailleurschirmeier:['NOB1','NOB2'],
   medaillerose:['LMP20','LMP21','LMP10'],treizeminutes:['BMP21'],
   deuxparoisses:['DIOW4','DIOW5'],hamborn:['DU4','DU6'],
   louismercerie:['PLU8'],franklin:['SMR1','SMR2','SMR3','SMR4']

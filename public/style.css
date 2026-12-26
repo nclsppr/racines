@@ -451,6 +451,13 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .walter-1905 svg,.walter-news svg{width:15px;height:15px;vertical-align:middle}
 .walter-news>a::before,.walter-news>a::after{display:none}
 .walter-news>a{display:inline-block;margin-top:8px}
+.lyngdal-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;width:min(100%,252px);margin:18px auto 14px;place-items:center}
+.lyngdal i{display:grid;place-items:center;width:100%;max-width:20px;aspect-ratio:1;background:var(--line);border-radius:50%;font:600 12px/1 Barlow,sans-serif;print-color-adjust:exact}
+.lyngdal i.merlebach{background:var(--link);color:var(--raised);border-radius:3px}
+.lyngdal i.freyming{border:2px solid var(--ink);background:none}
+.lyngdal-key,.lyngdal-key span{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px}
+.lyngdal-key{gap:6px 16px;font-weight:600;margin-bottom:12px}
+.lyngdal-key i{width:14px}
 .walter-news li .seal-duty{margin-top:9px;color:var(--ink);font-weight:500}
 .seal-parts,.gardens li div{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;margin:6px 0 2px}
 .seal-parts i,.gardens li i{height:11px;background:var(--line);border-radius:1px;print-color-adjust:exact}

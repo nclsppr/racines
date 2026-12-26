@@ -413,7 +413,7 @@ other_children = [
     (940006,13,'Sophie','WALTER','F','19 APR 1913','Merlebach','WUS6 WUS7 FI17 LY66 LY42 LY43 MKP14',True,'Mariage probable avec Louis Rinner en 1932.'),
     (940007,13,'Alfred','WALTER','M','13 JUN 1914','Merlebach','WUS6 FI17 LY66 LY67',True,'Le décès du 10 septembre 1914 au même nom reste à contrôler.'),
     (940008,13,'Anne Marie','WALTER','F','17 JUL 1918','Merlebach','WUS6 WUS8 FI17 LY66 LY68 FI10 FI11 MKP12 MKP13',True,'Mariage probable avec Léon Mank en 1938.'),
-    (940009,13,'Alfred Georges','WALTER','M','26 MAY 1921','Merlebach','WUS6 WUS9 FI17 LY66 WA1',True,'Décès n° 361 de 2008. Comparer les noms des parents avec ceux du mariage de Rose.'),
+    (940009,13,'Alfred Georges','WALTER','M','26 MAY 1921','Merlebach','WUS6 WUS9 FI17 LY66 WA1',True,'Frère possible de Rose. Comparer les parents au décès n° 361 de 2008 et au mariage de Rose. Un Alfred Walter de Merlebach figure dans la liste de Lyngdal publiée en 1945. Le journal ne donne pas son âge. L’identité reste à vérifier sur la liste nominative norvégienne.'),
     (940010,12,'Johann','LEYDINGER','M','9 AUG 1904','Sainte-Marie-aux-Chênes','LY25 LY23',False,'Mariage avec Sophie Porta à Schœneck le 26 septembre 1927, porté en marge de la naissance.'),
     (940011,96,'Élisabeth','KIEFFER','F','6 DEC 1817','Falck','TE12 TE13',False,'Son père, Pierre Kieffer ou Leydinger, la reconnaît à la naissance.'),
     (940012,96,'Marguerite','LEIDINGER','F','28 APR 1830','Falck','TE18',False,'Déclaration de son père Pierre, charpentier à Falck.'),
@@ -1072,7 +1072,10 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     if i==940020:event('DEAT','5 AUG 1887',town,['KG14'])
     if i==940003:event('DEAT','24 MAY 2000','Freyming-Merlebach',['BREI2000','BR7','BR37'])
     if i==940005:event('DEAT','10 DEC 1994','Boulay-Moselle',['BREI1994','BR7','BR38'])
-    if i==940009:event('DEAT','7 DEC 2008','Freyming-Merlebach',['WA1','EG8'])
+    if i==940009:
+        event('DEAT','7 DEC 2008','Freyming-Merlebach',['WA1','EG8'])
+        # Le journal cite un homonyme possible, sans preuve de son identité.
+        cite(['LYG1','LYG2'])
     if i==940010:
         event('DEAT','24 JUL 1962','Freyming',['LY25'])
         occupation('Probablement mineur à Stiring-Wendel',['JFB1','JFB2'],'1927')
