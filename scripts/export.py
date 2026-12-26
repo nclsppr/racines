@@ -561,7 +561,7 @@ for n in sorted(ppl):
         occupation('Plombier et commerçant',['P10','ENT2','ENT7','PPM29'])
         text_line(2,'NOTE','Métier indiqué par André Thomas. Sirene enregistre une entreprise de couverture et plomberie au nom de Guillaume Pieper.')
     if n==5:
-        occupation('Entrepreneuse individuelle, couverture par éléments',['ENT1','ENT6'],'FROM 26 OCT 1988 TO 31 MAR 1993','Freyming-Merlebach')
+        occupation('Entreprise individuelle de couverture à son nom',['ENT1','ENT6'],'FROM 26 OCT 1988 TO 31 MAR 1993','Freyming-Merlebach')
         text_line(2,'NOTE','Période d’inscription de l’entreprise. Les tâches exercées personnellement ne sont pas précisées.')
         raw('1 EVEN')
         raw('2 TYPE Communion solennelle')
