@@ -198,10 +198,42 @@ function comingBlock(){
  const list=comingDates();if(!list.length)return '';
  return `<h2 class="coming">Bientôt dans la famille</h2><div class="timeline soon">${list.map(a=>eventButton({...a,dt:(a.wait?a.wait===1?'Demain':'Dans '+a.wait+' jours':'Aujourd’hui'),loc:[a.dt,a.years+' ans',a.loc].filter(Boolean).join(' · ')})).join('')}</div>`;
 }
+// What happened around the family: a date, a sentence, the page that says so.
+const wiki='https://fr.wikipedia.org/wiki/';
+const landmarks=[
+ ['septembre 2003','L’extraction du charbon s’arrête à Merlebach, au puits Vouters.',wiki+'Freyming-Merlebach'],
+ ['février 1971','Merlebach et Freyming deviennent une seule ville.',S.BR1.url],
+ ['1er janvier 1957','La Sarre rejoint l’Allemagne fédérale.',wiki+'Sarre_(protectorat)'],
+ ['5 décembre 1944','Des chasseurs français, puis l’armée américaine, entrent dans Merlebach.',S.EV1.url],
+ ['1er mai 1944','Merlebach est bombardé, puis encore en décembre et en janvier. Six personnes meurent et 55 maisons sont détruites.',S.EV1.url],
+ ['19 août 1942','Le service dans l’armée allemande devient obligatoire pour les jeunes Mosellans.',wiki+'Malgré-nous'],
+ ['30 novembre 1940','L’Allemagne annexe la Moselle. Merlebach et Freyming sont réunis sous le nom de Merlenbach-Freymengen.',wiki+'Freyming-Merlebach'],
+ ['1er septembre 1939','Merlebach est évacué vers Civray, dans la Vienne. Freyming part vers L’Isle-Jourdain.',S.EV1.url],
+ ['13 janvier 1935','La Sarre vote son retour à l’Allemagne, avec 90,7 % des voix.',wiki+'Territoire_du_bassin_de_la_Sarre'],
+ ['10 janvier 1920','Le traité de Versailles s’applique. La Sarre passe sous le contrôle de la Société des Nations.',wiki+'Territoire_du_bassin_de_la_Sarre'],
+ ['11 novembre 1918','L’armistice. La Moselle et l’Alsace redeviennent françaises.',wiki+'Freyming-Merlebach'],
+ ['août 1914','La guerre commence. Les hommes de Moselle se battent sous l’uniforme allemand.',wiki+'Freyming-Merlebach'],
+ ['1900','Merlebach grandit « à l’américaine » autour du charbon, écrira Joseph Rohr.',S.RO1.url],
+ ['10 mai 1871','Traité de Francfort. Merlebach et Riedseltz deviennent allemands.',wiki+'Traité_de_Francfort_(1871)'],
+ ['20 novembre 1815','Sarrelouis, fondée par Louis XIV, devient prussienne.',wiki+'Sarrelouis'],
+ ['20 septembre 1792','Les mairies remplacent les curés pour écrire les naissances, les mariages et les décès.',wiki+'Histoire_de_l’état_civil_en_France'],
+ ['septembre 1781','Freyming devient français, quinze ans après Merlebach.',S.ELC9.url],
+ ['février 1766','Le duc Stanislas meurt. La Lorraine devient française, et Merlebach avec elle.',wiki+'Duché_de_Lorraine'],
+ ['5 août 1680','On pose la première pierre de Sarrelouis, une ville forte française.',wiki+'Sarrelouis'],
+ ['1629','Merlebach construit sa première chapelle, dédiée à la Nativité de la Vierge.',S.RO1.url],
+ ['1618','La guerre de Trente Ans commence. Elle laisse la Lorraine ruinée et dépeuplée pour de longues années.',wiki+'Guerre_de_Trente_Ans'],
+ ['20 septembre 1602','Pierre Ernest de Créhange fonde Freyming dans la forêt. Ses habitants sont dispensés de certaines taxes.',S.ELC9.url],
+ ['1590','Un texte cite la ferme Glashutte, « la verrerie ». Merlebach grandira autour d’elle.',S.RO1.url]];
+const landmarkRow=([dt,text,url])=>`<a class="mark" href="${e(url)}" target="_blank" rel="noopener noreferrer"><span class="when">${dt}</span><span>${e(text)}</span>${ic('next')}</a>`;
+// They answer to the search box too, but not to a kind of event, since they belong to nobody.
+const landmarksOf=decade=>{const terms=fold(timeQuery).split(/\s+/).filter(Boolean);
+ return kind?[]:landmarks.filter(m=>Math.floor(+yr(m[0])/10)*10===decade&&terms.every(t=>fold(m[0]+' '+m[1]).includes(t)))};
 function decades(list){
  const groups=new Map();
  for(const a of list){const d=Math.floor(+yr(a.dt)/10)*10;if(!groups.has(d))groups.set(d,[]);groups.get(d).push(a)}
- return `<div class="timeline">${[...groups].map(([d,rows])=>`<section><h2>${d}</h2><div style="--estimate:${rows.length*69}px">${rows.map(eventButton).join('')}</div></section>`).join('')}</div>`;
+ return `<div class="timeline">${[...groups].map(([d,rows])=>{
+  const marks=landmarksOf(d),all=[...rows.map(a=>[sortD(a.dt),eventButton(a)]),...marks.map(m=>[sortD(m[0]),landmarkRow(m)])].sort((a,b)=>b[0]-a[0]);
+  return `<section><h2>${d}</h2><div style="--estimate:${all.length*69}px">${all.map(r=>r[1]).join('')}</div></section>`}).join('')}</div>`;
 }
 const timeScopes={all:'chrono',line:'chronoascendance',kin:'chronoproches',willy:'chronowilly',yvette:'chronoyvette',lucien:'chronolucien',liliane:'chronoliliane'};
 function timeKey(){
@@ -272,8 +304,30 @@ function addWedding(p,other,wedding){
  const [dt,loc]=wedding.split(/ à | · /);
  if(yr(dt))entries.push({type:'Mariage',dt,loc,p,other,...(p.id===2&&other.id===3?{loc:loc+' · 16 h 15',dossier:'livret',section:0}:{})});
 }
+// The country changed around people who stayed. One life for each of the four families.
+const rulers={F:['France','#6ea6cf'],D:['Prusse, puis Allemagne','#eeb24a'],L:['Duché de Lorraine','#55789a'],S:['Sarre à part','#8ba3b9']};
+const ruled=[
+ ['Merlebach',[[1700,'L'],[1766,'F'],[1871,'D'],[1918,'F'],[1940,'D'],[1944,'F']],[9,22]],
+ ['Riedseltz',[[1700,'F'],[1871,'D'],[1918,'F'],[1940,'D'],[1945,'F']],[30]],
+ ['Sarrelouis',[[1700,'F'],[1815,'D'],[1920,'S'],[1935,'D'],[1945,'S'],[1957,'D']],[50]]];
+function borders(){
+ const from=1700,to=new Date().getFullYear(),at=y=>((y-from)/(to-from)*100).toFixed(2);
+ const strip=(times,a,b)=>times.map(([y,r],i)=>[Math.max(y,a),Math.min(times[i+1]?.[0]??to,b),r]).filter(([y,z])=>z>y);
+ const land=(r,y,z)=>r!=='D'||y<1871&&z>1871?rulers[r][0]:z>1871?'Allemagne':'Prusse';
+ const said=([y,z,r])=>`${land(r,y,z)} de ${y} à ${z===to?'aujourd’hui':z}`;
+ const bars=list=>list.map(([y,z,r])=>`<i style="left:${at(y)}%;width:${(at(z)-at(y)).toFixed(2)}%;background:${rulers[r][1]}" title="${said([y,z,r])}">${z-y>44?land(r,y,z):''}</i>`).join('');
+ return `<figure class="borders"><h2>Les frontières ont bougé, pas les villages</h2>
+ <p>Marguerite Muller et Nicolas Kupper sont nés à Merlebach, dans l’Empire allemand. Ils y sont morts, en France. À Riedseltz, Laurent Hübsch a vécu l’inverse.</p>
+ <ul>${Object.values(rulers).map(([name,tone])=>`<li style="--tone:${tone}">${name}</li>`).join('')}</ul>
+ ${ruled.map(([place,times,lives])=>{const all=strip(times,from,to);
+  return `<div class="strip"><b>${place}</b><div role="img" aria-label="${place} : ${all.map(said).join(', ')}">${bars(all)}</div></div>`+
+  lives.map(id=>{const a=+yr(P[id].born),b=+yr(P[id].died),own=strip(times,a,b);
+   return `<div class="strip life"><button class="under" data-id="${id}">${short(P[id])}</button><div role="img" aria-label="${own.map(said).join(', ')}">${bars(own)}<span style="left:${at(a)}%">${a}</span><span style="left:${at(b)}%">${b}</span></div></div>`}).join('')}).join('')}
+ <div class="strip years"><b></b><div>${[1700,1750,1800,1850,1900,1950,2000].map(y=>`<span style="left:${at(y)}%">${y}</span>`).join('')}</div></div>
+ <figcaption>La Sarre est à part de 1920 à 1935 sous la Société des Nations, puis de 1945 à 1956 sous administration française. Jakob Mohr naît à Schwarzenholz et meurt à Pflugscheid, près de Sarrelouis et de Sarrebruck. Sources : <a class="under" href="${S.RO1.url}" target="_blank" rel="noopener noreferrer">Joseph Rohr</a>, <a class="under" href="${wiki}Traité_de_Francfort_(1871)" target="_blank" rel="noopener noreferrer">traité de Francfort</a>, <a class="under" href="${wiki}Sarrelouis" target="_blank" rel="noopener noreferrer">Sarrelouis</a>, <a class="under" href="${wiki}Traité_de_Ryswick" target="_blank" rel="noopener noreferrer">traité de Ryswick</a>.</figcaption></figure>`;
+}
 let town='Merlebach',mapScale=1,tx=0,ty=0;
-function atlas(){let cities=Object.keys(towns).sort((a,b)=>a.localeCompare(b,'fr'));return `<div class="atlas"><section class="sheet mapbox"><div id="map"></div><div class="mapctrl"><button class="ib" data-map="1.55" aria-label="Zoom avant">${ic('plus')}</button><button class="ib" data-map=".645" aria-label="Zoom arrière">${ic('minus')}</button><button class="ib" data-map="0" aria-label="Réinitialiser la carte">${ic('center')}</button></div></section><aside class="sheet pad"><label class="sel"><select id="town" aria-label="Choisir un lieu">${cities.map(n=>`<option ${n===town?'selected':''} value="${e(n)}">${e(n)} (${towns[n].events.length})</option>`).join('')}</select><i>${ic('down')}</i></label><div id="towns"></div></aside></div><p class="sm mt">Naissances, baptêmes, décès et inhumations des ascendants et des proches. Un baptême peut être classé au village de la famille dans la paroisse. Les repères indiquent approximativement les centres des localités. Les lieux éloignés ou ambigus restent dans la liste. Fond de carte simplifié d’après l’API Géo et France GeoJSON. Coordonnées allemandes arrondies d’après <a class="under" href="https://www.geonames.org/export/" target="_blank" rel="noopener noreferrer">GeoNames</a> (<a class="under" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>).</p>`}
+function atlas(){let cities=Object.keys(towns).sort((a,b)=>a.localeCompare(b,'fr'));return `<div class="atlas"><section class="sheet mapbox"><div id="map"></div><div class="mapctrl"><button class="ib" data-map="1.55" aria-label="Zoom avant">${ic('plus')}</button><button class="ib" data-map=".645" aria-label="Zoom arrière">${ic('minus')}</button><button class="ib" data-map="0" aria-label="Réinitialiser la carte">${ic('center')}</button></div></section><aside class="sheet pad"><label class="sel"><select id="town" aria-label="Choisir un lieu">${cities.map(n=>`<option ${n===town?'selected':''} value="${e(n)}">${e(n)} (${towns[n].events.length})</option>`).join('')}</select><i>${ic('down')}</i></label><div id="towns"></div></aside></div><p class="sm mt">Naissances, baptêmes, décès et inhumations des ascendants et des proches. Un baptême peut être classé au village de la famille dans la paroisse. Les repères indiquent approximativement les centres des localités. Les lieux éloignés ou ambigus restent dans la liste. Fond de carte simplifié d’après l’API Géo et France GeoJSON. Coordonnées allemandes arrondies d’après <a class="under" href="https://www.geonames.org/export/" target="_blank" rel="noopener noreferrer">GeoNames</a> (<a class="under" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>).</p>${borders()}`}
 const project=([x,y])=>[(x-5.67)*290,(49.59-y)*440];
 function drawMap(){
  const el=$('#map');let pts=Object.entries(towns).filter(([n,v])=>v.xy);

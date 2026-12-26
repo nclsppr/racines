@@ -42,7 +42,7 @@ Le calendrier interactif compte les couples de l’ascendance dont le mariage es
 
 [Atlas](https://racines.pieper.fr/#atlas) · [Chronologie complète](https://racines.pieper.fr/#chrono) · [Autour d’Yvette](https://racines.pieper.fr/#chronoyvette) · [Autour de Lucien](https://racines.pieper.fr/#chronolucien) · [Dates des proches](https://racines.pieper.fr/#chronoproches)
 
-La chronologie se filtre par nom, lieu, année, branche et type d’événement. Les barres indiquent combien de dates ont été relevées par période de cent ans. Le lien garde les filtres choisis, par exemple pour [les baptêmes de Mariaposching](https://racines.pieper.fr/#chronolucien?periode=1600&type=Bapt%C3%AAme&q=Mariaposching) ou [le sauvetage d’avril 1962](https://racines.pieper.fr/#chrono?q=Leydinger+1962).
+La chronologie se filtre par nom, lieu, année, branche et type d’événement. Vingt-trois repères racontent ce qui se passait autour de la famille, du village de verriers de 1590 à la fin des mines. Sous la carte de l’atlas, une frise montre les changements de pays de Merlebach, Riedseltz et Sarrelouis. Les barres indiquent combien de dates ont été relevées par période de cent ans. Le lien garde les filtres choisis, par exemple pour [les baptêmes de Mariaposching](https://racines.pieper.fr/#chronolucien?periode=1600&type=Bapt%C3%AAme&q=Mariaposching) ou [le sauvetage d’avril 1962](https://racines.pieper.fr/#chrono?q=Leydinger+1962).
 
 [La branche Schmitt](https://racines.pieper.fr/#arbreschmitt) · [Marguerite en 1854](https://racines.pieper.fr/#margueriteschmitt) · [Les deux Charles](https://racines.pieper.fr/#eugene) · [Louise Walter](https://racines.pieper.fr/#louisewalter) · [Les Mohr](https://racines.pieper.fr/#pflugscheid)
 

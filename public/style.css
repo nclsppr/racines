@@ -317,6 +317,24 @@ video.film{display:block;width:100%;aspect-ratio:16/9;max-height:calc(100vh - 13
 .timeline b,.timeline small{display:block}
 .timeline b{font-size:17px;font-weight:500}
 .timeline .icon{width:15px;color:var(--muted)}
+a.mark{display:grid;text-decoration:none;grid-template-columns:165px 1fr 18px;gap:20px;align-items:baseline;padding:15px 8px 15px 26px;position:relative;font:400 20px/1.35 var(--read);color:var(--ink)}
+.mark:before{content:'';position:absolute;left:-7px;top:50%;width:9px;height:9px;margin-top:-7px;border:2px solid var(--accent);border-radius:50%;background:var(--ground)}
+.mark:hover{background:var(--raised)}
+.timeline .mark .when{font:500 16px/1.4 Barlow,sans-serif;color:var(--accent)}.mark .icon{align-self:center}
+.borders{margin:clamp(40px,6vw,84px) 0 0}
+.borders h2{font-size:clamp(30px,3.6vw,52px);line-height:1.05}
+.borders>p{font:400 20px/1.45 var(--read);max-width:62ch;margin:12px 0 18px}
+.borders ul{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 22px;padding:0;list-style:none;font-size:15px;color:var(--muted)}
+.borders li:before{content:'';display:inline-block;width:12px;height:12px;margin-right:8px;border-radius:2px;background:var(--tone);vertical-align:-1px}
+.strip{display:grid;grid-template-columns:clamp(120px,16vw,210px) 1fr;gap:18px;align-items:center}
+.strip>b{font:600 22px/1.1 var(--big)}.strip .under{justify-self:start;text-align:left}
+.strip>div{position:relative;height:34px;margin-top:14px}
+.strip i{position:absolute;top:0;bottom:0;padding:0 9px;overflow:hidden;white-space:nowrap;font:500 14px/34px Barlow,sans-serif;color:#0a1724;border-right:2px solid var(--ground)}
+.strip i:first-of-type{border-radius:var(--round) 0 0 var(--round)}.strip i:last-of-type{border-radius:0 var(--round) var(--round) 0;border-right:0}
+.life>div{height:30px;margin-top:4px}.life i{height:9px;padding:0;font-size:0;bottom:auto}
+.strip span{position:absolute;bottom:0;transform:translateX(-50%);font-size:13px;line-height:1;color:var(--muted);font-variant-numeric:tabular-nums}
+.years>div{height:22px;margin-top:10px;border-top:1px solid var(--line)}.years span:first-child{transform:none}
+.borders figcaption{margin-top:16px;font-size:13px;color:var(--muted);max-width:90ch}
 .atlas{display:grid;grid-template-columns:2.2fr 1fr;gap:clamp(18px,2.4vw,40px);align-items:start}
 .mapbox{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:var(--round);background:#0d1e2f}
 .atlas aside{padding:0}.atlas aside .sel{width:100%}
@@ -655,7 +673,9 @@ body.expanded #profile{overflow:auto}
  .timeline section{display:block}
  .timeline h2{position:static;font-size:64px;padding:12px 0 0}
  .timeline section>div{margin-left:5px}
- .timeline button{grid-template-columns:112px 1fr;gap:12px;padding:11px 0 11px 18px}.timeline button>.icon{display:none}
+ .timeline button{grid-template-columns:112px 1fr;gap:12px;padding:11px 0 11px 18px}.timeline button>.icon,.mark>.icon{display:none}
+ a.mark{grid-template-columns:1fr;gap:3px;padding:16px 0 16px 18px}
+ .strip{grid-template-columns:1fr;gap:0}.strip>div{margin-top:7px}.strip+.strip:not(.years){margin-top:12px}.strip>div>i{font-size:0;padding:0}.years b{display:none}.years span:nth-child(even){display:none}
 }
 @media(max-width:570px){
  #sky[data-page="0"] #launch{gap:8px}#launch button{padding:0 11px}#launch [data-act=film] span{display:none}
@@ -790,7 +810,7 @@ main :focus:not(:focus-visible){outline:none}
  .mhead{position:static!important}
  dialog[open]{position:absolute;inset:0 auto auto 0;margin:0;width:100%;height:auto;max-width:none;max-height:none;overflow:visible;box-shadow:none;background:#fff}
  dialog .ib,dialog button.btn,dialog .contents,dialog .to-lineages{display:none!important}
- .passage,.member,.timeline button{break-inside:avoid}
+ .passage,.member,.timeline button,.mark,.strip{break-inside:avoid}
 }
 
 /* The illustrated story. One photograph is read detail by detail, followed by the chapters. */
