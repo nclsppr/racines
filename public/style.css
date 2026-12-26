@@ -439,6 +439,18 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 }
 .kinzig-parents .local-child::before{border-left-style:solid}
 .kinzig-parents figcaption:last-child{margin-top:10px;font-size:14px}
+.mothers-list table{width:100%;margin:12px 0;border-collapse:collapse;font:400 15px/1.2 Barlow,sans-serif}
+.mothers-list th,.mothers-list td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:center}
+.mothers-list th:first-child{text-align:left;overflow-wrap:anywhere}
+.mothers-list tbody th{font-weight:600}
+.mothers-list tbody span{display:block;color:var(--muted);font-weight:400;margin-top:3px}
+.mothers-list td:nth-child(2){font:600 23px/1 var(--big)}
+.mothers-list .rose{background:var(--field);box-shadow:inset 3px 0 var(--link)}
+.mothers-list .rose th{padding-left:9px;color:var(--link)}
+.mothers-list td a{padding:8px 0}
+.mothers-list>div{color:var(--muted);font:400 14px/1.4 Barlow,sans-serif}
+.mothers-list>div a{display:inline}
+@media(max-width:420px){.mothers-list table{font-size:14px}.mothers-list th,.mothers-list td{padding-inline:2px}.mothers-list td:last-child{width:29%}}
 .forbach-notice{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center;text-align:left;border-top:1px solid var(--line);margin-top:12px;padding:12px 4px 0}
 .forbach-notice b{font:600 36px/1.35 var(--big);text-align:center;border:1px solid var(--link);border-radius:4px;color:var(--link);background:var(--field)}
 .forbach-notice a{margin-top:4px}

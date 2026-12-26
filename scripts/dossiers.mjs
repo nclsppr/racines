@@ -42,6 +42,17 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes(images.lichtenthal));
     for(const k of ['MZ35','MZ36','MZ38','MZ39'])assert(article.includes(S[k].url));
     assert(article.includes(S.ICR15.url)&&article.includes(S.ICR3.url));
+    const mothers=tableauFreyming();
+    assert.equal(new Set(meresFreyming.map(row=>row[0])).size,14);
+    assert.equal(meresFreyming.length,14);
+    assert.equal(meresFreyming[8][0],'Leydinger-Walter');
+    assert.equal(meresFreyming[8][2],6);
+    assert.equal(meresFreyming.reduce((sum,row)=>sum+row[2],0),75);
+    for(const [name,,count,ref] of meresFreyming){
+      assert(mothers.includes(name)&&mothers.includes(e(S[ref].url)));
+      assert(dossiers.journaux.sections[passagesDirects.meresfreyming[1]][2].includes(ref));
+      assert(count>=5);
+    }
     const notices=avisForbach();
     assert(notices.includes('8,8 m'));
     for(const ref of ['WRF1','BMP8','RFB11','RFB12'])assert(notices.includes(e(S[ref].url)));
@@ -99,6 +110,8 @@ for(const [alias,keys] of Object.entries({
   apprentiferblantier:['PPM1','PPM18','PPM19'],assesseur:['PPM25','PPM27'],
   cinemakraemer:['PPM20','PPM23'],toitsmerlebach:['PPM29'],
   alfred:['LYG1','LYG2','LYG3','LYG4','WA1'],tailleurschirmeier:['NOB1','NOB2'],
+  meresfreyming:['LMP10','RFM1','RFM2','RFM3','RFM4','LMP8','AMW107','RFM5','JO3'],
+  harmoniefreyming:['LMP20','LMP21','LMP9','RFM6','LMP10','RFM7'],
   medaillerose:['LMP20','LMP21','LMP10'],treizeminutes:['BMP21'],
   deuxparoisses:['DIOW4','DIOW5'],hamborn:['DU4','DU6'],
   louismercerie:['PLU8'],franklin:['SMR1','SMR2','SMR3','SMR4']

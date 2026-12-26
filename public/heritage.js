@@ -144,14 +144,16 @@ function heritagePage(){
  <p>Pour le garçon annoncé chez les Leydinger, il suffit d’attendre le ${heritageLink('LMP2','numéro du 6 septembre')}. Dans les dix-huit naissances du mois d’août, cherchez le troisième nom en partant de la fin, juste avant les deux petites filles. Vous y êtes.</p>
  <div class="h-name">Lucien Armand Leydinger</div>
  <p>Sa mère Rose, elle aussi, a son bronze. En août 1938, le <i>Journal officiel</i> lui compte six enfants. Pour retrouver la fête, il faut bien lire les deux colonnes voisines du 11 mai suivant. À Merlebach, la fête des mères est reportée. À Freyming, l’harmonie demande à ses musiciens de venir en uniforme à 9&nbsp;h&nbsp;30 pour répéter à l’école des garçons.</p>
- <p>Le dimanche 14 mai 1939, rendez-vous à onze heures, salle Gabrys. Les écolières participent à la fête. Le ${heritageLink('LMP10','compte rendu')} nomme quatorze mères. Une reçoit l’argent. Parmi les treize noms du bronze, le huitième est celui de Mme Leydinger-Walter.</p>
+ <p>Le dimanche 14 mai 1939, rendez-vous à onze heures, salle Gabrys. Au programme, les chants des écolières. Le ${heritageLink('LMP10','compte rendu')} nomme quatorze mères. Une reçoit l’argent. Parmi les treize noms du bronze, le huitième est celui de Mme Leydinger-Walter.</p>
  <figure class="h-medals">
   <div aria-hidden="true"><span>1</span>${Array.from({length:13},(_,i)=>`<span>${i+1}</span>`).join('')}</div>
   <figcaption>Une médaille d’argent et treize de bronze, dans l’ordre du journal. ${heritagePassage('medaillerose','Retrouver Rose à Freyming')}</figcaption>
  </figure>
+ <p class="h-digital">On peut maintenant redonner ${heritagePassage('meresfreyming','un prénom aux quatorze mères')}. Juste avant Rose, il y a Catherine. Juste après, Christine. En reprenant les listes parues entre février 1938 et février 1939, on compte 75 enfants dans ces quatorze familles. Treize familles sont citées à Freyming. Une seule à Merlebach. C’est la ligne de Rose.</p>
+ <p class="h-digital">Un peu plus bas dans la même colonne, le journal revient sur ${heritagePassage('harmoniefreyming','les uniformes de l’harmonie')}. Tous les musiciens n’en avaient pas. Les tenues disponibles étaient très usées.</p>
  <p class="h-digital">Neuf mois plus tôt, le samedi 13 août 1938, on trouvait Rose à la ${heritageLink('LMP8','page 5 du Messin')}. À la ${heritageLink('ASF2','page 7')}, on pouvait préparer son dimanche. À 14 heures, départ du Grand Prix des commerçants de Merlebach, avec signature obligatoire à la cantine de la mine. À 14 h 30, les joueurs de la réserve de l’AS Freyming devaient partir jouer à Béning. Un des joueurs portait le nom du mari d’Anne Walter, sœur possible de Rose. ${heritagePassage('asfreyming','Qui était le footballeur Mank ?')}</p>
  <p class="h-digital">Six ans après la fête, le journal imprime quatre fois le nom de Merlebach dans une liste de Lorrains en Norvège. Au bas de la ${heritageLink('LYG1','colonne du Messin')}, un nom qui pourrait être celui d’un frère de Rose. ${heritagePassage('alfred','Qui est cet Alfred Walter qui attend sa libération à Lyngdal ?')}</p>
- ${heritageProof('Les concours, les dix-huit naissances et la fête de Rose','BMP1 BMP3 BR4 BR5 LMP1 LMP2 RFB7 RFB8 LY3 L9 JO3 LMP8 ASF2 ASF3 LMP20 LMP21 LMP9 LMP10')}
+ ${heritageProof('Les concours, les dix-huit naissances et la fête de Rose','BMP1 BMP3 BR4 BR5 LMP1 LMP2 RFB7 RFB8 LY3 L9 JO3 LMP8 ASF2 ASF3 LMP20 LMP21 LMP9 LMP10 RFM1 RFM2 RFM3 RFM4 RFM5 RFM7')}
  </section>
 
  <section class="h-leaf h-mine" id="chapitre-3">
