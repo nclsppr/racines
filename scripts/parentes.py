@@ -909,7 +909,7 @@ people.extend([
  (965450, 28, True, 'Hippolyte', 'CROUVOISIER', 'M', ('2 FEB 1858', 'Bourdonnay'), ('19 FEB 1930', 'Donnelay'), '', 'CJC1 GHC40 APC21 FTD4 FTD2', 'La naissance proposée précède le mariage des parents. Vérifier la filiation et une éventuelle légitimation en 1860. En 1926, la troisième liste des souscriptions de Donnelay mentionne un Hippolyte Crouvoisier pour 50 francs.'),
  (965451,None,False,'Marie-Christine','PORGERONT','F',('3 AUG 1860', 'Ley'),None,'','GHC40 GHC40_36',''),
  (965452,964141,True,'Marie-Victorine','CROUVOISIER','F',('25 FEB 1888', 'Ley'),None,'','GHC40 GHC40_38','Le relevé signale un mariage avec Henri Pierron le 27 janvier 1913 à Donnelay.'),
- (965453,964141,True,'Jules Joseph','CROUVOISIER','M',('11 MAR 1890', 'Donnelay'),('21 FEB 1943', 'Glatz (Silésie)'),'','GHC40 GHC40_39 APC19 APC20','Le Service historique de la Défense conserve à Caen le dossier AC 21 P 439 648. En septembre 1951, sa veuve et ses enfants annoncent le retour de son corps et l’inhumation à Thionville-Saint-François. Les noms de ses parents restent à confirmer.'),
+ (965453,964141,True,'Jules Joseph','CROUVOISIER','M',('11 MAR 1890', 'Donnelay'),('21 FEB 1943', 'Glatz (Silésie)'),'','GHC40 GHC40_39 APC19 APC20 KTC3 KTC11 KTC12 KTC13 KTC14','En 1920, le relevé d’un mariage à Zoufftgen avec Madeleine Schwartz concorde avec son année de naissance. La recherche par le nom de sa mère donne Porgeron, sans t final. Le Service historique de la Défense conserve à Caen le dossier AC 21 P 439 648. En septembre 1951, sa veuve et ses enfants annoncent le retour de son corps et l’inhumation à Thionville-Saint-François. Les noms de ses parents restent à confirmer.'),
  (965454, 28, True, 'Louis', 'CROUVOISIER', 'M', ('26 JUL 1860', 'Donnelay'), None, 'Journalier', 'CJC1 CJ3 GHC41 CJ2 FTD2', 'À Juvelize, le 21 janvier 1896, le mariage de Jean-Baptiste et Marie-Félicie a pour témoin Ludwig Crouvoisier, journalier de 35 ans à Donnelay. Il signe Louis. L’âge, le métier et le village concordent avec ce frère proposé par hthomas. Le registre ne précise pas la parenté.'),
  (965455,None,False,'Marie Louise','CHAMANT','F',('8 DEC 1864', 'Donnelay'),None,'','GHC41 GHC41_36',''),
  (965456,964142,True,'Joseph Émile','CROUVOISIER','M',('12 FEB 1888', 'Donnelay'),('14 FEB 1888', 'Donnelay'),'','GHC41 GHC41_37',''),
@@ -1551,6 +1551,20 @@ unions.extend([
  (960086,960273,960274,'5 APR 1910','Freyming','MKP2 MKP3 MKP1'),
 ])
 
+
+
+# Crouvoisier et Kintzig. Le foyer d’André Marcel reste distinct car seule la presse nomme son père.
+people.extend([
+ (965807,None,False,'Madeleine','SCHWARTZ','F',('1897',''),None,'','KTC11 KTC12 KTC13 KTC7 KTC8 KTC0','Son prénom et son année de naissance ressortent du relevé de mariage avec Jules Crouvoisier. Le lieu vient de la carte de 1920. Elle serait la mère de Germaine Marie.'),
+ (965808,964274,True,'Germaine Marie','CROUVOISIER','F',('10 AUG 1922','Carling'),('12 OCT 2001','Thionville'),'','KTC17 KTC5 KTC6 KTC7 KTC8 KTC10 KTC1 KTC0 KTC11 KTC12','Le relevé du mariage donne Hermine Marie, née en 1922. Le journal de 1953 et le fichier des décès donnent Germaine. La concordance avec la mariée de Thionville est probable. Décès n° 883. Les actes de 1922 et de 1941 doivent préciser son état civil et sa filiation.'),
+ (965809,None,False,'Paul','KINTZIG','M',('16 JAN 1913','Apach'),('14 SEP 1984','Thionville'),'','KTC18 KTC5 KTC6 KTC8 KTC10 KTC0 KTC1','Les dates précises sont celles du Paul Kintzig de l’Insee, décès n° 712. Le relevé du mariage concorde pour le prénom et l’année de naissance. Le faire-part de 1946 le nomme comme père de Marcel.'),
+ (965810,964275,True,'Paulette','KINTZIG','F',None,None,'','KTC0 KTC1 KTC10','Sœur de Marcel dans le faire-part de 1946. Il indique le seul prénom de Paulette et désigne les parents sous le nom de Paul Kintzig. L’identité de la mère reste à contrôler.'),
+ (965811,964275,True,'Marcel','KINTZIG','M',None,('25 DEC 1946',''),'','KTC0 KTC1 KTC10','Mort à sept mois. Le journal nomme ses parents sous la forme M. et Mme Paul Kintzig. Le prénom de la mère est déduit du mariage et de la liste de 1953. La cérémonie est annoncée à Thionville, sans indication certaine du lieu du décès.')
+])
+unions.extend([
+ (964274,965453,965807,'1920','Zoufftgen','KTC11 KTC12 KTC13'),
+ (964275,965809,965808,'1941','Thionville','KTC5 KTC6 KTC7 KTC8 KTC10 KTC1')
+])
 
 # Freyming. Seule la ligne de Léon nomme directement ses parents.
 people.extend([

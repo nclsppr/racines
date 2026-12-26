@@ -540,9 +540,9 @@ Sources · [APC8](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale
 
 ### Le retour de Jules à Thionville
 
-Jules Joseph Crouvoisier, né à Donnelay le 11 mars 1890, meurt en déportation à Glatz, en Silésie, le 21 février 1943. Plus de huit ans après, sa veuve et ses enfants annoncent dans Le Républicain lorrain le retour de son corps. L’inhumation est prévue pour le jeudi 13 septembre 1951 à Thionville-Saint-François. Son dossier est conservé à Caen sous la cote AC 21 P 439 648. L’arbre de hthomas le rattache à Hippolyte et à Marie-Christine Porgeront.
+Jules Joseph Crouvoisier, né à Donnelay le 11 mars 1890, meurt en déportation à Glatz, en Silésie, le 21 février 1943. Plus de huit ans après, sa veuve et ses enfants annoncent dans Le Républicain lorrain le retour de son corps. L’inhumation est prévue pour le jeudi 13 septembre 1951 à Thionville-Saint-François. Le 15 septembre, un nouvel avis remercie notamment l’Amicale des familles déportées. Son dossier est conservé à Caen sous la cote AC 21 P 439 648. L’arbre de hthomas le rattache à Hippolyte et à Marie-Christine Porgeront.
 
-Sources · [APC19](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=3367226) · [APC20](https://kiosque.limedia.fr/ark:/79345/dsjz005q3lq9zjfn/p2) · [GHC40_39](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=jules+joseph)
+Sources · [KTC3](https://kiosque.limedia.fr/ark:/79345/dvjmxm62wbmnrm67/p2) · [APC19](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=3367226) · [APC20](https://kiosque.limedia.fr/ark:/79345/dsjz005q3lq9zjfn/p2) · [GHC40_39](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=jules+joseph)
 
 ### Eugène au maquis de La Salle
 
@@ -777,6 +777,36 @@ Sources · [PST17](https://gw.geneanet.org/mburckel?lang=fr&n=poste&oc=1&p=anne+
 Catherine Cuny est la mère présumée de Marie Vary et de sa sœur Catherine. Celle-ci épouse Augustin Breton à Lindre-Basse en 1788 et donne à sa fille le prénom de sa propre mère, Catherine. Le 30 avril 1816, à Lindre-Haute, cette troisième Catherine épouse François Brickler. Si les dates de Michel Burckel sont justes, les deux époux avaient déjà perdu leur père et leur mère.
 
 Sources · [PST5](https://gw.geneanet.org/mburckel?lang=fr&n=vary&p=marie) · [PST38](https://gw.geneanet.org/mburckel?lang=fr&n=vary&p=catherine) · [PST39](https://gw.geneanet.org/mburckel?lang=fr&n=breton&p=augustin) · [PST41](https://gw.geneanet.org/mburckel?lang=fr&n=breton&oc=3&p=catherine) · [PST42](https://gw.geneanet.org/mburckel?lang=fr&n=brickler&p=francois) · [PST81](https://www.filae.com/search?ln=Vary&fn=Catherine&pln=Breton&mln=Cuny)
+
+### La piste de Zoufftgen
+
+Le 11 mars 1890 à Donnelay, c’est la date de naissance que le Service historique de la Défense donne pour Jules Joseph Crouvoisier. À la recherche de son mariage avec Madeleine Schwartz, on retrouve un homme né en 1890 et une femme née en 1897. Pour 1920, la carte du relevé désigne une seule commune, Zoufftgen. Avec Porgeron pour mère du marié, le résultat subsiste. Les généalogistes écrivent aussi Porgeront. Le prénom Hippolyte, proposé pour le père, reste à contrôler dans l’acte.
+
+Sources · [KTC11](https://www.filae.com/search?ln=Crouvoisier&fn=Jules+Joseph&pln=Schwartz&pfn=Madeleine&mln=Porgeron&sy=1920&ey=1920&yf=5) · [KTC12](https://www.filae.com/search?ln=Schwartz&pln=Crouvoisier&pfn=Jules&sy=1910&ey=1925&yf=5) · [KTC13](https://www.filae.com/search?ln=Crouvoisier&pln=Schwartz&sy=1920&ey=1920&yf=5&tab=2&longmin=5.52750&latmin=48.98022&longmax=7.58743&latmax=49.43688&mz=10) · [KTC14](https://www.filae.com/search?ln=Crouvoisier&fn=Jules+Joseph&ffn=Hippolyte) · [GHC40](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hippolyte) · [APC19](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=3367226) · [KTC3](https://kiosque.limedia.fr/ark:/79345/dvjmxm62wbmnrm67/p2)
+
+### Germaine à Carling, Hermine à Thionville
+
+Le fichier des décès donne Germaine Marie Crouvoisier, née à Carling le 10 août 1922 et morte à Thionville le 12 octobre 2001. Dans l’index du mariage avec Paul Kintzig, la mariée s’appelle Hermine Marie. Elle est née en 1922. Le mariage ressort à Thionville pour 1941 avec les noms de Jules Joseph Crouvoisier et Madeleine Schwartz comme parents. En 1953, le journal écrit Germaine Kintzig née Crouvoisier. L’acte de naissance de Carling pourrait réunir ces deux prénoms autour d’une même personne. Quant à Marie Hermine Germaine, née à Juvelize en 1898, elle était déjà mariée à Adrien Humbert en 1920.
+
+Sources · [KTC17](https://deces.matchid.io/id/bWTz3Ybo3rzN) · [KTC5](https://www.filae.com/search?ln=Crouvoisier&fn=Hermine&pln=Kintzig&tab=2&longmin=5.53162&latmin=49.12871&longmax=7.59155&latmax=49.61160&mz=10) · [KTC6](https://www.filae.com/search?ln=Crouvoisier&fn=Hermine&pln=Kintzig&sy=1941&ey=1941&yf=5) · [KTC7](https://www.filae.com/search?ln=Crouvoisier&fn=Hermine&pln=Kintzig&ffn=Jules+Joseph&mln=Schwartz) · [KTC8](https://www.filae.com/search?ln=Crouvoisier&fn=Hermine&pln=Kintzig&pfn=Paul&ffn=Julius+Joseph&mln=Schwartz&mfn=Madeleine) · [KTC10](https://www.filae.com/search?ln=Kintzig&fn=Paul&pln=Crouvoisier&pfn=Germaine+Marie&sy=1935&ey=1953&yf=5) · [KTC1](https://kiosque.limedia.fr/ark:/79345/d5f0ps4x9z7qtjgb/p5) · [CJ4](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/37) · [CJ8](https://www.archives57.com/ark:/23948/1205163.1898748/dao/0/59)
+
+### Marcel et sa sœur Paulette
+
+Tout en bas de la page du 27 décembre 1946, un faire-part annonce la mort de Marcel le jour de Noël. Il avait sept mois. Ses parents sont désignés comme M. et Mme Paul Kintzig. Paulette, sa sœur, est nommée juste après eux. Pour les obsèques du lendemain, rendez-vous à quatorze heures à l’hôpital de Beauregard, à Thionville. Parmi les familles qui signent, on lit à la fois Crouvoisier et Schwartz. Le prénom de la mère ne figure pas dans l’avis.
+
+Sources · [KTC0](https://kiosque.limedia.fr/ark:/79345/dl925k79l8gdw94w/p4) · [KTC7](https://www.filae.com/search?ln=Crouvoisier&fn=Hermine&pln=Kintzig&ffn=Jules+Joseph&mln=Schwartz) · [KTC8](https://www.filae.com/search?ln=Crouvoisier&fn=Hermine&pln=Kintzig&pfn=Paul&ffn=Julius+Joseph&mln=Schwartz&mfn=Madeleine) · [KTC10](https://www.filae.com/search?ln=Kintzig&fn=Paul&pln=Crouvoisier&pfn=Germaine+Marie&sy=1935&ey=1953&yf=5) · [KTC18](https://deces.matchid.io/id/JPMNBfdY187L)
+
+### Deux noms dans la même colonne
+
+Dans Le Républicain lorrain du 25 avril 1953, deux noms retiennent l’attention à quelques lignes d’intervalle. La médaille de bronze de la Famille française est annoncée pour Germaine Kintzig née Crouvoisier à Thionville et pour Marcelle Leidinger née Reifer à Moyeuvre-Grande. À chacune, le journal attribue cinq enfants. Pour Germaine, il ne dit pas si Marcel, mort en 1946, est compris dans ce nombre.
+
+Sources · [KTC1](https://kiosque.limedia.fr/ark:/79345/d5f0ps4x9z7qtjgb/p5) · [MLE15](https://kiosque.limedia.fr/ark:/79345/d5f0ps4x9z7qtjgb/p5.item.r=Reifer) · [KTC0](https://kiosque.limedia.fr/ark:/79345/dl925k79l8gdw94w/p4)
+
+### Trois garçons à distinguer
+
+Le 9 août 1921 naît René Crouvoisier à Carling, un an et un jour avant Germaine. En décembre 1923, un Roger Crouvoisier naît à Thionville. Tous deux meurent à Thionville, le premier en 1972 et le second en 1980. Les lieux concordent, mais nous ignorons le nom de leurs parents. Pour André Marcel, né en 1939, les journaux donnent pour père Jules Joseph, retraité de la rue Stoll. Le nom de la mère manque encore.
+
+Sources · [KTC20](https://deces.matchid.io/id/4em5Fz1qItR7) · [KTC21](https://deces.matchid.io/id/v6qq2VhVd5Hj) · [KTC17](https://deces.matchid.io/id/bWTz3Ybo3rzN) · [APD29](https://kiosque.limedia.fr/ark:/79345/d4dp7vs1n5pxdb0l/p2) · [APD30](https://kiosque.limedia.fr/ark:/79345/d4d42cf6w8xh5rct/p3) · [APD31](https://kiosque.limedia.fr/ark:/79345/dk9csldp69l50pq6/p2)
 
 ## [La famille Hübsch à Riedseltz](https://racines.pieper.fr/#hubsch)
 
@@ -2252,9 +2282,9 @@ Sources · [SC28](https://www.archives57.com/ark:/23948/1448831.1828637/dao/0/44
 
 ### Sept enfants à Freyming
 
-En février 1931, le Journal officiel donne les prénoms des deux époux, Jean Leidinger et Marguerite Mohr. Dix-huit ans plus tard, le 4 mai 1949, on retrouve Leidinger, née Mohr, à Freyming, entre Leguil et Lemaire. Les deux listes de bronze indiquent sept enfants. Elles ne donnent pas leurs prénoms et n’expliquent pas pourquoi Marguerite figure deux fois. Les relevés permettent d’en nommer six. Émile est un candidat pour le septième. Entre ces deux publications, en 1938, Rose Walter, épouse d’Émile, reçoit la même distinction à Merlebach pour six enfants.
+En février 1931, le Journal officiel donne les prénoms des deux époux, Jean Leidinger et Marguerite Mohr. Dix-huit ans plus tard, le 4 mai 1949, on retrouve Leidinger, née Mohr, à Freyming, entre Leguil et Lemaire. Les deux listes de médaillées indiquent sept enfants, comme la fiche militaire de Jean. Elles ne donnent pas leurs prénoms et n’expliquent pas pourquoi Marguerite figure deux fois. Les relevés permettent d’en nommer six. Émile est un candidat pour le septième. Entre ces deux publications, en 1938, Rose Walter, épouse d’Émile, reçoit la même distinction à Merlebach pour six enfants.
 
-Sources · [J31F41](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f41.item) · [J31F38](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f38.item) · [LMP19](https://kiosque.limedia.fr/ark:/79345/dptc0xv3wj0vgcwh/p6.item.r=Mohr) · [JO9](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/38/9593504f-9798-4ce2-afda-11da6f7468fc) · [JO10](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/36/9593504f-9798-4ce2-afda-11da6f7468fc) · [JO11](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/37/9593504f-9798-4ce2-afda-11da6f7468fc) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean) · [MV2](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=marguerite) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) · [FI19](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2)
+Sources · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) · [J31F41](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f41.item) · [J31F38](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f38.item) · [LMP19](https://kiosque.limedia.fr/ark:/79345/dptc0xv3wj0vgcwh/p6.item.r=Mohr) · [JO9](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/38/9593504f-9798-4ce2-afda-11da6f7468fc) · [JO10](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/36/9593504f-9798-4ce2-afda-11da6f7468fc) · [JO11](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/37/9593504f-9798-4ce2-afda-11da6f7468fc) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean) · [MV2](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=marguerite) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) · [FI19](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2)
 
 ### Un i à la naissance et un y au mariage
 
@@ -2786,9 +2816,9 @@ Sources · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/62
 
 ### Où habitait la famille après la guerre ?
 
-Pour retrouver la naissance d’Émile Pierre Leydinger, une piste part du domicile de la famille après 1918. Les communes tenaient un registre des personnes réintégrées de plein droit dans la nationalité française. L’extrait reproduit par les Archives d’Alsace indique notamment le lieu et la date de naissance, le métier et l’adresse. Sainte-Marie-aux-Chênes, où Jean et Marguerite se sont mariés, et Freyming, où un écolier nommé Erich Leidinger est cité en 1925, sont deux communes à vérifier. On ignore si un registre y a été conservé et si Émile y figure. Le modèle ne donne pas les noms des parents.
+Pour retrouver la naissance d’Émile Pierre Leydinger, une piste part du domicile de la famille après 1918. Les communes tenaient un registre des personnes réintégrées de plein droit dans la nationalité française. L’extrait reproduit par les Archives d’Alsace indique notamment le lieu et la date de naissance, le métier et l’adresse. Sainte-Marie-aux-Chênes, où Jean et Marguerite se sont mariés, et Freyming, où un écolier nommé Erich Leidinger est cité en 1925, sont deux communes à vérifier. On ignore si un registre y a été conservé et si Émile y figure. Le modèle d’extrait reproduit dans ce guide ne donne pas les parents. En revanche, à Hengwiller, le feuillet conservé par la commune les nomme tous les deux.
 
-Sources · [RXE1](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=7) · [RXE2](https://archives.alsace.eu/media/iyxah4g4/ad67_gdr_retour_nationalite_1919.pdf#page=2) · [RXE3](https://archives.alsace.eu/media/iyxah4g4/ad67_gdr_retour_nationalite_1919.pdf#page=5) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [EXN5](https://kiosque.limedia.fr/ark:/79345/ddw095b5jrv3jlh2/p2.item.r=Leidinger) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295)
+Sources · [JML8](https://www.hengwiller.fr/site/perm/Regards%20sur%20Hengwiller.pdf#page=115) · [RXE1](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=7) · [RXE2](https://archives.alsace.eu/media/iyxah4g4/ad67_gdr_retour_nationalite_1919.pdf#page=2) · [RXE3](https://archives.alsace.eu/media/iyxah4g4/ad67_gdr_retour_nationalite_1919.pdf#page=5) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [EXN5](https://kiosque.limedia.fr/ark:/79345/ddw095b5jrv3jlh2/p2.item.r=Leidinger) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295)
 
 ### Marguerite et les deux noms inversés
 
@@ -2873,6 +2903,42 @@ Sources · [ELC1](https://www.cgy3f.fr/la-bibliotheque/livres-des-familles-57-a-
 La mention en marge de la naissance de Johann à Stiring-Wendel permet de lire le 20 juin. L’année 1957 reste à vérifier. Si une déclaration de succession a été déposée, elle pourrait nommer les héritiers, parfois avec leur domicile. Pour la retrouver, il faut connaître la dernière commune de résidence de Jean. À cette époque, Freyming et Merlebach relevaient de deux cantons différents. Les bureaux de Saint-Avold et de Forbach sont deux pistes à contrôler dans les tables de successions et absences, sous Leidinger et Leydinger.
 
 Sources · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean) · [ELC9](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_frey_1957.pdf#page=1) · [ELC10](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=1) · [ELC11](https://marques-ordinaires.fr/challenges-defis/challengeaz/la-sous-serie-3q-lenregistrement-en-moselle/) · [ELC12](https://archives.oise.fr/fileadmin/user_upload/archives/rechercher/aide-a-la-recherche/rechercher-une-personne/Notice_genealogie.pdf#page=18)
+
+### Le chiffre sept sur la fiche de Jean
+
+Sur la fiche militaire n° 538, la plume descend de deux lignes pour tracer le chiffre 7. Le détail des services porte la mention « comme père de 7 enfants vivants ». On reconnaît Jean à son lieu de naissance, Stiring-Wendel, à sa date de naissance, le 6 juin 1879, et aux noms de Pierre et de Marguerite Schmidt, ses parents. Le bureau de Metz l’a recruté dans la classe 1899. Le nombre 1893 désigne ici sa nouvelle classe de mobilisation. Le changement de classe n’est pas daté. Le 10 novembre 1928, inscrit plus bas, marque la fin de ses obligations militaires.
+
+Sources · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [JML2](https://criminocorpus.org/media/filer_public/b9/01/b90107c1-2539-457f-8df9-1422d03c860a/21_cp_1923_1924.pdf#page=48) · [JML4](https://parcours-combattant14-18.fr/la-fiche-matricule-2-une-question-de-classe/)
+
+### Une carte postale pour le bureau de recrutement
+
+Le 24 août 1923, Le Lorrain explique comment le nombre d’enfants arrivait sur la fiche d’un réserviste. À Metz, le père devait présenter son livret militaire et le livret de famille ou les actes de naissance. La mairie certifiait le nombre par carte postale. À partir de six, on pouvait s’en tenir à six. Sur la fiche de Jean, quelqu’un a pris la peine d’inscrire sept. Le décompte pouvait inclure des enfants que l’épouse avait déjà à sa charge. L’avis décrit la démarche à Metz. Nous ignorons où et quand Jean a fait sa déclaration.
+
+Sources · [JML5](https://kiosque.limedia.fr/ark:/79345/dggbjl6rw0z63pbr/p2.item.r=réservistes) · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) · [JML2](https://criminocorpus.org/media/filer_public/b9/01/b90107c1-2539-457f-8df9-1422d03c860a/21_cp_1923_1924.pdf#page=48)
+
+### Sept enfants, trois mentions et six prénoms
+
+En 1931, le Journal officiel cite ensemble Jean Leidinger et son épouse Marguerite Mohr à Freyming. En 1949, une seconde liste cite Leidinger, née Mohr. Chacune donne sept enfants, comme la fiche militaire de Jean. Les tables et les relevés permettent de proposer six prénoms dans l’ordre des naissances, Johann, Karl Jakob, Franz Adam, Anna, Ludwig et Erich. Le mariage d’Émile avec Rose en 1928 est l’indice qui rapproche Émile de ce foyer. Aucun de ces trois décomptes ne le nomme.
+
+Sources · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) · [J31F41](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f41.item) · [JO9](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/38/9593504f-9798-4ce2-afda-11da6f7468fc) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) · [FI19](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308)
+
+### La fiche d’un enfant pouvait nommer ses deux parents
+
+Dans le registre de réintégration de Hengwiller en 1920, le feuillet n° 103 laisse trois emplacements pour les lieux et dates de naissance. Le premier concerne la personne inscrite, les deux autres son père et sa mère. Une fillette de deux ans a elle aussi sa propre inscription dans ce registre. Si le même type de feuillet a été conservé à Sainte-Marie-aux-Chênes ou à Freyming, il faudrait y chercher Émile en son nom, y compris sous la forme Emil Peter Leidinger. Hengwiller fournit ici un exemple de registre. Aucun Leydinger de la famille n’y a été identifié.
+
+Sources · [JML8](https://www.hengwiller.fr/site/perm/Regards%20sur%20Hengwiller.pdf#page=115) · [RXE1](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=7) · [RXE2](https://archives.alsace.eu/media/iyxah4g4/ad67_gdr_retour_nationalite_1919.pdf#page=2) · [RXE3](https://archives.alsace.eu/media/iyxah4g4/ad67_gdr_retour_nationalite_1919.pdf#page=5) · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40)
+
+### Le volume qui couvre la naissance de Marguerite
+
+Dans le catalogue de la bibliothèque de Metz, deux livres de Püttlingen se suivent à quelques lignes d’intervalle. Le premier dans le temps s’arrête en 1868. Celui de Günter et Maria Altmeyer, classé E5, couvre 1868 à 1910. Il englobe le 29 septembre 1883, date de naissance de Marguerite Mohr à Neudorf, alors rattaché à Püttlingen pour l’état civil. Il reste à vérifier si les auteurs y ont inclus les familles de Neudorf. À Püttlingen-Berg, le livre paroissial Fb 7 constitue un autre recueil, dont la portée géographique est différente.
+
+Sources · [JML9](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=50) · [JML11](https://saargenealogie.de/produkt/vergriffene-sonderbaende-der-asf-iii-u9/) · [MND4](https://hotspot.saarbruecken.de/media/download-68c3bbb316460#page=7) · [MND1](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ084286_D-medium.jpg) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [MO3](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=330)
+
+### Une naissance à Roncourt, des listes dispersées
+
+La table du 24 août 1908 donne Franz Adam Leydinger à Roncourt. Le catalogue des photos du cercle généalogique de Metz s’arrête dans cette commune à 1892. Pour retrouver les enfants qui vivaient avec Jean et Marguerite, les recensements de l’annexion offrent une autre piste. La cote 3 AL 405 couvre notamment les années 1905 et 1910. Les listes ne sont que partiellement conservées. Rien n’assure qu’on y trouvera les habitants de Roncourt ou de Sainte-Marie-aux-Chênes nommément.
+
+Sources · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [JML18](https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Archives-numerisees-CG574.pdf#page=324) · [JML20](https://genealogie-metz-moselle.fr/wp-content/uploads/2021/03/denombrements.pdf#page=2) · [JML21](https://marques-ordinaires.fr/challenges-defis/recensements-en-moselle-ou-du-moins-ce-quil-en-reste/) · [ELC1](https://www.cgy3f.fr/la-bibliotheque/livres-des-familles-57-a-a-z.html)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -3038,7 +3104,7 @@ Sources · [MH12](https://www.myheritage.fr/research?s=1&formId=master&formMode=
 
 ### Jean, mineur aux yeux bleus
 
-La fiche militaire n° 538 de la classe 1899 donne Jean Leidinger, né le 6 juin 1879 à Stiring-Wendel, mineur domicilié à Sainte-Marie-aux-Chênes. Il mesure 1,67 m, a les cheveux blonds et les yeux bleus. Ses parents sont Pierre et Marguerite Schmidt. La date de naissance et le domicile relient la fiche au Johann qui épouse Margareta Mohr en 1904. Le registre de naissance et la fiche militaire écrivent Leidinger avec un i, le marié signe avec un y.
+La fiche militaire n° 538 de la classe 1899 donne Jean Leidinger, né le 6 juin 1879 à Stiring-Wendel, mineur domicilié à Sainte-Marie-aux-Chênes. Il mesure 1,67 m, a les cheveux blonds et les yeux bleus. Ses parents sont Pierre et Marguerite Schmidt. La date de naissance et le domicile relient la fiche au Johann qui épouse Margareta Mohr en 1904. Le registre de naissance et la fiche militaire écrivent Leidinger avec un i, le marié signe avec un y. Plus bas sur la fiche, Jean est déclaré père de sept enfants vivants.
 
 Sources · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY24](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/83) · [LY56](https://gedbas.genealogy.net/person/show/1400729741)
 
@@ -3572,9 +3638,9 @@ Sources · [BR28](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/18
 
 ### Le 27 février 1907 à Heerlen
 
-Dans le Limbourg néerlandais, à Heerlen, l’index de la naissance n° 70 donne Christian Breijer et Josephine Sabine Trunzler comme parents de Josephina Maria. À Béning-lès-Saint-Avold en 1925, le mineur Jean Muller, né en 1902 à L’Hôpital selon le relevé, épouse une Joséphine Breyer. Le relevé du mariage donne le prénom Anne, exactement la même date de naissance et des parents de mêmes noms. Le lieu transcrit Harlem pourrait renvoyer à Heerlen. Les prénoms de l’enfant diffèrent. On conserve les deux mentions séparément en attendant de lire les actes.
+Dans le Limbourg néerlandais, à Heerlen, l’index de la naissance n° 70 donne Christian Breijer et Josephine Sabine Trunzler comme parents de Josephina Maria. À Béning-lès-Saint-Avold en 1925, le mineur Jean Muller, né en 1902 à L’Hôpital selon le relevé, épouse une Joséphine Breyer. Le relevé du mariage donne le prénom Anne, exactement la même date de naissance et des parents de mêmes noms. Le lieu transcrit Harlem pourrait renvoyer à Heerlen. Les prénoms de l’enfant diffèrent. Les deux mentions restent séparées. Pour le registre de Heerlen, le volume 33 du fonds 12.038 et le film 6579990 couvrent la naissance de 1907.
 
-Sources · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) · [BR44](https://www.archives57.com/ark:/23948/1160546.1897932/dao/0/91) · [BR45](https://www.archives57.com/ark:/23948/1160546.1897932/dao/0/93) · [FI29](https://www.filae.com/search?ln=Breyer&mln=Trunzler&sy=1925&ey=1925&yf=5&pf=2&pln=Muller&pfn=Jean) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [FI26](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Anne&sy=1885&ey=1955&mfn=Jos%C3%A9phine&ffn=Christian+Chr%C3%A9tien&fln=Breyer&yf=5)
+Sources · [BVL21](https://historischcentrumlimburg.nl/bronnen/archieven/archieven-maastricht?mivast=1540&mizig=210&miadt=38&micode=12.038&miview=inv2) · [BVL22](https://genver.nl/nederland/limburg/heerlen/) · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) · [BR44](https://www.archives57.com/ark:/23948/1160546.1897932/dao/0/91) · [BR45](https://www.archives57.com/ark:/23948/1160546.1897932/dao/0/93) · [FI29](https://www.filae.com/search?ln=Breyer&mln=Trunzler&sy=1925&ey=1925&yf=5&pf=2&pln=Muller&pfn=Jean) · [LB1](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) · [LB2](https://gw.geneanet.org/lbreyer?lang=fr&n=truntzler&p=josephine+sabine) · [FI26](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Anne&sy=1885&ey=1955&mfn=Jos%C3%A9phine&ffn=Christian+Chr%C3%A9tien&fln=Breyer&yf=5)
 
 ### Cinq mariages à Freyming
 
@@ -4280,9 +4346,69 @@ Sources · [KLB1](https://web.archive.org/web/20160617040256/http://ahnen-im-saa
 
 ### Les actes de Sulzbach sont à Dudweiler
 
-Nikolaus Breyer serait né à Sulzbach le 1ᵉʳ septembre 1821 et mort le 1ᵉʳ mars 1865. On chercherait en vain ses actes à Sulzbach. La ville de Sarrebruck a publié la liste des registres de chaque commune. De 1799 à 1865, l’état civil de Sulzbach était tenu à Dudweiler, aujourd’hui un quartier de Sarrebruck. Sulzbach n’ouvre ses propres registres que le 1ᵉʳ janvier 1866, dix mois après la mort de Nikolaus. Sa naissance donnerait enfin le nom de ses parents. Un modèle de demande en allemand est prêt.
+Nikolaus Breyer serait né à Sulzbach le 1ᵉʳ septembre 1821 et mort le 1ᵉʳ mars 1865. On chercherait en vain ses actes à Sulzbach. La ville de Sarrebruck a publié la liste des registres de chaque commune. De 1799 à 1865, l’état civil de Sulzbach était tenu à Dudweiler, aujourd’hui un quartier de Sarrebruck. Sulzbach n’ouvre ses propres registres que le 1ᵉʳ janvier 1866, dix mois après la mort de Nikolaus. La notice commune de Dudweiler renvoie au fonds ZR. C’est là qu’il faut chercher le nom de ses parents dans son acte de naissance.
 
-Sources · [DUD1](https://www.saarbruecken.de/media/download-68c3bbb316460#page=11) · [SB3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=53) · [LGF1](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria)
+Sources · [BVL0](https://scopearchiv.saarbruecken.de/detail.aspx?ID=399986) · [DUD1](https://www.saarbruecken.de/media/download-68c3bbb316460#page=11) · [SB3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=53) · [LGF1](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria)
+
+### Où est morte Joséphine Sabine ?
+
+Deux généalogistes donnent le 4 février 1953 pour la mort de la mère de Guillaume Breyer. L’un écrit Emmersweiler, l’autre Emweiler. Un détail permet de vérifier la première lecture. De 1936 à 1973, les actes d’Emmersweiler étaient dressés au bureau de Ludweiler. Les archives de Völklingen en conservent les registres dans le fonds B-PR. Pour retrouver Joséphine, il faut aussi chercher Truntzler, avec un second t, et son nom d’épouse Breyer. Les sépultures de la paroisse inventoriées à Trèves s’arrêtent en 1915.
+
+Sources · [TJ21](https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&oc=1&p=josephine) · [KG8](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=josephine+sabine) · [BVL33](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=211) · [BVL30](https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/SLHeft_derivate_00011101/SL%20Amtliches%20Gemeindeverzeichnis%2010.%20Auflage%201963_%28PDFA%29.pdf#page=44) · [SAW40](https://www.voelklingen.de/kultur-sport-freizeit/das-voelklinger-stadtarchiv/aufgaben-und-bestaende) · [BVL34](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=94) · [DU4](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370)
+
+### Un village entre deux bassins industriels
+
+À Emmersweiler, l’histoire communale relie la croissance du village aux emplois dans les mines et les usines de la région de Stiring, ainsi qu’au chemin de fer entre Sarrebruck et Forbach. Le village passe de 474 habitants en 1900 à 835 en 1922. Ces chiffres donnent une idée du monde où les Breyer ont circulé. Ils ne permettent pas de dater une installation de Joséphine au village.
+
+Sources · [BVL35](https://www.grossrosseln.de/buergerservice/gemeindebezirke/emmersweiler/) · [BVL30](https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/SLHeft_derivate_00011101/SL%20Amtliches%20Gemeindeverzeichnis%2010.%20Auflage%201963_%28PDFA%29.pdf#page=44) · [TJ21](https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&oc=1&p=josephine)
+
+### La messe dans le réfectoire des mineurs
+
+En 1858, la paroisse catholique de Sulzbach n’a pas encore ses propres registres. À partir du 1ᵉʳ octobre, le vicaire Jakob Schneider s’occupe aussi de ses habitants. À Dudweiler, on dit la messe dans le réfectoire du foyer des mineurs de la Fischbachstraße. Nikolaus Breyer, le père présumé de Christian, travaillait lui-même à la mine. Rien ne dit s’il a fréquenté cette salle. Pour une sépulture en mars 1865, le registre à vérifier est le Kb 16 de Dudweiler. La série de Sulzbach ne commence qu’en 1868.
+
+Sources · [BVL4](https://www.dudweiler-geschichtswerkstatt.de/dudweiler-kirchen/st-hubertus/chronik/) · [BVL5](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=85) · [BVL6](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/dudweiler-maria-himmelfahrt/392707) · [BVL7](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=402) · [SB3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=53) · [LGF1](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus)
+
+### Les familles de Sulzbach avant 1875
+
+Pour une naissance catholique à Sulzbach en 1821, la paroisse de Saint-Jean à Sarrebruck serait le premier endroit où chercher. L’inventaire des baptêmes laisse pourtant un intervalle entre 1802 et 1844. Deux ouvrages offrent une autre voie. Celui de Zenz couvre la période de 1800 environ à 1875. Dans le second, de Jüngst-Kipper et Jüngst, les familles commencent page 137 et l’index des patronymes page 843. Le sommaire seul ne permet pas de nommer les parents de Nikolaus.
+
+Sources · [BVL2](https://scopearchiv.saarbruecken.de/detail.aspx?ID=43633) · [BVL3](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=357) · [BVL7](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=402) · [BVL8](https://d-nb.info/94951022x/04#page=3) · [DUD1](https://www.saarbruecken.de/media/download-68c3bbb316460#page=11)
+
+### Trois registres autour de Christian
+
+À Heusweiler, trois registres pourraient relier Christian Breyer aux époux de 1852. Le Kb 5 couvre l’année du mariage proposé de Nikolaus et Maria. Le Kb 3 couvre octobre 1858, mois où Christian serait né à Holz. Enfin, le Kb 7 permettrait de contrôler la sépulture d’une Maria Langenfeld morte dans ce village le 6 novembre 1881. Le catalogue est en ligne. Les pages des trois registres restent à lire.
+
+Sources · [BVL10](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/heusweiler-maria-heimsuchung/393257) · [TR6](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/heusweiler-maria-heimsuchung/393255) · [BVL12](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/heusweiler-maria-heimsuchung/393259) · [LGF1](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria) · [SB3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=53) · [LIMB234](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=234)
+
+### Un autre Langenfeld à Holz
+
+Dans l’index de Limbach, Peter Josef Langenfeld est né en 1832 à Holz. Sa première épouse, Barbara Pfeiffer, est née la même année à Limbach. Ils se marient en 1857. En 1871, Peter Josef épouse Johanna Krämer de Rappweiler. C’est aussi de Rappweiler que venait Peter, père présumé de Maria Langenfeld. D’après un relevé, il serait mort à Holz trois ans après la naissance de Peter Josef. Pour savoir si Maria et Peter Josef avaient les mêmes parents, il faudrait lire le baptême du garçon ou l’un de ses mariages.
+
+Sources · [LIMB235](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=235) · [BVL25](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=281) · [BVL26](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=229) · [BVL29](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/heusweiler-maria-heimsuchung/393254) · [LIMB234](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=234) · [LAGF1](https://www.geneanet.org/forum/viewtopic.php?p=3025487)
+
+### Une naissance à cinq heures du matin
+
+Le 27 février 1907, à cinq heures du matin, Josephina Maria vient au monde au n° 183 à Morgenster, dans la commune néerlandaise de Heerlen. Son père Christian, mineur de 48 ans, se présente à l’état civil le jour même. L’acte donne le nom de son épouse, Josephine Sabine Trunzler, sans profession. C’est le couple que le curé de Hamborn avait inscrit dix ans plus tôt au baptême de Wilhelm, le futur père d’Yvette. Le 4 mars, le Limburger koerier annonce à son tour la naissance à Morgenster.
+
+Sources · [MGS0](https://historischcentrumlimburg.nl/components/com_maisinternet/maisi_ajax_proxy.php?mivast=1540&mizig=210&miadt=38&miaet=918&micode=12.038-33&minr=24636031&milang=nl&misort=last_mod%7Cdesc&miview=viewer2&mipart=record&mipart=records) · [MGS6](https://historischcentrumlimburg.nl/bronnen/archieven/archieven-maastricht?mivast=1540&mizig=210&miadt=38&miview=inv2&milang=nl&micode=12.038&minr=1256831) · [MGS2](https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001157086:mpeg21:a00038&coll=ddd) · [MGS3](https://resolver.kb.nl/resolve?urn=MMKB23:001157086:mpeg21:a00038) · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) · [DU4](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370)
+
+### Trois mineurs au bas de la page
+
+Sur la première page de la vue 127, en haut à gauche, le secrétaire a écrit Breijer. Tout en bas de l’acte n° 70, le père signe Christian Breyer. Les deux témoins, Jozef Hendrik Janssen et Karl Conrad, sont mineurs comme lui. Les trois hommes habitent Heerlen. L’acte ne précise ni leur employeur ni un éventuel lien de parenté.
+
+Sources · [MGS0](https://historischcentrumlimburg.nl/components/com_maisinternet/maisi_ajax_proxy.php?mivast=1540&mizig=210&miadt=38&miaet=918&micode=12.038-33&minr=24636031&milang=nl&misort=last_mod%7Cdesc&miview=viewer2&mipart=record&mipart=records) · [MGS6](https://historischcentrumlimburg.nl/bronnen/archieven/archieven-maastricht?mivast=1540&mizig=210&miadt=38&miview=inv2&milang=nl&micode=12.038&minr=1256831) · [NL1](https://www.openarchieven.nl/rhl:18fd2e6f-db2a-fd75-8791-0438eacd7189/en) · [BR29](https://www.archives57.com/ark:/23948/1487315.1822196/dao/0/107)
+
+### Les deux pompes du quartier
+
+À Morgenster, les maisons allaient par deux. Sous les toits de tuiles rouges, les pièces se répartissaient sur deux niveaux. Pour aller chercher de l’eau, on se retrouvait à l’une des deux pompes de la cité. Le plan de 1919 situe le quartier au-delà de la ligne de chemin de fer de Sittard, près de la mine Oranje-Nassau I. Une vue aérienne montre encore les rangées de maisons. En juin 1962, un photographe a saisi leur démolition. On ignore laquelle portait le n° 183 en 1907.
+
+Sources · [MGS10](https://www.landvanherle.nl/editie/1993/199310.pdf#page=15) · [MGS15](https://www.landvanherle.nl/editie/1993/199310.pdf#page=14) · [MGS8](https://www.ou.nl/web/mijn-stad/thema-3-de-eerste-uitbouw) · [MGS9](https://www.landvanherle.nl/editie/1993/199310.pdf#page=12) · [MGS12](https://www.landvanherle.nl/editie/1993/199310.pdf#page=18) · [MGS13](https://www.landvanherle.nl/editie/1993/199310.pdf#page=21) · [MGS16](https://historischcentrumlimburg.nl/bronnen/archieven/archieven-heerlen?mivast=1540&mizig=247&miadt=62&miview=ldt&milang=nl&misort=plaatsnaam%7Cdesc&mizk_alle=Morgenster&micode=328-003&minr=1258724&miaet=14) · [MGS0](https://historischcentrumlimburg.nl/components/com_maisinternet/maisi_ajax_proxy.php?mivast=1540&mizig=210&miadt=38&miaet=918&micode=12.038-33&minr=24636031&milang=nl&misort=last_mod%7Cdesc&miview=viewer2&mipart=record&mipart=records)
+
+### Guillaume a-t-il vécu à Heerlen ?
+
+Guillaume avait neuf ans à la naissance de sa sœur. Le registre ne nomme que les parents et le nouveau-né. Les familles de la cité déménageaient souvent. Des 24 ménages de novembre 1905, treize étaient encore là un an après, et six en novembre 1907. Pour retrouver les autres enfants, le répertoire des chefs de famille de Heerlen entre 1862 et 1910 donne une piste. La feuille de ménage de Christian, à rechercher sous Breijer et Breyer, pourrait nous dire qui est arrivé et qui est reparti avec lui.
+
+Sources · [MGS18](https://www.dbnl.org/arch/hust004arch14_01/pag/hust004arch14_01.pdf#page=148) · [MGS19](https://historischcentrumlimburg.nl/bronnen/archieven/archieven-heerlen?mivast=1540&mizig=210&miadt=62&miview=inv2&milang=nl&micode=015-02) · [MGS11](https://www.landvanherle.nl/editie/1993/199310.pdf#page=17) · [MGS0](https://historischcentrumlimburg.nl/components/com_maisinternet/maisi_ajax_proxy.php?mivast=1540&mizig=210&miadt=38&miaet=918&micode=12.038-33&minr=24636031&milang=nl&misort=last_mod%7Cdesc&miview=viewer2&mipart=record&mipart=records) · [DU4](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370)
 
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
@@ -4904,9 +5030,9 @@ Sources · [WAI26](https://www.landesarchiv-bw.de/plink/?f=5-482256-202) · [WAI
 
 ### Deux A. Maria Armbruster de Mittelbach
 
-En 1831, à Gengenbach, A. Maria Armbruster, 22 ans, fille de Johannes, épouse Andreas Wüßler. Parmi les témoins figure Georg Wüßler, cultivateur à Mittelbach. Le 14 janvier 1839, une autre A. Maria Armbruster, âgée de 24 ans, se marie dans la même paroisse. Elle est elle aussi fille de Johannes, cultivateur à Mittelbach. L’espace réservé au nom de la mère est resté vide. Cette fois les témoins sont Andreas Wüßler de Schwärzenbach et Georg Wüßler de Mittelbach. Ces noms suggèrent des liens entre les familles sans préciser la parenté des deux jeunes femmes.
+En 1831, à Gengenbach, A. Maria Armbruster, 22 ans, fille de Johannes, épouse Andreas Wüßler. Parmi les témoins figure Georg Wüßler, cultivateur à Mittelbach. Le 14 janvier 1839, une autre A. Maria Armbruster, âgée de 24 ans, épouse Jakob Späth dans la même paroisse. Elle est elle aussi fille de Johannes, cultivateur à Mittelbach. L’espace réservé au nom de la mère est resté vide. Cette fois les témoins sont Andreas Wüßler de Schwärzenbach et Georg Wüßler de Mittelbach. Ces noms suggèrent des liens entre les familles sans préciser la parenté des deux jeunes femmes.
 
-Sources · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [AWZ43](https://www.landesarchiv-bw.de/plink/?f=5-482258-357) · [AWZ44](https://www.landesarchiv-bw.de/plink/?f=5-482258-370) · [AWZ45](https://www.landesarchiv-bw.de/plink/?f=5-482258-371)
+Sources · [APR8](https://www.filae.com/search?ln=Sp*th&pln=Armbruster&pfn=Anna+Maria&sy=1839&ey=1839&yf=5) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [AWZ43](https://www.landesarchiv-bw.de/plink/?f=5-482258-357) · [AWZ44](https://www.landesarchiv-bw.de/plink/?f=5-482258-370) · [AWZ45](https://www.landesarchiv-bw.de/plink/?f=5-482258-371)
 
 ### Deux dossiers de Schwärzenbach à un an d’intervalle
 
@@ -4976,9 +5102,9 @@ Sources · [AWZ37](https://www.landesarchiv-bw.de/plink/?f=5-482258-206) · [BLB
 
 ### Joseph Walter, veuf en 1818
 
-Le 31 août 1818, un cultivateur nommé Joseph Walter épouse Agnes Schmid à Berghaupten. Il est veuf de Magdalena. En 1831, le 6 octobre, le décès n° 24 concerne un Josef Walter de 68 ans dont la femme, Agnes Schmidt, est encore en vie. En 1821, Georg et Anton donnent pour parents Joseph Walter et la défunte Viktoria Geppert. Avant de retenir le décès de 1831 pour leur père, il faudrait trouver un acte qui le relie aussi à Magdalena ou à Agnes.
+Le 31 août 1818, un cultivateur nommé Joseph Walter épouse Agnes Schmid à Berghaupten. Il est veuf de Magdalena Schmid. Agnes vient de perdre son mari, Michael Faist. En 1831, le 6 octobre, le décès n° 24 concerne un Josef Walter de 68 ans dont la femme, Agnes Schmidt, est encore en vie. En 1821, Georg et Anton donnent pour parents Joseph Walter et la défunte Viktoria Geppert. Avant de retenir le décès de 1831 pour leur père, il faudrait trouver un acte qui le relie aussi à Magdalena ou à Agnes.
 
-Sources · [BLB8](https://www.landesarchiv-bw.de/plink/?f=5-482247-17) · [BLB9](https://www.landesarchiv-bw.de/plink/?f=5-482248-108) · [BLB10](https://www.landesarchiv-bw.de/plink/?f=5-482248-110) · [BGE1](https://www.landesarchiv-bw.de/plink/?f=5-482247-25) · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26)
+Sources · [WFB1](https://www.landesarchiv-bw.de/plink/?f=5-482248-31) · [WFB2](https://www.landesarchiv-bw.de/plink/?f=5-482248-36) · [BLB8](https://www.landesarchiv-bw.de/plink/?f=5-482247-17) · [BLB9](https://www.landesarchiv-bw.de/plink/?f=5-482248-108) · [BLB10](https://www.landesarchiv-bw.de/plink/?f=5-482248-110) · [BGE1](https://www.landesarchiv-bw.de/plink/?f=5-482247-25) · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26)
 
 ### Deux actes qui ne suffisent pas à identifier le père de Barbara
 
@@ -5300,9 +5426,9 @@ Sources · [PTR1](https://www.landesarchiv-bw.de/plink/?f=5-489112-6) · [PTR2](
 
 ### La petite Maria Anna de Peterstal
 
-En mai 1812, le curé de Peterstal inscrit au n° 35 la naissance et le baptême d’une petite fille. On lit un prénom abrégé que le relevé développe en Maria Anna. Le nom de son père, Johann Armbruster, celui de sa mère, Christina Boschert, et la mention de la Rench reparaissent au baptême d’Anton en 1815. Mais est-ce bien cette enfant qui épousera Andreas Wüßler ? En février 1831, elle n’aurait eu que dix-huit ans. Le mariage en donne vingt-deux à la fiancée. Une sœur aînée ou une erreur d’âge restent possibles. L’autre A. Maria de Mittelbach, mariée en janvier 1839, est dite âgée de 24 ans. L’enfant de 1812 en aurait alors eu 26. Aucune des deux identifications ne s’impose. Les doubles de Peterstal en ligne commencent en 1811.
+Le 7 mai 1812, le curé de Peterstal inscrit au n° 35 la naissance et le baptême d’une petite fille. On lit un prénom abrégé que le relevé développe en Maria Anna. Le nom de son père, Johann Armbruster, celui de sa mère, Christina Boschert, et la mention de la Rench reparaissent au baptême d’Anton en 1815. Mais est-ce bien cette enfant qui épousera Andreas Wüßler ? En février 1831, elle n’aurait eu que dix-huit ans. Le mariage en donne vingt-deux à la fiancée. Une sœur aînée ou une erreur d’âge restent possibles. L’autre A. Maria de Mittelbach, mariée en janvier 1839, est dite âgée de 24 ans. L’enfant de 1812 en aurait alors eu 26. Aucune des deux identifications ne s’impose. Les doubles de Peterstal en ligne commencent en 1811.
 
-Sources · [PTR11](https://www.landesarchiv-bw.de/plink/?f=5-489111-21) · [PTR10](https://www.filae.com/search?ln=Armbruster&fn=Maria+Anna&mln=Boschert&mfn=Christina&ffn=Johann&sy=1812&ey=1812&yf=5&lon=8.21667&lat=48.43333&gid=3206151&fc=PPLA4&di=2925180&ri=2953481&pn=Bad+Peterstal-Griesbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [PTR1](https://www.landesarchiv-bw.de/plink/?f=5-489112-6) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [AWZ43](https://www.landesarchiv-bw.de/plink/?f=5-482258-357) · [PTR8](https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-10373/) · [SWN23](https://www.filae.com/search?ln=Armbruster&fn=Johannes&pln=Boschert&pfn=Christina&sy=1808&ey=1808&yf=5)
+Sources · [APR1](https://www.landesarchiv-bw.de/plink/?f=5-489111-22) · [PTR11](https://www.landesarchiv-bw.de/plink/?f=5-489111-21) · [PTR10](https://www.filae.com/search?ln=Armbruster&fn=Maria+Anna&mln=Boschert&mfn=Christina&ffn=Johann&sy=1812&ey=1812&yf=5&lon=8.21667&lat=48.43333&gid=3206151&fc=PPLA4&di=2925180&ri=2953481&pn=Bad+Peterstal-Griesbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [PTR1](https://www.landesarchiv-bw.de/plink/?f=5-489112-6) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [AWZ43](https://www.landesarchiv-bw.de/plink/?f=5-482258-357) · [PTR8](https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-10373/) · [SWN23](https://www.filae.com/search?ln=Armbruster&fn=Johannes&pln=Boschert&pfn=Christina&sy=1808&ey=1808&yf=5)
 
 ### Theres, née à Mittelbach en 1821
 
@@ -5315,6 +5441,84 @@ Sources · [PTR4](https://www.landesarchiv-bw.de/plink/?f=5-482256-322) · [PTR5
 En 1837, Andreas Wüßler est témoin au mariage de Joseph, frère de son épouse Maria Anna. Son nom et le hameau de Schwärzenbach reviennent au mariage de Theresia en 1841, de Georg en 1844 et d’Anton en 1846. Un autre prénom passe ensuite des registres de mariage à ceux des baptêmes. Valerius Huber, cultivateur de Hinterohlsbach, porte le même nom et vient du même hameau que le mari de Theresia. On le retrouve comme parrain chez Andreas et Maria Anna, notamment au baptême de Georg en janvier 1855.
 
 Sources · [SWN17](https://www.landesarchiv-bw.de/plink/?f=5-482258-328) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [PTR7](https://www.landesarchiv-bw.de/plink/?f=5-482261-152) · [WAI31](https://www.landesarchiv-bw.de/plink/?f=5-482261-395) · [PTR3](https://www.landesarchiv-bw.de/plink/?f=5-482262-40) · [WAI4](https://www.landesarchiv-bw.de/plink/?f=5-482262-507) · [WAI10](https://www.landesarchiv-bw.de/plink/?f=5-482263-255) · [WAI12](https://www.landesarchiv-bw.de/plink/?f=5-482263-427)
+
+### Deux veuvages avant les noces de 1818
+
+Le 28 mai 1817, à huit heures du matin, Magdalena Schmid meurt à Berghaupten. Son mari est Joseph Walter, cultivateur du village. Le 25 mars suivant, Michael Faist, journalier, meurt à son tour. Sa femme Agnes Schmid lui survit. Le curé cite Franz Geppert et Martin Walter parmi les témoins de l’inhumation du 27 mars. Cinq mois plus tard, Joseph et Agnes se marient. Leurs deux premiers conjoints figurent dans l’acte du 31 août. Aucun de ces actes ne relie Joseph à Viktoria Geppert, la mère d’Anton Walter.
+
+Sources · [WFB1](https://www.landesarchiv-bw.de/plink/?f=5-482248-31) · [WFB2](https://www.landesarchiv-bw.de/plink/?f=5-482248-36) · [WFB3](https://www.landesarchiv-bw.de/plink/?f=5-482248-38) · [BLB8](https://www.landesarchiv-bw.de/plink/?f=5-482247-17) · [BGE1](https://www.landesarchiv-bw.de/plink/?f=5-482247-25) · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26)
+
+### Les deux Josef des pages 586 et 587
+
+La table de Gengenbach renvoie deux fois au nom de Josef Brüderle. À gauche, le n° 17 concerne un nourrisson de quatorze jours mort à Ohlsbach le 22 février 1863. À droite, le n° 21 donne un ouvrier charron de 62 ans, célibataire, mort à Gengenbach le 2 mars à huit heures et demie du soir. Ses parents sont Josef Brüderle et Maria Anna Zapf. Le 5 mars à dix heures, on l’inhume à Gengenbach. Le curé de Berghaupten a recopié cet acte sous le n° 9a. Les deux inscriptions de l’adulte ont donc une seule origine.
+
+Sources · [WFB6](https://www.landesarchiv-bw.de/plink/?f=5-482265-69) · [WFB7](https://www.landesarchiv-bw.de/plink/?f=5-482265-82) · [AWZ17](https://www.landesarchiv-bw.de/plink/?f=5-482250-210) · [AWZ18](https://www.landesarchiv-bw.de/plink/?f=5-482250-211) · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46)
+
+### Les héritiers du charron
+
+Les archives du tribunal de Gengenbach gardent la trace d’un partage en 1852 au nom de Karl Brüderle et Maria Anna Zopf. Un second dossier, de 1863, porte le nom de Joseph Brüderle de Berghaupten. Si Joseph est le charron célibataire et Karl son frère, les enfants de Karl pourraient figurer parmi les héritiers. Le nom de Theresia, future épouse de Joseph Wüßler, serait particulièrement utile. Les notices ne donnent pas la liste des héritiers. Un autre dossier est classé en 1884 au nom de Maria Anna Zapf, sans mention du mari.
+
+Sources · [AWZ6](https://www.landesarchiv-bw.de/plink/?f=5-451128) · [WFB8](https://www.landesarchiv-bw.de/plink/?f=5-462957) · [WFB9](https://www.landesarchiv-bw.de/plink/?f=5-463917) · [WFB6](https://www.landesarchiv-bw.de/plink/?f=5-482265-69) · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48)
+
+### Le veuf de l’Oberthal
+
+Josef Zapf meurt le 15 décembre 1837, à l’âge de 79 ans. Le curé de Berghaupten le dit veuf et inscrit « im Oberthal » en marge. Son inhumation a lieu le 17. Le nom de sa femme manque. Pourrait-il être le mari de Katharina Kranz, morte en 1831 ? Il faudrait retrouver leur ménage dans un registre de familles ou une succession. Les dossiers de 1871 et 1874 au nom de Bernhard Zapf ne précisent pas s’il s’agit de leur fils baptisé le 1ᵉʳ janvier 1810.
+
+Sources · [WFB4](https://www.landesarchiv-bw.de/plink/?f=5-482248-139) · [WFB5](https://www.landesarchiv-bw.de/plink/?f=5-482248-140) · [AWZ31](https://www.landesarchiv-bw.de/plink/?f=5-482248-108) · [AWZ13](https://www.landesarchiv-bw.de/plink/?f=5-482245-43) · [WFB10](https://www.landesarchiv-bw.de/plink/?f=5-463367) · [WFB11](https://www.landesarchiv-bw.de/plink/?f=5-463391)
+
+### Les chemins, les puits et la mine
+
+Un chemin oppose en 1829 Anton Walter et plusieurs autres personnes à Joseph Zapf à Berghaupten. En 1833, Martin Walter et Franz Brüderle se disputent l’usage d’un puits. Entre 1835 et 1838, Mathias Walter et Mathias Huber mettent en cause le propriétaire de la mine, Derendinger, pour le danger que les travaux feraient courir à un puits. Un dossier de 1836 concerne aussi une galerie contestée par Josef Brüderle. Ces intitulés d’archives racontent les préoccupations du village. Ils ne donnent ni l’issue des affaires ni la filiation des intéressés.
+
+Sources · [WFB12](https://www.landesarchiv-bw.de/plink/?f=5-297073) · [WFB13](https://www.landesarchiv-bw.de/plink/?f=5-297076) · [WFB14](https://www.landesarchiv-bw.de/plink/?f=5-297078) · [WFB15](https://www.landesarchiv-bw.de/plink/?f=5-297079) · [WFB16](https://www.landesarchiv-bw.de/plink/?f=5-297080) · [WFB17](https://www.landesarchiv-bw.de/plink/?f=5-296988)
+
+### Une marraine Späth et un parrain Walter
+
+À Berghaupten, le 8 juillet 1863, Johann Walter, journalier, et Theresia Späth ont une fille. Elle reçoit le prénom de sa marraine, Franziska Späth. Le parrain, Georg Walter, est le mari de la marraine. Près de six ans plus tard, le 27 avril 1869, les parents de la petite fille donnent ce même prénom de Georg à un fils. C’est le frère dont on cherche à savoir s’il est devenu le mineur de Merlebach, père présumé de Rose. Une annotation tardive en marge du baptême de Franziska mène jusqu’à Gengenbach et donne la date de sa mort, le 6 mars 1956, à 92 ans.
+
+Sources · [RWG7](https://www.landesarchiv-bw.de/plink/?f=5-482250-199) · [RWG8](https://www.landesarchiv-bw.de/plink/?f=5-482250-204) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BLB17](https://digital.blb-karlsruhe.de/i3f/v20/1782845/1562,2714,758,479/full/0/default.jpg) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler)
+
+### Les cerises de Franziska
+
+Le 8 juillet 1952, deux journaux fêtent les 89 ans de Franziska Vollmer, née Walter. L’un donne son adresse à Gengenbach, au 8 de la Brückenstraße. L’autre raconte qu’aux Brückenhäuser on peut encore la voir perchée dans les arbres pour cueillir les cerises. Deux étés plus tard, la chronique locale annonce ses 91 ans. Le jour et le mois de son anniversaire, son nom de naissance et son village d’origine permettent de reconnaître la petite fille du registre de Berghaupten.
+
+Sources · [VOG8](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9196634) · [VOG9](https://digital.blb-karlsruhe.de/i3f/v20/9196634/173,2438,1154,361/full/0/default.jpg) · [VOG10](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6406197) · [VOG11](https://digital.blb-karlsruhe.de/i3f/v20/6406197/2022,2384,858,288/full/0/default.jpg) · [VOG12](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199162) · [VOG0](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197887) · [RWG7](https://www.landesarchiv-bw.de/plink/?f=5-482250-199)
+
+### Deux femmes pour tenir la ferme
+
+Quatre jours avant ses 90 ans, en juillet 1953, Franziska fait l’objet d’un portrait dans le Kinzig-Bote. Elle mène la ferme avec sa belle-fille et suit de près les affaires du monde. Le journal raconte aussi les deuils de la maison. En 1886, elle a épousé Franz Vollmer, cultivateur et marchand de bois, mort en 1909. Leur fils unique Franz a succombé en 1925 aux suites de la guerre. De ses deux petits-fils, l’un est mort jeune, l’autre est encore porté disparu.
+
+Sources · [VOG0](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197887) · [VOG1](https://digital.blb-karlsruhe.de/i3f/v20/9197887/239,1395,1143,816/full/0/default.jpg) · [VOG12](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199162) · [VOG14](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199457)
+
+### La belle-fille se nommait Marie Bruder
+
+Le 28 septembre 1954 à sept heures du soir, Marie Vollmer, veuve née Bruder, meurt à Gengenbach à 65 ans. Dans le faire-part, on lit le nom de sa belle-mère Franziska Vollmer née Walter et celui de son fils Otto, porté disparu en Russie. Ce document éclaire le portrait des deux femmes de la ferme. Il situe aussi une véritable Marie Bruder dans l’entourage des Walter. Elle est la belle-fille de Franziska. Rien dans le faire-part ne la désigne comme la mère de Rose.
+
+Sources · [VOG14](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199457) · [VOG15](https://digital.blb-karlsruhe.de/i3f/v20/9199457/540,656,1748,1240/full/0/default.jpg) · [VOG0](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197887) · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler)
+
+### Le contrat et la succession à Gengenbach
+
+En février 1905, le tribunal annonce que Georg Walter et Anna Wußler ont choisi la communauté universelle. En 1956, le décès de Franziska soulève une autre question. En l’absence de son fils, qui a été appelé à hériter ? Le fonds G 652/1 du notariat de Gengenbach couvre la période de 1862 à 1979. Son inventaire ne descend pas au nom des familles. Un contrat ou un dossier de succession pourrait préciser le domicile des intéressés ou nommer des parents de Lorraine, si ces pièces ont été conservées.
+
+Sources · [VOG18](https://www2.landesarchiv-bw.de/ofs21/olb/druckansicht.php?id=9265) · [VOG17](https://www.landesarchiv-bw.de/sixcms/media.php/120/52456/Handreichung_zum_Bewertungsmodell_Nachlassakten.pdf#page=1) · [BLB16](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1782845) · [BLB17](https://digital.blb-karlsruhe.de/i3f/v20/1782845/1562,2714,758,479/full/0/default.jpg) · [RWG7](https://www.landesarchiv-bw.de/plink/?f=5-482250-199) · [VOG0](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197887) · [VOG14](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199457)
+
+### Quand les Walter sont-ils arrivés en Moselle ?
+
+Le métier de Georg oriente la recherche vers les dossiers de la préfecture sur la main-d’œuvre étrangère de 1919 à 1931, sous la cote 310 M 50. Deux autres dossiers concernent l’examen des étrangers de 1918 à 1920, puis les cartes d’identité de 1920 à 1927. À Merlebach, les registres communaux des arrivées et les déclarations de résidence pourraient donner le précédent domicile de la famille. Il reste à vérifier quelles années ont été conservées. Ces inventaires ne permettent encore de conclure ni à la présence des Walter sur une liste ni à leur nationalité.
+
+Sources · [VOG5](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1996/Galloro.Piero_Dominique.LMZ9603_2.pdf#page=175) · [VOG4](https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1996/Galloro.Piero_Dominique.LMZ9603_2.pdf#page=173) · [VOG6](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=4) · [VOG7](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=5) · [BLB17](https://digital.blb-karlsruhe.de/i3f/v20/1782845/1562,2714,758,479/full/0/default.jpg)
+
+### À quatre heures du matin, en février 1816
+
+Le 17 février 1816, au n° 18 du registre de Peterstal, le curé note deux heures. A. Maria Armbruster est née à quatre heures du matin et a été baptisée à dix heures. Comme en mai 1812, les parents sont Johann Armbruster et Christina Boschert. Le parrain est de nouveau Matthias Müller et la marraine A. Maria, épouse de Joseph Müller. L’ordre des prénoms a changé entre les deux filles, Maria Anna pour la première et Anna Maria pour la seconde dans les relevés.
+
+Sources · [APR2](https://www.landesarchiv-bw.de/plink/?f=5-489112-37) · [APR3](https://www.landesarchiv-bw.de/plink/?f=5-489112-44) · [APR9](https://www.filae.com/search?ln=Armbruster&fn=Anna+Maria&ffn=Johannes&mln=Boschert&sy=1816&ey=1816&yf=5) · [APR1](https://www.landesarchiv-bw.de/plink/?f=5-489111-22) · [PTR11](https://www.landesarchiv-bw.de/plink/?f=5-489111-21) · [PTR10](https://www.filae.com/search?ln=Armbruster&fn=Maria+Anna&mln=Boschert&mfn=Christina&ffn=Johann&sy=1812&ey=1812&yf=5&lon=8.21667&lat=48.43333&gid=3206151&fc=PPLA4&di=2925180&ri=2953481&pn=Bad+Peterstal-Griesbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [PTR1](https://www.landesarchiv-bw.de/plink/?f=5-489112-6)
+
+### Deux baptêmes, deux mariages et quatre âges
+
+En février 1831, la fiancée d’Andreas Wüßler est dite âgée de 22 ans. Les petites filles de Peterstal en auraient alors 18 et 14. En janvier 1839, l’épouse de Jakob Späth déclare 24 ans. L’aînée en aurait eu 26 et la cadette allait en avoir 23. Le mariage de 1839 nomme le père Johannes et laisse un blanc pour la mère. Aucun décès évident de ces deux enfants ne ressort des tables de Peterstal de 1815 à 1818. La période de 1812 à 1814 pour l’aînée reste à vérifier. On ne peut encore attribuer un baptême à chacune des épouses.
+
+Sources · [AWZ43](https://www.landesarchiv-bw.de/plink/?f=5-482258-357) · [APR8](https://www.filae.com/search?ln=Sp*th&pln=Armbruster&pfn=Anna+Maria&sy=1839&ey=1839&yf=5) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [APR1](https://www.landesarchiv-bw.de/plink/?f=5-489111-22) · [APR2](https://www.landesarchiv-bw.de/plink/?f=5-489112-37) · [APR4](https://www.landesarchiv-bw.de/plink/?f=5-489112-30) · [APR5](https://www.landesarchiv-bw.de/plink/?f=5-489112-59) · [APR6](https://www.landesarchiv-bw.de/plink/?f=5-489112-83) · [APR7](https://www.landesarchiv-bw.de/plink/?f=5-489112-119)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 

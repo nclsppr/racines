@@ -30,6 +30,12 @@ Le 5 janvier 1927, les Archives nationales enregistrent la naturalisation de [Gu
 
 Sur [la feuille 23 du décret](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ062525_D-medium.jpg), la ligne de Guillaume, entre Vogt et David, désigne sa fille Juliette, née le 9 novembre 1924 à Merlebach. Sur [la feuille 13 de l’autre décret](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ062490_D-medium.jpg), Marie Kupper, femme Breyer, est domiciliée à Merlebach. [L’article premier](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ062478_D-medium.jpg) explique la réintégration de ces épouses. À la [vue 257 de la table des naissances de Merlebach](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257), Juliette précède Marguerite Ivette dans l’ordre alphabétique. Yvette est née un an après les décrets. Les décrets ne renseignent pas sur la filiation d’Yvette. Le contenu du dossier individuel reste à consulter.
 
+## Les trois signatures de Heerlen en 1907
+
+L’acte n° 70 de l’[état civil de Heerlen, 12.038, vol. 33, image 127](https://historischcentrumlimburg.nl/components/com_maisinternet/maisi_ajax_proxy.php?mivast=1540&mizig=210&miadt=38&miaet=918&micode=12.038-33&minr=24636031&milang=nl&misort=last_mod%7Cdesc&miview=viewer2&mipart=record&mipart=records), en haut à gauche, donne la naissance de Josephina Maria le 27 février à cinq heures à Morgenster, au n° 183. Le père signe Breyer, le rédacteur écrit Breijer. Les deux témoins sont également mineurs. Le [Limburger koerier du 4 mars](https://resolver.kb.nl/resolve?urn=MMKB23:001157086:mpeg21:a00038) donne le même quartier.
+
+Voir la [photographie aérienne de la cité](https://www.landvanherle.nl/editie/1993/199310.pdf#page=18). Chercher la feuille du foyer dans l’index de Peters, à Breijer et Breyer. On ignore encore si Wilhelm, âgé de neuf ans, a accompagné ses parents.
+
 ## Remonter de Merlebach à Hamborn
 
 Le relevé des Archives nationales situe la naissance de Guillaume à Hamborn le 22 août 1897. Le [Stadtarchiv de Duisbourg](https://www.archive.nrw.de/en/node/12633) conserve les registres de l’état civil et leurs pièces justificatives. Chercher Guillaume sous le prénom Wilhelm, puis comparer les noms des parents à ceux de son mariage de 1920. Deux [modèles de demande](https://racines.pieper.fr/#demarches) permettent de demander le registre de Hamborn et le dossier de Pierrefitte-sur-Seine.

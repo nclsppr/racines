@@ -120,6 +120,18 @@ Dans [le baptême de Theresia en 1868](https://www.landesarchiv-bw.de/plink/?f=5
 
 À Mittelbach, [le décès n° 95 de Johannes Armbruster](https://www.landesarchiv-bw.de/plink/?f=5-482262-457), veuf de 70 ans le 29 mai 1850, correspond au nom et au hameau du mari de Christina Boschert. L’acte ne nomme ni sa femme ni ses parents. Le rattachement exige donc une autre pièce.
 
+### Franziska Walter et les Vollmer de Gengenbach
+
+L’[acte du 8 juillet 1863](https://www.landesarchiv-bw.de/plink/?f=5-482250-199) et [celui du 27 avril 1869](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) donnent les mêmes parents à Franziska et Georg. Leur père Johann Walter est journalier. Leur mère est Theresia Späth. Il faut encore identifier ce Georg avec le mineur de Merlebach pour rattacher cette fratrie à Rose.
+
+Le [portrait du 4 juillet 1953](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197887) conduit au [faire-part de Marie née Bruder](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199457). Il s’agit de la belle-fille de Franziska. Garder à part la mention « Bruder » de l’arbre d’Éric Thisse. Une mention en marge du baptême de Franziska renvoie à Gengenbach, acte de décès n° 18 de 1956. Le [fonds notarial G 652/1](https://www2.landesarchiv-bw.de/ofs21/olb/druckansicht.php?id=9265) reste à vérifier au nom des Vollmer.
+
+Dans l’autre branche, [le baptême du 7 mai 1812](https://www.landesarchiv-bw.de/plink/?f=5-489111-21) et [celui du 17 février 1816](https://www.landesarchiv-bw.de/plink/?f=5-489112-37) sont à comparer aux mariages d’[Andreas Wüßler en 1831](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) et de [Jakob Späth en 1839](https://www.landesarchiv-bw.de/plink/?f=5-482258-357). Deux enfants repérées, aucune attribution sûre.
+
+### Jean Leidinger et les sept enfants
+
+La [fiche matricule n° 538, classe 1899, 2 R 179](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) porte la mention « père de 7 enfants vivants » dans le détail des services. L’inscription est sans date et ne nomme aucun enfant. Le chiffre concorde avec les publications de 1931 et 1949. La preuve que l’enfant manquant est Émile reste à chercher dans un acte de filiation.
+
 ### Anne Marie Walter et les sept enfants Mank
 
 Les recherches par Georges Walter et Anne Wussler ramènent à la fois [Rose en 1928](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler) et [Anne, épouse de Léon Mank](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Anne&pln=Mank&pfn=Leon). Il manque les filiations des actes eux-mêmes. Il s’agit d’une piste sur la fratrie de Rose. Les ascendants de Léon sont une branche par alliance.

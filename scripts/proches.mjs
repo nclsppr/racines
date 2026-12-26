@@ -310,6 +310,14 @@ for(const code of ['WAI1','WAI4','WAI6','WAI10','WAI12'])assert(wusslerBirths().
 assert(wusslerBirths().includes('Baptisé le 4 mars 1850'));
 for(const code of ['JBV1','JBV2','JBV3','JBV4'])assert(breyerDecrees().includes(S[code].url));
 for(const code of ['RWG22','HSF3','HSF1','HSF5','BWJ12','HSF8','HSF10'])assert(spathFamily().includes(S[code].url));
+assert.equal((vollmerYears().match(/<li>/g)||[]).length,5);
+assert(vollmerYears().includes(S.VOG1.url));
+assert.equal((heerlenMiners().match(/<li>/g)||[]).length,3);
+assert(heerlenMiners().includes(e(S.MGS0.url)));
+assert(kinship.get(965808).get(965453).possible);
+assert(kinship.get(965810).get(965808).possible);
+assert.equal(kinship.get(965810).get(965811).role,'Fratrie');
+assert(relatives[940002].sources.includes('MGS0'));
 assert.equal((mankChildren().match(/<li>/g)||[]).length,7);
 assert(mankChildren().includes(S.MKP1.url));
 for(const child of [965785,965786,965787,965788,965789,960025,965790]){

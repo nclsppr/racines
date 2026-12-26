@@ -798,10 +798,10 @@
 2 CONC . Le décès est antérieur à celui de Lucien, sans date plus précise. La stèle de Hochwald ne donne aucun prénom pour ces deux patronymes. Le Journal officiel du 10 août 1938 cite Rose, épouse d’Émile, à Merlebach parmi les m
 2 CONC édaillées de bronze de la Famille française, avec six enfants. Le décret est daté du 28 juillet 1938. Le décès de Gilbert Charles Émile à Creutzwald en mars 1935 précède de dix-sept mois la naissance de Lucien. Il faut écarte
 2 CONC r cette identification du père dans l’arbre Thisse. Jean Leydinger et Marguerite Mohr sont les parents probables d’Émile. Le relevé du mariage de 1928 et les deux tables décennales concordent. L’acte n° 50 doit encore confirme
-2 CONC r leur identité. Les sept enfants de Marguerite sont déjà dénombrés à Freyming en février 1931, puis à nouveau en mai 1949. Six sont connus par leur prénom dans les relevés. Le septième reste à identifier. Deux naissances d
-2 CONC e Merlebach citent Émile comme père. Le journal de janvier 1932 nomme Émile René et celui du 4 novembre 1937 Hildegarde Émilie. Le second précise son métier, Bergmann, mineur. Un dossier de personnel à Saint-Avold pourrait donne
-2 CONC r son lieu de naissance et ses parents. Son employeur reste à identifier. Les deux annonces ne donnent pas le nom de la mère. À Forbach en 2015, les recherches au nom d’Émile et de Rose comme parents concordent avec le décès d’
-2 CONC Irène, née en 1926.
+2 CONC r leur identité. Les sept enfants de Marguerite sont déjà dénombrés à Freyming en février 1931, puis à nouveau en mai 1949. Le matricule du père présumé mentionne lui aussi sept enfants vivants. Six sont connus par leur préno
+2 CONC m dans les relevés. Le septième reste à identifier. Deux naissances de Merlebach citent Émile comme père. Le journal de janvier 1932 nomme Émile René et celui du 4 novembre 1937 Hildegarde Émilie. Le second précise son métier
+2 CONC , Bergmann, mineur. Un dossier de personnel à Saint-Avold pourrait donner son lieu de naissance et ses parents. Son employeur reste à identifier. Les deux annonces ne donnent pas le nom de la mère. À Forbach en 2015, les recherches a
+2 CONC u nom d’Émile et de Rose comme parents concordent avec le décès d’Irène, née en 1926.
 1 SOUR @SJ31F41@
 1 SOUR @SJO9@
 1 SOUR @SHBL3@
@@ -867,6 +867,8 @@
 1 SOUR @SELC4@
 1 SOUR @SELC5@
 1 SOUR @SELC8@
+1 SOUR @SLY52@
+1 SOUR @SJML2@
 0 @I13@ INDI
 1 NAME Rose /WALTER/
 2 GIVN Rose
@@ -1241,14 +1243,25 @@
 2 DATE 19 JUN 1903
 2 PLAC Falck
 2 SOUR @SBR29@
+1 OCCU Mineur
+2 DATE 27 FEB 1907
+2 PLAC Heerlen, Limbourg, Pays-Bas
+2 SOUR @SMGS0@
+1 RESI
+2 DATE 27 FEB 1907
+2 PLAC Heerlen, Limbourg, Pays-Bas
+2 SOUR @SMGS0@
 1 FAMC @F20@
 2 STAT challenged
 1 FAMS @F10@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le baptême de Wilhelm à Hamborn le présente comme mineur originaire de Holz près de Sarrebruck. La famille habite alors Fahrn. En 1903, Christian signe la naissance de son fils Karl Johann à Falck. Le registre le donne encore mineur
-2 CONC . À Heerlen en 1907, son nom est écrit Breijer. À la mort d’Aloyse Rauschenberger en juillet 1933, la presse parle de sa belle-mère comme de la veuve Breyer. Si cette femme est Joséphine Sabine, Christian serait donc mort avant ce
-2 CONC tte date.
+2 CONC . Le 27 février 1907 à Heerlen, Christian, 48 ans, déclare la naissance de Josephina Maria au n° 183 à Morgenster. Le registre écrit Breijer, lui signe Breyer. Comme les deux témoins, il est mineur et habite Heerlen. À la mort d
+2 CONC ’Aloyse Rauschenberger en juillet 1933, la presse parle de sa belle-mère comme de la veuve Breyer. Si cette femme est Joséphine Sabine, Christian serait donc mort avant cette date.
+1 SOUR @SMGS0@
+1 SOUR @SMGS2@
+1 SOUR @SMGS6@
 1 SOUR @SLGF1@
 1 SOUR @SLGF2@
 1 SOUR @SBRR9@
@@ -1287,6 +1300,9 @@
 1 SOUR @SFI24@
 1 SOUR @SLB1@
 1 SOUR @SFI25@
+1 SOUR @SBVL10@
+1 SOUR @SBVL21@
+1 SOUR @SBVL22@
 0 @I21@ INDI
 1 NAME Joséphine Sabine /TRUNZLER/
 2 GIVN Joséphine Sabine
@@ -1325,14 +1341,22 @@
 2 SOUR @SLB1@
 2 SOUR @STJ21@
 2 SOUR @SSF1@
+1 RESI
+2 DATE 27 FEB 1907
+2 PLAC Heerlen, Limbourg, Pays-Bas
+2 SOUR @SMGS0@
 1 FAMC @F21@
 2 STAT challenged
 1 FAMS @F10@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le baptême de Wilhelm à Hamborn nomme sa mère Josephine Sabine Trunzler et la dit originaire de Wadgassen, dans le secteur de Sarrelouis. Le second prénom peut aussi se lire Sabina. C’est aussi la graphie des relevés de Moselle e
-2 CONC t du Limbourg. Des recueils allemands écrivent Truntzler. Le lieu de décès est donné comme Emmersweiler chez Jacobs et Emweiler chez Grathwohl. Il reste à identifier. Cinquième des huit enfants recensés de Paul Truntzler et de Mar
-2 CONC garetha Karolina Forster. Son frère Nikolaus naît dix-huit jours après la mort de leur père.
+2 CONC t du Limbourg. Le 27 février 1907, l’acte de naissance de Josephina Maria la dit épouse de Christian et domiciliée à Heerlen, sans profession déclarée. Des recueils allemands écrivent Truntzler. Le lieu de décès est donné com
+2 CONC me Emmersweiler chez Jacobs et Emweiler chez Grathwohl. Si la première lecture est exacte, le registre à consulter pour 1953 est celui de Ludweiler, conservé aux archives de Völklingen. Aucune des deux localités n’est encore reten
+2 CONC ue sur la fiche. Cinquième des huit enfants recensés de Paul Truntzler et de Margaretha Karolina Forster. Son frère Nikolaus naît dix-huit jours après la mort de leur père.
+1 SOUR @SMGS0@
+1 SOUR @SMGS2@
+1 SOUR @SMGS6@
 1 SOUR @SJGT1@
 1 SOUR @SJGT2@
 1 SOUR @SJTR2@
@@ -1373,6 +1397,10 @@
 1 SOUR @SLB1@
 1 SOUR @STJ21@
 1 SOUR @SSF1@
+1 SOUR @SBVL30@
+1 SOUR @SBVL33@
+1 SOUR @SSAW40@
+1 SOUR @SBVL34@
 0 @I22@ INDI
 1 NAME Nicolas /KUPPER/
 2 GIVN Nicolas
@@ -1521,13 +1549,19 @@
 2 PLAC Sainte-Marie-aux-Chênes
 2 SOUR @SLY23@
 2 SOUR @SLY52@
+1 EVEN
+2 TYPE Fin des obligations militaires
+2 DATE 10 NOV 1928
+2 NOTE Metz, matricule 538, classe 1899. Une annotation distincte et non datée mentionne sept enfants vivants. Les prénoms ne sont pas donnés.
+2 SOUR @SLY52@
 1 FAMC @F24@
 1 FAMS @F12@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Père probable d’Émile. Son père déclare la naissance de Johann à sept heures du matin et signe Leidinger. Au mariage de 1904, Jean signe avec un y. Son matricule 538 le décrit blond aux yeux bleus, mesurant 1,67 m. Un fils Johan
-2 CONC n naît en août 1904. En février 1931, le Journal officiel cite Jean Leidinger comme mari de Marguerite Mohr à Freyming. Le Messin reproduit la mention du couple et de ses sept enfants le 14 février. Au mariage il habite déjà Saint
-2 CONC e-Marie-aux-Chênes, comme Margareta. Le 20 juin se lit en marge de la naissance de Johann. Le relevé de Mickael Vogt donne l’année 1957 et situe la mort dans l’actuelle Freyming-Merlebach. Pour retrouver son employeur, on peut che
-2 CONC rcher les deux orthographes dans les registres de paie des mines de fer et les registres de secours. Les inventaires ne le citent pas personnellement.
+1 NOTE Père probable d’Émile. Son père déclare la naissance de Johann à sept heures du matin et signe Leidinger. Au mariage de 1904, Jean signe avec un y. Son matricule 538 le décrit blond aux yeux bleus, mesurant 1,67 m. Dans le détai
+2 CONC l des services, la mention « père de 7 enfants vivants » précise pourquoi il passe à la classe de mobilisation 1893. Ses obligations militaires prennent fin le 10 novembre 1928. Aucun prénom d’enfant ne figure sur la fiche. Un fi
+2 CONC ls Johann naît en août 1904. En février 1931, le Journal officiel cite Jean Leidinger comme mari de Marguerite Mohr à Freyming. Le Messin reproduit la mention du couple et de ses sept enfants le 14 février. Au mariage il habite déj
+2 CONC à Sainte-Marie-aux-Chênes, comme Margareta. Le 20 juin se lit en marge de la naissance de Johann. Le relevé de Mickael Vogt donne l’année 1957 et situe la mort dans l’actuelle Freyming-Merlebach. Pour retrouver son employeur, o
+2 CONC n peut chercher les deux orthographes dans les registres de paie des mines de fer et les registres de secours. Les inventaires ne le citent pas personnellement.
 1 SOUR @SJ31F41@
 1 SOUR @SLMP19@
 1 SOUR @SJ31F38@
@@ -1566,6 +1600,8 @@
 1 SOUR @SELC10@
 1 SOUR @SELC11@
 1 SOUR @SELC12@
+1 SOUR @SJML2@
+1 SOUR @SELC4@
 0 @I25@ INDI
 1 NAME Marguerite /MOHR/
 2 GIVN Marguerite
@@ -2212,13 +2248,20 @@
 1 FAMS @F20@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Christian selon les arbres cités par Luca Breyer. Il est très probablement le Nikolaus Breyer, mineur né à Sulzbach, qui épouse Maria Langenfeld en 1852. Christian avait alors six ans à la mort de son père. L’identit
-2 CONC é reste probable tant que la naissance de Christian n’est pas lue. De 1799 à 1865, l’état civil de Sulzbach était tenu à Dudweiler.
+1 NOTE Père de Christian selon les arbres cités par Luca Breyer. Il est très probablement le Nikolaus Breyer, mineur né à Sulzbach, qui épouse Maria Langenfeld en 1852. Christian aurait eu six ans à sa mort. Les deux actes civils de Niko
+2 CONC laus sont à chercher à Dudweiler. L’identité reste probable tant que la naissance de Christian n’est pas lue. De 1799 à 1865, l’état civil de Sulzbach était tenu à Dudweiler.
 1 SOUR @SLGF1@
 1 SOUR @STR5@
 1 SOUR @SLB1@
 1 SOUR @SSB3@
 1 SOUR @SDUD1@
+1 SOUR @SBVL0@
+1 SOUR @SBVL4@
+1 SOUR @SBVL5@
+1 SOUR @SBVL6@
+1 SOUR @SBVL7@
+1 SOUR @SBVL8@
+1 SOUR @SBVL10@
 0 @I41@ INDI
 1 NAME Marie /LANGENFELD/
 2 GIVN Marie
@@ -2259,6 +2302,9 @@
 1 SOUR @SLGF3@
 1 SOUR @STR5@
 1 SOUR @SLB1@
+1 SOUR @SBVL10@
+1 SOUR @SBVL12@
+1 SOUR @STR6@
 0 @I42@ INDI
 1 NAME Paul /TRUNZLER/
 2 GIVN Paul
@@ -29380,12 +29426,10 @@
 1 BIRT
 2 DATE 27 FEB 1907
 2 PLAC Heerlen, Limbourg, Pays-Bas
+2 SOUR @SMGS0@
 2 SOUR @SNL1@
-2 SOUR @SBR44@
-2 SOUR @SBR45@
-2 SOUR @SFI29@
-2 SOUR @SLB1@
-2 SOUR @SLB2@
+2 SOUR @SMGS2@
+2 NOTE Naissance à cinq heures du matin au n° 183, à Morgenster. Le père signe Breyer. Le registre écrit Breijer.
 1 ASSO @I960239@
 2 RELA Époux probable
 2 SOUR @SBR44@
@@ -29395,8 +29439,11 @@
 2 SOUR @SLB1@
 2 SOUR @SNL1@
 1 FAMC @F10@
-1 NOTE Naissance n° 70 aux Pays-Bas. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée rest
-2 CONC e à confirmer.
+1 NOTE Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen. Christian, 48 ans, mineur, signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béning donne le prénom Joséphine l
+2 CONC ors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.
+1 SOUR @SMGS0@
+1 SOUR @SMGS2@
+1 SOUR @SMGS6@
 1 SOUR @SNL1@
 1 SOUR @SBR44@
 1 SOUR @SBR45@
@@ -41944,22 +41991,31 @@
 2 SOUR @SGHC40_39@
 2 SOUR @SAPC19@
 2 SOUR @SAPC20@
+2 SOUR @SKTC3@
+2 SOUR @SKTC11@
+2 SOUR @SKTC12@
+2 SOUR @SKTC13@
+2 SOUR @SKTC14@
 1 DEAT
 2 DATE 21 FEB 1943
 2 PLAC Glatz (Silésie)
-2 SOUR @SGHC40@
-2 SOUR @SGHC40_39@
 2 SOUR @SAPC19@
 2 SOUR @SAPC20@
 1 FAMC @F964141@
 2 STAT challenged
 1 FAMS @F964159@
-1 NOTE Le Service historique de la Défense conserve à Caen le dossier AC 21 P 439 648. En septembre 1951, sa veuve et ses enfants annoncent le retour de son corps et l’inhumation à Thionville-Saint-François. Les noms de ses parents resten
-2 CONC t à confirmer.
+1 FAMS @F964274@
+1 NOTE En 1920, le relevé d’un mariage à Zoufftgen avec Madeleine Schwartz concorde avec son année de naissance. La recherche par le nom de sa mère donne Porgeron, sans t final. Le Service historique de la Défense conserve à Caen le dos
+2 CONC sier AC 21 P 439 648. En septembre 1951, sa veuve et ses enfants annoncent le retour de son corps et l’inhumation à Thionville-Saint-François. Les noms de ses parents restent à confirmer.
 1 SOUR @SGHC40@
 1 SOUR @SGHC40_39@
 1 SOUR @SAPC19@
 1 SOUR @SAPC20@
+1 SOUR @SKTC3@
+1 SOUR @SKTC11@
+1 SOUR @SKTC12@
+1 SOUR @SKTC13@
+1 SOUR @SKTC14@
 0 @I965454@ INDI
 1 NAME Louis /CROUVOISIER/
 2 GIVN Louis
@@ -53809,6 +53865,107 @@
 1 SOUR @SMFR55@
 1 SOUR @SMFR56@
 1 SOUR @SMFR57@
+0 @I965807@ INDI
+1 NAME Madeleine /SCHWARTZ/
+2 GIVN Madeleine
+2 SURN SCHWARTZ
+1 SEX F
+1 BIRT
+2 DATE 1897
+2 SOUR @SKTC12@
+1 FAMS @F964274@
+1 NOTE Son prénom et son année de naissance ressortent du relevé de mariage avec Jules Crouvoisier. Le lieu vient de la carte de 1920. Elle serait la mère de Germaine Marie.
+1 SOUR @SKTC11@
+1 SOUR @SKTC12@
+1 SOUR @SKTC13@
+1 SOUR @SKTC7@
+1 SOUR @SKTC8@
+1 SOUR @SKTC0@
+0 @I965808@ INDI
+1 NAME Germaine Marie /CROUVOISIER/
+2 GIVN Germaine Marie
+2 SURN CROUVOISIER
+1 SEX F
+1 EVEN
+2 TYPE Médaille de bronze de la Famille française
+2 DATE BEF 26 APR 1953
+2 PLAC Thionville
+2 NOTE Le journal du 25 avril 1953 attribue cinq enfants à Germaine Kintzig née Crouvoisier. Identification avec la mariée de 1941 à confirmer.
+2 SOUR @SKTC1@
+1 BIRT
+2 DATE 10 AUG 1922
+2 PLAC Carling
+2 SOUR @SKTC17@
+2 SOUR @SKTC7@
+1 DEAT
+2 DATE 12 OCT 2001
+2 PLAC Thionville
+2 SOUR @SKTC17@
+1 FAMC @F964274@
+2 STAT challenged
+1 FAMS @F964275@
+1 NOTE Le relevé du mariage donne Hermine Marie, née en 1922. Le journal de 1953 et le fichier des décès donnent Germaine. La concordance avec la mariée de Thionville est probable. Décès n° 883. Les actes de 1922 et de 1941 doivent pré
+2 CONC ciser son état civil et sa filiation.
+1 SOUR @SKTC17@
+1 SOUR @SKTC5@
+1 SOUR @SKTC6@
+1 SOUR @SKTC7@
+1 SOUR @SKTC8@
+1 SOUR @SKTC10@
+1 SOUR @SKTC1@
+1 SOUR @SKTC0@
+1 SOUR @SKTC11@
+1 SOUR @SKTC12@
+0 @I965809@ INDI
+1 NAME Paul /KINTZIG/
+2 GIVN Paul
+2 SURN KINTZIG
+1 SEX M
+1 BIRT
+2 DATE 16 JAN 1913
+2 PLAC Apach
+2 SOUR @SKTC18@
+2 SOUR @SKTC10@
+1 DEAT
+2 DATE 14 SEP 1984
+2 PLAC Thionville
+2 SOUR @SKTC18@
+1 FAMS @F964275@
+1 NOTE Les dates précises sont celles du Paul Kintzig de l’Insee, décès n° 712. Le relevé du mariage concorde pour le prénom et l’année de naissance. Le faire-part de 1946 le nomme comme père de Marcel.
+1 SOUR @SKTC18@
+1 SOUR @SKTC5@
+1 SOUR @SKTC6@
+1 SOUR @SKTC8@
+1 SOUR @SKTC10@
+1 SOUR @SKTC0@
+1 SOUR @SKTC1@
+0 @I965810@ INDI
+1 RESN privacy
+1 NAME Paulette /KINTZIG/
+2 GIVN Paulette
+2 SURN KINTZIG
+1 SEX F
+1 FAMC @F964275@
+2 STAT challenged
+1 NOTE Sœur de Marcel dans le faire-part de 1946. Il indique le seul prénom de Paulette et désigne les parents sous le nom de Paul Kintzig. L’identité de la mère reste à contrôler.
+1 SOUR @SKTC0@
+1 SOUR @SKTC1@
+1 SOUR @SKTC10@
+0 @I965811@ INDI
+1 NAME Marcel /KINTZIG/
+2 GIVN Marcel
+2 SURN KINTZIG
+1 SEX M
+1 DEAT
+2 DATE 25 DEC 1946
+2 SOUR @SKTC0@
+1 FAMC @F964275@
+2 STAT challenged
+1 NOTE Mort à sept mois. Le journal nomme ses parents sous la forme M. et Mme Paul Kintzig. Le prénom de la mère est déduit du mariage et de la liste de 1953. La cérémonie est annoncée à Thionville, sans indication certaine du lieu du d
+2 CONC écès.
+1 SOUR @SKTC0@
+1 SOUR @SKTC1@
+1 SOUR @SKTC10@
 0 @I965785@ INDI
 1 NAME Jean Pierre /MANK/
 2 GIVN Jean Pierre
@@ -67694,6 +67851,42 @@
 1 SOUR @SMKP2@
 1 SOUR @SMKP3@
 1 SOUR @SMKP1@
+0 @F964274@ FAM
+1 HUSB @I965453@
+1 WIFE @I965807@
+1 CHIL @I965808@
+1 MARR
+2 DATE 1920
+2 PLAC Zoufftgen
+2 SOUR @SKTC11@
+2 SOUR @SKTC12@
+2 SOUR @SKTC13@
+2 NOTE Lieu et année d’après l’index du mariage. Identités et filiations à vérifier dans le registre.
+1 SOUR @SKTC11@
+1 SOUR @SKTC12@
+1 SOUR @SKTC13@
+0 @F964275@ FAM
+1 HUSB @I965809@
+1 WIFE @I965808@
+1 CHIL @I965810@
+1 CHIL @I965811@
+1 MARR
+2 DATE 1941
+2 PLAC Thionville
+2 SOUR @SKTC5@
+2 SOUR @SKTC6@
+2 SOUR @SKTC7@
+2 SOUR @SKTC8@
+2 SOUR @SKTC10@
+2 SOUR @SKTC1@
+2 NOTE Lieu et année d’après l’index du mariage. Identités et filiations à vérifier dans le registre.
+1 NOTE Le faire-part nomme Marcel et sa sœur Paulette. Le prénom de leur mère reste à vérifier.
+1 SOUR @SKTC5@
+1 SOUR @SKTC6@
+1 SOUR @SKTC7@
+1 SOUR @SKTC8@
+1 SOUR @SKTC10@
+1 SOUR @SKTC1@
 0 @F964264@ FAM
 1 HUSB @I965791@
 1 WIFE @I965786@
@@ -69220,6 +69413,10 @@
 1 SOUR @SFI23@
 1 SOUR @SBR29@
 1 SOUR @SNL1@
+1 SOUR @SMGS0@
+1 SOUR @SMGS0@
+1 SOUR @SMGS2@
+1 SOUR @SMGS6@
 1 SOUR @SLGF1@
 1 SOUR @SLGF2@
 1 SOUR @SBRR9@
@@ -69258,6 +69455,9 @@
 1 SOUR @SFI24@
 1 SOUR @SLB1@
 1 SOUR @SFI25@
+1 SOUR @SBVL10@
+1 SOUR @SBVL21@
+1 SOUR @SBVL22@
 1 SOUR @SJGT1@
 1 SOUR @SJGT2@
 1 SOUR @SJTR2@
@@ -69274,6 +69474,10 @@
 1 SOUR @SLB2@
 1 SOUR @STJ21@
 1 SOUR @SSF1@
+1 SOUR @SBVL30@
+1 SOUR @SBVL33@
+1 SOUR @SSAW40@
+1 SOUR @SBVL34@
 0 @F11@ FAM
 1 HUSB @I22@
 1 WIFE @I23@
@@ -69401,6 +69605,8 @@
 1 SOUR @SELC10@
 1 SOUR @SELC11@
 1 SOUR @SELC12@
+1 SOUR @SJML2@
+1 SOUR @SELC4@
 1 SOUR @SMND1@
 1 SOUR @SMND4@
 1 SOUR @SMND2@
@@ -69675,11 +69881,20 @@
 1 SOUR @SLB1@
 1 SOUR @SSB3@
 1 SOUR @SDUD1@
+1 SOUR @SBVL0@
+1 SOUR @SBVL4@
+1 SOUR @SBVL5@
+1 SOUR @SBVL6@
+1 SOUR @SBVL7@
+1 SOUR @SBVL8@
+1 SOUR @SBVL10@
 1 SOUR @SLIMB234@
 1 SOUR @SLIMB235@
 1 SOUR @SLIMB129@
 1 SOUR @SLGF2@
 1 SOUR @SLGF3@
+1 SOUR @SBVL12@
+1 SOUR @STR6@
 0 @F21@ FAM
 1 HUSB @I42@
 1 WIFE @I43@
@@ -79734,7 +79949,7 @@
 1 TITL Le Républicain Lorrain • Robert Pister, époux d’Anne Leydinger, avis de décès du 19 avril 2017, réf. 927710500_LRL
 1 NOTE https://www.libramemoria.com/defunts/pister-robert/6a007a4cdbb149f789770c14624196fd
 0 @SLY52@ SOUR
-1 TITL AD Moselle • Jean Leidinger, classe 1899, matricule 538 · 2 R 179, vue 40
+1 TITL AD Moselle • Jean Leidinger, classe 1899, matricule 538 · 2 R 179, vue 40, signalement et mention de sept enfants vivants
 1 NOTE https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40
 0 @SLY53@ SOUR
 1 TITL AD Moselle • Stiring-Wendel, décès de Peter Leidinger le 6 avril 1882, acte n° 33, à droite · 9 NUM /663EC9, vue 129
@@ -81086,7 +81301,7 @@
 1 TITL Répertoire des localités de la province rhénane • Pflugscheid, commune et paroisse, p. 720
 1 NOTE https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=720
 0 @SMO3@ SOUR
-1 TITL Archives diocésaines de Trèves • Inventaire des registres, Püttlingen, St. Sebastian, Kb 8, baptêmes 1881–1892, p. 328
+1 TITL Archives diocésaines de Trèves • Inventaire des registres, Püttlingen, St. Sebastian, Kb 8, baptêmes 1881–1892, p. 328, et Püttlingen-Berg, livre des familles Fb 7
 1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=330
 0 @SMO4@ SOUR
 1 TITL Archives diocésaines de Trèves • Inventaire des registres, Riegelsberg-Güchenbach, St. Joseph, Kb 4 et Kb 6, mariages et décès, p. 345
@@ -85093,7 +85308,7 @@
 1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 234, Katharina et Maria Langenfeld, les époux Heck, Busche et Breyer
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=234
 0 @SLIMB235@ SOUR
-1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 235, Nikolaus et Peter Langenfeld, les deux mariages de Nikolaus
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 235, Nikolaus et Peter Langenfeld, les deux mariages de Nikolaus, les deux mariages de Peter Josef né à Holz en 1832
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=235
 0 @SLIMB269@ SOUR
 1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 269, Maria Oswald, épouse Görgen puis Langenfeld
@@ -91172,7 +91387,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, 13 août 1815, baptême de Bernhard Armbruster, n° 107, p. 21 à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-168
 0 @SAWZ43@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, 14 janvier 1839, mariage n° 4, p. 130–131, A. Maria Armbruster, du bas à gauche au haut de la page de droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, 14 janvier 1839, mariage n° 4, p. 130–131, Jakob Späth et A. Maria Armbruster, du bas à gauche au haut de la page de droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-357
 0 @SAWZ44@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, table des mariages de 1839, A. Maria Armbruster, p. 130, en haut à droite
@@ -93359,7 +93574,7 @@
 1 TITL Stadtarchiv Saarbrücken • Annuaire de 1919, contrôle des adresses des Georg Walter
 1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340373.pdf#page=339
 0 @SSAW40@ SOUR
-1 TITL Stadtarchiv Völklingen • Fonds de l’ancien Amt Ludweiler, Großrosseln et série B-PR
+1 TITL Stadtarchiv Völklingen • Fonds de l’ancien Amt Ludweiler, Großrosseln, Emmersweiler et série B-PR
 1 NOTE https://www.voelklingen.de/kultur-sport-freizeit/das-voelklinger-stadtarchiv/aufgaben-und-bestaende
 0 @SPTR1@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 3621, Peterstal, Anton Armbruster, 18 janvier 1815, p. 3 n° 2, deuxième acte à droite
@@ -93399,7 +93614,7 @@
 1 NOTE https://www.filae.com/search?ln=Armbruster&fn=Maria+Anna&mln=Boschert&mfn=Christina&ffn=Johann&sy=1812&ey=1812&yf=5&lon=8.21667&lat=48.43333&gid=3206151&fc=PPLA4&di=2925180&ri=2953481&pn=Bad+Peterstal-Griesbach%2C+District+de+Fribourg%2
 2 CONC C+Bade-Wurtemberg%2C+Allemagne&pf=1
 0 @SPTR11@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 3620, Peterstal, naissance et baptême de M. Anna Armbruster en mai 1812, p. 9 n° 35, troisième acte à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 3620, Peterstal, naissance et baptême de M. Anna Armbruster le 7 mai 1812, p. 9 n° 35, troisième acte à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-489111-21
 0 @SMFR1@ SOUR
 1 TITL Metzer freies Journal • 21 novembre 1930, p. 4, dernière colonne, sept enfants chez Jacques Mank et Marie Mercier à Freyming
@@ -93554,4 +93769,301 @@
 0 @SMFR62@ SOUR
 1 TITL Ahnen im Saarland • Nachkommen von Hanß Festor, p. 48, famille 384, mariage Kerner et Rouget, parents des deux époux, extrait indexé
 1 NOTE https://ahnen-im-saarland.de/Familienbuecher/FBW%20Festor%20Hanss%20Jacob%201654-1734.pdf#page=48
+0 @SJML5@ SOUR
+1 TITL Le Lorrain • 24 août 1923, p. 2, cinquième colonne, avis aux réservistes à Metz et vérification du nombre d’enfants
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dggbjl6rw0z63pbr/p2.item.r=réservistes
+0 @SJML2@ SOUR
+1 TITL Code pénitentiaire • Loi du 1ᵉʳ avril 1923 sur le recrutement de l’armée, article 58, p. 94
+1 NOTE https://criminocorpus.org/media/filer_public/b9/01/b90107c1-2539-457f-8df9-1422d03c860a/21_cp_1923_1924.pdf#page=48
+0 @SJML4@ SOUR
+1 TITL Arnaud Carobbi • Le changement de classe des réservistes, comparaison des lois de 1923 et de 1928
+1 NOTE https://parcours-combattant14-18.fr/la-fiche-matricule-2-une-question-de-classe/
+0 @SJML8@ SOUR
+1 TITL Regards sur Hengwiller • Le registre de réintégration de 1920 et le feuillet n° 103, p. 114
+1 NOTE https://www.hengwiller.fr/site/perm/Regards%20sur%20Hengwiller.pdf#page=115
+0 @SJML9@ SOUR
+1 TITL Cercle généalogique du Pays messin • Catalogue p. 50, livre des familles de Püttlingen de 1868 à 1910, cote E5
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=50
+0 @SJML11@ SOUR
+1 TITL Arbeitsgemeinschaft für Saarländische Familienkunde • SB 46, Günter et Maria Altmeyer, Einwohnerbuch Püttlingen 1868–1910
+1 NOTE https://saargenealogie.de/produkt/vergriffene-sonderbaende-der-asf-iii-u9/
+0 @SJML18@ SOUR
+1 TITL Cercle généalogique du Pays messin • Registres photographiés à Roncourt, naissances, mariages et décès de 1793 à 1892, p. 324
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Archives-numerisees-CG574.pdf#page=324
+0 @SJML20@ SOUR
+1 TITL Archives de la Moselle • Dénombrements de population, état des fonds pour les années d’annexion, p. 1
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2021/03/denombrements.pdf#page=2
+0 @SJML21@ SOUR
+1 TITL Marques Ordinaires • Recensements en Moselle, 3 AL 405 et listes communales subsistantes
+1 NOTE https://marques-ordinaires.fr/challenges-defis/recensements-en-moselle-ou-du-moins-ce-quil-en-reste/
+0 @SKTC0@ SOUR
+1 TITL Le Républicain lorrain • 27 décembre 1946, p. 4, avis pour Marcel à sept mois, en bas à droite, famille Kintzig
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dl925k79l8gdw94w/p4
+0 @SKTC1@ SOUR
+1 TITL Le Républicain lorrain • 25 avril 1953, p. 5, Thionville, Germaine Kintzig née Crouvoisier, cinq enfants
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d5f0ps4x9z7qtjgb/p5
+0 @SKTC3@ SOUR
+1 TITL Le Républicain lorrain • 15 septembre 1951, p. 2, remerciements de la veuve et des enfants de Jules Crouvoisier
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dvjmxm62wbmnrm67/p2
+0 @SKTC5@ SOUR
+1 TITL Filae • Répartition par commune du mariage Crouvoisier et Kintzig, Thionville
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Hermine&pln=Kintzig&tab=2&longmin=5.53162&latmin=49.12871&longmax=7.59155&latmax=49.61160&mz=10
+0 @SKTC6@ SOUR
+1 TITL Filae • Hermine Crouvoisier et Kintzig, mariage de 1941
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Hermine&pln=Kintzig&sy=1941&ey=1941&yf=5
+0 @SKTC7@ SOUR
+1 TITL Filae • Hermine Marie Crouvoisier née en 1922, mariage avec Kintzig, recherche par Jules Joseph et le nom Schwartz
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Hermine&pln=Kintzig&ffn=Jules+Joseph&mln=Schwartz
+0 @SKTC8@ SOUR
+1 TITL Filae • Hermine Marie, mariage recherché avec Paul Kintzig et les noms de Julius Joseph et Madeleine Schwartz
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Hermine&pln=Kintzig&pfn=Paul&ffn=Julius+Joseph&mln=Schwartz&mfn=Madeleine
+0 @SKTC10@ SOUR
+1 TITL Filae • Paul Kintzig né en 1913, recherche avec les prénoms Germaine Marie et le nom Crouvoisier
+1 NOTE https://www.filae.com/search?ln=Kintzig&fn=Paul&pln=Crouvoisier&pfn=Germaine+Marie&sy=1935&ey=1953&yf=5
+0 @SKTC11@ SOUR
+1 TITL Filae • Jules Joseph Crouvoisier né en 1890, mariage en 1920, épouse Madeleine Schwartz et recherche avec Porgeron
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Jules+Joseph&pln=Schwartz&pfn=Madeleine&mln=Porgeron&sy=1920&ey=1920&yf=5
+0 @SKTC12@ SOUR
+1 TITL Filae • Madeleine Schwartz née en 1897, épouse de Jules Crouvoisier
+1 NOTE https://www.filae.com/search?ln=Schwartz&pln=Crouvoisier&pfn=Jules&sy=1910&ey=1925&yf=5
+0 @SKTC13@ SOUR
+1 TITL Filae • Répartition par commune du mariage Crouvoisier et Schwartz en 1920, Zoufftgen
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&pln=Schwartz&sy=1920&ey=1920&yf=5&tab=2&longmin=5.52750&latmin=48.98022&longmax=7.58743&latmax=49.43688&mz=10
+0 @SKTC14@ SOUR
+1 TITL Filae • Jules Joseph Crouvoisier et le prénom Hippolyte, deux arbres
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Jules+Joseph&ffn=Hippolyte
+0 @SKTC17@ SOUR
+1 TITL Insee via MatchID • Germaine Marie Crouvoisier, née à Carling le 10 août 1922, décédée à Thionville le 12 octobre 2001, n° 883
+1 NOTE https://deces.matchid.io/id/bWTz3Ybo3rzN
+0 @SKTC18@ SOUR
+1 TITL Insee via MatchID • Paul Kintzig, né à Apach le 16 janvier 1913, décédé à Thionville le 14 septembre 1984, n° 712
+1 NOTE https://deces.matchid.io/id/JPMNBfdY187L
+0 @SKTC20@ SOUR
+1 TITL Insee via MatchID • René Crouvoisier, né à Carling le 9 août 1921, décédé à Thionville le 31 janvier 1972, n° 63
+1 NOTE https://deces.matchid.io/id/4em5Fz1qItR7
+0 @SKTC21@ SOUR
+1 TITL Insee via MatchID • Roger Crouvoisier, né à Thionville le 23 décembre 1923, décédé dans cette ville le 8 septembre 1980, n° 662
+1 NOTE https://deces.matchid.io/id/v6qq2VhVd5Hj
+0 @SWFB1@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, p. 5, décès de Magdalena Schmid le 28 mai 1817, en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-31
+0 @SWFB2@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, p. 2, Michael Faist, époux d’Agnes Schmid, le 25 mars 1818, en bas à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-36
+0 @SWFB3@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table de 1818, Michael Faist, lettre F, renvoi à la page 2
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-38
+0 @SWFB4@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Josef Zapf, veuf, n° 48, 15 décembre 1837
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-139
+0 @SWFB5@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table des décès de 1837, Josef Zapf, renvoi au n° 48, acte sur la page de gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-140
+0 @SWFB6@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1633, Gengenbach, p. 586 et 587, n° 17 et 21, les deux Josef Brüderle de 1863
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-69
+0 @SWFB7@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1633, Gengenbach, table de 1863, deux renvois pour Josef Brüderle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-82
+0 @SWFB8@ SOUR
+1 TITL Staatsarchiv Freiburg • B 20/1 n° 2553, Joseph Brüderle de Berghaupten, 1863, notice du dossier
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-462957
+0 @SWFB9@ SOUR
+1 TITL Staatsarchiv Freiburg • B 20/1 n° 2800, Maria Anna Zapf de Berghaupten, 1884, notice du dossier
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-463917
+0 @SWFB10@ SOUR
+1 TITL Staatsarchiv Freiburg • B 20/1 n° 2668, Bernhard Zapf de Berghaupten, 1871, notice du dossier
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-463367
+0 @SWFB11@ SOUR
+1 TITL Staatsarchiv Freiburg • B 20/1 n° 2692, Bernhard Zapf de Berghaupten, 1874, notice du dossier
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-463391
+0 @SWFB12@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • B 704/1, GLAK 229 n° 6811, Berghaupten, affaire de chemin entre Anton Walter et consorts et Joseph Zapf, 1829
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-297073
+0 @SBVL0@ SOUR
+1 TITL Stadtarchiv Saarbrücken • ZR Dudweiler, état civil de Sulzbach avant 1866, description du fonds
+1 NOTE https://scopearchiv.saarbruecken.de/detail.aspx?ID=399986
+0 @SBVL2@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Registres religieux, communes de la paroisse de Saint-Jean
+1 NOTE https://scopearchiv.saarbruecken.de/detail.aspx?ID=43633
+0 @SBVL3@ SOUR
+1 TITL Archives diocésaines de Trèves • Saint-Jean de Sarrebruck, inventaire des baptêmes, vue 357
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=357
+0 @SBVL4@ SOUR
+1 TITL Dudweiler Geschichtswerkstatt • Chronique de Jägersfreude, années 1853, 1858 et 1865, le réfectoire des mineurs et les offices de Jakob Schneider
+1 NOTE https://www.dudweiler-geschichtswerkstatt.de/dudweiler-kirchen/st-hubertus/chronik/
+0 @SBVL5@ SOUR
+1 TITL Archives diocésaines de Trèves • Dudweiler, Maria Himmelfahrt, sépultures et livre des familles, vue 85
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=85
+0 @SBVL6@ SOUR
+1 TITL Archion • Catalogue de Dudweiler, Maria Himmelfahrt, Kb 16, décès de 1858 à 1870
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/dudweiler-maria-himmelfahrt/392707
+0 @SBVL7@ SOUR
+1 TITL Archives diocésaines de Trèves • Sulzbach, Allerheiligen, les registres et les deux livres de familles, vue 402
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=402
+0 @SBVL8@ SOUR
+1 TITL Deutsche Nationalbibliothek • Les habitants de Sulzbach de 1815 à 1875, sommaire de Jüngst-Kipper et Jüngst
+1 NOTE https://d-nb.info/94951022x/04#page=3
+0 @SBVL10@ SOUR
+1 TITL Archion • Catalogue de Heusweiler, Maria Heimsuchung, Kb 5, mariages 1835–1910
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/heusweiler-maria-heimsuchung/393257
+0 @SBVL12@ SOUR
+1 TITL Archion • Catalogue de Heusweiler, Maria Heimsuchung, Kb 7, décès 1832–1900
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/heusweiler-maria-heimsuchung/393259
+0 @SBVL21@ SOUR
+1 TITL Historisch Centrum Limburg • Inventaire 12.038, état civil de Heerlen, volume 33
+1 NOTE https://historischcentrumlimburg.nl/bronnen/archieven/archieven-maastricht?mivast=1540&mizig=210&miadt=38&micode=12.038&miview=inv2
+0 @SBVL22@ SOUR
+1 TITL Genver • Heerlen, DGS 6579990, naissances de septembre 1891 à 1912 et DGS 10714728, tables de 1883 à 1912
+1 NOTE https://genver.nl/nederland/limburg/heerlen/
+0 @SBVL25@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 281, mariage de Barbara Pfeiffer avec Peter Josef Langenfeld en 1857
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=281
+0 @SBVL26@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 229, mariage de Johanna Krämer avec Peter Josef Langenfeld en 1871
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=229
+0 @SBVL29@ SOUR
+1 TITL Archion • Catalogue de Heusweiler, Maria Heimsuchung, Kb 2, baptêmes 1826–1855
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/heusweiler-maria-heimsuchung/393254
+0 @SBVL30@ SOUR
+1 TITL Statistisches Amt des Saarlandes • Amtliches Gemeindeverzeichnis, 1963, commune n° 176, Emmersweiler, vue 44
+1 NOTE https://www.statistischebibliothek.de/mir/servlets/MCRFileNodeServlet/SLHeft_derivate_00011101/SL%20Amtliches%20Gemeindeverzeichnis%2010.%20Auflage%201963_%28PDFA%29.pdf#page=44
+0 @SBVL33@ SOUR
+1 TITL Répertoire des localités de la province rhénane • Emmersweiler, entrée 10041512, état civil, rubrique S, vue 211
+1 NOTE https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=211
+0 @SBVL34@ SOUR
+1 TITL Archives diocésaines de Trèves • Emmersweiler, sépultures jusqu’en 1915, vue 94
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=94
+0 @SBVL35@ SOUR
+1 TITL Commune de Großrosseln • Histoire d’Emmersweiler, évolution de la population et du travail en Lorraine et en Sarre
+1 NOTE https://www.grossrosseln.de/buergerservice/gemeindebezirke/emmersweiler/
+0 @SWFB13@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • B 704/1, GLAK 229 n° 6814, Martin Walter et Franz Brüderle, usage d’un puits en 1833, notice
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-297076
+0 @SWFB14@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • B 704/1, GLAK 229 n° 6816, Mathias Walter et Mathias Huber contre Derendinger, puits menacé par la mine, 1835–1838, notice
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-297078
+0 @SWFB15@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • B 704/1, GLAK 229 n° 6817, Martin Walter et Michael Brüderle, différend au sujet d’un chemin en 1836, notice
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-297079
+0 @SWFB16@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • B 704/1, GLAK 229 n° 6818, Josef Brüderle contre Derendinger, litige sur le percement d’une galerie en 1836, notice
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-297080
+0 @SWFB17@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • B 704/1, GLAK 229 n° 6762, Constitution d’une société par actions à Offenbourg pour l’exploitation des mines de houille de Berghaupten, 1837–1859, notice
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-296988
+0 @SVOG0@ SOUR
+1 TITL Der Kinzig-Bote • 4 juillet 1953, n° 79, vue 3, première colonne, la famille de Franziska Vollmer née Walter
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197887
+0 @SVOG1@ SOUR
+1 TITL Badische Landesbibliothek • Franziska à la veille de ses 90 ans, chronique de Gengenbach, article seul
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9197887/239,1395,1143,816/full/0/default.jpg
+0 @SVOG4@ SOUR
+1 TITL Piero-Dominique Galloro • Thèse, 1996, tome II, p. 626, références aux dossiers 304 M 154 et 304 M 166 des Archives de la Moselle
+1 NOTE https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1996/Galloro.Piero_Dominique.LMZ9603_2.pdf#page=173
+0 @SVOG5@ SOUR
+1 TITL Piero-Dominique Galloro • Thèse, 1996, tome II, p. 628, main-d’œuvre étrangère, 310 M 50
+1 NOTE https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1996/Galloro.Piero_Dominique.LMZ9603_2.pdf#page=175
+0 @SVOG6@ SOUR
+1 TITL Archives de la Moselle • Migrations et nationalité, archives communales des entrées, sorties et résidences, p. 3
+1 NOTE https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=4
+0 @SVOG7@ SOUR
+1 TITL Archives de la Moselle • Migrations et nationalité, recensement des enfants, 11 T, p. 4
+1 NOTE https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=5
+0 @SVOG8@ SOUR
+1 TITL Der Kinzig-Bote • 8 juillet 1952, n° 81, vue 3, les cerises de Franziska à 89 ans
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9196634
+0 @SVOG9@ SOUR
+1 TITL Badische Landesbibliothek • Article seul sur la cueillette des cerises en 1952
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9196634/173,2438,1154,361/full/0/default.jpg
+0 @SVOG10@ SOUR
+1 TITL Offenburger Tageblatt • 8 juillet 1952, n° 106, vue 5, chronique des familles à Gengenbach
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6406197
+0 @SVOG11@ SOUR
+1 TITL Badische Landesbibliothek • Franziska au 8 de la Brückenstraße, chronique du 8 juillet 1952, article seul
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/6406197/2022,2384,858,288/full/0/default.jpg
+0 @SVOG12@ SOUR
+1 TITL Der Kinzig-Bote • 6 juillet 1954, n° 79, vue 3, les 91 ans de Franziska Vollmer
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199162
+0 @SVOG14@ SOUR
+1 TITL Der Kinzig-Bote • 30 septembre 1954, n° 116, vue 4, avis de décès de Marie Vollmer née Bruder
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199457
+0 @SVOG15@ SOUR
+1 TITL Badische Landesbibliothek • Faire-part du 28 septembre 1954, noms de Marie, Franziska et Otto Vollmer
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9199457/540,656,1748,1240/full/0/default.jpg
+0 @SVOG17@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • Conservation et tri des successions notariales, p. 1 et 2
+1 NOTE https://www.landesarchiv-bw.de/sixcms/media.php/120/52456/Handreichung_zum_Bewertungsmodell_Nachlassakten.pdf#page=1
+0 @SVOG18@ SOUR
+1 TITL Staatsarchiv Freiburg • G 652/1, notariat de Gengenbach, affaires de juridiction gracieuse, 1862 à 1979
+1 NOTE https://www2.landesarchiv-bw.de/ofs21/olb/druckansicht.php?id=9265
+0 @SMGS0@ SOUR
+1 TITL Historisch Centrum Limburg • Heerlen, 12.038, vol. 33, vue 127 sur 499, acte n° 70 de Josephina Maria, en haut à gauche, signature de Christian Breyer
+1 NOTE https://historischcentrumlimburg.nl/components/com_maisinternet/maisi_ajax_proxy.php?mivast=1540&mizig=210&miadt=38&miaet=918&micode=12.038-33&minr=24636031&milang=nl&misort=last_mod%7Cdesc&miview=viewer2&mipart=record&mipart=records
+0 @SMGS2@ SOUR
+1 TITL Limburger koerier • 4 mars 1907, n° 52, p. 3, troisième colonne, état civil de Heerlen, les Breijer à Morgenster
+1 NOTE https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001157086:mpeg21:a00038&coll=ddd
+0 @SMGS3@ SOUR
+1 TITL Bibliothèque royale des Pays-Bas • Article n° 38, Heerlen, naissances dont Josephina Maria Breijer, rubrique Geboorten
+1 NOTE https://resolver.kb.nl/resolve?urn=MMKB23:001157086:mpeg21:a00038
+0 @SMGS6@ SOUR
+1 TITL Historisch Centrum Limburg • Heerlen, registre des naissances 1906–1909, cote 12.038, volume 33, 499 images
+1 NOTE https://historischcentrumlimburg.nl/bronnen/archieven/archieven-maastricht?mivast=1540&mizig=210&miadt=38&miview=inv2&milang=nl&micode=12.038&minr=1256831
+0 @SMGS8@ SOUR
+1 TITL Open Universiteit • Heerlen et les premières cités de mineurs, Morgenster et Oranje-Nassau I
+1 NOTE https://www.ou.nl/web/mijn-stad/thema-3-de-eerste-uitbouw
+0 @SMGS9@ SOUR
+1 TITL Het Land van Herle • Plan annoté de 1919, la cité de Morgenster près de la voie de Sittard, vue 12
+1 NOTE https://www.landvanherle.nl/editie/1993/199310.pdf#page=12
+0 @SMGS10@ SOUR
+1 TITL Marcel J. M. Put • Les maisons de Morgenster et les deux pompes du quartier, Het Land van Herle, 1993, vue 15
+1 NOTE https://www.landvanherle.nl/editie/1993/199310.pdf#page=15
+0 @SMGS11@ SOUR
+1 TITL Marcel J. M. Put • Témoignage de Theodorus Vianen sur les familles du quartier entre 1905 et 1907, vue 17
+1 NOTE https://www.landvanherle.nl/editie/1993/199310.pdf#page=17
+0 @SMGS12@ SOUR
+1 TITL Het Land van Herle • Photographie aérienne de Morgenster, vue 18
+1 NOTE https://www.landvanherle.nl/editie/1993/199310.pdf#page=18
+0 @SMGS13@ SOUR
+1 TITL Het Land van Herle • La disparition de la cité en 1962, vue 21
+1 NOTE https://www.landvanherle.nl/editie/1993/199310.pdf#page=21
+0 @SMGS15@ SOUR
+1 TITL Marcel J. M. Put • Les constructions et le plan des maisons à Morgenster, 1993, vue 14
+1 NOTE https://www.landvanherle.nl/editie/1993/199310.pdf#page=14
+0 @SMGS16@ SOUR
+1 TITL Historisch Centrum Limburg • Heerlen, photographie n° 6985 du 8 juin 1962, la démolition à Morgenster
+1 NOTE https://historischcentrumlimburg.nl/bronnen/archieven/archieven-heerlen?mivast=1540&mizig=247&miadt=62&miview=ldt&milang=nl&misort=plaatsnaam%7Cdesc&mizk_alle=Morgenster&micode=328-003&minr=1258724&miaet=14
+0 @SMGS18@ SOUR
+1 TITL De archieven in Limburg • Heerlen, registres de population de 1862 à 1910, index de F. J. H. Peters, p. 122–123
+1 NOTE https://www.dbnl.org/arch/hust004arch14_01/pag/hust004arch14_01.pdf#page=148
+0 @SMGS19@ SOUR
+1 TITL Historisch Centrum Limburg • Heerlen, fonds de l’administration communale 015-02, 1852–1912
+1 NOTE https://historischcentrumlimburg.nl/bronnen/archieven/archieven-heerlen?mivast=1540&mizig=210&miadt=62&miview=inv2&milang=nl&micode=015-02
+0 @SAPR1@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 3620, Peterstal, n° 38 et 39, comparaison de la graphie des jours de mai 1812
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-489111-22
+0 @SAPR2@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 3621, Peterstal, seconde entrée à gauche, baptême n° 18 d’A. Maria Armbruster, 17 février 1816
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-489112-37
+0 @SAPR3@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 3621, Peterstal, table de 1816, Armbruster A. Maria en tête à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-489112-44
+0 @SAPR4@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 3621, Peterstal, table des décès d’enfants, 1815
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-489112-30
+0 @SAPR5@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 3621, Peterstal, table des décès d’enfants, 1816
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-489112-59
+0 @SAPR6@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 3621, Peterstal, table des décès d’enfants, 1817
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-489112-83
+0 @SAPR7@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 3621, Peterstal, table des décès d’enfants, 1818
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-489112-119
+0 @SAPR8@ SOUR
+1 TITL Filae • Mariage de Jakob Späth et A. Maria Armbruster, recherche avec les noms du couple et l’année 1839
+1 NOTE https://www.filae.com/search?ln=Sp*th&pln=Armbruster&pfn=Anna+Maria&sy=1839&ey=1839&yf=5
+0 @SAPR9@ SOUR
+1 TITL Filae • Baptême d’Anna Maria Armbruster, avec Johannes et le nom Boschert en 1816
+1 NOTE https://www.filae.com/search?ln=Armbruster&fn=Anna+Maria&ffn=Johannes&mln=Boschert&sy=1816&ey=1816&yf=5
 0 TRLR

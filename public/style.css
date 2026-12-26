@@ -437,6 +437,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .rose-family .rose-level.probable:before,.rose-family .rose-level.probable:after{border-left-style:dashed}
 .rose-family .walter-1905{border:1px solid var(--line);border-radius:6px;background:var(--field);padding:10px 12px;font-weight:600;line-height:1.35}
 .walter-1905 svg,.walter-news svg{width:15px;height:15px;vertical-align:middle}
+.walter-news>a::before,.walter-news>a::after{display:none}
+.walter-news>a{display:inline-block;margin-top:8px}
 .walter-news ol{list-style:none;padding:0 6px;margin:12px 0 4px}
 .walter-news li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;padding-top:12px;border-top:1px solid var(--line);overflow-wrap:anywhere}
 .walter-news li b{font:600 20px/1.1 var(--big);color:var(--muted)}

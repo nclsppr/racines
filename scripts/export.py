@@ -382,7 +382,7 @@ other_children = [
     (940020,10,'Johann','BREYER','M','13 JUN 1887','Wadgassen (Sarre)','KG7 KG8 KG14',True,'Le premier Johann meurt en août 1887. Un second enfant reçoit le même prénom en 1888.'),
     (940021,10,'Johann','BREYER','M','6 APR 1888','Wadgassen (Sarre)','KG7 KG8 KG15',True,'Second Johann dans la notice n° 4596. La naissance de Karl Johann à Falck en 1903 est distincte.'),
     (940001,10,'Karl Johann','BREYER','M','13 JUN 1903','Falck','BR29 BR30',False,'Déclaré le 19 juin. Le père Christian, mineur, signe.'),
-    (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','NL1 BR44 BR45 FI29 LB1 LB2',False,'Naissance n° 70 aux Pays-Bas. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.'),
+    (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','MGS0 MGS2 MGS6 NL1 BR44 BR45 FI29 LB1 LB2',False,'Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen. Christian, 48 ans, mineur, signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.'),
     (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','BR37 LB1 FI24 BR41 BR42 FI31 BRR8 BRR9 BRR20 BRR22 BRR23 BREI2000 BR7',True,'Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer.'),
     (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24 BR31 BRR3 BRR10 BRR11 BRR15 BRP13 BRP14',True,'Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. En 1937 et 1939, il figure parmi les assesseurs du comité. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer.'),
     (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','BR38 LB1 FI24 MID1 BR31 BRR4 BRR5 BRR16 BRR17 BR7 BREI1994',True,'Naissance n° 115 dans la table de Freyming. Les deux mariages avec Elfriede Hildegarde Schmitt puis Alphonsine Françoise Martine ressortent avec le nom Trunzler pour sa mère. La filiation reste à contrôler dans les actes.'),
@@ -562,7 +562,13 @@ for n in sorted(ppl):
     if n==23:event('BURI','19 JUL 1937','Merlebach',['BMP8','BMP9','BMP11'])
     if n==44:occupation('Journalier',['NK1','NK2'],'15 NOV 1871','Merlebach')
     if n==22:occupation('Mineur',['BR14'],'12 APR 1894','Merlebach')
-    if n==24:occupation('Mineur',['LY23','LY52'],'2 JAN 1904','Sainte-Marie-aux-Chênes')
+    if n==24:
+        occupation('Mineur',['LY23','LY52'],'2 JAN 1904','Sainte-Marie-aux-Chênes')
+        raw('1 EVEN')
+        raw('2 TYPE Fin des obligations militaires')
+        raw('2 DATE 10 NOV 1928')
+        text_line(2,'NOTE','Metz, matricule 538, classe 1899. Une annotation distincte et non datée mentionne sept enfants vivants. Les prénoms ne sont pas donnés.')
+        cite(['LY52'],2)
     if n==25:occupation('Domestique',['LY23'],'2 JAN 1904','Sainte-Marie-aux-Chênes')
     if n==44:
         occupation('Terrassier',['KA1'],'12 MAY 1859','Merlebach')
@@ -584,6 +590,8 @@ for n in sorted(ppl):
     if n==20:
         occupation('Mineur',['DU4'],'9 SEP 1897','Fahrn (Allemagne)')
         occupation('Mineur',['BR29'],'19 JUN 1903','Falck')
+        occupation('Mineur',['MGS0'],'27 FEB 1907','Heerlen, Limbourg, Pays-Bas')
+    if n in (20,21):event('RESI','27 FEB 1907','Heerlen, Limbourg, Pays-Bas',['MGS0'])
     if n in (84,168,338,676,1352):occupation(p['occupation'],['TJ'+str(n)])
     if n==181:occupation('Ménagère',['VA7'],'1844','Großrosseln (Sarre)')
     if n in (358,359):occupation(p['occupation'],['RM4'])
@@ -976,7 +984,10 @@ for i,f,given,sex,birth,death,town,ref in collateral:
     cite(refs)
 for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     person(i,given,surname,sex,private=False)
-    if birth or i==940016:event('BIRT',birth,town,refs.split())
+    if i==940002:
+        event('BIRT',birth,town,['MGS0','NL1','MGS2'])
+        text_line(2,'NOTE','Naissance à cinq heures du matin au n° 183, à Morgenster. Le père signe Breyer. Le registre écrit Breijer.')
+    elif birth or i==940016:event('BIRT',birth,town,refs.split())
     if i in (940022,940023,940024):
         event('BAPM',{940022:'22 DEC 1664',940023:'9 OCT 1667',940024:'28 OCT 1670'}[i],town,refs.split())
     if i in (940025,940031,940032):
@@ -1077,9 +1088,18 @@ relative_birth_refs.update({
     965801:['MFR60','MFR62'],965802:['MFR61','MFR62']
 })
 relative_death_refs.update({960273:['MKP5','MKP6'],960274:['MFR54'],965785:['MFR4','MFR41'],965790:['MFR13']})
+relative_birth_refs.update({965807:['KTC12'],965808:['KTC17','KTC7'],965809:['KTC18','KTC10']})
+relative_death_refs.update({965453:['APC19','APC20'],965808:['KTC17'],965809:['KTC18'],965811:['KTC0']})
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not birth) and not death)
+    if i==965808:
+        raw('1 EVEN')
+        raw('2 TYPE Médaille de bronze de la Famille française')
+        raw('2 DATE BEF 26 APR 1953')
+        text_line(2,'PLAC',place('Thionville'))
+        text_line(2,'NOTE','Le journal du 25 avril 1953 attribue cinq enfants à Germaine Kintzig née Crouvoisier. Identification avec la mariée de 1941 à confirmer.')
+        cite(['KTC1'],2)
     if i in (965779,965780):
         event('NATU','13 DEC 1927',refs=['HWM1','HWM2','HWM3','HWM4'])
         text_line(2,'NOTE','BB/34/460, document 65, feuille 7. Dossier 38999 X 27, BB/11/10494.')
@@ -1492,6 +1512,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','4 germinal an III. La pièce de divorce est citée dans le mariage de Metz.')
     if f==968309:text_line(2,'NOTE','8 pluviôse an V.')
     if f in (964239,964240) or 964244<=f<=964252:text_line(2,'NOTE','Mariage à confirmer sur le registre.')
+    if f in (964274,964275):text_line(2,'NOTE','Lieu et année d’après l’index du mariage. Identités et filiations à vérifier dans le registre.')
+    if f==964275:text_line(1,'NOTE','Le faire-part nomme Marcel et sa sœur Paulette. Le prénom de leur mère reste à vérifier.')
     if f==960086:text_line(1,'NOTE','Léon est le seul des sept dont la table de naissance nomme les parents. Les six autres filiations restent à vérifier.')
     if f==964267:text_line(1,'NOTE','Marie Joséphine Schwartz figure comme ex-conjointe au décès de Jean Pierre Mank.')
     if f==964268:text_line(1,'NOTE','Prénoms du couple proposés à partir du relevé de 1910. Nom de Barbe à établir.')
@@ -1620,7 +1642,7 @@ for (dad,mum),kids in links.items():
         cite(['FOS1','FAM2','LY4','LY61','LV1'])
     if key==10:
         text_line(1,'NOTE','Le registre de Saint-Jean de Hamborn nomme les parents de Guillaume au baptême du 9 septembre 1897. Sa date de naissance concorde avec le dossier français de naturalisation.')
-        cite(['DU4','AN1','BR4','BR5','FI21','FI22','FI23','BR29','NL1'])
+        cite(['DU4','AN1','BR4','BR5','FI21','FI22','FI23','BR29','NL1','MGS0'])
     if key==12:
         text_line(1,'NOTE','Seul le mariage du couple en 1904 est établi. Parents probables d’Émile selon les tables et les rôles dans les mariages de 1928.')
         cite(['LY1','LY73','FI18','FI19','FI20'])
