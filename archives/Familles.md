@@ -1712,9 +1712,9 @@ Sources · [EYW5](https://archives67.alsace.eu/ark:/78665/1931615/img:FRAD067_00
 
 ### Les Bircker du Tyrol et les Sins de Bavière
 
-Un même couple du Tyrol apparaît à deux endroits dans l’arbre d’Éric Pfeiffer. Elias Bircker et Marie Zelf auraient eu deux fils, Mathias, charpentier à Weyer, et Veit, maire de Siewiller. Leurs épouses Marie Anne Élisabeth et Agnès Sins seraient sœurs, filles de Georges Sins et de Marie Geyer. Le relevé donne 1645 pour les deux hommes, dans deux localités différentes. Les registres de Landeck, See et Weyer devront départager les hypothèses.
+Deux chemins proposés pour remonter de Marie Kupper aux Bircker passent par Mathias, charpentier de Weyer, et Veit, maire de Siewiller selon Éric Pfeiffer. Leurs épouses seraient les sœurs Sins. En remontant encore, on arrive chez Elias Pircher et Maria Zalfin au Tyrol. Leurs enfants sont bien inscrits dans les registres de See. Lequel est passé en Alsace ? Les actes retrouvés laissent la question ouverte.
 
-Sources · [EP2946](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=mathias) · [EP2947](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=marie+anne+elisabeth) · [EP3000](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=veit) · [EP3001](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=agnes) · [EP6000](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=elias) · [EP6001](https://gw.geneanet.org/pfeiffer27?lang=fr&n=zelf&p=marie) · [EP6002](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&oc=1&p=georges) · [EP6003](https://gw.geneanet.org/pfeiffer27?lang=fr&n=geyer&p=marie)
+Sources · [EP2946](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=mathias) · [EP2947](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=marie+anne+elisabeth) · [EP3000](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=veit) · [EP3001](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=agnes) · [EP6000](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=elias) · [EP6001](https://gw.geneanet.org/pfeiffer27?lang=fr&n=zelf&p=marie) · [EP6002](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&oc=1&p=georges) · [EP6003](https://gw.geneanet.org/pfeiffer27?lang=fr&n=geyer&p=marie) · [TYS2](https://matriken.tirol.gv.at/view/575149) · [TYS4](https://matriken.tirol.gv.at/view/575154) · [TYS5](https://matriken.tirol.gv.at/view/575064) · [TYS7](https://matriken.tirol.gv.at/view/575065) · [TYS16](https://matriken.tirol.gv.at/view/576928)
 
 ### De Siewiller à la verrerie de Munzthal
 
@@ -2093,6 +2093,180 @@ Sources · [ESC13](https://archives67.alsace.eu/ark:/78665/1931933/dao/0/2) · [
 Au mariage de Catherine Schneider, en 1812, sa naissance est datée du 30 juin 1788. Le curé qui l’a baptisée le 4 juillet a laissé une autre indication. Elle était née le 2 juillet à dix heures du soir. On retrouve les mêmes parents à Eywiller, Nicolas Schneider, cultivateur, et Jeanne. Le nom de Jeanne s’écrit Carbon au baptême, Karbon au mariage et Karbung au décès de Catherine.
 
 Sources · [EYW10](https://archives67.alsace.eu/ark:/78665/1931616/dao/0/38) · [EYW7](https://archives67.alsace.eu/ark:/78665/1932691/img:FRAD067_0098NUM13601010_3) · [EYW9](https://archives67.alsace.eu/ark:/78665/1932846/img:FRAD067_0098NUM13602230_4)
+
+### Quatre enfants sur les fonts de See
+
+À Noël 1643, Christina reçoit à See le prénom de sa marraine. Le curé nomme son père, Elias Pircher, et sa mère, Maria Zalfin. En remontant de sept pages, on trouve déjà Anna, fille d’Elias et de son épouse Maria, en septembre 1642. Viennent ensuite Matthäus en 1645 et Jacob en 1648. Pour Yvette Breyer, la question est de savoir si l’un de ces garçons a rejoint l’Alsace. La famille de See est bien attestée. Le voyage reste à documenter.
+
+Sources · [TYS4](https://matriken.tirol.gv.at/view/575154) · [TYS2](https://matriken.tirol.gv.at/view/575149) · [TYS3](https://matriken.tirol.gv.at/view/575151) · [TYS5](https://matriken.tirol.gv.at/view/575064) · [TYS6](https://matriken.tirol.gv.at/view/575060) · [TYS7](https://matriken.tirol.gv.at/view/575065) · [TYS1](https://matriken.tirol.gv.at/view/576275) · [EP2946](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=mathias)
+
+### Une date de mariage que Noël dément
+
+L’arbre d’Éric Pfeiffer donne le 1ᵉʳ avril 1644 à Landeck pour les noces d’Elias Bircker et de Marie Zelf. Or à See, le prêtre écrit déjà « et uxori suae », et à son épouse, en 1642 puis en 1643. La page d’avril 1644 à Landeck concerne d’autres couples. À See, la série conservée des mariages ne commence que vers 1650. La paroisse mère, Serfaus, offre une autre piste. Un 1ᵉʳ avril se lit bien dans la famille, vingt ans plus tard, au décès de Maria.
+
+Sources · [TYS2](https://matriken.tirol.gv.at/view/575149) · [TYS4](https://matriken.tirol.gv.at/view/575154) · [EP6000](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=elias) · [EP6001](https://gw.geneanet.org/pfeiffer27?lang=fr&n=zelf&p=marie) · [TYS14](https://matriken.tirol.gv.at/view/367448) · [TYS50](https://www.tirol.gv.at/kunst-kultur/landesarchiv/archivbestaende/kirchenmatriken/) · [TYS51](https://data.matricula-online.eu/en/oesterreich/tirol/serfaus-dioezese-innsbruck/) · [TYS8](https://matriken.tirol.gv.at/view/576353)
+
+### Ce que le curé raconte d’Elias
+
+Le 1ᵉʳ avril 1664, Maria Zalfin est inscrite dans le livre des morts de See comme épouse d’Elias Pircher. Elias lui survit près de vingt ans. Le 24 février 1684, le prêtre le qualifie de « senior huius curatiae ». Il semble ajouter que la nature, en raison de son grand âge, lui avait déjà fermé les yeux de son vivant. Il indique le cimetière de Saint-Sébastien. Cette évocation d’un vieil homme ne suffit pas à lui donner un âge précis.
+
+Sources · [TYS9](https://matriken.tirol.gv.at/view/576329) · [TYS8](https://matriken.tirol.gv.at/view/576353) · [TYS48](https://data.matricula-online.eu/de/oesterreich/tirol/see-dioezese-innsbruck/) · [EP6000](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=elias)
+
+### Un baptême au Tyrol, un charpentier à Weyer
+
+Le 10 septembre 1645 a longtemps figuré comme jour de naissance de Mathias Bircker, charpentier mort à Weyer selon le relevé familial. Dans la paroisse de Landeck, les inscriptions de septembre passent du 7 au 29. C’est à See, dans le même district, que figure le 10. Les deux photographies de la page 31 montrent le baptême de Matthäus. Nous gardons une fiche pour l’enfant et une pour le charpentier dans l’attente d’un acte alsacien qui désignerait Elias ou le village de See.
+
+Sources · [TYS5](https://matriken.tirol.gv.at/view/575064) · [TYS6](https://matriken.tirol.gv.at/view/575060) · [TYS13](https://matriken.tirol.gv.at/view/364702) · [TYS1](https://matriken.tirol.gv.at/view/576275) · [EP2946](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=mathias) · [TYS7](https://matriken.tirol.gv.at/view/575065)
+
+### En 1664, deux mariés donnent le prénom d’Elias
+
+Le 7 janvier à See, Andreas, fils légitime d’Elias Pircher et Maria Zalfin, épouse Maria Spanerin, fille de Christian. Joannes Mayr, Blasius Stanger et Joannes Chrismer assistent aux noces. Le 27 novembre, deux pages plus loin, le curé unit Simon Pircher et Maria Waibl. Il nomme Elias comme père de Simon et feu Michael comme père de la mariée. Il ne donne pas la mère de Simon. Celui-ci pourrait donc être un frère d’Andreas.
+
+Sources · [TYS16](https://matriken.tirol.gv.at/view/576928) · [TYS19](https://matriken.tirol.gv.at/view/576847) · [TYS17](https://matriken.tirol.gv.at/view/576280) · [TYS18](https://matriken.tirol.gv.at/view/576889) · [TYS20](https://matriken.tirol.gv.at/view/576849) · [TYS15](https://matriken.tirol.gv.at/view/576277)
+
+### Quatre fils de Pians retrouvés à Grins
+
+Pour suivre Andreas et Maria après leurs noces de See, il faut ouvrir les registres de Grins. En 1667, le prêtre situe le couple à Pians quand il baptise Thomas. Pour Magnus en 1669, il ajoute « omnes ex Pians », tous de Pians. Le parrain des deux garçons se prénomme Thomas. Dans le volume suivant, un Joannes de Pians tient sur les fonts Andreas en 1673, puis Franciscus en 1675. Les quatre actes redonnent les noms des époux.
+
+Sources · [TYS42](https://matriken.tirol.gv.at/view/225058) · [TYS43](https://matriken.tirol.gv.at/view/225065) · [TYS44](https://matriken.tirol.gv.at/view/225061) · [TYS46](https://matriken.tirol.gv.at/view/225249) · [TYS95](https://matriken.tirol.gv.at/view/225253) · [TYS41](https://matriken.tirol.gv.at/view/226446) · [TYS94](https://matriken.tirol.gv.at/view/226449) · [TYS49](https://data.matricula-online.eu/de/oesterreich/tirol/grins-dioezese-innsbruck/) · [TYS16](https://matriken.tirol.gv.at/view/576928)
+
+### Deux Maria dans la table de Grins
+
+La table des baptêmes renvoie à deux Maria Spaner. Celle de la page 58 est fille de Nikolaus et d’Eva. Celle de la page 76 a pour parents Christian Spanner et Agatha, à Pians. Baptisée en septembre 1643, elle aurait vingt ans aux noces de janvier 1664. C’est une bonne candidate pour l’épouse d’Andreas, dont le père s’appelle bien Christian. Un prénom manque pour clore l’enquête. Le curé n’a pas nommé la mère de la mariée.
+
+Sources · [TYS108](https://matriken.tirol.gv.at/view/225118) · [TYS109](https://matriken.tirol.gv.at/view/225116) · [TYS113](https://matriken.tirol.gv.at/view/225119) · [TYS110](https://matriken.tirol.gv.at/view/226482) · [TYS112](https://matriken.tirol.gv.at/view/225109) · [TYS16](https://matriken.tirol.gv.at/view/576928) · [TYS17](https://matriken.tirol.gv.at/view/576280)
+
+### Maria Spissin, marraine à Pians
+
+À Pians, la marraine de Maria en 1643 paraît se nommer Maria Spissin. On retrouve ce nom le 9 février 1646 au baptême d’Apollonia, fille de Christian et d’Agatha. Les actes suivants réservent une surprise. La marraine est la même, le prénom de la mère a changé. Le registre de mariages présente un saut apparent de 1635 à 1642. Le nom de naissance d’Agatha reste à trouver.
+
+Sources · [TYS114](https://matriken.tirol.gv.at/view/225127) · [TYS108](https://matriken.tirol.gv.at/view/225118) · [TYS115](https://matriken.tirol.gv.at/view/225147) · [TYS116](https://matriken.tirol.gv.at/view/227215) · [TYS117](https://matriken.tirol.gv.at/view/227218)
+
+### De Glittstein à Rauth, un meunier puis une meunière
+
+Le 17 août 1665, le prêtre inscrit Bernardus, fils de Simon Pircher et Maria Waiblin à Glittstein. Le parrain Christophorus est meunier. Deux ans après, le 17 octobre 1667, Ursula a pour marraine une meunière nommée Helena. Cette fois le curé écrit « in Rauth ». L’inventaire diocésain de See décrit ces deux hameaux de la commune de Kappl vers 1880. Les actes du XVIIᵉ siècle permettent de suivre la famille d’un lieu à l’autre.
+
+Sources · [TYS21](https://matriken.tirol.gv.at/view/575105) · [TYS22](https://matriken.tirol.gv.at/view/575109) · [TYS48](https://data.matricula-online.eu/de/oesterreich/tirol/see-dioezese-innsbruck/) · [TYS18](https://matriken.tirol.gv.at/view/576889)
+
+### L’enfant sans prénom du livre des morts
+
+Entre les mentions de mai et de septembre 1668, le curé note la sépulture d’un petit garçon de Simon Pircher et Maria Waiblin. Il ne donne ni âge ni prénom. Bernardus, baptisé en 1665, pourrait être cet enfant. Plus loin dans le livre des baptêmes apparaissent Sebastian en 1670, Sabina en 1672 et Martin en 1675. Cinq enfants sont ainsi connus par leur prénom. La sépulture ne permet pas d’en compter un sixième.
+
+Sources · [TYS23](https://matriken.tirol.gv.at/view/576356) · [TYS21](https://matriken.tirol.gv.at/view/575105) · [TYS22](https://matriken.tirol.gv.at/view/575109) · [TYS24](https://matriken.tirol.gv.at/view/575117) · [TYS25](https://matriken.tirol.gv.at/view/575124) · [TYS26](https://matriken.tirol.gv.at/view/575129)
+
+### Christina et Matthäus, des prénoms partagés
+
+En 1643 la petite Christina Pircher reçoit le prénom de sa marraine, épouse de Matthäus Zangerle. Au baptême suivant le parrain, Matthäus Zangerle, partage à son tour son prénom avec le filleul. Un parrain de même nom figure en 1648 chez Jacob. C’est au décès du 30 mai 1675 que l’on retrouve une Christina, épouse de Matthäus Zangerle, avec son propre nom, Crismerin. Ce voisinage des deux familles n’établit aucun lien de sang.
+
+Sources · [TYS4](https://matriken.tirol.gv.at/view/575154) · [TYS5](https://matriken.tirol.gv.at/view/575064) · [TYS7](https://matriken.tirol.gv.at/view/575065) · [TYS30](https://matriken.tirol.gv.at/view/576326)
+
+### Le jour des Rois chez les Zangerle
+
+Le 6 janvier 1647, jour de l’Épiphanie, le fils de Matthäus Zangerle et de Christina est baptisé Balthasar. On retrouve ce couple aux baptêmes de Joannes en 1637, de Christophorus en 1641 et de Georgius en 1644. Ces quatre enfants situent les parents à See au temps où les Pircher les choisissent vraisemblablement pour parrains. Un Matthäus Zangerle meurt en juillet 1684. Le curé ne dit pas qui était son épouse.
+
+Sources · [TYS12](https://matriken.tirol.gv.at/view/575067) · [TYS31](https://matriken.tirol.gv.at/view/575142) · [TYS32](https://matriken.tirol.gv.at/view/575148) · [TYS33](https://matriken.tirol.gv.at/view/575156) · [TYS34](https://matriken.tirol.gv.at/view/576331) · [TYS30](https://matriken.tirol.gv.at/view/576326)
+
+### Jacob, le fils de Christian
+
+Le 20 mai 1692, Jacob épouse Veronica Baldaufin. Son nom commence apparemment par un B et se lit peut-être Bircker ou Bireker. Juste après, le prêtre écrit Christian Pircher et Eva Stangerin comme parents. On les retrouve au baptême de Jacob le 17 juillet 1666. Ces deux actes distinguent le marié du Jacob d’Elias baptisé en 1648. Ils montrent aussi pourquoi les deux initiales B et P méritent d’être cherchées dans les registres.
+
+Sources · [TYS99](https://matriken.tirol.gv.at/view/576908) · [TYS100](https://matriken.tirol.gv.at/view/576870) · [TYS101](https://matriken.tirol.gv.at/view/575108) · [TYS7](https://matriken.tirol.gv.at/view/575065) · [TYS15](https://matriken.tirol.gv.at/view/576277)
+
+### Parrains à tour de rôle
+
+Le 29 avril 1694, Sebastian, fils de Simon et de Maria, épouse à See une Maria dont les actes suivants permettent de lire le nom, probablement Pfundin. Leur fils Jacobus a pour parrain Jacob Pircher en 1695, leur fille Caecilia pour marraine Veronica Baldaufin en 1697. En janvier 1699, le couple Jacob et Veronica confie à son tour un fils à un parrain nommé Sebastian Pircher. Les trois actes dessinent des liens entre les deux maisons. Aucun ne donne un degré de parenté.
+
+Sources · [TYS47](https://matriken.tirol.gv.at/view/576941) · [TYS102](https://matriken.tirol.gv.at/view/575344) · [TYS103](https://matriken.tirol.gv.at/view/575349) · [TYS104](https://matriken.tirol.gv.at/view/575355) · [TYS99](https://matriken.tirol.gv.at/view/576908) · [TYS24](https://matriken.tirol.gv.at/view/575117)
+
+### Trois Simon dans un seul registre
+
+Le 30 janvier 1652, Simon, fils d’Hilarius, épouse Catharina Pöll. En 1664, Simon, fils d’Elias, épouse Maria Waibl. À la page 252, le mari d’Anna Stark est encore un Simon, fils de Christian et d’Eva. Dans ce dernier foyer on rencontre aussi un Andreas, qu’il faut distinguer du mari de Maria Spaner. Ici, le prénom d’un parent vaut parfois davantage que la ressemblance du nom.
+
+Sources · [TYS27](https://matriken.tirol.gv.at/view/576913) · [TYS18](https://matriken.tirol.gv.at/view/576889) · [TYS28](https://matriken.tirol.gv.at/view/576903) · [TYS29](https://matriken.tirol.gv.at/view/576910) · [TYS16](https://matriken.tirol.gv.at/view/576928)
+
+### Mathias ou Matthäus, ce que change le latin
+
+Dans un autre foyer de See, le père de Bartholomäus, Constantinus et Jacob apparaît sous la forme « Mathiae Pircher ». Au mariage de Jacob en 1661, le curé écrit « Matthæi Pircher » et nomme aussi Eva Palin. La même forme revient à la sépulture d’Eva en 1667. On peut donc rencontrer les deux prénoms à propos d’une même famille. Cette variation rend le rapprochement avec Mathias de Weyer possible, sans le démontrer.
+
+Sources · [TYS31](https://matriken.tirol.gv.at/view/575142) · [TYS35](https://matriken.tirol.gv.at/view/575146) · [TYS36](https://matriken.tirol.gv.at/view/575145) · [TYS37](https://matriken.tirol.gv.at/view/576925) · [TYS23](https://matriken.tirol.gv.at/view/576356) · [TYS38](https://matriken.tirol.gv.at/view/575104) · [EP2946](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=mathias)
+
+### Trois précautions pour suivre Matthäus
+
+Un Matthäus Pircher devient parrain à See en 1672. Un homme du même nom est inscrit comme vénérable vieillard en avril 1700. Un autre encore, Mathias, se marie en janvier 1712. Celui-là est fils de Bartholomeus et de Maria. Leur mariage de 1673 et un baptême de février 1688 éclairent son identité. À Grins, le Matthäus de 1665 est fils de Johannes et de Maria Schmidin. Aucune de ces mentions ne suit avec certitude le garçon d’Elias.
+
+Sources · [TYS39](https://matriken.tirol.gv.at/view/576339) · [TYS40](https://matriken.tirol.gv.at/view/575122) · [TYS96](https://matriken.tirol.gv.at/view/576955) · [TYS97](https://matriken.tirol.gv.at/view/576895) · [TYS98](https://matriken.tirol.gv.at/view/575507) · [TYS45](https://matriken.tirol.gv.at/view/225205) · [TYS43](https://matriken.tirol.gv.at/view/225065)
+
+### Un Vitus chez Anna Zalfin
+
+Anna Zalfin et Blasius Spaner font baptiser à See Christina en 1637, Eva en 1639, Vitus en 1641, Anton en 1643, Elisabeth en 1645 et Barbara en 1648. L’entrée de Barbara précède celle de Jacob, fils de Maria Zalfin. Les deux femmes portent le même nom. Le registre ne les dit pas sœurs. Et le petit Vitus a ses propres parents, ce qui empêche de l’attribuer à Elias sous le prénom de Veit.
+
+Sources · [TYS105](https://matriken.tirol.gv.at/view/576276) · [TYS31](https://matriken.tirol.gv.at/view/575142) · [TYS106](https://matriken.tirol.gv.at/view/575147) · [TYS3](https://matriken.tirol.gv.at/view/575151) · [TYS107](https://matriken.tirol.gv.at/view/575155) · [TYS10](https://matriken.tirol.gv.at/view/575063) · [TYS7](https://matriken.tirol.gv.at/view/575065)
+
+### Agatha ou Elisabeth à Pians
+
+À partir de novembre 1650, un Christian Spanner dit junior figure à Pians avec un prénom de mère abrégé. Le baptême de Francisca Romana en 1652, puis celui de Claudia en 1654 éclairent la lecture. Il s’agit vraisemblablement d’Elisabeth. La même abréviation revient en 1658 chez Caspar. Maria Spissin continue à paraître comme marraine. Christian a pu se remarier, mais deux hommes de même nom ont aussi pu vivre au village.
+
+Sources · [TYS118](https://matriken.tirol.gv.at/view/225154) · [TYS119](https://matriken.tirol.gv.at/view/225167) · [TYS115](https://matriken.tirol.gv.at/view/225147) · [TYS120](https://matriken.tirol.gv.at/view/225180) · [TYS108](https://matriken.tirol.gv.at/view/225118) · [TYS114](https://matriken.tirol.gv.at/view/225127)
+
+### À la recherche de Veit Bircker
+
+Les arbres situent la naissance de Veit en 1645, en 1647 ou vers 1655. Sur les pages de 1645 à See on retrouve Matthäus, sans autre garçon nommé Veit ou Vitus Pircher. En 1647, le registre compte à peine trois entrées avant un saut de plusieurs mois. Du côté alsacien, Éric Pfeiffer attribue à Veit le titre de maître des grandes œuvres et les fonctions de maire de Siewiller de 1684 à 1690. Un acte le disant originaire de See ferait le lien entre ces deux récits.
+
+Sources · [TYS5](https://matriken.tirol.gv.at/view/575064) · [TYS10](https://matriken.tirol.gv.at/view/575063) · [TYS11](https://matriken.tirol.gv.at/view/575061) · [TYS12](https://matriken.tirol.gv.at/view/575067) · [TYS7](https://matriken.tirol.gv.at/view/575065) · [EP3000](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=veit) · [TYS52](https://genealogie.ott-masson.fr/ged2web/p000003l.htm#I303446) · [TYS59](https://ancestors.familysearch.org/en/G2M3-D97/maria-friedrich-1655-1683)
+
+### Qui était la mère d’Henri Bircker ?
+
+La naissance estimée d’Henri, vers 1678, précède de cinq ans l’union que l’arbre d’Éric Pfeiffer donne à ses parents Veit et Agnès Sins. Une première épouse apparaît chez OTT-MASSON et sur FamilySearch. Marie Friedrich, de Siewiller, aurait épousé Veit en 1674. La chronologie favorise cette piste. Les fiches sans acte joint peuvent venir d’une même information recopiée. La place de la mère d’Henri reste donc incertaine.
+
+Sources · [TYS54](https://genealogie.ott-masson.fr/ged2web/p000003k.htm#I303449) · [TYS52](https://genealogie.ott-masson.fr/ged2web/p000003l.htm#I303446) · [TYS53](https://genealogie.ott-masson.fr/ged2web/p00000ds.htm#I303448) · [TYS58](https://ancestors.familysearch.org/en/LBZ2-DRD/heinrich-bircker-1678-1742) · [TYS59](https://ancestors.familysearch.org/en/G2M3-D97/maria-friedrich-1655-1683) · [TYS80](https://www.filae.com/search?ln=Bircker&fn=Henri&ffn=Veit) · [TYS81](https://www.filae.com/search?ln=Bircker&fn=Henri&ffn=Veit&mln=Sins) · [TYS82](https://www.filae.com/search?ln=Bircker&fn=Henri&ffn=Veit&mln=Friedrich) · [EP1500](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&oc=1&p=henri) · [EP3001](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=agnes)
+
+### Un mariage à chercher sous le nom de Bockenheim
+
+La date à contrôler est le 20 mai 1674, sous le nom de Bockenheim, aujourd’hui Bouquenom à Sarre-Union. Le centre de généalogie de l’Alsace Bossue a dépouillé les familles de Sarre-Union depuis 1596. Une autre piste mène en Moselle, aux minutes des notaires Abt et Willermuth, conservées sous la cote 3 E 7263 pour 1670 à 1698. Si un contrat existe, il pourrait nommer les parents ou l’origine des époux.
+
+Sources · [TYS52](https://genealogie.ott-masson.fr/ged2web/p000003l.htm#I303446) · [TYS69](https://www.sarre-union.fr/histoire/) · [TYS111](https://sites.google.com/view/espacecultureldutemple/le-centre-de-g%C3%A9n%C3%A9alogie/publications) · [TYS62](https://www.gen-roms.de/index.php/downloads/elsass-downloads/15-francais.html?download=1%3Aalsacebossue#page=2) · [TYS68](https://genealogie-metz-moselle.fr/wp-content/uploads/2024/08/Texte-JL-CALBAT-GeneActu-aout-2024.pdf#page=11)
+
+### Un autre Matheus, fils de Veit et d’Agnès
+
+Deux relevés de baptême de 1684 associent un garçon et ses parents. Dans l’un, Matheus est fils de Veit et d’Agnès. Dans l’autre, Mathaeus est fils de Veil et d’Agnès. Il s’agit vraisemblablement d’un même acte. OTT-MASSON précise le 13 avril à Weyer. La commune et le nom de naissance de la mère restent à contrôler. Même confirmé, cet acte n’indiquerait pas qui a mis au monde Henri plusieurs années plus tôt.
+
+Sources · [TYS77](https://www.filae.com/search?ln=Bircker&fn=Matheus&ffn=Veit&mfn=Agn%C3%A8s&sy=1684&ey=1684&yf=5) · [TYS76](https://www.filae.com/search?ln=Bircker&fn=Mathaeus&ffn=Veil&mfn=Agn%C3%A8s&sy=1684&ey=1684&yf=5) · [TYS78](https://www.filae.com/search?ln=Bircker&fn=Veit&sy=1684&ey=1684&yf=5) · [TYS79](https://www.filae.com/search?ln=Bircker&fn=Mathaeus&ffn=Veil&mfn=Marie&lon=7.16015&lat=48.85484&gid=2967387&fc=PPL&di=3034720&ri=11071622&pn=Weyer%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1684&ey=1684&yf=5) · [TYS56](https://genealogie.ott-masson.fr/ged2web/p0000140.htm#I303447) · [TYS57](https://genealogie.ott-masson.fr/ged2web/p000003l.htm#I303445) · [TYS61](https://www.mairieweyer.fr/historique/)
+
+### Chrisman en 1686, Christine en 1684
+
+Dans le Bas-Rhin, un relevé de baptême de 1686 donne « Chrisman Bircker » pour enfant de Matheus et d’Anna Elisabeth. Ces prénoms rappellent le charpentier et sa femme. Le relevé n’identifie pas la commune ni le nom de naissance de la mère. L’arbre familial situe Christine à Weyer en novembre 1684. Sa sépulture à Veckersviller en 1752 la dit veuve de Mathias Peiffer. Rien n’autorise encore à réunir Chrisman et Christine.
+
+Sources · [TYS91](https://www.filae.com/search?ln=Bircker&fn=Chrisman&ffn=Matheus&mfn=Anna+Elisabeth&sy=1686&ey=1686&yf=5) · [TYS92](https://www.filae.com/search?ln=Bircker&ffn=Matheus&mfn=Anna+Elisabeth&sy=1672&ey=1702&yf=5) · [TYS93](https://www.filae.com/search?ln=Bircker&fn=Christina&ffn=Matheus&sy=1684&ey=1684&yf=5) · [VEC39](https://www.archives57.com/ark:/23948/1154809.1829187/dao/0/122) · [EP1473](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=christine) · [EP2946](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=mathias) · [EP2947](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=marie+anne+elisabeth)
+
+### Deux sœurs venues de Bavière ?
+
+Agnès et Marie Anne Élisabeth Sins seraient filles de Georges Sins et de Marie Geyer. L’arbre propose pour ces derniers le 6 juillet 1647 à Weiler im Allgäu. Or le premier registre des mariages répertorié dans cette paroisse bavaroise débute en 1657. Pour retrouver les deux filles, il reste les compléments des baptêmes de 1640 à 1657 et une table alphabétique. Leur présence dans l’inventaire ne garantit pas que les deux sœurs y figurent.
+
+Sources · [TYS65](https://data.matricula-online.eu/de/deutschland/augsburg/weiler-im-allgau/) · [TYS66](https://data.matricula-online.eu/de/deutschland/augsburg/weiler-im-allgau/1-T/) · [TYS67](https://data.matricula-online.eu/de/deutschland/augsburg/weiler-im-allgau/11-T-R/) · [EP2947](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=marie+anne+elisabeth) · [EP3001](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&p=agnes) · [EP6002](https://gw.geneanet.org/pfeiffer27?lang=fr&n=sins&oc=1&p=georges) · [EP6003](https://gw.geneanet.org/pfeiffer27?lang=fr&n=geyer&p=marie)
+
+### En 1729 le marié a pour parents Henri et Catherine
+
+La recherche du mariage de Jacques Bircker avec une Wagner, en demandant Henri et Catherine pour parents du marié, renvoie Jean Jacques dans les relevés du Bas-Rhin. La recherche au nom de l’épouse donne Anne Marguerite Wagner. Le nom de naissance Buchholtzer pour Catherine est proposé dans les arbres. Le 25 janvier 1729 à Siewiller est la date à vérifier dans le registre.
+
+Sources · [TYS83](https://www.filae.com/search?ln=Bircker&fn=Jacques&pln=Wagner&ffn=Henri&mfn=Catherine&sy=1729&ey=1729&yf=5) · [TYS84](https://www.filae.com/search?ln=Wagner&fn=Anne+Marguerite&pln=Bircker&pfn=Jean+Jacques&sy=1729&ey=1729&yf=5) · [TYS85](https://www.filae.com/search?ln=Bircker&pln=Wagner&ffn=Henri&mln=Buchholtzer&mfn=Catherine&sy=1729&ey=1729&yf=5) · [TYS55](https://genealogie.ott-masson.fr/ged2web/p000003k.htm#I303450) · [TYS63](https://archives67.alsace.eu/ark:/78665/2091272) · [TYS54](https://genealogie.ott-masson.fr/ged2web/p000003k.htm#I303449)
+
+### Le tisserand s’est-il marié deux fois ?
+
+Les arbres associent Jean Jacques Bircker à Anne Marguerite Wagner en 1729 puis à Marie Catherine Baumgarten en 1741. Cette dernière serait la mère de Marie Élisabeth en 1752. Le registre de Siewiller couvre les trois dates. Une mention de veuvage ou des parents de l’époux dans l’acte du 4 juillet 1741 permettrait de réunir les deux foyers. En attendant, le marié de 1729 garde sa propre fiche.
+
+Sources · [TYS87](https://www.filae.com/search?ln=Bircker&pln=Baumgarten&sy=1741&ey=1741&yf=5) · [TYS88](https://www.filae.com/search?ln=Baumgarten&pln=Bircker&sy=1741&ey=1741&yf=5) · [TYS89](https://www.filae.com/search?ln=Bircker&fn=Jean+Jacques&pln=Baumgarten&ffn=Henri&mln=Buchholtzer&sy=1741&ey=1741&yf=5) · [TYS90](https://www.filae.com/search?ln=Bircker&fn=Elisabeth&ffn=Jacques&mln=Baumgarten&sy=1752&ey=1752&yf=5) · [TYS63](https://archives67.alsace.eu/ark:/78665/2091272) · [EP750](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&oc=1&p=jean+jacques) · [EP751](https://gw.geneanet.org/pfeiffer27?lang=fr&n=baumgarten&p=marie+catherine) · [EP375](https://gw.geneanet.org/pfeiffer27?lang=fr&n=bircker&p=marie+elisabeth) · [SIE20](https://archives67.alsace.eu/ark:/78665/2091273/img:FRAD067_0098NUM46700020_22)
+
+### Les deux villages de Gaspard Kupper
+
+Quand le maçon meurt à Ormersviller le 4 août 1803, le nom de son père, Jean, est lisible. Son lieu de naissance paraît être Obergailbach. Le relevé d’Hubert Betting propose le 13 octobre 1756 à Niedergailbach. D’après le diocèse de Spire, les deux paroisses ont cessé d’être réunies en 1721. Il faut donc rechercher les deux villages séparément. La notice du registre de Niedergailbach couvre bien 1756, mais son contenu reste à lire.
+
+Sources · [OR2](https://www.archives57.com/ark:/23948/1447496.1826908/dao/0/222) · [HB176](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean+gaspard) · [TYS70](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/niedergailbach/hl-bruder-klaus-von-fluee/) · [TYS71](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/niedergailbach/hl-bruder-klaus-von-fluee/315902)
+
+### Quel registre pour Eppenbrunn ?
+
+L’arbre d’Hubert Betting fait naître Jean Kupper vers 1725 à Eppenbrunn. À cette époque, la localité relevait de Walschbronn. Son retour à Trulben date de 1734. L’inventaire signale aussi des baptêmes de Trulben dès 1716. Pour les deux décès attribués à ses parents, Marie Barbe Kemper en 1762 et Jean Adam Kupper en 1766, le livre des sépultures de Trulben couvre toute la période. Ces cotes orientent la recherche des actes.
+
+Sources · [TYS72](https://lav.rlp.de/fileadmin/lav/Bilder/Finden_und_Benutzen/Tipps_fuer_den_Einstieg/Kirchenbuchverzeichnis_uebergreifend_18.12.2023.pdf#page=91) · [TYS73](https://lav.rlp.de/fileadmin/lav/Bilder/Finden_und_Benutzen/Tipps_fuer_den_Einstieg/Kirchenbuchverzeichnis_uebergreifend_18.12.2023.pdf#page=378) · [TYS74](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/trulben/st-stephanus/327233) · [TYS75](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/trulben/st-stephanus/327248) · [HB352](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean) · [HB704](https://gw.geneanet.org/hbetting?lang=en&n=kupper&p=jean+adam) · [HB705](https://gw.geneanet.org/hbetting?lang=en&n=kemper&p=marie+barbe)
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 

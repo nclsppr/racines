@@ -2475,3 +2475,115 @@ people.extend([
 # Le remariage nomme le premier mari d’Elisabeth. Aucun lien déduit des seuls homonymes.
 people.append((965899,None,False,'Abraham','SCHÖPF','M',None,('27 JAN 1665',UMH),'','SFT212 SFT246','Veuf au mariage de 1655, il est inscrit Schöpff. Son décès précède de cinq jours celui d’Elisabeth Santer. Le décès du 29 janvier est celui de Georg Schöpf.'))
 unions.append((964298,965899,5409,'14 JAN 1655',UMH,'SFT212'))
+
+# Tyrol. Un baptême documente le sacrement, sans fournir un jour de naissance.
+SEE='See, Tyrol (Autriche)'
+GRINS='Grins, Tyrol (Autriche)'
+people.extend([
+ (965900,2946,False,'Anna','PIRCHER','F',None,None,'','TYS2 TYS3 TYS1','Le 25 septembre 1642 le prêtre nomme Elias et son épouse Maria. L’emplacement réservé à la marraine est resté blanc.'),
+ (965901,2946,False,'Christina','PIRCHER','F',None,None,'','TYS4 TYS1','Baptisée le jour de Noël. Comme elle, sa marraine, épouse de Matthäus Zangerle, porte le prénom Christina.'),
+ (965902,2946,False,'Matthäus','PIRCHER','M',None,None,'','TYS5 TYS6 TYS1 TYS7 EP2946','À See, son parrain s’appelle lui aussi Matthäus. Le registre ne dit rien du sort du garçon après son baptême. L’identification au charpentier de Weyer reste à prouver.'),
+ (965903,2946,False,'Jacob','PIRCHER','M',None,None,'','TYS7 TYS1 TYS99 TYS101','Fils d’Elias et de Maria Zalfin. Le jour du baptême semble être le 10 juillet. Le marié de mai 1692 est un autre Jacob, fils de Christian.'),
+ (965904,2946,False,'Andreas','PIRCHER','M',None,None,'','TYS16 TYS19 TYS15 TYS42 TYS43 TYS46 TYS95','Le 7 janvier 1664, le curé de See le dit fils légitime d’Elias et de Maria Zalfin. À Grins, quatre baptêmes entre 1667 et 1675 situent son foyer à Pians.'),
+ (965905,2946,True,'Simon','PIRCHER','M',None,None,'','TYS18 TYS20 TYS15 TYS21 TYS22','Le mariage le dit fils légitime d’Elias Pircher. Sa mère n’y est pas nommée. Son rattachement au foyer d’Elias et Maria reste donc proposé. Les baptêmes de ses enfants situent la famille à Glittstein puis à Rauth.'),
+ (965906,964301,False,'Maria','SPANER','F',None,None,'','TYS16 TYS17 TYS19 TYS43 TYS108 TYS109 TYS110','Inscrite Spanerin au mariage et à plusieurs baptêmes. Son père Christian est nommé en 1664. Une Maria, fille de Christian, a été baptisée à Grins en septembre 1643. L’identification reste à vérifier.'),
+ (965907,964302,False,'Maria','WAIBL','F',None,None,'','TYS18 TYS20 TYS21 TYS22 TYS23','Fille de feu Michael Waibl, du ressort de Kappl. Elle apparaît aussi sous la forme Waiblin à See.'),
+ (965908,None,False,'Christian','SPANER','M',None,None,'','TYS16 TYS17 TYS19 TYS108','Père de Maria au mariage de See. Le baptême de septembre 1643 à Grins pourrait concerner cette famille de Pians.'),
+ (965909,None,False,'Michael','WAIBL','M',None,('BEF 27 NOV 1664',''),'','TYS18 TYS20','Il est déjà décédé lorsque sa fille Maria épouse Simon Pircher à See.'),
+ (965910,964300,False,'Bernardus','PIRCHER','M',None,None,'','TYS21 TYS23','À Glittstein, son parrain Christophorus est meunier. Rien ne permet encore de lui attribuer la sépulture d’un fils sans prénom en 1668.'),
+ (965911,964300,False,'Ursula','PIRCHER','F',None,None,'','TYS22 TYS48','Le curé situe ses parents à Rauth et cite la meunière Helena comme marraine.'),
+ (965912,964300,False,'Sebastian','PIRCHER','M',None,None,'','TYS24 TYS47 TYS102 TYS103','Georgius le tient sur les fonts. Le marié de 1694 est fils de Simon et de Maria. Le nom de la mère étant peu lisible, le rapprochement avec cet enfant de 1670 reste probable.'),
+ (965913,964300,False,'Sabina','PIRCHER','F',None,None,'','TYS25','Baptisée en octobre 1672, probablement le 24. Sa marraine se nomme Maria Zangerlin.'),
+ (965914,964300,False,'Martin','PIRCHER','M',None,None,'','TYS26','Le parrain porte le prénom Georgius comme celui de Sebastian cinq ans plus tôt.'),
+ (965915,964299,False,'Thomas','PIRCHER','M',None,None,'','TYS42 TYS41 TYS49','Le registre de Grins nomme un autre Thomas de Pians comme parrain.'),
+ (965916,964299,False,'Magnus','PIRCHER','M',None,None,'','TYS43 TYS44 TYS41','Son parrain se prénomme Thomas. Le curé indique que tous sont de Pians.'),
+ (965917,964299,False,'Andreas','PIRCHER','M',None,None,'','TYS46 TYS94','Prénommé comme son père, il a pour parrain Joannes, de Pians.'),
+ (965918,964299,False,'Franciscus','PIRCHER','M',None,None,'','TYS95 TYS94','Fils d’Andreas et Maria Spanerin. Comme en 1673, le parrain se nomme Joannes et vient de Pians.'),
+ (965919,None,False,'Matthäus','ZANGERLE','M',None,None,'','TYS31 TYS32 TYS33 TYS12 TYS30 TYS34','Père de quatre enfants avec Christina. Un Matthäus Zangerle meurt à See en 1684. L’acte ne nomme pas son épouse.'),
+ (965920,None,False,'Christina','CRISMERIN','F',None,('30 MAY 1675',SEE),'','TYS30 TYS4 TYS33 TYS12','Le curé la nomme comme épouse de Matthäus Zangerle dans le registre des décès. Une Christina, épouse d’un homme de ce nom, avait tenu Christina Pircher sur les fonts en 1643.'),
+ (965921,964303,False,'Joannes','ZANGERLE','M',None,None,'','TYS31','Le couple Zangerle et Crismerin figure dès 1637 dans les premières pages du livre de baptêmes.'),
+ (965922,964303,False,'Christophorus','ZANGERLE','M',None,None,'','TYS32','Baptisé à See en 1641, dans la même paroisse que les enfants d’Elias.'),
+ (965923,964303,False,'Georgius','ZANGERLE','M',None,None,'','TYS33','Baptisé cinq mois après le Noël où une Christina Zangerle apparaît comme marraine chez les Pircher.'),
+ (965924,964303,False,'Balthasar','ZANGERLE','M',None,None,'','TYS12','Baptisé le jour de l’Épiphanie, il porte le nom de l’un des Rois mages.'),
+ (965925,None,False,'Maria','PFUNDIN','F',None,None,'','TYS47 TYS102 TYS103','La lecture du nom de la mariée de 1694 s’appuie sur les baptêmes de ses enfants Jacobus et Caecilia.'),
+ (965926,964305,True,'Jacobus','PIRCHER','M',None,None,'','TYS102 TYS47','Fils de Sebastian Pircher et Maria Pfundin. Le lien du père avec le petit Sebastian baptisé en 1670 reste à confirmer. Le parrain est Jacob Pircher.'),
+ (965927,964305,True,'Caecilia','PIRCHER','F',None,None,'','TYS103 TYS47','Veronica Baldaufin est sa marraine. La filiation de l’enfant est explicite, l’identification de son père au baptisé de 1670 reste à confirmer.'),
+ (965928,964306,False,'Jacob','PIRCHER','M',None,None,'','TYS99 TYS100 TYS101 TYS15','Au mariage, son nom semble commencer par un B. Les parents, Christian Pircher et Eva Stangerin, sont aussi nommés au baptême de 1666. Il se distingue du Jacob d’Elias et de Maria.'),
+ (965929,None,False,'Veronica','BALDAUFIN','F',None,None,'','TYS99 TYS100 TYS103 TYS104','Elle épouse Jacob à See en mai 1692. Une femme de son nom est la marraine de Caecilia Pircher en 1697.'),
+ (965930,964307,False,'Sebastian','PIRCHER','M',None,None,'','TYS104','Fils de Jacob et de Veronica. Son parrain porte lui aussi le nom de Sebastian Pircher.'),
+ (965931,None,False,'Christian','PIRCHER','M',None,None,'','TYS101 TYS99 TYS28 TYS29','Le baptême puis le mariage de son fils Jacob donnent le prénom du père et le nom de la mère, Eva Stangerin.'),
+ (965932,None,False,'Eva','STANGERIN','F',None,None,'','TYS101 TYS99 TYS28 TYS29','On lit aussi Stangerlin. Les mêmes noms parentaux se retrouvent aux mariages de Simon et d’Andreas.'),
+ (965933,964306,False,'Simon','PIRCHER','M',None,None,'','TYS28','C’est l’époux d’Anna Stark et le fils de Christian et d’Eva. Un autre Simon, fils d’Elias, épouse Maria Waibl.'),
+ (965934,None,False,'Anna','STARK','F',None,None,'','TYS28','Épouse de Simon Pircher. Les parents du marié sont Christian et Eva.'),
+ (965935,964306,False,'Andreas','PIRCHER','M',None,None,'','TYS29','Ce fils de Christian et d’Eva est distinct de l’époux de Maria Spaner.'),
+])
+unions.extend([
+ (964299,965904,965906,'7 JAN 1664',SEE,'TYS16 TYS17 TYS19'),
+ (964300,965905,965907,'27 NOV 1664',SEE,'TYS18 TYS20'),
+ (964301,965908,None,None,None,'TYS16 TYS19'),
+ (964302,965909,None,None,None,'TYS18 TYS20'),
+ (964303,965919,965920,None,None,'TYS31 TYS32 TYS33 TYS12 TYS30'),
+ (964305,965912,965925,'29 APR 1694',SEE,'TYS47 TYS102 TYS103'),
+ (964306,965931,965932,None,None,'TYS101 TYS99 TYS28 TYS29'),
+ (964307,965928,965929,'20 MAY 1692',SEE,'TYS99 TYS100'),
+ (964308,965933,965934,None,None,'TYS28')
+])
+relations.extend([
+ (965902,2946,'Identité possible','Identité possible','TYS5 TYS6 EP2946'),
+ (965901,965920,'Marraine possible','Filleule possible','TYS4 TYS30'),
+ (965902,965919,'Parrain possible','Filleul possible','TYS5 TYS30'),
+ (965903,965919,'Parrain possible','Filleul possible','TYS7 TYS30'),
+ (965926,965928,'Parrain possible','Filleul possible','TYS102 TYS99'),
+ (965927,965929,'Marraine possible','Filleule possible','TYS103 TYS99'),
+ (965930,965912,'Parrain possible','Filleul possible','TYS104 TYS47')
+])
+see_events={
+ 965900:('25 SEP 1642',SEE,'TYS2 TYS3'),965901:('25 DEC 1643',SEE,'TYS4'),
+ 965902:('10 SEP 1645',SEE,'TYS5 TYS6'),965903:('JUL 1648',SEE,'TYS7'),
+ 965910:('17 AUG 1665',SEE,'TYS21'),965911:('17 OCT 1667',SEE,'TYS22'),
+ 965912:('30 OCT 1670',SEE,'TYS24'),965913:('OCT 1672',SEE,'TYS25'),965914:('29 OCT 1675',SEE,'TYS26'),
+ 965915:('18 DEC 1667',GRINS,'TYS42'),965916:('4 SEP 1669',GRINS,'TYS43 TYS44'),
+ 965917:('29 NOV 1673',GRINS,'TYS46'),965918:('29 JAN 1675',GRINS,'TYS95'),
+ 965921:('AUG 1637',SEE,'TYS31'),965922:('1641',SEE,'TYS32'),965923:('25 MAY 1644',SEE,'TYS33'),965924:('6 JAN 1647',SEE,'TYS12'),
+ 965926:('6 JUL 1695',SEE,'TYS102'),965927:('24 OCT 1697',SEE,'TYS103'),
+ 965928:('17 JUL 1666',SEE,'TYS101'),965930:('12 JAN 1699',SEE,'TYS104')
+}
+
+# Deux filiations concurrentes pour Henri et deux mariages possibles de Jean Jacques.
+people.extend([
+ (965936,None,False,'Marie','FRIEDRICH','F',None,None,'','TYS52 TYS53 TYS54 TYS58 TYS59 TYS82','Donnée comme originaire de Siewiller, elle aurait épousé Veit à Bockenheim le 20 mai 1674. Le mariage et la maternité d’Henri sont deux questions distinctes.'),
+ (965937,1500,True,'Matheus','BIRCKER','M',None,None,'','TYS76 TYS77 TYS78 TYS56 TYS57','Les relevés de 1684 donnent Matheus ou Mathaeus, fils de Veit ou Veil et d’Agnès. L’arbre OTT-MASSON situe son baptême à Weyer le 13 avril. La commune et le nom de famille d’Agnès sont à vérifier. Il ne faut pas le confondre avec le charpentier adulte à cette époque.'),
+ (965938,750,True,'Jean Jacques','BIRCKER','M',None,None,'','TYS83 TYS84 TYS55 TYS85 TYS87','En 1729 le relevé du mariage avec Anne Marguerite Wagner répond aux prénoms de parents Henri et Catherine. L’identité de la mère et le rapprochement avec l’époux de Marie Catherine Baumgarten restent à vérifier.'),
+ (965939,None,False,'Anne Marguerite','WAGNER','F',None,None,'','TYS84 TYS83 TYS55','Un relevé du Bas-Rhin mentionne son mariage avec Jean Jacques Bircker en 1729. La précision du 25 janvier à Siewiller vient d’un arbre.'),
+])
+unions.extend([
+ (964304,3000,965936,'20 MAY 1674','Bouquenom, Sarre-Union (Bas-Rhin)','TYS52 TYS53 TYS59'),
+ (964309,965938,965939,'1729','Bas-Rhin','TYS83 TYS84')
+])
+relations.extend([
+ (1500,965936,'Mère possible','Fils possible','TYS54 TYS58 TYS82'),
+ (965938,750,'Identité possible','Identité possible','TYS55 TYS83 TYS87 TYS88')
+])
+see_events[965937]=('1684','Bas-Rhin','TYS76 TYS77')
+
+# L’épouse d’Andreas cite Christian. Le nom de la mère ne vient que des baptêmes.
+people.extend([
+ (965940,None,False,'Agatha','','F',None,None,'','TYS108 TYS114','Deux baptêmes à Grins mentionnent ce prénom à côté de Christian de Pians. Le nom de naissance de la mère reste à déchiffrer.'),
+ (965941,964310,True,'Maria','SPANER','F',None,None,'','TYS108 TYS109 TYS110 TYS113 TYS16','Fille de Christian Spanner et Agatha à Pians. La même marraine paraît en 1646. Cette enfant pourrait devenir l’épouse d’Andreas Pircher vingt ans plus tard.'),
+ (965942,964310,True,'Apollonia','SPANER','F',None,None,'','TYS114 TYS108','Fille de Christian et d’Agatha à Pians, elle a pour marraine Maria Spissin. L’identification du père avec celui de l’épouse de 1664 reste proposée.'),
+ (965943,964311,True,'Apollonia','SPANER','F',None,None,'','TYS115 TYS118 TYS119','En novembre 1650, la première partie du prénom paraît se lire Apollonia. Le père Christian est dit junior. Le prénom abrégé de la mère semble être Elisabeth, par comparaison avec les baptêmes de 1652 et 1654.'),
+])
+unions.append((964310,965908,965940,None,None,'TYS108 TYS114'))
+relations.append((965941,965906,'Identité possible','Identité possible','TYS108 TYS16 TYS114'))
+see_events.update({965941:('SEP 1643',GRINS,'TYS108 TYS109'),965942:('9 FEB 1646',GRINS,'TYS114'),965943:('NOV 1650',GRINS,'TYS115')})
+
+people.extend([
+ (965944,None,False,'Christian','SPANER','M',None,None,'','TYS115 TYS118 TYS119 TYS120','Père de Francisca Romana et de Claudia à Pians. Le couple de Christian et Elisabeth est distinct de celui de Christian et Agatha. On ne sait si le père est le même homme.'),
+ (965945,None,False,'Elisabeth','','F',None,None,'','TYS118 TYS119 TYS115 TYS120','Le prénom se lit plus facilement en 1652 et 1654 qu’en 1650 et 1658. Nom de famille non établi.'),
+ (965946,964311,False,'Francisca Romana','SPANER','F',None,None,'','TYS118','À Pians, le curé nomme pour marraine Maria Spissin.'),
+ (965947,964311,False,'Claudia','SPANER','F',None,None,'','TYS119','Le curé donne les mêmes noms de parents et de marraine qu’en février 1652.'),
+ (965948,964311,True,'Caspar','SPANER','M',None,None,'','TYS120 TYS115','Le prénom de sa mère est abrégé. Le curé mentionne la localité de Pians.'),
+])
+unions.append((964311,965944,965945,None,None,'TYS118 TYS119 TYS115 TYS120'))
+relations.append((965944,965908,'Identité possible','Identité possible','TYS16 TYS108 TYS115 TYS118'))
+see_events.update({965946:('FEB 1652',GRINS,'TYS118'),965947:('DEC 1654',GRINS,'TYS119'),965948:('JAN 1658',GRINS,'TYS120')})

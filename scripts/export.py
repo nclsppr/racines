@@ -433,6 +433,7 @@ for n,p in ppl.items():
     if p.get('wedding') and p.get('father'):
         marriage_refs.setdefault(n,['EP'+str(p['father']),'EP'+str(p['mother'])])
 birth_refs.update({46:['ESC1','SIE2'],47:['ESC1','EP47'],184:['VEC14'],368:['VEC19'],369:['VEC18'],371:['MIT1'],739:['VEC25']})
+death_refs.update({6000:['TYS9'],6001:['TYS8']})
 death_refs.update({2954:['VEC44'],2955:['VEC43'],1472:['VEC38'],1473:['VEC39'],1474:['VEC41'],1475:['VEC42'],742:['MIT2'],743:['MIT3'],23:['SIE26','BMP8','BMP9','BMP10','EP23'],47:['SIE24'],184:['VEC13'],368:['VEC16'],369:['VEC31','VEC32','VEC36'],736:['VEC17'],737:['VEC23'],738:['VEC24'],739:['VEC22'],1476:['VEC29'],1477:['VEC30'],1478:['VEC26'],1479:['EP1479','VEC28']})
 marriage_refs.update({23:['ESC1','ESC2','ESC3'],371:['MIT4','MIT5'],368:['VEC37','EP736','EP737'],184:['VEC15'],369:['VEC20','VEC21']})
 birth_refs.update({185:['EYW2','EYW1']})
@@ -826,6 +827,7 @@ for n in sorted(ppl):
     if n==3018:occupation('Aubergiste selon Sylvain Schaming',['BCH11'])
     if n==3019:event('BURI','5 MAY 1722','Kuttolsheim (Bas-Rhin)',['KUT7'])
     if n==6038:event('BURI','7 APR 1716','Kuttolsheim (Bas-Rhin)',['KUT10'])
+    if n==6000:event('BURI','','Cimetière Saint-Sébastien de See, Tyrol (Autriche)',['TYS9'])
     if n==3017:event('BURI','4 SEP 1750','Rahling',['RAH2'])
     if n==94:occupation('Tisserand',['SIE24'],'1 SEP 1884','Eschwiller (Bas-Rhin)')
     if n==92:
@@ -1159,11 +1161,12 @@ relative_death_refs.update({
 })
 relative_birth_refs[960306]=['MZ1','MZ16']
 relative_death_refs[960306]=['MZ14']
+relative_death_refs.update({965909:['TYS18'],965920:['TYS30']})
 relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969657 and not 965812<=i<=965898
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969657 and not 965812<=i<=965948
             and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
@@ -1243,6 +1246,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         event('RESI','16 JUN 1934','Sainte-Marie-aux-Chênes',['MZMPARIS'])
         text_line(2,'NOTE','Domicile déclaré au mariage à Paris.')
     if i in parentes.baptisms_voelklingen:event('BAPM',parentes.baptisms_voelklingen[i],parentes.VO,refs)
+    if i in parentes.see_events:
+        day,town,ref=parentes.see_events[i]
+        event('BAPM',day,town,ref.split())
     if i in parentes.tyrol_baptisms:
         date,source_id=parentes.tyrol_baptisms[i]
         event('BAPM',date,parentes.UMH,[source_id])
@@ -1576,6 +1582,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     raw(f'0 @F{f}@ FAM')
     if dad:raw(f'1 HUSB @I{dad}@')
     if mum:raw(f'1 WIFE @I{mum}@')
+    if f==964308:event('MARR',location=parentes.SEE,refs=ref.split())
     if f==969127:
         event('MARR',refs=ref.split())
         text_line(1,'NOTE','Première union d’Ebert Schmitt selon l’index de Bous. Date inconnue.')
@@ -1609,6 +1616,9 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.')
     if 970047<=f<=970065:
         text_line(1,'NOTE','Parenté proposée d’après les index belges. Contrôler les actes originaux.')
+    if f==964304:text_line(2,'NOTE','Mariage à confirmer à Bouquenom. Attribution de Marie Friedrich et date proposées par des arbres.')
+    if f==964305:text_line(2,'NOTE','Mariage à confirmer pour le Sebastian baptisé en 1670. La mère du marié est nommée Maria.')
+    if f==964309:text_line(2,'NOTE','Année et département selon le relevé de mariage. Le jour et la paroisse restent à vérifier.')
     if f==964278:text_line(1,'NOTE','Le père de ces enfants pourrait être le veuf de 1631. Sa première épouse n’est pas nommée au remariage.')
     if 964279<=f<=964297 and when:text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.')
     if f in (964276,964277):text_line(2,'NOTE','Mariage d’après les relevés familiaux. La date reste à vérifier dans le registre.')
@@ -1717,6 +1727,9 @@ for (dad,mum),kids in links.items():
         raw('1 CHIL @I950001@')
         raw('1 CHIL @I950008@')
     extra_children(key)
+    if key==2946:
+        text_line(1,'NOTE','Couple déjà marié en septembre 1642. Les deux filiations vers les Bircker d’Alsace restent proposées.')
+        cite(['TYS2','TYS4','TYS16','TYS8'])
     if key==63:raw('1 CHIL @I900104@')
     if key==3:raw('1 CHIL @I930001@')
     if key==6:
@@ -1985,6 +1998,14 @@ assert '2 STAT challenged' in records['@I969654@']
 assert '1 CHIL @I969648@' in records['@F969405@'] and not any(l.startswith('1 HUSB') for l in records['@F969405@'])
 assert '2 DATE 14 JUN 1849' in records['@F969375@']
 assert '2 DATE 4 SEP 1822' in records['@I969329@']
+# Les deux Bircker d’Alsace gardent une ascendance proposée. Le baptême concerne l’enfant de See.
+assert not any(row.startswith('1 MARR') for row in records['@F2946@'])
+for n in (2946,3000,6000,6001,965902):assert '1 BIRT' not in records[f'@I{n}@']
+for n in (2946,3000,965905,965937,965938):assert '2 STAT challenged' in records[f'@I{n}@']
+for n in range(965900,965905):assert '2 STAT challenged' not in records[f'@I{n}@']
+assert {'1 BAPM','2 DATE 10 SEP 1645','2 SOUR @STYS5@','1 FAMC @F2946@'}<=set(records['@I965902@'])
+assert {'1 WIFE @I965906@','2 DATE 7 JAN 1664','2 SOUR @STYS16@'}<=set(records['@F964299@'])
+assert '2 SOUR @STYS9@' in records['@I6000@'] and '2 SOUR @STYS8@' in records['@I6001@']
 assert '1 CHIL @I965815@' in records['@F39@']
 assert '2 STAT challenged' in records['@I965815@']
 assert '1 CHIL @I965832@' in records['@F964277@'] and '1 CHIL @I969436@' not in records['@F964277@']

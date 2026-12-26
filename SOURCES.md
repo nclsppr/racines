@@ -6112,6 +6112,125 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | GRM5 | [Service historique de la Défense • Archives de la gendarmerie rapatriées de Moscou, p. 18, GD 2007 ZM 1/360056, dossiers des sous-officiers de la 4ᵉ légion, lettre C, 1931–1940](https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGD_REP_GD_Fonds-MOSCOU.pdf#page=18) | 0 |
 | GRM6 | [Service historique de la Défense • Le parcours des archives françaises rapatriées de Moscou, p. 4 à 6, remise du fonds n° 172 en novembre 2004](https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGD_REP_GD_Fonds-MOSCOU.pdf#page=4) | 0 |
 | GRM7 | [Roland Gautier • Photographie du peloton n° 91 de Dieuze à Lille, collection C. Schwartz, sans identification individuelle](http://garde.rep.mobile.57.free.fr/organisation.htm) | 0 |
+| TYS1 | [Tiroler Landesarchiv • See, MF 0913-2, index rétrospectif des baptêmes, Pircher, p. 6](https://matriken.tirol.gv.at/view/576275) | 1 |
+| TYS2 | [Tiroler Landesarchiv • See, MF 0913-3, baptême d’Anna, 25 septembre 1642, p. 17 en haut à droite](https://matriken.tirol.gv.at/view/575149) | 1 |
+| TYS3 | [Tiroler Landesarchiv • See, MF 0913-3, début de l’année 1642, p. 15](https://matriken.tirol.gv.at/view/575151) | 0 |
+| TYS4 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Christina Pircher, 25 décembre 1643, p. 24 à gauche, juste avant 1644](https://matriken.tirol.gv.at/view/575154) | 2 |
+| TYS5 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Matthäus, 10 septembre 1645, p. 31, 2ᵉ acte à droite](https://matriken.tirol.gv.at/view/575064) | 3 |
+| TYS6 | [Tiroler Landesarchiv • See, MF 0263-1, autre prise de vue du même baptême, p. 31](https://matriken.tirol.gv.at/view/575060) | 1 |
+| TYS7 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Jacob, juillet 1648, p. 41 en bas à droite](https://matriken.tirol.gv.at/view/575065) | 3 |
+| TYS8 | [Tiroler Landesarchiv • See, MF 0913-3, décès de Maria Zalfin, épouse d’Elias, le 1ᵉʳ avril 1664, p. 287](https://matriken.tirol.gv.at/view/576353) | 2 |
+| TYS9 | [Tiroler Landesarchiv • See, MF 0913-3, décès d’Elias Pircher, 24 février 1684, p. 307 à droite](https://matriken.tirol.gv.at/view/576329) | 1 |
+| TYS10 | [Tiroler Landesarchiv • See, MF 0913-3, suite des baptêmes de 1645, p. 32–33](https://matriken.tirol.gv.at/view/575063) | 1 |
+| TYS11 | [Tiroler Landesarchiv • See, MF 0913-3, fin de 1645 et début de 1646](https://matriken.tirol.gv.at/view/575061) | 1 |
+| TYS12 | [Tiroler Landesarchiv • See, MF 0913-3, baptêmes de 1647, p. 39, Balthasar Zangerle le 6 janvier](https://matriken.tirol.gv.at/view/575067) | 1 |
+| TYS13 | [Tiroler Landesarchiv • Landeck, baptêmes de septembre 1645, du 7 au 29](https://matriken.tirol.gv.at/view/364702) | 1 |
+| TYS14 | [Tiroler Landesarchiv • Landeck, mariages du mois d’avril 1644, p. 54](https://matriken.tirol.gv.at/view/367448) | 3 |
+| TYS15 | [Tiroler Landesarchiv • See, MF 0913-2, index des mariages, Andreas et Simon Pircher, p. 220 et 222](https://matriken.tirol.gv.at/view/576277) | 0 |
+| TYS16 | [Tiroler Landesarchiv • See, MF 0913-3, mariage d’Andreas Pircher et Maria Spanerin, 7 janvier 1664, p. 220 à gauche](https://matriken.tirol.gv.at/view/576928) | 2 |
+| TYS17 | [Tiroler Landesarchiv • See, MF 0913-2, index des mariages, Maria Spaner, deuxième colonne à gauche p. 14](https://matriken.tirol.gv.at/view/576280) | 0 |
+| TYS18 | [Tiroler Landesarchiv • See, MF 0913-3, mariage de Simon Pircher et Maria Waibl le 27 novembre 1664, p. 222 à gauche](https://matriken.tirol.gv.at/view/576889) | 1 |
+| TYS19 | [Tiroler Landesarchiv • See, autre prise de vue du mariage d’Andreas, p. 220](https://matriken.tirol.gv.at/view/576847) | 0 |
+| TYS20 | [Tiroler Landesarchiv • See, autre prise de vue du mariage de Simon, p. 222](https://matriken.tirol.gv.at/view/576849) | 0 |
+| TYS21 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Bernardus, fils de Simon et Maria, 17 août 1665, p. 118 à gauche](https://matriken.tirol.gv.at/view/575105) | 0 |
+| TYS22 | [Tiroler Landesarchiv • See, MF 0913-3, baptême d’Ursula, fille de Simon et Maria, 17 octobre 1667, p. 129 en haut à droite](https://matriken.tirol.gv.at/view/575109) | 0 |
+| TYS23 | [Tiroler Landesarchiv • See, MF 0913-3, inhumation d’un petit garçon de Simon et Maria en 1668, p. 295, et d’Eva, épouse de Matthäus Pircher, le 20 juillet 1667, p. 294](https://matriken.tirol.gv.at/view/576356) | 0 |
+| TYS24 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Sebastian, 30 octobre 1670, p. 147 à droite](https://matriken.tirol.gv.at/view/575117) | 0 |
+| TYS25 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Sabina en octobre 1672, p. 156, deuxième entrée à gauche](https://matriken.tirol.gv.at/view/575124) | 0 |
+| TYS26 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Martin, 29 octobre 1675, p. 171 à droite](https://matriken.tirol.gv.at/view/575129) | 0 |
+| TYS27 | [Tiroler Landesarchiv • See, MF 0913-3, mariage de Simon, fils d’Hilarius, le 30 janvier 1652, p. 190](https://matriken.tirol.gv.at/view/576913) | 0 |
+| TYS28 | [Tiroler Landesarchiv • See, MF 0913-3, autre Simon, fils de Christian et d’Eva, et mention d’un Matthäus Pircher, p. 252](https://matriken.tirol.gv.at/view/576903) | 0 |
+| TYS29 | [Tiroler Landesarchiv • See, MF 0913-3, mariage d’un autre Andreas, p. 263](https://matriken.tirol.gv.at/view/576910) | 0 |
+| TYS30 | [Tiroler Landesarchiv • See, MF 0913-3, décès de Christina Crismerin, épouse de Matthäus Zangerle, 30 mai 1675, p. 301](https://matriken.tirol.gv.at/view/576326) | 0 |
+| TYS31 | [Tiroler Landesarchiv • See, MF 0913-3, baptêmes de Bartholomäus Pircher et Joannes Zangerle en 1637, p. 2–3](https://matriken.tirol.gv.at/view/575142) | 0 |
+| TYS32 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Christophorus Zangerle, 1641, p. 13](https://matriken.tirol.gv.at/view/575148) | 0 |
+| TYS33 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Georgius Zangerle le 25 mai 1644, p. 28](https://matriken.tirol.gv.at/view/575156) | 0 |
+| TYS34 | [Tiroler Landesarchiv • See, MF 0913-3, décès d’un Matthäus Zangerle, juillet 1684, p. 308](https://matriken.tirol.gv.at/view/576331) | 0 |
+| TYS35 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Constantinus Pircher, fils d’Eva, en 1639, p. 6](https://matriken.tirol.gv.at/view/575146) | 0 |
+| TYS36 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Jacob Pircher, fils d’Eva, en 1640, p. 10](https://matriken.tirol.gv.at/view/575145) | 0 |
+| TYS37 | [Tiroler Landesarchiv • See, MF 0913-3, mariage de Jacob Pircher, fils d’Eva, le 28 février 1661, p. 216](https://matriken.tirol.gv.at/view/576925) | 0 |
+| TYS38 | [Tiroler Landesarchiv • See, MF 0913-3, baptême d’un autre Matthæus Pircher, fils de Jacob et de Maria Schmidin, septembre 1663, p. 110](https://matriken.tirol.gv.at/view/575104) | 0 |
+| TYS39 | [Tiroler Landesarchiv • See, MF 0913-3, sépulture d’un Matthäus Pircher le 10 avril 1700, p. 327](https://matriken.tirol.gv.at/view/576339) | 0 |
+| TYS40 | [Tiroler Landesarchiv • See, MF 0913-3, un Matthäus Pircher parrain en 1672, p. 155](https://matriken.tirol.gv.at/view/575122) | 0 |
+| TYS41 | [Tiroler Landesarchiv • Grins, MF 0892-5, index des baptêmes, première colonne, p. 5](https://matriken.tirol.gv.at/view/226446) | 0 |
+| TYS42 | [Tiroler Landesarchiv • Grins, MF 0891-4, Thomas Pircher de Pians, 18 décembre 1667, p. 254](https://matriken.tirol.gv.at/view/225058) | 0 |
+| TYS43 | [Tiroler Landesarchiv • Grins, MF 0891-4, Magnus, fils d’Andreas et de Maria de Pians, 4 septembre 1669, puis Brigitta, fille de Johannes, p. 269](https://matriken.tirol.gv.at/view/225065) | 0 |
+| TYS44 | [Tiroler Landesarchiv • Grins, MF 0891-4, début de 1669, p. 263](https://matriken.tirol.gv.at/view/225061) | 0 |
+| TYS45 | [Tiroler Landesarchiv • Grins, MF 0891-4, autre Matthäus Pircher, fils de Johannes et de Maria Schmidin, février 1665](https://matriken.tirol.gv.at/view/225205) | 0 |
+| TYS46 | [Tiroler Landesarchiv • Grins, baptême d’Andreas, 29 novembre 1673, p. 15](https://matriken.tirol.gv.at/view/225249) | 0 |
+| TYS47 | [Tiroler Landesarchiv • See, MF 0913-3, mariage de Sebastian Pircher, fils de Simon et de Maria, le 29 avril 1694, p. 382–383](https://matriken.tirol.gv.at/view/576941) | 0 |
+| TYS48 | [Matricula • Paroisse de See, hameaux de Glittstein et Rauth, ressort vers 1880 et registres conservés](https://data.matricula-online.eu/de/oesterreich/tirol/see-dioezese-innsbruck/) | 0 |
+| TYS49 | [Matricula • Paroisse de Grins, desserte de Pians](https://data.matricula-online.eu/de/oesterreich/tirol/grins-dioezese-innsbruck/) | 0 |
+| TYS50 | [Tiroler Landesarchiv • Inventaire des registres paroissiaux, débuts de la série des mariages de See](https://www.tirol.gv.at/kunst-kultur/landesarchiv/archivbestaende/kirchenmatriken/) | 0 |
+| TYS51 | [Matricula • Paroisse de Serfaus, dates des registres conservés](https://data.matricula-online.eu/en/oesterreich/tirol/serfaus-dioezese-innsbruck/) | 0 |
+| TYS52 | [OTT-MASSON • Veit Bircker, indication de mariage à Bockenheim en 1674](https://genealogie.ott-masson.fr/ged2web/p000003l.htm#I303446) | 2 |
+| TYS53 | [OTT-MASSON • Marie Friedrich de Siewiller](https://genealogie.ott-masson.fr/ged2web/p00000ds.htm#I303448) | 0 |
+| TYS54 | [OTT-MASSON • Henri Bircker, époux de Catherine Buchholtzer](https://genealogie.ott-masson.fr/ged2web/p000003k.htm#I303449) | 2 |
+| TYS55 | [OTT-MASSON • Jean-Jacques Bircker et Anne-Marguerite Wagner, date proposée du 25 janvier 1729](https://genealogie.ott-masson.fr/ged2web/p000003k.htm#I303450) | 1 |
+| TYS56 | [OTT-MASSON • Agnès Sins, autre épouse proposée pour Veit](https://genealogie.ott-masson.fr/ged2web/p0000140.htm#I303447) | 2 |
+| TYS57 | [OTT-MASSON • Mathias Bircker, baptême proposé le 13 avril 1684 à Weyer](https://genealogie.ott-masson.fr/ged2web/p000003l.htm#I303445) | 1 |
+| TYS58 | [FamilySearch • Profil d’Henri Bircker LBZ2-DRD, sans source jointe](https://ancestors.familysearch.org/en/LBZ2-DRD/heinrich-bircker-1678-1742) | 1 |
+| TYS59 | [FamilySearch • Profil de Maria Friedrich G2M3-D97, sans source jointe](https://ancestors.familysearch.org/en/G2M3-D97/maria-friedrich-1655-1683) | 1 |
+| TYS60 | [FamilySearch • Épouse attribuée à Philippe Bircker, chronologie à vérifier](https://ancestors.familysearch.org/en/L8H5-1XS/anna-magdalena-sins-1681-1725) | 0 |
+| TYS61 | [Commune de Weyer • Prise en charge de la paroisse par les jésuites en 1680](https://www.mairieweyer.fr/historique/) | 0 |
+| TYS62 | [Gerhard Hein • Inventaire des relevés des actes de Bockenheim et Weyer](https://www.gen-roms.de/index.php/downloads/elsass-downloads/15-francais.html?download=1%3Aalsacebossue#page=2) | 0 |
+| TYS63 | [Archives d’Alsace • Siewiller, 3 E 467 /1, registre de 1724 à 1766](https://archives67.alsace.eu/ark:/78665/2091272) | 3 |
+| TYS64 | [Archives d’Alsace • Weyer, 3 E 528 /2, registre de 1717 à 1768](https://archives67.alsace.eu/ark:/78665/2122513) | 0 |
+| TYS65 | [Matricula • Diocèse d’Augsbourg, inventaire de Weiler im Allgäu](https://data.matricula-online.eu/de/deutschland/augsburg/weiler-im-allgau/) | 2 |
+| TYS66 | [Matricula • Weiler im Allgäu, compléments des baptêmes 1640–1657](https://data.matricula-online.eu/de/deutschland/augsburg/weiler-im-allgau/1-T/) | 1 |
+| TYS67 | [Matricula • Weiler im Allgäu, index des baptêmes 1640–1874](https://data.matricula-online.eu/de/deutschland/augsburg/weiler-im-allgau/11-T-R/) | 1 |
+| TYS68 | [J.-L. Calbat • Notaires de Moselle, tableau 2, p. 11, Sarre-Union, 1670–1698, 3 E 7263](https://genealogie-metz-moselle.fr/wp-content/uploads/2024/08/Texte-JL-CALBAT-GeneActu-aout-2024.pdf#page=11) | 0 |
+| TYS69 | [Ville de Sarre-Union • Histoire des deux communes, Bouquenom et Neusaarwerden](https://www.sarre-union.fr/histoire/) | 0 |
+| TYS70 | [Archives du diocèse de Spire • Niedergailbach et Obergailbach, fin de l’union des paroisses en 1721](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/niedergailbach/hl-bruder-klaus-von-fluee/) | 1 |
+| TYS71 | [Archion • Niedergailbach, registre 1735–1798, ABSp 14.001.032.06](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/niedergailbach/hl-bruder-klaus-von-fluee/315902) | 1 |
+| TYS72 | [Landesarchivverwaltung Rheinland-Pfalz • Eppenbrunn, paroisse de Walschbronn, inventaire p. 91](https://lav.rlp.de/fileadmin/lav/Bilder/Finden_und_Benutzen/Tipps_fuer_den_Einstieg/Kirchenbuchverzeichnis_uebergreifend_18.12.2023.pdf#page=91) | 3 |
+| TYS73 | [Landesarchivverwaltung Rheinland-Pfalz • Trulben, registres et tables, inventaire p. 378–379](https://lav.rlp.de/fileadmin/lav/Bilder/Finden_und_Benutzen/Tipps_fuer_den_Einstieg/Kirchenbuchverzeichnis_uebergreifend_18.12.2023.pdf#page=378) | 3 |
+| TYS74 | [Archion • Trulben, baptêmes de 1716 à 1748, ABSp 14.001.116.01](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/trulben/st-stephanus/327233) | 1 |
+| TYS75 | [Archion • Trulben, sépultures de 1736 à 1778, ABSp 14.001.116.16](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/trulben/st-stephanus/327248) | 2 |
+| TYS76 | [Filae • Baptêmes de 1684, Mathaeus Bircker avec les prénoms Veil et Agnès](https://www.filae.com/search?ln=Bircker&fn=Mathaeus&ffn=Veil&mfn=Agn%C3%A8s&sy=1684&ey=1684&yf=5) | 2 |
+| TYS77 | [Filae • Baptêmes de 1684, Matheus Bircker avec les prénoms Veit et Agnès](https://www.filae.com/search?ln=Bircker&fn=Matheus&ffn=Veit&mfn=Agn%C3%A8s&sy=1684&ey=1684&yf=5) | 2 |
+| TYS78 | [Filae • Mention de Veit Bircker dans un baptême en 1684](https://www.filae.com/search?ln=Bircker&fn=Veit&sy=1684&ey=1684&yf=5) | 0 |
+| TYS79 | [Filae • Contre-épreuve pour Mathaeus en 1684 avec le prénom maternel Marie](https://www.filae.com/search?ln=Bircker&fn=Mathaeus&ffn=Veil&mfn=Marie&lon=7.16015&lat=48.85484&gid=2967387&fc=PPL&di=3034720&ri=11071622&pn=Weyer%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1684&ey=1684&yf=5) | 0 |
+| TYS80 | [Filae • Arbres mentionnant Henri Bircker, fils de Veit](https://www.filae.com/search?ln=Bircker&fn=Henri&ffn=Veit) | 1 |
+| TYS81 | [Filae • Henri, fils de Veit, avec le nom maternel Sins](https://www.filae.com/search?ln=Bircker&fn=Henri&ffn=Veit&mln=Sins) | 2 |
+| TYS82 | [Filae • Henri, fils de Veit, avec le nom maternel Friedrich](https://www.filae.com/search?ln=Bircker&fn=Henri&ffn=Veit&mln=Friedrich) | 2 |
+| TYS83 | [Filae • Mariage Bircker et Wagner, prénoms des parents du marié, Bas-Rhin, 1729](https://www.filae.com/search?ln=Bircker&fn=Jacques&pln=Wagner&ffn=Henri&mfn=Catherine&sy=1729&ey=1729&yf=5) | 3 |
+| TYS84 | [Filae • Mariage d’Anne Marguerite Wagner et Jean Jacques Bircker en 1729](https://www.filae.com/search?ln=Wagner&fn=Anne+Marguerite&pln=Bircker&pfn=Jean+Jacques&sy=1729&ey=1729&yf=5) | 2 |
+| TYS85 | [Filae • Mariage de 1729 avec le nom de mère Buchholtzer](https://www.filae.com/search?ln=Bircker&pln=Wagner&ffn=Henri&mln=Buchholtzer&mfn=Catherine&sy=1729&ey=1729&yf=5) | 1 |
+| TYS87 | [Filae • Arbres, union Bircker et Baumgarten, 1741](https://www.filae.com/search?ln=Bircker&pln=Baumgarten&sy=1741&ey=1741&yf=5) | 2 |
+| TYS88 | [Filae • Marie Catherine Baumgarten, épouse Bircker en 1741](https://www.filae.com/search?ln=Baumgarten&pln=Bircker&sy=1741&ey=1741&yf=5) | 2 |
+| TYS89 | [Filae • Parenté indiquée pour Jean Jacques dans les arbres en 1741](https://www.filae.com/search?ln=Bircker&fn=Jean+Jacques&pln=Baumgarten&ffn=Henri&mln=Buchholtzer&sy=1741&ey=1741&yf=5) | 1 |
+| TYS90 | [Filae • Recherche de Marie Élisabeth Bircker en 1752](https://www.filae.com/search?ln=Bircker&fn=Elisabeth&ffn=Jacques&mln=Baumgarten&sy=1752&ey=1752&yf=5) | 1 |
+| TYS91 | [Filae • Relevés associatifs du Bas-Rhin, Chrisman Bircker, baptême en 1686](https://www.filae.com/search?ln=Bircker&fn=Chrisman&ffn=Matheus&mfn=Anna+Elisabeth&sy=1686&ey=1686&yf=5) | 3 |
+| TYS92 | [Filae • Baptêmes Bircker, parents Matheus et Anna Elisabeth, 1672 à 1702](https://www.filae.com/search?ln=Bircker&ffn=Matheus&mfn=Anna+Elisabeth&sy=1672&ey=1702&yf=5) | 2 |
+| TYS93 | [Filae • Recherche de Christina en 1684 avec le prénom paternel Matheus](https://www.filae.com/search?ln=Bircker&fn=Christina&ffn=Matheus&sy=1684&ey=1684&yf=5) | 1 |
+| TYS94 | [Tiroler Landesarchiv • Grins, MF 0892-5, index des baptêmes sous Pircher, vue 8](https://matriken.tirol.gv.at/view/226449) | 0 |
+| TYS95 | [Tiroler Landesarchiv • Grins, MF 0891-5, baptême de Franciscus Pircher, 29 janvier 1675, p. 23](https://matriken.tirol.gv.at/view/225253) | 0 |
+| TYS96 | [Tiroler Landesarchiv • See, mariage de Mathias Pircher, 26 janvier 1712, p. 407](https://matriken.tirol.gv.at/view/576955) | 0 |
+| TYS97 | [Tiroler Landesarchiv • See, MF 0913-3, mariage de Bartholomäus Pircher et Maria Zangerlin, 12 juin 1673, p. 237](https://matriken.tirol.gv.at/view/576895) | 0 |
+| TYS98 | [Tiroler Landesarchiv • See, MF 0913-4, baptême de Matthæus, février 1688, p. 27](https://matriken.tirol.gv.at/view/575507) | 0 |
+| TYS99 | [Tiroler Landesarchiv • See, MF 0913-3, mariage de Jacob Pircher et Veronica Baldaufin, 20 mai 1692, p. 264](https://matriken.tirol.gv.at/view/576908) | 0 |
+| TYS100 | [Tiroler Landesarchiv • See, autre vue du mariage de Jacob, p. 264](https://matriken.tirol.gv.at/view/576870) | 0 |
+| TYS101 | [Tiroler Landesarchiv • See, MF 0913-3, baptême de Jacob, fils de Christian et d’Eva, le 17 juillet 1666, p. 123](https://matriken.tirol.gv.at/view/575108) | 0 |
+| TYS102 | [Tiroler Landesarchiv • See, MF 0913-4, baptême de Jacobus, 6 juillet 1695, p. 57](https://matriken.tirol.gv.at/view/575344) | 0 |
+| TYS103 | [Tiroler Landesarchiv • See, MF 0913-4, baptême de Caecilia, 24 octobre 1697, p. 69](https://matriken.tirol.gv.at/view/575349) | 0 |
+| TYS104 | [Tiroler Landesarchiv • See, MF 0913-4, baptême de Sebastian, 12 janvier 1699, p. 76](https://matriken.tirol.gv.at/view/575355) | 0 |
+| TYS105 | [Tiroler Landesarchiv • See, MF 0913-2, index des baptêmes sous Spaner](https://matriken.tirol.gv.at/view/576276) | 0 |
+| TYS106 | [Tiroler Landesarchiv • See, MF 0913-3, baptême d’Eva Spaner, 23 septembre 1639, p. 8](https://matriken.tirol.gv.at/view/575147) | 0 |
+| TYS107 | [Tiroler Landesarchiv • See, MF 0913-3, baptême d’Anton Spaner, 20 octobre 1643, p. 22](https://matriken.tirol.gv.at/view/575155) | 0 |
+| TYS108 | [Tiroler Landesarchiv • Grins, baptême de Maria, fille de Christian Spaner, septembre 1643, p. 76](https://matriken.tirol.gv.at/view/225118) | 0 |
+| TYS109 | [Tiroler Landesarchiv • Grins, début de l’année 1643, p. 72](https://matriken.tirol.gv.at/view/225116) | 0 |
+| TYS110 | [Tiroler Landesarchiv • Grins, index des baptêmes de Grins pour les Spaner](https://matriken.tirol.gv.at/view/226482) | 0 |
+| TYS111 | [Centre de généalogie de l’Alsace Bossue • Les familles de Sarre-Union de 1596 à 1920](https://sites.google.com/view/espacecultureldutemple/le-centre-de-g%C3%A9n%C3%A9alogie/publications) | 0 |
+| TYS112 | [Tiroler Landesarchiv • Grins, MF 0891-4, autre Maria Spaner, fille de Nikolaus et Eva, p. 58](https://matriken.tirol.gv.at/view/225109) | 0 |
+| TYS113 | [Tiroler Landesarchiv • Grins, MF 0891-4, début de l’année 1644](https://matriken.tirol.gv.at/view/225119) | 0 |
+| TYS114 | [Tiroler Landesarchiv • Grins, MF 0891-4, baptême d’Apollonia, 9 février 1646, p. 94](https://matriken.tirol.gv.at/view/225127) | 0 |
+| TYS115 | [Tiroler Landesarchiv • Grins, MF 0891-4, baptême de novembre 1650 à Pians, p. 129](https://matriken.tirol.gv.at/view/225147) | 0 |
+| TYS116 | [Tiroler Landesarchiv • Grins, MF 0891-4, mariages de 1635 puis de 1642, p. 5–6](https://matriken.tirol.gv.at/view/227215) | 0 |
+| TYS117 | [Tiroler Landesarchiv • Grins, MF 0891-4, mariages, suite, p. 7](https://matriken.tirol.gv.at/view/227218) | 0 |
+| TYS118 | [Tiroler Landesarchiv • Grins, MF 0891-4, baptême de Francisca Romana, février 1652, p. 142](https://matriken.tirol.gv.at/view/225154) | 0 |
+| TYS119 | [Tiroler Landesarchiv • Grins, MF 0891-4, baptême de Claudia, décembre 1654, p. 164](https://matriken.tirol.gv.at/view/225167) | 0 |
+| TYS120 | [Tiroler Landesarchiv • Grins, MF 0891-4, baptême de Caspar, janvier 1658, p. 186](https://matriken.tirol.gv.at/view/225180) | 0 |
 
 ## Pistes annexes
 

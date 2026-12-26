@@ -5513,7 +5513,8 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le 18 nivôse an XI, le tailleur de pierres déclare la naissance de Gaspard et appose sa marque. Le 16 thermidor, il meurt à cinq heures du matin. Le registre le dit maçon, âgé de 50 ans, fils de Jean. Le nom de la mère est laiss
 2 CONC é en blanc. Le lieu de naissance paraît être Obergailbach. Le 13 octobre 1756 à Niedergailbach et le prénom Jean Gaspard viennent de l’arbre Betting. Ces indications restent incertaines. À Ormersviller, Margaretha Kupper aurai
-2 CONC t épousé Henrich Pauli le 20 ou le 23 février 1816. Les relevés consultés omettent les parents. Aucune parenté avec Jean Gaspard n’est établie.
+2 CONC t épousé Henrich Pauli le 20 ou le 23 février 1816. Les relevés consultés omettent les parents. Aucune parenté avec Jean Gaspard n’est établie. L’union des paroisses de Niedergailbach et d’Obergailbach a pris fin en 1721. E
+2 CONC n 1756 les deux registres sont à chercher séparément.
 1 SOUR @SOR1@
 1 SOUR @SOR2@
 1 SOUR @SOR3@
@@ -5524,6 +5525,8 @@
 1 SOUR @SHB353@
 1 SOUR @SVSG25@
 1 SOUR @SVSG26@
+1 SOUR @STYS70@
+1 SOUR @STYS71@
 0 @I177@ INDI
 1 NAME Marie Cécile /HUTH/
 2 GIVN Marie Cécile
@@ -8317,12 +8320,16 @@
 1 FAMS @F176@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le prénom Jean est indiqué au décès de son fils. Il reste à contrôler la correspondance avec le porcher de l’arbre Betting.
+1 NOTE Le prénom Jean est indiqué au décès de son fils. Il reste à contrôler la correspondance avec le porcher de l’arbre Betting. L’inventaire allemand indique qu’avant 1734 Eppenbrunn dépend de Walschbronn. La recherche d’un ba
+2 CONC ptême vers 1725 doit aussi porter sur cette paroisse.
 1 SOUR @SOR2@
 1 SOUR @SHB352@
 1 SOUR @SHB176@
 1 SOUR @SHB704@
 1 SOUR @SHB705@
+1 SOUR @STYS72@
+1 SOUR @STYS73@
+1 SOUR @STYS74@
 0 @I353@ INDI
 1 NAME Madeleine /SEGETZER/
 2 GIVN Madeleine
@@ -8994,7 +9001,8 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Élisabeth au baptême de Dorothée en 1783 et à son mariage en 1808. La graphie Bircker est la lecture la plus probable après comparaison avec le baptême de Jean Nicolas, fils de Jean Gossé et d’Anne Élisabeth en 1779. La parent
-2 CONC é entre les deux enfants reste à confirmer par un autre acte. L’arbre d’Éric Pfeiffer lui donne les prénoms Marie Élisabeth. Son ascendance reste proposée sous cette réserve.
+2 CONC é entre les deux enfants reste à confirmer par un autre acte. L’arbre d’Éric Pfeiffer lui donne les prénoms Marie Élisabeth. Son ascendance reste proposée sous cette réserve. Le registre de Siewiller couvre la date de 1752 don
+2 CONC née pour sa naissance. L’index consulté n’apporte pas la filiation.
 1 SOUR @SEP375@
 1 SOUR @SEP750@
 1 SOUR @SEP751@
@@ -9002,6 +9010,8 @@
 1 SOUR @SSIE21@
 1 SOUR @SSIE11@
 1 SOUR @SSIE22@
+1 SOUR @STYS90@
+1 SOUR @STYS63@
 0 @I376@ INDI
 1 NAME Joseph /REEB/
 2 GIVN Joseph
@@ -12109,9 +12119,12 @@
 1 FAMS @F352@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres. Pour vérifier le décès proposé à Eppenbrunn, le registre de Trulben couvre cette période.
 1 SOUR @SHB704@
 1 SOUR @SHB352@
+1 SOUR @STYS72@
+1 SOUR @STYS73@
+1 SOUR @STYS75@
 0 @I705@ INDI
 1 NAME Marie Barbe /KEMPER/
 2 GIVN Marie Barbe
@@ -12127,9 +12140,12 @@
 1 FAMS @F352@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres.
+1 NOTE Filiation proposée par Hubert Betting, à contrôler dans les registres. Pour vérifier le décès proposé à Eppenbrunn, le registre de Trulben couvre cette période.
 1 SOUR @SHB705@
 1 SOUR @SHB352@
+1 SOUR @STYS72@
+1 SOUR @STYS73@
+1 SOUR @STYS75@
 0 @I706@ INDI
 1 NAME Jean Georges /SEGETZER/
 2 GIVN Jean Georges
@@ -13163,6 +13179,12 @@
 2 DATE 11 APR 1760
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SEP750@
+1 ASSO @I965938@
+2 RELA Identité possible
+2 SOUR @STYS55@
+2 SOUR @STYS83@
+2 SOUR @STYS87@
+2 SOUR @STYS88@
 1 OCCU Tisserand
 2 SOUR @SEP750@
 1 FAMC @F750@
@@ -13170,10 +13192,17 @@
 1 FAMS @F375@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer le cite comme père de Marie Élisabeth Bircker.
+1 NOTE Éric Pfeiffer le cite comme père de Marie Élisabeth Bircker. Un Jean Jacques, fils d’Henri et de Catherine selon un relevé de mariage, épouse Anne Marguerite Wagner en 1729. Les actes de Siewiller doivent encore établir s’il s
+2 CONC ’agit du même époux en 1741.
 1 SOUR @SEP750@
 1 SOUR @SEP1500@
 1 SOUR @SEP1501@
+1 SOUR @STYS55@
+1 SOUR @STYS83@
+1 SOUR @STYS84@
+1 SOUR @STYS87@
+1 SOUR @STYS88@
+1 SOUR @STYS63@
 0 @I751@ INDI
 1 NAME Marie Catherine /BAUMGARTEN/
 2 GIVN Marie Catherine
@@ -13191,10 +13220,14 @@
 1 FAMS @F375@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer la cite comme mère de Marie Élisabeth Bircker.
+1 NOTE Éric Pfeiffer la cite comme mère de Marie Élisabeth Bircker. Les arbres consultés donnent une union avec Jean Jacques en 1741 à Siewiller. La première union proposée pour lui remonte à 1729.
 1 SOUR @SEP751@
 1 SOUR @SEP1502@
 1 SOUR @SEP1503@
+1 SOUR @STYS87@
+1 SOUR @STYS88@
+1 SOUR @STYS89@
+1 SOUR @STYS63@
 0 @I754@ INDI
 1 NAME Michel /BACH/
 2 GIVN Michel
@@ -17497,13 +17530,17 @@
 1 FAMS @F736@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Veuve de Mathias Peiffer, elle meurt le 22 mai 1752 à cinq heures du matin. Jörg Jacob Pfeiffer signe à la sépulture, sans indication de parenté. Les parents attribués à Christine viennent du relevé familial.
+1 NOTE Veuve de Mathias Peiffer, elle meurt le 22 mai 1752 à cinq heures du matin. Jörg Jacob Pfeiffer signe à la sépulture, sans indication de parenté. Les parents attribués à Christine viennent du relevé familial. Le relevé de Chrism
+2 CONC an en 1686 ne permet pas de confirmer la naissance attribuée à Christine le 17 novembre 1684.
 1 SOUR @SVEC39@
 1 SOUR @SVEC38@
 1 SOUR @SVEC40@
 1 SOUR @SEP1473@
 1 SOUR @SEP2946@
 1 SOUR @SEP2947@
+1 SOUR @STYS91@
+1 SOUR @STYS92@
+1 SOUR @STYS93@
 0 @I1474@ INDI
 1 NAME Jean Adam /SISSON/
 2 GIVN Jean Adam
@@ -17873,15 +17910,29 @@
 2 DATE 13 JAN 1742
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SEP1500@
+1 ASSO @I965936@
+2 RELA Mère possible
+2 SOUR @STYS54@
+2 SOUR @STYS58@
+2 SOUR @STYS82@
 1 FAMC @F1500@
 2 STAT challenged
 1 FAMS @F750@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer le cite comme père de Jean Jacques Bircker.
+1 NOTE Le mariage de Jean Jacques Bircker avec Anne Marguerite Wagner en 1729 ressort sous les prénoms de parents Henri et Catherine. L’identité de la mère d’Henri reste ouverte. Éric Pfeiffer propose Agnès Sins. Marie Friedrich, qui a
+2 CONC urait épousé Veit en 1674, s’accorde mieux avec une naissance vers 1678. La date de naissance et les deux unions avancées viennent d’arbres.
 1 SOUR @SEP1500@
 1 SOUR @SEP3000@
 1 SOUR @SEP3001@
+1 SOUR @STYS52@
+1 SOUR @STYS54@
+1 SOUR @STYS58@
+1 SOUR @STYS80@
+1 SOUR @STYS81@
+1 SOUR @STYS82@
+1 SOUR @STYS83@
+1 SOUR @STYS84@
 0 @I1501@ INDI
 1 NAME Catherine /BUCHHOLTZER/
 2 GIVN Catherine
@@ -17897,8 +17948,11 @@
 1 FAMS @F750@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer la cite comme mère de Jean Jacques Bircker.
+1 NOTE Éric Pfeiffer la cite comme mère de Jean Jacques Bircker. Le relevé du mariage de 1729 concorde avec le prénom de Catherine. La recherche sur le nom Buchholtzer retrouve des arbres.
 1 SOUR @SEP1501@
+1 SOUR @STYS54@
+1 SOUR @STYS83@
+1 SOUR @STYS85@
 0 @I1502@ INDI
 1 NAME Jean Martin /BAUMGARTEN/
 2 GIVN Jean Martin
@@ -21823,13 +21877,14 @@
 2 GIVN Mathias
 2 SURN BIRCKER
 1 SEX M
-1 BIRT
-2 DATE 10 SEP 1645
-2 PLAC Landeck, Tyrol, Autriche
-2 SOUR @SEP2946@
 1 DEAT
 2 DATE 21 MAY 1710
 2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SEP2946@
+1 ASSO @I965902@
+2 RELA Identité possible
+2 SOUR @STYS5@
+2 SOUR @STYS6@
 2 SOUR @SEP2946@
 1 OCCU Charpentier
 2 SOUR @SEP2946@
@@ -21838,10 +21893,18 @@
 1 FAMS @F1473@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer situe la naissance de ce charpentier à Landeck et sa mort à Weyer. Il le donne comme frère de Veit et cite leur père Elias.
+1 NOTE Éric Pfeiffer donne ce charpentier pour frère de Veit. Le 10 septembre 1645 attribué à sa naissance à Landeck correspond au baptême d’un Matthäus Pircher à See. Il faudrait une pièce qui nomme ses parents ou son village d’or
+2 CONC igine en Alsace pour les identifier au même homme. Le prénom de Matheus et ceux d’Anna Elisabeth se retrouvent dans un relevé de baptême du Bas-Rhin en 1686.
 1 SOUR @SEP6000@
 1 SOUR @SEP6001@
 1 SOUR @SEP2946@
+1 SOUR @STYS5@
+1 SOUR @STYS6@
+1 SOUR @STYS13@
+1 SOUR @STYS1@
+1 SOUR @STYS7@
+1 SOUR @STYS91@
+1 SOUR @STYS92@
 0 @I2947@ INDI
 1 NAME Marie Anne Élisabeth /SINS/
 2 GIVN Marie Anne Élisabeth
@@ -21860,10 +21923,15 @@
 1 FAMS @F1473@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le relevé familial la fait naître en Bavière. Il propose Georges Sins et Marie Geyer comme parents, les mêmes que ceux d’Agnès qui épouse Veit Bircker.
+1 NOTE Le relevé familial la fait naître en Bavière. Il propose Georges Sins et Marie Geyer comme parents, les mêmes que ceux d’Agnès qui épouse Veit Bircker. Les deux prénoms Anna Elisabeth figurent avec Matheus dans un index du Bas-R
+2 CONC hin en 1686. Le patronyme maternel reste à contrôler.
 1 SOUR @SEP6002@
 1 SOUR @SEP6003@
 1 SOUR @SEP2947@
+1 SOUR @STYS65@
+1 SOUR @STYS66@
+1 SOUR @STYS67@
+1 SOUR @STYS91@
 0 @I2948@ INDI
 1 NAME Jacques /SISSON/
 2 GIVN Jacques
@@ -22247,10 +22315,7 @@
 2 GIVN Veit
 2 SURN BIRCKER
 1 SEX M
-1 BIRT
-2 DATE 1645
-2 PLAC See, Tyrol, Autriche
-2 SOUR @SEP3000@
+1 FAMS @F964304@
 1 OCCU Maire de Siewiller et maître des grandes œuvres
 2 SOUR @SEP3000@
 1 FAMC @F2946@
@@ -22258,11 +22323,22 @@
 1 FAMS @F1500@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE L’arbre d’Éric Pfeiffer situe sa naissance à See dans le Tyrol. Il lui attribue la mairie de Siewiller de 1684 à 1690 et le titre de maître des grandes œuvres. La seconde union avec Agnès Sins reste à vérifier dans les regist
-2 CONC res de Weyer.
+1 NOTE Éric Pfeiffer lui attribue la mairie de Siewiller de 1684 à 1690 et le titre de maître des grandes œuvres. La naissance proposée à See en 1645 reste introuvable. D’autres arbres donnent 1647 ou environ 1655. Le prénom de Veit fi
+2 CONC gure avec celui d’Agnès dans un relevé de baptême du Bas-Rhin en 1684. L’union antérieure avec Marie Friedrich et la parenté avec Elias Pircher restent à vérifier.
 1 SOUR @SEP3000@
 1 SOUR @SEP6000@
 1 SOUR @SEP6001@
+1 SOUR @STYS5@
+1 SOUR @STYS10@
+1 SOUR @STYS11@
+1 SOUR @STYS12@
+1 SOUR @STYS52@
+1 SOUR @STYS56@
+1 SOUR @STYS59@
+1 SOUR @STYS76@
+1 SOUR @STYS77@
+1 SOUR @STYS8@
+1 SOUR @STYS14@
 0 @I3001@ INDI
 1 NAME Agnès /SINS/
 2 GIVN Agnès
@@ -22276,10 +22352,18 @@
 1 FAMS @F1500@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer la cite comme mère de Henri Bircker.
+1 NOTE Une Agnès est donnée pour mère du petit Matheus Bircker en 1684. Son nom de naissance n’est pas visible dans le relevé. L’identification à Agnès Sins et l’attribution de son autre fils présumé Henri reposent sur des arbre
+2 CONC s qui divergent.
 1 SOUR @SEP3001@
 1 SOUR @SEP6002@
 1 SOUR @SEP6003@
+1 SOUR @STYS56@
+1 SOUR @STYS57@
+1 SOUR @STYS76@
+1 SOUR @STYS77@
+1 SOUR @STYS81@
+1 SOUR @STYS82@
+1 SOUR @STYS65@
 0 @I3016@ INDI
 1 NAME Jean Hugues /BACH/
 2 GIVN Jean Hugues
@@ -25222,41 +25306,51 @@
 1 NOTE Éric Pfeiffer la cite comme mère de Marguerite Metzger.
 1 SOUR @SEP5999@
 0 @I6000@ INDI
-1 NAME Elias /BIRCKER/
+1 NAME Elias /PIRCHER/
 2 GIVN Elias
-2 SURN BIRCKER
+2 SURN PIRCHER
 1 SEX M
-1 BIRT
-2 DATE ABT 1620
-2 PLAC Landeck, Tyrol, Autriche
-2 SOUR @SEP6000@
 1 DEAT
 2 DATE 24 FEB 1684
-2 PLAC Landeck, Tyrol, Autriche
-2 SOUR @SEP6000@
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS9@
+1 BURI
+2 PLAC Cimetière Saint-Sébastien de See, Tyrol, Autriche
+2 SOUR @STYS9@
 1 FAMS @F2946@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer attribue à Elias et Marie Zelf deux fils, Mathias et Veit. Leur naissance est située la même année à deux endroits du Tyrol. La parenté et les dates demandent vérification.
+1 NOTE À See, Elias Pircher est déjà marié à Maria quand leur fille Anna est baptisée en 1642. Le 7 janvier 1664, le mariage de leur fils Andreas donne les noms des deux parents. En 1684, le curé évoque le très grand âge d’Elias e
+2 CONC t sa sépulture au cimetière de Saint-Sébastien. L’arbre d’Éric Pfeiffer le nomme Elias Bircker et propose une naissance vers 1620 à Landeck. Ni cette naissance ni la parenté des Bircker d’Alsace avec lui ne sont établies.
 1 SOUR @SEP6000@
+1 SOUR @STYS2@
+1 SOUR @STYS4@
+1 SOUR @STYS5@
+1 SOUR @STYS7@
+1 SOUR @STYS16@
+1 SOUR @STYS9@
+1 SOUR @STYS18@
+1 SOUR @STYS14@
 0 @I6001@ INDI
-1 NAME Marie /ZELF/
-2 GIVN Marie
-2 SURN ZELF
+1 NAME Maria /ZALFIN/
+2 GIVN Maria
+2 SURN ZALFIN
 1 SEX F
-1 BIRT
-2 DATE ABT 1620
-2 PLAC Landeck, Tyrol, Autriche
-2 SOUR @SEP6001@
 1 DEAT
 2 DATE 1 APR 1664
-2 PLAC Landeck, Tyrol, Autriche
-2 SOUR @SEP6001@
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS8@
 1 FAMS @F2946@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer la cite comme mère de Veit Bircker.
+1 NOTE Maria Zalfin, appelée Marie Zelf dans l’arbre d’Éric Pfeiffer. Le curé de See la nomme à Noël 1643 au baptême de Christina, puis en juillet 1648 à celui de Jacob. Elle meurt le 1ᵉʳ avril 1664, près de trois mois après le
+2 CONC s noces de son fils Andreas. Le registre ne donne ni ses parents ni la naissance proposée vers 1620 à Landeck. Sa parenté avec les Bircker de Weyer reste à démontrer.
 1 SOUR @SEP6001@
+1 SOUR @STYS4@
+1 SOUR @STYS7@
+1 SOUR @STYS16@
+1 SOUR @STYS8@
+1 SOUR @STYS14@
 0 @I6002@ INDI
 1 NAME Georges /SINS/
 2 GIVN Georges
@@ -72805,6 +72899,724 @@
 1 NOTE Veuf au mariage de 1655, il est inscrit Schöpff. Son décès précède de cinq jours celui d’Elisabeth Santer. Le décès du 29 janvier est celui de Georg Schöpf.
 1 SOUR @SSFT212@
 1 SOUR @SSFT246@
+0 @I965900@ INDI
+1 NAME Anna /PIRCHER/
+2 GIVN Anna
+2 SURN PIRCHER
+1 SEX F
+1 BAPM
+2 DATE 25 SEP 1642
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS2@
+2 SOUR @STYS3@
+1 FAMC @F2946@
+1 NOTE Le 25 septembre 1642 le prêtre nomme Elias et son épouse Maria. L’emplacement réservé à la marraine est resté blanc.
+1 SOUR @STYS2@
+1 SOUR @STYS3@
+1 SOUR @STYS1@
+0 @I965901@ INDI
+1 NAME Christina /PIRCHER/
+2 GIVN Christina
+2 SURN PIRCHER
+1 SEX F
+1 BAPM
+2 DATE 25 DEC 1643
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS4@
+1 FAMC @F2946@
+1 ASSO @I965920@
+2 RELA Marraine possible
+2 SOUR @STYS4@
+2 SOUR @STYS30@
+1 NOTE Baptisée le jour de Noël. Comme elle, sa marraine, épouse de Matthäus Zangerle, porte le prénom Christina.
+1 SOUR @STYS4@
+1 SOUR @STYS1@
+0 @I965902@ INDI
+1 NAME Matthäus /PIRCHER/
+2 GIVN Matthäus
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE 10 SEP 1645
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS5@
+2 SOUR @STYS6@
+1 FAMC @F2946@
+1 ASSO @I2946@
+2 RELA Identité possible
+2 SOUR @STYS5@
+2 SOUR @STYS6@
+2 SOUR @SEP2946@
+1 ASSO @I965919@
+2 RELA Parrain possible
+2 SOUR @STYS5@
+2 SOUR @STYS30@
+1 NOTE À See, son parrain s’appelle lui aussi Matthäus. Le registre ne dit rien du sort du garçon après son baptême. L’identification au charpentier de Weyer reste à prouver.
+1 SOUR @STYS5@
+1 SOUR @STYS6@
+1 SOUR @STYS1@
+1 SOUR @STYS7@
+1 SOUR @SEP2946@
+0 @I965903@ INDI
+1 NAME Jacob /PIRCHER/
+2 GIVN Jacob
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE JUL 1648
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS7@
+1 FAMC @F2946@
+1 ASSO @I965919@
+2 RELA Parrain possible
+2 SOUR @STYS7@
+2 SOUR @STYS30@
+1 NOTE Fils d’Elias et de Maria Zalfin. Le jour du baptême semble être le 10 juillet. Le marié de mai 1692 est un autre Jacob, fils de Christian.
+1 SOUR @STYS7@
+1 SOUR @STYS1@
+1 SOUR @STYS99@
+1 SOUR @STYS101@
+0 @I965904@ INDI
+1 NAME Andreas /PIRCHER/
+2 GIVN Andreas
+2 SURN PIRCHER
+1 SEX M
+1 FAMC @F2946@
+1 FAMS @F964299@
+1 NOTE Le 7 janvier 1664, le curé de See le dit fils légitime d’Elias et de Maria Zalfin. À Grins, quatre baptêmes entre 1667 et 1675 situent son foyer à Pians.
+1 SOUR @STYS16@
+1 SOUR @STYS19@
+1 SOUR @STYS15@
+1 SOUR @STYS42@
+1 SOUR @STYS43@
+1 SOUR @STYS46@
+1 SOUR @STYS95@
+0 @I965905@ INDI
+1 NAME Simon /PIRCHER/
+2 GIVN Simon
+2 SURN PIRCHER
+1 SEX M
+1 FAMC @F2946@
+2 STAT challenged
+1 FAMS @F964300@
+1 NOTE Le mariage le dit fils légitime d’Elias Pircher. Sa mère n’y est pas nommée. Son rattachement au foyer d’Elias et Maria reste donc proposé. Les baptêmes de ses enfants situent la famille à Glittstein puis à Rauth.
+1 SOUR @STYS18@
+1 SOUR @STYS20@
+1 SOUR @STYS15@
+1 SOUR @STYS21@
+1 SOUR @STYS22@
+0 @I965906@ INDI
+1 NAME Maria /SPANER/
+2 GIVN Maria
+2 SURN SPANER
+1 SEX F
+1 FAMC @F964301@
+1 ASSO @I965941@
+2 RELA Identité possible
+2 SOUR @STYS108@
+2 SOUR @STYS16@
+2 SOUR @STYS114@
+1 FAMS @F964299@
+1 NOTE Inscrite Spanerin au mariage et à plusieurs baptêmes. Son père Christian est nommé en 1664. Une Maria, fille de Christian, a été baptisée à Grins en septembre 1643. L’identification reste à vérifier.
+1 SOUR @STYS16@
+1 SOUR @STYS17@
+1 SOUR @STYS19@
+1 SOUR @STYS43@
+1 SOUR @STYS108@
+1 SOUR @STYS109@
+1 SOUR @STYS110@
+0 @I965907@ INDI
+1 NAME Maria /WAIBL/
+2 GIVN Maria
+2 SURN WAIBL
+1 SEX F
+1 FAMC @F964302@
+1 FAMS @F964300@
+1 NOTE Fille de feu Michael Waibl, du ressort de Kappl. Elle apparaît aussi sous la forme Waiblin à See.
+1 SOUR @STYS18@
+1 SOUR @STYS20@
+1 SOUR @STYS21@
+1 SOUR @STYS22@
+1 SOUR @STYS23@
+0 @I965908@ INDI
+1 NAME Christian /SPANER/
+2 GIVN Christian
+2 SURN SPANER
+1 SEX M
+1 ASSO @I965944@
+2 RELA Identité possible
+2 SOUR @STYS16@
+2 SOUR @STYS108@
+2 SOUR @STYS115@
+2 SOUR @STYS118@
+1 FAMS @F964301@
+1 FAMS @F964310@
+1 NOTE Père de Maria au mariage de See. Le baptême de septembre 1643 à Grins pourrait concerner cette famille de Pians.
+1 SOUR @STYS16@
+1 SOUR @STYS17@
+1 SOUR @STYS19@
+1 SOUR @STYS108@
+0 @I965909@ INDI
+1 NAME Michael /WAIBL/
+2 GIVN Michael
+2 SURN WAIBL
+1 SEX M
+1 DEAT
+2 DATE BEF 27 NOV 1664
+2 SOUR @STYS18@
+1 FAMS @F964302@
+1 NOTE Il est déjà décédé lorsque sa fille Maria épouse Simon Pircher à See.
+1 SOUR @STYS18@
+1 SOUR @STYS20@
+0 @I965910@ INDI
+1 NAME Bernardus /PIRCHER/
+2 GIVN Bernardus
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE 17 AUG 1665
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS21@
+1 FAMC @F964300@
+1 NOTE À Glittstein, son parrain Christophorus est meunier. Rien ne permet encore de lui attribuer la sépulture d’un fils sans prénom en 1668.
+1 SOUR @STYS21@
+1 SOUR @STYS23@
+0 @I965911@ INDI
+1 NAME Ursula /PIRCHER/
+2 GIVN Ursula
+2 SURN PIRCHER
+1 SEX F
+1 BAPM
+2 DATE 17 OCT 1667
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS22@
+1 FAMC @F964300@
+1 NOTE Le curé situe ses parents à Rauth et cite la meunière Helena comme marraine.
+1 SOUR @STYS22@
+1 SOUR @STYS48@
+0 @I965912@ INDI
+1 NAME Sebastian /PIRCHER/
+2 GIVN Sebastian
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE 30 OCT 1670
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS24@
+1 FAMC @F964300@
+1 ASSO @I965930@
+2 RELA Filleul possible
+2 SOUR @STYS104@
+2 SOUR @STYS47@
+1 FAMS @F964305@
+1 NOTE Georgius le tient sur les fonts. Le marié de 1694 est fils de Simon et de Maria. Le nom de la mère étant peu lisible, le rapprochement avec cet enfant de 1670 reste probable.
+1 SOUR @STYS24@
+1 SOUR @STYS47@
+1 SOUR @STYS102@
+1 SOUR @STYS103@
+0 @I965913@ INDI
+1 NAME Sabina /PIRCHER/
+2 GIVN Sabina
+2 SURN PIRCHER
+1 SEX F
+1 BAPM
+2 DATE OCT 1672
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS25@
+1 FAMC @F964300@
+1 NOTE Baptisée en octobre 1672, probablement le 24. Sa marraine se nomme Maria Zangerlin.
+1 SOUR @STYS25@
+0 @I965914@ INDI
+1 NAME Martin /PIRCHER/
+2 GIVN Martin
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE 29 OCT 1675
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS26@
+1 FAMC @F964300@
+1 NOTE Le parrain porte le prénom Georgius comme celui de Sebastian cinq ans plus tôt.
+1 SOUR @STYS26@
+0 @I965915@ INDI
+1 NAME Thomas /PIRCHER/
+2 GIVN Thomas
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE 18 DEC 1667
+2 PLAC Grins, Tyrol, Autriche
+2 SOUR @STYS42@
+1 FAMC @F964299@
+1 NOTE Le registre de Grins nomme un autre Thomas de Pians comme parrain.
+1 SOUR @STYS42@
+1 SOUR @STYS41@
+1 SOUR @STYS49@
+0 @I965916@ INDI
+1 NAME Magnus /PIRCHER/
+2 GIVN Magnus
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE 4 SEP 1669
+2 PLAC Grins, Tyrol, Autriche
+2 SOUR @STYS43@
+2 SOUR @STYS44@
+1 FAMC @F964299@
+1 NOTE Son parrain se prénomme Thomas. Le curé indique que tous sont de Pians.
+1 SOUR @STYS43@
+1 SOUR @STYS44@
+1 SOUR @STYS41@
+0 @I965917@ INDI
+1 NAME Andreas /PIRCHER/
+2 GIVN Andreas
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE 29 NOV 1673
+2 PLAC Grins, Tyrol, Autriche
+2 SOUR @STYS46@
+1 FAMC @F964299@
+1 NOTE Prénommé comme son père, il a pour parrain Joannes, de Pians.
+1 SOUR @STYS46@
+1 SOUR @STYS94@
+0 @I965918@ INDI
+1 NAME Franciscus /PIRCHER/
+2 GIVN Franciscus
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE 29 JAN 1675
+2 PLAC Grins, Tyrol, Autriche
+2 SOUR @STYS95@
+1 FAMC @F964299@
+1 NOTE Fils d’Andreas et Maria Spanerin. Comme en 1673, le parrain se nomme Joannes et vient de Pians.
+1 SOUR @STYS95@
+1 SOUR @STYS94@
+0 @I965919@ INDI
+1 NAME Matthäus /ZANGERLE/
+2 GIVN Matthäus
+2 SURN ZANGERLE
+1 SEX M
+1 ASSO @I965902@
+2 RELA Filleul possible
+2 SOUR @STYS5@
+2 SOUR @STYS30@
+1 ASSO @I965903@
+2 RELA Filleul possible
+2 SOUR @STYS7@
+2 SOUR @STYS30@
+1 FAMS @F964303@
+1 NOTE Père de quatre enfants avec Christina. Un Matthäus Zangerle meurt à See en 1684. L’acte ne nomme pas son épouse.
+1 SOUR @STYS31@
+1 SOUR @STYS32@
+1 SOUR @STYS33@
+1 SOUR @STYS12@
+1 SOUR @STYS30@
+1 SOUR @STYS34@
+0 @I965920@ INDI
+1 NAME Christina /CRISMERIN/
+2 GIVN Christina
+2 SURN CRISMERIN
+1 SEX F
+1 DEAT
+2 DATE 30 MAY 1675
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS30@
+1 ASSO @I965901@
+2 RELA Filleule possible
+2 SOUR @STYS4@
+2 SOUR @STYS30@
+1 FAMS @F964303@
+1 NOTE Le curé la nomme comme épouse de Matthäus Zangerle dans le registre des décès. Une Christina, épouse d’un homme de ce nom, avait tenu Christina Pircher sur les fonts en 1643.
+1 SOUR @STYS30@
+1 SOUR @STYS4@
+1 SOUR @STYS33@
+1 SOUR @STYS12@
+0 @I965921@ INDI
+1 NAME Joannes /ZANGERLE/
+2 GIVN Joannes
+2 SURN ZANGERLE
+1 SEX M
+1 BAPM
+2 DATE AUG 1637
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS31@
+1 FAMC @F964303@
+1 NOTE Le couple Zangerle et Crismerin figure dès 1637 dans les premières pages du livre de baptêmes.
+1 SOUR @STYS31@
+0 @I965922@ INDI
+1 NAME Christophorus /ZANGERLE/
+2 GIVN Christophorus
+2 SURN ZANGERLE
+1 SEX M
+1 BAPM
+2 DATE 1641
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS32@
+1 FAMC @F964303@
+1 NOTE Baptisé à See en 1641, dans la même paroisse que les enfants d’Elias.
+1 SOUR @STYS32@
+0 @I965923@ INDI
+1 NAME Georgius /ZANGERLE/
+2 GIVN Georgius
+2 SURN ZANGERLE
+1 SEX M
+1 BAPM
+2 DATE 25 MAY 1644
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS33@
+1 FAMC @F964303@
+1 NOTE Baptisé cinq mois après le Noël où une Christina Zangerle apparaît comme marraine chez les Pircher.
+1 SOUR @STYS33@
+0 @I965924@ INDI
+1 NAME Balthasar /ZANGERLE/
+2 GIVN Balthasar
+2 SURN ZANGERLE
+1 SEX M
+1 BAPM
+2 DATE 6 JAN 1647
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS12@
+1 FAMC @F964303@
+1 NOTE Baptisé le jour de l’Épiphanie, il porte le nom de l’un des Rois mages.
+1 SOUR @STYS12@
+0 @I965925@ INDI
+1 NAME Maria /PFUNDIN/
+2 GIVN Maria
+2 SURN PFUNDIN
+1 SEX F
+1 FAMS @F964305@
+1 NOTE La lecture du nom de la mariée de 1694 s’appuie sur les baptêmes de ses enfants Jacobus et Caecilia.
+1 SOUR @STYS47@
+1 SOUR @STYS102@
+1 SOUR @STYS103@
+0 @I965926@ INDI
+1 NAME Jacobus /PIRCHER/
+2 GIVN Jacobus
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE 6 JUL 1695
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS102@
+1 FAMC @F964305@
+2 STAT challenged
+1 ASSO @I965928@
+2 RELA Parrain possible
+2 SOUR @STYS102@
+2 SOUR @STYS99@
+1 NOTE Fils de Sebastian Pircher et Maria Pfundin. Le lien du père avec le petit Sebastian baptisé en 1670 reste à confirmer. Le parrain est Jacob Pircher.
+1 SOUR @STYS102@
+1 SOUR @STYS47@
+0 @I965927@ INDI
+1 NAME Caecilia /PIRCHER/
+2 GIVN Caecilia
+2 SURN PIRCHER
+1 SEX F
+1 BAPM
+2 DATE 24 OCT 1697
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS103@
+1 FAMC @F964305@
+2 STAT challenged
+1 ASSO @I965929@
+2 RELA Marraine possible
+2 SOUR @STYS103@
+2 SOUR @STYS99@
+1 NOTE Veronica Baldaufin est sa marraine. La filiation de l’enfant est explicite, l’identification de son père au baptisé de 1670 reste à confirmer.
+1 SOUR @STYS103@
+1 SOUR @STYS47@
+0 @I965928@ INDI
+1 NAME Jacob /PIRCHER/
+2 GIVN Jacob
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE 17 JUL 1666
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS101@
+1 FAMC @F964306@
+1 ASSO @I965926@
+2 RELA Filleul possible
+2 SOUR @STYS102@
+2 SOUR @STYS99@
+1 FAMS @F964307@
+1 NOTE Au mariage, son nom semble commencer par un B. Les parents, Christian Pircher et Eva Stangerin, sont aussi nommés au baptême de 1666. Il se distingue du Jacob d’Elias et de Maria.
+1 SOUR @STYS99@
+1 SOUR @STYS100@
+1 SOUR @STYS101@
+1 SOUR @STYS15@
+0 @I965929@ INDI
+1 NAME Veronica /BALDAUFIN/
+2 GIVN Veronica
+2 SURN BALDAUFIN
+1 SEX F
+1 ASSO @I965927@
+2 RELA Filleule possible
+2 SOUR @STYS103@
+2 SOUR @STYS99@
+1 FAMS @F964307@
+1 NOTE Elle épouse Jacob à See en mai 1692. Une femme de son nom est la marraine de Caecilia Pircher en 1697.
+1 SOUR @STYS99@
+1 SOUR @STYS100@
+1 SOUR @STYS103@
+1 SOUR @STYS104@
+0 @I965930@ INDI
+1 NAME Sebastian /PIRCHER/
+2 GIVN Sebastian
+2 SURN PIRCHER
+1 SEX M
+1 BAPM
+2 DATE 12 JAN 1699
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS104@
+1 FAMC @F964307@
+1 ASSO @I965912@
+2 RELA Parrain possible
+2 SOUR @STYS104@
+2 SOUR @STYS47@
+1 NOTE Fils de Jacob et de Veronica. Son parrain porte lui aussi le nom de Sebastian Pircher.
+1 SOUR @STYS104@
+0 @I965931@ INDI
+1 NAME Christian /PIRCHER/
+2 GIVN Christian
+2 SURN PIRCHER
+1 SEX M
+1 FAMS @F964306@
+1 NOTE Le baptême puis le mariage de son fils Jacob donnent le prénom du père et le nom de la mère, Eva Stangerin.
+1 SOUR @STYS101@
+1 SOUR @STYS99@
+1 SOUR @STYS28@
+1 SOUR @STYS29@
+0 @I965932@ INDI
+1 NAME Eva /STANGERIN/
+2 GIVN Eva
+2 SURN STANGERIN
+1 SEX F
+1 FAMS @F964306@
+1 NOTE On lit aussi Stangerlin. Les mêmes noms parentaux se retrouvent aux mariages de Simon et d’Andreas.
+1 SOUR @STYS101@
+1 SOUR @STYS99@
+1 SOUR @STYS28@
+1 SOUR @STYS29@
+0 @I965933@ INDI
+1 NAME Simon /PIRCHER/
+2 GIVN Simon
+2 SURN PIRCHER
+1 SEX M
+1 FAMC @F964306@
+1 FAMS @F964308@
+1 NOTE C’est l’époux d’Anna Stark et le fils de Christian et d’Eva. Un autre Simon, fils d’Elias, épouse Maria Waibl.
+1 SOUR @STYS28@
+0 @I965934@ INDI
+1 NAME Anna /STARK/
+2 GIVN Anna
+2 SURN STARK
+1 SEX F
+1 FAMS @F964308@
+1 NOTE Épouse de Simon Pircher. Les parents du marié sont Christian et Eva.
+1 SOUR @STYS28@
+0 @I965935@ INDI
+1 NAME Andreas /PIRCHER/
+2 GIVN Andreas
+2 SURN PIRCHER
+1 SEX M
+1 FAMC @F964306@
+1 NOTE Ce fils de Christian et d’Eva est distinct de l’époux de Maria Spaner.
+1 SOUR @STYS29@
+0 @I965936@ INDI
+1 NAME Marie /FRIEDRICH/
+2 GIVN Marie
+2 SURN FRIEDRICH
+1 SEX F
+1 ASSO @I1500@
+2 RELA Fils possible
+2 SOUR @STYS54@
+2 SOUR @STYS58@
+2 SOUR @STYS82@
+1 FAMS @F964304@
+1 NOTE Donnée comme originaire de Siewiller, elle aurait épousé Veit à Bockenheim le 20 mai 1674. Le mariage et la maternité d’Henri sont deux questions distinctes.
+1 SOUR @STYS52@
+1 SOUR @STYS53@
+1 SOUR @STYS54@
+1 SOUR @STYS58@
+1 SOUR @STYS59@
+1 SOUR @STYS82@
+0 @I965937@ INDI
+1 NAME Matheus /BIRCKER/
+2 GIVN Matheus
+2 SURN BIRCKER
+1 SEX M
+1 BAPM
+2 DATE 1684
+2 PLAC Bas-Rhin
+2 SOUR @STYS76@
+2 SOUR @STYS77@
+1 FAMC @F1500@
+2 STAT challenged
+1 NOTE Les relevés de 1684 donnent Matheus ou Mathaeus, fils de Veit ou Veil et d’Agnès. L’arbre OTT-MASSON situe son baptême à Weyer le 13 avril. La commune et le nom de famille d’Agnès sont à vérifier. Il ne faut pas le confondr
+2 CONC e avec le charpentier adulte à cette époque.
+1 SOUR @STYS76@
+1 SOUR @STYS77@
+1 SOUR @STYS78@
+1 SOUR @STYS56@
+1 SOUR @STYS57@
+0 @I965938@ INDI
+1 NAME Jean Jacques /BIRCKER/
+2 GIVN Jean Jacques
+2 SURN BIRCKER
+1 SEX M
+1 FAMC @F750@
+2 STAT challenged
+1 ASSO @I750@
+2 RELA Identité possible
+2 SOUR @STYS55@
+2 SOUR @STYS83@
+2 SOUR @STYS87@
+2 SOUR @STYS88@
+1 FAMS @F964309@
+1 NOTE En 1729 le relevé du mariage avec Anne Marguerite Wagner répond aux prénoms de parents Henri et Catherine. L’identité de la mère et le rapprochement avec l’époux de Marie Catherine Baumgarten restent à vérifier.
+1 SOUR @STYS83@
+1 SOUR @STYS84@
+1 SOUR @STYS55@
+1 SOUR @STYS85@
+1 SOUR @STYS87@
+0 @I965939@ INDI
+1 NAME Anne Marguerite /WAGNER/
+2 GIVN Anne Marguerite
+2 SURN WAGNER
+1 SEX F
+1 FAMS @F964309@
+1 NOTE Un relevé du Bas-Rhin mentionne son mariage avec Jean Jacques Bircker en 1729. La précision du 25 janvier à Siewiller vient d’un arbre.
+1 SOUR @STYS84@
+1 SOUR @STYS83@
+1 SOUR @STYS55@
+0 @I965940@ INDI
+1 NAME Agatha
+2 GIVN Agatha
+1 SEX F
+1 FAMS @F964310@
+1 NOTE Deux baptêmes à Grins mentionnent ce prénom à côté de Christian de Pians. Le nom de naissance de la mère reste à déchiffrer.
+1 SOUR @STYS108@
+1 SOUR @STYS114@
+0 @I965941@ INDI
+1 NAME Maria /SPANER/
+2 GIVN Maria
+2 SURN SPANER
+1 SEX F
+1 BAPM
+2 DATE SEP 1643
+2 PLAC Grins, Tyrol, Autriche
+2 SOUR @STYS108@
+2 SOUR @STYS109@
+1 FAMC @F964310@
+2 STAT challenged
+1 ASSO @I965906@
+2 RELA Identité possible
+2 SOUR @STYS108@
+2 SOUR @STYS16@
+2 SOUR @STYS114@
+1 NOTE Fille de Christian Spanner et Agatha à Pians. La même marraine paraît en 1646. Cette enfant pourrait devenir l’épouse d’Andreas Pircher vingt ans plus tard.
+1 SOUR @STYS108@
+1 SOUR @STYS109@
+1 SOUR @STYS110@
+1 SOUR @STYS113@
+1 SOUR @STYS16@
+0 @I965942@ INDI
+1 NAME Apollonia /SPANER/
+2 GIVN Apollonia
+2 SURN SPANER
+1 SEX F
+1 BAPM
+2 DATE 9 FEB 1646
+2 PLAC Grins, Tyrol, Autriche
+2 SOUR @STYS114@
+1 FAMC @F964310@
+2 STAT challenged
+1 NOTE Fille de Christian et d’Agatha à Pians, elle a pour marraine Maria Spissin. L’identification du père avec celui de l’épouse de 1664 reste proposée.
+1 SOUR @STYS114@
+1 SOUR @STYS108@
+0 @I965943@ INDI
+1 NAME Apollonia /SPANER/
+2 GIVN Apollonia
+2 SURN SPANER
+1 SEX F
+1 BAPM
+2 DATE NOV 1650
+2 PLAC Grins, Tyrol, Autriche
+2 SOUR @STYS115@
+1 FAMC @F964311@
+2 STAT challenged
+1 NOTE En novembre 1650, la première partie du prénom paraît se lire Apollonia. Le père Christian est dit junior. Le prénom abrégé de la mère semble être Elisabeth, par comparaison avec les baptêmes de 1652 et 1654.
+1 SOUR @STYS115@
+1 SOUR @STYS118@
+1 SOUR @STYS119@
+0 @I965944@ INDI
+1 NAME Christian /SPANER/
+2 GIVN Christian
+2 SURN SPANER
+1 SEX M
+1 ASSO @I965908@
+2 RELA Identité possible
+2 SOUR @STYS16@
+2 SOUR @STYS108@
+2 SOUR @STYS115@
+2 SOUR @STYS118@
+1 FAMS @F964311@
+1 NOTE Père de Francisca Romana et de Claudia à Pians. Le couple de Christian et Elisabeth est distinct de celui de Christian et Agatha. On ne sait si le père est le même homme.
+1 SOUR @STYS115@
+1 SOUR @STYS118@
+1 SOUR @STYS119@
+1 SOUR @STYS120@
+0 @I965945@ INDI
+1 NAME Elisabeth
+2 GIVN Elisabeth
+1 SEX F
+1 FAMS @F964311@
+1 NOTE Le prénom se lit plus facilement en 1652 et 1654 qu’en 1650 et 1658. Nom de famille non établi.
+1 SOUR @STYS118@
+1 SOUR @STYS119@
+1 SOUR @STYS115@
+1 SOUR @STYS120@
+0 @I965946@ INDI
+1 NAME Francisca Romana /SPANER/
+2 GIVN Francisca Romana
+2 SURN SPANER
+1 SEX F
+1 BAPM
+2 DATE FEB 1652
+2 PLAC Grins, Tyrol, Autriche
+2 SOUR @STYS118@
+1 FAMC @F964311@
+1 NOTE À Pians, le curé nomme pour marraine Maria Spissin.
+1 SOUR @STYS118@
+0 @I965947@ INDI
+1 NAME Claudia /SPANER/
+2 GIVN Claudia
+2 SURN SPANER
+1 SEX F
+1 BAPM
+2 DATE DEC 1654
+2 PLAC Grins, Tyrol, Autriche
+2 SOUR @STYS119@
+1 FAMC @F964311@
+1 NOTE Le curé donne les mêmes noms de parents et de marraine qu’en février 1652.
+1 SOUR @STYS119@
+0 @I965948@ INDI
+1 NAME Caspar /SPANER/
+2 GIVN Caspar
+2 SURN SPANER
+1 SEX M
+1 BAPM
+2 DATE JAN 1658
+2 PLAC Grins, Tyrol, Autriche
+2 SOUR @STYS120@
+1 FAMC @F964311@
+2 STAT challenged
+1 NOTE Le prénom de sa mère est abrégé. Le curé mentionne la localité de Pians.
+1 SOUR @STYS120@
+1 SOUR @STYS115@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -82337,6 +83149,144 @@
 2 PLAC Umhausen, Tyrol, Autriche
 2 SOUR @SSFT212@
 1 SOUR @SSFT212@
+0 @F964299@ FAM
+1 HUSB @I965904@
+1 WIFE @I965906@
+1 CHIL @I965915@
+1 CHIL @I965916@
+1 CHIL @I965917@
+1 CHIL @I965918@
+1 MARR
+2 DATE 7 JAN 1664
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS16@
+2 SOUR @STYS17@
+2 SOUR @STYS19@
+1 SOUR @STYS16@
+1 SOUR @STYS17@
+1 SOUR @STYS19@
+0 @F964300@ FAM
+1 HUSB @I965905@
+1 WIFE @I965907@
+1 CHIL @I965910@
+1 CHIL @I965911@
+1 CHIL @I965912@
+1 CHIL @I965913@
+1 CHIL @I965914@
+1 MARR
+2 DATE 27 NOV 1664
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS18@
+2 SOUR @STYS20@
+1 SOUR @STYS18@
+1 SOUR @STYS20@
+0 @F964301@ FAM
+1 HUSB @I965908@
+1 CHIL @I965906@
+1 SOUR @STYS16@
+1 SOUR @STYS19@
+0 @F964302@ FAM
+1 HUSB @I965909@
+1 CHIL @I965907@
+1 SOUR @STYS18@
+1 SOUR @STYS20@
+0 @F964303@ FAM
+1 HUSB @I965919@
+1 WIFE @I965920@
+1 CHIL @I965921@
+1 CHIL @I965922@
+1 CHIL @I965923@
+1 CHIL @I965924@
+1 SOUR @STYS31@
+1 SOUR @STYS32@
+1 SOUR @STYS33@
+1 SOUR @STYS12@
+1 SOUR @STYS30@
+0 @F964305@ FAM
+1 HUSB @I965912@
+1 WIFE @I965925@
+1 CHIL @I965926@
+1 CHIL @I965927@
+1 MARR
+2 DATE 29 APR 1694
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS47@
+2 SOUR @STYS102@
+2 SOUR @STYS103@
+2 NOTE Mariage à confirmer pour le Sebastian baptisé en 1670. La mère du marié est nommée Maria.
+1 SOUR @STYS47@
+1 SOUR @STYS102@
+1 SOUR @STYS103@
+0 @F964306@ FAM
+1 HUSB @I965931@
+1 WIFE @I965932@
+1 CHIL @I965928@
+1 CHIL @I965933@
+1 CHIL @I965935@
+1 SOUR @STYS101@
+1 SOUR @STYS99@
+1 SOUR @STYS28@
+1 SOUR @STYS29@
+0 @F964307@ FAM
+1 HUSB @I965928@
+1 WIFE @I965929@
+1 CHIL @I965930@
+1 MARR
+2 DATE 20 MAY 1692
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS99@
+2 SOUR @STYS100@
+1 SOUR @STYS99@
+1 SOUR @STYS100@
+0 @F964308@ FAM
+1 HUSB @I965933@
+1 WIFE @I965934@
+1 MARR
+2 PLAC See, Tyrol, Autriche
+2 SOUR @STYS28@
+1 SOUR @STYS28@
+0 @F964304@ FAM
+1 HUSB @I3000@
+1 WIFE @I965936@
+1 MARR
+2 DATE 20 MAY 1674
+2 PLAC Bouquenom, Sarre-Union, Bas-Rhin, France
+2 SOUR @STYS52@
+2 SOUR @STYS53@
+2 SOUR @STYS59@
+2 NOTE Mariage à confirmer à Bouquenom. Attribution de Marie Friedrich et date proposées par des arbres.
+1 SOUR @STYS52@
+1 SOUR @STYS53@
+1 SOUR @STYS59@
+0 @F964309@ FAM
+1 HUSB @I965938@
+1 WIFE @I965939@
+1 MARR
+2 DATE 1729
+2 PLAC Bas-Rhin
+2 SOUR @STYS83@
+2 SOUR @STYS84@
+2 NOTE Année et département selon le relevé de mariage. Le jour et la paroisse restent à vérifier.
+1 SOUR @STYS83@
+1 SOUR @STYS84@
+0 @F964310@ FAM
+1 HUSB @I965908@
+1 WIFE @I965940@
+1 CHIL @I965941@
+1 CHIL @I965942@
+1 SOUR @STYS108@
+1 SOUR @STYS114@
+0 @F964311@ FAM
+1 HUSB @I965944@
+1 WIFE @I965945@
+1 CHIL @I965943@
+1 CHIL @I965946@
+1 CHIL @I965947@
+1 CHIL @I965948@
+1 SOUR @STYS118@
+1 SOUR @STYS119@
+1 SOUR @STYS115@
+1 SOUR @STYS120@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -84348,6 +85298,8 @@
 1 SOUR @SHB353@
 1 SOUR @SVSG25@
 1 SOUR @SVSG26@
+1 SOUR @STYS70@
+1 SOUR @STYS71@
 1 SOUR @SVH2@
 1 SOUR @SVH1@
 1 SOUR @SOR4@
@@ -85273,6 +86225,9 @@
 1 SOUR @SHB176@
 1 SOUR @SHB704@
 1 SOUR @SHB705@
+1 SOUR @STYS72@
+1 SOUR @STYS73@
+1 SOUR @STYS74@
 1 SOUR @SHB353@
 1 SOUR @SHB706@
 1 SOUR @SHB707@
@@ -85498,6 +86453,8 @@
 1 SOUR @SEP750@
 1 SOUR @SEP751@
 1 SOUR @SSIE22@
+1 SOUR @STYS90@
+1 SOUR @STYS63@
 0 @F188@ FAM
 1 HUSB @I376@
 1 WIFE @I377@
@@ -86515,6 +87472,9 @@
 2 SOUR @SHB352@
 1 SOUR @SHB704@
 1 SOUR @SHB352@
+1 SOUR @STYS72@
+1 SOUR @STYS73@
+1 SOUR @STYS75@
 1 SOUR @SHB705@
 0 @F353@ FAM
 1 HUSB @I706@
@@ -86861,9 +87821,16 @@
 1 SOUR @SEP750@
 1 SOUR @SEP1500@
 1 SOUR @SEP1501@
+1 SOUR @STYS55@
+1 SOUR @STYS83@
+1 SOUR @STYS84@
+1 SOUR @STYS87@
+1 SOUR @STYS88@
+1 SOUR @STYS63@
 1 SOUR @SEP751@
 1 SOUR @SEP1502@
 1 SOUR @SEP1503@
+1 SOUR @STYS89@
 0 @F377@ FAM
 1 HUSB @I754@
 1 WIFE @I755@
@@ -88187,6 +89154,9 @@
 1 SOUR @SEP1473@
 1 SOUR @SEP2946@
 1 SOUR @SEP2947@
+1 SOUR @STYS91@
+1 SOUR @STYS92@
+1 SOUR @STYS93@
 0 @F737@ FAM
 1 HUSB @I1474@
 1 WIFE @I1475@
@@ -88314,11 +89284,21 @@
 0 @F750@ FAM
 1 HUSB @I1500@
 1 WIFE @I1501@
+1 CHIL @I965938@
 1 CHIL @I750@
 1 SOUR @SEP1500@
 1 SOUR @SEP3000@
 1 SOUR @SEP3001@
+1 SOUR @STYS52@
+1 SOUR @STYS54@
+1 SOUR @STYS58@
+1 SOUR @STYS80@
+1 SOUR @STYS81@
+1 SOUR @STYS82@
+1 SOUR @STYS83@
+1 SOUR @STYS84@
 1 SOUR @SEP1501@
+1 SOUR @STYS85@
 0 @F751@ FAM
 1 HUSB @I1502@
 1 WIFE @I1503@
@@ -89585,9 +90565,19 @@
 1 SOUR @SEP6000@
 1 SOUR @SEP6001@
 1 SOUR @SEP2946@
+1 SOUR @STYS5@
+1 SOUR @STYS6@
+1 SOUR @STYS13@
+1 SOUR @STYS1@
+1 SOUR @STYS7@
+1 SOUR @STYS91@
+1 SOUR @STYS92@
 1 SOUR @SEP6002@
 1 SOUR @SEP6003@
 1 SOUR @SEP2947@
+1 SOUR @STYS65@
+1 SOUR @STYS66@
+1 SOUR @STYS67@
 0 @F1474@ FAM
 1 HUSB @I2948@
 1 WIFE @I2949@
@@ -89717,19 +90707,35 @@
 0 @F1500@ FAM
 1 HUSB @I3000@
 1 WIFE @I3001@
+1 CHIL @I965937@
 1 CHIL @I1500@
 1 MARR
 2 DATE ABT 1683
 2 PLAC Weyer, Bas-Rhin, France
 2 SOUR @SEP3000@
 2 SOUR @SEP3001@
-2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+2 NOTE Éric Pfeiffer propose cette union environ cinq ans après la naissance estimée d’Henri. Marie Friedrich pourrait être sa mère.
 1 SOUR @SEP3000@
 1 SOUR @SEP6000@
 1 SOUR @SEP6001@
+1 SOUR @STYS5@
+1 SOUR @STYS10@
+1 SOUR @STYS11@
+1 SOUR @STYS12@
+1 SOUR @STYS52@
+1 SOUR @STYS56@
+1 SOUR @STYS59@
+1 SOUR @STYS76@
+1 SOUR @STYS77@
+1 SOUR @STYS8@
+1 SOUR @STYS14@
 1 SOUR @SEP3001@
 1 SOUR @SEP6002@
 1 SOUR @SEP6003@
+1 SOUR @STYS57@
+1 SOUR @STYS81@
+1 SOUR @STYS82@
+1 SOUR @STYS65@
 0 @F1508@ FAM
 1 HUSB @I3016@
 1 WIFE @I3017@
@@ -90669,16 +91675,30 @@
 0 @F2946@ FAM
 1 HUSB @I6000@
 1 WIFE @I6001@
+1 CHIL @I965900@
+1 CHIL @I965901@
+1 CHIL @I965902@
+1 CHIL @I965903@
+1 CHIL @I965904@
+1 CHIL @I965905@
+1 NOTE Couple déjà marié en septembre 1642. Les deux filiations vers les Bircker d’Alsace restent proposées.
+1 SOUR @STYS2@
+1 SOUR @STYS4@
+1 SOUR @STYS16@
+1 SOUR @STYS8@
 1 CHIL @I2946@
 1 CHIL @I3000@
-1 MARR
-2 DATE 1 APR 1644
-2 PLAC Landeck, Tyrol, Autriche
-2 SOUR @SEP6000@
-2 SOUR @SEP6001@
-2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
 1 SOUR @SEP6000@
+1 SOUR @STYS2@
+1 SOUR @STYS4@
+1 SOUR @STYS5@
+1 SOUR @STYS7@
+1 SOUR @STYS16@
+1 SOUR @STYS9@
+1 SOUR @STYS18@
+1 SOUR @STYS14@
 1 SOUR @SEP6001@
+1 SOUR @STYS8@
 0 @F2947@ FAM
 1 HUSB @I6002@
 1 WIFE @I6003@
@@ -110519,4 +111539,361 @@
 0 @SGRM7@ SOUR
 1 TITL Roland Gautier • Photographie du peloton n° 91 de Dieuze à Lille, collection C. Schwartz, sans identification individuelle
 1 NOTE http://garde.rep.mobile.57.free.fr/organisation.htm
+0 @STYS1@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-2, index rétrospectif des baptêmes, Pircher, p. 6
+1 NOTE https://matriken.tirol.gv.at/view/576275
+0 @STYS2@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême d’Anna, 25 septembre 1642, p. 17 en haut à droite
+1 NOTE https://matriken.tirol.gv.at/view/575149
+0 @STYS3@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, début de l’année 1642, p. 15
+1 NOTE https://matriken.tirol.gv.at/view/575151
+0 @STYS4@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Christina Pircher, 25 décembre 1643, p. 24 à gauche, juste avant 1644
+1 NOTE https://matriken.tirol.gv.at/view/575154
+0 @STYS5@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Matthäus, 10 septembre 1645, p. 31, 2ᵉ acte à droite
+1 NOTE https://matriken.tirol.gv.at/view/575064
+0 @STYS6@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0263-1, autre prise de vue du même baptême, p. 31
+1 NOTE https://matriken.tirol.gv.at/view/575060
+0 @STYS7@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Jacob, juillet 1648, p. 41 en bas à droite
+1 NOTE https://matriken.tirol.gv.at/view/575065
+0 @STYS8@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, décès de Maria Zalfin, épouse d’Elias, le 1ᵉʳ avril 1664, p. 287
+1 NOTE https://matriken.tirol.gv.at/view/576353
+0 @STYS9@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, décès d’Elias Pircher, 24 février 1684, p. 307 à droite
+1 NOTE https://matriken.tirol.gv.at/view/576329
+0 @STYS10@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, suite des baptêmes de 1645, p. 32–33
+1 NOTE https://matriken.tirol.gv.at/view/575063
+0 @STYS11@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, fin de 1645 et début de 1646
+1 NOTE https://matriken.tirol.gv.at/view/575061
+0 @STYS12@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptêmes de 1647, p. 39, Balthasar Zangerle le 6 janvier
+1 NOTE https://matriken.tirol.gv.at/view/575067
+0 @STYS13@ SOUR
+1 TITL Tiroler Landesarchiv • Landeck, baptêmes de septembre 1645, du 7 au 29
+1 NOTE https://matriken.tirol.gv.at/view/364702
+0 @STYS14@ SOUR
+1 TITL Tiroler Landesarchiv • Landeck, mariages du mois d’avril 1644, p. 54
+1 NOTE https://matriken.tirol.gv.at/view/367448
+0 @STYS15@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-2, index des mariages, Andreas et Simon Pircher, p. 220 et 222
+1 NOTE https://matriken.tirol.gv.at/view/576277
+0 @STYS16@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, mariage d’Andreas Pircher et Maria Spanerin, 7 janvier 1664, p. 220 à gauche
+1 NOTE https://matriken.tirol.gv.at/view/576928
+0 @STYS17@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-2, index des mariages, Maria Spaner, deuxième colonne à gauche p. 14
+1 NOTE https://matriken.tirol.gv.at/view/576280
+0 @STYS18@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, mariage de Simon Pircher et Maria Waibl le 27 novembre 1664, p. 222 à gauche
+1 NOTE https://matriken.tirol.gv.at/view/576889
+0 @STYS19@ SOUR
+1 TITL Tiroler Landesarchiv • See, autre prise de vue du mariage d’Andreas, p. 220
+1 NOTE https://matriken.tirol.gv.at/view/576847
+0 @STYS20@ SOUR
+1 TITL Tiroler Landesarchiv • See, autre prise de vue du mariage de Simon, p. 222
+1 NOTE https://matriken.tirol.gv.at/view/576849
+0 @STYS21@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Bernardus, fils de Simon et Maria, 17 août 1665, p. 118 à gauche
+1 NOTE https://matriken.tirol.gv.at/view/575105
+0 @STYS22@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême d’Ursula, fille de Simon et Maria, 17 octobre 1667, p. 129 en haut à droite
+1 NOTE https://matriken.tirol.gv.at/view/575109
+0 @STYS23@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, inhumation d’un petit garçon de Simon et Maria en 1668, p. 295, et d’Eva, épouse de Matthäus Pircher, le 20 juillet 1667, p. 294
+1 NOTE https://matriken.tirol.gv.at/view/576356
+0 @STYS24@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Sebastian, 30 octobre 1670, p. 147 à droite
+1 NOTE https://matriken.tirol.gv.at/view/575117
+0 @STYS25@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Sabina en octobre 1672, p. 156, deuxième entrée à gauche
+1 NOTE https://matriken.tirol.gv.at/view/575124
+0 @STYS26@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Martin, 29 octobre 1675, p. 171 à droite
+1 NOTE https://matriken.tirol.gv.at/view/575129
+0 @STYS27@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, mariage de Simon, fils d’Hilarius, le 30 janvier 1652, p. 190
+1 NOTE https://matriken.tirol.gv.at/view/576913
+0 @STYS28@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, autre Simon, fils de Christian et d’Eva, et mention d’un Matthäus Pircher, p. 252
+1 NOTE https://matriken.tirol.gv.at/view/576903
+0 @STYS29@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, mariage d’un autre Andreas, p. 263
+1 NOTE https://matriken.tirol.gv.at/view/576910
+0 @STYS30@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, décès de Christina Crismerin, épouse de Matthäus Zangerle, 30 mai 1675, p. 301
+1 NOTE https://matriken.tirol.gv.at/view/576326
+0 @STYS31@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptêmes de Bartholomäus Pircher et Joannes Zangerle en 1637, p. 2–3
+1 NOTE https://matriken.tirol.gv.at/view/575142
+0 @STYS32@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Christophorus Zangerle, 1641, p. 13
+1 NOTE https://matriken.tirol.gv.at/view/575148
+0 @STYS33@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Georgius Zangerle le 25 mai 1644, p. 28
+1 NOTE https://matriken.tirol.gv.at/view/575156
+0 @STYS34@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, décès d’un Matthäus Zangerle, juillet 1684, p. 308
+1 NOTE https://matriken.tirol.gv.at/view/576331
+0 @STYS35@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Constantinus Pircher, fils d’Eva, en 1639, p. 6
+1 NOTE https://matriken.tirol.gv.at/view/575146
+0 @STYS36@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Jacob Pircher, fils d’Eva, en 1640, p. 10
+1 NOTE https://matriken.tirol.gv.at/view/575145
+0 @STYS37@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, mariage de Jacob Pircher, fils d’Eva, le 28 février 1661, p. 216
+1 NOTE https://matriken.tirol.gv.at/view/576925
+0 @STYS38@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême d’un autre Matthæus Pircher, fils de Jacob et de Maria Schmidin, septembre 1663, p. 110
+1 NOTE https://matriken.tirol.gv.at/view/575104
+0 @STYS39@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, sépulture d’un Matthäus Pircher le 10 avril 1700, p. 327
+1 NOTE https://matriken.tirol.gv.at/view/576339
+0 @STYS40@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, un Matthäus Pircher parrain en 1672, p. 155
+1 NOTE https://matriken.tirol.gv.at/view/575122
+0 @STYS41@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0892-5, index des baptêmes, première colonne, p. 5
+1 NOTE https://matriken.tirol.gv.at/view/226446
+0 @STYS42@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, Thomas Pircher de Pians, 18 décembre 1667, p. 254
+1 NOTE https://matriken.tirol.gv.at/view/225058
+0 @STYS43@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, Magnus, fils d’Andreas et de Maria de Pians, 4 septembre 1669, puis Brigitta, fille de Johannes, p. 269
+1 NOTE https://matriken.tirol.gv.at/view/225065
+0 @STYS44@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, début de 1669, p. 263
+1 NOTE https://matriken.tirol.gv.at/view/225061
+0 @STYS45@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, autre Matthäus Pircher, fils de Johannes et de Maria Schmidin, février 1665
+1 NOTE https://matriken.tirol.gv.at/view/225205
+0 @STYS46@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, baptême d’Andreas, 29 novembre 1673, p. 15
+1 NOTE https://matriken.tirol.gv.at/view/225249
+0 @STYS47@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, mariage de Sebastian Pircher, fils de Simon et de Maria, le 29 avril 1694, p. 382–383
+1 NOTE https://matriken.tirol.gv.at/view/576941
+0 @STYS48@ SOUR
+1 TITL Matricula • Paroisse de See, hameaux de Glittstein et Rauth, ressort vers 1880 et registres conservés
+1 NOTE https://data.matricula-online.eu/de/oesterreich/tirol/see-dioezese-innsbruck/
+0 @STYS49@ SOUR
+1 TITL Matricula • Paroisse de Grins, desserte de Pians
+1 NOTE https://data.matricula-online.eu/de/oesterreich/tirol/grins-dioezese-innsbruck/
+0 @STYS50@ SOUR
+1 TITL Tiroler Landesarchiv • Inventaire des registres paroissiaux, débuts de la série des mariages de See
+1 NOTE https://www.tirol.gv.at/kunst-kultur/landesarchiv/archivbestaende/kirchenmatriken/
+0 @STYS51@ SOUR
+1 TITL Matricula • Paroisse de Serfaus, dates des registres conservés
+1 NOTE https://data.matricula-online.eu/en/oesterreich/tirol/serfaus-dioezese-innsbruck/
+0 @STYS52@ SOUR
+1 TITL OTT-MASSON • Veit Bircker, indication de mariage à Bockenheim en 1674
+1 NOTE https://genealogie.ott-masson.fr/ged2web/p000003l.htm#I303446
+0 @STYS53@ SOUR
+1 TITL OTT-MASSON • Marie Friedrich de Siewiller
+1 NOTE https://genealogie.ott-masson.fr/ged2web/p00000ds.htm#I303448
+0 @STYS54@ SOUR
+1 TITL OTT-MASSON • Henri Bircker, époux de Catherine Buchholtzer
+1 NOTE https://genealogie.ott-masson.fr/ged2web/p000003k.htm#I303449
+0 @STYS55@ SOUR
+1 TITL OTT-MASSON • Jean-Jacques Bircker et Anne-Marguerite Wagner, date proposée du 25 janvier 1729
+1 NOTE https://genealogie.ott-masson.fr/ged2web/p000003k.htm#I303450
+0 @STYS56@ SOUR
+1 TITL OTT-MASSON • Agnès Sins, autre épouse proposée pour Veit
+1 NOTE https://genealogie.ott-masson.fr/ged2web/p0000140.htm#I303447
+0 @STYS57@ SOUR
+1 TITL OTT-MASSON • Mathias Bircker, baptême proposé le 13 avril 1684 à Weyer
+1 NOTE https://genealogie.ott-masson.fr/ged2web/p000003l.htm#I303445
+0 @STYS58@ SOUR
+1 TITL FamilySearch • Profil d’Henri Bircker LBZ2-DRD, sans source jointe
+1 NOTE https://ancestors.familysearch.org/en/LBZ2-DRD/heinrich-bircker-1678-1742
+0 @STYS59@ SOUR
+1 TITL FamilySearch • Profil de Maria Friedrich G2M3-D97, sans source jointe
+1 NOTE https://ancestors.familysearch.org/en/G2M3-D97/maria-friedrich-1655-1683
+0 @STYS60@ SOUR
+1 TITL FamilySearch • Épouse attribuée à Philippe Bircker, chronologie à vérifier
+1 NOTE https://ancestors.familysearch.org/en/L8H5-1XS/anna-magdalena-sins-1681-1725
+0 @STYS61@ SOUR
+1 TITL Commune de Weyer • Prise en charge de la paroisse par les jésuites en 1680
+1 NOTE https://www.mairieweyer.fr/historique/
+0 @STYS62@ SOUR
+1 TITL Gerhard Hein • Inventaire des relevés des actes de Bockenheim et Weyer
+1 NOTE https://www.gen-roms.de/index.php/downloads/elsass-downloads/15-francais.html?download=1%3Aalsacebossue#page=2
+0 @STYS63@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 3 E 467 /1, registre de 1724 à 1766
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091272
+0 @STYS64@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528 /2, registre de 1717 à 1768
+1 NOTE https://archives67.alsace.eu/ark:/78665/2122513
+0 @STYS65@ SOUR
+1 TITL Matricula • Diocèse d’Augsbourg, inventaire de Weiler im Allgäu
+1 NOTE https://data.matricula-online.eu/de/deutschland/augsburg/weiler-im-allgau/
+0 @STYS66@ SOUR
+1 TITL Matricula • Weiler im Allgäu, compléments des baptêmes 1640–1657
+1 NOTE https://data.matricula-online.eu/de/deutschland/augsburg/weiler-im-allgau/1-T/
+0 @STYS67@ SOUR
+1 TITL Matricula • Weiler im Allgäu, index des baptêmes 1640–1874
+1 NOTE https://data.matricula-online.eu/de/deutschland/augsburg/weiler-im-allgau/11-T-R/
+0 @STYS68@ SOUR
+1 TITL J.-L. Calbat • Notaires de Moselle, tableau 2, p. 11, Sarre-Union, 1670–1698, 3 E 7263
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2024/08/Texte-JL-CALBAT-GeneActu-aout-2024.pdf#page=11
+0 @STYS69@ SOUR
+1 TITL Ville de Sarre-Union • Histoire des deux communes, Bouquenom et Neusaarwerden
+1 NOTE https://www.sarre-union.fr/histoire/
+0 @STYS70@ SOUR
+1 TITL Archives du diocèse de Spire • Niedergailbach et Obergailbach, fin de l’union des paroisses en 1721
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/niedergailbach/hl-bruder-klaus-von-fluee/
+0 @STYS71@ SOUR
+1 TITL Archion • Niedergailbach, registre 1735–1798, ABSp 14.001.032.06
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/niedergailbach/hl-bruder-klaus-von-fluee/315902
+0 @STYS72@ SOUR
+1 TITL Landesarchivverwaltung Rheinland-Pfalz • Eppenbrunn, paroisse de Walschbronn, inventaire p. 91
+1 NOTE https://lav.rlp.de/fileadmin/lav/Bilder/Finden_und_Benutzen/Tipps_fuer_den_Einstieg/Kirchenbuchverzeichnis_uebergreifend_18.12.2023.pdf#page=91
+0 @STYS73@ SOUR
+1 TITL Landesarchivverwaltung Rheinland-Pfalz • Trulben, registres et tables, inventaire p. 378–379
+1 NOTE https://lav.rlp.de/fileadmin/lav/Bilder/Finden_und_Benutzen/Tipps_fuer_den_Einstieg/Kirchenbuchverzeichnis_uebergreifend_18.12.2023.pdf#page=378
+0 @STYS74@ SOUR
+1 TITL Archion • Trulben, baptêmes de 1716 à 1748, ABSp 14.001.116.01
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/trulben/st-stephanus/327233
+0 @STYS75@ SOUR
+1 TITL Archion • Trulben, sépultures de 1736 à 1778, ABSp 14.001.116.16
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/trulben/st-stephanus/327248
+0 @STYS76@ SOUR
+1 TITL Filae • Baptêmes de 1684, Mathaeus Bircker avec les prénoms Veil et Agnès
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Mathaeus&ffn=Veil&mfn=Agn%C3%A8s&sy=1684&ey=1684&yf=5
+0 @STYS77@ SOUR
+1 TITL Filae • Baptêmes de 1684, Matheus Bircker avec les prénoms Veit et Agnès
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Matheus&ffn=Veit&mfn=Agn%C3%A8s&sy=1684&ey=1684&yf=5
+0 @STYS78@ SOUR
+1 TITL Filae • Mention de Veit Bircker dans un baptême en 1684
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Veit&sy=1684&ey=1684&yf=5
+0 @STYS79@ SOUR
+1 TITL Filae • Contre-épreuve pour Mathaeus en 1684 avec le prénom maternel Marie
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Mathaeus&ffn=Veil&mfn=Marie&lon=7.16015&lat=48.85484&gid=2967387&fc=PPL&di=3034720&ri=11071622&pn=Weyer%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1684&ey=1684&yf=5
+0 @STYS80@ SOUR
+1 TITL Filae • Arbres mentionnant Henri Bircker, fils de Veit
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Henri&ffn=Veit
+0 @STYS81@ SOUR
+1 TITL Filae • Henri, fils de Veit, avec le nom maternel Sins
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Henri&ffn=Veit&mln=Sins
+0 @STYS82@ SOUR
+1 TITL Filae • Henri, fils de Veit, avec le nom maternel Friedrich
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Henri&ffn=Veit&mln=Friedrich
+0 @STYS83@ SOUR
+1 TITL Filae • Mariage Bircker et Wagner, prénoms des parents du marié, Bas-Rhin, 1729
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Jacques&pln=Wagner&ffn=Henri&mfn=Catherine&sy=1729&ey=1729&yf=5
+0 @STYS84@ SOUR
+1 TITL Filae • Mariage d’Anne Marguerite Wagner et Jean Jacques Bircker en 1729
+1 NOTE https://www.filae.com/search?ln=Wagner&fn=Anne+Marguerite&pln=Bircker&pfn=Jean+Jacques&sy=1729&ey=1729&yf=5
+0 @STYS85@ SOUR
+1 TITL Filae • Mariage de 1729 avec le nom de mère Buchholtzer
+1 NOTE https://www.filae.com/search?ln=Bircker&pln=Wagner&ffn=Henri&mln=Buchholtzer&mfn=Catherine&sy=1729&ey=1729&yf=5
+0 @STYS87@ SOUR
+1 TITL Filae • Arbres, union Bircker et Baumgarten, 1741
+1 NOTE https://www.filae.com/search?ln=Bircker&pln=Baumgarten&sy=1741&ey=1741&yf=5
+0 @STYS88@ SOUR
+1 TITL Filae • Marie Catherine Baumgarten, épouse Bircker en 1741
+1 NOTE https://www.filae.com/search?ln=Baumgarten&pln=Bircker&sy=1741&ey=1741&yf=5
+0 @STYS89@ SOUR
+1 TITL Filae • Parenté indiquée pour Jean Jacques dans les arbres en 1741
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Jean+Jacques&pln=Baumgarten&ffn=Henri&mln=Buchholtzer&sy=1741&ey=1741&yf=5
+0 @STYS90@ SOUR
+1 TITL Filae • Recherche de Marie Élisabeth Bircker en 1752
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Elisabeth&ffn=Jacques&mln=Baumgarten&sy=1752&ey=1752&yf=5
+0 @STYS91@ SOUR
+1 TITL Filae • Relevés associatifs du Bas-Rhin, Chrisman Bircker, baptême en 1686
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Chrisman&ffn=Matheus&mfn=Anna+Elisabeth&sy=1686&ey=1686&yf=5
+0 @STYS92@ SOUR
+1 TITL Filae • Baptêmes Bircker, parents Matheus et Anna Elisabeth, 1672 à 1702
+1 NOTE https://www.filae.com/search?ln=Bircker&ffn=Matheus&mfn=Anna+Elisabeth&sy=1672&ey=1702&yf=5
+0 @STYS93@ SOUR
+1 TITL Filae • Recherche de Christina en 1684 avec le prénom paternel Matheus
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Christina&ffn=Matheus&sy=1684&ey=1684&yf=5
+0 @STYS94@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0892-5, index des baptêmes sous Pircher, vue 8
+1 NOTE https://matriken.tirol.gv.at/view/226449
+0 @STYS95@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-5, baptême de Franciscus Pircher, 29 janvier 1675, p. 23
+1 NOTE https://matriken.tirol.gv.at/view/225253
+0 @STYS96@ SOUR
+1 TITL Tiroler Landesarchiv • See, mariage de Mathias Pircher, 26 janvier 1712, p. 407
+1 NOTE https://matriken.tirol.gv.at/view/576955
+0 @STYS97@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, mariage de Bartholomäus Pircher et Maria Zangerlin, 12 juin 1673, p. 237
+1 NOTE https://matriken.tirol.gv.at/view/576895
+0 @STYS98@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-4, baptême de Matthæus, février 1688, p. 27
+1 NOTE https://matriken.tirol.gv.at/view/575507
+0 @STYS99@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, mariage de Jacob Pircher et Veronica Baldaufin, 20 mai 1692, p. 264
+1 NOTE https://matriken.tirol.gv.at/view/576908
+0 @STYS100@ SOUR
+1 TITL Tiroler Landesarchiv • See, autre vue du mariage de Jacob, p. 264
+1 NOTE https://matriken.tirol.gv.at/view/576870
+0 @STYS101@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême de Jacob, fils de Christian et d’Eva, le 17 juillet 1666, p. 123
+1 NOTE https://matriken.tirol.gv.at/view/575108
+0 @STYS102@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-4, baptême de Jacobus, 6 juillet 1695, p. 57
+1 NOTE https://matriken.tirol.gv.at/view/575344
+0 @STYS103@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-4, baptême de Caecilia, 24 octobre 1697, p. 69
+1 NOTE https://matriken.tirol.gv.at/view/575349
+0 @STYS104@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-4, baptême de Sebastian, 12 janvier 1699, p. 76
+1 NOTE https://matriken.tirol.gv.at/view/575355
+0 @STYS105@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-2, index des baptêmes sous Spaner
+1 NOTE https://matriken.tirol.gv.at/view/576276
+0 @STYS106@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême d’Eva Spaner, 23 septembre 1639, p. 8
+1 NOTE https://matriken.tirol.gv.at/view/575147
+0 @STYS107@ SOUR
+1 TITL Tiroler Landesarchiv • See, MF 0913-3, baptême d’Anton Spaner, 20 octobre 1643, p. 22
+1 NOTE https://matriken.tirol.gv.at/view/575155
+0 @STYS108@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, baptême de Maria, fille de Christian Spaner, septembre 1643, p. 76
+1 NOTE https://matriken.tirol.gv.at/view/225118
+0 @STYS109@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, début de l’année 1643, p. 72
+1 NOTE https://matriken.tirol.gv.at/view/225116
+0 @STYS110@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, index des baptêmes de Grins pour les Spaner
+1 NOTE https://matriken.tirol.gv.at/view/226482
+0 @STYS111@ SOUR
+1 TITL Centre de généalogie de l’Alsace Bossue • Les familles de Sarre-Union de 1596 à 1920
+1 NOTE https://sites.google.com/view/espacecultureldutemple/le-centre-de-g%C3%A9n%C3%A9alogie/publications
+0 @STYS112@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, autre Maria Spaner, fille de Nikolaus et Eva, p. 58
+1 NOTE https://matriken.tirol.gv.at/view/225109
+0 @STYS113@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, début de l’année 1644
+1 NOTE https://matriken.tirol.gv.at/view/225119
+0 @STYS114@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, baptême d’Apollonia, 9 février 1646, p. 94
+1 NOTE https://matriken.tirol.gv.at/view/225127
+0 @STYS115@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, baptême de novembre 1650 à Pians, p. 129
+1 NOTE https://matriken.tirol.gv.at/view/225147
+0 @STYS116@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, mariages de 1635 puis de 1642, p. 5–6
+1 NOTE https://matriken.tirol.gv.at/view/227215
+0 @STYS117@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, mariages, suite, p. 7
+1 NOTE https://matriken.tirol.gv.at/view/227218
+0 @STYS118@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, baptême de Francisca Romana, février 1652, p. 142
+1 NOTE https://matriken.tirol.gv.at/view/225154
+0 @STYS119@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, baptême de Claudia, décembre 1654, p. 164
+1 NOTE https://matriken.tirol.gv.at/view/225167
+0 @STYS120@ SOUR
+1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, baptême de Caspar, janvier 1658, p. 186
+1 NOTE https://matriken.tirol.gv.at/view/225180
 0 TRLR
