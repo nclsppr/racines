@@ -97,6 +97,12 @@ for (const [anchor,ref] of Object.entries({"hansschmid": "ROT1", "quatrefreres":
   assert(dossiers[key].paths.some(([,rows])=>rows.some(([n])=>n===index)),anchor);
 }
 assert.equal(dossiers.verriers.sections.length,12);
+// Les soldats retrouvés dans les listes de pertes allemandes.
+for (const [anchor,ref] of Object.entries({"neuvechapelle1914": "VLW3", "hostenbach1918": "VLW6", "mangsoldats": "VLW7", "josefberinger": "VLW10"})){
+  const [key,index]=passagesDirects[anchor];
+  assert(dossiers[key].sections[index][2].includes(ref),anchor);
+  assert(dossiers[key].paths.some(([,rows])=>rows.some(([n])=>n===index)),anchor);
+}
 assert.equal(people[392].mother,785);
 assert.equal(people[25088].death,'BEF 1583');
 const numbers = new Set(requests.map(r=>r[0]));

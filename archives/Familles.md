@@ -4596,6 +4596,24 @@ Né à Wadgassen en 1816, Georg Weber est fils de Christian Weber et de Magdalen
 
 Sources · [SRX8](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356)
 
+### Disparu à Neuve-Chapelle, puis retrouvé
+
+En novembre 1914, le 53ᵉ régiment allemand se bat autour de Neuve-Chapelle, dans le Pas-de-Calais. Le 28 décembre, la liste de pertes compte Nikolaus Trünzler, de Schaffhausen, parmi les disparus de la 9ᵉ compagnie. Il a 22 ans. Seize mois plus tard, le voilà de retour dans la même compagnie. Il est devenu caporal et vient d’être légèrement blessé, mais l’imprimeur écrit Frunzler. En janvier 1917, une correction rétablit le nom et ajoute sa naissance, le 29 juillet 1892. C’est bien le fils de Karl et le cousin germain de Guillaume Breyer.
+
+Sources · [VLW3](https://files.genealogy.net/verlustlisten/03837.jpeg) · [VLW4](https://files.genealogy.net/verlustlisten/12464.jpg) · [VLW5](https://files.genealogy.net/verlustlisten/17238.jpg) · [SF4154](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=11&p=nikolaus) · [SF4087](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=karl)
+
+### Dix-neuf ans et porté disparu
+
+Le 2 décembre 1918, la guerre est finie depuis trois semaines et les listes de pertes continuent de paraître. Johann Trunzler, de Hostenbach, y figure parmi les disparus du 423ᵉ régiment. Il serait né le 12 août 1899. L’état civil de Wadgassen dit le 11, le lieu et l’année concordent. Johann rentre, puisqu’il meurt à Völklingen en 1976, à 76 ans. En juin, son cousin Guillaume Breyer avait été blessé. Avec Nikolaus, cela fait trois petits-enfants de Paul Trunzler dans ces listes.
+
+Sources · [VLW6](https://files.genealogy.net/verlustlisten/28036.jpeg) · [VLW1](https://des.genealogy.net/search/show/8111006) · [SF4177](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=13&p=johann) · [SF4091](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=10&p=nikolaus) · [SF4176](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bogenschutz&oc=1&p=elisabeth)
+
+### Trois frères de la photographie à la guerre
+
+Trois des fils debout sur le portrait de Werbeln se retrouvent dans les listes de pertes, tous légèrement blessés. Paul en octobre 1915, à 39 ans. Nikolaus en novembre 1916, à 26 ans, dans le 25ᵉ régiment. Franz en mai 1918, à 40 ans, alors qu’il est sergent. Pour Franz, le jour de naissance est imprimé, le 5 janvier, et c’est le bon. Pour ses frères, seuls le prénom et le village concordent. Un quatrième Mang de Werbeln, gravement blessé en novembre 1915, est cité sans prénom. Paul, Nikolaus et Franz sont tous rentrés.
+
+Sources · [VLW7](https://files.genealogy.net/verlustlisten/09641.jpeg) · [VLW8](https://files.genealogy.net/verlustlisten/16019.jpg) · [VLW9](https://files.genealogy.net/verlustlisten/23686.jpeg) · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SF3919](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=paul) · [SF3920](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=franz) · [SF3925](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=10&p=nikolaus)
+
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
 Une noce rassemble sept frères et sœurs. Deux générations plus tard, la famille compte un peintre qui signe Trévisse.
@@ -6209,6 +6227,12 @@ Sources · [CF67](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_00
 Eugène, le dernier des treize enfants, est né le 14 février 1910. Le 25 mai 1942, un mariage est inscrit à son nom à Riedseltz. À la lettre K, la même date et le même numéro, le 3, donnent le nom de Thérèse Marie Kubler. Le nom relevé dans l’arbre familial est Kübler.
 
 Sources · [CF57](https://archives67.alsace.eu/ark:/78665/2059963/img:FRAD067_0098NUM40005080_03) · [CF67](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_005) · [CF68](https://archives67.alsace.eu/ark:/78665/2059838/img:FRAD067_0098NUM40000225_007) · [BER12](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=eugene)
+
+### Josef, le frère mort à dix-neuf ans
+
+Anne Beringer a douze ans quand elle perd son frère Josef. L’arbre familial donne sa mort au 27 avril 1918, sans aucun papier militaire. Deux listes de pertes de l’armée allemande le retrouvent. Le 12 avril 1918, un Josef Beringer de Riedseltz, né un 17 septembre, est annoncé gravement blessé. Le 30 octobre, la même ligne revient avec une croix. Le jour et le village sont les siens. Il manque encore son régiment et l’endroit où il est mort. Un Joseph Kopp du village est blessé en 1916. Il s’agit peut-être du futur mari de sa sœur Thérèse.
+
+Sources · [VLW10](https://files.genealogy.net/verlustlisten/23115.jpeg) · [VLW11](https://files.genealogy.net/verlustlisten/27314.jpeg) · [VLW12](https://files.genealogy.net/verlustlisten/12425.jpg) · [BER5](https://gw.geneanet.org/heimgaertner?lang=en&n=berringer&p=josef) · [CF53](https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_0098NUM40004600_15)
 
 ## [De Falck à Beauraing](https://racines.pieper.fr/#beauraing)
 

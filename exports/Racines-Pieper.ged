@@ -32208,21 +32208,29 @@
 2 SOUR @SCF53@
 2 SOUR @SBER5@
 2 SOUR @SCF41@
+2 SOUR @SVLW10@
+2 SOUR @SVLW11@
 1 DEAT
 2 DATE 27 APR 1918
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF53@
 2 SOUR @SBER5@
 2 SOUR @SCF41@
+2 SOUR @SVLW10@
+2 SOUR @SVLW11@
 1 OCCU Militaire selon le relevé familial
 2 SOUR @SCF53@
 2 SOUR @SBER5@
 2 SOUR @SCF41@
+2 SOUR @SVLW10@
+2 SOUR @SVLW11@
 1 FAMC @F960014@
-1 NOTE Josef est déclaré le lendemain de sa naissance, le 18 septembre. Il serait mort à 19 ans. Aucun document militaire n’est joint à la fiche.
+1 NOTE Josef est déclaré le lendemain de sa naissance, le 18 septembre. Gravement blessé au début de 1918, il meurt à 19 ans. La liste de pertes du 30 octobre confirme son décès sans donner le lieu.
 1 SOUR @SCF53@
 1 SOUR @SBER5@
 1 SOUR @SCF41@
+1 SOUR @SVLW10@
+1 SOUR @SVLW11@
 0 @I960067@ INDI
 1 NAME Laurent /BERINGER/
 2 GIVN Laurent
@@ -32479,6 +32487,7 @@
 2 SOUR @SCF49@
 2 SOUR @SBER1@
 2 SOUR @SBER23@
+2 SOUR @SVLW12@
 1 DEAT
 2 DATE 7 NOV 1949
 2 PLAC Riedseltz, Bas-Rhin, France
@@ -32486,18 +32495,22 @@
 2 SOUR @SCF49@
 2 SOUR @SBER1@
 2 SOUR @SBER23@
+2 SOUR @SVLW12@
 1 OCCU Cultivateur selon le relevé familial
 2 SOUR @SCF58@
 2 SOUR @SCF49@
 2 SOUR @SBER1@
 2 SOUR @SBER23@
+2 SOUR @SVLW12@
 1 FAMC @F960023@
 1 FAMS @F960020@
-1 NOTE Andreas Josef à la naissance. La marge donne le mariage avec Thérèse Beringer et le décès du 7 novembre 1949. Le greffe inscrit le décès le 11 octobre 1950.
+1 NOTE Andreas Josef à la naissance. La marge donne le mariage avec Thérèse Beringer et le décès du 7 novembre 1949. Un Joseph Kopp de Riedseltz est légèrement blessé au printemps 1916. Ce pourrait être lui. Le greffe inscrit le décè
+2 CONC s le 11 octobre 1950.
 1 SOUR @SCF58@
 1 SOUR @SCF49@
 1 SOUR @SBER1@
 1 SOUR @SBER23@
+1 SOUR @SVLW12@
 0 @I960076@ INDI
 1 NAME Thérèse Élise Marie /KOPP/
 2 GIVN Thérèse Élise Marie
@@ -39568,6 +39581,7 @@
 2 SOUR @SSF3916@
 2 SOUR @SSFW1@
 2 SOUR @SSFW3@
+2 SOUR @SVLW7@
 1 DEAT
 2 DATE 1 OCT 1954
 2 PLAC Wadgassen, Sarre, Allemagne
@@ -39576,13 +39590,15 @@
 2 SOUR @SSF3916@
 2 SOUR @SSFW1@
 2 SOUR @SSFW3@
+2 SOUR @SVLW7@
 1 FAMC @F964108@
-1 NOTE À droite au dernier rang de la photographie. Hermann Mang indique qu’il s’est installé à Differten.
+1 NOTE À droite au dernier rang de la photographie. Hermann Mang indique qu’il s’est installé à Differten. Il serait le soldat légèrement blessé en 1915.
 1 SOUR @SSF3919@
 1 SOUR @SSF3901@
 1 SOUR @SSF3916@
 1 SOUR @SSFW1@
 1 SOUR @SSFW3@
+1 SOUR @SVLW7@
 0 @I965312@ INDI
 1 NAME Franz /MANG/
 2 GIVN Franz
@@ -39596,6 +39612,7 @@
 2 SOUR @SSF3916@
 2 SOUR @SSFW1@
 2 SOUR @SSFW3@
+2 SOUR @SVLW9@
 1 DEAT
 2 DATE 16 JUN 1948
 2 PLAC Völklingen, Sarre, Allemagne
@@ -39604,13 +39621,15 @@
 2 SOUR @SSF3916@
 2 SOUR @SSFW1@
 2 SOUR @SSFW3@
+2 SOUR @SVLW9@
 1 FAMC @F964108@
-1 NOTE Il figure entre Wilhelm et Nikolaus sur la photo de famille. Il est parti à Friedrichweiler selon Hermann Mang.
+1 NOTE Il figure entre Wilhelm et Nikolaus sur la photo de famille. Il est parti à Friedrichweiler selon Hermann Mang. Sergent, il est légèrement blessé en 1918, à quarante ans.
 1 SOUR @SSF3920@
 1 SOUR @SSF3901@
 1 SOUR @SSF3916@
 1 SOUR @SSFW1@
 1 SOUR @SSFW3@
+1 SOUR @SVLW9@
 0 @I965313@ INDI
 1 NAME Johann /MANG/
 2 GIVN Johann
@@ -39742,6 +39761,7 @@
 2 SOUR @SSF3916@
 2 SOUR @SSFW1@
 2 SOUR @SSFW3@
+2 SOUR @SVLW8@
 1 DEAT
 2 DATE 9 DEC 1970
 2 PLAC Püttlingen, Sarre, Allemagne
@@ -39750,13 +39770,15 @@
 2 SOUR @SSF3916@
 2 SOUR @SSFW1@
 2 SOUR @SSFW3@
+2 SOUR @SVLW8@
 1 FAMC @F964108@
-1 NOTE Au milieu du second rang du portrait. Hermann Mang le situe au 31 de la Ludweilerstraße.
+1 NOTE Au milieu du second rang du portrait. Hermann Mang le situe au 31 de la Ludweilerstraße. Il serait le soldat du 25ᵉ régiment légèrement blessé en 1916.
 1 SOUR @SSF3925@
 1 SOUR @SSF3901@
 1 SOUR @SSF3916@
 1 SOUR @SSFW1@
 1 SOUR @SSFW3@
+1 SOUR @SVLW8@
 0 @I965318@ INDI
 1 NAME Adam /MANG/
 2 GIVN Adam
@@ -41873,10 +41895,17 @@
 2 SOUR @SSF4154@
 2 SOUR @SSF4087@
 2 SOUR @SSF4153@
+2 SOUR @SVLW3@
+2 SOUR @SVLW4@
+2 SOUR @SVLW5@
 1 FAMC @F964137@
+1 NOTE Soldat au 53ᵉ régiment d’infanterie allemand. Porté disparu en novembre 1914 près de Neuve-Chapelle, il a retrouvé la même compagnie en 1916.
 1 SOUR @SSF4154@
 1 SOUR @SSF4087@
 1 SOUR @SSF4153@
+1 SOUR @SVLW3@
+1 SOUR @SVLW4@
+1 SOUR @SVLW5@
 0 @I965421@ INDI
 1 NAME Peter /TRUNTZLER/
 2 GIVN Peter
@@ -42311,17 +42340,20 @@
 2 SOUR @SSF4177@
 2 SOUR @SSF4091@
 2 SOUR @SSF4176@
+2 SOUR @SVLW6@
 1 DEAT
 2 DATE 23 APR 1976
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SSF4177@
 2 SOUR @SSF4091@
 2 SOUR @SSF4176@
+2 SOUR @SVLW6@
 1 FAMC @F964139@
-1 NOTE Son père Nikolaus est le frère cadet de Joséphine Sabine, la mère de Guillaume Breyer.
+1 NOTE Son père Nikolaus est le frère cadet de Joséphine Sabine, la mère de Guillaume Breyer. Johann est porté disparu à dix-neuf ans, en 1918. La liste le fait naître un jour plus tard que l’état civil.
 1 SOUR @SSF4177@
 1 SOUR @SSF4091@
 1 SOUR @SSF4176@
+1 SOUR @SVLW6@
 0 @I965444@ INDI
 1 NAME Johannes /AHR/
 2 GIVN Johannes
@@ -56119,9 +56151,12 @@
 1 FAMC @F960089@
 2 STAT challenged
 1 FAMS @F968110@
-1 NOTE Mariage proposé à Fontoy le 2 février 1914 avec Pauline Julienne Donnen.
+1 NOTE Mariage proposé à Fontoy le 2 février 1914 avec Pauline Julienne Donnen. Un Franz Mangenot de Rosselange, dragon au 13ᵉ régiment, est porté disparu en décembre 1914, puis de retour à la troupe en octobre 1916. C’est probableme
+2 CONC nt lui.
 1 SOUR @SSAL33@
 1 SOUR @SROS47@
+1 SOUR @SVLW13@
+1 SOUR @SVLW14@
 0 @I960381@ INDI
 1 NAME Ernestine Marie Louise /MANGENOT/
 2 GIVN Ernestine Marie Louise
@@ -103326,4 +103361,40 @@
 0 @SPUE1@ SOUR
 1 TITL Vereinigung für die Heimatkunde Sarrelouis • Liste des noms du livre des familles de Püttlingen et Altenkessel, Mohr, Wolf et Paech (PDF)
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf
+0 @SVLW3@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 111 du 28 décembre 1914, page 3837, Nikolaus Trünzler, de Schaffhausen
+1 NOTE https://files.genealogy.net/verlustlisten/03837.jpeg
+0 @SVLW4@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 529 du 13 mai 1916, page 12464, Nikolaus « Frunzler »
+1 NOTE https://files.genealogy.net/verlustlisten/12464.jpg
+0 @SVLW5@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 739 du 20 janvier 1917, page 17238, Nikolaus Trunzler, né le 29 juillet 1892
+1 NOTE https://files.genealogy.net/verlustlisten/17238.jpg
+0 @SVLW6@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 1306 du 2 décembre 1918, page 28036, Johann Trunzler, de Hostenbach
+1 NOTE https://files.genealogy.net/verlustlisten/28036.jpeg
+0 @SVLW7@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 364 du 27 octobre 1915, page 9641, Paul Mang, de Werbeln
+1 NOTE https://files.genealogy.net/verlustlisten/09641.jpeg
+0 @SVLW8@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 676 du 3 novembre 1916, page 16019, Nikolaus Mang, de Werbeln
+1 NOTE https://files.genealogy.net/verlustlisten/16019.jpg
+0 @SVLW9@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 1142 du 21 mai 1918, page 23686, Franz Mang, de Werbeln, né un 5 janvier
+1 NOTE https://files.genealogy.net/verlustlisten/23686.jpeg
+0 @SVLW10@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 1111 du 12 avril 1918, page 23115, Josef Beringer, de Riedseltz, né un 17 septembre
+1 NOTE https://files.genealogy.net/verlustlisten/23115.jpeg
+0 @SVLW11@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 1281 du 30 octobre 1918, page 27314, décès de Josef Beringer
+1 NOTE https://files.genealogy.net/verlustlisten/27314.jpeg
+0 @SVLW12@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 527 du 11 mai 1916, page 12425, Joseph Kopp, de Riedseltz
+1 NOTE https://files.genealogy.net/verlustlisten/12425.jpg
+0 @SVLW13@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 106 du 19 décembre 1914, page 3740, Franz Mangenot, de Rosselange
+1 NOTE https://files.genealogy.net/verlustlisten/03740.jpeg
+0 @SVLW14@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 665 du 21 octobre 1916, page 15711, retour de Franz Mangenot
+1 NOTE https://files.genealogy.net/verlustlisten/15711.jpg
 0 TRLR
