@@ -41,6 +41,11 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     cousinssuhm:'BWJ12', temoinsuhm:'SKG100', mariagesuhm1795:'SKG5', parentsmichaelsuhm:'SKG11', deuxdispenses:'HSF1', huitenfantssuhm:'SKG14', theresia1769:'RWG25', soeurskauffeisen:'SKG28', ageskauffeisen:'SKG100', mariagegeorgius:'SKG26', wusler1725:'SKG22', speth1728:'SKG43', laurentius1734:'SKG46', christinageorger:'SKG94', susannamerx:'SKG106', enfantslaurentius:'SKG71', albertusoehler:'SKG47', evafaist:'SKG68', sondersbach1611:'SKG67', registressuhm:'SKG23', herbertwalter:'PXR18', deuxschnurr:'PXR28', adolf1874:'PXR29', nordrach1671:'SKG115', deuxmichael:'RWG22',
     remariagespath:'WAI31', michael1850:'WSGQ1', michaelsuhm1851:'WSGQ48', franciscussuhm:'WSGQ48', lorenzsuhm:'WSGQ5', walburgahorn:'WSGQ8', fratriesuhm:'HSF1', baptemessuhm:'WSGQ15', vogtreichenbach:'WSGQ21', mandatsuhm:'GSU11', livrefoncier:'WSGQ28', woehrle1825:'WSGQ31', nocessuhm:'WSGQ23', anastasiamaile:'WSGQ25', toile1826:'WSGQ30', agathawussler:'BLB37', ascendanceagatha:'WSGQ63', suhm1725:'WSGQ32', spath1679:'WSGQ39', mariagemerx:'WSGQ46', leibgeding:'WSGQ48',
     enfantsphilipp:'SFT205', annafrischmann:'SFT33', deuxavril:'SFT235', enfantssanter:'SFT55', jacobmang:'SFT61', pesteumhausen:'SFT238', laupen1692:'SRX1', roserupprecht:'SRX1', rupprecht1718:'SRX4', klicker1748:'SRX5', datesklicker:'SRX5', nocesdeuxfois:'SF13', cousines1741:'SF12', septkurtz:'SF13', johanngeorg1775:'SRX6', jumeauxrupprecht:'SRX7', mariagesrupprecht:'SRX7', epicierrupprecht:'SRX8', sellerbach1829:'SRX8', reutler1853:'SRX8', soeursweber:'SRX8',
+    siegfrit:'CH27',gendreklein:'CH28',troisprenoms:'ESC10',santer:'SFT212',
+    naviaux:'BEN1',marienaviaux:'BEN2',noceswanlin:'BEN9',paulwanlin:'BEN7',deuxherbiet:'BEN17',
+    parentswanlin:'BEN9',godfroid:'BEN20',emiliadelisee:'BEX6',enfantscompere:'BEN26',limiteswanlin:'BEN20',
+    jacobperger:'SFT215',henricusmang:'SFT107',signaturedufils:'ESC11',enfantsmeyer:'ESC12',postroff:'ESC13',
+    catherineeywiller:'EYW10',lorenzspaeth:'HGA1',marraineshaigerach:'HGA3',
     reconnaissancemohr:'MMX1',photosleinenbach:'MMX20',ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
   const [key,i]=passagesDirects[alias];
   assert(dossiers[key].sections[i][2].includes(ref),alias);

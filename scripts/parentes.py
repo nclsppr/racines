@@ -1813,8 +1813,8 @@ people.extend([
  (967026,None,False,'Catherine','WENDECKER','F',('1839',''),None,'','RZT758 RZH5 H8','Mariage le 5 avril 1866. Son année de naissance vient de scmwaltertran.'),
  (967027,30,True,'Jacques','HÜBSCH','M',('31 AUG 1839',R),('16 OCT 1912',R),'','H8 RZH35 RZT760','Marié à Thérèse Diebold le 2 octobre 1872. La généalogie Kolb donne la date de décès.'),
  (967028,None,False,'Thérèse','DIEBOLD','F',('1851',''),None,'','RZT760 RZH35 H8','Le relevé et les deux généalogies concordent sur la date du mariage.'),
- (967029,63,True,'Marie Anne','KLEIN','F',None,None,'','RZT560 CH15','Son époux pourrait être le gendre de Marie Anne Siegfried, témoin du décès de cette dernière en 1849. Vérifier ses parents dans le mariage de 1843.'),
- (967030,None,False,'François Charles','FIX','M',None,None,'','RZT560 CH15','Charles Fix, tisserand et gendre de la défunte, déclare en 1849 le décès de Marie Anne Siegfried. Vérifier si François Charles et Charles sont le même homme.'),
+ (967029,63,False,'Anne Marie','KLEIN','F',('11 MAY 1809',R),None,'','CH29 CH28 CH14 CH15 RZT560','Née et déclarée le 11 mai 1809 à Riedseltz, elle est nommée Anne Marie dans son acte de naissance comme à son mariage. Le relevé inverse les prénoms. Ses parents sont Georges Klein et Marie Anne Siegfried.'),
+ (967030,967520,False,'François Charles','FIX','M',('22 JAN 1810','Aschbach (Bas-Rhin)'),None,'Tisserand','CH30 CH28 CH14 CH15 RZT560','Né à une heure du matin, il est déclaré à dix heures par son père. Le mariage à Riedseltz le donne âgé de 33 ans, fils de Valentin Fix et de Catherine Schneider. Il déclare les décès de ses beaux-parents en 1845 et 1849, sous le prénom de Charles.'),
  (967031,None,False,'Joseph','MARTIN','M',('23 JAN 1806',R),('9 JUN 1855',''),'','RZT612 CF37','Époux de Madelaine Hübsch en 1849. La généalogie Buckenmeyer le dit second mari, alors que le mariage avec Pierre Berringer date de 1857. Vérifier si les deux épouses sont la même femme.'),
  (967032,None,False,'Michel','JUD','M',('3 JUL 1788',R),('17 JAN 1834','Altenstadt (Bas-Rhin)'),'Laboureur selon Eva Heimgärtner','RZT268 RZH31 CF43','Eva Heimgärtner situe le décès à Altenstadt et sa transcription à Riedseltz. Le mariage est relevé à Riedseltz le 15 janvier 1819.'),
  (967033,None,False,'Marguerite','STEPHAN','F',('10 NOV 1797',R),('12 DEC 1860',R),'Journalière selon Eva Heimgärtner','RZT268 RZH32 CF43','Eva Heimgärtner distingue la publication des bans le 3 janvier des noces du 15 janvier 1819.'),
@@ -1833,8 +1833,10 @@ people.extend([
  (967046,15,True,'Laurent','HÜBSCH','M',('1 APR 1894',R),('23 DEC 1970','Crosne (Essonne)'),'','H8','La généalogie Kolb situe son mariage avec Alice Germaine Haniel à Paris le 29 mai 1923. Le registre de mariage permettrait de contrôler sa filiation.'),
  (967047,15,True,'Jacques','HÜBSCH','M',('21 OCT 1895',R),None,'','H8','Seule la généalogie Kolb le cite sous cette date parmi les sources consultées. La naissance et celle de 1890 restent à vérifier séparément.'),
  (967048,61,True,'Jacques','KOLB','M',('ABT 1806',R),None,'Instituteur à Schœnenbourg en 1834','CH20 H8','L’acte de décès de Marguerite Heintz nomme son fils de 27 ans. Le rattachement à Georges Kolb est proposé par la généalogie Kolb. Aucun rapprochement avec le marié de 1829.'),
- (967049,127,True,'Jacques','SIEGFRIED','M',('ABT 1789',''),None,'Journalier en 1809','CH18 CH15 RZT195','Âgé de vingt ans lorsqu’il épouse Marguerite Lux. Le mariage mentionne ses parents Jacques et Élisabeth Borst, probablement les mêmes que ceux de Marie Anne.'),
+ (967049,127,True,'Jacques','SIEGFRIED','M',('ABT 1789',''),None,'Journalier en 1809','CH18 CH15 CH27 RZT195','Âgé de vingt ans lorsqu’il épouse Marguerite Lux. Le mariage mentionne ses parents Jacques et Élisabeth Borst, probablement les mêmes que ceux de Marie Anne.'),
  (967050,None,False,'Marguerite','LUX','F',None,None,'','CH18 RZT195','Épouse de Jacques Siegfried le 28 juillet 1809 à Riedseltz.'),
+ (967051,None,False,'Valentin','FIX','M',None,None,'Tisserand puis cultivateur','CH30 CH28','À Aschbach, Valentin est tisserand, âgé de 29 ans, quand il signe la naissance de son fils en 1810. Il est cultivateur au mariage de 1843.'),
+ (967052,None,False,'Catherine','SCHNEIDER','F',None,None,'','CH30 CH28','Mère de François Charles Fix, domiciliée à Aschbach au mariage de son fils.'),
 ])
 unions.extend([
  (967501,967001,967002,None,None,'RZH1 RZH19 RZH18'),
@@ -1855,7 +1857,8 @@ unions.extend([
  (967516,967038,967037,'27 NOV 1842',R,'RZT421 CF37'),
  (967517,967040,967039,'27 NOV 1850',R,'RZT558 CF37'),
  (967518,967049,967050,'28 JUL 1809',R,'CH18 RZT195'),
- (967519,967030,967029,'29 JAN 1843',R,'RZT560 CH15')
+ (967519,967030,967029,'29 JAN 1843',R,'CH28 RZT560'),
+ (967520,967051,967052,None,None,'CH30 CH28')
 ])
 relations.append((120,967005,'Union possible','Union possible','RZT264 RZH17 RZH37'))
 relations.append((960046,967031,'Époux possible','Épouse possible','RZT612 RZT639 CF37'))
@@ -2198,8 +2201,8 @@ people.extend([
  (965844,964278,True,'Bartholomäus','MANG','M',None,None,'','SFT40','Son prénom tient sur deux lignes du tableau des baptêmes. La date semble être le 22 août. Une surcharge touche le jour.'),
  (965845,964278,True,'Georg','MANG','M',None,None,'','SFT46 SFT71','La mère de ce Georg est Anna Frischmann. Un autre Georg est baptisé en 1643, fils d’Elisabeth Santer.'),
  (965846,2704,False,'Barbara','MANG','F',None,None,'','SFT55 SFT205 SFT238','Baptisée l’année suivant le mariage de ses parents. Le registre ne nomme aucune des deux filles de Philipp Mang mortes en 1635.'),
- (965847,2704,False,'Jacob','MANG','M',None,None,'','SFT61 SFT64','Le premier des deux baptêmes au nom de Jacobus. Hans Finkh est inscrit comme parrain.'),
- (965848,2704,False,'Jacob','MANG','M',None,None,'','SFT64 SFT61','Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain.'),
+ (965847,2704,False,'Jacob','MANG','M',None,None,'','SFT61 SFT64 SFT215 SFT101 SFT103 SFT107 SFT111 SFT121','Le premier des deux baptêmes au nom de Jacobus. Les cinq baptêmes du couple Mang et Perger de 1665 à 1674 restent à part. Hans Finkh est inscrit comme parrain. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu.'),
+ (965848,2704,False,'Jacob','MANG','M',None,None,'','SFT64 SFT61 SFT215 SFT101 SFT103 SFT107 SFT111 SFT121','Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain. Les cinq baptêmes du couple Mang et Perger de 1665 à 1674 restent à part. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu.'),
  (965849,2704,False,'Georg','MANG','M',None,None,'','SFT71 SFT46','Sous le millésime 1643, la première des deux inscriptions du 22 février nomme Georgius, fils de Philipp et d’Elisabeth.'),
 ])
 unions.append((964278,5408,965841,None,None,'SFT33 SFT37 SFT40 SFT46 SFT205 SF3855'))
@@ -2461,3 +2464,14 @@ unions.extend([
     (971216, 971093, 971091, None, None, 'SMF1'),
     (971217, 971094, 971095, '26 NOV 1829', 'Forbach', 'SMF1'),
 ])
+
+# Les deux décès et la marraine de Marie Gertrude à Eschwiller.
+people.extend([
+ (960317, 189, False, 'Pierre', 'MEYER', 'M', None, ('JUL 1789', 'Eschwiller (Bas-Rhin)'), '', 'ESC12 ESC10', 'Fils de Laurent Meyer et de Gertrude Gossé, Pierre a neuf ans selon sa sépulture. La date du décès se lit probablement le 23 juillet.'),
+ (960318, 189, False, 'Jeanne', 'MEYER', 'F', None, ('JUL 1789', 'Eschwiller (Bas-Rhin)'), '', 'ESC12 ESC10', 'Le curé la donne pour fille de Laurent Meyer et Gertrude Gossé, âgée de trois ans et six mois. Le jour du décès paraît corrigé en 28 juillet.'),
+ (960319, 189, True, 'Christine', 'MEYER', 'F', None, None, '', 'ESC10', 'Le 4 août 1792, Christine est la marraine de Marie Gertrude Meyer. Le curé la dit sœur célibataire de la baptisée. Les parents de Christine ne sont pas répétés dans cet acte.'),
+])
+
+# Le remariage nomme le premier mari d’Elisabeth. Aucun lien déduit des seuls homonymes.
+people.append((965899,None,False,'Abraham','SCHÖPF','M',None,('27 JAN 1665',UMH),'','SFT212 SFT246','Veuf au mariage de 1655, il est inscrit Schöpff. Son décès précède de cinq jours celui d’Elisabeth Santer. Le décès du 29 janvier est celui de Georg Schöpf.'))
+unions.append((964298,965899,5409,'14 JAN 1655',UMH,'SFT212'))

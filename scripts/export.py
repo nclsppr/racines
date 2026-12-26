@@ -216,6 +216,19 @@ def occupation(title,refs,date='',location=''):
     if date:raw(f'2 DATE {date}')
     if location:text_line(2,'PLAC',place(location))
     cite(refs,2)
+# Graphies lues dans les actes ou les tables. Les identités en conflit restent en notes.
+recorded_names = {
+    94:('Jean Georges','REB',['ESC9']),
+    126:('Georg','KLEIN',['CH27','CH13']),
+    127:('Maria','SIEGFRIT',['CH27']),
+    189:('Marie Anne','MEYER',['ESC8','ESC9']),
+    383:('Jeanne','CARBON',['EYW10']),
+    965899:('Abraham','SCHÖPFF',['SFT212']),
+    969590:('Lorenz','SPÄTH',['HGA2']),
+    970043:('Madeleine Marie Ghislaine','GODFROID',['BEN21']),
+    970106:('Désiré Joseph Louis','GODFROID',['BEN20']),
+    970157:('Edouard Auguste','MARCHAND',['BEN10']),
+}
 def person(i,given,surname='',sex=None,private=True,nick=''):
     raw(f'0 @I{i}@ INDI')
     if private:raw('1 RESN privacy')
@@ -223,6 +236,13 @@ def person(i,given,surname='',sex=None,private=True,nick=''):
     if given:text_line(2,'GIVN',given)
     if surname:text_line(2,'SURN',surname)
     if nick:text_line(2,'NICK',nick)
+    if i in recorded_names:
+        other,family,codes=recorded_names[i]
+        text_line(1,'NAME',other+' /'+family+'/')
+        raw('2 TYPE aka')
+        text_line(2,'GIVN',other)
+        text_line(2,'SURN',family)
+        cite(codes,2)
     if sex:
         assert sex in ('M','F','U','X'), (i, sex)
         raw('1 SEX '+sex)
@@ -417,12 +437,12 @@ death_refs.update({2954:['VEC44'],2955:['VEC43'],1472:['VEC38'],1473:['VEC39'],1
 marriage_refs.update({23:['ESC1','ESC2','ESC3'],371:['MIT4','MIT5'],368:['VEC37','EP736','EP737'],184:['VEC15'],369:['VEC20','VEC21']})
 birth_refs.update({185:['EYW2','EYW1']})
 marriage_refs.update({92:['EYW1'],185:['EYW5']})
-birth_refs.update({47:['ESC6','ESC1'],94:['ESC4'],95:['EYW8','ESC4'],188:['NIE1','ESC8'],189:['ESC8','EP189'],190:['EYW7'],191:['EYW7'],376:['NIE2','EP376'],377:['THA1'],754:['KUT1','BCH1'],1508:['BCH2'],1509:['BCH3'],3016:['RAH1','BCH4'],3017:['BCH4'],3018:['BCH3'],3019:['BCH3'],6032:['BCH5']})
+birth_refs.update({47:['ESC6','ESC1'],94:['ESC9','ESC4'],95:['EYW8','ESC4'],188:['NIE1','ESC8'],189:['ESC10','ESC8'],190:['EYW7'],191:['EYW10'],376:['NIE2','EP376'],377:['THA1'],754:['KUT1','BCH1'],1508:['BCH2'],1509:['BCH3'],3016:['RAH1','BCH4'],3017:['BCH4'],3018:['BCH3'],3019:['BCH3'],6032:['BCH5']})
 death_refs.update({188:['ESC7','ESC4'],191:['EYW9','ESC4'],376:['NIE2'],377:['THA1'],754:['THA2','BCH1'],1508:['KUT2','KUT4'],1509:['KUT5'],3016:['RAH1'],3017:['RAH2','BCH4'],3018:['BCH3'],3019:['BCH3'],6032:['BCH5']})
 marriage_refs.update({47:['ESC4','ESC5'],94:['ESC8'],95:['EYW7','ESC4'],754:['KUT3','KUT1']})
 birth_refs.update({6038:['BCH9'],6039:['BCH10','KUT11']})
 death_refs.update({3018:['KUT6','BCH11'],3019:['KUT7','BCH8'],6038:['KUT10','BCH9'],6039:['KUT11','BCH10']})
-marriage_refs.update({60:['RZT32','RZH37'],63:['RZT159','CH13','CH16']})
+marriage_refs.update({60:['RZT32','RZH37'],63:['CH27','RZT159']})
 birth_refs.update({72:['PMH1','M11'],146:['PMH38','PMH42'],147:['PMH39','PMH41','PMH43']})
 death_refs.update({72:['M11'],146:['PMH38','PMH40'],147:['PMH39','PMH41','PMH43']})
 marriage_refs.update({36:['M11','PMH3','SAVM2','SAVM3'],18:['M7','PMH4','PMH5'],73:['PMH38','PMH39','PMH42'],146:['PMH44']})
@@ -490,6 +510,11 @@ joachim = ['PLJ1','PLJ2','P7','PLJ3','PLJ4','PLJ5','PLJ6']
 birth_refs[32]=death_refs[32]=joachim
 birth_refs[33]=death_refs[33]=['PLM1','PLM2','PLM3','PLM4','PLM5']
 marriage_refs[16]=joachim
+
+# Les jours de naissance, de baptême et de déclaration sont distingués dans les registres.
+birth_refs.update({378:['ESC13'],379:['ESC14']})
+death_refs.update({95:['ESC15'],189:['ESC11'],190:['EYW11'],378:['ESC13'],379:['ESC14'],
+                   758:['ESC14'],759:['ESC14'],5408:['SFT241'],5409:['SFT246']})
 
 def extra_unions(n):
     for a,b,first,second,ref in parentes.relations:
@@ -765,18 +790,24 @@ for n in sorted(ppl):
         occupation('Soldat du duché de Lorraine',['VEC20','VEC21'],'20 JAN 1750','Veckersviller')
         occupation('Laboureur',['VEC15','VEC24'],'18 NOV 1786','Veckersviller')
     if n==94:occupation('Tisserand',['ESC6'],'29 MAY 1847','Eschwiller (Bas-Rhin)')
+    if n==189:event('BAPM','4 AUG 1792',p['baptismPlace'],['ESC10'])
+    if n==191:event('BAPM','4 JUL 1788',p['baptismPlace'],['EYW10'])
     if n==188:
         event('BAPM','5 FEB 1790','Niederstinzel',['NIE1'])
         occupation('Maçon',['ESC8'],'10 JAN 1813','Thal-Drulingen (Bas-Rhin)')
+        occupation('Maçon',['ESC9'],'31 AUG 1818','Eschwiller (Bas-Rhin)')
         occupation('Maître maçon, pensionnaire de l’État',['ESC7'],'9 JUN 1827','Eschwiller (Bas-Rhin)')
     if n==190:
         occupation('Tailleur d’habits',['EYW7'],'21 APR 1812','Eywiller (Bas-Rhin)')
         occupation('Journalier',['EYW8'],'9 JUN 1825','Eywiller (Bas-Rhin)')
-        occupation('Laboureur',['EP190'])
+        occupation('Journalier',['EYW11'],'28 JUL 1828','Eywiller (Bas-Rhin)')
+        occupation('Laboureur',['ESC15','EP190'])
     if n==376:
         occupation('Tisserand',['NIE1'],'5 FEB 1790','Niederstinzel')
         occupation('Maître tisserand',['NIE2'],'3 APR 1800','Niederstinzel')
-    if n==378:occupation('Manœuvre',['ESC8'])
+    if n==378:occupation('Manœuvre',['ESC8','ESC13'])
+    if n==756:occupation('Manœuvre',['ESC13'])
+    if n==758:occupation('Manœuvre',['ESC14'])
     if n==380:
         occupation('Tailleur d’habits',['EYW7'],'21 APR 1812','Eywiller (Bas-Rhin)')
         occupation('Maître d’école',['EP380'])
@@ -796,7 +827,7 @@ for n in sorted(ppl):
     if n==92:
         occupation('Maçon',['SIE3'],'1 FEB 1837','Siewiller (Bas-Rhin)')
         occupation('Tailleur de pierre',['ESC1'],'14 NOV 1871','Eschwiller (Bas-Rhin)')
-    if n not in (46,92,94,184,188,190,368,374,376,378,380,382,736,738,742,754) and p.get('occupation') and 'EP'+str(n) in p['sources']:
+    if n not in (46,92,94,184,188,190,368,374,376,378,380,382,736,738,742,754,756,758) and p.get('occupation') and 'EP'+str(n) in p['sources']:
         occupation(p['occupation'],['EP'+str(n)])
     if n==184:
         occupation('Menuisier',['VEC1'],'21 DEC 1809','Veckersviller')
@@ -1107,11 +1138,24 @@ relative_birth_refs.update({
 relative_death_refs.update({960273:['MKP5','MKP6'],960274:['MFR54'],965785:['MFR4','MFR41'],965790:['MFR13']})
 relative_birth_refs.update({965807:['KTC12'],965808:['KTC17','KTC7'],965809:['KTC18','KTC10']})
 relative_death_refs.update({965453:['APC19','APC20'],965808:['KTC17'],965809:['KTC18'],965811:['KTC0']})
+# Les index des publications et des actes des enfants ne datent pas la naissance des parents.
+relative_birth_refs.update({
+    967029:['CH29','CH28'],967030:['CH30','CH28'],970027:['BE6','BE14'],970043:['BE11'],
+    970044:['BEN6','BE12'],970048:['BE14'],970049:['BE14'],970104:['BEX6','BE38'],
+    970106:['BE39'],970107:['BE39'],970108:['BE40'],970109:['BE40'],970113:['BE42'],
+    970155:['BEN28'],970156:['BEN31'],
+})
+relative_death_refs.update({
+    960317:['ESC12'],960318:['ESC12'],965899:['SFT246'],970027:['BE6'],970048:['BE14'],
+    970104:['BE38'],970106:['BE39'],970107:['BE39'],970108:['BE40'],970113:['BE42'],
+    970155:['BEN29'],970156:['BEN32'],
+})
 relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969491 and not 965812<=i<=965898 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969491 and not 965812<=i<=965898
+            and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -1174,7 +1218,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48'],
         960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
         968028:['ROS28'],968031:['ROS31'],968201:['GOU22'],968203:['GOU26'],
-        968217:['GOU33'],968225:['GOU38'],
+        968217:['GOU33'],968225:['GOU38'],967030:['CH28','CH14','CH15'],
         969004:['BWJ1','RWG30'],969006:['RWG7'],969008:['GWB8']
     }.get(i,refs))
     if i in (966048,966049):
@@ -1488,12 +1532,19 @@ for f,dad,mum,children,wed,ref in vallee.families:
     for i in children:raw(f'1 CHIL @I{950000+i}@')
     if wed is not None:event('MARR',*wed,ref.split())
     cite(ref.split())
+beauraing_order={
+    970015:[970122,970123,970124,970027,970032],
+    970060:[970154,970155,970113,970156],
+}
 def extra_children(f):
     children=[i for i,parents,*_ in parentes.people if f==parents]
     if f in parentes.kinzig.order:
         order=parentes.kinzig.order[f]
         assert sorted(children)==sorted(order)
         children=list(order)
+    if f in beauraing_order:
+        assert sorted(children)==sorted(beauraing_order[f])
+        children=beauraing_order[f]
     if f==960086:
         # La fiche de Léon existait avant celles des autres enfants Mank.
         children.remove(960025)
@@ -1535,6 +1586,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303):event('MARR',when,where,ref.split())
     if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.')
+    if when and 970047<=f<=970065:
+        text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.')
+    if 970047<=f<=970065:
+        text_line(1,'NOTE','Parenté proposée d’après les index belges. Contrôler les actes originaux.')
     if f==964278:text_line(1,'NOTE','Le père de ces enfants pourrait être le veuf de 1631. Sa première épouse n’est pas nommée au remariage.')
     if 964279<=f<=964297 and when:text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.')
     if f in (964276,964277):text_line(2,'NOTE','Mariage d’après les relevés familiaux. La date reste à vérifier dans le registre.')
@@ -1640,6 +1695,7 @@ for (dad,mum),kids in links.items():
         raw('1 CHIL @I950001@')
         raw('1 CHIL @I950008@')
     extra_children(key)
+    if key==63:raw('1 CHIL @I900104@')
     if key==3:raw('1 CHIL @I930001@')
     if key==6:
         raw('1 CHIL @I920002@')
@@ -1656,7 +1712,6 @@ for (dad,mum),kids in links.items():
 
     if key==4:
         for i in siblings_willy:raw(f'1 CHIL @I{i}@')
-    if key==63:raw('1 CHIL @I900104@')
     if key==14:
         for i,*_ in crouvoisier:raw(f'1 CHIL @I{i}@')
     used=False
@@ -1703,7 +1758,7 @@ for (dad,mum),kids in links.items():
     refs={1:['LV1','LV2','LV3','LV4','LV5','LV6','A','J1','B','C'],2:['LV1','B','BR3'],3:['LV1','L1','L9'],4:['C','D','PP1'],5:['BR4','BR5','MH8','MH9','BR26','MH1','MH13','YFF1','YFF2','YFF3'],6:['L9','FAMR1','LY1','LY2','LY3'],
           7:['L3','L4','L5','CJ1','CH1'],9:['MD2','MD1','MD3','MD4','MD5','MD6','MD10','C'],14:['CJ1','CJ2','CJ3','CJ4','CJ5','CJ6'],
           16:['PLJ3','PLJ4','PLG1','PLG2','PLG3'],32:['PLJ2','P7','PLJ3','P12','P13','P14'],
-          63:['CH12','CH13','CH16']}.get(key)
+          63:['CH27','CH29','CH28','CH12','CH13','CH16']}.get(key)
     if refs is None:refs=[s for k in [dad,mum] if k for s in ppl[k]['sources'] if s not in ('L6','L2','L7','T1','T2')]
     cite(refs)
 
@@ -1967,6 +2022,28 @@ for a,b,first,second,ref in parentes.relations:
 assert not any(item.startswith(('1 WIFE','1 MARR')) for item in records['@F960013@'])
 for fid,expected in [(970001,4),(970002,10),(970003,3),(970017,5)]:
     assert sum(x.startswith('1 CHIL ') for x in records[f'@F{fid}@'])==expected
+# Les liens locaux prouvés et les rapprochements d’index ne portent pas le même statut.
+assert {'2 DATE 16 JAN 1806','2 SOUR @SCH27@'} <= set(records['@F63@'])
+assert {'2 DATE 29 JAN 1843','2 SOUR @SCH28@'} <= set(records['@F967519@'])
+assert {'2 DATE 11 MAY 1809','2 SOUR @SCH29@','1 FAMC @F63@'} <= set(records['@I967029@'])
+assert {'2 DATE 22 JAN 1810','2 SOUR @SCH30@','1 FAMC @F967520@'} <= set(records['@I967030@'])
+assert {'2 DATE 31 AUG 1818','2 SOUR @SESC9@'} <= set(records['@I94@'])
+assert {'1 BAPM','2 DATE 4 AUG 1792','2 SOUR @SESC10@','2 SOUR @SESC11@'} <= set(records['@I189@'])
+assert {'2 DATE 2 JUL 1788','1 BAPM','2 DATE 4 JUL 1788','2 SOUR @SEYW10@'} <= set(records['@I191@'])
+assert {'2 DATE 28 JUL 1828','2 SOUR @SEYW11@'} <= set(records['@I190@'])
+for i in [94,189,967029,967030,960317,960318,969590,969591,969592]:
+    assert '2 STAT challenged' not in records[f'@I{i}@']
+for i in [379,960319,970048,970109,970113,970122,970145]:
+    assert '2 STAT challenged' in records[f'@I{i}@']
+assert '1 NAME Marie Anne /MEYER/' in records['@I189@']
+assert '1 NAME Lorenz /SPÄTH/' in records['@I969590@']
+assert '1 BIRT' not in records['@I5409@']
+for family,code in [(970042,'BEN8'),(970051,'BEN11'),(970052,'BEN13'),(970053,'BEN16'),(970054,'BEN18'),(970058,'BEN25')]:
+    assert [l for l in records[f'@F{family}@'] if l.startswith('2 SOUR @SBEN')]==[f'2 SOUR @S{code}@']
+assert {'1 WIFE @I5409@','1 HUSB @I965899@','2 DATE 14 JAN 1655','2 SOUR @SSFT212@'} <= set(records['@F964298@'])
+assert '1 MARR' not in records['@F970041@'] and '1 MARR' not in records['@F970061@']
+assert [l for l in records['@F969302@'] if l.startswith('1 CHIL')] == [
+    f'1 CHIL @I{i}@' for i in [969590,969591,969592,969324,969300]]
 assert '1 CHIL @I970027@' in records['@F970015@'] and '1 CHIL @I970032@' in records['@F970015@']
 assert '1 WIFE @I970027@' in records['@F970006@'] and '1 WIFE @I970032@' in records['@F970008@']
 assert '1 CHIL @I960013@' in records['@F960003@']
