@@ -306,6 +306,15 @@ for(const code of ['SWN1','SWN5','SWN7','SWN9','SWN11','BAW15','SWN12','SWN15'])
 assert.equal((wusslerBirths().match(/<li>/g)||[]).length,8);
 for(const code of ['JBV1','JBV2','JBV3','JBV4'])assert(breyerDecrees().includes(S[code].url));
 for(const code of ['RWG22','HSF3','HSF1','HSF5','BWJ12','HSF8','HSF10'])assert(spathFamily().includes(S[code].url));
+assert.equal((annaSiblings().match(/<li>/g)||[]).length,10);
+for(const code of ['BAW2','KWA1','BAW14','BAW8'])assert(annaSiblings().includes(S[code].url));
+assert(hewenerChildren().includes(S.HWM2.url));
+assert(!hewenerChildren().includes('undefined'));
+for(const child of [965781,965782,965783,920003,965784]){
+ assert(hewenerChildren().includes('data-relative="'+child+'"'));
+ for(const parent of [965779,965780])assert.equal(kinship.get(child).get(parent).role,'Parents');
+}
+assert(!disputed.has(920003));
 assert(kinzigGenerations().includes('Christina Boschert'));
 assert(disputed.has(965766) && disputed.has(965767));
 assert.equal(relatives[965769].born,'9 février 1939');

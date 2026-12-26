@@ -1422,6 +1422,21 @@ unions.extend([
 ])
 
 
+
+# La feuille 7 du décret de décembre 1927 nomme aussi Gauthier (920003).
+people.extend([
+ (965779,None,False,'Nicolas','HEWENER','M',('9 APR 1890','Weiskirchen (Allemagne)'),None,'Mineur à Freyming','HWM2 HWM1 HWM3 HWM4 HWM5','Le décret du 13 décembre 1927 situe sa naissance à Weiskirchen et son domicile à Freyming. Dossier 38999 X 27.'),
+ (965780,None,False,'Marie','KARRENBAUER','F',('8 MAY 1894','Altenkessel (Allemagne)'),None,'','HWM2 HWM1 HWM3 HWM4 HWM5','Née à Altenkessel, elle vit à Freyming avec Nicolas Hewener. Le Messin la cite en août 1930 parmi les mères de cinq enfants.'),
+ (965781,964263,False,'Marie Anne','HEWENER','F',('17 FEB 1911','Freyming'),('7 FEB 1988','Saint-Avold'),'','HWM2 HWM4 HWM9','Première des cinq personnes inscrites comme enfants mineurs du couple en 1927. Son frère Laurent est mort dix jours avant elle, également à Saint-Avold. Acte de décès n° 60.'),
+ (965782,964263,False,'Elfriede Marie','HEWENER','F',('15 AUG 1912','Freyming'),('31 MAR 1985','Freyming-Merlebach'),'','HWM2 HWM4 HWM10','Inscrite en deuxième position parmi les enfants dans le décret de 1927. Acte de décès n° 117.'),
+ (965783,964263,False,'Laurent Jean','HEWENER','M',('3 JUN 1914','Freyming'),('28 JAN 1988','Saint-Avold'),'','HWM2 HWM4 HWM11','Troisième enfant cité dans le décret de 1927, entre Elfriede et Gauthier. Acte de décès n° 45.'),
+ (965784,964263,False,'Marthe Jeanne Catherine','HEWENER','F',('24 JUN 1923','Freyming'),('14 FEB 1999','Metz'),'','HWM2 HWM4 HWM12','Dernière enfant citée dans le décret, après Gauthier. Elle avait quatre ans en décembre 1927. Acte de décès n° 331.')
+])
+unions.extend([
+ (964263,965779,965780,None,None,'HWM2 HWM4 HWM5')
+])
+
+
 import siewiller
 people.extend(siewiller.people)
 unions.extend(siewiller.unions)
@@ -1528,8 +1543,8 @@ people.extend([
 
 # L’ajout marginal dans la table de Freyming nomme les deux parents de Léon Mank.
 people.extend([
- (960273,None,False,'Jacques','MANK','M',None,('14 NOV 1948','Freyming'),'','MKP1 MKP2 MKP3 MKP5 MKP6','Jakob au mariage. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.'),
- (960274,None,False,'Marie','MERCIER','F',None,None,'','MKP1 MKP2 MKP3 MKP7','Maria lors de son mariage avec Jakob Mank en 1910. Décorée de la médaille de bronze de la Famille française en 1950.'),
+ (960273,None,False,'Jacques','MANK','M',None,('14 NOV 1948','Freyming'),'','MKP1 MKP2 MKP3 MKP5 MKP6 HWM5 HWM6 HWM7 HWM8 HWM13','Jakob au mariage. Trois journaux de mars 1938 citent un Jacques Mank, ouvrier piqueur chez Sarre-et-Moselle à Freyming. L’identité de cet ouvrier avec le père de Léon reste à vérifier. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.'),
+ (960274,None,False,'Marie','MERCIER','F',None,None,'','MKP1 MKP2 MKP3 MKP7 HWM5','Maria lors de son mariage avec Jakob Mank en 1910. Citée en 1930 avec sept enfants, puis à nouveau en 1950 dans les listes de la médaille de bronze de la Famille française.'),
 ])
 unions.extend([
  (960085,960256,960257,'19 APR 1934','Freyming','LY14 KPF1 KPF3 KPF4 BMP17 BMP14'),

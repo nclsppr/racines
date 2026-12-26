@@ -1064,9 +1064,17 @@ relative_birth_refs.update({
 relative_death_refs.update({
     965764:['MLE3'],965765:['MLE3'],965766:['MLE17'],965767:['MLE17'],965768:['MLE19','MLE16'],965769:['MLE20'],965770:['MLE21','MLE22']
 })
+relative_birth_refs.update({965779:['HWM2','HWM4'],965780:['HWM2','HWM4']})
+for sibling,record in [(965781,'HWM9'),(965782,'HWM10'),(965783,'HWM11'),(965784,'HWM12')]:
+    relative_birth_refs[sibling]=['HWM2','HWM4',record]
+    relative_death_refs[sibling]=[record]
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not birth) and not death)
+    if i in (965779,965780):
+        event('NATU','13 DEC 1927',refs=['HWM1','HWM2','HWM3','HWM4'])
+        text_line(2,'NOTE','BB/34/460, document 65, feuille 7. Dossier 38999 X 27, BB/11/10494.')
+        event('RESI','13 DEC 1927','Freyming',['HWM2','HWM4'])
     if i in (965766,965768):
         event('RESI','DEC 1938',parentes.MOY_GRANDE,['MLE10','MLE11'])
         text_line(2,'NOTE',('77' if i==965766 else '93')+', cité Saint-Robert.')
@@ -1115,7 +1123,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'NOTE','Matricule 7078 sous le prénom Lucien.')
     if i==968228:text_line(2,'NOTE','Décès à 17 h à l’hôpital. Acte n° 186 du 29 novembre 1858.')
     if job:occupation(job,{
-        965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48'],
+        965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48'],
         960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
         968028:['ROS28'],968031:['ROS31'],968201:['GOU22'],968203:['GOU26'],
         968217:['GOU33'],968225:['GOU38'],
@@ -1221,7 +1229,10 @@ text_line(1,'NOTE','Sœur probable de Lucien. La naissance Walter n° 74 et la r
 cite(['LY38','LY39','LY40','LY45','LY46','FI1','FI2','MH3','MH7','WLC38','WLC39','WLC40','WLC41','WLC42','WLC43'])
 
 person(920003,'Gauthier Frédéric Jean','HEWENER','M',private=False)
-event('BIRT','24 APR 1922','Freyming',['LY41'])
+event('BIRT','24 APR 1922','Freyming',['HWM2','LY41','HWM4'])
+raw('1 FAMC @F964263@')
+text_line(1,'NOTE','Quatrième enfant cité dans le décret du 13 décembre 1927. Les trois prénoms et la date de naissance concordent avec le fichier des décès.')
+cite(['HWM1','HWM2','HWM3','HWM4'])
 event('DEAT','16 FEB 1984','Freyming-Merlebach',['LY41'])
 raw('1 FAMS @F920002@')
 cite(['LY39','LY40','LY41'])
@@ -1421,8 +1432,11 @@ for f,dad,mum,children,wed,ref in vallee.families:
     if wed is not None:event('MARR',*wed,ref.split())
     cite(ref.split())
 def extra_children(f):
-    for i,parents,*_ in parentes.people:
-        if f==parents:raw(f'1 CHIL @I{i}@')
+    children=[i for i,parents,*_ in parentes.people if f==parents]
+    if f==964263:
+        # Gauthier a sa propre fiche plus haut. Conserver l’ordre du décret.
+        children.insert(3,920003)
+    for i in children:raw(f'1 CHIL @I{i}@')
 for f,dad,mum,when,where,ref in parentes.unions:
     raw(f'0 @F{f}@ FAM')
     if dad:raw(f'1 HUSB @I{dad}@')
@@ -1466,6 +1480,9 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==968309:text_line(2,'NOTE','8 pluviôse an V.')
     if f in (964239,964240) or 964244<=f<=964252:text_line(2,'NOTE','Mariage à confirmer sur le registre.')
     if 964258<=f<=964262:event('MARR',refs=['MLE16'])
+    if f==964263:
+        event('MARR',refs=['HWM2','HWM4'])
+        text_line(1,'NOTE','Les cinq enfants mineurs sont cités dans l’ordre du décret du 13 décembre 1927.')
     if f==964254:text_line(2,'NOTE','Mariage à confirmer sur le registre. Le prénom Anne ressort du relevé de 1911.')
     if f==964255:text_line(1,'NOTE','Le journal cite le père seul, sans préciser si la mère est Anne.')
     if f==964256:

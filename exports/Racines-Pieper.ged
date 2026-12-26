@@ -48365,6 +48365,147 @@
 1 FAMS @F964262@
 1 NOTE Épouse d’Alain Leidinger. Son nom de naissance n’est pas indiqué dans l’avis de Marcelle.
 1 SOUR @SMLE16@
+0 @I965779@ INDI
+1 NAME Nicolas /HEWENER/
+2 GIVN Nicolas
+2 SURN HEWENER
+1 SEX M
+1 NATU
+2 DATE 13 DEC 1927
+2 SOUR @SHWM1@
+2 SOUR @SHWM2@
+2 SOUR @SHWM3@
+2 SOUR @SHWM4@
+2 NOTE BB/34/460, document 65, feuille 7. Dossier 38999 X 27, BB/11/10494.
+1 RESI
+2 DATE 13 DEC 1927
+2 PLAC Freyming
+2 SOUR @SHWM2@
+2 SOUR @SHWM4@
+1 BIRT
+2 DATE 9 APR 1890
+2 PLAC Weiskirchen, Allemagne
+2 SOUR @SHWM2@
+2 SOUR @SHWM4@
+1 OCCU Mineur à Freyming
+2 SOUR @SHWM2@
+2 SOUR @SHWM4@
+1 FAMS @F964263@
+1 NOTE Le décret du 13 décembre 1927 situe sa naissance à Weiskirchen et son domicile à Freyming. Dossier 38999 X 27.
+1 SOUR @SHWM2@
+1 SOUR @SHWM1@
+1 SOUR @SHWM3@
+1 SOUR @SHWM4@
+1 SOUR @SHWM5@
+0 @I965780@ INDI
+1 NAME Marie /KARRENBAUER/
+2 GIVN Marie
+2 SURN KARRENBAUER
+1 SEX F
+1 NATU
+2 DATE 13 DEC 1927
+2 SOUR @SHWM1@
+2 SOUR @SHWM2@
+2 SOUR @SHWM3@
+2 SOUR @SHWM4@
+2 NOTE BB/34/460, document 65, feuille 7. Dossier 38999 X 27, BB/11/10494.
+1 RESI
+2 DATE 13 DEC 1927
+2 PLAC Freyming
+2 SOUR @SHWM2@
+2 SOUR @SHWM4@
+1 BIRT
+2 DATE 8 MAY 1894
+2 PLAC Altenkessel, Allemagne
+2 SOUR @SHWM2@
+2 SOUR @SHWM4@
+1 FAMS @F964263@
+1 NOTE Née à Altenkessel, elle vit à Freyming avec Nicolas Hewener. Le Messin la cite en août 1930 parmi les mères de cinq enfants.
+1 SOUR @SHWM2@
+1 SOUR @SHWM1@
+1 SOUR @SHWM3@
+1 SOUR @SHWM4@
+1 SOUR @SHWM5@
+0 @I965781@ INDI
+1 NAME Marie Anne /HEWENER/
+2 GIVN Marie Anne
+2 SURN HEWENER
+1 SEX F
+1 BIRT
+2 DATE 17 FEB 1911
+2 PLAC Freyming
+2 SOUR @SHWM2@
+2 SOUR @SHWM4@
+2 SOUR @SHWM9@
+1 DEAT
+2 DATE 7 FEB 1988
+2 PLAC Saint-Avold
+2 SOUR @SHWM9@
+1 FAMC @F964263@
+1 NOTE Première des cinq personnes inscrites comme enfants mineurs du couple en 1927. Son frère Laurent est mort dix jours avant elle, également à Saint-Avold. Acte de décès n° 60.
+1 SOUR @SHWM2@
+1 SOUR @SHWM4@
+1 SOUR @SHWM9@
+0 @I965782@ INDI
+1 NAME Elfriede Marie /HEWENER/
+2 GIVN Elfriede Marie
+2 SURN HEWENER
+1 SEX F
+1 BIRT
+2 DATE 15 AUG 1912
+2 PLAC Freyming
+2 SOUR @SHWM2@
+2 SOUR @SHWM4@
+2 SOUR @SHWM10@
+1 DEAT
+2 DATE 31 MAR 1985
+2 PLAC Freyming-Merlebach
+2 SOUR @SHWM10@
+1 FAMC @F964263@
+1 NOTE Inscrite en deuxième position parmi les enfants dans le décret de 1927. Acte de décès n° 117.
+1 SOUR @SHWM2@
+1 SOUR @SHWM4@
+1 SOUR @SHWM10@
+0 @I965783@ INDI
+1 NAME Laurent Jean /HEWENER/
+2 GIVN Laurent Jean
+2 SURN HEWENER
+1 SEX M
+1 BIRT
+2 DATE 3 JUN 1914
+2 PLAC Freyming
+2 SOUR @SHWM2@
+2 SOUR @SHWM4@
+2 SOUR @SHWM11@
+1 DEAT
+2 DATE 28 JAN 1988
+2 PLAC Saint-Avold
+2 SOUR @SHWM11@
+1 FAMC @F964263@
+1 NOTE Troisième enfant cité dans le décret de 1927, entre Elfriede et Gauthier. Acte de décès n° 45.
+1 SOUR @SHWM2@
+1 SOUR @SHWM4@
+1 SOUR @SHWM11@
+0 @I965784@ INDI
+1 NAME Marthe Jeanne Catherine /HEWENER/
+2 GIVN Marthe Jeanne Catherine
+2 SURN HEWENER
+1 SEX F
+1 BIRT
+2 DATE 24 JUN 1923
+2 PLAC Freyming
+2 SOUR @SHWM2@
+2 SOUR @SHWM4@
+2 SOUR @SHWM12@
+1 DEAT
+2 DATE 14 FEB 1999
+2 PLAC Metz
+2 SOUR @SHWM12@
+1 FAMC @F964263@
+1 NOTE Dernière enfant citée dans le décret, après Gauthier. Elle avait quatre ans en décembre 1927. Acte de décès n° 331.
+1 SOUR @SHWM2@
+1 SOUR @SHWM4@
+1 SOUR @SHWM12@
 0 @I960090@ INDI
 1 NAME Marie Anne /PFEIFFER/
 2 GIVN Marie Anne
@@ -53599,13 +53740,24 @@
 2 SOUR @SMKP3@
 2 SOUR @SMKP5@
 2 SOUR @SMKP6@
+2 SOUR @SHWM5@
+2 SOUR @SHWM6@
+2 SOUR @SHWM7@
+2 SOUR @SHWM8@
+2 SOUR @SHWM13@
 1 FAMS @F960086@
-1 NOTE Jakob au mariage. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.
+1 NOTE Jakob au mariage. Trois journaux de mars 1938 citent un Jacques Mank, ouvrier piqueur chez Sarre-et-Moselle à Freyming. L’identité de cet ouvrier avec le père de Léon reste à vérifier. Le faire-part indique 64 ans et associe le
+2 CONC s familles Mank et Walter aux obsèques du 17 novembre.
 1 SOUR @SMKP1@
 1 SOUR @SMKP2@
 1 SOUR @SMKP3@
 1 SOUR @SMKP5@
 1 SOUR @SMKP6@
+1 SOUR @SHWM5@
+1 SOUR @SHWM6@
+1 SOUR @SHWM7@
+1 SOUR @SHWM8@
+1 SOUR @SHWM13@
 0 @I960274@ INDI
 1 RESN privacy
 1 NAME Marie /MERCIER/
@@ -53613,11 +53765,12 @@
 2 SURN MERCIER
 1 SEX F
 1 FAMS @F960086@
-1 NOTE Maria lors de son mariage avec Jakob Mank en 1910. Décorée de la médaille de bronze de la Famille française en 1950.
+1 NOTE Maria lors de son mariage avec Jakob Mank en 1910. Citée en 1930 avec sept enfants, puis à nouveau en 1950 dans les listes de la médaille de bronze de la Famille française.
 1 SOUR @SMKP1@
 1 SOUR @SMKP2@
 1 SOUR @SMKP3@
 1 SOUR @SMKP7@
+1 SOUR @SHWM5@
 0 @I960275@ INDI
 1 NAME Louise /WALTER/
 2 GIVN Louise
@@ -61025,7 +61178,15 @@
 1 BIRT
 2 DATE 24 APR 1922
 2 PLAC Freyming
+2 SOUR @SHWM2@
 2 SOUR @SLY41@
+2 SOUR @SHWM4@
+1 FAMC @F964263@
+1 NOTE Quatrième enfant cité dans le décret du 13 décembre 1927. Les trois prénoms et la date de naissance concordent avec le fichier des décès.
+1 SOUR @SHWM1@
+1 SOUR @SHWM2@
+1 SOUR @SHWM3@
+1 SOUR @SHWM4@
 1 DEAT
 2 DATE 16 FEB 1984
 2 PLAC Freyming-Merlebach
@@ -66187,6 +66348,21 @@
 1 MARR Y
 2 SOUR @SMLE16@
 1 SOUR @SMLE16@
+0 @F964263@ FAM
+1 HUSB @I965779@
+1 WIFE @I965780@
+1 CHIL @I965781@
+1 CHIL @I965782@
+1 CHIL @I965783@
+1 CHIL @I920003@
+1 CHIL @I965784@
+1 MARR Y
+2 SOUR @SHWM2@
+2 SOUR @SHWM4@
+1 NOTE Les cinq enfants mineurs sont cités dans l’ordre du décret du 13 décembre 1927.
+1 SOUR @SHWM2@
+1 SOUR @SHWM4@
+1 SOUR @SHWM5@
 0 @F960027@ FAM
 1 HUSB @I960091@
 1 WIFE @I960110@
@@ -92326,4 +92502,121 @@
 1 TITL AD Moselle • Moyeuvre-Grande, table des naissances de 1923 à 1932, Édouard Pierre et Marguerite Leidinger, en bas à gauche · 9 NUM /8E495/2, vue 150 · relevé sur photographie de la table
 0 @SMLE27@ SOUR
 1 TITL AD Moselle • Moyeuvre-Grande, table des naissances de 1933 à 1942, Albert Jacques, Irène Jeannine et Raymond Pierre Alfred Leidinger, en haut à droite · 9 NUM /8E495/2, vue 400 · relevé sur photographie de la table
+0 @SKWA1@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, 12 novembre 1869, Karolina Wüßler, n° 48, p. 123 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-414
+0 @SKWA2@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table de 1869, Wüßler Karolina, renvoi au n° 48, p. 123, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-416
+0 @SKWA3@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, mariages, p. 81 à gauche, Michael Zapf et Franziska Walter le 9 juillet 1857, puis Georg Geppert et Carolina Brüderle le 13 août
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-48
+0 @SKWA4@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des mariages de 1857, en bas à gauche, Geppert et Brüderle en tête, Zapf et Walter au dernier rang
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-49
+0 @SKWA5@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance du premier Georg Geppert en avril 1835, n° 9, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-143
+0 @SKWA6@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance du second Georg Geppert en mai 1835, n° 12 à gauche, fils de Josef et Franziska
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-144
+0 @SKWA7@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, table des naissances de 1835, Geppert sous la forme Gebhard, n° 9 et 12, à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-148
+0 @SKWA8@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, Barbara Geppert, 4 décembre 1857, n° 35, p. 391 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-45
+0 @SKWA9@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des naissances 1857, Barbara et Georg Geppert, colonne de gauche sur la page de droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-46
+0 @SKWA10@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, Franz Carl Geppert, n° 23 du 18 septembre 1860, bas de la page 445 puis haut de la page 446
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-119
+0 @SKWA11@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des naissances, Franz Carl Geppert, 1860, p. 445
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-123
+0 @SKWA12@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, naissance de Theodor Geppert en décembre 1863, n° 43, p. 506, à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-203
+0 @SKWA13@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des naissances de 1863, renvoi à la page 506 pour Theodor
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-204
+0 @SKWA14@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, naissance de Gregor Geppert, septembre 1866, n° 48, p. 55, au milieu à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-308
+0 @SKWA15@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des naissances de 1866, Gregor Geppert n° 48, colonne de gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-312
+0 @SKWA16@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, décès de Gregor Geppert le 4 septembre 1866, n° 50 p. 53, au milieu à gauche, renvoi au registre des naissances
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-330
+0 @SKWA17@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des décès de 1866, Gregor Geppert n° 50
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-331
+0 @SKWA18@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, dernier feuillet de la table des naissances de 1829 à gauche et première naissance de 1830 à droite, Franziska Walter n° 1
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-120
+0 @SKWA19@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1630, Gengenbach, décès de Johannes Armbruster à Mittelbach, 29 mai 1850, n° 95 p. 401 en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-457
+0 @SKWA20@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1630, Gengenbach, table de 1850, décès de Johann Armbruster au n° 95, page de droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-490
+0 @SKWF1@ SOUR
+1 TITL Filae • Bade, Karoline Wussler née en 1869, recherche par Joseph Wussler et Theresia Bruderle
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Karoline&fln=Wussler&ffn=Joseph&mln=Bruderle&mfn=Theresia&sy=1869&ey=1869&yf=5
+0 @SKWF2@ SOUR
+1 TITL Filae • Bade, Carolina Brüderle née en 1837, mariage en 1857, recherche par le nom du père Carl et le prénom du mari Georg
+1 NOTE https://www.filae.com/search?ln=Bruderle&fn=Carolina&ffn=Carl&pfn=Georg&sy=1857&ey=1857&yf=5
+0 @SKWF3@ SOUR
+1 TITL Filae • Bade, Georg Geppert né en 1835, mariage de 1857, recherche par Carolina Bruderle
+1 NOTE https://www.filae.com/search?ln=Geppert&fn=Georg&pln=Bruderle&pfn=Carolina&sy=1857&ey=1857&yf=5
+0 @SKWF4@ SOUR
+1 TITL Filae • Bade, enfants de Georg Geppert et Karolina Bruderle, naissances et décès de 1857 à 1869
+1 NOTE https://www.filae.com/search?ln=Geppert&fln=Geppert&ffn=Georg&mln=Bruderle&mfn=Karolina&sy=1857&ey=1869&yf=5
+0 @SKWF5@ SOUR
+1 TITL Filae • Bade, Georg Geppert, 1835, recherche par Josef et le nom de la mère Lienhard
+1 NOTE https://www.filae.com/search?ln=Geppert&fn=Georg&ffn=Josef&mln=Lienhard&sy=1835&ey=1835&yf=5
+0 @SKWF6@ SOUR
+1 TITL Filae • Bade, Franziska Walter, naissance et baptême en 1830, recherche par le nom de la mère Bruderle
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Franziska&mln=Bruderle&sy=1830&ey=1830&yf=5
+0 @SHWM1@ SOUR
+1 TITL Archives nationales • BB/34/460, décret du 13 décembre 1927, document 65, feuillet 1
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ069710_D-medium.jpg
+0 @SHWM2@ SOUR
+1 TITL Archives nationales • BB/34/460, document 65, feuillet 7, famille Hewener et Karrenbauer à Freyming, première entrée
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ069716_D-medium.jpg
+0 @SHWM3@ SOUR
+1 TITL Archives nationales • Répertoire des naturalisations, BB/11/10494, dossier 38999 X 27, p. 2476
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057670#page=2476
+0 @SHWM4@ SOUR
+1 TITL Le Messin du 29 décembre 1927 • Naturalisations, Nicolas Hewener et Marie Karrenbauer, vue 5, p. 3, 5ᵉ colonne
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dt528jh6nv6vjdjp/p5.item.r=Hewener
+0 @SHWM5@ SOUR
+1 TITL Le Messin du 16 août 1930 • Médaille de la Famille française, p. 5, Karrenbauer et Hewener dans la troisième colonne, Mercier et Mank dans la quatrième
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d0xr84d46l93rm71/p5.item.r=Mank
+0 @SHWM6@ SOUR
+1 TITL Metzer freies Journal, 9 mars 1938 • Jacques Mank, médailles d’honneur, vue 9
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d7s38jc5lf6j5qjn/p9.item.r=Mank
+0 @SHWM7@ SOUR
+1 TITL Le Messin du 12 mars 1938 • Médailles d’honneur, Jacques Mank à Freyming, p. 5
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d8glff5jhlk1vj8r/p5.item.r=Mank
+0 @SHWM8@ SOUR
+1 TITL Le Républicain lorrain du 9 mars 1938 • Distinctions du travail, Jacques Mank, p. 5
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d214tdjv5qtlzq14/p5.item.r=Mank
+0 @SHWM9@ SOUR
+1 TITL Insee via MatchID • Marie Anne Hewener, Freyming 1911, Saint-Avold 1988, décès n° 60
+1 NOTE https://deces.matchid.io/id/B-gy_yFO4mDm
+0 @SHWM10@ SOUR
+1 TITL Insee via MatchID • Elfriede Marie Hewener, Freyming 1912, Freyming-Merlebach 1985, décès n° 117
+1 NOTE https://deces.matchid.io/id/1lJwlaai0bK5
+0 @SHWM11@ SOUR
+1 TITL Insee via MatchID • Laurent Jean Hewener, Freyming 1914, Saint-Avold 1988, décès n° 45
+1 NOTE https://deces.matchid.io/id/9vsLcYHTZ2W0
+0 @SHWM12@ SOUR
+1 TITL Insee via MatchID • Marthe Jeanne Catherine Hewener, Freyming 1923, Metz 1999, décès n° 331
+1 NOTE https://deces.matchid.io/id/12F5o2pliRqY
+0 @SHWM13@ SOUR
+1 TITL Archives nationales du monde du travail • Les métiers de la mine, le piqueur et l’abatteur, p. 15
+1 NOTE https://archives-nationales-travail.culture.gouv.fr/Mediatheque/Images/Expo-mines2/Synopsis-de-l-exposition#page=15
 0 TRLR

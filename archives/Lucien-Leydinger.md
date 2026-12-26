@@ -61,6 +61,8 @@ Le **volume I, page 219**, est un registre des régimes matrimoniaux. [Le modèl
 
 [Les six enfants retrouvés d’Anton et Barbara](https://racines.pieper.fr/#enfantsanton) comptent deux frères de Johann qui travaillaient à la mine. [Josef meurt à Hagenbach en décembre 1843](https://www.landesarchiv-bw.de/plink/?f=5-482249-125). [Georg, né en 1826, est mineur à son mariage en 1848](https://www.landesarchiv-bw.de/plink/?f=5-482249-219). Le 31 janvier 1859, [ce dernier a une fille avec Karolina Biedermann](https://www.landesarchiv-bw.de/plink/?f=5-482250-84). Ce jour-là, [un autre Georg Walter épouse Franziska Späth](https://www.landesarchiv-bw.de/plink/?f=5-482250-100).
 
+La sœur de Johann Walter, Franziska, est née le 14 juillet 1829. [Deux homonymes dans la table de 1829 et une troisième dans le premier acte de 1830](https://www.landesarchiv-bw.de/plink/?f=5-482246-120) obligent à vérifier chaque alliance. [Le mariage avec Michael Zapf, n° 3 en 1857](https://www.landesarchiv-bw.de/plink/?f=5-482250-48), donne le 11 janvier 1830. Il s’agit de la troisième Franziska.
+
 #### Deux mariages entre les mêmes familles
 
 En rapprochant [les noces du 9 octobre 1820](https://www.landesarchiv-bw.de/plink/?f=5-482258-125) de [celles du 12 mai 1828](https://www.landesarchiv-bw.de/plink/?f=5-482258-213), on retrouve deux fois les enfants de Michael Späth et de Theresia Suhm. Kreszentia épouse le veuf Michael Suhm de Schwärzenbach. Huit ans plus tard, son frère Magnus épouse Theresia Suhm, fille de Michael et de la défunte Magdalena. Cette parenté par alliance peut se lire dans les actes. Les dispenses de consanguinité, elles, ne nomment pas les ancêtres communs.
@@ -103,6 +105,18 @@ Le [décès de Christina Boschert le 3 juillet 1844](https://www.landesarchiv-bw
 [Le mariage de Magdalena](https://www.landesarchiv-bw.de/plink/?f=5-482258-206) établit qu’Andreas avait une sœur. À Schwärzenbach, les dossiers de [succession d’Andreas, 1870](https://www.landesarchiv-bw.de/plink/?f=5-482209), et de [transmission de biens de Maria Anna, 1871–1872](https://www.landesarchiv-bw.de/plink/?f=5-482289), sont à comparer au foyer de 1831. L’inventaire ne précise pas si les deux personnes étaient mariées.
 
 Dans la [liste des permis de chasse de septembre 1866](https://digital.blb-karlsruhe.de/i3f/v20/5879107/170,2330,2090,690/full/0/default.jpg), Johann Walter de Berghaupten et Joseph Wußler de Reichenbach portent les noms des deux pères recherchés. Ni l’âge ni le conjoint ne sont précisés.
+
+#### De la marraine aux grands-parents
+
+Dans [le baptême de Theresia en 1868](https://www.landesarchiv-bw.de/plink/?f=5-482250-370) puis dans [celui de Karolina en 1869](https://www.landesarchiv-bw.de/plink/?f=5-482250-414), le curé de Berghaupten donne les noms des deux parents, Joseph Wüßler et Theresia Brüderle. En 1869, la marraine est désignée comme l’épouse de Georg Geppert. [Le mariage n° 4 de 1857](https://www.landesarchiv-bw.de/plink/?f=5-482250-48) donne sa naissance le [11 avril 1837](https://www.landesarchiv-bw.de/plink/?f=5-482246-161). Les parents sont les mêmes que dans le baptême de Maria Theresia en 1848. [Les enfants du couple Wüßler](https://racines.pieper.fr/#autreswussler) sont présentés avec la source de chaque nom.
+
+À Mittelbach, [le décès n° 95 de Johannes Armbruster](https://www.landesarchiv-bw.de/plink/?f=5-482262-457), veuf de 70 ans le 29 mai 1850, correspond au nom et au hameau du mari de Christina Boschert. L’acte ne nomme ni sa femme ni ses parents. Le rattachement exige donc une autre pièce.
+
+### Gauthier Hewener, mari d’Irène, et les Mank de Freyming
+
+[Le décret du 13 décembre 1927](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ069716_D-medium.jpg), BB/34/460, document 65, feuillet 7, première entrée, donne les parents de Gauthier Frédéric Jean Hewener. Nicolas est mineur à Freyming et Marie Karrenbauer est née à Altenkessel. Les trois prénoms de Gauthier et sa naissance le 24 avril 1922 concordent avec le [fichier des décès](https://racines.pieper.fr/#proche-920003). Les [cinq enfants mineurs du décret](https://racines.pieper.fr/#enfantshewener) sont identifiés séparément. Cette filiation ne dépend pas du rattachement d’Irène à la famille de Lucien.
+
+[Le Messin du 16 août 1930, page 5](https://kiosque.limedia.fr/ark:/79345/d0xr84d46l93rm71/p5.item.r=Mank) compte cinq enfants chez les Hewener et sept chez les Mank. Le mariage de Léon Mank avec Anne Walter date de 1938, celui de Gauthier Hewener avec Irène Leydinger de 1947. [Un ouvrier piqueur nommé Jacques Mank](https://kiosque.limedia.fr/ark:/79345/d8glff5jhlk1vj8r/p5.item.r=Mank) travaillait à Freyming. Le palmarès de 1938 ne suffit pas à lui seul pour en faire le père de Léon.
 
 ## Émile et les familles de Sainte-Marie-aux-Chênes
 
