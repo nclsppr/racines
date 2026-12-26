@@ -303,6 +303,8 @@ for(const [alias,ref] of Object.entries({remariageanton:'RWG30',decesanton:'RWG3
 }
 assert(walterTable().includes(S.WUS1.url));
 for(const code of ['SWN1','SWN5','SWN7','SWN9','SWN11','BAW15','SWN12','SWN15'])assert(wusslerBirths().includes(S[code].url));
+assert.equal((armbrusterWeddings().match(/<li>/g)||[]).length,4);
+for(const code of ['SWN17','PTR7','WAI31','PTR3'])assert(armbrusterWeddings().includes(S[code].url));
 assert.equal((wusslerBirths().match(/<li>/g)||[]).length,13);
 for(const code of ['WAI1','WAI4','WAI6','WAI10','WAI12'])assert(wusslerBirths().includes(S[code].url));
 assert(wusslerBirths().includes('Baptisé le 4 mars 1850'));

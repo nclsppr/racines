@@ -267,6 +267,7 @@ const kinSections={
  karolinawussler:[27,13], marrainekarolina:[27],franziska1830:[26],johannesmittelbach:[27],
  hewener1927:[920002,920003,965779,965780],deuxfamilles1930:[965780,960274,920003,960025],piqueurmank:[960273,960025],
  georgarmbruster:[27],wilhelmettheresia:[27],magdalenazapf:[27],
+ deuxpeintres:[26],ludweiler:[13],mai1812:[27],temoinandreas:[27],
  fratriecl:[960049,960050,960051,960052,960053,960054,960055],convoi:[960040,960041,960089,960132,960042,960133,960134],
  deuxliliane:[960089,960042,960132,960133,960134],
  hubert:[960040,960041],odette:[960089,960042,960049],deuxeugene:[960040,965077],adelejuvelize:[965078],humbertjuvelize:[900101,965079],alphonsejuvelize:[900102,965080],
