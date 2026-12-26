@@ -92,7 +92,7 @@ function shortcuts(id){
   if(id===21||id===86)out+='<button class="under" data-dossier="sarre" data-section="66">Les deux branches Karrenbauer</button><button class="under" data-dossier="sarre" data-section="71">Les pêcheurs de 1572</button>';
   if(id===1383)out+='<button class="under" data-branch="86">← Les Forster</button><button class="under" data-dossier="sarre" data-section="16">La piste de Lengefeld</button><button class="under" data-show="88512">Les trois chemins vers Asmus</button>';
   if(id===168)out+='<button class="under" data-branch="21">← Joséphine</button><button class="under" data-dossier="sarre" data-section="9">Le maître d’école</button>';
-  if(id===6&&pistes)out+='<button class="under" data-branch="192">Falck et Téterchen · 10 générations →</button>';
+  if(id===6&&pistes)out+='<button class="under" data-branch="13">Rose Walter et les familles de Berghaupten →</button><button class="under" data-branch="192">Falck et Téterchen · 10 générations →</button>';
   if(id===192)out+='<button class="under" data-branch="6">← Lucien</button><button class="under" data-dossier="originesleydinger" data-section="19">Kieffer ou Leydinger</button>';
   if(id===44&&pistes)out+='<button class="under" data-branch="5">← Yvette</button><button class="under" data-branch="354">Huth et Meyer · jusqu’à la 13ᵉ génération →</button>';
   if(id===354)out+='<button class="under" data-branch="44">← André Kupper</button><button class="under" data-dossier="siersthal">Les familles du pays de Bitche</button>';
@@ -109,11 +109,12 @@ function profile(){
  <div class="portrait" style="--tone:${color[sideOf(sosaFor(selected))]}">${pic?img(pic,nameOf(p)):'<b>'+initials(p)+'</b>'}</div>
  <h2>${e(p.id===1?short(p):nameOf(p))}</h2><small>${[p.generation<5?rel(p):'',dates(p)].filter(Boolean).join(' · ')}${selected===4?' · dit Willy':selected===5?' · dite Yvette':''}</small></div>
  <div class="body">
- ${tag(p)?`<div class="alert">${tag(p)}${p.breyer&&p.leydinger?' · Deux filiations restent à établir, celle d’Yvette et celle d’Émile. Le rapprochement des Büch de Bietschied repose sur des généalogies publiées.':p.leydinger?' · Le lien entre Émile et le couple Leydinger et Mohr repose sur les tables et l’index du mariage de 1928.'+([768,769,1536,1537,1538,1539,3072,3073,3074,3075].includes(p.id)?' Le baptême de 1750 porte le prénom Magdelaine au lieu de Marguerite pour la mère de Pierre.':p.online?' Certaines données de cette fiche proviennent d’arbres en ligne.':''):p.walter?' · La recherche par les parents retrouve le mariage de 1928. Leur identité complète reste à vérifier sur l’acte.':p.breyer?' · L’index de MyHeritage concorde avec le fichier Insee. Il manque le texte de l’acte d’Yvette.'+(p.saar||p.id===10?' Le baptême de Guillaume nomme ses deux parents.':'')+(p.online?' Certaines données de cette fiche proviennent de relevés généalogiques.':''):p.fragile?' · Le mariage attribué à Mayeten vers 1560 la ferait se marier vers dix ans.':p.hyp?' · Toute cette lignée dépend de ses parents présumés.':''}</div>`:''}
+ ${tag(p)&&!reviewedIdentity(selected)?`<div class="alert">${tag(p)}${p.breyer&&p.leydinger?' · Deux filiations restent à établir, celle d’Yvette et celle d’Émile. Le rapprochement des Büch de Bietschied repose sur des généalogies publiées.':p.leydinger?' · Le lien entre Émile et le couple Leydinger et Mohr repose sur les tables et l’index du mariage de 1928.'+([768,769,1536,1537,1538,1539,3072,3073,3074,3075].includes(p.id)?' Le baptême de 1750 porte le prénom Magdelaine au lieu de Marguerite pour la mère de Pierre.':p.online?' Certaines données de cette fiche proviennent d’arbres en ligne.':''):p.walter?' · La recherche par les parents retrouve le mariage de 1928. Leur identité complète reste à vérifier sur l’acte.':p.breyer?' · L’index de MyHeritage concorde avec le fichier Insee. Il manque le texte de l’acte d’Yvette.'+(p.saar||p.id===10?' Le baptême de Guillaume nomme ses deux parents.':'')+(p.online?' Certaines données de cette fiche proviennent de relevés généalogiques.':''):p.fragile?' · Le mariage attribué à Mayeten vers 1560 la ferait se marier vers dix ans.':p.hyp?' · Toute cette lignée dépend de ses parents présumés.':''}</div>`:''}
+ ${reviewNote(selected)}
  ${details?'<div class="events">'+details+'</div>':''}
  ${selected===6?`<button class="btn wide mt" data-act="story">Merlebach, avril 1962 ${ic('arrow')}</button>`:''}
  ${shortcuts(selected)}
- ${p.note?`<p class="sm mt">${e(p.note)}</p>`:''}
+ ${p.note&&p.note.length>800?`<details class="bio sm mt"><summary>Lire la notice complète</summary><p>${e(p.note)}</p></details>`:p.note?`<p class="sm mt">${e(p.note)}</p>`:''}
  ${lineage(selected)}
  ${kinLinks(selected)}
  ${spouses.length?`<div class="group"><div class="hint">${c.some(i=>P[i].wedding)||[6,7].includes(selected)?'Union':'Autre parent'}</div>${spouses.map(i=>member(P[i])).join('')}</div>`:''}
@@ -134,6 +135,7 @@ function pick(id,sosa){
  activeSosa=sosaByPath[id]?.includes(sosa)?sosa:sosaFor(id)??1;
  if(mode&&P[id])selected=id;else{mode=0;root=selected=id;fit(false)}
  if(P[id]&&uncertain(P[id]))pistes=true;
+ if(parentReviews.has(id)||reviewedIdentity(id))halves.roots=true;
  A.close();if(was)go(0);else renderTree();
  if(held&&!mode)fan.querySelector('.ring .sector')?.focus({preventScroll:true});
  address(personKey(id));

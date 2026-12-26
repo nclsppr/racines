@@ -35,10 +35,15 @@ function toCard(){if(stacked())expand(false);$('#profile').scrollIntoView({block
 function home(){remember();activeSosa=root=selected=1;mode=0;fit(false);go(0)}
 // Opens the fan on another ancestor, for the links kept in the dossiers.
 function branchTree(id=5){
- remember();pistes=true;activeSosa=root=selected=id;mode=0;depth=({5:7,6:7,21:6,23:7,44:6,47:6,92:7,187:6,86:6,1383:7,168:6,192:5,354:7})[id]||6;fit(false);go(0);
+ remember();pistes=true;halves.roots=true;activeSosa=root=selected=id;mode=0;depth=small()&&[6,13,26,27].includes(id)?4:({5:7,6:7,13:8,26:7,27:7,21:6,23:7,44:6,47:6,92:7,187:6,86:6,1383:7,168:6,192:5,354:7})[id]||6;fit(false);go(0);
  $('#workspace').scrollIntoView({block:'start'});
 }
-function gap(id,sex){let i=({5:8,12:12,13:12,34:4,35:4,64:9,65:9})[id];modal(missingOne[sex]+' à identifier',`<p>La filiation de ${e(nameOf(P[id]))} reste à établir. ${id===5?'À Merlebach, comparer la naissance n° 24 de 1928 au mariage n° 80 de 1952, puis au décès n° 379 de Forbach.':id===12||id===13?'Lire le mariage n° 50 du 22 août 1928 à Freyming et la naissance de Lucien, n° 116 de 1936 à Merlebach.':'Chercher en priorité une naissance ou un mariage citant les deux parents.'}</p>${member(P[id])}${id===5?dossierLink('originesbreyer'):[12,13].includes(id)?dossierLink('originesleydinger'):''}<button class="btn mt" ${i!==undefined?'data-letter="'+i+'"':'data-nav="5"'}>Voir les démarches</button>`)}
+function gap(id,sex){
+ if(!pistes&&parentReviews.has(id)){
+  const info=parentReviews.get(id);
+  return modal('Hypothèse masquée',`<p>${e(info.why)}</p><button class="btn mt" data-branch="${id}">Voir la branche avec les hypothèses</button>`);
+ }
+ let i=({5:8,12:12,13:12,34:4,35:4,64:9,65:9})[id];modal(missingOne[sex]+' à identifier',`<p>La filiation de ${e(nameOf(P[id]))} reste à établir. ${id===5?'À Merlebach, comparer la naissance n° 24 de 1928 au mariage n° 80 de 1952, puis au décès n° 379 de Forbach.':id===12||id===13?'Lire le mariage n° 50 du 22 août 1928 à Freyming et la naissance de Lucien, n° 116 de 1936 à Merlebach.':'Chercher en priorité une naissance ou un mariage citant les deux parents.'}</p>${member(P[id])}${id===5?dossierLink('originesbreyer'):id===13?dossierLink('parentsrose'):id===12?dossierLink('originesleydinger'):''}<button class="btn mt" ${i!==undefined?'data-letter="'+i+'"':'data-nav="5"'}>Voir les démarches</button>`)}
 document.addEventListener('click',ev=>{
  let b=ev.target.closest('button,[data-gap],[data-id],[data-relative],[data-more],[data-town],[data-family]');if(!b)return;
  let d=b.dataset;
@@ -153,7 +158,13 @@ document.addEventListener('change',ev=>{
  if(id==='gens'){remember();if(mode)spaceDepth=+value;else depth=+value;if(mode&&pathFor(selected).length>+value)activeSosa=selected=root;fit(false);renderTree()}
  const half=ev.target.dataset.half;
  if(half){halves[half]=checked;if(!checked)halves[half==='trunk'?'roots':'trunk']=true;fit(false);renderTree();return $(`[data-half="${half}"]`)?.focus({preventScroll:true})}
- if(id==='pistes'){remember();pistes=checked;if(!allowed(root))root=1;if(!allowed(selected))activeSosa=selected=root;renderTree()}
+ if(id==='pistes'){
+  remember();pistes=checked;
+  if(!allowed(root))root=pathFor(root).slice().reverse().find(allowed)||1;
+  if(!allowed(selected))selected=root;
+  if(P[selected])activeSosa=sosaFor(selected);
+  renderTree();address(personKey(selected));$('#pistes').focus({preventScroll:true});
+ }
  if(id==='town'){town=value;tx=ty=0;mapScale=1;drawMap();$('#towns').scrollTop=0}
  if(['when','etype','scope'].includes(id)){
   if(id==='when')century=+value;else if(id==='etype')kind=value;else scope=value;

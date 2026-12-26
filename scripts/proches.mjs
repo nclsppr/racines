@@ -164,6 +164,34 @@ assert(kinship.get(960362).get(968202).possible);
 assert(kinship.get(902121).get(17).possible);
 // Le parrain de Bernhard n’est pas assimilé à un père.
 assert(kinship.get(13).get(969006).possible);
+// The display can cross a reviewed identity without changing parentage, Sosa or the export.
+assert.deepEqual(couple(13),[26,27]);
+assert.deepEqual(couple(26),[969006,969300]);
+assert.deepEqual(couple(27),[969350,969351]);
+assert.equal(roseCount(),44);
+assert.deepEqual(levels(13,parentsOf).map(r=>r.length),[2,4,8,16,6,6,4]);
+assert.equal(treeStatus(26,13),'Filiation probable');
+assert.equal(treeStatus(27,13),'Filiation probable');
+assert.equal(treeStatus(969006,26),'Rattachement à vérifier');
+assert.equal(treeStatus(8459,4229),'Chronologie contradictoire');
+assert(treeReview(6).includes('data-branch="13"'));
+assert(reviewNote(13).includes('1869')&&reviewNote(13).includes('1882'));
+assert(lineage(13).includes('data-relative="969474"'));
+for(const [id,review] of identityReviews){
+ assert(!sosaFor(review.candidate));
+ assert(review.refs.every(k=>S[k].url));
+ assert.equal(reviewedIdentity(id),review);
+ assert(reviewNote(id).includes('Identité possible'));
+}
+for(const [id,review] of parentReviews){
+ assert(dossiers[review.story].sections[review.section][2].length);
+ assert(reviewNote(id).includes(review.grade.toLowerCase()));
+}
+assert(!personBySosa.has('52')&&!personBySosa.has('54'));
+linkKin(26,969359,'Identité',true);
+assert.deepEqual(parentsOf(26),[],'Deux candidats concurrents ne se départagent pas automatiquement');
+kinship.get(26).delete(969359);
+assert.deepEqual(parentsOf(26),[969006,969300]);
 for(const [id,who,parents] of [[969303,26,[969006,969300]],[969359,27,[969350,969351]]]){
  assert.equal(kinship.get(who).get(id).role,'Identité');
  assert(kinship.get(who).get(id).possible&&kinship.get(id).get(who).possible);
@@ -648,6 +676,13 @@ scope='yvette';kind='Baptême';century=16;
 assert(datesInScope().some(a=>a.p.id===940025));
 scope='all';kind='';century=0;
 pistes=false;
+assert.deepEqual(parentsOf(13),[]);
+assert.deepEqual(couple(26),[null,null]);
+assert.deepEqual(couple(27),[null,null]);
+assert.equal(roseCount(),0);
+assert.equal(treeReview(6),'');
+assert(!lineage(13).includes('969006'));
+assert(!levels(1,parentsOf).flat().some(([id])=>!P[id]));
 assert.deepEqual(levels(969303,parentsOf).map(row=>row.length),[2,4,8]);
 assert.equal(kinzigLine(969303),georgWithLeads);
 assert(!datesInScope().some(a=>a.p.id===930004||a.p.id===49));

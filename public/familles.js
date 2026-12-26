@@ -655,7 +655,83 @@ function routeToKin(id){
 }
 /* One block for everyone: the path to the four children, then ancestors and descendants. */
 const linked=(id,role)=>[...kinship.get(id)?.values()||[]].filter(l=>l.role===role&&(pistes||!l.possible)).map(l=>l.id);
-const parentsOf=id=>P[id]?[P[id].father,P[id].mother].filter(allowed):linked(id,'Parents');
+// An identity is a comparison, never a new generation or a change to the Sosa records.
+// Only reviewed matches can extend a branch. A name match alone is insufficient.
+const identityReviews=new Map([
+ [26,{candidate:969303,section:172,record:'le décès n° 97 de 1951',refs:['BLB16','BLB1','LY70','BGW1']}],
+ [27,{candidate:969359,section:173,record:'le décès n° 61 de 1952',refs:['BLB16','BLB3','WUS1','BAW2']}]
+]);
+function reviewedIdentity(id){
+ const review=identityReviews.get(id),p=P[id];
+ if(!review||!p||p.father||p.mother||!review.refs.every(k=>S[k]))return;
+ const matches=[...kinship.get(id)?.values()||[]].filter(l=>l.role==='Identité');
+ if(matches.length===1&&matches[0].possible&&matches[0].id===review.candidate)return review;
+}
+// All views use the same two ordered slots, even if only one parent is known.
+function couple(id){
+ const p=P[id],match=p&&pistes&&reviewedIdentity(id);
+ if(p&&!match)return [p.father,p.mother].map(n=>allowed(n)?n:null);
+ const all=linked(match?match.candidate:id,'Parents'),father=all.find(n=>!femaleOf(n));
+ return [father,all.find(n=>n!==father)].map(n=>n||null);
+}
+const parentsOf=id=>couple(id).filter(Boolean);
+// Here the grade concerns one relationship, not every event in the person's life.
+const parentReviews=new Map([
+ [5,{grade:'Probable',story:'originesbreyer',section:76,why:'Les index de décès concordent sur Marie Kupper et Guillaume Breyer. Le décès n° 379 de Forbach permettrait de vérifier la filiation.'}],
+ [7,{grade:'Possible',story:'liliane',section:0,why:'Trois arbres proposent Joseph Crouvoisier et Élise Hubsch. Leur mariage est documenté. Il reste à lire un acte nommant Liliane comme leur fille.'}],
+ [12,{grade:'Probable',story:'originesleydinger',section:17,why:'L’index des mariages de Freyming renvoie à Jean Leydinger et Marguerite Mohr. L’acte n° 50 de 1928 permettra de vérifier le nom de leur fils.'}],
+ [13,{grade:'Probable',story:'parentsrose',section:2,why:'Les mariages de Rose, Sophie et Anne Marie renvoient à Georges Walter et Anne Wussler dans le même index. La copie du mariage de Rose à Freyming en 1928 doit encore le confirmer.'}]
+]);
+function treeStatus(id,from){
+ const p=P[id];
+ if(p){
+  if(p.fragile)return 'Chronologie contradictoire';
+  const grade=parentReviews.get(p.child)?.grade;
+  return grade&&uncertain(p)?'Filiation '+grade.toLowerCase():uncertain(p)?tag(p):'';
+ }
+ if(kinship.get(from)?.get(id)?.possible)return 'Filiation possible';
+ if(familyTrail.get(id)?.possible&&(P[root]||!from))return 'Rattachement à vérifier';
+ return '';
+}
+function reviewNote(id){
+ const info=parentReviews.get(id),match=reviewedIdentity(id);
+ if(!info&&!match)return '';
+ if(!pistes)return '<button class="under mt" data-branch="'+id+'">Afficher les hypothèses masquées '+ic('arrow')+'</button>';
+ if(match){
+  const person=kinName(match.candidate);
+  return `<div class="alert review"><b>Identité possible</b>
+    <p>La filiation de Rose reste à vérifier. Les parents affichés sont ceux de ${e(nameOf(person))} (Berghaupten, ${yr(person.born)}). Pour vérifier ce rapprochement, il faut comparer ${match.record} à Merlebach avec les registres du pays de Bade.</p>
+    <button class="under" data-dossier="parentsrose" data-section="${match.section}">Examiner cette famille ${ic('next')}</button>
+    <details><summary>Comparer les documents</summary>${match.refs.map(ref).join('')}</details></div>`;
+ }
+ const choices=id===13?[...identityReviews.keys()].filter(n=>reviewedIdentity(n)&&P[n].child===id):[];
+ return `<div class="alert review"><b>Filiation ${info.grade.toLowerCase()}</b><p>${e(info.why)}</p>
+  ${choices.length?`<b>Identités possibles à Berghaupten</b>${choices.map(n=>{
+   const candidate=kinName(reviewedIdentity(n).candidate);
+   return `<button class="match" data-branch="${n}">${e(short(candidate))} · ${yr(candidate.born)} ${ic('next')}</button>`;
+  }).join('')}` :''}
+  <button class="under" data-dossier="${info.story}" data-section="${info.section}">Lire les indices ${ic('next')}</button></div>`;
+}
+function roseCount(){
+ // Ignore the two proposed parents themselves, count shared ancestors only once.
+ return new Set([...identityReviews.keys()].filter(n=>reviewedIdentity(n)&&P[n].child===13)
+  .flatMap(n=>levels(n,parentsOf).flat().map(([m])=>m))).size;
+}
+function treeReview(id){
+ if(!pistes||mode)return '';
+ const match=reviewedIdentity(id),info=parentReviews.get(id);
+ if(match)return `<button class="review-link" data-dossier="parentsrose" data-section="${match.section}">Identité possible · ${e(short(kinName(match.candidate)))} (${yr(kinName(match.candidate).born)}) ${ic('next')}</button>`;
+ if(!P[id]&&[13,26,27].includes(familyTrail.get(id)?.anchor))return `<button class="review-link" data-branch="13">Lien avec Rose à vérifier · Revenir à son arbre ${ic('arrow')}</button>`;
+ if(id===1||id===6||id===13){
+  const count=roseCount();
+  if(!count)return '';
+  return id===13
+   ?`<button class="review-link" data-dossier="parentsrose" data-section="0">Parents probables · ${count} ascendants possibles au-delà ${ic('next')}</button>`
+   :`<button class="review-link" data-branch="13">Rose Walter · ${count} ascendants possibles en Bade ${ic('arrow')}</button>`;
+ }
+ if(info)return `<button class="review-link" data-dossier="${info.story}" data-section="${info.section}">Filiation ${info.grade.toLowerCase()} · Voir les indices ${ic('next')}</button>`;
+ return '';
+}
 // Number 1 answers for Nicolas and his three sisters, so their children are listed together.
 const sisters=[900001,900011,900021];
 const childrenOf=id=>[...new Set([...(kids[id]||[]),...(id===1?[1,...sisters]:[id]).flatMap(n=>linked(n,'Enfants'))])].filter(n=>id>3||!sisters.includes(n)).sort((a,b)=>sortD(kinName(a).born||kinName(a).baptism||'')-sortD(kinName(b).born||kinName(b).baptism||''));
@@ -684,7 +760,7 @@ function sharedWith(id,trail){
  const {anchor}=familyTrail.get(id);
  if(anchor===1||!trail.slice(1).every(l=>l.role==='Enfants')||!['Fratrie','Enfants'].includes(trail[0].role))return '';
  const theirs=linked(trail[0].id,'Parents'),pair=trail[0].role==='Enfants'?theirs.filter(n=>P[n]):parentsOf(anchor).filter(n=>theirs.includes(n));
- return pair.length?'. '+(pair.length>1?'Nos ancêtres communs sont ':'Notre ancêtre commun est ')+pair.map(n=>short(P[n])).join(' et ')+'.':'';
+ return pair.length?'. '+(pair.length>1?'Nos ancêtres communs sont ':'Notre ancêtre commun est ')+pair.map(n=>short(kinName(n))).join(' et ')+'.':'';
 }
 function bondOf(id){
  if(P[id]){
@@ -707,8 +783,8 @@ function trailTo(id){
 function lineage(id){
  const up=levels(id,parentsOf),down=levels(id,childrenOf),size=all=>all.reduce((n,r)=>n+r.length,0);
  const line=new Set(P[id]?paths[id].flat():[]),parents=m=>sexed(m,'Père','Mère');
- const upText=(m,n,i)=>parents(m)+(i?' '+ofName(firstName(n)):''),downText=(m,n,i)=>[i?'Enfant '+ofName(firstName(n)):'',line.has(m)&&m!==1?'Notre lignée':''].filter(Boolean).join(' · ');
- const block=(way,all,title,text,name,none)=>`<section class="way ${way}"><h3>${name}${all.length?` <span>${size(all)}</span>`:''}</h3>${all.length?levelRows(all,title,text,0,way==='up'?2:1):`<p class="sm">${none}</p>`}${all.length>(way==='up'?2:1)?`<details><summary>${way==='up'?'Remonter plus haut':'Descendre plus bas'} (${size(all.slice(way==='up'?2:1))})</summary>${levelRows(all,title,text,way==='up'?2:1,way==='up'?6:99)}</details>`:''}</section>`;
+ const upText=(m,n,i)=>parents(m)+(i?' '+ofName(firstName(n)):'')+(!P[m]&&familyTrail.get(m).possible?' · Piste':''),downText=(m,n,i)=>[i?'Enfant '+ofName(firstName(n)):'',line.has(m)&&m!==1?'Notre lignée':''].filter(Boolean).join(' · ');
+ const block=(way,all,title,text,name,none)=>`<section class="way ${way}"><h3>${name}${all.length?` <span>${size(all)}</span>`:''}</h3>${all.length?levelRows(all,title,text,0,way==='up'?2:1):`<p class="sm">${none}</p>`}${all.length>(way==='up'?2:1)?`<details><summary>${way==='up'?'Remonter plus haut':'Descendre plus bas'} (${size(all.slice(way==='up'?2:1))})</summary>${levelRows(all,title,text,way==='up'?2:1,all.length)}</details>`:''}</section>`;
  return `<div class="lineage"><h3>Ce qui nous relie</h3><p>${e(bondOf(id))}</p><div class="trail">${trailTo(id)}</div>
  ${id!==root||mode?`<button class="btn wide mt" data-center="${id}">${ic('center')} Voir au centre de l’arbre</button>`:''}
  ${P[id]&&paths[id].length>1?`<button class="under" data-show="${id}">Voir les ${paths[id].length} chemins de parenté ${ic('arrow')}</button>`:''}

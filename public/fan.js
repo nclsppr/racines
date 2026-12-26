@@ -32,12 +32,6 @@ function whens(p){
  const full=dates(p).replace('· environ ','· ~'),bare=full.replace(/entre (\d{4}) et \d{4}/g,'$1').replace(/(vers |avant |après |[a-zûé]+ )+(?=\d{4})/g,'');
  return [...new Set([full,bare,bare.split(' · ')[0]])].filter(Boolean);
 }
-// Father first. Relatives keep their parents as links.
-function couple(id){
- if(P[id])return [P[id].father,P[id].mother].map(n=>allowed(n)?n:null);
- const all=linked(id,'Parents'),father=all.find(n=>!femaleOf(n));
- return [father,all.find(n=>n!==father)].map(n=>n||null);
-}
 /* Foliage: one lobed sector per child, their own children as new leaves at the edge. Leaves too thin to read become a single one. */
 function foliage(C,items,open=180,least=0){
  const up=(a,r)=>[-Math.cos(a*rad)*r,-Math.sin(a*rad)*r].map(v=>+v.toFixed(2)),turnTo=m=>m>90?m-180:m,S=open/items.length,start=90-open/2;
@@ -148,7 +142,8 @@ function inscribe(p,i,[a,b,r,R],key,top,u,phone,ink){
   for(let k=0;k<n*3;k++)size=Math.min(size,(along?r?(mid+size*(k%n-n/2+.5))*w*.88:R*.82:step*.88)/ems(lines[k%n],1));
   if(size>s*1.06)s=size,names=lines,flat=along;
  }
- if(s<(top?7:7*u))return '';
+ // Keep small labels in the SVG so they become readable when zooming.
+ if(s<(top?7:3*u))return '';
  const n=names.length,round=flat&&r;let when='',small=0;
  if(!top){
   small=Math.max((phone?8.2:9)*u,Math.min(11.5*u,s*.68));
@@ -206,7 +201,7 @@ function drawFan(){
   code+=`<g class="ring" style="--i:${i}">`;
   ids.forEach((id,j)=>{
    if(!span[i][j])return;
-   const sosa=id&&baseSosa?baseSosa*2**i+j:null;
+   const sosa=P[id]&&baseSosa?baseSosa*2**i+j:null;
    const [a,b]=span[i][j],w=b-a,m=(a+b)/2,d=ann(a,b,r,R),missing=!id,par=i?slots[i-1][j>>1]:0,p=kinName(id),tone=missing?null:strata(sosa?color[sideOf(sosa)]:toneOf(id),i),fill=missing?(par?'#132638':'#0d1c2b'):`rgb(${tone})`,ink=tone?inkOn(tone):'';
    let label='',more='';
    if(!i){
@@ -216,9 +211,9 @@ function drawFan(){
    else if(i===1)label=`<g class="word" transform="translate(${pos(m,(r+R)/2)})rotate(${90-m})" fill="#a3b6c8"><text y="${f(4)}" font-size="${f(phone?11:13)}">${j?'Mère':'Père'} ?</text></g>`;
    else if(par&&i<=5)label=`<g class="word" transform="translate(${pos(m,(r+R)/2)})" stroke="#7f97ab" stroke-width="1.6" fill="none"><path d="M-6 0H6M0 -6V6"/></g>`;
    if(!top){const [x,y]=couple(id);if(i===rings&&(x||y))more=hairs(id,i,[a,b,R],u,phone);else if(P[id]&&!(x&&y))deco+=bud(id,x||y?x?1:0:2,x||y?x?[span[i+1][2*j][1],b]:[a,span[i+1][2*j+1][0]]:[a,b],R,u,phone,!i&&!x&&!y)}
-   const unproved=!!(p&&(P[id]?uncertain(p):par&&kinship.get(par)?.get(id)?.possible));
-   const act=!missing?link(id)+(sosa?' data-sosa="'+sosa+'"':'')+` aria-label="${e(spoken(id))}${unproved?' · lien à vérifier':''}"`:par&&P[par]?`data-gap="${par}" data-sex="${j%2}" aria-label="Parent à identifier de ${e(nameOf(P[par]))}"`:'';
-   code+=`<g ${act?'class="sector" role="button" tabindex="0" '+act:''}><path data-w="${i},${j}" d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="${i>6?.8:2}"/>${unproved?`<path data-w="${i},${j}" d="${d}" fill="url(#hatch)" pointer-events="none" ${(p.walter||p.leydinger)&&i?'stroke="#fff" stroke-dasharray="3 4" stroke-width="2"':''}/>`:''}${more}${label}</g>`;
+   const grade=p&&treeStatus(id,par),unproved=!!grade;
+   const act=!missing?link(id)+(sosa?' data-sosa="'+sosa+'"':'')+` aria-label="${e(spoken(id))}${grade?' · '+grade:''}"`:par&&P[par]?`data-gap="${par}" data-sex="${j%2}" aria-label="Parent à identifier de ${e(nameOf(P[par]))}"`:'';
+   code+=`<g ${act?'class="sector" role="button" tabindex="0" '+act:''}><path data-w="${i},${j}" d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="${i>6?.8:2}"/>${unproved?`<path data-w="${i},${j}" d="${d}" fill="url(#hatch)" pointer-events="none" ${(!P[id]||p.fragile||p.hyp)&&i?'stroke="#fff" stroke-dasharray="3 4" stroke-width="2"':''}/>`:''}${more}${label}</g>`;
    if(!i)deco+=`<path data-w="0,0" pointer-events="none" d="${d}" fill="none" stroke="#fff3d6" stroke-width="${f(phone?1.5:2.5)}"/>`;
   });
   code+='</g>';
@@ -234,7 +229,7 @@ function drawFan(){
  const now={root,slots,span,r0,step,rise:items.length?rise:0,C,fanTop,line:line.length},state=[root,baseSosa,depth,pistes,halves.trunk,halves.roots].join(),fresh=state!==fanKey&&!document.hidden,from=fresh&&wayBetween(before,now);
  fanKey=state;
  // The view left behind fades under the new one.
- const ghost=from?[...fan.querySelectorAll('#scene>.ring')].map(g=>g.innerHTML).join('').replace(/ (class="sector"|data-\w+="[^"]*"|role="button"|tabindex="0"|aria-label="[^"]*")/g,'').replace(/(id="|href="#)t/g,'$1old'):'';
+ const ghost=from&&!matchMedia('(prefers-reduced-motion:reduce)').matches?[...fan.querySelectorAll('#scene>.ring')].map(g=>g.innerHTML).join('').replace(/ (class="sector"|data-\w+="[^"]*"|role="button"|tabindex="0"|aria-label="[^"]*")/g,'').replace(/(id="|href="#)t/g,'$1old'):'';
  fan.innerHTML=`<svg viewBox="-572 ${-fanTop} 1144 ${fanHigh}" text-anchor="middle" aria-label="${e(top?'Éventail de la famille':'Arbre de '+who(person)+', ses ancêtres en bas et ses descendants en haut')}" role="group"><defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V9" stroke="#0a1724" opacity=".34" stroke-width="3"/></pattern><radialGradient id="dawn" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="${fanTop}" gradientTransform="scale(${(560/fanTop).toFixed(3)} 1)"><stop stop-color="#f0b84a" stop-opacity=".34"/><stop offset="1" stop-color="#f0b84a" stop-opacity="0"/></radialGradient><clipPath id="growth"><rect x="-572" y="${-fanTop}" width="1144" height="${fanTop+2}"/></clipPath></defs><g id="drawing" class="${fresh?from?'leaves':'reveal leaves':''}"><g id="scene"><rect x="-572" y="${-fanTop}" width="1144" height="${fanTop}" fill="url(#dawn)" pointer-events="none"/>${ghost?`<g class="ghost" aria-hidden="true">${ghost}</g>`:''}${sky}${code}<path d="M-560 0H560" stroke="#f0b84a" stroke-width="1.5" pointer-events="none"/>${deco}</g></g></svg>`;
  if(fresh)grow(before,now,from);
  before=now;
@@ -294,11 +289,13 @@ function renderTree(){
  $('#mode0').className=mode?'':'active';$('#mode1').className=mode?'active':'';
  $('.back').disabled=!hist.length;$('#gens').innerHTML=Array.from({length:mode?17:8},(_,i)=>`<option value="${i+2}" ${(mode?spaceDepth:depth)===i+2?'selected':''}>${i+2} générations</option>`).join('');
  const bar=$('#focusbar'),up=tally(childrenOf),down=tally(parentsOf);
- bar.innerHTML=root===1?'':mode?`<div class="trail">${trailTo(root)}</div>`:up&&down?`<div class="halves" role="group" aria-label="Afficher dans l’arbre">${[['trunk','Ses descendants',up],['roots','Ses ancêtres',down]].map(([half,label,n])=>`<label><input type="checkbox" class="switch" data-half="${half}" ${halves[half]?'checked':''}>${label} <span>${n}</span></label>`).join('')}</div>`:'';bar.hidden=!bar.innerHTML;
+ bar.innerHTML=root===1?'':mode?`<div class="trail">${trailTo(root)}</div>`:up&&down?`<div class="halves" role="group" aria-label="Afficher dans l’arbre">${[['trunk','Ses descendants',up],['roots','Ses ancêtres',down]].map(([half,label,n])=>`<label><input type="checkbox" class="switch" data-half="${half}" ${halves[half]?'checked':''}>${label} <span>${n}</span></label>`).join('')}</div>`:'';
+ bar.insertAdjacentHTML('beforeend',treeReview(root));bar.hidden=!bar.innerHTML;
  fan.hidden=!!mode;space.hidden=!mode;tip.hidden=true;
- $('#legend').innerHTML=`${mode?'<span>Glisser pour tourner · choisir un point</span>':(root===1?'<span><i class="sw"></i>À identifier</span>':'<span><svg class="sign" viewBox="-9 -9 18 18" aria-hidden="true"><circle r="7.5" fill="#17304a" stroke="#6f8ba3" stroke-width="1.3"/><path d="M-3.4 0H3.4M0 -3.4V3.4" stroke="#d5e2ee" stroke-width="1.5"/></svg>À identifier</span><span><svg class="sign" viewBox="-9 -9 18 18" aria-hidden="true"><path d="M-6 -8Q-7 -2 -5.5 6M0 -8Q-.6 0 .8 8M6 -8Q6.6 -2 5 6" fill="none" stroke="#7fb3dc" stroke-width="1.7" stroke-linecap="round"/></svg>Lignée qui continue</span>')+'<span><i class="sw striped"></i>Lien incertain</span>'}<label><input id="pistes" class="switch" type="checkbox" ${pistes?'checked':''}>Pistes fragiles</label>${mode?'':'<button class="under" data-act="print">Imprimer cette vue</button>'}<button data-act="help" aria-label="Lire la légende">${ic('help')}</button>`;
+ $('#legend').innerHTML=`${mode?'<span>Glisser pour tourner · traits pointillés pour les hypothèses</span>':(root===1?'<span><i class="sw"></i>À identifier</span>':'<span><svg class="sign" viewBox="-9 -9 18 18" aria-hidden="true"><circle r="7.5" fill="#17304a" stroke="#6f8ba3" stroke-width="1.3"/><path d="M-3.4 0H3.4M0 -3.4V3.4" stroke="#d5e2ee" stroke-width="1.5"/></svg>À identifier</span><span><svg class="sign" viewBox="-9 -9 18 18" aria-hidden="true"><path d="M-6 -8Q-7 -2 -5.5 6M0 -8Q-.6 0 .8 8M6 -8Q6.6 -2 5 6" fill="none" stroke="#7fb3dc" stroke-width="1.7" stroke-linecap="round"/></svg>Lignée qui continue</span>')+'<span><i class="sw striped"></i>Lien à vérifier</span>'}<label><input id="pistes" class="switch" type="checkbox" ${pistes?'checked':''}>Hypothèses</label>${mode?'':'<button class="under" data-act="print">Imprimer cette vue</button>'}<button data-act="help" aria-label="Lire la légende">${ic('help')}</button>`;
  const away=root!==1&&!mode,mini=$('#mini'),far=$('#far'),gen=P[root]&&pathFor(root).length;
  mini.hidden=!away;far.hidden=!!mode;far.classList.toggle('guide',root===1);$('#workspace').dataset.title=away?'La famille '+ofName(nameOf(kinName(root))):'La famille de Gérard et Chantal Pieper';
+ if(pistes&&down)$('#workspace').dataset.title+=' · Hachures = liens à vérifier';
  if(away){mini.innerHTML=miniature();far.innerHTML=!gen?e(bondOf(root).split(/[,.·]/)[0]):gen>3?`<b>${gen-1}</b> générations<br>jusqu’à nous`:rel(P[root])}else far.textContent='Choisis un nom pour voir ses ancêtres et ses descendants.';
  profile();if(mode)draw3();else drawFan();move();
 }
@@ -318,7 +315,7 @@ function fit(paint=true){zoom=1;offX=offY=turn=tilt=0;if(paint)move()}
 function scaleBy(f,x=0,y=0){let prior=zoom;zoom=Math.min(9,Math.max(1,zoom*f));let k=zoom/prior;offX=offX*k+x*(1-k);offY=offY*k+y*(1-k);limit();move()}
 function limit(){let x=fan.clientWidth*(zoom-1)/2,y=fan.clientHeight*(zoom-1)/2;offX=Math.max(-x,Math.min(x,offX));offY=Math.max(-y,Math.min(y,offY))}
 function hint(ev,id,alt){if(!id&&!alt){tip.hidden=true;return}
- let p=kinName(id),r=stage.getBoundingClientRect();tip.innerHTML=p?`${e(+id===1?FOUR:nameOf(p))}<small>${e(+id===1?'La fratrie':[dates(p),p.bp,P[id]?tag(p):''].filter(Boolean).join(' · ')||(P[id]?rel(p):'Proche'))}</small>`:e(alt);tip.hidden=false;
+ let p=kinName(id),r=stage.getBoundingClientRect();tip.innerHTML=p?`${e(+id===1?FOUR:nameOf(p))}<small>${e(+id===1?'La fratrie':[dates(p),p.bp,treeStatus(+id)||tag(p)].filter(Boolean).join(' · ')||(P[id]?rel(p):'Proche'))}</small>`:e(alt);tip.hidden=false;
  tip.style.left=Math.max(6,Math.min(ev.clientX-r.left+12,r.width-tip.offsetWidth-6))+'px';tip.style.top=Math.max(3,ev.clientY-r.top-tip.offsetHeight-9)+'px'}
 let pointers=new Map(),drag=false,prevDist;
 const distance=()=>{let [a,b]=[...pointers.values()];return Math.hypot(a.x-b.x,a.y-b.y)};

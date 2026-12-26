@@ -3574,7 +3574,8 @@ function roseLineage(){
     </div>
     <a class="rose-proof" href="${e(S.L9.url)}" target="_blank" rel="noopener noreferrer">Lire la filiation de Lucien, extrait A02 ${ic('external')}</a>
     <button class="under walter-1905" data-dossier="parentsrose" data-section="92">Le contrat de Georg et Anna en 1905 ${ic('next')}</button>
-    <div class="rose-trails"><b>Deux pistes en Forêt-Noire</b><small>Remonter jusqu’à sept générations avec Georg et quatre avec Anna. Le lien de ces familles avec Rose reste à établir.</small>
+    <div class="rose-trails"><b>Deux pistes en Forêt-Noire</b><small>Chacune des deux familles remonte sur six générations au-delà de Georg et d’Anna. Leur lien avec Rose reste à établir.</small>
+      <button class="under" data-branch="13">Voir ces hypothèses dans l’arbre de Rose ${ic('arrow')}</button>
       <div class="rose-pair kinzig-pair">
         <button data-dossier="parentsrose" data-section="172">Foyer Walter<small>Georg · 1869</small></button>
         <button data-dossier="parentsrose" data-section="173">Foyer Wüssler<small>Anna · 1882</small></button>
@@ -4556,7 +4557,7 @@ function dossier(key,section) {
     ${key==='verriers'?dossierLink('originesleydinger','La suite à Verrerie-Sophie et à Stiring'):''}
     ${key==='originesleydinger'?'<button class="btn mt" data-branch="6">Voir la branche de Lucien</button>':''}
     ${['originesleydinger','fratries','walter'].includes(key)?dossierLink('parentsrose','Georges Walter et Anne Wussler, parents probables de Rose'):''}
-    ${key==='parentsrose'?'<button class="btn mt" data-branch="6">Voir la branche de Lucien</button>':''}
+    ${key==='parentsrose'?'<button class="btn mt" data-branch="13">Voir l’arbre de Rose</button>':''}
     ${key==='siersthal'?'<button class="btn mt" data-branch="44">Explorer la famille d’André Kupper</button><button class="btn mt" data-branch="354">Continuer avec les Huth et Meyer</button>':''}
     ${['originesbreyer','bonhomme'].includes(key)?dossierLink('siersthal','Du moulin de Seingbouse au pays de Bitche'):''}
     ${['originesleydinger','chantal','walter'].includes(key)?dossierLink('fratries','Les deux fratries et leurs descendants'):''}

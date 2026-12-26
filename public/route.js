@@ -59,6 +59,7 @@ function openReference(){
  if(key==='arbrewachs')return branchTree(90);
  if(key==='arbreschmitt')return branchTree(49);
  if(key==='arbrelucien')return branchTree(6);
+ if(key==='arbrerose')return branchTree(13);
  if(key==='arbrebonhomme')return branchTree(183);
  if(Object.hasOwn(passagesDirects,key)){
    const [file,i]=passagesDirects[key];
