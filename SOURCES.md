@@ -6466,7 +6466,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | AMW202 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1, Bernhard Ficht et Ursula Faller, n° 1847, 1851](https://www.landesarchiv-bw.de/plink/?f=5-456775) | 0 |
 | AMW203 | [Geneanet • Hubert Betting, Anne Marie Eblinger et Pierre Schneider](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=anne+marie) | 3 |
 | AMW204 | [Geneanet • Hubert Betting, Pierre Schneider, maréchal-ferrant à Téterchen](https://gw.geneanet.org/hbetting?lang=en&n=schneider&oc=34&p=pierre) | 3 |
-| AMW205 | [Geneanet • Hubert Betting, Jean Adam Eblinger](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=jean+adam) | 2 |
+| AMW205 | [Geneanet • Hubert Betting, Jean Adam Eblinger](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=jean+adam) | 4 |
 | AMW206 | [Geneanet • Hubert Betting, Barbe Mayer](https://gw.geneanet.org/hbetting?lang=en&n=mayer&oc=7&p=barbe) | 2 |
 | AMW207 | [AD Moselle • Téterchen, Simon Leidinger, parrain de Simon Bernard, 3 mai 1744, 670ED1E3, vue 15](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/15) | 3 |
 | AMW208 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Ohlsbach, naissance et baptême de Cäcilia Ficht, n° 143, 1810](https://www.landesarchiv-bw.de/plink/?f=5-482256-34) | 0 |
@@ -6601,7 +6601,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | VRG20 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 236, Theobald Kurtz dit Cläsen-Debold et Elisabeth Clesen](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=236) | 1 |
 | VRG21 | [Généalogie Schlimm • Liste par numéros, p. 10, cases 2650 et 2651, époux Gretz](https://www.rschlimm.de/ahnen/Ahnen_Schlimm_n_Kekule.pdf#page=10) | 6 |
 | VRG22 | [Geneanet • Peter Iványi Lauterbach, index Anna, Lützenburger née en 1655, épouse Gretz](https://gw.geneanet.org/petur?lang=en&m=P&v=anna) | 4 |
-| VRG23 | [Rudolf Klein • Reutler, p. 90, nos 730 et 731, de Saanen à Wehrden, mariages Kurtz et Lützenburger](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) | 6 |
+| VRG23 | [Rudolf Klein • Reutler, p. 90, notices 728 à 731, familles de Saanen et de Wehrden](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) | 6 |
 | VRG24 | [Rudolf Klein • Reutler, p. 92, nos 737 à 740, les foyers Schneider, Gretz et Schuhmacher](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92) | 6 |
 | VRG25 | [Rudolf Klein • Reutler, p. 93, notices 742 à 746, les deux Anna Margaretha, les Franz et les Kläs](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=93) | 0 |
 | VRG26 | [Rudolf Klein • Reutler, p. 94, n° 747, Johann Georg, Anna Magdalena Kreis et leurs enfants](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=94) | 0 |
@@ -6618,7 +6618,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | VRG42 | [Rudolf Klein • Franz, p. 195, n° 1579, Johann Sebastian Franz et Anna Catharina Schuhmacher](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=195) | 0 |
 | VRG45 | [Rudolf Klein • Franz, p. 196, Anna Katharina Elisabetha Franz et Johann Sebastian Reutler, mariage de 1787](https://ahnen-im-saarland.de/Familienbuecher/FB%20Franz%20Cuntz%201570-.pdf#page=196) | 0 |
 | VRG43 | [Rudolf Klein • Reutler, p. 95, nos 753 et 754, deux Johann et deux foyers](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=95) | 0 |
-| VRG44 | [Rudolf Klein • Reutler, p. 91, famille 732, Christian Reutler, Anna Gertrud Wolf et leurs enfants](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) | 0 |
+| VRG44 | [Rudolf Klein • Reutler, p. 91, notices 732 à 736, des Wolf aux Kreutzberger](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) | 0 |
 | VRG46 | [Rudolf Klein • Reutler, p. 98, n° 770, les deux couples de parents des mariés du 10 octobre 1815](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=98) | 0 |
 | VRG47 | [Rudolf Klein • Reutler, p. 97, Johann Sebastian, cultivateur et tisserand, et son épouse Margaretha Elisabetha Kreis](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=97) | 0 |
 | JWO1 | [Staatsarchiv Freiburg • Gengenbach, n° 44, p. 224, mariage de Joseph Wüßler et Justina Armbruster, 10 novembre 1842](https://www.landesarchiv-bw.de/plink/?f=5-482261-245) | 0 |
@@ -6690,6 +6690,72 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | GRM10 | [Le Lorrain, 11 juillet 1933, p. 4, col. 6 • Dieuze, six gardes du 91ᵉ peloton, match de polo contre le 8ᵉ dragons de Lunéville et cors de chasse dans la forêt](https://kiosque.limedia.fr/ark:/79345/d220bp83f8jqfjsn/p4) | 0 |
 | DNE7 | [L’Est Républicain, 21 juin 1933, p. 3, bas de la 2ᵉ colonne • Alsaciens-Lorrains, Médaille des Évadés, Charles Crouvoisier, soldat de réserve à la 23ᵉ section d’infirmiers militaires](https://kiosque.limedia.fr/ark:/31124/dhc7j73x7xgl2hr5/p3) | 0 |
 | GRM11 | [Le Messin, 9 août 1932, p. 4, col. 5 • Grande fête militaire à Dieuze, carrousel du peloton 91 et victoire au polo par 6 à 1 contre le 8ᵉ dragons](https://kiosque.limedia.fr/ark:/79345/d3h6l53dfh4wqsk4/p4) | 0 |
+| HEL1 | [Geneanet • Hubert Betting, Georges Eblinger, laboureur, et ses trois enfants](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=georges) | 5 |
+| HEL2 | [Geneanet • Hubert Betting, Jeanne Chatel et Georges Eblinger](https://gw.geneanet.org/hbetting?lang=en&n=chatel&p=jeanne) | 3 |
+| HEL3 | [Geneanet • Hubert Betting, Jean Eblinger et Catherine Schoumacher, mariage attribué à Valmunster](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=jean) | 2 |
+| HEL4 | [Geneanet • Hubert Betting, Catherine Schoumacher, épouse proposée de Jean Eblinger](https://gw.geneanet.org/hbetting?lang=en&n=schoumacher&oc=16&p=catherine) | 2 |
+| HEL5 | [AD Moselle • Éblange, renvoi à Valmunster avant 1751 et à Ottonville avant 1792](https://www.archives57.com/ark:/23948/1821986) | 3 |
+| HEL6 | [AD Moselle • Valmunster, 9 NUM /5E478, 1694–1793, lacunes de 1699 à 1764 et en 1769](https://www.archives57.com/ark:/23948/1368685.1829034) | 7 |
+| HEL7 | [AD Moselle • Téterchen, 9 NUM /670ED1E1, vue 4, début des baptêmes en 1683](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/4) | 1 |
+| HEL8 | [AD Moselle • Téterchen, 9 NUM /670ED1E1, vue 6, baptêmes de 1683 et de 1684, dont Marie Madeleine Crauser](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/6) | 2 |
+| HEL9 | [AD Moselle • Téterchen, 9 NUM /670ED1E1, vue 7, reprise en mai 1686, Jacques Crauser en novembre 1687](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/7) | 2 |
+| HEL10 | [AD Moselle • Holling, avant 1742 voir Valmunster](https://www.archives57.com/ark:/23948/1824013) | 2 |
+| HEL11 | [AD Moselle • Holling, 9 NUM /334ED/GG1, baptêmes, mariages et sépultures de 1742 à 1764](https://www.archives57.com/ark:/23948/1155591.1824020) | 0 |
+| JWO15 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1632, p. 533, décès de Josef Wüßler n° 173, 18 novembre 1861](https://www.landesarchiv-bw.de/plink/?f=5-482264-521) | 0 |
+| JWO16 | [Staatsarchiv Freiburg • Gengenbach, table de 1861, Wüßler, p. 533](https://www.landesarchiv-bw.de/plink/?f=5-482264-525) | 0 |
+| JWO17 | [Staatsarchiv Freiburg • Amtsgericht Gengenbach, B 20/1 n° 7377, Joseph et Justina Wußler d’Ohlsbach, partage, 1861–1903](https://www.landesarchiv-bw.de/plink/?f=5-462095) | 0 |
+| JWO18 | [Staatsarchiv Freiburg • Amtsgericht Gengenbach, B 20/1 n° 7872, succession d’Elisabetha Wußler d’Ohlsbach, 1903–1914](https://www.landesarchiv-bw.de/plink/?f=5-481086) | 0 |
+| MGB1 | [Volksfreund • 28 mars 1913, n° 72, Gengenbach, dépêche du 25 mars, le départ de Peter Wolfstädter](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3775891) | 1 |
+| MGB2 | [Volksfreund • 25 mars 1913, détail de la colonne, le travail à la houillère de Merlenbach](https://digital.blb-karlsruhe.de/i3f/v20/3775891/753,1150,1170,587/full/0/default.jpg) | 0 |
+| MGB3 | [Volksfreund • 6 juin 1913, n° 129, les ouvriers de Gengenbach et la houillère de Merlebach](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3776477) | 1 |
+| MGB4 | [Volksfreund • Gengenbach, dépêche du 4 juin, en-tête et départs de familles ouvrières](https://digital.blb-karlsruhe.de/i3f/v20/3776477/1688,606,1162,574/full/0/default.jpg) | 0 |
+| MGB5 | [Volksfreund • Gengenbach, suite de la dépêche, le travail de nuit et la destination des familles](https://digital.blb-karlsruhe.de/i3f/v20/3776477/1680,2130,1300,1230/full/0/default.jpg) | 0 |
+| SAE1 | [Rudolf Klein • Reutler, p. 89, n° 727, Bendicht et Dichtli et les enfants de Saanen](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=89) | 0 |
+| SAE2 | [Rudolf Klein • Reutler, p. 1, notice du boucher de Wehrden et conventions de datation](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=1) | 0 |
+| SAE3 | [Archives de l’État de Berne • Les registres de Saanen sont restés dans la commune](https://www.staatsarchiv.sta.be.ch/de/start/fuer-private/familienforschung.html) | 0 |
+| SAE4 | [Société généalogique de Berne • Répertoire des volumes de Saanen transcrits par Lewis Bunker Rohrbach](https://www.ghgb.ch/angebot-kirchenbuecher-s.html) | 0 |
+| HEL12 | [AD Moselle • Holling, 9 NUM /334ED/GG1, vue 21, à gauche, sépultures 12 et 13, André Leidinger et Suzanne Baré, octobre 1745](https://www.archives57.com/ark:/23948/1155591.1824020/dao/0/21) | 1 |
+| HEL13 | [Geneanet • Hubert Betting, Philippe Eblinger, le mariage à Ottonville en janvier 1693](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=philippe) | 1 |
+| HEL14 | [Geneanet • Hubert Betting, Anne Françoise Weiss et ses parents, Antoine et Suzanne](https://gw.geneanet.org/hbetting?lang=en&n=weiss&p=anne+francoise) | 0 |
+| HEL15 | [Geneanet • Hubert Betting, Anne Barbe Eblinger, Nicolas Dorr et leurs filles](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=anne+barbe) | 0 |
+| HEL16 | [Geneanet • Hubert Betting, Nicolas Eblinger, sa femme Catherine Veber et leur fille Marguerite](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=nicolas) | 0 |
+| HEL17 | [Cercle généalogique du Pays messin • Catalogue des microfilms, p. 32, Ottonville, 1692–1882](https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=32) | 1 |
+| WSM1 | [Inspection des fabriques de Bade • Gengenbach, rapport de 1890, p. 21, les revendications des ouvriers du cigare](https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/6714974) | 0 |
+| WSM2 | [Inspection des fabriques de Bade • Rapport de 1890, p. 23, troisième ligne, bilan de la grève](https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/6714976) | 0 |
+| WSM3 | [Offenburger Tageblatt • 3 janvier 1950, Valentin Lehmann des Brückenhäuser a 73 ans](https://digital.blb-karlsruhe.de/i3f/v20/6364018/2180,1600,898,193/722,/0/default.jpg) | 0 |
+| WSM4 | [Der Kinzig-Bote • 8 janvier 1952, les 75 ans de Valentin Lehmann](https://digital.blb-karlsruhe.de/i3f/v20/9196028/245,565,1233,588/full/0/default.jpg) | 0 |
+| WSM5 | [Offenburger Tageblatt • 8 janvier 1952, les anniversaires de Gengenbach](https://digital.blb-karlsruhe.de/i3f/v20/6401764/2030,1965,1063,403/full/0/default.jpg) | 0 |
+| WSM6 | [Der Kinzig-Bote • 6 janvier 1953, Valentin Lehmann a 76 ans](https://digital.blb-karlsruhe.de/i3f/v20/9197273/233,575,1240,495/full/0/default.jpg) | 0 |
+| WSM7 | [Der Kinzig-Bote • 5 janvier 1954, Valentin Lehmann a 77 ans](https://digital.blb-karlsruhe.de/i3f/v20/9198524/132,782,1114,493/full/0/default.jpg) | 0 |
+| WSM8 | [Der Kinzig-Bote • 5 janvier 1955, Valentin Lehmann a 78 ans](https://digital.blb-karlsruhe.de/i3f/v20/9199819/155,2570,1020,513/full/0/default.jpg) | 0 |
+| WSM9 | [Annuaire de 1927 • Gengenbach, p. 57, Valentin Lehmann, scieur](https://digital.blb-karlsruhe.de/i3f/v20/9016085/865,210,708,994/full/0/default.jpg) | 0 |
+| WSM10 | [Offenburger Tageblatt • 10 juillet 1943, décès de Valentin Lehmann, ancien garde champêtre](https://digital.blb-karlsruhe.de/i3f/v20/6430547/1415,222,1075,721/full/0/default.jpg) | 0 |
+| WSM11 | [Annuaire de 1927 • Gengenbach, p. 61, Josef Walter, maître charron](https://digital.blb-karlsruhe.de/i3f/v20/9016089/112,1940,793,628/full/0/default.jpg) | 0 |
+| WSM12 | [Annuaire de 1927 • Gengenbach, p. 62, Peter Wolfstädter, Gänsbühl 5](https://digital.blb-karlsruhe.de/i3f/v20/9016090/665,300,737,332/full/0/default.jpg) | 0 |
+| WSM13 | [Badische Presse • 26 novembre 1938, décès d’un Peter Wolfstädter à Gengenbach](https://digital.blb-karlsruhe.de/i3f/v20/2186336/1392,3915,1212,1130/full/0/default.jpg) | 0 |
+| WSM14 | [Der Kinzig-Bote • 27 décembre 1952, la messe du 29 pour les époux Armbruster et leur fils Karl](https://digital.blb-karlsruhe.de/i3f/v20/9197237/2764,2219,1245,601/full/0/default.jpg) | 0 |
+| WSM15 | [Der Kinzig-Bote • 9 mars 1954, messe de Berghaupten, Katharina Wußler et Gottfried Armbruster](https://digital.blb-karlsruhe.de/i3f/v20/9198740/2780,4615,1080,472/full/0/default.jpg) | 0 |
+| WSM16 | [Der Kinzig-Bote • 22 février 1955, les messes de Berghaupten](https://digital.blb-karlsruhe.de/i3f/v20/9199981/2690,4800,1220,690/full/0/default.jpg) | 0 |
+| WSM17 | [Der Kinzig-Bote • 30 juillet 1955, photographie de la fanfare de Berghaupten et noms des musiciens](https://digital.blb-karlsruhe.de/i3f/v20/9200525/1010,1570,2010,1340/full/0/default.jpg) | 0 |
+| WSM18 | [Der Kinzig-Bote • 30 juillet 1955, les musiciens de la mine, une tradition locale](https://digital.blb-karlsruhe.de/i3f/v20/9200525/304,1195,871,560/full/0/default.jpg) | 0 |
+| WSM19 | [Der Kinzig-Bote • Les souvenirs d’Otto Moritz sur son père Xaver](https://digital.blb-karlsruhe.de/i3f/v20/9200525/305,2200,875,1154/full/0/default.jpg) | 0 |
+| WSM20 | [Der Kinzig-Bote • 2 août 1955, Josef Wußler et Franz Karl Brüderle parmi les anciens musiciens](https://digital.blb-karlsruhe.de/i3f/v20/9200537/1910,1630,915,408/full/0/default.jpg) | 0 |
+| WSM21 | [Der Kinzig-Bote • 26 juin 1954, les 70 ans de Franz Karl Brüderle](https://digital.blb-karlsruhe.de/i3f/v20/9199126/1030,3100,994,502/full/0/default.jpg) | 0 |
+| WSM22 | [Der Kinzig-Bote • 25 juin 1955, les 71 ans de Franz Karl Brüderle](https://digital.blb-karlsruhe.de/i3f/v20/9200405/255,4325,920,477/full/0/default.jpg) | 0 |
+| WSM23 | [Offenburger Tageblatt • 7 décembre 1950, jubilé à la cartonnerie Albert Köhler](https://digital.blb-karlsruhe.de/i3f/v20/6397293/439,3762,1920,1820/full/0/default.jpg) | 0 |
+| WSM24 | [Der Kinzig-Bote • 30 avril 1953, la croix fédérale du Mérite et les métiers de quatre ouvriers de la cartonnerie](https://digital.blb-karlsruhe.de/i3f/v20/9197665/200,1055,1250,805/full/0/default.jpg) | 0 |
+| WSM25 | [Der Kinzig-Bote • 3 octobre 1950, un demi-siècle chez Albert Köhler](https://digital.blb-karlsruhe.de/i3f/v20/9194310/190,645,1330,365/full/0/default.jpg) | 0 |
+| WSM26 | [Der Kinzig-Bote • 30 juillet 1955, le numéro du jubilé de la fanfare](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9200525) | 0 |
+| WSM27 | [Der Kinzig-Bote • 2 août 1955, compte rendu des fêtes de Berghaupten](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9200537) | 0 |
+| WSM28 | [Der Kinzig-Bote • 13 janvier 1951, les offices de Berghaupten](https://digital.blb-karlsruhe.de/i3f/v20/9194656/2811,1550,1310,890/full/0/default.jpg) | 0 |
+| WSM29 | [Der Kinzig-Bote • 8 septembre 1951, les intentions de la paroisse](https://digital.blb-karlsruhe.de/i3f/v20/9195459/2500,3125,1420,670/full/0/default.jpg) | 0 |
+| SRW1 | [Limédia • Metzer freies Journal, n° 304 du 30 décembre 1939, p. 3, 5ᵉ colonne, rubrique des évacués, Sophie Rinner née Walter de Stiring-Wendel](https://kiosque.limedia.fr/ark:/79345/dwjxnmh8blskvz1n/p3.item.r=Rinner) | 1 |
+| SRW2 | [Limédia • Metzer freies Journal, n° 288 du 10 décembre 1939, p. 3, 6ᵉ colonne, la mairie de Stiring-Wendel à Châteauneuf](https://kiosque.limedia.fr/ark:/79345/dm6bzmv6fm43kbrt/p3.item.r=Stiring) | 0 |
+| SRW3 | [Sorbonne Université Presses • Exils intérieurs, p. 314, fonds de la Charente, 1 M 244, 1 M 245 et 10 M 9](https://sup.sorbonne-universite.fr/commerce-file/6975/download#page=66) | 0 |
+| SRW4 | [Insee via MatchID • Hildegarde Marianne Rinner, née le 26 février 1937 à Stiring-Wendel, décès n° 22 à Freyming-Merlebach](https://deces.matchid.io/id/ZUSwJtfC71LS) | 0 |
+| SRW5 | [Limédia • Le Lorrain du 20 octobre 1929, p. 3, 4ᵉ colonne, médaille de vermeil d’Eugène Rinner, employé des mines](https://kiosque.limedia.fr/ark:/79345/dhrz0wjdkfg89875/p3.item.r=Rinner) | 0 |
+| SRW6 | [Limédia • Metzer freies Journal, 21 septembre 1939, p. 3, liste des communes d’accueil du canton de Forbach](https://kiosque.limedia.fr/ark:/79345/d5mpjp7kv8bc72qj/p3.item.r=Stiring) | 0 |
+| SRW7 | [Limédia • Le Messin, 23 mai 1934, p. 3, l’homonyme de Wœlfling-lès-Sarreguemines](https://kiosque.limedia.fr/ark:/79345/dhsm1s7mx871hvwr/p3.item.r=Rothenmacher) | 0 |
 
 ## Pistes annexes
 

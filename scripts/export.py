@@ -410,7 +410,7 @@ other_children = [
     (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','BR37 LB1 FI24 BR41 BR42 FI31 BRR8 BRR9 BRR20 BRR22 BRR23 BREI2000 BR7',True,'Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer.'),
     (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24 BR31 BRR3 BRR10 BRR11 BRR15 BRP13 BRP14',True,'Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. En 1937 et 1939, il figure parmi les assesseurs du comité. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer.'),
     (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','BR38 LB1 FI24 MID1 BR31 BRR4 BRR5 BRR16 BRR17 BR7 BREI1994',True,'Naissance n° 115 dans la table de Freyming. Les deux mariages avec Elfriede Hildegarde Schmitt puis Alphonsine Françoise Martine ressortent avec le nom Trunzler pour sa mère. La filiation reste à contrôler dans les actes.'),
-    (940006,13,'Sophie','WALTER','F','19 APR 1913','Merlebach','WUS6 WUS7 FI17 LY66 LY42 LY43 MKP14',True,'Mariage probable avec Louis Rinner en 1932.'),
+    (940006,13,'Sophie','WALTER','F','19 APR 1913','Merlebach','WUS6 WUS7 FI17 LY66 LY42 LY43 MKP14 SRW1',True,'La presse annonce son mariage avec le mineur Louis Rinner en 1932. Le 30 décembre 1939, le caporal Alfred Rothenmacher cherche à joindre Sophie Rinner née Walter, de Stiring-Wendel. La rubrique des évacués ne précise ni son lieu d’accueil ni le lien entre eux.'),
     (940007,13,'Alfred','WALTER','M','13 JUN 1914','Merlebach','WUS6 FI17 LY66 LY67',True,'Le décès du 10 septembre 1914 au même nom reste à contrôler.'),
     (940008,13,'Anne Marie','WALTER','F','17 JUL 1918','Merlebach','WUS6 WUS8 FI17 LY66 LY68 FI10 FI11 MKP12 MKP13',True,'Mariage probable avec Léon Mank en 1938.'),
     (940009,13,'Alfred Georges','WALTER','M','26 MAY 1921','Merlebach','WUS6 WUS9 FI17 LY66 WA1',True,'Frère possible de Rose. Comparer les parents au décès n° 361 de 2008 et au mariage de Rose. Un Alfred Walter de Merlebach figure dans la liste de Lyngdal publiée en 1945. Le journal ne donne pas son âge. L’identité reste à vérifier sur la liste nominative norvégienne.'),
@@ -478,7 +478,7 @@ death_refs[266]=['SAL4','PAU11']
 marriage_refs[133]=['SAL4','PAU7','PAU9','PAU10']
 marriage_refs[266].extend(['PAU12','PAU13','PAU14','PAU15'])
 uncertain_parentage = {
-    1538,1539,  # Pistes Schneider et Eblinger à confirmer.
+    1538,1539,3078,6156,  # Pistes Schneider et Eblinger à confirmer.
     121,242,319,2514,  # Parents des Frison, d’Anne Haman et de Simon Schmitt à vérifier.
     133,532,  # Les familles Augustin restent à contrôler sur les registres de la Sarre.
     17,  # Le mariage de 1852 et les baptêmes de 1825 et 1826 restent à lire.
@@ -889,6 +889,7 @@ for n in sorted(ppl):
         occupation('Domestique',['CJ2'],'21 JAN 1896','Donnelay')
         for year,ref in [('1896','CJ1'),('1898','CJ4'),('1900','CJ5'),('1902','CJ6')]:
             occupation('Journalier',[ref],year,'Juvelize')
+    if n==6156:occupation(p['occupation'],['HEL1'])
     if n==36:occupation('Cloutier',['MD2','MD11'])
     if n==38:occupation('Maçon',['MD12','MD2','MD7','MD8'])
     if n in (56,58):occupation('Journalier',['CJ2'],'1896','Donnelay' if n==56 else 'Juvelize')
@@ -1203,7 +1204,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969724 and not 965812<=i<=965948 and not 971500<=i<=971625
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969735 and not 965812<=i<=965948 and not 971500<=i<=971683
             and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
@@ -1671,10 +1672,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'PLAC',place('Hülzweiler (Sarre)' if f==966101 else 'Thalexweiler (Sarre)'))
         cite(['RSRT374'],2)
     extra_children(f)
-    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303):event('MARR',when,where,ref.split())
-    if when and (971700<=f<=971742 or f in (964287,964288)):
+    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303,969420):event('MARR',when,where,ref.split())
+    if when and (971700<=f<=971761 or f in (964287,964288)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les relevés de Sarre.')
-    if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311)):
+    if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311) or 969421<=f<=969423):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.')
     if when and 970047<=f<=970065:
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.')

@@ -179,6 +179,12 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     fillesklas:'VRG25', deuxjohanngeorg:'VRG44', soeursreutler:'VRG26', prenomfranz:'VRG27', huitwolf:'VRG44', schmidtschluckert:'VRG25',
     tisserandreutler:'VRG47', temoinsumhausen:'SFT215', langenfeld1631:'SFT205', josephohlsbach:'JWO1', deuxfilleulsursula:'JWO3', deuxjosephohlsbach:'JWO9',
     quatreousix:'AMW68', michaeldohlsbach:'AMW307',
+    sepulturesholling:'HEL12', trou1685:'HEL8', andre1684:'HEL8', ottonville1693:'HEL13', enfantseblinger:'HEL1', valmunster1618:'HEL3',
+    holling1676:'HEL10', sophie1939:'SRW1', departs1913:'MGB1', entredeuxlettres:'LY66', peter1913:'WSM12', serafineouvriere:'VWL9',
+    feuille1890:'WSM1', valentinjanvier:'WSM3', valentinscies:'WSM9', katharinawussler:'WSM14', fanfare1955:'WSM17', cartonnerie1950:'WSM20',
+    joseph1861:'JWO15', partageohlsbach:'JWO17', mateus1558:'SAE1', apollonia1601:'VRG23', deuxmattheus:'VRG23', saanen1640:'VRG23',
+    saaneverssarre:'SAE2', huitreutler:'VRG23', mereetfille1749:'VRG44', cousines1731:'VRG44', deuxfoisleber:'VRG44', annabarbara1735:'VRG44',
+    stiringcharente:'SRW2', rinner1937:'SRW4',
     reconnaissancemohr:'MMX1',photosleinenbach:'MMX20',ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
   const [key,i]=passagesDirects[alias];
   assert(dossiers[key].sections[i][2].includes(ref),alias);

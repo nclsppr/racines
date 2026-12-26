@@ -308,6 +308,25 @@ for(const [lo,hi] of [[971500,971625],[969684,969689]]){
     assert(familyTrail.get(id).possible,'Lien à vérifier pour '+id);
   }
 }
+assert.deepEqual(parentsOf(3078),[6156,6157]);
+assert.deepEqual(parentsOf(6156),[12312,12313]);
+assert.deepEqual(parentsOf(969725),[3072,3073]);
+assert(kinship.get(940013).get(969725).possible);
+assert.equal(kinship.get(969725).get(969726).possible,false);
+assert.equal(relatives[969726].died,'27 octobre 1745');
+assert(relatives[940006].sources.includes('SRW1'));
+assert(relatives[969304].occupation.includes('fabrique de cigares'));
+assert.equal(relatives[969684].burial,'21 novembre 1861');
+assert.deepEqual(parentsOf(971532),[971631,971632]);
+assert.deepEqual(parentsOf(971631),[971626,971627]);
+assert.equal(childrenOf(971631).length,12);
+assert.equal(childrenOf(971532).length,10);
+assert.deepEqual(childrenOf(971534),[971659,971536,971590,971660,971661,971662,971537,971538]);
+assert.equal(relatives[971667].baptism,relatives[971672].baptism);
+for(const id of [3078,6156,969725,969727,969729,969732,971631,971532,971654])assert(disputed.has(id));
+for(const [lo,hi] of [[969725,969735],[971626,971683]]){
+  for(let id=lo;id<=hi;id++)assert(Object.values(kinSections).some(ids=>ids.includes(id)),'Fiche sans récit pour '+id);
+}
 assert.deepEqual(parentsOf(969658),[969659,969660]);
 assert.deepEqual(parentsOf(969677),[969412,969411]);
 assert.deepEqual(parentsOf(969678),[969412,969411]);

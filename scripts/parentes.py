@@ -36,7 +36,7 @@ people=[
  (960023,960008,True,'Jean','LEIDINGER','M',('16 OCT 1858',F),None,'','MV29 MV31','Fils attribué à Pierre et Catherine Decker.'),
  (960024,960008,True,'Anne Catherine','LEIDINGER','F',('28 JAN 1862',F),None,'','MV29 MV32 MLD1 MLD2 MLD3 MLD4 MLD6','À distinguer de Catherine, née en 1857. Deux arbres donnent le 27 janvier à la future épouse de Wilhelm Brühmüller, contre le 28 chez Vogt. Le recensement et le journal américains ne donnent pas son nom de naissance. Le lien avec la famille de Malden reste à établir.'),
  (960025,960086,False,'Léon','MANK','M',('25 JUL 1917','Freyming'),('18 APR 2002','Forbach'),'Boucher à Freyming en 1938','FI11 LY68 LY72 MKP1 MKP4 MKP12 MKP13','Fils de Jacques Mank et de Marie Mercier selon la table des naissances de Freyming. Époux d’Anne Walter en 1938. L’année de naissance figurant dans le relevé correspond à celle du défunt de Forbach, n° 185.'),
- (960026,None,False,'Louis','RINNER','M',('1905','Allemagne'),None,'Mineur en 1932','LY42 LY43 FI9 MKP14 WLC28','Le 2 juillet 1932, Sophie Walter et Louis Rinner figurent au même n° 33 à Merlebach. L’index renvoie à une Sophie née en 1913. Le relevé du mariage donne pour Louis une naissance en Allemagne en 1905. Le nom de la commune reste masqué.'),
+ (960026,None,False,'Louis','RINNER','M',('1905','Allemagne'),None,'Mineur en 1932','LY42 LY43 FI9 MKP14 WLC28 SRW1','Le 2 juillet 1932, Sophie Walter et Louis Rinner figurent au même n° 33 à Merlebach. L’index renvoie à une Sophie née en 1913. Le relevé du mariage donne pour Louis une naissance en Allemagne en 1905. Le nom de la commune reste masqué. Une annonce de recherche de décembre 1939 donne Stiring-Wendel comme provenance de Sophie Rinner née Walter.'),
  (960027,None,False,'Emma','HOULLÉ','F',('20 JUL 1908',SW),('16 MAR 2000','Creutzwald'),'Commerçante à Creutzwald','LY13 LY71 FI12 FI13 EG1 LMP17','Elle tient Aux Gourmands au 118 rue de la Gare. Elle épouse Charles Jacques à Merlebach. À Creutzwald, le décès n° 37 porte son nom de naissance, sans accent dans le fichier de l’Insee.'),
  (960028,None,False,'Émilie','KACZMAREK','F',('28 OCT 1912','Brambauer, Allemagne'),('6 JUN 1998',FM),'','LY64 LY14 FI7 EG2 EG3 LMP13 LMP14','L’épouse de Louis et la défunte de Freyming portent le même nom. Brambauer figure dans le relevé de GénéaFrance. L’acte de décès n° 163 permettrait de vérifier le nom du conjoint.'),
  (960029,960012,True,'René Louis','LEYDINGER','M',('5 JUL 1937','Freyming'),('16 FEB 2017','Forbach'),'Correspondant du Républicain Lorrain à Guenviller, attribution probable','LY50 LY62 FI6 FI7 LY65 LY74','L’Insee donne le 16 février, l’avis le 17. L’inhumation est annoncée au cimetière de Guenviller. Le relevé par les deux parents le distingue d’Émile René, né à Merlebach en 1931.'),
@@ -2725,3 +2725,28 @@ import voelklingen
 people.extend(voelklingen.people)
 unions.extend(voelklingen.unions)
 relations.extend(voelklingen.relations)
+
+# Holling et Ottonville. Le mariage et les décès ont leurs preuves propres.
+# Les parents proposés par les arbres restent à vérifier à chaque génération.
+HOL='Holling (Moselle)'
+OTT='Ottonville (Moselle)'
+people.extend([
+    (969725,1536,True,'André','LEIDINGER','M',None,('16 OCT 1745',HOL),'','HEL12 AMW195 TE10 HEL10 HEL11','Le curé de Holling consigne son décès puis celui de sa femme Suzanne onze jours plus tard. Monique Miniconi en fait un fils d’Albert et de Catherine. Le parrain de 1718 porte son nom et vient du même village. Les deux rapprochements restent à vérifier.'),
+    (969726,None,False,'Suzanne','BARÉ','F',('ABT 1695',''),('27 OCT 1745',HOL),'','HEL12 HEL11','Susanne Baré dans le registre. Le curé la dit épouse d’André Leidinger, âgée d’environ cinquante ans. Il précise qu’elle repose à côté de son époux. L’année de naissance est déduite de cet âge.'),
+    (969727,3078,True,'Philippe','EBLINGER','M',('ABT 1665',''),None,'','HEL13 HEL14 HEL1 HEL17','Frère possible de Jean Adam et d’Anne Barbe. La date de mariage donnée par Hubert Betting correspond aussi à celle qu’il attribue au décès de Georges.'),
+    (969728,None,False,'Anne Françoise','WEISS','F',('ABT 1670',''),None,'','HEL14 HEL13 HEL16','Antoine Weiss et Suzanne Guir sont les parents proposés par Hubert Betting. Le mariage avec Philippe reste à lire à Ottonville.'),
+    (969729,969421,True,'Nicolas','EBLINGER','M',('2 NOV 1695',OTT),('5 OCT 1762',OTT),'','HEL16 HEL13 HEL14','D’après Hubert Betting, il se marie à Denting et revient à Ottonville en fin de vie. Ses deux actes à Ottonville restent à vérifier.'),
+    (969730,None,False,'Catherine','VEBER','F',('1703',''),None,'','HEL16','Épouse proposée de Nicolas. Son année de naissance figure sur la fiche du mari.'),
+    (969731,969422,True,'Marguerite','EBLINGER','F',('1737',''),('1775',''),'','HEL16','La fiche de Nicolas lui attribue une fille, Marguerite. Les deux années proviennent de cet arbre.'),
+    (969732,3078,True,'Anne Barbe','EBLINGER','F',('ABT 1668',OTT),('9 JUL 1739',OTT),'','HEL15 HEL1 HEL2 HEL17','Sœur proposée de Philippe et Jean Adam. Le décès à Ottonville est à rechercher dans les registres de 1739.'),
+    (969733,None,False,'Nicolas','DORR','M',('ABT 1664',''),('1738',''),'','HEL15','Époux proposé d’Anne Barbe Eblinger. Le mariage est estimé vers 1689 dans l’arbre.'),
+    (969734,969423,True,'Suzanne Catherine','DORR','F',('ABT 1696',''),('1721',''),'','HEL15','Aînée des deux filles attribuées à Nicolas et Anne Barbe par Hubert Betting.'),
+    (969735,969423,True,'Anne Barbe','DORR','F',('ABT 1698',''),('1774',''),'','HEL15','Elle porte les prénoms de sa mère présumée, Anne Barbe Eblinger. Les années viennent de la même fiche.')
+])
+unions.extend([
+    (969420,969725,969726,None,None,'HEL12'),
+    (969421,969727,969728,'29 JAN 1693',OTT,'HEL13 HEL14 HEL17'),
+    (969422,969729,969730,'5 AUG 1727','Denting (Moselle)','HEL16'),
+    (969423,969733,969732,'ABT 1689',None,'HEL15')
+])
+relations.append((940013,969725,'Parrain possible','Filleule possible','TE10 HEL12 AMW195'))

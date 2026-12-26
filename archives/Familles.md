@@ -3416,9 +3416,9 @@ Sources · [AMW194](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/
 
 ### André vient de Holling
 
-Dans l’acte de 1718, après les noms d’Albert Leidinger et de Catherine Pop vient la mention de Hollingen. En novembre, le parrain de leur petite-fille Anne Marguerite se nomme André Leidinger et vient lui aussi de Holling. Monique Miniconi le donne pour fils d’Albert et de Catherine Pope. Elle situe sa mort au 16 octobre 1745 à Holling, page 21 du registre de 1742 à 1764. La provenance du parrain est établie. Sa qualité de frère de Pierre attend encore confirmation.
+Dans l’acte de 1718, après les noms d’Albert Leidinger et de Catherine Pop vient la mention de Hollingen. En novembre, le parrain de leur petite-fille Anne Marguerite se nomme André Leidinger et vient lui aussi de Holling. Monique Miniconi en fait un fils d’Albert et de Catherine Pope. Le registre de Holling confirme le décès d’un André Leidinger en octobre 1745. Onze jours après, le curé le nomme à nouveau en inscrivant le décès de Suzanne Baré, sa femme. Reste à établir si cet André est le parrain et si Pierre est son frère.
 
-Sources · [TE10](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/39) · [TE5](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) · [AMW195](https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=andre) · [AMW245](https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=albert) · [AMW246](https://gw.geneanet.org/m1531?lang=fr&n=pope&oc=2&p=catherine)
+Sources · [TE10](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/39) · [TE5](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) · [AMW195](https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=andre) · [AMW245](https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=albert) · [AMW246](https://gw.geneanet.org/m1531?lang=fr&n=pope&oc=2&p=catherine) · [HEL12](https://www.archives57.com/ark:/23948/1155591.1824020/dao/0/21) · [HEL11](https://www.archives57.com/ark:/23948/1155591.1824020)
 
 ### Un premier filleul en novembre 1741
 
@@ -3437,6 +3437,48 @@ Sources · [AMW182](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=an
 Le 24 juillet 1667, deux couples se marient à Neuhausen, près de Deggendorf. Dans la branche présumée d’Émile Leydinger, c’est la première mariée que nous cherchions. À Mariaposching, le curé a pris note de la noce mais son écriture laisse planer un doute sur le prénom de la jeune femme. Le registre de Neuhausen donne la réponse en deux mots, « sponsa Eva ». Son père est Georg Sagstetter, pêcheur au Moos. Le même métier et le même hameau figurent à la sépulture de Georg en 1688. Un autre homme nous ramène à sa famille. Parmi les témoins d’Eva, on retrouve un certain Mathias Fischer, tailleur à Loham. Quinze ans plus tôt, un tailleur du même nom avait tenu Pierre sur les fonts. Le voilà encore aux baptêmes de Jacob, Jean et André. Eva est très probablement leur sœur du côté paternel. Ni l’un ni l’autre curé ne donne le nom de sa mère. Le marié s’appelle Georg, comme le père d’Eva. Son nom de famille reste à déchiffrer.
 
 Sources · [FK146](https://data.matricula-online.eu/de/deutschland/regensburg/neuhausen-lkr-deggendorf/Neuhausen_Deggendorf002/?pg=182) · [FK147](https://data.matricula-online.eu/de/deutschland/regensburg/neuhausen-lkr-deggendorf/Neuhausen_Deggendorf002/?pg=181) · [FK145](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=134) · [FK127](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching011/?pg=27) · [FK122](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching001/?pg=4) · [FK121](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching001/?pg=13) · [FK123](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching001/?pg=18) · [FK124](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching001/?pg=23) · [FK125](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=91) · [FK28](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/14) · [FK29](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/15) · [FK148](https://data.matricula-online.eu/de/deutschland/regensburg/neuhausen-lkr-deggendorf/)
+
+### Onze jours en octobre à Holling
+
+À gauche de la double page, le curé a tracé deux petites croix. La première marque le décès d’André Leidinger, le 16 octobre 1745. Onze jours plus tard, le 27, il écrit le nom de Susanne Baré. Il la dit épouse d’André, lui donne environ cinquante ans et précise qu’on l’a inhumée « à costé de son époux ». Ces deux lignes de la marge, numérotées 12 et 13, permettent de retrouver le couple sur la même page. Elles ne donnent pas les parents d’André.
+
+Sources · [HEL12](https://www.archives57.com/ark:/23948/1155591.1824020/dao/0/21) · [HEL11](https://www.archives57.com/ark:/23948/1155591.1824020) · [AMW195](https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=andre) · [TE10](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/39)
+
+### L’année absente du registre
+
+La date du 14 octobre 1685 est donnée pour la naissance d’Anne Marie Eblinger à Téterchen. Les premières pages du registre couvrent bien cette époque. Mais en tournant la page des baptêmes de 1684, on tombe sur mai 1686. Pour retrouver Anne Marie, il reste son prénom de marraine, au baptême de Jacques en décembre 1717, et les actes de ses propres enfants. Le mariage de Jean nomme ses parents à lui. Il ne suffit pas pour donner à Anne Marie le même père et la même mère.
+
+Sources · [HEL8](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/6) · [HEL9](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/7) · [HEL7](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/4) · [AMW203](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=anne+marie) · [AMW193](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/38) · [TE5](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) · [TE1](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20)
+
+### Trois fois le prénom d’André
+
+En 1684, entre les baptêmes du 2 février et du 4 mars, le curé donne Marie Madeleine pour fille à André Krauser. Sur la page suivante, le 27 novembre 1687, il enregistre le baptême de Jacques, fils d’André Crauser. Les noms des mères manquent pour reconnaître le couple. En 1694, la mère d’une fille d’André se prénomme Barbe. L’épouse de l’André qui fait baptiser Élisabeth à Téterchen en 1701 s’appelle Madeleine Bonnel. Il faut donc laisser ouvertes deux possibilités, un remariage ou des homonymes.
+
+Sources · [HEL8](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/6) · [HEL9](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/7) · [AMW243](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/10) · [TE11](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/14) · [AMW190](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/15)
+
+### Le 29 janvier figure deux fois
+
+Dans l’arbre d’Hubert Betting, le 29 janvier 1693 est à la fois le jour où Philippe Eblinger épouse Anne Françoise Weiss à Ottonville et celui où serait mort Georges, le père du marié. Un mot dans l’acte de mariage pourrait être décisif. Si le curé a écrit que le père est déjà défunt, il faudra rechercher sa sépulture en remontant le registre. Le catalogue du Pays messin fait commencer les microfilms d’Ottonville en 1692. En attendant, la fiche de Georges laisse la date de décès ouverte.
+
+Sources · [HEL13](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=philippe) · [HEL14](https://gw.geneanet.org/hbetting?lang=en&n=weiss&p=anne+francoise) · [HEL1](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=georges) · [HEL17](https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=32)
+
+### Un mariage à Denting et deux sœurs Dorr
+
+Le même arbre propose trois enfants pour le laboureur Georges Eblinger et Jeanne Chatel. Jean Adam est celui qu’il faudrait relier à Anne Marie, du côté des Schneider. Philippe aurait eu un fils Nicolas, marié à Denting à Catherine Veber en 1727. La troisième, Anne Barbe, aurait épousé Nicolas Dorr. Leurs filles se nommeraient Suzanne Catherine et Anne Barbe. Les actes à rechercher en priorité sont les noces de Philippe et la sépulture d’Anne Barbe Eblinger à Ottonville, le 9 juillet 1739.
+
+Sources · [HEL1](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=georges) · [HEL2](https://gw.geneanet.org/hbetting?lang=en&n=chatel&p=jeanne) · [AMW205](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=jean+adam) · [HEL13](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=philippe) · [HEL16](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=nicolas) · [HEL15](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=anne+barbe) · [HEL17](https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=32)
+
+### Où chercher le mariage de 1618
+
+De Georges, la piste remonte à Jean Eblinger et Catherine Schoumacher. Hubert Betting place leur mariage à Valmunster le 28 octobre 1618. Le catalogue des archives y renvoie bien pour les anciens actes d’Éblange. Pourtant le registre proposé à la lecture ne commence qu’en 1694, soixante-seize ans après la date annoncée. Les fiches familiales qui reprennent les travaux de Jeanine Pollette ne constituent qu’une piste. Il manque la référence à un acte, à un relevé ancien ou à un contrat.
+
+Sources · [HEL3](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=jean) · [HEL4](https://gw.geneanet.org/hbetting?lang=en&n=schoumacher&oc=16&p=catherine) · [HEL1](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=georges) · [HEL5](https://www.archives57.com/ark:/23948/1821986) · [HEL6](https://www.archives57.com/ark:/23948/1368685.1829034)
+
+### Deux villages renvoient à Valmunster
+
+Au mariage de Pierre Leidinger et d’Élisabeth Crauser en 1718, on lit les noms d’Albert et de Catherine Pop, puis celui de Hollingen. C’est à Holling que l’on retrouve André en 1745. Pour remonter au mariage attribué à Albert et Catherine en 1676, la notice des archives renvoie avant 1742 à Valmunster, comme celle d’Éblange pour une partie des actes. Même pour le début du XVIIIᵉ siècle, la série en ligne est incomplète. Les années 1699 à 1764 manquent.
+
+Sources · [HEL10](https://www.archives57.com/ark:/23948/1824013) · [HEL6](https://www.archives57.com/ark:/23948/1368685.1829034) · [HEL5](https://www.archives57.com/ark:/23948/1821986) · [HEL12](https://www.archives57.com/ark:/23948/1155591.1824020/dao/0/21) · [AMW245](https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=albert) · [AMW246](https://gw.geneanet.org/m1531?lang=fr&n=pope&oc=2&p=catherine) · [TE5](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -5286,6 +5328,66 @@ Le 29 avril 1631, à Umhausen, le curé indique qu’Elisabeth Santer vient de L
 
 Sources · [SFT205](https://matriken.tirol.gv.at/view/701312) · [VRG13](https://matriken.tirol.gv.at/view/371552) · [VRG40](https://matriken.tirol.gv.at/portal/searchresult.php?searcharea=portal&category=3251) · [SFT212](https://matriken.tirol.gv.at/view/701337)
 
+### Les deux Mateus de Saanen
+
+Dans les familles relevées par Rudolf Klein, le premier Mateus est baptisé à Saanen le 14 septembre 1558. Suivent Christen en 1560 et Walburg en 1561. L’auteur considère que Mateus est mort avant la naissance d’un second garçon du même nom. C’est le Matheus du 25 septembre 1567 que l’on retrouve au mariage avec Apollonia Gander. Pour leurs parents, Bendicht Rüteler et Dichtli, dite Benedicta, l’année 1535 est une estimation de l’auteur.
+
+Sources · [SAE1](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=89) · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) · [SAE2](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=1)
+
+### Les enfants d’Apollonia Gander
+
+Le 27 avril 1601, le relevé place le mariage de Matheus et d’Apollonia à Saanen. Douze baptêmes suivent entre 1603 et 1624. Les deux premiers enfants s’appellent Anthonio et Christen. Les deux suivants demandent une vérification particulière. Willi est inscrit le 19 janvier 1606 et Maria le 13 septembre de la même année. Moins de huit mois les séparent. Le registre pourrait montrer un retard au baptême, une erreur de date ou deux couples différents.
+
+Sources · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) · [SAE3](https://www.staatsarchiv.sta.be.ch/de/start/fuer-private/familienforschung.html) · [SAE4](https://www.ghgb.ch/angebot-kirchenbuecher-s.html)
+
+### Dewis ou Mattheus ?
+
+Après Appeli et Peter, le relevé de Saanen donne un Mattheus le 19 février 1613, puis Dewis le 11 février 1614. Pour ce dernier, l’auteur ajoute entre parenthèses le prénom de son aîné. Il faut relire les deux inscriptions avant d’en tirer une conclusion sur le destin du premier enfant. Ulrich, Bendicht, Hans et Anna terminent cette liste. Le livre place deux mariages de la fratrie au début de 1631, celui d’Appeli avec un Frutschi en janvier et celui de Willi avec Dichtli Gander en mars.
+
+Sources · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) · [SAE4](https://www.ghgb.ch/angebot-kirchenbuecher-s.html)
+
+### Du mariage de 1640 au baptême de 1659
+
+Le livre de Klein situe à Saanen, le 12 juillet 1640, les noces de Bendicht Reuteler et d’Anna Annen. Leurs premiers enfants portent les prénoms de Maria, Uli, Apollonia, Anna et Thewis. Plus loin, deux filles se prénomment Christina. La notice de la seconde donne le 23 janvier 1652 pour sa naissance et le 23 janvier 1653 pour son baptême. Après Margret en 1655, deux enfants ont la même date de baptême, le 29 août 1659. Le registre dira peut-être si Benedikt et Catharine étaient jumeaux.
+
+Sources · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) · [SAE1](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=89) · [SAE3](https://www.staatsarchiv.sta.be.ch/de/start/fuer-private/familienforschung.html) · [SAE4](https://www.ghgb.ch/angebot-kirchenbuecher-s.html)
+
+### Un boucher de Wehrden et trois mariages suisses
+
+La préface du livre de famille donne le métier de Benedikt Reutler, boucher à Wehrden. Son frère Uli et son frère Thewis se marient à Saanen, le premier avec Dichtli Wehren en 1676 et le second avec Catharina Metzener en 1679. Pour leur sœur Catharine, une indication de lieu prend la place habituelle de la date des noces. Samuel Sange de la vient d’Aigle. La liste ne précise pas où ni quand ils se sont mariés.
+
+Sources · [SAE2](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=1) · [SAE1](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=89) · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90)
+
+### Huit baptêmes à Völklingen
+
+Anna Engel ouvre en octobre 1693 la liste des huit enfants attribués à Benedikt Reutler et Anna Margarethe Kurtz. Viennent Hans Niclaus, Christian et une autre Anna Margaretha. En janvier 1704, la famille perd Anna Eva, âgée de deux mois. L’année suivante, Anna Engel meurt à onze ans, quatre mois avant le baptême d’Anna Barbara. Les deux derniers baptêmes sont ceux d’Anna Catharina en 1708 et de Johann Matthias en 1711. Le relevé évoque deux années différentes pour les noces des parents. La date reste ouverte.
+
+Sources · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90) · [VRG44](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) · [VRG24](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=92)
+
+### La fille le premier février, la mère le lendemain
+
+Anna Margaretha a reçu les prénoms de sa mère. Elle épouse un Suisse, Johannes Röller, à Völklingen le 26 février 1726. La notice du mari mentionne Gesteig et Erlenbach, dans le Simmental. Devenue veuve en novembre 1729, elle se remarie au printemps suivant avec Johann Balthasar Dönig. D’après les notices des deux femmes, Anna Margaretha Reutler meurt à Völklingen le 1ᵉʳ février 1749 et sa mère, Anna Margarethe Kurtz, à Wehrden le 2.
+
+Sources · [VRG44](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90)
+
+### Deux cousines baptisées le 8 avril 1731
+
+À Völklingen, le même jour figure dans deux foyers. Chez les Dönig, c’est le baptême de Susanne Margarethe. Chez les Wagner, celui de Maria Katharina, née à Wehrden. Leurs mères, Anna Margaretha et Anna Barbara Reutler, sont sœurs selon le relevé. Les Wagner avaient déjà donné ces prénoms, écrits Maria Catharina, à une fille morte en mai 1730. Leur fils Johann Jacob apparaît trois ans après le double baptême.
+
+Sources · [VRG44](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90)
+
+### Johann Sebastian Leber revient en 1783
+
+Le 17 juin 1755, Johann Sebastian Leber épouse Katharina Margaretha Dönig, sœur de Susanne Margarethe. Vingt-huit ans plus tard, le 21 janvier 1783, le nom réapparaît au troisième mariage de leur cousine Maria Katharina Wagner, après Johann Nickel Hamm et Sixtus Rug. La particularité du relevé est de renvoyer dans les deux cas aux mêmes notices, 161 et 1031. Il faudrait vérifier dans le second acte que l’époux était bien veuf de Katharina Margaretha.
+
+Sources · [VRG44](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91)
+
+### Les deux foyers d’Anna Barbara
+
+Johann Sebastian Wagner meurt à Wehrden en février 1735. En octobre, sa veuve Anna Barbara Reutler se remarie à Gersweiler avec Johann Nicolaus Kreutzberger. Deux enfants, Christina Margreta et Johann Sebastian, sont inscrits le 21 mars 1737 à Wehrden. Pour les deux suivants, Johann Georg en 1739 et Maria Elisabetha le premier jour de 1741, le livre indique un autre lieu de naissance, Hütte Klarenthal. Les baptêmes ont toujours lieu à Völklingen.
+
+Sources · [VRG44](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=91) · [VRG23](https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=90)
+
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
 Une noce rassemble sept frères et sœurs. Deux générations plus tard, la famille compte un peintre qui signe Trévisse.
@@ -5390,9 +5492,9 @@ Sources · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928
 
 ### Sophie Walter, dix-neuf ans en 1932
 
-Le 19 avril 1913 à Merlebach, la table inscrit Sophie Walter sous le n° 54. Filae situe en Moselle en 1913 la naissance de la Sophie Walter mariée à un Rinner. Le 2 juillet 1932, Sophie et Louis Rinner figurent au même n° 33 de la table des mariages. On retrouve cette union en recherchant les enfants de Georges Walter et d’Anne. La naissance et le mariage de Sophie offrent deux façons de contrôler la filiation de Rose.
+Le 19 avril 1913 à Merlebach, la table inscrit Sophie Walter sous le n° 54. Filae situe en Moselle en 1913 la naissance de la Sophie Walter mariée à un Rinner. Le 2 juillet 1932, Sophie et Louis Rinner figurent au même n° 33 de la table des mariages. Le journal les nomme ensemble. On retrouve cette union en recherchant les enfants de Georges Walter et d’Anne Wußler. Le nom de Sophie réapparaît à la fin de 1939, dans une annonce adressée aux évacués.
 
-Sources · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [LY42](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/319) · [LY43](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/314) · [FI9](https://www.filae.com/search?ln=Walter&pln=Rinner) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List)
+Sources · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [LY42](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/319) · [LY43](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/314) · [FI9](https://www.filae.com/search?ln=Walter&pln=Rinner) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [MH11](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+ln.Walter+lnmsrs.false&qrelatives-relative=Relative+rt.mother+rn.*qrelative_relativeName&qrelative_relativeName=Name+ln.Bruder&qrelatives=List) · [WUS7](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Sophie&pln=Rinner&pfn=Louis) · [MKP14](https://kiosque.limedia.fr/ark:/79345/dp110mdz84173h41/p5.item.r=Rinner) · [SRW1](https://kiosque.limedia.fr/ark:/79345/dwjxnmh8blskvz1n/p3.item.r=Rinner)
 
 ### Alfred et Alfred Georges
 
@@ -7673,6 +7775,96 @@ Sources · [AMW68](https://www.landesarchiv-bw.de/plink/?f=5-482260-202) · [JWO
 En août 1821 à Ohlsbach, un Michael Wüßler est inhumé le 26, deux jours après sa mort. Le registre ne nomme pas d’épouse. En août 1823, le défunt de même nom est veuf d’une Magdalena. Le mariage de Joseph et l’acte de décès de sa mère nomment bien Michael et Theresia ensemble. Ils ne permettent pas de dater précisément la mort du père.
 
 Sources · [AMW307](https://www.landesarchiv-bw.de/plink/?f=5-482259-217) · [JWO12](https://www.landesarchiv-bw.de/plink/?f=5-482259-257) · [AMW68](https://www.landesarchiv-bw.de/plink/?f=5-482260-202) · [JWO1](https://www.landesarchiv-bw.de/plink/?f=5-482261-245)
+
+### Qui cherchait Sophie en décembre 1939 ?
+
+Le samedi 30 décembre, une petite annonce ouvre le « coin des recherches » du Metzer freies Journal. Le caporal Alfred Rothenmacher voudrait joindre Mme Sophie Rinner, née Walter, de Stiring-Wendel. Les lecteurs peuvent écrire au journal, qui fera suivre le courrier. À Merlebach, le mariage de Sophie Walter et du mineur Louis Rinner remonte au 2 juillet 1932. On reconnaît dans l’annonce les deux noms et le prénom de la sœur probable de Rose. Le caporal ne précise ni où elle a trouvé refuge ni pourquoi il veut lui écrire.
+
+Sources · [SRW1](https://kiosque.limedia.fr/ark:/79345/dwjxnmh8blskvz1n/p3.item.r=Rinner) · [MKP14](https://kiosque.limedia.fr/ark:/79345/dp110mdz84173h41/p5.item.r=Rinner) · [LY42](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/319) · [LY43](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/314) · [WUS7](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Sophie&pln=Rinner&pfn=Louis) · [SRW7](https://kiosque.limedia.fr/ark:/79345/dhsm1s7mx871hvwr/p3.item.r=Rothenmacher)
+
+### Du papier de Gengenbach au charbon de Merlebach
+
+Au printemps 1913, la rédaction du Volksfreund reçoit deux lettres de Gengenbach. Celle du 25 mars raconte le départ de Peter Wolfstädter. Sans emploi, l’ancien président de l’association électorale locale va tenter sa chance à la mine de « Merlenbach », en Lorraine. Le 4 juin, la seconde correspondance parle des papeteries et des cartonneries du secteur. Presque chaque semaine, des ouvriers quittent la ville, parfois avec toute leur famille. L’auteur attribue ces départs aux bas salaires et écrit que le manque de bras a fait suspendre une équipe de nuit.
+
+Sources · [MGB1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3775891) · [MGB2](https://digital.blb-karlsruhe.de/i3f/v20/3775891/753,1150,1170,587/full/0/default.jpg) · [MGB3](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3776477) · [MGB4](https://digital.blb-karlsruhe.de/i3f/v20/3776477/1688,606,1162,574/full/0/default.jpg) · [MGB5](https://digital.blb-karlsruhe.de/i3f/v20/3776477/1680,2130,1300,1230/full/0/default.jpg)
+
+### Un acte de naissance entre deux lettres
+
+Entre les deux correspondances, le 19 avril 1913, le nom de Sophie Walter apparaît à Merlebach, sous le n° 54 des naissances. L’été précédent, la table de la commune enregistrait déjà Friedrich Lehmann, né le 28 juillet. Sa famille venait de Berghaupten. Pour elle, un article de 1925 raconte le départ de la mine. Pour les Walter, on peut situer le trajet des ouvriers et la présence de Sophie en Moselle. Les deux articles de 1913 ne disent pas avec qui elle vivait ni à quelle date ses parents ont quitté le pays de Bade.
+
+Sources · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [WUS7](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Sophie&pln=Rinner&pfn=Louis) · [MGB1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3775891) · [MGB3](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3776477) · [MGB5](https://digital.blb-karlsruhe.de/i3f/v20/3776477/1680,2130,1300,1230/full/0/default.jpg) · [PXR1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3660300) · [PXR2](https://digital.blb-karlsruhe.de/i3f/v20/3660300/2280,1390,1060,766/full/0/default.jpg) · [BMP18](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153) · [LMW6](https://www.filae.com/search?ln=Lehmann&mln=Wussler&mfn=Fran%C3%A7oise&ffn=Adolphe&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1)
+
+### Peter est-il rentré à Gengenbach ?
+
+En 1927, quatorze ans après le départ de Peter Wolfstädter, l’annuaire de Gengenbach donne un habitant du même nom au 5, Gänsbühl. En novembre 1938, une rubrique mortuaire annonce la mort d’un Peter Wolfstädter de Gengenbach, à 62 ans. Il faudrait une date de naissance ou un proche commun pour reconstituer ce retour éventuel. Le journal de 1913, lui, s’arrête au départ. Il ne dit pas si la mine a embauché Peter.
+
+Sources · [WSM12](https://digital.blb-karlsruhe.de/i3f/v20/9016090/665,300,737,332/full/0/default.jpg) · [WSM13](https://digital.blb-karlsruhe.de/i3f/v20/2186336/1392,3915,1212,1130/full/0/default.jpg) · [MGB1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3775891) · [MGB2](https://digital.blb-karlsruhe.de/i3f/v20/3775891/753,1150,1170,587/full/0/default.jpg)
+
+### Treize ans à l’entrée de la fabrique
+
+Le portrait publié à la veille des 80 ans de Serafine Walter rappelle un âge bien plus lointain. Elle avait treize ans quand elle est entrée à la fabrique de cigares de Gengenbach. Si l’on se fie à son anniversaire du 10 mars 1874, c’était entre mars 1887 et mars 1888. Elle y a travaillé pendant des décennies. Au printemps 1954, le journaliste la trouve toujours alerte. Elle fête ses 80 ans aux Brückenhäuser, à Gengenbach. Les index font d’elle une sœur possible de Georg Walter de Berghaupten.
+
+Sources · [VWL9](https://digital.blb-karlsruhe.de/i3f/v20/9198740/169,610,1000,1170/full/0/default.jpg) · [VWL8](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198740) · [VWS1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198753) · [VWS2](https://digital.blb-karlsruhe.de/i3f/v20/9198753/385,1408,1170,525/full/0/default.jpg) · [VWL4](https://www.filae.com/search?ln=Walter&fn=Seraphine&pln=Lehmann&pfn=Valentin&ffn=Johann&mln=Spaeth&mfn=Theresia&sy=1899&ey=1899&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [VWL5](https://www.filae.com/search?ln=Walter&ffn=Johann&mln=Spath&mfn=Theresia&sy=1859&ey=1900&yf=5&lon=8.23944&lat=48.7606&gid=2953504&fc=PPL&di=2892794&ri=2953481&pn=Baden-Baden%2C+District+de+Karlsruhe%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [VWL6](https://www.filae.com/search?ln=Walter&fn=Seraphina&ffn=Johann&mln=Sp%C3%A4th&mfn=Theresia&sy=1874&ey=1874&yf=5)
+
+### Une meilleure feuille pour rouler les cigares
+
+Le 25 février 1890, dans une fabrique de cigares de Gengenbach, 43 personnes sur 90 cessent le travail. Dix sont mineures. Le rapport de l’inspection des fabriques évoque la conduite du surveillant, la qualité du tabac et le salaire. Le mouvement dure encore début mai. La direction accepte d’augmenter le tarif à la pièce et de fournir une meilleure feuille pour envelopper le cigare. Le surveillant garde son emploi. Serafine fête ses seize ans en mars. Le rapport ne nomme aucun gréviste et ne permet pas de reconnaître avec certitude son atelier.
+
+Sources · [WSM1](https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/6714974) · [WSM2](https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/6714976) · [VWL9](https://digital.blb-karlsruhe.de/i3f/v20/9198740/169,610,1000,1170/full/0/default.jpg)
+
+### Chaque année, le 7 janvier
+
+Cinq anniversaires permettent de retrouver une date sans acte de naissance. Aux Brückenhäuser, Valentin Lehmann a 73 ans en 1950, 75 ans en 1952, puis 76, 77 et 78 ans. Chaque fois, la date conduit au 7 janvier 1877. En janvier 1952, deux journaux donnent le même anniversaire. Le quartier est bien celui de Serafine, épouse de Valentin Lehmann. Les rubriques ne nomment toutefois pas sa femme. Cette date reste donc à rapprocher du mariage du 8 octobre 1899.
+
+Sources · [WSM3](https://digital.blb-karlsruhe.de/i3f/v20/6364018/2180,1600,898,193/722,/0/default.jpg) · [WSM4](https://digital.blb-karlsruhe.de/i3f/v20/9196028/245,565,1233,588/full/0/default.jpg) · [WSM5](https://digital.blb-karlsruhe.de/i3f/v20/6401764/2030,1965,1063,403/full/0/default.jpg) · [WSM6](https://digital.blb-karlsruhe.de/i3f/v20/9197273/233,575,1240,495/full/0/default.jpg) · [WSM7](https://digital.blb-karlsruhe.de/i3f/v20/9198524/132,782,1114,493/full/0/default.jpg) · [WSM8](https://digital.blb-karlsruhe.de/i3f/v20/9199819/155,2570,1020,513/full/0/default.jpg) · [VWL9](https://digital.blb-karlsruhe.de/i3f/v20/9198740/169,610,1000,1170/full/0/default.jpg)
+
+### Le scieur, l’affûteur et le garde champêtre
+
+En 1927, un Valentin Lehmann, scieur, habite au 27 de la Hauptstraße. Le mari de Serafine est affûteur de scies. Le rapprochement des métiers est intéressant, mais vingt-sept ans séparent l’annuaire du portrait de Serafine. Un autre Valentin Lehmann est plus facile à distinguer. Ancien boucher et garde champêtre, il est mort le 10 juin 1943 à 77 ans. Quant au maître charron Josef Walter, domicilié au n° 17 des Brückenhäuser en 1927, son patronyme et son quartier ne suffisent pas à lui donner une place dans la famille.
+
+Sources · [WSM9](https://digital.blb-karlsruhe.de/i3f/v20/9016085/865,210,708,994/full/0/default.jpg) · [WSM10](https://digital.blb-karlsruhe.de/i3f/v20/6430547/1415,222,1075,721/full/0/default.jpg) · [WSM11](https://digital.blb-karlsruhe.de/i3f/v20/9016089/112,1940,793,628/full/0/default.jpg) · [VWL9](https://digital.blb-karlsruhe.de/i3f/v20/9198740/169,610,1000,1170/full/0/default.jpg) · [WSM3](https://digital.blb-karlsruhe.de/i3f/v20/6364018/2180,1600,898,193/722,/0/default.jpg)
+
+### Le prénom du fils et le nom de la mère
+
+À Berghaupten, les intentions de messe complètent parfois une famille en deux temps. Pour le 29 décembre 1952, la paroisse annonce un office pour Gottfried et Katharina Armbruster et leur fils Karl. Pour le 11 mars 1954, une autre annonce donne le nom de naissance de Katharina, Wußler. Le nom figure sur la même page que le portrait de Serafine Walter. On peut reconstituer ce foyer sans faire de Katharina une sœur d’Anne. Pour cela, il faudrait les noms de ses parents.
+
+Sources · [WSM14](https://digital.blb-karlsruhe.de/i3f/v20/9197237/2764,2219,1245,601/full/0/default.jpg) · [WSM15](https://digital.blb-karlsruhe.de/i3f/v20/9198740/2780,4615,1080,472/full/0/default.jpg) · [WSM28](https://digital.blb-karlsruhe.de/i3f/v20/9194656/2811,1550,1310,890/full/0/default.jpg) · [WSM29](https://digital.blb-karlsruhe.de/i3f/v20/9195459/2500,3125,1420,670/full/0/default.jpg) · [WSM16](https://digital.blb-karlsruhe.de/i3f/v20/9199981/2690,4800,1220,690/full/0/default.jpg) · [VWL8](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198740)
+
+### Où regarder sur la photo de la fanfare
+
+Sur la photographie de mai 1955 publiée le 30 juillet, partez de la droite au dernier rang. Le troisième musicien est Hermann Walter. Ses voisins Karl Kempf et Herbert Harter jouent comme lui du cor en mi bémol. Au milieu, Gerhard Brüderle tient la trompette et Eugen Brüderle le bugle. Au premier rang, Richard Brüderle joue de la clarinette. D’après son fils Otto, le chef porion Xaver Moritz a fondé la fanfare de Berghaupten en 1875. Les patronymes sont familiers. La légende ne donne aucun lien de parenté avec Rose.
+
+Sources · [WSM17](https://digital.blb-karlsruhe.de/i3f/v20/9200525/1010,1570,2010,1340/full/0/default.jpg) · [WSM18](https://digital.blb-karlsruhe.de/i3f/v20/9200525/304,1195,871,560/full/0/default.jpg) · [WSM19](https://digital.blb-karlsruhe.de/i3f/v20/9200525/305,2200,875,1154/full/0/default.jpg) · [WSM26](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9200525)
+
+### Cinquante ans à la cartonnerie
+
+En août 1955, le compte rendu du jubilé de la fanfare cite parmi les anciens Josef Wußler et Franz Karl Brüderle. Ils ne sont pas nommés sur la photographie. La presse donne aussi le parcours d’un Franz Karl Brüderle de Berghaupten, ouvrier depuis cinquante ans à la cartonnerie Albert Köhler en 1950. En 1953, lorsqu’il reçoit la croix fédérale du Mérite, on apprend qu’il conduit une machine de revêtement. Deux anniversaires situent au 27 juin 1884 la naissance d’un homme du même nom au village. Le lien entre l’ouvrier, le musicien et la famille d’Anne reste à établir.
+
+Sources · [WSM20](https://digital.blb-karlsruhe.de/i3f/v20/9200537/1910,1630,915,408/full/0/default.jpg) · [WSM27](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9200537) · [WSM21](https://digital.blb-karlsruhe.de/i3f/v20/9199126/1030,3100,994,502/full/0/default.jpg) · [WSM22](https://digital.blb-karlsruhe.de/i3f/v20/9200405/255,4325,920,477/full/0/default.jpg) · [WSM23](https://digital.blb-karlsruhe.de/i3f/v20/6397293/439,3762,1920,1820/full/0/default.jpg) · [WSM24](https://digital.blb-karlsruhe.de/i3f/v20/9197665/200,1055,1250,805/full/0/default.jpg) · [WSM25](https://digital.blb-karlsruhe.de/i3f/v20/9194310/190,645,1330,365/full/0/default.jpg) · [WSM17](https://digital.blb-karlsruhe.de/i3f/v20/9200525/1010,1570,2010,1340/full/0/default.jpg)
+
+### Le vigneron de la page 533
+
+Le 18 novembre 1861, le vigneron Josef Wüßler meurt à Ohlsbach. La table de Gengenbach renvoie à la page 533. Le nom de son épouse, Justina Armbruster, et l’âge du défunt, 62 ans, permettent de retrouver le marié du 10 novembre 1842, né le 7 janvier 1799. Il est enterré le 21 novembre. Les deux actes éclairent le sort d’un fils de Michael Wüßler et de Theresia Bauer.
+
+Sources · [JWO15](https://www.landesarchiv-bw.de/plink/?f=5-482264-521) · [JWO16](https://www.landesarchiv-bw.de/plink/?f=5-482264-525) · [JWO1](https://www.landesarchiv-bw.de/plink/?f=5-482261-245) · [JWO2](https://www.landesarchiv-bw.de/plink/?f=5-482261-249)
+
+### Deux dossiers se croisent en 1903
+
+À Fribourg, sous le numéro 7377 du tribunal de Gengenbach, le partage au nom de Joseph et Justina Wußler d’Ohlsbach couvre les années 1861 à 1903. Un autre dossier, le n° 7872, commence en 1903 au nom d’Elisabetha Wußler d’Ohlsbach. Le couple avait fait baptiser une Elisabeth le 16 novembre 1846. La liste des héritiers pourrait dire si c’est elle. La date de clôture d’un dossier ne donne pas à elle seule une date de décès.
+
+Sources · [JWO17](https://www.landesarchiv-bw.de/plink/?f=5-462095) · [JWO18](https://www.landesarchiv-bw.de/plink/?f=5-481086) · [JWO7](https://www.landesarchiv-bw.de/plink/?f=5-482262-29) · [JWO15](https://www.landesarchiv-bw.de/plink/?f=5-482264-521)
+
+### Écrire à la mairie en décembre 1939
+
+Le 10 décembre 1939, vingt jours avant l’annonce qui recherche Sophie, le journal indique où écrire aux services de Stiring-Wendel. Jusque-là répartis entre Chalais et Châteauneuf, les bureaux sont désormais réunis à Châteauneuf, en Charente. L’adresse est celle de la mairie. Dès le 21 septembre, le journal citait Yviers, Juignac et Saint-Martial parmi les communes d’accueil des habitants de Stiring-Wendel. Sur la même liste, Joussé se trouve en face de Merlebach. Pour savoir où Sophie a été accueillie, deux listes pourraient aider, celle des réfugiés de 1939 en 1 M 245 et celle des familles évacuées en 10 M 9. On ignore pour l’instant si les Rinner y figurent.
+
+Sources · [SRW2](https://kiosque.limedia.fr/ark:/79345/dm6bzmv6fm43kbrt/p3.item.r=Stiring) · [SRW1](https://kiosque.limedia.fr/ark:/79345/dwjxnmh8blskvz1n/p3.item.r=Rinner) · [SRW3](https://sup.sorbonne-universite.fr/commerce-file/6975/download#page=66) · [SRW6](https://kiosque.limedia.fr/ark:/79345/d5mpjp7kv8bc72qj/p3.item.r=Stiring)
+
+### Une naissance à vérifier à Stiring-Wendel
+
+Hildegarde Marianne Rinner est née le 26 février 1937 à Stiring-Wendel et morte le 19 janvier 2022 à Freyming-Merlebach. La date de naissance tombe entre le mariage de Sophie en 1932 et l’annonce de 1939. Mais les journaux citent aussi un Eugène Rinner, employé des mines à Stiring, décoré de la médaille de vermeil de la Reconnaissance française en 1929. Plusieurs Rinner sont donc à distinguer. L’index des décès ne donne pas les parents d’Hildegarde.
+
+Sources · [SRW4](https://deces.matchid.io/id/ZUSwJtfC71LS) · [SRW1](https://kiosque.limedia.fr/ark:/79345/dwjxnmh8blskvz1n/p3.item.r=Rinner) · [MKP14](https://kiosque.limedia.fr/ark:/79345/dp110mdz84173h41/p5.item.r=Rinner) · [SRW5](https://kiosque.limedia.fr/ark:/79345/dhrz0wjdkfg89875/p3.item.r=Rinner)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
