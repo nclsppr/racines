@@ -1658,8 +1658,9 @@
 1 NOTE Père probable d’Émile. Son père déclare la naissance de Johann à sept heures du matin et signe Leidinger. Au mariage de 1904, Jean signe avec un y. Son matricule 538 le décrit blond aux yeux bleus, mesurant 1,67 m. Dans le détai
 2 CONC l des services, la mention « père de 7 enfants vivants » précise pourquoi il passe à la classe de mobilisation 1893. Ses obligations militaires prennent fin le 10 novembre 1928. Aucun prénom d’enfant ne figure sur la fiche. Un fi
 2 CONC ls Johann naît en août 1904. En février 1931, le Journal officiel cite Jean Leidinger comme mari de Marguerite Mohr à Freyming. Le Messin reproduit la mention du couple et de ses sept enfants le 14 février. Au mariage il habite déj
-2 CONC à Sainte-Marie-aux-Chênes, comme Margareta. Le 20 juin se lit en marge de la naissance de Johann. Le relevé de Mickael Vogt donne l’année 1957 et situe la mort dans l’actuelle Freyming-Merlebach. Pour retrouver son employeur, o
-2 CONC n peut chercher les deux orthographes dans les registres de paie des mines de fer et les registres de secours. Les inventaires ne le citent pas personnellement.
+2 CONC à Sainte-Marie-aux-Chênes, comme Margareta. Sur l’acte de naissance de Johann, la mention du décès porte « vingt juin ». La fin de l’année se lit mieux sous la date du greffe. La lecture proposée, 1957, rejoint celle de Micka
+2 CONC el Vogt. Le nom de la commune paraît être Freyming et reste à vérifier. Pour retrouver son employeur, on peut chercher les deux orthographes dans les registres de paie des mines de fer et les registres de secours. Les inventaires n
+2 CONC e le citent pas personnellement.
 1 SOUR @SJ31F41@
 1 SOUR @SLMP19@
 1 SOUR @SJ31F38@
@@ -1704,6 +1705,8 @@
 1 SOUR @SSEL2@
 1 SOUR @SSEL3@
 1 SOUR @SSEL4@
+1 SOUR @SJML1@
+1 SOUR @SLF2@
 0 @I25@ INDI
 1 NAME Marguerite /MOHR/
 2 GIVN Marguerite
@@ -1892,7 +1895,8 @@
 2 CONC ° 61 du 1ᵉʳ juillet 1952 à Merlebach est inscrit sous Anne Walter et sous Anne Wussler. Le 19 juillet, deux journaux annoncent à Berghaupten une messe pour Anna Walter née Wußler, morte en Lorraine. Le nom Wussler permet de retro
 2 CONC uver le mariage de Rose avec Émile Pierre Leydinger et les mariages de Sophie et d’Anne Marie. Le nom Bruder de l’arbre Thisse ne donne pas les mêmes résultats. Il reste à vérifier la filiation sur un acte complet avant d’attr
 2 CONC ibuer ce décès à la mère de Rose. Une Anna Wüssler, fille de Joseph Wüßler et Theresia Brüderle, est signalée à Berghaupten en 1882. Aucun document consulté ne relie encore les deux femmes avec certitude. À Berghaupten, l’a
-2 CONC cte du 19 août 1867 donne les parents de Joseph et de Theresia. Leurs deux premières filles retrouvées ont été baptisées en 1868 et 1869.
+2 CONC cte du 19 août 1867 donne les parents de Joseph et de Theresia. Leurs deux premières filles retrouvées ont été baptisées en 1868 et 1869. À Merlebach, le patronyme est aussi porté par Therese, mère de Frieda en 1914. Si Anne e
+2 CONC t Therese sont les deux filles de la famille de Berghaupten nées en 1882 et 1885, Frieda serait une cousine de Rose. Il manque la filiation des deux femmes pour le dire.
 1 SOUR @SBLB16@
 1 SOUR @SBLB17@
 1 SOUR @SWUS2@
@@ -1932,6 +1936,10 @@
 1 SOUR @SBAW13@
 1 SOUR @SBAW14@
 1 SOUR @SKWA1@
+1 SOUR @SFRD1@
+1 SOUR @SFRD2@
+1 SOUR @SFRD3@
+1 SOUR @SFRD5@
 0 @I28@ INDI
 1 NAME Jean-Baptiste /CROUVOISIER/
 2 GIVN Jean-Baptiste
@@ -65174,12 +65182,21 @@
 2 SOUR @SBAW17@
 2 SOUR @SBAW14@
 2 SOUR @SBLB27@
+2 SOUR @SFRD1@
+2 SOUR @SFRD2@
 1 FAMC @F969316@
 2 STAT challenged
-1 NOTE Un relevé de 1885 redonne le prénom de Theresia, porté par la fille du couple morte en 1869.
+1 ASSO @I969736@
+2 RELA Identité possible
+2 SOUR @SFRD2@
+2 SOUR @SBAW17@
+1 NOTE Un relevé de 1885 redonne le prénom de Theresia, porté par la fille du couple morte en 1869. En mars 1914, elle aurait 28 ou 29 ans. La mère de Frieda Wußler à Merlebach se prénomme Therese. L’avis du greffe ne donne ni son âg
+2 CONC e ni sa commune d’origine.
 1 SOUR @SBAW17@
 1 SOUR @SBAW14@
 1 SOUR @SBLB27@
+1 SOUR @SFRD1@
+1 SOUR @SFRD2@
 0 @I969361@ INDI
 1 NAME Katharina /WÜSSLER/
 2 GIVN Katharina
@@ -66135,7 +66152,6 @@
 2 SURN ZOPF
 1 SEX F
 1 FAMC @F969326@
-2 STAT challenged
 1 ASSO @I969665@
 2 RELA Filleule
 2 SOUR @SWHK72@
@@ -66152,8 +66168,8 @@
 2 RELA Filleule
 2 SOUR @SAMW276@
 1 FAMS @F969318@
-1 NOTE Le nom est aussi écrit Zapf. Le mariage nomme Josef et Catharina. La lecture Kranz pour la mère repose sur la comparaison avec les baptêmes du village et le mariage de Franziska. À Ohlsbach, elle tient cinq filles d’Andreas Wüßle
-2 CONC r et de Franziska Zapf sur les fonts. Le curé l’identifie chaque fois par le nom de son mari à Berghaupten.
+1 NOTE Le nom est aussi écrit Zapf. Le nom de sa mère, Catharina Kranz, se lit à la fin de la ligne du mariage en 1832. Sur le feuillet suivant, le mariage de son frère Michael porte le même nom. L’autre Maria Anna Zapf, mariée en 182
+2 CONC 5 à Michael Brüderle, a pour parents Mathias et Maria Anna Ehret. À Ohlsbach, elle tient cinq filles d’Andreas Wüßler et de Franziska Zapf sur les fonts. Le curé l’identifie chaque fois par le nom de son mari à Berghaupten.
 1 SOUR @SAWZ1@
 1 SOUR @SAWZ2@
 1 SOUR @SAWZ3@
@@ -66172,6 +66188,10 @@
 1 SOUR @SAMW60@
 1 SOUR @SAMW275@
 1 SOUR @SAMW276@
+1 SOUR @SAWZ31@
+1 SOUR @SAWZ32@
+1 SOUR @SRHG211@
+1 SOUR @SRHG161@
 0 @I969402@ INDI
 1 NAME Franz Joseph /BRÜDERLE/
 2 GIVN Franz Joseph
@@ -66189,12 +66209,15 @@
 2 SOUR @SAWZ17@
 2 SOUR @SAWZ3@
 2 SOUR @SWFB6@
+2 SOUR @SKZP8@
+2 SOUR @SKZP10@
 1 BURI
 2 DATE 26 FEB 1814
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SRHG278@
 1 FAMS @F969325@
-1 NOTE Son décès, six jours après celui de sa femme, donne ses deux prénoms. À la naissance de Johannes Evangelista, Josef signe au bas du registre. Le parrain de Franz Carl en 1841 est présenté comme fils du défunt Josef.
+1 NOTE Son décès, six jours après celui de sa femme, donne ses deux prénoms. À la naissance de Johannes Evangelista, Josef signe au bas du registre. Le parrain de Franz Carl en 1841 est présenté comme fils du défunt Josef. Au baptême d
+2 CONC e Franz Michael, en septembre 1812, le curé le dit bourgeois et journalier.
 1 SOUR @SRHG278@
 1 SOUR @SRHG238@
 1 SOUR @SAWZ7@
@@ -66202,6 +66225,8 @@
 1 SOUR @SAWZ17@
 1 SOUR @SAWZ3@
 1 SOUR @SWFB6@
+1 SOUR @SKZP8@
+1 SOUR @SKZP10@
 0 @I969403@ INDI
 1 NAME Maria Anna /ZAPF/
 2 GIVN Maria Anna
@@ -66216,13 +66241,16 @@
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SRHG278@
 1 FAMS @F969325@
-1 NOTE Morte à 50 ans, inhumée le 20 février. Mère de Johannes Evangelista et du charron Josef. Le même nom apparaît, moins lisible, dans le premier mariage de Carl.
+1 NOTE Morte à 50 ans, inhumée le 20 février. Mère de Johannes Evangelista et du charron Josef. Le même nom apparaît, moins lisible, dans le premier mariage de Carl. Au baptême de Franz Michael en 1812, les deux mêmes parents apparaisse
+2 CONC nt avec les mêmes parrain et marraine qu’en 1810.
 1 SOUR @SRHG278@
 1 SOUR @SRHG164@
 1 SOUR @SAWZ15@
 1 SOUR @SAWZ17@
 1 SOUR @SAWZ7@
 1 SOUR @SWFB6@
+1 SOUR @SKZP8@
+1 SOUR @SKZP10@
 0 @I969404@ INDI
 1 NAME Johannes Evangelista /BRÜDERLE/
 2 GIVN Johannes Evangelista
@@ -66241,9 +66269,11 @@
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SAWZ15@
 1 FAMC @F969325@
-1 NOTE Baptisé à seize heures. Le parrain Matthias Walter et le père Josef signent sur la même page.
+1 NOTE Baptisé à seize heures. Le parrain Matthias Walter et le père Josef signent sur la même page. En septembre 1812, Mathias Walter et Franziska Schappacher, épouse de Johann Armbruster, sont de nouveau parrain et marraine pour son frè
+2 CONC re Franz Michael.
 1 SOUR @SAWZ15@
 1 SOUR @SAWZ16@
+1 SOUR @SKZP8@
 0 @I969405@ INDI
 1 NAME Josef /BRÜDERLE/
 2 GIVN Josef
@@ -66289,14 +66319,29 @@
 2 SOUR @SAWZ29@
 2 SOUR @SAWZ31@
 2 SOUR @SWFB4@
+2 SOUR @SAWZ1@
+2 SOUR @SAWZ2@
+2 SOUR @SRHG211@
+2 SOUR @SKZP2@
+2 SOUR @SKZP3@
+2 SOUR @SKZP6@
+2 SOUR @SKZP16@
 1 FAMS @F969326@
-1 NOTE Le décès d’un veuf du même nom à l’Oberthal en 1837 ne précise pas le nom de sa femme.
+1 NOTE Le décès d’un veuf du même nom à l’Oberthal en 1837 ne précise pas le nom de sa femme. Le cultivateur homonyme mort en juillet 1824 était déjà veuf. Katharina est encore en vie cette année-là. Le décès de Philipp en janvi
+2 CONC er 1826 donne le nom des deux parents. En juin 1843, le curé de Gengenbach indique qu’il est déjà décédé au mariage de sa fille Catharina.
 1 SOUR @SAWZ13@
 1 SOUR @SAWZ14@
 1 SOUR @SAWZ23@
 1 SOUR @SAWZ29@
 1 SOUR @SAWZ31@
 1 SOUR @SWFB4@
+1 SOUR @SAWZ1@
+1 SOUR @SAWZ2@
+1 SOUR @SRHG211@
+1 SOUR @SKZP2@
+1 SOUR @SKZP3@
+1 SOUR @SKZP6@
+1 SOUR @SKZP16@
 0 @I969407@ INDI
 1 NAME Katharina /KRANZ/
 2 GIVN Katharina
@@ -66311,27 +66356,44 @@
 2 SOUR @SAWZ14@
 2 SOUR @SAWZ23@
 2 SOUR @SAWZ29@
+2 SOUR @SAWZ1@
+2 SOUR @SAWZ2@
+2 SOUR @SRHG211@
+2 SOUR @SKZP6@
+2 SOUR @SKZP16@
 1 FAMS @F969326@
-1 NOTE Morte à 59 ans. Le mariage de Franziska confirme cinq ans plus tard que sa mère est déjà décédée.
+1 NOTE Morte à 59 ans. Le mariage de Franziska confirme cinq ans plus tard que sa mère est déjà décédée. Son nom se retrouve aussi aux mariages de Johannes, de Maria Anna et de Michael. Le nom de Katharina figure aussi au décès de Phil
+2 CONC ipp, treize ans, en 1826. À Gengenbach en 1843, le prêtre écrit son prénom avec un C.
 1 SOUR @SAWZ31@
 1 SOUR @SAWZ32@
 1 SOUR @SAWZ13@
 1 SOUR @SAWZ14@
 1 SOUR @SAWZ23@
 1 SOUR @SAWZ29@
+1 SOUR @SAWZ1@
+1 SOUR @SAWZ2@
+1 SOUR @SRHG211@
+1 SOUR @SKZP6@
+1 SOUR @SKZP16@
 0 @I969408@ INDI
 1 NAME Bernardus /ZAPF/
 2 GIVN Bernardus
 2 SURN ZAPF
 1 SEX M
+1 BIRT
+2 DATE 1 JAN 1810
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ13@
+2 SOUR @SKZP18@
 1 BAPM
 2 DATE 1 JAN 1810
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SAWZ13@
 1 FAMC @F969326@
-1 NOTE Le curé donne son nom en latin au baptême du 1ᵉʳ janvier 1810.
+1 NOTE Après les noms de Joseph Zapf et de Katharina Kranz, le curé précise en latin que leur fils est né le jour même du baptême.
 1 SOUR @SAWZ13@
 1 SOUR @SAWZ14@
+1 SOUR @SKZP18@
 0 @I969409@ INDI
 1 NAME Magdalena /ZAPF/
 2 GIVN Magdalena
@@ -66382,7 +66444,7 @@
 2 SOUR @SAWZ29@
 1 FAMS @F969330@
 1 NOTE Âgée de 26 ans au mariage. La marraine qu’on lit encore célibataire en 1835 est donnée quelques années plus tard comme épouse d’Andreas Wüßler. Son nom accompagne ceux de Theresia, Franziska, Carolina, Euphrosina, Justina e
-2 CONC t Veronica dans les registres d’Ohlsbach. En 1844 elle est la marraine de Franziska Brüderle.
+2 CONC t Veronica dans les registres d’Ohlsbach. En 1844 elle est la marraine de Franziska Brüderle. Les mariages de 1832 et de 1836 donnent les mêmes parents à Maria Anna et à Franziska.
 1 SOUR @SAWZ29@
 1 SOUR @SAWZ30@
 1 SOUR @SAWZ19@
@@ -66396,6 +66458,8 @@
 1 SOUR @SAMW275@
 1 SOUR @SAMW276@
 1 SOUR @SAWZ33@
+1 SOUR @SAWZ1@
+1 SOUR @SAWZ2@
 0 @I969412@ INDI
 1 NAME Andreas /WÜSSLER/
 2 GIVN Andreas
@@ -66683,9 +66747,18 @@
 2 SOUR @SLMW13@
 2 SOUR @SLMW30@
 2 SOUR @SLMF10@
+2 SOUR @SFRD2@
+2 SOUR @SFRD4@
+1 ASSO @I969738@
+2 RELA Identité possible
+2 SOUR @SFRD2@
+2 SOUR @SPXR1@
+2 SOUR @SPXR3@
+2 SOUR @SLMW6@
 1 FAMS @F969335@
 1 NOTE Adolf dans le journal de Bade. Il quitte Berghaupten en 1912, lorsque la mine du village ne donne plus de travail. Il périt avec son fils au puits Reumaux. L’âge donné dans le journal et un relevé de naissance orientent vers les an
-2 CONC nées 1870. Aucun acte ne donne encore sa date de naissance exacte.
+2 CONC nées 1870. Aucun acte ne donne encore sa date de naissance exacte. Un autre document donne une adresse à vérifier. En juin 1914, le mineur Adolph Lehmann, domicilié au 40 Langestr. à Merlebach, représente Frieda Wußler. Le nom d
+2 CONC e son épouse ne figure pas dans cet avis.
 1 SOUR @SPXR1@
 1 SOUR @SPXR2@
 1 SOUR @SPXR3@
@@ -66696,6 +66769,8 @@
 1 SOUR @SLMW13@
 1 SOUR @SLMW30@
 1 SOUR @SLMF10@
+1 SOUR @SFRD2@
+1 SOUR @SFRD4@
 0 @I969431@ INDI
 1 NAME Françoise /WUSSLER/
 2 GIVN Françoise
@@ -66712,7 +66787,7 @@
 2 SOUR @SLMW29@
 1 FAMS @F969335@
 1 NOTE Les mariages de ses enfants et le décès de Berthe livrent son nom. La Franziska Lehmann née Wußler dont le village de Berghaupten commémore la mort en février 1952 pourrait être cette mère de famille. On ignore encore si elle es
-2 CONC t la fille de Joseph Wüßler et de Theresia Brüderle baptisée en 1871.
+2 CONC t la fille de Joseph Wüßler et de Theresia Brüderle baptisée en 1871. Pour savoir si le tuteur de Frieda est son mari, il faudrait retrouver l’adresse du ménage Lehmann en 1914.
 1 SOUR @SLMW6@
 1 SOUR @SLMW13@
 1 SOUR @SLMW29@
@@ -66724,6 +66799,8 @@
 1 SOUR @SLMW3@
 1 SOUR @SLMW26@
 1 SOUR @SBAW3@
+1 SOUR @SFRD2@
+1 SOUR @SMIB2@
 0 @I969432@ INDI
 1 NAME Berthe /LEHMANN/
 2 GIVN Berthe
@@ -70252,9 +70329,13 @@
 2 SOUR @SGWB6@
 2 SOUR @SKWA3@
 2 SOUR @SAWZ31@
+2 SOUR @SAWZ1@
+2 SOUR @SAWZ2@
+2 SOUR @SKZP1@
 1 FAMC @F969326@
 1 FAMS @F969397@
-1 NOTE Fils de Josef Zapf et de Katharina Kranz. Sa femme Franziska Biedermann est nommée à la naissance et au mariage de leur fils. Il meurt en mai 1834, avant la naissance de sa fille Francisca.
+1 NOTE Fils de Josef Zapf et de Katharina Kranz. Sa femme Franziska Biedermann est nommée à la naissance et au mariage de leur fils. Il meurt en mai 1834, avant la naissance de sa fille Francisca. Un autre Michael Zapf, fils de Mathias, est p
+2 CONC arrain de Franziska Walter en 1817.
 1 SOUR @SRHG180@
 1 SOUR @SRHG181@
 1 SOUR @SRHG269@
@@ -70263,6 +70344,9 @@
 1 SOUR @SGWB6@
 1 SOUR @SKWA3@
 1 SOUR @SAWZ31@
+1 SOUR @SAWZ1@
+1 SOUR @SAWZ2@
+1 SOUR @SKZP1@
 0 @I969619@ INDI
 1 NAME Franziska /BIEDERMANN/
 2 GIVN Franziska
@@ -71707,6 +71791,195 @@
 1 NOTE Le même nom accompagne celui d’Ursula Baier aux baptêmes des deux enfants de Joseph Wüßler et Justina Armbruster.
 1 SOUR @SJWO3@
 1 SOUR @SJWO7@
+0 @I969736@ INDI
+1 NAME Therese /WUẞLER/
+2 GIVN Therese
+2 SURN WUẞLER
+1 SEX F
+1 ASSO @I969360@
+2 RELA Identité possible
+2 SOUR @SFRD2@
+2 SOUR @SBAW17@
+1 FAMS @F969424@
+1 NOTE Le greffe de Forbach la nomme comme mère de Frieda, née à Merlebach. La ressemblance avec le prénom de Theresia, baptisée à Berghaupten en 1885, invite à chercher le nom des parents dans les deux communes.
+1 SOUR @SFRD1@
+1 SOUR @SFRD2@
+1 SOUR @SFRD3@
+1 SOUR @SBAW17@
+0 @I969737@ INDI
+1 NAME Frieda /WUẞLER/
+2 GIVN Frieda
+2 SURN WUẞLER
+1 SEX F
+1 BIRT
+2 DATE 1 MAR 1914
+2 PLAC Merlebach
+2 SOUR @SFRD2@
+2 SOUR @SFRD1@
+1 FAMC @F969424@
+1 ASSO @I969738@
+2 RELA Tuteur
+2 SOUR @SFRD1@
+2 SOUR @SFRD2@
+1 NOTE L’avis du greffe donne deux fois la date du 1ᵉʳ mars. Le mineur Adolph Lehmann représente Frieda comme tuteur. La table des naissances consultée ne permet pas de lui attribuer un numéro d’acte.
+1 SOUR @SFRD1@
+1 SOUR @SFRD2@
+1 SOUR @SFRD3@
+1 SOUR @SFRD8@
+1 SOUR @SFRD9@
+0 @I969738@ INDI
+1 NAME Adolph /LEHMANN/
+2 GIVN Adolph
+2 SURN LEHMANN
+1 SEX M
+1 OCCU Mineur
+2 SOUR @SFRD1@
+2 SOUR @SFRD2@
+2 SOUR @SFRD4@
+2 SOUR @SPXR1@
+2 SOUR @SPXR3@
+2 SOUR @SLMW6@
+1 ASSO @I969737@
+2 RELA Pupille
+2 SOUR @SFRD1@
+2 SOUR @SFRD2@
+1 ASSO @I969430@
+2 RELA Identité possible
+2 SOUR @SFRD2@
+2 SOUR @SPXR1@
+2 SOUR @SPXR3@
+2 SOUR @SLMW6@
+1 NOTE Tuteur de Frieda Wußler en juin 1914. Son domicile est au 40 Langestr. à Merlenbach, nom de Merlebach dans l’avis. Il pourrait s’agir du mari de Françoise Wussler, lui aussi mineur à Merlebach.
+1 SOUR @SFRD1@
+1 SOUR @SFRD2@
+1 SOUR @SFRD4@
+1 SOUR @SPXR1@
+1 SOUR @SPXR3@
+1 SOUR @SLMW6@
+0 @I969739@ INDI
+1 NAME Johannes /ZAPF/
+2 GIVN Johannes
+2 SURN ZAPF
+1 SEX M
+1 FAMC @F969326@
+1 FAMS @F969425@
+1 NOTE Le 19 mai 1828 à huit heures, il épouse Maria Anna Dorner. L’acte le dit fils de Joseph Zapf et de Katharina Kranz. Martin et Joseph Zapf sont témoins. Le curé ne précise pas leur lien avec les mariés.
+1 SOUR @SRHG211@
+1 SOUR @SBGE3@
+1 SOUR @SAWZ1@
+1 SOUR @SAWZ2@
+1 SOUR @SKZP13@
+0 @I969740@ INDI
+1 NAME Maria Anna /DORNER/
+2 GIVN Maria Anna
+2 SURN DORNER
+1 SEX F
+1 FAMC @F969426@
+1 FAMS @F969425@
+1 NOTE Épouse de Johannes Zapf. Le curé indique que ses deux parents sont déjà morts en mai 1828. Sa mère et son époux portent le nom de Zapf.
+1 SOUR @SRHG211@
+0 @I969741@ INDI
+1 NAME Johannes /DORNER/
+2 GIVN Johannes
+2 SURN DORNER
+1 SEX M
+1 FAMS @F969426@
+1 NOTE Déjà décédé lors des noces de sa fille Maria Anna en 1828.
+1 SOUR @SRHG211@
+0 @I969742@ INDI
+1 NAME Theresia /ZAPF/
+2 GIVN Theresia
+2 SURN ZAPF
+1 SEX F
+1 FAMS @F969426@
+1 NOTE Mère de Maria Anna Dorner. Elle est déjà décédée le 19 mai 1828. Sa parenté éventuelle avec les autres Zapf de Berghaupten reste à établir.
+1 SOUR @SRHG211@
+0 @I969743@ INDI
+1 NAME Philipp /ZAPF/
+2 GIVN Philipp
+2 SURN ZAPF
+1 SEX M
+1 BIRT
+2 DATE JUL 1812
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKZP4@
+2 SOUR @SKZP5@
+2 SOUR @SKZP12@
+1 DEAT
+2 DATE 30 JAN 1826
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKZP6@
+2 SOUR @SKZP7@
+1 BURI
+2 DATE 2 FEB 1826
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKZP6@
+1 FAMC @F969326@
+1 NOTE Philipp dans la table des naissances, Pilip dans le registre des décès. En juillet 1812, le jour de la naissance est difficile à lire. Il meurt à treize ans, le 30 janvier à vingt-trois heures. L’acte nomme ses parents Joseph Zap
+2 CONC f et Katharina Kranz. Il est inhumé le 2 février à neuf heures.
+1 SOUR @SKZP6@
+1 SOUR @SKZP7@
+1 SOUR @SKZP4@
+1 SOUR @SKZP5@
+1 SOUR @SKZP12@
+0 @I969744@ INDI
+1 NAME Franz Michael /BRÜDERLE/
+2 GIVN Franz Michael
+2 SURN BRÜDERLE
+1 SEX M
+1 BIRT
+2 DATE SEP 1812
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKZP8@
+2 SOUR @SKZP9@
+1 DEAT
+2 DATE 5 OCT 1812
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKZP10@
+2 SOUR @SKZP11@
+1 BAPM
+2 DATE SEP 1812
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKZP8@
+1 BURI
+2 DATE 7 OCT 1812
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKZP10@
+1 FAMC @F969325@
+1 NOTE Deux prénoms à la naissance et un seul au décès. Le 16 septembre paraît le jour le plus probable. L’âge de quatorze jours inscrit au décès du petit Michael ne concorde pas exactement. Le curé l’inhume le 7 octobre.
+1 SOUR @SKZP8@
+1 SOUR @SKZP9@
+1 SOUR @SKZP10@
+1 SOUR @SKZP11@
+1 SOUR @SAWZ15@
+0 @I969745@ INDI
+1 NAME Catharina /ZAPF/
+2 GIVN Catharina
+2 SURN ZAPF
+1 SEX F
+1 BIRT
+2 DATE 15 FEB 1796
+2 SOUR @SKZP16@
+1 FAMC @F969326@
+1 FAMS @F969427@
+1 NOTE Le mariage n° 18 donne sa date de naissance et nomme son père, Joseph Zapf, bourgeois et journalier à Berghaupten, ainsi que sa mère Catharina Kranz. Ils sont déjà morts en juin 1843.
+1 SOUR @SKZP16@
+1 SOUR @SKZP17@
+1 SOUR @SAWZ31@
+1 SOUR @SAWZ29@
+0 @I969746@ INDI
+1 NAME Joseph /SUHM/
+2 GIVN Joseph
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 16 APR 1798
+2 SOUR @SKZP16@
+1 FAMS @F969427@
+1 NOTE Veuf à Oberdorf, il se remarie le 1ᵉʳ juin 1843 avec Catharina Zapf. Leurs dates de naissance se lisent dans le corps du mariage.
+1 SOUR @SKZP16@
+1 SOUR @SKZP17@
+1 SOUR @SKZP19@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -88044,7 +88317,10 @@
 1 CHIL @I969400@
 1 CHIL @I969404@
 1 CHIL @I969405@
+1 CHIL @I969744@
 1 SOUR @SAWZ15@
+1 SOUR @SKZP8@
+1 SOUR @SKZP10@
 1 SOUR @SAWZ17@
 1 SOUR @SWFB6@
 0 @F969326@ FAM
@@ -88057,6 +88333,14 @@
 1 CHIL @I969411@
 1 CHIL @I969618@
 1 CHIL @I969657@
+1 CHIL @I969739@
+1 CHIL @I969743@
+1 CHIL @I969745@
+1 SOUR @SAWZ1@
+1 SOUR @SAWZ2@
+1 SOUR @SRHG211@
+1 SOUR @SKZP6@
+1 SOUR @SKZP16@
 1 SOUR @SAWZ13@
 1 SOUR @SAWZ14@
 1 SOUR @SAWZ23@
@@ -89165,6 +89449,36 @@
 1 HUSB @I969686@
 1 CHIL @I969685@
 1 SOUR @SJWO1@
+0 @F969424@ FAM
+1 WIFE @I969736@
+1 CHIL @I969737@
+1 SOUR @SFRD1@
+1 SOUR @SFRD2@
+0 @F969425@ FAM
+1 HUSB @I969739@
+1 WIFE @I969740@
+1 MARR
+2 DATE 19 MAY 1828
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG211@
+2 SOUR @SBGE3@
+1 SOUR @SRHG211@
+1 SOUR @SBGE3@
+0 @F969426@ FAM
+1 HUSB @I969741@
+1 WIFE @I969742@
+1 CHIL @I969740@
+1 SOUR @SRHG211@
+0 @F969427@ FAM
+1 HUSB @I969746@
+1 WIFE @I969745@
+1 MARR
+2 DATE 1 JUN 1843
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SKZP16@
+2 SOUR @SKZP17@
+1 SOUR @SKZP16@
+1 SOUR @SKZP17@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -91133,6 +91447,8 @@
 1 SOUR @SSEL2@
 1 SOUR @SSEL3@
 1 SOUR @SSEL4@
+1 SOUR @SJML1@
+1 SOUR @SLF2@
 1 SOUR @SMND1@
 1 SOUR @SMND4@
 1 SOUR @SMND2@
@@ -91247,6 +91563,10 @@
 1 SOUR @SBAW13@
 1 SOUR @SBAW14@
 1 SOUR @SKWA1@
+1 SOUR @SFRD1@
+1 SOUR @SFRD2@
+1 SOUR @SFRD3@
+1 SOUR @SFRD5@
 0 @F14@ FAM
 1 HUSB @I28@
 1 WIFE @I29@
@@ -101614,13 +101934,13 @@
 1 TITL AD Moselle • Freyming, table des naissances de 1903 à 1912, lettre W · 9 NUM /8E243, vue 129
 1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/129
 0 @SLY20@ SOUR
-1 TITL AD Moselle • Sainte-Marie-aux-Chênes, naissances de Johann, n° 32, Karl Jakob, n° 5, Anna, n° 16 et Ludwig Leydinger, n° 66 · 9 NUM /8E612, vue 74, en bas à droite
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, naissances de Johann, n° 32, Karl Jakob, n° 5, Anna, n° 16 et Ludwig Leydinger, n° 66 · 9 NUM /8E612, vue 74, en bas à droite · Albert, 27 juillet 1907, n° 40, à gauche
 1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74
 0 @SLY21@ SOUR
 1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1893 à 1902, lettre L, vue 59
 1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/59
 0 @SLY22@ SOUR
-1 TITL AD Moselle • Roncourt, table des naissances, Franz Adam Leydinger, 24 août 1908, n° 15, vue 48
+1 TITL AD Moselle • Roncourt, table des naissances, Franz Adam Leydinger, 24 août 1908, n° 15, vue 48 · Lucian Emil Halter, 29 mai 1907, n° 4 à droite
 1 NOTE https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48
 0 @SLY23@ SOUR
 1 TITL AD Moselle • Sainte-Marie-aux-Chênes, mariage Johann Leydinger et Margareta Mohr, 2 janvier 1904, n° 1, vue 57
@@ -105999,7 +106319,7 @@
 1 TITL AD Moselle • Roncourt, table des naissances de 1903 à 1912, vue 49, lettre M
 1 NOTE https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/49
 0 @SLY108@ SOUR
-1 TITL AD Moselle • Roncourt, table des naissances de 1903 à 1912, vue 50, suite de la table
+1 TITL AD Moselle • Roncourt, table des naissances de 1903 à 1912, vue 50, suite de la table · Friedrich Zimmer, 23 décembre 1907, n° 13 à gauche
 1 NOTE https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/50
 0 @SLY109@ SOUR
 1 TITL AD Moselle • Metz, table des naissances de 1903 à 1912, vue 178, lettres Lei
@@ -112288,10 +112608,10 @@
 1 TITL Stadtarchiv Saarbrücken • Mariages d’Ensheim, 1901 à juin 1938, p. 23–24 · de Walter, Alexius à Walter, Wilhelm
 1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349922.pdf#page=23
 0 @SAWZ1@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, 9 juillet 1832, mariage n° 5 de Carl Brüderle, veuf, avec Maria Anna Zopf, à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, 9 juillet 1832, mariage n° 5 de Carl Brüderle, veuf, avec Maria Anna Zopf, à droite · parents de Maria Anna, Josef et Catharina Kranz
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-48
 0 @SAWZ2@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariages de 1832, première ligne de la table, à gauche
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, à gauche la table des mariages de 1832, à droite le mariage de Michael Zapf et Francisca Biedermann du 7 janvier 1833, n° 1
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-49
 0 @SAWZ3@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, Franz Carl Brüderle, né le 16 février 1841 et baptisé le 17, n° 4, p. 139, à droite
@@ -112696,7 +113016,7 @@
 1 TITL Insee via Acte-Décès • Metz-Tessy, décès d’Angèle Liliane Leydinger, 23 avril 2015, n° 314
 1 NOTE https://www.acte-deces.fr/acte-de-deces-metz-tessy-2015
 0 @SAWZ13@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1613, Berghaupten, 1er janvier 1810, baptême de Bernardus, p. 517, en bas à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1613, Berghaupten, 1er janvier 1810, naissance et baptême de Bernardus, p. 517, en bas à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-43
 0 @SAWZ14@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, 21 mars 1815, naissance de Magdalena, au milieu de la page de droite
@@ -113955,7 +114275,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table de 1841, n° 38, Theresia Walter, p. 154, première ligne de la dernière colonne
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-49
 0 @SBLB8@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariage de Joseph Walter et Agnes Schmid le 31 août 1818, p. 3, à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariage de Joseph Walter et Agnes Schmid le 31 août 1818, p. 3, à droite · à gauche, union de Philipp Walter et de Magdalena Zapf le 17 août 1818
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-17
 0 @SBLB9@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Josef Walter le 6 octobre 1831, n° 24, à droite
@@ -118628,7 +118948,7 @@
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Magdalena Biedermann en août 1817, p. 6 à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-30
 0 @SRHG85@ SOUR
-1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1817, Biedermann et Armbruster, et baptême de Martin Lienhard le 12 novembre, p. 8
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1817, Biedermann et Armbruster, et baptême de Martin Lienhard le 12 novembre, p. 8 · table à W, Franziska Walter en 1817
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-31
 0 @SRHG86@ SOUR
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1819, Biedermann et Armbruster
@@ -118844,7 +119164,8 @@
 1 TITL Annuaire d’Offenburg • 1929, VIII, p. 3, responsables communaux et comité des citoyens
 1 NOTE https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/9005127
 0 @SRHG161@ SOUR
-1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, mariage de Joseph Brüderle et Franziska Walter le 24 novembre 1825, n° 9 p. 19, au-dessus de la table
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, mariage de Joseph Brüderle et Franziska Walter le 24 novembre 1825, n° 9 p. 19, au-dessus de la table · mariage de Michael Brüderle et de Maria Anna Zapf, 23 novembre 1825, n° 8
+2 CONC , en haut à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-35
 0 @SRHG162@ SOUR
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, mariage de Johannes Biedermann et Maria Anna Walter le 18 septembre 1826, n° 3 p. 17 en bas à droite
@@ -118977,7 +119298,7 @@
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, Magdalena Biedermann, parrain Anton Walter, Gemeinderath, 16 décembre 1838, n° 31 à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-169
 0 @SRHG211@ SOUR
-1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, table de 1828, Georg Biedermann et Catharina Zapf au n° 3
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, table de 1828, Georg Biedermann et Catharina Zapf au n° 3 · Mariage de Johannes Zapf et de Maria Anna Dorner, 19 mai 1828, p. 2, n° 4, au-dessus de la table
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-41
 0 @SRHG212@ SOUR
 1 TITL Filae • Leopold Repple, fils de Georg et de Franziska, 1847
@@ -119055,7 +119376,7 @@
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès d’Anna Maria, épouse de Michael Biedermann, le 18 décembre 1814, n° 65 p. 11
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-18
 0 @SRHG238@ SOUR
-1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table de 1814, épouse de Michael Biedermann, lettre F, n° 65, et Franz Joseph Brüderle au n° 30
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table de 1814, épouse de Michael Biedermann, lettre F, n° 65, et Franz Joseph Brüderle au n° 30 · Maria Anna Ehret épouse Zapf, table à E
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-19
 0 @SRHG239@ SOUR
 1 TITL Filae • Karolina Räpple, année 1850, avec les critères Georg et Franziska
@@ -119652,7 +119973,8 @@
 1 TITL Matricula • Mariaposching008, vue 134, p. 262, au milieu à gauche, fiançailles à Loham et mariage à Neuhausen le 24 juillet 1667, fille de Georg Sagstetter
 1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=134
 0 @SNOB1@ SOUR
-1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, p. 8, n° 44, Katharina Langenstein, épouse d’Anton Schirmeijer, 7 et 10 avril 1814, deuxième acte à gauche
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, p. 8, n° 44, Katharina Langenstein, épouse d’Anton Schirmeijer, 7 et 10 avril 1814, deuxième acte à gauche · décès de Maria Anna Ehret, épouse de Mathias Zapf, 23 mars 1814
+2 CONC , n° 43
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-17
 0 @SNOB2@ SOUR
 1 TITL dasInternet • Calendrier grégorien de 1814, dimanche de Pâques le 10 avril, date également vérifiée par le calcul
@@ -120150,7 +120472,7 @@
 1 TITL BLB • Berghaupten, Kaufbuch I, p. 192, Johann Benz et Anton Walter, p. 581
 1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868476
 0 @SAMW156@ SOUR
-1 TITL BLB • Berghaupten, Pfandbuch I, tutelles de 1818 et 1820, p. 578
+1 TITL BLB • Berghaupten, Pfandbuch I, tutelles de 1818 et 1820, p. 578 · p. 145 du Pfandbuch, 9 février 1819, Mathias Zapf et ses créanciers
 1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868473
 0 @SAMW157@ SOUR
 1 TITL BLB • Détail des tutelles Brüderle, juillet et août 1820
@@ -121175,4 +121497,193 @@
 0 @SPIV2@ SOUR
 1 TITL Le Messin, 19 juillet 1935, p. 7, sixième colonne • Registre du commerce, inscriptions de juin, A 17 943, Anne Winzerich épouse Pieper, atelier de serrurerie et de nickelage, 83, rue de la Houve
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dxs4cv71cs0mm099/p7
+0 @SFRD1@ SOUR
+1 TITL Deutscher Reichsanzeiger • 23 juin 1914, n° 145, avis n° 29824 du greffe de Forbach, microfilm 135-9543, image 0664, page de droite, première colonne
+1 NOTE https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/135-9543/0664.jp2
+0 @SFRD2@ SOUR
+1 TITL Bibliothèque universitaire de Mannheim • Détail de l’avis n° 29824, Frieda, sa mère Therese et le tuteur Adolph Lehmann
+1 NOTE https://ub-backup.bib.uni-mannheim.de/iipsrv/iipsrv.fcgi?FIF=/reichsanzeiger/film/135-9543/0664.jp2&RGN=0.520,0.636,0.096,0.213&WID=968&QLT=98&CVT=JPEG
+0 @SFRD3@ SOUR
+1 TITL AD Moselle • Merlebach, table des naissances de 1913 à 1922, fin de la lettre W à droite, lignes de Franz et de Georges, 9 NUM /8E462, vue 220
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/220
+0 @SFRD4@ SOUR
+1 TITL La cité Hochwald • La colonie de Merlebach, les logements de la rue Longue et de la rue du Nord, p. 18, vue 4
+1 NOTE https://s3.static-footeo.com/uploads/fchochwaldfreyming/Medias/HISTORIQUE/CiteHochwald__mi5e51.pdf#page=4
+0 @SFRD5@ SOUR
+1 TITL Filae • Relevés de Moselle en 1914, Joseph et Anne cités dans les naissances, avec le filtre de Freyming-Merlebach
+1 NOTE https://www.filae.com/search?ln=Wussler&sy=1914&ey=1914&yf=5&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SFRD6@ SOUR
+1 TITL Filae • Naissance de Georges Wussler, filtre sur le prénom du père Joseph, en 1914
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Georges&ffn=Joseph&sy=1914&ey=1914
+0 @SFRD7@ SOUR
+1 TITL Filae • Naissance de Georges Wussler, filtre sur les prénoms des parents Joseph et Marie à Freyming-Merlebach, 1914
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Georges&ffn=Joseph&mfn=Marie&sy=1914&ey=1914&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SFRD8@ SOUR
+1 TITL Filae • Recherche de Frieda Wussler en 1914, sans résultat sous cette forme
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Frieda&sy=1914&ey=1914
+0 @SFRD9@ SOUR
+1 TITL Filae • Recherche de Frida Wussler en 1914, sans résultat sous cette forme
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Frida&sy=1914&ey=1914
+0 @SFRD10@ SOUR
+1 TITL Filae • Les deux citations de Joseph Wussler comme père dans les relevés de Freyming-Merlebach
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Joseph&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SMIB1@ SOUR
+1 TITL Der Kinzig-Bote • 6 février 1951, n° 15, vue 4, Berghaupten, office anniversaire de Serafine Wußler née Michel
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9194740
+0 @SMIB2@ SOUR
+1 TITL Badische Landesbibliothek • Programme du 8 au 11 février 1951, samedi à sept heures, Serafine Wußler née Michel
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9194740/2730,2800,1360,565/full/0/default.jpg
+0 @SMIB3@ SOUR
+1 TITL Der Kinzig-Bote • 11 septembre 1954, n° 108, vue 3, programme de Berghaupten du mardi 14 septembre
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199390
+0 @SMIB4@ SOUR
+1 TITL Badische Landesbibliothek • Le prénom et le nom de naissance d’Adelheid Feger, épouse de Karl Wußler, à Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9199390/2660,4070,1360,560/full/0/default.jpg
+0 @SMIB5@ SOUR
+1 TITL FamilySearch • Arbre partagé, Josef Wussler, né en 1890 à Berghaupten, ses parents, sa compagne Seraphine Michel et leur fils Josef, GQ33-4SK
+1 NOTE https://ancestors.familysearch.org/en/GQ33-4SK/josef-wussler-1890
+0 @SJML1@ SOUR
+1 TITL AD Moselle • Stiring-Wendel, registre des naissances, timbre marginal de l’acte n° 165 à comparer avec celui de Johann, vue 95
+1 NOTE https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/95
+0 @SMIB6@ SOUR
+1 TITL Offenburger Tageblatt • 4 février 1950, n° 15, vue 13, décès de Luise Wußler à Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6364181
+0 @SMIB7@ SOUR
+1 TITL Badische Landesbibliothek • Luise Wußler née Michel, 55 ans, inhumée le jeudi matin à Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/6364181/265,2280,1080,505/full/0/default.jpg
+0 @SMIB8@ SOUR
+1 TITL Offenburger Tageblatt • 14 février 1950, n° 19, vue 9, deux offices pour Seraphine Wußler à Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6364227
+0 @SMIB9@ SOUR
+1 TITL Badische Landesbibliothek • Berghaupten, vendredi et samedi à sept heures, Seraphine Wußler
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/6364227/2540,1650,1200,650/full/0/default.jpg
+0 @SFRD11@ SOUR
+1 TITL AD Moselle • Merlebach, table des décès de 1913 à 1922, Franz puis Georges juste avant la lettre Z, 9 NUM /8E462, vue 252 à droite
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/252
+0 @SFRD12@ SOUR
+1 TITL Filae • État civil des Archives de la Moselle, les deux décès indexés sous Wunler à Freyming-Merlebach en 1914
+1 NOTE https://www.filae.com/search?ln=Wunler&sy=1914&ey=1914&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SFRD13@ SOUR
+1 TITL Filae • Alfred Walter à Freyming-Merlebach en 1914, une naissance et un décès issus de deux fonds différents
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Alfred&sy=1914&ey=1914&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SMIB10@ SOUR
+1 TITL Filae • Baptêmes allemands, Josef Wussler, filtre sur le nom de la mère Feger, 1890
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Josef&mln=Feger&sy=1890&ey=1890
+0 @SMIB11@ SOUR
+1 TITL Filae • Baptêmes allemands, Josef, Seraphine et Karl Wussler entre 1890 et 1894 avec les critères Karl et Feger
+1 NOTE https://www.filae.com/search?ln=Wussler&ffn=Karl&mln=Feger&sy=1880&ey=1900&yf=5
+0 @SNRC67@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 67
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/67
+0 @SNRC69@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 69
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/69
+0 @SNRC76@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 76
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/76
+0 @SNRC71@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 71
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/71
+0 @SNRC77@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 77
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/77
+0 @SNRC73@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 73
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/73
+0 @SNRC72@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 72
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/72
+0 @SNRC70@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 70
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/70
+0 @SNRC68@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 68
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/68
+0 @SNRC79@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 79
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/79
+0 @SNRC78@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 78
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/78
+0 @SNRC80@ SOUR
+1 TITL AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1903 à 1912, lignes de 1907, 9 NUM /8E612, vue 80
+1 NOTE https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/80
+0 @SNRC1@ SOUR
+1 TITL Insee via MatchID • Frédéric Zimmer, né le 23 décembre 1907 à Roncourt, mort à Metz le 9 octobre 1974
+1 NOTE https://deces.matchid.io/id/Y2vAWx0lKFKD
+0 @SNRC2@ SOUR
+1 TITL Insee via MatchID • Lucien Émile Halter, né le 29 mai 1907 à Roncourt, mort à Metz le 7 avril 1993
+1 NOTE https://deces.matchid.io/id/kFpg6pcr7pV0
+0 @SNRC3@ SOUR
+1 TITL Filae • Relevés de Moselle, naissance d’Albert Ernzerhof en 1907
+1 NOTE https://www.filae.com/search?ln=Ernzerhof&fn=Albert&sy=1907&ey=1907
+0 @SNRC4@ SOUR
+1 TITL Filae • Naissance d’Albert Ernzerhof en 1907, recherche avec Keissner pour nom de la mère
+1 NOTE https://www.filae.com/search?ln=Ernzerhof&mln=Keissner&fn=Albert&sy=1907&ey=1907
+0 @SKZP1@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Franziska Walter le 3 mars 1817 et baptême le 4, en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-27
+0 @SKZP2@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès du cultivateur Joseph Zapf, 26 juillet 1824, n° 13
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-71
+0 @SKZP3@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1824, lettre Z
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-73
+0 @SMIB12@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de la ville centrale, 1941–1980, p. 511, Lehmann, première page
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349914.pdf#page=511
+0 @SMIB13@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de la ville centrale, 1941–1980, p. 512, fin des Lehmann
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349914.pdf#page=512
+0 @SMIB14@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de la ville centrale, 1941–1980, p. 442, entre Wurm et Wüst
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349958.pdf#page=442
+0 @SKZP4@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, Philipp Zapf, n° 13 de 1812, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-26
+0 @SKZP5@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, table des naissances de 1812, Philipp Zapf, n° 13
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-55
+0 @SKZP6@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès de Philipp Zapf, 30 janvier 1826, p. 24, n° 5
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-79
+0 @SKZP7@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1826, lettre Z
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-83
+0 @SKZP8@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, Franz Michael Brüderle, n° 20 de septembre 1812, à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-27
+0 @SKZP9@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, table des naissances de 1812, lettre B, n° 20
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-54
+0 @SKZP10@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, décès de Michael Brüderle, 5 octobre 1812, à droite, n° 10
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-58
+0 @SKZP11@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, table des décès de 1812, lettre B, n° 10
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-60
+0 @SKZP12@ SOUR
+1 TITL Filae • Philipp Zapf en 1812, avec les prénoms Jos* et Katharina et la graphie Kranz dans les critères parentaux
+1 NOTE https://www.filae.com/search?ln=Zapf&ffn=Jos*&mln=Kranz&mfn=Katharina&fn=Phil*&sy=1812&ey=1812&yf=5
+0 @SKZP13@ SOUR
+1 TITL Filae • Johannes Zapf et Dorner en 1828, avec les prénoms Jos* et Katharina et la graphie Kranz dans les critères parentaux
+1 NOTE https://www.filae.com/search?ln=Zapf&ffn=Jos*&mln=Kranz&mfn=Katharina&fn=Johann*&pln=Dorner&sy=1828&ey=1828&yf=5
+0 @SKZP14@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, Ouverture de la copie des décès de 1812
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-57
+0 @SKZP15@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, Attestation du 15 octobre 1867 après les quinze actes de 1812
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-59
+0 @SKZP16@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, p. 234, n° 18, mariage de Joseph Suhm et de Catharina Zapf du 1ᵉʳ juin 1843, en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-320
+0 @SKZP17@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, table de 1843, à gauche, Joseph Suhm et Catharina Zapf au n° 18
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-325
+0 @SKZP18@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, suite du baptême de Bernardus Zapf du 1ᵉʳ janvier 1810, signatures en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-44
+0 @SKZP19@ SOUR
+1 TITL Filae • En 1843, Joseph Suhm et une épouse au nom de Zapf, recherche Su*
+1 NOTE https://www.filae.com/search?ln=Su*&fn=Joseph&pln=Zapf&sy=1843&ey=1843&yf=5
 0 TRLR

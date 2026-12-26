@@ -82,7 +82,7 @@ people = [
     (969357,969316,True,'Luise','WÜSSLER','F',('1879',B),None,'','BAW9 BAW17 BAW1','Le relevé des baptêmes situe cette naissance entre Euphrosina et Andreas.'),
     (969358,969316,True,'Andreas','WÜSSLER','M',('1881',B),None,'','BAW4 BAW17 BAW15','Comme le père de Joseph, il porte le prénom Andreas. Son acte complet reste à lire.'),
     (969359,969316,True,'Anna','WÜSSLER','F',('1882',B),None,'','BAW1 BAW2 BAW12 BAW17 BAW13 BLB16 BLB3 WUS2','L’index des baptêmes de Berghaupten donne Josef Wüssler et Theresia Brüderle pour parents. Le relevé par les deux noms situe la naissance en 1882. Aucun acte ne démontre encore qu’elle est l’épouse du mineur Georg Walter.'),
-    (969360,969316,True,'Theresia','WÜSSLER','F',('1885',B),None,'','BAW17 BAW14 BLB27','Un relevé de 1885 redonne le prénom de Theresia, porté par la fille du couple morte en 1869.'),
+    (969360,969316,True,'Theresia','WÜSSLER','F',('1885',B),None,'','BAW17 BAW14 BLB27 FRD1 FRD2','Un relevé de 1885 redonne le prénom de Theresia, porté par la fille du couple morte en 1869. En mars 1914, elle aurait 28 ou 29 ans. La mère de Frieda Wußler à Merlebach se prénomme Therese. L’avis du greffe ne donne ni son âge ni sa commune d’origine.'),
     (969361,969316,True,'Katharina','WÜSSLER','F',None,None,'','BAW8 BAW1','L’index suggère ce lien. La date de naissance et le rang dans la fratrie sont inconnus.'),
 
     (969362,969319,False,'Andreas','WÜSSLER','M',None,None,'Cultivateur','BGE4 BAW15 SWN5 WAI12 AWZ43 SWN17 PTR7 WAI31 PTR3 WHK14 WHK36 WHK1','Cultivateur à Schwärzenbach, âgé de 26 ans à son mariage. Le parrain d’Helena Braun en 1830 porte son nom et celui de son père. Le relevé du baptême de 1806 concorde avec les parents mais laisse un écart sur l’âge. Témoin à plusieurs mariages Armbruster de 1837 à 1846.'),
@@ -123,17 +123,17 @@ people = [
 
     # Les deux foyers de Carl et la famille des parrains
     (969400,969325,True,'Carl','BRÜDERLE','M',None,('23 SEP 1852',B),'Journalier','AWZ4 AWZ5 AWZ6 RHG196 RHG201 AWZ1 AWZ7 AWZ10 AWZ3 BAW16 BAW13 AWZ33 AMW72 AMW158 AMW154 AMW163','Mort à 46 ans. Le mariage de 1832 le dit veuf. Le prénom, la profession et la succession des actes suggèrent qu’il est le marié de 1831. La filiation et le premier mariage restent à confirmer ensemble. Deux mentions de tutelle, en 1818 et 1821, au nom de Franz Karl Brüderle restent à identifier. Karl est aussi le prénom d’un voisin des terres Lienhard en 1852.'),
-    (969401,969326,True,'Maria Anna','ZOPF','F',None,None,'','AWZ1 AWZ2 AWZ3 BAW16 RHG196 RHG201 AWZ4 AWZ13 AWZ14 AWZ23 AWZ29 AWZ33 AMW72 WHK72 AMW47 AMW60 AMW275 AMW276','Le nom est aussi écrit Zapf. Le mariage nomme Josef et Catharina. La lecture Kranz pour la mère repose sur la comparaison avec les baptêmes du village et le mariage de Franziska. À Ohlsbach, elle tient cinq filles d’Andreas Wüßler et de Franziska Zapf sur les fonts. Le curé l’identifie chaque fois par le nom de son mari à Berghaupten.'),
-    (969402,None,False,'Franz Joseph','BRÜDERLE','M',None,('24 FEB 1814',B),'Bourgeois et journalier','RHG278 RHG238 AWZ7 AWZ15 AWZ17 AWZ3 WFB6','Son décès, six jours après celui de sa femme, donne ses deux prénoms. À la naissance de Johannes Evangelista, Josef signe au bas du registre. Le parrain de Franz Carl en 1841 est présenté comme fils du défunt Josef.'),
-    (969403,None,False,'Maria Anna','ZAPF','F',None,('18 FEB 1814',B),'','RHG278 RHG164 AWZ15 AWZ17 AWZ7 WFB6','Morte à 50 ans, inhumée le 20 février. Mère de Johannes Evangelista et du charron Josef. Le même nom apparaît, moins lisible, dans le premier mariage de Carl.'),
-    (969404,969325,False,'Johannes Evangelista','BRÜDERLE','M',('21 DEC 1810',B),('6 JAN 1811',B),'','AWZ15 AWZ16','Baptisé à seize heures. Le parrain Matthias Walter et le père Josef signent sur la même page.'),
+    (969401,969326,False,'Maria Anna','ZOPF','F',None,None,'','AWZ1 AWZ2 AWZ3 BAW16 RHG196 RHG201 AWZ4 AWZ13 AWZ14 AWZ23 AWZ29 AWZ33 AMW72 WHK72 AMW47 AMW60 AMW275 AMW276 AWZ31 AWZ32 RHG211 RHG161','Le nom est aussi écrit Zapf. Le nom de sa mère, Catharina Kranz, se lit à la fin de la ligne du mariage en 1832. Sur le feuillet suivant, le mariage de son frère Michael porte le même nom. L’autre Maria Anna Zapf, mariée en 1825 à Michael Brüderle, a pour parents Mathias et Maria Anna Ehret. À Ohlsbach, elle tient cinq filles d’Andreas Wüßler et de Franziska Zapf sur les fonts. Le curé l’identifie chaque fois par le nom de son mari à Berghaupten.'),
+    (969402,None,False,'Franz Joseph','BRÜDERLE','M',None,('24 FEB 1814',B),'Bourgeois et journalier','RHG278 RHG238 AWZ7 AWZ15 AWZ17 AWZ3 WFB6 KZP8 KZP10','Son décès, six jours après celui de sa femme, donne ses deux prénoms. À la naissance de Johannes Evangelista, Josef signe au bas du registre. Le parrain de Franz Carl en 1841 est présenté comme fils du défunt Josef. Au baptême de Franz Michael, en septembre 1812, le curé le dit bourgeois et journalier.'),
+    (969403,None,False,'Maria Anna','ZAPF','F',None,('18 FEB 1814',B),'','RHG278 RHG164 AWZ15 AWZ17 AWZ7 WFB6 KZP8 KZP10','Morte à 50 ans, inhumée le 20 février. Mère de Johannes Evangelista et du charron Josef. Le même nom apparaît, moins lisible, dans le premier mariage de Carl. Au baptême de Franz Michael en 1812, les deux mêmes parents apparaissent avec les mêmes parrain et marraine qu’en 1810.'),
+    (969404,969325,False,'Johannes Evangelista','BRÜDERLE','M',('21 DEC 1810',B),('6 JAN 1811',B),'','AWZ15 AWZ16 KZP8','Baptisé à seize heures. Le parrain Matthias Walter et le père Josef signent sur la même page. En septembre 1812, Mathias Walter et Franziska Schappacher, épouse de Johann Armbruster, sont de nouveau parrain et marraine pour son frère Franz Michael.'),
     (969405,969325,False,'Josef','BRÜDERLE','M',None,('2 MAR 1863',G),'Ouvrier charron','WFB6 WFB7 AWZ17 AWZ18 AWZ3 WFB8','Mort célibataire à 62 ans. Le registre de Gengenbach donne le n° 21. Le curé de Berghaupten a recopié cet acte au n° 9a.'),
-    (969406,None,False,'Josef','ZAPF','M',None,None,'Journalier','AWZ13 AWZ14 AWZ23 AWZ29 AWZ31 WFB4','Le décès d’un veuf du même nom à l’Oberthal en 1837 ne précise pas le nom de sa femme.'),
-    (969407,None,False,'Katharina','KRANZ','F',None,('30 MAY 1831',B),'','AWZ31 AWZ32 AWZ13 AWZ14 AWZ23 AWZ29','Morte à 59 ans. Le mariage de Franziska confirme cinq ans plus tard que sa mère est déjà décédée.'),
-    (969408,969326,False,'Bernardus','ZAPF','M',None,None,'','AWZ13 AWZ14','Le curé donne son nom en latin au baptême du 1ᵉʳ janvier 1810.'),
+    (969406,None,False,'Josef','ZAPF','M',None,None,'Journalier','AWZ13 AWZ14 AWZ23 AWZ29 AWZ31 WFB4 AWZ1 AWZ2 RHG211 KZP2 KZP3 KZP6 KZP16','Le décès d’un veuf du même nom à l’Oberthal en 1837 ne précise pas le nom de sa femme. Le cultivateur homonyme mort en juillet 1824 était déjà veuf. Katharina est encore en vie cette année-là. Le décès de Philipp en janvier 1826 donne le nom des deux parents. En juin 1843, le curé de Gengenbach indique qu’il est déjà décédé au mariage de sa fille Catharina.'),
+    (969407,None,False,'Katharina','KRANZ','F',None,('30 MAY 1831',B),'','AWZ31 AWZ32 AWZ13 AWZ14 AWZ23 AWZ29 AWZ1 AWZ2 RHG211 KZP6 KZP16','Morte à 59 ans. Le mariage de Franziska confirme cinq ans plus tard que sa mère est déjà décédée. Son nom se retrouve aussi aux mariages de Johannes, de Maria Anna et de Michael. Le nom de Katharina figure aussi au décès de Philipp, treize ans, en 1826. À Gengenbach en 1843, le prêtre écrit son prénom avec un C.'),
+    (969408,969326,False,'Bernardus','ZAPF','M',('1 JAN 1810',B),None,'','AWZ13 AWZ14 KZP18','Après les noms de Joseph Zapf et de Katharina Kranz, le curé précise en latin que leur fils est né le jour même du baptême.'),
     (969409,969326,False,'Magdalena','ZAPF','F',('21 MAR 1815',B),None,'','AWZ14 WAI32 AWZ31','La fille de Josef inscrite au registre des décès du 23 septembre 1831, âgée de seize ans et demi, est très probablement cette enfant.'),
     (969410,969326,False,'Josef','ZAPF','M',None,('17 MAR 1827',B),'','AWZ23 AWZ24 AWZ13 AWZ14','Le curé inscrit sa mort à neuf heures du matin et son inhumation le surlendemain à la même heure. L’âge paraît être de 26 ans.'),
-    (969411,969326,False,'Franziska','ZAPF','F',None,None,'','AWZ29 AWZ30 AWZ19 AWZ21 AWZ3 BAW16 WHK72 AMW47 AMW56 AMW60 AMW275 AMW276 AWZ33','Âgée de 26 ans au mariage. La marraine qu’on lit encore célibataire en 1835 est donnée quelques années plus tard comme épouse d’Andreas Wüßler. Son nom accompagne ceux de Theresia, Franziska, Carolina, Euphrosina, Justina et Veronica dans les registres d’Ohlsbach. En 1844 elle est la marraine de Franziska Brüderle.'),
+    (969411,969326,False,'Franziska','ZAPF','F',None,None,'','AWZ29 AWZ30 AWZ19 AWZ21 AWZ3 BAW16 WHK72 AMW47 AMW56 AMW60 AMW275 AMW276 AWZ33 AWZ1 AWZ2','Âgée de 26 ans au mariage. La marraine qu’on lit encore célibataire en 1835 est donnée quelques années plus tard comme épouse d’Andreas Wüßler. Son nom accompagne ceux de Theresia, Franziska, Carolina, Euphrosina, Justina et Veronica dans les registres d’Ohlsbach. En 1844 elle est la marraine de Franziska Brüderle. Les mariages de 1832 et de 1836 donnent les mêmes parents à Maria Anna et à Franziska.'),
     (969412,969410,True,'Andreas','WÜSSLER','M',None,None,'Journalier','AWZ29 AWZ30 BAW16 BGE4 AMW46 AMW68 AMW70 WHK72 AMW47 AMW56 AMW60','Journalier à Ohlsbach, âgé de 27 ans en 1836. À distinguer d’Andreas de Schwärzenbach, époux de Maria Anna Armbruster. Le mariage nomme Michael et Theresia. Le nom de la mère est difficile à lire. Le rattachement au foyer de Michael Wüßler et Theresia Bauer reste hypothétique.'),
     (969413,None,False,'Maria Anna','BRÜDERLE','F',None,('24 MAR 1832',B),'','AWZ7 AWZ8 AWZ9 AWZ10 AWZ1','Le même nom de famille est inscrit pour les deux époux au mariage de 1831. Elle meurt à 23 ans, treize jours après la naissance de Josef.'),
     (969414,969327,True,'Josef','BRÜDERLE','M',('11 MAR 1832',B),('14 JUN 1832',B),'','AWZ9 AWZ10 AWZ11 AWZ7 AWZ1','Le petit Josef et sa mère meurent à moins de trois mois d’intervalle. À confirmer que le père est le veuf remarié en juillet 1832.'),
@@ -176,8 +176,8 @@ unions = [
     (969322,969372,969382,'19 APR 1860',G,'WAI16 WAI17 WAI18 SWN9'),
     (969323,969383,969384,'10 JAN 1837',G,'SWN17 WAI20 WAI21'),
     (969324,969386,969387,'SEP 1846',G,'PTR3'),
-    (969325,969402,969403,None,None,'AWZ15 AWZ17 WFB6'),
-    (969326,969406,969407,None,None,'AWZ13 AWZ14 AWZ23 AWZ29 AWZ31'),
+    (969325,969402,969403,None,None,'AWZ15 KZP8 KZP10 AWZ17 WFB6'),
+    (969326,969406,969407,None,None,'AWZ1 AWZ2 RHG211 KZP6 KZP16 AWZ13 AWZ14 AWZ23 AWZ29 AWZ31'),
     (969327,969400,969413,'26 APR 1831',B,'AWZ7 AWZ8 AWZ10 AWZ1'),
     (969328,969418,969416,'13 AUG 1857',B,'KWA3 KWA4 AWZ21 KWA6'),
     (969329,969419,969420,None,None,'KWA6 KWA3'),
@@ -265,8 +265,8 @@ events = {
 # Deux familles ont fait le trajet de Berghaupten au bassin houiller.
 # Conserver séparément les actes badois et les personnes des relevés mosellans.
 people.extend([
-    (969430,None,False,'Adolphe','LEHMANN','M',None,('26 MAR 1925','Merlebach'),'Mineur','PXR1 PXR2 PXR3 PXR5 PXR7 PXR8 LMW6 LMW13 LMW30 LMF10','Adolf dans le journal de Bade. Il quitte Berghaupten en 1912, lorsque la mine du village ne donne plus de travail. Il périt avec son fils au puits Reumaux. L’âge donné dans le journal et un relevé de naissance orientent vers les années 1870. Aucun acte ne donne encore sa date de naissance exacte.'),
-    (969431,None,False,'Françoise','WUSSLER','F',None,None,'','LMW6 LMW13 LMW29 LMF5 LMF6 LMF8 LMW1 LMW2 LMW3 LMW26 BAW3','Les mariages de ses enfants et le décès de Berthe livrent son nom. La Franziska Lehmann née Wußler dont le village de Berghaupten commémore la mort en février 1952 pourrait être cette mère de famille. On ignore encore si elle est la fille de Joseph Wüßler et de Theresia Brüderle baptisée en 1871.'),
+    (969430,None,False,'Adolphe','LEHMANN','M',None,('26 MAR 1925','Merlebach'),'Mineur','PXR1 PXR2 PXR3 PXR5 PXR7 PXR8 LMW6 LMW13 LMW30 LMF10 FRD2 FRD4','Adolf dans le journal de Bade. Il quitte Berghaupten en 1912, lorsque la mine du village ne donne plus de travail. Il périt avec son fils au puits Reumaux. L’âge donné dans le journal et un relevé de naissance orientent vers les années 1870. Aucun acte ne donne encore sa date de naissance exacte. Un autre document donne une adresse à vérifier. En juin 1914, le mineur Adolph Lehmann, domicilié au 40 Langestr. à Merlebach, représente Frieda Wußler. Le nom de son épouse ne figure pas dans cet avis.'),
+    (969431,None,False,'Françoise','WUSSLER','F',None,None,'','LMW6 LMW13 LMW29 LMF5 LMF6 LMF8 LMW1 LMW2 LMW3 LMW26 BAW3 FRD2 MIB2','Les mariages de ses enfants et le décès de Berthe livrent son nom. La Franziska Lehmann née Wußler dont le village de Berghaupten commémore la mort en février 1952 pourrait être cette mère de famille. On ignore encore si elle est la fille de Joseph Wüßler et de Theresia Brüderle baptisée en 1871. Pour savoir si le tuteur de Frieda est son mari, il faudrait retrouver l’adresse du ménage Lehmann en 1914.'),
     (969432,969335,True,'Berthe','LEHMANN','F',('1897','Allemagne'),('1966','Forbach'),'','LMW7 LMW13 LMW15 NMG26 KFM1 LMW24 LMF5 LY1 MFR19 LMF6 LMF7 LMF11 KFM11','Un baptême allemand donne Bertha. À Merlebach, Berthe épouse Nicolas Jacques Mank en 1918. La table de Freyming la cite de nouveau en 1930, cette fois avec François Mathis. Le relevé du décès la situe à Forbach et cite François comme ancien conjoint.'),
     (969433,969335,True,'Charles','LEHMANN','M',('1901','Allemagne'),('26 MAR 1925','Merlebach'),'Mineur','LMW6 LMW13 LMW19 LMW20 LY1 LMW18 PXR1 PXR2 PXR3 PXR4 PXR5 PXR6 PXR7 PXR16','Karl dans la presse germanophone. Marié à Élisabeth Catherine Zart en juin 1924, il a 23 ans quand la cage du puits Reumaux tombe. Le Lorrain mentionne un enfant, tout en prévenant que les renseignements familiaux datent de plusieurs mois. Le décès figure aussi dans la table de Freyming.'),
     (969434,969335,True,'Rose','LEHMANN','F',('1904','Allemagne'),None,'','LMW6 LMW13 LMW21 LMF8 LY13 LMW22','Elle épouse Jacques Loch à Merlebach en janvier 1925. Ses parents sont très probablement Adolphe Lehmann et Françoise Wussler. La Rose qui épouse Émile Leydinger en 1928 porte, elle, le nom de Walter.'),
@@ -734,7 +734,7 @@ people.extend([
     (969615,969393,False,'Karolina','WALTER','F',('JAN 1842',B),None,'','RHG130 RHG131 RHG132 RHG124','Le début de sa naissance se lit en bas de page, ses parents et sa marraine sur la suivante. Franziska, femme de Georg le scieur, est nommée en son absence.'),
     (969616,969393,False,'Antonius','WALTER','M',('8 MAR 1848',B),None,'','RHG133 RHG134 RHG124','Baptisé le 9 mars. Son parrain Anton Walter est journalier. Sa marraine Franziska Schirmaier est l’épouse de Georg à Gengenbach.'),
     (969617,969397,False,'Michael','ZAPF','M',('18 SEP 1833',B),None,'Mineur','GWB6 RHG231 RHG233 GWB7 KWA3 KWA4 RHG175','Né à neuf heures du matin, dix jours après Xaver Walter. En 1857, il épouse une cousine germaine de Xaver, Franziska Walter.'),
-    (969618,969326,False,'Michael','ZAPF','M',None,('28 MAY 1834',B),'Journalier','RHG180 RHG181 RHG269 RHG270 RHG127 GWB6 KWA3 AWZ31','Fils de Josef Zapf et de Katharina Kranz. Sa femme Franziska Biedermann est nommée à la naissance et au mariage de leur fils. Il meurt en mai 1834, avant la naissance de sa fille Francisca.'),
+    (969618,969326,False,'Michael','ZAPF','M',None,('28 MAY 1834',B),'Journalier','RHG180 RHG181 RHG269 RHG270 RHG127 GWB6 KWA3 AWZ31 AWZ1 AWZ2 KZP1','Fils de Josef Zapf et de Katharina Kranz. Sa femme Franziska Biedermann est nommée à la naissance et au mariage de leur fils. Il meurt en mai 1834, avant la naissance de sa fille Francisca. Un autre Michael Zapf, fils de Mathias, est parrain de Franziska Walter en 1817.'),
     (969619,969378,False,'Franziska','BIEDERMANN','F',None,('BEF 9 JUL 1857',''),'','RHG180 RHG181 RHG127 RHG269 GWB6 KWA3 GWB10 RHG69','Fille de Martin Biedermann et Katharina Armbruster. Son fils Michael épouse en 1857 une cousine du mari de sa sœur Karolina.'),
     (969620,969395,False,'Maria Anna','BIEDERMANN','F',('10 OCT 1828',B),('30 MAY 1831',B),'','RHG169 RHG170 RHG162 AWZ31 AWZ32','Le curé la nomme Marianne comme sa mère dans le corps du baptême. La table donne les prénoms Maria Anna.'),
     (969621,969395,False,'Georg','BIEDERMANN','M',('12 JUL 1833',B),None,'','GWB6 RHG182 RHG162 RHG178 RHG196','Né à six heures du matin, fils de Johannes et de Maria Anna Walter. Le registre de décès mentionne sa mère le 31 du même mois. Le décès d’un Georg de sept mois en avril 1834 présente un écart d’âge.'),
@@ -1001,3 +1001,50 @@ for child,source in [(969687,'JWO3'),(969688,'JWO7')]:
     relations.append((child,969689,'Parrain','Filleul' if child==969687 else 'Filleule',source))
 death_refs[969684]=['JWO15']
 events[969684]=[('BURI','21 NOV 1861',O,['JWO15'])]
+
+# L’avis du greffe, signé le 18 juin 1914, atteste la maternité et la tutelle.
+# Les deux rapprochements avec Berghaupten ne créent aucune filiation supplémentaire.
+people.extend([
+    (969736,None,False,'Therese','WUẞLER','F',None,None,'','FRD1 FRD2 FRD3 BAW17','Le greffe de Forbach la nomme comme mère de Frieda, née à Merlebach. La ressemblance avec le prénom de Theresia, baptisée à Berghaupten en 1885, invite à chercher le nom des parents dans les deux communes.'),
+    (969737,969424,False,'Frieda','WUẞLER','F',('1 MAR 1914','Merlebach'),None,'','FRD1 FRD2 FRD3 FRD8 FRD9','L’avis du greffe donne deux fois la date du 1ᵉʳ mars. Le mineur Adolph Lehmann représente Frieda comme tuteur. La table des naissances consultée ne permet pas de lui attribuer un numéro d’acte.'),
+    (969738,None,False,'Adolph','LEHMANN','M',None,None,'Mineur','FRD1 FRD2 FRD4 PXR1 PXR3 LMW6','Tuteur de Frieda Wußler en juin 1914. Son domicile est au 40 Langestr. à Merlenbach, nom de Merlebach dans l’avis. Il pourrait s’agir du mari de Françoise Wussler, lui aussi mineur à Merlebach.'),
+])
+unions.append((969424,None,969736,None,None,'FRD1 FRD2'))
+birth_refs[969737]=['FRD2','FRD1']
+relations.extend([
+    (969737,969738,'Tuteur','Pupille','FRD1 FRD2'),
+    (969738,969430,'Identité possible','Identité possible','FRD2 PXR1 PXR3 LMW6'),
+    (969736,969360,'Identité possible','Identité possible','FRD2 BAW17'),
+])
+
+# Berghaupten, L 10 n° 1615, mariage n° 4 de 1828, p. 2.
+people.extend([
+    (969739,969326,False,'Johannes','ZAPF','M',None,None,'','RHG211 BGE3 AWZ1 AWZ2 KZP13','Le 19 mai 1828 à huit heures, il épouse Maria Anna Dorner. L’acte le dit fils de Joseph Zapf et de Katharina Kranz. Martin et Joseph Zapf sont témoins. Le curé ne précise pas leur lien avec les mariés.'),
+    (969740,969426,False,'Maria Anna','DORNER','F',None,None,'','RHG211','Épouse de Johannes Zapf. Le curé indique que ses deux parents sont déjà morts en mai 1828. Sa mère et son époux portent le nom de Zapf.'),
+    (969741,None,False,'Johannes','DORNER','M',None,None,'','RHG211','Déjà décédé lors des noces de sa fille Maria Anna en 1828.'),
+    (969742,None,False,'Theresia','ZAPF','F',None,None,'','RHG211','Mère de Maria Anna Dorner. Elle est déjà décédée le 19 mai 1828. Sa parenté éventuelle avec les autres Zapf de Berghaupten reste à établir.'),
+])
+unions.extend([
+    (969425,969739,969740,'19 MAY 1828',B,'RHG211 BGE3'),
+    (969426,969741,969742,None,None,'RHG211'),
+])
+
+people.extend([
+    (969743,969326,False,'Philipp','ZAPF','M',('JUL 1812',B),('30 JAN 1826',B),'','KZP6 KZP7 KZP4 KZP5 KZP12','Philipp dans la table des naissances, Pilip dans le registre des décès. En juillet 1812, le jour de la naissance est difficile à lire. Il meurt à treize ans, le 30 janvier à vingt-trois heures. L’acte nomme ses parents Joseph Zapf et Katharina Kranz. Il est inhumé le 2 février à neuf heures.'),
+    (969744,969325,False,'Franz Michael','BRÜDERLE','M',('SEP 1812',B),('5 OCT 1812',B),'','KZP8 KZP9 KZP10 KZP11 AWZ15','Deux prénoms à la naissance et un seul au décès. Le 16 septembre paraît le jour le plus probable. L’âge de quatorze jours inscrit au décès du petit Michael ne concorde pas exactement. Le curé l’inhume le 7 octobre.'),
+])
+birth_refs[969743]=['KZP4','KZP5','KZP12']
+death_refs[969743]=['KZP6','KZP7']
+events[969743]=[('BURI','2 FEB 1826',B,['KZP6'])]
+birth_refs[969744]=['KZP8','KZP9']
+death_refs[969744]=['KZP10','KZP11']
+events[969744]=[('BAPM','SEP 1812',B,['KZP8']),('BURI','7 OCT 1812',B,['KZP10'])]
+
+birth_refs[969408]=['AWZ13','KZP18']
+people.extend([
+    (969745,969326,False,'Catharina','ZAPF','F',('15 FEB 1796',''),None,'','KZP16 KZP17 AWZ31 AWZ29','Le mariage n° 18 donne sa date de naissance et nomme son père, Joseph Zapf, bourgeois et journalier à Berghaupten, ainsi que sa mère Catharina Kranz. Ils sont déjà morts en juin 1843.'),
+    (969746,None,False,'Joseph','SUHM','M',('16 APR 1798',''),None,'','KZP16 KZP17 KZP19','Veuf à Oberdorf, il se remarie le 1ᵉʳ juin 1843 avec Catharina Zapf. Leurs dates de naissance se lisent dans le corps du mariage.'),
+])
+unions.append((969427,969746,969745,'1 JUN 1843',G,'KZP16 KZP17'))
+birth_refs[969745]=['KZP16']
+birth_refs[969746]=['KZP16']

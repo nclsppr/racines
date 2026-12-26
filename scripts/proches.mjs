@@ -327,6 +327,36 @@ for(const id of [3078,6156,969725,969727,969729,969732,971631,971532,971654])ass
 for(const [lo,hi] of [[969725,969735],[971626,971683]]){
   for(let id=lo;id<=hi;id++)assert(Object.values(kinSections).some(ids=>ids.includes(id)),'Fiche sans récit pour '+id);
 }
+
+assert.deepEqual(parentsOf(969401),[969406,969407]);
+assert(!disputed.has(969401)&&disputed.has(969400));
+assert(!kinship.get(969401).get(969618).possible);
+assert(kinship.get(969359).get(969351).possible);
+assert.deepEqual([...childrenOf(969406)].sort(),[969401,969408,969409,969410,969411,969618,969657,969739,969743,969745]);
+assert.deepEqual(parentsOf(969745),[969406,969407]);
+assert.equal(relatives[969408].born,relatives[969408].baptism);
+assert.deepEqual(parentsOf(969740),[969741,969742]);
+assert.deepEqual(parentsOf(969744),[969402,969403]);
+assert.equal(kinship.get(969739).get(969740).role,'Union');
+for(const [i,n] of [[190,3],[191,14]]){
+  assert.equal(birthIndex1907(i).split('<a href=').length-1,n);
+}
+// Le greffe nomme la mère et le tuteur de Frieda, sans établir de paternité.
+assert.deepEqual(parentsOf(969737),[969736]);
+assert(!disputed.has(969737));
+assert.equal(relatives[969737].born,'1er mars 1914');
+assert.equal(kinship.get(969737).get(969738).role,'Tuteur');
+assert.equal(kinship.get(969738).get(969737).role,'Pupille');
+assert(!childrenOf(969738).includes(969737));
+for(const [a,b] of [[969738,969430],[969736,969360]]){
+  assert(kinship.get(a).get(b).possible&&kinship.get(b).get(a).possible);
+  assert.equal(kinship.get(a).get(b).role,'Identité');
+  assert.deepEqual(parentsOf(a),[]);
+}
+for(const id of [969736,969737,969738]){
+  assert(kinSections.frieda1914.includes(id));
+  assert(familyTrail.get(id).possible);
+}
 assert.deepEqual(parentsOf(969658),[969659,969660]);
 assert.deepEqual(parentsOf(969677),[969412,969411]);
 assert.deepEqual(parentsOf(969678),[969412,969411]);
@@ -584,7 +614,7 @@ assert(roseLineage().includes('Parents probables'));
 assert.equal((kinzigGenerations().match(/<summary>/g)||[]).length,2);
 assert(!kinzigGenerations().includes('data-id='));
 assert(kinzigGenerations().includes('Viktoria Geppert'));
-assert(kinzigGenerations().includes('Parents probables de Maria Anna'));
+assert(kinzigGenerations().includes('Parents de Maria Anna'));
 for (const [,n] of kinzigGenerations().matchAll(/data-section="([0-9]+)"/g)) {
   assert(dossiers.parentsrose.sections[n]?.[2].length>0);
 }

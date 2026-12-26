@@ -2594,7 +2594,7 @@ Sources · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40
 
 ### Un i à la naissance et un y au mariage
 
-Le 6 juin 1879, le père de Johann signe Leidinger à Stiring-Wendel. En 1904, à Sainte-Marie-aux-Chênes, le fils signe Leydinger. La date de naissance du marié est la même, tout comme les noms de ses parents. Dans la marge du n° 79, on lit le jour du décès, le vingt juin. Mickael Vogt donne le 20 juin 1957. La mention est bien plus difficile à lire pour l’année et le lieu.
+Le 6 juin 1879, le père de Johann signe Leidinger à Stiring-Wendel. En 1904, à Sainte-Marie-aux-Chênes, le fils signe Leydinger. La date de naissance du marié est la même, tout comme les noms de ses parents. Dans la marge du n° 79, on lit « vingt juin ». Le greffier a reporté l’année deux fois. La ligne du bas laisse mieux distinguer « cinquante sept », ce qui concorde avec le 20 juin 1957 donné par Mickael Vogt. Le lieu, peut-être Freyming, reste à contrôler.
 
 Sources · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY52](https://www.archives57.com/ark:/23948/1231911.1916622/dao/0/40) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean)
 
@@ -2714,9 +2714,9 @@ Sources · [LY106](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/1
 
 ### De Roncourt à Metz
 
-Entre les naissances de Karl Jakob en 1906 et de Franz Adam en 1908, une naissance d’Émile en 1907 serait possible. Ce créneau est une hypothèse. Les douze naissances de 1907 à Roncourt ne donnent pas son nom. À Metz, les tables de la ville pour 1903 à 1912 ont été consultées aux graphies Leidinger et Leydinger, ainsi qu’aux noms Mohr, Weis et Weiss, sans qu’un Émile Pierre ait pu être identifié. Ce contrôle ne couvre pas les communes périphériques.
+Entre les naissances de Karl Jakob en 1906 et de Franz Adam en 1908, une naissance d’Émile en 1907 serait possible. Ce créneau est une hypothèse. À Roncourt, aucun des treize numéros retrouvés pour 1907 ne donne son nom. Le dernier est le n° 13 du 23 décembre. À Metz, les tables de la ville pour 1903 à 1912 ont été consultées aux graphies Leidinger et Leydinger, ainsi qu’aux noms Mohr, Weis et Weiss, sans qu’un Émile Pierre ait pu être identifié. Ce contrôle ne couvre pas les communes périphériques.
 
-Sources · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY107](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/49) · [LY108](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/50) · [LY109](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/178) · [LY110](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/182) · [LY111](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/208) · [LY112](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/209) · [LY113](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/323) · [LY114](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/324)
+Sources · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY107](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/49) · [LY108](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/50) · [LY109](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/178) · [LY110](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/182) · [LY111](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/208) · [LY112](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/209) · [LY113](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/323) · [LY114](https://www.archives57.com/ark:/23948/1205503.1899057/dao/0/324) · [NRC1](https://deces.matchid.io/id/Y2vAWx0lKFKD)
 
 ### Les autres communes du bassin minier
 
@@ -3206,7 +3206,7 @@ Sources · [ELC1](https://www.cgy3f.fr/la-bibliotheque/livres-des-familles-57-a-
 
 ### Qui étaient les héritiers de Jean ?
 
-La mention en marge de la naissance de Johann à Stiring-Wendel permet de lire le 20 juin. L’année 1957 reste à vérifier. Si une déclaration de succession a été déposée, elle pourrait nommer les héritiers, parfois avec leur domicile. Pour la retrouver, il faut connaître la dernière commune de résidence de Jean. À cette époque, Freyming et Merlebach relevaient de deux cantons différents. Les bureaux de Saint-Avold et de Forbach sont deux pistes à contrôler dans les tables de successions et absences, sous Leidinger et Leydinger.
+La lecture de la mention en marge de la naissance de Johann à Stiring-Wendel oriente vers le 20 juin 1957. Le nom de la commune de décès est moins lisible. Si une déclaration de succession a été déposée, elle pourrait nommer les héritiers, parfois avec leur domicile. Pour la retrouver, il faut connaître la dernière commune de résidence de Jean. À cette époque, Freyming et Merlebach relevaient de deux cantons différents. Les bureaux de Saint-Avold et de Forbach sont deux pistes à contrôler dans les tables de successions et absences, sous Leidinger et Leydinger.
 
 Sources · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean) · [ELC9](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_frey_1957.pdf#page=1) · [ELC10](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=1) · [ELC11](https://marques-ordinaires.fr/challenges-defis/challengeaz/la-sous-serie-3q-lenregistrement-en-moselle/) · [ELC12](https://archives.oise.fr/fileadmin/user_upload/archives/rechercher/aide-a-la-recherche/rechercher-une-personne/Notice_genealogie.pdf#page=18)
 
@@ -3479,6 +3479,30 @@ Sources · [HEL3](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=jean) ·
 Au mariage de Pierre Leidinger et d’Élisabeth Crauser en 1718, on lit les noms d’Albert et de Catherine Pop, puis celui de Hollingen. C’est à Holling que l’on retrouve André en 1745. Pour remonter au mariage attribué à Albert et Catherine en 1676, la notice des archives renvoie avant 1742 à Valmunster, comme celle d’Éblange pour une partie des actes. Même pour le début du XVIIIᵉ siècle, la série en ligne est incomplète. Les années 1699 à 1764 manquent.
 
 Sources · [HEL10](https://www.archives57.com/ark:/23948/1824013) · [HEL6](https://www.archives57.com/ark:/23948/1368685.1829034) · [HEL5](https://www.archives57.com/ark:/23948/1821986) · [HEL12](https://www.archives57.com/ark:/23948/1155591.1824020/dao/0/21) · [AMW245](https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=albert) · [AMW246](https://gw.geneanet.org/m1531?lang=fr&n=pope&oc=2&p=catherine) · [TE5](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) · [CB1](https://gw.geneanet.org/cdelpechbausmayer?lang=fr&n=leydinger&p=jean)
+
+### Le vingt juin, en marge de la naissance de Jean
+
+Sur la page de 1879, le greffier a reporté le décès de Johann Leidinger dans un petit cadre. Son écriture traverse les mots imprimés. On lit « vingt juin » en haut et, plus bas, après « mil neuf cent », on distingue mieux « cinquante sept ». Les deux lignes réservées à l’année se retrouvent aussi sur l’acte de Jacob. Ce rapprochement renforce le 20 juin 1957 proposé par Mickael Vogt. Le lieu pourrait être Freyming. En 1957, les actes de Freyming et de Merlebach se cherchaient dans deux registres distincts.
+
+Sources · [LY26](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/628) · [LF2](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/99) · [JML1](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/95) · [MV1](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&oc=2&p=jean) · [ELC9](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_frey_1957.pdf#page=1) · [ELC10](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=1)
+
+### Treize actes à Roncourt
+
+La table des naissances de Roncourt porte treize numéros pour 1907, du 7 février au 23 décembre. Au n° 4, un enfant a Emil pour deuxième prénom. Il s’agit de Lucian Emil Halter, né le 29 mai et inscrit bien plus tard sous les prénoms Lucien Émile dans le fichier des décès. En fin de table, sous Susanna, une ligne facile à manquer donne Friedrich Zimmer au n° 13. L’Insee confirme sa naissance le 23 décembre à Roncourt sous le prénom Frédéric. Aucun de ces treize numéros ne donne le nom recherché pour le père de Lucien.
+
+Sources · [LY108](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/50) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY107](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/49) · [NRC1](https://deces.matchid.io/id/Y2vAWx0lKFKD) · [NRC2](https://deces.matchid.io/id/kFpg6pcr7pV0)
+
+### Soixante-six numéros à Sainte-Marie-aux-Chênes
+
+Soixante-sept lignes renvoient à soixante-six numéros, du n° 1 du 6 janvier au n° 66 du 25 décembre. Deux enfants portent Emil comme premier prénom, Emil Eisenbarth au n° 19 et Emil Viktor De Nardi au n° 35. Aucune ligne ne donne Émile Pierre Leydinger ou Emil Peter Leidinger. Les numéros se suivent sans trou entre les deux bornes. Il reste à vérifier le dernier numéro dans le registre annuel. L’année 1907 elle-même n’est qu’une hypothèse pour Émile.
+
+Sources · [NRC67](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/67) · [NRC68](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/68) · [NRC69](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/69) · [NRC70](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/70) · [NRC71](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/71) · [NRC72](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/72) · [NRC73](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/73) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [SM2](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/75) · [NRC76](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/76) · [NRC77](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/77) · [NRC78](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/78) · [NRC79](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/79) · [NRC80](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/80)
+
+### Le même Albert sous deux noms
+
+Le n° 40 du 27 juillet 1907 se lit deux fois dans la table de Sainte-Marie-aux-Chênes. À la lettre E, page de droite, on lit Albert Ernzerhof. À la lettre K, page de gauche, apparaît Albert Keissner. La recherche d’Albert Ernzerhof en 1907 dans les relevés de Moselle renvoie aussi un résultat avec Keissner comme nom de la mère. Seul l’acte permettrait d’expliquer cette double inscription. Elle montre pourquoi, dans la recherche d’Émile, on vérifie aussi le nom Mohr.
+
+Sources · [NRC71](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/71) · [LY20](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/74) · [NRC3](https://www.filae.com/search?ln=Ernzerhof&fn=Albert&sy=1907&ey=1907) · [NRC4](https://www.filae.com/search?ln=Ernzerhof&mln=Keissner&fn=Albert&sy=1907&ey=1907)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -5858,9 +5882,9 @@ Sources · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46) · [AWZ8]
 
 ### La mariée du 9 juillet 1832
 
-Le curé de Berghaupten désigne le marié comme veuf sans rappeler ses parents. Pour Maria Anna Zopf, célibataire, il donne les noms de son père Josef Zopf et de sa mère Catharina. Le dernier mot de la ligne est difficile à lire. Deux baptêmes plus anciens de la même paroisse suggèrent la lecture Kranz. Le 1ᵉʳ janvier 1810, le prêtre baptise en latin Bernardus, fils de Joseph Zapf et de Katharina Kranz. Le 21 mars 1815, il inscrit en allemand la naissance de Magdalena. Son père, Joseph Zapf, est bourgeois et journalier à Berghaupten. Sa mère s’appelle Katharina Kranz. Le lien de ces deux enfants avec Maria Anna reste à vérifier.
+Le curé de Berghaupten désigne le marié comme veuf sans rappeler ses parents. Pour Maria Anna Zopf, célibataire, il donne les noms de son père Josef Zopf et de sa mère Catharina. Le dernier mot, Kranz, se lit plus facilement en comparant cette ligne avec le mariage de Michael sur la page suivante. Le 1ᵉʳ janvier 1810, le prêtre baptise Bernardus, fils de Joseph Zapf et de Katharina Kranz. Il précise en latin que le garçon est né le même jour. Le 21 mars 1815, il inscrit en allemand la naissance de Magdalena. Son père, Joseph Zapf, est bourgeois et journalier à Berghaupten. Sa mère s’appelle Katharina Kranz. Ce sont donc un frère et une sœur de Maria Anna.
 
-Sources · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) · [AWZ4](https://www.landesarchiv-bw.de/plink/?f=5-482249-314) · [AWZ13](https://www.landesarchiv-bw.de/plink/?f=5-482245-43) · [AWZ14](https://www.landesarchiv-bw.de/plink/?f=5-482246-15)
+Sources · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) · [AWZ4](https://www.landesarchiv-bw.de/plink/?f=5-482249-314) · [AWZ13](https://www.landesarchiv-bw.de/plink/?f=5-482245-43) · [AWZ14](https://www.landesarchiv-bw.de/plink/?f=5-482246-15) · [RHG211](https://www.landesarchiv-bw.de/plink/?f=5-482247-41) · [KZP18](https://www.landesarchiv-bw.de/plink/?f=5-482245-44)
 
 ### Les parents de Carl et la signature de Josef
 
@@ -5906,9 +5930,9 @@ Sources · [AWZ23](https://www.landesarchiv-bw.de/plink/?f=5-482248-85) · [AWZ2
 
 ### Le mariage de Franziska, marraine de Theresia
 
-Au baptême de Maria Theresia en 1848, la marraine Franziska Zapf est désignée comme l’épouse d’Andreas Wüßler, journalier à Ohlsbach. Leur mariage figure dans le registre de Gengenbach. Le 2 mai 1836, à dix heures du matin, Andreas, 27 ans, d’Ohlsbach, épouse Franziska, 26 ans, de Berghaupten. Elle est fille de Joseph Zapf, bourgeois de Berghaupten, et de Katharina Kranz. Dix mois avant ces noces, une Franziska Zapf encore célibataire avait assisté au baptême du petit Karl. Le nom de ses parents et sa présence à plusieurs baptêmes font d’elle une sœur très probable de Maria Anna, la mère de Theresia. Cet Andreas d’Ohlsbach, fils de Michael, se distingue de l’Andreas Wüßler de Schwärzenbach qui épouse Maria Anna Armbruster en 1831.
+Au baptême de Maria Theresia en 1848, la marraine Franziska Zapf est désignée comme l’épouse d’Andreas Wüßler, journalier à Ohlsbach. Leur mariage figure dans le registre de Gengenbach. Le 2 mai 1836, à dix heures du matin, Andreas, 27 ans, d’Ohlsbach, épouse Franziska, 26 ans, de Berghaupten. Elle est fille de Joseph Zapf, bourgeois de Berghaupten, et de Katharina Kranz. Dix mois avant ces noces, une Franziska Zapf encore célibataire avait assisté au baptême du petit Karl. Les mariages de 1832 et de 1836 donnent les mêmes parents à Maria Anna et Franziska. Theresia a donc pour marraine sa tante maternelle. Cet Andreas d’Ohlsbach, fils de Michael, se distingue de l’Andreas Wüßler de Schwärzenbach qui épouse Maria Anna Armbruster en 1831.
 
-Sources · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [AWZ30](https://www.landesarchiv-bw.de/plink/?f=5-482258-327) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ19](https://www.landesarchiv-bw.de/plink/?f=5-482246-144) · [AWZ21](https://www.landesarchiv-bw.de/plink/?f=5-482246-161) · [AWZ3](https://www.landesarchiv-bw.de/plink/?f=5-482249-34) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248)
+Sources · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [AWZ30](https://www.landesarchiv-bw.de/plink/?f=5-482258-327) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ19](https://www.landesarchiv-bw.de/plink/?f=5-482246-144) · [AWZ21](https://www.landesarchiv-bw.de/plink/?f=5-482246-161) · [AWZ3](https://www.landesarchiv-bw.de/plink/?f=5-482249-34) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [RHG211](https://www.landesarchiv-bw.de/plink/?f=5-482247-41)
 
 ### Anton Walter, journalier à Heiligenreute
 
@@ -5930,9 +5954,9 @@ Sources · [RWG38](https://www.landesarchiv-bw.de/plink/?f=5-482249-239) · [RWG
 
 ### Katharina Kranz, née vers 1772
 
-Le 30 mai 1831 à Berghaupten, Katharina Kranz meurt à 59 ans. Le curé la désigne comme l’épouse de Josef Zapf, journalier. Son âge situe sa naissance vers 1771 ou 1772. Le registre ne nomme ni ses parents ni son lieu de naissance. En juillet 1832, Maria Anna Zopf, qui pourrait être sa fille, épouse le veuf Carl Brüderle. En mai 1836, le mariage de Franziska Zapf à Gengenbach donne de nouveau les noms du couple et indique que Katharina est décédée.
+Le 30 mai 1831 à Berghaupten, Katharina Kranz meurt à 59 ans. Le curé la désigne comme l’épouse de Josef Zapf, journalier. Son âge situe sa naissance vers 1771 ou 1772. Le registre ne nomme ni ses parents ni son lieu de naissance. En juillet 1832, sa fille Maria Anna Zopf épouse le veuf Carl Brüderle. En mai 1836, le mariage de Franziska Zapf à Gengenbach donne de nouveau les noms du couple et indique que Katharina est décédée.
 
-Sources · [AWZ31](https://www.landesarchiv-bw.de/plink/?f=5-482248-108) · [AWZ32](https://www.landesarchiv-bw.de/plink/?f=5-482248-109) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [AWZ23](https://www.landesarchiv-bw.de/plink/?f=5-482248-85)
+Sources · [AWZ31](https://www.landesarchiv-bw.de/plink/?f=5-482248-108) · [AWZ32](https://www.landesarchiv-bw.de/plink/?f=5-482248-109) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [AWZ23](https://www.landesarchiv-bw.de/plink/?f=5-482248-85) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [RHG211](https://www.landesarchiv-bw.de/plink/?f=5-482247-41)
 
 ### Où lire le baptême d’Anton en 1799 ?
 
@@ -6374,9 +6398,9 @@ Sources · [WAI31](https://www.landesarchiv-bw.de/plink/?f=5-482261-395) · [SWN
 
 ### Deux décès sur la même page à Berghaupten
 
-Dans le registre des décès de 1831, le n° 12 donne la mort de Katharina Kranz, épouse de Josef Zapf, le 30 mai. Plus bas, le 23 septembre, le curé inscrit Magdalena Zapf, fille de Josef, âgée de seize ans et demi. À deux jours près, cet âge correspond à la petite Magdalena baptisée le 21 mars 1815, fille de Josef et de Katharina. Le décès de la jeune fille ne nomme que son père. Cette identification demeure donc probable, comme le lien avec Maria Anna Zopf, future épouse de Carl Brüderle.
+Dans le registre des décès de 1831, le n° 12 donne la mort de Katharina Kranz, épouse de Josef Zapf, le 30 mai. Plus bas, le 23 septembre, le curé inscrit Magdalena Zapf, fille de Josef, âgée de seize ans et demi. À deux jours près, cet âge correspond à la petite Magdalena baptisée le 21 mars 1815, fille de Josef et de Katharina. Le décès de la jeune fille ne nomme que son père. L’identification de la défunte à la sœur de Maria Anna demeure donc probable.
 
-Sources · [AWZ31](https://www.landesarchiv-bw.de/plink/?f=5-482248-108) · [WAI32](https://www.landesarchiv-bw.de/plink/?f=5-482248-110) · [AWZ14](https://www.landesarchiv-bw.de/plink/?f=5-482246-15) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ23](https://www.landesarchiv-bw.de/plink/?f=5-482248-85)
+Sources · [AWZ31](https://www.landesarchiv-bw.de/plink/?f=5-482248-108) · [WAI32](https://www.landesarchiv-bw.de/plink/?f=5-482248-110) · [AWZ14](https://www.landesarchiv-bw.de/plink/?f=5-482246-15) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ23](https://www.landesarchiv-bw.de/plink/?f=5-482248-85) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [RHG211](https://www.landesarchiv-bw.de/plink/?f=5-482247-41)
 
 ### Deux peintres appelés Ludwig Walter
 
@@ -6506,9 +6530,9 @@ Sources · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [VWL1
 
 ### Les générations de la piste Wüßler
 
-En 1882, l’index de Berghaupten signale Anna chez Joseph Wüßler et Theresia Brüderle. Le mariage de ce couple, le 19 août 1867, conduit d’un côté aux fermes de Schwärzenbach et de Mittelbach, de l’autre aux journaliers de Berghaupten. On peut ainsi remonter jusqu’à quatre couples d’arrière-grands-parents, avec deux filiations encore incertaines du côté de Carl Brüderle et de Maria Anna Zopf. La piste de Maria Anna Späth pourrait prolonger cette ascendance de trois générations. Elle dépend du mariage de 1802. L’identité de cette enfant avec l’épouse de Georg Walter reste à démontrer.
+En 1882, l’index de Berghaupten signale Anna chez Joseph Wüßler et Theresia Brüderle. Le mariage de ce couple, le 19 août 1867, conduit d’un côté aux fermes de Schwärzenbach et de Mittelbach, de l’autre aux journaliers de Berghaupten. On peut ainsi remonter jusqu’à quatre couples d’arrière-grands-parents, dont un reste à confirmer du côté de Carl Brüderle. Pour sa femme Maria Anna Zopf, le mariage de 1832 donne les noms de ses deux parents. La piste de Maria Anna Späth pourrait prolonger cette ascendance de trois générations. Elle dépend du mariage de 1802. L’identité de cette enfant avec l’épouse de Georg Walter reste à démontrer.
 
-Sources · [BAW2](https://en.geneanet.org/cercles/view/colgnecm1473000/14092905) · [BAW1](https://en.geneanet.org/fonds/individus/?go=1&nom=WUSSLER&place__0__=Berghaupten+%28A.+Offenburg%29%2C+Baden&size=50) · [BAW12](https://www.filae.com/search?ln=Wussler&fln=Wussler&mln=Bruderle&ffn=Josef&mfn=Theresia) · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351) · [BAW15](https://www.landesarchiv-bw.de/plink/?f=5-482261-131) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler) · [BLB16](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1782845)
+Sources · [BAW2](https://en.geneanet.org/cercles/view/colgnecm1473000/14092905) · [BAW1](https://en.geneanet.org/fonds/individus/?go=1&nom=WUSSLER&place__0__=Berghaupten+%28A.+Offenburg%29%2C+Baden&size=50) · [BAW12](https://www.filae.com/search?ln=Wussler&fln=Wussler&mln=Bruderle&ffn=Josef&mfn=Theresia) · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351) · [BAW15](https://www.landesarchiv-bw.de/plink/?f=5-482261-131) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler) · [BLB16](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1782845) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [RHG211](https://www.landesarchiv-bw.de/plink/?f=5-482247-41)
 
 ### La petite Theresia du 20 juillet 1859
 
@@ -7654,7 +7678,7 @@ Sources · [AMW72](https://www.landesarchiv-bw.de/plink/?f=5-482249-132) · [HAG
 
 À cinq reprises, le curé de Gengenbach prend soin de préciser qui est Maria Anna Zapf. C’est la femme de Karl Brüderle de Berghaupten. Elle est marraine de Theresia en 1838, de Franziska en 1839, d’Euphrosina en 1842, de Justina en 1843 et de Veronica en 1844. Les filles ont pour parents Andreas Wüßler et Franziska Zapf. En avril 1844, le chemin s’inverse. À Berghaupten, Franziska Zapf, épouse d’Andreas, devient la marraine de la petite Franziska Brüderle. Les baptêmes permettent de suivre les deux femmes d’un village à l’autre malgré les graphies Zapf et Zopf.
 
-Sources · [WHK72](https://www.landesarchiv-bw.de/plink/?f=5-482257-315) · [AMW47](https://www.landesarchiv-bw.de/plink/?f=5-482257-365) · [AMW60](https://www.landesarchiv-bw.de/plink/?f=5-482261-203) · [AMW275](https://www.landesarchiv-bw.de/plink/?f=5-482261-296) · [AMW276](https://www.landesarchiv-bw.de/plink/?f=5-482261-377) · [AWZ33](https://www.landesarchiv-bw.de/plink/?f=5-482249-114) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317)
+Sources · [WHK72](https://www.landesarchiv-bw.de/plink/?f=5-482257-315) · [AMW47](https://www.landesarchiv-bw.de/plink/?f=5-482257-365) · [AMW60](https://www.landesarchiv-bw.de/plink/?f=5-482261-203) · [AMW275](https://www.landesarchiv-bw.de/plink/?f=5-482261-296) · [AMW276](https://www.landesarchiv-bw.de/plink/?f=5-482261-377) · [AWZ33](https://www.landesarchiv-bw.de/plink/?f=5-482249-114) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [RHG211](https://www.landesarchiv-bw.de/plink/?f=5-482247-41)
 
 ### Les quatre premières filles retrouvées à Ohlsbach
 
@@ -7865,6 +7889,132 @@ Sources · [SRW2](https://kiosque.limedia.fr/ark:/79345/dm6bzmv6fm43kbrt/p3.item
 Hildegarde Marianne Rinner est née le 26 février 1937 à Stiring-Wendel et morte le 19 janvier 2022 à Freyming-Merlebach. La date de naissance tombe entre le mariage de Sophie en 1932 et l’annonce de 1939. Mais les journaux citent aussi un Eugène Rinner, employé des mines à Stiring, décoré de la médaille de vermeil de la Reconnaissance française en 1929. Plusieurs Rinner sont donc à distinguer. L’index des décès ne donne pas les parents d’Hildegarde.
 
 Sources · [SRW4](https://deces.matchid.io/id/ZUSwJtfC71LS) · [SRW1](https://kiosque.limedia.fr/ark:/79345/dwjxnmh8blskvz1n/p3.item.r=Rinner) · [MKP14](https://kiosque.limedia.fr/ark:/79345/dp110mdz84173h41/p5.item.r=Rinner) · [SRW5](https://kiosque.limedia.fr/ark:/79345/dhrz0wjdkfg89875/p3.item.r=Rinner)
+
+### Frieda Wußler, le 1ᵉʳ mars à Merlebach
+
+Frieda a trois mois quand son prénom paraît dans le journal officiel allemand. Le greffier de Forbach y écrit deux fois sa date de naissance, le 1ᵉʳ mars 1914, et nomme sa mère Therese Wußler. Le nom de la commune s’écrit alors Merlenbach. Pour la famille de Rose, l’indice le plus intéressant vient de l’homme qui représente la petite fille au tribunal.
+
+Sources · [FRD2](https://ub-backup.bib.uni-mannheim.de/iipsrv/iipsrv.fcgi?FIF=/reichsanzeiger/film/135-9543/0664.jp2&RGN=0.520,0.636,0.096,0.213&WID=968&QLT=98&CVT=JPEG) · [FRD1](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/135-9543/0664.jp2) · [FRD3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/220)
+
+### Le tuteur de Frieda habite au numéro 40
+
+L’avis du 18 juin donne un nom, un métier et une adresse. Adolph Lehmann est mineur, domicilié au 40 Langestr. à Merlebach. Il demande pour Frieda une pension de 45 marks par trimestre jusqu’à ses seize ans. L’audience est prévue le 8 octobre 1914 à 15 h 15. On ignore quelle suite le tribunal a donnée à la demande. L’adresse indiquée est celle du tuteur. Le texte ne dit pas où vivent la petite fille et sa mère.
+
+Sources · [FRD2](https://ub-backup.bib.uni-mannheim.de/iipsrv/iipsrv.fcgi?FIF=/reichsanzeiger/film/135-9543/0664.jp2&RGN=0.520,0.636,0.096,0.213&WID=968&QLT=98&CVT=JPEG) · [FRD1](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/135-9543/0664.jp2)
+
+### La rue Longue et les maisons de la mine
+
+À Merlebach, les mineurs de la rue Longue et de la rue du Nord disposent de logements de trois pièces, d’environ 50 m². Dans la même cité, les employés de la rue Houillère en ont cinq ou six, sur environ 100 m². Côté cour, les familles accèdent aux jardins et aux dépendances. La rue Longue est la piste à suivre pour « Langestr. ». La description de la cité ne permet pas de reconnaître le n° 40 de 1914.
+
+Sources · [FRD4](https://s3.static-footeo.com/uploads/fchochwaldfreyming/Medias/HISTORIQUE/CiteHochwald__mi5e51.pdf#page=4) · [FRD2](https://ub-backup.bib.uni-mannheim.de/iipsrv/iipsrv.fcgi?FIF=/reichsanzeiger/film/135-9543/0664.jp2&RGN=0.520,0.636,0.096,0.213&WID=968&QLT=98&CVT=JPEG)
+
+### Adolph et Adolphe, un seul mineur ?
+
+Le mari de Françoise Wussler a quitté Berghaupten en 1912. Il travaille à Merlebach, où il perdra la vie avec son fils Charles à la mine en 1925. Le tuteur de Frieda porte le même nom et exerce le même métier dans la même commune en 1914. Pour savoir si ces deux Adolphe ne font qu’un, il reste à chercher l’adresse des Lehmann dans la naissance de Frédéric en 1912 puis dans les mariages des aînés.
+
+Sources · [PXR1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3660300) · [FRD2](https://ub-backup.bib.uni-mannheim.de/iipsrv/iipsrv.fcgi?FIF=/reichsanzeiger/film/135-9543/0664.jp2&RGN=0.520,0.636,0.096,0.213&WID=968&QLT=98&CVT=JPEG) · [PXR3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/334) · [BMP18](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153) · [LMW6](https://www.filae.com/search?ln=Lehmann&mln=Wussler&mfn=Fran%C3%A7oise&ffn=Adolphe&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [LMW13](https://www.filae.com/search?ln=Lehmann&mln=Wussler&ffn=Adolphe&mfn=Fran%C3%A7oise&lon=7.98672&lat=48.40602&gid=2950492&fc=PPLA4&di=2925180&ri=2953481&pn=Berghaupten%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [KFM1](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/229)
+
+### Frieda pourrait-elle être une cousine de Rose ?
+
+À Berghaupten, les relevés des enfants de Joseph Wüßler et Theresia Brüderle donnent notamment Franziska en 1871, Anna en 1882 et Theresia en 1885. En Moselle, trois noms leur font écho. Françoise est mariée à un Lehmann, Anne à un Walter, et Therese est la mère de Frieda. Si Anne et Therese sont les deux sœurs de Berghaupten et si Rose est bien la fille d’Anne, Rose et Frieda seraient cousines germaines. Aucun acte consulté ne réunit encore ces trois femmes en Moselle.
+
+Sources · [BAW17](https://www.filae.com/search?ln=Wussler&mln=Bruderle&sy=1865&ey=1900&yf=5&lon=8.23944&lat=48.7606&gid=2953504&fc=PPL&di=2892794&ri=2953481&pn=Baden-Baden%2C+District+de+Karlsruhe%2C+Bade-Wurtemberg%2C+Allemagne&pf=2) · [BAW3](https://en.geneanet.org/cercles/view/colgnecm1473000/14098938) · [BAW2](https://en.geneanet.org/cercles/view/colgnecm1473000/14092905) · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351) · [FRD2](https://ub-backup.bib.uni-mannheim.de/iipsrv/iipsrv.fcgi?FIF=/reichsanzeiger/film/135-9543/0664.jp2&RGN=0.520,0.636,0.096,0.213&WID=968&QLT=98&CVT=JPEG) · [LMW6](https://www.filae.com/search?ln=Lehmann&mln=Wussler&mfn=Fran%C3%A7oise&ffn=Adolphe&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler) · [BLB16](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1782845)
+
+### Deux lignes avant la lettre Z
+
+La table des naissances de Merlebach donne Franz et Georges à la fin des W, en mars 1914. On retrouve les mêmes prénoms dans la table des décès, Franz en avril et Georges en septembre. L’index les classe sous Wunler, une graphie utile pour retrouver la page. Ni l’âge ni les parents ne figurent dans ces deux lignes de décès. La question de leur parenté reste ouverte. Aucune de ces quatre lignes ne porte le prénom de Frieda.
+
+Sources · [FRD3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/220) · [FRD11](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/252) · [FRD12](https://www.filae.com/search?ln=Wunler&sy=1914&ey=1914&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [FRD8](https://www.filae.com/search?ln=Wussler&fn=Frieda&sy=1914&ey=1914) · [FRD9](https://www.filae.com/search?ln=Wussler&fn=Frida&sy=1914&ey=1914) · [FRD2](https://ub-backup.bib.uni-mannheim.de/iipsrv/iipsrv.fcgi?FIF=/reichsanzeiger/film/135-9543/0664.jp2&RGN=0.520,0.636,0.096,0.213&WID=968&QLT=98&CVT=JPEG)
+
+### Georges Wussler et les enfants Walter
+
+À Merlebach en 1914, Georges est à la fois un prénom d’enfant et un prénom de père. La naissance de Georges Wussler ressort avec Joseph et Marie comme prénoms des parents. Dans celle d’Alfred Walter, né le 13 juin, c’est le père qui se prénomme Georges et sa femme qui porte le nom de Wussler. Les deux citations de Joseph comme père ne suffisent pas à nommer son deuxième enfant.
+
+Sources · [FRD7](https://www.filae.com/search?ln=Wussler&fn=Georges&ffn=Joseph&mfn=Marie&sy=1914&ey=1914&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [FRD6](https://www.filae.com/search?ln=Wussler&fn=Georges&ffn=Joseph&sy=1914&ey=1914) · [FRD5](https://www.filae.com/search?ln=Wussler&sy=1914&ey=1914&yf=5&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [FRD10](https://www.filae.com/search?ln=Wussler&fn=Joseph&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [LY67](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/251) · [FRD13](https://www.filae.com/search?ln=Walter&fn=Alfred&sy=1914&ey=1914&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [WUS6](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&sy=1912&ey=1925)
+
+### Deux matins de février à Berghaupten
+
+Le vendredi 15 février 1952, la paroisse annonce une messe à sept heures pour Serafine Wußler née Michel. Le lendemain à la même heure vient Franziska Lehmann née Wußler, morte en Sarre. Deux lignes suffisent à montrer pourquoi il faut lire les noms en entier. Pour la première femme, Wußler est le nom d’épouse. Pour la seconde, c’est le nom de naissance, comme pour Anna Walter.
+
+Sources · [LMW2](https://digital.blb-karlsruhe.de/i3f/v20/9196134/2520,4700,1200,410/full/0/default.jpg) · [LMW1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9196134) · [LMW3](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6401969) · [BLB3](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9196674)
+
+### Luise ou Seraphine Michel ?
+
+Le 4 février 1950, le journal d’Offenburg rend hommage à Luise Wußler née Michel, enterrée un jeudi matin à 55 ans. Dix jours plus tard, la rubrique paroissiale annonce deux offices au nom de Seraphine Wußler. L’année suivante, le service anniversaire du 10 février donne pour cette dernière le nom de naissance Michel. Une femme portant deux prénoms, une erreur du journal ou deux personnes différentes ? Il faudrait lire le registre des décès pour en décider.
+
+Sources · [MIB7](https://digital.blb-karlsruhe.de/i3f/v20/6364181/265,2280,1080,505/full/0/default.jpg) · [MIB6](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6364181) · [MIB9](https://digital.blb-karlsruhe.de/i3f/v20/6364227/2540,1650,1200,650/full/0/default.jpg) · [MIB8](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6364227) · [MIB2](https://digital.blb-karlsruhe.de/i3f/v20/9194740/2730,2800,1360,565/full/0/default.jpg) · [MIB1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9194740) · [LMW2](https://digital.blb-karlsruhe.de/i3f/v20/9196134/2520,4700,1200,410/full/0/default.jpg)
+
+### Les enfants de Karl et d’Adelheid
+
+Dans la même paroisse, une messe du 14 septembre 1954 réunit les noms de Karl Wußler et de son épouse Adelheid née Feger. Les relevés allemands font apparaître trois enfants sous ces noms, Josef en 1890, Seraphine en 1891 et Karl en 1894. Un arbre collaboratif donne aussi au fils Josef une compagne prénommée Seraphine, née Michel. Sa sœur et sa compagne porteraient donc le même prénom. Rien ici ne permet d’attribuer ce foyer au charron de Neuhausen, mari de Franziska Göppert.
+
+Sources · [MIB4](https://digital.blb-karlsruhe.de/i3f/v20/9199390/2660,4070,1360,560/full/0/default.jpg) · [MIB3](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199390) · [MIB11](https://www.filae.com/search?ln=Wussler&ffn=Karl&mln=Feger&sy=1880&ey=1900&yf=5) · [MIB10](https://www.filae.com/search?ln=Wussler&fn=Josef&mln=Feger&sy=1890&ey=1890) · [MIB5](https://ancestors.familysearch.org/en/GQ33-4SK/josef-wussler-1890) · [RHG152](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1797338) · [RHG138](https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/9016049)
+
+### Le frère de Maria Anna sur la page suivante
+
+Au mariage de Maria Anna Zopf et de Carl Brüderle, le 9 juillet 1832, le nom de la mère tient tout juste en bout de ligne. Pour lire Kranz, il suffit de tourner la page. À gauche, la table de 1832 rappelle le mariage n° 5. À droite, le 7 janvier 1833, Michael Zapf épouse Francisca Biedermann. Le curé lui donne pour parents Josef Zapf et Katharina Kranz. Le mariage de Franziska, à Gengenbach en 1836, nomme le même couple. La graphie change entre Zopf et Zapf, entre Catharina et Katharina. On retrouve les deux sœurs comme marraines chez l’une et chez l’autre.
+
+Sources · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [AWZ31](https://www.landesarchiv-bw.de/plink/?f=5-482248-108) · [AWZ32](https://www.landesarchiv-bw.de/plink/?f=5-482248-109) · [AWZ33](https://www.landesarchiv-bw.de/plink/?f=5-482249-114) · [WHK72](https://www.landesarchiv-bw.de/plink/?f=5-482257-315)
+
+### Dix enfants de Josef et Katharina
+
+Les registres permettent de réunir dix enfants du journalier Josef Zapf et de Katharina Kranz. Cinq se marient entre 1828 et 1843. Ce sont Johannes, Maria Anna, Michael, Franziska et Catharina. Bernardus naît et reçoit le baptême le jour de l’an 1810. Jakob, né le 19 juin 1811, meurt seize jours plus tard. Philipp figure dans la table de 1812 et Magdalena dans le registre de 1815. Le décès de leur frère Josef en 1827 donne aussi les deux noms des parents. Pour rattacher ces dix enfants à la famille de Rose, il faut encore vérifier que l’Anna Wüßler de 1882 est bien l’Anne Walter de Merlebach.
+
+Sources · [RHG211](https://www.landesarchiv-bw.de/plink/?f=5-482247-41) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [KZP16](https://www.landesarchiv-bw.de/plink/?f=5-482261-320) · [AWZ13](https://www.landesarchiv-bw.de/plink/?f=5-482245-43) · [RHG274](https://www.landesarchiv-bw.de/plink/?f=5-482245-10) · [RHG276](https://www.landesarchiv-bw.de/plink/?f=5-482245-16) · [KZP5](https://www.landesarchiv-bw.de/plink/?f=5-482245-55) · [KZP6](https://www.landesarchiv-bw.de/plink/?f=5-482248-79) · [AWZ14](https://www.landesarchiv-bw.de/plink/?f=5-482246-15) · [AWZ23](https://www.landesarchiv-bw.de/plink/?f=5-482248-85) · [BAW2](https://en.geneanet.org/cercles/view/colgnecm1473000/14092905) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler)
+
+### Où est morte Franziska Lehmann ?
+
+Le journal de Berghaupten indique seulement la Sarre. Il annonce un office pour Franziska, née Wußler, le 16 février 1952. Pour les années 1951 et 1952, la table des décès du bureau central de Sarrebruck contient des Lehmann prénommés Jakob, Albert et Wilhelm Erich. On n’y retrouve pas Franziska, même en cherchant à son nom de naissance. La Sarre compte bien d’autres bureaux. Une messe peut aussi être célébrée plusieurs années après un décès.
+
+Sources · [LMW2](https://digital.blb-karlsruhe.de/i3f/v20/9196134/2520,4700,1200,410/full/0/default.jpg) · [LMW1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9196134) · [SAW9](https://www.saarbruecken.de/kultur/stadtarchiv/familienforschung/personenstandsregister) · [MIB12](https://scopearchiv.saarbruecken.de/Dateien/69/D349914.pdf#page=511) · [MIB13](https://scopearchiv.saarbruecken.de/Dateien/69/D349914.pdf#page=512) · [MIB14](https://scopearchiv.saarbruecken.de/Dateien/69/D349958.pdf#page=442)
+
+### La mariée est une Dorner et sa mère une Zapf
+
+Le 19 mai 1828 à huit heures, Johannes Zapf épouse Maria Anna Dorner à Berghaupten. Après les noms des parents de Johannes, Joseph Zapf et Katharina Kranz, le curé donne ceux des parents de la mariée. Johannes Dorner et Theresia Zapf sont tous deux déjà morts. Le marié et sa belle-mère portent le même nom. Quant aux témoins, Martin et Joseph Zapf, le curé précise qu’ils sont du village. Leur parenté avec le couple reste inconnue.
+
+Sources · [RHG211](https://www.landesarchiv-bw.de/plink/?f=5-482247-41) · [BGE3](https://www.landesarchiv-bw.de/plink/?f=5-482247-40) · [KZP13](https://www.filae.com/search?ln=Zapf&ffn=Jos*&mln=Kranz&mfn=Katharina&fn=Johann*&pln=Dorner&sy=1828&ey=1828&yf=5)
+
+### Le garçon de treize ans
+
+La dernière ligne de la table des naissances de 1812 donne Philipp Zapf au n° 13. Sur l’acte, on distingue juillet, mais l’encre du verso gêne la lecture du jour. Le registre de 1826 est plus clair. Le 30 janvier, à onze heures du soir, meurt un garçon de treize ans, fils de Joseph Zapf et de Katharina Kranz. Le curé écrit son prénom « Pilip ». Trois jours plus tard, le 2 février à neuf heures, la paroisse l’enterre à Berghaupten.
+
+Sources · [KZP6](https://www.landesarchiv-bw.de/plink/?f=5-482248-79) · [KZP7](https://www.landesarchiv-bw.de/plink/?f=5-482248-83) · [KZP5](https://www.landesarchiv-bw.de/plink/?f=5-482245-55) · [KZP4](https://www.landesarchiv-bw.de/plink/?f=5-482245-26) · [KZP8](https://www.landesarchiv-bw.de/plink/?f=5-482245-27) · [KZP12](https://www.filae.com/search?ln=Zapf&ffn=Jos*&mln=Kranz&mfn=Katharina&fn=Phil*&sy=1812&ey=1812&yf=5)
+
+### Deux Maria Anna épousent un Brüderle
+
+À Berghaupten, le 23 novembre 1825, Maria Anna Zapf épouse Michael Brüderle. Le 9 juillet 1832, Maria Anna Zopf épouse Carl Brüderle. Les noms des parents permettent de distinguer les deux femmes. La première est fille de Mathias Zapf et de Maria Anna Ehret, morte en mars 1814. La seconde est fille du journalier Josef Zapf et de Katharina Kranz. C’est chez cette seconde Maria Anna que naît en 1848 Theresia Brüderle, future épouse de Joseph Wüßler.
+
+Sources · [RHG161](https://www.landesarchiv-bw.de/plink/?f=5-482247-35) · [NOB1](https://www.landesarchiv-bw.de/plink/?f=5-482248-17) · [RHG238](https://www.landesarchiv-bw.de/plink/?f=5-482248-19) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351)
+
+### Le parrain et la marraine de Franziska Walter
+
+Le 4 mars 1817, le curé de Berghaupten baptise Franziska Walter, née la veille. Il précise que le père Philipp et la marraine Franziska sont tous les deux enfants de Martin Walter. La mère Magdalena et le parrain Michael sont tous les deux enfants de Mathias Zapf. Un oncle et une tante se tiennent donc près de l’enfant. Les parents se marient le 17 août 1818. Ce Michael est à distinguer du fils de Josef et de Katharina. En 1819, on retrouve les prénoms de Michael, Magdalena et Maria Anna parmi les créanciers de Mathias Zapf.
+
+Sources · [KZP1](https://www.landesarchiv-bw.de/plink/?f=5-482246-27) · [RHG85](https://www.landesarchiv-bw.de/plink/?f=5-482246-31) · [BLB8](https://www.landesarchiv-bw.de/plink/?f=5-482247-17) · [RHG161](https://www.landesarchiv-bw.de/plink/?f=5-482247-35) · [AWZ2](https://www.landesarchiv-bw.de/plink/?f=5-482247-49) · [AMW156](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868473)
+
+### Trois décès au nom de Josef Zapf
+
+En juillet 1824, un cultivateur veuf meurt à Berghaupten. Or Katharina est encore en vie et son mari est journalier. En mars 1827, le curé nomme les deux parents du défunt. C’est leur fils Josef. En mai 1831, il inscrit la mort de Katharina Kranz à 59 ans. Reste un veuf nommé Josef Zapf, mort le 15 décembre 1837 à l’Oberthal. Faute du nom de sa femme, cette dernière date reste à part.
+
+Sources · [KZP2](https://www.landesarchiv-bw.de/plink/?f=5-482248-71) · [KZP3](https://www.landesarchiv-bw.de/plink/?f=5-482248-73) · [AWZ23](https://www.landesarchiv-bw.de/plink/?f=5-482248-85) · [AWZ24](https://www.landesarchiv-bw.de/plink/?f=5-482248-86) · [AWZ31](https://www.landesarchiv-bw.de/plink/?f=5-482248-108) · [WFB4](https://www.landesarchiv-bw.de/plink/?f=5-482248-139)
+
+### Deux frères, les mêmes parrain et marraine
+
+En 1810, Mathias Walter et Franziska Schappacher, épouse de Johann Armbruster, accompagnent le petit Johannes Evangelista Brüderle à son baptême. En septembre 1812, ils reviennent pour Franz Michael. Les deux garçons ont pour parents le journalier Joseph Brüderle et Maria Anna Zapf. Les mêmes témoins, Mathias Walter et Joseph Brüderle, figurent aussi aux deux sépultures. La table annuelle donne les deux prénoms du second. Au décès du 5 octobre, le curé écrit seulement Michael. Les quatorze jours qu’il lui attribue concordent mal avec le 16 septembre que l’on croit lire à la naissance. La copie des décès porte une certification du 15 octobre 1867, cinquante-cinq ans plus tard. Le jour exact de la naissance reste ouvert.
+
+Sources · [KZP8](https://www.landesarchiv-bw.de/plink/?f=5-482245-27) · [KZP9](https://www.landesarchiv-bw.de/plink/?f=5-482245-54) · [AWZ15](https://www.landesarchiv-bw.de/plink/?f=5-482245-51) · [AWZ16](https://www.landesarchiv-bw.de/plink/?f=5-482245-13) · [KZP10](https://www.landesarchiv-bw.de/plink/?f=5-482245-58) · [KZP11](https://www.landesarchiv-bw.de/plink/?f=5-482245-60) · [KZP14](https://www.landesarchiv-bw.de/plink/?f=5-482245-57) · [KZP15](https://www.landesarchiv-bw.de/plink/?f=5-482245-59) · [RHG278](https://www.landesarchiv-bw.de/plink/?f=5-482248-15)
+
+### Une sœur née en février 1796
+
+Dans le quartier d’Oberdorf, à Gengenbach, Catharina Zapf épouse le veuf Joseph Suhm le 1ᵉʳ juin 1843. Le prêtre inscrit leurs dates de naissance dans l’acte. Le marié est né le 16 avril 1798, la mariée le 15 février 1796. Aux noms des parents de Catharina, Joseph Zapf et Catharina Kranz, il ajoute deux petites croix. Tous deux sont déjà décédés. Sept ans plus tôt, au mariage de Franziska, seule leur mère était indiquée comme défunte. Le décès de Josef en 1837 cadre avec cette chronologie, sans que l’on puisse encore l’attribuer au père.
+
+Sources · [KZP16](https://www.landesarchiv-bw.de/plink/?f=5-482261-320) · [KZP17](https://www.landesarchiv-bw.de/plink/?f=5-482261-325) · [KZP19](https://www.filae.com/search?ln=Su*&fn=Joseph&pln=Zapf&sy=1843&ey=1843&yf=5) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [AWZ31](https://www.landesarchiv-bw.de/plink/?f=5-482248-108) · [WFB4](https://www.landesarchiv-bw.de/plink/?f=5-482248-139)
+
+### Le premier matin de 1810
+
+Dans le registre de Berghaupten, le premier baptême de 1810 porte le nom de Bernardus Zapf. Le prêtre l’inscrit dans la matinée. Après les noms des parents, il précise en latin que le garçon est né le jour même de son baptême. On peut ainsi inscrire le 1ᵉʳ janvier pour les deux événements. Les signatures se trouvent au haut du feuillet suivant.
+
+Sources · [AWZ13](https://www.landesarchiv-bw.de/plink/?f=5-482245-43) · [KZP18](https://www.landesarchiv-bw.de/plink/?f=5-482245-44)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 

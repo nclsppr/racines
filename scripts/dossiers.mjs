@@ -190,6 +190,11 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     joseph1861:'JWO15', partageohlsbach:'JWO17', mateus1558:'SAE1', apollonia1601:'VRG23', deuxmattheus:'VRG23', saanen1640:'VRG23',
     saaneverssarre:'SAE2', huitreutler:'VRG23', mereetfille1749:'VRG44', cousines1731:'VRG44', deuxfoisleber:'VRG44', annabarbara1735:'VRG44',
     stiringcharente:'SRW2', rinner1937:'SRW4',
+    frieda1914:'FRD2', tuteurfrieda:'FRD2', ruelongue1914:'FRD4', deuxadolphe:'PXR1', troiswussler:'BAW17', deuxwussler1914:'FRD3',
+    georgeswussler:'FRD7', deuxjours1952:'LMW2', seraphinemichel:'MIB7', karletadelheid:'MIB4', juin1957:'LY26', kranz1832:'AWZ1',
+    dixzapf:'RHG211', lehmannsarre:'LMW2', dorner1828:'RHG211', philipp1826:'KZP6', deuxmarieanne:'RHG161', parrain1817:'KZP1',
+    troisjosefzapf:'KZP2', franzmichael1812:'KZP8', roncourt1907:'LY108', saintemarie1907:'NRC67', albert1907:'NRC71', catharina1796:'KZP16',
+    bernardus1810:'AWZ13',
     reconnaissancemohr:'MMX1',photosleinenbach:'MMX20',ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
   const [key,i]=passagesDirects[alias];
   assert(dossiers[key].sections[i][2].includes(ref),alias);
