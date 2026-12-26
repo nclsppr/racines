@@ -52,6 +52,11 @@ function mountSky(){
  const cam=new T.PerspectiveCamera(38,1,1,2000),time={value:0},lamp={value:new T.Vector3(0,60,60)},mouse={value:new T.Vector2()};
  const gaps={uGap:{value:memories.map(()=>new T.Vector4())},uOpen:{value:memories.map(()=>0)},uFace:{value:34}},bead={value:1};
  const loader=new T.TextureLoader(),texture=(src,done)=>{const t=loader.load(src,()=>{done?.(t);wake()});t.colorSpace=T.NoColorSpace;t.anisotropy=4;t.generateMipmaps=true;return t};
+ // The pictures under the ground wait for the first scroll, so a visitor who stays at the surface never downloads them.
+ let waiting=[];
+ const later=(uniform,src,done)=>{const load=()=>{uniform.value=texture(src,done)};waiting?waiting.push(load):load();return uniform};
+ const deeper=()=>{if(!waiting||scrollY<8)return;const list=waiting;waiting=null;removeEventListener('scroll',deeper);list.forEach(load=>load());wake()};
+ addEventListener('scroll',deeper,{passive:true});
  const shader=(o,u={})=>new T.ShaderMaterial({...o,uniforms:{uTime:time,uLamp:lamp,...u},fragmentShader:glsl+o.fragmentShader,vertexShader:'uniform float uTime;\n'+o.vertexShader});
  let page=0,paused=false,running=false,last=0,w=1,h=1,full=1,half=90,wide=140,y=64,aim=64,slow=0,frames=0,home=null,banner=null,pointer=null;
 
@@ -249,12 +254,13 @@ function mountSky(){
     vec3 c=texture2D(uMap,uv).rgb;float lum=dot(c,vec3(.3,.59,.11));c*=.86+.16*sin(uTime*.9)*lum;
     c+=GOLD*smoothstep(.5,.9,lum)*water*.18*noise(uv*60.+uTime*.6);
     float side=smoothstep(0.,.16,vUv.x)*smoothstep(1.,.84,vUv.x);
-    gl_FragColor=vec4(c,smoothstep(.98,.7,vUv.y+noise(vUv*14.)*.06)*side);}`},{uMap:{value:texture(lite.source||images.source)},uMouse:mouse}));
+    gl_FragColor=vec4(c,smoothstep(.98,.7,vUv.y+noise(vUv*14.)*.06)*side);}`},{uMap:later({value:null},lite.source||images.source),uMouse:mouse}));
   scene.add(spring);
 
   /* Pictures buried at their own date */
   const frames=memories.map((m,i)=>{
-   const u={uMap:{value:texture(lite[m.src]||images[m.src],t=>{const a=t.image.width/t.image.height;u.uCrop.value.set(Math.min(1,1.25/a),Math.min(1,a/1.25))})},uCrop:{value:new T.Vector2(1,1)},uOn:{value:0}};
+   const u={uMap:{value:null},uCrop:{value:new T.Vector2(1,1)},uOn:{value:0}};
+   later(u.uMap,lite[m.src]||images[m.src],t=>{const a=t.image.width/t.image.height;u.uCrop.value.set(Math.min(1,1.25/a),Math.min(1,a/1.25))});
    const f=new T.Mesh(new T.PlaneGeometry(1.65,1.4),shader({transparent:true,depthTest:false,depthWrite:false,vertexShader:'varying vec2 vQ;varying vec3 vP;void main(){vQ=position.xy;vec4 p=modelMatrix*vec4(position,1.);vP=p.xyz;gl_Position=projectionMatrix*viewMatrix*p;}',fragmentShader:`
     uniform sampler2D uMap;uniform vec2 uCrop;uniform float uOn;varying vec2 vQ;varying vec3 vP;
     void main(){vec2 at=vQ/vec2(1.25,1.)+.5,e=min(at,1.-at)*vec2(1.25,1.);float edge=min(e.x,e.y);

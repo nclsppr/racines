@@ -2978,7 +2978,7 @@ Sources · [MO4](https://www.bistum-trier.de/export/sites/portal/archiv/.galleri
 
 ### Peter Mohr épouse Barbara Wolf en 1828
 
-La liste des noms du livre de Püttlingen ajoute un foyer à Schwarzenholz. Peter Mohr, né en 1794, y épouse en 1828 Barbara Wolf, née en 1807 au village. C’est le dernier des trois Peter, et le seul homme connu qui ait pu transmettre le nom Mohr après 1827. Jakob, le mineur, naît en 1858. Barbara a alors 51 ans, elle ne peut donc pas être sa mère. Il manque une génération. La même liste cite une Barbara Mohr, née à Schwarzenholz en 1834, mariée en 1867 à Johann Paech et installée à Püttlingen. Rien ne la relie encore à Jakob, mais sa fille Margareta naît justement à Püttlingen. Le baptême de 1858 doit nommer ses parents.
+La liste des noms du livre de Püttlingen ajoute un foyer à Schwarzenholz. Peter Mohr, né en 1794, y épouse en 1828 Barbara Wolf, née en 1807 au village. C’est le dernier des trois Peter, et le seul homme connu qui ait pu transmettre le nom Mohr après 1827. Jakob, le mineur, naît en 1858. Barbara a alors 51 ans, elle ne peut donc pas être sa mère. Il manque une génération. La même liste cite une Barbara Mohr, née à Schwarzenholz en 1834, mariée en 1867 à Johann Paech et installée à Püttlingen. Rien ne la relie encore à Jakob, mais Margareta, la fille de Jakob, naît justement à Püttlingen. Le baptême de 1858 doit nommer ses parents.
 
 Sources · [PUE1](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf) · [MZM1794](https://gedbas.genealogy.net/person/show/1370106162) · [KBJAKOBR](https://gw.geneanet.org/rfalk1?lang=fr&n=mohr&p=jakob)
 
