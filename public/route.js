@@ -27,6 +27,7 @@ function openReference(){
  const key=location.hash.slice(1);
  if(!key){activeSosa=root=selected=1;mode=0;return go(0)}
  if(key==='atlas')return go(2);
+ if(key==='film'){go(0);return film()}
  const person=/^personne-(\d+)$/.exec(key);if(person&&personBySosa.has(person[1]))return pick(personBySosa.get(person[1]),+person[1]);
  const someone=/^arbre-(\d+)$/.exec(key);if(someone&&Object.hasOwn(relatives,someone[1]))return pick(+someone[1]);
  if(key==='familles'){familyTab=0;return go(1)}

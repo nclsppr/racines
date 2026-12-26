@@ -258,6 +258,9 @@ h1{font-size:clamp(46px,6.3vw,104px);line-height:.88;letter-spacing:0;max-width:
 .tile.feature .cap{max-width:680px;padding:clamp(18px,3vw,46px)}
 .tile.feature .cap b{font-size:clamp(36px,5vw,76px)}
 .tile.feature .cap span{font:400 clamp(18px,1.6vw,23px)/1.4 var(--read)}
+.film{margin-bottom:clamp(12px,1.4vw,22px)}
+.tile.film .cap .btn{justify-self:start;margin-top:12px;display:inline-flex;align-items:center;gap:8px;font:500 15px/1 Barlow,sans-serif;color:var(--on-accent)}
+video.film{display:block;width:100%;aspect-ratio:16/9;max-height:calc(100vh - 130px);background:#0a1724;border-radius:var(--round)}
 .crafts .tile{aspect-ratio:3/2}
 .crafts .tile:after{background:linear-gradient(#0a172400 48%,#0a1724e6)}
 
@@ -571,6 +574,7 @@ body.expanded #profile{overflow:auto}
  .timeline button{grid-template-columns:112px 1fr;gap:12px;padding:11px 0 11px 18px}.timeline button>.icon{display:none}
 }
 @media(max-width:570px){
+ #sky[data-page="0"] #launch{gap:8px}#launch button{padding:0 11px}#launch [data-act=film] span{display:none}
  #sky[data-page="1"]{height:305px}
  #sky[data-page="1"] .view:before{top:0;bottom:auto;height:214px}
  #sky[data-page="1"] .view:after{background:linear-gradient(#0a1724b0,#0a17241a 32%,#0a172425 52%,var(--ground) 70%)}
@@ -605,6 +609,7 @@ body.expanded #profile{overflow:auto}
  .seg button{padding:0 11px}
  #fan .rule{font-size:27px}
 }
+@media(max-width:379px){#launch button{padding:0 9px}#launch .btn>:first-child{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 
 /* Famille · annuaire et liens entre les générations */

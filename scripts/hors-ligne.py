@@ -22,6 +22,8 @@ def uri(name):
 def script(match):
     name = match[1]
     code = read(name)
+    # Le film reste en ligne, il pèserait trop dans le fichier autonome.
+    code = code.replace('src="assets/film/','src="https://racines.pieper.fr/assets/film/')
     if name in ('data.js','images.js'):
         code = re.sub(r'"(assets/[^"]+)"', lambda f: json.dumps(uri(f[1])), code)
     return '<script>' + code.replace('</script>',r'<\/script>') + '</script>'

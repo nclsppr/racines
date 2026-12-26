@@ -2,19 +2,31 @@ const homepageTitle=document.title, siteUrl=$('link[rel=canonical]').href;
 let extra='';
 const titles=['La famille de Gérard et Chantal Pieper','Les familles','L’atlas familial','Au fil du temps','L’album de famille','Le carnet de recherche'];
 function go(n){
- tab=n;A.close();if(n)expand(false);
+ tab=n;A.close();if(n){expand(false);$('video.film')?.pause()}
  $$('#nav button').forEach((el,i)=>{el.classList.toggle('active',n===i);el.setAttribute('aria-current',n===i?'page':'false')});
  $('#tree').hidden=$('#extra').hidden=!!n;$('#page').hidden=!n;
  $('#sky').style.setProperty('--art','url("'+banners[n]+'")');
  $('#title').textContent=titles[n];document.title=n?titles[n]+' · Racines':homepageTitle;
  $('#sub').innerHTML=[`<span>L’arbre de</span>${kinOrder.map(i=>`<button data-family="${i}">${family[i][0]}</button>`).join('')}`,familyTab===2?thousands(kinList.length)+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, Elisabeth, Emilie, Magali et leurs familles',Object.keys(towns).length+' lieux dans l’histoire familiale','L’ascendance et les proches, des dates les plus récentes aux plus anciennes','Récits, métiers et photographies',thousands(Object.keys(S).length)+' références et '+requests.length+' modèles de demandes'][n];
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives][n]():'';
- if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${thousands(people.length)}</b> fiches</button><button data-kin="2"><b>${thousands(kinList.length)}</b> proches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button></div>${comingBlock()}<div class="trailers">
+ if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${thousands(people.length)}</b> fiches</button><button data-kin="2"><b>${thousands(kinList.length)}</b> proches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button></div>${comingBlock()}<button class="tile feature film" data-act="film">${img('film','','loading="lazy"')}<span class="cap"><b>Le film de la famille</b><span>Une minute et demie, du chêne jusqu’aux plus anciennes racines.</span><span class="btn">${ic('play')}Regarder</span></span></button><div class="trailers">
  <button class="tile" data-act="story">${img('metier-13','','loading="lazy"')}<span class="cap"><b>Les emmurés de Merlebach</b><small>Le récit d’avril 1962</small></span></button>
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
  <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} photos et documents</small></span></button></div>
  <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Yvette Breyer, d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').insertAdjacentHTML('afterbegin',extra)}}
  if(n===2)mapInit();skyPage(n);window.scrollTo(0,0);address(pageKey());
+}
+// The film loads only when someone asks for it. Safari needs the playlist in short pieces, other browsers read the single file.
+function film(){
+ if(tab)go(0);
+ let box=$('.film');
+ if(box.tagName!=='VIDEO'){
+  const v=document.createElement('video');
+  v.className='film';v.controls=v.playsInline=true;v.poster=lite.film;v.ariaLabel='Le film de la famille, avec de la musique et des textes à l’écran';
+  v.innerHTML='<source src="assets/film/racines.m3u8" type="application/vnd.apple.mpegurl"><source src="assets/film/racines.mp4" type="video/mp4">';
+  box.replaceWith(v);box=v;
+ }
+ box.scrollIntoView({block:'center'});box.focus({preventScroll:true});box.play().catch(()=>{});
 }
 function toTree(smooth){$('#tree').scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'})}
 function expand(on){const back=!on&&document.body.classList.contains('expanded');document.body.classList.toggle('expanded',on);if(back)toTree();$('#expand').innerHTML=ic(on?'x':'expand');$('#expand').ariaLabel=on?'Réduire la vue':'Plein écran';$('#expand').title=$('#expand').ariaLabel}
@@ -117,7 +129,7 @@ document.addEventListener('click',ev=>{
    });
    break;
  }
- case 'dossiers':familySide='all';familyTab=1;go(1);break;case 'story':story();break;case 'tree':toTree();break;case 'descend':sky3?sky3.dive(1986):toTree();break;case 'surface':scrollTo({top:0,behavior:'smooth'});break;
+ case 'dossiers':familySide='all';familyTab=1;go(1);break;case 'story':story();break;case 'film':film();break;case 'tree':toTree();break;case 'descend':sky3?sky3.dive(1986):toTree();break;case 'surface':scrollTo({top:0,behavior:'smooth'});break;
  case 'motion':{const off=!sky3.paused;sky3.pause(off);b.innerHTML=ic(off?'play':'pause');b.setAttribute('aria-pressed',off);b.ariaLabel=b.title=off?'Relancer l’animation':'Arrêter l’animation';break}
  case 'skip':{const goal=$(tab?'#page':'#workspace');goal.tabIndex=-1;goal.focus({preventScroll:true});goal.scrollIntoView({block:'start'});break}
  case 'print':window.print();break;
