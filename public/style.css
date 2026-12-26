@@ -376,6 +376,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .lineages li:after{content:'';position:absolute;left:-4px;top:calc(50% - 5px);width:10px;height:10px;border-radius:50%;background:var(--accent)}
 .lineages li:first-child:before{top:50%}.lineages li:last-child:before{bottom:50%}
 .lineages li button{border:0}
+.aside button:focus-visible{outline-offset:-2px}.aside [aria-current]{color:var(--link)}.lineages [aria-current] b{font-weight:700}
+.lineages li:has([aria-current]):after{box-shadow:0 0 0 4px var(--line)}
 .lineages small,.lineages b{display:block}.lineages b{font-weight:500}
 .passage{padding:20px 0 22px;border-top:1px solid var(--line)}
 .local-tree{margin:18px auto;padding:16px 10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--raised);font-size:15px;line-height:1.35;text-align:center;max-width:560px;break-inside:avoid}

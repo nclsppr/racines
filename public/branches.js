@@ -4580,12 +4580,36 @@ function dossier(key,section) {
   A.dataset.dossier=key;
   address(Object.keys(passagesDirects).find(k=>passagesDirects[k][0]===key&&passagesDirects[k][1]===Number(section))||key,true);
   if(section!==undefined)jumpToPassage(section);
+  followPassages();
+}
+
+// The side menu shows where the reader is. It opens the right chapter and marks the passage on screen.
+let passageWatch;
+function markPassage(i){
+ const aside=A.querySelector('.reader .aside'),links=[...aside.querySelectorAll('[data-jump="'+i+'"]')];
+ [...aside.querySelectorAll('[aria-current]')].forEach(b=>b.removeAttribute('aria-current'));
+ links.forEach(b=>b.setAttribute('aria-current','true'));
+ const link=links.find(b=>b.closest('.lineages'))||links[0],chapter=link?.closest('.lineages details');
+ if(chapter)[...aside.querySelectorAll('.lineages details')].forEach(d=>d.open=d===chapter);
+ if(link&&!small())aside.scrollTop+=link.getBoundingClientRect().top-aside.getBoundingClientRect().top-aside.clientHeight/3;
+}
+function followPassages(){
+ passageWatch?.disconnect();
+ if(small())return;
+ let here;
+ passageWatch=new IntersectionObserver(()=>{
+  const line=A.getBoundingClientRect().top+A.clientHeight/3;
+  const now=[...A.querySelectorAll('[id^="passage-"]')].findLast(s=>s.getBoundingClientRect().top<line);
+  if(now&&now.id!==here){here=now.id;markPassage(here.slice(8))}
+ },{root:A,rootMargin:'0px 0px -66% 0px'});
+ [...A.querySelectorAll('[id^="passage-"]')].forEach(s=>passageWatch.observe(s));
 }
 
 function jumpToPassage(i){
  const el=$('#passage-'+i);
  if(!el)return;
  if(small())A.querySelector('.contents').open=false;
+ markPassage(i);
  const top=A.querySelector('.mhead').offsetHeight;
  A.scrollTop+=el.getBoundingClientRect().top-A.getBoundingClientRect().top-top;
  const title=el.querySelector('h3');

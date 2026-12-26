@@ -49,8 +49,11 @@ document.addEventListener('click',ev=>{
  let d=b.dataset;
  if('home'in d)return home();
  if('index' in d){
+   markPassage(b.closest('section').id.slice(8));
+   const here=A.querySelector('.lineages [aria-current]');
    A.scrollTop=0;
-   A.querySelector('.lineages summary').focus({preventScroll:true});
+   if(here&&small())here.scrollIntoView({block:'center'});
+   (here||A.querySelector('.lineages summary')).focus({preventScroll:true});
    return;
  }
  if(d.nav){go(+d.nav);if(!+d.nav)toTree();return}
