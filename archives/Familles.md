@@ -2976,6 +2976,12 @@ Sources · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57
 
 Sources · [MO4](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=347) · [SEL11](https://scopearchiv.saarbruecken.de/detail.aspx?ID=139709) · [SEL12](https://scopearchiv.saarbruecken.de/Dateien/68/D340363.pdf#page=331) · [SEL13](https://scopearchiv.saarbruecken.de/Dateien/68/D340363.pdf#page=332) · [SEL9](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=308)
 
+### Peter Mohr épouse Barbara Wolf en 1828
+
+La liste des noms du livre de Püttlingen ajoute un foyer à Schwarzenholz. Peter Mohr, né en 1794, y épouse en 1828 Barbara Wolf, née en 1807 au village. C’est le dernier des trois Peter, et le seul homme connu qui ait pu transmettre le nom Mohr après 1827. Jakob, le mineur, naît en 1858. Barbara a alors 51 ans, elle ne peut donc pas être sa mère. Il manque une génération. La même liste cite une Barbara Mohr, née à Schwarzenholz en 1834, mariée en 1867 à Johann Paech et installée à Püttlingen. Rien ne la relie encore à Jakob, mais sa fille Margareta naît justement à Püttlingen. Le baptême de 1858 doit nommer ses parents.
+
+Sources · [PUE1](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf) · [MZM1794](https://gedbas.genealogy.net/person/show/1370106162) · [KBJAKOBR](https://gw.geneanet.org/rfalk1?lang=fr&n=mohr&p=jakob)
+
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
 De Suzanne Bonhomme à deux foyers situés vers 1590. En suivant sa mère, on retrouve aussi les meuniers de Ditschwiller.

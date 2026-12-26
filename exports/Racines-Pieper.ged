@@ -2772,6 +2772,7 @@
 1 SOUR @SMZM1859@
 1 SOUR @SMZMPARIS@
 1 SOUR @SKBANNAR@
+1 SOUR @SPUE1@
 0 @I51@ INDI
 1 NAME Anna /WEIS/
 2 GIVN Anna
@@ -77947,6 +77948,7 @@
 1 SOUR @SMZM1859@
 1 SOUR @SMZMPARIS@
 1 SOUR @SKBANNAR@
+1 SOUR @SPUE1@
 1 SOUR @SSW2@
 1 SOUR @SSW3@
 1 SOUR @SSW4@
@@ -103321,4 +103323,7 @@
 0 @SEVD2@ SOUR
 1 TITL Le Messin • 19 juin 1928, p. 2, le même avis
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dggmqd28x0hf4bhm/p2
+0 @SPUE1@ SOUR
+1 TITL Vereinigung für die Heimatkunde Sarrelouis • Liste des noms du livre des familles de Püttlingen et Altenkessel, Mohr, Wolf et Paech (PDF)
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf
 0 TRLR
