@@ -49047,8 +49047,8 @@
 2 SOUR @SHWM2@
 2 SOUR @SHWM4@
 1 FAMS @F964263@
-1 NOTE Le décret du 13 décembre 1927 situe sa naissance à Weiskirchen et son domicile à Freyming. Dossier 38999 X 27. Un Nikolaus Hewener de Weiskirchen, soldat au 165ᵉ régiment allemand, est porté disparu puis prisonnier en novembre 19
-2 CONC 16. C’est probablement lui.
+1 NOTE Le décret du 13 décembre 1927 situe sa naissance à Weiskirchen et son domicile à Freyming. Dossier 38999 X 27. Soldat au 165ᵉ régiment allemand, il est prisonnier des Britanniques à l’automne 1916. Le 26 août 1918, il passe a
+2 CONC u camp de Dorchester, en Angleterre.
 1 SOUR @SHWM2@
 1 SOUR @SHWM1@
 1 SOUR @SHWM3@
@@ -49056,6 +49056,9 @@
 1 SOUR @SHWM5@
 1 SOUR @SVLW21@
 1 SOUR @SVLW22@
+1 SOUR @SICR10@
+1 SOUR @SICR11@
+1 SOUR @SICR12@
 0 @I965780@ INDI
 1 NAME Marie /KARRENBAUER/
 2 GIVN Marie
@@ -61089,7 +61092,8 @@
 1 FAMC @F968106@
 2 STAT challenged
 1 FAMS @F968107@
-1 NOTE Porté disparu à l’armée allemande dans la liste du 21 janvier 1919. Décès à Marly n° 10. Les deux pages de la table du mariage n° 1 de Riche ne donnent pas les parents.
+1 NOTE Commis de magasin, il est pris à Cambrai par les Britanniques le 27 septembre 1918. La personne à prévenir est Franz Michel, à Rosselange, ce qui va dans le sens de la filiation proposée. L’armée allemande le dit encore disparu l
+2 CONC e 21 janvier 1919. Décès à Marly n° 10. Les deux pages de la table du mariage n° 1 de Riche ne donnent pas les parents.
 1 SOUR @SROS23@
 1 SOUR @SSAL39@
 1 SOUR @SROS20@
@@ -61097,6 +61101,9 @@
 1 SOUR @SROS51@
 1 SOUR @SROS53@
 1 SOUR @SVLW20@
+1 SOUR @SICR7@
+1 SOUR @SICR8@
+1 SOUR @SICR9@
 0 @I968024@ INDI
 1 NAME Marie Émilienne /MICHEL/
 2 GIVN Marie Émilienne
@@ -61242,13 +61249,17 @@
 2 SOUR @SROS31@
 1 FAMC @F968111@
 2 STAT challenged
-1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier. Soldat au 251ᵉ régiment allemand de réserve, il est légèrement blessé en 1915 et fait prisonnier le 21 mars 1916.
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier. Soldat au 251ᵉ régiment allemand de réserve, il est légèrement blessé en 1915 et fait prisonnier par les Russes le 21 mars 1916. En septembre, il arrive au d
+2 CONC épôt de Saint-Rambert-sur-Loire.
 1 SOUR @SROS31@
 1 SOUR @SSAL40@
 1 SOUR @SROS30@
 1 SOUR @SVLW17@
 1 SOUR @SVLW18@
 1 SOUR @SVLW19@
+1 SOUR @SICR4@
+1 SOUR @SICR5@
+1 SOUR @SICR6@
 0 @I968032@ INDI
 1 NAME Marie Marguerite /MICHEL/
 2 GIVN Marie Marguerite
@@ -106896,6 +106907,36 @@
 0 @SVLW22@ SOUR
 1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 695 du 27 novembre 1916, page 16528, Nikolaus Hewener prisonnier
 1 NOTE https://files.genealogy.net/verlustlisten/16528.jpg
+0 @SICR4@ SOUR
+1 TITL Comité international de la Croix-Rouge • Fiche d’Alfred Artisson, né le 14 février 1895, 4ᵉ compagnie
+1 NOTE https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/15/01/C_G1_D_15_01_0028/C_G1_D_15_01_0028_0185_0.JPG
+0 @SICR5@ SOUR
+1 TITL Comité international de la Croix-Rouge • Liste P 13806 du 20 novembre 1916, prisonniers alsaciens venus de Russie au dépôt de Saint-Rambert-sur-Loire, 4ᵉ ligne
+1 NOTE https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/02/01/C_G1_D_02_01_0070/C_G1_D_02_01_0070_0008.JPG
+0 @SICR6@ SOUR
+1 TITL Comité international de la Croix-Rouge • Liste P 23019 du 25 juillet 1917, prisonniers soignés dans les hôpitaux, Alfred Artisson à Saint-Étienne
+1 NOTE https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/02/01/C_G1_D_02_01_0116/C_G1_D_02_01_0116_0022.JPG
+0 @SICR7@ SOUR
+1 TITL Comité international de la Croix-Rouge • Fiche d’Ernst Michel, né le 15 décembre 1899, 62ᵉ régiment
+1 NOTE https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/15/01/C_G1_D_15_01_0935/C_G1_D_15_01_0935_0509_0.JPG
+0 @SICR8@ SOUR
+1 TITL Comité international de la Croix-Rouge • Liste britannique n° 223 du 21 décembre 1918, page 30101, Ernst Michel, de Rosselange, pris à Cambrai
+1 NOTE https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/05/01/C_G1_D_05_01_0153/C_G1_D_05_01_0153_0103.JPG
+0 @SICR9@ SOUR
+1 TITL Comité international de la Croix-Rouge • Liste P 55054 du 25 février 1919, Ernst Michel parmi les Alsaciens et les Lorrains
+1 NOTE https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/02/01/C_G1_D_02_01_0275/C_G1_D_02_01_0275_0055.JPG
+0 @SICR10@ SOUR
+1 TITL Comité international de la Croix-Rouge • Fiche de Nikolaus Hewener, né le 9 avril 1890, 165ᵉ régiment
+1 NOTE https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/15/01/C_G1_D_15_01_0543/C_G1_D_15_01_0543_0587_0.JPG
+0 @SICR11@ SOUR
+1 TITL Comité international de la Croix-Rouge • Liste britannique n° 117 du 9 décembre 1916, page A 4405, Nikolaus Hewener, de Freyming
+1 NOTE https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/05/01/C_G1_D_05_01_0025/C_G1_D_05_01_0025_0007.JPG
+0 @SICR12@ SOUR
+1 TITL Comité international de la Croix-Rouge • Liste britannique n° 210 du 21 septembre 1918, page 22900, Nikolaus Hewener à Dorchester
+1 NOTE https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/05/01/C_G1_D_05_01_0117/C_G1_D_05_01_0117_0102.JPG
+0 @SICR13@ SOUR
+1 TITL Comité international de la Croix-Rouge • Glossaire des abréviations, camps et compagnies de prisonniers
+1 NOTE https://grandeguerre.icrc.org/Content/help/glossary-fr.pdf
 0 @SWAP1@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Andreas Wüßler né le 8 octobre 1837 à Schwärzenbach, n° 190 p. 236, en haut à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-281
