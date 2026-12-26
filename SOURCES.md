@@ -5508,7 +5508,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SGW3 | [Geneanet • François Binkert, Samuel Siegwart, enfants et parents](https://gw.geneanet.org/frabink?lang=fr&n=siegwart&p=samuel) | 6 |
 | SMF1 | [Smith Ancestry • Forbach, les familles parties en Amérique, Marx et Schmitt](https://www.smithancestry.com/places/lorraine/forbach.htm) | 3 |
 | ICR1 | [Comité international de la Croix-Rouge • Prisonniers de la Première Guerre mondiale, fiche de Joseph « Crowoisier »](https://grandeguerre.icrc.org/fr/File/Details/4323541/1/2/) | 1 |
-| ICR2 | [Comité international de la Croix-Rouge • Liste P 53898, 2ᵉ ligne, Joseph Crowoisier, né le 3 novembre 1896 à Geistkirch, n° 191](https://grandeguerre.icrc.org/fr/List/4323541/897/53898/) | 1 |
+| ICR2 | [Comité international de la Croix-Rouge • P 53898, liste n° 603 du 17 février 1919, Peter Coster de Metz puis Joseph Crowoisier de Geistkirch, n° 191. Auguste Discher à l’avant-dernière ligne](https://grandeguerre.icrc.org/fr/List/4323541/897/53898/) | 1 |
 | ICR3 | [Deutsche Verlustlisten • Prusse, n° 1387 du 14 mars 1919, p. 29572, en tête de la colonne centrale, Josef Crouvoisier de Geistkirch, 425ᵉ régiment](https://files.genealogy.net/verlustlisten/29572.jpeg) | 1 |
 | GDM1 | [Le Messin • 17 août 1927, p. 3, l’arrestation de Woippy](https://kiosque.limedia.fr/ark:/79345/d5vn92d9h7zrs72w/p3) | 0 |
 | GDM2 | [Le Messin • 20 août 1927, p. 1, la souscription pour la veuve](https://kiosque.limedia.fr/ark:/79345/dcw53h0zhn0zxp3d/p1) | 0 |
@@ -6643,6 +6643,12 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | ASF3 | [Metzer freies Journal • 13 août 1938, vue 8, l’équipe réserve de Freyming annoncée à Béning le dimanche 14 août](https://kiosque.limedia.fr/ark:/79345/d994jv5c24k8r6db/p8.item.r=Mank) | 0 |
 | HWB1 | [Metzer freies Journal • 9 novembre 1930, p. 11, en bas de la première colonne, médaille de la Famille française, Hewener née Karrenbauer](https://kiosque.limedia.fr/ark:/79345/dfm9ctv3xffh50wz/p11.item.r=Hewener) | 0 |
 | HWB2 | [Le Lorrain • 20 août 1930, vue 5, Marie Karrenbauer, épouse de Nicolas Hewener à Freyming, cinq enfants](https://kiosque.limedia.fr/ark:/79345/d7sc4z43scnbnf0w/p5.item.r=Hewener) | 0 |
+| ICR15 | [Deutsche Verlustlisten • Prusse, n° 1387 du 14 mars 1919, p. 29571, 425ᵉ régiment, 7ᵉ compagnie au centre (Discher et Koster), 10ᵉ à droite (Eggert)](https://files.genealogy.net/verlustlisten/29571.jpeg) | 1 |
+| ICR16 | [Comité international de la Croix-Rouge • P 53899, Karl Eggert, né à Pinnow le 27 juin 1880, 10ᵉ compagnie du 425ᵉ](https://grandeguerre.icrc.org/fr/List/4323541/897/53899/) | 1 |
+| ICR17 | [Comité international de la Croix-Rouge • P 53900, Karl Fialka, 11ᵉ compagnie du 425ᵉ. Lieu de naissance différent pour Karl Fiolka, p. 29572](https://grandeguerre.icrc.org/fr/List/4323541/897/53900/) | 1 |
+| ICR18 | [Comité international de la Croix-Rouge • P 53901, trois derniers noms du groupe des Flandres, de Friedhoff à Fritzen](https://grandeguerre.icrc.org/fr/List/4323541/897/53901/) | 1 |
+| ICR19 | [Comité international de la Croix-Rouge • P 53902, nouvel en-tête pour la Champagne et les Ardennes, fin du décompte des Flandres au feuillet précédent](https://grandeguerre.icrc.org/fr/List/4323541/897/53902/) | 1 |
+| ICR20 | [Vestes Bellica • Der Verlauf des Ersten Weltkriegs (1918), carte photographique légendée comme le retour des Flandres de la 3ᵉ compagnie de mitrailleuses du 425ᵉ. Joseph figure dans la 1ʳᵉ compagnie](https://www.vestes-bellica.com/de/schwerpunkte/erster-weltkrieg/der-verlauf-des-ersten-weltkriegs-1918#:~:text=Die%20Reste%20der%203.%20MG%2DKompanie) | 0 |
 
 ## Pistes annexes
 

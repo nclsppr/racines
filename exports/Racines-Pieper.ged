@@ -1073,12 +1073,14 @@
 2 TYPE Capture par les Français
 2 DATE BET 19 SEP 1918 AND 15 NOV 1918
 2 PLAC Flandre
-2 NOTE Les dates encadrent les captures de toute la liste. La liste prussienne indique le 425ᵉ régiment, 1ʳᵉ compagnie de mitrailleuses. La liste française P 53898 et la fiche qui en dérive indiquent le 45ᵉ. Jour de capture et date d
-3 CONC e libération inconnus.
+2 NOTE Les dates encadrent les captures de toute la liste. La liste prussienne du 14 mars 1919 place Josef Crouvoisier sous la 1ʳᵉ compagnie de mitrailleuses du 425ᵉ. La liste française P 53898 et la fiche qui en dérive portent 45. La co
+3 CONC mpagnie, la naissance et le rapprochement de trois autres noms du 425ᵉ sur les deux listes font préférer le 425ᵉ. Le 17 février 1919 est la date de la liste n° 603. Jour de capture et date de libération inconnus.
 2 SOUR @SICR1@
 2 SOUR @SICR2@
 2 SOUR @SICR3@
 2 SOUR @SICR14@
+2 SOUR @SICR15@
+2 SOUR @SICR16@
 1 OCCU Gendarme à cheval
 2 PLAC Dieuze
 2 SOUR @SGRM1@
@@ -1088,8 +1090,9 @@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Joseph Jean-Baptiste naît à deux heures du matin à Geistkirch, aujourd’hui Juvelize. Son père déclare la naissance le jour même. L’acte n° 6 désigne Johann Baptist Crouvoisier et Félicie Robert. En marge, le mariage avec Él
 2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10. La table de Riedseltz confirme la date du mariage sous les prénoms Jean Baptiste, acte n° 6. Les Français le font prisonnier en Flandre à l’au
-2 CONC tomne 1918. La liste allemande donne Josef Crouvoisier, 425ᵉ régiment, et la liste française Joseph Crowoisier, 45ᵉ. Les deux portent la même date de naissance et le même village. La famille se souvient de lui comme gendarme à c
-2 CONC heval à Dieuze et le reconnaît dans l’annonce du Messin du 25 novembre 1933. Le journal appelle le père « M. Crouvoisier, garde républicain ». L’identification est probable. Son parcours de 1939 à 1945 reste à établir.
+2 CONC tomne 1918. La liste allemande donne Josef Crouvoisier, 425ᵉ régiment, et la liste française Joseph Crowoisier, 45ᵉ. Même date de naissance, même village et même indication de compagnie. Le 425ᵉ est le plus probable. La list
+2 CONC e prussienne le nomme en toutes lettres sous la 1ʳᵉ compagnie de mitrailleuses de ce régiment. La fiche de la Croix-Rouge reprend la liste française. La famille se souvient de lui comme gendarme à cheval à Dieuze et le reconnaî
+2 CONC t dans l’annonce du Messin du 25 novembre 1933. Le journal appelle le père « M. Crouvoisier, garde républicain ». L’identification est probable. Son parcours de 1939 à 1945 reste à établir.
 1 SOUR @SCF61@
 1 SOUR @SCF20@
 1 SOUR @SCF21@
@@ -1121,6 +1124,11 @@
 1 SOUR @SGRM2@
 1 SOUR @SGRM3@
 1 SOUR @SGRM4@
+1 SOUR @SICR15@
+1 SOUR @SICR16@
+1 SOUR @SICR17@
+1 SOUR @SICR18@
+1 SOUR @SICR19@
 0 @I15@ INDI
 1 NAME Élise /HUBSCH/
 2 GIVN Élise
@@ -115708,7 +115716,7 @@
 1 TITL Comité international de la Croix-Rouge • Prisonniers de la Première Guerre mondiale, fiche de Joseph « Crowoisier »
 1 NOTE https://grandeguerre.icrc.org/fr/File/Details/4323541/1/2/
 0 @SICR2@ SOUR
-1 TITL Comité international de la Croix-Rouge • Liste P 53898, 2ᵉ ligne, Joseph Crowoisier, né le 3 novembre 1896 à Geistkirch, n° 191
+1 TITL Comité international de la Croix-Rouge • P 53898, liste n° 603 du 17 février 1919, Peter Coster de Metz puis Joseph Crowoisier de Geistkirch, n° 191. Auguste Discher à l’avant-dernière ligne
 1 NOTE https://grandeguerre.icrc.org/fr/List/4323541/897/53898/
 0 @SICR3@ SOUR
 1 TITL Deutsche Verlustlisten • Prusse, n° 1387 du 14 mars 1919, p. 29572, en tête de la colonne centrale, Josef Crouvoisier de Geistkirch, 425ᵉ régiment
@@ -119115,4 +119123,22 @@
 0 @SHWB2@ SOUR
 1 TITL Le Lorrain • 20 août 1930, vue 5, Marie Karrenbauer, épouse de Nicolas Hewener à Freyming, cinq enfants
 1 NOTE https://kiosque.limedia.fr/ark:/79345/d7sc4z43scnbnf0w/p5.item.r=Hewener
+0 @SICR15@ SOUR
+1 TITL Deutsche Verlustlisten • Prusse, n° 1387 du 14 mars 1919, p. 29571, 425ᵉ régiment, 7ᵉ compagnie au centre (Discher et Koster), 10ᵉ à droite (Eggert)
+1 NOTE https://files.genealogy.net/verlustlisten/29571.jpeg
+0 @SICR16@ SOUR
+1 TITL Comité international de la Croix-Rouge • P 53899, Karl Eggert, né à Pinnow le 27 juin 1880, 10ᵉ compagnie du 425ᵉ
+1 NOTE https://grandeguerre.icrc.org/fr/List/4323541/897/53899/
+0 @SICR17@ SOUR
+1 TITL Comité international de la Croix-Rouge • P 53900, Karl Fialka, 11ᵉ compagnie du 425ᵉ. Lieu de naissance différent pour Karl Fiolka, p. 29572
+1 NOTE https://grandeguerre.icrc.org/fr/List/4323541/897/53900/
+0 @SICR18@ SOUR
+1 TITL Comité international de la Croix-Rouge • P 53901, trois derniers noms du groupe des Flandres, de Friedhoff à Fritzen
+1 NOTE https://grandeguerre.icrc.org/fr/List/4323541/897/53901/
+0 @SICR19@ SOUR
+1 TITL Comité international de la Croix-Rouge • P 53902, nouvel en-tête pour la Champagne et les Ardennes, fin du décompte des Flandres au feuillet précédent
+1 NOTE https://grandeguerre.icrc.org/fr/List/4323541/897/53902/
+0 @SICR20@ SOUR
+1 TITL Vestes Bellica • Der Verlauf des Ersten Weltkriegs (1918), carte photographique légendée comme le retour des Flandres de la 3ᵉ compagnie de mitrailleuses du 425ᵉ. Joseph figure dans la 1ʳᵉ compagnie
+1 NOTE https://www.vestes-bellica.com/de/schwerpunkte/erster-weltkrieg/der-verlauf-des-ersten-weltkriegs-1918#:~:text=Die%20Reste%20der%203.%20MG%2DKompanie
 0 TRLR

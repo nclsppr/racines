@@ -750,8 +750,8 @@ for n in sorted(ppl):
         raw('2 TYPE Capture par les Français')
         raw('2 DATE BET 19 SEP 1918 AND 15 NOV 1918')
         raw('2 PLAC Flandre')
-        text_line(2,'NOTE','Les dates encadrent les captures de toute la liste. La liste prussienne indique le 425ᵉ régiment, 1ʳᵉ compagnie de mitrailleuses. La liste française P 53898 et la fiche qui en dérive indiquent le 45ᵉ. Jour de capture et date de libération inconnus.')
-        cite(['ICR1','ICR2','ICR3','ICR14'],2)
+        text_line(2,'NOTE','Les dates encadrent les captures de toute la liste. La liste prussienne du 14 mars 1919 place Josef Crouvoisier sous la 1ʳᵉ compagnie de mitrailleuses du 425ᵉ. La liste française P 53898 et la fiche qui en dérive portent 45. La compagnie, la naissance et le rapprochement de trois autres noms du 425ᵉ sur les deux listes font préférer le 425ᵉ. Le 17 février 1919 est la date de la liste n° 603. Jour de capture et date de libération inconnus.')
+        cite(['ICR1','ICR2','ICR3','ICR14','ICR15','ICR16'],2)
         occupation('Gendarme à cheval',['GRM1'],location='Dieuze')
         text_line(2,'NOTE','D’après le témoignage familial. Le rapprochement avec le garde républicain de novembre 1933 est probable. Le journal ne donne pas de prénom.')
     if n==10:

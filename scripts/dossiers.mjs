@@ -39,6 +39,13 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     }
     assert(article.includes(S.MZ14.url)&&article.includes(S.VSO22.url));
     assert(!article.includes('mail.google'));
+    assert(article.includes(S.ICR15.url)&&article.includes(S.ICR3.url));
+    const flandre=flandre1918();
+    const feuillets=Array.from(flandre.matchAll(/>P (5389[789]|5390[01]) · (\\d+) noms/g));
+    assert.equal(feuillets.map(m=>m[1]).join(','),'53897,53898,53899,53900,53901');
+    assert.equal(feuillets.reduce((total,m)=>total+Number(m[2]),0),53);
+    assert(flandre.includes('Kadlubitz')&&flandre.includes('Kattowitz'));
+    assert(flandre.includes(S.ICR19.url)&&flandre.includes(S.ICR20.url));
     // One stretch of pipe is one hour: the stops follow each other from noon to 13 h 55 the next day.
     const rescue=rescuePage();
     assert.equal(rescueStops[0][0],0);
@@ -67,7 +74,7 @@ for(const [alias,keys] of Object.entries({
   freresbavarois:['FK28','FK29','FK121','FK139'],
   gardemoscou:['GRM5','GRM6','GRM7','CJ1','CF61'],
   garderepublicain:['CPR9','CPR10','CF2','GRM2','GRM3','GRM4'],
-  flandre1918:['CJ1','ICR1','ICR14','ICR2','ICR3'],julesthionville:['GLZ1','GLZ2','GLZ3','APC19'],
+  flandre1918:['CJ1','ICR1','ICR14','ICR2','ICR3','ICR15','ICR16','ICR17','ICR18','ICR19','ICR20'],julesthionville:['GLZ1','GLZ2','GLZ3','APC19'],
   zoufftgen:['GLZ1','GLZ4','KTC11','APC19'],evade1928:['GLZ1','EVD1','EVD2'],
   pictor:['MZ14','MZ16','MZ1'],annamariamenzinger:['MZ14','MZ15','MZ16','MZ18'],
   testamentvalentin:['MZ16','MZ2','MZ19'],jardinvalentin:['MZ19','MZ20','MZ21'],
