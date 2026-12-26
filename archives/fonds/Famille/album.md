@@ -64,7 +64,7 @@ Aucune autre légende exploitable n’a été trouvée dans le texte Word. Le ti
 
 ### École Sainte-Barbe
 
-La mention « Ecole Sainte-Barbe - photo de classe » accompagne un groupe d’élèves posé devant les fenêtres d’un bâtiment. La fiche cite **Micheline Pieper** et **Yvette Breyer**. La légende précise qu’Yvette « est devenue la tante de Micheline par son mariage en 1952 avec Willy ».
+La mention « Ecole Sainte-Barbe - photo de classe » accompagne un groupe posé devant une double porte vitrée. Du haut vers le bas, on compte 7, 8, 12, 12 et 13 élèves, soit **52 élèves visibles** en incluant les bords du cliché. On ignore si toute la classe était présente. La fiche cite **Micheline Pieper** et **Yvette Breyer**. La légende précise qu’Yvette « est devenue la tante de Micheline par son mariage en 1952 avec Willy ».
 
 Le document ne donne pas l’année scolaire. Les deux copies numériques de la scène contenues dans le Word sont identiques et correspondent à une seule image.
 

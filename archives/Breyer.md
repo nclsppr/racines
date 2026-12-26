@@ -48,6 +48,10 @@ Les [relevés de Peter Burg](https://peter-burg.de/saarland/friedrichweiler/einw
 
 Le [décret de naturalisation du 20 février 1923](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ051947_D-medium.jpg) établit le lien entre Georges, ancien soldat de la Légion étrangère habitant Jœuf, et son fils Pierre Émile. Le père et le fils sont nés à Friedrichweiler les 10 janvier 1882 et 13 mars 1911. Le [répertoire, p. 263](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057653#page=263) renvoie au dossier **42240 X 14, BB/11/6503**. À confronter au mariage de Pierre Émile que Peter Burg situe à Jœuf le 19 août 1933 pour vérifier le nom de sa mère.
 
+### Distinguer les foyers de Jœuf
+
+Au décès de [Jean en 1934](https://kiosque.limedia.fr/ark:/31124/dfk056gb3d68z6bj/p3), puis de [Jean-Adrien en 1946](https://kiosque.limedia.fr/ark:/79345/dbshphz49zg28zlv/p4), les avis donnent la même adresse, 13 rue Flacon. Les [bans de 1923](https://kiosque.limedia.fr/ark:/31124/drxg6m65ntwn8b4d/p4) et la mention Trunzler-Simon en 1934 orientent vers le foyer d’Adrien et de Suzanne Julie Simon. Les [remerciements de 1946](https://kiosque.limedia.fr/ark:/79345/d6n3x3v6zq0bbrg6/p4) émanent de la même famille que l’avis. Le [convoi de 1915](https://kiosque.limedia.fr/ark:/31124/dxb83879x9h5qh0j/p3) fournit un indice d’âge, sans filiation. Aucun de ces textes ne permet de rattacher cette famille à Georges ou à Joséphine Sabine.
+
 ## La veuve de Grégoire, le frère et le témoin
 
 Dans la branche présumée de Marie Kupper, la double dispense de 1778 suggère deux chemins de parenté. Les extraits du registre de Schalbach reproduits par Wm. L. Gann permettent de contrôler une partie du premier.
@@ -116,11 +120,17 @@ Le [registre de 1899](https://www.archives57.com/ark:/23948/1174168.1825807/dao/
 
 [Lire les pistes concernant Juliette et Catherine Irène](https://racines.pieper.fr/#breyer) · [Retrouver Yvette et Micheline à Sainte-Barbe](https://racines.pieper.fr/#yvette)
 
+## Huit classes à Sainte-Barbe
+
+La [photo de classe W13](fonds/Famille/album.md#w13) montre 52 élèves. La légende nomme Yvette et Micheline sans préciser l’année scolaire. Sur une autre photographie, [la vue de Daniel Delboy](https://www.image-est.fr/fiche-documentaire-ecole-freyming-merlebach-1442-2905-2-0.html), la notice FI-0189-0109 propose 1920–1930. La date de cette vue reste à vérifier.
+
+Dans le [journal du 29 juin 1932, p. 10](https://kiosque.limedia.fr/ark:/79345/d5d0vwbf94btr3k3/p10), l’avis municipal J 30026 du 16 juin annonce une école de huit classes à la cité Sainte-Barbe. Le lot 12 porte sur la livraison et la mise en place du mobilier. La [monographie de Merlebach, p. 2 et 3](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=2) date la construction de 1932–1933. Elle compte toujours huit classes en 1956, quatre de filles et quatre de garçons. Une légende d’origine ou un plan daté des façades aiderait à identifier le bâtiment photographié par Delboy.
+
 ## Une activité au nom d’Yvette
 
 [La fiche Sirene de Guillaume Pieper](https://recherche-entreprises.api.gouv.fr/search?q=655972875) enregistre une activité de couverture et plomberie rue de Forbach. Le 25 octobre 1988, Willy décède. Le lendemain, l’Insee enregistre [une entreprise individuelle de couverture au nom d’Yvette Marguerite Pieper née Breyer](https://recherche-entreprises.api.gouv.fr/search?q=349922526), à la même adresse professionnelle. Elle reste inscrite jusqu’au 31 mars 1993. La proximité des dates et du lieu suggère que l’activité familiale s’est poursuivie. Les modalités de cette éventuelle reprise et les tâches qu’Yvette assumait elle-même restent à établir.
 
-[Découvrir l’atelier et le parcours d’Albert](https://racines.pieper.fr/#atelier) · [Voir l’école Sainte-Barbe photographiée par Daniel Delboy entre 1920 et 1930](https://www.image-est.fr/fiche-documentaire-ecole-freyming-merlebach-1442-2905-2-0.html)
+[Découvrir l’atelier et le parcours d’Albert](https://racines.pieper.fr/#atelier)
 
 ## Autre indice sur Willy
 

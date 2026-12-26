@@ -439,6 +439,13 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 }
 .kinzig-parents .local-child::before{border-left-style:solid}
 .kinzig-parents figcaption:last-child{margin-top:10px;font-size:14px}
+.classe-barbe ol{padding:0;margin:20px auto 16px;max-width:400px;list-style:none}
+.classe-barbe li{display:flex;align-items:center;gap:8px;margin:6px 0}
+.classe-barbe li span{display:flex;justify-content:center;flex:1;gap:1.55%}
+.classe-barbe i{width:6%;max-width:22px;aspect-ratio:4/5;background:radial-gradient(circle at 50% 24%,currentColor 23%,transparent 25%),radial-gradient(ellipse 50% 52% at 50% 95%,currentColor 96%,transparent 100%);color:var(--link)}
+.classe-barbe li:nth-child(even) i{color:var(--muted)}
+.classe-barbe b{width:1.4em;font:600 19px/1 var(--big);text-align:right}
+.classe-barbe small{display:block;color:var(--muted);margin:10px auto 0}
 .mothers-list table{width:100%;margin:12px 0;border-collapse:collapse;font:400 15px/1.2 Barlow,sans-serif}
 .mothers-list th,.mothers-list td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:center}
 .mothers-list th:first-child{text-align:left;overflow-wrap:anywhere}

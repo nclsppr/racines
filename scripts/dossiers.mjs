@@ -53,6 +53,10 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       assert(dossiers.journaux.sections[passagesDirects.meresfreyming[1]][2].includes(ref));
       assert(count>=5);
     }
+    const classe=classeSainteBarbe();
+    assert.equal((classe.match(/<i><[/]i>/g)||[]).length,52);
+    assert.deepEqual([...classe.matchAll(/<b>([0-9]+)<[/]b>/g)].map(m=>Number(m[1])),[7,8,12,12,13]);
+    assert(classe.includes('data-photo="7"'));
     const quotes=prixFerblanterie();
     assert.equal(offresMairie.length,4);
     assert.equal(offresMairie.filter(([,town])=>town==='Merlebach').length,3);
@@ -247,6 +251,18 @@ assert(dossiers.journaux.sections[passagesDirects.garderepublicain[1]][2].includ
 assert(!people[14].sources.includes('GLZ1'));
 assert.match(letters[50],/Sulzbach.*1\. September 1821/);
 assert.match(letters[51],/B 03\. 04\.3/);
+// W13 est une seule photo. La vue de Delboy et la commande de mobilier sont des documents distincts.
+for(const [anchor,refs] of Object.entries({
+  classesaintebarbe:['ECO1','ECO2'], ecolesaintebarbe:['ECO3','EV1','EMV4','MIN4'],
+  neufchateau:['YKM6'], volmoulins:['YKM21'], neveunicolas:['KUX5','KUX6','KUX86'],
+  famillesjoeuf:['JTR18','JTR22','JTR23','JTR24','JTR25','JTR26','JTR27'], convoiannemasse:['JTR21','JTR23']
+})){
+  const [book,i]=passagesDirects[anchor];
+  for(const ref of refs)assert(dossiers[book].sections[i][2].includes(ref),anchor+' / '+ref);
+}
+assert(sources.ECO3.url.endsWith('/d5d0vwbf94btr3k3/p10'));
+assert(people[5].sources.includes('ECO3'));
+assert(!dossiers.yvette.sections[2][1].includes('avant la scolarité'));
 // Une même annonce peut paraître plusieurs fois. Conserver les références de chaque numéro.
 for(const [anchor,refs] of Object.entries({
   offremairie:['PPM32','PPM33','PPM2'], voeuxwilly:['PPM6','PPM34'],

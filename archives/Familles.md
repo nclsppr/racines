@@ -14,17 +14,17 @@ La table des naissances de Merlebach inscrit Marguerite Ivette Breyer à la lign
 
 Sources · [BR2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) · [BR8](https://www.data.gouv.fr/fr/datasets/fichier-des-personnes-decedees/) · [BR1](https://www.freyming-merlebach.fr/Ville/Une-ville-son-histoire/Bienfaits-fusion.html)
 
-### Deux filles de 1928
+### Deux noms pour 52 élèves
 
-Sur la photo de classe de l’école Sainte-Barbe, la famille a reconnu Yvette Breyer et Micheline Pieper. Elles ont moins de deux mois d’écart. Elles se retrouvent sur le cliché de la communion solennelle du 9 juin 1941 à Merlebach. Yvette a treize ans. La photo de classe, elle, ne porte pas de date connue.
+À Sainte-Barbe, un losange orne chaque battant de la porte vitrée. Juste au-dessous se tiennent sept écolières. En comptant jusqu’aux deux bords du cliché, on arrive à 52 élèves. La légende nomme Yvette Breyer et Micheline Pieper. Elles ont moins de deux mois d’écart. On les retrouve à treize ans sur le cliché de la communion solennelle du 9 juin 1941 à Merlebach. La photo de classe reste sans date.
 
 Sources · [ECO1](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w13) · [ECO2](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w10) · [D2](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/Photographies.md) · [BR9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) · [PP4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/282)
 
-### L’école dans la cité
+### Le lot n° 12 de Sainte-Barbe
 
-La construction de la cité Sainte-Barbe commence en 1905. Pour retrouver le quartier des deux écolières, on peut comparer les vues de Sainte-Barbe et du Hochwald réunies par les Houillères. Seule la vue du Hochwald est datée, vers 1920. À Image’Est, une photographie de Daniel Delboy déposée par Dominique Moneret montre l’école Sainte-Barbe entre 1920 et 1930, avant la scolarité des deux amies.
+La cité Sainte-Barbe sort de terre à partir de 1905. En juin 1932, Yvette et Micheline ont quatre ans. La mairie annonce la construction d’une école de huit classes. Au lot n° 12, il faudra livrer et installer le mobilier scolaire. Les entrepreneurs peuvent consulter les plans à l’ancien presbytère. Joseph Rohr date la construction de 1932 à 1933. La notice d’Image’Est situe pourtant la vue de l’école par Daniel Delboy entre 1920 et 1930. La date de cette photographie reste à vérifier.
 
-Sources · [MIN1](https://www.declic-communication.fr/wp-content/uploads/2021/10/BrochureFinDuCharbonAFreymingMerlebachHistoireDhommes_compressed.pdf#page=9) · [MIN4](https://www.image-est.fr/fiche-documentaire-ecole-freyming-merlebach-1442-2905-2-0.html)
+Sources · [ECO3](https://kiosque.limedia.fr/ark:/79345/d5d0vwbf94btr3k3/p10) · [EV1](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=2) · [EMV4](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf#page=3) · [MIN4](https://www.image-est.fr/fiche-documentaire-ecole-freyming-merlebach-1442-2905-2-0.html) · [MIN1](https://www.declic-communication.fr/wp-content/uploads/2021/10/BrochureFinDuCharbonAFreymingMerlebachHistoireDhommes_compressed.pdf#page=9) · [BR2](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) · [PP4](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/282)
 
 ### Comment Yvette est devenue la tante de Micheline
 
@@ -2024,9 +2024,9 @@ Sources · [KUX41](https://www.filae.com/search?ln=Kupper&fn=Amelie&ffn=Pierre&m
 
 ### Deux Nicolas à Merlebach
 
-D’après la publication des bans, Nicolas est mineur, comme son homonyme né en 1871. Quand il épouse Marie Hedwige Momper à Merlebach, le 18 décembre 1933, il va avoir vingt-trois ans. La recherche par Pierre Kupper et Suzanne Hector retrouve ce mariage. Si les actes confirment les deux filiations, Nicolas est le cousin germain de Marie Kupper. L’aîné des deux Nicolas serait donc son oncle. On ignore encore lequel des deux a été évacué à Civray ou à Saint-Romain. Marie Hedwige est morte à Freyming-Merlebach le 18 décembre 2015, jour du quatre-vingt-deuxième anniversaire de son mariage.
+D’après la publication des bans, Nicolas est mineur, comme son homonyme né en 1871. Le 18 décembre 1933, une semaine avant ses vingt-trois ans, il épouse Marie Hedwige Momper. Dans le journal du 17 janvier 1934, leur mariage ouvre la liste de décembre. Juste après le métier du marié, on lit « z. Zt. Soldat ». Il est alors soldat. Le journal ne donne pas son unité. La recherche par Pierre Kupper et Suzanne Hector retrouve ce mariage. Si les actes confirment les deux filiations, Nicolas est le cousin germain de Marie Kupper. L’aîné des deux Nicolas serait donc son oncle. On ignore encore lequel des deux a été évacué à Civray ou à Saint-Romain. Marie Hedwige est morte à Freyming-Merlebach le 18 décembre 2015, jour du quatre-vingt-deuxième anniversaire de son mariage.
 
-Sources · [KUX5](https://kiosque.limedia.fr/ark:/79345/d634q2bj4zdwjw36/p9.item.r=Kupper) · [KUX6](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/400) · [KUX35](https://www.filae.com/search?ln=Kupper&fn=Nicolas&pln=Momper&ffn=Pierre&mln=Hector&mfn=Suzanne&sy=1933&ey=1933&yf=5) · [KUX30](https://www.filae.com/search?ln=Kupper&fn=Pierre&ffn=Andre&mln=Vachs&pln=Hector&pfn=Suzanne&mfn=Suzanne&sy=1947&ey=1947&yf=5) · [KUX36](https://www.filae.com/search?ln=Momper&fn=Marie&pln=Kupper&pfn=Nicolas&sy=1933&ey=1933&yf=5) · [KUX37](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/210) · [KUX38](https://www.acte-deces.fr/acte-de-deces-freyming-merlebach-2015) · [NK1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/836) · [KP11](https://deces.matchid.io/id/-6idPlJ__uhP) · [EV8](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255) · [KUX7](https://www.filae.com/search?ln=Kupper&fn=Nicolas&pln=Momper&sy=1933&ey=1933&yf=5&ffn=Pierre%20Jean&pfn=Marie%20Hedwige) · [KUX79](https://kiosque.limedia.fr/ark:/79345/d9n9gqpjk4chnw28/p6.item.r=Kupper)
+Sources · [KUX5](https://kiosque.limedia.fr/ark:/79345/d634q2bj4zdwjw36/p9.item.r=Kupper) · [KUX6](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/400) · [KUX86](https://kiosque.limedia.fr/ark:/79345/dmnc4cgjw9f7mhnt/p6) · [KUX35](https://www.filae.com/search?ln=Kupper&fn=Nicolas&pln=Momper&ffn=Pierre&mln=Hector&mfn=Suzanne&sy=1933&ey=1933&yf=5) · [KUX30](https://www.filae.com/search?ln=Kupper&fn=Pierre&ffn=Andre&mln=Vachs&pln=Hector&pfn=Suzanne&mfn=Suzanne&sy=1947&ey=1947&yf=5) · [KUX36](https://www.filae.com/search?ln=Momper&fn=Marie&pln=Kupper&pfn=Nicolas&sy=1933&ey=1933&yf=5) · [KUX37](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/210) · [KUX38](https://www.acte-deces.fr/acte-de-deces-freyming-merlebach-2015) · [NK1](https://www.archives57.com/ark:/23948/1440723.1825801/dao/0/836) · [KP11](https://deces.matchid.io/id/-6idPlJ__uhP) · [EV8](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=255) · [KUX7](https://www.filae.com/search?ln=Kupper&fn=Nicolas&pln=Momper&sy=1933&ey=1933&yf=5&ffn=Pierre%20Jean&pfn=Marie%20Hedwige) · [KUX79](https://kiosque.limedia.fr/ark:/79345/d9n9gqpjk4chnw28/p6.item.r=Kupper)
 
 ### Deux fils nés à Merlebach
 
@@ -2339,6 +2339,18 @@ Sources · [JTR15](https://kiosque.limedia.fr/ark:/31124/d2m97szdnqfvfjzd/p4) ·
 En juillet 1922, un journal de Nancy raconte comment des enfants ont remis en mouvement des wagonnets sur un chantier de Jœuf. Un garçon de onze ans est grièvement blessé. Le journal l’appelle Émile Trunzler et donne l’adresse de ses parents, 14, rue du Commerce. Pierre Émile, le fils de Georges, avait exactement cet âge. Mais il y avait aussi à Jœuf une famille de Jean Trunzler. Le nom des parents de l’enfant manque dans le journal. C’est au numéro 14, dans le recensement de 1921, qu’il faudrait d’abord chercher le prénom du père.
 
 Sources · [JTR17](https://kiosque.limedia.fr/ark:/31124/dl6t5xvp76p49kwd/p2) · [JTR2](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ051947_D-medium.jpg) · [JTR18](https://kiosque.limedia.fr/ark:/31124/dfk056gb3d68z6bj/p3) · [JTR19](https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/06_M_33_export.pdf#page=21)
+
+### Deux deuils au 13, rue Flacon
+
+À Jœuf, rien ne relie encore ce foyer à Georges, le légionnaire, ni aux Breyer. En octobre 1923, les bans associent Adrien Trunzler, employé à Jœuf, et Suzanne-Julie Simon, d’Homécourt. En 1934, le couple Trunzler-Simon et ses enfants figurent dans le faire-part de Jean Trunzler. Douze ans plus tard, même adresse pour les obsèques de Jean-Adrien, chef de centrale mort à Nancy le 16 septembre 1946. Parmi les quatre prénoms de la génération suivante, on lit André et Marcel. Les remerciements reprennent la liste. Il pourrait s’agir d’André Ernest et de Marcel Jean, nés à Jœuf en 1933 et 1925, morts à Metz en 1992. Des arbres donnent Adrien et Suzanne pour parents de Marcel. Son acte de naissance du 17 janvier 1925 permettrait de le vérifier.
+
+Sources · [JTR22](https://kiosque.limedia.fr/ark:/31124/drxg6m65ntwn8b4d/p4) · [JTR18](https://kiosque.limedia.fr/ark:/31124/dfk056gb3d68z6bj/p3) · [JTR23](https://kiosque.limedia.fr/ark:/79345/dbshphz49zg28zlv/p4) · [JTR24](https://kiosque.limedia.fr/ark:/79345/d6n3x3v6zq0bbrg6/p4) · [JTR25](https://www.acte-deces.fr/acte-de-deces-metz-1981) · [JTR26](https://www.acte-deces.fr/acte-de-deces-metz-1992) · [JTR27](https://www.filae.com/search?ln=Trunzler&fn=Marcel&fln=Trunzler&ffn=Adrien&mln=Simon&mfn=Suzanne&sy=1992&ey=1992&yf=5)
+
+### Les six voyageurs du convoi d’octobre
+
+En 1915, la liste des rapatriés du convoi du 26 octobre donne des nouvelles de six Trunzler de Jœuf. Éloïse a quarante ans. Suivent Marie, dix-huit ans, Adrien, quinze ans, Albert, onze ans, Adrienne, six ans, puis Ernest, cinq ans. Une ligne en bas de la colonne précise où les chercher. Tous résident provisoirement à Annemasse, en Haute-Savoie. L’âge d’Adrien concorde avec celui du chef de centrale mort en 1946 dans sa quarante-septième année. La liste ne précise aucune parenté. L’acte de décès de Nancy permettrait de comparer les prénoms des parents avec ceux du foyer de Jœuf.
+
+Sources · [JTR21](https://kiosque.limedia.fr/ark:/31124/dxb83879x9h5qh0j/p3) · [JTR23](https://kiosque.limedia.fr/ark:/79345/dbshphz49zg28zlv/p4) · [JTR18](https://kiosque.limedia.fr/ark:/31124/dfk056gb3d68z6bj/p3)
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
@@ -9615,7 +9627,7 @@ Sources · [YKM3](https://kiosque.limedia.fr/ark:/79345/dshm5ng4b2wfjw8k/p7) · 
 
 ### Trois prix pour le vol de Neufchâteau
 
-Au printemps 1938, la société colombophile L’Avenir de Merlebach se réunit chez Georges Kraemer. Un secrétaire du nom de Kupper lit le procès-verbal. Vient ensuite la distribution des prix pour les vols de 1937. Au départ de Neufchâteau, Guillaume Breyer remporte les deuxième, troisième et cinquième prix. Il reçoit trente francs. Pour le vol de Lyon, le journal cite « Breyer G. » en troisième position. Pour celui d’Orange, il écrit seulement « Breyer » aux quatrième et cinquième places. Rien ne permet d’attribuer tous ces résultats au mari de Marie.
+Au printemps 1938, la société colombophile L’Avenir de Merlebach se réunit chez Georges Kraemer. Un secrétaire du nom de Kupper lit le procès-verbal. Vient ensuite la distribution des prix pour les vols de 1937. Au départ de Neufchâteau, Guillaume Breyer remporte les deuxième, troisième et cinquième prix. Les deux autres prix, le premier et le quatrième, vont à Albert Porzio. À eux deux, ils se partagent les cinquante francs, trente pour Breyer, vingt pour Porzio. Le même article précise que le contrôleur peut venir à toute heure inspecter le colombier et son registre. Pour le vol de Lyon, le journal cite « Breyer G. » en troisième position. Pour celui d’Orange, il écrit seulement « Breyer » aux quatrième et cinquième places. Rien ne permet d’attribuer tous ces résultats au mari de Marie.
 
 Sources · [YKM6](https://kiosque.limedia.fr/ark:/79345/dwvn3z5624p4b4z7/p6)
 
@@ -9657,7 +9669,7 @@ Sources · [YKM19](https://kiosque.limedia.fr/ark:/79345/dcb7b30sz9l6pn1k/p6) ·
 
 ### Vingt-huit francs pour le vol de Moulins
 
-En janvier 1937, vingt membres de la société colombophile L’Avenir de Merlebach-Freyming se réunissent chez Georges Kraemer. Le président, M. Greff, distribue les prix de l’année précédente. Pour le vol de Moulins, dans la catégorie des pigeons adultes, Guillaume Breyer obtient le deuxième prix de la fédération. Le journal donne le détail de ses gains, dix-huit francs et dix francs, soit vingt-huit francs. En avril, la presse signale un pigeon bagué chez un Guillaume Breyer de la rue Longue. Ces deux mentions ne donnent ni l’âge ni le nom de l’épouse du colombophile.
+En janvier 1937, vingt membres de la société colombophile L’Avenir de Merlebach-Freyming se réunissent chez Georges Kraemer. Le président, M. Greff, distribue les prix de l’année précédente. Pour le vol de Moulins, dans la catégorie des pigeons adultes, Guillaume Breyer obtient le deuxième prix de la fédération. Le journal donne le détail de ses gains, dix-huit francs et dix francs, soit vingt-huit francs. La fin de l’article se lit en haut de la colonne suivante. Après trois victoires consécutives, le club de Merlebach peut garder la coupe Steinhauer. En avril, la presse signale un pigeon bagué chez un Guillaume Breyer de la rue Longue. Ces deux mentions ne donnent ni l’âge ni le nom de l’épouse du colombophile.
 
 Sources · [YKM21](https://kiosque.limedia.fr/ark:/79345/dgbcdz674v8znkf0/p6) · [BMP3](https://kiosque.limedia.fr/ark:/79345/djc6df4xjtz44pj6/p6) · [YKM6](https://kiosque.limedia.fr/ark:/79345/dwvn3z5624p4b4z7/p6)
 
