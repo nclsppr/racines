@@ -3044,8 +3044,11 @@
 1 FAMS @F31@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Née à onze heures du soir, elle est déclarée à huit heures le lendemain. Son père, tisserand, signe Georg Klein. Le registre de naissance donne Appolonie, le mariage Apolonie. L’acte de mariage la dit domiciliée à Riedseltz e
-2 CONC t sans profession. Les âges du couple indiqués à la naissance de Marguerite en 1859 ne concordent pas avec les dates de naissance des époux. Son frère Joseph, né en 1820, est prénommé Georges dans la marge de son acte. Le relev
-2 CONC é de 1806 propose une piste pour le mariage de ses parents sous la graphie Siegfrit. Une Marie Anne Klein, épouse de François Charles Fix, pourrait être sa sœur.
+2 CONC t sans profession. Les âges du couple indiqués à la naissance de Marguerite en 1859 ne concordent pas avec les dates de naissance des époux. Son frère Joseph, né en 1820, est prénommé Georges dans la marge de son acte. Sa sœur a
+2 CONC înée, Anne Marie, est née le 11 mai 1809. C’est son époux, François Charles Fix, qui déclare les décès de leurs parents.
+1 SOUR @SCH27@
+1 SOUR @SCH28@
+1 SOUR @SCH29@
 1 SOUR @SCH13@
 1 SOUR @SCH12@
 1 SOUR @SCH11@
@@ -3874,10 +3877,16 @@
 1 NAME Jean Georges /REEB/
 2 GIVN Jean Georges
 2 SURN REEB
+1 NAME Jean Georges /REB/
+2 TYPE aka
+2 GIVN Jean Georges
+2 SURN REB
+2 SOUR @SESC9@
 1 SEX M
 1 BIRT
 2 DATE 31 AUG 1818
 2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SESC9@
 2 SOUR @SESC4@
 1 DEAT
 2 DATE 31 DEC 1889
@@ -3892,15 +3901,16 @@
 2 PLAC Eschwiller, Bas-Rhin, France
 2 SOUR @SSIE24@
 1 FAMC @F94@
-2 STAT challenged
 1 FAMS @F47@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Au mariage de 1846, Jean Georges Reeb est né le 31 août 1818 et son père Chrétien est décédé. Sa mère y est appelée Christine Meyer. L’épouse de Blaise Chrétien en 1813 se prénomme Marie Anne et le relevé familial donne Ma
-2 CONC rie Gertrude. L’acte de naissance de Jean Georges doit encore départager ces prénoms. Tisserand en 1847 et en 1884. Le décès de 1889 vient du relevé.
+1 NOTE Le 31 août 1818, à sept heures du matin, Chrétien Reb, maçon, déclare son fils Jean Georges, né à une heure de Marie Anne Meyer. Le mariage de Jean Georges en 1846 reprend sa date de naissance mais appelle sa mère Christine. En 1
+2 CONC 855, il signe au décès de la veuve de Chrétien, puis en 1864 à celui de sa femme Marguerite Schneider. Il est tisserand. La date de son propre décès vient du relevé familial.
+1 SOUR @SESC9@
 1 SOUR @SESC4@
-1 SOUR @SESC6@
 1 SOUR @SESC8@
+1 SOUR @SESC11@
+1 SOUR @SESC15@
+1 SOUR @SESC6@
 1 SOUR @SESC7@
 1 SOUR @SESC1@
 1 SOUR @SSIE24@
@@ -3920,12 +3930,14 @@
 1 DEAT
 2 DATE 7 MAR 1864
 2 PLAC Eschwiller, Bas-Rhin, France
-2 SOUR @SEP95@
+2 SOUR @SESC15@
 1 FAMC @F95@
 1 FAMS @F47@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Née dans la maison n° 20 à Eywiller à sept heures du soir, Marguerite perd son père puis sa mère avant ses quatorze ans. Son mariage du 4 janvier 1846 nomme les quatre grands-parents, tous décédés. Sa fille porte le même préno
-2 CONC m. Le décès du 7 mars 1864 à Eschwiller est donné par Éric Pfeiffer.
+2 CONC m. Elle meurt à Eschwiller le 7 mars 1864 à trois heures du matin. Son époux et son beau-frère, tous deux tisserands, le déclarent à huit heures.
+1 SOUR @SEYW11@
+1 SOUR @SESC15@
 1 SOUR @SEYW8@
 1 SOUR @SESC4@
 1 SOUR @SEYW7@
@@ -4517,6 +4529,12 @@
 1 NAME Georges /KLEIN/
 2 GIVN Georges
 2 SURN KLEIN
+1 NAME Georg /KLEIN/
+2 TYPE aka
+2 GIVN Georg
+2 SURN KLEIN
+2 SOUR @SCH27@
+2 SOUR @SCH13@
 1 SEX M
 1 BIRT
 2 PLAC Riedseltz, Bas-Rhin, France
@@ -4533,8 +4551,11 @@
 1 FAMS @F63@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Tisserand né à Riedseltz. Il déclare sa fille en 1823 et signe Georg Klein. Le 11 janvier 1845, il meurt à une heure du matin. Son gendre, lui aussi tisserand, et son voisin Jacques Müller, garde champêtre, déclarent le décè
-2 CONC s à huit heures. Trente-sept ans en 1820, quarante ans en 1823 et soixante-quatre ans en 1845 selon les trois actes. Année de naissance à vérifier. Le 16 janvier 1806, le relevé de Riedseltz associe Georges Klein et Marie Siegfrit
-2 CONC . Le nom de la mère du marié serait à comparer à celui de Sara dans le décès de 1845.
+2 CONC s à huit heures. Trente-sept ans en 1820, quarante ans en 1823 et soixante-quatre ans en 1845 selon les trois actes. Année de naissance à vérifier. Il signe déjà Georg Klein lors de son mariage avec Maria Siegfrit en janvier 1806
+2 CONC . Son gendre, François Charles Fix, a épousé Anne Marie en 1843.
+1 SOUR @SCH27@
+1 SOUR @SCH29@
+1 SOUR @SCH28@
 1 SOUR @SCH14@
 1 SOUR @SCH12@
 1 SOUR @SCH13@
@@ -4547,6 +4568,11 @@
 1 NAME Marie Anne /SIEGFRIED/
 2 GIVN Marie Anne
 2 SURN SIEGFRIED
+1 NAME Maria /SIEGFRIT/
+2 TYPE aka
+2 GIVN Maria
+2 SURN SIEGFRIT
+2 SOUR @SCH27@
 1 SEX F
 1 BIRT
 2 PLAC Riedseltz, Bas-Rhin, France
@@ -4559,7 +4585,10 @@
 1 FAMS @F63@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Veuve de Georges Klein. Elle meurt à dix heures du soir, à environ 63 ans. Son fils et son gendre Charles Fix, tous deux tisserands, font la déclaration le lendemain à huit heures. La graphie Siegfried est celle du mariage de sa fill
-2 CONC e. Le relevé du 16 janvier 1806 ne donne que Marie Siegfrit. Un autre mariage, en septembre 1805, nomme Marie Ève Siegfrit. Rien ne permet de confondre les deux mariées.
+2 CONC e. Maria Siegfrit à son mariage en 1806, Anne Marie à la naissance de sa fille en 1809 et Marie Anne au mariage de celle-ci en 1843. Marie Ève Siegfrit a épousé Frédéric Leyser en septembre 1805.
+1 SOUR @SCH27@
+1 SOUR @SCH29@
+1 SOUR @SCH28@
 1 SOUR @SCH22@
 1 SOUR @SCH18@
 1 SOUR @SCH15@
@@ -5934,6 +5963,10 @@
 2 DATE 10 JAN 1813
 2 PLAC Thal-Drulingen, Bas-Rhin, France
 2 SOUR @SESC8@
+1 OCCU Maçon
+2 DATE 31 AUG 1818
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SESC9@
 1 OCCU Maître maçon, pensionnaire de l’État
 2 DATE 9 JUN 1827
 2 PLAC Eschwiller, Bas-Rhin, France
@@ -5944,6 +5977,8 @@
 1 NOTE Le baptême du 5 février 1790 dit Blaise Christian Reb né la veille à dix heures du soir. Son parrain Christian Gerold de Thal est très probablement le mari de sa tante Marie Barbe Bach. Le mariage de son frère en 1812 le nomme comm
 2 CONC e oncle. Le mariage de 1813 reprend le jour du baptême. Maçon domicilié à Thal, il devient maître maçon et pensionnaire de l’État. Il meurt à une heure du matin au n° 15 à Eschwiller. Le beau-frère François Meyer et un vois
 2 CONC in le déclarent le lendemain. Le registre lui donne 34 ans alors que le baptême en indique 37.
+1 SOUR @SESC9@
+1 SOUR @SESC11@
 1 SOUR @STHA6@
 1 SOUR @STHA3@
 1 SOUR @SNIE1@
@@ -5960,24 +5995,36 @@
 1 NAME Marie Gertrude /MEYER/
 2 GIVN Marie Gertrude
 2 SURN MEYER
+1 NAME Marie Anne /MEYER/
+2 TYPE aka
+2 GIVN Marie Anne
+2 SURN MEYER
+2 SOUR @SESC8@
+2 SOUR @SESC9@
 1 SEX F
 1 BIRT
 2 DATE 4 AUG 1792
 2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SESC10@
 2 SOUR @SESC8@
-2 SOUR @SEP189@
 1 DEAT
 2 DATE 21 AUG 1855
 2 PLAC Eschwiller, Bas-Rhin, France
-2 SOUR @SEP189@
+2 SOUR @SESC11@
+1 BAPM
+2 DATE 4 AUG 1792
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SESC10@
 1 FAMC @F189@
-2 STAT challenged
 1 FAMS @F94@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le mariage du 10 janvier 1813 nomme Marie Anne Meyer, née le 4 août 1792, fille de Laurent et de Gertrude Gossé. Éric Pfeiffer donne Marie Gertrude à cette même date. Au mariage de Jean Georges en 1846 la mère de 56 ans est appel
-2 CONC ée Christine. Ces prénoms restent à rapprocher des registres de baptême et de naissance.
+1 NOTE Le 4 août 1792 à neuf heures du matin naît Marie Gertrude Meyer. Sa sœur Christine est sa marraine. Le mariage de 1813 donne à Marie Anne les mêmes parents et la même date de naissance. En 1818, Chrétien déclare un fils né de M
+2 CONC arie Anne. Au mariage de ce fils en 1846, la mère est appelée Christine. Au décès du 21 août 1855, la veuve de Chrétien est appelée Marie Françoise. Son fils signe Jean Georges Reeb. Le registre lui donne 68 ans, cinq de plus qu
+2 CONC e ne l’indique le baptême.
+1 SOUR @SESC10@
 1 SOUR @SESC8@
+1 SOUR @SESC9@
+1 SOUR @SESC11@
 1 SOUR @SESC4@
 1 SOUR @SESC7@
 1 SOUR @SEP189@
@@ -5995,7 +6042,7 @@
 1 DEAT
 2 DATE 28 JUL 1828
 2 PLAC Eywiller, Bas-Rhin, France
-2 SOUR @SEP190@
+2 SOUR @SEYW11@
 1 OCCU Tailleur d’habits
 2 DATE 21 APR 1812
 2 PLAC Eywiller, Bas-Rhin, France
@@ -6004,17 +6051,24 @@
 2 DATE 9 JUN 1825
 2 PLAC Eywiller, Bas-Rhin, France
 2 SOUR @SEYW8@
+1 OCCU Journalier
+2 DATE 28 JUL 1828
+2 PLAC Eywiller, Bas-Rhin, France
+2 SOUR @SEYW11@
 1 OCCU Laboureur
+2 SOUR @SESC15@
 2 SOUR @SEP190@
 1 FAMC @F190@
 1 FAMS @F95@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Comme son père Laurent, Antoine est tailleur d’habits au mariage de 1812. Il déclare la naissance de Marguerite le 9 juin 1825 à neuf heures du matin, cette fois comme journalier. La date de 1828 et le n° 22 viennent du relevé fam
-2 CONC ilial. Le mariage de sa fille le dit décédé.
+1 NOTE Tailleur d’habits en 1812 comme son père Laurent, journalier à la naissance de Marguerite et à son décès. Le 28 juillet 1828 à cinq heures du soir, Antoine meurt au n° 22 à Eywiller. Son frère Georges, menuisier, le déclare l
+2 CONC e lendemain avec un beau-frère. La marge et le texte donnent le 28, même si le mariage de Marguerite semble indiquer le 8. L’âge déclaré de 40 ans, 8 mois et 2 jours ne concorde pas avec la naissance de mars 1789.
+1 SOUR @SEYW11@
+1 SOUR @SESC15@
+1 SOUR @SESC4@
 1 SOUR @SEYW7@
 1 SOUR @SEYW8@
 1 SOUR @SEYW9@
-1 SOUR @SESC4@
 1 SOUR @SEP190@
 1 SOUR @SEP380@
 1 SOUR @SEP381@
@@ -6024,22 +6078,29 @@
 2 SURN SCHNEIDER
 1 SEX F
 1 BIRT
-2 DATE 30 JUN 1788
+2 DATE 2 JUL 1788
 2 PLAC Eywiller, Bas-Rhin, France
-2 SOUR @SEYW7@
+2 SOUR @SEYW10@
 1 DEAT
 2 DATE 2 JUN 1839
 2 PLAC Eywiller, Bas-Rhin, France
 2 SOUR @SEYW9@
 2 SOUR @SESC4@
+1 BAPM
+2 DATE 4 JUL 1788
+2 PLAC Paroisse d’Eschwiller, Bas-Rhin, France
+2 SOUR @SEYW10@
 1 FAMC @F191@
 1 FAMS @F95@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Catherine est née le 30 juin 1788 selon son mariage. Elle meurt à dix heures du soir le 2 juin 1839. Le lendemain, son gendre Jacques Sager, charron de 29 ans, déclare son décès. Le registre nomme ses parents Nicolas Schneider et Je
-2 CONC annette Karbung.
+1 NOTE Le curé d’Eschwiller donne le 2 juillet 1788 à dix heures du soir pour la naissance de Catherine et le 4 pour son baptême. Son mariage donne le 30 juin. Les noms de Nicolas Schneider et de Jeanne Carbon ainsi que leur domicile à Ey
+2 CONC willer permettent de la reconnaître. Elle meurt à dix heures du soir le 2 juin 1839. Le lendemain, son gendre Jacques Sager, charron de 29 ans, déclare son décès.
+1 SOUR @SEYW11@
+1 SOUR @SEYW10@
 1 SOUR @SEYW7@
-1 SOUR @SEYW8@
 1 SOUR @SEYW9@
+1 SOUR @SESC15@
+1 SOUR @SEYW8@
 1 SOUR @SESC4@
 1 SOUR @SEP191@
 1 SOUR @SEP382@
@@ -6981,7 +7042,8 @@
 1 SEX M
 1 FAMS @F126@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Le décès de son fils Georges en 1845 le dit déjà décédé.
+1 NOTE Georg Peter Klein au mariage de son fils en janvier 1806. Le décès de Georges en 1845 le nomme Georges Pierre et le dit déjà décédé.
+1 SOUR @SCH27@
 1 SOUR @SCH14@
 0 @I253@ INDI
 1 NAME Sara /FELGER/
@@ -6990,7 +7052,8 @@
 1 SEX F
 1 FAMS @F126@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Décédée avant son fils Georges. Lecture du patronyme à confirmer par un deuxième acte. Le mariage possible de son fils le 16 janvier 1806 est une piste pour cette seconde lecture. Le relevé ne cite pas les parents.
+1 NOTE Le mariage de 1806 nomme Sara, mère du marié. La graphie de son nom de famille y reste difficile à déchiffrer. Felger est la lecture proposée au décès de son fils en 1845.
+1 SOUR @SCH27@
 1 SOUR @SCH14@
 1 SOUR @SRZT159@
 0 @I254@ INDI
@@ -7000,8 +7063,9 @@
 1 SEX M
 1 FAMS @F127@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Domicilié de son vivant à Riedseltz. Son décès est antérieur à celui de sa fille Marie Anne. Lors du mariage de Jacques Siegfried et Marguerite Lux en 1809, le marié est dit fils de Jacques Siegfried décédé en 1794 et d’Élis
-2 CONC abeth Borst. Ce couple est probablement le même.
+1 NOTE Le mariage de sa fille Maria en janvier 1806 le nomme Jacob Siegfrit et le dit déjà décédé. Un Jacques Siegfried et Élisabeth Borst sont aussi les parents du marié de juillet 1809. Le décès de 1794 cité dans ce dernier acte res
+2 CONC te à retrouver.
+1 SOUR @SCH27@
 1 SOUR @SCH22@
 1 SOUR @SCH18@
 1 SOUR @SCH15@
@@ -7012,8 +7076,8 @@
 1 SEX F
 1 FAMS @F127@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Le mariage en 1809 de Jacques Siegfried, fils d’un couple du même nom, confirme la graphie Borst. La mère du marié, veuve de Jacques Siegfried, assiste à la cérémonie et signe. Le mariage de Maria Eva Siegfried en l’an XIII don
-2 CONC ne la forme Borstin.
+1 NOTE Elisabeth Borstin au mariage de Maria en 1806, comme à celui de Maria Eva en l’an XIII. Au mariage de Jacques en 1809, la mère du marié, veuve de Jacques Siegfried, est appelée Élisabeth Borst. Elle signe.
+1 SOUR @SCH27@
 1 SOUR @SCH22@
 1 SOUR @SCH18@
 1 SOUR @SCH15@
@@ -8958,20 +9022,25 @@
 1 BIRT
 2 DATE ABT 1742
 2 PLAC Postroff
-2 SOUR @SEP378@
+2 SOUR @SESC13@
 1 DEAT
 2 DATE 29 FEB 1812
 2 PLAC Eschwiller, Bas-Rhin, France
-2 SOUR @SEP378@
+2 SOUR @SESC13@
 1 OCCU Manœuvre
 2 SOUR @SESC8@
+2 SOUR @SESC13@
 1 FAMC @F378@
 2 STAT challenged
 1 FAMS @F189@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Manœuvre, mort avant les noces de sa fille Marie Anne Meyer en janvier 1813. Le relevé date sa mort du 29 février 1812.
+1 NOTE Le 29 février 1812, Laurent Meyer meurt à dix heures du matin à Eschwiller. Le registre donne 70 ans, Postroff pour lieu de naissance et le métier de manœuvre. Il nomme son père Félix, lui aussi manœuvre, et sa mère Élisabeth
+2 CONC . Le mariage de Marie Anne, en janvier suivant, dit bien son père décédé.
+1 SOUR @SESC13@
+1 SOUR @SESC10@
 1 SOUR @SESC8@
+1 SOUR @SESC11@
+1 SOUR @SESC12@
 1 SOUR @SEP378@
 1 SOUR @SEP756@
 1 SOUR @SEP757@
@@ -8981,20 +9050,25 @@
 2 SURN GOSSÉ
 1 SEX F
 1 BIRT
-2 DATE 1744
+2 DATE ABT 1744
 2 PLAC Eschwiller, Bas-Rhin, France
-2 SOUR @SEP379@
+2 SOUR @SESC14@
 1 DEAT
 2 DATE 24 MAR 1819
 2 PLAC Eschwiller, Bas-Rhin, France
-2 SOUR @SEP379@
+2 SOUR @SESC14@
 1 FAMC @F379@
 2 STAT challenged
 1 FAMS @F189@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Gertrude Gossé est nommée au mariage de Marie Anne Meyer à Eschwiller en 1813. Le prénom de sa fille diffère dans le relevé familial.
+1 NOTE Une Gertrude Gossé, sans mention du conjoint, meurt à neuf heures du matin le 24 mars 1819 à Eschwiller. Le lendemain, deux tisserands, François et Jacques Mayer, déclarent son décès. Ils lui donnent 75 ans. Son père est appel
+2 CONC é Jean, suivi d’un prénom peu lisible, et sa mère Catherine Isch. Le prénom Élisabeth vient du relevé familial. Il faut encore retrouver le mariage de Gertrude pour départager les deux prénoms.
+1 SOUR @SESC14@
+1 SOUR @SESC10@
 1 SOUR @SESC8@
+1 SOUR @SESC11@
+1 SOUR @SESC12@
 1 SOUR @SEP379@
 1 SOUR @SEP758@
 1 SOUR @SEP759@
@@ -9023,6 +9097,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Laurent et son fils Antoine sont tous deux tailleurs d’habits à Eywiller en 1812. Le relevé familial lui prête aussi le métier de maître d’école, comme à son père Jean.
+1 SOUR @SEYW11@
 1 SOUR @SEYW7@
 1 SOUR @SESC4@
 1 SOUR @SEP380@
@@ -9046,7 +9121,8 @@
 1 FAMS @F190@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le mariage de son fils en 1812 écrit Barta et la dit déjà décédée. Celui de sa petite-fille en 1846 porte une graphie proche de Bartha. Le relevé donne Barda.
+1 NOTE Au mariage d’Antoine en 1812, sa mère, déjà décédée, est appelée Barta. Au décès de son fils en juillet 1828, elle est nommée Élisabeth Bartha. Le relevé familial donne Barda.
+1 SOUR @SEYW11@
 1 SOUR @SEYW7@
 1 SOUR @SESC4@
 1 SOUR @SEP381@
@@ -9076,6 +9152,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Nicolas Schneider, laboureur, consent au mariage de sa fille Catherine à Eywiller en 1812. L’acte de décès de Catherine le donne originaire d’Eywiller. Le prénom Jean Nicolas vient du relevé.
+1 SOUR @SEYW10@
 1 SOUR @SEYW7@
 1 SOUR @SEYW9@
 1 SOUR @SESC4@
@@ -9086,6 +9163,11 @@
 1 NAME Jeannette /KARBON/
 2 GIVN Jeannette
 2 SURN KARBON
+1 NAME Jeanne /CARBON/
+2 TYPE aka
+2 GIVN Jeanne
+2 SURN CARBON
+2 SOUR @SEYW10@
 1 SEX F
 1 BIRT
 2 DATE ABT 1755
@@ -9100,7 +9182,8 @@
 1 FAMS @F191@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Jeanne Karbon au mariage de sa fille en 1812, Jeannette Karbung au décès de celle-ci en 1839. Le registre de décès la dit originaire d’Eschwiller.
+1 NOTE Jeanne Carbon au baptême de sa fille Catherine en juillet 1788, Jeanne Karbon au mariage de celle-ci en 1812 et Jeannette Karbung à son décès en 1839. Le dernier acte la dit originaire d’Eschwiller.
+1 SOUR @SEYW10@
 1 SOUR @SEYW7@
 1 SOUR @SEYW9@
 1 SOUR @SESC4@
@@ -13131,11 +13214,11 @@
 2 SURN MEYER
 1 SEX M
 1 OCCU Manœuvre
-2 SOUR @SEP756@
+2 SOUR @SESC13@
 1 FAMS @F378@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer le cite comme père de Laurent Meyer.
+1 NOTE Félix et son fils Laurent sont tous deux dits manœuvres dans l’acte de décès de Laurent à Eschwiller en 1812.
+1 SOUR @SESC13@
 1 SOUR @SEP756@
 0 @I757@ INDI
 1 NAME Élisabeth /WILHELM/
@@ -13144,8 +13227,8 @@
 1 SEX F
 1 FAMS @F378@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer la cite comme mère de Laurent Meyer.
+1 NOTE La mère de Laurent est nommée dans le décès du 29 février 1812. Le nom s’y lit Vilhelm, écrit Wilhelm dans le relevé familial.
+1 SOUR @SESC13@
 1 SOUR @SEP757@
 0 @I758@ INDI
 1 NAME Jean /GOSSÉ/
@@ -13154,26 +13237,28 @@
 1 SEX M
 1 DEAT
 2 DATE BEF 24 MAR 1819
-2 SOUR @SEP758@
+2 SOUR @SESC14@
 1 OCCU Manœuvre
-2 SOUR @SEP758@
+2 SOUR @SESC14@
 1 FAMS @F379@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer le cite comme père de Gertrude Gossé.
+1 NOTE Au décès de Gertrude en 1819, son père Jean Gossé est dit manœuvre de son vivant. Un deuxième prénom se lit difficilement après Jean.
+1 SOUR @SESC14@
 1 SOUR @SEP758@
 0 @I759@ INDI
-1 NAME Élisabeth /ISCH/
-2 GIVN Élisabeth
+1 NAME Catherine /ISCH/
+2 GIVN Catherine
 2 SURN ISCH
 1 SEX F
 1 DEAT
 2 DATE BEF 24 MAR 1819
-2 SOUR @SEP759@
+2 SOUR @SESC14@
 1 FAMS @F379@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer la cite comme mère de Gertrude Gossé.
+1 NOTE L’acte de décès de Gertrude en 1819 donne pour mère Catherine Isch, déjà décédée. Éric Pfeiffer donne Élisabeth Isch. Un second acte de filiation reste à retrouver. Le prénom du registre est retenu provisoirement.
+1 SOUR @SESC14@
 1 SOUR @SEP759@
 0 @I760@ INDI
 1 NAME Jean /SCHNEIDER/
@@ -20404,8 +20489,9 @@
 1 FAMS @F1352@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE En avril 1640, le prêtre d’Umhausen baptise Marcus, fils de Philipp Mang et d’Elisabeth Santer. Une tache masque le jour. Le tableau de Werbeln et WikiTree proposent une naissance le 1ᵉʳ avril 1639, que le registre de baptêmes n
-2 CONC e permet pas de confirmer. L’index de Bous donne 1640. Selon Hermann Mang, Markus part pour Schaffhausen en 1664. Son identification au mari de Maria Löw en 1668 reste à vérifier dans le mariage sarrois.
+1 NOTE En avril 1640, le prêtre d’Umhausen baptise Marcus, fils de Philipp Mang et d’Elisabeth Santer. Le baptême, entre ceux du 7 et du 12 avril, est le troisième du mois sur la page de droite. Une tache masque le jour. Le tableau de We
+2 CONC rbeln et WikiTree proposent une naissance le 1ᵉʳ avril 1639, que le registre de baptêmes ne permet pas de confirmer. L’index de Bous donne 1640. Selon Hermann Mang, Markus part pour Schaffhausen en 1664. Son identification au mar
+2 CONC i de Maria Löw en 1668 reste à vérifier dans le mariage sarrois.
 1 SOUR @SSFT68@
 1 SOUR @SSFT55@
 1 SOUR @SSFT61@
@@ -23966,6 +24052,8 @@
 1 SEX M
 1 BIRT
 2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT212@
+2 SOUR @SSFT215@
 2 SOUR @SSFT205@
 2 SOUR @SSFT33@
 2 SOUR @SSFT37@
@@ -23989,32 +24077,16 @@
 1 DEAT
 2 DATE 5 NOV 1654
 2 PLAC Umhausen, Tyrol, Autriche
-2 SOUR @SSFT205@
-2 SOUR @SSFT33@
-2 SOUR @SSFT37@
-2 SOUR @SSFT40@
-2 SOUR @SSFT46@
-2 SOUR @SSFT55@
-2 SOUR @SSFT61@
-2 SOUR @SSFT64@
-2 SOUR @SSFT68@
-2 SOUR @SSFT71@
-2 SOUR @SSFT235@
-2 SOUR @SSFT238@
 2 SOUR @SSFT241@
-2 SOUR @SSFW5@
-2 SOUR @SSFW1@
-2 SOUR @SSFW2@
-2 SOUR @SSFB283@
-2 SOUR @SSF3855@
-2 SOUR @SSF3856@
-2 SOUR @SSF3823@
 1 FAMS @F964278@
 1 FAMS @F2704@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le registre d’Umhausen nomme Philipp Mang auprès d’Anna Frischmann de 1614 à 1627, puis d’Elisabeth Santer de 1632 à 1643. Le marié de 1631 est veuf. Le rapprochement des deux Philipp suit les généalogistes. La première épo
-2 CONC use n’est pas nommée au remariage. L’année de naissance de Philipp proposée vers 1610 ne convient pas au père de Christian. Son décès, le 5 novembre, clôt la page de 1654.
+2 CONC use n’est pas nommée au remariage. L’année de naissance de Philipp proposée vers 1610 ne convient pas au père de Christian. Son décès, le 5 novembre, clôt la page de 1654. Le 14 janvier suivant, le curé nomme Philipp lors d
+2 CONC u remariage de sa veuve Elisabeth Santer. En janvier 1662, le mari de Catharina Perger est dit fils de feu Philipp Mang. L’identité de ce fils reste à préciser.
+1 SOUR @SSFT212@
+1 SOUR @SSFT215@
 1 SOUR @SSFT205@
 1 SOUR @SSFT33@
 1 SOUR @SSFT37@
@@ -24040,42 +24112,18 @@
 2 GIVN Elisabeth
 2 SURN SANTER
 1 SEX F
-1 BIRT
-2 PLAC Längenfeld, Tyrol, Autriche
-2 SOUR @SSFT205@
-2 SOUR @SSFT55@
-2 SOUR @SSFT61@
-2 SOUR @SSFT64@
-2 SOUR @SSFT68@
-2 SOUR @SSFT71@
-2 SOUR @SSFT246@
-2 SOUR @SSFB283@
-2 SOUR @SSFW2@
-2 SOUR @SSFW5@
-2 SOUR @SSF3856@
-2 SOUR @SSFB379@
-2 SOUR @SSF3823@
 1 DEAT
 2 DATE 1 FEB 1665
 2 PLAC Umhausen, Tyrol, Autriche
-2 SOUR @SSFT205@
-2 SOUR @SSFT55@
-2 SOUR @SSFT61@
-2 SOUR @SSFT64@
-2 SOUR @SSFT68@
-2 SOUR @SSFT71@
 2 SOUR @SSFT246@
-2 SOUR @SSFB283@
-2 SOUR @SSFW2@
-2 SOUR @SSFW5@
-2 SOUR @SSF3856@
-2 SOUR @SSFB379@
-2 SOUR @SSF3823@
+1 FAMS @F964298@
 1 FAMS @F2704@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Elisabeth Santer, dite Santerin au mariage, est originaire de Längenfeld selon les généalogistes. Cinq baptêmes la nomment auprès de Philipp Mang, de Barbara en 1632 à Georg en 1643. Elle aurait épousé Abraham Schöpf en 1655. El
-2 CONC le meurt le 1ᵉʳ février 1665, cinq jours après lui.
+1 NOTE Le 29 avril 1631, le prêtre d’Umhausen dit Elisabeth Santerin originaire de Längenfeld. On ignore où elle est née. Cinq baptêmes la nomment auprès de Philipp Mang, de Barbara en 1632 à Georg en 1643. Veuve de Philipp, elle épou
+2 CONC se Abraham Schöpff, lui aussi veuf, le 14 janvier 1655. Elle meurt le 1ᵉʳ février 1665, cinq jours après Abraham.
+1 SOUR @SSFT212@
+1 SOUR @SSFT241@
 1 SOUR @SSFT205@
 1 SOUR @SSFT55@
 1 SOUR @SSFT61@
@@ -52461,12 +52509,13 @@
 2 DATE 19 NOV 2000
 2 PLAC Dinant, Belgique
 2 SOUR @SBE6@
-2 SOUR @SBE14@
 1 FAMC @F970015@
 2 STAT challenged
 1 FAMS @F970006@
+1 NOTE Une Marie Naviaux des mêmes parents est indexée à Winenne le 30 novembre 1904. Le mariage de 1933 permettrait de vérifier la naissance du 11 avril 1912 donnée par la famille. Les deux dates restent distinctes.
 1 SOUR @SBE6@
 1 SOUR @SBE14@
+1 SOUR @SBEN3@
 0 @I970028@ INDI
 1 NAME Marius Adelin /DEFESCHE/
 2 GIVN Marius Adelin
@@ -52670,17 +52719,23 @@
 1 NAME Madeleine Marie Ghislaine /GODEFROID/
 2 GIVN Madeleine Marie Ghislaine
 2 SURN GODEFROID
+1 NAME Madeleine Marie Ghislaine /GODFROID/
+2 TYPE aka
+2 GIVN Madeleine Marie Ghislaine
+2 SURN GODFROID
+2 SOUR @SBEN21@
 1 SEX F
 1 BIRT
 2 DATE 9 MAR 1907
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE11@
-2 SOUR @SBE39@
 1 FAMC @F970041@
 2 STAT challenged
 1 FAMS @F970012@
+1 NOTE Le relevé familial donne le 9 mars. L’index de naissance au nom de Godfroid porte le 10, peut-être le jour de la déclaration.
 1 SOUR @SBE11@
 1 SOUR @SBE39@
+1 SOUR @SBEN21@
 0 @I970044@ INDI
 1 NAME Paul Joseph Ghislain /LAFONTAINE/
 2 GIVN Paul Joseph Ghislain
@@ -52689,13 +52744,15 @@
 1 BIRT
 2 DATE 11 NOV 1909
 2 PLAC Wanlin, Belgique
+2 SOUR @SBEN6@
 2 SOUR @SBE12@
-2 SOUR @SBE40@
 1 FAMC @F970042@
 2 STAT challenged
 1 FAMS @F970013@
+1 NOTE Le relevé et l’index de naissance de Wanlin concordent sur le 11 novembre 1909 et les prénoms de ses deux parents.
 1 SOUR @SBE12@
 1 SOUR @SBE40@
+1 SOUR @SBEN6@
 0 @I970045@ INDI
 1 RESN privacy
 1 NAME Marie-Françoise Joseph Ghislaine /CORNET/
@@ -52742,8 +52799,15 @@
 2 DATE 18 JUL 1969
 2 PLAC Winenne, Belgique
 2 SOUR @SBE14@
+1 FAMC @F970047@
+2 STAT challenged
 1 FAMS @F970015@
 1 SOUR @SBE14@
+1 SOUR @SBEN1@
+1 SOUR @SBEN2@
+1 SOUR @SBEN3@
+1 SOUR @SBEN4@
+1 SOUR @SBEN5@
 0 @I970049@ INDI
 1 NAME Palmyre Françoise /PHILIPPE/
 2 GIVN Palmyre Françoise
@@ -52753,8 +52817,15 @@
 2 DATE 22 AUG 1879
 2 PLAC Winenne, Belgique
 2 SOUR @SBE14@
+1 FAMC @F970048@
+2 STAT challenged
 1 FAMS @F970015@
 1 SOUR @SBE14@
+1 SOUR @SBEN1@
+1 SOUR @SBEN2@
+1 SOUR @SBEN3@
+1 SOUR @SBEN4@
+1 SOUR @SBEN5@
 0 @I970050@ INDI
 1 RESN privacy
 1 NAME Marie Alphonsine Ghislaine /MEUNIER/
@@ -53342,21 +53413,19 @@
 2 DATE ABT 1846
 2 PLAC Baronville, Belgique
 2 SOUR @SBEX6@
-2 SOUR @SBEX7@
-2 SOUR @SBEX12@
 2 SOUR @SBE38@
 1 DEAT
 2 DATE 23 OCT 1931
 2 PLAC Beauraing, Belgique
-2 SOUR @SBEX6@
-2 SOUR @SBEX7@
-2 SOUR @SBEX12@
 2 SOUR @SBE38@
 1 FAMS @F970040@
 1 SOUR @SBEX6@
 1 SOUR @SBEX7@
 1 SOUR @SBEX12@
 1 SOUR @SBE38@
+1 SOUR @SBEN23@
+1 SOUR @SBEN24@
+1 SOUR @SBEN25@
 0 @I970105@ INDI
 1 RESN privacy
 1 NAME Léopoldine Marie /FOCANT/
@@ -53368,10 +53437,18 @@
 1 SOUR @SBEX7@
 1 SOUR @SBEX12@
 1 SOUR @SBE38@
+1 SOUR @SBEN23@
+1 SOUR @SBEN24@
+1 SOUR @SBEN25@
 0 @I970106@ INDI
 1 NAME Désiré Joseph Louis /GODEFROID/
 2 GIVN Désiré Joseph Louis
 2 SURN GODEFROID
+1 NAME Désiré Joseph Louis /GODFROID/
+2 TYPE aka
+2 GIVN Désiré Joseph Louis
+2 SURN GODFROID
+2 SOUR @SBEN20@
 1 SEX M
 1 BIRT
 2 DATE 24 JAN 1876
@@ -53381,8 +53458,14 @@
 2 DATE 10 MAY 1942
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE39@
+1 FAMC @F970056@
+2 STAT challenged
 1 FAMS @F970041@
+1 NOTE Godfroid en 1906 et 1907, Godefroid en 1908. La notice du 13 mai 1906 pourrait concerner les bans.
 1 SOUR @SBE39@
+1 SOUR @SBEN20@
+1 SOUR @SBEN21@
+1 SOUR @SBEN22@
 0 @I970107@ INDI
 1 NAME Marie Léonce /LEPERE/
 2 GIVN Marie Léonce
@@ -53396,8 +53479,14 @@
 2 DATE 26 APR 1955
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE39@
+1 FAMC @F970057@
+2 STAT challenged
 1 FAMS @F970041@
+1 NOTE Marie Léonce Lepère en 1906. Léonce dans les index des naissances de Madeleine et Paul.
 1 SOUR @SBE39@
+1 SOUR @SBEN20@
+1 SOUR @SBEN21@
+1 SOUR @SBEN22@
 0 @I970108@ INDI
 1 NAME Jules Joseph /LAFONTAINE/
 2 GIVN Jules Joseph
@@ -53411,8 +53500,13 @@
 2 DATE 7 AUG 1932
 2 PLAC Wanlin, Belgique
 2 SOUR @SBE40@
+1 FAMC @F970049@
+2 STAT challenged
 1 FAMS @F970042@
 1 SOUR @SBE40@
+1 SOUR @SBEN7@
+1 SOUR @SBEN8@
+1 SOUR @SBEN6@
 0 @I970109@ INDI
 1 NAME Justine Françoise Aline /HERBIET/
 2 GIVN Justine Françoise Aline
@@ -53422,8 +53516,14 @@
 2 DATE 20 SEP 1878
 2 PLAC Wanlin, Belgique
 2 SOUR @SBE40@
+1 FAMC @F970050@
+2 STAT challenged
 1 FAMS @F970042@
+1 NOTE Le 17 novembre 1907, le prénom Aline manque. Il figure le 30 et à la naissance de Paul en 1909.
 1 SOUR @SBE40@
+1 SOUR @SBEN7@
+1 SOUR @SBEN8@
+1 SOUR @SBEN6@
 0 @I970110@ INDI
 1 NAME Désiré Léopold Joseph /CORNET/
 2 GIVN Désiré Léopold Joseph
@@ -53482,8 +53582,12 @@
 2 DATE 11 JAN 1988
 2 PLAC Winenne, Belgique
 2 SOUR @SBE42@
+1 FAMC @F970060@
+2 STAT challenged
 1 FAMS @F970044@
+1 NOTE L’index du 2 décembre 1905 donne les trois prénoms, le village et le lendemain du jour de naissance indiqué par la famille. Vérifier la filiation au mariage de 1927.
 1 SOUR @SBE42@
+1 SOUR @SBEN30@
 0 @I970114@ INDI
 1 NAME Joseph Emile /JOINE/
 2 GIVN Joseph Emile
@@ -53544,6 +53648,484 @@
 2 SOUR @SBE44@
 1 FAMS @F970046@
 1 SOUR @SBE44@
+0 @I970118@ INDI
+1 NAME Henri Joseph /NAVIAUX/
+2 GIVN Henri Joseph
+2 SURN NAVIAUX
+1 SEX M
+1 FAMS @F970047@
+1 SOUR @SBEN1@
+0 @I970119@ INDI
+1 NAME Marie Anastasie Joseph /NANNAN/
+2 GIVN Marie Anastasie Joseph
+2 SURN NANNAN
+1 SEX F
+1 FAMS @F970047@
+1 SOUR @SBEN1@
+0 @I970120@ INDI
+1 NAME Isidore /PHILIPPE/
+2 GIVN Isidore
+2 SURN PHILIPPE
+1 SEX M
+1 FAMS @F970048@
+1 SOUR @SBEN1@
+0 @I970121@ INDI
+1 NAME Adolphine /CHIROT/
+2 GIVN Adolphine
+2 SURN CHIROT
+1 SEX F
+1 FAMS @F970048@
+1 SOUR @SBEN1@
+0 @I970122@ INDI
+1 NAME Joseph /NAVIAUX/
+2 GIVN Joseph
+2 SURN NAVIAUX
+1 SEX M
+1 BIRT
+2 DATE 1903
+2 PLAC Winenne, Belgique
+2 SOUR @SBEN2@
+1 FAMC @F970015@
+2 STAT challenged
+1 NOTE Naissance dans l’index du 24 mars 1903.
+1 SOUR @SBEN2@
+0 @I970123@ INDI
+1 NAME Marthe Simone Julia Henriette Ghislaine /NAVIAUX/
+2 GIVN Marthe Simone Julia Henriette Ghislaine
+2 SURN NAVIAUX
+1 SEX F
+1 BIRT
+2 DATE 1907
+2 PLAC Winenne, Belgique
+2 SOUR @SBEN4@
+1 FAMC @F970015@
+2 STAT challenged
+1 NOTE Naissance dans l’index du 2 juillet 1907.
+1 SOUR @SBEN4@
+0 @I970124@ INDI
+1 NAME Reine Maria Ghislaine /NAVIAUX/
+2 GIVN Reine Maria Ghislaine
+2 SURN NAVIAUX
+1 SEX F
+1 BIRT
+2 DATE 1909
+2 PLAC Winenne, Belgique
+2 SOUR @SBEN5@
+1 FAMC @F970015@
+2 STAT challenged
+1 NOTE Naissance dans l’index du 12 mars 1909.
+1 SOUR @SBEN5@
+0 @I970125@ INDI
+1 NAME Léopold Toussaint /LAFONTAINE/
+2 GIVN Léopold Toussaint
+2 SURN LAFONTAINE
+1 SEX M
+1 FAMS @F970049@
+1 SOUR @SBEN7@
+1 SOUR @SBEN8@
+1 SOUR @SBEN9@
+1 SOUR @SBEN10@
+1 SOUR @SBEN11@
+1 SOUR @SBEN12@
+1 SOUR @SBEN13@
+1 SOUR @SBEN14@
+1 SOUR @SBEN15@
+1 SOUR @SBEN16@
+0 @I970126@ INDI
+1 NAME Anne Joseph /PONCELET/
+2 GIVN Anne Joseph
+2 SURN PONCELET
+1 SEX F
+1 FAMS @F970049@
+1 NOTE Le mariage d’Alphonse Lafontaine en 1910 donne Anne Marie Poncelet. Il reste à vérifier si les deux prénoms désignent la même mère.
+1 SOUR @SBEN7@
+1 SOUR @SBEN8@
+1 SOUR @SBEN9@
+1 SOUR @SBEN10@
+1 SOUR @SBEN11@
+1 SOUR @SBEN12@
+1 SOUR @SBEN13@
+1 SOUR @SBEN14@
+1 SOUR @SBEN15@
+1 SOUR @SBEN16@
+1 SOUR @SBEN34@
+0 @I970127@ INDI
+1 NAME Constant Joseph /HERBIET/
+2 GIVN Constant Joseph
+2 SURN HERBIET
+1 SEX M
+1 FAMS @F970050@
+1 SOUR @SBEN7@
+1 SOUR @SBEN8@
+1 SOUR @SBEN17@
+1 SOUR @SBEN18@
+0 @I970128@ INDI
+1 NAME Marie Joseph Françoise /COLOT/
+2 GIVN Marie Joseph Françoise
+2 SURN COLOT
+1 SEX F
+1 FAMS @F970050@
+1 SOUR @SBEN7@
+1 SOUR @SBEN8@
+1 SOUR @SBEN17@
+1 SOUR @SBEN18@
+0 @I970129@ INDI
+1 NAME Léon Joseph Victor /LAFONTAINE/
+2 GIVN Léon Joseph Victor
+2 SURN LAFONTAINE
+1 SEX M
+1 FAMC @F970049@
+2 STAT challenged
+1 FAMS @F970051@
+1 SOUR @SBEN9@
+1 SOUR @SBEN10@
+1 SOUR @SBEN11@
+0 @I970130@ INDI
+1 NAME Agnès Marie Joseph /MARCHANT/
+2 GIVN Agnès Marie Joseph
+2 SURN MARCHANT
+1 SEX F
+1 FAMC @F970063@
+2 STAT challenged
+1 FAMS @F970051@
+1 SOUR @SBEN9@
+1 SOUR @SBEN10@
+1 SOUR @SBEN11@
+0 @I970131@ INDI
+1 NAME Emile Joseph Alphonse /LAFONTAINE/
+2 GIVN Emile Joseph Alphonse
+2 SURN LAFONTAINE
+1 SEX M
+1 FAMC @F970049@
+2 STAT challenged
+1 FAMS @F970052@
+1 SOUR @SBEN12@
+1 SOUR @SBEN13@
+0 @I970132@ INDI
+1 NAME Hubertine Marie Joseph /MATWITCHOUCK/
+2 GIVN Hubertine Marie Joseph
+2 SURN MATWITCHOUCK
+1 SEX F
+1 FAMC @F970064@
+2 STAT challenged
+1 FAMS @F970052@
+1 SOUR @SBEN12@
+1 SOUR @SBEN13@
+0 @I970133@ INDI
+1 NAME Léonie Marie Joseph /LAFONTAINE/
+2 GIVN Léonie Marie Joseph
+2 SURN LAFONTAINE
+1 SEX F
+1 FAMC @F970049@
+2 STAT challenged
+1 FAMS @F970053@
+1 SOUR @SBEN14@
+1 SOUR @SBEN15@
+1 SOUR @SBEN16@
+0 @I970134@ INDI
+1 NAME François Gilles Adelin /CÔTE/
+2 GIVN François Gilles Adelin
+2 SURN CÔTE
+1 SEX M
+1 FAMC @F970065@
+2 STAT challenged
+1 FAMS @F970053@
+1 SOUR @SBEN14@
+1 SOUR @SBEN15@
+1 SOUR @SBEN16@
+0 @I970135@ INDI
+1 NAME Laure Marie Joseph /HERBIET/
+2 GIVN Laure Marie Joseph
+2 SURN HERBIET
+1 SEX F
+1 FAMC @F970050@
+2 STAT challenged
+1 FAMS @F970054@
+1 SOUR @SBEN17@
+1 SOUR @SBEN18@
+1 SOUR @SBEN19@
+0 @I970136@ INDI
+1 NAME Joseph Héli /HERBIET/
+2 GIVN Joseph Héli
+2 SURN HERBIET
+1 SEX M
+1 FAMC @F970055@
+2 STAT challenged
+1 FAMS @F970054@
+1 SOUR @SBEN17@
+1 SOUR @SBEN18@
+1 SOUR @SBEN19@
+0 @I970137@ INDI
+1 NAME Pierre Victor /HERBIET/
+2 GIVN Pierre Victor
+2 SURN HERBIET
+1 SEX M
+1 FAMS @F970055@
+1 SOUR @SBEN17@
+1 SOUR @SBEN18@
+0 @I970138@ INDI
+1 NAME Marie Hortense /DAVIN/
+2 GIVN Marie Hortense
+2 SURN DAVIN
+1 SEX F
+1 FAMS @F970055@
+1 SOUR @SBEN17@
+1 SOUR @SBEN18@
+0 @I970139@ INDI
+1 NAME Louisa Hortense Ghislaine /HERBIET/
+2 GIVN Louisa Hortense Ghislaine
+2 SURN HERBIET
+1 SEX F
+1 BIRT
+2 DATE 1910
+2 PLAC Wanlin, Belgique
+2 SOUR @SBEN19@
+1 FAMC @F970054@
+2 STAT challenged
+1 NOTE Naissance dans l’index du 14 février 1910.
+1 SOUR @SBEN19@
+0 @I970140@ INDI
+1 NAME Jules /GODFROID/
+2 GIVN Jules
+2 SURN GODFROID
+1 SEX M
+1 FAMS @F970056@
+1 SOUR @SBEN20@
+0 @I970141@ INDI
+1 NAME Victorine /HARTE/
+2 GIVN Victorine
+2 SURN HARTE
+1 SEX F
+1 FAMS @F970056@
+1 NOTE Une Victorine Art est nommée au mariage de Léonie Françoise Godefroid en 1907. L’identité des deux femmes reste à établir.
+1 SOUR @SBEN20@
+1 SOUR @SBEN33@
+0 @I970142@ INDI
+1 NAME Augustin Joseph /LEPÈRE/
+2 GIVN Augustin Joseph
+2 SURN LEPÈRE
+1 SEX M
+1 FAMS @F970057@
+1 SOUR @SBEN20@
+0 @I970143@ INDI
+1 NAME Marie Eugénie /MAILIER/
+2 GIVN Marie Eugénie
+2 SURN MAILIER
+1 SEX F
+1 FAMS @F970057@
+1 SOUR @SBEN20@
+0 @I970144@ INDI
+1 NAME Paul Henri Eugène Ghislain /GODEFROID/
+2 GIVN Paul Henri Eugène Ghislain
+2 SURN GODEFROID
+1 SEX M
+1 BIRT
+2 DATE 1908
+2 PLAC Beauraing, Belgique
+2 SOUR @SBEN22@
+1 FAMC @F970041@
+2 STAT challenged
+1 NOTE Naissance dans l’index du 2 mai 1908.
+1 SOUR @SBEN22@
+0 @I970145@ INDI
+1 NAME Emilia Julienne /DELISÉE/
+2 GIVN Emilia Julienne
+2 SURN DELISÉE
+1 SEX F
+1 FAMC @F970040@
+2 STAT challenged
+1 FAMS @F970058@
+1 SOUR @SBEN23@
+1 SOUR @SBEN24@
+1 SOUR @SBEN25@
+0 @I970146@ INDI
+1 NAME Charles Auguste /LEGRAND/
+2 GIVN Charles Auguste
+2 SURN LEGRAND
+1 SEX M
+1 FAMC @F970059@
+2 STAT challenged
+1 FAMS @F970058@
+1 SOUR @SBEN23@
+1 SOUR @SBEN24@
+1 SOUR @SBEN25@
+0 @I970147@ INDI
+1 NAME Edouard /LEGRAND/
+2 GIVN Edouard
+2 SURN LEGRAND
+1 SEX M
+1 FAMS @F970059@
+1 SOUR @SBEN23@
+1 SOUR @SBEN24@
+1 SOUR @SBEN25@
+0 @I970148@ INDI
+1 NAME Anna /DELISÉE/
+2 GIVN Anna
+2 SURN DELISÉE
+1 SEX F
+1 FAMS @F970059@
+1 SOUR @SBEN23@
+1 SOUR @SBEN24@
+1 SOUR @SBEN25@
+0 @I970149@ INDI
+1 NAME Victor /GODEFROID/
+2 GIVN Victor
+2 SURN GODEFROID
+1 SEX M
+1 FAMC @F970061@
+2 STAT challenged
+1 FAMS @F970060@
+1 NOTE Seule sa mère est indiquée dans l’index de 1901.
+1 SOUR @SBEN26@
+1 SOUR @SBEN27@
+1 SOUR @SBEN28@
+1 SOUR @SBEN29@
+1 SOUR @SBEN30@
+1 SOUR @SBEN31@
+1 SOUR @SBEN32@
+0 @I970150@ INDI
+1 NAME Maria Léonie Julia /COMPÈRE/
+2 GIVN Maria Léonie Julia
+2 SURN COMPÈRE
+1 SEX F
+1 FAMC @F970062@
+2 STAT challenged
+1 FAMS @F970060@
+1 SOUR @SBEN26@
+1 SOUR @SBEN27@
+1 SOUR @SBEN28@
+1 SOUR @SBEN29@
+1 SOUR @SBEN30@
+1 SOUR @SBEN31@
+1 SOUR @SBEN32@
+0 @I970151@ INDI
+1 NAME Marie Elise /GODEFROID/
+2 GIVN Marie Elise
+2 SURN GODEFROID
+1 SEX F
+1 FAMS @F970061@
+1 SOUR @SBEN26@
+0 @I970152@ INDI
+1 NAME Hyppolite Joseph /COMPÈRE/
+2 GIVN Hyppolite Joseph
+2 SURN COMPÈRE
+1 SEX M
+1 FAMS @F970062@
+1 SOUR @SBEN26@
+0 @I970153@ INDI
+1 NAME Marie Antoinette /ABSOLONNE/
+2 GIVN Marie Antoinette
+2 SURN ABSOLONNE
+1 SEX F
+1 FAMS @F970062@
+1 SOUR @SBEN26@
+0 @I970154@ INDI
+1 NAME Eugénie Julia Gislaine /GODEFROID/
+2 GIVN Eugénie Julia Gislaine
+2 SURN GODEFROID
+1 SEX F
+1 BIRT
+2 DATE 1902
+2 PLAC Winenne, Belgique
+2 SOUR @SBEN27@
+1 FAMC @F970060@
+2 STAT challenged
+1 NOTE Naissance dans l’index du 3 février 1902.
+1 SOUR @SBEN27@
+0 @I970155@ INDI
+1 NAME Félicie Marie Julia Gislaine /GODEFROID/
+2 GIVN Félicie Marie Julia Gislaine
+2 SURN GODEFROID
+1 SEX F
+1 BIRT
+2 DATE 1904
+2 PLAC Winenne, Belgique
+2 SOUR @SBEN28@
+1 DEAT
+2 DATE 1905
+2 PLAC Winenne, Belgique
+2 SOUR @SBEN29@
+1 FAMC @F970060@
+2 STAT challenged
+1 NOTE Naissance dans l’index du 24 mai 1904. Décès dans l’index du 1ᵉʳ avril 1905.
+1 SOUR @SBEN28@
+1 SOUR @SBEN29@
+0 @I970156@ INDI
+1 NAME Blanche Eugénie /GODEFROID/
+2 GIVN Blanche Eugénie
+2 SURN GODEFROID
+1 SEX F
+1 BIRT
+2 DATE 1909
+2 PLAC Winenne, Belgique
+2 SOUR @SBEN31@
+1 DEAT
+2 DATE 1910
+2 PLAC Winenne, Belgique
+2 SOUR @SBEN32@
+1 FAMC @F970060@
+2 STAT challenged
+1 NOTE Naissance dans l’index du 14 mars 1909. Décès dans l’index du 22 juin 1910.
+1 SOUR @SBEN31@
+1 SOUR @SBEN32@
+0 @I970157@ INDI
+1 NAME Edouard Auguste /MARCHANT/
+2 GIVN Edouard Auguste
+2 SURN MARCHANT
+1 NAME Edouard Auguste /MARCHAND/
+2 TYPE aka
+2 GIVN Edouard Auguste
+2 SURN MARCHAND
+2 SOUR @SBEN10@
+1 SEX M
+1 FAMS @F970063@
+1 NOTE Marchand à Philippeville le 17 mars, Marchant le 30 et à Wanlin. Sa fille Agnès est toujours inscrite sous le nom de Marchant.
+1 SOUR @SBEN9@
+1 SOUR @SBEN10@
+1 SOUR @SBEN11@
+0 @I970158@ INDI
+1 NAME Stéphanie Virginie /JAMME/
+2 GIVN Stéphanie Virginie
+2 SURN JAMME
+1 SEX F
+1 FAMS @F970063@
+1 SOUR @SBEN9@
+1 SOUR @SBEN10@
+1 SOUR @SBEN11@
+0 @I970159@ INDI
+1 NAME Maximilien Téophile /MATWITCHOUCK/
+2 GIVN Maximilien Téophile
+2 SURN MATWITCHOUCK
+1 SEX M
+1 FAMS @F970064@
+1 SOUR @SBEN12@
+1 SOUR @SBEN13@
+0 @I970160@ INDI
+1 NAME Justine Joseph /BRONZE/
+2 GIVN Justine Joseph
+2 SURN BRONZE
+1 SEX F
+1 FAMS @F970064@
+1 SOUR @SBEN12@
+1 SOUR @SBEN13@
+0 @I970161@ INDI
+1 NAME Jean Baptiste /CÔTE/
+2 GIVN Jean Baptiste
+2 SURN CÔTE
+1 SEX M
+1 FAMS @F970065@
+1 SOUR @SBEN14@
+1 SOUR @SBEN15@
+1 SOUR @SBEN16@
+0 @I970162@ INDI
+1 NAME Louise /FERET/
+2 GIVN Louise
+2 SURN FERET
+1 SEX F
+1 FAMS @F970065@
+1 SOUR @SBEN14@
+1 SOUR @SBEN15@
+1 SOUR @SBEN16@
 0 @I960255@ INDI
 1 NAME Hildegarde Émilie /LEYDINGER/
 2 GIVN Hildegarde Émilie
@@ -57755,27 +58337,46 @@
 1 SOUR @SRZH35@
 1 SOUR @SH8@
 0 @I967029@ INDI
-1 RESN privacy
-1 NAME Marie Anne /KLEIN/
-2 GIVN Marie Anne
+1 NAME Anne Marie /KLEIN/
+2 GIVN Anne Marie
 2 SURN KLEIN
 1 SEX F
+1 BIRT
+2 DATE 11 MAY 1809
+2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH29@
+2 SOUR @SCH28@
 1 FAMC @F63@
-2 STAT challenged
 1 FAMS @F967519@
-1 NOTE Son époux pourrait être le gendre de Marie Anne Siegfried, témoin du décès de cette dernière en 1849. Vérifier ses parents dans le mariage de 1843.
-1 SOUR @SRZT560@
+1 NOTE Née et déclarée le 11 mai 1809 à Riedseltz, elle est nommée Anne Marie dans son acte de naissance comme à son mariage. Le relevé inverse les prénoms. Ses parents sont Georges Klein et Marie Anne Siegfried.
+1 SOUR @SCH29@
+1 SOUR @SCH28@
+1 SOUR @SCH14@
 1 SOUR @SCH15@
+1 SOUR @SRZT560@
 0 @I967030@ INDI
-1 RESN privacy
 1 NAME François Charles /FIX/
 2 GIVN François Charles
 2 SURN FIX
 1 SEX M
+1 BIRT
+2 DATE 22 JAN 1810
+2 PLAC Aschbach, Bas-Rhin, France
+2 SOUR @SCH30@
+2 SOUR @SCH28@
+1 OCCU Tisserand
+2 SOUR @SCH28@
+2 SOUR @SCH14@
+2 SOUR @SCH15@
+1 FAMC @F967520@
 1 FAMS @F967519@
-1 NOTE Charles Fix, tisserand et gendre de la défunte, déclare en 1849 le décès de Marie Anne Siegfried. Vérifier si François Charles et Charles sont le même homme.
-1 SOUR @SRZT560@
+1 NOTE Né à une heure du matin, il est déclaré à dix heures par son père. Le mariage à Riedseltz le donne âgé de 33 ans, fils de Valentin Fix et de Catherine Schneider. Il déclare les décès de ses beaux-parents en 1845 et 1849, sou
+2 CONC s le prénom de Charles.
+1 SOUR @SCH30@
+1 SOUR @SCH28@
+1 SOUR @SCH14@
 1 SOUR @SCH15@
+1 SOUR @SRZT560@
 0 @I967031@ INDI
 1 NAME Joseph /MARTIN/
 2 GIVN Joseph
@@ -58115,10 +58716,12 @@
 2 DATE ABT 1789
 2 SOUR @SCH18@
 2 SOUR @SCH15@
+2 SOUR @SCH27@
 2 SOUR @SRZT195@
 1 OCCU Journalier en 1809
 2 SOUR @SCH18@
 2 SOUR @SCH15@
+2 SOUR @SCH27@
 2 SOUR @SRZT195@
 1 FAMC @F127@
 2 STAT challenged
@@ -58126,6 +58729,7 @@
 1 NOTE Âgé de vingt ans lorsqu’il épouse Marguerite Lux. Le mariage mentionne ses parents Jacques et Élisabeth Borst, probablement les mêmes que ceux de Marie Anne.
 1 SOUR @SCH18@
 1 SOUR @SCH15@
+1 SOUR @SCH27@
 1 SOUR @SRZT195@
 0 @I967050@ INDI
 1 RESN privacy
@@ -58137,6 +58741,27 @@
 1 NOTE Épouse de Jacques Siegfried le 28 juillet 1809 à Riedseltz.
 1 SOUR @SCH18@
 1 SOUR @SRZT195@
+0 @I967051@ INDI
+1 NAME Valentin /FIX/
+2 GIVN Valentin
+2 SURN FIX
+1 SEX M
+1 OCCU Tisserand puis cultivateur
+2 SOUR @SCH30@
+2 SOUR @SCH28@
+1 FAMS @F967520@
+1 NOTE À Aschbach, Valentin est tisserand, âgé de 29 ans, quand il signe la naissance de son fils en 1810. Il est cultivateur au mariage de 1843.
+1 SOUR @SCH30@
+1 SOUR @SCH28@
+0 @I967052@ INDI
+1 NAME Catherine /SCHNEIDER/
+2 GIVN Catherine
+2 SURN SCHNEIDER
+1 SEX F
+1 FAMS @F967520@
+1 NOTE Mère de François Charles Fix, domiciliée à Aschbach au mariage de son fils.
+1 SOUR @SCH30@
+1 SOUR @SCH28@
 0 @I966001@ INDI
 1 NAME Maria /WEIS/
 2 GIVN Maria
@@ -61604,11 +62229,6 @@
 2 PLAC Haigerach, Bade, Allemagne
 2 SOUR @SBWJ4@
 2 SOUR @SBGW2@
-2 SOUR @SBGW3@
-2 SOUR @SVWL1@
-2 SOUR @SRWG7@
-2 SOUR @SBGW1@
-2 SOUR @SBWJ3@
 1 BAPM
 2 DATE 7 AUG 1841
 2 PLAC Gengenbach, Bade, Allemagne
@@ -62014,6 +62634,9 @@
 2 SOUR @SRWG15@
 2 SOUR @SRWG16@
 2 SOUR @SRWG25@
+2 SOUR @SHGA1@
+2 SOUR @SHGA3@
+2 SOUR @SHGA5@
 1 FAMC @F969307@
 1 FAMS @F969302@
 1 NOTE Cultivateur à Haigerach puis à Berghaupten. Une dispense pour parenté au deuxième degré est mentionnée dans le mariage. Sa mère et sa femme s’appellent toutes deux Theresia Suhm.
@@ -62023,6 +62646,9 @@
 1 SOUR @SRWG15@
 1 SOUR @SRWG16@
 1 SOUR @SRWG25@
+1 SOUR @SHGA1@
+1 SOUR @SHGA3@
+1 SOUR @SHGA5@
 0 @I969319@ INDI
 1 NAME Theresia /SUHM/
 2 GIVN Theresia
@@ -62045,6 +62671,11 @@
 1 SOUR @SGSU8@
 1 SOUR @SGSU1@
 1 SOUR @SHSF1@
+1 SOUR @SHGA1@
+1 SOUR @SHGA3@
+1 SOUR @SHGA5@
+1 SOUR @SBWJ9@
+1 SOUR @SBWJ4@
 0 @I969320@ INDI
 1 NAME Michael /SPÄTH/
 2 GIVN Michael
@@ -62254,18 +62885,17 @@
 2 DATE 2 JUN 1839
 2 PLAC Haigerach, Bade, Allemagne
 2 SOUR @SBWJ9@
-2 SOUR @SBGW3@
-2 SOUR @SBGW2@
-2 SOUR @SVWL1@
-2 SOUR @SRWG7@
+2 SOUR @SWAI23@
 1 FAMC @F969302@
 1 FAMS @F969309@
-1 NOTE En 1859, elle épouse Georg Walter quelques semaines avant le mariage de sa sœur Theresia. Marraine de deux de ses nièces, elle donne son prénom à celle de 1863.
+1 NOTE Elle porte le prénom de sa marraine, Franziska Wüßler. En 1859, elle épouse Georg Walter quelques semaines avant le mariage de sa sœur Theresia. Marraine de deux de ses nièces, elle donne son prénom à celle de 1863.
 1 SOUR @SBWJ9@
 1 SOUR @SBGW3@
 1 SOUR @SBGW2@
 1 SOUR @SVWL1@
 1 SOUR @SRWG7@
+1 SOUR @SWAI23@
+1 SOUR @SHSF10@
 0 @I969325@ INDI
 1 NAME Georg /WALTER/
 2 GIVN Georg
@@ -62572,7 +63202,7 @@
 1 SEX F
 1 FAMC @F969307@
 1 FAMS @F969313@
-1 NOTE Comme celui de Magnus l’année suivante, son mariage mentionne une dispense de parenté du deuxième degré. Les grands-parents communs restent inconnus.
+1 NOTE Comme celui de Magnus l’année suivante, son mariage mentionne une dispense de parenté du deuxième degré. Les grands-parents communs restent inconnus. Elle est marraine de trois enfants de Magnus, dont la petite Jakobina en 1835.
 1 SOUR @SHSF5@
 1 SOUR @SHSF6@
 1 SOUR @SHFI5@
@@ -62581,6 +63211,9 @@
 1 SOUR @SWSGQ15@
 1 SOUR @SWSGQ17@
 1 SOUR @SWSGQ19@
+1 SOUR @SHGA1@
+1 SOUR @SHGA3@
+1 SOUR @SHGA5@
 0 @I969340@ INDI
 1 NAME Theodor /BRÜDERLE/
 2 GIVN Theodor
@@ -65947,6 +66580,72 @@
 1 SOUR @SWHK80@
 1 SOUR @SWHK94@
 1 SOUR @SAWZ37@
+0 @I969590@ INDI
+1 NAME Laurentius /SPÄTH/
+2 GIVN Laurentius
+2 SURN SPÄTH
+1 NAME Lorenz /SPÄTH/
+2 TYPE aka
+2 GIVN Lorenz
+2 SURN SPÄTH
+2 SOUR @SHGA2@
+1 SEX M
+1 BIRT
+2 DATE 1 AUG 1833
+2 PLAC Haigerach, Bade, Allemagne
+2 SOUR @SHGA1@
+2 SOUR @SHGA2@
+1 BAPM
+2 DATE 1 AUG 1833
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SHGA1@
+1 FAMC @F969302@
+1 NOTE Le curé écrit Laurentius dans le registre. La table de 1833 le nomme Lorenz et renvoie à la page 28 du même volume.
+1 SOUR @SHGA1@
+1 SOUR @SHGA2@
+1 SOUR @SBWJ12@
+1 SOUR @SHSF5@
+0 @I969591@ INDI
+1 NAME Jakobina /SPÄTH/
+2 GIVN Jakobina
+2 SURN SPÄTH
+1 SEX F
+1 BIRT
+2 DATE 14 APR 1835
+2 PLAC Haigerach, Bade, Allemagne
+2 SOUR @SHGA3@
+2 SOUR @SHGA4@
+1 BAPM
+2 DATE 14 APR 1835
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SHGA3@
+1 FAMC @F969302@
+1 NOTE Née à huit heures du matin, elle est baptisée le soir même. Sa marraine, Jakobina Späth, épouse de Theodor Brüderle, est la sœur de son père.
+1 SOUR @SHGA3@
+1 SOUR @SHGA4@
+1 SOUR @SBWJ12@
+1 SOUR @SHSF5@
+0 @I969592@ INDI
+1 NAME Magdalena /SPÄTH/
+2 GIVN Magdalena
+2 SURN SPÄTH
+1 SEX F
+1 BIRT
+2 DATE 3 MAY 1837
+2 PLAC Haigerach, Bade, Allemagne
+2 SOUR @SHGA5@
+2 SOUR @SHGA6@
+1 BAPM
+2 DATE 3 MAY 1837
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SHGA5@
+1 FAMC @F969302@
+1 NOTE Née à quatre heures du matin et baptisée à midi. Les noms de Michael Späth et de Jakobina Späth reviennent au bas de son acte comme aux baptêmes de Laurentius et de Jakobina.
+1 SOUR @SHGA5@
+1 SOUR @SHGA6@
+1 SOUR @SBWJ12@
+1 SOUR @SHGA1@
+1 SOUR @SHGA3@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -66583,9 +67282,16 @@
 2 PLAC Umhausen, Tyrol, Autriche
 2 SOUR @SSFT61@
 1 FAMC @F2704@
-1 NOTE Le premier des deux baptêmes au nom de Jacobus. Hans Finkh est inscrit comme parrain.
+1 NOTE Le premier des deux baptêmes au nom de Jacobus. Les cinq baptêmes du couple Mang et Perger de 1665 à 1674 restent à part. Hans Finkh est inscrit comme parrain. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp
+2 CONC . Le baptême auquel le rattacher reste inconnu.
 1 SOUR @SSFT61@
 1 SOUR @SSFT64@
+1 SOUR @SSFT215@
+1 SOUR @SSFT101@
+1 SOUR @SSFT103@
+1 SOUR @SSFT107@
+1 SOUR @SSFT111@
+1 SOUR @SSFT121@
 0 @I965848@ INDI
 1 NAME Jacob /MANG/
 2 GIVN Jacob
@@ -66596,9 +67302,16 @@
 2 PLAC Umhausen, Tyrol, Autriche
 2 SOUR @SSFT64@
 1 FAMC @F2704@
-1 NOTE Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain.
+1 NOTE Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain. Les cinq baptêmes du couple Mang et Perger de 1665 à 1674 restent à part. Le mari de Catharina Perger, en janvier 1662, est dit fils d
+2 CONC e feu Philipp. Le baptême auquel le rattacher reste inconnu.
 1 SOUR @SSFT64@
 1 SOUR @SSFT61@
+1 SOUR @SSFT215@
+1 SOUR @SSFT101@
+1 SOUR @SSFT103@
+1 SOUR @SSFT107@
+1 SOUR @SSFT111@
+1 SOUR @SSFT121@
 0 @I965849@ INDI
 1 NAME Georg /MANG/
 2 GIVN Georg
@@ -69179,6 +69892,59 @@
 2 SOUR @SSMF1@
 1 FAMC @F971217@
 1 SOUR @SSMF1@
+0 @I960317@ INDI
+1 NAME Pierre /MEYER/
+2 GIVN Pierre
+2 SURN MEYER
+1 SEX M
+1 DEAT
+2 DATE JUL 1789
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SESC12@
+1 FAMC @F189@
+1 NOTE Fils de Laurent Meyer et de Gertrude Gossé, Pierre a neuf ans selon sa sépulture. La date du décès se lit probablement le 23 juillet.
+1 SOUR @SESC12@
+1 SOUR @SESC10@
+0 @I960318@ INDI
+1 NAME Jeanne /MEYER/
+2 GIVN Jeanne
+2 SURN MEYER
+1 SEX F
+1 DEAT
+2 DATE JUL 1789
+2 PLAC Eschwiller, Bas-Rhin, France
+2 SOUR @SESC12@
+1 FAMC @F189@
+1 NOTE Le curé la donne pour fille de Laurent Meyer et Gertrude Gossé, âgée de trois ans et six mois. Le jour du décès paraît corrigé en 28 juillet.
+1 SOUR @SESC12@
+1 SOUR @SESC10@
+0 @I960319@ INDI
+1 NAME Christine /MEYER/
+2 GIVN Christine
+2 SURN MEYER
+1 SEX F
+1 FAMC @F189@
+2 STAT challenged
+1 NOTE Le 4 août 1792, Christine est la marraine de Marie Gertrude Meyer. Le curé la dit sœur célibataire de la baptisée. Les parents de Christine ne sont pas répétés dans cet acte.
+1 SOUR @SESC10@
+0 @I965899@ INDI
+1 NAME Abraham /SCHÖPF/
+2 GIVN Abraham
+2 SURN SCHÖPF
+1 NAME Abraham /SCHÖPFF/
+2 TYPE aka
+2 GIVN Abraham
+2 SURN SCHÖPFF
+2 SOUR @SSFT212@
+1 SEX M
+1 DEAT
+2 DATE 27 JAN 1665
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT246@
+1 FAMS @F964298@
+1 NOTE Veuf au mariage de 1655, il est inscrit Schöpff. Son décès précède de cinq jours celui d’Elisabeth Santer. Le décès du 29 janvier est celui de Georg Schöpf.
+1 SOUR @SSFT212@
+1 SOUR @SSFT246@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -75154,13 +75920,18 @@
 0 @F970015@ FAM
 1 HUSB @I970048@
 1 WIFE @I970049@
+1 CHIL @I970122@
+1 CHIL @I970123@
+1 CHIL @I970124@
 1 CHIL @I970027@
 1 CHIL @I970032@
 1 MARR
 2 DATE 1 JUL 1901
 2 PLAC Winenne, Belgique
 2 SOUR @SBE14@
+2 SOUR @SBEN1@
 1 SOUR @SBE14@
+1 SOUR @SBEN1@
 0 @F970016@ FAM
 1 HUSB @I970028@
 1 WIFE @I970050@
@@ -75271,12 +76042,20 @@
 1 HUSB @I970104@
 1 WIFE @I970105@
 1 CHIL @I970018@
+1 CHIL @I970145@
 1 SOUR @SBE38@
+1 SOUR @SBEN23@
+1 SOUR @SBEN24@
+1 SOUR @SBEN25@
 0 @F970041@ FAM
 1 HUSB @I970106@
 1 WIFE @I970107@
 1 CHIL @I970043@
+1 CHIL @I970144@
 1 SOUR @SBE39@
+1 SOUR @SBEN20@
+1 SOUR @SBEN21@
+1 SOUR @SBEN22@
 0 @F970042@ FAM
 1 HUSB @I970108@
 1 WIFE @I970109@
@@ -75285,7 +76064,9 @@
 2 DATE 30 NOV 1907
 2 PLAC Wanlin, Belgique
 2 SOUR @SBE40@
+2 SOUR @SBEN8@
 1 SOUR @SBE40@
+1 SOUR @SBEN8@
 0 @F970043@ FAM
 1 HUSB @I970110@
 1 WIFE @I970111@
@@ -75318,6 +76099,172 @@
 1 WIFE @I970117@
 1 CHIL @I970050@
 1 SOUR @SBE44@
+0 @F970047@ FAM
+1 HUSB @I970118@
+1 WIFE @I970119@
+1 CHIL @I970048@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN1@
+0 @F970048@ FAM
+1 HUSB @I970120@
+1 WIFE @I970121@
+1 CHIL @I970049@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN1@
+0 @F970049@ FAM
+1 HUSB @I970125@
+1 WIFE @I970126@
+1 CHIL @I970108@
+1 CHIL @I970129@
+1 CHIL @I970131@
+1 CHIL @I970133@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN7@
+1 SOUR @SBEN8@
+1 SOUR @SBEN9@
+1 SOUR @SBEN10@
+1 SOUR @SBEN11@
+1 SOUR @SBEN12@
+1 SOUR @SBEN13@
+1 SOUR @SBEN14@
+1 SOUR @SBEN15@
+1 SOUR @SBEN16@
+0 @F970050@ FAM
+1 HUSB @I970127@
+1 WIFE @I970128@
+1 CHIL @I970109@
+1 CHIL @I970135@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN7@
+1 SOUR @SBEN8@
+1 SOUR @SBEN17@
+1 SOUR @SBEN18@
+0 @F970051@ FAM
+1 HUSB @I970129@
+1 WIFE @I970130@
+1 MARR
+2 DATE 30 MAR 1907
+2 PLAC Philippeville, Belgique
+2 SOUR @SBEN11@
+2 NOTE Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN11@
+0 @F970052@ FAM
+1 HUSB @I970131@
+1 WIFE @I970132@
+1 MARR
+2 DATE 1 JUN 1907
+2 PLAC Wanlin, Belgique
+2 SOUR @SBEN13@
+2 NOTE Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN13@
+0 @F970053@ FAM
+1 HUSB @I970134@
+1 WIFE @I970133@
+1 MARR
+2 DATE 28 SEP 1907
+2 PLAC Wanlin, Belgique
+2 SOUR @SBEN16@
+2 NOTE Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN16@
+0 @F970054@ FAM
+1 HUSB @I970136@
+1 WIFE @I970135@
+1 CHIL @I970139@
+1 MARR
+2 DATE 5 OCT 1906
+2 PLAC Wanlin, Belgique
+2 SOUR @SBEN18@
+2 NOTE Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN18@
+0 @F970055@ FAM
+1 HUSB @I970137@
+1 WIFE @I970138@
+1 CHIL @I970136@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN17@
+1 SOUR @SBEN18@
+0 @F970056@ FAM
+1 HUSB @I970140@
+1 WIFE @I970141@
+1 CHIL @I970106@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN20@
+0 @F970057@ FAM
+1 HUSB @I970142@
+1 WIFE @I970143@
+1 CHIL @I970107@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN20@
+0 @F970058@ FAM
+1 HUSB @I970146@
+1 WIFE @I970145@
+1 MARR
+2 DATE 8 JAN 1906
+2 PLAC Baronville, Belgique
+2 SOUR @SBEN25@
+2 NOTE Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN25@
+0 @F970059@ FAM
+1 HUSB @I970147@
+1 WIFE @I970148@
+1 CHIL @I970146@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN23@
+1 SOUR @SBEN24@
+1 SOUR @SBEN25@
+0 @F970060@ FAM
+1 HUSB @I970149@
+1 WIFE @I970150@
+1 CHIL @I970154@
+1 CHIL @I970155@
+1 CHIL @I970113@
+1 CHIL @I970156@
+1 MARR
+2 DATE 13 SEP 1901
+2 PLAC Winenne, Belgique
+2 SOUR @SBEN26@
+2 NOTE Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN26@
+0 @F970061@ FAM
+1 WIFE @I970151@
+1 CHIL @I970149@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN26@
+0 @F970062@ FAM
+1 HUSB @I970152@
+1 WIFE @I970153@
+1 CHIL @I970150@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN26@
+0 @F970063@ FAM
+1 HUSB @I970157@
+1 WIFE @I970158@
+1 CHIL @I970130@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN9@
+1 SOUR @SBEN10@
+1 SOUR @SBEN11@
+0 @F970064@ FAM
+1 HUSB @I970159@
+1 WIFE @I970160@
+1 CHIL @I970132@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN12@
+1 SOUR @SBEN13@
+0 @F970065@ FAM
+1 HUSB @I970161@
+1 WIFE @I970162@
+1 CHIL @I970134@
+1 NOTE Parenté proposée d’après les index belges. Contrôler les actes originaux.
+1 SOUR @SBEN14@
+1 SOUR @SBEN15@
+1 SOUR @SBEN16@
 0 @F964195@ FAM
 1 WIFE @I960287@
 1 RESN privacy
@@ -75944,10 +76891,16 @@
 1 MARR
 2 DATE 29 JAN 1843
 2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH28@
 2 SOUR @SRZT560@
-2 SOUR @SCH15@
+1 SOUR @SCH28@
 1 SOUR @SRZT560@
-1 SOUR @SCH15@
+0 @F967520@ FAM
+1 HUSB @I967051@
+1 WIFE @I967052@
+1 CHIL @I967030@
+1 SOUR @SCH30@
+1 SOUR @SCH28@
 0 @F966101@ FAM
 1 HUSB @I966002@
 1 WIFE @I966001@
@@ -76626,8 +77579,11 @@
 0 @F969302@ FAM
 1 HUSB @I969318@
 1 WIFE @I969319@
-1 CHIL @I969300@
+1 CHIL @I969590@
+1 CHIL @I969591@
+1 CHIL @I969592@
 1 CHIL @I969324@
+1 CHIL @I969300@
 1 MARR
 2 DATE 12 MAY 1828
 2 PLAC Gengenbach, Bade, Allemagne
@@ -78043,6 +78999,14 @@
 2 PLAC Forbach
 2 SOUR @SSMF1@
 1 SOUR @SSMF1@
+0 @F964298@ FAM
+1 HUSB @I965899@
+1 WIFE @I5409@
+1 MARR
+2 DATE 14 JAN 1655
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT212@
+1 SOUR @SSFT212@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -79142,6 +80106,9 @@
 1 SOUR @SCH11@
 1 SOUR @SCH9@
 1 SOUR @SH3@
+1 SOUR @SCH27@
+1 SOUR @SCH28@
+1 SOUR @SCH29@
 1 SOUR @SCH13@
 1 SOUR @SCH16@
 1 SOUR @SCH17@
@@ -79469,15 +80436,19 @@
 2 SOUR @SESC4@
 2 SOUR @SESC5@
 2 NOTE Le seul mariage inscrit à Eschwiller en 1846. La famille de la jeune épouse donne son accord le 27 décembre 1845.
+1 SOUR @SESC9@
 1 SOUR @SESC4@
-1 SOUR @SESC6@
 1 SOUR @SESC8@
+1 SOUR @SESC11@
+1 SOUR @SESC15@
+1 SOUR @SESC6@
 1 SOUR @SESC7@
 1 SOUR @SESC1@
 1 SOUR @SSIE24@
 1 SOUR @SEP94@
 1 SOUR @SEP188@
 1 SOUR @SEP189@
+1 SOUR @SEYW11@
 1 SOUR @SEYW8@
 1 SOUR @SEYW7@
 1 SOUR @SEYW9@
@@ -79737,15 +80708,17 @@
 1 HUSB @I126@
 1 WIFE @I127@
 1 CHIL @I967029@
-1 CHIL @I63@
 1 CHIL @I900104@
+1 CHIL @I63@
 1 MARR
 2 DATE 16 JAN 1806
 2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SCH27@
 2 SOUR @SRZT159@
-2 SOUR @SCH13@
-2 SOUR @SCH16@
-2 NOTE Mariage probable. Le relevé donne Georges Klein et Marie Siegfrit. Vérifier les prénoms de la mariée et les parents des deux époux dans l’acte.
+2 NOTE Georg Klein signe le registre. La mariée est appelée Maria Siegfrit. Le mariage nomme les quatre parents des époux et les décès de 1845 et 1849 permettent de retrouver les deux couples.
+1 SOUR @SCH27@
+1 SOUR @SCH29@
+1 SOUR @SCH28@
 1 SOUR @SCH12@
 1 SOUR @SCH13@
 1 SOUR @SCH16@
@@ -80206,7 +81179,9 @@
 2 DATE 10 JAN 1813
 2 PLAC Eschwiller, Bas-Rhin, France
 2 SOUR @SESC8@
-2 NOTE Le mariage de 1813 est celui de Blaise Chrétien Reb et Marie Anne Meyer. Le lien avec Jean Georges reste à vérifier en raison des prénoms de la mère.
+2 NOTE En 1813, la mariée se prénomme Marie Anne comme dans la déclaration de naissance de son fils. Le baptême du 4 août 1792, date donnée au mariage, porte Marie Gertrude. Les deux actes nomment Laurent Meyer et Gertrude Gossé.
+1 SOUR @SESC9@
+1 SOUR @SESC11@
 1 SOUR @STHA6@
 1 SOUR @STHA3@
 1 SOUR @SNIE1@
@@ -80219,6 +81194,7 @@
 1 SOUR @SEP188@
 1 SOUR @SEP376@
 1 SOUR @SEP377@
+1 SOUR @SESC10@
 1 SOUR @SEP189@
 1 SOUR @SEP378@
 1 SOUR @SEP379@
@@ -80232,13 +81208,16 @@
 2 SOUR @SEYW7@
 2 SOUR @SESC4@
 2 NOTE Les deux époux portent le nom Schneider. Laurent est le père d’Antoine et Nicolas celui de Catherine.
+1 SOUR @SEYW11@
+1 SOUR @SESC15@
+1 SOUR @SESC4@
 1 SOUR @SEYW7@
 1 SOUR @SEYW8@
 1 SOUR @SEYW9@
-1 SOUR @SESC4@
 1 SOUR @SEP190@
 1 SOUR @SEP380@
 1 SOUR @SEP381@
+1 SOUR @SEYW10@
 1 SOUR @SEP191@
 1 SOUR @SEP382@
 1 SOUR @SEP383@
@@ -80588,6 +81567,7 @@
 1 HUSB @I252@
 1 WIFE @I253@
 1 CHIL @I126@
+1 SOUR @SCH27@
 1 SOUR @SCH14@
 1 SOUR @SRZT159@
 0 @F127@ FAM
@@ -80595,6 +81575,7 @@
 1 WIFE @I255@
 1 CHIL @I967049@
 1 CHIL @I127@
+1 SOUR @SCH27@
 1 SOUR @SCH22@
 1 SOUR @SCH18@
 1 SOUR @SCH15@
@@ -81202,11 +82183,19 @@
 0 @F189@ FAM
 1 HUSB @I378@
 1 WIFE @I379@
+1 CHIL @I960317@
+1 CHIL @I960318@
+1 CHIL @I960319@
 1 CHIL @I189@
+1 SOUR @SESC13@
+1 SOUR @SESC10@
 1 SOUR @SESC8@
+1 SOUR @SESC11@
+1 SOUR @SESC12@
 1 SOUR @SEP378@
 1 SOUR @SEP756@
 1 SOUR @SEP757@
+1 SOUR @SESC14@
 1 SOUR @SEP379@
 1 SOUR @SEP758@
 1 SOUR @SEP759@
@@ -81214,6 +82203,7 @@
 1 HUSB @I380@
 1 WIFE @I381@
 1 CHIL @I190@
+1 SOUR @SEYW11@
 1 SOUR @SEYW7@
 1 SOUR @SESC4@
 1 SOUR @SEP380@
@@ -81232,6 +82222,7 @@
 2 SOUR @SEP382@
 2 SOUR @SEP383@
 2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+1 SOUR @SEYW10@
 1 SOUR @SEYW7@
 1 SOUR @SEYW9@
 1 SOUR @SESC4@
@@ -82558,12 +83549,14 @@
 1 HUSB @I756@
 1 WIFE @I757@
 1 CHIL @I378@
+1 SOUR @SESC13@
 1 SOUR @SEP756@
 1 SOUR @SEP757@
 0 @F379@ FAM
 1 HUSB @I758@
 1 WIFE @I759@
 1 CHIL @I379@
+1 SOUR @SESC14@
 1 SOUR @SEP758@
 1 SOUR @SEP759@
 0 @F380@ FAM
@@ -86009,6 +87002,8 @@
 2 SOUR @SSF3855@
 2 SOUR @SSF3856@
 2 NOTE Le jour semble être le 29, sur la page de droite, à la fin de la série de 1631. Plusieurs arbres donnent le 26 avril. Cette inscription est placée après celle du mois d’août.
+1 SOUR @SSFT212@
+1 SOUR @SSFT215@
 1 SOUR @SSFT205@
 1 SOUR @SSFT33@
 1 SOUR @SSFT37@
@@ -94324,7 +95319,7 @@
 1 TITL LEO-BW • Reichenbach, les fermes isolées des vallées du Reichenbach et de la Haigerach
 1 NOTE https://www.leo-bw.de/en-GB/detail-gis/-/Detail/details/ORT/labw_ortslexikon/10575/Reichenbach%20-%20Altgemeinde~Teilort
 0 @SBWJ9@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1839, p. 651, n° 107 · Franziska Späth, de Haigerach, au milieu à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1839, p. 351, n° 107 · Franziska Späth, de Haigerach, au milieu à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-349
 0 @SBWJ10@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariages, 1821, p. 2 · Anton Walter et Barbara Brüderle, en haut à gauche
@@ -102595,7 +103590,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, Ohlsbach, Joseph Wüßler, fils d’Augustin et d’Ursula, février 1839, n° 38, p. 329 à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-338
 0 @SWAI23@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1839, Joseph Wüßler, renvoi à la page 329
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1839 · Franziska Späth, p. 351, et Joseph Wüßler, p. 329
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-378
 0 @SWAI24@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, Ohlsbach, Helena Wüßler le 4 mai 1844, n° 83, p. 21 en bas à droite
@@ -104298,7 +105293,7 @@
 1 TITL Tiroler Landesarchiv • Umhausen, Sterbebuch, MF 0793-5, vue 235, deux mentions d’Anna Frischmann, 18 avril 1628 et 18 avril 1629
 1 NOTE https://matriken.tirol.gv.at/view/700364
 0 @SSFT238@ SOUR
-1 TITL Tiroler Landesarchiv • Umhausen, Sterbebuch, MF 0793-5, vue 238, deux filles de Philipp Mang, sous la mention de la peste de 1635, à gauche
+1 TITL Tiroler Landesarchiv • Umhausen, Sterbebuch, MF 0793-5, vue 238, 5 décembre 1635, deux filles de Philipp Mang, sous la mention de la peste de 1635, à gauche
 1 NOTE https://matriken.tirol.gv.at/view/700374
 0 @SSRX1@ SOUR
 1 TITL Eherold • Rupprecht de Laupen, notice héraldique n° 85449, armes adoptées le 19 octobre 1984
@@ -104764,4 +105759,184 @@
 0 @SWHK107@ SOUR
 1 TITL Filae • 1822 à 1850, Kunegund, fille de Johann Braun et Franziska Hurst à Gengenbach
 1 NOTE https://www.filae.com/search?ln=Braun&ffn=Johann&mln=Hurst&mfn=Franziska&sy=1822&ey=1850&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SBEN1@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, Adelin Isidore Naviaux et Palmyre Françoise Philippe, 1ᵉʳ juillet 1901 · index FamilySearch 100005999_00125 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:43c89798-16f0-2df4-f046-323ee7b05f74?lang=fr
+0 @SBEN2@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, naissance, Joseph Naviaux, 24 mars 1903 · index FamilySearch 100005999_00243_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:0adcb3a2-05be-8a6d-00b5-bb7247a2c950?lang=fr
+0 @SBEN3@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, naissance, Marie Naviaux, 30 novembre 1904 · index FamilySearch 100005999_00322_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:2cfeeaa7-1e8e-fe43-9135-5cb54194537c?lang=fr
+0 @SBEN4@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, naissance, Marthe Simone Julia Henriette Ghislaine Naviaux, 2 juillet 1907 · index FamilySearch 100006001_00123_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:dc29eeee-084a-5940-17ee-b8e851bffae4?lang=fr
+0 @SBEN5@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, naissance, Reine Maria Ghislaine Naviaux, 12 mars 1909 · index FamilySearch 100006001_00253_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:7f675242-6754-231b-61d3-b5f28c725459?lang=fr
+0 @SBEN6@ SOUR
+1 TITL Archives de l’État en Belgique • Wanlin, naissance, Paul Joseph Ghislain Lafontaine, 11 novembre 1909 · index FamilySearch 100005985_00304_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:133d4723-4c55-435e-ed72-eb10767a3a69?lang=fr
+0 @SBEN7@ SOUR
+1 TITL Archives de l’État en Belgique • Wanlin, Jules Joseph Lafontaine et Justine Françoise Herbiet, 17 novembre 1907 · index FamilySearch 100005985_00248 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:4115d446-e984-78e5-a71b-bd7e36989a6b?lang=fr
+0 @SBEN8@ SOUR
+1 TITL Archives de l’État en Belgique • Wanlin, Jules Joseph Lafontaine et Justine Françoise Aline Herbiet, 30 novembre 1907 · index FamilySearch 100005985_00263 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:a3e9f27b-da82-7035-d2c6-00e0d40cb3ee?lang=fr
+0 @SBEN9@ SOUR
+1 TITL Archives de l’État en Belgique • Wanlin, Léon Joseph Victor Lafontaine et Agnès Marie Joseph Marchant, 17 mars 1907 · index FamilySearch 100005985_00243_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:7e5774c6-1d06-1ffb-fd47-615ee122a7a7?lang=fr
+0 @SBEN10@ SOUR
+1 TITL Archives de l’État en Belgique • Philippeville, Léon Joseph Victor Lafontaine et Agnès Marie Joseph Marchant, 17 mars 1907 · index FamilySearch n° 4 · QRVG-9WFF sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:d0b41938-6e73-0f84-5ca0-c48ef2530677?lang=fr
+0 @SBEN11@ SOUR
+1 TITL Archives de l’État en Belgique • Philippeville, Léon Joseph Victor Lafontaine et Agnès Marie Joseph Marchant, 30 mars 1907 · index FamilySearch n° 2 · QRXH-8KDH sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:aa82aeb3-34a6-54f7-26d7-59f34f21b4f1?lang=fr
+0 @SBEN12@ SOUR
+1 TITL Archives de l’État en Belgique • Wanlin, Emile Joseph Alphonse Lafontaine et Hubertine Marie Joseph Matwitchouck, 19 mai 1907 · index FamilySearch 100005985_00244_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:24de67a6-dded-04e1-58c0-6427c2c0dff7?lang=fr
+0 @SBEN13@ SOUR
+1 TITL Archives de l’État en Belgique • Wanlin, Emile Joseph Alphonse Lafontaine et Hubertine Marie Joseph Matwitchouck, 1ᵉʳ juin 1907 · index FamilySearch 100005985_00253 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:b013fc48-37e6-9a0a-02b9-a01d53938cb8?lang=fr
+0 @SBEN14@ SOUR
+1 TITL Archives de l’État en Belgique • Wanlin, François Gilles Adelin Côte et Léonie Marie Joseph Lafontaine, 15 septembre 1907 · index FamilySearch 100005985_00246_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:bf86ad34-91d6-14f5-b9d7-b34c10cb68ff?lang=fr
+0 @SBEN15@ SOUR
+1 TITL Archives de l’État en Belgique • Villers-sur-Lesse, François Gilles Adelin Côte et Léonie Marie Joseph Lafontaine, 15 septembre 1907 · index FamilySearch 100005960_00274_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:5a5eea0e-0ca1-80e5-519f-ef649edc5171?lang=fr
+0 @SBEN16@ SOUR
+1 TITL Archives de l’État en Belgique • Wanlin, François Gilles Adelin Côte et Léonie Marie Joseph Lafontaine, 28 septembre 1907 · index FamilySearch 100005985_00261 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:8a9d27e6-fdac-96bc-367a-fba3096e39da?lang=fr
+0 @SBEN17@ SOUR
+1 TITL Archives de l’État en Belgique • Wanlin, Joseph Héli Herbiet et Laure Marie Joseph Herbiet, 23 septembre 1906 · index FamilySearch 100005985_00216_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:dd23371a-dce8-a338-1d0d-952f0e513ef6?lang=fr
+0 @SBEN18@ SOUR
+1 TITL Archives de l’État en Belgique • Wanlin, Joseph Héli Herbiet et Laure Marie Joseph Herbiet, 5 octobre 1906 · index FamilySearch 100005985_00223 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:814e7844-ff92-ecd4-7976-a13bce4c3d45?lang=fr
+0 @SBEN19@ SOUR
+1 TITL Archives de l’État en Belgique • Wanlin, naissance, Louisa Hortense Ghislaine Herbiet, 14 février 1910 · index FamilySearch 100005985_00337_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:596dc69e-4712-c616-8233-30d9d550f90e?lang=fr
+0 @SBEN20@ SOUR
+1 TITL Archives de l’État en Belgique • Beauraing, Désiré Joseph Louis Godfroid et Marie Léonce Lepère, 13 mai 1906 · index FamilySearch 007481796_00049_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:aec53595-ad9d-cdec-9dbf-32febe189579?lang=fr
+0 @SBEN21@ SOUR
+1 TITL Archives de l’État en Belgique • Beauraing, naissance, Madeleine Marie Ghislaine Godfroid, 10 mars 1907 · index FamilySearch 007481796_00115_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:eb048b51-ddff-659f-633a-6cf86f2358ad?lang=fr
+0 @SBEN22@ SOUR
+1 TITL Archives de l’État en Belgique • Beauraing, naissance, Paul Henri Eugène Ghislain Godefroid, 2 mai 1908 · index FamilySearch 007481796_00228_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:4cba99c1-a8b6-9e08-34ba-bb455de749d2?lang=fr
+0 @SBEN23@ SOUR
+1 TITL Archives de l’État en Belgique • Baronville, Charles Auguste Legrand et Emilia Julienne Delisée, 10 décembre 1905 · index FamilySearch 007481793_00113 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:9a58f38c-eee5-de9f-a963-88c9859484f6?lang=fr
+0 @SBEN24@ SOUR
+1 TITL Archives de l’État en Belgique • Beauraing, Charles Auguste Legrand et Emilia Julienne Delisée, 10 décembre 1905 · index FamilySearch 007481795_00359_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:eb145313-5216-8f62-6a4a-8cf3e214c21e?lang=fr
+0 @SBEN25@ SOUR
+1 TITL Archives de l’État en Belgique • Baronville, Charles Auguste Legrand et Emilia Julienne Delisée, 8 janvier 1906 · index FamilySearch 007481793_00129 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:23081f8f-995c-9de3-037b-75ffb5eb8f29?lang=fr
+0 @SBEN26@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, Victor Godefroid et Maria Léonie Julia Compère, 13 septembre 1901 · index FamilySearch 100005999_00131 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:dcf501dd-367a-e04d-9b2f-ca5e25e17370?lang=fr
+0 @SBEN27@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, naissance, Eugénie Julia Gislaine Godefroid, 3 février 1902 · index FamilySearch 100005999_00158_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:d9efe6c5-7689-a711-ddfd-c2a7f974d44f?lang=fr
+0 @SBEN28@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, naissance, Félicie Marie Julia Gislaine Godefroid, 24 mai 1904 · index FamilySearch 100005999_00316_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:5491841a-0859-53e2-d0bb-3df3d5030379?lang=fr
+0 @SBEN29@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, décès, Félicie Marie Julia Gislaine Godefroid, 1ᵉʳ avril 1905 · index FamilySearch 100005999_00445_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:d545d7aa-12cf-234c-02ce-7999dd9dd594?lang=fr
+0 @SBEN30@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, naissance, Marie Augustine Ghislaine Godefroid, 2 décembre 1905 · index FamilySearch 100005999_00407_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:ed91c8c2-5a36-6e81-87f6-6f59d976df28?lang=fr
+0 @SBEN31@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, naissance, Blanche Eugénie Godefroid, 14 mars 1909 · index FamilySearch 100006001_00254_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:9eec7e18-575d-3c86-b4e7-f5c3fdfd9d9a?lang=fr
+0 @SBEN32@ SOUR
+1 TITL Archives de l’État en Belgique • Winenne, décès, Blanche Eugénie Godefroid, 22 juin 1910 · index FamilySearch 100006001_00433_0 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:24c4ec93-6965-03b4-9c86-8ff3bfe6a0ed?lang=fr
+0 @SBEN33@ SOUR
+1 TITL Archives de l’État en Belgique • Beauraing, Henri-Joseph Degrez et Léonie-Françoise Godefroid, 15 mai 1907 · index FamilySearch 007481796_00169 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:5fba4840-d58a-79bb-f637-b9cda2f96664?lang=fr
+0 @SBEN34@ SOUR
+1 TITL Archives de l’État en Belgique • Cerfontaine, Alphonse Joseph Lafontaine et Marie Côte, 6 décembre 1910 · index FamilySearch 007481819_00343_1 sur Open Archieven
+1 NOTE https://www.openarchieven.nl/abb:b0ac98bd-4d27-1e7d-ecc2-b41d16457aeb?lang=fr
+0 @SESC9@ SOUR
+1 TITL Archives d’Alsace • Eschwiller, 4 E 133 /1, naissance de Jean Georges Reb, 31 août 1818, n° 4, vue 2 en bas à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/1931662/dao/0/2
+0 @SESC10@ SOUR
+1 TITL Archives d’Alsace • Eschwiller, 3 E 133 /2, baptême de Maria Gertrudis Meyer, 4 août 1792, vue 59 en bas à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/1931616/dao/0/59
+0 @SESC11@ SOUR
+1 TITL Archives d’Alsace • Eschwiller, 4 E 133 /6, décès de Marie Françoise Meyer, veuve Reeb, 21 août 1855, n° 1, vue 2 en haut à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/1931977/dao/0/2
+0 @SESC12@ SOUR
+1 TITL Archives d’Alsace • Eschwiller, 3 E 133 /2, Pierre et Jeanne Meyer, enfants de Laurent et Gertrude Gossé, juillet 1789, vue 42, les deux actes de droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/1931616/dao/0/42
+0 @SESC13@ SOUR
+1 TITL Archives d’Alsace • Eschwiller, 4 E 133 /5, décès de Laurent Meyer, 29 février 1812, vue 2 en haut à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/1931933/dao/0/2
+0 @SESC14@ SOUR
+1 TITL Archives d’Alsace • Eschwiller, 4 E 133 /5, décès de Gertrude Gossé, 24 mars 1819, n° 1, vue 2 en haut à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/1931940/dao/0/2
+0 @SESC15@ SOUR
+1 TITL Archives d’Alsace • Eschwiller, 4 E 133 /6, décès de Marguerite Schneider, 7 mars 1864, n° 1, vue 2 en haut à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/1931986/dao/0/2
+0 @SEYW10@ SOUR
+1 TITL Archives d’Alsace • Eschwiller, 3 E 133 /2, baptême de Catherine Schneider d’Eywiller, 4 juillet 1788, vue 38, avant-dernier acte à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/1931616/dao/0/38
+0 @SEYW11@ SOUR
+1 TITL Archives d’Alsace • Eywiller, 4 E 135 /5, décès d’Antoine Schneider, 28 juillet 1828, n° 1, vue 2 en haut à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/1932834/dao/0/2
+0 @SHGA1@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1833, p. 28, n° 88 · Laurentius Späth, de Haigerach, en bas à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-103
+0 @SHGA2@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1833, à droite · Späth Lorenz, renvoi à la page 28
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-121
+0 @SHGA3@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1835, p. 25, n° 75 · Jakobina Späth, de Haigerach, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-184
+0 @SHGA4@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1835, à droite · Jakobina Späth, renvoi à la page 25
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-208
+0 @SHGA5@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1837, p. 214, n° 91 · Magdalena Späth, de Haigerach, en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-269
+0 @SHGA6@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1837, à gauche · Magdalena Späth, renvoi à la page 214
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-292
+0 @SCH27@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, mariages de l’an XIV, 16 janvier 1806, Georg Klein et Maria Siegfrit, vue 9, à gauche puis en haut à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2060058/dao/0/9
+0 @SCH28@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, mariage de François Charles Fix et Anne Marie Klein, 29 janvier 1843, acte n° 4, vue 4 à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2060096/dao/0/4
+0 @SCH29@ SOUR
+1 TITL Archives d’Alsace • Riedseltz, naissance d’Anne Marie Klein, 11 mai 1809, acte n° 27, vue 7 en bas à droite
+1 NOTE https://archives67.alsace.eu/ark:/78665/2059855/dao/0/7
+0 @SSFT212@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 212, mariages, 14 janvier 1655, Abraham Schöpff et Elisabeth Santerin, deuxième acte de janvier à gauche
+1 NOTE https://matriken.tirol.gv.at/view/701337
+0 @SSFT215@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 215, mariages, deux Jacob Mang en 1661 et en janvier 1662, à droite, p. 69
+1 NOTE https://matriken.tirol.gv.at/view/701344
+0 @SSFT101@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 101, baptême de Maria, septembre 1665, à droite
+1 NOTE https://matriken.tirol.gv.at/view/699485
+0 @SSFT103@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 103, baptême de Daniel, 22 novembre 1666, à droite
+1 NOTE https://matriken.tirol.gv.at/view/699487
+0 @SSFT107@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 107, baptêmes de deux Henricus Mang, juillet et août 1668, à gauche
+1 NOTE https://matriken.tirol.gv.at/view/699501
+0 @SSFT111@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 111, baptêmes de Henricus, 5 mars, et Ursula, 9 juin 1670
+1 NOTE https://matriken.tirol.gv.at/view/699514
+0 @SSFT121@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 121, baptême de Gertrudis, 1ᵉʳ mars 1674, en haut à droite
+1 NOTE https://matriken.tirol.gv.at/view/699541
+0 @SCH30@ SOUR
+1 TITL Archives d’Alsace • Aschbach, naissance de François Charles Fix, 22 janvier 1810, acte n° 2, vue 2 en bas à gauche
+1 NOTE https://archives67.alsace.eu/ark:/78665/1872983/dao/0/2
 0 TRLR

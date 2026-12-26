@@ -4,6 +4,8 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## Les familles
 
+[Les découvertes du 26 décembre 2026](archives/Registres-2026-12-26.md) · [Les quatre prénoms de Marie Gertrude Meyer](archives/Eschwiller-2026.md) · [Les enfants Späth à Haigerach](archives/Haigerach-2026.md) · [Les deux mariages d’Elisabeth Santer](archives/Umhausen-2026.md)
+
 [Les parents de Lucien, génération par génération](archives/Lucien-Leydinger.md) · [Le contrat Walter et Wußler de 1905](https://racines.pieper.fr/#contratwalter) · [Les six enfants d’Anton et Barbara](https://racines.pieper.fr/#enfantsanton) · [Les deux Georg du 31 janvier 1859](https://racines.pieper.fr/#deuxgeorgwalter)
 
 [Gérard, Chantal et leurs quatre enfants](https://racines.pieper.fr/#livret) · [Le mariage de 1979](https://racines.pieper.fr/#nocespieper)
@@ -149,8 +151,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 5632 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3546 personnes, dont 1392 fiches dans l’ascendance et 2154 proches, réparties sur 1364 familles
+- [Index des 5692 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3600 personnes, dont 1392 fiches dans l’ascendance et 2208 proches, réparties sur 1385 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

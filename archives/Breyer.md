@@ -53,7 +53,13 @@ Le [décret de naturalisation du 20 février 1923](https://www.siv.archives-nati
 Le [mariage de Philipp avec Elisabeth Santer en 1631](https://matriken.tirol.gv.at/view/701312) le dit veuf. Le rattachement au foyer antérieur est proposé. Les baptêmes nomment deux couples, la première épouse du veuf reste à vérifier. L’identité du petit Marcus et du mari de Maria Löw en Sarre demeure ouverte.
 
 - Avec Anna Frischmann, [Christian](https://matriken.tirol.gv.at/view/699286), [Apolonia](https://matriken.tirol.gv.at/view/699287), [Bartholomäus](https://matriken.tirol.gv.at/view/699296) et [Georg](https://matriken.tirol.gv.at/view/699306), de 1614 à 1627. [Deux décès d’Anna Frischmann](https://matriken.tirol.gv.at/view/700364) les 18 avril 1628 et 1629, aucun attribué.
-- Avec Elisabeth Santer, [Barbara](https://matriken.tirol.gv.at/view/699331), [Jacob en 1635](https://matriken.tirol.gv.at/view/699346), [Jacob en 1637](https://matriken.tirol.gv.at/view/699358), [Marcus](https://matriken.tirol.gv.at/view/699369) et [Georg en 1643](https://matriken.tirol.gv.at/view/699372). Les deux filles du [registre des morts de 1635](https://matriken.tirol.gv.at/view/700374) restent anonymes. Le nom de la mère ne figure pas sur cette ligne.
+- Avec Elisabeth Santer, [Barbara](https://matriken.tirol.gv.at/view/699331), [Jacob en 1635](https://matriken.tirol.gv.at/view/699346), [Jacob en 1637](https://matriken.tirol.gv.at/view/699358), [Marcus](https://matriken.tirol.gv.at/view/699369) et [Georg en 1643](https://matriken.tirol.gv.at/view/699372). Les deux filles du [registre des morts du 5 décembre 1635](https://matriken.tirol.gv.at/view/700374) restent anonymes. Le nom de la mère ne figure pas sur cette ligne.
+
+Le [14 janvier 1655](https://matriken.tirol.gv.at/view/701337), Elisabeth épouse Abraham Schöpff. Le curé la nomme veuve de Philipp Mang. L’origine à Längenfeld donnée en 1631 ne suffit pas à fixer son lieu de naissance. Le [registre des décès](https://matriken.tirol.gv.at/view/700311) place la mort des deux époux à cinq jours d’intervalle en 1665. [Le détail des actes et les deux Jacob](Umhausen-2026.md) expliquent les rattachements qui restent ouverts.
+
+## Les quatre prénoms de la mère de Jean Georges Reeb
+
+[La lecture des actes d’Eschwiller et d’Eywiller](Eschwiller-2026.md) rapproche la naissance du fils, le baptême et le mariage de sa mère, puis la signature du fils en 1855. Les quatre formes du prénom sont conservées dans leurs contextes. Les liens de cette branche avec Yvette restent à confirmer.
 
 ## Deux doubles noces à Völklingen
 

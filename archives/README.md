@@ -2,6 +2,7 @@
 
 ## Parcourir les documents
 
+- [Les registres du Bas-Rhin, de Bade, du Tyrol et les index de Namur, 26 décembre 2026](Registres-2026-12-26.md)
 - [Lucien, Rose et Émile, les filiations et les actes à comparer](Lucien-Leydinger.md)
 - [Documents de famille](fonds/Famille/README.md) · [Galerie des 23 tirages](fonds/Famille/Photographies.md) · [Extraits des deux actes d’état civil](fonds/Famille/Filiation.pdf)
 - [Inventaire des 886 fichiers](fonds/Inventaire.csv) · [Guide des dossiers et des relevés](fonds/README.md)

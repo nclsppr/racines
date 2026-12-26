@@ -40,13 +40,13 @@ people = [
     (969315,None,False,'Ursula','BILLIAN','F',None,('BEF 5 FEB 1821',''),'','BWJ10 BGE2 BGE8 BGE9','Le mariage de Zözilia nomme deux Ursula. La mère de la mariée est née Billian et celle du marié est née Walter.'),
     (969316,969305,False,'Zözilia','BRÜDERLE','F',None,None,'','BGE2 BGE3 BGE8 BWJ10','Son mariage du 16 juillet 1827 confirme les noms des parents de sa sœur Barbara.'),
     (969317,None,False,'Georg','EHRET','M',None,None,'','BGE2 BGE3 BGE8','Fils de Johannes Ehret et d’Ursula Walter. La parenté éventuelle de celle-ci avec Anton Walter reste à établir.'),
-    (969318,969307,False,'Magnus','SPÄTH','M',None,None,'Cultivateur','BWJ12 BWJ4 BWJ9 RWG15 RWG16 RWG25','Cultivateur à Haigerach puis à Berghaupten. Une dispense pour parenté au deuxième degré est mentionnée dans le mariage. Sa mère et sa femme s’appellent toutes deux Theresia Suhm.'),
-    (969319,969308,False,'Theresia','SUHM','F',None,('8 APR 1864',B),'','RWG16 RWG17 BWJ12 GSU8 GSU1 HSF1','Le registre lui donne 58 ans. Son père, Michael Suhm, est le cultivateur de Schwärzenbach qui épouse en secondes noces Kreszentia, sœur de Magnus.'),
+    (969318,969307,False,'Magnus','SPÄTH','M',None,None,'Cultivateur','BWJ12 BWJ4 BWJ9 RWG15 RWG16 RWG25 HGA1 HGA3 HGA5','Cultivateur à Haigerach puis à Berghaupten. Une dispense pour parenté au deuxième degré est mentionnée dans le mariage. Sa mère et sa femme s’appellent toutes deux Theresia Suhm.'),
+    (969319,969308,False,'Theresia','SUHM','F',None,('8 APR 1864',B),'','RWG16 RWG17 BWJ12 GSU8 GSU1 HSF1 HGA1 HGA3 HGA5 BWJ9 BWJ4','Le registre lui donne 58 ans. Son père, Michael Suhm, est le cultivateur de Schwärzenbach qui épouse en secondes noces Kreszentia, sœur de Magnus.'),
     (969320,969342,True,'Michael','SPÄTH','M',('29 SEP 1773',''),('8 JAN 1850',H),'Cultivateur','WAI31 WSGQ4 WSGQ1 WSGQ2 RWG25 RWG26 BWJ12 HSF1 HSF3 HSF5 HSF8 HSF10 RWG22 SKG8 SKG9 SKG10 SKG80 SKG81 SKG43 SKG113','À Haigerach, sept de ses enfants apparaissent dans les registres de Gengenbach et de Nordrach. Veuf de Theresia Suhm, il se remarie avec Cäcilia Armbruster. Le remariage et le décès donnent le même jour de naissance. Le relevé du mariage de 1795 indique comme parents possibles Josephus Speth et Maria Anna Kauffeisen.'),
     (969321,969341,True,'Theresia','SUHM','F',None,('12 JAN 1837',H),'','RWG25 RWG26 BWJ12 HSF1 HSF3 HSF5 HSF8 HSF10 RWG22 SKG5 SKG6 SKG7 SKG15 SKG79 SKG73','Benoît Fichet donne le 13 octobre 1769 pour sa naissance, ce qui ferait 67 ans révolus à sa mort. Le mariage de 1795 renvoie à Georgius Suhm et à une Kaufeisen. Morte à 68 ans à trois heures et demie du matin. Le registre cite son mari Michael et un témoin nommé Magnus Späth, du même hameau.'),
     (969322,969341,True,'Michael','SUHM','M',('18 SEP 1784',''),('21 FEB 1851',S),'Cultivateur et Vogt à Reichenbach','GSU1 BWJ12 RWG16 HSF1 RWG22 SKG11 SKG12 SKG13 SKG17 SKG100 SKG112 WSGQ48 WSGQ49 WSGQ13 WSGQ15 WSGQ21 WSGQ17 WSGQ19 WSGQ10 WSGQ50','Parrain de Felix Späth en 1813. Devenu veuf, il épouse Kreszentia, sœur de son filleul. Les registres de leurs enfants donnent sa fonction de Vogt. En 1851, il est encore désigné comme le mari de Kreszentia. Le mariage de 1805 suggère les mêmes parents que pour Theresia, la mère de Magnus. Les prénoms proposés dans les arbres divergent.'),
     (969323,None,False,'Magdalena','BAYER','F',None,('21 JUN 1819',S),'','GSU1 GSU2 GSU8 BWJ12 GSU14 GSU15','Morte à 41 ans. La lecture Bayer vient du relevé de mariage de sa fille. Le manuscrit peut aussi se lire Breyer. Le mariage de 1805 avec Michael est une piste d’index.'),
-    (969324,969302,False,'Franziska','SPÄTH','F',('2 JUN 1839',H),None,'','BWJ9 BGW3 BGW2 VWL1 RWG7','En 1859, elle épouse Georg Walter quelques semaines avant le mariage de sa sœur Theresia. Marraine de deux de ses nièces, elle donne son prénom à celle de 1863.'),
+    (969324,969302,False,'Franziska','SPÄTH','F',('2 JUN 1839',H),None,'','BWJ9 BGW3 BGW2 VWL1 RWG7 WAI23 HSF10','Elle porte le prénom de sa marraine, Franziska Wüßler. En 1859, elle épouse Georg Walter quelques semaines avant le mariage de sa sœur Theresia. Marraine de deux de ses nièces, elle donne son prénom à celle de 1863.'),
     (969325,None,False,'Georg','WALTER','M',None,None,'Cultivateur','BGW3 RWG5 RWG7 RWG10 VWL1 BGW1','Fils de Martin, époux de Franziska Späth. À distinguer du mineur Georg, époux de Karolina Biedermann. Le baptême de son neveu en 1869 ne précise pas si le parrain du même nom est bien lui.'),
     (969326,969309,False,'Caroline','WALTER','F',('5 NOV 1860',B),None,'','BLB31 BLB32 BGW2 BGW3','Sa tante Theresia Späth est sa marraine. Le curé l’identifie par le nom de Johann Walter, son mari.'),
     (969327,969309,False,'Carl Franz','WALTER','M',('28 JAN 1862',B),None,'','RWG10 RWG11 BGW2 BGW3','Au baptême de Carl Franz, sa marraine est la même que celle de Caroline et de Magnus.'),
@@ -63,7 +63,7 @@ people = [
     (969336,969307,False,'Felix','SPÄTH','M',('29 AUG 1813',H),('7 SEP 1813',H),'','RWG22 RWG23 RWG28 RWG29','Mort à neuf jours. Michael Suhm de Schwärzenbach, son parrain, est aussi témoin à son décès.'),
     (969337,969307,False,'Joseph','SPÄTH','M',None,('31 DEC 1818',H),'','HSF3 HSF4','Mort à 21 ans le dernier jour de l’année. Son inhumation a lieu le 2 janvier 1819.'),
     (969338,969307,False,'Kreszentia','SPÄTH','F',None,None,'','HSF1 HSF2 BWJ12 GSU1 WSGQ23 WSGQ15 WSGQ48','En 1820, elle épouse le veuf Michael Suhm. Lorsque la fille de Michael se marie en 1828 avec son frère Magnus, Kreszentia devient aussi sa belle-sœur.'),
-    (969339,969307,False,'Jakobina','SPÄTH','F',None,None,'','HSF5 HSF6 HFI5 HFI6 WSGQ13 WSGQ15 WSGQ17 WSGQ19','Comme celui de Magnus l’année suivante, son mariage mentionne une dispense de parenté du deuxième degré. Les grands-parents communs restent inconnus.'),
+    (969339,969307,False,'Jakobina','SPÄTH','F',None,None,'','HSF5 HSF6 HFI5 HFI6 WSGQ13 WSGQ15 WSGQ17 WSGQ19 HGA1 HGA3 HGA5','Comme celui de Magnus l’année suivante, son mariage mentionne une dispense de parenté du deuxième degré. Les grands-parents communs restent inconnus. Elle est marraine de trois enfants de Magnus, dont la petite Jakobina en 1835.'),
     (969340,None,False,'Theodor','BRÜDERLE','M',None,None,'','HSF5 HSF6','Fils d’Andreas Brüderle, il épouse Jakobina à dix heures du matin à Gengenbach.'),
     (969341,969307,False,'Benedict','SPÄTH','M',None,None,'Cultivateur','HSF7 HSF8 HSF9 HSF12','Les bans figurent à Gengenbach en juin 1831. La cérémonie se déroule le mois suivant à Nordrach.'),
     (969342,None,False,'Katharina','HIMBELE','F',None,None,'','HSF8 HSF9 HSF12','Le mariage est inscrit au n° 11 à Nordrach, page 49. Elle a un fils prénommé Benedikt en 1837.'),
@@ -513,3 +513,20 @@ events.update({
 })
 
 order[969342]=[969513,969365,969320]
+
+# Les aînés de Franziska et Theresia, dans les doubles de Gengenbach.
+people.extend([
+    (969590,969302,False,'Laurentius','SPÄTH','M',('1 AUG 1833',H),None,'','HGA1 HGA2 BWJ12 HSF5','Le curé écrit Laurentius dans le registre. La table de 1833 le nomme Lorenz et renvoie à la page 28 du même volume.'),
+    (969591,969302,False,'Jakobina','SPÄTH','F',('14 APR 1835',H),None,'','HGA3 HGA4 BWJ12 HSF5','Née à huit heures du matin, elle est baptisée le soir même. Sa marraine, Jakobina Späth, épouse de Theodor Brüderle, est la sœur de son père.'),
+    (969592,969302,False,'Magdalena','SPÄTH','F',('3 MAY 1837',H),None,'','HGA5 HGA6 BWJ12 HGA1 HGA3','Née à quatre heures du matin et baptisée à midi. Les noms de Michael Späth et de Jakobina Späth reviennent au bas de son acte comme aux baptêmes de Laurentius et de Jakobina.'),
+])
+order[969302]=[969590,969591,969592,969324,969300]
+birth_refs.update({
+    969590:['HGA1','HGA2'], 969591:['HGA3','HGA4'], 969592:['HGA5','HGA6'],
+    969324:['BWJ9','WAI23'], 969300:['BWJ4','BGW2'],
+})
+events.update({
+    969590:[('BAPM','1 AUG 1833',G,['HGA1'])],
+    969591:[('BAPM','14 APR 1835',G,['HGA3'])],
+    969592:[('BAPM','3 MAY 1837',G,['HGA5'])],
+})

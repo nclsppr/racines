@@ -978,15 +978,15 @@ Sources · [CH14](https://archives67.alsace.eu/ark:/78665/2060228/img:FRAD067_00
 
 ### Deux mariées sous le nom de Siegfrit
 
-Dans le relevé de Riedseltz, Marie Ève Siegfrit épouse Frédéric Leyser le 22 septembre 1805. Le 16 janvier 1806, c’est Marie Siegfrit qui épouse Georges Klein. Cette seconde ligne conduit au mariage probable des parents de Joseph et Catherine Apolonie Klein. Le relevé ne donne ni le second prénom Anne ni les parents des époux. C’est dans le texte du mariage qu’il faut chercher le nom de Sara, mère de Georges, lu provisoirement Felger à son décès.
+À Riedseltz, le 22 septembre 1805, Marie Ève Siegfrit épouse Frédéric Leyser. Le 16 janvier 1806, c’est Maria Siegfrit qui épouse Georg Klein. Il signe de sa main, près de la croix de la mariée. Le texte en allemand nomme les parents de Maria, feu Jacob Siegfrit et Elisabeth Borstin. Ceux de Georg sont Georg Peter Klein et Sara. Au décès du tisserand, en 1845, on retrouve Georges Pierre et Sara. Le nom de famille de Sara, lu Felger, demande encore une vérification.
 
-Sources · [RZT179](https://www.geneanet.org/releves-collaboratifs/view/110373/179) · [CH22](https://archives67.alsace.eu/ark:/78665/2060057/img:FRAD067_0098NUM40000740_7) · [RZT159](https://www.geneanet.org/releves-collaboratifs/view/110373/159) · [CH13](https://archives67.alsace.eu/ark:/78665/2059870/img:FRAD067_0098NUM40001580_04) · [CH16](https://archives67.alsace.eu/ark:/78665/2059867/img:FRAD067_0098NUM40001430_05) · [CH14](https://archives67.alsace.eu/ark:/78665/2060228/img:FRAD067_0098NUM40002510_03)
+Sources · [CH27](https://archives67.alsace.eu/ark:/78665/2060058/dao/0/9) · [RZT159](https://www.geneanet.org/releves-collaboratifs/view/110373/159) · [CH14](https://archives67.alsace.eu/ark:/78665/2060228/img:FRAD067_0098NUM40002510_03) · [CH15](https://archives67.alsace.eu/ark:/78665/2060232/img:FRAD067_0098NUM40002670_11) · [CH13](https://archives67.alsace.eu/ark:/78665/2059870/img:FRAD067_0098NUM40001580_04) · [CH16](https://archives67.alsace.eu/ark:/78665/2059867/img:FRAD067_0098NUM40001430_05) · [CH22](https://archives67.alsace.eu/ark:/78665/2060057/img:FRAD067_0098NUM40000740_7) · [RZT179](https://www.geneanet.org/releves-collaboratifs/view/110373/179)
 
-### Le gendre de 1849
+### Le gendre des deux déclarations
 
-Quand Marie Anne Siegfried meurt en octobre 1849, son gendre Charles Fix, tisserand, se présente avec le fils de la défunte. Six ans plus tôt, le 29 janvier 1843, un François Charles Fix épouse une Marie Anne Klein à Riedseltz. Les prénoms du mari et le nom de la mariée concordent avec le lien de parenté indiqué en 1849. L’acte de mariage permettrait de vérifier que la mariée est bien la fille de Georges Klein et de Marie Anne Siegfried.
+Le 11 mai 1809, Georges Klein déclare à Riedseltz la naissance d’Anne Marie. À Aschbach, le 22 janvier suivant, Valentin Fix déclare celle de François Charles. Le 29 janvier 1843, une semaine après les 33 ans de François Charles, Anne Marie et François Charles se marient à Riedseltz. Leurs dates de naissance et les noms de leurs parents figurent dans l’acte. Anne Marie est la sœur aînée de Joseph et de Catherine Apolonie. Charles Fix, le tisserand qui se présente à la mairie en 1845 puis en 1849, vient donc déclarer le décès de son beau-père puis celui de sa belle-mère.
 
-Sources · [CH15](https://archives67.alsace.eu/ark:/78665/2060232/img:FRAD067_0098NUM40002670_11) · [RZT560](https://www.geneanet.org/releves-collaboratifs/view/110373/560) · [CH13](https://archives67.alsace.eu/ark:/78665/2059870/img:FRAD067_0098NUM40001580_04) · [CH16](https://archives67.alsace.eu/ark:/78665/2059867/img:FRAD067_0098NUM40001430_05)
+Sources · [CH29](https://archives67.alsace.eu/ark:/78665/2059855/dao/0/7) · [CH30](https://archives67.alsace.eu/ark:/78665/1872983/dao/0/2) · [CH28](https://archives67.alsace.eu/ark:/78665/2060096/dao/0/4) · [CH14](https://archives67.alsace.eu/ark:/78665/2060228/img:FRAD067_0098NUM40002510_03) · [CH15](https://archives67.alsace.eu/ark:/78665/2060232/img:FRAD067_0098NUM40002670_11) · [CH13](https://archives67.alsace.eu/ark:/78665/2059870/img:FRAD067_0098NUM40001580_04) · [CH16](https://archives67.alsace.eu/ark:/78665/2059867/img:FRAD067_0098NUM40001430_05) · [RZT560](https://www.geneanet.org/releves-collaboratifs/view/110373/560)
 
 ## [Les frères et sœurs de Willy](https://racines.pieper.fr/#pieper)
 
@@ -1730,9 +1730,9 @@ Sources · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_00
 
 ### La petite Marguerite de la maison n° 20
 
-Le 8 juin 1825 à sept heures du soir, dans la maison n° 20 à Eywiller, Catherine Schneider met au monde une fille. Antoine, son mari, déclare Marguerite le lendemain. Dans la pièce se trouve aussi un Laurent Schneider de 44 ans. Le prénom évoque le grand-père paternel de l’enfant. L’âge les distingue et le relevé familial situe déjà la mort du grand-père en 1813. Antoine meurt en 1828. Lorsque Catherine s’éteint le 2 juin 1839, à dix heures du soir, c’est son gendre Jacques Sager, charron, qui vient le déclarer. Il reste six jours avant le quatorzième anniversaire de Marguerite.
+Le 8 juin 1825 à sept heures du soir, dans la maison n° 20 à Eywiller, Catherine Schneider met au monde une fille. Antoine, son mari, déclare Marguerite le lendemain. Dans la pièce se trouve aussi un Laurent Schneider de 44 ans. Le prénom évoque le grand-père paternel de l’enfant. L’âge les distingue et le relevé familial situe déjà la mort du grand-père en 1813. Antoine meurt le 28 juillet 1828 à cinq heures du soir au n° 22. Son frère Georges, menuisier, le déclare le lendemain avec un beau-frère. Lorsque Catherine s’éteint le 2 juin 1839, à dix heures du soir, c’est son gendre Jacques Sager, charron, qui vient le déclarer. Il reste six jours avant le quatorzième anniversaire de Marguerite.
 
-Sources · [EYW8](https://archives67.alsace.eu/ark:/78665/1932555/img:FRAD067_0098NUM13601640_3) · [EYW9](https://archives67.alsace.eu/ark:/78665/1932846/img:FRAD067_0098NUM13602230_4) · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [EP190](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=antoine) · [EP380](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=laurent)
+Sources · [EYW8](https://archives67.alsace.eu/ark:/78665/1932555/img:FRAD067_0098NUM13601640_3) · [EYW11](https://archives67.alsace.eu/ark:/78665/1932834/dao/0/2) · [EYW9](https://archives67.alsace.eu/ark:/78665/1932846/img:FRAD067_0098NUM13602230_4) · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [EP190](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=2&p=antoine) · [EP380](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=laurent)
 
 ### Le tailleur, son fils et le laboureur
 
@@ -1740,11 +1740,11 @@ Sources · [EYW8](https://archives67.alsace.eu/ark:/78665/1932555/img:FRAD067_00
 
 Sources · [EYW7](https://archives67.alsace.eu/ark:/78665/1932691/img:FRAD067_0098NUM13601010_3) · [EYW8](https://archives67.alsace.eu/ark:/78665/1932555/img:FRAD067_0098NUM13601640_3) · [EYW9](https://archives67.alsace.eu/ark:/78665/1932846/img:FRAD067_0098NUM13602230_4) · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [EP380](https://gw.geneanet.org/pfeiffer27?lang=fr&n=schneider&oc=1&p=laurent) · [EP381](https://gw.geneanet.org/pfeiffer27?lang=fr&n=barda&p=elisabeth) · [EP383](https://gw.geneanet.org/pfeiffer27?lang=fr&n=karbon&p=jeannette)
 
-### Marie Anne, Marie Gertrude ou Christine ?
+### Quatre prénoms dans les registres
 
-Le mariage de 1846 situe la naissance de Jean Georges Reeb au 31 août 1818 et nomme sa mère Christine Meyer. Au mariage de Blaise Chrétien Reb en 1813, la jeune femme se prénomme Marie Anne. Elle est née à Eschwiller le 4 août 1792, de Laurent Meyer, manœuvre, et de Gertrude Gossé. Pour cette même date, Éric Pfeiffer propose Marie Gertrude. L’acte du fils et le baptême de la mère pourraient expliquer ces trois prénoms. La branche est présentée comme une hypothèse.
+Au baptême du 4 août 1792, la petite fille de Laurent Meyer et de Gertrude Gossé s’appelle Marie Gertrude. Au mariage de 1813, Marie Anne donne les mêmes parents et le même jour de naissance. Son mari, Chrétien Reb, déclare en 1818 que leur fils Jean Georges est né de Marie Anne. Le mariage de Jean Georges appelle sa mère Christine, prénom que portait aussi la marraine de 1792. Au décès de 1855, la veuve de Chrétien est inscrite sous le prénom de Marie Françoise. Les deux parents et la signature du fils permettent de la reconnaître malgré l’âge indiqué, 68 ans au lieu de 63. On ignore pourquoi les prénoms changent.
 
-Sources · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [ESC8](https://archives67.alsace.eu/ark:/78665/1931807/img:FRAD067_0098NUM13401290_2) · [ESC7](https://archives67.alsace.eu/ark:/78665/1931948/img:FRAD067_0098NUM13401980_3) · [EP94](https://gw.geneanet.org/pfeiffer27?lang=fr&n=reeb&p=jean+georges) · [EP189](https://gw.geneanet.org/pfeiffer27?lang=fr&n=meyer&p=marie+gertrude)
+Sources · [ESC10](https://archives67.alsace.eu/ark:/78665/1931616/dao/0/59) · [ESC8](https://archives67.alsace.eu/ark:/78665/1931807/img:FRAD067_0098NUM13401290_2) · [ESC9](https://archives67.alsace.eu/ark:/78665/1931662/dao/0/2) · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [ESC11](https://archives67.alsace.eu/ark:/78665/1931977/dao/0/2) · [EP189](https://gw.geneanet.org/pfeiffer27?lang=fr&n=meyer&p=marie+gertrude)
 
 ### Né la veille à dix heures du soir
 
@@ -2051,6 +2051,30 @@ Sources · [JTR4](https://peter-burg.de/saarland/friedrichweiler/einwohnerschaft
 Peter Burg attribue à Peter Emil un mariage à Jœuf le 19 août 1933 et un divorce prononcé à Briey le 30 octobre 1946. Il ne donne pas le nom de l’épouse. Le mariage est la pièce à lire pour retrouver les deux époux et savoir si Victorine y est citée comme mère de Pierre Émile. Le décret de 1923 établit déjà le lien avec son père Georges.
 
 Sources · [JTR4](https://peter-burg.de/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-friedrichweiler-6) · [JTR2](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ051947_D-medium.jpg) · [JTR3](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057653#page=263)
+
+### La signature de Jean Georges
+
+Le 22 août 1855 à neuf heures du matin, deux tisserands se présentent à la mairie d’Eschwiller. Ils viennent annoncer la mort de la veuve de Chrétien Reeb, survenue la veille à onze heures du soir. Le premier, inscrit sous le prénom de Georges, signe Jean Georges Reeb. C’est son fils. Le second, Laurent Rischard, est son gendre. Neuf ans plus tard, les deux hommes reviennent ensemble. Cette fois, le 7 mars 1864, ils déclarent le décès de Marguerite Schneider. Jean Georges est son mari, Laurent son beau-frère.
+
+Sources · [ESC11](https://archives67.alsace.eu/ark:/78665/1931977/dao/0/2) · [ESC15](https://archives67.alsace.eu/ark:/78665/1931986/dao/0/2) · [ESC4](https://archives67.alsace.eu/ark:/78665/1931841/img:FRAD067_0098NUM13402730_3) · [ESC9](https://archives67.alsace.eu/ark:/78665/1931662/dao/0/2)
+
+### Deux enfants en juillet
+
+Dans le registre d’Eschwiller, toute la page de droite est consacrée à deux enfants de Laurent Meyer et de Gertrude Gossé. En juillet 1789, ils perdent Pierre, neuf ans, puis Jeanne, trois ans et demi. Trois ans plus tard, le 4 août 1792, une autre de leurs filles tient la petite Marie Gertrude sur les fonts. Le curé prend soin de préciser que Christine Meyer, la marraine, est la sœur de la nouvelle baptisée.
+
+Sources · [ESC12](https://archives67.alsace.eu/ark:/78665/1931616/dao/0/42) · [ESC10](https://archives67.alsace.eu/ark:/78665/1931616/dao/0/59) · [ESC8](https://archives67.alsace.eu/ark:/78665/1931807/img:FRAD067_0098NUM13401290_2)
+
+### Deux manœuvres de père en fils
+
+Le 29 février 1812, à dix heures du matin, Laurent Meyer meurt à Eschwiller. Le registre le fait venir de Postroff. À la ligne du père, on retrouve le même métier que celui du fils, manœuvre. Son père s’appelle Félix, sa mère Élisabeth. Sept ans plus tard, deux tisserands déclarent le décès de Gertrude Gossé. Ils nomment sa mère Catherine Isch. Dans le relevé familial, elle est prénommée Élisabeth. Le mariage de Laurent et Gertrude reste à retrouver.
+
+Sources · [ESC13](https://archives67.alsace.eu/ark:/78665/1931933/dao/0/2) · [ESC14](https://archives67.alsace.eu/ark:/78665/1931940/dao/0/2) · [ESC8](https://archives67.alsace.eu/ark:/78665/1931807/img:FRAD067_0098NUM13401290_2) · [EP759](https://gw.geneanet.org/pfeiffer27?lang=fr&n=isch&p=elisabeth)
+
+### Deux jours avant le baptême
+
+Au mariage de Catherine Schneider, en 1812, sa naissance est datée du 30 juin 1788. Le curé qui l’a baptisée le 4 juillet a laissé une autre indication. Elle était née le 2 juillet à dix heures du soir. On retrouve les mêmes parents à Eywiller, Nicolas Schneider, cultivateur, et Jeanne. Le nom de Jeanne s’écrit Carbon au baptême, Karbon au mariage et Karbung au décès de Catherine.
+
+Sources · [EYW10](https://archives67.alsace.eu/ark:/78665/1931616/dao/0/38) · [EYW7](https://archives67.alsace.eu/ark:/78665/1932691/img:FRAD067_0098NUM13601010_3) · [EYW9](https://archives67.alsace.eu/ark:/78665/1932846/img:FRAD067_0098NUM13602230_4)
 
 ## [Sur les traces de Lucien Leydinger](https://racines.pieper.fr/#originesleydinger)
 
@@ -4154,15 +4178,15 @@ Sources · [RSRB205](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-
 
 ### Le baptême de Marcus dans le Tyrol
 
-Sur la page de droite du registre d’Umhausen, la cinquième inscription d’avril 1640 nomme Marcus, fils de Philipp Mang et d’Elisabeth Santer. Une tache empêche de lire le jour. Le 1ᵉʳ avril 1639 donné dans plusieurs arbres reste sans confirmation. Hermann Mang raconte que Markus a quitté le Tyrol pour Schaffhausen en 1664. Quatre ans plus tard, les relevés de Sarre signalent le mariage de Markus Mang avec Maria Löw. Il reste à établir que le mari de Maria est bien l’enfant d’Umhausen.
+Sur la page de droite du registre d’Umhausen, le baptême de Marcus, fils de Philipp Mang et d’Elisabeth Santer, est la cinquième inscription. C’est le troisième acte d’avril 1640, entre ceux du 7 et du 12. Une tache empêche de lire le jour. Le 1ᵉʳ avril 1639 donné dans plusieurs arbres reste sans confirmation. Hermann Mang raconte que Markus a quitté le Tyrol pour Schaffhausen en 1664. Quatre ans plus tard, les relevés de Sarre signalent le mariage de Markus Mang avec Maria Löw. Il reste à établir que le mari de Maria est bien l’enfant d’Umhausen.
 
 Sources · [SFT68](https://matriken.tirol.gv.at/view/699369) · [SFT67](https://matriken.tirol.gv.at/view/699359) · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SFW2](https://www.werbeln.de/app/download/32236114/Ahnentafel%2BPeter%2BMang.pdf) · [SFB283](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283) · [SF3823](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=markus) · [SF3824](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=low&oc=1&p=maria) · [SFW4](https://www.wikitree.com/wiki/Mang-235)
 
-### Deux registres et trois noms
+### D’un mariage à l’autre, le nom du premier mari
 
-À la fin des mariages de 1631, le prêtre d’Umhausen dit Philipp Mang veuf. Il inscrit Elisabeth sous la forme Santerin. Hans et Peter Mang sont témoins. Le jour semble être le 29 avril, tandis que des relevés donnent le 26. Dans le livre des morts, la ligne du 5 novembre 1654 clôt la page avec le nom de Philipp. Dix ans plus tard, deux décès se suivent de près. Abraham Schöpf meurt le 27 janvier 1665. Elisabeth Santer, sa veuve, meurt le 1ᵉʳ février.
+Le 29 avril 1631, le prêtre d’Umhausen dit Philipp Mang veuf et fait venir Elisabeth Santer de Längenfeld. Hans et Peter Mang sont témoins. Le 5 novembre 1654, une dernière ligne clôt la page des morts avec le nom de Philipp. Le 14 janvier 1655, Elisabeth se remarie. Le prêtre prend soin d’écrire le nom de son défunt mari, Philipp Mang, à côté de celui du nouveau, Abraham Schöpff. Dix ans plus tard, la même page du registre des morts réunit Abraham le 27 janvier et Elisabeth le 1ᵉʳ février.
 
-Sources · [SFT205](https://matriken.tirol.gv.at/view/701312) · [SFT241](https://matriken.tirol.gv.at/view/700376) · [SFT246](https://matriken.tirol.gv.at/view/700311) · [SF3855](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=philipp) · [SF3856](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=santer&p=elisabeth) · [SFW5](https://gw.geneanet.org/hbetting?lang=en&n=santer&p=elisabeth)
+Sources · [SFT205](https://matriken.tirol.gv.at/view/701312) · [SFT241](https://matriken.tirol.gv.at/view/700376) · [SFT212](https://matriken.tirol.gv.at/view/701337) · [SFT246](https://matriken.tirol.gv.at/view/700311) · [SF3855](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=philipp) · [SF3856](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=santer&p=elisabeth) · [SFW5](https://gw.geneanet.org/hbetting?lang=en&n=santer&p=elisabeth)
 
 ### Huit florins à Völklingen
 
@@ -4502,7 +4526,7 @@ Sources · [SFT61](https://matriken.tirol.gv.at/view/699346) · [SFT64](https://
 
 ### Deux filles sans prénom dans le registre
 
-En 1635, le prêtre d’Umhausen ouvre un passage consacré aux morts de la peste. À la fin de la liste, quelques mots latins suffisent à signaler deux filles de Philipp Mang. Leurs prénoms, leur âge et le nom de leur mère manquent. Dans les registres de baptêmes on rencontre Apolonia et Barbara, mais ce serait aller trop loin que de leur attribuer ces décès.
+En 1635, le prêtre d’Umhausen ouvre un passage consacré aux morts de la peste. Le 5 décembre 1635, quelques mots latins suffisent à signaler deux filles de Philipp Mang. Leurs prénoms, leur âge et le nom de leur mère manquent. Dans les registres de baptêmes on rencontre Apolonia et Barbara, mais ce serait aller trop loin que de leur attribuer ces décès.
 
 Sources · [SFT238](https://matriken.tirol.gv.at/view/700374) · [SFT37](https://matriken.tirol.gv.at/view/699287) · [SFT55](https://matriken.tirol.gv.at/view/699331)
 
@@ -4613,6 +4637,18 @@ Sources · [VLW6](https://files.genealogy.net/verlustlisten/28036.jpeg) · [VLW1
 Trois des fils debout sur le portrait de Werbeln se retrouvent dans les listes de pertes, tous légèrement blessés. Paul en octobre 1915, à 39 ans. Nikolaus en novembre 1916, à 26 ans, dans le 25ᵉ régiment. Franz en mai 1918, à 40 ans, alors qu’il est sergent. Pour Franz, le jour de naissance est imprimé, le 5 janvier, et c’est le bon. Pour ses frères, seuls le prénom et le village concordent. Un quatrième Mang de Werbeln, gravement blessé en novembre 1915, est cité sans prénom. Paul, Nikolaus et Franz sont tous rentrés.
 
 Sources · [VLW7](https://files.genealogy.net/verlustlisten/09641.jpeg) · [VLW8](https://files.genealogy.net/verlustlisten/16019.jpg) · [VLW9](https://files.genealogy.net/verlustlisten/23686.jpeg) · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SF3919](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=3&p=paul) · [SF3920](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=franz) · [SF3925](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&oc=10&p=nikolaus)
+
+### Deux mariés du nom de Jacob Mang
+
+Dans le registre d’Umhausen, deux mariages se suivent à quelques lignes de distance. En 1661, le fils de Johannes Mang épouse Maria Scheiber. En janvier 1662, le fils de feu Philipp Mang épouse Catharina Perger, fille d’un tailleur. Tous deux s’appellent Jacob. Le curé ne nomme pas la mère du second. Chez Philipp et Elisabeth Santer, on a baptisé un Jacob en 1635 et un autre en 1637. Lequel est devant le prêtre en 1662 ? Il manque un âge ou une sépulture pour le savoir.
+
+Sources · [SFT215](https://matriken.tirol.gv.at/view/701344) · [SFT61](https://matriken.tirol.gv.at/view/699346) · [SFT64](https://matriken.tirol.gv.at/view/699358) · [SFT241](https://matriken.tirol.gv.at/view/700376)
+
+### Deux Henricus sur une même page
+
+En juillet 1668, à Umhausen, Jacob Mang et Catharina Perger font baptiser Henricus. Le 26 août, un autre Henricus est baptisé sur la même page. Son père aussi s’appelle Jacob Mang. C’est le nom de sa mère, Maria Scheiber, qui permet de le distinguer. Chez Catharina, on retrouve Maria en septembre 1665, Daniel le 22 novembre 1666, un deuxième Henricus le 5 mars 1670 et Gertrudis le 1ᵉʳ mars 1674. Le second baptême au nom de Henricus ne donne pas la date de décès du premier.
+
+Sources · [SFT107](https://matriken.tirol.gv.at/view/699501) · [SFT215](https://matriken.tirol.gv.at/view/701344) · [SFT101](https://matriken.tirol.gv.at/view/699485) · [SFT103](https://matriken.tirol.gv.at/view/699487) · [SFT111](https://matriken.tirol.gv.at/view/699514) · [SFT121](https://matriken.tirol.gv.at/view/699541)
 
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
@@ -4920,7 +4956,7 @@ Dans la marge du registre de Berghaupten, le curé a inscrit deux prénoms pour 
 
 Sources · [BWJ1](https://www.landesarchiv-bw.de/plink/?f=5-482246-163) · [BWJ2](https://www.landesarchiv-bw.de/plink/?f=5-482246-164) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [BWJ5](https://www.filae.com/search?ln=Walter&ffn=Anton&mln=Bruderle&mfn=Barbara&fn=Johann&sy=1830&ey=1840)
 
-### Les deux filles du cultivateur de Haigerach
+### Franziska et Theresia, filles du cultivateur de Haigerach
 
 Dans la vallée de la Haigerach, les fermes sont dispersées. C’est à Gengenbach que le curé a inscrit les naissances de deux filles de Magnus Späth, cultivateur, et de Theresia Suhm. Franziska est née le 2 juin 1839 et Theresia le 6 août 1841. En 1859, les deux dates reparaissent dans les mariages de Berghaupten. L’un des témoins du mariage de Franziska s’appelle Johann Walter, comme l’homme que sa sœur va épouser quelques semaines plus tard.
 
@@ -6312,6 +6348,18 @@ La table de 1838 donne deux Andreas Wüßler. À la page 293, le prénom vient j
 
 Sources · [WAI19](https://www.landesarchiv-bw.de/plink/?f=5-482257-294) · [WHK54](https://www.landesarchiv-bw.de/plink/?f=5-482257-316) · [WHK55](https://www.landesarchiv-bw.de/plink/?f=5-482257-317) · [WHK72](https://www.landesarchiv-bw.de/plink/?f=5-482257-315) · [WAI18](https://www.landesarchiv-bw.de/plink/?f=5-482257-283) · [WAI16](https://www.landesarchiv-bw.de/plink/?f=5-482264-378)
 
+### Laurentius dans l’acte, Lorenz dans la table
+
+Le 1ᵉʳ août 1833, à Haigerach, Theresia Suhm donne naissance à un garçon. Le soir même, on le baptise à Gengenbach. Le curé écrit deux fois Laurentius, dans la marge puis dans le texte de l’acte n° 88. À la fin du registre, la ligne « Späth Lorenz » ramène à cette même page 28. Sous ses deux prénoms, on retrouve donc un seul garçon, fils du cultivateur Magnus Späth et de Theresia Suhm. Deux petites sœurs naissent ensuite à Haigerach, Jakobina le 14 avril 1835 et Magdalena le 3 mai 1837. Avec Franziska et Theresia, les deux sœurs qui se marieront à Berghaupten en 1859, on connaît ainsi au moins cinq enfants du couple.
+
+Sources · [HGA1](https://www.landesarchiv-bw.de/plink/?f=5-482257-103) · [HGA2](https://www.landesarchiv-bw.de/plink/?f=5-482257-121) · [HGA3](https://www.landesarchiv-bw.de/plink/?f=5-482257-184) · [HGA4](https://www.landesarchiv-bw.de/plink/?f=5-482257-208) · [HGA5](https://www.landesarchiv-bw.de/plink/?f=5-482257-269) · [HGA6](https://www.landesarchiv-bw.de/plink/?f=5-482257-292) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) · [BWJ9](https://www.landesarchiv-bw.de/plink/?f=5-482257-349) · [BWJ4](https://www.landesarchiv-bw.de/plink/?f=5-482261-123) · [BGW3](https://www.landesarchiv-bw.de/plink/?f=5-482250-100) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101)
+
+### La petite Jakobina et sa marraine
+
+Le 14 avril 1835, le curé inscrit deux fois le nom de Jakobina Späth dans le même acte. La première est née le matin même à huit heures. La seconde, sa marraine, est la sœur de son père. Le curé la désigne comme l’épouse de Theodor Brüderle, qu’elle a épousé à Gengenbach en 1827. Son nom et celui de Michael Späth figurent aussi aux baptêmes de Laurentius en 1833 et de Magdalena en 1837. En 1839, c’est au tour de Theodor de tenir la petite Franziska sur les fonts. À ses côtés, la marraine s’appelle Franziska Wüßler, épouse de Michael Späth. En 1841, pour le baptême de Theresia, la tante Jakobina reprend sa place.
+
+Sources · [HGA3](https://www.landesarchiv-bw.de/plink/?f=5-482257-184) · [HSF5](https://www.landesarchiv-bw.de/plink/?f=5-482258-204) · [HGA1](https://www.landesarchiv-bw.de/plink/?f=5-482257-103) · [HGA5](https://www.landesarchiv-bw.de/plink/?f=5-482257-269) · [BWJ9](https://www.landesarchiv-bw.de/plink/?f=5-482257-349) · [HSF10](https://www.landesarchiv-bw.de/plink/?f=5-482258-270) · [BWJ4](https://www.landesarchiv-bw.de/plink/?f=5-482261-123) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213)
+
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
 Dans la famille d’Anne Beringer, les registres et les souvenirs d’un village éclairent les métiers et les mariages de deux générations.
@@ -6394,7 +6442,7 @@ Sources · [VLW10](https://files.genealogy.net/verlustlisten/23115.jpeg) · [VLW
 
 La famille d’Élisabeth Leidinger en Belgique. Deux frères y épousent deux sœurs à quatre ans d’intervalle.
 
-**Parenté à vérifier.** Cette branche dépend de la filiation d’Émile. Les notices Demoulin et Mormont proposent les parentés belges. Les actes consultés en Moselle, la table de Baronville et le fichier de Vouziers permettent d’en vérifier certains détails.
+**Parenté à vérifier.** Cette branche dépend de la filiation d’Émile. Les parentés belges s’appuient sur les notices Demoulin et Mormont et les index de l’état civil. Les dates des index peuvent correspondre aux déclarations ou aux publications des bans. Les actes consultés en Moselle, la table de Baronville et le fichier de Vouziers permettent d’en vérifier certains détails.
 
 ### Le jour de naissance d’Élisabeth
 
@@ -6428,9 +6476,9 @@ Sources · [BEX2](https://www.wallonia-asbl.be/actes/tab_mari.php/Baronville%2B%
 
 ### Deux frères épousent deux sœurs
 
-Marie et Flore Naviaux sont sœurs. Leurs parents, Adelin Isidore Naviaux et Palmyre Françoise Philippe, se sont mariés à Winenne en 1901. C’est dans ce village que Marie épouse René Defesche le 10 mars 1933, puis Flore son frère Marius le 13 mars 1937. Si ces filiations se confirment, les enfants des deux couples ont les quatre mêmes grands-parents. On retrouve le prénom Marius chez le fils aîné attribué à René, né avant le mariage.
+Le relevé familial donne Marie et Flore Naviaux pour sœurs. Leurs parents, Adelin Isidore Naviaux et Palmyre Françoise Philippe, se sont mariés à Winenne en 1901. C’est dans ce village que Marie épouse René Defesche le 10 mars 1933, puis Flore son frère Marius le 13 mars 1937. Si ces filiations se confirment, les enfants des deux couples ont les quatre mêmes grands-parents. On retrouve le prénom Marius chez le fils aîné attribué à René, né avant le mariage.
 
-Sources · [BE2](http://www.deulin.be/gen/dat1281.htm#1) · [BE6](http://www.deulin.be/gen/dat1281.htm#3) · [BE8](http://www.deulin.be/gen/dat1281.htm#8) · [BE14](http://www.deulin.be/gen/dat1281.htm#4) · [BE15](http://www.deulin.be/gen/dat1281.htm#5) · [BE24](http://www.deulin.be/gen/dat1282.htm#9) · [BE26](http://www.deulin.be/gen/dat1282.htm#13)
+Sources · [BE2](http://www.deulin.be/gen/dat1281.htm#1) · [BE6](http://www.deulin.be/gen/dat1281.htm#3) · [BE8](http://www.deulin.be/gen/dat1281.htm#8) · [BE14](http://www.deulin.be/gen/dat1281.htm#4) · [BE15](http://www.deulin.be/gen/dat1281.htm#5) · [BE24](http://www.deulin.be/gen/dat1282.htm#9) · [BE26](http://www.deulin.be/gen/dat1282.htm#13) · [BEN1](https://www.openarchieven.nl/abb:43c89798-16f0-2df4-f046-323ee7b05f74?lang=fr)
 
 ### Deux frères dans les Ardennes
 
@@ -6455,6 +6503,66 @@ Sources · [BE13](http://www.deulin.be/gen/dat616.htm#23) · [BE29](http://www.d
 La notice de Maria Alberte indique un mariage à Beauraing avec Joseph Jaspard en 1943. Elle décrit aussi une famille avec Gérard Joine. Parmi les enfants, la même suite de prénoms apparaît deux fois sous les noms Defesche et Joine. Le relevé ne permet pas de savoir s’il s’agit d’un seul Ernest Joseph Albert Ghislain. Les fiches de Francis, Joseph, Bernadette, Michel et Daniel restent accessibles depuis celle de Maria Alberte.
 
 Sources · [BE10](http://www.deulin.be/gen/dat83.htm#6) · [BE27](http://www.deulin.be/gen/dat1282.htm#18) · [BE28](http://www.deulin.be/gen/dat83.htm#7) · [BE43](http://www.deulin.be/gen/dat1282.htm#17)
+
+### Les quatre parents du mariage de Winenne
+
+À Winenne, le 1ᵉʳ juillet 1901, Adelin Isidore Naviaux épouse Palmyre Françoise Philippe. L’index du mariage nomme les parents du marié, Henri Joseph Naviaux et Marie Anastasie Joseph Nannan. Ceux de la mariée s’appellent Isidore Philippe et Adolphine Chirot. Dans les registres de naissance, les prénoms complets des deux époux reviennent quatre fois en six ans.
+
+Sources · [BEN1](https://www.openarchieven.nl/abb:43c89798-16f0-2df4-f046-323ee7b05f74?lang=fr) · [BE14](http://www.deulin.be/gen/dat1281.htm#4) · [BEN2](https://www.openarchieven.nl/abb:0adcb3a2-05be-8a6d-00b5-bb7247a2c950?lang=fr) · [BEN3](https://www.openarchieven.nl/abb:2cfeeaa7-1e8e-fe43-9135-5cb54194537c?lang=fr) · [BEN4](https://www.openarchieven.nl/abb:dc29eeee-084a-5940-17ee-b8e851bffae4?lang=fr) · [BEN5](https://www.openarchieven.nl/abb:7f675242-6754-231b-61d3-b5f28c725459?lang=fr)
+
+### Deux dates pour Marie Naviaux
+
+Les index de Winenne nomment Joseph en 1903, Marie en 1904, Marthe en 1907 et Reine en 1909. Les quatre notices nomment Adelin Isidore et Palmyre Françoise comme parents. Le relevé familial donne à Marie, épouse de René Defesche, une autre date de naissance, le 11 avril 1912. La Marie du 30 novembre 1904 pourrait être une sœur aînée. Pour savoir laquelle a épousé René, il faut lire le mariage du 10 mars 1933. La mention de 1904 reste à part.
+
+Sources · [BEN2](https://www.openarchieven.nl/abb:0adcb3a2-05be-8a6d-00b5-bb7247a2c950?lang=fr) · [BEN3](https://www.openarchieven.nl/abb:2cfeeaa7-1e8e-fe43-9135-5cb54194537c?lang=fr) · [BEN4](https://www.openarchieven.nl/abb:dc29eeee-084a-5940-17ee-b8e851bffae4?lang=fr) · [BEN5](https://www.openarchieven.nl/abb:7f675242-6754-231b-61d3-b5f28c725459?lang=fr) · [BE6](http://www.deulin.be/gen/dat1281.htm#3) · [BE14](http://www.deulin.be/gen/dat1281.htm#4)
+
+### Quatre enfants Lafontaine dans les mariages de 1907
+
+À Wanlin, les noms de Léopold Toussaint Lafontaine et d’Anne Joseph Poncelet reviennent auprès de quatre mariés. Léon épouse Agnès Marchant, Émile épouse Hubertine Matwitchouck et Léonie épouse François Côte. Jules, le père de Paul, est le quatrième. Pour Léon et Agnès, on trouve deux notices le 17 mars, l’une à Wanlin et l’autre à Philippeville, puis une troisième à Philippeville le 30. Les prénoms des deux mariés et de leurs parents permettent de suivre le couple.
+
+Sources · [BEN9](https://www.openarchieven.nl/abb:7e5774c6-1d06-1ffb-fd47-615ee122a7a7?lang=fr) · [BEN10](https://www.openarchieven.nl/abb:d0b41938-6e73-0f84-5ca0-c48ef2530677?lang=fr) · [BEN11](https://www.openarchieven.nl/abb:aa82aeb3-34a6-54f7-26d7-59f34f21b4f1?lang=fr) · [BEN12](https://www.openarchieven.nl/abb:24de67a6-dded-04e1-58c0-6427c2c0dff7?lang=fr) · [BEN13](https://www.openarchieven.nl/abb:b013fc48-37e6-9a0a-02b9-a01d53938cb8?lang=fr) · [BEN14](https://www.openarchieven.nl/abb:bf86ad34-91d6-14f5-b9d7-b34c10cb68ff?lang=fr) · [BEN15](https://www.openarchieven.nl/abb:5a5eea0e-0ca1-80e5-519f-ef649edc5171?lang=fr) · [BEN16](https://www.openarchieven.nl/abb:8a9d27e6-fdac-96bc-367a-fba3096e39da?lang=fr) · [BEN7](https://www.openarchieven.nl/abb:4115d446-e984-78e5-a71b-bd7e36989a6b?lang=fr) · [BEN8](https://www.openarchieven.nl/abb:a3e9f27b-da82-7035-d2c6-00e0d40cb3ee?lang=fr)
+
+### Le prénom qui manque le dimanche
+
+Le dimanche 17 novembre 1907, l’index associe Jules Joseph Lafontaine à Justine Françoise Herbiet. Le samedi 30, il ajoute Aline. Les deux notices nomment les mêmes parents. Le 17 pourrait être le jour de la publication des bans. Le 30 concorde avec le relevé familial. Deux ans plus tard, l’index de naissance de Paul redonne les trois prénoms de sa mère. L’index et le relevé concordent sur le 11 novembre 1909. Paul épousera Andrée Defesche, fille de Victor et d’Irma.
+
+Sources · [BEN7](https://www.openarchieven.nl/abb:4115d446-e984-78e5-a71b-bd7e36989a6b?lang=fr) · [BEN8](https://www.openarchieven.nl/abb:a3e9f27b-da82-7035-d2c6-00e0d40cb3ee?lang=fr) · [BEN6](https://www.openarchieven.nl/abb:133d4723-4c55-435e-ed72-eb10767a3a69?lang=fr) · [BE40](http://www.deulin.be/gen/dat1283.htm#2) · [BE12](http://www.deulin.be/gen/dat1283.htm#1) · [BEX8](https://www.openarchieven.nl/abb:3382882d-236b-b959-c04a-d0b2e698378d?lang=fr)
+
+### Deux Herbiet, deux couples de parents
+
+Joseph Héli Herbiet et Laure Marie Joseph Herbiet portent déjà le même nom quand ils se marient. Les entrées de Wanlin des 23 septembre et 5 octobre 1906 donnent Pierre Victor et Marie Hortense Davin pour parents de Joseph. Laure a les mêmes parents que Justine, Constant Joseph Herbiet et Marie Joseph Françoise Colot. L’index de 1910 associe au couple une fille, Louisa. Rien ici ne permet de préciser un éventuel cousinage des époux.
+
+Sources · [BEN17](https://www.openarchieven.nl/abb:dd23371a-dce8-a338-1d0d-952f0e513ef6?lang=fr) · [BEN18](https://www.openarchieven.nl/abb:814e7844-ff92-ecd4-7976-a13bce4c3d45?lang=fr) · [BEN19](https://www.openarchieven.nl/abb:596dc69e-4712-c616-8233-30d9d550f90e?lang=fr) · [BEN8](https://www.openarchieven.nl/abb:a3e9f27b-da82-7035-d2c6-00e0d40cb3ee?lang=fr)
+
+### Les noms des beaux-parents
+
+À Philippeville, l’index écrit Marchand pour le père d’Agnès le 17 mars et Marchant le 30. Le nom de la mère, Stéphanie Virginie Jamme, ne change pas. Pour Hubertine, les deux entrées de Wanlin donnent Maximilien Téophile Matwitchouck et Justine Joseph Bronze. Le mariage de Léonie réunit une autre famille, celle de Jean Baptiste Côte et de Louise Feret. Leurs noms figurent le 15 septembre à Villers-sur-Lesse et à Wanlin, puis le 28 à Wanlin.
+
+Sources · [BEN9](https://www.openarchieven.nl/abb:7e5774c6-1d06-1ffb-fd47-615ee122a7a7?lang=fr) · [BEN10](https://www.openarchieven.nl/abb:d0b41938-6e73-0f84-5ca0-c48ef2530677?lang=fr) · [BEN11](https://www.openarchieven.nl/abb:aa82aeb3-34a6-54f7-26d7-59f34f21b4f1?lang=fr) · [BEN12](https://www.openarchieven.nl/abb:24de67a6-dded-04e1-58c0-6427c2c0dff7?lang=fr) · [BEN13](https://www.openarchieven.nl/abb:b013fc48-37e6-9a0a-02b9-a01d53938cb8?lang=fr) · [BEN14](https://www.openarchieven.nl/abb:bf86ad34-91d6-14f5-b9d7-b34c10cb68ff?lang=fr) · [BEN15](https://www.openarchieven.nl/abb:5a5eea0e-0ca1-80e5-519f-ef649edc5171?lang=fr) · [BEN16](https://www.openarchieven.nl/abb:8a9d27e6-fdac-96bc-367a-fba3096e39da?lang=fr)
+
+### Un e entre Madeleine et Paul
+
+Dans l’index de Beauraing, Madeleine Marie Ghislaine est inscrite sous Godfroid en mars 1907 et Paul Henri Eugène Ghislain sous Godefroid en mai 1908. Dans les deux cas, on lit Désiré et Léonce Lepère. En 1906, leurs prénoms complets permettent de remonter aux parents de chacun. Pour Madeleine, future épouse de Paul Defesche, le relevé donne le 9 mars et l’index le 10. Le jour exact reste à vérifier dans l’acte.
+
+Sources · [BEN20](https://www.openarchieven.nl/abb:aec53595-ad9d-cdec-9dbf-32febe189579?lang=fr) · [BEN21](https://www.openarchieven.nl/abb:eb048b51-ddff-659f-633a-6cf86f2358ad?lang=fr) · [BEN22](https://www.openarchieven.nl/abb:4cba99c1-a8b6-9e08-34ba-bb455de749d2?lang=fr) · [BE39](http://www.deulin.be/gen/dat1283.htm#0) · [BE11](http://www.deulin.be/gen/dat1282.htm#24)
+
+### Après Irma, Emilia
+
+Onze jours après le mariage d’Irma Delisée avec Victor Defesche à Baronville, les noms de Léon Eugène Isidore Delisée et Léopoldine Marie Focant réapparaissent. Cette fois, la mariée s’appelle Emilia Julienne. Elle est associée à Charles Auguste Legrand le 10 décembre 1905 à Beauraing et à Baronville, puis le 8 janvier 1906 à Baronville. La mère de Charles s’appelle aussi Delisée. Son lien éventuel avec les deux sœurs reste inconnu.
+
+Sources · [BEX6](https://www.openarchieven.nl/abb:10c5d0b9-077b-117d-f276-2eb83581115a?lang=fr) · [BEN23](https://www.openarchieven.nl/abb:9a58f38c-eee5-de9f-a963-88c9859484f6?lang=fr) · [BEN24](https://www.openarchieven.nl/abb:eb145313-5216-8f62-6a4a-8cf3e214c21e?lang=fr) · [BEN25](https://www.openarchieven.nl/abb:23081f8f-995c-9de3-037b-75ffb5eb8f29?lang=fr)
+
+### Les enfants de Victor et de Maria
+
+À Winenne, le couple Victor Godefroid et Maria Léonie Julia Compère figure au mariage de septembre 1901. Leurs noms se retrouvent à la naissance d’Eugénie, de Félicie, de Marie Augustine et de Blanche. Les décès de Félicie et de Blanche citent à nouveau les deux parents. Marie Augustine, que le relevé donne pour épouse de Théodore Henin, serait ainsi la fille de Victor. À Beauraing, Madeleine est la fille de Désiré. La ressemblance des noms ne suffit pas à relier les deux pères.
+
+Sources · [BEN26](https://www.openarchieven.nl/abb:dcf501dd-367a-e04d-9b2f-ca5e25e17370?lang=fr) · [BEN27](https://www.openarchieven.nl/abb:d9efe6c5-7689-a711-ddfd-c2a7f974d44f?lang=fr) · [BEN28](https://www.openarchieven.nl/abb:5491841a-0859-53e2-d0bb-3df3d5030379?lang=fr) · [BEN29](https://www.openarchieven.nl/abb:d545d7aa-12cf-234c-02ce-7999dd9dd594?lang=fr) · [BEN30](https://www.openarchieven.nl/abb:ed91c8c2-5a36-6e81-87f6-6f59d976df28?lang=fr) · [BEN31](https://www.openarchieven.nl/abb:9eec7e18-575d-3c86-b4e7-f5c3fdfd9d9a?lang=fr) · [BEN32](https://www.openarchieven.nl/abb:24c4ec93-6965-03b4-9c86-8ff3bfe6a0ed?lang=fr) · [BE42](http://www.deulin.be/gen/dat1282.htm#14) · [BEN21](https://www.openarchieven.nl/abb:eb048b51-ddff-659f-633a-6cf86f2358ad?lang=fr)
+
+### Deux parentés encore à vérifier
+
+À Beauraing, l’index donne pour mère de Désiré une Victorine Harte. Celui du mariage de Léonie Françoise Godefroid en 1907 donne une Victorine Art. À Cerfontaine, en 1910, un Alphonse Lafontaine épouse Marie Côte. Les noms des deux pères et de la mère de Marie rappellent les noces de Wanlin, mais la mère d’Alphonse se prénomme Anne Marie, au lieu d’Anne Joseph. Les actes complets permettront de comparer les domiciles et les signatures. Les deux rapprochements restent en suspens.
+
+Sources · [BEN20](https://www.openarchieven.nl/abb:aec53595-ad9d-cdec-9dbf-32febe189579?lang=fr) · [BEN33](https://www.openarchieven.nl/abb:5fba4840-d58a-79bb-f637-b9cda2f96664?lang=fr) · [BEN34](https://www.openarchieven.nl/abb:b0ac98bd-4d27-1e7d-ecc2-b41d16457aeb?lang=fr) · [BEN16](https://www.openarchieven.nl/abb:8a9d27e6-fdac-96bc-367a-fba3096e39da?lang=fr) · [BEN8](https://www.openarchieven.nl/abb:a3e9f27b-da82-7035-d2c6-00e0d40cb3ee?lang=fr)
 
 ## [De Merlebach à Civray en 1939](https://racines.pieper.fr/#civray)
 
