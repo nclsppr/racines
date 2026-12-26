@@ -35,7 +35,7 @@ birth_refs = {1:['LV2','A'], 2:['LV1','A','G'], 3:['LV1','A'], 4:['PP1','H','B']
 death_refs = {2:['LV2','G','F'], 4:['H'], 5:['BR8','I','BR26','YFF1','YFF2'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
               9:['MD3','PP6','PP7'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
 
-birth_refs.update({10:['DU4','AN1','AN5','GNF','BR11'],11:['BR12'],22:['NK1','NK2','BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
+birth_refs.update({10:['DU4','AN1','AN5','JBV2','GNF','BR11'],11:['BR12','JBV4'],22:['NK1','NK2','BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 death_refs.update({10:['MH8'],11:['BR12','YFF4'],22:['NK1','NK2','NK3','KP2'],44:['KP4'],45:['KP5'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 
 marriage_refs.update({46:['SIE3'],183:['BG1','BG2','BG3','BG4'],367:['BG9','BG10','BG11','BG12'],732:['BG13','BG14','BG35','BG36'],734:['BG24','BG25'],1464:['BG15','BG16','BG32']})
@@ -519,15 +519,15 @@ for n in sorted(ppl):
     if n==10:
         event('BAPM','9 SEP 1897','Hamborn (Allemagne)',['DU4'])
         text_line(2,'NOTE','RBO 193, p. 403, n° 544. Wilhelm, fils de Christian Breyer et de Josephine Sabine Trunzler. Domicile des parents à Fahrn.')
-        occupation('Mineur',['AN1','AN5'],'5 JAN 1927','Merlebach')
-        event('NATU','5 JAN 1927',refs=['AN1','AN3','AN5'])
+        occupation('Mineur',['JBV2','AN1','AN5'],'5 JAN 1927','Merlebach')
+        event('NATU','5 JAN 1927',refs=['JBV1','JBV2','JBV5','AN1','AN3','AN5'])
         text_line(2,'NOTE','Décret BB/34/458, document 11. Dossier 15270 X 26, BB/11/9444.')
         raw('1 FAMS @F920001@')
     if n==11:
         raw('1 EVEN')
         raw('2 TYPE Réintégration dans la nationalité française')
         raw('2 DATE 5 JAN 1927')
-        cite(['AN2','AN4','AN6'],2)
+        cite(['JBV3','JBV4','JBV6','AN2','AN4','AN6'],2)
         text_line(2,'NOTE','Décret BB/34/458, document 8. Dossier 15270 X 26, BB/11/9444.')
     if n==6:
         association(930004,'Sœur possible',['MH10','LY51','LY9'])
@@ -1037,7 +1037,11 @@ for i,codes in {
     if i!=960364:relative_death_refs[i]=codes
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965735 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not birth) and not death)
+    if i==965744:
+        event('NATU','20 FEB 1923',refs=['JTR1','JTR2','JTR3'])
+        text_line(2,'NOTE','BB/34/450, document 40, feuille 5. Dossier 42240 X 14, BB/11/6503.')
+        event('RESI','20 FEB 1923','Jœuf',['JTR2','JTR3'])
     if i==965680:
         raw('1 EVEN')
         raw('2 TYPE Membre honoraire du Carnaval Club')
@@ -1152,11 +1156,11 @@ cite(['KP18','KUX48','KUX49','KUX15'])
 
 person(920001,'Juliette','BREYER','F',private=False)
 extra_unions(920001)
-event('BIRT','9 NOV 1924','Merlebach',['BR2','AN1','AN5'])
+event('BIRT','9 NOV 1924','Merlebach',['BR2','JBV2','AN1','AN5','JBV5'])
 event('DEAT','3 JUL 2008','Creutzwald',['BR7','EG8','BR36'])
 raw('1 FAMC @F920001@')
-text_line(1,'NOTE','La notice de Guillaume la nomme dans le décret de 1927. La notice ne nomme pas sa mère. Mariage à vérifier avec Marcel Lucas en 1946.')
-cite(['BR19','AN1','BR2'])
+text_line(1,'NOTE','La feuille 23 du décret du 5 janvier 1927 la donne pour fille de Guillaume, sans nommer sa mère. Mariage à vérifier avec Marcel Lucas en 1946.')
+cite(['BR19','JBV2','AN1','BR2'])
 
 person(920002,'Irène','LEYDINGER','F',private=False)
 event('BIRT','1 JUN 1926','Merlebach',['LY45','LY8'])
@@ -1407,7 +1411,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
         event('DIV','24 MAR 1795','Paris',['GOU51','GOU50','GOU45','GOU39'])
         text_line(2,'NOTE','4 germinal an III. La pièce de divorce est citée dans le mariage de Metz.')
     if f==968309:text_line(2,'NOTE','8 pluviôse an V.')
-    if f in (964239,964240):text_line(2,'NOTE','Mariage à confirmer sur le registre.')
+    if f in (964239,964240) or 964244<=f<=964252:text_line(2,'NOTE','Mariage à confirmer sur le registre.')
+    if f==964248:
+        text_line(1,'NOTE','Le décret de naturalisation nomme Pierre Émile comme fils de Georges. Le rattachement à Victorine reste à vérifier.')
+        cite(['JTR2','JTR4'])
     if f==964236:text_line(2,'NOTE','Mariage à confirmer sur le registre de Varsberg.')
     if f in (964231,964232):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. L’année est proposée par deux arbres.')
@@ -1441,7 +1448,7 @@ cite(['BT7'])
 raw('0 @F920001@ FAM')
 raw('1 HUSB @I10@')
 raw('1 CHIL @I920001@')
-cite(['AN1','AN5'])
+cite(['JBV2','AN1','AN5'])
 raw('0 @F920002@ FAM')
 raw('1 HUSB @I920003@')
 raw('1 WIFE @I920002@')

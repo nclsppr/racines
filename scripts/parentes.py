@@ -1340,6 +1340,53 @@ unions.extend([
 ])
 
 
+# Deux fils du ménage de Wehrden. Seule la branche de Johann Peter mène vers Joséphine.
+# Le décret de 1923 établit le lien de Georges à Pierre Émile. Le nom de la mère vient du relevé de Burg.
+BOUS_TR='Bous (Sarre)'
+DIFF_TR='Differten (Sarre)'
+FRW_TR='Friedrichweiler (Sarre)'
+people.extend([
+ (965736,336,True,'Nikolaus','TRUNTZLER','M',('13 JUL 1738',WE),('20 APR 1782',BOUS_TR),'','JGT2 JGT1 JGT3 TJ672','Dans le relevé de Kurt Grathwohl, Nikolaus et Johann Peter, l’ancêtre présumé de Joséphine, sont deux des huit enfants du couple de Wehrden. La parenté avec la branche de Bous reste à confirmer dans les registres.'),
+ (965737,None,False,'Katharina','AUGUSTIN','F',('2 MAY 1748',BOUS_TR),('3 AUG 1786',BOUS_TR),'','JGT3 JGT2 JGT4','Son mariage et son décès sont situés à Bous. L’arbre de Kurt Grathwohl donne pour parents Joes Georg Augustin et Margaretha Wilhelm.'),
+ (965738,964244,True,'Georg','TRUNTZLER','M',('24 SEP 1774',BOUS_TR),('9 DEC 1815',DIFF_TR),'','JGT4 JGT2 JGT3 JGT5','Le relevé place sa naissance à Bous, son mariage à Wadgassen et la naissance de son fils Johann à Differten.'),
+ (965739,None,False,'Katharina','HAHN','F',('1 MAY 1771',DIFF_TR),('11 JAN 1844',DIFF_TR),'','JGT5 JGT4 JGT6','L’arbre de Kurt Grathwohl donne la même localité pour sa naissance et son décès, à soixante-douze ans. Il y situe aussi la naissance de son fils Johann.'),
+ (965740,964245,True,'Johann','TRUNTZLER','M',('18 FEB 1802',DIFF_TR),('24 AUG 1880',''),'','JGT6 JGT4 JGT5 JTR4','Peter Burg écrit Johann Trunzler et donne Johanna Bersal pour mère de leur fils Nikolaus, mineur à Differten. Les dates de Johann viennent de l’arbre de Grathwohl.'),
+ (965741,None,False,'Johanna','BERSAL','F',('28 MAR 1815',DIFF_TR),('25 MAR 1887',''),'','JGT7 JGT6 JTR4','Johanna figure sous son nom de naissance dans la notice de sa belle-fille Anna Maria Lorson. Le relevé de Grathwohl situe son décès trois jours avant ses 72 ans.'),
+ (965742,964246,True,'Nikolaus','TRUNZLER','M',('14 JUN 1846',DIFF_TR),None,'Mineur','JTR4 JGT8 JGT9 JTR11 JTR9','À Differten, le relevé de Friedrichweiler le dit mineur. On retrouve en Moselle trois naissances en cherchant Nicolas Trunzler et Anne Marie Lorsong. L’année de naissance approximative du père, 1846, concorde.'),
+ (965743,None,False,'Anna Maria','LORSON','F',('28 JUN 1844',FRW_TR),('17 NOV 1917',''),'','JTR4 JGT9 JGT8 JTR11','Fille de Peter Lorson et de Barbara Lorson selon Peter Burg. Les recherches à Petite-Rosselle donnent à la mère des trois filles la forme Anne Marie Lorsong, avec un g final.'),
+ (965744,964247,True,'Georges','TRUNZLER','M',('10 JAN 1882',FRW_TR),None,'Mineur, ancien soldat de la Légion étrangère','JTR2 JTR1 JTR3 JTR4 JGT10 JGT8 JTR7','À Jœuf, Georges est naturalisé le 20 février 1923. La feuille le nomme « Geroges », rectifié en Georges dans le répertoire. Elle donne aussi la date et le lieu de naissance de son fils Pierre Émile. Les deux dates coïncident avec celles de Georg et de Peter Emil chez Peter Burg, qui indique le métier de mineur et le nom de sa femme. Le décret ne nomme ni ses parents ni son épouse.'),
+ (965745,964253,True,'Victorine','KREBS','F',('9 JAN 1888','Créhange'),None,'Domestique','JTR4 JTR10 JTR12 JTR8 JTR7','Viktorina dans le relevé de Friedrichweiler, domestique à Saint-Avold. La recherche par Jean Michel Krebs et Anne Lauer à Créhange retrouve une naissance en 1888. La date complète vient du relevé sarrois. Un arbre mentionne aussi un divorce, sans date vérifiée.'),
+ (965746,964248,True,'Nikolaus','TRUNZLER','M',('7 FEB 1910',''),None,'','JTR4 JTR2','Le relevé de Friedrichweiler le place avant Peter Emil. Seul ce dernier apparaît sur la feuille de 1923. L’absence de Nikolaus dans le décret ne renseigne pas sur son sort.'),
+ (965747,964248,True,'Pierre Émile','TRUNZLER','M',('13 MAR 1911',FRW_TR),None,'','JTR2 JTR3 JTR4','Le décret de 1923 établit qu’il est le fils de Georges. Le lien avec Victorine Krebs repose sur le relevé de Peter Burg. Sous le prénom Peter Emil, celui-ci indique un mariage le 19 août 1933 à Jœuf, puis un divorce le 30 octobre 1946 devant le tribunal de Briey. L’épouse reste à identifier.'),
+ (965748,964247,True,'Nikolaus','TRUNZLER','M',('19 NOV 1870',DIFF_TR),('1926',''),'','JTR4 JGT8','Il porte le prénom de son père. Le relevé de Friedrichweiler donne son mariage avec Maria Baltus en octobre 1895.'),
+ (965749,None,False,'Maria','BALTUS','F',('5 DEC 1867',FRW_TR),('1937',''),'','JTR4','Peter Burg la dit fille de Johann Baltus, mineur, et de Margarethe Ballas, de Friedrichweiler.'),
+ (965750,964247,True,'Barbara','TRUNZLER','F',('24 MAR 1872',DIFF_TR),('6 JUN 1872',''),'','JTR4 JGT8','Le relevé sarrois mentionne deux petites filles du même prénom dans la famille. Celle-ci meurt à deux mois.'),
+ (965751,964247,True,'Maria','TRUNZLER','F',('16 APR 1873',''),('6 APR 1874',''),'','JTR4 JGT8','Elle meurt dix jours avant son premier anniversaire selon Peter Burg. Une autre Maria naît en 1877.'),
+ (965752,964247,True,'Georg','TRUNTZLER','M',('10 JAN 1875',WA),('10 JUN 1876',WA),'','JGT11 JGT8 JGT10 JTR4','Kurt Grathwohl distingue deux Georg nés le 10 janvier, à sept ans d’écart. Le premier, mort à dix-sept mois, manque dans la liste des huit enfants de Peter Burg. Son existence reste à vérifier sur l’acte.'),
+ (965753,964247,True,'Marie','TRUNZLER','F',('15 JAN 1877','Petite-Rosselle'),('22 MAR 1935',FRW_TR),'','JTR11 JTR9 JTR4 JTR5','La recherche par les deux parents donne une Marie en 1877. Peter Burg situe la naissance de Maria à Saint-Charles-Haut, sur le territoire de Petite-Rosselle. Il précise que son mari était bûcheron.'),
+ (965754,None,False,'Johann','LORSON','M',('14 MAR 1869',FRW_TR),('16 DEC 1958',FRW_TR),'Bûcheron','JTR4','Le relevé nomme Wilhelm Lorson et Anna Maria Ahr comme parents, tout comme pour Johann Peter Lorson, mari de Barbe.'),
+ (965755,964247,True,'Barbe','TRUNZLER','F',('7 AUG 1879','Petite-Rosselle'),('9 AUG 1972',''),'','JTR11 JTR9 JTR4 JTR5','Barbara dans le relevé sarrois, née à Saint-Charles. Le relevé mosellan retrouve Barbe et Élisabeth la même année. Les deux actes restent à comparer.'),
+ (965756,None,False,'Johann Peter','LORSON','M',('16 FEB 1877',''),('2 SEP 1938',''),'Mineur et ouvrier forestier','JTR4','Il serait le frère cadet de Johann Lorson. Peter Burg donne les mêmes parents aux deux époux des sœurs Trunzler.'),
+ (965757,964247,True,'Élisabeth','TRUNZLER','F',('1879','Petite-Rosselle'),('20 APR 1881',''),'','JTR11 JTR9 JGT12 JTR4 JTR5','1879 dans les résultats de la recherche par les deux parents et chez Grathwohl. Peter Burg donne 1880 pour la naissance et le 20 avril 1881 pour le décès. Le rapprochement et l’année restent à vérifier.'),
+ (965758,964247,True,'Anna Maria','TRUNZLER','F',('1 FEB 1884',''),('25 APR 1959',''),'','JTR4 JGT8','Elle porte les prénoms de sa mère. Son mariage avec Johann Remark précède d’un an ceux de ses sœurs Marie et Barbe.'),
+ (965759,None,False,'Johann','REMARK','M',('20 JUL 1880',''),None,'','JTR4','Le relevé sarrois donne Peter Remark et Anna Burg comme parents.'),
+ (965760,None,False,'Jean Michel','KREBS','M',('ABT 1846',''),None,'','JTR12 JTR10 JTR4','Johann Michel dans le relevé de Friedrichweiler. L’année approchée vient du résultat de la recherche par Anne Lauer à Créhange en 1888.'),
+ (965761,None,False,'Anne','LAUER','F',None,None,'','JTR10 JTR4 JTR12','Peter Burg donne Anna Lauer pour mère de Viktorina. On retrouve Victorine en cherchant les deux parents sous leurs prénoms français.'),
+])
+unions.extend([
+ (964244,965736,965737,'15 FEB 1768',BOUS_TR,'JGT2 JGT3 JGT4'),
+ (964245,965738,965739,'13 JUL 1794',WA,'JGT4 JGT5 JGT6'),
+ (964246,965740,965741,'28 FEB 1840',None,'JGT6 JGT7 JTR4'),
+ (964247,965742,965743,'28 APR 1870',WA,'JTR4 JGT8 JGT9 JTR11'),
+ (964248,965744,965745,'20 FEB 1909',None,'JTR4 JTR7'),
+ (964249,965748,965749,'24 OCT 1895',None,'JTR4'),
+ (964250,965754,965753,'7 FEB 1907',None,'JTR4'),
+ (964251,965756,965755,'10 OCT 1907',None,'JTR4'),
+ (964252,965759,965758,'19 FEB 1906',None,'JTR4'),
+ (964253,965760,965761,None,None,'JTR4 JTR10 JTR12'),
+])
+
+
 import siewiller
 people.extend(siewiller.people)
 unions.extend(siewiller.unions)

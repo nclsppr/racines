@@ -18,20 +18,6 @@ La [notice de Marguerite publiée par Libra Memoria](https://www.libramemoria.co
 2. [Freyming-Merlebach, naissance n° 24 du 30 janvier 1928](https://www.freyming-merlebach.fr/Votre-mairie/Vos-demarches/Etat-Civil-Population-Elections/Naissances.html). Demander la copie intégrale avec les mentions marginales. Contrôler le mariage de 1952 pour lever une éventuelle homonymie.
 3. [Mairie de Freyming-Merlebach](https://www.freyming-merlebach.fr/), mariage n° 80 du 27 août 1952 à Merlebach. Relever les parents des deux époux, leurs métiers et leurs domiciles. Si des divergences apparaissent, conserver chaque forme du nom avec sa source.
 
-## Brouillon pour la naissance • Aucun envoi effectué
-
-Madame, Monsieur,
-
-Je recherche l’acte de naissance de ma grand-mère Marguerite Yvette Breyer, née le 30 janvier 1928. La table de Merlebach donne Marguerite Ivette Breyer, n° 24 (AD Moselle, 9 NUM /8E462, vue 257). Pourriez-vous m’indiquer comment recevoir une copie intégrale avec les mentions marginales ?
-
-Selon les documents familiaux, elle a épousé Friederic Guillaume Nicolas Pieper le 27 août 1952 à Merlebach. Elle est décédée le 16 octobre 1997 à Forbach.
-
-Je vous remercie pour votre aide.
-
-Nicolas Pieper
-
-[Adresse postale]
-
 ## Pourquoi retenir Guillaume Breyer et Marie Kupper comme parents probables
 
 Les recherches sur [Guillaume Breyer](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Guillaume+fnmo.1+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) et [Marie Kupper](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Marie+fnmo.1+ln.Kupper+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Guillaume+ln.Breyer&qrelatives=List) dans l’index français de l’état civil de MyHeritage affichent chacune un enfant né en 1928 et décédé en 1997. Les deux résultats peuvent provenir du même acte. Le nom de l’enfant reste masqué dans l’aperçu.
@@ -42,11 +28,19 @@ Le fichier national Insee de 1997 contient une seule ligne commençant par `BREY
 
 Le 5 janvier 1927, les Archives nationales enregistrent la naturalisation de [Guillaume Breyer, mineur à Merlebach](https://francearchives.gouv.fr/fr/facomponent/8904760c12d170b67cf650297efff856bfcf508d), et la réintégration de [Marie Breyer née Kupper](https://francearchives.gouv.fr/fr/facomponent/f60ea32cc637aa7f8fffa66df4f036dd7dcaffae). Les documents 11 et 8 du registre BB/34/458 renvoient tous deux au dossier **15270 X 26, cote BB/11/9444**. Les deux notices et les références des vues sont réunies dans [le dossier de famille](https://racines.pieper.fr/#decrets).
 
-La notice de Guillaume désigne sa fille Juliette, née le 9 novembre 1924. À la [vue 257 de la table des naissances de Merlebach](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257), Juliette précède Marguerite Ivette dans l’ordre alphabétique. Yvette est née un an après les décrets. Leur dossier ne permet donc pas, à lui seul, de lui attribuer ces parents.
+Sur [la feuille 23 du décret](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ062525_D-medium.jpg), la ligne de Guillaume, entre Vogt et David, désigne sa fille Juliette, née le 9 novembre 1924 à Merlebach. Sur [la feuille 13 de l’autre décret](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ062490_D-medium.jpg), Marie Kupper, femme Breyer, est domiciliée à Merlebach. [L’article premier](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ062478_D-medium.jpg) explique la réintégration de ces épouses. À la [vue 257 de la table des naissances de Merlebach](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257), Juliette précède Marguerite Ivette dans l’ordre alphabétique. Yvette est née un an après les décrets. Les décrets ne renseignent pas sur la filiation d’Yvette. Le contenu du dossier individuel reste à consulter.
 
 ## Remonter de Merlebach à Hamborn
 
 Le relevé des Archives nationales situe la naissance de Guillaume à Hamborn le 22 août 1897. Le [Stadtarchiv de Duisbourg](https://www.archive.nrw.de/en/node/12633) conserve les registres de l’état civil et leurs pièces justificatives. Chercher Guillaume sous le prénom Wilhelm, puis comparer les noms des parents à ceux de son mariage de 1920. Deux [modèles de demande](https://racines.pieper.fr/#demarches) permettent de demander le registre de Hamborn et le dossier de Pierrefitte-sur-Seine.
+
+## Une branche possible de Joséphine Sabine Trunzler
+
+Le [relevé de Wehrden](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=joes+nikolaus) fait de Johann Peter, né en 1732, et de Nikolaus, né en 1738, deux frères. La branche de Joséphine Sabine passerait par Johann Peter. Celle de Nikolaus mènerait à [Bous, Differten et Friedrichweiler](https://racines.pieper.fr/#wehrden1738). Ces premières générations demandent encore une vérification acte par acte.
+
+Les [relevés de Peter Burg](https://peter-burg.de/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-friedrichweiler-6) détaillent le foyer de Nikolaus Trunzler, mineur né en 1846, et d’Anna Maria Lorson. [La recherche à Petite-Rosselle](https://www.filae.com/search?ln=Trunzler&fln=Trunzler&ffn=Nicolas&mln=Lorsong&mfn=Anne+Marie&sy=1876&ey=1882&yf=5&lon=6.8606&lat=49.2079&gid=2987706&fc=PPL&di=2991627&ri=11071622&pn=Petite-Rosselle%2C+Moselle%2C+Grand+Est%2C+France&pf=1) retrouve trois filles sous la graphie Lorsong. L’année de naissance d’Élisabeth diffère d’un relevé à l’autre. [L’inventaire de Petite-Rosselle](https://mairie-petiterosselle.fr/wp-content/uploads/2025/04/Annexe-point-02-Projet_convention_PER.pdf#page=2) signale une liste des enfants de cinq quartiers, dont Ober Saint-Charles, de 1871 à mars 1893.
+
+Le [décret de naturalisation du 20 février 1923](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ051947_D-medium.jpg) établit le lien entre Georges, ancien soldat de la Légion étrangère habitant Jœuf, et son fils Pierre Émile. Le père et le fils sont nés à Friedrichweiler les 10 janvier 1882 et 13 mars 1911. Le [répertoire, p. 263](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057653#page=263) renvoie au dossier **42240 X 14, BB/11/6503**. À confronter au mariage de Pierre Émile que Peter Burg situe à Jœuf le 19 août 1933 pour vérifier le nom de sa mère.
 
 ## Homonymes et indices locaux
 

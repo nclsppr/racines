@@ -260,6 +260,8 @@
 2 CONC e ans plus tard, elle épouse l’oncle de Micheline, Willy. Ils auront quatre enfants. Le 26 octobre 1988, au lendemain du décès de Willy, une entreprise de couverture est enregistrée à son nom, rue de Forbach. Elle ferme le 31 mar
 2 CONC s 1993. Yvette meurt à Forbach le 16 octobre 1997, à 69 ans. Le fichier national des décès de 1997 ne compte qu’une entrée Breyer, la sienne. Pour cette année et cette ville, la recherche sur Marie Kupper et son époux Guillaum
 2 CONC e Breyer retrouve une mère dans un relevé de décès. MyHeritage retrouve aussi Yvette par le nom de Marie. La filiation est très probable. L’acte n° 379 permettrait de lire les noms des deux parents.
+1 SOUR @SJBV2@
+1 SOUR @SJBV4@
 1 SOUR @SYFF1@
 1 SOUR @SYFF2@
 1 SOUR @SYFF3@
@@ -602,6 +604,7 @@
 2 SOUR @SDU4@
 2 SOUR @SAN1@
 2 SOUR @SAN5@
+2 SOUR @SJBV2@
 2 SOUR @SGNF@
 2 SOUR @SBR11@
 1 DEAT
@@ -615,10 +618,14 @@
 1 OCCU Mineur
 2 DATE 5 JAN 1927
 2 PLAC Merlebach
+2 SOUR @SJBV2@
 2 SOUR @SAN1@
 2 SOUR @SAN5@
 1 NATU
 2 DATE 5 JAN 1927
+2 SOUR @SJBV1@
+2 SOUR @SJBV2@
+2 SOUR @SJBV5@
 2 SOUR @SAN1@
 2 SOUR @SAN3@
 2 SOUR @SAN5@
@@ -635,11 +642,15 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Wilhelm naît le 22 août 1897 et reçoit le baptême le 9 septembre à Saint-Jean de Hamborn. L’inscription n° 544 le dit fils de Christian Breyer, mineur originaire de Holz près de Sarrebruck, et de Josephine Sabine Trunzler. Ses p
 2 CONC arents habitent Fahrn. En juin 1918, une liste de pertes de l’armée allemande cite Wilhelm Breyer, né un 22 août à Hamborn, légèrement blessé. Les Archives nationales donnent la même date et le même lieu de naissance à Guilla
-2 CONC ume, mineur à Merlebach, naturalisé le 5 janvier 1927. Son dossier 15270 X 26 est aussi celui de Marie Kupper. Le décret nomme sa fille Juliette, née le 9 novembre 1924. Le nom de Guillaume associé à celui de Marie Kupper permet d
-2 CONC e retrouver une mention de la mère en 1997 à Forbach, l’année du décès d’Yvette. Le lien avec Yvette reste à confirmer sur l’acte. Le décès de Guillaume en 1940 est une indication de MyHeritage à vérifier. En 1936, la pre
-2 CONC sse attribue deux prix de colombophilie à un Guillaume Breyer de Merlebach. L’année suivante, un Guillaume Breyer habite au 39 rue Longue et siège au comité de l’Œuvre des vieux militaires. Les chroniques ne donnent pas sa dat
-2 CONC e de naissance. En 1930, une moto est à vendre chez un Guillaume Breyer de la rue Longue. Au palmarès de 1936, Guillaume Breyer reçoit 28 francs pour le vol de Moulins dans la catégorie des pigeons adultes. En 1938, L’Avenir récom
-2 CONC pense un colombophile de ce nom pour trois prix en 1937.
+2 CONC ume, mineur à Merlebach, naturalisé le 5 janvier 1927. Son dossier 15270 X 26 est aussi celui de Marie Kupper. Sur la feuille 23, entre Vogt et David, le décret nomme aussi sa fille Juliette, née à Merlebach le 9 novembre 1924. Le n
+2 CONC om de Guillaume associé à celui de Marie Kupper permet de retrouver une mention de la mère en 1997 à Forbach, l’année du décès d’Yvette. Le lien avec Yvette reste à confirmer sur l’acte. Le décès de Guillaume en 1940 es
+2 CONC t une indication de MyHeritage à vérifier. En 1936, la presse attribue deux prix de colombophilie à un Guillaume Breyer de Merlebach. L’année suivante, un Guillaume Breyer habite au 39 rue Longue et siège au comité de l’Œuvr
+2 CONC e des vieux militaires. Les chroniques ne donnent pas sa date de naissance. En 1930, une moto est à vendre chez un Guillaume Breyer de la rue Longue. Au palmarès de 1936, Guillaume Breyer reçoit 28 francs pour le vol de Moulins dans l
+2 CONC a catégorie des pigeons adultes. En 1938, L’Avenir récompense un colombophile de ce nom pour trois prix en 1937.
+1 SOUR @SJBV2@
+1 SOUR @SJBV1@
+1 SOUR @SJBV5@
+1 SOUR @SJBV4@
 1 SOUR @SYKM21@
 1 SOUR @SYKM1@
 1 SOUR @SYKM2@
@@ -702,6 +713,7 @@
 2 DATE 14 MAY 1899
 2 PLAC Merlebach
 2 SOUR @SBR12@
+2 SOUR @SJBV4@
 1 DEAT
 2 DATE 4 JUN 1971
 2 PLAC Freyming-Merlebach
@@ -710,6 +722,9 @@
 1 EVEN
 2 TYPE Réintégration dans la nationalité française
 2 DATE 5 JAN 1927
+2 SOUR @SJBV3@
+2 SOUR @SJBV4@
+2 SOUR @SJBV6@
 2 SOUR @SAN2@
 2 SOUR @SAN4@
 2 SOUR @SAN6@
@@ -717,12 +732,16 @@
 1 FAMC @F11@
 1 FAMS @F5@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
-1 NOTE Maria dans son acte de naissance, Marie à son mariage. Le décret de réintégration du 5 janvier 1927, publié en janvier au Journal officiel, la donne comme épouse Breyer à Merlebach, avec sa date de naissance exacte. Le numéro 152
-2 CONC 70 X 26 est commun aux deux époux. La date de son décès vient de la marge de l’acte de naissance. Dans les décès de 1997 à Forbach, la recherche par son nom et celui de son époux retrouve Marie dans le rôle de mère. Yvette es
-2 CONC t la seule Breyer du fichier national des décès de cette année. Son acte de décès reste à lire pour confirmer cette filiation. Les journaux de juillet 1937 parlent de six enfants adultes à la mort d’Anne. Le relevé familial e
-2 CONC n nomme cinq. Le sixième serait Jean, né à Merlebach le 26 octobre 1908. La recherche par les deux parents et son épouse Joséphine Marie Adt retrouve son mariage, célébré à Freyming en 1934. En 1934, le 39 rue Longue sert de poi
-2 CONC nt d’inscription à Paul Kupper. L’adresse se retrouve dans un avis concernant Guillaume Breyer en 1937. Le rapprochement ne suffit pas à prouver une cohabitation. Sa sœur Julie épouse Jacques Albrecht, restaurateur à Saint-Avold
-2 CONC . Leur petit-fils Jean-Jacques décrit les métiers de Jacques et le foyer de son fils, pompier à Saint-Avold.
+1 NOTE Maria dans son acte de naissance, Marie à son mariage. Sur la feuille 13 du décret, le nom de naissance vient en premier, « Kupper (Marie), femme Breyer ». Le décret de réintégration du 5 janvier 1927, publié en janvier au Journa
+2 CONC l officiel, la donne comme épouse Breyer à Merlebach, avec sa date de naissance exacte. Le numéro 15270 X 26 est commun aux deux époux. La date de son décès vient de la marge de l’acte de naissance. Dans les décès de 1997 à Fo
+2 CONC rbach, la recherche par son nom et celui de son époux retrouve Marie dans le rôle de mère. Yvette est la seule Breyer du fichier national des décès de cette année. Son acte de décès reste à lire pour confirmer cette filiation. L
+2 CONC es journaux de juillet 1937 parlent de six enfants adultes à la mort d’Anne. Le relevé familial en nomme cinq. Le sixième serait Jean, né à Merlebach le 26 octobre 1908. La recherche par les deux parents et son épouse Joséphin
+2 CONC e Marie Adt retrouve son mariage, célébré à Freyming en 1934. En 1934, le 39 rue Longue sert de point d’inscription à Paul Kupper. L’adresse se retrouve dans un avis concernant Guillaume Breyer en 1937. Le rapprochement ne suffi
+2 CONC t pas à prouver une cohabitation. Sa sœur Julie épouse Jacques Albrecht, restaurateur à Saint-Avold. Leur petit-fils Jean-Jacques décrit les métiers de Jacques et le foyer de son fils, pompier à Saint-Avold.
+1 SOUR @SJBV4@
+1 SOUR @SJBV3@
+1 SOUR @SJBV6@
+1 SOUR @SJBV2@
 1 SOUR @SYKM31@
 1 SOUR @SYKM33@
 1 SOUR @SYKM3@
@@ -1301,6 +1320,10 @@
 1 NOTE Le baptême de Wilhelm à Hamborn nomme sa mère Josephine Sabine Trunzler et la dit originaire de Wadgassen, dans le secteur de Sarrelouis. Le second prénom peut aussi se lire Sabina. C’est aussi la graphie des relevés de Moselle e
 2 CONC t du Limbourg. Des recueils allemands écrivent Truntzler. Le lieu de décès est donné comme Emmersweiler chez Jacobs et Emweiler chez Grathwohl. Il reste à identifier. Cinquième des huit enfants recensés de Paul Truntzler et de Mar
 2 CONC garetha Karolina Forster. Son frère Nikolaus naît dix-huit jours après la mort de leur père.
+1 SOUR @SJGT1@
+1 SOUR @SJGT2@
+1 SOUR @SJTR2@
+1 SOUR @SJTR4@
 1 SOUR @SKG9@
 1 SOUR @SSF4082@
 1 SOUR @SSF4084@
@@ -7450,6 +7473,8 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Joes Petrus chez Jacobs. Le mariage est situé vers 1758 dans l’index de Berus et en 1759 dans le relevé de Jacobs.
+1 SOUR @SJGT1@
+1 SOUR @SJGT2@
 1 SOUR @STJ336@
 1 SOUR @STJ168@
 1 SOUR @SSB1@
@@ -10888,6 +10913,8 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Joes Nikolaus chez Jacobs. Le relevé place le décès des deux conjoints au cours du même automne.
+1 SOUR @SJGT1@
+1 SOUR @SJGT2@
 1 SOUR @STJ1344@
 1 SOUR @STJ672@
 1 SOUR @STJ336@
@@ -10907,6 +10934,8 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Martin selon Jacobs et l’index de Berus. La variante Merling dans l’index de Bous reste à éclaircir.
+1 SOUR @SJGT1@
+1 SOUR @SJGT2@
 1 SOUR @STJ672@
 1 SOUR @SSB1@
 1 SOUR @SSB2@
@@ -47196,6 +47225,578 @@
 1 NOTE Un décès d’Eugène, né en 1938, se retrouve en cherchant Eugène Kupper et Catherine Walczak comme parents. L’année correspond à celle du défunt de Sarreguemines, acte n° 244. Sa filiation reste à vérifier.
 1 SOUR @SKUX54@
 1 SOUR @SKUX40@
+0 @I965736@ INDI
+1 NAME Nikolaus /TRUNTZLER/
+2 GIVN Nikolaus
+2 SURN TRUNTZLER
+1 SEX M
+1 BIRT
+2 DATE 13 JUL 1738
+2 PLAC Wehrden, Sarre, Allemagne
+2 SOUR @SJGT2@
+2 SOUR @SJGT1@
+2 SOUR @SJGT3@
+2 SOUR @STJ672@
+1 DEAT
+2 DATE 20 APR 1782
+2 PLAC Bous, Sarre, Allemagne
+2 SOUR @SJGT2@
+2 SOUR @SJGT1@
+2 SOUR @SJGT3@
+2 SOUR @STJ672@
+1 FAMC @F336@
+2 STAT challenged
+1 FAMS @F964244@
+1 NOTE Dans le relevé de Kurt Grathwohl, Nikolaus et Johann Peter, l’ancêtre présumé de Joséphine, sont deux des huit enfants du couple de Wehrden. La parenté avec la branche de Bous reste à confirmer dans les registres.
+1 SOUR @SJGT2@
+1 SOUR @SJGT1@
+1 SOUR @SJGT3@
+1 SOUR @STJ672@
+0 @I965737@ INDI
+1 NAME Katharina /AUGUSTIN/
+2 GIVN Katharina
+2 SURN AUGUSTIN
+1 SEX F
+1 BIRT
+2 DATE 2 MAY 1748
+2 PLAC Bous, Sarre, Allemagne
+2 SOUR @SJGT3@
+2 SOUR @SJGT2@
+2 SOUR @SJGT4@
+1 DEAT
+2 DATE 3 AUG 1786
+2 PLAC Bous, Sarre, Allemagne
+2 SOUR @SJGT3@
+2 SOUR @SJGT2@
+2 SOUR @SJGT4@
+1 FAMS @F964244@
+1 NOTE Son mariage et son décès sont situés à Bous. L’arbre de Kurt Grathwohl donne pour parents Joes Georg Augustin et Margaretha Wilhelm.
+1 SOUR @SJGT3@
+1 SOUR @SJGT2@
+1 SOUR @SJGT4@
+0 @I965738@ INDI
+1 NAME Georg /TRUNTZLER/
+2 GIVN Georg
+2 SURN TRUNTZLER
+1 SEX M
+1 BIRT
+2 DATE 24 SEP 1774
+2 PLAC Bous, Sarre, Allemagne
+2 SOUR @SJGT4@
+2 SOUR @SJGT2@
+2 SOUR @SJGT3@
+2 SOUR @SJGT5@
+1 DEAT
+2 DATE 9 DEC 1815
+2 PLAC Differten, Sarre, Allemagne
+2 SOUR @SJGT4@
+2 SOUR @SJGT2@
+2 SOUR @SJGT3@
+2 SOUR @SJGT5@
+1 FAMC @F964244@
+2 STAT challenged
+1 FAMS @F964245@
+1 NOTE Le relevé place sa naissance à Bous, son mariage à Wadgassen et la naissance de son fils Johann à Differten.
+1 SOUR @SJGT4@
+1 SOUR @SJGT2@
+1 SOUR @SJGT3@
+1 SOUR @SJGT5@
+0 @I965739@ INDI
+1 NAME Katharina /HAHN/
+2 GIVN Katharina
+2 SURN HAHN
+1 SEX F
+1 BIRT
+2 DATE 1 MAY 1771
+2 PLAC Differten, Sarre, Allemagne
+2 SOUR @SJGT5@
+2 SOUR @SJGT4@
+2 SOUR @SJGT6@
+1 DEAT
+2 DATE 11 JAN 1844
+2 PLAC Differten, Sarre, Allemagne
+2 SOUR @SJGT5@
+2 SOUR @SJGT4@
+2 SOUR @SJGT6@
+1 FAMS @F964245@
+1 NOTE L’arbre de Kurt Grathwohl donne la même localité pour sa naissance et son décès, à soixante-douze ans. Il y situe aussi la naissance de son fils Johann.
+1 SOUR @SJGT5@
+1 SOUR @SJGT4@
+1 SOUR @SJGT6@
+0 @I965740@ INDI
+1 NAME Johann /TRUNTZLER/
+2 GIVN Johann
+2 SURN TRUNTZLER
+1 SEX M
+1 BIRT
+2 DATE 18 FEB 1802
+2 PLAC Differten, Sarre, Allemagne
+2 SOUR @SJGT6@
+2 SOUR @SJGT4@
+2 SOUR @SJGT5@
+2 SOUR @SJTR4@
+1 DEAT
+2 DATE 24 AUG 1880
+2 SOUR @SJGT6@
+2 SOUR @SJGT4@
+2 SOUR @SJGT5@
+2 SOUR @SJTR4@
+1 FAMC @F964245@
+2 STAT challenged
+1 FAMS @F964246@
+1 NOTE Peter Burg écrit Johann Trunzler et donne Johanna Bersal pour mère de leur fils Nikolaus, mineur à Differten. Les dates de Johann viennent de l’arbre de Grathwohl.
+1 SOUR @SJGT6@
+1 SOUR @SJGT4@
+1 SOUR @SJGT5@
+1 SOUR @SJTR4@
+0 @I965741@ INDI
+1 NAME Johanna /BERSAL/
+2 GIVN Johanna
+2 SURN BERSAL
+1 SEX F
+1 BIRT
+2 DATE 28 MAR 1815
+2 PLAC Differten, Sarre, Allemagne
+2 SOUR @SJGT7@
+2 SOUR @SJGT6@
+2 SOUR @SJTR4@
+1 DEAT
+2 DATE 25 MAR 1887
+2 SOUR @SJGT7@
+2 SOUR @SJGT6@
+2 SOUR @SJTR4@
+1 FAMS @F964246@
+1 NOTE Johanna figure sous son nom de naissance dans la notice de sa belle-fille Anna Maria Lorson. Le relevé de Grathwohl situe son décès trois jours avant ses 72 ans.
+1 SOUR @SJGT7@
+1 SOUR @SJGT6@
+1 SOUR @SJTR4@
+0 @I965742@ INDI
+1 NAME Nikolaus /TRUNZLER/
+2 GIVN Nikolaus
+2 SURN TRUNZLER
+1 SEX M
+1 BIRT
+2 DATE 14 JUN 1846
+2 PLAC Differten, Sarre, Allemagne
+2 SOUR @SJTR4@
+2 SOUR @SJGT8@
+2 SOUR @SJGT9@
+2 SOUR @SJTR11@
+2 SOUR @SJTR9@
+1 OCCU Mineur
+2 SOUR @SJTR4@
+2 SOUR @SJGT8@
+2 SOUR @SJGT9@
+2 SOUR @SJTR11@
+2 SOUR @SJTR9@
+1 FAMC @F964246@
+2 STAT challenged
+1 FAMS @F964247@
+1 NOTE À Differten, le relevé de Friedrichweiler le dit mineur. On retrouve en Moselle trois naissances en cherchant Nicolas Trunzler et Anne Marie Lorsong. L’année de naissance approximative du père, 1846, concorde.
+1 SOUR @SJTR4@
+1 SOUR @SJGT8@
+1 SOUR @SJGT9@
+1 SOUR @SJTR11@
+1 SOUR @SJTR9@
+0 @I965743@ INDI
+1 NAME Anna Maria /LORSON/
+2 GIVN Anna Maria
+2 SURN LORSON
+1 SEX F
+1 BIRT
+2 DATE 28 JUN 1844
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR4@
+2 SOUR @SJGT9@
+2 SOUR @SJGT8@
+2 SOUR @SJTR11@
+1 DEAT
+2 DATE 17 NOV 1917
+2 SOUR @SJTR4@
+2 SOUR @SJGT9@
+2 SOUR @SJGT8@
+2 SOUR @SJTR11@
+1 FAMS @F964247@
+1 NOTE Fille de Peter Lorson et de Barbara Lorson selon Peter Burg. Les recherches à Petite-Rosselle donnent à la mère des trois filles la forme Anne Marie Lorsong, avec un g final.
+1 SOUR @SJTR4@
+1 SOUR @SJGT9@
+1 SOUR @SJGT8@
+1 SOUR @SJTR11@
+0 @I965744@ INDI
+1 NAME Georges /TRUNZLER/
+2 GIVN Georges
+2 SURN TRUNZLER
+1 SEX M
+1 NATU
+2 DATE 20 FEB 1923
+2 SOUR @SJTR1@
+2 SOUR @SJTR2@
+2 SOUR @SJTR3@
+2 NOTE BB/34/450, document 40, feuille 5. Dossier 42240 X 14, BB/11/6503.
+1 RESI
+2 DATE 20 FEB 1923
+2 PLAC Jœuf
+2 SOUR @SJTR2@
+2 SOUR @SJTR3@
+1 BIRT
+2 DATE 10 JAN 1882
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR2@
+2 SOUR @SJTR1@
+2 SOUR @SJTR3@
+2 SOUR @SJTR4@
+2 SOUR @SJGT10@
+2 SOUR @SJGT8@
+2 SOUR @SJTR7@
+1 OCCU Mineur, ancien soldat de la Légion étrangère
+2 SOUR @SJTR2@
+2 SOUR @SJTR1@
+2 SOUR @SJTR3@
+2 SOUR @SJTR4@
+2 SOUR @SJGT10@
+2 SOUR @SJGT8@
+2 SOUR @SJTR7@
+1 FAMC @F964247@
+2 STAT challenged
+1 FAMS @F964248@
+1 NOTE À Jœuf, Georges est naturalisé le 20 février 1923. La feuille le nomme « Geroges », rectifié en Georges dans le répertoire. Elle donne aussi la date et le lieu de naissance de son fils Pierre Émile. Les deux dates coïncident av
+2 CONC ec celles de Georg et de Peter Emil chez Peter Burg, qui indique le métier de mineur et le nom de sa femme. Le décret ne nomme ni ses parents ni son épouse.
+1 SOUR @SJTR2@
+1 SOUR @SJTR1@
+1 SOUR @SJTR3@
+1 SOUR @SJTR4@
+1 SOUR @SJGT10@
+1 SOUR @SJGT8@
+1 SOUR @SJTR7@
+0 @I965745@ INDI
+1 NAME Victorine /KREBS/
+2 GIVN Victorine
+2 SURN KREBS
+1 SEX F
+1 BIRT
+2 DATE 9 JAN 1888
+2 PLAC Créhange
+2 SOUR @SJTR4@
+2 SOUR @SJTR10@
+2 SOUR @SJTR12@
+2 SOUR @SJTR8@
+2 SOUR @SJTR7@
+1 OCCU Domestique
+2 SOUR @SJTR4@
+2 SOUR @SJTR10@
+2 SOUR @SJTR12@
+2 SOUR @SJTR8@
+2 SOUR @SJTR7@
+1 FAMC @F964253@
+2 STAT challenged
+1 FAMS @F964248@
+1 NOTE Viktorina dans le relevé de Friedrichweiler, domestique à Saint-Avold. La recherche par Jean Michel Krebs et Anne Lauer à Créhange retrouve une naissance en 1888. La date complète vient du relevé sarrois. Un arbre mentionne aussi u
+2 CONC n divorce, sans date vérifiée.
+1 SOUR @SJTR4@
+1 SOUR @SJTR10@
+1 SOUR @SJTR12@
+1 SOUR @SJTR8@
+1 SOUR @SJTR7@
+0 @I965746@ INDI
+1 NAME Nikolaus /TRUNZLER/
+2 GIVN Nikolaus
+2 SURN TRUNZLER
+1 SEX M
+1 BIRT
+2 DATE 7 FEB 1910
+2 SOUR @SJTR4@
+2 SOUR @SJTR2@
+1 FAMC @F964248@
+2 STAT challenged
+1 NOTE Le relevé de Friedrichweiler le place avant Peter Emil. Seul ce dernier apparaît sur la feuille de 1923. L’absence de Nikolaus dans le décret ne renseigne pas sur son sort.
+1 SOUR @SJTR4@
+1 SOUR @SJTR2@
+0 @I965747@ INDI
+1 NAME Pierre Émile /TRUNZLER/
+2 GIVN Pierre Émile
+2 SURN TRUNZLER
+1 SEX M
+1 BIRT
+2 DATE 13 MAR 1911
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR2@
+2 SOUR @SJTR3@
+2 SOUR @SJTR4@
+1 FAMC @F964248@
+2 STAT challenged
+1 NOTE Le décret de 1923 établit qu’il est le fils de Georges. Le lien avec Victorine Krebs repose sur le relevé de Peter Burg. Sous le prénom Peter Emil, celui-ci indique un mariage le 19 août 1933 à Jœuf, puis un divorce le 30 octobr
+2 CONC e 1946 devant le tribunal de Briey. L’épouse reste à identifier.
+1 SOUR @SJTR2@
+1 SOUR @SJTR3@
+1 SOUR @SJTR4@
+0 @I965748@ INDI
+1 NAME Nikolaus /TRUNZLER/
+2 GIVN Nikolaus
+2 SURN TRUNZLER
+1 SEX M
+1 BIRT
+2 DATE 19 NOV 1870
+2 PLAC Differten, Sarre, Allemagne
+2 SOUR @SJTR4@
+2 SOUR @SJGT8@
+1 DEAT
+2 DATE 1926
+2 SOUR @SJTR4@
+2 SOUR @SJGT8@
+1 FAMC @F964247@
+2 STAT challenged
+1 FAMS @F964249@
+1 NOTE Il porte le prénom de son père. Le relevé de Friedrichweiler donne son mariage avec Maria Baltus en octobre 1895.
+1 SOUR @SJTR4@
+1 SOUR @SJGT8@
+0 @I965749@ INDI
+1 NAME Maria /BALTUS/
+2 GIVN Maria
+2 SURN BALTUS
+1 SEX F
+1 BIRT
+2 DATE 5 DEC 1867
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR4@
+1 DEAT
+2 DATE 1937
+2 SOUR @SJTR4@
+1 FAMS @F964249@
+1 NOTE Peter Burg la dit fille de Johann Baltus, mineur, et de Margarethe Ballas, de Friedrichweiler.
+1 SOUR @SJTR4@
+0 @I965750@ INDI
+1 NAME Barbara /TRUNZLER/
+2 GIVN Barbara
+2 SURN TRUNZLER
+1 SEX F
+1 BIRT
+2 DATE 24 MAR 1872
+2 PLAC Differten, Sarre, Allemagne
+2 SOUR @SJTR4@
+2 SOUR @SJGT8@
+1 DEAT
+2 DATE 6 JUN 1872
+2 SOUR @SJTR4@
+2 SOUR @SJGT8@
+1 FAMC @F964247@
+2 STAT challenged
+1 NOTE Le relevé sarrois mentionne deux petites filles du même prénom dans la famille. Celle-ci meurt à deux mois.
+1 SOUR @SJTR4@
+1 SOUR @SJGT8@
+0 @I965751@ INDI
+1 NAME Maria /TRUNZLER/
+2 GIVN Maria
+2 SURN TRUNZLER
+1 SEX F
+1 BIRT
+2 DATE 16 APR 1873
+2 SOUR @SJTR4@
+2 SOUR @SJGT8@
+1 DEAT
+2 DATE 6 APR 1874
+2 SOUR @SJTR4@
+2 SOUR @SJGT8@
+1 FAMC @F964247@
+2 STAT challenged
+1 NOTE Elle meurt dix jours avant son premier anniversaire selon Peter Burg. Une autre Maria naît en 1877.
+1 SOUR @SJTR4@
+1 SOUR @SJGT8@
+0 @I965752@ INDI
+1 NAME Georg /TRUNTZLER/
+2 GIVN Georg
+2 SURN TRUNTZLER
+1 SEX M
+1 BIRT
+2 DATE 10 JAN 1875
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SJGT11@
+2 SOUR @SJGT8@
+2 SOUR @SJGT10@
+2 SOUR @SJTR4@
+1 DEAT
+2 DATE 10 JUN 1876
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SJGT11@
+2 SOUR @SJGT8@
+2 SOUR @SJGT10@
+2 SOUR @SJTR4@
+1 FAMC @F964247@
+2 STAT challenged
+1 NOTE Kurt Grathwohl distingue deux Georg nés le 10 janvier, à sept ans d’écart. Le premier, mort à dix-sept mois, manque dans la liste des huit enfants de Peter Burg. Son existence reste à vérifier sur l’acte.
+1 SOUR @SJGT11@
+1 SOUR @SJGT8@
+1 SOUR @SJGT10@
+1 SOUR @SJTR4@
+0 @I965753@ INDI
+1 NAME Marie /TRUNZLER/
+2 GIVN Marie
+2 SURN TRUNZLER
+1 SEX F
+1 BIRT
+2 DATE 15 JAN 1877
+2 PLAC Petite-Rosselle
+2 SOUR @SJTR11@
+2 SOUR @SJTR9@
+2 SOUR @SJTR4@
+2 SOUR @SJTR5@
+1 DEAT
+2 DATE 22 MAR 1935
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR11@
+2 SOUR @SJTR9@
+2 SOUR @SJTR4@
+2 SOUR @SJTR5@
+1 FAMC @F964247@
+2 STAT challenged
+1 FAMS @F964250@
+1 NOTE La recherche par les deux parents donne une Marie en 1877. Peter Burg situe la naissance de Maria à Saint-Charles-Haut, sur le territoire de Petite-Rosselle. Il précise que son mari était bûcheron.
+1 SOUR @SJTR11@
+1 SOUR @SJTR9@
+1 SOUR @SJTR4@
+1 SOUR @SJTR5@
+0 @I965754@ INDI
+1 NAME Johann /LORSON/
+2 GIVN Johann
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 14 MAR 1869
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR4@
+1 DEAT
+2 DATE 16 DEC 1958
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR4@
+1 OCCU Bûcheron
+2 SOUR @SJTR4@
+1 FAMS @F964250@
+1 NOTE Le relevé nomme Wilhelm Lorson et Anna Maria Ahr comme parents, tout comme pour Johann Peter Lorson, mari de Barbe.
+1 SOUR @SJTR4@
+0 @I965755@ INDI
+1 NAME Barbe /TRUNZLER/
+2 GIVN Barbe
+2 SURN TRUNZLER
+1 SEX F
+1 BIRT
+2 DATE 7 AUG 1879
+2 PLAC Petite-Rosselle
+2 SOUR @SJTR11@
+2 SOUR @SJTR9@
+2 SOUR @SJTR4@
+2 SOUR @SJTR5@
+1 DEAT
+2 DATE 9 AUG 1972
+2 SOUR @SJTR11@
+2 SOUR @SJTR9@
+2 SOUR @SJTR4@
+2 SOUR @SJTR5@
+1 FAMC @F964247@
+2 STAT challenged
+1 FAMS @F964251@
+1 NOTE Barbara dans le relevé sarrois, née à Saint-Charles. Le relevé mosellan retrouve Barbe et Élisabeth la même année. Les deux actes restent à comparer.
+1 SOUR @SJTR11@
+1 SOUR @SJTR9@
+1 SOUR @SJTR4@
+1 SOUR @SJTR5@
+0 @I965756@ INDI
+1 NAME Johann Peter /LORSON/
+2 GIVN Johann Peter
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 16 FEB 1877
+2 SOUR @SJTR4@
+1 DEAT
+2 DATE 2 SEP 1938
+2 SOUR @SJTR4@
+1 OCCU Mineur et ouvrier forestier
+2 SOUR @SJTR4@
+1 FAMS @F964251@
+1 NOTE Il serait le frère cadet de Johann Lorson. Peter Burg donne les mêmes parents aux deux époux des sœurs Trunzler.
+1 SOUR @SJTR4@
+0 @I965757@ INDI
+1 NAME Élisabeth /TRUNZLER/
+2 GIVN Élisabeth
+2 SURN TRUNZLER
+1 SEX F
+1 BIRT
+2 DATE 1879
+2 PLAC Petite-Rosselle
+2 SOUR @SJTR11@
+2 SOUR @SJTR9@
+2 SOUR @SJGT12@
+2 SOUR @SJTR4@
+2 SOUR @SJTR5@
+1 DEAT
+2 DATE 20 APR 1881
+2 SOUR @SJTR11@
+2 SOUR @SJTR9@
+2 SOUR @SJGT12@
+2 SOUR @SJTR4@
+2 SOUR @SJTR5@
+1 FAMC @F964247@
+2 STAT challenged
+1 NOTE 1879 dans les résultats de la recherche par les deux parents et chez Grathwohl. Peter Burg donne 1880 pour la naissance et le 20 avril 1881 pour le décès. Le rapprochement et l’année restent à vérifier.
+1 SOUR @SJTR11@
+1 SOUR @SJTR9@
+1 SOUR @SJGT12@
+1 SOUR @SJTR4@
+1 SOUR @SJTR5@
+0 @I965758@ INDI
+1 NAME Anna Maria /TRUNZLER/
+2 GIVN Anna Maria
+2 SURN TRUNZLER
+1 SEX F
+1 BIRT
+2 DATE 1 FEB 1884
+2 SOUR @SJTR4@
+2 SOUR @SJGT8@
+1 DEAT
+2 DATE 25 APR 1959
+2 SOUR @SJTR4@
+2 SOUR @SJGT8@
+1 FAMC @F964247@
+2 STAT challenged
+1 FAMS @F964252@
+1 NOTE Elle porte les prénoms de sa mère. Son mariage avec Johann Remark précède d’un an ceux de ses sœurs Marie et Barbe.
+1 SOUR @SJTR4@
+1 SOUR @SJGT8@
+0 @I965759@ INDI
+1 NAME Johann /REMARK/
+2 GIVN Johann
+2 SURN REMARK
+1 SEX M
+1 BIRT
+2 DATE 20 JUL 1880
+2 SOUR @SJTR4@
+1 FAMS @F964252@
+1 NOTE Le relevé sarrois donne Peter Remark et Anna Burg comme parents.
+1 SOUR @SJTR4@
+0 @I965760@ INDI
+1 NAME Jean Michel /KREBS/
+2 GIVN Jean Michel
+2 SURN KREBS
+1 SEX M
+1 BIRT
+2 DATE ABT 1846
+2 SOUR @SJTR12@
+2 SOUR @SJTR10@
+2 SOUR @SJTR4@
+1 FAMS @F964253@
+1 NOTE Johann Michel dans le relevé de Friedrichweiler. L’année approchée vient du résultat de la recherche par Anne Lauer à Créhange en 1888.
+1 SOUR @SJTR12@
+1 SOUR @SJTR10@
+1 SOUR @SJTR4@
+0 @I965761@ INDI
+1 NAME Anne /LAUER/
+2 GIVN Anne
+2 SURN LAUER
+1 SEX F
+1 FAMS @F964253@
+1 NOTE Peter Burg donne Anna Lauer pour mère de Viktorina. On retrouve Victorine en cherchant les deux parents sous leurs prénoms français.
+1 SOUR @SJTR10@
+1 SOUR @SJTR4@
+1 SOUR @SJTR12@
 0 @I960090@ INDI
 1 NAME Marie Anne /PFEIFFER/
 2 GIVN Marie Anne
@@ -59063,8 +59664,10 @@
 2 DATE 9 NOV 1924
 2 PLAC Merlebach
 2 SOUR @SBR2@
+2 SOUR @SJBV2@
 2 SOUR @SAN1@
 2 SOUR @SAN5@
+2 SOUR @SJBV5@
 1 DEAT
 2 DATE 3 JUL 2008
 2 PLAC Creutzwald
@@ -59072,8 +59675,9 @@
 2 SOUR @SEG8@
 2 SOUR @SBR36@
 1 FAMC @F920001@
-1 NOTE La notice de Guillaume la nomme dans le décret de 1927. La notice ne nomme pas sa mère. Mariage à vérifier avec Marcel Lucas en 1946.
+1 NOTE La feuille 23 du décret du 5 janvier 1927 la donne pour fille de Guillaume, sans nommer sa mère. Mariage à vérifier avec Marcel Lucas en 1946.
 1 SOUR @SBR19@
+1 SOUR @SJBV2@
 1 SOUR @SAN1@
 1 SOUR @SBR2@
 0 @I920002@ INDI
@@ -64079,6 +64683,125 @@
 2 SOUR @SKUX45@
 1 SOUR @SKUX46@
 1 SOUR @SKUX45@
+0 @F964244@ FAM
+1 HUSB @I965736@
+1 WIFE @I965737@
+1 CHIL @I965738@
+1 MARR
+2 DATE 15 FEB 1768
+2 PLAC Bous, Sarre, Allemagne
+2 SOUR @SJGT2@
+2 SOUR @SJGT3@
+2 SOUR @SJGT4@
+2 NOTE Mariage à confirmer sur le registre.
+1 SOUR @SJGT2@
+1 SOUR @SJGT3@
+1 SOUR @SJGT4@
+0 @F964245@ FAM
+1 HUSB @I965738@
+1 WIFE @I965739@
+1 CHIL @I965740@
+1 MARR
+2 DATE 13 JUL 1794
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SJGT4@
+2 SOUR @SJGT5@
+2 SOUR @SJGT6@
+2 NOTE Mariage à confirmer sur le registre.
+1 SOUR @SJGT4@
+1 SOUR @SJGT5@
+1 SOUR @SJGT6@
+0 @F964246@ FAM
+1 HUSB @I965740@
+1 WIFE @I965741@
+1 CHIL @I965742@
+1 MARR
+2 DATE 28 FEB 1840
+2 SOUR @SJGT6@
+2 SOUR @SJGT7@
+2 SOUR @SJTR4@
+2 NOTE Mariage à confirmer sur le registre.
+1 SOUR @SJGT6@
+1 SOUR @SJGT7@
+1 SOUR @SJTR4@
+0 @F964247@ FAM
+1 HUSB @I965742@
+1 WIFE @I965743@
+1 CHIL @I965744@
+1 CHIL @I965748@
+1 CHIL @I965750@
+1 CHIL @I965751@
+1 CHIL @I965752@
+1 CHIL @I965753@
+1 CHIL @I965755@
+1 CHIL @I965757@
+1 CHIL @I965758@
+1 MARR
+2 DATE 28 APR 1870
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SJTR4@
+2 SOUR @SJGT8@
+2 SOUR @SJGT9@
+2 SOUR @SJTR11@
+2 NOTE Mariage à confirmer sur le registre.
+1 SOUR @SJTR4@
+1 SOUR @SJGT8@
+1 SOUR @SJGT9@
+1 SOUR @SJTR11@
+0 @F964248@ FAM
+1 HUSB @I965744@
+1 WIFE @I965745@
+1 CHIL @I965746@
+1 CHIL @I965747@
+1 MARR
+2 DATE 20 FEB 1909
+2 SOUR @SJTR4@
+2 SOUR @SJTR7@
+2 NOTE Mariage à confirmer sur le registre.
+1 NOTE Le décret de naturalisation nomme Pierre Émile comme fils de Georges. Le rattachement à Victorine reste à vérifier.
+1 SOUR @SJTR2@
+1 SOUR @SJTR4@
+1 SOUR @SJTR4@
+1 SOUR @SJTR7@
+0 @F964249@ FAM
+1 HUSB @I965748@
+1 WIFE @I965749@
+1 MARR
+2 DATE 24 OCT 1895
+2 SOUR @SJTR4@
+2 NOTE Mariage à confirmer sur le registre.
+1 SOUR @SJTR4@
+0 @F964250@ FAM
+1 HUSB @I965754@
+1 WIFE @I965753@
+1 MARR
+2 DATE 7 FEB 1907
+2 SOUR @SJTR4@
+2 NOTE Mariage à confirmer sur le registre.
+1 SOUR @SJTR4@
+0 @F964251@ FAM
+1 HUSB @I965756@
+1 WIFE @I965755@
+1 MARR
+2 DATE 10 OCT 1907
+2 SOUR @SJTR4@
+2 NOTE Mariage à confirmer sur le registre.
+1 SOUR @SJTR4@
+0 @F964252@ FAM
+1 HUSB @I965759@
+1 WIFE @I965758@
+1 MARR
+2 DATE 19 FEB 1906
+2 SOUR @SJTR4@
+2 NOTE Mariage à confirmer sur le registre.
+1 SOUR @SJTR4@
+0 @F964253@ FAM
+1 HUSB @I965760@
+1 WIFE @I965761@
+1 CHIL @I965745@
+1 SOUR @SJTR4@
+1 SOUR @SJTR10@
+1 SOUR @SJTR12@
 0 @F960027@ FAM
 1 HUSB @I960091@
 1 WIFE @I960110@
@@ -65952,6 +66675,7 @@
 0 @F920001@ FAM
 1 HUSB @I10@
 1 CHIL @I920001@
+1 SOUR @SJBV2@
 1 SOUR @SAN1@
 1 SOUR @SAN5@
 0 @F920002@ FAM
@@ -66255,6 +66979,10 @@
 1 SOUR @SFI24@
 1 SOUR @SLB1@
 1 SOUR @SFI25@
+1 SOUR @SJGT1@
+1 SOUR @SJGT2@
+1 SOUR @SJTR2@
+1 SOUR @SJTR4@
 1 SOUR @SKG9@
 1 SOUR @SSF4082@
 1 SOUR @SSF4084@
@@ -68597,6 +69325,8 @@
 2 SOUR @STJ337@
 2 SOUR @SSB1@
 2 NOTE 1759 chez Jacobs, 1758 chez Grathwohl et vers 1758 dans l’index de Berus.
+1 SOUR @SJGT1@
+1 SOUR @SJGT2@
 1 SOUR @STJ336@
 1 SOUR @STJ168@
 1 SOUR @SSB1@
@@ -69663,11 +70393,14 @@
 0 @F336@ FAM
 1 HUSB @I672@
 1 WIFE @I673@
+1 CHIL @I965736@
 1 CHIL @I336@
 1 MARR
 2 DATE 1728
 2 SOUR @STJ672@
 2 SOUR @SSB1@
+1 SOUR @SJGT1@
+1 SOUR @SJGT2@
 1 SOUR @STJ1344@
 1 SOUR @STJ672@
 1 SOUR @STJ336@
@@ -89068,4 +89801,115 @@
 0 @SMND10@ SOUR
 1 TITL Archives nationales • Dernier feuillet du décret du 4 février 1930, article 2, date et signatures
 1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ084287_D-medium.jpg
+0 @SJGT1@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Joes Nikolaus Truntzler
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=joes+nikolaus
+0 @SJGT2@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Nikolaus Truntzler (1)
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=1&p=nikolaus
+0 @SJGT3@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Katharina Augustin (1)
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=augustin&oc=1&p=katharina
+0 @SJGT4@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Georg Truntzler
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=georg
+0 @SJGT5@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Katharina Hahn
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=hahn&p=katharina
+0 @SJGT6@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johann Truntzler (4)
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=4&p=johann
+0 @SJGT7@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Johanna Bersal
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=bersal&p=johanna
+0 @SJGT8@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Nikolaus Truntzler (7)
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=7&p=nikolaus
+0 @SJGT9@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Anna Maria Lorson (5)
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=lorson&oc=5&p=anna+maria
+0 @SJGT10@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Georg Truntzler (4)
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=4&p=georg
+0 @SJGT11@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Georg Truntzler (3)
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=3&p=georg
+0 @SJGT12@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Elisabeth Truntzler (5)
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&oc=5&p=elisabeth
+0 @SJBV1@ SOUR
+1 TITL Archives nationales • BB/34/458, document 11, f. 1 · Naturalisations en Alsace-Lorraine, 5 janvier 1927 · vue DAFANCH94_NUMJ062503_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ062503_D-medium.jpg
+0 @SJBV2@ SOUR
+1 TITL Archives nationales • BB/34/458, document 11, f. 23 · Guillaume Breyer et sa fille Juliette, sous la mention Vogt · vue DAFANCH94_NUMJ062525_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ062525_D-medium.jpg
+0 @SJBV3@ SOUR
+1 TITL Archives nationales • BB/34/458, document 8, f. 1 · Réintégrations, 5 janvier 1927 · vue DAFANCH94_NUMJ062478_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ062478_D-medium.jpg
+0 @SJBV4@ SOUR
+1 TITL Archives nationales • BB/34/458, document 8, f. 13 · Marie Kupper, femme Breyer, à Merlebach · vue DAFANCH94_NUMJ062490_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ062490_D-medium.jpg
+0 @SJTR1@ SOUR
+1 TITL Archives nationales • BB/34/450, document 40, f. 1 · Décret de naturalisations d’engagés du 20 février 1923 · vue DAFANCH94_NUMJ051943_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ051943_D-medium.jpg
+0 @SJTR2@ SOUR
+1 TITL Archives nationales • BB/34/450, document 40, f. 5 · Trunzler, ancien soldat de la Légion étrangère, et son fils Pierre Émile, en bas · vue DAFANCH94_NUMJ051947_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ051947_D-medium.jpg
+0 @SJBV5@ SOUR
+1 TITL Archives nationales • Répertoire des décrets de 1927, Guillaume Breyer, BB/11/9444, 15270 X 26, p. 146
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057667#page=146
+0 @SJBV6@ SOUR
+1 TITL Archives nationales • Répertoire des décrets de 1927, Marie Breyer née Kupper, BB/11/9444, 15270 X 26, p. 108
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057667#page=108
+0 @SJTR3@ SOUR
+1 TITL Archives nationales • Répertoire des décrets de 1923, Georges Trunzler à Jœuf, BB/11/6503, 42240 X 14, p. 263
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057653#page=263
+0 @SJTR4@ SOUR
+1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 6, L1.4.7.5.2.1, Anna Maria Lorson, Nikolaus Trunzler et leurs huit enfants
+1 NOTE https://peter-burg.de/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-friedrichweiler-6
+0 @SJTR5@ SOUR
+1 TITL Petite-Rosselle • Projet de convention de dépôt, annexe au point 2, état civil et liste des naissances de cinq quartiers, p. 2
+1 NOTE https://mairie-petiterosselle.fr/wp-content/uploads/2025/04/Annexe-point-02-Projet_convention_PER.pdf#page=2
+0 @SJTR6@ SOUR
+1 TITL Petite-Rosselle • Conseil municipal du 8 avril 2025, délibération sur le dépôt des archives, p. 4
+1 NOTE https://mairie-petiterosselle.fr/wp-content/uploads/2025/04/PV-seance-du-08-avril-2025.pdf#page=4
+0 @SJTR7@ SOUR
+1 TITL Filae • Victorine Krebs, recherche par le conjoint Georges Trunzler, arbre de Catherine Krebs
+1 NOTE https://www.filae.com/search?ln=Krebs&fn=Victorine&pln=Trunzler&pfn=Georges&yf=5
+0 @SJTR8@ SOUR
+1 TITL Filae • Victorine Krebs, naissance de 1888 en Moselle, recherche par les noms Krebs et Lauer
+1 NOTE https://www.filae.com/search?ln=Krebs&fn=Victorine&fln=Krebs&mln=Lauer&yf=5
+0 @SR8X1@ SOUR
+1 TITL Archives nationales • Recherche d’une déclaration de nationalité, épouses étrangères, p. 2, 3 et 6
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/FRAN_ANX_013451.pdf#page=2
+0 @SR8X2@ SOUR
+1 TITL Archives nationales • Dossiers de déclarations de nationalité par mariage, versement 19770854, année 1928, début de la série 8 X 28, p. 26
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_059484#page=26
+0 @SR8X3@ SOUR
+1 TITL Archives nationales • Dossiers de déclarations de nationalité par mariage, versement 19770854, fin de la série 8 X 28, p. 27
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_059484#page=27
+0 @SR8X4@ SOUR
+1 TITL Jean-Claude Farcy • Guide des archives judiciaires et pénitentiaires, 1800–1958, p. 147, déclarations de nationalité, pièces et registres de transmission
+1 NOTE https://criminocorpus.org/media/filer_public/61/7e/617e883f-946f-41e8-99e4-9558a6876940/farcy_guide_des_archives_judiciaires.pdf#page=151
+0 @SJTR9@ SOUR
+1 TITL Filae • Naissances en Moselle, trois filles Trunzler, recherche à Petite-Rosselle par le père Nicolas, 1876–1882
+1 NOTE https://www.filae.com/search?ln=Trunzler&fln=Trunzler&ffn=Nicolas&sy=1876&ey=1882&yf=5&lon=6.8606&lat=49.2079&gid=2987706&fc=PPL&di=2991627&ri=11071622&pn=Petite-Rosselle%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SJTR10@ SOUR
+1 TITL Filae • Naissances en Moselle, Victorine Krebs en 1888, recherche à Créhange par Jean Michel Krebs et Anne Lauer
+1 NOTE https://www.filae.com/search?ln=Krebs&fn=Victorine&fln=Krebs&ffn=Jean+Michel&mln=Lauer&mfn=Anne&sy=1888&ey=1888&yf=5&lon=6.5753&lat=49.0557&gid=3022612&fc=PPL&di=2991627&ri=11071622&pn=Cr%C3%A9hange%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SJTR11@ SOUR
+1 TITL Filae • Nicolas Trunzler et Anne Marie Lorsong, trois naissances en Moselle, recherche à Petite-Rosselle, 1876–1882
+1 NOTE https://www.filae.com/search?ln=Trunzler&fln=Trunzler&ffn=Nicolas&mln=Lorsong&mfn=Anne+Marie&sy=1876&ey=1882&yf=5&lon=6.8606&lat=49.2079&gid=2987706&fc=PPL&di=2991627&ri=11071622&pn=Petite-Rosselle%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SJTR12@ SOUR
+1 TITL Filae • Jean Michel Krebs, recherche à Créhange par sa femme Anne Lauer, 1888
+1 NOTE https://www.filae.com/search?ln=Krebs&fn=Jean+Michel&pln=Lauer&pfn=Anne&sy=1888&ey=1888&yf=5&lon=6.5753&lat=49.0557&gid=3022612&fc=PPL&di=2991627&ri=11071622&pn=Cr%C3%A9hange%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SJTR13@ SOUR
+1 TITL Cercle généalogique de Rohrbach-lès-Bitche • Bibliothèque, familles de Petite-Rosselle et de Vieille-Verrerie, tome 2, 1872–1918, p. 13
+1 NOTE https://genealogie-rohrbach.fr/gallery/Ouvrages_CGPB_2024c.pdf#page=13
+0 @SJTR14@ SOUR
+1 TITL Cercle généalogique de Rohrbach-lès-Bitche • Bibliothèque, familles de Créhange, 1665–1945, tome 1, p. 4
+1 NOTE https://genealogie-rohrbach.fr/gallery/Ouvrages_V_2024E.xls%20-%20Livres.pdf#page=4
+0 @SR8X5@ SOUR
+1 TITL Bibliothèque municipale de Lyon • Le Guichet du Savoir, transcription de l’article 8 de la loi du 10 août 1927
+1 NOTE https://www.guichetdusavoir.org/question/voir/62733
 0 TRLR

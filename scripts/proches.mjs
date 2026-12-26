@@ -289,7 +289,15 @@ for(const [alias,ref] of Object.entries({remariageanton:'RWG30',decesanton:'RWG3
 assert(walterTable().includes(S.WUS1.url));
 for(const code of ['SWN1','SWN5','SWN7','SWN9','SWN11','BAW15','SWN12','SWN15'])assert(wusslerBirths().includes(S[code].url));
 assert.equal((wusslerBirths().match(/<li>/g)||[]).length,8);
+for(const code of ['JBV1','JBV2','JBV3','JBV4'])assert(breyerDecrees().includes(S[code].url));
 assert(kinzigGenerations().includes('Christina Boschert'));
+assert(dossiers.originesbreyer.sections[passagesDirects.decrets[1]][2].includes('JBV2'));
+assert(dossiers.originesbreyer.sections[passagesDirects.juliette[1]][2].includes('JBV2'));
+assert.equal(relatives[965747].born,'13 mars 1911');
+assert(relatives[965744].occupation.includes('Légion étrangère'));
+assert(kinship.get(965744).get(965745).possible);
+assert(kinship.get(965736).get(672).possible);
+assert(!kinship.get(920001).has(11));
 for(const code of ['LY23','MND1','J31F41'])assert(mohrNames().includes(S[code].url));
 assert(kinzigGenerations().includes('Magdalena Bayer'));
 assert(wusslerBirths().includes('Acte n° 204'));
