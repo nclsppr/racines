@@ -33,7 +33,7 @@ birth_refs = {1:['LV2','A'], 2:['LV1','A','G'], 3:['LV1','A'], 4:['PP1','H','B']
               6:['LY3','L9','LMP1','LMP2'], 9:['MD3'], 19:['MD12'], 78:['MD15'], 14:['CJ1'], 15:['CH1'], 28:['CJ2'], 29:['CJ2'],
               30:['CH9'], 31:['CH11'], 60:['CH19'], 61:['CH19'], 62:['CH12'], 63:['CH13','CH12'], 126:['CH14'], 127:['CH15']}
 death_refs = {2:['LV2','G','F'], 4:['H'], 5:['BR8','I','BR26','YFF1','YFF2'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
-              9:['MD3','PP6','PP7'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
+              9:['MD3','PP6','PP7','WRF1'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
 
 birth_refs.update({10:['DU4','AN1','AN5','JBV2','GNF','BR11'],11:['BR12','JBV4'],22:['NK1','NK2','BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
 death_refs.update({10:['MH8'],11:['BR12','YFF4'],22:['NK1','NK2','NK3','KP2'],44:['KP4'],45:['KP5'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
@@ -303,7 +303,7 @@ pieper = [
      'Dite Paula, épouse de Jacob Kreuz. Le relevé du décès donne une naissance le 9, les tableaux familiaux le 7.'),
     (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','','','C D PPM17','Dite Élise. Le décès d’une Élisabeth Pieper à 46 ans en 1954 est une piste à vérifier.'),
     (901006,'Paula Jeanne','PIEPER','F','22 SEP 1917','Merlebach','16 FEB 2006','Freyming-Merlebach','C D PP8',
-     'Dite Jeanne ou Jeannelé. Les enfants du premier mariage de son époux ne sont pas inscrits comme ses enfants.'),
+     'Dite Jeanne ou Jeannelé. Le tableau familial nomme son mari Hans Meneghetti et précise que deux enfants sont issus du premier mariage de celui-ci. Le marchand Jean Meneghetti, au 11, rue de Forbach en 1951 et 1953, pourrait être son mari. Il reste à comparer les prénoms de leur acte de mariage.'),
     (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','','21 FEB 1983','','BR9 PP3 PP9 PPM16','À la naissance d’Albert, le journal indique que son père Auguste est le gendre de M. Babilon, employé des chemins de fer.'),
     (901008,'Micheline Catherine Madeleine Augustine','PIEPER','F','18 MAR 1928','Merlebach','6 MAY 2026','Freyming-Merlebach','PP4 PP8 PP12 BR9 D2',
      'Camarade de classe puis nièce par alliance d’Yvette Breyer. Naissance n° 66 et décès n° 87.'),
@@ -1190,7 +1190,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969657 and not 965812<=i<=965948
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960462 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969657 and not 965812<=i<=965948
             and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
@@ -1249,8 +1249,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'NOTE','Domicile déclaré sur l’acte de décès de Jules. Aucun numéro de camp dans l’acte.')
     if i==960306:
         text_line(2,'NOTE','Ljubljana Saint-Nicolas, 01212, vue 104, p. 204. Valentinus Menzinger, pictor egregius.')
-        event('WILL','9 MAR 1759',refs=['MZ16'])
-        text_line(2,'NOTE','Selon Izidor Cankar, les héritiers sont Jean et Marie Melling, enfants de sa sœur Agnès.')
+        event('WILL','9 MAR 1759',refs=['MZ19','MZ16','MZ24'])
+        text_line(2,'NOTE','Transcription publiée par Stanko Vurnik, p. 123–124. Jean et Marie Melling, enfants de sa sœur, héritent à parts égales. Cankar et la Galerie nationale nomment Agnès.')
     if i==960364:text_line(2,'NOTE','Mort à 20 h. Acte n° 9 du 15 avril 1890.')
     if i==960369:text_line(2,'NOTE','Morte à 18 h. Acte n° 35 du 12 décembre 1890.')
     if i==968006:
@@ -1498,6 +1498,7 @@ for i,first,last,sex,birth,town,death,where,refs,note in pieper:
     if death:event('DEAT',death,where,codes)
     if i==901009:occupation('Couverture, plomberie et zinguerie',['ENT3','ENT7','PP9'])
     if i==901011:occupation('Viticulture',['ENT4','PP13'],'1991','Moussy (Marne)')
+    if i==901006:cite(['WRF2','WRF3'])
     if i==901012:cite(['ENT5'])
     if i in origin:raw(f'1 FAMC @F{origin[i]}@')
     for f in unions[i]:raw(f'1 FAMS @F{f}@')
@@ -2158,6 +2159,9 @@ assert {'1 BURI','2 DATE 30 OCT 1759','2 SOUR @SHAR8@'}<=set(records['@I778@'])
 assert {'1 ENGA','2 DATE 20 FEB 1642','2 DATE FEB 1642','1 CHIL @I3084@','1 CHIL @I3098@'}<=set(records['@F3084@'])
 assert {'1 BAPM','2 DATE 5 JUL 1656','2 SOUR @SFK121@'}<=set(records['@I3098@'])
 assert '1 BAPM' not in records['@I3084@']
+assert {'1 HUSB @I960460@','1 WIFE @I960301@','1 CHIL @I960461@','1 CHIL @I960462@','2 DATE 1707'}<=set(records['@F960460@'])
+for child in (960461,960462):
+    assert {'2 STAT challenged','1 SOUR @SMZ19@','1 SOUR @SMZ20@'}<=set(records[f'@I{child}@'])
 assert '2 STAT challenged' in records['@I960450@']
 assert {'2 DATE FEB 1669','1 HUSB @I960448@','1 WIFE @I960456@','2 SOUR @SFK144@'}<=set(records['@F960103@'])
 assert '1 CHIL @I960013@' in records['@F960003@']

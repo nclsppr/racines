@@ -558,6 +558,15 @@ const decrees=breyerDecrees().split('<li>').slice(1);
 assert.deepEqual(decrees.map(row=>row.split('class="remitted"').length-1),[17,20]);
 assert.equal(relatives[960306].died,'12 mars 1759');
 assert(relatives[960306].sources.includes('MZ14'));
+assert(relatives[960306].sources.includes('MZ19'));
+assert.equal(kinship.get(960301).get(960460).role,'Union');
+for(const id of [960461,960462]){
+  assert(disputed.has(id));
+  assert(relatives[id].sources.includes('MZ20'));
+  for(const parent of [960301,960460])assert(kinship.get(id).get(parent).possible);
+}
+assert.equal((mellingBaptisms().match(/<li>/g)||[]).length,4);
+for(const key of ['MZ27','MZ28','MZ29','MZ31'])assert(mellingBaptisms().includes(data.sources[key].url));
 assert(relatives[950021].sources.includes('VSO22'));
 assert(!relatives[965477].died);
 assert(relatives[965477].sources.includes('CIN1977'));

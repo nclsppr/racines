@@ -1523,12 +1523,12 @@ unions.append((960084,None,960263,None,None,'FAM4'))
 
 # Frères et sœurs de Marie Marguerite Metzinger, puis de sa mère, selon Philippe Pillet.
 people.extend([
- (960301,271,False,'Agnès','METZINGER','F',('1685',''),('1748', ''),'','MZ2 MZ1 MZ16','Aînée des treize enfants. Elle épouse Nicolas Melling. Selon Izidor Cankar, son frère Valentin désigne deux de ses enfants, Jean et Marie, comme héritiers en mars 1759.'),
+ (960301,271,False,'Agnès','METZINGER','F',('1685',''),('1748', ''),'','MZ2 MZ1 MZ16 MZ24 MZ25','Aînée des treize enfants. Elle épouse Nicolas Melling en 1707. Une étude parue dans Badische Heimat leur attribue huit enfants. Selon Izidor Cankar, son frère Valentin désigne deux de ses enfants, Jean et Marie, comme héritiers en mars 1759.'),
  (960302,271,False,'François Caspar','METZINGER','M',('1687',''),('1749', ''),'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
  (960303,271,False,'Jean','METZINGER','M',('1689',''),('1746', ''),'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
  (960304,271,False,'Jean Pierre','METZINGER','M',('1693',''),('1754', ''),'','MZ2 MZ1','Probablement le frère nommé Pierre qui reçoit la moitié de la maison en 1721.'),
  (960305,271,False,'Jean Nicolas','METZINGER','M',('1696',''),('1762', ''),'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
- (960306,271,False,'Valentin','METZINGER','M',('19 APR 1699','Saint-Avold'),('12 MAR 1759', 'Ljubljana, Slovénie'),'Peintre','MZ14 MZ16 MZ1 MZ2 MZ4 MZ6 MZ17 MZ15 MZ18','Baptisé avec son jumeau Jean-Philippe le jour de Pâques 1699. En 1727, il apparaît à Ljubljana. Le 9 mars 1759, selon Izidor Cankar, il signe un testament en faveur de Jean et Marie Melling, enfants de sa sœur Agnès. Le registre de Saint-Nicolas le dit « pictor egregius », peintre éminent. Sous la graphie Menzinger, on lit le 12 mars, et non le 22 indiqué par la notice lorraine. Sa parenté avec Marie Marguerite repose sur l’arbre de Philippe Pillet.'),
+ (960306,271,False,'Valentin','METZINGER','M',('19 APR 1699','Saint-Avold'),('12 MAR 1759', 'Ljubljana, Slovénie'),'Peintre','MZ14 MZ16 MZ1 MZ2 MZ4 MZ6 MZ17 MZ15 MZ18 MZ19 MZ20 MZ22 MZ23 MZ24','Baptisé avec son jumeau Jean-Philippe le jour de Pâques 1699. En 1727, il apparaît à Ljubljana. Le 9 mars 1759, il signe un testament en faveur de Jean et Marie Melling, enfants de sa sœur. Leurs noms succèdent au sien pour une maison et un jardin de Ljubljana. Izidor Cankar et la Galerie nationale identifient cette sœur à Agnès. Le registre de Saint-Nicolas le dit « pictor egregius », peintre éminent. Sous la graphie Menzinger, on lit le 12 mars, et non le 22 indiqué par la notice lorraine. Sa parenté avec Marie Marguerite repose sur l’arbre de Philippe Pillet.'),
  (960307,271,False,'Jean-Philippe','METZINGER','M',('19 APR 1699','Saint-Avold'),None,'','MZ2 MZ1','Jumeau du peintre Valentin, baptisé le même jour.'),
  (960308,271,False,'Marie Barbe','METZINGER','F',('1701',''),None,'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
  (960309,271,False,'Marie','METZINGER','F',('1704',''),('1722', ''),'','MZ2 MZ1','Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.'),
@@ -1540,6 +1540,15 @@ people.extend([
  (960315,543,False,'Suzanne','GOUT','F',('1673',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.'),
  (960316,543,False,'Anne Elisabeth','GOUT','F',('1676',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.')
 ])
+
+# Les deux héritiers sont nommés dans le testament. Le prénom de leur mère
+# provient des études biographiques. Garder leur filiation à vérifier.
+people.extend([
+ (960460,None,False,'Nicolas','MELLING','M',None,None,'Menuisier et sculpteur sur bois','MZ1 MZ16 MZ24 MZ25','Originaire de Sierck. Il épouse Agnès Metzinger en 1707. Leurs fils Christophe et Joseph sont cités parmi les huit enfants du couple dans Badische Heimat.'),
+ (960461,960460,True,'Jean','MELLING','M',None,None,'','MZ19 MZ20 MZ16 MZ24 MZ25 MZ26','Janez dans le catalogue de Ljubljana. Le 9 mars 1759, leur oncle Valentin désigne Jean et Marie comme héritiers à parts égales. Les études le donnent pour fils d’Agnès et de Nicolas. Le mariage de Jean-Baptiste, fils de feu Nicolas, à Ljubljana en 1761 pourrait être le sien. La mère du marié n’est pas nommée.'),
+ (960462,960460,True,'Marie','MELLING','F',None,None,'','MZ19 MZ20 MZ16 MZ24 MZ25 MZ30','Marija dans le catalogue de Ljubljana. Le testament la nomme avec Jean, tous deux enfants d’une sœur du peintre que Cankar identifie à Agnès. En janvier 1769, une Maria Melingin est marraine deux fois le même jour. Le registre ne dit pas si c’est elle.'),
+])
+unions.append((960460,960460,960301,'1707','Saint-Avold','MZ16 MZ25'))
 
 # L’ajout marginal dans la table de Freyming nomme les deux parents de Léon Mank.
 people.extend([

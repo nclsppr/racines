@@ -90,7 +90,7 @@ function heritagePage(){
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Copier le lien</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
  <div role="navigation" class="h-picks h-digital" aria-label="Trois histoires à découvrir">
- <a href="#heritage-valentin"><span>1759</span>Deux mots pour le peintre de Saint-Avold ${ic('arrow')}</a>
+ <a href="#heritage-valentin"><span>1759</span>Les cent ducats du peintre de Saint-Avold ${ic('arrow')}</a>
  <a href="#heritage-lucien"><span>1962</span>Vingt-six heures sous terre avec Lucien ${ic('arrow')}</a>
  <a href="#heritage-trevisse"><span>1982</span>Le pinceau noir de Trévisse ${ic('arrow')}</a>
  </div>
@@ -125,8 +125,9 @@ function heritagePage(){
  <p>Le <button class="h-link" data-photo="8">9 juin 1941</button>, les deux filles se retrouvent en blanc, à treize ans, sur la photo de communion de Merlebach. Cette fois, la date est écrite en gros, sur un panneau posé aux pieds du premier rang.</p>
  <p>Onze ans après, un mercredi d’août, Yvette épouse Willy. Or le père de Micheline, Auguste, est le grand frère de Willy. À vingt-quatre ans, Yvette devient donc la tante de sa camarade de classe. Quelqu’un dans la famille a tenu à le préciser, entre parenthèses, sous les deux noms de la photo de classe.</p>
  <p>Albert, le petit frère de Micheline, apprend le métier chez son oncle. En 1949, Willy cherche justement deux apprentis. Albert a seize ans. L’annonce, elle, ne donne aucun nom.</p>
+ <p class="h-digital">En janvier 1951, le journal donne rendez-vous au 11, rue de Forbach à Merlebach pour dire adieu à ${heritagePassage('maisonmarguerite','Marguerite, la mère de Willy')}. En juillet, Willy y cherche des couvreurs. En décembre, on peut y acheter un poste de radio à crédit. Deux ans plus tard, dans une réclame pour ${heritagePassage('radiola','un tourne-disques en forme de valise')}, on reconnaît le nom du mari de Jeanne, la petite sœur de Willy. Il reste à vérifier que c’est bien lui.</p>
  <p>Des années plus tard, on retrouve le nom d’Yvette rue de Forbach, cette fois au registre des entreprises de couverture. Dans les souvenirs de la famille, c’est leur fille Marie-Jeanne qui dirige la maison après la mort de Willy.</p>
- ${heritageProof('Les deux écolières, le mariage et le magasin','ECO1 ECO2 BR2 PP4 D W02 BR3 B W07 MAG PPM8 PPM9 PP8 PPM29 ENT1 MAG3')}
+ ${heritageProof('Les deux écolières, le mariage et le magasin','ECO1 ECO2 BR2 PP4 D W02 BR3 B W07 MAG PPM8 PPM9 PP8 PPM29 ENT1 MAG3 WRF1 MD3 PPM11 WRF2 WRF3')}
  </section>
 
  <section class="h-leaf" id="chapitre-2">
@@ -175,13 +176,17 @@ function heritagePage(){
  <p>Le fil qui mène à Willy passe peut-être par Marie Marguerite. Le généalogiste Philippe Pillet la donne pour sœur des jumeaux. Il reste à retrouver son baptême. Son mari, lui aussi, s’appelle Valentin.</p>
  <p>En octobre 1721, le père et la mère des jumeaux meurent à six jours d’intervalle. Lors de la vente des biens, Valentin est absent. Où est-il passé&nbsp;?</p>
  <p>Six ans plus tard, il refait surface dans un livre d’impôts de Ljubljana. Il y ouvre un atelier. Plus de 350 de ses huiles sont encore conservées en Slovénie et en Croatie.</p>
- <p>Le 9 mars 1759, Valentin signe son ${heritagePassage('testamentvalentin','testament')}. Deux enfants de sa sœur Agnès héritent de lui, Jean et Marie Melling. Le 12 mars, le registre des décès de Saint-Nicolas lui donne un <i>n</i> à la place du <i>t</i>. Menzinger. Et ${heritageLink('MZ14','au bas de la page 204')}, à cheval sur deux lignes, ces deux mots.</p>
+ <p>Le 9 mars 1759, Valentin signe son ${heritagePassage('testamentvalentin','testament')}. Il veut reposer en pleine terre, sans apparat. Il laisse dix florins à la maison des pauvres et demande à ses pensionnaires de suivre son cercueil.</p>
+ <p class="h-digital">Valentin laisse cent ducats et d’autres espèces. Son neveu Jean et sa nièce Marie hériteront à parts égales. Il leur demande de placer en lieu sûr ce qui restera une fois les legs et les frais payés. Dans ${heritageLink('MZ19','la transcription du testament')}, page 123, celui qui tient la plume appelle le peintre <i>Menzinger</i>. Tournez la page. Sous la date, de sa propre main cette fois, il signe <i>Metzinger</i>.</p>
+ <p>Le 12 mars, le registre des décès de Saint-Nicolas lui donne un <i>n</i> à la place du <i>t</i>. Menzinger. Et ${heritageLink('MZ14','au bas de la page 204')}, à cheval sur deux lignes, ces deux mots.</p>
  <blockquote lang="la">Pictor egregius<span lang="fr">Peintre éminent.</span></blockquote>
  <p>Revenez deux feuillets en arrière. Exactement au même endroit, tout en bas à gauche, on lit ${heritagePassage('annamariamenzinger','Anna Maria Menzingerin')}. Probablement sa femme. Les deux inscriptions sont séparées de 150 jours.</p>
+ <p class="h-digital">Il reste une dernière page à tourner. Dans le livre des maisons de Ljubljana, tout en bas de la page 132, cherchez ${heritagePassage('jardinvalentin','une petite maison et un jardin')}. Sur une ligne, le nom du peintre. Juste dessous, en 1759, les deux noms du testament. Jean et Marie Melling sont devenus Janez et Marija.</p>
+ <p class="h-digital">Dix ans plus tard, le 21 janvier, on baptise deux petites filles nées à douze heures d’intervalle. Dans les deux actes, on lit ${heritagePassage('mariemelling','le même nom de marraine')}. Serait-ce Marie&nbsp;? Un ${heritagePassage('nocesmelling','Jean-Baptiste Melling')}, fils de Nicolas, s’est marié dans cette paroisse en 1761. Serait-ce son frère&nbsp;? En rapprochant ${heritagePassage('baptemesmelling','quatre actes de baptême')}, on tombe sur une autre énigme. Qui est Maria Elisabeth&nbsp;?</p>
  <h3 id="heritage-trevisse" tabindex="-1">Le pinceau noir de Trévisse</h3>
  <p>Du côté de Lucien, une parenté encore à confirmer nous mène aux Schmitt de la vallée de l’Orne. Vers 1949, Charles peint son autoportrait à la peinture industrielle. Son fils Jean-Louis reçoit à Noël ses premiers tubes de peinture à l’huile. Vers quatorze ans, il peint le sien.</p>
  <p>Son frère Christian se souvient que l’école gardait les dessins de Jean-Louis aux murs. La ${heritageLink('VSO22','notice d’un film de 1982')} raconte un geste de l’artiste adulte. Un dessin à la plume apparaît à l’écran. La main de Jean-Louis entre dans le cadre. Avec un gros pinceau, il recouvre de noir son propre dessin. Il signe ses œuvres ${heritagePassage('trevisse','Trévisse')}.</p>
- ${heritageProof('Le tableau, les deux pages du registre et les Schmitt','MZ17 MZ6 MZ1 MZ2 MZ11 MZ4 MZ16 MZ14 MZ15 MZ18 VSO8 VSO9 VSO23 VSO22 VS99')}
+ ${heritageProof('Le tableau, les deux pages du registre et les Schmitt','MZ17 MZ6 MZ1 MZ2 MZ11 MZ4 MZ16 MZ14 MZ15 MZ18 MZ19 MZ20 MZ26 MZ30 VSO8 VSO9 VSO23 VSO22 VS99')}
  </section>
 
  <section class="h-leaf" id="chapitre-5">

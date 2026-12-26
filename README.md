@@ -12,7 +12,7 @@ Le [palmarès de 1931](https://racines.pieper.fr/#apprentiferblantier) et son re
 
 Le calendrier interactif compte les couples de l’ascendance dont le mariage est daté au jour près entre 1700 et 1999. Il utilise les identifiants des deux parents indiqués sur la fiche de l’enfant. Deux unions le même jour comptent séparément. Deux fiches donnant le même couple et la même date ne comptent qu’une fois. Les dates contradictoires sont exclues. Les liens proposés sont inclus au départ et peuvent être écartés. Ces fréquences portent sur les données recueillies et ne mesurent pas les habitudes de toute la région.
 
-[Les deux mots laissés au peintre de Saint-Avold](https://racines.pieper.fr/#heritage-valentin) · [Le pinceau noir de Trévisse](https://racines.pieper.fr/#heritage-trevisse) · [Le sauvetage de Lucien](https://racines.pieper.fr/#heritage-lucien)
+[Les cent ducats de Valentin](https://racines.pieper.fr/#heritage-valentin) · [La maison des héritiers](https://racines.pieper.fr/#jardinvalentin) · [Deux baptêmes le même jour](https://racines.pieper.fr/#mariemelling) · [Le 11, rue de Forbach](https://racines.pieper.fr/#maisonmarguerite) · [Le pinceau noir de Trévisse](https://racines.pieper.fr/#heritage-trevisse) · [Le sauvetage de Lucien](https://racines.pieper.fr/#heritage-lucien)
 
 ## Les familles
 
@@ -172,8 +172,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 6265 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3798 personnes, dont 1398 fiches dans l’ascendance et 2400 proches, réparties sur 1446 familles
+- [Index des 6286 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3801 personnes, dont 1398 fiches dans l’ascendance et 2403 proches, réparties sur 1447 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

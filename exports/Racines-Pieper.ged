@@ -575,10 +575,12 @@
 2 SOUR @SMD3@
 2 SOUR @SPP6@
 2 SOUR @SPP7@
+2 SOUR @SWRF1@
 1 FAMC @F9@
 1 FAMS @F4@
 1 NOTE Margaretha Müller naît le 20 juillet 1873 à 23 h. Son père déclare sa naissance le lendemain à 11 h. Le registre tranche en faveur du 20 et corrige le 22 d’une fiche familiale. La mention marginale confirme son décès le 8 janvi
-2 CONC er 1951 à Merlebach, classé sous Muller et Pieper dans la table, n° 9.
+2 CONC er 1951 à Merlebach, classé sous Muller et Pieper dans la table, n° 9. Le faire-part signé Pieper-Muller donne rendez-vous au 11, rue de Forbach pour les obsèques du 11 janvier. Il la dit dans sa 77ᵉ année. Elle avait déjà 77 a
+2 CONC ns révolus.
 1 SOUR @SW02@
 1 SOUR @SW04@
 1 SOUR @SW11@
@@ -610,6 +612,7 @@
 1 SOUR @SENT6@
 1 SOUR @SENT7@
 1 SOUR @SPP13@
+1 SOUR @SWRF1@
 0 @I10@ INDI
 1 NAME Guillaume /BREYER/
 2 GIVN Guillaume
@@ -55093,16 +55096,24 @@
 2 SOUR @SMZ2@
 2 SOUR @SMZ1@
 2 SOUR @SMZ16@
+2 SOUR @SMZ24@
+2 SOUR @SMZ25@
 1 DEAT
 2 DATE 1748
 2 SOUR @SMZ2@
 2 SOUR @SMZ1@
 2 SOUR @SMZ16@
+2 SOUR @SMZ24@
+2 SOUR @SMZ25@
 1 FAMC @F271@
-1 NOTE Aînée des treize enfants. Elle épouse Nicolas Melling. Selon Izidor Cankar, son frère Valentin désigne deux de ses enfants, Jean et Marie, comme héritiers en mars 1759.
+1 FAMS @F960460@
+1 NOTE Aînée des treize enfants. Elle épouse Nicolas Melling en 1707. Une étude parue dans Badische Heimat leur attribue huit enfants. Selon Izidor Cankar, son frère Valentin désigne deux de ses enfants, Jean et Marie, comme héritiers e
+2 CONC n mars 1759.
 1 SOUR @SMZ2@
 1 SOUR @SMZ1@
 1 SOUR @SMZ16@
+1 SOUR @SMZ24@
+1 SOUR @SMZ25@
 0 @I960302@ INDI
 1 NAME François Caspar /METZINGER/
 2 GIVN François Caspar
@@ -55188,8 +55199,10 @@
 2 NOTE Ljubljana Saint-Nicolas, 01212, vue 104, p. 204. Valentinus Menzinger, pictor egregius.
 1 WILL
 2 DATE 9 MAR 1759
+2 SOUR @SMZ19@
 2 SOUR @SMZ16@
-2 NOTE Selon Izidor Cankar, les héritiers sont Jean et Marie Melling, enfants de sa sœur Agnès.
+2 SOUR @SMZ24@
+2 NOTE Transcription publiée par Stanko Vurnik, p. 123–124. Jean et Marie Melling, enfants de sa sœur, héritent à parts égales. Cankar et la Galerie nationale nomment Agnès.
 1 OCCU Peintre
 2 SOUR @SMZ14@
 2 SOUR @SMZ16@
@@ -55200,9 +55213,15 @@
 2 SOUR @SMZ17@
 2 SOUR @SMZ15@
 2 SOUR @SMZ18@
+2 SOUR @SMZ19@
+2 SOUR @SMZ20@
+2 SOUR @SMZ22@
+2 SOUR @SMZ23@
+2 SOUR @SMZ24@
 1 FAMC @F271@
-1 NOTE Baptisé avec son jumeau Jean-Philippe le jour de Pâques 1699. En 1727, il apparaît à Ljubljana. Le 9 mars 1759, selon Izidor Cankar, il signe un testament en faveur de Jean et Marie Melling, enfants de sa sœur Agnès. Le registre d
-2 CONC e Saint-Nicolas le dit « pictor egregius », peintre éminent. Sous la graphie Menzinger, on lit le 12 mars, et non le 22 indiqué par la notice lorraine. Sa parenté avec Marie Marguerite repose sur l’arbre de Philippe Pillet.
+1 NOTE Baptisé avec son jumeau Jean-Philippe le jour de Pâques 1699. En 1727, il apparaît à Ljubljana. Le 9 mars 1759, il signe un testament en faveur de Jean et Marie Melling, enfants de sa sœur. Leurs noms succèdent au sien pour une mai
+2 CONC son et un jardin de Ljubljana. Izidor Cankar et la Galerie nationale identifient cette sœur à Agnès. Le registre de Saint-Nicolas le dit « pictor egregius », peintre éminent. Sous la graphie Menzinger, on lit le 12 mars, et non l
+2 CONC e 22 indiqué par la notice lorraine. Sa parenté avec Marie Marguerite repose sur l’arbre de Philippe Pillet.
 1 SOUR @SMZ14@
 1 SOUR @SMZ16@
 1 SOUR @SMZ1@
@@ -55212,6 +55231,11 @@
 1 SOUR @SMZ17@
 1 SOUR @SMZ15@
 1 SOUR @SMZ18@
+1 SOUR @SMZ19@
+1 SOUR @SMZ20@
+1 SOUR @SMZ22@
+1 SOUR @SMZ23@
+1 SOUR @SMZ24@
 0 @I960307@ INDI
 1 NAME Jean-Philippe /METZINGER/
 2 GIVN Jean-Philippe
@@ -55343,6 +55367,52 @@
 1 FAMC @F543@
 1 NOTE Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.
 1 SOUR @SMZ3@
+0 @I960460@ INDI
+1 NAME Nicolas /MELLING/
+2 GIVN Nicolas
+2 SURN MELLING
+1 SEX M
+1 OCCU Menuisier et sculpteur sur bois
+2 SOUR @SMZ1@
+2 SOUR @SMZ16@
+2 SOUR @SMZ24@
+2 SOUR @SMZ25@
+1 FAMS @F960460@
+1 NOTE Originaire de Sierck. Il épouse Agnès Metzinger en 1707. Leurs fils Christophe et Joseph sont cités parmi les huit enfants du couple dans Badische Heimat.
+1 SOUR @SMZ1@
+1 SOUR @SMZ16@
+1 SOUR @SMZ24@
+1 SOUR @SMZ25@
+0 @I960461@ INDI
+1 NAME Jean /MELLING/
+2 GIVN Jean
+2 SURN MELLING
+1 SEX M
+1 FAMC @F960460@
+2 STAT challenged
+1 NOTE Janez dans le catalogue de Ljubljana. Le 9 mars 1759, leur oncle Valentin désigne Jean et Marie comme héritiers à parts égales. Les études le donnent pour fils d’Agnès et de Nicolas. Le mariage de Jean-Baptiste, fils de feu Nicol
+2 CONC as, à Ljubljana en 1761 pourrait être le sien. La mère du marié n’est pas nommée.
+1 SOUR @SMZ19@
+1 SOUR @SMZ20@
+1 SOUR @SMZ16@
+1 SOUR @SMZ24@
+1 SOUR @SMZ25@
+1 SOUR @SMZ26@
+0 @I960462@ INDI
+1 NAME Marie /MELLING/
+2 GIVN Marie
+2 SURN MELLING
+1 SEX F
+1 FAMC @F960460@
+2 STAT challenged
+1 NOTE Marija dans le catalogue de Ljubljana. Le testament la nomme avec Jean, tous deux enfants d’une sœur du peintre que Cankar identifie à Agnès. En janvier 1769, une Maria Melingin est marraine deux fois le même jour. Le registre ne d
+2 CONC it pas si c’est elle.
+1 SOUR @SMZ19@
+1 SOUR @SMZ20@
+1 SOUR @SMZ16@
+1 SOUR @SMZ24@
+1 SOUR @SMZ25@
+1 SOUR @SMZ30@
 0 @I960273@ INDI
 1 NAME Jacques /MANK/
 2 GIVN Jacques
@@ -75209,8 +75279,11 @@
 2 SOUR @SC@
 2 SOUR @SD@
 2 SOUR @SPP8@
+1 SOUR @SWRF2@
+1 SOUR @SWRF3@
 1 FAMC @F4@
-1 NOTE Dite Jeanne ou Jeannelé. Les enfants du premier mariage de son époux ne sont pas inscrits comme ses enfants.
+1 NOTE Dite Jeanne ou Jeannelé. Le tableau familial nomme son mari Hans Meneghetti et précise que deux enfants sont issus du premier mariage de celui-ci. Le marchand Jean Meneghetti, au 11, rue de Forbach en 1951 et 1953, pourrait être son m
+2 CONC ari. Il reste à comparer les prénoms de leur acte de mariage.
 1 SOUR @SC@
 1 SOUR @SD@
 1 SOUR @SPP8@
@@ -80457,6 +80530,18 @@
 1 CHIL @I960271@
 1 CHIL @I960272@
 1 SOUR @SFAM4@
+0 @F960460@ FAM
+1 HUSB @I960460@
+1 WIFE @I960301@
+1 CHIL @I960461@
+1 CHIL @I960462@
+1 MARR
+2 DATE 1707
+2 PLAC Saint-Avold
+2 SOUR @SMZ16@
+2 SOUR @SMZ25@
+1 SOUR @SMZ16@
+1 SOUR @SMZ25@
 0 @F960085@ FAM
 1 HUSB @I960256@
 1 WIFE @I960257@
@@ -112579,4 +112664,67 @@
 0 @SHARG1@ SOUR
 1 TITL Geneanet • Édouard Jacobs, Marie Berviller, relevé citant les livres des habitants de Hargarten et de Falck
 1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=berviller&oc=1&p=marie
+0 @SMZ19@ SOUR
+1 TITL Stanko Vurnik • Zbornik za umetnostno zgodovino, VIII, 1928, n° 3–4, p. 123–124, testament du 9 mars 1759, ancienne cote I. 557. Ouvrir le PDF, vues 53–54, bas des deux pages
+1 NOTE https://www.dlib.si/details/URN:NBN:SI:DOC-06AZIXCM
+0 @SMZ20@ SOUR
+1 TITL Archives historiques de Ljubljana • Suhadolnik et Anžič, Kongresni trg z okolico, 2009, p. 132, Slovenska cesta 12, maison et jardin de Valentin, puis de Janez et Marija Melling
+1 NOTE https://www.sistory.si/cdn/publikacije/2001-3000/2813/suhadolnik_anzic_KONGRESNI_TRG_Z_OKOLICO_2009.pdf#page=132
+0 @SMZ21@ SOUR
+1 TITL Archives historiques de Ljubljana • Kongresni trg z okolico, p. 135, Slovenska cesta 16, Franc Anton pl. Knesenhof, avocat, 1719–1761
+1 NOTE https://www.sistory.si/cdn/publikacije/2001-3000/2813/suhadolnik_anzic_KONGRESNI_TRG_Z_OKOLICO_2009.pdf#page=135
+0 @SMZ22@ SOUR
+1 TITL Archives historiques de Ljubljana • Stari trg, Gornji trg in Levstikov trg, 2003, p. 109, Hrenova 6, Valentin et Marija Ana à partir de 1732
+1 NOTE https://www.sistory.si/cdn/publikacije/8001-9000/8936/STARI_TRG_GORNJI_TRG_LEVSTIKOV_TRG_2003.pdf#page=111
+0 @SMZ23@ SOUR
+1 TITL Archives historiques de Ljubljana • Stari trg, Gornji trg in Levstikov trg, p. 80–81, Gornji trg 16, Valentin et Marija Ana de 1740 à 1755 environ
+1 NOTE https://www.sistory.si/cdn/publikacije/8001-9000/8936/STARI_TRG_GORNJI_TRG_LEVSTIKOV_TRG_2003.pdf#page=82
+0 @SMZ24@ SOUR
+1 TITL Galerie nationale de Slovénie • Exposition Valentin Metzinger, notice en slovène, les héritiers et leurs parents Agnès Metzinger et Nicolas Melling
+1 NOTE https://www.ng-slo.si/si/razstave-in-projekti/razstava/valentin-metzinger?id=1321
+0 @SMZ25@ SOUR
+1 TITL Badische Heimat • Der Karlsruher Hofmaler Joseph Melling und seine Familie, 1950, p. 31–32, les huit enfants de Nicolas Melling et Agnès Metzinger
+1 NOTE https://badische-heimat.de/wp-content/uploads/2020/01/1950_1_melling.pdf#page=1
+0 @SMZ26@ SOUR
+1 TITL Archives archidiocésaines de Ljubljana • Saint-Nicolas, 01221, vue 126, p. 249, premier mariage à droite, Jean-Baptiste, fils de feu Nicolas Melling, et Catherine, 17 août 1761
+1 NOTE https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01221/?pg=126
+0 @SMZ27@ SOUR
+1 TITL Archives archidiocésaines de Ljubljana • Saint-Nicolas, 01200, vue 32, f. 30 verso, Anna Maria, née le 24 et baptisée le 25 avril 1763
+1 NOTE https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01200/?pg=32
+0 @SMZ28@ SOUR
+1 TITL Archives archidiocésaines de Ljubljana • Saint-Nicolas, 01200, vue 80, f. 77 verso, premier acte, Joannes Baptista Sebastianus, 20 janvier 1765, mère Maria Elisabeth
+1 NOTE https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01200/?pg=80
+0 @SMZ29@ SOUR
+1 TITL Archives archidiocésaines de Ljubljana • Saint-Nicolas, 01200, vue 130, f. 127 recto, Josephus Carolus Magnus, 26 janvier 1767, marraine Maria Melling
+1 NOTE https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01200/?pg=130
+0 @SMZ30@ SOUR
+1 TITL Archives archidiocésaines de Ljubljana • Saint-Nicolas, 01200, vue 172, f. 165 recto, Anna Agnes et Maria Agnes, deux baptêmes du 21 janvier 1769, marraine Maria Melingin
+1 NOTE https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01200/?pg=172
+0 @SMZ31@ SOUR
+1 TITL Archives archidiocésaines de Ljubljana • Saint-Nicolas, 01200, vue 178, f. 170 verso, deuxième acte, Maria Agnes, 7 mai 1769, père Joannes Baptista et mère Catharina
+1 NOTE https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01200/?pg=178
+0 @SMZ32@ SOUR
+1 TITL Archives archidiocésaines de Ljubljana • Saint-Nicolas, 01212, vue 146, p. 298, Josephus, fils de Jean-Baptiste Melling, 16 mars 1769
+1 NOTE https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01212/?pg=146
+0 @SMZ33@ SOUR
+1 TITL Archives archidiocésaines de Ljubljana • Saint-Nicolas, 01212, vue 147, p. 301, dernière entrée, Anna Maria, fille de Jean-Baptiste Melling, 16 septembre 1769
+1 NOTE https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01212/?pg=147
+0 @SWRF1@ SOUR
+1 TITL Limédia • Le Républicain lorrain, 10 janvier 1951, p. 2, avis mortuaire de la veuve Marguerite Pieper, famille Pieper-Muller, Merlebach
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dw965jq9dv361v80/p2
+0 @SWRF2@ SOUR
+1 TITL Limédia • Le Républicain lorrain, 7 décembre 1951, p. 8, annonce Radiola, Jean Meneghetti au 11, rue de Forbach à Merlebach
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dqlqfgfn8l0w9041/p8
+0 @SWRF3@ SOUR
+1 TITL Limédia • Le Républicain lorrain, 23 novembre 1953, p. 8, mallette tourne-disques, Jean Meneghetti à Merlebach
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dj2lqwgdx0qwcqrx/p8
+0 @SSBK1@ SOUR
+1 TITL Archives d’Alsace • Bouquenom, paroisse catholique, 3 E 434/1, mariages de 1657 à 1700, notice du registre
+1 NOTE https://archives67.alsace.eu/ark:/78665/1895628
+0 @SSBK2@ SOUR
+1 TITL Bibliothèque nationale de France • René et Chantal Burr, Les familles de Siewiller, 1680–1920, 2009, 252 pages, notice bibliographique
+1 NOTE https://catalogue.bnf.fr/ark:/12148/cb421068597
+0 @SSBK3@ SOUR
+1 TITL Cercle généalogique de Yutz et des Trois Frontières • Bibliothèque, familles de Siewiller et notaires de Bockenheim de 1629 à 1700
+1 NOTE https://www.cgy3f.fr/la-bibliotheque/livres-des-familles-67-68-a-a-z.html
 0 TRLR
