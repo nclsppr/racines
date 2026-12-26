@@ -733,8 +733,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SF9 | [Rudolf Klein • Ahnen im Saarland, livre des familles Büch, n° 695, mariage de 1731, p. 87](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=87) | 6 |
 | SF10 | [Rudolf Klein • Ahnen im Saarland, livre des familles Büch, n° 684, mariage de 1700, p. 85](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=85) | 5 |
 | SF11 | [Rudolf Klein • Ahnen im Saarland, livre des familles Büch, n° 674, Matthias et Anna Eva, p. 83](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=83) | 8 |
-| SF12 | [Rudolf Klein • Ahnen im Saarland, livre des familles Karrenbauer, n° 1165, le couple Kurtz et Hubig, p. 142](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=142) | 8 |
-| SF13 | [Rudolf Klein • Ahnen im Saarland, livre des familles Karrenbauer, n° 1167, le second couple de 1740, p. 143](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143) | 2 |
+| SF12 | [Rudolf Klein • Karrenbauer, p. 142, n° 1165, Johann Leonhard Hubig et Anna Margaretha Kurtz](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=142) | 8 |
+| SF13 | [Rudolf Klein • Karrenbauer, p. 143, n° 1167, Anna Elisabeth Hubig et Johann Sebastian Kurtz, les sept enfants et les noces de 1774](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143) | 9 |
 | SF14 | [Rudolf Klein • Ahnen im Saarland, livre des familles Büch, les Hubig de Niedersalbach, p. 84](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=84) | 5 |
 | SF15 | [Geneanet • Kurt Grathwohl, Johann Sebastian Kurtz, maître tailleur](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&oc=1&p=johann+sebastian) | 7 |
 | SF16 | [Geneanet • Kurt Grathwohl, Anna Angelika Reppert](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=reppert&p=anna+angelika) | 4 |
@@ -5474,6 +5474,26 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | WSGQ63 | [Ancestry • arbre partagé, Maria Agatha Wussler, couple proposé et ascendance à contrôler](https://www.ancestry.co.uk/genealogy/records/maria-agatha-wussler-24-2qvn2f) | 0 |
 | WSGQ64 | [Ancestry • arbre partagé, Georgius Henricy Wussler, couple proposé et ascendance à contrôler](https://www.ancestry.co.uk/genealogy/records/georgius-henricy-wussler-24-2qvn2g) | 0 |
 | WSGQ65 | [Lexique historique • Leibgeding, jouissance de revenus à vie](https://lautwandel.de/lemma/leibgeding) | 0 |
+| SFT33 | [Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 33, Christian Mang, 6 décembre 1614, colonne de droite](https://matriken.tirol.gv.at/view/699286) | 1 |
+| SFT37 | [Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 37, Apolonia, septembre 1616, deuxième inscription en haut à gauche](https://matriken.tirol.gv.at/view/699287) | 1 |
+| SFT40 | [Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 40, Bartholomäus, août 1622, tableau de droite, date partiellement masquée](https://matriken.tirol.gv.at/view/699296) | 1 |
+| SFT46 | [Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 46, Georg, 19 avril 1627, en haut à gauche](https://matriken.tirol.gv.at/view/699306) | 1 |
+| SFT55 | [Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 55, Barbara, 30 août 1632, à droite](https://matriken.tirol.gv.at/view/699331) | 3 |
+| SFT61 | [Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 61, Jacobus, 10 juillet 1635, première inscription à gauche](https://matriken.tirol.gv.at/view/699346) | 3 |
+| SFT64 | [Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 64, Jacobus, 14 février 1637, à droite](https://matriken.tirol.gv.at/view/699358) | 3 |
+| SFT71 | [Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 71, Georgius, 22 février 1643, avant la seconde inscription du 22 à droite](https://matriken.tirol.gv.at/view/699372) | 3 |
+| SFT235 | [Tiroler Landesarchiv • Umhausen, Sterbebuch, MF 0793-5, vue 235, deux mentions d’Anna Frischmann, 18 avril 1628 et 18 avril 1629](https://matriken.tirol.gv.at/view/700364) | 1 |
+| SFT238 | [Tiroler Landesarchiv • Umhausen, Sterbebuch, MF 0793-5, vue 238, deux filles de Philipp Mang, sous la mention de la peste de 1635, à gauche](https://matriken.tirol.gv.at/view/700374) | 1 |
+| SRX1 | [Eherold • Rupprecht de Laupen, notice héraldique n° 85449, armes adoptées le 19 octobre 1984](https://eherold.org/emblem/wappen-rupprecht/) | 1 |
+| SRX2 | [Commune de Laupen • reproductions des registres du canton de Berne, rubrique Kultur](https://laupen.ch/leben/kultur/) | 1 |
+| SRX3 | [Staatsarchiv des Kantons Bern • K Laupen 1, baptêmes, vues 138 et 139, années 1692 et 1693, entrée à identifier](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=138) | 1 |
+| SRX4 | [Généalogie Schlimm • liste d’ascendance, p. 10, deux générations Rupprecht à Völklingen](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) | 3 |
+| SRX5 | [Rudolf Klein • Descendance de Hans Conrad Reppert, p. 190, n° 1461, Maria Katharina Klicker, Johann Nicolaus Rupprecht et leurs parents](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190) | 7 |
+| SRX6 | [Rudolf Klein • Descendance de Hans Conrad Reppert, p. 248, n° 1870, les enfants du couple Kurtz et Rupprecht](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=248) | 5 |
+| SRX7 | [Rudolf Klein • Descendance de Hans Conrad Reppert, p. 355, n° 2701, les enfants de Johann Andreas Rupprecht et d’Anna Dorothea Kurtz](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=355) | 1 |
+| SRX8 | [Rudolf Klein • Descendance de Hans Conrad Reppert, p. 356, n° 2703 à 2706, ménages Rupprecht et Weber](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356) | 0 |
+| SRX9 | [Rudolf Klein • Karrenbauer, p. 144, n° 1172, Anna Margaretha Hubig et Conrad Dönig](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=144) | 0 |
+| SRX10 | [Archion • Église protestante en Rhénanie, fonds de Völklingen, inventaire des registres](https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/) | 0 |
 
 ## Pistes annexes
 

@@ -78,7 +78,7 @@ def publish_relatives(records,ancestors,sources,path):
             married=any(s.startswith('1 MARR') for s in lines),wedding=' · '.join(filter(None,[date,town])),
             sources=references(lines)))
         # Pour ces ménages, l’identité du conjoint elle-même est proposée.
-        if (key in {'@F964239@','@F964240@','@F969216@','@F969217@','@F969327@'}
+        if (key in {'@F964278@','@F964283@','@F964239@','@F964240@','@F969216@','@F969217@','@F969327@'}
                 or 969343<=int(key[2:-1])<=969347 or 964244<=int(key[2:-1])<=964254 or 969120<=int(key[2:-1])<=969126):
             families[-1]['uncertainCouple']=True
         # Ne présenter un divorce dans la chronologie que si sa date est lisible.

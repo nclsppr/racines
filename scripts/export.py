@@ -95,12 +95,16 @@ for n,p in ppl.items():
         birth_refs[n]=death_refs[n]=[record]
 birth_refs[10758]=death_refs[10758]=['YRZ10758','YRMOBH']
 marriage_refs.update({696: ['YR1392', 'YR1393', 'YRP54', 'SFP124'], 5379: ['YRZ10758', 'YRZEL', 'YRMOBH'], 10758: ['YR21516', 'YR21517'], 43032: ['YR86064', 'YR86065'], 43035: ['YR86070', 'YR86071'], 1455: ['YR2910', 'YR2911', 'YRSAND0', 'YRSAND1']})
-birth_refs[1388]=['RSRP113','RSR1388']
+birth_refs[1388]=['RSRP113','RSR1388','SRX1','SRX4','SRX5']
+for n in (694,695,1389,1390,1391):
+    refs=['SRX5','SRX6'] if n in (694,695) else ['SRX5']
+    refs+={694:['KG29','SRX4'],695:['KG28'],1389:['RSR1389','RSRP41'],1390:['RSR1390','KG27'],1391:['KG27']}[n]
+    birth_refs[n]=death_refs[n]=refs
 birth_refs[3297]=['RSRB290','RSR3297']
 marriage_refs.update({102:['RSRT544','SW10','SW11'],205:['RSR410','RSR411'],411:['RSR822','RSR823'],
     823:['RSR1646','RSR1647'],412:['RSR824','RSR825'],824:['RSRB247','RSRP75','RSR1648','RSR1649'],
     1648:['RSRB246','RSRB290','RSR3296','RSR3297'],415:['RSR830','RSR831'],
-    694:['RSR1388','RSR1389','RSRP41','RSRP113'],1389:['RSRP41','RSRB146','SFB270'],
+    694:['RSR1388','RSR1389','RSRP41','RSRP113','SRX4'],1389:['RSRP41','RSRB146','SFB270'],
     1390:['RSR2780','RSR2781','RSRP68','RSRP138'],2780:['RSR5560','RSR5561','RSRP68','SFP35'],
     685:['RSR1370','RSR1371'],1370:['RSR2740','RSR2741'],2740:['RSR5480','RSR5481']})
 birth_refs.update({196:['SC10'],197:['SC10'],198:['SC12'],199:['SC12']})
@@ -529,6 +533,10 @@ for n in sorted(ppl):
         raw('2 PLAC Merlebach')
         cite(['R1','R2','R4'],2)
     if n==8:occupation('Plombier',['D'])
+    if n==694:event('BAPM','16 DEC 1725','Völklingen (Sarre)',['SRX5','SRX6'])
+    if n==1389:event('BAPM','18 FEB 1691','Völklingen (Sarre)',['SRX5','RSRP41'])
+    if n in (694,695,1389,1391):
+        event('CONF',{694:'1740',695:'1742',1389:'1705',1391:'1721'}[n],refs=['SRX5'])
     if n==2704:event('BAPM','APR 1640',p['baptismPlace'],['SFT68'])
     if n==10:
         event('BAPM','9 SEP 1897','Hamborn (Allemagne)',['DU4'])
@@ -1094,7 +1102,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969491 and not 965812<=i<=965840 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969491 and not 965812<=i<=965898 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -1164,6 +1172,14 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         event('RESI','16 JUN 1934','Sainte-Marie-aux-Chênes',['MZMPARIS'])
         text_line(2,'NOTE','Domicile déclaré au mariage à Paris.')
     if i in parentes.baptisms_voelklingen:event('BAPM',parentes.baptisms_voelklingen[i],parentes.VO,refs)
+    if i in parentes.tyrol_baptisms:
+        date,source_id=parentes.tyrol_baptisms[i]
+        event('BAPM',date,parentes.UMH,[source_id])
+    if i==965861:event('BURI','11 DEC 1838',parentes.VO,['SF13'])
+    if i==965863:event('BURI','19 MAR 1776',parentes.VO,['SRX6'])
+    if i==965871:event('BAPM','25 JUN 1772','Malstatt (Sarre)',['SRX8'])
+    if i==965872:event('BAPM','1 SEP 1802','Kölln (Sarre)',['SRX8'])
+    if i==965877:event('CONF','1772',parentes.VO,['SRX8'])
     for record in parentes.kinzig.events.get(i,()):event(*record)
     if i==969001:event('BAPM','14 SEP 1847',birth[1],['BWF1'])
     if i==969002:event('BAPM',*birth,['BWF3'])
@@ -1510,6 +1526,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303):event('MARR',when,where,ref.split())
     if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.')
+    if f==964278:text_line(1,'NOTE','Le père de ces enfants pourrait être le veuf de 1631. Sa première épouse n’est pas nommée au remariage.')
+    if 964279<=f<=964297 and when:text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.')
     if f in (964276,964277):text_line(2,'NOTE','Mariage d’après les relevés familiaux. La date reste à vérifier dans le registre.')
     if f==969339:text_line(2,'NOTE','La table porte le 19 janvier sur les deux lignes, avec deux numéros différents.')
     if f==969340:
@@ -1876,6 +1894,14 @@ assert all('1 BIRT' not in records[f'@I{i}@'] for i in [969451,969453])
 for f,year in [(969307,1795),(969308,1805),(969341,1760),(969342,1759),(969344,1734)]:
     assert f'2 DATE {year}' in records[f'@F{f}@']
     assert any(line.startswith('2 NOTE Mariage à confirmer') for line in records[f'@F{f}@'])
+assert {'1 HUSB @I5408@','1 WIFE @I965841@','1 CHIL @I965842@'} <= set(records['@F964278@'])
+assert '1 CHIL @I965842@' not in records['@F2704@']
+assert '2 STAT challenged' in records['@I965842@']
+assert {'1 CHIL @I965846@','1 CHIL @I965847@','1 CHIL @I965848@','1 CHIL @I2704@','1 CHIL @I965849@'} <= set(records['@F2704@'])
+assert '2 DATE 22 FEB 1643' in records['@I965849@'] and '1 BIRT' not in records['@I965849@']
+assert {'1 BAPM','2 DATE 16 DEC 1725','2 DATE DEC 1725','2 DATE 1776'} <= set(records['@I694@'])
+assert '2 DATE APR 1718' in records['@F694@']
+assert all('2 DATE 5 APR 1774' in records[key] for key in ('@F173@','@F964282@'))
 assert {'1 HUSB @I969320@','1 WIFE @I969476@','2 DATE 2 DEC 1844'} <= set(records['@F969348@'])
 assert {'2 DATE 29 SEP 1773','2 DATE 8 JAN 1850'} <= set(records['@I969320@'])
 assert {'2 DATE 18 SEP 1784','2 DATE 21 FEB 1851','2 DATE 24 FEB 1851'} <= set(records['@I969322@'])

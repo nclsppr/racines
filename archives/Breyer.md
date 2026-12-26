@@ -48,6 +48,19 @@ Les [relevés de Peter Burg](https://peter-burg.de/saarland/friedrichweiler/einw
 
 Le [décret de naturalisation du 20 février 1923](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ051947_D-medium.jpg) établit le lien entre Georges, ancien soldat de la Légion étrangère habitant Jœuf, et son fils Pierre Émile. Le père et le fils sont nés à Friedrichweiler les 10 janvier 1882 et 13 mars 1911. Le [répertoire, p. 263](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057653#page=263) renvoie au dossier **42240 X 14, BB/11/6503**. À confronter au mariage de Pierre Émile que Peter Burg situe à Jœuf le 19 août 1933 pour vérifier le nom de sa mère.
 
+## Les enfants Mang à Umhausen
+
+Le [mariage de Philipp avec Elisabeth Santer en 1631](https://matriken.tirol.gv.at/view/701312) le dit veuf. Le rattachement au foyer antérieur est proposé. Les baptêmes nomment deux couples, la première épouse du veuf reste à vérifier. L’identité du petit Marcus et du mari de Maria Löw en Sarre demeure ouverte.
+
+- Avec Anna Frischmann, [Christian](https://matriken.tirol.gv.at/view/699286), [Apolonia](https://matriken.tirol.gv.at/view/699287), [Bartholomäus](https://matriken.tirol.gv.at/view/699296) et [Georg](https://matriken.tirol.gv.at/view/699306), de 1614 à 1627. [Deux décès d’Anna Frischmann](https://matriken.tirol.gv.at/view/700364) les 18 avril 1628 et 1629, aucun attribué.
+- Avec Elisabeth Santer, [Barbara](https://matriken.tirol.gv.at/view/699331), [Jacob en 1635](https://matriken.tirol.gv.at/view/699346), [Jacob en 1637](https://matriken.tirol.gv.at/view/699358), [Marcus](https://matriken.tirol.gv.at/view/699369) et [Georg en 1643](https://matriken.tirol.gv.at/view/699372). Les deux filles du [registre des morts de 1635](https://matriken.tirol.gv.at/view/700374) restent anonymes. Le nom de la mère ne figure pas sur cette ligne.
+
+## Deux doubles noces à Völklingen
+
+Le livre Karrenbauer donne les [Hubig et Kurtz en 1740](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=142) et les [deux enfants mariés le 5 avril 1774](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143). Le livre Reppert du même auteur permet de suivre le [foyer Klicker et Rupprecht](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190), [Johann Georg en 1775](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=248) et les [foyers de deux frères nés le même jour](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356). Plusieurs livres reprennent les travaux de Rudolf Klein. Chaque filiation tirée de ces compilations reste à vérifier.
+
+La [notice héraldique de 1984](https://eherold.org/emblem/wappen-rupprecht/) et [Schlimm](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) donnent le 28 novembre 1692 pour la naissance de Johann Heinrich à Laupen. Püttlingen donne 1693. [Le registre de Laupen](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=138) ne permet pas encore de lui attribuer des parents. Les lectures qui divergent pour les dates des deux générations suivantes sont conservées dans les notes des fiches.
+
 ## Homonymes et indices locaux
 
 Deux foyers Breyer sont documentés dans des arbres collaboratifs pour cette période. Les fiches Geneanet seules ne permettent pas de les départager. Ces exemples montrent le risque d’une attribution par simple proximité géographique.

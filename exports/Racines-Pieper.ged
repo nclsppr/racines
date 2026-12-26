@@ -5272,6 +5272,7 @@
 2 DATE 5 DEC 1777
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SSF40@
+2 SOUR @SSF13@
 2 SOUR @SKG25@
 2 SOUR @SKG1@
 2 SOUR @SKG2@
@@ -5282,12 +5283,12 @@
 2 SOUR @SSF39@
 2 SOUR @SSF6@
 2 SOUR @SSF12@
-2 SOUR @SSF13@
 2 SOUR @SSF2@
 1 DEAT
 2 DATE 20 SEP 1864
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SSF40@
+2 SOUR @SSF13@
 2 SOUR @SKG25@
 2 SOUR @SKG1@
 2 SOUR @SKG2@
@@ -5298,7 +5299,6 @@
 2 SOUR @SSF39@
 2 SOUR @SSF6@
 2 SOUR @SSF12@
-2 SOUR @SSF13@
 2 SOUR @SSF2@
 1 BAPM
 2 DATE 7 DEC 1777
@@ -5312,6 +5312,8 @@
 1 NOTE Deux homonymes. Le livre de familles Büch propose la tante née en 1761. La notice n° 403 de Völklingen citée par Grathwohl désigne la nièce de 1777, bien plus probable au vu des naissances jusqu’en 1822. À vérifier sur le mari
 2 CONC age de 1797.
 1 SOUR @SSF40@
+1 SOUR @SSRX6@
+1 SOUR @SSF13@
 1 SOUR @SKG25@
 1 SOUR @SKG1@
 1 SOUR @SKG2@
@@ -5322,7 +5324,6 @@
 1 SOUR @SSF39@
 1 SOUR @SSF6@
 1 SOUR @SSF12@
-1 SOUR @SSF13@
 1 SOUR @SSF2@
 0 @I174@ INDI
 1 NAME Georg Friedrich /HUPPERT/
@@ -7990,6 +7991,7 @@
 1 BIRT
 2 DATE 20 NOV 1747
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
 2 SOUR @SSF40@
 2 SOUR @SKG4@
 2 SOUR @SKG1@
@@ -7998,6 +8000,7 @@
 1 DEAT
 2 DATE 26 AUG 1794
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
 2 SOUR @SSF40@
 2 SOUR @SKG4@
 2 SOUR @SKG1@
@@ -8012,7 +8015,10 @@
 1 FAMS @F173@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Fils du marié de la double noce de 1740 et frère de la Catharina née en 1761. Le relevé du foyer n° 1012 le donne pour père de celle de 1777.
+1 NOTE En 1774, il se marie le même jour que sa sœur Anna Dorothea. Leurs époux sont frère et sœur. Le relevé du foyer n° 1012 le donne pour père de Catharina née en 1777. Sa propre sœur du même prénom est née en 1761.
+1 SOUR @SSF13@
+1 SOUR @SSRX6@
+1 SOUR @SSRX4@
 1 SOUR @SSF40@
 1 SOUR @SKG4@
 1 SOUR @SKG1@
@@ -8026,6 +8032,7 @@
 1 BIRT
 2 DATE 16 MAY 1752
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
 2 SOUR @SSF40@
 2 SOUR @SKG28@
 2 SOUR @SKG29@
@@ -8036,6 +8043,7 @@
 1 DEAT
 2 DATE 17 AUG 1812
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
 2 SOUR @SSF40@
 2 SOUR @SKG28@
 2 SOUR @SKG29@
@@ -8052,7 +8060,10 @@
 1 FAMS @F173@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Elle se serait mariée en 1774 et aurait eu une fille du même prénom en 1777.
+1 NOTE Son frère Johann Andreas épouse le même jour Anna Dorothea Kurtz, sœur de son mari. Les relevés la donnent pour mère de Johann Georg en 1775 et de Catharina en 1777.
+1 SOUR @SSRX5@
+1 SOUR @SSRX6@
+1 SOUR @SSF13@
 1 SOUR @SSF40@
 1 SOUR @SKG28@
 1 SOUR @SKG29@
@@ -11638,20 +11649,22 @@
 1 BIRT
 2 DATE 22 JAN 1713
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+2 SOUR @SSF12@
+2 SOUR @SSF26@
 2 SOUR @SKG4@
 2 SOUR @SKG6@
-2 SOUR @SSF12@
 2 SOUR @SSF15@
-2 SOUR @SSF26@
 2 SOUR @SSF9@
 1 DEAT
 2 DATE 24 SEP 1792
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+2 SOUR @SSF12@
+2 SOUR @SSF26@
 2 SOUR @SKG4@
 2 SOUR @SKG6@
-2 SOUR @SSF12@
 2 SOUR @SSF15@
-2 SOUR @SSF26@
 2 SOUR @SSF9@
 1 FAMC @F691@
 2 STAT challenged
@@ -11659,11 +11672,12 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le livre de famille le donne pour frère de Maria Johannetta et d’Anna Margaretha. Il se marie le même jour que cette dernière.
+1 SOUR @SSF13@
+1 SOUR @SSF12@
+1 SOUR @SSF26@
 1 SOUR @SKG4@
 1 SOUR @SKG6@
-1 SOUR @SSF12@
 1 SOUR @SSF15@
-1 SOUR @SSF26@
 1 SOUR @SSF9@
 0 @I693@ INDI
 1 NAME Anna Elisabeth /HUBIG/
@@ -11673,25 +11687,25 @@
 1 BIRT
 2 DATE 15 FEB 1720
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+2 SOUR @SSF12@
 2 SOUR @SSFL16@
 2 SOUR @SSFK155@
 2 SOUR @SKG4@
 2 SOUR @SKG6@
 2 SOUR @SSF14@
-2 SOUR @SSF12@
-2 SOUR @SSF13@
 2 SOUR @SSF20@
 2 SOUR @SSF21@
 1 DEAT
 2 DATE 16 MAR 1776
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+2 SOUR @SSF12@
 2 SOUR @SSFL16@
 2 SOUR @SSFK155@
 2 SOUR @SKG4@
 2 SOUR @SKG6@
 2 SOUR @SSF14@
-2 SOUR @SSF12@
-2 SOUR @SSF13@
 2 SOUR @SSF20@
 2 SOUR @SSF21@
 1 BAPM
@@ -11704,13 +11718,13 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Baptisée le 18 février 1720. Ne pas la confondre avec son homonyme née en 1743.
+1 SOUR @SSF13@
+1 SOUR @SSF12@
 1 SOUR @SSFL16@
 1 SOUR @SSFK155@
 1 SOUR @SKG4@
 1 SOUR @SKG6@
 1 SOUR @SSF14@
-1 SOUR @SSF12@
-1 SOUR @SSF13@
 1 SOUR @SSF20@
 1 SOUR @SSF21@
 0 @I694@ INDI
@@ -11719,25 +11733,38 @@
 2 SURN RUPPRECHT
 1 SEX M
 1 BIRT
+2 DATE DEC 1725
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
+2 SOUR @SSRX6@
+2 SOUR @SKG29@
+2 SOUR @SSRX4@
+1 DEAT
+2 DATE 1776
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
+2 SOUR @SSRX6@
+2 SOUR @SKG29@
+2 SOUR @SSRX4@
+1 BAPM
 2 DATE 16 DEC 1725
 2 PLAC Völklingen, Sarre, Allemagne
-2 SOUR @SKG29@
-2 SOUR @SKG28@
-2 SOUR @SKG5@
-2 SOUR @SKG6@
-1 DEAT
-2 DATE 22 NOV 1776
-2 PLAC Völklingen, Sarre, Allemagne
-2 SOUR @SKG29@
-2 SOUR @SKG28@
-2 SOUR @SKG5@
-2 SOUR @SKG6@
+2 SOUR @SSRX5@
+2 SOUR @SSRX6@
+1 CONF
+2 DATE 1740
+2 SOUR @SSRX5@
 1 FAMC @F694@
 2 STAT challenged
 1 FAMS @F347@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Les parents de Catharina Margaretha sont ceux proposés par Grathwohl.
+1 NOTE Rudolf Klein distingue la naissance du 12 décembre 1725 et le baptême du 16. D’autres relevés donnent le 16 pour la naissance. Il est confirmé en 1740. Le décès est donné au 22 septembre 1776 par Klein et au 22 novembre par Grat
+2 CONC hwohl et Schlimm. Les parents de Catharina Margaretha sont à confirmer.
+1 SOUR @SSRX5@
+1 SOUR @SSRX6@
+1 SOUR @SSRX4@
+1 SOUR @SSRX7@
 1 SOUR @SRSR1388@
 1 SOUR @SRSR1389@
 1 SOUR @SRSRP41@
@@ -11752,27 +11779,28 @@
 2 SURN KLICKER
 1 SEX F
 1 BIRT
-2 DATE 15 OCT 1728
+2 DATE 1728
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
+2 SOUR @SSRX6@
 2 SOUR @SKG28@
-2 SOUR @SKG27@
-2 SOUR @SKG29@
-2 SOUR @SKG5@
-2 SOUR @SKG6@
 1 DEAT
 2 DATE 24 OCT 1753
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
+2 SOUR @SSRX6@
 2 SOUR @SKG28@
-2 SOUR @SKG27@
-2 SOUR @SKG29@
-2 SOUR @SKG5@
-2 SOUR @SKG6@
+1 CONF
+2 DATE 1742
+2 SOUR @SSRX5@
 1 FAMC @F695@
 2 STAT challenged
 1 FAMS @F347@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Elle serait morte l’année suivant la naissance de sa fille.
+1 NOTE Née en 1728. Le livre Reppert donne le 15 août pour sa naissance et son baptême et signale sa confirmation en 1742. Grathwohl propose le 15 octobre. Le décès du 24 octobre 1753 suit d’un an la naissance de Catharina Margaretha.
+1 SOUR @SSRX5@
+1 SOUR @SSRX6@
 1 SOUR @SKG28@
 1 SOUR @SKG27@
 1 SOUR @SKG29@
@@ -16047,6 +16075,8 @@
 1 BIRT
 2 DATE ABT 1678
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SSFL16@
 2 SOUR @SSFSCH9@
 2 SOUR @SSFL15@
@@ -16056,10 +16086,11 @@
 2 SOUR @SKG28@
 2 SOUR @SSF16@
 2 SOUR @SSF9@
-2 SOUR @SSF12@
 1 DEAT
 2 DATE 30 DEC 1739
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SSFL16@
 2 SOUR @SSFSCH9@
 2 SOUR @SSFL15@
@@ -16069,8 +16100,9 @@
 2 SOUR @SKG28@
 2 SOUR @SSF16@
 2 SOUR @SSF9@
-2 SOUR @SSF12@
 1 OCCU Maître tailleur
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SSFL16@
 2 SOUR @SSFSCH9@
 2 SOUR @SSFL15@
@@ -16080,7 +16112,6 @@
 2 SOUR @SKG28@
 2 SOUR @SSF16@
 2 SOUR @SSF9@
-2 SOUR @SSF12@
 1 FAMC @F1382@
 2 STAT challenged
 1 FAMS @F691@
@@ -16088,6 +16119,8 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Selon un relevé de Rudolf Klein, il meurt le lendemain d’une chute d’échelle dans une grange. Les sources placent sa naissance en 1678 ou 1679. Trois de ses enfants apparaissent dans cette ascendance, Anna Elisabeth, Maria Johannet
 2 CONC ta et Johann Sebastian.
+1 SOUR @SSF12@
+1 SOUR @SSF13@
 1 SOUR @SSFL16@
 1 SOUR @SSFSCH9@
 1 SOUR @SSFL15@
@@ -16097,7 +16130,6 @@
 1 SOUR @SKG28@
 1 SOUR @SSF16@
 1 SOUR @SSF9@
-1 SOUR @SSF12@
 0 @I1383@ INDI
 1 NAME Anna Agnes /REPPERT/
 2 GIVN Anna Agnes
@@ -16106,6 +16138,8 @@
 1 BIRT
 2 DATE 21 OCT 1680
 2 PLAC Klarenthal, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SKG26@
 2 SOUR @SKG27@
 2 SOUR @SKG28@
@@ -16113,9 +16147,10 @@
 2 SOUR @SSF16@
 2 SOUR @SSF28@
 2 SOUR @SSF9@
-2 SOUR @SSF12@
 1 DEAT
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SKG26@
 2 SOUR @SKG27@
 2 SOUR @SKG28@
@@ -16123,13 +16158,14 @@
 2 SOUR @SSF16@
 2 SOUR @SSF28@
 2 SOUR @SSF9@
-2 SOUR @SSF12@
 1 FAMC @F1383@
 2 STAT challenged
 1 FAMS @F691@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Également appelée Anna Angelika. La date de décès du 16 avril 1734 chez les généalogistes diverge de l’année 1735 donnée par H. Laufer.
+1 SOUR @SSF12@
+1 SOUR @SSF13@
 1 SOUR @SKG26@
 1 SOUR @SKG27@
 1 SOUR @SKG28@
@@ -16137,7 +16173,6 @@
 1 SOUR @SSF16@
 1 SOUR @SSF28@
 1 SOUR @SSF9@
-1 SOUR @SSF12@
 0 @I1386@ INDI
 1 NAME Johann Theobald /HUBIG/
 2 GIVN Johann Theobald
@@ -16146,26 +16181,29 @@
 1 BIRT
 2 DATE ABT 1686
 2 PLAC Niedersalbach, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SSFL16@
 2 SOUR @SSF20@
 2 SOUR @SSF14@
-2 SOUR @SSF12@
 2 SOUR @SSF22@
 2 SOUR @SSF23@
 1 DEAT
 2 DATE 9 JAN 1738
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SSFL16@
 2 SOUR @SSF20@
 2 SOUR @SSF14@
-2 SOUR @SSF12@
 2 SOUR @SSF22@
 2 SOUR @SSF23@
 1 OCCU Tailleur et maître tisserand de lin
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SSFL16@
 2 SOUR @SSF20@
 2 SOUR @SSF14@
-2 SOUR @SSF12@
 2 SOUR @SSF22@
 2 SOUR @SSF23@
 1 FAMC @F1386@
@@ -16174,10 +16212,11 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Klein lui attribue deux métiers, tailleur et maître tisserand de lin, ainsi que des fonctions dans la paroisse. Les lectures du mois de son mariage avec Maria Catharina divergent.
+1 SOUR @SSF12@
+1 SOUR @SSF13@
 1 SOUR @SSFL16@
 1 SOUR @SSF20@
 1 SOUR @SSF14@
-1 SOUR @SSF12@
 1 SOUR @SSF22@
 1 SOUR @SSF23@
 0 @I1387@ INDI
@@ -16188,20 +16227,22 @@
 1 BIRT
 2 DATE ABT 1689
 2 PLAC Fürstenhausen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SSFL16@
 2 SOUR @SSFK155@
 2 SOUR @SSF3598@
 2 SOUR @SSF21@
-2 SOUR @SSF12@
 2 SOUR @SSF24@
 2 SOUR @SSF25@
 1 DEAT
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF13@
 2 SOUR @SSFL16@
 2 SOUR @SSFK155@
 2 SOUR @SSF3598@
 2 SOUR @SSF21@
-2 SOUR @SSF12@
 2 SOUR @SSF24@
 2 SOUR @SSF25@
 1 FAMC @F1387@
@@ -16211,11 +16252,12 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le livre des familles Karrenbauer la nomme parmi les enfants de Lorenz et Anna Gertraud. La liste de rzender s’arrête à une sœur née vers 1687. Les relevés placent le décès de Maria Catharina le 20 juin 1762 ou 1763 à Völkling
 2 CONC en. Klein donne 1687 dans sa liste d’ascendants et 1689 dans son livre des familles.
+1 SOUR @SSF12@
+1 SOUR @SSF13@
 1 SOUR @SSFL16@
 1 SOUR @SSFK155@
 1 SOUR @SSF3598@
 1 SOUR @SSF21@
-1 SOUR @SSF12@
 1 SOUR @SSF24@
 1 SOUR @SSF25@
 0 @I1388@ INDI
@@ -16224,10 +16266,13 @@
 2 SURN RUPPRECHT
 1 SEX M
 1 BIRT
-2 DATE 1693
+2 DATE ABT 1693
 2 PLAC Laupen, Suisse
 2 SOUR @SRSRP113@
 2 SOUR @SRSR1388@
+2 SOUR @SSRX1@
+2 SOUR @SSRX4@
+2 SOUR @SSRX5@
 1 DEAT
 2 DATE 25 JAN 1738
 2 PLAC Völklingen, Sarre, Allemagne
@@ -16235,11 +16280,17 @@
 1 FAMS @F694@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Hans Heinrich dans l’index de Püttlingen. L’année et le lieu de naissance viennent de cet index. La généalogie de Grathwohl précise le canton de Berne.
+1 NOTE Hanß Heinrich dans la notice héraldique Rupprecht de 1984. Celle-ci et les généalogies Schlimm et Klein indiquent le 28 novembre 1692 à Laupen. L’index de Püttlingen donne 1693. La date du décès à Völklingen, le 25 janvier 17
+2 CONC 38, concorde. Le baptême en Suisse reste à identifier.
+1 SOUR @SSRX1@
+1 SOUR @SSRX4@
+1 SOUR @SSRX5@
+1 SOUR @SRSRP113@
+1 SOUR @SSRX2@
+1 SOUR @SSRX3@
 1 SOUR @SRSR1388@
 1 SOUR @SKG29@
 1 SOUR @SRSR1389@
-1 SOUR @SRSRP113@
 1 SOUR @SRSRP41@
 0 @I1389@ INDI
 1 NAME Elisabeth Catharina /GRETZ/
@@ -16249,18 +16300,32 @@
 1 BIRT
 2 DATE 18 FEB 1691
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
 2 SOUR @SRSR1389@
+2 SOUR @SRSRP41@
 1 DEAT
-2 DATE 19 FEB 1757
+2 DATE 1757
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
 2 SOUR @SRSR1389@
+2 SOUR @SRSRP41@
+1 BAPM
+2 DATE 18 FEB 1691
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
+2 SOUR @SRSRP41@
+1 CONF
+2 DATE 1705
+2 SOUR @SSRX5@
 1 FAMC @F1389@
 2 STAT challenged
 1 FAMS @F694@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE La date de naissance est celle de Grathwohl. L’index signale un baptême en 1691. Le couple aurait eu quatre enfants, dont Johann Nicolaus en 1725.
+1 NOTE Le relevé de Klein distingue le baptême du 18 février 1691 et la confirmation de 1705. Pour son décès à Völklingen, Grathwohl donne le 19 février 1757, Klein le 6 décembre de la même année. Le couple aurait eu quatre enfants
+2 CONC , dont Johann Nicolaus.
 1 SOUR @SRSRP41@
+1 SOUR @SSRX5@
 1 SOUR @SRSRB146@
 1 SOUR @SSFB270@
 1 SOUR @SRSR2779@
@@ -16275,24 +16340,30 @@
 2 SURN KLICKER
 1 SEX M
 1 BIRT
-2 DATE 25 MAR 1705
+2 DATE ABT 1705
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
 2 SOUR @SRSR1390@
+2 SOUR @SKG27@
 1 DEAT
-2 DATE 25 OCT 1778
+2 DATE BET 1772 AND 1778
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
 2 SOUR @SRSR1390@
+2 SOUR @SKG27@
 1 FAMC @F1390@
 2 STAT challenged
 1 FAMS @F695@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le troisième Johann Andreas de cette lignée épouse Anna Elisabeth Kurtz en 1727. Les dates proviennent de Grathwohl et restent à vérifier dans les registres de Völklingen.
+1 NOTE Il épouse Anna Elisabeth Kurtz en 1727. La naissance est donnée au 25 mars 1705 par Grathwohl, au 25 mars 1704 par Klein. Pour son décès, même jour et même mois, le 25 octobre, mais deux années concurrentes, 1778 et 1772.
+1 SOUR @SSRX5@
+1 SOUR @SKG27@
 1 SOUR @SRSR2780@
 1 SOUR @SRSR2781@
 1 SOUR @SRSRP68@
 1 SOUR @SRSRP138@
 1 SOUR @SRSR1390@
-1 SOUR @SKG27@
 1 SOUR @SKG28@
 0 @I1391@ INDI
 1 NAME Anna Elisabeth /KURTZ/
@@ -16300,23 +16371,26 @@
 2 SURN KURTZ
 1 SEX F
 1 BIRT
-2 DATE 12 NOV 1707
+2 DATE NOV 1707
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
 2 SOUR @SKG27@
-2 SOUR @SKG28@
-2 SOUR @SSF15@
 1 DEAT
 2 DATE 2 JAN 1785
 2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
 2 SOUR @SKG27@
-2 SOUR @SKG28@
-2 SOUR @SSF15@
+1 CONF
+2 DATE 1721
+2 SOUR @SSRX5@
 1 FAMC @F691@
 2 STAT challenged
 1 FAMS @F695@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE L’aînée des trois enfants qui conduisent au même maître tailleur et à la même fille de verrier. Ce troisième chemin passe par sa fille Maria Catharina Klicker.
+1 NOTE Sa fille Maria Catharina Klicker épouse Johann Nicolaus Rupprecht en 1748. Grathwohl donne le 12 novembre 1707 pour la naissance d’Anna Elisabeth, Klein le 2 novembre et une confirmation en 1721. Les deux généalogistes donnent l
+2 CONC e 2 janvier 1785 pour son décès.
+1 SOUR @SSRX5@
 1 SOUR @SKG27@
 1 SOUR @SKG28@
 1 SOUR @SSF15@
@@ -20190,8 +20264,12 @@
 1 DEAT
 2 DATE ABT 1680
 2 PLAC Schaffhausen, Sarre, Allemagne
-2 SOUR @SSFT205@
 2 SOUR @SSFT68@
+2 SOUR @SSFT55@
+2 SOUR @SSFT61@
+2 SOUR @SSFT64@
+2 SOUR @SSFT71@
+2 SOUR @SSFT205@
 2 SOUR @SSFT67@
 2 SOUR @SSFW1@
 2 SOUR @SSFW2@
@@ -20214,8 +20292,12 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE En avril 1640, le prêtre d’Umhausen baptise Marcus, fils de Philipp Mang et d’Elisabeth Santer. Une tache masque le jour. Le tableau de Werbeln et WikiTree proposent une naissance le 1ᵉʳ avril 1639, que le registre de baptêmes n
 2 CONC e permet pas de confirmer. L’index de Bous donne 1640. Selon Hermann Mang, Markus part pour Schaffhausen en 1664. Son identification au mari de Maria Löw en 1668 reste à vérifier dans le mariage sarrois.
-1 SOUR @SSFT205@
 1 SOUR @SSFT68@
+1 SOUR @SSFT55@
+1 SOUR @SSFT61@
+1 SOUR @SSFT64@
+1 SOUR @SSFT71@
+1 SOUR @SSFT205@
 1 SOUR @SSFT67@
 1 SOUR @SSFW1@
 1 SOUR @SSFW2@
@@ -23702,9 +23784,19 @@
 1 SEX M
 1 BIRT
 2 PLAC Umhausen, Tyrol, Autriche
-2 SOUR @SSFT241@
 2 SOUR @SSFT205@
+2 SOUR @SSFT33@
+2 SOUR @SSFT37@
+2 SOUR @SSFT40@
+2 SOUR @SSFT46@
+2 SOUR @SSFT55@
+2 SOUR @SSFT61@
+2 SOUR @SSFT64@
 2 SOUR @SSFT68@
+2 SOUR @SSFT71@
+2 SOUR @SSFT235@
+2 SOUR @SSFT238@
+2 SOUR @SSFT241@
 2 SOUR @SSFW5@
 2 SOUR @SSFW1@
 2 SOUR @SSFW2@
@@ -23715,9 +23807,19 @@
 1 DEAT
 2 DATE 5 NOV 1654
 2 PLAC Umhausen, Tyrol, Autriche
-2 SOUR @SSFT241@
 2 SOUR @SSFT205@
+2 SOUR @SSFT33@
+2 SOUR @SSFT37@
+2 SOUR @SSFT40@
+2 SOUR @SSFT46@
+2 SOUR @SSFT55@
+2 SOUR @SSFT61@
+2 SOUR @SSFT64@
 2 SOUR @SSFT68@
+2 SOUR @SSFT71@
+2 SOUR @SSFT235@
+2 SOUR @SSFT238@
+2 SOUR @SSFT241@
 2 SOUR @SSFW5@
 2 SOUR @SSFW1@
 2 SOUR @SSFW2@
@@ -23725,14 +23827,25 @@
 2 SOUR @SSF3855@
 2 SOUR @SSF3856@
 2 SOUR @SSF3823@
+1 FAMS @F964278@
 1 FAMS @F2704@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE À Umhausen, son union avec Anna Frischmann précède celle avec Elisabeth Santer. Grathwohl relève un enfant dès 1614. La naissance estimée vers 1610 dans le tableau de Werbeln ne convient donc pas au père des deux fratries. Au mari
-2 CONC age avec Elisabeth, le curé le dit veuf. Hans et Peter Mang figurent parmi les témoins. Son décès le 5 novembre clôt la page de 1654 à Umhausen.
-1 SOUR @SSFT241@
+1 NOTE Le registre d’Umhausen nomme Philipp Mang auprès d’Anna Frischmann de 1614 à 1627, puis d’Elisabeth Santer de 1632 à 1643. Le marié de 1631 est veuf. Le rapprochement des deux Philipp suit les généalogistes. La première épo
+2 CONC use n’est pas nommée au remariage. L’année de naissance de Philipp proposée vers 1610 ne convient pas au père de Christian. Son décès, le 5 novembre, clôt la page de 1654.
 1 SOUR @SSFT205@
+1 SOUR @SSFT33@
+1 SOUR @SSFT37@
+1 SOUR @SSFT40@
+1 SOUR @SSFT46@
+1 SOUR @SSFT55@
+1 SOUR @SSFT61@
+1 SOUR @SSFT64@
 1 SOUR @SSFT68@
+1 SOUR @SSFT71@
+1 SOUR @SSFT235@
+1 SOUR @SSFT238@
+1 SOUR @SSFT241@
 1 SOUR @SSFW5@
 1 SOUR @SSFW1@
 1 SOUR @SSFW2@
@@ -23747,9 +23860,13 @@
 1 SEX F
 1 BIRT
 2 PLAC Längenfeld, Tyrol, Autriche
-2 SOUR @SSFT246@
 2 SOUR @SSFT205@
+2 SOUR @SSFT55@
+2 SOUR @SSFT61@
+2 SOUR @SSFT64@
 2 SOUR @SSFT68@
+2 SOUR @SSFT71@
+2 SOUR @SSFT246@
 2 SOUR @SSFB283@
 2 SOUR @SSFW2@
 2 SOUR @SSFW5@
@@ -23759,9 +23876,13 @@
 1 DEAT
 2 DATE 1 FEB 1665
 2 PLAC Umhausen, Tyrol, Autriche
-2 SOUR @SSFT246@
 2 SOUR @SSFT205@
+2 SOUR @SSFT55@
+2 SOUR @SSFT61@
+2 SOUR @SSFT64@
 2 SOUR @SSFT68@
+2 SOUR @SSFT71@
+2 SOUR @SSFT246@
 2 SOUR @SSFB283@
 2 SOUR @SSFW2@
 2 SOUR @SSFW5@
@@ -23771,11 +23892,15 @@
 1 FAMS @F2704@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Originaire de Längenfeld selon les généalogistes. Elle aurait eu cinq enfants avec Philipp et se serait remariée avec Abraham Schöpf en 1655. Les estimations de sa naissance vont de 1600 à 1615. Elle est désignée sous la forme Sa
-2 CONC nterin dans le registre du mariage. Le registre cite son décès le 1ᵉʳ février 1665, cinq jours après celui d’Abraham Schöpf.
-1 SOUR @SSFT246@
+1 NOTE Elisabeth Santer, dite Santerin au mariage, est originaire de Längenfeld selon les généalogistes. Cinq baptêmes la nomment auprès de Philipp Mang, de Barbara en 1632 à Georg en 1643. Elle aurait épousé Abraham Schöpf en 1655. El
+2 CONC le meurt le 1ᵉʳ février 1665, cinq jours après lui.
 1 SOUR @SSFT205@
+1 SOUR @SSFT55@
+1 SOUR @SSFT61@
+1 SOUR @SSFT64@
 1 SOUR @SSFT68@
+1 SOUR @SSFT71@
+1 SOUR @SSFT246@
 1 SOUR @SSFB283@
 1 SOUR @SSFW2@
 1 SOUR @SSFW5@
@@ -65148,6 +65273,1051 @@
 1 SOUR @SNMG36@
 1 SOUR @SNMG39@
 1 SOUR @SNMG6@
+0 @I965841@ INDI
+1 NAME Anna /FRISCHMANN/
+2 GIVN Anna
+2 SURN FRISCHMANN
+1 SEX F
+1 FAMS @F964278@
+1 NOTE Quatre baptêmes l’associent à Philipp Mang. Deux décès au nom d’Anna Frischmann sont inscrits le 18 avril, à un an d’intervalle. Aucun ne donne le nom du mari.
+1 SOUR @SSFT33@
+1 SOUR @SSFT37@
+1 SOUR @SSFT40@
+1 SOUR @SSFT46@
+1 SOUR @SSFT235@
+1 SOUR @SSF3855@
+0 @I965842@ INDI
+1 NAME Christian /MANG/
+2 GIVN Christian
+2 SURN MANG
+1 SEX M
+1 BIRT
+2 DATE 6 DEC 1614
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT33@
+2 SOUR @SSF3855@
+1 BAPM
+2 DATE 6 DEC 1614
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT33@
+1 FAMC @F964278@
+2 STAT challenged
+1 NOTE Le prêtre précise que la naissance a eu lieu le jour même du baptême. Le lien du père avec le veuf de 1631 reste à vérifier.
+1 SOUR @SSFT33@
+1 SOUR @SSF3855@
+0 @I965843@ INDI
+1 NAME Apolonia /MANG/
+2 GIVN Apolonia
+2 SURN MANG
+1 SEX F
+1 BAPM
+2 DATE SEP 1616
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT37@
+1 FAMC @F964278@
+2 STAT challenged
+1 NOTE Le baptême est en septembre 1616. Le jour pourrait se lire 29. Les deux filles que le prêtre évoque en 1635 restent anonymes.
+1 SOUR @SSFT37@
+1 SOUR @SSFT238@
+0 @I965844@ INDI
+1 NAME Bartholomäus /MANG/
+2 GIVN Bartholomäus
+2 SURN MANG
+1 SEX M
+1 BAPM
+2 DATE AUG 1622
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT40@
+1 FAMC @F964278@
+2 STAT challenged
+1 NOTE Son prénom tient sur deux lignes du tableau des baptêmes. La date semble être le 22 août. Une surcharge touche le jour.
+1 SOUR @SSFT40@
+0 @I965845@ INDI
+1 NAME Georg /MANG/
+2 GIVN Georg
+2 SURN MANG
+1 SEX M
+1 BAPM
+2 DATE 19 APR 1627
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT46@
+1 FAMC @F964278@
+2 STAT challenged
+1 NOTE La mère de ce Georg est Anna Frischmann. Un autre Georg est baptisé en 1643, fils d’Elisabeth Santer.
+1 SOUR @SSFT46@
+1 SOUR @SSFT71@
+0 @I965846@ INDI
+1 NAME Barbara /MANG/
+2 GIVN Barbara
+2 SURN MANG
+1 SEX F
+1 BAPM
+2 DATE 30 AUG 1632
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT55@
+1 FAMC @F2704@
+1 NOTE Baptisée l’année suivant le mariage de ses parents. Le registre ne nomme aucune des deux filles de Philipp Mang mortes en 1635.
+1 SOUR @SSFT55@
+1 SOUR @SSFT205@
+1 SOUR @SSFT238@
+0 @I965847@ INDI
+1 NAME Jacob /MANG/
+2 GIVN Jacob
+2 SURN MANG
+1 SEX M
+1 BAPM
+2 DATE 10 JUL 1635
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT61@
+1 FAMC @F2704@
+1 NOTE Le premier des deux baptêmes au nom de Jacobus. Hans Finkh est inscrit comme parrain.
+1 SOUR @SSFT61@
+1 SOUR @SSFT64@
+0 @I965848@ INDI
+1 NAME Jacob /MANG/
+2 GIVN Jacob
+2 SURN MANG
+1 SEX M
+1 BAPM
+2 DATE 14 FEB 1637
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT64@
+1 FAMC @F2704@
+1 NOTE Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain.
+1 SOUR @SSFT64@
+1 SOUR @SSFT61@
+0 @I965849@ INDI
+1 NAME Georg /MANG/
+2 GIVN Georg
+2 SURN MANG
+1 SEX M
+1 BAPM
+2 DATE 22 FEB 1643
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT71@
+1 FAMC @F2704@
+1 NOTE Sous le millésime 1643, la première des deux inscriptions du 22 février nomme Georgius, fils de Philipp et d’Elisabeth.
+1 SOUR @SSFT71@
+1 SOUR @SSFT46@
+0 @I965850@ INDI
+1 NAME Johann Leonhard /HUBIG/
+2 GIVN Johann Leonhard
+2 SURN HUBIG
+1 SEX M
+1 BIRT
+2 DATE 29 JUN 1715
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF13@
+2 SOUR @SSF27@
+1 DEAT
+2 DATE 20 FEB 1757
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF13@
+2 SOUR @SSF27@
+1 FAMC @F693@
+2 STAT challenged
+1 FAMS @F964279@
+1 NOTE Il épouse Anna Margaretha le jour où sa sœur Anna Elisabeth se marie avec le frère de celle-ci. Le livre donne le métier sous la forme Scheidermeister, à vérifier.
+1 SOUR @SSF12@
+1 SOUR @SSF13@
+1 SOUR @SSF27@
+0 @I965851@ INDI
+1 NAME Anna Margaretha /KURTZ/
+2 GIVN Anna Margaretha
+2 SURN KURTZ
+1 SEX F
+1 BIRT
+2 DATE 12 JUL 1716
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF27@
+2 SOUR @SSF15@
+1 DEAT
+2 DATE 14 MAR 1780
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF27@
+2 SOUR @SSF15@
+1 FAMC @F691@
+2 STAT challenged
+1 FAMS @F964279@
+1 NOTE Sœur de Johann Sebastian. Le 24 février 1740, elle épouse Johann Leonhard Hubig. Sa fille porte les mêmes prénoms.
+1 SOUR @SSF12@
+1 SOUR @SSF27@
+1 SOUR @SSF15@
+0 @I965852@ INDI
+1 NAME Anna Margaretha /HUBIG/
+2 GIVN Anna Margaretha
+2 SURN HUBIG
+1 SEX F
+1 BIRT
+2 DATE 15 JAN 1741
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSRX9@
+1 BAPM
+2 DATE 15 JAN 1741
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSRX9@
+1 FAMC @F964279@
+2 STAT challenged
+1 FAMS @F964280@
+1 NOTE Elle est baptisée sous les prénoms de sa mère. Le relevé du mariage avec Conrad Dönig nomme les deux parents.
+1 SOUR @SSF12@
+1 SOUR @SSRX9@
+0 @I965853@ INDI
+1 NAME Conrad /DÖNIG/
+2 GIVN Conrad
+2 SURN DÖNIG
+1 SEX M
+1 BIRT
+2 DATE 11 SEP 1738
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX9@
+1 BAPM
+2 DATE 11 SEP 1738
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX9@
+1 FAMC @F964281@
+2 STAT challenged
+1 FAMS @F964280@
+1 NOTE Il épouse Anna Margaretha Hubig à Völklingen en février 1763.
+1 SOUR @SSRX9@
+0 @I965854@ INDI
+1 NAME Johann Conrad /DÖNIG/
+2 GIVN Johann Conrad
+2 SURN DÖNIG
+1 SEX M
+1 BIRT
+2 DATE 6 NOV 1708
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX9@
+1 DEAT
+2 DATE 6 AUG 1781
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX9@
+1 FAMS @F964281@
+1 NOTE Père de Conrad dans la notice du mariage de 1763.
+1 SOUR @SSRX9@
+0 @I965855@ INDI
+1 NAME Anna Dorothea /FRANZ/
+2 GIVN Anna Dorothea
+2 SURN FRANZ
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1702
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX9@
+1 DEAT
+2 DATE 4 MAR 1774
+2 SOUR @SSRX9@
+1 FAMS @F964281@
+1 NOTE Mère de Conrad dans le livre de familles Karrenbauer.
+1 SOUR @SSRX9@
+0 @I965856@ INDI
+1 NAME Anna Elisabeth /KURTZ/
+2 GIVN Anna Elisabeth
+2 SURN KURTZ
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1741
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+1 DEAT
+2 DATE 2 FEB 1741
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+1 BAPM
+2 DATE 25 JAN 1741
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+1 FAMC @F346@
+2 STAT challenged
+1 NOTE Baptisée dix jours après sa cousine Anna Margaretha Hubig. Elle porte les prénoms de sa mère.
+1 SOUR @SSF13@
+0 @I965857@ INDI
+1 NAME Maria Catharina /KURTZ/
+2 GIVN Maria Catharina
+2 SURN KURTZ
+1 SEX F
+1 BIRT
+2 DATE 4 AUG 1742
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+1 DEAT
+2 DATE 7 MAR 1746
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+1 BAPM
+2 DATE 4 AUG 1742
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+1 FAMC @F346@
+2 STAT challenged
+1 NOTE Deuxième enfant de Johann Sebastian et d’Anna Elisabeth dans le livre Karrenbauer.
+1 SOUR @SSF13@
+0 @I965858@ INDI
+1 NAME Johann Peter /KURTZ/
+2 GIVN Johann Peter
+2 SURN KURTZ
+1 SEX M
+1 BIRT
+2 DATE 28 OCT 1746
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+1 DEAT
+2 DATE 6 NOV 1746
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+1 BAPM
+2 DATE 30 OCT 1746
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+1 FAMC @F346@
+2 STAT challenged
+1 NOTE Baptisé deux jours après sa naissance en octobre 1746.
+1 SOUR @SSF13@
+0 @I965859@ INDI
+1 NAME Anna Dorothea /KURTZ/
+2 GIVN Anna Dorothea
+2 SURN KURTZ
+1 SEX F
+1 BIRT
+2 DATE 15 JAN 1752
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+2 SOUR @SSRX5@
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 13 MAR 1820
+2 PLAC Malstatt, Sarre, Allemagne
+2 SOUR @SSF13@
+2 SOUR @SSRX5@
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 BAPM
+2 DATE 18 JAN 1752
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+2 SOUR @SSRX5@
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 FAMC @F346@
+2 STAT challenged
+1 FAMS @F964282@
+1 NOTE En 1774 elle épouse Johann Andreas Rupprecht, frère de la mariée du même jour. Le relevé de ses enfants la fait mourir à Malstatt.
+1 SOUR @SSF13@
+1 SOUR @SSRX5@
+1 SOUR @SSRX7@
+1 SOUR @SSRX8@
+0 @I965860@ INDI
+1 NAME Anna Margaretha /KURTZ/
+2 GIVN Anna Margaretha
+2 SURN KURTZ
+1 SEX F
+1 BIRT
+2 DATE 22 NOV 1757
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+1 DEAT
+2 DATE 11 APR 1804
+2 PLAC Niedersalbach, Sarre, Allemagne
+2 SOUR @SSF13@
+1 FAMC @F346@
+2 STAT challenged
+1 FAMS @F964283@
+1 NOTE Morte à Niedersalbach. Le livre Karrenbauer associe son nom à celui de Jakob Gross.
+1 SOUR @SSF13@
+0 @I965861@ INDI
+1 NAME Catharina Margaretha /KURTZ/
+2 GIVN Catharina Margaretha
+2 SURN KURTZ
+1 SEX F
+1 BIRT
+2 DATE 28 SEP 1761
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+2 SOUR @SSF5@
+2 SOUR @SSF6@
+2 SOUR @SKG1@
+2 SOUR @SKG4@
+2 SOUR @SKG25@
+1 DEAT
+2 DATE 8 DEC 1838
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+2 SOUR @SSF5@
+2 SOUR @SSF6@
+2 SOUR @SKG1@
+2 SOUR @SKG4@
+2 SOUR @SKG25@
+1 BAPM
+2 DATE 4 OCT 1761
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+2 SOUR @SSF5@
+2 SOUR @SSF6@
+2 SOUR @SKG1@
+2 SOUR @SKG4@
+2 SOUR @SKG25@
+1 BURI
+2 DATE 11 DEC 1838
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+1 FAMC @F346@
+2 STAT challenged
+1 NOTE La tante de la Catharina née en 1777. Certains relevés lui attribuent le mariage de 1797 avec Johann Georg Forster. L’âge à la dernière naissance rend cette lecture difficile.
+1 SOUR @SSF13@
+1 SOUR @SSF5@
+1 SOUR @SSF6@
+1 SOUR @SKG1@
+1 SOUR @SKG4@
+1 SOUR @SKG25@
+0 @I965862@ INDI
+1 NAME Johann Andreas /RUPPRECHT/
+2 GIVN Johann Andreas
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 2 JUL 1749
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+2 SOUR @SSF13@
+1 DEAT
+2 DATE 9 APR 1808
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+2 SOUR @SSF13@
+1 BAPM
+2 DATE 5 JUL 1749
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX5@
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+2 SOUR @SSF13@
+1 FAMC @F347@
+2 STAT challenged
+1 FAMS @F964282@
+1 NOTE Le frère de Catharina Margaretha épouse Anna Dorothea Kurtz le 5 avril 1774. La notice 2701 permet de retrouver leur foyer.
+1 SOUR @SSRX5@
+1 SOUR @SSRX7@
+1 SOUR @SSRX8@
+1 SOUR @SSF13@
+0 @I965863@ INDI
+1 NAME Johann Georg /KURTZ/
+2 GIVN Johann Georg
+2 SURN KURTZ
+1 SEX M
+1 BIRT
+2 DATE 19 FEB 1775
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX6@
+1 DEAT
+2 DATE 17 MAR 1776
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX6@
+1 BAPM
+2 DATE 21 FEB 1775
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX6@
+1 BURI
+2 DATE 19 MAR 1776
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX6@
+1 FAMC @F173@
+2 STAT challenged
+1 NOTE Baptisé le 21 février 1775 et inhumé le 19 mars 1776. Sa sœur Catharina naît en décembre 1777.
+1 SOUR @SSRX6@
+0 @I965864@ INDI
+1 NAME Jakob /GROSS/
+2 GIVN Jakob
+2 SURN GROSS
+1 SEX M
+1 FAMS @F964283@
+1 NOTE Son nom accompagne celui d’Anna Margaretha dans le livre Karrenbauer. Aucune date de mariage n’est relevée ici.
+1 SOUR @SSF13@
+0 @I965865@ INDI
+1 NAME Johann Andreas /RUPPRECHT/
+2 GIVN Johann Andreas
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 14 OCT 1782
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 OCCU Cultivateur
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 BAPM
+2 DATE 20 OCT 1782
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 FAMC @F964282@
+2 STAT challenged
+1 FAMS @F964284@
+1 NOTE Il porte les prénoms de son père. Le relevé du mariage de 1815 le donne cultivateur.
+1 SOUR @SSRX7@
+1 SOUR @SSRX8@
+0 @I965866@ INDI
+1 NAME /RUPPRECHT/
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 3 JUN 1785
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+1 FAMC @F964282@
+2 STAT challenged
+1 NOTE Un garçon figure à cette date, sans prénom dans la notice 2701.
+1 SOUR @SSRX7@
+0 @I965867@ INDI
+1 NAME Johann Sebastian /RUPPRECHT/
+2 GIVN Johann Sebastian
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 10 SEP 1786
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 22 JAN 1856
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 OCCU Cultivateur, épicier et journalier
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 BAPM
+2 DATE 14 SEP 1786
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 FAMC @F964282@
+2 STAT challenged
+1 FAMS @F964286@
+1 NOTE Klein lui attribue trois métiers et la même date de naissance qu’à Johann Georg Friedrich. Son mariage avec Anna Margaretha Schäfer est relevé en 1827.
+1 SOUR @SSRX7@
+1 SOUR @SSRX8@
+0 @I965868@ INDI
+1 NAME Johann Georg Friedrich /RUPPRECHT/
+2 GIVN Johann Georg Friedrich
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 10 SEP 1786
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 27 APR 1861
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+1 FAMC @F964282@
+2 STAT challenged
+1 FAMS @F964288@
+1 NOTE Né le même jour que Johann Sebastian selon le relevé. Deux de ses filles épousent successivement Georg Weber.
+1 SOUR @SSRX7@
+1 SOUR @SSRX8@
+0 @I965869@ INDI
+1 NAME Maria Catharina /RUPPRECHT/
+2 GIVN Maria Catharina
+2 SURN RUPPRECHT
+1 SEX F
+1 BIRT
+2 DATE 8 MAY 1791
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+1 DEAT
+2 DATE 8 MAY 1822
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+1 BAPM
+2 DATE 15 JUL 1791
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+1 FAMC @F964282@
+2 STAT challenged
+1 FAMS @F964289@
+1 NOTE La notice familiale place le baptême en juillet et le mariage avec Johann Nickel Groß en novembre 1814.
+1 SOUR @SSRX7@
+0 @I965870@ INDI
+1 NAME Maria Margarethe /RUPPRECHT/
+2 GIVN Maria Margarethe
+2 SURN RUPPRECHT
+1 SEX F
+1 BIRT
+2 DATE 4 FEB 1796
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+1 DEAT
+2 DATE 5 FEB 1796
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+1 BAPM
+2 DATE 5 FEB 1796
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+1 FAMC @F964282@
+2 STAT challenged
+1 NOTE Baptisée le 5 février, jour de son décès selon le livre Reppert.
+1 SOUR @SSRX7@
+0 @I965871@ INDI
+1 NAME Maria Catharina Magdalena /LUDT/
+2 GIVN Maria Catharina Magdalena
+2 SURN LUDT
+1 SEX F
+1 BIRT
+2 DATE 21 JUN 1772
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 10 JAN 1844
+2 SOUR @SSRX8@
+1 BAPM
+2 DATE 25 JUN 1772
+2 PLAC Malstatt, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMS @F964284@
+1 NOTE Baptisée à Malstatt le 25 juin 1772, fille de Christian Heinrich Ludt et d’Anna Katharina Barthel selon Klein.
+1 SOUR @SSRX8@
+0 @I965872@ INDI
+1 NAME Anna Margaretha /SCHÄFER/
+2 GIVN Anna Margaretha
+2 SURN SCHÄFER
+1 SEX F
+1 BIRT
+2 DATE 26 AUG 1802
+2 PLAC Niedersalbach, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 10 FEB 1884
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 BAPM
+2 DATE 1 SEP 1802
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964285@
+2 STAT challenged
+1 FAMS @F964286@
+1 NOTE Baptisée le 1ᵉʳ septembre à Kölln. Mariée en 1827 à Johann Sebastian Rupprecht.
+1 SOUR @SSRX8@
+0 @I965873@ INDI
+1 NAME Konrad /SCHÄFER/
+2 GIVN Konrad
+2 SURN SCHÄFER
+1 SEX M
+1 BIRT
+2 DATE 16 MAR 1772
+2 PLAC Neuhaus, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 12 APR 1857
+2 SOUR @SSRX8@
+1 FAMS @F964285@
+1 NOTE Père d’Anna Margaretha dans la notice 2704.
+1 SOUR @SSRX8@
+0 @I965874@ INDI
+1 NAME Katharina Elisabeth /GROSS/
+2 GIVN Katharina Elisabeth
+2 SURN GROSS
+1 SEX F
+1 BIRT
+2 DATE 10 AUG 1781
+2 PLAC Bietschied, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 11 MAY 1853
+2 SOUR @SSRX8@
+1 FAMS @F964285@
+1 NOTE Mère d’Anna Margaretha dans la notice 2704.
+1 SOUR @SSRX8@
+0 @I965875@ INDI
+1 NAME Katharina Margaretha /REUTLER/
+2 GIVN Katharina Margaretha
+2 SURN REUTLER
+1 SEX F
+1 BIRT
+2 DATE 30 MAY 1789
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 28 JAN 1852
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 BAPM
+2 DATE 2 JUN 1789
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964287@
+2 STAT challenged
+1 FAMS @F964288@
+1 NOTE La notice 2705 énumère sept enfants de son mariage avec Johann Georg Friedrich.
+1 SOUR @SSRX8@
+0 @I965876@ INDI
+1 NAME Johann Sebastian /REUTLER/
+2 GIVN Johann Sebastian
+2 SURN REUTLER
+1 SEX M
+1 BIRT
+2 DATE 29 APR 1758
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 20 MAR 1821
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMS @F964287@
+1 NOTE Père de Katharina Margaretha selon le relevé du mariage de 1815.
+1 SOUR @SSRX8@
+0 @I965877@ INDI
+1 NAME Anna Katharina Elisabetha /FRANZ/
+2 GIVN Anna Katharina Elisabetha
+2 SURN FRANZ
+1 SEX F
+1 BIRT
+2 DATE 29 SEP 1757
+2 PLAC Geislautern, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 31 OCT 1810
+2 SOUR @SSRX8@
+1 CONF
+2 DATE 1772
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMS @F964287@
+1 NOTE Le livre Reppert signale sa confirmation en 1772 à Völklingen.
+1 SOUR @SSRX8@
+0 @I965878@ INDI
+1 NAME Johann Nickel /GROSS/
+2 GIVN Johann Nickel
+2 SURN GROSS
+1 SEX M
+1 FAMS @F964289@
+1 NOTE Johann Nickel Groß dans la notice 2701, marié à Maria Catharina en 1814.
+1 SOUR @SSRX7@
+0 @I965879@ INDI
+1 NAME Friedrich Sebastian /RUPPRECHT/
+2 GIVN Friedrich Sebastian
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 10 NOV 1827
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 11 NOV 1827
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 BAPM
+2 DATE 10 NOV 1827
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964286@
+2 STAT challenged
+1 NOTE Baptisé le jour de sa naissance, mort le lendemain.
+1 SOUR @SSRX8@
+0 @I965880@ INDI
+1 NAME Johann Friedrich /RUPPRECHT/
+2 GIVN Johann Friedrich
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 10 DEC 1829
+2 PLAC Sellerbach, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 10 APR 1871
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 BAPM
+2 DATE 16 DEC 1829
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964286@
+2 STAT challenged
+1 FAMS @F964290@
+1 NOTE Né à Sellerbach, baptisé six jours plus tard à Völklingen où le livre relève son mariage avec Louisa Katharina Forster.
+1 SOUR @SSRX8@
+0 @I965881@ INDI
+1 NAME Peter Andreas /RUPPRECHT/
+2 GIVN Peter Andreas
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 22 APR 1831
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 12 OCT 1900
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 BAPM
+2 DATE 24 APR 1831
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964286@
+2 STAT challenged
+1 FAMS @F964291@
+1 NOTE Mariage avec Margaretha Magdalena Kunkel en juin 1856.
+1 SOUR @SSRX8@
+0 @I965882@ INDI
+1 NAME Jakob Sebastian /RUPPRECHT/
+2 GIVN Jakob Sebastian
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 15 SEP 1833
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 23 DEC 1833
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 BAPM
+2 DATE 19 SEP 1833
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964286@
+2 STAT challenged
+1 NOTE Baptisé le 19 septembre 1833.
+1 SOUR @SSRX8@
+0 @I965883@ INDI
+1 NAME Jakob /RUPPRECHT/
+2 GIVN Jakob
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 11 MAY 1835
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 11 FEB 1838
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 BAPM
+2 DATE 17 MAY 1835
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964286@
+2 STAT challenged
+1 NOTE Le prénom est imprimé Jokob dans le livre Reppert.
+1 SOUR @SSRX8@
+0 @I965884@ INDI
+1 NAME Louisa Katharina /FORSTER/
+2 GIVN Louisa Katharina
+2 SURN FORSTER
+1 SEX F
+1 FAMS @F964290@
+1 NOTE Épouse de Johann Friedrich Rupprecht dans le relevé du mariage de 1854. Le lien avec les autres Forster reste à vérifier.
+1 SOUR @SSRX8@
+0 @I965885@ INDI
+1 NAME Margaretha Magdalena /KUNKEL/
+2 GIVN Margaretha Magdalena
+2 SURN KUNKEL
+1 SEX F
+1 FAMS @F964291@
+1 NOTE Épouse de Peter Andreas dans le relevé du mariage de 1856.
+1 SOUR @SSRX8@
+0 @I965886@ INDI
+1 NAME Katharina Margaretha /RUPPRECHT/
+2 GIVN Katharina Margaretha
+2 SURN RUPPRECHT
+1 SEX F
+1 BIRT
+2 DATE 21 JUL 1816
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 25 SEP 1852
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964288@
+2 STAT challenged
+1 FAMS @F964293@
+1 NOTE Les trois premières naissances de son foyer sont à Bous, les suivantes à Völklingen. Après son décès, son mari épouse sa sœur Sophie.
+1 SOUR @SSRX8@
+0 @I965887@ INDI
+1 NAME Georg Friedrich /RUPPRECHT/
+2 GIVN Georg Friedrich
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 1 AUG 1819
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 9 JUN 1865
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964288@
+2 STAT challenged
+1 FAMS @F964295@
+1 NOTE Le livre lui donne la même date de décès qu’à son frère Johann Sebastian. Une vérification des deux actes est nécessaire.
+1 SOUR @SSRX8@
+0 @I965888@ INDI
+1 NAME Johann Sebastian /RUPPRECHT/
+2 GIVN Johann Sebastian
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 24 DEC 1821
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 9 JUN 1865
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964288@
+2 STAT challenged
+1 NOTE Le même jour de décès est donné à Georg Friedrich. Les deux dates sont à contrôler.
+1 SOUR @SSRX8@
+0 @I965889@ INDI
+1 NAME Peter Sebastian /RUPPRECHT/
+2 GIVN Peter Sebastian
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 6 DEC 1823
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 16 SEP 1866
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964288@
+2 STAT challenged
+1 FAMS @F964296@
+1 NOTE Le mariage avec Dorothea Keck est relevé en novembre 1855.
+1 SOUR @SSRX8@
+0 @I965890@ INDI
+1 NAME Georg Jakob /RUPPRECHT/
+2 GIVN Georg Jakob
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 5 NOV 1826
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 27 FEB 1895
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964288@
+2 STAT challenged
+1 FAMS @F964297@
+1 NOTE Il se marie huit jours après son frère Georg Friedrich en février 1853.
+1 SOUR @SSRX8@
+0 @I965891@ INDI
+1 NAME Sophie Margarethe /RUPPRECHT/
+2 GIVN Sophie Margarethe
+2 SURN RUPPRECHT
+1 SEX F
+1 BIRT
+2 DATE 12 FEB 1830
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 5 MAY 1871
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964288@
+2 STAT challenged
+1 FAMS @F964294@
+1 NOTE Le 21 décembre 1854 elle épouse Georg Weber, veuf de sa sœur Katharina Margaretha.
+1 SOUR @SSRX8@
+0 @I965892@ INDI
+1 NAME Christian Peter /RUPPRECHT/
+2 GIVN Christian Peter
+2 SURN RUPPRECHT
+1 SEX M
+1 BIRT
+2 DATE 14 NOV 1832
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 7 JAN 1834
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964288@
+2 STAT challenged
+1 NOTE Dernier enfant de la liste de la notice 2705.
+1 SOUR @SSRX8@
+0 @I965893@ INDI
+1 NAME Georg /WEBER/
+2 GIVN Georg
+2 SURN WEBER
+1 SEX M
+1 BIRT
+2 DATE 18 APR 1816
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 DEAT
+2 DATE 19 SEP 1882
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMC @F964292@
+2 STAT challenged
+1 FAMS @F964293@
+1 FAMS @F964294@
+1 NOTE Son nom renvoie à la fois aux notices 2706 et 2711. Il a épousé successivement deux sœurs Rupprecht.
+1 SOUR @SSRX8@
+0 @I965894@ INDI
+1 NAME Christian /WEBER/
+2 GIVN Christian
+2 SURN WEBER
+1 SEX M
+1 FAMS @F964292@
+1 NOTE Père de Georg, de Wadgassen, dans la notice 2706.
+1 SOUR @SSRX8@
+0 @I965895@ INDI
+1 NAME Magdalena Scholastika /HUBER/
+2 GIVN Magdalena Scholastika
+2 SURN HUBER
+1 SEX F
+1 DEAT
+2 DATE 31 AUG 1851
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+1 FAMS @F964292@
+1 NOTE Mère de Georg Weber. Son année de naissance est estimée dans le livre.
+1 SOUR @SSRX8@
+0 @I965896@ INDI
+1 NAME Maria Katharina /BLUMANN/
+2 GIVN Maria Katharina
+2 SURN BLUMANN
+1 SEX F
+1 FAMS @F964295@
+1 NOTE Mariée à Georg Friedrich Rupprecht le 9 février 1853.
+1 SOUR @SSRX8@
+0 @I965897@ INDI
+1 NAME Dorothea /KECK/
+2 GIVN Dorothea
+2 SURN KECK
+1 SEX F
+1 FAMS @F964296@
+1 NOTE Mariée à Peter Sebastian Rupprecht en 1855.
+1 SOUR @SSRX8@
+0 @I965898@ INDI
+1 NAME Margarethe /HAUSKNECHT/
+2 GIVN Margarethe
+2 SURN HAUSKNECHT
+1 SEX F
+1 FAMS @F964297@
+1 NOTE Mariée à Georg Jakob Rupprecht le 17 février 1853.
+1 SOUR @SSRX8@
 0 @I969100@ INDI
 1 NAME Marie /SCHWARTZ/
 2 GIVN Marie
@@ -73945,6 +75115,203 @@
 1 SOUR @SNMG20@
 1 SOUR @SNMG21@
 1 SOUR @SNMG32@
+0 @F964278@ FAM
+1 HUSB @I5408@
+1 WIFE @I965841@
+1 CHIL @I965842@
+1 CHIL @I965843@
+1 CHIL @I965844@
+1 CHIL @I965845@
+1 NOTE Le père de ces enfants pourrait être le veuf de 1631. Sa première épouse n’est pas nommée au remariage.
+1 SOUR @SSFT33@
+1 SOUR @SSFT37@
+1 SOUR @SSFT40@
+1 SOUR @SSFT46@
+1 SOUR @SSFT205@
+1 SOUR @SSF3855@
+0 @F964279@ FAM
+1 HUSB @I965850@
+1 WIFE @I965851@
+1 CHIL @I965852@
+1 MARR
+2 DATE 24 FEB 1740
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF12@
+2 SOUR @SSF27@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSF12@
+1 SOUR @SSF27@
+0 @F964280@ FAM
+1 HUSB @I965853@
+1 WIFE @I965852@
+1 MARR
+2 DATE 15 FEB 1763
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX9@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX9@
+0 @F964281@ FAM
+1 HUSB @I965854@
+1 WIFE @I965855@
+1 CHIL @I965853@
+1 SOUR @SSRX9@
+0 @F964282@ FAM
+1 HUSB @I965862@
+1 WIFE @I965859@
+1 CHIL @I965865@
+1 CHIL @I965866@
+1 CHIL @I965867@
+1 CHIL @I965868@
+1 CHIL @I965869@
+1 CHIL @I965870@
+1 MARR
+2 DATE 5 APR 1774
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSF13@
+2 SOUR @SSRX5@
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSF13@
+1 SOUR @SSRX5@
+1 SOUR @SSRX7@
+1 SOUR @SSRX8@
+0 @F964283@ FAM
+1 HUSB @I965864@
+1 WIFE @I965860@
+1 SOUR @SSF13@
+0 @F964284@ FAM
+1 HUSB @I965865@
+1 WIFE @I965871@
+1 MARR
+2 DATE 19 JAN 1815
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX7@
+1 SOUR @SSRX8@
+0 @F964285@ FAM
+1 HUSB @I965873@
+1 WIFE @I965874@
+1 CHIL @I965872@
+1 SOUR @SSRX8@
+0 @F964286@ FAM
+1 HUSB @I965867@
+1 WIFE @I965872@
+1 CHIL @I965879@
+1 CHIL @I965880@
+1 CHIL @I965881@
+1 CHIL @I965882@
+1 CHIL @I965883@
+1 MARR
+2 DATE 22 FEB 1827
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX7@
+1 SOUR @SSRX8@
+0 @F964287@ FAM
+1 HUSB @I965876@
+1 WIFE @I965877@
+1 CHIL @I965875@
+1 SOUR @SSRX8@
+0 @F964288@ FAM
+1 HUSB @I965868@
+1 WIFE @I965875@
+1 CHIL @I965886@
+1 CHIL @I965887@
+1 CHIL @I965888@
+1 CHIL @I965889@
+1 CHIL @I965890@
+1 CHIL @I965891@
+1 CHIL @I965892@
+1 MARR
+2 DATE 10 OCT 1815
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+2 SOUR @SSRX8@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX7@
+1 SOUR @SSRX8@
+0 @F964289@ FAM
+1 HUSB @I965878@
+1 WIFE @I965869@
+1 MARR
+2 DATE 10 NOV 1814
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX7@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX7@
+0 @F964290@ FAM
+1 HUSB @I965880@
+1 WIFE @I965884@
+1 MARR
+2 DATE 15 JUN 1854
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX8@
+0 @F964291@ FAM
+1 HUSB @I965881@
+1 WIFE @I965885@
+1 MARR
+2 DATE 19 JUN 1856
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX8@
+0 @F964292@ FAM
+1 HUSB @I965894@
+1 WIFE @I965895@
+1 CHIL @I965893@
+1 SOUR @SSRX8@
+0 @F964293@ FAM
+1 HUSB @I965893@
+1 WIFE @I965886@
+1 MARR
+2 DATE 17 OCT 1839
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX8@
+0 @F964294@ FAM
+1 HUSB @I965893@
+1 WIFE @I965891@
+1 MARR
+2 DATE 21 DEC 1854
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX8@
+0 @F964295@ FAM
+1 HUSB @I965887@
+1 WIFE @I965896@
+1 MARR
+2 DATE 9 FEB 1853
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX8@
+0 @F964296@ FAM
+1 HUSB @I965889@
+1 WIFE @I965897@
+1 MARR
+2 DATE 13 NOV 1855
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX8@
+0 @F964297@ FAM
+1 HUSB @I965890@
+1 WIFE @I965898@
+1 MARR
+2 DATE 17 FEB 1853
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SSRX8@
+2 NOTE Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.
+1 SOUR @SSRX8@
 0 @F969120@ FAM
 1 HUSB @I638@
 1 WIFE @I969100@
@@ -76010,13 +77377,14 @@
 1 SOUR @SSF2@
 1 SOUR @SSF5@
 1 SOUR @SSF40@
+1 SOUR @SSRX6@
+1 SOUR @SSF13@
 1 SOUR @SKG25@
 1 SOUR @SKG1@
 1 SOUR @SKG4@
 1 SOUR @SKG5@
 1 SOUR @SKG6@
 1 SOUR @SSF12@
-1 SOUR @SSF13@
 0 @F87@ FAM
 1 HUSB @I174@
 1 WIFE @I175@
@@ -76908,17 +78276,22 @@
 0 @F173@ FAM
 1 HUSB @I346@
 1 WIFE @I347@
+1 CHIL @I965863@
 1 CHIL @I173@
 1 MARR
 2 DATE 5 APR 1774
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SKG4@
 2 SOUR @SKG5@
+1 SOUR @SSF13@
+1 SOUR @SSRX6@
+1 SOUR @SSRX4@
 1 SOUR @SSF40@
 1 SOUR @SKG4@
 1 SOUR @SKG1@
 1 SOUR @SKG6@
 1 SOUR @SSF12@
+1 SOUR @SSRX5@
 1 SOUR @SKG28@
 1 SOUR @SKG29@
 1 SOUR @SKG5@
@@ -78089,33 +79462,44 @@
 0 @F346@ FAM
 1 HUSB @I692@
 1 WIFE @I693@
+1 CHIL @I965856@
+1 CHIL @I965857@
+1 CHIL @I965858@
+1 CHIL @I965859@
+1 CHIL @I965860@
+1 CHIL @I965861@
 1 CHIL @I346@
 1 MARR
 2 DATE 24 FEB 1740
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SSF12@
 2 SOUR @SSF13@
+1 SOUR @SSF13@
+1 SOUR @SSF12@
+1 SOUR @SSF26@
 1 SOUR @SKG4@
 1 SOUR @SKG6@
-1 SOUR @SSF12@
 1 SOUR @SSF15@
-1 SOUR @SSF26@
 1 SOUR @SSF9@
 1 SOUR @SSFL16@
 1 SOUR @SSFK155@
 1 SOUR @SSF14@
-1 SOUR @SSF13@
 1 SOUR @SSF20@
 1 SOUR @SSF21@
 0 @F347@ FAM
 1 HUSB @I694@
 1 WIFE @I695@
+1 CHIL @I965862@
 1 CHIL @I347@
 1 MARR
 2 DATE 14 MAY 1748
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SKG28@
 2 SOUR @SKG29@
+1 SOUR @SSRX5@
+1 SOUR @SSRX6@
+1 SOUR @SSRX4@
+1 SOUR @SSRX7@
 1 SOUR @SRSR1388@
 1 SOUR @SRSR1389@
 1 SOUR @SRSRP41@
@@ -79454,6 +80838,7 @@
 0 @F691@ FAM
 1 HUSB @I1382@
 1 WIFE @I1383@
+1 CHIL @I965851@
 1 CHIL @I691@
 1 CHIL @I692@
 1 CHIL @I1391@
@@ -79464,6 +80849,8 @@
 2 SOUR @SSF16@
 2 SOUR @SKG26@
 2 SOUR @SKG27@
+1 SOUR @SSF12@
+1 SOUR @SSF13@
 1 SOUR @SSFL16@
 1 SOUR @SSFSCH9@
 1 SOUR @SSFL15@
@@ -79473,11 +80860,11 @@
 1 SOUR @SKG28@
 1 SOUR @SSF16@
 1 SOUR @SSF9@
-1 SOUR @SSF12@
 1 SOUR @SSF28@
 0 @F693@ FAM
 1 HUSB @I1386@
 1 WIFE @I1387@
+1 CHIL @I965850@
 1 CHIL @I693@
 1 MARR
 2 DATE 1710
@@ -79487,10 +80874,11 @@
 2 SOUR @SSF20@
 2 SOUR @SSF14@
 2 NOTE Klein relève le 4 octobre 1710 à Kölln. Une autre lecture donne le 4 novembre. Seule l’année est retenue.
+1 SOUR @SSF12@
+1 SOUR @SSF13@
 1 SOUR @SSFL16@
 1 SOUR @SSF20@
 1 SOUR @SSF14@
-1 SOUR @SSF12@
 1 SOUR @SSF22@
 1 SOUR @SSF23@
 1 SOUR @SSFK155@
@@ -79503,17 +80891,23 @@
 1 WIFE @I1389@
 1 CHIL @I694@
 1 MARR
-2 DATE 19 APR 1718
+2 DATE APR 1718
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SRSR1388@
 2 SOUR @SRSR1389@
 2 SOUR @SRSRP41@
 2 SOUR @SRSRP113@
-2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+2 SOUR @SSRX4@
+2 NOTE Le 19 avril selon Grathwohl et le 29 avril selon la liste Schlimm. Le registre reste à vérifier.
+1 SOUR @SSRX1@
+1 SOUR @SSRX4@
+1 SOUR @SSRX5@
+1 SOUR @SRSRP113@
+1 SOUR @SSRX2@
+1 SOUR @SSRX3@
 1 SOUR @SRSR1388@
 1 SOUR @SKG29@
 1 SOUR @SRSR1389@
-1 SOUR @SRSRP113@
 1 SOUR @SRSRP41@
 1 SOUR @SRSRB146@
 1 SOUR @SSFB270@
@@ -79528,12 +80922,13 @@
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SKG27@
 2 SOUR @SKG28@
+1 SOUR @SSRX5@
+1 SOUR @SKG27@
 1 SOUR @SRSR2780@
 1 SOUR @SRSR2781@
 1 SOUR @SRSRP68@
 1 SOUR @SRSRP138@
 1 SOUR @SRSR1390@
-1 SOUR @SKG27@
 1 SOUR @SKG28@
 1 SOUR @SSF15@
 0 @F696@ FAM
@@ -80789,8 +82184,12 @@
 2 SOUR @SSF3824@
 2 SOUR @SSFB283@
 2 NOTE Les arbres concordent sur le jour. Grathwohl précise Wadgassen, WikiTree situe le mariage dans le secteur de Sarrelouis.
-1 SOUR @SSFT205@
 1 SOUR @SSFT68@
+1 SOUR @SSFT55@
+1 SOUR @SSFT61@
+1 SOUR @SSFT64@
+1 SOUR @SSFT71@
+1 SOUR @SSFT205@
 1 SOUR @SSFT67@
 1 SOUR @SSFW1@
 1 SOUR @SSFW2@
@@ -81922,6 +83321,10 @@
 0 @F2704@ FAM
 1 HUSB @I5408@
 1 WIFE @I5409@
+1 CHIL @I965846@
+1 CHIL @I965847@
+1 CHIL @I965848@
+1 CHIL @I965849@
 1 CHIL @I2704@
 1 MARR
 2 DATE 29 APR 1631
@@ -81930,9 +83333,19 @@
 2 SOUR @SSF3855@
 2 SOUR @SSF3856@
 2 NOTE Le jour semble être le 29, sur la page de droite, à la fin de la série de 1631. Plusieurs arbres donnent le 26 avril. Cette inscription est placée après celle du mois d’août.
-1 SOUR @SSFT241@
 1 SOUR @SSFT205@
+1 SOUR @SSFT33@
+1 SOUR @SSFT37@
+1 SOUR @SSFT40@
+1 SOUR @SSFT46@
+1 SOUR @SSFT55@
+1 SOUR @SSFT61@
+1 SOUR @SSFT64@
 1 SOUR @SSFT68@
+1 SOUR @SSFT71@
+1 SOUR @SSFT235@
+1 SOUR @SSFT238@
+1 SOUR @SSFT241@
 1 SOUR @SSFW5@
 1 SOUR @SSFW1@
 1 SOUR @SSFW2@
@@ -85833,10 +87246,10 @@
 1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Büch, n° 674, Matthias et Anna Eva, p. 83
 1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Buech%20Hans%201540-.pdf#page=83
 0 @SSF12@ SOUR
-1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Karrenbauer, n° 1165, le couple Kurtz et Hubig, p. 142
+1 TITL Rudolf Klein • Karrenbauer, p. 142, n° 1165, Johann Leonhard Hubig et Anna Margaretha Kurtz
 1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=142
 0 @SSF13@ SOUR
-1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Karrenbauer, n° 1167, le second couple de 1740, p. 143
+1 TITL Rudolf Klein • Karrenbauer, p. 143, n° 1167, Anna Elisabeth Hubig et Johann Sebastian Kurtz, les sept enfants et les noces de 1774
 1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143
 0 @SSF14@ SOUR
 1 TITL Rudolf Klein • Ahnen im Saarland, livre des familles Büch, les Hubig de Niedersalbach, p. 84
@@ -100123,4 +101536,64 @@
 0 @SWSGQ65@ SOUR
 1 TITL Lexique historique • Leibgeding, jouissance de revenus à vie
 1 NOTE https://lautwandel.de/lemma/leibgeding
+0 @SSFT33@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 33, Christian Mang, 6 décembre 1614, colonne de droite
+1 NOTE https://matriken.tirol.gv.at/view/699286
+0 @SSFT37@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 37, Apolonia, septembre 1616, deuxième inscription en haut à gauche
+1 NOTE https://matriken.tirol.gv.at/view/699287
+0 @SSFT40@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 40, Bartholomäus, août 1622, tableau de droite, date partiellement masquée
+1 NOTE https://matriken.tirol.gv.at/view/699296
+0 @SSFT46@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 46, Georg, 19 avril 1627, en haut à gauche
+1 NOTE https://matriken.tirol.gv.at/view/699306
+0 @SSFT55@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 55, Barbara, 30 août 1632, à droite
+1 NOTE https://matriken.tirol.gv.at/view/699331
+0 @SSFT61@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 61, Jacobus, 10 juillet 1635, première inscription à gauche
+1 NOTE https://matriken.tirol.gv.at/view/699346
+0 @SSFT64@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 64, Jacobus, 14 février 1637, à droite
+1 NOTE https://matriken.tirol.gv.at/view/699358
+0 @SSFT71@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 71, Georgius, 22 février 1643, avant la seconde inscription du 22 à droite
+1 NOTE https://matriken.tirol.gv.at/view/699372
+0 @SSFT235@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, Sterbebuch, MF 0793-5, vue 235, deux mentions d’Anna Frischmann, 18 avril 1628 et 18 avril 1629
+1 NOTE https://matriken.tirol.gv.at/view/700364
+0 @SSFT238@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, Sterbebuch, MF 0793-5, vue 238, deux filles de Philipp Mang, sous la mention de la peste de 1635, à gauche
+1 NOTE https://matriken.tirol.gv.at/view/700374
+0 @SSRX1@ SOUR
+1 TITL Eherold • Rupprecht de Laupen, notice héraldique n° 85449, armes adoptées le 19 octobre 1984
+1 NOTE https://eherold.org/emblem/wappen-rupprecht/
+0 @SSRX2@ SOUR
+1 TITL Commune de Laupen • reproductions des registres du canton de Berne, rubrique Kultur
+1 NOTE https://laupen.ch/leben/kultur/
+0 @SSRX3@ SOUR
+1 TITL Staatsarchiv des Kantons Bern • K Laupen 1, baptêmes, vues 138 et 139, années 1692 et 1693, entrée à identifier
+1 NOTE https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=138
+0 @SSRX4@ SOUR
+1 TITL Généalogie Schlimm • liste d’ascendance, p. 10, deux générations Rupprecht à Völklingen
+1 NOTE https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10
+0 @SSRX5@ SOUR
+1 TITL Rudolf Klein • Descendance de Hans Conrad Reppert, p. 190, n° 1461, Maria Katharina Klicker, Johann Nicolaus Rupprecht et leurs parents
+1 NOTE https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190
+0 @SSRX6@ SOUR
+1 TITL Rudolf Klein • Descendance de Hans Conrad Reppert, p. 248, n° 1870, les enfants du couple Kurtz et Rupprecht
+1 NOTE https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=248
+0 @SSRX7@ SOUR
+1 TITL Rudolf Klein • Descendance de Hans Conrad Reppert, p. 355, n° 2701, les enfants de Johann Andreas Rupprecht et d’Anna Dorothea Kurtz
+1 NOTE https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=355
+0 @SSRX8@ SOUR
+1 TITL Rudolf Klein • Descendance de Hans Conrad Reppert, p. 356, n° 2703 à 2706, ménages Rupprecht et Weber
+1 NOTE https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356
+0 @SSRX9@ SOUR
+1 TITL Rudolf Klein • Karrenbauer, p. 144, n° 1172, Anna Margaretha Hubig et Conrad Dönig
+1 NOTE https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=144
+0 @SSRX10@ SOUR
+1 TITL Archion • Église protestante en Rhénanie, fonds de Völklingen, inventaire des registres
+1 NOTE https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/
 0 TRLR

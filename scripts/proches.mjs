@@ -209,6 +209,21 @@ for(const id of [969320,969321,969322,969450,969451,969452,969453,969456,969457]
 }
 const georgWithLeads=kinzigLine(969303);
 assert.equal(childrenOf(969430).length,5);
+assert.deepEqual(childrenOf(5409),[965846,965847,965848,2704,965849]);
+assert.deepEqual(childrenOf(965841),[965842,965843,965844,965845]);
+assert(kinship.get(5408).get(965841).possible);
+assert(kinship.get(5408).get(965842).possible);
+assert(!kinship.get(5409).get(965846).possible);
+assert(expandKin('sarre',139).includes('baptême en 1635'));
+assert(expandKin('sarre',139).includes('baptême en 1637'));
+assert.equal(childrenOf(692).length,7);
+assert.equal(childrenOf(965862).length,6);
+assert.equal(childrenOf(965868).length,7);
+assert.equal(childrenOf(965867).length,5);
+assert.deepEqual(parentsOf(965862),[694,695]);
+assert.deepEqual(parentsOf(965859),[692,693]);
+assert.equal(P[694].baptism,'16 décembre 1725');
+for(let id=965841;id<=965898;id++)assert(Object.values(kinSections).some(ids=>ids.includes(id)),'Récit à relier pour '+id);
 assert.equal(childrenOf(965815).length,12);
 assert.equal(childrenOf(965795).length,7);
 assert.equal((lehmannFamily().match(/data-relative=/g)||[]).length,7);

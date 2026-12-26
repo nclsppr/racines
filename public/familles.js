@@ -432,6 +432,27 @@ const kinSections={
  spath1679:[969452, 969453],
  mariagemerx:[969474, 969475, 969457],
  leibgeding:[969320, 969322],
+ enfantsphilipp:[5408, 965841, 5409, 2704],
+ annafrischmann:[965841, 965842, 965843, 965844, 965845],
+ deuxavril:[965841, 5408],
+ enfantssanter:[5409, 965846, 965847, 965848, 2704, 965849, 965845],
+ jacobmang:[965847, 965848],
+ pesteumhausen:[5408, 965843, 965846],
+ laupen1692:[1388, 1389],
+ roserupprecht:[1388],
+ rupprecht1718:[1388, 1389, 694],
+ klicker1748:[694, 695, 965862, 347],
+ datesklicker:[694, 695, 1390, 1391],
+ nocesdeuxfois:[692, 693, 965851, 965850, 346, 347, 965859, 965862],
+ cousines1741:[965852, 965856, 965853, 965854, 965855],
+ septkurtz:[965856, 965857, 965858, 346, 965859, 965860, 965861, 965864],
+ johanngeorg1775:[965863, 173, 965861],
+ jumeauxrupprecht:[965862, 965859, 965865, 965866, 965867, 965868, 965869, 965870],
+ mariagesrupprecht:[965869, 965878, 965865, 965871, 965868, 965875, 965876, 965877],
+ epicierrupprecht:[965867, 965872, 965873, 965874, 965879, 965880],
+ sellerbach1829:[965880, 965884, 965881, 965885, 965882, 965883],
+ reutler1853:[965887, 965896, 965890, 965898, 965889, 965897, 965888, 965892],
+ soeursweber:[965893, 965894, 965895, 965886, 965891, 965868, 965875],
  fratriecl:[960049,960050,960051,960052,960053,960054,960055],convoi:[960040,960041,960089,960132,960042,960133,960134],
  deuxliliane:[960089,960042,960132,960133,960134],
  hubert:[960040,960041],odette:[960089,960042,960049],deuxeugene:[960040,965077],adelejuvelize:[965078],humbertjuvelize:[900101,965079],alphonsejuvelize:[900102,965080],
@@ -499,10 +520,11 @@ function expandKin(key,i){
  return '<div class="kin-jumps">'+found[1].map((n,j)=>{
   const name=names[j], homonym=names.indexOf(name)!==names.lastIndexOf(name);
   const manck=key==='journaux'&&i===87&&[969436,965832].includes(n);
-  const label=manck?name+' · '+(n===969436?'Merlebach 1918':'Guenviller 1893'):homonym?[name,dates(kinName(n))].filter(Boolean).join(' · '):name;
+  const label=manck?name+' · '+(n===969436?'Merlebach 1918':'Guenviller 1893'):homonym?[name,relativeDates(kinName(n))].filter(Boolean).join(' · '):name;
   return `<button class="pill" data-${P[n]?'id':'relative'}="${n}">${ic('people')}${e(label)}</button>`;
  }).join('')+'</div>';
 }
+const relativeDates=p=>!p.born&&p.baptism?['baptême en '+yr(p.baptism),dates(p)].filter(Boolean).join(' · '):dates(p);
 const around=p=>'Autour '+ofName(circle(p));
 const kinList=Object.values(relatives).sort((a,b)=>
  (a.surname||a.given).localeCompare(b.surname||b.given,'fr')||a.given.localeCompare(b.given,'fr')||a.id-b.id);
@@ -516,7 +538,7 @@ function relativeMatches(terms,withKin=false){
 function relativeMember(id,detail,withYears=true){
  const p=relatives[id],t=familyTrail.get(id),anchor=P[t.anchor],b=branches[t.anchor];
  const title=detail===undefined?around(anchor):detail;
- const subtitle=[p.birthName?'Nom de naissance · '+caps(p.birthName):'',p.marriedName?(p.marriedName.includes('-')?'Née '+caps(p.surname):'Épouse '+caps(p.marriedName)):'',title,withYears?dates(p):'',detail===undefined&&t.possible?(t.localDoubt?'Lien à vérifier':tag(anchor)):''].filter(Boolean).join(' · ');
+ const subtitle=[p.birthName?'Nom de naissance · '+caps(p.birthName):'',p.marriedName?(p.marriedName.includes('-')?'Née '+caps(p.surname):'Épouse '+caps(p.marriedName)):'',title,withYears?relativeDates(p):'',detail===undefined&&t.possible?(t.localDoubt?'Lien à vérifier':tag(anchor)):''].filter(Boolean).join(' · ');
  return `<button class="member" data-relative="${id}"><span class="avatar" style="background:${color[b]}">${e(initials(p))}</span><span><b>${e(nameOf(p))}</b><small>${e(subtitle||'Proche')}</small></span>${ic('next')}</button>`;
 }
 function kinLinks(id){
@@ -548,7 +570,7 @@ const linked=(id,role)=>[...kinship.get(id)?.values()||[]].filter(l=>l.role===ro
 const parentsOf=id=>P[id]?[P[id].father,P[id].mother].filter(allowed):linked(id,'Parents');
 // Number 1 answers for Nicolas and his three sisters, so their children are listed together.
 const sisters=[900001,900011,900021];
-const childrenOf=id=>[...new Set([...(kids[id]||[]),...(id===1?[1,...sisters]:[id]).flatMap(n=>linked(n,'Enfants'))])].filter(n=>id>3||!sisters.includes(n)).sort((a,b)=>sortD(kinName(a).born||'')-sortD(kinName(b).born||''));
+const childrenOf=id=>[...new Set([...(kids[id]||[]),...(id===1?[1,...sisters]:[id]).flatMap(n=>linked(n,'Enfants'))])].filter(n=>id>3||!sisters.includes(n)).sort((a,b)=>sortD(kinName(a).born||kinName(a).baptism||'')-sortD(kinName(b).born||kinName(b).baptism||''));
 const personLink=(id,desc)=>P[id]?member(P[id],desc):relativeMember(id,desc);
 const mothers=new Set(people.map(p=>p.mother));
 const femaleOf=id=>P[id]?mothers.has(id):relatives[id].sex==='F';

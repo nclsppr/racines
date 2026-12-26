@@ -2189,6 +2189,116 @@ people.extend([
 ])
 kinzig.order[964268]=[965835,965836,960273,965837,965838,965839,965840]
 
+# Umhausen. Le premier foyer est un rapprochement entre deux séries de baptêmes.
+UMH='Umhausen, Tyrol (Autriche)'
+people.extend([
+ (965841,None,False,'Anna','FRISCHMANN','F',None,None,'','SFT33 SFT37 SFT40 SFT46 SFT235 SF3855','Quatre baptêmes l’associent à Philipp Mang. Deux décès au nom d’Anna Frischmann sont inscrits le 18 avril, à un an d’intervalle. Aucun ne donne le nom du mari.'),
+ (965842,964278,True,'Christian','MANG','M',('6 DEC 1614',UMH),None,'','SFT33 SF3855','Le prêtre précise que la naissance a eu lieu le jour même du baptême. Le lien du père avec le veuf de 1631 reste à vérifier.'),
+ (965843,964278,True,'Apolonia','MANG','F',None,None,'','SFT37 SFT238','Le baptême est en septembre 1616. Le jour pourrait se lire 29. Les deux filles que le prêtre évoque en 1635 restent anonymes.'),
+ (965844,964278,True,'Bartholomäus','MANG','M',None,None,'','SFT40','Son prénom tient sur deux lignes du tableau des baptêmes. La date semble être le 22 août. Une surcharge touche le jour.'),
+ (965845,964278,True,'Georg','MANG','M',None,None,'','SFT46 SFT71','La mère de ce Georg est Anna Frischmann. Un autre Georg est baptisé en 1643, fils d’Elisabeth Santer.'),
+ (965846,2704,False,'Barbara','MANG','F',None,None,'','SFT55 SFT205 SFT238','Baptisée l’année suivant le mariage de ses parents. Le registre ne nomme aucune des deux filles de Philipp Mang mortes en 1635.'),
+ (965847,2704,False,'Jacob','MANG','M',None,None,'','SFT61 SFT64','Le premier des deux baptêmes au nom de Jacobus. Hans Finkh est inscrit comme parrain.'),
+ (965848,2704,False,'Jacob','MANG','M',None,None,'','SFT64 SFT61','Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain.'),
+ (965849,2704,False,'Georg','MANG','M',None,None,'','SFT71 SFT46','Sous le millésime 1643, la première des deux inscriptions du 22 février nomme Georgius, fils de Philipp et d’Elisabeth.'),
+])
+unions.append((964278,5408,965841,None,None,'SFT33 SFT37 SFT40 SFT46 SFT205 SF3855'))
+tyrol_baptisms={
+ 965842:('6 DEC 1614','SFT33'),965843:('SEP 1616','SFT37'),965844:('AUG 1622','SFT40'),
+ 965845:('19 APR 1627','SFT46'),965846:('30 AUG 1632','SFT55'),965847:('10 JUL 1635','SFT61'),
+ 965848:('14 FEB 1637','SFT64'),965849:('22 FEB 1643','SFT71')
+}
+
+# Les deux doubles noces de 1740 et 1774 à Völklingen, d’après les relevés de Rudolf Klein.
+people.extend([
+ (965850,693,True,'Johann Leonhard','HUBIG','M',('29 JUN 1715',VO),('20 FEB 1757',VO),'','SF12 SF13 SF27','Il épouse Anna Margaretha le jour où sa sœur Anna Elisabeth se marie avec le frère de celle-ci. Le livre donne le métier sous la forme Scheidermeister, à vérifier.'),
+ (965851,691,True,'Anna Margaretha','KURTZ','F',('12 JUL 1716',VO),('14 MAR 1780',VO),'','SF12 SF27 SF15','Sœur de Johann Sebastian. Le 24 février 1740, elle épouse Johann Leonhard Hubig. Sa fille porte les mêmes prénoms.'),
+ (965852,964279,True,'Anna Margaretha','HUBIG','F',('15 JAN 1741',VO),None,'','SF12 SRX9','Elle est baptisée sous les prénoms de sa mère. Le relevé du mariage avec Conrad Dönig nomme les deux parents.'),
+ (965853,964281,True,'Conrad','DÖNIG','M',('11 SEP 1738',VO),None,'','SRX9','Il épouse Anna Margaretha Hubig à Völklingen en février 1763.'),
+ (965854,None,False,'Johann Conrad','DÖNIG','M',('6 NOV 1708',VO),('6 AUG 1781',VO),'','SRX9','Père de Conrad dans la notice du mariage de 1763.'),
+ (965855,None,False,'Anna Dorothea','FRANZ','F',('25 JAN 1702',VO),('4 MAR 1774',''),'','SRX9','Mère de Conrad dans le livre de familles Karrenbauer.'),
+ (965856,346,True,'Anna Elisabeth','KURTZ','F',('25 JAN 1741',VO),('2 FEB 1741',VO),'','SF13','Baptisée dix jours après sa cousine Anna Margaretha Hubig. Elle porte les prénoms de sa mère.'),
+ (965857,346,True,'Maria Catharina','KURTZ','F',('4 AUG 1742',VO),('7 MAR 1746',VO),'','SF13','Deuxième enfant de Johann Sebastian et d’Anna Elisabeth dans le livre Karrenbauer.'),
+ (965858,346,True,'Johann Peter','KURTZ','M',('28 OCT 1746',VO),('6 NOV 1746',VO),'','SF13','Baptisé deux jours après sa naissance en octobre 1746.'),
+ (965859,346,True,'Anna Dorothea','KURTZ','F',('15 JAN 1752',VO),('13 MAR 1820','Malstatt (Sarre)'),'','SF13 SRX5 SRX7 SRX8','En 1774 elle épouse Johann Andreas Rupprecht, frère de la mariée du même jour. Le relevé de ses enfants la fait mourir à Malstatt.'),
+ (965860,346,True,'Anna Margaretha','KURTZ','F',('22 NOV 1757',VO),('11 APR 1804','Niedersalbach (Sarre)'),'','SF13','Morte à Niedersalbach. Le livre Karrenbauer associe son nom à celui de Jakob Gross.'),
+ (965861,346,True,'Catharina Margaretha','KURTZ','F',('28 SEP 1761',VO),('8 DEC 1838',VO),'','SF13 SF5 SF6 KG1 KG4 KG25','La tante de la Catharina née en 1777. Certains relevés lui attribuent le mariage de 1797 avec Johann Georg Forster. L’âge à la dernière naissance rend cette lecture difficile.'),
+ (965862,347,True,'Johann Andreas','RUPPRECHT','M',('2 JUL 1749',VO),('9 APR 1808',VO),'','SRX5 SRX7 SRX8 SF13','Le frère de Catharina Margaretha épouse Anna Dorothea Kurtz le 5 avril 1774. La notice 2701 permet de retrouver leur foyer.'),
+ (965863,173,True,'Johann Georg','KURTZ','M',('19 FEB 1775',VO),('17 MAR 1776',VO),'','SRX6','Baptisé le 21 février 1775 et inhumé le 19 mars 1776. Sa sœur Catharina naît en décembre 1777.'),
+ (965864,None,False,'Jakob','GROSS','M',None,None,'','SF13','Son nom accompagne celui d’Anna Margaretha dans le livre Karrenbauer. Aucune date de mariage n’est relevée ici.'),
+])
+unions.extend([
+ (964279,965850,965851,'24 FEB 1740',VO,'SF12 SF27'),
+ (964280,965853,965852,'15 FEB 1763',VO,'SRX9'),
+ (964281,965854,965855,None,None,'SRX9'),
+ (964282,965862,965859,'5 APR 1774',VO,'SF13 SRX5 SRX7 SRX8'),
+ (964283,965864,965860,None,None,'SF13'),
+])
+baptisms_voelklingen.update({
+ 965852:'15 JAN 1741',965853:'11 SEP 1738',965856:'25 JAN 1741',965857:'4 AUG 1742',
+ 965858:'30 OCT 1746',965859:'18 JAN 1752',965861:'4 OCT 1761',965862:'5 JUL 1749',965863:'21 FEB 1775'
+})
+
+
+# Foyers 2701 à 2706 du livre Reppert. Les dates restent à vérifier dans les registres de la Sarre.
+people.extend([
+ (965865,964282,True,'Johann Andreas','RUPPRECHT','M',('14 OCT 1782',VO),None,'Cultivateur','SRX7 SRX8','Il porte les prénoms de son père. Le relevé du mariage de 1815 le donne cultivateur.'),
+ (965866,964282,True,'','RUPPRECHT','M',('3 JUN 1785',VO),None,'','SRX7','Un garçon figure à cette date, sans prénom dans la notice 2701.'),
+ (965867,964282,True,'Johann Sebastian','RUPPRECHT','M',('10 SEP 1786',VO),('22 JAN 1856',VO),'Cultivateur, épicier et journalier','SRX7 SRX8','Klein lui attribue trois métiers et la même date de naissance qu’à Johann Georg Friedrich. Son mariage avec Anna Margaretha Schäfer est relevé en 1827.'),
+ (965868,964282,True,'Johann Georg Friedrich','RUPPRECHT','M',('10 SEP 1786',VO),('27 APR 1861',VO),'','SRX7 SRX8','Né le même jour que Johann Sebastian selon le relevé. Deux de ses filles épousent successivement Georg Weber.'),
+ (965869,964282,True,'Maria Catharina','RUPPRECHT','F',('8 MAY 1791',VO),('8 MAY 1822',VO),'','SRX7','La notice familiale place le baptême en juillet et le mariage avec Johann Nickel Groß en novembre 1814.'),
+ (965870,964282,True,'Maria Margarethe','RUPPRECHT','F',('4 FEB 1796',VO),('5 FEB 1796',VO),'','SRX7','Baptisée le 5 février, jour de son décès selon le livre Reppert.'),
+ (965871,None,False,'Maria Catharina Magdalena','LUDT','F',('21 JUN 1772',''),('10 JAN 1844',''),'','SRX8','Baptisée à Malstatt le 25 juin 1772, fille de Christian Heinrich Ludt et d’Anna Katharina Barthel selon Klein.'),
+ (965872,964285,True,'Anna Margaretha','SCHÄFER','F',('26 AUG 1802','Niedersalbach (Sarre)'),('10 FEB 1884',VO),'','SRX8','Baptisée le 1ᵉʳ septembre à Kölln. Mariée en 1827 à Johann Sebastian Rupprecht.'),
+ (965873,None,False,'Konrad','SCHÄFER','M',('16 MAR 1772','Neuhaus (Sarre)'),('12 APR 1857',''),'','SRX8','Père d’Anna Margaretha dans la notice 2704.'),
+ (965874,None,False,'Katharina Elisabeth','GROSS','F',('10 AUG 1781','Bietschied (Sarre)'),('11 MAY 1853',''),'','SRX8','Mère d’Anna Margaretha dans la notice 2704.'),
+ (965875,964287,True,'Katharina Margaretha','REUTLER','F',('30 MAY 1789',VO),('28 JAN 1852',VO),'','SRX8','La notice 2705 énumère sept enfants de son mariage avec Johann Georg Friedrich.'),
+ (965876,None,False,'Johann Sebastian','REUTLER','M',('29 APR 1758',VO),('20 MAR 1821',VO),'','SRX8','Père de Katharina Margaretha selon le relevé du mariage de 1815.'),
+ (965877,None,False,'Anna Katharina Elisabetha','FRANZ','F',('29 SEP 1757','Geislautern (Sarre)'),('31 OCT 1810',''),'','SRX8','Le livre Reppert signale sa confirmation en 1772 à Völklingen.'),
+ (965878,None,False,'Johann Nickel','GROSS','M',None,None,'','SRX7','Johann Nickel Groß dans la notice 2701, marié à Maria Catharina en 1814.'),
+ (965879,964286,True,'Friedrich Sebastian','RUPPRECHT','M',('10 NOV 1827',VO),('11 NOV 1827',VO),'','SRX8','Baptisé le jour de sa naissance, mort le lendemain.'),
+ (965880,964286,True,'Johann Friedrich','RUPPRECHT','M',('10 DEC 1829','Sellerbach (Sarre)'),('10 APR 1871',VO),'','SRX8','Né à Sellerbach, baptisé six jours plus tard à Völklingen où le livre relève son mariage avec Louisa Katharina Forster.'),
+ (965881,964286,True,'Peter Andreas','RUPPRECHT','M',('22 APR 1831',VO),('12 OCT 1900',VO),'','SRX8','Mariage avec Margaretha Magdalena Kunkel en juin 1856.'),
+ (965882,964286,True,'Jakob Sebastian','RUPPRECHT','M',('15 SEP 1833',VO),('23 DEC 1833',VO),'','SRX8','Baptisé le 19 septembre 1833.'),
+ (965883,964286,True,'Jakob','RUPPRECHT','M',('11 MAY 1835',VO),('11 FEB 1838',VO),'','SRX8','Le prénom est imprimé Jokob dans le livre Reppert.'),
+ (965884,None,False,'Louisa Katharina','FORSTER','F',None,None,'','SRX8','Épouse de Johann Friedrich Rupprecht dans le relevé du mariage de 1854. Le lien avec les autres Forster reste à vérifier.'),
+ (965885,None,False,'Margaretha Magdalena','KUNKEL','F',None,None,'','SRX8','Épouse de Peter Andreas dans le relevé du mariage de 1856.'),
+ (965886,964288,True,'Katharina Margaretha','RUPPRECHT','F',('21 JUL 1816',VO),('25 SEP 1852',VO),'','SRX8','Les trois premières naissances de son foyer sont à Bous, les suivantes à Völklingen. Après son décès, son mari épouse sa sœur Sophie.'),
+ (965887,964288,True,'Georg Friedrich','RUPPRECHT','M',('1 AUG 1819',VO),('9 JUN 1865',VO),'','SRX8','Le livre lui donne la même date de décès qu’à son frère Johann Sebastian. Une vérification des deux actes est nécessaire.'),
+ (965888,964288,True,'Johann Sebastian','RUPPRECHT','M',('24 DEC 1821',VO),('9 JUN 1865',VO),'','SRX8','Le même jour de décès est donné à Georg Friedrich. Les deux dates sont à contrôler.'),
+ (965889,964288,True,'Peter Sebastian','RUPPRECHT','M',('6 DEC 1823',VO),('16 SEP 1866',VO),'','SRX8','Le mariage avec Dorothea Keck est relevé en novembre 1855.'),
+ (965890,964288,True,'Georg Jakob','RUPPRECHT','M',('5 NOV 1826',VO),('27 FEB 1895',VO),'','SRX8','Il se marie huit jours après son frère Georg Friedrich en février 1853.'),
+ (965891,964288,True,'Sophie Margarethe','RUPPRECHT','F',('12 FEB 1830',VO),('5 MAY 1871',VO),'','SRX8','Le 21 décembre 1854 elle épouse Georg Weber, veuf de sa sœur Katharina Margaretha.'),
+ (965892,964288,True,'Christian Peter','RUPPRECHT','M',('14 NOV 1832',VO),('7 JAN 1834',VO),'','SRX8','Dernier enfant de la liste de la notice 2705.'),
+ (965893,964292,True,'Georg','WEBER','M',('18 APR 1816','Wadgassen (Sarre)'),('19 SEP 1882',VO),'','SRX8','Son nom renvoie à la fois aux notices 2706 et 2711. Il a épousé successivement deux sœurs Rupprecht.'),
+ (965894,None,False,'Christian','WEBER','M',None,None,'','SRX8','Père de Georg, de Wadgassen, dans la notice 2706.'),
+ (965895,None,False,'Magdalena Scholastika','HUBER','F',None,('31 AUG 1851',VO),'','SRX8','Mère de Georg Weber. Son année de naissance est estimée dans le livre.'),
+ (965896,None,False,'Maria Katharina','BLUMANN','F',None,None,'','SRX8','Mariée à Georg Friedrich Rupprecht le 9 février 1853.'),
+ (965897,None,False,'Dorothea','KECK','F',None,None,'','SRX8','Mariée à Peter Sebastian Rupprecht en 1855.'),
+ (965898,None,False,'Margarethe','HAUSKNECHT','F',None,None,'','SRX8','Mariée à Georg Jakob Rupprecht le 17 février 1853.'),
+])
+unions.extend([
+ (964284,965865,965871,'19 JAN 1815',VO,'SRX7 SRX8'),
+ (964285,965873,965874,None,None,'SRX8'),
+ (964286,965867,965872,'22 FEB 1827',VO,'SRX7 SRX8'),
+ (964287,965876,965877,None,None,'SRX8'),
+ (964288,965868,965875,'10 OCT 1815',VO,'SRX7 SRX8'),
+ (964289,965878,965869,'10 NOV 1814',VO,'SRX7'),
+ (964290,965880,965884,'15 JUN 1854',VO,'SRX8'),
+ (964291,965881,965885,'19 JUN 1856',VO,'SRX8'),
+ (964292,965894,965895,None,None,'SRX8'),
+ (964293,965893,965886,'17 OCT 1839',VO,'SRX8'),
+ (964294,965893,965891,'21 DEC 1854',VO,'SRX8'),
+ (964295,965887,965896,'9 FEB 1853',VO,'SRX8'),
+ (964296,965889,965897,'13 NOV 1855',VO,'SRX8'),
+ (964297,965890,965898,'17 FEB 1853',VO,'SRX8'),
+])
+baptisms_voelklingen.update({
+ 965865:'20 OCT 1782',965867:'14 SEP 1786',965869:'15 JUL 1791',965870:'5 FEB 1796',
+ 965875:'2 JUN 1789',965879:'10 NOV 1827',965880:'16 DEC 1829',965881:'24 APR 1831',
+ 965882:'19 SEP 1833',965883:'17 MAY 1835'
+})
+
 
 # Hamann et Schmitt. Familles proposées à Seingbouse, Béning et Hombourg-Haut.
 people.extend([

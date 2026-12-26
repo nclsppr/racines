@@ -4446,6 +4446,132 @@ Une piste de Heusweiler mène à Martin Breyer et à Johanetta Sieffert, dont le
 
 Sources · [DSB6](https://forum.ahnenforschung.net/forum/thread/63744-siebert-siefert-siver/) · [DSB1](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=882) · [LGF1](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus)
 
+### Deux foyers au nom de Philipp Mang
+
+En suivant le registre d’Umhausen, on rencontre quatre fois Philipp Mang avec Anna Frischmann, puis cinq fois avec Elisabeth Santer. Au milieu, en 1631, un Philipp Mang se marie en qualité de veuf. Les généalogistes en font un seul père. Le curé ne nomme pas la première épouse au remariage. Ces deux séries de baptêmes éclairent la famille du petit Marcus, dont le départ pour la Sarre reste à établir.
+
+Sources · [SFT205](https://matriken.tirol.gv.at/view/701312) · [SFT33](https://matriken.tirol.gv.at/view/699286) · [SFT46](https://matriken.tirol.gv.at/view/699306) · [SFT55](https://matriken.tirol.gv.at/view/699331) · [SFT68](https://matriken.tirol.gv.at/view/699369) · [SFT71](https://matriken.tirol.gv.at/view/699372) · [SF3855](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=philipp) · [SFW1](https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/die-mang-s-werbelns-%C3%A4lteste-familie/) · [SFW2](https://www.werbeln.de/app/download/32236114/Ahnentafel%2BPeter%2BMang.pdf)
+
+### Les quatre baptêmes d’Anna et de Philipp
+
+Le 6 décembre 1614, le prêtre note que Christian est né le jour de son baptême. Pour les trois enfants suivants, nous connaissons surtout le jour où on les a portés à l’église. Apolonia est baptisée en septembre 1616. En août 1622, Bartholomäus occupe deux lignes dans un tableau à quatre colonnes. Enfin le 19 avril 1627, le prénom de Georg apparaît à côté des noms de Philipp Mang et d’Anna Frischmann.
+
+Sources · [SFT33](https://matriken.tirol.gv.at/view/699286) · [SFT37](https://matriken.tirol.gv.at/view/699287) · [SFT40](https://matriken.tirol.gv.at/view/699296) · [SFT46](https://matriken.tirol.gv.at/view/699306) · [SFTY](https://matriken.tirol.gv.at/portal/searchresult.php?searcharea=portal&category=6396&mc=781862)
+
+### Deux 18 avril pour Anna Frischmann
+
+Sur une seule page du registre des morts, le même nom revient deux années de suite. On lit Anna Frischmann au 18 avril 1628, puis au 18 avril 1629. Les deux inscriptions se situent après le baptême de Georg et avant le mariage du veuf en 1631. Aucune ne précise le nom du mari. On ignore laquelle, si l’une des deux la concerne, désigne la mère de Georg.
+
+Sources · [SFT235](https://matriken.tirol.gv.at/view/700364) · [SFT46](https://matriken.tirol.gv.at/view/699306) · [SFT205](https://matriken.tirol.gv.at/view/701312)
+
+### Les frères et la sœur de Marcus
+
+À Umhausen, cinq baptêmes donnent les noms de Philipp Mang et d’Elisabeth Santer. D’abord Barbara le 30 août 1632, puis deux petits Jacob à dix-neuf mois d’intervalle. Vient ensuite Marcus, en avril 1640. Enfin, sur la page qui s’ouvre sur janvier 1643, le curé baptise Georgius le 22 février. Ce dernier porte le même prénom qu’un fils d’Anna Frischmann baptisé près de seize ans plus tôt.
+
+Sources · [SFT55](https://matriken.tirol.gv.at/view/699331) · [SFT61](https://matriken.tirol.gv.at/view/699346) · [SFT64](https://matriken.tirol.gv.at/view/699358) · [SFT68](https://matriken.tirol.gv.at/view/699369) · [SFT71](https://matriken.tirol.gv.at/view/699372) · [SFT46](https://matriken.tirol.gv.at/view/699306) · [SFT205](https://matriken.tirol.gv.at/view/701312)
+
+### Deux baptêmes, le même parrain
+
+Le 10 juillet 1635, le prêtre inscrit le baptême d’un Jacobus. Le 14 février 1637, on lit à nouveau ce prénom, ceux des deux parents et le nom du parrain, Hans Finkh. Les pages sont distinctes et les années se suivent dans le registre. Aucun décès identifié ne permet encore de dire ce qu’est devenu le premier enfant.
+
+Sources · [SFT61](https://matriken.tirol.gv.at/view/699346) · [SFT64](https://matriken.tirol.gv.at/view/699358)
+
+### Deux filles sans prénom dans le registre
+
+En 1635, le prêtre d’Umhausen ouvre un passage consacré aux morts de la peste. À la fin de la liste, quelques mots latins suffisent à signaler deux filles de Philipp Mang. Leurs prénoms, leur âge et le nom de leur mère manquent. Dans les registres de baptêmes on rencontre Apolonia et Barbara, mais ce serait aller trop loin que de leur attribuer ces décès.
+
+Sources · [SFT238](https://matriken.tirol.gv.at/view/700374) · [SFT37](https://matriken.tirol.gv.at/view/699287) · [SFT55](https://matriken.tirol.gv.at/view/699331)
+
+### Un jour de novembre à Laupen
+
+La notice héraldique Rupprecht et deux généalogies donnent le 28 novembre 1692 pour la naissance de Johann Heinrich à Laupen, dans le canton de Berne. L’index de Püttlingen donne 1693. Les pages du registre bernois à la jonction des deux années sont difficiles à lire. On y voit le nom de Ruprecht dans plusieurs foyers. Il manque encore une entrée où l’on puisse lire ensemble le prénom de l’enfant, la date et les noms de ses parents.
+
+Sources · [SRX1](https://eherold.org/emblem/wappen-rupprecht/) · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) · [SRX5](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190) · [RSRP113](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=113) · [RSR1388](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+heinrich) · [SRX2](https://laupen.ch/leben/kultur/) · [SRX3](https://laupen.ch/wp-content/uploads/2025/09/Laupen-Taufrodel-1555-1703-Eherodel-1560-1707.pdf#page=138)
+
+### Une rose rouge et une colombe d’or
+
+En octobre 1984, Volker-Harald Rupprecht, négociant né à Völklingen, fait enregistrer des armoiries. Sur le fond d’or, une rose rouge recouvre le centre d’une croix noire dont les bras rappellent des clés. Au-dessus du casque, une colombe d’or s’envole avec un rameau d’olivier. Le texte nomme Hanß Heinrich, mort à Völklingen le 25 janvier 1738, comme le plus ancien aïeul connu de cette lignée masculine. Les armes datent de 1984. La notice limite leur usage à une descendance précise.
+
+Sources · [SRX1](https://eherold.org/emblem/wappen-rupprecht/) · [SRX5](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190) · [RSR1388](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+heinrich)
+
+### Avril 1718, deux lectures du mariage
+
+Pour les noces de Johann Heinrich et d’Elisabeth Catharina Gretz, Grathwohl donne le 19 avril, Schlimm le 29. Les deux entrées de l’index de Püttlingen s’accordent sur 1718. Le livre Reppert place la confirmation d’Elisabeth en 1705, quatorze ans après son baptême. Sa mort à Völklingen tombe en 1757, le 19 février selon Grathwohl et le 6 décembre selon Klein. Les fiches gardent la précision commune aux relevés.
+
+Sources · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) · [RSR1388](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+heinrich) · [RSR1389](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=gretz&p=elisabeth+catharina) · [RSRP41](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=41) · [RSRP113](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=113) · [SRX5](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190) · [SRX10](https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/)
+
+### Le 12 ou le 16 décembre 1725 ?
+
+Pour Johann Nicolaus Rupprecht, le livre Reppert distingue le jour de naissance, le 12 décembre, de celui du baptême, le 16. Ce dernier jour est donné pour la naissance dans d’autres relevés. Le livre signale sa confirmation en 1740 et celle de sa future épouse, Maria Catharina Klicker, en 1742. Ils se marient à Völklingen le 14 mai 1748. Leur fils Johann Andreas et leur fille Catharina Margaretha se marieront eux aussi un même jour.
+
+Sources · [SRX5](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190) · [SRX6](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=248) · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) · [KG28](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=maria+catharina) · [KG29](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+nicolaus) · [SF40](https://www.ahnen-im-saarland.de/Nachfahren/Franz%20Cuntz-1570.pdf#page=75)
+
+### Les dates qui changent dans les relevés
+
+La naissance de Maria Catharina Klicker est placée le 15 août ou le 15 octobre 1728. Pour son père, Johann Andreas, les deux généalogies donnent le 25 mars, en 1704 ou 1705. Pour sa mère, Anna Elisabeth Kurtz, elles donnent le 2 ou le 12 novembre 1707. Le décès de Johann Nicolaus Rupprecht, le 22 septembre ou le 22 novembre 1776, pose un autre problème. L’âge imprimé par Klein ne correspond exactement à aucune des deux dates. Les actes de Völklingen restent à confronter à ces lectures.
+
+Sources · [SRX5](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190) · [SRX6](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=248) · [SRX4](https://www.rschlimm.de/ahnen/Ahnenliste_Schlimm.pdf#page=10) · [KG27](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=anna+elisabeth) · [KG28](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&p=maria+catharina) · [KG29](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=johann+nicolaus) · [RSR1390](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=klicker&oc=2&p=johann+andreas) · [SRX10](https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/)
+
+### Deux doubles noces à une génération d’intervalle
+
+En 1740, Johann Sebastian Kurtz et sa sœur Anna Margaretha épousent Anna Elisabeth et Johann Leonhard Hubig. Trente-quatre ans plus tard, la même histoire se répète chez les enfants du premier couple. Le 5 avril 1774, Johann Sebastian Kurtz épouse Catharina Margaretha Rupprecht. Sa sœur Anna Dorothea épouse Johann Andreas, le frère de Catharina. Chacun de leurs enfants aura donc les mêmes quatre grands-parents que ses cousins de l’autre foyer.
+
+Sources · [SF13](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143) · [SF12](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=142) · [SRX5](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=190) · [SRX6](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=248) · [SRX7](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=355) · [SF26](https://ancestors.familysearch.org/en/LHZ4-36D/johann-sebastian-kurtz-1713-1792) · [SF27](https://ancestors.familysearch.org/en/LHD2-9S2/anna-margaretha-kurtz-1716-1780)
+
+### Deux petites cousines à dix jours d’intervalle
+
+Le 15 janvier 1741 à Völklingen, Johann Leonhard Hubig et Anna Margaretha Kurtz font baptiser une fille qui reçoit les prénoms de sa mère. Le 25, dans l’autre foyer, Anna Elisabeth Kurtz reçoit elle aussi les prénoms de sa mère, née Hubig. Cette petite fille meurt le 2 février. Sa cousine Anna Margaretha Hubig épouse Conrad Dönig en 1763. La notice du mariage donne ses beaux-parents, Johann Conrad Dönig et Anna Dorothea Franz.
+
+Sources · [SF12](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=142) · [SF13](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143) · [SRX9](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=144)
+
+### Les sept enfants de Johann Sebastian et d’Anna Elisabeth
+
+Le livre de familles Karrenbauer énumère sept enfants. Les trois aînés, Anna Elisabeth, Maria Catharina et Johann Peter, meurent avant la naissance de Johann Sebastian en 1747. Viennent ensuite Anna Dorothea en 1752, Anna Margaretha en 1757 et Catharina Margaretha en 1761. Cette dernière porte les mêmes prénoms qu’une fille de son frère Johann Sebastian. C’est la raison de l’hésitation sur le mariage Forster de 1797.
+
+Sources · [SF13](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143) · [SF6](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Kurtz%20Hans%201510-.pdf#page=81) · [SF5](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=257) · [KG4](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&oc=3&p=johann+sebastian) · [KG1](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=catharina+margarethe) · [SF40](https://www.ahnen-im-saarland.de/Nachfahren/Franz%20Cuntz-1570.pdf#page=75)
+
+### Le frère aîné de Catharina
+
+Le 19 février 1775 naît Johann Georg, fils de Johann Sebastian Kurtz et de Catharina Margaretha Rupprecht. Il est baptisé le 21. Le livre Reppert situe sa mort au 17 mars 1776 et l’inhumation au 19. Sa sœur Catharina, née le 5 décembre 1777, n’a donc pas connu ce frère. Sa tante du même prénom a seize ans à sa naissance.
+
+Sources · [SRX6](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=248) · [SF40](https://www.ahnen-im-saarland.de/Nachfahren/Franz%20Cuntz-1570.pdf#page=75) · [SF13](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143) · [KG1](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&p=catharina+margarethe) · [KG4](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=kurtz&oc=3&p=johann+sebastian) · [KG5](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=rupprecht&p=catharina+margaretha)
+
+### Deux fils à la même date
+
+Dans le foyer d’Anna Dorothea et de Johann Andreas, la date du 10 septembre 1786 apparaît deux fois. Johann Sebastian et Johann Georg Friedrich seraient jumeaux. Leurs notices distinctes permettent de les suivre, l’un auprès d’Anna Margaretha Schäfer, l’autre auprès de Katharina Margaretha Reutler. On retrouve aussi dans cette fratrie Johann Andreas, un garçon sans prénom dans le relevé, Maria Catharina et Maria Margarethe.
+
+Sources · [SRX7](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=355) · [SRX8](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356) · [SF13](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=143)
+
+### Trois mariages en onze mois
+
+Entre le 10 novembre 1814 et le 10 octobre 1815, trois enfants d’Anna Dorothea Kurtz se marient à Völklingen. Maria Catharina épouse Johann Nickel Groß. En janvier, son frère Johann Andreas, cultivateur, épouse Maria Catharina Magdalena Ludt, baptisée à Malstatt. En octobre vient le tour de Johann Georg Friedrich et de Katharina Margaretha Reutler. Celle-ci est fille de Johann Sebastian Reutler et d’Anna Katharina Elisabetha Franz, née à Geislautern.
+
+Sources · [SRX7](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=355) · [SRX8](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356)
+
+### Cultivateur, épicier et journalier
+
+La notice de Johann Sebastian Rupprecht donne trois métiers. Le 22 février 1827 à Völklingen, il épouse Anna Margaretha Schäfer, née à Niedersalbach et baptisée à Kölln. Son père Konrad est originaire de Neuhaus, sa mère Katharina Elisabeth Gross de Bietschied. Le premier enfant relevé, Friedrich Sebastian, meurt le lendemain de sa naissance. Leur fils suivant, Johann Friedrich, naît à Sellerbach en décembre 1829.
+
+Sources · [SRX8](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356) · [SRX7](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=355)
+
+### De Sellerbach aux fonts de Völklingen
+
+Le 16 décembre 1829, six jours après sa naissance à Sellerbach, Johann Friedrich Rupprecht est baptisé à Völklingen. Il y épouse Louisa Katharina Forster en 1854. Son frère Peter Andreas, né en 1831, épouse Margaretha Magdalena Kunkel en 1856. Deux autres garçons sont morts très jeunes, Jakob Sebastian à trois mois et Jakob avant ses trois ans. Le nom de Forster invite à chercher les parents de Louisa.
+
+Sources · [SRX8](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356)
+
+### Deux frères mariés à huit jours d’intervalle
+
+Le 9 février 1853, Georg Friedrich Rupprecht épouse Maria Katharina Blumann à Völklingen. Le 17, son frère Georg Jakob épouse Margarethe Hausknecht. En 1855, Peter Sebastian se marie avec Dorothea Keck. La notice familiale signale aussi le petit Christian Peter, mort à un an. Une date demande vérification. Le 9 juin 1865 est donné pour le décès de deux frères, Georg Friedrich et Johann Sebastian.
+
+Sources · [SRX8](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356)
+
+### Les deux sœurs qui ont épousé Georg Weber
+
+Né à Wadgassen en 1816, Georg Weber est fils de Christian Weber et de Magdalena Scholastika Huber. En octobre 1839, il épouse Katharina Margaretha Rupprecht. Le relevé de leur foyer situe les trois premières naissances à Bous, puis les quatre suivantes à Völklingen. Katharina meurt en septembre 1852. Deux ans plus tard, le 21 décembre 1854, Georg épouse sa belle-sœur Sophie Margarethe.
+
+Sources · [SRX8](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356)
+
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
 Une noce rassemble sept frères et sœurs. Deux générations plus tard, la famille compte un peintre qui signe Trévisse.
