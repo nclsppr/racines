@@ -147,7 +147,7 @@ Les 527 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la
 
 ### Lire les hypothèses dans l’arbre
 
-[L’éventail de Rose](https://racines.pieper.fr/#arbrerose) montre ses deux parents probables et, au-delà, 44 ascendants possibles distincts. Les deux pistes se rejoignent sur dix personnes. Le bouton « Hypothèses » masque ou rétablit ces branches. Les fiches indiquent les indices et les actes manquants.
+[L’éventail de Rose](https://racines.pieper.fr/#arbrerose) montre ses deux parents probables et, au-delà, 46 ascendants possibles distincts. Les deux pistes se rejoignent sur dix personnes. Le bouton « Hypothèses » masque ou rétablit ces branches. Les fiches indiquent les indices et les actes manquants.
 
 Une filiation est probable si plusieurs indices concordent sur le foyer, les lieux et la chronologie. Plusieurs index du même acte ne constituent qu’une seule observation. Une identité possible peut prolonger une branche si le rapprochement a été étudié, documenté et distingué des homonymes. Une contradiction majeure ou plusieurs candidatures concurrentes laissent la question ouverte. Les rapprochements examinés sont décrits dans `parentReviews` et `identityReviews` de `public/familles.js`. L’affichage conserve les fiches séparées et ne crée ni numéro Sosa ni lien de filiation dans le GEDCOM.
 
@@ -167,8 +167,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 5830 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3640 personnes, dont 1392 fiches dans l’ascendance et 2248 proches, réparties sur 1396 familles
+- [Index des 6093 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3728 personnes, dont 1392 fiches dans l’ascendance et 2336 proches, réparties sur 1425 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

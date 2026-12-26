@@ -4,7 +4,7 @@
 
 **Rose Walter et Émile Pierre Leydinger sont les parents de Lucien Armand Leydinger.** Le témoignage de Chantal, fille de Lucien, rejoint [l’acte de décès de son père, n° 64 de Sarreguemines](fonds/Famille/actes.md). Lucien, mineur retraité et époux de Liliane Marguerite Crouvoisier, est mort le 2 février 2022. Sa naissance figure au [n° 116 de Merlebach, le 30 août 1936](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368). Le journal local annonce [la naissance chez les Leydinger-Walter](https://kiosque.limedia.fr/ark:/79345/d1jx0206c0mrsrkz/p6.item.r=Leydinger), puis [les deux prénoms de Lucien](https://kiosque.limedia.fr/ark:/79345/ddg9dtkq0w45nx70/p6.item.r=Leydinger).
 
-L’éventail de Rose montre deux parents probables, puis 44 personnes distinctes si les deux identités proposées à Berghaupten se vérifient. Sur six générations, les 28 fiches du côté de Georg et les 26 du côté d’Anna ont dix personnes en commun. Plusieurs de ces liens anciens restent eux-mêmes à documenter.
+L’éventail de Rose montre deux parents probables, puis 46 personnes distinctes si les deux identités proposées à Berghaupten se vérifient. Sur six générations, les 30 fiches du côté de Georg et les 26 du côté d’Anna ont dix personnes en commun. Plusieurs de ces liens anciens restent eux-mêmes à documenter.
 
 ## Le mariage qui départagera les deux lignées
 
@@ -114,6 +114,30 @@ Le [bulletin de Fribourg du 24 avril 1918](https://www.kirchenrecht-ebfr.de/kabl
 ### Deux actes à chercher en Moselle
 
 [Une reconnaissance à Merlebach, le 11 février 1928, n° 39](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/294) pourrait expliquer la double inscription de la petite Emma sous les noms de [Walter](https://www.archives57.com/ark:/23948/1206418.1899061/img:FRAD057_8E467_23_0409) et de [Flaus](https://www.archives57.com/ark:/23948/1206418.1899061/img:FRAD057_8E467_23_0127) à Metz. Le prénom « Mare » de la table et le numéro sont conservés sans correction. Il faut vérifier l’identité du déclarant. Pour Rose et Émile, [les archives de catholicité de Metz](https://www.aaef-asso.fr/admin/aaef/Front/exportPdf/25#page=2) offrent une piste complémentaire au [mariage civil du 22 août 1928](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308). La paroisse et l’existence même d’un mariage religieux restent à établir.
+
+### Comment reconnaître les familles de Berghaupten
+
+[Le contrat du 16 février 1905](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1782845) nomme un couple de Berghaupten, le mineur Georg Walter et Anna née Wußler. Le nom des parents que donne [l’index du mariage de Rose](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler) et les avis d’office [pour Georg](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9195364) et [pour Anna](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9196674) orientent vers ce couple. Aucun de ces textes ne dit que le mineur est le garçon [né le 27 avril 1869](https://www.landesarchiv-bw.de/plink/?f=5-482250-405). En 1927, [l’annuaire](https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/9016049) mentionne aussi un Georg Walter ouvrier d’usine à Linden.
+
+Le dossier [OA-Zuns1 n° 100, ancienne cote III. 4/4](https://www.ortenaukreis.findbuch.net/php/main.php#4f412d5a756e7331x100) concerne la mine de Berghaupten, Diersburg et Zunsweier de 1907 à 1946. La fermeture de la caisse d’assurance maladie pourrait renseigner sur le sort des registres du personnel. Aucun nom de salarié ne figure dans la description. Gustav Albiez décrit [une caisse en 1856 et sa transmission en 1882, p. 303 et 305](https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22336/file/BLB_Badische_Heimat_1974_2.pdf). La continuité entre les deux organismes est à vérifier.
+
+### Trois fils et deux filles de Joseph Walter et Viktoria Geppert
+
+Dans la famille de l’enfant de 1869, les mariages à Berghaupten permettent de remonter du fils Johann Evangelist à son père Anton, puis à Joseph et Viktoria. [Les cinq unions sur une même frise](https://racines.pieper.fr/#cinqwalter) ouvrent chacune le registre à la bonne page.
+
+| Jour | Mariés | Ce que l’on peut vérifier |
+| --- | --- | --- |
+| 5 février 1821 | [Georg Walter et Franziska Schirmeier](https://www.landesarchiv-bw.de/plink/?f=5-482247-25) | Le père de Franziska, [Anton, maître tailleur](https://www.landesarchiv-bw.de/plink/?f=5-482247-11), s’était remarié en 1816. La [scierie de Gengenbach](https://www.landesarchiv-bw.de/plink/?f=5-482259-362) est nommée au décès de leur fille en 1828. |
+| 5 février 1821 | [Anton Walter et Barbara Brüderle](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) | Leur fils [Johann Evangelist naît en 1837](https://www.landesarchiv-bw.de/plink/?f=5-482246-163) et [épouse Theresia Späth en 1859](https://www.landesarchiv-bw.de/plink/?f=5-482250-101). |
+| 24 novembre 1825 | [Franziska Walter et Joseph Brüderle](https://www.landesarchiv-bw.de/plink/?f=5-482247-35) | Le chiffre du jour se compare au 4 de la date du [24 juillet 1826](https://www.landesarchiv-bw.de/plink/?f=5-482247-36). Le mariage précédent a lieu le 23 novembre. Le père meurt [le 30 janvier 1826](https://www.landesarchiv-bw.de/plink/?f=5-482259-310), cinq jours après [la naissance de sa fille](https://www.landesarchiv-bw.de/plink/?f=5-482256-469). |
+| 18 septembre 1826 | [Maria Anna Walter et Johannes Biedermann](https://www.landesarchiv-bw.de/plink/?f=5-482247-36) | Les baptêmes de [Marianne](https://www.landesarchiv-bw.de/plink/?f=5-482246-105), de [Joseph](https://www.landesarchiv-bw.de/plink/?f=5-482246-123) et de [Georg](https://www.landesarchiv-bw.de/plink/?f=5-482246-134) précèdent [le décès de leur mère](https://www.landesarchiv-bw.de/plink/?f=5-482248-118) en juillet 1833. |
+| 18 septembre 1826 | [Joseph Walter et Gertrud Brüderle](https://www.landesarchiv-bw.de/plink/?f=5-482247-37) | Leurs enfants comprennent [Franziska, née en 1830](https://www.landesarchiv-bw.de/plink/?f=5-482246-120). En 1854, [elle est marraine](https://www.landesarchiv-bw.de/plink/?f=5-482249-351) chez sa cousine, fille de Franziska Walter. En 1864, le prêtre donne [le nom de son mari Michael Zapf](https://www.landesarchiv-bw.de/plink/?f=5-482250-229). |
+
+[Six baptêmes](https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1785&ey=1810) répondent à la recherche sur les noms latins Josephi et Victoria Geppert. Les années 1795, 1799 et 1801 concordent avec les actes de Georg, d’Anton et de Joseph. [Franciscus, en 1792](https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1792&ey=1792&fn=Franciscus), reste un frère possible. [Le décès de Franz en 1869](https://www.landesarchiv-bw.de/plink/?f=5-482265-603) indique d’autres parents. [Marianna en 1803](https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1803&ey=1803&fn=Marianna) et [Francisca en 1806](https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1806&ey=1806&fn=Francisca) demandent une vérification sur les originaux. La première année ne correspond pas aux 37 ans donnés en 1833.
+
+### À la génération des parents de Magdalena Bayer
+
+Le mariage de 1805 avec Michael Suhm ressort sur les critères [Mathiae Bayer et Annae Mariae](https://www.filae.com/search?ln=Bayer&fn=Magdalena&pln=Suhm&pfn=Michael&sy=1805&ey=1805&yf=5&ffn=Mathiae&mfn=Annae+Mariae&fln=Bayer). On laisse le nom de naissance de sa mère en blanc. [Le décès d’une autre Bayer en 1815](https://www.landesarchiv-bw.de/plink/?f=5-482259-110) donne à sa mère le nom de Wüßler mais la chronologie pose question. [Huit baptêmes à Reichenbach](https://racines.pieper.fr/#huitfilleuls) éclairent les relations de Michael avec Agatha Späth sans établir de parenté.
 
 ### Si Anne était l’Anna signalée en 1882
 

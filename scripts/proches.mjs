@@ -168,8 +168,8 @@ assert(kinship.get(13).get(969006).possible);
 assert.deepEqual(couple(13),[26,27]);
 assert.deepEqual(couple(26),[969006,969300]);
 assert.deepEqual(couple(27),[969350,969351]);
-assert.equal(roseCount(),44);
-assert.deepEqual(levels(13,parentsOf).map(r=>r.length),[2,4,8,16,6,6,4]);
+assert.equal(roseCount(),46);
+assert.deepEqual(levels(13,parentsOf).map(r=>r.length),[2,4,8,16,8,6,4]);
 assert.equal(treeStatus(26,13),'Filiation probable');
 assert.equal(treeStatus(27,13),'Filiation probable');
 assert.equal(treeStatus(969006,26),'Rattachement à vérifier');
@@ -197,7 +197,7 @@ for(const [id,who,parents] of [[969303,26,[969006,969300]],[969359,27,[969350,96
  assert(kinship.get(who).get(id).possible&&kinship.get(id).get(who).possible);
  assert(!P[who].father&&!P[who].mother);
  assert.deepEqual(parentsOf(id),parents);
- assert.deepEqual(levels(id,parentsOf).map(row=>row.length),id===969303?[2,4,8,4,6,4]:[2,4,8,4,4,4]);
+ assert.deepEqual(levels(id,parentsOf).map(row=>row.length),id===969303?[2,4,8,6,6,4]:[2,4,8,4,4,4]);
  const chart=kinzigLine(id);
  assert(chart.includes('data-center="'+id+'"'));
  const targets=[...chart.matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1]));
@@ -206,7 +206,7 @@ for(const [id,who,parents] of [[969303,26,[969006,969300]],[969359,27,[969350,96
  assert(kinWarning(familyTrail.get(id)).includes('Rose'));
  assert(bondOf(id).includes('pourrait concerner'));
 }
-for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969566||n>=969590&&n<=969592)){
+for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969657)){
  assert(familyTrail.get(id).possible,'Lien à Rose à vérifier pour '+id);
  assert([...Object.values(kinSections),...Object.values(kinzigChildren)].some(ids=>ids.includes(id)),'Récit à relier pour '+id);
 }
@@ -221,6 +221,20 @@ assert.equal(relatives[969309].died,'');
 assert.deepEqual(childrenOf(969362),[969370,969371,969372,969373,969527,969374,969350,969375,969376,969377,969378,969379,969380,969381]);
 assert.deepEqual(childrenOf(969372),[969536,969528,969529,969537,969530,969538,969539,969540]);
 assert.deepEqual([...ohlsbachBirths().matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1])),childrenOf(969372));
+assert.deepEqual(parentsOf(969323),[969567,969568]);
+assert(disputed.has(969323)&&kinship.get(969567).get(969323).possible);
+assert.deepEqual(parentsOf(969340),[969575,969576]);
+assert.deepEqual(parentsOf(969577),[969498,969499]);
+assert.deepEqual(parentsOf(969582),[969583,969584]);
+assert.deepEqual(parentsOf(969654),[969311,969312]);
+assert(disputed.has(969654));
+assert.deepEqual(parentsOf(969648),[969333]);
+assert.deepEqual(parentsOf(969649),[969548,969541]);
+assert.deepEqual(parentsOf(969636),[969629,969623]);
+assert.deepEqual(parentsOf(969656),[969400,969401]);
+assert.equal(relatives[969329].born,'4 septembre 1822');
+assert.equal(relatives[969546].died,'8 avril 1860');
+assert.equal(relatives[969565].died,'8 juillet 1860');
 assert.deepEqual(parentsOf(969333),[969565,969566]);
 assert.deepEqual(parentsOf(969541),[969546,969547]);
 assert.deepEqual(parentsOf(969547),[969560,969561]);

@@ -62208,6 +62208,8 @@
 1 SOUR @SRWG35@
 1 SOUR @SBWJ10@
 1 SOUR @SBWJ1@
+1 SOUR @SRHG259@
+1 SOUR @SRHG263@
 0 @I969005@ INDI
 1 NAME Barbara /BRÜDERLE/
 2 GIVN Barbara
@@ -62450,6 +62452,8 @@
 1 NOTE Baptisé le 29 avril. Son parrain est un cultivateur du village du même nom. Le décès n° 18 de 1869 concerne Franz, âgé de 76 ans. Le lien avec le mineur de Merlebach, père présumé de Rose, reste à établir.
 1 SOUR @SBGW1@
 1 SOUR @SBGW2@
+1 SOUR @SRHG242@
+1 SOUR @SRHG138@
 1 SOUR @SRWG1@
 1 SOUR @SRWG2@
 1 SOUR @SRWG3@
@@ -62491,11 +62495,15 @@
 2 DATE 1880
 2 SOUR @SVWL7@
 2 SOUR @SVWL5@
+2 SOUR @SRHG155@
+2 SOUR @SRHG156@
 1 FAMC @F969300@
 2 STAT challenged
 1 NOTE Une entrée de 1880 apparaît dans les baptêmes avec les noms des deux parents recherchés. Son lieu exact et sa filiation attendent la lecture du registre.
 1 SOUR @SVWL7@
 1 SOUR @SVWL5@
+1 SOUR @SRHG155@
+1 SOUR @SRHG156@
 0 @I969306@ INDI
 1 NAME Franz Xaver /VOLLMER/
 2 GIVN Franz Xaver
@@ -62650,12 +62658,24 @@
 2 SOUR @SBGE1@
 2 SOUR @SBGE5@
 2 SOUR @SBWJ11@
+2 SOUR @SRHG161@
+2 SOUR @SRHG162@
+2 SOUR @SRHG124@
+2 SOUR @SRHG176@
+2 SOUR @SRHG259@
+2 SOUR @SRHG266@
 1 FAMS @F969304@
-1 NOTE Deux de ses fils se marient le même matin à Berghaupten, le 5 février 1821. On ignore s’il est aussi le veuf qui épouse Agnes Schmid en 1818.
+1 NOTE Deux de ses fils se marient le même matin à Berghaupten, le 5 février 1821. Franziska se marie en 1825, puis Maria Anna et Joseph le même jour en 1826. On ignore s’il est aussi le veuf qui épouse Agnes Schmid en 1818.
 1 SOUR @SBWJ10@
 1 SOUR @SBGE1@
 1 SOUR @SBGE5@
 1 SOUR @SBWJ11@
+1 SOUR @SRHG161@
+1 SOUR @SRHG162@
+1 SOUR @SRHG124@
+1 SOUR @SRHG176@
+1 SOUR @SRHG259@
+1 SOUR @SRHG266@
 0 @I969312@ INDI
 1 NAME Viktoria /GEPPERT/
 2 GIVN Viktoria
@@ -62667,23 +62687,72 @@
 2 SOUR @SBGE1@
 2 SOUR @SBGE5@
 2 SOUR @SBGE7@
+2 SOUR @SRHG161@
+2 SOUR @SRHG162@
+2 SOUR @SRHG124@
+2 SOUR @SRHG176@
+2 SOUR @SRHG259@
+2 SOUR @SRHG267@
+2 SOUR @SRHG268@
 1 FAMS @F969304@
 1 NOTE Déjà décédée au mariage de ses fils Georg et Anton. Un témoin porte son nom de naissance, Franz Geppert. Le registre ne précise pas leur parenté.
 1 SOUR @SBWJ10@
 1 SOUR @SBGE1@
 1 SOUR @SBGE5@
 1 SOUR @SBGE7@
+1 SOUR @SRHG161@
+1 SOUR @SRHG162@
+1 SOUR @SRHG124@
+1 SOUR @SRHG176@
+1 SOUR @SRHG259@
+1 SOUR @SRHG267@
+1 SOUR @SRHG268@
 0 @I969313@ INDI
 1 NAME Georg /WALTER/
 2 GIVN Georg
 2 SURN WALTER
 1 SEX M
+1 OCCU Exploitant de la scierie municipale
+2 SOUR @SBGE1@
+2 SOUR @SBGE5@
+2 SOUR @SBGE6@
+2 SOUR @SBWJ10@
+2 SOUR @SRHG77@
+2 SOUR @SRHG78@
+2 SOUR @SRHG79@
+2 SOUR @SHAG1@
+2 SOUR @SRHG105@
+2 SOUR @SRHG109@
+2 SOUR @SRHG111@
+2 SOUR @SRHG113@
+2 SOUR @SRHG115@
+2 SOUR @SRHG117@
+2 SOUR @SRHG120@
+2 SOUR @SRHG133@
+2 SOUR @SRHG259@
+2 SOUR @SRHG261@
 1 FAMC @F969304@
-1 NOTE À 26 ans, il épouse une Franziska à Berghaupten. Son frère Anton se marie à la même heure.
+1 FAMS @F969389@
+1 NOTE À 26 ans, il épouse Franziska Schirmeier à Berghaupten. Son frère Anton se marie à la même heure. Citoyen de Berghaupten, il prend à ferme la scierie de la ville de Gengenbach. Le baptême de Joannes Georgius indexé en 1795 conco
+2 CONC rde avec l’âge au mariage.
 1 SOUR @SBGE1@
 1 SOUR @SBGE5@
 1 SOUR @SBGE6@
 1 SOUR @SBWJ10@
+1 SOUR @SRHG77@
+1 SOUR @SRHG78@
+1 SOUR @SRHG79@
+1 SOUR @SHAG1@
+1 SOUR @SRHG105@
+1 SOUR @SRHG109@
+1 SOUR @SRHG111@
+1 SOUR @SRHG113@
+1 SOUR @SRHG115@
+1 SOUR @SRHG117@
+1 SOUR @SRHG120@
+1 SOUR @SRHG133@
+1 SOUR @SRHG259@
+1 SOUR @SRHG261@
 0 @I969314@ INDI
 1 NAME Johannes /BRÜDERLE/
 2 GIVN Johannes
@@ -62756,6 +62825,11 @@
 2 SOUR @SHGA3@
 2 SOUR @SHGA5@
 2 SOUR @SWAP69@
+2 SOUR @SRHG102@
+2 SOUR @SRHG103@
+2 SOUR @SRHG93@
+2 SOUR @SRHG88@
+2 SOUR @SRHG87@
 1 FAMC @F969307@
 1 FAMS @F969302@
 1 NOTE Cultivateur à Haigerach puis à Berghaupten. Une dispense pour parenté au deuxième degré est mentionnée dans le mariage. Sa mère et sa femme s’appellent toutes deux Theresia Suhm. Le bulletin diocésain de 1886 signale son don d
@@ -62770,6 +62844,11 @@
 1 SOUR @SHGA3@
 1 SOUR @SHGA5@
 1 SOUR @SWAP69@
+1 SOUR @SRHG102@
+1 SOUR @SRHG103@
+1 SOUR @SRHG93@
+1 SOUR @SRHG88@
+1 SOUR @SRHG87@
 0 @I969319@ INDI
 1 NAME Theresia /SUHM/
 2 GIVN Theresia
@@ -62820,6 +62899,9 @@
 2 SOUR @SRWG25@
 2 SOUR @SRWG26@
 2 SOUR @SBWJ12@
+2 SOUR @SRHG97@
+2 SOUR @SRHG98@
+2 SOUR @SRHG99@
 2 SOUR @SHSF1@
 2 SOUR @SHSF3@
 2 SOUR @SHSF5@
@@ -62846,6 +62928,9 @@
 1 SOUR @SRWG25@
 1 SOUR @SRWG26@
 1 SOUR @SBWJ12@
+1 SOUR @SRHG97@
+1 SOUR @SRHG98@
+1 SOUR @SRHG99@
 1 SOUR @SHSF1@
 1 SOUR @SHSF3@
 1 SOUR @SHSF5@
@@ -62936,6 +63021,11 @@
 2 SOUR @SWSGQ19@
 2 SOUR @SWSGQ10@
 2 SOUR @SWSGQ50@
+2 SOUR @SRHG45@
+2 SOUR @SRHG49@
+2 SOUR @SRHG56@
+2 SOUR @SRHG41@
+2 SOUR @SRHG47@
 1 BURI
 2 DATE 24 FEB 1851
 2 PLAC Gengenbach, Bade, Allemagne
@@ -62950,8 +63040,9 @@
 2 SOUR @SSKG112@
 1 FAMS @F969308@
 1 FAMS @F969312@
-1 NOTE Parrain de Felix Späth en 1813. Devenu veuf, il épouse Kreszentia, sœur de son filleul. Les registres de leurs enfants donnent sa fonction de Vogt. En 1851, il est encore désigné comme le mari de Kreszentia. Le mariage de 1805 sugg
-2 CONC ère les mêmes parents que pour Theresia, la mère de Magnus. Les prénoms proposés dans les arbres divergent.
+1 NOTE Parrain de Felix Späth en 1813. En 1814, le prêtre nomme Michael Suhm avec le titre de Bürgermeister. En 1823, au baptême de Magdalena Wöhle, le même nom est suivi de celui de Vogt. Devenu veuf, il épouse Kreszentia, sœur de so
+2 CONC n filleul. Les registres de leurs enfants donnent sa fonction de Vogt. En 1851, il est encore désigné comme le mari de Kreszentia. Le mariage de 1805 suggère les mêmes parents que pour Theresia, la mère de Magnus. Les prénoms propo
+2 CONC sés dans les arbres divergent.
 1 SOUR @SGSU1@
 1 SOUR @SBWJ12@
 1 SOUR @SRWG16@
@@ -62972,6 +63063,11 @@
 1 SOUR @SWSGQ19@
 1 SOUR @SWSGQ10@
 1 SOUR @SWSGQ50@
+1 SOUR @SRHG45@
+1 SOUR @SRHG49@
+1 SOUR @SRHG56@
+1 SOUR @SRHG41@
+1 SOUR @SRHG47@
 0 @I969323@ INDI
 1 NAME Magdalena /BAYER/
 2 GIVN Magdalena
@@ -62986,18 +63082,29 @@
 2 SOUR @SBWJ12@
 2 SOUR @SGSU14@
 2 SOUR @SGSU15@
+2 SOUR @SRHG1@
+2 SOUR @SRHG2@
+2 SOUR @SRHG3@
+2 SOUR @SRHG23@
 1 BURI
 2 DATE 23 JUN 1819
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SGSU1@
+1 FAMC @F969379@
+2 STAT challenged
 1 FAMS @F969308@
-1 NOTE Morte à 41 ans. La lecture Bayer vient du relevé de mariage de sa fille. Le manuscrit peut aussi se lire Breyer. Le mariage de 1805 avec Michael est une piste d’index.
+1 NOTE Morte à 41 ans. La lecture Bayer vient du relevé de mariage de sa fille. Le manuscrit peut aussi se lire Breyer. Le relevé du mariage de 1805 répond aux noms Mathias Bayer et Anna Maria pour ses parents. La filiation reste à vérifi
+2 CONC er et le nom de sa mère est inconnu.
 1 SOUR @SGSU1@
 1 SOUR @SGSU2@
 1 SOUR @SGSU8@
 1 SOUR @SBWJ12@
 1 SOUR @SGSU14@
 1 SOUR @SGSU15@
+1 SOUR @SRHG1@
+1 SOUR @SRHG2@
+1 SOUR @SRHG3@
+1 SOUR @SRHG23@
 0 @I969324@ INDI
 1 NAME Franziska /SPÄTH/
 2 GIVN Franziska
@@ -63102,7 +63209,7 @@
 2 SURN WALTER
 1 SEX M
 1 BIRT
-2 DATE 1822
+2 DATE 4 SEP 1822
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SHAG1@
 1 DEAT
@@ -63118,12 +63225,18 @@
 2 SOUR @SHAG5@
 2 SOUR @SHAG6@
 2 SOUR @SHAG7@
+2 SOUR @SBGE1@
+1 BAPM
+2 DATE 4 SEP 1822
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SHAG1@
 1 BURI
 2 DATE 23 FEB 1844
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SHAG3@
 1 FAMC @F969007@
-1 NOTE Il meurt lors de l’explosion de grisou à la mine de Hagenbach. Son corps n’est remonté que le 22 février 1844. L’acte de sépulture lui donne 22 ans, le baptême en indique 21 révolus.
+1 NOTE Sa marraine Franziska est l’épouse de son oncle Georg Walter. Il meurt lors de l’explosion de grisou à la mine de Hagenbach. Son corps n’est remonté que le 22 février 1844. L’acte de sépulture lui donne 22 ans, le baptême e
+2 CONC n indique 21 révolus.
 1 SOUR @SHAG1@
 1 SOUR @SHAG2@
 1 SOUR @SHAG3@
@@ -63131,6 +63244,7 @@
 1 SOUR @SHAG5@
 1 SOUR @SHAG6@
 1 SOUR @SHAG7@
+1 SOUR @SBGE1@
 0 @I969330@ INDI
 1 NAME Xaver /WALTER/
 2 GIVN Xaver
@@ -63208,12 +63322,16 @@
 2 SOUR @SGWB10@
 1 FAMC @F969378@
 1 FAMS @F969311@
-1 NOTE Fille de Martin Biedermann et de Catharina Armbruster. En 1884, le bulletin du diocèse mentionne le don de cent marks fait par son mari pour une messe à sa mémoire.
+1 FAMS @F969405@
+1 NOTE Fille de Martin Biedermann et de Catharina Armbruster. La naissance de Sophia en 1841 nomme ses parents et sa sœur Theresia. En 1884, le bulletin du diocèse mentionne le don de cent marks fait par son mari pour une messe à sa mémoire
+2 CONC .
 1 SOUR @SGWB8@
 1 SOUR @SGWB10@
 1 SOUR @SGWB11@
 1 SOUR @SGWB15@
 1 SOUR @SWAP70@
+1 SOUR @SRHG216@
+1 SOUR @SRHG217@
 0 @I969334@ INDI
 1 NAME Luise Wilhelmine /WALTER/
 2 GIVN Luise Wilhelmine
@@ -63338,15 +63456,22 @@
 1 SOUR @SHGA1@
 1 SOUR @SHGA3@
 1 SOUR @SHGA5@
+1 SOUR @SRHG10@
+1 SOUR @SRHG17@
 0 @I969340@ INDI
 1 NAME Theodor /BRÜDERLE/
 2 GIVN Theodor
 2 SURN BRÜDERLE
 1 SEX M
+1 FAMC @F969383@
 1 FAMS @F969313@
-1 NOTE Fils d’Andreas Brüderle, il épouse Jakobina à dix heures du matin à Gengenbach.
+1 NOTE Fils d’Andreas Brüderle et d’Agatha Späth. Il épouse Jakobina à dix heures du matin à Gengenbach. Son nom apparaît en 1835 au décès de sa mère.
 1 SOUR @SHSF5@
 1 SOUR @SHSF6@
+1 SOUR @SRHG10@
+1 SOUR @SRHG12@
+1 SOUR @SRHG43@
+1 SOUR @SRHG68@
 0 @I969341@ INDI
 1 NAME Benedict /SPÄTH/
 2 GIVN Benedict
@@ -63566,14 +63691,26 @@
 2 SOUR @SBLB13@
 2 SOUR @SBLB14@
 2 SOUR @SBLB15@
+2 SOUR @SRHG152@
+2 SOUR @SRHG138@
 1 FAMC @F969316@
 2 STAT challenged
+1 ASSO @I969624@
+2 RELA Identité possible
+2 SOUR @SBAW6@
+2 SOUR @SRHG152@
+2 SOUR @SRHG138@
+2 SOUR @SBLB13@
+2 SOUR @SBLB14@
+2 SOUR @SBLB15@
 1 NOTE Les anniversaires du maître charron Josef Wußler indiquent une naissance le 17 juillet 1875. Un acte reste nécessaire pour savoir si le fils de Joseph a exercé ce métier.
 1 SOUR @SBAW6@
 1 SOUR @SBAW17@
 1 SOUR @SBLB13@
 1 SOUR @SBLB14@
 1 SOUR @SBLB15@
+1 SOUR @SRHG152@
+1 SOUR @SRHG138@
 0 @I969356@ INDI
 1 NAME Euphrosina /WÜSSLER/
 2 GIVN Euphrosina
@@ -64025,6 +64162,8 @@
 2 SOUR @SWAI16@
 2 SOUR @SWAI17@
 2 SOUR @SWAI18@
+2 SOUR @SRHG75@
+2 SOUR @SRHG76@
 2 SOUR @SWAP3@
 2 SOUR @SWAP5@
 2 SOUR @SWAP7@
@@ -64039,6 +64178,8 @@
 2 SOUR @SWAI16@
 2 SOUR @SWAI17@
 2 SOUR @SWAI18@
+2 SOUR @SRHG75@
+2 SOUR @SRHG76@
 2 SOUR @SWAP3@
 2 SOUR @SWAP5@
 2 SOUR @SWAP7@
@@ -64059,6 +64200,8 @@
 1 SOUR @SWAI16@
 1 SOUR @SWAI17@
 1 SOUR @SWAI18@
+1 SOUR @SRHG75@
+1 SOUR @SRHG76@
 1 SOUR @SWAP3@
 1 SOUR @SWAP5@
 1 SOUR @SWAP7@
@@ -64277,6 +64420,7 @@
 1 SOUR @SWAI18@
 1 SOUR @SWAI16@
 1 SOUR @SWAI20@
+1 SOUR @SRHG75@
 1 SOUR @SWAP3@
 1 SOUR @SWAP5@
 1 SOUR @SWAP7@
@@ -64422,6 +64566,7 @@
 2 SOUR @SPTR6@
 2 SOUR @SPTR7@
 2 SOUR @SPTR9@
+2 SOUR @SRHG74@
 1 BAPM
 2 DATE 5 MAR 1821
 2 PLAC Gengenbach, Bade, Allemagne
@@ -64434,6 +64579,7 @@
 1 SOUR @SPTR6@
 1 SOUR @SPTR7@
 1 SOUR @SPTR9@
+1 SOUR @SRHG74@
 0 @I969391@ INDI
 1 NAME Valerius /HUBER/
 2 GIVN Valerius
@@ -64441,19 +64587,22 @@
 1 SEX M
 1 BIRT
 2 DATE 1812
+2 SOUR @SRHG74@
 2 SOUR @SPTR7@
 2 SOUR @SPTR9@
 2 SOUR @SWAI4@
 2 SOUR @SWAI10@
 2 SOUR @SWAI12@
 1 OCCU Cultivateur
+2 SOUR @SRHG74@
 2 SOUR @SPTR7@
 2 SOUR @SPTR9@
 2 SOUR @SWAI4@
 2 SOUR @SWAI10@
 2 SOUR @SWAI12@
 1 FAMS @F969332@
-1 NOTE Les registres citent Valerius Huber, cultivateur de Hinterohlsbach, comme parrain chez Andreas Wüßler et Maria Anna Armbruster.
+1 NOTE Les registres citent Valerius Huber, cultivateur de Hinterohlsbach, comme parrain chez Andreas Wüßler et Maria Anna Armbruster. Un bulletin de 1885 mentionne une fondation pour lui et sa femme.
+1 SOUR @SRHG74@
 1 SOUR @SPTR7@
 1 SOUR @SPTR9@
 1 SOUR @SWAI4@
@@ -64518,6 +64667,8 @@
 2 SOUR @SAWZ4@
 2 SOUR @SAWZ5@
 2 SOUR @SAWZ6@
+2 SOUR @SRHG196@
+2 SOUR @SRHG201@
 2 SOUR @SAWZ1@
 2 SOUR @SAWZ7@
 2 SOUR @SAWZ10@
@@ -64528,6 +64679,8 @@
 2 SOUR @SAWZ4@
 2 SOUR @SAWZ5@
 2 SOUR @SAWZ6@
+2 SOUR @SRHG196@
+2 SOUR @SRHG201@
 2 SOUR @SAWZ1@
 2 SOUR @SAWZ7@
 2 SOUR @SAWZ10@
@@ -64546,6 +64699,8 @@
 1 SOUR @SAWZ4@
 1 SOUR @SAWZ5@
 1 SOUR @SAWZ6@
+1 SOUR @SRHG196@
+1 SOUR @SRHG201@
 1 SOUR @SAWZ1@
 1 SOUR @SAWZ7@
 1 SOUR @SAWZ10@
@@ -64565,31 +64720,38 @@
 1 SOUR @SAWZ2@
 1 SOUR @SAWZ3@
 1 SOUR @SBAW16@
+1 SOUR @SRHG196@
+1 SOUR @SRHG201@
 1 SOUR @SAWZ4@
 1 SOUR @SAWZ13@
 1 SOUR @SAWZ14@
 1 SOUR @SAWZ23@
 1 SOUR @SAWZ29@
 0 @I969402@ INDI
-1 NAME Josef /BRÜDERLE/
-2 GIVN Josef
+1 NAME Franz Joseph /BRÜDERLE/
+2 GIVN Franz Joseph
 2 SURN BRÜDERLE
 1 SEX M
 1 DEAT
-2 DATE BEF 17 FEB 1841
-2 SOUR @SAWZ7@
-2 SOUR @SAWZ15@
-2 SOUR @SAWZ17@
-2 SOUR @SAWZ3@
-2 SOUR @SWFB6@
+2 DATE 24 FEB 1814
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG278@
 1 OCCU Bourgeois et journalier
+2 SOUR @SRHG278@
+2 SOUR @SRHG238@
 2 SOUR @SAWZ7@
 2 SOUR @SAWZ15@
 2 SOUR @SAWZ17@
 2 SOUR @SAWZ3@
 2 SOUR @SWFB6@
+1 BURI
+2 DATE 26 FEB 1814
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG278@
 1 FAMS @F969325@
-1 NOTE À la naissance de Johannes Evangelista, Josef signe au bas du registre. Le parrain de Franz Carl en 1841 est présenté comme fils du défunt Josef.
+1 NOTE Son décès, six jours après celui de sa femme, donne ses deux prénoms. À la naissance de Johannes Evangelista, Josef signe au bas du registre. Le parrain de Franz Carl en 1841 est présenté comme fils du défunt Josef.
+1 SOUR @SRHG278@
+1 SOUR @SRHG238@
 1 SOUR @SAWZ7@
 1 SOUR @SAWZ15@
 1 SOUR @SAWZ17@
@@ -64601,13 +64763,17 @@
 2 SURN ZAPF
 1 SEX F
 1 DEAT
-2 DATE BEF 2 MAR 1863
-2 SOUR @SAWZ15@
-2 SOUR @SAWZ17@
-2 SOUR @SAWZ7@
-2 SOUR @SWFB6@
+2 DATE 18 FEB 1814
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG278@
+1 BURI
+2 DATE 20 FEB 1814
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG278@
 1 FAMS @F969325@
-1 NOTE Mère de Johannes Evangelista et du charron Josef. Le même nom apparaît, moins lisible, dans le premier mariage de Carl.
+1 NOTE Morte à 50 ans, inhumée le 20 février. Mère de Johannes Evangelista et du charron Josef. Le même nom apparaît, moins lisible, dans le premier mariage de Carl.
+1 SOUR @SRHG278@
+1 SOUR @SRHG164@
 1 SOUR @SAWZ15@
 1 SOUR @SAWZ17@
 1 SOUR @SAWZ7@
@@ -65337,10 +65503,14 @@
 1 OCCU Ouvrier du chemin de fer
 2 SOUR @SLMW11@
 2 SOUR @SLMW12@
+2 SOUR @SRHG148@
+2 SOUR @SRHG154@
 1 FAMS @F969340@
 1 NOTE Le tribunal de Gengenbach le situe à Berghaupten en 1903. Avec Luise née Wußler, il choisit la communauté universelle par contrat du 23 juillet.
 1 SOUR @SLMW11@
 1 SOUR @SLMW12@
+1 SOUR @SRHG148@
+1 SOUR @SRHG154@
 0 @I969450@ INDI
 1 NAME Georgius /SUHM/
 2 GIVN Georgius
@@ -66168,8 +66338,15 @@
 2 GIVN Mathias
 2 SURN WÜSSLER
 1 SEX M
+1 FAMC @F969391@
+2 STAT challenged
 1 FAMS @F969357@
-1 NOTE Père possible de Heinrich, qui meurt en 1827 à Schwärzenbach. Le prénom Mathiae est un critère du relevé de mariage de 1788.
+1 NOTE Père possible de Heinrich, qui meurt en 1827 à Schwärzenbach. Le prénom Mathiae revient dans les relevés des mariages d’Andreas et de Heinrich en 1788. Le couple de 1747 est attesté dans l’index. L’ascendance proposée par Ma
+2 CONC rianne Barth reste à vérifier.
+1 SOUR @SRHG5@
+1 SOUR @SRHG6@
+1 SOUR @SRHG32@
+1 SOUR @SRHG8@
 1 SOUR @SWHK30@
 1 SOUR @SWSGQ64@
 1 SOUR @SBLB37@
@@ -66179,8 +66356,16 @@
 2 GIVN Susanna
 2 SURN BAYER
 1 SEX F
+1 FAMC @F969381@
+2 STAT challenged
 1 FAMS @F969357@
-1 NOTE La notice de Heinrich la nomme Suzanna. La recherche du mariage de 1788 avec Susannae Bayer aboutit. Le baptême du fils reste à retrouver.
+1 NOTE La notice de Heinrich la nomme Suzanna. La recherche du mariage de 1788 avec Susannae Bayer aboutit. Le baptême du fils et la filiation de Susanna restent à retrouver. Marianne Barth la dit née le 25 mars 1722 à Pfaffenbach.
+1 SOUR @SRHG5@
+1 SOUR @SRHG6@
+1 SOUR @SRHG31@
+1 SOUR @SRHG27@
+1 SOUR @SRHG25@
+1 SOUR @SRHG8@
 1 SOUR @SWHK30@
 1 SOUR @SWSGQ64@
 1 SOUR @SBLB37@
@@ -66212,6 +66397,8 @@
 1 FAMS @F969359@
 1 NOTE De la famille de Philipp Späth à Mittelbach. Son épouse et sa mère portent le même nom de famille, Wüßler.
 1 SOUR @SWHK7@
+1 SOUR @SRHG45@
+1 SOUR @SRHG67@
 1 SOUR @SWHK8@
 1 SOUR @SWHK9@
 1 SOUR @SWHK13@
@@ -66222,11 +66409,15 @@
 1 SEX M
 1 OCCU Cultivateur
 2 SOUR @SWHK7@
+2 SOUR @SRHG45@
+2 SOUR @SRHG67@
 2 SOUR @SWHK8@
 2 SOUR @SWHK13@
 1 FAMS @F969358@
-1 NOTE À Mittelbach, père de Georg et témoin à son mariage le 29 avril 1811.
+1 NOTE À Mittelbach, père de Georg et témoin à son mariage le 29 avril 1811. Michael et Lorenz sont ses fils également.
 1 SOUR @SWHK7@
+1 SOUR @SRHG45@
+1 SOUR @SRHG67@
 1 SOUR @SWHK8@
 1 SOUR @SWHK13@
 0 @I969499@ INDI
@@ -66247,6 +66438,8 @@
 1 SOUR @SWHK13@
 1 SOUR @SWHK12@
 1 SOUR @SWHK7@
+1 SOUR @SRHG45@
+1 SOUR @SRHG67@
 0 @I969500@ INDI
 1 NAME Magdalena /WÜSSLER/
 2 GIVN Magdalena
@@ -67176,7 +67369,8 @@
 1 FAMC @F969374@
 1 FAMS @F969371@
 1 FAMS @F969375@
-1 NOTE Le registre de Berghaupten donne le 18 mars pour sa naissance et son baptême. Son mariage de 1866 donne le 15. Veuve de Joseph Sandhas, elle épouse Andreas Wüßler le 2 août 1866.
+1 NOTE Le registre de Berghaupten donne le 18 mars pour sa naissance et son baptême. Ses deux mariages, en 1849 et en 1866, donnent le 15. Mère de Serafina en décembre 1847. Veuve de Joseph Sandhas, elle épouse Andreas Wüßler le 2 août 1
+2 CONC 866.
 1 SOUR @SWAP34@
 1 SOUR @SWAP35@
 1 SOUR @SWAP29@
@@ -67185,6 +67379,9 @@
 1 SOUR @SWAP55@
 1 SOUR @SWAP57@
 1 SOUR @SWAP68@
+1 SOUR @SBWF2@
+1 SOUR @SRHG218@
+1 SOUR @SRHG219@
 0 @I969542@ INDI
 1 NAME Wilhelm /DUFFNER/
 2 GIVN Wilhelm
@@ -67241,6 +67438,10 @@
 2 GIVN Joseph
 2 SURN ARMBRUSTER
 1 SEX M
+1 DEAT
+2 DATE 8 APR 1860
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG69@
 1 OCCU Cultivateur
 2 SOUR @SWAP57@
 2 SOUR @SWAP58@
@@ -67249,9 +67450,16 @@
 2 SOUR @SWAP65@
 2 SOUR @SWAP34@
 2 SOUR @SWAP66@
+2 SOUR @SRHG69@
+2 SOUR @SRHG70@
+2 SOUR @SRHG73@
+1 BURI
+2 DATE 10 APR 1860
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG69@
 1 FAMC @F969376@
 1 FAMS @F969374@
-1 NOTE Fils de Georg Armbruster et d’Agatha Lienhard. Les actes de ses enfants le disent cultivateur à Berghaupten. On trouve aussi un Joseph Armbruster à Mittelbach.
+1 NOTE Fils de Georg Armbruster et d’Agatha Lienhard. Les actes de ses enfants le disent cultivateur à Berghaupten. Il meurt à 64 ans. Sa femme et ses deux parents sont nommés au décès. À distinguer de Joseph Armbruster de Mittelbach.
 1 SOUR @SWAP57@
 1 SOUR @SWAP58@
 1 SOUR @SWAP62@
@@ -67259,14 +67467,30 @@
 1 SOUR @SWAP65@
 1 SOUR @SWAP34@
 1 SOUR @SWAP66@
+1 SOUR @SRHG69@
+1 SOUR @SRHG70@
+1 SOUR @SRHG73@
 0 @I969547@ INDI
 1 NAME Klara /HARTER/
 2 GIVN Klara
 2 SURN HARTER
 1 SEX F
+1 DEAT
+2 DATE 27 APR 1861
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG71@
+1 BURI
+2 DATE 30 APR 1861
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG71@
 1 FAMC @F969377@
 1 FAMS @F969374@
-1 NOTE Son prénom s’écrit Clara le jour de son mariage et Klara dans les registres de ses enfants. Le mariage et les baptêmes aident à lire son nom dans celui de Theresia.
+1 NOTE Son prénom s’écrit Clara le jour de son mariage et Klara dans les registres de ses enfants. Le mariage et les baptêmes aident à lire son nom dans celui de Theresia. L’acte de décès de 1861 cite Luitgard Faist. Le nom du père s
+2 CONC emble différent de celui du mariage de 1816.
+1 SOUR @SRHG71@
+1 SOUR @SRHG72@
+1 SOUR @SRHG21@
+1 SOUR @SRHG73@
 1 SOUR @SWAP57@
 1 SOUR @SWAP58@
 1 SOUR @SWAP62@
@@ -67276,8 +67500,8 @@
 1 SOUR @SWAP52@
 1 SOUR @SWAP60@
 0 @I969548@ INDI
-1 NAME Joseph /SANDHAS/
-2 GIVN Joseph
+1 NAME Joseph Michael /SANDHAS/
+2 GIVN Joseph Michael
 2 SURN SANDHAS
 1 SEX M
 1 DEAT
@@ -67285,13 +67509,19 @@
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SWAP55@
 1 OCCU Cultivateur
+2 SOUR @SRHG218@
+2 SOUR @SRHG219@
+2 SOUR @SBWF2@
 2 SOUR @SWAP55@
 2 SOUR @SWAP56@
 2 SOUR @SWAP29@
 2 SOUR @SWAP54@
 2 SOUR @SWAP68@
 1 FAMS @F969375@
-1 NOTE Époux de Theresia Armbruster, il meurt à Berghaupten le 10 décembre 1865. On le retrouve dans le mariage de sa veuve en août 1866.
+1 NOTE La table de son mariage avec Theresia Armbruster le nomme Michael, le corps de l’acte Joseph Michael. Il meurt à Berghaupten le 10 décembre 1865. On le retrouve dans le mariage de sa veuve en août 1866.
+1 SOUR @SRHG218@
+1 SOUR @SRHG219@
+1 SOUR @SBWF2@
 1 SOUR @SWAP55@
 1 SOUR @SWAP56@
 1 SOUR @SWAP29@
@@ -67544,17 +67774,31 @@
 2 SURN BIEDERMANN
 1 SEX M
 1 DEAT
-2 DATE BEF 18 JUN 1862
-2 SOUR @SWAP70@
-1 OCCU Mineur
+2 DATE 8 JUL 1860
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG69@
+1 OCCU Mineur et cultivateur
 2 SOUR @SGWB10@
 2 SOUR @SGWB8@
 2 SOUR @SWAP70@
+2 SOUR @SRHG69@
+2 SOUR @SRHG70@
+2 SOUR @SRHG84@
+2 SOUR @SWAP65@
+1 BURI
+2 DATE 10 JUL 1860
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG69@
+1 FAMC @F969390@
 1 FAMS @F969378@
-1 NOTE Nommé au mariage de sa fille Karolina avec le mineur Georg Walter. En 1862, le bulletin diocésain dit Catharine veuve de Martin Biedermann.
+1 NOTE Cultivateur à la naissance de ses filles aînées et à son décès, mineur au mariage de Karolina avec Georg Walter. Il meurt à 77 ans. En 1862, le bulletin diocésain dit Catharine veuve de Martin Biedermann.
 1 SOUR @SGWB10@
 1 SOUR @SGWB8@
 1 SOUR @SWAP70@
+1 SOUR @SRHG69@
+1 SOUR @SRHG70@
+1 SOUR @SRHG84@
+1 SOUR @SWAP65@
 0 @I969566@ INDI
 1 NAME Catharina /ARMBRUSTER/
 2 GIVN Catharina
@@ -67564,6 +67808,1670 @@
 1 NOTE Le bulletin de 1862 la nomme Catharine. Elle fait un don de 36 florins pour une messe anniversaire à Berghaupten.
 1 SOUR @SGWB10@
 1 SOUR @SWAP70@
+1 SOUR @SRHG84@
+1 SOUR @SWAP65@
+1 SOUR @SRHG69@
+0 @I969567@ INDI
+1 NAME Mathias /BAYER/
+2 GIVN Mathias
+2 SURN BAYER
+1 SEX M
+1 FAMS @F969379@
+1 NOTE Le mariage de Magdalena Bayer et Michael Suhm en 1805 répond au critère latin Mathiae Bayer pour le père. Rien ne permet encore de lui attribuer le mariage de 1771.
+1 SOUR @SRHG1@
+1 SOUR @SRHG2@
+1 SOUR @SRHG3@
+1 SOUR @SGSU15@
+1 SOUR @SGSU1@
+0 @I969568@ INDI
+1 NAME Anna Maria
+2 GIVN Anna Maria
+1 SEX F
+1 FAMS @F969379@
+1 NOTE Le relevé du mariage de Magdalena en 1805 répond aux prénoms Annae Mariae pour sa mère. Son nom de naissance reste inconnu. Anna Maria Wüßler est la mère d’une autre Bayer, morte en 1815.
+1 SOUR @SRHG1@
+1 SOUR @SRHG2@
+1 SOUR @SRHG3@
+1 SOUR @SRHG4@
+1 SOUR @SRHG23@
+0 @I969569@ INDI
+1 NAME Andreas /WÜSSLER/
+2 GIVN Andreas
+2 SURN WÜSSLER
+1 SEX M
+1 DEAT
+2 DATE 11 AUG 1835
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SRHG37@
+1 BURI
+2 DATE 14 AUG 1835
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG37@
+1 FAMC @F969357@
+2 STAT challenged
+1 FAMS @F969380@
+1 NOTE Veuf de Theresia Gißler, inhumé le 14 août. Les relevés des deux mariages de 1788 donnent une piste pour le reconnaître comme frère de Heinrich.
+1 SOUR @SRHG8@
+1 SOUR @SRHG9@
+1 SOUR @SRHG34@
+1 SOUR @SRHG35@
+1 SOUR @SRHG36@
+1 SOUR @SRHG37@
+1 SOUR @SRHG38@
+1 SOUR @SWHK10@
+1 SOUR @SWHK30@
+0 @I969570@ INDI
+1 NAME Theresia /GIẞLER/
+2 GIVN Theresia
+2 SURN GIẞLER
+1 SEX F
+1 DEAT
+2 DATE 17 MAY 1824
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SRHG36@
+1 BURI
+2 DATE 20 MAY 1824
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG36@
+1 FAMS @F969380@
+1 NOTE Épouse d’Andreas Wüßler, elle est inhumée le 20 mai. Onze ans plus tard, le registre la nomme à nouveau au décès de son mari.
+1 SOUR @SRHG36@
+1 SOUR @SRHG37@
+1 SOUR @SRHG8@
+1 SOUR @SRHG35@
+0 @I969571@ INDI
+1 NAME Georg /BAYER/
+2 GIVN Georg
+2 SURN BAYER
+1 SEX M
+1 FAMC @F969382@
+2 STAT challenged
+1 FAMS @F969381@
+1 NOTE D’après les arbres, il serait né le 25 avril 1694 à Sondersbach et serait le père de Susanna. Son baptême et le mariage de ses parents restent à contrôler.
+1 SOUR @SRHG27@
+1 SOUR @SRHG28@
+1 SOUR @SRHG29@
+1 SOUR @SRHG30@
+1 SOUR @SRHG31@
+0 @I969572@ INDI
+1 NAME Anna Maria /JÖRGER/
+2 GIVN Anna Maria
+2 SURN JÖRGER
+1 SEX F
+1 FAMC @F969347@
+2 STAT challenged
+1 FAMS @F969381@
+1 NOTE Marianne Barth propose une naissance à Haigerach le 18 avril 1700 et un décès le 14 février 1744. La parenté avec Christina, épouse de Lorenz Kauffeisen, reste à vérifier.
+1 SOUR @SRHG25@
+1 SOUR @SRHG26@
+1 SOUR @SRHG31@
+1 SOUR @SSKG104@
+1 SOUR @SWSGQ46@
+0 @I969573@ INDI
+1 NAME Lorenz /BAYER/
+2 GIVN Lorenz
+2 SURN BAYER
+1 SEX M
+1 FAMS @F969382@
+1 NOTE L’arbre de Marianne Barth propose pour sa naissance le 17 juin 1665 à Haigerach, pour sa mort le 31 octobre 1709 à Sondersbach. Ces dates attendent une vérification dans les registres.
+1 SOUR @SRHG28@
+1 SOUR @SRHG27@
+1 SOUR @SRHG29@
+1 SOUR @SRHG30@
+0 @I969574@ INDI
+1 NAME Catharina /BRÜDERLE/
+2 GIVN Catharina
+2 SURN BRÜDERLE
+1 SEX F
+1 FAMS @F969382@
+1 NOTE Les arbres de Marianne Barth et d’Astrid Kuckartz placent le mariage avec Lorenz Bayer au 24 avril 1689. Les deux généalogies peuvent s’appuyer sur une même source.
+1 SOUR @SRHG29@
+1 SOUR @SRHG30@
+1 SOUR @SRHG27@
+0 @I969575@ INDI
+1 NAME Andreas /BRÜDERLE/
+2 GIVN Andreas
+2 SURN BRÜDERLE
+1 SEX M
+1 DEAT
+2 DATE 2 JAN 1814
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SRHG43@
+1 OCCU Cultivateur
+2 SOUR @SRHG43@
+2 SOUR @SRHG44@
+2 SOUR @SRHG45@
+2 SOUR @SRHG49@
+2 SOUR @SRHG65@
+2 SOUR @SRHG67@
+2 SOUR @SHSF5@
+1 BURI
+2 DATE 3 JAN 1814
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG43@
+1 FAMS @F969383@
+1 NOTE Époux d’Agatha Späth à Schwärzenbach. Son nom figure au baptême d’une filleule de sa femme en 1810. Benedikt Wüßler et Joseph Jörger sont témoins à son décès.
+1 SOUR @SRHG43@
+1 SOUR @SRHG44@
+1 SOUR @SRHG45@
+1 SOUR @SRHG49@
+1 SOUR @SRHG65@
+1 SOUR @SRHG67@
+1 SOUR @SHSF5@
+0 @I969576@ INDI
+1 NAME Agatha /SPÄTH/
+2 GIVN Agatha
+2 SURN SPÄTH
+1 SEX F
+1 DEAT
+2 DATE 26 APR 1835
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SRHG68@
+1 BURI
+2 DATE 29 APR 1835
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG68@
+1 FAMS @F969383@
+1 FAMS @F969384@
+1 NOTE Veuve d’Andreas Brüderle puis de Michael Späth, marraine avec Michael Suhm. Elle meurt à 75 ans à Schwärzenbach. Theodor Brüderle figure parmi les témoins. Ses parents restent inconnus.
+1 SOUR @SRHG43@
+1 SOUR @SRHG45@
+1 SOUR @SRHG46@
+1 SOUR @SRHG49@
+1 SOUR @SRHG52@
+1 SOUR @SRHG56@
+1 SOUR @SRHG65@
+1 SOUR @SRHG67@
+1 SOUR @SHSF5@
+1 SOUR @SRHG68@
+1 SOUR @SWHK10@
+1 SOUR @SRHG16@
+1 SOUR @SRHG17@
+0 @I969577@ INDI
+1 NAME Michael /SPÄTH/
+2 GIVN Michael
+2 SURN SPÄTH
+1 SEX M
+1 DEAT
+2 DATE BEF 26 APR 1835
+2 SOUR @SRHG68@
+1 OCCU Cultivateur
+2 SOUR @SRHG45@
+2 SOUR @SRHG46@
+2 SOUR @SRHG11@
+2 SOUR @SRHG51@
+2 SOUR @SRHG67@
+2 SOUR @SRHG68@
+2 SOUR @SWHK7@
+2 SOUR @SWHK13@
+1 FAMC @F969358@
+1 FAMS @F969384@
+1 NOTE Fils de Philipp Späth et Magdalena Wüßler, de Mittelbach. À distinguer du mari de Theresia Suhm, à Haigerach. Le registre de 1835 dit sa femme Agatha veuve.
+1 SOUR @SRHG45@
+1 SOUR @SRHG46@
+1 SOUR @SRHG11@
+1 SOUR @SRHG51@
+1 SOUR @SRHG67@
+1 SOUR @SRHG68@
+1 SOUR @SWHK7@
+1 SOUR @SWHK13@
+0 @I969578@ INDI
+1 NAME Maria Magdalena /BRÜDERLE/
+2 GIVN Maria Magdalena
+2 SURN BRÜDERLE
+1 SEX F
+1 FAMC @F969383@
+1 FAMS @F969385@
+1 NOTE Fille d’Andreas et d’Agatha Späth. À son mariage, le curé désigne son père comme témoin. Une autre fille d’Andreas Brüderle la précède au registre, avec un nom de mère différent.
+1 SOUR @SRHG65@
+1 SOUR @SRHG66@
+1 SOUR @SRHG13@
+1 SOUR @SRHG43@
+0 @I969579@ INDI
+1 NAME Andreas /ARMBRUSTER/
+2 GIVN Andreas
+2 SURN ARMBRUSTER
+1 SEX M
+1 FAMS @F969385@
+1 NOTE Époux de Maria Magdalena Brüderle. Le registre donne Mathias comme prénom de son père.
+1 SOUR @SRHG65@
+1 SOUR @SRHG13@
+0 @I969580@ INDI
+1 NAME Theres /BRÜDERLE/
+2 GIVN Theres
+2 SURN BRÜDERLE
+1 SEX F
+1 FAMC @F969383@
+1 FAMS @F969386@
+1 NOTE Fille d’Andreas, elle épouse Lorenz Späth en 1817. Son mari et le second mari de sa mère sont frères.
+1 SOUR @SRHG67@
+1 SOUR @SRHG15@
+1 SOUR @SRHG45@
+1 SOUR @SRHG43@
+1 SOUR @SHSF5@
+0 @I969581@ INDI
+1 NAME Lorenz /SPÄTH/
+2 GIVN Lorenz
+2 SURN SPÄTH
+1 SEX M
+1 FAMC @F969358@
+1 FAMS @F969386@
+1 NOTE Fils de Philipp Späth et Magdalena Wüßler. Le prêtre mentionne une dispense de parenté lors de son mariage avec Theres Brüderle.
+1 SOUR @SRHG67@
+1 SOUR @SRHG14@
+1 SOUR @SWHK7@
+1 SOUR @SWHK13@
+1 SOUR @SRHG45@
+0 @I969582@ INDI
+1 NAME Franziska /SCHIRMEIER/
+2 GIVN Franziska
+2 SURN SCHIRMEIER
+1 SEX F
+1 FAMC @F969387@
+1 FAMS @F969389@
+1 NOTE Âgée de 22 ans à son mariage. Le relevé écrit Schyrmeyer. Elle est la marraine de Joseph Walter, fils d’Anton et de Barbara Brüderle, en septembre 1822.
+1 SOUR @SBGE1@
+1 SOUR @SBGE6@
+1 SOUR @SRHG77@
+1 SOUR @SRHG78@
+1 SOUR @SRHG79@
+1 SOUR @SRHG82@
+1 SOUR @SHAG1@
+0 @I969583@ INDI
+1 NAME Anton /SCHIRMEIER/
+2 GIVN Anton
+2 SURN SCHIRMEIER
+1 SEX M
+1 OCCU Maître tailleur
+2 SOUR @SRHG82@
+2 SOUR @SWAP58@
+2 SOUR @SRHG83@
+2 SOUR @SBGE1@
+2 SOUR @SRHG78@
+1 FAMS @F969387@
+1 FAMS @F969388@
+1 NOTE Le 17 octobre 1816, le maître tailleur de Berghaupten épouse Justina Hilberer. Sa première épouse, Katharina Langenstein, est nommée dans cet acte et au mariage de leur fille.
+1 SOUR @SRHG82@
+1 SOUR @SWAP58@
+1 SOUR @SRHG83@
+1 SOUR @SBGE1@
+1 SOUR @SRHG78@
+0 @I969584@ INDI
+1 NAME Katharina /LANGENSTEIN/
+2 GIVN Katharina
+2 SURN LANGENSTEIN
+1 SEX F
+1 DEAT
+2 DATE BEF 17 OCT 1816
+2 SOUR @SRHG82@
+1 FAMS @F969387@
+1 NOTE Déjà décédée au remariage d’Anton Schirmeier. Son nom est repris cinq ans plus tard au mariage de sa fille Franziska.
+1 SOUR @SRHG82@
+1 SOUR @SBGE1@
+1 SOUR @SRHG78@
+0 @I969585@ INDI
+1 NAME Justina /HILBERER/
+2 GIVN Justina
+2 SURN HILBERER
+1 SEX F
+1 FAMS @F969388@
+1 NOTE Âgée de 29 ans à son mariage avec Anton, veuf de Katharina Langenstein. En mai 1821, elle donne naissance à Georg.
+1 SOUR @SRHG82@
+1 SOUR @SWAP58@
+1 SOUR @SRHG83@
+0 @I969586@ INDI
+1 NAME Georg /SCHIRMEIER/
+2 GIVN Georg
+2 SURN SCHIRMEIER
+1 SEX M
+1 BIRT
+2 DATE MAY 1821
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG83@
+1 FAMC @F969388@
+1 NOTE Demi-frère de Franziska. Il naît à Berghaupten trois mois après son mariage avec Georg Walter.
+1 SOUR @SRHG83@
+1 SOUR @SRHG82@
+1 SOUR @SBGE1@
+0 @I969587@ INDI
+1 NAME Michael /BIEDERMANN/
+2 GIVN Michael
+2 SURN BIEDERMANN
+1 SEX M
+1 DEAT
+2 DATE BEF 8 JUL 1860
+2 SOUR @SRHG69@
+1 FAMS @F969390@
+1 NOTE L’acte de décès de son fils Martin le dit déjà décédé. Il est le grand-père paternel de Karolina Biedermann.
+1 SOUR @SRHG69@
+1 SOUR @SRHG70@
+1 SOUR @SBLB11@
+1 SOUR @SRHG236@
+1 SOUR @SRHG237@
+0 @I969588@ INDI
+1 NAME Maria Anna
+2 GIVN Maria Anna
+1 SEX F
+1 DEAT
+2 DATE BEF 8 JUL 1860
+2 SOUR @SRHG69@
+1 FAMS @F969390@
+1 NOTE Mère de Martin Biedermann selon son décès à Berghaupten. Son nom après les prénoms est difficile à lire. Un décès de décembre 1814 oriente vers Faist, à confirmer.
+1 SOUR @SRHG69@
+1 SOUR @SRHG70@
+1 SOUR @SBLB11@
+1 SOUR @SRHG237@
+1 SOUR @SRHG238@
+0 @I969589@ INDI
+1 NAME Magdalena /BIEDERMANN/
+2 GIVN Magdalena
+2 SURN BIEDERMANN
+1 SEX F
+1 BIRT
+2 DATE AUG 1817
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG84@
+1 FAMC @F969378@
+1 NOTE Fille de Martin et de Katharina Armbruster. Les mêmes parrain et marraine reviennent chez sa sœur Theresia en 1819.
+1 SOUR @SRHG84@
+1 SOUR @SRHG85@
+1 SOUR @SWAP65@
+0 @I969593@ INDI
+1 NAME Theresia /BIEDERMANN/
+2 GIVN Theresia
+2 SURN BIEDERMANN
+1 SEX F
+1 BIRT
+2 DATE 10 JUN 1819
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SWAP65@
+1 FAMC @F969378@
+1 NOTE Née à sept heures du soir, sœur de Magdalena et de Karolina.
+1 SOUR @SWAP65@
+1 SOUR @SRHG86@
+1 SOUR @SRHG84@
+1 SOUR @SGWB10@
+0 @I969594@ INDI
+1 NAME Mathias /WÜSSLER/
+2 GIVN Mathias
+2 SURN WÜSSLER
+1 SEX M
+1 FAMS @F969391@
+1 NOTE Marianne Barth fait de cet homme le père de Mathias Wüßler, qui épouse Susanna Bayer en 1747. Le registre du baptême reste à lire.
+1 SOUR @SRHG32@
+1 SOUR @SRHG5@
+0 @I969595@ INDI
+1 NAME Anna Catharina /SUHM/
+2 GIVN Anna Catharina
+2 SURN SUHM
+1 SEX F
+1 FAMS @F969391@
+1 NOTE Mère proposée de Mathias Wüßler de Schwärzenbach. Aucun lien avec les Suhm de Haigerach ne peut être déduit de ce seul nom.
+1 SOUR @SRHG32@
+1 SOUR @SRHG5@
+0 @I969596@ INDI
+1 NAME Joseph /WALTER/
+2 GIVN Joseph
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 22 OCT 1821
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG105@
+1 BAPM
+2 DATE 22 OCT 1821
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG105@
+1 FAMC @F969389@
+1 NOTE Né à midi, baptisé à dix-huit heures. Un enfant de deux jours meurt à la scierie le 24 octobre. L’acte donne le nom de sa mère mais y appelle le père Joseph. Le rapprochement reste probable.
+1 SOUR @SRHG105@
+1 SOUR @SWSGQ26@
+1 SOUR @SRHG107@
+1 SOUR @SRHG108@
+1 SOUR @SRHG81@
+0 @I969597@ INDI
+1 NAME Franziska /WALTER/
+2 GIVN Franziska
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 17 FEB 1823
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG109@
+1 DEAT
+2 DATE 7 JUL 1828
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG111@
+1 BAPM
+2 DATE 18 FEB 1823
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG109@
+1 BURI
+2 DATE 10 JUL 1828
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG111@
+1 FAMC @F969389@
+1 NOTE Baptisée le 18 février. Morte à dix-huit heures à la scierie municipale, à cinq ans révolus. Le registre de décès la dit âgée de six ans et rattache son père à Berghaupten.
+1 SOUR @SRHG109@
+1 SOUR @SWHK47@
+1 SOUR @SRHG111@
+1 SOUR @SRHG112@
+0 @I969598@ INDI
+1 NAME Georg /WALTER/
+2 GIVN Georg
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 21 NOV 1824
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG113@
+1 BAPM
+2 DATE 21 NOV 1824
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG113@
+1 FAMC @F969389@
+1 NOTE Baptisé le jour de sa naissance à dix-sept heures. Sa marraine Franziska Walter est aussi celle des deux aînés. Son cousin germain né en 1826 à Berghaupten devient mineur.
+1 SOUR @SRHG113@
+1 SOUR @SRHG114@
+1 SOUR @SRHG105@
+1 SOUR @SRHG109@
+0 @I969599@ INDI
+1 NAME Franz Carl /WALTER/
+2 GIVN Franz Carl
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 24 APR 1826
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG115@
+1 BAPM
+2 DATE 24 APR 1826
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG115@
+1 FAMC @F969389@
+1 NOTE Gertrud Brüderle, encore célibataire, est sa marraine à la scierie. En septembre, une femme de ce nom épouse son oncle Joseph Walter à Berghaupten.
+1 SOUR @SRHG115@
+1 SOUR @SRHG116@
+1 SOUR @SRHG124@
+0 @I969600@ INDI
+1 NAME Franz Xaver /WALTER/
+2 GIVN Franz Xaver
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 13 DEC 1829
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG117@
+2 SOUR @SRHG118@
+1 BAPM
+2 DATE 14 DEC 1829
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG117@
+2 SOUR @SRHG118@
+1 FAMC @F969389@
+1 NOTE Né à vingt-deux heures et baptisé le 14 à quinze heures et demie. Sa marraine est Gertrud Brüderle, femme de Joseph Walter à Berghaupten.
+1 SOUR @SRHG117@
+1 SOUR @SRHG118@
+1 SOUR @SRHG119@
+1 SOUR @SRHG124@
+0 @I969601@ INDI
+1 NAME Josef /WALTER/
+2 GIVN Josef
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 9 APR 1839
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG120@
+1 BAPM
+2 DATE 9 APR 1839
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG120@
+1 FAMC @F969389@
+1 NOTE À la scierie, il reçoit à son tour le prénom de Joseph. Né à cinq heures, baptisé à quinze heures. Sa marraine Gertrud Brüderle avait déjà accompagné Franz Xaver en 1829.
+1 SOUR @SRHG120@
+1 SOUR @SSWN2@
+1 SOUR @SRHG105@
+1 SOUR @SRHG107@
+1 SOUR @SRHG124@
+0 @I969602@ INDI
+1 NAME Joseph /WALTER/
+2 GIVN Joseph
+2 SURN WALTER
+1 SEX M
+1 DEAT
+2 DATE 28 NOV 1852
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ5@
+1 OCCU Cultivateur
+2 SOUR @SRHG124@
+2 SOUR @SRHG162@
+2 SOUR @SRHG259@
+2 SOUR @SRHG262@
+2 SOUR @SBGE1@
+2 SOUR @SBWJ10@
+2 SOUR @SRHG122@
+2 SOUR @SRHG128@
+2 SOUR @SRHG133@
+2 SOUR @SAWZ5@
+2 SOUR @SRHG166@
+2 SOUR @SRHG167@
+1 BURI
+2 DATE 30 NOV 1852
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ5@
+1 FAMC @F969304@
+1 FAMS @F969393@
+1 NOTE Frère d’Anton, de Georg, de Franziska et de Maria Anna. Son mariage suit celui de Maria Anna à la même heure. Le curé le dit Hofbauer dans l’Obertal à son décès à 51 ans. Le prénom latin Josephus et l’année 1801 concorden
+2 CONC t avec ce décès.
+1 SOUR @SRHG124@
+1 SOUR @SRHG162@
+1 SOUR @SRHG259@
+1 SOUR @SRHG262@
+1 SOUR @SBGE1@
+1 SOUR @SBWJ10@
+1 SOUR @SRHG122@
+1 SOUR @SRHG128@
+1 SOUR @SRHG133@
+1 SOUR @SAWZ5@
+1 SOUR @SRHG166@
+1 SOUR @SRHG167@
+0 @I969603@ INDI
+1 NAME Gertrud /BRÜDERLE/
+2 GIVN Gertrud
+2 SURN BRÜDERLE
+1 SEX F
+1 DEAT
+2 DATE 9 MAR 1853
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG167@
+1 BURI
+2 DATE 11 MAR 1853
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG167@
+1 FAMC @F969392@
+1 FAMS @F969393@
+1 NOTE Veuve de Joseph Walter. Chez son beau-frère Georg, les actes de baptême de 1829 et de 1839 la nomment comme marraine. Elle meurt dans l’Obertal à cinquante ans.
+1 SOUR @SRHG124@
+1 SOUR @SRHG161@
+1 SOUR @SRHG163@
+1 SOUR @SRHG115@
+1 SOUR @SRHG118@
+1 SOUR @SRHG120@
+1 SOUR @SRHG122@
+1 SOUR @SRHG167@
+1 SOUR @SRHG168@
+1 SOUR @SAWZ5@
+0 @I969604@ INDI
+1 NAME Franziska /WALTER/
+2 GIVN Franziska
+2 SURN WALTER
+1 SEX F
+1 FAMC @F969304@
+1 FAMS @F969394@
+1 NOTE Épouse de Joseph Brüderle. Dès janvier 1826 le ménage est à Schwärzenbach. Entre 1821 et 1824, une fille de Joseph Walter de Berghaupten qui porte son prénom est marraine à la scierie. Le baptême indexé au prénom de Francisc
+2 CONC a en 1806 reste à vérifier dans le registre.
+1 SOUR @SRHG186@
+1 SOUR @SRHG188@
+1 SOUR @SRHG259@
+1 SOUR @SRHG265@
+1 SOUR @SRHG161@
+1 SOUR @SRHG172@
+1 SOUR @SRHG183@
+1 SOUR @SRHG184@
+1 SOUR @SRHG105@
+1 SOUR @SRHG109@
+1 SOUR @SRHG113@
+1 SOUR @SRHG124@
+1 SOUR @SBGE1@
+1 SOUR @SBWJ10@
+0 @I969605@ INDI
+1 NAME Joseph /BRÜDERLE/
+2 GIVN Joseph
+2 SURN BRÜDERLE
+1 SEX M
+1 DEAT
+2 DATE 30 JAN 1826
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SRHG186@
+1 OCCU Cultivateur
+2 SOUR @SRHG161@
+2 SOUR @SRHG174@
+2 SOUR @SRHG163@
+2 SOUR @SRHG124@
+2 SOUR @SRHG183@
+2 SOUR @SRHG184@
+2 SOUR @SRHG186@
+2 SOUR @SRHG187@
+2 SOUR @SRHG188@
+1 BURI
+2 DATE 2 FEB 1826
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG186@
+1 FAMC @F969392@
+1 FAMS @F969394@
+1 NOTE Fils de Franz et de Magdalena Linhart. Sa sœur Gertrud épouse en 1826 le frère de sa femme, Joseph Walter. Il meurt à 25 ans, cinq jours après la naissance de sa fille Franziska.
+1 SOUR @SRHG161@
+1 SOUR @SRHG174@
+1 SOUR @SRHG163@
+1 SOUR @SRHG124@
+1 SOUR @SRHG183@
+1 SOUR @SRHG184@
+1 SOUR @SRHG186@
+1 SOUR @SRHG187@
+1 SOUR @SRHG188@
+0 @I969606@ INDI
+1 NAME Franz /BRÜDERLE/
+2 GIVN Franz
+2 SURN BRÜDERLE
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SRHG163@
+2 SOUR @SRHG161@
+2 SOUR @SRHG124@
+2 SOUR @SRHG247@
+2 SOUR @SRHG248@
+1 FAMS @F969392@
+1 FAMS @F969406@
+1 NOTE Mari de Magdalena Linhart au décès de celle-ci en 1814. Un Franz Brüderle est témoin au mariage de leur fils Joseph en 1825.
+1 SOUR @SRHG163@
+1 SOUR @SRHG161@
+1 SOUR @SRHG124@
+1 SOUR @SRHG247@
+1 SOUR @SRHG248@
+0 @I969607@ INDI
+1 NAME Magdalena /LINHART/
+2 GIVN Magdalena
+2 SURN LINHART
+1 SEX F
+1 DEAT
+2 DATE 21 JAN 1814
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG163@
+1 BURI
+2 DATE 23 JAN 1814
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG163@
+1 FAMS @F969392@
+1 NOTE Épouse de Franz Brüderle. Morte à vingt et une heures, inhumée le 23 janvier à dix heures. Les témoins s’appellent Joseph Walter et Joseph Geppert.
+1 SOUR @SRHG163@
+1 SOUR @SRHG164@
+1 SOUR @SRHG161@
+1 SOUR @SRHG124@
+0 @I969608@ INDI
+1 NAME Maria Anna /WALTER/
+2 GIVN Maria Anna
+2 SURN WALTER
+1 SEX F
+1 DEAT
+2 DATE 31 JUL 1833
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG178@
+1 FAMC @F969304@
+1 FAMS @F969395@
+1 NOTE Mariée le même jour que son frère Joseph. Marianne à la naissance de sa fille. Le registre lui donne 37 ans à son décès, dix-neuf jours après la naissance de Georg. Le baptême indexé en 1803 sous Marianna ne correspond pas à c
+2 CONC et âge.
+1 SOUR @SRHG162@
+1 SOUR @SRHG259@
+1 SOUR @SRHG264@
+1 SOUR @SRHG173@
+1 SOUR @SRHG197@
+1 SOUR @SRHG198@
+1 SOUR @SRHG124@
+1 SOUR @SRHG169@
+1 SOUR @SRHG178@
+1 SOUR @SRHG179@
+1 SOUR @SGWB6@
+1 SOUR @SRHG180@
+0 @I969609@ INDI
+1 NAME Johannes /BIEDERMANN/
+2 GIVN Johannes
+2 SURN BIEDERMANN
+1 SEX M
+1 OCCU Journalier
+2 SOUR @SRHG162@
+2 SOUR @SRHG169@
+2 SOUR @SRHG178@
+2 SOUR @SGWB6@
+2 SOUR @SRHG180@
+2 SOUR @SRHG181@
+2 SOUR @SRHG192@
+2 SOUR @SRHG193@
+2 SOUR @SAWZ31@
+2 SOUR @SBGE3@
+2 SOUR @SRHG197@
+2 SOUR @SRHG202@
+2 SOUR @SRHG209@
+2 SOUR @SRHG223@
+2 SOUR @SRHG224@
+1 FAMC @F969400@
+1 FAMS @F969395@
+1 FAMS @F969398@
+1 NOTE Mari de Maria Anna Walter, puis de Bernhardina Lienhard. En 1828, le prêtre lui donne le métier de journalier à la naissance de Marianne.
+1 SOUR @SRHG162@
+1 SOUR @SRHG169@
+1 SOUR @SRHG178@
+1 SOUR @SGWB6@
+1 SOUR @SRHG180@
+1 SOUR @SRHG181@
+1 SOUR @SRHG192@
+1 SOUR @SRHG193@
+1 SOUR @SAWZ31@
+1 SOUR @SBGE3@
+1 SOUR @SRHG197@
+1 SOUR @SRHG202@
+1 SOUR @SRHG209@
+1 SOUR @SRHG223@
+1 SOUR @SRHG224@
+0 @I969610@ INDI
+1 NAME Magdalena /WALTER/
+2 GIVN Magdalena
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 8 JUL 1827
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG122@
+1 BAPM
+2 DATE 8 JUL 1827
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG122@
+1 FAMC @F969393@
+1 NOTE Née à deux heures du matin, baptisée à dix heures. Le numéro 19 apparaît à deux reprises, la première ligne ayant été barrée.
+1 SOUR @SRHG122@
+1 SOUR @SRHG123@
+1 SOUR @SRHG124@
+0 @I969611@ INDI
+1 NAME Franziska /WALTER/
+2 GIVN Franziska
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 11 JAN 1830
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA18@
+1 BAPM
+2 DATE 12 JAN 1830
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA18@
+1 FAMC @F969393@
+1 FAMS @F969396@
+1 NOTE Le premier acte de 1830 donne Gertrud Brüderle pour mère. Son mariage avec Michael Zapf rappelle sa date de naissance. Deux de ses homonymes sont nées en 1829. Sa cousine Franziska Brüderle la choisit plusieurs fois comme marraine.
+1 SOUR @SKWA18@
+1 SOUR @SRHG227@
+1 SOUR @SRHG229@
+1 SOUR @SRHG231@
+1 SOUR @SRHG233@
+1 SOUR @SKWA3@
+1 SOUR @SKWA4@
+1 SOUR @SRHG124@
+1 SOUR @SRHG175@
+1 SOUR @SGWB3@
+1 SOUR @SGWB4@
+0 @I969612@ INDI
+1 NAME Georg /WALTER/
+2 GIVN Georg
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 2 MAY 1832
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ9@
+1 FAMC @F969393@
+1 NOTE Son père Joseph est cultivateur. Parmi ses cousins germains du même nom se trouvent Georg, né à la scierie en 1824, et le fils d’Anton, né en 1826.
+1 SOUR @SAWZ9@
+1 SOUR @SRHG126@
+1 SOUR @SRHG124@
+0 @I969613@ INDI
+1 NAME Franz /WALTER/
+2 GIVN Franz
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 4 MAY 1834
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG127@
+1 BAPM
+2 DATE 4 MAY 1834
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG127@
+1 FAMC @F969393@
+1 NOTE Né et baptisé à cinq heures du matin. Le registre cite Franz Brüderle parmi les témoins.
+1 SOUR @SRHG127@
+1 SOUR @SRHG136@
+1 SOUR @SRHG124@
+0 @I969614@ INDI
+1 NAME Theresia /WALTER/
+2 GIVN Theresia
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 7 AUG 1838
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG128@
+1 BAPM
+2 DATE 7 AUG 1838
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG128@
+1 FAMC @F969393@
+1 NOTE Baptisée dans l’après-midi de sa naissance. Franziska Schirmeier, épouse du scieur de Gengenbach, est citée dans le registre.
+1 SOUR @SRHG128@
+1 SOUR @SRHG129@
+1 SOUR @SRHG124@
+0 @I969615@ INDI
+1 NAME Karolina /WALTER/
+2 GIVN Karolina
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE JAN 1842
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG130@
+2 SOUR @SRHG131@
+1 FAMC @F969393@
+1 NOTE Le début de sa naissance se lit en bas de page, ses parents et sa marraine sur la suivante. Franziska, femme de Georg le scieur, est nommée en son absence.
+1 SOUR @SRHG130@
+1 SOUR @SRHG131@
+1 SOUR @SRHG132@
+1 SOUR @SRHG124@
+0 @I969616@ INDI
+1 NAME Antonius /WALTER/
+2 GIVN Antonius
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 8 MAR 1848
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG133@
+1 BAPM
+2 DATE 9 MAR 1848
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG133@
+1 FAMC @F969393@
+1 NOTE Baptisé le 9 mars. Son parrain Anton Walter est journalier. Sa marraine Franziska Schirmaier est l’épouse de Georg à Gengenbach.
+1 SOUR @SRHG133@
+1 SOUR @SRHG134@
+1 SOUR @SRHG124@
+0 @I969617@ INDI
+1 NAME Michael /ZAPF/
+2 GIVN Michael
+2 SURN ZAPF
+1 SEX M
+1 BIRT
+2 DATE 18 SEP 1833
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SGWB6@
+1 OCCU Mineur
+2 SOUR @SGWB6@
+2 SOUR @SRHG231@
+2 SOUR @SRHG233@
+2 SOUR @SGWB7@
+2 SOUR @SKWA3@
+2 SOUR @SKWA4@
+2 SOUR @SRHG175@
+1 FAMC @F969397@
+1 FAMS @F969396@
+1 NOTE Né à neuf heures du matin, dix jours après Xaver Walter. En 1857, il épouse une cousine germaine de Xaver, Franziska Walter.
+1 SOUR @SGWB6@
+1 SOUR @SRHG231@
+1 SOUR @SRHG233@
+1 SOUR @SGWB7@
+1 SOUR @SKWA3@
+1 SOUR @SKWA4@
+1 SOUR @SRHG175@
+0 @I969618@ INDI
+1 NAME Michael /ZAPF/
+2 GIVN Michael
+2 SURN ZAPF
+1 SEX M
+1 DEAT
+2 DATE 28 MAY 1834
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA3@
+1 OCCU Journalier
+2 SOUR @SRHG180@
+2 SOUR @SRHG181@
+2 SOUR @SRHG269@
+2 SOUR @SRHG270@
+2 SOUR @SRHG127@
+2 SOUR @SGWB6@
+2 SOUR @SKWA3@
+2 SOUR @SAWZ31@
+1 FAMC @F969326@
+1 FAMS @F969397@
+1 NOTE Fils de Josef Zapf et de Katharina Kranz. Sa femme Franziska Biedermann est nommée à la naissance et au mariage de leur fils. Il meurt en mai 1834, avant la naissance de sa fille Francisca.
+1 SOUR @SRHG180@
+1 SOUR @SRHG181@
+1 SOUR @SRHG269@
+1 SOUR @SRHG270@
+1 SOUR @SRHG127@
+1 SOUR @SGWB6@
+1 SOUR @SKWA3@
+1 SOUR @SAWZ31@
+0 @I969619@ INDI
+1 NAME Franziska /BIEDERMANN/
+2 GIVN Franziska
+2 SURN BIEDERMANN
+1 SEX F
+1 DEAT
+2 DATE BEF 9 JUL 1857
+2 SOUR @SKWA3@
+1 FAMC @F969378@
+1 FAMS @F969397@
+1 NOTE Fille de Martin Biedermann et Katharina Armbruster. Son fils Michael épouse en 1857 une cousine du mari de sa sœur Karolina.
+1 SOUR @SRHG180@
+1 SOUR @SRHG181@
+1 SOUR @SRHG127@
+1 SOUR @SRHG269@
+1 SOUR @SGWB6@
+1 SOUR @SKWA3@
+1 SOUR @SGWB10@
+1 SOUR @SRHG69@
+0 @I969620@ INDI
+1 NAME Maria Anna /BIEDERMANN/
+2 GIVN Maria Anna
+2 SURN BIEDERMANN
+1 SEX F
+1 BIRT
+2 DATE 10 OCT 1828
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG169@
+1 DEAT
+2 DATE 30 MAY 1831
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ31@
+1 BAPM
+2 DATE 12 OCT 1828
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG169@
+1 FAMC @F969395@
+1 NOTE Le curé la nomme Marianne comme sa mère dans le corps du baptême. La table donne les prénoms Maria Anna.
+1 SOUR @SRHG169@
+1 SOUR @SRHG170@
+1 SOUR @SRHG162@
+1 SOUR @SAWZ31@
+1 SOUR @SAWZ32@
+0 @I969621@ INDI
+1 NAME Georg /BIEDERMANN/
+2 GIVN Georg
+2 SURN BIEDERMANN
+1 SEX M
+1 BIRT
+2 DATE 12 JUL 1833
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SGWB6@
+1 FAMC @F969395@
+1 NOTE Né à six heures du matin, fils de Johannes et de Maria Anna Walter. Le registre de décès mentionne sa mère le 31 du même mois. Le décès d’un Georg de sept mois en avril 1834 présente un écart d’âge.
+1 SOUR @SGWB6@
+1 SOUR @SRHG182@
+1 SOUR @SRHG162@
+1 SOUR @SRHG178@
+1 SOUR @SRHG196@
+0 @I969622@ INDI
+1 NAME Bernhardina /LIENHARD/
+2 GIVN Bernhardina
+2 SURN LIENHARD
+1 SEX F
+1 FAMS @F969398@
+1 NOTE Seconde épouse de Johannes Biedermann. Leur mariage a lieu en octobre 1833 à Berghaupten.
+1 SOUR @SRHG180@
+1 SOUR @SRHG181@
+1 SOUR @SRHG178@
+1 SOUR @SRHG202@
+1 SOUR @SRHG209@
+1 SOUR @SRHG223@
+1 SOUR @SRHG224@
+0 @I969623@ INDI
+1 NAME Franziska /BRÜDERLE/
+2 GIVN Franziska
+2 SURN BRÜDERLE
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1826
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SRHG183@
+2 SOUR @SRHG184@
+1 BAPM
+2 DATE 26 JAN 1826
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG183@
+2 SOUR @SRHG184@
+1 FAMC @F969394@
+1 FAMS @F969402@
+1 NOTE Née à dix-sept heures à Schwärzenbach, baptisée à Gengenbach le 26 à seize heures. On peut lire le même événement dans les deux paroisses. Elle épouse Georg Repple le 24 septembre 1846 à Berghaupten.
+1 SOUR @SRHG183@
+1 SOUR @SRHG184@
+1 SOUR @SRHG161@
+1 SOUR @SRHG185@
+1 SOUR @SRHG205@
+1 SOUR @SRHG206@
+1 SOUR @SRHG207@
+1 SOUR @SRHG213@
+1 SOUR @SRHG227@
+0 @I969624@ INDI
+1 NAME Josef /WUẞLER/
+2 GIVN Josef
+2 SURN WUẞLER
+1 SEX M
+1 OCCU Charron
+2 SOUR @SRHG152@
+2 SOUR @SRHG153@
+2 SOUR @SRHG138@
+2 SOUR @SRHG143@
+2 SOUR @SRHG144@
+2 SOUR @SBLB13@
+2 SOUR @SBLB14@
+2 SOUR @SBLB15@
+2 SOUR @SBAW6@
+1 ASSO @I969355@
+2 RELA Identité possible
+2 SOUR @SBAW6@
+2 SOUR @SRHG152@
+2 SOUR @SRHG138@
+2 SOUR @SBLB13@
+2 SOUR @SBLB14@
+2 SOUR @SBLB15@
+1 FAMS @F969399@
+1 NOTE Le contrat du 4 juillet 1907 le situe à Berghaupten. Le charron de Neuhausen figure dans l’annuaire de 1927. Le rattachement au fils de Joseph et Theresia né en 1875 reste à établir.
+1 SOUR @SRHG152@
+1 SOUR @SRHG153@
+1 SOUR @SRHG138@
+1 SOUR @SRHG143@
+1 SOUR @SRHG144@
+1 SOUR @SBLB13@
+1 SOUR @SBLB14@
+1 SOUR @SBLB15@
+1 SOUR @SBAW6@
+0 @I969625@ INDI
+1 NAME Franziska /GÖPPERT/
+2 GIVN Franziska
+2 SURN GÖPPERT
+1 SEX F
+1 FAMS @F969399@
+1 NOTE Le contrat de 1907 la nomme aux côtés du charron. Les anniversaires de Neuhausen donnent la forme Geppert, à comparer avec Göppert.
+1 SOUR @SRHG152@
+1 SOUR @SRHG153@
+1 SOUR @SRHG149@
+1 SOUR @SRHG150@
+1 SOUR @SRHG151@
+1 SOUR @SRHG147@
+0 @I969626@ INDI
+1 NAME Mathias /BIEDERMANN/
+2 GIVN Mathias
+2 SURN BIEDERMANN
+1 SEX M
+1 DEAT
+2 DATE 6 OCT 1833
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG178@
+1 OCCU Journalier
+2 SOUR @SRHG162@
+2 SOUR @SRHG180@
+2 SOUR @SRHG192@
+2 SOUR @SRHG178@
+2 SOUR @SRHG179@
+1 FAMS @F969400@
+1 NOTE Père de Johannes. Il meurt veuf d’Ursula en octobre 1833. Le même mois, son fils, qui vient de perdre Maria Anna Walter, se remarie.
+1 SOUR @SRHG162@
+1 SOUR @SRHG180@
+1 SOUR @SRHG192@
+1 SOUR @SRHG178@
+1 SOUR @SRHG179@
+0 @I969627@ INDI
+1 NAME Ursula /RÖGGLE/
+2 GIVN Ursula
+2 SURN RÖGGLE
+1 SEX F
+1 DEAT
+2 DATE 27 APR 1823
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG192@
+1 BURI
+2 DATE 29 APR 1823
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG192@
+1 FAMS @F969400@
+1 NOTE Épouse de Mathias Biedermann. Le mariage de son fils en 1833 et les décès des deux époux éclairent le prénom difficile à lire en 1826.
+1 SOUR @SRHG192@
+1 SOUR @SRHG193@
+1 SOUR @SRHG178@
+1 SOUR @SRHG180@
+1 SOUR @SRHG162@
+0 @I969628@ INDI
+1 NAME Katharina /BRÜDERLE/
+2 GIVN Katharina
+2 SURN BRÜDERLE
+1 SEX F
+1 DEAT
+2 DATE 21 APR 1826
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG188@
+1 BURI
+2 DATE 24 APR 1826
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG188@
+1 FAMC @F969394@
+1 NOTE Le décès la donne pour fille de Joseph Brüderle et de Franziska Walter. La petite Katharina Walter née le 12 août 1824 d’une Franziska célibataire pourrait être la même enfant. Le baptême ne nomme pas le père.
+1 SOUR @SRHG188@
+1 SOUR @SRHG189@
+1 SOUR @SGWB11@
+1 SOUR @SRHG191@
+1 SOUR @SRHG161@
+1 SOUR @SRHG186@
+0 @I969629@ INDI
+1 NAME Georg /REPPLE/
+2 GIVN Georg
+2 SURN REPPLE
+1 SEX M
+1 BIRT
+2 DATE 14 SEP 1827
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG208@
+1 OCCU Cultivateur
+2 SOUR @SRHG208@
+2 SOUR @SRHG123@
+2 SOUR @SRHG206@
+2 SOUR @SRHG207@
+2 SOUR @SRHG214@
+2 SOUR @SRHG215@
+2 SOUR @SBWF2@
+2 SOUR @SRHG230@
+2 SOUR @SRHG241@
+1 BAPM
+2 DATE 16 SEP 1827
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG208@
+1 FAMC @F969401@
+1 FAMS @F969402@
+1 NOTE Né à vingt-trois heures, baptisé le 16 à dix heures. La date est reprise à son mariage avec Franziska Brüderle. On retrouve aussi la graphie Räpple.
+1 SOUR @SRHG208@
+1 SOUR @SRHG123@
+1 SOUR @SRHG206@
+1 SOUR @SRHG207@
+1 SOUR @SRHG214@
+1 SOUR @SRHG215@
+1 SOUR @SBWF2@
+1 SOUR @SRHG230@
+1 SOUR @SRHG241@
+0 @I969630@ INDI
+1 NAME Joseph /REPPLE/
+2 GIVN Joseph
+2 SURN REPPLE
+1 SEX M
+1 DEAT
+2 DATE 30 NOV 1858
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG230@
+1 FAMS @F969401@
+1 NOTE Père de Georg. Les actes de décès de sa femme et de lui se suivent sur la même page, à une semaine d’intervalle.
+1 SOUR @SRHG208@
+1 SOUR @SRHG206@
+1 SOUR @SRHG230@
+0 @I969631@ INDI
+1 NAME Magdalena
+2 GIVN Magdalena
+1 SEX F
+1 DEAT
+2 DATE 23 NOV 1858
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG230@
+1 BURI
+2 DATE 26 NOV 1858
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG230@
+1 FAMS @F969401@
+1 NOTE Mère de Georg et épouse de Joseph. Son nom de naissance, qui semble commencer par un K, reste à déchiffrer.
+1 SOUR @SRHG208@
+1 SOUR @SRHG206@
+1 SOUR @SRHG230@
+1 SOUR @SRHG240@
+1 SOUR @SRHG241@
+0 @I969632@ INDI
+1 NAME Leopold /REPPLE/
+2 GIVN Leopold
+2 SURN REPPLE
+1 SEX M
+1 BIRT
+2 DATE 20 DEC 1847
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBWF2@
+1 BAPM
+2 DATE 21 DEC 1847
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBWF2@
+1 FAMC @F969402@
+1 NOTE Né à midi, baptisé le lendemain à dix heures. Karl Repple est son parrain, Franziska Walter sa marraine.
+1 SOUR @SBWF2@
+1 SOUR @SRHG212@
+1 SOUR @SRHG206@
+1 SOUR @SRHG227@
+0 @I969633@ INDI
+1 NAME Karolina /RÄPPLE/
+2 GIVN Karolina
+2 SURN RÄPPLE
+1 SEX F
+1 BIRT
+2 DATE 1850
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG225@
+2 SOUR @SRHG226@
+2 SOUR @SRHG239@
+1 FAMC @F969402@
+1 NOTE Un ajout en marge et une ligne intercalée dans la table signalent sa naissance. On croit lire le 21 août. Le relevé retient la graphie Räpple.
+1 SOUR @SRHG225@
+1 SOUR @SRHG226@
+1 SOUR @SRHG239@
+0 @I969634@ INDI
+1 NAME Theresia /REPPLE/
+2 GIVN Theresia
+2 SURN REPPLE
+1 SEX F
+1 BIRT
+2 DATE 3 MAY 1854
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG227@
+1 BAPM
+2 DATE 4 MAY 1854
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG227@
+1 FAMC @F969402@
+1 NOTE Baptisée le 4 mai. Le prêtre nomme les parents de sa marraine Franziska Walter, Joseph Walter et Gertrud Brüderle.
+1 SOUR @SRHG227@
+1 SOUR @SRHG228@
+1 SOUR @SRHG206@
+0 @I969635@ INDI
+1 NAME Luise /REPPLE/
+2 GIVN Luise
+2 SURN REPPLE
+1 SEX F
+1 BIRT
+2 DATE 28 NOV 1856
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG229@
+1 DEAT
+2 DATE 30 JUN 1859
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG244@
+2 SOUR @SRHG245@
+1 BAPM
+2 DATE 30 NOV 1856
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG229@
+1 BURI
+2 DATE 2 JUL 1859
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG244@
+2 SOUR @SRHG245@
+1 FAMC @F969402@
+1 NOTE Son parrain et sa marraine sont ceux de sa sœur Theresia. Le texte du décès la dit morte à six heures du matin, à deux ans et demi.
+1 SOUR @SRHG229@
+1 SOUR @SRHG227@
+1 SOUR @SRHG244@
+1 SOUR @SRHG245@
+1 SOUR @SRWG35@
+0 @I969636@ INDI
+1 NAME Marie Anna /REPPLE/
+2 GIVN Marie Anna
+2 SURN REPPLE
+1 SEX F
+1 BIRT
+2 DATE 8 APR 1859
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG231@
+1 BAPM
+2 DATE 10 APR 1859
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG231@
+1 FAMC @F969402@
+1 NOTE Baptisée le 10 avril. Sa marraine Franziska Walter est désormais désignée par le nom et le métier de son mari Michael Zapf, mineur.
+1 SOUR @SRHG231@
+1 SOUR @SGWB14@
+1 SOUR @SKWA3@
+0 @I969637@ INDI
+1 NAME Euphrosina /RÄPPLE/
+2 GIVN Euphrosina
+2 SURN RÄPPLE
+1 SEX F
+1 BIRT
+2 DATE 11 OCT 1864
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG233@
+1 BAPM
+2 DATE 13 OCT 1864
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG233@
+1 FAMC @F969402@
+1 NOTE Baptisée le 13 octobre. Le prêtre écrit Räpple et nomme à nouveau Franziska Walter, femme du mineur Michael Zapf.
+1 SOUR @SRHG233@
+1 SOUR @SRHG231@
+1 SOUR @SKWA3@
+0 @I969638@ INDI
+1 NAME Gottfried /REPPLE/
+2 GIVN Gottfried
+2 SURN REPPLE
+1 SEX M
+1 BIRT
+2 DATE 21 OCT 1869
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG234@
+1 DEAT
+2 DATE 23 DEC 1869
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG235@
+1 BAPM
+2 DATE 22 OCT 1869
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG234@
+1 BURI
+2 DATE 25 DEC 1869
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG235@
+1 FAMC @F969402@
+1 NOTE Baptisé le 22 octobre. Il meurt à deux mois et est inhumé le jour de Noël.
+1 SOUR @SRHG234@
+1 SOUR @SRHG235@
+1 SOUR @SRHG233@
+0 @I969639@ INDI
+1 NAME Joseph /BIEDERMANN/
+2 GIVN Joseph
+2 SURN BIEDERMANN
+1 SEX M
+1 BIRT
+2 DATE 25 FEB 1830
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG197@
+1 BAPM
+2 DATE 28 FEB 1830
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG197@
+1 FAMC @F969395@
+1 NOTE Né à onze heures et baptisé le 28 à dix heures. Il a le même parrain et la même marraine que sa sœur Maria Anna. La table l’appelle Josef.
+1 SOUR @SRHG197@
+1 SOUR @SRHG198@
+1 SOUR @SRHG169@
+1 SOUR @SRHG162@
+0 @I969640@ INDI
+1 NAME Georg /BIEDERMANN/
+2 GIVN Georg
+2 SURN BIEDERMANN
+1 SEX M
+1 BIRT
+2 DATE 2 APR 1827
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG122@
+1 DEAT
+2 DATE DEC 1834
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG196@
+1 BAPM
+2 DATE 4 APR 1827
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG122@
+1 FAMC @F969378@
+1 NOTE Frère de Karolina. L’acte n° 38 donne ses deux parents et un âge de sept ans et huit mois. Un autre enfant du même nom est mort en avril.
+1 SOUR @SRHG122@
+1 SOUR @SRHG196@
+1 SOUR @SRHG201@
+0 @I969641@ INDI
+1 NAME Georg /BIEDERMANN/
+2 GIVN Georg
+2 SURN BIEDERMANN
+1 SEX M
+1 BIRT
+2 DATE 29 JUN 1836
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG202@
+1 BAPM
+2 DATE 29 JUN 1836
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG202@
+1 FAMC @F969398@
+1 NOTE Né à une heure et baptisé à six heures. Son père avait déjà donné ce prénom à un fils de Maria Anna Walter en 1833.
+1 SOUR @SRHG202@
+1 SOUR @SRHG203@
+1 SOUR @SRHG180@
+1 SOUR @SRHG196@
+0 @I969642@ INDI
+1 NAME Magdalena /BIEDERMANN/
+2 GIVN Magdalena
+2 SURN BIEDERMANN
+1 SEX F
+1 BIRT
+2 DATE 16 DEC 1838
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG209@
+1 FAMC @F969398@
+1 NOTE Le curé donne au parrain Anton Walter le titre de conseiller municipal. La marraine est Genovefa Geppert, épouse de Xaver Armbruster.
+1 SOUR @SRHG209@
+1 SOUR @SRHG129@
+1 SOUR @SRHG202@
+0 @I969643@ INDI
+1 NAME Philipp /BIEDERMANN/
+2 GIVN Philipp
+2 SURN BIEDERMANN
+1 SEX M
+1 BIRT
+2 DATE 1 MAY 1841
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG223@
+1 DEAT
+2 DATE 30 AUG 1841
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG224@
+1 BAPM
+2 DATE 1 MAY 1841
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG223@
+1 BURI
+2 DATE 1 SEP 1841
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG224@
+1 FAMC @F969398@
+1 NOTE Baptisé le jour de sa naissance. Son parrain Anton Walter, journalier, est aussi le premier témoin nommé à son inhumation le 1ᵉʳ septembre.
+1 SOUR @SRHG223@
+1 SOUR @SRHG224@
+1 SOUR @SRHG209@
+0 @I969644@ INDI
+1 NAME Georg /BIEDERMANN/
+2 GIVN Georg
+2 SURN BIEDERMANN
+1 SEX M
+1 FAMC @F969400@
+1 FAMS @F969403@
+1 NOTE Fils de Mathias et de feue Ursula Röggle. Il épouse Catharina Zapf deux ans après le mariage de son frère Johannes.
+1 SOUR @SBGE3@
+1 SOUR @SRHG211@
+1 SOUR @SRHG162@
+1 SOUR @SRHG180@
+0 @I969645@ INDI
+1 NAME Catharina /ZAPF/
+2 GIVN Catharina
+2 SURN ZAPF
+1 SEX F
+1 FAMC @F969404@
+1 FAMS @F969403@
+1 NOTE Fille de Michael et de Marianne Geppert. Elle épouse Georg Biedermann à huit heures du matin le 5 mai 1828.
+1 SOUR @SBGE3@
+1 SOUR @SRHG211@
+0 @I969646@ INDI
+1 NAME Michael /ZAPF/
+2 GIVN Michael
+2 SURN ZAPF
+1 SEX M
+1 FAMS @F969404@
+1 NOTE Le mariage de Catharina en 1828 l’associe à Marianne Geppert. Il ne faut pas le confondre avec l’époux de Franziska Biedermann.
+1 SOUR @SBGE3@
+1 SOUR @SRHG211@
+1 SOUR @SRHG271@
+0 @I969647@ INDI
+1 NAME Marianne /GEPPERT/
+2 GIVN Marianne
+2 SURN GEPPERT
+1 SEX F
+1 FAMS @F969404@
+1 NOTE Mère de Catharina Zapf, mariée en 1828 à Berghaupten.
+1 SOUR @SBGE3@
+1 SOUR @SRHG211@
+0 @I969648@ INDI
+1 NAME Sophia /BIEDERMANN/
+2 GIVN Sophia
+2 SURN BIEDERMANN
+1 SEX F
+1 BIRT
+2 DATE 6 OCT 1841
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG216@
+1 BAPM
+2 DATE 7 OCT 1841
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG216@
+1 FAMC @F969405@
+1 NOTE Née à vingt heures et baptisée le lendemain à huit heures et demie. Le prêtre donne les parents de sa mère célibataire et nomme sa marraine Theresia Biedermann.
+1 SOUR @SRHG216@
+1 SOUR @SRHG217@
+1 SOUR @SGWB10@
+1 SOUR @SWAP65@
+0 @I969649@ INDI
+1 NAME Serafina /ARMBRUSTER/
+2 GIVN Serafina
+2 SURN ARMBRUSTER
+1 SEX F
+1 BIRT
+2 DATE 17 DEC 1847
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBWF2@
+1 BAPM
+2 DATE 18 DEC 1847
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBWF2@
+1 FAMC @F969375@
+1 NOTE Fille de Theresia Armbruster, encore célibataire à sa naissance. La marge mentionne la reconnaissance par Joseph Sandhas. Ses parents se marient le 14 juin 1849.
+1 SOUR @SBWF2@
+1 SOUR @SRHG218@
+1 SOUR @SRHG219@
+1 SOUR @SWAP34@
+0 @I969650@ INDI
+1 NAME Magdalena /HUBER/
+2 GIVN Magdalena
+2 SURN HUBER
+1 SEX F
+1 FAMC @F969407@
+1 FAMS @F969406@
+1 NOTE Elle épouse Franz Brüderle, veuf de Magdalena Linhart. Elle est la mère de Katharina en 1815 et marraine de Martin Lienhard en 1817.
+1 SOUR @SRHG247@
+1 SOUR @SRHG248@
+1 SOUR @SRHG85@
+0 @I969651@ INDI
+1 NAME Katharina /BRÜDERLE/
+2 GIVN Katharina
+2 SURN BRÜDERLE
+1 SEX F
+1 BIRT
+2 DATE 24 NOV 1815
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG248@
+1 BAPM
+2 DATE 24 NOV 1815
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG248@
+1 FAMC @F969406@
+1 NOTE Née à huit heures. Son parrain est Johannes Brüderle. Sa marraine Katharina Armbruster est l’épouse de Martin Biedermann, lui aussi présent.
+1 SOUR @SRHG248@
+1 SOUR @SRHG249@
+1 SOUR @SRHG247@
+0 @I969652@ INDI
+1 NAME Mathias /HUBER/
+2 GIVN Mathias
+2 SURN HUBER
+1 SEX M
+1 OCCU Journalier
+2 SOUR @SRHG247@
+1 FAMS @F969407@
+1 NOTE Père de Magdalena, mariée en février 1815 à Berghaupten.
+1 SOUR @SRHG247@
+0 @I969653@ INDI
+1 NAME Barbara
+2 GIVN Barbara
+1 SEX F
+1 FAMS @F969407@
+1 NOTE Mère de Magdalena Huber. Son nom de naissance, peut-être Kranz, reste à vérifier.
+1 SOUR @SRHG247@
+0 @I969654@ INDI
+1 NAME Franciscus /WALTER/
+2 GIVN Franciscus
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 1792
+2 SOUR @SRHG260@
+2 SOUR @SRHG259@
+1 FAMC @F969304@
+2 STAT challenged
+1 NOTE Le relevé allemand de baptême retourne ce prénom et 1792 avec les critères Josephi Walter et Victoria Geppert. Il pourrait être l’aîné de la fratrie de Berghaupten. Le registre d’origine reste à trouver.
+1 SOUR @SRHG260@
+1 SOUR @SRHG259@
+1 SOUR @SRHG266@
+1 SOUR @SRHG267@
+1 SOUR @SRWG3@
+1 SOUR @SRHG280@
+0 @I969655@ INDI
+1 NAME Francisca /ZAPF/
+2 GIVN Francisca
+2 SURN ZAPF
+1 SEX F
+1 BIRT
+2 DATE 12 SEP 1834
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG127@
+1 BAPM
+2 DATE 12 SEP 1834
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG127@
+1 FAMC @F969397@
+1 NOTE Fille posthume de Michael Zapf et de Franziska Biedermann. La croix devant le nom de son père concorde avec le décès de mai.
+1 SOUR @SRHG127@
+1 SOUR @SRHG269@
+1 SOUR @SRHG270@
+1 SOUR @SRHG180@
+0 @I969656@ INDI
+1 NAME Magdalena /BRÜDERLE/
+2 GIVN Magdalena
+2 SURN BRÜDERLE
+1 SEX F
+1 DEAT
+2 DATE 22 JUN 1834
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG196@
+2 SOUR @SRHG201@
+1 FAMC @F969318@
+1 NOTE Fille de Karl Brüderle, journalier, et de Maria Anna Zopf. L’acte de décès intercalé au n° 25 ½ indique une demi-heure de vie.
+1 SOUR @SRHG196@
+1 SOUR @SRHG201@
+1 SOUR @SAWZ1@
+1 SOUR @SBAW16@
+0 @I969657@ INDI
+1 NAME Jakob /ZAPF/
+2 GIVN Jakob
+2 SURN ZAPF
+1 SEX M
+1 BIRT
+2 DATE 19 JUN 1811
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG274@
+1 DEAT
+2 DATE 5 JUL 1811
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG276@
+1 BURI
+2 DATE 7 JUL 1811
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG276@
+1 FAMC @F969326@
+1 NOTE Né à huit heures du soir. Les actes de naissance et de décès nomment Joseph Zapf et Katharina Kranz. Le petit garçon meurt seize jours après sa naissance.
+1 SOUR @SRHG274@
+1 SOUR @SRHG275@
+1 SOUR @SRHG276@
+1 SOUR @SRHG277@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -78538,6 +80446,10 @@
 1 WIFE @I969312@
 1 CHIL @I969004@
 1 CHIL @I969313@
+1 CHIL @I969602@
+1 CHIL @I969604@
+1 CHIL @I969608@
+1 CHIL @I969654@
 1 SOUR @SBWJ10@
 1 SOUR @SBGE1@
 1 SOUR @SBGE5@
@@ -78747,6 +80659,7 @@
 0 @F969318@ FAM
 1 HUSB @I969400@
 1 WIFE @I969401@
+1 CHIL @I969656@
 1 CHIL @I969415@
 1 CHIL @I969416@
 1 CHIL @I969417@
@@ -78874,6 +80787,8 @@
 1 CHIL @I969409@
 1 CHIL @I969410@
 1 CHIL @I969411@
+1 CHIL @I969618@
+1 CHIL @I969657@
 1 SOUR @SAWZ13@
 1 SOUR @SAWZ14@
 1 SOUR @SAWZ23@
@@ -79170,6 +81085,7 @@
 1 HUSB @I969474@
 1 WIFE @I969475@
 1 CHIL @I969457@
+1 CHIL @I969572@
 1 SOUR @SSKG104@
 1 SOUR @SSKG105@
 1 SOUR @SSKG106@
@@ -79313,12 +81229,30 @@
 1 HUSB @I969494@
 1 WIFE @I969495@
 1 CHIL @I969488@
+1 CHIL @I969569@
+1 MARR
+2 DATE 1747
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG5@
+2 SOUR @SRHG6@
+2 SOUR @SRHG31@
+2 SOUR @SRHG32@
+2 SOUR @SWHK30@
+2 SOUR @SWSGQ64@
+2 SOUR @SRHG8@
+1 SOUR @SRHG5@
+1 SOUR @SRHG6@
+1 SOUR @SRHG31@
+1 SOUR @SRHG32@
 1 SOUR @SWHK30@
 1 SOUR @SWSGQ64@
+1 SOUR @SRHG8@
 0 @F969358@ FAM
 1 HUSB @I969498@
 1 WIFE @I969499@
 1 CHIL @I969497@
+1 CHIL @I969577@
+1 CHIL @I969581@
 1 SOUR @SWHK7@
 1 SOUR @SWHK13@
 0 @F969359@ FAM
@@ -79534,6 +81468,16 @@
 0 @F969375@ FAM
 1 HUSB @I969548@
 1 WIFE @I969541@
+1 CHIL @I969649@
+1 MARR
+2 DATE 14 JUN 1849
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG218@
+2 SOUR @SRHG219@
+2 SOUR @SWAP55@
+2 SOUR @SWAP29@
+1 SOUR @SRHG218@
+1 SOUR @SRHG219@
 1 SOUR @SWAP55@
 1 SOUR @SWAP29@
 0 @F969376@ FAM
@@ -79551,9 +81495,319 @@
 0 @F969378@ FAM
 1 HUSB @I969565@
 1 WIFE @I969566@
+1 CHIL @I969619@
+1 CHIL @I969589@
+1 CHIL @I969593@
 1 CHIL @I969333@
+1 CHIL @I969640@
 1 SOUR @SGWB10@
 1 SOUR @SWAP70@
+0 @F969379@ FAM
+1 HUSB @I969567@
+1 WIFE @I969568@
+1 CHIL @I969323@
+1 SOUR @SRHG1@
+1 SOUR @SRHG2@
+1 SOUR @SGSU15@
+0 @F969380@ FAM
+1 HUSB @I969569@
+1 WIFE @I969570@
+1 MARR
+2 DATE 1788
+2 SOUR @SRHG8@
+2 SOUR @SRHG9@
+2 SOUR @SRHG34@
+2 SOUR @SRHG35@
+2 SOUR @SRHG36@
+2 SOUR @SRHG37@
+1 SOUR @SRHG8@
+1 SOUR @SRHG9@
+1 SOUR @SRHG34@
+1 SOUR @SRHG35@
+1 SOUR @SRHG36@
+1 SOUR @SRHG37@
+0 @F969381@ FAM
+1 HUSB @I969571@
+1 WIFE @I969572@
+1 CHIL @I969495@
+1 SOUR @SRHG25@
+1 SOUR @SRHG27@
+1 SOUR @SRHG31@
+0 @F969382@ FAM
+1 HUSB @I969573@
+1 WIFE @I969574@
+1 CHIL @I969571@
+1 SOUR @SRHG28@
+1 SOUR @SRHG29@
+1 SOUR @SRHG30@
+0 @F969383@ FAM
+1 HUSB @I969575@
+1 WIFE @I969576@
+1 CHIL @I969340@
+1 CHIL @I969578@
+1 CHIL @I969580@
+1 SOUR @SRHG43@
+1 SOUR @SRHG45@
+1 SOUR @SHSF5@
+1 SOUR @SRHG65@
+1 SOUR @SRHG67@
+0 @F969384@ FAM
+1 HUSB @I969577@
+1 WIFE @I969576@
+1 MARR
+2 DATE 17 OCT 1814
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG45@
+2 SOUR @SRHG46@
+2 SOUR @SRHG11@
+1 SOUR @SRHG45@
+1 SOUR @SRHG46@
+1 SOUR @SRHG11@
+0 @F969385@ FAM
+1 HUSB @I969579@
+1 WIFE @I969578@
+1 MARR
+2 DATE 10 FEB 1812
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG65@
+2 SOUR @SRHG66@
+2 SOUR @SRHG13@
+1 SOUR @SRHG65@
+1 SOUR @SRHG66@
+1 SOUR @SRHG13@
+0 @F969386@ FAM
+1 HUSB @I969581@
+1 WIFE @I969580@
+1 MARR
+2 DATE 28 JUL 1817
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRHG67@
+2 SOUR @SRHG14@
+2 SOUR @SRHG15@
+1 SOUR @SRHG67@
+1 SOUR @SRHG14@
+1 SOUR @SRHG15@
+0 @F969387@ FAM
+1 HUSB @I969583@
+1 WIFE @I969584@
+1 CHIL @I969582@
+1 SOUR @SRHG82@
+1 SOUR @SBGE1@
+0 @F969388@ FAM
+1 HUSB @I969583@
+1 WIFE @I969585@
+1 CHIL @I969586@
+1 MARR
+2 DATE 17 OCT 1816
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG82@
+2 SOUR @SWAP58@
+1 SOUR @SRHG82@
+1 SOUR @SWAP58@
+0 @F969389@ FAM
+1 HUSB @I969313@
+1 WIFE @I969582@
+1 CHIL @I969596@
+1 CHIL @I969597@
+1 CHIL @I969598@
+1 CHIL @I969599@
+1 CHIL @I969600@
+1 CHIL @I969601@
+1 MARR
+2 DATE 5 FEB 1821
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBGE1@
+2 SOUR @SBGE6@
+2 SOUR @SRHG78@
+2 SOUR @SRHG79@
+1 SOUR @SBGE1@
+1 SOUR @SBGE6@
+1 SOUR @SRHG78@
+1 SOUR @SRHG79@
+0 @F969390@ FAM
+1 HUSB @I969587@
+1 WIFE @I969588@
+1 CHIL @I969565@
+1 SOUR @SRHG69@
+1 SOUR @SRHG70@
+0 @F969391@ FAM
+1 HUSB @I969594@
+1 WIFE @I969595@
+1 CHIL @I969494@
+1 SOUR @SRHG32@
+0 @F969392@ FAM
+1 HUSB @I969606@
+1 WIFE @I969607@
+1 CHIL @I969603@
+1 CHIL @I969605@
+1 SOUR @SRHG163@
+1 SOUR @SRHG161@
+1 SOUR @SRHG124@
+0 @F969393@ FAM
+1 HUSB @I969602@
+1 WIFE @I969603@
+1 CHIL @I969610@
+1 CHIL @I969611@
+1 CHIL @I969612@
+1 CHIL @I969613@
+1 CHIL @I969614@
+1 CHIL @I969615@
+1 CHIL @I969616@
+1 MARR
+2 DATE 18 SEP 1826
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG124@
+2 SOUR @SRHG162@
+1 SOUR @SRHG124@
+1 SOUR @SRHG162@
+0 @F969394@ FAM
+1 HUSB @I969605@
+1 WIFE @I969604@
+1 CHIL @I969628@
+1 CHIL @I969623@
+1 MARR
+2 DATE 24 NOV 1825
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG161@
+2 SOUR @SRHG172@
+2 SOUR @SRHG174@
+1 SOUR @SRHG161@
+1 SOUR @SRHG172@
+1 SOUR @SRHG174@
+0 @F969395@ FAM
+1 HUSB @I969609@
+1 WIFE @I969608@
+1 CHIL @I969620@
+1 CHIL @I969639@
+1 CHIL @I969621@
+1 MARR
+2 DATE 18 SEP 1826
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG162@
+2 SOUR @SRHG124@
+2 SOUR @SRHG173@
+1 SOUR @SRHG162@
+1 SOUR @SRHG124@
+1 SOUR @SRHG173@
+0 @F969396@ FAM
+1 HUSB @I969617@
+1 WIFE @I969611@
+1 MARR
+2 DATE 9 JUL 1857
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA3@
+2 SOUR @SKWA4@
+2 SOUR @SRHG175@
+1 SOUR @SKWA3@
+1 SOUR @SKWA4@
+1 SOUR @SRHG175@
+0 @F969397@ FAM
+1 HUSB @I969618@
+1 WIFE @I969619@
+1 CHIL @I969617@
+1 CHIL @I969655@
+1 MARR
+2 DATE 7 JAN 1833
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG180@
+2 SOUR @SRHG181@
+2 SOUR @SGWB6@
+2 SOUR @SKWA3@
+1 SOUR @SRHG180@
+1 SOUR @SRHG181@
+1 SOUR @SGWB6@
+1 SOUR @SKWA3@
+0 @F969398@ FAM
+1 HUSB @I969609@
+1 WIFE @I969622@
+1 CHIL @I969641@
+1 CHIL @I969642@
+1 CHIL @I969643@
+1 MARR
+2 DATE 21 OCT 1833
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG180@
+2 SOUR @SRHG181@
+1 SOUR @SRHG180@
+1 SOUR @SRHG181@
+0 @F969399@ FAM
+1 HUSB @I969624@
+1 WIFE @I969625@
+1 SOUR @SRHG152@
+1 SOUR @SRHG153@
+0 @F969400@ FAM
+1 HUSB @I969626@
+1 WIFE @I969627@
+1 CHIL @I969609@
+1 CHIL @I969644@
+1 SOUR @SRHG192@
+1 SOUR @SRHG178@
+1 SOUR @SRHG180@
+1 SOUR @SRHG162@
+0 @F969401@ FAM
+1 HUSB @I969630@
+1 WIFE @I969631@
+1 CHIL @I969629@
+1 SOUR @SRHG208@
+1 SOUR @SRHG206@
+1 SOUR @SRHG230@
+0 @F969402@ FAM
+1 HUSB @I969629@
+1 WIFE @I969623@
+1 CHIL @I969632@
+1 CHIL @I969633@
+1 CHIL @I969634@
+1 CHIL @I969635@
+1 CHIL @I969636@
+1 CHIL @I969637@
+1 CHIL @I969638@
+1 MARR
+2 DATE 24 SEP 1846
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG206@
+2 SOUR @SRHG207@
+2 SOUR @SRHG213@
+2 SOUR @SRHG215@
+1 SOUR @SRHG206@
+1 SOUR @SRHG207@
+1 SOUR @SRHG213@
+1 SOUR @SRHG215@
+0 @F969403@ FAM
+1 HUSB @I969644@
+1 WIFE @I969645@
+1 MARR
+2 DATE 5 MAY 1828
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBGE3@
+2 SOUR @SRHG211@
+1 SOUR @SBGE3@
+1 SOUR @SRHG211@
+0 @F969404@ FAM
+1 HUSB @I969646@
+1 WIFE @I969647@
+1 CHIL @I969645@
+1 SOUR @SBGE3@
+0 @F969405@ FAM
+1 WIFE @I969333@
+1 CHIL @I969648@
+1 SOUR @SRHG216@
+1 SOUR @SRHG217@
+0 @F969406@ FAM
+1 HUSB @I969606@
+1 WIFE @I969650@
+1 CHIL @I969651@
+1 MARR
+2 DATE 6 FEB 1815
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRHG247@
+2 SOUR @SRHG248@
+1 SOUR @SRHG247@
+1 SOUR @SRHG248@
+0 @F969407@ FAM
+1 HUSB @I969652@
+1 WIFE @I969653@
+1 CHIL @I969650@
+1 SOUR @SRHG247@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -96741,13 +98995,13 @@
 1 TITL Inge Riedel • Die Einwohner von Außen, Bettingen, Goldbach und Gresaubach vor 1815, catalogue de la Vereinigung für die Heimatkunde im Landkreis Saarlouis
 1 NOTE https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-aussen-bettingen-goldbach-und-gresaubach-vor-1815/
 0 @SBGE1@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariages de 1821, p. 1 · Georg Walter et Franziska, à droite, deuxième acte
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariages de 1821, p. 1 · Georg Walter et Franziska, à droite, deuxième acte, Franziska, fille d’Anton et de Katharina Langenstein
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-25
 0 @SBGE2@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariages de 1827, p. 20, n° 3 · Georg Ehret et Zözilia Brüderle, en haut à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-39
 0 @SBGE3@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, table des mariages de 1827 · Georg Ehret, n° 3
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, table des mariages de 1827 · Georg Ehret, n° 3, et mariage de Georg Biedermann et Catharina Zapf le 5 mai 1828, n° 3 p. 1
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-40
 0 @SBGE4@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, mariages de 1831, p. 2–3, n° 5 · Andreas Wüßler et A. Maria Armbruster, du bas à gauche au haut de la page de droite
@@ -101302,7 +103556,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, Karl Brüderle, 23 septembre 1852, décès n° 34, p. 401 en haut à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-314
 0 @SAWZ5@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, décès n° 34 de Karl Brüderle, seconde prise de vue de la page 401
+1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, décès n° 34 de Karl Brüderle, seconde prise de vue de la page 401, et Josef Walter, 28 novembre 1852, n° 39 p. 402 en bas à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-315
 0 @SAWZ6@ SOUR
 1 TITL Staatsarchiv Freiburg • B 20/1 n° 1014, Amtsgericht Gengenbach, partage, Karl Brüderle et Maria Anna Zopf à Berghaupten, 1852
@@ -101456,7 +103710,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, table des mariages de 1831, première ligne, à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-47
 0 @SAWZ9@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, 11 mars 1832, naissance n° 6 de Josef Brüderle, à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, 11 mars 1832, naissance n° 6 de Josef Brüderle, à droite, Georg Walter, fils de Joseph, le 2 mai au n° 10
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-131
 0 @SAWZ10@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, 24 mars 1832, décès n° 10 de M. Anna Brüderle, en haut à gauche
@@ -101800,7 +104054,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, 28 juillet 1835, naissance du petit Karl, baptême le lendemain, n° 20 en bas à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-144
 0 @SAWZ20@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, 6 mars 1836, décès n° 5 de Karl, en bas à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, 6 mars 1836, décès n° 5 de Karl, en bas à droite, et Joseph Biedermann au n° 2
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-129
 0 @SAWZ21@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, 11 avril 1837, naissance de Karolina Brüderle, baptême le lendemain, n° 18 à gauche
@@ -101863,7 +104117,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, décès de 1859, p. 466, n° 3 · Anton Walter, en haut à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-107
 0 @SRWG35@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des décès de 1859 · Walter Anton, renvoi à la page 466
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des décès de 1859 · Walter Anton, renvoi à la page 466, et Luise Repple au n° 16
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-113
 0 @SRWG36@ SOUR
 1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1 n° 2499, partages et successions de Berghaupten · dossier au nom d’Anton Walter, 1859
@@ -101881,10 +104135,10 @@
 1 TITL Filae • Bade, décès de Barbara Brüderle en 1849 avec le nom de son époux Anton Walter, âge correspondant à une naissance vers 1802
 1 NOTE https://www.filae.com/search?ln=Br%C3%BCderle&fn=Barbara&pln=Walter&pfn=Anton&sy=1849&ey=1849&yf=5
 0 @SAWZ31@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Katharina Kranz le 30 mai 1831 (n° 12) et de Magdalena Zapf le 23 septembre (n° 21), à gauche
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Katharina Kranz le 30 mai 1831 (n° 12) et de Magdalena Zapf le 23 septembre (n° 21), à gauche, Anna Maria Biedermann le 30 mai, n° 13
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-108
 0 @SAWZ32@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table des décès de 1831, Kranz Katharina, n° 12 en bas à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table des décès de 1831, Kranz Katharina, n° 12 en bas à droite, Anna Maria Biedermann au n° 13
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-109
 0 @SEPI1@ SOUR
 1 TITL AD Meurthe-et-Moselle • État civil du greffe, Auboué, 2 E 28 6 et 2 E 28 TD 2, p. 18
@@ -102427,7 +104681,7 @@
 1 TITL Le Lorrain, 10 mars 1927, p. 3 • Stiring-Wendel, Jean Leidinger, 22 ans, de Sainte-Marie-aux-Chênes
 1 NOTE https://kiosque.limedia.fr/ark:/79345/drjnz27st4l8s393/p3.item.r=Leidinger
 0 @SHAG1@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissances de 1822, p. 10, n° 32, Joseph Walter, en haut à gauche
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissances de 1822, p. 10, n° 32, Joseph Walter, en haut à gauche, né le 4 septembre, sa marraine Franziska est l’épouse de Georg Walter
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-61
 0 @SHAG2@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, index de 1822, à gauche, Georg Walter n° 18 et Josef Walter n° 32
@@ -102610,10 +104864,10 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, index des naissances de 1829, les deux Franziska Walter, n° 11 et 22, à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-120
 0 @SGWB6@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Xaver Walter le 8 septembre 1833, n° 16, à gauche
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Xaver Walter le 8 septembre 1833, n° 16, à gauche, puis Michael Zapf le 18 septembre au n° 17, Georg Biedermann au n° 12
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-134
 0 @SGWB7@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, index des naissances de 1833, Xaver Walter n° 16, à gauche
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, index des naissances de 1833, Xaver Walter n° 16, à gauche, et Michael Zapf au n° 17
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-137
 0 @SGWB8@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, mariage de Georg Walter et Karolina Biedermann, 27 avril 1848, n° 3 p. 39, en haut à gauche
@@ -102625,7 +104879,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance le 8 septembre 1824 et baptême le lendemain de Karolina Biedermann, n° 31, p. 8, à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-76
 0 @SGWB11@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, l’autre Carolina Biedermann, née le 11 août 1824, n° 26, p. 7, à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, l’autre Carolina Biedermann, née le 11 août 1824, n° 26, p. 7, à droite, puis Katharina Walter le 12 août, n° 27
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-75
 0 @SGWB12@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, Luise Wilhelmine Biedermann, naissance du 27 novembre 1847, n° 33, p. 258, avec mention en marge du mariage de ses parents
@@ -102634,7 +104888,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, Euphrosina Walter, née le 31 janvier 1859, baptisée le 1ᵉʳ février, n° 6, p. 412, en bas à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-84
 0 @SGWB14@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table de 1859, naissances, Walter Euphrosina, p. 412, à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table de 1859, naissances, Walter Euphrosina, p. 412, à droite, et Marie Anna Repple au n° 17
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-97
 0 @SGWB15@ SOUR
 1 TITL Archevêché de Fribourg • Anzeigeblatt für die Erzdiöcese Freiburg, n° 6 du 23 avril 1884, p. 253, n° 354, fondation de Georg Walter à Berghaupten pour Karolina née Biedermann
@@ -102975,7 +105229,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table des décès de 1831, Josef Walter n° 24, à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-110
 0 @SBLB11@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Johannes Brüderle, célibataire, le 21 mai 1813, n° 11, en bas à gauche
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Johannes Brüderle, célibataire, le 21 mai 1813, n° 11, en bas à gauche, puis décès de Michael Biedermann le 21 août, p. 3 n° 18
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-5
 0 @SBLB12@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Johannes Brüderle en novembre 1816, en bas à gauche
@@ -103323,7 +105577,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissance de Magdalena Wüßler le 4 mai 1839, n° 83, p. 343, en bas à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-345
 0 @SSWN2@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1839, Wüßler Magdalena, p. 343, colonne de droite sur la page de gauche
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1839, Wüßler Magdalena, p. 343, colonne de droite sur la page de gauche, Josef Walter à la page 338
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-378
 0 @SSWN3@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, baptême de Magdalena Wüßler le 22 avril 1836, n° 79, p. 27, en bas à droite
@@ -103810,7 +106064,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, naissance de Bernhard Walter en septembre 1847, n° 25, p. 255, en bas à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-185
 0 @SBWF2@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table des naissances de 1847, Walter Bernhard, rang 34 à droite, n° 25, p. 255
+1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table des naissances de 1847, Walter Bernhard, rang 34 à droite, n° 25, p. 255, et naissances de Serafina Armbruster et Leopold Repple, nᵒˢ 35 et 36 p. 259
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-188
 0 @SBWF3@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, naissance et baptême de Luise Walter le 30 janvier 1851, n° 4, p. 304, en haut à gauche
@@ -106191,7 +108445,7 @@
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Heinrich Wüßler en décembre 1821, p. 39 n° 161, à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-338
 0 @SWSGQ26@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1821, Heinrich Wüßler, lettre W à gauche
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1821, Heinrich Wüßler, lettre W à gauche, Joseph Walter à la page 35
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-343
 0 @SWSGQ27@ SOUR
 1 TITL Der Ortenauer Bote • 9 septembre 1862, supplément n° 72, p. 698, réinscription des créances de Reichenbach
@@ -106509,7 +108763,7 @@
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, 16 janvier 1835, décès de M. Anna Wüßler, épouse Späth, n° 4, p. 2
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-155
 0 @SWHK10@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, décès de 1835, table de droite, Wüßler M. Anna et Euphrosina, p. 2 et 10
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, décès de 1835, table de droite, Wüßler M. Anna et Euphrosina, p. 2 et 10, Agatha Späth à la page 18 et Andreas Wüßler à la page 27
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-179
 0 @SWHK11@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, 30 septembre 1817, Magdalena Wüßler, 18 ans, n° 108, p. 20 à gauche
@@ -106622,7 +108876,7 @@
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance et baptême de Franziska Wüßler, mars 1823, n° 29, p. 14
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-382
 0 @SWHK47@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1823, Wüßler Franziska, p. 14
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1823, Wüßler Franziska, p. 14, Magdalena Wöhle à la page 33, Franziska Walter à la page 11
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-411
 0 @SWHK48@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, 20 août 1833, Theresia Wüßler, n° 97, p. 31, deuxième acte à droite
@@ -106688,13 +108942,13 @@
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Franziska Wüßler à Mittelbach, 10 avril 1816, n° 51 p. 11
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-192
 0 @SWHK69@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1816, Wüßler Franziska
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1816, Wüßler Franziska, Franziska Wöhle à la page 9
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-210
 0 @SWHK70@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Anastasia Suhm et Joseph Wüßler, février 1818, n° 20 et 24, p. 4 et 5
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Anastasia Suhm et Joseph Wüßler, février 1818, n° 20 et 24, p. 4 et 5, Agatha Wöhle, n° 19
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-238
 0 @SWHK71@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1818, Wüßler Joseph
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1818, Wüßler Joseph, Agatha Wöhle à la page 4
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-262
 0 @SWHK72@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Ohlsbach, Theresia Wüßler, août 1838, n° 146, p. 292, première inscription complète à droite
@@ -107216,7 +109470,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariage de Joseph Armbruster et Clara Harter, 29 mai 1816, p. 1 en bas à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-10
 0 @SWAP58@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, table des mariages de 1816
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, table des mariages de 1816, Anton Schirmeier et Justina Hilberer
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-13
 0 @SWAP60@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, décès de Luitgard Faist, veuve de Georg Harter, le 23 mars 1819, p. 2 en haut à gauche
@@ -107231,7 +109485,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Magdalena Armbruster, 4 juillet 1817, n° 9
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-29
 0 @SWAP65@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Georg Armbruster, juin 1819
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance de Georg Armbruster, juin 1819, Theresia Biedermann le 10 juin
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-39
 0 @SWAP66@ SOUR
 1 TITL Filae • Mariage de Joseph Armbruster en 1816, critères Georg Armbruster et Agatha Lienhar*
@@ -107398,4 +109652,794 @@
 0 @SVSO23@ SOUR
 1 TITL Christian Schmitt • Les Ombrageux Hercyniens, Jalon, 2022, p. VIII, dédicace à son frère Jean-Louis et à leur père Charles
 1 NOTE https://editions-jalon.fr/wp-content/uploads/2022/06/Pages-de-schmitt.pdf#page=8
+0 @SRHG1@ SOUR
+1 TITL Filae • Relevés du mariage de Magdalena Bayer et Michael Suhm en 1805, critères Mathiae Bayer et Annae Mariae pour les parents
+1 NOTE https://www.filae.com/search?ln=Bayer&fn=Magdalena&pln=Suhm&pfn=Michael&sy=1805&ey=1805&yf=5&ffn=Mathiae&mfn=Annae+Mariae&fln=Bayer
+0 @SRHG2@ SOUR
+1 TITL Filae • Même mariage de 1805, ajout de W* pour la mère de la mariée, recherche sans résultat
+1 NOTE https://www.filae.com/search?ln=Bayer&fn=Magdalena&pln=Suhm&pfn=Michael&sy=1805&ey=1805&yf=5&ffn=Mathiae&mfn=Annae+Mariae&fln=Bayer&mln=W*
+0 @SRHG3@ SOUR
+1 TITL Filae • Gengenbach, mariage de Mathias Bayer et d’une Anna Maria en 1771
+1 NOTE https://www.filae.com/search?ln=Bayer&fn=Mathias&pfn=Anna+Maria&sy=1771&ey=1771&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SRHG4@ SOUR
+1 TITL Filae • Décès en 1815 d’Anna Maria Bayer, critères Mathias Bayer et Anna M. Wussler
+1 NOTE https://www.filae.com/search?ln=Bayer&fn=Anna+Maria&ffn=Mathias&mfn=Anna+M*&sy=1815&ey=1815&yf=5&mln=Wussler
+0 @SRHG5@ SOUR
+1 TITL Filae • Gengenbach, mariage de Mathias Wussler, épouse Bayer, 1747
+1 NOTE https://www.filae.com/search?ln=Wussler&pln=Bayer&sy=1747&ey=1747&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SRHG6@ SOUR
+1 TITL Filae • Gengenbach, mariage de Susanna Bayer, époux Mathias Wussler, 1747
+1 NOTE https://www.filae.com/search?ln=Bayer&fn=Susanna&pln=Wussler&pfn=Mathias&sy=1747&ey=1747&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SRHG7@ SOUR
+1 TITL Filae • Gengenbach en 1747, ajout du nom du père à la recherche sur Susanna Bayer, sans résultat
+1 NOTE https://www.filae.com/search?ln=Bayer&fn=Susanna&fln=Bayer&sy=1747&ey=1747&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SRHG8@ SOUR
+1 TITL Filae • Andreas Wusler et Theresia Gisler en 1788, recherche avec les noms Mathiae Wusler et Susannae Bayer
+1 NOTE https://www.filae.com/search?ln=Wusler&fn=Andreas&ffn=Mathiae&mfn=Susannae&mln=Bayer&pln=Gisler&pfn=Theresia&sy=1788&ey=1788&yf=5
+0 @SRHG9@ SOUR
+1 TITL Filae • Mariage d’Andreas Wusler en 1788, même recherche sans le nom de sa femme
+1 NOTE https://www.filae.com/search?ln=Wusler&fn=Andreas&ffn=Mathiae&mfn=Susannae&mln=Bayer&sy=1788&ey=1788&yf=5
+0 @SRHG10@ SOUR
+1 TITL Filae • Theodor Brüderle épouse Jakobina Späth en 1827, critères Andreas et Agatha Späth pour ses parents
+1 NOTE https://www.filae.com/search?ln=Br*derle&fn=Theodor&pln=Sp*th&pfn=Jakobina&sy=1827&ey=1827&yf=5&ffn=Andreas&mln=Sp*th&mfn=Agatha
+0 @SRHG11@ SOUR
+1 TITL Filae • Mariage d’Agatha Späth et Michael Späth en 1814
+1 NOTE https://www.filae.com/search?ln=Sp*th&fn=Agatha&pln=Sp*th&pfn=Michael&sy=1814&ey=1814&yf=5
+0 @SRHG12@ SOUR
+1 TITL Filae • Gengenbach, mariages de Maria Magdalena, Theres et Theodor Brüderle, critères de parents Andreas et Agatha Späth
+1 NOTE https://www.filae.com/search?ln=Br*derle&ffn=Andreas&mfn=Agatha&mln=Sp*th&sy=1770&ey=1840&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SRHG13@ SOUR
+1 TITL Filae • Maria Magdalena Brüderle épouse Andreas Armbruster en 1812
+1 NOTE https://www.filae.com/search?ln=Br*derle&ffn=Andreas&mln=Sp*th&pln=Armbruster&pfn=Andreas&sy=1812&ey=1812&yf=5
+0 @SRHG14@ SOUR
+1 TITL Filae • Lorenz Späth et Theres Brüderle en 1817, critères Philipp et Magdalena Wüßler pour ses parents
+1 NOTE https://www.filae.com/search?ln=Sp*th&fn=L*ren*&ffn=Philipp&mfn=Magdalena&mln=Wu*ler&pln=Br*derle&pfn=Theres&sy=1817&ey=1817&yf=5
+0 @SRHG15@ SOUR
+1 TITL Filae • Theres Brüderle et Lorenz Späth en 1817, critères Andreas et Agatha Späth pour ses parents
+1 NOTE https://www.filae.com/search?ln=Br*derle&fn=Theres&ffn=Andreas&mln=Sp*th&mfn=Agatha&pln=Sp*th&pfn=L*ren*&sy=1817&ey=1817&yf=5
+0 @SRHG16@ SOUR
+1 TITL Filae • À Gengenbach, décès d’Agatha Späth vers 75 ans, épouse de Michael Späth
+1 NOTE https://www.filae.com/search?ln=Sp*th&fn=Agatha&pln=Sp*th&pfn=Michael&sy=1835&ey=1844&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SRHG17@ SOUR
+1 TITL Filae • Agatha Späth et Andreas Brüderle, recherche avec Jos* et Kaufeis* restée sans résultat
+1 NOTE https://www.filae.com/search?ln=Sp*th&fn=Agatha&pln=Br*derle&ffn=Jos*&mln=Kaufeis*&sy=1772&ey=1813&yf=5
+0 @SRHG18@ SOUR
+1 TITL Filae • Les cinq décès au nom de Wöhrle avec les critères de parents Ign* et Magdalena Duf*
+1 NOTE https://www.filae.com/search?ln=Wöhrle&ffn=Ign*&mfn=Magdalena&sy=1805&ey=1825&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&mln=Duf*
+0 @SRHG19@ SOUR
+1 TITL Filae • Silvester et Georg Wöhrle, recherche avec le nom de la mère Duffner
+1 NOTE https://www.filae.com/search?ln=Wöhrle&ffn=Ign*&mfn=Magdalena&sy=1805&ey=1825&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&mln=Duffner
+0 @SRHG20@ SOUR
+1 TITL Filae • Trois relevés Wöhrle avec le nom de la mère Dufner
+1 NOTE https://www.filae.com/search?ln=Wöhrle&ffn=Ign*&mfn=Magdalena&sy=1805&ey=1825&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&mln=Dufner
+0 @SRHG21@ SOUR
+1 TITL Filae • Décès de Clara Harter en 1861, recherche avec Armbruster et le nom de sa mère Fai*
+1 NOTE https://www.filae.com/search?ln=Harter&fn=Klara&pln=Armbruster&mln=Fai*&sy=1861&ey=1861&yf=5
+0 @SRHG22@ SOUR
+1 TITL Filae • Gengenbach, enfants possibles de Theodor Brüderle et Jakobina Späth dans les relevés de 1827 à 1850
+1 NOTE https://www.filae.com/search?ln=Br*derle&mln=Sp*th&ffn=Theodor&mfn=Jakobina&sy=1827&ey=1850&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SRHG23@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès d’Anna Maria Bayer le 4 juillet 1815, n° 59 p. 17 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-110
+0 @SRHG24@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, table des décès de 1815, lettre B
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-117
+0 @SRHG25@ SOUR
+1 TITL Geneanet • Marianne Barth, Anna Maria Jörger et les parents proposés à Haigerach
+1 NOTE https://gw.geneanet.org/mary0812?lang=de&n=jorger&p=anna+maria
+0 @SRHG26@ SOUR
+1 TITL Geneanet • Marianne Barth, Christina Jörger et les parents proposés à Haigerach
+1 NOTE https://gw.geneanet.org/mary0812?lang=de&n=jorger&p=christina
+0 @SRHG27@ SOUR
+1 TITL Geneanet • Marianne Barth, Georg Bayer de Sondersbach
+1 NOTE https://gw.geneanet.org/mary0812?lang=de&n=bayer&p=georg
+0 @SRHG28@ SOUR
+1 TITL Geneanet • Marianne Barth, Lorenz Bayer, de Haigerach à Sondersbach
+1 NOTE https://gw.geneanet.org/mary0812?lang=de&n=bayer&p=lorenz
+0 @SRHG29@ SOUR
+1 TITL Geneanet • Marianne Barth, Catharina Brüderle et le mariage de 1689
+1 NOTE https://gw.geneanet.org/mary0812?lang=de&n=bruderle&p=catharina
+0 @SRHG30@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Catharina Brüderle et Lorenz Bayer
+1 NOTE https://gw.geneanet.org/akuckartz?lang=de&n=bruderle&p=catharina
+0 @SRHG31@ SOUR
+1 TITL Geneanet • Marianne Barth, Susanna Bayer et le mariage de 1747
+1 NOTE https://gw.geneanet.org/mary0812?lang=de&n=bayer&p=susanna
+0 @SRHG32@ SOUR
+1 TITL Geneanet • Marianne Barth, Mathias Wußler et Susanna Bayer
+1 NOTE https://gw.geneanet.org/mary0812?lang=de&n=wuszler&oc=1&p=mathias
+0 @SRHG33@ SOUR
+1 TITL Geneanet • Index de Gengenbach, Mathiae Wusler et Susannae Bayer cités comme parents
+1 NOTE https://de.geneanet.org/fonds/individus/?go=1&nom=WUSLER&prenom=Mathiae&size=50
+0 @SRHG34@ SOUR
+1 TITL Geneanet • Marianne Barth, Andreas Wußler, marié en 1788 à Theresia Gißler
+1 NOTE https://gw.geneanet.org/mary0812?lang=de&n=wuszler&p=andreas
+0 @SRHG35@ SOUR
+1 TITL Geneanet • Marianne Barth, Theresia Gißler et le mariage du 24 novembre 1788
+1 NOTE https://gw.geneanet.org/mary0812?lang=de&n=giszler&p=theresia
+0 @SRHG36@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès de Theresia Gißler, femme d’Andreas Wüßler, le 17 mai 1824, n° 29 p. 8
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-276
+0 @SRHG37@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, décès d’Andreas Wüßler, veuf de Theresia Gißler, le 11 août 1835, n° 90 p. 27
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-168
+0 @SRHG38@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, fin du n° 90 du 11 août 1835, p. 28 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-170
+0 @SRHG39@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, baptême de Theresia Jörger le 12 décembre 1819, n° 152 p. 44, marraine Veronika Bau
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-287
+0 @SRHG40@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1819, lettre J
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-290
+0 @SRHG41@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, Joseph Jörger le 14 avril 1822, n° 41 p. 9, témoins Heinrich Wüßler et Michael Suhm
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-229
+0 @SRHG42@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, table des décès de 1822, Joseph Jörger à la lettre J
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-242
+0 @SRHG43@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès d’Andreas Brüderle, époux d’Agatha Späth, 2 janvier 1814, n° 7 p. 2
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-72
+0 @SRHG44@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, table des décès de 1814, lettre B
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-92
+0 @SRHG45@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, remariage d’Agatha Späth avec Michael Späth le 17 octobre 1814, n° 42 p. 15
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-55
+0 @SRHG46@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, table des mariages de 1814
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-60
+0 @SRHG47@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès de Georg et Sylvester Wöhle, 17 et 19 octobre 1815, n° 86 et 87 p. 24
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-114
+0 @SRHG48@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, table des décès de 1815, à la lettre W
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-119
+0 @SRHG49@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Katharina Wöhle en 1810, n° 127 p. 19
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-32
+0 @SRHG57@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1810, Katharina Wöhle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-41
+0 @SRHG50@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Georg Wöhle en 1812, n° 128 p. 32
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-99
+0 @SRHG58@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1812, Georg Wöhle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-107
+0 @SRHG51@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Sylvester Wöhle en 1814, n° 129 p. 32
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-151
+0 @SRHG59@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1814, Sylvester Wöhle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-153
+0 @SRHG52@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Franziska Wöhle en 1816, n° 40 p. 9
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-190
+0 @SRHG54@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Felix Wöhle en 1820, n° 29 p. 9
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-295
+0 @SRHG62@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1820, Felix Wöhle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-317
+0 @SRHG55@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Catharina Wöhle en 1822, n° 7 p. 3
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-348
+0 @SRHG63@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1822, Catharina Wöhle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-370
+0 @SRHG56@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Magdalena Wöhle en 1823, n° 77 p. 33
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-391
+0 @SRHG65@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, mariages du 10 février 1812, n° 8 et 9, p. 3, Johanna et Maria Magdalena Brüderle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-27
+0 @SRHG66@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, table des mariages de 1812, les deux épouses Brüderle à la page 3
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-34
+0 @SRHG67@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, mariage de Lorenz Späth et Theres Brüderle le 28 juillet 1817, n° 27 p. 14 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-93
+0 @SRHG68@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, décès d’Agatha Späth, veuve de Michael Späth, le 26 avril 1835, n° 57 p. 18 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-163
+0 @SRHG69@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, décès de Josef Armbruster et de Martin Biedermann, 8 avril et 8 juillet 1860, n° 8 et 9 p. 478 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-129
+0 @SRHG70@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, table des décès de 1860, Joseph Armbruster et Martin Biedermann
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-135
+0 @SRHG71@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, décès de Clara Harter, veuve de Josef Armbruster, 27 avril 1861, n° 12 p. 490 en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-161
+0 @SRHG72@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, table des décès de 1861, Clara Harter
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-165
+0 @SRHG73@ SOUR
+1 TITL Archevêché de Fribourg • Anzeigeblatt, 23 juillet 1862, n° 11, p. 59, Joseph Armbruster et Klara Harter
+1 NOTE https://www.kirchenrecht-ebfr.de/kabl/8435.pdf#page=3
+0 @SRHG74@ SOUR
+1 TITL Archevêché de Fribourg • Anzeigeblatt, 26 août 1885, n° 10, p. 70, n° 36, Leopold Wußler, Valerius Huber et Theresia Armbruster
+1 NOTE https://www.kirchenrecht-ebfr.de/kabl/8483.pdf#page=6
+0 @SRHG75@ SOUR
+1 TITL Archevêché de Fribourg • Anzeigeblatt, 8 novembre 1900, n° 22, p. 167, n° 364, la veuve Theresia Wußler à Ohlsbach
+1 NOTE https://www.kirchenrecht-ebfr.de/kabl/7406.pdf#page=13
+0 @SRHG76@ SOUR
+1 TITL Archevêché de Fribourg • Anzeigeblatt, 14 juillet 1899, n° 14, p. 524, sacristain à Ohlsbach le 17 mai
+1 NOTE https://www.kirchenrecht-ebfr.de/kabl/8007.pdf#page=4
+0 @SRHG77@ SOUR
+1 TITL Filae • Bade, mariage de Franziska Schyrmeyer et naissance avec le nom de Schirmayer en 1821
+1 NOTE https://www.filae.com/search?ln=Sch*&fn=Franziska&pln=Walter&pfn=Georg&sy=1821&ey=1821&yf=5
+0 @SRHG78@ SOUR
+1 TITL Filae • Franziska Schyrmeyer, mariage Walter de 1821 avec les critères de parents Anton et Katharina Langen*
+1 NOTE https://www.filae.com/search?ln=Sch*&pln=Walter&ffn=Anton&mfn=Katharina&mln=Langen*&sy=1821&ey=1821&yf=5
+0 @SRHG79@ SOUR
+1 TITL Filae • Georg Walter, mariage en 1821 avec les critères Joseph et Gep*
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Georg&pfn=Franziska&sy=1821&ey=1821&yf=5&ffn=Joseph&mln=Gep*
+0 @SRHG80@ SOUR
+1 TITL Filae • Naissances et baptêmes chez Georg Walter et Franziska Sch*ma*, entre 1821 et 1846
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Georg&mln=Sch*ma*&mfn=Franziska&sy=1821&ey=1846&yf=5
+0 @SRHG81@ SOUR
+1 TITL Filae • Bade, Joseph Walter en 1821, recherche avec les noms de Georg et de Franziska Sch*
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Georg&mln=Sch*&mfn=Franziska&sy=1821&ey=1821&yf=5
+0 @SRHG82@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, mariage d’Anton Schirmeier avec Justina Hilberer, 17 octobre 1816, p. 3 en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-11
+0 @SRHG83@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Georg, fils d’Anton Schirmeier et Justina Hilberer, mai 1821, p. 4
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-52
+0 @SRHG84@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Magdalena Biedermann en août 1817, p. 6 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-30
+0 @SRHG85@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1817, Biedermann et Armbruster, et baptême de Martin Lienhard le 12 novembre, p. 8
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-31
+0 @SRHG86@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1819, Biedermann et Armbruster
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-43
+0 @SRHG87@ SOUR
+1 TITL Der Ortenauer Bote • 4 septembre 1849, p. 582, avis de vente de Michael Gießler à Reichenbach, en bas à droite
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5854944
+0 @SRHG88@ SOUR
+1 TITL Der Ortenauer Bote • 4 septembre 1849, p. 583, au n° 10, Magnus Späth et Georg Huber
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5854945
+0 @SRHG89@ SOUR
+1 TITL Karlsruher Zeitung • 14 février 1849, supplément du n° 38, Reichenbach et les parcelles de Pfaffenbach
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1786796
+0 @SRHG90@ SOUR
+1 TITL Großherzoglich Badisches Anzeige-Blatt • 29 août 1849, terres de Reichenbach près de celles de Magnus Späth
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5454983
+0 @SRHG91@ SOUR
+1 TITL Großherzoglich Badisches Anzeige-Blatt • 1ᵉʳ septembre 1849, nouvelle parution de la vente de Michael Gießler
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5454998
+0 @SRHG92@ SOUR
+1 TITL Großherzoglich Badisches Anzeige-Blatt • 5 septembre 1849, vente de Reichenbach du 10 septembre
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5455016
+0 @SRHG93@ SOUR
+1 TITL Der Ortenauer Bote • 27 mai 1862, supplément n° 42, première colonne, lot III de la vente du 3 juin à Nordrach
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868308
+0 @SRHG94@ SOUR
+1 TITL Der Ortenauer Bote • 23 mai 1862, n° 41, vente des bois des anciennes fermes à Nordrach
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868291
+0 @SRHG95@ SOUR
+1 TITL Karlsruher Zeitung • 23 mai 1862, n° 121, vente du 3 juin à Nordrach
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1676918
+0 @SRHG96@ SOUR
+1 TITL Der Ortenauer Bote • 9 décembre 1862, supplément n° 98, avis d’Ohlsbach daté du 31 octobre
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868874
+0 @SRHG97@ SOUR
+1 TITL Der Ortenauer Bote • 9 décembre 1862, supplément p. 4, Michael Späth de Haigerach, Pfandbuch V p. 80
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868877
+0 @SRHG98@ SOUR
+1 TITL Der Ortenauer Bote • 9 décembre 1862, supplément p. 7, Michael Späth de Haigerach, Grundbuch IV p. 43
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868880
+0 @SRHG99@ SOUR
+1 TITL Offenburger Wochenblatt • Supplément du 11 décembre 1835, n° 50, article 5, Michael Speth jung à Haigerach
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5848700
+0 @SRHG100@ SOUR
+1 TITL Offenburger Wochenblatt • 11 septembre 1835, article 5, Michael Speth au Dürrenberg
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5848629
+0 @SRHG101@ SOUR
+1 TITL Großherzoglich Badisches Anzeige-Blatt • 16 janvier 1836, mention du voisin au Dürrenberg
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5428851
+0 @SRHG102@ SOUR
+1 TITL Generallandesarchiv Karlsruhe • 230 n° 12453, Kammergut in Reichenbach, acquisitions de 1846 à 1877, dont la maison du Kirchenbauernhof
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=4-1369069
+0 @SRHG103@ SOUR
+1 TITL LEO–BW • Notice du fonds 230 n° 12453, ventes de Magnus Speth en 1856 et Magnus Späth en 1857
+1 NOTE https://www.leo-bw.de/en/detail/-/Detail/details/DOKUMENT/labw_findmittel_02/labw-4-1369069/Kammergut%20in%20Reichenbach%20Stadt%20Gengenbach
+0 @SRHG104@ SOUR
+1 TITL Filae • Gengenbach, relevés sous Walter avec les critères Georg et Franziska Sch*ma*, 1821 à 1846
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Georg&mln=Sch*ma*&mfn=Franziska&sy=1821&ey=1846&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SRHG105@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Joseph Walter, 22 octobre 1821, n° 144 p. 35
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-336
+0 @SRHG107@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès d’un Joseph Walter âgé de deux jours, 24 octobre 1821, n° 96 en haut à gauche p. 20
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-219
+0 @SRHG108@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, table des décès de 1821, Joseph Walter, renvoi à la page 21
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-223
+0 @SRHG109@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Franziska Walter, 17 février 1823, n° 21 p. 11
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-380
+0 @SRHG111@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès de Franziska Walter à la scierie municipale, 7 juillet 1828, n° 87 p. 18
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-362
+0 @SRHG112@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, table des décès de 1828, Franziska Walter
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-371
+0 @SRHG113@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Georg Walter, 21 novembre 1824, n° 147 p. 34
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-433
+0 @SRHG114@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1824, Georg Walter
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-441
+0 @SRHG115@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Franz Carl Walter, 24 avril 1826, n° 50 p. 13 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-474
+0 @SRHG116@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1826, Franz Carl Walter
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-496
+0 @SRHG117@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Franz Xaver Walter, 13 décembre 1829, n° 201 p. 41
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-574
+0 @SRHG118@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, fin du baptême de Franz Xaver Walter, 14 décembre 1829, p. 42
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-575
+0 @SRHG119@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1829, Franz Xaver Walter
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-577
+0 @SRHG120@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Josef Walter, 9 avril 1839, n° 66 p. 338
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-343
+0 @SRHG122@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Magdalena Walter à deux heures du matin, 8 juillet 1827, n° 19 à droite, et Georg Biedermann, né le 2 avril au n° 16
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-96
+0 @SRHG123@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1827, Magdalena Walter, et Georg Repple au n° 26
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-100
+0 @SRHG124@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, Joseph Walter et Gertrud Brüderle, mariage du 18 septembre 1826, n° 4 p. 18, en haut à gauche et table p. 19
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-37
+0 @SRHG126@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1832, Georg Walter
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-132
+0 @SRHG127@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, Franz Walter, fils de Joseph et Gertrud, 4 mai 1834, n° 14 à gauche, et Francisca Zapf, fille posthume de Michael, le 12 septembre au n° 23
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-138
+0 @SRHG128@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, Theresia Walter, fille de Joseph et Gertrud, 7 août 1838, n° 22 en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-168
+0 @SRHG129@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1838, Theresia Walter, et Magdalena Biedermann
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-170
+0 @SRHG130@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, naissance de Karolina Walter, n° 2, en bas à droite, janvier 1842
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-64
+0 @SRHG131@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, suite de l’acte de Karolina Walter, parents et marraine, p. 165 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-65
+0 @SRHG132@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table des naissances de 1842, Karolina au n° 2
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-75
+0 @SRHG133@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, Antonius Walter, né le 8 mars 1848, n° 9 p. 262, Anton Walter et Franziska Schirmaier
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-206
+0 @SRHG134@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table de 1848, Anton Walter au n° 9, en bas à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-213
+0 @SRHG135@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1821, Georg Schirmeier
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-55
+0 @SRHG136@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, fin de la table des naissances de 1834 à droite, Franz Walter, et Franziska Zapf au n° 23
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-141
+0 @SRHG137@ SOUR
+1 TITL Filae • Bade, enfants du couple Walter et Brüderle, recherche avec les prénoms Jos* et Gertrud, de 1826 à 1850
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Jos*&mln=Br*&mfn=Gertrud&sy=1826&ey=1850
+0 @SRHG138@ SOUR
+1 TITL Annuaire d’Offenburg • 1927, communes du cercle, Berghaupten p. 21, les Walter et les Wußler
+1 NOTE https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/9016049
+0 @SRHG139@ SOUR
+1 TITL Karlsruher Tagblatt • 30 avril 1921, n° 118, vue 3, accident du charron Wußler à Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2527507
+0 @SRHG140@ SOUR
+1 TITL Badische Presse • 30 avril 1921, n° 200 du soir, vue 3, dépêche de Berghaupten du 28 avril
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2033052
+0 @SRHG141@ SOUR
+1 TITL Der Landbote • 2 mai 1921, n° 51, vue 3, chute mortelle à Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6499414
+0 @SRHG142@ SOUR
+1 TITL Volksfreund • 2 mai 1921, n° 101, vue 4, la chute du fenil
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3812005
+0 @SRHG143@ SOUR
+1 TITL Karlsruher Tagblatt • 19 juillet 1928, n° 199, vue 8, incendie chez le maître charron Josef Wußler
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2559821
+0 @SRHG144@ SOUR
+1 TITL Volksfreund • 18 juillet 1928, n° 166, vue 5, incendie à Obertal
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3676497
+0 @SRHG145@ SOUR
+1 TITL Badische Wirtschaftszeitung • 1935, n° 6, vue 18, un fabricant de semelles de bois à Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6706447
+0 @SRHG146@ SOUR
+1 TITL Offenburger Tageblatt • 12 juillet 1952, n° 108, vue 12, charrette à vendre à Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6406226
+0 @SRHG147@ SOUR
+1 TITL Der Kinzig-Bote • 25 juillet 1953, n° 88, vue 3, messe de jeudi pour les familles Wußler et Geppert
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197961
+0 @SRHG148@ SOUR
+1 TITL Annuaire d’Offenburg • 1927, communes du cercle p. 19, Johann Geppert, cheminot à Linden
+1 NOTE https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/9016047
+0 @SRHG149@ SOUR
+1 TITL Der Kinzig-Bote • 19 janvier 1954, n° 8, vue 3, Franziska Wußler née Geppert à Neuhausen
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198572
+0 @SRHG150@ SOUR
+1 TITL Der Kinzig-Bote • 11 janvier 1955, n° 4, vue 3, les 71 ans de Franziska Wußler
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199837
+0 @SRHG151@ SOUR
+1 TITL Der Kinzig-Bote • 14 janvier 1954, n° 6, vue 3, Franziska Wußler née Schwarz à Obertal
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198554
+0 @SRHG152@ SOUR
+1 TITL Karlsruher Zeitung • 1ᵉʳ août 1907, n° 208, avis de Gengenbach, contrat de Josef Wußler et Franziska Göppert, tome I p. 316
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1797338
+0 @SRHG153@ SOUR
+1 TITL Badische Landesbibliothek • Contrat du 4 juillet 1907, agrandissement de l’avis du tribunal de Gengenbach
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/1797338/880,2095,681,410/full/0/default.jpg
+0 @SRHG154@ SOUR
+1 TITL Der Kinzig-Bote • 2 février 1954, n° 14, vue 4, la fille de Johann Geppert
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198621
+0 @SRHG155@ SOUR
+1 TITL Der Kinzig-Bote • 4 mai 1950, n° 51, vue 4, décès de Luise Vetter née Walter le 2 mai
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9193759
+0 @SRHG156@ SOUR
+1 TITL Offenburger Tageblatt • 6 mai 1950, n° 54, vue 12, obsèques de Luise Vetter née Walter
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6364626
+0 @SRHG157@ SOUR
+1 TITL Der Kinzig-Bote • 10 avril 1951, vue 4, couple Theodor Walter et Späth et leur fils Josef
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9194954
+0 @SRHG158@ SOUR
+1 TITL Der Kinzig-Bote • 6 octobre 1951, vue 4, Johann Walter et Anna née Vetter
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9195559
+0 @SRHG159@ SOUR
+1 TITL Annuaire d’Offenburg • 1929, VIII, p. 2, 1 208 habitants à Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/9005126
+0 @SRHG160@ SOUR
+1 TITL Annuaire d’Offenburg • 1929, VIII, p. 3, responsables communaux et comité des citoyens
+1 NOTE https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/9005127
+0 @SRHG161@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, mariage de Joseph Brüderle et Franziska Walter le 24 novembre 1825, n° 9 p. 19, au-dessus de la table
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-35
+0 @SRHG162@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, mariage de Johannes Biedermann et Maria Anna Walter le 18 septembre 1826, n° 3 p. 17 en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-36
+0 @SRHG163@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, Magdalena Linhart, épouse de Franz Brüderle, 21 janvier 1814, n° 12 en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-14
+0 @SRHG164@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1814, Magdalena Linhart, et Maria Anna Zapf au n° 27
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-20
+0 @SRHG166@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table des décès de 1852 à Berghaupten, Josef Walter
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-317
+0 @SRHG167@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, décès de Gertrud Brüderle, veuve de Josef Walter, 9 mars 1853, n° 10 p. 407 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-338
+0 @SRHG168@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table des décès de 1853, Gertrud Brüderle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-345
+0 @SRHG169@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Marianne Biedermann, 10 octobre 1828, n° 22 p. 6 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-105
+0 @SRHG170@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1828, Maria Anna Biedermann en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-110
+0 @SRHG171@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, autre Joseph Walter, marié, âgé de 39 ans à son décès le 5 avril 1865
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-287
+0 @SRHG172@ SOUR
+1 TITL Filae • Franziska Walter épouse Joseph Brüderle en 1825, critères Jos*, Gep* et V* pour ses parents
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Jos*&mln=Gep*&mfn=V*&fn=Franziska&sy=1825&ey=1825&pln=Br*&pfn=Jos*
+0 @SRHG173@ SOUR
+1 TITL Filae • Maria Anna Walter et son mariage de 1826, critères Jos*, Gep* et V* pour ses parents et Joh* B* pour son époux
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Maria+Anna&ffn=Jos*&mln=Gep*&mfn=V*&sy=1826&ey=1826&pln=B*&pfn=Joh*
+0 @SRHG174@ SOUR
+1 TITL Filae • Bade, mariage de Joseph Brüderle avec une Walter, critères Fran* et Magdalena pour les parents du marié
+1 NOTE https://www.filae.com/search?ln=Br*&pln=Walter&ffn=Fran*&mfn=Magdalena&sy=1825&ey=1826
+0 @SRHG175@ SOUR
+1 TITL Filae • Michael Zapf, né en 1833, épouse Franziska Walter en 1857, recherche avec Michael pour le père
+1 NOTE https://www.filae.com/search?ln=Zapf&fn=Michael&ffn=Michael&pln=Walter&pfn=Franz*&sy=1857&ey=1857
+0 @SRHG176@ SOUR
+1 TITL Filae • Relevés du pays de Bade, enfants Walter avec les critères Jos*, V* et Gep* entre 1810 et 1870
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Jos*&mln=Gep*&mfn=V*&sy=1810&ey=1870
+0 @SRHG177@ SOUR
+1 TITL Filae • Relevés de mariages Walter, critères Jos* et Gertrud Br* pour les parents, variantes de dates à vérifier
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Jos*&mln=Br*&mfn=Gertrud&sy=1849&ey=1870
+0 @SRHG178@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès de Maria Anna Walter le 31 juillet 1833, n° 17 à gauche, et de Mathias Biedermann au n° 23
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-118
+0 @SRHG179@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1833, Maria Anna Walter et Mathias Biedermann
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-120
+0 @SRHG180@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, second mariage de Johannes Biedermann le 21 octobre 1833, n° 4, mariage de Michael Zapf et Franziska Biedermann le 7 janvier 1833, n° 1 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-53
+0 @SRHG181@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, table des mariages de 1833, Biedermann et Lienhard
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-54
+0 @SRHG182@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1833, Georg Biedermann, n° 12
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-136
+0 @SRHG183@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Franziska Brüderle à Schwärzenbach le 25 janvier 1826, n° 11 p. 3
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-469
+0 @SRHG184@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, transcription de la naissance de Franziska Brüderle, extrait daté du 6 avril 1826, n° 15
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-87
+0 @SRHG185@ SOUR
+1 TITL Filae • Bade, enfants du couple Brüderle et Walter avec les critères Jos* et Fran*, de 1825 à 1850
+1 NOTE https://www.filae.com/search?ln=Brüderle&ffn=Jos*&mln=Walter&mfn=Fran*&sy=1825&ey=1850
+0 @SRHG186@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, époux de Franziska Walter, Joseph Brüderle, 30 janvier 1826 à Reichenbach, n° 22 p. 7
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-310
+0 @SRHG187@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, table des décès de 1826, Joseph Brüderle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-331
+0 @SRHG188@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès de Katharina Brüderle le 21 avril 1826, n° 15 p. 26
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-80
+0 @SRHG189@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1826, Katharina Brüderle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-82
+0 @SRHG191@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1824, Katharina Walter
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-81
+0 @SRHG192@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, Ursula Röggle, épouse de Mathias Biedermann, décédée le 27 avril 1823, n° 10 p. 17
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-65
+0 @SRHG193@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1823, Ursula Röggle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-67
+0 @SRHG196@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès de Georg Biedermann, fils de Johann, le 28 avril 1834, n° 19, et autre Georg Biedermann, fils de Martin, n° 38 en bas à droite, Magdalena Brüderle au n° 25 ½ et Michae
+2 CONC l Zapf au n° 24
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-123
+0 @SRHG197@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Joseph Biedermann le 25 février 1830, n° 6 p. 2
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-123
+0 @SRHG198@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1830, Josef Biedermann
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-127
+0 @SRHG199@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès d’un Joseph de deux mois en mai 1833, fils de Josef Biedermann, n° 12
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-117
+0 @SRHG201@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1834, les deux Georg Biedermann, et Magdalena Brüderle au n° 25 ½
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-124
+0 @SRHG202@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, baptême de Georg Biedermann le 29 juin 1836, n° 18, Anton Walter parmi les témoins
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-154
+0 @SRHG203@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1836, Georg Biedermann
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-157
+0 @SRHG204@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, Franziska Walter, fille de Mathias, mariage de 1829, n° 7
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-42
+0 @SRHG205@ SOUR
+1 TITL Filae • Bade, mariage en 1846 de Franziska Brüderle, née en 1826, critères Jos* et Fran* Walter
+1 NOTE https://www.filae.com/search?ln=Brüderle&fn=Franziska&ffn=Jos*&mln=Walter&mfn=Fran*&sy=1846&ey=1846
+0 @SRHG206@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, mariage de Franziska Brüderle, née à Schwärzenbach, 24 septembre 1846, p. 32 n° 6, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-168
+0 @SRHG207@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table des mariages de 1846, n° 6, prénom Georg pour le marié
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-169
+0 @SRHG208@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, Georg né le 14 septembre 1827 et baptisé le 16, n° 26 p. 7
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-97
+0 @SRHG209@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, Magdalena Biedermann, parrain Anton Walter, Gemeinderath, 16 décembre 1838, n° 31 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-169
+0 @SRHG211@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, table de 1828, Georg Biedermann et Catharina Zapf au n° 3
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-41
+0 @SRHG212@ SOUR
+1 TITL Filae • Leopold Repple, fils de Georg et de Franziska, 1847
+1 NOTE https://www.filae.com/search?ln=R*le&fn=Leopold&ffn=Georg&mfn=Franziska&sy=1847&ey=1847
+0 @SRHG213@ SOUR
+1 TITL Filae • mariage de Franziska Brüderle avec les critères Georg R* et parents Jos* et Fran* Walter, 1846
+1 NOTE https://www.filae.com/search?ln=Brüderle&fn=Franziska&ffn=Jos*&mln=Walter&mfn=Fran*&pln=R*&pfn=Georg&sy=1846&ey=1846
+0 @SRHG214@ SOUR
+1 TITL Filae • Georg Repple et variantes, avec les critères Jos* et Magdalena, 1827
+1 NOTE https://www.filae.com/search?ln=R*le&fn=Georg&ffn=Jos*&mfn=Magdalena&sy=1827&ey=1827
+0 @SRHG215@ SOUR
+1 TITL Filae • mariage de Georg Repple avec les critères Franziska Br*, 1846
+1 NOTE https://www.filae.com/search?ln=R*e&pln=Br*&pfn=Franziska&sy=1846&ey=1846
+0 @SRHG216@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, naissance de Sophia Biedermann le 6 octobre 1841, n° 45 p. 157
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-44
+0 @SRHG217@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table des naissances de 1841, Sophia Biedermann
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-47
+0 @SRHG218@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, mariage de Joseph Michael Sandhas et Theresia Armbruster le 14 juin 1849, n° 8 p. 47
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-236
+0 @SRHG219@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table de 1849, mariage de Michael Sandhas et Theresia Armbruster
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-237
+0 @SRHG220@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Franz Geppert le 16 octobre 1820, fils de Katharina
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-47
+0 @SRHG221@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1820, Franz Geppert
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-49
+0 @SRHG222@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, Georg Sandhas, fils de Joseph et de Katharina Geppert, avril 1820
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-45
+0 @SRHG223@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, naissance de Philipp Biedermann le 1ᵉʳ mai 1841, n° 16 p. 144
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-37
+0 @SRHG224@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, décès de Philipp Biedermann le 30 août 1841, n° 29 p. 272
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-61
+0 @SRHG225@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, naissance ajoutée en marge probablement le 21 août 1850, n° 25 ½ p. 295
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-250
+0 @SRHG226@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table de 1850, Karolina Räpple
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-256
+0 @SRHG227@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, baptême de Theresia Repple le 4 mai 1854, n° 13 p. 354, marraine Franziska Walter
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-351
+0 @SRHG228@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, table des naissances de 1854, Theresia Repple
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-355
+0 @SRHG229@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, naissance de Luise Repple le 28 novembre 1856, n° 35 p. 378, marraine Franziska Walter
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-29
+0 @SRHG230@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, décès de Magdalena et de son époux Joseph Repple les 23 et 30 novembre 1858, nᵒˢ 24 et 25 p. 463
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-80
+0 @SRHG231@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, Marie Anna Repple, née le 8 avril 1859, n° 17 p. 419, marraine Franziska Walter épouse Zapf
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-87
+0 @SRHG233@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, Euphrosina Räpple, née le 11 octobre 1864, n° 39 p. 527, marraine Franziska Walter épouse Zapf
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-229
+0 @SRHG234@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, naissance de Gottfried Repple le 21 octobre 1869, n° 46 p. 122
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-413
+0 @SRHG235@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, décès de Gottfried Repple le 23 décembre 1869, n° 28 p. 75
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-432
+0 @SRHG236@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table de 1813, Michael Biedermann
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-10
+0 @SRHG237@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès d’Anna Maria, épouse de Michael Biedermann, le 18 décembre 1814, n° 65 p. 11
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-18
+0 @SRHG238@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table de 1814, épouse de Michael Biedermann, lettre F, n° 65, et Franz Joseph Brüderle au n° 30
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-19
+0 @SRHG239@ SOUR
+1 TITL Filae • Karolina Räpple, année 1850, avec les critères Georg et Franziska
+1 NOTE https://www.filae.com/search?ln=R*le&mfn=Franziska&ffn=Georg&sy=1850&ey=1850
+0 @SRHG240@ SOUR
+1 TITL Filae • mariage de Georg Repple en 1846, Franziska Br* et initiale K pour le nom de sa mère
+1 NOTE https://www.filae.com/search?ln=Repple&pln=Br*&pfn=Franziska&mln=K*&sy=1846&ey=1846
+0 @SRHG241@ SOUR
+1 TITL Filae • naissance de Georg Repple en 1827, père Jos*, mère Magdalena K*
+1 NOTE https://www.filae.com/search?ln=R*le&fn=Georg&ffn=Jos*&mfn=Magdalena&mln=K*&sy=1827&ey=1827
+0 @SRHG242@ SOUR
+1 TITL Kreisarchiv Ortenaukreis • Ortsarchiv Zunsweier 1, n° 100, ancienne cote III. 4/4, extraction de houille et fermeture de la caisse de l’entreprise, 1907–1946
+1 NOTE https://www.ortenaukreis.findbuch.net/php/main.php#4f412d5a756e7331x100
+0 @SRHG243@ SOUR
+1 TITL Kreisarchiv Ortenaukreis • Instruments de recherche et rôle des archives communales
+1 NOTE https://www.ortenaukreis.de/Themen/Bildung-/Kreisarchiv
+0 @SRHG244@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, décès de Luise Repple, 30 juin 1859, n° 16 p. 471, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-109
+0 @SRHG245@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, fin du décès de Luise Repple, p. 472
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-110
+0 @SRHG247@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, remariage de Franz Brüderle, veuf de Magdalena Linhart, avec Magdalena Huber, 6 février 1815 à onze heures
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-9
+0 @SRHG248@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Katharina Brüderle le 24 novembre 1815, p. 10 en bas à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-19
+0 @SRHG249@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des baptêmes de 1815, Katharina Brüderle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-20
+0 @SRHG251@ SOUR
+1 TITL Gustav Albiez • Das Steinkohlenbergwerk Berghaupten unter C. A. Ringwald, Badische Heimat, 1974, n° 2, p. 303 et 305
+1 NOTE https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22336/file/BLB_Badische_Heimat_1974_2.pdf
+0 @SRHG252@ SOUR
+1 TITL Filae • Sophie Walter avec les critères Georges Walter et Anne Wussler en 1913
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Sophie&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&sy=1913&ey=1913&yf=5
+0 @SRHG253@ SOUR
+1 TITL Filae • Anne Wussler, épouse de Georges Walter, recherche pour 1913
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Anne&pln=Walter&pfn=Georges&sy=1913&ey=1913&yf=5
+0 @SRHG254@ SOUR
+1 TITL Filae • Georges Walter, époux d’Anne Wussler, recherche pour 1913
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Georges&pln=Wussler&pfn=Anne&sy=1913&ey=1913&yf=5
+0 @SRHG255@ SOUR
+1 TITL Filae • Enfants Walter avec les deux critères de parents, Georges Walter et Anne Wussler, 1912–1925
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&sy=1912&ey=1925&yf=5
+0 @SRHG256@ SOUR
+1 TITL Filae • Georges Walter avec le critère de conjoint Wussler
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Georges&pln=Wussler
+0 @SRHG257@ SOUR
+1 TITL Filae • Sophie Walter, avec les deux critères de parents, mariage en 1932
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Sophie&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&sy=1932&ey=1932&yf=5
+0 @SRHG258@ SOUR
+1 TITL Filae • Georges Walter et Anne Wussler, recherche pour 1932
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Georges&pln=Wussler&pfn=Anne&sy=1932&ey=1932&yf=5
+0 @SRHG259@ SOUR
+1 TITL Filae • Allemagne, naissances et baptêmes, six baptêmes Walter entre 1785 et 1810, critères exacts Josephi et Victoria Geppert
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1785&ey=1810
+0 @SRHG260@ SOUR
+1 TITL Filae • Allemagne, naissances et baptêmes, Franciscus Walter, 1792, critères Josephi et Victoria Geppert
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1792&ey=1792&fn=Franciscus
+0 @SRHG261@ SOUR
+1 TITL Filae • Allemagne, naissances et baptêmes, Joannes Georgius Walter, 1795, critères Josephi et Victoria Geppert
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1795&ey=1795&fn=Joannes+Georgius
+0 @SRHG262@ SOUR
+1 TITL Filae • Allemagne, naissances et baptêmes, Josephus Walter, 1801, critères Josephi et Victoria Geppert
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1801&ey=1801&fn=Josephus
+0 @SRHG263@ SOUR
+1 TITL Filae • Allemagne, naissances et baptêmes, Antonius Walter, 1799, critères Josephi et Victoria Geppert
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1799&ey=1799&fn=Antonius
+0 @SRHG264@ SOUR
+1 TITL Filae • Allemagne, naissances et baptêmes, Marianna Walter, filtre de 1803, année à confronter à l’âge au décès, critères Josephi et Victoria Geppert
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1803&ey=1803&fn=Marianna
+0 @SRHG265@ SOUR
+1 TITL Filae • Allemagne, naissances et baptêmes, Francisca Walter, filtre de 1806, critères Josephi et Victoria Geppert
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1806&ey=1806&fn=Francisca
+0 @SRHG266@ SOUR
+1 TITL Filae • Allemagne, naissances et baptêmes, Josephi Walter, père cité au baptême, recherche jusqu’en 1792 avec le nom de la mère
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Jos*&pln=Gep*&pfn=V*&sy=1750&ey=1792
+0 @SRHG267@ SOUR
+1 TITL Filae • Allemagne, naissances et baptêmes, Victoria Geppert, mère citée à un baptême, recherche jusqu’en 1792 avec le nom du père
+1 NOTE https://www.filae.com/search?ln=Gep*&fn=V*&pln=Walter&pfn=Jos*&sy=1750&ey=1792
+0 @SRHG268@ SOUR
+1 TITL Filae • Allemagne, naissances et baptêmes, deux Maria Victoria Geppert dans les baptêmes, 1768 et 1771
+1 NOTE https://www.filae.com/search?ln=Geppert&fn=Victoria&sy=1740&ey=1792&yf=5
+0 @SRHG269@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès de Michael Zapf le 28 mai 1834, n° 24, époux de Franziska Biedermann
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-122
+0 @SRHG270@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1834, Michel Zapf au n° 24
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-125
+0 @SRHG271@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, décès de Johann Michael Zapf, veuf d’Anna Maria Geppert, le 17 juin 1848, n° 11 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-224
+0 @SRHG272@ SOUR
+1 TITL Filae • Baptêmes Walter filtrés par les deux parents, secteur strict de Berghaupten
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1785&ey=1810&lon=7.98672&lat=48.40602&gid=2950492&fc=PPLA4&di=2925180&ri=2953481&pn=Berghaupten%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SRHG273@ SOUR
+1 TITL Filae • Mêmes baptêmes et mêmes critères de parents, contrôle à Gengenbach
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1785&ey=1810&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SRHG274@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, naissance de Jakob Zapf le 19 juin 1811, n° 21 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-10
+0 @SRHG275@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, table des naissances de 1811, dernière ligne, Jakob Zapf
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-14
+0 @SRHG276@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, décès de Jakob Zapf le 5 juillet 1811 et inhumation le 7, n° 20
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-16
+0 @SRHG277@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1613, table des décès de 1811, Jakob Zapf
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482245-21
+0 @SRHG278@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès de Maria Anna Zapf le 18 février et de Franz Joseph Brüderle le 24 février 1814, p. 5 à droite, nᵒˢ 27 et 30
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-15
+0 @SRHG279@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, baptême du 13 mars 1814, n° 8, marraine Maria Anna Walter, fille de Joseph Walter et Magdalena Schmid
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-11
+0 @SRHG280@ SOUR
+1 TITL Filae • Franz Walter en 1869, avec les critères de parents Fr* et Ag* Sch*
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Fr*&ffn=Fr*&mln=Sch*&mfn=Ag*&sy=1869&ey=1869
 0 TRLR
