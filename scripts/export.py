@@ -1111,7 +1111,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969491 and not 965812<=i<=965898 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969526 and not 965812<=i<=965898 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -1544,8 +1544,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
         event('MARC','23 JUL 1903','',['LMW11','LMW12'])
         text_line(2,'NOTE','Communauté universelle, Gengenbach, registre I, p. 163. La date de la cérémonie reste inconnue.')
     if f==969349:event('MARR',refs=['WSGQ8'])
-    if f in (969341,969342,969344):text_line(2,'NOTE','Mariage à confirmer sur le registre de Gengenbach. Année et noms issus des relevés de mariage.')
-    if f in (969307,969308):text_line(2,'NOTE','Mariage à confirmer sur le registre. Le millésime est celui des relevés des deux conjoints.')
+    if f==969362:text_line(2,'NOTE','Mariage à confirmer sur le registre. La date provient de l’étude de la chapelle de Hinterohlsbach.')
+    if f in (969341,969342,969344,969356):text_line(2,'NOTE','Mariage à confirmer sur le registre de Gengenbach. Année et noms issus des relevés de mariage.')
+    if f==969319:text_line(2,'NOTE','Mariage à confirmer sur le registre. L’année vient du relevé au nom de la mariée. Les critères de recherche ne donnent pas accès au texte intégral.')
+    if f in (969307,969308,969354):text_line(2,'NOTE','Mariage à confirmer sur le registre. Le millésime est celui des relevés des deux conjoints.')
     if f==969327:text_line(2,'NOTE','Mariage à confirmer pour le Carl Brüderle remarié en 1832. L’acte de 1831 nomme ses parents, celui de 1832 indique seulement son veuvage.')
     if f==969324:text_line(2,'NOTE','Les mentions du jour divergent entre le 21 et le 24 septembre dans le même acte.')
     if 969120<=f<=969126:text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée dans la base 51420 de GEDBAS.')
@@ -1888,19 +1890,19 @@ for sosa,candidate in [(26,969303),(27,969359)]:
     assert not any(line.startswith('1 FAMC ') for line in records[f'@I{sosa}@'])
 assert {'1 HUSB @I969006@','1 WIFE @I969300@','1 CHIL @I969303@','2 DATE 10 MAR 1859'} <= set(records['@F969300@'])
 assert {'1 HUSB @I969350@','1 WIFE @I969351@','1 CHIL @I969359@','2 DATE 19 AUG 1867'} <= set(records['@F969316@'])
-assert {'1 BAPM','2 DATE 4 MAR 1850'} <= set(records['@I969378@'])
-assert '1 BIRT' not in records['@I969378@']
+assert '1 BIRT\n2 DATE 4 MAR 1850' in '\n'.join(records['@I969378@'])
+assert '1 BAPM\n2 DATE 5 MAR 1850' in '\n'.join(records['@I969378@'])
 assert '1 CHIL @I965815@' in records['@F39@']
 assert '2 STAT challenged' in records['@I965815@']
 assert '1 CHIL @I965832@' in records['@F964277@'] and '1 CHIL @I969436@' not in records['@F964277@']
 assert '1 HUSB @I969436@' in records['@F969336@']
 assert '1 CHIL @I969440@' in records['@F969337@']
-for child,f in [(969320,969342),(969321,969341),(969322,969341),(969450,969343),(969451,969344),(969452,969345),(969453,969344),(969456,969346),(969457,969347)]:
+for child,f in [(969364,969356),(969365,969342),(969488,969357),(969489,969356),(969512,969363),(969513,969342),(969320,969342),(969321,969341),(969322,969341),(969450,969343),(969451,969344),(969452,969345),(969453,969344),(969456,969346),(969457,969347)]:
     assert {'2 STAT challenged',f'1 FAMC @F{f}@'} <= set(records[f'@I{child}@'])
     assert f'1 CHIL @I{child}@' in records[f'@F{f}@']
 assert {'1 DEAT','2 DATE 9 OCT 1814','1 BURI','2 DATE 11 OCT 1814','2 SOUR @SSKG100@'} <= set(records['@I969451@'])
 assert all('1 BIRT' not in records[f'@I{i}@'] for i in [969451,969453])
-for f,year in [(969307,1795),(969308,1805),(969341,1760),(969342,1759),(969344,1734)]:
+for f,year in [(969307,1795),(969308,1805),(969341,1760),(969342,1759),(969344,1734),(969319,1802),(969354,1788),(969356,1760)]:
     assert f'2 DATE {year}' in records[f'@F{f}@']
     assert any(line.startswith('2 NOTE Mariage à confirmer') for line in records[f'@F{f}@'])
 assert {'1 HUSB @I5408@','1 WIFE @I965841@','1 CHIL @I965842@'} <= set(records['@F964278@'])
@@ -1919,6 +1921,16 @@ assert '2 STAT challenged' not in records['@I969464@']
 assert '1 CHIL @I969468@' not in records['@F969341@']
 assert {'1 CHIL @I969478@','1 CHIL @I969479@','1 CHIL @I969480@','1 CHIL @I969481@'} <= set(records['@F969312@'])
 assert all('2 DATE 28 JAN 1847' in records[f'@F{n}@'] for n in (969350,969351))
+assert {'1 HUSB @I969367@','1 WIFE @I969366@','1 CHIL @I969516@','2 DATE 13 AUG 1827'} <= set(records['@F969321@'])
+assert {'1 HUSB @I969367@','1 WIFE @I969517@','2 DATE 27 MAY 1865'} <= set(records['@F969364@'])
+assert {'2 DATE 20 JAN 1804','2 SOUR @SWHK21@'} <= set(records['@I969367@'])
+assert '2 STAT challenged' not in records['@I969496@']
+assert '1 BIRT' not in records['@I969364@']
+for child in [969510,969511]:
+    assert {'1 FAMC @F969353@','2 DATE 8 SEP 1838','2 DATE 9 SEP 1838','2 SOUR @SWHK54@'} <= set(records[f'@I{child}@'])
+assert {'1 CHIL @I969523@','1 HUSB @I969477@','1 WIFE @I969465@'} <= set(records['@F969349@'])
+assert all('2 DATE 25 NOV 1822' in records[f'@F{n}@'] for n in (969352,969366,969367))
+assert {'2 DATE 18 MAY 1830','2 DATE 21 APR 1832','2 SOUR @SWHK92@'} <= set(records['@I969516@'])
 assert '1 MARC' in records['@F969340@'] and '1 MARR Y' in records['@F969340@']
 for miner in [969430,969433]:
     assert {'2 DATE 26 MAR 1925','2 SOUR @SPXR3@'} <= set(records[f'@I{miner}@'])

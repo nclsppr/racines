@@ -160,7 +160,7 @@ for(const [id,who,parents] of [[969303,26,[969006,969300]],[969359,27,[969350,96
  assert(kinship.get(who).get(id).possible&&kinship.get(id).get(who).possible);
  assert(!P[who].father&&!P[who].mother);
  assert.deepEqual(parentsOf(id),parents);
- assert.deepEqual(levels(id,parentsOf).map(row=>row.length),id===969303?[2,4,8,4,6,4]:[2,4,8]);
+ assert.deepEqual(levels(id,parentsOf).map(row=>row.length),id===969303?[2,4,8,4,6,4]:[2,4,8,4,4,4]);
  const chart=kinzigLine(id);
  assert(chart.includes('data-center="'+id+'"'));
  const targets=[...chart.matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1]));
@@ -169,7 +169,7 @@ for(const [id,who,parents] of [[969303,26,[969006,969300]],[969359,27,[969350,96
  assert(kinWarning(familyTrail.get(id)).includes('Rose'));
  assert(bondOf(id).includes('pourrait concerner'));
 }
-for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969491)){
+for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969526)){
  assert(familyTrail.get(id).possible,'Lien à Rose à vérifier pour '+id);
  assert([...Object.values(kinSections),...Object.values(kinzigChildren)].some(ids=>ids.includes(id)),'Récit à relier pour '+id);
 }
@@ -178,8 +178,8 @@ assert.equal(kinship.get(969302).get(969304).possible,true);
 assert(kinship.get(969400).get(969413).possible);
 assert(!kinship.get(969400).get(969401).possible);
 assert.equal(relatives[969301].baptism,'21 juillet 1859');
-assert.equal(relatives[969378].baptism,'4 mars 1850');
-assert.equal(relatives[969378].born,'');
+assert.equal(relatives[969378].baptism,'5 mars 1850');
+assert.equal(relatives[969378].born,'4 mars 1850');
 assert.equal(relatives[969309].died,'');
 assert.equal(childrenOf(969362).length,13);
 assert.equal(childrenOf(969350).length,10);
@@ -197,6 +197,21 @@ assert.deepEqual(parentsOf(969468),[]);
 assert.deepEqual(parentsOf(969486),[969488,969489]);
 assert.deepEqual(parentsOf(969487),[969490,969491]);
 assert.equal(childrenOf(969456).length,6);
+assert.deepEqual(parentsOf(969365),[969452,969453]);
+assert.deepEqual(parentsOf(969513),[969452,969453]);
+assert.deepEqual(parentsOf(969523),[969477,969465]);
+assert.deepEqual(parentsOf(969484),[969512,969513]);
+assert.deepEqual(parentsOf(969516),[969367,969366]);
+assert.deepEqual(parentsOf(969496),[969492,969493]);
+assert.deepEqual(childrenOf(969486),[969483,969506,969507,969508,969509,969510,969511]);
+assert.equal(relatives[969516].baptism,'18 mai 1830');
+assert.equal(relatives[969516].died,'21 avril 1832');
+assert.equal(relatives[969510].born,'8 septembre 1838');
+assert.equal(relatives[969511].baptism,'9 septembre 1838');
+assert(!relatives[969364].born&&!disputed.has(969496));
+for(const n of [969364,969365,969488,969489,969512,969513])assert(disputed.has(n));
+assert.deepEqual([...nocesSpath().matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1])),[969513,969512,969367,969365,969364,969366]);
+assert.deepEqual([...cheminsHaigerach().matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1])),[969452,969453,969320,969318,969300,969303,969365,969362,969350,969359]);
 assert.equal(relatives[969451].died,'9 octobre 1814');
 assert(!relatives[969451].born&&!relatives[969453].born);
 assert.deepEqual(parentsOf(969457),[969474,969475]);
@@ -395,7 +410,7 @@ assert.equal((armbrusterWeddings().match(/<li>/g)||[]).length,4);
 for(const code of ['SWN17','PTR7','WAI31','PTR3'])assert(armbrusterWeddings().includes(S[code].url));
 assert.equal((wusslerBirths().match(/<li>/g)||[]).length,13);
 for(const code of ['WAI1','WAI4','WAI6','WAI10','WAI12'])assert(wusslerBirths().includes(S[code].url));
-assert(wusslerBirths().includes('Baptisé le 4 mars 1850'));
+assert(wusslerBirths().includes('<span>4 mars 1850</span>'));
 for(const code of ['JBV1','JBV2','JBV3','JBV4'])assert(breyerDecrees().includes(S[code].url));
 for(const code of ['RWG22','HSF3','HSF1','HSF5','BWJ12','HSF8','HSF10'])assert(spathFamily().includes(S[code].url));
 assert.equal((vollmerYears().match(/<li>/g)||[]).length,5);

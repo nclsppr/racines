@@ -4,6 +4,7 @@ Les familles ont leurs propres preuves. Les identifications de Georg, d’Anna e
 ses éventuelles sœurs sont des rapprochements à vérifier. Les actes de Bade et les hypothèses tirées des relevés et arbres
 distinguent les générations à confirmer. Les associations vers 26 et 27 restent conditionnelles.
 """
+HO = 'Hinterohlsbach, Bade, Allemagne'
 B = 'Berghaupten, Bade, Allemagne'
 G = 'Gengenbach, Bade, Allemagne'
 H = 'Haigerach, Bade, Allemagne'
@@ -84,12 +85,12 @@ people = [
     (969360,969316,True,'Theresia','WÜSSLER','F',('1885',B),None,'','BAW17 BAW14 BLB27','Un relevé de 1885 redonne le prénom de Theresia, porté par la fille du couple morte en 1869.'),
     (969361,969316,True,'Katharina','WÜSSLER','F',None,None,'','BAW8 BAW1','L’index suggère ce lien. La date de naissance et le rang dans la fratrie sont inconnus.'),
 
-    (969362,969319,False,'Andreas','WÜSSLER','M',None,None,'Cultivateur','BGE4 BAW15 SWN5 WAI12 AWZ43 SWN17 PTR7 WAI31 PTR3','Cultivateur à Schwärzenbach, âgé de 26 ans à son mariage. Témoin à plusieurs mariages Armbruster entre 1837 et 1846.'),
+    (969362,969319,False,'Andreas','WÜSSLER','M',None,None,'Cultivateur','BGE4 BAW15 SWN5 WAI12 AWZ43 SWN17 PTR7 WAI31 PTR3 WHK14 WHK36 WHK1','Cultivateur à Schwärzenbach, âgé de 26 ans à son mariage. Le parrain d’Helena Braun en 1830 porte son nom et celui de son père. Le relevé du baptême de 1806 concorde avec les parents mais laisse un écart sur l’âge. Témoin à plusieurs mariages Armbruster de 1837 à 1846.'),
     (969363,969320,False,'Maria Anna','ARMBRUSTER','F',None,None,'','BGE4 BAW15 SWN5 WAI12 SWN20 APR1 APR2 AWZ43','Son mariage de 1831 lui donne 22 ans. Les deux baptêmes de Peterstal en 1812 et 1816 ne concordent pas avec cet âge. Garder à part l’épouse de Jakob Späth, mariée en 1839.'),
-    (969364,None,False,'Benedikt','WÜSSLER','M',None,('10 MAR 1858',S),'Cultivateur','BGE24 BGE25 BGE4 BGE22 BGE28 BGE29','Mort à 80 ans, veuf d’Anna Maria Späth. Le registre semble lui donner le statut de Leibgedinger. Il aurait bénéficié d’une prestation à vie.'),
-    (969365,None,False,'Maria Anna','SPÄTH','F',None,('5 SEP 1823',''),'','BGE22 BGE23 BGE4 BGE24 AWZ37','Morte à 54 ans. Les deux prénoms se présentent dans les deux ordres, Maria Anna et Anna Maria. Les mariages de Magdalena et Andreas donnent le même ménage.'),
-    (969366,969319,False,'Magdalena','WÜSSLER','F',None,None,'','AWZ37 AWZ38 BGE4 SWN5 SWN1 SWN15 WAI12','Âgée de 18 ans au mariage. Elle devient la marraine de plusieurs enfants de son frère Andreas, dont deux filles qui portent son prénom.'),
-    (969367,None,False,'Johann Paul','BRAUN','M',None,None,'','AWZ37 AWZ38 WAI12','Il a 23 ans quand il épouse Magdalena en 1827. En janvier 1855, elle est nommée comme épouse de Paul Braun au baptême de Georg.'),
+    (969364,969356,True,'Benedikt','WÜSSLER','M',None,('10 MAR 1858',S),'Cultivateur','BGE24 BGE25 BGE4 BGE22 BGE28 BGE29 WHK14 WHK34 WHK35 WHK2 WHK3 WHK7 WHK61','Mort à 80 ans, veuf d’Anna Maria Späth. Le registre semble lui donner le statut de Leibgedinger, bénéficiaire d’une prestation à vie. Le baptême d’Ignatius Benedictus en 1779 conduirait à un âge inférieur. Les parents proposés reposent sur cette identification.'),
+    (969365,969342,True,'Maria Anna','SPÄTH','F',None,('5 SEP 1823',''),'','BGE22 BGE23 BGE4 BGE24 AWZ37 WHK61 WHK62 WHK63 WHK64 WHK74 WHK36 WHK37 SKG8 SKG27 SKG28 WHK67','Morte à 54 ans. Les mariages de Magdalena et Andreas donnent le même ménage. Dans le relevé de mariage de 1802, les critères Josephi Spaeth et Mariae Annae Kaufeis… orientent vers le couple de 1759. Ce rapprochement et la parenté avec la mère de Paul Braun restent à établir.'),
+    (969366,969319,False,'Magdalena','WÜSSLER','F',None,('6 JUN 1864',HO),'','AWZ37 AWZ38 BGE4 SWN5 SWN1 SWN15 WAI12 WHK14 WHK19 WHK20 WHK21 WHK23 WHK25 WHK26 WHK37 WHK43 WHK44 WHK92','Âgée de 18 ans au mariage. Marraine de plusieurs enfants de son frère Andreas, dont deux filles qui portent son prénom. En 1850, elle fait construire avec Paul la chapelle Maria Hilf de Hinterohlsbach. Le curé lui donne 55 ans à sa mort.'),
+    (969367,969362,False,'Johann Paul','BRAUN','M',('20 JAN 1804',''),None,'Cultivateur','AWZ37 AWZ38 WAI12 WHK14 WHK17 WHK19 WHK21 WHK22 WHK23 WHK25 WHK27 WHK43 WHK92','Son acte de mariage de 1827 le prénomme Johann Paul. Le couple fait don de la chapelle de sa ferme en 1852. En 1865, le prêtre note dans l’acte de remariage sa date de naissance et le nom de sa première femme, Magdalena Wüßler.'),
     (969368,None,False,'Johannes','ARMBRUSTER','M',None,None,'Cultivateur','BGE4 SWN20 WAI28 WAI29 KWA19 KWA20 PTR1','Son nom accompagne celui de Christina Boschert à la Rench puis à Mittelbach. Le veuf mort à Mittelbach le 29 mai 1850 à 70 ans pourrait être lui. L’acte ne nomme pas son épouse.'),
     (969369,None,False,'Christina','BOSCHERT','F',None,('3 JUL 1844',M),'','SWN20 SWN21 BGE4 SWN17 WAI31','À Mittelbach, son nom est écrit deux fois à l’acte de décès n° 92. L’index du mariage de son fils Joseph propose la variante Bossert.'),
 
@@ -102,11 +103,11 @@ people = [
     (969375,969317,False,'Catharina','WÜSSLER','F',('22 OCT 1843',S),None,'','SWN12 SWN13 BAW15','Née le jour des deux ans de son frère Joseph. Johannes Armbruster représente le parrain au baptême.'),
     (969376,969317,False,'Magdalena','WÜSSLER','F',('2 FEB 1845',S),None,'','SWN15 SWN16 BLB29 AWZ37','À deux heures du matin, une seconde petite Magdalena naît dans la famille. Comme sa sœur avant elle, elle a pour marraine la sœur de son père.'),
     (969377,969317,False,'Euphrosina','WÜSSLER','F',('11 NOV 1847',S),None,'','WAI1 WAI2 WAI3','L’acte commence à la page 217 et les signatures se trouvent au début de la suivante.'),
-    (969378,969317,False,'Johann Paul','WÜSSLER','M',None,None,'','WAI4 WAI5','Le 4 mars 1850 est la date du baptême. Sa naissance n’est pas datée sur cette fiche.'),
+    (969378,969317,False,'Johann Paul','WÜSSLER','M',('4 MAR 1850',S),None,'','WAI4 WAI5','Né le 4 mars à Schwärzenbach et baptisé le lendemain à deux heures et demie de l’après-midi. Son parrain est Valerius Huber et sa marraine Magdalena Wüßler, épouse de Paul Braun.'),
     (969379,969317,False,'Lorenz','WÜSSLER','M',('14 NOV 1851',S),('14 NOV 1851',S),'','WAI6 WAI7 WAI8 WAI9','Né à huit heures et demie du matin, il reçoit un baptême d’urgence à la naissance. Le curé porte sa mort à la page 529 du registre des décès.'),
     (969380,969317,False,'Jakobina','WÜSSLER','F',('27 MAY 1853',S),None,'','WAI10 WAI11 WAI14','Inscrite sous la forme Jacobina dans la table. Elle n’a pas encore un an quand sa sœur Franziska meurt.'),
     (969381,969317,False,'Georg','WÜSSLER','M',('3 JAN 1855',S),None,'','WAI12 WAI13 AWZ37','Dernier enfant retrouvé du couple. Sa tante Magdalena est encore sa marraine, près de vingt-trois ans après le baptême de Franziska.'),
-    (969382,969323,False,'Theresia','WÜSSLER','F',('15 OCT 1837',O),None,'','WAI18 WAI19 WAI16 WAI20','Deux Theresia figurent sur la même double page. Les noms des parents et le village permettent de reconnaître celle qui épouse Wilhelm en 1860.'),
+    (969382,969323,False,'Theresia','WÜSSLER','F',('15 OCT 1837',O),None,'','WAI18 WAI16 WAI20','Deux Theresia figurent sur la même double page. Les noms des parents et le village permettent de reconnaître celle qui épouse Wilhelm en 1860.'),
     (969383,None,False,'Augustin','WÜSSLER','M',None,None,'Maître cordonnier','SWN17 WAI20 WAI21 WAI18 WAI16','Âgé de 27 ans au mariage. Le jour des noces, Joseph Armbruster se marie aussi à Gengenbach.'),
     (969384,None,False,'Ursula','BAIER','F',None,None,'','SWN17 WAI20 WAI21 WAI18 WAI16','Le mariage lui donne 22 ans. En octobre de la même année, elle donne naissance à Theresia.'),
     (969385,969320,False,'Joseph','ARMBRUSTER','M',None,None,'Journalier puis cultivateur','SWN17 SWN18 SWN1 SWN12 BGE4 SWN5','Âgé de 26 ans à son mariage en 1837. Le parrain des huit premiers enfants retrouvés de Maria Anna est journalier en 1839, cultivateur en 1843.'),
@@ -169,7 +170,7 @@ unions = [
     (969316,969350,969351,'19 AUG 1867',B,'BAW13 BAW15 BAW16'),
     (969317,969362,969363,'14 FEB 1831',G,'BGE4 BAW15'),
     (969318,969400,969401,'9 JUL 1832',B,'AWZ1 AWZ2 BAW16 AWZ4'),
-    (969319,969364,969365,None,None,'BGE4 BGE22 BGE24 AWZ37'),
+    (969319,969364,969365,'1802',None,'BGE4 BGE22 BGE24 AWZ37 WHK61 WHK74 WHK36 WHK37'),
     (969320,969368,969369,None,None,'BGE4 SWN17 PTR3 WAI31 PTR7 SWN20'),
     (969321,969367,969366,'13 AUG 1827',G,'AWZ37 AWZ38'),
     (969322,969372,969382,'19 APR 1860',G,'WAI16 WAI17 WAI18 SWN9'),
@@ -204,7 +205,7 @@ order = {
 birth_refs = {
     969302:['RWG7'], 969303:['BGW1'], 969304:['VWL8','VWL6'], 969306:['VWL19'],
     969329:['HAG1'], 969333:['GWB10'], 969352:['BAW14'], 969370:['SWN5'],
-    969374:['SWN1'], 969379:['WAI6'], 969382:['WAI18'], 969404:['AWZ15'],
+    969374:['SWN1'], 969378:['WAI4'], 969379:['WAI6'], 969382:['WAI18'], 969404:['AWZ15'],
     969414:['AWZ9'], 969415:['AWZ19'], 969424:['KWA14'],
 }
 death_refs = {
@@ -244,7 +245,7 @@ events = {
     969375:[('BAPM','22 OCT 1843',G,['SWN12'])],
     969374:[('BAPM','5 MAY 1839',G,['SWN1'])],
     969376:[('BAPM','2 FEB 1845',G,['SWN15'])],
-    969378:[('BAPM','4 MAR 1850',G,['WAI4'])],
+    969378:[('BAPM','5 MAR 1850',G,['WAI4'])],
     969379:[('BAPM','14 NOV 1851',S,['WAI6'])],
     969380:[('BAPM','28 MAY 1853',G,['WAI10'])],
     969381:[('BAPM','4 JAN 1855',G,['WAI12'])],
@@ -307,8 +308,8 @@ death_refs.update({
 people.extend([
     (969450,969343,True,'Georgius','SUHM','M',None,None,'','SKG1 SKG3 SKG4 SKG19 SKG20 SKG26 SKG73 SKG11 SKG7 SKG100 WSGQ5','Le relevé du mariage de 1760 donne Georgius. Joanes Georgius dans l’arbre de Benoît Fichet. Son épouse Anna Maria et lui pourraient être les grands-parents communs de Magnus Späth et de Theresia Suhm.'),
     (969451,969344,True,'Anna Maria','KAUFFEISEN','F',None,('9 OCT 1814',S),'','SKG2 SKG31 SKG32 SKG33 SKG71 SKG73 SKG82 SKG97 SKG98 SKG95 SKG100 SKG107 SKG110 WSGQ5','Le registre de Gengenbach appelle la veuve de Georg Suhm « M. Anna Kaufeisen ». Morte à trois heures de l’après-midi à 75 ans selon le curé. Michael Suhm figure en tête des témoins. Benoît Fichet propose 1737 pour sa naissance et le 18 février 1760 pour ses noces à Gengenbach. D’autres arbres lui attribuent le baptême de 1741. Seule l’année du mariage est recoupée par les relevés. Sa sœur présumée, Maria Anna, se serait mariée un an avant elle.'),
-    (969452,969345,True,'Josephus','SPETH','M',None,None,'','SKG27 SKG29 SKG30 SKG43 SKG74 SKG8 SKG81 SKG92','La forme Speth figure dans les relevés de Gengenbach. La même famille pourrait apparaître sous les graphies Spath, Spaeth et Späth. Père possible du cultivateur Michael Späth de Haigerach.'),
-    (969453,969344,True,'Maria Anna','KAUFFEISEN','F',None,None,'','SKG28 SKG29 SKG32 SKG33 SKG71 SKG74 SKG81 SKG93 SKG97 SKG98 SKG111','Épouse de Josephus Speth. L’arbre de Benoît Fichet associe cette Maria Anna au baptême de 1741 et au mariage du 19 février 1759. Le relevé recoupe l’année du mariage. Marianne Barth rattache à ce mariage la fille née en 1737. L’identification du baptême reste à vérifier.'),
+    (969452,969345,True,'Josephus','SPETH','M',None,None,'','SKG27 SKG29 SKG30 SKG43 SKG74 SKG8 SKG81 SKG92 WHK67 WSGQ39 WHK61 WHK64 WHK74','La forme Speth figure dans les relevés de Gengenbach. La même famille pourrait apparaître sous les graphies Spath, Spaeth et Späth. Père proposé pour Michael Späth et les épouses de Lorenz Braun et de Benedikt Wüßler. Le nom du père dans le relevé de 1786 reste à vérifier.'),
+    (969453,969344,True,'Maria Anna','KAUFFEISEN','F',None,None,'','SKG28 SKG29 SKG32 SKG33 SKG71 SKG74 SKG81 SKG93 SKG97 SKG98 SKG111 WHK67 WSGQ39 WHK61 WHK64 WHK74','Épouse de Josephus Speth. L’arbre de Benoît Fichet associe cette Maria Anna au baptême de 1741 et au mariage du 19 février 1759. Le relevé recoupe l’année du mariage. Marianne Barth rattache à ce mariage la fille née en 1737. L’identification du baptême reste à vérifier.'),
     (969454,None,False,'Johannes','SUHM','M',None,None,'','SKG19 SKG20 SKG26 SKG22 SKG73 SKG85 SKG86','Joannis, dans la recherche sur le mariage de Georgius en 1760. Des arbres proposent un mariage en 1725 avec Anna Catharina Wussler. L’arbre de Benoît Fichet lui attribue les années 1703 à 1773. Le rapprochement reste à vérifier.'),
     (969455,None,False,'Catharina','WUSLER','F',None,None,'','SKG20 SKG21 SKG26 SKG22 SKG73 SKG85 SKG86','Le nom de la mère du marié de 1760 ressort sous Wusler avec un seul s. Deux arbres proposent Anna Catharina Wussler, née en 1707 et morte en 1757, à Schwärzenbach. On ignore encore si elle est apparentée aux Wüßler de la branche d’Anna.'),
     (969456,969346,True,'Laurentius','KAUFFEISEN','M',None,None,'','SKG34 SKG46 SKG47 SKG48 SKG49 SKG71 SKG28 SKG31 SKG94 SKG109','Laurenty dans l’arbre de Benoît Fichet, qui le fait vivre du 31 juillet 1697 au 27 novembre 1763. Le mariage de 1734 à Gengenbach concorde avec le prénom de Christina et les noms de ses deux parents. Les dates précises restent à contrôler.'),
@@ -333,7 +334,7 @@ people.extend([
     (969462,969341,True,'Maria Anna Helena','SUHM','F',None,None,'','SKG17 SKG38 SKG73','L’arbre de Benoît Fichet la place en 1761, l’année qui suit le mariage présumé de ses parents.'),
     (969463,969341,True,'Maria Agatha','SUHM','F',None,None,'','SKG17 SKG38 SKG73','Dans l’arbre de Benoît Fichet, elle vient après Maria Anna Helena, en 1763. Les baptêmes des deux sœurs restent à retrouver.'),
     (969464,969341,False,'Lorenz','SUHM','M',None,('5 JAN 1824',S),'','WSGQ5 WSGQ6 WSGQ7 SKG17 SKG38 SKG73 SKG100','À son décès, le curé nomme son père Georg et sa mère M. Anna Kaufeisen. Il lui donne 60 ans. Laurentius dans l’arbre de Benoît Fichet, né selon lui le 26 juillet 1765. Cette date donnerait 58 ans révolus.'),
-    (969465,969341,True,'Walburga','SUHM','F',('28 APR 1776',''),('25 APR 1847',O),'','WSGQ8 WSGQ9 SKG14 SKG17 SKG38 SKG39 SKG73','À Ohlsbach, le décès de la veuve de Martin Horn donne aussi sa date de naissance. Le mariage d’une Walburga ressort dans les relevés avec les critères Georgii et Kaufeisen. Ses parents restent à confirmer.'),
+    (969465,969341,True,'Walburga','SUHM','F',('28 APR 1776',''),('25 APR 1847',O),'','WSGQ8 WSGQ9 WHK80 WHK81 SKG14 SKG17 SKG38 SKG39 SKG73','À Ohlsbach, le décès de la veuve de Martin Horn donne aussi sa date de naissance. Le mariage d’une Walburga ressort dans les relevés avec les critères Georgii et Kaufeisen. Ses parents restent à confirmer.'),
     (969466,969341,True,'Maria Magdalena','SUHM','F',None,None,'','SKG17 SKG38 SKG73','L’arbre de Benoît Fichet la place en 1778 après Walburga. Filiation et année à vérifier.'),
     (969467,969341,True,'Josephus Benedictus','SUHM','M',None,None,'','SKG17 SKG38 SKG73','L’arbre de Benoît Fichet le situe en 1781. Un autre enfant y porte le second prénom Benedictus trois ans plus tard.'),
     (969468,None,False,'Franciscus Benedictus','SUHM','M',None,None,'','WSGQ10 SKG112 WSGQ48 SKG17 SKG38 SKG73','Renvoi à une identification possible. Benoît Fichet donne à Franciscus Benedictus les mêmes jours de naissance et de décès que ceux de Michael Suhm. L’acte de décès nomme uniquement Michael. Les deux mentions ne sont plus comptées comme deux enfants de Georg et Anna.'),
@@ -358,30 +359,30 @@ events[969451]=[('BURI','11 OCT 1814',G,['SKG100'])]
 # nomme expressément les parents. Pour les deux Michael le lien reste indirect.
 people.extend([
     (969476,None,False,'Cäcilia','ARMBRUSTER','F',None,None,'','WAI31 WSGQ4 WSGQ1','Déjà veuve, elle épouse Michael Späth le 2 décembre 1844 à Gengenbach. Son nom est repris dans l’acte de décès de Michael en janvier 1850. Le registre de mariage la dit née en 1798.'),
-    (969477,None,False,'Martin','HORN','M',None,('BEF 25 APR 1847',''),'','WSGQ8 WSGQ9','Walburga Suhm est déjà sa veuve à sa mort à Ohlsbach.'),
+    (969477,None,False,'Martin','HORN','M',None,('BEF 25 APR 1847',''),'','WSGQ8 WSGQ9 WHK80 WHK81','Walburga Suhm est déjà sa veuve à sa mort à Ohlsbach.'),
     (969478,969312,False,'Georg','SUHM','M',('24 APR 1823',R),None,'Cultivateur','WSGQ13 WSGQ14 WSGQ23 WSGQ24','Le registre reprend sa date de naissance le jour de son mariage avec Cunegund Braun. Sa sœur Magdalena se marie juste après lui, sur la même page.'),
     (969479,969312,False,'M. Anna','SUHM','F',('28 MAY 1824',S),('13 JUN 1824',S),'','WSGQ15 WSGQ16 WSGQ21 WSGQ6','Baptisée le lendemain de sa naissance, elle meurt le 13 juin à six heures du matin, à seize jours. Le registre de décès précise la fonction de son père à Reichenbach.'),
     (969480,969312,False,'Joseph','SUHM','M',('3 MAY 1825',S),None,'','WSGQ17 WSGQ18','Josef dans la table. À son baptême le 4 mai, il a pour parrain Martin Bruder et pour marraine Jakobina Späth, de Haigerach.'),
     (969481,969312,False,'Magdalena','SUHM','F',('17 JUL 1826',R),None,'','WSGQ19 WSGQ20 WSGQ23 WSGQ24','Fille de Kreszentia Späth. Son père Michael avait perdu sa première épouse, elle aussi appelée Magdalena, sept ans avant la naissance de la petite fille. En 1847, Magnus Späth figure parmi ses témoins.'),
-    (969482,969352,False,'Cunegund','BRAUN','F',('27 FEB 1823',''),None,'','WSGQ23 WSGQ24','L’acte du 28 janvier 1847 donne le jour de sa naissance. La table de l’année mentionne aussi une Magdalena Braun mariée à un Georg Suhm sur une autre page.'),
+    (969482,969352,False,'Cunegund','BRAUN','F',('27 FEB 1823',HO),None,'','WHK85 WSGQ23 WSGQ24 WHK80','Le baptême la nomme Cunigunda. Au mariage de janvier 1847, elle est inscrite sous la forme Cunegund. Le jour de naissance et les noms de ses deux parents concordent.'),
     (969483,969353,False,'Heinrich','WÜSSLER','M',('13 DEC 1821',S),None,'Cultivateur','WSGQ25 WSGQ26 WSGQ23 WSGQ24 BLB36 BLB37 WSGQ55','Le jour de naissance se lit plus facilement au mariage qu’au baptême. Georg Wüßler de Mittelbach est présent aux deux occasions. Heinrich épouse Magdalena Suhm le jour où Georg, le frère de Magdalena, épouse Cunegund Braun.'),
-    (969484,None,False,'Johann','BRAUN','M',None,None,'Cultivateur','WSGQ23','Cultivateur d’Ohlsbach cité au mariage de sa fille Cunegund.'),
-    (969485,None,False,'Franziska','HURST','F',None,None,'','WSGQ23','Son nom figure avec celui de Johann Braun au mariage de Cunegund, à Gengenbach en 1847.'),
-    (969486,969354,False,'Jakob','WÜSSLER','M',None,('15 JUN 1867',S),'Cultivateur','BLB36 BLB37 BLB38 BLB39 BLB40 WSGQ25 WSGQ23 WSGQ30 WSGQ54 WSGQ55','Époux d’Anastasia, père de Heinrich. Le cultivateur du même nom qui déclare un vol de toile en 1826 habite le même hameau.'),
-    (969487,969355,False,'Anastasia','MAILE','F',None,None,'','BLB36 BLB37 BLB38 WSGQ25 WSGQ23 WSGQ54 WSGQ55','Anastasia Maile dans le relevé de naissance de son fils Heinrich en 1821. Le nom est aussi lisible au mariage de Heinrich et au décès de Jakob en 1867.'),
+    (969484,969362,False,'Johann','BRAUN','M',None,None,'Cultivateur','WSGQ23 WHK80 WHK82 WHK85 WHK90','Fils de Lorenz Braun et de Magdalena Späth. Son acte de mariage, au nom de Johannes, figure entre ceux de ses frères Andreas et Benedikt le 25 novembre 1822.'),
+    (969485,None,False,'Franziska','HURST','F',None,None,'','WSGQ23 WHK80 WHK85 WHK90','Épouse de Johann Braun en novembre 1822. Les registres la nomment au baptême de sa fille en 1823, puis au mariage de celle-ci en 1847.'),
+    (969486,969354,False,'Jakob','WÜSSLER','M',None,('15 JUN 1867',S),'Cultivateur','BLB36 BLB37 BLB38 BLB39 BLB40 WSGQ25 WSGQ23 WSGQ30 WSGQ54 WSGQ55 WHK68 WHK70 WHK46 WHK48 WHK50 SWN3 WHK54','Époux d’Anastasia, père de Heinrich. Le cultivateur du même nom qui déclare un vol de toile en 1826 habite le même hameau.'),
+    (969487,969355,False,'Anastasia','MAILE','F',None,None,'','BLB36 BLB37 BLB38 WSGQ25 WSGQ23 WSGQ54 WSGQ55 WHK46 WHK48 WHK50 SWN3 WHK54','Anastasia Maile dans le relevé de naissance de son fils Heinrich en 1821. Le nom est aussi lisible au mariage de Heinrich et au décès de Jakob en 1867.'),
     (969490,None,False,'Joseph','MAILE','M',None,None,'','BLB36 BLB37 WSGQ54','Père d’Anastasia selon son mariage à Gengenbach. Son nom est transcrit ici comme celui de sa fille dans le relevé de 1821.'),
     (969491,None,False,'Catharina','ARMBRUSTER','F',None,None,'','BLB36 BLB37','Mère d’Anastasia Maile. Le nom de famille est à lire sur la page qui suit le début de l’acte de mariage.'),
-    (969488,None,False,'Heinrich','WÜSSLER','M',None,('5 SEP 1827',S),'Cultivateur','BLB37 WSGQ25 WSGQ60 WSGQ61 WSGQ58 WSGQ64','Père de Jakob d’après le mariage de 1821. Le fils de Jakob, né en décembre de la même année, porte aussi le prénom Heinrich.'),
-    (969489,None,False,'Agatha','WÜSSLER','F',None,('5 MAR 1838',S),'','BLB37 WSGQ25 WSGQ58 WSGQ59 WSGQ60 WSGQ62 WSGQ63','Veuve de Heinrich, elle meurt à 75 ans. Jakob Wüßler est témoin. Il porte le nom de son fils. Une Agatha Wüßler, fille célibataire de Heinrich, est présente au baptême du petit-fils. Ce sont deux mentions à distinguer.'),
+    (969488,969357,True,'Heinrich','WÜSSLER','M',None,('5 SEP 1827',S),'Cultivateur','BLB37 WSGQ25 WSGQ60 WSGQ61 WSGQ58 WSGQ64 WHK30 WHK11 WHK56','Père de Jakob, de Magdalena et de M. Agatha. L’âge au décès, 68 ans, cadre mal avec la naissance en 1761 proposée dans un arbre. La piste Mathias Wüßler et Susanna Bayer vient aussi du relevé de mariage de 1788.'),
+    (969489,969356,True,'Agatha','WÜSSLER','F',None,('5 MAR 1838',S),'','BLB37 WSGQ25 WSGQ58 WSGQ59 WSGQ60 WSGQ62 WSGQ63 WHK29 WHK31 WHK7 WHK11 WHK56','Veuve de Heinrich, elle meurt à 75 ans. Jakob Wüßler est témoin. Une fille porte son prénom, M. Agatha, mariée en 1823. Les noms de parents proposés dans un arbre concordent avec les critères de recherche du mariage de 1788.'),
 ])
 unions.extend([
     (969348,969320,969476,'2 DEC 1844',G,'WAI31 WSGQ4 WSGQ1 RWG25 RWG26'),
     (969349,969477,969465,None,None,'WSGQ8 WSGQ9'),
     (969350,969478,969482,'28 JAN 1847',G,'WSGQ23 WSGQ24 WSGQ13'),
     (969351,969483,969481,'28 JAN 1847',G,'WSGQ23 WSGQ24 WSGQ19 WSGQ25'),
-    (969352,969484,969485,None,None,'WSGQ23'),
+    (969352,969484,969485,'25 NOV 1822',G,'WHK80 WHK82 WHK90 WHK85 WSGQ23'),
     (969353,969486,969487,'19 FEB 1821',G,'BLB36 BLB37 WSGQ25 WSGQ54 BLB38'),
-    (969354,969488,969489,None,None,'BLB37 WSGQ60 WSGQ58'),
+    (969354,969488,969489,'1788',None,'BLB37 WSGQ60 WSGQ58 WHK29 WHK30'),
     (969355,969490,969491,None,None,'BLB37'),
 ])
 relations.append((969468,969322,'Identité possible','Identité possible','WSGQ10 WSGQ12 WSGQ48 SKG112'))
@@ -407,3 +408,108 @@ events.update({
     969486:[('BURI','17 JUN 1867',G,['BLB38'])],
 })
 
+
+# Deux familles Wüßler liées par les parrainages de Schwärzenbach.
+# En 1811, les parents de la mariée sont nommés. Le rapprochement avec
+# Agatha et Benedikt s’appuie encore sur les relevés des XVIIIe et XIXe siècles.
+PF = 'Pfaffenbach, Bade, Allemagne'
+people.extend([
+    (969492,None,False,'Michael','WÜSSLER','M',None,None,'Cultivateur','WHK7 WHK8 WHK32 WHK33 WHK4 WHK29 WHK34 WSGQ63','Cultivateur à Schwärzenbach. En 1811, il assiste au mariage de sa fille Anna Maria avec Georg Späth. Les relevés et les arbres suggèrent aussi les prénoms Joannes Michael, ainsi que deux autres enfants, Agatha et Benedikt.'),
+    (969493,None,False,'Magdalena','OEHLER','F',None,None,'','WHK7 WHK8 WHK33 WHK32 WHK5 WHK29 WHK34 WHK35 WSGQ63','Le mariage de sa fille Anna Maria en 1811 donne le nom Oehler. Le nom de la mère au baptême de 1779 répond à la graphie Ohler. Le rapprochement avec la Maria Magdalena que Michel Bolam-Schwering fait venir de Pfaffenbach reste à vérifier.'),
+    (969494,None,False,'Mathias','WÜSSLER','M',None,None,'','WHK30 WSGQ64 BLB37 WSGQ60','Père possible de Heinrich, qui meurt en 1827 à Schwärzenbach. Le prénom Mathiae est un critère du relevé de mariage de 1788.'),
+    (969495,None,False,'Susanna','BAYER','F',None,None,'','WHK30 WSGQ64 BLB37 WSGQ60','La notice de Heinrich la nomme Suzanna. La recherche du mariage de 1788 avec Susannae Bayer aboutit. Le baptême du fils reste à retrouver.'),
+    (969496,969356,False,'Anna Maria','WÜSSLER','F',None,('16 JAN 1835',M),'','WHK7 WHK8 WHK9 WHK10 WHK6','En 1811, son père Michael et son beau-père Philipp sont tous deux témoins. Elle meurt à Mittelbach à 58 ans. Le jour de naissance proposé en mars 1777 reste à contrôler.'),
+    (969497,969358,False,'Georg','SPÄTH','M',None,None,'','WHK7 WHK8 WHK9 WHK13','De la famille de Philipp Späth à Mittelbach. Son épouse et sa mère portent le même nom de famille, Wüßler.'),
+    (969498,None,False,'Philipp','SPÄTH','M',None,None,'Cultivateur','WHK7 WHK8 WHK13','À Mittelbach, père de Georg et témoin à son mariage le 29 avril 1811.'),
+    (969499,None,False,'Magdalena','WÜSSLER','F',None,('16 NOV 1817',''),'','WHK13 WHK12 WHK7','La femme de Philipp Späth meurt à 57 ans. Dans la même table figure une jeune fille du même nom, âgée de 18 ans.'),
+    (969500,969354,False,'Magdalena','WÜSSLER','F',None,('30 SEP 1817',S),'','WHK11 WHK12 BLB37 WSGQ58 WSGQ60','Fille de Heinrich et d’Agatha. Son acte de décès lui donne 18 ans et identifie ses deux parents.'),
+    (969501,969354,False,'M. Agatha','WÜSSLER','F',None,None,'','WHK56 WHK58 WHK59 WHK46 WHK54 WSGQ25 BLB37','Sœur de Jakob. Le 10 février 1823, elle épouse Alois de Pfaffenbach. Dès le mois de mars, une Agatha, femme d’Alois, figure au baptême de Franziska, fille de Jakob.'),
+    (969502,969360,False,'Alois','FIEẞT','M',None,None,'Cultivateur','WHK56 WHK57 WHK59 WHK60 WHK54 WHK101','Cultivateur à Pfaffenbach. La lecture du nom reste à vérifier entre Fießt et ses variantes. Son prénom s’écrit aussi Aloisius.'),
+    (969503,None,False,'Mathias','FIEẞT','M',None,None,'','WHK56 WHK57','Père d’Alois, déjà décédé lors des noces du 10 février 1823. Graphie du patronyme à vérifier.'),
+    (969504,None,False,'Luitgard','WÜSSLER','F',None,None,'','WHK56 WHK57','Le mariage du 10 février 1823 la nomme comme mère du marié, Alois. Sa belle-fille M. Agatha porte aussi le nom Wüßler.'),
+    (969505,969361,False,'Paul','FIEẞT','M',('25 JAN 1824',PF),None,'','WHK59 WHK60 WHK56','Né à neuf heures du matin, baptisé le même jour. Le registre donne le prénom de son père sous la forme Aloisius. L’orthographe du nom reste à préciser.'),
+    (969506,969353,False,'Franziska','WÜSSLER','F',('10 MAR 1823',S),None,'','WHK46 WHK47 WHK56 WSGQ57','Le registre nomme Georg Wüßler de Mittelbach et Agatha Wüßler de Pfaffenbach à son baptême.'),
+    (969507,969353,False,'Theresia','WÜSSLER','F',('20 AUG 1833',S),None,'','WHK48 SWN8 WSGQ57','Née à six heures du matin à Schwärzenbach. Le même jour, Georg et Agatha Wüßler figurent au baptême.'),
+    (969508,969353,False,'Euphrosina','WÜSSLER','F',('10 MAR 1835',S),('10 MAR 1835',S),'','WHK50 WHK53 WHK52 WHK10 WHK51','La sage-femme la baptise à la maison. Le registre de décès lui donne un quart d’heure de vie. Une autre enfant du même nom était née à Mittelbach en février.'),
+    (969509,969353,False,'Magdalena','WÜSSLER','F',('21 APR 1836',S),('20 MAY 1836',S),'','SWN3 SWN4 SWN19 WSGQ57','Baptisée le 22 avril, elle meurt le 20 mai. Dans le même hameau, les deux filles prénommées Magdalena nées en 1839 et 1845 sont les enfants d’Andreas et de Maria Anna.'),
+    (969510,969353,False,'Carolina','WÜSSLER','F',('8 SEP 1838',S),None,'','WHK54 WAI19 WHK55','Première nommée dans l’acte des jumeaux. Le 9 septembre, les noms de ses parrain et marraine précèdent ceux des parrain et marraine de son frère Andreas.'),
+    (969511,969353,False,'Andreas','WÜSSLER','M',('8 SEP 1838',S),None,'','WHK54 WAI19 WHK55 WHK56','Jumeau de Carolina. Georg Wüßler de Mittelbach est son parrain, Agatha Wüßler de Pfaffenbach sa marraine. Un autre Andreas figure trois pages plus loin.'),
+    (969512,969363,True,'Lorenz','BRAUN','M',None,('1 JUL 1827',HO),'Cultivateur','WHK17 WHK18 WHK16 WHK84 WHK80 AWZ37 WHK23 WHK24 WHK38 WHK39','Père de Johann Paul. Veuf de Magdalena Späth, il meurt à 69 ans, six semaines avant les noces de son fils. Les noms de ses propres parents proviennent de l’étude de la chapelle et du relevé de 1786.'),
+    (969513,969342,True,'Magdalena','SPÄTH','F',None,('23 APR 1825',HO),'','WHK16 WHK17 AWZ37 WHK23 WHK24 WHK39 WHK28 WHK67 WHK66 WSGQ39 WHK40','Épouse de Lorenz, morte à 63 ans. Kilian Derdau la fait venir de Haigerach. La filiation proposée par Astrid Kuckartz reste à vérifier. Un autre arbre situe son baptême à Bönnigheim. La dispense de son fils ne précise pas le lien avec Maria Anna Späth.'),
+    (969514,None,False,'Lorenz','BRAUN','M',None,None,'','WHK23 WHK24 WHK38','Père possible du Lorenz Braun qui épouse Magdalena Späth en 1786. La famille de Hinterohlsbach donne le même prénom à deux générations.'),
+    (969515,None,False,'Eva','MARX','F',None,None,'','WHK23 WHK24 WHK38','L’étude de la chapelle la donne comme mère de Lorenz Braun, marié en 1786. Le critère Evae Marx concorde avec le relevé.'),
+    (969516,969321,False,'Helena','BRAUN','F',('18 MAY 1830',O),('21 APR 1832',HO),'','WHK14 WHK15 WHK23 BGE4 AWZ37 WHK92 WHK93 WHK78','Au baptême, le curé note le nom du père de son parrain. Andreas Wüßler est le fils célibataire de Benedikt. Helena meurt à Hinterohlsbach quelques semaines avant ses deux ans.'),
+    (969517,None,False,'Katharina','NOCK','F',None,None,'','WHK21 WHK22 WHK23','Originaire d’Oberharmersbach. Dans l’acte de 1865, le prêtre écrit Nock dans la marge et dans le corps du texte. Le marié est veuf de Magdalena Wüßler.'),
+])
+unions.extend([
+    (969356,969492,969493,'1760',G,'WHK32 WHK33 WHK7 WHK4 WHK5'),
+    (969357,969494,969495,None,None,'WHK30 WSGQ64'),
+    (969358,969498,969499,None,None,'WHK7 WHK13'),
+    (969359,969497,969496,'29 APR 1811',G,'WHK7 WHK8 WHK9'),
+    (969360,969503,969504,None,None,'WHK56 WHK57'),
+    (969361,969502,969501,'10 FEB 1823',G,'WHK56 WHK57 WHK58'),
+    (969362,969512,969513,'16 JAN 1786',G,'WHK23 WHK24 WHK38 WHK39 WHK28 WHK67 WHK66 WSGQ39 WHK40 AWZ37'),
+    (969363,969514,969515,None,None,'WHK23 WHK24 WHK38'),
+    (969364,969367,969517,'27 MAY 1865',G,'WHK21 WHK22 WHK19'),
+])
+order[969353]=[969483,969506,969507,969508,969509,969510,969511]
+order[969356]=[969489,969496,969364]
+birth_refs.update({
+    969367:['WHK21'], 969505:['WHK59','WHK60'], 969506:['WHK46','WHK47'],
+    969507:['WHK48','SWN8'], 969508:['WHK50','WHK52'], 969509:['SWN3','SWN4'],
+    969510:['WHK54','WAI19'], 969511:['WHK54','WAI19'], 969516:['WHK14','WHK15'],
+})
+death_refs.update({
+    969366:['WHK19','WHK20'], 969496:['WHK9','WHK10'], 969499:['WHK13','WHK12'],
+    969500:['WHK11','WHK12'], 969508:['WHK53','WHK10'], 969509:['SWN19'],
+    969512:['WHK17','WHK18'], 969513:['WHK16'],
+})
+events.update({
+    969366:[('BURI','9 JUN 1864',G,['WHK19'])],
+    969499:[('BURI','17 NOV 1817',G,['WHK13'])],
+    969500:[('BURI','2 OCT 1817',G,['WHK11'])],
+    969505:[('BAPM','25 JAN 1824',G,['WHK59'])],
+    969506:[('BAPM','10 MAR 1823',G,['WHK46'])],
+    969507:[('BAPM','20 AUG 1833',G,['WHK48'])],
+    969508:[('BAPM','10 MAR 1835',S,['WHK50']),('BURI','12 MAR 1835',G,['WHK53'])],
+    969509:[('BAPM','22 APR 1836',G,['SWN3'])],
+    969510:[('BAPM','9 SEP 1838',G,['WHK54'])],
+    969511:[('BAPM','9 SEP 1838',G,['WHK54'])],
+    969512:[('BURI','3 JUL 1827',G,['WHK18'])],
+    969513:[('BURI','25 APR 1825',G,['WHK16'])],
+})
+
+# Frères de Paul mariés en 1822, dont le père de la mariée de janvier 1847.
+people.extend([
+    (969518,969362,False,'Valentin','BRAUN','M',None,None,'','WHK84 WHK82 WHK83 WHK88 WHK76','Le 22 janvier 1822, il épouse Katharina Lehmann. C’est le premier des quatre fils de Lorenz et de Magdalena Späth à se marier dans ce registre cette année-là.'),
+    (969519,None,False,'Katharina','LEHMANN','F',None,None,'','WHK84 WHK83 WHK88','Le mariage avec Valentin Braun est le deuxième acte de l’année 1822. À la lettre L, la table renvoie à la première page.'),
+    (969520,969362,False,'Andreas','BRAUN','M',None,None,'Maître charron','WHK80 WHK82 WHK91 WHK76','Le prêtre le dit Wagnermeister. Le 25 novembre 1822, il ouvre la série des trois mariages de frères à Gengenbach. Son épouse Euphrosina est veuve.'),
+    (969521,None,False,'Euphrosina','FALK','F',None,None,'','WHK80 WHK82 WHK91 WHK103','Veuve lors de son mariage avec Andreas Braun en 1822. Les recherches au nom d’Andreas confirment la lecture Euphrosina Falk.'),
+    (969522,969362,False,'Benedikt','BRAUN','M',None,('13 JAN 1861',O),'Maître cordonnier','WHK80 WHK81 WHK82 WHK89 WHK76 WHK94 WHK95 WHK96 WHK97 WHK98 WHK99','Dernier des trois mariages de frères du 25 novembre 1822. Au mariage, il est prénommé Benedikt. Les actes des enfants et les deux décès donnent Joseph. Même épouse, même village et même métier. Christopher Braun réunit ces prénoms sous la forme Joseph Benedikt.'),
+    (969523,969349,False,'Theresia','HORN','F',None,('7 MAY 1861',O),'','WHK80 WHK81 WHK83 WHK89 WHK104 WSGQ8 WHK94 WHK95 WHK96 WHK97 WHK98','Son mariage de 1822 nomme Martin Horn et Walburga Suhm. À Ohlsbach, le registre la dit veuve de Joseph Braun et lui donne 62 ans. Son mari est mort en janvier de la même année.'),
+])
+unions.extend([
+    (969365,969518,969519,'22 JAN 1822',G,'WHK84 WHK82 WHK83 WHK88'),
+    (969366,969520,969521,'25 NOV 1822',G,'WHK80 WHK82 WHK91 WHK103'),
+    (969367,969522,969523,'25 NOV 1822',G,'WHK80 WHK81 WHK82 WHK83 WHK89'),
+])
+birth_refs[969482]=['WHK85','WSGQ23']
+events[969482]=[('BAPM','27 FEB 1823',G,['WHK85'])]
+
+people.extend([
+    (969524,969367,False,'Jakob','BRAUN','M',('10 JUL 1823',O),None,'','WHK96 WHK80 WHK94','Inscrit le lendemain de sa naissance à Ohlsbach. Son père, le maître cordonnier, est désigné ici par le prénom Joseph.'),
+    (969525,969367,False,'Valentin','BRAUN','M',('9 FEB 1825',O),None,'','WHK97 WHK80 WHK94','Né et baptisé le même jour. Le registre mentionne son père Joseph Braun et sa mère Theresia Horn. Le frère du marié de 1822 porte déjà le prénom Valentin.'),
+    (969526,969367,False,'Wendelin','BRAUN','M',('20 OCT 1838',O),None,'','WHK98 WHK80 WHK94 AWZ37','Paul Braun, cultivateur de Hinterohlsbach, le tient sur les fonts. Le mari de Magdalena Wüßler porte ce nom et habite ce hameau.'),
+])
+birth_refs.update({969524:['WHK96'],969525:['WHK97'],969526:['WHK98']})
+death_refs.update({969516:['WHK92','WHK93'],969522:['WHK94','WHK99'],969523:['WHK95']})
+events.update({
+    969516:[('BAPM','18 MAY 1830',G,['WHK14']),('BURI','23 APR 1832',G,['WHK92'])],
+    969522:[('BURI','15 JAN 1861',G,['WHK94'])],
+    969523:[('BURI','9 MAY 1861',G,['WHK95'])],
+    969524:[('BAPM','11 JUL 1823',G,['WHK96'])],
+    969525:[('BAPM','9 FEB 1825',G,['WHK97'])],
+    969526:[('BAPM','20 OCT 1838',G,['WHK98'])],
+})
+
+order[969342]=[969513,969365,969320]

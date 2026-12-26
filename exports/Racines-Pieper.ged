@@ -62945,9 +62945,13 @@
 2 SOUR @SPTR7@
 2 SOUR @SWAI31@
 2 SOUR @SPTR3@
+2 SOUR @SWHK14@
+2 SOUR @SWHK36@
+2 SOUR @SWHK1@
 1 FAMC @F969319@
 1 FAMS @F969317@
-1 NOTE Cultivateur à Schwärzenbach, âgé de 26 ans à son mariage. Témoin à plusieurs mariages Armbruster entre 1837 et 1846.
+1 NOTE Cultivateur à Schwärzenbach, âgé de 26 ans à son mariage. Le parrain d’Helena Braun en 1830 porte son nom et celui de son père. Le relevé du baptême de 1806 concorde avec les parents mais laisse un écart sur l’âge. Témoi
+2 CONC n à plusieurs mariages Armbruster de 1837 à 1846.
 1 SOUR @SBGE4@
 1 SOUR @SBAW15@
 1 SOUR @SSWN5@
@@ -62957,6 +62961,9 @@
 1 SOUR @SPTR7@
 1 SOUR @SWAI31@
 1 SOUR @SPTR3@
+1 SOUR @SWHK14@
+1 SOUR @SWHK36@
+1 SOUR @SWHK1@
 0 @I969363@ INDI
 1 NAME Maria Anna /ARMBRUSTER/
 2 GIVN Maria Anna
@@ -62987,6 +62994,13 @@
 2 SOUR @SBGE22@
 2 SOUR @SBGE28@
 2 SOUR @SBGE29@
+2 SOUR @SWHK14@
+2 SOUR @SWHK34@
+2 SOUR @SWHK35@
+2 SOUR @SWHK2@
+2 SOUR @SWHK3@
+2 SOUR @SWHK7@
+2 SOUR @SWHK61@
 1 OCCU Cultivateur
 2 SOUR @SBGE24@
 2 SOUR @SBGE25@
@@ -62994,18 +63008,35 @@
 2 SOUR @SBGE22@
 2 SOUR @SBGE28@
 2 SOUR @SBGE29@
+2 SOUR @SWHK14@
+2 SOUR @SWHK34@
+2 SOUR @SWHK35@
+2 SOUR @SWHK2@
+2 SOUR @SWHK3@
+2 SOUR @SWHK7@
+2 SOUR @SWHK61@
 1 BURI
 2 DATE 13 MAR 1858
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SBGE24@
+1 FAMC @F969356@
+2 STAT challenged
 1 FAMS @F969319@
-1 NOTE Mort à 80 ans, veuf d’Anna Maria Späth. Le registre semble lui donner le statut de Leibgedinger. Il aurait bénéficié d’une prestation à vie.
+1 NOTE Mort à 80 ans, veuf d’Anna Maria Späth. Le registre semble lui donner le statut de Leibgedinger, bénéficiaire d’une prestation à vie. Le baptême d’Ignatius Benedictus en 1779 conduirait à un âge inférieur. Les parents prop
+2 CONC osés reposent sur cette identification.
 1 SOUR @SBGE24@
 1 SOUR @SBGE25@
 1 SOUR @SBGE4@
 1 SOUR @SBGE22@
 1 SOUR @SBGE28@
 1 SOUR @SBGE29@
+1 SOUR @SWHK14@
+1 SOUR @SWHK34@
+1 SOUR @SWHK35@
+1 SOUR @SWHK2@
+1 SOUR @SWHK3@
+1 SOUR @SWHK7@
+1 SOUR @SWHK61@
 0 @I969365@ INDI
 1 NAME Maria Anna /SPÄTH/
 2 GIVN Maria Anna
@@ -63018,25 +63049,60 @@
 2 SOUR @SBGE4@
 2 SOUR @SBGE24@
 2 SOUR @SAWZ37@
+2 SOUR @SWHK61@
+2 SOUR @SWHK62@
+2 SOUR @SWHK63@
+2 SOUR @SWHK64@
+2 SOUR @SWHK74@
+2 SOUR @SWHK36@
+2 SOUR @SWHK37@
+2 SOUR @SSKG8@
+2 SOUR @SSKG27@
+2 SOUR @SSKG28@
+2 SOUR @SWHK67@
 1 BURI
 2 DATE 7 SEP 1823
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SBGE22@
+1 FAMC @F969342@
+2 STAT challenged
 1 FAMS @F969319@
-1 NOTE Morte à 54 ans. Les deux prénoms se présentent dans les deux ordres, Maria Anna et Anna Maria. Les mariages de Magdalena et Andreas donnent le même ménage.
+1 NOTE Morte à 54 ans. Les mariages de Magdalena et Andreas donnent le même ménage. Dans le relevé de mariage de 1802, les critères Josephi Spaeth et Mariae Annae Kaufeis… orientent vers le couple de 1759. Ce rapprochement et la parent
+2 CONC é avec la mère de Paul Braun restent à établir.
 1 SOUR @SBGE22@
 1 SOUR @SBGE23@
 1 SOUR @SBGE4@
 1 SOUR @SBGE24@
 1 SOUR @SAWZ37@
+1 SOUR @SWHK61@
+1 SOUR @SWHK62@
+1 SOUR @SWHK63@
+1 SOUR @SWHK64@
+1 SOUR @SWHK74@
+1 SOUR @SWHK36@
+1 SOUR @SWHK37@
+1 SOUR @SSKG8@
+1 SOUR @SSKG27@
+1 SOUR @SSKG28@
+1 SOUR @SWHK67@
 0 @I969366@ INDI
 1 NAME Magdalena /WÜSSLER/
 2 GIVN Magdalena
 2 SURN WÜSSLER
 1 SEX F
+1 DEAT
+2 DATE 6 JUN 1864
+2 PLAC Hinterohlsbach, Bade, Allemagne
+2 SOUR @SWHK19@
+2 SOUR @SWHK20@
+1 BURI
+2 DATE 9 JUN 1864
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK19@
 1 FAMC @F969319@
 1 FAMS @F969321@
-1 NOTE Âgée de 18 ans au mariage. Elle devient la marraine de plusieurs enfants de son frère Andreas, dont deux filles qui portent son prénom.
+1 NOTE Âgée de 18 ans au mariage. Marraine de plusieurs enfants de son frère Andreas, dont deux filles qui portent son prénom. En 1850, elle fait construire avec Paul la chapelle Maria Hilf de Hinterohlsbach. Le curé lui donne 55 ans à s
+2 CONC a mort.
 1 SOUR @SAWZ37@
 1 SOUR @SAWZ38@
 1 SOUR @SBGE4@
@@ -63044,16 +63110,56 @@
 1 SOUR @SSWN1@
 1 SOUR @SSWN15@
 1 SOUR @SWAI12@
+1 SOUR @SWHK14@
+1 SOUR @SWHK19@
+1 SOUR @SWHK20@
+1 SOUR @SWHK21@
+1 SOUR @SWHK23@
+1 SOUR @SWHK25@
+1 SOUR @SWHK26@
+1 SOUR @SWHK37@
+1 SOUR @SWHK43@
+1 SOUR @SWHK44@
+1 SOUR @SWHK92@
 0 @I969367@ INDI
 1 NAME Johann Paul /BRAUN/
 2 GIVN Johann Paul
 2 SURN BRAUN
 1 SEX M
+1 BIRT
+2 DATE 20 JAN 1804
+2 SOUR @SWHK21@
+1 OCCU Cultivateur
+2 SOUR @SAWZ37@
+2 SOUR @SAWZ38@
+2 SOUR @SWAI12@
+2 SOUR @SWHK14@
+2 SOUR @SWHK17@
+2 SOUR @SWHK19@
+2 SOUR @SWHK21@
+2 SOUR @SWHK22@
+2 SOUR @SWHK23@
+2 SOUR @SWHK25@
+2 SOUR @SWHK27@
+2 SOUR @SWHK43@
+2 SOUR @SWHK92@
+1 FAMC @F969362@
 1 FAMS @F969321@
-1 NOTE Il a 23 ans quand il épouse Magdalena en 1827. En janvier 1855, elle est nommée comme épouse de Paul Braun au baptême de Georg.
+1 FAMS @F969364@
+1 NOTE Son acte de mariage de 1827 le prénomme Johann Paul. Le couple fait don de la chapelle de sa ferme en 1852. En 1865, le prêtre note dans l’acte de remariage sa date de naissance et le nom de sa première femme, Magdalena Wüßler.
 1 SOUR @SAWZ37@
 1 SOUR @SAWZ38@
 1 SOUR @SWAI12@
+1 SOUR @SWHK14@
+1 SOUR @SWHK17@
+1 SOUR @SWHK19@
+1 SOUR @SWHK21@
+1 SOUR @SWHK22@
+1 SOUR @SWHK23@
+1 SOUR @SWHK25@
+1 SOUR @SWHK27@
+1 SOUR @SWHK43@
+1 SOUR @SWHK92@
 0 @I969368@ INDI
 1 NAME Johannes /ARMBRUSTER/
 2 GIVN Johannes
@@ -63274,12 +63380,16 @@
 2 GIVN Johann Paul
 2 SURN WÜSSLER
 1 SEX M
-1 BAPM
+1 BIRT
 2 DATE 4 MAR 1850
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWAI4@
+1 BAPM
+2 DATE 5 MAR 1850
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SWAI4@
 1 FAMC @F969317@
-1 NOTE Le 4 mars 1850 est la date du baptême. Sa naissance n’est pas datée sur cette fiche.
+1 NOTE Né le 4 mars à Schwärzenbach et baptisé le lendemain à deux heures et demie de l’après-midi. Son parrain est Valerius Huber et sa marraine Magdalena Wüßler, épouse de Paul Braun.
 1 SOUR @SWAI4@
 1 SOUR @SWAI5@
 0 @I969379@ INDI
@@ -63358,7 +63468,6 @@
 1 FAMS @F969322@
 1 NOTE Deux Theresia figurent sur la même double page. Les noms des parents et le village permettent de reconnaître celle qui épouse Wilhelm en 1860.
 1 SOUR @SWAI18@
-1 SOUR @SWAI19@
 1 SOUR @SWAI16@
 1 SOUR @SWAI20@
 0 @I969383@ INDI
@@ -64462,7 +64571,8 @@
 1 FAMC @F969345@
 2 STAT challenged
 1 FAMS @F969342@
-1 NOTE La forme Speth figure dans les relevés de Gengenbach. La même famille pourrait apparaître sous les graphies Spath, Spaeth et Späth. Père possible du cultivateur Michael Späth de Haigerach.
+1 NOTE La forme Speth figure dans les relevés de Gengenbach. La même famille pourrait apparaître sous les graphies Spath, Spaeth et Späth. Père proposé pour Michael Späth et les épouses de Lorenz Braun et de Benedikt Wüßler. Le nom d
+2 CONC u père dans le relevé de 1786 reste à vérifier.
 1 SOUR @SSKG27@
 1 SOUR @SSKG29@
 1 SOUR @SSKG30@
@@ -64471,6 +64581,11 @@
 1 SOUR @SSKG8@
 1 SOUR @SSKG81@
 1 SOUR @SSKG92@
+1 SOUR @SWHK67@
+1 SOUR @SWSGQ39@
+1 SOUR @SWHK61@
+1 SOUR @SWHK64@
+1 SOUR @SWHK74@
 0 @I969453@ INDI
 1 NAME Maria Anna /KAUFFEISEN/
 2 GIVN Maria Anna
@@ -64492,6 +64607,11 @@
 1 SOUR @SSKG97@
 1 SOUR @SSKG98@
 1 SOUR @SSKG111@
+1 SOUR @SWHK67@
+1 SOUR @SWSGQ39@
+1 SOUR @SWHK61@
+1 SOUR @SWHK64@
+1 SOUR @SWHK74@
 0 @I969454@ INDI
 1 NAME Johannes /SUHM/
 2 GIVN Johannes
@@ -64690,6 +64810,8 @@
 1 NOTE À Ohlsbach, le décès de la veuve de Martin Horn donne aussi sa date de naissance. Le mariage d’une Walburga ressort dans les relevés avec les critères Georgii et Kaufeisen. Ses parents restent à confirmer.
 1 SOUR @SWSGQ8@
 1 SOUR @SWSGQ9@
+1 SOUR @SWHK80@
+1 SOUR @SWHK81@
 1 SOUR @SSKG14@
 1 SOUR @SSKG17@
 1 SOUR @SSKG38@
@@ -64837,6 +64959,8 @@
 1 NOTE Walburga Suhm est déjà sa veuve à sa mort à Ohlsbach.
 1 SOUR @SWSGQ8@
 1 SOUR @SWSGQ9@
+1 SOUR @SWHK80@
+1 SOUR @SWHK81@
 0 @I969478@ INDI
 1 NAME Georg /SUHM/
 2 GIVN Georg
@@ -64940,12 +65064,20 @@
 1 SEX F
 1 BIRT
 2 DATE 27 FEB 1823
+2 PLAC Hinterohlsbach, Bade, Allemagne
+2 SOUR @SWHK85@
 2 SOUR @SWSGQ23@
+1 BAPM
+2 DATE 27 FEB 1823
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK85@
 1 FAMC @F969352@
 1 FAMS @F969350@
-1 NOTE L’acte du 28 janvier 1847 donne le jour de sa naissance. La table de l’année mentionne aussi une Magdalena Braun mariée à un Georg Suhm sur une autre page.
+1 NOTE Le baptême la nomme Cunigunda. Au mariage de janvier 1847, elle est inscrite sous la forme Cunegund. Le jour de naissance et les noms de ses deux parents concordent.
+1 SOUR @SWHK85@
 1 SOUR @SWSGQ23@
 1 SOUR @SWSGQ24@
+1 SOUR @SWHK80@
 0 @I969483@ INDI
 1 NAME Heinrich /WÜSSLER/
 2 GIVN Heinrich
@@ -64982,17 +65114,29 @@
 1 SEX M
 1 OCCU Cultivateur
 2 SOUR @SWSGQ23@
+2 SOUR @SWHK80@
+2 SOUR @SWHK82@
+2 SOUR @SWHK85@
+2 SOUR @SWHK90@
+1 FAMC @F969362@
 1 FAMS @F969352@
-1 NOTE Cultivateur d’Ohlsbach cité au mariage de sa fille Cunegund.
+1 NOTE Fils de Lorenz Braun et de Magdalena Späth. Son acte de mariage, au nom de Johannes, figure entre ceux de ses frères Andreas et Benedikt le 25 novembre 1822.
 1 SOUR @SWSGQ23@
+1 SOUR @SWHK80@
+1 SOUR @SWHK82@
+1 SOUR @SWHK85@
+1 SOUR @SWHK90@
 0 @I969485@ INDI
 1 NAME Franziska /HURST/
 2 GIVN Franziska
 2 SURN HURST
 1 SEX F
 1 FAMS @F969352@
-1 NOTE Son nom figure avec celui de Johann Braun au mariage de Cunegund, à Gengenbach en 1847.
+1 NOTE Épouse de Johann Braun en novembre 1822. Les registres la nomment au baptême de sa fille en 1823, puis au mariage de celle-ci en 1847.
 1 SOUR @SWSGQ23@
+1 SOUR @SWHK80@
+1 SOUR @SWHK85@
+1 SOUR @SWHK90@
 0 @I969486@ INDI
 1 NAME Jakob /WÜSSLER/
 2 GIVN Jakob
@@ -65014,6 +65158,13 @@
 2 SOUR @SWSGQ30@
 2 SOUR @SWSGQ54@
 2 SOUR @SWSGQ55@
+2 SOUR @SWHK68@
+2 SOUR @SWHK70@
+2 SOUR @SWHK46@
+2 SOUR @SWHK48@
+2 SOUR @SWHK50@
+2 SOUR @SSWN3@
+2 SOUR @SWHK54@
 1 BURI
 2 DATE 17 JUN 1867
 2 PLAC Gengenbach, Bade, Allemagne
@@ -65031,6 +65182,13 @@
 1 SOUR @SWSGQ30@
 1 SOUR @SWSGQ54@
 1 SOUR @SWSGQ55@
+1 SOUR @SWHK68@
+1 SOUR @SWHK70@
+1 SOUR @SWHK46@
+1 SOUR @SWHK48@
+1 SOUR @SWHK50@
+1 SOUR @SSWN3@
+1 SOUR @SWHK54@
 0 @I969487@ INDI
 1 NAME Anastasia /MAILE/
 2 GIVN Anastasia
@@ -65046,6 +65204,11 @@
 1 SOUR @SWSGQ23@
 1 SOUR @SWSGQ54@
 1 SOUR @SWSGQ55@
+1 SOUR @SWHK46@
+1 SOUR @SWHK48@
+1 SOUR @SWHK50@
+1 SOUR @SSWN3@
+1 SOUR @SWHK54@
 0 @I969490@ INDI
 1 NAME Joseph /MAILE/
 2 GIVN Joseph
@@ -65082,18 +65245,26 @@
 2 SOUR @SWSGQ61@
 2 SOUR @SWSGQ58@
 2 SOUR @SWSGQ64@
+2 SOUR @SWHK30@
+2 SOUR @SWHK11@
+2 SOUR @SWHK56@
 1 BURI
 2 DATE 7 SEP 1827
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SWSGQ60@
+1 FAMC @F969357@
+2 STAT challenged
 1 FAMS @F969354@
-1 NOTE Père de Jakob d’après le mariage de 1821. Le fils de Jakob, né en décembre de la même année, porte aussi le prénom Heinrich.
+1 NOTE Père de Jakob, de Magdalena et de M. Agatha. L’âge au décès, 68 ans, cadre mal avec la naissance en 1761 proposée dans un arbre. La piste Mathias Wüßler et Susanna Bayer vient aussi du relevé de mariage de 1788.
 1 SOUR @SBLB37@
 1 SOUR @SWSGQ25@
 1 SOUR @SWSGQ60@
 1 SOUR @SWSGQ61@
 1 SOUR @SWSGQ58@
 1 SOUR @SWSGQ64@
+1 SOUR @SWHK30@
+1 SOUR @SWHK11@
+1 SOUR @SWHK56@
 0 @I969489@ INDI
 1 NAME Agatha /WÜSSLER/
 2 GIVN Agatha
@@ -65104,8 +65275,10 @@
 2 PLAC Schwärzenbach, Bade, Allemagne
 2 SOUR @SWSGQ58@
 2 SOUR @SWSGQ59@
+1 FAMC @F969356@
+2 STAT challenged
 1 FAMS @F969354@
-1 NOTE Veuve de Heinrich, elle meurt à 75 ans. Jakob Wüßler est témoin. Il porte le nom de son fils. Une Agatha Wüßler, fille célibataire de Heinrich, est présente au baptême du petit-fils. Ce sont deux mentions à distinguer.
+1 NOTE Veuve de Heinrich, elle meurt à 75 ans. Jakob Wüßler est témoin. Une fille porte son prénom, M. Agatha, mariée en 1823. Les noms de parents proposés dans un arbre concordent avec les critères de recherche du mariage de 1788.
 1 SOUR @SBLB37@
 1 SOUR @SWSGQ25@
 1 SOUR @SWSGQ58@
@@ -65113,6 +65286,667 @@
 1 SOUR @SWSGQ60@
 1 SOUR @SWSGQ62@
 1 SOUR @SWSGQ63@
+1 SOUR @SWHK29@
+1 SOUR @SWHK31@
+1 SOUR @SWHK7@
+1 SOUR @SWHK11@
+1 SOUR @SWHK56@
+0 @I969492@ INDI
+1 NAME Michael /WÜSSLER/
+2 GIVN Michael
+2 SURN WÜSSLER
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SWHK7@
+2 SOUR @SWHK8@
+2 SOUR @SWHK32@
+2 SOUR @SWHK33@
+2 SOUR @SWHK4@
+2 SOUR @SWHK29@
+2 SOUR @SWHK34@
+2 SOUR @SWSGQ63@
+1 FAMS @F969356@
+1 NOTE Cultivateur à Schwärzenbach. En 1811, il assiste au mariage de sa fille Anna Maria avec Georg Späth. Les relevés et les arbres suggèrent aussi les prénoms Joannes Michael, ainsi que deux autres enfants, Agatha et Benedikt.
+1 SOUR @SWHK7@
+1 SOUR @SWHK8@
+1 SOUR @SWHK32@
+1 SOUR @SWHK33@
+1 SOUR @SWHK4@
+1 SOUR @SWHK29@
+1 SOUR @SWHK34@
+1 SOUR @SWSGQ63@
+0 @I969493@ INDI
+1 NAME Magdalena /OEHLER/
+2 GIVN Magdalena
+2 SURN OEHLER
+1 SEX F
+1 FAMS @F969356@
+1 NOTE Le mariage de sa fille Anna Maria en 1811 donne le nom Oehler. Le nom de la mère au baptême de 1779 répond à la graphie Ohler. Le rapprochement avec la Maria Magdalena que Michel Bolam-Schwering fait venir de Pfaffenbach reste à vé
+2 CONC rifier.
+1 SOUR @SWHK7@
+1 SOUR @SWHK8@
+1 SOUR @SWHK33@
+1 SOUR @SWHK32@
+1 SOUR @SWHK5@
+1 SOUR @SWHK29@
+1 SOUR @SWHK34@
+1 SOUR @SWHK35@
+1 SOUR @SWSGQ63@
+0 @I969494@ INDI
+1 NAME Mathias /WÜSSLER/
+2 GIVN Mathias
+2 SURN WÜSSLER
+1 SEX M
+1 FAMS @F969357@
+1 NOTE Père possible de Heinrich, qui meurt en 1827 à Schwärzenbach. Le prénom Mathiae est un critère du relevé de mariage de 1788.
+1 SOUR @SWHK30@
+1 SOUR @SWSGQ64@
+1 SOUR @SBLB37@
+1 SOUR @SWSGQ60@
+0 @I969495@ INDI
+1 NAME Susanna /BAYER/
+2 GIVN Susanna
+2 SURN BAYER
+1 SEX F
+1 FAMS @F969357@
+1 NOTE La notice de Heinrich la nomme Suzanna. La recherche du mariage de 1788 avec Susannae Bayer aboutit. Le baptême du fils reste à retrouver.
+1 SOUR @SWHK30@
+1 SOUR @SWSGQ64@
+1 SOUR @SBLB37@
+1 SOUR @SWSGQ60@
+0 @I969496@ INDI
+1 NAME Anna Maria /WÜSSLER/
+2 GIVN Anna Maria
+2 SURN WÜSSLER
+1 SEX F
+1 DEAT
+2 DATE 16 JAN 1835
+2 PLAC Mittelbach, Bade, Allemagne
+2 SOUR @SWHK9@
+2 SOUR @SWHK10@
+1 FAMC @F969356@
+1 FAMS @F969359@
+1 NOTE En 1811, son père Michael et son beau-père Philipp sont tous deux témoins. Elle meurt à Mittelbach à 58 ans. Le jour de naissance proposé en mars 1777 reste à contrôler.
+1 SOUR @SWHK7@
+1 SOUR @SWHK8@
+1 SOUR @SWHK9@
+1 SOUR @SWHK10@
+1 SOUR @SWHK6@
+0 @I969497@ INDI
+1 NAME Georg /SPÄTH/
+2 GIVN Georg
+2 SURN SPÄTH
+1 SEX M
+1 FAMC @F969358@
+1 FAMS @F969359@
+1 NOTE De la famille de Philipp Späth à Mittelbach. Son épouse et sa mère portent le même nom de famille, Wüßler.
+1 SOUR @SWHK7@
+1 SOUR @SWHK8@
+1 SOUR @SWHK9@
+1 SOUR @SWHK13@
+0 @I969498@ INDI
+1 NAME Philipp /SPÄTH/
+2 GIVN Philipp
+2 SURN SPÄTH
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SWHK7@
+2 SOUR @SWHK8@
+2 SOUR @SWHK13@
+1 FAMS @F969358@
+1 NOTE À Mittelbach, père de Georg et témoin à son mariage le 29 avril 1811.
+1 SOUR @SWHK7@
+1 SOUR @SWHK8@
+1 SOUR @SWHK13@
+0 @I969499@ INDI
+1 NAME Magdalena /WÜSSLER/
+2 GIVN Magdalena
+2 SURN WÜSSLER
+1 SEX F
+1 DEAT
+2 DATE 16 NOV 1817
+2 SOUR @SWHK13@
+2 SOUR @SWHK12@
+1 BURI
+2 DATE 17 NOV 1817
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK13@
+1 FAMS @F969358@
+1 NOTE La femme de Philipp Späth meurt à 57 ans. Dans la même table figure une jeune fille du même nom, âgée de 18 ans.
+1 SOUR @SWHK13@
+1 SOUR @SWHK12@
+1 SOUR @SWHK7@
+0 @I969500@ INDI
+1 NAME Magdalena /WÜSSLER/
+2 GIVN Magdalena
+2 SURN WÜSSLER
+1 SEX F
+1 DEAT
+2 DATE 30 SEP 1817
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWHK11@
+2 SOUR @SWHK12@
+1 BURI
+2 DATE 2 OCT 1817
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK11@
+1 FAMC @F969354@
+1 NOTE Fille de Heinrich et d’Agatha. Son acte de décès lui donne 18 ans et identifie ses deux parents.
+1 SOUR @SWHK11@
+1 SOUR @SWHK12@
+1 SOUR @SBLB37@
+1 SOUR @SWSGQ58@
+1 SOUR @SWSGQ60@
+0 @I969501@ INDI
+1 NAME M. Agatha /WÜSSLER/
+2 GIVN M. Agatha
+2 SURN WÜSSLER
+1 SEX F
+1 FAMC @F969354@
+1 FAMS @F969361@
+1 NOTE Sœur de Jakob. Le 10 février 1823, elle épouse Alois de Pfaffenbach. Dès le mois de mars, une Agatha, femme d’Alois, figure au baptême de Franziska, fille de Jakob.
+1 SOUR @SWHK56@
+1 SOUR @SWHK58@
+1 SOUR @SWHK59@
+1 SOUR @SWHK46@
+1 SOUR @SWHK54@
+1 SOUR @SWSGQ25@
+1 SOUR @SBLB37@
+0 @I969502@ INDI
+1 NAME Alois /FIEẞT/
+2 GIVN Alois
+2 SURN FIEẞT
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SWHK56@
+2 SOUR @SWHK57@
+2 SOUR @SWHK59@
+2 SOUR @SWHK60@
+2 SOUR @SWHK54@
+2 SOUR @SWHK101@
+1 FAMC @F969360@
+1 FAMS @F969361@
+1 NOTE Cultivateur à Pfaffenbach. La lecture du nom reste à vérifier entre Fießt et ses variantes. Son prénom s’écrit aussi Aloisius.
+1 SOUR @SWHK56@
+1 SOUR @SWHK57@
+1 SOUR @SWHK59@
+1 SOUR @SWHK60@
+1 SOUR @SWHK54@
+1 SOUR @SWHK101@
+0 @I969503@ INDI
+1 NAME Mathias /FIEẞT/
+2 GIVN Mathias
+2 SURN FIEẞT
+1 SEX M
+1 FAMS @F969360@
+1 NOTE Père d’Alois, déjà décédé lors des noces du 10 février 1823. Graphie du patronyme à vérifier.
+1 SOUR @SWHK56@
+1 SOUR @SWHK57@
+0 @I969504@ INDI
+1 NAME Luitgard /WÜSSLER/
+2 GIVN Luitgard
+2 SURN WÜSSLER
+1 SEX F
+1 FAMS @F969360@
+1 NOTE Le mariage du 10 février 1823 la nomme comme mère du marié, Alois. Sa belle-fille M. Agatha porte aussi le nom Wüßler.
+1 SOUR @SWHK56@
+1 SOUR @SWHK57@
+0 @I969505@ INDI
+1 NAME Paul /FIEẞT/
+2 GIVN Paul
+2 SURN FIEẞT
+1 SEX M
+1 BIRT
+2 DATE 25 JAN 1824
+2 PLAC Pfaffenbach, Bade, Allemagne
+2 SOUR @SWHK59@
+2 SOUR @SWHK60@
+1 BAPM
+2 DATE 25 JAN 1824
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK59@
+1 FAMC @F969361@
+1 NOTE Né à neuf heures du matin, baptisé le même jour. Le registre donne le prénom de son père sous la forme Aloisius. L’orthographe du nom reste à préciser.
+1 SOUR @SWHK59@
+1 SOUR @SWHK60@
+1 SOUR @SWHK56@
+0 @I969506@ INDI
+1 NAME Franziska /WÜSSLER/
+2 GIVN Franziska
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 10 MAR 1823
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWHK46@
+2 SOUR @SWHK47@
+1 BAPM
+2 DATE 10 MAR 1823
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK46@
+1 FAMC @F969353@
+1 NOTE Le registre nomme Georg Wüßler de Mittelbach et Agatha Wüßler de Pfaffenbach à son baptême.
+1 SOUR @SWHK46@
+1 SOUR @SWHK47@
+1 SOUR @SWHK56@
+1 SOUR @SWSGQ57@
+0 @I969507@ INDI
+1 NAME Theresia /WÜSSLER/
+2 GIVN Theresia
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 20 AUG 1833
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWHK48@
+2 SOUR @SSWN8@
+1 BAPM
+2 DATE 20 AUG 1833
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK48@
+1 FAMC @F969353@
+1 NOTE Née à six heures du matin à Schwärzenbach. Le même jour, Georg et Agatha Wüßler figurent au baptême.
+1 SOUR @SWHK48@
+1 SOUR @SSWN8@
+1 SOUR @SWSGQ57@
+0 @I969508@ INDI
+1 NAME Euphrosina /WÜSSLER/
+2 GIVN Euphrosina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 10 MAR 1835
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWHK50@
+2 SOUR @SWHK52@
+1 DEAT
+2 DATE 10 MAR 1835
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWHK53@
+2 SOUR @SWHK10@
+1 BAPM
+2 DATE 10 MAR 1835
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWHK50@
+1 BURI
+2 DATE 12 MAR 1835
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK53@
+1 FAMC @F969353@
+1 NOTE La sage-femme la baptise à la maison. Le registre de décès lui donne un quart d’heure de vie. Une autre enfant du même nom était née à Mittelbach en février.
+1 SOUR @SWHK50@
+1 SOUR @SWHK53@
+1 SOUR @SWHK52@
+1 SOUR @SWHK10@
+1 SOUR @SWHK51@
+0 @I969509@ INDI
+1 NAME Magdalena /WÜSSLER/
+2 GIVN Magdalena
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 21 APR 1836
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SSWN3@
+2 SOUR @SSWN4@
+1 DEAT
+2 DATE 20 MAY 1836
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SSWN19@
+1 BAPM
+2 DATE 22 APR 1836
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSWN3@
+1 FAMC @F969353@
+1 NOTE Baptisée le 22 avril, elle meurt le 20 mai. Dans le même hameau, les deux filles prénommées Magdalena nées en 1839 et 1845 sont les enfants d’Andreas et de Maria Anna.
+1 SOUR @SSWN3@
+1 SOUR @SSWN4@
+1 SOUR @SSWN19@
+1 SOUR @SWSGQ57@
+0 @I969510@ INDI
+1 NAME Carolina /WÜSSLER/
+2 GIVN Carolina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 8 SEP 1838
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWHK54@
+2 SOUR @SWAI19@
+1 BAPM
+2 DATE 9 SEP 1838
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK54@
+1 FAMC @F969353@
+1 NOTE Première nommée dans l’acte des jumeaux. Le 9 septembre, les noms de ses parrain et marraine précèdent ceux des parrain et marraine de son frère Andreas.
+1 SOUR @SWHK54@
+1 SOUR @SWAI19@
+1 SOUR @SWHK55@
+0 @I969511@ INDI
+1 NAME Andreas /WÜSSLER/
+2 GIVN Andreas
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 8 SEP 1838
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWHK54@
+2 SOUR @SWAI19@
+1 BAPM
+2 DATE 9 SEP 1838
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK54@
+1 FAMC @F969353@
+1 NOTE Jumeau de Carolina. Georg Wüßler de Mittelbach est son parrain, Agatha Wüßler de Pfaffenbach sa marraine. Un autre Andreas figure trois pages plus loin.
+1 SOUR @SWHK54@
+1 SOUR @SWAI19@
+1 SOUR @SWHK55@
+1 SOUR @SWHK56@
+0 @I969512@ INDI
+1 NAME Lorenz /BRAUN/
+2 GIVN Lorenz
+2 SURN BRAUN
+1 SEX M
+1 DEAT
+2 DATE 1 JUL 1827
+2 PLAC Hinterohlsbach, Bade, Allemagne
+2 SOUR @SWHK17@
+2 SOUR @SWHK18@
+1 OCCU Cultivateur
+2 SOUR @SWHK17@
+2 SOUR @SWHK18@
+2 SOUR @SWHK16@
+2 SOUR @SWHK84@
+2 SOUR @SWHK80@
+2 SOUR @SAWZ37@
+2 SOUR @SWHK23@
+2 SOUR @SWHK24@
+2 SOUR @SWHK38@
+2 SOUR @SWHK39@
+1 BURI
+2 DATE 3 JUL 1827
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK18@
+1 FAMC @F969363@
+2 STAT challenged
+1 FAMS @F969362@
+1 NOTE Père de Johann Paul. Veuf de Magdalena Späth, il meurt à 69 ans, six semaines avant les noces de son fils. Les noms de ses propres parents proviennent de l’étude de la chapelle et du relevé de 1786.
+1 SOUR @SWHK17@
+1 SOUR @SWHK18@
+1 SOUR @SWHK16@
+1 SOUR @SWHK84@
+1 SOUR @SWHK80@
+1 SOUR @SAWZ37@
+1 SOUR @SWHK23@
+1 SOUR @SWHK24@
+1 SOUR @SWHK38@
+1 SOUR @SWHK39@
+0 @I969513@ INDI
+1 NAME Magdalena /SPÄTH/
+2 GIVN Magdalena
+2 SURN SPÄTH
+1 SEX F
+1 DEAT
+2 DATE 23 APR 1825
+2 PLAC Hinterohlsbach, Bade, Allemagne
+2 SOUR @SWHK16@
+1 BURI
+2 DATE 25 APR 1825
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK16@
+1 FAMC @F969342@
+2 STAT challenged
+1 FAMS @F969362@
+1 NOTE Épouse de Lorenz, morte à 63 ans. Kilian Derdau la fait venir de Haigerach. La filiation proposée par Astrid Kuckartz reste à vérifier. Un autre arbre situe son baptême à Bönnigheim. La dispense de son fils ne précise pas le lie
+2 CONC n avec Maria Anna Späth.
+1 SOUR @SWHK16@
+1 SOUR @SWHK17@
+1 SOUR @SAWZ37@
+1 SOUR @SWHK23@
+1 SOUR @SWHK24@
+1 SOUR @SWHK39@
+1 SOUR @SWHK28@
+1 SOUR @SWHK67@
+1 SOUR @SWHK66@
+1 SOUR @SWSGQ39@
+1 SOUR @SWHK40@
+0 @I969514@ INDI
+1 NAME Lorenz /BRAUN/
+2 GIVN Lorenz
+2 SURN BRAUN
+1 SEX M
+1 FAMS @F969363@
+1 NOTE Père possible du Lorenz Braun qui épouse Magdalena Späth en 1786. La famille de Hinterohlsbach donne le même prénom à deux générations.
+1 SOUR @SWHK23@
+1 SOUR @SWHK24@
+1 SOUR @SWHK38@
+0 @I969515@ INDI
+1 NAME Eva /MARX/
+2 GIVN Eva
+2 SURN MARX
+1 SEX F
+1 FAMS @F969363@
+1 NOTE L’étude de la chapelle la donne comme mère de Lorenz Braun, marié en 1786. Le critère Evae Marx concorde avec le relevé.
+1 SOUR @SWHK23@
+1 SOUR @SWHK24@
+1 SOUR @SWHK38@
+0 @I969516@ INDI
+1 NAME Helena /BRAUN/
+2 GIVN Helena
+2 SURN BRAUN
+1 SEX F
+1 BIRT
+2 DATE 18 MAY 1830
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWHK14@
+2 SOUR @SWHK15@
+1 DEAT
+2 DATE 21 APR 1832
+2 PLAC Hinterohlsbach, Bade, Allemagne
+2 SOUR @SWHK92@
+2 SOUR @SWHK93@
+1 BAPM
+2 DATE 18 MAY 1830
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK14@
+1 BURI
+2 DATE 23 APR 1832
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK92@
+1 FAMC @F969321@
+1 NOTE Au baptême, le curé note le nom du père de son parrain. Andreas Wüßler est le fils célibataire de Benedikt. Helena meurt à Hinterohlsbach quelques semaines avant ses deux ans.
+1 SOUR @SWHK14@
+1 SOUR @SWHK15@
+1 SOUR @SWHK23@
+1 SOUR @SBGE4@
+1 SOUR @SAWZ37@
+1 SOUR @SWHK92@
+1 SOUR @SWHK93@
+1 SOUR @SWHK78@
+0 @I969517@ INDI
+1 NAME Katharina /NOCK/
+2 GIVN Katharina
+2 SURN NOCK
+1 SEX F
+1 FAMS @F969364@
+1 NOTE Originaire d’Oberharmersbach. Dans l’acte de 1865, le prêtre écrit Nock dans la marge et dans le corps du texte. Le marié est veuf de Magdalena Wüßler.
+1 SOUR @SWHK21@
+1 SOUR @SWHK22@
+1 SOUR @SWHK23@
+0 @I969518@ INDI
+1 NAME Valentin /BRAUN/
+2 GIVN Valentin
+2 SURN BRAUN
+1 SEX M
+1 FAMC @F969362@
+1 FAMS @F969365@
+1 NOTE Le 22 janvier 1822, il épouse Katharina Lehmann. C’est le premier des quatre fils de Lorenz et de Magdalena Späth à se marier dans ce registre cette année-là.
+1 SOUR @SWHK84@
+1 SOUR @SWHK82@
+1 SOUR @SWHK83@
+1 SOUR @SWHK88@
+1 SOUR @SWHK76@
+0 @I969519@ INDI
+1 NAME Katharina /LEHMANN/
+2 GIVN Katharina
+2 SURN LEHMANN
+1 SEX F
+1 FAMS @F969365@
+1 NOTE Le mariage avec Valentin Braun est le deuxième acte de l’année 1822. À la lettre L, la table renvoie à la première page.
+1 SOUR @SWHK84@
+1 SOUR @SWHK83@
+1 SOUR @SWHK88@
+0 @I969520@ INDI
+1 NAME Andreas /BRAUN/
+2 GIVN Andreas
+2 SURN BRAUN
+1 SEX M
+1 OCCU Maître charron
+2 SOUR @SWHK80@
+2 SOUR @SWHK82@
+2 SOUR @SWHK91@
+2 SOUR @SWHK76@
+1 FAMC @F969362@
+1 FAMS @F969366@
+1 NOTE Le prêtre le dit Wagnermeister. Le 25 novembre 1822, il ouvre la série des trois mariages de frères à Gengenbach. Son épouse Euphrosina est veuve.
+1 SOUR @SWHK80@
+1 SOUR @SWHK82@
+1 SOUR @SWHK91@
+1 SOUR @SWHK76@
+0 @I969521@ INDI
+1 NAME Euphrosina /FALK/
+2 GIVN Euphrosina
+2 SURN FALK
+1 SEX F
+1 FAMS @F969366@
+1 NOTE Veuve lors de son mariage avec Andreas Braun en 1822. Les recherches au nom d’Andreas confirment la lecture Euphrosina Falk.
+1 SOUR @SWHK80@
+1 SOUR @SWHK82@
+1 SOUR @SWHK91@
+1 SOUR @SWHK103@
+0 @I969522@ INDI
+1 NAME Benedikt /BRAUN/
+2 GIVN Benedikt
+2 SURN BRAUN
+1 SEX M
+1 DEAT
+2 DATE 13 JAN 1861
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWHK94@
+2 SOUR @SWHK99@
+1 OCCU Maître cordonnier
+2 SOUR @SWHK80@
+2 SOUR @SWHK81@
+2 SOUR @SWHK82@
+2 SOUR @SWHK89@
+2 SOUR @SWHK76@
+2 SOUR @SWHK94@
+2 SOUR @SWHK95@
+2 SOUR @SWHK96@
+2 SOUR @SWHK97@
+2 SOUR @SWHK98@
+2 SOUR @SWHK99@
+1 BURI
+2 DATE 15 JAN 1861
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK94@
+1 FAMC @F969362@
+1 FAMS @F969367@
+1 NOTE Dernier des trois mariages de frères du 25 novembre 1822. Au mariage, il est prénommé Benedikt. Les actes des enfants et les deux décès donnent Joseph. Même épouse, même village et même métier. Christopher Braun réunit ces pr
+2 CONC énoms sous la forme Joseph Benedikt.
+1 SOUR @SWHK80@
+1 SOUR @SWHK81@
+1 SOUR @SWHK82@
+1 SOUR @SWHK89@
+1 SOUR @SWHK76@
+1 SOUR @SWHK94@
+1 SOUR @SWHK95@
+1 SOUR @SWHK96@
+1 SOUR @SWHK97@
+1 SOUR @SWHK98@
+1 SOUR @SWHK99@
+0 @I969523@ INDI
+1 NAME Theresia /HORN/
+2 GIVN Theresia
+2 SURN HORN
+1 SEX F
+1 DEAT
+2 DATE 7 MAY 1861
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWHK95@
+1 BURI
+2 DATE 9 MAY 1861
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK95@
+1 FAMC @F969349@
+1 FAMS @F969367@
+1 NOTE Son mariage de 1822 nomme Martin Horn et Walburga Suhm. À Ohlsbach, le registre la dit veuve de Joseph Braun et lui donne 62 ans. Son mari est mort en janvier de la même année.
+1 SOUR @SWHK80@
+1 SOUR @SWHK81@
+1 SOUR @SWHK83@
+1 SOUR @SWHK89@
+1 SOUR @SWHK104@
+1 SOUR @SWSGQ8@
+1 SOUR @SWHK94@
+1 SOUR @SWHK95@
+1 SOUR @SWHK96@
+1 SOUR @SWHK97@
+1 SOUR @SWHK98@
+0 @I969524@ INDI
+1 NAME Jakob /BRAUN/
+2 GIVN Jakob
+2 SURN BRAUN
+1 SEX M
+1 BIRT
+2 DATE 10 JUL 1823
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWHK96@
+1 BAPM
+2 DATE 11 JUL 1823
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK96@
+1 FAMC @F969367@
+1 NOTE Inscrit le lendemain de sa naissance à Ohlsbach. Son père, le maître cordonnier, est désigné ici par le prénom Joseph.
+1 SOUR @SWHK96@
+1 SOUR @SWHK80@
+1 SOUR @SWHK94@
+0 @I969525@ INDI
+1 NAME Valentin /BRAUN/
+2 GIVN Valentin
+2 SURN BRAUN
+1 SEX M
+1 BIRT
+2 DATE 9 FEB 1825
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWHK97@
+1 BAPM
+2 DATE 9 FEB 1825
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK97@
+1 FAMC @F969367@
+1 NOTE Né et baptisé le même jour. Le registre mentionne son père Joseph Braun et sa mère Theresia Horn. Le frère du marié de 1822 porte déjà le prénom Valentin.
+1 SOUR @SWHK97@
+1 SOUR @SWHK80@
+1 SOUR @SWHK94@
+0 @I969526@ INDI
+1 NAME Wendelin /BRAUN/
+2 GIVN Wendelin
+2 SURN BRAUN
+1 SEX M
+1 BIRT
+2 DATE 20 OCT 1838
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWHK98@
+1 BAPM
+2 DATE 20 OCT 1838
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK98@
+1 FAMC @F969367@
+1 NOTE Paul Braun, cultivateur de Hinterohlsbach, le tient sur les fonts. Le mari de Magdalena Wüßler porte ce nom et habite ce hameau.
+1 SOUR @SWHK98@
+1 SOUR @SWHK80@
+1 SOUR @SWHK94@
+1 SOUR @SAWZ37@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -76051,10 +76885,25 @@
 1 WIFE @I969365@
 1 CHIL @I969362@
 1 CHIL @I969366@
+1 MARR
+2 DATE 1802
+2 SOUR @SBGE4@
+2 SOUR @SBGE22@
+2 SOUR @SBGE24@
+2 SOUR @SAWZ37@
+2 SOUR @SWHK61@
+2 SOUR @SWHK74@
+2 SOUR @SWHK36@
+2 SOUR @SWHK37@
+2 NOTE Mariage à confirmer sur le registre. L’année vient du relevé au nom de la mariée. Les critères de recherche ne donnent pas accès au texte intégral.
 1 SOUR @SBGE4@
 1 SOUR @SBGE22@
 1 SOUR @SBGE24@
 1 SOUR @SAWZ37@
+1 SOUR @SWHK61@
+1 SOUR @SWHK74@
+1 SOUR @SWHK36@
+1 SOUR @SWHK37@
 0 @F969320@ FAM
 1 HUSB @I969368@
 1 WIFE @I969369@
@@ -76072,6 +76921,7 @@
 0 @F969321@ FAM
 1 HUSB @I969367@
 1 WIFE @I969366@
+1 CHIL @I969516@
 1 MARR
 2 DATE 13 AUG 1827
 2 PLAC Gengenbach, Bade, Allemagne
@@ -76350,6 +77200,8 @@
 0 @F969342@ FAM
 1 HUSB @I969452@
 1 WIFE @I969453@
+1 CHIL @I969513@
+1 CHIL @I969365@
 1 CHIL @I969320@
 1 MARR
 2 DATE 1759
@@ -76452,6 +77304,7 @@
 0 @F969349@ FAM
 1 HUSB @I969477@
 1 WIFE @I969465@
+1 CHIL @I969523@
 1 MARR Y
 2 SOUR @SWSGQ8@
 1 SOUR @SWSGQ8@
@@ -76486,11 +77339,29 @@
 1 HUSB @I969484@
 1 WIFE @I969485@
 1 CHIL @I969482@
+1 MARR
+2 DATE 25 NOV 1822
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK80@
+2 SOUR @SWHK82@
+2 SOUR @SWHK90@
+2 SOUR @SWHK85@
+2 SOUR @SWSGQ23@
+1 SOUR @SWHK80@
+1 SOUR @SWHK82@
+1 SOUR @SWHK90@
+1 SOUR @SWHK85@
 1 SOUR @SWSGQ23@
 0 @F969353@ FAM
 1 HUSB @I969486@
 1 WIFE @I969487@
 1 CHIL @I969483@
+1 CHIL @I969506@
+1 CHIL @I969507@
+1 CHIL @I969508@
+1 CHIL @I969509@
+1 CHIL @I969510@
+1 CHIL @I969511@
 1 MARR
 2 DATE 19 FEB 1821
 2 PLAC Gengenbach, Bade, Allemagne
@@ -76508,14 +77379,187 @@
 1 HUSB @I969488@
 1 WIFE @I969489@
 1 CHIL @I969486@
+1 CHIL @I969500@
+1 CHIL @I969501@
+1 MARR
+2 DATE 1788
+2 SOUR @SBLB37@
+2 SOUR @SWSGQ60@
+2 SOUR @SWSGQ58@
+2 SOUR @SWHK29@
+2 SOUR @SWHK30@
+2 NOTE Mariage à confirmer sur le registre. Le millésime est celui des relevés des deux conjoints.
 1 SOUR @SBLB37@
 1 SOUR @SWSGQ60@
 1 SOUR @SWSGQ58@
+1 SOUR @SWHK29@
+1 SOUR @SWHK30@
 0 @F969355@ FAM
 1 HUSB @I969490@
 1 WIFE @I969491@
 1 CHIL @I969487@
 1 SOUR @SBLB37@
+0 @F969356@ FAM
+1 HUSB @I969492@
+1 WIFE @I969493@
+1 CHIL @I969489@
+1 CHIL @I969496@
+1 CHIL @I969364@
+1 MARR
+2 DATE 1760
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK32@
+2 SOUR @SWHK33@
+2 SOUR @SWHK7@
+2 SOUR @SWHK4@
+2 SOUR @SWHK5@
+2 NOTE Mariage à confirmer sur le registre de Gengenbach. Année et noms issus des relevés de mariage.
+1 SOUR @SWHK32@
+1 SOUR @SWHK33@
+1 SOUR @SWHK7@
+1 SOUR @SWHK4@
+1 SOUR @SWHK5@
+0 @F969357@ FAM
+1 HUSB @I969494@
+1 WIFE @I969495@
+1 CHIL @I969488@
+1 SOUR @SWHK30@
+1 SOUR @SWSGQ64@
+0 @F969358@ FAM
+1 HUSB @I969498@
+1 WIFE @I969499@
+1 CHIL @I969497@
+1 SOUR @SWHK7@
+1 SOUR @SWHK13@
+0 @F969359@ FAM
+1 HUSB @I969497@
+1 WIFE @I969496@
+1 MARR
+2 DATE 29 APR 1811
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK7@
+2 SOUR @SWHK8@
+2 SOUR @SWHK9@
+1 SOUR @SWHK7@
+1 SOUR @SWHK8@
+1 SOUR @SWHK9@
+0 @F969360@ FAM
+1 HUSB @I969503@
+1 WIFE @I969504@
+1 CHIL @I969502@
+1 SOUR @SWHK56@
+1 SOUR @SWHK57@
+0 @F969361@ FAM
+1 HUSB @I969502@
+1 WIFE @I969501@
+1 CHIL @I969505@
+1 MARR
+2 DATE 10 FEB 1823
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK56@
+2 SOUR @SWHK57@
+2 SOUR @SWHK58@
+1 SOUR @SWHK56@
+1 SOUR @SWHK57@
+1 SOUR @SWHK58@
+0 @F969362@ FAM
+1 HUSB @I969512@
+1 WIFE @I969513@
+1 CHIL @I969367@
+1 CHIL @I969484@
+1 CHIL @I969518@
+1 CHIL @I969520@
+1 CHIL @I969522@
+1 MARR
+2 DATE 16 JAN 1786
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK23@
+2 SOUR @SWHK24@
+2 SOUR @SWHK38@
+2 SOUR @SWHK39@
+2 SOUR @SWHK28@
+2 SOUR @SWHK67@
+2 SOUR @SWHK66@
+2 SOUR @SWSGQ39@
+2 SOUR @SWHK40@
+2 SOUR @SAWZ37@
+2 NOTE Mariage à confirmer sur le registre. La date provient de l’étude de la chapelle de Hinterohlsbach.
+1 SOUR @SWHK23@
+1 SOUR @SWHK24@
+1 SOUR @SWHK38@
+1 SOUR @SWHK39@
+1 SOUR @SWHK28@
+1 SOUR @SWHK67@
+1 SOUR @SWHK66@
+1 SOUR @SWSGQ39@
+1 SOUR @SWHK40@
+1 SOUR @SAWZ37@
+0 @F969363@ FAM
+1 HUSB @I969514@
+1 WIFE @I969515@
+1 CHIL @I969512@
+1 SOUR @SWHK23@
+1 SOUR @SWHK24@
+1 SOUR @SWHK38@
+0 @F969364@ FAM
+1 HUSB @I969367@
+1 WIFE @I969517@
+1 MARR
+2 DATE 27 MAY 1865
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK21@
+2 SOUR @SWHK22@
+2 SOUR @SWHK19@
+1 SOUR @SWHK21@
+1 SOUR @SWHK22@
+1 SOUR @SWHK19@
+0 @F969365@ FAM
+1 HUSB @I969518@
+1 WIFE @I969519@
+1 MARR
+2 DATE 22 JAN 1822
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK84@
+2 SOUR @SWHK82@
+2 SOUR @SWHK83@
+2 SOUR @SWHK88@
+1 SOUR @SWHK84@
+1 SOUR @SWHK82@
+1 SOUR @SWHK83@
+1 SOUR @SWHK88@
+0 @F969366@ FAM
+1 HUSB @I969520@
+1 WIFE @I969521@
+1 MARR
+2 DATE 25 NOV 1822
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK80@
+2 SOUR @SWHK82@
+2 SOUR @SWHK91@
+2 SOUR @SWHK103@
+1 SOUR @SWHK80@
+1 SOUR @SWHK82@
+1 SOUR @SWHK91@
+1 SOUR @SWHK103@
+0 @F969367@ FAM
+1 HUSB @I969522@
+1 WIFE @I969523@
+1 CHIL @I969524@
+1 CHIL @I969525@
+1 CHIL @I969526@
+1 MARR
+2 DATE 25 NOV 1822
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWHK80@
+2 SOUR @SWHK81@
+2 SOUR @SWHK82@
+2 SOUR @SWHK83@
+2 SOUR @SWHK89@
+1 SOUR @SWHK80@
+1 SOUR @SWHK81@
+1 SOUR @SWHK82@
+1 SOUR @SWHK83@
+1 SOUR @SWHK89@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -101494,7 +102538,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1630, Gengenbach, table des naissances de 1847, Wüßler Euphrosina
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-145
 0 @SWAI4@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1630, Gengenbach, Johann Paul Wüßler, baptême du 4 mars 1850, n° 34, p. 384 à gauche
+1 TITL Staatsarchiv Freiburg • L 10 n° 1630, Gengenbach, Johann Paul Wüßler, naissance le 4 et baptême le 5 mars 1850, n° 34, p. 384 à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-507
 0 @SWAI5@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1630, Gengenbach, table des naissances de 1850, Johann Paul Wüßler à droite
@@ -101539,7 +102583,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, Ohlsbach, 15 octobre 1837, Theresia, fille d’Augustin Wüßler et d’Ursula Baier, n° 203, p. 240 à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-283
 0 @SWAI19@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1837, Wüßler Theresia, lettre W à gauche
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, table des naissances de 1838, colonne W à gauche, Theresia p. 292, Carolina et Andreas p. 293, autre Andreas p. 296
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-294
 0 @SWAI20@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, table des mariages de 1837, Ursula Baier, renvoi à la page 86
@@ -103397,4 +104441,327 @@
 0 @SVLW14@ SOUR
 1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 665 du 21 octobre 1916, page 15711, retour de Franz Mangenot
 1 NOTE https://files.genealogy.net/verlustlisten/15711.jpg
+0 @SWHK1@ SOUR
+1 TITL Geneanet • Dennis Bobenrieth, Andreas Wussler, vers novembre 1806, date proposée pour le décès en 1870
+1 NOTE https://gw.geneanet.org/bobenried?lang=en&n=wussler&p=andreas
+0 @SWHK2@ SOUR
+1 TITL Geneanet • Dennis Bobenrieth, Ignatius Benedictus Wusler, dates proposées de 1779 à 1858
+1 NOTE https://gw.geneanet.org/bobenried?lang=en&n=wusler&p=ignatius+benedictus
+0 @SWHK3@ SOUR
+1 TITL Geneanet • Michel Bolam-Schwering, Ignatius Benedictus Wusler et ses parents supposés
+1 NOTE https://gw.geneanet.org/mbolamschwering?lang=de&n=wusler&p=ignatius+benedictus
+0 @SWHK4@ SOUR
+1 TITL Geneanet • Michel Bolam-Schwering, Joannes Michael Wusler, de Schwärzenbach
+1 NOTE https://gw.geneanet.org/mbolamschwering?lang=de&n=wusler&p=joannes+michael
+0 @SWHK5@ SOUR
+1 TITL Geneanet • Michel Bolam-Schwering, Maria Magdalena Oehler, de Pfaffenbach
+1 NOTE https://gw.geneanet.org/mbolamschwering?lang=de&n=oehler&p=maria+magdalena
+0 @SWHK6@ SOUR
+1 TITL Geneanet • Michel Bolam-Schwering, Anna Maria Wussler et sa fratrie
+1 NOTE https://gw.geneanet.org/mbolamschwering?lang=de&n=wussler&p=anna+maria
+0 @SWHK7@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, 29 avril 1811, mariage de Georg Späth et Anna Maria Wüßler, n° 17, p. 5 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-20
+0 @SWHK8@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, table de 1811, Späth Georg et Wüßler Anna Maria, p. 5
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-25
+0 @SWHK9@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, 16 janvier 1835, décès de M. Anna Wüßler, épouse Späth, n° 4, p. 2
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-155
+0 @SWHK10@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, décès de 1835, table de droite, Wüßler M. Anna et Euphrosina, p. 2 et 10
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-179
+0 @SWHK11@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, 30 septembre 1817, Magdalena Wüßler, 18 ans, n° 108, p. 20 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-143
+0 @SWHK12@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès de 1817, les deux lignes Wüßler Magdalena, p. 20 et 24
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-147
+0 @SWHK13@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, 16 novembre 1817, Magdalena Wüßler, épouse de Philipp Späth, n° 127, p. 24 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-145
+0 @SWHK14@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, 18 mai 1830, baptême d’Helena Braun, n° 70, p. 20, milieu de la page de gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-19
+0 @SWHK15@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, table de 1830, lettre B, Braun Helena, p. 20
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-5
+0 @SWHK16@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, 23 avril 1825, Magdalena Späth, épouse de Lorenz Braun, n° 36, p. 9
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-298
+0 @SWHK17@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, 1ᵉʳ juillet 1827, décès de Lorenz Braun, n° 63, p. 15 en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-343
+0 @SWHK18@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, suite du décès de Lorenz Braun, p. 16 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-345
+0 @SWHK19@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, 6 juin 1864, décès de Magdalena Wüßler, épouse de Paul Braun, n° 73, p. 625
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-154
+0 @SWHK20@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table des décès de 1864, Wüßler Magdalena, p. 625
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-163
+0 @SWHK21@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, 27 mai 1865, remariage de Paul Braun et Katharina Nock, n° 21, p. 132
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-205
+0 @SWHK22@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table des mariages de 1865, Braun et Nock
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-217
+0 @SWHK23@ SOUR
+1 TITL Kilian Derdau • Die Kapelle « Maria-Hilf » in Hinterohlsbach, p. 516 et 517, la famille de Paul Braun
+1 NOTE https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/18108/file/BLB_Derdau_Maria-Hilf_Hinterohlsbach.pdf#page=4
+0 @SWHK24@ SOUR
+1 TITL Kilian Derdau • Maria-Hilf, p. 527, notes 11 à 13, registres de Gengenbach et sources de l’archevêché
+1 NOTE https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/18108/file/BLB_Derdau_Maria-Hilf_Hinterohlsbach.pdf#page=15
+0 @SWHK25@ SOUR
+1 TITL Kilian Derdau • Maria-Hilf, p. 519, acte du 8 août 1852 et fondation de Paul et Magdalena
+1 NOTE https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/18108/file/BLB_Derdau_Maria-Hilf_Hinterohlsbach.pdf#page=7
+0 @SWHK26@ SOUR
+1 TITL Geneanet • Christopher Braun, Magdalena Wussler, épouse de Johann Paul Braun
+1 NOTE https://gw.geneanet.org/yankeeredneck?lang=en&n=wussler&p=magdalena
+0 @SWHK27@ SOUR
+1 TITL Geneanet • Christopher Braun, Johann Paul Braun, marié en 1827
+1 NOTE https://gw.geneanet.org/yankeeredneck?lang=en&n=braun&p=johann+paul
+0 @SWHK28@ SOUR
+1 TITL Geneanet • Christopher Braun, Maria Magdalena Spaeth, mariage du 16 janvier 1786, lieu de baptême à vérifier
+1 NOTE https://gw.geneanet.org/yankeeredneck?lang=en&n=spaeth&p=maria+magdalena
+0 @SWHK29@ SOUR
+1 TITL Filae • 1788, Agatha Wusler, conjoint Wusler, critères Joannis Michaelis Wusler et Mariae Magdalenae Oehler
+1 NOTE https://www.filae.com/search?ln=Wusler&fn=Agatha&sy=1788&ey=1788&pln=Wusler&pfn=Georgius+Henricus&fln=Wusler&mln=Oehler&ffn=Joannis+Michaelis&mfn=Mariae+Magdalenae&yf=5
+0 @SWHK30@ SOUR
+1 TITL Filae • 1788, Henricus Wusler, conjoint Agatha Wusler, critères Mathiae Wusler et Susannae Bayer
+1 NOTE https://www.filae.com/search?ln=Wusler&pln=Wusler&pfn=Agatha&sy=1788&ey=1788&mln=Bayer&fln=Wusler&ffn=Mathiae&mfn=Susannae&fn=Georgius+Henricus&yf=5
+0 @SWHK31@ SOUR
+1 TITL Filae • 1788, contrôle de la recherche d’Agatha avec le nom maternel Bayer
+1 NOTE https://www.filae.com/search?ln=Wusler&fn=Agatha&sy=1788&ey=1788&pln=Wusler&pfn=Georgius+Henricus&fln=Wusler&mln=Bayer&ffn=Joannis+Michaelis&mfn=Mariae+Magdalenae&yf=5
+0 @SWHK32@ SOUR
+1 TITL Filae • Gengenbach, 1760, mariage de Michael Wusler avec une Oehler
+1 NOTE https://www.filae.com/search?ln=Wusler&fn=Joannes+Michael&pln=Oehler&sy=1760&ey=1760&pfn=Maria+Magdalena&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allem
+2 CONC agne&pf=1&yf=5
+0 @SWHK33@ SOUR
+1 TITL Filae • Gengenbach, 1760, mariage de Magdalena Oehler avec un Wusler
+1 NOTE https://www.filae.com/search?ln=Oehler&fn=Maria+Magdalena&pln=Wusler&sy=1760&ey=1760&pfn=Joannes+Michael&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allem
+2 CONC agne&pf=1&yf=5
+0 @SWHK34@ SOUR
+1 TITL Filae • 1779, baptême d’Ignatius Benedictus Wusler, critères Joannis Michaelis Wusler et Mariae Magdalenae Ohler
+1 NOTE https://www.filae.com/search?ln=Wusler&fn=Ignatius+Benedictus&sy=1779&ey=1779&fln=Wusler&ffn=Joannis+Michaelis&mfn=Mariae+Magdalenae&mln=Ohler&yf=5
+0 @SWHK35@ SOUR
+1 TITL Filae • 1779, même recherche avec le nom Oehler, sans résultat
+1 NOTE https://www.filae.com/search?ln=Wusler&fn=Ignatius+Benedictus&sy=1779&ey=1779&fln=Wusler&ffn=Joannis+Michaelis&mfn=Mariae+Magdalenae&mln=Oehler&yf=5
+0 @SWHK36@ SOUR
+1 TITL Filae • 1806, baptême d’Andreas Wusler, critères Benedicti Wusler et Mariae Annae Spaeth
+1 NOTE https://www.filae.com/search?ln=Wusler&fn=Andreas&sy=1806&ey=1806&fln=Wusler&ffn=Benedicti&mfn=Mariae+Annae&mln=Spaeth&yf=5
+0 @SWHK37@ SOUR
+1 TITL Filae • 1809, baptême de Magdalena Wusler, critères Benedicti Wusler et Mariae Annae Spaeth
+1 NOTE https://www.filae.com/search?ln=Wusler&fn=Magdalena&sy=1809&ey=1809&ffn=Benedicti&fln=Wusler&mln=Spaeth&mfn=Mariae+Annae&yf=5
+0 @SWHK38@ SOUR
+1 TITL Filae • 1786, Laurentius Braun et Magdalena Speth, critères Laurentii Braun et Evae Marx
+1 NOTE https://www.filae.com/search?ln=Braun&fn=Laurentius&sy=1786&ey=1786&pln=Speth&pfn=Magdalena&fln=Braun&ffn=Laurentii&mln=Marx&mfn=Evae&yf=5
+0 @SWHK39@ SOUR
+1 TITL Filae • 1786, Magdalena Speth avec Laurentius Braun et le patronyme paternel Speth
+1 NOTE https://www.filae.com/search?ln=Speth&fn=Magdalena&sy=1786&ey=1786&pln=Braun&pfn=Laurentius&fln=Speth&yf=5
+0 @SWHK40@ SOUR
+1 TITL Filae • 1786, mariage de Magdalena Speth, recherche avec le prénom paternel Josephi, sans résultat
+1 NOTE https://www.filae.com/search?ln=Speth&fn=Magdalena&sy=1786&ey=1786&pln=Braun&pfn=Laurentius&fln=Speth&ffn=Josephi&yf=5
+0 @SWHK41@ SOUR
+1 TITL Filae • 1786, mariage de Magdalena Speth, recherche avec le nom Kaufeisen, sans résultat
+1 NOTE https://www.filae.com/search?ln=Speth&fn=Magdalena&sy=1786&ey=1786&pln=Braun&pfn=Laurentius&fln=Speth&mln=Kaufeisen&yf=5
+0 @SWHK42@ SOUR
+1 TITL Filae • 1786, mariage de Magdalena Speth, recherche avec le nom Kauffeisen, sans résultat
+1 NOTE https://www.filae.com/search?ln=Speth&fn=Magdalena&sy=1786&ey=1786&pln=Braun&pfn=Laurentius&fln=Speth&mln=Kauffeisen&yf=5
+0 @SWHK43@ SOUR
+1 TITL Paroisse de la Sainte-Trinité d’Ohlsbach • La chapelle Maria Hilf de Hinterohlsbach et son jardin
+1 NOTE https://www.kathvk.de/wir-ueber-uns/pfarrgemeinden/hl-dreifaltigkeit-ohlsbach/kapellen/
+0 @SWHK44@ SOUR
+1 TITL Stadtanzeiger Ortenau • 22 août 2020, Ein Stück vom Paradies, photographies du jardin et de l’intérieur de la chapelle
+1 NOTE https://www.stadtanzeiger-ortenau.de/ohlsbach/c-lokales/ein-stueck-vom-paradies_a45435
+0 @SWHK45@ SOUR
+1 TITL Schwarzwald Regioguide • Kapelle Maria Hilf, bénédiction du 20 octobre 1850 et première messe
+1 NOTE https://www.schwarzwald-regioguide.de/kapelle-maria-hilf/
+0 @SWHK46@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance et baptême de Franziska Wüßler, mars 1823, n° 29, p. 14
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-382
+0 @SWHK47@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1823, Wüßler Franziska, p. 14
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-411
+0 @SWHK48@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, 20 août 1833, Theresia Wüßler, n° 97, p. 31, deuxième acte à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-104
+0 @SWHK49@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, 1833, Katharina Wüßler à Mittelbach, n° 148, comparaison des parents
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-112
+0 @SWHK50@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, 10 mars 1835, naissance et baptême à la maison d’Euphrosina Wüßler, n° 53, p. 18
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-181
+0 @SWHK51@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, 3 février 1835, autre Euphrosina Wüßler, Mittelbach, n° 25, p. 9
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-175
+0 @SWHK52@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, table des naissances de 1835, deux Euphrosina Wüßler, p. 9 et 18
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-209
+0 @SWHK53@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, 10 mars 1835, décès d’Euphrosina Wüßler, n° 28, p. 10 en bas à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-159
+0 @SWHK54@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, 8 et 9 septembre 1838, Carolina et Andreas Wüßler, n° 152 et 153, p. 293 et 294
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-316
+0 @SWHK55@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, autre Andreas Wüßler, n° 165, p. 296 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-317
+0 @SWHK56@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, 10 février 1823, mariage d’Alois et de M. Agatha Wüßler, n° 8, p. 5 en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-155
+0 @SWHK57@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, mariages de 1823, table des noms en F, Alois, p. 5
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-164
+0 @SWHK58@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, mariages de 1823, table des noms en W, M. Agatha Wüßler, p. 5
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-166
+0 @SWHK59@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, 25 janvier 1824, naissance et baptême de Paul à Pfaffenbach, n° 6, p. 2
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-412
+0 @SWHK60@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissances de 1824, table de droite, lettre F, Paul, p. 2
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-437
+0 @SWHK61@ SOUR
+1 TITL Filae • 1802, mariage d’Anna Maria Spaeth avec Benedictus Wusler, recherche avec Josephi Spaeth et Mariae Annae Kaufei*
+1 NOTE https://www.filae.com/search?ln=Spaeth&fn=Anna+Maria&pln=Wusler&sy=1802&ey=1802&yf=5&pfn=Benedictus&ffn=Josephi&mfn=Mariae+Annae&fln=Spaeth&mln=Kaufei*
+0 @SWHK62@ SOUR
+1 TITL Filae • 1800 à 1806, mariage d’Anna Maria Spaeth, essai avec Kaufeisen, sans résultat
+1 NOTE https://www.filae.com/search?ln=Spaeth&fn=Anna+Maria&pln=Wusler&sy=1800&ey=1806&yf=5&pfn=Benedictus&ffn=Josephi&mfn=Mariae+Annae&fln=Spaeth&mln=Kaufeisen
+0 @SWHK63@ SOUR
+1 TITL Filae • 1800 à 1806, mariage d’Anna Maria Spaeth, essai avec Kauffeisen, sans résultat
+1 NOTE https://www.filae.com/search?ln=Spaeth&fn=Anna+Maria&pln=Wusler&sy=1800&ey=1806&yf=5&pfn=Benedictus&ffn=Josephi&mfn=Mariae+Annae&fln=Spaeth&mln=Kauffeisen
+0 @SWHK64@ SOUR
+1 TITL Filae • 1802 ou 1803, mariage d’Anna Maria Spaeth, essai avec Kaufeis*
+1 NOTE https://www.filae.com/search?ln=Spaeth&fn=Anna+Maria&pln=Wusler&sy=1802&ey=1803&yf=5&pfn=Benedictus&ffn=Josephi&mfn=Mariae+Annae&fln=Spaeth&mln=Kaufeis*
+0 @SWHK65@ SOUR
+1 TITL Filae • 1786, mariage de Magdalena Speth, essai avec Mariae Annae et un nom commençant par K
+1 NOTE https://www.filae.com/search?ln=Speth&fn=Magdalena&sy=1786&ey=1786&pln=Braun&pfn=Laurentius&fln=Speth&mfn=Mariae+Annae&mln=K*&yf=5
+0 @SWHK66@ SOUR
+1 TITL Filae • 1786, mariage de Magdalena Speth, filtre maternel Mariae Annae Kauf*
+1 NOTE https://www.filae.com/search?ln=Speth&fn=Magdalena&sy=1786&ey=1786&pln=Braun&pfn=Laurentius&fln=Speth&mfn=Mariae+Annae&yf=5&mln=Kauf*
+0 @SWHK67@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Maria Magdalena Späth de Haigerach, épouse de Lorenz Braun, source indiquée Marianne Barth
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=maria+magdalena
+0 @SWHK68@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Franziska Wüßler à Mittelbach, 10 avril 1816, n° 51 p. 11
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-192
+0 @SWHK69@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1816, Wüßler Franziska
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-210
+0 @SWHK70@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Anastasia Suhm et Joseph Wüßler, février 1818, n° 20 et 24, p. 4 et 5
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-238
+0 @SWHK71@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1818, Wüßler Joseph
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-262
+0 @SWHK72@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Ohlsbach, Theresia Wüßler, août 1838, n° 146, p. 292, première inscription complète à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-315
+0 @SWHK73@ SOUR
+1 TITL Filae • 1786, mariage de Magdalena Speth avec Laurentius Braun, Jos* Speth et Mariae Annae Kaufeis*
+1 NOTE https://www.filae.com/search?ln=Speth&fn=Magdalena&sy=1786&ey=1786&pln=Braun&pfn=Laurentius&fln=Speth&mfn=Mariae+Annae&yf=5&mln=Kaufeis*&ffn=Jos*
+0 @SWHK74@ SOUR
+1 TITL Filae • 1802, mariage d’Anna Maria Spaeth avec Benedictus Wusler, Josephi Spaeth et Mariae Annae Kaufeis*
+1 NOTE https://www.filae.com/search?ln=Spaeth&fn=Anna+Maria&pln=Wusler&sy=1802&ey=1802&yf=5&pfn=Benedictus&ffn=Josephi&mfn=Mariae+Annae&fln=Spaeth&mln=Kaufeis*
+0 @SWHK75@ SOUR
+1 TITL Filae • 1802 à 1810, les baptêmes d’Andreas et Magdalena, critères Benedicti Wusler et Spaeth
+1 NOTE https://www.filae.com/search?ln=Wusler&ffn=Benedicti&mln=Spaeth&sy=1802&ey=1810&yf=5
+0 @SWHK76@ SOUR
+1 TITL Filae • 1822, les quatre frères Braun, critères Lorenz et Spaeth
+1 NOTE https://www.filae.com/search?ln=Braun&sy=1822&ey=1822&yf=5&ffn=Lorenz&mln=Spaeth
+0 @SWHK77@ SOUR
+1 TITL Filae • Gengenbach, 1822, les quatre frères Braun, critère Lorenz
+1 NOTE https://www.filae.com/search?ln=Braun&sy=1822&ey=1822&ffn=Lorenz&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWHK78@ SOUR
+1 TITL Filae • Gengenbach, 1827 à 1850, les deux mentions d’Helena Braun, critères Paul et Wussler
+1 NOTE https://www.filae.com/search?ln=Braun&ffn=Paul&mln=Wussler&sy=1827&ey=1850&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWHK79@ SOUR
+1 TITL Filae • 1823, les deux relevés du mariage d’Agatha Wussler, critères Alois* et Fi*
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Agatha&sy=1823&ey=1823&pfn=Alois*&yf=5&pln=Fi*
+0 @SWHK80@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, 25 novembre 1822, mariages d’Andreas, Johannes et Benedict Braun, n° 35 à 37, p. 13 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-148
+0 @SWHK81@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, fin du mariage n° 37 du 25 novembre 1822, p. 14 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-149
+0 @SWHK82@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, table de 1822, les quatre mariés Braun, p. 1 et 13
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-150
+0 @SWHK83@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, table des mariages de 1822, lettres H et L, p. 13 et 1
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-151
+0 @SWHK84@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, 22 janvier 1822, Valentin Braun et Katharina Lehmann, n° 2, p. 1 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-141
+0 @SWHK85@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance et baptême de Cunigunda Braun à Hinterohlsbach, le 27 février 1823, n° 24, p. 12 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-381
+0 @SWHK86@ SOUR
+1 TITL Geneanet • Marianne Barth, Maria Magdalena Späth et Lorenz Braun, mariage de 1786
+1 NOTE https://gw.geneanet.org/mary0812?iz=2&lang=de&n=spath&p=maria+magdalena&type=fiche
+0 @SWHK87@ SOUR
+1 TITL Geneanet • Marianne Barth, Joseph Späth et les enfants du couple, Maria Magdalena et Franz Michael
+1 NOTE https://gw.geneanet.org/mary0812?iz=2&lang=de&n=spath&p=joseph&type=fiche
+0 @SWHK88@ SOUR
+1 TITL Filae • 1822, Valentin Braun et Katharina Lehmann, parents Lorenz et Spaeth
+1 NOTE https://www.filae.com/search?ln=Braun&sy=1822&ey=1822&yf=5&ffn=Lorenz&mln=Spaeth&fn=Valentin&pln=Lehmann&pfn=Katharina
+0 @SWHK89@ SOUR
+1 TITL Filae • 1822, Benedict Braun et Theresia Horn, parents Lorenz et Spaeth
+1 NOTE https://www.filae.com/search?ln=Braun&sy=1822&ey=1822&yf=5&ffn=Lorenz&mln=Spaeth&fn=Benedict&pln=Horn&pfn=Theresia
+0 @SWHK90@ SOUR
+1 TITL Filae • 1822, Johannes Braun et Franziska Hurst, parents Lorenz et Spaeth
+1 NOTE https://www.filae.com/search?ln=Braun&sy=1822&ey=1822&yf=5&ffn=Lorenz&mln=Spaeth&fn=Johannes&pln=Hurst&pfn=Franziska
+0 @SWHK91@ SOUR
+1 TITL Filae • 1822, Andreas Braun et Euphrosina, parents Lorenz et Spaeth
+1 NOTE https://www.filae.com/search?ln=Braun&sy=1822&ey=1822&yf=5&ffn=Lorenz&mln=Spaeth&fn=Andreas&pfn=Euphrosina
+0 @SWHK92@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, 21 avril 1832, décès d’Helena Braun, fille de Paul et de Magdalena, n° 55 p. 15, à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-73
+0 @SWHK93@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, table des décès de 1832, lettre B, Braun Helena
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-89
+0 @SWHK94@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1632, 13 janvier 1861, décès du maître cordonnier Joseph Braun, n° 13 p. 479 en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-490
+0 @SWHK95@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1632, 7 mai 1861, décès de Theresia Horn, veuve de Joseph Braun, n° 93 p. 506, à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-506
+0 @SWHK96@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Jakob Braun le 10 juillet 1823, n° 81 p. 35 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-392
+0 @SWHK97@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Valentin Braun le 9 février 1825, n° 25 p. 7 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-445
+0 @SWHK98@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Wendelin Braun, filleul de Paul Braun, octobre 1838, n° 176 p. 299 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-320
+0 @SWHK99@ SOUR
+1 TITL Geneanet • Christopher Braun, Joseph Benedikt Braun, mariage avec Theresia Horn et décès de 1861
+1 NOTE https://gw.geneanet.org/yankeeredneck?lang=en&n=braun&p=joseph+benedikt
+0 @SWHK100@ SOUR
+1 TITL Filae • 1822, Andreas Braun, père Lorenz et mère Spaeth, nom de la mariée en F
+1 NOTE https://www.filae.com/search?ln=Braun&sy=1822&ey=1822&yf=5&ffn=Lorenz&mln=Spaeth&fn=Andreas&pln=F*
+0 @SWHK101@ SOUR
+1 TITL Filae • 1823, Agatha Wussler, critères Alois* et Fie*t, deux relevés de mariage
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Agatha&sy=1823&ey=1823&pfn=Alois*&yf=5&pln=Fie*t
+0 @SWHK102@ SOUR
+1 TITL Filae • 1827 à 1850, Franziska Braun, fille de Paul, à Gengenbach, essai sans résultat
+1 NOTE https://www.filae.com/search?ln=Braun&ffn=Paul&fn=Franziska&sy=1827&ey=1850&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWHK103@ SOUR
+1 TITL Filae • 1822, Andreas Braun et Euphrosina Falk, père Lorenz et mère Spaeth
+1 NOTE https://www.filae.com/search?ln=Braun&sy=1822&ey=1822&yf=5&ffn=Lorenz&mln=Spaeth&fn=Andreas&pfn=Euphrosina&pln=Falk
+0 @SWHK104@ SOUR
+1 TITL Filae • 1822, Theresia Horn, épouse Braun, parents Martin et Suhm
+1 NOTE https://www.filae.com/search?ln=Horn&fn=Theresia&pln=Braun&ffn=Martin&mln=Suhm&sy=1822&ey=1822&yf=5
+0 @SWHK105@ SOUR
+1 TITL Filae • 1822 à 1840, recherche des enfants d’Andreas Braun et d’Euphrosina Falk
+1 NOTE https://www.filae.com/search?ln=Braun&ffn=Andreas&mln=Falk&mfn=Euphrosina&sy=1822&ey=1840&yf=5
+0 @SWHK106@ SOUR
+1 TITL Filae • 1822 à 1850, Joseph Braun et Theresia Horn, Gengenbach, relevés multiples à comparer
+1 NOTE https://www.filae.com/search?ln=Braun&ffn=Joseph&mln=Horn&mfn=Theresia&sy=1822&ey=1850&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SWHK107@ SOUR
+1 TITL Filae • 1822 à 1850, Kunegund, fille de Johann Braun et Franziska Hurst à Gengenbach
+1 NOTE https://www.filae.com/search?ln=Braun&ffn=Johann&mln=Hurst&mfn=Franziska&sy=1822&ey=1850&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
 0 TRLR
