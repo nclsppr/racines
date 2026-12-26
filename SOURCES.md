@@ -1835,7 +1835,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BMP17 | [Limédia • Metzer freies Journal, 10 avril 1934, p. 6 · Freyming, annonce des noces de Jean Kupper et Joséphine Adt](https://kiosque.limedia.fr/ark:/79345/dhs60brd99r4jhf6/p6) | 1 |
 | BMP18 | [AD Moselle • Merlebach, table des naissances, Johann Kupper le 26 octobre 1908 n° 129 et Julia Kupper le 8 septembre 1905 n° 76 · 9 NUM /8E462, vue 153, à gauche](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/153) | 1 |
 | BMP19 | [AD Moselle • Freyming, table des naissances, Robert Kupper, 16 juillet 1936 n° 104 · 9 NUM /8E243, vue 357, à droite](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/357) | 0 |
-| BMP20 | [AD Moselle • Freyming, table des naissances de 1903 à 1912, fin de la lettre K · 9 NUM /8E243, vue 123, à gauche](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/123) | 0 |
+| BMP20 | [AD Moselle • Freyming, table des naissances de 1903 à 1912, fin de la lettre K, lettre M, Johann Peter et Maria Margareta Mank le 17 janvier 1911 (n° 10 et 11), Maria Elisabeth le 9 mars 1912 · 9 NUM /8E243, vue 123, à gauche](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/123) | 0 |
 | FOS1 | Témoignage de Nicolas Pieper • Patrick, frère de Chantal, et souvenir des obsèques à Fos-sur-Mer | 3 |
 | LV9 | [Ville de Hombourg-Haut • Histoire de la cité de la Chapelle, à proximité de Freyming-Merlebach](https://www.hombourg-haut.fr/Ma-commune/Histoire.html) | 2 |
 | JFB1 | [Gallica • Journal de Forbach, n° 56 du 9 mars 1927, p. 3, 2ᵉ colonne, Jean Leydinger à Stiring-Wendel](https://gallica.bnf.fr/ark:/12148/bd6t54545325h/f3.image.r=Leydinger) | 1 |
@@ -1887,7 +1887,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BUC3 | [Vivre à Freyming-Merlebach • N° 81, juin 2021, p. 17 · Albert Pieper, 88 ans, date à comparer avec le décès de Sarreguemines](https://www.freyming-merlebach.fr/view_document.php?id=147#page=17) | 0 |
 | BUC4 | [Vivre à Freyming-Merlebach • N° 90, mai 2024, p. 8 · Monique Suzanne Houdart, veuve Pieper](https://www.freyming-merlebach.fr/view_document.php?id=299#page=8) | 0 |
 | BUC5 | [Vivre à Freyming-Merlebach • N° 87, juin 2023, p. 18 · Herbert Pawlak dans la rubrique des décès](https://www.freyming-merlebach.fr/view_document.php?id=257#page=18) | 0 |
-| MKP1 | [AD Moselle • Freyming, table des naissances, Léon Mank, ajout en rouge du 25 juillet 1917 · 9 NUM /8E243, vue 166](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/166) | 0 |
+| MKP1 | [AD Moselle • Freyming, table des naissances, Léon Mank, ajout en rouge du 25 juillet 1917, Aloise Mank le 5 mars 1914, n° 59, Nicolas Ferdinand le 5 mars 1916, n° 29 · 9 NUM /8E243, vue 166](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/166) | 0 |
 | MKP2 | [AD Moselle • Freyming, table des mariages, Jakob Mank, 5 avril 1910, n° 3 · 9 NUM /8E243, vue 133](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/133) | 0 |
 | MKP3 | [AD Moselle • Freyming, table des mariages, Maria Mercier, 5 avril 1910, n° 3 · 9 NUM /8E243, vue 134](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/134) | 0 |
 | MKP4 | [Filae • État civil, relevés associatifs, Léon Mank en 1938, recherche avec Anne Walter, Jacques Mank et Marie Mercier](https://www.filae.com/search?ln=Mank&fn=L%C3%A9on&ffn=Jacques&fln=Mank&sy=1938&ey=1938&yf=5&tab=0&mln=Mercier&mfn=Marie&pln=Walter&pfn=Anne) | 0 |
@@ -2025,8 +2025,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BRAD1 | [AD Moselle • Freyming, en-tête des mariages de 1933 à 1942, Anne Marie Adt le 15 juin 1936 n° 29 et Joséphine Marie Adt le 19 avril 1934 n° 20 · 9 NUM /8E243, vue 372](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/372) | 1 |
 | BRR2 | [AD Moselle • Freyming, début de la table des décès de 1933 à 1942, en-tête à droite · 9 NUM /8E243, vue 394](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/394) | 0 |
 | BRR3 | [AD Moselle • Freyming, mariage de Zina Cavallini, 29 décembre 1934, n° 59, à gauche · 9 NUM /8E243, vue 375](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/375) | 0 |
-| BRR4 | [AD Moselle • Freyming, mariages de Jacques Schneider, 2 septembre 1935, n° 37, et d’Elfriede Hildegarde Schmitt, 8 février 1936, n° 9, à gauche · 9 NUM /8E243, vue 389](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/389) | 0 |
-| BRR5 | [AD Moselle • Freyming, mariage d’Alphonsine Françoise Martine, 23 septembre 1938, n° 66, à droite · 9 NUM /8E243, vue 383](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/383) | 0 |
+| BRR4 | [AD Moselle • Freyming, mariages de Jacques Schneider, 2 septembre 1935, n° 37, et d’Elfriede Hildegarde Schmitt, 8 février 1936, n° 9, à gauche, Joseph Schouller, 20 décembre 1940, n° 5 · 9 NUM /8E243, vue 389](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/389) | 0 |
+| BRR5 | [AD Moselle • Freyming, mariage d’Alphonsine Françoise Martine, 23 septembre 1938, n° 66, à droite, Catherine Mank, 20 décembre 1940, n° 5 · 9 NUM /8E243, vue 383](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/383) | 0 |
 | BRR7 | [AD Moselle • Freyming, décès d’Elfriede Hildegarde, 26 février 1938, n° 14, sous Schmitt à droite · 9 NUM /8E243, vue 409](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/409) | 0 |
 | BRR8 | [AD Moselle • Freyming, décès d’Aloyse Rauschenberger, 23 juillet 1933, n° 68, en haut à droite · 9 NUM /8E243, vue 408](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/408) | 2 |
 | BRR9 | [Limédia • Metzer freies Journal, 28 juillet 1933, p. 6 · mort à 28 ans du gendre de la veuve Breyer, rue de la Montagne](https://kiosque.limedia.fr/ark:/79345/dsnvs48p1wdbwwv5/p6) | 2 |
@@ -4969,6 +4969,57 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | WCT5 | [Filae • Carte de la recherche sur Louise Walter avec Georges Walter et Anne Wussler, repère à Forbach](https://www.filae.com/search?ln=Walter&fn=Louise&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&sy=1905&ey=1905&tab=2&longmin=5.67993&latmin=49.18529&longmax=7.73987&latmax=49.66763&mz=10) | 0 |
 | PTR10 | [Filae • Baptême de Maria Anna Armbruster en 1812, recherche sous Johann Armbruster et Christina Boschert à Bad Peterstal-Griesbach](https://www.filae.com/search?ln=Armbruster&fn=Maria+Anna&mln=Boschert&mfn=Christina&ffn=Johann&sy=1812&ey=1812&yf=5&lon=8.21667&lat=48.43333&gid=3206151&fc=PPLA4&di=2925180&ri=2953481&pn=Bad+Peterstal-Griesbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) | 0 |
 | PTR11 | [Staatsarchiv Freiburg • L 10 n° 3620, Peterstal, naissance et baptême de M. Anna Armbruster en mai 1812, p. 9 n° 35, troisième acte à droite](https://www.landesarchiv-bw.de/plink/?f=5-489111-21) | 0 |
+| MFR1 | [Metzer freies Journal • 21 novembre 1930, p. 4, dernière colonne, sept enfants chez Jacques Mank et Marie Mercier à Freyming](https://kiosque.limedia.fr/ark:/79345/d3ngjr14gn5t2p7h/p4.item.r=Mank) | 0 |
+| MFR4 | [Insee via MatchID • Jean Pierre Mank, 17 janvier 1911 à Freyming, 2 septembre 1986 à Forbach, n° 353](https://deces.matchid.io/id/zTPQde1d2mkv) | 0 |
+| MFR6 | [Filae • Freyming, 1911, deux mentions de Jacques Mank comme père avec Marie Mercier](https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1911&ey=1911&yf=5) | 0 |
+| MFR9 | [Filae • Relevé de naissance en 1914, recherche par Jacques Mank et Marie Mercier, le père](https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1914&ey=1914&yf=5) | 0 |
+| MFR10 | [Filae • Même relevé en 1914, recherche par Marie Mercier et Jacques Mank, la mère](https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1914&ey=1914&yf=5) | 0 |
+| MFR13 | [Insee via MatchID • Catherine Mank, 25 avril 1920 à Nassweiler, 9 juillet 2008 à Béning-lès-Saint-Avold, n° 6](https://deces.matchid.io/id/vSLNo4jycgeA) | 0 |
+| MFR14 | [Filae • Catherine Mank, née en Allemagne en 1920, recherche avec les noms des deux parents](https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1920&ey=1930) | 0 |
+| MFR16 | [Filae • Cinq prénoms de 1911 à 1917, recherches avec Jacques Mank et Marie Mercier comme parents](https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1910&ey=1919) | 0 |
+| MFR17 | [Filae • Les deux enfants de 1912 et 1916 dans les relevés nominatifs Mank et Mercier](https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1912&ey=1916) | 0 |
+| MFR19 | [AD Moselle • Freyming, mariages, Marie Marguerite Mank, 10 septembre 1931, n° 58 · 9 NUM /8E243, vue 296](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/296) | 0 |
+| MFR20 | [AD Moselle • Freyming, mariages, Gauthier Nicolas Ohlmann, 10 septembre 1931, n° 58 · 9 NUM /8E243, vue 299](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/299) | 0 |
+| MFR21 | [Filae • Marie Marguerite Mank, née en 1911, recherche avec ses parents et le conjoint Ohlmann](https://www.filae.com/search?ln=Mank&ffn=Jacques&mln=Mercier&yf=5&pln=Ohlmann) | 0 |
+| MFR22 | [Filae • Gauthier Nicolas Ohlmann, relevé du mariage avec Marie Marguerite Mank](https://www.filae.com/search?ln=Ohlmann&pln=Mank&pfn=Marie+Marguerite&yf=5) | 0 |
+| MFR23 | [AD Moselle • Freyming, décès de Marie Marguerite Mank, 18 mars 1932, n° 37, à droite · 9 NUM /8E243, vue 327](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/327) | 0 |
+| MFR24 | [Filae • Mention d’une première épouse dans le relevé du mariage Ohlmann de 1938](https://www.filae.com/search?ln=Mank&fn=Marie+Marguerite&pln=Ohlmann&sy=1938&ey=1938&yf=5) | 0 |
+| MFR25 | [Metzer freies Journal • 24 mars 1938, vue 6, Freyming, noces annoncées de Gauthier Ohlmann de Sainte-Barbe et Frieda Panter de Creutzwald](https://kiosque.limedia.fr/ark:/79345/dwpwpmt2kghktjnh/p6.item.r=Ohlmann) | 0 |
+| MFR26 | [AD Moselle • Freyming, mariage de Gauthier Ohlmann et Frieda Panter le 9 avril 1938, n° 23 · 9 NUM /8E243, vue 386](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/386) | 0 |
+| MFR29 | [Filae • Catherine Mank, recherche par le prénom de son père, le nom de sa mère et son conjoint Schouller](https://www.filae.com/search?ln=Mank&ffn=Jacques&mln=Mercier&yf=5&pln=Schouller) | 0 |
+| MFR30 | [Filae • Joseph Schouller, recherche par son épouse Catherine Mank](https://www.filae.com/search?ln=Schouller&pln=Mank&pfn=Catherine&yf=5) | 0 |
+| MFR31 | [Filae • Décès de Jean Pierre Mank, recherche par le prénom de son père et les noms Mercier et Schwartz](https://www.filae.com/search?ln=Mank&ffn=Jacques&mln=Mercier&yf=5&pln=Schwartz) | 0 |
+| MFR32 | [Filae • Marie Joséphine Schwartz, citée comme ex-conjointe au décès de Jean Pierre Mank](https://www.filae.com/search?ln=Schwartz&pln=Mank&pfn=Jean+Pierre&yf=5) | 0 |
+| MFR33 | [Le Républicain lorrain • 10 mars 1938, p. 7, quatrième colonne, médaille d’argent de Jacques Mank](https://kiosque.limedia.fr/ark:/79345/dr7plbkjq81ggf57/p7.item.r=Mank) | 0 |
+| MFR34 | [Metzer freies Journal • 10 mars 1938, vue 6, cinquième colonne, médaille d’argent de Jacques Mank](https://kiosque.limedia.fr/ark:/79345/dhbhc9v405w04f4g/p6.item.r=Mank) | 0 |
+| MFR35 | [Metzer freies Journal • 14 avril 1937, vue 8, photographie de l’équipe de l’AS Freyming, joueur Mank sans prénom](https://kiosque.limedia.fr/ark:/79345/dhc9lpn63wtk10w4/p8.item.r=Mank) | 0 |
+| MFR36 | [Filae • Le mariage de 1910, Jacques Mank né en Allemagne en 1884, épouse Marie Mercier](https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1910&ey=1910&yf=5) | 0 |
+| MFR37 | [Filae • Le mariage de 1910, Marie Mercier née en Moselle en 1888, époux Jacques Mank](https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5) | 0 |
+| MFR38 | [Filae • Gauthier Nicolas Ohlmann, né en 1911, mariage avec Frieda Panter](https://www.filae.com/search?ln=Ohlmann&fn=Gauthier&pln=Panter&yf=5) | 0 |
+| MFR39 | [Filae • Frieda Panter, née en Allemagne en 1910, mariage avec Gauthier Ohlmann](https://www.filae.com/search?ln=Panter&pln=Ohlmann&pfn=Gauthier&yf=5) | 0 |
+| MFR40 | [Filae • Joseph Schouller, né en Moselle en 1914, mariage avec Mank](https://www.filae.com/search?ln=Schouller&fn=Joseph&pln=Mank&yf=5) | 0 |
+| MFR41 | [Filae • Jean Pierre Mank, fils de Jacques, recherche avec les noms Mercier et Schwartz au décès de 1986](https://www.filae.com/search?ln=Mank&fn=Jean+Pierre&pln=Schwartz&ffn=Jacques&mln=Mercier&sy=1986&ey=1986&yf=5) | 0 |
+| MFR42 | [Filae • Nicolas Ferdinand Mank, né en 1916, recherche avec Jacques Mank et Mercier comme parents](https://www.filae.com/search?ln=Mank&fn=Nicolas+Ferdinand&ffn=Jacques&mln=Mercier&yf=5) | 0 |
+| MFR43 | [Insee via MatchID • Gauthier Nicolas dit Walter Ohlmann, né à Baltersweiler le 30 juin 1911 et mort à Freyming-Merlebach le 19 juillet 2000, n° 222](https://deces.matchid.io/id/RDI8QXH_BY84) | 0 |
+| MFR44 | [Insee via MatchID • Joseph Schouller, né à Woustviller le 15 novembre 1914 et mort à Béning-lès-Saint-Avold le 22 mai 1986, n° 10](https://deces.matchid.io/id/CBZJ_SbTKnud) | 0 |
+| MFR45 | [Insee via MatchID • Gauthier Jean Ohlmann, né le 4 mars 1932 à Freyming, mort le 25 avril 2024 à Saint-Avold, n° 219](https://deces.matchid.io/id/vPXVbkOjubQ_) | 0 |
+| MFR46 | [AD Moselle • Freyming, naissance de Gauthier Jean Ohlmann le 4 mars 1932, n° 44, page de droite · 9 NUM /8E243, vue 260](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/260) | 0 |
+| MFR47 | [Filae • Jacques Mank, père d’un marié de 1910, recherche par une conjointe prénommée Barbe](https://www.filae.com/search?ln=Mank&fn=Jacques&pfn=Barbe&sy=1910&ey=1910&yf=5) | 0 |
+| MFR48 | [Filae • Jacques Mank et Marie Mercier en 1910, recherche avec les prénoms de Jacques et de Barbe comme parents du marié](https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1910&ey=1910&yf=5&ffn=Jacques&mfn=Barbe) | 0 |
+| MFR49 | [Filae • Marie Mercier et Jacques Mank en 1910, recherche avec Pierre et Marie comme parents de la mariée](https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5&ffn=Pierre&mfn=Marie) | 0 |
+| MFR50 | [Filae • Recherche du mariage de Marie Mercier en 1910 avec la variante Rouget, sans correspondance](https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5&ffn=Pierre&mfn=Marie&mln=Rouget) | 0 |
+| MFR51 | [Filae • Recherche du mariage de Marie Mercier en 1910 avec la variante Rouge, sans correspondance](https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5&ffn=Pierre&mfn=Marie&mln=Rouge) | 0 |
+| MFR52 | [AD Moselle • Freyming, naissances de Nicole Renée, Marlyse Catherine et Agathe Alice Mank · 9 NUM /8E243, vue 437](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/437) | 0 |
+| MFR53 | [Insee via MatchID • Marlyse Catherine Mank, 9 avril 1947 à Freyming, 28 décembre 1998 à Freyming-Merlebach, n° 358](https://deces.matchid.io/id/sMp4-tVvz425) | 0 |
+| MFR54 | [Geneanet • Édouard Jacobs, Marie Mercier, servante à Freyming, épouse de Jacques Manck, fille de Pierre et de Maria Rouget](https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&oc=2&p=marie) | 0 |
+| MFR55 | [Geneanet • Édouard Jacobs, Jacques Manck, conjoint de Marie Mercier](https://gw.geneanet.org/ejacobs?lang=fr&n=manck&p=jacques) | 0 |
+| MFR56 | [Geneanet • Édouard Jacobs, Pierre Mercier, forgeron et machiniste, les onze enfants du couple](https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&p=pierre) | 0 |
+| MFR57 | [Geneanet • Édouard Jacobs, Maria Rouget, dite aussi Rouge, mariage du 9 novembre 1887 à Ludweiler](https://gw.geneanet.org/ejacobs?lang=fr&n=rouget&oc=2&p=maria) | 0 |
+| MFR58 | [Geneanet • Édouard Jacobs, Georges Mercier, jardinier, de Creutzwald à Freyming](https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&oc=1&p=georges) | 0 |
+| MFR59 | [Geneanet • Édouard Jacobs, Anne Élisabeth Schwartz et Georges Mercier, 11 octobre 1864 à Freyming](https://gw.geneanet.org/ejacobs?lang=fr&n=schwartz&oc=1&p=anne+elisabeth) | 0 |
+| MFR60 | [Geneanet • Édouard Jacobs, Josef Rouget, mineur à Lauterbach, 1835–1874](https://gw.geneanet.org/ejacobs?lang=fr&n=rouget&p=josef) | 0 |
+| MFR61 | [Geneanet • Édouard Jacobs, Barbara Kerner, 1834–1909, mariage avec Josef Rouget](https://gw.geneanet.org/ejacobs?lang=fr&n=kerner&p=barbara) | 0 |
+| MFR62 | [Ahnen im Saarland • Nachkommen von Hanß Festor, p. 48, famille 384, mariage Kerner et Rouget, parents des deux époux, extrait indexé](https://ahnen-im-saarland.de/Familienbuecher/FBW%20Festor%20Hanss%20Jacob%201654-1734.pdf#page=48) | 0 |
 
 ## Pistes annexes
 

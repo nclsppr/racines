@@ -4400,9 +4400,9 @@ Sources · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/21
 
 ### Anne Marie Walter et Léon Mank
 
-À Merlebach, la table donne Anne Marie Walter le 17 juillet 1918, n° 57. Un mariage n° 46 réunit Léon Mank et Anne Walter le 27 septembre 1938. Dans les deux sens, le relevé renvoie à une Anne Marie née en 1918 et à un Léon né en 1917. Un Léon Mank né le 25 juillet 1917 à Freyming est mort à Forbach le 18 avril 2002. Le mariage est la pièce qui permettrait de situer Anne Marie par rapport à Rose.
+À Merlebach, la table donne Anne Marie Walter le 17 juillet 1918, n° 57. Un mariage n° 46 réunit Léon Mank et Anne Walter le 27 septembre 1938. Dans les deux sens, le relevé renvoie à une Anne Marie née en 1918 et à un Léon né en 1917. Un Léon Mank né le 25 juillet 1917 à Freyming est mort à Forbach le 18 avril 2002. En cherchant les mariages de Rose en 1928 et d’Anne Marie en 1938 avec les mêmes noms de parents, Georges Walter et Anne Wussler, on retrouve les deux couples dans l’index. Rose et Anne Marie seraient donc sœurs. La lecture des filiations dans les actes reste décisive.
 
-Sources · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [LY68](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/401) · [FI10](https://www.filae.com/search?ln=Walter&pln=Mank) · [FI11](https://www.filae.com/search?ln=Mank&pln=Walter) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [LY72](https://deces.matchid.io/id/Nx2X-4Q8VHJR)
+Sources · [WUS8](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Anne&pln=Mank&pfn=Leon) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler) · [LY66](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/219) · [LY68](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/401) · [FI10](https://www.filae.com/search?ln=Walter&pln=Mank) · [FI11](https://www.filae.com/search?ln=Mank&pln=Walter) · [FI17](https://www.filae.com/search?ln=Walter&sy=1900&ey=2010&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&mfn=Anne&ffn=Georges&fln=Walter&yf=5&pf=2) · [LY72](https://deces.matchid.io/id/Nx2X-4Q8VHJR)
 
 ### Hélène, Jean et Emma
 
@@ -6773,6 +6773,78 @@ Sources · [HWM5](https://kiosque.limedia.fr/ark:/79345/d0xr84d46l93rm71/p5.item
 
 ### Jacques Mank au front de taille
 
-En mars 1938, trois journaux publient le même palmarès de médailles du travail. On y lit le nom de Jacques Mank, ouvrier piqueur à Freyming, à la société houillère de Sarre et Moselle. Au fond, le piqueur était chargé de détacher le charbon de la veine. Léon Mank, le mari d’Anne Walter, avait un père nommé Jacques à Freyming. L’ouvrier pourrait être cet homme. La liste donne l’employeur, sans préciser l’âge ni le nom de l’épouse.
+En mars 1938, trois journaux publient le même palmarès de médailles du travail. Le 10 mars, les éditions française et allemande précisent que la médaille de Jacques Mank est en argent. On y lit le nom de Jacques Mank, ouvrier piqueur à Freyming, à la société houillère de Sarre et Moselle. Au fond, le piqueur était chargé de détacher le charbon de la veine. Léon Mank, le mari d’Anne Walter, avait un père nommé Jacques à Freyming. L’ouvrier pourrait être cet homme. La liste donne l’employeur, sans préciser l’âge ni le nom de l’épouse.
 
-Sources · [HWM7](https://kiosque.limedia.fr/ark:/79345/d8glff5jhlk1vj8r/p5.item.r=Mank) · [HWM8](https://kiosque.limedia.fr/ark:/79345/d214tdjv5qtlzq14/p5.item.r=Mank) · [HWM6](https://kiosque.limedia.fr/ark:/79345/d7s38jc5lf6j5qjn/p9.item.r=Mank) · [HWM13](https://archives-nationales-travail.culture.gouv.fr/Mediatheque/Images/Expo-mines2/Synopsis-de-l-exposition#page=15) · [MKP1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/166) · [MKP5](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/520)
+Sources · [MFR33](https://kiosque.limedia.fr/ark:/79345/dr7plbkjq81ggf57/p7.item.r=Mank) · [MFR34](https://kiosque.limedia.fr/ark:/79345/dhbhc9v405w04f4g/p6.item.r=Mank) · [HWM7](https://kiosque.limedia.fr/ark:/79345/d8glff5jhlk1vj8r/p5.item.r=Mank) · [HWM8](https://kiosque.limedia.fr/ark:/79345/d214tdjv5qtlzq14/p5.item.r=Mank) · [HWM6](https://kiosque.limedia.fr/ark:/79345/d7s38jc5lf6j5qjn/p9.item.r=Mank) · [HWM13](https://archives-nationales-travail.culture.gouv.fr/Mediatheque/Images/Expo-mines2/Synopsis-de-l-exposition#page=15) · [MKP1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/166) · [MKP5](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/520)
+
+### Les sept enfants de la rue Principale
+
+En août puis en novembre 1930, deux journaux donnent le même chiffre pour le foyer de Jacques Mank et Marie Mercier à Freyming. Ils ont sept enfants. Mais les journaux ne donnent aucun prénom. Dans la table de Freyming, une ligne ajoutée à l’encre rouge nomme Léon et ses deux parents. Pour les six autres, on peut rapprocher les tables des relevés de naissance et des noms qui figurent au bas du faire-part de Jacques en 1948. Le cas d’Aloise reste le plus incertain.
+
+Sources · [MFR1](https://kiosque.limedia.fr/ark:/79345/d3ngjr14gn5t2p7h/p4.item.r=Mank) · [HWM5](https://kiosque.limedia.fr/ark:/79345/d0xr84d46l93rm71/p5.item.r=Mank) · [MKP1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/166) · [BMP20](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/123) · [MFR16](https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1910&ey=1919) · [MFR17](https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1912&ey=1916) · [MFR14](https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1920&ey=1930) · [MKP6](https://kiosque.limedia.fr/ark:/79345/d06swcqqvl7wrxxl/p3.item.r=Mank)
+
+### Deux actes du 17 janvier 1911
+
+Le premier nom est Johann Peter Mank, le dixième acte de l’année. Pour trouver le onzième, il faut sauter une ligne. Entre le garçon et Maria Margareta, la table a intercalé Maria Elisabeth, née en mars 1912. Les deux actes consécutifs du 17 janvier 1911 et les deux mentions de Jacques et de Marie dans l’index de cette année-là suggèrent que Jean Pierre et Marie Marguerite étaient jumeaux. Au décès de Jean Pierre à Forbach, le 2 septembre 1986, le relevé cite Marie Joséphine Schwartz comme son ex-conjointe.
+
+Sources · [BMP20](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/123) · [MFR6](https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1911&ey=1911&yf=5) · [MFR16](https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1910&ey=1919) · [MFR21](https://www.filae.com/search?ln=Mank&ffn=Jacques&mln=Mercier&yf=5&pln=Ohlmann) · [MFR4](https://deces.matchid.io/id/zTPQde1d2mkv) · [MFR31](https://www.filae.com/search?ln=Mank&ffn=Jacques&mln=Mercier&yf=5&pln=Schwartz) · [MFR32](https://www.filae.com/search?ln=Schwartz&pln=Mank&pfn=Jean+Pierre&yf=5) · [MFR41](https://www.filae.com/search?ln=Mank&fn=Jean+Pierre&pln=Schwartz&ffn=Jacques&mln=Mercier&sy=1986&ey=1986&yf=5)
+
+### Un même jour de mars, à deux ans d’intervalle
+
+À la vue 166, les deux lignes du 5 mars se suivent. Nicolas Ferdinand, inscrit le premier, est né en 1916. Aloise, à la ligne suivante, figure sous le n° 59 de 1914. Pour Nicolas Ferdinand, la recherche par les deux parents retrouve son prénom. Pour 1914, on retrouve Jacques Mank et Marie Mercier chacun dans son rôle de parent, mais le prénom de l’enfant reste caché. Seul l’acte n° 59 permettrait de trancher.
+
+Sources · [MKP1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/166) · [MFR9](https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1914&ey=1914&yf=5) · [MFR10](https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1914&ey=1914&yf=5) · [MFR17](https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1912&ey=1916) · [MFR42](https://www.filae.com/search?ln=Mank&fn=Nicolas+Ferdinand&ffn=Jacques&mln=Mercier&yf=5)
+
+### Marie Marguerite et Gauthier, six mois après les noces
+
+Les deux entrées du mariage n° 58 de Freyming réunissent Marie Marguerite Mank et Gauthier Nicolas Ohlmann le 10 septembre 1931. Six mois plus tard, une Marie Marguerite Mank meurt à Freyming, le 18 mars 1932. Quatorze jours auparavant, la commune a enregistré la naissance de Gauthier Jean Ohlmann. Le prénom du père présumé se répète, mais les tables taisent les noms des parents. Nous laissons cette naissance à part, de même que la date de décès de la jeune femme, jusqu’à lecture des actes.
+
+Sources · [MFR19](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/296) · [MFR20](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/299) · [MFR21](https://www.filae.com/search?ln=Mank&ffn=Jacques&mln=Mercier&yf=5&pln=Ohlmann) · [MFR22](https://www.filae.com/search?ln=Ohlmann&pln=Mank&pfn=Marie+Marguerite&yf=5) · [MFR23](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/327) · [MFR46](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/260) · [MFR45](https://deces.matchid.io/id/vPXVbkOjubQ_) · [MFR24](https://www.filae.com/search?ln=Mank&fn=Marie+Marguerite&pln=Ohlmann&sy=1938&ey=1938&yf=5)
+
+### Le Gauthier de la cité Sainte-Barbe
+
+En mars 1938, le journal de Metz annonce que Gauthier Ohlmann, de la cité Sainte-Barbe, va épouser Frieda Panter, de Creutzwald. La table de Freyming date leur mariage du 9 avril. Le relevé évoque une première épouse. L’Insee connaît un Gauthier Nicolas Ohlmann, né en 1911 à Baltersweiler et mort en 2000 à Freyming-Merlebach. Il porte aussi le prénom d’usage Walter. Rien dans ce « dit Walter » ne désigne la famille de Rose.
+
+Sources · [MFR25](https://kiosque.limedia.fr/ark:/79345/dwpwpmt2kghktjnh/p6.item.r=Ohlmann) · [MFR26](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/386) · [MFR24](https://www.filae.com/search?ln=Mank&fn=Marie+Marguerite&pln=Ohlmann&sy=1938&ey=1938&yf=5) · [MFR38](https://www.filae.com/search?ln=Ohlmann&fn=Gauthier&pln=Panter&yf=5) · [MFR39](https://www.filae.com/search?ln=Panter&pln=Ohlmann&pfn=Gauthier&yf=5) · [MFR43](https://deces.matchid.io/id/RDI8QXH_BY84)
+
+### Catherine, née de l’autre côté de la frontière
+
+La plus jeune des sept serait née le 25 avril 1920 à Nassweiler. L’index la retrouve avec les noms de Jacques Mank et Marie Mercier. À Freyming, le 20 décembre 1940, Catherine Mank épouse Joseph Schouller. Huit ans plus tard, les Schouller signent avec les Walter, les Ohlmann et les Schwartz le faire-part de Jacques. Catherine meurt en 2008 à Béning-lès-Saint-Avold. Un Joseph Schouller, né en 1914 comme le marié, y est mort en 1986. Il reste à vérifier son lieu de naissance dans l’acte de mariage.
+
+Sources · [MFR13](https://deces.matchid.io/id/vSLNo4jycgeA) · [MFR14](https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1920&ey=1930) · [BRR4](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/389) · [BRR5](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/383) · [MFR29](https://www.filae.com/search?ln=Mank&ffn=Jacques&mln=Mercier&yf=5&pln=Schouller) · [MFR30](https://www.filae.com/search?ln=Schouller&pln=Mank&pfn=Catherine&yf=5) · [MFR40](https://www.filae.com/search?ln=Schouller&fn=Joseph&pln=Mank&yf=5) · [MKP6](https://kiosque.limedia.fr/ark:/79345/d06swcqqvl7wrxxl/p3.item.r=Mank) · [MFR44](https://deces.matchid.io/id/CBZJ_SbTKnud)
+
+### Un Mank parmi les champions de Freyming
+
+Sur une photo publiée le 14 avril 1937, les joueurs de l’AS Freyming posent pour leur titre de champions de deuxième série. La légende donne un nom qui nous est familier, Mank. Aucun prénom ne permet de reconnaître le joueur avec certitude. La photo est à voir dans le journal en suivant le lien ci-dessous.
+
+Sources · [MFR35](https://kiosque.limedia.fr/ark:/79345/dhc9lpn63wtk10w4/p8.item.r=Mank)
+
+### Trois filles dans la table de Freyming
+
+Sur la même page, trois naissances portent le nom Mank. Nicole Renée est née le 5 novembre 1945, Marlyse Catherine le 9 avril 1947 et Agathe Alice le 13 août 1948. Pour Marlyse, le fichier des décès confirme la date et donne le 28 décembre 1998 à Freyming-Merlebach. Les parents ne figurent pas dans la table. Aucune des trois n’est attribuée à Léon et Anne sur cette seule base.
+
+Sources · [MFR52](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/437) · [MFR53](https://deces.matchid.io/id/sMp4-tVvz425)
+
+### Jakob et Maria dans les tables de Freyming
+
+Le 5 avril 1910, l’acte n° 3 réunit Jakob Mank et Maria Mercier. Les relevés du mariage situent la naissance de Jacques en Allemagne en 1884, celle de Marie en Moselle en 1888. Du côté de Jacques, deux recherches font ressortir les prénoms Jacques et Barbe. Le nom de naissance de Barbe manque encore. Édouard Jacobs écrit Manck et donne Marie Mercier comme servante à Freyming. Selon son arbre, elle est née le 31 août 1888 et morte le 23 février 1967.
+
+Sources · [MKP2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/133) · [MKP3](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/134) · [MFR36](https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1910&ey=1910&yf=5) · [MFR37](https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5) · [MFR47](https://www.filae.com/search?ln=Mank&fn=Jacques&pfn=Barbe&sy=1910&ey=1910&yf=5) · [MFR48](https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1910&ey=1910&yf=5&ffn=Jacques&mfn=Barbe) · [MFR54](https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&oc=2&p=marie) · [MFR55](https://gw.geneanet.org/ejacobs?lang=fr&n=manck&p=jacques)
+
+### Marie, l’aînée de onze enfants ?
+
+D’après la reconstitution de Freyming reprise par Édouard Jacobs, Pierre Mercier, forgeron et machiniste, a épousé Maria Rouget à Ludweiler le 9 novembre 1887. Leur aînée serait Marie, la mère de Léon. Dix autres enfants suivent entre 1890 et 1905. Le relevé du mariage de Marie en 1910 répond à la recherche avec Pierre et Marie comme parents. Dès qu’on précise le nom de sa mère, Rouget ou Rouge, le résultat disparaît. Il faut relire l’acte avant de tenir cette filiation pour acquise.
+
+Sources · [MFR54](https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&oc=2&p=marie) · [MFR56](https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&p=pierre) · [MFR57](https://gw.geneanet.org/ejacobs?lang=fr&n=rouget&oc=2&p=maria) · [MFR49](https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5&ffn=Pierre&mfn=Marie) · [MFR50](https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5&ffn=Pierre&mfn=Marie&mln=Rouget) · [MFR51](https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5&ffn=Pierre&mfn=Marie&mln=Rouge)
+
+### Le jardinier de Creutzwald
+
+La généalogie de Pierre Mercier fait apparaître un décalage de neuf mois. Sa naissance à Freyming est datée du 11 janvier 1864. Le mariage de ses parents présumés, le jardinier Georges Mercier et Anne Élisabeth Schwartz, est daté du 11 octobre de la même année. Les deux actes permettraient de savoir sous quel nom Pierre a été déclaré et si le mariage fait mention du petit garçon. Son père serait originaire de Creutzwald.
+
+Sources · [MFR56](https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&p=pierre) · [MFR58](https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&oc=1&p=georges) · [MFR59](https://gw.geneanet.org/ejacobs?lang=fr&n=schwartz&oc=1&p=anne+elisabeth)
+
+### De Merlebach à Lauterbach
+
+D’après Édouard Jacobs, Maria Rouget descendrait de Josef Rouget, mineur à Lauterbach, et de Barbara Kerner. Dans la généalogie des Festor, on retrouve ce couple marié à Ludweiler le 18 décembre 1861. Les parents de Barbara seraient Michel Kerner et Catharina Festor. Du côté de Josef, le relevé donne Michel Rouget, aussi écrit Ruge, né à Merlebach en 1805, et Catharina Becker. Ils meurent à Lauterbach à vingt-trois jours d’intervalle au printemps 1867. L’extrait consulté cite les fils Peter et Franz. Le lien avec Maria repose encore sur l’arbre de Jacobs.
+
+Sources · [MFR57](https://gw.geneanet.org/ejacobs?lang=fr&n=rouget&oc=2&p=maria) · [MFR60](https://gw.geneanet.org/ejacobs?lang=fr&n=rouget&p=josef) · [MFR61](https://gw.geneanet.org/ejacobs?lang=fr&n=kerner&p=barbara) · [MFR62](https://ahnen-im-saarland.de/Familienbuecher/FBW%20Festor%20Hanss%20Jacob%201654-1734.pdf#page=48)

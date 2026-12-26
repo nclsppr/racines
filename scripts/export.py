@@ -1068,6 +1068,15 @@ relative_birth_refs.update({965779:['HWM2','HWM4'],965780:['HWM2','HWM4']})
 for sibling,record in [(965781,'HWM9'),(965782,'HWM10'),(965783,'HWM11'),(965784,'HWM12')]:
     relative_birth_refs[sibling]=['HWM2','HWM4',record]
     relative_death_refs[sibling]=[record]
+relative_birth_refs.update({
+    960273:['MFR36'],960274:['MFR54','MFR37'],
+    965785:['BMP20','MFR4','MFR16'],965786:['BMP20','MFR21','MFR16'],
+    965787:['BMP20','MFR17'],965788:['MKP1'],965789:['MKP1','MFR42'],
+    965790:['MFR13','MFR14'],965791:['MFR38','MFR22'],965792:['MFR39'],965793:['MFR40'],
+    965797:['MFR56'],965798:['MFR57'],965799:['MFR58'],965800:['MFR59'],
+    965801:['MFR60','MFR62'],965802:['MFR61','MFR62']
+})
+relative_death_refs.update({960273:['MKP5','MKP6'],960274:['MFR54'],965785:['MFR4','MFR41'],965790:['MFR13']})
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not birth) and not death)
@@ -1433,6 +1442,10 @@ for f,dad,mum,children,wed,ref in vallee.families:
     cite(ref.split())
 def extra_children(f):
     children=[i for i,parents,*_ in parentes.people if f==parents]
+    if f==960086:
+        # La fiche de Léon existait avant celles des autres enfants Mank.
+        children.remove(960025)
+        children.insert(5,960025)
     if f==964263:
         # Gauthier a sa propre fiche plus haut. Conserver l’ordre du décret.
         children.insert(3,920003)
@@ -1479,6 +1492,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','4 germinal an III. La pièce de divorce est citée dans le mariage de Metz.')
     if f==968309:text_line(2,'NOTE','8 pluviôse an V.')
     if f in (964239,964240) or 964244<=f<=964252:text_line(2,'NOTE','Mariage à confirmer sur le registre.')
+    if f==960086:text_line(1,'NOTE','Léon est le seul des sept dont la table de naissance nomme les parents. Les six autres filiations restent à vérifier.')
+    if f==964267:text_line(1,'NOTE','Marie Joséphine Schwartz figure comme ex-conjointe au décès de Jean Pierre Mank.')
+    if f==964268:text_line(1,'NOTE','Prénoms du couple proposés à partir du relevé de 1910. Nom de Barbe à établir.')
+    if 964269<=f<=964271:text_line(2,'NOTE','D’après une reconstitution familiale. Contrôler le registre original.')
     if 964258<=f<=964262:event('MARR',refs=['MLE16'])
     if f==964263:
         event('MARR',refs=['HWM2','HWM4'])

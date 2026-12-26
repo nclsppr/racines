@@ -120,6 +120,14 @@ Dans [le baptême de Theresia en 1868](https://www.landesarchiv-bw.de/plink/?f=5
 
 À Mittelbach, [le décès n° 95 de Johannes Armbruster](https://www.landesarchiv-bw.de/plink/?f=5-482262-457), veuf de 70 ans le 29 mai 1850, correspond au nom et au hameau du mari de Christina Boschert. L’acte ne nomme ni sa femme ni ses parents. Le rattachement exige donc une autre pièce.
 
+### Anne Marie Walter et les sept enfants Mank
+
+Les recherches par Georges Walter et Anne Wussler ramènent à la fois [Rose en 1928](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler) et [Anne, épouse de Léon Mank](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Anne&pln=Mank&pfn=Leon). Il manque les filiations des actes eux-mêmes. Il s’agit d’une piste sur la fratrie de Rose. Les ascendants de Léon sont une branche par alliance.
+
+[La table de Freyming](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/166) donne les parents de Léon en rouge. Le [journal du 21 novembre 1930](https://kiosque.limedia.fr/ark:/79345/d3ngjr14gn5t2p7h/p4.item.r=Mank) confirme le nombre de sept enfants. Les six autres filiations proposées restent signalées dans [la fratrie](https://racines.pieper.fr/#septmank) et dans le GEDCOM. Vérifier en priorité le n° 59 de 1914, puis les n° 10 et 11 du 17 janvier 1911. Le [faire-part de 1948](https://kiosque.limedia.fr/ark:/79345/d06swcqqvl7wrxxl/p3.item.r=Mank) réunit les noms retrouvés au fil des mariages. On ignore le prénom du [joueur de l’AS Freyming](https://kiosque.limedia.fr/ark:/79345/dhc9lpn63wtk10w4/p8.item.r=Mank).
+
+[Édouard Jacobs](https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&oc=2&p=marie) donne à Marie Mercier les parents Pierre Mercier et Maria Rouget. Les recherches sur le mariage Mank et Mercier, n° 3 du 5 avril 1910, retrouvent les deux prénoms. Les recherches plus précises avec Rouget et Rouge restent sans résultat. La branche de Ludweiler est donc à vérifier dès cette première génération.
+
 ### Gauthier Hewener, mari d’Irène, et les Mank de Freyming
 
 [Le décret du 13 décembre 1927](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ069716_D-medium.jpg), BB/34/460, document 65, feuillet 7, première entrée, donne les parents de Gauthier Frédéric Jean Hewener. Nicolas est mineur à Freyming et Marie Karrenbauer est née à Altenkessel. Les trois prénoms de Gauthier et sa naissance le 24 avril 1922 concordent avec le [fichier des décès](https://racines.pieper.fr/#proche-920003). Les [cinq enfants mineurs du décret](https://racines.pieper.fr/#enfantshewener) sont identifiés séparément. Cette filiation ne dépend pas du rattachement d’Irène à la famille de Lucien.

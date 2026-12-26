@@ -268,6 +268,9 @@ const kinSections={
  hewener1927:[920002,920003,965779,965780],deuxfamilles1930:[965780,960274,920003,960025],piqueurmank:[960273,960025],
  georgarmbruster:[27],wilhelmettheresia:[27],magdalenazapf:[27],
  deuxpeintres:[26],ludweiler:[13],mai1812:[27],temoinandreas:[27],
+ septmank:[940008,960025,960273,960274,965785,965786,965787,965788,965789,965790],jumeauxmank:[965785,965786,965794],marsmank:[965788,965789],
+ mankohlmann:[965786,965791],citesaintebarbe:[965791,965792],catherinemank:[965790,965793],mank1947:[940008,960025],
+ jakobmaria:[960273,960274,965795,965796],servantefreyming:[960274,965797,965798],jardiniermercier:[965797,965799,965800],rougetlaut:[965798,965801,965802,965803,965804,965805,965806],
  fratriecl:[960049,960050,960051,960052,960053,960054,960055],convoi:[960040,960041,960089,960132,960042,960133,960134],
  deuxliliane:[960089,960042,960132,960133,960134],
  hubert:[960040,960041],odette:[960089,960042,960049],deuxeugene:[960040,965077],adelejuvelize:[965078],humbertjuvelize:[900101,965079],alphonsejuvelize:[900102,965080],
@@ -387,7 +390,7 @@ const childrenOf=id=>[...new Set([...(kids[id]||[]),...(id===1?[1,...sisters]:[i
 const personLink=(id,desc)=>P[id]?member(P[id],desc):relativeMember(id,desc);
 const mothers=new Set(people.map(p=>p.mother));
 const femaleOf=id=>P[id]?mothers.has(id):relatives[id].sex==='F';
-const sexed=(id,m,f)=>!P[id]&&!relatives[id].sex?m+' ou '+f.toLowerCase():femaleOf(id)?f:m;
+const sexed=(id,m,f)=>!P[id]&&!['M','F'].includes(relatives[id].sex)?m+' ou '+f.toLowerCase():femaleOf(id)?f:m;
 // Each level lists a person once, even when two branches meet there.
 function levels(id,next){
  const seen=new Set([id]),all=[];

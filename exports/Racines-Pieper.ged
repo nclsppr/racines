@@ -53732,22 +53732,20 @@
 2 GIVN Jacques
 2 SURN MANK
 1 SEX M
+1 BIRT
+2 DATE 1884
+2 PLAC Allemagne
+2 SOUR @SMFR36@
 1 DEAT
 2 DATE 14 NOV 1948
 2 PLAC Freyming
-2 SOUR @SMKP1@
-2 SOUR @SMKP2@
-2 SOUR @SMKP3@
 2 SOUR @SMKP5@
 2 SOUR @SMKP6@
-2 SOUR @SHWM5@
-2 SOUR @SHWM6@
-2 SOUR @SHWM7@
-2 SOUR @SHWM8@
-2 SOUR @SHWM13@
+1 FAMC @F964268@
+2 STAT challenged
 1 FAMS @F960086@
-1 NOTE Jakob au mariage. Trois journaux de mars 1938 citent un Jacques Mank, ouvrier piqueur chez Sarre-et-Moselle à Freyming. L’identité de cet ouvrier avec le père de Léon reste à vérifier. Le faire-part indique 64 ans et associe le
-2 CONC s familles Mank et Walter aux obsèques du 17 novembre.
+1 NOTE Jakob au mariage. Son père aurait le même prénom et sa mère s’appellerait Barbe. Les listes de mars 1938 citent un Jacques Mank, ouvrier piqueur chez Sarre-et-Moselle à Freyming. L’identité de cet ouvrier avec le père de Léo
+2 CONC n reste à vérifier. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.
 1 SOUR @SMKP1@
 1 SOUR @SMKP2@
 1 SOUR @SMKP3@
@@ -53758,19 +53756,494 @@
 1 SOUR @SHWM7@
 1 SOUR @SHWM8@
 1 SOUR @SHWM13@
+1 SOUR @SMFR33@
+1 SOUR @SMFR34@
+1 SOUR @SMFR36@
+1 SOUR @SMFR47@
+1 SOUR @SMFR48@
 0 @I960274@ INDI
-1 RESN privacy
 1 NAME Marie /MERCIER/
 2 GIVN Marie
 2 SURN MERCIER
 1 SEX F
+1 BIRT
+2 DATE 31 AUG 1888
+2 PLAC Freyming
+2 SOUR @SMFR54@
+2 SOUR @SMFR37@
+1 DEAT
+2 DATE 23 FEB 1967
+2 PLAC Freyming
+2 SOUR @SMFR54@
+1 OCCU Servante
+2 SOUR @SMKP1@
+2 SOUR @SMKP2@
+2 SOUR @SMKP3@
+2 SOUR @SMKP7@
+2 SOUR @SHWM5@
+2 SOUR @SMFR1@
+2 SOUR @SMFR37@
+2 SOUR @SMFR49@
+2 SOUR @SMFR50@
+2 SOUR @SMFR51@
+2 SOUR @SMFR54@
+2 SOUR @SMFR55@
+2 SOUR @SMFR56@
+2 SOUR @SMFR57@
+1 FAMC @F964269@
+2 STAT challenged
 1 FAMS @F960086@
-1 NOTE Maria lors de son mariage avec Jakob Mank en 1910. Citée en 1930 avec sept enfants, puis à nouveau en 1950 dans les listes de la médaille de bronze de la Famille française.
+1 NOTE Maria lors de son mariage avec Jakob Mank en 1910. Les dates précises et la profession viennent de la généalogie d’Édouard Jacobs. L’année de naissance concorde avec le relevé de mariage. Le nom de naissance de sa mère rest
+2 CONC e à confirmer. Citée en 1930 avec sept enfants, puis à nouveau en 1950 dans les listes de la médaille de bronze de la Famille française.
 1 SOUR @SMKP1@
 1 SOUR @SMKP2@
 1 SOUR @SMKP3@
 1 SOUR @SMKP7@
 1 SOUR @SHWM5@
+1 SOUR @SMFR1@
+1 SOUR @SMFR37@
+1 SOUR @SMFR49@
+1 SOUR @SMFR50@
+1 SOUR @SMFR51@
+1 SOUR @SMFR54@
+1 SOUR @SMFR55@
+1 SOUR @SMFR56@
+1 SOUR @SMFR57@
+0 @I965785@ INDI
+1 NAME Jean Pierre /MANK/
+2 GIVN Jean Pierre
+2 SURN MANK
+1 SEX M
+1 BIRT
+2 DATE 17 JAN 1911
+2 PLAC Freyming
+2 SOUR @SBMP20@
+2 SOUR @SMFR4@
+2 SOUR @SMFR16@
+1 DEAT
+2 DATE 2 SEP 1986
+2 PLAC Forbach
+2 SOUR @SMFR4@
+2 SOUR @SMFR41@
+1 FAMC @F960086@
+2 STAT challenged
+1 FAMS @F964267@
+1 NOTE Johann Peter dans la table, n° 10. Les prénoms de ses parents viennent du relevé. Le n° 11 du même jour fait de Marie Marguerite sa jumelle probable. L’index du décès, n° 353, cite Marie Joséphine Schwartz comme ex-conjointe.
+1 SOUR @SBMP20@
+1 SOUR @SMFR4@
+1 SOUR @SMFR6@
+1 SOUR @SMFR16@
+1 SOUR @SMFR31@
+1 SOUR @SMFR32@
+1 SOUR @SMFR41@
+0 @I965786@ INDI
+1 NAME Marie Marguerite /MANK/
+2 GIVN Marie Marguerite
+2 SURN MANK
+1 SEX F
+1 BIRT
+2 DATE 17 JAN 1911
+2 PLAC Freyming
+2 SOUR @SBMP20@
+2 SOUR @SMFR21@
+2 SOUR @SMFR16@
+1 FAMC @F960086@
+2 STAT challenged
+1 FAMS @F964264@
+1 NOTE Maria Margareta, n° 11. Jumelle probable de Jean Pierre. Épouse de Gauthier Nicolas Ohlmann en 1931. Un décès au même nom figure le 18 mars 1932 à Freyming, n° 37. Le veuvage mentionné en 1938 renforce cette piste.
+1 SOUR @SBMP20@
+1 SOUR @SMFR6@
+1 SOUR @SMFR16@
+1 SOUR @SMFR19@
+1 SOUR @SMFR20@
+1 SOUR @SMFR21@
+1 SOUR @SMFR22@
+1 SOUR @SMFR23@
+1 SOUR @SMFR24@
+0 @I965787@ INDI
+1 NAME Marie Élisabeth /MANK/
+2 GIVN Marie Élisabeth
+2 SURN MANK
+1 SEX F
+1 BIRT
+2 DATE 9 MAR 1912
+2 PLAC Freyming
+2 SOUR @SBMP20@
+2 SOUR @SMFR17@
+1 FAMC @F960086@
+2 STAT challenged
+1 NOTE Dans la table, la ligne de Maria Elisabeth est intercalée entre les deux naissances de janvier 1911. Les relevés la rattachent à Jacques Mank et à Marie Mercier.
+1 SOUR @SBMP20@
+1 SOUR @SMFR16@
+1 SOUR @SMFR17@
+0 @I965788@ INDI
+1 NAME Aloise /MANK/
+2 GIVN Aloise
+2 SURN MANK
+1 SEX U
+1 BIRT
+2 DATE 5 MAR 1914
+2 PLAC Freyming
+2 SOUR @SMKP1@
+1 FAMC @F960086@
+2 STAT challenged
+1 NOTE N° 59. Les recherches par le père et la mère font ressortir une naissance en 1914. Le prénom de l’enfant reste masqué. C’est la filiation la plus incertaine des sept.
+1 SOUR @SMKP1@
+1 SOUR @SMFR9@
+1 SOUR @SMFR10@
+1 SOUR @SMFR17@
+0 @I965789@ INDI
+1 NAME Nicolas Ferdinand /MANK/
+2 GIVN Nicolas Ferdinand
+2 SURN MANK
+1 SEX M
+1 BIRT
+2 DATE 5 MAR 1916
+2 PLAC Freyming
+2 SOUR @SMKP1@
+2 SOUR @SMFR42@
+1 FAMC @F960086@
+2 STAT challenged
+1 NOTE N° 29. Dans la table, le 5 mars revient deux fois de suite, en 1916 pour Nicolas Ferdinand et en 1914 pour Aloise. Les parents de Nicolas Ferdinand ressortent de l’index.
+1 SOUR @SMKP1@
+1 SOUR @SMFR16@
+1 SOUR @SMFR17@
+1 SOUR @SMFR42@
+0 @I965790@ INDI
+1 NAME Catherine /MANK/
+2 GIVN Catherine
+2 SURN MANK
+1 SEX F
+1 BIRT
+2 DATE 25 APR 1920
+2 PLAC Nassweiler, Allemagne
+2 SOUR @SMFR13@
+2 SOUR @SMFR14@
+1 DEAT
+2 DATE 9 JUL 2008
+2 PLAC Béning-lès-Saint-Avold
+2 SOUR @SMFR13@
+1 FAMC @F960086@
+2 STAT challenged
+1 FAMS @F964266@
+1 NOTE La Catherine du relevé de mariage est née en Allemagne en 1920. Elle paraît correspondre à celle de l’Insee née à Nassweiler et décédée à Béning-lès-Saint-Avold, n° 6. Les noms de Jacques et de Mercier ressortent de la rec
+2 CONC herche avec Schouller.
+1 SOUR @SMFR13@
+1 SOUR @SMFR14@
+1 SOUR @SMFR29@
+1 SOUR @SMFR30@
+1 SOUR @SBRR5@
+1 SOUR @SBRR4@
+1 SOUR @SMKP6@
+0 @I965791@ INDI
+1 NAME Gauthier Nicolas /OHLMANN/
+2 GIVN Gauthier Nicolas
+2 SURN OHLMANN
+1 SEX M
+1 BIRT
+2 DATE 1911
+2 PLAC Allemagne
+2 SOUR @SMFR38@
+2 SOUR @SMFR22@
+1 FAMS @F964264@
+1 FAMS @F964265@
+1 NOTE Époux de Marie Marguerite Mank en 1931, puis de Frieda Panter en 1938. L’Insee donne un Gauthier Nicolas dit Walter, né le 30 juin 1911 à Baltersweiler et mort le 19 juillet 2000 à Freyming-Merlebach. L’année et les prénoms con
+2 CONC cordent.
+1 SOUR @SMFR19@
+1 SOUR @SMFR20@
+1 SOUR @SMFR22@
+1 SOUR @SMFR24@
+1 SOUR @SMFR25@
+1 SOUR @SMFR26@
+1 SOUR @SMFR38@
+1 SOUR @SMFR43@
+0 @I965792@ INDI
+1 NAME Frieda /PANTER/
+2 GIVN Frieda
+2 SURN PANTER
+1 SEX F
+1 BIRT
+2 DATE 1910
+2 PLAC Allemagne
+2 SOUR @SMFR39@
+1 FAMS @F964265@
+1 NOTE À l’annonce de ses noces avec Gauthier Ohlmann, le journal la dit de Creutzwald. Le lieu de naissance précis reste à lire dans l’acte du 9 avril 1938.
+1 SOUR @SMFR25@
+1 SOUR @SMFR26@
+1 SOUR @SMFR38@
+1 SOUR @SMFR39@
+0 @I965793@ INDI
+1 NAME Joseph /SCHOULLER/
+2 GIVN Joseph
+2 SURN SCHOULLER
+1 SEX M
+1 BIRT
+2 DATE 1914
+2 PLAC Moselle
+2 SOUR @SMFR40@
+1 FAMS @F964266@
+1 NOTE Époux de Catherine Mank. Le Joseph né le 15 novembre 1914 à Woustviller et mort à Béning-lès-Saint-Avold le 22 mai 1986, n° 10, est un candidat. La ville du décès est également celle de Catherine en 2008.
+1 SOUR @SBRR4@
+1 SOUR @SBRR5@
+1 SOUR @SMFR29@
+1 SOUR @SMFR30@
+1 SOUR @SMFR40@
+1 SOUR @SMFR44@
+1 SOUR @SMKP6@
+0 @I965794@ INDI
+1 RESN privacy
+1 NAME Marie Joséphine /SCHWARTZ/
+2 GIVN Marie Joséphine
+2 SURN SCHWARTZ
+1 SEX F
+1 FAMS @F964267@
+1 NOTE Citée comme ex-conjointe au décès de Jean Pierre Mank à Forbach en 1986. Les dates de leur union et de sa fin ne sont pas établies.
+1 SOUR @SMFR32@
+1 SOUR @SMFR31@
+1 SOUR @SMFR41@
+0 @I965795@ INDI
+1 RESN privacy
+1 NAME Jacques /MANK/
+2 GIVN Jacques
+2 SURN MANK
+1 SEX M
+1 FAMS @F964268@
+1 NOTE Père probable du marié de 1910. Le relevé du mariage contient un Jacques comme époux et un Jacques dans le rôle du père.
+1 SOUR @SMFR47@
+1 SOUR @SMFR48@
+1 SOUR @SMKP2@
+0 @I965796@ INDI
+1 RESN privacy
+1 NAME Barbe
+2 GIVN Barbe
+1 SEX F
+1 FAMS @F964268@
+1 NOTE Le prénom ressort des recherches sur le rôle du père et sur la mère du marié. Nom de naissance à vérifier.
+1 SOUR @SMFR47@
+1 SOUR @SMFR48@
+0 @I965797@ INDI
+1 NAME Pierre /MERCIER/
+2 GIVN Pierre
+2 SURN MERCIER
+1 SEX M
+1 BIRT
+2 DATE 11 JAN 1864
+2 PLAC Freyming
+2 SOUR @SMFR56@
+1 DEAT
+2 DATE 19 SEP 1937
+2 PLAC Freyming
+2 SOUR @SMFR56@
+2 SOUR @SMFR54@
+2 SOUR @SMFR49@
+2 SOUR @SMFR58@
+2 SOUR @SMFR59@
+1 OCCU Forgeron, machiniste
+2 SOUR @SMFR56@
+2 SOUR @SMFR54@
+2 SOUR @SMFR49@
+2 SOUR @SMFR58@
+2 SOUR @SMFR59@
+1 FAMC @F964270@
+2 STAT challenged
+1 FAMS @F964269@
+1 NOTE Le relevé familial cité par Édouard Jacobs donne onze enfants avec Maria Rouget. Il situe sa naissance neuf mois avant le mariage des parents, à vérifier sur l’acte de 1864.
+1 SOUR @SMFR56@
+1 SOUR @SMFR54@
+1 SOUR @SMFR49@
+1 SOUR @SMFR58@
+1 SOUR @SMFR59@
+0 @I965798@ INDI
+1 NAME Maria /ROUGET/
+2 GIVN Maria
+2 SURN ROUGET
+1 SEX F
+1 BIRT
+2 DATE 29 NOV 1865
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR57@
+1 FAMC @F964271@
+2 STAT challenged
+1 FAMS @F964269@
+1 NOTE Aussi transcrite Rouge. Ses prénoms et son nom proviennent du relevé familial de Lauterbach. L’index du mariage de Marie en 1910 retrouve le prénom Marie, sans confirmer les graphies Rouget ou Rouge.
+1 SOUR @SMFR57@
+1 SOUR @SMFR54@
+1 SOUR @SMFR56@
+1 SOUR @SMFR49@
+1 SOUR @SMFR50@
+1 SOUR @SMFR51@
+1 SOUR @SMFR60@
+1 SOUR @SMFR61@
+0 @I965799@ INDI
+1 NAME Georges /MERCIER/
+2 GIVN Georges
+2 SURN MERCIER
+1 SEX M
+1 BIRT
+2 DATE 2 DEC 1820
+2 PLAC Creutzwald
+2 SOUR @SMFR58@
+1 DEAT
+2 DATE 7 JUL 1889
+2 PLAC Freyming
+2 SOUR @SMFR58@
+2 SOUR @SMFR59@
+2 SOUR @SMFR56@
+1 OCCU Jardinier
+2 SOUR @SMFR58@
+2 SOUR @SMFR59@
+2 SOUR @SMFR56@
+1 FAMS @F964270@
+1 NOTE D’après la généalogie d’Édouard Jacobs, fils de Joseph Mercier et de Marie Anne Renn.
+1 SOUR @SMFR58@
+1 SOUR @SMFR59@
+1 SOUR @SMFR56@
+0 @I965800@ INDI
+1 NAME Anne Élisabeth /SCHWARTZ/
+2 GIVN Anne Élisabeth
+2 SURN SCHWARTZ
+1 SEX F
+1 BIRT
+2 DATE 16 APR 1836
+2 PLAC Freyming
+2 SOUR @SMFR59@
+1 DEAT
+2 DATE 24 NOV 1918
+2 PLAC Freyming
+2 SOUR @SMFR59@
+2 SOUR @SMFR58@
+2 SOUR @SMFR56@
+1 FAMS @F964270@
+1 NOTE Fille de Joseph Schwartz et d’Anne Marie Penerat selon le relevé de Freyming cité par Édouard Jacobs.
+1 SOUR @SMFR59@
+1 SOUR @SMFR58@
+1 SOUR @SMFR56@
+0 @I965801@ INDI
+1 NAME Josef /ROUGET/
+2 GIVN Josef
+2 SURN ROUGET
+1 SEX M
+1 BIRT
+2 DATE 8 JAN 1835
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR60@
+2 SOUR @SMFR62@
+1 DEAT
+2 DATE 31 DEC 1874
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR60@
+2 SOUR @SMFR61@
+2 SOUR @SMFR62@
+1 OCCU Mineur à Lauterbach
+2 SOUR @SMFR60@
+2 SOUR @SMFR61@
+2 SOUR @SMFR62@
+1 FAMC @F964272@
+2 STAT challenged
+1 FAMS @F964271@
+1 NOTE Le relevé de Lauterbach donne aussi la forme Rouge. Le mariage de Ludweiler apparaît à la famille 384 de la descendance de Hanß Festor.
+1 SOUR @SMFR60@
+1 SOUR @SMFR61@
+1 SOUR @SMFR62@
+0 @I965802@ INDI
+1 NAME Barbara /KERNER/
+2 GIVN Barbara
+2 SURN KERNER
+1 SEX F
+1 BIRT
+2 DATE 14 MAR 1834
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR61@
+2 SOUR @SMFR62@
+1 DEAT
+2 DATE 12 JAN 1909
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR61@
+2 SOUR @SMFR60@
+2 SOUR @SMFR62@
+1 FAMC @F964273@
+2 STAT challenged
+1 FAMS @F964271@
+1 NOTE Les deux généalogies donnent les mêmes parents, les mêmes dates de naissance, de mariage et de décès.
+1 SOUR @SMFR61@
+1 SOUR @SMFR60@
+1 SOUR @SMFR62@
+0 @I965803@ INDI
+1 NAME Michel /ROUGET/
+2 GIVN Michel
+2 SURN ROUGET
+1 SEX M
+1 BIRT
+2 DATE 26 JAN 1805
+2 PLAC Merlebach
+2 SOUR @SMFR62@
+2 SOUR @SMFR60@
+1 DEAT
+2 DATE 16 APR 1867
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR62@
+2 SOUR @SMFR60@
+1 FAMS @F964272@
+1 NOTE La généalogie des Festor donne aussi la graphie Ruge et situe sa naissance à Merlenbach.
+1 SOUR @SMFR62@
+1 SOUR @SMFR60@
+0 @I965804@ INDI
+1 NAME Catharina /BECKER/
+2 GIVN Catharina
+2 SURN BECKER
+1 SEX F
+1 BIRT
+2 DATE 20 SEP 1806
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR62@
+2 SOUR @SMFR60@
+1 DEAT
+2 DATE 24 MAR 1867
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR62@
+2 SOUR @SMFR60@
+1 FAMS @F964272@
+1 NOTE Mère de Josef d’après la famille 384. Le décès de Michel suit le sien de vingt-trois jours.
+1 SOUR @SMFR62@
+1 SOUR @SMFR60@
+0 @I965805@ INDI
+1 NAME Michel /KERNER/
+2 GIVN Michel
+2 SURN KERNER
+1 SEX M
+1 BIRT
+2 DATE 2 APR 1806
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR62@
+2 SOUR @SMFR61@
+1 DEAT
+2 DATE 15 AUG 1873
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR62@
+2 SOUR @SMFR61@
+1 FAMS @F964273@
+1 NOTE Père de Barbara selon le relevé familial. La généalogie des Festor lui attribue vingt-deux enfants de trois unions, nombre à vérifier dans les registres de Lauterbach.
+1 SOUR @SMFR62@
+1 SOUR @SMFR61@
+0 @I965806@ INDI
+1 NAME Catharina /FESTOR/
+2 GIVN Catharina
+2 SURN FESTOR
+1 SEX F
+1 BIRT
+2 DATE 17 MAY 1809
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR62@
+2 SOUR @SMFR61@
+1 DEAT
+2 DATE 1 NOV 1843
+2 PLAC Lauterbach, Sarre, Allemagne
+2 SOUR @SMFR62@
+2 SOUR @SMFR61@
+1 FAMS @F964273@
+1 NOTE Selon les dates du relevé, sa fille Barbara avait neuf ans à son décès.
+1 SOUR @SMFR62@
+1 SOUR @SMFR61@
 0 @I960275@ INDI
 1 NAME Louise /WALTER/
 2 GIVN Louise
@@ -67204,16 +67677,135 @@
 0 @F960086@ FAM
 1 HUSB @I960273@
 1 WIFE @I960274@
+1 CHIL @I965785@
+1 CHIL @I965786@
+1 CHIL @I965787@
+1 CHIL @I965788@
+1 CHIL @I965789@
 1 CHIL @I960025@
+1 CHIL @I965790@
 1 MARR
 2 DATE 5 APR 1910
 2 PLAC Freyming
 2 SOUR @SMKP2@
 2 SOUR @SMKP3@
 2 SOUR @SMKP1@
+1 NOTE Léon est le seul des sept dont la table de naissance nomme les parents. Les six autres filiations restent à vérifier.
 1 SOUR @SMKP2@
 1 SOUR @SMKP3@
 1 SOUR @SMKP1@
+0 @F964264@ FAM
+1 HUSB @I965791@
+1 WIFE @I965786@
+1 MARR
+2 DATE 10 SEP 1931
+2 PLAC Freyming
+2 SOUR @SMFR19@
+2 SOUR @SMFR20@
+2 SOUR @SMFR21@
+2 SOUR @SMFR22@
+1 SOUR @SMFR19@
+1 SOUR @SMFR20@
+1 SOUR @SMFR21@
+1 SOUR @SMFR22@
+0 @F964265@ FAM
+1 HUSB @I965791@
+1 WIFE @I965792@
+1 MARR
+2 DATE 9 APR 1938
+2 PLAC Freyming
+2 SOUR @SMFR26@
+2 SOUR @SMFR25@
+2 SOUR @SMFR38@
+2 SOUR @SMFR39@
+2 SOUR @SMFR24@
+1 SOUR @SMFR26@
+1 SOUR @SMFR25@
+1 SOUR @SMFR38@
+1 SOUR @SMFR39@
+1 SOUR @SMFR24@
+0 @F964266@ FAM
+1 HUSB @I965793@
+1 WIFE @I965790@
+1 MARR
+2 DATE 20 DEC 1940
+2 PLAC Freyming
+2 SOUR @SBRR4@
+2 SOUR @SBRR5@
+2 SOUR @SMFR29@
+2 SOUR @SMFR30@
+2 SOUR @SMFR40@
+1 SOUR @SBRR4@
+1 SOUR @SBRR5@
+1 SOUR @SMFR29@
+1 SOUR @SMFR30@
+1 SOUR @SMFR40@
+0 @F964267@ FAM
+1 HUSB @I965785@
+1 WIFE @I965794@
+1 NOTE Marie Joséphine Schwartz figure comme ex-conjointe au décès de Jean Pierre Mank.
+1 SOUR @SMFR31@
+1 SOUR @SMFR32@
+1 SOUR @SMFR41@
+0 @F964268@ FAM
+1 HUSB @I965795@
+1 WIFE @I965796@
+1 CHIL @I960273@
+1 NOTE Prénoms du couple proposés à partir du relevé de 1910. Nom de Barbe à établir.
+1 SOUR @SMFR47@
+1 SOUR @SMFR48@
+0 @F964269@ FAM
+1 HUSB @I965797@
+1 WIFE @I965798@
+1 CHIL @I960274@
+1 MARR
+2 DATE 9 NOV 1887
+2 PLAC Ludweiler, Sarre, Allemagne
+2 SOUR @SMFR56@
+2 SOUR @SMFR57@
+2 SOUR @SMFR54@
+2 NOTE D’après une reconstitution familiale. Contrôler le registre original.
+1 SOUR @SMFR56@
+1 SOUR @SMFR57@
+1 SOUR @SMFR54@
+0 @F964270@ FAM
+1 HUSB @I965799@
+1 WIFE @I965800@
+1 CHIL @I965797@
+1 MARR
+2 DATE 11 OCT 1864
+2 PLAC Freyming
+2 SOUR @SMFR58@
+2 SOUR @SMFR59@
+2 NOTE D’après une reconstitution familiale. Contrôler le registre original.
+1 SOUR @SMFR58@
+1 SOUR @SMFR59@
+0 @F964271@ FAM
+1 HUSB @I965801@
+1 WIFE @I965802@
+1 CHIL @I965798@
+1 MARR
+2 DATE 18 DEC 1861
+2 PLAC Ludweiler, Sarre, Allemagne
+2 SOUR @SMFR60@
+2 SOUR @SMFR61@
+2 SOUR @SMFR62@
+2 NOTE D’après une reconstitution familiale. Contrôler le registre original.
+1 SOUR @SMFR60@
+1 SOUR @SMFR61@
+1 SOUR @SMFR62@
+0 @F964272@ FAM
+1 HUSB @I965803@
+1 WIFE @I965804@
+1 CHIL @I965801@
+1 SOUR @SMFR62@
+1 SOUR @SMFR60@
+0 @F964273@ FAM
+1 HUSB @I965805@
+1 WIFE @I965806@
+1 CHIL @I965802@
+1 SOUR @SMFR62@
+1 SOUR @SMFR61@
 0 @F964001@ FAM
 1 HUSB @I960276@
 1 WIFE @I960275@
@@ -83371,7 +83963,7 @@
 1 TITL AD Moselle • Freyming, table des naissances, Robert Kupper, 16 juillet 1936 n° 104 · 9 NUM /8E243, vue 357, à droite
 1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/357
 0 @SBMP20@ SOUR
-1 TITL AD Moselle • Freyming, table des naissances de 1903 à 1912, fin de la lettre K · 9 NUM /8E243, vue 123, à gauche
+1 TITL AD Moselle • Freyming, table des naissances de 1903 à 1912, fin de la lettre K, lettre M, Johann Peter et Maria Margareta Mank le 17 janvier 1911 (n° 10 et 11), Maria Elisabeth le 9 mars 1912 · 9 NUM /8E243, vue 123, à gauche
 1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/123
 0 @SFOS1@ SOUR
 1 TITL Témoignage de Nicolas Pieper • Patrick, frère de Chantal, et souvenir des obsèques à Fos-sur-Mer
@@ -83523,7 +84115,7 @@
 1 TITL Vivre à Freyming-Merlebach • N° 87, juin 2023, p. 18 · Herbert Pawlak dans la rubrique des décès
 1 NOTE https://www.freyming-merlebach.fr/view_document.php?id=257#page=18
 0 @SMKP1@ SOUR
-1 TITL AD Moselle • Freyming, table des naissances, Léon Mank, ajout en rouge du 25 juillet 1917 · 9 NUM /8E243, vue 166
+1 TITL AD Moselle • Freyming, table des naissances, Léon Mank, ajout en rouge du 25 juillet 1917, Aloise Mank le 5 mars 1914, n° 59, Nicolas Ferdinand le 5 mars 1916, n° 29 · 9 NUM /8E243, vue 166
 1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/166
 0 @SMKP2@ SOUR
 1 TITL AD Moselle • Freyming, table des mariages, Jakob Mank, 5 avril 1910, n° 3 · 9 NUM /8E243, vue 133
@@ -83939,10 +84531,10 @@
 1 TITL AD Moselle • Freyming, mariage de Zina Cavallini, 29 décembre 1934, n° 59, à gauche · 9 NUM /8E243, vue 375
 1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/375
 0 @SBRR4@ SOUR
-1 TITL AD Moselle • Freyming, mariages de Jacques Schneider, 2 septembre 1935, n° 37, et d’Elfriede Hildegarde Schmitt, 8 février 1936, n° 9, à gauche · 9 NUM /8E243, vue 389
+1 TITL AD Moselle • Freyming, mariages de Jacques Schneider, 2 septembre 1935, n° 37, et d’Elfriede Hildegarde Schmitt, 8 février 1936, n° 9, à gauche, Joseph Schouller, 20 décembre 1940, n° 5 · 9 NUM /8E243, vue 389
 1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/389
 0 @SBRR5@ SOUR
-1 TITL AD Moselle • Freyming, mariage d’Alphonsine Françoise Martine, 23 septembre 1938, n° 66, à droite · 9 NUM /8E243, vue 383
+1 TITL AD Moselle • Freyming, mariage d’Alphonsine Françoise Martine, 23 septembre 1938, n° 66, à droite, Catherine Mank, 20 décembre 1940, n° 5 · 9 NUM /8E243, vue 383
 1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/383
 0 @SBRR7@ SOUR
 1 TITL AD Moselle • Freyming, décès d’Elfriede Hildegarde, 26 février 1938, n° 14, sous Schmitt à droite · 9 NUM /8E243, vue 409
@@ -92809,4 +93401,157 @@
 0 @SPTR11@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 3620, Peterstal, naissance et baptême de M. Anna Armbruster en mai 1812, p. 9 n° 35, troisième acte à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-489111-21
+0 @SMFR1@ SOUR
+1 TITL Metzer freies Journal • 21 novembre 1930, p. 4, dernière colonne, sept enfants chez Jacques Mank et Marie Mercier à Freyming
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d3ngjr14gn5t2p7h/p4.item.r=Mank
+0 @SMFR4@ SOUR
+1 TITL Insee via MatchID • Jean Pierre Mank, 17 janvier 1911 à Freyming, 2 septembre 1986 à Forbach, n° 353
+1 NOTE https://deces.matchid.io/id/zTPQde1d2mkv
+0 @SMFR6@ SOUR
+1 TITL Filae • Freyming, 1911, deux mentions de Jacques Mank comme père avec Marie Mercier
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1911&ey=1911&yf=5
+0 @SMFR9@ SOUR
+1 TITL Filae • Relevé de naissance en 1914, recherche par Jacques Mank et Marie Mercier, le père
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1914&ey=1914&yf=5
+0 @SMFR10@ SOUR
+1 TITL Filae • Même relevé en 1914, recherche par Marie Mercier et Jacques Mank, la mère
+1 NOTE https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1914&ey=1914&yf=5
+0 @SMFR13@ SOUR
+1 TITL Insee via MatchID • Catherine Mank, 25 avril 1920 à Nassweiler, 9 juillet 2008 à Béning-lès-Saint-Avold, n° 6
+1 NOTE https://deces.matchid.io/id/vSLNo4jycgeA
+0 @SMFR14@ SOUR
+1 TITL Filae • Catherine Mank, née en Allemagne en 1920, recherche avec les noms des deux parents
+1 NOTE https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1920&ey=1930
+0 @SMFR16@ SOUR
+1 TITL Filae • Cinq prénoms de 1911 à 1917, recherches avec Jacques Mank et Marie Mercier comme parents
+1 NOTE https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1910&ey=1919
+0 @SMFR17@ SOUR
+1 TITL Filae • Les deux enfants de 1912 et 1916 dans les relevés nominatifs Mank et Mercier
+1 NOTE https://www.filae.com/search?ln=Mank&mln=Mercier&mfn=Marie&fln=Mank&ffn=Jacques&yf=5&sy=1912&ey=1916
+0 @SMFR19@ SOUR
+1 TITL AD Moselle • Freyming, mariages, Marie Marguerite Mank, 10 septembre 1931, n° 58 · 9 NUM /8E243, vue 296
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/296
+0 @SMFR20@ SOUR
+1 TITL AD Moselle • Freyming, mariages, Gauthier Nicolas Ohlmann, 10 septembre 1931, n° 58 · 9 NUM /8E243, vue 299
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/299
+0 @SMFR21@ SOUR
+1 TITL Filae • Marie Marguerite Mank, née en 1911, recherche avec ses parents et le conjoint Ohlmann
+1 NOTE https://www.filae.com/search?ln=Mank&ffn=Jacques&mln=Mercier&yf=5&pln=Ohlmann
+0 @SMFR22@ SOUR
+1 TITL Filae • Gauthier Nicolas Ohlmann, relevé du mariage avec Marie Marguerite Mank
+1 NOTE https://www.filae.com/search?ln=Ohlmann&pln=Mank&pfn=Marie+Marguerite&yf=5
+0 @SMFR23@ SOUR
+1 TITL AD Moselle • Freyming, décès de Marie Marguerite Mank, 18 mars 1932, n° 37, à droite · 9 NUM /8E243, vue 327
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/327
+0 @SMFR24@ SOUR
+1 TITL Filae • Mention d’une première épouse dans le relevé du mariage Ohlmann de 1938
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Marie+Marguerite&pln=Ohlmann&sy=1938&ey=1938&yf=5
+0 @SMFR25@ SOUR
+1 TITL Metzer freies Journal • 24 mars 1938, vue 6, Freyming, noces annoncées de Gauthier Ohlmann de Sainte-Barbe et Frieda Panter de Creutzwald
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dwpwpmt2kghktjnh/p6.item.r=Ohlmann
+0 @SMFR26@ SOUR
+1 TITL AD Moselle • Freyming, mariage de Gauthier Ohlmann et Frieda Panter le 9 avril 1938, n° 23 · 9 NUM /8E243, vue 386
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/386
+0 @SMFR29@ SOUR
+1 TITL Filae • Catherine Mank, recherche par le prénom de son père, le nom de sa mère et son conjoint Schouller
+1 NOTE https://www.filae.com/search?ln=Mank&ffn=Jacques&mln=Mercier&yf=5&pln=Schouller
+0 @SMFR30@ SOUR
+1 TITL Filae • Joseph Schouller, recherche par son épouse Catherine Mank
+1 NOTE https://www.filae.com/search?ln=Schouller&pln=Mank&pfn=Catherine&yf=5
+0 @SMFR31@ SOUR
+1 TITL Filae • Décès de Jean Pierre Mank, recherche par le prénom de son père et les noms Mercier et Schwartz
+1 NOTE https://www.filae.com/search?ln=Mank&ffn=Jacques&mln=Mercier&yf=5&pln=Schwartz
+0 @SMFR32@ SOUR
+1 TITL Filae • Marie Joséphine Schwartz, citée comme ex-conjointe au décès de Jean Pierre Mank
+1 NOTE https://www.filae.com/search?ln=Schwartz&pln=Mank&pfn=Jean+Pierre&yf=5
+0 @SMFR33@ SOUR
+1 TITL Le Républicain lorrain • 10 mars 1938, p. 7, quatrième colonne, médaille d’argent de Jacques Mank
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dr7plbkjq81ggf57/p7.item.r=Mank
+0 @SMFR34@ SOUR
+1 TITL Metzer freies Journal • 10 mars 1938, vue 6, cinquième colonne, médaille d’argent de Jacques Mank
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dhbhc9v405w04f4g/p6.item.r=Mank
+0 @SMFR35@ SOUR
+1 TITL Metzer freies Journal • 14 avril 1937, vue 8, photographie de l’équipe de l’AS Freyming, joueur Mank sans prénom
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dhc9lpn63wtk10w4/p8.item.r=Mank
+0 @SMFR36@ SOUR
+1 TITL Filae • Le mariage de 1910, Jacques Mank né en Allemagne en 1884, épouse Marie Mercier
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1910&ey=1910&yf=5
+0 @SMFR37@ SOUR
+1 TITL Filae • Le mariage de 1910, Marie Mercier née en Moselle en 1888, époux Jacques Mank
+1 NOTE https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5
+0 @SMFR38@ SOUR
+1 TITL Filae • Gauthier Nicolas Ohlmann, né en 1911, mariage avec Frieda Panter
+1 NOTE https://www.filae.com/search?ln=Ohlmann&fn=Gauthier&pln=Panter&yf=5
+0 @SMFR39@ SOUR
+1 TITL Filae • Frieda Panter, née en Allemagne en 1910, mariage avec Gauthier Ohlmann
+1 NOTE https://www.filae.com/search?ln=Panter&pln=Ohlmann&pfn=Gauthier&yf=5
+0 @SMFR40@ SOUR
+1 TITL Filae • Joseph Schouller, né en Moselle en 1914, mariage avec Mank
+1 NOTE https://www.filae.com/search?ln=Schouller&fn=Joseph&pln=Mank&yf=5
+0 @SMFR41@ SOUR
+1 TITL Filae • Jean Pierre Mank, fils de Jacques, recherche avec les noms Mercier et Schwartz au décès de 1986
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Jean+Pierre&pln=Schwartz&ffn=Jacques&mln=Mercier&sy=1986&ey=1986&yf=5
+0 @SMFR42@ SOUR
+1 TITL Filae • Nicolas Ferdinand Mank, né en 1916, recherche avec Jacques Mank et Mercier comme parents
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Nicolas+Ferdinand&ffn=Jacques&mln=Mercier&yf=5
+0 @SMFR43@ SOUR
+1 TITL Insee via MatchID • Gauthier Nicolas dit Walter Ohlmann, né à Baltersweiler le 30 juin 1911 et mort à Freyming-Merlebach le 19 juillet 2000, n° 222
+1 NOTE https://deces.matchid.io/id/RDI8QXH_BY84
+0 @SMFR44@ SOUR
+1 TITL Insee via MatchID • Joseph Schouller, né à Woustviller le 15 novembre 1914 et mort à Béning-lès-Saint-Avold le 22 mai 1986, n° 10
+1 NOTE https://deces.matchid.io/id/CBZJ_SbTKnud
+0 @SMFR45@ SOUR
+1 TITL Insee via MatchID • Gauthier Jean Ohlmann, né le 4 mars 1932 à Freyming, mort le 25 avril 2024 à Saint-Avold, n° 219
+1 NOTE https://deces.matchid.io/id/vPXVbkOjubQ_
+0 @SMFR46@ SOUR
+1 TITL AD Moselle • Freyming, naissance de Gauthier Jean Ohlmann le 4 mars 1932, n° 44, page de droite · 9 NUM /8E243, vue 260
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/260
+0 @SMFR47@ SOUR
+1 TITL Filae • Jacques Mank, père d’un marié de 1910, recherche par une conjointe prénommée Barbe
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Jacques&pfn=Barbe&sy=1910&ey=1910&yf=5
+0 @SMFR48@ SOUR
+1 TITL Filae • Jacques Mank et Marie Mercier en 1910, recherche avec les prénoms de Jacques et de Barbe comme parents du marié
+1 NOTE https://www.filae.com/search?ln=Mank&fn=Jacques&pln=Mercier&pfn=Marie&sy=1910&ey=1910&yf=5&ffn=Jacques&mfn=Barbe
+0 @SMFR49@ SOUR
+1 TITL Filae • Marie Mercier et Jacques Mank en 1910, recherche avec Pierre et Marie comme parents de la mariée
+1 NOTE https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5&ffn=Pierre&mfn=Marie
+0 @SMFR50@ SOUR
+1 TITL Filae • Recherche du mariage de Marie Mercier en 1910 avec la variante Rouget, sans correspondance
+1 NOTE https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5&ffn=Pierre&mfn=Marie&mln=Rouget
+0 @SMFR51@ SOUR
+1 TITL Filae • Recherche du mariage de Marie Mercier en 1910 avec la variante Rouge, sans correspondance
+1 NOTE https://www.filae.com/search?ln=Mercier&fn=Marie&pln=Mank&pfn=Jacques&sy=1910&ey=1910&yf=5&ffn=Pierre&mfn=Marie&mln=Rouge
+0 @SMFR52@ SOUR
+1 TITL AD Moselle • Freyming, naissances de Nicole Renée, Marlyse Catherine et Agathe Alice Mank · 9 NUM /8E243, vue 437
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/437
+0 @SMFR53@ SOUR
+1 TITL Insee via MatchID • Marlyse Catherine Mank, 9 avril 1947 à Freyming, 28 décembre 1998 à Freyming-Merlebach, n° 358
+1 NOTE https://deces.matchid.io/id/sMp4-tVvz425
+0 @SMFR54@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Marie Mercier, servante à Freyming, épouse de Jacques Manck, fille de Pierre et de Maria Rouget
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&oc=2&p=marie
+0 @SMFR55@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Jacques Manck, conjoint de Marie Mercier
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=manck&p=jacques
+0 @SMFR56@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Pierre Mercier, forgeron et machiniste, les onze enfants du couple
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&p=pierre
+0 @SMFR57@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Maria Rouget, dite aussi Rouge, mariage du 9 novembre 1887 à Ludweiler
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=rouget&oc=2&p=maria
+0 @SMFR58@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Georges Mercier, jardinier, de Creutzwald à Freyming
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=mercier&oc=1&p=georges
+0 @SMFR59@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Anne Élisabeth Schwartz et Georges Mercier, 11 octobre 1864 à Freyming
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=schwartz&oc=1&p=anne+elisabeth
+0 @SMFR60@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Josef Rouget, mineur à Lauterbach, 1835–1874
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=rouget&p=josef
+0 @SMFR61@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Barbara Kerner, 1834–1909, mariage avec Josef Rouget
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=kerner&p=barbara
+0 @SMFR62@ SOUR
+1 TITL Ahnen im Saarland • Nachkommen von Hanß Festor, p. 48, famille 384, mariage Kerner et Rouget, parents des deux époux, extrait indexé
+1 NOTE https://ahnen-im-saarland.de/Familienbuecher/FBW%20Festor%20Hanss%20Jacob%201654-1734.pdf#page=48
 0 TRLR

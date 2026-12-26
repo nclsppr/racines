@@ -310,6 +310,15 @@ for(const code of ['WAI1','WAI4','WAI6','WAI10','WAI12'])assert(wusslerBirths().
 assert(wusslerBirths().includes('Baptisé le 4 mars 1850'));
 for(const code of ['JBV1','JBV2','JBV3','JBV4'])assert(breyerDecrees().includes(S[code].url));
 for(const code of ['RWG22','HSF3','HSF1','HSF5','BWJ12','HSF8','HSF10'])assert(spathFamily().includes(S[code].url));
+assert.equal((mankChildren().match(/<li>/g)||[]).length,7);
+assert(mankChildren().includes(S.MKP1.url));
+for(const child of [965785,965786,965787,965788,965789,960025,965790]){
+ assert(mankChildren().includes('data-relative="'+child+'"'));
+ for(const parent of [960273,960274])assert.equal(kinship.get(child).get(parent).possible,child!==960025);
+}
+assert.equal(sexed(965788,'Fils','Fille'),'Fils ou fille');
+assert(kinship.get(960274).get(965798).possible);
+assert(kinship.get(960273).get(965795).possible);
 assert.equal((annaSiblings().match(/<li>/g)||[]).length,10);
 for(const code of ['BAW2','KWA1','BAW14','BAW8'])assert(annaSiblings().includes(S[code].url));
 assert(hewenerChildren().includes(S.HWM2.url));

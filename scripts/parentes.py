@@ -1543,13 +1543,62 @@ people.extend([
 
 # L’ajout marginal dans la table de Freyming nomme les deux parents de Léon Mank.
 people.extend([
- (960273,None,False,'Jacques','MANK','M',None,('14 NOV 1948','Freyming'),'','MKP1 MKP2 MKP3 MKP5 MKP6 HWM5 HWM6 HWM7 HWM8 HWM13','Jakob au mariage. Trois journaux de mars 1938 citent un Jacques Mank, ouvrier piqueur chez Sarre-et-Moselle à Freyming. L’identité de cet ouvrier avec le père de Léon reste à vérifier. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.'),
- (960274,None,False,'Marie','MERCIER','F',None,None,'','MKP1 MKP2 MKP3 MKP7 HWM5','Maria lors de son mariage avec Jakob Mank en 1910. Citée en 1930 avec sept enfants, puis à nouveau en 1950 dans les listes de la médaille de bronze de la Famille française.'),
+ (960273,964268,True,'Jacques','MANK','M',('1884','Allemagne'),('14 NOV 1948','Freyming'),'','MKP1 MKP2 MKP3 MKP5 MKP6 HWM5 HWM6 HWM7 HWM8 HWM13 MFR33 MFR34 MFR36 MFR47 MFR48','Jakob au mariage. Son père aurait le même prénom et sa mère s’appellerait Barbe. Les listes de mars 1938 citent un Jacques Mank, ouvrier piqueur chez Sarre-et-Moselle à Freyming. L’identité de cet ouvrier avec le père de Léon reste à vérifier. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.'),
+ (960274,964269,True,'Marie','MERCIER','F',('31 AUG 1888','Freyming'),('23 FEB 1967','Freyming'),'Servante','MKP1 MKP2 MKP3 MKP7 HWM5 MFR1 MFR37 MFR49 MFR50 MFR51 MFR54 MFR55 MFR56 MFR57','Maria lors de son mariage avec Jakob Mank en 1910. Les dates précises et la profession viennent de la généalogie d’Édouard Jacobs. L’année de naissance concorde avec le relevé de mariage. Le nom de naissance de sa mère reste à confirmer. Citée en 1930 avec sept enfants, puis à nouveau en 1950 dans les listes de la médaille de bronze de la Famille française.'),
 ])
 unions.extend([
  (960085,960256,960257,'19 APR 1934','Freyming','LY14 KPF1 KPF3 KPF4 BMP17 BMP14'),
  (960086,960273,960274,'5 APR 1910','Freyming','MKP2 MKP3 MKP1'),
 ])
+
+
+# Freyming. Seule la ligne de Léon nomme directement ses parents.
+people.extend([
+ (965785,960086,True,'Jean Pierre','MANK','M',('17 JAN 1911','Freyming'),('2 SEP 1986','Forbach'),'','BMP20 MFR4 MFR6 MFR16 MFR31 MFR32 MFR41','Johann Peter dans la table, n° 10. Les prénoms de ses parents viennent du relevé. Le n° 11 du même jour fait de Marie Marguerite sa jumelle probable. L’index du décès, n° 353, cite Marie Joséphine Schwartz comme ex-conjointe.'),
+ (965786,960086,True,'Marie Marguerite','MANK','F',('17 JAN 1911','Freyming'),None,'','BMP20 MFR6 MFR16 MFR19 MFR20 MFR21 MFR22 MFR23 MFR24','Maria Margareta, n° 11. Jumelle probable de Jean Pierre. Épouse de Gauthier Nicolas Ohlmann en 1931. Un décès au même nom figure le 18 mars 1932 à Freyming, n° 37. Le veuvage mentionné en 1938 renforce cette piste.'),
+ (965787,960086,True,'Marie Élisabeth','MANK','F',('9 MAR 1912','Freyming'),None,'','BMP20 MFR16 MFR17','Dans la table, la ligne de Maria Elisabeth est intercalée entre les deux naissances de janvier 1911. Les relevés la rattachent à Jacques Mank et à Marie Mercier.'),
+ (965788,960086,True,'Aloise','MANK','U',('5 MAR 1914','Freyming'),None,'','MKP1 MFR9 MFR10 MFR17','N° 59. Les recherches par le père et la mère font ressortir une naissance en 1914. Le prénom de l’enfant reste masqué. C’est la filiation la plus incertaine des sept.'),
+ (965789,960086,True,'Nicolas Ferdinand','MANK','M',('5 MAR 1916','Freyming'),None,'','MKP1 MFR16 MFR17 MFR42','N° 29. Dans la table, le 5 mars revient deux fois de suite, en 1916 pour Nicolas Ferdinand et en 1914 pour Aloise. Les parents de Nicolas Ferdinand ressortent de l’index.'),
+ (965790,960086,True,'Catherine','MANK','F',('25 APR 1920','Nassweiler (Allemagne)'),('9 JUL 2008','Béning-lès-Saint-Avold'),'','MFR13 MFR14 MFR29 MFR30 BRR5 BRR4 MKP6','La Catherine du relevé de mariage est née en Allemagne en 1920. Elle paraît correspondre à celle de l’Insee née à Nassweiler et décédée à Béning-lès-Saint-Avold, n° 6. Les noms de Jacques et de Mercier ressortent de la recherche avec Schouller.'),
+ (965791,None,False,'Gauthier Nicolas','OHLMANN','M',('1911','Allemagne'),None,'','MFR19 MFR20 MFR22 MFR24 MFR25 MFR26 MFR38 MFR43','Époux de Marie Marguerite Mank en 1931, puis de Frieda Panter en 1938. L’Insee donne un Gauthier Nicolas dit Walter, né le 30 juin 1911 à Baltersweiler et mort le 19 juillet 2000 à Freyming-Merlebach. L’année et les prénoms concordent.'),
+ (965792,None,False,'Frieda','PANTER','F',('1910','Allemagne'),None,'','MFR25 MFR26 MFR38 MFR39','À l’annonce de ses noces avec Gauthier Ohlmann, le journal la dit de Creutzwald. Le lieu de naissance précis reste à lire dans l’acte du 9 avril 1938.'),
+ (965793,None,False,'Joseph','SCHOULLER','M',('1914','Moselle'),None,'','BRR4 BRR5 MFR29 MFR30 MFR40 MFR44 MKP6','Époux de Catherine Mank. Le Joseph né le 15 novembre 1914 à Woustviller et mort à Béning-lès-Saint-Avold le 22 mai 1986, n° 10, est un candidat. La ville du décès est également celle de Catherine en 2008.'),
+ (965794,None,False,'Marie Joséphine','SCHWARTZ','F',None,None,'','MFR32 MFR31 MFR41','Citée comme ex-conjointe au décès de Jean Pierre Mank à Forbach en 1986. Les dates de leur union et de sa fin ne sont pas établies.')
+])
+unions.extend([
+ (964264,965791,965786,'10 SEP 1931','Freyming','MFR19 MFR20 MFR21 MFR22'),
+ (964265,965791,965792,'9 APR 1938','Freyming','MFR26 MFR25 MFR38 MFR39 MFR24'),
+ (964266,965793,965790,'20 DEC 1940','Freyming','BRR4 BRR5 MFR29 MFR30 MFR40'),
+ (964267,965785,965794,None,None,'MFR31 MFR32 MFR41')
+])
+
+
+# Lien par alliance. Les ascendants publiés par Édouard Jacobs restent à établir sur les actes.
+_MFR_L='Lauterbach, Sarre, Allemagne'
+_MFR_U='Ludweiler, Sarre, Allemagne'
+people.extend([
+ (965795,None,False,'Jacques','MANK','M',None,None,'','MFR47 MFR48 MKP2','Père probable du marié de 1910. Le relevé du mariage contient un Jacques comme époux et un Jacques dans le rôle du père.'),
+ (965796,None,False,'Barbe','','F',None,None,'','MFR47 MFR48','Le prénom ressort des recherches sur le rôle du père et sur la mère du marié. Nom de naissance à vérifier.'),
+ (965797,964270,True,'Pierre','MERCIER','M',('11 JAN 1864','Freyming'),('19 SEP 1937','Freyming'),'Forgeron, machiniste','MFR56 MFR54 MFR49 MFR58 MFR59','Le relevé familial cité par Édouard Jacobs donne onze enfants avec Maria Rouget. Il situe sa naissance neuf mois avant le mariage des parents, à vérifier sur l’acte de 1864.'),
+ (965798,964271,True,'Maria','ROUGET','F',('29 NOV 1865',_MFR_L),None,'','MFR57 MFR54 MFR56 MFR49 MFR50 MFR51 MFR60 MFR61','Aussi transcrite Rouge. Ses prénoms et son nom proviennent du relevé familial de Lauterbach. L’index du mariage de Marie en 1910 retrouve le prénom Marie, sans confirmer les graphies Rouget ou Rouge.'),
+ (965799,None,False,'Georges','MERCIER','M',('2 DEC 1820','Creutzwald'),('7 JUL 1889','Freyming'),'Jardinier','MFR58 MFR59 MFR56','D’après la généalogie d’Édouard Jacobs, fils de Joseph Mercier et de Marie Anne Renn.'),
+ (965800,None,False,'Anne Élisabeth','SCHWARTZ','F',('16 APR 1836','Freyming'),('24 NOV 1918','Freyming'),'','MFR59 MFR58 MFR56','Fille de Joseph Schwartz et d’Anne Marie Penerat selon le relevé de Freyming cité par Édouard Jacobs.'),
+ (965801,964272,True,'Josef','ROUGET','M',('8 JAN 1835',_MFR_L),('31 DEC 1874',_MFR_L),'Mineur à Lauterbach','MFR60 MFR61 MFR62','Le relevé de Lauterbach donne aussi la forme Rouge. Le mariage de Ludweiler apparaît à la famille 384 de la descendance de Hanß Festor.'),
+ (965802,964273,True,'Barbara','KERNER','F',('14 MAR 1834',_MFR_L),('12 JAN 1909',_MFR_L),'','MFR61 MFR60 MFR62','Les deux généalogies donnent les mêmes parents, les mêmes dates de naissance, de mariage et de décès.'),
+ (965803,None,False,'Michel','ROUGET','M',('26 JAN 1805','Merlebach'),('16 APR 1867',_MFR_L),'','MFR62 MFR60','La généalogie des Festor donne aussi la graphie Ruge et situe sa naissance à Merlenbach.'),
+ (965804,None,False,'Catharina','BECKER','F',('20 SEP 1806',_MFR_L),('24 MAR 1867',_MFR_L),'','MFR62 MFR60','Mère de Josef d’après la famille 384. Le décès de Michel suit le sien de vingt-trois jours.'),
+ (965805,None,False,'Michel','KERNER','M',('2 APR 1806',_MFR_L),('15 AUG 1873',_MFR_L),'','MFR62 MFR61','Père de Barbara selon le relevé familial. La généalogie des Festor lui attribue vingt-deux enfants de trois unions, nombre à vérifier dans les registres de Lauterbach.'),
+ (965806,None,False,'Catharina','FESTOR','F',('17 MAY 1809',_MFR_L),('1 NOV 1843',_MFR_L),'','MFR62 MFR61','Selon les dates du relevé, sa fille Barbara avait neuf ans à son décès.')
+])
+unions.extend([
+ (964268,965795,965796,None,None,'MFR47 MFR48'),
+ (964269,965797,965798,'9 NOV 1887',_MFR_U,'MFR56 MFR57 MFR54'),
+ (964270,965799,965800,'11 OCT 1864','Freyming','MFR58 MFR59'),
+ (964271,965801,965802,'18 DEC 1861',_MFR_U,'MFR60 MFR61 MFR62'),
+ (964272,965803,965804,None,None,'MFR62 MFR60'),
+ (964273,965805,965806,None,None,'MFR62 MFR61')
+])
+
 
 # Les critères de l’index orientent vers une fille de Georges Walter et Anne Wussler.
 people.extend([
