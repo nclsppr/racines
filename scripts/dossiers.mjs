@@ -60,7 +60,10 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
 const {people,sources,letters}=data;
 // Distinguish the record, a later identification and the repository guide.
 for(const [alias,keys] of Object.entries({
-  pecheurdanube:['FK125','FK126','FK131','FK136','FK144'],
+  evaneuhausen:['FK146','FK147','FK145','FK122','FK121','FK123','FK124'],
+  serafinelehmann:['VWL8','VWS2','VWS3'],asfreyming:['MFR35','ASF1','ASF2','ASF3','LMP8'],
+  deuxfamilles1930:['HWM5','HWB1','HWB2'],
+  pecheurdanube:['FK146','FK125','FK126','FK131','FK136','FK144'],
   freresbavarois:['FK28','FK29','FK121','FK139'],
   gardemoscou:['GRM5','GRM6','GRM7','CJ1','CF61'],
   garderepublicain:['CPR9','CPR10','CF2','GRM2','GRM3','GRM4'],

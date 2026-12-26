@@ -1426,7 +1426,7 @@ unions.extend([
 # La feuille 7 du décret de décembre 1927 nomme aussi Gauthier (920003).
 people.extend([
  (965779,None,False,'Nicolas','HEWENER','M',('9 APR 1890','Weiskirchen (Allemagne)'),None,'Mineur à Freyming','HWM2 HWM1 HWM3 HWM4 HWM5 VLW21 VLW22 ICR10 ICR11 ICR12','Le décret du 13 décembre 1927 situe sa naissance à Weiskirchen et son domicile à Freyming. Dossier 38999 X 27. Soldat au 165ᵉ régiment allemand, il est prisonnier des Britanniques à l’automne 1916. Le 26 août 1918, il passe au camp de Dorchester, en Angleterre.'),
- (965780,None,False,'Marie','KARRENBAUER','F',('8 MAY 1894','Altenkessel (Allemagne)'),None,'','HWM2 HWM1 HWM3 HWM4 HWM5','Née à Altenkessel, elle vit à Freyming avec Nicolas Hewener. Le Messin la cite en août 1930 parmi les mères de cinq enfants.'),
+ (965780,None,False,'Marie','KARRENBAUER','F',('8 MAY 1894','Altenkessel (Allemagne)'),None,'','HWM2 HWM1 HWM3 HWM4 HWM5 HWB1 HWB2','Née à Altenkessel, elle vit à Freyming avec Nicolas Hewener. En 1930, Le Messin, Le Lorrain et le Metzer freies Journal la nomment parmi les mères décorées pour cinq enfants. Les trois annonces portent sur la même médaille.'),
  (965781,964263,False,'Marie Anne','HEWENER','F',('17 FEB 1911','Freyming'),('7 FEB 1988','Saint-Avold'),'','HWM2 HWM4 HWM9','Première des cinq personnes inscrites comme enfants mineurs du couple en 1927. Son frère Laurent est mort dix jours avant elle, également à Saint-Avold. Acte de décès n° 60.'),
  (965782,964263,False,'Elfriede Marie','HEWENER','F',('15 AUG 1912','Freyming'),('31 MAR 1985','Freyming-Merlebach'),'','HWM2 HWM4 HWM10','Inscrite en deuxième position parmi les enfants dans le décret de 1927. Acte de décès n° 117.'),
  (965783,964263,False,'Laurent Jean','HEWENER','M',('3 JUN 1914','Freyming'),('28 JAN 1988','Saint-Avold'),'','HWM2 HWM4 HWM11','Troisième enfant cité dans le décret de 1927, entre Elfriede et Gauthier. Acte de décès n° 45.'),
@@ -2521,6 +2521,17 @@ unions.extend([
  (960101, 960454, 12337, '15 JUL 1608', MPO, 'FK130'),
  (960102, 960448, 960455, '23 NOV 1644', MPO, 'FK136'),
  (960103, 960448, 960456, 'FEB 1669', MPO, 'FK144'),
+])
+
+# Les deux registres situent le père au Moos. Sa femme n'est pas
+# nommée dans le mariage d'Eva. La laisser à identifier dans ce foyer.
+people.extend([
+ (960472,960472,True,'Eva','SAGSTETTER','F',None,None,'','FK146 FK147 FK145 FK127 FK122 FK121 FK123 FK124','Le 24 juillet 1667 à Neuhausen, Eva est dite fille de Georg Sagstetter, pêcheur au Moos. Le métier, le lieu et la présence du tailleur de Loham comme témoin désignent très probablement le père des garçons de Mariaposching. Aucun des deux actes ne donne le nom de sa mère.'),
+ (960473,None,False,'Georg','','M',None,None,'','FK146 FK145 FK147','Georgius dans le registre de Neuhausen. Marié à Eva le 24 juillet 1667. Son père Michael est décédé. La graphie de son nom de famille reste à vérifier.'),
+])
+unions.extend([
+ (960472,6168,None,None,None,'FK146 FK145 FK127'),
+ (960473,960473,960472,'24 JUL 1667','Neuhausen, district de Deggendorf, Bavière (Allemagne)','FK146 FK147 FK145'),
 ])
 
 # Les deux décès et la marraine de Marie Gertrude à Eschwiller.

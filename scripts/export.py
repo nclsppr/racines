@@ -1200,7 +1200,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960471 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969724 and not 965812<=i<=965948 and not 971500<=i<=971625
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960473 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969724 and not 965812<=i<=965948 and not 971500<=i<=971625
             and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
@@ -1630,6 +1630,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     raw(f'0 @F{f}@ FAM')
     if dad:raw(f'1 HUSB @I{dad}@')
     if mum:raw(f'1 WIFE @I{mum}@')
+    if f==960472:text_line(1,'NOTE','Le père est identifié par son métier et son hameau. Les deux actes de 1667 ne nomment pas la mère. Rien ne permet de déduire une autre union.')
     if f==964308:event('MARR',location=parentes.SEE,refs=ref.split())
     if f==969127:
         event('MARR',refs=ref.split())
@@ -2184,6 +2185,10 @@ assert '1 BAPM' not in records['@I3084@']
 assert {'1 HUSB @I960460@','1 WIFE @I960301@','1 CHIL @I960461@','1 CHIL @I960462@','2 DATE 1707'}<=set(records['@F960460@'])
 for child in (960461,960462):
     assert {'2 STAT challenged','1 SOUR @SMZ19@','1 SOUR @SMZ20@'}<=set(records[f'@I{child}@'])
+assert {'1 HUSB @I6168@','1 CHIL @I960472@'}<=set(records['@F960472@'])
+assert not any(r.startswith(('1 WIFE','1 MARR')) for r in records['@F960472@'])
+assert {'1 HUSB @I960473@','1 WIFE @I960472@','2 DATE 24 JUL 1667','2 SOUR @SFK146@'}<=set(records['@F960473@'])
+assert '2 STAT challenged' in records['@I960472@']
 assert '1 BIRT' not in records['@I1472@'] and '1 BIRT' not in records['@I960463@']
 assert {'1 BAPM','2 DATE 29 APR 1685','2 SOUR @SWYP2@','2 STAT challenged'}<=set(records['@I960463@'])
 assert {'1 MARR','2 DATE 1 APR 1704','2 SOUR @SWYP5@','1 CHIL @I960468@','1 CHIL @I960469@','1 CHIL @I960470@'}<=set(records['@F736@'])

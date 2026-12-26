@@ -21,7 +21,7 @@ people = [
     (969301,969300,False,'Theresia','WALTER','F',('20 JUL 1859',B),None,'','VWL1 GWB14 BGW2 VWL5','Le 21 juillet à trois heures de l’après-midi, sa tante Franziska Späth et le mari de celle-ci, Georg Walter, la tiennent sur les fonts.'),
     (969302,969300,False,'Franziska','WALTER','F',('8 JUL 1863',B),('6 MAR 1956',G),'Cultivatrice','RWG7 RWG8 VWL3 VOG0 VOG1 VOG8 VOG9 VOG10 VOG11 VOG14 VWL10','À 89 ans, elle grimpe encore dans les arbres pour cueillir les cerises. L’été suivant, la presse raconte comment elle tient la ferme avec sa belle-fille Marie. La marge de son baptême renvoie au décès n° 18 de Gengenbach.'),
     (969303,969300,False,'Georg','WALTER','M',('27 APR 1869',B),None,'','BGW1 BGW2 RHG242 RHG138 RWG1 RWG2 RWG3 BLB16 BLB1 WUS2','Baptisé le 29 avril. Son parrain est un cultivateur du village du même nom. Le décès n° 18 de 1869 concerne Franz, âgé de 76 ans. Le lien avec le mineur de Merlebach, père présumé de Rose, reste à établir.'),
-    (969304,969300,True,'Seraphine','WALTER','F',('10 MAR 1874',B),None,'','VWL8 VWL9 VWL2 VWL4 VWL5 VWL6 VOG14','Serafine dans le journal qui annonce ses 80 ans, Seraphina dans le relevé de baptême. En 1954, elle habite Brückenhäuser 28 à Gengenbach. Mariée à Valentin Lehmann, elle a un fils marié dans la ville. La filiation repose sur les filtres des deux index.'),
+    (969304,969300,True,'Seraphine','WALTER','F',('10 MAR 1874',B),None,'','VWL8 VWL9 VWL2 VWL4 VWL5 VWL6 VOG14 VWS1 VWS2 VWS3','Serafine dans le journal qui annonce ses 80 ans, Seraphina dans le relevé de baptême. En 1954, elle habite Brückenhäuser 28 à Gengenbach. Le 13 mars, elle fait publier ses remerciements pour les vœux et les cadeaux reçus. Le journal annonce ses 81 ans le 10 mars 1955. Mariée à Valentin Lehmann, elle a un fils marié dans la ville. La filiation repose sur les filtres des deux index.'),
     (969305,969300,True,'Louise','WALTER','F',('1880',''),None,'','VWL7 VWL5 RHG155 RHG156','Une entrée de 1880 apparaît dans les baptêmes avec les noms des deux parents recherchés. Son lieu exact et sa filiation attendent la lecture du registre.'),
     (969306,969334,True,'Franz Xaver','VOLLMER','M',('1854',''),('1909',''),'Cultivateur et marchand de bois','VOG0 VOG1 VWL19 VWL3 VWL20 VWL21 VWL22 VWL35 VWL36 VWL32 VWL33','La presse le prénomme Franz. L’index du mariage donne Franz Xaver, né en 1854. Le baptême du 9 octobre à Gengenbach est probablement le sien. La date complète reste à vérifier avec l’acte de mariage.'),
     (969307,969301,False,'Franz Xaver','VOLLMER','M',None,('1925',''),'','VOG0 VOG1 VWL10 VWL11 VOG14 VWL28 VWL29','Fils unique de Franziska. Selon son portrait de 1953, Franz a succombé aux suites de la guerre. L’état civil publié à la mort de sa femme Marie donne aussi son second prénom, Xaver, comme celui de son père.'),
@@ -203,7 +203,7 @@ order = {
 # Un acte de mariage mentionne parfois un décès sans en donner le jour.
 # L’export cite séparément les événements pour ne pas déplacer la preuve.
 birth_refs = {
-    969302:['RWG7'], 969303:['BGW1'], 969304:['VWL8','VWL6'], 969306:['VWL19'],
+    969302:['RWG7'], 969303:['BGW1'], 969304:['VWL8','VWL6','VWS3'], 969306:['VWL19'],
     969329:['HAG1'], 969333:['GWB10'], 969352:['BAW14'], 969370:['SWN5'],
     969374:['SWN1'], 969378:['WAI4'], 969379:['WAI6'], 969382:['WAI18'], 969404:['AWZ15'],
     969414:['AWZ9'], 969415:['AWZ19'], 969424:['KWA14'],
@@ -219,7 +219,7 @@ events = {
     969301:[('BAPM','21 JUL 1859',B,['VWL1'])],
     969302:[('RESI','8 JUL 1952',G,['VOG10','VOG11'])],
     969303:[('BAPM','29 APR 1869',B,['BGW1'])],
-    969304:[('RESI','MAR 1954',G,['VWL8'])],
+    969304:[('RESI','MAR 1954',G,['VWL8','VWS1']),('RESI','MAR 1955',G,['VWS3'])],
     969308:[('RESI','SEP 1954',G,['VOG14'])],
     969319:[('BURI','11 APR 1864',B,['RWG16'])],
     969323:[('BURI','23 JUN 1819',G,['GSU1'])],

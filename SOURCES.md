@@ -6253,7 +6253,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | FK143 | [Matricula • Mariaposching, mort d’Elisabeth, femme de Christoph Sagstetter, 10 mai 1668 · Mariaposching008, vue 174, à droite](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=174) | 0 |
 | MIN6 | [Université de la Sarre • Gerhild Krebs, Grube Luisenthal, dans Lieux de la mémoire transfrontalière, 3ᵉ édition, 2009, la catastrophe du 7 février 1962](https://www.memotransfront.uni-saarland.de/pdf/grube_luisenthal.pdf) | 0 |
 | FK144 | [Matricula • Mariaposching, remariage de Christoph Sagstetter, veuf à Hundldorf, et de Maria, février 1669 · Mariaposching008, vue 138, p. 270, à gauche](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=138) | 1 |
-| FK145 | [Matricula • Mariaposching, noces à Neuhausen le 24 juillet 1667, lecture à vérifier pour la fille de Georg Sagstetter · Mariaposching008, vue 134, p. 262, à gauche](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=134) | 1 |
+| FK145 | [Matricula • Mariaposching008, vue 134, p. 262, au milieu à gauche, fiançailles à Loham et mariage à Neuhausen le 24 juillet 1667, fille de Georg Sagstetter](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=134) | 1 |
 | NOB1 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, p. 8, n° 44, Katharina Langenstein, épouse d’Anton Schirmeijer, 7 et 10 avril 1814, deuxième acte à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482248-17) | 0 |
 | NOB2 | [dasInternet • Calendrier grégorien de 1814, dimanche de Pâques le 10 avril, date également vérifiée par le calcul](https://www.dasinternet.net/pfingsten_1700-1899.php) | 0 |
 | LYG1 | [Le Messin • 19 septembre 1945, p. 2, col. 3, « Lorrains en instance de libération », camp français de Lyngdal, Walter Alfred, Merlebach](https://kiosque.limedia.fr/ark:/79345/d4x4v3gsfzmm08w4/p2) | 0 |
@@ -6632,6 +6632,17 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | JWO11 | [Staatsarchiv Freiburg • Gengenbach, p. 41, décès de 1836, comparaison des chiffres du rédacteur](https://www.landesarchiv-bw.de/plink/?f=5-482260-205) | 0 |
 | JWO12 | [Staatsarchiv Freiburg • Gengenbach, p. 29, n° 74, Michael Wüßler, 7 août 1823](https://www.landesarchiv-bw.de/plink/?f=5-482259-257) | 0 |
 | JWO14 | [Filae • Enfants Wüßler de Joseph et Justina Armbruster, 1842–1855, recherche complémentaire à l’état civil](https://www.filae.com/search?ln=W*ler&ffn=Jos*&mln=Armbruster&mfn=Justina&sy=1842&ey=1855) | 0 |
+| FK146 | [Matricula • Neuhausen, Lkr. Deggendorf, Neuhausen_Deggendorf002, vue 182, feuillet 178 verso, premier mariage du 24 juillet 1667, Eva, fille du pêcheur Georg Sagstetter au Moos, et Georg](https://data.matricula-online.eu/de/deutschland/regensburg/neuhausen-lkr-deggendorf/Neuhausen_Deggendorf002/?pg=182) | 1 |
+| FK147 | [Matricula • Neuhausen, Lkr. Deggendorf, Neuhausen_Deggendorf002, vue 181, début des mariages de 1667 sous le millésime MDCLXVII, à gauche](https://data.matricula-online.eu/de/deutschland/regensburg/neuhausen-lkr-deggendorf/Neuhausen_Deggendorf002/?pg=181) | 1 |
+| FK148 | [Matricula • Neuhausen dans le district de Deggendorf, paroisse desservie par les bénédictins de Metten, mariages du deuxième registre de 1629 à 1679](https://data.matricula-online.eu/de/deutschland/regensburg/neuhausen-lkr-deggendorf/) | 0 |
+| VWS1 | [Der Kinzig-Bote • 13 mars 1954, n° 31, vue 4, remerciements de Serafine Lehmann pour ses 80 ans, en haut à gauche](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198753) | 0 |
+| VWS2 | [Badische Landesbibliothek • L’encadré signé Frau Serafine Lehmann, Brückenhäuser, détail du 13 mars 1954](https://digital.blb-karlsruhe.de/i3f/v20/9198753/385,1408,1170,525/full/0/default.jpg) | 0 |
+| VWS3 | [Der Kinzig-Bote • 10 mars 1955, n° 29, vue 3, première colonne, Gengenbach, Altersjubilare, 81 ans de Serafine Lehmann](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9200035) | 0 |
+| ASF1 | [Metzer freies Journal • 17 octobre 1933, vue 9, deuxième colonne, AS Freyming et SS Schœneck, 4 à 3, les deux premiers buts de Mank](https://kiosque.limedia.fr/ark:/79345/dnvcbn5g989tql7h/p9.item.r=Mank) | 0 |
+| ASF2 | [Le Messin • 13 août 1938, p. 7, deuxième colonne, convocation de l’AS Freyming, cinquième colonne, Grand Prix des commerçants de Merlebach](https://kiosque.limedia.fr/ark:/79345/dj36wl8qkflkbkjl/p7.item.r=Mank) | 0 |
+| ASF3 | [Metzer freies Journal • 13 août 1938, vue 8, l’équipe réserve de Freyming annoncée à Béning le dimanche 14 août](https://kiosque.limedia.fr/ark:/79345/d994jv5c24k8r6db/p8.item.r=Mank) | 0 |
+| HWB1 | [Metzer freies Journal • 9 novembre 1930, p. 11, en bas de la première colonne, médaille de la Famille française, Hewener née Karrenbauer](https://kiosque.limedia.fr/ark:/79345/dfm9ctv3xffh50wz/p11.item.r=Hewener) | 0 |
+| HWB2 | [Le Lorrain • 20 août 1930, vue 5, Marie Karrenbauer, épouse de Nicolas Hewener à Freyming, cinq enfants](https://kiosque.limedia.fr/ark:/79345/d7sc4z43scnbnf0w/p5.item.r=Hewener) | 0 |
 
 ## Pistes annexes
 

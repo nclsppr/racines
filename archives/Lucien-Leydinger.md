@@ -349,6 +349,16 @@ Pour le nom d’Anne Marie, comparer [1715](https://www.archives57.com/ark:/2394
 
 Le [journal du 14 novembre 1939](https://kiosque.limedia.fr/ark:/79345/dfd8hvzlh46jjlc5/p3.item.r=Merlebach) décrit les destinations des mineurs de Merlebach, celui du [15 octobre](https://kiosque.limedia.fr/ark:/79345/d0j42czcswhzzcdq/p3.item.r=Loire) les services qui renseignaient les familles. Les [enseignants de Sainte-Barbe](https://kiosque.limedia.fr/ark:/79345/dph5gqxspcl7zzdw/p3.item.r=Merlebach) sont notamment à Civray et Joussé. Le [tableau par commune d’accueil](Vienne-1939.tsv) rapproche le [plan publié le 4 octobre](https://kiosque.limedia.fr/ark:/79345/df8t7gfs472gz2mn/p4.item.r=Merlebach) des index [1939–1940](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf) et [1940–1944](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf). Les 42 communes et les 2 180 mentions concernent la première tranche. Les lignes sans mention dans celle-ci documentent la seconde tranche. Une mention ne représente pas nécessairement une personne distincte.
 
+## La fille du pêcheur et le tailleur de Loham
+
+Dans l’ascendance proposée pour Émile, les deux frères de Falck conduisent à Mariaposching. L’[inscription des fiançailles](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=134), page 262, indique un mariage célébré à Neuhausen le 24 juillet. Le prénom de la mariée se lit mieux dans la paroisse de célébration.
+
+À Neuhausen, district de Deggendorf, le [millésime de 1667](https://data.matricula-online.eu/de/deutschland/regensburg/neuhausen-lkr-deggendorf/Neuhausen_Deggendorf002/?pg=181) précède le [premier des deux mariages du 24 juillet](https://data.matricula-online.eu/de/deutschland/regensburg/neuhausen-lkr-deggendorf/Neuhausen_Deggendorf002/?pg=182). Le curé écrit Eva et nomme son père Georg Sagstetter, pêcheur au Moos. Sa [sépulture en 1688](https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching011/?pg=27) rapproche le métier et le lieu. Le nom, le métier et le village du témoin Mathias Fischer concordent avec les quatre baptêmes de 1652, 1656, 1658 et 1661. Le rattachement au père est très probable. Le nom de la mère ne figure dans aucun des deux actes. Dans l’export, la fiche de filiation d’Eva laisse donc la mère inconnue, sans présumer une autre union.
+
+## Les Walter dans les journaux
+
+Serafine Lehmann née Walter, sœur probable du Georg de Berghaupten, a fait publier [ses remerciements le 13 mars 1954](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198753). Ses [81 ans en mars 1955](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9200035) confortent le jour de son anniversaire. Le lien avec Rose reste à établir. Dans [Le Messin du 13 août 1938](https://kiosque.limedia.fr/ark:/79345/dj36wl8qkflkbkjl/p7.item.r=Mank), le Mank convoqué à Béning n’a pas de prénom. L’identifier à Léon, au joueur de 1933 ou au champion de 1937 demanderait une liste nominative du club.
+
 ## Pièces à confronter à leur réception
 
 1. **Freyming, mariage n° 50 de 1928.** Transcrire séparément les deux filiations, les domiciles et les professions. Chercher une éventuelle mention concernant Irène, née avant ce mariage.

@@ -25926,12 +25926,14 @@
 1 OCCU Pêcheur et chasseur
 2 SOUR @SFK127@
 2 SOUR @SFK128@
+1 FAMS @F960472@
 1 FAMC @F6168@
 1 FAMS @F3084@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Père de Benoît et de Jacob. Il vit au Moos, un hameau de Mariaposching, au bord du Danube. Il a environ seize ans en 1634 quand son père meurt pendant la guerre de Trente Ans. Le 20 février 1642, il se fiance avec Marie Kaiser, fill
-2 CONC e d’un paysan de Mettenbuch. En 1669, un Jerg Sagstetter du Moos est témoin au remariage de Christoph à Hundldorf. C’est vraisemblablement Georges, son frère. Deux ans plus tôt, le registre mentionne une fille de Georg Sagstette
-2 CONC r mariée à Neuhausen. Le nom du hameau est difficile à lire. Son rattachement à cette famille reste à vérifier. À sa sépulture en 1688, le curé donne à Georges soixante-dix ans et le dit ancien pêcheur et chasseur au Moos.
+2 CONC e d’un paysan de Mettenbuch. En 1669, un Jerg Sagstetter du Moos est témoin au remariage de Christoph à Hundldorf. C’est vraisemblablement Georges, son frère. Le mariage d’Eva, célébré le 24 juillet 1667 à Neuhausen, nomme s
+2 CONC on père Georg Sagstetter, pêcheur au Moos. Du côté d’Eva, le tailleur Mathias Fischer de Loham est témoin. Il porte le nom du parrain de quatre fils du pêcheur. L’acte ne nomme pas la mère d’Eva. À sa sépulture en 1688, l
+2 CONC e curé donne à Georges soixante-dix ans et le dit ancien pêcheur et chasseur au Moos.
 1 SOUR @SFK125@
 1 SOUR @SFK126@
 1 SOUR @SFK127@
@@ -25949,6 +25951,8 @@
 1 SOUR @SFK136@
 1 SOUR @SFK144@
 1 SOUR @SFK145@
+1 SOUR @SFK146@
+1 SOUR @SFK147@
 0 @I6169@ INDI
 1 NAME Marie /KAISER/
 2 GIVN Marie
@@ -49927,12 +49931,14 @@
 2 SOUR @SHWM2@
 2 SOUR @SHWM4@
 1 FAMS @F964263@
-1 NOTE Née à Altenkessel, elle vit à Freyming avec Nicolas Hewener. Le Messin la cite en août 1930 parmi les mères de cinq enfants.
+1 NOTE Née à Altenkessel, elle vit à Freyming avec Nicolas Hewener. En 1930, Le Messin, Le Lorrain et le Metzer freies Journal la nomment parmi les mères décorées pour cinq enfants. Les trois annonces portent sur la même médaille.
 1 SOUR @SHWM2@
 1 SOUR @SHWM1@
 1 SOUR @SHWM3@
 1 SOUR @SHWM4@
 1 SOUR @SHWM5@
+1 SOUR @SHWB1@
+1 SOUR @SHWB2@
 0 @I965781@ INDI
 1 NAME Marie Anne /HEWENER/
 2 GIVN Marie Anne
@@ -63487,15 +63493,21 @@
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SVWL8@
 2 SOUR @SVWL6@
+2 SOUR @SVWS3@
 1 RESI
 2 DATE MAR 1954
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SVWL8@
+2 SOUR @SVWS1@
+1 RESI
+2 DATE MAR 1955
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SVWS3@
 1 FAMC @F969300@
 2 STAT challenged
 1 FAMS @F969333@
-1 NOTE Serafine dans le journal qui annonce ses 80 ans, Seraphina dans le relevé de baptême. En 1954, elle habite Brückenhäuser 28 à Gengenbach. Mariée à Valentin Lehmann, elle a un fils marié dans la ville. La filiation repose sur le
-2 CONC s filtres des deux index.
+1 NOTE Serafine dans le journal qui annonce ses 80 ans, Seraphina dans le relevé de baptême. En 1954, elle habite Brückenhäuser 28 à Gengenbach. Le 13 mars, elle fait publier ses remerciements pour les vœux et les cadeaux reçus. Le journ
+2 CONC al annonce ses 81 ans le 10 mars 1955. Mariée à Valentin Lehmann, elle a un fils marié dans la ville. La filiation repose sur les filtres des deux index.
 1 SOUR @SVWL8@
 1 SOUR @SVWL9@
 1 SOUR @SVWL2@
@@ -63503,6 +63515,9 @@
 1 SOUR @SVWL5@
 1 SOUR @SVWL6@
 1 SOUR @SVOG14@
+1 SOUR @SVWS1@
+1 SOUR @SVWS2@
+1 SOUR @SVWS3@
 0 @I969305@ INDI
 1 NAME Louise /WALTER/
 2 GIVN Louise
@@ -74866,6 +74881,33 @@
 1 NOTE Premier mari d’Ursula Stich. Il vit au Moos.
 1 SOUR @SFK130@
 1 SOUR @SFK129@
+0 @I960472@ INDI
+1 NAME Eva /SAGSTETTER/
+2 GIVN Eva
+2 SURN SAGSTETTER
+1 SEX F
+1 FAMC @F960472@
+2 STAT challenged
+1 FAMS @F960473@
+1 NOTE Le 24 juillet 1667 à Neuhausen, Eva est dite fille de Georg Sagstetter, pêcheur au Moos. Le métier, le lieu et la présence du tailleur de Loham comme témoin désignent très probablement le père des garçons de Mariaposching. Aucu
+2 CONC n des deux actes ne donne le nom de sa mère.
+1 SOUR @SFK146@
+1 SOUR @SFK147@
+1 SOUR @SFK145@
+1 SOUR @SFK127@
+1 SOUR @SFK122@
+1 SOUR @SFK121@
+1 SOUR @SFK123@
+1 SOUR @SFK124@
+0 @I960473@ INDI
+1 NAME Georg
+2 GIVN Georg
+1 SEX M
+1 FAMS @F960473@
+1 NOTE Georgius dans le registre de Neuhausen. Marié à Eva le 24 juillet 1667. Son père Michael est décédé. La graphie de son nom de famille reste à vérifier.
+1 SOUR @SFK146@
+1 SOUR @SFK145@
+1 SOUR @SFK147@
 0 @I960317@ INDI
 1 NAME Pierre /MEYER/
 2 GIVN Pierre
@@ -88257,6 +88299,25 @@
 2 PLAC Mariaposching, Bavière, Allemagne
 2 SOUR @SFK144@
 1 SOUR @SFK144@
+0 @F960472@ FAM
+1 HUSB @I6168@
+1 NOTE Le père est identifié par son métier et son hameau. Les deux actes de 1667 ne nomment pas la mère. Rien ne permet de déduire une autre union.
+1 CHIL @I960472@
+1 SOUR @SFK146@
+1 SOUR @SFK145@
+1 SOUR @SFK127@
+0 @F960473@ FAM
+1 HUSB @I960473@
+1 WIFE @I960472@
+1 MARR
+2 DATE 24 JUL 1667
+2 PLAC Neuhausen, district de Deggendorf, Bavière, Allemagne
+2 SOUR @SFK146@
+2 SOUR @SFK147@
+2 SOUR @SFK145@
+1 SOUR @SFK146@
+1 SOUR @SFK147@
+1 SOUR @SFK145@
 0 @F964298@ FAM
 1 HUSB @I965899@
 1 WIFE @I5409@
@@ -97630,6 +97691,8 @@
 1 SOUR @SFK136@
 1 SOUR @SFK144@
 1 SOUR @SFK145@
+1 SOUR @SFK146@
+1 SOUR @SFK147@
 1 SOUR @SFK128@
 1 SOUR @SFK137@
 1 SOUR @SFK138@
@@ -117883,7 +117946,7 @@
 1 TITL Matricula • Mariaposching, remariage de Christoph Sagstetter, veuf à Hundldorf, et de Maria, février 1669 · Mariaposching008, vue 138, p. 270, à gauche
 1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=138
 0 @SFK145@ SOUR
-1 TITL Matricula • Mariaposching, noces à Neuhausen le 24 juillet 1667, lecture à vérifier pour la fille de Georg Sagstetter · Mariaposching008, vue 134, p. 262, à gauche
+1 TITL Matricula • Mariaposching008, vue 134, p. 262, au milieu à gauche, fiançailles à Loham et mariage à Neuhausen le 24 juillet 1667, fille de Georg Sagstetter
 1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=134
 0 @SNOB1@ SOUR
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, p. 8, n° 44, Katharina Langenstein, épouse d’Anton Schirmeijer, 7 et 10 avril 1814, deuxième acte à gauche
@@ -119019,4 +119082,37 @@
 0 @SJWO14@ SOUR
 1 TITL Filae • Enfants Wüßler de Joseph et Justina Armbruster, 1842–1855, recherche complémentaire à l’état civil
 1 NOTE https://www.filae.com/search?ln=W*ler&ffn=Jos*&mln=Armbruster&mfn=Justina&sy=1842&ey=1855
+0 @SFK146@ SOUR
+1 TITL Matricula • Neuhausen, Lkr. Deggendorf, Neuhausen_Deggendorf002, vue 182, feuillet 178 verso, premier mariage du 24 juillet 1667, Eva, fille du pêcheur Georg Sagstetter au Moos, et Georg
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/neuhausen-lkr-deggendorf/Neuhausen_Deggendorf002/?pg=182
+0 @SFK147@ SOUR
+1 TITL Matricula • Neuhausen, Lkr. Deggendorf, Neuhausen_Deggendorf002, vue 181, début des mariages de 1667 sous le millésime MDCLXVII, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/neuhausen-lkr-deggendorf/Neuhausen_Deggendorf002/?pg=181
+0 @SFK148@ SOUR
+1 TITL Matricula • Neuhausen dans le district de Deggendorf, paroisse desservie par les bénédictins de Metten, mariages du deuxième registre de 1629 à 1679
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/neuhausen-lkr-deggendorf/
+0 @SVWS1@ SOUR
+1 TITL Der Kinzig-Bote • 13 mars 1954, n° 31, vue 4, remerciements de Serafine Lehmann pour ses 80 ans, en haut à gauche
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198753
+0 @SVWS2@ SOUR
+1 TITL Badische Landesbibliothek • L’encadré signé Frau Serafine Lehmann, Brückenhäuser, détail du 13 mars 1954
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9198753/385,1408,1170,525/full/0/default.jpg
+0 @SVWS3@ SOUR
+1 TITL Der Kinzig-Bote • 10 mars 1955, n° 29, vue 3, première colonne, Gengenbach, Altersjubilare, 81 ans de Serafine Lehmann
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9200035
+0 @SASF1@ SOUR
+1 TITL Metzer freies Journal • 17 octobre 1933, vue 9, deuxième colonne, AS Freyming et SS Schœneck, 4 à 3, les deux premiers buts de Mank
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dnvcbn5g989tql7h/p9.item.r=Mank
+0 @SASF2@ SOUR
+1 TITL Le Messin • 13 août 1938, p. 7, deuxième colonne, convocation de l’AS Freyming, cinquième colonne, Grand Prix des commerçants de Merlebach
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dj36wl8qkflkbkjl/p7.item.r=Mank
+0 @SASF3@ SOUR
+1 TITL Metzer freies Journal • 13 août 1938, vue 8, l’équipe réserve de Freyming annoncée à Béning le dimanche 14 août
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d994jv5c24k8r6db/p8.item.r=Mank
+0 @SHWB1@ SOUR
+1 TITL Metzer freies Journal • 9 novembre 1930, p. 11, en bas de la première colonne, médaille de la Famille française, Hewener née Karrenbauer
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dfm9ctv3xffh50wz/p11.item.r=Hewener
+0 @SHWB2@ SOUR
+1 TITL Le Lorrain • 20 août 1930, vue 5, Marie Karrenbauer, épouse de Nicolas Hewener à Freyming, cinq enfants
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d7sc4z43scnbnf0w/p5.item.r=Hewener
 0 TRLR
