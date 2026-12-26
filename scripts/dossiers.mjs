@@ -105,7 +105,7 @@ for(const [alias,keys] of Object.entries({
   foyerheerlen:['MGS0','MGS20','MGS21','JBV8','ELC7'],
   deuxnocesanne:['WYP13','WYP14','WYP5'],troisnocesschalbach:['WYP5','WYP6','WYP7'],
   jeanpierre1685:['WYP2','WYP4'],marraineweyer:['WYP8','WYP9','WYP10'],deuxoswalt:['WYP15','WYP14'],
-  bansjoeuf:['JTR15','JTR16'],emilejoeuf:['JTR17','JTR18','JTR19'],charlesdonnelay:['DNE1','DNE2'],
+  bansjoeuf:['JTR15','JTR16'],emilejoeuf:['JTR17','JTR18','JTR19'],charlesdonnelay:['DNE1','DNE7','DNE2'],
   pauloucharles:['DNE4','DNE5','CIN1977','CIN1982','CIN2022','DNE6'],
   apprentiferblantier:['PPM1','PPM18','PPM19'],assesseur:['PPM25','PPM27'],
   cinemakraemer:['PPM20','PPM23'],toitsmerlebach:['PPM29'],
@@ -234,7 +234,7 @@ assert.match(letters[51],/B 03\. 04\.3/);
 // Les journaux identifient les lieux et les événements. Les parentés restent à vérifier.
 for(const [anchor,refs] of Object.entries({
   quatrestoll:['CJT1','CJT2','CJT3','KTC20','KTC21','CF63'],
-  apolline1953:['CJA1','CF4'], tombolafalck:['CJF1','CJF2','EVD1'], noeldieuze:['GRM8','GRM9'], polodieuze:['GRM10','CPR9']
+  apolline1953:['CJA1','CF4'], tombolafalck:['CJF1','CJF2','EVD1'], noeldieuze:['GRM8','GRM9'], polodieuze:['GRM11','GRM10','CPR9']
 })){
   const [book,i]=passagesDirects[anchor];
   assert.equal(book,'crouvoisier');

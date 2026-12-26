@@ -826,11 +826,11 @@ En juin 1928, deux journaux annoncent la Médaille des Évadés, avec citation �
 
 Sources · [EVD1](https://kiosque.limedia.fr/ark:/79345/dw3szj19j79nq5cw/p3) · [EVD2](https://kiosque.limedia.fr/ark:/79345/dggmqd28x0hf4bhm/p2) · [GLZ1](https://skanoteka.genealodzy.pl/index.php?op=pg&id=5932&sy=5865&kt=1&plik=086-087.jpg) · [APC19](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=3367226) · [APC20](https://kiosque.limedia.fr/ark:/79345/dsjz005q3lq9zjfn/p2) · [KTC3](https://kiosque.limedia.fr/ark:/79345/dvjmxm62wbmnrm67/p2)
 
-### Une deuxième médaille au nom de Crouvoisier
+### Les trois médaillés de Dieuze
 
-Cinq ans après la décoration du douanier de Thionville, le nom de Crouvoisier reparaît au palmarès de la Médaille des Évadés. À Dieuze, le chef d’escadron Lescure décore trois hommes de la médaille avec Croix de guerre. Entre Jean Blauseur et Auguste Mangin, Le Lorrain du 17 juillet 1933 nomme Charles Crouvoisier, de Donnelay, cité à l’ordre du régiment. Deux ans plus tard, Le Messin donne exactement ce nom à l’adjoint du maire de Donnelay. Ni l’âge ni les parents ne figurent dans ces articles. Pour relier le décoré à la famille de Liliane, il faudrait une pièce militaire qui donne sa date de naissance.
+La parenté de Charles Crouvoisier avec Liliane reste à établir. Pour retrouver son unité, il a fallu suivre deux autres hommes. À Dieuze, le chef d’escadron Lescure remet la Médaille des Évadés avec Croix de guerre à Jean Blauseur de Maizières-lès-Vic, Charles Crouvoisier de Donnelay et Auguste Mangin de Vergaville. Le Lorrain du 17 juillet 1933 donne les villages. Un mois plus tôt, L’Est Républicain donnait les unités. Les trois noms reviennent, avec les mêmes citations. Blauseur est cité à l’ordre de la division, Crouvoisier et Mangin à l’ordre du régiment. Charles figure comme soldat de réserve à la 23ᵉ section d’infirmiers militaires. En 1935, Le Messin nomme un Charles Crouvoisier adjoint au maire de Donnelay. Il manque encore une date de naissance pour identifier le médaillé. La décoration de 1928 concernait un autre homme, le douanier J.-J. Crouvoisier.
 
-Sources · [DNE1](https://kiosque.limedia.fr/ark:/79345/d91btw2lb79m3hs9/p4) · [DNE2](https://kiosque.limedia.fr/ark:/79345/dsl6pvpqlx5ts82k/p5) · [EVD1](https://kiosque.limedia.fr/ark:/79345/dw3szj19j79nq5cw/p3) · [EVD2](https://kiosque.limedia.fr/ark:/79345/dggmqd28x0hf4bhm/p2)
+Sources · [DNE1](https://kiosque.limedia.fr/ark:/79345/d91btw2lb79m3hs9/p4) · [DNE7](https://kiosque.limedia.fr/ark:/31124/dhc7j73x7xgl2hr5/p3) · [DNE2](https://kiosque.limedia.fr/ark:/79345/dsl6pvpqlx5ts82k/p5) · [EVD1](https://kiosque.limedia.fr/ark:/79345/dw3szj19j79nq5cw/p3) · [EVD2](https://kiosque.limedia.fr/ark:/79345/dggmqd28x0hf4bhm/p2)
 
 ### Deux lignes de suite, deux hommes de Donnelay
 
@@ -870,9 +870,9 @@ Sources · [GRM9](https://kiosque.limedia.fr/ark:/79345/dv6wf9b44k6z33k3/p4) · 
 
 ### Des cors de chasse dans la forêt
 
-À Dieuze, en juillet 1933, le public entend la musique venir des bois. On y a installé des cors de chasse pour la fête hippique. Six gardes du 91ᵉ peloton croisent le sabre à cheval. Pour finir, les cavaliers de la garde de Dieuze battent au polo le 8ᵉ dragons de Lunéville. Quatre mois plus tard, la naissance d’un fils vaut au garde Crouvoisier quelques lignes dans Le Messin. La famille y reconnaît Joseph. Le récit du concours ne donne pas les noms des cavaliers.
+En août 1932, pour entrer sur le terrain de manœuvres de Dieuze, au pied de la forêt de Guéblange, les visiteurs passent sous un arc de triomphe. Le capitaine Didiot dirige le carrousel du peloton 91. Après une heure de polo, Dieuze bat le 8ᵉ dragons de Lunéville par 6 à 1. Au coin du bois, les cors de chasse répondent aux fanfares. En juillet 1933, on retrouve les cors dans la forêt et les mêmes équipes sur le terrain. Six gardes du 91ᵉ peloton croisent le sabre à cheval. Les cavaliers de la garde de Dieuze remportent à nouveau le match. Cette fois, le journal ne donne pas le score. Quatre mois plus tard, la naissance d’un fils vaut au garde Crouvoisier quelques lignes dans Le Messin. La famille y reconnaît Joseph. Le récit du concours ne donne pas les noms des cavaliers.
 
-Sources · [GRM10](https://kiosque.limedia.fr/ark:/79345/d220bp83f8jqfjsn/p4) · [CPR9](https://kiosque.limedia.fr/ark:/79345/drdp800s06r9qqp6/p4) · GRM1 · [GRM4](http://garde.rep.mobile.57.free.fr/implantation.html)
+Sources · [GRM11](https://kiosque.limedia.fr/ark:/79345/d3h6l53dfh4wqsk4/p4) · [GRM10](https://kiosque.limedia.fr/ark:/79345/d220bp83f8jqfjsn/p4) · [CPR9](https://kiosque.limedia.fr/ark:/79345/drdp800s06r9qqp6/p4) · GRM1 · [GRM4](http://garde.rep.mobile.57.free.fr/implantation.html)
 
 ## [La famille Hübsch à Riedseltz](https://racines.pieper.fr/#hubsch)
 
