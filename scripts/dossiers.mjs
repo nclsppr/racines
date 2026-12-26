@@ -7,7 +7,7 @@ const base = new URL('../public/', import.meta.url);
 const read = file => readFileSync(new URL(file,base),'utf8');
 const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf} = runInNewContext([
   read('data.js'),read('images.js'),read('icons.js'),read('main.js'),
-  read('pages.js'), read('branches.js'), read('archive.js'), read('heritage.js'),
+  read('pages.js'), read('branches.js'), read('archive.js'), read('proches.js'), read('familles.js'), read('heritage.js'),
   `{
     const records={
       1:{father:8,mother:9,wedding:'1er janvier 1900 à Merlebach'},
@@ -30,6 +30,9 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.equal(dates.filter(r=>r.date.toISOString().startsWith('1737-02-12')).length,2);
     const article=heritagePage();
     assert(!article.includes('undefined'));
+    // The story is written for every reader, and its chapters keep their place in the list.
+    assert(!/votre (grand|fratrie)|Nico,|Maga\\b/.test(article),'La chronique s’adresse à tous les lecteurs');
+    for(let i=0;i<6;i++)assert(article.includes('id="chapitre-'+i+'"')&&article.includes('data-chapter="'+i+'"'),'chapitre '+i);
     assert(!article.includes('mail.google'));
     assert(article.includes(S.PPM18.url)&&article.includes(S.LMP20.url));
     for(const [,book,i] of article.matchAll(/data-dossier="(\\w+)" data-section="(\\d+)"/g))

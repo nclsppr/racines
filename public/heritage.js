@@ -50,41 +50,57 @@ function heritageChart(unions,period=17,unit='weekday',pistes=true){
  <div id="h-unions" hidden></div>
  <div class="h-chart-note">Choisissez une ligne pour retrouver les couples et leurs dates.</div>`;
 }
-const heritageViews=[
- ['Ensemble',1,50,50,'Willy et sa sœur Maria devant la boutique de Merlebach. La famille a conservé le tirage sans en préciser l’année.'],
- ['L’affiche',7.4,36.3,64.4,'Du 20 août au 3 septembre, c’est la Grande Quinzaine Commerciale. On cherche toujours le millésime.'],
- ['La vitrine',3.7,59,48,'Derrière les épaules de Willy, les louches sont suspendues par le manche. À gauche, des rangées de cafetières.'],
- ['Le linteau',5,37,25,'1904, au-dessus de la porte. Willy est né dix ans plus tard. Cette date ne peut donc pas être celle de la photo.']
+// Each stop is a scale and a point of the original print, in percentages, then what to look at there.
+const heritageStops=[
+ [3.6,81,86,`<p>Regardez tout en bas de la photo, à droite. Une marmite est couchée sur le flanc.</p>`],
+ [3,57,55,`<p>Un peu plus haut, un homme en blouse claire pose les mains sur les hanches. C’est Willy Pieper. Sa sœur Maria est là aussi.</p>`],
+ [4.4,60,43,`<p>Derrière eux, il reste si peu de place aux murs que les louches pendent en grappes. À gauche, des rangées de cafetières.</p>`],
+ [6.4,36.6,63.5,`<p>Du 20 août au 3 septembre, c’est la Grande Quinzaine Commerciale de Merlebach. L’affiche ne donne pas l’année.</p>`],
+ [6.4,37.5,26,`<p>1904, au-dessus de la porte. Willy est né dix ans plus tard. Cette date ne peut donc pas être celle de la photo.</p>`],
+ [1,50,50,`<p>On connaît cette devanture de deux côtés. Dans la famille, on se souvient du terrain de la rue Saint-Exupéry. En le traversant, on arrivait au magasin.</p>
+ <p>Pour un client qui venait de l’autre rue, Willy avait donné un point de repère dans ${heritageLink('PPM29','une petite annonce de 1955')}. Il cherchait un apprenti pour la ferblanterie et une apprentie au magasin, rue de Forbach, «&nbsp;en face place du Marché&nbsp;».</p>`]
 ];
+// Year, title, place and date, then the people of the chapter with what links them to the family.
+const heritageChapters=[
+ ['1931','Deux Guillaume et un billard','Merlebach, août 1931',[[4,'père de Gérard']]],
+ ['1952','Le jour où Yvette est devenue la tante de sa camarade de classe','Merlebach, de l’école Sainte-Barbe au mariage',[[5,'mère de Gérard'],[4,'père de Gérard'],[901008,'nièce de Willy'],[901009,'neveu de Willy']]],
+ ['1936','Deux pigeons et une cigogne','Merlebach et Freyming, de 1936 à 1939',[[10,'père présumé d’Yvette'],[6,'père de Chantal'],[13,'mère de Lucien'],[12,'père de Lucien']]],
+ ['1962','Ce qu’on entend dans un tuyau','Puits Reumaux, les 10 et 11 avril 1962',[[6,'père de Chantal']]],
+ ['1700','Et vous, vous diriez quel jour\u00a0?','Les mariages de l’arbre, de 1700 à 1999',[]],
+ ['1979','Les quatre noms dans le livret','Freyming-Merlebach, 21 juillet 1979',[[2,'fils de Willy et d’Yvette'],[3,'fille de Lucien et de Liliane']]]
+];
+const heritagePerson=([id,role])=>{
+ const p=kinName(id);
+ return `<button data-${P[id]?'source':'relative'}="${id}">${P[id]?avatar(p):`<span class="avatar" aria-hidden="true">${initials(p)}</span>`}<span><b>${e(short(p))}</b><small>${e(role)}${dates(p)?' · '+e(dates(p)):''}</small></span></button>`;
+};
+const heritageHead=i=>{
+ const [,title,place,folk]=heritageChapters[i];
+ return `<h2 tabindex="-1">${title}</h2><p class="h-place">${place}</p>${folk.length?`<div class="h-folk" role="group" aria-label="Les personnes de ce chapitre">${folk.map(heritagePerson).join('')}</div>`:''}`;
+};
 function heritagePage(){
  const unions=heritageWeddings(P);
  const counts=period=>heritageSeries(unions,period,'weekday').bars.map(b=>b.items.length);
  const old=counts(17),middle=counts(18),all=counts(0);
  const total=a=>a.reduce((x,y)=>x+y,0);
- const badge=(i,text)=>`<div class="h-label"><span>0${i}</span>${text}</div>`;
  return `<article class="heritage" aria-labelledby="h-title">
  <section class="h-front">
- <div class="h-mast"><span>Merlebach · Moselle</span><span>Chronique de la famille Pieper</span></div>
- <div class="h-spread">
  <div class="h-deck">
- <div class="h-dedication">Pour Nico, Émilie, Eli et Maga</div>
- <h1 id="h-title">La médaille<br> <em>de papier</em><br> de Willy Pieper</h1>
- <p>Si l’un de vous retrouve un jour le bronze de votre grand-père, ce sera sans doute entre deux feuilles d’un classeur.</p>
- <div class="h-tools"><button data-act="print">Imprimer le récit</button><button data-heritage-copy>Copier le lien</button><span role="status" id="h-status"></span></div>
+ <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
+ <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
+ <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Copier le lien</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
  </div>
  <figure class="h-shop">
- <div class="h-frame">${img('W07-01','Sous deux stores, Willy pose les mains sur les hanches devant la vaisselle exposée sur le trottoir.','fetchpriority="high"')}</div>
- <div role="group" aria-label="Observer la devanture" class="h-loupe">${heritageViews.map(([name],i)=>`<button data-loupe="${i}" aria-pressed="${!i}">${name}</button>`).join('')}<button data-photo="11" aria-label="Ouvrir le tirage dans l’album">${ic('search')}</button></div>
- <figcaption aria-live="polite">${heritageViews[0][4]}</figcaption><figcaption class="h-on-paper">${heritageViews[0][4]}</figcaption>
+ <div class="h-frame">${img('devanture','Sous deux stores, Willy pose les mains sur les hanches devant la vaisselle exposée sur le trottoir.','fetchpriority="high"')}</div>
+ <figcaption>Willy et sa sœur Maria devant la boutique de Merlebach, année inconnue. <button class="h-link" data-photo="11">Voir le tirage</button></figcaption>
  </figure>
- </div>
- <div class="h-intro"><p>Regardez tout en bas de la photo, à droite. Une marmite est couchée sur le flanc. Un peu plus haut, un homme en blouse claire pose les mains sur les hanches. C’est Willy. Sa sœur Maria est là aussi. Derrière eux, il reste si peu de place aux murs que les louches pendent en grappes.</p>
- <p>On connaît cette devanture de deux côtés. Nico se souvient du terrain familial, rue Saint-Exupéry. En le traversant, on arrivait au magasin. Pour un client qui venait de l’autre rue, Willy avait donné un point de repère dans ${heritageLink('PPM29','une petite annonce de 1955')}. Il cherchait un apprenti pour la ferblanterie et une apprentie au magasin, rue de Forbach, «&nbsp;en face place du Marché&nbsp;».</p></div>
+ <div class="h-steps">${heritageStops.map(([,,,text],i)=>`<div data-stop="${i}">${text}</div>`).join('')}</div>
  </section>
 
- <section class="h-leaf">
- ${badge(1,'Merlebach · Août 1931')}
- <h2>Deux Guillaume et un billard</h2>
+ <div class="h-body">
+ <div class="h-rail" role="navigation" aria-label="Les six chapitres"><ol>${heritageChapters.map(([year,title],i)=>`<li><button data-chapter="${i}"><b>${year}</b><span>${title}</span></button></li>`).join('')}</ol></div>
+ <div class="h-text">
+ <section class="h-leaf" id="chapitre-0">
+ ${heritageHead(0)}
  <p>À dix-sept ans, Willy apparaît dans le journal sous le prénom de Guillaume. Pour trouver son nom, il faut passer les électriciens et s’arrêter juste avant le forgeron. À la ligne des apprentis ferblantiers, il y a trois garçons. Louis Vervin, de Freyming, obtient l’or. Les deux autres viennent de Merlebach, s’appellent tous les deux Guillaume et remportent tous les deux le bronze. L’un s’appelle Seidel. L’autre, Pieper.</p>
  <p>Qu’avait-il fabriqué&nbsp;? Une boîte, une gouttière, un arrosoir&nbsp;? Le palmarès ne le dit pas. On en sait curieusement plus sur ce qui a disparu de la salle.</p>
  <p>Pour l’exposition, chez Kraemer, les journaux annoncent plus de sept cents objets. On pourra même y voir le mobilier d’un logement entier de cinq pièces. Dans la nuit du 17 au 18 août, des cambrioleurs brisent une fenêtre du cinéma Kraemer. Ils forcent le tiroir-caisse, n’y trouvent pas d’argent et repartent avec les billes et la montre du billard. ${heritagePassage('cinemakraemer','La brève du 20 août')} ne signale la disparition d’aucun des travaux exposés.</p>
@@ -95,22 +111,20 @@ function heritagePage(){
  ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
  </section>
 
- <section class="h-leaf">
- ${badge(2,'Sainte-Barbe · Les années d’école')}
- <h2>Le jour où Yvette est devenue la tante de sa camarade de classe</h2>
+ <section class="h-leaf" id="chapitre-1">
+ ${heritageHead(1)}
  <figure class="h-diptych"><div>${heritagePhoto(7,'La classe de Sainte-Barbe')}${heritagePhoto(10,'Yvette et Willy en tenue de mariage')}</div>
  <figcaption>À gauche, l’école Sainte-Barbe. À droite, le portrait du couple conservé avec le tableau de famille. Le mariage a eu lieu le 27 août 1952, la date de la pose reste inconnue.</figcaption></figure>
  <p>Au premier rang de la classe de Sainte-Barbe, les filles sont assises par terre. Derrière elles, les rangs montent jusqu’aux carreaux de la fenêtre. La légende familiale donne deux noms, sans flèche pour identifier les visages. Micheline Pieper et Yvette Breyer. Quarante-huit jours séparent leurs naissances, en 1928.</p>
  <p>Le <button class="h-link" data-photo="8">9 juin 1941</button>, les deux filles se retrouvent en blanc, à treize ans, sur la photo de communion de Merlebach. Cette fois, la date est écrite en gros, sur un panneau posé aux pieds du premier rang.</p>
  <p>Onze ans après, un mercredi d’août, Yvette épouse Willy. Or le père de Micheline, Auguste, est le grand frère de Willy. À vingt-quatre ans, Yvette devient donc la tante de sa camarade de classe. Quelqu’un dans la famille a tenu à le préciser, entre parenthèses, sous les deux noms de la photo de classe.</p>
  <p>Albert, le petit frère de Micheline, apprend le métier chez son oncle. En 1949, Willy cherche justement deux apprentis. Albert a seize ans. L’annonce, elle, ne donne aucun nom.</p>
- <p>Des années plus tard, on retrouve le nom d’Yvette rue de Forbach, cette fois au registre des entreprises de couverture. Et quand Nico parle de la personne qui dirigeait la maison après la mort de Willy, c’est de leur fille Marie-Jeanne qu’il se souvient.</p>
+ <p>Des années plus tard, on retrouve le nom d’Yvette rue de Forbach, cette fois au registre des entreprises de couverture. Dans les souvenirs de la famille, c’est leur fille Marie-Jeanne qui dirige la maison après la mort de Willy.</p>
  ${heritageProof('Les deux écolières, le mariage et le magasin','ECO1 ECO2 BR2 PP4 D W02 BR3 B W07 MAG PPM8 PPM9 PP8 PPM29 ENT1 MAG3')}
  </section>
 
- <section class="h-leaf">
- ${badge(3,'Merlebach et Freyming · 1936–1939')}
- <h2>Deux pigeons et une cigogne</h2>
+ <section class="h-leaf" id="chapitre-2">
+ ${heritageHead(2)}
  <p>Pour passer de la famille de Gérard à celle de Chantal, on peut rester à la même page du même journal. Page six, quatrième colonne. Il suffit de changer de numéro.</p>
  <div class="h-news">
  <div><h3>${heritageLink('BMP1','7 août 1936')}</h3><p>Le dimanche précédent, deux pigeons de Merlebach ont pris les deux premières places d’un concours depuis Bordeaux. Le journal donne la distance, 750 kilomètres, et le nom du propriétaire, «&nbsp;Breyer Guill.&nbsp;»</p></div>
@@ -128,24 +142,23 @@ function heritagePage(){
  ${heritageProof('Les concours, les dix-huit naissances et la fête de Rose','BMP1 BMP3 BR4 BR5 LMP1 LMP2 LY3 L9 JO3 LMP8 LMP20 LMP21 LMP9 LMP10')}
  </section>
 
- <section class="h-leaf h-mine">
- ${badge(4,'Puits Reumaux · 10 et 11 avril 1962')}
- <h2>Ce qu’on entend dans un tuyau</h2>
- <figure class="h-landscape">${img('mine','Deux silhouettes devant le chevalement de la mine dans la lumière du matin','loading="lazy"')}<figcaption>Évocation illustrée du bassin minier. Les silhouettes sont imaginaires.</figcaption></figure>
- <p>Le garçon de la page six est devenu mineur, comme son père. Le mardi 10 avril, vers midi, Lucien et son camarade René Pfeiffer entendent la roche craquer. Ils se réfugient au fond de la galerie. Derrière eux, elle s’effondre.</p>
+ <section class="h-leaf h-mine" id="chapitre-3">
+ ${heritageHead(3)}
+ <figure class="h-landscape">${img('mine','Deux silhouettes devant le chevalement de la mine dans la lumière du matin','loading="lazy"')}<figcaption>Illustration. Les silhouettes sont imaginaires.</figcaption></figure>
+ <p>Le garçon de la page six est devenu mineur, comme son père. Le mardi 10 avril, vers midi, Lucien et son camarade René Pfeiffer entendent la roche craquer. Ils se réfugient au fond de la galerie.</p>
  <ol class="h-clock">
- <li><b>14 h</b><span>Deux hommes manquent à l’appel. Vers deux heures de l’après-midi, les mineurs qui les cherchent entendent des coups contre les conduites d’air. De l’autre côté, Lucien et René leur répondent.</span></li>
- <li><b>3 h</b><span>En pleine nuit, les sauveteurs leur font passer du lait par la conduite d’eau. Les deux hommes voient arriver un liquide blanc. Faute de savoir ce que c’est, ils n’y touchent pas.</span></li>
+ <li style="--h:2"><b>Midi</b><span>Derrière eux, la galerie s’effondre.</span></li>
+ <li style="--h:13"><b>14 h</b><span>Deux hommes manquent à l’appel. Vers deux heures de l’après-midi, les mineurs qui les cherchent entendent des coups contre les conduites d’air. De l’autre côté, Lucien et René leur répondent.</span></li>
+ <li style="--h:11"><b>3 h</b><span>En pleine nuit, les sauveteurs leur font passer du lait par la conduite d’eau. Les deux hommes voient arriver un liquide blanc. Faute de savoir ce que c’est, ils n’y touchent pas.</span></li>
  <li><b>13 h 55</b><span>Mercredi, retour au jour après près de vingt-six heures. Sur une photographie du journal, Lucien retrouve son frère. Lui aussi est mineur.</span></li>
  </ol>
- <p>Le quotidien lui donne vingt-six ans. Mais la cigogne de la page six permet de refaire le calcul. Son anniversaire tombe en août. Ce mercredi-là, votre grand-père a encore vingt-cinq ans.</p>
- <p>C’est Nico qui a reconnu son grand-père dans ${heritageLink('R1','ce récit du Républicain Lorrain')}. Pour retrouver les deux hommes à la sortie du puits, on peut aussi <button class="h-link" data-act="story">ouvrir le dossier du sauvetage</button>.</p>
+ <p>Le quotidien lui donne vingt-six ans. Mais la cigogne de la page six permet de refaire le calcul. Son anniversaire tombe en août. Ce mercredi-là, Lucien a encore vingt-cinq ans.</p>
+ <p>C’est Nicolas, l’un de ses petits-enfants, qui l’a reconnu dans ${heritageLink('R1','ce récit du Républicain Lorrain')}. Pour retrouver les deux hommes à la sortie du puits, on peut aussi <button class="h-link" data-act="story">ouvrir le dossier du sauvetage</button>.</p>
  ${heritageProof('Le récit du sauvetage et la date de naissance','R1 R2 R4 LY3 LMP2 L9 LMP5')}
  </section>
 
- <section class="h-leaf">
- ${badge(5,'Les jours de noce · 1700–1999')}
- <h2>Et vous, vous diriez quel jour&nbsp;?</h2>
+ <section class="h-leaf" id="chapitre-4">
+ ${heritageHead(4)}
  <p>Willy et Yvette se marient le mercredi 27 août 1952. Rose et Émile, les parents de Lucien, un mercredi d’août eux aussi, en 1928. Dans l’arbre de la famille, un autre jour revient beaucoup plus souvent.</p>
  <figure class="h-calendar"><div class="h-data">${heritageChart(unions)}</div>
  <figcaption>Une date complète par couple de l’arbre d’ascendance, en calendrier grégorien. Les ${unions.length} couples comprennent des filiations hypothétiques.<span class="h-digital"> Décochez la case pour écarter les couples dont au moins une fiche porte un avertissement de filiation ou de chronologie.</span></figcaption></figure>
@@ -155,20 +168,19 @@ function heritagePage(){
  ${heritageProof('Les jours de noce et les deux Nicolas','MD2 MD3 D BR3 B LY1 LY2 VH6 BG9 BG10 BG11 BG12')}
  </section>
 
- <section class="h-leaf h-last">
- ${badge(6,'Freyming-Merlebach · 21 juillet 1979')}
- <h2>Les quatre noms dans le livret</h2>
+ <section class="h-leaf h-last" id="chapitre-5">
+ ${heritageHead(5)}
  <p>Gérard et Chantal, eux, ont choisi le samedi. À 16&nbsp;h&nbsp;15, toutes ces histoires tiennent dans les deux pages ouvertes d’un livret de famille.</p>
  <div class="h-register"><div><b>Les parents de Gérard</b>Frédéric Guillaume Nicolas Pieper<br>Marguerite Yvette Breyer</div><div><b>Les parents de Chantal</b>Lucien Armand Leydinger<br>Liliane Marguerite Crouvoisier</div></div>
- <p>Relisez les prénoms. Marguerite, c’est le premier d’Yvette et le deuxième de Liliane. Guillaume se cache au milieu de ceux de Willy. Son troisième prénom, Nicolas, est devenu le premier de l’aîné de votre fratrie.</p>
- <p>Ce deuxième prénom de Liliane nous a évité de raconter trop vite une histoire. Sur la ${heritagePassage('convoi','liste du train n° 55')}, en novembre 1940, il y a une petite Liliane Crouvoisier, cinq ans. Son nom de famille tient en deux guillemets, sous ceux des voyageurs qui la précèdent. À Metz, on retrouve une enfant du même âge qui porte ce nom. Seulement, elle s’appelle Liliane Marie Adrienne. Rien ne permet encore de dire que votre grand-mère était dans ce train.</p>
+ <p>Relisez les prénoms. Marguerite, c’est le premier d’Yvette et le deuxième de Liliane. Guillaume se cache au milieu de ceux de Willy. Son troisième prénom, Nicolas, est devenu le premier de l’aîné des enfants de Gérard et Chantal.</p>
+ <p>Ce deuxième prénom de Liliane nous a évité de raconter trop vite une histoire. Sur la ${heritagePassage('convoi','liste du train n° 55')}, en novembre 1940, il y a une petite Liliane Crouvoisier, cinq ans. Son nom de famille tient en deux guillemets, sous ceux des voyageurs qui la précèdent. À Metz, on retrouve une enfant du même âge qui porte ce nom. Seulement, elle s’appelle Liliane Marie Adrienne. Rien ne permet encore de dire que la mère de Chantal était dans ce train.</p>
  <p>Et Chantal&nbsp;? Son quatrième prénom est Rose. La mère de Lucien, celle qu’on est allé chercher au huitième rang de la liste de bronze, est là aussi, dans le prénom de sa petite-fille.</p>
  <p>Il reste une place à prendre dans l’album. Celle d’une feuille de papier, peut-être rangée sous un nom que personne ne pense à chercher. Si vous ouvrez un vieux carton et que vous tombez sur un diplôme d’apprenti ferblantier, regardez la date, puis le prénom.</p>
  <p class="h-finish">Merlebach, 1931.<br>Cherchez Guillaume. C’est Willy.</p>
  ${heritageProof('Le livret de famille et les prénoms','LV1 J1 L9 FAMR1 CF29 CF69 CPR6 BR3 PP1 PPM1 PPM18')}
- <div class="h-end"><button data-dossier="livret" data-section="0">Le mariage de Gérard et Chantal ${ic('arrow')}</button><button data-nav="0">Retrouver l’arbre ${ic('tree')}</button><button data-act="print">Imprimer le récit</button></div>
+ <div class="h-end"><button data-dossier="livret" data-section="0">Le mariage de Gérard et Chantal ${ic('arrow')}</button><button data-nav="0">Retrouver l’arbre ${ic('tree')}</button></div>
  <div class="h-imprint">Racines · Photographies du fonds familial Pieper · <a href="https://racines.pieper.fr/#heritage">racines.pieper.fr/#heritage</a></div>
- </section></article>`;
+ </section></div></div></article>`;
 }
 
 function heritageAction(button){
@@ -180,14 +192,17 @@ function heritageAction(button){
   else manual();
   return true;
  }
- if('loupe' in d){
-  const [,scale,x,y,text]=heritageViews[+d.loupe];
-  const photo=$('.h-frame img');
-  if(+d.loupe)photo.src=images['W07-01'];
-  // Coordinates are percentages in the original print, including its margins.
-  photo.style.transform=`translate(50%,50%) scale(${scale}) translate(-${x}%,-${y}%)`;
-  $('.h-shop [aria-live]').textContent=text;
-  $$('[data-loupe]').forEach(b=>b.setAttribute('aria-pressed',b===button));
+ const behavior=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+ if('tour' in d){
+  const first=$('[data-stop]');
+  first.tabIndex=-1;first.focus({preventScroll:true});
+  first.scrollIntoView({behavior,block:heritageStacked()?'end':'center'});
+  return true;
+ }
+ if('chapter' in d){
+  const section=$('#chapitre-'+d.chapter);
+  section.scrollIntoView({behavior});
+  section.querySelector('h2').focus({preventScroll:true});
   return true;
  }
  const chart=button.closest('.h-data');
@@ -226,4 +241,38 @@ function heritageAction(button){
   return true;
  }
  return false;
+}
+
+// The photograph follows the text, and the list of chapters follows the reader.
+const heritageStacked=()=>matchMedia('(max-width:980px) and (orientation:portrait)').matches;
+let heritageWatch=[];
+function heritageStart(){
+ heritageWatch.forEach(w=>w.disconnect());heritageWatch=[];
+ const photo=$('.h-frame img');
+ if(!photo)return;
+ const aim=(scale,x,y)=>{
+  // Never show past the edge of the print.
+  const half=50/scale,hold=v=>Math.min(100-half,Math.max(half,v));
+  photo.style.transform=`translate(50%,50%) scale(${scale}) translate(${-hold(x)}%,${-hold(y)}%)`;
+ };
+ aim(1,50,50);
+ const seen=new Map();
+ const follow=(nodes,margin,act)=>{
+  const watch=new IntersectionObserver(list=>{
+   list.forEach(o=>seen.set(o.target,o.isIntersecting));
+   act(nodes.findLastIndex(n=>seen.get(n)));
+  },{rootMargin:margin});
+  nodes.forEach(n=>watch.observe(n));heritageWatch.push(watch);
+ };
+ const stops=$$('[data-stop]'),leaves=$$('.h-leaf'),marks=$$('.h-rail button'),line=$('.h-rail ol');
+ follow(stops,heritageStacked()?'-55% 0px -20% 0px':'-45% 0px -45% 0px',i=>{
+  stops.forEach((s,j)=>s.classList.toggle('on',i===j));
+  if(i>=0)aim(...heritageStops[i]);
+  else if(stops[0].getBoundingClientRect().top>innerHeight/2)aim(1,50,50);
+ });
+ follow(leaves,'-35% 0px -60% 0px',i=>{
+  if(i<0)return;
+  marks.forEach((b,j)=>i===j?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
+  line.scrollLeft=marks[i].offsetLeft-line.clientWidth/2+marks[i].offsetWidth/2;
+ });
 }

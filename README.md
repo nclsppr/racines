@@ -2,9 +2,9 @@
 
 Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
-## À lire en famille
+## À lire
 
-[La médaille de papier de Willy Pieper](https://racines.pieper.fr/#heritage) · Une chronique illustrée en six chapitres pour Nico, Émilie, Eli et Maga. Les boutons sous la devanture agrandissent le tirage d’origine. Chaque chapitre renvoie à ses pièces. « Imprimer le récit » prépare une version A4.
+[La médaille de papier de Willy Pieper](https://racines.pieper.fr/#heritage) · Une histoire en six chapitres. La photographie de la devanture se rapproche du détail dont parle le texte, au fil de la lecture. Chaque chapitre renvoie à ses pièces. « Imprimer le récit » prépare une version A4.
 
 Le [palmarès de 1931](https://racines.pieper.fr/#apprentiferblantier) et son rectificatif du 15 septembre expliquent ce que recevaient les lauréats. À lire aussi, [le cinéma Kraemer](https://racines.pieper.fr/#cinemakraemer), [les artisans de Merlebach](https://racines.pieper.fr/#assesseur), [le magasin face au marché](https://racines.pieper.fr/#toitsmerlebach), [les treize minutes du concours de pigeons](https://racines.pieper.fr/#treizeminutes) et [la fête de Rose Walter](https://racines.pieper.fr/#medaillerose).
 

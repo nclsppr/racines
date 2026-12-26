@@ -1,5 +1,6 @@
 // Light WebP versions for display. The original scans stay in assets and open on zoom or download.
 const lite={
+  "devanture":"assets/v/devanture.webp",
   "0-0":"assets/v/0-0.webp",
   "0-1":"assets/v/0-1.webp",
   "1-0":"assets/v/1-0.webp",

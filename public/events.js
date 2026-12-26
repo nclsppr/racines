@@ -3,7 +3,7 @@ let extra='';
 const titles=['La famille de Gérard et Chantal Pieper','Les familles','L’atlas familial','Au fil du temps','L’album de famille','Le carnet de recherche',heritageTitle];
 function go(n){
  tab=n;A.close();if(n){expand(false);$('video.film')?.pause()}
- $$('#nav button').forEach((el,i)=>{el.classList.toggle('active',n===i);el.setAttribute('aria-current',n===i?'page':'false')});
+ $$('#nav button').forEach((el,i)=>{const on=i===(n===6?4:n);el.classList.toggle('active',on);el.setAttribute('aria-current',on?'page':'false')});
  $('#tree').hidden=$('#extra').hidden=!!n;$('#page').hidden=!n;
  const reading=n===6;
  $('#sky').hidden=reading;
@@ -17,7 +17,7 @@ function go(n){
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
  <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} photos et documents</small></span></button></div>
  <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Yvette Breyer, d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').insertAdjacentHTML('afterbegin',extra)}}
- if(n===2)mapInit();skyPage(reading?4:n);window.scrollTo(0,0);address(pageKey());
+ if(n===2)mapInit();if(reading)heritageStart();skyPage(reading?4:n);window.scrollTo(0,0);address(pageKey());
 }
 // The film loads only when someone asks for it. Safari needs the playlist in short pieces, other browsers read the single file.
 function film(){
