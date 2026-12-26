@@ -2958,9 +2958,9 @@ Merlebach a lui aussi commencé par le verre. Dans sa monographie de 1957, Josep
 
 Sources · [RO1](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf)
 
-## [Les frères et sœurs de Lucien et de Rose](https://racines.pieper.fr/#fratries)
+## [Les fratries de Lucien, de Rose et de leurs proches](https://racines.pieper.fr/#fratries)
 
-Un mariage à Freyming, un décret qui compte six enfants et les avis publiés par quatre familles, jusqu’en 2025.
+De Freyming à Moyeuvre-Grande, les familles se retrouvent dans les registres, les journaux et les avis des proches.
 
 **Parenté à vérifier.** L’acte de décès de Lucien nomme Émile Pierre Leydinger et Rose Walter. Les deux fratries proposées par Eric Thisse restent à vérifier, personne par personne.
 
@@ -3179,6 +3179,54 @@ Sources · [EML31](https://www.filae.com/search?ln=Leydinger&fln=Leydinger&ffn=J
 Dans le faire-part de 2022, Patricia et Jean-Luc Neumann, Erika et Jean-Paul Singer, Sébastien Leydinger, Kathia et Eric Rodewald sont réunis sous la même rubrique. L’ordre des prénoms suggère que Patricia, Erika et Kathia sont les filles d’Eugène. Les petits-enfants sont cités avec leurs conjoints. On y lit les prénoms de Joffrey et Elodie, Steve et Laetitia, Anais et Pascal, Mélodie, Brice et Julie, Laura et Jordan, Dylan et Camille. Pour les quatre arrière-petits-enfants, seuls les prénoms sont donnés. Timothé, Kenjy, Candice et Wendy sont donc reliés à Eugène sans leur attribuer de parents ni de nom de famille.
 
 Sources · [EML9](https://www.libramemoria.com/defunts/leydinger--eugene-/95cbc53df0bd4e6d8c2ef8d3be41d9d8)
+
+### Le foyer de Jacques à Moyeuvre
+
+Dans le registre de Stiring-Wendel, Jacques, le frère de Jean, s’appelle Jacob. Il est né le 5 novembre 1876. À Moyeuvre-Grande en 1911, la recherche d’un mariage avec pour parents Pierre Leidinger et Marguerite Schmitt et pour épouse une Anne retrouve un seul marié, Jacques Leidinger, né en 1876. Le nom de naissance de l’épouse reste à lire. Pour contrôler le couple, deux documents peuvent se compléter, le mariage de 1911 et l’acte n° 183 d’Anna à Moyeuvre en juillet 1912. Si Jean est bien le père d’Émile Pierre, Jacques est l’oncle d’Émile.
+
+Sources · [MLE1](https://www.filae.com/search?ln=Leidinger&fn=Jacques&ffn=Pierre&fln=Leidinger&mfn=Marguerite&mln=Schmitt&pfn=Anne&sy=1911&ey=1911&yf=5&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [LF2](https://www.archives57.com/ark:/23948/1467122.1828642/dao/0/99) · [JFB4](https://nl.geneanet.org/registers/view/297847/157) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [LY115](https://www.archives57.com/ark:/23948/1225166.1899151/dao/0/260) · [MLE25](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=44) · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) · [FI19](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2)
+
+### D’Anna à Edmond, quatre naissances
+
+Le 22 juillet 1912, on trouve Anna Leidinger dans la table des naissances de Moyeuvre-Grande. Le relevé interrogé avec Jacques et Anne comme parents donne une Anne en 1912, puis Claire en 1914, Otto Charles en 1915 et Edmond en 1917. On retrouve les noms de Claire et d’Otto Charles dans les décès de 1915. Pour Edmond, le prénom des parents peut encore se vérifier dans le mariage de 1938. Quant à Anne, il reste à établir si le décès de 1926 concerne bien cette enfant.
+
+Sources · [LY115](https://www.archives57.com/ark:/23948/1225166.1899151/dao/0/260) · [MLE2](https://www.filae.com/search?ln=Leidinger&ffn=Jacques&fln=Leidinger&mfn=Anne&sy=1912&ey=1917&yf=5&fn=&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [MLE3](https://www.filae.com/search?ln=Leidinger&ffn=Jacques&fln=Leidinger&mfn=Anne&sy=1915&ey=1915&yf=5&fn=&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [MLE4](https://www.filae.com/search?ln=Leidinger&fn=Edmond&pln=Reifer&pfn=Marcelle+Marie&ffn=Jacques&fln=Leidinger&mfn=Anne&sy=1938&ey=1938&yf=5&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [MLE5](https://www.filae.com/search?ln=Leidinger&fn=Jacques&sy=1917&ey=1917&yf=5) · [MLE6](https://www.filae.com/search?ln=Leidinger&fn=Jacques&pfn=Anne&sy=1938&ey=1938&yf=5) · [MLE24](https://www.filae.com/search?ln=Leidinger&fn=Anne&sy=1926&ey=1926&yf=5&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1)
+
+### Édouard Pierre, fils de Jacques
+
+En décembre 1925, entre une petite fille et un garçon de la famille Schaff, Le Messin annonce la naissance d’Édouard Pierre, fils de Jacques Leidinger. À Moyeuvre, la table et le fichier des décès donnent le 20 novembre 1925. Édouard Pierre meurt à Briey le 10 février 1976. La brève ne permet pas de dire si sa mère s’appelait Anne. Un peu plus bas dans la table des naissances figure aussi Marguerite Leidinger, en mars 1929. Son lien avec ces enfants demeure inconnu.
+
+Sources · [MLE7](https://kiosque.limedia.fr/ark:/79345/ds3wdbvv7cjwf9p9/p4.item.r=Leidinger) · MLE26 · [MLE17](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183230/deces-1976.txt) · [MLE23](https://www.filae.com/search?ln=Leidinger&fn=Marguerite&sy=1929&ey=1929&yf=5&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1)
+
+### La montre rapportée au poste
+
+Le 25 septembre 1929, Le Messin raconte qu’un certain Edmond Leidinger a trouvé une montre à Moyeuvre-Grande et l’a portée au poste de police. Elle retrouve son propriétaire, qui offre une récompense. La brève paraît sous le titre « Acte de probité ». Edmond, le futur époux de Marcelle Reifer, n’aurait alors eu que onze ans. Le journal appelle son personnage « M. Leidinger » sans indiquer son âge ni son adresse. Il pourrait s’agir d’un homonyme.
+
+Sources · [MLE8](https://kiosque.limedia.fr/ark:/79345/dl3qqbdbc1v3lrl8/p4.item.r=Leidinger) · [MLE17](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183230/deces-1976.txt) · [MLE10](https://kiosque.limedia.fr/ark:/79345/dpcssql3nlghplct/p6.item.r=Leidinger)
+
+### Du 77 au 93 de la cité Saint-Robert
+
+L’état civil de la seconde quinzaine de septembre 1938 annonce les bans d’Edmond Leidinger et de Marcelle Marie Reifer. Edmond a vingt ans. Il travaille comme manœuvre et habite au 77 de la cité Saint-Robert. Marcelle Marie Reifer vit au 93. Le Messin inscrit leur mariage dans la première quinzaine de décembre. Le 17 et le 20 décembre, que l’on voit en tête des journaux, sont des dates de parution. Edmond meurt à Metz le 9 décembre 1976 et Marcelle à Briey le 10 novembre 2012.
+
+Sources · [MLE10](https://kiosque.limedia.fr/ark:/79345/dpcssql3nlghplct/p6.item.r=Leidinger) · [MLE11](https://kiosque.limedia.fr/ark:/79345/d4fvmsrg8b63f2ml/p4.item.r=Reifer) · [MLE12](https://kiosque.limedia.fr/ark:/79345/d0n6f8rvrrp8fw9w/p4.item.r=Reifer) · [MLE9](https://kiosque.limedia.fr/ark:/79345/dcr62jl1wmjt738j/p4.item.r=Reifer) · [MLE4](https://www.filae.com/search?ln=Leidinger&fn=Edmond&pln=Reifer&pfn=Marcelle+Marie&ffn=Jacques&fln=Leidinger&mfn=Anne&sy=1938&ey=1938&yf=5&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · [MLE17](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183230/deces-1976.txt) · [MLE19](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191851/deces-2012.txt) · [MLE16](https://www.libramemoria.com/defunts/leidinger-marcelle/f8dea5d1fac847a1854827ad26d41384)
+
+### Née le 9, inscrite le 10
+
+La naissance d’Irène Jeannine Leidinger est annoncée au n° 93 de la cité Saint-Robert. La table de Moyeuvre-Grande porte le 10 février 1939. Le fichier des décès donne le 9. La colonne est intitulée « Date des actes ». La naissance a été inscrite le lendemain. On retrouve Irène parmi les filles de Marcelle dans l’avis de 2012, avec son époux Tertuliano Massalongo. Né à Vestenanova en Italie en 1934, il meurt à Moyeuvre en 2018. Irène meurt l’année suivante à Thionville.
+
+Sources · MLE27 · [MLE13](https://kiosque.limedia.fr/ark:/79345/dgrt3c3nrdjpx609/p7.item.r=Leidinger) · [MLE20](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20200113-173945/deces-2019.txt) · [MLE16](https://www.libramemoria.com/defunts/leidinger-marcelle/f8dea5d1fac847a1854827ad26d41384) · [MLE22](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191205-191652/deces-2018.txt) · [MLE21](https://www.acte-deces.fr/acte-de-deces-moyeuvre-grande-2018)
+
+### Une autre naissance au 93
+
+Au printemps 1940, Le Lorrain annonce un autre enfant au 93 de la cité Saint-Robert. Albert Jacques Leidinger est né le 1ᵉʳ mai. Son acte, le n° 146, est daté du 3. Il meurt à Amnéville le 31 octobre 1992. Cette adresse est aussi celle d’Irène en 1939. Le journal ne donne pas les noms des parents d’Albert, qui manquent encore pour établir le lien entre les deux enfants. Sur la même page, la table de Moyeuvre porte Raymond Pierre Alfred, acte du 12 février 1941. Le faire-part de Marcelle ne donne que le premier prénom de son fils Raymond.
+
+Sources · [MLE14](https://kiosque.limedia.fr/ark:/79345/d72s2w6tnqp71n5c/p3.item.r=Leidinger) · [MLE18](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185542/deces-1992.txt) · MLE27 · [MLE13](https://kiosque.limedia.fr/ark:/79345/dgrt3c3nrdjpx609/p7.item.r=Leidinger) · [MLE16](https://www.libramemoria.com/defunts/leidinger-marcelle/f8dea5d1fac847a1854827ad26d41384)
+
+### Les cinq enfants nommés par la famille
+
+En avril 1953, Le Républicain lorrain annonce que Marcelle Reifer, épouse Leidinger, reçoit la médaille de bronze de la Famille française pour cinq enfants. Près de soixante ans plus tard, l’avis de ses obsèques à Saint-Gorgon de Moyeuvre-Grande réunit Irène et Tertuliano Massalongo, Gisèle et André Titotto, Simone et Richard Abbondanza, Raymond et Joëlle, Alain et Nadine. Il évoque aussi ses petits-enfants et arrière-petits-enfants. La liste de 1953 ne donne aucun prénom. Rien ne garantit que ces deux listes comptent les mêmes cinq enfants. Le faire-part établit la filiation maternelle et laisse celle du père à vérifier.
+
+Sources · [MLE16](https://www.libramemoria.com/defunts/leidinger-marcelle/f8dea5d1fac847a1854827ad26d41384) · [MLE15](https://kiosque.limedia.fr/ark:/79345/d5f0ps4x9z7qtjgb/p5.item.r=Reifer) · [MLE19](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191851/deces-2012.txt) · [MLE12](https://kiosque.limedia.fr/ark:/79345/d0n6f8rvrrp8fw9w/p4.item.r=Reifer)
 
 ## [Les Kupper, les Metz et les familles du pays de Bitche](https://racines.pieper.fr/#siersthal)
 

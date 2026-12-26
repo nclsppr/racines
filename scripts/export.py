@@ -1057,9 +1057,25 @@ relative_birth_refs.update({
 })
 relative_death_refs.update({969004:['RWG34','RWG35'],969005:['RWG38']})
 baptisms_nalbach={969200: '1 FEB 1693', 969201: '12 FEB 1696', 969202: '27 OCT 1697', 969203: '5 MAR 1700', 969204: '3 NOV 1701', 969206: '5 MAR 1705', 969207: '8 MAR 1707', 969208: '22 JUN 1709', 969209: '19 NOV 1715'}
+relative_birth_refs.update({
+    965763:['LY115','MLE2'],965764:['MLE2'],965765:['MLE2','MLE3'],965766:['MLE17','MLE2','MLE4'],
+    965767:['MLE17','MLE26','MLE7'],965768:['MLE19'],965769:['MLE20','MLE27','MLE13'],965770:['MLE22','MLE21']
+})
+relative_death_refs.update({
+    965764:['MLE3'],965765:['MLE3'],965766:['MLE17'],965767:['MLE17'],965768:['MLE19','MLE16'],965769:['MLE20'],965770:['MLE21','MLE22']
+})
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not birth) and not death)
+    if i in (965766,965768):
+        event('RESI','DEC 1938',parentes.MOY_GRANDE,['MLE10','MLE11'])
+        text_line(2,'NOTE',('77' if i==965766 else '93')+', cité Saint-Robert.')
+    if i==965768:
+        raw('1 EVEN')
+        raw('2 TYPE Médaille de bronze de la Famille française')
+        raw('2 DATE BEF 26 APR 1953')
+        text_line(2,'NOTE','Médaille annoncée le 25 avril 1953 pour cinq enfants.')
+        cite(['MLE15'],2)
     if i==965744:
         event('NATU','20 FEB 1923',refs=['JTR1','JTR2','JTR3'])
         text_line(2,'NOTE','BB/34/450, document 40, feuille 5. Dossier 42240 X 14, BB/11/6503.')
@@ -1099,7 +1115,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'NOTE','Matricule 7078 sous le prénom Lucien.')
     if i==968228:text_line(2,'NOTE','Décès à 17 h à l’hôpital. Acte n° 186 du 29 novembre 1858.')
     if job:occupation(job,{
-        966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48'],
+        965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48'],
         960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
         968028:['ROS28'],968031:['ROS31'],968201:['GOU22'],968203:['GOU26'],
         968217:['GOU33'],968225:['GOU38'],
@@ -1449,6 +1465,14 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','4 germinal an III. La pièce de divorce est citée dans le mariage de Metz.')
     if f==968309:text_line(2,'NOTE','8 pluviôse an V.')
     if f in (964239,964240) or 964244<=f<=964252:text_line(2,'NOTE','Mariage à confirmer sur le registre.')
+    if 964258<=f<=964262:event('MARR',refs=['MLE16'])
+    if f==964254:text_line(2,'NOTE','Mariage à confirmer sur le registre. Le prénom Anne ressort du relevé de 1911.')
+    if f==964255:text_line(1,'NOTE','Le journal cite le père seul, sans préciser si la mère est Anne.')
+    if f==964256:
+        text_line(2,'NOTE','État civil du 1er au 15 décembre 1938, paru le 20 décembre.')
+        event('MARB','SEP 1938',parentes.MOY_GRANDE,['MLE9'])
+        text_line(2,'NOTE','État civil du 16 au 30 septembre 1938.')
+    if f==964257:text_line(1,'NOTE','Le faire-part nomme les enfants de Marcelle. Leur père n’y figure pas.')
     if f==964248:
         text_line(1,'NOTE','Le décret de naturalisation nomme Pierre Émile comme fils de Georges. Le rattachement à Victorine reste à vérifier.')
         cite(['JTR2','JTR4'])

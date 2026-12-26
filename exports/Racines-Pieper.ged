@@ -30230,6 +30230,10 @@
 2 SOUR @SLMP15@
 2 SOUR @SLMP16@
 2 SOUR @SEMV3@
+2 SOUR @SMLE1@
+2 SOUR @SMLE2@
+2 SOUR @SMLE7@
+2 SOUR @SMLE6@
 1 DEAT
 2 DATE 16 AUG 1963
 2 PLAC Moyeuvre-Grande
@@ -30241,6 +30245,10 @@
 2 SOUR @SLMP15@
 2 SOUR @SLMP16@
 2 SOUR @SEMV3@
+2 SOUR @SMLE1@
+2 SOUR @SMLE2@
+2 SOUR @SMLE7@
+2 SOUR @SMLE6@
 1 OCCU Ouvrier à Moyeuvre-Grande, probablement machiniste chez de Wendel
 2 SOUR @SLF2@
 2 SOUR @SLY23@
@@ -30250,9 +30258,16 @@
 2 SOUR @SLMP15@
 2 SOUR @SLMP16@
 2 SOUR @SEMV3@
+2 SOUR @SMLE1@
+2 SOUR @SMLE2@
+2 SOUR @SMLE7@
+2 SOUR @SMLE6@
 1 FAMC @F24@
-1 NOTE Le Lorrain du 30 juillet 1939 cite un Jacques Leydinger à Moyeuvre pour ses quarante ans de service chez de Wendel. L’identité de cet ouvrier reste à confirmer. La fiche matricule n° 654 donne le prénom Marie à sa mère Schmitt
-2 CONC , alors que le registre de naissance donne Marguerite. Le père déclare la naissance de Jacob, à une heure du matin. Le lieu et la date de son décès figurent en marge. Sa mère vit déjà à Moyeuvre-Grande en 1904.
+1 FAMS @F964254@
+1 FAMS @F964255@
+1 NOTE Les relevés de Moyeuvre indiquent un mariage probable avec Anne en 1911. Le Lorrain du 30 juillet 1939 cite un Jacques Leydinger à Moyeuvre pour ses quarante ans de service chez de Wendel. L’identité de cet ouvrier reste à confirme
+2 CONC r. La fiche matricule n° 654 donne le prénom Marie à sa mère Schmitt, alors que le registre de naissance donne Marguerite. Le père déclare la naissance de Jacob, à une heure du matin. Le lieu et la date de son décès figurent e
+2 CONC n marge. Sa mère vit déjà à Moyeuvre-Grande en 1904.
 1 SOUR @SLF2@
 1 SOUR @SLY23@
 1 SOUR @SMV23@
@@ -30261,6 +30276,10 @@
 1 SOUR @SLMP15@
 1 SOUR @SLMP16@
 1 SOUR @SEMV3@
+1 SOUR @SMLE1@
+1 SOUR @SMLE2@
+1 SOUR @SMLE7@
+1 SOUR @SMLE6@
 0 @I960017@ INDI
 1 NAME Jean /HOFFMANN/
 2 GIVN Jean
@@ -48072,6 +48091,280 @@
 1 SOUR @SJTR10@
 1 SOUR @SJTR4@
 1 SOUR @SJTR12@
+0 @I965762@ INDI
+1 RESN privacy
+1 NAME Anne
+2 GIVN Anne
+1 SEX F
+1 FAMS @F964254@
+1 NOTE Prénom recherché au mariage de Jacques en 1911 et à celui d’Edmond en 1938. Nom de naissance à lire dans les actes.
+1 SOUR @SMLE1@
+1 SOUR @SMLE2@
+1 SOUR @SMLE4@
+1 SOUR @SMLE6@
+1 SOUR @SMLE25@
+0 @I965763@ INDI
+1 NAME Anne /LEIDINGER/
+2 GIVN Anne
+2 SURN LEIDINGER
+1 SEX F
+1 BIRT
+2 DATE 22 JUL 1912
+2 PLAC Moyeuvre-Grande
+2 SOUR @SLY115@
+2 SOUR @SMLE2@
+1 FAMC @F964254@
+2 STAT challenged
+1 NOTE Anna dans la table des naissances, n° 183. Les recherches avec Jacques et Anne donnent une Anne de 1912. Rien ne permet encore de lui attribuer le décès de 1926.
+1 SOUR @SLY115@
+1 SOUR @SMLE2@
+1 SOUR @SMLE24@
+0 @I965764@ INDI
+1 NAME Claire /LEIDINGER/
+2 GIVN Claire
+2 SURN LEIDINGER
+1 SEX F
+1 BIRT
+2 DATE 1914
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE2@
+1 DEAT
+2 DATE 1915
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE3@
+1 FAMC @F964254@
+2 STAT challenged
+1 NOTE Les relevés de Moyeuvre donnent la naissance de Claire en 1914 et un décès en 1915 avec les mêmes prénoms de parents dans la recherche.
+1 SOUR @SMLE2@
+1 SOUR @SMLE3@
+0 @I965765@ INDI
+1 NAME Otto Charles /LEIDINGER/
+2 GIVN Otto Charles
+2 SURN LEIDINGER
+1 SEX M
+1 BIRT
+2 DATE 1915
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE2@
+2 SOUR @SMLE3@
+1 DEAT
+2 DATE 1915
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE3@
+1 FAMC @F964254@
+2 STAT challenged
+1 NOTE La naissance et le décès apparaissent dans le relevé de 1915. La durée de sa vie reste à lire dans les actes.
+1 SOUR @SMLE2@
+1 SOUR @SMLE3@
+0 @I965766@ INDI
+1 NAME Edmond /LEIDINGER/
+2 GIVN Edmond
+2 SURN LEIDINGER
+1 SEX M
+1 RESI
+2 DATE DEC 1938
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE10@
+2 SOUR @SMLE11@
+2 NOTE 77, cité Saint-Robert.
+1 BIRT
+2 DATE 9 NOV 1917
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE17@
+2 SOUR @SMLE2@
+2 SOUR @SMLE4@
+1 DEAT
+2 DATE 9 DEC 1976
+2 PLAC Metz
+2 SOUR @SMLE17@
+1 OCCU Manœuvre en 1938
+2 SOUR @SMLE10@
+2 SOUR @SMLE11@
+1 FAMC @F964254@
+2 STAT challenged
+1 FAMS @F964256@
+1 NOTE Au moment de son mariage, il habite au n° 77 de la cité Saint-Robert. Son acte de décès à Metz porte le n° 2173. Les recherches sur son mariage et sa naissance concordent pour les prénoms de ses parents.
+1 SOUR @SMLE17@
+1 SOUR @SMLE4@
+1 SOUR @SMLE2@
+1 SOUR @SMLE5@
+1 SOUR @SMLE6@
+1 SOUR @SMLE10@
+1 SOUR @SMLE11@
+1 SOUR @SMLE12@
+1 SOUR @SMLE8@
+0 @I965767@ INDI
+1 NAME Édouard Pierre /LEIDINGER/
+2 GIVN Édouard Pierre
+2 SURN LEIDINGER
+1 SEX M
+1 BIRT
+2 DATE 20 NOV 1925
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE17@
+2 SOUR @SMLE26@
+2 SOUR @SMLE7@
+1 DEAT
+2 DATE 10 FEB 1976
+2 PLAC Briey
+2 SOUR @SMLE17@
+1 FAMC @F964255@
+2 STAT challenged
+1 NOTE Le Messin donne le prénom de son père, Jacques. L’identité de ce dernier avec le frère de Jean reste à vérifier. Le journal ne donne pas le nom de la mère. Décès n° 37 à Briey.
+1 SOUR @SMLE7@
+1 SOUR @SMLE26@
+1 SOUR @SMLE17@
+0 @I965768@ INDI
+1 NAME Marcelle Marie /REIFER/
+2 GIVN Marcelle Marie
+2 SURN REIFER
+1 SEX F
+1 RESI
+2 DATE DEC 1938
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE10@
+2 SOUR @SMLE11@
+2 NOTE 93, cité Saint-Robert.
+1 EVEN
+2 TYPE Médaille de bronze de la Famille française
+2 DATE BEF 26 APR 1953
+2 NOTE Médaille annoncée le 25 avril 1953 pour cinq enfants.
+2 SOUR @SMLE15@
+1 BIRT
+2 DATE 10 OCT 1921
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE19@
+1 DEAT
+2 DATE 10 NOV 2012
+2 PLAC Briey
+2 SOUR @SMLE19@
+2 SOUR @SMLE16@
+1 FAMS @F964256@
+1 FAMS @F964257@
+1 NOTE Au n° 93 de la cité Saint-Robert en 1938. Médaille de bronze de la Famille française pour cinq enfants, annoncée en avril 1953. L’avis familial de novembre 2012 cite cinq enfants, des petits-enfants et des arrière-petits-enfants
+2 CONC . Décès n° 345.
+1 SOUR @SMLE19@
+1 SOUR @SMLE16@
+1 SOUR @SMLE15@
+1 SOUR @SMLE12@
+1 SOUR @SMLE10@
+0 @I965769@ INDI
+1 NAME Irène Jeannine /LEIDINGER/
+2 GIVN Irène Jeannine
+2 SURN LEIDINGER
+1 SEX F
+1 BIRT
+2 DATE 9 FEB 1939
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE20@
+2 SOUR @SMLE27@
+2 SOUR @SMLE13@
+1 DEAT
+2 DATE 25 JUL 2019
+2 PLAC Thionville
+2 SOUR @SMLE20@
+1 FAMC @F964257@
+1 FAMS @F964258@
+1 NOTE L’avis de Marcelle nomme Irène et son époux Tertuliano. La naissance d’Irène Jeannine est annoncée au n° 93 de la cité Saint-Robert. Acte du 10 février 1939, le lendemain de sa naissance. Décès n° 723.
+1 SOUR @SMLE16@
+1 SOUR @SMLE13@
+1 SOUR @SMLE20@
+1 SOUR @SMLE27@
+0 @I965770@ INDI
+1 NAME Tertuliano /MASSALONGO/
+2 GIVN Tertuliano
+2 SURN MASSALONGO
+1 SEX M
+1 BIRT
+2 DATE 23 DEC 1934
+2 PLAC Vestenanova (Italie)
+2 SOUR @SMLE22@
+2 SOUR @SMLE21@
+1 DEAT
+2 DATE 10 JUL 2018
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE21@
+2 SOUR @SMLE22@
+1 FAMS @F964258@
+1 NOTE Époux d’Irène Leidinger dans le faire-part de sa belle-mère en 2012. Le fichier des décès indique Vestenanova en Italie pour sa naissance. Décès n° 119.
+1 SOUR @SMLE16@
+1 SOUR @SMLE22@
+1 SOUR @SMLE21@
+0 @I965771@ INDI
+1 RESN privacy
+1 NAME Gisèle /LEIDINGER/
+2 GIVN Gisèle
+2 SURN LEIDINGER
+1 SEX F
+1 FAMC @F964257@
+1 FAMS @F964259@
+1 NOTE Fille de Marcelle Reifer, épouse d’André Titotto selon l’avis familial de 2012.
+1 SOUR @SMLE16@
+0 @I965772@ INDI
+1 RESN privacy
+1 NAME André /TITOTTO/
+2 GIVN André
+2 SURN TITOTTO
+1 SEX M
+1 FAMS @F964259@
+1 NOTE Époux de Gisèle Leidinger, cité dans le faire-part de Marcelle.
+1 SOUR @SMLE16@
+0 @I965773@ INDI
+1 RESN privacy
+1 NAME Simone /LEIDINGER/
+2 GIVN Simone
+2 SURN LEIDINGER
+1 SEX F
+1 FAMC @F964257@
+1 FAMS @F964260@
+1 NOTE Fille de Marcelle Reifer, épouse de Richard Abbondanza selon l’avis familial de 2012.
+1 SOUR @SMLE16@
+0 @I965774@ INDI
+1 RESN privacy
+1 NAME Richard /ABBONDANZA/
+2 GIVN Richard
+2 SURN ABBONDANZA
+1 SEX M
+1 FAMS @F964260@
+1 NOTE Époux de Simone Leidinger, cité dans le faire-part de Marcelle.
+1 SOUR @SMLE16@
+0 @I965775@ INDI
+1 RESN privacy
+1 NAME Raymond /LEIDINGER/
+2 GIVN Raymond
+2 SURN LEIDINGER
+1 SEX M
+1 FAMC @F964257@
+1 FAMS @F964261@
+1 NOTE Fils de Marcelle, époux de Joëlle selon l’avis familial de 2012. L’entrée Raymond Pierre Alfred, acte du 12 février 1941, reste à comparer avec cet avis.
+1 SOUR @SMLE16@
+1 SOUR @SMLE27@
+0 @I965776@ INDI
+1 RESN privacy
+1 NAME Joëlle
+2 GIVN Joëlle
+1 SEX F
+1 FAMS @F964261@
+1 NOTE Épouse de Raymond Leidinger. Son nom de naissance n’est pas indiqué dans l’avis de Marcelle.
+1 SOUR @SMLE16@
+0 @I965777@ INDI
+1 RESN privacy
+1 NAME Alain /LEIDINGER/
+2 GIVN Alain
+2 SURN LEIDINGER
+1 SEX M
+1 FAMC @F964257@
+1 FAMS @F964262@
+1 NOTE Fils de Marcelle, époux de Nadine selon l’avis familial de 2012.
+1 SOUR @SMLE16@
+0 @I965778@ INDI
+1 RESN privacy
+1 NAME Nadine
+2 GIVN Nadine
+1 SEX F
+1 FAMS @F964262@
+1 NOTE Épouse d’Alain Leidinger. Son nom de naissance n’est pas indiqué dans l’avis de Marcelle.
+1 SOUR @SMLE16@
 0 @I960090@ INDI
 1 NAME Marie Anne /PFEIFFER/
 2 GIVN Marie Anne
@@ -65807,6 +66100,93 @@
 1 SOUR @SJTR4@
 1 SOUR @SJTR10@
 1 SOUR @SJTR12@
+0 @F964254@ FAM
+1 HUSB @I960016@
+1 WIFE @I965762@
+1 CHIL @I965763@
+1 CHIL @I965764@
+1 CHIL @I965765@
+1 CHIL @I965766@
+1 MARR
+2 DATE 1911
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE1@
+2 SOUR @SMLE2@
+2 SOUR @SMLE6@
+2 NOTE Mariage à confirmer sur le registre. Le prénom Anne ressort du relevé de 1911.
+1 SOUR @SMLE1@
+1 SOUR @SMLE2@
+1 SOUR @SMLE6@
+0 @F964255@ FAM
+1 HUSB @I960016@
+1 CHIL @I965767@
+1 NOTE Le journal cite le père seul, sans préciser si la mère est Anne.
+1 SOUR @SMLE7@
+1 SOUR @SMLE17@
+1 SOUR @SMLE26@
+0 @F964256@ FAM
+1 HUSB @I965766@
+1 WIFE @I965768@
+1 MARR
+2 DATE DEC 1938
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE12@
+2 SOUR @SMLE10@
+2 SOUR @SMLE11@
+2 SOUR @SMLE4@
+2 SOUR @SMLE9@
+2 NOTE État civil du 1er au 15 décembre 1938, paru le 20 décembre.
+1 MARB
+2 DATE SEP 1938
+2 PLAC Moyeuvre-Grande
+2 SOUR @SMLE9@
+2 NOTE État civil du 16 au 30 septembre 1938.
+1 SOUR @SMLE12@
+1 SOUR @SMLE10@
+1 SOUR @SMLE11@
+1 SOUR @SMLE4@
+1 SOUR @SMLE9@
+0 @F964257@ FAM
+1 WIFE @I965768@
+1 CHIL @I965769@
+1 CHIL @I965771@
+1 CHIL @I965773@
+1 CHIL @I965775@
+1 CHIL @I965777@
+1 NOTE Le faire-part nomme les enfants de Marcelle. Leur père n’y figure pas.
+1 SOUR @SMLE16@
+1 SOUR @SMLE15@
+1 SOUR @SMLE13@
+0 @F964258@ FAM
+1 HUSB @I965770@
+1 WIFE @I965769@
+1 MARR Y
+2 SOUR @SMLE16@
+1 SOUR @SMLE16@
+0 @F964259@ FAM
+1 HUSB @I965772@
+1 WIFE @I965771@
+1 MARR Y
+2 SOUR @SMLE16@
+1 SOUR @SMLE16@
+0 @F964260@ FAM
+1 HUSB @I965774@
+1 WIFE @I965773@
+1 MARR Y
+2 SOUR @SMLE16@
+1 SOUR @SMLE16@
+0 @F964261@ FAM
+1 HUSB @I965775@
+1 WIFE @I965776@
+1 MARR Y
+2 SOUR @SMLE16@
+1 SOUR @SMLE16@
+0 @F964262@ FAM
+1 HUSB @I965777@
+1 WIFE @I965778@
+1 MARR Y
+2 SOUR @SMLE16@
+1 SOUR @SMLE16@
 0 @F960027@ FAM
 1 HUSB @I960091@
 1 WIFE @I960110@
@@ -91865,4 +92245,85 @@
 0 @SELC13@ SOUR
 1 TITL Laurent Gauci • Comparaison des questions posées en 1926 et en 1931, enfants mineurs, p. 198
 1 NOTE https://www.persee.fr/renderPage/camed_0395-9317_1999_num_58_1_1252/camed_0395-9317_1999_num_58_1_T1_0198_0000_710.jpg
+0 @SMLE1@ SOUR
+1 TITL Filae • Moyeuvre-Grande en 1911, mariage de Jacques Leidinger né en 1876, recherche avec Pierre Leidinger, Marguerite Schmitt et Anne
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Jacques&ffn=Pierre&fln=Leidinger&mfn=Marguerite&mln=Schmitt&pfn=Anne&sy=1911&ey=1911&yf=5&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Gra
+2 CONC nd+Est%2C+France&pf=1
+0 @SMLE2@ SOUR
+1 TITL Filae • Moyeuvre-Grande de 1912 à 1917, recherches avec Jacques et Anne pour parents
+1 NOTE https://www.filae.com/search?ln=Leidinger&ffn=Jacques&fln=Leidinger&mfn=Anne&sy=1912&ey=1917&yf=5&fn=&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SMLE3@ SOUR
+1 TITL Filae • Moyeuvre-Grande en 1915, recherche des décès de Claire et Otto Charles, enfants présumés de Jacques et Anne
+1 NOTE https://www.filae.com/search?ln=Leidinger&ffn=Jacques&fln=Leidinger&mfn=Anne&sy=1915&ey=1915&yf=5&fn=&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SMLE4@ SOUR
+1 TITL Filae • Relevés associatifs • Moyeuvre-Grande, mariage d’Edmond Leidinger né en 1917, recherches avec Marcelle Marie Reifer, père Jacques et mère Anne, 1938
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Edmond&pln=Reifer&pfn=Marcelle+Marie&ffn=Jacques&fln=Leidinger&mfn=Anne&sy=1938&ey=1938&yf=5&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+
+2 CONC Grand+Est%2C+France&pf=1
+0 @SMLE5@ SOUR
+1 TITL Filae • Relevés associatifs • Jacques Leidinger, né vers 1876, cité comme père en Moselle en 1917
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Jacques&sy=1917&ey=1917&yf=5
+0 @SMLE6@ SOUR
+1 TITL Filae • Relevés associatifs • Jacques Leidinger, conjoint d’Anne, cité comme père au mariage en Moselle en 1938
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Jacques&pfn=Anne&sy=1938&ey=1938&yf=5
+0 @SMLE7@ SOUR
+1 TITL Le Messin, 9 décembre 1925, p. 4 • Moyeuvre-Grande, naissance d’Édouard-Pierre, fils de Jacques Leidinger
+1 NOTE https://kiosque.limedia.fr/ark:/79345/ds3wdbvv7cjwf9p9/p4.item.r=Leidinger
+0 @SMLE8@ SOUR
+1 TITL Le Messin, 25 septembre 1929, p. 4 • Moyeuvre-Grande, Edmond Leidinger, acte de probité
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dl3qqbdbc1v3lrl8/p4.item.r=Leidinger
+0 @SMLE9@ SOUR
+1 TITL Le Messin, 19 octobre 1938, p. 4 • Moyeuvre-Grande, publications du 16 au 30 septembre, Edmond Leidinger et Marcelle-Marie Reifer
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dcr62jl1wmjt738j/p4.item.r=Reifer
+0 @SMLE10@ SOUR
+1 TITL Le Républicain lorrain, 17 décembre 1938, p. 6 • Moyeuvre-Grande, mariage d’Edmond Leidinger et Marcelle Marie Reifer, cité Saint-Robert, nos 77 et 93
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dpcssql3nlghplct/p6.item.r=Leidinger
+0 @SMLE11@ SOUR
+1 TITL Le Lorrain, 17 décembre 1938, p. 4 • Moyeuvre-Grande, Edmond Leidinger et Marcelle-Marie Reifer, cité Saint-Robert
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d4fvmsrg8b63f2ml/p4.item.r=Reifer
+0 @SMLE12@ SOUR
+1 TITL Le Messin, 20 décembre 1938, p. 4 • Moyeuvre-Grande, mariages du 1er au 15 décembre, Edmond Leidinger et Marcelle-Marie Reifer
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d0n6f8rvrrp8fw9w/p4.item.r=Reifer
+0 @SMLE13@ SOUR
+1 TITL Le Républicain lorrain, 25 février 1939, p. 7 • Moyeuvre-Grande, Irène-Jeannine Leidinger au 93, cité Saint-Robert
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dgrt3c3nrdjpx609/p7.item.r=Leidinger
+0 @SMLE14@ SOUR
+1 TITL Le Lorrain, 13 juin 1940, p. 3 • Moyeuvre-Grande, Albert-Jacques Leidinger au 93, cité Saint-Robert
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d72s2w6tnqp71n5c/p3.item.r=Leidinger
+0 @SMLE15@ SOUR
+1 TITL Le Républicain lorrain, 25 avril 1953, p. 5 • Médaille de bronze de la Famille française, Leidinger née Reifer Marcelle, cinq enfants à Moyeuvre-Grande
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d5f0ps4x9z7qtjgb/p5.item.r=Reifer
+0 @SMLE16@ SOUR
+1 TITL Le Républicain lorrain, 11 novembre 2012 • Avis de décès de Marcelle Leidinger née Reifer à Briey, ses enfants, leurs conjoints et ses obsèques à Moyeuvre-Grande
+1 NOTE https://www.libramemoria.com/defunts/leidinger-marcelle/f8dea5d1fac847a1854827ad26d41384
+0 @SMLE17@ SOUR
+1 TITL Insee, fichier des décès de 1976 • Edmond Leidinger à Metz, n° 2173, et Édouard Pierre Leidinger à Briey, n° 37
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183230/deces-1976.txt
+0 @SMLE18@ SOUR
+1 TITL Insee, fichier des décès de 1992 • Albert Jacques Leidinger à Amnéville, n° 76
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185542/deces-1992.txt
+0 @SMLE19@ SOUR
+1 TITL Insee, fichier des décès de 2012 • Marcelle Marie Reifer à Briey, n° 345
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191851/deces-2012.txt
+0 @SMLE20@ SOUR
+1 TITL Insee, fichier des décès de 2019 • Irène Jeannine Leidinger à Thionville, n° 723
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20200113-173945/deces-2019.txt
+0 @SMLE21@ SOUR
+1 TITL Insee via Acte-décès • Tertuliano Massalongo à Moyeuvre-Grande, le 10 juillet 2018, n° 119
+1 NOTE https://www.acte-deces.fr/acte-de-deces-moyeuvre-grande-2018
+0 @SMLE22@ SOUR
+1 TITL Insee, fichier des décès de 2018 • Tertuliano Massalongo à Moyeuvre-Grande, n° 119
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191205-191652/deces-2018.txt
+0 @SMLE23@ SOUR
+1 TITL Filae • Archives de la Moselle, décès de Marguerite Leidinger, 1929, Moyeuvre-Grande
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Marguerite&sy=1929&ey=1929&yf=5&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SMLE24@ SOUR
+1 TITL Filae • Archives de la Moselle, décès d’Anne Leidinger, 1926, filtre Moyeuvre-Grande
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Anne&sy=1926&ey=1926&yf=5&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SMLE25@ SOUR
+1 TITL Cercle généalogique du Pays messin, catalogue du 25 mars 2026, p. 44, rayon E2, Brigitte Décoté-Mohr, Moyeuvre-Grande, 1687 à 1920, A à L, 2018
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=44
+0 @SMLE26@ SOUR
+1 TITL AD Moselle • Moyeuvre-Grande, table des naissances de 1923 à 1932, Édouard Pierre et Marguerite Leidinger, en bas à gauche · 9 NUM /8E495/2, vue 150 · relevé sur photographie de la table
+0 @SMLE27@ SOUR
+1 TITL AD Moselle • Moyeuvre-Grande, table des naissances de 1933 à 1942, Albert Jacques, Irène Jeannine et Raymond Pierre Alfred Leidinger, en haut à droite · 9 NUM /8E495/2, vue 400 · relevé sur photographie de la table
 0 TRLR

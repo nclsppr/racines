@@ -917,8 +917,8 @@ dossiers.bonhomme={
  ]};
 
 dossiers.fratries={
- title:'Les frères et sœurs de Lucien et de Rose',
- subtitle:'Un mariage à Freyming, un décret qui compte six enfants et les avis publiés par quatre familles, jusqu’en 2025.',
+ title:'Les fratries de Lucien, de Rose et de leurs proches',
+ subtitle:'De Freyming à Moyeuvre-Grande, les familles se retrouvent dans les registres, les journaux et les avis des proches.',
  warning:'L’acte de décès de Lucien nomme Émile Pierre Leydinger et Rose Walter. Les deux fratries proposées par Eric Thisse restent à vérifier, personne par personne.',
  ids:[6,12,13,3,7],side:'mother',research:true,letters:[24,12,20,17,21,22,23,13,2,41],
  paths:[
@@ -927,6 +927,7 @@ dossiers.fratries={
   ['Les générations récentes',[[6,'Irène et Gauthier Hewener'],[7,'Anne et Robert Pister'],[17,'Le portrait d’Alain'],[8,'Elfriede et Herbert Pawlak'],[19,'La famille d’Angélique'],[9,'Patrick et Kalidja']]],
   ['D’Erich et Emma à leurs descendants possibles',[[21,'Le mariage de 1942'],[29,'Jean naît en décembre 1944'],[30,'Eugène et le Carnaval Club'],[35,'Les prénoms du faire-part'],[31,'Charles Videau']]],
   ['De Kaltenhouse à Gries',[[32,'Jean Charles Leydinger'],[33,'Marguerite Blaes'],[34,'Les enfants du couple']]],
+  ['Les Leidinger de Moyeuvre-Grande',[[36,'Jacques et Anne'],[37,'Quatre naissances'],[38,'Édouard Pierre'],[39,'La montre retrouvée'],[40,'Le mariage de 1938'],[41,'Irène Jeannine'],[42,'Albert et Raymond'],[43,'Les enfants de Marcelle']]],
   ['Vérifier la piste Mohr',[[10,'Gilbert · 1934 ou 1907 ?'],[11,'Les enfants de Jean et Marguerite'],[12,'La fiche du mineur'],[13,'Le décès du charpentier'],[18,'Mariette à Kaltenhouse'],[20,'Johann et Sophie'],[23,'Charles Jacques et Emma'],[24,'Louis et Émilie'],[25,'Les petits-fils de René'],[26,'Deux naissances à vérifier'],[21,'Erich et Emma'],[22,'La famille de Jean à Stiring'],[14,'Les archives militaires'],[15,'Les quatre décès'],[16,'Alfred Walter']]]
  ],
  sections:[
@@ -965,7 +966,15 @@ dossiers.fratries={
  ["Les 80 ans de Jean-Charles à Gries", "Le 4 septembre 2012, la commune de Gries inscrit les 80 ans de Jean-Charles Leydinger dans son agenda. C’est le jour anniversaire du Jean Charles né à Kaltenhouse le 4 septembre 1932. Deux arbres lui donnent pour parents François Adam Leydinger et Mathilde Bossenmeyer. Il serait donc le frère de Mariette, née dans la même commune en 1929. Le bulletin municipal et l’Insee datent sa mort du 20 août 2015. L’avis de sa famille indique le 21 et annonce la cérémonie du 25 à l’église catholique de Gries. L’acte n° 20 de Gœrsdorf permettrait de vérifier la date et la filiation.", ["EML13", "EML11", "EML12", "LY8", "EML14", "EML15"]],
  ["Marguerite, de Provins à Gries", "Le 8 avril 2013 à Gries, la municipalité fête les 80 ans de Marguerite Leydinger. En 2022, la paroisse inscrit Marguerite Leydinger née Bleez parmi ses défunts. Elle est morte le 17 mai à 89 ans. Les deux dates concordent avec celles de Marguerite Blaes, née à Provins le 8 avril 1933 et morte à Haguenau le 17 mai 2022. Sous cette orthographe, deux arbres la donnent pour épouse à Jean Charles Leydinger. Les deux fiches ressortent sur l’année 1957, qui pourrait être celle de leur mariage.", ["EML24", "EML25", "EML26", "EML27", "EML28", "EML29", "EML30"]],
  ["Deux Béatrice à neuf mois d’intervalle", "Les arbres consultés donnent à Jean Charles Leydinger et Marguerite Blaes deux filles, Béatrice et Angèle. Celui de Micka67 ajoute un fils, Adrien Robert. On retrouve à Creutzwald les naissances d’Adrien Robert en février 1958 et de Béatrice Annelyse en avril 1959. Le fichier des décès situe la naissance d’Angèle Liliane en juillet 1960 sur le territoire de l’actuelle Freyming-Merlebach. Pour Béatrice, les arbres divergent sur le lieu du décès. Le fichier national donne Rodez en 2013. Une autre Béatrice Leydinger, prénommée aussi Nathalie, était née neuf mois plus tôt à Metz et est morte en 1983 à Hombourg-Haut. Les actes des trois enfants proposés restent à lire pour confirmer leurs parents.", ["EML31", "EML32", "EML33", "EML34", "LY8"]],
- ["Quatre générations autour d’Eugène", "Dans le faire-part de 2022, Patricia et Jean-Luc Neumann, Erika et Jean-Paul Singer, Sébastien Leydinger, Kathia et Eric Rodewald sont réunis sous la même rubrique. L’ordre des prénoms suggère que Patricia, Erika et Kathia sont les filles d’Eugène. Les petits-enfants sont cités avec leurs conjoints. On y lit les prénoms de Joffrey et Elodie, Steve et Laetitia, Anais et Pascal, Mélodie, Brice et Julie, Laura et Jordan, Dylan et Camille. Pour les quatre arrière-petits-enfants, seuls les prénoms sont donnés. Timothé, Kenjy, Candice et Wendy sont donc reliés à Eugène sans leur attribuer de parents ni de nom de famille.", ["EML9"]]
+ ["Quatre générations autour d’Eugène", "Dans le faire-part de 2022, Patricia et Jean-Luc Neumann, Erika et Jean-Paul Singer, Sébastien Leydinger, Kathia et Eric Rodewald sont réunis sous la même rubrique. L’ordre des prénoms suggère que Patricia, Erika et Kathia sont les filles d’Eugène. Les petits-enfants sont cités avec leurs conjoints. On y lit les prénoms de Joffrey et Elodie, Steve et Laetitia, Anais et Pascal, Mélodie, Brice et Julie, Laura et Jordan, Dylan et Camille. Pour les quatre arrière-petits-enfants, seuls les prénoms sont donnés. Timothé, Kenjy, Candice et Wendy sont donc reliés à Eugène sans leur attribuer de parents ni de nom de famille.", ["EML9"]],
+ ["Le foyer de Jacques à Moyeuvre", "Dans le registre de Stiring-Wendel, Jacques, le frère de Jean, s’appelle Jacob. Il est né le 5 novembre 1876. À Moyeuvre-Grande en 1911, la recherche d’un mariage avec pour parents Pierre Leidinger et Marguerite Schmitt et pour épouse une Anne retrouve un seul marié, Jacques Leidinger, né en 1876. Le nom de naissance de l’épouse reste à lire. Pour contrôler le couple, deux documents peuvent se compléter, le mariage de 1911 et l’acte n° 183 d’Anna à Moyeuvre en juillet 1912. Si Jean est bien le père d’Émile Pierre, Jacques est l’oncle d’Émile.", ["MLE1", "LF2", "JFB4", "LY23", "LY115", "MLE25", "FI18", "FI19"]],
+ ["D’Anna à Edmond, quatre naissances", "Le 22 juillet 1912, on trouve Anna Leidinger dans la table des naissances de Moyeuvre-Grande. Le relevé interrogé avec Jacques et Anne comme parents donne une Anne en 1912, puis Claire en 1914, Otto Charles en 1915 et Edmond en 1917. On retrouve les noms de Claire et d’Otto Charles dans les décès de 1915. Pour Edmond, le prénom des parents peut encore se vérifier dans le mariage de 1938. Quant à Anne, il reste à établir si le décès de 1926 concerne bien cette enfant.", ["LY115", "MLE2", "MLE3", "MLE4", "MLE5", "MLE6", "MLE24"]],
+ ["Édouard Pierre, fils de Jacques", "En décembre 1925, entre une petite fille et un garçon de la famille Schaff, Le Messin annonce la naissance d’Édouard Pierre, fils de Jacques Leidinger. À Moyeuvre, la table et le fichier des décès donnent le 20 novembre 1925. Édouard Pierre meurt à Briey le 10 février 1976. La brève ne permet pas de dire si sa mère s’appelait Anne. Un peu plus bas dans la table des naissances figure aussi Marguerite Leidinger, en mars 1929. Son lien avec ces enfants demeure inconnu.", ["MLE7", "MLE26", "MLE17", "MLE23"]],
+ ["La montre rapportée au poste", "Le 25 septembre 1929, Le Messin raconte qu’un certain Edmond Leidinger a trouvé une montre à Moyeuvre-Grande et l’a portée au poste de police. Elle retrouve son propriétaire, qui offre une récompense. La brève paraît sous le titre « Acte de probité ». Edmond, le futur époux de Marcelle Reifer, n’aurait alors eu que onze ans. Le journal appelle son personnage « M. Leidinger » sans indiquer son âge ni son adresse. Il pourrait s’agir d’un homonyme.", ["MLE8", "MLE17", "MLE10"]],
+ ["Du 77 au 93 de la cité Saint-Robert", "L’état civil de la seconde quinzaine de septembre 1938 annonce les bans d’Edmond Leidinger et de Marcelle Marie Reifer. Edmond a vingt ans. Il travaille comme manœuvre et habite au 77 de la cité Saint-Robert. Marcelle Marie Reifer vit au 93. Le Messin inscrit leur mariage dans la première quinzaine de décembre. Le 17 et le 20 décembre, que l’on voit en tête des journaux, sont des dates de parution. Edmond meurt à Metz le 9 décembre 1976 et Marcelle à Briey le 10 novembre 2012.", ["MLE10", "MLE11", "MLE12", "MLE9", "MLE4", "MLE17", "MLE19", "MLE16"]],
+ ["Née le 9, inscrite le 10", "La naissance d’Irène Jeannine Leidinger est annoncée au n° 93 de la cité Saint-Robert. La table de Moyeuvre-Grande porte le 10 février 1939. Le fichier des décès donne le 9. La colonne est intitulée « Date des actes ». La naissance a été inscrite le lendemain. On retrouve Irène parmi les filles de Marcelle dans l’avis de 2012, avec son époux Tertuliano Massalongo. Né à Vestenanova en Italie en 1934, il meurt à Moyeuvre en 2018. Irène meurt l’année suivante à Thionville.", ["MLE27", "MLE13", "MLE20", "MLE16", "MLE22", "MLE21"]],
+ ["Une autre naissance au 93", "Au printemps 1940, Le Lorrain annonce un autre enfant au 93 de la cité Saint-Robert. Albert Jacques Leidinger est né le 1ᵉʳ mai. Son acte, le n° 146, est daté du 3. Il meurt à Amnéville le 31 octobre 1992. Cette adresse est aussi celle d’Irène en 1939. Le journal ne donne pas les noms des parents d’Albert, qui manquent encore pour établir le lien entre les deux enfants. Sur la même page, la table de Moyeuvre porte Raymond Pierre Alfred, acte du 12 février 1941. Le faire-part de Marcelle ne donne que le premier prénom de son fils Raymond.", ["MLE14", "MLE18", "MLE27", "MLE13", "MLE16"]],
+ ["Les cinq enfants nommés par la famille", "En avril 1953, Le Républicain lorrain annonce que Marcelle Reifer, épouse Leidinger, reçoit la médaille de bronze de la Famille française pour cinq enfants. Près de soixante ans plus tard, l’avis de ses obsèques à Saint-Gorgon de Moyeuvre-Grande réunit Irène et Tertuliano Massalongo, Gisèle et André Titotto, Simone et Richard Abbondanza, Raymond et Joëlle, Alain et Nadine. Il évoque aussi ses petits-enfants et arrière-petits-enfants. La liste de 1953 ne donne aucun prénom. Rien ne garantit que ces deux listes comptent les mêmes cinq enfants. Le faire-part établit la filiation maternelle et laisse celle du père à vérifier.", ["MLE16", "MLE15", "MLE19", "MLE12"]]
  ]};
 
 dossiers.siersthal={
@@ -2458,6 +2467,14 @@ const passagesDirects={
   domicile1918:['originesleydinger',141],
   livresainte:['originesleydinger',142],
   successionjean:['originesleydinger',143],
+  jacquesanne:['fratries',36],
+  quatreenfantsmoyeuvre:['fratries',37],
+  edouardmoyeuvre:['fratries',38],
+  montreedmond:['fratries',39],
+  citesaintrobert:['fratries',40],
+  irenejeannine:['fratries',41],
+  albertjacques:['fratries',42],
+  marcellereifer:['fratries',43],
   nocesparis:['crouvoisier',8],
   genin:['crouvoisier',9],
   saline:['crouvoisier',10],
@@ -3221,6 +3238,15 @@ function dossier(key,section) {
        ${key==='originesleydinger'&&i===40?dossierLink('fratries','Retrouver les six enfants identifiés',11):''}
        ${key==='fratries'&&i===11?dossierLink('originesleydinger','Les sept enfants au Journal officiel',40):''}
        ${key==='originesleydinger'&&passagesDirects.deuxfamilles[1]===i?dossierLink('beauraing','Retrouver Élisabeth et ses enfants en Belgique'):''}
+       ${(key==='fratries'&&i===22||key==='journaux'&&[6,19].includes(i)||key==='originesleydinger'&&i===59)?dossierLink('fratries','Le foyer de Jacques à Moyeuvre',36):''}
+       ${key==='fratries'&&i===36?dossierLink(key,'Les enfants de Jacques et Anne',37)+dossierLink('journaux','Le machiniste de la maison de Wendel',6):''}
+       ${key==='fratries'&&i===37?dossierLink(key,'La naissance de 1925',38)+dossierLink(key,'Le mariage d’Edmond',40):''}
+       ${key==='fratries'&&i===38?dossierLink(key,'Une montre en 1929',39):''}
+       ${key==='fratries'&&i===39?dossierLink(key,'Les noces d’Edmond et Marcelle',40):''}
+       ${key==='fratries'&&i===40?dossierLink(key,'Irène à la cité Saint-Robert',41)+dossierLink(key,'Les enfants de Marcelle',43):''}
+       ${key==='fratries'&&i===41?dossierLink(key,'Les autres naissances',42):''}
+       ${key==='fratries'&&i===42?dossierLink(key,'Le faire-part de Marcelle',43):''}
+       ${key==='fratries'&&i===43?dossierLink(key,'Le mariage de Marcelle',40)+dossierLink(key,'Retour à Jacques et Anne',36):''}
        ${key==='fratries'&&i===0?dossierLink('journaux','La naissance de Lucien dans le journal',0):''}
        ${key==='fratries'&&i===2?dossierLink('journaux','Émile René dans la presse',1):''}
        ${key==='fratries'&&i===7?dossierLink('journaux','La restauration à Forbach',45):''}

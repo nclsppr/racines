@@ -26,7 +26,7 @@ people=[
  (960013,960003,True,'Mariette','LEYDINGER','F',('8 OCT 1929',K),('27 MAR 2026','Haguenau'),'','LY77 LY78 LY81 LY82 LY8 KAL1','Décès n° 299. Elle grandit en Lorraine dès l’âge de trois ans. Le portrait publié à ses 90 ans est accessible dans le récit. Ses parents sont proposés par un arbre et restent à confirmer.'),
  (960014,None,False,'Alexandre','KALETA','M',('6 FEB 1929',FM),('1 MAY 2001',K),'','LY79 LY80 LY81 EG5','Le mariage de Freyming donne le même numéro 33 pour les deux époux. Décès n° 9 du registre de Kaltenhouse.'),
  (960015,24,False,'Marie','LEIDINGER','F',('3 OCT 1874',SW),None,'','LF1 LY27 MV22','Inscrite sous le prénom Maria, née à quatre heures du matin et déclarée à neuf heures par Peter Leidinger, ouvrier aux forges. Sa mère est Margaretha Schmitt.'),
- (960016,24,False,'Jacques','LEIDINGER','M',('5 NOV 1876',SW),('16 AUG 1963','Moyeuvre-Grande'),'Ouvrier à Moyeuvre-Grande, probablement machiniste chez de Wendel','LF2 LY23 MV23 JFB3 JFB4 LMP15 LMP16 EMV3','Le Lorrain du 30 juillet 1939 cite un Jacques Leydinger à Moyeuvre pour ses quarante ans de service chez de Wendel. L’identité de cet ouvrier reste à confirmer. La fiche matricule n° 654 donne le prénom Marie à sa mère Schmitt, alors que le registre de naissance donne Marguerite. Le père déclare la naissance de Jacob, à une heure du matin. Le lieu et la date de son décès figurent en marge. Sa mère vit déjà à Moyeuvre-Grande en 1904.'),
+ (960016,24,False,'Jacques','LEIDINGER','M',('5 NOV 1876',SW),('16 AUG 1963','Moyeuvre-Grande'),'Ouvrier à Moyeuvre-Grande, probablement machiniste chez de Wendel','LF2 LY23 MV23 JFB3 JFB4 LMP15 LMP16 EMV3 MLE1 MLE2 MLE7 MLE6','Les relevés de Moyeuvre indiquent un mariage probable avec Anne en 1911. Le Lorrain du 30 juillet 1939 cite un Jacques Leydinger à Moyeuvre pour ses quarante ans de service chez de Wendel. L’identité de cet ouvrier reste à confirmer. La fiche matricule n° 654 donne le prénom Marie à sa mère Schmitt, alors que le registre de naissance donne Marguerite. Le père déclare la naissance de Jacob, à une heure du matin. Le lieu et la date de son décès figurent en marge. Sa mère vit déjà à Moyeuvre-Grande en 1904.'),
  (960017,None,False,'Jean','HOFFMANN','M',('18 APR 1850','Auersmacher (Sarre)'),None,'Domestique','LF3 LF4 MV20 MV21','Johann Hoffmann habite Stiring-Wendel lorsqu’il y épouse Marguerite Schmitt, veuve de Pierre Leidinger. Le mariage le dit Dienstknecht.'),
  (960018,48,True,'Nicolas','LEIDINGER','M',('15 NOV 1849',F),None,'','MV24 MV26','Né l’année qui suit son frère Pierre.'),
  (960019,48,False,'Élisabeth','LEIDINGER','F',('27 SEP 1851',F),('25 DEC 1913','Beauraing, Belgique'),'','BEX4 BEX5 BEX6 BEX7 BEX12 MV24 MV27 BE1 BEX3','Née à une heure du matin le 27, déclarée le 28 septembre. Sa filiation est inscrite dans le registre de Falck. Le nom de la mère de Victor et Hélène est indexé Lindinger en Belgique. Le mariage est situé le 23 décembre 1873 à Sarreguemines et le décès le 25 décembre 1913 à Beauraing.'),
@@ -1384,6 +1384,41 @@ unions.extend([
  (964251,965756,965755,'10 OCT 1907',None,'JTR4'),
  (964252,965759,965758,'19 FEB 1906',None,'JTR4'),
  (964253,965760,965761,None,None,'JTR4 JTR10 JTR12'),
+])
+
+
+
+# Moyeuvre-Grande. Le faire-part de 2012 donne les liens maternels.
+MOY_GRANDE='Moyeuvre-Grande'
+people.extend([
+ (965762,None,False,'Anne','','F',None,None,'','MLE1 MLE2 MLE4 MLE6 MLE25','Prénom recherché au mariage de Jacques en 1911 et à celui d’Edmond en 1938. Nom de naissance à lire dans les actes.'),
+ (965763,964254,True,'Anne','LEIDINGER','F',('22 JUL 1912',MOY_GRANDE),None,'','LY115 MLE2 MLE24','Anna dans la table des naissances, n° 183. Les recherches avec Jacques et Anne donnent une Anne de 1912. Rien ne permet encore de lui attribuer le décès de 1926.'),
+ (965764,964254,True,'Claire','LEIDINGER','F',('1914',MOY_GRANDE),('1915',MOY_GRANDE),'','MLE2 MLE3','Les relevés de Moyeuvre donnent la naissance de Claire en 1914 et un décès en 1915 avec les mêmes prénoms de parents dans la recherche.'),
+ (965765,964254,True,'Otto Charles','LEIDINGER','M',('1915',MOY_GRANDE),('1915',MOY_GRANDE),'','MLE2 MLE3','La naissance et le décès apparaissent dans le relevé de 1915. La durée de sa vie reste à lire dans les actes.'),
+ (965766,964254,True,'Edmond','LEIDINGER','M',('9 NOV 1917',MOY_GRANDE),('9 DEC 1976','Metz'),'Manœuvre en 1938','MLE17 MLE4 MLE2 MLE5 MLE6 MLE10 MLE11 MLE12 MLE8','Au moment de son mariage, il habite au n° 77 de la cité Saint-Robert. Son acte de décès à Metz porte le n° 2173. Les recherches sur son mariage et sa naissance concordent pour les prénoms de ses parents.'),
+ (965767,964255,True,'Édouard Pierre','LEIDINGER','M',('20 NOV 1925',MOY_GRANDE),('10 FEB 1976','Briey'),'','MLE7 MLE26 MLE17','Le Messin donne le prénom de son père, Jacques. L’identité de ce dernier avec le frère de Jean reste à vérifier. Le journal ne donne pas le nom de la mère. Décès n° 37 à Briey.'),
+ (965768,None,False,'Marcelle Marie','REIFER','F',('10 OCT 1921',MOY_GRANDE),('10 NOV 2012','Briey'),'','MLE19 MLE16 MLE15 MLE12 MLE10','Au n° 93 de la cité Saint-Robert en 1938. Médaille de bronze de la Famille française pour cinq enfants, annoncée en avril 1953. L’avis familial de novembre 2012 cite cinq enfants, des petits-enfants et des arrière-petits-enfants. Décès n° 345.'),
+ (965769,964257,False,'Irène Jeannine','LEIDINGER','F',('9 FEB 1939',MOY_GRANDE),('25 JUL 2019','Thionville'),'','MLE16 MLE13 MLE20 MLE27','L’avis de Marcelle nomme Irène et son époux Tertuliano. La naissance d’Irène Jeannine est annoncée au n° 93 de la cité Saint-Robert. Acte du 10 février 1939, le lendemain de sa naissance. Décès n° 723.'),
+ (965770,None,False,'Tertuliano','MASSALONGO','M',('23 DEC 1934','Vestenanova (Italie)'),('10 JUL 2018',MOY_GRANDE),'','MLE16 MLE22 MLE21','Époux d’Irène Leidinger dans le faire-part de sa belle-mère en 2012. Le fichier des décès indique Vestenanova en Italie pour sa naissance. Décès n° 119.'),
+ (965771,964257,False,'Gisèle','LEIDINGER','F',None,None,'','MLE16','Fille de Marcelle Reifer, épouse d’André Titotto selon l’avis familial de 2012.'),
+ (965772,None,False,'André','TITOTTO','M',None,None,'','MLE16','Époux de Gisèle Leidinger, cité dans le faire-part de Marcelle.'),
+ (965773,964257,False,'Simone','LEIDINGER','F',None,None,'','MLE16','Fille de Marcelle Reifer, épouse de Richard Abbondanza selon l’avis familial de 2012.'),
+ (965774,None,False,'Richard','ABBONDANZA','M',None,None,'','MLE16','Époux de Simone Leidinger, cité dans le faire-part de Marcelle.'),
+ (965775,964257,False,'Raymond','LEIDINGER','M',None,None,'','MLE16 MLE27','Fils de Marcelle, époux de Joëlle selon l’avis familial de 2012. L’entrée Raymond Pierre Alfred, acte du 12 février 1941, reste à comparer avec cet avis.'),
+ (965776,None,False,'Joëlle','','F',None,None,'','MLE16','Épouse de Raymond Leidinger. Son nom de naissance n’est pas indiqué dans l’avis de Marcelle.'),
+ (965777,964257,False,'Alain','LEIDINGER','M',None,None,'','MLE16','Fils de Marcelle, époux de Nadine selon l’avis familial de 2012.'),
+ (965778,None,False,'Nadine','','F',None,None,'','MLE16','Épouse d’Alain Leidinger. Son nom de naissance n’est pas indiqué dans l’avis de Marcelle.')
+])
+unions.extend([
+ (964254,960016,965762,'1911',MOY_GRANDE,'MLE1 MLE2 MLE6'),
+ (964255,960016,None,None,None,'MLE7 MLE17 MLE26'),
+ (964256,965766,965768,'DEC 1938',MOY_GRANDE,'MLE12 MLE10 MLE11 MLE4 MLE9'),
+ (964257,None,965768,None,None,'MLE16 MLE15 MLE13'),
+ (964258,965770,965769,None,None,'MLE16'),
+ (964259,965772,965771,None,None,'MLE16'),
+ (964260,965774,965773,None,None,'MLE16'),
+ (964261,965775,965776,None,None,'MLE16'),
+ (964262,965777,965778,None,None,'MLE16')
 ])
 
 

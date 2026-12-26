@@ -30,6 +30,7 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     wehrden1738:'JGT1',bousdifferten:'JGT4',lorsong:'JTR11',saintcharles:'JTR5',noceslorson:'JTR4',georgtrunzler:'JGT11',
     legionjoeuf:'JTR2',victorinekrebs:'JTR10',pierreemile:'JTR4',declarations1928:'R8X1',declarations8x:'R8X2',
     fratriespath:'BWJ12', josephhaigerach:'HSF3', kreszentiaspath:'HSF1', jakobinaspath:'HSF5', bansnordrach:'HSF8', franziskawussler:'HSF10', benediktnordrach:'HSF12', ameriquespath:'HSF16', emilemineur:'MND1', questionnaire1926:'ELC13', domicile1918:'ELC7', livresainte:'ELC1', successionjean:'LY26',
+    jacquesanne:'MLE1', quatreenfantsmoyeuvre:'MLE2', edouardmoyeuvre:'MLE7', montreedmond:'MLE8', citesaintrobert:'MLE10', irenejeannine:'MLE27', albertjacques:'MLE14', marcellereifer:'MLE16',
     reconnaissancemohr:'MMX1',photosleinenbach:'MMX20',ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
   const [key,i]=passagesDirects[alias];
   assert(dossiers[key].sections[i][2].includes(ref),alias);
