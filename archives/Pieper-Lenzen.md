@@ -30,10 +30,36 @@ Pour Suzanne Michel, dite Nanette, [Pillet][PLM2] et [nadine35135][PLM5] donnent
 3. **Vérifier le foyer.** Si Joachim reste dans la paroisse, chercher sa [confirmation, 24156][PLZ7], en commençant vers 1806–1809. Chercher d’autres enfants du même couple pour comparer les noms des parrains. Pour un décès des parents, consulter 24138 jusqu’en 1803, puis [24150][PLZ8] selon le domicile et la période indiqués [p. 928][PLZ4].
 4. **Identifier le père de Christian.** Chercher le mariage du couple avant la naissance de Joachim à Lenzen, puis à Rheinsberg si l’origine proposée pour Elisabeth se confirme. Relever en priorité la filiation du marié, sa paroisse, son statut matrimonial, son âge et son métier. Une fois son identité établie, chercher son baptême à Lenzen dans [24137, jusqu’en 1767][PLZ9] ou 24138 selon son âge. Le prénom Christian et le seul métier de cordonnier ne suffisent pas à départager des homonymes.
 
+### Les registres à ouvrir sur Archion
+
+Les quatorze liens mènent aux visionneuses. Lors de la consultation, chacune a demandé une connexion et un pass actif avant de montrer les pages. Les périodes ci-dessous viennent des notices. **Aucun acte Pieper de ces volumes n’a encore été lu.** Les [archives ecclésiastiques de Berlin](https://www.landeskirchenarchivberlin.de/standard-titel/kirchenbuecher) décrivent aussi la consultation des microfiches en salle.
+
+| Paroisse | Registre | Contenu annoncé | Recherche |
+|---|---|---|---|
+| Lenzen | [24138](https://www.archion.de/de/viewer/churchRegister/347374?cHash=c70d4ce6c9228ff936153d2fcd207376) | Registre général, 1767–1803 | Baptême de Joachim, fratrie, mariage et décès éventuel des parents. |
+| Lenzen | [24139/1](https://www.archion.de/de/viewer/churchRegister/347376?cHash=432eb33e182e1b43ed1d87adb80292cb) | Baptêmes, 1763–1793 | Lire les pages de 1793 jusqu’en octobre. La table est très lacunaire. |
+| Lenzen | [24156](https://www.archion.de/de/viewer/churchRegister/347398?cHash=39cf02fcb789fb69465bc37330946582) | Confirmations, 1805–1880 | Chercher Joachim vers 1806–1809, puis élargir. |
+| Lenzen | [24150](https://www.archion.de/de/viewer/churchRegister/347390?cHash=6d9c3e3c97a0e02c13944664607a6b40) | Sépultures, 1804–1862 | Ville de 1804 à 1836, campagne de 1816 à 1862. |
+| Lenzen | [24151](https://www.archion.de/de/viewer/churchRegister/347391?cHash=4e7ced9ae477f92ec4a0110d508787d8) | Sépultures, 1837–1862 | Suite pour la ville dès 1837. |
+| Lenzen | [24140](https://www.archion.de/de/viewer/churchRegister/347377?cHash=57c92a430c753aac36833162cccecb82) | Baptêmes, 1804–1838 | Enfants plus jeunes, y compris Bäkern, Gandow et Moor. |
+| Lenzen | [24147](https://www.archion.de/de/viewer/churchRegister/347385?cHash=eaa57baf5a5f8d7f87d451350a07a217) | Mariages, 1804–1856 | Chercher le métier et le domicile du père au mariage des frères et sœurs. |
+| Lenzen | [24137](https://www.archion.de/de/viewer/churchRegister/347373?cHash=673758a29a3c3f27d449c95485f6f103) | Registre général, 1601–1767 | Baptême du père si son âge le justifie. Mariages dès 1632, sépultures dès 1658. |
+| Rheinsberg | [18831](https://www.archion.de/de/viewer/churchRegister/308824?cHash=96926eada188362dbb49bc9f65fb948b) | Registre général, 1768–1795 | Baptêmes de 1768 à 1786. Mariages et sépultures de 1768 à 1786 et en 1795. |
+| Rheinsberg | [18829](https://www.archion.de/de/viewer/churchRegister/308825?cHash=81249de371a894f434d3567fbc313dd2) | Registre général, 1787–1795 | Chercher le mariage Pieper et Köhn. Sépultures de paroissiens de l’extérieur en fin de volume. |
+| Rheinsberg | [18839](https://www.archion.de/de/viewer/churchRegister/308826?cHash=3dbaa394896fdd6e75d2cfaad8d475af) | Mariages et sépultures, 1795–1796 | Contrôler la page de titre. La description du film AS 1168 diffère à Leipzig. |
+| Rheinsberg | [18830](https://www.archion.de/de/viewer/churchRegister/308827?cHash=0e14a66abffd0e03bd2d75e13dbde47b) | Registre général, 1797–1802 | Relever les autres enfants et les parrains éventuels. |
+| Rheinsberg | [R18850/2](https://www.archion.de/de/viewer/churchRegister/308838?cHash=b80ab81913ce8333282e71cb3195aebc) | Table des sépultures, 1804–1874 | Chercher les variantes Pieper et Piper, Köhn et Kohn. |
+| Rheinsberg | [18841](https://www.archion.de/de/viewer/churchRegister/308828?cHash=0bd1d470dc4b04ffd9d9a4ff0dce8d05) | Mariages et sépultures, 1804–1856 | Sépultures jusqu’en 1845 selon Archion, dont les trois années recherchées. |
+
+Pour 1793, commencer au **6 janvier** et au **6 juin** et regarder les semaines suivantes. Distinguer *geboren* (né) de *getauft* (baptisé). Chercher Johann Joachim Friderich ou Friedrich, Baltazar ou Balthasar, sous **Pieper** et **Piper**. Pour le père, relever en toutes lettres le métier (*Schuhmacher*, *Schuster*), la résidence et le statut. Pour la mère, transcrire le nom de naissance, y compris les formes Köhn, Koehn et Kohn. Recopier les parrains (*Paten*) avec leur lieu, le numéro de l’acte, la page et la vue. Comparer les signatures si elles figurent sur les pièces.
+
+Le meilleur indice pour la génération suivante serait un mariage qui nomme le père de Christian. Si un homonyme apparaît, conserver deux relevés distincts jusqu’à ce qu’un domicile, un conjoint ou un témoin permette de les départager.
+
 ### À Sarrelouis et à Metz
 
 Le [catalogue de Metz, p. 54][CGPM54], cote **F1**, répertorie les volumes de Hans Peter Klauck sur Sarrelouis. Le [volume 45, M–Z][PLS2] couvre 1816–1850, le [volume 50, I–R][PLS3] couvre 1851–1902. Les deux tranches alphabétiques incluent Michel et Pieper. Ces notices ne garantissent pas la disponibilité immédiate des livres.
 
+- En 2026, [le diocèse de Trèves](https://www.bistum-trier.de/archiv/bestaende/erschliessung-einzelner-bestaende/) annonce les paroisses de A à K sur Archion. Sarrelouis est en dehors de cette tranche.
 - Si le mariage est catholique, [Trèves, p. 360][PLS1] indique Kb 5 en 1820 à Saint-Louis. Pour les baptêmes éventuels de Guillaume et Gertrude, vérifier Kb 7 et 9 en 1823, puis Kb 16 en 1830. Pour les décès de Suzanne et Joachim, vérifier Kb 37.
 - Si le foyer relève de la paroisse luthérienne, [Boppard, p. 508][PLS4] indique 316/4 pour les décès de 1844 à 1896. Les mariages de la série 316/3 commencent en 1840.
 - Une affectation à la garnison reste hypothétique. Si un acte la mentionne, [l’inventaire militaire, p. 14–15][PLS5] signale deux séries de mariages pour 1820, I/23c et I/23f, ainsi que I/23b pour les baptêmes. La seule présence de Joachim à Sarrelouis ne démontre aucun service militaire.
@@ -50,9 +76,36 @@ Le [catalogue de Metz, p. 54][CGPM54], cote **F1**, répertorie les volumes de H
 
 Les cotes ont été vérifiées dans les inventaires. Les images des registres nécessitent un accès à Archion ou une consultation en salle. Pour une naissance avant 1768, la dernière ligne est hors période.
 
+### Les dix-huit notices de Rheinsberg à Leipzig
+
+Les notices du fonds 21962 repèrent les films à demander. Le double cité dans un relevé et le volume conservé sur film peuvent avoir des numérotations différentes. Pour les trois sépultures ci-dessous, commencer par **AS 1172-1**, comparer à **18841** et contrôler les prénoms, les âges, les conjoints et les domiciles. Les dates de fin divergent, mais 1804, 1808 et 1826 entrent dans les deux périodes.
+
+Un autre écart concerne **AS 1168**. [Archion](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-ruppin/rheinsberg/308826?cHash=fbe447730b0be1497fc4fa94506e1ec2) le rattache à 18839, mariages et sépultures de 1795 à 1796. Leipzig décrit des baptêmes de 1795 à 1896. Une vérification sur le titre du film s’impose avant de conclure à une lacune pour 1796.
+
+| Film | Rubrique de Leipzig | Dates de la notice |
+|---|---|---|
+| [AS 0670-1](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=00eb273b-3712-4c0c-a537-46199e7ffa18) | Sépultures | 1787–1795 |
+| [AS 0670-2](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=be6ad940-00e5-4e4a-8833-86253271ebc7) | Baptêmes | 1787–1795 |
+| [AS 0670-3](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=6bd0615c-1d1d-47df-95cd-0c2f224c3667) | Mariages | 1787–1795 |
+| [AS 0671](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=13a6ebc7-75c4-4ed6-bfea-ceb490768c7f) | Baptêmes | 1795–1800 |
+| [AS 0672-1](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=2afd38ea-87a9-4f58-81fb-44c287e3a992) | Sépultures | 1797–1802 |
+| [AS 0672-2](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=9ce95b26-4308-4c7c-85c8-a8e85ee27d92) | Baptêmes | 1797–1802 |
+| [AS 0672-3](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=71cd047b-0248-4380-a331-31f1950f2311) | Mariages | 1797–1802 |
+| [AS 1164](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=b3e0fa07-7c2c-4bed-b529-dfee1b6a1efa) | Baptêmes | 1804–1840 |
+| [AS 1165](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=2accd632-b61c-4bf9-a372-dacc62814bce) | Baptêmes | 1841–1863 |
+| [AS 1166](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=e9f0287c-8dc0-45fc-b47c-352cc82307d2) | Baptêmes | 1864–1875 |
+| [AS 1167](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=e2dd05dd-243d-4350-9487-70abf48ba74f) | Baptêmes | 1795–1803 |
+| [AS 1168](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=4291221f-631e-44cb-9f39-bdd8dc3ec86a) | Baptêmes selon Leipzig | 1795–1896 |
+| [AS 1171-1](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=71b38c6a-62eb-49c8-873a-515688c538e7) | Sépultures | 1768–1786 |
+| [AS 1171-2](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=33633373-90c7-4417-9241-03b866a51477) | Baptêmes | 1768–1786 |
+| [AS 1171-3](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=c51b35cf-7427-4990-ae5a-d152b161bdd4) | Mariages | 1768–1786 |
+| [AS 1172-1](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=b06e8eb6-fd94-4812-998c-b5ed13c97909) | Sépultures | 1804–1856 |
+| [AS 1172-2](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3944cdc4-7786-4cce-8678-11a83eb30350) | Mariages | 1804–1856 |
+| [AS 1173](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=e69f7e4e-6c59-48f5-8843-fca24cf75695) | Sépultures | 1846–1874 |
+
 ### Pistes laissées en dehors de l’arbre
 
-- Dans GEDBAS, la base 68365 cite trois décès de Pieper dans les doubles de Rheinsberg, [25 mars 1804, n° 12][PLR5], [15 mai 1808, n° 24, avec un conjoint Redlich][PLR6] et [10 mai 1826, n° 29, Juliane Pieper][PLR7]. Les deux premiers relevés omettent le prénom. Aucun de ces relevés n’identifie un parent de Christian.
+- Dans GEDBAS, la base 68365 cite trois décès de Pieper dans les doubles de Rheinsberg, [25 mars 1804, n° 12][PLR5], [15 mai 1808, n° 24, avec un conjoint Redlich][PLR6] ([même entrée reprise chez Redlich](https://gedbas.genealogy.net/person/show/1463761322)) et [10 mai 1826, n° 29, Juliane Pieper][PLR7]. Les deux premiers relevés omettent le prénom. Aucun de ces relevés n’identifie un parent de Christian.
 - [Pillet][PLZ1], [laureu][PLZ2] et [sichel57][P12] disent Christian cordonnier de Lenzen. Les [privilèges de la corporation][PLZ12] datent de 1713–1715. Un [dossier sur les redevances des artisans][PLZ11] contient des pièces de 1829 et 1855–1856. Aucun des deux catalogues ne nomme Christian. Pour la génération précédente, [l’inventaire de Georg Grüneberg][PLZ10] signale notamment les admissions à la bourgeoisie de 1767 et 1768 et la caisse d’assurance incendie des deux premiers trimestres de 1781.
 - Les recherches [GEDBAS](https://gedbas.genealogy.net/) avec Pieper, Piper et Peiper à Lenzen, puis [dans les index de la BGG Roter Adler](https://www.bggroteradler.de/datenbanken/metasuche/) sous Pieper, Piper et Köhn, n’ont pas identifié le foyer. Les variantes Lentzen, Lensen, Köhn, Koehn et Kohn restent utiles. Une recherche négative dans un index ne remplace pas la lecture des registres.
 

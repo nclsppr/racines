@@ -49,6 +49,26 @@ for (const [anchor,ref] of Object.entries({joachimpieper:'PLJ5',baptemelenzen:'P
   assert(dossiers[key].sections[index][2].includes(ref),anchor);
   assert(dossiers[key].paths.some(([,rows])=>rows.some(([i])=>i===index)),anchor);
 }
+// Registres allemands, pistes québécoises et reconstitutions à confirmer.
+assert.equal(people[64].father,null);
+assert.equal(people[64].mother,null);
+assert.equal(people[266].birth,'1691');
+assert.equal(people[266].baptism,'1er avril 1691');
+assert.equal(people[266].death,'');
+assert.equal(people[535].father,null);
+for (let i=1;i<=14;i++)assert(sources['PAV'+i].url.includes('/viewer/churchRegister/'));
+for (const [anchor,ref] of Object.entries({
+    registreslenzen:'PAV1',actepieper:'PLR2',filmspieper:'LPG11721',volumespieper:'PLZ4',
+    enfantsaugustin:'PKT268',freresaugustin:'PAU16',pachtenaugustin:'PKT80',angelikabalzer:'PAU1',
+    articlepachten:'PKH84',laliberte:'PAU21',bernhardwalter:'BWF1',luisewalter:'BWF3',
+    lettremartin:'VSO13',bubenbach:'VSO15',forbachschmitt:'VSO16',malden:'MLD1',
+    melrose:'MLD6',coaticook:'MLD11',mullermathieu:'PMH1',merchen:'GHM1',
+    beninghamann:'GHM13',moulinhamann:'GHM62',gaspardfrison:'GHM77'
+})){
+  const [book,i]=passagesDirects[anchor];
+  assert.equal(dossiers[book].sections[i][2][0],ref,anchor);
+  if(dossiers[book].paths)assert(dossiers[book].paths.some(([,rows])=>rows.some(([n])=>n===i)),anchor);
+}
 // Le lot du 25 décembre 2026.
 for (const [anchor,ref] of Object.entries({claudiusmuller:'MEG7',deuxbommersbach:'MEG5',ludwigferblantier:'SLA1',habitants1846:'SLA3',
     blesse1918:'VLW1',margueritewirig:'WRN1',waldwisse:'KLB1',dudweiler:'DUD1',franklin:'SMR1',clous1844:'VRN1'})){

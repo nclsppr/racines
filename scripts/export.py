@@ -436,11 +436,25 @@ birth_refs.update({118: ['LRTC40', 'LRTB41'], 119: ['LRTC30', 'LRTB32'], 236: ['
 death_refs.update({118: ['LRTC40', 'C3'], 119: ['LRTC30', 'LRTB32'], 236: ['LRTB41'], 237: ['LRTB41'], 238: ['LRTC30', 'LRTB31', 'LRTB32'], 239: ['LRTC30', 'LRTB31', 'LRTB32'], 472: ['LRTB41'], 473: ['LRTB41'], 474: ['LRTB41'], 475: ['LRTB41'], 944: ['LRTB41'], 945: ['LRTB41'], 946: ['LRM472'], 947: ['LRM472'], 1888: ['LRTB41'], 1889: ['LRTB41'], 1892: ['LRTB41'], 1893: ['LRM172'], 1895: ['LRM184'], 3785: ['LRTB41'], 232: ['LRTC50'], 233: ['LRTD1'], 464: ['LRTC50', 'LRTB51', 'LRTD3', 'LRTE7'], 465: ['LRTC50', 'LRTB51', 'LRTD3', 'LRTE7'], 928: ['LRTD3', 'LRTE7', 'LRTD4'], 929: ['LRTD3', 'LRTE7', 'LRTD4', 'LRTB50'], 466: ['LRTD1', 'LRTD18', 'LRTE8'], 467: ['LRTD1', 'LRTD18', 'LRTE8', 'LRTE10'], 932: ['LRTE8', 'LRTE9', 'LRTH1'], 933: ['LRTD17'], 934: ['LRTE10', 'LRTD17'], 1870: ['LRAL2'], 1871: ['LRAL6'], 3742: ['LRAL1']})
 marriage_refs.update({59: ['LRTC30', 'LRTC40'], 118: ['LRM681', 'LRTB41'], 119: ['LRTB31', 'LRTB32'], 236: ['LRM756'], 237: ['LRM437', 'LRTB41'], 472: ['LRM284', 'LRTB41'], 473: ['LRM472'], 944: ['LRM127', 'LRTB41'], 946: ['LRM172'], 947: ['LRM184'], 116: ['LRTC50', 'LRTD1'], 232: ['LRTD3', 'LRTE7'], 464: ['LRTD4', 'LRTE7'], 233: ['LRTE8'], 466: ['LRTE9', 'LRTH1'], 467: ['LRTE10'], 934: ['LRTE12'], 935: ['LRAL1'], 1870: ['LRAL3']})
 
+marriage_refs.setdefault(36,[]).extend(['GHM35', 'GHM51'])
+marriage_refs.setdefault(37,[]).extend(['GHM58'])
+marriage_refs.setdefault(146,[]).extend(['GHM40', 'GHM60', 'GHM61'])
+marriage_refs.setdefault(319,[]).extend(['GHM13', 'GHM15', 'GHM17', 'GHM55'])
+marriage_refs.setdefault(2514,[]).extend(['GHM6', 'GHM7', 'GHM1'])
+marriage_refs.setdefault(734,[]).extend(['GHM62', 'GHM63'])
+
 # Le statut porte sur le lien entre l’enfant et ses parents. Une union peut
 # être établie même si le rattachement de la génération suivante reste ouvert.
 birth_refs[17]=['PLU5']
 death_refs[35]=['PLU7']
+# Nalbach et Pachten. L’année de naissance et le baptême sont deux informations distinctes.
+birth_refs[266]=['SAL4','PRHP2','PAU9']
+death_refs[266]=['SAL4','PAU11']
+marriage_refs[133]=['SAL4','PAU7','PAU9','PAU10']
+marriage_refs[266].extend(['PAU12','PAU13','PAU14','PAU15'])
 uncertain_parentage = {
+    121,242,319,2514,  # Parents des Frison, d’Anne Haman et de Simon Schmitt à vérifier.
+    133,532,  # Les familles Augustin restent à contrôler sur les registres de la Sarre.
     17,  # Le mariage de 1852 et les baptêmes de 1825 et 1826 restent à lire.
     32,  # Le baptême de Joachim et les pièces de son mariage restent à lire.
     # Familles proposées au-delà des Weis de Schwarzenholz
@@ -800,6 +814,7 @@ for n in sorted(ppl):
     if n in (120,122):occupation('Cultivateur',['CH19'],'10 JAN 1827','Riedseltz (Bas-Rhin)')
     if n in (310,620,621):event('BAPM',datefr(p['baptism']),p['baptismPlace'],{310:['PRHL1'],620:['PRHL5','PRHL8'],621:['PRHL2','PRHL6']}[n])
     if n in prh_refs and p.get('occupation'):occupation(p['occupation'],prh_refs[n])
+    if n==266:event('BAPM',datefr(p['baptism']),p['baptismPlace'],['PAU9','PAU11'])
     if n==334:event('BAPM',datefr(p['baptism']),p['baptismPlace'],['THAL64'])
     if n==62:
         occupation('Maçon',['CH12','CH11'])
@@ -998,6 +1013,7 @@ relative_death_refs={966049:['EG10','MZM2003'],966050:['MZM1991']}
 for i,records in {960320:['SAL29','SAL21'],960362:['SAL31','SAL29'],960361:['SAL28','PLG2','PLG3'],
                   960364:['SAL30'],960369:['SAL35']}.items():
     relative_birth_refs[i]=relative_death_refs[i]=records
+relative_birth_refs[960024]=['MV32']
 relative_death_refs.update({960364:['PLG4'],960369:['PLG5']})
 # Relevés de Thionville. Pour l’épouse de Jacques Michel, garder les versions de février et de mai.
 relative_birth_refs.update({
@@ -1035,6 +1051,12 @@ for i,codes in {
 }.items():
     relative_birth_refs[i]=codes
     if i!=960364:relative_death_refs[i]=codes
+relative_birth_refs.update({
+    969000:['GWB3','GWB5'],969001:['BWF1','BWF2'],969002:['BWF3','BWF4'],
+    969004:['RWG30'],969006:['BWJ1','BWJ2'],969008:['GWB1','GWB2'],
+})
+relative_death_refs.update({969004:['RWG34','RWG35'],969005:['RWG38']})
+baptisms_nalbach={969200: '1 FEB 1693', 969201: '12 FEB 1696', 969202: '27 OCT 1697', 969203: '5 MAR 1700', 969204: '3 NOV 1701', 969206: '5 MAR 1705', 969207: '8 MAR 1707', 969208: '22 JUN 1709', 969209: '19 NOV 1715'}
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not birth) and not death)
@@ -1080,12 +1102,22 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48'],
         960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
         968028:['ROS28'],968031:['ROS31'],968201:['GOU22'],968203:['GOU26'],
-        968217:['GOU33'],968225:['GOU38']
+        968217:['GOU33'],968225:['GOU38'],
+        969004:['BWJ1','RWG30'],969006:['RWG7'],969008:['GWB8']
     }.get(i,refs))
     if i in (966048,966049):
         event('RESI','16 JUN 1934','Sainte-Marie-aux-Chênes',['MZMPARIS'])
         text_line(2,'NOTE','Domicile déclaré au mariage à Paris.')
     if i in parentes.baptisms_voelklingen:event('BAPM',parentes.baptisms_voelklingen[i],parentes.VO,refs)
+    if i==969001:event('BAPM','14 SEP 1847',birth[1],['BWF1'])
+    if i==969002:event('BAPM',*birth,['BWF3'])
+    if i==969006:event('BAPM','12 NOV 1837',birth[1],['BWJ1'])
+    if i==969005:event('BURI','6 APR 1849','Berghaupten, Bade, Allemagne',['RWG38'])
+    if i in (969105,969109,969111,969112,969113):
+        event('BAPM',*birth,[refs[1]])
+    if i in baptisms_nalbach:event('BAPM',baptisms_nalbach[i],'Nalbach (Sarre)',[f'NAB{i-969199}'])
+    if i==969213:event('BAPM','24 MAR 1691','Sarrelouis (Saarlouis)',['PAU23'])
+    if i==969212:event('BURI',None,'Lisdorf (Sarre)',['PAU22'])
     if i==965098:event('BAPM','11 OCT 1742','Köllerbach (Sarre)',['SF3692'])
     if i==965150:event('BAPM','24 FEB 1747',parentes.PU,['SFK161'])
     if i==965293:event('BAPM','17 FEB 1684',parentes.WA,['SF3718'])
@@ -1379,6 +1411,9 @@ for f,dad,mum,when,where,ref in parentes.unions:
     raw(f'0 @F{f}@ FAM')
     if dad:raw(f'1 HUSB @I{dad}@')
     if mum:raw(f'1 WIFE @I{mum}@')
+    if f==969127:
+        event('MARR',refs=ref.split())
+        text_line(1,'NOTE','Première union d’Ebert Schmitt selon l’index de Bous. Date inconnue.')
     if f==964236:raw('1 CHIL @I930020@')
     if f==967503:
         text_line(1,'NOTE','Le relevé donne les deux époux. Vérifier si Pierre est le veuf de Madeleine Frison avant de réunir les deux foyers.')
@@ -1405,6 +1440,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235):event('MARR',when,where,ref.split())
     if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.')
+    if 969120<=f<=969126:text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée dans la base 51420 de GEDBAS.')
+    if f==969217:text_line(2,'NOTE','Mariage à confirmer sur le registre. Vérifier le veuvage en 1693.')
     if f==968107:text_line(2,'NOTE','Table décennale de Riche, n° 1, entrées Michel et Grunwald.')
     if f==968308:
         text_line(2,'NOTE','13 ventôse an II. Anne Hentz est veuve de Pierre Marie Goussier.')
@@ -1721,6 +1758,11 @@ for child in (930020,965699,965711,965712):
     assert '2 STAT challenged' in records[f'@I{child}@']
 assert '1 CHIL @I965699@' in records['@F930005@']
 assert '1 HUSB @I965710@' not in records['@F964238@']
+assert {'1 WIFE @I969000@','1 CHIL @I969001@','1 CHIL @I969002@'} <= set(records['@F969003@'])
+assert not any(item.startswith(('1 HUSB','1 MARR')) for item in records['@F969003@'])
+assert not any(item.startswith('1 FAMC') for item in records['@I26@'])
+assert {'1 BAPM','2 DATE 14 SEP 1847','2 SOUR @SBWF1@'} <= set(records['@I969001@'])
+assert {'1 BAPM','2 DATE 30 JAN 1851','2 SOUR @SBWF3@'} <= set(records['@I969002@'])
 for child in range(965707,965710):
     assert not any(line.startswith('1 FAMC') for line in records[f'@I{child}@'])
     assert '1 ASSO @I965699@' in records[f'@I{child}@']
