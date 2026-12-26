@@ -89,8 +89,9 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Copier le lien</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Trois histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Quatre histoires à découvrir">
  <a href="#heritage-valentin"><span>1759</span>Les cent ducats du peintre de Saint-Avold ${ic('arrow')}</a>
+ <a href="#heritage-rosa"><span>1796</span>Sœur Rosa et l’abbaye épargnée ${ic('arrow')}</a>
  <a href="#heritage-lucien"><span>1962</span>Vingt-six heures sous terre avec Lucien ${ic('arrow')}</a>
  <a href="#heritage-trevisse"><span>1982</span>Le pinceau noir de Trévisse ${ic('arrow')}</a>
  </div>
@@ -184,6 +185,16 @@ function heritagePage(){
  <p>Revenez deux feuillets en arrière. Exactement au même endroit, tout en bas à gauche, on lit ${heritagePassage('annamariamenzinger','Anna Maria Menzingerin')}. Probablement sa femme. Les deux inscriptions sont séparées de 150 jours.</p>
  <p class="h-digital">Il reste une dernière page à tourner. Dans le livre des maisons de Ljubljana, tout en bas de la page 132, cherchez ${heritagePassage('jardinvalentin','une petite maison et un jardin')}. Sur une ligne, le nom du peintre. Juste dessous, en 1759, les deux noms du testament. Jean et Marie Melling sont devenus Janez et Marija.</p>
  <p class="h-digital">Dix ans plus tard, le 21 janvier, on baptise deux petites filles nées à douze heures d’intervalle. Dans les deux actes, on lit ${heritagePassage('mariemelling','le même nom de marraine')}. Serait-ce Marie&nbsp;? Un ${heritagePassage('nocesmelling','Jean-Baptiste Melling')}, fils de Nicolas, s’est marié dans cette paroisse en 1761. Serait-ce son frère&nbsp;? En rapprochant ${heritagePassage('baptemesmelling','quatre actes de baptême')}, on tombe sur une autre énigme. Qui est Maria Elisabeth&nbsp;?</p>
+ <h3 class="h-digital" id="heritage-rosa" tabindex="-1">Sœur Rosa et l’abbaye épargnée</h3>
+ <p class="h-digital">Dans une branche possible de la famille de Willy, il y a une jeune fille dont on connaît le visage. Une main sur la poitrine, elle nous regarde par-dessus son épaule. C’est Marie-Louise. Son père, Joseph Melling, lui a appris à peindre. C’est lui qui a fait ${heritageLink('MZ35','son portrait au pastel, page 39')}.</p>
+ <p class="h-digital">Le 24 avril 1776, elle a treize ans. Son père doit expliquer à la margrave de Bade pourquoi elle attend toujours son tableau. Au bas de la page, il évoque ${heritageLink('MZ39','«&nbsp;mon inquiétude sur le sort de ma femme et de mes enfants&nbsp;»')}. Que deviendront-ils s’il meurt&nbsp;? Il faut ${heritageLink('MZ40','tourner la page')} pour lire son idée. Ouvrir ${heritagePassage('lettremelling','une école de dessin')} à Strasbourg.</p>
+ <p class="h-digital">Vingt ans plus tard, le 4 juillet 1796, les troupes françaises entrent dans la vallée de Beuern. À l’abbaye de Lichtenthal, les religieuses restées sur place négocient pendant des semaines. Elles évitent le pillage. Pour savoir qui a laissé un récit de ces journées, il faut chercher un nom en tout petits caractères, ${heritageLink('MZ36','page 179, note 1471')}.</p>
+ <p class="h-digital">${heritagePassage('soeurrosa','Sœur Rosa Melling')}. C’est la jeune fille du pastel. Elle a trente-trois ans. On lui doit aussi deux grandes peintures au parloir de l’abbaye. On ignore encore ce qu’elle a dit ou fait elle-même au cours des négociations.</p>
+ <figure class="h-landscape h-digital">
+ <a href="${e(S.MZ38.url)}" target="_blank" rel="noopener noreferrer">${img('lichtenthal','L’abbaye de Lichtenthal vue de la colline, avec un dessinateur à l’ombre d’un parasol au premier plan.','width="1212" height="1080" loading="lazy"')}</a>
+ <figcaption>Tout en bas à gauche, un artiste travaille sous un parasol. Cette vue de l’abbaye paraît 37 ans après l’arrivée des troupes. ${heritageLink('MZ38','Lithographie de C. Guise, 1833')}, Generallandesarchiv Karlsruhe, J-B Lichtenthal 13, 2. Domaine public.</figcaption>
+ </figure>
+ <p class="h-digital">Et Willy dans tout ça&nbsp;? À Karlsruhe, une note de frais classée au nom de Joseph mentionne un couteau à couleur. La ligne suivante compte deux batz pour ${heritagePassage('ferblanc','«&nbsp;une petite machine de fer blanc&nbsp;»')}. On aimerait bien pouvoir la montrer au ferblantier de Merlebach.</p>
  <h3 id="heritage-trevisse" tabindex="-1">Le pinceau noir de Trévisse</h3>
  <p>Du côté de Lucien, une parenté encore à confirmer nous mène aux Schmitt de la vallée de l’Orne. Vers 1949, Charles peint son autoportrait à la peinture industrielle. Son fils Jean-Louis reçoit à Noël ses premiers tubes de peinture à l’huile. Vers quatorze ans, il peint le sien.</p>
  <p>Son frère Christian se souvient que l’école gardait les dessins de Jean-Louis aux murs. La ${heritageLink('VSO22','notice d’un film de 1982')} raconte un geste de l’artiste adulte. Un dessin à la plume apparaît à l’écran. La main de Jean-Louis entre dans le cadre. Avec un gros pinceau, il recouvre de noir son propre dessin. Il signe ses œuvres ${heritagePassage('trevisse','Trévisse')}.</p>

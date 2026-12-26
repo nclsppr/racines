@@ -6649,6 +6649,18 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | ICR18 | [Comité international de la Croix-Rouge • P 53901, trois derniers noms du groupe des Flandres, de Friedhoff à Fritzen](https://grandeguerre.icrc.org/fr/List/4323541/897/53901/) | 1 |
 | ICR19 | [Comité international de la Croix-Rouge • P 53902, nouvel en-tête pour la Champagne et les Ardennes, fin du décompte des Flandres au feuillet précédent](https://grandeguerre.icrc.org/fr/List/4323541/897/53902/) | 1 |
 | ICR20 | [Vestes Bellica • Der Verlauf des Ersten Weltkriegs (1918), carte photographique légendée comme le retour des Flandres de la 3ᵉ compagnie de mitrailleuses du 425ᵉ. Joseph figure dans la 1ʳᵉ compagnie](https://www.vestes-bellica.com/de/schwerpunkte/erster-weltkrieg/der-verlauf-des-ersten-weltkriegs-1918#:~:text=Die%20Reste%20der%203.%20MG%2DKompanie) | 0 |
+| MZ34 | [Neue Deutsche Biographie • Joseph Melling, ses parents, son mariage à Daxlanden et ses deux enfants, Marie Luise et Josef Ignaz](https://www.deutsche-biographie.de/gnd123757630.html) | 0 |
+| MZ35 | [Badische Heimat • 1950, p. 39, le pastel de Marie Luise par son père, ses peintures, son nom de religieuse et son rôle en 1796](https://badische-heimat.de/wp-content/uploads/2020/01/1950_1_melling.pdf#page=8) | 0 |
+| MZ36 | [Pia Schindele • Die Abtei Lichtenthal, Freiburger Diözesan-Archiv, 105, 1985, p. 179, note 1471, rapport de sœur Rosa Melling de 1796, LKA 11/4](https://freidok.uni-freiburg.de/files/5617/NrxS8tu79kZpnkmk/Freiburger_Dioezesan_Archiv_Band_105_1985.pdf#page=197) | 0 |
+| MZ37 | [Landesarchiv Baden-Württemberg • LEO-BW, abbaye de Lichtenthal, les peintures murales de sœur Rosa Melling inspirées de la Bible](https://www.leo-bw.de/en-GB/detail-gis/-/Detail/details/DOKUMENT/labw_kloester/247/Zisterzienserinnenabtei%2BLichtenthal) | 0 |
+| MZ38 | [Generallandesarchiv Karlsruhe • J-B Lichtenthal 13, 2, l’abbaye vue du Cäcilienberg, lithographie de C. Guise publiée par Johann Velten en 1833, domaine public](https://www.landesarchiv-bw.de/plink/?f=4-2017179-1) | 0 |
+| MZ39 | [Generallandesarchiv Karlsruhe • FA Nr. 5 A Corr 13, 34, vue 1, Joseph Melling à Caroline Louise de Bade, Strasbourg, 24 avril 1776, le retard et la famille](https://www.landesarchiv-bw.de/plink/?f=4-4546672-1) | 0 |
+| MZ40 | [Generallandesarchiv Karlsruhe • FA Nr. 5 A Corr 13, 34, vue 2, l’académie de dessin, la date et la signature au bas de la page de droite](https://www.landesarchiv-bw.de/plink/?f=4-4546672-2) | 0 |
+| MZ41 | [Generallandesarchiv Karlsruhe • FA Nr. 5 A Corr 46, 95, vue 1, mémoire de dépenses classé sous le nom de Joseph Melling, couteau à couleur et machine en fer-blanc](https://www.landesarchiv-bw.de/plink/?f=4-4551219-1) | 0 |
+| MZ42 | [Badische Heimat • 1950, p. 33, mariage de Joseph Melling et Josepha Lengelacher, Saint-Valentin de Daxlanden, 6 février 1759 selon l’auteur](https://badische-heimat.de/wp-content/uploads/2020/01/1950_1_melling.pdf#page=3) | 0 |
+| MZ43 | [Badische Heimat • 1950, p. 41, Joseph Ignace Melling, de Strasbourg à Rastatt, professeur de dessin et de langues](https://badische-heimat.de/wp-content/uploads/2020/01/1950_1_melling.pdf#page=10) | 0 |
+| MZ44 | [Generallandesarchiv Karlsruhe • FA Nr. 5 A Corr 46, 95, vue 2, autre compte, en allemand, à distinguer du mémoire en français](https://www.landesarchiv-bw.de/plink/?f=4-4551219-2) | 0 |
+| MZ45 | [Stadtlexikon Karlsruhe • Joseph Melling, son départ pour Strasbourg et l’ouverture de son académie de dessin](https://stadtlexikon2.karlsruhe.de/index.php/De%3ALexikon%3Abio-0452) | 0 |
 
 ## Pistes annexes
 

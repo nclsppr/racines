@@ -8503,6 +8503,24 @@ En janvier 1769, deux actes se suivent sur la page de droite. Anna Agnes naît l
 
 Sources · [MZ30](https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01200/?pg=172) · [MZ31](https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01200/?pg=178) · [MZ29](https://data.matricula-online.eu/en/slovenia/ljubljana/ljubljana-sv-nikolaj/01200/?pg=130) · [MZ19](https://www.dlib.si/details/URN:NBN:SI:DOC-06AZIXCM) · [MZ20](https://www.sistory.si/cdn/publikacije/2001-3000/2813/suhadolnik_anzic_KONGRESNI_TRG_Z_OKOLICO_2009.pdf#page=132)
 
+### La lettre de Joseph au sujet d’un tableau en retard
+
+Le 24 avril 1776, à Strasbourg, Joseph Melling prend la plume. Ce peintre de Saint-Avold appartient peut-être à la famille de Willy par les Metzinger. La margrave Caroline Louise de Bade lui a commandé un tableau et des copies. Elle attend. Le prince Frédéric a demandé des explications. « Mon inquiétude sur le sort de ma femme et de mes enfants », écrit Joseph. Si la mort le surprend, de quoi vivront-ils ? À la page suivante, il expose son idée. Une académie de dessin d’après nature, à Strasbourg. Et tout en bas, il demande l’approbation de la margrave. À droite, la date et sa signature.
+
+Sources · [MZ39](https://www.landesarchiv-bw.de/plink/?f=4-4546672-1) · [MZ40](https://www.landesarchiv-bw.de/plink/?f=4-4546672-2) · [MZ34](https://www.deutsche-biographie.de/gnd123757630.html) · [MZ7](https://www.alsace-histoire.org/netdba/melling-joseph/) · [MZ25](https://badische-heimat.de/wp-content/uploads/2020/01/1950_1_melling.pdf#page=1) · [MZ11](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+margaretha) · [MZ35](https://badische-heimat.de/wp-content/uploads/2020/01/1950_1_melling.pdf#page=8) · [MZ42](https://badische-heimat.de/wp-content/uploads/2020/01/1950_1_melling.pdf#page=3) · [MZ43](https://badische-heimat.de/wp-content/uploads/2020/01/1950_1_melling.pdf#page=10) · [MZ45](https://stadtlexikon2.karlsruhe.de/index.php/De%3ALexikon%3Abio-0452)
+
+### Le rapport de sœur Rosa
+
+Le 4 juillet 1796, les troupes françaises occupent la vallée de Beuern. À l’abbaye de Lichtenthal, près de Baden-Baden, des religieuses restées sur place négocient pendant les semaines qui suivent. Elles préservent l’abbaye du pillage et de la destruction. L’historienne Pia Schindele cite le rapport de sœur Rosa Melling, dont la parenté avec Willy Pieper reste à confirmer. Son père, Joseph Melling, lui a appris à peindre. Sur le pastel qu’il a fait d’elle, Marie-Louise tourne la tête vers nous, une main ramenée sur la poitrine. Entrée à l’abbaye en 1786, elle y a peint deux grandes compositions pour le parloir. Le rapport de 1796, coté LKA 11/4 dans l’étude, reste à lire pour savoir quelle part elle a prise aux négociations.
+
+Sources · [MZ36](https://freidok.uni-freiburg.de/files/5617/NrxS8tu79kZpnkmk/Freiburger_Dioezesan_Archiv_Band_105_1985.pdf#page=197) · [MZ35](https://badische-heimat.de/wp-content/uploads/2020/01/1950_1_melling.pdf#page=8) · [MZ34](https://www.deutsche-biographie.de/gnd123757630.html) · [MZ37](https://www.leo-bw.de/en-GB/detail-gis/-/Detail/details/DOKUMENT/labw_kloester/247/Zisterzienserinnenabtei%2BLichtenthal) · [MZ38](https://www.landesarchiv-bw.de/plink/?f=4-2017179-1) · [MZ25](https://badische-heimat.de/wp-content/uploads/2020/01/1950_1_melling.pdf#page=1) · [MZ11](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+margaretha)
+
+### Le couteau et la petite machine
+
+Une feuille conservée à Karlsruhe porte un seul mot en guise de titre. « Mémoire ». On y fait les comptes. D’abord le transport des tableaux, puis un couteau à couleur et, à la dernière ligne, « une petite machine de fer blanc ». Prix de la machine, deux batz. La feuille est classée sous le nom de Joseph Melling. Sur ce feuillet sans signature, rien n’indique l’usage de cette machine. Sur la vue suivante, la date appartient à un autre compte, en allemand. Bien plus tard, à Merlebach, le fer-blanc sera le métier de Willy. Le rapprochement tient à un matériau, la parenté des deux familles reste à établir.
+
+Sources · [MZ41](https://www.landesarchiv-bw.de/plink/?f=4-4551219-1) · [MZ44](https://www.landesarchiv-bw.de/plink/?f=4-4551219-2) · [MZ34](https://www.deutsche-biographie.de/gnd123757630.html) · [MZ11](https://gw.geneanet.org/pilou1964?lang=fr&n=metzinger&p=marie+margaretha) · [PPM1](https://kiosque.limedia.fr/ark:/79345/dzlrmw91w4vv27qh/p4)
+
 ## [Les verriers de la Forêt-Noire](https://racines.pieper.fr/#verriers)
 
 Un cordonnier exilé, un verrier en prison et deux siècles de verre, de la Suisse à Forbach.

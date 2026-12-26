@@ -33,12 +33,14 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     // The story is written for every reader, and its chapters keep their place in the list.
     assert(!/votre (grand|fratrie)|Nico,|Maga\\b/.test(article),'La chronique s’adresse à tous les lecteurs');
     for(let i=0;i<heritageChapters.length;i++)assert(article.includes('id="chapitre-'+i+'"')&&article.includes('data-chapter="'+i+'"'),'chapitre '+i);
-    for(const key of ['valentin','trevisse','lucien']){
+    for(const key of ['valentin','rosa','trevisse','lucien']){
       assert(article.includes('href="#heritage-'+key+'"'));
       assert(article.includes('id="heritage-'+key+'"'));
     }
     assert(article.includes(S.MZ14.url)&&article.includes(S.VSO22.url));
     assert(!article.includes('mail.google'));
+    assert(article.includes(images.lichtenthal));
+    for(const k of ['MZ35','MZ36','MZ38','MZ39'])assert(article.includes(S[k].url));
     assert(article.includes(S.ICR15.url)&&article.includes(S.ICR3.url));
     const flandre=flandre1918();
     const feuillets=Array.from(flandre.matchAll(/>P (5389[789]|5390[01]) · (\\d+) noms/g));
@@ -79,6 +81,8 @@ for(const [alias,keys] of Object.entries({
   pictor:['MZ14','MZ16','MZ1'],annamariamenzinger:['MZ14','MZ15','MZ16','MZ18'],
   testamentvalentin:['MZ16','MZ2','MZ19'],jardinvalentin:['MZ19','MZ20','MZ21'],
   nocesmelling:['MZ26','MZ24','MZ25'],baptemesmelling:['MZ27','MZ28','MZ29','MZ31','MZ32','MZ33'],
+  lettremelling:['MZ39','MZ40','MZ34','MZ7','MZ25','MZ35','MZ42','MZ43','MZ45'],
+  soeurrosa:['MZ36','MZ35','MZ34','MZ37','MZ38','MZ25','MZ11'],ferblanc:['MZ41','MZ44','PPM1'],
   mariemelling:['MZ30','MZ31'],maisonmarguerite:['WRF1','MD3','PPM17'],radiola:['WRF2','WRF3','D'],
   trevisse:['VSO9','VSO22','VSO23'],metzinger:['MZ17','MZ6'],
   decrets:['JBV2','JBV3','JBV4','JBV7'],pompesmorgenster:['MGS10','MGS22','MGS23','MGS24'],

@@ -28,7 +28,7 @@ function openReference(){
  if(!key){activeSosa=root=selected=1;mode=0;return go(0)}
  if(key==='heritage')return go(6);
  if(key==='lucien')return go(7);
- if(['heritage-valentin','heritage-lucien','heritage-trevisse'].includes(key)){
+ if(['heritage-valentin','heritage-rosa','heritage-lucien','heritage-trevisse'].includes(key)){
    if(tab!==6)go(6);
    A.close();
    address(key);

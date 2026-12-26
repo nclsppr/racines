@@ -610,6 +610,13 @@ assert.equal(relatives[960306].died,'12 mars 1759');
 assert(relatives[960306].sources.includes('MZ14'));
 assert(relatives[960306].sources.includes('MZ19'));
 assert.equal(kinship.get(960301).get(960460).role,'Union');
+assert(disputed.has(960474));
+assert.equal(kinship.get(960474).get(960475).role,'Union');
+for(const id of [960476,960477]){
+  for(const parent of [960474,960475])assert(kinship.get(id).has(parent));
+}
+assert(relatives[960476].sources.includes('MZ36'));
+assert.equal((mellingWorkshop().match(/<li>/g)||[]).length,2);
 for(const id of [960461,960462]){
   assert(disputed.has(id));
   assert(relatives[id].sources.includes('MZ20'));

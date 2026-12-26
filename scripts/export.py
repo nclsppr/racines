@@ -1195,12 +1195,15 @@ relative_death_refs[960455]=['FK143']
 relative_birth_refs.update({960468:['WYP8'],960469:['WYP9'],960470:['WYP10']})
 relative_birth_refs[960306]=['MZ1','MZ16']
 relative_death_refs[960306]=['MZ14']
+for i,refs in [(960474,['MZ7','MZ34']),(960476,['MZ35','MZ34']),(960477,['MZ43'])]:
+    relative_birth_refs[i]=refs
+    relative_death_refs[i]=refs
 relative_death_refs.update({965909:['TYS18'],965920:['TYS30']})
 relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960473 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969724 and not 965812<=i<=965948 and not 971500<=i<=971625
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969724 and not 965812<=i<=965948 and not 971500<=i<=971625
             and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
@@ -1257,6 +1260,15 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in (965453,965807):
         event('RESI','FEB 1943','Wallisfurth (Silésie)',['GLZ1'])
         text_line(2,'NOTE','Domicile déclaré sur l’acte de décès de Jules. Aucun numéro de camp dans l’acte.')
+    if i==960474:
+        event('EVEN','24 APR 1776','Strasbourg',['MZ39','MZ40'])
+        text_line(2,'TYPE','Lettre à Caroline Louise de Bade sur son école de dessin')
+    if i==960476:
+        event('EVEN','1786','Abbaye de Lichtenthal, Baden-Baden (Allemagne)',['MZ34','MZ35'])
+        text_line(2,'TYPE','Entrée à l’abbaye sous le nom de sœur Rosa')
+        event('EVEN','1796',refs=['MZ36'])
+        text_line(2,'TYPE','Rapport sur les événements de 1796')
+        text_line(2,'NOTE','LKA 11/4, cité par Pia Schindele, p. 179, note 1471. Manuscrit non consulté.')
     if i==960463:event('BAPM','29 APR 1685','Weyer (Bas-Rhin)',['WYP2'])
     if i in (960468,960469,960470):
         day,doc={960468:('29 JUL 1708','WYP8'),960469:('7 DEC 1710','WYP9'),960470:('13 APR 1713','WYP10')}[i]
@@ -1630,6 +1642,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     raw(f'0 @F{f}@ FAM')
     if dad:raw(f'1 HUSB @I{dad}@')
     if mum:raw(f'1 WIFE @I{mum}@')
+    if f==960474:text_line(1,'NOTE','Date et lieu à vérifier. Le 6 février à Daxlanden selon Badische Heimat, le 6 août à Flaxlanden selon la notice alsacienne.')
     if f==960472:text_line(1,'NOTE','Le père est identifié par son métier et son hameau. Les deux actes de 1667 ne nomment pas la mère. Rien ne permet de déduire une autre union.')
     if f==964308:event('MARR',location=parentes.SEE,refs=ref.split())
     if f==969127:
@@ -2189,6 +2202,9 @@ assert {'1 HUSB @I6168@','1 CHIL @I960472@'}<=set(records['@F960472@'])
 assert not any(r.startswith(('1 WIFE','1 MARR')) for r in records['@F960472@'])
 assert {'1 HUSB @I960473@','1 WIFE @I960472@','2 DATE 24 JUL 1667','2 SOUR @SFK146@'}<=set(records['@F960473@'])
 assert '2 STAT challenged' in records['@I960472@']
+assert {'1 HUSB @I960474@','1 WIFE @I960475@','1 CHIL @I960476@','1 CHIL @I960477@','2 DATE 1759'}<=set(records['@F960474@'])
+assert '2 STAT challenged' in records['@I960474@']
+assert {'2 DATE 1786','2 DATE 1796','2 SOUR @SMZ36@'}<=set(records['@I960476@'])
 assert '1 BIRT' not in records['@I1472@'] and '1 BIRT' not in records['@I960463@']
 assert {'1 BAPM','2 DATE 29 APR 1685','2 SOUR @SWYP2@','2 STAT challenged'}<=set(records['@I960463@'])
 assert {'1 MARR','2 DATE 1 APR 1704','2 SOUR @SWYP5@','1 CHIL @I960468@','1 CHIL @I960469@','1 CHIL @I960470@'}<=set(records['@F736@'])

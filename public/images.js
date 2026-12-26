@@ -64,3 +64,4 @@ const banners=[
   "assets/banner-archives.webp"
 ];
 images.source="assets/source.webp";
+images.lichtenthal="assets/lichtenthal-1833.jpg";

@@ -1569,6 +1569,16 @@ people.extend([
 ])
 unions.append((960460,960460,960301,'1707','Saint-Avold','MZ16 MZ25'))
 
+# La parenté proposée avec les Pieper passe par les Metzinger de Saint-Avold.
+# Pour les noces de 1759 le jour, le mois et le lieu divergent selon les études.
+people.extend([
+ (960474,960460,True,'Joseph','MELLING','M',('27 DEC 1724','Saint-Avold'),('23 DEC 1796','Strasbourg'),'Peintre de cour et maître de dessin','MZ7 MZ25 MZ34 MZ39 MZ40 MZ41 MZ42 MZ35 MZ45','Fils du menuisier Nicolas. Une étude de sa famille donne pour mère Agnès Metzinger. La biographie allemande écrit Metzingen sans indiquer de prénom. Le lien aux Pieper reste à vérifier. En 1776, il écrit de Strasbourg à la margrave de Bade pour lui expliquer pourquoi il a ouvert une école. Il peint sa fille Marie-Louise au pastel.'),
+ (960475,None,False,'Josepha','LENGELACHER','F',None,None,'','MZ7 MZ34 MZ42','Fille du sculpteur Ignace Lengelacher, épouse de Joseph Melling. Les sources s’accordent sur 1759. L’une indique le 6 février à Daxlanden, une autre le 6 août à Flaxlanden. L’acte de mariage reste à retrouver.'),
+ (960476,960474,False,'Marie-Louise','MELLING','F',('16 OCT 1762','Karlsruhe (Allemagne)'),('23 FEB 1799',''),'Peintre et religieuse cistercienne','MZ34 MZ35 MZ36 MZ37 MZ38','Marie Luise dans les études allemandes. Élève de son père, elle entre en 1786 à l’abbaye de Lichtenthal et prend le nom de sœur Rosa. Elle peint deux grandes scènes au parloir. Son rapport de 1796 est cité à propos des négociations des religieuses pour préserver l’abbaye du pillage. Le lien avec les Pieper par les Metzinger reste hypothétique.'),
+ (960477,960474,False,'Joseph Ignace','MELLING','M',('1764','Karlsruhe (Allemagne)'),('5 DEC 1817',''),'Peintre et professeur de dessin','MZ34 MZ43','Formé en Italie, il seconde son père à Strasbourg. À Rastatt, il enseigne aussi trois langues, l’italien, le français et l’anglais. Il quitte l’enseignement en 1814.')
+])
+unions.append((960474,960474,960475,'1759',None,'MZ7 MZ34 MZ42'))
+
 # L’ajout marginal dans la table de Freyming nomme les deux parents de Léon Mank.
 people.extend([
  (960273,964268,True,'Jacques','MANK','M',('1884','Allemagne'),('14 NOV 1948','Freyming'),'','MKP1 MKP2 MKP3 MKP5 MKP6 HWM5 HWM6 HWM7 HWM8 HWM13 MFR33 MFR34 MFR36 MFR47 MFR48 NMG3 NMG6 NMG5','Jakob au mariage. La carte des relevés de naissance indique Naßweiler. Son père aurait le même prénom et sa mère s’appellerait Barbe. Les listes de mars 1938 citent un Jacques Mank, ouvrier piqueur chez Sarre-et-Moselle à Freyming. L’identité de cet ouvrier avec le père de Léon reste à vérifier. Le faire-part indique 64 ans et associe les familles Mank et Walter aux obsèques du 17 novembre.'),

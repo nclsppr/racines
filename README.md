@@ -12,7 +12,7 @@ Le [palmarès de 1931](https://racines.pieper.fr/#apprentiferblantier) et son re
 
 Le calendrier interactif compte les couples de l’ascendance dont le mariage est daté au jour près entre 1700 et 1999. Il utilise les identifiants des deux parents indiqués sur la fiche de l’enfant. Deux unions le même jour comptent séparément. Deux fiches donnant le même couple et la même date ne comptent qu’une fois. Les dates contradictoires sont exclues. Les liens proposés sont inclus au départ et peuvent être écartés. Ces fréquences portent sur les données recueillies et ne mesurent pas les habitudes de toute la région.
 
-[Les cent ducats de Valentin](https://racines.pieper.fr/#heritage-valentin) · [La maison des héritiers](https://racines.pieper.fr/#jardinvalentin) · [Deux baptêmes le même jour](https://racines.pieper.fr/#mariemelling) · [Le 11, rue de Forbach](https://racines.pieper.fr/#maisonmarguerite) · [Le pinceau noir de Trévisse](https://racines.pieper.fr/#heritage-trevisse) · [Le sauvetage de Lucien](https://racines.pieper.fr/#heritage-lucien)
+[Le récit de sœur Rosa](https://racines.pieper.fr/#heritage-rosa) · [Les cent ducats de Valentin](https://racines.pieper.fr/#heritage-valentin) · [La maison des héritiers](https://racines.pieper.fr/#jardinvalentin) · [Deux baptêmes le même jour](https://racines.pieper.fr/#mariemelling) · [Le 11, rue de Forbach](https://racines.pieper.fr/#maisonmarguerite) · [Le pinceau noir de Trévisse](https://racines.pieper.fr/#heritage-trevisse) · [Le sauvetage de Lucien](https://racines.pieper.fr/#heritage-lucien)
 
 ## Les familles
 
@@ -90,7 +90,7 @@ Chaque génération renvoie aux sources consultées. Les familles dont le lien r
 
 [Le verrier de Creutzwald](https://racines.pieper.fr/#verrier) · [La piste commune à Willy et à Yvette](https://racines.pieper.fr/#seingbouse) · [Les Pfeiffer de Siewiller](https://racines.pieper.fr/#siewiller) · [Le baptême de Dorothée](https://racines.pieper.fr/#dorothee) · [Veckersviller](https://racines.pieper.fr/#veckersviller) · [Les noms des réfugiés dans la Vienne](https://racines.pieper.fr/#refugies)
 
-Les [trente dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
+Les [trente et un dossiers](archives/Familles.md) regroupent les photographies, les métiers, les actes et les récits. Le site les présente dans **Famille → Autres générations**. La recherche retrouve aussi un proche cité dans un récit, même sans numéro Sosa.
 
 - [Les Pfeiffer de Siewiller à Paris](https://racines.pieper.fr/#pfeiffer) · [Le mariage de Joséphine](https://racines.pieper.fr/#josephineparis) · [Georgette et Aloïse](https://racines.pieper.fr/#aloise) · [Les deux Pfeiffer à Schirmeck](https://racines.pieper.fr/#schirmeck) · [Les descendants d’Erna](https://racines.pieper.fr/#erna)
 - [Yvette et Micheline](https://racines.pieper.fr/#yvette) · [Les Breyer de Merlebach](https://racines.pieper.fr/#breyer) · [La fratrie de Willy](https://racines.pieper.fr/#pieper)
@@ -172,8 +172,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 6643 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 4003 personnes, dont 1406 fiches dans l’ascendance et 2597 proches, réparties sur 1511 familles
+- [Index des 6655 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 4007 personnes, dont 1406 fiches dans l’ascendance et 2601 proches, réparties sur 1512 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
