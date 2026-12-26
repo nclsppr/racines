@@ -605,8 +605,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MID1 | [matchID • Moteur de recherche dans le fichier des décès de l’Insee](https://deces.matchid.io/) | 0 |
 | LB1 | [Geneanet • Christian Breyer et Joséphine Sabine Truntzler, arbre de Luca Breyer](https://gw.geneanet.org/lbreyer?lang=fr&n=breyer&p=chretien+christian) | 5 |
 | RO1 | [Ville de Freyming-Merlebach • Joseph Rohr, monographie de Merlebach, 1957 (PDF)](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf) | 0 |
-| TE1 | [AD Moselle • Téterchen, mariage de Simon Leidinger et Marguerite Schneider, 9 février 1745 · 9 NUM /670ED1E3, vue 20](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) | 6 |
-| TE2 | [AD Moselle • Téterchen, baptême de Pierre Leidinger, 2 février 1750, à droite · 9 NUM /670ED1E3, vue 60](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) | 3 |
+| TE1 | [AD Moselle • Téterchen, mariage de Simon Leidinger et Marguerite Schneider, 9 février 1745 · 9 NUM /670ED1E3, vue 20, et baptême de Simon Schneider le 10 février](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) | 6 |
+| TE2 | [AD Moselle • Téterchen, baptême de Pierre Leidinger, 2 février 1750, à droite · 9 NUM /670ED1E3, vue 60, suite du mariage de Barbe Eblinger à gauche](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) | 4 |
 | TE3 | [AD Moselle • Téterchen, sépulture de Pierre Leidinger, époux d’Anne Possert, février 1792 · 9 NUM /5E461, vue 23](https://www.archives57.com/ark:/23948/1164670.1828708/dao/0/23) | 3 |
 | FI21 | [Filae • Relevés associatifs des mariages de 1920, Guillaume Breyer né en 1897, Chrétien Breyer et Joséphine Sabine Trunzler dans les champs des parents](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&ffn=Chr%C3%A9tien&fln=Breyer&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) | 3 |
 | FI22 | [Filae • Relevés associatifs des mariages de 1920, Guillaume Breyer, épouse Marie Kupper, mère Joséphine Sabine Trunzler](https://www.filae.com/search?ln=Breyer&mln=Trunzler&fn=Guillaume&mfn=Jos%C3%A9phine+Sabine&pfn=Marie&pln=Kupper&sy=1920&ey=1920&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&yf=5&pf=2) | 2 |
@@ -665,12 +665,12 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RM13 | [Geneanet • Gérard Birg, Barbe Philippe](https://gw.geneanet.org/birggerard1?lang=en&n=philippe&oc=4&p=barbe) | 1 |
 | SM3 | [AD Moselle • Sainte-Marie-aux-Chênes, table des naissances de 1893 à 1902, lettre M, à droite · 9 NUM /8E612, vue 59](https://www.archives57.com/ark:/23948/1206664.1899532/dao/0/59) | 1 |
 | TE4 | [AD Moselle • Falck, mariage de Pierre Leidinger et Anne Possert le 16 janvier 1787, n° 203, bas à gauche et suite à droite · 9 NUM /208ED/GG4, vue 44](https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/44) | 6 |
-| TE5 | [AD Moselle • Téterchen, mariage de Pierre Leidinger et Élisabeth Crauser le 8 février 1718, en bas à droite · 9 NUM /670ED1E1, vue 50](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) | 6 |
+| TE5 | [AD Moselle • Téterchen, mariage de Pierre Leidinger et Élisabeth Crauser le 8 février 1718, en bas à droite · 9 NUM /670ED1E1, vue 50, et mariage de Jean Eblinger et Anne Marie, dite Versio le 21 janvier 1717, à gauche](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) | 9 |
 | TE6 | [AD Moselle • Téterchen, baptême de Simon, février 1721, à droite · 9 NUM /670ED1E1, vue 42](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/42) | 3 |
-| TE7 | [AD Moselle • Téterchen, double du baptême de Simon, février 1721, à gauche · 9 NUM /670ED1E2, vue 2](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/2) | 1 |
-| TE8 | [AD Moselle • Téterchen, décès de Simon Leidinger le 26 mars 1755 et inhumation le lendemain · 9 NUM /670ED1E3, vue 108](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/108) | 1 |
-| TE9 | [AD Moselle • Téterchen, Marguerite Leidinger, 11 octobre 1754, en haut à gauche · 9 NUM /670ED1E3, vue 103](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/103) | 2 |
-| TE10 | [AD Moselle • Téterchen, baptême d’Anne Marguerite, 30 novembre 1718, à droite · 9 NUM /670ED1E1, vue 39](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/39) | 2 |
+| TE7 | [AD Moselle • Téterchen, double du baptême de Simon, février 1721, à gauche · 9 NUM /670ED1E2, vue 2](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/2) | 2 |
+| TE8 | [AD Moselle • Téterchen, décès de Simon Leidinger le 26 mars 1755 et inhumation le lendemain · 9 NUM /670ED1E3, vue 108 et décès de Simon Crauser le 5 avril](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/108) | 4 |
+| TE9 | [AD Moselle • Téterchen, Marguerite Leidinger, 11 octobre 1754, en haut à gauche · 9 NUM /670ED1E3, vue 103, et Catherine Schneider le 25 novembre à droite](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/103) | 2 |
+| TE10 | [AD Moselle • Téterchen, baptême d’Anne Marguerite, 30 novembre 1718, à droite · 9 NUM /670ED1E1, vue 39](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/39) | 4 |
 | TE11 | [AD Moselle • Téterchen, baptême d’Élisabeth Crauser le 23 janvier 1701, en haut à gauche · 9 NUM /670ED1E1, vue 14](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/14) | 3 |
 | TE12 | [AD Moselle • Falck, naissance d’Élisabeth, fille de Pierre Kieffer ou Leydinger et Élisabeth Nesseler, n° 22, 6 décembre 1817 · 9 NUM /1MIE208/1, vue 175](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/175) | 3 |
 | TE13 | [AD Moselle • Falck, table, naissance d’Élisabeth Kieffer, 6 décembre 1817 · 9 NUM /1MIE208/1, vue 176](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/176) | 2 |
@@ -872,7 +872,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | GWBT2 | [Généalogie de Greg Wolf • Georges Meyer et Catherine Bricker](https://greg-wolf.com/ancetres/dat421.htm#17) | 7 |
 | GWBT3 | [Généalogie de Greg Wolf • Claude Mist et Marie Kirchner](https://greg-wolf.com/ancetres/dat141.htm#7) | 3 |
 | GWBT4 | [Généalogie de Greg Wolf • Thomas Andres et son épouse](https://greg-wolf.com/ancetres/dat87.htm#0) | 0 |
-| MO1 | [Saarländische Universitäts- und Landesbibliothek • Annuaire de la Sarre, 1927, II, Güchenbach, p. 269, colonne du milieu, Jakob Mohr](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/) | 1 |
+| MO1 | [Saarländische Universitäts- und Landesbibliothek • Annuaire de la Sarre, 1927, II, Güchenbach, p. 269, colonne du milieu, Jakob Mohr](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/) | 2 |
 | MO2 | [Répertoire des localités de la province rhénane • Pflugscheid, commune et paroisse, p. 720](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=720) | 3 |
 | MO3 | [Archives diocésaines de Trèves • Inventaire des registres, Püttlingen, St. Sebastian, Kb 8, baptêmes 1881–1892, p. 328, et Püttlingen-Berg, livre des familles Fb 7](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=330) | 1 |
 | MO4 | [Archives diocésaines de Trèves • Inventaire des registres, Riegelsberg-Güchenbach, St. Joseph, Kb 4 et Kb 6, mariages et décès, p. 345 · Baptêmes de 1887 à 1899 et de 1911 à 1933, Kb 1 et Kb 2](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=347) | 2 |
@@ -3875,7 +3875,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | AWZ8 | [Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, table des mariages de 1831, première ligne, à droite](https://www.landesarchiv-bw.de/plink/?f=5-482247-47) | 0 |
 | AWZ9 | [Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, 11 mars 1832, naissance n° 6 de Josef Brüderle, à droite, Georg Walter, fils de Joseph, le 2 mai au n° 10](https://www.landesarchiv-bw.de/plink/?f=5-482246-131) | 0 |
 | AWZ10 | [Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, 24 mars 1832, décès n° 10 de M. Anna Brüderle, en haut à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482248-113) | 0 |
-| AWZ11 | [Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, 14 juin 1832, décès n° 23 de Josef Brüderle, à droite](https://www.landesarchiv-bw.de/plink/?f=5-482248-114) | 0 |
+| AWZ11 | [Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, 14 juin 1832, décès n° 23 de Josef Brüderle, à droite et décès de Michael Bilian, maître tailleur, n° 30](https://www.landesarchiv-bw.de/plink/?f=5-482248-114) | 0 |
 | PLJ1 | [Geneanet • André Thomas, Johann Joachim Friderich Baltazar Pieper, naissance en janvier](https://gw.geneanet.org/anthomas?lang=en&n=pieper&p=johann+joachim+friderich+baltazar) | 1 |
 | PLJ2 | [Geneanet • Philippe Pillet, Joachim Fiedrich Balthazar Pieper, naissance en janvier et mention de Lensen](https://gw.geneanet.org/pilou1964?lang=en&n=pieper&p=joachim+fiedrich+balthazar) | 3 |
 | PLJ3 | [Geneanet • sichel57, Johachim Friedrich Balthazar Pieper, naissance en janvier à Lenzen](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=johachim+friedrich+balthazar) | 4 |
@@ -3995,7 +3995,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RWG23 | [Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, table de 1813, Späth, renvoi à la page 28](https://www.landesarchiv-bw.de/plink/?f=5-482256-132) | 0 |
 | RWG24 | [Filae • Felix Späth, recherche sur Michael Späth et Theresia Suhm autour de 1813](https://www.filae.com/search?ln=Sp%C3%A4th&fln=Sp%C3%A4th&ffn=Michael&mln=Suhm&mfn=Theresia&sy=1813&ey=1813&yf=5) | 0 |
 | AWZ29 | [Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, 2 mai 1836, mariage n° 15 d’Andreas Wüßler et Franziska Zapf, p. 8–9, du bas à gauche au haut de la page de droite](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) | 0 |
-| AWZ30 | [Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, table des mariages de 1836, à gauche, Wüßler Andreas et Zapf Franziska, tous deux à la page 8](https://www.landesarchiv-bw.de/plink/?f=5-482258-327) | 0 |
+| AWZ30 | [Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, table des mariages de 1836, à gauche, Wüßler Andreas et Zapf Franziska, tous deux à la page 8 et Benedict Wüßler à la page 4](https://www.landesarchiv-bw.de/plink/?f=5-482258-327) | 0 |
 | RWG25 | [Staatsarchiv Freiburg • L 10 n° 1628, Gengenbach, décès de 1837, p. 335, n° 3 · Theresia Suhm de Haigerach, en bas à droite](https://www.landesarchiv-bw.de/plink/?f=5-482260-217) | 0 |
 | RWG26 | [Staatsarchiv Freiburg • L 10 n° 1628, Gengenbach, décès de 1837, p. 336 · Michael Späth, époux, et Magnus Späth, témoin, en haut à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482260-218) | 0 |
 | RWG27 | [Staatsarchiv Freiburg • L 10 n° 1628, Gengenbach, table de 1837 · Suhm, Theresia, renvoi à la page 336](https://www.landesarchiv-bw.de/plink/?f=5-482260-241) | 0 |
@@ -4197,7 +4197,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | HAG1 | [Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissances de 1822, p. 10, n° 32, Joseph Walter, en haut à gauche, né le 4 septembre, sa marraine Franziska est l’épouse de Georg Walter](https://www.landesarchiv-bw.de/plink/?f=5-482246-61) | 0 |
 | HAG2 | [Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, index de 1822, à gauche, Georg Walter n° 18 et Josef Walter n° 32](https://www.landesarchiv-bw.de/plink/?f=5-482246-63) | 0 |
 | HAG3 | [Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, décès de 1844, p. 300, n° 12, Josef Walter à la mine de Hagenbach, en haut à droite](https://www.landesarchiv-bw.de/plink/?f=5-482249-125) | 0 |
-| HAG4 | [Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table des décès de 1844, rang 29, à droite, Josef Walter, n° 12, p. 300](https://www.landesarchiv-bw.de/plink/?f=5-482249-133) | 0 |
+| HAG4 | [Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table des décès de 1844, rang 29, à droite, Josef Walter, n° 12, p. 300 et Franziska Brüderle, n° 31, p. 306](https://www.landesarchiv-bw.de/plink/?f=5-482249-133) | 0 |
 | HAG5 | [Gustav Leonhard • Geognostische Skizze des Grossherzogthums Baden, Stuttgart, 1846, p. 103, explosion du 20 décembre 1843, ouvrage numérisé par e-rara](https://www.e-rara.ch/download/pdf/29702797.pdf#page=25) | 0 |
 | HAG6 | [Badische Landesbibliothek • Steinkohlenformation, p. 26, accidents dans les mines de la région de Berghaupten, grisou au cinquième niveau de Hagenbach en 1843](https://digital.blb-karlsruhe.de/download/pdf/1365969.pdf#page=11) | 0 |
 | HAG7 | [Zunsweier • Chronique du village, l’exploitation du charbon à Hagenbach](https://www.zunsweier.de/unser-ortsteil/historisches-chronik/) | 0 |
@@ -4488,7 +4488,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KUX84 | [Metzer freies Journal, 14 novembre 1935, p. 6 • J. Albrecht ouvre la réunion du 10 novembre des invalides de guerre de Saint-Avold](https://kiosque.limedia.fr/ark:/79345/d68w2f47cv6xdc4f/p6.item.r=Albrecht) | 0 |
 | KUX85 | [Metzer freies Journal, 11 février 1936, p. 6 • Assemblée générale de la section de Saint-Avold, élection d’Engler à la présidence et d’Albrecht à la vice-présidence](https://kiosque.limedia.fr/ark:/79345/dk47p7h7g8xd2x1p/p6.item.r=Albrecht) | 0 |
 | SWN1 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissance de Magdalena Wüßler le 4 mai 1839, n° 83, p. 343, en bas à droite](https://www.landesarchiv-bw.de/plink/?f=5-482257-345) | 0 |
-| SWN2 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1839, Wüßler Magdalena, p. 343, colonne de droite sur la page de gauche, Josef Walter à la page 338](https://www.landesarchiv-bw.de/plink/?f=5-482257-378) | 0 |
+| SWN2 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1839, Wüßler Magdalena, p. 343, colonne de droite sur la page de gauche, Josef Walter à la page 338 et Franziska Wüßler à la page 381](https://www.landesarchiv-bw.de/plink/?f=5-482257-378) | 0 |
 | SWN3 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, baptême de Magdalena Wüßler le 22 avril 1836, n° 79, p. 27, en bas à droite](https://www.landesarchiv-bw.de/plink/?f=5-482257-226) | 0 |
 | SWN4 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1836, Wüßler Magdalena, p. 27, colonne de droite sur la page de gauche](https://www.landesarchiv-bw.de/plink/?f=5-482257-253) | 0 |
 | SWN5 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, Franziska Wüßler, naissance le 27 et baptême le 28 février 1832, n° 26, p. 7 à droite](https://www.landesarchiv-bw.de/plink/?f=5-482257-67) | 0 |
@@ -4575,7 +4575,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SWN27 | [Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, acte n° 112 en page 29, le 4 septembre 1811, Joseph, fils de Joseph Armbruster](https://www.landesarchiv-bw.de/plink/?f=5-482256-59) | 0 |
 | GCH1 | [Der Ortenauer Bote • 11 septembre 1866, n° 106, p. 1, Gengenbach, avis n° 4963 du 1ᵉʳ septembre, permis de chasse](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5879107) | 0 |
 | GCH2 | [Badische Landesbibliothek • Liste des permis, extrait de la première page, Joseph et Johann Walter de Berghaupten, Joseph et Paul Wußler de Reichenbach](https://digital.blb-karlsruhe.de/i3f/v20/5879107/170,2330,2090,690/full/0/default.jpg) | 0 |
-| RXE1 | [Archives de la Moselle • Migrations et nationalité, 1800–1940, fiche sur la réintégration de plein droit, page 6](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=7) | 0 |
+| RXE1 | [Archives de la Moselle • Migrations et nationalité, 1800–1940, fiche sur la réintégration de plein droit, page 6 et dossiers d’expulsion vers l’Allemagne](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=7) | 0 |
 | RXE2 | [Archives d’Alsace • Guide du retour à la nationalité française, tenue des registres communaux, p. 2](https://archives.alsace.eu/media/iyxah4g4/ad67_gdr_retour_nationalite_1919.pdf#page=2) | 0 |
 | RXE3 | [Archives d’Alsace • Modèle d’extrait du registre des personnes réintégrées de plein droit, annexe 1](https://archives.alsace.eu/media/iyxah4g4/ad67_gdr_retour_nationalite_1919.pdf#page=5) | 0 |
 | SWN28 | [Filae • Vérification géographique du mariage Armbruster et Boschert de 1808, sans résultat dans le secteur de Gengenbach](https://www.filae.com/search?ln=Armbruster&fn=Johannes&pln=Boschert&pfn=Christina&sy=1808&ey=1808&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=2) | 0 |
@@ -5433,7 +5433,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | WSGQ25 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Heinrich Wüßler en décembre 1821, p. 39 n° 161, à droite](https://www.landesarchiv-bw.de/plink/?f=5-482256-338) | 0 |
 | WSGQ26 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1821, Heinrich Wüßler, lettre W à gauche, Joseph Walter à la page 35](https://www.landesarchiv-bw.de/plink/?f=5-482256-343) | 0 |
 | WSGQ27 | [Der Ortenauer Bote • 9 septembre 1862, supplément n° 72, p. 698, réinscription des créances de Reichenbach](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868593) | 0 |
-| WSGQ28 | [Der Ortenauer Bote • 9 septembre 1862, p. 700, Michael Suhm à Schwärzenbach, parties A et B du livre foncier](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868595) | 0 |
+| WSGQ28 | [Der Ortenauer Bote • 9 septembre 1862, p. 700, Michael Suhm à Schwärzenbach, parties A et B du livre foncier et Franziska Brüderle à Berghaupten](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868595) | 0 |
 | WSGQ29 | [Der Ortenauer Bote • 9 septembre 1862, p. 699, Michael Speth de Mittelbach, partie A](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868594) | 0 |
 | WSGQ30 | [Anzeige-Blatt für den Kinzig-, Murg- und Pfinz-Kreis • 26 juillet 1826, n° 59, p. 402, vol de toile chez Jakob Wußler](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3929556) | 0 |
 | WSGQ31 | [Karlsruher Zeitung • 19 novembre 1825, n° 321, vue 7, appel aux créanciers d’Ignaz Wöhrle](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1484807) | 0 |
@@ -5683,7 +5683,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | HGA3 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1835, p. 25, n° 75 · Jakobina Späth, de Haigerach, en bas à droite](https://www.landesarchiv-bw.de/plink/?f=5-482257-184) | 0 |
 | HGA4 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1835, à droite · Jakobina Späth, renvoi à la page 25](https://www.landesarchiv-bw.de/plink/?f=5-482257-208) | 0 |
 | HGA5 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1837, p. 214, n° 91 · Magdalena Späth, de Haigerach, en haut à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482257-269) | 0 |
-| HGA6 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1837, à gauche · Magdalena Späth, renvoi à la page 214 et Andreas Wüßler, page 236](https://www.landesarchiv-bw.de/plink/?f=5-482257-292) | 0 |
+| HGA6 | [Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1837, à gauche · Magdalena Späth, renvoi à la page 214 et Andreas Wüßler, page 236 et Maria Anna Wüßler à la page 221](https://www.landesarchiv-bw.de/plink/?f=5-482257-292) | 0 |
 | CH27 | [Archives d’Alsace • Riedseltz, mariages de l’an XIV, 16 janvier 1806, Georg Klein et Maria Siegfrit, vue 9, à gauche puis en haut à droite](https://archives67.alsace.eu/ark:/78665/2060058/dao/0/9) | 7 |
 | CH28 | [Archives d’Alsace • Riedseltz, mariage de François Charles Fix et Anne Marie Klein, 29 janvier 1843, acte n° 4, vue 4 à droite](https://archives67.alsace.eu/ark:/78665/2060096/dao/0/4) | 3 |
 | CH29 | [Archives d’Alsace • Riedseltz, naissance d’Anne Marie Klein, 11 mai 1809, acte n° 27, vue 7 en bas à droite](https://archives67.alsace.eu/ark:/78665/2059855/dao/0/7) | 3 |
@@ -6019,7 +6019,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RHG196 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès de Georg Biedermann, fils de Johann, le 28 avril 1834, n° 19, et autre Georg Biedermann, fils de Martin, n° 38 en bas à droite, Magdalena Brüderle au n° 25 ½ et Michael Zapf au n° 24](https://www.landesarchiv-bw.de/plink/?f=5-482248-123) | 0 |
 | RHG197 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Joseph Biedermann le 25 février 1830, n° 6 p. 2](https://www.landesarchiv-bw.de/plink/?f=5-482246-123) | 0 |
 | RHG198 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1830, Josef Biedermann](https://www.landesarchiv-bw.de/plink/?f=5-482246-127) | 0 |
-| RHG199 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès d’un Joseph de deux mois en mai 1833, fils de Josef Biedermann, n° 12](https://www.landesarchiv-bw.de/plink/?f=5-482248-117) | 0 |
+| RHG199 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès d’un Joseph de deux mois en mai 1833, fils de Josef Biedermann, n° 12 et décès d’Agnes Schmidt, épouse de Josef Walter, n° 5](https://www.landesarchiv-bw.de/plink/?f=5-482248-117) | 0 |
 | RHG201 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1834, les deux Georg Biedermann, et Magdalena Brüderle au n° 25 ½](https://www.landesarchiv-bw.de/plink/?f=5-482248-124) | 0 |
 | RHG202 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, baptême de Georg Biedermann le 29 juin 1836, n° 18, Anton Walter parmi les témoins](https://www.landesarchiv-bw.de/plink/?f=5-482246-154) | 0 |
 | RHG203 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1836, Georg Biedermann](https://www.landesarchiv-bw.de/plink/?f=5-482246-157) | 0 |
@@ -6063,7 +6063,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RHG243 | [Kreisarchiv Ortenaukreis • Instruments de recherche et rôle des archives communales](https://www.ortenaukreis.de/Themen/Bildung-/Kreisarchiv) | 0 |
 | RHG244 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, décès de Luise Repple, 30 juin 1859, n° 16 p. 471, en bas à droite](https://www.landesarchiv-bw.de/plink/?f=5-482250-109) | 0 |
 | RHG245 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, fin du décès de Luise Repple, p. 472](https://www.landesarchiv-bw.de/plink/?f=5-482250-110) | 0 |
-| RHG247 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, remariage de Franz Brüderle, veuf de Magdalena Linhart, avec Magdalena Huber, 6 février 1815 à onze heures](https://www.landesarchiv-bw.de/plink/?f=5-482247-9) | 0 |
+| RHG247 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, remariage de Franz Brüderle, veuf de Magdalena Linhart, avec Magdalena Huber, 6 février 1815 à onze heures et mariage de Jakob Bilian, le 13 juin](https://www.landesarchiv-bw.de/plink/?f=5-482247-9) | 0 |
 | RHG248 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Katharina Brüderle le 24 novembre 1815, p. 10 en bas à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482246-19) | 0 |
 | RHG249 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des baptêmes de 1815, Katharina Brüderle](https://www.landesarchiv-bw.de/plink/?f=5-482246-20) | 0 |
 | RHG251 | [Gustav Albiez • Das Steinkohlenbergwerk Berghaupten unter C. A. Ringwald, Badische Heimat, 1974, n° 2, p. 303 et 305](https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/22336/file/BLB_Badische_Heimat_1974_2.pdf) | 0 |
@@ -6292,6 +6292,270 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SBK1 | [Archives d’Alsace • Bouquenom, paroisse catholique, 3 E 434/1, mariages de 1657 à 1700, notice du registre](https://archives67.alsace.eu/ark:/78665/1895628) | 0 |
 | SBK2 | [Bibliothèque nationale de France • René et Chantal Burr, Les familles de Siewiller, 1680–1920, 2009, 252 pages, notice bibliographique](https://catalogue.bnf.fr/ark:/12148/cb421068597) | 0 |
 | SBK3 | [Cercle généalogique de Yutz et des Trois Frontières • Bibliothèque, familles de Siewiller et notaires de Bockenheim de 1629 à 1700](https://www.cgy3f.fr/la-bibliotheque/livres-des-familles-67-68-a-a-z.html) | 0 |
+| AMW1 | [Staatsarchiv Freiburg • Gengenbach, décès de Franziska Schirmeier, n° 138, p. 474, 28 décembre 1860](https://www.landesarchiv-bw.de/plink/?f=5-482264-412) | 0 |
+| AMW2 | [Staatsarchiv Freiburg • Gengenbach, second mariage de Georg Walter, n° 23, p. 34, 18 juillet 1861](https://www.landesarchiv-bw.de/plink/?f=5-482264-480) | 0 |
+| AMW3 | [Staatsarchiv Freiburg • Gengenbach, table des mariages, 1861](https://www.landesarchiv-bw.de/plink/?f=5-482264-487) | 0 |
+| AMW4 | [Staatsarchiv Freiburg • Gengenbach, premier mariage de 1861, comparaison du chiffre 7](https://www.landesarchiv-bw.de/plink/?f=5-482264-474) | 0 |
+| AMW5 | [Staatsarchiv Freiburg • Gengenbach, mariage du 14 novembre 1861, comparaison du chiffre 4](https://www.landesarchiv-bw.de/plink/?f=5-482264-485) | 0 |
+| AMW6 | [Staatsarchiv Freiburg • Gengenbach, décès de Georg Walter, n° 117, p. 700, 26 mai 1866](https://www.landesarchiv-bw.de/plink/?f=5-482265-314) | 0 |
+| AMW7 | [Staatsarchiv Freiburg • Gengenbach, table des décès de 1866](https://www.landesarchiv-bw.de/plink/?f=5-482265-328) | 0 |
+| AMW8 | [Staatsarchiv Freiburg • Gengenbach, décès d’un autre Georg Walter, n° 16, février 1867](https://www.landesarchiv-bw.de/plink/?f=5-482265-394) | 0 |
+| AMW10 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, inventaire et partage, Franziska Walter, B 20/1 n° 4485, 1860–1861](https://www.landesarchiv-bw.de/plink/?f=5-469668) | 0 |
+| AMW11 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, Georg Walter, B 20/1 n° 4614, 1866](https://www.landesarchiv-bw.de/plink/?f=5-468817) | 0 |
+| AMW12 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, Ottilia Walter, B 20/1 n° 4933, 1881](https://www.landesarchiv-bw.de/plink/?f=5-470683) | 0 |
+| AMW13 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, Georg Walter, B 20/1 n° 4628, 1867](https://www.landesarchiv-bw.de/plink/?f=5-468830) | 0 |
+| AMW14 | [Staatsarchiv Freiburg • Biberach, naissance de Magdalena Kälble, ligne 26, 16 juillet 1810](https://www.landesarchiv-bw.de/plink/?f=5-482251-9) | 0 |
+| AMW15 | [Staatsarchiv Freiburg • Biberach, en-tête du tableau des naissances de 1810](https://www.landesarchiv-bw.de/plink/?f=5-482251-8) | 0 |
+| AMW16 | [Staatsarchiv Freiburg • Biberach, naissance de Zezilia, n° 24, 24 septembre 1813](https://www.landesarchiv-bw.de/plink/?f=5-482251-30) | 0 |
+| AMW17 | [Staatsarchiv Freiburg • Biberach, table des baptêmes de 1813](https://www.landesarchiv-bw.de/plink/?f=5-482251-32) | 0 |
+| AMW18 | [Staatsarchiv Freiburg • Biberach, naissance de Xaver, n° 39, 14 octobre 1815](https://www.landesarchiv-bw.de/plink/?f=5-482251-40) | 0 |
+| AMW19 | [Staatsarchiv Freiburg • Biberach, table de 1815](https://www.landesarchiv-bw.de/plink/?f=5-482251-42) | 0 |
+| AMW20 | [Staatsarchiv Freiburg • Biberach, décès de Margaretha Buchholz, n° 27, p. 166, 26 juillet 1850](https://www.landesarchiv-bw.de/plink/?f=5-482254-313) | 0 |
+| AMW21 | [Staatsarchiv Freiburg • Biberach, table des décès de 1850](https://www.landesarchiv-bw.de/plink/?f=5-482254-315) | 0 |
+| AMW22 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, partage Kälble, B 20/1 n° 1278, Biberach, 1850–1851](https://www.landesarchiv-bw.de/plink/?f=5-452953) | 0 |
+| AMW23 | [Staatsarchiv Freiburg • Biberach, décès de Michael Kälble, n° 5 de février 1832](https://www.landesarchiv-bw.de/plink/?f=5-482253-124) | 0 |
+| AMW24 | [Staatsarchiv Freiburg • Biberach, début des décès de 1832](https://www.landesarchiv-bw.de/plink/?f=5-482253-122) | 0 |
+| AMW25 | [Staatsarchiv Freiburg • Biberach, table des décès de 1832](https://www.landesarchiv-bw.de/plink/?f=5-482253-128) | 0 |
+| AMW33 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, succession Franz Walter à Berghaupten, B 20/1 n° 8572, 1869–1902](https://www.landesarchiv-bw.de/plink/?f=5-483667) | 0 |
+| AMW34 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, Joseph Walter à Berghaupten, B 20/1 n° 2401, 1852–1853](https://www.landesarchiv-bw.de/plink/?f=5-461213) | 0 |
+| AMW35 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, Gertrud Walter à Berghaupten, B 20/1 n° 2405, 1853](https://www.landesarchiv-bw.de/plink/?f=5-461217) | 0 |
+| AMW36 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, contrat de Georg Geppert et Carolina Brüderle, B 20/1 n° 2917, 1899](https://www.landesarchiv-bw.de/plink/?f=5-464300) | 0 |
+| AMW37 | [Filae • Baptêmes et autres mentions, enfants Kälble avec les critères Michael et Buchholz](https://www.filae.com/search?ln=K*lble&ffn=Mich*&mln=Buchhol*&sy=1790&ey=1820) | 0 |
+| AMW38 | [Filae • Othilia Kaelble, recherche avec les noms du père et de la mère en 1808](https://www.filae.com/search?ln=K*lble&fn=Othilia&ffn=Mich*&mln=Buchhol*&sy=1808&ey=1808) | 0 |
+| AMW39 | [Filae • Mariage de 1861, recherche sur Ottilia Kälble avec Georg Walter](https://www.filae.com/search?ln=K*lble&fn=Ottilia&pln=Walter&pfn=Georg&sy=1861&ey=1861&yf=5) | 0 |
+| AMW40 | [Filae • Georg Walter en 1861, parents Joseph et Geppert, épouse Kälble](https://www.filae.com/search?ln=Walter&fn=Georg&pln=K*lble&ffn=Jos*&mln=G*ppert&sy=1861&ey=1861&yf=5) | 0 |
+| AMW41 | [Filae • Mariages Michael Kolble ou Kaelble et Margaretha Buchholz, 1785 à 1810](https://www.filae.com/search?ln=K*lble&fn=Mich*&pln=Buchhol*&pfn=Marg*&sy=1785&ey=1810&yf=5) | 0 |
+| AMW42 | [Filae • Augustin Wussler, filtre sur le nom maternel Bauer en 1837](https://www.filae.com/search?ln=W*ler&fn=Aug*&pln=B*er&ffn=Mich*&mfn=Ther*&mln=Bauer&sy=1837&ey=1837) | 0 |
+| AMW43 | [Filae • Même mariage, contre-épreuve avec le nom Braun](https://www.filae.com/search?ln=W*ler&fn=Aug*&pln=B*er&ffn=Mich*&mfn=Ther*&mln=Braun&sy=1837&ey=1837) | 0 |
+| AMW44 | [Filae • Theresia Bauer, épouse Wussler, mentions dans les registres de Bade](https://www.filae.com/search?ln=Bauer&fn=Ther*&pln=W*ler&pfn=Mich*&sy=1800&ey=1868) | 0 |
+| AMW45 | [Filae • Enfants Wussler sous les critères Michael et Theresia Bauer](https://www.filae.com/search?ln=W*ler&ffn=Mich*&mfn=Ther*&mln=Bauer&sy=1800&ey=1870) | 0 |
+| AMW46 | [Filae • Andreas Wussler et Franziska Zapf, mariage en 1836](https://www.filae.com/search?ln=W*ler&fn=Andr*&pln=Z*pf&sy=1836&ey=1836&yf=5) | 0 |
+| AMW47 | [Staatsarchiv Freiburg • Gengenbach, naissance de Franziska Wüßler à Ohlsbach, n° 204, p. 381, 4 novembre 1839](https://www.landesarchiv-bw.de/plink/?f=5-482257-365) | 0 |
+| AMW49 | [Staatsarchiv Freiburg • Gengenbach, acte de Carl Ludwig du 4 septembre 1839, comparaison des jours](https://www.landesarchiv-bw.de/plink/?f=5-482257-359) | 0 |
+| AMW50 | [Staatsarchiv Freiburg • Gengenbach, n° 205 de novembre 1839, comparaison de la date de signature](https://www.landesarchiv-bw.de/plink/?f=5-482257-366) | 0 |
+| AMW53 | [Staatsarchiv Freiburg • Gengenbach, décès de Franziska Wüßler, n° 145, p. 473, 9 décembre 1839](https://www.landesarchiv-bw.de/plink/?f=5-482260-296) | 0 |
+| AMW54 | [Staatsarchiv Freiburg • Gengenbach, table des décès de 1839](https://www.landesarchiv-bw.de/plink/?f=5-482260-301) | 0 |
+| AMW55 | [Staatsarchiv Freiburg • Gengenbach, une autre Theresia, décès de 1839](https://www.landesarchiv-bw.de/plink/?f=5-482260-273) | 0 |
+| AMW56 | [Staatsarchiv Freiburg • Gengenbach, naissance de Carolina Wüßler, n° 148, p. 446, 17 septembre 1840](https://www.landesarchiv-bw.de/plink/?f=5-482261-32) | 0 |
+| AMW57 | [Staatsarchiv Freiburg • Gengenbach, table des naissances de 1840](https://www.landesarchiv-bw.de/plink/?f=5-482261-48) | 0 |
+| AMW58 | [Staatsarchiv Freiburg • Gengenbach, décès de Carolina, n° 115, p. 517, septembre 1840](https://www.landesarchiv-bw.de/plink/?f=5-482261-83) | 0 |
+| AMW59 | [Staatsarchiv Freiburg • Gengenbach, table des décès de 1840](https://www.landesarchiv-bw.de/plink/?f=5-482261-97) | 0 |
+| AMW60 | [Staatsarchiv Freiburg • Gengenbach, Euphrosina Wüßler à Ohlsbach, n° 16, p. 553, janvier 1842](https://www.landesarchiv-bw.de/plink/?f=5-482261-203) | 0 |
+| AMW61 | [Staatsarchiv Freiburg • Gengenbach, table des baptêmes de 1842](https://www.landesarchiv-bw.de/plink/?f=5-482261-231) | 0 |
+| AMW62 | [Staatsarchiv Freiburg • Gengenbach, décès d’Euphrosina, n° 48, p. 36, 19 mars 1842](https://www.landesarchiv-bw.de/plink/?f=5-482261-256) | 0 |
+| AMW64 | [Staatsarchiv Freiburg • Berghaupten, mariage Wüßler et Huber, 18 février 1834, n° 2](https://www.landesarchiv-bw.de/plink/?f=5-482247-55) | 0 |
+| AMW65 | [Staatsarchiv Freiburg • Berghaupten, table des mariages de 1834](https://www.landesarchiv-bw.de/plink/?f=5-482247-58) | 0 |
+| AMW66 | [Staatsarchiv Freiburg • Gengenbach, renvoi au mariage Wüßler et Huber en 1834, n° 5 p. 4](https://www.landesarchiv-bw.de/plink/?f=5-482258-284) | 0 |
+| AMW67 | [Staatsarchiv Freiburg • Gengenbach, table des mariages de 1834](https://www.landesarchiv-bw.de/plink/?f=5-482258-295) | 0 |
+| AMW68 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, Ohlsbach, décès de Theresia Bauer, n° 119, p. 36, 2 août 1836](https://www.landesarchiv-bw.de/plink/?f=5-482260-202) | 0 |
+| AMW69 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, table de 1836, Bauer Theresia, renvoi à la page 36](https://www.landesarchiv-bw.de/plink/?f=5-482260-215) | 0 |
+| AMW70 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, Ohlsbach, mariage de Benedict Wüßler et Zezilia Ficht, n° 4, p. 4, février 1836](https://www.landesarchiv-bw.de/plink/?f=5-482258-314) | 0 |
+| AMW71 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, table des mariages de 1836, lettre H, homonymes à distinguer](https://www.landesarchiv-bw.de/plink/?f=5-482258-326) | 0 |
+| AMW72 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, décès de Franziska Brüderle, n° 31, p. 306, 3 novembre 1844](https://www.landesarchiv-bw.de/plink/?f=5-482249-132) | 0 |
+| AMW74 | [Filae • Mariage de Benedict Wussler, critères Michael et Bauer, 1836](https://www.filae.com/search?ln=W*ler&fn=Ben*&ffn=Mich*&mln=Bauer&sy=1836&ey=1836&yf=5) | 0 |
+| AMW75 | [Filae • Baptême d’Augustinus Wusler avec les prénoms Michael et Theresia, nom maternel Bauer, 1805](https://www.filae.com/search?ln=W*ler&ffn=Mich*&mln=Bauer&mfn=Ther*&sy=1785&ey=1818) | 0 |
+| AMW76 | [Geneal-Forum • Bettina, extrait du livre de Schwarzenholz, famille 1404 et renvoi 1402.3, 18 août 2024](https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?p=127997#p127997) | 0 |
+| AMW77 | [VFH Saarlouis • Püttlingen et Altenkessel, index, entrée Barbara Mohr, p. 434](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=434) | 0 |
+| AMW78 | [VFH Saarlouis • Johann Paech et les autres Paech, p. 478](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=478) | 0 |
+| AMW80 | [VFH Saarlouis • Mathias Schönecker, p. 590](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=590) | 0 |
+| AMW81 | [Stadtarchiv Saarbrücken • Neudorf et Altenkessel, rattachement à Püttlingen en 1883](https://scopearchiv.saarbruecken.de/detail.aspx?ID=399958) | 0 |
+| AMW82 | [Stadtarchiv Saarbrücken • Tables de naissance du centre jusqu’en 1900](https://scopearchiv.saarbruecken.de/detail.aspx?ID=399965) | 0 |
+| AMW83 | [SULB • Saarbrücker Kreisblatt, n° 45 du 7 novembre 1910, première page](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/227/) | 2 |
+| AMW84 | [SULB • Saarbrücker Kreisblatt du 7 novembre 1910, p. 225, colonne 3, bien de Jakob Mohr et Anna Weiß](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/229/) | 3 |
+| AMW86 | [SULB • Saarbrücker Kreisblatt, n° 48 du 28 novembre 1910, première page](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/239/) | 2 |
+| AMW87 | [SULB • Seconde parution, avis Mohr et Weiß du 28 novembre 1910, colonne 3](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/241/) | 2 |
+| AMW88 | [SULB • Suite de l’avis et rendez-vous fixé au 15 décembre à Pflugscheidt](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/242/) | 2 |
+| AMW89 | [SULB • Annuaire de 1927, p. 264, les habitants de Güchenbach en B](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/282/) | 0 |
+| AMW90 | [SULB • Annuaire de 1927, p. 268, Johann et Peter Leidinger](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/286/) | 0 |
+| AMW91 | [SULB • Saar-Freund, 13ᵉ année, n° 3, Berlin, 1ᵉʳ février 1932](https://digital.sulb.uni-saarland.de/viewer/image/1902516699_1932/41/) | 2 |
+| AMW92 | [SULB • Noces d’or de Jakob Mohr et de son épouse, Saar-Freund, 1ᵉʳ février 1932, p. 45, 2ᵉ colonne](https://digital.sulb.uni-saarland.de/viewer/image/1902516699_1932/55/) | 3 |
+| AMW93 | [Archives diplomatiques • Biens allemands en Alsace-Lorraine, 7BIP, fichiers des demandeurs et créanciers, p. 6](https://archivesdiplomatiques.diplomatie.gouv.fr/media/0356ce45-d06f-48c2-a1c8-3f4d482bc05b.pdf#page=6) | 2 |
+| AMW94 | [CompGen • Liste des pertes du 12 décembre 1918, p. 28229, troisième colonne, Franz Mohr](https://files.genealogy.net/verlustlisten/28229.jpeg) | 0 |
+| AMW95 | [CompGen • Franz Mohr à Pflugscheid, liste prussienne n° 1315, livraison 2250](https://des.genealogy.net/search/show/9309948) | 0 |
+| AMW96 | [CompGen • Adam Bellmann à Güchenbach en 1927, p. 264](https://des.genealogy.net/search/show/26696757) | 0 |
+| AMW97 | [CompGen • Eduard Blaß à Güchenbach en 1927, p. 264](https://des.genealogy.net/search/show/26695276) | 0 |
+| AMW98 | [CompGen • Johann Leidinger à Güchenbach, p. 268](https://des.genealogy.net/search/show/26701643) | 0 |
+| AMW99 | [CompGen • Peter Leidinger à Güchenbach, p. 268](https://des.genealogy.net/search/show/26701647) | 0 |
+| AMW101 | [Stadtarchiv Saarbrücken • Saarbrücker Zeitung, ZS 145, périodes conservées](https://scopearchiv.saarbruecken.de/detail.aspx?ID=211532) | 0 |
+| AMW102 | [Ville de Sarrebruck • Décès de 1957, n° 516, Anna Maria Mohr née Weinz](https://scopearchiv.saarbruecken.de/Dateien/69/D349958.pdf#page=49) | 0 |
+| AMW103 | [Ville de Sarrebruck • Mariages de 1921 à 1940, vue 329, n° 49 de 1930, Mohr et Weinz](https://scopearchiv.saarbruecken.de/Dateien/69/D349899.pdf#page=329) | 0 |
+| AMW104 | [Limédia • Metzer freies Journal, 5 juin 1934, p. 8, Merlebach, les frères François et Jean](https://kiosque.limedia.fr/ark:/79345/dkz600v6r7nq1wnb/p8.item.r=Brouck) | 0 |
+| AMW105 | [Limédia • Metzer freies Journal, 22 juillet 1934, p. 6, 5ᵉ colonne, 25 ans et 29 ans](https://kiosque.limedia.fr/ark:/79345/dg83bnl0lh85pfv9/p6.item.r=Leidinger) | 0 |
+| AMW106 | [Jean-Claude Farcy • Guide des archives judiciaires, Sarreguemines, jugements du tribunal](https://criminocorpus.org/media/filer_public/61/7e/617e883f-946f-41e8-99e4-9558a6876940/farcy_guide_des_archives_judiciaires.pdf#page=634) | 0 |
+| AMW107 | [Limédia • Le Lorrain du 12 août 1938, p. 6, première colonne, la médaille de Rose](https://kiosque.limedia.fr/ark:/79345/drhsbbq6t443mb7v/p6.item.r=Levdinger) | 2 |
+| AMW108 | [Limédia • Metzer freies Journal, état civil de Moyeuvre-Grande, 22 mars 1929, p. 4, 6ᵉ colonne](https://kiosque.limedia.fr/ark:/79345/dpqcqlz9lmdbftpb/p4.item.r=Leidinger) | 0 |
+| AMW109 | [Limédia • Metzer freies Journal, état civil de Moyeuvre-Grande, 13 août 1929, p. 4, 6ᵉ colonne](https://kiosque.limedia.fr/ark:/79345/dfd36mhmp91j7qhj/p4.item.r=Leidinger) | 0 |
+| AMW111 | [Limédia • Le Messin, vendredi 11 mars 1927, p. 4, Stiring-Wendel, Jean Leydinger au puits Simon](https://kiosque.limedia.fr/ark:/79345/dqxntngthb8kh8q1/p4.item.r=Kerbach) | 0 |
+| AMW112 | [Geneanet • olivounette, transcription du recensement de Saint-Ail de 1911, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/87151) | 0 |
+| AMW113 | [Geneanet • olivounette, recensement de Saint-Ail, section de Habonville, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/87151?page=13) | 0 |
+| AMW114 | [Geneanet • olivounette, Saint-Ail, Léon et Lucien Bailly, mineurs originaires de Roncourt, CC BY-NC-SA 2.0](https://www.geneanet.org/releves-collaboratifs/view/87151?page=2) | 0 |
+| AMW115 | [AD Meurthe-et-Moselle • Recensements de Saint-Ail, 6 M 33/468](https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/06_M_33_export.pdf#page=36) | 0 |
+| AMW117 | [AD Meurthe-et-Moselle • Batilly, greffe, 2 E 50 6 et 2 E 50 TD 2](https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/2_E_greffe.pdf#page=32) | 0 |
+| AMW119 | [Cercle généalogique du pays de Briey • Saint-Ail, index de 1681 à 1933](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=b53b3a3d6ab90055268229151c9bde11) | 0 |
+| AMW120 | [Cercle généalogique du pays de Briey • Batilly, index de 1708 à 1932](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=6512bd43d9caa0112c990b0a82652dca) | 0 |
+| AMW121 | [Cercle généalogique du pays de Briey • Jouaville, index de 1723 à 1933](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=6364d3f0f495b0329dcf8d3b5c6e0b01) | 0 |
+| AMW122 | [Cercle généalogique du pays de Briey • Moineville, index de 1773 à 1934](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=17e62166fc858043a4d1bc0e1742c08b) | 0 |
+| AMW123 | [Cercle généalogique du pays de Briey • Moutiers, index de 1755 à 1934](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=d9d4f495e875a04675a1a4a6e1b9770f) | 0 |
+| AMW124 | [Cercle généalogique du pays de Briey • Saint-Marcel, index de 1687 à 1942](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=72b32a1f754ba0579b3695e0cb6cde7f) | 0 |
+| AMW125 | [Cercle généalogique du pays de Briey • Valleroy, index de 1670 à 1934](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=ea5d2f1c4608206407d3aa3d998e5135) | 0 |
+| AMW128 | [Grohmann • 1999, p. 174, note 46, registre des expulsions de Moselle, 304 M 220](https://www.storre.stir.ac.uk/bitstream/1893/3540/4/Grohmann%20%281999%29%20-%20The%20problems%20of%20integrating%20annexed%20Lorraine%20into%20France%201918-1925.pdf#page=188) | 2 |
+| AMW131 | [SULB • Rapport administratif de Sarrebruck, p. 63, aide aux Sarrois d’Alsace-Lorraine](https://digital.sulb.uni-saarland.de/viewer/image/183759029X_1925/65/) | 0 |
+| AMW132 | [SULB • Annuaire de 1927, associations de Völklingen](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/357/) | 0 |
+| AMW133 | [Limédia • Les époux Mohr, libraires à Sarrebourg, 27 août 1919, p. 3](https://kiosque.limedia.fr/ark:/79345/dpq3hscl447rsvk4/p3.item.r=Mohr) | 0 |
+| AMW134 | [Limédia • La maison d’édition de Strasbourg, 10 mars 1920, p. 4](https://kiosque.limedia.fr/ark:/79345/d1lfjsxl0bqh0wjk/p4.item.r=Mohr) | 0 |
+| AMW135 | [Limédia • Metzer freies Journal, évacuation des mineurs de Merlebach, 14 novembre 1939, p. 3](https://kiosque.limedia.fr/ark:/79345/dfd8hvzlh46jjlc5/p3.item.r=Merlebach) | 2 |
+| AMW136 | [Limédia • Metzer freies Journal, services de renseignements, 15 octobre 1939, p. 3](https://kiosque.limedia.fr/ark:/79345/d0j42czcswhzzcdq/p3.item.r=Loire) | 2 |
+| AMW137 | [Limédia • Plan prévisionnel de septembre, 19 septembre 1939, p. 3](https://kiosque.limedia.fr/ark:/79345/d9bmbrm1l13kbnb3/p3.item.r=Thollet) | 0 |
+| AMW138 | [Vienne • Répertoire des sources, 76 W 193 et 22 W 407, p. 310](https://sup.sorbonne-universite.fr/commerce-file/6962/download#page=54) | 0 |
+| AMW139 | [Vienne • Répertoire des sources, 4 M 1207, états des réfugiés, p. 309](https://sup.sorbonne-universite.fr/commerce-file/6962/download#page=53) | 0 |
+| AMW140 | [Limédia • Le Lorrain, correspondance avec les évacués, 4 octobre 1939, p. 4](https://kiosque.limedia.fr/ark:/79345/df8t7gfs472gz2mn/p4.item.r=Merlebach) | 0 |
+| AMW144 | [Limédia • Metzer freies Journal, enseignants de Merlebach à Civray et Joussé, 31 octobre 1939, p. 3](https://kiosque.limedia.fr/ark:/79345/dph5gqxspcl7zzdw/p3.item.r=Merlebach) | 0 |
+| AMW146 | [Archives municipales de Saint-Étienne • Catalogue des fonds](https://archives.saint-etienne.fr/recherches-et-consultation-1/recherche-documentaire/ensemble-des-fonds) | 0 |
+| AMW147 | [AD Pas-de-Calais • Réfugiés et recensement, M 5619, p. 12](https://www.archivespasdecalais.fr/download/file/32818?key=FrVUs7mP0rNPVowSW1i68g%3D%3D#page=12) | 0 |
+| AMW148 | [AD Pas-de-Calais • Retour et changement de résidence, 1 W 485, p. 38](https://www.archivespasdecalais.fr/download/file/32818?key=FrVUs7mP0rNPVowSW1i68g%3D%3D#page=38) | 0 |
+| AMW149 | [Limédia • Metzer freies Journal, la permanence de La Ricamarie, 22 février 1940, p. 3](https://kiosque.limedia.fr/ark:/79345/dd270klx49f47fd8/p3.item.r=Loire) | 0 |
+| AMW150 | [Limédia • Metzer freies Journal, les mineurs lorrains dans la Loire, 31 mars 1940, p. 3](https://kiosque.limedia.fr/ark:/79345/d72jtsj1cchw4l34/p3.item.r=Bergarbeiter) | 0 |
+| AMW151 | [Limédia • Metzer freies Journal, appel du syndicat des mineurs, 1ᵉʳ février 1940, p. 3](https://kiosque.limedia.fr/ark:/79345/d8n8zgg358hqs32r/p3.item.r=Bergleute) | 0 |
+| AMW152 | [BLB • Der Ortenauer Bote, supplément du 1ᵉʳ août 1862, n° 61](https://digital.blb-karlsruhe.de/download/pdf/6017273.pdf#page=2) | 0 |
+| AMW153 | [BLB • Berghaupten, Pfandbuch I, p. 189, Anton Walter et Barbara Brüderle, p. 579](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868474) | 0 |
+| AMW154 | [BLB • Détail de la créance de 150 florins du 25 mars 1822](https://digital.blb-karlsruhe.de/i3f/v20/5868474/113,687,2035,1617/full/0/default.jpg) | 0 |
+| AMW155 | [BLB • Berghaupten, Kaufbuch I, p. 192, Johann Benz et Anton Walter, p. 581](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868476) | 0 |
+| AMW156 | [BLB • Berghaupten, Pfandbuch I, tutelles de 1818 et 1820, p. 578](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868473) | 0 |
+| AMW157 | [BLB • Détail des tutelles Brüderle, juillet et août 1820](https://digital.blb-karlsruhe.de/i3f/v20/5868473/705,1741,2002,1209/full/0/default.jpg) | 0 |
+| AMW158 | [BLB • Mathias Walter et Franz Karl Brüderle, 4 avril 1818](https://digital.blb-karlsruhe.de/i3f/v20/5868473/733,916,1936,939/full/0/default.jpg) | 0 |
+| AMW160 | [BLB • Berghaupten, Kaufbuch I, p. 75, Joseph Zapf et Johann Brüderle, p. 580](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868475) | 0 |
+| AMW161 | [BLB • Michael Brüderle et Maria Anna Zapf, 8 novembre 1825](https://digital.blb-karlsruhe.de/i3f/v20/5868476/222,1370,2007,925/full/0/default.jpg) | 0 |
+| AMW162 | [BLB • Der Ortenauer Bote, succession Lienhard, 20 février 1852, p. 141](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5860012) | 0 |
+| AMW163 | [BLB • Der Ortenauer Bote, terres de Heiligenreute et du Fuchsbühl, 20 février 1852, p. 142](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5860013) | 0 |
+| AMW164 | [BLB • Der Ortenauer Bote, Franz Karl Brüderle à Berghaupten, 4 août 1863, vue 8](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5873867) | 0 |
+| AMW165 | [BLB • Annonce de l’armoire en noyer, 4 août 1863](https://digital.blb-karlsruhe.de/i3f/v20/5873867/434,1885,1499,580/full/0/default.jpg) | 0 |
+| AMW166 | [Staatsarchiv Freiburg • Berghaupten, baptême de Franz Karl Brüderle, n° 28 de 1840](https://www.landesarchiv-bw.de/plink/?f=5-482249-16) | 0 |
+| AMW167 | [Staatsarchiv Freiburg • Berghaupten, table des baptêmes de 1840](https://www.landesarchiv-bw.de/plink/?f=5-482249-13) | 0 |
+| AMW168 | [AD Moselle • Téterchen, baptême de Marie Schneider, 1ᵉʳ juin 1715, 670ED1E1, vue 34](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/34) | 3 |
+| AMW169 | [AD Moselle • Téterchen, baptême de Stephanus Schneider, 24 octobre 1719, 670ED1E1, vue 40](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/40) | 3 |
+| AMW170 | [AD Moselle • Téterchen, mariage de Barbe Eblinger, 1750, 670ED1E3, vue 59](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/59) | 1 |
+| AMW172 | [Geneanet • Annie Korzen, Marguerite Schneider et sa famille à Téterchen](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=1&p=marguerite) | 3 |
+| AMW173 | [Geneanet • Annie Korzen, Stéphane Schneider et Anne Welter](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=stephane) | 2 |
+| AMW174 | [Geneanet • Annie Korzen, Simon Schneider](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=3&p=simon) | 2 |
+| AMW175 | [Geneanet • Annie Korzen, Marie Schneider de Téterchen](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=marie) | 0 |
+| AMW176 | [Geneanet • Annie Korzen, François Schneider, sergent puis journalier](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=francois) | 1 |
+| AMW177 | [Geneanet • Annie Korzen, Mathieu Schneider, 1725](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=mathieu) | 1 |
+| AMW178 | [AD Moselle • Téterchen, 670ED1E2, vue 5](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/5) | 1 |
+| AMW179 | [AD Moselle • Téterchen, 670ED1E2, vue 6](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/6) | 1 |
+| AMW180 | [Geneanet • Annie Korzen, Anne Marie Eblinger](https://gw.geneanet.org/anniekorzen?lang=en&n=eblinger&p=anne+marie) | 1 |
+| AMW181 | [Geneanet • Annie Korzen, Pierre Schneider](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=pierre) | 1 |
+| AMW182 | [Geneanet • Annie Korzen, Anne Leidinger de Téterchen, 1746](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=anne) | 0 |
+| AMW183 | [Geneanet • Annie Korzen, Jean Pierre Leidinger de Téterchen, 1748](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=jean+pierre) | 0 |
+| AMW184 | [Geneanet • Annie Korzen, François Leidinger de Téterchen, 1752](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=francois) | 0 |
+| AMW185 | [AD Moselle • Téterchen, baptême de Simon Bettinger, novembre 1741, 670ED1E3, vue 10](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/10) | 3 |
+| AMW186 | [Geneanet • Annie Korzen, Suzanne Leidinger et Nicolas Bettinger](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&oc=1&p=suzanne) | 3 |
+| AMW187 | [Geneanet • Annie Korzen, Pierre Leidinger à Téterchen](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=pierre) | 2 |
+| AMW188 | [Geneanet • Annie Korzen, Simon Leidinger à Téterchen](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=simon+etienne) | 3 |
+| AMW189 | [Geneanet • Annie Korzen, Simon Bettinger à Téterchen](https://gw.geneanet.org/anniekorzen?lang=en&n=bettinger&p=simon) | 1 |
+| AMW190 | [AD Moselle • Téterchen, baptême des jumelles Crauser, 27 octobre 1702, 670ED1E1, vue 15](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/15) | 3 |
+| AMW191 | [AD Moselle • Téterchen, baptême de Suzanne Crauser, 21 mars 1704, 670ED1E1, vue 17](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/17) | 3 |
+| AMW192 | [AD Moselle • Téterchen, baptême de Simon Crauser, 10 décembre 1705, 670ED1E1, vue 19](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/19) | 3 |
+| AMW193 | [AD Moselle • Téterchen, Anne Marie Eblinger, marraine à Noël 1717, et Pierre Schneider, parrain en 1718, 670ED1E1, vue 38](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/38) | 4 |
+| AMW194 | [AD Moselle • Téterchen, une Madeleine Bonnel marraine le 27 octobre 1699, 670ED1E1, vue 13](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/13) | 1 |
+| AMW195 | [Geneanet • Monique Miniconi, André Leidinger de Holling](https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=andre) | 3 |
+| AMW197 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Maria Anna Wüßler à Ohlsbach, n° 117 p. 221, 8 juin 1837](https://www.landesarchiv-bw.de/plink/?f=5-482257-272) | 0 |
+| AMW199 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, Ohlsbach, décès de Cäcilia Ficht le 8 avril 1864, n° 44, p. 619](https://www.landesarchiv-bw.de/plink/?f=5-482265-151) | 0 |
+| AMW200 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1, Zäzilia Wußler, n° 7416, Ohlsbach, 1864](https://www.landesarchiv-bw.de/plink/?f=5-480264) | 0 |
+| AMW201 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1, Benedict Wußler, n° 7595, Ohlsbach, 1881–1911](https://www.landesarchiv-bw.de/plink/?f=5-480518) | 0 |
+| AMW202 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1, Bernhard Ficht et Ursula Faller, n° 1847, 1851](https://www.landesarchiv-bw.de/plink/?f=5-456775) | 0 |
+| AMW203 | [Geneanet • Hubert Betting, Anne Marie Eblinger et Pierre Schneider](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=anne+marie) | 3 |
+| AMW204 | [Geneanet • Hubert Betting, Pierre Schneider, maréchal-ferrant à Téterchen](https://gw.geneanet.org/hbetting?lang=en&n=schneider&oc=34&p=pierre) | 3 |
+| AMW205 | [Geneanet • Hubert Betting, Jean Adam Eblinger](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=jean+adam) | 2 |
+| AMW206 | [Geneanet • Hubert Betting, Barbe Mayer](https://gw.geneanet.org/hbetting?lang=en&n=mayer&oc=7&p=barbe) | 2 |
+| AMW207 | [AD Moselle • Téterchen, Simon Leidinger, parrain de Simon Bernard, 3 mai 1744, 670ED1E3, vue 15](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/15) | 3 |
+| AMW208 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Ohlsbach, naissance et baptême de Cäcilia Ficht, n° 143, 1810](https://www.landesarchiv-bw.de/plink/?f=5-482256-34) | 0 |
+| AMW209 | [AD Moselle • Téterchen, François Schneider parrain en mars 1750, 670ED1E3, vue 61](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/61) | 1 |
+| AMW210 | [AD Moselle • Téterchen, Jean Schneider, oncle et tuteur, février 1752, 670ED1E3, vue 80](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/80) | 1 |
+| AMW211 | [AD Moselle • Téterchen, deux maréchaux-ferrants de la famille Schneider, été 1753, 670ED1E3, vue 91](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/91) | 1 |
+| AMW212 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1, Ohlsbach, Augustin Wußler, n° 7345, 1860](https://www.landesarchiv-bw.de/plink/?f=5-462064) | 0 |
+| AMW213 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1, Ohlsbach, Ursula Wußler, n° 7320, 1858](https://www.landesarchiv-bw.de/plink/?f=5-462047) | 0 |
+| AMW214 | [Geneanet • Jean-Marc Jantzen, Jacques Eblinger, décembre 1717](https://gw.geneanet.org/jjantzen?lang=en&n=eblinger&p=jacques) | 0 |
+| AMW215 | [Geneanet • Jean-Marc Jantzen, Anne Marie Versio](https://gw.geneanet.org/jjantzen?lang=en&n=versio&p=anne+marie) | 0 |
+| AMW216 | [AD Moselle • Téterchen, baptême d’Anne Marguerite Houver le 22 juin 1754, 670ED1E3, vue 100](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/100) | 0 |
+| AMW217 | [Geneanet • Hubert Betting, Jean Schneider, père proposé pour Pierre](https://gw.geneanet.org/hbetting?lang=en&n=schneider&oc=61&p=jean) | 1 |
+| AMW218 | [Geneanet • Hubert Betting, Anne Gange, mère proposée pour Pierre](https://gw.geneanet.org/hbetting?lang=en&n=gange&p=anne) | 1 |
+| AMW219 | [AD Moselle • Téterchen, décès d’Anne Schneider, 8 février 1755, 670ED1E3, vue 107](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/107) | 0 |
+| AMW220 | [Filae • Baptêmes allemands, critères Brüderle, Joannis et Billian, 1750–1810](https://www.filae.com/search?ln=Br*derle&ffn=Joannis&mln=Billian&sy=1750&ey=1810) | 0 |
+| AMW221 | [Filae • Baptêmes, critères Joannis et Ursula Billian, 1785–1810](https://www.filae.com/search?ln=Br*derle&ffn=Joannis&mln=Billian&mfn=Ursul*&sy=1785&ey=1810) | 0 |
+| AMW222 | [Filae • Occurrences maternelles d’Ursula ou Maria Ursula Billian, conjoint Brüderle](https://www.filae.com/search?ln=Billian&fn=*rsul*&pln=Br*derle&sy=1750&ey=1810) | 0 |
+| AMW223 | [Filae • Recherche du baptême de Barbara avec les noms Brüderle et Billian](https://www.filae.com/search?ln=Br*derle&fn=Barb*&ffn=Joan*&mln=Bill*&sy=1782&ey=1815) | 0 |
+| AMW224 | [Filae • Cæcilia et Caecilia Ficht en 1810, critères Martin et Magdalena](https://www.filae.com/search?ln=F*cht&ffn=Mart*&mfn=Magdal*&sy=1800&ey=1820) | 0 |
+| AMW225 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, Maria Anna, fille de Michael Bilian, janvier 1814, n° 1](https://www.landesarchiv-bw.de/plink/?f=5-482246-10) | 0 |
+| AMW226 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, remariage de Michael Bilian, tailleur, 1820](https://www.landesarchiv-bw.de/plink/?f=5-482247-24) | 0 |
+| AMW228 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, Ohlsbach, Benedikt Wüßler fils, n° 52 p. 485, 3 mars 1841](https://www.landesarchiv-bw.de/plink/?f=5-482261-107) | 0 |
+| AMW229 | [AD Moselle • Téterchen, Pierre Schneider au baptême de Marie, février 1721, 670ED1E1, vue 43](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/43) | 1 |
+| AMW230 | [AD Moselle • Téterchen, parrain d’Anne Marguerite, mars 1722, 670ED1E1, vue 44](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/44) | 1 |
+| AMW231 | [AD Moselle • Téterchen, mariage Crauser et Schoumacher, 4 février 1723, 670ED1E1, vue 53](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/53) | 1 |
+| AMW232 | [AD Moselle • Téterchen, baptême de Catherine Eblinger, 22 janvier 1723, 670ED1E2, vue 3](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/3) | 0 |
+| AMW233 | [AD Moselle • Téterchen, Jean Schneider et Barbe Eblinger aux baptêmes de 1744, 670ED1E3, vue 16](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/16) | 0 |
+| AMW234 | [AD Moselle • Téterchen, seconde inscription en 1744, 670ED1E3, vue 17](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/17) | 0 |
+| AMW235 | [AD Moselle • Téterchen, Claude Schneider, février 1754, 670ED1E3, vue 98](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/98) | 0 |
+| AMW236 | [Geneanet • Annie Korzen, Anne Welter](https://gw.geneanet.org/anniekorzen?lang=en&n=welter&p=anne) | 0 |
+| AMW237 | [Geneanet • Annie Korzen, Catherine Schneider de Téterchen](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=2&p=catherine) | 0 |
+| AMW238 | [Geneanet • Annie Korzen, Anne Schneider de Téterchen](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=3&p=anne) | 0 |
+| AMW239 | [Geneanet • Annie Korzen, Élisabeth Crauser et ses frères et sœurs](https://gw.geneanet.org/anniekorzen?lang=en&n=crauser&oc=2&p=elisabeth) | 0 |
+| AMW240 | [Geneanet • Annie Korzen, Suzanne Crauser en mars 1704](https://gw.geneanet.org/anniekorzen?lang=en&n=crauser&oc=1&p=suzanne) | 0 |
+| AMW241 | [Geneanet • Annie Korzen, Simon Crauser de Téterchen](https://gw.geneanet.org/anniekorzen?lang=en&n=crauser&oc=5&p=simon) | 0 |
+| AMW242 | [AD Moselle • Téterchen, André Crauser parrain en janvier 1696, 670ED1E1, vue 11](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/11) | 0 |
+| AMW243 | [AD Moselle • Téterchen, André et Barbe en septembre 1694, 670ED1E1, vue 10](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/10) | 0 |
+| AMW244 | [AD Moselle • Téterchen, une Madeleine Bonnel en mars 1710, 670ED1E1, vue 25](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/25) | 0 |
+| AMW245 | [Geneanet • Monique Miniconi, Albert Leidinger](https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=albert) | 0 |
+| AMW246 | [Geneanet • Monique Miniconi, Catherine Pope à Holling](https://gw.geneanet.org/m1531?lang=fr&n=pope&oc=2&p=catherine) | 0 |
+| AMW247 | [Geneanet • Baptêmes allemands, entrées Joannis Brüderle à Berghaupten](https://de.geneanet.org/fonds/individus/?go=1&nom=BRUDERLE&prenom=Joannis&size=50) | 0 |
+| AMW248 | [Geneanet • Joannis Brüderle et Maria Ursula Billian, notice 14094380](https://de.geneanet.org/cercles/view/colgnecm1473000/14094380) | 0 |
+| AMW249 | [Geneanet • Joannis Brüderle et Ursula Billian, notice 14085428](https://de.geneanet.org/cercles/view/colgnecm1473000/14085428) | 0 |
+| AMW250 | [Geneanet • Joannis Brüderle et Ursula Billian, notice 14083975](https://de.geneanet.org/cercles/view/colgnecm1473000/14083975) | 0 |
+| AMW251 | [BLB • Karlsruher Zeitung, 24 octobre 1867, avis foncier de Berghaupten](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1647943) | 0 |
+| AMW252 | [BLB • Michael Billian, tailleur, livre foncier II, p. 206, 27 janvier 1827](https://digital.blb-karlsruhe.de/i3f/v20/1647943/989,3892,1647,515/full/0/default.jpg) | 0 |
+| AMW253 | [BLB • Les héritiers de Michael Billian, livre foncier III, p. 27, 13 août 1833](https://digital.blb-karlsruhe.de/i3f/v20/1647943/2556,3203,1718,424/full/0/default.jpg) | 0 |
+| AMW255 | [BLB • Créance de Franziska Brüderle, registre foncier de Reichenbach, p. 251](https://digital.blb-karlsruhe.de/i3f/v20/5868595/719,2580,2026,348/full/0/default.jpg) | 0 |
+| AMW259 | [Staatsarchiv Freiburg • Berghaupten, table des naissances de 1814](https://www.landesarchiv-bw.de/plink/?f=5-482246-13) | 0 |
+| AMW260 | [Staatsarchiv Freiburg • Berghaupten, décès de Walburga Hilberer, n° 20 et de Georg Bilian, n° 16, 1820](https://www.landesarchiv-bw.de/plink/?f=5-482248-49) | 0 |
+| AMW261 | [Staatsarchiv Freiburg • Berghaupten, table des décès de 1820](https://www.landesarchiv-bw.de/plink/?f=5-482248-50) | 0 |
+| AMW262 | [Staatsarchiv Freiburg • Berghaupten, table des décès de 1832, Michael Billian](https://www.landesarchiv-bw.de/plink/?f=5-482248-115) | 0 |
+| AMW263 | [Staatsarchiv Freiburg • Berghaupten, mariage de Katharina Bilian, 10 octobre 1814](https://www.landesarchiv-bw.de/plink/?f=5-482247-7) | 0 |
+| AMW265 | [Staatsarchiv Freiburg • Berghaupten, décès de Jakob Bilian, 10 octobre 1865, n° 36 p. 30](https://www.landesarchiv-bw.de/plink/?f=5-482250-292) | 0 |
+| AMW266 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, compte de tutelle Michael Billian, B 20/1 n° 58](https://www.landesarchiv-bw.de/plink/?f=5-437009) | 0 |
+| AMW267 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, partage Johann Brüderle, B 20/1 n° 1012](https://www.landesarchiv-bw.de/plink/?f=5-451126) | 0 |
+| AMW268 | [Staatsarchiv Freiburg • Berghaupten, décès de Johannes Brüderle, 26 juillet 1852, n° 23](https://www.landesarchiv-bw.de/plink/?f=5-482249-312) | 0 |
+| AMW269 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, Franzisca Brüderle, B 20/1 n° 2579](https://www.landesarchiv-bw.de/plink/?f=5-462983) | 0 |
+| AMW270 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, Jacob Billian, B 20/1 n° 2595](https://www.landesarchiv-bw.de/plink/?f=5-462999) | 0 |
+| AMW271 | [Staatsarchiv Freiburg • Tribunal de Gengenbach, Martin Billian, B 20/1 n° 2507](https://www.landesarchiv-bw.de/plink/?f=5-462910) | 0 |
+| AMW274 | [Staatsarchiv Freiburg • Berghaupten, table des décès de 1816](https://www.landesarchiv-bw.de/plink/?f=5-482248-28) | 0 |
+| AMW275 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, Ohlsbach, Justina Wüßler, n° 93 p. 628, 16 mai 1843](https://www.landesarchiv-bw.de/plink/?f=5-482261-296) | 0 |
+| AMW276 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, Ohlsbach, Veronica Wüßler, n° 155 p. 39, 8 septembre 1844](https://www.landesarchiv-bw.de/plink/?f=5-482261-377) | 0 |
+| AMW278 | [Generallandesarchiv Karlsruhe • Berghaupten en 1877, plan au 1/10 000, H-1 n° 133, impression de 1887](https://www.landesarchiv-bw.de/plink/?f=4-468533-1) | 0 |
+| AMW279 | [Staatsarchiv Freiburg • Ouverture d’une galerie près de la ferme de Franz Brüderle, 1833, B 704/1 n° 12](https://www.landesarchiv-bw.de/plink/?f=5-203914) | 0 |
+| AMW280 | [Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 4, Le chemin, les enfants et les charrettes](https://www.landesarchiv-bw.de/plink/?f=5-203914-4) | 0 |
+| AMW281 | [Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 5, Signature de Franz Brüderle](https://www.landesarchiv-bw.de/plink/?f=5-203914-5) | 0 |
+| AMW282 | [Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 6, Inspection du 2 décembre](https://www.landesarchiv-bw.de/plink/?f=5-203914-6) | 0 |
+| AMW283 | [Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 7, Suite du procès-verbal sur place](https://www.landesarchiv-bw.de/plink/?f=5-203914-7) | 0 |
+| AMW284 | [Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 8, Signature du maire Walter](https://www.landesarchiv-bw.de/plink/?f=5-203914-8) | 0 |
+| AMW285 | [BLB • Anzeigeblatt des Mittel-Rheinkreises, 8 novembre 1834, Le scieur Georg Walter, créancier, n° 1281, p. 10](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5427661) | 0 |
+| AMW286 | [BLB • Anzeigeblatt des Mittel-Rheinkreises, 8 novembre 1834, Détail du registre de Zunsweier, n° 398, f. 349, 300 florins](https://digital.blb-karlsruhe.de/i3f/v20/5427661/596,1802,2059,448/full/0/default.jpg) | 0 |
+| AMW287 | [BLB • Anzeigeblatt des Mittel-Rheinkreises, 8 novembre 1834, Autre Georg Walter à vérifier, décembre 1824, p. 9](https://digital.blb-karlsruhe.de/i3f/v20/5427660/23,205,2031,768/full/0/default.jpg) | 0 |
+| AMW288 | [BLB • Anzeigeblatt des Mittel-Rheinkreises, 8 novembre 1834, Première page du supplément n° 90 et avis du 6 octobre](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5427652) | 0 |
+| AMW289 | [Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 1, Couverture](https://www.landesarchiv-bw.de/plink/?f=5-203914-1) | 0 |
+| AMW290 | [Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 2, Demande de Derendinger le 22 novembre](https://www.landesarchiv-bw.de/plink/?f=5-203914-2) | 0 |
+| AMW291 | [Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 3, Signature de Derendinger](https://www.landesarchiv-bw.de/plink/?f=5-203914-3) | 0 |
+| AMW297 | [Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 9, Décision du 5 décembre](https://www.landesarchiv-bw.de/plink/?f=5-203914-9) | 0 |
+| AMW298 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, mariage de Katharina Brüderle, Philipp Walter, témoin, n° 8 p. 225, 25 septembre 1837](https://www.landesarchiv-bw.de/plink/?f=5-482247-65) | 0 |
+| AMW299 | [BLB • Wochenblatt du 19 juillet 1844, p. 250, avis n° 7269, maire de Berghaupten](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5852784) | 0 |
+| AMW300 | [BLB • Détail de l’avis du 8 juillet 1844, Philipp Walter à Berghaupten](https://digital.blb-karlsruhe.de/i3f/v20/5852784/1893,790,1051,330/full/0/default.jpg) | 0 |
+| AMW301 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Ohlsbach, Jakob Wüßler, n° 125 p. 357, 9 juillet 1839](https://www.landesarchiv-bw.de/plink/?f=5-482257-352) | 0 |
+| AMW302 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, Ohlsbach, décès de Jakob Wüßler, n° 92 p. 455, 9 juillet 1839](https://www.landesarchiv-bw.de/plink/?f=5-482260-286) | 0 |
+| AMW303 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Second Jakob Wüßler de juillet 1839, n° 132 p. 359](https://www.landesarchiv-bw.de/plink/?f=5-482257-353) | 0 |
+| AMW304 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, Décès du second Jakob à cinq semaines, n° 111 p. 462](https://www.landesarchiv-bw.de/plink/?f=5-482260-289) | 0 |
+| AMW305 | [Filae • Enfants Wussler, critères Benedict et Ficht, 1836–1864](https://www.filae.com/search?ln=W*ler&ffn=Ben*&mln=Ficht&sy=1836&ey=1864) | 0 |
+| AMW306 | [Filae • Enfants Wussler, variantes du nom Ficht, 1836–1864](https://www.filae.com/search?ln=W*ler&ffn=Ben*&mln=F*cht&mfn=*lia&sy=1836&ey=1864) | 0 |
+| AMW307 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, Ohlsbach, décès de Michael Wüßler, n° 75, 24 août 1821](https://www.landesarchiv-bw.de/plink/?f=5-482259-217) | 0 |
+| AMW309 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, Ohlsbach, naissance de Carolina Wüßler, n° 105 p. 137, 9 juillet 1846](https://www.landesarchiv-bw.de/plink/?f=5-482262-20) | 0 |
+| AMW310 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, table des naissances de 1846, Carolina Wüßler p. 137](https://www.landesarchiv-bw.de/plink/?f=5-482262-34) | 0 |
 
 ## Pistes annexes
 

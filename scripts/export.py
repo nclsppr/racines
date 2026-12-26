@@ -414,7 +414,7 @@ other_children = [
     (940007,13,'Alfred','WALTER','M','13 JUN 1914','Merlebach','WUS6 FI17 LY66 LY67',True,'Le décès du 10 septembre 1914 au même nom reste à contrôler.'),
     (940008,13,'Anne Marie','WALTER','F','17 JUL 1918','Merlebach','WUS6 WUS8 FI17 LY66 LY68 FI10 FI11 MKP12 MKP13',True,'Mariage probable avec Léon Mank en 1938.'),
     (940009,13,'Alfred Georges','WALTER','M','26 MAY 1921','Merlebach','WUS6 WUS9 FI17 LY66 WA1',True,'Frère possible de Rose. Comparer les parents au décès n° 361 de 2008 et au mariage de Rose. Un Alfred Walter de Merlebach figure dans la liste de Lyngdal publiée en 1945. Le journal ne donne pas son âge. L’identité reste à vérifier sur la liste nominative norvégienne.'),
-    (940010,12,'Johann','LEYDINGER','M','9 AUG 1904','Sainte-Marie-aux-Chênes','LY25 LY23',False,'Mariage avec Sophie Porta à Schœneck le 26 septembre 1927, porté en marge de la naissance.'),
+    (940010,12,'Johann','LEYDINGER','M','9 AUG 1904','Sainte-Marie-aux-Chênes','LY25 LY23 AMW111 AMW104 AMW105',False,'Un Jean Leydinger de Sainte-Marie-aux-Chênes, mineur de 22 ans au puits Simon, paraît dans Le Messin en mars 1927. En 1934, François et Jean Leidinger sont cités comme frères. Les âges publiés concordent. Mariage avec Sophie Porta à Schœneck le 26 septembre 1927, porté en marge de la naissance.'),
     (940011,96,'Élisabeth','KIEFFER','F','6 DEC 1817','Falck','TE12 TE13',False,'Son père, Pierre Kieffer ou Leydinger, la reconnaît à la naissance.'),
     (940012,96,'Marguerite','LEIDINGER','F','28 APR 1830','Falck','TE18',False,'Déclaration de son père Pierre, charpentier à Falck.'),
     (940013,768,'Anne Marguerite','LEIDINGER','F','','Téterchen','TE10',False,'Baptême de 1718, à distinguer de celui de Simon en 1721.'),
@@ -478,6 +478,7 @@ death_refs[266]=['SAL4','PAU11']
 marriage_refs[133]=['SAL4','PAU7','PAU9','PAU10']
 marriage_refs[266].extend(['PAU12','PAU13','PAU14','PAU15'])
 uncertain_parentage = {
+    1538,1539,  # Pistes Schneider et Eblinger à confirmer.
     121,242,319,2514,  # Parents des Frison, d’Anne Haman et de Simon Schmitt à vérifier.
     133,532,  # Les familles Augustin restent à contrôler sur les registres de la Sarre.
     17,  # Le mariage de 1852 et les baptêmes de 1825 et 1826 restent à lire.
@@ -628,6 +629,9 @@ for n in sorted(ppl):
     if n==96:occupation('Charpentier',['LF7'],'12 MAY 1856','Falck')
     if n==192:occupation('Charpentier',['LF9'],'13 MAR 1860','Falck')
     if n==194:occupation('Tisserand',['GA1'],'19 MAR 1820','Falck')
+    if n in (50,51):
+        event('PROP','7 NOV 1910','Pflugscheid (Sarre)',['AMW84','AMW87','AMW88'])
+        text_line(2,'NOTE','Le tribunal cite les deux époux au registre de Güchenbach, article 752, 2 Kurzstraße. La date est celle de la première publication.')
     if n==50:occupation('Mineur',['LY23'],'1904','Pflugscheid (Sarre)')
     if n==88:occupation('Journalier',['KA7','KA3'],'1831','Siersthal')
     if n==89:occupation('Journalière',['KA7','KA5'])
@@ -664,6 +668,7 @@ for n in sorted(ppl):
     if n==768:
         event('BAPM','16 FEB 1721','Téterchen',['TE6','TE7'])
         text_line(2,'NOTE','Jour lu sur le second exemplaire.')
+        occupation('Cordonnier',['AMW207'],'3 MAY 1744','Téterchen')
         occupation('Cordonnier',['TE2','TE9','TE8'],'1750','Téterchen')
     if n==770:
         occupation('Manœuvre',['TE19'],'1757','Falck')
@@ -1190,7 +1195,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960462 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969657 and not 965812<=i<=965948
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960462 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969683 and not 969700<=i<=969724 and not 965812<=i<=965948
             and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
@@ -1281,6 +1286,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==965871:event('BAPM','25 JUN 1772','Malstatt (Sarre)',['SRX8'])
     if i==965872:event('BAPM','1 SEP 1802','Kölln (Sarre)',['SRX8'])
     if i==965877:event('CONF','1772',parentes.VO,['SRX8'])
+    for record in parentes.teterchen_events.get(i,()):event(*record)
     for record in parentes.kinzig.events.get(i,()):event(*record)
     if i==969001:event('BAPM','14 SEP 1847',birth[1],['BWF1'])
     if i==969002:event('BAPM',*birth,['BWF3'])

@@ -12,7 +12,7 @@ K='Kaltenhouse'
 # Identifiant, famille des parents, lien à confirmer, prénom, nom, sexe, naissance, décès, métier, sources et commentaire.
 people=[
  (960001,12,True,'Charles Jacques','LEYDINGER','M',('19 FEB 1906',ST),('6 DEC 1999','Creutzwald'),'','LY20 LY105 MV8 CB2 LY8 MID1 LY13','La table des naissances donne Karl Jakob au 19 février 1906, n° 5. Le fichier des décès porte le 6 décembre 1906, même jour et même mois que le décès en 1999, n° 155. L’acte de naissance permettra de lever cette divergence. Il épouse Emma Houllé le 10 avril 1931 à Merlebach, n° 23.'),
- (960002,12,True,'François Adam','LEYDINGER','M',('24 AUG 1908','Roncourt'),('9 FEB 1994','Haguenau'),'','LY22 MV9 LY55 LY58 LY8 MID1','Franz Adam dans la table de Roncourt, acte n° 15. Le relevé du mariage dans le Bas-Rhin désigne Jean et Marguerite Mohr comme parents. Décès n° 94.'),
+ (960002,12,True,'François Adam','LEYDINGER','M',('24 AUG 1908','Roncourt'),('9 FEB 1994','Haguenau'),'','LY22 MV9 LY55 LY58 LY8 MID1 AMW104 AMW105 LY83','Franz Adam dans la table de Roncourt, acte n° 15. Le relevé du mariage dans le Bas-Rhin désigne Jean et Marguerite Mohr comme parents. Décès n° 94. En juin 1934 la presse nomme les frères François et Jean Leidinger à Merlebach. En juillet les âges publiés, 25 ans et 29 ans, concordent avec les leurs. Le journal ne donne pas les parents.'),
  (960003,12,True,'Anne','LEYDINGER','F',('23 MAR 1910',ST),('20 SEP 2003','Saint-Avold'),'','LY20 MV10 CB1 LY8 MID1 EG10 LY1 FI34 FI35','Anna dans la table de Sainte-Marie. Le filtre sur le nom des deux parents fait ressortir un mariage en 1927 pour Anne née en 1910. Probablement celui du 21 septembre à Freyming, n° 62. Décès n° 316 à Saint-Avold.'),
  (960004,12,True,'Louis','LEYDINGER','M',('28 OCT 1911',ST),('4 MAY 1989',FM),'','LY20 MV11 CB1 LY8 MID1 LY14 EG9 LMP13 LMP14','Ludwig dans la table de Sainte-Marie. Le mariage n° 47 de Freyming est l’union probable de ce Louis avec Émilie Kaczmarek. Décès n° 142.'),
  (960005,12,True,'Erich','LEYDINGER','M',('13 JUN 1915',ST),('8 DEC 1944','Environs d’Aix-la-Chapelle, Allemagne'),'Militaire incorporé de force','LY84 DEF3 AE1 CB3 MV12 MV14 EMV1 RO1 EXN5 EXN1','Le palmarès du concours de Noël mentionne un écolier nommé Erich Leidinger à Freyming en janvier 1925. Le garçon né en juin 1915 aurait alors neuf ans et demi. Un Erich Leidinger obtient le certificat d’études avec mention bien à Merlebach en juillet 1929. Il pourrait s’agir de lui. Nommé Erick dans la fiche de Mémoire des Hommes, qui précise son grade de soldat. Mort pour la France. Le dossier AC 21 P 226629 est conservé par le Service historique de la Défense. Décès transcrit à Puttelange-aux-Lacs.'),
@@ -22,7 +22,7 @@ people=[
  (960009,None,False,'Hélène','BARTHEL','F',('14 APR 1884','Morsbach'),None,'','MV13 MV18','Mère de Sophie selon le relevé de Morsbach.'),
  (960010,None,False,'Eugène','RITCHEN','M',('14 OCT 1896',DP),('23 APR 1972','Créhange'),'','MV14 MV15 EG4','Père proposé pour Emma. Le fichier des décès le nomme Eugène dit Pierre. Acte n° 24 de Créhange.'),
  (960011,None,False,'Emma','DRUI','F',('10 JAN 1892',DP),('18 JUN 1967',PL),'','MV14 MV16','La mère et la fille portent toutes deux le prénom Emma.'),
- (960012,None,False,'Mathilde','BOSSENMEYER','F',('10 SEP 1910',K),('12 JAN 1994',K),'','MV19 LY83 LY55 LY58 EG7 LMP18','La presse la cite parmi les médaillées de bronze en 1954. Le mariage est relevé à Oberdorf-Spachbach en 1931. La filiation de Mariette, née deux ans plus tôt, est une hypothèse.'),
+ (960012,None,False,'Mathilde','BOSSENMEYER','F',('10 SEP 1910',K),('12 JAN 1994',K),'','MV19 LY83 LY55 LY58 EG7 LMP18','La presse la cite parmi les médaillées de bronze en 1954. Le mariage est relevé à Oberdorf-Spachbach en 1931. La filiation de Mariette, née deux ans plus tôt, est une hypothèse. Claude Ferber indique le report de ce mariage en marge de l’acte de naissance n° 15 de Kaltenhouse. La marge reste à relire.'),
  (960013,960003,True,'Mariette','LEYDINGER','F',('8 OCT 1929',K),('27 MAR 2026','Haguenau'),'','LY77 LY78 LY81 LY82 LY8 KAL1','Décès n° 299. Elle grandit en Lorraine dès l’âge de trois ans. Le portrait publié à ses 90 ans est accessible dans le récit. Ses parents sont proposés par un arbre et restent à confirmer.'),
  (960014,None,False,'Alexandre','KALETA','M',('6 FEB 1929',FM),('1 MAY 2001',K),'','LY79 LY80 LY81 EG5','Le mariage de Freyming donne le même numéro 33 pour les deux époux. Décès n° 9 du registre de Kaltenhouse.'),
  (960015,24,False,'Marie','LEIDINGER','F',('3 OCT 1874',SW),None,'','LF1 LY27 MV22','Inscrite sous le prénom Maria, née à quatre heures du matin et déclarée à neuf heures par Peter Leidinger, ouvrier aux forges. Sa mère est Margaretha Schmitt.'),
@@ -2136,8 +2136,8 @@ unions.extend([
 
 # Les Walter de Berghaupten. Le lien avec Rose reste à vérifier.
 people.extend([
-    (969004, 969304, False, 'Anton', 'WALTER', 'M', ('31 JAN 1799', ''), ('20 JAN 1859', 'Berghaupten, Bade, Allemagne'), 'Journalier', 'RWG30 RWG34 RWG35 BWJ10 BWJ1 RHG259 RHG263', 'Le 5 février 1821, au mariage avec Barbara Brüderle, le curé lui donne 21 ans. Lorsqu’il se remarie avec Magdalena Haberer en 1851, le registre précise sa date de naissance. Anton avait donc déjà 22 ans à son premier mariage.'),
-    (969005, 969305, False, 'Barbara', 'BRÜDERLE', 'F', None, ('4 APR 1849', 'Heiligenreute, Berghaupten, Bade, Allemagne'), '', 'RWG38 RWG39 BWJ10 BGE2', 'Fille de Johannes Brüderle et d’Ursula Billian. Elle meurt à 47 ans. À la page 363, son acte porte le n° 13, alors que la table indique le n° 12.'),
+    (969004, 969304, False, 'Anton','WALTER','M', ('31 JAN 1799',''), ('20 JAN 1859','Berghaupten, Bade, Allemagne'), 'Journalier','RWG30 RWG34 RWG35 BWJ10 BWJ1 RHG259 RHG263 AMW153 AMW154 AMW155 AMW162 AMW163','Le 5 février 1821, au mariage avec Barbara Brüderle, le curé lui donne 21 ans. Lorsqu’il se remarie avec Magdalena Haberer en 1851, le registre précise sa date de naissance. Anton avait donc déjà 22 ans à son premier mariage. Le 25 mars 1822, le registre des garanties de Berghaupten associe Anton Walter, journalier, à Barbara Brüderle pour 150 florins. Le même jour un Anton Walter est créancier du tailleur Johann Benz pour 50 florins. Les motifs ne sont pas précisés.'),
+    (969005, 969305, False, 'Barbara','BRÜDERLE','F', None, ('4 APR 1849','Heiligenreute, Berghaupten, Bade, Allemagne'), '','RWG38 RWG39 BWJ10 BGE2 AMW153 AMW154 AMW156 AMW157','Fille de Johannes Brüderle et d’Ursula Billian. Elle meurt à 47 ans. À la page 363, son acte porte le n° 13, alors que la table indique le n° 12. Le 13 juillet 1820 figure une tutelle au nom de Barbara Brüderle. Le 25 mars 1822, une Barbara de ce nom est créancière d’Anton Walter pour 150 florins à Berghaupten. Le registre ne précise pas le lien entre eux.'),
     (969008, 969007, False, 'Georg', 'WALTER', 'M', ('16 FEB 1826', 'Berghaupten, Bade, Allemagne'), None, 'Mineur', 'GWB1 GWB2 GWB8 GWB9 BWF1 BWF3', 'Le 27 avril 1848, il épouse Karolina Biedermann. Le mariage le dit mineur, « Bergmann ». Un Georg Walter est parrain de Bernhard en 1847 et un Georg Walter est témoin au baptême de Luise en 1851. Ces actes ne précisent pas si le frère de Franziska tient ce rôle.'),
     (969000, 969007, False, 'Franziska', 'WALTER', 'F', ('14 JUL 1829', 'Berghaupten, Bade, Allemagne'), None, '', 'GWB3 GWB5 GWB4 BWF1 BWF3', 'Le registre de 1829 compte deux Franziska Walter. La fille d’Anton Walter et de Barbara Brüderle naît en juillet. Les actes de ses enfants Bernhard et Luise donnent à nouveau les noms de ses deux parents.'),
     (969006, 969007, False, 'Johann Evangelist', 'WALTER', 'M', ('11 NOV 1837', 'Berghaupten, Bade, Allemagne'), None, 'Journalier', 'BWJ1 BWJ2 BGW2 BGW1 RWG7 BLB17 WUS2', 'Le 10 mars 1859, Johann épouse Theresia Späth à Berghaupten. Leur fils Georg naît le 27 avril 1869. Il reste à établir si ce fils est le mineur qui a épousé Anna Wüßler et le père de Rose Walter.'),
@@ -2626,3 +2626,56 @@ people.extend([
 unions.append((964311,965944,965945,None,None,'TYS118 TYS119 TYS115 TYS120'))
 relations.append((965944,965908,'Identité possible','Identité possible','TYS16 TYS108 TYS115 TYS118'))
 see_events.update({965946:('FEB 1652',GRINS,'TYS118'),965947:('DEC 1654',GRINS,'TYS119'),965948:('JAN 1658',GRINS,'TYS120')})
+
+# Téterchen. Les dates de baptême restent séparées des dates de naissance.
+TET='Téterchen'
+people.extend([
+    (969700,1537,False,'Anne','CRAUSER','F',None,None,'','AMW190 TE11','Le curé donne les prénoms des jumelles dans cet ordre, Anne puis Jeanne. Les parents sont André Crauser et Madeleine Bonnel.'),
+    (969701,1537,False,'Jeanne','CRAUSER','F',None,None,'','AMW190 TE11','La seconde des jumelles citées au baptême du 27 octobre 1702 à Téterchen. L’ordre de naissance est inconnu.'),
+    (969702,1537,False,'Suzanne','CRAUSER','F',None,None,'','AMW191 TE11','Son baptême du 21 mars 1704 donne à nouveau André Crauser et Madeleine Bonnel comme parents.'),
+    (969703,1537,False,'Simon','CRAUSER','M',None,None,'','AMW192 TE8','Baptisé le 10 décembre 1705. Un Simon Crauser, maître tailleur d’habits et échevin d’église, meurt le 5 avril 1755. Le décès ne cite pas les parents et lui donne un âge approximatif.'),
+    (969704,769,True,'Marie','SCHNEIDER','F',None,None,'','AMW168 AMW169 AMW175 TE1','Le 1ᵉʳ juin 1715, l’acte donne Pierre Schneider et Marie Eblinger ou Eblenger. Le prénom Anne manque. Le rapprochement avec la famille de Marguerite reste probable.'),
+    (969705,769,True,'Étienne','SCHNEIDER','M',None,None,'Laboureur','TE9 AMW219 AMW169 TE1 AMW173 AMW174','Stephanus au baptême de 1719. L’acte nomme Pierre Schneider et Anne Marie. Le rapprochement avec Étienne, époux d’Anne Welter, s’appuie sur le parrainage de 1745 et sur le relevé d’Annie Korzen.'),
+    (969706,None,False,'Anne','WELTER','F',None,None,'','TE1 AMW173','Mère de Simon Schneider. Son fils naît et reçoit le baptême le lendemain des noces de Simon Leidinger et de Marguerite Schneider.'),
+    (969707,969412,False,'Simon','SCHNEIDER','M',('10 FEB 1745',TET),None,'','TE1 AMW174','Le curé inscrit son baptême juste sous le mariage de son parrain Simon Leidinger. Pour la marraine, on lit vraisemblablement Barbe Eblinger.'),
+    (969708,769,True,'François','SCHNEIDER','M',None,None,'Manœuvre','TE4 AMW176 AMW209','À Falck, en 1787, François est expressément l’oncle maternel de Pierre Leidinger. Le relevé d’Annie Korzen propose 1732 et 1790 pour sa naissance et son décès. Reste à vérifier le couple de parents et le parrain de 1750.'),
+    (969709,768,True,'Suzanne','LEIDINGER','F',None,None,'','AMW185 AMW186 AMW187 AMW188','Mère de Simon Bettinger, baptisé en novembre 1741. Annie Korzen donne le 22 février 1720 pour sa naissance. La filiation repose sur cet arbre et sur la présence de Simon Leidinger comme parrain.'),
+    (969710,None,False,'Nicolas','BETTINGER','M',None,None,'','AMW185 AMW186','Le baptême de Simon le nomme avec Suzanne Leidinger. Le mariage proposé au 31 janvier 1741 reste à vérifier.'),
+    (969711,969413,False,'Simon','BETTINGER','M',None,None,'','AMW185 AMW189','Baptisé en novembre 1741. Le jour pourrait être le 23, mais une marque recouvre le chiffre. Le parrain Simon Leidinger signe l’acte.'),
+    (969712,1539,False,'Jean','EBLINGER','M',None,('BEF 27 JAN 1750',''),'','TE5 AMW193 AMW203 AMW170','Le registre donne expressément Jean Adam Eblinger et Barbe Mayer comme père et mère du marié. La parenté avec Anne Marie reste hypothétique.'),
+    (969713,None,False,'Anne Marie','VERSIO','F',None,None,'','TE5 AMW193 AMW170 AMW216 AMW215','Épouse de Jean Eblinger, puis mère de Jacques dans le même registre. Le nom paraît écrit Verseaux ou Verteaux en 1717, puis Versio en 1750 et 1754.'),
+    (969714,969414,False,'Jacques','EBLINGER','M',None,None,'','AMW193 TE5 AMW214','L’acte de baptême porte la mention de la Nativité. Le jour chiffré ressemble à un 15. Seul le mois est retenu. Sa marraine, Anne Marie Eblinger, appose sa marque au bas de l’acte.'),
+    (969715,384,True,'Anne','LEIDINGER','F',None,None,'','AMW182 AMW172','Annie Korzen indique le 6 décembre 1746 et attribue cette enfant au couple de 1745. Baptême et filiation à vérifier.'),
+    (969716,384,True,'Jean Pierre','LEIDINGER','M',None,None,'','AMW183 AMW172','Selon Annie Korzen, il aurait vécu du 17 au 28 août 1748. Ces dates restent à contrôler. À distinguer de Pierre, baptisé en 1750.'),
+    (969717,384,True,'François','LEIDINGER','M',None,None,'','AMW184 AMW172','Le relevé d’Annie Korzen propose le 24 mars 1752 pour sa naissance à Téterchen. La filiation reste à vérifier au registre.'),
+    (969718,769,True,'Mathieu','SCHNEIDER','M',None,None,'','AMW177 AMW172 AMW178 AMW179','Dans le relevé d’Annie Korzen, Mathieu et Marguerite portent la même date du 7 mars 1725. Le registre lacunaire ne permet pas de confirmer une naissance gémellaire.'),
+])
+unions.extend([
+    (969412,969705,969706,None,None,'TE1 AMW173'),
+    (969413,969710,969709,None,None,'AMW185 AMW186'),
+    (969414,969712,969713,'21 JAN 1717',TET,'TE5 AMW193'),
+])
+relations.extend([
+    (969707,768,'Parrain','Filleul','TE1'),
+    (969711,768,'Parrain','Filleul','AMW185'),
+    (969714,1539,'Marraine possible','Filleul possible','AMW193 AMW203'),
+])
+teterchen_events={
+    969700:[('BAPM','27 OCT 1702',TET,['AMW190'])],969701:[('BAPM','27 OCT 1702',TET,['AMW190'])],
+    969702:[('BAPM','21 MAR 1704',TET,['AMW191'])],969703:[('BAPM','10 DEC 1705',TET,['AMW192'])],
+    969704:[('BAPM','1 JUN 1715',TET,['AMW168'])],969705:[('BAPM','24 OCT 1719',TET,['AMW169'])],
+    969707:[('BAPM','10 FEB 1745',TET,['TE1'])],969711:[('BAPM','NOV 1741',TET,['AMW185'])],
+    969714:[('BAPM','DEC 1717',TET,['AMW193'])],
+}
+people.extend([
+    (969719,969414,False,'Barbe','EBLINGER','F',None,None,'','AMW170 TE2 AMW216','Lorsqu’elle épouse Jean Houver, elle est dite fille de feu Jean Eblinger et d’Anne Marie Versio. Les fiançailles ont eu lieu le 25 janvier 1750, deux jours avant la cérémonie.'),
+    (969720,969414,False,'Anne Marguerite','EBLINGER','F',None,None,'','AMW216 AMW170 TE2','Fille majeure d’Anne Marie Versio, veuve de Jean Eblinger. Elle fait sa marque comme marraine de la fille de Barbe en juin 1754.'),
+    (969721,None,False,'Jean','HOUVER','M',None,None,'Manœuvre','AMW170 TE2 AMW216','Le curé donne au marié le prénom de son père défunt. L’orthographe du nom varie. Le baptême de sa fille en 1754 précise le métier de Jean.'),
+    (969722,969415,False,'Anne Marguerite','HOUVER','F',('21 JUN 1754',TET),None,'','AMW216 AMW170','Née à vingt heures et demie et baptisée le lendemain. Sa marraine porte le même prénom.'),
+    (969723,969412,False,'Catherine','SCHNEIDER','F',('25 NOV 1754',TET),None,'','TE9 TE1','Baptisée le jour de sa naissance. Le père est laboureur, la mère appelée Anne Velter et le parrain Christophe Velter est de Rémering.'),
+    (969724,969412,False,'Anne','SCHNEIDER','F',None,('8 FEB 1755',TET),'','AMW219 TE1','Morte à trois ans, fille d’Étienne Schneider et d’Anne Welter.'),
+])
+unions.append((969415,969721,969719,'27 JAN 1750',TET,'AMW170 TE2 AMW216'))
+relations.append((969722,969720,'Marraine','Filleule','AMW216'))
+teterchen_events.update({969722:[('BAPM','22 JUN 1754',TET,['AMW216'])],969723:[('BAPM','25 NOV 1754',TET,['TE9'])]})
+kinzig.order[969412]=[969707,969724,969723]

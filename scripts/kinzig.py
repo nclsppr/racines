@@ -33,12 +33,12 @@ people = [
     (969347,None,False,'Anna Maria','SUHM','F',None,None,'','VWL33 VWL32 VWL37 VWL20 VWL22','Elle figure en haut de la page 436. Un an et neuf mois après le mariage, son nom se retrouve au baptême de Franz Xaver. Le lien avec les Suhm de Haigerach reste inconnu.'),
 
     # Deux couples à Berghaupten, deux autres à Haigerach et Schwärzenbach.
-    (969311,None,False,'Joseph','WALTER','M',None,None,'Cultivateur','BWJ10 BGE1 BGE5 BWJ11 RHG161 RHG162 RHG124 RHG176 RHG259 RHG266','Deux de ses fils se marient le même matin à Berghaupten, le 5 février 1821. Franziska se marie en 1825, puis Maria Anna et Joseph le même jour en 1826. On ignore s’il est aussi le veuf qui épouse Agnes Schmid en 1818.'),
-    (969312,None,False,'Viktoria','GEPPERT','F',None,('BEF 5 FEB 1821',''),'','BWJ10 BGE1 BGE5 BGE7 RHG161 RHG162 RHG124 RHG176 RHG259 RHG267 RHG268','Déjà décédée au mariage de ses fils Georg et Anton. Un témoin porte son nom de naissance, Franz Geppert. Le registre ne précise pas leur parenté.'),
-    (969313,969304,False,'Georg','WALTER','M',None,None,'Exploitant de la scierie municipale','BGE1 BGE5 BGE6 BWJ10 RHG77 RHG78 RHG79 HAG1 RHG105 RHG109 RHG111 RHG113 RHG115 RHG117 RHG120 RHG133 RHG259 RHG261','À 26 ans, il épouse Franziska Schirmeier à Berghaupten. Son frère Anton se marie à la même heure. Citoyen de Berghaupten, il prend à ferme la scierie de la ville de Gengenbach. Le baptême de Joannes Georgius indexé en 1795 concorde avec l’âge au mariage.'),
+    (969311,None,False,'Joseph','WALTER','M',None,None,'Cultivateur','BWJ10 BGE1 BGE5 BWJ11 RHG161 RHG162 RHG124 RHG176 RHG259 RHG266 AMW2','Deux de ses fils se marient le même matin à Berghaupten, le 5 février 1821. Franziska se marie en 1825, puis Maria Anna et Joseph le même jour en 1826. On ignore s’il est aussi le veuf qui épouse Agnes Schmid en 1818. Le remariage de Georg à Gengenbach en 1861 rappelle qu’il était citoyen et cultivateur à Berghaupten.'),
+    (969312,None,False,'Viktoria','GEPPERT','F',None,('BEF 5 FEB 1821',''),'','BWJ10 BGE1 BGE5 BGE7 RHG161 RHG162 RHG124 RHG176 RHG259 RHG267 RHG268 AMW2','Déjà décédée au mariage de ses fils Georg et Anton. Un témoin porte son nom de naissance, Franz Geppert. Le registre ne précise pas leur parenté. Quarante ans après le premier mariage, le nom de la mère de Georg reparaît sous la forme Göppert.'),
+    (969313,969304,False,'Georg','WALTER','M',('17 APR 1795',''),('26 MAY 1866',G),'Exploitant de la scierie municipale','BGE1 BGE5 BGE6 BWJ10 RHG77 RHG78 RHG79 HAG1 RHG105 RHG109 RHG111 RHG113 RHG115 RHG117 RHG120 RHG133 RHG259 RHG261 AMW1 AMW2 AMW3 AMW4 AMW5 AMW6 AMW7 AMW8 AMW11 AMW13 AMW285 AMW286','À 26 ans, il épouse Franziska Schirmeier à Berghaupten. Son frère Anton se marie à la même heure. Citoyen de Berghaupten, il prend à ferme la scierie de la ville de Gengenbach. Le baptême de Joannes Georgius indexé en 1795 concorde avec l’âge au mariage. Le registre de Zunsweier inscrit le scieur de Berghaupten comme créancier de 300 florins en décembre 1830. Veuf en décembre 1860, il épouse Ottilia Kälble le 18 juillet 1861. Ce second acte donne sa date de naissance et ses parents. Le jour se lit 17 par comparaison avec le mariage précédent. Il meurt à Gengenbach à 71 ans, à dix-sept heures trente.'),
     (969314,None,False,'Johannes','BRÜDERLE','M',None,('BEF 5 FEB 1821',''),'','BWJ10 BGE2 BGE8 BGE9','Père de Barbara et de Zözilia. Au mariage de Barbara en 1821, elle a déjà perdu ses deux parents.'),
-    (969315,None,False,'Ursula','BILLIAN','F',None,('BEF 5 FEB 1821',''),'','BWJ10 BGE2 BGE8 BGE9','Le mariage de Zözilia nomme deux Ursula. La mère de la mariée est née Billian et celle du marié est née Walter.'),
-    (969316,969305,False,'Zözilia','BRÜDERLE','F',None,None,'','BGE2 BGE3 BGE8 BWJ10','Son mariage du 16 juillet 1827 confirme les noms des parents de sa sœur Barbara.'),
+    (969315,None,False,'Ursula','BILLIAN','F',None,('BEF 5 FEB 1821',''),'','BWJ10 BGE2 BGE8 BGE9 AMW156 AMW157 AMW222 AMW248 AMW249 AMW250','Le mariage de Zözilia nomme deux Ursula. La mère de la mariée est née Billian et celle du marié est née Walter. Un Michael Billian se retrouve à la fois dans les écritures de tutelle de 1820 et au mariage de Zözilia en 1827. Son degré de parenté avec Ursula est inconnu.'),
+    (969316,969305,False,'Zözilia','BRÜDERLE','F',None,None,'','BGE2 BGE3 BGE8 BWJ10 AMW156 AMW157','Son mariage du 16 juillet 1827 confirme les noms des parents de sa sœur Barbara. Michael Billian figure au mariage. Le 10 août 1820, un tailleur du même nom se trouve en regard de Cäcilia Brüderle dans une inscription de tutelle. Rapprochement à vérifier.'),
     (969317,None,False,'Georg','EHRET','M',None,None,'','BGE2 BGE3 BGE8','Fils de Johannes Ehret et d’Ursula Walter. La parenté éventuelle de celle-ci avec Anton Walter reste à établir.'),
     (969318,969307,False,'Magnus','SPÄTH','M',None,None,'Cultivateur','BWJ12 BWJ4 BWJ9 RWG15 RWG16 RWG25 HGA1 HGA3 HGA5 WAP69 RHG102 RHG103 RHG93 RHG88 RHG87','Cultivateur à Haigerach puis à Berghaupten. Une dispense pour parenté au deuxième degré est mentionnée dans le mariage. Sa mère et sa femme s’appellent toutes deux Theresia Suhm. Le bulletin diocésain de 1886 signale son don de cent marks pour une messe anniversaire.'),
     (969319,969308,False,'Theresia','SUHM','F',None,('8 APR 1864',B),'','RWG16 RWG17 BWJ12 GSU8 GSU1 HSF1 HGA1 HGA3 HGA5 BWJ9 BWJ4 WAP69','Le registre lui donne 58 ans. Son père, Michael Suhm, est le cultivateur de Schwärzenbach qui épouse en secondes noces Kreszentia, sœur de Magnus.'),
@@ -108,7 +108,7 @@ people = [
     (969380,969317,False,'Jakobina','WÜSSLER','F',('27 MAY 1853',S),None,'','WAI10 WAI11 WAI14','Inscrite sous la forme Jacobina dans la table. Elle n’a pas encore un an quand sa sœur Franziska meurt.'),
     (969381,969317,False,'Georg','WÜSSLER','M',('3 JAN 1855',S),None,'','WAI12 WAI13 AWZ37','Dernier enfant retrouvé du couple. Sa tante Magdalena est encore sa marraine, près de vingt-trois ans après le baptême de Franziska.'),
     (969382,969323,False,'Theresia','WÜSSLER','F',('15 OCT 1837',O),None,'','WAI18 WAI16 WAI20 RHG75 WAP3 WAP5 WAP7 WAP21 WAP23 WAP24 WAP25 WAP26','Deux Theresia figurent sur la même double page. Les noms des parents et le village permettent de reconnaître celle qui épouse Wilhelm en 1860.'),
-    (969383,None,False,'Augustin','WÜSSLER','M',None,None,'Maître cordonnier','SWN17 WAI20 WAI21 WAI18 WAI16','Âgé de 27 ans au mariage. Le jour des noces, Joseph Armbruster se marie aussi à Gengenbach.'),
+    (969383,969410,True,'Augustin','WÜSSLER','M',None,None,'Maître cordonnier','SWN17 WAI20 WAI21 WAI18 WAI16 AMW42 AMW43 AMW68 AMW70 AMW75 WHK72 AMW47 AMW53','Âgé de 27 ans au mariage. Le jour des noces, Joseph Armbruster se marie aussi à Gengenbach. Les noms des parents et le lieu suggèrent la famille du vigneron Michael Wüßler et de Theresia Bauer. La filiation reste à vérifier. Un Augustin Wüßler est parrain chez Andreas et Franziska en 1838 et 1839.'),
     (969384,None,False,'Ursula','BAIER','F',None,None,'','SWN17 WAI20 WAI21 WAI18 WAI16','Le mariage lui donne 22 ans. En octobre de la même année, elle donne naissance à Theresia.'),
     (969385,969320,False,'Joseph','ARMBRUSTER','M',None,None,'Journalier puis cultivateur','SWN17 SWN18 SWN1 SWN12 BGE4 SWN5','Âgé de 26 ans à son mariage en 1837. Le parrain des neuf premiers enfants retrouvés de Maria Anna est journalier en 1839, cultivateur en 1843.'),
     (969386,969320,False,'Anton','ARMBRUSTER','M',('18 JAN 1815','Peterstal, Bade, Allemagne'),None,'','PTR1 PTR2 PTR3 BGE4','Le mariage de septembre 1846 confirme le jour de sa naissance à Peterstal. Le jour de la cérémonie se lit tantôt 21, tantôt 24.'),
@@ -119,11 +119,11 @@ people = [
     (969391,None,False,'Valerius','HUBER','M',('1812',''),None,'Cultivateur','RHG74 PTR7 PTR9 WAI4 WAI10 WAI12','Les registres citent Valerius Huber, cultivateur de Hinterohlsbach, comme parrain chez Andreas Wüßler et Maria Anna Armbruster. Un bulletin de 1885 mentionne une fondation pour lui et sa femme.'),
 
     (969392,969323,False,'Joseph','WÜSSLER','M',('FEB 1839',O),None,'','WAI22 WAI23 WAI18','À Ohlsbach, le registre donne de nouveau Augustin Wüßler et Ursula Baier pour parents du petit Joseph, inscrit au n° 38.'),
-    (969393,969323,False,'Helena','WÜSSLER','F',('4 MAY 1844',O),None,'','WAI24 WAI25 WAI18 WAP3 WAP5 WAP7 WAP21 WAP23 WAP24 WAP25 WAP26','Le même couple figure en 1844 à la naissance de la petite Helena, sœur cadette de Theresia.'),
+    (969393,969323,False,'Helena','WÜSSLER','F',('4 MAY 1844',O),None,'','WAI24 WAI25 WAI18 WAP3 WAP5 WAP7 WAP21 WAP23 WAP24 WAP25 WAP26','Le même couple figure en 1844 à la naissance de la petite Helena, sœur cadette de Theresia. Née à sept heures du matin, elle est baptisée le lendemain à dix-sept heures.'),
 
     # Les deux foyers de Carl et la famille des parrains
-    (969400,969325,True,'Carl','BRÜDERLE','M',None,('23 SEP 1852',B),'Journalier','AWZ4 AWZ5 AWZ6 RHG196 RHG201 AWZ1 AWZ7 AWZ10 AWZ3 BAW16 BAW13','Mort à 46 ans. Le mariage de 1832 le dit veuf. Le prénom, la profession et la succession des actes suggèrent qu’il est le marié de 1831. La filiation et le premier mariage restent à confirmer ensemble.'),
-    (969401,969326,True,'Maria Anna','ZOPF','F',None,None,'','AWZ1 AWZ2 AWZ3 BAW16 RHG196 RHG201 AWZ4 AWZ13 AWZ14 AWZ23 AWZ29','Le nom est aussi écrit Zapf. Le mariage nomme Josef et Catharina. La lecture Kranz pour la mère repose sur la comparaison avec les baptêmes du village et le mariage de Franziska.'),
+    (969400,969325,True,'Carl','BRÜDERLE','M',None,('23 SEP 1852',B),'Journalier','AWZ4 AWZ5 AWZ6 RHG196 RHG201 AWZ1 AWZ7 AWZ10 AWZ3 BAW16 BAW13 AWZ33 AMW72 AMW158 AMW154 AMW163','Mort à 46 ans. Le mariage de 1832 le dit veuf. Le prénom, la profession et la succession des actes suggèrent qu’il est le marié de 1831. La filiation et le premier mariage restent à confirmer ensemble. Deux mentions de tutelle, en 1818 et 1821, au nom de Franz Karl Brüderle restent à identifier. Karl est aussi le prénom d’un voisin des terres Lienhard en 1852.'),
+    (969401,969326,True,'Maria Anna','ZOPF','F',None,None,'','AWZ1 AWZ2 AWZ3 BAW16 RHG196 RHG201 AWZ4 AWZ13 AWZ14 AWZ23 AWZ29 AWZ33 AMW72 WHK72 AMW47 AMW60 AMW275 AMW276','Le nom est aussi écrit Zapf. Le mariage nomme Josef et Catharina. La lecture Kranz pour la mère repose sur la comparaison avec les baptêmes du village et le mariage de Franziska. À Ohlsbach, elle tient cinq filles d’Andreas Wüßler et de Franziska Zapf sur les fonts. Le curé l’identifie chaque fois par le nom de son mari à Berghaupten.'),
     (969402,None,False,'Franz Joseph','BRÜDERLE','M',None,('24 FEB 1814',B),'Bourgeois et journalier','RHG278 RHG238 AWZ7 AWZ15 AWZ17 AWZ3 WFB6','Son décès, six jours après celui de sa femme, donne ses deux prénoms. À la naissance de Johannes Evangelista, Josef signe au bas du registre. Le parrain de Franz Carl en 1841 est présenté comme fils du défunt Josef.'),
     (969403,None,False,'Maria Anna','ZAPF','F',None,('18 FEB 1814',B),'','RHG278 RHG164 AWZ15 AWZ17 AWZ7 WFB6','Morte à 50 ans, inhumée le 20 février. Mère de Johannes Evangelista et du charron Josef. Le même nom apparaît, moins lisible, dans le premier mariage de Carl.'),
     (969404,969325,False,'Johannes Evangelista','BRÜDERLE','M',('21 DEC 1810',B),('6 JAN 1811',B),'','AWZ15 AWZ16','Baptisé à seize heures. Le parrain Matthias Walter et le père Josef signent sur la même page.'),
@@ -133,14 +133,14 @@ people = [
     (969408,969326,False,'Bernardus','ZAPF','M',None,None,'','AWZ13 AWZ14','Le curé donne son nom en latin au baptême du 1ᵉʳ janvier 1810.'),
     (969409,969326,False,'Magdalena','ZAPF','F',('21 MAR 1815',B),None,'','AWZ14 WAI32 AWZ31','La fille de Josef inscrite au registre des décès du 23 septembre 1831, âgée de seize ans et demi, est très probablement cette enfant.'),
     (969410,969326,False,'Josef','ZAPF','M',None,('17 MAR 1827',B),'','AWZ23 AWZ24 AWZ13 AWZ14','Le curé inscrit sa mort à neuf heures du matin et son inhumation le surlendemain à la même heure. L’âge paraît être de 26 ans.'),
-    (969411,969326,False,'Franziska','ZAPF','F',None,None,'','AWZ29 AWZ30 AWZ19 AWZ21 AWZ3 BAW16','Âgée de 26 ans au mariage. La marraine qu’on lit encore célibataire en 1835 est donnée quelques années plus tard comme épouse d’Andreas Wüßler.'),
-    (969412,None,False,'Andreas','WÜSSLER','M',None,None,'Journalier','AWZ29 AWZ30 BAW16 BGE4','Journalier à Ohlsbach, âgé de 27 ans en 1836. À distinguer d’Andreas de Schwärzenbach, époux de Maria Anna Armbruster.'),
+    (969411,969326,False,'Franziska','ZAPF','F',None,None,'','AWZ29 AWZ30 AWZ19 AWZ21 AWZ3 BAW16 WHK72 AMW47 AMW56 AMW60 AMW275 AMW276 AWZ33','Âgée de 26 ans au mariage. La marraine qu’on lit encore célibataire en 1835 est donnée quelques années plus tard comme épouse d’Andreas Wüßler. Son nom accompagne ceux de Theresia, Franziska, Carolina, Euphrosina, Justina et Veronica dans les registres d’Ohlsbach. En 1844 elle est la marraine de Franziska Brüderle.'),
+    (969412,969410,True,'Andreas','WÜSSLER','M',None,None,'Journalier','AWZ29 AWZ30 BAW16 BGE4 AMW46 AMW68 AMW70 WHK72 AMW47 AMW56 AMW60','Journalier à Ohlsbach, âgé de 27 ans en 1836. À distinguer d’Andreas de Schwärzenbach, époux de Maria Anna Armbruster. Le mariage nomme Michael et Theresia. Le nom de la mère est difficile à lire. Le rattachement au foyer de Michael Wüßler et Theresia Bauer reste hypothétique.'),
     (969413,None,False,'Maria Anna','BRÜDERLE','F',None,('24 MAR 1832',B),'','AWZ7 AWZ8 AWZ9 AWZ10 AWZ1','Le même nom de famille est inscrit pour les deux époux au mariage de 1831. Elle meurt à 23 ans, treize jours après la naissance de Josef.'),
     (969414,969327,True,'Josef','BRÜDERLE','M',('11 MAR 1832',B),('14 JUN 1832',B),'','AWZ9 AWZ10 AWZ11 AWZ7 AWZ1','Le petit Josef et sa mère meurent à moins de trois mois d’intervalle. À confirmer que le père est le veuf remarié en juillet 1832.'),
     (969415,969318,False,'Karl','BRÜDERLE','M',('28 JUL 1835',B),('6 MAR 1836',B),'','AWZ19 AWZ20','Comme son père il porte le prénom de Karl. Au baptême, les deux témoins sont encore célibataires.'),
-    (969416,969318,False,'Carolina','BRÜDERLE','F',('11 APR 1837',B),None,'','AWZ21 AWZ22 KWA3 KWA4 KWA1 BAW14','Karolina au baptême et Carolina à son mariage. Elle est la marraine de deux filles de sa sœur Theresia.'),
-    (969417,969318,False,'Franz Carl','BRÜDERLE','M',('16 FEB 1841',B),None,'','AWZ3 AWZ7 AWZ17 BAW16','Le texte de son baptême donne jusqu’aux noms des parents du parrain Josef Brüderle.'),
-    (969418,969329,False,'Georg','GEPPERT','M',('MAY 1835',B),None,'','KWA6 KWA7 KWA3 KWA5','Le mariage désigne le fils de Josef et de Franziska Lienhard, né en mai. L’autre Georg, fils de Josef et de Katharina Walter, est né en avril.'),
+    (969416,969318,False,'Carolina','BRÜDERLE','F',('11 APR 1837',B),None,'','AWZ21 AWZ22 KWA3 KWA4 KWA1 BAW14 AMW36','Karolina au baptême et Carolina à son mariage. Elle est la marraine de deux filles de sa sœur Theresia. Un contrat de 1899 reprend les noms des deux époux. Les trois feuillets restent à lire pour établir s’il s’agit du même couple.'),
+    (969417,969318,False,'Franz Carl','BRÜDERLE','M',('16 FEB 1841',B),None,'','AWZ3 AWZ7 AWZ17 BAW16 AMW164 AMW165 AMW166 AMW167','Le texte de son baptême donne jusqu’aux noms des parents du parrain Josef Brüderle. Un mineur célibataire de ces noms vend une armoire de noyer en août 1863. Un autre Franz Karl Brüderle est né en septembre 1840 au village. Le vendeur peut être l’un ou l’autre.'),
+    (969418,969329,False,'Georg','GEPPERT','M',('MAY 1835',B),None,'','KWA6 KWA7 KWA3 KWA5 AMW36','Le mariage désigne le fils de Josef et de Franziska Lienhard, né en mai. L’autre Georg, fils de Josef et de Katharina Walter, est né en avril. Le tribunal classe un contrat de mariage à ces deux noms en 1899, quarante-deux ans après les noces. Identification à vérifier.'),
     (969419,None,False,'Josef','GEPPERT','M',None,None,'Cultivateur','KWA6 KWA7 KWA3','Père de Georg, le mari de Carolina Brüderle. En 1835, la table écrit le nom Gebhard.'),
     (969420,None,False,'Franziska','LIENHARD','F',None,None,'','KWA6 KWA3','Son nom dans le mariage de 1857 distingue les deux Georg Geppert de 1835.'),
     (969421,969328,False,'Barbara','GEPPERT','F',('4 DEC 1857',B),None,'','KWA8 KWA9 KWA3','Le premier enfant retrouvé de Georg et Carolina est une fille inscrite sous le n° 35.'),
@@ -665,7 +665,7 @@ people.extend([
     (969579,None,False,'Andreas','ARMBRUSTER','M',None,None,'','RHG65 RHG13','Époux de Maria Magdalena Brüderle. Le registre donne Mathias comme prénom de son père.'),
     (969580,969383,False,'Theres','BRÜDERLE','F',None,None,'','RHG67 RHG15 RHG45 RHG43 HSF5','Fille d’Andreas, elle épouse Lorenz Späth en 1817. Son mari et le second mari de sa mère sont frères.'),
     (969581,969358,False,'Lorenz','SPÄTH','M',None,None,'','RHG67 RHG14 WHK7 WHK13 RHG45','Fils de Philipp Späth et Magdalena Wüßler. Le prêtre mentionne une dispense de parenté lors de son mariage avec Theres Brüderle.'),
-    (969582,969387,False,'Franziska','SCHIRMEIER','F',None,None,'','BGE1 BGE6 RHG77 RHG78 RHG79 RHG82 HAG1','Âgée de 22 ans à son mariage. Le relevé écrit Schyrmeyer. Elle est la marraine de Joseph Walter, fils d’Anton et de Barbara Brüderle, en septembre 1822.'),
+    (969582,969387,False,'Franziska','SCHIRMEIER','F',None,('28 DEC 1860',G),'','BGE1 BGE6 RHG77 RHG78 RHG79 RHG82 HAG1 AMW1 AMW2 AMW10','Âgée de 22 ans à son mariage. Le relevé écrit Schyrmeyer. Elle est la marraine de Joseph Walter, fils d’Anton et de Barbara Brüderle, en septembre 1822. Décédée à vingt heures à 61 ans, elle est inhumée le 31 décembre à dix heures. Le remariage de son veuf en juillet 1861 rappelle son nom.'),
     (969583,None,False,'Anton','SCHIRMEIER','M',None,None,'Maître tailleur','RHG82 WAP58 RHG83 BGE1 RHG78','Le 17 octobre 1816, le maître tailleur de Berghaupten épouse Justina Hilberer. Sa première épouse, Katharina Langenstein, est nommée dans cet acte et au mariage de leur fille.'),
     (969584,None,False,'Katharina','LANGENSTEIN','F',None,('7 APR 1814',B),'','NOB1 RHG164 NOB2 RHG82 BGE1 RHG78','Décédée à 46 ans, le jeudi 7 avril à 23 heures. Inhumée le dimanche de Pâques, à neuf heures. Le registre nomme son mari Anton Schirmeijer. Le remariage d’Anton et les noces de leur fille Franziska confirment son nom de naissance.'),
     (969585,None,False,'Justina','HILBERER','F',None,None,'','RHG82 WAP58 RHG83','Âgée de 29 ans à son mariage avec Anton, veuf de Katharina Langenstein. En mai 1821, elle donne naissance à Georg.'),
@@ -718,8 +718,8 @@ people.extend([
     (969599,969389,False,'Franz Carl','WALTER','M',('24 APR 1826',G),None,'','RHG115 RHG116 RHG124','Gertrud Brüderle, encore célibataire, est sa marraine à la scierie. En septembre, une femme de ce nom épouse son oncle Joseph Walter à Berghaupten.'),
     (969600,969389,False,'Franz Xaver','WALTER','M',('13 DEC 1829',G),None,'','RHG117 RHG118 RHG119 RHG124','Né à vingt-deux heures et baptisé le 14 à quinze heures et demie. Sa marraine est Gertrud Brüderle, femme de Joseph Walter à Berghaupten.'),
     (969601,969389,False,'Josef','WALTER','M',('9 APR 1839',G),None,'','RHG120 SWN2 RHG105 RHG107 RHG124','À la scierie, il reçoit à son tour le prénom de Joseph. Né à cinq heures, baptisé à quinze heures. Sa marraine Gertrud Brüderle avait déjà accompagné Franz Xaver en 1829.'),
-    (969602,969304,False,'Joseph','WALTER','M',None,('28 NOV 1852',B),'Cultivateur','RHG124 RHG162 RHG259 RHG262 BGE1 BWJ10 RHG122 RHG128 RHG133 AWZ5 RHG166 RHG167','Frère d’Anton, de Georg, de Franziska et de Maria Anna. Son mariage suit celui de Maria Anna à la même heure. Le curé le dit Hofbauer dans l’Obertal à son décès à 51 ans. Le prénom latin Josephus et l’année 1801 concordent avec ce décès.'),
-    (969603,969392,False,'Gertrud','BRÜDERLE','F',None,('9 MAR 1853',B),'','RHG124 RHG161 RHG163 RHG115 RHG118 RHG120 RHG122 RHG167 RHG168 AWZ5','Veuve de Joseph Walter. Chez son beau-frère Georg, les actes de baptême de 1829 et de 1839 la nomment comme marraine. Elle meurt dans l’Obertal à cinquante ans.'),
+    (969602,969304,False,'Joseph','WALTER','M',None,('28 NOV 1852',B),'Cultivateur','RHG124 RHG162 RHG259 RHG262 BGE1 BWJ10 RHG122 RHG128 RHG133 AWZ5 RHG166 RHG167 AMW34','Frère d’Anton, de Georg, de Franziska et de Maria Anna. Son mariage suit celui de Maria Anna à la même heure. Le curé le dit Hofbauer dans l’Obertal à son décès à 51 ans. Le prénom latin Josephus et l’année 1801 concordent avec ce décès. Un partage de Berghaupten porte son nom en 1852–1853. La notice ne détaille pas les héritiers.'),
+    (969603,969392,False,'Gertrud','BRÜDERLE','F',None,('9 MAR 1853',B),'','RHG124 RHG161 RHG163 RHG115 RHG118 RHG120 RHG122 RHG167 RHG168 AWZ5 AMW35','Veuve de Joseph Walter. Chez son beau-frère Georg, les actes de baptême de 1829 et de 1839 la nomment comme marraine. Elle meurt dans l’Obertal à cinquante ans. Un dossier de succession de 1853 au nom de Gertrud Walter à Berghaupten correspond au lieu et à l’année de son décès.'),
     (969604,969304,False,'Franziska','WALTER','F',None,None,'','RHG186 RHG188 RHG259 RHG265 RHG161 RHG172 RHG183 RHG184 RHG105 RHG109 RHG113 RHG124 BGE1 BWJ10','Épouse de Joseph Brüderle. Dès janvier 1826 le ménage est à Schwärzenbach. Entre 1821 et 1824, une fille de Joseph Walter de Berghaupten qui porte son prénom est marraine à la scierie. Le baptême indexé au prénom de Francisca en 1806 reste à vérifier dans le registre.'),
     (969605,969392,False,'Joseph','BRÜDERLE','M',None,('30 JAN 1826',R),'Cultivateur','RHG161 RHG174 RHG163 RHG124 RHG183 RHG184 RHG186 RHG187 RHG188','Fils de Franz et de Magdalena Linhart. Sa sœur Gertrud épouse en 1826 le frère de sa femme, Joseph Walter. Il meurt à 25 ans, cinq jours après la naissance de sa fille Franziska.'),
     (969606,None,False,'Franz','BRÜDERLE','M',None,None,'Cultivateur','RHG163 RHG161 RHG124 RHG247 RHG248','Mari de Magdalena Linhart au décès de celle-ci en 1814. Un Franz Brüderle est témoin au mariage de leur fils Joseph en 1825.'),
@@ -893,3 +893,88 @@ events.update({
     969402:[('BURI','26 FEB 1814',B,['RHG278'])],
     969403:[('BURI','20 FEB 1814',B,['RHG278'])],
 })
+
+# Deuxième mariage du frère d’Anton et enfants de la famille de Biberach.
+BIB='Biberach, Bade, Allemagne'
+people.extend([
+    (969658,969409,False,'Ottilia','KÄLBLE','F',('DEC 1808',''),None,'','AMW2 AMW3 AMW6 AMW12 AMW37 AMW38 AMW39','Fille de Michael et Margaretha de Biberach. Le jour de sa naissance paraît être le 14 mais le dernier chiffre est taché. Au mariage de 1861, ses parents sont déjà décédés. Un dossier de partage de 1881 au nom d’Ottilia Walter reste à vérifier.'),
+    (969659,None,False,'Michael','KÄLBLE','M',None,('FEB 1832',BIB),'Journalier','AMW2 AMW14 AMW16 AMW18 AMW20 AMW22 AMW23 AMW24 AMW25','Citoyen de Biberach, mari de Margaretha Buchholz. Âgé d’environ 56 ans à son décès, à six heures et demie du soir. Le jour est surchargé dans l’acte n° 5.'),
+    (969660,None,False,'Margaretha','BUCHHOLZ','F',None,('26 JUL 1850',BIB),'','AMW2 AMW14 AMW16 AMW18 AMW20 AMW21 AMW22 AMW23','Veuve de Michael Kälble. Elle meurt vers cinq heures et demie du soir à 76 ans. La famille se retrouve probablement dans le partage de Biberach ouvert en 1850.'),
+    (969661,969409,False,'Magdalena','KÄLBLE','F',('16 JUL 1810',BIB),None,'','AMW14 AMW15','La ligne 26 du tableau des naissances de Biberach donne le nom de ses deux parents.'),
+    (969662,969409,False,'Zezilia','KÄLBLE','F',('24 SEP 1813',BIB),None,'','AMW16 AMW17','Née à deux heures du matin, baptisée à onze heures. Sa marraine semble s’appeler elle aussi Zezilia.'),
+    (969663,969409,False,'Xaver','KÄLBLE','M',('14 OCT 1815',BIB),None,'','AMW18 AMW19','Né à neuf heures, baptisé le lendemain à seize heures. Son parrain Johannes Kälble vient de Fußbach et sa marraine Zezilia Buchholz de Zell.'),
+    (969664,969318,False,'Franziska','BRÜDERLE','F',('2 APR 1844',B),('3 NOV 1844',B),'','AWZ33 AWZ34 AMW72 HAG4 AWZ29','Le curé la baptise à deux heures de l’après-midi. Sa marraine, Franziska Zapf, est l’épouse d’Andreas Wüßler à Ohlsbach. La date de décès ajoutée près du baptême se retrouve dans l’acte n° 31. Elle meurt à six heures du matin, à sept mois.'),
+    (969665,969330,False,'Theresia','WÜSSLER','F',('29 AUG 1838',O),None,'','WHK72 WAI19 AMW55','Le registre nomme Augustin Wüßler d’Ohlsbach et Maria Anna Zapf, épouse de Carl Brüderle à Berghaupten. La Theresia décédée en 1839 à la page 429 est une femme mariée.'),
+    (969666,969330,False,'Franziska','WÜSSLER','F',('4 NOV 1839',O),('9 DEC 1839',O),'','AMW47 SWN2 AMW49 AMW50 AMW53 AMW54','Née à sept heures, baptisée à quinze heures et demie. Le parrain et la marraine de sa sœur Theresia reviennent pour elle. Augustin Wüßler est aussi témoin au décès, cinq semaines plus tard.'),
+    (969667,969330,False,'Carolina','WÜSSLER','F',('17 SEP 1840',O),('17 SEP 1840',O),'','AMW56 AMW57 AMW58 AMW59','La sage-femme la baptise en urgence. Son père déclare sa naissance. L’enfant meurt aussitôt et est inhumée le 19 septembre.'),
+    (969668,969330,False,'Euphrosina','WÜSSLER','F',('24 JAN 1842',O),('19 MAR 1842',O),'','AMW60 AMW61 AMW62 BLB30','Née à vingt et une heures. Sa marraine est Maria Anna Zapf, épouse de Karl Brüderle. Le parrain est Joseph Wüßler, vigneron à Ohlsbach. Le curé lui donne sept semaines en mars.'),
+    (969669,None,False,'Michael','WÜSSLER','M',None,('BEF 15 FEB 1836',''),'Vigneron','AMW68 AMW70 AWZ29 SWN17 AMW45 AMW74 AMW307 RHG108','Le registre de Gengenbach le situe à Ohlsbach. Le mariage de Benedict le dit déjà décédé et l’acte de décès de Theresia le nomme comme époux. Le décès du 24 août 1821 à Ohlsbach ne nomme aucune épouse. Il demeure une piste.'),
+    (969670,None,False,'Theresia','BAUER','F',None,('2 AUG 1836',O),'','AMW68 AMW69 AMW70 AMW74 AMW42 AMW44 AMW45','Le curé la dit veuve de Michael Wüßler, vigneron à Ohlsbach. Morte à 64 ans et inhumée deux jours plus tard. Son patronyme se lit plus facilement dans le registre des décès que dans les mariages.'),
+    (969671,969410,True,'Benedict','WÜSSLER','M',None,None,'Vigneron','AMW70 AWZ30 AMW68 AMW74 AMW197 AMW199 AMW201','Le mariage le dit fils de feu Michael et de Theresia. Le patronyme de sa mère est difficile à lire. Le décès de la veuve à Ohlsbach et le relevé du mariage appuient la lecture Bauer. La notice de succession couvre les années 1881 à 1911.'),
+    (969672,969416,True,'Cäcilia','FICHT','F',('1810',O),('8 APR 1864',O),'','AMW70 AMW197 AMW199 AMW200 AMW202 AMW208 AMW224','Zezilia au mariage, Zäzilia dans le répertoire des partages. Elle meurt à 53 ans, épouse du vigneron Benedict Wüßler. Le nom Ficht est plus lisible au décès. Le rapprochement avec la fille de Martin, née probablement le 16 novembre 1810, reste à contrôler.'),
+    (969673,969411,False,'Maria Anna','WÜSSLER','F',('8 JUN 1837',O),None,'','AMW197 HGA6 AMW70 AMW202','Née à Ohlsbach à dix heures du matin. Le registre cite Michael et Ursula Faller, épouse de Bernhard Ficht.'),
+])
+unions.extend([
+    (969408,969313,969658,'18 JUL 1861',G,'AMW2 AMW3 AMW6'),
+    (969409,969659,969660,None,None,'AMW2 AMW14 AMW16 AMW18 AMW20 AMW23'),
+    (969410,969669,969670,None,None,'AMW68 AMW70 AMW74'),
+    (969411,969671,969672,'15 FEB 1836',G,'AMW70 AWZ30 AMW197 AMW199'),
+])
+order[969318]=[969656,969415,969416,969417,969664,969351]
+birth_refs.update({969313:['AMW2','AMW4','AMW5'],969658:['AMW2'],969661:['AMW14'],969662:['AMW16'],
+                   969663:['AMW18'],969664:['AWZ33'],969665:['WHK72'],969666:['AMW47'],969667:['AMW56'],
+                   969668:['AMW60'],969673:['AMW197']})
+death_refs.update({969313:['AMW6'],969582:['AMW1'],969659:['AMW23'],969660:['AMW20'],969664:['AMW72'],
+                   969666:['AMW53'],969667:['AMW58'],969668:['AMW62'],969669:['AMW70'],969670:['AMW68'],969672:['AMW199']})
+events.update({
+    969313:[('BURI','29 MAY 1866',G,['AMW6'])],969582:[('BURI','31 DEC 1860',G,['AMW1'])],
+    969660:[('BURI','29 JUL 1850',BIB,['AMW20'])],969662:[('BAPM','24 SEP 1813',BIB,['AMW16'])],
+    969663:[('BAPM','15 OCT 1815',BIB,['AMW18'])],
+    969664:[('BAPM','2 APR 1844',B,['AWZ33']),('BURI','5 NOV 1844',B,['AMW72'])],
+    969666:[('BAPM','4 NOV 1839',O,['AMW47']),('BURI','11 DEC 1839',O,['AMW53'])],
+    969667:[('BAPM','17 SEP 1840',O,['AMW56']),('BURI','19 SEP 1840',O,['AMW58'])],
+    969668:[('BAPM','25 JAN 1842',O,['AMW60']),('BURI','21 MAR 1842',O,['AMW62'])],
+    969670:[('BURI','4 AUG 1836',O,['AMW68'])],969672:[('BURI','11 APR 1864',O,['AMW199'])],
+})
+relations.extend([
+    (969664,969411,'Marraine','Filleule','AWZ33 AWZ29'),
+    (969665,969401,'Marraine','Filleule','WHK72'),
+    (969666,969401,'Marraine','Filleule','AMW47'),
+    (969668,969401,'Marraine','Filleule','AMW60'),
+    (969665,969383,'Parrain possible','Filleule possible','WHK72 SWN17'),
+    (969666,969383,'Parrain possible','Filleule possible','AMW47 AMW53 SWN17'),
+])
+people.extend([
+    (969674,969411,False,'Benedikt','WÜSSLER','M',('3 MAR 1841',O),None,'','AMW228 AMW197','Le fils du vigneron d’Ohlsbach reçoit le prénom de son père. Michael Ficht et Ursula Faller figurent au baptême. Une croix en marge ne suffit pas à dater un décès.'),
+    (969675,None,False,'Martin','FICHT','M',None,None,'Vigneron','AMW208 AMW70 AMW224','Le registre des naissances de 1810 nomme Martin Ficht, vigneron d’Ohlsbach. Son prénom concorde avec le mariage de 1836.'),
+    (969676,None,False,'Magdalena','LANG','F',None,None,'','AMW208 AMW224 AMW70','Le nom de la mère de Cäcilia paraît se lire Lang dans le tableau de 1810. Cette lecture reste à confirmer, notamment par le mariage des parents.'),
+])
+unions.append((969416,969675,969676,None,None,'AMW208 AMW224'))
+birth_refs.update({969672:['AMW208'],969674:['AMW228']})
+events[969674]=[('BAPM','4 MAR 1841',O,['AMW228'])]
+people.extend([
+    (969677,969330,False,'Justina','WÜSSLER','F',('16 MAY 1843',O),None,'','AMW275 AMW60','Joseph Wüßler, vigneron à Ohlsbach, et Maria Anna Zapf, femme de Karl Brüderle de Berghaupten, sont déjà cités au baptême d’Euphrosina.'),
+    (969678,969330,False,'Veronica','WÜSSLER','F',('8 SEP 1844',O),None,'','AMW276 AMW275','Même couple de parrain et marraine que chez sa sœur Justina. Son père est le journalier Andreas Wüßler, sa mère Franziska Zapf.'),
+    (969679,None,False,'Michael','BILLIAN','M',None,('30 OCT 1832',B),'Maître tailleur','AMW225 AMW260 AMW226 AWZ11 AMW262 AMW157 BGE2 AMW251 AMW252 AMW253','Veuf de Walburga Hilberer, il se remarie en novembre 1820. À son décès il est marié et âgé de 50 ans. Il porte le nom du témoin au mariage de Zözilia Brüderle et exerce le métier du débiteur de 1820. Une parenté avec Ursula Billian reste à démontrer.'),
+    (969680,None,False,'Walburga','HILBERER','F',None,('1820',B),'','AMW260 AMW261 AMW225 AMW226','Épouse du tailleur Michael Bilian, mère de Maria Anna. Le remariage de son veuf le 6 novembre 1820 rappelle son nom.'),
+    (969681,969417,False,'Maria Anna','BILIAN','F',None,None,'','AMW225 AMW259','Le premier baptême du registre de 1814 à Berghaupten donne le métier de son père. Johann Brüderle, bourgeois et journalier, est témoin. Il reste à l’identifier.'),
+])
+unions.append((969417,969679,969680,None,None,'AMW225 AMW260 AMW226'))
+birth_refs.update({969677:['AMW275'],969678:['AMW276']})
+death_refs.update({969679:['AWZ11'],969680:['AMW260']})
+events[969681]=[('BAPM','JAN 1814',B,['AMW225'])]
+relations.extend([
+    (969677,969401,'Marraine','Filleule','AMW275'),
+    (969678,969401,'Marraine','Filleule','AMW276'),
+    (969316,969679,'Témoin possible','Mariée possible','BGE2 AMW157 AWZ11'),
+])
+people.append((969682,969411,False,'Jakob','WÜSSLER','M',('9 JUL 1839',O),('9 JUL 1839',O),'','AMW301 AMW302 AMW303 AMW304 AMW306','Né à neuf heures du soir, il est baptisé en urgence par la sage-femme et meurt le même soir. L’acte de décès permet de le distinguer du fils de Paul et de Christina, né le 22 juillet.'))
+birth_refs[969682]=['AMW301']
+death_refs[969682]=['AMW302']
+events[969682]=[('BAPM','9 JUL 1839',O,['AMW301']),('BURI','12 JUL 1839',O,['AMW302'])]
+order[969411]=[969673,969682,969674]
+people.append((969683,969411,False,'Carolina','WÜSSLER','F',('9 JUL 1846',O),None,'','AMW309 AMW310 AMW305 AMW197 AMW228','La fille de Benedikt et de Cäcilia naît à Ohlsbach, le soir du 9 juillet, sept ans jour pour jour après son frère Jakob. Le lendemain, Michael Ficht et Ursula Faller sont présents à son baptême à Gengenbach.'))
+birth_refs[969683]=['AMW309']
+events[969683]=[('BAPM','10 JUL 1846',G,['AMW309'])]
+events[969393]=[('BAPM','5 MAY 1844',O,['WAI24'])]
+order[969411].append(969683)

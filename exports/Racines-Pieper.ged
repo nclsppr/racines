@@ -826,7 +826,7 @@
 2 CONC r leur identité. Les sept enfants de Marguerite sont déjà dénombrés à Freyming en février 1931, puis à nouveau en mai 1949. Le matricule du père présumé mentionne lui aussi sept enfants vivants. Six sont connus par leur préno
 2 CONC m dans les relevés. Le septième reste à identifier. Deux naissances de Merlebach citent Émile comme père. Le journal de janvier 1932 nomme Émile René et celui du 4 novembre 1937 Hildegarde Émilie. Le second précise son métier
 2 CONC , Bergmann, mineur. Un dossier de personnel à Saint-Avold pourrait donner son lieu de naissance et ses parents. Son employeur reste à identifier. Les deux annonces ne donnent pas le nom de la mère. À Forbach en 2015, les recherches a
-2 CONC u nom d’Émile et de Rose comme parents concordent avec le décès d’Irène, née en 1926.
+2 CONC u nom d’Émile et de Rose comme parents concordent avec le décès d’Irène, née en 1926. Le 12 août 1938, Le Lorrain signale à Merlebach la médaille de Rose, mère de six enfants. La liste reprend celle du Journal officiel.
 1 SOUR @SJ31F41@
 1 SOUR @SJO9@
 1 SOUR @SHBL3@
@@ -898,6 +898,9 @@
 1 SOUR @SSEL2@
 1 SOUR @SSEL3@
 1 SOUR @SSEL4@
+1 SOUR @SAMW107@
+1 SOUR @SAMW135@
+1 SOUR @SAMW136@
 0 @I13@ INDI
 1 NAME Rose /WALTER/
 2 GIVN Rose
@@ -950,7 +953,8 @@
 2 CONC 951 puis en 1952, la paroisse de Berghaupten annonce des messes pour deux défunts de Lorraine, le mineur Georg Walter et Anna Walter née Wußler. Leurs noms se retrouvent dans les tables de Merlebach. Les relevés du mariage de Rose e
 2 CONC n 1928, de celui de Sophie en 1932 et de celui d’Anne Marie en 1938 ressortent avec les deux mêmes parents. Louise, née en Allemagne en 1905, serait une sœur aînée. Le mariage n° 50 permettra de vérifier les noms des parents d
 2 CONC e Rose. Les journaux permettent de retrouver la remise de la médaille à Mme Leydinger-Walter. La fête des mères était annoncée le dimanche 14 mai 1939 à 11 h chez Gabrys, au 36 rue Principale à Freyming. Une Irène Walter naî
-2 CONC t à Merlebach le 1ᵉʳ juin 1926, à la même date et au même endroit qu’Irène Leydinger. Un relevé de son décès à Forbach renforce cette piste.
+2 CONC t à Merlebach le 1ᵉʳ juin 1926, à la même date et au même endroit qu’Irène Leydinger. Un relevé de son décès à Forbach renforce cette piste. Le 12 août 1938, Le Lorrain signale à Merlebach la médaille de Rose, mère de s
+2 CONC ix enfants. La liste reprend celle du Journal officiel.
 1 SOUR @SL9@
 1 SOUR @SFAMR1@
 1 SOUR @SLY1@
@@ -1044,6 +1048,9 @@
 1 SOUR @SDIOW5@
 1 SOUR @SLMP20@
 1 SOUR @SLMP21@
+1 SOUR @SAMW107@
+1 SOUR @SAMW135@
+1 SOUR @SAMW136@
 0 @I14@ INDI
 1 NAME Joseph Jean-Baptiste /CROUVOISIER/
 2 GIVN Joseph Jean-Baptiste
@@ -1714,7 +1721,8 @@
 2 CONC ait alors de l’état civil de Püttlingen. Le décret porte « Leidinger (Marguerite), femme Mohr ». Cette inversion probable des deux noms reste à vérifier dans le dossier 23834 X 26. Le décret du 6 février 1931 lui décerne la m
 2 CONC édaille de bronze de la Famille française. La liste donne le prénom Jean pour son mari, la commune de Freyming et le nombre de sept enfants. Le 4 mai 1949, Marguerite figure à nouveau dans une liste de bronze, avec sept enfants. Le f
 2 CONC onds 1675 W des Archives de la Moselle couvre cette seconde publication. La présence d’un dossier à son nom reste à vérifier. Le mariage d’Anne Barbe Mohr à Paris en 1934 situe sa mère Anne à Sainte-Marie-aux-Chênes. La paren
-2 CONC té de cette Anne avec Marguerite reste à vérifier.
+2 CONC té de cette Anne avec Marguerite reste à vérifier. En 1910, un avis du tribunal réunit à Pflugscheidt les noms de ses deux parents. En février 1932, la presse rapporte les noces d’or d’un mineur retraité du même nom que son p
+2 CONC ère.
 1 SOUR @SLY23@
 1 SOUR @SMND1@
 1 SOUR @SMND4@
@@ -1777,6 +1785,8 @@
 1 SOUR @SSEL2@
 1 SOUR @SSEL3@
 1 SOUR @SSEL4@
+1 SOUR @SAMW84@
+1 SOUR @SAMW92@
 0 @I26@ INDI
 1 NAME Georges /WALTER/
 2 GIVN Georges
@@ -2794,6 +2804,13 @@
 2 SOUR @SMV3@
 2 SOUR @SMV4@
 2 SOUR @SMV2@
+1 PROP
+2 DATE 7 NOV 1910
+2 PLAC Pflugscheid, Sarre, Allemagne
+2 SOUR @SAMW84@
+2 SOUR @SAMW87@
+2 SOUR @SAMW88@
+2 NOTE Le tribunal cite les deux époux au registre de Güchenbach, article 752, 2 Kurzstraße. La date est celle de la première publication.
 1 OCCU Mineur
 2 DATE 1904
 2 PLAC Pflugscheid, Sarre, Allemagne
@@ -2801,7 +2818,9 @@
 1 FAMS @F25@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Mineur à Pflugscheid au mariage de sa fille en 1904. Un mineur retraité du même nom figure dans l’annuaire de 1927. Le livre de Bernd Gauer suit sa famille jusque vers 1730. Falk renvoie à la notice 1405 de Gauer pour le couple e
-2 CONC t aux numéros 551 et 552 d’un autre livre de Schwarzenholz. Chercher les parents de Jakob dans son baptême de juin 1858 au Kb 3. Les Peter Mohr du XVIIIᵉ siècle restent hors de l’ascendance.
+2 CONC t aux numéros 551 et 552 d’un autre livre de Schwarzenholz. Chercher les parents de Jakob dans son baptême de juin 1858 au Kb 3. Les Peter Mohr du XVIIIᵉ siècle restent hors de l’ascendance. Le tribunal de Sarrebruck désigne Ja
+2 CONC kob Mohr, mineur, et Anna née Weiß comme propriétaires du 2 Kurzstraße à Pflugscheidt en 1910. L’annuaire de 1927 donne cette même adresse pour Jakob. Un article paru en 1932 annonce les noces d’or du mineur retraité Jakob Moh
+2 CONC r et raconte l’expulsion de sa famille de Lorraine en 1919. Le rapprochement est probable, car le lieu, le métier et l’année du mariage concordent. La femme et les enfants ne sont pas nommés dans l’article.
 1 SOUR @SSWM5@
 1 SOUR @SSW1@
 1 SOUR @SCGPM57@
@@ -2824,6 +2843,15 @@
 1 SOUR @SMZMPARIS@
 1 SOUR @SKBANNAR@
 1 SOUR @SPUE1@
+1 SOUR @SAMW83@
+1 SOUR @SAMW84@
+1 SOUR @SAMW86@
+1 SOUR @SAMW87@
+1 SOUR @SAMW88@
+1 SOUR @SAMW91@
+1 SOUR @SAMW92@
+1 SOUR @SAMW128@
+1 SOUR @SAMW93@
 0 @I51@ INDI
 1 NAME Anna /WEIS/
 2 GIVN Anna
@@ -2840,12 +2868,22 @@
 2 PLAC Pflugscheid, Sarre, Allemagne
 2 SOUR @SMV4@
 2 SOUR @SKBANNAR@
+1 PROP
+2 DATE 7 NOV 1910
+2 PLAC Pflugscheid, Sarre, Allemagne
+2 SOUR @SAMW84@
+2 SOUR @SAMW87@
+2 SOUR @SAMW88@
+2 NOTE Le tribunal cite les deux époux au registre de Güchenbach, article 752, 2 Kurzstraße. La date est celle de la première publication.
 1 FAMC @F51@
 2 STAT challenged
 1 FAMS @F25@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Le mariage de sa fille en 1904 nomme Anna Weis à Pflugscheid. Vogt et Falk proposent Peter Weis et Anna Maria Leinenbach pour parents. Falk la nomme Anna-Katharina, née le 13 août. Lecoeuvre indique le 5 août et donne pour parents l
-2 CONC e couple que d’autres placent une génération plus haut. Vérifier le baptême dans le Kb 3 de Schwarzenholz. Le livre de Gauer remonte au moins à 1797 dans cette famille. Cette indication ne départage pas les filiations.
+2 CONC e couple que d’autres placent une génération plus haut. Vérifier le baptême dans le Kb 3 de Schwarzenholz. Le livre de Gauer remonte au moins à 1797 dans cette famille. Cette indication ne départage pas les filiations. Le tribuna
+2 CONC l de Sarrebruck désigne Jakob Mohr, mineur, et Anna née Weiß comme propriétaires du 2 Kurzstraße à Pflugscheidt en 1910. L’annuaire de 1927 donne cette même adresse pour Jakob. Un article paru en 1932 annonce les noces d’or d
+2 CONC u mineur retraité Jakob Mohr et raconte l’expulsion de sa famille de Lorraine en 1919. Le rapprochement est probable, car le lieu, le métier et l’année du mariage concordent. La femme et les enfants ne sont pas nommés dans l’ar
+2 CONC ticle.
 1 SOUR @SSWM5@
 1 SOUR @SSWM4@
 1 SOUR @SCGPM57@
@@ -2873,6 +2911,16 @@
 1 SOUR @SWZ102@
 1 SOUR @SWZ103@
 1 SOUR @SMZMPARIS@
+1 SOUR @SAMW83@
+1 SOUR @SAMW84@
+1 SOUR @SAMW86@
+1 SOUR @SAMW87@
+1 SOUR @SAMW88@
+1 SOUR @SMO1@
+1 SOUR @SAMW91@
+1 SOUR @SAMW92@
+1 SOUR @SAMW128@
+1 SOUR @SAMW93@
 0 @I56@ INDI
 1 NAME François Germain Joseph /CROUVOISIER/
 2 GIVN François Germain Joseph
@@ -9287,7 +9335,7 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Veuf d’Anne Petit, le fileur de laine de 36 ans signe Peter Leidinger à son mariage avec Anne Possert en 1787. François Schneider, manœuvre de Téterchen, est son oncle maternel. Sa sépulture mentionne le même métier. Le décè
 2 CONC s de son fils en 1871 le dit charpentier. Le baptême du 2 février 1750 présente une variante du prénom de sa mère. Le lien avec Simon demeure probable. Au baptême d’Anne Marie en septembre 1789, il est dit journalier et signe Pet
-2 CONC er Leidinger comme en 1787. Il meurt neuf mois et demi avant la naissance de Pierre.
+2 CONC er Leidinger comme en 1787. Il meurt neuf mois et demi avant la naissance de Pierre. Catherine Crauser, épouse de Mathis Bernard, est sa marraine. En 1744 déjà, Simon Leidinger avait été parrain du fils du couple.
 1 SOUR @STE36@
 1 SOUR @STE25@
 1 SOUR @STE26@
@@ -9300,6 +9348,7 @@
 1 SOUR @SLY37@
 1 SOUR @SGR1@
 1 SOUR @SCB1@
+1 SOUR @SAMW207@
 0 @I385@ INDI
 1 NAME Anne /POSSERT/
 2 GIVN Anne
@@ -13555,16 +13604,27 @@
 2 SOUR @STE7@
 2 NOTE Jour lu sur le second exemplaire.
 1 OCCU Cordonnier
+2 DATE 3 MAY 1744
+2 PLAC Téterchen
+2 SOUR @SAMW207@
+1 OCCU Cordonnier
 2 DATE 1750
 2 PLAC Téterchen
 2 SOUR @STE2@
 2 SOUR @STE9@
 2 SOUR @STE8@
+1 ASSO @I969707@
+2 RELA Filleul
+2 SOUR @STE1@
+1 ASSO @I969711@
+2 RELA Filleul
+2 SOUR @SAMW185@
 1 FAMC @F768@
 1 FAMS @F384@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Le baptême de février 1721 le nomme Simon. En novembre 1718, la fille de Pierre et Élisabeth est Anne Marguerite. Cordonnier, Simon signe aux baptêmes de 1750 et 1754. Le décès le dit âgé de 36 ans, deux ans de plus que ne le lai
-2 CONC sserait attendre le baptême.
+2 CONC sserait attendre le baptême. Encore garçon, Simon tient sur les fonts le fils de Suzanne Leidinger en novembre 1741. Au lendemain de son mariage il signe comme parrain du petit Simon Schneider. Le 3 mai 1744, le curé le qualifie déj
+2 CONC à de garçon cordonnier lorsqu’il est parrain de Simon Bernard, fils de Mathis et Catherine Crauser.
 1 SOUR @STE6@
 1 SOUR @STE7@
 1 SOUR @STE8@
@@ -13572,6 +13632,13 @@
 1 SOUR @STE2@
 1 SOUR @STE9@
 1 SOUR @STE10@
+1 SOUR @SAMW185@
+1 SOUR @SAMW186@
+1 SOUR @SAMW188@
+1 SOUR @SAMW189@
+1 SOUR @SAMW173@
+1 SOUR @SAMW174@
+1 SOUR @SAMW207@
 0 @I769@ INDI
 1 NAME Marguerite /SCHNEIDER/
 2 GIVN Marguerite
@@ -13580,11 +13647,24 @@
 1 FAMC @F769@
 1 FAMS @F384@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Marguerite au mariage de 1745 et à la naissance de sa fille en 1754. Le baptême de Pierre en 1750 donne Magdelaine et le mariage de Pierre en 1787 mentionne son oncle maternel François Schneider.
+1 NOTE Marguerite au mariage de 1745 et à la naissance de sa fille en 1754. Le baptême de Pierre en 1750 donne Magdelaine et le mariage de Pierre en 1787 mentionne son oncle maternel François Schneider. Le lendemain de son mariage, Simon es
+2 CONC t parrain du fils d’Étienne Schneider. Les prénoms des parents de Marguerite concordent avec ceux des parents de Stephanus, baptisé en 1719. L’arbre d’Annie Korzen attribue le 7 mars 1725 à Marguerite et à Mathieu, et le 13 no
+2 CONC vembre 1769 au décès de Marguerite. Les actes correspondants manquent encore. L’échange de parrainages avec le foyer Bernard et Crauser conforte l’identification de la famille de Pierre, malgré les deux prénoms de la mère.
 1 SOUR @STE1@
 1 SOUR @STE2@
 1 SOUR @STE9@
 1 SOUR @STE4@
+1 SOUR @SAMW168@
+1 SOUR @SAMW169@
+1 SOUR @SAMW172@
+1 SOUR @SAMW173@
+1 SOUR @SAMW174@
+1 SOUR @SAMW176@
+1 SOUR @SAMW177@
+1 SOUR @SAMW178@
+1 SOUR @SAMW179@
+1 SOUR @SAMW207@
+1 SOUR @SAMW209@
 0 @I770@ INDI
 1 NAME Gaspard /POSSERT/
 2 GIVN Gaspard
@@ -18346,11 +18426,17 @@
 1 FAMC @F1536@
 1 FAMS @F768@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Il épouse Élisabeth en 1718. Le mariage de Simon le dit déjà décédé en 1745.
+1 NOTE Il épouse Élisabeth en 1718. Le mariage de Simon le dit déjà décédé en 1745. Annie Korzen donne aussi Suzanne, épouse de Nicolas Bettinger, au couple. Le baptême d’un de ses enfants nomme Simon Leidinger comme parrain. Il rest
+2 CONC e à vérifier le mariage de Suzanne. Holling apparaît aussi dans la mention du parrain André Leidinger en 1718. Le lien entre les deux hommes reste à établir.
 1 SOUR @STE5@
 1 SOUR @STE1@
 1 SOUR @STE6@
 1 SOUR @STE10@
+1 SOUR @SAMW185@
+1 SOUR @SAMW186@
+1 SOUR @SAMW187@
+1 SOUR @SAMW188@
+1 SOUR @SAMW195@
 0 @I1537@ INDI
 1 NAME Élisabeth /CRAUSER/
 2 GIVN Élisabeth
@@ -18363,28 +18449,74 @@
 1 FAMC @F1537@
 1 FAMS @F768@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Son baptême se lit le 23 janvier 1701 à Téterchen. Étienne Linday et Élisabeth Gillet sont parrain et marraine. Le relevé Betting propose février.
+1 NOTE Son baptême se lit le 23 janvier 1701 à Téterchen. Étienne Linday et Élisabeth Gillet sont parrain et marraine. Le relevé Betting propose février. Ses parents font baptiser leurs jumelles en 1702, Suzanne en 1704 et Simon en 1705
+2 CONC . Annie Korzen donne aussi Suzanne, épouse de Nicolas Bettinger, au couple. Le baptême d’un de ses enfants nomme Simon Leidinger comme parrain. Il reste à vérifier le mariage de Suzanne.
 1 SOUR @STE11@
 1 SOUR @STE5@
 1 SOUR @STE6@
 1 SOUR @STE15@
+1 SOUR @SAMW190@
+1 SOUR @SAMW191@
+1 SOUR @SAMW192@
+1 SOUR @STE8@
+1 SOUR @SAMW185@
+1 SOUR @SAMW186@
+1 SOUR @SAMW187@
+1 SOUR @SAMW188@
 0 @I1538@ INDI
 1 NAME Pierre /SCHNEIDER/
 2 GIVN Pierre
 2 SURN SCHNEIDER
 1 SEX M
+1 FAMC @F1538@
+2 STAT challenged
 1 FAMS @F769@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Père de Marguerite au mariage de 1745.
+1 NOTE Père de Marguerite au mariage de 1745. Le baptême de Stephanus en 1719 nomme Pierre Schneider et Anne Marie. Le même couple paraît au mariage de Marguerite en 1745. L’arbre d’Annie Korzen situe le décès de Pierre au 8 avril 176
+2 CONC 2, date à vérifier. Hubert Betting, d’après Alain Tiercelin, le dit maréchal-ferrant et fils de Jean Schneider et Anne Gange. Ces renseignements restent à vérifier. Un Jean Schneider, maréchal-ferrant, est en 1752 l’oncle et l
+2 CONC e tuteur d’un fils de Philippe Eblinger. Le registre cite aussi un Jean Pierre Schneider du même métier en 1753. Les initiales PS reviennent aux baptêmes de 1718, 1721 et 1722, puis au mariage Crauser et Schoumacher en février 1723
+2 CONC . Il reste à identifier le signataire avec le père de Marguerite.
 1 SOUR @STE1@
+1 SOUR @SAMW168@
+1 SOUR @SAMW169@
+1 SOUR @SAMW193@
+1 SOUR @SAMW181@
+1 SOUR @SAMW172@
+1 SOUR @SAMW204@
+1 SOUR @SAMW210@
+1 SOUR @SAMW211@
+1 SOUR @SAMW229@
+1 SOUR @SAMW230@
+1 SOUR @SAMW231@
+1 SOUR @STE7@
 0 @I1539@ INDI
-1 NAME Anne Marie
+1 NAME Anne Marie /EBLINGER/
 2 GIVN Anne Marie
+2 SURN EBLINGER
 1 SEX F
+1 ASSO @I969714@
+2 RELA Filleul possible
+2 SOUR @SAMW193@
+2 SOUR @SAMW203@
+1 FAMC @F1539@
+2 STAT challenged
 1 FAMS @F769@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Mère de Marguerite. Son nom paraît être Erlinger dans le registre. Elle est décédée avant 1745.
+1 NOTE Mère de Marguerite. La lecture Eblinger reste probable. Au mariage de 1745, les lettres du nom sont serrées. Le baptême de Stephanus Schneider en 1719 donne les mêmes prénoms aux parents et permet de comparer la graphie. Marguerit
+2 CONC e avait perdu sa mère avant de se marier. Le 26 juin 1740 donné par Annie Korzen reste à contrôler. Hubert Betting, d’après Alain Tiercelin, la dit née le 14 octobre 1685. Il lui donne pour parents Jean Adam Eblinger et Barbe May
+2 CONC er. Ils sont bien les parents de Jean, marié en 1717. Dans un acte de décembre 1717, une Anne Marie Eblinger est marraine du fils de Jean. Ce parrainage rend la fratrie plausible sans établir le lien.
 1 SOUR @STE1@
+1 SOUR @SAMW169@
+1 SOUR @SAMW168@
+1 SOUR @SAMW193@
+1 SOUR @SAMW170@
+1 SOUR @STE2@
+1 SOUR @SAMW180@
+1 SOUR @SAMW172@
+1 SOUR @SAMW203@
+1 SOUR @SAMW205@
+1 SOUR @SAMW206@
+1 SOUR @STE5@
 0 @I1540@ INDI
 1 NAME Gaspard /BOSERT/
 2 GIVN Gaspard
@@ -22558,10 +22690,12 @@
 1 FAMS @F1536@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Père de Pierre d’après le mariage de 1718. Le mariage de 1676 avec Catherine vient de la généalogie de Chantal Bausmayer. Un Albertus Leidinger est mentionné au bas de l’acte de 1718. Le décès de 1707 avancé par un arbre es
-2 CONC t donc incertain.
+2 CONC t donc incertain. Le mariage de 1718 renvoie à Holling. Un André Leidinger de ce village est parrain d’Anne Marguerite la même année. Le lien avec cet André est à vérifier.
 1 SOUR @STE5@
 1 SOUR @STE20@
 1 SOUR @SCB1@
+1 SOUR @STE10@
+1 SOUR @SAMW195@
 0 @I3073@ INDI
 1 NAME Catherine /POP/
 2 GIVN Catherine
@@ -22569,9 +22703,11 @@
 1 SEX F
 1 FAMS @F1536@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Pop au mariage de son fils. Également transcrit Poppe.
+1 NOTE Pop au mariage de son fils. Également transcrit Poppe. Le mariage de 1718 renvoie à Holling. Un André Leidinger de ce village est parrain d’Anne Marguerite la même année. Le lien avec cet André est à vérifier.
 1 SOUR @STE5@
 1 SOUR @SCB1@
+1 SOUR @STE10@
+1 SOUR @SAMW195@
 0 @I3074@ INDI
 1 NAME André /CRAUSER/
 2 GIVN André
@@ -22579,9 +22715,14 @@
 1 SEX M
 1 FAMS @F1537@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE André au baptême de sa fille Élisabeth et dans le mariage de celle-ci en 1718.
+1 NOTE André au baptême de sa fille Élisabeth et dans le mariage de celle-ci en 1718. Après Élisabeth, le curé de Téterchen inscrit les jumelles Anne et Jeanne le 27 octobre 1702, puis Suzanne le 21 mars 1704 et Simon le 10 décembre 170
+2 CONC 5. Les actes donnent le prénom Madeleine à la mère.
 1 SOUR @STE11@
 1 SOUR @STE5@
+1 SOUR @SAMW190@
+1 SOUR @SAMW191@
+1 SOUR @SAMW192@
+1 SOUR @STE8@
 0 @I3075@ INDI
 1 NAME Madeleine /BONNEL/
 2 GIVN Madeleine
@@ -22589,10 +22730,61 @@
 1 SEX F
 1 FAMS @F1537@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE La mère d’Élisabeth porte un nom lu Bonnel dans les actes, transcrit Bonnert dans un relevé.
+1 NOTE La mère d’Élisabeth porte un nom lu Bonnel dans les actes, transcrit Bonnert dans un relevé. Après Élisabeth, le curé de Téterchen inscrit les jumelles Anne et Jeanne le 27 octobre 1702, puis Suzanne le 21 mars 1704 et Simon l
+2 CONC e 10 décembre 1705. Les actes donnent le prénom Madeleine à la mère. Une marraine du même nom est citée en 1699. Son lieu d’origine semble être Ottonville. On ignore s’il s’agit de la même femme.
 1 SOUR @STE11@
 1 SOUR @STE5@
 1 SOUR @STE15@
+1 SOUR @SAMW190@
+1 SOUR @SAMW191@
+1 SOUR @SAMW192@
+1 SOUR @STE8@
+1 SOUR @SAMW194@
+0 @I3076@ INDI
+1 NAME Jean /SCHNEIDER/
+2 GIVN Jean
+2 SURN SCHNEIDER
+1 SEX M
+1 FAMS @F1538@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Père proposé pour Pierre par Hubert Betting, d’après Alain Tiercelin. Le décès de 1709 et la filiation attendent une vérification au registre de Téterchen. La fiche de Jean cite Arlette Caye.
+1 SOUR @SAMW204@
+1 SOUR @SAMW217@
+0 @I3077@ INDI
+1 NAME Anne /GANGE/
+2 GIVN Anne
+2 SURN GANGE
+1 SEX F
+1 FAMS @F1538@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Mère proposée pour Pierre dans le relevé d’Hubert Betting, qui la dit décédée en 1709. La source citée est Alain Tiercelin. Aucun acte de filiation retrouvé à ce jour. La fiche d’Anne cite Arlette Caye.
+1 SOUR @SAMW204@
+1 SOUR @SAMW218@
+0 @I3078@ INDI
+1 NAME Jean Adam /EBLINGER/
+2 GIVN Jean Adam
+2 SURN EBLINGER
+1 SEX M
+1 FAMS @F1539@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Le 21 janvier 1717 à Téterchen, Jean épouse Anne Marie, appelée Versio dans les actes suivants. Le curé nomme Jean Adam Eblinger et Barbe Mayer comme parents du marié. Leur fille proposée, Anne Marie, porte le même nom que la mar
+2 CONC raine du fils de Jean. Son lien avec le couple reste à vérifier.
+1 SOUR @STE5@
+1 SOUR @SAMW193@
+1 SOUR @SAMW203@
+1 SOUR @SAMW205@
+0 @I3079@ INDI
+1 NAME Barbe /MAYER/
+2 GIVN Barbe
+2 SURN MAYER
+1 SEX F
+1 FAMS @F1539@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Mère de Jean au mariage de 1717. Le relevé d’Hubert Betting lui attribue aussi Anne Marie et situe son décès en 1718. Il faut retrouver la sépulture et un acte qui établisse cette seconde filiation.
+1 SOUR @STE5@
+1 SOUR @SAMW193@
+1 SOUR @SAMW203@
+1 SOUR @SAMW206@
 0 @I3084@ INDI
 1 NAME Benoît /SACKSTETTER/
 2 GIVN Benoît
@@ -30629,6 +30821,9 @@
 2 PLAC Sainte-Marie-aux-Chênes
 2 SOUR @SLY25@
 2 SOUR @SLY23@
+2 SOUR @SAMW111@
+2 SOUR @SAMW104@
+2 SOUR @SAMW105@
 1 DEAT
 2 DATE 24 JUL 1962
 2 PLAC Freyming
@@ -30640,9 +30835,13 @@
 1 NOTE Le journal donne le nom, l’âge et la commune d’origine de Jean, sans date de naissance complète.
 1 FAMS @F960001@
 1 FAMC @F12@
-1 NOTE Mariage avec Sophie Porta à Schœneck le 26 septembre 1927, porté en marge de la naissance.
+1 NOTE Un Jean Leydinger de Sainte-Marie-aux-Chênes, mineur de 22 ans au puits Simon, paraît dans Le Messin en mars 1927. En 1934, François et Jean Leidinger sont cités comme frères. Les âges publiés concordent. Mariage avec Sophie Port
+2 CONC a à Schœneck le 26 septembre 1927, porté en marge de la naissance.
 1 SOUR @SLY25@
 1 SOUR @SLY23@
+1 SOUR @SAMW111@
+1 SOUR @SAMW104@
+1 SOUR @SAMW105@
 0 @I940011@ INDI
 1 NAME Élisabeth /KIEFFER/
 2 GIVN Élisabeth
@@ -30805,6 +31004,9 @@
 2 SOUR @SLY58@
 2 SOUR @SLY8@
 2 SOUR @SMID1@
+2 SOUR @SAMW104@
+2 SOUR @SAMW105@
+2 SOUR @SLY83@
 1 DEAT
 2 DATE 9 FEB 1994
 2 PLAC Haguenau
@@ -30814,16 +31016,23 @@
 2 SOUR @SLY58@
 2 SOUR @SLY8@
 2 SOUR @SMID1@
+2 SOUR @SAMW104@
+2 SOUR @SAMW105@
+2 SOUR @SLY83@
 1 FAMC @F12@
 2 STAT challenged
 1 FAMS @F960003@
-1 NOTE Franz Adam dans la table de Roncourt, acte n° 15. Le relevé du mariage dans le Bas-Rhin désigne Jean et Marguerite Mohr comme parents. Décès n° 94.
+1 NOTE Franz Adam dans la table de Roncourt, acte n° 15. Le relevé du mariage dans le Bas-Rhin désigne Jean et Marguerite Mohr comme parents. Décès n° 94. En juin 1934 la presse nomme les frères François et Jean Leidinger à Merlebach
+2 CONC . En juillet les âges publiés, 25 ans et 29 ans, concordent avec les leurs. Le journal ne donne pas les parents.
 1 SOUR @SLY22@
 1 SOUR @SMV9@
 1 SOUR @SLY55@
 1 SOUR @SLY58@
 1 SOUR @SLY8@
 1 SOUR @SMID1@
+1 SOUR @SAMW104@
+1 SOUR @SAMW105@
+1 SOUR @SLY83@
 0 @I960003@ INDI
 1 NAME Anne /LEYDINGER/
 2 GIVN Anne
@@ -31122,7 +31331,8 @@
 2 SOUR @SEG7@
 2 SOUR @SLMP18@
 1 FAMS @F960003@
-1 NOTE La presse la cite parmi les médaillées de bronze en 1954. Le mariage est relevé à Oberdorf-Spachbach en 1931. La filiation de Mariette, née deux ans plus tôt, est une hypothèse.
+1 NOTE La presse la cite parmi les médaillées de bronze en 1954. Le mariage est relevé à Oberdorf-Spachbach en 1931. La filiation de Mariette, née deux ans plus tôt, est une hypothèse. Claude Ferber indique le report de ce mariage en mar
+2 CONC ge de l’acte de naissance n° 15 de Kaltenhouse. La marge reste à relire.
 1 SOUR @SMV19@
 1 SOUR @SLY83@
 1 SOUR @SLY55@
@@ -62656,7 +62866,9 @@
 2 SOUR @SRWG30@
 1 FAMC @F969304@
 1 FAMS @F969007@
-1 NOTE Le 5 février 1821, au mariage avec Barbara Brüderle, le curé lui donne 21 ans. Lorsqu’il se remarie avec Magdalena Haberer en 1851, le registre précise sa date de naissance. Anton avait donc déjà 22 ans à son premier mariage.
+1 NOTE Le 5 février 1821, au mariage avec Barbara Brüderle, le curé lui donne 21 ans. Lorsqu’il se remarie avec Magdalena Haberer en 1851, le registre précise sa date de naissance. Anton avait donc déjà 22 ans à son premier mariage. L
+2 CONC e 25 mars 1822, le registre des garanties de Berghaupten associe Anton Walter, journalier, à Barbara Brüderle pour 150 florins. Le même jour un Anton Walter est créancier du tailleur Johann Benz pour 50 florins. Les motifs ne sont pa
+2 CONC s précisés.
 1 SOUR @SRWG30@
 1 SOUR @SRWG34@
 1 SOUR @SRWG35@
@@ -62664,6 +62876,11 @@
 1 SOUR @SBWJ1@
 1 SOUR @SRHG259@
 1 SOUR @SRHG263@
+1 SOUR @SAMW153@
+1 SOUR @SAMW154@
+1 SOUR @SAMW155@
+1 SOUR @SAMW162@
+1 SOUR @SAMW163@
 0 @I969005@ INDI
 1 NAME Barbara /BRÜDERLE/
 2 GIVN Barbara
@@ -62679,11 +62896,16 @@
 2 SOUR @SRWG38@
 1 FAMC @F969305@
 1 FAMS @F969007@
-1 NOTE Fille de Johannes Brüderle et d’Ursula Billian. Elle meurt à 47 ans. À la page 363, son acte porte le n° 13, alors que la table indique le n° 12.
+1 NOTE Fille de Johannes Brüderle et d’Ursula Billian. Elle meurt à 47 ans. À la page 363, son acte porte le n° 13, alors que la table indique le n° 12. Le 13 juillet 1820 figure une tutelle au nom de Barbara Brüderle. Le 25 mars 1822
+2 CONC , une Barbara de ce nom est créancière d’Anton Walter pour 150 florins à Berghaupten. Le registre ne précise pas le lien entre eux.
 1 SOUR @SRWG38@
 1 SOUR @SRWG39@
 1 SOUR @SBWJ10@
 1 SOUR @SBGE2@
+1 SOUR @SAMW153@
+1 SOUR @SAMW154@
+1 SOUR @SAMW156@
+1 SOUR @SAMW157@
 0 @I969008@ INDI
 1 NAME Georg /WALTER/
 2 GIVN Georg
@@ -63118,8 +63340,10 @@
 2 SOUR @SRHG176@
 2 SOUR @SRHG259@
 2 SOUR @SRHG266@
+2 SOUR @SAMW2@
 1 FAMS @F969304@
-1 NOTE Deux de ses fils se marient le même matin à Berghaupten, le 5 février 1821. Franziska se marie en 1825, puis Maria Anna et Joseph le même jour en 1826. On ignore s’il est aussi le veuf qui épouse Agnes Schmid en 1818.
+1 NOTE Deux de ses fils se marient le même matin à Berghaupten, le 5 février 1821. Franziska se marie en 1825, puis Maria Anna et Joseph le même jour en 1826. On ignore s’il est aussi le veuf qui épouse Agnes Schmid en 1818. Le remariag
+2 CONC e de Georg à Gengenbach en 1861 rappelle qu’il était citoyen et cultivateur à Berghaupten.
 1 SOUR @SBWJ10@
 1 SOUR @SBGE1@
 1 SOUR @SBGE5@
@@ -63130,6 +63354,7 @@
 1 SOUR @SRHG176@
 1 SOUR @SRHG259@
 1 SOUR @SRHG266@
+1 SOUR @SAMW2@
 0 @I969312@ INDI
 1 NAME Viktoria /GEPPERT/
 2 GIVN Viktoria
@@ -63148,8 +63373,10 @@
 2 SOUR @SRHG259@
 2 SOUR @SRHG267@
 2 SOUR @SRHG268@
+2 SOUR @SAMW2@
 1 FAMS @F969304@
-1 NOTE Déjà décédée au mariage de ses fils Georg et Anton. Un témoin porte son nom de naissance, Franz Geppert. Le registre ne précise pas leur parenté.
+1 NOTE Déjà décédée au mariage de ses fils Georg et Anton. Un témoin porte son nom de naissance, Franz Geppert. Le registre ne précise pas leur parenté. Quarante ans après le premier mariage, le nom de la mère de Georg reparaît sou
+2 CONC s la forme Göppert.
 1 SOUR @SBWJ10@
 1 SOUR @SBGE1@
 1 SOUR @SBGE5@
@@ -63161,11 +63388,21 @@
 1 SOUR @SRHG259@
 1 SOUR @SRHG267@
 1 SOUR @SRHG268@
+1 SOUR @SAMW2@
 0 @I969313@ INDI
 1 NAME Georg /WALTER/
 2 GIVN Georg
 2 SURN WALTER
 1 SEX M
+1 BIRT
+2 DATE 17 APR 1795
+2 SOUR @SAMW2@
+2 SOUR @SAMW4@
+2 SOUR @SAMW5@
+1 DEAT
+2 DATE 26 MAY 1866
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SAMW6@
 1 OCCU Exploitant de la scierie municipale
 2 SOUR @SBGE1@
 2 SOUR @SBGE5@
@@ -63185,10 +63422,28 @@
 2 SOUR @SRHG133@
 2 SOUR @SRHG259@
 2 SOUR @SRHG261@
+2 SOUR @SAMW1@
+2 SOUR @SAMW2@
+2 SOUR @SAMW3@
+2 SOUR @SAMW4@
+2 SOUR @SAMW5@
+2 SOUR @SAMW6@
+2 SOUR @SAMW7@
+2 SOUR @SAMW8@
+2 SOUR @SAMW11@
+2 SOUR @SAMW13@
+2 SOUR @SAMW285@
+2 SOUR @SAMW286@
+1 BURI
+2 DATE 29 MAY 1866
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SAMW6@
 1 FAMC @F969304@
 1 FAMS @F969389@
+1 FAMS @F969408@
 1 NOTE À 26 ans, il épouse Franziska Schirmeier à Berghaupten. Son frère Anton se marie à la même heure. Citoyen de Berghaupten, il prend à ferme la scierie de la ville de Gengenbach. Le baptême de Joannes Georgius indexé en 1795 conco
-2 CONC rde avec l’âge au mariage.
+2 CONC rde avec l’âge au mariage. Le registre de Zunsweier inscrit le scieur de Berghaupten comme créancier de 300 florins en décembre 1830. Veuf en décembre 1860, il épouse Ottilia Kälble le 18 juillet 1861. Ce second acte donne sa dat
+2 CONC e de naissance et ses parents. Le jour se lit 17 par comparaison avec le mariage précédent. Il meurt à Gengenbach à 71 ans, à dix-sept heures trente.
 1 SOUR @SBGE1@
 1 SOUR @SBGE5@
 1 SOUR @SBGE6@
@@ -63207,6 +63462,18 @@
 1 SOUR @SRHG133@
 1 SOUR @SRHG259@
 1 SOUR @SRHG261@
+1 SOUR @SAMW1@
+1 SOUR @SAMW2@
+1 SOUR @SAMW3@
+1 SOUR @SAMW4@
+1 SOUR @SAMW5@
+1 SOUR @SAMW6@
+1 SOUR @SAMW7@
+1 SOUR @SAMW8@
+1 SOUR @SAMW11@
+1 SOUR @SAMW13@
+1 SOUR @SAMW285@
+1 SOUR @SAMW286@
 0 @I969314@ INDI
 1 NAME Johannes /BRÜDERLE/
 2 GIVN Johannes
@@ -63235,24 +63502,45 @@
 2 SOUR @SBGE2@
 2 SOUR @SBGE8@
 2 SOUR @SBGE9@
+2 SOUR @SAMW156@
+2 SOUR @SAMW157@
+2 SOUR @SAMW222@
+2 SOUR @SAMW248@
+2 SOUR @SAMW249@
+2 SOUR @SAMW250@
 1 FAMS @F969305@
-1 NOTE Le mariage de Zözilia nomme deux Ursula. La mère de la mariée est née Billian et celle du marié est née Walter.
+1 NOTE Le mariage de Zözilia nomme deux Ursula. La mère de la mariée est née Billian et celle du marié est née Walter. Un Michael Billian se retrouve à la fois dans les écritures de tutelle de 1820 et au mariage de Zözilia en 1827. So
+2 CONC n degré de parenté avec Ursula est inconnu.
 1 SOUR @SBWJ10@
 1 SOUR @SBGE2@
 1 SOUR @SBGE8@
 1 SOUR @SBGE9@
+1 SOUR @SAMW156@
+1 SOUR @SAMW157@
+1 SOUR @SAMW222@
+1 SOUR @SAMW248@
+1 SOUR @SAMW249@
+1 SOUR @SAMW250@
 0 @I969316@ INDI
 1 NAME Zözilia /BRÜDERLE/
 2 GIVN Zözilia
 2 SURN BRÜDERLE
 1 SEX F
 1 FAMC @F969305@
+1 ASSO @I969679@
+2 RELA Témoin possible
+2 SOUR @SBGE2@
+2 SOUR @SAMW157@
+2 SOUR @SAWZ11@
 1 FAMS @F969306@
-1 NOTE Son mariage du 16 juillet 1827 confirme les noms des parents de sa sœur Barbara.
+1 NOTE Son mariage du 16 juillet 1827 confirme les noms des parents de sa sœur Barbara. Michael Billian figure au mariage. Le 10 août 1820, un tailleur du même nom se trouve en regard de Cäcilia Brüderle dans une inscription de tutelle. Ra
+2 CONC pprochement à vérifier.
 1 SOUR @SBGE2@
 1 SOUR @SBGE3@
 1 SOUR @SBGE8@
 1 SOUR @SBWJ10@
+1 SOUR @SAMW156@
+1 SOUR @SAMW157@
 0 @I969317@ INDI
 1 NAME Georg /EHRET/
 2 GIVN Georg
@@ -64894,13 +65182,41 @@
 2 SOUR @SWAI21@
 2 SOUR @SWAI18@
 2 SOUR @SWAI16@
+2 SOUR @SAMW42@
+2 SOUR @SAMW43@
+2 SOUR @SAMW68@
+2 SOUR @SAMW70@
+2 SOUR @SAMW75@
+2 SOUR @SWHK72@
+2 SOUR @SAMW47@
+2 SOUR @SAMW53@
+1 FAMC @F969410@
+2 STAT challenged
+1 ASSO @I969665@
+2 RELA Filleule possible
+2 SOUR @SWHK72@
+2 SOUR @SSWN17@
+1 ASSO @I969666@
+2 RELA Filleule possible
+2 SOUR @SAMW47@
+2 SOUR @SAMW53@
+2 SOUR @SSWN17@
 1 FAMS @F969323@
-1 NOTE Âgé de 27 ans au mariage. Le jour des noces, Joseph Armbruster se marie aussi à Gengenbach.
+1 NOTE Âgé de 27 ans au mariage. Le jour des noces, Joseph Armbruster se marie aussi à Gengenbach. Les noms des parents et le lieu suggèrent la famille du vigneron Michael Wüßler et de Theresia Bauer. La filiation reste à vérifier. Un A
+2 CONC ugustin Wüßler est parrain chez Andreas et Franziska en 1838 et 1839.
 1 SOUR @SSWN17@
 1 SOUR @SWAI20@
 1 SOUR @SWAI21@
 1 SOUR @SWAI18@
 1 SOUR @SWAI16@
+1 SOUR @SAMW42@
+1 SOUR @SAMW43@
+1 SOUR @SAMW68@
+1 SOUR @SAMW70@
+1 SOUR @SAMW75@
+1 SOUR @SWHK72@
+1 SOUR @SAMW47@
+1 SOUR @SAMW53@
 0 @I969384@ INDI
 1 NAME Ursula /BAIER/
 2 GIVN Ursula
@@ -65097,8 +65413,12 @@
 2 SOUR @SWAP24@
 2 SOUR @SWAP25@
 2 SOUR @SWAP26@
+1 BAPM
+2 DATE 5 MAY 1844
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAI24@
 1 FAMC @F969323@
-1 NOTE Le même couple figure en 1844 à la naissance de la petite Helena, sœur cadette de Theresia.
+1 NOTE Le même couple figure en 1844 à la naissance de la petite Helena, sœur cadette de Theresia. Née à sept heures du matin, elle est baptisée le lendemain à dix-sept heures.
 1 SOUR @SWAI24@
 1 SOUR @SWAI25@
 1 SOUR @SWAI18@
@@ -65129,6 +65449,11 @@
 2 SOUR @SAWZ3@
 2 SOUR @SBAW16@
 2 SOUR @SBAW13@
+2 SOUR @SAWZ33@
+2 SOUR @SAMW72@
+2 SOUR @SAMW158@
+2 SOUR @SAMW154@
+2 SOUR @SAMW163@
 1 OCCU Journalier
 2 SOUR @SAWZ4@
 2 SOUR @SAWZ5@
@@ -65141,6 +65466,11 @@
 2 SOUR @SAWZ3@
 2 SOUR @SBAW16@
 2 SOUR @SBAW13@
+2 SOUR @SAWZ33@
+2 SOUR @SAMW72@
+2 SOUR @SAMW158@
+2 SOUR @SAMW154@
+2 SOUR @SAMW163@
 1 BURI
 2 DATE 25 SEP 1852
 2 PLAC Berghaupten, Bade, Allemagne
@@ -65149,7 +65479,8 @@
 2 STAT challenged
 1 FAMS @F969318@
 1 FAMS @F969327@
-1 NOTE Mort à 46 ans. Le mariage de 1832 le dit veuf. Le prénom, la profession et la succession des actes suggèrent qu’il est le marié de 1831. La filiation et le premier mariage restent à confirmer ensemble.
+1 NOTE Mort à 46 ans. Le mariage de 1832 le dit veuf. Le prénom, la profession et la succession des actes suggèrent qu’il est le marié de 1831. La filiation et le premier mariage restent à confirmer ensemble. Deux mentions de tutelle, e
+2 CONC n 1818 et 1821, au nom de Franz Karl Brüderle restent à identifier. Karl est aussi le prénom d’un voisin des terres Lienhard en 1852.
 1 SOUR @SAWZ4@
 1 SOUR @SAWZ5@
 1 SOUR @SAWZ6@
@@ -65161,6 +65492,11 @@
 1 SOUR @SAWZ3@
 1 SOUR @SBAW16@
 1 SOUR @SBAW13@
+1 SOUR @SAWZ33@
+1 SOUR @SAMW72@
+1 SOUR @SAMW158@
+1 SOUR @SAMW154@
+1 SOUR @SAMW163@
 0 @I969401@ INDI
 1 NAME Maria Anna /ZOPF/
 2 GIVN Maria Anna
@@ -65168,8 +65504,24 @@
 1 SEX F
 1 FAMC @F969326@
 2 STAT challenged
+1 ASSO @I969665@
+2 RELA Filleule
+2 SOUR @SWHK72@
+1 ASSO @I969666@
+2 RELA Filleule
+2 SOUR @SAMW47@
+1 ASSO @I969668@
+2 RELA Filleule
+2 SOUR @SAMW60@
+1 ASSO @I969677@
+2 RELA Filleule
+2 SOUR @SAMW275@
+1 ASSO @I969678@
+2 RELA Filleule
+2 SOUR @SAMW276@
 1 FAMS @F969318@
-1 NOTE Le nom est aussi écrit Zapf. Le mariage nomme Josef et Catharina. La lecture Kranz pour la mère repose sur la comparaison avec les baptêmes du village et le mariage de Franziska.
+1 NOTE Le nom est aussi écrit Zapf. Le mariage nomme Josef et Catharina. La lecture Kranz pour la mère repose sur la comparaison avec les baptêmes du village et le mariage de Franziska. À Ohlsbach, elle tient cinq filles d’Andreas Wüßle
+2 CONC r et de Franziska Zapf sur les fonts. Le curé l’identifie chaque fois par le nom de son mari à Berghaupten.
 1 SOUR @SAWZ1@
 1 SOUR @SAWZ2@
 1 SOUR @SAWZ3@
@@ -65181,6 +65533,13 @@
 1 SOUR @SAWZ14@
 1 SOUR @SAWZ23@
 1 SOUR @SAWZ29@
+1 SOUR @SAWZ33@
+1 SOUR @SAMW72@
+1 SOUR @SWHK72@
+1 SOUR @SAMW47@
+1 SOUR @SAMW60@
+1 SOUR @SAMW275@
+1 SOUR @SAMW276@
 0 @I969402@ INDI
 1 NAME Franz Joseph /BRÜDERLE/
 2 GIVN Franz Joseph
@@ -65385,14 +65744,26 @@
 2 SURN ZAPF
 1 SEX F
 1 FAMC @F969326@
+1 ASSO @I969664@
+2 RELA Filleule
+2 SOUR @SAWZ33@
+2 SOUR @SAWZ29@
 1 FAMS @F969330@
-1 NOTE Âgée de 26 ans au mariage. La marraine qu’on lit encore célibataire en 1835 est donnée quelques années plus tard comme épouse d’Andreas Wüßler.
+1 NOTE Âgée de 26 ans au mariage. La marraine qu’on lit encore célibataire en 1835 est donnée quelques années plus tard comme épouse d’Andreas Wüßler. Son nom accompagne ceux de Theresia, Franziska, Carolina, Euphrosina, Justina e
+2 CONC t Veronica dans les registres d’Ohlsbach. En 1844 elle est la marraine de Franziska Brüderle.
 1 SOUR @SAWZ29@
 1 SOUR @SAWZ30@
 1 SOUR @SAWZ19@
 1 SOUR @SAWZ21@
 1 SOUR @SAWZ3@
 1 SOUR @SBAW16@
+1 SOUR @SWHK72@
+1 SOUR @SAMW47@
+1 SOUR @SAMW56@
+1 SOUR @SAMW60@
+1 SOUR @SAMW275@
+1 SOUR @SAMW276@
+1 SOUR @SAWZ33@
 0 @I969412@ INDI
 1 NAME Andreas /WÜSSLER/
 2 GIVN Andreas
@@ -65403,12 +65774,29 @@
 2 SOUR @SAWZ30@
 2 SOUR @SBAW16@
 2 SOUR @SBGE4@
+2 SOUR @SAMW46@
+2 SOUR @SAMW68@
+2 SOUR @SAMW70@
+2 SOUR @SWHK72@
+2 SOUR @SAMW47@
+2 SOUR @SAMW56@
+2 SOUR @SAMW60@
+1 FAMC @F969410@
+2 STAT challenged
 1 FAMS @F969330@
-1 NOTE Journalier à Ohlsbach, âgé de 27 ans en 1836. À distinguer d’Andreas de Schwärzenbach, époux de Maria Anna Armbruster.
+1 NOTE Journalier à Ohlsbach, âgé de 27 ans en 1836. À distinguer d’Andreas de Schwärzenbach, époux de Maria Anna Armbruster. Le mariage nomme Michael et Theresia. Le nom de la mère est difficile à lire. Le rattachement au foyer de Mi
+2 CONC chael Wüßler et Theresia Bauer reste hypothétique.
 1 SOUR @SAWZ29@
 1 SOUR @SAWZ30@
 1 SOUR @SBAW16@
 1 SOUR @SBGE4@
+1 SOUR @SAMW46@
+1 SOUR @SAMW68@
+1 SOUR @SAMW70@
+1 SOUR @SWHK72@
+1 SOUR @SAMW47@
+1 SOUR @SAMW56@
+1 SOUR @SAMW60@
 0 @I969413@ INDI
 1 NAME Maria Anna /BRÜDERLE/
 2 GIVN Maria Anna
@@ -65485,19 +65873,22 @@
 2 SOUR @SKWA4@
 2 SOUR @SKWA1@
 2 SOUR @SBAW14@
+2 SOUR @SAMW36@
 1 BAPM
 2 DATE 12 APR 1837
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SAWZ21@
 1 FAMC @F969318@
 1 FAMS @F969328@
-1 NOTE Karolina au baptême et Carolina à son mariage. Elle est la marraine de deux filles de sa sœur Theresia.
+1 NOTE Karolina au baptême et Carolina à son mariage. Elle est la marraine de deux filles de sa sœur Theresia. Un contrat de 1899 reprend les noms des deux époux. Les trois feuillets restent à lire pour établir s’il s’agit du même co
+2 CONC uple.
 1 SOUR @SAWZ21@
 1 SOUR @SAWZ22@
 1 SOUR @SKWA3@
 1 SOUR @SKWA4@
 1 SOUR @SKWA1@
 1 SOUR @SBAW14@
+1 SOUR @SAMW36@
 0 @I969417@ INDI
 1 NAME Franz Carl /BRÜDERLE/
 2 GIVN Franz Carl
@@ -65510,16 +65901,25 @@
 2 SOUR @SAWZ7@
 2 SOUR @SAWZ17@
 2 SOUR @SBAW16@
+2 SOUR @SAMW164@
+2 SOUR @SAMW165@
+2 SOUR @SAMW166@
+2 SOUR @SAMW167@
 1 BAPM
 2 DATE 17 FEB 1841
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SAWZ3@
 1 FAMC @F969318@
-1 NOTE Le texte de son baptême donne jusqu’aux noms des parents du parrain Josef Brüderle.
+1 NOTE Le texte de son baptême donne jusqu’aux noms des parents du parrain Josef Brüderle. Un mineur célibataire de ces noms vend une armoire de noyer en août 1863. Un autre Franz Karl Brüderle est né en septembre 1840 au village. Le ve
+2 CONC ndeur peut être l’un ou l’autre.
 1 SOUR @SAWZ3@
 1 SOUR @SAWZ7@
 1 SOUR @SAWZ17@
 1 SOUR @SBAW16@
+1 SOUR @SAMW164@
+1 SOUR @SAMW165@
+1 SOUR @SAMW166@
+1 SOUR @SAMW167@
 0 @I969418@ INDI
 1 NAME Georg /GEPPERT/
 2 GIVN Georg
@@ -65532,13 +65932,16 @@
 2 SOUR @SKWA7@
 2 SOUR @SKWA3@
 2 SOUR @SKWA5@
+2 SOUR @SAMW36@
 1 FAMC @F969329@
 1 FAMS @F969328@
-1 NOTE Le mariage désigne le fils de Josef et de Franziska Lienhard, né en mai. L’autre Georg, fils de Josef et de Katharina Walter, est né en avril.
+1 NOTE Le mariage désigne le fils de Josef et de Franziska Lienhard, né en mai. L’autre Georg, fils de Josef et de Katharina Walter, est né en avril. Le tribunal classe un contrat de mariage à ces deux noms en 1899, quarante-deux ans apr
+2 CONC ès les noces. Identification à vérifier.
 1 SOUR @SKWA6@
 1 SOUR @SKWA7@
 1 SOUR @SKWA3@
 1 SOUR @SKWA5@
+1 SOUR @SAMW36@
 0 @I969419@ INDI
 1 NAME Josef /GEPPERT/
 2 GIVN Josef
@@ -68521,9 +68924,18 @@
 2 GIVN Franziska
 2 SURN SCHIRMEIER
 1 SEX F
+1 DEAT
+2 DATE 28 DEC 1860
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SAMW1@
+1 BURI
+2 DATE 31 DEC 1860
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SAMW1@
 1 FAMC @F969387@
 1 FAMS @F969389@
-1 NOTE Âgée de 22 ans à son mariage. Le relevé écrit Schyrmeyer. Elle est la marraine de Joseph Walter, fils d’Anton et de Barbara Brüderle, en septembre 1822.
+1 NOTE Âgée de 22 ans à son mariage. Le relevé écrit Schyrmeyer. Elle est la marraine de Joseph Walter, fils d’Anton et de Barbara Brüderle, en septembre 1822. Décédée à vingt heures à 61 ans, elle est inhumée le 31 décembre à d
+2 CONC ix heures. Le remariage de son veuf en juillet 1861 rappelle son nom.
 1 SOUR @SBGE1@
 1 SOUR @SBGE6@
 1 SOUR @SRHG77@
@@ -68531,6 +68943,9 @@
 1 SOUR @SRHG79@
 1 SOUR @SRHG82@
 1 SOUR @SHAG1@
+1 SOUR @SAMW1@
+1 SOUR @SAMW2@
+1 SOUR @SAMW10@
 0 @I969583@ INDI
 1 NAME Anton /SCHIRMEIER/
 2 GIVN Anton
@@ -68820,6 +69235,7 @@
 2 SOUR @SAWZ5@
 2 SOUR @SRHG166@
 2 SOUR @SRHG167@
+2 SOUR @SAMW34@
 1 BURI
 2 DATE 30 NOV 1852
 2 PLAC Berghaupten, Bade, Allemagne
@@ -68827,7 +69243,7 @@
 1 FAMC @F969304@
 1 FAMS @F969393@
 1 NOTE Frère d’Anton, de Georg, de Franziska et de Maria Anna. Son mariage suit celui de Maria Anna à la même heure. Le curé le dit Hofbauer dans l’Obertal à son décès à 51 ans. Le prénom latin Josephus et l’année 1801 concorden
-2 CONC t avec ce décès.
+2 CONC t avec ce décès. Un partage de Berghaupten porte son nom en 1852–1853. La notice ne détaille pas les héritiers.
 1 SOUR @SRHG124@
 1 SOUR @SRHG162@
 1 SOUR @SRHG259@
@@ -68840,6 +69256,7 @@
 1 SOUR @SAWZ5@
 1 SOUR @SRHG166@
 1 SOUR @SRHG167@
+1 SOUR @SAMW34@
 0 @I969603@ INDI
 1 NAME Gertrud /BRÜDERLE/
 2 GIVN Gertrud
@@ -68855,7 +69272,8 @@
 2 SOUR @SRHG167@
 1 FAMC @F969392@
 1 FAMS @F969393@
-1 NOTE Veuve de Joseph Walter. Chez son beau-frère Georg, les actes de baptême de 1829 et de 1839 la nomment comme marraine. Elle meurt dans l’Obertal à cinquante ans.
+1 NOTE Veuve de Joseph Walter. Chez son beau-frère Georg, les actes de baptême de 1829 et de 1839 la nomment comme marraine. Elle meurt dans l’Obertal à cinquante ans. Un dossier de succession de 1853 au nom de Gertrud Walter à Berghaupte
+2 CONC n correspond au lieu et à l’année de son décès.
 1 SOUR @SRHG124@
 1 SOUR @SRHG161@
 1 SOUR @SRHG163@
@@ -68866,6 +69284,7 @@
 1 SOUR @SRHG167@
 1 SOUR @SRHG168@
 1 SOUR @SAWZ5@
+1 SOUR @SAMW35@
 0 @I969604@ INDI
 1 NAME Franziska /WALTER/
 2 GIVN Franziska
@@ -69936,6 +70355,579 @@
 1 SOUR @SRHG275@
 1 SOUR @SRHG276@
 1 SOUR @SRHG277@
+0 @I969658@ INDI
+1 NAME Ottilia /KÄLBLE/
+2 GIVN Ottilia
+2 SURN KÄLBLE
+1 SEX F
+1 BIRT
+2 DATE DEC 1808
+2 SOUR @SAMW2@
+1 FAMC @F969409@
+1 FAMS @F969408@
+1 NOTE Fille de Michael et Margaretha de Biberach. Le jour de sa naissance paraît être le 14 mais le dernier chiffre est taché. Au mariage de 1861, ses parents sont déjà décédés. Un dossier de partage de 1881 au nom d’Ottilia Walter r
+2 CONC este à vérifier.
+1 SOUR @SAMW2@
+1 SOUR @SAMW3@
+1 SOUR @SAMW6@
+1 SOUR @SAMW12@
+1 SOUR @SAMW37@
+1 SOUR @SAMW38@
+1 SOUR @SAMW39@
+0 @I969659@ INDI
+1 NAME Michael /KÄLBLE/
+2 GIVN Michael
+2 SURN KÄLBLE
+1 SEX M
+1 DEAT
+2 DATE FEB 1832
+2 PLAC Biberach, Bade, Allemagne
+2 SOUR @SAMW23@
+1 OCCU Journalier
+2 SOUR @SAMW2@
+2 SOUR @SAMW14@
+2 SOUR @SAMW16@
+2 SOUR @SAMW18@
+2 SOUR @SAMW20@
+2 SOUR @SAMW22@
+2 SOUR @SAMW23@
+2 SOUR @SAMW24@
+2 SOUR @SAMW25@
+1 FAMS @F969409@
+1 NOTE Citoyen de Biberach, mari de Margaretha Buchholz. Âgé d’environ 56 ans à son décès, à six heures et demie du soir. Le jour est surchargé dans l’acte n° 5.
+1 SOUR @SAMW2@
+1 SOUR @SAMW14@
+1 SOUR @SAMW16@
+1 SOUR @SAMW18@
+1 SOUR @SAMW20@
+1 SOUR @SAMW22@
+1 SOUR @SAMW23@
+1 SOUR @SAMW24@
+1 SOUR @SAMW25@
+0 @I969660@ INDI
+1 NAME Margaretha /BUCHHOLZ/
+2 GIVN Margaretha
+2 SURN BUCHHOLZ
+1 SEX F
+1 DEAT
+2 DATE 26 JUL 1850
+2 PLAC Biberach, Bade, Allemagne
+2 SOUR @SAMW20@
+1 BURI
+2 DATE 29 JUL 1850
+2 PLAC Biberach, Bade, Allemagne
+2 SOUR @SAMW20@
+1 FAMS @F969409@
+1 NOTE Veuve de Michael Kälble. Elle meurt vers cinq heures et demie du soir à 76 ans. La famille se retrouve probablement dans le partage de Biberach ouvert en 1850.
+1 SOUR @SAMW2@
+1 SOUR @SAMW14@
+1 SOUR @SAMW16@
+1 SOUR @SAMW18@
+1 SOUR @SAMW20@
+1 SOUR @SAMW21@
+1 SOUR @SAMW22@
+1 SOUR @SAMW23@
+0 @I969661@ INDI
+1 NAME Magdalena /KÄLBLE/
+2 GIVN Magdalena
+2 SURN KÄLBLE
+1 SEX F
+1 BIRT
+2 DATE 16 JUL 1810
+2 PLAC Biberach, Bade, Allemagne
+2 SOUR @SAMW14@
+1 FAMC @F969409@
+1 NOTE La ligne 26 du tableau des naissances de Biberach donne le nom de ses deux parents.
+1 SOUR @SAMW14@
+1 SOUR @SAMW15@
+0 @I969662@ INDI
+1 NAME Zezilia /KÄLBLE/
+2 GIVN Zezilia
+2 SURN KÄLBLE
+1 SEX F
+1 BIRT
+2 DATE 24 SEP 1813
+2 PLAC Biberach, Bade, Allemagne
+2 SOUR @SAMW16@
+1 BAPM
+2 DATE 24 SEP 1813
+2 PLAC Biberach, Bade, Allemagne
+2 SOUR @SAMW16@
+1 FAMC @F969409@
+1 NOTE Née à deux heures du matin, baptisée à onze heures. Sa marraine semble s’appeler elle aussi Zezilia.
+1 SOUR @SAMW16@
+1 SOUR @SAMW17@
+0 @I969663@ INDI
+1 NAME Xaver /KÄLBLE/
+2 GIVN Xaver
+2 SURN KÄLBLE
+1 SEX M
+1 BIRT
+2 DATE 14 OCT 1815
+2 PLAC Biberach, Bade, Allemagne
+2 SOUR @SAMW18@
+1 BAPM
+2 DATE 15 OCT 1815
+2 PLAC Biberach, Bade, Allemagne
+2 SOUR @SAMW18@
+1 FAMC @F969409@
+1 NOTE Né à neuf heures, baptisé le lendemain à seize heures. Son parrain Johannes Kälble vient de Fußbach et sa marraine Zezilia Buchholz de Zell.
+1 SOUR @SAMW18@
+1 SOUR @SAMW19@
+0 @I969664@ INDI
+1 NAME Franziska /BRÜDERLE/
+2 GIVN Franziska
+2 SURN BRÜDERLE
+1 SEX F
+1 BIRT
+2 DATE 2 APR 1844
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ33@
+1 DEAT
+2 DATE 3 NOV 1844
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAMW72@
+1 BAPM
+2 DATE 2 APR 1844
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ33@
+1 BURI
+2 DATE 5 NOV 1844
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAMW72@
+1 FAMC @F969318@
+1 ASSO @I969411@
+2 RELA Marraine
+2 SOUR @SAWZ33@
+2 SOUR @SAWZ29@
+1 NOTE Le curé la baptise à deux heures de l’après-midi. Sa marraine, Franziska Zapf, est l’épouse d’Andreas Wüßler à Ohlsbach. La date de décès ajoutée près du baptême se retrouve dans l’acte n° 31. Elle meurt à six heure
+2 CONC s du matin, à sept mois.
+1 SOUR @SAWZ33@
+1 SOUR @SAWZ34@
+1 SOUR @SAMW72@
+1 SOUR @SHAG4@
+1 SOUR @SAWZ29@
+0 @I969665@ INDI
+1 NAME Theresia /WÜSSLER/
+2 GIVN Theresia
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 29 AUG 1838
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWHK72@
+1 FAMC @F969330@
+1 ASSO @I969401@
+2 RELA Marraine
+2 SOUR @SWHK72@
+1 ASSO @I969383@
+2 RELA Parrain possible
+2 SOUR @SWHK72@
+2 SOUR @SSWN17@
+1 NOTE Le registre nomme Augustin Wüßler d’Ohlsbach et Maria Anna Zapf, épouse de Carl Brüderle à Berghaupten. La Theresia décédée en 1839 à la page 429 est une femme mariée.
+1 SOUR @SWHK72@
+1 SOUR @SWAI19@
+1 SOUR @SAMW55@
+0 @I969666@ INDI
+1 NAME Franziska /WÜSSLER/
+2 GIVN Franziska
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 4 NOV 1839
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW47@
+1 DEAT
+2 DATE 9 DEC 1839
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW53@
+1 BAPM
+2 DATE 4 NOV 1839
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW47@
+1 BURI
+2 DATE 11 DEC 1839
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW53@
+1 FAMC @F969330@
+1 ASSO @I969401@
+2 RELA Marraine
+2 SOUR @SAMW47@
+1 ASSO @I969383@
+2 RELA Parrain possible
+2 SOUR @SAMW47@
+2 SOUR @SAMW53@
+2 SOUR @SSWN17@
+1 NOTE Née à sept heures, baptisée à quinze heures et demie. Le parrain et la marraine de sa sœur Theresia reviennent pour elle. Augustin Wüßler est aussi témoin au décès, cinq semaines plus tard.
+1 SOUR @SAMW47@
+1 SOUR @SSWN2@
+1 SOUR @SAMW49@
+1 SOUR @SAMW50@
+1 SOUR @SAMW53@
+1 SOUR @SAMW54@
+0 @I969667@ INDI
+1 NAME Carolina /WÜSSLER/
+2 GIVN Carolina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 17 SEP 1840
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW56@
+1 DEAT
+2 DATE 17 SEP 1840
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW58@
+1 BAPM
+2 DATE 17 SEP 1840
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW56@
+1 BURI
+2 DATE 19 SEP 1840
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW58@
+1 FAMC @F969330@
+1 NOTE La sage-femme la baptise en urgence. Son père déclare sa naissance. L’enfant meurt aussitôt et est inhumée le 19 septembre.
+1 SOUR @SAMW56@
+1 SOUR @SAMW57@
+1 SOUR @SAMW58@
+1 SOUR @SAMW59@
+0 @I969668@ INDI
+1 NAME Euphrosina /WÜSSLER/
+2 GIVN Euphrosina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 24 JAN 1842
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW60@
+1 DEAT
+2 DATE 19 MAR 1842
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW62@
+1 BAPM
+2 DATE 25 JAN 1842
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW60@
+1 BURI
+2 DATE 21 MAR 1842
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW62@
+1 FAMC @F969330@
+1 ASSO @I969401@
+2 RELA Marraine
+2 SOUR @SAMW60@
+1 NOTE Née à vingt et une heures. Sa marraine est Maria Anna Zapf, épouse de Karl Brüderle. Le parrain est Joseph Wüßler, vigneron à Ohlsbach. Le curé lui donne sept semaines en mars.
+1 SOUR @SAMW60@
+1 SOUR @SAMW61@
+1 SOUR @SAMW62@
+1 SOUR @SBLB30@
+0 @I969669@ INDI
+1 NAME Michael /WÜSSLER/
+2 GIVN Michael
+2 SURN WÜSSLER
+1 SEX M
+1 DEAT
+2 DATE BEF 15 FEB 1836
+2 SOUR @SAMW70@
+1 OCCU Vigneron
+2 SOUR @SAMW68@
+2 SOUR @SAMW70@
+2 SOUR @SAWZ29@
+2 SOUR @SSWN17@
+2 SOUR @SAMW45@
+2 SOUR @SAMW74@
+2 SOUR @SAMW307@
+2 SOUR @SRHG108@
+1 FAMS @F969410@
+1 NOTE Le registre de Gengenbach le situe à Ohlsbach. Le mariage de Benedict le dit déjà décédé et l’acte de décès de Theresia le nomme comme époux. Le décès du 24 août 1821 à Ohlsbach ne nomme aucune épouse. Il demeure une pist
+2 CONC e.
+1 SOUR @SAMW68@
+1 SOUR @SAMW70@
+1 SOUR @SAWZ29@
+1 SOUR @SSWN17@
+1 SOUR @SAMW45@
+1 SOUR @SAMW74@
+1 SOUR @SAMW307@
+1 SOUR @SRHG108@
+0 @I969670@ INDI
+1 NAME Theresia /BAUER/
+2 GIVN Theresia
+2 SURN BAUER
+1 SEX F
+1 DEAT
+2 DATE 2 AUG 1836
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW68@
+1 BURI
+2 DATE 4 AUG 1836
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW68@
+1 FAMS @F969410@
+1 NOTE Le curé la dit veuve de Michael Wüßler, vigneron à Ohlsbach. Morte à 64 ans et inhumée deux jours plus tard. Son patronyme se lit plus facilement dans le registre des décès que dans les mariages.
+1 SOUR @SAMW68@
+1 SOUR @SAMW69@
+1 SOUR @SAMW70@
+1 SOUR @SAMW74@
+1 SOUR @SAMW42@
+1 SOUR @SAMW44@
+1 SOUR @SAMW45@
+0 @I969671@ INDI
+1 NAME Benedict /WÜSSLER/
+2 GIVN Benedict
+2 SURN WÜSSLER
+1 SEX M
+1 OCCU Vigneron
+2 SOUR @SAMW70@
+2 SOUR @SAWZ30@
+2 SOUR @SAMW68@
+2 SOUR @SAMW74@
+2 SOUR @SAMW197@
+2 SOUR @SAMW199@
+2 SOUR @SAMW201@
+1 FAMC @F969410@
+2 STAT challenged
+1 FAMS @F969411@
+1 NOTE Le mariage le dit fils de feu Michael et de Theresia. Le patronyme de sa mère est difficile à lire. Le décès de la veuve à Ohlsbach et le relevé du mariage appuient la lecture Bauer. La notice de succession couvre les années 188
+2 CONC 1 à 1911.
+1 SOUR @SAMW70@
+1 SOUR @SAWZ30@
+1 SOUR @SAMW68@
+1 SOUR @SAMW74@
+1 SOUR @SAMW197@
+1 SOUR @SAMW199@
+1 SOUR @SAMW201@
+0 @I969672@ INDI
+1 NAME Cäcilia /FICHT/
+2 GIVN Cäcilia
+2 SURN FICHT
+1 SEX F
+1 BIRT
+2 DATE 1810
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW208@
+1 DEAT
+2 DATE 8 APR 1864
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW199@
+1 BURI
+2 DATE 11 APR 1864
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW199@
+1 FAMC @F969416@
+2 STAT challenged
+1 FAMS @F969411@
+1 NOTE Zezilia au mariage, Zäzilia dans le répertoire des partages. Elle meurt à 53 ans, épouse du vigneron Benedict Wüßler. Le nom Ficht est plus lisible au décès. Le rapprochement avec la fille de Martin, née probablement le 16 novem
+2 CONC bre 1810, reste à contrôler.
+1 SOUR @SAMW70@
+1 SOUR @SAMW197@
+1 SOUR @SAMW199@
+1 SOUR @SAMW200@
+1 SOUR @SAMW202@
+1 SOUR @SAMW208@
+1 SOUR @SAMW224@
+0 @I969673@ INDI
+1 NAME Maria Anna /WÜSSLER/
+2 GIVN Maria Anna
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 8 JUN 1837
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW197@
+1 FAMC @F969411@
+1 NOTE Née à Ohlsbach à dix heures du matin. Le registre cite Michael et Ursula Faller, épouse de Bernhard Ficht.
+1 SOUR @SAMW197@
+1 SOUR @SHGA6@
+1 SOUR @SAMW70@
+1 SOUR @SAMW202@
+0 @I969674@ INDI
+1 NAME Benedikt /WÜSSLER/
+2 GIVN Benedikt
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 3 MAR 1841
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW228@
+1 BAPM
+2 DATE 4 MAR 1841
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW228@
+1 FAMC @F969411@
+1 NOTE Le fils du vigneron d’Ohlsbach reçoit le prénom de son père. Michael Ficht et Ursula Faller figurent au baptême. Une croix en marge ne suffit pas à dater un décès.
+1 SOUR @SAMW228@
+1 SOUR @SAMW197@
+0 @I969675@ INDI
+1 NAME Martin /FICHT/
+2 GIVN Martin
+2 SURN FICHT
+1 SEX M
+1 OCCU Vigneron
+2 SOUR @SAMW208@
+2 SOUR @SAMW70@
+2 SOUR @SAMW224@
+1 FAMS @F969416@
+1 NOTE Le registre des naissances de 1810 nomme Martin Ficht, vigneron d’Ohlsbach. Son prénom concorde avec le mariage de 1836.
+1 SOUR @SAMW208@
+1 SOUR @SAMW70@
+1 SOUR @SAMW224@
+0 @I969676@ INDI
+1 NAME Magdalena /LANG/
+2 GIVN Magdalena
+2 SURN LANG
+1 SEX F
+1 FAMS @F969416@
+1 NOTE Le nom de la mère de Cäcilia paraît se lire Lang dans le tableau de 1810. Cette lecture reste à confirmer, notamment par le mariage des parents.
+1 SOUR @SAMW208@
+1 SOUR @SAMW224@
+1 SOUR @SAMW70@
+0 @I969677@ INDI
+1 NAME Justina /WÜSSLER/
+2 GIVN Justina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 16 MAY 1843
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW275@
+1 FAMC @F969330@
+1 ASSO @I969401@
+2 RELA Marraine
+2 SOUR @SAMW275@
+1 NOTE Joseph Wüßler, vigneron à Ohlsbach, et Maria Anna Zapf, femme de Karl Brüderle de Berghaupten, sont déjà cités au baptême d’Euphrosina.
+1 SOUR @SAMW275@
+1 SOUR @SAMW60@
+0 @I969678@ INDI
+1 NAME Veronica /WÜSSLER/
+2 GIVN Veronica
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 8 SEP 1844
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW276@
+1 FAMC @F969330@
+1 ASSO @I969401@
+2 RELA Marraine
+2 SOUR @SAMW276@
+1 NOTE Même couple de parrain et marraine que chez sa sœur Justina. Son père est le journalier Andreas Wüßler, sa mère Franziska Zapf.
+1 SOUR @SAMW276@
+1 SOUR @SAMW275@
+0 @I969679@ INDI
+1 NAME Michael /BILLIAN/
+2 GIVN Michael
+2 SURN BILLIAN
+1 SEX M
+1 DEAT
+2 DATE 30 OCT 1832
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ11@
+1 OCCU Maître tailleur
+2 SOUR @SAMW225@
+2 SOUR @SAMW260@
+2 SOUR @SAMW226@
+2 SOUR @SAWZ11@
+2 SOUR @SAMW262@
+2 SOUR @SAMW157@
+2 SOUR @SBGE2@
+2 SOUR @SAMW251@
+2 SOUR @SAMW252@
+2 SOUR @SAMW253@
+1 ASSO @I969316@
+2 RELA Mariée possible
+2 SOUR @SBGE2@
+2 SOUR @SAMW157@
+2 SOUR @SAWZ11@
+1 FAMS @F969417@
+1 NOTE Veuf de Walburga Hilberer, il se remarie en novembre 1820. À son décès il est marié et âgé de 50 ans. Il porte le nom du témoin au mariage de Zözilia Brüderle et exerce le métier du débiteur de 1820. Une parenté avec Ursula B
+2 CONC illian reste à démontrer.
+1 SOUR @SAMW225@
+1 SOUR @SAMW260@
+1 SOUR @SAMW226@
+1 SOUR @SAWZ11@
+1 SOUR @SAMW262@
+1 SOUR @SAMW157@
+1 SOUR @SBGE2@
+1 SOUR @SAMW251@
+1 SOUR @SAMW252@
+1 SOUR @SAMW253@
+0 @I969680@ INDI
+1 NAME Walburga /HILBERER/
+2 GIVN Walburga
+2 SURN HILBERER
+1 SEX F
+1 DEAT
+2 DATE 1820
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAMW260@
+1 FAMS @F969417@
+1 NOTE Épouse du tailleur Michael Bilian, mère de Maria Anna. Le remariage de son veuf le 6 novembre 1820 rappelle son nom.
+1 SOUR @SAMW260@
+1 SOUR @SAMW261@
+1 SOUR @SAMW225@
+1 SOUR @SAMW226@
+0 @I969681@ INDI
+1 NAME Maria Anna /BILIAN/
+2 GIVN Maria Anna
+2 SURN BILIAN
+1 SEX F
+1 BAPM
+2 DATE JAN 1814
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAMW225@
+1 FAMC @F969417@
+1 NOTE Le premier baptême du registre de 1814 à Berghaupten donne le métier de son père. Johann Brüderle, bourgeois et journalier, est témoin. Il reste à l’identifier.
+1 SOUR @SAMW225@
+1 SOUR @SAMW259@
+0 @I969682@ INDI
+1 NAME Jakob /WÜSSLER/
+2 GIVN Jakob
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 9 JUL 1839
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW301@
+1 DEAT
+2 DATE 9 JUL 1839
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW302@
+1 BAPM
+2 DATE 9 JUL 1839
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW301@
+1 BURI
+2 DATE 12 JUL 1839
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW302@
+1 FAMC @F969411@
+1 NOTE Né à neuf heures du soir, il est baptisé en urgence par la sage-femme et meurt le même soir. L’acte de décès permet de le distinguer du fils de Paul et de Christina, né le 22 juillet.
+1 SOUR @SAMW301@
+1 SOUR @SAMW302@
+1 SOUR @SAMW303@
+1 SOUR @SAMW304@
+1 SOUR @SAMW306@
+0 @I969683@ INDI
+1 NAME Carolina /WÜSSLER/
+2 GIVN Carolina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 9 JUL 1846
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SAMW309@
+1 BAPM
+2 DATE 10 JUL 1846
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SAMW309@
+1 FAMC @F969411@
+1 NOTE La fille de Benedikt et de Cäcilia naît à Ohlsbach, le soir du 9 juillet, sept ans jour pour jour après son frère Jakob. Le lendemain, Michael Ficht et Ursula Faller sont présents à son baptême à Gengenbach.
+1 SOUR @SAMW309@
+1 SOUR @SAMW310@
+1 SOUR @SAMW305@
+1 SOUR @SAMW197@
+1 SOUR @SAMW228@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -74133,6 +75125,364 @@
 1 NOTE Le prénom de sa mère est abrégé. Le curé mentionne la localité de Pians.
 1 SOUR @STYS120@
 1 SOUR @STYS115@
+0 @I969700@ INDI
+1 NAME Anne /CRAUSER/
+2 GIVN Anne
+2 SURN CRAUSER
+1 SEX F
+1 BAPM
+2 DATE 27 OCT 1702
+2 PLAC Téterchen
+2 SOUR @SAMW190@
+1 FAMC @F1537@
+1 NOTE Le curé donne les prénoms des jumelles dans cet ordre, Anne puis Jeanne. Les parents sont André Crauser et Madeleine Bonnel.
+1 SOUR @SAMW190@
+1 SOUR @STE11@
+0 @I969701@ INDI
+1 NAME Jeanne /CRAUSER/
+2 GIVN Jeanne
+2 SURN CRAUSER
+1 SEX F
+1 BAPM
+2 DATE 27 OCT 1702
+2 PLAC Téterchen
+2 SOUR @SAMW190@
+1 FAMC @F1537@
+1 NOTE La seconde des jumelles citées au baptême du 27 octobre 1702 à Téterchen. L’ordre de naissance est inconnu.
+1 SOUR @SAMW190@
+1 SOUR @STE11@
+0 @I969702@ INDI
+1 NAME Suzanne /CRAUSER/
+2 GIVN Suzanne
+2 SURN CRAUSER
+1 SEX F
+1 BAPM
+2 DATE 21 MAR 1704
+2 PLAC Téterchen
+2 SOUR @SAMW191@
+1 FAMC @F1537@
+1 NOTE Son baptême du 21 mars 1704 donne à nouveau André Crauser et Madeleine Bonnel comme parents.
+1 SOUR @SAMW191@
+1 SOUR @STE11@
+0 @I969703@ INDI
+1 NAME Simon /CRAUSER/
+2 GIVN Simon
+2 SURN CRAUSER
+1 SEX M
+1 BAPM
+2 DATE 10 DEC 1705
+2 PLAC Téterchen
+2 SOUR @SAMW192@
+1 FAMC @F1537@
+1 NOTE Baptisé le 10 décembre 1705. Un Simon Crauser, maître tailleur d’habits et échevin d’église, meurt le 5 avril 1755. Le décès ne cite pas les parents et lui donne un âge approximatif.
+1 SOUR @SAMW192@
+1 SOUR @STE8@
+0 @I969704@ INDI
+1 NAME Marie /SCHNEIDER/
+2 GIVN Marie
+2 SURN SCHNEIDER
+1 SEX F
+1 BAPM
+2 DATE 1 JUN 1715
+2 PLAC Téterchen
+2 SOUR @SAMW168@
+1 FAMC @F769@
+2 STAT challenged
+1 NOTE Le 1ᵉʳ juin 1715, l’acte donne Pierre Schneider et Marie Eblinger ou Eblenger. Le prénom Anne manque. Le rapprochement avec la famille de Marguerite reste probable.
+1 SOUR @SAMW168@
+1 SOUR @SAMW169@
+1 SOUR @SAMW175@
+1 SOUR @STE1@
+0 @I969705@ INDI
+1 NAME Étienne /SCHNEIDER/
+2 GIVN Étienne
+2 SURN SCHNEIDER
+1 SEX M
+1 OCCU Laboureur
+2 SOUR @STE9@
+2 SOUR @SAMW219@
+2 SOUR @SAMW169@
+2 SOUR @STE1@
+2 SOUR @SAMW173@
+2 SOUR @SAMW174@
+1 BAPM
+2 DATE 24 OCT 1719
+2 PLAC Téterchen
+2 SOUR @SAMW169@
+1 FAMC @F769@
+2 STAT challenged
+1 FAMS @F969412@
+1 NOTE Stephanus au baptême de 1719. L’acte nomme Pierre Schneider et Anne Marie. Le rapprochement avec Étienne, époux d’Anne Welter, s’appuie sur le parrainage de 1745 et sur le relevé d’Annie Korzen.
+1 SOUR @STE9@
+1 SOUR @SAMW219@
+1 SOUR @SAMW169@
+1 SOUR @STE1@
+1 SOUR @SAMW173@
+1 SOUR @SAMW174@
+0 @I969706@ INDI
+1 NAME Anne /WELTER/
+2 GIVN Anne
+2 SURN WELTER
+1 SEX F
+1 FAMS @F969412@
+1 NOTE Mère de Simon Schneider. Son fils naît et reçoit le baptême le lendemain des noces de Simon Leidinger et de Marguerite Schneider.
+1 SOUR @STE1@
+1 SOUR @SAMW173@
+0 @I969707@ INDI
+1 NAME Simon /SCHNEIDER/
+2 GIVN Simon
+2 SURN SCHNEIDER
+1 SEX M
+1 BIRT
+2 DATE 10 FEB 1745
+2 PLAC Téterchen
+2 SOUR @STE1@
+2 SOUR @SAMW174@
+1 BAPM
+2 DATE 10 FEB 1745
+2 PLAC Téterchen
+2 SOUR @STE1@
+1 FAMC @F969412@
+1 ASSO @I768@
+2 RELA Parrain
+2 SOUR @STE1@
+1 NOTE Le curé inscrit son baptême juste sous le mariage de son parrain Simon Leidinger. Pour la marraine, on lit vraisemblablement Barbe Eblinger.
+1 SOUR @STE1@
+1 SOUR @SAMW174@
+0 @I969708@ INDI
+1 NAME François /SCHNEIDER/
+2 GIVN François
+2 SURN SCHNEIDER
+1 SEX M
+1 OCCU Manœuvre
+2 SOUR @STE4@
+2 SOUR @SAMW176@
+2 SOUR @SAMW209@
+1 FAMC @F769@
+2 STAT challenged
+1 NOTE À Falck, en 1787, François est expressément l’oncle maternel de Pierre Leidinger. Le relevé d’Annie Korzen propose 1732 et 1790 pour sa naissance et son décès. Reste à vérifier le couple de parents et le parrain de 1750.
+1 SOUR @STE4@
+1 SOUR @SAMW176@
+1 SOUR @SAMW209@
+0 @I969709@ INDI
+1 NAME Suzanne /LEIDINGER/
+2 GIVN Suzanne
+2 SURN LEIDINGER
+1 SEX F
+1 FAMC @F768@
+2 STAT challenged
+1 FAMS @F969413@
+1 NOTE Mère de Simon Bettinger, baptisé en novembre 1741. Annie Korzen donne le 22 février 1720 pour sa naissance. La filiation repose sur cet arbre et sur la présence de Simon Leidinger comme parrain.
+1 SOUR @SAMW185@
+1 SOUR @SAMW186@
+1 SOUR @SAMW187@
+1 SOUR @SAMW188@
+0 @I969710@ INDI
+1 NAME Nicolas /BETTINGER/
+2 GIVN Nicolas
+2 SURN BETTINGER
+1 SEX M
+1 FAMS @F969413@
+1 NOTE Le baptême de Simon le nomme avec Suzanne Leidinger. Le mariage proposé au 31 janvier 1741 reste à vérifier.
+1 SOUR @SAMW185@
+1 SOUR @SAMW186@
+0 @I969711@ INDI
+1 NAME Simon /BETTINGER/
+2 GIVN Simon
+2 SURN BETTINGER
+1 SEX M
+1 BAPM
+2 DATE NOV 1741
+2 PLAC Téterchen
+2 SOUR @SAMW185@
+1 FAMC @F969413@
+1 ASSO @I768@
+2 RELA Parrain
+2 SOUR @SAMW185@
+1 NOTE Baptisé en novembre 1741. Le jour pourrait être le 23, mais une marque recouvre le chiffre. Le parrain Simon Leidinger signe l’acte.
+1 SOUR @SAMW185@
+1 SOUR @SAMW189@
+0 @I969712@ INDI
+1 NAME Jean /EBLINGER/
+2 GIVN Jean
+2 SURN EBLINGER
+1 SEX M
+1 DEAT
+2 DATE BEF 27 JAN 1750
+2 SOUR @STE5@
+2 SOUR @SAMW193@
+2 SOUR @SAMW203@
+2 SOUR @SAMW170@
+1 FAMC @F1539@
+1 FAMS @F969414@
+1 NOTE Le registre donne expressément Jean Adam Eblinger et Barbe Mayer comme père et mère du marié. La parenté avec Anne Marie reste hypothétique.
+1 SOUR @STE5@
+1 SOUR @SAMW193@
+1 SOUR @SAMW203@
+1 SOUR @SAMW170@
+0 @I969713@ INDI
+1 NAME Anne Marie /VERSIO/
+2 GIVN Anne Marie
+2 SURN VERSIO
+1 SEX F
+1 FAMS @F969414@
+1 NOTE Épouse de Jean Eblinger, puis mère de Jacques dans le même registre. Le nom paraît écrit Verseaux ou Verteaux en 1717, puis Versio en 1750 et 1754.
+1 SOUR @STE5@
+1 SOUR @SAMW193@
+1 SOUR @SAMW170@
+1 SOUR @SAMW216@
+1 SOUR @SAMW215@
+0 @I969714@ INDI
+1 NAME Jacques /EBLINGER/
+2 GIVN Jacques
+2 SURN EBLINGER
+1 SEX M
+1 BAPM
+2 DATE DEC 1717
+2 PLAC Téterchen
+2 SOUR @SAMW193@
+1 FAMC @F969414@
+1 ASSO @I1539@
+2 RELA Marraine possible
+2 SOUR @SAMW193@
+2 SOUR @SAMW203@
+1 NOTE L’acte de baptême porte la mention de la Nativité. Le jour chiffré ressemble à un 15. Seul le mois est retenu. Sa marraine, Anne Marie Eblinger, appose sa marque au bas de l’acte.
+1 SOUR @SAMW193@
+1 SOUR @STE5@
+1 SOUR @SAMW214@
+0 @I969715@ INDI
+1 NAME Anne /LEIDINGER/
+2 GIVN Anne
+2 SURN LEIDINGER
+1 SEX F
+1 FAMC @F384@
+2 STAT challenged
+1 NOTE Annie Korzen indique le 6 décembre 1746 et attribue cette enfant au couple de 1745. Baptême et filiation à vérifier.
+1 SOUR @SAMW182@
+1 SOUR @SAMW172@
+0 @I969716@ INDI
+1 NAME Jean Pierre /LEIDINGER/
+2 GIVN Jean Pierre
+2 SURN LEIDINGER
+1 SEX M
+1 FAMC @F384@
+2 STAT challenged
+1 NOTE Selon Annie Korzen, il aurait vécu du 17 au 28 août 1748. Ces dates restent à contrôler. À distinguer de Pierre, baptisé en 1750.
+1 SOUR @SAMW183@
+1 SOUR @SAMW172@
+0 @I969717@ INDI
+1 NAME François /LEIDINGER/
+2 GIVN François
+2 SURN LEIDINGER
+1 SEX M
+1 FAMC @F384@
+2 STAT challenged
+1 NOTE Le relevé d’Annie Korzen propose le 24 mars 1752 pour sa naissance à Téterchen. La filiation reste à vérifier au registre.
+1 SOUR @SAMW184@
+1 SOUR @SAMW172@
+0 @I969718@ INDI
+1 NAME Mathieu /SCHNEIDER/
+2 GIVN Mathieu
+2 SURN SCHNEIDER
+1 SEX M
+1 FAMC @F769@
+2 STAT challenged
+1 NOTE Dans le relevé d’Annie Korzen, Mathieu et Marguerite portent la même date du 7 mars 1725. Le registre lacunaire ne permet pas de confirmer une naissance gémellaire.
+1 SOUR @SAMW177@
+1 SOUR @SAMW172@
+1 SOUR @SAMW178@
+1 SOUR @SAMW179@
+0 @I969719@ INDI
+1 NAME Barbe /EBLINGER/
+2 GIVN Barbe
+2 SURN EBLINGER
+1 SEX F
+1 FAMC @F969414@
+1 FAMS @F969415@
+1 NOTE Lorsqu’elle épouse Jean Houver, elle est dite fille de feu Jean Eblinger et d’Anne Marie Versio. Les fiançailles ont eu lieu le 25 janvier 1750, deux jours avant la cérémonie.
+1 SOUR @SAMW170@
+1 SOUR @STE2@
+1 SOUR @SAMW216@
+0 @I969720@ INDI
+1 NAME Anne Marguerite /EBLINGER/
+2 GIVN Anne Marguerite
+2 SURN EBLINGER
+1 SEX F
+1 FAMC @F969414@
+1 ASSO @I969722@
+2 RELA Filleule
+2 SOUR @SAMW216@
+1 NOTE Fille majeure d’Anne Marie Versio, veuve de Jean Eblinger. Elle fait sa marque comme marraine de la fille de Barbe en juin 1754.
+1 SOUR @SAMW216@
+1 SOUR @SAMW170@
+1 SOUR @STE2@
+0 @I969721@ INDI
+1 NAME Jean /HOUVER/
+2 GIVN Jean
+2 SURN HOUVER
+1 SEX M
+1 OCCU Manœuvre
+2 SOUR @SAMW170@
+2 SOUR @STE2@
+2 SOUR @SAMW216@
+1 FAMS @F969415@
+1 NOTE Le curé donne au marié le prénom de son père défunt. L’orthographe du nom varie. Le baptême de sa fille en 1754 précise le métier de Jean.
+1 SOUR @SAMW170@
+1 SOUR @STE2@
+1 SOUR @SAMW216@
+0 @I969722@ INDI
+1 NAME Anne Marguerite /HOUVER/
+2 GIVN Anne Marguerite
+2 SURN HOUVER
+1 SEX F
+1 BIRT
+2 DATE 21 JUN 1754
+2 PLAC Téterchen
+2 SOUR @SAMW216@
+2 SOUR @SAMW170@
+1 BAPM
+2 DATE 22 JUN 1754
+2 PLAC Téterchen
+2 SOUR @SAMW216@
+1 FAMC @F969415@
+1 ASSO @I969720@
+2 RELA Marraine
+2 SOUR @SAMW216@
+1 NOTE Née à vingt heures et demie et baptisée le lendemain. Sa marraine porte le même prénom.
+1 SOUR @SAMW216@
+1 SOUR @SAMW170@
+0 @I969723@ INDI
+1 NAME Catherine /SCHNEIDER/
+2 GIVN Catherine
+2 SURN SCHNEIDER
+1 SEX F
+1 BIRT
+2 DATE 25 NOV 1754
+2 PLAC Téterchen
+2 SOUR @STE9@
+2 SOUR @STE1@
+1 BAPM
+2 DATE 25 NOV 1754
+2 PLAC Téterchen
+2 SOUR @STE9@
+1 FAMC @F969412@
+1 NOTE Baptisée le jour de sa naissance. Le père est laboureur, la mère appelée Anne Velter et le parrain Christophe Velter est de Rémering.
+1 SOUR @STE9@
+1 SOUR @STE1@
+0 @I969724@ INDI
+1 NAME Anne /SCHNEIDER/
+2 GIVN Anne
+2 SURN SCHNEIDER
+1 SEX F
+1 DEAT
+2 DATE 8 FEB 1755
+2 PLAC Téterchen
+2 SOUR @SAMW219@
+2 SOUR @STE1@
+1 FAMC @F969412@
+1 NOTE Morte à trois ans, fille d’Étienne Schneider et d’Anne Welter.
+1 SOUR @SAMW219@
+1 SOUR @STE1@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -82045,6 +83395,7 @@
 1 CHIL @I969415@
 1 CHIL @I969416@
 1 CHIL @I969417@
+1 CHIL @I969664@
 1 CHIL @I969351@
 1 MARR
 2 DATE 9 JUL 1832
@@ -82219,6 +83570,12 @@
 0 @F969330@ FAM
 1 HUSB @I969412@
 1 WIFE @I969411@
+1 CHIL @I969665@
+1 CHIL @I969666@
+1 CHIL @I969667@
+1 CHIL @I969668@
+1 CHIL @I969677@
+1 CHIL @I969678@
 1 MARR
 2 DATE 2 MAY 1836
 2 PLAC Gengenbach, Bade, Allemagne
@@ -83191,6 +84548,71 @@
 1 WIFE @I969653@
 1 CHIL @I969650@
 1 SOUR @SRHG247@
+0 @F969408@ FAM
+1 HUSB @I969313@
+1 WIFE @I969658@
+1 MARR
+2 DATE 18 JUL 1861
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SAMW2@
+2 SOUR @SAMW3@
+2 SOUR @SAMW6@
+1 SOUR @SAMW2@
+1 SOUR @SAMW3@
+1 SOUR @SAMW6@
+0 @F969409@ FAM
+1 HUSB @I969659@
+1 WIFE @I969660@
+1 CHIL @I969658@
+1 CHIL @I969661@
+1 CHIL @I969662@
+1 CHIL @I969663@
+1 SOUR @SAMW2@
+1 SOUR @SAMW14@
+1 SOUR @SAMW16@
+1 SOUR @SAMW18@
+1 SOUR @SAMW20@
+1 SOUR @SAMW23@
+0 @F969410@ FAM
+1 HUSB @I969669@
+1 WIFE @I969670@
+1 CHIL @I969383@
+1 CHIL @I969412@
+1 CHIL @I969671@
+1 SOUR @SAMW68@
+1 SOUR @SAMW70@
+1 SOUR @SAMW74@
+0 @F969411@ FAM
+1 HUSB @I969671@
+1 WIFE @I969672@
+1 CHIL @I969673@
+1 CHIL @I969682@
+1 CHIL @I969674@
+1 CHIL @I969683@
+1 MARR
+2 DATE 15 FEB 1836
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SAMW70@
+2 SOUR @SAWZ30@
+2 SOUR @SAMW197@
+2 SOUR @SAMW199@
+1 SOUR @SAMW70@
+1 SOUR @SAWZ30@
+1 SOUR @SAMW197@
+1 SOUR @SAMW199@
+0 @F969416@ FAM
+1 HUSB @I969675@
+1 WIFE @I969676@
+1 CHIL @I969672@
+1 SOUR @SAMW208@
+1 SOUR @SAMW224@
+0 @F969417@ FAM
+1 HUSB @I969679@
+1 WIFE @I969680@
+1 CHIL @I969681@
+1 SOUR @SAMW225@
+1 SOUR @SAMW260@
+1 SOUR @SAMW226@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -83853,6 +85275,46 @@
 1 SOUR @STYS119@
 1 SOUR @STYS115@
 1 SOUR @STYS120@
+0 @F969412@ FAM
+1 HUSB @I969705@
+1 WIFE @I969706@
+1 CHIL @I969707@
+1 CHIL @I969724@
+1 CHIL @I969723@
+1 SOUR @STE1@
+1 SOUR @SAMW173@
+0 @F969413@ FAM
+1 HUSB @I969710@
+1 WIFE @I969709@
+1 CHIL @I969711@
+1 SOUR @SAMW185@
+1 SOUR @SAMW186@
+0 @F969414@ FAM
+1 HUSB @I969712@
+1 WIFE @I969713@
+1 CHIL @I969714@
+1 CHIL @I969719@
+1 CHIL @I969720@
+1 MARR
+2 DATE 21 JAN 1717
+2 PLAC Téterchen
+2 SOUR @STE5@
+2 SOUR @SAMW193@
+1 SOUR @STE5@
+1 SOUR @SAMW193@
+0 @F969415@ FAM
+1 HUSB @I969721@
+1 WIFE @I969719@
+1 CHIL @I969722@
+1 MARR
+2 DATE 27 JAN 1750
+2 PLAC Téterchen
+2 SOUR @SAMW170@
+2 SOUR @STE2@
+2 SOUR @SAMW216@
+1 SOUR @SAMW170@
+1 SOUR @STE2@
+1 SOUR @SAMW216@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -84385,6 +85847,8 @@
 1 SOUR @SELC6@
 1 SOUR @SELC7@
 1 SOUR @SELC13@
+1 SOUR @SAMW84@
+1 SOUR @SAMW92@
 0 @F13@ FAM
 1 HUSB @I26@
 1 WIFE @I27@
@@ -84818,7 +86282,8 @@
 2 SOUR @SKBJAKOBJ@
 2 SOUR @SKBJAKOBR@
 2 SOUR @SKBANNAR@
-2 NOTE Les arbres citent le 18 à Saarwellingen et le 23 à Schwarzenholz. Vérifier si ces dates correspondent au civil et au religieux.
+2 NOTE Les arbres citent le 18 à Saarwellingen et le 23 à Schwarzenholz. Vérifier si ces dates correspondent au civil et au religieux. Le récit des noces d’or publié le 1ᵉʳ février 1932 appuie l’année 1882 sans départager les deu
+3 CONC x dates.
 1 SOUR @SSWM5@
 1 SOUR @SSW1@
 1 SOUR @SCGPM57@
@@ -84841,6 +86306,15 @@
 1 SOUR @SMZMPARIS@
 1 SOUR @SKBANNAR@
 1 SOUR @SPUE1@
+1 SOUR @SAMW83@
+1 SOUR @SAMW84@
+1 SOUR @SAMW86@
+1 SOUR @SAMW87@
+1 SOUR @SAMW88@
+1 SOUR @SAMW91@
+1 SOUR @SAMW92@
+1 SOUR @SAMW128@
+1 SOUR @SAMW93@
 1 SOUR @SSW2@
 1 SOUR @SSW3@
 1 SOUR @SSW4@
@@ -87113,6 +88587,7 @@
 1 SOUR @SLY37@
 1 SOUR @SGR1@
 1 SOUR @SCB1@
+1 SOUR @SAMW207@
 1 SOUR @STE19@
 1 SOUR @STE21@
 1 SOUR @STE22@
@@ -88473,6 +89948,9 @@
 0 @F384@ FAM
 1 HUSB @I768@
 1 WIFE @I769@
+1 CHIL @I969715@
+1 CHIL @I969716@
+1 CHIL @I969717@
 1 CHIL @I940014@
 1 CHIL @I384@
 1 MARR
@@ -88487,7 +89965,22 @@
 1 SOUR @STE2@
 1 SOUR @STE9@
 1 SOUR @STE10@
+1 SOUR @SAMW185@
+1 SOUR @SAMW186@
+1 SOUR @SAMW188@
+1 SOUR @SAMW189@
+1 SOUR @SAMW173@
+1 SOUR @SAMW174@
+1 SOUR @SAMW207@
 1 SOUR @STE4@
+1 SOUR @SAMW168@
+1 SOUR @SAMW169@
+1 SOUR @SAMW172@
+1 SOUR @SAMW176@
+1 SOUR @SAMW177@
+1 SOUR @SAMW178@
+1 SOUR @SAMW179@
+1 SOUR @SAMW209@
 0 @F385@ FAM
 1 HUSB @I770@
 1 WIFE @I771@
@@ -89945,6 +91438,7 @@
 0 @F768@ FAM
 1 HUSB @I1536@
 1 WIFE @I1537@
+1 CHIL @I969709@
 1 CHIL @I940013@
 1 CHIL @I768@
 1 MARR
@@ -89955,13 +91449,45 @@
 1 SOUR @STE1@
 1 SOUR @STE6@
 1 SOUR @STE10@
+1 SOUR @SAMW185@
+1 SOUR @SAMW186@
+1 SOUR @SAMW187@
+1 SOUR @SAMW188@
+1 SOUR @SAMW195@
 1 SOUR @STE11@
 1 SOUR @STE15@
+1 SOUR @SAMW190@
+1 SOUR @SAMW191@
+1 SOUR @SAMW192@
+1 SOUR @STE8@
 0 @F769@ FAM
 1 HUSB @I1538@
 1 WIFE @I1539@
+1 CHIL @I969704@
+1 CHIL @I969705@
+1 CHIL @I969708@
+1 CHIL @I969718@
 1 CHIL @I769@
 1 SOUR @STE1@
+1 SOUR @SAMW168@
+1 SOUR @SAMW169@
+1 SOUR @SAMW193@
+1 SOUR @SAMW181@
+1 SOUR @SAMW172@
+1 SOUR @SAMW204@
+1 SOUR @SAMW210@
+1 SOUR @SAMW211@
+1 SOUR @SAMW229@
+1 SOUR @SAMW230@
+1 SOUR @SAMW231@
+1 SOUR @STE7@
+1 SOUR @SAMW170@
+1 SOUR @STE2@
+1 SOUR @SAMW180@
+1 SOUR @SAMW203@
+1 SOUR @SAMW205@
+1 SOUR @SAMW206@
+1 SOUR @STE5@
 0 @F770@ FAM
 1 HUSB @I1540@
 1 WIFE @I1541@
@@ -91344,13 +92870,41 @@
 1 SOUR @STE5@
 1 SOUR @STE20@
 1 SOUR @SCB1@
+1 SOUR @STE10@
+1 SOUR @SAMW195@
 0 @F1537@ FAM
 1 HUSB @I3074@
 1 WIFE @I3075@
+1 CHIL @I969700@
+1 CHIL @I969701@
+1 CHIL @I969702@
+1 CHIL @I969703@
 1 CHIL @I1537@
 1 SOUR @STE11@
 1 SOUR @STE5@
+1 SOUR @SAMW190@
+1 SOUR @SAMW191@
+1 SOUR @SAMW192@
+1 SOUR @STE8@
 1 SOUR @STE15@
+1 SOUR @SAMW194@
+0 @F1538@ FAM
+1 HUSB @I3076@
+1 WIFE @I3077@
+1 CHIL @I1538@
+1 SOUR @SAMW204@
+1 SOUR @SAMW217@
+1 SOUR @SAMW218@
+0 @F1539@ FAM
+1 HUSB @I3078@
+1 WIFE @I3079@
+1 CHIL @I969712@
+1 CHIL @I1539@
+1 SOUR @STE5@
+1 SOUR @SAMW193@
+1 SOUR @SAMW203@
+1 SOUR @SAMW205@
+1 SOUR @SAMW206@
 0 @F1542@ FAM
 1 HUSB @I3084@
 1 WIFE @I3085@
@@ -95593,10 +97147,10 @@
 1 TITL Ville de Freyming-Merlebach • Joseph Rohr, monographie de Merlebach, 1957 (PDF)
 1 NOTE https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1957.pdf
 0 @STE1@ SOUR
-1 TITL AD Moselle • Téterchen, mariage de Simon Leidinger et Marguerite Schneider, 9 février 1745 · 9 NUM /670ED1E3, vue 20
+1 TITL AD Moselle • Téterchen, mariage de Simon Leidinger et Marguerite Schneider, 9 février 1745 · 9 NUM /670ED1E3, vue 20, et baptême de Simon Schneider le 10 février
 1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20
 0 @STE2@ SOUR
-1 TITL AD Moselle • Téterchen, baptême de Pierre Leidinger, 2 février 1750, à droite · 9 NUM /670ED1E3, vue 60
+1 TITL AD Moselle • Téterchen, baptême de Pierre Leidinger, 2 février 1750, à droite · 9 NUM /670ED1E3, vue 60, suite du mariage de Barbe Eblinger à gauche
 1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60
 0 @STE3@ SOUR
 1 TITL AD Moselle • Téterchen, sépulture de Pierre Leidinger, époux d’Anne Possert, février 1792 · 9 NUM /5E461, vue 23
@@ -95776,7 +97330,7 @@
 1 TITL AD Moselle • Falck, mariage de Pierre Leidinger et Anne Possert le 16 janvier 1787, n° 203, bas à gauche et suite à droite · 9 NUM /208ED/GG4, vue 44
 1 NOTE https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/44
 0 @STE5@ SOUR
-1 TITL AD Moselle • Téterchen, mariage de Pierre Leidinger et Élisabeth Crauser le 8 février 1718, en bas à droite · 9 NUM /670ED1E1, vue 50
+1 TITL AD Moselle • Téterchen, mariage de Pierre Leidinger et Élisabeth Crauser le 8 février 1718, en bas à droite · 9 NUM /670ED1E1, vue 50, et mariage de Jean Eblinger et Anne Marie, dite Versio le 21 janvier 1717, à gauche
 1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50
 0 @STE6@ SOUR
 1 TITL AD Moselle • Téterchen, baptême de Simon, février 1721, à droite · 9 NUM /670ED1E1, vue 42
@@ -95785,10 +97339,10 @@
 1 TITL AD Moselle • Téterchen, double du baptême de Simon, février 1721, à gauche · 9 NUM /670ED1E2, vue 2
 1 NOTE https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/2
 0 @STE8@ SOUR
-1 TITL AD Moselle • Téterchen, décès de Simon Leidinger le 26 mars 1755 et inhumation le lendemain · 9 NUM /670ED1E3, vue 108
+1 TITL AD Moselle • Téterchen, décès de Simon Leidinger le 26 mars 1755 et inhumation le lendemain · 9 NUM /670ED1E3, vue 108 et décès de Simon Crauser le 5 avril
 1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/108
 0 @STE9@ SOUR
-1 TITL AD Moselle • Téterchen, Marguerite Leidinger, 11 octobre 1754, en haut à gauche · 9 NUM /670ED1E3, vue 103
+1 TITL AD Moselle • Téterchen, Marguerite Leidinger, 11 octobre 1754, en haut à gauche · 9 NUM /670ED1E3, vue 103, et Catherine Schneider le 25 novembre à droite
 1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/103
 0 @STE10@ SOUR
 1 TITL AD Moselle • Téterchen, baptême d’Anne Marguerite, 30 novembre 1718, à droite · 9 NUM /670ED1E1, vue 39
@@ -105422,7 +106976,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, 24 mars 1832, décès n° 10 de M. Anna Brüderle, en haut à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-113
 0 @SAWZ11@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, 14 juin 1832, décès n° 23 de Josef Brüderle, à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, 14 juin 1832, décès n° 23 de Josef Brüderle, à droite et décès de Michael Bilian, maître tailleur, n° 30
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-114
 0 @SPLJ1@ SOUR
 1 TITL Geneanet • André Thomas, Johann Joachim Friderich Baltazar Pieper, naissance en janvier
@@ -105787,7 +107341,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, 2 mai 1836, mariage n° 15 d’Andreas Wüßler et Franziska Zapf, p. 8–9, du bas à gauche au haut de la page de droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-317
 0 @SAWZ30@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, table des mariages de 1836, à gauche, Wüßler Andreas et Zapf Franziska, tous deux à la page 8
+1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, table des mariages de 1836, à gauche, Wüßler Andreas et Zapf Franziska, tous deux à la page 8 et Benedict Wüßler à la page 4
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-327
 0 @SRWG25@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1628, Gengenbach, décès de 1837, p. 335, n° 3 · Theresia Suhm de Haigerach, en bas à droite
@@ -106396,7 +107950,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, décès de 1844, p. 300, n° 12, Josef Walter à la mine de Hagenbach, en haut à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-125
 0 @SHAG4@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table des décès de 1844, rang 29, à droite, Josef Walter, n° 12, p. 300
+1 TITL Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table des décès de 1844, rang 29, à droite, Josef Walter, n° 12, p. 300 et Franziska Brüderle, n° 31, p. 306
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-133
 0 @SHAG5@ SOUR
 1 TITL Gustav Leonhard • Geognostische Skizze des Grossherzogthums Baden, Stuttgart, 1846, p. 103, explosion du 20 décembre 1843, ouvrage numérisé par e-rara
@@ -107274,7 +108828,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissance de Magdalena Wüßler le 4 mai 1839, n° 83, p. 343, en bas à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-345
 0 @SSWN2@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1839, Wüßler Magdalena, p. 343, colonne de droite sur la page de gauche, Josef Walter à la page 338
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1839, Wüßler Magdalena, p. 343, colonne de droite sur la page de gauche, Josef Walter à la page 338 et Franziska Wüßler à la page 381
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-378
 0 @SSWN3@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, baptême de Magdalena Wüßler le 22 avril 1836, n° 79, p. 27, en bas à droite
@@ -107535,7 +109089,7 @@
 1 TITL Badische Landesbibliothek • Liste des permis, extrait de la première page, Joseph et Johann Walter de Berghaupten, Joseph et Paul Wußler de Reichenbach
 1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/5879107/170,2330,2090,690/full/0/default.jpg
 0 @SRXE1@ SOUR
-1 TITL Archives de la Moselle • Migrations et nationalité, 1800–1940, fiche sur la réintégration de plein droit, page 6
+1 TITL Archives de la Moselle • Migrations et nationalité, 1800–1940, fiche sur la réintégration de plein droit, page 6 et dossiers d’expulsion vers l’Allemagne
 1 NOTE https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=7
 0 @SRXE2@ SOUR
 1 TITL Archives d’Alsace • Guide du retour à la nationalité française, tenue des registres communaux, p. 2
@@ -110148,7 +111702,7 @@
 1 TITL Der Ortenauer Bote • 9 septembre 1862, supplément n° 72, p. 698, réinscription des créances de Reichenbach
 1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868593
 0 @SWSGQ28@ SOUR
-1 TITL Der Ortenauer Bote • 9 septembre 1862, p. 700, Michael Suhm à Schwärzenbach, parties A et B du livre foncier
+1 TITL Der Ortenauer Bote • 9 septembre 1862, p. 700, Michael Suhm à Schwärzenbach, parties A et B du livre foncier et Franziska Brüderle à Berghaupten
 1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868595
 0 @SWSGQ29@ SOUR
 1 TITL Der Ortenauer Bote • 9 septembre 1862, p. 699, Michael Speth de Mittelbach, partie A
@@ -110900,7 +112454,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1837, p. 214, n° 91 · Magdalena Späth, de Haigerach, en haut à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-269
 0 @SHGA6@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1837, à gauche · Magdalena Späth, renvoi à la page 214 et Andreas Wüßler, page 236
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1837, à gauche · Magdalena Späth, renvoi à la page 214 et Andreas Wüßler, page 236 et Maria Anna Wüßler à la page 221
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-292
 0 @SCH27@ SOUR
 1 TITL Archives d’Alsace • Riedseltz, mariages de l’an XIV, 16 janvier 1806, Georg Klein et Maria Siegfrit, vue 9, à gauche puis en haut à droite
@@ -111909,7 +113463,7 @@
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, table des naissances de 1830, Josef Biedermann
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-127
 0 @SRHG199@ SOUR
-1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès d’un Joseph de deux mois en mai 1833, fils de Josef Biedermann, n° 12
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès d’un Joseph de deux mois en mai 1833, fils de Josef Biedermann, n° 12 et décès d’Agnes Schmidt, épouse de Josef Walter, n° 5
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-117
 0 @SRHG201@ SOUR
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, table des décès de 1834, les deux Georg Biedermann, et Magdalena Brüderle au n° 25 ½
@@ -112041,7 +113595,7 @@
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1618, fin du décès de Luise Repple, p. 472
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-110
 0 @SRHG247@ SOUR
-1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, remariage de Franz Brüderle, veuf de Magdalena Linhart, avec Magdalena Huber, 6 février 1815 à onze heures
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, remariage de Franz Brüderle, veuf de Magdalena Linhart, avec Magdalena Huber, 6 février 1815 à onze heures et mariage de Jakob Bilian, le 13 juin
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-9
 0 @SRHG248@ SOUR
 1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, naissance de Katharina Brüderle le 24 novembre 1815, p. 10 en bas à gauche
@@ -112727,4 +114281,796 @@
 0 @SSBK3@ SOUR
 1 TITL Cercle généalogique de Yutz et des Trois Frontières • Bibliothèque, familles de Siewiller et notaires de Bockenheim de 1629 à 1700
 1 NOTE https://www.cgy3f.fr/la-bibliotheque/livres-des-familles-67-68-a-a-z.html
+0 @SAMW1@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, décès de Franziska Schirmeier, n° 138, p. 474, 28 décembre 1860
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-412
+0 @SAMW2@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, second mariage de Georg Walter, n° 23, p. 34, 18 juillet 1861
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-480
+0 @SAMW3@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, table des mariages, 1861
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-487
+0 @SAMW4@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, premier mariage de 1861, comparaison du chiffre 7
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-474
+0 @SAMW5@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, mariage du 14 novembre 1861, comparaison du chiffre 4
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482264-485
+0 @SAMW6@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, décès de Georg Walter, n° 117, p. 700, 26 mai 1866
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-314
+0 @SAMW7@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, table des décès de 1866
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-328
+0 @SAMW8@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, décès d’un autre Georg Walter, n° 16, février 1867
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-394
+0 @SAMW10@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, inventaire et partage, Franziska Walter, B 20/1 n° 4485, 1860–1861
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-469668
+0 @SAMW11@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, Georg Walter, B 20/1 n° 4614, 1866
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-468817
+0 @SAMW12@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, Ottilia Walter, B 20/1 n° 4933, 1881
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-470683
+0 @SAMW13@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, Georg Walter, B 20/1 n° 4628, 1867
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-468830
+0 @SAMW14@ SOUR
+1 TITL Staatsarchiv Freiburg • Biberach, naissance de Magdalena Kälble, ligne 26, 16 juillet 1810
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482251-9
+0 @SAMW15@ SOUR
+1 TITL Staatsarchiv Freiburg • Biberach, en-tête du tableau des naissances de 1810
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482251-8
+0 @SAMW16@ SOUR
+1 TITL Staatsarchiv Freiburg • Biberach, naissance de Zezilia, n° 24, 24 septembre 1813
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482251-30
+0 @SAMW17@ SOUR
+1 TITL Staatsarchiv Freiburg • Biberach, table des baptêmes de 1813
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482251-32
+0 @SAMW18@ SOUR
+1 TITL Staatsarchiv Freiburg • Biberach, naissance de Xaver, n° 39, 14 octobre 1815
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482251-40
+0 @SAMW19@ SOUR
+1 TITL Staatsarchiv Freiburg • Biberach, table de 1815
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482251-42
+0 @SAMW20@ SOUR
+1 TITL Staatsarchiv Freiburg • Biberach, décès de Margaretha Buchholz, n° 27, p. 166, 26 juillet 1850
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482254-313
+0 @SAMW21@ SOUR
+1 TITL Staatsarchiv Freiburg • Biberach, table des décès de 1850
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482254-315
+0 @SAMW22@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, partage Kälble, B 20/1 n° 1278, Biberach, 1850–1851
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-452953
+0 @SAMW23@ SOUR
+1 TITL Staatsarchiv Freiburg • Biberach, décès de Michael Kälble, n° 5 de février 1832
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482253-124
+0 @SAMW24@ SOUR
+1 TITL Staatsarchiv Freiburg • Biberach, début des décès de 1832
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482253-122
+0 @SAMW25@ SOUR
+1 TITL Staatsarchiv Freiburg • Biberach, table des décès de 1832
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482253-128
+0 @SAMW33@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, succession Franz Walter à Berghaupten, B 20/1 n° 8572, 1869–1902
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-483667
+0 @SAMW34@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, Joseph Walter à Berghaupten, B 20/1 n° 2401, 1852–1853
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-461213
+0 @SAMW35@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, Gertrud Walter à Berghaupten, B 20/1 n° 2405, 1853
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-461217
+0 @SAMW36@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, contrat de Georg Geppert et Carolina Brüderle, B 20/1 n° 2917, 1899
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-464300
+0 @SAMW37@ SOUR
+1 TITL Filae • Baptêmes et autres mentions, enfants Kälble avec les critères Michael et Buchholz
+1 NOTE https://www.filae.com/search?ln=K*lble&ffn=Mich*&mln=Buchhol*&sy=1790&ey=1820
+0 @SAMW38@ SOUR
+1 TITL Filae • Othilia Kaelble, recherche avec les noms du père et de la mère en 1808
+1 NOTE https://www.filae.com/search?ln=K*lble&fn=Othilia&ffn=Mich*&mln=Buchhol*&sy=1808&ey=1808
+0 @SAMW39@ SOUR
+1 TITL Filae • Mariage de 1861, recherche sur Ottilia Kälble avec Georg Walter
+1 NOTE https://www.filae.com/search?ln=K*lble&fn=Ottilia&pln=Walter&pfn=Georg&sy=1861&ey=1861&yf=5
+0 @SAMW40@ SOUR
+1 TITL Filae • Georg Walter en 1861, parents Joseph et Geppert, épouse Kälble
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Georg&pln=K*lble&ffn=Jos*&mln=G*ppert&sy=1861&ey=1861&yf=5
+0 @SAMW41@ SOUR
+1 TITL Filae • Mariages Michael Kolble ou Kaelble et Margaretha Buchholz, 1785 à 1810
+1 NOTE https://www.filae.com/search?ln=K*lble&fn=Mich*&pln=Buchhol*&pfn=Marg*&sy=1785&ey=1810&yf=5
+0 @SAMW42@ SOUR
+1 TITL Filae • Augustin Wussler, filtre sur le nom maternel Bauer en 1837
+1 NOTE https://www.filae.com/search?ln=W*ler&fn=Aug*&pln=B*er&ffn=Mich*&mfn=Ther*&mln=Bauer&sy=1837&ey=1837
+0 @SAMW43@ SOUR
+1 TITL Filae • Même mariage, contre-épreuve avec le nom Braun
+1 NOTE https://www.filae.com/search?ln=W*ler&fn=Aug*&pln=B*er&ffn=Mich*&mfn=Ther*&mln=Braun&sy=1837&ey=1837
+0 @SAMW44@ SOUR
+1 TITL Filae • Theresia Bauer, épouse Wussler, mentions dans les registres de Bade
+1 NOTE https://www.filae.com/search?ln=Bauer&fn=Ther*&pln=W*ler&pfn=Mich*&sy=1800&ey=1868
+0 @SAMW45@ SOUR
+1 TITL Filae • Enfants Wussler sous les critères Michael et Theresia Bauer
+1 NOTE https://www.filae.com/search?ln=W*ler&ffn=Mich*&mfn=Ther*&mln=Bauer&sy=1800&ey=1870
+0 @SAMW46@ SOUR
+1 TITL Filae • Andreas Wussler et Franziska Zapf, mariage en 1836
+1 NOTE https://www.filae.com/search?ln=W*ler&fn=Andr*&pln=Z*pf&sy=1836&ey=1836&yf=5
+0 @SAMW47@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, naissance de Franziska Wüßler à Ohlsbach, n° 204, p. 381, 4 novembre 1839
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-365
+0 @SAMW49@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, acte de Carl Ludwig du 4 septembre 1839, comparaison des jours
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-359
+0 @SAMW50@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, n° 205 de novembre 1839, comparaison de la date de signature
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-366
+0 @SAMW53@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, décès de Franziska Wüßler, n° 145, p. 473, 9 décembre 1839
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-296
+0 @SAMW54@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, table des décès de 1839
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-301
+0 @SAMW55@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, une autre Theresia, décès de 1839
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-273
+0 @SAMW56@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, naissance de Carolina Wüßler, n° 148, p. 446, 17 septembre 1840
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-32
+0 @SAMW57@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, table des naissances de 1840
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-48
+0 @SAMW58@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, décès de Carolina, n° 115, p. 517, septembre 1840
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-83
+0 @SAMW59@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, table des décès de 1840
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-97
+0 @SAMW60@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, Euphrosina Wüßler à Ohlsbach, n° 16, p. 553, janvier 1842
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-203
+0 @SAMW61@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, table des baptêmes de 1842
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-231
+0 @SAMW62@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, décès d’Euphrosina, n° 48, p. 36, 19 mars 1842
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-256
+0 @SAMW64@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, mariage Wüßler et Huber, 18 février 1834, n° 2
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-55
+0 @SAMW65@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, table des mariages de 1834
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-58
+0 @SAMW66@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, renvoi au mariage Wüßler et Huber en 1834, n° 5 p. 4
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-284
+0 @SAMW67@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, table des mariages de 1834
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-295
+0 @SAMW68@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, Ohlsbach, décès de Theresia Bauer, n° 119, p. 36, 2 août 1836
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-202
+0 @SAMW69@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, table de 1836, Bauer Theresia, renvoi à la page 36
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-215
+0 @SAMW70@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, Ohlsbach, mariage de Benedict Wüßler et Zezilia Ficht, n° 4, p. 4, février 1836
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-314
+0 @SAMW71@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, table des mariages de 1836, lettre H, homonymes à distinguer
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-326
+0 @SAMW72@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1617, décès de Franziska Brüderle, n° 31, p. 306, 3 novembre 1844
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-132
+0 @SAMW74@ SOUR
+1 TITL Filae • Mariage de Benedict Wussler, critères Michael et Bauer, 1836
+1 NOTE https://www.filae.com/search?ln=W*ler&fn=Ben*&ffn=Mich*&mln=Bauer&sy=1836&ey=1836&yf=5
+0 @SAMW75@ SOUR
+1 TITL Filae • Baptême d’Augustinus Wusler avec les prénoms Michael et Theresia, nom maternel Bauer, 1805
+1 NOTE https://www.filae.com/search?ln=W*ler&ffn=Mich*&mln=Bauer&mfn=Ther*&sy=1785&ey=1818
+0 @SAMW76@ SOUR
+1 TITL Geneal-Forum • Bettina, extrait du livre de Schwarzenholz, famille 1404 et renvoi 1402.3, 18 août 2024
+1 NOTE https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?p=127997#p127997
+0 @SAMW77@ SOUR
+1 TITL VFH Saarlouis • Püttlingen et Altenkessel, index, entrée Barbara Mohr, p. 434
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=434
+0 @SAMW78@ SOUR
+1 TITL VFH Saarlouis • Johann Paech et les autres Paech, p. 478
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=478
+0 @SAMW80@ SOUR
+1 TITL VFH Saarlouis • Mathias Schönecker, p. 590
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=590
+0 @SAMW81@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Neudorf et Altenkessel, rattachement à Püttlingen en 1883
+1 NOTE https://scopearchiv.saarbruecken.de/detail.aspx?ID=399958
+0 @SAMW82@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Tables de naissance du centre jusqu’en 1900
+1 NOTE https://scopearchiv.saarbruecken.de/detail.aspx?ID=399965
+0 @SAMW83@ SOUR
+1 TITL SULB • Saarbrücker Kreisblatt, n° 45 du 7 novembre 1910, première page
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/227/
+0 @SAMW84@ SOUR
+1 TITL SULB • Saarbrücker Kreisblatt du 7 novembre 1910, p. 225, colonne 3, bien de Jakob Mohr et Anna Weiß
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/229/
+0 @SAMW86@ SOUR
+1 TITL SULB • Saarbrücker Kreisblatt, n° 48 du 28 novembre 1910, première page
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/239/
+0 @SAMW87@ SOUR
+1 TITL SULB • Seconde parution, avis Mohr et Weiß du 28 novembre 1910, colonne 3
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/241/
+0 @SAMW88@ SOUR
+1 TITL SULB • Suite de l’avis et rendez-vous fixé au 15 décembre à Pflugscheidt
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/242/
+0 @SAMW89@ SOUR
+1 TITL SULB • Annuaire de 1927, p. 264, les habitants de Güchenbach en B
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/282/
+0 @SAMW90@ SOUR
+1 TITL SULB • Annuaire de 1927, p. 268, Johann et Peter Leidinger
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/286/
+0 @SAMW91@ SOUR
+1 TITL SULB • Saar-Freund, 13ᵉ année, n° 3, Berlin, 1ᵉʳ février 1932
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/1902516699_1932/41/
+0 @SAMW92@ SOUR
+1 TITL SULB • Noces d’or de Jakob Mohr et de son épouse, Saar-Freund, 1ᵉʳ février 1932, p. 45, 2ᵉ colonne
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/1902516699_1932/55/
+0 @SAMW93@ SOUR
+1 TITL Archives diplomatiques • Biens allemands en Alsace-Lorraine, 7BIP, fichiers des demandeurs et créanciers, p. 6
+1 NOTE https://archivesdiplomatiques.diplomatie.gouv.fr/media/0356ce45-d06f-48c2-a1c8-3f4d482bc05b.pdf#page=6
+0 @SAMW94@ SOUR
+1 TITL CompGen • Liste des pertes du 12 décembre 1918, p. 28229, troisième colonne, Franz Mohr
+1 NOTE https://files.genealogy.net/verlustlisten/28229.jpeg
+0 @SAMW95@ SOUR
+1 TITL CompGen • Franz Mohr à Pflugscheid, liste prussienne n° 1315, livraison 2250
+1 NOTE https://des.genealogy.net/search/show/9309948
+0 @SAMW96@ SOUR
+1 TITL CompGen • Adam Bellmann à Güchenbach en 1927, p. 264
+1 NOTE https://des.genealogy.net/search/show/26696757
+0 @SAMW97@ SOUR
+1 TITL CompGen • Eduard Blaß à Güchenbach en 1927, p. 264
+1 NOTE https://des.genealogy.net/search/show/26695276
+0 @SAMW98@ SOUR
+1 TITL CompGen • Johann Leidinger à Güchenbach, p. 268
+1 NOTE https://des.genealogy.net/search/show/26701643
+0 @SAMW99@ SOUR
+1 TITL CompGen • Peter Leidinger à Güchenbach, p. 268
+1 NOTE https://des.genealogy.net/search/show/26701647
+0 @SAMW101@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Saarbrücker Zeitung, ZS 145, périodes conservées
+1 NOTE https://scopearchiv.saarbruecken.de/detail.aspx?ID=211532
+0 @SAMW102@ SOUR
+1 TITL Ville de Sarrebruck • Décès de 1957, n° 516, Anna Maria Mohr née Weinz
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349958.pdf#page=49
+0 @SAMW103@ SOUR
+1 TITL Ville de Sarrebruck • Mariages de 1921 à 1940, vue 329, n° 49 de 1930, Mohr et Weinz
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349899.pdf#page=329
+0 @SAMW104@ SOUR
+1 TITL Limédia • Metzer freies Journal, 5 juin 1934, p. 8, Merlebach, les frères François et Jean
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dkz600v6r7nq1wnb/p8.item.r=Brouck
+0 @SAMW105@ SOUR
+1 TITL Limédia • Metzer freies Journal, 22 juillet 1934, p. 6, 5ᵉ colonne, 25 ans et 29 ans
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dg83bnl0lh85pfv9/p6.item.r=Leidinger
+0 @SAMW106@ SOUR
+1 TITL Jean-Claude Farcy • Guide des archives judiciaires, Sarreguemines, jugements du tribunal
+1 NOTE https://criminocorpus.org/media/filer_public/61/7e/617e883f-946f-41e8-99e4-9558a6876940/farcy_guide_des_archives_judiciaires.pdf#page=634
+0 @SAMW107@ SOUR
+1 TITL Limédia • Le Lorrain du 12 août 1938, p. 6, première colonne, la médaille de Rose
+1 NOTE https://kiosque.limedia.fr/ark:/79345/drhsbbq6t443mb7v/p6.item.r=Levdinger
+0 @SAMW108@ SOUR
+1 TITL Limédia • Metzer freies Journal, état civil de Moyeuvre-Grande, 22 mars 1929, p. 4, 6ᵉ colonne
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dpqcqlz9lmdbftpb/p4.item.r=Leidinger
+0 @SAMW109@ SOUR
+1 TITL Limédia • Metzer freies Journal, état civil de Moyeuvre-Grande, 13 août 1929, p. 4, 6ᵉ colonne
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dfd36mhmp91j7qhj/p4.item.r=Leidinger
+0 @SAMW111@ SOUR
+1 TITL Limédia • Le Messin, vendredi 11 mars 1927, p. 4, Stiring-Wendel, Jean Leydinger au puits Simon
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dqxntngthb8kh8q1/p4.item.r=Kerbach
+0 @SAMW112@ SOUR
+1 TITL Geneanet • olivounette, transcription du recensement de Saint-Ail de 1911, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/87151
+0 @SAMW113@ SOUR
+1 TITL Geneanet • olivounette, recensement de Saint-Ail, section de Habonville, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/87151?page=13
+0 @SAMW114@ SOUR
+1 TITL Geneanet • olivounette, Saint-Ail, Léon et Lucien Bailly, mineurs originaires de Roncourt, CC BY-NC-SA 2.0
+1 NOTE https://www.geneanet.org/releves-collaboratifs/view/87151?page=2
+0 @SAMW115@ SOUR
+1 TITL AD Meurthe-et-Moselle • Recensements de Saint-Ail, 6 M 33/468
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/06_M_33_export.pdf#page=36
+0 @SAMW117@ SOUR
+1 TITL AD Meurthe-et-Moselle • Batilly, greffe, 2 E 50 6 et 2 E 50 TD 2
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/2_E_greffe.pdf#page=32
+0 @SAMW119@ SOUR
+1 TITL Cercle généalogique du pays de Briey • Saint-Ail, index de 1681 à 1933
+1 NOTE https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=b53b3a3d6ab90055268229151c9bde11
+0 @SAMW120@ SOUR
+1 TITL Cercle généalogique du pays de Briey • Batilly, index de 1708 à 1932
+1 NOTE https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=6512bd43d9caa0112c990b0a82652dca
+0 @SAMW121@ SOUR
+1 TITL Cercle généalogique du pays de Briey • Jouaville, index de 1723 à 1933
+1 NOTE https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=6364d3f0f495b0329dcf8d3b5c6e0b01
+0 @SAMW122@ SOUR
+1 TITL Cercle généalogique du pays de Briey • Moineville, index de 1773 à 1934
+1 NOTE https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=17e62166fc858043a4d1bc0e1742c08b
+0 @SAMW123@ SOUR
+1 TITL Cercle généalogique du pays de Briey • Moutiers, index de 1755 à 1934
+1 NOTE https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=d9d4f495e875a04675a1a4a6e1b9770f
+0 @SAMW124@ SOUR
+1 TITL Cercle généalogique du pays de Briey • Saint-Marcel, index de 1687 à 1942
+1 NOTE https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=72b32a1f754ba0579b3695e0cb6cde7f
+0 @SAMW125@ SOUR
+1 TITL Cercle généalogique du pays de Briey • Valleroy, index de 1670 à 1934
+1 NOTE https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=ea5d2f1c4608206407d3aa3d998e5135
+0 @SAMW128@ SOUR
+1 TITL Grohmann • 1999, p. 174, note 46, registre des expulsions de Moselle, 304 M 220
+1 NOTE https://www.storre.stir.ac.uk/bitstream/1893/3540/4/Grohmann%20%281999%29%20-%20The%20problems%20of%20integrating%20annexed%20Lorraine%20into%20France%201918-1925.pdf#page=188
+0 @SAMW131@ SOUR
+1 TITL SULB • Rapport administratif de Sarrebruck, p. 63, aide aux Sarrois d’Alsace-Lorraine
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/183759029X_1925/65/
+0 @SAMW132@ SOUR
+1 TITL SULB • Annuaire de 1927, associations de Völklingen
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/357/
+0 @SAMW133@ SOUR
+1 TITL Limédia • Les époux Mohr, libraires à Sarrebourg, 27 août 1919, p. 3
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dpq3hscl447rsvk4/p3.item.r=Mohr
+0 @SAMW134@ SOUR
+1 TITL Limédia • La maison d’édition de Strasbourg, 10 mars 1920, p. 4
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d1lfjsxl0bqh0wjk/p4.item.r=Mohr
+0 @SAMW135@ SOUR
+1 TITL Limédia • Metzer freies Journal, évacuation des mineurs de Merlebach, 14 novembre 1939, p. 3
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dfd8hvzlh46jjlc5/p3.item.r=Merlebach
+0 @SAMW136@ SOUR
+1 TITL Limédia • Metzer freies Journal, services de renseignements, 15 octobre 1939, p. 3
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d0j42czcswhzzcdq/p3.item.r=Loire
+0 @SAMW137@ SOUR
+1 TITL Limédia • Plan prévisionnel de septembre, 19 septembre 1939, p. 3
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d9bmbrm1l13kbnb3/p3.item.r=Thollet
+0 @SAMW138@ SOUR
+1 TITL Vienne • Répertoire des sources, 76 W 193 et 22 W 407, p. 310
+1 NOTE https://sup.sorbonne-universite.fr/commerce-file/6962/download#page=54
+0 @SAMW139@ SOUR
+1 TITL Vienne • Répertoire des sources, 4 M 1207, états des réfugiés, p. 309
+1 NOTE https://sup.sorbonne-universite.fr/commerce-file/6962/download#page=53
+0 @SAMW140@ SOUR
+1 TITL Limédia • Le Lorrain, correspondance avec les évacués, 4 octobre 1939, p. 4
+1 NOTE https://kiosque.limedia.fr/ark:/79345/df8t7gfs472gz2mn/p4.item.r=Merlebach
+0 @SAMW144@ SOUR
+1 TITL Limédia • Metzer freies Journal, enseignants de Merlebach à Civray et Joussé, 31 octobre 1939, p. 3
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dph5gqxspcl7zzdw/p3.item.r=Merlebach
+0 @SAMW146@ SOUR
+1 TITL Archives municipales de Saint-Étienne • Catalogue des fonds
+1 NOTE https://archives.saint-etienne.fr/recherches-et-consultation-1/recherche-documentaire/ensemble-des-fonds
+0 @SAMW147@ SOUR
+1 TITL AD Pas-de-Calais • Réfugiés et recensement, M 5619, p. 12
+1 NOTE https://www.archivespasdecalais.fr/download/file/32818?key=FrVUs7mP0rNPVowSW1i68g%3D%3D#page=12
+0 @SAMW148@ SOUR
+1 TITL AD Pas-de-Calais • Retour et changement de résidence, 1 W 485, p. 38
+1 NOTE https://www.archivespasdecalais.fr/download/file/32818?key=FrVUs7mP0rNPVowSW1i68g%3D%3D#page=38
+0 @SAMW149@ SOUR
+1 TITL Limédia • Metzer freies Journal, la permanence de La Ricamarie, 22 février 1940, p. 3
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dd270klx49f47fd8/p3.item.r=Loire
+0 @SAMW150@ SOUR
+1 TITL Limédia • Metzer freies Journal, les mineurs lorrains dans la Loire, 31 mars 1940, p. 3
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d72jtsj1cchw4l34/p3.item.r=Bergarbeiter
+0 @SAMW151@ SOUR
+1 TITL Limédia • Metzer freies Journal, appel du syndicat des mineurs, 1ᵉʳ février 1940, p. 3
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d8n8zgg358hqs32r/p3.item.r=Bergleute
+0 @SAMW152@ SOUR
+1 TITL BLB • Der Ortenauer Bote, supplément du 1ᵉʳ août 1862, n° 61
+1 NOTE https://digital.blb-karlsruhe.de/download/pdf/6017273.pdf#page=2
+0 @SAMW153@ SOUR
+1 TITL BLB • Berghaupten, Pfandbuch I, p. 189, Anton Walter et Barbara Brüderle, p. 579
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868474
+0 @SAMW154@ SOUR
+1 TITL BLB • Détail de la créance de 150 florins du 25 mars 1822
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/5868474/113,687,2035,1617/full/0/default.jpg
+0 @SAMW155@ SOUR
+1 TITL BLB • Berghaupten, Kaufbuch I, p. 192, Johann Benz et Anton Walter, p. 581
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868476
+0 @SAMW156@ SOUR
+1 TITL BLB • Berghaupten, Pfandbuch I, tutelles de 1818 et 1820, p. 578
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868473
+0 @SAMW157@ SOUR
+1 TITL BLB • Détail des tutelles Brüderle, juillet et août 1820
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/5868473/705,1741,2002,1209/full/0/default.jpg
+0 @SAMW158@ SOUR
+1 TITL BLB • Mathias Walter et Franz Karl Brüderle, 4 avril 1818
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/5868473/733,916,1936,939/full/0/default.jpg
+0 @SAMW160@ SOUR
+1 TITL BLB • Berghaupten, Kaufbuch I, p. 75, Joseph Zapf et Johann Brüderle, p. 580
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868475
+0 @SAMW161@ SOUR
+1 TITL BLB • Michael Brüderle et Maria Anna Zapf, 8 novembre 1825
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/5868476/222,1370,2007,925/full/0/default.jpg
+0 @SAMW162@ SOUR
+1 TITL BLB • Der Ortenauer Bote, succession Lienhard, 20 février 1852, p. 141
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5860012
+0 @SAMW163@ SOUR
+1 TITL BLB • Der Ortenauer Bote, terres de Heiligenreute et du Fuchsbühl, 20 février 1852, p. 142
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5860013
+0 @SAMW164@ SOUR
+1 TITL BLB • Der Ortenauer Bote, Franz Karl Brüderle à Berghaupten, 4 août 1863, vue 8
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5873867
+0 @SAMW165@ SOUR
+1 TITL BLB • Annonce de l’armoire en noyer, 4 août 1863
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/5873867/434,1885,1499,580/full/0/default.jpg
+0 @SAMW166@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, baptême de Franz Karl Brüderle, n° 28 de 1840
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-16
+0 @SAMW167@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, table des baptêmes de 1840
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-13
+0 @SAMW168@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Marie Schneider, 1ᵉʳ juin 1715, 670ED1E1, vue 34
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/34
+0 @SAMW169@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Stephanus Schneider, 24 octobre 1719, 670ED1E1, vue 40
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/40
+0 @SAMW170@ SOUR
+1 TITL AD Moselle • Téterchen, mariage de Barbe Eblinger, 1750, 670ED1E3, vue 59
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/59
+0 @SAMW172@ SOUR
+1 TITL Geneanet • Annie Korzen, Marguerite Schneider et sa famille à Téterchen
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=1&p=marguerite
+0 @SAMW173@ SOUR
+1 TITL Geneanet • Annie Korzen, Stéphane Schneider et Anne Welter
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=stephane
+0 @SAMW174@ SOUR
+1 TITL Geneanet • Annie Korzen, Simon Schneider
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=3&p=simon
+0 @SAMW175@ SOUR
+1 TITL Geneanet • Annie Korzen, Marie Schneider de Téterchen
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=marie
+0 @SAMW176@ SOUR
+1 TITL Geneanet • Annie Korzen, François Schneider, sergent puis journalier
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=francois
+0 @SAMW177@ SOUR
+1 TITL Geneanet • Annie Korzen, Mathieu Schneider, 1725
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=mathieu
+0 @SAMW178@ SOUR
+1 TITL AD Moselle • Téterchen, 670ED1E2, vue 5
+1 NOTE https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/5
+0 @SAMW179@ SOUR
+1 TITL AD Moselle • Téterchen, 670ED1E2, vue 6
+1 NOTE https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/6
+0 @SAMW180@ SOUR
+1 TITL Geneanet • Annie Korzen, Anne Marie Eblinger
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=eblinger&p=anne+marie
+0 @SAMW181@ SOUR
+1 TITL Geneanet • Annie Korzen, Pierre Schneider
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=pierre
+0 @SAMW182@ SOUR
+1 TITL Geneanet • Annie Korzen, Anne Leidinger de Téterchen, 1746
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=anne
+0 @SAMW183@ SOUR
+1 TITL Geneanet • Annie Korzen, Jean Pierre Leidinger de Téterchen, 1748
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=jean+pierre
+0 @SAMW184@ SOUR
+1 TITL Geneanet • Annie Korzen, François Leidinger de Téterchen, 1752
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=francois
+0 @SAMW185@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Simon Bettinger, novembre 1741, 670ED1E3, vue 10
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/10
+0 @SAMW186@ SOUR
+1 TITL Geneanet • Annie Korzen, Suzanne Leidinger et Nicolas Bettinger
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&oc=1&p=suzanne
+0 @SAMW187@ SOUR
+1 TITL Geneanet • Annie Korzen, Pierre Leidinger à Téterchen
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=pierre
+0 @SAMW188@ SOUR
+1 TITL Geneanet • Annie Korzen, Simon Leidinger à Téterchen
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=simon+etienne
+0 @SAMW189@ SOUR
+1 TITL Geneanet • Annie Korzen, Simon Bettinger à Téterchen
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=bettinger&p=simon
+0 @SAMW190@ SOUR
+1 TITL AD Moselle • Téterchen, baptême des jumelles Crauser, 27 octobre 1702, 670ED1E1, vue 15
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/15
+0 @SAMW191@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Suzanne Crauser, 21 mars 1704, 670ED1E1, vue 17
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/17
+0 @SAMW192@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Simon Crauser, 10 décembre 1705, 670ED1E1, vue 19
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/19
+0 @SAMW193@ SOUR
+1 TITL AD Moselle • Téterchen, Anne Marie Eblinger, marraine à Noël 1717, et Pierre Schneider, parrain en 1718, 670ED1E1, vue 38
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/38
+0 @SAMW194@ SOUR
+1 TITL AD Moselle • Téterchen, une Madeleine Bonnel marraine le 27 octobre 1699, 670ED1E1, vue 13
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/13
+0 @SAMW195@ SOUR
+1 TITL Geneanet • Monique Miniconi, André Leidinger de Holling
+1 NOTE https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=andre
+0 @SAMW197@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Maria Anna Wüßler à Ohlsbach, n° 117 p. 221, 8 juin 1837
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-272
+0 @SAMW199@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, Ohlsbach, décès de Cäcilia Ficht le 8 avril 1864, n° 44, p. 619
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-151
+0 @SAMW200@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1, Zäzilia Wußler, n° 7416, Ohlsbach, 1864
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-480264
+0 @SAMW201@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1, Benedict Wußler, n° 7595, Ohlsbach, 1881–1911
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-480518
+0 @SAMW202@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1, Bernhard Ficht et Ursula Faller, n° 1847, 1851
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-456775
+0 @SAMW203@ SOUR
+1 TITL Geneanet • Hubert Betting, Anne Marie Eblinger et Pierre Schneider
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=anne+marie
+0 @SAMW204@ SOUR
+1 TITL Geneanet • Hubert Betting, Pierre Schneider, maréchal-ferrant à Téterchen
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=schneider&oc=34&p=pierre
+0 @SAMW205@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Adam Eblinger
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=jean+adam
+0 @SAMW206@ SOUR
+1 TITL Geneanet • Hubert Betting, Barbe Mayer
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=mayer&oc=7&p=barbe
+0 @SAMW207@ SOUR
+1 TITL AD Moselle • Téterchen, Simon Leidinger, parrain de Simon Bernard, 3 mai 1744, 670ED1E3, vue 15
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/15
+0 @SAMW208@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, Ohlsbach, naissance et baptême de Cäcilia Ficht, n° 143, 1810
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-34
+0 @SAMW209@ SOUR
+1 TITL AD Moselle • Téterchen, François Schneider parrain en mars 1750, 670ED1E3, vue 61
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/61
+0 @SAMW210@ SOUR
+1 TITL AD Moselle • Téterchen, Jean Schneider, oncle et tuteur, février 1752, 670ED1E3, vue 80
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/80
+0 @SAMW211@ SOUR
+1 TITL AD Moselle • Téterchen, deux maréchaux-ferrants de la famille Schneider, été 1753, 670ED1E3, vue 91
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/91
+0 @SAMW212@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1, Ohlsbach, Augustin Wußler, n° 7345, 1860
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-462064
+0 @SAMW213@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, B 20/1, Ohlsbach, Ursula Wußler, n° 7320, 1858
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-462047
+0 @SAMW214@ SOUR
+1 TITL Geneanet • Jean-Marc Jantzen, Jacques Eblinger, décembre 1717
+1 NOTE https://gw.geneanet.org/jjantzen?lang=en&n=eblinger&p=jacques
+0 @SAMW215@ SOUR
+1 TITL Geneanet • Jean-Marc Jantzen, Anne Marie Versio
+1 NOTE https://gw.geneanet.org/jjantzen?lang=en&n=versio&p=anne+marie
+0 @SAMW216@ SOUR
+1 TITL AD Moselle • Téterchen, baptême d’Anne Marguerite Houver le 22 juin 1754, 670ED1E3, vue 100
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/100
+0 @SAMW217@ SOUR
+1 TITL Geneanet • Hubert Betting, Jean Schneider, père proposé pour Pierre
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=schneider&oc=61&p=jean
+0 @SAMW218@ SOUR
+1 TITL Geneanet • Hubert Betting, Anne Gange, mère proposée pour Pierre
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=gange&p=anne
+0 @SAMW219@ SOUR
+1 TITL AD Moselle • Téterchen, décès d’Anne Schneider, 8 février 1755, 670ED1E3, vue 107
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/107
+0 @SAMW220@ SOUR
+1 TITL Filae • Baptêmes allemands, critères Brüderle, Joannis et Billian, 1750–1810
+1 NOTE https://www.filae.com/search?ln=Br*derle&ffn=Joannis&mln=Billian&sy=1750&ey=1810
+0 @SAMW221@ SOUR
+1 TITL Filae • Baptêmes, critères Joannis et Ursula Billian, 1785–1810
+1 NOTE https://www.filae.com/search?ln=Br*derle&ffn=Joannis&mln=Billian&mfn=Ursul*&sy=1785&ey=1810
+0 @SAMW222@ SOUR
+1 TITL Filae • Occurrences maternelles d’Ursula ou Maria Ursula Billian, conjoint Brüderle
+1 NOTE https://www.filae.com/search?ln=Billian&fn=*rsul*&pln=Br*derle&sy=1750&ey=1810
+0 @SAMW223@ SOUR
+1 TITL Filae • Recherche du baptême de Barbara avec les noms Brüderle et Billian
+1 NOTE https://www.filae.com/search?ln=Br*derle&fn=Barb*&ffn=Joan*&mln=Bill*&sy=1782&ey=1815
+0 @SAMW224@ SOUR
+1 TITL Filae • Cæcilia et Caecilia Ficht en 1810, critères Martin et Magdalena
+1 NOTE https://www.filae.com/search?ln=F*cht&ffn=Mart*&mfn=Magdal*&sy=1800&ey=1820
+0 @SAMW225@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, Maria Anna, fille de Michael Bilian, janvier 1814, n° 1
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-10
+0 @SAMW226@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, remariage de Michael Bilian, tailleur, 1820
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-24
+0 @SAMW228@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, Ohlsbach, Benedikt Wüßler fils, n° 52 p. 485, 3 mars 1841
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-107
+0 @SAMW229@ SOUR
+1 TITL AD Moselle • Téterchen, Pierre Schneider au baptême de Marie, février 1721, 670ED1E1, vue 43
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/43
+0 @SAMW230@ SOUR
+1 TITL AD Moselle • Téterchen, parrain d’Anne Marguerite, mars 1722, 670ED1E1, vue 44
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/44
+0 @SAMW231@ SOUR
+1 TITL AD Moselle • Téterchen, mariage Crauser et Schoumacher, 4 février 1723, 670ED1E1, vue 53
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/53
+0 @SAMW232@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Catherine Eblinger, 22 janvier 1723, 670ED1E2, vue 3
+1 NOTE https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/3
+0 @SAMW233@ SOUR
+1 TITL AD Moselle • Téterchen, Jean Schneider et Barbe Eblinger aux baptêmes de 1744, 670ED1E3, vue 16
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/16
+0 @SAMW234@ SOUR
+1 TITL AD Moselle • Téterchen, seconde inscription en 1744, 670ED1E3, vue 17
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/17
+0 @SAMW235@ SOUR
+1 TITL AD Moselle • Téterchen, Claude Schneider, février 1754, 670ED1E3, vue 98
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/98
+0 @SAMW236@ SOUR
+1 TITL Geneanet • Annie Korzen, Anne Welter
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=welter&p=anne
+0 @SAMW237@ SOUR
+1 TITL Geneanet • Annie Korzen, Catherine Schneider de Téterchen
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=2&p=catherine
+0 @SAMW238@ SOUR
+1 TITL Geneanet • Annie Korzen, Anne Schneider de Téterchen
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=3&p=anne
+0 @SAMW239@ SOUR
+1 TITL Geneanet • Annie Korzen, Élisabeth Crauser et ses frères et sœurs
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=crauser&oc=2&p=elisabeth
+0 @SAMW240@ SOUR
+1 TITL Geneanet • Annie Korzen, Suzanne Crauser en mars 1704
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=crauser&oc=1&p=suzanne
+0 @SAMW241@ SOUR
+1 TITL Geneanet • Annie Korzen, Simon Crauser de Téterchen
+1 NOTE https://gw.geneanet.org/anniekorzen?lang=en&n=crauser&oc=5&p=simon
+0 @SAMW242@ SOUR
+1 TITL AD Moselle • Téterchen, André Crauser parrain en janvier 1696, 670ED1E1, vue 11
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/11
+0 @SAMW243@ SOUR
+1 TITL AD Moselle • Téterchen, André et Barbe en septembre 1694, 670ED1E1, vue 10
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/10
+0 @SAMW244@ SOUR
+1 TITL AD Moselle • Téterchen, une Madeleine Bonnel en mars 1710, 670ED1E1, vue 25
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/25
+0 @SAMW245@ SOUR
+1 TITL Geneanet • Monique Miniconi, Albert Leidinger
+1 NOTE https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=albert
+0 @SAMW246@ SOUR
+1 TITL Geneanet • Monique Miniconi, Catherine Pope à Holling
+1 NOTE https://gw.geneanet.org/m1531?lang=fr&n=pope&oc=2&p=catherine
+0 @SAMW247@ SOUR
+1 TITL Geneanet • Baptêmes allemands, entrées Joannis Brüderle à Berghaupten
+1 NOTE https://de.geneanet.org/fonds/individus/?go=1&nom=BRUDERLE&prenom=Joannis&size=50
+0 @SAMW248@ SOUR
+1 TITL Geneanet • Joannis Brüderle et Maria Ursula Billian, notice 14094380
+1 NOTE https://de.geneanet.org/cercles/view/colgnecm1473000/14094380
+0 @SAMW249@ SOUR
+1 TITL Geneanet • Joannis Brüderle et Ursula Billian, notice 14085428
+1 NOTE https://de.geneanet.org/cercles/view/colgnecm1473000/14085428
+0 @SAMW250@ SOUR
+1 TITL Geneanet • Joannis Brüderle et Ursula Billian, notice 14083975
+1 NOTE https://de.geneanet.org/cercles/view/colgnecm1473000/14083975
+0 @SAMW251@ SOUR
+1 TITL BLB • Karlsruher Zeitung, 24 octobre 1867, avis foncier de Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1647943
+0 @SAMW252@ SOUR
+1 TITL BLB • Michael Billian, tailleur, livre foncier II, p. 206, 27 janvier 1827
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/1647943/989,3892,1647,515/full/0/default.jpg
+0 @SAMW253@ SOUR
+1 TITL BLB • Les héritiers de Michael Billian, livre foncier III, p. 27, 13 août 1833
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/1647943/2556,3203,1718,424/full/0/default.jpg
+0 @SAMW255@ SOUR
+1 TITL BLB • Créance de Franziska Brüderle, registre foncier de Reichenbach, p. 251
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/5868595/719,2580,2026,348/full/0/default.jpg
+0 @SAMW259@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, table des naissances de 1814
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-13
+0 @SAMW260@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, décès de Walburga Hilberer, n° 20 et de Georg Bilian, n° 16, 1820
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-49
+0 @SAMW261@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, table des décès de 1820
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-50
+0 @SAMW262@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, table des décès de 1832, Michael Billian
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-115
+0 @SAMW263@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, mariage de Katharina Bilian, 10 octobre 1814
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-7
+0 @SAMW265@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, décès de Jakob Bilian, 10 octobre 1865, n° 36 p. 30
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-292
+0 @SAMW266@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, compte de tutelle Michael Billian, B 20/1 n° 58
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-437009
+0 @SAMW267@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, partage Johann Brüderle, B 20/1 n° 1012
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-451126
+0 @SAMW268@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, décès de Johannes Brüderle, 26 juillet 1852, n° 23
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482249-312
+0 @SAMW269@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, Franzisca Brüderle, B 20/1 n° 2579
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-462983
+0 @SAMW270@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, Jacob Billian, B 20/1 n° 2595
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-462999
+0 @SAMW271@ SOUR
+1 TITL Staatsarchiv Freiburg • Tribunal de Gengenbach, Martin Billian, B 20/1 n° 2507
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-462910
+0 @SAMW274@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, table des décès de 1816
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482248-28
+0 @SAMW275@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, Ohlsbach, Justina Wüßler, n° 93 p. 628, 16 mai 1843
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-296
+0 @SAMW276@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, Ohlsbach, Veronica Wüßler, n° 155 p. 39, 8 septembre 1844
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-377
+0 @SAMW278@ SOUR
+1 TITL Generallandesarchiv Karlsruhe • Berghaupten en 1877, plan au 1/10 000, H-1 n° 133, impression de 1887
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=4-468533-1
+0 @SAMW279@ SOUR
+1 TITL Staatsarchiv Freiburg • Ouverture d’une galerie près de la ferme de Franz Brüderle, 1833, B 704/1 n° 12
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-203914
+0 @SAMW280@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 4, Le chemin, les enfants et les charrettes
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-203914-4
+0 @SAMW281@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 5, Signature de Franz Brüderle
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-203914-5
+0 @SAMW282@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 6, Inspection du 2 décembre
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-203914-6
+0 @SAMW283@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 7, Suite du procès-verbal sur place
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-203914-7
+0 @SAMW284@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 8, Signature du maire Walter
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-203914-8
+0 @SAMW285@ SOUR
+1 TITL BLB • Anzeigeblatt des Mittel-Rheinkreises, 8 novembre 1834, Le scieur Georg Walter, créancier, n° 1281, p. 10
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5427661
+0 @SAMW286@ SOUR
+1 TITL BLB • Anzeigeblatt des Mittel-Rheinkreises, 8 novembre 1834, Détail du registre de Zunsweier, n° 398, f. 349, 300 florins
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/5427661/596,1802,2059,448/full/0/default.jpg
+0 @SAMW287@ SOUR
+1 TITL BLB • Anzeigeblatt des Mittel-Rheinkreises, 8 novembre 1834, Autre Georg Walter à vérifier, décembre 1824, p. 9
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/5427660/23,205,2031,768/full/0/default.jpg
+0 @SAMW288@ SOUR
+1 TITL BLB • Anzeigeblatt des Mittel-Rheinkreises, 8 novembre 1834, Première page du supplément n° 90 et avis du 6 octobre
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5427652
+0 @SAMW289@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 1, Couverture
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-203914-1
+0 @SAMW290@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 2, Demande de Derendinger le 22 novembre
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-203914-2
+0 @SAMW291@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 3, Signature de Derendinger
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-203914-3
+0 @SAMW297@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, B 704/1 n° 12, 1833, vue 9, Décision du 5 décembre
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-203914-9
+0 @SAMW298@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, L 10 n° 1615, mariage de Katharina Brüderle, Philipp Walter, témoin, n° 8 p. 225, 25 septembre 1837
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-65
+0 @SAMW299@ SOUR
+1 TITL BLB • Wochenblatt du 19 juillet 1844, p. 250, avis n° 7269, maire de Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5852784
+0 @SAMW300@ SOUR
+1 TITL BLB • Détail de l’avis du 8 juillet 1844, Philipp Walter à Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/5852784/1893,790,1051,330/full/0/default.jpg
+0 @SAMW301@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Ohlsbach, Jakob Wüßler, n° 125 p. 357, 9 juillet 1839
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-352
+0 @SAMW302@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, Ohlsbach, décès de Jakob Wüßler, n° 92 p. 455, 9 juillet 1839
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-286
+0 @SAMW303@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Second Jakob Wüßler de juillet 1839, n° 132 p. 359
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-353
+0 @SAMW304@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, Décès du second Jakob à cinq semaines, n° 111 p. 462
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-289
+0 @SAMW305@ SOUR
+1 TITL Filae • Enfants Wussler, critères Benedict et Ficht, 1836–1864
+1 NOTE https://www.filae.com/search?ln=W*ler&ffn=Ben*&mln=Ficht&sy=1836&ey=1864
+0 @SAMW306@ SOUR
+1 TITL Filae • Enfants Wussler, variantes du nom Ficht, 1836–1864
+1 NOTE https://www.filae.com/search?ln=W*ler&ffn=Ben*&mln=F*cht&mfn=*lia&sy=1836&ey=1864
+0 @SAMW307@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, Ohlsbach, décès de Michael Wüßler, n° 75, 24 août 1821
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-217
+0 @SAMW309@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, Ohlsbach, naissance de Carolina Wüßler, n° 105 p. 137, 9 juillet 1846
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-20
+0 @SAMW310@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, table des naissances de 1846, Carolina Wüßler p. 137
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-34
 0 TRLR

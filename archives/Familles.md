@@ -3194,9 +3194,9 @@ Sources · [MO4](https://www.bistum-trier.de/export/sites/portal/archiv/.galleri
 
 ### Peter Mohr épouse Barbara Wolf en 1828
 
-La liste des noms du livre de Püttlingen ajoute un foyer à Schwarzenholz. Peter Mohr, né en 1794, y épouse en 1828 Barbara Wolf, née en 1807 au village. C’est le dernier des trois Peter, et le seul homme connu qui ait pu transmettre le nom Mohr après 1827. Jakob, le mineur, naît en 1858. Barbara a alors 51 ans, elle ne peut donc pas être sa mère. Il manque une génération. La même liste cite une Barbara Mohr, née à Schwarzenholz en 1834, mariée en 1867 à Johann Paech et installée à Püttlingen. Rien ne la relie encore à Jakob, mais Margareta, la fille de Jakob, naît justement à Püttlingen. Le baptême de 1858 doit nommer ses parents.
+Peter Mohr, né en 1794, et Barbara Wolf, née en 1807, se marient à Schwarzenholz en 1828. Une transcription de la notice 1404 des familles de Schwarzenholz donne à leur fille Barbara Mohr le 10 mars 1834 pour date de naissance. Elle épouse Johann Josef Ferdinand Paech en 1867. Le répertoire de Püttlingen confirme le couple. La notice 1405, que Falk attribue au foyer de Jakob Mohr et Anna Weis, vient juste après la sienne. Deux numéros consécutifs ne suffisent pas à établir une parenté. Il reste à identifier les parents de Jakob dans son baptême de 1858.
 
-Sources · [PUE1](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf) · [MZM1794](https://gedbas.genealogy.net/person/show/1370106162) · [KBJAKOBR](https://gw.geneanet.org/rfalk1?lang=fr&n=mohr&p=jakob)
+Sources · [PUE1](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf) · [MZM1794](https://gedbas.genealogy.net/person/show/1370106162) · [KBJAKOBR](https://gw.geneanet.org/rfalk1?lang=fr&n=mohr&p=jakob) · [AMW76](https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?p=127997#p127997) · [AMW77](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=434) · [AMW78](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=478) · SWM5
 
 ### Un pêcheur près du Danube
 
@@ -3209,6 +3209,156 @@ Sources · [FK131](https://data.matricula-online.eu/de/deutschland/regensburg/ma
 À Hargarten, le 6 septembre 1750, vers dix heures du matin, Marie Berviller met au monde une fille. Le jour même, Pierre Borr et Marie la font baptiser sous les prénoms d’Anne Marie. Elle a cinq ans quand sa mère meurt, le 12 février 1756. En mai, son père épouse Angélique Gaudron à Falck. Le 31 octobre 1757, le curé de Hargarten baptise une autre fille de Pierre. Il écrit Maria Anna. Sept ans séparent les deux demi-sœurs. Laquelle épouse Christophe Gaudron en 1773 ? Le curé de Falck appelle la mariée tout simplement Marie, mais il donne aussi le nom de sa mère, Marie Berviller. C’est donc l’aînée, qui a alors 22 ans. Le jour de sa mort, le 25 mars 1801, son mari et un cousin lui donnent 49 ans. Le registre de Hargarten permet de refaire le compte. Elle avait eu 50 ans en septembre.
 
 Sources · [HAR3](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/77) · [HAR6](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/117) · [FK65](https://www.archives57.com/ark:/23948/1146981.1822198/dao/0/108) · [HAR7](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/127) · [FK15](https://www.archives57.com/ark:/23948/1150183.1822199/dao/0/40) · [FK12](https://www.archives57.com/ark:/23948/1467337.1822192/dao/0/236) · [HAR1](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/14) · [HAR2](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/15)
+
+### La maison des Mohr au 2 Kurzstraße
+
+En 1904, l’acte de mariage de Margareta Mohr à Sainte-Marie-aux-Chênes situe ses parents à Pflugscheid. Six ans plus tard, une annonce du tribunal de Sarrebruck réunit leurs deux noms et donne une adresse précise. Jakob Mohr, mineur, et Anna née Weiß possèdent une maison au 2 Kurzstraße, avec une étable, une cour et un jardin. L’ensemble occupe 326 mètres carrés. Sur la page imprimée, la valeur d’usage est de 80 marks. Le prix de la maison demeure inconnu.
+
+Sources · [AMW84](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/229/) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [AMW83](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/227/) · [AMW87](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/241/) · [AMW88](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/242/)
+
+### Rendez-vous chez Michel Groß
+
+L’article 752 du registre foncier de Güchenbach renvoie à la section 8, parcelle 270/38. La procédure de vente forcée a été inscrite le 24 février 1910. Le 17 octobre le tribunal fixe le rendez-vous au 15 décembre à quatre heures de l’après-midi, chez Michel Groß à Pflugscheidt. La convocation paraît le 7 novembre et de nouveau le 28. Les deux avis décrivent la même procédure. Ils n’en donnent ni la cause ni le résultat.
+
+Sources · [AMW87](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/241/) · [AMW88](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/242/) · [AMW86](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/239/) · [AMW84](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/229/) · [AMW83](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/227/)
+
+### Trois noms à la même adresse en 1927
+
+Dix-sept ans après l’annonce, on retrouve à Güchenbach un Jakob Mohr, mineur à la retraite, au numéro 2 de la rue abrégée Kurzestr. Deux autres hommes donnent la même adresse, le machiniste Adam Bellmann et le mineur Eduard Blaß. Aucun lien familial n’est indiqué. À quelques pages de là, Johann et Peter Leidinger, eux aussi du monde de la mine, sont inscrits au 10 Hauerstraße. Leur nom ne suffit pas à en faire des parents de Margareta.
+
+Sources · [MO1](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/) · [AMW89](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/282/) · [AMW96](https://des.genealogy.net/search/show/26696757) · [AMW97](https://des.genealogy.net/search/show/26695276) · [AMW90](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/286/) · [AMW98](https://des.genealogy.net/search/show/26701643) · [AMW99](https://des.genealogy.net/search/show/26701647) · [AMW84](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/229/)
+
+### Une sérénade pour les noces d’or
+
+Dans son numéro du 1ᵉʳ février 1932, le Saar-Freund annonce les noces d’or du mineur retraité Jakob Mohr et de sa femme à Pflugscheid. Une association de Sarrois d’Alsace-Lorraine leur a offert une sérénade. Le nom, le métier et le lieu concordent avec les documents de Margareta. Les cinquante ans écoulés depuis janvier 1882 aussi. Le journal laisse le prénom de l’épouse dans l’ombre. Il appuie l’année proposée pour les noces de Jakob et Anna sans trancher entre le 18 à Saarwellingen et le 23 à Schwarzenholz.
+
+Sources · [AMW92](https://digital.sulb.uni-saarland.de/viewer/image/1902516699_1932/55/) · [AMW91](https://digital.sulb.uni-saarland.de/viewer/image/1902516699_1932/41/) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [AMW84](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/229/) · [MO1](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/) · [MV3](https://gw.geneanet.org/mickaelvo?lang=en&n=mohr&p=jakob) · [MV4](https://gw.geneanet.org/mickaelvo?lang=en&n=weiss&p=anne) · [MO2](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=720) · [AMW131](https://digital.sulb.uni-saarland.de/viewer/image/183759029X_1925/65/) · [AMW132](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/357/)
+
+### Ce que la famille a laissé en Lorraine
+
+Le même entrefilet raconte qu’en 1919 les autorités françaises ont expulsé Jakob et sa famille de Lorraine et que les Mohr ont dû y laisser leurs biens. Ce récit paraît treize ans après les faits. Où vivaient-ils alors ? Le journal ne donne pas de commune et n’énumère pas les personnes parties avec Jakob. Sa fille était déjà mariée depuis quinze ans. Il serait prématuré d’inclure Margareta ou Émile dans le départ. La maison de Pflugscheid et les biens évoqués en Lorraine sont deux pistes distinctes.
+
+Sources · [AMW92](https://digital.sulb.uni-saarland.de/viewer/image/1902516699_1932/55/) · [AMW91](https://digital.sulb.uni-saarland.de/viewer/image/1902516699_1932/41/) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [AMW84](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/229/) · [MO1](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/)
+
+### Retrouver une commune de résidence
+
+Aux Archives de la Moselle, le registre 304 M 220 recense des personnes expulsées entre 1918 et 1921. Grohmann y a relevé 4 389 noms, parfois celui du seul chef de famille. Les prénoms Jakob, Jacob ou Jacques pourraient lever le doute sur le lieu. Aux Archives diplomatiques, le fichier des demandeurs relatif aux biens allemands d’Alsace-Lorraine couvre le nom Mohr dans le carton 85 de la série 7BIP. Celui des créanciers couvre cette lettre dans le carton 90. L’existence d’une fiche pour le mineur de Pflugscheid reste à établir.
+
+Sources · [AMW128](https://www.storre.stir.ac.uk/bitstream/1893/3540/4/Grohmann%20%281999%29%20-%20The%20problems%20of%20integrating%20annexed%20Lorraine%20into%20France%201918-1925.pdf#page=188) · [RXE1](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=7) · [VOG6](https://dev.genealogie-metz-moselle.fr/wp-content/uploads/2021/03/migrations.pdf#page=4) · [AMW93](https://archivesdiplomatiques.diplomatie.gouv.fr/media/0356ce45-d06f-48c2-a1c8-3f4d482bc05b.pdf#page=6) · [AMW92](https://digital.sulb.uni-saarland.de/viewer/image/1902516699_1932/55/)
+
+### Des Mohr qu’il faut distinguer
+
+Le couple de 1930 à Sarrebruck s’appelle Jakob Mohr et Anna Maria Weinz. La dernière lettre change tout. Le décès de 1957 confirme le nom Weinz. En 1919, les époux Mohr dont on vend les biens à Sarrebourg sont des libraires. En 1920, une autre annonce concerne une maison d’édition à Strasbourg. Ces articles ne renseignent pas sur le sort du mineur. Pour ses proches, le journal de Sarrebruck est conservé sous la cote ZS 145 et couvre les années 1933 et 1937. Les avis restent à retrouver.
+
+Sources · [AMW103](https://scopearchiv.saarbruecken.de/Dateien/69/D349899.pdf#page=329) · [AMW102](https://scopearchiv.saarbruecken.de/Dateien/69/D349958.pdf#page=49) · [AMW133](https://kiosque.limedia.fr/ark:/79345/dpq3hscl447rsvk4/p3.item.r=Mohr) · [AMW134](https://kiosque.limedia.fr/ark:/79345/d1lfjsxl0bqh0wjk/p4.item.r=Mohr) · [AMW101](https://scopearchiv.saarbruecken.de/detail.aspx?ID=211532) · [AMW84](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/229/) · [SEL9](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=308)
+
+### Un Franz Mohr né à Pflugscheid
+
+Le 12 décembre 1918, une liste de pertes publiée en Allemagne signale un Franz Mohr né le 23 mars 1897 à Pflugscheid, légèrement blessé. Le village est celui des parents de Margareta. Franz est né près de quatorze ans après Margareta. Il appartient à la première compagnie de mitrailleuses du 68ᵉ régiment d’infanterie de réserve. La liste ne donne ni père ni mère. Un autre nom du même village ne suffit pas à en faire son frère.
+
+Sources · [AMW94](https://files.genealogy.net/verlustlisten/28229.jpeg) · [AMW95](https://des.genealogy.net/search/show/9309948) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [MO1](https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/287/) · [AMW84](https://digital.sulb.uni-saarland.de/viewer/image/1939621798_1910/229/)
+
+### Les deux mariages de novembre 1867
+
+Barbara Mohr, fille de Peter et de Barbara Wolf, est née à Schwarzenholz le 10 mars 1834 selon une transcription du livre des familles. Les dates du 2 novembre à Völklingen et du 4 novembre à Püttlingen paraissent désigner deux cérémonies pour son union avec Johann Josef Ferdinand Paech. Elle meurt à Püttlingen le 18 janvier 1881. Le répertoire confirme le village, les années et le couple. On y trouve aussi Katharina Mohr, née en 1863 à Schwarzenholz et mariée à Mathias Schönecker. Leur parenté avec Jakob reste à établir.
+
+Sources · [AMW76](https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?p=127997#p127997) · [AMW77](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=434) · [AMW78](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=478) · [MO5](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=435) · [AMW80](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf#page=590) · [PUE1](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-puettlingen-altenkessel.pdf)
+
+### Le recensement de Saint-Ail, maison par maison
+
+Émile a-t-il grandi tout près de Roncourt ? Les deux listes de Saint-Ail en 1911 permettent de vérifier 127 personnes au chef-lieu et 90 à Habonville. Aucun des 217 noms relevés ne se lit Leydinger, Leidinger, Ledinger ou Mohr. Le lien avec le bassin minier est pourtant net. Parmi les 42 personnes qui travaillent pour la Moselhütte, Léon et Lucien Bailly, deux mineurs nés à Roncourt, se suivent aux numéros 12 et 13 du chef-lieu. Le recensement décrit les habitants en 1911. Il ne permet pas d’exclure une naissance quatre ans plus tôt.
+
+Sources · [AMW112](https://www.geneanet.org/releves-collaboratifs/view/87151) · [AMW113](https://www.geneanet.org/releves-collaboratifs/view/87151?page=13) · [AMW114](https://www.geneanet.org/releves-collaboratifs/view/87151?page=2) · [AMW115](https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/06_M_33_export.pdf#page=36) · [LY134](https://www.genealogie54.fr/wp-content/uploads/sites/2249/2026/10/tables-de-meuthe-et-moselle-tarif.xlsx)
+
+### De Batilly à Valleroy
+
+Le catalogue des relevés couvre 1907 autour de Roncourt. Les listes de patronymes des livres de familles de Saint-Ail, Batilly, Jouaville, Moineville, Moutiers, Saint-Marcel et Valleroy ne donnent aucune entrée convaincante sous les trois graphies du nom Leydinger. À Valleroy, une ligne Mohr renvoie à 1874. À Puxieux, la plage indiquée pour Leidinger s’arrête en 1887. Une liste de patronymes ne peut pas remplacer les tables d’état civil ni exclure un enfant inscrit ailleurs.
+
+Sources · [AMW119](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=b53b3a3d6ab90055268229151c9bde11) · [AMW120](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=6512bd43d9caa0112c990b0a82652dca) · [AMW121](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=6364d3f0f495b0329dcf8d3b5c6e0b01) · [AMW122](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=17e62166fc858043a4d1bc0e1742c08b) · [AMW123](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=d9d4f495e875a04675a1a4a6e1b9770f) · [AMW124](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=72b32a1f754ba0579b3695e0cb6cde7f) · [AMW125](https://geneabriey.fr/patronymes/patronyme.php?recherche_commune=ea5d2f1c4608206407d3aa3d998e5135) · [LY132](https://geneabriey.fr/comm/carto.php?rech=MOHR) · [LY130](https://geneabriey.fr/comm/carto.php?rech=LEIDINGER) · [LY129](https://geneabriey.fr/patronymes/livresDesFamilles.php) · [LY134](https://www.genealogie54.fr/wp-content/uploads/sites/2249/2026/10/tables-de-meuthe-et-moselle-tarif.xlsx) · [AMW117](https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/2_E_greffe.pdf#page=32)
+
+### Comment relire le nom d’Anne Marie
+
+Au mariage de Marguerite Schneider et de Simon Leidinger le 9 février 1745, les lettres du nom de la mère de la mariée se serrent. À Téterchen, une autre main a inscrit le 24 octobre 1719 le baptême de Stephanus, fils de Pierre Schneider et d’Anne Marie. En regardant les deux actes ensemble, Eblinger paraît la lecture la plus probable. La graphie Eplinger reste possible. En 1715, au baptême de Marie, le curé ne donne que le prénom Marie à la mère. Le nom d’Eblinger se retrouve trois fois autour des noces de Barbe en 1750.
+
+Sources · [AMW169](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/40) · [TE1](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) · [AMW168](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/34) · [AMW170](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/59) · [TE2](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) · [AMW172](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=1&p=marguerite) · [AMW180](https://gw.geneanet.org/anniekorzen?lang=en&n=eblinger&p=anne+marie)
+
+### Un mariage en janvier, une marraine en décembre
+
+Le 21 janvier 1717, à Téterchen, Jean Eblinger épouse Anne Marie, dont le nom s’écrit Versio dans les actes suivants. Le prêtre nomme les parents de Jean, Jean Adam Eblinger et Barbe Mayer. En décembre, Jacques reçoit pour marraine une Anne Marie Eblinger. La mention latine de la Nativité évoque Noël, mais le chiffre ressemble à un 15. Le nom de la marraine figure auprès de sa croix. Hubert Betting donne Jean Adam et Barbe pour parents de la femme de Pierre Schneider. Il manque encore un acte qui établisse que la marraine est bien cette femme et qu’elle est la sœur de Jean.
+
+Sources · [TE5](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) · [AMW193](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/38) · [AMW214](https://gw.geneanet.org/jjantzen?lang=en&n=eblinger&p=jacques) · [AMW215](https://gw.geneanet.org/jjantzen?lang=en&n=versio&p=anne+marie) · [AMW203](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=anne+marie) · [AMW205](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=jean+adam) · [AMW206](https://gw.geneanet.org/hbetting?lang=en&n=mayer&oc=7&p=barbe) · [AMW170](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/59)
+
+### Deux sœurs et la marque de la marraine
+
+Le 25 janvier 1750, Jean Houver et Barbe Eblinger se fiancent. Deux jours plus tard ils se marient. La mariée est fille de feu Jean Eblinger et d’Anne Marie Versio. En juin 1754, le couple a une fille, Anne Marguerite. La marraine, qui lui donne son prénom, est dite fille majeure d’Anne Marie Versio, veuve de Jean Eblinger. Le curé vient ainsi de nommer la sœur de Barbe. Il termine en signalant que la marraine et le père ont fait leur marque.
+
+Sources · [AMW170](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/59) · [TE2](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) · [AMW216](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/100) · [TE5](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) · [AMW193](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/38)
+
+### Marié le 9, parrain le 10
+
+La même page porte deux signatures de Simon Leidinger. Le 9 février 1745, il épouse Marguerite Schneider. Le lendemain, il tient sur les fonts le petit Simon, né le jour même d’Étienne Schneider et d’Anne Welter. La marraine semble s’appeler Barbe Eblinger. Étienne est la forme française de Stephanus, le prénom du garçon baptisé en 1719. L’arbre d’Annie Korzen les réunit. En novembre 1754, Étienne, laboureur, et Anne font baptiser Catherine. Leur autre fille Anne meurt à trois ans le 8 février 1755.
+
+Sources · [TE1](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) · [AMW169](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/40) · [AMW173](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=stephane) · [AMW174](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=3&p=simon) · [TE9](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/103) · [AMW219](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/107) · [AMW236](https://gw.geneanet.org/anniekorzen?lang=en&n=welter&p=anne) · [AMW237](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=2&p=catherine) · [AMW238](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=3&p=anne)
+
+### Le parrain était garçon cordonnier
+
+Le 3 mai 1744, Mathis Bernard et Catherine Crauser font baptiser leur fils Simon. Son parrain signe Simon Leidinger. Le curé le dit garçon cordonnier. Six ans plus tard, lorsque Simon présente son propre fils Pierre, c’est Catherine Crauser, épouse de Mathis Bernard, qui est marraine. Cet échange et les signatures rapprochent les deux foyers. Le baptême de 1750 appelle la mère Magdelaine Schneider. Au mariage de 1745 et au baptême de 1754, elle se prénomme Marguerite. La différence mérite de rester visible.
+
+Sources · [AMW207](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/15) · [TE2](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) · [TE1](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) · [TE9](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/103) · [TE4](https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/44)
+
+### Deux lettres au bas des actes
+
+À Téterchen, le parrain Pierre Schneider laisse les initiales PS auprès du nom de Suzanne Bonnel en juin 1718. Il apparaît de nouveau en février 1721 et le 30 mars 1722, au baptême d’Anne Marguerite Schoumacher. Le 4 février 1723, on peut comparer cette marque à celle d’un témoin au mariage de Nicolas Crauser et Catherine Schoumacher. Le relevé d’Hubert Betting donne le maréchal-ferrant Pierre pour fils de Jean Schneider et Anne Gange. Ces deux lettres ne permettent pas, à elles seules, d’identifier ses parents.
+
+Sources · [AMW193](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/38) · [AMW229](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/43) · [TE7](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/2) · [AMW230](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/44) · [AMW231](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/53) · [AMW204](https://gw.geneanet.org/hbetting?lang=en&n=schneider&oc=34&p=pierre) · [AMW217](https://gw.geneanet.org/hbetting?lang=en&n=schneider&oc=61&p=jean) · [AMW218](https://gw.geneanet.org/hbetting?lang=en&n=gange&p=anne)
+
+### Le maréchal-ferrant, oncle et tuteur
+
+En février 1752, le curé note qu’un jeune Eblinger orphelin de Philippe et d’Anne Marie est enterré dans la tombe de son grand-père. Jean Schneider, maître maréchal-ferrant, signe comme oncle et tuteur. La parenté est explicite. Le côté par lequel l’oncle est apparenté reste à découvrir. Un piège apparaît en 1753, quand le registre nomme à quelques jours d’intervalle Anne Schoumacher, épouse de Jean Schneider, puis Marguerite Chaudron, épouse de Jean Pierre Schneider. Les deux hommes exercent le même métier.
+
+Sources · [AMW210](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/80) · [AMW211](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/91) · [AMW232](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/3) · [TE6](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/42) · [TE7](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/2) · [AMW233](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/16) · [AMW234](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/17) · [AMW235](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/98) · [TE9](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/103)
+
+### Frantz, une signature à trente-sept ans d’intervalle
+
+En mars 1750, le jeune François Schneider signe comme parrain d’un fils du pâtre Nicolas Helleisen. Le 16 janvier 1787, au mariage de Pierre Leidinger à Falck, François Schneider, manœuvre de Téterchen, est dit oncle maternel de l’époux. Les deux hommes écrivent Frantz. Il reste à comparer leurs signatures et les dates proposées par Annie Korzen. Son arbre donne également à Marguerite et à Mathieu le même jour de naissance en mars 1725. Les feuillets conservés pour cette année ne permettent pas d’en faire des jumeaux avec certitude.
+
+Sources · [TE4](https://www.archives57.com/ark:/23948/1147238.1822200/dao/0/44) · [AMW209](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/61) · [AMW176](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=francois) · [AMW172](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=1&p=marguerite) · [AMW177](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&p=mathieu) · [AMW178](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/5) · [AMW179](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/6)
+
+### Les deux petites filles du 27 octobre
+
+Après le baptême d’Élisabeth en janvier 1701, le curé écrit en octobre 1702 les mots latins geminas filias, deux filles jumelles. Leurs parents, André Crauser et Madeleine Bonnel, ont choisi les prénoms d’Anne et de Jeanne. Le 21 mars 1704, à la lecture du registre, ils font baptiser Suzanne. Le 10 décembre 1705, c’est au tour de Simon. Les quatre actes rapprochés permettent de retenir le prénom de Madeleine pour leur mère, malgré la variante Marguerite d’un relevé. Le jour du baptême de Suzanne et le second prénom attribué à Anne diffèrent aussi selon les lectures.
+
+Sources · [AMW190](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/15) · [AMW191](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/17) · [AMW192](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/19) · [TE11](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/14) · [TE5](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) · [AMW239](https://gw.geneanet.org/anniekorzen?lang=en&n=crauser&oc=2&p=elisabeth) · [AMW240](https://gw.geneanet.org/anniekorzen?lang=en&n=crauser&oc=1&p=suzanne) · [AMW241](https://gw.geneanet.org/anniekorzen?lang=en&n=crauser&oc=5&p=simon)
+
+### Les deux Simon sur la même page
+
+Le registre passe de la sépulture de Simon Leidinger, cordonnier, au décès de Simon Crauser, maître tailleur d’habits et échevin de l’église. Ce dernier meurt le 5 avril 1755 vers six heures du matin. Il est enterré le lendemain à l’issue de la messe. Le curé lui donne environ 46 ans. Le frère d’Élisabeth, baptisé en décembre 1705, en aurait eu 49. Cet écart et l’absence de parents dans la sépulture invitent à garder l’identification ouverte.
+
+Sources · [TE8](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/108) · [AMW192](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/19) · [AMW241](https://gw.geneanet.org/anniekorzen?lang=en&n=crauser&oc=5&p=simon)
+
+### La marraine d’Ottonville
+
+Le 27 octobre 1699, une Madeleine Bonnel est marraine à Téterchen. Le nom de son village semble se lire Ottonville. Trois ans plus tôt, André Crauser était parrain auprès d’une Madeleine dont le nom de famille manque. On pourrait être tenté de réunir ces mentions. Or en 1694, le registre donne une fille à André Crauser et à une femme prénommée Barbe. Il faut d’abord identifier chacun des couples.
+
+Sources · [AMW194](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/13) · [AMW242](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/11) · [AMW243](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/10) · [AMW244](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/25) · [TE11](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/14) · [AMW190](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/15)
+
+### André vient de Holling
+
+Dans l’acte de 1718, après les noms d’Albert Leidinger et de Catherine Pop vient la mention de Hollingen. En novembre, le parrain de leur petite-fille Anne Marguerite se nomme André Leidinger et vient lui aussi de Holling. Monique Miniconi le donne pour fils d’Albert et de Catherine Pope. Elle situe sa mort au 16 octobre 1745 à Holling, page 21 du registre de 1742 à 1764. La provenance du parrain est établie. Sa qualité de frère de Pierre attend encore confirmation.
+
+Sources · [TE10](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/39) · [TE5](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50) · [AMW195](https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=andre) · [AMW245](https://gw.geneanet.org/m1531?lang=fr&n=leidinger&p=albert) · [AMW246](https://gw.geneanet.org/m1531?lang=fr&n=pope&oc=2&p=catherine)
+
+### Un premier filleul en novembre 1741
+
+À Téterchen, le curé inscrit le baptême de Simon Bettinger, fils de Nicolas et de Suzanne Leidinger. Son parrain est Simon Leidinger, encore célibataire. Le chiffre du jour est traversé par une marque, mais le mois de novembre 1741 se lit bien. La date de mariage proposée pour Suzanne et Nicolas, le 31 janvier précédent, offre un moyen de vérifier s’il s’agissait bien d’une sœur de Simon.
+
+Sources · [AMW185](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/10) · [AMW186](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&oc=1&p=suzanne) · [AMW187](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=pierre) · [AMW188](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=simon+etienne) · [AMW189](https://gw.geneanet.org/anniekorzen?lang=en&n=bettinger&p=simon) · [TE6](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/42) · [TE7](https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/2)
+
+### Trois enfants à retrouver entre deux signatures
+
+Le registre permet de suivre le cordonnier Simon au mariage en 1745, au baptême de Pierre en 1750 et à celui de Marguerite en 1754. Annie Korzen place entre ces actes Anne en décembre 1746, Jean Pierre du 17 au 28 août 1748, puis François en mars 1752. Chacun a sa fiche de recherche, marquée comme incertaine. Le baptême de Jean Pierre permettrait de vérifier notamment le prénom donné à sa mère deux ans avant la naissance du fileur Pierre.
+
+Sources · [AMW182](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=anne) · [AMW183](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=jean+pierre) · [AMW184](https://gw.geneanet.org/anniekorzen?lang=en&n=leidinger&p=francois) · [AMW172](https://gw.geneanet.org/anniekorzen?lang=en&n=schneider&oc=1&p=marguerite) · [TE1](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/20) · [TE2](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/60) · [TE9](https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/103)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -7044,6 +7194,180 @@ Le 12 juillet 1869, un Franz Walter originaire de Berghaupten meurt à Gengenbac
 
 Sources · [RWG3](https://www.landesarchiv-bw.de/plink/?f=5-482265-603) · [RWG2](https://www.landesarchiv-bw.de/plink/?f=5-482250-429) · [RWG4](https://www.landesarchiv-bw.de/plink/?f=5-482265-621) · [RHG280](https://www.filae.com/search?ln=Walter&fn=Fr*&ffn=Fr*&mln=Sch*&mfn=Ag*&sy=1869&ey=1869) · [RHG260](https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1792&ey=1792&fn=Franciscus) · [RHG279](https://www.landesarchiv-bw.de/plink/?f=5-482246-11) · [BLB8](https://www.landesarchiv-bw.de/plink/?f=5-482247-17)
 
+### Cent cinquante florins entre Anton et Barbara
+
+Le 25 mars 1822, à Berghaupten, une ligne du registre des garanties place Anton Walter, journalier, dans la colonne des débiteurs. En face, la créancière s’appelle Barbara Brüderle. Le montant est de 150 florins. Le lieu, les deux noms et le métier concordent avec ceux des mariés du 5 février 1821. Ce registre ne dit ni pourquoi cette somme était due ni si elle a été versée. Le même jour, dans le livre des ventes, un Anton Walter apparaît à son tour comme créancier du tailleur Johann Benz, pour 50 florins.
+
+Sources · [AMW153](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868474) · [AMW154](https://digital.blb-karlsruhe.de/i3f/v20/5868474/113,687,2035,1617/full/0/default.jpg) · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [AMW155](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868476) · [AMW152](https://digital.blb-karlsruhe.de/download/pdf/6017273.pdf#page=2)
+
+### Du 13 juillet au 10 août 1820
+
+Barbara et Zözilia ont toutes deux perdu leurs parents au moment de se marier. Les écritures de tutelle publiées en 1862 permettent de remonter avant leurs noces. À la page 171 du premier registre, les noms de Joseph Zapf et de Barbara Brüderle se font face le 13 juillet 1820. Le 10 août viennent Michael Billian, tailleur, et Cäcilia Brüderle, puis Xaver Kranz et Johann Brüderle. Les deux premiers prénoms féminins et le nom de famille de leur mère, Ursula Billian, rendent le rapprochement plausible. La liste ne précise pas qui est parent de qui, ni si les débiteurs sont eux-mêmes les tuteurs.
+
+Sources · [AMW157](https://digital.blb-karlsruhe.de/i3f/v20/5868473/705,1741,2002,1209/full/0/default.jpg) · [AMW156](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868473) · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [BGE2](https://www.landesarchiv-bw.de/plink/?f=5-482247-39) · [AMW152](https://digital.blb-karlsruhe.de/download/pdf/6017273.pdf#page=2)
+
+### Le tailleur et le témoin
+
+En janvier 1814, Johann Brüderle est témoin au baptême de Maria Anna, fille de Michael Bilian, tailleur, et de Walburga Hilberer. Quand Michael se remarie en 1820, il est veuf de Walburga. En 1820, on retrouve un tailleur Michael Billian dans le registre des tutelles, en face de Cäcilia Brüderle. Un Michael Billian assiste aussi au mariage de Zözilia en 1827. Le décès de 1832 donne à un maître tailleur de ce nom cinquante ans. Il reste à chercher ses parents pour savoir s’il était de la famille d’Ursula.
+
+Sources · [AMW225](https://www.landesarchiv-bw.de/plink/?f=5-482246-10) · [AMW226](https://www.landesarchiv-bw.de/plink/?f=5-482247-24) · [AMW157](https://digital.blb-karlsruhe.de/i3f/v20/5868473/705,1741,2002,1209/full/0/default.jpg) · [BGE2](https://www.landesarchiv-bw.de/plink/?f=5-482247-39) · [AWZ11](https://www.landesarchiv-bw.de/plink/?f=5-482248-114) · [AMW260](https://www.landesarchiv-bw.de/plink/?f=5-482248-49) · [AMW262](https://www.landesarchiv-bw.de/plink/?f=5-482248-115)
+
+### Ursula ou Maria Ursula dans les baptêmes
+
+Une recherche parmi les baptêmes allemands avec les noms Brüderle, Joannis et Billian fait apparaître Josephus en 1799, Cäcilia en 1808, une entrée Caecilia et une Catharina. Une recherche par le nom de la mère renvoie des mentions d’Ursula et de Maria Ursula. L’index de Geneanet reprend les deux formes à Berghaupten. Un même baptême peut être relevé deux fois. Les lieux et certaines dates restent masqués. La recherche ciblée de Barbara ne fournit pas son baptême. Ses parents sont connus par son mariage et celui de sa sœur.
+
+Sources · [AMW220](https://www.filae.com/search?ln=Br*derle&ffn=Joannis&mln=Billian&sy=1750&ey=1810) · [AMW221](https://www.filae.com/search?ln=Br*derle&ffn=Joannis&mln=Billian&mfn=Ursul*&sy=1785&ey=1810) · [AMW222](https://www.filae.com/search?ln=Billian&fn=*rsul*&pln=Br*derle&sy=1750&ey=1810) · [AMW223](https://www.filae.com/search?ln=Br*derle&fn=Barb*&ffn=Joan*&mln=Bill*&sy=1782&ey=1815) · [AMW247](https://de.geneanet.org/fonds/individus/?go=1&nom=BRUDERLE&prenom=Joannis&size=50) · [AMW248](https://de.geneanet.org/cercles/view/colgnecm1473000/14094380) · [AMW249](https://de.geneanet.org/cercles/view/colgnecm1473000/14085428) · [AMW250](https://de.geneanet.org/cercles/view/colgnecm1473000/14083975) · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [BGE2](https://www.landesarchiv-bw.de/plink/?f=5-482247-39)
+
+### La maison de Joseph Lienhard et ses voisins
+
+En février 1852, la vente d’un domaine de douze lots à Berghaupten donne les noms des voisins, parcelle après parcelle. La maison est à Heiligenreute. Au Fuchsbühl, un terrain touche celui de Karl Brüderle. Plus loin apparaissent Franz et Joseph Brüderle, puis, pour les deux derniers lots, Anton Walter. Le domaine de Joseph Lienhard est estimé à 3 770 florins. Le mariage d’Anton avec Magdalena Haberer le situait déjà à Heiligenreute en décembre 1851. Ces limites de propriété dessinent un voisinage. Elles ne disent rien des parentés.
+
+Sources · [AMW162](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5860012) · [AMW163](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5860013) · [RWG30](https://www.landesarchiv-bw.de/plink/?f=5-482249-282) · [RWG34](https://www.landesarchiv-bw.de/plink/?f=5-482250-107) · [AWZ4](https://www.landesarchiv-bw.de/plink/?f=5-482249-314)
+
+### Le second mariage de Georg, le scieur
+
+Le 18 juillet 1861, à Gengenbach, le veuf de Franziska Schirmeier épouse Ottilia Kälble. Le registre rappelle qu’il exploite la scierie et nomme son père, Joseph Walter, cultivateur à Berghaupten, et sa mère, Viktoria Göppert. On retrouve ainsi les parents des deux frères mariés à la même heure en 1821. L’union de 1861 donne aussi la date de naissance de Georg. Le 17 avril 1795 se lit en comparant le 7 au 17 juin écrit en chiffres et en lettres dans l’acte précédent. C’est le frère d’Anton, deux générations avant le Georg né en 1869.
+
+Sources · [AMW2](https://www.landesarchiv-bw.de/plink/?f=5-482264-480) · [AMW3](https://www.landesarchiv-bw.de/plink/?f=5-482264-487) · [AMW4](https://www.landesarchiv-bw.de/plink/?f=5-482264-474) · [AMW5](https://www.landesarchiv-bw.de/plink/?f=5-482264-485) · [BGE1](https://www.landesarchiv-bw.de/plink/?f=5-482247-25) · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [RHG261](https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1795&ey=1795&fn=Joannes+Georgius) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405)
+
+### Deux deuils à la scierie municipale
+
+Franziska Schirmeier meurt le 28 décembre 1860 à huit heures du soir. Elle a 61 ans. Elle est inhumée le dernier matin de l’année. Le 26 mai 1866 à cinq heures et demie du soir, Georg meurt à son tour à 71 ans. L’acte nomme sa seconde épouse Ottilia. Il est enterré le 29 mai à dix heures. Le registre contient aussi un décès de Georg Walter en février 1867. Celui-là n’a que 49 ans et son épouse s’appelle Seraphine.
+
+Sources · [AMW1](https://www.landesarchiv-bw.de/plink/?f=5-482264-412) · [AMW6](https://www.landesarchiv-bw.de/plink/?f=5-482265-314) · [AMW7](https://www.landesarchiv-bw.de/plink/?f=5-482265-328) · [AMW8](https://www.landesarchiv-bw.de/plink/?f=5-482265-394) · [BLB39](https://www.landesarchiv-bw.de/plink/?f=5-482265-419) · [AMW2](https://www.landesarchiv-bw.de/plink/?f=5-482264-480)
+
+### Deux partages au nom de Georg Walter
+
+Le tribunal de Gengenbach a classé deux partages au nom de Georg Walter à un an d’intervalle. Le premier, de 1866, porte le numéro 4614. Le second, de 1867, porte le numéro 4628. Les dates orientent vers deux hommes différents. Un partage au nom de Franziska Walter en 1860 et un autre au nom d’Ottilia en 1881 complètent la piste. Seule la lecture des dossiers permettrait d’identifier les héritiers ou le sort du matériel de la scierie.
+
+Sources · [AMW11](https://www.landesarchiv-bw.de/plink/?f=5-468817) · [AMW13](https://www.landesarchiv-bw.de/plink/?f=5-468830) · [AMW10](https://www.landesarchiv-bw.de/plink/?f=5-469668) · [AMW12](https://www.landesarchiv-bw.de/plink/?f=5-470683) · [AMW1](https://www.landesarchiv-bw.de/plink/?f=5-482264-412) · [AMW6](https://www.landesarchiv-bw.de/plink/?f=5-482265-314) · [AMW8](https://www.landesarchiv-bw.de/plink/?f=5-482265-394)
+
+### Ottilia, fille d’un journalier de Biberach
+
+Le mariage d’Ottilia donne décembre 1808 pour sa naissance. Le jour pourrait être le 14, mais le dernier chiffre est taché. Son père Michael Kälble, journalier à Biberach, meurt en février 1832, vers 56 ans. Sa mère Margaretha Buchholz lui survit dix-huit ans. Elle meurt le 26 juillet 1850 à 76 ans. Le tribunal ouvre alors à Biberach un inventaire et un partage au nom de Michael et Margarethe Kälble. Les deux noms figurent ensemble sur la notice, bien que leurs décès soient séparés de dix-huit ans.
+
+Sources · [AMW2](https://www.landesarchiv-bw.de/plink/?f=5-482264-480) · [AMW37](https://www.filae.com/search?ln=K*lble&ffn=Mich*&mln=Buchhol*&sy=1790&ey=1820) · [AMW38](https://www.filae.com/search?ln=K*lble&fn=Othilia&ffn=Mich*&mln=Buchhol*&sy=1808&ey=1808) · [AMW23](https://www.landesarchiv-bw.de/plink/?f=5-482253-124) · [AMW24](https://www.landesarchiv-bw.de/plink/?f=5-482253-122) · [AMW25](https://www.landesarchiv-bw.de/plink/?f=5-482253-128) · [AMW20](https://www.landesarchiv-bw.de/plink/?f=5-482254-313) · [AMW21](https://www.landesarchiv-bw.de/plink/?f=5-482254-315) · [AMW22](https://www.landesarchiv-bw.de/plink/?f=5-452953)
+
+### Les trois cadets d’Ottilia
+
+Dans le tableau de Biberach, la ligne 26 de 1810 donne la naissance de Magdalena le 16 juillet. Sa sœur Zezilia naît le 24 septembre 1813 à deux heures du matin. Le baptême suit à onze heures. Le 14 octobre 1815 vient Xaver, baptisé le lendemain. Pour l’enfant, on a fait venir Johannes Kälble de Fußbach et Zezilia Buchholz de Zell. Le registre indique leurs villages et laisse ouverte la question de leur parenté avec Michael et Margaretha.
+
+Sources · [AMW14](https://www.landesarchiv-bw.de/plink/?f=5-482251-9) · [AMW15](https://www.landesarchiv-bw.de/plink/?f=5-482251-8) · [AMW16](https://www.landesarchiv-bw.de/plink/?f=5-482251-30) · [AMW17](https://www.landesarchiv-bw.de/plink/?f=5-482251-32) · [AMW18](https://www.landesarchiv-bw.de/plink/?f=5-482251-40) · [AMW19](https://www.landesarchiv-bw.de/plink/?f=5-482251-42) · [AMW2](https://www.landesarchiv-bw.de/plink/?f=5-482264-480)
+
+### Agnes Schmidt dans la table de 1833
+
+Le 26 février, à cinq heures du matin, meurt Agnes Schmidt, 55 ans, désignée comme l’épouse de Josef Walter. Son âge la ferait naître vers 1777 ou 1778. Elle pourrait être la veuve de Michael Faist qui épouse Joseph Walter en 1818. Le mariage dit le marié veuf de Magdalena Schmid. En 1814, une marraine, Maria Anna Walter, est expressément fille de Joseph et de Magdalena. Ces pièces invitent à distinguer ce foyer de celui de Joseph et Viktoria tant qu’aucun acte ne les réunit. Une autre Agnes Schmidt meurt en décembre 1837.
+
+Sources · [RHG199](https://www.landesarchiv-bw.de/plink/?f=5-482248-117) · [RHG179](https://www.landesarchiv-bw.de/plink/?f=5-482248-120) · [BLB8](https://www.landesarchiv-bw.de/plink/?f=5-482247-17) · [WFB1](https://www.landesarchiv-bw.de/plink/?f=5-482248-31) · [RHG279](https://www.landesarchiv-bw.de/plink/?f=5-482246-11) · [WFB4](https://www.landesarchiv-bw.de/plink/?f=5-482248-139) · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [AMW2](https://www.landesarchiv-bw.de/plink/?f=5-482264-480)
+
+### Qui a hérité de Franz Walter ?
+
+Le décès de 1869 cite Franz Walter et Agnes Schmid comme parents du défunt. Le baptême de Franciscus en 1792 ressort avec Joseph et Viktoria. Si la succession de Franz Walter conservée au tribunal de Gengenbach est bien celle du célibataire mort en 1869, ses héritiers pourraient permettre de distinguer ces deux hommes. Ce dossier de Berghaupten porte le numéro 8572 et couvre les années 1869 à 1902. Dans le même fonds, les partages de Joseph en 1852–1853 et de Gertrud en 1853 coïncident avec les décès du couple de l’Obertal. Les notices ne donnent pas les héritiers.
+
+Sources · [AMW33](https://www.landesarchiv-bw.de/plink/?f=5-483667) · [RWG3](https://www.landesarchiv-bw.de/plink/?f=5-482265-603) · [RWG2](https://www.landesarchiv-bw.de/plink/?f=5-482250-429) · [RHG260](https://www.filae.com/search?ln=Walter&ffn=Josephi&mln=Geppert&mfn=Victoria&sy=1792&ey=1792&fn=Franciscus) · [AMW34](https://www.landesarchiv-bw.de/plink/?f=5-461213) · [AMW35](https://www.landesarchiv-bw.de/plink/?f=5-461217) · [RHG166](https://www.landesarchiv-bw.de/plink/?f=5-482249-317) · [RHG167](https://www.landesarchiv-bw.de/plink/?f=5-482249-338)
+
+### Sept mois entre deux actes de Berghaupten
+
+Franziska, la sœur aînée de Maria Theresia Brüderle, est née le 2 avril 1844 à trois heures du matin. Un ajout près de son baptême indique le 3 novembre. Le registre des décès confirme la date et donne l’heure, six heures du matin. Elle a sept mois. Le curé l’inhume le 5. À la naissance comme au décès, ses parents sont Karl Brüderle et Maria Anna Zapf. Une autre petite Franziska du même nom était morte en janvier.
+
+Sources · [AMW72](https://www.landesarchiv-bw.de/plink/?f=5-482249-132) · [HAG4](https://www.landesarchiv-bw.de/plink/?f=5-482249-133) · [AWZ33](https://www.landesarchiv-bw.de/plink/?f=5-482249-114) · [AWZ34](https://www.landesarchiv-bw.de/plink/?f=5-482249-118) · [AWZ35](https://www.landesarchiv-bw.de/plink/?f=5-482249-113) · [AWZ36](https://www.landesarchiv-bw.de/plink/?f=5-482249-123) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209)
+
+### Cinq fois marraine à Ohlsbach
+
+À cinq reprises, le curé de Gengenbach prend soin de préciser qui est Maria Anna Zapf. C’est la femme de Karl Brüderle de Berghaupten. Elle est marraine de Theresia en 1838, de Franziska en 1839, d’Euphrosina en 1842, de Justina en 1843 et de Veronica en 1844. Les filles ont pour parents Andreas Wüßler et Franziska Zapf. En avril 1844, le chemin s’inverse. À Berghaupten, Franziska Zapf, épouse d’Andreas, devient la marraine de la petite Franziska Brüderle. Les baptêmes permettent de suivre les deux femmes d’un village à l’autre malgré les graphies Zapf et Zopf.
+
+Sources · [WHK72](https://www.landesarchiv-bw.de/plink/?f=5-482257-315) · [AMW47](https://www.landesarchiv-bw.de/plink/?f=5-482257-365) · [AMW60](https://www.landesarchiv-bw.de/plink/?f=5-482261-203) · [AMW275](https://www.landesarchiv-bw.de/plink/?f=5-482261-296) · [AMW276](https://www.landesarchiv-bw.de/plink/?f=5-482261-377) · [AWZ33](https://www.landesarchiv-bw.de/plink/?f=5-482249-114) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317)
+
+### Les quatre premières filles retrouvées à Ohlsbach
+
+Theresia naît le 29 août 1838. Elle et Franziska, née le 4 novembre 1839, ont le même parrain, Augustin Wüßler. Il témoigne aussi au décès de Franziska, âgée de cinq semaines. Le 17 septembre 1840, la sage-femme baptise d’urgence leur sœur Carolina, qui meurt aussitôt. Euphrosina naît le 24 janvier 1842 et meurt le 19 mars. Dans ce dernier baptême, le parrain s’appelle Joseph et il est vigneron. La Theresia du registre des décès de 1839 est une femme mariée. Rien ici ne permet de dater le décès de l’aînée.
+
+Sources · [AMW47](https://www.landesarchiv-bw.de/plink/?f=5-482257-365) · [WHK72](https://www.landesarchiv-bw.de/plink/?f=5-482257-315) · [WAI19](https://www.landesarchiv-bw.de/plink/?f=5-482257-294) · [SWN2](https://www.landesarchiv-bw.de/plink/?f=5-482257-378) · [AMW49](https://www.landesarchiv-bw.de/plink/?f=5-482257-359) · [AMW50](https://www.landesarchiv-bw.de/plink/?f=5-482257-366) · [AMW53](https://www.landesarchiv-bw.de/plink/?f=5-482260-296) · [AMW54](https://www.landesarchiv-bw.de/plink/?f=5-482260-301) · [AMW55](https://www.landesarchiv-bw.de/plink/?f=5-482260-273) · [AMW56](https://www.landesarchiv-bw.de/plink/?f=5-482261-32) · [AMW57](https://www.landesarchiv-bw.de/plink/?f=5-482261-48) · [AMW58](https://www.landesarchiv-bw.de/plink/?f=5-482261-83) · [AMW59](https://www.landesarchiv-bw.de/plink/?f=5-482261-97) · [AMW60](https://www.landesarchiv-bw.de/plink/?f=5-482261-203) · [AMW61](https://www.landesarchiv-bw.de/plink/?f=5-482261-231) · [AMW62](https://www.landesarchiv-bw.de/plink/?f=5-482261-256) · [BLB30](https://www.landesarchiv-bw.de/plink/?f=5-482261-272)
+
+### Theresia Bauer, veuve d’un vigneron
+
+Le 2 août 1836, à Ohlsbach, le curé enregistre la mort de Theresia Bauer, 64 ans, veuve du vigneron Michael Wüßler. Le nom de la mère se lit moins bien dans trois mariages voisins. Benedict épouse Cäcilia en février 1836, Andreas épouse Franziska Zapf en mai et Augustin, maître cordonnier, épouse Ursula Baier en janvier 1837. Les noms de Michael et Theresia, la commune et les baptêmes des filleules d’Augustin suggèrent une fratrie. Les trois rattachements restent à vérifier. L’Andreas marié à Maria Anna Armbruster dès 1831 appartient à une autre maison.
+
+Sources · [AMW68](https://www.landesarchiv-bw.de/plink/?f=5-482260-202) · [AMW69](https://www.landesarchiv-bw.de/plink/?f=5-482260-215) · [AMW70](https://www.landesarchiv-bw.de/plink/?f=5-482258-314) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [SWN17](https://www.landesarchiv-bw.de/plink/?f=5-482258-328) · [AMW42](https://www.filae.com/search?ln=W*ler&fn=Aug*&pln=B*er&ffn=Mich*&mfn=Ther*&mln=Bauer&sy=1837&ey=1837) · [AMW43](https://www.filae.com/search?ln=W*ler&fn=Aug*&pln=B*er&ffn=Mich*&mfn=Ther*&mln=Braun&sy=1837&ey=1837) · [AMW45](https://www.filae.com/search?ln=W*ler&ffn=Mich*&mfn=Ther*&mln=Bauer&sy=1800&ey=1870) · [AMW46](https://www.filae.com/search?ln=W*ler&fn=Andr*&pln=Z*pf&sy=1836&ey=1836&yf=5) · [AMW74](https://www.filae.com/search?ln=W*ler&fn=Ben*&ffn=Mich*&mln=Bauer&sy=1836&ey=1836&yf=5) · [AMW75](https://www.filae.com/search?ln=W*ler&ffn=Mich*&mln=Bauer&mfn=Ther*&sy=1785&ey=1818) · [AMW212](https://www.landesarchiv-bw.de/plink/?f=5-462064) · [AMW213](https://www.landesarchiv-bw.de/plink/?f=5-462047) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248)
+
+### Cäcilia Ficht et les vignes d’Ohlsbach
+
+Le 15 février 1836, Benedict Wüßler, vigneron, épouse Cäcilia. À la page 221 du registre suivant, le curé inscrit leur fille Maria Anna, née le 8 juin 1837 à dix heures. Le petit Jakob ne vit que le soir du 9 juillet 1839. Le registre le distingue du fils de Paul et de Christina, né le 22 du même mois. Benedikt naît le 3 mars 1841. Carolina naît le 9 juillet 1846, sept ans jour pour jour après Jakob. Michael Ficht et Ursula Faller reviennent à son baptême. Quand Cäcilia meurt le 8 avril 1864, le curé écrit plus nettement son nom. L’âge de 53 ans concorde avec le tableau de 1810 où une Cäcilia est fille de Martin Ficht, vigneron, et de Magdalena. Le nom Lang pour sa mère reste à vérifier.
+
+Sources · [AMW199](https://www.landesarchiv-bw.de/plink/?f=5-482265-151) · [AMW70](https://www.landesarchiv-bw.de/plink/?f=5-482258-314) · [AWZ30](https://www.landesarchiv-bw.de/plink/?f=5-482258-327) · [AMW197](https://www.landesarchiv-bw.de/plink/?f=5-482257-272) · [HGA6](https://www.landesarchiv-bw.de/plink/?f=5-482257-292) · [AMW228](https://www.landesarchiv-bw.de/plink/?f=5-482261-107) · [AMW309](https://www.landesarchiv-bw.de/plink/?f=5-482262-20) · [AMW310](https://www.landesarchiv-bw.de/plink/?f=5-482262-34) · [AMW301](https://www.landesarchiv-bw.de/plink/?f=5-482257-352) · [AMW302](https://www.landesarchiv-bw.de/plink/?f=5-482260-286) · [AMW303](https://www.landesarchiv-bw.de/plink/?f=5-482257-353) · [AMW304](https://www.landesarchiv-bw.de/plink/?f=5-482260-289) · [AMW305](https://www.filae.com/search?ln=W*ler&ffn=Ben*&mln=Ficht&sy=1836&ey=1864) · [AMW306](https://www.filae.com/search?ln=W*ler&ffn=Ben*&mln=F*cht&mfn=*lia&sy=1836&ey=1864) · [AMW208](https://www.landesarchiv-bw.de/plink/?f=5-482256-34) · [AMW224](https://www.filae.com/search?ln=F*cht&ffn=Mart*&mfn=Magdal*&sy=1800&ey=1820) · [AMW200](https://www.landesarchiv-bw.de/plink/?f=5-480264) · [AMW201](https://www.landesarchiv-bw.de/plink/?f=5-480518) · [AMW202](https://www.landesarchiv-bw.de/plink/?f=5-456775)
+
+### Une armoire en noyer cherche preneur
+
+Le 4 août 1863, un mineur célibataire de Berghaupten propose une armoire de noyer d’occasion dans le journal. Il signe Franz Karl Brüderle. Deux hommes du village conviennent. Un fils de Franz naît en septembre 1840, puis un fils de Karl et Maria Anna Zapf en février 1841. Celui-ci est le frère de Theresia. Le métier et le meuble racontent un moment de vie au village, sans que l’on puisse encore désigner le vendeur.
+
+Sources · [AMW165](https://digital.blb-karlsruhe.de/i3f/v20/5873867/434,1885,1499,580/full/0/default.jpg) · [AMW164](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5873867) · [AMW166](https://www.landesarchiv-bw.de/plink/?f=5-482249-16) · [AMW167](https://www.landesarchiv-bw.de/plink/?f=5-482249-13) · [AWZ3](https://www.landesarchiv-bw.de/plink/?f=5-482249-34) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209)
+
+### Une tutelle au nom de Franz Karl
+
+Un Franz Karl Brüderle figure dans deux écritures de tutelle bien antérieures à la naissance des deux homonymes du village. Le 4 avril 1818 et le 18 avril 1821, Mathias Walter y est débiteur. Un Matthias Walter a déjà été parrain en 1810 dans le foyer Brüderle et Zapf où les deux parents sont morts en février 1814. Karl, le futur époux de Maria Anna Zapf, aurait alors eu environ huit ans. Il faut retrouver la tutelle elle-même pour savoir si l’enfant portait aussi le prénom Franz.
+
+Sources · [AMW158](https://digital.blb-karlsruhe.de/i3f/v20/5868473/733,916,1936,939/full/0/default.jpg) · [AMW154](https://digital.blb-karlsruhe.de/i3f/v20/5868474/113,687,2035,1617/full/0/default.jpg) · [AMW156](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868473) · [AWZ15](https://www.landesarchiv-bw.de/plink/?f=5-482245-51) · [RHG278](https://www.landesarchiv-bw.de/plink/?f=5-482248-15) · [AWZ4](https://www.landesarchiv-bw.de/plink/?f=5-482249-314) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48)
+
+### Quarante-deux ans après les noces
+
+À Berghaupten, le 13 août 1857, Georg Geppert épouse Carolina Brüderle, née le 11 avril 1837. En 1899, les deux noms reparaissent dans le titre d’un contrat de mariage du tribunal de Gengenbach. Le dossier compte trois feuillets. La date de classement ne suffit pas à identifier les personnes ni à imaginer une seconde cérémonie. La première chose à chercher dans ces pages est le jour de naissance de Carolina.
+
+Sources · [AMW36](https://www.landesarchiv-bw.de/plink/?f=5-464300) · [KWA3](https://www.landesarchiv-bw.de/plink/?f=5-482250-48) · [KWA4](https://www.landesarchiv-bw.de/plink/?f=5-482250-49) · [AWZ21](https://www.landesarchiv-bw.de/plink/?f=5-482246-161)
+
+### Le trou au bord du chemin
+
+Le 25 novembre 1833, Franz Brüderle explique à l’administration ce qui le préoccupe. Une galerie de mine s’ouvre près de sa ferme à Berghaupten. Il situe l’ouverture à deux perches et demie de sa maison, au bord du chemin. Il craint que ses enfants y tombent et s’inquiète du passage de ses lourdes charrettes. Sa signature se lit au feuillet suivant. Trois jours auparavant, Derendinger, négociant à Offenburg, avait demandé à poursuivre ses recherches de houille. Franz souhaite l’arrêt du chantier et réclame une indemnité si les travaux continuent. Le prénom du plaignant ne permet pas de choisir entre les Franz Brüderle du village.
+
+Sources · [AMW280](https://www.landesarchiv-bw.de/plink/?f=5-203914-4) · [AMW281](https://www.landesarchiv-bw.de/plink/?f=5-203914-5) · [AMW279](https://www.landesarchiv-bw.de/plink/?f=5-203914) · [AMW289](https://www.landesarchiv-bw.de/plink/?f=5-203914-1) · [AMW290](https://www.landesarchiv-bw.de/plink/?f=5-203914-2) · [AMW291](https://www.landesarchiv-bw.de/plink/?f=5-203914-3)
+
+### Sur les chemins de Berghaupten
+
+Le 2 décembre 1833, une visite sur place suit la plainte du père de famille. Au bas du procès-verbal figure la signature du maire Walter. Le plan en couleurs levé en 1877 et imprimé en 1887 a le nord à gauche. Les bâtiments sont rouges, les vignes roses. Depuis le village, on peut suivre le chemin vers les deux mines de houille, puis chercher les galeries indiquées par le mot Stollen, les terres de Heiligenreute et l’Oberthal. Quarante-quatre ans séparent le levé de la visite. La carte ne suffit pas à localiser l’ouverture de 1833 ni à rattacher le maire à la famille d’Anton.
+
+Sources · [AMW278](https://www.landesarchiv-bw.de/plink/?f=4-468533-1) · [AMW282](https://www.landesarchiv-bw.de/plink/?f=5-203914-6) · [AMW283](https://www.landesarchiv-bw.de/plink/?f=5-203914-7) · [AMW284](https://www.landesarchiv-bw.de/plink/?f=5-203914-8) · [AMW279](https://www.landesarchiv-bw.de/plink/?f=5-203914)
+
+### Les héritiers du tailleur
+
+Le 27 janvier 1827, le nom de Michael Billian, tailleur, figure au livre foncier de Berghaupten pour 52 florins. Le 13 août 1833, une autre entrée associe le journalier Josef Biedermann aux héritiers de Michael Billian pour 1 392 florins. Le lieu et la date concordent avec le décès du maître tailleur en octobre 1832, mais les héritiers ne sont pas nommés. Le compte de tutelle d’un Michael Billian ne commence qu’en 1840. Il faut donc vérifier de qui il s’agit.
+
+Sources · [AMW253](https://digital.blb-karlsruhe.de/i3f/v20/1647943/2556,3203,1718,424/full/0/default.jpg) · [AMW251](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1647943) · [AMW252](https://digital.blb-karlsruhe.de/i3f/v20/1647943/989,3892,1647,515/full/0/default.jpg) · [AWZ11](https://www.landesarchiv-bw.de/plink/?f=5-482248-114) · [AMW262](https://www.landesarchiv-bw.de/plink/?f=5-482248-115) · [AMW266](https://www.landesarchiv-bw.de/plink/?f=5-437009)
+
+### Deux autres tailleurs dans le village
+
+Le mariage de Katharina Bilian avec Joseph Benz en 1814 et celui de Jakob Bilian en juin 1815 donnent les mêmes parents, Georg Bilian et Maria Anna Fischer. Georg et Jakob exercent eux aussi le métier de tailleur. Le décès de Jakob, le 10 octobre 1865, correspond à un dossier de partage ouvert en 1865–1866. Ces pièces permettent de séparer plusieurs foyers. Il manque encore le document qui relierait Michael ou Ursula à ce couple.
+
+Sources · [AMW263](https://www.landesarchiv-bw.de/plink/?f=5-482247-7) · [RHG247](https://www.landesarchiv-bw.de/plink/?f=5-482247-9) · [AMW260](https://www.landesarchiv-bw.de/plink/?f=5-482248-49) · [AMW265](https://www.landesarchiv-bw.de/plink/?f=5-482250-292) · [AMW270](https://www.landesarchiv-bw.de/plink/?f=5-462999) · [AMW271](https://www.landesarchiv-bw.de/plink/?f=5-462910)
+
+### Lequel des Johannes a épousé Ursula ?
+
+Le père de Barbara et de Zözilia est déjà mort le 5 février 1821. Deux Johannes Brüderle meurent dans le village à 41 ans. Le premier, en mai 1813, est célibataire. Le second, en novembre 1816, laisse une épouse prénommée Maria Anna. Pour retenir ce décès, il faudrait trouver un remariage après la mort d’Ursula. Quant au Johann du partage de 1852, la date incite à le rapprocher d’un homme mort en juillet de cette année. Les registres de la paroisse remontent à 1736.
+
+Sources · [BLB11](https://www.landesarchiv-bw.de/plink/?f=5-482248-5) · [BLB12](https://www.landesarchiv-bw.de/plink/?f=5-482248-27) · [AMW274](https://www.landesarchiv-bw.de/plink/?f=5-482248-28) · [BWJ10](https://www.landesarchiv-bw.de/plink/?f=5-482247-26) · [BGE2](https://www.landesarchiv-bw.de/plink/?f=5-482247-39) · [AMW267](https://www.landesarchiv-bw.de/plink/?f=5-451126) · [AMW268](https://www.landesarchiv-bw.de/plink/?f=5-482249-312) · [BXF1](https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil1_Seite1-67.pdf#page=76) · [BXF4](https://www.ebfr.de/erzdioezese-freiburg/erzbischoefliches-ordinariat/stabsstelle-archive-bibliotheken-schriftgutverwaltung/erzb-archiv/familienforschung/)
+
+### Les 4 180 florins de Franziska
+
+Le livre foncier de Reichenbach signale au 18 décembre 1826 une dette de 4 180 florins du cultivateur Johann Räpple envers Franziska Brüderle. Tous deux habitent Berghaupten. Une Franziska apparaît déjà dans la liste des tutelles en 1820 et un partage au même nom est classé en 1865. Ni le livre foncier ni le titre du dossier ne donnent les parents. Il faut garder ces mentions distinctes.
+
+Sources · [AMW255](https://digital.blb-karlsruhe.de/i3f/v20/5868595/719,2580,2026,348/full/0/default.jpg) · [WSGQ28](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868595) · [WSGQ27](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868593) · [AMW156](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868473) · [AMW269](https://www.landesarchiv-bw.de/plink/?f=5-462983)
+
+### Justina et Veronica, les deux cadettes
+
+Après Euphrosina, Andreas Wüßler et Franziska Zapf font encore baptiser deux filles à Ohlsbach. Justina naît le 16 mai 1843, Veronica le 8 septembre 1844. Leur parrain est Joseph Wüßler, vigneron à Ohlsbach, et leur marraine Maria Anna Zapf, femme de Karl Brüderle à Berghaupten. En mai 1844, chez le cordonnier Augustin et Ursula Baier, une autre petite fille reçoit le prénom Helena. Ses parents permettent de distinguer les deux maisons.
+
+Sources · [AMW275](https://www.landesarchiv-bw.de/plink/?f=5-482261-296) · [AMW276](https://www.landesarchiv-bw.de/plink/?f=5-482261-377) · [AMW60](https://www.landesarchiv-bw.de/plink/?f=5-482261-203) · [WAI24](https://www.landesarchiv-bw.de/plink/?f=5-482261-368) · [SWN17](https://www.landesarchiv-bw.de/plink/?f=5-482258-328) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317)
+
+### Trois cents florins au nom du scieur
+
+Le 31 décembre 1830, à Zunsweier, le registre des garanties associe Franz Michael Vetter au scieur municipal Georg Walter de Berghaupten, créancier pour 300 florins. Quand l’avis paraît en novembre 1834, les créanciers doivent faire valoir leurs droits. La somme a pu être réglée entre-temps. En décembre 1824 déjà, un Georg Walter du village avait une créance de 275 florins sur Joseph Wegmann. Dans cette première ligne, il manque le métier qui permet de reconnaître le scieur en 1830.
+
+Sources · [AMW286](https://digital.blb-karlsruhe.de/i3f/v20/5427661/596,1802,2059,448/full/0/default.jpg) · [AMW285](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5427661) · [AMW288](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5427652) · [AMW287](https://digital.blb-karlsruhe.de/i3f/v20/5427660/23,205,2031,768/full/0/default.jpg) · [RHG111](https://www.landesarchiv-bw.de/plink/?f=5-482259-362) · [AMW2](https://www.landesarchiv-bw.de/plink/?f=5-482264-480)
+
+### Le maire Walter et la décision du 5 décembre
+
+Lors de la visite du 2 décembre, les hommes envoyés à la ferme estiment que l’entrée, creusée dans la pente, est assez éloignée du passage pour que ni les gens ni les bêtes ne tombent dedans. Le 5 décembre 1833, la poursuite des travaux est autorisée. Les parties sous les chemins doivent être protégées et la question des dommages reste ouverte. Le maire Walter doit en avertir Franz. Quatre ans plus tard, le 25 septembre 1837, le témoin d’un mariage signe à Berghaupten. Le registre le nomme Philipp Walter, maire. En juillet 1844, un avis officiel annonce aussi l’élection de Philipp Walter. L’identité du maire en 1833 reste à établir.
+
+Sources · [AMW297](https://www.landesarchiv-bw.de/plink/?f=5-203914-9) · [AMW282](https://www.landesarchiv-bw.de/plink/?f=5-203914-6) · [AMW283](https://www.landesarchiv-bw.de/plink/?f=5-203914-7) · [AMW284](https://www.landesarchiv-bw.de/plink/?f=5-203914-8) · [AMW298](https://www.landesarchiv-bw.de/plink/?f=5-482247-65) · [AMW299](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5852784) · [AMW300](https://digital.blb-karlsruhe.de/i3f/v20/5852784/1893,790,1051,330/full/0/default.jpg)
+
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
 Dans la famille d’Anne Beringer, les registres et les souvenirs d’un village éclairent les métiers et les mariages de deux générations.
@@ -7534,6 +7858,48 @@ Sources · [EMV5](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffu
 En 1937, la chronique de Merlebach présente Émile comme mineur à la naissance d’Hildegarde. En 1939, des familles de mineurs évacuées de Moselle ont rejoint la Loire ou le Pas-de-Calais. La destination de la famille d’Émile et Rose reste à établir. L’index des allocations versées dans la Vienne ne suffit pas à la déterminer.
 
 Sources · [EMV6](https://www.moselle.fr/upload/docs/application/pdf/2023-06/livret_colleges_moselle_deracinee.pdf#page=6) · [EV9](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=270) · [EV12](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf) · [LMP5](https://kiosque.limedia.fr/ark:/79345/d1s8b1gg698z29fp/p6.item.r=Leydinger)
+
+### Merlebach, direction la Loire
+
+Le 14 novembre 1939, la rubrique consacrée aux mineurs de Merlebach cite Firminy, La Ricamarie, Saint-Étienne et « Chambon », très probablement Le Chambon-Feugerolles. Elle mentionne aussi le Pas-de-Calais, la Vienne et la Charente. En 1937, le même journal donnait le métier d’Émile à la naissance d’Hildegarde. Deux ans plus tard il n’imprime aucun nom de la famille dans cette note. La destination des parents de Lucien reste à trouver.
+
+Sources · [AMW135](https://kiosque.limedia.fr/ark:/79345/dfd8hvzlh46jjlc5/p3.item.r=Merlebach) · [LMP5](https://kiosque.limedia.fr/ark:/79345/d1s8b1gg698z29fp/p6.item.r=Leydinger) · [EMV6](https://www.moselle.fr/upload/docs/application/pdf/2023-06/livret_colleges_moselle_deracinee.pdf#page=6)
+
+### Où demander des nouvelles des mineurs ?
+
+Le journal du 15 octobre 1939 oriente les familles vers la mairie de Saint-Étienne pour les mineurs partis dans la Loire et vers la sous-préfecture de Béthune pour ceux du Pas-de-Calais. À Angoulême, les services de la sous-préfecture de Forbach travaillent au 44 rue de l’Arsenal. À Poitiers, le centre de renseignements reçoit au 6 bis place de la Préfecture. Les inventaires du Pas-de-Calais signalent un recensement sous la cote M 5619 et des changements de résidence sous la cote 1 W 485. L’existence d’une liste de noms reste à vérifier.
+
+Sources · [AMW136](https://kiosque.limedia.fr/ark:/79345/d0j42czcswhzzcdq/p3.item.r=Loire) · [AMW146](https://archives.saint-etienne.fr/recherches-et-consultation-1/recherche-documentaire/ensemble-des-fonds) · [AMW147](https://www.archivespasdecalais.fr/download/file/32818?key=FrVUs7mP0rNPVowSW1i68g%3D%3D#page=12) · [AMW148](https://www.archivespasdecalais.fr/download/file/32818?key=FrVUs7mP0rNPVowSW1i68g%3D%3D#page=38)
+
+### Le café des Réfugiés
+
+En février 1940, Jean Marius Derieux, maire d’Hombourg-Haut et enseignant à l’École des mines de Saint-Étienne, reçoit les familles à La Ricamarie. Le mois suivant, les délégués des mineurs lorrains demandent qu’une aide de quatre semaines à compter de la reprise du travail soit versée rapidement. Les permanences se tiennent à Saint-Étienne, salle 82 de la Bourse du travail, à Firminy et au café Progrès de La Ricamarie, que les mineurs appellent le café des Réfugiés. Aucun bénéficiaire n’est nommé.
+
+Sources · [AMW149](https://kiosque.limedia.fr/ark:/79345/dd270klx49f47fd8/p3.item.r=Loire) · [AMW150](https://kiosque.limedia.fr/ark:/79345/d72jtsj1cchw4l34/p3.item.r=Bergarbeiter) · [AMW151](https://kiosque.limedia.fr/ark:/79345/d8n8zgg358hqs32r/p3.item.r=Bergleute) · [AMW135](https://kiosque.limedia.fr/ark:/79345/dfd8hvzlh46jjlc5/p3.item.r=Merlebach)
+
+### Freyming et Merlebach avant la fusion
+
+En publiant le plan de septembre 1939, le journal avertit déjà que les déplacements réels ont pu changer. Le 4 octobre, Le Lorrain distingue toujours deux communes de départ. Pour Merlebach il cite notamment Civray, Joussé, Saint-Romain et Savigné. Pour Freyming, Pressac, Availles-Limouzine et Le Vigeant. Dans l’index des allocations de 1939–1940, les deux communes ont été réunies sous le même nom. Avec ce seul index, on ne peut pas attribuer à Jean Leidinger une adresse de départ plus précise.
+
+Sources · [AMW140](https://kiosque.limedia.fr/ark:/79345/df8t7gfs472gz2mn/p4.item.r=Merlebach) · [AMW137](https://kiosque.limedia.fr/ark:/79345/d9bmbrm1l13kbnb3/p3.item.r=Thollet) · [EMV5](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf) · [EV9](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=270) · [EV17](https://archives-deux-sevres-vienne.fr/ark:/28387/vta4316b4890021cd07) · [EV18](https://archives-deux-sevres-vienne.fr/ark:/28387/vta4060c7dafdca4e00)
+
+### Quarante-deux communes d’accueil
+
+L’index des allocations compte 2 180 mentions sous le nom Freyming-Merlebach. Sur ces lignes, 1 255 correspondent aux lieux prévus pour Merlebach, 880 à ceux de Freyming et 45 à d’autres communes. À lui seul, Civray rassemble 561 mentions. Le répertoire de 2010 dénombrait pour sa part 1 214 dossiers de Merlebach et 972 de Freyming. Les six unités d’écart demeurent inexpliquées. Dans la seconde tranche, les noms des deux communes réapparaissent séparément, parfois pour une seule et même destination.
+
+Sources · [EMV5](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf) · [AMW140](https://kiosque.limedia.fr/ark:/79345/df8t7gfs472gz2mn/p4.item.r=Merlebach) · [EV2](https://fr.doczz.net/doc/2228299/22-w-1-407-1939-1946) · [EV12](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1940-1944.pdf)
+
+### Les enseignants de Merlebach dans la Vienne
+
+Le 31 octobre 1939, le journal donne des nouvelles de l’école. À Civray se trouvent les époux Pierre Schneider, la supérieure et sœur Amaranthe de Sainte-Barbe. À Joussé, il cite sœur Évangéline. Une photographie de l’école Sainte-Barbe avant-guerre permet de voir l’établissement qu’elles ont quitté. Les classes des aînés de Lucien pourraient laisser une autre trace du séjour familial. Aucun enfant Leydinger n’est nommé dans cette chronique.
+
+Sources · [AMW144](https://kiosque.limedia.fr/ark:/79345/dph5gqxspcl7zzdw/p3.item.r=Merlebach) · [MIN4](https://www.image-est.fr/fiche-documentaire-ecole-freyming-merlebach-1442-2905-2-0.html) · [AMW140](https://kiosque.limedia.fr/ark:/79345/df8t7gfs472gz2mn/p4.item.r=Merlebach) · [EMV5](https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf)
+
+### Ceux qui ne figurent pas dans les allocations
+
+La Vienne conserve aussi des listes d’arrivées et de départs, des documents sur les ouvriers réfugiés réquisitionnés et des cahiers de réclamations sous la cote 76 W 193. Un état des réfugiés au 31 décembre 1939 se trouve en 4 M 1207. Le dossier 22 W 407 concerne les demandes de retour depuis Montmorillon et Chauvigny. Le syndicat des mineurs expliquait dès février 1940 que certaines communes avaient elles-mêmes perdu la trace des familles dans la hâte des départs.
+
+Sources · [AMW138](https://sup.sorbonne-universite.fr/commerce-file/6962/download#page=54) · [AMW139](https://sup.sorbonne-universite.fr/commerce-file/6962/download#page=53) · [AMW151](https://kiosque.limedia.fr/ark:/79345/d8n8zgg358hqs32r/p3.item.r=Bergleute) · [AMW135](https://kiosque.limedia.fr/ark:/79345/dfd8hvzlh46jjlc5/p3.item.r=Merlebach)
 
 ## [Les Pfeiffer de Siewiller à Paris](https://racines.pieper.fr/#pfeiffer)
 
@@ -8844,3 +9210,33 @@ Sources · [WRF1](https://kiosque.limedia.fr/ark:/79345/dw965jq9dv361v80/p2) · 
 Au 11, rue de Forbach, on cherche des couvreurs en juillet 1951. En décembre, à la même adresse, la réclame de Radiola propose un poste à crédit sur douze mois. Deux ans plus tard, la marque dessine un tourne-disques qui se referme comme une valise. Prix de la mallette, 12 150 francs. Dans les deux annonces, le distributeur de Merlebach s’appelle Jean Meneghetti. Le tableau familial donne à Jeanne, la petite sœur de Willy, un mari nommé Hans Meneghetti. Hans est une forme de Johann, l’équivalent de Jean. L’adresse et le nom concordent. Un acte de mariage ou un annuaire donnant le métier de l’époux permettrait de vérifier cette piste.
 
 Sources · [WRF2](https://kiosque.limedia.fr/ark:/79345/dqlqfgfn8l0w9041/p8) · [WRF3](https://kiosque.limedia.fr/ark:/79345/dj2lqwgdx0qwcqrx/p8) · [PPM11](https://kiosque.limedia.fr/ark:/79345/dg7bk541f1rwcrrb/p7) · [PPM12](https://kiosque.limedia.fr/ark:/79345/d1n96wbvcc84fsvq/p7) · [WRF1](https://kiosque.limedia.fr/ark:/79345/dw965jq9dv361v80/p2) · [D](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w12)
+
+### François et Jean, les deux frères de Merlebach
+
+Le 5 juin 1934, le journal coupe Leidinger en deux à la fin de la ligne. Le mot juste avant les prénoms de François et Jean est pourtant précieux. Le rédacteur les appelle frères. Le 22 juillet, les trois noms de la brève reparaissent ensemble dans la chronique de Sarreguemines. François a 25 ans et Jean 29. Ce sont exactement les âges de François Adam né à Roncourt en août 1908 et de Johann né à Sainte-Marie-aux-Chênes en août 1904. Le journal ne donne pas les parents et ne nomme pas Émile.
+
+Sources · [AMW104](https://kiosque.limedia.fr/ark:/79345/dkz600v6r7nq1wnb/p8.item.r=Brouck) · [AMW105](https://kiosque.limedia.fr/ark:/79345/dg83bnl0lh85pfv9/p6.item.r=Leidinger) · [LY22](https://www.archives57.com/ark:/23948/1203851.1899448/dao/0/48) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [LY23](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57) · [AMW106](https://criminocorpus.org/media/filer_public/61/7e/617e883f-946f-41e8-99e4-9558a6876940/farcy_guide_des_archives_judiciaires.pdf#page=634)
+
+### Le lavabo du puits Simon
+
+Le 11 mars 1927, Le Messin situe une scène au lavabo du puits Simon. Il y nomme Jean Leydinger, mineur de vingt-deux ans originaire de Sainte-Marie-aux-Chênes. La coupure du nom en fin de ligne rend l’article difficile à retrouver. Le métier, l’âge et la commune concordent avec la piste de Johann. En septembre de la même année, la mention en marge de la naissance de Johann le donne pour époux de Sophie Porta à Schœneck.
+
+Sources · [AMW111](https://kiosque.limedia.fr/ark:/79345/dqxntngthb8kh8q1/p4.item.r=Kerbach) · [LY25](https://www.archives57.com/ark:/23948/1499788.1828161/dao/0/164) · [EMJ1](https://kiosque.limedia.fr/ark:/79345/drjnz27st4l8s393/p3.item.r=Leidinger) · [JFB1](https://gallica.bnf.fr/ark:/12148/bd6t54545325h/f3.image.r=Leydinger) · [JFB2](https://gallica.bnf.fr/ark:/12148/bd6t545454179/f3.image.r=Leydinger) · [JFB5](https://francearchives.gouv.fr/fr/basedenoms/93a4c0b7f58280b07635f90503c55f7f4e7b30c9)
+
+### Le prénom de Rose entre deux éditions
+
+Le 11 août 1938, une ligne du Républicain lorrain ne donnait que le nom de famille et la commune. Le 12 août, dans la première colonne de la page 6 du Lorrain, le nom de naissance, le prénom de Rose, celui d’Émile et le nombre de six enfants apparaissent ensemble. Le Messin reprend la nouvelle le 13 août. Les différents journaux parlent de la même médaille annoncée au Journal officiel du 10 août.
+
+Sources · [AMW107](https://kiosque.limedia.fr/ark:/79345/drhsbbq6t443mb7v/p6.item.r=Levdinger) · [EMV2](https://kiosque.limedia.fr/ark:/79345/d4wnm2pwwtkq890l/p3.item.r=Leydinger) · [JO3](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-aout-1938/56/46a5c327-2c2b-48e8-8815-696267255345) · [LMP8](https://kiosque.limedia.fr/ark:/79345/dj36wl8qkflkbkjl/p5.item.r=Leydinger)
+
+### Quatre mois à Moyeuvre-Grande
+
+En mars 1929, la rubrique d’état civil annonce une naissance au nom de Marguerite Leidinger, entre celles de Vanda Panzani et de Marcel Jean Rusch. Le journal du 13 août publie les décès de la seconde quinzaine de juillet. On y retrouve une Marguerite Leidinger âgée de quatre mois. Les dates concordent. Les parents n’apparaissent dans aucune des deux listes et l’on ignore si elle était apparentée à Édouard Pierre.
+
+Sources · [AMW108](https://kiosque.limedia.fr/ark:/79345/dpqcqlz9lmdbftpb/p4.item.r=Leidinger) · [AMW109](https://kiosque.limedia.fr/ark:/79345/dfd36mhmp91j7qhj/p4.item.r=Leidinger) · [MLE23](https://www.filae.com/search?ln=Leidinger&fn=Marguerite&sy=1929&ey=1929&yf=5&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1) · MLE26
+
+### Une date en marge à Kaltenhouse
+
+Dans son relevé, Claude Ferber indique précisément d’où vient le 25 septembre 1931, date du mariage de François Adam Leydinger et de Mathilde Bossenmeyer à Oberdorf-Spachbach. Il l’a lue en marge de l’acte de naissance n° 15 de Mathilde, née à Kaltenhouse le 10 septembre 1910. Plusieurs fiches reprennent ce relevé. La vérification utile est donc la lecture de cette marge. Elle ne suffirait pas à établir la filiation de Mariette, née avant ce mariage.
+
+Sources · [LY83](https://gedbas.genealogy.net/person/show/1400729738) · [LY55](https://gedbas.genealogy.net/person/show/1400729737) · [LY58](https://www.geneanet.org/archives/actes/actesenligne/2287940) · [MV19](https://gw.geneanet.org/mickaelvo?lang=en&n=bossenmeyer&p=mathilde) · [EG7](https://www.acte-deces.fr/recherche-deces-famille-bossenmeyer)
