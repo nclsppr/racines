@@ -4776,7 +4776,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | VSO12 | [Christian Schmitt • Le lieutenant Martin Schmid, fac-similés de la lettre de Paris à Bräunlingen, fin 1800](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/le-lieutenant.html) | 1 |
 | VSO13 | [Martin Schmid • Lettre aux autorités de Bräunlingen, récit du départ de Bubenbach pour Forbach, deuxième feuillet](https://schmidverriers.e-monsite.com/medias/images/lettre-de-martin-schmid-2.jpg) | 1 |
 | VSO14 | [Martin Schmid • Lettre aux autorités de Bräunlingen, date et signature, quatrième feuillet](https://schmidverriers.e-monsite.com/medias/images/lettre-de-martin-schmid-4.jpg) | 1 |
-| VSO15 | [Christian Schmitt • Famille Martin Schmitt, tableau des deux unions et des enfants du maître verrier](https://schmidverriers.e-monsite.com/medias/images/les-enfants-de-martin-schmid.jpg) | 2 |
+| VSO15 | [Christian Schmitt • Famille Martin Schmitt, tableau des deux unions et des enfants du maître verrier](https://schmidverriers.e-monsite.com/medias/images/les-enfants-de-martin-schmid.jpg) | 4 |
 | VSO16 | [Christian Schmitt • Famille Eugène Schmitt, tableau des trois unions et des deux fils prénommés Charles](https://schmidverriers.e-monsite.com/medias/images/eugene-schmid-et-ses-descendants.jpg) | 2 |
 | MLD1 | [NARA • Recensement américain de 1920, Malden, Middlesex, Massachusetts, T625/713, feuille 4A, p. 113, famille 62, lignes 18–26](https://archive.org/details/14thcensusofpopu713unit/page/n781/mode/1up) | 0 |
 | MLD2 | [GEDBAS • Henry Heinzmann, Catherine Leidinger et Wilhelm Brühmüller, fiche 1471088218](https://gedbas.genealogy.net/person/show/1471088218) | 0 |
@@ -5494,6 +5494,30 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SRX8 | [Rudolf Klein • Descendance de Hans Conrad Reppert, p. 356, n° 2703 à 2706, ménages Rupprecht et Weber](https://www.saar-ahnen-klein.de/Familienbuecher/FBW%20Reppert%20Johann%20Conrad%201614-.pdf#page=356) | 0 |
 | SRX9 | [Rudolf Klein • Karrenbauer, p. 144, n° 1172, Anna Margaretha Hubig et Conrad Dönig](https://www.ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=144) | 0 |
 | SRX10 | [Archion • Église protestante en Rhénanie, fonds de Völklingen, inventaire des registres](https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/) | 0 |
+| VSO17 | [Christian Schmitt • Les trois branches de la famille Schmid, tableau, d’après Walter Neutzling](https://schmidverriers.e-monsite.com/medias/images/jpeg-les-trois-branches--1.jpg) | 12 |
+| VSO18 | [Christian Schmitt • La guerre de la potasse, 1760 à 1762](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/la-guerre.html) | 1 |
+| VSO19 | [Christian Schmitt • Nouvelles péripéties, l’amende de 1763 et la faillite de Gaspard Rombach](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/nouvelles-peripeties.html) | 1 |
+| VSO20 | [Christian Schmitt • La Verrerie Sophie de 1718 à 1751](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/la.html) | 0 |
+| VSO21 | [Christian Schmitt • Les Schmid à Schoeneck, la veuve et les enfants de Martin](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/les-schmid.html) | 0 |
+| ROT1 | [Alexander Roth • Am Ursprung der Glasmacherfamilien Rubischung, Schmid und Engel, Pressglas-Korrespondenz 2008-2, copie archivée (PDF)](https://web.archive.org/web/20150930161335/http://www.pressglas-korrespondenz.de/aktuelles/pdf/pk-2008-2w-roth-glasmacher-schweiz.pdf) | 7 |
+| DHS1 | [Dictionnaire historique de la Suisse • Verreries](https://hls-dhs-dss.ch/fr/articles/014023/2024-08-28/) | 2 |
+| DHM1 | [Geneanet • Henri Charles Dahlem, Martin Schmitt, 1727–1791, événements et enfants](https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=1&p=martin) | 3 |
+| DHM2 | [Geneanet • Henri Charles Dahlem, Melchior Schmitt, 1682–1762](https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=7&p=melchior) | 2 |
+| DHM3 | [Geneanet • Henri Charles Dahlem, Joseph Schmitt, 1660–1727, ses frères et sœurs](https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=5&p=joseph) | 4 |
+| LCT1 | [Geneanet • Martine Lecourt, Martin Schmid, ses parents et ses grands-parents](https://gw.geneanet.org/martalec?lang=fr&n=schmid&oc=1&p=martin) | 7 |
+| LVR1 | [Geneanet • lesverriers, Anne Marie Antoinette Delinot, 1742–1802](https://gw.geneanet.org/lesverriers?lang=fr&n=delinot&p=anne+marie+antoinette) | 0 |
+| SGW1 | [Geneanet • André René Siegwarth, Samuel Siegwart et ses enfants](https://gw.geneanet.org/asiegwarth?lang=fr&n=siegwart&oc=2&p=samuel) | 7 |
+| SGW2 | [Geneanet • André Six, Samuel Siegwart, copie du certificat du 24 avril 1723 d’après Heinz Horat](https://gw.geneanet.org/oltasix?lang=fr&n=siegwart&p=samuel) | 2 |
+| SGW3 | [Geneanet • François Binkert, Samuel Siegwart, enfants et parents](https://gw.geneanet.org/frabink?lang=fr&n=siegwart&p=samuel) | 6 |
+| SMF1 | [Smith Ancestry • Forbach, les familles parties en Amérique, Marx et Schmitt](https://www.smithancestry.com/places/lorraine/forbach.htm) | 3 |
+| ICR1 | [Comité international de la Croix-Rouge • Prisonniers de la Première Guerre mondiale, fiche de Joseph « Crowoisier »](https://grandeguerre.icrc.org/fr/File/Details/4323541/1/2/) | 1 |
+| ICR2 | [Comité international de la Croix-Rouge • Liste P 53898, prisonniers capturés en Flandre, deuxième ligne](https://grandeguerre.icrc.org/fr/List/4323541/897/53898/) | 1 |
+| ICR3 | [Verein für Computergenealogie • Liste de pertes prussienne n° 1387 du 14 mars 1919, page 29572, régiment 425](https://files.genealogy.net/verlustlisten/29572.jpeg) | 1 |
+| GDM1 | [Le Messin • 17 août 1927, p. 3, l’arrestation de Woippy](https://kiosque.limedia.fr/ark:/79345/d5vn92d9h7zrs72w/p3) | 0 |
+| GDM2 | [Le Messin • 20 août 1927, p. 1, la souscription pour la veuve](https://kiosque.limedia.fr/ark:/79345/dcw53h0zhn0zxp3d/p1) | 0 |
+| GDM3 | [Le Lorrain • 31 décembre 1927, p. 5, l’arrestation de deux cambrioleurs](https://kiosque.limedia.fr/ark:/79345/ddpg452rc1rbgx48/p5) | 0 |
+| EVD1 | [Le Lorrain • 17 juin 1928, p. 3, la Médaille des Évadés du préposé des douanes de Thionville](https://kiosque.limedia.fr/ark:/79345/dw3szj19j79nq5cw/p3) | 0 |
+| EVD2 | [Le Messin • 19 juin 1928, p. 2, le même avis](https://kiosque.limedia.fr/ark:/79345/dggmqd28x0hf4bhm/p2) | 0 |
 
 ## Pistes annexes
 

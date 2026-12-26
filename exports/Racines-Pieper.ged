@@ -1026,11 +1026,20 @@
 2 DATE 8 JAN 1981
 2 PLAC Freyming-Merlebach
 2 SOUR @SL6@
+1 EVEN
+2 TYPE Prisonnier de guerre des Français
+2 DATE FROM 19 SEP 1918 TO 15 NOV 1918
+2 PLAC Flandre
+2 NOTE La période est celle de toute la liste des prisonniers. Soldat allemand, 1re compagnie de mitrailleuses du régiment d’infanterie n° 425. Les papiers français écrivent régiment 45, sans doute par oubli d’un chiffre.
+2 SOUR @SICR1@
+2 SOUR @SICR2@
+2 SOUR @SICR3@
 1 FAMC @F14@
 1 FAMS @F7@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Joseph Jean-Baptiste naît à deux heures du matin à Geistkirch, aujourd’hui Juvelize. Son père déclare la naissance le jour même. L’acte n° 6 désigne Johann Baptist Crouvoisier et Félicie Robert. En marge, le mariage avec Él
-2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10. La table de Riedseltz confirme la date du mariage sous les prénoms Jean Baptiste, acte n° 6.
+2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10. La table de Riedseltz confirme la date du mariage sous les prénoms Jean Baptiste, acte n° 6. Soldat allemand au régiment d’infanterie n° 425
+2 CONC , il est capturé par les Français en Flandre à l’automne 1918.
 1 SOUR @SCF61@
 1 SOUR @SCF20@
 1 SOUR @SCF21@
@@ -1050,6 +1059,9 @@
 1 SOUR @SCJ6@
 1 SOUR @SCJ4@
 1 SOUR @SCJ5@
+1 SOUR @SICR1@
+1 SOUR @SICR2@
+1 SOUR @SICR3@
 0 @I15@ INDI
 1 NAME Élise /HUBSCH/
 2 GIVN Élise
@@ -6308,6 +6320,7 @@
 1 SOUR @SSC16@
 1 SOUR @SSC1@
 1 SOUR @SSC2@
+1 SOUR @SSMF1@
 0 @I204@ INDI
 1 NAME Johann Peter /WEIS/
 2 GIVN Johann Peter
@@ -9322,6 +9335,8 @@
 2 DATE 1822
 2 SOUR @SSC10@
 2 SOUR @SSC11@
+1 FAMS @F971201@
+1 FAMS @F971202@
 1 FAMC @F392@
 2 STAT challenged
 1 FAMS @F196@
@@ -9329,7 +9344,7 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE En 1822 il assiste à la noce de son fils Charles. Une histoire de la famille relève aussi les métiers de commerçant et de boucher et mentionne l’achat d’un moulin à Merlebach en 1776. Le métier de meunier reste incertain. Sou
 2 CONC s la graphie Eguenet, il est dit veuf en troisièmes noces de Marguerite Schmitt. Le registre du 1ᵉʳ juin donne sa mort la veille à treize heures, à 66 ans. Le tableau propose une naissance le 4 avril 1754 à Bubenbach. Eugène aura
-2 CONC it alors eu 72 ans à sa mort. Le nom de sa mère, Gertrud Koerner selon le tableau, reste à contrôler au baptême.
+2 CONC it alors eu 72 ans à sa mort. Le même tableau donne pour mère Gertrud Koerner. Le baptême reste à lire.
 1 SOUR @SSC33@
 1 SOUR @SVSO6@
 1 SOUR @SVSO1@
@@ -9344,6 +9359,7 @@
 1 SOUR @SVSG18@
 1 SOUR @SGSU16@
 1 SOUR @SVSG21@
+1 SOUR @SDHM1@
 0 @I393@ INDI
 1 NAME Marguerite /SCHMITT/
 2 GIVN Marguerite
@@ -9472,6 +9488,7 @@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
+1 SOUR @SSMF1@
 0 @I399@ INDI
 1 NAME Élisabeth /SCHMITT/
 2 GIVN Élisabeth
@@ -9489,6 +9506,7 @@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
+1 SOUR @SSMF1@
 0 @I410@ INDI
 1 NAME Johann Anton /JÄGER/
 2 GIVN Johann Anton
@@ -13449,11 +13467,15 @@
 2 SURN GAUDRON
 1 SEX M
 1 BIRT
-2 DATE 6 JAN 1721
+2 DATE 1721
 2 PLAC Falck
 1 DEAT
 2 DATE 21 FEB 1758
 2 PLAC Falck
+1 BAPM
+2 DATE 6 JAN 1721
+2 PLAC Falck
+2 SOUR @SFK40@
 1 FAMC @F774@
 1 FAMS @F387@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
@@ -13496,11 +13518,15 @@
 2 SURN GAUDRON
 1 SEX M
 1 BIRT
-2 DATE 28 OCT 1698
+2 DATE 1698
 2 PLAC Falck
 1 DEAT
 2 DATE 15 MAY 1748
 2 PLAC Falck
+1 BAPM
+2 DATE 28 OCT 1698
+2 PLAC Falck
+2 SOUR @SFK34@
 1 FAMC @F776@
 1 FAMS @F388@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
@@ -13519,11 +13545,15 @@
 2 SURN BASTONG
 1 SEX F
 1 BIRT
-2 DATE 17 JUL 1709
+2 DATE 1709
 2 PLAC Falck
 1 DEAT
 2 DATE 14 MAY 1785
 2 PLAC Falck
+1 BAPM
+2 DATE 17 JUL 1709
+2 PLAC Falck
+2 SOUR @SFK36@
 1 FAMS @F960092@
 1 FAMC @F777@
 1 FAMS @F388@
@@ -13603,11 +13633,15 @@
 2 SURN ZIMMER
 1 SEX M
 1 BIRT
-2 DATE 22 OCT 1714
+2 DATE 1714
 2 PLAC Falck
 1 DEAT
 2 DATE 9 APR 1752
 2 PLAC Falck
+1 BAPM
+2 DATE 22 OCT 1714
+2 PLAC Falck
+2 SOUR @SFK37@
 1 FAMC @F782@
 1 FAMS @F391@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
@@ -13628,11 +13662,15 @@
 2 SURN GAUDRON
 1 SEX F
 1 BIRT
-2 DATE 1 NOV 1717
+2 DATE 1717
 2 PLAC Falck
 1 DEAT
 2 DATE 3 JAN 1786
 2 PLAC Falck
+1 BAPM
+2 DATE 1 NOV 1717
+2 PLAC Falck
+2 SOUR @SFK39@
 1 FAMC @F774@
 1 FAMS @F391@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
@@ -13654,22 +13692,27 @@
 2 SURN SCHMID
 1 SEX M
 1 BIRT
-2 DATE 1727
-2 SOUR @SVSO6@
+2 DATE 10 NOV 1727
+2 PLAC Knobelwald (Forêt-Noire)
+2 SOUR @SVSO15@
+2 SOUR @SDHM1@
 1 DEAT
-2 DATE 1791
-2 SOUR @SVSO6@
+2 DATE 10 JUN 1791
+2 PLAC Utscheid (Eifel)
+2 SOUR @SVSO15@
+2 SOUR @SDHM1@
+1 FAMS @F971205@
 1 OCCU Maître verrier
 2 DATE 1759
 2 PLAC Verrerie-Sophie
 2 SOUR @SVSO6@
 2 SOUR @SVSO4@
+1 FAMC @F784@
 1 FAMS @F392@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Christian Schmitt évoque la signature de Martin au bas de l’acte de naissance de son fils Eugène. Il situe son arrivée dans la région de Forbach avec les verriers de Bubenbach. Il reste à relire l’acte qui relie père et fils. U
-2 CONC n fils prénommé Martin raconte le départ de son père de Bubenbach en mai 1760. Un tableau familial propose Melchior Schmid et Madeleine Sigwarth comme parents du maître verrier. Le lieu de naissance y diffère de celui donné par l
-2 CONC e fils. La piste d’Outscheid en 1791 reste à vérifier.
+1 NOTE Maître verrier et aubergiste à Bubenbach. Il achète en 1759 les deux cinquièmes de Verrerie-Sophie, près de Forbach. Il se marie deux fois et a dix enfants connus. Les dates viennent du tableau de Christian Schmitt, repris par plusi
+2 CONC eurs arbres. Son fils Martin le dit pourtant originaire de Bräunlingen. Ses parents viennent du même tableau et aucun baptême n’a encore été lu.
 1 SOUR @SVSO6@
 1 SOUR @SVSO1@
 1 SOUR @SVSO4@
@@ -13680,6 +13723,29 @@
 1 SOUR @SVSG17@
 1 SOUR @SGSU16@
 1 SOUR @SVSG20@
+1 SOUR @SVSO17@
+1 SOUR @SVSO18@
+1 SOUR @SVSO19@
+1 SOUR @SDHM1@
+1 SOUR @SLCT1@
+0 @I785@ INDI
+1 NAME Gertrud /KOERNER/
+2 GIVN Gertrud
+2 SURN KOERNER
+1 SEX F
+1 BIRT
+2 DATE 13 FEB 1722
+2 PLAC Urach (Forêt-Noire)
+1 DEAT
+2 DATE 16 MAR 1765
+2 PLAC Verrerie-Sophie
+1 FAMS @F392@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Première épouse de Martin. Un tableau plus récent du même auteur écrit Kirner. Elle meurt à Verrerie-Sophie à 43 ans, cinq ans après le départ de la Forêt-Noire. Martin se remarie dix semaines plus tard.
+1 SOUR @SVSO15@
+1 SOUR @SVSO17@
+1 SOUR @SDHM1@
 0 @I820@ INDI
 1 NAME Franz /JÄGER/
 2 GIVN Franz
@@ -18097,13 +18163,16 @@
 2 SURN SACKSTETTER
 1 SEX M
 1 BIRT
-2 DATE 14 SEP 1692
+2 DATE 1692
 2 PLAC Falck
 1 DEAT
 2 DATE 6 AUG 1759
 2 PLAC Falck
+1 BAPM
+2 DATE 14 SEP 1692
+2 PLAC Falck
+2 SOUR @STE29@
 1 FAMC @F1542@
-2 STAT challenged
 1 FAMS @F771@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Baptisé à Falck. Son parrain, meunier à Hargarten, vient de Phalsbourg. Il épouse Gertrude Altmeyer le 22 janvier 1721. Le second exemplaire de l’acte le dit fils de Benoît. Il signe Frantz Sackstetter. Le 23 décembre 1753, le vi
@@ -18147,11 +18216,15 @@
 2 SURN GAUDRON
 1 SEX M
 1 BIRT
-2 DATE 6 JUN 1694
+2 DATE 1694
 2 PLAC Falck
 1 DEAT
 2 DATE 7 JAN 1733
 2 PLAC Falck
+1 BAPM
+2 DATE 6 JUN 1694
+2 PLAC Falck
+2 SOUR @SFK25@
 1 FAMC @F776@
 1 FAMS @F774@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
@@ -18171,11 +18244,15 @@
 2 SURN SACKSTETTER
 1 SEX F
 1 BIRT
-2 DATE 17 JUL 1695
+2 DATE 1695
 2 PLAC Falck
 1 DEAT
 2 DATE 28 NOV 1753
 2 PLAC Falck
+1 BAPM
+2 DATE 17 JUL 1695
+2 PLAC Falck
+2 SOUR @SFK26@
 1 FAMC @F1549@
 1 FAMS @F774@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
@@ -18403,6 +18480,42 @@
 1 SOUR @SFK76@
 1 SOUR @SFKG25@
 1 SOUR @SFKG24@
+0 @I1568@ INDI
+1 NAME Melchior /SCHMID/
+2 GIVN Melchior
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 23 DEC 1682
+2 PLAC Grünwald (Forêt-Noire)
+1 DEAT
+2 DATE 5 SEP 1762
+1 FAMC @F1568@
+1 FAMS @F784@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Verrier. Le tableau de Christian Schmitt le donne pour père de Martin. Un arbre place sa mort en 1767. Aucun baptême n’a encore été lu.
+1 SOUR @SVSO17@
+1 SOUR @SVSO15@
+1 SOUR @SDHM2@
+1 SOUR @SLCT1@
+0 @I1569@ INDI
+1 NAME Madeleine /SIEGWART/
+2 GIVN Madeleine
+2 SURN SIEGWART
+1 SEX F
+1 DEAT
+2 DATE 1760
+2 PLAC Bubenbach (Forêt-Noire)
+1 FAMC @F1569@
+1 FAMS @F784@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Aussi écrite Magdalena Sigwarth. Sa naissance hésite entre 1685 et 1690. Deux arbres de la famille Siegwart la font mourir en 1760 à Bubenbach, le village de Martin. C’est ce qui la rattache aux verriers de Saint-Blaise.
+1 SOUR @SVSO17@
+1 SOUR @SDHM2@
+1 SOUR @SLCT1@
+1 SOUR @SSGW1@
 0 @I1644@ INDI
 1 NAME Johann Peter /FISCHBACH/
 2 GIVN Johann Peter
@@ -22432,6 +22545,74 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mère d’Élisabeth selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
 1 SOUR @SFKG25@
+0 @I3136@ INDI
+1 NAME Joseph /SCHMID/
+2 GIVN Joseph
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 6 JUN 1660
+2 PLAC Grünwald (Forêt-Noire)
+1 DEAT
+2 DATE 8 APR 1727
+1 FAMC @F3136@
+1 FAMS @F1568@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Verrier à Grünwald. Il a six enfants connus. Son rattachement à Samuel vient du tableau de Christian Schmitt, repris par trois arbres.
+1 SOUR @SVSO17@
+1 SOUR @SDHM3@
+1 SOUR @SLCT1@
+0 @I3137@ INDI
+1 NAME Maria /EBIN/
+2 GIVN Maria
+2 SURN EBIN
+1 SEX F
+1 BIRT
+2 DATE ABT 1651
+1 DEAT
+2 DATE 1734
+1 FAMS @F1568@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Ebin, Ebyn ou Ebby selon les arbres. Un seul arbre place sa naissance vers 1664.
+1 SOUR @SVSO17@
+1 SOUR @SDHM3@
+1 SOUR @SLCT1@
+0 @I3138@ INDI
+1 NAME Samuel /SIEGWART/
+2 GIVN Samuel
+2 SURN SIEGWART
+1 SEX M
+1 BIRT
+2 DATE ABT 1650
+2 PLAC Saint-Blaise (Forêt-Noire)
+1 DEAT
+2 DATE ABT 1730
+2 PLAC Romoos, Suisse
+1 FAMC @F3138@
+1 FAMS @F1569@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Maître verrier au Windberg, près de Saint-Blaise. En 1723, un certificat de l’abbaye le nomme avec son épouse, au moment où trois de leurs fils partent pour la Suisse. Sa mort à Romoos vient des arbres.
+1 SOUR @SSGW2@
+1 SOUR @SSGW1@
+1 SOUR @SSGW3@
+1 SOUR @SDHS1@
+0 @I3139@ INDI
+1 NAME Anna /SCHMID/
+2 GIVN Anna
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE ABT 1665
+1 FAMS @F1569@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE « Anna Schmidin von Daar » dans le certificat de 1723. Rien ne dit si elle est parente des Schmid de Grünwald.
+1 SOUR @SSGW2@
+1 SOUR @SSGW1@
+1 SOUR @SSGW3@
 0 @I3288@ INDI
 1 NAME Michael /FISCHBACH/
 2 GIVN Michael
@@ -25198,6 +25379,65 @@
 1 NOTE Femme de Jean Brem. Son nom de famille n’est pas donné.
 1 SOUR @SFK29@
 1 SOUR @SFK30@
+0 @I6272@ INDI
+1 NAME Samuel /SCHMID/
+2 GIVN Samuel
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE ABT 1611
+2 PLAC Gänsbrunnen, Suisse
+1 DEAT
+2 DATE AFT 1668
+1 FAMS @F971211@
+1 FAMC @F6272@
+1 FAMS @F3136@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Fils de Peter dans l’étude d’Alexander Roth, qui le fait naître entre 1610 et 1612. Il épouse Elisabeth Lachenmann vers 1635, puis Anna Weber à Gündelwangen en janvier 1654. Les arbres lui attribuent une vingtaine d’enfants.
+1 SOUR @SROT1@
+1 SOUR @SVSO17@
+1 SOUR @SDHM3@
+1 SOUR @SLCT1@
+0 @I6273@ INDI
+1 NAME Anna /WEBER/
+2 GIVN Anna
+2 SURN WEBER
+1 SEX F
+1 FAMS @F3136@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Seconde épouse de Samuel. Alexander Roth date le mariage du 7 janvier 1654 à Gündelwangen. Joseph serait l’un de ses onze enfants.
+1 SOUR @SROT1@
+1 SOUR @SVSO17@
+1 SOUR @SDHM3@
+0 @I6276@ INDI
+1 NAME Thomas /SIEGWART/
+2 GIVN Thomas
+2 SURN SIEGWART
+1 SEX M
+1 BIRT
+2 DATE 1610
+1 DEAT
+2 DATE 1674
+1 FAMC @F6276@
+1 FAMS @F3138@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père de Samuel dans les arbres de la famille Siegwart, qui ne citent pas d’acte.
+1 SOUR @SSGW1@
+1 SOUR @SSGW3@
+0 @I6277@ INDI
+1 NAME Verena /WIEDMANN/
+2 GIVN Verena
+2 SURN WIEDMANN
+1 SEX F
+1 FAMS @F3138@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Verena Wiedmann, née en 1610, dans un arbre. Veronica Widmer, née en 1621 et morte en 1654, dans un autre. Le registre doit trancher.
+1 SOUR @SSGW1@
+1 SOUR @SSGW3@
 0 @I6580@ INDI
 1 NAME Peter /SCHLANG/
 2 GIVN Peter
@@ -26514,6 +26754,70 @@
 1 SOUR @SRW25@
 1 SOUR @SRW23@
 1 SOUR @SRW26@
+0 @I12544@ INDI
+1 NAME Peter /SCHMID/
+2 GIVN Peter
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE ABT 1577
+2 PLAC Gänsbrunnen, Suisse
+1 DEAT
+2 DATE 1 JUL 1639
+2 PLAC Grünwald (Forêt-Noire)
+1 FAMC @F12544@
+1 FAMS @F6272@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Le plus jeune des quatre frères devenus verriers à la Schafmatt. Prisonnier à Soleure en 1622, il fonde la même année une verrerie en Forêt-Noire avec son frère Wolfgang. Les dates viennent d’Alexander Roth, qui estime la naissa
+2 CONC nce entre 1575 et 1580.
+1 SOUR @SROT1@
+1 SOUR @SVSO17@
+1 SOUR @SDHS1@
+1 SOUR @SLCT1@
+0 @I12545@ INDI
+1 NAME Barbara /CHRISTEN/
+2 GIVN Barbara
+2 SURN CHRISTEN
+1 SEX F
+1 BIRT
+2 DATE ABT 1585
+2 PLAC Gänsbrunnen, Suisse
+1 DEAT
+2 DATE AFT 1625
+1 FAMC @F12545@
+1 FAMS @F6272@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Elle grandit à la ferme de Tscharandi, tout en haut de Gänsbrunnen. Son nom est aussi écrit Christ. De 1616 à 1619 elle est souvent marraine au village.
+1 SOUR @SROT1@
+1 SOUR @SVSO17@
+0 @I12552@ INDI
+1 NAME Thomas /SIGWART/
+2 GIVN Thomas
+2 SURN SIGWART
+1 SEX M
+1 BIRT
+2 DATE ABT 1570
+1 DEAT
+2 DATE 1647
+1 FAMS @F6276@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE La plus ancienne génération Siegwart commune aux arbres consultés. L’année du décès ne figure que dans un seul.
+1 SOUR @SSGW1@
+1 SOUR @SSGW3@
+0 @I12553@ INDI
+1 NAME Barbara /STROHBACHER/
+2 GIVN Barbara
+2 SURN STROHBACHER
+1 SEX F
+1 FAMS @F6276@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Épouse de Thomas dans les arbres de la famille Siegwart.
+1 SOUR @SSGW1@
+1 SOUR @SSGW3@
 0 @I13162@ INDI
 1 NAME Velten /BÜCH/
 2 GIVN Velten
@@ -27697,6 +28001,45 @@
 1 SOUR @SHB22710@
 1 SOUR @SHB11354@
 1 SOUR @SHB11355@
+0 @I25088@ INDI
+1 NAME Hans /SCHMID/
+2 GIVN Hans
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE ABT 1535
+2 PLAC Brenzikofen, Suisse
+1 DEAT
+2 DATE BEF 1583
+2 PLAC Gänsbrunnen, Suisse
+1 FAMS @F12544@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Paysan et cordonnier, anabaptiste venu du canton de Berne. Soleure l’accueille en 1560. Il est dit mort en 1582. Aucun document ne le nomme avec ses fils. Alexander Roth juge le lien probable, car la paroisse ne comptait pas d’autre
+2 CONC s Schmid.
+1 SOUR @SROT1@
+1 SOUR @SVSO17@
+0 @I25089@ INDI
+1 NAME Prénom inconnu /MÜLLER/
+2 GIVN Prénom inconnu
+2 SURN MÜLLER
+1 SEX F
+1 FAMS @F12544@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Son nom vient d’un acte de 1573, où Benedikt Müller, beau-frère de Hans, se porte garant pour lui.
+1 SOUR @SROT1@
+1 SOUR @SVSO17@
+0 @I25090@ INDI
+1 NAME Heinrich /CHRISTEN/
+2 GIVN Heinrich
+2 SURN CHRISTEN
+1 SEX M
+1 FAMS @F12545@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Il tient la ferme de Tscharandi en 1575. Alexander Roth en fait le père de Barbara, d’Heinrich et d’Elisabeth.
+1 SOUR @SROT1@
 0 @I26324@ INDI
 1 NAME Peter /BÜCH/
 2 GIVN Peter
@@ -66899,6 +67242,1073 @@
 1 NOTE Spedelerine et Spittel sont aussi proposés. Une inhumation à Lisdorf reste à vérifier.
 1 SOUR @SPAU25@
 1 SOUR @SPAU22@
+0 @I971001@ INDI
+1 NAME Aegidius /SCHMID/
+2 GIVN Aegidius
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 2 NOV 1750
+2 PLAC Bubenbach (Forêt-Noire)
+2 SOUR @SVSO15@
+2 SOUR @SVSO13@
+2 SOUR @SDHM1@
+1 FAMC @F392@
+2 STAT challenged
+1 NOTE Fils aîné. Il a neuf ans quand il quitte Bubenbach avec son père, en mai 1760.
+1 SOUR @SVSO15@
+1 SOUR @SVSO13@
+1 SOUR @SDHM1@
+0 @I971002@ INDI
+1 RESN privacy
+1 NAME Françoise /MULLER/
+2 GIVN Françoise
+2 SURN MULLER
+1 SEX F
+1 FAMS @F971201@
+1 NOTE Première épouse d’Eugène. Le couple achète un moulin à Merlebach le 19 octobre 1776.
+1 SOUR @SVSO16@
+1 SOUR @SVSO1@
+0 @I971003@ INDI
+1 NAME Marguerite /ANDRÉ/
+2 GIVN Marguerite
+2 SURN ANDRÉ
+1 SEX F
+1 DEAT
+2 DATE 27 JAN 1796
+2 SOUR @SVSO16@
+1 FAMS @F971202@
+1 NOTE Deuxième épouse d’Eugène. Le tableau date sa mort du 7 pluviôse an IV.
+1 SOUR @SVSO16@
+0 @I971004@ INDI
+1 NAME Joseph /SCHMITT/
+2 GIVN Joseph
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 11 APR 1776
+2 SOUR @SVSO16@
+1 DEAT
+2 DATE 22 MAR 1815
+2 SOUR @SVSO16@
+1 FAMC @F971201@
+2 STAT challenged
+1 FAMS @F971203@
+1 SOUR @SVSO16@
+0 @I971005@ INDI
+1 NAME Mathias /SCHMITT/
+2 GIVN Mathias
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 12 MAR 1778
+2 SOUR @SVSO16@
+1 FAMC @F971201@
+2 STAT challenged
+1 SOUR @SVSO16@
+0 @I971006@ INDI
+1 NAME Charles /SCHMITT/
+2 GIVN Charles
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 30 MAY 1780
+2 SOUR @SVSO16@
+1 DEAT
+2 DATE 11 DEC 1845
+2 SOUR @SVSO16@
+1 FAMC @F971201@
+2 STAT challenged
+1 FAMS @F971204@
+1 NOTE L’aîné des deux Charles, à distinguer de son demi-frère né en 1798.
+1 SOUR @SVSO16@
+0 @I971007@ INDI
+1 RESN privacy
+1 NAME Catherine /BECKER/
+2 GIVN Catherine
+2 SURN BECKER
+1 SEX F
+1 FAMS @F971203@
+1 SOUR @SVSO16@
+0 @I971008@ INDI
+1 RESN privacy
+1 NAME Marie-Catherine /JANTZER/
+2 GIVN Marie-Catherine
+2 SURN JANTZER
+1 SEX F
+1 FAMS @F971204@
+1 SOUR @SVSO16@
+0 @I971009@ INDI
+1 NAME Angélique /SCHMITT/
+2 GIVN Angélique
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 DATE 13 FEB 1801
+2 SOUR @SVSO16@
+1 DEAT
+2 DATE 8 FEB 1826
+2 SOUR @SVSO16@
+1 FAMC @F196@
+2 STAT challenged
+1 NOTE Fille du troisième mariage d’Eugène. Elle meurt trois mois avant son père.
+1 SOUR @SVSO16@
+0 @I971014@ INDI
+1 NAME Antoinette /DÉLINOT/
+2 GIVN Antoinette
+2 SURN DÉLINOT
+1 SEX F
+1 BIRT
+2 DATE 5 DEC 1742
+2 PLAC Forbach
+2 SOUR @SVSO15@
+2 SOUR @SVSO21@
+2 SOUR @SDHM1@
+2 SOUR @SLVR1@
+1 DEAT
+2 DATE SEP 1802
+2 PLAC Schoeneck
+2 SOUR @SVSO15@
+2 SOUR @SVSO21@
+2 SOUR @SDHM1@
+2 SOUR @SLVR1@
+1 FAMS @F971205@
+1 NOTE Seconde épouse de Martin. Les sources hésitent entre le 20 et le 29 septembre pour son décès. Un arbre lui donne pour parents Charles Délinot et Anne Catherine Briam.
+1 SOUR @SVSO15@
+1 SOUR @SVSO21@
+1 SOUR @SDHM1@
+1 SOUR @SLVR1@
+0 @I971015@ INDI
+1 NAME Catherine /SCHMID/
+2 GIVN Catherine
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 10 JUN 1766
+2 SOUR @SVSO15@
+1 DEAT
+2 DATE 3 JAN 1770
+2 SOUR @SVSO15@
+1 FAMC @F971205@
+2 STAT challenged
+1 SOUR @SVSO15@
+0 @I971016@ INDI
+1 NAME Anne-Marie /SCHMID/
+2 GIVN Anne-Marie
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 2 NOV 1767
+2 SOUR @SVSO15@
+1 DEAT
+2 DATE 17 JAN 1770
+2 SOUR @SVSO15@
+1 FAMC @F971205@
+2 STAT challenged
+1 NOTE Elle meurt deux semaines après sa sœur Catherine.
+1 SOUR @SVSO15@
+0 @I971017@ INDI
+1 NAME Barbara /SCHMID/
+2 GIVN Barbara
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 8 APR 1769
+2 SOUR @SVSO15@
+1 FAMC @F971205@
+2 STAT challenged
+1 SOUR @SVSO15@
+0 @I971018@ INDI
+1 NAME François Joseph /SCHMID/
+2 GIVN François Joseph
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 10 FEB 1771
+2 SOUR @SVSO15@
+2 SOUR @SDHM1@
+1 FAMC @F971205@
+2 STAT challenged
+1 SOUR @SVSO15@
+1 SOUR @SDHM1@
+0 @I971019@ INDI
+1 NAME Martin /SCHMID/
+2 GIVN Martin
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 9 SEP 1777
+2 PLAC Holtzheim
+2 SOUR @SVSO15@
+2 SOUR @SVSO12@
+2 SOUR @SVSO21@
+1 OCCU Lieutenant
+2 SOUR @SVSO15@
+2 SOUR @SVSO12@
+2 SOUR @SVSO21@
+1 FAMC @F971205@
+2 STAT challenged
+1 FAMS @F971206@
+1 NOTE Il écrit de Paris en décembre 1800 aux autorités de Bräunlingen pour retrouver la trace de son père. Il vit ensuite de sa rente militaire à Schoeneck.
+1 SOUR @SVSO15@
+1 SOUR @SVSO12@
+1 SOUR @SVSO21@
+0 @I971020@ INDI
+1 NAME Catherine /SCHMID/
+2 GIVN Catherine
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 25 AUG 1780
+2 PLAC Schankweiler (Eifel)
+2 SOUR @SVSO15@
+2 SOUR @SVSO21@
+2 SOUR @SLVR1@
+1 DEAT
+2 DATE 1848
+2 SOUR @SVSO15@
+2 SOUR @SVSO21@
+2 SOUR @SLVR1@
+1 FAMC @F971205@
+2 STAT challenged
+1 FAMS @F971207@
+1 NOTE Elle porte le prénom de la sœur morte en 1770.
+1 SOUR @SVSO15@
+1 SOUR @SVSO21@
+1 SOUR @SLVR1@
+0 @I971021@ INDI
+1 RESN privacy
+1 NAME Marianne /SCHMID/
+2 GIVN Marianne
+2 SURN SCHMID
+1 SEX F
+1 FAMC @F971205@
+2 STAT challenged
+1 FAMS @F971208@
+1 NOTE Née à Echternach, au Luxembourg, selon le tableau.
+1 SOUR @SVSO15@
+1 SOUR @SVSO21@
+0 @I971022@ INDI
+1 NAME Suzanne /SCHMID/
+2 GIVN Suzanne
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1 FEB 1787
+2 SOUR @SVSO15@
+2 SOUR @SVSO21@
+1 FAMC @F971205@
+2 STAT challenged
+1 FAMS @F971209@
+1 SOUR @SVSO15@
+1 SOUR @SVSO21@
+0 @I971023@ INDI
+1 NAME Élisabeth /HOUSELSTEIN/
+2 GIVN Élisabeth
+2 SURN HOUSELSTEIN
+1 SEX F
+1 BIRT
+2 DATE 12 JUN 1774
+2 PLAC Schoeneck
+2 SOUR @SVSO21@
+1 FAMS @F971206@
+1 SOUR @SVSO21@
+0 @I971024@ INDI
+1 NAME Joseph /SCHMID/
+2 GIVN Joseph
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1804
+2 SOUR @SVSO21@
+1 DEAT
+2 DATE 16 AUG 1822
+2 PLAC Verrerie-Sophie
+2 SOUR @SVSO21@
+1 FAMC @F971206@
+2 STAT challenged
+1 SOUR @SVSO21@
+0 @I971025@ INDI
+1 NAME Joseph /RING/
+2 GIVN Joseph
+2 SURN RING
+1 SEX M
+1 BIRT
+2 PLAC Bischmisheim, Sarre, Allemagne
+2 SOUR @SVSO21@
+1 OCCU Trafiquant
+2 SOUR @SVSO21@
+1 FAMS @F971207@
+1 SOUR @SVSO21@
+0 @I971026@ INDI
+1 RESN privacy
+1 NAME Henry /SAHNER/
+2 GIVN Henry
+2 SURN SAHNER
+1 SEX M
+1 FAMS @F971208@
+1 SOUR @SVSO21@
+0 @I971027@ INDI
+1 NAME Antoine /RASPILLER/
+2 GIVN Antoine
+2 SURN RASPILLER
+1 SEX M
+1 BIRT
+2 DATE 18 FEB 1778
+2 PLAC Soldatenthal
+2 SOUR @SVSO21@
+1 DEAT
+2 DATE 25 JUN 1817
+2 PLAC Schoeneck
+2 SOUR @SVSO21@
+1 FAMS @F971209@
+1 NOTE Fils de Jean-Baptiste, directeur de la verrerie de Schoeneck. Par sa grand-mère Reine Schmid, il descend de Samuel, comme son épouse.
+1 SOUR @SVSO21@
+0 @I971028@ INDI
+1 NAME Anne-Marie /RASPILLER/
+2 GIVN Anne-Marie
+2 SURN RASPILLER
+1 SEX F
+1 BIRT
+2 DATE 1811
+2 SOUR @SVSO21@
+1 DEAT
+2 DATE 1812
+2 SOUR @SVSO21@
+1 FAMC @F971209@
+2 STAT challenged
+1 SOUR @SVSO21@
+0 @I971029@ INDI
+1 NAME Joséphine /RASPILLER/
+2 GIVN Joséphine
+2 SURN RASPILLER
+1 SEX F
+1 BIRT
+2 DATE 1813
+2 SOUR @SVSO21@
+1 FAMC @F971209@
+2 STAT challenged
+1 SOUR @SVSO21@
+0 @I971030@ INDI
+1 NAME Élisabeth /RASPILLER/
+2 GIVN Élisabeth
+2 SURN RASPILLER
+1 SEX F
+1 BIRT
+2 DATE 1817
+2 SOUR @SVSO21@
+1 FAMC @F971209@
+2 STAT challenged
+1 SOUR @SVSO21@
+0 @I971036@ INDI
+1 NAME Marie /SCHMID/
+2 GIVN Marie
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1708
+2 SOUR @SDHM2@
+1 FAMC @F784@
+2 STAT challenged
+1 SOUR @SDHM2@
+0 @I971037@ INDI
+1 NAME Madeleine /SCHMID/
+2 GIVN Madeleine
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1713
+2 SOUR @SDHM2@
+1 FAMC @F784@
+2 STAT challenged
+1 SOUR @SDHM2@
+0 @I971038@ INDI
+1 NAME Laurent /SCHMID/
+2 GIVN Laurent
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1723
+2 SOUR @SDHM2@
+2 SOUR @SVSO4@
+1 DEAT
+2 DATE 1762
+2 SOUR @SDHM2@
+2 SOUR @SVSO4@
+1 FAMC @F784@
+2 STAT challenged
+1 NOTE Il achète avec Martin un cinquième de la verrerie en 1759.
+1 SOUR @SDHM2@
+1 SOUR @SVSO4@
+0 @I971039@ INDI
+1 NAME Thomas /SCHMID/
+2 GIVN Thomas
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1725
+2 SOUR @SDHM2@
+1 FAMC @F784@
+2 STAT challenged
+1 SOUR @SDHM2@
+0 @I971040@ INDI
+1 NAME Catherine /SCHMID/
+2 GIVN Catherine
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1734
+2 SOUR @SDHM2@
+1 DEAT
+2 DATE 1779
+2 SOUR @SDHM2@
+1 FAMC @F784@
+2 STAT challenged
+1 SOUR @SDHM2@
+0 @I971041@ INDI
+1 RESN privacy
+1 NAME Véronique /SCHMID/
+2 GIVN Véronique
+2 SURN SCHMID
+1 SEX F
+1 FAMC @F784@
+2 STAT challenged
+1 FAMS @F971210@
+1 NOTE Sœur de Martin et de Laurent selon Christian Schmitt.
+1 SOUR @SVSO19@
+1 SOUR @SVSO4@
+0 @I971042@ INDI
+1 RESN privacy
+1 NAME Gaspard /ROMBACH/
+2 GIVN Gaspard
+2 SURN ROMBACH
+1 SEX M
+1 OCCU Barbier et chirurgien, puis verrier
+2 SOUR @SVSO4@
+2 SOUR @SVSO19@
+1 FAMS @F971210@
+1 NOTE Copropriétaire de la verrerie. Il est déclaré insolvable le 13 mai 1769.
+1 SOUR @SVSO4@
+1 SOUR @SVSO19@
+0 @I971044@ INDI
+1 NAME Anne /SCHMID/
+2 GIVN Anne
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1684
+2 SOUR @SDHM2@
+1 FAMC @F1568@
+2 STAT challenged
+1 SOUR @SDHM2@
+0 @I971045@ INDI
+1 NAME Christian /SCHMID/
+2 GIVN Christian
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1688
+2 SOUR @SDHM2@
+1 FAMC @F1568@
+2 STAT challenged
+1 SOUR @SDHM2@
+0 @I971046@ INDI
+1 NAME Thomas /SCHMID/
+2 GIVN Thomas
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1689
+2 SOUR @SDHM2@
+1 FAMC @F1568@
+2 STAT challenged
+1 SOUR @SDHM2@
+0 @I971047@ INDI
+1 NAME Samuel /SCHMID/
+2 GIVN Samuel
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1693
+2 SOUR @SDHM2@
+1 FAMC @F1568@
+2 STAT challenged
+1 SOUR @SDHM2@
+0 @I971048@ INDI
+1 NAME Jacques /SCHMID/
+2 GIVN Jacques
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1697
+2 SOUR @SDHM2@
+1 FAMC @F1568@
+2 STAT challenged
+1 SOUR @SDHM2@
+0 @I971049@ INDI
+1 NAME Mathias /SCHMID/
+2 GIVN Mathias
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1654
+2 SOUR @SDHM3@
+1 DEAT
+2 DATE 1722
+2 SOUR @SDHM3@
+1 FAMC @F3136@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971050@ INDI
+1 NAME Agnès /SCHMID/
+2 GIVN Agnès
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1656
+2 SOUR @SDHM3@
+1 FAMC @F3136@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971051@ INDI
+1 NAME Samuel /SCHMID/
+2 GIVN Samuel
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1658
+2 SOUR @SDHM3@
+1 DEAT
+2 DATE 1733
+2 SOUR @SDHM3@
+1 FAMC @F3136@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971052@ INDI
+1 NAME Thomas /SCHMID/
+2 GIVN Thomas
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE ABT 1659
+2 SOUR @SDHM3@
+2 SOUR @SVSO21@
+1 DEAT
+2 DATE 1706
+2 SOUR @SDHM3@
+2 SOUR @SVSO21@
+1 FAMC @F3136@
+2 STAT challenged
+1 NOTE Par sa fille Reine, il est l’aïeul des Raspiller de Schoeneck.
+1 SOUR @SDHM3@
+1 SOUR @SVSO21@
+0 @I971053@ INDI
+1 NAME Catherine /SCHMID/
+2 GIVN Catherine
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1662
+2 SOUR @SDHM3@
+1 FAMC @F3136@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971054@ INDI
+1 NAME Andreas /SCHMID/
+2 GIVN Andreas
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1664
+2 SOUR @SDHM3@
+1 FAMC @F3136@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971055@ INDI
+1 NAME Michael /SCHMID/
+2 GIVN Michael
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1665
+2 SOUR @SDHM3@
+1 FAMC @F3136@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971056@ INDI
+1 NAME Eva /SCHMID/
+2 GIVN Eva
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1667
+2 SOUR @SDHM3@
+1 FAMC @F3136@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971057@ INDI
+1 NAME Ursula /SCHMID/
+2 GIVN Ursula
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1668
+2 SOUR @SDHM3@
+1 FAMC @F3136@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971058@ INDI
+1 RESN privacy
+1 NAME Elisabeth /LACHENMANN/
+2 GIVN Elisabeth
+2 SURN LACHENMANN
+1 SEX F
+1 FAMS @F971211@
+1 NOTE Première épouse de Samuel, originaire de la Forêt-Noire selon Alexander Roth. Les arbres écrivent aussi Lachmann et Bachmann.
+1 SOUR @SROT1@
+1 SOUR @SDHM3@
+0 @I971060@ INDI
+1 NAME Urs /SCHMID/
+2 GIVN Urs
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1636
+2 SOUR @SDHM3@
+1 DEAT
+2 DATE ABT 1680
+2 SOUR @SDHM3@
+1 FAMC @F971211@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971061@ INDI
+1 NAME Melchior /SCHMID/
+2 GIVN Melchior
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1639
+2 SOUR @SDHM3@
+1 DEAT
+2 DATE 1703
+2 SOUR @SDHM3@
+1 FAMC @F971211@
+2 STAT challenged
+1 FAMS @F971212@
+1 NOTE Maître verrier. Les arbres situent son décès à la verrerie de La Caborde, à Fessevillers, dans le Doubs.
+1 SOUR @SDHM3@
+0 @I971062@ INDI
+1 NAME Balthasar /SCHMID/
+2 GIVN Balthasar
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1640
+2 SOUR @SDHM3@
+1 DEAT
+2 DATE 1709
+2 SOUR @SDHM3@
+1 FAMC @F971211@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971063@ INDI
+1 NAME Ursula /SCHMID/
+2 GIVN Ursula
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1642
+2 SOUR @SDHM3@
+1 FAMC @F971211@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971064@ INDI
+1 NAME Verena /SCHMID/
+2 GIVN Verena
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1645
+2 SOUR @SDHM3@
+1 DEAT
+2 DATE 1664
+2 SOUR @SDHM3@
+1 FAMC @F971211@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971065@ INDI
+1 NAME Peter /SCHMID/
+2 GIVN Peter
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1646
+2 SOUR @SDHM3@
+1 FAMC @F971211@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971066@ INDI
+1 NAME Eva /SCHMID/
+2 GIVN Eva
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1648
+2 SOUR @SDHM3@
+1 FAMC @F971211@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971067@ INDI
+1 NAME Peter /SCHMID/
+2 GIVN Peter
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 1649
+2 SOUR @SDHM3@
+1 FAMC @F971211@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971068@ INDI
+1 NAME Elisabeth /SCHMID/
+2 GIVN Elisabeth
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 1651
+2 SOUR @SDHM3@
+1 FAMC @F971211@
+2 STAT challenged
+1 SOUR @SDHM3@
+0 @I971069@ INDI
+1 RESN privacy
+1 NAME Cunégonde /LEYEN/
+2 GIVN Cunégonde
+2 SURN LEYEN
+1 SEX F
+1 FAMS @F971212@
+1 SOUR @SLCT1@
+0 @I971071@ INDI
+1 NAME Peter /SCHMID/
+2 GIVN Peter
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE ABT 1605
+2 PLAC Gänsbrunnen, Suisse
+2 SOUR @SROT1@
+1 FAMC @F6272@
+2 STAT challenged
+1 NOTE En 1622, avec son oncle Heinrich Christen, il demande la libération de son père. Il épouse Maria Härin à Saint-Blaise le 17 septembre 1628.
+1 SOUR @SROT1@
+0 @I971072@ INDI
+1 NAME Margaretha /SCHMID/
+2 GIVN Margaretha
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE ABT 1606
+2 PLAC Gänsbrunnen, Suisse
+2 SOUR @SROT1@
+1 FAMC @F6272@
+2 STAT challenged
+1 FAMS @F971213@
+1 NOTE Alexander Roth n’exclut pas qu’elle soit la fille de Wolfgang.
+1 SOUR @SROT1@
+0 @I971073@ INDI
+1 RESN privacy
+1 NAME Michael /SIGWART/
+2 GIVN Michael
+2 SURN SIGWART
+1 SEX M
+1 OCCU Verrier
+2 SOUR @SROT1@
+1 FAMS @F971213@
+1 SOUR @SROT1@
+0 @I971074@ INDI
+1 NAME Anna /SCHMID/
+2 GIVN Anna
+2 SURN SCHMID
+1 SEX F
+1 BIRT
+2 DATE 24 JAN 1614
+2 PLAC Gänsbrunnen, Suisse
+2 SOUR @SROT1@
+1 FAMC @F6272@
+2 STAT challenged
+1 SOUR @SROT1@
+0 @I971075@ INDI
+1 NAME Urs /SCHMID/
+2 GIVN Urs
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 27 DEC 1616
+2 PLAC Gänsbrunnen, Suisse
+2 SOUR @SROT1@
+1 FAMC @F6272@
+2 STAT challenged
+1 SOUR @SROT1@
+0 @I971076@ INDI
+1 NAME Peter /SCHMID/
+2 GIVN Peter
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE 16 MAY 1625
+2 PLAC Saint-Blaise (Forêt-Noire)
+2 SOUR @SROT1@
+1 DEAT
+2 DATE 18 MAY 1625
+2 PLAC Saint-Blaise (Forêt-Noire)
+2 SOUR @SROT1@
+1 FAMC @F6272@
+2 STAT challenged
+1 NOTE Il vit deux jours.
+1 SOUR @SROT1@
+0 @I971078@ INDI
+1 NAME Simon /SCHMID/
+2 GIVN Simon
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE ABT 1565
+2 PLAC Gänsbrunnen, Suisse
+2 SOUR @SROT1@
+1 OCCU Verrier
+2 SOUR @SROT1@
+1 FAMC @F12544@
+2 STAT challenged
+1 NOTE Il est père à Saint-Blaise en 1607.
+1 SOUR @SROT1@
+0 @I971079@ INDI
+1 NAME Melchior /SCHMID/
+2 GIVN Melchior
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE ABT 1567
+2 PLAC Gänsbrunnen, Suisse
+2 SOUR @SROT1@
+1 DEAT
+2 DATE 28 FEB 1616
+2 PLAC Saint-Blaise (Forêt-Noire)
+2 SOUR @SROT1@
+1 OCCU Verrier
+2 SOUR @SROT1@
+1 FAMC @F12544@
+2 STAT challenged
+1 NOTE Mort à l’ancienne verrerie du Blasiwald.
+1 SOUR @SROT1@
+0 @I971080@ INDI
+1 NAME Wolfgang /SCHMID/
+2 GIVN Wolfgang
+2 SURN SCHMID
+1 SEX M
+1 BIRT
+2 DATE ABT 1572
+2 PLAC Gänsbrunnen, Suisse
+2 SOUR @SROT1@
+1 OCCU Maître verrier
+2 SOUR @SROT1@
+1 FAMC @F12544@
+2 STAT challenged
+1 NOTE Il signe avec Peter le contrat de 1622 à Saint-Blaise. Il est encore parrain en 1651.
+1 SOUR @SROT1@
+0 @I971081@ INDI
+1 RESN privacy
+1 NAME Ursula /SCHMID/
+2 GIVN Ursula
+2 SURN SCHMID
+1 SEX F
+1 FAMC @F12544@
+2 STAT challenged
+1 NOTE Marraine en 1616, elle est dite « de la Schafmatt ».
+1 SOUR @SROT1@
+0 @I971082@ INDI
+1 RESN privacy
+1 NAME Elisabeth /CHRISTEN/
+2 GIVN Elisabeth
+2 SURN CHRISTEN
+1 SEX F
+1 FAMC @F12545@
+2 STAT challenged
+1 FAMS @F971214@
+1 NOTE Anabaptiste. Peter l’aide à fuir en 1622. Elle est reprise et emprisonnée.
+1 SOUR @SROT1@
+0 @I971083@ INDI
+1 RESN privacy
+1 NAME Jakob /KOHLER/
+2 GIVN Jakob
+2 SURN KOHLER
+1 SEX M
+1 FAMS @F971214@
+1 NOTE Le curé le désigne comme anabaptiste en 1598.
+1 SOUR @SROT1@
+0 @I971084@ INDI
+1 RESN privacy
+1 NAME Heinrich /CHRISTEN/
+2 GIVN Heinrich
+2 SURN CHRISTEN
+1 SEX M
+1 FAMC @F12545@
+2 STAT challenged
+1 FAMS @F971215@
+1 NOTE Il plaide pour Peter devant le Conseil de Soleure en 1622.
+1 SOUR @SROT1@
+0 @I971085@ INDI
+1 RESN privacy
+1 NAME Claudine /BORDI/
+2 GIVN Claudine
+2 SURN BORDI
+1 SEX F
+1 FAMS @F971215@
+1 SOUR @SROT1@
+0 @I971088@ INDI
+1 NAME Joseph /SIEGWART/
+2 GIVN Joseph
+2 SURN SIEGWART
+1 SEX M
+1 BIRT
+2 DATE 1692
+2 SOUR @SSGW2@
+2 SOUR @SSGW1@
+2 SOUR @SDHS1@
+1 DEAT
+2 DATE 1783
+2 SOUR @SSGW2@
+2 SOUR @SSGW1@
+2 SOUR @SDHS1@
+1 OCCU Verrier
+2 SOUR @SSGW2@
+2 SOUR @SSGW1@
+2 SOUR @SDHS1@
+1 FAMC @F1569@
+2 STAT challenged
+1 NOTE En 1723, il quitte la Forêt-Noire avec ses deux frères pour ouvrir une verrerie dans l’Entlebuch, en Suisse.
+1 SOUR @SSGW2@
+1 SOUR @SSGW1@
+1 SOUR @SDHS1@
+0 @I971089@ INDI
+1 NAME Pierre /SIEGWART/
+2 GIVN Pierre
+2 SURN SIEGWART
+1 SEX M
+1 BIRT
+2 DATE 1695
+2 SOUR @SSGW2@
+2 SOUR @SSGW1@
+2 SOUR @SDHS1@
+1 OCCU Verrier
+2 SOUR @SSGW2@
+2 SOUR @SSGW1@
+2 SOUR @SDHS1@
+1 FAMC @F1569@
+2 STAT challenged
+1 NOTE En 1723, il quitte la Forêt-Noire avec ses deux frères pour ouvrir une verrerie dans l’Entlebuch, en Suisse.
+1 SOUR @SSGW2@
+1 SOUR @SSGW1@
+1 SOUR @SDHS1@
+0 @I971090@ INDI
+1 NAME Michel /SIEGWART/
+2 GIVN Michel
+2 SURN SIEGWART
+1 SEX M
+1 BIRT
+2 DATE 1697
+2 SOUR @SSGW2@
+2 SOUR @SSGW1@
+2 SOUR @SDHS1@
+1 OCCU Verrier
+2 SOUR @SSGW2@
+2 SOUR @SSGW1@
+2 SOUR @SDHS1@
+1 FAMC @F1569@
+2 STAT challenged
+1 NOTE En 1723, il quitte la Forêt-Noire avec ses deux frères pour ouvrir une verrerie dans l’Entlebuch, en Suisse.
+1 SOUR @SSGW2@
+1 SOUR @SSGW1@
+1 SOUR @SDHS1@
+0 @I971091@ INDI
+1 NAME Marie Anne /WALTER/
+2 GIVN Marie Anne
+2 SURN WALTER
+1 SEX F
+1 DEAT
+2 DATE 9 SEP 1815
+2 PLAC Verrerie-Sophie
+2 SOUR @SSMF1@
+1 FAMC @F199@
+1 FAMS @F971216@
+1 NOTE Le mariage de son fils Pierre nomme ses parents, avec les dates de décès de Jean Adam Walter et d’Élisabeth Schmitt.
+1 SOUR @SSMF1@
+0 @I971092@ INDI
+1 NAME André /WALTER/
+2 GIVN André
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE ABT 1790
+2 SOUR @SSMF1@
+1 FAMC @F199@
+2 STAT challenged
+1 NOTE Témoin au mariage de Pierre Marx en 1829. L’acte lui donne 39 ans et le dit oncle du marié.
+1 SOUR @SSMF1@
+0 @I971093@ INDI
+1 NAME Jean /MARX/
+2 GIVN Jean
+2 SURN MARX
+1 SEX M
+1 DEAT
+2 DATE 18 JAN 1823
+2 PLAC Verrerie-Sophie
+2 SOUR @SSMF1@
+1 FAMS @F971216@
+1 SOUR @SSMF1@
+0 @I971094@ INDI
+1 NAME Pierre /MARX/
+2 GIVN Pierre
+2 SURN MARX
+1 SEX M
+1 BIRT
+2 DATE 26 JUN 1807
+2 PLAC Verrerie-Sophie
+2 SOUR @SSMF1@
+1 FAMC @F971216@
+1 FAMS @F971217@
+1 NOTE Il débarque à New York en juin 1833 avec son épouse. La liste du navire écrit Marca.
+1 SOUR @SSMF1@
+0 @I971095@ INDI
+1 NAME Marie Madeleine /SCHMITT/
+2 GIVN Marie Madeleine
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 DATE 24 FEB 1808
+2 SOUR @SSMF1@
+1 FAMS @F971217@
+1 NOTE Fille de Pierre Schmitt et de Christine Becker. Trois de ses sœurs voyagent sur le même navire.
+1 SOUR @SSMF1@
+0 @I971096@ INDI
+1 NAME Joseph /MARX/
+2 GIVN Joseph
+2 SURN MARX
+1 SEX M
+1 BIRT
+2 DATE 13 MAR 1830
+2 SOUR @SSMF1@
+1 FAMC @F971217@
+1 SOUR @SSMF1@
+0 @I971097@ INDI
+1 NAME Christine /MARX/
+2 GIVN Christine
+2 SURN MARX
+1 SEX F
+1 BIRT
+2 DATE 29 JUN 1831
+2 SOUR @SSMF1@
+1 FAMC @F971217@
+1 SOUR @SSMF1@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -75419,6 +76829,140 @@
 2 NOTE Mariage à confirmer sur le registre. Vérifier le veuvage en 1693.
 1 SOUR @SPAU21@
 1 SOUR @SPAU22@
+0 @F971201@ FAM
+1 HUSB @I392@
+1 WIFE @I971002@
+1 CHIL @I971004@
+1 CHIL @I971005@
+1 CHIL @I971006@
+1 MARR
+2 DATE 11 MAR 1775
+2 SOUR @SVSO16@
+1 SOUR @SVSO16@
+0 @F971202@ FAM
+1 HUSB @I392@
+1 WIFE @I971003@
+1 MARR
+2 DATE 5 SEP 1786
+2 PLAC Folkling
+2 SOUR @SVSO16@
+1 SOUR @SVSO16@
+0 @F971203@ FAM
+1 HUSB @I971004@
+1 WIFE @I971007@
+1 MARR
+2 DATE 19 NOV 1811
+2 SOUR @SVSO16@
+1 SOUR @SVSO16@
+0 @F971204@ FAM
+1 HUSB @I971006@
+1 WIFE @I971008@
+1 MARR
+2 DATE 30 MAR 1807
+2 SOUR @SVSO16@
+1 SOUR @SVSO16@
+0 @F971205@ FAM
+1 HUSB @I784@
+1 WIFE @I971014@
+1 CHIL @I971015@
+1 CHIL @I971016@
+1 CHIL @I971017@
+1 CHIL @I971018@
+1 CHIL @I971019@
+1 CHIL @I971020@
+1 CHIL @I971021@
+1 CHIL @I971022@
+1 MARR
+2 DATE 28 MAY 1765
+2 PLAC Forbach
+2 SOUR @SDHM1@
+2 SOUR @SLVR1@
+2 SOUR @SLCT1@
+1 SOUR @SDHM1@
+1 SOUR @SLVR1@
+1 SOUR @SLCT1@
+0 @F971206@ FAM
+1 HUSB @I971019@
+1 WIFE @I971023@
+1 CHIL @I971024@
+1 SOUR @SVSO21@
+0 @F971207@ FAM
+1 HUSB @I971025@
+1 WIFE @I971020@
+1 MARR
+2 DATE 8 AUG 1802
+2 SOUR @SVSO21@
+1 SOUR @SVSO21@
+0 @F971208@ FAM
+1 HUSB @I971026@
+1 WIFE @I971021@
+1 SOUR @SVSO21@
+0 @F971209@ FAM
+1 HUSB @I971027@
+1 WIFE @I971022@
+1 CHIL @I971028@
+1 CHIL @I971029@
+1 CHIL @I971030@
+1 MARR
+2 DATE 8 NOV 1809
+2 PLAC Schoeneck
+2 SOUR @SVSO21@
+1 SOUR @SVSO21@
+0 @F971210@ FAM
+1 HUSB @I971042@
+1 WIFE @I971041@
+1 SOUR @SVSO19@
+0 @F971211@ FAM
+1 HUSB @I6272@
+1 WIFE @I971058@
+1 CHIL @I971060@
+1 CHIL @I971061@
+1 CHIL @I971062@
+1 CHIL @I971063@
+1 CHIL @I971064@
+1 CHIL @I971065@
+1 CHIL @I971066@
+1 CHIL @I971067@
+1 CHIL @I971068@
+1 MARR
+2 DATE ABT 1635
+2 SOUR @SROT1@
+1 SOUR @SROT1@
+0 @F971212@ FAM
+1 HUSB @I971061@
+1 WIFE @I971069@
+1 SOUR @SLCT1@
+0 @F971213@ FAM
+1 HUSB @I971073@
+1 WIFE @I971072@
+1 MARR
+2 DATE 3 JUN 1627
+2 PLAC Saint-Blaise (Forêt-Noire)
+2 SOUR @SROT1@
+1 SOUR @SROT1@
+0 @F971214@ FAM
+1 HUSB @I971083@
+1 WIFE @I971082@
+1 SOUR @SROT1@
+0 @F971215@ FAM
+1 HUSB @I971084@
+1 WIFE @I971085@
+1 SOUR @SROT1@
+0 @F971216@ FAM
+1 HUSB @I971093@
+1 WIFE @I971091@
+1 CHIL @I971094@
+1 SOUR @SSMF1@
+0 @F971217@ FAM
+1 HUSB @I971094@
+1 WIFE @I971095@
+1 CHIL @I971096@
+1 CHIL @I971097@
+1 MARR
+2 DATE 26 NOV 1829
+2 PLAC Forbach
+2 SOUR @SSMF1@
+1 SOUR @SSMF1@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -77731,6 +79275,7 @@
 1 SOUR @SSC30@
 1 SOUR @SSC31@
 1 SOUR @SSC32@
+1 SOUR @SSMF1@
 0 @F102@ FAM
 1 HUSB @I204@
 1 WIFE @I205@
@@ -78731,6 +80276,7 @@
 0 @F196@ FAM
 1 HUSB @I392@
 1 WIFE @I393@
+1 CHIL @I971009@
 1 CHIL @I196@
 1 SOUR @SSC33@
 1 SOUR @SVSO6@
@@ -78746,6 +80292,7 @@
 1 SOUR @SVSG18@
 1 SOUR @SGSU16@
 1 SOUR @SVSG21@
+1 SOUR @SDHM1@
 1 SOUR @SVSG22@
 0 @F197@ FAM
 1 HUSB @I394@
@@ -78771,12 +80318,15 @@
 0 @F199@ FAM
 1 HUSB @I398@
 1 WIFE @I399@
+1 CHIL @I971091@
+1 CHIL @I971092@
 1 CHIL @I199@
 1 SOUR @SSC30@
 1 SOUR @SSC31@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
+1 SOUR @SSMF1@
 1 SOUR @SSC32@
 0 @F205@ FAM
 1 HUSB @I410@
@@ -80132,6 +81682,8 @@
 1 SOUR @SFKG23@
 0 @F392@ FAM
 1 HUSB @I784@
+1 WIFE @I785@
+1 CHIL @I971001@
 1 CHIL @I392@
 1 SOUR @SVSO6@
 1 SOUR @SVSO1@
@@ -80143,6 +81695,11 @@
 1 SOUR @SVSG17@
 1 SOUR @SGSU16@
 1 SOUR @SVSG20@
+1 SOUR @SVSO17@
+1 SOUR @SVSO18@
+1 SOUR @SVSO19@
+1 SOUR @SDHM1@
+1 SOUR @SLCT1@
 0 @F410@ FAM
 1 HUSB @I820@
 1 WIFE @I821@
@@ -81608,6 +83165,21 @@
 1 SOUR @SFK52@
 1 SOUR @SFK76@
 1 SOUR @SFKG25@
+0 @F784@ FAM
+1 HUSB @I1568@
+1 WIFE @I1569@
+1 CHIL @I971036@
+1 CHIL @I971037@
+1 CHIL @I971038@
+1 CHIL @I971039@
+1 CHIL @I971040@
+1 CHIL @I971041@
+1 CHIL @I784@
+1 SOUR @SVSO17@
+1 SOUR @SVSO15@
+1 SOUR @SDHM2@
+1 SOUR @SLCT1@
+1 SOUR @SSGW1@
 0 @F822@ FAM
 1 HUSB @I1644@
 1 WIFE @I1645@
@@ -82911,6 +84483,29 @@
 1 CHIL @I1565@
 1 SOUR @SFKG25@
 1 SOUR @SFK76@
+0 @F1568@ FAM
+1 HUSB @I3136@
+1 WIFE @I3137@
+1 CHIL @I971044@
+1 CHIL @I971045@
+1 CHIL @I971046@
+1 CHIL @I971047@
+1 CHIL @I971048@
+1 CHIL @I1568@
+1 SOUR @SVSO17@
+1 SOUR @SDHM3@
+1 SOUR @SLCT1@
+0 @F1569@ FAM
+1 HUSB @I3138@
+1 WIFE @I3139@
+1 CHIL @I971088@
+1 CHIL @I971089@
+1 CHIL @I971090@
+1 CHIL @I1569@
+1 SOUR @SSGW2@
+1 SOUR @SSGW1@
+1 SOUR @SSGW3@
+1 SOUR @SDHS1@
 0 @F1644@ FAM
 1 HUSB @I3288@
 1 WIFE @I3289@
@@ -83759,6 +85354,29 @@
 1 CHIL @I3129@
 1 SOUR @SFK30@
 1 SOUR @SFK29@
+0 @F3136@ FAM
+1 HUSB @I6272@
+1 WIFE @I6273@
+1 CHIL @I971049@
+1 CHIL @I971050@
+1 CHIL @I971051@
+1 CHIL @I971052@
+1 CHIL @I971053@
+1 CHIL @I971054@
+1 CHIL @I971055@
+1 CHIL @I971056@
+1 CHIL @I971057@
+1 CHIL @I3136@
+1 SOUR @SROT1@
+1 SOUR @SVSO17@
+1 SOUR @SDHM3@
+1 SOUR @SLCT1@
+0 @F3138@ FAM
+1 HUSB @I6276@
+1 WIFE @I6277@
+1 CHIL @I3138@
+1 SOUR @SSGW1@
+1 SOUR @SSGW3@
 0 @F3290@ FAM
 1 HUSB @I6580@
 1 WIFE @I6581@
@@ -84167,6 +85785,25 @@
 1 SOUR @SRW25@
 1 SOUR @SRW23@
 1 SOUR @SRW26@
+0 @F6272@ FAM
+1 HUSB @I12544@
+1 WIFE @I12545@
+1 CHIL @I971071@
+1 CHIL @I971072@
+1 CHIL @I971074@
+1 CHIL @I971075@
+1 CHIL @I971076@
+1 CHIL @I6272@
+1 SOUR @SROT1@
+1 SOUR @SVSO17@
+1 SOUR @SDHS1@
+1 SOUR @SLCT1@
+0 @F6276@ FAM
+1 HUSB @I12552@
+1 WIFE @I12553@
+1 CHIL @I6276@
+1 SOUR @SSGW1@
+1 SOUR @SSGW3@
 0 @F6581@ FAM
 1 HUSB @I13162@
 1 WIFE @I13163@
@@ -84522,6 +86159,22 @@
 1 SOUR @SHB22710@
 1 SOUR @SHB11354@
 1 SOUR @SHB11355@
+0 @F12544@ FAM
+1 HUSB @I25088@
+1 WIFE @I25089@
+1 CHIL @I971078@
+1 CHIL @I971079@
+1 CHIL @I971080@
+1 CHIL @I971081@
+1 CHIL @I12544@
+1 SOUR @SROT1@
+1 SOUR @SVSO17@
+0 @F12545@ FAM
+1 HUSB @I25090@
+1 CHIL @I971082@
+1 CHIL @I971084@
+1 CHIL @I12545@
+1 SOUR @SROT1@
 0 @F13162@ FAM
 1 HUSB @I26324@
 1 WIFE @I26325@
@@ -101596,4 +103249,76 @@
 0 @SSRX10@ SOUR
 1 TITL Archion • Église protestante en Rhénanie, fonds de Völklingen, inventaire des registres
 1 NOTE https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/
+0 @SVSO17@ SOUR
+1 TITL Christian Schmitt • Les trois branches de la famille Schmid, tableau, d’après Walter Neutzling
+1 NOTE https://schmidverriers.e-monsite.com/medias/images/jpeg-les-trois-branches--1.jpg
+0 @SVSO18@ SOUR
+1 TITL Christian Schmitt • La guerre de la potasse, 1760 à 1762
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/la-guerre.html
+0 @SVSO19@ SOUR
+1 TITL Christian Schmitt • Nouvelles péripéties, l’amende de 1763 et la faillite de Gaspard Rombach
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/nouvelles-peripeties.html
+0 @SVSO20@ SOUR
+1 TITL Christian Schmitt • La Verrerie Sophie de 1718 à 1751
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/la.html
+0 @SVSO21@ SOUR
+1 TITL Christian Schmitt • Les Schmid à Schoeneck, la veuve et les enfants de Martin
+1 NOTE https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/les-schmid.html
+0 @SROT1@ SOUR
+1 TITL Alexander Roth • Am Ursprung der Glasmacherfamilien Rubischung, Schmid und Engel, Pressglas-Korrespondenz 2008-2, copie archivée (PDF)
+1 NOTE https://web.archive.org/web/20150930161335/http://www.pressglas-korrespondenz.de/aktuelles/pdf/pk-2008-2w-roth-glasmacher-schweiz.pdf
+0 @SDHS1@ SOUR
+1 TITL Dictionnaire historique de la Suisse • Verreries
+1 NOTE https://hls-dhs-dss.ch/fr/articles/014023/2024-08-28/
+0 @SDHM1@ SOUR
+1 TITL Geneanet • Henri Charles Dahlem, Martin Schmitt, 1727–1791, événements et enfants
+1 NOTE https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=1&p=martin
+0 @SDHM2@ SOUR
+1 TITL Geneanet • Henri Charles Dahlem, Melchior Schmitt, 1682–1762
+1 NOTE https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=7&p=melchior
+0 @SDHM3@ SOUR
+1 TITL Geneanet • Henri Charles Dahlem, Joseph Schmitt, 1660–1727, ses frères et sœurs
+1 NOTE https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=5&p=joseph
+0 @SLCT1@ SOUR
+1 TITL Geneanet • Martine Lecourt, Martin Schmid, ses parents et ses grands-parents
+1 NOTE https://gw.geneanet.org/martalec?lang=fr&n=schmid&oc=1&p=martin
+0 @SLVR1@ SOUR
+1 TITL Geneanet • lesverriers, Anne Marie Antoinette Delinot, 1742–1802
+1 NOTE https://gw.geneanet.org/lesverriers?lang=fr&n=delinot&p=anne+marie+antoinette
+0 @SSGW1@ SOUR
+1 TITL Geneanet • André René Siegwarth, Samuel Siegwart et ses enfants
+1 NOTE https://gw.geneanet.org/asiegwarth?lang=fr&n=siegwart&oc=2&p=samuel
+0 @SSGW2@ SOUR
+1 TITL Geneanet • André Six, Samuel Siegwart, copie du certificat du 24 avril 1723 d’après Heinz Horat
+1 NOTE https://gw.geneanet.org/oltasix?lang=fr&n=siegwart&p=samuel
+0 @SSGW3@ SOUR
+1 TITL Geneanet • François Binkert, Samuel Siegwart, enfants et parents
+1 NOTE https://gw.geneanet.org/frabink?lang=fr&n=siegwart&p=samuel
+0 @SSMF1@ SOUR
+1 TITL Smith Ancestry • Forbach, les familles parties en Amérique, Marx et Schmitt
+1 NOTE https://www.smithancestry.com/places/lorraine/forbach.htm
+0 @SICR1@ SOUR
+1 TITL Comité international de la Croix-Rouge • Prisonniers de la Première Guerre mondiale, fiche de Joseph « Crowoisier »
+1 NOTE https://grandeguerre.icrc.org/fr/File/Details/4323541/1/2/
+0 @SICR2@ SOUR
+1 TITL Comité international de la Croix-Rouge • Liste P 53898, prisonniers capturés en Flandre, deuxième ligne
+1 NOTE https://grandeguerre.icrc.org/fr/List/4323541/897/53898/
+0 @SICR3@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 1387 du 14 mars 1919, page 29572, régiment 425
+1 NOTE https://files.genealogy.net/verlustlisten/29572.jpeg
+0 @SGDM1@ SOUR
+1 TITL Le Messin • 17 août 1927, p. 3, l’arrestation de Woippy
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d5vn92d9h7zrs72w/p3
+0 @SGDM2@ SOUR
+1 TITL Le Messin • 20 août 1927, p. 1, la souscription pour la veuve
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dcw53h0zhn0zxp3d/p1
+0 @SGDM3@ SOUR
+1 TITL Le Lorrain • 31 décembre 1927, p. 5, l’arrestation de deux cambrioleurs
+1 NOTE https://kiosque.limedia.fr/ark:/79345/ddpg452rc1rbgx48/p5
+0 @SEVD1@ SOUR
+1 TITL Le Lorrain • 17 juin 1928, p. 3, la Médaille des Évadés du préposé des douanes de Thionville
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dw3szj19j79nq5cw/p3
+0 @SEVD2@ SOUR
+1 TITL Le Messin • 19 juin 1928, p. 2, le même avis
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dggmqd28x0hf4bhm/p2
 0 TRLR

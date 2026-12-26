@@ -808,6 +808,24 @@ Le 9 août 1921 naît René Crouvoisier à Carling, un an et un jour avant Germa
 
 Sources · [KTC20](https://deces.matchid.io/id/4em5Fz1qItR7) · [KTC21](https://deces.matchid.io/id/v6qq2VhVd5Hj) · [KTC17](https://deces.matchid.io/id/bWTz3Ybo3rzN) · [APD29](https://kiosque.limedia.fr/ark:/79345/d4dp7vs1n5pxdb0l/p2) · [APD30](https://kiosque.limedia.fr/ark:/79345/d4d42cf6w8xh5rct/p3) · [APD31](https://kiosque.limedia.fr/ark:/79345/dk9csldp69l50pq6/p2)
 
+### Capturé en Flandre
+
+À l’automne 1918, Joseph Crouvoisier sert dans l’armée allemande, comme la plupart des jeunes Lorrains de son âge. Il est soldat à la première compagnie de mitrailleuses du régiment n° 425. Les Français le font prisonnier. Leur liste dit « capturés dans les Flandres du 19 septembre au 15 novembre 1918 ». Joseph a 21 ou 22 ans. La Croix-Rouge écrit son nom Crowoisier, avec sa date de naissance, le 3 novembre 1896, et l’adresse de ses parents à Geistkirch, l’actuelle Juvelize. L’armée allemande l’annonce prisonnier le 14 mars 1919. Le camp et la date de son retour restent à trouver.
+
+Sources · [ICR1](https://grandeguerre.icrc.org/fr/File/Details/4323541/1/2/) · [ICR2](https://grandeguerre.icrc.org/fr/List/4323541/897/53898/) · [ICR3](https://files.genealogy.net/verlustlisten/29572.jpeg) · [CJ1](https://www.archives57.com/ark:/23948/1174970.1824429/dao/0/27)
+
+### Deux gendarmes derrière une porte vitrée
+
+Le 16 août 1927, un électricien, père de trois enfants, est tué à l’usine de Hagondange. Une heure plus tard, deux gendarmes de Metz, Crouvoisier et Schont, attendent le suspect chez lui à Woippy, cachés derrière la porte vitrée du couloir. L’homme entre avec un gourdin. Ils braquent leurs revolvers et il se rend. Le 20 août, les deux gendarmes donnent chacun dix francs pour la veuve. En décembre, Crouvoisier arrête encore deux cambrioleurs. Les journaux ne donnent pas son prénom. C’est très probablement Alphonse, le frère de Joseph, déjà gendarme à Metz en 1925.
+
+Sources · [GDM1](https://kiosque.limedia.fr/ark:/79345/d5vn92d9h7zrs72w/p3) · [GDM2](https://kiosque.limedia.fr/ark:/79345/dcw53h0zhn0zxp3d/p1) · [GDM3](https://kiosque.limedia.fr/ark:/79345/ddpg452rc1rbgx48/p5) · [CPR15](https://kiosque.limedia.fr/ark:/79345/dxc84vhjmsbmmkcb/p2) · [APC23](https://kiosque.limedia.fr/ark:/79345/d5x338c18ndx3p8t/p2)
+
+### La Médaille des Évadés
+
+En juin 1928, un préposé des douanes de Thionville, J.-J. Crouvoisier, reçoit la Médaille des Évadés, avec une citation à l’ordre du corps d’armée. Elle récompense les Alsaciens et les Lorrains qui ont fui l’armée ou le territoire allemands pour servir la France. Les initiales, le nom et la ville désignent très probablement Jules Joseph, né à Donnelay en 1890, qui serait le cousin germain de Joseph. Pendant la même guerre, l’un aurait donc été capturé sous l’uniforme allemand et l’autre aurait rejoint les Français. Jules Joseph mourra en déportation en 1943.
+
+Sources · [EVD1](https://kiosque.limedia.fr/ark:/79345/dw3szj19j79nq5cw/p3) · [EVD2](https://kiosque.limedia.fr/ark:/79345/dggmqd28x0hf4bhm/p2) · [APC19](https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=3367226) · [GHC40](https://gw.geneanet.org/hthomas?lang=en&n=crouvoisier&p=hippolyte)
+
 ## [La famille Hübsch à Riedseltz](https://racines.pieper.fr/#hubsch)
 
 Deux enfants portent le prénom d’Élisabeth. Les actes de 1886, 1897 et 1898 nomment les mêmes parents.
@@ -6822,6 +6840,82 @@ Sources · [MZ1](http://shpn.fr/histoire_pays_naborien/metzinger.html) · [MZ2](
 Pour retrouver les parents de Valentin, le meilleur repère est le mariage de Saint-Avold du 9 juin 1716. Trois généalogistes lui donnent pour père Jean Feibel et pour mère Marguerite Dourbecker. Tous relient le couple à la même petite-fille, Marguerite, née en 1723. Bernard Koeberlé signale aussi la forme Feipel. Jean-Pierre List cite précisément Koeberlé, de sorte que leur accord ne vaut pas deux témoignages indépendants. Reste à déchiffrer les noms des parents du marié dans le registre.
 
 Sources · [PRHF1](https://gw.geneanet.org/jplist?lang=fr&n=feibel&p=valentin) · [PRHF2](https://gw.geneanet.org/sichel57?lang=fr&n=feibel&p=valentin) · [PRHF3](https://gw.geneanet.org/koebern?lang=fr&n=feibel+feibel&p=valentin) · [PRHF4](https://gw.geneanet.org/koebern?lang=fr&n=dourbecker&p=marguerite) · [PRHF5](https://gw.geneanet.org/koebern?lang=fr&n=feibel+feibel&p=jean)
+
+## [Les verriers de la Forêt-Noire](https://racines.pieper.fr/#verriers)
+
+Un cordonnier exilé, une nuit en prison et trois siècles de verre, de la Suisse à Forbach.
+
+### Le cordonnier de la Schafmatt
+
+En 1560, le Conseil de Soleure, en Suisse, accueille deux paysans venus du canton de Berne, Hans Schmid et Melchior Bürkli. Chacun paie cinq livres. Ils sont anabaptistes. Ils refusent le baptême des petits enfants, et leur canton ne veut plus d’eux. Soleure les prévient. S’ils cachent d’autres anabaptistes, ils seront chassés. Hans s’installe sur la Schafmatt, au-dessus de Gänsbrunnen. Il cultive la terre et fabrique des souliers. En 1582, il est mort. L’historien Alexander Roth voit en lui le père de quatre verriers. Il précise qu’aucun document ne nomme ensemble le père et les fils.
+
+Sources · [ROT1](https://web.archive.org/web/20150930161335/http://www.pressglas-korrespondenz.de/aktuelles/pdf/pk-2008-2w-roth-glasmacher-schweiz.pdf) · [VSO17](https://schmidverriers.e-monsite.com/medias/images/jpeg-les-trois-branches--1.jpg)
+
+### Quatre orphelins à la verrerie
+
+À la mort de Hans, ses enfants sont mineurs et la ferme est vendue. La famille se loge dans une petite maison, à côté de la verrerie de Simon Hug. Simon, Melchior, Wolfgang et Peter y apprennent le métier l’un après l’autre. Pour travailler dans un canton catholique, ils abandonnent la foi de leur père. Plus tard, on les retrouve tous les quatre dans le registre de Saint-Blaise, en Forêt-Noire. Le Dictionnaire historique de la Suisse cite les Schmid parmi les grandes familles de verriers du pays.
+
+Sources · [ROT1](https://web.archive.org/web/20150930161335/http://www.pressglas-korrespondenz.de/aktuelles/pdf/pk-2008-2w-roth-glasmacher-schweiz.pdf) · [DHS1](https://hls-dhs-dss.ch/fr/articles/014023/2024-08-28/)
+
+### Peter rit au nez de l’officier
+
+En 1622, un officier vient arrêter Elisabeth Christen, la belle-sœur anabaptiste de Peter Schmid. Elle s’est enfuie, et c’est Peter qui l’a prévenue. Il rit au nez de l’officier. Soleure l’enferme dans sa tour. Son fils et son beau-frère Heinrich viennent demander sa grâce. On le relâche, mais il doit payer cent florins, une très grosse somme, et ramener la fugitive. Il part plutôt pour la Forêt-Noire. Le 3 juillet, avec son frère Wolfgang, il jure fidélité à l’abbaye de Saint-Blaise. Le contrat de leur verrerie commence le 18 septembre.
+
+Sources · [ROT1](https://web.archive.org/web/20150930161335/http://www.pressglas-korrespondenz.de/aktuelles/pdf/pk-2008-2w-roth-glasmacher-schweiz.pdf)
+
+### Les vingt enfants de Samuel
+
+Samuel, fils de Peter, naît à Gänsbrunnen vers 1611 et grandit en Forêt-Noire. Il épouse Elisabeth Lachenmann vers 1635, puis Anna Weber à Gündelwangen en janvier 1654. L’arbre d’Henri Charles Dahlem lui donne neuf enfants du premier mariage et onze du second. L’un des aînés, Melchior, part fonder un foyer de verriers dans le Doubs. Un des plus jeunes, Joseph, naît à Grünwald le 6 juin 1660. C’est de lui que descendraient les Schmitt de Forbach.
+
+Sources · [ROT1](https://web.archive.org/web/20150930161335/http://www.pressglas-korrespondenz.de/aktuelles/pdf/pk-2008-2w-roth-glasmacher-schweiz.pdf) · [DHM3](https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=5&p=joseph) · [VSO17](https://schmidverriers.e-monsite.com/medias/images/jpeg-les-trois-branches--1.jpg) · [LCT1](https://gw.geneanet.org/martalec?lang=fr&n=schmid&oc=1&p=martin)
+
+### De Grünwald à Bubenbach
+
+Entre Samuel et Martin, il y a deux générations. Joseph épouse Maria Ebin vers 1682. Leur fils Melchior naît le 23 décembre de cette année-là et se marie avec Madeleine Siegwart. Martin serait né le 10 novembre 1727 au Knobelwald. Quatre arbres en ligne donnent la même suite, mais ils la tiennent sans doute tous du même tableau, celui de Christian Schmitt. Les baptêmes de Forêt-Noire restent à lire. Le fils de Martin complique encore la recherche, car il écrit en 1800 que son père venait de Bräunlingen.
+
+Sources · [VSO17](https://schmidverriers.e-monsite.com/medias/images/jpeg-les-trois-branches--1.jpg) · [DHM2](https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=7&p=melchior) · [DHM3](https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=5&p=joseph) · [LCT1](https://gw.geneanet.org/martalec?lang=fr&n=schmid&oc=1&p=martin) · [VSO12](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/le-lieutenant.html) · [GSU16](https://www.ebfr.de/erzdioezese-freiburg/erzbischoefliches-ordinariat/stabsstelle-archive-bibliotheken-schriftgutverwaltung/erzb-archiv/familienforschung/)
+
+### Trois frères partent pour l’Entlebuch
+
+Le 24 avril 1723, l’abbaye de Saint-Blaise signe un certificat pour trois frères, Joseph, Pierre et Michel Siegwart. Il dit que leurs parents, le maître verrier Samuel et Anna Schmid, sont mariés, et qu’eux-mêmes sont honnêtes. À la fin août, ils prennent la route avec leurs familles et leur matériel. Ils ouvrent une verrerie dans l’Entlebuch, au-dessus de Lucerne. Leurs descendants s’installeront ensuite à Hergiswil. Madeleine, la mère de Martin Schmid, serait leur sœur. Les arbres Siegwart la font mourir à Bubenbach en 1760.
+
+Sources · [SGW2](https://gw.geneanet.org/oltasix?lang=fr&n=siegwart&p=samuel) · [SGW1](https://gw.geneanet.org/asiegwarth?lang=fr&n=siegwart&oc=2&p=samuel) · [SGW3](https://gw.geneanet.org/frabink?lang=fr&n=siegwart&p=samuel) · [DHS1](https://hls-dhs-dss.ch/fr/articles/014023/2024-08-28/) · [DHM2](https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=7&p=melchior)
+
+### Six mille livres pour une verrerie
+
+Le 27 juillet 1759, quatre verriers de Bubenbach sont chez maître Roth, notaire à Sarreguemines. Ils achètent la verrerie fondée près de Forbach en 1718 par le comte de Stralenheim, qui lui avait donné le prénom de sa femme, Sophie. Le prix est de 6 000 livres de Lorraine. Martin Schmid prend deux cinquièmes. Son frère Laurent, Philippe Schertzinger et Gaspard Rombach en prennent un chacun. À Bubenbach, Martin tenait aussi l’auberge de l’Aigle. Un certain Michael Steiner la reprend en 1760.
+
+Sources · [VSO4](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/l.html) · [VSO20](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/la.html) · [DHM1](https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=1&p=martin)
+
+### La guerre de la potasse
+
+Pour fondre le verre, il faut de la potasse, que l’on tire des cendres de bois. Or des marchands étrangers ramassent les cendres dans les villages autour de Forbach. Le 27 juin 1760, Martin et ses associés s’en plaignent au Conseil du roi Stanislas. Le roi interdit d’emporter les cendres. Les marchands les transforment alors en potasse sur place, et le quintal passe de 16 à 32 livres. Il faut deux autres plaintes. Le 24 septembre 1762, les verriers obtiennent enfin le marché pour eux seuls dans tout le comté.
+
+Sources · [VSO18](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/la-guerre.html) · [DHM1](https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=1&p=martin)
+
+### Vingt francs pour un juron
+
+Le 19 janvier 1763, le maire Paul Horneck passe chez Martin Schmid. Il doit réunir des chevaux pour l’équipage d’un officier suisse logé à Forbach. Martin s’emporte. Les verriers sont dispensés de corvée, il ne donnera aucune bête, et le maire n’est qu’un « jean-foutre ». Il le poursuit même jusqu’à la maison de Gaspard Rombach. Il est condamné à vingt francs d’amende. Rombach, barbier devenu verrier et mari de sa sœur Véronique, finit plus mal. Deux mauvaises récoltes le ruinent. En mai 1769, on saisit ses biens.
+
+Sources · [VSO19](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/nouvelles-peripeties.html) · [DHM1](https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=1&p=martin)
+
+### Antoinette et ses huit enfants
+
+Gertrud Koerner meurt à Verrerie-Sophie le 16 mars 1765. Le 28 mai, Martin épouse Antoinette Délinot. Il a 37 ans, elle en a 22. En janvier 1770, le couple perd deux petites filles en deux semaines. Les naissances suivantes montrent une famille qui se déplace, à Holtzheim, dans l’Eifel, puis à Echternach. Martin meurt à Utscheid, dans l’Eifel, le 10 juin 1791. Antoinette revient près de Forbach avec ses enfants, à Schoeneck. Sa fille Suzanne y épouse Antoine Raspiller, le fils du directeur de la verrerie.
+
+Sources · [VSO15](https://schmidverriers.e-monsite.com/medias/images/les-enfants-de-martin-schmid.jpg) · [VSO21](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/les-schmid.html) · [DHM1](https://gw.geneanet.org/dahlem?lang=fr&n=schmitt&oc=1&p=martin) · [LVR1](https://gw.geneanet.org/lesverriers?lang=fr&n=delinot&p=anne+marie+antoinette)
+
+### Le moulin d’Eugène à Merlebach
+
+Eugène, le fils de Martin et de Gertrud, ne devient pas verrier. Le 11 mars 1775, il épouse Françoise Muller. L’année suivante, ils achètent un moulin à Merlebach, là où ses descendants descendront à la mine. Ils ont trois fils. En 1786, il se remarie à Folkling avec Marguerite André, qui meurt en janvier 1796. Son troisième mariage, avec Marguerite Schmitt, le 12 juillet 1797, donne Charles, l’ancêtre du cordonnier et du forgeron de Stiring, puis Angélique. On le surnomme l’Équinet.
+
+Sources · [VSO16](https://schmidverriers.e-monsite.com/medias/images/eugene-schmid-et-ses-descendants.jpg) · [VSO1](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/eugene.html) · [SC33](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/311)
+
+### Quatre sœurs sur le Mersey
+
+Louise Walter avait une sœur, Marie Anne. Son fils Pierre Marx naît à Verrerie-Sophie le 26 juin 1807 et se marie à Forbach le 26 novembre 1829 avec Marie Madeleine Schmitt. L’acte nomme les grands-parents Walter, avec les mêmes dates de décès que dans l’arbre. Un oncle du marié, André Walter, est témoin. Le 11 juin 1833, le Mersey arrive à New York. Pierre est à bord avec sa femme, et trois sœurs de celle-ci font la traversée avec eux. Au port, on écrit son nom Marca.
+
+Sources · [SMF1](https://www.smithancestry.com/places/lorraine/forbach.htm) · [SC31](https://www.archives57.com/ark:/23948/1447012.1822547/dao/0/63) · [SC32](https://www.archives57.com/ark:/23948/1447012.1822547/dao/0/167)
 
 ## [La ville en étoile](https://racines.pieper.fr/#sarrelouis)
 

@@ -117,7 +117,7 @@ death_refs.update({2838:['VH12'],2832:['VH10'],2840:['VH11']})
 for n in (180,181,360,361,362,363,*range(720,728),*range(1444,1456)):
     refs=[k for k in ppl[n]['sources'] if k.startswith('WX')]
     birth_refs[n]=death_refs[n]=refs
-birth_refs[784]=death_refs[784]=['VSO6']
+birth_refs[784]=death_refs[784]=['VSO15','DHM1']
 marriage_refs.update({90:['WX1','WX3','WX9','WX14'],180:['WX4','WX25'],181:['WX16','WX17'],360:['WX27','WX28'],362:['WX18','WX19'],363:['WX20','WX21']})
 for n in (356,357,712,713,714,715,1428,1429):
     birth_refs[n]=death_refs[n]=[k for k in ppl[n]['sources'] if k.startswith('RW')]
@@ -466,7 +466,7 @@ uncertain_parentage = {
     57,114,115,228,229,231,462,463,924,926,927,1854,1855,
     *prh_doubt, 5,7,12,13,51,56,72,90,102,103,179,180,181,192,204,205,206,207,
     356,357,358,359,360,361,362,363,384,392,411,412,413,415,713,714,716,717,
-    722,723,724,725,726,727,823,824,1432,1455,1542,1648,2910,2911,4229,5029,
+    722,723,724,725,726,727,823,824,1432,1455,1648,2910,2911,4229,5029,
     # De Schwarzenholz aux familles de Herchenbach et de Bietschied
     25,822,1644,1645,1646,1647,3290,6581,13162,13163,26324,26326,52652,
     # Branches de Juvelize, Moncourt et Ancy
@@ -640,6 +640,8 @@ for n in sorted(ppl):
     if n in (173,346,347):event('BAPM',{173:'7 DEC 1777',346:'23 NOV 1747',347:'21 MAY 1752'}[n],'Völklingen (Sarre)',['SF40'])
     if n==711:event('BAPM','MAR 1707','Ormersviller',['VH15'])
     if n==1419:event('BURI','23 DEC 1737','Volmunster',['VH14'])
+    falck={774: 'FK40', 776: 'FK34', 777: 'FK36', 782: 'FK37', 783: 'FK39', 1542: 'TE29', 1548: 'FK25', 1549: 'FK26'}
+    if n in falck:event('BAPM',datefr(p['baptism']),'Falck',[falck[n]])
     if n in (337,674):event('BAPM',datefr(p['baptism']),p['baptismPlace'],['SFK158'])
     if n in (34,68,69,139):event('BAPM',datefr(p['baptism']),p['baptismPlace'],[{34:'P15',68:'MEG2',69:'MEG3',139:'MEG4'}[n]])
     if n==204:
@@ -687,6 +689,13 @@ for n in sorted(ppl):
     if n==206:occupation('Cordonnier',['SW6','SW3'])
     if n==412:occupation('Tailleur',['SW12','SW13'])
     if n==207:event('BURI','2 JAN 1849','Schwarzenholz (Sarre)',['SW15'])
+    if n==14:
+        raw('1 EVEN')
+        raw('2 TYPE Prisonnier de guerre des Français')
+        raw('2 DATE FROM 19 SEP 1918 TO 15 NOV 1918')
+        raw('2 PLAC Flandre')
+        text_line(2,'NOTE','La période est celle de toute la liste des prisonniers. Soldat allemand, 1re compagnie de mitrailleuses du régiment d’infanterie n° 425. Les papiers français écrivent régiment 45, sans doute par oubli d’un chiffre.')
+        cite(['ICR1','ICR2','ICR3'],2)
     if n==10:
         raw('1 EVEN')
         raw('2 TYPE Cité dans une liste de pertes de l’armée allemande')
@@ -1839,7 +1848,7 @@ assert '2 DATE 9 SEP 1897' in records['@I10@'] and '2 SOUR @SDU4@' in records['@
 for child in (43,192,384,716):
     assert '2 STAT challenged' in records[f'@I{child}@']
 for ch in (177,354,355,708,709,710,711,1421):assert '2 STAT challenged' not in records[f'@I{ch}@']
-assert '2 STAT challenged' in records['@I1542@']
+assert '2 STAT challenged' not in records['@I1542@']
 assert '1 CHIL @I930022@' in records['@F930002@']
 assert '1 WIFE @I930023@' not in records['@F930008@']
 for child in (691,692,1391):

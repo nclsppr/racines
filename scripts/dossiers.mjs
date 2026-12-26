@@ -90,6 +90,15 @@ for (const [anchor,ref] of Object.entries({claudiusmuller:'MEG7',deuxbommersbach
 assert.equal(people[1115].father,people[1057].father);
 assert.match(letters[50],/Sulzbach.*1\. September 1821/);
 assert.match(letters[51],/B 03\. 04\.3/);
+// Les verriers de la Forêt-Noire et les trois récits Crouvoisier du 26 décembre 2026.
+for (const [anchor,ref] of Object.entries({"hansschmid": "ROT1", "quatrefreres": "ROT1", "peterschmid": "ROT1", "samuelschmid": "ROT1", "grunwald1660": "VSO17", "entlebuch": "SGW2", "achat1759": "VSO4", "potasse": "VSO18", "amende1763": "VSO19", "antoinette": "VSO15", "mariageseugene": "VSO16", "mersey1833": "SMF1", "flandre1918": "ICR1", "woippy1927": "GDM1", "evade1928": "EVD1"})){
+  const [key,index]=passagesDirects[anchor];
+  assert(dossiers[key].sections[index][2].includes(ref),anchor);
+  assert(dossiers[key].paths.some(([,rows])=>rows.some(([n])=>n===index)),anchor);
+}
+assert.equal(dossiers.verriers.sections.length,12);
+assert.equal(people[392].mother,785);
+assert.equal(people[25088].death,'BEF 1583');
 const numbers = new Set(requests.map(r=>r[0]));
 assert.equal(numbers.size, requests.length);
 assert.equal(numbers.size, letters.length);

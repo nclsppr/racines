@@ -7,7 +7,9 @@ const e=s=>glue(String(s??'')).replace(/[<>&"']/g,x=>({'<':'&lt;','>':'&gt;','&'
 // Age at death, exact when both days are known and rounded otherwise. The baptism stands in for a missing birth.
 function ageAtDeath(p){
  const read=s=>!yr(s)||/^(avant|après|entre)/.test(s)?null:{y:+yr(s),m:months.findIndex(t=>s.includes(t)),d:+(s.match(/(\d{1,2})(?:er)? \p{L}/u)?.[1]||0),near:s.startsWith('vers')};
- const a=read(p.born||p.baptism),b=read(p.died||p.burial);
+ // A full baptism date is closer to the truth than a birth known only by its year.
+ const start=p.baptism&&(!p.born||p.born===yr(p.baptism))?p.baptism:p.born;
+ const a=read(start),b=read(p.died||p.burial);
  if(!a||!b||b.y<a.y||b.y-a.y>112)return '';
  const exact=a.d&&b.d&&!a.near&&!b.near,count=(n,word)=>n+' '+word+(n>1&&word!=='mois'?'s':'');
  if(!exact)return b.y>a.y?'environ '+count(b.y-a.y,'an'):a.near||b.near?'':'moins d’un an';
