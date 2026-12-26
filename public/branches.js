@@ -1075,6 +1075,7 @@ dossiers.sarre={
   ['Deux Philippe à distinguer',[[118,'Les décès de 1974 et de 1994'],[119,'La famille de Jean-Marc et de Franck']]],
   ['Les Wucher de Metz et Bouzonville',[[99,'Valérie et Marianne'],[100,'Le souvenir de 2012'],[101,'Alain à Nancy'],[102,'Valérie et François']]],
   ['Les Cavallini de Modène',[[45,'Trois mariages à Freyming'],[46,'De Modène à la Côte d’Azur'],[47,'Iris, en décembre 1934']]],
+  ['De Nikolaus à Christian',[[132,'Deux paroisses en 1821'],[133,'Trois tables décennales'],[134,'Le foyer n° 0577']]],
   ['Les Breyer aux Pays-Bas',[[128,'Morgenster'],[129,'La signature de Christian'],[130,'Les deux pompes'],[131,'Les enfants du foyer']]],
   ['De la Sarre au Warndt',[[122,'Le décès de Joséphine'],[123,'Le village'],[124,'La messe à la mine'],[125,'Les livres de Sulzbach'],[126,'Les registres de Holz'],[127,'Peter Josef']]],
   ['De Maria Langenfeld à ses grands-parents',[[48,'Les deux entrées de 1852'],[49,'Les deux foyers de Nikolaus'],[50,'Bernardi ou Bernardy'],[51,'La famille de Katharina'],[52,'Les Peter Heck'],[65,'Les trois actes recherchés'],[53,'De Neipel à Lindscheid']]],
@@ -1226,7 +1227,10 @@ dossiers.sarre={
  ["Une naissance à cinq heures du matin", "Le 27 février 1907, à cinq heures du matin, Josephina Maria vient au monde au n° 183 à Morgenster, dans la commune néerlandaise de Heerlen. Son père Christian, mineur de 48 ans, se présente à l’état civil le jour même. L’acte donne le nom de son épouse, Josephine Sabine Trunzler, sans profession. C’est le couple que le curé de Hamborn avait inscrit dix ans plus tôt au baptême de Wilhelm, le futur père d’Yvette. Le 4 mars, le Limburger koerier annonce à son tour la naissance à Morgenster.", ["MGS0", "MGS6", "MGS2", "MGS3", "NL1", "DU4"]],
  ["Trois mineurs au bas de la page", "Sur la première page de la vue 127, en haut à gauche, le secrétaire a écrit Breijer. Tout en bas de l’acte n° 70, le père signe Christian Breyer. Les deux témoins, Jozef Hendrik Janssen et Karl Conrad, sont mineurs comme lui. Les trois hommes habitent Heerlen. L’acte ne précise ni leur employeur ni un éventuel lien de parenté.", ["MGS0", "MGS6", "NL1", "BR29"]],
  ["Les deux pompes du quartier", "À Morgenster, les maisons allaient par deux. Sous les toits de tuiles rouges, les pièces se répartissaient sur deux niveaux. Pour aller chercher de l’eau, on se retrouvait à l’une des deux pompes de la cité. Le plan de 1919 situe le quartier au-delà de la ligne de chemin de fer de Sittard, près de la mine Oranje-Nassau I. Une vue aérienne montre encore les rangées de maisons. En juin 1962, un photographe a saisi leur démolition. On ignore laquelle portait le n° 183 en 1907.", ["MGS10", "MGS15", "MGS8", "MGS9", "MGS12", "MGS13", "MGS16", "MGS0"]],
- ["Guillaume a-t-il vécu à Heerlen ?", "Guillaume avait neuf ans à la naissance de sa sœur. Le registre ne nomme que les parents et le nouveau-né. Les familles de la cité déménageaient souvent. Des 24 ménages de novembre 1905, treize étaient encore là un an après, et six en novembre 1907. Pour retrouver les autres enfants, le répertoire des chefs de famille de Heerlen entre 1862 et 1910 donne une piste. La feuille de ménage de Christian, à rechercher sous Breijer et Breyer, pourrait nous dire qui est arrivé et qui est reparti avec lui.", ["MGS18", "MGS19", "MGS11", "MGS0", "DU4"]]
+ ["Guillaume a-t-il vécu à Heerlen ?", "Guillaume avait neuf ans à la naissance de sa sœur. Le registre ne nomme que les parents et le nouveau-né. Les familles de la cité déménageaient souvent. Des 24 ménages de novembre 1905, treize étaient encore là un an après, et six en novembre 1907. Pour retrouver les autres enfants, le répertoire des chefs de famille de Heerlen entre 1862 et 1910 donne une piste. La feuille de ménage de Christian, à rechercher sous Breijer et Breyer, pourrait nous dire qui est arrivé et qui est reparti avec lui.", ["MGS18", "MGS19", "MGS11", "MGS0", "DU4"]],
+ ["Deux paroisses pour une seule année", "Où chercher le baptême de Nikolaus Breyer ? En 1821, Sulzbach passe de la paroisse catholique de Saint-Ingbert à celle de Saint-Jean de Sarrebruck. Le répertoire ne dit pas à quel moment. Pour une naissance présumée le 1ᵉʳ septembre, il faut donc vérifier les deux paroisses, si la famille était catholique. Le registre de Saint-Joseph à Saint-Ingbert couvre les baptêmes de 1810 à 1829. Son catalogue est visible, la page du baptême reste à trouver.", ["DSB1", "DSB2", "BVL0", "LGF1"]],
+ ["Trois tables entre Sulzbach et Holz", "La première table, DezTab 50, couvre à Dudweiler les années 1813 à 1822. À Heusweiler, la cote DezTab 67 permet de vérifier en 1852 le mariage proposé de Nikolaus Breyer et Maria Langenfeld. Le volume suivant, DezTab 68, réunit les deux communes de 1853 à 1862. La naissance de Christian à Holz en octobre 1858 pourrait ainsi se lire dans le même volume que celles de frères et sœurs établis à Sulzbach. L’inventaire donne les cotes, sans les noms des enfants.", ["DSB4", "DSB5", "DSB3", "BVL0", "LGF1", "LGF2"]],
+ ["Le premier foyer de Martin Breyer", "Une piste de Heusweiler mène à Martin Breyer et à Johanetta Sieffert, dont le nom s’écrit aussi Seiffert. Un correspondant qui cite le foyer n° 0577 du livre de Heusweiler et le livre de Hassel donne le décès de Johanetta près de Saint-Ingbert le 26 février 1815. Si le relevé est exact, elle ne peut être la mère de Nikolaus, dont on cherche la naissance en 1821. Une éventuelle parenté avec Martin reste à établir.", ["DSB6", "DSB1", "LGF1"]]
  ]};
 
 dossiers.moyeuvre={
@@ -1265,6 +1269,9 @@ dossiers.parentsrose={
   ['Du pays de Bade à la Moselle',[[22,'Les quatre recherches autour de Berghaupten'],[57,'Döttelbach et Mitteltal'],[53,'Vérifier le lieu'],[23,'La mine dans la vallée de la Kinzig']]],
   ['Une famille Wüssler à Berghaupten',[[33,'Anna en 1882'],[34,'Les parents et grands-parents'],[35,'Les autres enfants'],[98,'Theresia en 1869'],[99,'Les 80 ans du charron'],[36,'Bruder et Brüderle'],[54,'Maria Anna Zopf'],[64,'Deux épouses aux mêmes prénoms'],[65,'Les parents de la mariée'],[66,'Les parents de Carl'],[67,'Le frère aîné possible'],[55,'La succession de Karl']]],
   ['Les parrains et marraines de Berghaupten',[[70,'Karl et Karolina'],[71,'Josef, parrain en 1841'],[72,'La piste Kranz'],[151,'Magdalena en septembre 1831'],[73,'La marraine de Theresia'],[81,'Deux Franziska en 1844'],[77,'Le décès de Katharina en 1831']]],
+  ['Les deux arbres de Berghaupten',[[172,'La famille de Georg'],[173,'La famille d’Anna'],[182,'Les bans'],[183,'Trois contrats']]],
+  ['Les sœurs de Georg',[[174,'Theresia'],[175,'Serafine et Valentin'],[176,'Louise'],[181,'Deux anniversaires']]],
+  ['Les Vollmer et les Bruder',[[177,'Deux Franz Xaver'],[178,'Le premier mariage de 1853'],[179,'Otto'],[180,'Les Bruder d’Amérique']]],
   ['Franziska Walter et les Vollmer',[[164,'La marraine de Franziska'],[165,'Les cerises'],[166,'La ferme'],[167,'Marie Bruder'],[168,'Le notariat'],[169,'L’arrivée en Moselle']]],
   ['Des familles voisines de Berghaupten',[[159,'Deux veuvages'],[160,'Deux Josef'],[161,'Les héritiers'],[162,'Le veuf de l’Oberthal'],[163,'Les chemins de la mine']]],
   ['Les deux filles de Peterstal',[[170,'Février 1816'],[171,'Comparer les âges']]],
@@ -1463,7 +1470,19 @@ dossiers.parentsrose={
  ["Le contrat et la succession à Gengenbach", "En février 1905, le tribunal annonce que Georg Walter et Anna Wußler ont choisi la communauté universelle. En 1956, le décès de Franziska soulève une autre question. En l’absence de son fils, qui a été appelé à hériter ? Le fonds G 652/1 du notariat de Gengenbach couvre la période de 1862 à 1979. Son inventaire ne descend pas au nom des familles. Un contrat ou un dossier de succession pourrait préciser le domicile des intéressés ou nommer des parents de Lorraine, si ces pièces ont été conservées.", ["VOG18", "VOG17", "BLB16", "BLB17", "RWG7", "VOG0", "VOG14"]],
  ["Quand les Walter sont-ils arrivés en Moselle ?", "Le métier de Georg oriente la recherche vers les dossiers de la préfecture sur la main-d’œuvre étrangère de 1919 à 1931, sous la cote 310 M 50. Deux autres dossiers concernent l’examen des étrangers de 1918 à 1920, puis les cartes d’identité de 1920 à 1927. À Merlebach, les registres communaux des arrivées et les déclarations de résidence pourraient donner le précédent domicile de la famille. Il reste à vérifier quelles années ont été conservées. Ces inventaires ne permettent encore de conclure ni à la présence des Walter sur une liste ni à leur nationalité.", ["VOG5", "VOG4", "VOG6", "VOG7", "BLB17"]],
  ["À quatre heures du matin, en février 1816", "Le 17 février 1816, au n° 18 du registre de Peterstal, le curé note deux heures. A. Maria Armbruster est née à quatre heures du matin et a été baptisée à dix heures. Comme en mai 1812, les parents sont Johann Armbruster et Christina Boschert. Le parrain est de nouveau Matthias Müller et la marraine A. Maria, épouse de Joseph Müller. L’ordre des prénoms a changé entre les deux filles, Maria Anna pour la première et Anna Maria pour la seconde dans les relevés.", ["APR2", "APR3", "APR9", "APR1", "PTR11", "PTR10", "PTR1"]],
- ["Deux baptêmes, deux mariages et quatre âges", "En février 1831, la fiancée d’Andreas Wüßler est dite âgée de 22 ans. Les petites filles de Peterstal en auraient alors 18 et 14. En janvier 1839, l’épouse de Jakob Späth déclare 24 ans. L’aînée en aurait eu 26 et la cadette allait en avoir 23. Le mariage de 1839 nomme le père Johannes et laisse un blanc pour la mère. Aucun décès évident de ces deux enfants ne ressort des tables de Peterstal de 1815 à 1818. La période de 1812 à 1814 pour l’aînée reste à vérifier. On ne peut encore attribuer un baptême à chacune des épouses.", ["AWZ43", "APR8", "BGE4", "APR1", "APR2", "APR4", "APR5", "APR6", "APR7"]]
+ ["Deux baptêmes, deux mariages et quatre âges", "En février 1831, la fiancée d’Andreas Wüßler est dite âgée de 22 ans. Les petites filles de Peterstal en auraient alors 18 et 14. En janvier 1839, l’épouse de Jakob Späth déclare 24 ans. L’aînée en aurait eu 26 et la cadette allait en avoir 23. Le mariage de 1839 nomme le père Johannes et laisse un blanc pour la mère. Aucun décès évident de ces deux enfants ne ressort des tables de Peterstal de 1815 à 1818. La période de 1812 à 1814 pour l’aînée reste à vérifier. On ne peut encore attribuer un baptême à chacune des épouses.", ["AWZ43", "APR8", "BGE4", "APR1", "APR2", "APR4", "APR5", "APR6", "APR7"]],
+ ["La famille du Georg né en 1869", "À Berghaupten, les baptêmes de trois enfants donnent les mêmes parents, Johann Walter et Theresia Späth. Les deux aînées ont pour marraine leur tante Franziska Späth. Quand Georg naît en 1869, c’est un Georg Walter qui le porte sur les fonts. Le mari de la tante porte ce nom. Deux autres filles apparaissent ensuite dans les relevés. Leurs actes restent à lire. Pour relier cette famille à Lucien, il faut encore vérifier si ce petit Georg est le père de Rose.", ["BGW1", "VWL1", "RWG7", "VWL5", "BGW2", "BGW3", "BLB16", "BLB1", "WUS2"]],
+ ["Les quatre générations de la piste Wüßler", "En 1882, l’index de Berghaupten signale Anna chez Joseph Wüßler et Theresia Brüderle. Le mariage de ce couple, le 19 août 1867, conduit d’un côté aux fermes de Schwärzenbach et de Mittelbach, de l’autre aux journaliers de Berghaupten. On peut ainsi remonter jusqu’à quatre couples d’arrière-grands-parents, avec deux filiations encore incertaines du côté de Carl Brüderle et de Maria Anna Zopf. L’identité de cette enfant avec l’épouse de Georg Walter reste à démontrer.", ["BAW2", "BAW1", "BAW12", "BAW13", "BAW15", "BAW16", "BGE4", "AWZ1", "AWZ7", "AWZ29", "WUS2", "BLB16"]],
+ ["La petite Theresia du 20 juillet 1859", "En mars, Johann Walter épouse Theresia Späth à Berghaupten. Quatre mois plus tard, le 20 juillet, une petite Theresia naît chez eux. Le lendemain à trois heures de l’après-midi, sa tante et son oncle par alliance, Franziska Späth et Georg Walter, sont marraine et parrain. L’enfant porte le prénom de sa mère. Une autre Theresia Walter vit déjà dans la famille. C’est la sœur de Johann, née en août 1841, qui deviendra la mère de Sebastian en 1863.", ["VWL1", "GWB14", "BGW2", "BGW3", "BWJ3", "RWG9", "RWG7"]],
+ ["Serafine et l’affûteur de scies", "Le 9 mars 1954, le Kinzig-Bote annonce que Serafine Lehmann, née Walter à Berghaupten, fêtera le lendemain ses 80 ans. Elle habite au n° 28 des Brückenhäuser à Gengenbach. Le 8 octobre 1899, elle a épousé Valentin Lehmann, affûteur de scies. Leur fils est marié dans la ville. La recherche aux noms des époux et des parents de Georg retrouve ce mariage. Celle des baptêmes fait apparaître une Seraphina en 1874. Ces deux indices font de Serafine une sœur probable de Georg, dix ans et huit mois après Franziska.", ["VWL8", "VWL9", "VWL4", "VWL6", "VWL2", "VWL5", "RWG7"]],
+ ["Une autre Louise chez les Walter", "Dans les relevés où l’on retrouve Theresia, Franziska, Georg et Seraphina, une Louise apparaît en 1880 avec les noms de Johann Walter et de Theresia Späth. Il reste à trouver sa paroisse et son acte. L’année suffit déjà à la distinguer de la Louise de la génération suivante, mariée en Lorraine en 1928, dont on cherche le lien avec Rose.", ["VWL7", "VWL5", "VWL1", "RWG7", "BGW1", "WUS2"]],
+ ["Franz Xaver, le père et le fils", "Le récit des 90 ans de Franziska appelle son mari et son fils Franz. L’index du mariage de 1886 donne au mari un second prénom, Xaver, et une année de naissance, 1854. Le 5 octobre 1954, le journal publie le décès de la cultivatrice Marie née Bruder. Il la dit veuve de Franz Xaver Vollmer. D’après le faire-part, Marie est la belle-fille de Franziska. Le père et le fils portaient donc vraisemblablement les deux mêmes prénoms. Cela explique la difficulté à attribuer les offices au nom de la famille Franz Xaver Vollmer.", ["VWL10", "VWL11", "VOG14", "VOG15", "VOG0", "VWL19", "VWL3", "VWL28", "VWL29"]],
+ ["Le premier mariage de 1853 à Gengenbach", "À la page 435, le 10 janvier 1853, le curé inscrit Johann Paul Vollmer. Pour connaître le nom de la mariée, il faut tourner la page. En haut de la suivante, on lit Anna Maria Suhm. Le 8 octobre 1854, chez Paul Vollmer et Anna Maria Suhm, naît un garçon prénommé Franciscus Xaverius. Au mariage de Franziska Walter en 1886, les recherches avec ces deux noms de parents retrouvent Franz Xaver, né précisément en 1854. Il manque encore l’acte de mariage complet pour attribuer avec certitude ce baptême au mari de Franziska.", ["VWL32", "VWL33", "VWL34", "VWL37", "VWL20", "VWL21", "VWL36", "VWL35", "VWL19"]],
+ ["À six heures trois quarts, une messe pour Otto", "À trois reprises, en mars 1953 puis en mars 1954, la paroisse de Gengenbach annonce une messe du mardi à six heures trois quarts pour un soldat porté disparu, Otto Vollmer. En septembre 1954, sa mère Marie meurt. Le faire-part indique que son fils est porté disparu en Russie. Les annonces ne précisent ni le jour de sa disparition ni ce qu’il est devenu. Pour chercher des nouvelles de la famille en mars 1956, au décès de sa grand-mère, la bibliothèque de Karlsruhe conserve le Kinzig-Bote sur microfilm sous la cote Ze 045 00 MR.", ["VWL12", "VWL13", "VWL14", "VOG15", "VOG14", "RWG7", "VWL18"]],
+ ["Les Bruder de Gengenbach et d’Amérique", "À six semaines d’intervalle, les journaux de Gengenbach annoncent deux deuils chez les Bruder. Franziska Bruder, célibataire, meurt le 18 août 1954 à 63 ans. Dans le faire-part, Marie Vollmer née Bruder figure auprès des Bruder du pays et de trois familles d’Amérique, celles de Bernhard, Albert et Franz. Marie meurt le 28 septembre. En juin 1955, une même messe est annoncée pour les deux femmes. Elles étaient peut-être sœurs. Franziska Bruder est à distinguer de Franziska Walter, la belle-mère de Marie, qui leur survit.", ["VWL15", "VWL16", "VWL17", "VOG15", "RWG7"]],
+ ["Deux anniversaires à un mois d’intervalle", "En 1943, le journal d’Offenburg annonce deux fois les 80 ans de Franziska Vollmer née Walter. Le numéro de juin les place au 8 juin et celui de juillet au 8 juillet. Les deux articles donnent le n° 8 de la Brückenhäuserstraße. Le choix du jour et du mois vient du baptême de 1863, que confirment les notices de 1950. Une autre femme du même nom de famille, Johanna Vollmer, est signalée au n° 8 en septembre 1950. L’adresse seule ne dit pas si elles étaient parentes.", ["VWL23", "VWL24", "VWL25", "VWL26", "RWG7", "VWL27"]],
+ ["Où trouver les noms des quatre parents ?", "Le contrat passé le 16 février 1905 indique que Georg est mineur à Berghaupten. Le mariage civil a pu être célébré ailleurs. Deux documents sont alors précieux, le répertoire des bans de la commune de résidence et les pièces jointes au dossier. Le modèle de certificat publié en 1899 montre ce que l’on peut espérer y lire. Pour chacun des fiancés, il prévoit le lieu et la date de naissance, le nom du père et le nom de naissance de la mère. Les noms imprimés sur ce modèle sont ceux d’un exemple. La conservation des pièces de Georg et Anna à Berghaupten reste à vérifier.", ["KGB7", "KGB8", "KGB6", "KGB4", "KGB5", "BLB16", "BLB17"]],
+ ["Trois ménages Walter dans le même registre", "Le tribunal de Gengenbach publie trois avis à quelques mois d’intervalle pour des Walter de Berghaupten. Au premier volume, la page 201 concerne le cultivateur Josef et Karoline née Bürkle. La page 219 nomme le mineur Georg et Anna née Wußler. La page 242 concerne Johann, cultivateur, et une autre Anna, née Vetter. Les dates des contrats sont respectivement le 25 août 1904, le 16 février 1905 et le 28 juin 1905. Pour poursuivre dans la presse locale de 1905, le microfilm de l’Ortenauer Bote est coté Ze 104 00 MR à Karlsruhe.", ["KGB1", "BLB16", "BLB17", "KGB2", "KGB3"]]
  ]};
 
 dossiers.riedseltz={
@@ -2639,6 +2658,21 @@ const passagesDirects={
   signaturebreyer:['sarre',129],
   pompesmorgenster:['sarre',130],
   foyerheerlen:['sarre',131],
+  arbregeorg:['parentsrose',172],
+  arbreanna:['parentsrose',173],
+  theresiawalter:['parentsrose',174],
+  serafinelehmann:['parentsrose',175],
+  louise1880:['parentsrose',176],
+  deuxvollmer:['parentsrose',177],
+  paulvollmer:['parentsrose',178],
+  ottoporteabsent:['parentsrose',179],
+  bruderamerique:['parentsrose',180],
+  deuxanniversaires:['parentsrose',181],
+  bansgeorg:['parentsrose',182],
+  troiscontrats:['parentsrose',183],
+  paroisse1821:['sarre',132],
+  tablesbreyer:['sarre',133],
+  johanetta:['sarre',134],
   nocesparis:['crouvoisier',8],
   genin:['crouvoisier',9],
   saline:['crouvoisier',10],
@@ -2911,11 +2945,53 @@ function lowerKinzig(kind){
   </figure>`;
 }
 // Familles locales étudiées à part. Les boutons ouvrent des relevés et jamais une fiche d’ascendant de Rose.
+const kinzigChildren={
+  autreswussler:[969352,969353,969354,969355,969356,969357,969358,969359,969360,969361],
+  filleulswussler:[969370,969371,969372,969373,969374,969350,969375,969376,969377,969378,969379,969380,969381],
+  fratriespath:[969336,969337,969338,969339,969318,969341,969343]
+};
+function kinzigName(id,label){
+  const person=relatives[id];
+  return `<button type="button" class="under kinzig-person" data-relative="${id}" aria-label="${e(nameOf(person))}${person.born?' · '+e(person.born):''}">${e(label||nameOf(person))} ${ic('next')}</button>`;
+}
+function kinzigLine(id){
+  // Les deux arbres s’ouvrent sur une personne de Bade. On ne remonte jamais
+  // de la fiche de Rose par un lien d’identité encore incertain.
+  const georg=id===969303;
+  const levels=georg?[
+    [[969303]],[[969006,969300]],
+    [[969004,969005],[969318,969319]],
+    [[969311,969312],[969314,969315],[969320,969321],[969322,969323]]
+  ]:[
+    [[969359]],[[969350,969351]],
+    [[969362,969363],[969400,969401]],
+    [[969364,969365],[969368,969369],[969402,969403],[969406,969407]]
+  ];
+  const labels=['','Ses parents','Ses grands-parents','Ses arrière-grands-parents'];
+  return `<figure class="local-tree kinzig-index">
+    <figcaption><strong>${georg?'Georg Walter · 1869':'Anna Wüssler · 1882'}</strong>
+    <span>Les filiations à vérifier sont indiquées sous chaque couple.</span></figcaption>
+    <button class="btn" data-center="${id}">${ic('center')} Centrer l’arbre sur ${e(relatives[id].given)}</button>
+    ${levels.map((pairs,gen)=>gen?`<div class="kinzig-rank">
+      <h4>${labels[gen]}</h4>
+      ${pairs.map((pair,i)=>{
+        const child=levels[gen-1].flat()[i], uncertain=disputed.has(child);
+        return `<div class="kinzig-couple">
+          ${gen>1?`<span>${e('Parents '+ofName(nameOf(relatives[child])))}</span>`:''}
+          ${pair.map(n=>kinzigName(n)).join('')}
+          ${uncertain?'<small>Filiation à vérifier</small>':''}
+        </div>`;
+      }).join('')}
+    </div>`:'').join('')}
+    <small>${georg?'Le lien avec le mineur de Merlebach reste à établir.':'L’index ne suffit pas à identifier l’épouse de Georg.'}</small>
+  </figure>`;
+}
 function kinzigGenerations(){
-  const family=(name,origin,parents)=>{
+  const family=(name,origin,parents,section)=>{
     const link=([title,n,hint])=>`<button data-dossier="parentsrose" data-section="${n}">${e(title)}<small>${e(hint)}</small></button>`;
     return `<details class="kinzig-line">
       <summary>${e(name)}</summary>
+      <button class="kinzig-open" data-dossier="parentsrose" data-section="${section}">Parcourir les quatre générations ${ic('next')}</button>
       ${link(origin)}
       ${parents.map(([parent,grandparents])=>`<div class="kinzig-path">
         ${link(parent)}
@@ -2932,7 +3008,7 @@ function kinzigGenerations(){
       [['Magnus Späth',61,'Dispense de parenté en 1828'],['Michael Späth et Theresia Suhm',69,'Parents de Magnus']],
       [['Theresia Suhm',62,'Morte en 1864'],['Michael Suhm et Magdalena Bayer',104,'Parents de Theresia · lecture du nom à vérifier']]
     ]]
-  ])+family('Anna Wüssler · 1882',['Anna Wüssler dans les relevés',33,'Baptême à vérifier à Berghaupten'],[
+  ],172)+family('Anna Wüssler · 1882',['Anna Wüssler dans les relevés',33,'Baptême à vérifier à Berghaupten'],[
     [['Son père selon l’index, Joseph Wüßler',34,'Né le 22 octobre 1841 à Schwärzenbach'],[
       [['Andreas Wüßler',44,'Cultivateur à Schwärzenbach'],['Benedikt Wüßler et Anna Maria Späth',47,'Parents d’Andreas']],
       [['Maria Anna Armbruster',45,'Mariée en 1831'],['Johannes Armbruster et Christina Boschert',115,'Parents de Maria Anna']]
@@ -2941,7 +3017,7 @@ function kinzigGenerations(){
       [['Carl Brüderle',64,'Veuf en 1832'],['Josef Brüderle et Maria Anna Zapf',66,'Nom de la mère à vérifier']],
       [['Maria Anna Zopf',65,'Mariée en 1832'],['Josef Zapf et Katharina Kranz',77,'Parents probables de Maria Anna']]
     ]]
-  ]);
+  ],173);
 }
 
 
@@ -2960,6 +3036,10 @@ function roseLineage(){
     <a class="rose-proof" href="${e(S.L9.url)}" target="_blank" rel="noopener noreferrer">Lire la filiation de Lucien, extrait A02 ${ic('external')}</a>
     <button class="under walter-1905" data-dossier="parentsrose" data-section="92">Le contrat de Georg et Anna en 1905 ${ic('next')}</button>
     <div class="rose-trails"><b>Deux pistes en Forêt-Noire</b><small>Déplier quatre générations à Berghaupten. Le lien de ces familles avec Rose reste à établir.</small>
+      <div class="rose-pair kinzig-pair">
+        <button data-dossier="parentsrose" data-section="172">Foyer Walter<small>Georg · 1869</small></button>
+        <button data-dossier="parentsrose" data-section="173">Foyer Wüssler<small>Anna · 1882</small></button>
+      </div>
       ${kinzigGenerations()}
     </div>
   </figure>`;
@@ -2976,8 +3056,8 @@ function spathFamily(){
   ];
   return `<figure class="local-tree walter-news wussler-births">
    <figcaption><strong>Michael Späth et Theresia Suhm</strong><span>Haigerach · Leurs enfants dans l’ordre des actes retrouvés</span></figcaption>
-   <ol>${children.map(([year,name,event,ref,label,idx])=>`<li>
-    <b>${year}</b><div><strong>${name}</strong><span>${event}</span>
+   <ol>${children.map(([year,name,event,ref,label,idx],i)=>`<li>
+    <b>${year}</b><div>${kinzigName(kinzigChildren.fratriespath[i],name)}<span>${event}</span>
     <a target="_blank" rel="noopener noreferrer" aria-label="${label} de ${name} Späth en ${year}" href="${e(S[ref].url)}">${label} ${ic('external')}</a>
     ${dossierLink('parentsrose','Lire le récit de '+name,idx)}</div>
    </li>`).join('')}</ol>
@@ -2999,8 +3079,8 @@ function annaSiblings(){
   ];
   return `<figure class="local-tree walter-news wussler-births">
    <figcaption><strong>Joseph Wüßler et Theresia Brüderle</strong><span>Les enfants qui leur sont attribués à Berghaupten</span></figcaption>
-   <ol>${children.map(([year,name,ref,label='Relevé',idx])=>`<li>
-    <b>${year}</b><div><strong>${name}</strong><br>
+   <ol>${children.map(([year,name,ref,label='Relevé',idx],i)=>`<li>
+    <b>${year}</b><div>${kinzigName(kinzigChildren.autreswussler[i],name)}<br>
     <a target="_blank" rel="noopener noreferrer" aria-label="${label} de ${name} Wüßler ${year}" href="${e(S[ref].url)}">${label} ${ic('external')}</a>
     ${idx?dossierLink('parentsrose','Lire son histoire',idx):''}</div>
    </li>`).join('')}</ol>
@@ -3093,8 +3173,8 @@ function wusslerBirths(){
   ];
   return `<figure class="local-tree walter-news wussler-births">
    <figcaption><strong>Treize naissances à Schwärzenbach</strong><span>Enfants d’Andreas Wüßler et Maria Anna Armbruster, relevés dans les registres de Gengenbach</span></figcaption>
-   <ol>${children.map(([year,name,day,ref,num])=>`<li>
-    <b>${year}</b><div><strong>${name}</strong><span>${day} ${year}</span>
+   <ol>${children.map(([year,name,day,ref,num],i)=>`<li>
+    <b>${year}</b><div>${kinzigName(kinzigChildren.filleulswussler[i],name)}<span>${day} ${year}</span>
     <a target="_blank" rel="noopener noreferrer" aria-label="Ouvrir l’acte de ${name} Wüßler en ${year}" href="${e(S[ref].url)}">${num?'Acte n° '+num:'Page 600'} ${ic('external')}</a>
     ${stories[year]?dossierLink('parentsrose','Lire son histoire',stories[year]):''}</div>
    </li>`).join('')}</ol>
@@ -3601,6 +3681,23 @@ function dossier(key,section) {
        ${key==='sarre'&&i===128?dossierLink(key,'La signature de Christian',129):''}
        ${key==='sarre'&&[128,129].includes(i)?dossierLink(key,'Les maisons de la cité',130):''}
        ${key==='sarre'&&[128,130].includes(i)?dossierLink(key,'Guillaume à Heerlen ?',131):''}
+       ${key==='parentsrose'&&i===172?kinzigLine(969303)+dossierLink(key,'La famille d’Anna',173)+dossierLink(key,'La première fille du couple',174)+dossierLink(key,'Les deux Georg',31):''}
+       ${key==='parentsrose'&&i===173?kinzigLine(969359)+dossierLink(key,'La famille de Georg',172)+dossierLink(key,'Les dix enfants du couple',35)+dossierLink(key,'Treize naissances à Schwärzenbach',108):''}
+       ${key==='parentsrose'&&[31,37,50,82,127,164,174,175,176].includes(i)?dossierLink(key,'Les quatre générations de Georg',172):''}
+       ${key==='parentsrose'&&[33,34,35,44,54,64,108,135,170].includes(i)?dossierLink(key,'Les quatre générations d’Anna',173):''}
+       ${key==='parentsrose'&&[32,39,164].includes(i)?dossierLink(key,'Theresia, née en juillet 1859',174):''}
+       ${key==='parentsrose'&&[164,167,174,176].includes(i)?dossierLink(key,'Serafine et Valentin Lehmann',175):''}
+       ${key==='parentsrose'&&[175,172].includes(i)?dossierLink(key,'Une Louise en 1880',176):''}
+       ${key==='parentsrose'&&[166,167,178,179].includes(i)?dossierLink(key,'Deux Franz Xaver Vollmer',177):''}
+       ${key==='parentsrose'&&i===177?dossierLink(key,'Vollmer et Suhm en 1853',178)+dossierLink(key,'Otto, le petit-fils disparu',179):''}
+       ${key==='parentsrose'&&[166,167].includes(i)?dossierLink(key,'Otto, soldat disparu',179):''}
+       ${key==='parentsrose'&&[167,179].includes(i)?dossierLink(key,'Les Bruder et l’Amérique',180):''}
+       ${key==='parentsrose'&&[164,165].includes(i)?dossierLink(key,'Les 80 ans de Franziska',181):''}
+       ${key==='parentsrose'&&[0,92,113,168,172,173,183].includes(i)?dossierLink(key,'Les bans du mariage de 1905',182):''}
+       ${key==='parentsrose'&&[92,113,182].includes(i)?dossierLink(key,'Trois contrats Walter',183):''}
+       ${key==='sarre'&&[121,125,133,134].includes(i)?dossierLink(key,'Deux paroisses en 1821',132):''}
+       ${key==='sarre'&&[121,126,132].includes(i)?dossierLink(key,'Les tables de Dudweiler et Heusweiler',133):''}
+       ${key==='sarre'&&[132,133].includes(i)?dossierLink(key,'Le foyer de Martin Breyer',134):''}
        ${key==='fratries'&&i===0?dossierLink('journaux','La naissance de Lucien dans le journal',0):''}
        ${key==='fratries'&&i===2?dossierLink('journaux','Émile René dans la presse',1):''}
        ${key==='fratries'&&i===7?dossierLink('journaux','La restauration à Forbach',45):''}

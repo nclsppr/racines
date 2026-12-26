@@ -120,6 +120,14 @@ Dans [le baptême de Theresia en 1868](https://www.landesarchiv-bw.de/plink/?f=5
 
 À Mittelbach, [le décès n° 95 de Johannes Armbruster](https://www.landesarchiv-bw.de/plink/?f=5-482262-457), veuf de 70 ans le 29 mai 1850, correspond au nom et au hameau du mari de Christina Boschert. L’acte ne nomme ni sa femme ni ses parents. Le rattachement exige donc une autre pièce.
 
+### Deux familles de Berghaupten à parcourir sur quatre générations
+
+Les branches de [Georg né en 1869](https://racines.pieper.fr/#arbregeorg) et d’[Anna signalée en 1882](https://racines.pieper.fr/#arbreanna) ont chacune leurs propres fiches. Les liens entre la Moselle et ces deux personnes sont des hypothèses d’identité. Les exports les distinguent des filiations documentées. Dans l’éventail, les hachures indiquent aussi les liens encore incertains à l’intérieur des familles.
+
+- Côté Walter, le [baptême de Theresia en 1859](https://www.landesarchiv-bw.de/plink/?f=5-482250-92) réunit les sœurs Späth et leurs époux. Le registre et la presse permettent de suivre les enfants de Johann et de Theresia, puis les Vollmer.
+- Côté Wüßler, le [mariage de 1867](https://www.landesarchiv-bw.de/plink/?f=5-482250-351) relie Joseph à Schwärzenbach et Maria Theresia aux Brüderle de Berghaupten. Anna figure dans les relevés. Son acte de naissance reste à consulter.
+- Pour 1905, viser aussi le répertoire des bans et les pièces annexes de Berghaupten. Le [modèle de certificat F 1 de 1899](https://upload.wikimedia.org/wikipedia/commons/6/67/Deutsches_Reichsgesetzblatt_1899_015_263.jpg) montre les renseignements à chercher. Rien ne garantit que ces annexes aient été conservées.
+
 ### Franziska Walter et les Vollmer de Gengenbach
 
 L’[acte du 8 juillet 1863](https://www.landesarchiv-bw.de/plink/?f=5-482250-199) et [celui du 27 avril 1869](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) donnent les mêmes parents à Franziska et Georg. Leur père Johann Walter est journalier. Leur mère est Theresia Späth. Il faut encore identifier ce Georg avec le mineur de Merlebach pour rattacher cette fratrie à Rose.

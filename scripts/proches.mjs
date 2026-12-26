@@ -155,6 +155,40 @@ assert(kinship.get(960362).get(968202).possible);
 assert(kinship.get(902121).get(17).possible);
 // Le parrain de Bernhard n’est pas assimilé à un père.
 assert(kinship.get(13).get(969006).possible);
+for(const [id,who,parents] of [[969303,26,[969006,969300]],[969359,27,[969350,969351]]]){
+ assert.equal(kinship.get(who).get(id).role,'Identité');
+ assert(kinship.get(who).get(id).possible&&kinship.get(id).get(who).possible);
+ assert(!P[who].father&&!P[who].mother);
+ assert.deepEqual(parentsOf(id),parents);
+ assert.deepEqual(levels(id,parentsOf).map(row=>row.length),[2,4,8]);
+ const chart=kinzigLine(id);
+ assert(chart.includes('data-center="'+id+'"'));
+ const targets=[...chart.matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1]));
+ assert.deepEqual(targets,levels(id,parentsOf).flat().map(([n])=>n));
+ assert(!chart.includes('data-id='));
+ assert(kinWarning(familyTrail.get(id)).includes('Rose'));
+ assert(bondOf(id).includes('pourrait concerner'));
+}
+for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969424)){
+ assert(familyTrail.get(id).possible,'Lien à Rose à vérifier pour '+id);
+ assert([...Object.values(kinSections),...Object.values(kinzigChildren)].some(ids=>ids.includes(id)),'Récit à relier pour '+id);
+}
+assert.equal(kinship.get(969302).get(969301).possible,false);
+assert.equal(kinship.get(969302).get(969304).possible,true);
+assert(kinship.get(969400).get(969413).possible);
+assert(!kinship.get(969400).get(969401).possible);
+assert.equal(relatives[969301].baptism,'21 juillet 1859');
+assert.equal(relatives[969378].baptism,'4 mars 1850');
+assert.equal(relatives[969378].born,'');
+assert.equal(relatives[969309].died,'');
+assert.equal(childrenOf(969362).length,13);
+assert.equal(childrenOf(969350).length,10);
+assert.equal(childrenOf(969006).length,5);
+assert.equal(childrenOf(969320).length,7);
+assert.equal(childrenOf(969004).length,6);
+assert.equal((wusslerBirths().match(/data-relative=/g)||[]).length,13);
+assert.equal((annaSiblings().match(/data-relative=/g)||[]).length,10);
+assert.equal((spathFamily().match(/data-relative=/g)||[]).length,7);
 assert.deepEqual([...households.get(969001)[0].adults],[969000]);
 assert.equal(kinship.get(969002).get(969001).role,'Fratrie');
 assert.equal(relatives[969001].baptism,'14 septembre 1847');

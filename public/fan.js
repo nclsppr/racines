@@ -216,8 +216,9 @@ function drawFan(){
    else if(i===1)label=`<g class="word" transform="translate(${pos(m,(r+R)/2)})rotate(${90-m})" fill="#a3b6c8"><text y="${f(4)}" font-size="${f(phone?11:13)}">${j?'Mère':'Père'} ?</text></g>`;
    else if(par&&i<=5)label=`<g class="word" transform="translate(${pos(m,(r+R)/2)})" stroke="#7f97ab" stroke-width="1.6" fill="none"><path d="M-6 0H6M0 -6V6"/></g>`;
    if(!top){const [x,y]=couple(id);if(i===rings&&(x||y))more=hairs(id,i,[a,b,R],u,phone);else if(P[id]&&!(x&&y))deco+=bud(id,x||y?x?1:0:2,x||y?x?[span[i+1][2*j][1],b]:[a,span[i+1][2*j+1][0]]:[a,b],R,u,phone,!i&&!x&&!y)}
-   const act=!missing?link(id)+(sosa?' data-sosa="'+sosa+'"':'')+` aria-label="${e(spoken(id))}"`:par&&P[par]?`data-gap="${par}" data-sex="${j%2}" aria-label="Parent à identifier de ${e(nameOf(P[par]))}"`:'';
-   code+=`<g ${act?'class="sector" role="button" tabindex="0" '+act:''}><path data-w="${i},${j}" d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="${i>6?.8:2}"/>${p&&P[id]&&uncertain(p)?`<path data-w="${i},${j}" d="${d}" fill="url(#hatch)" pointer-events="none" ${(p.walter||p.leydinger)&&i?'stroke="#fff" stroke-dasharray="3 4" stroke-width="2"':''}/>`:''}${more}${label}</g>`;
+   const unproved=!!(p&&(P[id]?uncertain(p):par&&kinship.get(par)?.get(id)?.possible));
+   const act=!missing?link(id)+(sosa?' data-sosa="'+sosa+'"':'')+` aria-label="${e(spoken(id))}${unproved?' · lien à vérifier':''}"`:par&&P[par]?`data-gap="${par}" data-sex="${j%2}" aria-label="Parent à identifier de ${e(nameOf(P[par]))}"`:'';
+   code+=`<g ${act?'class="sector" role="button" tabindex="0" '+act:''}><path data-w="${i},${j}" d="${d}" fill="${fill}" stroke="#0a1724" stroke-width="${i>6?.8:2}"/>${unproved?`<path data-w="${i},${j}" d="${d}" fill="url(#hatch)" pointer-events="none" ${(p.walter||p.leydinger)&&i?'stroke="#fff" stroke-dasharray="3 4" stroke-width="2"':''}/>`:''}${more}${label}</g>`;
    if(!i)deco+=`<path data-w="0,0" pointer-events="none" d="${d}" fill="none" stroke="#fff3d6" stroke-width="${f(phone?1.5:2.5)}"/>`;
   });
   code+='</g>';

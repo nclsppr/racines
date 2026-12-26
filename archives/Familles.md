@@ -4410,6 +4410,24 @@ Guillaume avait neuf ans à la naissance de sa sœur. Le registre ne nomme que l
 
 Sources · [MGS18](https://www.dbnl.org/arch/hust004arch14_01/pag/hust004arch14_01.pdf#page=148) · [MGS19](https://historischcentrumlimburg.nl/bronnen/archieven/archieven-heerlen?mivast=1540&mizig=210&miadt=62&miview=inv2&milang=nl&micode=015-02) · [MGS11](https://www.landvanherle.nl/editie/1993/199310.pdf#page=17) · [MGS0](https://historischcentrumlimburg.nl/components/com_maisinternet/maisi_ajax_proxy.php?mivast=1540&mizig=210&miadt=38&miaet=918&micode=12.038-33&minr=24636031&milang=nl&misort=last_mod%7Cdesc&miview=viewer2&mipart=record&mipart=records) · [DU4](https://netx.bistum-essen.de/portals/kirchenbuecher/#document/177370)
 
+### Deux paroisses pour une seule année
+
+Où chercher le baptême de Nikolaus Breyer ? En 1821, Sulzbach passe de la paroisse catholique de Saint-Ingbert à celle de Saint-Jean de Sarrebruck. Le répertoire ne dit pas à quel moment. Pour une naissance présumée le 1ᵉʳ septembre, il faut donc vérifier les deux paroisses, si la famille était catholique. Le registre de Saint-Joseph à Saint-Ingbert couvre les baptêmes de 1810 à 1829. Son catalogue est visible, la page du baptême reste à trouver.
+
+Sources · [DSB1](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=882) · [DSB2](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/st-ingbert/st-josef/326619) · [BVL0](https://scopearchiv.saarbruecken.de/detail.aspx?ID=399986) · [LGF1](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus)
+
+### Trois tables entre Sulzbach et Holz
+
+La première table, DezTab 50, couvre à Dudweiler les années 1813 à 1822. À Heusweiler, la cote DezTab 67 permet de vérifier en 1852 le mariage proposé de Nikolaus Breyer et Maria Langenfeld. Le volume suivant, DezTab 68, réunit les deux communes de 1853 à 1862. La naissance de Christian à Holz en octobre 1858 pourrait ainsi se lire dans le même volume que celles de frères et sœurs établis à Sulzbach. L’inventaire donne les cotes, sans les noms des enfants.
+
+Sources · [DSB4](https://www.saarland.de/SharedDocs/Downloads/DE/landesarchiv/SaarLA_Bestaende_PDF/B18-015.pdf?__blob=publicationFile&v=2#page=12) · [DSB5](https://www.saarland.de/SharedDocs/Downloads/DE/landesarchiv/SaarLA_Bestaende_PDF/B18-015.pdf?__blob=publicationFile&v=2#page=20) · [DSB3](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=393) · [BVL0](https://scopearchiv.saarbruecken.de/detail.aspx?ID=399986) · [LGF1](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus) · [LGF2](https://gw.geneanet.org/nadette57880?lang=fr&n=langenfeld&oc=1&p=maria)
+
+### Le premier foyer de Martin Breyer
+
+Une piste de Heusweiler mène à Martin Breyer et à Johanetta Sieffert, dont le nom s’écrit aussi Seiffert. Un correspondant qui cite le foyer n° 0577 du livre de Heusweiler et le livre de Hassel donne le décès de Johanetta près de Saint-Ingbert le 26 février 1815. Si le relevé est exact, elle ne peut être la mère de Nikolaus, dont on cherche la naissance en 1821. Une éventuelle parenté avec Martin reste à établir.
+
+Sources · [DSB6](https://forum.ahnenforschung.net/forum/thread/63744-siebert-siefert-siver/) · [DSB1](https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=882) · [LGF1](https://gw.geneanet.org/nadette57880?lang=fr&n=breyer&oc=2&p=nikolaus)
+
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
 Une noce rassemble sept frères et sœurs. Deux générations plus tard, la famille compte un peintre qui signe Trévisse.
@@ -5519,6 +5537,78 @@ Sources · [APR2](https://www.landesarchiv-bw.de/plink/?f=5-489112-37) · [APR3]
 En février 1831, la fiancée d’Andreas Wüßler est dite âgée de 22 ans. Les petites filles de Peterstal en auraient alors 18 et 14. En janvier 1839, l’épouse de Jakob Späth déclare 24 ans. L’aînée en aurait eu 26 et la cadette allait en avoir 23. Le mariage de 1839 nomme le père Johannes et laisse un blanc pour la mère. Aucun décès évident de ces deux enfants ne ressort des tables de Peterstal de 1815 à 1818. La période de 1812 à 1814 pour l’aînée reste à vérifier. On ne peut encore attribuer un baptême à chacune des épouses.
 
 Sources · [AWZ43](https://www.landesarchiv-bw.de/plink/?f=5-482258-357) · [APR8](https://www.filae.com/search?ln=Sp*th&pln=Armbruster&pfn=Anna+Maria&sy=1839&ey=1839&yf=5) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [APR1](https://www.landesarchiv-bw.de/plink/?f=5-489111-22) · [APR2](https://www.landesarchiv-bw.de/plink/?f=5-489112-37) · [APR4](https://www.landesarchiv-bw.de/plink/?f=5-489112-30) · [APR5](https://www.landesarchiv-bw.de/plink/?f=5-489112-59) · [APR6](https://www.landesarchiv-bw.de/plink/?f=5-489112-83) · [APR7](https://www.landesarchiv-bw.de/plink/?f=5-489112-119)
+
+### La famille du Georg né en 1869
+
+À Berghaupten, les baptêmes de trois enfants donnent les mêmes parents, Johann Walter et Theresia Späth. Les deux aînées ont pour marraine leur tante Franziska Späth. Quand Georg naît en 1869, c’est un Georg Walter qui le porte sur les fonts. Le mari de la tante porte ce nom. Deux autres filles apparaissent ensuite dans les relevés. Leurs actes restent à lire. Pour relier cette famille à Lucien, il faut encore vérifier si ce petit Georg est le père de Rose.
+
+Sources · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [VWL1](https://www.landesarchiv-bw.de/plink/?f=5-482250-92) · [RWG7](https://www.landesarchiv-bw.de/plink/?f=5-482250-199) · [VWL5](https://www.filae.com/search?ln=Walter&ffn=Johann&mln=Spath&mfn=Theresia&sy=1859&ey=1900&yf=5&lon=8.23944&lat=48.7606&gid=2953504&fc=PPL&di=2892794&ri=2953481&pn=Baden-Baden%2C+District+de+Karlsruhe%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BGW3](https://www.landesarchiv-bw.de/plink/?f=5-482250-100) · [BLB16](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1782845) · [BLB1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9195364) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler)
+
+### Les quatre générations de la piste Wüßler
+
+En 1882, l’index de Berghaupten signale Anna chez Joseph Wüßler et Theresia Brüderle. Le mariage de ce couple, le 19 août 1867, conduit d’un côté aux fermes de Schwärzenbach et de Mittelbach, de l’autre aux journaliers de Berghaupten. On peut ainsi remonter jusqu’à quatre couples d’arrière-grands-parents, avec deux filiations encore incertaines du côté de Carl Brüderle et de Maria Anna Zopf. L’identité de cette enfant avec l’épouse de Georg Walter reste à démontrer.
+
+Sources · [BAW2](https://en.geneanet.org/cercles/view/colgnecm1473000/14092905) · [BAW1](https://en.geneanet.org/fonds/individus/?go=1&nom=WUSSLER&place__0__=Berghaupten+%28A.+Offenburg%29%2C+Baden&size=50) · [BAW12](https://www.filae.com/search?ln=Wussler&fln=Wussler&mln=Bruderle&ffn=Josef&mfn=Theresia) · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351) · [BAW15](https://www.landesarchiv-bw.de/plink/?f=5-482261-131) · [BAW16](https://www.landesarchiv-bw.de/plink/?f=5-482249-209) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ7](https://www.landesarchiv-bw.de/plink/?f=5-482247-46) · [AWZ29](https://www.landesarchiv-bw.de/plink/?f=5-482258-317) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler) · [BLB16](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1782845)
+
+### La petite Theresia du 20 juillet 1859
+
+En mars, Johann Walter épouse Theresia Späth à Berghaupten. Quatre mois plus tard, le 20 juillet, une petite Theresia naît chez eux. Le lendemain à trois heures de l’après-midi, sa tante et son oncle par alliance, Franziska Späth et Georg Walter, sont marraine et parrain. L’enfant porte le prénom de sa mère. Une autre Theresia Walter vit déjà dans la famille. C’est la sœur de Johann, née en août 1841, qui deviendra la mère de Sebastian en 1863.
+
+Sources · [VWL1](https://www.landesarchiv-bw.de/plink/?f=5-482250-92) · [GWB14](https://www.landesarchiv-bw.de/plink/?f=5-482250-97) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BGW3](https://www.landesarchiv-bw.de/plink/?f=5-482250-100) · [BWJ3](https://www.landesarchiv-bw.de/plink/?f=5-482249-43) · [RWG9](https://www.landesarchiv-bw.de/plink/?f=5-482250-202) · [RWG7](https://www.landesarchiv-bw.de/plink/?f=5-482250-199)
+
+### Serafine et l’affûteur de scies
+
+Le 9 mars 1954, le Kinzig-Bote annonce que Serafine Lehmann, née Walter à Berghaupten, fêtera le lendemain ses 80 ans. Elle habite au n° 28 des Brückenhäuser à Gengenbach. Le 8 octobre 1899, elle a épousé Valentin Lehmann, affûteur de scies. Leur fils est marié dans la ville. La recherche aux noms des époux et des parents de Georg retrouve ce mariage. Celle des baptêmes fait apparaître une Seraphina en 1874. Ces deux indices font de Serafine une sœur probable de Georg, dix ans et huit mois après Franziska.
+
+Sources · [VWL8](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198740) · [VWL9](https://digital.blb-karlsruhe.de/i3f/v20/9198740/169,610,1000,1170/full/0/default.jpg) · [VWL4](https://www.filae.com/search?ln=Walter&fn=Seraphine&pln=Lehmann&pfn=Valentin&ffn=Johann&mln=Spaeth&mfn=Theresia&sy=1899&ey=1899&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [VWL6](https://www.filae.com/search?ln=Walter&fn=Seraphina&ffn=Johann&mln=Sp%C3%A4th&mfn=Theresia&sy=1874&ey=1874&yf=5) · [VWL2](https://www.filae.com/search?ln=Walter&ffn=Johann&mln=Spaeth&mfn=Theresia&sy=1870&ey=1915&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [VWL5](https://www.filae.com/search?ln=Walter&ffn=Johann&mln=Spath&mfn=Theresia&sy=1859&ey=1900&yf=5&lon=8.23944&lat=48.7606&gid=2953504&fc=PPL&di=2892794&ri=2953481&pn=Baden-Baden%2C+District+de+Karlsruhe%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [RWG7](https://www.landesarchiv-bw.de/plink/?f=5-482250-199)
+
+### Une autre Louise chez les Walter
+
+Dans les relevés où l’on retrouve Theresia, Franziska, Georg et Seraphina, une Louise apparaît en 1880 avec les noms de Johann Walter et de Theresia Späth. Il reste à trouver sa paroisse et son acte. L’année suffit déjà à la distinguer de la Louise de la génération suivante, mariée en Lorraine en 1928, dont on cherche le lien avec Rose.
+
+Sources · [VWL7](https://www.filae.com/search?ln=Walter&fn=Louise&ffn=Johann&mln=Spath&mfn=Theresia&sy=1880&ey=1880&yf=5) · [VWL5](https://www.filae.com/search?ln=Walter&ffn=Johann&mln=Spath&mfn=Theresia&sy=1859&ey=1900&yf=5&lon=8.23944&lat=48.7606&gid=2953504&fc=PPL&di=2892794&ri=2953481&pn=Baden-Baden%2C+District+de+Karlsruhe%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [VWL1](https://www.landesarchiv-bw.de/plink/?f=5-482250-92) · [RWG7](https://www.landesarchiv-bw.de/plink/?f=5-482250-199) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [WUS2](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=Wussler)
+
+### Franz Xaver, le père et le fils
+
+Le récit des 90 ans de Franziska appelle son mari et son fils Franz. L’index du mariage de 1886 donne au mari un second prénom, Xaver, et une année de naissance, 1854. Le 5 octobre 1954, le journal publie le décès de la cultivatrice Marie née Bruder. Il la dit veuve de Franz Xaver Vollmer. D’après le faire-part, Marie est la belle-fille de Franziska. Le père et le fils portaient donc vraisemblablement les deux mêmes prénoms. Cela explique la difficulté à attribuer les offices au nom de la famille Franz Xaver Vollmer.
+
+Sources · [VWL10](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199476) · [VWL11](https://digital.blb-karlsruhe.de/i3f/v20/9199476/1080,2170,1020,600/full/0/default.jpg) · [VOG14](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199457) · [VOG15](https://digital.blb-karlsruhe.de/i3f/v20/9199457/540,656,1748,1240/full/0/default.jpg) · [VOG0](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197887) · [VWL19](https://www.filae.com/search?ln=Vollmer&fn=Franz&pln=Walter&pfn=Franziska&sy=1886&ey=1886&yf=5) · [VWL3](https://www.filae.com/search?ln=Walter&fn=Franziska&pln=Vollmer&pfn=Franz+Xaver&ffn=Johann&mln=Spaeth&mfn=Theresia&sy=1886&ey=1886&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [VWL28](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6401860) · [VWL29](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197497)
+
+### Le premier mariage de 1853 à Gengenbach
+
+À la page 435, le 10 janvier 1853, le curé inscrit Johann Paul Vollmer. Pour connaître le nom de la mariée, il faut tourner la page. En haut de la suivante, on lit Anna Maria Suhm. Le 8 octobre 1854, chez Paul Vollmer et Anna Maria Suhm, naît un garçon prénommé Franciscus Xaverius. Au mariage de Franziska Walter en 1886, les recherches avec ces deux noms de parents retrouvent Franz Xaver, né précisément en 1854. Il manque encore l’acte de mariage complet pour attribuer avec certitude ce baptême au mari de Franziska.
+
+Sources · [VWL32](https://www.landesarchiv-bw.de/plink/?f=5-482263-287) · [VWL33](https://www.landesarchiv-bw.de/plink/?f=5-482263-288) · [VWL34](https://www.landesarchiv-bw.de/plink/?f=5-482263-300) · [VWL37](https://www.filae.com/search?ln=Vollmer&fn=Paul&pln=Suhm&pfn=Anna+Maria&sy=1853&ey=1853&yf=5) · [VWL20](https://www.landesarchiv-bw.de/plink/?f=5-482263-353) · [VWL21](https://www.landesarchiv-bw.de/plink/?f=5-482263-360) · [VWL36](https://www.filae.com/search?ln=Vollmer&fn=Franz&mln=Suhm&mfn=Anna+Maria&ffn=Johann+Paul&sy=1854&ey=1854&yf=5) · [VWL35](https://www.filae.com/search?ln=Vollmer&fn=Franz&pln=Walter&pfn=Franziska&sy=1886&ey=1886&yf=5&mln=Suhm&mfn=Anna+Maria&ffn=Paul) · [VWL19](https://www.filae.com/search?ln=Vollmer&fn=Franz&pln=Walter&pfn=Franziska&sy=1886&ey=1886&yf=5)
+
+### À six heures trois quarts, une messe pour Otto
+
+À trois reprises, en mars 1953 puis en mars 1954, la paroisse de Gengenbach annonce une messe du mardi à six heures trois quarts pour un soldat porté disparu, Otto Vollmer. En septembre 1954, sa mère Marie meurt. Le faire-part indique que son fils est porté disparu en Russie. Les annonces ne précisent ni le jour de sa disparition ni ce qu’il est devenu. Pour chercher des nouvelles de la famille en mars 1956, au décès de sa grand-mère, la bibliothèque de Karlsruhe conserve le Kinzig-Bote sur microfilm sous la cote Ze 045 00 MR.
+
+Sources · [VWL12](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197523) · [VWL13](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197547) · [VWL14](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198778) · [VOG15](https://digital.blb-karlsruhe.de/i3f/v20/9199457/540,656,1748,1240/full/0/default.jpg) · [VOG14](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199457) · [RWG7](https://www.landesarchiv-bw.de/plink/?f=5-482250-199) · [VWL18](https://www.blb-karlsruhe.de/files/user_upload/PDF/3_Service/Zeitungen_auf_Mikrofilm.pdf#page=57)
+
+### Les Bruder de Gengenbach et d’Amérique
+
+À six semaines d’intervalle, les journaux de Gengenbach annoncent deux deuils chez les Bruder. Franziska Bruder, célibataire, meurt le 18 août 1954 à 63 ans. Dans le faire-part, Marie Vollmer née Bruder figure auprès des Bruder du pays et de trois familles d’Amérique, celles de Bernhard, Albert et Franz. Marie meurt le 28 septembre. En juin 1955, une même messe est annoncée pour les deux femmes. Elles étaient peut-être sœurs. Franziska Bruder est à distinguer de Franziska Walter, la belle-mère de Marie, qui leur survit.
+
+Sources · [VWL15](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199313) · [VWL16](https://digital.blb-karlsruhe.de/i3f/v20/9199313/335,2380,2050,1300/full/0/default.jpg) · [VWL17](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9200393) · [VOG15](https://digital.blb-karlsruhe.de/i3f/v20/9199457/540,656,1748,1240/full/0/default.jpg) · [RWG7](https://www.landesarchiv-bw.de/plink/?f=5-482250-199)
+
+### Deux anniversaires à un mois d’intervalle
+
+En 1943, le journal d’Offenburg annonce deux fois les 80 ans de Franziska Vollmer née Walter. Le numéro de juin les place au 8 juin et celui de juillet au 8 juillet. Les deux articles donnent le n° 8 de la Brückenhäuserstraße. Le choix du jour et du mois vient du baptême de 1863, que confirment les notices de 1950. Une autre femme du même nom de famille, Johanna Vollmer, est signalée au n° 8 en septembre 1950. L’adresse seule ne dit pas si elles étaient parentes.
+
+Sources · [VWL23](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6430414) · [VWL24](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6430533) · [VWL25](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9193982) · [VWL26](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6396337) · [RWG7](https://www.landesarchiv-bw.de/plink/?f=5-482250-199) · [VWL27](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6396721)
+
+### Où trouver les noms des quatre parents ?
+
+Le contrat passé le 16 février 1905 indique que Georg est mineur à Berghaupten. Le mariage civil a pu être célébré ailleurs. Deux documents sont alors précieux, le répertoire des bans de la commune de résidence et les pièces jointes au dossier. Le modèle de certificat publié en 1899 montre ce que l’on peut espérer y lire. Pour chacun des fiancés, il prévoit le lieu et la date de naissance, le nom du père et le nom de naissance de la mère. Les noms imprimés sur ce modèle sont ceux d’un exemple. La conservation des pièces de Georg et Anna à Berghaupten reste à vérifier.
+
+Sources · [KGB7](https://upload.wikimedia.org/wikipedia/commons/6/67/Deutsches_Reichsgesetzblatt_1899_015_263.jpg) · [KGB8](https://de.wikisource.org/wiki/Bekanntmachung,_betreffend_Vorschriften_zur_Ausf%C3%BChrung_des_Gesetzes_%C3%BCber_die_Beurkundung_des_Personenstandes_und_die_Eheschlie%C3%9Fung#%C2%A7._7.) · [KGB6](https://de.wikisource.org/wiki/Bekanntmachung,_betreffend_Vorschriften_zur_Ausf%C3%BChrung_des_Gesetzes_%C3%BCber_die_Beurkundung_des_Personenstandes_und_die_Eheschlie%C3%9Fung#%C2%A7._22.) · [KGB4](https://de.wikisource.org/wiki/Gesetz_%C3%BCber_die_Beurkundung_des_Personenstandes_und_die_Eheschlie%C3%9Fung#%C2%A7._46.) · [KGB5](https://de.wikisource.org/wiki/Gesetz_%C3%BCber_die_Beurkundung_des_Personenstandes_und_die_Eheschlie%C3%9Fung#%C2%A7._54.) · [BLB16](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1782845) · [BLB17](https://digital.blb-karlsruhe.de/i3f/v20/1782845/1562,2714,758,479/full/0/default.jpg)
+
+### Trois ménages Walter dans le même registre
+
+Le tribunal de Gengenbach publie trois avis à quelques mois d’intervalle pour des Walter de Berghaupten. Au premier volume, la page 201 concerne le cultivateur Josef et Karoline née Bürkle. La page 219 nomme le mineur Georg et Anna née Wußler. La page 242 concerne Johann, cultivateur, et une autre Anna, née Vetter. Les dates des contrats sont respectivement le 25 août 1904, le 16 février 1905 et le 28 juin 1905. Pour poursuivre dans la presse locale de 1905, le microfilm de l’Ortenauer Bote est coté Ze 104 00 MR à Karlsruhe.
+
+Sources · [KGB1](https://digital.blb-karlsruhe.de/i3f/v20/1782045/889,3276,770,549/full/0/default.jpg) · [BLB16](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1782845) · [BLB17](https://digital.blb-karlsruhe.de/i3f/v20/1782845/1562,2714,758,479/full/0/default.jpg) · [KGB2](https://digital.blb-karlsruhe.de/i3f/v20/1783590/855,4440,852,575/full/0/default.jpg) · [KGB3](https://www.blb-karlsruhe.de/files/user_upload/PDF/3_Service/Zeitungen_auf_Mikrofilm.pdf#page=35)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 

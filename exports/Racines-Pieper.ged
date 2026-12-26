@@ -1707,13 +1707,20 @@
 2 GIVN Georges
 2 SURN WALTER
 1 SEX M
+1 ASSO @I969303@
+2 RELA Identité possible
+2 SOUR @SBGW1@
+2 SOUR @SBLB16@
+2 SOUR @SBLB1@
+2 SOUR @SWUS2@
 1 FAMS @F13@
 1 NOTE Georges Walter et Anne Wussler sont les parents probables de Rose. Le tribunal de Gengenbach cite ensemble le mineur Georg Walter de Berghaupten et Anna née Wußler dans un avis du 24 février 1905. Leur contrat de mariage date du 16 f
 2 CONC évrier. La recherche Filae avec Georges comme père retrouve son mariage avec Émile Pierre Leydinger et les mariages de Sophie et d’Anne Marie. La table de Merlebach inscrit un acte au nom de Georges Walter le 2 août 1951, sous le n
 2 CONC ° 97. Neuf jours après, le journal de Gengenbach annonce à Berghaupten une messe pour Georg Walter, mineur mort en Lorraine. Le second journal le dit du village. L’acte de décès permettrait de vérifier le nom de son épouse et ce
 2 CONC lui de ses parents. Les homonymes ne sont pas réunis. À Joussé, l’index ne donne pas l’âge de Georges Walter. Un homme du même nom né en 1915 à Merlebach avait alors 24 ans. À Berghaupten, le décès n° 18 de 1869 renvoi
 2 CONC e à un homme de 76 ans. Il ne concerne pas l’enfant né en avril sous le même numéro. Le lien avec cet enfant reste à démontrer. La forme « Merlenbach » des annonces est celle de Merlebach dans l’annuaire allemand Meyers. Le t
-2 CONC ribunal compétent pour la commune se trouvait à Forbach.
+2 CONC ribunal compétent pour la commune se trouvait à Forbach. Le registre de Berghaupten permet de suivre le petit Georg dans la famille de Johann Walter et Theresia Späth. Trois naissances y donnent les mêmes parents entre 1859 et 1869
+2 CONC . Deux autres enfants sont signalés par des relevés.
 1 SOUR @SBLB16@
 1 SOUR @SBLB17@
 1 SOUR @SWUS2@
@@ -1754,16 +1761,27 @@
 1 SOUR @SKCP7@
 1 SOUR @SKCP8@
 1 SOUR @SKCP3@
+1 SOUR @SVWL1@
+1 SOUR @SRWG7@
+1 SOUR @SVWL5@
 0 @I27@ INDI
 1 NAME Anne /WUSSLER/
 2 GIVN Anne
 2 SURN WUSSLER
 1 SEX F
+1 ASSO @I969359@
+2 RELA Identité possible
+2 SOUR @SBAW1@
+2 SOUR @SBAW2@
+2 SOUR @SBLB16@
+2 SOUR @SBLB3@
+2 SOUR @SWUS2@
 1 FAMS @F13@
 1 NOTE Mère probable de Rose Walter. Le tribunal de Gengenbach cite ensemble le mineur Georg Walter de Berghaupten et Anna née Wußler dans un avis du 24 février 1905. Leur contrat de mariage date du 16 février. Le même acte de décès n
 2 CONC ° 61 du 1ᵉʳ juillet 1952 à Merlebach est inscrit sous Anne Walter et sous Anne Wussler. Le 19 juillet, deux journaux annoncent à Berghaupten une messe pour Anna Walter née Wußler, morte en Lorraine. Le nom Wussler permet de retro
 2 CONC uver le mariage de Rose avec Émile Pierre Leydinger et les mariages de Sophie et d’Anne Marie. Le nom Bruder de l’arbre Thisse ne donne pas les mêmes résultats. Il reste à vérifier la filiation sur un acte complet avant d’attr
-2 CONC ibuer ce décès à la mère de Rose. Une Anna Wüssler, fille de Joseph Wüßler et Theresia Brüderle, est signalée à Berghaupten en 1882. Aucun document consulté ne relie encore les deux femmes avec certitude.
+2 CONC ibuer ce décès à la mère de Rose. Une Anna Wüssler, fille de Joseph Wüßler et Theresia Brüderle, est signalée à Berghaupten en 1882. Aucun document consulté ne relie encore les deux femmes avec certitude. À Berghaupten, l’a
+2 CONC cte du 19 août 1867 donne les parents de Joseph et de Theresia. Leurs deux premières filles retrouvées ont été baptisées en 1868 et 1869.
 1 SOUR @SBLB16@
 1 SOUR @SBLB17@
 1 SOUR @SWUS2@
@@ -1800,6 +1818,9 @@
 1 SOUR @SKCP6@
 1 SOUR @SKCP7@
 1 SOUR @SKCP8@
+1 SOUR @SBAW13@
+1 SOUR @SBAW14@
+1 SOUR @SKWA1@
 0 @I28@ INDI
 1 NAME Jean-Baptiste /CROUVOISIER/
 2 GIVN Jean-Baptiste
@@ -60893,6 +60914,7 @@
 1 OCCU Journalier
 2 SOUR @SBWJ1@
 2 SOUR @SRWG30@
+1 FAMC @F969304@
 1 FAMS @F969007@
 1 NOTE Le 5 février 1821, au mariage avec Barbara Brüderle, le curé lui donne 21 ans. Lorsqu’il se remarie avec Magdalena Haberer en 1851, le registre précise sa date de naissance. Anton avait donc déjà 22 ans à son premier mariage.
 1 SOUR @SRWG30@
@@ -60913,6 +60935,7 @@
 2 DATE 6 APR 1849
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SRWG38@
+1 FAMC @F969305@
 1 FAMS @F969007@
 1 NOTE Fille de Johannes Brüderle et d’Ursula Billian. Elle meurt à 47 ans. À la page 363, son acte porte le n° 13, alors que la table indique le n° 12.
 1 SOUR @SRWG38@
@@ -60932,6 +60955,7 @@
 1 OCCU Mineur
 2 SOUR @SGWB8@
 1 FAMC @F969007@
+1 FAMS @F969311@
 1 NOTE Le 27 avril 1848, il épouse Karolina Biedermann. Le mariage le dit mineur, « Bergmann ». Un Georg Walter est parrain de Bernhard en 1847 et un Georg Walter est témoin au baptême de Luise en 1851. Ces actes ne précisent pas si le fr
 2 CONC ère de Franziska tient ce rôle.
 1 SOUR @SGWB1@
@@ -60982,6 +61006,7 @@
 2 SOUR @SBLB1@
 2 SOUR @SBGW1@
 2 SOUR @SBGW2@
+1 FAMS @F969300@
 1 NOTE Le 10 mars 1859, Johann épouse Theresia Späth à Berghaupten. Leur fils Georg naît le 27 avril 1869. Il reste à établir si ce fils est le mineur qui a épousé Anna Wüßler et le père de Rose Walter.
 1 SOUR @SBWJ1@
 1 SOUR @SBWJ2@
@@ -61026,6 +61051,2347 @@
 1 NOTE Née à trois heures du matin, elle reçoit le baptême à trois heures de l’après-midi. L’acte nomme sa mère Franziska Walter et ses grands-parents maternels. Georg Walter figure parmi les témoins. Aucun père n’est indiqué.
 1 SOUR @SBWF3@
 1 SOUR @SBWF4@
+0 @I969300@ INDI
+1 NAME Theresia /SPÄTH/
+2 GIVN Theresia
+2 SURN SPÄTH
+1 SEX F
+1 BIRT
+2 DATE 6 AUG 1841
+2 PLAC Haigerach, Bade, Allemagne
+2 SOUR @SBWJ4@
+2 SOUR @SBGW2@
+2 SOUR @SBGW3@
+2 SOUR @SVWL1@
+2 SOUR @SRWG7@
+2 SOUR @SBGW1@
+2 SOUR @SBWJ3@
+1 BAPM
+2 DATE 7 AUG 1841
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SBWJ4@
+1 FAMC @F969302@
+1 FAMS @F969300@
+1 NOTE Née huit jours avant la sœur de son mari, qui porte elle aussi le prénom Theresia. Le mariage à Berghaupten reprend sa date de naissance à Haigerach.
+1 SOUR @SBWJ4@
+1 SOUR @SBGW2@
+1 SOUR @SBGW3@
+1 SOUR @SVWL1@
+1 SOUR @SRWG7@
+1 SOUR @SBGW1@
+1 SOUR @SBWJ3@
+0 @I969301@ INDI
+1 NAME Theresia /WALTER/
+2 GIVN Theresia
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 20 JUL 1859
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SVWL1@
+2 SOUR @SGWB14@
+2 SOUR @SBGW2@
+2 SOUR @SVWL5@
+1 BAPM
+2 DATE 21 JUL 1859
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SVWL1@
+1 FAMC @F969300@
+1 NOTE Le 21 juillet à trois heures de l’après-midi, sa tante Franziska Späth et le mari de celle-ci, Georg Walter, la tiennent sur les fonts.
+1 SOUR @SVWL1@
+1 SOUR @SGWB14@
+1 SOUR @SBGW2@
+1 SOUR @SVWL5@
+0 @I969302@ INDI
+1 NAME Franziska /WALTER/
+2 GIVN Franziska
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 8 JUL 1863
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRWG7@
+1 DEAT
+2 DATE 6 MAR 1956
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRWG7@
+1 OCCU Cultivatrice
+2 SOUR @SRWG7@
+2 SOUR @SRWG8@
+2 SOUR @SVWL3@
+2 SOUR @SVOG0@
+2 SOUR @SVOG1@
+2 SOUR @SVOG8@
+2 SOUR @SVOG9@
+2 SOUR @SVOG10@
+2 SOUR @SVOG11@
+2 SOUR @SVOG14@
+2 SOUR @SVWL10@
+1 RESI
+2 DATE 8 JUL 1952
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SVOG10@
+2 SOUR @SVOG11@
+1 FAMC @F969300@
+1 FAMS @F969301@
+1 NOTE À 89 ans, elle grimpe encore dans les arbres pour cueillir les cerises. L’été suivant, la presse raconte comment elle tient la ferme avec sa belle-fille Marie. La marge de son baptême renvoie au décès n° 18 de Gengenbach.
+1 SOUR @SRWG7@
+1 SOUR @SRWG8@
+1 SOUR @SVWL3@
+1 SOUR @SVOG0@
+1 SOUR @SVOG1@
+1 SOUR @SVOG8@
+1 SOUR @SVOG9@
+1 SOUR @SVOG10@
+1 SOUR @SVOG11@
+1 SOUR @SVOG14@
+1 SOUR @SVWL10@
+0 @I969303@ INDI
+1 NAME Georg /WALTER/
+2 GIVN Georg
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 27 APR 1869
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBGW1@
+1 BAPM
+2 DATE 29 APR 1869
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBGW1@
+1 FAMC @F969300@
+1 ASSO @I26@
+2 RELA Identité possible
+2 SOUR @SBGW1@
+2 SOUR @SBLB16@
+2 SOUR @SBLB1@
+2 SOUR @SWUS2@
+1 NOTE Baptisé le 29 avril. Son parrain est un cultivateur du village du même nom. Le décès n° 18 de 1869 concerne Franz, âgé de 76 ans. Le lien avec le mineur de Merlebach, père présumé de Rose, reste à établir.
+1 SOUR @SBGW1@
+1 SOUR @SBGW2@
+1 SOUR @SRWG1@
+1 SOUR @SRWG2@
+1 SOUR @SRWG3@
+1 SOUR @SBLB16@
+1 SOUR @SBLB1@
+1 SOUR @SWUS2@
+0 @I969304@ INDI
+1 NAME Seraphine /WALTER/
+2 GIVN Seraphine
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 10 MAR 1874
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SVWL8@
+2 SOUR @SVWL6@
+1 RESI
+2 DATE MAR 1954
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SVWL8@
+1 FAMC @F969300@
+2 STAT challenged
+1 FAMS @F969333@
+1 NOTE Serafine dans le journal qui annonce ses 80 ans, Seraphina dans le relevé de baptême. En 1954, elle habite Brückenhäuser 28 à Gengenbach. Mariée à Valentin Lehmann, elle a un fils marié dans la ville. La filiation repose sur le
+2 CONC s filtres des deux index.
+1 SOUR @SVWL8@
+1 SOUR @SVWL9@
+1 SOUR @SVWL2@
+1 SOUR @SVWL4@
+1 SOUR @SVWL5@
+1 SOUR @SVWL6@
+1 SOUR @SVOG14@
+0 @I969305@ INDI
+1 NAME Louise /WALTER/
+2 GIVN Louise
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 1880
+2 SOUR @SVWL7@
+2 SOUR @SVWL5@
+1 FAMC @F969300@
+2 STAT challenged
+1 NOTE Une entrée de 1880 apparaît dans les baptêmes avec les noms des deux parents recherchés. Son lieu exact et sa filiation attendent la lecture du registre.
+1 SOUR @SVWL7@
+1 SOUR @SVWL5@
+0 @I969306@ INDI
+1 NAME Franz Xaver /VOLLMER/
+2 GIVN Franz Xaver
+2 SURN VOLLMER
+1 SEX M
+1 BIRT
+2 DATE 1854
+2 SOUR @SVWL19@
+1 DEAT
+2 DATE 1909
+2 SOUR @SVOG0@
+1 OCCU Cultivateur et marchand de bois
+2 SOUR @SVOG0@
+2 SOUR @SVOG1@
+2 SOUR @SVWL19@
+2 SOUR @SVWL3@
+2 SOUR @SVWL20@
+2 SOUR @SVWL21@
+2 SOUR @SVWL22@
+2 SOUR @SVWL35@
+2 SOUR @SVWL36@
+2 SOUR @SVWL32@
+2 SOUR @SVWL33@
+1 FAMC @F969334@
+2 STAT challenged
+1 FAMS @F969301@
+1 NOTE La presse le prénomme Franz. L’index du mariage donne Franz Xaver, né en 1854. Le baptême du 9 octobre à Gengenbach est probablement le sien. La date complète reste à vérifier avec l’acte de mariage.
+1 SOUR @SVOG0@
+1 SOUR @SVOG1@
+1 SOUR @SVWL19@
+1 SOUR @SVWL3@
+1 SOUR @SVWL20@
+1 SOUR @SVWL21@
+1 SOUR @SVWL22@
+1 SOUR @SVWL35@
+1 SOUR @SVWL36@
+1 SOUR @SVWL32@
+1 SOUR @SVWL33@
+0 @I969307@ INDI
+1 NAME Franz Xaver /VOLLMER/
+2 GIVN Franz Xaver
+2 SURN VOLLMER
+1 SEX M
+1 DEAT
+2 DATE 1925
+2 SOUR @SVOG0@
+1 FAMC @F969301@
+1 FAMS @F969303@
+1 NOTE Fils unique de Franziska. Selon son portrait de 1953, Franz a succombé aux suites de la guerre. L’état civil publié à la mort de sa femme Marie donne aussi son second prénom, Xaver, comme celui de son père.
+1 SOUR @SVOG0@
+1 SOUR @SVOG1@
+1 SOUR @SVWL10@
+1 SOUR @SVWL11@
+1 SOUR @SVOG14@
+1 SOUR @SVWL28@
+1 SOUR @SVWL29@
+0 @I969308@ INDI
+1 NAME Marie /BRUDER/
+2 GIVN Marie
+2 SURN BRUDER
+1 SEX F
+1 DEAT
+2 DATE 28 SEP 1954
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SVOG14@
+2 SOUR @SVWL10@
+1 OCCU Cultivatrice
+2 SOUR @SVOG14@
+2 SOUR @SVOG15@
+2 SOUR @SVWL10@
+2 SOUR @SVWL11@
+2 SOUR @SVWL15@
+2 SOUR @SVWL17@
+2 SOUR @SVOG0@
+1 RESI
+2 DATE SEP 1954
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SVOG14@
+1 FAMS @F969303@
+1 NOTE La belle-fille de Franziska Walter est morte à 65 ans, à dix-neuf heures. Le faire-part mentionne son fils Otto parmi les disparus. Dans les annonces paroissiales, Marie est aussi appelée Maria.
+1 SOUR @SVOG14@
+1 SOUR @SVOG15@
+1 SOUR @SVWL10@
+1 SOUR @SVWL11@
+1 SOUR @SVWL15@
+1 SOUR @SVWL17@
+1 SOUR @SVOG0@
+0 @I969309@ INDI
+1 NAME Otto /VOLLMER/
+2 GIVN Otto
+2 SURN VOLLMER
+1 SEX M
+1 OCCU Soldat
+2 SOUR @SVOG15@
+2 SOUR @SVOG0@
+2 SOUR @SVWL12@
+2 SOUR @SVWL13@
+2 SOUR @SVWL14@
+1 FAMC @F969303@
+1 NOTE Le 30 septembre 1954, l’avis de décès de sa mère Marie le donne disparu en Russie. Trois annonces d’offices pour un soldat disparu du même nom concordent. La famille avait perdu un autre garçon en bas âge.
+1 SOUR @SVOG15@
+1 SOUR @SVOG0@
+1 SOUR @SVWL12@
+1 SOUR @SVWL13@
+1 SOUR @SVWL14@
+0 @I969310@ INDI
+1 NAME Valentin /LEHMANN/
+2 GIVN Valentin
+2 SURN LEHMANN
+1 SEX M
+1 OCCU Affûteur de scies
+2 SOUR @SVWL8@
+2 SOUR @SVWL9@
+2 SOUR @SVWL4@
+1 FAMS @F969333@
+1 NOTE Le portrait publié pour les 80 ans de Serafine donne le 8 octobre 1899 pour date de leur mariage et cite un fils à Gengenbach.
+1 SOUR @SVWL8@
+1 SOUR @SVWL9@
+1 SOUR @SVWL4@
+0 @I969346@ INDI
+1 NAME Johann Paul /VOLLMER/
+2 GIVN Johann Paul
+2 SURN VOLLMER
+1 SEX M
+1 FAMS @F969334@
+1 NOTE Le premier mariage de 1853 à Gengenbach occupe deux pages. En octobre 1854, un Paul Vollmer et Anna Maria Suhm ont un fils, Franz Xaver.
+1 SOUR @SVWL32@
+1 SOUR @SVWL33@
+1 SOUR @SVWL34@
+1 SOUR @SVWL37@
+1 SOUR @SVWL20@
+1 SOUR @SVWL36@
+0 @I969347@ INDI
+1 NAME Anna Maria /SUHM/
+2 GIVN Anna Maria
+2 SURN SUHM
+1 SEX F
+1 FAMS @F969334@
+1 NOTE Elle figure en haut de la page 436. Un an et neuf mois après le mariage, son nom se retrouve au baptême de Franz Xaver. Le lien avec les Suhm de Haigerach reste inconnu.
+1 SOUR @SVWL33@
+1 SOUR @SVWL32@
+1 SOUR @SVWL37@
+1 SOUR @SVWL20@
+1 SOUR @SVWL22@
+0 @I969311@ INDI
+1 NAME Joseph /WALTER/
+2 GIVN Joseph
+2 SURN WALTER
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SBWJ10@
+2 SOUR @SBGE1@
+2 SOUR @SBGE5@
+2 SOUR @SBWJ11@
+1 FAMS @F969304@
+1 NOTE Deux de ses fils se marient le même matin à Berghaupten, le 5 février 1821. On ignore s’il est aussi le veuf qui épouse Agnes Schmid en 1818.
+1 SOUR @SBWJ10@
+1 SOUR @SBGE1@
+1 SOUR @SBGE5@
+1 SOUR @SBWJ11@
+0 @I969312@ INDI
+1 NAME Viktoria /GEPPERT/
+2 GIVN Viktoria
+2 SURN GEPPERT
+1 SEX F
+1 DEAT
+2 DATE BEF 5 FEB 1821
+2 SOUR @SBWJ10@
+2 SOUR @SBGE1@
+2 SOUR @SBGE5@
+2 SOUR @SBGE7@
+1 FAMS @F969304@
+1 NOTE Déjà décédée au mariage de ses fils Georg et Anton. Un témoin porte son nom de naissance, Franz Geppert. Le registre ne précise pas leur parenté.
+1 SOUR @SBWJ10@
+1 SOUR @SBGE1@
+1 SOUR @SBGE5@
+1 SOUR @SBGE7@
+0 @I969313@ INDI
+1 NAME Georg /WALTER/
+2 GIVN Georg
+2 SURN WALTER
+1 SEX M
+1 FAMC @F969304@
+1 NOTE À 26 ans, il épouse une Franziska à Berghaupten. Son frère Anton se marie à la même heure.
+1 SOUR @SBGE1@
+1 SOUR @SBGE5@
+1 SOUR @SBGE6@
+1 SOUR @SBWJ10@
+0 @I969314@ INDI
+1 NAME Johannes /BRÜDERLE/
+2 GIVN Johannes
+2 SURN BRÜDERLE
+1 SEX M
+1 DEAT
+2 DATE BEF 5 FEB 1821
+2 SOUR @SBWJ10@
+2 SOUR @SBGE2@
+2 SOUR @SBGE8@
+2 SOUR @SBGE9@
+1 FAMS @F969305@
+1 NOTE Père de Barbara et de Zözilia. Au mariage de Barbara en 1821, elle a déjà perdu ses deux parents.
+1 SOUR @SBWJ10@
+1 SOUR @SBGE2@
+1 SOUR @SBGE8@
+1 SOUR @SBGE9@
+0 @I969315@ INDI
+1 NAME Ursula /BILLIAN/
+2 GIVN Ursula
+2 SURN BILLIAN
+1 SEX F
+1 DEAT
+2 DATE BEF 5 FEB 1821
+2 SOUR @SBWJ10@
+2 SOUR @SBGE2@
+2 SOUR @SBGE8@
+2 SOUR @SBGE9@
+1 FAMS @F969305@
+1 NOTE Le mariage de Zözilia nomme deux Ursula. La mère de la mariée est née Billian et celle du marié est née Walter.
+1 SOUR @SBWJ10@
+1 SOUR @SBGE2@
+1 SOUR @SBGE8@
+1 SOUR @SBGE9@
+0 @I969316@ INDI
+1 NAME Zözilia /BRÜDERLE/
+2 GIVN Zözilia
+2 SURN BRÜDERLE
+1 SEX F
+1 FAMC @F969305@
+1 FAMS @F969306@
+1 NOTE Son mariage du 16 juillet 1827 confirme les noms des parents de sa sœur Barbara.
+1 SOUR @SBGE2@
+1 SOUR @SBGE3@
+1 SOUR @SBGE8@
+1 SOUR @SBWJ10@
+0 @I969317@ INDI
+1 NAME Georg /EHRET/
+2 GIVN Georg
+2 SURN EHRET
+1 SEX M
+1 FAMS @F969306@
+1 NOTE Fils de Johannes Ehret et d’Ursula Walter. La parenté éventuelle de celle-ci avec Anton Walter reste à établir.
+1 SOUR @SBGE2@
+1 SOUR @SBGE3@
+1 SOUR @SBGE8@
+0 @I969318@ INDI
+1 NAME Magnus /SPÄTH/
+2 GIVN Magnus
+2 SURN SPÄTH
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SBWJ12@
+2 SOUR @SBWJ4@
+2 SOUR @SBWJ9@
+2 SOUR @SRWG15@
+2 SOUR @SRWG16@
+2 SOUR @SRWG25@
+1 FAMC @F969307@
+1 FAMS @F969302@
+1 NOTE Cultivateur à Haigerach puis à Berghaupten. Une dispense pour parenté au deuxième degré est mentionnée dans le mariage. Sa mère et sa femme s’appellent toutes deux Theresia Suhm.
+1 SOUR @SBWJ12@
+1 SOUR @SBWJ4@
+1 SOUR @SBWJ9@
+1 SOUR @SRWG15@
+1 SOUR @SRWG16@
+1 SOUR @SRWG25@
+0 @I969319@ INDI
+1 NAME Theresia /SUHM/
+2 GIVN Theresia
+2 SURN SUHM
+1 SEX F
+1 DEAT
+2 DATE 8 APR 1864
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRWG16@
+1 BURI
+2 DATE 11 APR 1864
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRWG16@
+1 FAMC @F969308@
+1 FAMS @F969302@
+1 NOTE Le registre lui donne 58 ans. Son père, Michael Suhm, est le cultivateur de Schwärzenbach qui épouse en secondes noces Kreszentia, sœur de Magnus.
+1 SOUR @SRWG16@
+1 SOUR @SRWG17@
+1 SOUR @SBWJ12@
+1 SOUR @SGSU8@
+1 SOUR @SGSU1@
+1 SOUR @SHSF1@
+0 @I969320@ INDI
+1 NAME Michael /SPÄTH/
+2 GIVN Michael
+2 SURN SPÄTH
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SRWG25@
+2 SOUR @SBWJ12@
+2 SOUR @SHSF1@
+2 SOUR @SHSF3@
+2 SOUR @SHSF5@
+2 SOUR @SHSF8@
+2 SOUR @SHSF10@
+2 SOUR @SRWG22@
+1 FAMS @F969307@
+1 NOTE À Haigerach, sept de ses enfants apparaissent dans les registres de Gengenbach et de Nordrach.
+1 SOUR @SRWG25@
+1 SOUR @SBWJ12@
+1 SOUR @SHSF1@
+1 SOUR @SHSF3@
+1 SOUR @SHSF5@
+1 SOUR @SHSF8@
+1 SOUR @SHSF10@
+1 SOUR @SRWG22@
+0 @I969321@ INDI
+1 NAME Theresia /SUHM/
+2 GIVN Theresia
+2 SURN SUHM
+1 SEX F
+1 DEAT
+2 DATE 12 JAN 1837
+2 PLAC Haigerach, Bade, Allemagne
+2 SOUR @SRWG25@
+2 SOUR @SRWG26@
+2 SOUR @SBWJ12@
+2 SOUR @SHSF1@
+2 SOUR @SHSF3@
+2 SOUR @SHSF5@
+2 SOUR @SHSF8@
+2 SOUR @SHSF10@
+2 SOUR @SRWG22@
+1 FAMS @F969307@
+1 NOTE Morte à 68 ans à trois heures et demie du matin. Le registre cite son mari Michael et un témoin nommé Magnus Späth, du même hameau.
+1 SOUR @SRWG25@
+1 SOUR @SRWG26@
+1 SOUR @SBWJ12@
+1 SOUR @SHSF1@
+1 SOUR @SHSF3@
+1 SOUR @SHSF5@
+1 SOUR @SHSF8@
+1 SOUR @SHSF10@
+1 SOUR @SRWG22@
+0 @I969322@ INDI
+1 NAME Michael /SUHM/
+2 GIVN Michael
+2 SURN SUHM
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SGSU1@
+2 SOUR @SBWJ12@
+2 SOUR @SRWG16@
+2 SOUR @SHSF1@
+2 SOUR @SRWG22@
+1 FAMS @F969308@
+1 FAMS @F969312@
+1 NOTE En 1813, il est parrain du petit Felix Späth. Sept ans plus tard, devenu veuf, il épouse Kreszentia, sœur de son filleul.
+1 SOUR @SGSU1@
+1 SOUR @SBWJ12@
+1 SOUR @SRWG16@
+1 SOUR @SHSF1@
+1 SOUR @SRWG22@
+0 @I969323@ INDI
+1 NAME Magdalena /BAYER/
+2 GIVN Magdalena
+2 SURN BAYER
+1 SEX F
+1 DEAT
+2 DATE 21 JUN 1819
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SGSU1@
+2 SOUR @SGSU2@
+2 SOUR @SGSU8@
+2 SOUR @SBWJ12@
+2 SOUR @SGSU14@
+2 SOUR @SGSU15@
+1 BURI
+2 DATE 23 JUN 1819
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SGSU1@
+1 FAMS @F969308@
+1 NOTE Morte à 41 ans. La lecture Bayer vient du relevé de mariage de sa fille. Le manuscrit peut aussi se lire Breyer. Le mariage de 1805 avec Michael est une piste d’index.
+1 SOUR @SGSU1@
+1 SOUR @SGSU2@
+1 SOUR @SGSU8@
+1 SOUR @SBWJ12@
+1 SOUR @SGSU14@
+1 SOUR @SGSU15@
+0 @I969324@ INDI
+1 NAME Franziska /SPÄTH/
+2 GIVN Franziska
+2 SURN SPÄTH
+1 SEX F
+1 BIRT
+2 DATE 2 JUN 1839
+2 PLAC Haigerach, Bade, Allemagne
+2 SOUR @SBWJ9@
+2 SOUR @SBGW3@
+2 SOUR @SBGW2@
+2 SOUR @SVWL1@
+2 SOUR @SRWG7@
+1 FAMC @F969302@
+1 FAMS @F969309@
+1 NOTE En 1859, elle épouse Georg Walter quelques semaines avant le mariage de sa sœur Theresia. Marraine de deux de ses nièces, elle donne son prénom à celle de 1863.
+1 SOUR @SBWJ9@
+1 SOUR @SBGW3@
+1 SOUR @SBGW2@
+1 SOUR @SVWL1@
+1 SOUR @SRWG7@
+0 @I969325@ INDI
+1 NAME Georg /WALTER/
+2 GIVN Georg
+2 SURN WALTER
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SBGW3@
+2 SOUR @SRWG5@
+2 SOUR @SRWG7@
+2 SOUR @SRWG10@
+2 SOUR @SVWL1@
+2 SOUR @SBGW1@
+1 FAMS @F969309@
+1 NOTE Fils de Martin, époux de Franziska Späth. À distinguer du mineur Georg, époux de Karolina Biedermann. Le baptême de son neveu en 1869 ne précise pas si le parrain du même nom est bien lui.
+1 SOUR @SBGW3@
+1 SOUR @SRWG5@
+1 SOUR @SRWG7@
+1 SOUR @SRWG10@
+1 SOUR @SVWL1@
+1 SOUR @SBGW1@
+0 @I969326@ INDI
+1 NAME Caroline /WALTER/
+2 GIVN Caroline
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 5 NOV 1860
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBLB31@
+2 SOUR @SBLB32@
+2 SOUR @SBGW2@
+2 SOUR @SBGW3@
+1 FAMC @F969309@
+1 NOTE Sa tante Theresia Späth est sa marraine. Le curé l’identifie par le nom de Johann Walter, son mari.
+1 SOUR @SBLB31@
+1 SOUR @SBLB32@
+1 SOUR @SBGW2@
+1 SOUR @SBGW3@
+0 @I969327@ INDI
+1 NAME Carl Franz /WALTER/
+2 GIVN Carl Franz
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 28 JAN 1862
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRWG10@
+2 SOUR @SRWG11@
+2 SOUR @SBGW2@
+2 SOUR @SBGW3@
+1 FAMC @F969309@
+1 NOTE Au baptême de Carl Franz, sa marraine est la même que celle de Caroline et de Magnus.
+1 SOUR @SRWG10@
+1 SOUR @SRWG11@
+1 SOUR @SBGW2@
+1 SOUR @SBGW3@
+0 @I969328@ INDI
+1 NAME Magnus /WALTER/
+2 GIVN Magnus
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 22 SEP 1866
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRWG5@
+2 SOUR @SRWG6@
+2 SOUR @SBGW2@
+2 SOUR @SBGW3@
+1 BAPM
+2 DATE 23 SEP 1866
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRWG5@
+1 FAMC @F969309@
+1 NOTE Né à treize heures, il porte le prénom de son grand-père maternel. Sa tante Theresia est sa marraine.
+1 SOUR @SRWG5@
+1 SOUR @SRWG6@
+1 SOUR @SBGW2@
+1 SOUR @SBGW3@
+0 @I969329@ INDI
+1 NAME Joseph /WALTER/
+2 GIVN Joseph
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 1822
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SHAG1@
+1 DEAT
+2 DATE 20 DEC 1843
+2 PLAC Hagenbach, Zunsweier, Bade, Allemagne
+2 SOUR @SHAG3@
+2 SOUR @SHAG5@
+1 OCCU Mineur
+2 SOUR @SHAG1@
+2 SOUR @SHAG2@
+2 SOUR @SHAG3@
+2 SOUR @SHAG4@
+2 SOUR @SHAG5@
+2 SOUR @SHAG6@
+2 SOUR @SHAG7@
+1 BURI
+2 DATE 23 FEB 1844
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SHAG3@
+1 FAMC @F969007@
+1 NOTE Il meurt lors de l’explosion de grisou à la mine de Hagenbach. Son corps n’est remonté que le 22 février 1844. L’acte de sépulture lui donne 22 ans, le baptême en indique 21 révolus.
+1 SOUR @SHAG1@
+1 SOUR @SHAG2@
+1 SOUR @SHAG3@
+1 SOUR @SHAG4@
+1 SOUR @SHAG5@
+1 SOUR @SHAG6@
+1 SOUR @SHAG7@
+0 @I969330@ INDI
+1 NAME Xaver /WALTER/
+2 GIVN Xaver
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 8 SEP 1833
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SGWB6@
+2 SOUR @SBWJ10@
+2 SOUR @SGWB1@
+2 SOUR @SBWJ1@
+1 FAMC @F969007@
+1 NOTE Le registre de Berghaupten inscrit sa naissance au n° 16 entre celles de Franziska et de Johann.
+1 SOUR @SGWB6@
+1 SOUR @SBWJ10@
+1 SOUR @SGWB1@
+1 SOUR @SBWJ1@
+0 @I969331@ INDI
+1 NAME Theresia /WALTER/
+2 GIVN Theresia
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 15 AUG 1841
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBWJ3@
+2 SOUR @SRWG9@
+2 SOUR @SBWJ1@
+2 SOUR @SBWJ4@
+1 BAPM
+2 DATE 16 AUG 1841
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBWJ3@
+1 FAMC @F969007@
+1 FAMS @F969310@
+1 NOTE Sœur de Johann et de Franziska. En novembre 1863, quelques mois après la naissance de sa nièce Franziska, elle a un fils, Sebastian.
+1 SOUR @SBWJ3@
+1 SOUR @SRWG9@
+1 SOUR @SBWJ1@
+1 SOUR @SBWJ4@
+0 @I969332@ INDI
+1 NAME Sebastian /WALTER/
+2 GIVN Sebastian
+2 SURN WALTER
+1 SEX M
+1 BIRT
+2 DATE 9 NOV 1863
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRWG9@
+2 SOUR @SBWJ3@
+1 BAPM
+2 DATE 10 NOV 1863
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SRWG9@
+1 FAMC @F969310@
+1 NOTE Le registre nomme sa mère et ses deux grands-parents maternels, Anton Walter et Barbara Brüderle, déjà morts.
+1 SOUR @SRWG9@
+1 SOUR @SBWJ3@
+0 @I969333@ INDI
+1 NAME Karolina /BIEDERMANN/
+2 GIVN Karolina
+2 SURN BIEDERMANN
+1 SEX F
+1 BIRT
+2 DATE 8 SEP 1824
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SGWB10@
+1 DEAT
+2 DATE BEF 23 APR 1884
+2 SOUR @SGWB15@
+1 BAPM
+2 DATE 9 SEP 1824
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SGWB10@
+1 FAMS @F969311@
+1 NOTE Fille de Martin. En 1884, le bulletin du diocèse mentionne le don de cent marks fait par son mari pour une messe à sa mémoire.
+1 SOUR @SGWB8@
+1 SOUR @SGWB10@
+1 SOUR @SGWB11@
+1 SOUR @SGWB15@
+0 @I969334@ INDI
+1 NAME Luise Wilhelmine /WALTER/
+2 GIVN Luise Wilhelmine
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 27 NOV 1847
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SGWB12@
+2 SOUR @SGWB8@
+2 SOUR @SGWB9@
+1 BAPM
+2 DATE 28 NOV 1847
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SGWB12@
+1 FAMC @F969311@
+1 NOTE Le prénom est suivi en marge du nom Biedermann. Le curé y ajoute le mariage des parents et le nom Walter.
+1 SOUR @SGWB12@
+1 SOUR @SGWB8@
+1 SOUR @SGWB9@
+0 @I969335@ INDI
+1 NAME Euphrosina /WALTER/
+2 GIVN Euphrosina
+2 SURN WALTER
+1 SEX F
+1 BIRT
+2 DATE 31 JAN 1859
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SGWB13@
+2 SOUR @SGWB14@
+2 SOUR @SGWB8@
+2 SOUR @SBGW3@
+1 BAPM
+2 DATE 1 FEB 1859
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SGWB13@
+1 FAMC @F969311@
+1 NOTE Née à dix-huit heures trente, le soir même où un autre Georg Walter, fils de Martin, se marie à Berghaupten.
+1 SOUR @SGWB13@
+1 SOUR @SGWB14@
+1 SOUR @SGWB8@
+1 SOUR @SBGW3@
+0 @I969336@ INDI
+1 NAME Felix /SPÄTH/
+2 GIVN Felix
+2 SURN SPÄTH
+1 SEX M
+1 BIRT
+2 DATE 29 AUG 1813
+2 PLAC Haigerach, Bade, Allemagne
+2 SOUR @SRWG22@
+2 SOUR @SRWG23@
+2 SOUR @SRWG28@
+2 SOUR @SRWG29@
+1 DEAT
+2 DATE 7 SEP 1813
+2 PLAC Haigerach, Bade, Allemagne
+2 SOUR @SRWG28@
+1 BAPM
+2 DATE 29 AUG 1813
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRWG22@
+1 BURI
+2 DATE 9 SEP 1813
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SRWG28@
+1 FAMC @F969307@
+1 NOTE Mort à neuf jours. Michael Suhm de Schwärzenbach, son parrain, est aussi témoin à son décès.
+1 SOUR @SRWG22@
+1 SOUR @SRWG23@
+1 SOUR @SRWG28@
+1 SOUR @SRWG29@
+0 @I969337@ INDI
+1 NAME Joseph /SPÄTH/
+2 GIVN Joseph
+2 SURN SPÄTH
+1 SEX M
+1 DEAT
+2 DATE 31 DEC 1818
+2 PLAC Haigerach, Bade, Allemagne
+2 SOUR @SHSF3@
+2 SOUR @SHSF4@
+1 BURI
+2 DATE 2 JAN 1819
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SHSF3@
+1 FAMC @F969307@
+1 NOTE Mort à 21 ans le dernier jour de l’année. Son inhumation a lieu le 2 janvier 1819.
+1 SOUR @SHSF3@
+1 SOUR @SHSF4@
+0 @I969338@ INDI
+1 NAME Kreszentia /SPÄTH/
+2 GIVN Kreszentia
+2 SURN SPÄTH
+1 SEX F
+1 FAMC @F969307@
+1 FAMS @F969312@
+1 NOTE En 1820, elle épouse le veuf Michael Suhm. Lorsque la fille de Michael se marie en 1828 avec son frère Magnus, Kreszentia devient aussi sa belle-sœur.
+1 SOUR @SHSF1@
+1 SOUR @SHSF2@
+1 SOUR @SBWJ12@
+1 SOUR @SGSU1@
+0 @I969339@ INDI
+1 NAME Jakobina /SPÄTH/
+2 GIVN Jakobina
+2 SURN SPÄTH
+1 SEX F
+1 FAMC @F969307@
+1 FAMS @F969313@
+1 NOTE Comme celui de Magnus l’année suivante, son mariage mentionne une dispense de parenté du deuxième degré. Les grands-parents communs restent inconnus.
+1 SOUR @SHSF5@
+1 SOUR @SHSF6@
+1 SOUR @SHFI5@
+1 SOUR @SHFI6@
+0 @I969340@ INDI
+1 NAME Theodor /BRÜDERLE/
+2 GIVN Theodor
+2 SURN BRÜDERLE
+1 SEX M
+1 FAMS @F969313@
+1 NOTE Fils d’Andreas Brüderle, il épouse Jakobina à dix heures du matin à Gengenbach.
+1 SOUR @SHSF5@
+1 SOUR @SHSF6@
+0 @I969341@ INDI
+1 NAME Benedict /SPÄTH/
+2 GIVN Benedict
+2 SURN SPÄTH
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SHSF7@
+2 SOUR @SHSF8@
+2 SOUR @SHSF9@
+2 SOUR @SHSF12@
+1 FAMC @F969307@
+1 FAMS @F969314@
+1 NOTE Les bans figurent à Gengenbach en juin 1831. La cérémonie se déroule le mois suivant à Nordrach.
+1 SOUR @SHSF7@
+1 SOUR @SHSF8@
+1 SOUR @SHSF9@
+1 SOUR @SHSF12@
+0 @I969342@ INDI
+1 NAME Katharina /HIMBELE/
+2 GIVN Katharina
+2 SURN HIMBELE
+1 SEX F
+1 FAMS @F969314@
+1 NOTE Le mariage est inscrit au n° 11 à Nordrach, page 49. Elle a un fils prénommé Benedikt en 1837.
+1 SOUR @SHSF8@
+1 SOUR @SHSF9@
+1 SOUR @SHSF12@
+0 @I969343@ INDI
+1 NAME Michael /SPÄTH/
+2 GIVN Michael
+2 SURN SPÄTH
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SHSF10@
+2 SOUR @SHSF11@
+2 SOUR @SHSF12@
+1 FAMC @F969307@
+1 FAMS @F969315@
+1 NOTE Comme son père, il est cultivateur à Haigerach. Le registre de Nordrach le nomme au baptême de son neveu.
+1 SOUR @SHSF10@
+1 SOUR @SHSF11@
+1 SOUR @SHSF12@
+0 @I969344@ INDI
+1 NAME Franziska /WÜSSLER/
+2 GIVN Franziska
+2 SURN WÜSSLER
+1 SEX F
+1 FAMS @F969315@
+1 NOTE Fille de Georg Wüßler de Mittelbach et épouse de Michael Späth. Son nom apparaît aussi au baptême de Benedikt à Nordrach.
+1 SOUR @SHSF10@
+1 SOUR @SHSF11@
+1 SOUR @SHSF12@
+0 @I969345@ INDI
+1 NAME Benedikt /SPÄTH/
+2 GIVN Benedikt
+2 SURN SPÄTH
+1 SEX M
+1 BIRT
+2 DATE 31 MAR 1837
+2 PLAC Nordrach, Bade, Allemagne
+2 SOUR @SHSF12@
+2 SOUR @SHSF13@
+2 SOUR @SHSF8@
+1 BAPM
+2 DATE 1 APR 1837
+2 PLAC Nordrach, Bade, Allemagne
+2 SOUR @SHSF12@
+1 FAMC @F969314@
+1 NOTE Né à une heure du matin et baptisé le lendemain. Il porte le prénom de son père.
+1 SOUR @SHSF12@
+1 SOUR @SHSF13@
+1 SOUR @SHSF8@
+0 @I969350@ INDI
+1 NAME Joseph /WÜSSLER/
+2 GIVN Joseph
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 22 OCT 1841
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SBAW15@
+2 SOUR @SBAW13@
+2 SOUR @SBAW14@
+2 SOUR @SKWA1@
+2 SOUR @SBLB27@
+1 OCCU Journalier
+2 SOUR @SBAW15@
+2 SOUR @SBAW13@
+2 SOUR @SBAW14@
+2 SOUR @SKWA1@
+2 SOUR @SBLB27@
+1 FAMC @F969317@
+1 FAMS @F969316@
+1 NOTE Le mariage le donne originaire de Reichenbach. Son acte de naissance situe la maison de ses parents dans le vallon de Schwärzenbach.
+1 SOUR @SBAW15@
+1 SOUR @SBAW13@
+1 SOUR @SBAW14@
+1 SOUR @SKWA1@
+1 SOUR @SBLB27@
+0 @I969351@ INDI
+1 NAME Maria Theresia /BRÜDERLE/
+2 GIVN Maria Theresia
+2 SURN BRÜDERLE
+1 SEX F
+1 BIRT
+2 DATE 13 JUL 1848
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBAW16@
+2 SOUR @SBAW13@
+2 SOUR @SAWZ1@
+2 SOUR @SAWZ4@
+2 SOUR @SBAW14@
+2 SOUR @SKWA1@
+1 FAMC @F969318@
+1 FAMS @F969316@
+1 NOTE Dans l’acte de naissance, elle porte deux prénoms. On retrouve le second, Theresia, au baptême de ses enfants. Sa sœur Karolina est marraine en 1868 puis en 1869.
+1 SOUR @SBAW16@
+1 SOUR @SBAW13@
+1 SOUR @SAWZ1@
+1 SOUR @SAWZ4@
+1 SOUR @SBAW14@
+1 SOUR @SKWA1@
+0 @I969352@ INDI
+1 NAME Theresia /WÜSSLER/
+2 GIVN Theresia
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 27 JUL 1868
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBAW14@
+1 DEAT
+2 DATE 26 MAY 1869
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBLB27@
+1 BAPM
+2 DATE 28 JUL 1868
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBAW14@
+1 BURI
+2 DATE 28 MAY 1869
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBLB27@
+1 FAMC @F969316@
+1 NOTE Elle meurt la veille de ses dix mois. À la page des décès, le texte la dit âgée de dix mois et la marge lui donne un an.
+1 SOUR @SBAW14@
+1 SOUR @SBLB27@
+1 SOUR @SBLB28@
+0 @I969353@ INDI
+1 NAME Karolina /WÜSSLER/
+2 GIVN Karolina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 12 NOV 1869
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA1@
+2 SOUR @SKWA2@
+2 SOUR @SBAW13@
+2 SOUR @SKWA3@
+1 BAPM
+2 DATE 13 NOV 1869
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA1@
+1 FAMC @F969316@
+1 NOTE Née à onze heures du soir, elle tient son prénom de sa marraine Karolina Brüderle, épouse de Georg Geppert.
+1 SOUR @SKWA1@
+1 SOUR @SKWA2@
+1 SOUR @SBAW13@
+1 SOUR @SKWA3@
+0 @I969354@ INDI
+1 NAME Franziska /WÜSSLER/
+2 GIVN Franziska
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 1871
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBAW3@
+2 SOUR @SBAW17@
+2 SOUR @SBAW1@
+1 FAMC @F969316@
+2 STAT challenged
+1 NOTE Signalée par les relevés des baptêmes. La filiation doit être vérifiée dans le registre.
+1 SOUR @SBAW3@
+1 SOUR @SBAW17@
+1 SOUR @SBAW1@
+0 @I969355@ INDI
+1 NAME Joseph /WÜSSLER/
+2 GIVN Joseph
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 1875
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBAW6@
+2 SOUR @SBAW17@
+2 SOUR @SBLB13@
+2 SOUR @SBLB14@
+2 SOUR @SBLB15@
+1 FAMC @F969316@
+2 STAT challenged
+1 NOTE Les anniversaires du maître charron Josef Wußler indiquent une naissance le 17 juillet 1875. Un acte reste nécessaire pour savoir si le fils de Joseph a exercé ce métier.
+1 SOUR @SBAW6@
+1 SOUR @SBAW17@
+1 SOUR @SBLB13@
+1 SOUR @SBLB14@
+1 SOUR @SBLB15@
+0 @I969356@ INDI
+1 NAME Euphrosina /WÜSSLER/
+2 GIVN Euphrosina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 1876
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBAW5@
+2 SOUR @SBAW17@
+2 SOUR @SWAI1@
+1 FAMC @F969316@
+2 STAT challenged
+1 NOTE Le prénom apparaît déjà dans la génération précédente chez une sœur du père présumé, née en 1847.
+1 SOUR @SBAW5@
+1 SOUR @SBAW17@
+1 SOUR @SWAI1@
+0 @I969357@ INDI
+1 NAME Luise /WÜSSLER/
+2 GIVN Luise
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 1879
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBAW9@
+2 SOUR @SBAW17@
+2 SOUR @SBAW1@
+1 FAMC @F969316@
+2 STAT challenged
+1 NOTE Le relevé des baptêmes situe cette naissance entre Euphrosina et Andreas.
+1 SOUR @SBAW9@
+1 SOUR @SBAW17@
+1 SOUR @SBAW1@
+0 @I969358@ INDI
+1 NAME Andreas /WÜSSLER/
+2 GIVN Andreas
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 1881
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBAW4@
+2 SOUR @SBAW17@
+2 SOUR @SBAW15@
+1 FAMC @F969316@
+2 STAT challenged
+1 NOTE Comme le père de Joseph, il porte le prénom Andreas. Son acte complet reste à lire.
+1 SOUR @SBAW4@
+1 SOUR @SBAW17@
+1 SOUR @SBAW15@
+0 @I969359@ INDI
+1 NAME Anna /WÜSSLER/
+2 GIVN Anna
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 1882
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBAW1@
+2 SOUR @SBAW2@
+2 SOUR @SBAW12@
+2 SOUR @SBAW17@
+2 SOUR @SBAW13@
+2 SOUR @SBLB16@
+2 SOUR @SBLB3@
+2 SOUR @SWUS2@
+1 FAMC @F969316@
+2 STAT challenged
+1 ASSO @I27@
+2 RELA Identité possible
+2 SOUR @SBAW1@
+2 SOUR @SBAW2@
+2 SOUR @SBLB16@
+2 SOUR @SBLB3@
+2 SOUR @SWUS2@
+1 NOTE L’index des baptêmes de Berghaupten donne Josef Wüssler et Theresia Brüderle pour parents. Le relevé par les deux noms situe la naissance en 1882. Aucun acte ne démontre encore qu’elle est l’épouse du mineur Georg Walter.
+1 SOUR @SBAW1@
+1 SOUR @SBAW2@
+1 SOUR @SBAW12@
+1 SOUR @SBAW17@
+1 SOUR @SBAW13@
+1 SOUR @SBLB16@
+1 SOUR @SBLB3@
+1 SOUR @SWUS2@
+0 @I969360@ INDI
+1 NAME Theresia /WÜSSLER/
+2 GIVN Theresia
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 1885
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBAW17@
+2 SOUR @SBAW14@
+2 SOUR @SBLB27@
+1 FAMC @F969316@
+2 STAT challenged
+1 NOTE Un relevé de 1885 redonne le prénom de Theresia, porté par la fille du couple morte en 1869.
+1 SOUR @SBAW17@
+1 SOUR @SBAW14@
+1 SOUR @SBLB27@
+0 @I969361@ INDI
+1 NAME Katharina /WÜSSLER/
+2 GIVN Katharina
+2 SURN WÜSSLER
+1 SEX F
+1 FAMC @F969316@
+2 STAT challenged
+1 NOTE L’index suggère ce lien. La date de naissance et le rang dans la fratrie sont inconnus.
+1 SOUR @SBAW8@
+1 SOUR @SBAW1@
+0 @I969362@ INDI
+1 NAME Andreas /WÜSSLER/
+2 GIVN Andreas
+2 SURN WÜSSLER
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SBGE4@
+2 SOUR @SBAW15@
+2 SOUR @SSWN5@
+2 SOUR @SWAI12@
+2 SOUR @SAWZ43@
+2 SOUR @SSWN17@
+2 SOUR @SPTR7@
+2 SOUR @SWAI31@
+2 SOUR @SPTR3@
+1 FAMC @F969319@
+1 FAMS @F969317@
+1 NOTE Cultivateur à Schwärzenbach, âgé de 26 ans à son mariage. Témoin à plusieurs mariages Armbruster entre 1837 et 1846.
+1 SOUR @SBGE4@
+1 SOUR @SBAW15@
+1 SOUR @SSWN5@
+1 SOUR @SWAI12@
+1 SOUR @SAWZ43@
+1 SOUR @SSWN17@
+1 SOUR @SPTR7@
+1 SOUR @SWAI31@
+1 SOUR @SPTR3@
+0 @I969363@ INDI
+1 NAME Maria Anna /ARMBRUSTER/
+2 GIVN Maria Anna
+2 SURN ARMBRUSTER
+1 SEX F
+1 FAMC @F969320@
+1 FAMS @F969317@
+1 NOTE Son mariage de 1831 lui donne 22 ans. Les deux baptêmes de Peterstal en 1812 et 1816 ne concordent pas avec cet âge. Garder à part l’épouse de Jakob Späth, mariée en 1839.
+1 SOUR @SBGE4@
+1 SOUR @SBAW15@
+1 SOUR @SSWN5@
+1 SOUR @SWAI12@
+1 SOUR @SSWN20@
+1 SOUR @SAPR1@
+1 SOUR @SAPR2@
+1 SOUR @SAWZ43@
+0 @I969364@ INDI
+1 NAME Benedikt /WÜSSLER/
+2 GIVN Benedikt
+2 SURN WÜSSLER
+1 SEX M
+1 DEAT
+2 DATE 10 MAR 1858
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SBGE24@
+2 SOUR @SBGE25@
+2 SOUR @SBGE4@
+2 SOUR @SBGE22@
+2 SOUR @SBGE28@
+2 SOUR @SBGE29@
+1 OCCU Cultivateur
+2 SOUR @SBGE24@
+2 SOUR @SBGE25@
+2 SOUR @SBGE4@
+2 SOUR @SBGE22@
+2 SOUR @SBGE28@
+2 SOUR @SBGE29@
+1 BURI
+2 DATE 13 MAR 1858
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SBGE24@
+1 FAMS @F969319@
+1 NOTE Mort à 80 ans, veuf d’Anna Maria Späth. Le registre semble lui donner le statut de Leibgedinger. Il aurait bénéficié d’une prestation à vie.
+1 SOUR @SBGE24@
+1 SOUR @SBGE25@
+1 SOUR @SBGE4@
+1 SOUR @SBGE22@
+1 SOUR @SBGE28@
+1 SOUR @SBGE29@
+0 @I969365@ INDI
+1 NAME Maria Anna /SPÄTH/
+2 GIVN Maria Anna
+2 SURN SPÄTH
+1 SEX F
+1 DEAT
+2 DATE 5 SEP 1823
+2 SOUR @SBGE22@
+2 SOUR @SBGE23@
+2 SOUR @SBGE4@
+2 SOUR @SBGE24@
+2 SOUR @SAWZ37@
+1 BURI
+2 DATE 7 SEP 1823
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SBGE22@
+1 FAMS @F969319@
+1 NOTE Morte à 54 ans. Les deux prénoms se présentent dans les deux ordres, Maria Anna et Anna Maria. Les mariages de Magdalena et Andreas donnent le même ménage.
+1 SOUR @SBGE22@
+1 SOUR @SBGE23@
+1 SOUR @SBGE4@
+1 SOUR @SBGE24@
+1 SOUR @SAWZ37@
+0 @I969366@ INDI
+1 NAME Magdalena /WÜSSLER/
+2 GIVN Magdalena
+2 SURN WÜSSLER
+1 SEX F
+1 FAMC @F969319@
+1 FAMS @F969321@
+1 NOTE Âgée de 18 ans au mariage. Elle devient la marraine de plusieurs enfants de son frère Andreas, dont deux filles qui portent son prénom.
+1 SOUR @SAWZ37@
+1 SOUR @SAWZ38@
+1 SOUR @SBGE4@
+1 SOUR @SSWN5@
+1 SOUR @SSWN1@
+1 SOUR @SSWN15@
+1 SOUR @SWAI12@
+0 @I969367@ INDI
+1 NAME Johann Paul /BRAUN/
+2 GIVN Johann Paul
+2 SURN BRAUN
+1 SEX M
+1 FAMS @F969321@
+1 NOTE Il a 23 ans quand il épouse Magdalena en 1827. En janvier 1855, elle est nommée comme épouse de Paul Braun au baptême de Georg.
+1 SOUR @SAWZ37@
+1 SOUR @SAWZ38@
+1 SOUR @SWAI12@
+0 @I969368@ INDI
+1 NAME Johannes /ARMBRUSTER/
+2 GIVN Johannes
+2 SURN ARMBRUSTER
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SBGE4@
+2 SOUR @SSWN20@
+2 SOUR @SWAI28@
+2 SOUR @SWAI29@
+2 SOUR @SKWA19@
+2 SOUR @SKWA20@
+2 SOUR @SPTR1@
+1 FAMS @F969320@
+1 NOTE Son nom accompagne celui de Christina Boschert à la Rench puis à Mittelbach. Le veuf mort à Mittelbach le 29 mai 1850 à 70 ans pourrait être lui. L’acte ne nomme pas son épouse.
+1 SOUR @SBGE4@
+1 SOUR @SSWN20@
+1 SOUR @SWAI28@
+1 SOUR @SWAI29@
+1 SOUR @SKWA19@
+1 SOUR @SKWA20@
+1 SOUR @SPTR1@
+0 @I969369@ INDI
+1 NAME Christina /BOSCHERT/
+2 GIVN Christina
+2 SURN BOSCHERT
+1 SEX F
+1 DEAT
+2 DATE 3 JUL 1844
+2 PLAC Mittelbach, Bade, Allemagne
+2 SOUR @SSWN20@
+2 SOUR @SSWN21@
+2 SOUR @SBGE4@
+2 SOUR @SSWN17@
+2 SOUR @SWAI31@
+1 BURI
+2 DATE 5 JUL 1844
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSWN20@
+1 FAMS @F969320@
+1 NOTE À Mittelbach, son nom est écrit deux fois à l’acte de décès n° 92. L’index du mariage de son fils Joseph propose la variante Bossert.
+1 SOUR @SSWN20@
+1 SOUR @SSWN21@
+1 SOUR @SBGE4@
+1 SOUR @SSWN17@
+1 SOUR @SWAI31@
+0 @I969370@ INDI
+1 NAME Franziska /WÜSSLER/
+2 GIVN Franziska
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 27 FEB 1832
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SSWN5@
+1 DEAT
+2 DATE 9 APR 1854
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SWAI14@
+1 BAPM
+2 DATE 28 FEB 1832
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSWN5@
+1 BURI
+2 DATE 11 APR 1854
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAI14@
+1 FAMC @F969317@
+1 NOTE Née à dix-sept heures. La première enfant retrouvée d’Andreas et de Maria Anna meurt célibataire à 22 ans. Le curé écrit alors Franzisca.
+1 SOUR @SSWN5@
+1 SOUR @SSWN6@
+1 SOUR @SWAI14@
+1 SOUR @SWAI15@
+0 @I969371@ INDI
+1 NAME Maria Anna /WÜSSLER/
+2 GIVN Maria Anna
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 8 APR 1833
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SSWN7@
+2 SOUR @SSWN8@
+1 BAPM
+2 DATE 8 APR 1833
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSWN7@
+1 FAMC @F969317@
+1 NOTE Elle porte les deux prénoms de sa mère. Joseph Armbruster et Magdalena Wüßler sont de nouveau parrain et marraine.
+1 SOUR @SSWN7@
+1 SOUR @SSWN8@
+0 @I969372@ INDI
+1 NAME Wilhelm /WÜSSLER/
+2 GIVN Wilhelm
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 8 MAY 1834
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SSWN9@
+2 SOUR @SSWN10@
+2 SOUR @SWAI16@
+2 SOUR @SWAI17@
+2 SOUR @SWAI18@
+1 BAPM
+2 DATE 8 MAY 1834
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSWN9@
+1 FAMC @F969317@
+1 FAMS @F969322@
+1 NOTE En 1860, il épouse une jeune femme du même nom de famille, originaire d’Ohlsbach.
+1 SOUR @SSWN9@
+1 SOUR @SSWN10@
+1 SOUR @SWAI16@
+1 SOUR @SWAI17@
+1 SOUR @SWAI18@
+0 @I969373@ INDI
+1 NAME Carolina /WÜSSLER/
+2 GIVN Carolina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 15 JAN 1836
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SSWN11@
+2 SOUR @SSWN17@
+1 BAPM
+2 DATE 16 JAN 1836
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSWN11@
+1 FAMC @F969317@
+1 NOTE Quatrième enfant de la fratrie à avoir son oncle Joseph pour parrain et sa tante Magdalena pour marraine.
+1 SOUR @SSWN11@
+1 SOUR @SSWN17@
+0 @I969374@ INDI
+1 NAME Magdalena /WÜSSLER/
+2 GIVN Magdalena
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 4 MAY 1839
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SSWN1@
+1 DEAT
+2 DATE 3 FEB 1842
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SBLB29@
+1 BAPM
+2 DATE 5 MAY 1839
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSWN1@
+1 FAMC @F969317@
+1 NOTE Prénommée comme sa tante et marraine. À la naissance d’une autre Magdalena dans la famille, elle est morte depuis près de trois ans.
+1 SOUR @SSWN1@
+1 SOUR @SSWN2@
+1 SOUR @SBLB29@
+1 SOUR @SSWN15@
+0 @I969375@ INDI
+1 NAME Catharina /WÜSSLER/
+2 GIVN Catharina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 22 OCT 1843
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SSWN12@
+2 SOUR @SSWN13@
+2 SOUR @SBAW15@
+1 BAPM
+2 DATE 22 OCT 1843
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSWN12@
+1 FAMC @F969317@
+1 NOTE Née le jour des deux ans de son frère Joseph. Johannes Armbruster représente le parrain au baptême.
+1 SOUR @SSWN12@
+1 SOUR @SSWN13@
+1 SOUR @SBAW15@
+0 @I969376@ INDI
+1 NAME Magdalena /WÜSSLER/
+2 GIVN Magdalena
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 2 FEB 1845
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SSWN15@
+2 SOUR @SSWN16@
+2 SOUR @SBLB29@
+2 SOUR @SAWZ37@
+1 BAPM
+2 DATE 2 FEB 1845
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSWN15@
+1 FAMC @F969317@
+1 NOTE À deux heures du matin, une seconde petite Magdalena naît dans la famille. Comme sa sœur avant elle, elle a pour marraine la sœur de son père.
+1 SOUR @SSWN15@
+1 SOUR @SSWN16@
+1 SOUR @SBLB29@
+1 SOUR @SAWZ37@
+0 @I969377@ INDI
+1 NAME Euphrosina /WÜSSLER/
+2 GIVN Euphrosina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 11 NOV 1847
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWAI1@
+2 SOUR @SWAI2@
+2 SOUR @SWAI3@
+1 FAMC @F969317@
+1 NOTE L’acte commence à la page 217 et les signatures se trouvent au début de la suivante.
+1 SOUR @SWAI1@
+1 SOUR @SWAI2@
+1 SOUR @SWAI3@
+0 @I969378@ INDI
+1 NAME Johann Paul /WÜSSLER/
+2 GIVN Johann Paul
+2 SURN WÜSSLER
+1 SEX M
+1 BAPM
+2 DATE 4 MAR 1850
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAI4@
+1 FAMC @F969317@
+1 NOTE Le 4 mars 1850 est la date du baptême. Sa naissance n’est pas datée sur cette fiche.
+1 SOUR @SWAI4@
+1 SOUR @SWAI5@
+0 @I969379@ INDI
+1 NAME Lorenz /WÜSSLER/
+2 GIVN Lorenz
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 14 NOV 1851
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWAI6@
+1 DEAT
+2 DATE 14 NOV 1851
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWAI8@
+1 BAPM
+2 DATE 14 NOV 1851
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWAI6@
+1 FAMC @F969317@
+1 NOTE Né à huit heures et demie du matin, il reçoit un baptême d’urgence à la naissance. Le curé porte sa mort à la page 529 du registre des décès.
+1 SOUR @SWAI6@
+1 SOUR @SWAI7@
+1 SOUR @SWAI8@
+1 SOUR @SWAI9@
+0 @I969380@ INDI
+1 NAME Jakobina /WÜSSLER/
+2 GIVN Jakobina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 27 MAY 1853
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWAI10@
+2 SOUR @SWAI11@
+2 SOUR @SWAI14@
+1 BAPM
+2 DATE 28 MAY 1853
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAI10@
+1 FAMC @F969317@
+1 NOTE Inscrite sous la forme Jacobina dans la table. Elle n’a pas encore un an quand sa sœur Franziska meurt.
+1 SOUR @SWAI10@
+1 SOUR @SWAI11@
+1 SOUR @SWAI14@
+0 @I969381@ INDI
+1 NAME Georg /WÜSSLER/
+2 GIVN Georg
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 3 JAN 1855
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWAI12@
+2 SOUR @SWAI13@
+2 SOUR @SAWZ37@
+1 BAPM
+2 DATE 4 JAN 1855
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAI12@
+1 FAMC @F969317@
+1 NOTE Dernier enfant retrouvé du couple. Sa tante Magdalena est encore sa marraine, près de vingt-trois ans après le baptême de Franziska.
+1 SOUR @SWAI12@
+1 SOUR @SWAI13@
+1 SOUR @SAWZ37@
+0 @I969382@ INDI
+1 NAME Theresia /WÜSSLER/
+2 GIVN Theresia
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 15 OCT 1837
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAI18@
+1 FAMC @F969323@
+1 FAMS @F969322@
+1 NOTE Deux Theresia figurent sur la même double page. Les noms des parents et le village permettent de reconnaître celle qui épouse Wilhelm en 1860.
+1 SOUR @SWAI18@
+1 SOUR @SWAI19@
+1 SOUR @SWAI16@
+1 SOUR @SWAI20@
+0 @I969383@ INDI
+1 NAME Augustin /WÜSSLER/
+2 GIVN Augustin
+2 SURN WÜSSLER
+1 SEX M
+1 OCCU Maître cordonnier
+2 SOUR @SSWN17@
+2 SOUR @SWAI20@
+2 SOUR @SWAI21@
+2 SOUR @SWAI18@
+2 SOUR @SWAI16@
+1 FAMS @F969323@
+1 NOTE Âgé de 27 ans au mariage. Le jour des noces, Joseph Armbruster se marie aussi à Gengenbach.
+1 SOUR @SSWN17@
+1 SOUR @SWAI20@
+1 SOUR @SWAI21@
+1 SOUR @SWAI18@
+1 SOUR @SWAI16@
+0 @I969384@ INDI
+1 NAME Ursula /BAIER/
+2 GIVN Ursula
+2 SURN BAIER
+1 SEX F
+1 FAMS @F969323@
+1 NOTE Le mariage lui donne 22 ans. En octobre de la même année, elle donne naissance à Theresia.
+1 SOUR @SSWN17@
+1 SOUR @SWAI20@
+1 SOUR @SWAI21@
+1 SOUR @SWAI18@
+1 SOUR @SWAI16@
+0 @I969385@ INDI
+1 NAME Joseph /ARMBRUSTER/
+2 GIVN Joseph
+2 SURN ARMBRUSTER
+1 SEX M
+1 OCCU Journalier puis cultivateur
+2 SOUR @SSWN17@
+2 SOUR @SSWN18@
+2 SOUR @SSWN1@
+2 SOUR @SSWN12@
+2 SOUR @SBGE4@
+2 SOUR @SSWN5@
+1 FAMC @F969320@
+1 NOTE Âgé de 26 ans à son mariage en 1837. Le parrain des huit premiers enfants retrouvés de Maria Anna est journalier en 1839, cultivateur en 1843.
+1 SOUR @SSWN17@
+1 SOUR @SSWN18@
+1 SOUR @SSWN1@
+1 SOUR @SSWN12@
+1 SOUR @SBGE4@
+1 SOUR @SSWN5@
+0 @I969386@ INDI
+1 NAME Anton /ARMBRUSTER/
+2 GIVN Anton
+2 SURN ARMBRUSTER
+1 SEX M
+1 BIRT
+2 DATE 18 JAN 1815
+2 PLAC Peterstal, Bade, Allemagne
+2 SOUR @SPTR1@
+2 SOUR @SPTR2@
+2 SOUR @SPTR3@
+2 SOUR @SBGE4@
+1 BAPM
+2 DATE 18 JAN 1815
+2 PLAC Peterstal, Bade, Allemagne
+2 SOUR @SPTR1@
+1 FAMC @F969320@
+1 FAMS @F969324@
+1 NOTE Le mariage de septembre 1846 confirme le jour de sa naissance à Peterstal. Le jour de la cérémonie se lit tantôt 21, tantôt 24.
+1 SOUR @SPTR1@
+1 SOUR @SPTR2@
+1 SOUR @SPTR3@
+1 SOUR @SBGE4@
+0 @I969387@ INDI
+1 NAME Kunegunde /SIEFERT/
+2 GIVN Kunegunde
+2 SURN SIEFERT
+1 SEX F
+1 FAMS @F969324@
+1 NOTE Elle épouse Anton à Gengenbach en septembre 1846. Andreas Wüßler figure parmi les témoins.
+1 SOUR @SPTR3@
+0 @I969388@ INDI
+1 NAME Georg /ARMBRUSTER/
+2 GIVN Georg
+2 SURN ARMBRUSTER
+1 SEX M
+1 BIRT
+2 DATE 28 FEB 1819
+2 PLAC Mittelbach, Bade, Allemagne
+2 SOUR @SWAI28@
+2 SOUR @SWAI29@
+2 SOUR @SWAI30@
+2 SOUR @SWAI31@
+2 SOUR @SSWN20@
+1 OCCU Cultivateur
+2 SOUR @SWAI28@
+2 SOUR @SWAI29@
+2 SOUR @SWAI30@
+2 SOUR @SWAI31@
+2 SOUR @SSWN20@
+1 BAPM
+2 DATE 1 MAR 1819
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAI28@
+2 SOUR @SWAI29@
+1 FAMC @F969320@
+1 FAMS @F969331@
+1 NOTE Né à vingt-deux heures. Il épouse Catharina Wüßler quatre mois après la mort de sa mère.
+1 SOUR @SWAI28@
+1 SOUR @SWAI29@
+1 SOUR @SWAI30@
+1 SOUR @SWAI31@
+1 SOUR @SSWN20@
+0 @I969389@ INDI
+1 NAME Catharina /WÜSSLER/
+2 GIVN Catharina
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 19 OCT 1826
+2 SOUR @SWAI31@
+1 FAMS @F969331@
+1 NOTE Fille de Georg Wüßler et de Maria Anna Wüßler selon le mariage. Elle vient d’avoir 18 ans quand elle épouse Georg Armbruster.
+1 SOUR @SWAI31@
+0 @I969390@ INDI
+1 NAME Theresia /ARMBRUSTER/
+2 GIVN Theresia
+2 SURN ARMBRUSTER
+1 SEX F
+1 BIRT
+2 DATE 5 MAR 1821
+2 PLAC Mittelbach, Bade, Allemagne
+2 SOUR @SPTR4@
+2 SOUR @SPTR5@
+2 SOUR @SPTR6@
+2 SOUR @SPTR7@
+2 SOUR @SPTR9@
+1 BAPM
+2 DATE 5 MAR 1821
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SPTR4@
+1 FAMC @F969320@
+1 FAMS @F969332@
+1 NOTE Theres dans la marge du baptême. La date de naissance est reprise dans l’acte de mariage. Le relevé lui attribue à tort l’année de son époux.
+1 SOUR @SPTR4@
+1 SOUR @SPTR5@
+1 SOUR @SPTR6@
+1 SOUR @SPTR7@
+1 SOUR @SPTR9@
+0 @I969391@ INDI
+1 NAME Valerius /HUBER/
+2 GIVN Valerius
+2 SURN HUBER
+1 SEX M
+1 BIRT
+2 DATE 1812
+2 SOUR @SPTR7@
+2 SOUR @SPTR9@
+2 SOUR @SWAI4@
+2 SOUR @SWAI10@
+2 SOUR @SWAI12@
+1 OCCU Cultivateur
+2 SOUR @SPTR7@
+2 SOUR @SPTR9@
+2 SOUR @SWAI4@
+2 SOUR @SWAI10@
+2 SOUR @SWAI12@
+1 FAMS @F969332@
+1 NOTE Les registres citent Valerius Huber, cultivateur de Hinterohlsbach, comme parrain chez Andreas Wüßler et Maria Anna Armbruster.
+1 SOUR @SPTR7@
+1 SOUR @SPTR9@
+1 SOUR @SWAI4@
+1 SOUR @SWAI10@
+1 SOUR @SWAI12@
+0 @I969392@ INDI
+1 NAME Joseph /WÜSSLER/
+2 GIVN Joseph
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE FEB 1839
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAI22@
+2 SOUR @SWAI23@
+2 SOUR @SWAI18@
+1 FAMC @F969323@
+1 NOTE À Ohlsbach, le registre donne de nouveau Augustin Wüßler et Ursula Baier pour parents du petit Joseph, inscrit au n° 38.
+1 SOUR @SWAI22@
+1 SOUR @SWAI23@
+1 SOUR @SWAI18@
+0 @I969393@ INDI
+1 NAME Helena /WÜSSLER/
+2 GIVN Helena
+2 SURN WÜSSLER
+1 SEX F
+1 BIRT
+2 DATE 4 MAY 1844
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWAI24@
+2 SOUR @SWAI25@
+2 SOUR @SWAI18@
+1 FAMC @F969323@
+1 NOTE Le même couple figure en 1844 à la naissance de la petite Helena, sœur cadette de Theresia.
+1 SOUR @SWAI24@
+1 SOUR @SWAI25@
+1 SOUR @SWAI18@
+0 @I969400@ INDI
+1 NAME Carl /BRÜDERLE/
+2 GIVN Carl
+2 SURN BRÜDERLE
+1 SEX M
+1 DEAT
+2 DATE 23 SEP 1852
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ4@
+2 SOUR @SAWZ5@
+2 SOUR @SAWZ6@
+2 SOUR @SAWZ1@
+2 SOUR @SAWZ7@
+2 SOUR @SAWZ10@
+2 SOUR @SAWZ3@
+2 SOUR @SBAW16@
+2 SOUR @SBAW13@
+1 OCCU Journalier
+2 SOUR @SAWZ4@
+2 SOUR @SAWZ5@
+2 SOUR @SAWZ6@
+2 SOUR @SAWZ1@
+2 SOUR @SAWZ7@
+2 SOUR @SAWZ10@
+2 SOUR @SAWZ3@
+2 SOUR @SBAW16@
+2 SOUR @SBAW13@
+1 BURI
+2 DATE 25 SEP 1852
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ4@
+1 FAMC @F969325@
+2 STAT challenged
+1 FAMS @F969318@
+1 FAMS @F969327@
+1 NOTE Mort à 46 ans. Le mariage de 1832 le dit veuf. Le prénom, la profession et la succession des actes suggèrent qu’il est le marié de 1831. La filiation et le premier mariage restent à confirmer ensemble.
+1 SOUR @SAWZ4@
+1 SOUR @SAWZ5@
+1 SOUR @SAWZ6@
+1 SOUR @SAWZ1@
+1 SOUR @SAWZ7@
+1 SOUR @SAWZ10@
+1 SOUR @SAWZ3@
+1 SOUR @SBAW16@
+1 SOUR @SBAW13@
+0 @I969401@ INDI
+1 NAME Maria Anna /ZOPF/
+2 GIVN Maria Anna
+2 SURN ZOPF
+1 SEX F
+1 FAMC @F969326@
+2 STAT challenged
+1 FAMS @F969318@
+1 NOTE Le nom est aussi écrit Zapf. Le mariage nomme Josef et Catharina. La lecture Kranz pour la mère repose sur la comparaison avec les baptêmes du village et le mariage de Franziska.
+1 SOUR @SAWZ1@
+1 SOUR @SAWZ2@
+1 SOUR @SAWZ3@
+1 SOUR @SBAW16@
+1 SOUR @SAWZ4@
+1 SOUR @SAWZ13@
+1 SOUR @SAWZ14@
+1 SOUR @SAWZ23@
+1 SOUR @SAWZ29@
+0 @I969402@ INDI
+1 NAME Josef /BRÜDERLE/
+2 GIVN Josef
+2 SURN BRÜDERLE
+1 SEX M
+1 DEAT
+2 DATE BEF 17 FEB 1841
+2 SOUR @SAWZ7@
+2 SOUR @SAWZ15@
+2 SOUR @SAWZ17@
+2 SOUR @SAWZ3@
+2 SOUR @SWFB6@
+1 OCCU Bourgeois et journalier
+2 SOUR @SAWZ7@
+2 SOUR @SAWZ15@
+2 SOUR @SAWZ17@
+2 SOUR @SAWZ3@
+2 SOUR @SWFB6@
+1 FAMS @F969325@
+1 NOTE À la naissance de Johannes Evangelista, Josef signe au bas du registre. Le parrain de Franz Carl en 1841 est présenté comme fils du défunt Josef.
+1 SOUR @SAWZ7@
+1 SOUR @SAWZ15@
+1 SOUR @SAWZ17@
+1 SOUR @SAWZ3@
+1 SOUR @SWFB6@
+0 @I969403@ INDI
+1 NAME Maria Anna /ZAPF/
+2 GIVN Maria Anna
+2 SURN ZAPF
+1 SEX F
+1 DEAT
+2 DATE BEF 2 MAR 1863
+2 SOUR @SAWZ15@
+2 SOUR @SAWZ17@
+2 SOUR @SAWZ7@
+2 SOUR @SWFB6@
+1 FAMS @F969325@
+1 NOTE Mère de Johannes Evangelista et du charron Josef. Le même nom apparaît, moins lisible, dans le premier mariage de Carl.
+1 SOUR @SAWZ15@
+1 SOUR @SAWZ17@
+1 SOUR @SAWZ7@
+1 SOUR @SWFB6@
+0 @I969404@ INDI
+1 NAME Johannes Evangelista /BRÜDERLE/
+2 GIVN Johannes Evangelista
+2 SURN BRÜDERLE
+1 SEX M
+1 BIRT
+2 DATE 21 DEC 1810
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ15@
+1 DEAT
+2 DATE 6 JAN 1811
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ16@
+1 BAPM
+2 DATE 21 DEC 1810
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ15@
+1 FAMC @F969325@
+1 NOTE Baptisé à seize heures. Le parrain Matthias Walter et le père Josef signent sur la même page.
+1 SOUR @SAWZ15@
+1 SOUR @SAWZ16@
+0 @I969405@ INDI
+1 NAME Josef /BRÜDERLE/
+2 GIVN Josef
+2 SURN BRÜDERLE
+1 SEX M
+1 DEAT
+2 DATE 2 MAR 1863
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWFB6@
+2 SOUR @SWFB7@
+2 SOUR @SAWZ17@
+2 SOUR @SAWZ18@
+2 SOUR @SAWZ3@
+2 SOUR @SWFB8@
+1 OCCU Ouvrier charron
+2 SOUR @SWFB6@
+2 SOUR @SWFB7@
+2 SOUR @SAWZ17@
+2 SOUR @SAWZ18@
+2 SOUR @SAWZ3@
+2 SOUR @SWFB8@
+1 BURI
+2 DATE 5 MAR 1863
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWFB6@
+1 FAMC @F969325@
+1 NOTE Mort célibataire à 62 ans. Le registre de Gengenbach donne le n° 21. Le curé de Berghaupten a recopié cet acte au n° 9a.
+1 SOUR @SWFB6@
+1 SOUR @SWFB7@
+1 SOUR @SAWZ17@
+1 SOUR @SAWZ18@
+1 SOUR @SAWZ3@
+1 SOUR @SWFB8@
+0 @I969406@ INDI
+1 NAME Josef /ZAPF/
+2 GIVN Josef
+2 SURN ZAPF
+1 SEX M
+1 OCCU Journalier
+2 SOUR @SAWZ13@
+2 SOUR @SAWZ14@
+2 SOUR @SAWZ23@
+2 SOUR @SAWZ29@
+2 SOUR @SAWZ31@
+2 SOUR @SWFB4@
+1 FAMS @F969326@
+1 NOTE Le décès d’un veuf du même nom à l’Oberthal en 1837 ne précise pas le nom de sa femme.
+1 SOUR @SAWZ13@
+1 SOUR @SAWZ14@
+1 SOUR @SAWZ23@
+1 SOUR @SAWZ29@
+1 SOUR @SAWZ31@
+1 SOUR @SWFB4@
+0 @I969407@ INDI
+1 NAME Katharina /KRANZ/
+2 GIVN Katharina
+2 SURN KRANZ
+1 SEX F
+1 DEAT
+2 DATE 30 MAY 1831
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ31@
+2 SOUR @SAWZ32@
+2 SOUR @SAWZ13@
+2 SOUR @SAWZ14@
+2 SOUR @SAWZ23@
+2 SOUR @SAWZ29@
+1 FAMS @F969326@
+1 NOTE Morte à 59 ans. Le mariage de Franziska confirme cinq ans plus tard que sa mère est déjà décédée.
+1 SOUR @SAWZ31@
+1 SOUR @SAWZ32@
+1 SOUR @SAWZ13@
+1 SOUR @SAWZ14@
+1 SOUR @SAWZ23@
+1 SOUR @SAWZ29@
+0 @I969408@ INDI
+1 NAME Bernardus /ZAPF/
+2 GIVN Bernardus
+2 SURN ZAPF
+1 SEX M
+1 BAPM
+2 DATE 1 JAN 1810
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ13@
+1 FAMC @F969326@
+1 NOTE Le curé donne son nom en latin au baptême du 1ᵉʳ janvier 1810.
+1 SOUR @SAWZ13@
+1 SOUR @SAWZ14@
+0 @I969409@ INDI
+1 NAME Magdalena /ZAPF/
+2 GIVN Magdalena
+2 SURN ZAPF
+1 SEX F
+1 BIRT
+2 DATE 21 MAR 1815
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ14@
+2 SOUR @SWAI32@
+2 SOUR @SAWZ31@
+1 FAMC @F969326@
+1 NOTE La fille de Josef inscrite au registre des décès du 23 septembre 1831, âgée de seize ans et demi, est très probablement cette enfant.
+1 SOUR @SAWZ14@
+1 SOUR @SWAI32@
+1 SOUR @SAWZ31@
+0 @I969410@ INDI
+1 NAME Josef /ZAPF/
+2 GIVN Josef
+2 SURN ZAPF
+1 SEX M
+1 DEAT
+2 DATE 17 MAR 1827
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ23@
+2 SOUR @SAWZ24@
+2 SOUR @SAWZ13@
+2 SOUR @SAWZ14@
+1 BURI
+2 DATE 19 MAR 1827
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ23@
+1 FAMC @F969326@
+1 NOTE Le curé inscrit sa mort à neuf heures du matin et son inhumation le surlendemain à la même heure. L’âge paraît être de 26 ans.
+1 SOUR @SAWZ23@
+1 SOUR @SAWZ24@
+1 SOUR @SAWZ13@
+1 SOUR @SAWZ14@
+0 @I969411@ INDI
+1 NAME Franziska /ZAPF/
+2 GIVN Franziska
+2 SURN ZAPF
+1 SEX F
+1 FAMC @F969326@
+1 FAMS @F969330@
+1 NOTE Âgée de 26 ans au mariage. La marraine qu’on lit encore célibataire en 1835 est donnée quelques années plus tard comme épouse d’Andreas Wüßler.
+1 SOUR @SAWZ29@
+1 SOUR @SAWZ30@
+1 SOUR @SAWZ19@
+1 SOUR @SAWZ21@
+1 SOUR @SAWZ3@
+1 SOUR @SBAW16@
+0 @I969412@ INDI
+1 NAME Andreas /WÜSSLER/
+2 GIVN Andreas
+2 SURN WÜSSLER
+1 SEX M
+1 OCCU Journalier
+2 SOUR @SAWZ29@
+2 SOUR @SAWZ30@
+2 SOUR @SBAW16@
+2 SOUR @SBGE4@
+1 FAMS @F969330@
+1 NOTE Journalier à Ohlsbach, âgé de 27 ans en 1836. À distinguer d’Andreas de Schwärzenbach, époux de Maria Anna Armbruster.
+1 SOUR @SAWZ29@
+1 SOUR @SAWZ30@
+1 SOUR @SBAW16@
+1 SOUR @SBGE4@
+0 @I969413@ INDI
+1 NAME Maria Anna /BRÜDERLE/
+2 GIVN Maria Anna
+2 SURN BRÜDERLE
+1 SEX F
+1 DEAT
+2 DATE 24 MAR 1832
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ7@
+2 SOUR @SAWZ8@
+2 SOUR @SAWZ9@
+2 SOUR @SAWZ10@
+2 SOUR @SAWZ1@
+1 FAMS @F969327@
+1 NOTE Le même nom de famille est inscrit pour les deux époux au mariage de 1831. Elle meurt à 23 ans, treize jours après la naissance de Josef.
+1 SOUR @SAWZ7@
+1 SOUR @SAWZ8@
+1 SOUR @SAWZ9@
+1 SOUR @SAWZ10@
+1 SOUR @SAWZ1@
+0 @I969414@ INDI
+1 NAME Josef /BRÜDERLE/
+2 GIVN Josef
+2 SURN BRÜDERLE
+1 SEX M
+1 BIRT
+2 DATE 11 MAR 1832
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ9@
+1 DEAT
+2 DATE 14 JUN 1832
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ11@
+1 FAMC @F969327@
+2 STAT challenged
+1 NOTE Le petit Josef et sa mère meurent à moins de trois mois d’intervalle. À confirmer que le père est le veuf remarié en juillet 1832.
+1 SOUR @SAWZ9@
+1 SOUR @SAWZ10@
+1 SOUR @SAWZ11@
+1 SOUR @SAWZ7@
+1 SOUR @SAWZ1@
+0 @I969415@ INDI
+1 NAME Karl /BRÜDERLE/
+2 GIVN Karl
+2 SURN BRÜDERLE
+1 SEX M
+1 BIRT
+2 DATE 28 JUL 1835
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ19@
+1 DEAT
+2 DATE 6 MAR 1836
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ20@
+1 BAPM
+2 DATE 29 JUL 1835
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ19@
+1 FAMC @F969318@
+1 NOTE Comme son père il porte le prénom de Karl. Au baptême, les deux témoins sont encore célibataires.
+1 SOUR @SAWZ19@
+1 SOUR @SAWZ20@
+0 @I969416@ INDI
+1 NAME Carolina /BRÜDERLE/
+2 GIVN Carolina
+2 SURN BRÜDERLE
+1 SEX F
+1 BIRT
+2 DATE 11 APR 1837
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ21@
+2 SOUR @SAWZ22@
+2 SOUR @SKWA3@
+2 SOUR @SKWA4@
+2 SOUR @SKWA1@
+2 SOUR @SBAW14@
+1 BAPM
+2 DATE 12 APR 1837
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ21@
+1 FAMC @F969318@
+1 FAMS @F969328@
+1 NOTE Karolina au baptême et Carolina à son mariage. Elle est la marraine de deux filles de sa sœur Theresia.
+1 SOUR @SAWZ21@
+1 SOUR @SAWZ22@
+1 SOUR @SKWA3@
+1 SOUR @SKWA4@
+1 SOUR @SKWA1@
+1 SOUR @SBAW14@
+0 @I969417@ INDI
+1 NAME Franz Carl /BRÜDERLE/
+2 GIVN Franz Carl
+2 SURN BRÜDERLE
+1 SEX M
+1 BIRT
+2 DATE 16 FEB 1841
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ3@
+2 SOUR @SAWZ7@
+2 SOUR @SAWZ17@
+2 SOUR @SBAW16@
+1 BAPM
+2 DATE 17 FEB 1841
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ3@
+1 FAMC @F969318@
+1 NOTE Le texte de son baptême donne jusqu’aux noms des parents du parrain Josef Brüderle.
+1 SOUR @SAWZ3@
+1 SOUR @SAWZ7@
+1 SOUR @SAWZ17@
+1 SOUR @SBAW16@
+0 @I969418@ INDI
+1 NAME Georg /GEPPERT/
+2 GIVN Georg
+2 SURN GEPPERT
+1 SEX M
+1 BIRT
+2 DATE MAY 1835
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA6@
+2 SOUR @SKWA7@
+2 SOUR @SKWA3@
+2 SOUR @SKWA5@
+1 FAMC @F969329@
+1 FAMS @F969328@
+1 NOTE Le mariage désigne le fils de Josef et de Franziska Lienhard, né en mai. L’autre Georg, fils de Josef et de Katharina Walter, est né en avril.
+1 SOUR @SKWA6@
+1 SOUR @SKWA7@
+1 SOUR @SKWA3@
+1 SOUR @SKWA5@
+0 @I969419@ INDI
+1 NAME Josef /GEPPERT/
+2 GIVN Josef
+2 SURN GEPPERT
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SKWA6@
+2 SOUR @SKWA7@
+2 SOUR @SKWA3@
+1 FAMS @F969329@
+1 NOTE Père de Georg, le mari de Carolina Brüderle. En 1835, la table écrit le nom Gebhard.
+1 SOUR @SKWA6@
+1 SOUR @SKWA7@
+1 SOUR @SKWA3@
+0 @I969420@ INDI
+1 NAME Franziska /LIENHARD/
+2 GIVN Franziska
+2 SURN LIENHARD
+1 SEX F
+1 FAMS @F969329@
+1 NOTE Son nom dans le mariage de 1857 distingue les deux Georg Geppert de 1835.
+1 SOUR @SKWA6@
+1 SOUR @SKWA3@
+0 @I969421@ INDI
+1 NAME Barbara /GEPPERT/
+2 GIVN Barbara
+2 SURN GEPPERT
+1 SEX F
+1 BIRT
+2 DATE 4 DEC 1857
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA8@
+2 SOUR @SKWA9@
+2 SOUR @SKWA3@
+1 FAMC @F969328@
+1 NOTE Le premier enfant retrouvé de Georg et Carolina est une fille inscrite sous le n° 35.
+1 SOUR @SKWA8@
+1 SOUR @SKWA9@
+1 SOUR @SKWA3@
+0 @I969422@ INDI
+1 NAME Franz Carl /GEPPERT/
+2 GIVN Franz Carl
+2 SURN GEPPERT
+1 SEX M
+1 BIRT
+2 DATE 18 SEP 1860
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA10@
+2 SOUR @SKWA11@
+1 FAMC @F969328@
+1 NOTE Son acte de naissance commence au bas de la page 445 et se termine sur la page en face.
+1 SOUR @SKWA10@
+1 SOUR @SKWA11@
+0 @I969423@ INDI
+1 NAME Theodor /GEPPERT/
+2 GIVN Theodor
+2 SURN GEPPERT
+1 SEX M
+1 BIRT
+2 DATE 25 DEC 1863
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA12@
+2 SOUR @SKWA13@
+1 FAMC @F969328@
+1 NOTE Né le jour de Noël, deux ans et neuf mois avant son petit frère Gregor.
+1 SOUR @SKWA12@
+1 SOUR @SKWA13@
+0 @I969424@ INDI
+1 NAME Gregor /GEPPERT/
+2 GIVN Gregor
+2 SURN GEPPERT
+1 SEX M
+1 BIRT
+2 DATE 4 SEP 1866
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA14@
+1 DEAT
+2 DATE 4 SEP 1866
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA16@
+1 FAMC @F969328@
+1 NOTE Il ne vit que quelques minutes. Au pied de chaque acte, le curé a pris soin de noter la page de l’autre registre.
+1 SOUR @SKWA14@
+1 SOUR @SKWA15@
+1 SOUR @SKWA16@
+1 SOUR @SKWA17@
 0 @I969100@ INDI
 1 NAME Marie /SCHWARTZ/
 2 GIVN Marie
@@ -68997,9 +71363,12 @@
 0 @F969007@ FAM
 1 HUSB @I969004@
 1 WIFE @I969005@
+1 CHIL @I969329@
 1 CHIL @I969008@
 1 CHIL @I969000@
+1 CHIL @I969330@
 1 CHIL @I969006@
+1 CHIL @I969331@
 1 MARR
 2 DATE 5 FEB 1821
 2 PLAC Berghaupten, Bade, Allemagne
@@ -69013,6 +71382,444 @@
 1 CHIL @I969002@
 1 SOUR @SBWF1@
 1 SOUR @SBWF3@
+0 @F969300@ FAM
+1 HUSB @I969006@
+1 WIFE @I969300@
+1 CHIL @I969301@
+1 CHIL @I969302@
+1 CHIL @I969303@
+1 CHIL @I969304@
+1 CHIL @I969305@
+1 MARR
+2 DATE 10 MAR 1859
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBGW2@
+2 SOUR @SBWJ1@
+2 SOUR @SBWJ4@
+1 SOUR @SBGW2@
+1 SOUR @SBWJ1@
+1 SOUR @SBWJ4@
+0 @F969301@ FAM
+1 HUSB @I969306@
+1 WIFE @I969302@
+1 CHIL @I969307@
+1 MARR
+2 DATE 1886
+2 SOUR @SVOG0@
+2 SOUR @SVWL3@
+2 SOUR @SVWL19@
+1 SOUR @SVOG0@
+1 SOUR @SVWL3@
+1 SOUR @SVWL19@
+0 @F969302@ FAM
+1 HUSB @I969318@
+1 WIFE @I969319@
+1 CHIL @I969300@
+1 CHIL @I969324@
+1 MARR
+2 DATE 12 MAY 1828
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SBWJ12@
+2 SOUR @SRWG15@
+2 SOUR @SGSU8@
+2 SOUR @SRWG16@
+1 SOUR @SBWJ12@
+1 SOUR @SRWG15@
+1 SOUR @SGSU8@
+1 SOUR @SRWG16@
+0 @F969303@ FAM
+1 HUSB @I969307@
+1 WIFE @I969308@
+1 CHIL @I969309@
+1 MARR Y
+2 SOUR @SVWL10@
+2 SOUR @SVWL11@
+2 SOUR @SVOG14@
+2 SOUR @SVOG0@
+1 SOUR @SVWL10@
+1 SOUR @SVWL11@
+1 SOUR @SVOG14@
+1 SOUR @SVOG0@
+0 @F969304@ FAM
+1 HUSB @I969311@
+1 WIFE @I969312@
+1 CHIL @I969004@
+1 CHIL @I969313@
+1 SOUR @SBWJ10@
+1 SOUR @SBGE1@
+1 SOUR @SBGE5@
+0 @F969305@ FAM
+1 HUSB @I969314@
+1 WIFE @I969315@
+1 CHIL @I969005@
+1 CHIL @I969316@
+1 SOUR @SBWJ10@
+1 SOUR @SBGE2@
+0 @F969306@ FAM
+1 HUSB @I969317@
+1 WIFE @I969316@
+1 MARR
+2 DATE 16 JUL 1827
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBGE2@
+2 SOUR @SBGE3@
+1 SOUR @SBGE2@
+1 SOUR @SBGE3@
+0 @F969307@ FAM
+1 HUSB @I969320@
+1 WIFE @I969321@
+1 CHIL @I969318@
+1 CHIL @I969336@
+1 CHIL @I969337@
+1 CHIL @I969338@
+1 CHIL @I969339@
+1 CHIL @I969341@
+1 CHIL @I969343@
+1 SOUR @SRWG22@
+1 SOUR @SHSF3@
+1 SOUR @SHSF1@
+1 SOUR @SHSF5@
+1 SOUR @SHSF8@
+1 SOUR @SHSF10@
+1 SOUR @SBWJ12@
+1 SOUR @SRWG25@
+0 @F969308@ FAM
+1 HUSB @I969322@
+1 WIFE @I969323@
+1 CHIL @I969319@
+1 MARR
+2 DATE 1805
+2 SOUR @SGSU14@
+2 SOUR @SGSU15@
+2 SOUR @SGSU1@
+2 SOUR @SBWJ12@
+2 NOTE Mariage à confirmer sur le registre. Le millésime est celui des relevés des deux conjoints.
+1 SOUR @SGSU14@
+1 SOUR @SGSU15@
+1 SOUR @SGSU1@
+1 SOUR @SBWJ12@
+0 @F969309@ FAM
+1 HUSB @I969325@
+1 WIFE @I969324@
+1 CHIL @I969326@
+1 CHIL @I969327@
+1 CHIL @I969328@
+1 MARR
+2 DATE 31 JAN 1859
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBGW3@
+2 SOUR @SBWJ9@
+1 SOUR @SBGW3@
+1 SOUR @SBWJ9@
+0 @F969310@ FAM
+1 WIFE @I969331@
+1 CHIL @I969332@
+1 SOUR @SRWG9@
+0 @F969311@ FAM
+1 HUSB @I969008@
+1 WIFE @I969333@
+1 CHIL @I969334@
+1 CHIL @I969335@
+1 MARR
+2 DATE 27 APR 1848
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SGWB8@
+2 SOUR @SGWB9@
+1 SOUR @SGWB8@
+1 SOUR @SGWB9@
+0 @F969312@ FAM
+1 HUSB @I969322@
+1 WIFE @I969338@
+1 MARR
+2 DATE 9 OCT 1820
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SHSF1@
+2 SOUR @SHSF2@
+1 SOUR @SHSF1@
+1 SOUR @SHSF2@
+0 @F969313@ FAM
+1 HUSB @I969340@
+1 WIFE @I969339@
+1 MARR
+2 DATE 30 APR 1827
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SHSF5@
+2 SOUR @SHSF6@
+1 SOUR @SHSF5@
+1 SOUR @SHSF6@
+0 @F969314@ FAM
+1 HUSB @I969341@
+1 WIFE @I969342@
+1 CHIL @I969345@
+1 MARR
+2 DATE 11 JUL 1831
+2 PLAC Nordrach, Bade, Allemagne
+2 SOUR @SHSF7@
+2 SOUR @SHSF8@
+2 SOUR @SHSF9@
+1 SOUR @SHSF7@
+1 SOUR @SHSF8@
+1 SOUR @SHSF9@
+0 @F969315@ FAM
+1 HUSB @I969343@
+1 WIFE @I969344@
+1 MARR
+2 DATE 6 MAY 1833
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SHSF10@
+2 SOUR @SHSF11@
+1 SOUR @SHSF10@
+1 SOUR @SHSF11@
+0 @F969316@ FAM
+1 HUSB @I969350@
+1 WIFE @I969351@
+1 CHIL @I969352@
+1 CHIL @I969353@
+1 CHIL @I969354@
+1 CHIL @I969355@
+1 CHIL @I969356@
+1 CHIL @I969357@
+1 CHIL @I969358@
+1 CHIL @I969359@
+1 CHIL @I969360@
+1 CHIL @I969361@
+1 MARR
+2 DATE 19 AUG 1867
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SBAW13@
+2 SOUR @SBAW15@
+2 SOUR @SBAW16@
+1 SOUR @SBAW13@
+1 SOUR @SBAW15@
+1 SOUR @SBAW16@
+0 @F969317@ FAM
+1 HUSB @I969362@
+1 WIFE @I969363@
+1 CHIL @I969370@
+1 CHIL @I969371@
+1 CHIL @I969372@
+1 CHIL @I969373@
+1 CHIL @I969374@
+1 CHIL @I969350@
+1 CHIL @I969375@
+1 CHIL @I969376@
+1 CHIL @I969377@
+1 CHIL @I969378@
+1 CHIL @I969379@
+1 CHIL @I969380@
+1 CHIL @I969381@
+1 MARR
+2 DATE 14 FEB 1831
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SBGE4@
+2 SOUR @SBAW15@
+1 SOUR @SBGE4@
+1 SOUR @SBAW15@
+0 @F969318@ FAM
+1 HUSB @I969400@
+1 WIFE @I969401@
+1 CHIL @I969415@
+1 CHIL @I969416@
+1 CHIL @I969417@
+1 CHIL @I969351@
+1 MARR
+2 DATE 9 JUL 1832
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ1@
+2 SOUR @SAWZ2@
+2 SOUR @SBAW16@
+2 SOUR @SAWZ4@
+1 SOUR @SAWZ1@
+1 SOUR @SAWZ2@
+1 SOUR @SBAW16@
+1 SOUR @SAWZ4@
+0 @F969319@ FAM
+1 HUSB @I969364@
+1 WIFE @I969365@
+1 CHIL @I969362@
+1 CHIL @I969366@
+1 SOUR @SBGE4@
+1 SOUR @SBGE22@
+1 SOUR @SBGE24@
+1 SOUR @SAWZ37@
+0 @F969320@ FAM
+1 HUSB @I969368@
+1 WIFE @I969369@
+1 CHIL @I969363@
+1 CHIL @I969385@
+1 CHIL @I969386@
+1 CHIL @I969388@
+1 CHIL @I969390@
+1 SOUR @SBGE4@
+1 SOUR @SSWN17@
+1 SOUR @SPTR3@
+1 SOUR @SWAI31@
+1 SOUR @SPTR7@
+1 SOUR @SSWN20@
+0 @F969321@ FAM
+1 HUSB @I969367@
+1 WIFE @I969366@
+1 MARR
+2 DATE 13 AUG 1827
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SAWZ37@
+2 SOUR @SAWZ38@
+1 SOUR @SAWZ37@
+1 SOUR @SAWZ38@
+0 @F969322@ FAM
+1 HUSB @I969372@
+1 WIFE @I969382@
+1 MARR
+2 DATE 19 APR 1860
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAI16@
+2 SOUR @SWAI17@
+2 SOUR @SWAI18@
+2 SOUR @SSWN9@
+1 SOUR @SWAI16@
+1 SOUR @SWAI17@
+1 SOUR @SWAI18@
+1 SOUR @SSWN9@
+0 @F969323@ FAM
+1 HUSB @I969383@
+1 WIFE @I969384@
+1 CHIL @I969382@
+1 CHIL @I969392@
+1 CHIL @I969393@
+1 MARR
+2 DATE 10 JAN 1837
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSWN17@
+2 SOUR @SWAI20@
+2 SOUR @SWAI21@
+1 SOUR @SSWN17@
+1 SOUR @SWAI20@
+1 SOUR @SWAI21@
+0 @F969324@ FAM
+1 HUSB @I969386@
+1 WIFE @I969387@
+1 MARR
+2 DATE SEP 1846
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SPTR3@
+2 NOTE Les mentions du jour divergent entre le 21 et le 24 septembre dans le même acte.
+1 SOUR @SPTR3@
+0 @F969325@ FAM
+1 HUSB @I969402@
+1 WIFE @I969403@
+1 CHIL @I969400@
+1 CHIL @I969404@
+1 CHIL @I969405@
+1 SOUR @SAWZ15@
+1 SOUR @SAWZ17@
+1 SOUR @SWFB6@
+0 @F969326@ FAM
+1 HUSB @I969406@
+1 WIFE @I969407@
+1 CHIL @I969401@
+1 CHIL @I969408@
+1 CHIL @I969409@
+1 CHIL @I969410@
+1 CHIL @I969411@
+1 SOUR @SAWZ13@
+1 SOUR @SAWZ14@
+1 SOUR @SAWZ23@
+1 SOUR @SAWZ29@
+1 SOUR @SAWZ31@
+0 @F969327@ FAM
+1 HUSB @I969400@
+1 WIFE @I969413@
+1 CHIL @I969414@
+1 MARR
+2 DATE 26 APR 1831
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SAWZ7@
+2 SOUR @SAWZ8@
+2 SOUR @SAWZ10@
+2 SOUR @SAWZ1@
+2 NOTE Mariage à confirmer pour le Carl Brüderle remarié en 1832. L’acte de 1831 nomme ses parents, celui de 1832 indique seulement son veuvage.
+1 SOUR @SAWZ7@
+1 SOUR @SAWZ8@
+1 SOUR @SAWZ10@
+1 SOUR @SAWZ1@
+0 @F969328@ FAM
+1 HUSB @I969418@
+1 WIFE @I969416@
+1 CHIL @I969421@
+1 CHIL @I969422@
+1 CHIL @I969423@
+1 CHIL @I969424@
+1 MARR
+2 DATE 13 AUG 1857
+2 PLAC Berghaupten, Bade, Allemagne
+2 SOUR @SKWA3@
+2 SOUR @SKWA4@
+2 SOUR @SAWZ21@
+2 SOUR @SKWA6@
+1 SOUR @SKWA3@
+1 SOUR @SKWA4@
+1 SOUR @SAWZ21@
+1 SOUR @SKWA6@
+0 @F969329@ FAM
+1 HUSB @I969419@
+1 WIFE @I969420@
+1 CHIL @I969418@
+1 SOUR @SKWA6@
+1 SOUR @SKWA3@
+0 @F969330@ FAM
+1 HUSB @I969412@
+1 WIFE @I969411@
+1 MARR
+2 DATE 2 MAY 1836
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SAWZ29@
+2 SOUR @SAWZ30@
+1 SOUR @SAWZ29@
+1 SOUR @SAWZ30@
+0 @F969331@ FAM
+1 HUSB @I969388@
+1 WIFE @I969389@
+1 MARR
+2 DATE 18 NOV 1844
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAI31@
+1 SOUR @SWAI31@
+0 @F969332@ FAM
+1 HUSB @I969391@
+1 WIFE @I969390@
+1 MARR
+2 DATE 6 SEP 1841
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SPTR7@
+2 SOUR @SPTR4@
+1 SOUR @SPTR7@
+1 SOUR @SPTR4@
+0 @F969334@ FAM
+1 HUSB @I969346@
+1 WIFE @I969347@
+1 CHIL @I969306@
+1 MARR
+2 DATE 10 JAN 1853
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SVWL32@
+2 SOUR @SVWL33@
+2 SOUR @SVWL34@
+2 SOUR @SVWL37@
+1 SOUR @SVWL32@
+1 SOUR @SVWL33@
+1 SOUR @SVWL34@
+1 SOUR @SVWL37@
+0 @F969333@ FAM
+1 HUSB @I969310@
+1 WIFE @I969304@
+1 MARR
+2 DATE 8 OCT 1899
+2 SOUR @SVWL8@
+2 SOUR @SVWL9@
+2 SOUR @SVWL4@
+1 SOUR @SVWL8@
+1 SOUR @SVWL9@
+1 SOUR @SVWL4@
 0 @F969120@ FAM
 1 HUSB @I638@
 1 WIFE @I969100@
@@ -69704,6 +72511,9 @@
 1 SOUR @SKCP7@
 1 SOUR @SKCP8@
 1 SOUR @SKCP3@
+1 SOUR @SVWL1@
+1 SOUR @SRWG7@
+1 SOUR @SVWL5@
 1 SOUR @SBLB4@
 1 SOUR @SBAW2@
 1 SOUR @SBAW12@
@@ -69711,6 +72521,9 @@
 1 SOUR @SWUS3@
 1 SOUR @SWUS4@
 1 SOUR @SMH11@
+1 SOUR @SBAW13@
+1 SOUR @SBAW14@
+1 SOUR @SKWA1@
 0 @F14@ FAM
 1 HUSB @I28@
 1 WIFE @I29@
@@ -94066,4 +96879,153 @@
 0 @SAPR9@ SOUR
 1 TITL Filae • Baptême d’Anna Maria Armbruster, avec Johannes et le nom Boschert en 1816
 1 NOTE https://www.filae.com/search?ln=Armbruster&fn=Anna+Maria&ffn=Johannes&mln=Boschert&sy=1816&ey=1816&yf=5
+0 @SVWL1@ SOUR
+1 TITL Staatsarchiv Freiburg • Berghaupten, Theresia Walter, 20 juillet 1859, n° 31, p. 427, L 10 n° 1618
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482250-92
+0 @SVWL2@ SOUR
+1 TITL Filae • Gengenbach, deux mariages de filles de Johann Walter et Theresia Spaeth, recherche de 1870 à 1915
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Johann&mln=Spaeth&mfn=Theresia&sy=1870&ey=1915&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SVWL3@ SOUR
+1 TITL Filae • Les noms des deux parents et de Franz Xaver Vollmer au mariage de Franziska en 1886, filtre Gengenbach
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Franziska&pln=Vollmer&pfn=Franz+Xaver&ffn=Johann&mln=Spaeth&mfn=Theresia&sy=1886&ey=1886&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribo
+2 CONC urg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SVWL4@ SOUR
+1 TITL Filae • Seraphine Walter et Valentin Lehmann en 1899, Gengenbach, filtre sur les deux parents
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Seraphine&pln=Lehmann&pfn=Valentin&ffn=Johann&mln=Spaeth&mfn=Theresia&sy=1899&ey=1899&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg
+2 CONC %2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SVWL5@ SOUR
+1 TITL Filae • Les cinq entrées des baptêmes Walter, parents Johann et Theresia Späth
+1 NOTE https://www.filae.com/search?ln=Walter&ffn=Johann&mln=Spath&mfn=Theresia&sy=1859&ey=1900&yf=5&lon=8.23944&lat=48.7606&gid=2953504&fc=PPL&di=2892794&ri=2953481&pn=Baden-Baden%2C+District+de+Karlsruhe%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SVWL6@ SOUR
+1 TITL Filae • Seraphina Walter, résultat de 1874 avec les noms des deux parents
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Seraphina&ffn=Johann&mln=Sp%C3%A4th&mfn=Theresia&sy=1874&ey=1874&yf=5
+0 @SVWL7@ SOUR
+1 TITL Filae • Louise Walter, résultat de 1880 avec les noms des deux parents
+1 NOTE https://www.filae.com/search?ln=Walter&fn=Louise&ffn=Johann&mln=Spath&mfn=Theresia&sy=1880&ey=1880&yf=5
+0 @SVWL8@ SOUR
+1 TITL Der Kinzig-Bote • 9 mars 1954, n° 29, vue 3, les 80 ans de Serafine Lehmann née Walter
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198740
+0 @SVWL9@ SOUR
+1 TITL Badische Landesbibliothek • Serafine et Valentin Lehmann, la date de leurs noces et le métier de Valentin
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9198740/169,610,1000,1170/full/0/default.jpg
+0 @SVWL10@ SOUR
+1 TITL Der Kinzig-Bote • 5 octobre 1954, n° 118, vue 3, état civil, Marie Vollmer veuve de Franz Xaver
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199476
+0 @SVWL11@ SOUR
+1 TITL Badische Landesbibliothek • Rubrique des décès de Gengenbach en septembre 1954
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9199476/1080,2170,1020,600/full/0/default.jpg
+0 @SVWL12@ SOUR
+1 TITL Der Kinzig-Bote • 21 mars 1953, n° 34, vue 3, office pour le soldat disparu Otto Vollmer
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197523
+0 @SVWL13@ SOUR
+1 TITL Der Kinzig-Bote • 28 mars 1953, n° 37, vue 3, nouvel office pour Otto Vollmer
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197547
+0 @SVWL14@ SOUR
+1 TITL Der Kinzig-Bote • 20 mars 1954, n° 34, vue 3, messe de Gengenbach pour Otto
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198778
+0 @SVWL15@ SOUR
+1 TITL Der Kinzig-Bote • 19 août 1954, n° 98, vue 4, avis de décès de Franziska Bruder
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199313
+0 @SVWL16@ SOUR
+1 TITL Badische Landesbibliothek • Les Bruder de Gengenbach et d’Amérique, faire-part d’août 1954
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9199313/335,2380,2050,1300/full/0/default.jpg
+0 @SVWL17@ SOUR
+1 TITL Der Kinzig-Bote • 21 juin 1955, n° 72, vue 3, messe de Franziska Bruder et Maria Vollmer née Bruder
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9200393
+0 @SVWL18@ SOUR
+1 TITL Badische Landesbibliothek • Inventaire des microfilms, Ze 045 00 MR et Ze 100 01 MR pour 1956, p. 56
+1 NOTE https://www.blb-karlsruhe.de/files/user_upload/PDF/3_Service/Zeitungen_auf_Mikrofilm.pdf#page=57
+0 @SVWL19@ SOUR
+1 TITL Filae • Franz Xaver Vollmer, né en 1854, mariage en 1886 avec Franziska Walter, recherche par conjoint
+1 NOTE https://www.filae.com/search?ln=Vollmer&fn=Franz&pln=Walter&pfn=Franziska&sy=1886&ey=1886&yf=5
+0 @SVWL20@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, Franciscus Xaverius, n° 123 du 8 octobre 1854, p. 84, L 10 n° 1631
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482263-353
+0 @SVWL21@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, répertoire de 1854, Volmer Fr. Xaver, p. 84
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482263-360
+0 @SVWL22@ SOUR
+1 TITL Filae • Franz Xaver Vollmer, mariage en 1886 avec Franziska Walter, filtre Anna Maria Suhm
+1 NOTE https://www.filae.com/search?ln=Vollmer&fn=Franz&pln=Walter&pfn=Franziska&sy=1886&ey=1886&yf=5&mln=Suhm&mfn=Anna+Maria
+0 @SVWL23@ SOUR
+1 TITL Offenburger Tageblatt • 7 juin 1943, n° 131, vue 3, anniversaire anticipé de Franziska
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6430414
+0 @SVWL24@ SOUR
+1 TITL Offenburger Tageblatt • 7 juillet 1943, n° 156, vue 4, les 80 ans de Franziska
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6430533
+0 @SVWL25@ SOUR
+1 TITL Der Kinzig-Bote • 4 juillet 1950, n° 77, vue 3, les 87 ans de Franziska
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9193982
+0 @SVWL26@ SOUR
+1 TITL Offenburger Tageblatt • 4 juillet 1950, n° 85, vue 7, Franziska à Brückenhäuser 8
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6396337
+0 @SVWL27@ SOUR
+1 TITL Offenburger Tageblatt • 9 septembre 1950, n° 123, vue 9, Johanna Vollmer à la même adresse
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6396721
+0 @SVWL28@ SOUR
+1 TITL Offenburger Tageblatt • 24 janvier 1952, n° 13, vue 11, famille de Franz Xaver Vollmer
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6401860
+0 @SVWL29@ SOUR
+1 TITL Der Kinzig-Bote • 14 mars 1953, n° 31, vue 3, famille de Franz Xaver Vollmer
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9197497
+0 @SVWL32@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, mariage n° 1 du 10 janvier 1853, Johann Paul Vollmer, p. 435 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482263-287
+0 @SVWL33@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, suite du mariage de Johann Paul Vollmer et Anna Maria Suhm, p. 436 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482263-288
+0 @SVWL34@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, répertoire de 1853, Vollmer Joh. Paul, première ligne à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482263-300
+0 @SVWL35@ SOUR
+1 TITL Filae • Mariage de Franz Xaver Vollmer en 1886 avec les noms de Paul et d’Anna Maria Suhm
+1 NOTE https://www.filae.com/search?ln=Vollmer&fn=Franz&pln=Walter&pfn=Franziska&sy=1886&ey=1886&yf=5&mln=Suhm&mfn=Anna+Maria&ffn=Paul
+0 @SVWL36@ SOUR
+1 TITL Filae • Baptême de Franz en 1854 avec les noms de Johann Paul Vollmer et Anna Maria Suhm
+1 NOTE https://www.filae.com/search?ln=Vollmer&fn=Franz&mln=Suhm&mfn=Anna+Maria&ffn=Johann+Paul&sy=1854&ey=1854&yf=5
+0 @SVWL37@ SOUR
+1 TITL Filae • Mariage de Johann Paul Vollmer et d’Anna Maria Suhm en 1853
+1 NOTE https://www.filae.com/search?ln=Vollmer&fn=Paul&pln=Suhm&pfn=Anna+Maria&sy=1853&ey=1853&yf=5
+0 @SKGB1@ SOUR
+1 TITL Karlsruher Zeitung • 15 septembre 1904, M.671, Josef Walter et Karoline née Bürkle, volume I, p. 201
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/1782045/889,3276,770,549/full/0/default.jpg
+0 @SKGB2@ SOUR
+1 TITL Karlsruher Zeitung • 17 août 1905, U.388, Johann Walter et Anna née Vetter, volume I, p. 242
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/1783590/855,4440,852,575/full/0/default.jpg
+0 @SKGB3@ SOUR
+1 TITL Badische Landesbibliothek • Ortenauer Bote sur microfilm, Ze 104 00 MR, p. 34
+1 NOTE https://www.blb-karlsruhe.de/files/user_upload/PDF/3_Service/Zeitungen_auf_Mikrofilm.pdf#page=35
+0 @SKGB4@ SOUR
+1 TITL Deutsches Reichsgesetzblatt • Loi du 6 février 1875, § 46, affichage des bans et noms des parents
+1 NOTE https://de.wikisource.org/wiki/Gesetz_%C3%BCber_die_Beurkundung_des_Personenstandes_und_die_Eheschlie%C3%9Fung#%C2%A7._46.
+0 @SKGB5@ SOUR
+1 TITL Deutsches Reichsgesetzblatt • Loi du 6 février 1875, § 54, mentions du registre de mariage
+1 NOTE https://de.wikisource.org/wiki/Gesetz_%C3%BCber_die_Beurkundung_des_Personenstandes_und_die_Eheschlie%C3%9Fung#%C2%A7._54.
+0 @SKGB6@ SOUR
+1 TITL Deutsches Reichsgesetzblatt • Règlement du 25 mars 1899, §§ 22 et 23, dossiers et répertoire des bans
+1 NOTE https://de.wikisource.org/wiki/Bekanntmachung,_betreffend_Vorschriften_zur_Ausf%C3%BChrung_des_Gesetzes_%C3%BCber_die_Beurkundung_des_Personenstandes_und_die_Eheschlie%C3%9Fung#%C2%A7._22.
+0 @SKGB7@ SOUR
+1 TITL Deutsches Reichsgesetzblatt • Modèle F 1, 1899, p. 263, certificat de publication des bans, exemple imprimé
+1 NOTE https://upload.wikimedia.org/wikipedia/commons/6/67/Deutsches_Reichsgesetzblatt_1899_015_263.jpg
+0 @SKGB8@ SOUR
+1 TITL Deutsches Reichsgesetzblatt • Règlement du 25 mars 1899, § 7, modèles E et F
+1 NOTE https://de.wikisource.org/wiki/Bekanntmachung,_betreffend_Vorschriften_zur_Ausf%C3%BChrung_des_Gesetzes_%C3%BCber_die_Beurkundung_des_Personenstandes_und_die_Eheschlie%C3%9Fung#%C2%A7._7.
+0 @SDSB1@ SOUR
+1 TITL Luxroots • Sulzbach, rubrique P, changement de paroisse catholique en 1821, vue 882
+1 NOTE https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=882
+0 @SDSB2@ SOUR
+1 TITL Bistumsarchiv Speyer • St. Ingbert, St. Josef, baptêmes 1810–1829, ABSp 14.001.052.02, catalogue Archion
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-speyer/st-ingbert/st-josef/326619
+0 @SDSB3@ SOUR
+1 TITL Luxroots • Holz, rattachements de Heusweiler, rubrique P, vue 393
+1 NOTE https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=393
+0 @SDSB4@ SOUR
+1 TITL Landesarchiv Saarbrücken • Tables décennales, Dudweiler 1813–1822, DezTab 50, section 10
+1 NOTE https://www.saarland.de/SharedDocs/Downloads/DE/landesarchiv/SaarLA_Bestaende_PDF/B18-015.pdf?__blob=publicationFile&v=2#page=12
+0 @SDSB5@ SOUR
+1 TITL Landesarchiv Saarbrücken • Tables décennales, Heusweiler puis Dudweiler et Heusweiler, DezTab 67 et 68, section 17
+1 NOTE https://www.saarland.de/SharedDocs/Downloads/DE/landesarchiv/SaarLA_Bestaende_PDF/B18-015.pdf?__blob=publicationFile&v=2#page=20
+0 @SDSB6@ SOUR
+1 TITL Ahnenforschung • Itau, 26 mai 2013, famille de Martin Breyer, foyer 0577 du livre de Heusweiler et relevé de Hassel
+1 NOTE https://forum.ahnenforschung.net/forum/thread/63744-siebert-siefert-siver/
 0 TRLR

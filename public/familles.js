@@ -191,7 +191,7 @@ const kinSections={
  robertwucher:[965600,965601,960287,965596,965598,965602,965603,965604],
  alainwucher:[965600,965604],
  valerie:[965596,965597],
- deuxnumeros:[13,26],
+ deuxnumeros:[13,26,969303],
  maconsmoncourt:[231,462,463,924,926,1852,1848,925,1853],
  deuxmarguerite:[115,231,462,463,965609],
  quarantejours:[965612,965613,462,463,965610],
@@ -259,23 +259,118 @@ const kinSections={
  lorsong:[965742,965743,965748,965749,965750,965751,965758,965759], saintcharles:[965753,965755,965757], noceslorson:[965753,965754,965755,965756],
  georgtrunzler:[965752,965744,965742,965743], legionjoeuf:[965744,965747,965745], victorinekrebs:[965745,965760,965761,965744,965746,965747], pierreemile:[965747,965744,965745],
  declarations1928:[13,12], declarations8x:[13,26,27],
- fratriespath:[13,26], kreszentiaspath:[26], benediktnordrach:[26], ameriquespath:[26], franziskawussler:[26,27],
+ fratriespath:[13,26,969320,969321], kreszentiaspath:[26,969338,969322,969318,969319], benediktnordrach:[26,969345,969342,969341], ameriquespath:[26], franziskawussler:[26,27,969343,969344],
  emilemineur:[12,25], questionnaire1926:[12,25], domicile1918:[24,25], livresainte:[12,24,25], successionjean:[12,24],
  jacquesanne:[24,960016,965762], quatreenfantsmoyeuvre:[965763,965764,965765,965766], edouardmoyeuvre:[960016,965767],
  montreedmond:[965766], citesaintrobert:[965766,965768], irenejeannine:[965769,965770], albertjacques:[965769,965775],
  marcellereifer:[965768,965769,965770,965771,965772,965773,965774,965775,965776,965777,965778],
- karolinawussler:[27,13], marrainekarolina:[27],franziska1830:[26],johannesmittelbach:[27],
+ karolinawussler:[27,13,969353,969416], marrainekarolina:[27,969416,969351,969418],franziska1830:[26],johannesmittelbach:[27,969368,969369],
  hewener1927:[920002,920003,965779,965780],deuxfamilles1930:[965780,960274,920003,960025],piqueurmank:[960273,960025],
- georgarmbruster:[27],wilhelmettheresia:[27],magdalenazapf:[27],
- deuxpeintres:[26],ludweiler:[13],mai1812:[27],temoinandreas:[27],
+ georgarmbruster:[27,969388],wilhelmettheresia:[27,969372,969382],magdalenazapf:[27,969407,969409],
+ deuxpeintres:[26],ludweiler:[13],mai1812:[27,969369,969368],temoinandreas:[27,969362,969385,969386,969388,969390],
  septmank:[940008,960025,960273,960274,965785,965786,965787,965788,965789,965790],jumeauxmank:[965785,965786,965794],marsmank:[965788,965789],
  mankohlmann:[965786,965791],citesaintebarbe:[965791,965792],catherinemank:[965790,965793],mank1947:[940008,960025],
  jakobmaria:[960273,960274,965795,965796],servantefreyming:[960274,965797,965798],jardiniermercier:[965797,965799,965800],rougetlaut:[965798,965801,965802,965803,965804,965805,965806],
  matriculejean:[24,25,12],postalereserve:[24],troisfoissept:[24,25,12],feuillethen:[24,12],livreputtlingen:[25],recensementroncourt:[24],
- magdalenaschmid:[969004],franziskavollmer:[969006,26,13],cerises:[969006],fermevollmer:[969006],mariebruder:[969006,13],notariatkinzig:[26,27],entreesmoselle:[26,27,13],
+ magdalenaschmid:[969004],franziskavollmer:[969006,26,13,969302,969300,969324],cerises:[969006,969302],fermevollmer:[969006,969302,969306,969307,969308],mariebruder:[969006,13,969308,969309,969302],notariatkinzig:[26,27,969302],entreesmoselle:[26,27,13],
  zoufftgen:[965453,965807,965808],herminecarling:[965453,965807,965808,965809],paulettemarcel:[965808,965809,965810,965811],deuxmeres1953:[965808,965809],renecarling:[965453,965807],
  emmersweiler:[21],villagewarndt:[21],refectoiremineurs:[21],deuxlivressulzbach:[20],troisregistresholz:[20],peterjosefholz:[20],
  morgenster:[20,21,10,940002],signaturebreyer:[20,21,940002],pompesmorgenster:[20,21,940002],foyerheerlen:[10,20,21,940002],
+ georgberghaupten:[969303,969006,969300,969325],
+ soeursspaeth:[969300,969324,969325,969006],
+ annawussler:[969359,969350,969351],
+ schwarzenbach:[969350,969351,969362,969363,969400,969401],
+ autreswussler:[969350,969351],
+ bruderle:[969351,969359,969308],
+ johannwalter:[969006,969004,969005],
+ haigerach:[969324,969300,969318,969319],
+ deuxtheresia:[969300,969331],
+ antonwalter:[969004,969005,969311,969312,969314,969315],
+ suhm:[969318,969319,969320,969321,969322,969323],
+ frereswalter:[969004,969313,969311,969312],
+ billian:[969314,969315,969005,969316,969317],
+ armbruster:[969362,969363,969350],
+ annamariaspaeth:[969363,969365],
+ deces1823:[969365,969364],
+ benedikt:[969364],
+ magnuswalter:[969328,969300,969324],
+ franziskawalter:[969302,969303],
+ sebastianwalter:[969331,969332,969302],
+ carlfranz:[969327,969300],
+ mariaannazopf:[969400,969401,969351],
+ karlbruderle:[969400,969401],
+ dispensespaeth:[969318,969319],
+ theresiassuhm:[969319,969322,969323],
+ deuxmariaanna:[969400,969401,969413,969414],
+ josefzopf:[969401,969406,969407,969408,969409],
+ josefbruderle:[969402,969403,969404,969400],
+ josefgengenbach:[969405,969402,969403],
+ felixspaeth:[969336,969322],
+ theresiahaigerach:[969321,969319],
+ karolina:[969415,969416,969411],
+ parrainjosef:[969417,969405,969411],
+ katharinakranz:[969410,969406,969407],
+ marrainezapf:[969411,969412,969351],
+ remariageanton:[969004],
+ decesanton:[969004],
+ barbarabruderle:[969005],
+ deceskranz:[969407,969406],
+ josefwalter:[969329,969006],
+ hagenbach:[969329],
+ enfantsanton:[969329,969008,969000,969330,969006,969331],
+ deuxfranziska:[969000,969330,969324],
+ georgmineur:[969008,969333],
+ luisewilhelmine:[969334,969333,969008],
+ deuxgeorgwalter:[969335,969008,969325],
+ karolinabiedermann:[969333,969008],
+ magdalenawussler:[969366,969367,969362],
+ armbrustermittelbach:[969363,969362],
+ successionwussler:[969362,969363],
+ carolinewalter:[969326,969324,969300],
+ theresia1869:[969352],
+ charronwussler:[969355],
+ magdalena1842:[969374,969376],
+ josephagnesschmid:[969311],
+ johannesbruderle:[969314],
+ magdalenabayer:[969323],
+ suhm1805:[969322,969323],
+ filleulswussler:[969362,969363],
+ marrainebraun:[969374,969366,969367],
+ josephmittelbach:[969385,969363],
+ christinaboschert:[969369],
+ nocesarmbruster:[969385],
+ magdalena1845:[969376,969366],
+ josephhaigerach:[969337],
+ jakobinaspath:[969339,969340],
+ bansnordrach:[969341,969342],
+ deuxgepp:[969418,969419,969420],
+ cousinsgepp:[969421,969422,969423,969424],
+ gregorgepp:[969424],
+ euphrosina1847:[969377,969356],
+ lorenz1851:[969378,969379],
+ franziska1854:[969370],
+ georg1855:[969381],
+ theresiaohlsbach:[969382,969383,969384,969392,969393],
+ janvier1837:[969383,969384,969385],
+ catharinamittelbach:[969388,969389],
+ antonpeterstal:[969386,969387,969368],
+ theresarmbruster:[969390,969391],
+ charrongengenbach:[969405],
+ partagebruderle:[969405,969400],
+ oberthalzapf:[969406],
+ annamariapeterstal:[969368,969369],
+ agesarmbruster:[969363],
+ arbregeorg:[969303,969301,969302,969304,969305],
+ arbreanna:[969359,969350,969351],
+ theresiawalter:[969301,969300,969331],
+ serafinelehmann:[969304,969310],
+ louise1880:[969305],
+ deuxvollmer:[969306,969307,969308],
+ paulvollmer:[969346,969347,969306],
+ ottoporteabsent:[969309,969308],
+ bruderamerique:[969308],
+ deuxanniversaires:[969302],
+ bansgeorg:[26,27],troiscontrats:[26,27],paroisse1821:[20],tablesbreyer:[20],johanetta:[20],
  fratriecl:[960049,960050,960051,960052,960053,960054,960055],convoi:[960040,960041,960089,960132,960042,960133,960134],
  deuxliliane:[960089,960042,960132,960133,960134],
  hubert:[960040,960041],odette:[960089,960042,960049],deuxeugene:[960040,965077],adelejuvelize:[965078],humbertjuvelize:[900101,965079],alphonsejuvelize:[900102,965080],
@@ -367,7 +462,7 @@ function kinLinks(id){
  for(const link of kinship.get(id)?.values()||[]){
   if(P[id]&&P[link.id])continue;
   if(P[id]&&!pistes&&(link.possible||familyTrail.get(link.id).possible))continue;
-  const label=link.role;
+  const label=link.role==='Identité'?'Même personne ?':link.role;
   if(label==='Parents'||label==='Enfants')continue;
   if(!grouped.has(label))grouped.set(label,[]);
   const desc=link.possible?'Lien à vérifier':'';
@@ -428,6 +523,7 @@ function bondOf(id){
  }
  if(sisters.includes(id))return 'L’une des quatre enfants de Gérard et Chantal';
  const trail=routeToKin(id),last=trail.at(-1),from=familyTrail.get(id).via;
+ if(last.role==='Identité')return 'Cette fiche pourrait concerner '+nameOf(kinName(from))+'. Les deux identités restent à vérifier.';
  const role={Enfants:sexed(id,'Fils','Fille'),Parents:sexed(id,'Père','Mère'),Fratrie:sexed(id,'Frère','Sœur'),Union:sexed(id,'Époux','Épouse'),'Autre parent':'Autre parent d’un enfant'}[last.role]||last.role;
  return role+' '+(from===1?'de la fratrie':ofName(short(kinName(from))))+(P[from]&&from>3?', '+(femaleOf(from)?'notre aïeule':'notre aïeul'):'')+(last.possible?' · lien à vérifier':'')+sharedWith(id,trail);
 }
@@ -450,6 +546,8 @@ function lineage(id){
 function kinWarning(t){
  if(!t.possible)return '';
  const anchor=P[t.anchor],notes=[];
+ if(t.localDoubt&&anchor.id===26)return '<p class="alert">La famille du Georg né en 1869 est documentée à Berghaupten. Son identité avec le père présumé de Rose reste à vérifier.</p>';
+ if(t.localDoubt&&anchor.id===27)return '<p class="alert">Cette branche part de l’Anna signalée en 1882. Son identité avec la mère présumée de Rose reste à vérifier.</p>';
  if(t.localDoubt)notes.push('Le rattachement à la famille '+ofName(circle(anchor))+' reste à vérifier.');
  if(uncertain(anchor))notes.push(tag(anchor)+'.');
  return `<p class="alert">${e(notes.join(' '))}</p>`;
@@ -464,7 +562,7 @@ function relativeBody(id){
   return fact('rings','Mariage',f.wedding,partner)+
    (f.divorce?fact('book','Divorce',f.divorce,partner):'');
  });
- const stories=Object.keys(kinSections).filter(k=>kinSections[k].includes(id));
+ const stories=Object.keys(kinSections).filter(k=>kinSections[k].includes(id)||kinzigChildren[k]?.includes(id));
  if(!stories.length&&id>=970001&&id<=970117)stories.push('defesche');
  const context=stories.map(story=>{
   const [key,i]=passagesDirects[story];

@@ -453,6 +453,20 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .kinzig-line summary{padding:12px 14px;min-height:44px;font:600 19px/1.2 var(--big)}
 .kinzig-line[open] summary{border-bottom:1px solid var(--line)}
 .kinzig-line button{display:block;width:100%;text-align:left;color:var(--link);font-size:15px;line-height:1.26;font-weight:600;min-height:44px;padding:10px 12px}
+.kinzig-line .kinzig-open{background:var(--raised);border-bottom:1px solid var(--line)}
+.kinzig-pair{margin:12px auto}
+.kinzig-pair button{padding:10px 4px}
+.kinzig-open svg,.kinzig-person svg{width:15px;height:15px;vertical-align:middle;flex-shrink:0}
+.kinzig-index{overflow-wrap:anywhere}
+.kinzig-index figcaption span{font-size:14px;color:var(--muted)}
+.kinzig-index .btn{margin:10px auto 0;white-space:normal;height:auto;padding-block:10px;justify-content:center}
+.kinzig-rank{margin-block:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(204px,100%),1fr));gap:7px}
+.kinzig-rank h4{grid-column:1/-1;margin:4px 0;font:600 19px/1.1 var(--big)}
+.kinzig-couple{background:var(--field);border-radius:7px;padding:8px 6px;border:1px solid var(--line);display:grid;align-content:center}
+.kinzig-couple span,.kinzig-couple small{display:block;color:var(--muted);font-size:14px}
+.kinzig-couple small{font-weight:600;margin-top:3px}
+.kinzig-couple .kinzig-person{line-height:1.28;min-height:42px;width:100%;justify-content:center;white-space:normal;overflow-wrap:anywhere}
+.kinzig-person{font-weight:600}
 .kinzig-line button:hover,.kinzig-line summary:hover{background:var(--raised)}
 .kinzig-line button small{margin:3px 0 0;font-size:14px}
 .kinzig-path{margin:0 10px 12px 16px;padding-left:9px;border-left:2px solid var(--line)}

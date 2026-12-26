@@ -2123,8 +2123,8 @@ unions.extend([
 
 # Les Walter de Berghaupten. Le lien avec Rose reste à vérifier.
 people.extend([
-    (969004, None, False, 'Anton', 'WALTER', 'M', ('31 JAN 1799', ''), ('20 JAN 1859', 'Berghaupten, Bade, Allemagne'), 'Journalier', 'RWG30 RWG34 RWG35 BWJ10 BWJ1', 'Le 5 février 1821, au mariage avec Barbara Brüderle, le curé lui donne 21 ans. Lorsqu’il se remarie avec Magdalena Haberer en 1851, le registre précise sa date de naissance. Anton avait donc déjà 22 ans à son premier mariage.'),
-    (969005, None, False, 'Barbara', 'BRÜDERLE', 'F', None, ('4 APR 1849', 'Heiligenreute, Berghaupten, Bade, Allemagne'), '', 'RWG38 RWG39 BWJ10 BGE2', 'Fille de Johannes Brüderle et d’Ursula Billian. Elle meurt à 47 ans. À la page 363, son acte porte le n° 13, alors que la table indique le n° 12.'),
+    (969004, 969304, False, 'Anton', 'WALTER', 'M', ('31 JAN 1799', ''), ('20 JAN 1859', 'Berghaupten, Bade, Allemagne'), 'Journalier', 'RWG30 RWG34 RWG35 BWJ10 BWJ1', 'Le 5 février 1821, au mariage avec Barbara Brüderle, le curé lui donne 21 ans. Lorsqu’il se remarie avec Magdalena Haberer en 1851, le registre précise sa date de naissance. Anton avait donc déjà 22 ans à son premier mariage.'),
+    (969005, 969305, False, 'Barbara', 'BRÜDERLE', 'F', None, ('4 APR 1849', 'Heiligenreute, Berghaupten, Bade, Allemagne'), '', 'RWG38 RWG39 BWJ10 BGE2', 'Fille de Johannes Brüderle et d’Ursula Billian. Elle meurt à 47 ans. À la page 363, son acte porte le n° 13, alors que la table indique le n° 12.'),
     (969008, 969007, False, 'Georg', 'WALTER', 'M', ('16 FEB 1826', 'Berghaupten, Bade, Allemagne'), None, 'Mineur', 'GWB1 GWB2 GWB8 GWB9 BWF1 BWF3', 'Le 27 avril 1848, il épouse Karolina Biedermann. Le mariage le dit mineur, « Bergmann ». Un Georg Walter est parrain de Bernhard en 1847 et un Georg Walter est témoin au baptême de Luise en 1851. Ces actes ne précisent pas si le frère de Franziska tient ce rôle.'),
     (969000, 969007, False, 'Franziska', 'WALTER', 'F', ('14 JUL 1829', 'Berghaupten, Bade, Allemagne'), None, '', 'GWB3 GWB5 GWB4 BWF1 BWF3', 'Le registre de 1829 compte deux Franziska Walter. La fille d’Anton Walter et de Barbara Brüderle naît en juillet. Les actes de ses enfants Bernhard et Luise donnent à nouveau les noms de ses deux parents.'),
     (969006, 969007, False, 'Johann Evangelist', 'WALTER', 'M', ('11 NOV 1837', 'Berghaupten, Bade, Allemagne'), None, 'Journalier', 'BWJ1 BWJ2 BGW2 BGW1 RWG7 BLB17 WUS2', 'Le 10 mars 1859, Johann épouse Theresia Späth à Berghaupten. Leur fils Georg naît le 27 avril 1869. Il reste à établir si ce fils est le mineur qui a épousé Anna Wüßler et le père de Rose Walter.'),
@@ -2138,6 +2138,12 @@ unions.extend([
 relations.extend([
     (13, 969006, 'Grand-père paternel possible', 'Petite-fille possible', 'WUS2 BLB17 BLB1 BGW1 BGW2'),
 ])
+
+# Les deux bonnes pistes de Berghaupten ont des numéros indépendants des Sosa.
+import kinzig
+people.extend(kinzig.people)
+unions.extend(kinzig.unions)
+relations.extend(kinzig.relations)
 
 # Hamann et Schmitt. Familles proposées à Seingbouse, Béning et Hombourg-Haut.
 people.extend([

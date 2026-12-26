@@ -1090,9 +1090,11 @@ relative_birth_refs.update({
 relative_death_refs.update({960273:['MKP5','MKP6'],960274:['MFR54'],965785:['MFR4','MFR41'],965790:['MFR13']})
 relative_birth_refs.update({965807:['KTC12'],965808:['KTC17','KTC7'],965809:['KTC18','KTC10']})
 relative_death_refs.update({965453:['APC19','APC20'],965808:['KTC17'],965809:['KTC18'],965811:['KTC0']})
+relative_birth_refs.update(parentes.kinzig.birth_refs)
+relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969424 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -1162,6 +1164,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         event('RESI','16 JUN 1934','Sainte-Marie-aux-Chênes',['MZMPARIS'])
         text_line(2,'NOTE','Domicile déclaré au mariage à Paris.')
     if i in parentes.baptisms_voelklingen:event('BAPM',parentes.baptisms_voelklingen[i],parentes.VO,refs)
+    for record in parentes.kinzig.events.get(i,()):event(*record)
     if i==969001:event('BAPM','14 SEP 1847',birth[1],['BWF1'])
     if i==969002:event('BAPM',*birth,['BWF3'])
     if i==969006:event('BAPM','12 NOV 1837',birth[1],['BWJ1'])
@@ -1462,6 +1465,10 @@ for f,dad,mum,children,wed,ref in vallee.families:
     cite(ref.split())
 def extra_children(f):
     children=[i for i,parents,*_ in parentes.people if f==parents]
+    if f in parentes.kinzig.order:
+        order=parentes.kinzig.order[f]
+        assert sorted(children)==sorted(order)
+        children=list(order)
     if f==960086:
         # La fiche de Léon existait avant celles des autres enfants Mank.
         children.remove(960025)
@@ -1500,9 +1507,12 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'PLAC',place('Hülzweiler (Sarre)' if f==966101 else 'Thalexweiler (Sarre)'))
         cite(['RSRT374'],2)
     extra_children(f)
-    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235):event('MARR',when,where,ref.split())
+    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303):event('MARR',when,where,ref.split())
     if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.')
+    if f==969308:text_line(2,'NOTE','Mariage à confirmer sur le registre. Le millésime est celui des relevés des deux conjoints.')
+    if f==969327:text_line(2,'NOTE','Mariage à confirmer pour le Carl Brüderle remarié en 1832. L’acte de 1831 nomme ses parents, celui de 1832 indique seulement son veuvage.')
+    if f==969324:text_line(2,'NOTE','Les mentions du jour divergent entre le 21 et le 24 septembre dans le même acte.')
     if 969120<=f<=969126:text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée dans la base 51420 de GEDBAS.')
     if f==969217:text_line(2,'NOTE','Mariage à confirmer sur le registre. Vérifier le veuvage en 1693.')
     if f==968107:text_line(2,'NOTE','Table décennale de Riche, n° 1, entrées Michel et Grunwald.')
@@ -1838,6 +1848,13 @@ for child in (930020,965699,965711,965712):
     assert '2 STAT challenged' in records[f'@I{child}@']
 assert '1 CHIL @I965699@' in records['@F930005@']
 assert '1 HUSB @I965710@' not in records['@F964238@']
+for sosa,candidate in [(26,969303),(27,969359)]:
+    assert f'1 ASSO @I{candidate}@' in records[f'@I{sosa}@']
+    assert not any(line.startswith('1 FAMC ') for line in records[f'@I{sosa}@'])
+assert {'1 HUSB @I969006@','1 WIFE @I969300@','1 CHIL @I969303@','2 DATE 10 MAR 1859'} <= set(records['@F969300@'])
+assert {'1 HUSB @I969350@','1 WIFE @I969351@','1 CHIL @I969359@','2 DATE 19 AUG 1867'} <= set(records['@F969316@'])
+assert {'1 BAPM','2 DATE 4 MAR 1850'} <= set(records['@I969378@'])
+assert '1 BIRT' not in records['@I969378@']
 assert {'1 WIFE @I969000@','1 CHIL @I969001@','1 CHIL @I969002@'} <= set(records['@F969003@'])
 assert not any(item.startswith(('1 HUSB','1 MARR')) for item in records['@F969003@'])
 assert not any(item.startswith('1 FAMC') for item in records['@I26@'])
