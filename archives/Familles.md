@@ -1100,9 +1100,9 @@ Sources · [ENT2](https://recherche-entreprises.api.gouv.fr/search?q=655972875) 
 
 ### Le tournant de 1988
 
-Rue de Forbach, Sirene inscrit Yvette Pieper née Breyer dès le 26 octobre 1988 sous le numéro 349 922 526. L’activité de son entreprise, la couverture par éléments, est enregistrée jusqu’au 31 mars 1993. En septembre 1992, son fils Gérard est dit installateur sanitaire dans l’acte de naissance de Nicolas. Cet acte ne précise pas qui l’emploie.
+Rue de Forbach, Sirene inscrit Yvette Pieper née Breyer dès le 26 octobre 1988 sous le numéro 349 922 526. L’activité de son entreprise, la couverture par éléments, est enregistrée jusqu’au 31 mars 1993. En septembre 1992, son fils Gérard est dit installateur sanitaire dans l’acte de naissance de Nicolas. Cet acte ne précise pas qui l’emploie. Nicolas se souvient que son père était aussi couvreur-zingueur.
 
-Sources · [ENT1](https://recherche-entreprises.api.gouv.fr/search?q=349922526) · [ENT2](https://recherche-entreprises.api.gouv.fr/search?q=655972875) · [ENT6](https://www.insee.fr/fr/statistiques/fichier/2408180/CITI_NACE_NAFrev1_2003.pdf) · [A](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md)
+Sources · [ENT1](https://recherche-entreprises.api.gouv.fr/search?q=349922526) · [ENT2](https://recherche-entreprises.api.gouv.fr/search?q=655972875) · [ENT6](https://www.insee.fr/fr/statistiques/fichier/2408180/CITI_NACE_NAFrev1_2003.pdf) · [A](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/actes.md) · GZ1
 
 ### Marie-Jeanne à la tête de l’entreprise
 

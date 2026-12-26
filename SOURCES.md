@@ -115,6 +115,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | R5 | [FranceArchives • Centre des archives industrielles et techniques de la Moselle, Saint-Avold](https://francearchives.gouv.fr/fr/service/33901#service-33902) | 1 |
 | BR1 | [Ville de Freyming-Merlebach • Fusion des deux communes en 1971](https://www.freyming-merlebach.fr/Ville/Une-ville-son-histoire/Bienfaits-fusion.html) | 1 |
 | FAM | Témoignage de Nicolas • Ses trois sœurs, leurs familles et leurs métiers | 1 |
+| GZ1 | Témoignage de Nicolas, 26 décembre 2026 • Son père Gérard, couvreur-zingueur | 1 |
 | BR2 | [AD Moselle • Merlebach, table des naissances, Juliette Breyer n° 157 (1924) et Marguerite Ivette Breyer n° 24 (1928), page droite · 9 NUM /8E462, vue 257](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) | 2 |
 | BR3 | [AD Moselle • Merlebach, table des mariages, Frédéric Pieper et Yvette Breyer, 27 août 1952, n° 80, dernière ligne à gauche · 9 NUM /8E462, vue 503](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/503) | 3 |
 | BR4 | [AD Moselle • Merlebach, table des mariages, Guillaume Breyer, 2 juin 1920, n° 39 · 9 NUM /8E462, vue 222](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/222) | 3 |

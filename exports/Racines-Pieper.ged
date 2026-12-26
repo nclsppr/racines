@@ -75,14 +75,15 @@
 1 FAMC @F2@
 1 FAMS @F1@
 1 NOTE Gérard est le fils de Frédéric Guillaume Nicolas Pieper et de Marguerite Yvette Breyer. Il épouse Chantal à Freyming-Merlebach le 21 juillet 1979 à 16 h 15, acte n° 73. Le mariage religieux est inscrit le même jour à la cité L
-2 CONC a Chapelle. L’acte de naissance de Nicolas le dit installateur sanitaire en 1992. Le livret porte le n° 375 du registre des décès de Forbach au 23 août 2016. L’avis familial cite Chantal, leurs quatre enfants et la fratrie de Gé
-2 CONC rard.
+2 CONC a Chapelle. L’acte de naissance de Nicolas le dit installateur sanitaire en 1992. Nicolas précise que son père était aussi couvreur-zingueur, un métier du toit comme celui de l’entreprise d’Yvette. Le livret porte le n° 375 d
+2 CONC u registre des décès de Forbach au 23 août 2016. L’avis familial cite Chantal, leurs quatre enfants et la fratrie de Gérard.
 1 SOUR @SBUC2@
 1 SOUR @SLV9@
 1 SOUR @SLV1@
 1 SOUR @SLV2@
 1 SOUR @SLV5@
 1 SOUR @SA@
+1 SOUR @SGZ1@
 1 SOUR @SB@
 1 SOUR @SG@
 1 SOUR @SFI4@
@@ -99592,6 +99593,8 @@
 1 NOTE https://www.freyming-merlebach.fr/Ville/Une-ville-son-histoire/Bienfaits-fusion.html
 0 @SFAM@ SOUR
 1 TITL Témoignage de Nicolas • Ses trois sœurs, leurs familles et leurs métiers
+0 @SGZ1@ SOUR
+1 TITL Témoignage de Nicolas, 26 décembre 2026 • Son père Gérard, couvreur-zingueur
 0 @SBR2@ SOUR
 1 TITL AD Moselle • Merlebach, table des naissances, Juliette Breyer n° 157 (1924) et Marguerite Ivette Breyer n° 24 (1928), page droite · 9 NUM /8E462, vue 257
 1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257
