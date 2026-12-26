@@ -61546,8 +61546,22 @@
 2 GIVN Michael
 2 SURN SPÄTH
 1 SEX M
+1 BIRT
+2 DATE 29 SEP 1773
+2 SOUR @SWAI31@
+2 SOUR @SWSGQ1@
+1 DEAT
+2 DATE 8 JAN 1850
+2 PLAC Haigerach, Bade, Allemagne
+2 SOUR @SWSGQ1@
+2 SOUR @SWSGQ2@
 1 OCCU Cultivateur
+2 SOUR @SWAI31@
+2 SOUR @SWSGQ4@
+2 SOUR @SWSGQ1@
+2 SOUR @SWSGQ2@
 2 SOUR @SRWG25@
+2 SOUR @SRWG26@
 2 SOUR @SBWJ12@
 2 SOUR @SHSF1@
 2 SOUR @SHSF3@
@@ -61565,8 +61579,15 @@
 1 FAMC @F969342@
 2 STAT challenged
 1 FAMS @F969307@
-1 NOTE Le relevé du mariage de 1795 indique comme parents possibles Josephus Speth et Maria Anna Kauffeisen. À Haigerach, sept de ses enfants apparaissent dans les registres de Gengenbach et de Nordrach.
+1 FAMS @F969348@
+1 NOTE À Haigerach, sept de ses enfants apparaissent dans les registres de Gengenbach et de Nordrach. Veuf de Theresia Suhm, il se remarie avec Cäcilia Armbruster. Le remariage et le décès donnent le même jour de naissance. Le relevé du m
+2 CONC ariage de 1795 indique comme parents possibles Josephus Speth et Maria Anna Kauffeisen.
+1 SOUR @SWAI31@
+1 SOUR @SWSGQ4@
+1 SOUR @SWSGQ1@
+1 SOUR @SWSGQ2@
 1 SOUR @SRWG25@
+1 SOUR @SRWG26@
 1 SOUR @SBWJ12@
 1 SOUR @SHSF1@
 1 SOUR @SHSF3@
@@ -61629,7 +61650,15 @@
 2 GIVN Michael
 2 SURN SUHM
 1 SEX M
-1 OCCU Cultivateur
+1 BIRT
+2 DATE 18 SEP 1784
+2 SOUR @SWSGQ48@
+1 DEAT
+2 DATE 21 FEB 1851
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWSGQ48@
+2 SOUR @SWSGQ49@
+1 OCCU Cultivateur et Vogt à Reichenbach
 2 SOUR @SGSU1@
 2 SOUR @SBWJ12@
 2 SOUR @SRWG16@
@@ -61641,12 +61670,31 @@
 2 SOUR @SSKG17@
 2 SOUR @SSKG100@
 2 SOUR @SSKG112@
+2 SOUR @SWSGQ48@
+2 SOUR @SWSGQ49@
+2 SOUR @SWSGQ13@
+2 SOUR @SWSGQ15@
+2 SOUR @SWSGQ21@
+2 SOUR @SWSGQ17@
+2 SOUR @SWSGQ19@
+2 SOUR @SWSGQ10@
+2 SOUR @SWSGQ50@
+1 BURI
+2 DATE 24 FEB 1851
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWSGQ48@
 1 FAMC @F969341@
 2 STAT challenged
+1 ASSO @I969468@
+2 RELA Identité possible
+2 SOUR @SWSGQ10@
+2 SOUR @SWSGQ12@
+2 SOUR @SWSGQ48@
+2 SOUR @SSKG112@
 1 FAMS @F969308@
 1 FAMS @F969312@
-1 NOTE En 1814, un cultivateur du même nom est témoin au décès de M. Anna Kaufeisen. Le relevé de 1805 suggère les mêmes parents que pour Theresia, la mère de Magnus. Michael manque dans la liste des huit enfants donnée par Benoît Fic
-2 CONC het. En 1813, il est parrain du petit Felix Späth. Sept ans plus tard, devenu veuf, il épouse Kreszentia, sœur de son filleul.
+1 NOTE Parrain de Felix Späth en 1813. Devenu veuf, il épouse Kreszentia, sœur de son filleul. Les registres de leurs enfants donnent sa fonction de Vogt. En 1851, il est encore désigné comme le mari de Kreszentia. Le mariage de 1805 sugg
+2 CONC ère les mêmes parents que pour Theresia, la mère de Magnus. Les prénoms proposés dans les arbres divergent.
 1 SOUR @SGSU1@
 1 SOUR @SBWJ12@
 1 SOUR @SRWG16@
@@ -61658,6 +61706,15 @@
 1 SOUR @SSKG17@
 1 SOUR @SSKG100@
 1 SOUR @SSKG112@
+1 SOUR @SWSGQ48@
+1 SOUR @SWSGQ49@
+1 SOUR @SWSGQ13@
+1 SOUR @SWSGQ15@
+1 SOUR @SWSGQ21@
+1 SOUR @SWSGQ17@
+1 SOUR @SWSGQ19@
+1 SOUR @SWSGQ10@
+1 SOUR @SWSGQ50@
 0 @I969323@ INDI
 1 NAME Magdalena /BAYER/
 2 GIVN Magdalena
@@ -62001,6 +62058,9 @@
 1 SOUR @SHSF2@
 1 SOUR @SBWJ12@
 1 SOUR @SGSU1@
+1 SOUR @SWSGQ23@
+1 SOUR @SWSGQ15@
+1 SOUR @SWSGQ48@
 0 @I969339@ INDI
 1 NAME Jakobina /SPÄTH/
 2 GIVN Jakobina
@@ -62013,6 +62073,10 @@
 1 SOUR @SHSF6@
 1 SOUR @SHFI5@
 1 SOUR @SHFI6@
+1 SOUR @SWSGQ13@
+1 SOUR @SWSGQ15@
+1 SOUR @SWSGQ17@
+1 SOUR @SWSGQ19@
 0 @I969340@ INDI
 1 NAME Theodor /BRÜDERLE/
 2 GIVN Theodor
@@ -63852,6 +63916,7 @@
 1 SOUR @SSKG11@
 1 SOUR @SSKG7@
 1 SOUR @SSKG100@
+1 SOUR @SWSGQ5@
 0 @I969451@ INDI
 1 NAME Anna Maria /KAUFFEISEN/
 2 GIVN Anna Maria
@@ -63884,6 +63949,7 @@
 1 SOUR @SSKG100@
 1 SOUR @SSKG107@
 1 SOUR @SSKG110@
+1 SOUR @SWSGQ5@
 0 @I969452@ INDI
 1 NAME Josephus /SPETH/
 2 GIVN Josephus
@@ -64080,25 +64146,46 @@
 1 SOUR @SSKG38@
 1 SOUR @SSKG73@
 0 @I969464@ INDI
-1 NAME Laurentius /SUHM/
-2 GIVN Laurentius
+1 NAME Lorenz /SUHM/
+2 GIVN Lorenz
 2 SURN SUHM
 1 SEX M
+1 DEAT
+2 DATE 5 JAN 1824
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWSGQ5@
+2 SOUR @SWSGQ6@
+1 BURI
+2 DATE 7 JAN 1824
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWSGQ5@
 1 FAMC @F969341@
-2 STAT challenged
-1 NOTE L’arbre le situe en 1765. Son prénom est aussi celui du père présumé de sa mère, Laurentius Kauffeisen.
+1 NOTE À son décès, le curé nomme son père Georg et sa mère M. Anna Kaufeisen. Il lui donne 60 ans. Laurentius dans l’arbre de Benoît Fichet, né selon lui le 26 juillet 1765. Cette date donnerait 58 ans révolus.
+1 SOUR @SWSGQ5@
+1 SOUR @SWSGQ6@
+1 SOUR @SWSGQ7@
 1 SOUR @SSKG17@
 1 SOUR @SSKG38@
 1 SOUR @SSKG73@
-1 SOUR @SSKG71@
+1 SOUR @SSKG100@
 0 @I969465@ INDI
 1 NAME Walburga /SUHM/
 2 GIVN Walburga
 2 SURN SUHM
 1 SEX F
+1 BIRT
+2 DATE 28 APR 1776
+2 SOUR @SWSGQ8@
+1 DEAT
+2 DATE 25 APR 1847
+2 PLAC Ohlsbach, Bade, Allemagne
+2 SOUR @SWSGQ8@
 1 FAMC @F969341@
 2 STAT challenged
-1 NOTE L’arbre de Benoît Fichet la situe en 1776. Une Walburga figure aussi dans les relevés des mariages avec Georgii et Kaufeisen comme critères. Le baptême permettrait de comparer les deux mentions.
+1 FAMS @F969349@
+1 NOTE À Ohlsbach, le décès de la veuve de Martin Horn donne aussi sa date de naissance. Le mariage d’une Walburga ressort dans les relevés avec les critères Georgii et Kaufeisen. Ses parents restent à confirmer.
+1 SOUR @SWSGQ8@
+1 SOUR @SWSGQ9@
 1 SOUR @SSKG14@
 1 SOUR @SSKG17@
 1 SOUR @SSKG38@
@@ -64131,9 +64218,17 @@
 2 GIVN Franciscus Benedictus
 2 SURN SUHM
 1 SEX M
-1 FAMC @F969341@
-2 STAT challenged
-1 NOTE Le plus jeune des huit enfants indiqués dans l’arbre de Benoît Fichet, en 1784. On ignore où placer Michael dans cette fratrie.
+1 ASSO @I969322@
+2 RELA Identité possible
+2 SOUR @SWSGQ10@
+2 SOUR @SWSGQ12@
+2 SOUR @SWSGQ48@
+2 SOUR @SSKG112@
+1 NOTE Renvoi à une identification possible. Benoît Fichet donne à Franciscus Benedictus les mêmes jours de naissance et de décès que ceux de Michael Suhm. L’acte de décès nomme uniquement Michael. Les deux mentions ne sont plus compt
+2 CONC ées comme deux enfants de Georg et Anna.
+1 SOUR @SWSGQ10@
+1 SOUR @SSKG112@
+1 SOUR @SWSGQ48@
 1 SOUR @SSKG17@
 1 SOUR @SSKG38@
 1 SOUR @SSKG73@
@@ -64216,6 +64311,304 @@
 1 SOUR @SSKG106@
 1 SOUR @SSKG103@
 1 SOUR @SSKG87@
+0 @I969476@ INDI
+1 NAME Cäcilia /ARMBRUSTER/
+2 GIVN Cäcilia
+2 SURN ARMBRUSTER
+1 SEX F
+1 FAMS @F969348@
+1 NOTE Déjà veuve, elle épouse Michael Späth le 2 décembre 1844 à Gengenbach. Son nom est repris dans l’acte de décès de Michael en janvier 1850. Le registre de mariage la dit née en 1798.
+1 SOUR @SWAI31@
+1 SOUR @SWSGQ4@
+1 SOUR @SWSGQ1@
+0 @I969477@ INDI
+1 NAME Martin /HORN/
+2 GIVN Martin
+2 SURN HORN
+1 SEX M
+1 DEAT
+2 DATE BEF 25 APR 1847
+2 SOUR @SWSGQ8@
+1 FAMS @F969349@
+1 NOTE Walburga Suhm est déjà sa veuve à sa mort à Ohlsbach.
+1 SOUR @SWSGQ8@
+1 SOUR @SWSGQ9@
+0 @I969478@ INDI
+1 NAME Georg /SUHM/
+2 GIVN Georg
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 24 APR 1823
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SWSGQ13@
+2 SOUR @SWSGQ14@
+2 SOUR @SWSGQ23@
+1 OCCU Cultivateur
+2 SOUR @SWSGQ13@
+2 SOUR @SWSGQ14@
+2 SOUR @SWSGQ23@
+2 SOUR @SWSGQ24@
+1 BAPM
+2 DATE 25 APR 1823
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWSGQ13@
+1 FAMC @F969312@
+1 FAMS @F969350@
+1 NOTE Le registre reprend sa date de naissance le jour de son mariage avec Cunegund Braun. Sa sœur Magdalena se marie juste après lui, sur la même page.
+1 SOUR @SWSGQ13@
+1 SOUR @SWSGQ14@
+1 SOUR @SWSGQ23@
+1 SOUR @SWSGQ24@
+0 @I969479@ INDI
+1 NAME M. Anna /SUHM/
+2 GIVN M. Anna
+2 SURN SUHM
+1 SEX F
+1 BIRT
+2 DATE 28 MAY 1824
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWSGQ15@
+2 SOUR @SWSGQ16@
+1 DEAT
+2 DATE 13 JUN 1824
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWSGQ21@
+2 SOUR @SWSGQ6@
+1 BAPM
+2 DATE 29 MAY 1824
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWSGQ15@
+1 BURI
+2 DATE 15 JUN 1824
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWSGQ21@
+1 FAMC @F969312@
+1 NOTE Baptisée le lendemain de sa naissance, elle meurt le 13 juin à six heures du matin, à seize jours. Le registre de décès précise la fonction de son père à Reichenbach.
+1 SOUR @SWSGQ15@
+1 SOUR @SWSGQ16@
+1 SOUR @SWSGQ21@
+1 SOUR @SWSGQ6@
+0 @I969480@ INDI
+1 NAME Joseph /SUHM/
+2 GIVN Joseph
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 3 MAY 1825
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWSGQ17@
+2 SOUR @SWSGQ18@
+1 BAPM
+2 DATE 4 MAY 1825
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWSGQ17@
+1 FAMC @F969312@
+1 NOTE Josef dans la table. À son baptême le 4 mai, il a pour parrain Martin Bruder et pour marraine Jakobina Späth, de Haigerach.
+1 SOUR @SWSGQ17@
+1 SOUR @SWSGQ18@
+0 @I969481@ INDI
+1 NAME Magdalena /SUHM/
+2 GIVN Magdalena
+2 SURN SUHM
+1 SEX F
+1 BIRT
+2 DATE 17 JUL 1826
+2 PLAC Reichenbach, Bade, Allemagne
+2 SOUR @SWSGQ19@
+2 SOUR @SWSGQ20@
+2 SOUR @SWSGQ23@
+1 BAPM
+2 DATE 18 JUL 1826
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWSGQ19@
+1 FAMC @F969312@
+1 FAMS @F969351@
+1 NOTE Fille de Kreszentia Späth. Son père Michael avait perdu sa première épouse, elle aussi appelée Magdalena, sept ans avant la naissance de la petite fille. En 1847, Magnus Späth figure parmi ses témoins.
+1 SOUR @SWSGQ19@
+1 SOUR @SWSGQ20@
+1 SOUR @SWSGQ23@
+1 SOUR @SWSGQ24@
+0 @I969482@ INDI
+1 NAME Cunegund /BRAUN/
+2 GIVN Cunegund
+2 SURN BRAUN
+1 SEX F
+1 BIRT
+2 DATE 27 FEB 1823
+2 SOUR @SWSGQ23@
+1 FAMC @F969352@
+1 FAMS @F969350@
+1 NOTE L’acte du 28 janvier 1847 donne le jour de sa naissance. La table de l’année mentionne aussi une Magdalena Braun mariée à un Georg Suhm sur une autre page.
+1 SOUR @SWSGQ23@
+1 SOUR @SWSGQ24@
+0 @I969483@ INDI
+1 NAME Heinrich /WÜSSLER/
+2 GIVN Heinrich
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE 13 DEC 1821
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWSGQ23@
+2 SOUR @SWSGQ25@
+2 SOUR @SWSGQ26@
+1 OCCU Cultivateur
+2 SOUR @SWSGQ25@
+2 SOUR @SWSGQ26@
+2 SOUR @SWSGQ23@
+2 SOUR @SWSGQ24@
+2 SOUR @SBLB36@
+2 SOUR @SBLB37@
+2 SOUR @SWSGQ55@
+1 FAMC @F969353@
+1 FAMS @F969351@
+1 NOTE Le jour de naissance se lit plus facilement au mariage qu’au baptême. Georg Wüßler de Mittelbach est présent aux deux occasions. Heinrich épouse Magdalena Suhm le jour où Georg, le frère de Magdalena, épouse Cunegund Braun.
+1 SOUR @SWSGQ25@
+1 SOUR @SWSGQ26@
+1 SOUR @SWSGQ23@
+1 SOUR @SWSGQ24@
+1 SOUR @SBLB36@
+1 SOUR @SBLB37@
+1 SOUR @SWSGQ55@
+0 @I969484@ INDI
+1 NAME Johann /BRAUN/
+2 GIVN Johann
+2 SURN BRAUN
+1 SEX M
+1 OCCU Cultivateur
+2 SOUR @SWSGQ23@
+1 FAMS @F969352@
+1 NOTE Cultivateur d’Ohlsbach cité au mariage de sa fille Cunegund.
+1 SOUR @SWSGQ23@
+0 @I969485@ INDI
+1 NAME Franziska /HURST/
+2 GIVN Franziska
+2 SURN HURST
+1 SEX F
+1 FAMS @F969352@
+1 NOTE Son nom figure avec celui de Johann Braun au mariage de Cunegund, à Gengenbach en 1847.
+1 SOUR @SWSGQ23@
+0 @I969486@ INDI
+1 NAME Jakob /WÜSSLER/
+2 GIVN Jakob
+2 SURN WÜSSLER
+1 SEX M
+1 DEAT
+2 DATE 15 JUN 1867
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SBLB38@
+2 SOUR @SBLB39@
+1 OCCU Cultivateur
+2 SOUR @SBLB36@
+2 SOUR @SBLB37@
+2 SOUR @SBLB38@
+2 SOUR @SBLB39@
+2 SOUR @SBLB40@
+2 SOUR @SWSGQ25@
+2 SOUR @SWSGQ23@
+2 SOUR @SWSGQ30@
+2 SOUR @SWSGQ54@
+2 SOUR @SWSGQ55@
+1 BURI
+2 DATE 17 JUN 1867
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SBLB38@
+1 FAMC @F969354@
+1 FAMS @F969353@
+1 NOTE Époux d’Anastasia, père de Heinrich. Le cultivateur du même nom qui déclare un vol de toile en 1826 habite le même hameau.
+1 SOUR @SBLB36@
+1 SOUR @SBLB37@
+1 SOUR @SBLB38@
+1 SOUR @SBLB39@
+1 SOUR @SBLB40@
+1 SOUR @SWSGQ25@
+1 SOUR @SWSGQ23@
+1 SOUR @SWSGQ30@
+1 SOUR @SWSGQ54@
+1 SOUR @SWSGQ55@
+0 @I969487@ INDI
+1 NAME Anastasia /MAILE/
+2 GIVN Anastasia
+2 SURN MAILE
+1 SEX F
+1 FAMC @F969355@
+1 FAMS @F969353@
+1 NOTE Anastasia Maile dans le relevé de naissance de son fils Heinrich en 1821. Le nom est aussi lisible au mariage de Heinrich et au décès de Jakob en 1867.
+1 SOUR @SBLB36@
+1 SOUR @SBLB37@
+1 SOUR @SBLB38@
+1 SOUR @SWSGQ25@
+1 SOUR @SWSGQ23@
+1 SOUR @SWSGQ54@
+1 SOUR @SWSGQ55@
+0 @I969490@ INDI
+1 NAME Joseph /MAILE/
+2 GIVN Joseph
+2 SURN MAILE
+1 SEX M
+1 FAMS @F969355@
+1 NOTE Père d’Anastasia selon son mariage à Gengenbach. Son nom est transcrit ici comme celui de sa fille dans le relevé de 1821.
+1 SOUR @SBLB36@
+1 SOUR @SBLB37@
+1 SOUR @SWSGQ54@
+0 @I969491@ INDI
+1 NAME Catharina /ARMBRUSTER/
+2 GIVN Catharina
+2 SURN ARMBRUSTER
+1 SEX F
+1 FAMS @F969355@
+1 NOTE Mère d’Anastasia Maile. Le nom de famille est à lire sur la page qui suit le début de l’acte de mariage.
+1 SOUR @SBLB36@
+1 SOUR @SBLB37@
+0 @I969488@ INDI
+1 NAME Heinrich /WÜSSLER/
+2 GIVN Heinrich
+2 SURN WÜSSLER
+1 SEX M
+1 DEAT
+2 DATE 5 SEP 1827
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWSGQ60@
+2 SOUR @SWSGQ61@
+1 OCCU Cultivateur
+2 SOUR @SBLB37@
+2 SOUR @SWSGQ25@
+2 SOUR @SWSGQ60@
+2 SOUR @SWSGQ61@
+2 SOUR @SWSGQ58@
+2 SOUR @SWSGQ64@
+1 BURI
+2 DATE 7 SEP 1827
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWSGQ60@
+1 FAMS @F969354@
+1 NOTE Père de Jakob d’après le mariage de 1821. Le fils de Jakob, né en décembre de la même année, porte aussi le prénom Heinrich.
+1 SOUR @SBLB37@
+1 SOUR @SWSGQ25@
+1 SOUR @SWSGQ60@
+1 SOUR @SWSGQ61@
+1 SOUR @SWSGQ58@
+1 SOUR @SWSGQ64@
+0 @I969489@ INDI
+1 NAME Agatha /WÜSSLER/
+2 GIVN Agatha
+2 SURN WÜSSLER
+1 SEX F
+1 DEAT
+2 DATE 5 MAR 1838
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SWSGQ58@
+2 SOUR @SWSGQ59@
+1 FAMS @F969354@
+1 NOTE Veuve de Heinrich, elle meurt à 75 ans. Jakob Wüßler est témoin. Il porte le nom de son fils. Une Agatha Wüßler, fille célibataire de Heinrich, est présente au baptême du petit-fils. Ce sont deux mentions à distinguer.
+1 SOUR @SBLB37@
+1 SOUR @SWSGQ25@
+1 SOUR @SWSGQ58@
+1 SOUR @SWSGQ59@
+1 SOUR @SWSGQ60@
+1 SOUR @SWSGQ62@
+1 SOUR @SWSGQ63@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -72930,6 +73323,10 @@
 0 @F969312@ FAM
 1 HUSB @I969322@
 1 WIFE @I969338@
+1 CHIL @I969478@
+1 CHIL @I969479@
+1 CHIL @I969480@
+1 CHIL @I969481@
 1 MARR
 2 DATE 9 OCT 1820
 2 PLAC Gengenbach, Bade, Allemagne
@@ -73315,7 +73712,6 @@
 1 CHIL @I969465@
 1 CHIL @I969466@
 1 CHIL @I969467@
-1 CHIL @I969468@
 1 CHIL @I969469@
 1 MARR
 2 DATE 1760
@@ -73326,6 +73722,7 @@
 2 SOUR @SSKG31@
 2 SOUR @SSKG73@
 2 SOUR @SSKG100@
+2 SOUR @SWSGQ5@
 2 NOTE Mariage à confirmer sur le registre de Gengenbach. Année et noms issus des relevés de mariage.
 1 SOUR @SSKG1@
 1 SOUR @SSKG2@
@@ -73333,6 +73730,7 @@
 1 SOUR @SSKG31@
 1 SOUR @SSKG73@
 1 SOUR @SSKG100@
+1 SOUR @SWSGQ5@
 0 @F969342@ FAM
 1 HUSB @I969452@
 1 WIFE @I969453@
@@ -73419,6 +73817,89 @@
 1 SOUR @SSKG106@
 1 SOUR @SSKG75@
 1 SOUR @SSKG87@
+0 @F969348@ FAM
+1 HUSB @I969320@
+1 WIFE @I969476@
+1 MARR
+2 DATE 2 DEC 1844
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWAI31@
+2 SOUR @SWSGQ4@
+2 SOUR @SWSGQ1@
+2 SOUR @SRWG25@
+2 SOUR @SRWG26@
+1 SOUR @SWAI31@
+1 SOUR @SWSGQ4@
+1 SOUR @SWSGQ1@
+1 SOUR @SRWG25@
+1 SOUR @SRWG26@
+0 @F969349@ FAM
+1 HUSB @I969477@
+1 WIFE @I969465@
+1 MARR Y
+2 SOUR @SWSGQ8@
+1 SOUR @SWSGQ8@
+1 SOUR @SWSGQ9@
+0 @F969350@ FAM
+1 HUSB @I969478@
+1 WIFE @I969482@
+1 MARR
+2 DATE 28 JAN 1847
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWSGQ23@
+2 SOUR @SWSGQ24@
+2 SOUR @SWSGQ13@
+1 SOUR @SWSGQ23@
+1 SOUR @SWSGQ24@
+1 SOUR @SWSGQ13@
+0 @F969351@ FAM
+1 HUSB @I969483@
+1 WIFE @I969481@
+1 MARR
+2 DATE 28 JAN 1847
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SWSGQ23@
+2 SOUR @SWSGQ24@
+2 SOUR @SWSGQ19@
+2 SOUR @SWSGQ25@
+1 SOUR @SWSGQ23@
+1 SOUR @SWSGQ24@
+1 SOUR @SWSGQ19@
+1 SOUR @SWSGQ25@
+0 @F969352@ FAM
+1 HUSB @I969484@
+1 WIFE @I969485@
+1 CHIL @I969482@
+1 SOUR @SWSGQ23@
+0 @F969353@ FAM
+1 HUSB @I969486@
+1 WIFE @I969487@
+1 CHIL @I969483@
+1 MARR
+2 DATE 19 FEB 1821
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SBLB36@
+2 SOUR @SBLB37@
+2 SOUR @SWSGQ25@
+2 SOUR @SWSGQ54@
+2 SOUR @SBLB38@
+1 SOUR @SBLB36@
+1 SOUR @SBLB37@
+1 SOUR @SWSGQ25@
+1 SOUR @SWSGQ54@
+1 SOUR @SBLB38@
+0 @F969354@ FAM
+1 HUSB @I969488@
+1 WIFE @I969489@
+1 CHIL @I969486@
+1 SOUR @SBLB37@
+1 SOUR @SWSGQ60@
+1 SOUR @SWSGQ58@
+0 @F969355@ FAM
+1 HUSB @I969490@
+1 WIFE @I969491@
+1 CHIL @I969487@
+1 SOUR @SBLB37@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -97991,7 +98472,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, table des naissances de 1819, Armbruster Georg
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-289
 0 @SWAI31@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, mariage de Georg Armbruster et Catharina Wüßler le 18 novembre 1844, n° 30, p. 252 à droite
+1 TITL Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, p. 252 à droite, Georg Armbruster et Catharina Wüßler le 18 novembre 1844, n° 30, Michael Späth et Cäcilia Armbruster le 2 décembre, n° 32
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-395
 0 @SWAI32@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table des décès de 1831, Magdalena Zapf, n° 21, dernière ligne à droite
@@ -99453,4 +99934,193 @@
 0 @SSKG118@ SOUR
 1 TITL Kastners • Notes des registres de Nordrach, baptêmes de 1608 à 1812, film 905053, groupe 8097628
 1 NOTE https://www.kastners.info/schwarzwald.html
+0 @SWSGQ1@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, 8 janvier 1850, décès de Michael Späth à Haigerach, n° 8, p. 360 et 361
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-435
+0 @SWSGQ2@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, table de 1850, décès de Michael Späth, n° 8
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-492
+0 @SWSGQ4@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, table des mariages, 1844, n° 32
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-396
+0 @SWSGQ5@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès de Lorenz Suhm le 5 janvier 1824, p. 1, n° 2, au milieu à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-270
+0 @SWSGQ6@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, table des décès de 1824, Lorenz Suhm p. 1 et M. Anna Suhm p. 11, à la lettre S
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-289
+0 @SWSGQ7@ SOUR
+1 TITL Geneanet • Benoît Fichet, Laurentius Suhm, 1765–1824, baptême à rechercher
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=laurentius
+0 @SWSGQ8@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, décès de Walburga Suhm à Ohlsbach, veuve de Martin Horn, 25 avril 1847, p. 197, n° 64 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-121
+0 @SWSGQ9@ SOUR
+1 TITL Geneanet • Benoît Fichet, Walburga Suhm et Martin Horn
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=walburga
+0 @SWSGQ10@ SOUR
+1 TITL Geneanet • Benoît Fichet, Franciscus Benedictus Suhm, 1784–1851, discordance de prénoms
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=franciscus+benedictus
+0 @SWSGQ11@ SOUR
+1 TITL Geneanet • Marianne Barth, Franz Michael Späth, 1773–1850
+1 NOTE https://gw.geneanet.org/mary0812?iz=2&lang=de&n=spath&p=franz+michael&type=fiche
+0 @SWSGQ12@ SOUR
+1 TITL Geneanet • Marianne Barth, Franz Michael Landelin Suhm, 1784–1851
+1 NOTE https://gw.geneanet.org/mary0812?iz=2&lang=de&n=suhm&p=franz+michael+landelin&type=fiche
+0 @SWSGQ13@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Georg Suhm le 24 avril 1823, baptême du 25, p. 21 n° 47 en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-385
+0 @SWSGQ14@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1823, Georg Suhm
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-410
+0 @SWSGQ15@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de M. Anna Suhm le 28 mai 1824, p. 14 et 15, n° 64
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-420
+0 @SWSGQ16@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1824, M. Anna Suhm
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-440
+0 @SWSGQ17@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Joseph Suhm le 3 mai 1825, p. 15 n° 62 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-449
+0 @SWSGQ18@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1825, Suhm Josef, n° 62
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-466
+0 @SWSGQ19@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Magdalena Suhm le 17 juillet 1826, p. 27 n° 105, à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-481
+0 @SWSGQ20@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1826, Magdalena Suhm
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-495
+0 @SWSGQ21@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès de M. Anna Suhm à seize jours, 13 juin 1824, p. 11 n° 41 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-277
+0 @SWSGQ23@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, 28 janvier 1847, mariages Suhm et Braun puis Wüßler et Suhm, p. 284, n° 2 et 3
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-103
+0 @SWSGQ24@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, table des mariages de 1847, les deux renvois Suhm à la page 284
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-113
+0 @SWSGQ25@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Heinrich Wüßler en décembre 1821, p. 39 n° 161, à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-338
+0 @SWSGQ26@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1821, Heinrich Wüßler, lettre W à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-343
+0 @SWSGQ27@ SOUR
+1 TITL Der Ortenauer Bote • 9 septembre 1862, supplément n° 72, p. 698, réinscription des créances de Reichenbach
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868593
+0 @SWSGQ28@ SOUR
+1 TITL Der Ortenauer Bote • 9 septembre 1862, p. 700, Michael Suhm à Schwärzenbach, parties A et B du livre foncier
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868595
+0 @SWSGQ29@ SOUR
+1 TITL Der Ortenauer Bote • 9 septembre 1862, p. 699, Michael Speth de Mittelbach, partie A
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868594
+0 @SWSGQ30@ SOUR
+1 TITL Anzeige-Blatt für den Kinzig-, Murg- und Pfinz-Kreis • 26 juillet 1826, n° 59, p. 402, vol de toile chez Jakob Wußler
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3929556
+0 @SWSGQ31@ SOUR
+1 TITL Karlsruher Zeitung • 19 novembre 1825, n° 321, vue 7, appel aux créanciers d’Ignaz Wöhrle
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1484807
+0 @SWSGQ32@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, d’après Marianne Barth, Johannes Georg Suhm
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=suhm&p=johannes+georg
+0 @SWSGQ33@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, d’après Marianne Barth, Johannes Suhm
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=suhm&p=johannes
+0 @SWSGQ34@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, d’après Marianne Barth, Anna Catharina Wußler
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=wuszler&p=anna+catharina
+0 @SWSGQ35@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Georg Suhm à Schwärzenbach et l’union proposée en 1683
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=suhm&oc=1&p=georg
+0 @SWSGQ36@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Christina Huber à Pfaffenbach
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=huber&oc=1&p=christina
+0 @SWSGQ37@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Johannes Georg Wußler et l’union proposée en 1698
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=wuszler&p=johannes+georg
+0 @SWSGQ38@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Elisabeth Faist de Wolfach
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=faist&p=elisabeth
+0 @SWSGQ39@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Joseph Späth de Haigerach
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=joseph
+0 @SWSGQ40@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Johann Jakob Späth de Haigerach
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=johann+jakob
+0 @SWSGQ41@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Catharina Herrmann de Zell am Harmersbach
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=herrmann&p=catharina
+0 @SWSGQ42@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Johannes Späth et le mariage de 1679
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=johannes
+0 @SWSGQ43@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Catharina Faist, née en 1651 selon l’arbre
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=faist&p=catharina
+0 @SWSGQ44@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Ulrich Herrmann à Zell am Harmersbach
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=herrmann&p=ulrich
+0 @SWSGQ45@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Anna Maria Schuster et le mariage de 1699
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=schuster&p=anna+maria
+0 @SWSGQ46@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Johann Jakob Jörger et le mariage proposé en 1698
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=jorger&p=johann+jakob
+0 @SWSGQ47@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Susanna Marx de Sondersbach
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=marx&p=susanna
+0 @SWSGQ48@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1631, 21 février 1851, décès de Michael Suhm à Schwärzenbach, p. 469 n° 23 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482263-94
+0 @SWSGQ49@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1631, table des décès de 1851, Suhm Michael n° 23 p. 469 et Suhm Josef n° 33 p. 473, lettre S à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482263-138
+0 @SWSGQ50@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • U. Redecker et W. Schöntag, Verwaltungsgliederung in Baden, p. 6, le titre de Vogt et la réforme communale
+1 NOTE https://www.leo-bw.de/media/kgl_atlas/current/delivered/pdf/HABW_7_4_5.pdf#page=6
+0 @SWSGQ51@ SOUR
+1 TITL Geroldsecker Land • 2009, vol. 51, vue 73, la fonction de Bürgermeister à partir de la réforme de 1831
+1 NOTE https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24876/file/BLB_Geroldsecker_Land_2009_51.pdf#page=73
+0 @SWSGQ52@ SOUR
+1 TITL Gemeinde Adelhausen • L’administration des communes du grand-duché de Bade à partir de 1809
+1 NOTE https://www.adelhausen.eu/die-ersten-buergermeister-der-gemeinde-adelhausen
+0 @SWSGQ53@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1631, inhumations à Gengenbach en 1851, n° 33 et 35, formules des témoins à comparer au n° 23
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482263-96
+0 @SWSGQ54@ SOUR
+1 TITL Filae • Anastasia Maile citée comme mère en 1821, recherche avec Jakob Wussler dans les registres de Bade
+1 NOTE https://www.filae.com/search?ln=Maile&fn=Anastasia&pln=Wussler&pfn=Jakob&sy=1821&ey=1821&yf=5
+0 @SWSGQ55@ SOUR
+1 TITL Filae • Heinrich Wussler, relevés de 1821, critères Jakob et Anastasia Maile
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Heinrich&ffn=Jakob&mfn=Anastasia&mln=Maile&sy=1821&ey=1821&yf=5
+0 @SWSGQ56@ SOUR
+1 TITL Filae • Heinrich Wussler et Magdalena Suhm en 1847, recherche avec le nom maternel Maile
+1 NOTE https://www.filae.com/search?ln=Wussler&fn=Heinrich&pln=Suhm&mln=Maile&sy=1847&ey=1847&yf=5
+0 @SWSGQ57@ SOUR
+1 TITL Filae • Relevés de 1821 à 1850 sous les noms de Jakob Wussler et Anastasia Maile
+1 NOTE https://www.filae.com/search?ln=Wussler&ffn=Jakob&mln=Maile&mfn=Anastasia&sy=1820&ey=1850&yf=5
+0 @SWSGQ58@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, décès d’Agatha Wüßler le 5 mars 1838, n° 37, p. 387 et 388
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-250
+0 @SWSGQ59@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, table des décès de 1838, à gauche, Wüßler Agatha, p. 387
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-244
+0 @SWSGQ60@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès de Heinrich Wüßler le 5 septembre 1827, n° 77, p. 19, en haut à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-346
+0 @SWSGQ61@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, table des décès de 1827, Wüßler Heinrich
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-350
+0 @SWSGQ62@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, témoins des décès du mois de mars 1838, comparaison des écritures
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-251
+0 @SWSGQ63@ SOUR
+1 TITL Ancestry • arbre partagé, Maria Agatha Wussler, couple proposé et ascendance à contrôler
+1 NOTE https://www.ancestry.co.uk/genealogy/records/maria-agatha-wussler-24-2qvn2f
+0 @SWSGQ64@ SOUR
+1 TITL Ancestry • arbre partagé, Georgius Henricy Wussler, couple proposé et ascendance à contrôler
+1 NOTE https://www.ancestry.co.uk/genealogy/records/georgius-henricy-wussler-24-2qvn2g
+0 @SWSGQ65@ SOUR
+1 TITL Lexique historique • Leibgeding, jouissance de revenus à vie
+1 NOTE https://lautwandel.de/lemma/leibgeding
 0 TRLR

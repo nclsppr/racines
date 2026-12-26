@@ -120,6 +120,20 @@ Dans [le baptême de Theresia en 1868](https://www.landesarchiv-bw.de/plink/?f=5
 
 À Mittelbach, [le décès n° 95 de Johannes Armbruster](https://www.landesarchiv-bw.de/plink/?f=5-482262-457), veuf de 70 ans le 29 mai 1850, correspond au nom et au hameau du mari de Christina Boschert. L’acte ne nomme ni sa femme ni ses parents. Le rattachement exige donc une autre pièce.
 
+### Les deux Michael de Haigerach et de Schwärzenbach
+
+Les deux familles se rejoignent au mariage de Magnus et de Theresia en 1828. La place de Georg Walter de Berghaupten dans l’ascendance de Rose attend encore une pièce donnant ses parents.
+
+- [Mariage du 2 décembre 1844, n° 32](https://www.landesarchiv-bw.de/plink/?f=5-482261-395). Michael Späth, né le 29 septembre 1773, est veuf de Theresia Suhm, décédée le 12 janvier 1837. Le nom de sa seconde épouse Cäcilia Armbruster et le jour de naissance se retrouvent au [décès du 8 janvier 1850](https://www.landesarchiv-bw.de/plink/?f=5-482262-435).
+- [Décès du 21 février 1851, n° 23](https://www.landesarchiv-bw.de/plink/?f=5-482263-94). Michael Suhm, né le 18 septembre 1784, mari de Kreszentia Späth. Les deux dates correspondent aux fiches Franciscus Benedictus et Franz Michael Landelin. Un seul enfant compté, une autre entrée conservée comme renvoi, prénoms du baptême à établir.
+- [Décès de Lorenz Suhm le 5 janvier 1824](https://www.landesarchiv-bw.de/plink/?f=5-482259-270). Fils de Georg Suhm et de M. Anna Kaufeisen. Son âge dans le registre contredit la date de naissance de l’arbre. [Walburga, veuve de Martin Horn](https://www.landesarchiv-bw.de/plink/?f=5-482262-121), est née le 28 avril 1776, son décès ne nomme aucun parent.
+
+### La ferme, la commune et les mariages du 28 janvier 1847
+
+Après le [mariage de 1820](https://www.landesarchiv-bw.de/plink/?f=5-482258-125), quatre enfants de Michael et de Kreszentia ont les mêmes parrain et marraine. Le [décès de leur fille à seize jours](https://www.landesarchiv-bw.de/plink/?f=5-482259-277) situe la fonction de Vogt à Reichenbach. Le [baptême de Joseph](https://www.landesarchiv-bw.de/plink/?f=5-482256-449) confirme le titre. Les [créances publiées en 1862](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868595) sont d’anciennes inscriptions.
+
+Les [deux mariages de 1847, n° 2 et 3](https://www.landesarchiv-bw.de/plink/?f=5-482262-103) citent le même couple de parents. Le second permet de suivre le marié Heinrich jusqu’au [mariage de ses parents en 1821](https://www.landesarchiv-bw.de/plink/?f=5-482258-133). Les deux grands-pères sont Heinrich Wüßler et Joseph Maile, les deux grands-mères Agatha Wüßler et Catharina Armbruster. Les décès de [Heinrich en 1827](https://www.landesarchiv-bw.de/plink/?f=5-482259-346) et d’[Agatha en 1838](https://www.landesarchiv-bw.de/plink/?f=5-482260-250) se recoupent. Le premier témoin de 1838 est chargé du constat du décès. Son patronyme reste incertain.
+
 ### Le témoin du 9 octobre 1814
 
 Le [registre de Gengenbach, L 10 n° 1627, p. 35 n° 292 à droite](https://www.landesarchiv-bw.de/plink/?f=5-482259-89) appelle la défunte « M. Anna Kaufeisen », veuve de Georg Suhm de Schwärzenbach, 75 ans. La [table de 1814](https://www.landesarchiv-bw.de/plink/?f=5-482259-94) renvoie bien à la page 35. Elle meurt le 9 octobre à quinze heures. L’inhumation a lieu le 11 à neuf heures. Le premier témoin est Michael Suhm, cultivateur de Schwärzenbach. Le curé ne dit pas s’il s’agit de son fils.

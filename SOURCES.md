@@ -4936,7 +4936,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | WAI28 | [Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, naissance de Georg Armbruster à Mittelbach le 28 février 1819, n° 29, p. 9 en bas à droite](https://www.landesarchiv-bw.de/plink/?f=5-482256-267) | 0 |
 | WAI29 | [Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, suite de l’acte n° 29, parents de Georg et baptême le 1ᵉʳ mars 1819, p. 10 en haut à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482256-268) | 0 |
 | WAI30 | [Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, table des naissances de 1819, Armbruster Georg](https://www.landesarchiv-bw.de/plink/?f=5-482256-289) | 0 |
-| WAI31 | [Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, mariage de Georg Armbruster et Catharina Wüßler le 18 novembre 1844, n° 30, p. 252 à droite](https://www.landesarchiv-bw.de/plink/?f=5-482261-395) | 0 |
+| WAI31 | [Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, p. 252 à droite, Georg Armbruster et Catharina Wüßler le 18 novembre 1844, n° 30, Michael Späth et Cäcilia Armbruster le 2 décembre, n° 32](https://www.landesarchiv-bw.de/plink/?f=5-482261-395) | 0 |
 | WAI32 | [Staatsarchiv Freiburg • L 10 n° 1616, Berghaupten, table des décès de 1831, Magdalena Zapf, n° 21, dernière ligne à droite](https://www.landesarchiv-bw.de/plink/?f=5-482248-110) | 0 |
 | WAI33 | [Filae • Gengenbach, mariage de Theresia Wussler et Wilhelm Wussler en 1860, l’aperçu attribue 1834 à la mariée](https://www.filae.com/search?ln=Wussler&fn=Theresia&pln=Wussler&pfn=Wilhelm&sy=1860&ey=1860&yf=5) | 0 |
 | SAW23 | [Stadtarchiv Saarbrücken • AB 15, 1904, p. 323, les Georg Walter](https://scopearchiv.saarbruecken.de/Dateien/68/D340358.pdf#page=336) | 0 |
@@ -5411,6 +5411,69 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SKG116 | [Geneanet • Astrid Kuckartz, Hans Öhler, mariage proposé en 1671 à Nordrach](https://gw.geneanet.org/akuckartz?lang=no&n=ohler&p=hans) | 0 |
 | SKG117 | [Geneanet • Astrid Kuckartz, Maria Isenmann, épouse présumée de Hans Öhler](https://gw.geneanet.org/akuckartz?lang=no&n=isenmann&p=maria) | 0 |
 | SKG118 | [Kastners • Notes des registres de Nordrach, baptêmes de 1608 à 1812, film 905053, groupe 8097628](https://www.kastners.info/schwarzwald.html) | 0 |
+| WSGQ1 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, 8 janvier 1850, décès de Michael Späth à Haigerach, n° 8, p. 360 et 361](https://www.landesarchiv-bw.de/plink/?f=5-482262-435) | 0 |
+| WSGQ2 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, table de 1850, décès de Michael Späth, n° 8](https://www.landesarchiv-bw.de/plink/?f=5-482262-492) | 0 |
+| WSGQ4 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, table des mariages, 1844, n° 32](https://www.landesarchiv-bw.de/plink/?f=5-482261-396) | 0 |
+| WSGQ5 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès de Lorenz Suhm le 5 janvier 1824, p. 1, n° 2, au milieu à droite](https://www.landesarchiv-bw.de/plink/?f=5-482259-270) | 0 |
+| WSGQ6 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, table des décès de 1824, Lorenz Suhm p. 1 et M. Anna Suhm p. 11, à la lettre S](https://www.landesarchiv-bw.de/plink/?f=5-482259-289) | 0 |
+| WSGQ7 | [Geneanet • Benoît Fichet, Laurentius Suhm, 1765–1824, baptême à rechercher](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=laurentius) | 0 |
+| WSGQ8 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, décès de Walburga Suhm à Ohlsbach, veuve de Martin Horn, 25 avril 1847, p. 197, n° 64 à droite](https://www.landesarchiv-bw.de/plink/?f=5-482262-121) | 0 |
+| WSGQ9 | [Geneanet • Benoît Fichet, Walburga Suhm et Martin Horn](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=walburga) | 0 |
+| WSGQ10 | [Geneanet • Benoît Fichet, Franciscus Benedictus Suhm, 1784–1851, discordance de prénoms](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=franciscus+benedictus) | 0 |
+| WSGQ11 | [Geneanet • Marianne Barth, Franz Michael Späth, 1773–1850](https://gw.geneanet.org/mary0812?iz=2&lang=de&n=spath&p=franz+michael&type=fiche) | 0 |
+| WSGQ12 | [Geneanet • Marianne Barth, Franz Michael Landelin Suhm, 1784–1851](https://gw.geneanet.org/mary0812?iz=2&lang=de&n=suhm&p=franz+michael+landelin&type=fiche) | 0 |
+| WSGQ13 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Georg Suhm le 24 avril 1823, baptême du 25, p. 21 n° 47 en bas à droite](https://www.landesarchiv-bw.de/plink/?f=5-482256-385) | 0 |
+| WSGQ14 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1823, Georg Suhm](https://www.landesarchiv-bw.de/plink/?f=5-482256-410) | 0 |
+| WSGQ15 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de M. Anna Suhm le 28 mai 1824, p. 14 et 15, n° 64](https://www.landesarchiv-bw.de/plink/?f=5-482256-420) | 0 |
+| WSGQ16 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1824, M. Anna Suhm](https://www.landesarchiv-bw.de/plink/?f=5-482256-440) | 0 |
+| WSGQ17 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Joseph Suhm le 3 mai 1825, p. 15 n° 62 à droite](https://www.landesarchiv-bw.de/plink/?f=5-482256-449) | 0 |
+| WSGQ18 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1825, Suhm Josef, n° 62](https://www.landesarchiv-bw.de/plink/?f=5-482256-466) | 0 |
+| WSGQ19 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Magdalena Suhm le 17 juillet 1826, p. 27 n° 105, à droite](https://www.landesarchiv-bw.de/plink/?f=5-482256-481) | 0 |
+| WSGQ20 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1826, Magdalena Suhm](https://www.landesarchiv-bw.de/plink/?f=5-482256-495) | 0 |
+| WSGQ21 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès de M. Anna Suhm à seize jours, 13 juin 1824, p. 11 n° 41 à droite](https://www.landesarchiv-bw.de/plink/?f=5-482259-277) | 0 |
+| WSGQ23 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, 28 janvier 1847, mariages Suhm et Braun puis Wüßler et Suhm, p. 284, n° 2 et 3](https://www.landesarchiv-bw.de/plink/?f=5-482262-103) | 0 |
+| WSGQ24 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, table des mariages de 1847, les deux renvois Suhm à la page 284](https://www.landesarchiv-bw.de/plink/?f=5-482262-113) | 0 |
+| WSGQ25 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Heinrich Wüßler en décembre 1821, p. 39 n° 161, à droite](https://www.landesarchiv-bw.de/plink/?f=5-482256-338) | 0 |
+| WSGQ26 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1821, Heinrich Wüßler, lettre W à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482256-343) | 0 |
+| WSGQ27 | [Der Ortenauer Bote • 9 septembre 1862, supplément n° 72, p. 698, réinscription des créances de Reichenbach](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868593) | 0 |
+| WSGQ28 | [Der Ortenauer Bote • 9 septembre 1862, p. 700, Michael Suhm à Schwärzenbach, parties A et B du livre foncier](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868595) | 0 |
+| WSGQ29 | [Der Ortenauer Bote • 9 septembre 1862, p. 699, Michael Speth de Mittelbach, partie A](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868594) | 0 |
+| WSGQ30 | [Anzeige-Blatt für den Kinzig-, Murg- und Pfinz-Kreis • 26 juillet 1826, n° 59, p. 402, vol de toile chez Jakob Wußler](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3929556) | 0 |
+| WSGQ31 | [Karlsruher Zeitung • 19 novembre 1825, n° 321, vue 7, appel aux créanciers d’Ignaz Wöhrle](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1484807) | 0 |
+| WSGQ32 | [Geneanet • Astrid Kuckartz, d’après Marianne Barth, Johannes Georg Suhm](https://gw.geneanet.org/akuckartz?lang=no&n=suhm&p=johannes+georg) | 0 |
+| WSGQ33 | [Geneanet • Astrid Kuckartz, d’après Marianne Barth, Johannes Suhm](https://gw.geneanet.org/akuckartz?lang=no&n=suhm&p=johannes) | 0 |
+| WSGQ34 | [Geneanet • Astrid Kuckartz, d’après Marianne Barth, Anna Catharina Wußler](https://gw.geneanet.org/akuckartz?lang=no&n=wuszler&p=anna+catharina) | 0 |
+| WSGQ35 | [Geneanet • Astrid Kuckartz, Georg Suhm à Schwärzenbach et l’union proposée en 1683](https://gw.geneanet.org/akuckartz?lang=no&n=suhm&oc=1&p=georg) | 0 |
+| WSGQ36 | [Geneanet • Astrid Kuckartz, Christina Huber à Pfaffenbach](https://gw.geneanet.org/akuckartz?lang=no&n=huber&oc=1&p=christina) | 0 |
+| WSGQ37 | [Geneanet • Astrid Kuckartz, Johannes Georg Wußler et l’union proposée en 1698](https://gw.geneanet.org/akuckartz?lang=no&n=wuszler&p=johannes+georg) | 0 |
+| WSGQ38 | [Geneanet • Astrid Kuckartz, Elisabeth Faist de Wolfach](https://gw.geneanet.org/akuckartz?lang=no&n=faist&p=elisabeth) | 0 |
+| WSGQ39 | [Geneanet • Astrid Kuckartz, Joseph Späth de Haigerach](https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=joseph) | 0 |
+| WSGQ40 | [Geneanet • Astrid Kuckartz, Johann Jakob Späth de Haigerach](https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=johann+jakob) | 0 |
+| WSGQ41 | [Geneanet • Astrid Kuckartz, Catharina Herrmann de Zell am Harmersbach](https://gw.geneanet.org/akuckartz?lang=no&n=herrmann&p=catharina) | 0 |
+| WSGQ42 | [Geneanet • Astrid Kuckartz, Johannes Späth et le mariage de 1679](https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=johannes) | 0 |
+| WSGQ43 | [Geneanet • Astrid Kuckartz, Catharina Faist, née en 1651 selon l’arbre](https://gw.geneanet.org/akuckartz?lang=no&n=faist&p=catharina) | 0 |
+| WSGQ44 | [Geneanet • Astrid Kuckartz, Ulrich Herrmann à Zell am Harmersbach](https://gw.geneanet.org/akuckartz?lang=no&n=herrmann&p=ulrich) | 0 |
+| WSGQ45 | [Geneanet • Astrid Kuckartz, Anna Maria Schuster et le mariage de 1699](https://gw.geneanet.org/akuckartz?lang=no&n=schuster&p=anna+maria) | 0 |
+| WSGQ46 | [Geneanet • Astrid Kuckartz, Johann Jakob Jörger et le mariage proposé en 1698](https://gw.geneanet.org/akuckartz?lang=no&n=jorger&p=johann+jakob) | 0 |
+| WSGQ47 | [Geneanet • Astrid Kuckartz, Susanna Marx de Sondersbach](https://gw.geneanet.org/akuckartz?lang=no&n=marx&p=susanna) | 0 |
+| WSGQ48 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1631, 21 février 1851, décès de Michael Suhm à Schwärzenbach, p. 469 n° 23 en haut à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482263-94) | 0 |
+| WSGQ49 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1631, table des décès de 1851, Suhm Michael n° 23 p. 469 et Suhm Josef n° 33 p. 473, lettre S à droite](https://www.landesarchiv-bw.de/plink/?f=5-482263-138) | 0 |
+| WSGQ50 | [Landesarchiv Baden-Württemberg • U. Redecker et W. Schöntag, Verwaltungsgliederung in Baden, p. 6, le titre de Vogt et la réforme communale](https://www.leo-bw.de/media/kgl_atlas/current/delivered/pdf/HABW_7_4_5.pdf#page=6) | 0 |
+| WSGQ51 | [Geroldsecker Land • 2009, vol. 51, vue 73, la fonction de Bürgermeister à partir de la réforme de 1831](https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24876/file/BLB_Geroldsecker_Land_2009_51.pdf#page=73) | 0 |
+| WSGQ52 | [Gemeinde Adelhausen • L’administration des communes du grand-duché de Bade à partir de 1809](https://www.adelhausen.eu/die-ersten-buergermeister-der-gemeinde-adelhausen) | 0 |
+| WSGQ53 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1631, inhumations à Gengenbach en 1851, n° 33 et 35, formules des témoins à comparer au n° 23](https://www.landesarchiv-bw.de/plink/?f=5-482263-96) | 0 |
+| WSGQ54 | [Filae • Anastasia Maile citée comme mère en 1821, recherche avec Jakob Wussler dans les registres de Bade](https://www.filae.com/search?ln=Maile&fn=Anastasia&pln=Wussler&pfn=Jakob&sy=1821&ey=1821&yf=5) | 0 |
+| WSGQ55 | [Filae • Heinrich Wussler, relevés de 1821, critères Jakob et Anastasia Maile](https://www.filae.com/search?ln=Wussler&fn=Heinrich&ffn=Jakob&mfn=Anastasia&mln=Maile&sy=1821&ey=1821&yf=5) | 0 |
+| WSGQ56 | [Filae • Heinrich Wussler et Magdalena Suhm en 1847, recherche avec le nom maternel Maile](https://www.filae.com/search?ln=Wussler&fn=Heinrich&pln=Suhm&mln=Maile&sy=1847&ey=1847&yf=5) | 0 |
+| WSGQ57 | [Filae • Relevés de 1821 à 1850 sous les noms de Jakob Wussler et Anastasia Maile](https://www.filae.com/search?ln=Wussler&ffn=Jakob&mln=Maile&mfn=Anastasia&sy=1820&ey=1850&yf=5) | 0 |
+| WSGQ58 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, décès d’Agatha Wüßler le 5 mars 1838, n° 37, p. 387 et 388](https://www.landesarchiv-bw.de/plink/?f=5-482260-250) | 0 |
+| WSGQ59 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, table des décès de 1838, à gauche, Wüßler Agatha, p. 387](https://www.landesarchiv-bw.de/plink/?f=5-482260-244) | 0 |
+| WSGQ60 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès de Heinrich Wüßler le 5 septembre 1827, n° 77, p. 19, en haut à droite](https://www.landesarchiv-bw.de/plink/?f=5-482259-346) | 0 |
+| WSGQ61 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, table des décès de 1827, Wüßler Heinrich](https://www.landesarchiv-bw.de/plink/?f=5-482259-350) | 0 |
+| WSGQ62 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, témoins des décès du mois de mars 1838, comparaison des écritures](https://www.landesarchiv-bw.de/plink/?f=5-482260-251) | 0 |
+| WSGQ63 | [Ancestry • arbre partagé, Maria Agatha Wussler, couple proposé et ascendance à contrôler](https://www.ancestry.co.uk/genealogy/records/maria-agatha-wussler-24-2qvn2f) | 0 |
+| WSGQ64 | [Ancestry • arbre partagé, Georgius Henricy Wussler, couple proposé et ascendance à contrôler](https://www.ancestry.co.uk/genealogy/records/georgius-henricy-wussler-24-2qvn2g) | 0 |
+| WSGQ65 | [Lexique historique • Leibgeding, jouissance de revenus à vie](https://lautwandel.de/lemma/leibgeding) | 0 |
 
 ## Pistes annexes
 

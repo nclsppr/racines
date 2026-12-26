@@ -5132,9 +5132,9 @@ Sources · [SWN1](https://www.landesarchiv-bw.de/plink/?f=5-482257-345) · [SWN2
 
 ### Le témoin nommé Jakob Wüßler
 
-Un Jakob Wüßler, cultivateur à Schwärzenbach, assiste au mariage de Magdalena en 1827. Six ans plus tôt, le 19 février 1821, un homme de ce nom, du même lieu et du même métier, épouse Anastasia. Ses parents se prénomment Heinrich et Agatha. En juin 1867, l’acte n° 65 donne Jacob Wüßler, cultivateur de Schwärzenbach et époux d’Anastasia, mort le 15 et enterré le 17. Le témoin reste à identifier. Rien ne permet encore de le dire frère de Magdalena, dont le père s’appelait Benedikt.
+Un Jakob Wüßler, cultivateur à Schwärzenbach, assiste au mariage de Magdalena en 1827. Six ans plus tôt, le 19 février 1821, un homme de ce nom, du même lieu et du même métier, épouse Anastasia Maile. Les deux parents de Jakob, Heinrich et Agatha, portent le nom de Wüßler. En juin 1867, l’acte n° 65 donne Jacob Wüßler, cultivateur de Schwärzenbach et époux d’Anastasia Maile, mort le 15 et enterré le 17. Le témoin reste à identifier. Rien ne permet encore de le dire frère de Magdalena, dont le père s’appelait Benedikt.
 
-Sources · [AWZ37](https://www.landesarchiv-bw.de/plink/?f=5-482258-206) · [BLB36](https://www.landesarchiv-bw.de/plink/?f=5-482258-130) · [BLB37](https://www.landesarchiv-bw.de/plink/?f=5-482258-133) · [BLB38](https://www.landesarchiv-bw.de/plink/?f=5-482265-403) · [BLB39](https://www.landesarchiv-bw.de/plink/?f=5-482265-419) · [BLB40](https://www.landesarchiv-bw.de/plink/?f=5-482156)
+Sources · [AWZ37](https://www.landesarchiv-bw.de/plink/?f=5-482258-206) · [BLB36](https://www.landesarchiv-bw.de/plink/?f=5-482258-130) · [BLB37](https://www.landesarchiv-bw.de/plink/?f=5-482258-133) · [BLB38](https://www.landesarchiv-bw.de/plink/?f=5-482265-403) · [BLB39](https://www.landesarchiv-bw.de/plink/?f=5-482265-419) · [BLB40](https://www.landesarchiv-bw.de/plink/?f=5-482156) · [WSGQ54](https://www.filae.com/search?ln=Maile&fn=Anastasia&pln=Wussler&pfn=Jakob&sy=1821&ey=1821&yf=5) · [WSGQ55](https://www.filae.com/search?ln=Wussler&fn=Heinrich&ffn=Jakob&mfn=Anastasia&mln=Maile&sy=1821&ey=1821&yf=5) · [WSGQ58](https://www.landesarchiv-bw.de/plink/?f=5-482260-250) · [WSGQ60](https://www.landesarchiv-bw.de/plink/?f=5-482259-346)
 
 ### Joseph Walter, veuf en 1818
 
@@ -5240,9 +5240,9 @@ Sources · [PTR1](https://www.landesarchiv-bw.de/plink/?f=5-489112-6) · [PTR3](
 
 ### Un maire pour parrain
 
-À Gengenbach, le 13 juin 1815, le prêtre baptise Basilius, fils de Joseph Suhm, cultivateur à Mittelbach. Il précise que le parrain, Michael Suhm, est maire et qu’il vient de Schwärzenbach. En décembre 1818, c’est un ancien maire de ce nom que vise la plainte sur le partage de l’eau. Le 20 mai 1819, à la mort du petit Gottfried, le registre donne à son père Benedict Reinert les qualités de cultivateur et de maire à Reichenbach. Ces trois dates situent le mandat de Michael. Elles ne disent pas s’il était le mari de Magdalena.
+À Gengenbach, le 13 juin 1815, le prêtre baptise Basilius, fils de Joseph Suhm, cultivateur à Mittelbach. Il précise que le parrain, Michael Suhm, est maire et qu’il vient de Schwärzenbach. En décembre 1818, c’est un ancien maire de ce nom que vise la plainte sur le partage de l’eau. Le 20 mai 1819, à la mort du petit Gottfried, le registre donne à son père Benedict Reinert les qualités de cultivateur et de maire à Reichenbach. Dans les années 1820, le titre réapparaît chez le mari de Kreszentia Späth. Les mentions de 1815 et de 1818 ne nomment aucune épouse.
 
-Sources · [GSU22](https://www.landesarchiv-bw.de/plink/?f=5-482256-166) · [GSU3](https://www.landesarchiv-bw.de/plink/?f=4-4466476-2) · [GSU4](https://www.landesarchiv-bw.de/plink/?f=4-4466476-3) · [GSU23](https://www.landesarchiv-bw.de/plink/?f=5-482259-178) · [GSU1](https://www.landesarchiv-bw.de/plink/?f=5-482259-179)
+Sources · [GSU22](https://www.landesarchiv-bw.de/plink/?f=5-482256-166) · [GSU3](https://www.landesarchiv-bw.de/plink/?f=4-4466476-2) · [GSU4](https://www.landesarchiv-bw.de/plink/?f=4-4466476-3) · [GSU23](https://www.landesarchiv-bw.de/plink/?f=5-482259-178) · [GSU1](https://www.landesarchiv-bw.de/plink/?f=5-482259-179) · [WSGQ21](https://www.landesarchiv-bw.de/plink/?f=5-482259-277) · [WSGQ17](https://www.landesarchiv-bw.de/plink/?f=5-482256-449)
 
 ### Le maître d’école d’Ohlsbach
 
@@ -5732,9 +5732,9 @@ Sources · [SKG5](https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Georgii&m
 
 ### Le nom de la mère de Michael revient en 1805
 
-En 1805, le mariage de Michael Suhm et Magdalena Bayer ressort avec les quatre critères « Joannis Georgii », « Suhm », « Mariae Annae » et « Kaufeisen ». Les mêmes prénoms maternels, dans l’autre ordre, apparaissent dans la recherche sur Theresia en 1795. Le nom de Magdalena nous aide à suivre le couple jusqu’au mariage de leur fille en 1828. Une difficulté subsiste. L’arbre qui donne huit enfants à Georgius et Anna Maria ne cite aucun Michael. Il peut manquer un enfant, ou deux couples différents avoir porté les mêmes noms.
+En 1805, le mariage de Michael Suhm et Magdalena Bayer ressort avec les quatre critères « Joannis Georgii », « Suhm », « Mariae Annae » et « Kaufeisen ». Les mêmes prénoms maternels, dans l’autre ordre, apparaissent dans la recherche sur Theresia en 1795. Le nom de Magdalena nous aide à suivre le couple jusqu’au mariage de leur fille en 1828. Dans l’arbre de Benoît Fichet, le garçon de 1784 porte d’autres prénoms. Ses dates de naissance et de décès coïncident pourtant avec celles de Michael dans le registre de Gengenbach.
 
-Sources · [SKG11](https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&pfn=Magdalena&ffn=Joannis+Georgii&mfn=Mariae+Annae&mln=Kaufeisen&fln=Suhm&sy=1805&ey=1805&yf=5) · [SKG12](https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&pfn=Magdalena&ffn=Georgii&mfn=Annae&mln=Kaufeisen&sy=1805&ey=1805&yf=5) · [SKG13](https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&pfn=Magdalena&ffn=Joannis&mfn=Mariae&mln=Kaufeisen&sy=1805&ey=1805&yf=5) · [SKG40](https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&mln=Kaufeisen&sy=1805&ey=1805&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [SKG7](https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Georgii&mfn=Annae+Mariae&pfn=Michael&pln=Spaeth&mln=Kaufeisen&fln=Suhm) · [GSU1](https://www.landesarchiv-bw.de/plink/?f=5-482259-179) · [GSU8](https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Michael&mln=Bayer&mfn=Magdalena&pln=Spath&sy=1828&ey=1828&yf=5) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) · [SKG17](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mfn=Anna&sy=1745&ey=1795&yf=5) · [SKG73](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=joanes+georgius)
+Sources · [SKG11](https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&pfn=Magdalena&ffn=Joannis+Georgii&mfn=Mariae+Annae&mln=Kaufeisen&fln=Suhm&sy=1805&ey=1805&yf=5) · [SKG12](https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&pfn=Magdalena&ffn=Georgii&mfn=Annae&mln=Kaufeisen&sy=1805&ey=1805&yf=5) · [SKG13](https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&pfn=Magdalena&ffn=Joannis&mfn=Mariae&mln=Kaufeisen&sy=1805&ey=1805&yf=5) · [SKG40](https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&mln=Kaufeisen&sy=1805&ey=1805&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [SKG7](https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Georgii&mfn=Annae+Mariae&pfn=Michael&pln=Spaeth&mln=Kaufeisen&fln=Suhm) · [GSU1](https://www.landesarchiv-bw.de/plink/?f=5-482259-179) · [GSU8](https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Michael&mln=Bayer&mfn=Magdalena&pln=Spath&sy=1828&ey=1828&yf=5) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) · [SKG17](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mfn=Anna&sy=1745&ey=1795&yf=5) · [SKG73](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=joanes+georgius) · [WSGQ10](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=franciscus+benedictus) · [WSGQ48](https://www.landesarchiv-bw.de/plink/?f=5-482263-94)
 
 ### Ce que la seconde union de Michael permet de vérifier
 
@@ -5744,9 +5744,9 @@ Sources · [HSF1](https://www.landesarchiv-bw.de/plink/?f=5-482258-125) · [HSF2
 
 ### Huit enfants dans l’arbre et deux noms de plus dans les relevés
 
-L’arbre de Benoît Fichet propose, de 1761 à 1784, Maria Anna Helena, Maria Agatha, Laurentius, Maria Theresia, Walburga, Maria Magdalena, Josephus Benedictus et Franciscus Benedictus. Quatre mariages répondent aux critères Georgii Suhm et Kaufeisen. Deux prénoms, Walburga et Theresia, figurent dans les deux listes. Les deux autres, Michael et Catharinam, manquent dans l’arbre. Les dix fiches sont réunies ici pour comparer les sources. Leur présence ne prouve pas une fratrie de dix enfants.
+L’arbre de Benoît Fichet propose, de 1761 à 1784, Maria Anna Helena, Maria Agatha, Laurentius, Maria Theresia, Walburga, Maria Magdalena, Josephus Benedictus et Franciscus Benedictus. Quatre mariages répondent aux critères Georgii Suhm et Kaufeisen. Deux prénoms, Walburga et Theresia, figurent dans les deux listes. Les deux autres, Michael et Catharinam, manquent sous ces prénoms dans l’arbre. Les dates de Franciscus Benedictus coïncident avec celles de Michael. On peut comparer les dix fiches ici sans compter deux fois le garçon de 1784.
 
-Sources · [SKG14](https://www.filae.com/search?ln=Suhm&ffn=Georgii&mln=Kaufeisen) · [SKG17](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mfn=Anna&sy=1745&ey=1795&yf=5) · [SKG18](https://www.filae.com/search?ln=Suhm&ffn=Georgii&mfn=Annae&sy=1770&ey=1845&yf=5) · [SKG38](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mln=Kauffeisen&sy=1755&ey=1790&yf=5) · [SKG39](https://www.filae.com/search?ln=Suhm&ffn=Georgii&mln=Kaufeisen&sy=1780&ey=1800&yf=5) · [SKG73](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=joanes+georgius)
+Sources · [SKG14](https://www.filae.com/search?ln=Suhm&ffn=Georgii&mln=Kaufeisen) · [SKG17](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mfn=Anna&sy=1745&ey=1795&yf=5) · [SKG18](https://www.filae.com/search?ln=Suhm&ffn=Georgii&mfn=Annae&sy=1770&ey=1845&yf=5) · [SKG38](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mln=Kauffeisen&sy=1755&ey=1790&yf=5) · [SKG39](https://www.filae.com/search?ln=Suhm&ffn=Georgii&mln=Kaufeisen&sy=1780&ey=1800&yf=5) · [SKG73](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=joanes+georgius) · [WSGQ10](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=franciscus+benedictus) · [WSGQ48](https://www.landesarchiv-bw.de/plink/?f=5-482263-94) · [WSGQ5](https://www.landesarchiv-bw.de/plink/?f=5-482259-270)
 
 ### Un an d’écart pour Theresia
 
@@ -5858,9 +5858,135 @@ Sources · [SKG115](https://gw.geneanet.org/akuckartz?lang=no&n=ohler&p=catharin
 
 ### Deux cultivateurs du même prénom
 
-Michael Späth et Michael Suhm se retrouvent dans le registre en 1813. Le premier est le père du petit Felix, le second son parrain. L’arbre d’Astrid Kuckartz donne à l’un les prénoms Franz Michael et à l’autre Franz Michael Landelin. Leurs dates de naissance proposées, le 29 septembre 1773 pour Späth et le 18 septembre 1784 pour Suhm, restent à vérifier sur les baptêmes. La date de 1784 pose aussi une question. Benoît Fichet signale la même année un Franciscus Benedictus dans la fratrie Suhm. Les deux fiches restent distinctes.
+Michael Späth et Michael Suhm se retrouvent dans le registre en 1813. Le premier est le père du petit Felix, le second son parrain. L’arbre d’Astrid Kuckartz donne à l’un les prénoms Franz Michael et à l’autre Franz Michael Landelin. Les deux décès confirment les dates de naissance proposées, le 29 septembre 1773 pour Späth et le 18 septembre 1784 pour Suhm. Les deux hommes y sont prénommés Michael. Le nom de chaque épouse permet de distinguer les foyers.
 
-Sources · [RWG22](https://www.landesarchiv-bw.de/plink/?f=5-482256-124) · [RWG23](https://www.landesarchiv-bw.de/plink/?f=5-482256-132) · [SKG112](https://gw.geneanet.org/akuckartz?lang=no&n=suhm&p=franz+michael+landelin) · [SKG113](https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=franz+michael) · [SKG17](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mfn=Anna&sy=1745&ey=1795&yf=5) · [SKG38](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mln=Kauffeisen&sy=1755&ey=1790&yf=5) · [SKG73](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=joanes+georgius)
+Sources · [RWG22](https://www.landesarchiv-bw.de/plink/?f=5-482256-124) · [RWG23](https://www.landesarchiv-bw.de/plink/?f=5-482256-132) · [SKG112](https://gw.geneanet.org/akuckartz?lang=no&n=suhm&p=franz+michael+landelin) · [SKG113](https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=franz+michael) · [SKG17](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mfn=Anna&sy=1745&ey=1795&yf=5) · [SKG38](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mln=Kauffeisen&sy=1755&ey=1790&yf=5) · [SKG73](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=joanes+georgius) · [WAI31](https://www.landesarchiv-bw.de/plink/?f=5-482261-395) · [WSGQ1](https://www.landesarchiv-bw.de/plink/?f=5-482262-435) · [WSGQ48](https://www.landesarchiv-bw.de/plink/?f=5-482263-94)
+
+### À 71 ans, Michael Späth se remarie
+
+Le 2 décembre 1844, Michael Späth épouse Cäcilia Armbruster. Au bas de la page, le curé a pris soin de préciser que le marié est né le 29 septembre 1773 et que sa première femme, Theresia Suhm, est morte le 12 janvier 1837. Le registre de 1837 donne bien ce jour et le nom de Michael. Un détail rapproche encore les deux actes. Chaque fois, un cultivateur de Haigerach nommé Magnus Späth est témoin. Il porte le nom de leur fils.
+
+Sources · [WAI31](https://www.landesarchiv-bw.de/plink/?f=5-482261-395) · [WSGQ4](https://www.landesarchiv-bw.de/plink/?f=5-482261-396) · [RWG25](https://www.landesarchiv-bw.de/plink/?f=5-482260-217) · [RWG26](https://www.landesarchiv-bw.de/plink/?f=5-482260-218) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213)
+
+### Cäcilia et la date du 29 septembre
+
+Déjà veuve quand elle épouse Michael en 1844, Cäcilia Armbruster le redevient le 8 janvier 1850. Le décès de Michael à Haigerach reprend le nom de sa seconde épouse et sa date de naissance au jour près. C’est cette concordance qui permet de suivre le père de Magnus d’un mariage à l’autre. Dans les deux actes il s’appelle simplement Michael. Le prénom supplémentaire Franz figure dans les arbres de Marianne Barth et d’Astrid Kuckartz.
+
+Sources · [WSGQ1](https://www.landesarchiv-bw.de/plink/?f=5-482262-435) · [WSGQ2](https://www.landesarchiv-bw.de/plink/?f=5-482262-492) · [WAI31](https://www.landesarchiv-bw.de/plink/?f=5-482261-395) · [WSGQ11](https://gw.geneanet.org/mary0812?iz=2&lang=de&n=spath&p=franz+michael&type=fiche) · [SKG113](https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=franz+michael)
+
+### Le 18 « 7ber » de Michael Suhm
+
+À Schwärzenbach, le mari de Kreszentia Späth meurt dans la soirée du 21 février 1851. Pour sa naissance, le registre porte « 18 7ber 1784 ». Il faut lire le 18 septembre. L’âge indiqué, 66 ans et cinq mois, confirme la lecture. L’inhumation a lieu le lundi 24 février à dix heures. Les témoins sont le fossoyeur et le sacristain, que l’on retrouve aux enterrements suivants. Aucun parent de Michael n’est nommé.
+
+Sources · [WSGQ48](https://www.landesarchiv-bw.de/plink/?f=5-482263-94) · [WSGQ49](https://www.landesarchiv-bw.de/plink/?f=5-482263-138) · [WSGQ53](https://www.landesarchiv-bw.de/plink/?f=5-482263-96) · [HSF1](https://www.landesarchiv-bw.de/plink/?f=5-482258-125) · [GSU1](https://www.landesarchiv-bw.de/plink/?f=5-482259-179)
+
+### Pourquoi ne compter qu’un seul enfant en 1784
+
+Les arbres de Marianne Barth et de Benoît Fichet donnent le même jour de naissance et le même jour de décès, à plus de 66 ans de distance. Pourtant le premier nomme l’enfant Franz Michael Landelin et le second Franciscus Benedictus. Le registre de 1851 reprend ces deux dates et appelle le défunt Michael. La fiche de Franciscus reste consultable pour retrouver cette autre lecture. Le baptême nous manque pour décider entre les prénoms.
+
+Sources · [WSGQ48](https://www.landesarchiv-bw.de/plink/?f=5-482263-94) · [WSGQ12](https://gw.geneanet.org/mary0812?iz=2&lang=de&n=suhm&p=franz+michael+landelin&type=fiche) · [WSGQ10](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=franciscus+benedictus) · [SKG112](https://gw.geneanet.org/akuckartz?lang=no&n=suhm&p=franz+michael+landelin) · [SKG17](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mfn=Anna&sy=1745&ey=1795&yf=5)
+
+### Lorenz, fils de Georg et de M. Anna
+
+Le 5 janvier 1824, à neuf heures du soir, Lorenz Suhm meurt à Schwärzenbach. Le prêtre le dit fils de feu Georg Suhm, cultivateur du hameau, et de M. Anna Kaufeisen. C’est le même ordre de prénoms que sur le décès de la veuve en 1814. Lorenz est enterré le 7 à dix heures. Le registre lui donne 60 ans. La fiche de Laurentius dans l’arbre de Benoît Fichet reprend les parents et le décès, mais sa naissance au 26 juillet 1765 lui donnerait 58 ans.
+
+Sources · [WSGQ5](https://www.landesarchiv-bw.de/plink/?f=5-482259-270) · [WSGQ6](https://www.landesarchiv-bw.de/plink/?f=5-482259-289) · [SKG100](https://www.landesarchiv-bw.de/plink/?f=5-482259-89) · [WSGQ7](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=laurentius) · [SKG17](https://www.filae.com/search?ln=Suhm&ffn=Georgius&mfn=Anna&sy=1745&ey=1795&yf=5)
+
+### À trois jours de ses 71 ans
+
+À Ohlsbach, le 25 avril 1847, le curé inscrit le décès de Walburga Suhm, veuve de Martin Horn. Elle était née le 28 avril 1776. On retrouve exactement les deux dates et le nom du mari chez Benoît Fichet. Pour identifier ses parents, la piste vient du mariage d’une Walburga Suhm retrouvé avec les noms de Georg Suhm et de Kaufeisen. Le décès ne donne pas cette filiation.
+
+Sources · [WSGQ8](https://www.landesarchiv-bw.de/plink/?f=5-482262-121) · [WSGQ9](https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=walburga) · [SKG14](https://www.filae.com/search?ln=Suhm&ffn=Georgii&mln=Kaufeisen) · [SKG39](https://www.filae.com/search?ln=Suhm&ffn=Georgii&mln=Kaufeisen&sy=1780&ey=1800&yf=5)
+
+### Une seconde famille pour le père de Theresia
+
+Après la mort de Magdalena en juin 1819, Michael Suhm épouse Kreszentia Späth le 9 octobre 1820. Les actes de Gengenbach donnent à Theresia, fille de son premier mariage, au moins quatre demi-frères et demi-sœurs. Georg naît le 24 avril 1823, M. Anna le 28 mai 1824, Joseph le 3 mai 1825 et Magdalena le 17 juillet 1826. Deux ans plus tard, Theresia épouse Magnus Späth, le frère de sa belle-mère.
+
+Sources · [HSF1](https://www.landesarchiv-bw.de/plink/?f=5-482258-125) · [GSU1](https://www.landesarchiv-bw.de/plink/?f=5-482259-179) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) · [RWG15](https://archives.bas-rhin.fr/eCommunityDocuments/996A4DC5-7B41-4352-A704-F3DF616B220D/805/Dispenses%20de%20consanguinit%C3%A9.pdf.pdf#page=1) · [WSGQ13](https://www.landesarchiv-bw.de/plink/?f=5-482256-385) · [WSGQ14](https://www.landesarchiv-bw.de/plink/?f=5-482256-410) · [WSGQ15](https://www.landesarchiv-bw.de/plink/?f=5-482256-420) · [WSGQ16](https://www.landesarchiv-bw.de/plink/?f=5-482256-440) · [WSGQ17](https://www.landesarchiv-bw.de/plink/?f=5-482256-449) · [WSGQ18](https://www.landesarchiv-bw.de/plink/?f=5-482256-466) · [WSGQ19](https://www.landesarchiv-bw.de/plink/?f=5-482256-481) · [WSGQ20](https://www.landesarchiv-bw.de/plink/?f=5-482256-495)
+
+### Quatre fois les mêmes parrain et marraine
+
+Pour chaque baptême, le lendemain de la naissance, reviennent deux noms. Le parrain est Martin Bruder de Reichenbach. La marraine est Jakobina Späth, fille de Michael, cultivateur à Haigerach. Le prénom, le nom du père et la ferme nous ramènent à la sœur de Kreszentia. Le 13 juin 1824, à six heures du matin, la petite M. Anna meurt à seize jours. Elle est enterrée le 15.
+
+Sources · [WSGQ15](https://www.landesarchiv-bw.de/plink/?f=5-482256-420) · [WSGQ21](https://www.landesarchiv-bw.de/plink/?f=5-482259-277) · [WSGQ6](https://www.landesarchiv-bw.de/plink/?f=5-482259-289) · [WSGQ13](https://www.landesarchiv-bw.de/plink/?f=5-482256-385) · [WSGQ17](https://www.landesarchiv-bw.de/plink/?f=5-482256-449) · [WSGQ19](https://www.landesarchiv-bw.de/plink/?f=5-482256-481) · [HSF1](https://www.landesarchiv-bw.de/plink/?f=5-482258-125) · [HSF5](https://www.landesarchiv-bw.de/plink/?f=5-482258-204)
+
+### Michael Suhm, à la tête de Reichenbach
+
+Qui dirigeait Reichenbach en 1824 ? Le curé l’écrit en enregistrant le décès de la petite M. Anna. Son père, Michael Suhm, est alors « Vogt in Reichenbach ». Dans le Bade, c’est le titre que porte le chef de la commune avant la réforme de 1831. En mai 1825, le prêtre lui donne à nouveau ce titre et précise qu’il exploite une ferme à Schwärzenbach. La mention de sa femme Kreszentia distingue ce Michael des autres cultivateurs du même nom.
+
+Sources · [WSGQ21](https://www.landesarchiv-bw.de/plink/?f=5-482259-277) · [WSGQ17](https://www.landesarchiv-bw.de/plink/?f=5-482256-449) · [WSGQ13](https://www.landesarchiv-bw.de/plink/?f=5-482256-385) · [WSGQ19](https://www.landesarchiv-bw.de/plink/?f=5-482256-481) · [WSGQ50](https://www.leo-bw.de/media/kgl_atlas/current/delivered/pdf/HABW_7_4_5.pdf#page=6) · [WSGQ51](https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/24876/file/BLB_Geroldsecker_Land_2009_51.pdf#page=73) · [WSGQ52](https://www.adelhausen.eu/die-ersten-buergermeister-der-gemeinde-adelhausen)
+
+### Qui tenait la mairie de Reichenbach ?
+
+La liste des maires de Reichenbach attribue les années 1814 à 1818 à Michael Suhm, puis 1822 et 1823 à Ambros Benz et les neuf années suivantes à Georg Wußler. Le nom de Michael revient pourtant avec le titre de Vogt dans les registres de 1823 à 1826. Les actes de sa famille permettent de dater ces mentions. Pour distinguer un second mandat, une suppléance ou une erreur de liste, il faudrait les délibérations de la commune.
+
+Sources · [GSU11](https://de.wikipedia.org/wiki/Reichenbach_(Gengenbach)#B%C3%BCrgermeister_und_Ortsvorsteher) · [WSGQ13](https://www.landesarchiv-bw.de/plink/?f=5-482256-385) · [WSGQ15](https://www.landesarchiv-bw.de/plink/?f=5-482256-420) · [WSGQ21](https://www.landesarchiv-bw.de/plink/?f=5-482259-277) · [WSGQ17](https://www.landesarchiv-bw.de/plink/?f=5-482256-449) · [WSGQ19](https://www.landesarchiv-bw.de/plink/?f=5-482256-481) · [GSU22](https://www.landesarchiv-bw.de/plink/?f=5-482256-166) · [GSU3](https://www.landesarchiv-bw.de/plink/?f=4-4466476-2) · [GSU23](https://www.landesarchiv-bw.de/plink/?f=5-482259-178)
+
+### Deux dettes dans le livre foncier de Reichenbach
+
+Le 9 septembre 1862, un journal publie d’anciennes créances à renouveler. Dans la partie A, page 97 du livre foncier, Michael Suhm de Schwärzenbach doit 1 500 florins à la faillite d’Ig. Wöhrle. La date de l’inscription est laissée en blanc. Dans la partie B, page 3, un cultivateur du même nom et du même hameau doit 110 florins à Veronika, née Bau, veuve de Joseph Jörger. Cette fois on a la date, le 2 août 1822. La publication tardive ne renseigne pas sur les personnes encore en vie en 1862.
+
+Sources · [WSGQ28](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868595) · [WSGQ27](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868593) · [WSGQ48](https://www.landesarchiv-bw.de/plink/?f=5-482263-94)
+
+### Du pré au tribunal de Gengenbach
+
+Les noms de Suhm et de Wöhrle figuraient déjà côte à côte en 1818, dans une plainte sur le partage de l’eau. En novembre 1825, le tribunal convoque pour le 1ᵉʳ décembre les créanciers du cultivateur Ignaz Wöhrle de Schwärzenbach et de sa femme. Le prénom et le lieu concordent avec la mention abrégée du livre foncier. Une autre page cite Michael Speth de Mittelbach en 1813. Le père de Magnus, lui, résidait à Haigerach.
+
+Sources · [WSGQ31](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/1484807) · [GSU3](https://www.landesarchiv-bw.de/plink/?f=4-4466476-2) · [GSU4](https://www.landesarchiv-bw.de/plink/?f=4-4466476-3) · [GSU5](https://www.landesarchiv-bw.de/plink/?f=4-4466476-4) · [WSGQ28](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868595) · [WSGQ29](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/5868594) · [WAI31](https://www.landesarchiv-bw.de/plink/?f=5-482261-395)
+
+### Un frère et une sœur se marient le même jour
+
+Le 28 janvier 1847 à Gengenbach, les actes se suivent sur la même page. Au n° 2, Georg Suhm épouse Cunegund Braun, fille de Johann Braun, cultivateur d’Ohlsbach, et de Franziska Hurst. Au n° 3, sa sœur Magdalena épouse Heinrich Wüßler. Les dates de naissance de Georg et de Magdalena, ainsi que les noms de leurs parents, rejoignent les baptêmes de 1823 et 1826. Parmi les témoins, on lit les noms de Georg Wüßler de Mittelbach et de Magnus Späth de Haigerach.
+
+Sources · [WSGQ23](https://www.landesarchiv-bw.de/plink/?f=5-482262-103) · [WSGQ24](https://www.landesarchiv-bw.de/plink/?f=5-482262-113) · [WSGQ13](https://www.landesarchiv-bw.de/plink/?f=5-482256-385) · [WSGQ19](https://www.landesarchiv-bw.de/plink/?f=5-482256-481)
+
+### Heinrich, fils de Jakob et d’Anastasia Maile
+
+Le marié de janvier 1847 est né le 13 décembre 1821. Son père Jakob est cultivateur à Schwärzenbach. Ses parents se sont mariés le 19 février de la même année. Le patronyme d’Anastasia, sa mère, est difficile à déchiffrer. Les relevés du baptême et du mariage de Heinrich permettent de le lire Maile. Dans la suite du mariage de 1821, on distingue aussi les parents d’Anastasia, Joseph Maile et Catharina Armbruster.
+
+Sources · [WSGQ25](https://www.landesarchiv-bw.de/plink/?f=5-482256-338) · [WSGQ26](https://www.landesarchiv-bw.de/plink/?f=5-482256-343) · [WSGQ23](https://www.landesarchiv-bw.de/plink/?f=5-482262-103) · [BLB36](https://www.landesarchiv-bw.de/plink/?f=5-482258-130) · [BLB37](https://www.landesarchiv-bw.de/plink/?f=5-482258-133) · [WSGQ54](https://www.filae.com/search?ln=Maile&fn=Anastasia&pln=Wussler&pfn=Jakob&sy=1821&ey=1821&yf=5) · [WSGQ55](https://www.filae.com/search?ln=Wussler&fn=Heinrich&ffn=Jakob&mfn=Anastasia&mln=Maile&sy=1821&ey=1821&yf=5) · [WSGQ56](https://www.filae.com/search?ln=Wussler&fn=Heinrich&pln=Suhm&mln=Maile&sy=1847&ey=1847&yf=5) · [WSGQ57](https://www.filae.com/search?ln=Wussler&ffn=Jakob&mln=Maile&mfn=Anastasia&sy=1820&ey=1850&yf=5)
+
+### Entre onze heures et midi, 39 aunes de toile disparaissent
+
+Le 13 juillet 1826, entre onze heures et midi, on vole à Jakob Wußler 39 aunes de coutil, un tissu serré qu’il avait étendu pour le faire blanchir. Deux jours plus tard, le bureau de Gengenbach rédige un avis de recherche. Celui-ci paraît le 26 juillet dans la gazette du district. Il désigne un cultivateur de Schwärzenbach, comme le père de Heinrich. Le journal laisse son épouse et son âge dans l’ombre.
+
+Sources · [WSGQ30](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3929556) · [BLB37](https://www.landesarchiv-bw.de/plink/?f=5-482258-133) · [WSGQ25](https://www.landesarchiv-bw.de/plink/?f=5-482256-338) · [BLB38](https://www.landesarchiv-bw.de/plink/?f=5-482265-403)
+
+### Les parents de Jakob portaient le même nom
+
+Le mariage de 1821 donne à Jakob deux parents du nom de Wüßler, Heinrich et Agatha. À Schwärzenbach, Heinrich, cultivateur de 68 ans, meurt le 5 septembre 1827. Agatha meurt le 5 mars 1838 à 75 ans, veuve de Heinrich. Le nom de Jakob Wüßler apparaît au bas de l’acte, parmi les témoins. Le premier témoin, Michael, est chargé de constater les décès. Il revient dans les actes des jours suivants.
+
+Sources · [BLB37](https://www.landesarchiv-bw.de/plink/?f=5-482258-133) · [BLB36](https://www.landesarchiv-bw.de/plink/?f=5-482258-130) · [WSGQ60](https://www.landesarchiv-bw.de/plink/?f=5-482259-346) · [WSGQ61](https://www.landesarchiv-bw.de/plink/?f=5-482259-350) · [WSGQ58](https://www.landesarchiv-bw.de/plink/?f=5-482260-250) · [WSGQ59](https://www.landesarchiv-bw.de/plink/?f=5-482260-244) · [WSGQ62](https://www.landesarchiv-bw.de/plink/?f=5-482260-251) · [BLB38](https://www.landesarchiv-bw.de/plink/?f=5-482265-403)
+
+### Quatre grands-parents à rechercher pour Jakob
+
+Deux notices d’arbre reprennent les dates de décès du couple. L’une fait d’Agatha la fille de Joannes Michael Wussler et de Maria Magdalena Oehler. L’autre donne à Heinrich les parents Mathias Wußler et Suzanna Bayer. Son année de naissance proposée, 1761, s’accorde mal avec les 68 ans du registre qui orientent vers 1758 ou 1759. Les baptêmes permettraient de vérifier ces deux filiations.
+
+Sources · [WSGQ63](https://www.ancestry.co.uk/genealogy/records/maria-agatha-wussler-24-2qvn2f) · [WSGQ64](https://www.ancestry.co.uk/genealogy/records/georgius-henricy-wussler-24-2qvn2g) · [WSGQ58](https://www.landesarchiv-bw.de/plink/?f=5-482260-250) · [WSGQ60](https://www.landesarchiv-bw.de/plink/?f=5-482259-346) · [BLB37](https://www.landesarchiv-bw.de/plink/?f=5-482258-133)
+
+### Les quatre villages des Suhm et des Wußler
+
+Un arbre d’Astrid Kuckartz, qui reprend les travaux de Marianne Barth, propose pour parents de Georg Suhm le couple Johannes Suhm et Anna Catharina Wußler, mariés le 10 novembre 1725 à Gengenbach. Du côté de Johannes, la piste va de Schwärzenbach à Pfaffenbach avec Georg Suhm et Christina Huber, mariés le 4 janvier 1683. Du côté d’Anna Catharina, elle relie Mittelbach à Wolfach avec Johannes Georg Wußler et Elisabeth Faist, mariés le 12 avril 1698. Ces dates restent des points de départ pour chercher les actes.
+
+Sources · [WSGQ32](https://gw.geneanet.org/akuckartz?lang=no&n=suhm&p=johannes+georg) · [WSGQ33](https://gw.geneanet.org/akuckartz?lang=no&n=suhm&p=johannes) · [WSGQ34](https://gw.geneanet.org/akuckartz?lang=no&n=wuszler&p=anna+catharina) · [WSGQ35](https://gw.geneanet.org/akuckartz?lang=no&n=suhm&oc=1&p=georg) · [WSGQ36](https://gw.geneanet.org/akuckartz?lang=no&n=huber&oc=1&p=christina) · [WSGQ37](https://gw.geneanet.org/akuckartz?lang=no&n=wuszler&p=johannes+georg) · [WSGQ38](https://gw.geneanet.org/akuckartz?lang=no&n=faist&p=elisabeth)
+
+### De Haigerach à Zell am Harmersbach
+
+D’après l’arbre d’Astrid Kuckartz, Joseph Späth naît à Haigerach le 20 juillet 1731 et a pour parents Johann Jakob Späth et Catharina Herrmann, mariés le 16 août 1728. Du côté de Johann Jakob il propose un mariage de Johannes Späth et de Catharina Faist à Gengenbach le 17 juin 1679. Du côté de Catharina, l’union d’Ulrich Herrmann et d’Anna Maria Schuster serait à chercher le 13 septembre 1699 à Zell am Harmersbach. Chacune de ces trois unions attend sa vérification au registre.
+
+Sources · [WSGQ39](https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=joseph) · [WSGQ40](https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=johann+jakob) · [WSGQ41](https://gw.geneanet.org/akuckartz?lang=no&n=herrmann&p=catharina) · [WSGQ42](https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=johannes) · [WSGQ43](https://gw.geneanet.org/akuckartz?lang=no&n=faist&p=catharina) · [WSGQ44](https://gw.geneanet.org/akuckartz?lang=no&n=herrmann&p=ulrich) · [WSGQ45](https://gw.geneanet.org/akuckartz?lang=no&n=schuster&p=anna+maria)
+
+### Le 31 mai, mais de quelle année ?
+
+Pour les parents de Christina, les deux arbres s’accordent sur le jour des noces et divergent d’un an. Benoît Fichet situe le mariage de Jean Jacob Jorger et de Suzanne Marxin au 31 mai 1697. Astrid Kuckartz donne le 31 mai 1698 pour Johann Jakob Jörger et Susanna Marx. Elle précise que Susanna viendrait de Sondersbach et serait fille d’Abraham Marx. En 1734, le relevé du mariage de Christina répond à la graphie Merx. Les deux dates du 31 mai restent à contrôler.
+
+Sources · [WSGQ46](https://gw.geneanet.org/akuckartz?lang=no&n=jorger&p=johann+jakob) · [WSGQ47](https://gw.geneanet.org/akuckartz?lang=no&n=marx&p=susanna) · [SKG75](https://gw.geneanet.org/fichbenlax?lang=en&n=jorger&p=jean+jacob) · [SKG87](https://gw.geneanet.org/fichbenlax?lang=en&n=marxin&p=suzanne) · [SKG104](https://www.filae.com/search?ln=Georger&fn=Christina&pln=Kauffeisen&pfn=Laurentius&sy=1734&ey=1734&ffn=Joannis+Jacobi&fln=Georger&mfn=Susannae&mln=Merx&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1) · [SKG103](https://www.filae.com/search?ln=Georger&fn=Christina&ffn=Joannis+Jacobi&fln=Georger&mln=Marx&mfn=Susannae&pln=Kauffeisen&pfn=Laurentius&sy=1734&ey=1734&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1)
+
+### Ce que la ferme laisse aux parents
+
+À la fin de leur vie, les deux Michael portent un titre que les registres de la région emploient souvent, « Leibgedinger ». Le mot désigne le bénéficiaire d’un droit viager. À la transmission d’une ferme, il pouvait s’agir d’un logement ou d’une part des revenus. Le curé précise ce statut, mais il faudrait le contrat de chaque famille pour connaître les dispositions prises à Haigerach et à Schwärzenbach.
+
+Sources · [WSGQ48](https://www.landesarchiv-bw.de/plink/?f=5-482263-94) · [WSGQ1](https://www.landesarchiv-bw.de/plink/?f=5-482262-435) · [WAI31](https://www.landesarchiv-bw.de/plink/?f=5-482261-395) · [WSGQ65](https://lautwandel.de/lemma/leibgeding)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
