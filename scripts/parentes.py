@@ -2465,6 +2465,32 @@ unions.extend([
     (971217, 971094, 971095, '26 NOV 1829', 'Forbach', 'SMF1'),
 ])
 
+# Mariaposching, au bord du Danube. La famille des deux frères Sackstetter de Falck.
+MPO = 'Mariaposching, Bavière (Allemagne)'
+baptisms_mariaposching = {960443: '28 JUN 1652', 960444: '23 JUL 1658', 960445: '15 NOV 1661'}
+people.extend([
+ (960443, 3084, False, 'Pierre', 'SAGSTETTER', 'M', ('1652', MPO), None, 'Pêcheur', 'FK122 FK134 FK135', 'Frère de Benoît et de Jacob. Il reste au Moos et devient pêcheur comme son père.'),
+ (960444, 3084, False, 'Jean', 'SAGSTETTER', 'M', ('1658', MPO), None, '', 'FK123', 'Frère de Benoît et de Jacob. Mathias Fischer, tailleur à Loham, est le parrain des quatre frères baptisés entre 1652 et 1661.'),
+ (960445, 3084, False, 'André', 'SAGSTETTER', 'M', ('1661', MPO), None, '', 'FK124', 'Dernier enfant connu de Georges et de Marie. Il porte le prénom de son grand-père.'),
+ (960446, None, False, 'Affra', 'SIEBAUR', 'F', None, None, '', 'FK134 FK135', 'Fille de Mathias Siebaur, paysan à Zeitldorf, et de Magdalena.'),
+ (960447, 960100, False, 'Maria', 'SAGSTETTER', 'F', ('ABT JAN 1686', MPO), ('APR 1686', MPO), '', 'FK135', 'Fille de Pierre et d’Affra. Elle est enterrée à douze semaines.'),
+ (960448, 6168, False, 'Christoph', 'SAGSTETTER', 'M', None, None, 'Journalier', 'FK136 FK143 FK144', 'Frère de Georges. Il vit à Hundldorf. Après la mort d’Elisabeth le 10 mai 1668, il se remarie en février 1669 avec Maria, elle aussi veuve. Parmi les témoins figure un Jerg Sagstetter du Moos, probablement son frère.'),
+ (960449, 12336, False, 'Catharina', 'SAGSTETTER', 'F', None, ('1634', MPO), '', 'FK131', 'Sœur d’Andreas. Elle n’est pas mariée. Elle est dans la même liste des morts de 1634 que son frère.'),
+ (960450, 6169, True, 'Urban', 'KAISER', 'M', None, None, '', 'FK137', 'Fils de Caspar Kaiser. Son mariage du 6 janvier 1640 avec Anna, fille de Bartholomäus Strasser, meunier à Weibing, ne nomme pas sa mère.'),
+ (960451, 6169, False, 'Anna', 'KAISER', 'F', None, None, '', 'FK126', 'Sœur de Marie. Le 3 novembre 1642, elle épouse un veuf de Berg prénommé Christoph.'),
+ (960452, 6169, False, 'Matthias', 'KAISER', 'M', None, None, '', 'FK138', 'Frère de Marie. Il se marie à la fin de 1644 avec Margaretha, de la paroisse de Schwarzach.'),
+ (960453, 12337, False, 'Maria', 'STICH', 'F', None, None, '', 'FK142', 'Sœur d’Ursula. Le 18 janvier 1615, elle épouse Mathias Khain, de Loham.'),
+ (960455, None, False, 'Elisabeth', '', 'F', None, ('10 MAY 1668', MPO), '', 'FK136 FK143', 'Femme de Christoph Sagstetter, journalier à Hundldorf.'),
+ (960456, None, False, 'Maria', '', 'F', None, None, '', 'FK144', 'Veuve lors de son mariage avec Christoph Sagstetter. Son nom de naissance reste à établir.'),
+ (960454, None, False, 'Georg', 'FALCKH', 'M', None, ('BEF AUG 1615', MPO), '', 'FK130 FK129', 'Premier mari d’Ursula Stich. Il vit au Moos.'),
+])
+unions.extend([
+ (960100, 960443, 960446, '18 NOV 1677', MPO, 'FK134'),
+ (960101, 960454, 12337, '15 JUL 1608', MPO, 'FK130'),
+ (960102, 960448, 960455, '23 NOV 1644', MPO, 'FK136'),
+ (960103, 960448, 960456, 'FEB 1669', MPO, 'FK144'),
+])
+
 # Les deux décès et la marraine de Marie Gertrude à Eschwiller.
 people.extend([
  (960317, 189, False, 'Pierre', 'MEYER', 'M', None, ('JUL 1789', 'Eschwiller (Bas-Rhin)'), '', 'ESC12 ESC10', 'Fils de Laurent Meyer et de Gertrude Gossé, Pierre a neuf ans selon sa sépulture. La date du décès se lit probablement le 23 juillet.'),

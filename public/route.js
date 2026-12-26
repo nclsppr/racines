@@ -1,7 +1,7 @@
 // Every page, person and window has an address, so the back button and shared links work.
 // Calls made during one action are merged into a single history entry.
 let shown='',routing=false,queued=null,routed=location.hash;
-const pageKey=()=>[personKey(selected),['familles','dossiers','proches'][familyTab],'atlas','chrono',['album','metiers','photos'][album],['demarches','sources','incertitudes'][archive],'heritage'][tab]||'';
+const pageKey=()=>[personKey(selected),['familles','dossiers','proches'][familyTab],'atlas','chrono',['album','metiers','photos'][album],['demarches','sources','incertitudes'][archive],'heritage','lucien'][tab]||'';
 function address(key,dialog=false){
  if(!dialog)shown=key;
  if(routing)return;
@@ -27,6 +27,7 @@ function openReference(){
  const key=location.hash.slice(1);
  if(!key){activeSosa=root=selected=1;mode=0;return go(0)}
  if(key==='heritage')return go(6);
+ if(key==='lucien')return go(7);
  if(['heritage-valentin','heritage-lucien','heritage-trevisse'].includes(key)){
    if(tab!==6)go(6);
    A.close();
@@ -89,7 +90,6 @@ function openReference(){
  if(key==='magasin'||key==='mariage'){album=2;go(4);light(key==='magasin'?11:10);return}
  if(key==='metiers'||key==='photos'){album=key==='metiers'?1:2;go(4);return}
  if(key==='sources'||key==='demarches'){archive=key==='sources'?1:0;go(5);return}
- if(key==='lucien'){album=0; go(4); story(); return}
  if(key==='dossiers'||Object.hasOwn(dossiers,key)){
    familyTab=1; familySide='all';
    go(1);

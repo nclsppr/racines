@@ -81,23 +81,6 @@ function minePhotos(){
 function photoCredit(info){
  return `<small class="photo-credit"><a href="${info.source}" target="_blank" rel="noopener noreferrer">${e(info.credit)}</a> · <a href="${info.license}" target="_blank" rel="noopener noreferrer">${info.terms||'CC BY-SA 4.0'}</a> · Format réduit</small>`
 }
-function story(){
- const [src,,,caption,info]=reumauxPhoto;
- modal('Les emmurés de Merlebach',`<div class="eyebrow">Avril 1962 · Moselle</div>${img('mine','Évocation de deux mineurs à la surface','class="cover mt"')}<small>Illustration de ce récit. Les silhouettes sont imaginaires.</small>
-<p class="lead">Mardi 10 avril 1962, vers midi. Lucien Leydinger et René Pfeiffer entendent la roche craquer au puits Reumaux. Ils se réfugient au fond de la galerie. Derrière eux, le passage s’effondre.</p>
-<p>À l’étage 686, dans la veine 2 ouest, l’équipe se compte. Deux hommes manquent. Vers 14 heures, les mineurs perçoivent une réponse à leurs appels. Lucien et René frappent sur les tuyaux d’air.</p>
-<h3>La nuit dans la galerie</h3>
-<p>Les deux hommes disposent d’environ 80 mètres pour se déplacer. Ils dorment à même le sol. Vers trois heures du matin, les sauveteurs font passer du lait par la conduite d’eau. Les mineurs voient le liquide blanc arriver, mais ignorent ce que c’est. Ils n’en boivent pas.</p>
-<h3>Mercredi 11 avril, 13 h 55</h3>
-<p>Après environ vingt-six heures sous terre, les deux mineurs retrouvent le jour. Leurs camarades les attendent autour du puits. Sur une photographie du journal, Lucien retrouve son frère, mineur lui aussi. Les deux rescapés sont ensuite conduits à l’hôpital de Freyming.</p>
-${minePhotos()}
-<figure class="mine-site">
- <button class="wide" data-photo="${gallery.indexOf(reumauxPhoto)}" aria-label="Voir le site du puits Reumaux dans l’album">${img(src,info.alt,'class="cover" width="1280" height="853" loading="lazy"')}</button>
- <figcaption>${e(caption)}${photoCredit(info)}</figcaption>
-</figure>
-<h3>Ce que disent les journaux</h3>
-<p>Les éditions des 11 et 12 avril du <em>Républicain Lorrain</em> permettent de dater l’accident et la remontée. Celle du 12 présente Lucien comme un père de trois enfants habitant Freyming, avec douze ans de mine. Elle lui donne 26 ans. Né le 30 août 1936, il en avait encore 25. La brève néerlandaise du 12 avril relate les signaux sans nommer les hommes. Nicolas a reconnu dans ce récit l’histoire de son grand-père.</p>
-${member(P[6])}<button class="btn mt" data-letter="10">Demander le rapport de sauvetage</button><h3 class="mt">Les sources du récit</h3>${['R1','R4','R2','LY3','L9','MIN2','MIN3'].map(ref).join('')}`,'story')}
 // Les références de tirages restent stables quelle que soit la présentation.
 const albumOrder=[10,11,7,8,5,6,4,0,1,2,3,22,23,13,14,15,12,16,17,18,19,20,21,9,24,25,26,27];
 function photoIndex(i){
@@ -131,10 +114,15 @@ function familyPage(){
  const tabs=segments('kin',['Les quatre enfants','Autres générations','Proches'],familyTab);
  return tabs+(familyTab===2?relativesIndex():familyTab?dossierGrid():`<div class="quartet mt">${kinOrder.map(i=>{const [name,other,job,ch,pic]=family[i];return `<article class="fam" id="fam${i}"><button data-job="${kinJob(i)}" class="wide" aria-label="Métier de ${name}">${img('metier-'+pic,'Illustration · '+job)}</button><div class="pad"><h2>${name}</h2>${childRecord(i)}<button class="under" data-job="${kinJob(i)}">${job} ${ic('next')}</button>${other?`<div class="hint">Avec ${other}</div>`:''}${ch.map(([n,d])=>`<div class="child"><b>${ic('birth')} ${n}</b>${d}</div>`).join('')}</div></article>`}).join('')}</div><p class="sm mt">Le livret de famille donne les prénoms, les naissances et les baptêmes. Nicolas a renseigné les métiers et les familles de chacun. Les illustrations de métiers sont imaginaires.</p><button class="btn mt" data-dossier="livret">${ic('book')} Du mariage aux quatre baptêmes</button> <button class="btn mt" data-kin="1">Découvrir les autres générations ${ic('arrow')}</button>`)}
 const segments=(name,labels,sel)=>`<div class="seg">${labels.map((x,i)=>`<button class="${i===sel?'active':''}" data-${name}="${i}">${x}</button>`).join('')}</div>`;
+// The two long stories, one for each side of the family.
+const chronicles=[
+ [6,'vitrine','Willy Pieper · 1931','La médaille de papier','Un apprenti ferblantier gagne le bronze. Le journal prévient qu’il n’y aura pas de médaille.'],
+ [7,'mine','Lucien Leydinger · 1962','Vingt-six heures sous terre','Au fond de la mine, deux hommes frappent sur un tuyau pour dire qu’ils sont vivants.']
+];
 function albumPage(){
  const stories=[[8,'Le plombier de Sarrelouis','De la Sarre à Merlebach, le parcours d’Auguste dans le tableau familial.','metier-1'],[5,'Yvette et Micheline','Camarades de classe à Sainte-Barbe, elles deviennent tante et nièce en 1952.','W03-01','yvette'],[1168,'La boutique de 1727','Toiles, dentelle, clous et pipes en terre chez François Mathieu, marchand à Saint-Avold.','metier-18','muller',12],[134,'Cinq boulangers à Sarrelouis','Dans la forteresse de Vauban, le pain est une affaire de famille.','sarrelouis-place','sarrelouis',1],[271,'Le peintre de Saint-Avold','Deux mots latins pour Valentin Metzinger dans le registre de Ljubljana.','saint-valentin-detail','peintre',3],[542,'Des Melling au Bosphore','La famille d’Agnès, sa fille aînée, mène jusqu’au palais d’une sultane.','palais-bosphore','peintre',4],[1086,'À l’enseigne du Grand-Cerf','Treize hottes de vin et soixante serviettes dans une auberge de 1706.','metier-6','peintre']];
  return segments('album',['Récits','Métiers','Photos'],album)+[
- ()=>`<button class="heritage-invite" data-nav="6">${img('W07-01','')}<span><small>Une histoire en sept chapitres</small><b>La médaille de papier de Willy Pieper</b></span>${ic('arrow')}</button><button class="tile feature mt" data-act="story">${img('mine','Illustration de la mine','loading="lazy"')}<span class="cap"><small>Merlebach · Avril 1962</small><b>Vingt-six heures sous terre</b><span>Lucien Leydinger et René Pfeiffer ont un moyen de dire aux sauveteurs qu’ils sont en vie. Ils frappent.</span></span></button><div class="trio mt">${stories.map(([n,t,d,src,key,part])=>`<button class="tile" ${key?`data-dossier="${key}"${part?` data-section="${part}"`:''}`:`data-id="${n}"`}>${img(src,'','loading="lazy"')}<span class="cap"><small>${short(P[n])}</small><b>${t}</b><span>${d}</span></span></button>`).join('')}</div>`,
+ ()=>`<div class="covers mt">${chronicles.map(([page,src,who,title,text])=>`<button class="tile" data-nav="${page}">${img(src,'')}<span class="cap"><small>${who}</small><b>${title}</b><span>${text}</span></span></button>`).join('')}</div><div class="trio mt">${stories.map(([n,t,d,src,key,part])=>`<button class="tile" ${key?`data-dossier="${key}"${part?` data-section="${part}"`:''}`:`data-id="${n}"`}>${img(src,'','loading="lazy"')}<span class="cap"><small>${short(P[n])}</small><b>${t}</b><span>${d}</span></span></button>`).join('')}</div>`,
  ()=>`<div class="trio crafts mt">${jobs.map(([t,p,ids],i)=>`<button class="tile" data-job="${i}">${img('metier-'+(p<0?13:p),'','loading="lazy"')}<span class="cap"><b>${t}</b><small>${i<4?['Nicolas','Emilie','Elisabeth','Magali'][i]:ids.length===1?'1 personne citée':ids.length+' personnes citées'}</small></span></button>`).join('')}</div>`,
  ()=>`<div class="wall mt">${albumOrder.map(i=>{const [src,t,,,info]=gallery[i];return `<button data-photo="${i}">${img(src,info?.alt||t,'loading="lazy"')}<b>${e(t)}</b><small>${e(info?.credit||'Fonds familial')}</small></button>`}).join('')}</div>`
  ][album]()+`<p class="sm mt">${album===2?'Les tirages de famille proviennent des documents transmis les 15 et 21 décembre 2014. La photographie du puits Reumaux date de 2017. Le tableau, la gravure et le plan de Sarrelouis appartiennent au domaine public.':'Les illustrations de métiers et de récits sont des scènes imaginées. Les portraits de famille se trouvent dans Photos.'}</p>`;

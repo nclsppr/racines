@@ -22528,15 +22528,19 @@
 2 SURN SACKSTETTER
 1 SEX M
 1 BIRT
-2 DATE ABT 1650
+2 DATE BET 1642 AND 1651
+2 SOUR @SFK125@
+2 SOUR @SFK126@
+2 SOUR @SFK140@
 1 DEAT
 2 DATE 19 JAN 1716
 2 PLAC Falck
 1 FAMC @F3084@
 1 FAMS @F1542@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Le curé le dit « de nation bavaroise ». Il vient de Bavière comme son frère Jacob, et il épouse Catherine Zimmer à Falck en mai 1676. Il est maire du village en 1698 et en 1701. Sa marque est une boucle en forme de 8. Il est enter
-2 CONC ré dans l’église, devant l’autel de saint Hubert. Son année de naissance vient d’un arbre en ligne.
+1 NOTE Le curé de Falck le dit « de nation bavaroise ». Le baptême de son frère Jacob conduit à Mariaposching, au bord du Danube. Celui de Benoît n’a pas été retrouvé. La période proposée pour sa naissance, de 1642 à 1651, repos
+2 CONC e sur les fiançailles de ses parents en 1642 et le début du registre des baptêmes en 1652. Il épouse Catherine Zimmer à Falck en mai 1676. Il est maire du village en 1698 et en 1701. Sa marque est une boucle en forme de 8. Il est en
+2 CONC terré dans l’église, devant l’autel de saint Hubert.
 1 SOUR @SFK28@
 1 SOUR @SFK110@
 1 SOUR @SFK74@
@@ -22546,6 +22550,11 @@
 1 SOUR @STE29@
 1 SOUR @STE27@
 1 SOUR @STE32@
+1 SOUR @SFK125@
+1 SOUR @SFK126@
+1 SOUR @SFK139@
+1 SOUR @SFK140@
+1 SOUR @SFK121@
 0 @I3085@ INDI
 1 NAME Catherine /ZIMMER/
 2 GIVN Catherine
@@ -22566,15 +22575,26 @@
 2 GIVN Jacob
 2 SURN SACKSTETTER
 1 SEX M
+1 BIRT
+2 DATE 1656
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK121@
+1 BAPM
+2 DATE 5 JUL 1656
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK121@
 1 FAMC @F3084@
 1 FAMS @F1549@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Frère de Benoît, venu comme lui de Bavière. Il épouse Anna Barbara Scholer vers la fin d’octobre 1678. Au moins cinq de leurs enfants sont baptisés à Falck entre 1680 et 1695. Un Jacques Sackstetter y meurt le 5 décembre 1727. C
-2 CONC ’est peut-être lui, mais un neveu né en 1679 porte presque le même prénom.
+1 NOTE Frère de Benoît. Il est baptisé à Mariaposching, au bord du Danube. Son parrain est Mathias Fischer, tailleur à Loham. Il épouse Anna Barbara Scholer à Falck vers la fin d’octobre 1678. Il a 22 ans. Au moins cinq de leurs enfant
+2 CONC s y sont baptisés entre 1680 et 1695. Un Jacques Sackstetter y meurt le 5 décembre 1727. C’est peut-être lui, il aurait alors 71 ans. Mais un neveu né en 1679 porte presque le même prénom.
 1 SOUR @SFK29@
 1 SOUR @SFK26@
 1 SOUR @SFK75@
 1 SOUR @SFK42@
+1 SOUR @SFK121@
+1 SOUR @SFK125@
+1 SOUR @SFK126@
 0 @I3099@ INDI
 1 NAME Anna Barbara /SCHOLER/
 2 GIVN Anna Barbara
@@ -25446,27 +25466,74 @@
 1 SOUR @SBCH8@
 1 SOUR @SBCH10@
 0 @I6168@ INDI
-1 NAME Georges /SACKSTETTER/
+1 NAME Georges /SAGSTETTER/
 2 GIVN Georges
-2 SURN SACKSTETTER
+2 SURN SAGSTETTER
 1 SEX M
+1 BIRT
+2 DATE ABT 1618
+2 SOUR @SFK127@
+1 DEAT
+2 DATE JAN 1688
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK127@
+1 BURI
+2 DATE 12 JAN 1688
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK127@
+1 OCCU Pêcheur et chasseur
+2 SOUR @SFK127@
+2 SOUR @SFK128@
+1 FAMC @F6168@
 1 FAMS @F3084@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Père de Benoît et de Jacob. Leurs mariages de 1676 et 1678 le situent en Bavière. Le nom de sa paroisse se lit mal, Bansching ou Bamphing. Son nom de famille vient peut-être de Sackstetten, un hameau de Basse-Bavière près de Gangko
-2 CONC fen. Pourtant, aucun Sackstetter n’apparaît dans les tables de baptêmes des deux paroisses voisines, Gerzen et Gangkofen, entre 1635 et 1669.
+1 NOTE Père de Benoît et de Jacob. Il vit au Moos, un hameau de Mariaposching, au bord du Danube. Il a environ seize ans en 1634 quand son père meurt pendant la guerre de Trente Ans. Le 20 février 1642, il se fiance avec Marie Kaiser, fill
+2 CONC e d’un paysan de Mettenbuch. En 1669, un Jerg Sagstetter du Moos est témoin au remariage de Christoph à Hundldorf. C’est vraisemblablement Georges, son frère. Deux ans plus tôt, le registre mentionne une fille de Georg Sagstette
+2 CONC r mariée à Neuhausen. Le nom du hameau est difficile à lire. Son rattachement à cette famille reste à vérifier. À sa sépulture en 1688, le curé donne à Georges soixante-dix ans et le dit ancien pêcheur et chasseur au Moos.
+1 SOUR @SFK125@
+1 SOUR @SFK126@
+1 SOUR @SFK127@
+1 SOUR @SFK134@
+1 SOUR @SFK129@
+1 SOUR @SFK131@
+1 SOUR @SFK139@
+1 SOUR @SFK121@
+1 SOUR @SFK122@
+1 SOUR @SFK123@
+1 SOUR @SFK124@
 1 SOUR @SFK28@
 1 SOUR @SFK29@
 1 SOUR @SFKG28@
-1 SOUR @SFK118@
-1 SOUR @SFK119@
-1 SOUR @SFK120@
+1 SOUR @SFK136@
+1 SOUR @SFK144@
+1 SOUR @SFK145@
 0 @I6169@ INDI
-1 NAME Marie
+1 NAME Marie /KAISER/
 2 GIVN Marie
+2 SURN KAISER
 1 SEX F
+1 BIRT
+2 DATE ABT 1616
+2 SOUR @SFK128@
+1 DEAT
+2 DATE APR 1685
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK128@
+1 BURI
+2 DATE 18 APR 1685
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK128@
+1 FAMC @F6169@
 1 FAMS @F3084@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Mère de Benoît et de Jacob, en Bavière. Son nom de famille n’est pas donné.
+1 NOTE Mère de Benoît et de Jacob. Elle est la fille de Caspar Kaiser et d’Apollonia, de Mettenbuch, dans la paroisse de Berg, près de Metten. Son frère Urban se marie en janvier 1640. Son acte nomme Caspar, sans préciser le nom de sa m
+2 CONC ère. Les actes d’Anna en novembre 1642 et de Matthias à la fin de 1644 nomment les deux parents. Le registre lui donne 69 ans à sa mort.
+1 SOUR @SFK125@
+1 SOUR @SFK126@
+1 SOUR @SFK128@
+1 SOUR @SFK137@
+1 SOUR @SFK138@
+1 SOUR @SFK121@
 1 SOUR @SFK28@
 1 SOUR @SFK29@
 1 SOUR @SFKG28@
@@ -26950,6 +27017,73 @@
 1 SOUR @SRW25@
 1 SOUR @SRW23@
 1 SOUR @SRW26@
+0 @I12336@ INDI
+1 NAME Andreas /SAGSTETTER/
+2 GIVN Andreas
+2 SURN SAGSTETTER
+1 SEX M
+1 DEAT
+2 DATE 1634
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK131@
+1 OCCU Paysan
+2 SOUR @SFK125@
+2 SOUR @SFK131@
+1 FAMC @F12336@
+1 FAMS @F6168@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Paysan au Moos, un hameau de Mariaposching. Il est le fils de Stephan, de Zeitldorf. Le 3 août 1615, à l’auberge de Mariaposching, il se fiance avec Ursula, la veuve de Georg Falckh, du Moos. Les noces ont lieu le 12 août. Il meur
+2 CONC t en 1634, pendant la guerre de Trente Ans. Cette année-là, le curé inscrit plus de 150 morts. Selon lui, ils sont morts en partie de frayeur, en partie de tourments divers. Catharina, la sœur d’Andreas, est dans la même liste.
+1 SOUR @SFK129@
+1 SOUR @SFK131@
+1 SOUR @SFK125@
+1 SOUR @SFK132@
+1 SOUR @SFK136@
+0 @I12337@ INDI
+1 NAME Ursula /STICH/
+2 GIVN Ursula
+2 SURN STICH
+1 SEX F
+1 DEAT
+2 DATE 2 MAR 1643
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK132@
+1 FAMS @F960101@
+1 FAMC @F12337@
+1 FAMS @F6168@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Fille de Georg Stich, de Hundldorf. En juillet 1608, elle épouse Georg Falckh, du Moos. Devenue veuve, elle se remarie en août 1615 avec Andreas Sagstetter. Elle meurt veuve pour la seconde fois.
+1 SOUR @SFK130@
+1 SOUR @SFK129@
+1 SOUR @SFK125@
+1 SOUR @SFK132@
+0 @I12338@ INDI
+1 NAME Caspar /KAISER/
+2 GIVN Caspar
+2 SURN KAISER
+1 SEX M
+1 DEAT
+2 DATE BEF 6 JAN 1640
+2 SOUR @SFK137@
+1 OCCU Paysan
+2 SOUR @SFK125@
+1 FAMS @F6169@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Paysan à Mettenbuch, dans la paroisse de Berg, près de Metten. Il est déjà mort quand son fils Urban se marie, le 6 janvier 1640. Le registre des mariages de Berg nomme quatre de ses enfants, entre 1640 et 1644, dans l’ordre Urban
+2 CONC , Marie, Anna et Matthias.
+1 SOUR @SFK125@
+1 SOUR @SFK126@
+1 SOUR @SFK137@
+1 SOUR @SFK138@
+0 @I12339@ INDI
+1 NAME Apollonia
+2 GIVN Apollonia
+1 SEX F
+1 FAMS @F6169@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Femme de Caspar Kaiser, de Mettenbuch. Son nom de famille n’est pas donné.
+1 SOUR @SFK126@
+1 SOUR @SFK138@
 0 @I12544@ INDI
 1 NAME Peter /SCHMID/
 2 GIVN Peter
@@ -28197,6 +28331,29 @@
 1 SOUR @SHB22710@
 1 SOUR @SHB11354@
 1 SOUR @SHB11355@
+0 @I24672@ INDI
+1 NAME Stephan /SAGSTETTER/
+2 GIVN Stephan
+2 SURN SAGSTETTER
+1 SEX M
+1 FAMS @F12336@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Il vit à Zeitldorf, aujourd’hui dans la commune de Metten. Il est témoin de noces dès juin 1600. En janvier 1617, un Stephan Sagstetter de Zeitldorf se fiance avec Martha, une veuve d’Irlbach. C’est sans doute lui qui se remarie
+2 CONC . Le nom de sa première femme, la mère d’Andreas, reste inconnu.
+1 SOUR @SFK129@
+1 SOUR @SFK141@
+1 SOUR @SFK130@
+1 SOUR @SFK133@
+0 @I24674@ INDI
+1 NAME Georg /STICH/
+2 GIVN Georg
+2 SURN STICH
+1 SEX M
+1 FAMS @F12337@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Il vit à Hundldorf, un hameau de Mariaposching. Deux de ses filles s’y marient, Ursula en juillet 1608 et Maria en janvier 1615.
+1 SOUR @SFK130@
+1 SOUR @SFK142@
 0 @I25088@ INDI
 1 NAME Hans /SCHMID/
 2 GIVN Hans
@@ -72846,6 +73003,186 @@
 2 SOUR @SSMF1@
 1 FAMC @F971217@
 1 SOUR @SSMF1@
+0 @I960443@ INDI
+1 NAME Pierre /SAGSTETTER/
+2 GIVN Pierre
+2 SURN SAGSTETTER
+1 SEX M
+1 BIRT
+2 DATE 1652
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK122@
+2 SOUR @SFK134@
+2 SOUR @SFK135@
+1 OCCU Pêcheur
+2 SOUR @SFK122@
+2 SOUR @SFK134@
+2 SOUR @SFK135@
+1 BAPM
+2 DATE 28 JUN 1652
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK122@
+1 FAMC @F3084@
+1 FAMS @F960100@
+1 NOTE Frère de Benoît et de Jacob. Il reste au Moos et devient pêcheur comme son père.
+1 SOUR @SFK122@
+1 SOUR @SFK134@
+1 SOUR @SFK135@
+0 @I960444@ INDI
+1 NAME Jean /SAGSTETTER/
+2 GIVN Jean
+2 SURN SAGSTETTER
+1 SEX M
+1 BIRT
+2 DATE 1658
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK123@
+1 BAPM
+2 DATE 23 JUL 1658
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK123@
+1 FAMC @F3084@
+1 NOTE Frère de Benoît et de Jacob. Mathias Fischer, tailleur à Loham, est le parrain des quatre frères baptisés entre 1652 et 1661.
+1 SOUR @SFK123@
+0 @I960445@ INDI
+1 NAME André /SAGSTETTER/
+2 GIVN André
+2 SURN SAGSTETTER
+1 SEX M
+1 BIRT
+2 DATE 1661
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK124@
+1 BAPM
+2 DATE 15 NOV 1661
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK124@
+1 FAMC @F3084@
+1 NOTE Dernier enfant connu de Georges et de Marie. Il porte le prénom de son grand-père.
+1 SOUR @SFK124@
+0 @I960446@ INDI
+1 NAME Affra /SIEBAUR/
+2 GIVN Affra
+2 SURN SIEBAUR
+1 SEX F
+1 FAMS @F960100@
+1 NOTE Fille de Mathias Siebaur, paysan à Zeitldorf, et de Magdalena.
+1 SOUR @SFK134@
+1 SOUR @SFK135@
+0 @I960447@ INDI
+1 NAME Maria /SAGSTETTER/
+2 GIVN Maria
+2 SURN SAGSTETTER
+1 SEX F
+1 BIRT
+2 DATE ABT JAN 1686
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK135@
+1 DEAT
+2 DATE APR 1686
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK135@
+1 BURI
+2 DATE 18 APR 1686
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK135@
+1 FAMC @F960100@
+1 NOTE Fille de Pierre et d’Affra. Elle est enterrée à douze semaines.
+1 SOUR @SFK135@
+0 @I960448@ INDI
+1 NAME Christoph /SAGSTETTER/
+2 GIVN Christoph
+2 SURN SAGSTETTER
+1 SEX M
+1 OCCU Journalier
+2 SOUR @SFK136@
+2 SOUR @SFK143@
+2 SOUR @SFK144@
+1 FAMC @F6168@
+1 FAMS @F960102@
+1 FAMS @F960103@
+1 NOTE Frère de Georges. Il vit à Hundldorf. Après la mort d’Elisabeth le 10 mai 1668, il se remarie en février 1669 avec Maria, elle aussi veuve. Parmi les témoins figure un Jerg Sagstetter du Moos, probablement son frère.
+1 SOUR @SFK136@
+1 SOUR @SFK143@
+1 SOUR @SFK144@
+0 @I960449@ INDI
+1 NAME Catharina /SAGSTETTER/
+2 GIVN Catharina
+2 SURN SAGSTETTER
+1 SEX F
+1 DEAT
+2 DATE 1634
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK131@
+1 FAMC @F12336@
+1 NOTE Sœur d’Andreas. Elle n’est pas mariée. Elle est dans la même liste des morts de 1634 que son frère.
+1 SOUR @SFK131@
+0 @I960450@ INDI
+1 NAME Urban /KAISER/
+2 GIVN Urban
+2 SURN KAISER
+1 SEX M
+1 FAMC @F6169@
+2 STAT challenged
+1 NOTE Fils de Caspar Kaiser. Son mariage du 6 janvier 1640 avec Anna, fille de Bartholomäus Strasser, meunier à Weibing, ne nomme pas sa mère.
+1 SOUR @SFK137@
+0 @I960451@ INDI
+1 NAME Anna /KAISER/
+2 GIVN Anna
+2 SURN KAISER
+1 SEX F
+1 FAMC @F6169@
+1 NOTE Sœur de Marie. Le 3 novembre 1642, elle épouse un veuf de Berg prénommé Christoph.
+1 SOUR @SFK126@
+0 @I960452@ INDI
+1 NAME Matthias /KAISER/
+2 GIVN Matthias
+2 SURN KAISER
+1 SEX M
+1 FAMC @F6169@
+1 NOTE Frère de Marie. Il se marie à la fin de 1644 avec Margaretha, de la paroisse de Schwarzach.
+1 SOUR @SFK138@
+0 @I960453@ INDI
+1 NAME Maria /STICH/
+2 GIVN Maria
+2 SURN STICH
+1 SEX F
+1 FAMC @F12337@
+1 NOTE Sœur d’Ursula. Le 18 janvier 1615, elle épouse Mathias Khain, de Loham.
+1 SOUR @SFK142@
+0 @I960455@ INDI
+1 NAME Elisabeth
+2 GIVN Elisabeth
+1 SEX F
+1 DEAT
+2 DATE 10 MAY 1668
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK143@
+1 FAMS @F960102@
+1 NOTE Femme de Christoph Sagstetter, journalier à Hundldorf.
+1 SOUR @SFK136@
+1 SOUR @SFK143@
+0 @I960456@ INDI
+1 NAME Maria
+2 GIVN Maria
+1 SEX F
+1 FAMS @F960103@
+1 NOTE Veuve lors de son mariage avec Christoph Sagstetter. Son nom de naissance reste à établir.
+1 SOUR @SFK144@
+0 @I960454@ INDI
+1 NAME Georg /FALCKH/
+2 GIVN Georg
+2 SURN FALCKH
+1 SEX M
+1 DEAT
+2 DATE BEF AUG 1615
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK130@
+2 SOUR @SFK129@
+1 FAMS @F960101@
+1 NOTE Premier mari d’Ursula Stich. Il vit au Moos.
+1 SOUR @SFK130@
+1 SOUR @SFK129@
 0 @I960317@ INDI
 1 NAME Pierre /MEYER/
 2 GIVN Pierre
@@ -83141,6 +83478,39 @@
 2 PLAC Forbach
 2 SOUR @SSMF1@
 1 SOUR @SSMF1@
+0 @F960100@ FAM
+1 HUSB @I960443@
+1 WIFE @I960446@
+1 CHIL @I960447@
+1 MARR
+2 DATE 18 NOV 1677
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK134@
+1 SOUR @SFK134@
+0 @F960101@ FAM
+1 HUSB @I960454@
+1 WIFE @I12337@
+1 MARR
+2 DATE 15 JUL 1608
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK130@
+1 SOUR @SFK130@
+0 @F960102@ FAM
+1 HUSB @I960448@
+1 WIFE @I960455@
+1 MARR
+2 DATE 23 NOV 1644
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK136@
+1 SOUR @SFK136@
+0 @F960103@ FAM
+1 HUSB @I960448@
+1 WIFE @I960456@
+1 MARR
+2 DATE FEB 1669
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK144@
+1 SOUR @SFK144@
 0 @F964298@ FAM
 1 HUSB @I965899@
 1 WIFE @I5409@
@@ -90806,6 +91176,11 @@
 1 SOUR @STE29@
 1 SOUR @STE27@
 1 SOUR @STE32@
+1 SOUR @SFK125@
+1 SOUR @SFK126@
+1 SOUR @SFK139@
+1 SOUR @SFK140@
+1 SOUR @SFK121@
 1 SOUR @SFK29@
 1 SOUR @SFKG29@
 0 @F1549@ FAM
@@ -90831,6 +91206,9 @@
 1 SOUR @SFK26@
 1 SOUR @SFK75@
 1 SOUR @SFK42@
+1 SOUR @SFK121@
+1 SOUR @SFK125@
+1 SOUR @SFK126@
 1 SOUR @SFK32@
 1 SOUR @SFK41@
 0 @F1552@ FAM
@@ -91754,14 +92132,41 @@
 0 @F3084@ FAM
 1 HUSB @I6168@
 1 WIFE @I6169@
+1 CHIL @I960443@
+1 CHIL @I960444@
+1 CHIL @I960445@
 1 CHIL @I3084@
 1 CHIL @I3098@
+1 MARR
+2 DATE FEB 1642
+2 PLAC Berg, Bavière, Allemagne
+2 SOUR @SFK126@
+2 SOUR @SFK125@
+2 NOTE Georges et Marie se fiancent le 20 février 1642 à Mariaposching. Le registre des mariages de Berg cite le couple le même mois. Le jour des noces reste incertain.
+1 ENGA
+2 DATE 20 FEB 1642
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK125@
+1 SOUR @SFK125@
+1 SOUR @SFK126@
+1 SOUR @SFK127@
+1 SOUR @SFK134@
+1 SOUR @SFK129@
+1 SOUR @SFK131@
+1 SOUR @SFK139@
+1 SOUR @SFK121@
+1 SOUR @SFK122@
+1 SOUR @SFK123@
+1 SOUR @SFK124@
 1 SOUR @SFK28@
 1 SOUR @SFK29@
 1 SOUR @SFKG28@
-1 SOUR @SFK118@
-1 SOUR @SFK119@
-1 SOUR @SFK120@
+1 SOUR @SFK136@
+1 SOUR @SFK144@
+1 SOUR @SFK145@
+1 SOUR @SFK128@
+1 SOUR @SFK137@
+1 SOUR @SFK138@
 0 @F3099@ FAM
 1 HUSB @I6198@
 1 WIFE @I6199@
@@ -92218,6 +92623,33 @@
 1 SOUR @SRW25@
 1 SOUR @SRW23@
 1 SOUR @SRW26@
+0 @F6168@ FAM
+1 HUSB @I12336@
+1 WIFE @I12337@
+1 CHIL @I960448@
+1 CHIL @I6168@
+1 MARR
+2 DATE 12 AUG 1615
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK129@
+2 NOTE Fiançailles le 3 août à l’auberge de Mariaposching.
+1 SOUR @SFK129@
+1 SOUR @SFK131@
+1 SOUR @SFK125@
+1 SOUR @SFK132@
+1 SOUR @SFK136@
+1 SOUR @SFK130@
+0 @F6169@ FAM
+1 HUSB @I12338@
+1 WIFE @I12339@
+1 CHIL @I960450@
+1 CHIL @I960451@
+1 CHIL @I960452@
+1 CHIL @I6169@
+1 SOUR @SFK125@
+1 SOUR @SFK126@
+1 SOUR @SFK137@
+1 SOUR @SFK138@
 0 @F6272@ FAM
 1 HUSB @I12544@
 1 WIFE @I12545@
@@ -92592,6 +93024,20 @@
 1 SOUR @SHB22710@
 1 SOUR @SHB11354@
 1 SOUR @SHB11355@
+0 @F12336@ FAM
+1 HUSB @I24672@
+1 CHIL @I960449@
+1 CHIL @I12336@
+1 SOUR @SFK129@
+1 SOUR @SFK141@
+1 SOUR @SFK130@
+1 SOUR @SFK133@
+0 @F12337@ FAM
+1 HUSB @I24674@
+1 CHIL @I960453@
+1 CHIL @I12337@
+1 SOUR @SFK130@
+1 SOUR @SFK142@
 0 @F12544@ FAM
 1 HUSB @I25088@
 1 WIFE @I25089@
@@ -106247,15 +106693,6 @@
 0 @SFK117@ SOUR
 1 TITL AD Moselle • Falck, page de titre du registre, baptêmes de 1665 à 1698 recopiés par le curé Jean Bouse · 9 NUM /208ED/GG1, vue 1
 1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/1
-0 @SFK118@ SOUR
-1 TITL Matricula • Gerzen, table des baptêmes de 1632 à 1669, lettre S, sans Sackstetter · Gerzen020, vue 54
-1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/gerzen/Gerzen020/?pg=54
-0 @SFK119@ SOUR
-1 TITL Matricula • Gangkofen, table des baptêmes de 1635 à 1682 par couples de parents, lettre S, sans Sackstetter · Gangkofen026, vue 27
-1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/gangkofen/Gangkofen026/?pg=27
-0 @SFK120@ SOUR
-1 TITL Matricula • Hölsbrunn, histoire de la paroisse et liste de ses hameaux, dont Sackstetten
-1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/hoelsbrunn/
 0 @SBLB1@ SOUR
 1 TITL Der Kinzig-Bote, n° 94 du 11 août 1951, vue 4, colonne de droite • À Berghaupten, office pour Georg Walter, mineur mort à « Merlenbach » en Lorraine · Badische Landesbibliothek Karlsruhe
 1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9195364
@@ -111896,4 +112333,82 @@
 0 @STYS120@ SOUR
 1 TITL Tiroler Landesarchiv • Grins, MF 0891-4, baptême de Caspar, janvier 1658, p. 186
 1 NOTE https://matriken.tirol.gv.at/view/225180
+0 @SFK121@ SOUR
+1 TITL Matricula • Mariaposching, baptême de Jacob Sagstetter, 5 juillet 1656 · Mariaposching001, vue 13, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching001/?pg=13
+0 @SFK122@ SOUR
+1 TITL Matricula • Mariaposching, baptême de Pierre Sagstetter, 28 juin 1652 · Mariaposching001, vue 4, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching001/?pg=4
+0 @SFK123@ SOUR
+1 TITL Matricula • Mariaposching, baptême de Jean Sagstetter, 23 juillet 1658 · Mariaposching001, vue 18, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching001/?pg=18
+0 @SFK124@ SOUR
+1 TITL Matricula • Mariaposching, baptême d’André Sagstetter, 15 novembre 1661 · Mariaposching001, vue 23, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching001/?pg=23
+0 @SFK125@ SOUR
+1 TITL Matricula • Mariaposching, fiançailles de Georges Sagstetter et de Marie Kaiser, 20 février 1642 · Mariaposching008, vue 91, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=91
+0 @SFK126@ SOUR
+1 TITL Matricula • Edenstetten, actes de la paroisse de Berg, Georges Sagstetter et Marie Kaiser, février 1642, en haut, puis Anna Kaiser, 3 novembre 1642, en bas · Edenstetten001, vue 108, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/edenstetten/Edenstetten001/?pg=108
+0 @SFK127@ SOUR
+1 TITL Matricula • Mariaposching, sépulture de Georges Sagstetter, ancien pêcheur et chasseur au Moos, 12 janvier 1688 · Mariaposching011, vue 27, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching011/?pg=27
+0 @SFK128@ SOUR
+1 TITL Matricula • Mariaposching, sépulture de Marie, femme de Georges Sagstetter, 18 avril 1685 · Mariaposching011, vue 23, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching011/?pg=23
+0 @SFK129@ SOUR
+1 TITL Matricula • Mariaposching, fiançailles d’Andreas Sagstetter et d’Ursula, veuve Falckh, 3 août 1615, noces le 12 août · Mariaposching008, vue 46, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=46
+0 @SFK130@ SOUR
+1 TITL Matricula • Mariaposching, fiançailles de Georg Falckh et d’Ursula Stich, 2 juillet 1608, noces le 15 juillet · Mariaposching008, vue 34, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=34
+0 @SFK131@ SOUR
+1 TITL Matricula • Mariaposching, liste des morts de 1634, Andreas Sagstetter et sa sœur Catharina · Mariaposching008, vue 144
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=144
+0 @SFK132@ SOUR
+1 TITL Matricula • Mariaposching, mort d’Ursula, veuve d’Andreas Sagstetter, 2 mars 1643 · Mariaposching008, vue 152, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=152
+0 @SFK133@ SOUR
+1 TITL Matricula • Mariaposching, fiançailles de Stephan Sagstetter, de Zeitldorf, et de Martha, veuve à Irlbach, 26 janvier 1617 · Mariaposching008, vue 49, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=49
+0 @SFK134@ SOUR
+1 TITL Matricula • Mariaposching, mariage de Pierre Sagstetter et d’Affra Siebaur, 18 novembre 1677 · Mariaposching009, vue 13, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching009/?pg=13
+0 @SFK135@ SOUR
+1 TITL Matricula • Mariaposching, sépulture de Maria, fille de Pierre Sagstetter, pêcheur au Moos, 18 avril 1686 · Mariaposching011, vue 24, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching011/?pg=24
+0 @SFK136@ SOUR
+1 TITL Matricula • Mariaposching, mariage de Christoph Sagstetter, 23 novembre 1644 · Mariaposching008, vue 95, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=95
+0 @SFK137@ SOUR
+1 TITL Matricula • Edenstetten, actes de la paroisse de Berg, mariage d’Urban Kaiser, fils de Caspar, 6 janvier 1640 · Edenstetten001, vue 105, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/edenstetten/Edenstetten001/?pg=105
+0 @SFK138@ SOUR
+1 TITL Matricula • Edenstetten, actes de la paroisse de Berg, mariage de Matthias Kaiser, fils de Caspar, fin 1644 · Edenstetten001, vue 111, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/edenstetten/Edenstetten001/?pg=111
+0 @SFK139@ SOUR
+1 TITL Matricula • Mariaposching, le curé écrit « in parochia mea Poshingensi », 29 janvier 1651 · Mariaposching008, vue 106, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=106
+0 @SFK140@ SOUR
+1 TITL Matricula • Edenstetten, actes de la paroisse de Berg, table des baptêmes, lettre S, sans Sagstetter · Edenstetten001, vue 226, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/edenstetten/Edenstetten001/?pg=226
+0 @SFK141@ SOUR
+1 TITL Matricula • Mariaposching, Stephan Sagstetter, de Zeitldorf, témoin de noces, 18 juin 1600 · Mariaposching008, vue 15, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=15
+0 @SFK142@ SOUR
+1 TITL Matricula • Mariaposching, fiançailles de Maria Stich, fille de Georg, 7 décembre 1614, noces le 18 janvier 1615 · Mariaposching008, vue 45, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=45
+0 @SFK143@ SOUR
+1 TITL Matricula • Mariaposching, mort d’Elisabeth, femme de Christoph Sagstetter, 10 mai 1668 · Mariaposching008, vue 174, à droite
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=174
+0 @SMIN6@ SOUR
+1 TITL Université de la Sarre • Gerhild Krebs, Grube Luisenthal, dans Lieux de la mémoire transfrontalière, 3ᵉ édition, 2009, la catastrophe du 7 février 1962
+1 NOTE https://www.memotransfront.uni-saarland.de/pdf/grube_luisenthal.pdf
+0 @SFK144@ SOUR
+1 TITL Matricula • Mariaposching, remariage de Christoph Sagstetter, veuf à Hundldorf, et de Maria, février 1669 · Mariaposching008, vue 138, p. 270, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=138
+0 @SFK145@ SOUR
+1 TITL Matricula • Mariaposching, noces à Neuhausen le 24 juillet 1667, lecture à vérifier pour la fille de Georg Sagstetter · Mariaposching008, vue 134, p. 262, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=134
 0 TRLR

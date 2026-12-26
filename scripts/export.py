@@ -517,6 +517,11 @@ birth_refs.update({378:['ESC13'],379:['ESC14']})
 death_refs.update({95:['ESC15'],189:['ESC11'],190:['EYW11'],378:['ESC13'],379:['ESC14'],
                    758:['ESC14'],759:['ESC14'],5408:['SFT241'],5409:['SFT246']})
 
+# Mariaposching et Berg, en Basse-Bavière. Les registres donnent des baptêmes et des sépultures.
+birth_refs.update({3084:['FK125','FK126','FK140'],3098:['FK121'],6168:['FK127'],6169:['FK128']})
+death_refs.update({6168:['FK127'],6169:['FK128'],12336:['FK131'],12337:['FK132'],12338:['FK137']})
+marriage_refs.update({3084:['FK126','FK125'],6168:['FK129']})
+
 def extra_unions(n):
     for a,b,first,second,ref in parentes.relations:
         if n==a:association(b,first,ref.split())
@@ -670,6 +675,12 @@ for n in sorted(ppl):
     if n==1419:event('BURI','23 DEC 1737','Volmunster',['VH14'])
     falck={774: 'FK40', 776: 'FK34', 777: 'FK36', 782: 'FK37', 783: 'FK39', 1542: 'TE29', 1548: 'FK25', 1549: 'FK26'}
     if n in falck:event('BAPM',datefr(p['baptism']),'Falck',[falck[n]])
+    if n==3098:event('BAPM','5 JUL 1656',parentes.MPO,['FK121'])
+    if n==6168:
+        event('BURI','12 JAN 1688',parentes.MPO,['FK127'])
+        occupation('Pêcheur et chasseur',['FK127','FK128'])
+    if n==6169:event('BURI','18 APR 1685',parentes.MPO,['FK128'])
+    if n in (12336,12338):occupation(p['occupation'],['FK125','FK131'] if n==12336 else ['FK125'])
     if n in (337,674):event('BAPM',datefr(p['baptism']),p['baptismPlace'],['SFK158'])
     if n in (34,68,69,139):event('BAPM',datefr(p['baptism']),p['baptismPlace'],[{34:'P15',68:'MEG2',69:'MEG3',139:'MEG4'}[n]])
     if n==204:
@@ -1159,6 +1170,7 @@ relative_death_refs.update({
     970104:['BE38'],970106:['BE39'],970107:['BE39'],970108:['BE40'],970113:['BE42'],
     970155:['BEN29'],970156:['BEN32'],
 })
+relative_death_refs[960455]=['FK143']
 relative_birth_refs[960306]=['MZ1','MZ16']
 relative_death_refs[960306]=['MZ14']
 relative_death_refs.update({965909:['TYS18'],965920:['TYS30']})
@@ -1166,7 +1178,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969657 and not 965812<=i<=965948
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969657 and not 965812<=i<=965948
             and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
@@ -1269,6 +1281,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==969212:event('BURI',None,'Lisdorf (Sarre)',['PAU22'])
     if i==965098:event('BAPM','11 OCT 1742','Köllerbach (Sarre)',['SF3692'])
     if i==965150:event('BAPM','24 FEB 1747',parentes.PU,['SFK161'])
+    if i in parentes.baptisms_mariaposching:event('BAPM',parentes.baptisms_mariaposching[i],parentes.MPO,[refs[0]])
+    if i==960447:event('BURI','18 APR 1686',parentes.MPO,['FK135'])
     if i==965293:event('BAPM','17 FEB 1684',parentes.WA,['SF3718'])
     if i in parentes.baptisms_thalexweiler:event('BAPM',parentes.baptisms_thalexweiler[i],'Thalexweiler (Sarre)',refs)
     if i in (902117,902119,902120):
@@ -1766,6 +1780,8 @@ for (dad,mum),kids in links.items():
             text_line(2,'NOTE','Le livret mentionne ND cité La Chapelle. La commune du lieu de culte reste à préciser.')
             cite(['LV5'],2)
         if ppl[ch].get('wedding_comment'):text_line(2,'NOTE',ppl[ch]['wedding_comment'])
+    if key==3084:
+        event('ENGA','20 FEB 1642',parentes.MPO,['FK125'])
     if key==32:
         text_line(1,'NOTE','Parents proposés de Joachim Pieper. Aucun acte familial de Lenzen ou de Rheinsberg vérifié.')
     if key==3 and not used:event('MARR',refs=['L9'])
@@ -2117,6 +2133,11 @@ assert [l for l in records['@F969302@'] if l.startswith('1 CHIL')] == [
     f'1 CHIL @I{i}@' for i in [969590,969591,969592,969324,969300]]
 assert '1 CHIL @I970027@' in records['@F970015@'] and '1 CHIL @I970032@' in records['@F970015@']
 assert '1 WIFE @I970027@' in records['@F970006@'] and '1 WIFE @I970032@' in records['@F970008@']
+assert {'1 ENGA','2 DATE 20 FEB 1642','2 DATE FEB 1642','1 CHIL @I3084@','1 CHIL @I3098@'}<=set(records['@F3084@'])
+assert {'1 BAPM','2 DATE 5 JUL 1656','2 SOUR @SFK121@'}<=set(records['@I3098@'])
+assert '1 BAPM' not in records['@I3084@']
+assert '2 STAT challenged' in records['@I960450@']
+assert {'2 DATE FEB 1669','1 HUSB @I960448@','1 WIFE @I960456@','2 SOUR @SFK144@'}<=set(records['@F960103@'])
 assert '1 CHIL @I960013@' in records['@F960003@']
 assert '1 CHIL @I960013@' not in records['@F6@']
 assert '2 SOUR @SJO9@' in records['@I25@']

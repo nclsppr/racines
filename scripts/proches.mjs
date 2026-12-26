@@ -26,6 +26,18 @@ assert.equal(kinship.get(965501).get(112).possible,true);
 assert(kinship.get(965595).get(965523).possible);
 assert.equal(kinship.get(965531).get(966003).role,'Enfants');
 assert(!P[204].mother&&!P[204].father);
+// Mariaposching : les quatre frères et la sœur de Marie, puis les deux noces d’Ursula Stich.
+for(const id of [3098,960443,960444,960445])assert.equal(kinship.get(3084).get(id).role,'Fratrie');
+assert.equal(P[3098].baptism,'5 juillet 1656');
+assert.equal(P[6168].burial,'12 janvier 1688');
+assert.equal(relatives[960444].baptism,'23 juillet 1658');
+assert.equal(kinship.get(6169).get(960450).role,'Fratrie');
+assert(disputed.has(960450));
+for(const spouse of [960455,960456])assert.equal(kinship.get(960448).get(spouse).role,'Union');
+assert(relatives[960448].sources.includes('FK144'));
+assert.equal(kinship.get(960454).get(12337).role,'Union');
+assert.equal(kinship.get(12336).get(960449).role,'Fratrie');
+assert(familyDocument(...passagesDirects.pecheurdanube).includes(data.sources.FK131.url));
 assert(familyDocument('crouvoisier',35).includes(data.sources.VPT12.url));
 for(const id of [965596,965598]){
   assert.equal(kinship.get(id).get(960287).possible,false);

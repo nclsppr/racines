@@ -70,9 +70,9 @@ const heritageChapters=[
  ['1700','Et vous, vous diriez quel jour\u00a0?','Les mariages de l’arbre, de 1700 à 1999',[]],
  ['1979','Les quatre noms dans le livret','Freyming-Merlebach, 21 juillet 1979',[[2,'fils de Willy et d’Yvette'],[3,'fille de Lucien et de Liliane']]]
 ];
-const heritagePerson=([id,role])=>{
+const heritagePerson=([id,role,name])=>{
  const p=kinName(id);
- return `<button data-${P[id]?'source':'relative'}="${id}">${P[id]?avatar(p):`<span class="avatar" aria-hidden="true">${initials(p)}</span>`}<span><b>${e(short(p))}</b><small>${e(role)}${dates(p)?' · '+e(dates(p)):''}</small></span></button>`;
+ return `<button data-${P[id]?'source':'relative'}="${id}">${P[id]?avatar(p):`<span class="avatar" aria-hidden="true">${initials(p)}</span>`}<span><b>${e(name||short(p))}</b><small>${e(role)}${dates(p)?' · '+e(dates(p)):''}</small></span></button>`;
 };
 const heritageHead=(i,anchor)=>{
  const [,title,place,folk]=heritageChapters[i];
@@ -159,7 +159,7 @@ function heritagePage(){
  <li><b>13 h 55</b><span>Mercredi, retour au jour après près de vingt-six heures. Sur une photographie du journal, Lucien retrouve son frère. Lui aussi est mineur.</span></li>
  </ol>
  <p>Le quotidien lui donne vingt-six ans. Mais la cigogne de la page six permet de refaire le calcul. Son anniversaire tombe en août. Ce mercredi-là, Lucien a encore vingt-cinq ans.</p>
- <p>C’est Nicolas, l’un de ses petits-enfants, qui l’a reconnu dans ${heritageLink('R1','ce récit du Républicain Lorrain')}. Pour retrouver les deux hommes à la sortie du puits, on peut aussi <button class="h-link" data-act="story">ouvrir le dossier du sauvetage</button>.</p>
+ <p>C’est Nicolas, l’un de ses petits-enfants, qui l’a reconnu dans ${heritageLink('R1','ce récit du Républicain Lorrain')}. Pour retrouver les deux hommes à la sortie du puits, on peut aussi <button class="h-link" data-act="story">descendre avec eux pendant vingt-six heures</button>.</p>
  ${heritageProof('Le récit du sauvetage et la date de naissance','R1 R2 R4 LY3 LMP2 L9 LMP5')}
  </section>
 
@@ -215,7 +215,7 @@ function heritagePage(){
 function heritageAction(button){
  const d=button.dataset;
  if('heritageCopy' in d){
-  const url=siteUrl+(location.hash.startsWith('#heritage-')?location.hash:'#heritage'),status=$('#h-status');
+  const url=siteUrl+(location.hash.startsWith('#heritage-')?location.hash:'#'+pageKey()),status=$('#h-status');
   const manual=()=>{status.innerHTML=`<a href="${e(url)}">${e(url)}</a>`};
   if(navigator.clipboard?.writeText)navigator.clipboard.writeText(url).then(()=>{status.textContent='Lien copié.'},manual);
   else manual();

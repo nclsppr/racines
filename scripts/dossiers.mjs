@@ -7,7 +7,7 @@ const base = new URL('../public/', import.meta.url);
 const read = file => readFileSync(new URL(file,base),'utf8');
 const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf} = runInNewContext([
   read('data.js'),read('images.js'),read('icons.js'),read('main.js'),
-  read('pages.js'), read('branches.js'), read('archive.js'), read('proches.js'), read('familles.js'), read('heritage.js'),
+  read('pages.js'), read('branches.js'), read('archive.js'), read('proches.js'), read('familles.js'), read('heritage.js'), read('rescue.js'),
   `{
     const records={
       1:{father:8,mother:9,wedding:'1er janvier 1900 à Merlebach'},
@@ -39,6 +39,17 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     }
     assert(article.includes(S.MZ14.url)&&article.includes(S.VSO22.url));
     assert(!article.includes('mail.google'));
+    // One stretch of pipe is one hour: the stops follow each other from noon to 13 h 55 the next day.
+    const rescue=rescuePage();
+    assert.equal(rescueStops[0][0],0);
+    assert.equal((rescue.match(/class="r-joint"/g)||[]).length,26);
+    for(const id of [930003,960038])assert(rescue.includes('data-relative="'+id+'"')&&disputed.has(id));
+    for(const [page,image] of chronicles)assert(albumPage().includes('data-nav="'+page+'"')&&lite[image]);
+    assert(!/undefined|votre |Nico,/.test(rescue),'Le sauvetage s’adresse à tous les lecteurs');
+    rescueStops.forEach(([at,hours],i)=>assert(Math.abs(at+hours-(rescueStops[i+1]?.[0]??25+55/60))<.001,'étape '+i));
+    assert(rescue.includes(S.R1.url)&&rescue.includes(S.R4.url)&&rescue.includes(S.MIN6.url));
+    for(const [,book,i] of rescue.matchAll(/data-dossier="(\\w+)" data-section="(\\d+)"/g))
+      assert(dossiers[book].sections[i],book+' · '+i);
     assert(article.includes(S.PPM18.url)&&article.includes(S.LMP20.url));
     for(const [,book,i] of article.matchAll(/data-dossier="(\\w+)" data-section="(\\d+)"/g))
       assert(dossiers[book].sections[i],book+' · '+i);
@@ -49,6 +60,8 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
 const {people,sources,letters}=data;
 // Distinguish the record, a later identification and the repository guide.
 for(const [alias,keys] of Object.entries({
+  pecheurdanube:['FK125','FK126','FK131','FK136','FK144'],
+  freresbavarois:['FK28','FK29','FK121','FK139'],
   gardemoscou:['GRM5','GRM6','GRM7','CJ1','CF61'],
   garderepublicain:['CPR9','CPR10','CF2','GRM2','GRM3','GRM4'],
   flandre1918:['CJ1','ICR1','ICR14','ICR2','ICR3'],julesthionville:['GLZ1','GLZ2','GLZ3','APC19'],
