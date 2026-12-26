@@ -26,6 +26,20 @@ assert.equal(kinship.get(965501).get(112).possible,true);
 assert(kinship.get(965595).get(965523).possible);
 assert.equal(kinship.get(965531).get(966003).role,'Enfants');
 assert(!P[204].mother&&!P[204].father);
+// Hargarten. Les deux demi-sœurs ont le même père et chacune sa mère.
+for(const [id,mother,other] of [[389,779,960397],[960457,960397,779]]){
+  assert.equal(kinship.get(id).get(778).role,'Parents');
+  assert.equal(kinship.get(id).get(mother).role,'Parents');
+  assert(!kinship.get(id).has(other));
+}
+assert.equal(kinship.get(389).get(960457).role,'Demi-sœur');
+assert.equal(kinship.get(960457).get(389).role,'Demi-sœur');
+assert.equal(P[778].born,'1715');
+assert.equal(P[778].baptism,'7 mars 1715');
+assert(!P[779].baptism);
+assert.equal(P[389].baptism,'6 septembre 1750');
+assert.equal(relatives[960457].baptism,'31 octobre 1757');
+assert(familyDocument(...passagesDirects.borrhargarten).includes(data.sources.HAR3.url));
 // Mariaposching : les quatre frères et la sœur de Marie, puis les deux noces d’Ursula Stich.
 for(const id of [3098,960443,960444,960445])assert.equal(kinship.get(3084).get(id).role,'Fratrie');
 assert.equal(P[3098].baptism,'5 juillet 1656');

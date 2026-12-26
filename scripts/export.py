@@ -517,6 +517,11 @@ birth_refs.update({378:['ESC13'],379:['ESC14']})
 death_refs.update({95:['ESC15'],189:['ESC11'],190:['EYW11'],378:['ESC13'],379:['ESC14'],
                    758:['ESC14'],759:['ESC14'],5408:['SFT241'],5409:['SFT246']})
 
+# Hargarten-aux-Mines. Les baptêmes de 1750 et de 1757 distinguent les deux foyers de Pierre Borr.
+birth_refs.update({389:['HAR3'],778:['TE37']})
+death_refs.update({389:['FK12'],778:['HAR8'],779:['HAR6']})
+marriage_refs.update({194:['FK15'],389:['HAR1','HAR2'],778:['FKG9','FKG10'],779:['FKG11','FKG12']})
+
 # Mariaposching et Berg, en Basse-Bavière. Les registres donnent des baptêmes et des sépultures.
 birth_refs.update({3084:['FK125','FK126','FK140'],3098:['FK121'],6168:['FK127'],6169:['FK128']})
 death_refs.update({6168:['FK127'],6169:['FK128'],12336:['FK131'],12337:['FK132'],12338:['FK137']})
@@ -675,6 +680,9 @@ for n in sorted(ppl):
     if n==1419:event('BURI','23 DEC 1737','Volmunster',['VH14'])
     falck={774: 'FK40', 776: 'FK34', 777: 'FK36', 782: 'FK37', 783: 'FK39', 1542: 'TE29', 1548: 'FK25', 1549: 'FK26'}
     if n in falck:event('BAPM',datefr(p['baptism']),'Falck',[falck[n]])
+    if n==778:event('BAPM',datefr(p['baptism']),p['baptismPlace'],['TE37'])
+    if n==389:event('BAPM',datefr(p['baptism']),p['baptismPlace'],['HAR3'])
+    if n in (778,779):event('BURI',datefr(p['burial']),p['burialPlace'],['HAR8' if n==778 else 'HAR6'])
     if n==3098:event('BAPM','5 JUL 1656',parentes.MPO,['FK121'])
     if n==6168:
         event('BURI','12 JAN 1688',parentes.MPO,['FK127'])
@@ -1173,6 +1181,7 @@ relative_death_refs.update({
     970104:['BE38'],970106:['BE39'],970107:['BE39'],970108:['BE40'],970113:['BE42'],
     970155:['BEN29'],970156:['BEN32'],
 })
+relative_birth_refs[960457]=['HAR7']
 relative_death_refs[960455]=['FK143']
 relative_birth_refs[960306]=['MZ1','MZ16']
 relative_death_refs[960306]=['MZ14']
@@ -1284,6 +1293,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==969212:event('BURI',None,'Lisdorf (Sarre)',['PAU22'])
     if i==965098:event('BAPM','11 OCT 1742','Köllerbach (Sarre)',['SF3692'])
     if i==965150:event('BAPM','24 FEB 1747',parentes.PU,['SFK161'])
+    if i==960457:event('BAPM',birth[0],birth[1],['HAR7'])
     if i in parentes.baptisms_mariaposching:event('BAPM',parentes.baptisms_mariaposching[i],parentes.MPO,[refs[0]])
     if i==960447:event('BURI','18 APR 1686',parentes.MPO,['FK135'])
     if i==965293:event('BAPM','17 FEB 1684',parentes.WA,['SF3718'])
@@ -2136,6 +2146,15 @@ assert [l for l in records['@F969302@'] if l.startswith('1 CHIL')] == [
     f'1 CHIL @I{i}@' for i in [969590,969591,969592,969324,969300]]
 assert '1 CHIL @I970027@' in records['@F970015@'] and '1 CHIL @I970032@' in records['@F970015@']
 assert '1 WIFE @I970027@' in records['@F970006@'] and '1 WIFE @I970032@' in records['@F970008@']
+assert {'1 CHIL @I389@','1 WIFE @I779@','2 DATE 28 NOV 1741','2 SOUR @SHAR1@','2 SOUR @SHAR2@'}<=set(records['@F389@'])
+assert {'1 CHIL @I960457@','1 WIFE @I960397@','1 HUSB @I778@'}<=set(records['@F960091@'])
+for child,day,source in [(389,'6 SEP 1750','HAR3'),(960457,'31 OCT 1757','HAR7')]:
+    rows=records[f'@I{child}@']
+    assert '1 BAPM' in rows and rows.count('2 DATE '+day)==2 and '2 SOUR @S'+source+'@' in rows
+assert {'1 BURI','2 DATE 13 FEB 1756','2 SOUR @SHAR6@'}<=set(records['@I779@'])
+assert {'2 DATE 1715','1 BAPM','2 DATE 7 MAR 1715','2 SOUR @STE37@'}<=set(records['@I778@'])
+assert '1 BAPM' not in records['@I779@']
+assert {'1 BURI','2 DATE 30 OCT 1759','2 SOUR @SHAR8@'}<=set(records['@I778@'])
 assert {'1 ENGA','2 DATE 20 FEB 1642','2 DATE FEB 1642','1 CHIL @I3084@','1 CHIL @I3098@'}<=set(records['@F3084@'])
 assert {'1 BAPM','2 DATE 5 JUL 1656','2 SOUR @SFK121@'}<=set(records['@I3098@'])
 assert '1 BAPM' not in records['@I3084@']

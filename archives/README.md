@@ -2,6 +2,8 @@
 
 ## Parcourir les documents
 
+- [Les deux filles de Pierre Borr et les actes de Téterchen et Hargarten](Hargarten.md)
+- [Fichier des prisonniers de 1914-1918, quatre recherches d’homonymes](Prisonniers-1914-1918.md)
 - [Les registres du Bas-Rhin, de Bade, du Tyrol et les index de Namur, 26 décembre 2026](Registres-2026-12-26.md)
 - [Lucien, Rose et Émile, les filiations et les actes à comparer](Lucien-Leydinger.md)
 - [Documents de famille](fonds/Famille/README.md) · [Galerie des 23 tirages](fonds/Famille/Photographies.md) · [Extraits des deux actes d’état civil](fonds/Famille/Filiation.pdf)

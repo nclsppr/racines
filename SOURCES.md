@@ -6260,6 +6260,17 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | LYG2 | [Nasjonalarkivet • Inventaire RA/RAFA-2197/D/Dl/L0122/0001, pp. 121–122, zone de Stavanger, listes de l’armée de terre du 24 juin 1945, dont Lyngdal](https://www.nasjonalarkivet.no/content/uploads/2025/11/Arkivkatalog_RA_RAFA-2197.pdf#page=121) | 0 |
 | LYG3 | [Nasjonalarkivet • Inventaire RA/RAFA-2197/D/Dlb/L0142/0001, p. 136, organisation des cinq camps du secteur de Lyngdal au 18 mai 1945](https://www.nasjonalarkivet.no/content/uploads/2025/11/Arkivkatalog_RA_RAFA-2197.pdf#page=136) | 0 |
 | LYG4 | [Le Républicain lorrain • 19 septembre 1945, p. 2, sélection messine du communiqué de libération, à comparer avec Le Messin](https://kiosque.limedia.fr/ark:/79345/d8n2q804n6p2cmxl/p2) | 0 |
+| HAR1 | [AD Moselle • Hargarten-aux-Mines, mariage de Pierre Borr et Marie Berviller, 28 novembre 1741, en bas à droite · 9 NUM /298ED/GG3, vue 14](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/14) | 7 |
+| HAR2 | [AD Moselle • Hargarten-aux-Mines, suite du mariage Borr et Berviller, marques des époux en haut à gauche · 9 NUM /298ED/GG3, vue 15](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/15) | 7 |
+| HAR3 | [AD Moselle • Hargarten-aux-Mines, naissance et baptême d’Anne Marie Borr, 6 septembre 1750, premier acte à gauche · 9 NUM /298ED/GG3, vue 77](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/77) | 4 |
+| HAR4 | [AD Moselle • Hargarten-aux-Mines, début de la liste des paroissiens de 1753, à droite · 9 NUM /298ED/GG3, vue 101](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/101) | 4 |
+| HAR5 | [AD Moselle • Hargarten-aux-Mines, liste de 1753, Borr, Berviller et Meyer, page de droite, première colonne · 9 NUM /298ED/GG3, vue 102](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/102) | 4 |
+| HAR6 | [AD Moselle • Hargarten-aux-Mines, décès de Marie Berviller le 12 février 1756 et inhumation le lendemain, en haut à droite · 9 NUM /298ED/GG3, vue 117](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/117) | 3 |
+| HAR7 | [AD Moselle • Hargarten-aux-Mines, naissance et baptême de Marie Anne Borr, 31 octobre 1757, troisième acte à gauche · 9 NUM /298ED/GG3, vue 127](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/127) | 2 |
+| HAR8 | [AD Moselle • Hargarten-aux-Mines, décès de Pierre Borr le 29 octobre 1759 et inhumation le lendemain, avant-dernier acte à droite · 9 NUM /298ED/GG3, vue 134](https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/134) | 2 |
+| TE37 | [AD Moselle • Téterchen, baptême de Pierre Bor, 7 mars 1715, deuxième acte à droite · 9 NUM /670ED1E1, vue 33](https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/33) | 3 |
+| HAR9 | [AD Moselle • Hargarten-aux-Mines, baptême d’une fille de Jacques Berviller et d’Élisabeth Meyer, 22 avril 1721, en haut à droite · 9 NUM /298ED/GG1, vue 22](https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/22) | 3 |
+| HARG1 | [Geneanet • Édouard Jacobs, Marie Berviller, relevé citant les livres des habitants de Hargarten et de Falck](https://gw.geneanet.org/ejacobs?lang=fr&n=berviller&oc=1&p=marie) | 1 |
 
 ## Pistes annexes
 

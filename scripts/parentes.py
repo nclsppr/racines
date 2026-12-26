@@ -1713,6 +1713,7 @@ people.extend([
 people.extend([
  (960390, 391, False, 'Angélique', 'ZIMMER', 'F', ('30 JUL 1745', 'Falck'), None, '', 'FK22 FK19', 'Anne Angélique au baptême. À 32 ans, elle est la marraine de sa nièce Angélique Engler, qui porte son prénom.'),
  (960391, 391, False, 'François', 'ZIMMER', 'M', ('29 JAN 1751', 'Falck'), None, 'Cordonnier', 'FK13 FK1 FK2 FK90 FK70', 'Il a un an quand son père meurt. Il signe l’acte de décès de sa mère en 1786. Il déclare la mort de sa sœur et de son beau-frère en 1801. En 1809, il assiste au mariage de sa nièce Angélique.'),
+ (960457, 960091, False, 'Marie Anne', 'BORR', 'F', ('31 OCT 1757', 'Hargarten-aux-Mines'), None, '', 'HAR7 FK65 HAR3 FK15', 'Le curé la nomme Maria Anna. Elle est née et baptisée le 31 octobre 1757. Sa mère est Angélique Gaudron. Sa demi-sœur Anne Marie, fille de Marie Berviller, a alors sept ans.'),
  (960392, 389, False, 'Étienne', 'BORR', 'M', None, None, '', 'FK18', 'Parrain d’Étienne Gaudron en 1777. Encore mineur, il vit à Hargarten-aux-Mines.'),
  (960393, 388, False, 'Barbe', 'GAUDRON', 'F', ('3 MAY 1743', 'Falck'), None, '', 'FK18 FK83', 'Anne Barbe à la naissance. Elle naît un 3 mai, comme son frère Christophe deux ans plus tôt. Marraine de son neveu Étienne en 1777, elle signe en capitales BARBARA CAUDIRON.'),
  (960394, 390, False, 'Jean', 'ENGLER', 'M', None, None, 'Tisserand', 'FK17 FK18', 'Il signe comme témoin au mariage de son frère André en 1777.'),
@@ -1723,7 +1724,7 @@ unions.append((960090,960388,960387,'5 FEB 1810','Falck','FK3'))
 people.extend([
  (960395, 774, False, 'Philippe', 'GAUDRON', 'M', ('ABT 1723', ''), ('3 JUN 1733', 'Falck'), '', 'FK80', 'Il meurt à environ dix ans, cinq mois après son père.'),
  (960396, 774, False, 'Hubert', 'GAUDRON', 'M', ('16 OCT 1725', 'Falck'), None, '', 'FK109', 'Baptisé ce jour-là. Son parrain est Hubert Zimmer.'),
- (960397, 774, False, 'Angélique', 'GAUDRON', 'F', ('NOV 1727', 'Falck'), None, '', 'FK65 FK45', 'Majeure en 1756, elle épouse Pierre Borr, laboureur à Hargarten et veuf. Elle est très probablement la fille baptisée sans prénom le 25 novembre 1727. Sa marraine s’appelle Anne Angélique.'),
+ (960397, 774, False, 'Angélique', 'GAUDRON', 'F', ('NOV 1727', 'Falck'), None, '', 'FK65 FK45 HAR7', 'Majeure en 1756, elle épouse Pierre Borr, laboureur à Hargarten et veuf. Leur fille Marie Anne y naît le 31 octobre 1757. Elle est très probablement la fille baptisée sans prénom le 25 novembre 1727. Sa marraine s’appelle Anne Angélique.'),
  (960398, 774, False, 'Catherine', 'GAUDRON', 'F', ('BEF DEC 1728', ''), None, '', 'FK62 FK63 FK64 FK111 FK97', 'Majeure en 1753, elle est présente à la mort de sa mère. Elle épouse Jean Welter, du moulin à huile de Falck, le même jour que sa sœur Anne Catherine. Veuve deux ans plus tard, elle met au monde sa fille Barbe en mai 1758.'),
  (960399, 774, False, 'Anne Catherine', 'GAUDRON', 'F', ('14 SEP 1730', 'Falck'), None, '', 'FK77 FK64 FK16', 'Elle épouse Jean Burger, de Hargarten, le même jour que sa sœur Catherine. En 1774, un Jean Burger de Hargarten est témoin au mariage de sa nièce.'),
  (960400, 774, False, 'Marie Anne', 'GAUDRON', 'F', ('18 JAN 1733', 'Falck'), None, '', 'FK49 FK84 FK96', 'Née onze jours après la mort de son père. Elle fait sa première communion en 1747. Marraine de sa nièce Marie Anne Welter en 1756, elle trace une croix dans un cercle.'),
@@ -2464,6 +2465,9 @@ unions.extend([
     (971216, 971093, 971091, None, None, 'SMF1'),
     (971217, 971094, 971095, '26 NOV 1829', 'Forbach', 'SMF1'),
 ])
+
+# Les deux filles de Pierre Borr sont issues de deux unions distinctes.
+relations.append((389,960457,'Demi-sœur','Demi-sœur','HAR3 HAR7 FK65 FK15'))
 
 # Mariaposching, au bord du Danube. La famille des deux frères Sackstetter de Falck.
 MPO = 'Mariaposching, Bavière (Allemagne)'

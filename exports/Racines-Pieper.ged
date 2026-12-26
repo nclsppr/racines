@@ -9407,18 +9407,36 @@
 2 SURN BORR
 1 SEX F
 1 BIRT
-2 DATE ABT 1751
+2 DATE 6 SEP 1750
 2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR3@
 1 DEAT
 2 DATE 25 MAR 1801
 2 PLAC Falck
+2 SOUR @SFK12@
+1 BAPM
+2 DATE 6 SEP 1750
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR3@
+1 ASSO @I960457@
+2 RELA Demi-sœur
+2 SOUR @SHAR3@
+2 SOUR @SHAR7@
+2 SOUR @SFK65@
+2 SOUR @SFK15@
 1 FAMC @F389@
 1 FAMS @F194@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Orpheline de père et de mère à son mariage en 1773. Elle meurt à Falck à huit heures du matin, le 4 germinal an IX, à 49 ans. L’acte la dit née à Hargarten-aux-Mines. Son mari Christophe et un cousin, Georges Gaudron, déclaren
-2 CONC t le décès.
-1 SOUR @SFK12@
+1 NOTE Née vers dix heures du matin, baptisée le jour même. Son parrain Henri Berviller est fils de Jacques. Elle a cinq ans quand sa mère meurt. En 1773, à Falck, le curé la nomme Marie et donne les noms de ses deux parents décédés. E
+2 CONC lle meurt à huit heures du matin le 4 germinal an IX. Son mari Christophe et un cousin, Georges Gaudron, déclarent le décès. L’acte lui donne 49 ans. Elle en a 50.
+1 SOUR @SHAR3@
 1 SOUR @SFK15@
+1 SOUR @SFK12@
+1 SOUR @SHAR1@
+1 SOUR @SHAR2@
+1 SOUR @SHAR6@
+1 SOUR @SHAR7@
+1 SOUR @SHAR8@
 1 SOUR @SFK18@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
@@ -13746,19 +13764,38 @@
 2 SURN BORR
 1 SEX M
 1 BIRT
-2 DATE 7 MAR 1715
+2 DATE 1715
 2 PLAC Téterchen
+2 SOUR @STE37@
 1 DEAT
 2 DATE 29 OCT 1759
 2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR8@
+1 BAPM
+2 DATE 7 MAR 1715
+2 PLAC Téterchen
+2 SOUR @STE37@
+1 BURI
+2 DATE 30 OCT 1759
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR8@
 1 FAMS @F960091@
 1 FAMC @F778@
 1 FAMS @F389@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Laboureur à Hargarten. Veuf de Marie Berviller, il se remarie à Falck le 4 mai 1756 avec Angélique Gaudron. Elle est la cousine germaine de son futur gendre Christophe. Il est mort avant le mariage de sa fille Marie en 1773. Sa naissa
-2 CONC nce et la date de sa mort viennent d’un arbre en ligne.
+1 NOTE Baptisé à Téterchen le 7 mars 1715 sous le nom de Petrus Bor. Le jour de sa naissance n’est pas indiqué. En 1741, le curé de Hargarten nomme au mariage les mêmes parents, Nicolas Borr et Anne Theobald. Pierre est laboureur. Veu
+2 CONC f de Marie Berviller, il épouse Angélique Gaudron à Falck le 4 mai 1756. Un Pierre Borr meurt à Hargarten le 29 octobre 1759, âgé d’environ quarante ans. C’est très probablement lui, mais le curé ne nomme ni ses parents ni s
+2 CONC a femme.
+1 SOUR @STE37@
+1 SOUR @SHAR1@
+1 SOUR @SHAR2@
+1 SOUR @SHAR3@
+1 SOUR @SHAR4@
+1 SOUR @SHAR5@
+1 SOUR @SHAR6@
 1 SOUR @SFK65@
+1 SOUR @SHAR7@
+1 SOUR @SHAR8@
 1 SOUR @SFK15@
 1 SOUR @SFK18@
 1 SOUR @SFKG5@
@@ -13769,16 +13806,31 @@
 2 SURN BERVILLER
 1 SEX F
 1 DEAT
-2 DATE BEF 4 MAY 1756
+2 DATE 12 FEB 1756
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR6@
+1 BURI
+2 DATE 13 FEB 1756
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR6@
 1 FAMC @F779@
 1 FAMS @F389@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Morte avant le remariage de Pierre Borr, le 4 mai 1756. Son nom est aussi celui d’un village voisin de Falck.
+1 NOTE Fille de Jacques Berviller et d’Élisabeth Meyer. Au bas de leur mariage en 1741, Marie et Pierre Borr font chacun leur marque. Leurs noms se suivent sur la liste des paroissiens de 1753. Marie meurt le 12 février 1756. Le curé l’i
+2 CONC nhume le lendemain. Le 22 avril 1721, le curé a baptisé une fille de Jacques et d’Élisabeth. C’est peut-être Marie. Le pli du registre empêche de lire le prénom avec certitude.
+1 SOUR @SHAR1@
+1 SOUR @SHAR2@
+1 SOUR @SHAR3@
+1 SOUR @SHAR4@
+1 SOUR @SHAR5@
+1 SOUR @SHAR6@
 1 SOUR @SFK65@
 1 SOUR @SFK15@
 1 SOUR @SFK18@
 1 SOUR @SFKG6@
 1 SOUR @SFKG5@
+1 SOUR @SHAR9@
+1 SOUR @SHARG1@
 0 @I780@ INDI
 1 NAME Jean /ENGLER/
 2 GIVN Jean
@@ -18568,7 +18620,10 @@
 1 FAMS @F778@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Pierre selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Nicolas Borr et Anne Theobald, de Téterchen, sont nommés au mariage de leur fils Pierre à Hargarten en 1741. Les dates de Nicolas restent à vérifier dans les registres.
+1 SOUR @STE37@
+1 SOUR @SHAR1@
+1 SOUR @SHAR2@
 1 SOUR @SFKG9@
 1 SOUR @SFKG5@
 0 @I1557@ INDI
@@ -18584,7 +18639,10 @@
 1 FAMS @F778@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Elle survit six mois à son mari. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Le mariage de Pierre Borr en 1741 donne le nom de sa mère, Anne Theobald. Ses dates et les noms de ses propres parents viennent d’un arbre en ligne et restent à vérifier.
+1 SOUR @STE37@
+1 SOUR @SHAR1@
+1 SOUR @SHAR2@
 1 SOUR @SFKG10@
 1 SOUR @SFKG9@
 0 @I1558@ INDI
@@ -18602,9 +18660,15 @@
 1 FAMS @F779@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Marie selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Le mariage de Marie Berviller en 1741 nomme son père, Jacques. En 1753, son nom précède celui d’Élisabeth Meyer sur la liste de Hargarten. Ses dates et les noms de ses parents restent à vérifier.
+1 SOUR @SHAR1@
+1 SOUR @SHAR2@
+1 SOUR @SHAR4@
+1 SOUR @SHAR5@
+1 SOUR @SHAR3@
 1 SOUR @SFKG11@
 1 SOUR @SFKG6@
+1 SOUR @SHAR9@
 0 @I1559@ INDI
 1 NAME Élisabeth /MEYER/
 2 GIVN Élisabeth
@@ -18617,9 +18681,14 @@
 1 FAMS @F779@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Marie selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Mère de Marie Berviller selon son mariage en 1741. Son nom suit celui de Jacques Berviller sur la liste des paroissiens de Hargarten en 1753. Les dates d’Élisabeth restent à vérifier.
+1 SOUR @SHAR1@
+1 SOUR @SHAR2@
+1 SOUR @SHAR4@
+1 SOUR @SHAR5@
 1 SOUR @SFKG12@
 1 SOUR @SFKG11@
+1 SOUR @SHAR9@
 0 @I1564@ INDI
 1 NAME Adam /ZIMMER/
 2 GIVN Adam
@@ -18657,7 +18726,6 @@
 1 SEX F
 1 BIRT
 2 DATE 1684
-2 PLAC Merten
 1 DEAT
 2 DATE 15 SEP 1740
 2 PLAC Falck
@@ -18665,8 +18733,8 @@
 1 FAMS @F782@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Originaire de Merten selon le baptême de sa fille en 1709. Elle meurt munie des sacrements, deux ans avant le mariage de son fils François. Son mariage avec Adam Zimmer n’est pas dans les registres conservés de Falck, Rémering et V
-2 CONC illing. Celui de Merten commence en 1721. Son année de naissance et ses parents viennent d’un arbre en ligne.
+1 NOTE Originaire de Merten selon le baptême de sa fille en 1709. Son lieu de naissance reste inconnu. Elle meurt munie des sacrements, deux ans avant le mariage de son fils François. Son mariage avec Adam Zimmer n’est pas dans les registre
+2 CONC s conservés de Falck, Rémering et Villing. Celui de Merten commence en 1721. Son année de naissance et ses parents viennent d’un arbre en ligne.
 1 SOUR @SFK35@
 1 SOUR @SFK48@
 1 SOUR @SFK52@
@@ -57311,6 +57379,31 @@
 1 SOUR @SFK2@
 1 SOUR @SFK90@
 1 SOUR @SFK70@
+0 @I960457@ INDI
+1 NAME Marie Anne /BORR/
+2 GIVN Marie Anne
+2 SURN BORR
+1 SEX F
+1 BIRT
+2 DATE 31 OCT 1757
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR7@
+1 BAPM
+2 DATE 31 OCT 1757
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR7@
+1 FAMC @F960091@
+1 ASSO @I389@
+2 RELA Demi-sœur
+2 SOUR @SHAR3@
+2 SOUR @SHAR7@
+2 SOUR @SFK65@
+2 SOUR @SFK15@
+1 NOTE Le curé la nomme Maria Anna. Elle est née et baptisée le 31 octobre 1757. Sa mère est Angélique Gaudron. Sa demi-sœur Anne Marie, fille de Marie Berviller, a alors sept ans.
+1 SOUR @SHAR7@
+1 SOUR @SFK65@
+1 SOUR @SHAR3@
+1 SOUR @SFK15@
 0 @I960392@ INDI
 1 RESN privacy
 1 NAME Étienne /BORR/
@@ -57384,11 +57477,14 @@
 2 PLAC Falck
 2 SOUR @SFK65@
 2 SOUR @SFK45@
+2 SOUR @SHAR7@
 1 FAMC @F774@
 1 FAMS @F960091@
-1 NOTE Majeure en 1756, elle épouse Pierre Borr, laboureur à Hargarten et veuf. Elle est très probablement la fille baptisée sans prénom le 25 novembre 1727. Sa marraine s’appelle Anne Angélique.
+1 NOTE Majeure en 1756, elle épouse Pierre Borr, laboureur à Hargarten et veuf. Leur fille Marie Anne y naît le 31 octobre 1757. Elle est très probablement la fille baptisée sans prénom le 25 novembre 1727. Sa marraine s’appelle Anne An
+2 CONC gélique.
 1 SOUR @SFK65@
 1 SOUR @SFK45@
+1 SOUR @SHAR7@
 0 @I960398@ INDI
 1 NAME Catherine /GAUDRON/
 2 GIVN Catherine
@@ -80637,6 +80733,7 @@
 0 @F960091@ FAM
 1 HUSB @I778@
 1 WIFE @I960397@
+1 CHIL @I960457@
 1 MARR
 2 DATE 4 MAY 1756
 2 PLAC Falck
@@ -86975,16 +87072,7 @@
 1 MARR
 2 DATE 23 FEB 1773
 2 PLAC Falck
-2 SOUR @SFK18@
-2 SOUR @SFK1@
-2 SOUR @SFK2@
-2 SOUR @SFK5@
-2 SOUR @SFK4@
-2 SOUR @SGA1@
-2 SOUR @SLY31@
-2 SOUR @SGA2@
-2 SOUR @SMV25@
-2 SOUR @SLY30@
+2 SOUR @SFK15@
 1 SOUR @SFK53@
 1 SOUR @SFK71@
 1 SOUR @SFK15@
@@ -86994,6 +87082,12 @@
 1 SOUR @SFK2@
 1 SOUR @SFK5@
 1 SOUR @SFKG1@
+1 SOUR @SHAR3@
+1 SOUR @SHAR1@
+1 SOUR @SHAR2@
+1 SOUR @SHAR6@
+1 SOUR @SHAR7@
+1 SOUR @SHAR8@
 1 SOUR @SFKG2@
 0 @F195@ FAM
 1 HUSB @I390@
@@ -88392,19 +88486,25 @@
 1 MARR
 2 DATE 28 NOV 1741
 2 PLAC Hargarten-aux-Mines
-2 SOUR @SFK12@
-2 SOUR @SFK15@
-2 SOUR @SFK18@
-2 SOUR @SFK1@
-2 SOUR @SFK2@
-2 SOUR @SFK5@
-2 SOUR @SFKG2@
+2 SOUR @SHAR1@
+2 SOUR @SHAR2@
+1 SOUR @STE37@
+1 SOUR @SHAR1@
+1 SOUR @SHAR2@
+1 SOUR @SHAR3@
+1 SOUR @SHAR4@
+1 SOUR @SHAR5@
+1 SOUR @SHAR6@
 1 SOUR @SFK65@
+1 SOUR @SHAR7@
+1 SOUR @SHAR8@
 1 SOUR @SFK15@
 1 SOUR @SFK18@
 1 SOUR @SFKG5@
 1 SOUR @SFKG2@
 1 SOUR @SFKG6@
+1 SOUR @SHAR9@
+1 SOUR @SHARG1@
 0 @F390@ FAM
 1 HUSB @I780@
 1 WIFE @I781@
@@ -89895,11 +89995,11 @@
 1 CHIL @I778@
 1 MARR
 2 DATE ABT 1700
-2 SOUR @SFK65@
-2 SOUR @SFK15@
-2 SOUR @SFK18@
-2 SOUR @SFKG5@
-2 SOUR @SFKG2@
+2 SOUR @SFKG9@
+2 SOUR @SFKG10@
+1 SOUR @STE37@
+1 SOUR @SHAR1@
+1 SOUR @SHAR2@
 1 SOUR @SFKG9@
 1 SOUR @SFKG5@
 1 SOUR @SFKG10@
@@ -89909,13 +90009,16 @@
 1 CHIL @I779@
 1 MARR
 2 DATE 1 JUN 1717
-2 SOUR @SFK65@
-2 SOUR @SFK15@
-2 SOUR @SFK18@
-2 SOUR @SFKG6@
-2 SOUR @SFKG5@
+2 SOUR @SFKG11@
+2 SOUR @SFKG12@
+1 SOUR @SHAR1@
+1 SOUR @SHAR2@
+1 SOUR @SHAR4@
+1 SOUR @SHAR5@
+1 SOUR @SHAR3@
 1 SOUR @SFKG11@
 1 SOUR @SFKG6@
+1 SOUR @SHAR9@
 1 SOUR @SFKG12@
 0 @F782@ FAM
 1 HUSB @I1564@
@@ -112443,4 +112546,37 @@
 0 @SLYG4@ SOUR
 1 TITL Le Républicain lorrain • 19 septembre 1945, p. 2, sélection messine du communiqué de libération, à comparer avec Le Messin
 1 NOTE https://kiosque.limedia.fr/ark:/79345/d8n2q804n6p2cmxl/p2
+0 @SHAR1@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, mariage de Pierre Borr et Marie Berviller, 28 novembre 1741, en bas à droite · 9 NUM /298ED/GG3, vue 14
+1 NOTE https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/14
+0 @SHAR2@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, suite du mariage Borr et Berviller, marques des époux en haut à gauche · 9 NUM /298ED/GG3, vue 15
+1 NOTE https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/15
+0 @SHAR3@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, naissance et baptême d’Anne Marie Borr, 6 septembre 1750, premier acte à gauche · 9 NUM /298ED/GG3, vue 77
+1 NOTE https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/77
+0 @SHAR4@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, début de la liste des paroissiens de 1753, à droite · 9 NUM /298ED/GG3, vue 101
+1 NOTE https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/101
+0 @SHAR5@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, liste de 1753, Borr, Berviller et Meyer, page de droite, première colonne · 9 NUM /298ED/GG3, vue 102
+1 NOTE https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/102
+0 @SHAR6@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, décès de Marie Berviller le 12 février 1756 et inhumation le lendemain, en haut à droite · 9 NUM /298ED/GG3, vue 117
+1 NOTE https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/117
+0 @SHAR7@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, naissance et baptême de Marie Anne Borr, 31 octobre 1757, troisième acte à gauche · 9 NUM /298ED/GG3, vue 127
+1 NOTE https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/127
+0 @SHAR8@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, décès de Pierre Borr le 29 octobre 1759 et inhumation le lendemain, avant-dernier acte à droite · 9 NUM /298ED/GG3, vue 134
+1 NOTE https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/134
+0 @STE37@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Pierre Bor, 7 mars 1715, deuxième acte à droite · 9 NUM /670ED1E1, vue 33
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/33
+0 @SHAR9@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptême d’une fille de Jacques Berviller et d’Élisabeth Meyer, 22 avril 1721, en haut à droite · 9 NUM /298ED/GG1, vue 22
+1 NOTE https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/22
+0 @SHARG1@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Marie Berviller, relevé citant les livres des habitants de Hargarten et de Falck
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=berviller&oc=1&p=marie
 0 TRLR
