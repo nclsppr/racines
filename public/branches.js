@@ -1949,7 +1949,7 @@ dossiers.peintre={
  ]};
 
 dossiers.verriers={
- title:"Les verriers de la Forêt-Noire", subtitle:"Un cordonnier exilé, une nuit en prison et trois siècles de verre, de la Suisse à Forbach.",
+ title:"Les verriers de la Forêt-Noire", subtitle:"Un cordonnier exilé, un verrier en prison et deux siècles de verre, de la Suisse à Forbach.",
  ids:[392,784,785,1568,1569,3136,3137,3138,3139,6272,6273,6276,6277,12544,12545,12552,12553,25088,25089,25090,398,399],side:'mother',letters:[],
  paths:[["De la Suisse à la Forêt-Noire",[[0,"Hans, vers 1560"],[1,"L’apprentissage"],[2,"La tour de Soleure, 1622"],[3,"Samuel, vers 1611"],[4,"Joseph, Melchior et Martin"],[5,"Les Siegwart en 1723"]]],
   ["Verrerie-Sophie",[[6,"L’achat de 1759"],[7,"Les cendres, 1760 à 1762"],[8,"L’amende de 1763"],[9,"Le second mariage de Martin"],[10,"Eugène et le moulin"],[11,"Les Walter en Amérique, 1833"]]]],

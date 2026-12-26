@@ -6843,7 +6843,7 @@ Sources · [PRHF1](https://gw.geneanet.org/jplist?lang=fr&n=feibel&p=valentin) �
 
 ## [Les verriers de la Forêt-Noire](https://racines.pieper.fr/#verriers)
 
-Un cordonnier exilé, une nuit en prison et trois siècles de verre, de la Suisse à Forbach.
+Un cordonnier exilé, un verrier en prison et deux siècles de verre, de la Suisse à Forbach.
 
 ### Le cordonnier de la Schafmatt
 
