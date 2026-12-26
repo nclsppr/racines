@@ -27,6 +27,21 @@ function openReference(){
  const key=location.hash.slice(1);
  if(!key){activeSosa=root=selected=1;mode=0;return go(0)}
  if(key==='heritage')return go(6);
+ if(['heritage-valentin','heritage-lucien','heritage-trevisse'].includes(key)){
+   if(tab!==6)go(6);
+   A.close();
+   address(key);
+   const target=document.getElementById(key);
+   target.focus({preventScroll:true});
+   const align=()=>{if(location.hash==='#'+key&&target.isConnected)target.scrollIntoView({block:'start'})};
+   align();
+   Promise.all([document.fonts.ready,...Array.from(document.querySelectorAll('.heritage img'),image=>{
+     if(!(image.compareDocumentPosition(target)&Node.DOCUMENT_POSITION_FOLLOWING))return;
+     image.loading='eager';
+     return image.decode().catch(()=>{});
+   })]).then(align);
+   return;
+ }
  if(key==='atlas')return go(2);
  if(key==='film'){go(0);return film()}
  const person=/^personne-(\d+)$/.exec(key);if(person&&personBySosa.has(person[1]))return pick(personBySosa.get(person[1]),+person[1]);

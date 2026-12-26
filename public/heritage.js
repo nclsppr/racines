@@ -66,6 +66,7 @@ const heritageChapters=[
  ['1952','Le jour où Yvette est devenue la tante de sa camarade de classe','Merlebach, de l’école Sainte-Barbe au mariage',[[5,'mère de Gérard'],[4,'père de Gérard'],[901008,'nièce de Willy'],[901009,'neveu de Willy']]],
  ['1936','Deux pigeons et une cigogne','Merlebach et Freyming, de 1936 à 1939',[[10,'père présumé d’Yvette'],[6,'père de Chantal'],[13,'mère de Lucien'],[12,'père de Lucien']]],
  ['1962','Ce qu’on entend dans un tuyau','Puits Reumaux, les 10 et 11 avril 1962',[[6,'père de Chantal']]],
+ ['1759','Deux mots pour un peintre','De Saint-Avold à Ljubljana, de 1699 à 1759',[[960306,'frère présumé de Marie Marguerite'],[950021,'dit Trévisse, piste du côté de Lucien']]],
  ['1700','Et vous, vous diriez quel jour\u00a0?','Les mariages de l’arbre, de 1700 à 1999',[]],
  ['1979','Les quatre noms dans le livret','Freyming-Merlebach, 21 juillet 1979',[[2,'fils de Willy et d’Yvette'],[3,'fille de Lucien et de Liliane']]]
 ];
@@ -73,9 +74,9 @@ const heritagePerson=([id,role])=>{
  const p=kinName(id);
  return `<button data-${P[id]?'source':'relative'}="${id}">${P[id]?avatar(p):`<span class="avatar" aria-hidden="true">${initials(p)}</span>`}<span><b>${e(short(p))}</b><small>${e(role)}${dates(p)?' · '+e(dates(p)):''}</small></span></button>`;
 };
-const heritageHead=i=>{
+const heritageHead=(i,anchor)=>{
  const [,title,place,folk]=heritageChapters[i];
- return `<h2 tabindex="-1">${title}</h2><p class="h-place">${place}</p>${folk.length?`<div class="h-folk" role="group" aria-label="Les personnes de ce chapitre">${folk.map(heritagePerson).join('')}</div>`:''}`;
+ return `<h2 tabindex="-1"${anchor?` id="heritage-${anchor}"`:''}>${title}</h2><p class="h-place">${place}</p>${folk.length?`<div class="h-folk" role="group" aria-label="Les personnes de ce chapitre">${folk.map(heritagePerson).join('')}</div>`:''}`;
 };
 function heritagePage(){
  const unions=heritageWeddings(P);
@@ -88,6 +89,11 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Copier le lien</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
+ <div role="navigation" class="h-picks h-digital" aria-label="Trois histoires à découvrir">
+ <a href="#heritage-valentin"><span>1759</span>Deux mots pour le peintre de Saint-Avold ${ic('arrow')}</a>
+ <a href="#heritage-lucien"><span>1962</span>Vingt-six heures sous terre avec Lucien ${ic('arrow')}</a>
+ <a href="#heritage-trevisse"><span>1982</span>Le pinceau noir de Trévisse ${ic('arrow')}</a>
+ </div>
  </div>
  <figure class="h-shop">
  <div class="h-frame">${img('devanture','Sous deux stores, Willy pose les mains sur les hanches devant la vaisselle exposée sur le trottoir.','fetchpriority="high"')}</div>
@@ -97,7 +103,7 @@ function heritagePage(){
  </section>
 
  <div class="h-body">
- <div class="h-rail" role="navigation" aria-label="Les six chapitres"><ol>${heritageChapters.map(([year,title],i)=>`<li><button data-chapter="${i}"><b>${year}</b><span>${title}</span></button></li>`).join('')}</ol></div>
+ <div class="h-rail" role="navigation" aria-label="Les sept chapitres"><ol>${heritageChapters.map(([year,title],i)=>`<li><button data-chapter="${i}"><b>${year}</b><span>${title}</span></button></li>`).join('')}</ol></div>
  <div class="h-text">
  <section class="h-leaf" id="chapitre-0">
  ${heritageHead(0)}
@@ -143,7 +149,7 @@ function heritagePage(){
  </section>
 
  <section class="h-leaf h-mine" id="chapitre-3">
- ${heritageHead(3)}
+ ${heritageHead(3,'lucien')}
  <figure class="h-landscape">${img('mine','Deux silhouettes devant le chevalement de la mine dans la lumière du matin','loading="lazy"')}<figcaption>Illustration. Les silhouettes sont imaginaires.</figcaption></figure>
  <p>Le garçon de la page six est devenu mineur, comme son père. Le mardi 10 avril, vers midi, Lucien et son camarade René Pfeiffer entendent la roche craquer. Ils se réfugient au fond de la galerie.</p>
  <ol class="h-clock">
@@ -157,19 +163,40 @@ function heritagePage(){
  ${heritageProof('Le récit du sauvetage et la date de naissance','R1 R2 R4 LY3 LMP2 L9 LMP5')}
  </section>
 
- <section class="h-leaf" id="chapitre-4">
- ${heritageHead(4)}
+ <section class="h-leaf h-paint" id="chapitre-4">
+ ${heritageHead(4,'valentin')}
+ <figure class="h-altarpiece">
+ ${heritagePhoto(24,'Saint Valentin, une palme à la main, au-dessus d’un malade dont un homme âgé tient le poignet')}
+ <figcaption>Valentin Metzinger, <i>Saint Valentin</i>, vers 1733. Église de l’Annonciation, Ljubljana. ${heritageLink('MZ6','Wikimedia Commons')} · Domaine public.</figcaption>
+ </figure>
+ <p>En bas du tableau, un vieil homme serre le poignet d’un malade. Suivez son regard. Le saint à la palme s’appelle Valentin. Le peintre aussi.</p>
+ <p>À Saint-Avold, le dimanche de Pâques 1699, on baptise les jumeaux, Valentin et Jean-Philippe Metzinger. Leur père est boucher. À la Charrue, l’hôtel que tient la famille, on peut mettre cent chevaux à l’écurie.</p>
+ <p>Le fil qui mène à Willy passe peut-être par Marie Marguerite. Le généalogiste Philippe Pillet la donne pour sœur des jumeaux. Il reste à retrouver son baptême. Son mari, lui aussi, s’appelle Valentin.</p>
+ <p>En octobre 1721, le père et la mère des jumeaux meurent à six jours d’intervalle. Lors de la vente des biens, Valentin est absent. Où est-il passé&nbsp;?</p>
+ <p>Six ans plus tard, il refait surface dans un livre d’impôts de Ljubljana. Il y ouvre un atelier. Plus de 350 de ses huiles sont encore conservées en Slovénie et en Croatie.</p>
+ <p>Le 9 mars 1759, Valentin signe son ${heritagePassage('testamentvalentin','testament')}. Deux enfants de sa sœur Agnès héritent de lui, Jean et Marie Melling. Le 12 mars, le registre des décès de Saint-Nicolas lui donne un <i>n</i> à la place du <i>t</i>. Menzinger. Et ${heritageLink('MZ14','au bas de la page 204')}, à cheval sur deux lignes, ces deux mots.</p>
+ <blockquote lang="la">Pictor egregius<span lang="fr">Peintre éminent.</span></blockquote>
+ <p>Revenez deux feuillets en arrière. Exactement au même endroit, tout en bas à gauche, on lit ${heritagePassage('annamariamenzinger','Anna Maria Menzingerin')}. Probablement sa femme. Les deux inscriptions sont séparées de 150 jours.</p>
+ <h3 id="heritage-trevisse" tabindex="-1">Le pinceau noir de Trévisse</h3>
+ <p>Du côté de Lucien, une parenté encore à confirmer nous mène aux Schmitt de la vallée de l’Orne. Vers 1949, Charles peint son autoportrait à la peinture industrielle. Son fils Jean-Louis reçoit à Noël ses premiers tubes de peinture à l’huile. Vers quatorze ans, il peint le sien.</p>
+ <p>Son frère Christian se souvient que l’école gardait les dessins de Jean-Louis aux murs. La ${heritageLink('VSO22','notice d’un film de 1982')} raconte un geste de l’artiste adulte. Un dessin à la plume apparaît à l’écran. La main de Jean-Louis entre dans le cadre. Avec un gros pinceau, il recouvre de noir son propre dessin. Il signe ses œuvres ${heritagePassage('trevisse','Trévisse')}.</p>
+ ${heritageProof('Le tableau, les deux pages du registre et les Schmitt','MZ17 MZ6 MZ1 MZ2 MZ11 MZ4 MZ16 MZ14 MZ15 MZ18 VSO8 VSO9 VSO23 VSO22 VS99')}
+ </section>
+
+ <section class="h-leaf" id="chapitre-5">
+ ${heritageHead(5)}
  <p>Willy et Yvette se marient le mercredi 27 août 1952. Rose et Émile, les parents de Lucien, un mercredi d’août eux aussi, en 1928. Dans l’arbre de la famille, un autre jour revient beaucoup plus souvent.</p>
  <figure class="h-calendar"><div class="h-data">${heritageChart(unions)}</div>
  <figcaption>Une date complète par couple de l’arbre d’ascendance, en calendrier grégorien. Les ${unions.length} couples comprennent des filiations hypothétiques.<span class="h-digital"> Décochez la case pour écarter les couples dont au moins une fiche porte un avertissement de filiation ou de chronologie.</span></figcaption></figure>
  <p>De 1700 à 1799, on compte ${old[1]} mardis et seulement ${old[5]} samedis sur ${total(old)} mariages datés, toutes branches comprises. Au siècle suivant, on compte encore ${middle[1]} mardis sur ${total(middle)} dates. Et les vendredis&nbsp;?</p>
  <p>On en compte ${all[4]} parmi les ${unions.length} couples des trois siècles. Deux appartiennent à une mère et à sa fille. À Merlebach, le vendredi 18 octobre 1872, Marie Dor épouse Pierre Muller. Leur fille Marguerite se marie avec Auguste Pieper à Sarreguemines le vendredi 8 février 1901, d’après le tableau de famille. Ce sont les parents de Willy.</p>
  <p>Il y a même deux noces le mardi 12 février 1737. À Volmunster, le registre donne Nicolas Persem et Odile Klein. À Béning, des arbres de famille proposent cette même date pour Nicolas Muller et Anne Élisabeth Mohr. Si la seconde date se confirme, les deux Nicolas auront un autre point commun. Chacun a une fille prénommée Anne Élisabeth.</p>
- ${heritageProof('Les jours de noce et les deux Nicolas','MD2 MD3 D BR3 B LY1 LY2 VH6 BG9 BG10 BG11 BG12')}
+ <p>En épousant Guillaume Breyer, Marie Kupper, la mère présumée d’Yvette, avait perdu la nationalité française. Le 5 janvier 1927, elle la retrouve le jour même où Guillaume l’obtient. En marge des ${heritagePassage('decrets','deux décrets')}, cherchez le même numéro, 15270 X 26.</p>
+ ${heritageProof('Les jours de noce, les deux Nicolas et les décrets de 1927','JBV3 JBV4 JBV1 JBV2 BR4 BR5 MD2 MD3 D BR3 B LY1 LY2 VH6 BG9 BG10 BG11 BG12')}
  </section>
 
- <section class="h-leaf h-last" id="chapitre-5">
- ${heritageHead(5)}
+ <section class="h-leaf h-last" id="chapitre-6">
+ ${heritageHead(6)}
  <p>Gérard et Chantal, eux, ont choisi le samedi. À 16&nbsp;h&nbsp;15, toutes ces histoires tiennent dans les deux pages ouvertes d’un livret de famille.</p>
  <div class="h-register"><div><b>Les parents de Gérard</b>Frédéric Guillaume Nicolas Pieper<br>Marguerite Yvette Breyer</div><div><b>Les parents de Chantal</b>Lucien Armand Leydinger<br>Liliane Marguerite Crouvoisier</div></div>
  <p>Relisez les prénoms. Marguerite, c’est le premier d’Yvette et le deuxième de Liliane. Guillaume se cache au milieu de ceux de Willy. Son troisième prénom, Nicolas, est devenu le premier de l’aîné des enfants de Gérard et Chantal.</p>
@@ -186,7 +213,7 @@ function heritagePage(){
 function heritageAction(button){
  const d=button.dataset;
  if('heritageCopy' in d){
-  const url=siteUrl+'#heritage',status=$('#h-status');
+  const url=siteUrl+(location.hash.startsWith('#heritage-')?location.hash:'#heritage'),status=$('#h-status');
   const manual=()=>{status.innerHTML=`<a href="${e(url)}">${e(url)}</a>`};
   if(navigator.clipboard?.writeText)navigator.clipboard.writeText(url).then(()=>{status.textContent='Lien copié.'},manual);
   else manual();

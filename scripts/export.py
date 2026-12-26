@@ -406,7 +406,7 @@ other_children = [
     (940020,10,'Johann','BREYER','M','13 JUN 1887','Wadgassen (Sarre)','KG7 KG8 KG14',True,'Le premier Johann meurt en août 1887. Un second enfant reçoit le même prénom en 1888.'),
     (940021,10,'Johann','BREYER','M','6 APR 1888','Wadgassen (Sarre)','KG7 KG8 KG15',True,'Second Johann dans la notice n° 4596. La naissance de Karl Johann à Falck en 1903 est distincte.'),
     (940001,10,'Karl Johann','BREYER','M','13 JUN 1903','Falck','BR29 BR30',False,'Déclaré le 19 juin. Le père Christian, mineur, signe.'),
-    (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','MGS0 MGS2 MGS6 NL1 BR44 BR45 FI29 LB1 LB2',False,'Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen. Christian, 48 ans, mineur, signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.'),
+    (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','MGS0 MGS2 MGS6 NL1 MGS15 MGS10 BR44 BR45 FI29 LB1 LB2',False,'Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen, volume 33, vue 127. La cité comptait 24 logements. La correspondance du n° 183 avec la numérotation ultérieure reste inconnue. Christian, 48 ans, mineur, signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.'),
     (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','BR37 LB1 FI24 BR41 BR42 FI31 BRR8 BRR9 BRR20 BRR22 BRR23 BREI2000 BR7',True,'Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer.'),
     (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24 BR31 BRR3 BRR10 BRR11 BRR15 BRP13 BRP14',True,'Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. En 1937 et 1939, il figure parmi les assesseurs du comité. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer.'),
     (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','BR38 LB1 FI24 MID1 BR31 BRR4 BRR5 BRR16 BRR17 BR7 BREI1994',True,'Naissance n° 115 dans la table de Freyming. Les deux mariages avec Elfriede Hildegarde Schmitt puis Alphonsine Françoise Martine ressortent avec le nom Trunzler pour sa mère. La filiation reste à contrôler dans les actes.'),
@@ -569,15 +569,15 @@ for n in sorted(ppl):
         event('BAPM','9 SEP 1897','Hamborn (Allemagne)',['DU4'])
         text_line(2,'NOTE','RBO 193, p. 403, n° 544. Wilhelm, fils de Christian Breyer et de Josephine Sabine Trunzler. Domicile des parents à Fahrn.')
         occupation('Mineur',['JBV2','AN1','AN5'],'5 JAN 1927','Merlebach')
-        event('NATU','5 JAN 1927',refs=['JBV1','JBV2','JBV5','AN1','AN3','AN5'])
-        text_line(2,'NOTE','Décret BB/34/458, document 11. Dossier 15270 X 26, BB/11/9444.')
+        event('NATU','5 JAN 1927',refs=['JBV1','JBV2','JBV5','JBV7','AN1','AN3','AN5'])
+        text_line(2,'NOTE','Décret BB/34/458, document 11, f. 23. Dossier 15270 X 26, BB/11/9444. Remise de 17/20 des droits du sceau.')
         raw('1 FAMS @F920001@')
     if n==11:
         raw('1 EVEN')
         raw('2 TYPE Réintégration dans la nationalité française')
         raw('2 DATE 5 JAN 1927')
-        cite(['JBV3','JBV4','JBV6','AN2','AN4','AN6'],2)
-        text_line(2,'NOTE','Décret BB/34/458, document 8. Dossier 15270 X 26, BB/11/9444.')
+        cite(['JBV3','JBV4','JBV6','JBV7','AN2','AN4','AN6'],2)
+        text_line(2,'NOTE','Décret BB/34/458, document 8, f. 13. Dossier 15270 X 26, BB/11/9444. Remise totale des droits du sceau.')
     if n==6:
         association(930004,'Sœur possible',['MH10','LY51','LY9'])
         association(930006,'Sœur possible',['MH10','T1','LY6'])
@@ -1152,6 +1152,8 @@ relative_death_refs.update({
     970104:['BE38'],970106:['BE39'],970107:['BE39'],970108:['BE40'],970113:['BE42'],
     970155:['BEN29'],970156:['BEN32'],
 })
+relative_birth_refs[960306]=['MZ1','MZ16']
+relative_death_refs[960306]=['MZ14']
 relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
@@ -1209,6 +1211,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',965700:'YKM36',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,relative_birth_refs.get(i,refs))
     if death:event('DEAT',*death,relative_death_refs.get(i,refs))
+    if i==960306:
+        text_line(2,'NOTE','Ljubljana Saint-Nicolas, 01212, vue 104, p. 204. Valentinus Menzinger, pictor egregius.')
+        event('WILL','9 MAR 1759',refs=['MZ16'])
+        text_line(2,'NOTE','Selon Izidor Cankar, les héritiers sont Jean et Marie Melling, enfants de sa sœur Agnès.')
     if i==960364:text_line(2,'NOTE','Mort à 20 h. Acte n° 9 du 15 avril 1890.')
     if i==960369:text_line(2,'NOTE','Morte à 18 h. Acte n° 35 du 12 décembre 1890.')
     if i==968006:
@@ -1396,8 +1402,9 @@ assert aschild[49]==49
 for i,g,s,sex,birth,death,job,source,note in vallee.people:
     refs=source.split()
     person(950000+i,g,s,sex,private=i in (20,22,23,24,26,28))
-    if birth:event('BIRT',*birth,refs)
-    if death:event('DEAT',*death,refs)
+    life_refs=[r for r in refs if r not in ('VSO22','VSO23')]
+    if birth:event('BIRT',*birth,life_refs)
+    if death:event('DEAT',*death,life_refs)
     if job:occupation(job,refs)
     if i in (1,8):
         raw('1 FAMC @F49@')

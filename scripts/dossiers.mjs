@@ -32,7 +32,12 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(!article.includes('undefined'));
     // The story is written for every reader, and its chapters keep their place in the list.
     assert(!/votre (grand|fratrie)|Nico,|Maga\\b/.test(article),'La chronique s’adresse à tous les lecteurs');
-    for(let i=0;i<6;i++)assert(article.includes('id="chapitre-'+i+'"')&&article.includes('data-chapter="'+i+'"'),'chapitre '+i);
+    for(let i=0;i<heritageChapters.length;i++)assert(article.includes('id="chapitre-'+i+'"')&&article.includes('data-chapter="'+i+'"'),'chapitre '+i);
+    for(const key of ['valentin','trevisse','lucien']){
+      assert(article.includes('href="#heritage-'+key+'"'));
+      assert(article.includes('id="heritage-'+key+'"'));
+    }
+    assert(article.includes(S.MZ14.url)&&article.includes(S.VSO22.url));
     assert(!article.includes('mail.google'));
     assert(article.includes(S.PPM18.url)&&article.includes(S.LMP20.url));
     for(const [,book,i] of article.matchAll(/data-dossier="(\\w+)" data-section="(\\d+)"/g))
@@ -44,6 +49,11 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
 const {people,sources,letters}=data;
 // Distinguish the record, a later identification and the repository guide.
 for(const [alias,keys] of Object.entries({
+  pictor:['MZ14','MZ16','MZ1'],annamariamenzinger:['MZ14','MZ15','MZ16','MZ18'],
+  testamentvalentin:['MZ16','MZ2'],trevisse:['VSO9','VSO22','VSO23'],metzinger:['MZ17','MZ6'],
+  decrets:['JBV2','JBV3','JBV4','JBV7'],pompesmorgenster:['MGS10','MGS22','MGS23','MGS24'],
+  foyerheerlen:['MGS0','MGS20','MGS21'],charlesdonnelay:['DNE1','DNE2'],
+  pauloucharles:['DNE4','DNE5','CIN1977','CIN1982','CIN2022','DNE6'],
   apprentiferblantier:['PPM1','PPM18','PPM19'],assesseur:['PPM25','PPM27'],
   cinemakraemer:['PPM20','PPM23'],toitsmerlebach:['PPM29'],
   medaillerose:['LMP20','LMP21','LMP10'],treizeminutes:['BMP21'],
