@@ -743,6 +743,28 @@ for(scope of Object.keys(filters)){
 scope='kin';
 assert(datesInScope().every(a=>relatives[a.p.id]));
 assert(chrono().includes('data-relative="930022"'));
+assert.equal(sortD('1er mai 2025'),20250501);
+for(const [group,route] of Object.entries(timeScopes)){
+ assert(readTimeKey(route));
+ assert.equal(scope,group);
+ assert.equal(timeKey(),route);
+}
+assert(!readTimeKey('chronoinconnue'));
+assert(readTimeKey('chronolucien?periode=1600&type=Bapt%C3%AAme&q=mariaposching'));
+assert.deepEqual(datesInScope().map(a=>a.p.id),[960445,960444,3098,960443]);
+assert.equal(timeKey(),'chronolucien?periode=1600&type=Bapt%C3%AAme&q=mariaposching');
+assert(chrono().includes('data-century="16" aria-pressed="true"'));
+assert(readTimeKey('chrono?q=leydinger+1962'));
+assert.equal(datesInScope().filter(a=>a.story).length,2);
+assert(readTimeKey('chrono?q=Willy+Pieper'));
+assert(datesInScope().some(a=>a.p.id===4));
+assert(readTimeKey('chrono?q=kaiser+sagstetter+1642'));
+assert(datesInScope().some(a=>a.type==='Mariage'&&a.p.id===6168));
+assert(readTimeKey('chrono?periode=123&type=Inconnu&q=introuvablexyz'));
+assert.equal(kind,'');assert.equal(century,0);
+assert(chrono().includes('Aucun événement trouvé'));
+assert(readTimeKey('chrono'));
+assert.equal(datesInScope().length,entries.length);
 scope='lucien';
 assert(datesInScope().some(a=>a.p.id===49));
 assert(!datesInScope().some(a=>a.p.id===5));
@@ -788,4 +810,4 @@ assert.equal(entries.filter(a=>a.dossier==='livret').length,11);
 familyTab=0;
 assert(!familyPage().includes('undefined'));
 kinList.length`;
-console.log(runInNewContext(script+'\nfunction address(){}\n'+check,{document,assert,innerWidth:1000}),'fiches de proches vérifiées.');
+console.log(runInNewContext(script+'\nfunction address(){}\n'+check,{document,assert,innerWidth:1000,URLSearchParams}),'fiches de proches vérifiées.');

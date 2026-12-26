@@ -63,6 +63,18 @@ document.addEventListener('click',ev=>{
    return;
  }
  if(d.nav){go(+d.nav);if(!+d.nav)toTree();return}
+ if('century' in d){
+  century=century===+d.century?0:+d.century;
+  refreshTime();
+  $('[data-century="'+d.century+'"]').focus({preventScroll:true});
+  return;
+ }
+ if('timeClear' in d){
+  readTimeKey('chrono');
+  refreshTime();
+  $('#time-query').focus({preventScroll:true});
+  return;
+ }
  if(d.depth)return sky3.dive(+d.depth);
  if(d.jump!==undefined){
    const key=A.dataset.dossier;
@@ -162,6 +174,25 @@ document.addEventListener('click',ev=>{
  const twin=key&&[...$$('button'+key)].find(x=>x.offsetParent);
  if(twin)twin.focus({preventScroll:true});else{const page=$(tab?'#page':'#workspace');page.tabIndex=-1;page.focus({preventScroll:true})}
 });
+let timeDelay;
+function refreshTime(){
+ clearTimeout(timeDelay);
+ if(tab!==3||A.open)return;
+ $('#scope').value=scope;
+ $('#when').value=century;
+ $('#etype').value=kind;
+ if($('#time-query').value!==timeQuery)$('#time-query').value=timeQuery;
+ $('#time-results').innerHTML=timeResults();
+ // A filter edits the current page. Back from a person or story restores it in one step.
+ shown=timeKey();
+ try{history.replaceState(history.state,'','#'+shown);routed=location.hash}catch{}
+}
+document.addEventListener('input',ev=>{
+ if(ev.target.id!=='time-query')return;
+ timeQuery=ev.target.value;
+ clearTimeout(timeDelay);
+ timeDelay=setTimeout(refreshTime,150);
+});
 document.addEventListener('change',ev=>{
  let {id,value,checked}=ev.target;
  if(id==='gens'){remember();if(mode)spaceDepth=+value;else depth=+value;if(mode&&pathFor(selected).length>+value)activeSosa=selected=root;fit(false);renderTree()}
@@ -177,7 +208,7 @@ document.addEventListener('change',ev=>{
  if(id==='town'){town=value;tx=ty=0;mapScale=1;drawMap();$('#towns').scrollTop=0}
  if(['when','etype','scope'].includes(id)){
   if(id==='when')century=+value;else if(id==='etype')kind=value;else scope=value;
-  $('#page').innerHTML=chrono();$('#'+id).focus({preventScroll:true});
+  refreshTime();
  }
 });
 document.addEventListener('input',ev=>{if(ev.target.id==='evac-query')$('#evac-results').innerHTML=evacResults(ev.target.value);if(ev.target.id==='kin-query')$('#kin-results').innerHTML=relativeResults(ev.target.value);if(ev.target.id==='filter')$$('#sources .ref').forEach(r=>r.hidden=!fold(r.textContent).includes(fold(ev.target.value)))});

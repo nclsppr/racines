@@ -150,17 +150,28 @@ entries.push(
  {p:P[6],dt:'11 avril 1962',type:'Sauvetage',loc:'Puits Reumaux, Merlebach',story:true}
 );
 const months='janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split(' ');
-function sortD(d){return Number(yr(d))*10000+(months.findIndex(t=>d.includes(t))+1)*100+(Number(d.match(/^(\d{1,2})\b/)?.[1])||0)}
-let century=0,kind='',scope='all';
+function sortD(d){return Number(yr(d))*10000+(months.findIndex(t=>d.includes(t))+1)*100+(Number(d.match(/^(\d{1,2})(?:er)?\b/)?.[1])||0)}
+let century=0,kind='',scope='all',timeQuery='';
 const filters={all:'Toute la famille',line:'Ascendance',kin:'Les proches',willy:'Autour de Willy',yvette:'Autour d’Yvette',lucien:'Autour de Lucien',liliane:'Autour de Liliane'};
 const firstAncestor=p=>P[p.id]?p.id:familyTrail.get(p.id).anchor;
 const pendingLink=p=>P[p.id]?uncertain(p):familyTrail.get(p.id).possible;
 const inGroup=p=>scope==='all'||(scope==='line'?!!P[p.id]:scope==='kin'?!P[p.id]:
  paths[firstAncestor(p)].some(r=>r.includes(({willy:4,yvette:5,lucien:6,liliane:7})[scope])));
-function datesInScope(){
- return entries.filter(a=>(!kind||a.type===kind)&&(!century||Math.floor(+yr(a.dt)/100)===century)
+const eventIndex=new WeakMap();
+function eventText(a){
+ if(!eventIndex.has(a)){
+  const names=[a.p,a.other].filter(Boolean).map(p=>p.id===4||p.id===5?nameWords(p).name+' '+short(p):nameWords(p).name);
+  eventIndex.set(a,fold([...names,a.dt,a.loc,a.type].join(' ')));
+ }
+ return eventIndex.get(a);
+}
+const eventCentury=a=>Math.floor(+yr(a.dt)/100);
+function datesInScope(period=century){
+ const terms=fold(timeQuery).split(/\s+/).filter(Boolean);
+ return entries.filter(a=>(!kind||a.type===kind)&&(!period||eventCentury(a)===period)
   &&(inGroup(a.p)||(a.other&&inGroup(a.other)))
-  &&(pistes||!(pendingLink(a.p)||a.other&&pendingLink(a.other))));
+  &&(pistes||!(pendingLink(a.p)||a.other&&pendingLink(a.other)))
+  &&terms.every(t=>eventText(a).includes(t)));
 }
 function eventButton(a){
  const action=a.story?'data-act="story"':a.dossier?`data-dossier="${a.dossier}" ${a.section===undefined?'':'data-section="'+a.section+'"'}`:
@@ -188,22 +199,60 @@ function comingBlock(){
  return `<h2 class="coming">Bientôt dans la famille</h2><div class="timeline soon">${list.map(a=>eventButton({...a,dt:(a.wait?a.wait===1?'Demain':'Dans '+a.wait+' jours':'Aujourd’hui'),loc:[a.dt,a.years+' ans',a.loc].filter(Boolean).join(' · ')})).join('')}</div>`;
 }
 function decades(list){
- if(!list.length)return '<p class="mt">Aucun événement pour ces filtres.</p>';
  const groups=new Map();
  for(const a of list){const d=Math.floor(+yr(a.dt)/10)*10;if(!groups.has(d))groups.set(d,[]);groups.get(d).push(a)}
- return `<div class="timeline">${[...groups].map(([d,rows])=>`<section><h2>${d}</h2><div>${rows.map(eventButton).join('')}</div></section>`).join('')}</div>`;
+ return `<div class="timeline">${[...groups].map(([d,rows])=>`<section><h2>${d}</h2><div style="--estimate:${rows.length*69}px">${rows.map(eventButton).join('')}</div></section>`).join('')}</div>`;
+}
+const timeScopes={all:'chrono',line:'chronoascendance',kin:'chronoproches',willy:'chronowilly',yvette:'chronoyvette',lucien:'chronolucien',liliane:'chronoliliane'};
+function timeKey(){
+ const params=new URLSearchParams();
+ if(century)params.set('periode',century*100);
+ if(kind)params.set('type',kind);
+ if(timeQuery.trim())params.set('q',timeQuery.trim());
+ const query=params.toString();
+ return timeScopes[scope]+(query?'?'+query:'');
+}
+function readTimeKey(key){
+ const [route,query]=key.split('?');
+ const group=Object.keys(timeScopes).find(k=>timeScopes[k]===route);
+ if(!group)return false;
+ const params=new URLSearchParams(query),period=Number(params.get('periode'))/100,type=params.get('type');
+ scope=group;
+ century=entries.some(a=>eventCentury(a)===period)?period:0;
+ kind=entries.some(a=>a.type===type)?type:'';
+ timeQuery=params.get('q')||'';
+ return true;
+}
+function timeResults(){
+ // Keep the other periods available when the reader narrows the list to a century.
+ const all=datesInScope(0),list=century?all.filter(a=>eventCentury(a)===century):all;
+ const totals=new Map(entries.map(a=>[eventCentury(a),0]));
+ for(const a of all)totals.set(eventCentury(a),totals.get(eventCentury(a))+1);
+ const max=Math.max(1,...totals.values());
+ const count=n=>thousands(n)+' événement'+(n>1?'s':'');
+ const bars=[...totals].map(([n,num])=>{
+  const label=n+'00 – '+n+'99 · '+count(num);
+  return `<button data-century="${n}" aria-pressed="${n===century}" title="${label}" aria-label="${label}" ${num||n===century?'':'disabled'}>
+   <span>${thousands(num)}</span><i style="--height:${num?Math.max(2,Math.round(52*num/max)):0}px"></i><b>${n}00</b></button>`;
+ }).join('');
+ const filtered=century||kind||timeQuery||scope!=='all';
+ return `<div class="time-overview" role="group" aria-label="Événements par période de cent ans">${bars}</div>
+ <div class="line time-summary"><span role="status">${count(list.length)}${century?' de '+century+'00 à '+century+'99':''}</span>
+ ${filtered?'<button class="under" data-time-clear>Effacer les filtres</button>':''}</div>
+ ${list.length?decades(list):'<p class="mt">Aucun événement trouvé. Essaie un autre nom ou élargis la période.</p>'}`;
 }
 function chrono(){
- const list=datesInScope();
  const control=(id,title,options,sel)=>`<label class="sel"><select id="${id}" aria-label="${title}">${options.map(([k,v])=>`<option value="${e(k)}" ${k===sel?'selected':''}>${e(v)}</option>`).join('')}</select><i>${ic('down')}</i></label>`;
- const times=[...new Set(entries.map(a=>Math.floor(+yr(a.dt)/100)))].map(n=>[n,n+'00 – '+n+'99']);
+ const times=[...new Set(entries.map(eventCentury))].map(n=>[n,n+'00 – '+n+'99']);
  const types=[...new Set(entries.map(a=>a.type))].sort((a,b)=>a.localeCompare(b,'fr'));
- return `<div class="row timefilters">
+ return `<div class="timefilters">
+  <label class="find">${ic('search')}<input type="search" id="time-query" aria-label="Rechercher dans la chronologie" placeholder="Nom, lieu ou année" autocomplete="off" value="${e(timeQuery)}"></label>
   ${control('scope','Branche familiale',Object.entries(filters),scope)}
   ${control('when','Période',[[0,'Toutes les années'],...times],century)}
   ${control('etype','Type d’événement',[['','Tous les événements'],...types.map(t=>[t,t])],kind)}
-  <small role="status">${list.length} événement${list.length>1?'s':''}</small></div>
-  <p class="sm mt">Chaque date ouvre une fiche ou un récit. « Vers », « avant » et « après » indiquent une date approximative ou une limite. L’année sert alors de repère.</p>${decades(list)}`;
+ </div>
+ <p class="sm mt">Choisir une barre pour filtrer par période de cent ans. Les dates approximatives gardent l’année indiquée.</p>
+ <div id="time-results">${timeResults()}</div>`;
 }
 const towns={};
 const townName=name=>name.split(/ \(|, /)[0].replace(/^Saarlouis$/,'Sarrelouis');

@@ -1,7 +1,7 @@
 // Every page, person and window has an address, so the back button and shared links work.
 // Calls made during one action are merged into a single history entry.
 let shown='',routing=false,queued=null,routed=location.hash;
-const pageKey=()=>[personKey(selected),['familles','dossiers','proches'][familyTab],'atlas','chrono',['album','metiers','photos'][album],['demarches','sources','incertitudes'][archive],'heritage','lucien'][tab]||'';
+const pageKey=()=>[personKey(selected),['familles','dossiers','proches'][familyTab],'atlas',tab===3?timeKey():'',['album','metiers','photos'][album],['demarches','sources','incertitudes'][archive],'heritage','lucien'][tab]||'';
 function address(key,dialog=false){
  if(!dialog)shown=key;
  if(routing)return;
@@ -50,9 +50,7 @@ function openReference(){
  if(key==='familles'){familyTab=0;return go(1)}
  if(key==='album'){album=0;return go(4)}
  if(key==='incertitudes'){archive=2;return go(5)}
- if(['chrono','chronoyvette','chronolucien','chronowilly','chronoliliane','chronoproches'].includes(key)){
-  scope=key==='chronoproches'?'kin':key.slice(6)||'all';century=0;kind='';return go(3);
- }
+ if(key.startsWith('chrono')&&readTimeKey(key))return go(3);
  if(key==='proches'||(/^proche-\d+$/.test(key)&&Object.hasOwn(relatives,key.slice(7)))){
    familyTab=2;go(1);
    if(key!=='proches')relativePage(+key.slice(7));

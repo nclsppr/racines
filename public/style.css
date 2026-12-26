@@ -290,7 +290,22 @@ video.film{display:block;width:100%;aspect-ratio:16/9;max-height:calc(100vh - 13
 .wall button:hover img{filter:brightness(1.12)}
 .wall b{display:block;font:600 20px/1.1 var(--big)}
 .wall small{display:block}
+.timefilters{display:grid;grid-template-columns:minmax(205px,1fr) repeat(3,auto);gap:10px}
+.timefilters .find{height:42px}
+.timefilters .find input{width:100%}
+.time-overview{display:flex;align-items:end;gap:clamp(3px,.6vw,12px);margin-top:12px}
+.time-overview button{display:grid;grid-template-columns:minmax(0,1fr);justify-items:stretch;flex:1;grid-template-rows:1fr auto auto;align-content:end;align-items:end;gap:3px;height:110px;min-width:0;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.time-overview button:disabled{opacity:.68}
+.time-overview b{font:600 clamp(16px,1.65vw,24px)/1.2 var(--big);color:var(--ink);border-top:1px solid var(--line);padding-top:5px}
+.time-overview i{height:var(--height);background:#608db7;border-radius:2px 2px 0 0}
+.time-overview button:is(:hover,[aria-pressed=true]):enabled{color:var(--accent)}
+.time-overview button:is(:hover,[aria-pressed=true]):enabled b{color:inherit;border-color:currentColor}
+.time-overview button:is(:hover,[aria-pressed=true]):enabled i{background:currentColor}
+.time-summary{min-height:44px;margin-top:8px;font-weight:500;gap:10px}
+.time-summary button{min-height:40px}
 .timeline{margin-top:30px}
+#time-results .timeline{margin-top:0}
+@media screen{#time-results .timeline section>div{content-visibility:auto;contain-intrinsic-block-size:auto var(--estimate);overflow-clip-margin:6px}}
 .timeline section{display:grid;grid-template-columns:clamp(130px,20vw,330px) 1fr;border-top:1px solid var(--line)}
 .timeline h2{position:sticky;top:0;align-self:start;font-size:clamp(56px,8.4vw,136px);line-height:.9;padding:16px 0;color:#5f86ab;letter-spacing:-.02em}
 .timeline section:hover h2{color:var(--accent)}
@@ -661,9 +676,16 @@ body.expanded #profile{overflow:auto}
 #map [data-town]:focus-visible circle{stroke:var(--ink);stroke-width:3px}
 .atlas aside,.timefilters .sel,.timeline button>span{min-width:0}
 .timeline button>span{overflow-wrap:anywhere}
+@media(max-width:860px){
+ .timefilters{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .timefilters .find{grid-column:1/-1}
+}
 @media(max-width:640px){
- .timefilters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
- .timefilters .sel:first-child,.timefilters small{grid-column:1/-1}
+ .timefilters{grid-template-columns:1fr 1fr}
+ .timefilters .sel:nth-child(2){grid-column:1/-1}
+ .time-overview button{font-size:12px;height:104px}
+ .timefilters+.sm{margin-top:12px}
+ .time-summary{font-size:14px}
  .timefilters select{padding:0 24px 0 8px;font-size:13px;text-overflow:ellipsis}
  .timefilters .sel i{right:6px}
 }
