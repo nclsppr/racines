@@ -32,6 +32,7 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     fratriespath:'BWJ12', josephhaigerach:'HSF3', kreszentiaspath:'HSF1', jakobinaspath:'HSF5', bansnordrach:'HSF8', franziskawussler:'HSF10', benediktnordrach:'HSF12', ameriquespath:'HSF16', emilemineur:'MND1', questionnaire1926:'ELC13', domicile1918:'ELC7', livresainte:'ELC1', successionjean:'LY26',
     jacquesanne:'MLE1', quatreenfantsmoyeuvre:'MLE2', edouardmoyeuvre:'MLE7', montreedmond:'MLE8', citesaintrobert:'MLE10', irenejeannine:'MLE27', albertjacques:'MLE14', marcellereifer:'MLE16',
     autreswussler:'BAW2', karolinawussler:'KWA1', marrainekarolina:'KWA3', deuxgepp:'KWA5', cousinsgepp:'KWA8', gregorgepp:'KWA16', franziska1830:'KWA18', johannesmittelbach:'KWA19', hewener1927:'HWM2', enfantshewener:'HWM9', deuxfamilles1930:'HWM5', piqueurmank:'HWM7',
+    euphrosina1847:'WAI1', lorenz1851:'WAI6', franziska1854:'WAI14', georg1855:'WAI12', wilhelmettheresia:'WAI16', theresiaohlsbach:'WAI18', janvier1837:'SWN17', georgarmbruster:'WAI28', catharinamittelbach:'WAI31', magdalenazapf:'AWZ31',
     reconnaissancemohr:'MMX1',photosleinenbach:'MMX20',ecoleerich:'EMV1',dossierthollet:'EMV5',evacuationmines:'EMV6'})){
   const [key,i]=passagesDirects[alias];
   assert(dossiers[key].sections[i][2].includes(ref),alias);

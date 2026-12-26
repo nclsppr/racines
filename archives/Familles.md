@@ -4796,7 +4796,7 @@ Sources · [AWZ3](https://www.landesarchiv-bw.de/plink/?f=5-482249-34) · [AWZ7]
 
 ### Un autre fils de Josef Zapf et de Katharina Kranz
 
-Le 17 mars 1827, à Berghaupten, un Josef Zapf meurt à neuf heures du matin. Le curé l’inscrit sous le n° 12 comme fils du journalier Josef Zapf et de Katharina Kranz. Ces mêmes prénoms et noms figurent dans les baptêmes de Bernardus en 1810 et de Magdalena en 1815. Le nom de la mère au mariage de Maria Anna en 1832 s’éclaire à la lumière de ces trois actes.
+Le 17 mars 1827, à Berghaupten, un Josef Zapf meurt à neuf heures du matin. L’âge inscrit semble être 26 ans. Son inhumation a lieu le 19 mars à la même heure. Le curé l’inscrit sous le n° 12 comme fils du journalier Josef Zapf et de Katharina Kranz. Ces mêmes prénoms et noms figurent dans les baptêmes de Bernardus en 1810 et de Magdalena en 1815. Le nom de la mère au mariage de Maria Anna en 1832 s’éclaire à la lumière de ces trois actes.
 
 Sources · [AWZ23](https://www.landesarchiv-bw.de/plink/?f=5-482248-85) · [AWZ24](https://www.landesarchiv-bw.de/plink/?f=5-482248-86) · [AWZ13](https://www.landesarchiv-bw.de/plink/?f=5-482245-43) · [AWZ14](https://www.landesarchiv-bw.de/plink/?f=5-482246-15) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48)
 
@@ -4896,11 +4896,11 @@ Le 13 août 1827 à Gengenbach, Johann Paul Braun, 23 ans, épouse Magdalena Wü
 
 Sources · [AWZ37](https://www.landesarchiv-bw.de/plink/?f=5-482258-206) · [AWZ38](https://www.landesarchiv-bw.de/plink/?f=5-482258-209) · [AWZ39](https://www.landesarchiv-bw.de/plink/?f=5-482258-211) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BGE22](https://www.landesarchiv-bw.de/plink/?f=5-482259-259)
 
-### Trois baptêmes avec le même parrain
+### Quatre baptêmes avec le même parrain
 
-Le 6 septembre 1813, Benedikt Wüßler, cultivateur à Schwärzenbach, est le parrain de Theres Armbruster. L’année suivante, le 8 septembre, il accompagne Magnus au baptême. Le 13 août 1815, c’est au tour de Bernhard. Tous trois sont les enfants d’Andreas Armbruster et de Magdalena Brüderle. Ce foyer est distinct de celui de Johannes Armbruster et de Christina Boschert, les parents de la jeune femme qu’Andreas Wüßler épousera en 1831.
+Le 6 septembre 1813, Benedikt Wüßler, cultivateur à Schwärzenbach, est le parrain de Theres Armbruster. L’année suivante, le 8 septembre, il accompagne Magnus au baptême. Le 13 août 1815, c’est au tour de Bernhard. Le 31 août 1816, une quatrième enfant, Rosina, naît à six heures du matin. Benedikt vient encore de Schwärzenbach pour être son parrain. Le père des enfants, Andreas Armbruster, est cultivateur à Haigerach. Leur mère s’appelle Magdalena Brüderle. Ce foyer est distinct de celui de Johannes Armbruster et de Christina Boschert, les parents de la jeune femme qu’Andreas Wüßler épousera en 1831.
 
-Sources · [AWZ40](https://www.landesarchiv-bw.de/plink/?f=5-482256-124) · [SWN20](https://www.landesarchiv-bw.de/plink/?f=5-482261-406) · [AWZ41](https://www.landesarchiv-bw.de/plink/?f=5-482256-148) · [AWZ42](https://www.landesarchiv-bw.de/plink/?f=5-482256-168) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BGE22](https://www.landesarchiv-bw.de/plink/?f=5-482259-259)
+Sources · [WAI26](https://www.landesarchiv-bw.de/plink/?f=5-482256-202) · [WAI27](https://www.landesarchiv-bw.de/plink/?f=5-482256-208) · [AWZ40](https://www.landesarchiv-bw.de/plink/?f=5-482256-124) · [SWN20](https://www.landesarchiv-bw.de/plink/?f=5-482261-406) · [AWZ41](https://www.landesarchiv-bw.de/plink/?f=5-482256-148) · [AWZ42](https://www.landesarchiv-bw.de/plink/?f=5-482256-168) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [BGE22](https://www.landesarchiv-bw.de/plink/?f=5-482259-259)
 
 ### Deux A. Maria Armbruster de Mittelbach
 
@@ -5010,11 +5010,11 @@ Dans un dossier ouvert en 1817, Michael Späth, de Haigerach, demande à pouvoir
 
 Sources · [GSU12](https://www2.landesarchiv-bw.de/ofs21/olf/struktur.php?bestand=7468&sprungId=1158023) · [GSU6](https://www.landesarchiv-bw.de/plink/?f=4-4274009-2) · [BWJ12](https://www.landesarchiv-bw.de/plink/?f=5-482258-213) · [RWG25](https://www.landesarchiv-bw.de/plink/?f=5-482260-217) · [RWG26](https://www.landesarchiv-bw.de/plink/?f=5-482260-218)
 
-### Les huit enfants retrouvés d’Andreas et Maria Anna
+### Les treize enfants retrouvés d’Andreas et Maria Anna
 
-Un an après le mariage d’Andreas Wüßler et de Maria Anna Armbruster, une fille naît à Schwärzenbach le 27 février 1832, à cinq heures du soir. Elle reçoit le lendemain le prénom de Franziska. Sa sœur Maria Anna naît le 8 avril 1833 et son frère Wilhelm le 8 mai 1834. Carolina les rejoint le 15 janvier 1836, Magdalena le 4 mai 1839 et Joseph le 22 octobre 1841. Le 22 octobre 1843, le jour des deux ans de Joseph, sa sœur Catharina naît à deux heures du matin. Le 2 février 1845, une petite fille reçoit à son tour le prénom de Magdalena. Sa sœur homonyme est morte trois ans plus tôt. Les huit baptêmes ont le même parrain, Joseph Armbruster, et la même marraine, Magdalena Wüßler. À celui de Catharina, en 1843, Johannes Armbruster représente Joseph.
+Un an après le mariage d’Andreas Wüßler et de Maria Anna Armbruster, une fille naît à Schwärzenbach le 27 février 1832, à cinq heures du soir. Elle reçoit le lendemain le prénom de Franziska. Sa sœur Maria Anna naît le 8 avril 1833 et son frère Wilhelm le 8 mai 1834. Carolina les rejoint le 15 janvier 1836, Magdalena le 4 mai 1839 et Joseph le 22 octobre 1841. Le 22 octobre 1843, le jour des deux ans de Joseph, sa sœur Catharina naît à deux heures du matin. Le 2 février 1845, une petite fille reçoit à son tour le prénom de Magdalena. Sa sœur homonyme est morte trois ans plus tôt. Les huit premiers baptêmes ont le même parrain, Joseph Armbruster, et la même marraine, Magdalena Wüßler. À celui de Catharina, en 1843, Johannes Armbruster représente Joseph. Au fil des dix années suivantes, les registres de Gengenbach donnent encore les noms de cinq enfants du couple. Le dernier que nous ayons retrouvé, Georg, naît près de vingt-trois ans après Franziska.
 
-Sources · [SWN5](https://www.landesarchiv-bw.de/plink/?f=5-482257-67) · [SWN7](https://www.landesarchiv-bw.de/plink/?f=5-482257-95) · [SWN9](https://www.landesarchiv-bw.de/plink/?f=5-482257-137) · [SWN11](https://www.landesarchiv-bw.de/plink/?f=5-482257-213) · [SWN1](https://www.landesarchiv-bw.de/plink/?f=5-482257-345) · [BAW15](https://www.landesarchiv-bw.de/plink/?f=5-482261-131) · [SWN12](https://www.landesarchiv-bw.de/plink/?f=5-482261-284) · [SWN15](https://www.landesarchiv-bw.de/plink/?f=5-482261-421) · [SWN14](https://www.landesarchiv-bw.de/plink/?f=5-482261-314) · [SWN13](https://www.landesarchiv-bw.de/plink/?f=5-482261-312) · [SWN6](https://www.landesarchiv-bw.de/plink/?f=5-482257-87) · [SWN8](https://www.landesarchiv-bw.de/plink/?f=5-482257-122) · [SWN10](https://www.landesarchiv-bw.de/plink/?f=5-482257-169) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248)
+Sources · [WAI1](https://www.landesarchiv-bw.de/plink/?f=5-482262-131) · [WAI4](https://www.landesarchiv-bw.de/plink/?f=5-482262-507) · [WAI6](https://www.landesarchiv-bw.de/plink/?f=5-482263-60) · [WAI10](https://www.landesarchiv-bw.de/plink/?f=5-482263-255) · [WAI12](https://www.landesarchiv-bw.de/plink/?f=5-482263-427) · [SWN5](https://www.landesarchiv-bw.de/plink/?f=5-482257-67) · [SWN7](https://www.landesarchiv-bw.de/plink/?f=5-482257-95) · [SWN9](https://www.landesarchiv-bw.de/plink/?f=5-482257-137) · [SWN11](https://www.landesarchiv-bw.de/plink/?f=5-482257-213) · [SWN1](https://www.landesarchiv-bw.de/plink/?f=5-482257-345) · [BAW15](https://www.landesarchiv-bw.de/plink/?f=5-482261-131) · [SWN12](https://www.landesarchiv-bw.de/plink/?f=5-482261-284) · [SWN15](https://www.landesarchiv-bw.de/plink/?f=5-482261-421) · [SWN14](https://www.landesarchiv-bw.de/plink/?f=5-482261-314) · [SWN13](https://www.landesarchiv-bw.de/plink/?f=5-482261-312) · [SWN6](https://www.landesarchiv-bw.de/plink/?f=5-482257-87) · [SWN8](https://www.landesarchiv-bw.de/plink/?f=5-482257-122) · [SWN10](https://www.landesarchiv-bw.de/plink/?f=5-482257-169) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248)
 
 ### Magdalena porte le prénom de sa tante
 
@@ -5054,9 +5054,9 @@ Sources · [KCP11](https://kiosque.limedia.fr/ark:/79345/dwmwhn98crsb7fng/p5.ite
 
 ### Christina Boschert, de Mittelbach
 
-Le 3 juillet 1844, Christina Boschert meurt à Mittelbach. Le prêtre inscrit son nom en marge de l’acte n° 92, puis dans le texte, où il la dit épouse de Johannes Armbruster, cultivateur de ce hameau. Il note son inhumation le 5. On retrouve les mêmes parents au mariage de Maria Anna en 1831 et à celui de Joseph en 1837. Le nom de Christina, le métier de Johannes et le lieu permettent de relire ensemble ces trois actes. Maria Anna est la mère de Joseph Wüßler, né en 1841. Selon l’index de Berghaupten, ce Joseph serait le père de l’Anna née en 1882. Il reste à vérifier si cette Anna est la mère de Rose Walter.
+Le 3 juillet 1844, Christina Boschert meurt à Mittelbach. Le prêtre inscrit son nom en marge de l’acte n° 92, puis dans le texte, où il la dit épouse de Johannes Armbruster, cultivateur de ce hameau. Il note son inhumation le 5. On retrouve les mêmes parents au mariage de Maria Anna en 1831, à celui de Joseph en 1837 et à celui de Georg en novembre 1844. Maria Anna est la mère de Joseph Wüßler, né en 1841. Selon l’index de Berghaupten, ce Joseph serait le père de l’Anna née en 1882. Il reste à vérifier si cette Anna est la mère de Rose Walter.
 
-Sources · [SWN20](https://www.landesarchiv-bw.de/plink/?f=5-482261-406) · [SWN21](https://www.landesarchiv-bw.de/plink/?f=5-482261-414) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [SWN17](https://www.landesarchiv-bw.de/plink/?f=5-482258-328) · [SWN22](https://www.filae.com/search?ln=Boschert&fn=Christina&pln=Armbruster&pfn=Johannes&sy=1844&ey=1844&yf=5) · [BAW15](https://www.landesarchiv-bw.de/plink/?f=5-482261-131) · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351)
+Sources · [SWN20](https://www.landesarchiv-bw.de/plink/?f=5-482261-406) · [WAI31](https://www.landesarchiv-bw.de/plink/?f=5-482261-395) · [SWN21](https://www.landesarchiv-bw.de/plink/?f=5-482261-414) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [SWN17](https://www.landesarchiv-bw.de/plink/?f=5-482258-328) · [SWN22](https://www.filae.com/search?ln=Boschert&fn=Christina&pln=Armbruster&pfn=Johannes&sy=1844&ey=1844&yf=5) · [BAW15](https://www.landesarchiv-bw.de/plink/?f=5-482261-131) · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351)
 
 ### Le parrain se marie à son tour
 
@@ -5213,6 +5213,66 @@ Sources · [KWA18](https://www.landesarchiv-bw.de/plink/?f=5-482246-120) · [KWA
 Le 29 mai 1850, à Mittelbach, Johannes Armbruster meurt à 70 ans. Le registre de Gengenbach, page 401, le dit veuf et « Leibgedinger ». Il bénéficiait donc de prestations à vie, en argent ou en nature. Il est inhumé le 1ᵉʳ juin. Six ans plus tôt, le décès de Christina Boschert donnait à son mari le même nom et le même hameau. Il s’agit probablement du père de Maria Anna et de Joseph. L’acte de 1850 ne donne ni le nom de l’épouse ni celui des parents de Johannes.
 
 Sources · [KWA19](https://www.landesarchiv-bw.de/plink/?f=5-482262-457) · [KWA20](https://www.landesarchiv-bw.de/plink/?f=5-482262-490) · [SWN20](https://www.landesarchiv-bw.de/plink/?f=5-482261-406) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [SWN17](https://www.landesarchiv-bw.de/plink/?f=5-482258-328) · [BGE28](https://fwb-online.de/lemma/leibdinger.s.0m) · [BGE29](https://www.planet-schule.de/schwerpunkt/der-schwarzwald/die-schwarzwaldbauern-hintergrund-100.html)
+
+### Le prénom d’Euphrosina
+
+Pour lire tout l’acte d’Euphrosina Wüßler, il faut tourner la page. Sa naissance à Schwärzenbach le 11 novembre 1847 figure au bas de la page 217. La fin de l’acte, signée le 13, ouvre la page suivante. Vingt-neuf ans après, on retrouve ce prénom à Berghaupten. Le relevé de 1876 donne pour parents à la petite Euphrosina le frère de la première, Joseph Wüßler, et Theresia Brüderle.
+
+Sources · [WAI1](https://www.landesarchiv-bw.de/plink/?f=5-482262-131) · [WAI2](https://www.landesarchiv-bw.de/plink/?f=5-482262-132) · [WAI3](https://www.landesarchiv-bw.de/plink/?f=5-482262-145) · [BAW5](https://en.geneanet.org/cercles/view/colgnecm1473000/14085516) · [BAW15](https://www.landesarchiv-bw.de/plink/?f=5-482261-131) · [BAW13](https://www.landesarchiv-bw.de/plink/?f=5-482250-351)
+
+### Deux actes pour Lorenz, le même matin
+
+Le 14 novembre 1851, à huit heures et demie du matin, Lorenz naît à Schwärzenbach. Le prêtre note un baptême d’urgence et la mort de l’enfant à la naissance. À la page 529 du registre des décès, on retrouve son prénom et ceux de ses parents, Andreas Wüßler et Maria Anna Armbruster. Son frère Johann Paul avait été baptisé le 4 mars de l’année précédente.
+
+Sources · [WAI6](https://www.landesarchiv-bw.de/plink/?f=5-482263-60) · [WAI8](https://www.landesarchiv-bw.de/plink/?f=5-482263-131) · [WAI7](https://www.landesarchiv-bw.de/plink/?f=5-482263-66) · [WAI9](https://www.landesarchiv-bw.de/plink/?f=5-482263-139) · [WAI4](https://www.landesarchiv-bw.de/plink/?f=5-482262-507) · [WAI5](https://www.landesarchiv-bw.de/plink/?f=5-482262-584)
+
+### Franziska, l’aînée de Schwärzenbach
+
+Franziska n’a que vingt-deux ans quand elle meurt le 9 avril 1854 à Reichenbach. Le prêtre écrit son prénom avec un c, Franzisca. Il précise qu’elle est célibataire et nomme son père et sa mère. Le nom des parents et l’âge concordent avec l’acte de février 1832. L’inhumation a lieu le 11 avril. Jakobina, sa petite sœur, n’a pas encore un an.
+
+Sources · [WAI14](https://www.landesarchiv-bw.de/plink/?f=5-482263-382) · [WAI15](https://www.landesarchiv-bw.de/plink/?f=5-482263-424) · [SWN5](https://www.landesarchiv-bw.de/plink/?f=5-482257-67) · [SWN6](https://www.landesarchiv-bw.de/plink/?f=5-482257-87) · [WAI10](https://www.landesarchiv-bw.de/plink/?f=5-482263-255) · [WAI11](https://www.landesarchiv-bw.de/plink/?f=5-482263-276)
+
+### Le premier acte de 1855
+
+Le registre des naissances de Gengenbach s’ouvre cette année-là sur un enfant de Schwärzenbach. Georg naît le 3 janvier, à une heure de l’après-midi. Le lendemain à midi, Magdalena Wüßler, épouse de Paul Braun, est sa marraine. Près de vingt-trois ans séparent le baptême de Georg de celui de Franziska. Leur tante Magdalena était déjà là pour l’aînée. Entre les deux, elle a aussi été marraine de Johann Paul en 1850 et de Jakobina en 1853.
+
+Sources · [WAI12](https://www.landesarchiv-bw.de/plink/?f=5-482263-427) · [WAI13](https://www.landesarchiv-bw.de/plink/?f=5-482263-470) · [SWN5](https://www.landesarchiv-bw.de/plink/?f=5-482257-67) · [AWZ37](https://www.landesarchiv-bw.de/plink/?f=5-482258-206) · [WAI4](https://www.landesarchiv-bw.de/plink/?f=5-482262-507) · [WAI10](https://www.landesarchiv-bw.de/plink/?f=5-482263-255)
+
+### Quand les deux époux s’appellent Wüßler
+
+Le 19 avril 1860, à Gengenbach, le même nom de famille est inscrit deux fois dans la marge. Wilhelm Wüßler est né le 8 mai 1834 à Schwärzenbach, chez Andreas Wüßler et Maria Anna Armbruster. Theresia Wüßler vient d’Ohlsbach. Son père Augustin est cordonnier et sa mère s’appelle Ursula Baier. L’aperçu du mariage sur Filae donne 1834 aux deux époux. Le registre de naissance d’Ohlsbach permet de retrouver Theresia trois ans plus tard.
+
+Sources · [WAI16](https://www.landesarchiv-bw.de/plink/?f=5-482264-378) · [WAI17](https://www.landesarchiv-bw.de/plink/?f=5-482264-385) · [SWN9](https://www.landesarchiv-bw.de/plink/?f=5-482257-137) · [SWN10](https://www.landesarchiv-bw.de/plink/?f=5-482257-169) · [WAI18](https://www.landesarchiv-bw.de/plink/?f=5-482257-283) · [WAI33](https://www.filae.com/search?ln=Wussler&fn=Theresia&pln=Wussler&pfn=Wilhelm&sy=1860&ey=1860&yf=5)
+
+### Deux Theresia sur la même double page
+
+Dans l’acte de mariage, un petit chiffre 15 est ajouté au-dessus du jour de naissance de Theresia. Le 15 octobre 1837, sous le n° 203, on trouve bien la fille d’Augustin Wüßler et d’Ursula Baier. En face, le n° 205 porte aussi le prénom Theresia. C’est le nom des parents et le village d’Ohlsbach qui permettent de retenir la première. Deux autres enfants d’Augustin et d’Ursula apparaissent ensuite à Ohlsbach, Joseph en février 1839 et Helena le 4 mai 1844.
+
+Sources · [WAI18](https://www.landesarchiv-bw.de/plink/?f=5-482257-283) · [WAI19](https://www.landesarchiv-bw.de/plink/?f=5-482257-294) · [WAI16](https://www.landesarchiv-bw.de/plink/?f=5-482264-378) · [WAI22](https://www.landesarchiv-bw.de/plink/?f=5-482257-338) · [WAI23](https://www.landesarchiv-bw.de/plink/?f=5-482257-378) · [WAI24](https://www.landesarchiv-bw.de/plink/?f=5-482261-368) · [WAI25](https://www.landesarchiv-bw.de/plink/?f=5-482261-387)
+
+### Le même jour, aux pages 85 et 86
+
+Le 10 janvier 1837, Joseph Armbruster se marie à Gengenbach. Son beau-frère Andreas Wüßler, père du petit Wilhelm, est témoin. Sur la page de droite, le même jour, le maître cordonnier Augustin Wüßler, 27 ans, épouse Ursula Baier, 22 ans. Leur fille Theresia naîtra en octobre. Quand elle épouse Wilhelm en 1860, on peut donc retrouver les noces de ses parents et celles de l’oncle de son mari en ouvrant le registre de 1837 aux pages 85 et 86.
+
+Sources · [SWN17](https://www.landesarchiv-bw.de/plink/?f=5-482258-328) · [WAI20](https://www.landesarchiv-bw.de/plink/?f=5-482258-342) · [WAI21](https://www.landesarchiv-bw.de/plink/?f=5-482258-343) · [WAI18](https://www.landesarchiv-bw.de/plink/?f=5-482257-283) · [WAI16](https://www.landesarchiv-bw.de/plink/?f=5-482264-378) · [SWN9](https://www.landesarchiv-bw.de/plink/?f=5-482257-137)
+
+### Georg, le frère de Maria Anna et de Joseph
+
+Georg Armbruster naît à Mittelbach le 28 février 1819, à dix heures du soir. Son prénom est inscrit tout en bas de la page 9. Il faut passer à la page 10 pour lire les noms de ses parents, Johann Armbruster et Christina Boschert. Baptisé le lendemain, Georg porte un prénom qu’on retrouve dans plusieurs familles du hameau. Vingt-cinq ans plus tard, son mariage reprend sa date de naissance et les noms de ses parents. Ils sont aussi ceux de Maria Anna, mariée en 1831, et de Joseph, marié en 1837.
+
+Sources · [WAI28](https://www.landesarchiv-bw.de/plink/?f=5-482256-267) · [WAI29](https://www.landesarchiv-bw.de/plink/?f=5-482256-268) · [WAI30](https://www.landesarchiv-bw.de/plink/?f=5-482256-289) · [WAI31](https://www.landesarchiv-bw.de/plink/?f=5-482261-395) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [SWN17](https://www.landesarchiv-bw.de/plink/?f=5-482258-328) · [SWN20](https://www.landesarchiv-bw.de/plink/?f=5-482261-406)
+
+### Un témoin venu de Schwärzenbach
+
+Le 18 novembre 1844, quatre mois après la mort de sa mère Christina, Georg Armbruster, cultivateur à Mittelbach, épouse Catharina Wüßler. Catharina vient d’avoir dix-huit ans. Née le 19 octobre 1826, elle est fille de Georg Wüßler et de Maria Anna Wüßler. L’un des témoins, Andreas Wüßler, vient de Schwärzenbach. Ce nom, ce métier de cultivateur et ce lieu correspondent au mari de Maria Anna Armbruster, sœur du marié.
+
+Sources · [WAI31](https://www.landesarchiv-bw.de/plink/?f=5-482261-395) · [SWN20](https://www.landesarchiv-bw.de/plink/?f=5-482261-406) · [BGE4](https://www.landesarchiv-bw.de/plink/?f=5-482258-248) · [SWN17](https://www.landesarchiv-bw.de/plink/?f=5-482258-328)
+
+### Deux décès sur la même page à Berghaupten
+
+Dans le registre des décès de 1831, le n° 12 donne la mort de Katharina Kranz, épouse de Josef Zapf, le 30 mai. Plus bas, le 23 septembre, le curé inscrit Magdalena Zapf, fille de Josef, âgée de seize ans et demi. À deux jours près, cet âge correspond à la petite Magdalena baptisée le 21 mars 1815, fille de Josef et de Katharina. Le décès de la jeune fille ne nomme que son père. Cette identification demeure donc probable, comme le lien avec Maria Anna Zopf, future épouse de Carl Brüderle.
+
+Sources · [AWZ31](https://www.landesarchiv-bw.de/plink/?f=5-482248-108) · [WAI32](https://www.landesarchiv-bw.de/plink/?f=5-482248-110) · [AWZ14](https://www.landesarchiv-bw.de/plink/?f=5-482246-15) · [AWZ1](https://www.landesarchiv-bw.de/plink/?f=5-482247-48) · [AWZ23](https://www.landesarchiv-bw.de/plink/?f=5-482248-85)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
