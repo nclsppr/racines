@@ -1,8 +1,8 @@
 """Les foyers des deux pistes badoises de Rose. Aucun numéro Sosa n’est attribué ici.
 
 Les familles ont leurs propres preuves. Les identifications de Georg, d’Anna et de
-ses éventuelles sœurs sont des rapprochements à vérifier. Les parents, enfants et mariages sont ceux des personnes désignées
-dans les actes de Bade. Les associations vers 26 et 27 restent conditionnelles.
+ses éventuelles sœurs sont des rapprochements à vérifier. Les actes de Bade et les hypothèses tirées des relevés et arbres
+distinguent les générations à confirmer. Les associations vers 26 et 27 restent conditionnelles.
 """
 B = 'Berghaupten, Bade, Allemagne'
 G = 'Gengenbach, Bade, Allemagne'
@@ -41,9 +41,9 @@ people = [
     (969317,None,False,'Georg','EHRET','M',None,None,'','BGE2 BGE3 BGE8','Fils de Johannes Ehret et d’Ursula Walter. La parenté éventuelle de celle-ci avec Anton Walter reste à établir.'),
     (969318,969307,False,'Magnus','SPÄTH','M',None,None,'Cultivateur','BWJ12 BWJ4 BWJ9 RWG15 RWG16 RWG25','Cultivateur à Haigerach puis à Berghaupten. Une dispense pour parenté au deuxième degré est mentionnée dans le mariage. Sa mère et sa femme s’appellent toutes deux Theresia Suhm.'),
     (969319,969308,False,'Theresia','SUHM','F',None,('8 APR 1864',B),'','RWG16 RWG17 BWJ12 GSU8 GSU1 HSF1','Le registre lui donne 58 ans. Son père, Michael Suhm, est le cultivateur de Schwärzenbach qui épouse en secondes noces Kreszentia, sœur de Magnus.'),
-    (969320,None,False,'Michael','SPÄTH','M',None,None,'Cultivateur','RWG25 BWJ12 HSF1 HSF3 HSF5 HSF8 HSF10 RWG22','À Haigerach, sept de ses enfants apparaissent dans les registres de Gengenbach et de Nordrach.'),
-    (969321,None,False,'Theresia','SUHM','F',None,('12 JAN 1837',H),'','RWG25 RWG26 BWJ12 HSF1 HSF3 HSF5 HSF8 HSF10 RWG22','Morte à 68 ans à trois heures et demie du matin. Le registre cite son mari Michael et un témoin nommé Magnus Späth, du même hameau.'),
-    (969322,None,False,'Michael','SUHM','M',None,None,'Cultivateur','GSU1 BWJ12 RWG16 HSF1 RWG22','En 1813, il est parrain du petit Felix Späth. Sept ans plus tard, devenu veuf, il épouse Kreszentia, sœur de son filleul.'),
+    (969320,969342,True,'Michael','SPÄTH','M',None,None,'Cultivateur','RWG25 BWJ12 HSF1 HSF3 HSF5 HSF8 HSF10 RWG22 SKG8 SKG9 SKG10 SKG80 SKG81 SKG43 SKG113','Le relevé du mariage de 1795 indique comme parents possibles Josephus Speth et Maria Anna Kauffeisen. À Haigerach, sept de ses enfants apparaissent dans les registres de Gengenbach et de Nordrach.'),
+    (969321,969341,True,'Theresia','SUHM','F',None,('12 JAN 1837',H),'','RWG25 RWG26 BWJ12 HSF1 HSF3 HSF5 HSF8 HSF10 RWG22 SKG5 SKG6 SKG7 SKG15 SKG79 SKG73','Benoît Fichet donne le 13 octobre 1769 pour sa naissance, ce qui ferait 67 ans révolus à sa mort. Le mariage de 1795 renvoie à Georgius Suhm et à une Kaufeisen. Morte à 68 ans à trois heures et demie du matin. Le registre cite son mari Michael et un témoin nommé Magnus Späth, du même hameau.'),
+    (969322,969341,True,'Michael','SUHM','M',None,None,'Cultivateur','GSU1 BWJ12 RWG16 HSF1 RWG22 SKG11 SKG12 SKG13 SKG17 SKG100 SKG112','En 1814, un cultivateur du même nom est témoin au décès de M. Anna Kaufeisen. Le relevé de 1805 suggère les mêmes parents que pour Theresia, la mère de Magnus. Michael manque dans la liste des huit enfants donnée par Benoît Fichet. En 1813, il est parrain du petit Felix Späth. Sept ans plus tard, devenu veuf, il épouse Kreszentia, sœur de son filleul.'),
     (969323,None,False,'Magdalena','BAYER','F',None,('21 JUN 1819',S),'','GSU1 GSU2 GSU8 BWJ12 GSU14 GSU15','Morte à 41 ans. La lecture Bayer vient du relevé de mariage de sa fille. Le manuscrit peut aussi se lire Breyer. Le mariage de 1805 avec Michael est une piste d’index.'),
     (969324,969302,False,'Franziska','SPÄTH','F',('2 JUN 1839',H),None,'','BWJ9 BGW3 BGW2 VWL1 RWG7','En 1859, elle épouse Georg Walter quelques semaines avant le mariage de sa sœur Theresia. Marraine de deux de ses nièces, elle donne son prénom à celle de 1863.'),
     (969325,None,False,'Georg','WALTER','M',None,None,'Cultivateur','BGW3 RWG5 RWG7 RWG10 VWL1 BGW1','Fils de Martin, époux de Franziska Späth. À distinguer du mineur Georg, époux de Karolina Biedermann. Le baptême de son neveu en 1869 ne précise pas si le parrain du même nom est bien lui.'),
@@ -157,8 +157,8 @@ unions = [
     (969304,969311,969312,None,None,'BWJ10 BGE1 BGE5'),
     (969305,969314,969315,None,None,'BWJ10 BGE2'),
     (969306,969317,969316,'16 JUL 1827',B,'BGE2 BGE3'),
-    (969307,969320,969321,None,None,'RWG22 HSF3 HSF1 HSF5 HSF8 HSF10 BWJ12 RWG25'),
-    (969308,969322,969323,'1805',None,'GSU14 GSU15 GSU1 BWJ12'),
+    (969307,969320,969321,'1795',None,'SKG5 SKG7 SKG8 SKG9 SKG10 SKG79 SKG80 RWG22 HSF3 HSF1 HSF5 HSF8 HSF10 BWJ12 RWG25'),
+    (969308,969322,969323,'1805',None,'GSU14 GSU15 SKG11 SKG12 SKG13 GSU1 BWJ12'),
     (969309,969325,969324,'31 JAN 1859',B,'BGW3 BWJ9'),
     (969310,None,969331,None,None,'RWG9'),
     (969311,969008,969333,'27 APR 1848',B,'GWB8 GWB9'),
@@ -301,3 +301,55 @@ death_refs.update({
     969430:['PXR3','PXR1','PXR5','PXR7'], 969432:['LMF6','LMF7'],
     969433:['PXR3','PXR4','PXR5','PXR6','PXR7'], 969435:['LMW10','LMF9'], 969440:['LMF14','LMF15'],
 })
+
+# Deux chemins vers la même famille. Les parents proposés par les relevés
+# restent marqués comme hypothèses, y compris dans le GEDCOM.
+people.extend([
+    (969450,969343,True,'Georgius','SUHM','M',None,None,'','SKG1 SKG3 SKG4 SKG19 SKG20 SKG26 SKG73 SKG11 SKG7 SKG100','Le relevé du mariage de 1760 donne Georgius. Joanes Georgius dans l’arbre de Benoît Fichet. Son épouse Anna Maria et lui pourraient être les grands-parents communs de Magnus Späth et de Theresia Suhm.'),
+    (969451,969344,True,'Anna Maria','KAUFFEISEN','F',None,('9 OCT 1814',S),'','SKG2 SKG31 SKG32 SKG33 SKG71 SKG73 SKG82 SKG97 SKG98 SKG95 SKG100 SKG107 SKG110','Le registre de Gengenbach appelle la veuve de Georg Suhm « M. Anna Kaufeisen ». Morte à trois heures de l’après-midi à 75 ans selon le curé. Michael Suhm figure en tête des témoins. Benoît Fichet propose 1737 pour sa naissance et le 18 février 1760 pour ses noces à Gengenbach. D’autres arbres lui attribuent le baptême de 1741. Seule l’année du mariage est recoupée par les relevés. Sa sœur présumée, Maria Anna, se serait mariée un an avant elle.'),
+    (969452,969345,True,'Josephus','SPETH','M',None,None,'','SKG27 SKG29 SKG30 SKG43 SKG74 SKG8 SKG81 SKG92','La forme Speth figure dans les relevés de Gengenbach. La même famille pourrait apparaître sous les graphies Spath, Spaeth et Späth. Père possible du cultivateur Michael Späth de Haigerach.'),
+    (969453,969344,True,'Maria Anna','KAUFFEISEN','F',None,None,'','SKG28 SKG29 SKG32 SKG33 SKG71 SKG74 SKG81 SKG93 SKG97 SKG98 SKG111','Épouse de Josephus Speth. L’arbre de Benoît Fichet associe cette Maria Anna au baptême de 1741 et au mariage du 19 février 1759. Le relevé recoupe l’année du mariage. Marianne Barth rattache à ce mariage la fille née en 1737. L’identification du baptême reste à vérifier.'),
+    (969454,None,False,'Johannes','SUHM','M',None,None,'','SKG19 SKG20 SKG26 SKG22 SKG73 SKG85 SKG86','Joannis, dans la recherche sur le mariage de Georgius en 1760. Des arbres proposent un mariage en 1725 avec Anna Catharina Wussler. L’arbre de Benoît Fichet lui attribue les années 1703 à 1773. Le rapprochement reste à vérifier.'),
+    (969455,None,False,'Catharina','WUSLER','F',None,None,'','SKG20 SKG21 SKG26 SKG22 SKG73 SKG85 SKG86','Le nom de la mère du marié de 1760 ressort sous Wusler avec un seul s. Deux arbres proposent Anna Catharina Wussler, née en 1707 et morte en 1757, à Schwärzenbach. On ignore encore si elle est apparentée aux Wüßler de la branche d’Anna.'),
+    (969456,969346,True,'Laurentius','KAUFFEISEN','M',None,None,'','SKG34 SKG46 SKG47 SKG48 SKG49 SKG71 SKG28 SKG31 SKG94 SKG109','Laurenty dans l’arbre de Benoît Fichet, qui le fait vivre du 31 juillet 1697 au 27 novembre 1763. Le mariage de 1734 à Gengenbach concorde avec le prénom de Christina et les noms de ses deux parents. Les dates précises restent à contrôler.'),
+    (969457,969347,True,'Christina','GEORGER','F',None,None,'','SKG34 SKG46 SKG28 SKG31 SKG71 SKG72 SKG75 SKG76 SKG77 SKG90 SKG93 SKG94 SKG95 SKG96 SKG104 SKG106 SKG107 SKG108','Christina Georger dans le relevé de son mariage de 1734. Le mariage de Maria Anna en 1759 répond à la forme Jerger. Celui d’Anna Maria en 1760 donne Goerger. Benoît Fichet la nomme Jorger et la fait vivre du 9 février 1713 au 14 octobre 1768. L’orthographe et les deux dates restent à vérifier sur les actes.'),
+    (969458,None,False,'Jacobus','SPETH','M',None,None,'','SKG27 SKG43 SKG44 SKG45 SKG83 SKG92','Père possible de Josephus. Le mariage de son fils présumé en 1759 répond à la recherche sous Jacobi. Une union avec une Catharina apparaît dans la même paroisse en 1728.'),
+    (969459,None,False,'Catharina','HERMANN','F',None,None,'','SKG43 SKG44 SKG45 SKG84 SKG92','Épouse possible de Jacobus Speth et mère présumée de Josephus. La recherche sur le mariage de Josephus en 1759 retrouve le nom Hermann proposé par Benoît Fichet, qui donne le 21 décembre 1773 pour son décès.'),
+    (969460,None,False,'Albertus','KAUFFEISEN','M',None,None,'','SKG46 SKG47 SKG49 SKG51 SKG53 SKG69 SKG71 SKG97','Alberti dans les relevés du mariage de Laurentius. Un arbre propose une naissance en 1664, une union avec Catharina Oehler en 1689 et un décès le 30 janvier 1738. Ces dates demandent à être contrôlées.'),
+    (969461,None,False,'Catharina','OEHLER','F',None,None,'','SKG46 SKG47 SKG48 SKG51 SKG54 SKG70 SKG71 SKG97 SKG99 SKG114 SKG115','La mère présumée de Laurentius apparaît sous la forme latine Catharinae Oehler. Benoît Fichet situe sa naissance vers 1665 à Nordrach et son décès au 3 avril 1729. Marianne Barth propose le 2 novembre 1671 pour sa naissance.'),
+])
+unions.extend([
+    (969341,969450,969451,'1760',G,'SKG1 SKG2 SKG26 SKG31 SKG73 SKG100'),
+    (969342,969452,969453,'1759',G,'SKG27 SKG28 SKG29 SKG43 SKG74'),
+    (969343,969454,969455,None,None,'SKG26 SKG22 SKG73 SKG85 SKG86'),
+    (969344,969456,969457,'1734',G,'SKG34 SKG46 SKG47 SKG71 SKG72 SKG94 SKG109 SKG104'),
+    (969345,969458,969459,None,None,'SKG43 SKG44 SKG45 SKG92 SKG83 SKG84'),
+    (969346,969460,969461,None,None,'SKG46 SKG47 SKG48 SKG49 SKG69 SKG70 SKG97'),
+])
+
+# Les trois enfants dont le prénom inclut Anna conservent leurs propres fiches.
+# Les millésimes des seuls arbres restent en note, sans événement civil.
+people.extend([
+    (969462,969341,True,'Maria Anna Helena','SUHM','F',None,None,'','SKG17 SKG38 SKG73','L’arbre de Benoît Fichet la place en 1761, l’année qui suit le mariage présumé de ses parents.'),
+    (969463,969341,True,'Maria Agatha','SUHM','F',None,None,'','SKG17 SKG38 SKG73','Dans l’arbre de Benoît Fichet, elle vient après Maria Anna Helena, en 1763. Les baptêmes des deux sœurs restent à retrouver.'),
+    (969464,969341,True,'Laurentius','SUHM','M',None,None,'','SKG17 SKG38 SKG73 SKG71','L’arbre le situe en 1765. Son prénom est aussi celui du père présumé de sa mère, Laurentius Kauffeisen.'),
+    (969465,969341,True,'Walburga','SUHM','F',None,None,'','SKG14 SKG17 SKG38 SKG39 SKG73','L’arbre de Benoît Fichet la situe en 1776. Une Walburga figure aussi dans les relevés des mariages avec Georgii et Kaufeisen comme critères. Le baptême permettrait de comparer les deux mentions.'),
+    (969466,969341,True,'Maria Magdalena','SUHM','F',None,None,'','SKG17 SKG38 SKG73','L’arbre de Benoît Fichet la place en 1778 après Walburga. Filiation et année à vérifier.'),
+    (969467,969341,True,'Josephus Benedictus','SUHM','M',None,None,'','SKG17 SKG38 SKG73','L’arbre de Benoît Fichet le situe en 1781. Un autre enfant y porte le second prénom Benedictus trois ans plus tard.'),
+    (969468,969341,True,'Franciscus Benedictus','SUHM','M',None,None,'','SKG17 SKG38 SKG73','Le plus jeune des huit enfants indiqués dans l’arbre de Benoît Fichet, en 1784. On ignore où placer Michael dans cette fratrie.'),
+    (969469,969341,True,'Catharina','SUHM','F',None,None,'','SKG14 SKG39 SKG17','Catharinam dans les relevés de mariages de la période 1780 à 1800. Elle répond aux critères Georgii et Kaufeisen mais manque dans la liste des huit enfants de l’arbre. Son appartenance à la fratrie est particulièrement incertaine.'),
+    (969470,969344,True,'Marie Anna','KAUFFEISEN','F',None,None,'','SKG33 SKG71 SKG72','L’arbre de Benoît Fichet place cette enfant avant 1735. On ne la confond ni avec Anna Maria, épouse de Georgius Suhm, ni avec Maria Anna, épouse de Josephus Speth.'),
+    (969471,969344,True,'Joannes Jacobus','KAUFFEISEN','M',None,None,'','SKG33 SKG71 SKG72','Le premier garçon signalé dans l’arbre, situé en 1735. Le baptême reste à lire.'),
+    (969472,969344,True,'Joannes','KAUFFEISEN','M',None,None,'','SKG33 SKG71 SKG72','L’arbre de Benoît Fichet le place en 1739, entre les deux sœurs présumées qui se marieront en 1759 et 1760.'),
+    (969473,969344,True,'Maria Catharina','KAUFFEISEN','F',None,None,'','SKG33 SKG71 SKG72','La plus jeune des six enfants proposés dans l’arbre de Benoît Fichet, située en 1743. Année et filiation à vérifier.'),
+])
+order[969344]=[969470,969471,969451,969472,969453,969473]
+
+
+people.extend([
+    (969474,None,False,'Johannes Jacobus','GEORGER','M',None,None,'','SKG104 SKG101 SKG106 SKG75','Joannis Jacobi Georger dans la recherche sur le mariage de Christina en 1734. Jean Jacob Jorger dans l’arbre de Benoît Fichet, né le 25 mai 1676 selon lui. Le rapprochement avec l’époux de Suzanne Marxin reste à vérifier.'),
+    (969475,None,False,'Susanna','MERX','F',None,None,'','SKG104 SKG105 SKG106 SKG103 SKG87','Le relevé de Gengenbach cite Susannae Merx comme mère en 1734. La fiche de Suzanne Marxin, née avant 1680 à Sonderbach et morte le 17 mars 1763 à Haiguerach selon Benoît Fichet, pourrait la concerner.'),
+])
+unions.append((969347,969474,969475,None,None,'SKG104 SKG105 SKG106 SKG75 SKG87'))
+death_refs[969451]=['SKG100','SKG110']
+events[969451]=[('BURI','11 OCT 1814',G,['SKG100'])]

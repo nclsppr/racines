@@ -1276,6 +1276,11 @@ dossiers.parentsrose={
   ['Les Lehmann et les Wussler',[[188,'Françoise et Anna'],[189,'Les deux baptêmes'],[190,'Les enfants Lehmann'],[191,'Francisca'],[196,'Luise et Johann'],[197,'Deux contrats']]],
   ['Les mineurs de Berghaupten à Merlebach',[[184,'Le départ en 1912'],[185,'Le puits Reumaux'],[186,'Les obsèques'],[187,'Le gendre']]],
   ['Les mariages en Moselle',[[192,'Charles et Élisabeth'],[193,'Les deux Rose'],[194,'Les mariages de Berthe'],[195,'Jean Charles']]],
+  ['Les deux chemins du mariage de 1828',[[198,'Le cousinage possible'],[199,'Michael, témoin en 1814'],[200,'Le mariage de 1795'],[201,'Le mariage de 1805'],[202,'Deux dispenses'],[222,'Les deux Michael']]],
+  ['Les familles Suhm et Speth',[[203,'Les enfants Suhm'],[204,'Theresia en 1769'],[207,'Georgius en 1760'],[208,'Les Wusler'],[209,'Les Speth'],[217,'Les deux films']]],
+  ['Les sœurs Kauffeisen et leurs parents',[[205,'Les deux sœurs'],[206,'Les deux naissances'],[210,'Les quatre parents en 1734'],[211,'Le nom de Christina'],[212,'Susanna Merx'],[213,'Les six enfants']]],
+  ['Les pistes du XVIIᵉ siècle',[[214,'Albertus et Catharina'],[221,'Nordrach'],[215,'Georgius et Eva'],[216,'Sondersbach']]],
+  ['Les autres noms du puits Reumaux',[[218,'Walter et Walster'],[219,'Les deux Joseph'],[220,'Adolphe en 1874']]],
   ['Les deux arbres de Berghaupten',[[172,'La famille de Georg'],[173,'La famille d’Anna'],[182,'Les bans'],[183,'Trois contrats']]],
   ['Les sœurs de Georg',[[174,'Theresia'],[175,'Serafine et Valentin'],[176,'Louise'],[181,'Deux anniversaires']]],
   ['Les Vollmer et les Bruder',[[177,'Deux Franz Xaver'],[178,'Le premier mariage de 1853'],[179,'Otto'],[180,'Les Bruder d’Amérique']]],
@@ -1367,7 +1372,7 @@ dossiers.parentsrose={
  ["Louis Rinner serait né en Allemagne", "Le 2 juillet 1932, Sophie Walter épouse le mineur Louis Rinner à Merlebach, sous le n° 33. Quand on interroge le relevé du mariage au nom de l’époux, il donne 1905 et l’Allemagne pour sa naissance. La commune reste masquée. L’acte de mariage permettrait de vérifier aussi les noms et le domicile des parents de Sophie.", ["WLC28", "LY42", "LY43", "MKP14", "FI9"]],
  ["Le prénom du père d’Irène", "Dans le relevé du décès d’Irène Leydinger à Forbach en 2015, la recherche avec Rose Walter comme mère et Gauthier Frédéric Jean Hewener comme époux donne un résultat avec le prénom Pierre pour le père. Elle le retrouve avec Émile, mais ne donne rien avec Gilbert seul ou Charles seul. Les prénoms groupés peuvent tromper. Même la suite Gilbert Charles Émile retrouve la fiche. Ces essais vont dans le sens d’Émile Pierre Leydinger. L’acte n° 86 doit encore le confirmer.", ["WLC38", "WLC39", "WLC40", "WLC41", "WLC42", "WLC43", "LY45", "LY46", "IRF1", "IRF2", "IRF3"]],
   ["Un contremaître de Berghaupten à Hesselbach", "Le 25 mars 1913, après plusieurs mois d’arrêt, la mine de fluorine de Hesselbach rouvre avec quatre ouvriers. Le contremaître s’appelle Franz Karl Walter. Il vient de Berghaupten. Au village, le registre du 28 janvier 1862 donne ces deux prénoms dans l’ordre inverse, Carl Franz, à un fils de Georg Walter et de Franziska Späth. Il aurait eu 51 ans à la réouverture de la mine. À la page 9 du registre de 1865, le n° 15 donne les deux prénoms dans le même ordre que le journal. Ce Franz Karl Walter, né le 19 avril et baptisé le 20, est le fils de Joseph Walter et de Theresia Walter. Son parrain porte aussi le nom de Franz Karl Walter. Le contremaître reste à identifier. Le garçon mort en septembre 1864, fils de Magdalena Vollmer, peut être écarté.", ["RWM1", "BLB33", "BLB34", "BLB35", "RWG10", "RWG11"]],
- ["Une dispense au mariage de Magnus et Theresia", "Avant de nommer les parents des mariés, le prêtre de Gengenbach a pris soin de mentionner une dispense. Il précise le motif, une parenté de sang au deuxième degré. Selon le décompte de l’Église de l’époque, Magnus Späth et Theresia Suhm auraient donc été cousins germains. Le nom Suhm revient dans la famille de chacun des époux. On le lit pour la mère de Magnus et pour le père de Theresia. L’acte du 12 mai 1828 laisse à retrouver les grands-parents qu’ils avaient en commun.", ["RWG15", "BWJ12", "BWJ4", "BWJ9"]],
+ ["Une dispense au mariage de Magnus et Theresia", "Avant de nommer les parents des mariés, le prêtre de Gengenbach a pris soin de mentionner une dispense. Il précise le motif, une parenté de sang au deuxième degré. Selon le décompte de l’Église de l’époque, Magnus Späth et Theresia Suhm auraient donc été cousins germains. Le nom Suhm revient dans la famille de chacun des époux. On le lit pour la mère de Magnus et pour le père de Theresia. Les relevés des mariages de 1795 et 1805 conduisent au même couple possible de grands-parents, Georgius Suhm et Anna Maria Kauffeisen. Leurs noms ne figurent pas dans l’acte du 12 mai 1828.", ["RWG15", "BWJ12", "BWJ4", "BWJ9", "SKG7", "SKG11", "SKG26"]],
   ["Theresia Suhm, épouse de Magnus Späth", "Le 8 avril 1864, Theresia meurt à Berghaupten à 58 ans. Elle est inhumée le 11 avril. Le prêtre l’inscrit sous son nom d’épouse, Theresia Späth. Trois noms permettent de reconnaître la mariée de Gengenbach de 1828. Son mari est Magnus Späth, cultivateur à Berghaupten. Son père est Michael Suhm, cultivateur à Reichenbach. Sa mère, Magdalena, apparaît sous le nom de Bayer dans l’index du mariage de Theresia en 1828. La fin de son nom est renvoyée à la ligne dans l’acte de décès. Leur fille Theresia, mariée depuis cinq ans à Johann Walter, porte donc le même nom que la défunte sur son propre acte de mariage.", ["GSU8", "GSU1", "RWG16", "RWG17", "BWJ12", "BGW2", "BWJ4"]],
  ["Deux dossiers au nom de Johann Walter", "Le tribunal de Gengenbach a laissé des dossiers de successions et de partages pour Berghaupten. Deux portent le nom de Johann Walter, l’un en 1884, l’autre en 1885. Le second suit immédiatement celui de Magnus Späth dans l’inventaire. Un autre dossier, au nom de Theresia Späth, couvre la période de 1864 à 1872. Il débute l’année du décès de l’épouse de Magnus. Les notices ne donnent aucun nom d’héritier. Il reste à déterminer si la famille de Georg, né en 1869, y figure et si le nom de son père apparaît dans l’un des deux dossiers Walter.", ["RWG18", "RWG19", "RWG20", "RWG21", "RWG16", "BGW1"]],
  ["Les deux mariages de Carl Brüderle", "Le 26 avril 1831, le prêtre de Berghaupten marie deux jeunes gens du même nom. Carl Brüderle épouse Maria Anna Brüderle. Le 11 mars 1832, la naissance de Josef est inscrite au n° 6. Le 24 mars, treize jours plus tard, Maria Anna meurt à 23 ans. Le 14 juin, un enfant nommé Josef Brüderle meurt à son tour. Les trois actes donnent le même nom et le même métier au père ou au mari, Carl Brüderle, journalier. Le 9 juillet, le mariage d’un veuf nommé Carl Brüderle est inscrit dans la même paroisse. Sa seconde épouse a les mêmes prénoms que la première. Elle s’appelle Maria Anna Zopf.", ["AWZ7", "AWZ8", "AWZ9", "AWZ10", "AWZ11", "AWZ1", "AWZ2"]],
@@ -1411,7 +1416,7 @@ dossiers.parentsrose={
   ["Joseph Walter, veuf en 1818", "Le 31 août 1818, un cultivateur nommé Joseph Walter épouse Agnes Schmid à Berghaupten. Il est veuf de Magdalena Schmid. Agnes vient de perdre son mari, Michael Faist. En 1831, le 6 octobre, le décès n° 24 concerne un Josef Walter de 68 ans dont la femme, Agnes Schmidt, est encore en vie. En 1821, Georg et Anton donnent pour parents Joseph Walter et la défunte Viktoria Geppert. Avant de retenir le décès de 1831 pour leur père, il faudrait trouver un acte qui le relie aussi à Magdalena ou à Agnes.", ["WFB1", "WFB2", "BLB8", "BLB9", "BLB10", "BGE1", "BWJ10"]],
  ["Deux actes qui ne suffisent pas à identifier le père de Barbara", "Au mariage de Barbara Brüderle en 1821, ses parents Johannes et Ursula Billian sont déjà décédés. À Berghaupten, le Johannes Brüderle mort le 21 mai 1813 à 41 ans est célibataire. Celui de novembre 1816 est donné pour époux de Maria Anna. Aucun de ces actes ne mentionne Ursula. Le mariage de Zözilia, en 1827, reste le second témoignage qui la nomme comme mère des deux sœurs.", ["BLB11", "BLB12", "BGE2", "BWJ10"]],
  ["Magdalena, mère de Theresia Suhm", "Le 21 juin 1819, à dix heures du soir, Magdalena meurt à Schwärzenbach. Elle a 41 ans. Le curé de Gengenbach la dit épouse de Michael Suhm, cultivateur du hameau. Il note son inhumation le 23 juin à dix heures du matin. En 1828, au mariage de Theresia Suhm avec Magnus Späth, on retrouve le même couple et la mention que la mère est décédée. Le rapprochement est très probable. Dans la table de 1819, on peut lire Baÿer ou Breÿer, juste sous Georg Brüderle. Bayer est la graphie retenue par les relevés. Aucun lien avec les Breyer de Moselle n’est établi.", ["GSU1", "GSU2", "BWJ12", "RWG16", "GSU7", "GSU8", "GSU9"]],
-  ["Un mariage à chercher en 1805", "Dans les relevés de mariages allemands, la recherche de Michael Suhm avec Magdalena Bayer comme épouse retrouve une seule entrée pour 1805. En partant du nom de la mariée, on retrouve aussi un mariage cette année-là. Ces résultats peuvent provenir du même acte. La paroisse et les noms des quatre parents sont masqués. Gengenbach est la première paroisse à vérifier, puisque la famille résidait ensuite à Schwärzenbach. L’inventaire signale des registres de mariages dès 1625 et des contrats de 1570 à 1812. L’inventaire de 1885 précise que les registres de la ville contiennent des contrats de mariage. Pour les mariages catholiques de 1773 à 1832, les notes de recherche de la famille Kastner citent le film 891256, groupe numérique 8098171. Il faudrait vérifier si le registre de 1805 nomme les parents de Michael puis les comparer à ceux de l’autre Theresia Suhm, la mère de Magnus.", ["GSU14", "GSU15", "GSU29", "GSU17", "GSU18", "GSU9", "BWJ12", "GSU1", "RWG25", "RWG26", "BXF1", "BXF2", "GSU16"]],
+  ["Un mariage à chercher en 1805", "Dans les relevés de mariages allemands, la recherche de Michael Suhm avec Magdalena Bayer comme épouse retrouve une seule entrée pour 1805. En partant du nom de la mariée, on retrouve aussi un mariage cette année-là. Ces résultats peuvent provenir du même acte. La paroisse et les noms des quatre parents sont masqués. Gengenbach est la première paroisse à vérifier, puisque la famille résidait ensuite à Schwärzenbach. L’inventaire signale des registres de mariages dès 1625 et des contrats de 1570 à 1812. L’inventaire de 1885 précise que les registres de la ville contiennent des contrats de mariage. Pour les mariages catholiques de 1773 à 1832, les notes de recherche de la famille Kastner citent le film 891256, groupe numérique 8098171. La comparaison des relevés de 1795 et de 1805 fait maintenant apparaître le même couple possible de parents. La recherche limitée à Gengenbach ne retrouve aucune des deux unions. Leur localisation reste à établir sur les registres.", ["GSU14", "GSU15", "GSU29", "GSU17", "GSU18", "GSU9", "BWJ12", "GSU1", "RWG25", "RWG26", "BXF1", "BXF2", "GSU16", "SKG7", "SKG11", "SKG40", "SKG41"]],
   ["Un plan dessiné pour un litige sur l’eau", "Le 21 décembre 1818, Ignaz Wöhrle, de Reichenbach, adresse une plainte au bureau de Gengenbach. Il réclame de l’eau pour ses prés et met en cause Michael Suhm, ancien maire, à Schwärzenbach. Parmi les témoins proposés à la fin de la plainte figure un Michael Späth. Son nom seul ne permet pas de reconnaître le père de Magnus. Le 25 janvier 1819, on examine les lieux. Sur le plan, la lettre B désigne le moulin de Michael et la lettre C la prairie de sa ferme. L’eau du Thalbach est partagée à l’heure. Wöhrle en dispose du samedi à 18 heures au dimanche à midi. Les 150 autres heures de la semaine reviennent à Suhm. Six mois après la plainte, le décès de Magdalena situe aussi un cultivateur de ce nom dans le hameau. Le dossier ne nomme pas son épouse. L’ancien maire et le cultivateur pourraient être le même homme.", ["GSU5", "GSU3", "GSU4", "GSU22", "BWJ12", "GSU19", "GSU1", "GSU10", "GSU11", "GSU13", "RWG22"]],
  ["Un moulin privé à Haigerach", "Dans un dossier ouvert en 1817, Michael Späth, de Haigerach, demande à pouvoir moudre pour des clients dans son moulin privé. L’inventaire suit cette affaire jusqu’en 1838 sans en indiquer l’issue. Une autre liasse, de 1831, oppose un Michael Späth du village au curé Freistetter à propos d’une prairie. Le père de Magnus porte ce nom et vit à Haigerach au mariage de son fils en 1828. Avant de lui attribuer le moulin, il reste à retrouver son épouse Theresia Suhm ou la désignation de sa ferme dans ces pièces.", ["GSU12", "GSU6", "BWJ12", "RWG25", "RWG26"]],
   ["Les treize enfants retrouvés d’Andreas et Maria Anna", "Un an après le mariage d’Andreas Wüßler et de Maria Anna Armbruster, une fille naît à Schwärzenbach le 27 février 1832, à cinq heures du soir. Elle reçoit le lendemain le prénom de Franziska. Sa sœur Maria Anna naît le 8 avril 1833 et son frère Wilhelm le 8 mai 1834. Carolina les rejoint le 15 janvier 1836, Magdalena le 4 mai 1839 et Joseph le 22 octobre 1841. Le 22 octobre 1843, le jour des deux ans de Joseph, sa sœur Catharina naît à deux heures du matin. Le 2 février 1845, une petite fille reçoit à son tour le prénom de Magdalena. Sa sœur homonyme est morte trois ans plus tôt. Les huit premiers baptêmes ont le même parrain, Joseph Armbruster, et la même marraine, Magdalena Wüßler. À celui de Catharina, en 1843, Johannes Armbruster représente Joseph. Au fil des dix années suivantes, les registres de Gengenbach donnent encore les noms de cinq enfants du couple. Le dernier que nous ayons retrouvé, Georg, naît près de vingt-trois ans après Franziska.", ["WAI1", "WAI4", "WAI6", "WAI10", "WAI12", "SWN5", "SWN7", "SWN9", "SWN11", "SWN1", "BAW15", "SWN12", "SWN15", "SWN14", "SWN13", "SWN6", "SWN8", "SWN10", "BGE4"]],
@@ -1503,7 +1508,32 @@ dossiers.parentsrose={
  ["Berthe et ses deux mariages", "Berthe Lehmann épouse Nicolas Jacques Mank le 8 avril 1918 à Merlebach. Le 6 janvier 1930, son nom ouvre le registre des mariages de Freyming aux côtés de François Mathis. Le nom de naissance de sa mère, Wussler, et celui de son père, Adolphe Lehmann, relient les deux mariages au décès relevé à Forbach en 1966. Dans ce dernier relevé, François figure comme ancien conjoint. Aucun de ces index ne dit dans quelles circonstances la première union a pris fin.", ["KFM1", "LMW15", "LMW16", "NMG26", "LMW13", "LY1", "MFR19", "LMF5", "LMF6", "LMF7"]],
  ["Le nom de Jean Charles", "La table des naissances de Merlebach inscrit Jean Charles Lehmann le 14 novembre 1922. Le relevé le retrouve en demandant à la fois Berthe Lehmann comme mère et François Mathis comme père. Le couple se marie plus de sept ans après cette naissance. Une éventuelle reconnaissance ne peut être datée sans lire les mentions de l’acte. Le nom Lehmann est encore celui que porte Jean Charles quand il meurt le 14 décembre 1997 à Saint-Avold, acte n° 405.", ["KFM11", "LMF11", "LMF12", "LMF14", "LMF15", "LMF5"]],
  ["Luise et le chemin de fer", "À Berghaupten, Johann Göppert travaille au chemin de fer. Avec Luise née Wußler, il fait établir un contrat de communauté universelle le 23 juillet 1903. Le tribunal de Gengenbach en conserve la trace à la page 163 de son premier registre, cinquante-six pages avant le contrat de Georg Walter et Anna Wußler. Le nom du village donne une raison de chercher si Luise est la fille de Joseph Wüßler et Theresia Brüderle signalée en 1879. Il manque encore le mariage qui permettrait de le vérifier.", ["LMW11", "LMW12", "BLB16", "BLB17", "BAW9", "BAW17"]],
- ["Deux autres contrats au tribunal de Gengenbach", "Bernhard Späth, ouvrier du chemin de fer à Gengenbach, et Karolina née Wußler signent leur contrat le 19 mai 1905. Trois ans auparavant, le 28 août 1902, Josef Huber, cultivateur à Pfaffenbach dans la commune de Reichenbach, et Theresia née Wußler avaient choisi le même régime. Ces deux contrats ne donnent ni l’âge ni les parents des épouses. Theresia, la fille de 1885 dans la famille de Berghaupten, n’aurait eu qu’environ dix-sept ans en 1902. Les deux mariages restent en dehors de cette fratrie.", ["LMW31", "LMW32", "LMW33", "LMW34", "BAW17"]]
+ ["Deux autres contrats au tribunal de Gengenbach", "Bernhard Späth, ouvrier du chemin de fer à Gengenbach, et Karolina née Wußler signent leur contrat le 19 mai 1905. Trois ans auparavant, le 28 août 1902, Josef Huber, cultivateur à Pfaffenbach dans la commune de Reichenbach, et Theresia née Wußler avaient choisi le même régime. Ces deux contrats ne donnent ni l’âge ni les parents des épouses. Theresia, la fille de 1885 dans la famille de Berghaupten, n’aurait eu qu’environ dix-sept ans en 1902. Les deux mariages restent en dehors de cette fratrie.", ["LMW31", "LMW32", "LMW33", "LMW34", "BAW17"]],
+ ["Pourquoi Magnus et Theresia ont eu besoin d’une dispense", "Le 12 mai 1828 à Gengenbach, Magnus Späth et Theresia Suhm obtiennent une dispense de parenté au deuxième degré. Les relevés des mariages de leurs parents suggèrent une explication. La mère de Magnus, elle aussi appelée Theresia Suhm, et le père de la mariée, Michael Suhm, pourraient être frère et sœur. Leurs enfants seraient alors cousins germains. Les deux chemins proposés remontent à Georgius Suhm et Anna Maria Kauffeisen, mariés en 1760. Pour vérifier ce lien, il manque surtout le baptême de Michael.", ["BWJ12", "RWG15", "SKG7", "SKG11", "SKG26", "SKG31", "SKG17", "SKG100"]],
+ ["Michael, témoin à la mort de la veuve de Georg", "Le dimanche 9 octobre 1814, à trois heures de l’après-midi, « M. Anna Kaufeisen » meurt à Schwärzenbach. Dans le registre de Gengenbach, le curé la dit veuve de Georg Suhm et lui donne 75 ans. Il inscrit son inhumation le 11 à neuf heures. Le premier témoin est Michael Suhm, cultivateur du même hameau. Un an auparavant, un cultivateur de ce nom, lui aussi de Schwärzenbach, avait porté le petit Felix Späth sur les fonts. Le registre de 1814 ne précise pas le lien du témoin avec la défunte.", ["SKG100", "SKG110", "RWG22", "SKG11", "SKG73"]],
+ ["Le mariage des parents de Magnus", "Dans le relevé de 1795, la mariée est Theresia Suhm et le marié Michael Spaeth. En cherchant la mariée avec les prénoms de ses parents en latin, on retrouve Georgii Suhm et Annae Mariae Kaufeisen. Côté époux, les critères Josephi et Kaufeisen concordent. Les deux mères semblent donc porter le même nom. Benoît Fichet situe le mariage le 12 janvier 1795 à Gengenbach, exactement quarante-deux ans avant la mort de Theresia. On peut lire la date de sa mort à Haigerach dans le registre de Gengenbach. Le jour et la paroisse du mariage restent à contrôler.", ["SKG5", "SKG6", "SKG7", "SKG8", "SKG9", "SKG10", "SKG79", "SKG80", "SKG41", "RWG25", "RWG26"]],
+ ["Le nom de la mère de Michael revient en 1805", "En 1805, le mariage de Michael Suhm et Magdalena Bayer ressort avec les quatre critères « Joannis Georgii », « Suhm », « Mariae Annae » et « Kaufeisen ». Les mêmes prénoms maternels, dans l’autre ordre, apparaissent dans la recherche sur Theresia en 1795. Le nom de Magdalena nous aide à suivre le couple jusqu’au mariage de leur fille en 1828. Une difficulté subsiste. L’arbre qui donne huit enfants à Georgius et Anna Maria ne cite aucun Michael. Il peut manquer un enfant, ou deux couples différents avoir porté les mêmes noms.", ["SKG11", "SKG12", "SKG13", "SKG40", "SKG7", "GSU1", "GSU8", "BWJ12", "SKG17", "SKG73"]],
+ ["Ce que la seconde union de Michael permet de vérifier", "En 1820, le veuf Michael Suhm épouse Kreszentia Späth. Le prêtre cite les parents de la jeune femme, Michael Späth et Theresia Suhm, et une dispense de parenté. Si la mère de Kreszentia et son mari étaient bien sœur et frère, Kreszentia aurait épousé son oncle maternel. Huit ans plus tard, une autre dispense concerne Magnus, le frère de Kreszentia, et Theresia, la fille de Michael. La seule mention du deuxième degré ne permet pas de reconstituer les deux filiations. Les dossiers de dispense pourraient nommer les ancêtres communs.", ["HSF1", "HSF2", "BWJ12", "RWG15", "SKG7", "SKG11"]],
+ ["Huit enfants dans l’arbre et deux noms de plus dans les relevés", "L’arbre de Benoît Fichet propose, de 1761 à 1784, Maria Anna Helena, Maria Agatha, Laurentius, Maria Theresia, Walburga, Maria Magdalena, Josephus Benedictus et Franciscus Benedictus. Quatre mariages répondent aux critères Georgii Suhm et Kaufeisen. Deux prénoms, Walburga et Theresia, figurent dans les deux listes. Les deux autres, Michael et Catharinam, manquent dans l’arbre. Les dix fiches sont réunies ici pour comparer les sources. Leur présence ne prouve pas une fratrie de dix enfants.", ["SKG14", "SKG17", "SKG18", "SKG38", "SKG39", "SKG73"]],
+ ["Un an d’écart pour Theresia", "Le 12 janvier 1837, le registre donne 68 ans à Theresia Suhm, épouse de Michael Späth. Avec la naissance du 13 octobre 1769 proposée par Benoît Fichet, elle aurait eu 67 ans et trois mois. Le nom du mari, le lieu et la date du décès concordent. L’écart d’âge invite à chercher le baptême de 1769 sans écarter les mois voisins. L’arbre en ligne et celui qui porte le nom de Benoit.F186 reprennent les mêmes proches et millésimes. Ils comptent ici comme une seule piste.", ["RWG25", "RWG26", "SKG15", "SKG16", "SKG79", "SKG80"]],
+ ["Deux mariages à un an d’intervalle", "À Gengenbach, le relevé de 1759 associe Maria Anna Kauffeisen à Josephus Speth. Celui de 1760 associe Anna Maria Kauffeisen à Georgius Suhm. Les deux mariages ressortent avec les prénoms parentaux Laurentii et Christinae. Si les deux mariées sont sœurs, leurs enfants Michael Spaeth et Theresia Suhm, mariés en 1795, pourraient eux aussi être cousins germains. Ce serait un autre cousinage que celui des époux de 1828. La dispense lue dans l’acte de 1828 ne prouve rien pour ce mariage antérieur.", ["SKG28", "SKG29", "SKG31", "SKG32", "SKG43", "SKG26", "SKG5", "SKG8", "SKG81", "SKG82"]],
+ ["Laquelle des deux sœurs est morte en 1814 ?", "Benoît Fichet attribue à l’épouse de Josephus le baptême du 2 août 1741 et à celle de Georgius une naissance vers 1737. Marianne Barth et Astrid Kuckartz inversent les deux femmes. L’une des épouses est désormais identifiée par son veuvage. C’est celle de Georg qui meurt à Schwärzenbach en 1814. Née le 26 juillet 1737, elle aurait eu 77 ans. Née le 2 août 1741, elle en aurait eu 73. Le prêtre écrit 75 ans. On peut donc distinguer les deux ménages sans imposer à chaque femme une date de naissance. La seconde piste est un décès le 3 février 1809 à Haigerach.", ["SKG100", "SKG110", "SKG97", "SKG98", "SKG111", "SKG74", "SKG82", "SKG33"]],
+ ["Wusler avec un seul s", "Dans les relevés de Gengenbach, le mariage de Georgius Suhm et d’Anna Maria Kauffeisen en 1760 ressort avec Joannis Suhm et Catharinae Wusler pour parents du marié. La même recherche avec deux s ne donne rien. Le prénom Georgius est celui du relevé. L’arbre de Benoît Fichet donne Joanes Georgius et situe la cérémonie le 18 février 1760. En 1814, le registre allemand appelle le défunt mari de M. Anna tout simplement Georg.", ["SKG26", "SKG20", "SKG21", "SKG1", "SKG2", "SKG3", "SKG4", "SKG19", "SKG73", "SKG100"]],
+ ["Johannes et Catharina à Schwärzenbach", "Le couple recherché pourrait être celui de Johannes Suhm et Anna Catharina Wussler, mariés en 1725 selon deux arbres de Reichenbach. Benoît Fichet précise le 10 novembre à Gengenbach. Il situe à Schwarzenbach la naissance de Johannes le 10 juin 1703, celle de Catharina le 30 mai 1707, puis leurs décès les 21 octobre 1773 et 5 mai 1757. Le nom de Wusler invite aussi à regarder du côté d’Anna Wüßler, épouse du mineur Georg Walter. Pour l’instant, aucun acte ne relie ces deux femmes.", ["SKG22", "SKG85", "SKG86", "SKG26", "SKG73", "BAW2", "BLB16"]],
+ ["Les parents de Josephus Speth", "À Gengenbach, une recherche sur le mariage de 1759 réunit Josephus Speth, son épouse Kauffeisen et les prénoms parentaux Jacobi et Catharinae. Le relevé du marié répond aussi au nom de Hermann pour sa mère. Une union entre Jacobus Speth et une Catharina apparaît dans la même paroisse en 1728. Benoît Fichet donne le 16 août et cite trois fils, Josephi, Joannes et Joannes Martinus. Une Maria Magdalena Speth répond aux mêmes prénoms parentaux dans les relevés. Son rattachement est encore incertain.", ["SKG43", "SKG92", "SKG44", "SKG45", "SKG27", "SKG30", "SKG83", "SKG84"]],
+ ["Les quatre parents du couple de 1734", "Les deux côtés du mariage se rejoignent à Gengenbach en 1734. Pour Laurentius Kauffeisen, le relevé concorde avec Albertus Kauffeisen et Catharina Oehler. Pour Christina Georger, il concorde avec Johannes Jacobus Georger et Susanna Merx. Dans les recherches inverses, on retrouve les formes latines Alberti Kauffeisen, Catharinae Oehler et Susannae Merx dans leur rôle de parent. Ces recherches peuvent toutes dériver du même acte. La date du 21 juin avancée par Benoît Fichet reste à lire sur la page du registre.", ["SKG46", "SKG47", "SKG48", "SKG49", "SKG109", "SKG94", "SKG104", "SKG106", "SKG71", "SKG72"]],
+ ["Le nom de Christina à travers les mariages", "La mariée de 1734 figure sous le nom de Christina Georger. Benoît Fichet l’appelle Jorger. La recherche sur le mariage de Maria Anna avec Josephus Speth en 1759 aboutit sous la forme Jerger pour sa mère. Dans le mariage d’Anna Maria avec Georgius Suhm en 1760, la recherche inverse cite sa mère en toutes lettres sous la forme « Christinae Goerger ». Ces graphies font de la parenté des deux jeunes femmes une question à vérifier sur les originaux. Les trois recherches renvoient à des prénoms compatibles.", ["SKG94", "SKG93", "SKG90", "SKG107", "SKG108", "SKG95", "SKG96", "SKG72", "SKG76", "SKG77"]],
+ ["Susanna Merx, mère de Christina", "En cherchant à Gengenbach le couple Georger et Merx en 1734, le résultat au nom de Susannae Merx précise son rôle de mère. La recherche au nom de sa fille Christina retrouve le mariage avec les prénoms latins Joannis Jacobi pour le père et Susannae pour la mère. Benoît Fichet propose des noms un peu différents, Jean Jacob Jorger et Suzanne Marxin, mariés le 31 mai 1697. Selon cet arbre, la mère, originaire de Sonderbach, meurt le 17 mars 1763 à Haiguerach. Le passage de Merx à Marxin demande à être vérifié.", ["SKG106", "SKG104", "SKG105", "SKG101", "SKG102", "SKG103", "SKG75", "SKG87"]],
+ ["Six enfants et trois prénoms presque identiques", "Benoît Fichet place une première Marie Anna avant 1735. Viennent ensuite Joannes Jacobus en 1735, Anna Maria vers 1737, Joannes en 1739, Maria Anna baptisée en 1741 et Maria Catharina en 1743. Le père de ces enfants est appelé Laurenty dans cet arbre, Laurentius dans le relevé de 1734. Les deux mariages de 1759 et de 1760 fournissent de meilleurs repères que l’ordre des prénoms pour distinguer les filles. Chaque baptême et chaque sépulture d’enfant comptent pour comprendre cette fratrie.", ["SKG71", "SKG72", "SKG33", "SKG32", "SKG28", "SKG31", "SKG78"]],
+ ["Albertus Kauffeisen et Catharina Oehler", "Le relevé du mariage de Laurentius en 1734 donne une piste pour retrouver ses parents. Benoît Fichet réunit Albertus et Catharina le 11 avril 1689 au lieu qu’il appelle « Nordrach - Gengenbach ». Marianne Barth donne Gengenbach. La paroisse Saint-Ulrich de Nordrach est autonome depuis 1608. Ses registres sont donc aussi à examiner. La naissance de Catharina est placée vers 1665 dans un arbre et au 2 novembre 1671 dans l’autre. Celui de Benoît Fichet donne quatre enfants au couple, Anna Maria, Jacobus, Antonius et Laurenty.", ["SKG47", "SKG48", "SKG49", "SKG69", "SKG70", "SKG97", "SKG114", "SKG115", "SKG99", "SKG51", "SKG53", "SKG54", "SKG55", "SKG60"]],
+ ["1658 ou 1668, le mariage de Georgius et Eva", "Dans les arbres, les parents proposés pour Albertus sont Georgius Kauffeisen et Eva Faist ou Faisst. L’union est tantôt datée du 16 février 1658 à Gengenbach, tantôt située en 1668. La première date s’accorde avec les naissances proposées pour Johannes en 1659 et Albertus en 1664. L’arbre de schweikert renvoie explicitement à Benoît Fichet pour la date de ce mariage. Les répétitions ne constituent donc pas autant de témoignages indépendants. Cette piste ancienne est conservée ici, en dehors des filiations de l’arbre.", ["SKG68", "SKG89", "SKG52", "SKG56", "SKG57", "SKG58", "SKG59", "SKG61"]],
+ ["Avant le premier registre des mariages", "Une autre piste remonte à Hans Kauffeisen et à Anna Brüderle, aussi écrite Bruderlin. L’arbre de schweikert les marie en 1611 à Sondersbach. Parmi leurs douze enfants figurent Barbara et Georgius, dont le baptême est proposé au 13 avril 1633. Le même arbre donne à Hans un père nommé Jakob et une mère appelée Brigida, tous deux situés vers 1560. Or le livre des mariages de Gengenbach ne débute qu’en mai 1625. Il faudrait une autre source pour l’union de 1611. Aucune de ces dates n’est retenue comme une preuve de l’ascendance de Rose.", ["SKG67", "SKG65", "SKG66", "SKG64", "SKG68", "SKG62", "SKG63"]],
+ ["Deux films pour retrouver les originaux", "Pour Gengenbach, les notes de Kurt Kastner distinguent deux ensembles de mariages catholiques. Les unions de 1734, 1759 et 1760 sont à chercher sur le film 891255, groupe numérique 7945825. Pour 1795 et 1805, le film 891256 correspond au groupe 8098171. Les liens FamilySearch ci-dessous préparent ces recherches, selon les droits de consultation. Ils ne donnent pas la cote d’un acte déjà lu. Les registres de Gengenbach et les contrats conservés avant 1812 pourraient notamment départager les deux sœurs Kauffeisen.", ["SKG23", "GSU17", "SKG35", "SKG36", "SKG37", "SKG42", "GSU18", "GSU16", "GSU29"]],
+ ["Le 26 mars 1925, Walter et Walster", "La table des décès de Merlebach inscrit deux victimes de la catastrophe sur deux lignes successives. Jean s’appelle Walster, avec un s. Herbert s’appelle Walter. Dans la table de Freyming, à la même date, on lit François Herbert Walter au n° 120. Le journal distingue lui aussi les deux hommes et donne Freyming comme domicile d’Herbert. Le nom de famille et la présence de mineurs originaires de Berghaupten ont motivé la comparaison. On ne connaît aucun lien entre Herbert et la famille de Rose.", ["PXR18", "PXR19", "PXR5", "PXR6", "PXR7"]],
+ ["Lequel des deux Joseph travaillait avec les Lehmann ?", "Le journal de Bade appelle le mineur Joseph Schnurr, la presse lorraine Joseph Schnur. Joseph Antoine Schnurr, né en 1890, se marie en 1913 puis en 1918. Un autre Joseph Schnur, né en 1892, a un fils Joseph en 1915. On retrouve le prénom Élisabeth dans les deux familles. La table de Freyming donne un décès de Joseph Schnur au 27 mars 1925, le lendemain de la catastrophe. Il manque l’acte pour savoir lequel des deux foyers a été touché. Aucun mariage retrouvé ne permet d’appeler Joseph le gendre d’Adolphe Lehmann.", ["PXR28", "PXR1", "PXR5", "PXR9", "PXR20", "PXR21", "PXR22", "PXR23", "PXR24", "PXR25", "PXR26", "PXR27"]],
+ ["Un baptême pour Adolphe Lehmann ?", "Le journal d’avril 1925 situe le mineur Adolphe Lehmann dans la cinquantaine. Un baptême d’Adolf en 1874 est compatible avec cet âge. Le même résultat apparaît en cherchant à Berghaupten et à Gengenbach. Il concorde avec Josef et Wilhelmine comme prénoms des parents, tout comme une Serafina en 1878. Avant de leur rattacher le mineur de Merlebach, il manque une pièce qui cite aussi son épouse, Françoise Wussler. Les baptêmes de Bertha et de Francisca réunissent déjà les noms du couple à deux ans d’intervalle.", ["PXR29", "PXR30", "PXR32", "PXR33", "PXR31", "PXR1", "PXR2", "PXR12"]],
+ ["Catharina Öhler, de Nordrach à Gengenbach", "Une seconde piste pour la mère de Laurentius vient de Nordrach. L’arbre d’Astrid Kuckartz la dit fille de Hans Öhler et de Maria Isenmann. Il propose un mariage de ses parents le 26 janvier 1671, puis la naissance de Catharina le 2 novembre. Le relevé du mariage de son fils ne permet pas de trancher entre cette année et 1665. Pour comparer les deux hypothèses, les notes de Kurt Kastner signalent les baptêmes de Nordrach de 1608 à 1812 sur le film 905053, groupe numérique 8097628.", ["SKG115", "SKG116", "SKG117", "SKG118", "SKG99", "SKG70", "SKG46"]],
+ ["Deux cultivateurs du même prénom", "Michael Späth et Michael Suhm se retrouvent dans le registre en 1813. Le premier est le père du petit Felix, le second son parrain. L’arbre d’Astrid Kuckartz donne à l’un les prénoms Franz Michael et à l’autre Franz Michael Landelin. Leurs dates de naissance proposées, le 29 septembre 1773 pour Späth et le 18 septembre 1784 pour Suhm, restent à vérifier sur les baptêmes. La date de 1784 pose aussi une question. Benoît Fichet signale la même année un Franciscus Benedictus dans la fratrie Suhm. Les deux fiches restent distinctes.", ["RWG22", "RWG23", "SKG112", "SKG113", "SKG17", "SKG38", "SKG73"]]
  ]};
 
 dossiers.riedseltz={
@@ -2724,6 +2754,31 @@ const passagesDirects={
   manckbobitsch:['journaux',90],
   troisguenviller:['journaux',91],
   manknassweiler:['journaux',92],
+  cousinssuhm:['parentsrose',198],
+  temoinsuhm:['parentsrose',199],
+  mariagesuhm1795:['parentsrose',200],
+  parentsmichaelsuhm:['parentsrose',201],
+  deuxdispenses:['parentsrose',202],
+  huitenfantssuhm:['parentsrose',203],
+  theresia1769:['parentsrose',204],
+  soeurskauffeisen:['parentsrose',205],
+  ageskauffeisen:['parentsrose',206],
+  mariagegeorgius:['parentsrose',207],
+  wusler1725:['parentsrose',208],
+  speth1728:['parentsrose',209],
+  laurentius1734:['parentsrose',210],
+  christinageorger:['parentsrose',211],
+  susannamerx:['parentsrose',212],
+  enfantslaurentius:['parentsrose',213],
+  albertusoehler:['parentsrose',214],
+  evafaist:['parentsrose',215],
+  sondersbach1611:['parentsrose',216],
+  registressuhm:['parentsrose',217],
+  herbertwalter:['parentsrose',218],
+  deuxschnurr:['parentsrose',219],
+  adolf1874:['parentsrose',220],
+  nordrach1671:['parentsrose',221],
+  deuxmichael:['parentsrose',222],
   nocesparis:['crouvoisier',8],
   genin:['crouvoisier',9],
   saline:['crouvoisier',10],
@@ -3027,35 +3082,72 @@ function lehmannFamily(){
     <small>Le lien de Françoise avec la famille d’Anna reste hypothétique.</small>
   </figure>`;
 }
+function cousinsSuhm(){
+  const branch=(year,parent,spouse,child,role)=>`<div class="kinzig-couple">
+    <span>${role} · mariage de ${year}</span>
+    ${kinzigName(parent)}
+    ${kinzigName(spouse)}
+    <small>${child===969318?'Leur fils':'Leur fille'}</small>
+    ${kinzigName(child)}
+  </div>`;
+  return `<figure class="local-tree kinzig-index">
+    <figcaption><strong>Les deux chemins jusqu’au mariage de 1828</strong>
+    <span>Ce schéma reconstitue une parenté possible.</span></figcaption>
+    <div class="kinzig-couple">
+      <span>Grands-parents communs proposés · Gengenbach, 1760</span>
+      ${kinzigName(969450)}
+      ${kinzigName(969451)}
+    </div>
+    <div class="kinzig-rank">
+      ${branch(1795,969321,969320,969318,'Par leur fille présumée')}
+      ${branch(1805,969322,969323,969319,'Par leur fils présumé')}
+    </div>
+    <strong>Magnus épouse Theresia le 12 mai 1828.</strong>
+    <small>Le curé mentionne la dispense. Le nom des grands-parents vient des rapprochements entre les relevés.</small>
+    <button class="btn" data-center="969450">${ic('center')} Voir la descendance proposée de Georgius</button>
+  </figure>`;
+}
+// Ce dossier décrit expressément les hypothèses, même lorsque le lecteur a
+// masqué les pistes dans l’arbre. Une identité possible n’est jamais un parent.
+function kinzigRanks(id){
+  const ranks=[],seen=new Set([id]);
+  let generation=[id];
+  while(generation.length){
+    const pairs=new Map(),next=[];
+    for(const child of generation){
+      const parents=[...kinship.get(child)?.values()||[]].filter(l=>l.role==='Parents'&&!seen.has(l.id)).map(l=>l.id);
+      if(!parents.length)continue;
+      const key=parents.join('-');
+      if(!pairs.has(key))pairs.set(key,{parents,children:[]});
+      pairs.get(key).children.push(child);
+      next.push(...parents);
+    }
+    if(!pairs.size)break;
+    ranks.push([...pairs.values()]);
+    generation=[...new Set(next)];
+    generation.forEach(n=>seen.add(n));
+  }
+  return ranks;
+}
 function kinzigLine(id){
-  // Les deux arbres s’ouvrent sur une personne de Bade. On ne remonte jamais
-  // de la fiche de Rose par un lien d’identité encore incertain.
   const georg=id===969303;
-  const levels=georg?[
-    [[969303]],[[969006,969300]],
-    [[969004,969005],[969318,969319]],
-    [[969311,969312],[969314,969315],[969320,969321],[969322,969323]]
-  ]:[
-    [[969359]],[[969350,969351]],
-    [[969362,969363],[969400,969401]],
-    [[969364,969365],[969368,969369],[969402,969403],[969406,969407]]
-  ];
-  const labels=['','Ses parents','Ses grands-parents','Ses arrière-grands-parents'];
+  const labels=['Ses parents','Ses grands-parents','Ses arrière-grands-parents'];
   return `<figure class="local-tree kinzig-index">
     <figcaption><strong>${georg?'Georg Walter · 1869':'Anna Wüssler · 1882'}</strong>
     <span>Les filiations à vérifier sont indiquées sous chaque couple.</span></figcaption>
     <button class="btn" data-center="${id}">${ic('center')} Centrer l’arbre sur ${e(relatives[id].given)}</button>
-    ${levels.map((pairs,gen)=>gen?`<div class="kinzig-rank">
-      <h4>${labels[gen]}</h4>
-      ${pairs.map((pair,i)=>{
-        const child=levels[gen-1].flat()[i], uncertain=disputed.has(child);
+    ${kinzigRanks(id).map((pairs,gen)=>`<div class="kinzig-rank">
+      <h4>${labels[gen]||e(upTitle(gen))}</h4>
+      ${pairs.map(({parents,children})=>{
+        const uncertain=children.some(n=>disputed.has(n));
+        const link=children.map(n=>ofName(nameOf(relatives[n]))).join(' et ');
         return `<div class="kinzig-couple">
-          ${gen>1?`<span>${e('Parents '+ofName(nameOf(relatives[child])))}</span>`:''}
-          ${pair.map(n=>kinzigName(n)).join('')}
-          ${uncertain?'<small>Filiation à vérifier</small>':''}
+          ${gen?`<span>${e('Parents '+link)}</span>`:''}
+          ${parents.map(n=>kinzigName(n)).join('')}
+          ${uncertain?`<small>${children.length>1?'Filiations à vérifier':'Filiation à vérifier'}</small>`:''}
         </div>`;
       }).join('')}
-    </div>`:'').join('')}
+    </div>`).join('')}
     <small>${georg?'Le lien avec le mineur de Merlebach reste à établir.':'L’index ne suffit pas à identifier l’épouse de Georg.'}</small>
   </figure>`;
 }
@@ -3064,8 +3156,9 @@ function kinzigGenerations(){
     const link=([title,n,hint])=>`<button data-dossier="parentsrose" data-section="${n}">${e(title)}<small>${e(hint)}</small></button>`;
     return `<details class="kinzig-line">
       <summary>${e(name)}</summary>
-      <button class="kinzig-open" data-dossier="parentsrose" data-section="${section}">Parcourir les quatre générations ${ic('next')}</button>
+      <button class="kinzig-open" data-dossier="parentsrose" data-section="${section}">Parcourir les ${section===172?'sept':'quatre'} générations ${ic('next')}</button>
       ${link(origin)}
+      ${section===172?link(['Les grands-parents communs de Magnus et Theresia ?',198,'Deux chemins possibles vers le couple de 1760']):''}
       ${parents.map(([parent,grandparents])=>`<div class="kinzig-path">
         ${link(parent)}
         ${grandparents.map(([couple,ancestors])=>`<div>${link(couple)}${link(ancestors)}</div>`).join('')}
@@ -3108,7 +3201,7 @@ function roseLineage(){
     </div>
     <a class="rose-proof" href="${e(S.L9.url)}" target="_blank" rel="noopener noreferrer">Lire la filiation de Lucien, extrait A02 ${ic('external')}</a>
     <button class="under walter-1905" data-dossier="parentsrose" data-section="92">Le contrat de Georg et Anna en 1905 ${ic('next')}</button>
-    <div class="rose-trails"><b>Deux pistes en Forêt-Noire</b><small>Déplier quatre générations à Berghaupten. Le lien de ces familles avec Rose reste à établir.</small>
+    <div class="rose-trails"><b>Deux pistes en Forêt-Noire</b><small>Remonter jusqu’à sept générations avec Georg et quatre avec Anna. Le lien de ces familles avec Rose reste à établir.</small>
       <div class="rose-pair kinzig-pair">
         <button data-dossier="parentsrose" data-section="172">Foyer Walter<small>Georg · 1869</small></button>
         <button data-dossier="parentsrose" data-section="173">Foyer Wüssler<small>Anna · 1882</small></button>
@@ -3557,7 +3650,7 @@ function dossier(key,section) {
        ${key==='originesleydinger'&&i===112?dossierLink(key,'Où retrouver les journées de travail d’Émile ?',127):''}
        ${key==='originesleydinger'&&[51,127].includes(i)?dossierLink(key,'Les comptes de retraite des mineurs nés en 1879',128):''}
        ${key==='parentsrose'&&[2,11,17,18,22,31,33].includes(i)?dossierLink(key,'Le contrat de Georg et Anna en 1905',92):''}
-       ${key==='parentsrose'&&i===92?dossierLink(key,'Un mineur de Berghaupten en Lorraine',93)+dossierLink(key,'Anna Walter née Wußler',94)+dossierLink(key,'Les deux familles sur quatre générations',0):''}
+       ${key==='parentsrose'&&i===92?dossierLink(key,'Un mineur de Berghaupten en Lorraine',93)+dossierLink(key,'Anna Walter née Wußler',94)+dossierLink(key,'Les deux familles de Berghaupten',0):''}
        ${key==='parentsrose'&&[23,92,93].includes(i)?dossierLink(key,'La mine aux enchères en 1910',95):''}
        ${key==='parentsrose'&&[93,94].includes(i)?dossierLink(key,'Comparer les décès de Merlebach',17):''}
        ${key==='parentsrose'&&[32,93].includes(i)?dossierLink(key,'D’autres messes pour les Walter',96):''}
@@ -3756,7 +3849,7 @@ function dossier(key,section) {
        ${key==='sarre'&&[128,130].includes(i)?dossierLink(key,'Guillaume à Heerlen ?',131):''}
        ${key==='parentsrose'&&i===172?kinzigLine(969303)+dossierLink(key,'La famille d’Anna',173)+dossierLink(key,'La première fille du couple',174)+dossierLink(key,'Les deux Georg',31):''}
        ${key==='parentsrose'&&i===173?kinzigLine(969359)+dossierLink(key,'La famille de Georg',172)+dossierLink(key,'Les dix enfants du couple',35)+dossierLink(key,'Treize naissances à Schwärzenbach',108):''}
-       ${key==='parentsrose'&&[31,37,50,82,127,164,174,175,176].includes(i)?dossierLink(key,'Les quatre générations de Georg',172):''}
+       ${key==='parentsrose'&&[31,37,50,82,127,164,174,175,176].includes(i)?dossierLink(key,'Sept générations autour de Georg',172):''}
        ${key==='parentsrose'&&[33,34,35,44,54,64,108,135,170].includes(i)?dossierLink(key,'Les quatre générations d’Anna',173):''}
        ${key==='parentsrose'&&[32,39,164].includes(i)?dossierLink(key,'Theresia, née en juillet 1859',174):''}
        ${key==='parentsrose'&&[164,167,174,176].includes(i)?dossierLink(key,'Serafine et Valentin Lehmann',175):''}
@@ -3784,6 +3877,30 @@ function dossier(key,section) {
        ${key==='originesleydinger'&&[0,13,58,108,113,144].includes(i)?dossierLink(key,'Le mariage de 1928 et les parents d’Émile',150):''}
        ${key==='originesleydinger'&&[28,58,61,108,150,152].includes(i)?dossierLink(key,'La piste de Sellerbach',151):''}
        ${key==='originesleydinger'&&i===151?dossierLink(key,'Les registres de baptême',152)+dossierLink(key,'Les naissances de 1906 et 1908',58):''}
+       ${key==='parentsrose'&&[61,69,105,129,172,199,201,202,205,222].includes(i)?dossierLink(key,'Les deux chemins du mariage de 1828',198):''}
+       ${key==='parentsrose'&&i===198?cousinsSuhm()+dossierLink(key,'Michael au décès de M. Anna',199)+dossierLink(key,'La dispense du 12 mai',61)+dossierLink(key,'La famille de Georg',172):''}
+       ${key==='parentsrose'&&[69,129,198,201,204].includes(i)?dossierLink(key,'Le mariage de 1795',200):''}
+       ${key==='parentsrose'&&[104,105,198,199,200].includes(i)?dossierLink(key,'Les parents de Michael Suhm',201):''}
+       ${key==='parentsrose'&&[61,129,198].includes(i)?dossierLink(key,'Les deux dispenses',202):''}
+       ${key==='parentsrose'&&[201,207,222].includes(i)?dossierLink(key,'Les enfants Suhm',203):''}
+       ${key==='parentsrose'&&[69,200,203].includes(i)?dossierLink(key,'L’âge de Theresia',204):''}
+       ${key==='parentsrose'&&[198,200,206,207,209,210,213].includes(i)?dossierLink(key,'Les deux sœurs Kauffeisen',205):''}
+       ${key==='parentsrose'&&[199,205,213].includes(i)?dossierLink(key,'Laquelle est morte en 1814 ?',206):''}
+       ${key==='parentsrose'&&[199,203,205,208].includes(i)?dossierLink(key,'Le mariage de Georgius en 1760',207):''}
+       ${key==='parentsrose'&&i===207?dossierLink(key,'Johannes et Catharina Wusler',208):''}
+       ${key==='parentsrose'&&[200,205].includes(i)?dossierLink(key,'Jacobus Speth et Catharina Hermann',209):''}
+       ${key==='parentsrose'&&[205,211,212,213,214].includes(i)?dossierLink(key,'Le couple de 1734 et ses parents',210):''}
+       ${key==='parentsrose'&&[205,210,212].includes(i)?dossierLink(key,'Les noms de Christina',211):''}
+       ${key==='parentsrose'&&[210,211].includes(i)?dossierLink(key,'La mère de Christina',212):''}
+       ${key==='parentsrose'&&[205,206,210].includes(i)?dossierLink(key,'Les six enfants Kauffeisen',213):''}
+       ${key==='parentsrose'&&[210,215,221].includes(i)?dossierLink(key,'Albertus et Catharina',214):''}
+       ${key==='parentsrose'&&i===214?dossierLink(key,'La piste de Nordrach',221)+dossierLink(key,'Les parents proposés pour Albertus',215):''}
+       ${key==='parentsrose'&&i===215?dossierLink(key,'La piste de Sondersbach',216):''}
+       ${key==='parentsrose'&&[105,201,210,216].includes(i)?dossierLink(key,'Les registres à consulter',217):''}
+       ${key==='parentsrose'&&[185,186].includes(i)?dossierLink(key,'Herbert Walter et Jean Walster',218):''}
+       ${key==='parentsrose'&&[184,187,218].includes(i)?dossierLink(key,'Joseph Schnur ou Schnurr ?',219):''}
+       ${key==='parentsrose'&&[188,189,190].includes(i)?dossierLink(key,'Le baptême d’Adolf',220):''}
+       ${key==='parentsrose'&&[199,202,203].includes(i)?dossierLink(key,'Deux cultivateurs du même prénom',222):''}
        ${key==='fratries'&&i===0?dossierLink('journaux','La naissance de Lucien dans le journal',0):''}
        ${key==='fratries'&&i===2?dossierLink('journaux','Émile René dans la presse',1):''}
        ${key==='fratries'&&i===7?dossierLink('journaux','La restauration à Forbach',45):''}

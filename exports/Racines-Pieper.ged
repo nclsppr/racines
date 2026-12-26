@@ -61555,8 +61555,17 @@
 2 SOUR @SHSF8@
 2 SOUR @SHSF10@
 2 SOUR @SRWG22@
+2 SOUR @SSKG8@
+2 SOUR @SSKG9@
+2 SOUR @SSKG10@
+2 SOUR @SSKG80@
+2 SOUR @SSKG81@
+2 SOUR @SSKG43@
+2 SOUR @SSKG113@
+1 FAMC @F969342@
+2 STAT challenged
 1 FAMS @F969307@
-1 NOTE À Haigerach, sept de ses enfants apparaissent dans les registres de Gengenbach et de Nordrach.
+1 NOTE Le relevé du mariage de 1795 indique comme parents possibles Josephus Speth et Maria Anna Kauffeisen. À Haigerach, sept de ses enfants apparaissent dans les registres de Gengenbach et de Nordrach.
 1 SOUR @SRWG25@
 1 SOUR @SBWJ12@
 1 SOUR @SHSF1@
@@ -61565,6 +61574,13 @@
 1 SOUR @SHSF8@
 1 SOUR @SHSF10@
 1 SOUR @SRWG22@
+1 SOUR @SSKG8@
+1 SOUR @SSKG9@
+1 SOUR @SSKG10@
+1 SOUR @SSKG80@
+1 SOUR @SSKG81@
+1 SOUR @SSKG43@
+1 SOUR @SSKG113@
 0 @I969321@ INDI
 1 NAME Theresia /SUHM/
 2 GIVN Theresia
@@ -61582,8 +61598,17 @@
 2 SOUR @SHSF8@
 2 SOUR @SHSF10@
 2 SOUR @SRWG22@
+2 SOUR @SSKG5@
+2 SOUR @SSKG6@
+2 SOUR @SSKG7@
+2 SOUR @SSKG15@
+2 SOUR @SSKG79@
+2 SOUR @SSKG73@
+1 FAMC @F969341@
+2 STAT challenged
 1 FAMS @F969307@
-1 NOTE Morte à 68 ans à trois heures et demie du matin. Le registre cite son mari Michael et un témoin nommé Magnus Späth, du même hameau.
+1 NOTE Benoît Fichet donne le 13 octobre 1769 pour sa naissance, ce qui ferait 67 ans révolus à sa mort. Le mariage de 1795 renvoie à Georgius Suhm et à une Kaufeisen. Morte à 68 ans à trois heures et demie du matin. Le registre cite so
+2 CONC n mari Michael et un témoin nommé Magnus Späth, du même hameau.
 1 SOUR @SRWG25@
 1 SOUR @SRWG26@
 1 SOUR @SBWJ12@
@@ -61593,6 +61618,12 @@
 1 SOUR @SHSF8@
 1 SOUR @SHSF10@
 1 SOUR @SRWG22@
+1 SOUR @SSKG5@
+1 SOUR @SSKG6@
+1 SOUR @SSKG7@
+1 SOUR @SSKG15@
+1 SOUR @SSKG79@
+1 SOUR @SSKG73@
 0 @I969322@ INDI
 1 NAME Michael /SUHM/
 2 GIVN Michael
@@ -61604,14 +61635,29 @@
 2 SOUR @SRWG16@
 2 SOUR @SHSF1@
 2 SOUR @SRWG22@
+2 SOUR @SSKG11@
+2 SOUR @SSKG12@
+2 SOUR @SSKG13@
+2 SOUR @SSKG17@
+2 SOUR @SSKG100@
+2 SOUR @SSKG112@
+1 FAMC @F969341@
+2 STAT challenged
 1 FAMS @F969308@
 1 FAMS @F969312@
-1 NOTE En 1813, il est parrain du petit Felix Späth. Sept ans plus tard, devenu veuf, il épouse Kreszentia, sœur de son filleul.
+1 NOTE En 1814, un cultivateur du même nom est témoin au décès de M. Anna Kaufeisen. Le relevé de 1805 suggère les mêmes parents que pour Theresia, la mère de Magnus. Michael manque dans la liste des huit enfants donnée par Benoît Fic
+2 CONC het. En 1813, il est parrain du petit Felix Späth. Sept ans plus tard, devenu veuf, il épouse Kreszentia, sœur de son filleul.
 1 SOUR @SGSU1@
 1 SOUR @SBWJ12@
 1 SOUR @SRWG16@
 1 SOUR @SHSF1@
 1 SOUR @SRWG22@
+1 SOUR @SSKG11@
+1 SOUR @SSKG12@
+1 SOUR @SSKG13@
+1 SOUR @SSKG17@
+1 SOUR @SSKG100@
+1 SOUR @SSKG112@
 0 @I969323@ INDI
 1 NAME Magdalena /BAYER/
 2 GIVN Magdalena
@@ -63787,6 +63833,389 @@
 1 NOTE Le tribunal de Gengenbach le situe à Berghaupten en 1903. Avec Luise née Wußler, il choisit la communauté universelle par contrat du 23 juillet.
 1 SOUR @SLMW11@
 1 SOUR @SLMW12@
+0 @I969450@ INDI
+1 NAME Georgius /SUHM/
+2 GIVN Georgius
+2 SURN SUHM
+1 SEX M
+1 FAMC @F969343@
+2 STAT challenged
+1 FAMS @F969341@
+1 NOTE Le relevé du mariage de 1760 donne Georgius. Joanes Georgius dans l’arbre de Benoît Fichet. Son épouse Anna Maria et lui pourraient être les grands-parents communs de Magnus Späth et de Theresia Suhm.
+1 SOUR @SSKG1@
+1 SOUR @SSKG3@
+1 SOUR @SSKG4@
+1 SOUR @SSKG19@
+1 SOUR @SSKG20@
+1 SOUR @SSKG26@
+1 SOUR @SSKG73@
+1 SOUR @SSKG11@
+1 SOUR @SSKG7@
+1 SOUR @SSKG100@
+0 @I969451@ INDI
+1 NAME Anna Maria /KAUFFEISEN/
+2 GIVN Anna Maria
+2 SURN KAUFFEISEN
+1 SEX F
+1 DEAT
+2 DATE 9 OCT 1814
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SSKG100@
+2 SOUR @SSKG110@
+1 BURI
+2 DATE 11 OCT 1814
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSKG100@
+1 FAMC @F969344@
+2 STAT challenged
+1 FAMS @F969341@
+1 NOTE Le registre de Gengenbach appelle la veuve de Georg Suhm « M. Anna Kaufeisen ». Morte à trois heures de l’après-midi à 75 ans selon le curé. Michael Suhm figure en tête des témoins. Benoît Fichet propose 1737 pour sa naissanc
+2 CONC e et le 18 février 1760 pour ses noces à Gengenbach. D’autres arbres lui attribuent le baptême de 1741. Seule l’année du mariage est recoupée par les relevés. Sa sœur présumée, Maria Anna, se serait mariée un an avant elle.
+1 SOUR @SSKG2@
+1 SOUR @SSKG31@
+1 SOUR @SSKG32@
+1 SOUR @SSKG33@
+1 SOUR @SSKG71@
+1 SOUR @SSKG73@
+1 SOUR @SSKG82@
+1 SOUR @SSKG97@
+1 SOUR @SSKG98@
+1 SOUR @SSKG95@
+1 SOUR @SSKG100@
+1 SOUR @SSKG107@
+1 SOUR @SSKG110@
+0 @I969452@ INDI
+1 NAME Josephus /SPETH/
+2 GIVN Josephus
+2 SURN SPETH
+1 SEX M
+1 FAMC @F969345@
+2 STAT challenged
+1 FAMS @F969342@
+1 NOTE La forme Speth figure dans les relevés de Gengenbach. La même famille pourrait apparaître sous les graphies Spath, Spaeth et Späth. Père possible du cultivateur Michael Späth de Haigerach.
+1 SOUR @SSKG27@
+1 SOUR @SSKG29@
+1 SOUR @SSKG30@
+1 SOUR @SSKG43@
+1 SOUR @SSKG74@
+1 SOUR @SSKG8@
+1 SOUR @SSKG81@
+1 SOUR @SSKG92@
+0 @I969453@ INDI
+1 NAME Maria Anna /KAUFFEISEN/
+2 GIVN Maria Anna
+2 SURN KAUFFEISEN
+1 SEX F
+1 FAMC @F969344@
+2 STAT challenged
+1 FAMS @F969342@
+1 NOTE Épouse de Josephus Speth. L’arbre de Benoît Fichet associe cette Maria Anna au baptême de 1741 et au mariage du 19 février 1759. Le relevé recoupe l’année du mariage. Marianne Barth rattache à ce mariage la fille née en 1737
+2 CONC . L’identification du baptême reste à vérifier.
+1 SOUR @SSKG28@
+1 SOUR @SSKG29@
+1 SOUR @SSKG32@
+1 SOUR @SSKG33@
+1 SOUR @SSKG71@
+1 SOUR @SSKG74@
+1 SOUR @SSKG81@
+1 SOUR @SSKG93@
+1 SOUR @SSKG97@
+1 SOUR @SSKG98@
+1 SOUR @SSKG111@
+0 @I969454@ INDI
+1 NAME Johannes /SUHM/
+2 GIVN Johannes
+2 SURN SUHM
+1 SEX M
+1 FAMS @F969343@
+1 NOTE Joannis, dans la recherche sur le mariage de Georgius en 1760. Des arbres proposent un mariage en 1725 avec Anna Catharina Wussler. L’arbre de Benoît Fichet lui attribue les années 1703 à 1773. Le rapprochement reste à vérifier.
+1 SOUR @SSKG19@
+1 SOUR @SSKG20@
+1 SOUR @SSKG26@
+1 SOUR @SSKG22@
+1 SOUR @SSKG73@
+1 SOUR @SSKG85@
+1 SOUR @SSKG86@
+0 @I969455@ INDI
+1 NAME Catharina /WUSLER/
+2 GIVN Catharina
+2 SURN WUSLER
+1 SEX F
+1 FAMS @F969343@
+1 NOTE Le nom de la mère du marié de 1760 ressort sous Wusler avec un seul s. Deux arbres proposent Anna Catharina Wussler, née en 1707 et morte en 1757, à Schwärzenbach. On ignore encore si elle est apparentée aux Wüßler de la branch
+2 CONC e d’Anna.
+1 SOUR @SSKG20@
+1 SOUR @SSKG21@
+1 SOUR @SSKG26@
+1 SOUR @SSKG22@
+1 SOUR @SSKG73@
+1 SOUR @SSKG85@
+1 SOUR @SSKG86@
+0 @I969456@ INDI
+1 NAME Laurentius /KAUFFEISEN/
+2 GIVN Laurentius
+2 SURN KAUFFEISEN
+1 SEX M
+1 FAMC @F969346@
+2 STAT challenged
+1 FAMS @F969344@
+1 NOTE Laurenty dans l’arbre de Benoît Fichet, qui le fait vivre du 31 juillet 1697 au 27 novembre 1763. Le mariage de 1734 à Gengenbach concorde avec le prénom de Christina et les noms de ses deux parents. Les dates précises restent à c
+2 CONC ontrôler.
+1 SOUR @SSKG34@
+1 SOUR @SSKG46@
+1 SOUR @SSKG47@
+1 SOUR @SSKG48@
+1 SOUR @SSKG49@
+1 SOUR @SSKG71@
+1 SOUR @SSKG28@
+1 SOUR @SSKG31@
+1 SOUR @SSKG94@
+1 SOUR @SSKG109@
+0 @I969457@ INDI
+1 NAME Christina /GEORGER/
+2 GIVN Christina
+2 SURN GEORGER
+1 SEX F
+1 FAMC @F969347@
+2 STAT challenged
+1 FAMS @F969344@
+1 NOTE Christina Georger dans le relevé de son mariage de 1734. Le mariage de Maria Anna en 1759 répond à la forme Jerger. Celui d’Anna Maria en 1760 donne Goerger. Benoît Fichet la nomme Jorger et la fait vivre du 9 février 1713 au 14 o
+2 CONC ctobre 1768. L’orthographe et les deux dates restent à vérifier sur les actes.
+1 SOUR @SSKG34@
+1 SOUR @SSKG46@
+1 SOUR @SSKG28@
+1 SOUR @SSKG31@
+1 SOUR @SSKG71@
+1 SOUR @SSKG72@
+1 SOUR @SSKG75@
+1 SOUR @SSKG76@
+1 SOUR @SSKG77@
+1 SOUR @SSKG90@
+1 SOUR @SSKG93@
+1 SOUR @SSKG94@
+1 SOUR @SSKG95@
+1 SOUR @SSKG96@
+1 SOUR @SSKG104@
+1 SOUR @SSKG106@
+1 SOUR @SSKG107@
+1 SOUR @SSKG108@
+0 @I969458@ INDI
+1 NAME Jacobus /SPETH/
+2 GIVN Jacobus
+2 SURN SPETH
+1 SEX M
+1 FAMS @F969345@
+1 NOTE Père possible de Josephus. Le mariage de son fils présumé en 1759 répond à la recherche sous Jacobi. Une union avec une Catharina apparaît dans la même paroisse en 1728.
+1 SOUR @SSKG27@
+1 SOUR @SSKG43@
+1 SOUR @SSKG44@
+1 SOUR @SSKG45@
+1 SOUR @SSKG83@
+1 SOUR @SSKG92@
+0 @I969459@ INDI
+1 NAME Catharina /HERMANN/
+2 GIVN Catharina
+2 SURN HERMANN
+1 SEX F
+1 FAMS @F969345@
+1 NOTE Épouse possible de Jacobus Speth et mère présumée de Josephus. La recherche sur le mariage de Josephus en 1759 retrouve le nom Hermann proposé par Benoît Fichet, qui donne le 21 décembre 1773 pour son décès.
+1 SOUR @SSKG43@
+1 SOUR @SSKG44@
+1 SOUR @SSKG45@
+1 SOUR @SSKG84@
+1 SOUR @SSKG92@
+0 @I969460@ INDI
+1 NAME Albertus /KAUFFEISEN/
+2 GIVN Albertus
+2 SURN KAUFFEISEN
+1 SEX M
+1 FAMS @F969346@
+1 NOTE Alberti dans les relevés du mariage de Laurentius. Un arbre propose une naissance en 1664, une union avec Catharina Oehler en 1689 et un décès le 30 janvier 1738. Ces dates demandent à être contrôlées.
+1 SOUR @SSKG46@
+1 SOUR @SSKG47@
+1 SOUR @SSKG49@
+1 SOUR @SSKG51@
+1 SOUR @SSKG53@
+1 SOUR @SSKG69@
+1 SOUR @SSKG71@
+1 SOUR @SSKG97@
+0 @I969461@ INDI
+1 NAME Catharina /OEHLER/
+2 GIVN Catharina
+2 SURN OEHLER
+1 SEX F
+1 FAMS @F969346@
+1 NOTE La mère présumée de Laurentius apparaît sous la forme latine Catharinae Oehler. Benoît Fichet situe sa naissance vers 1665 à Nordrach et son décès au 3 avril 1729. Marianne Barth propose le 2 novembre 1671 pour sa naissance.
+1 SOUR @SSKG46@
+1 SOUR @SSKG47@
+1 SOUR @SSKG48@
+1 SOUR @SSKG51@
+1 SOUR @SSKG54@
+1 SOUR @SSKG70@
+1 SOUR @SSKG71@
+1 SOUR @SSKG97@
+1 SOUR @SSKG99@
+1 SOUR @SSKG114@
+1 SOUR @SSKG115@
+0 @I969462@ INDI
+1 NAME Maria Anna Helena /SUHM/
+2 GIVN Maria Anna Helena
+2 SURN SUHM
+1 SEX F
+1 FAMC @F969341@
+2 STAT challenged
+1 NOTE L’arbre de Benoît Fichet la place en 1761, l’année qui suit le mariage présumé de ses parents.
+1 SOUR @SSKG17@
+1 SOUR @SSKG38@
+1 SOUR @SSKG73@
+0 @I969463@ INDI
+1 NAME Maria Agatha /SUHM/
+2 GIVN Maria Agatha
+2 SURN SUHM
+1 SEX F
+1 FAMC @F969341@
+2 STAT challenged
+1 NOTE Dans l’arbre de Benoît Fichet, elle vient après Maria Anna Helena, en 1763. Les baptêmes des deux sœurs restent à retrouver.
+1 SOUR @SSKG17@
+1 SOUR @SSKG38@
+1 SOUR @SSKG73@
+0 @I969464@ INDI
+1 NAME Laurentius /SUHM/
+2 GIVN Laurentius
+2 SURN SUHM
+1 SEX M
+1 FAMC @F969341@
+2 STAT challenged
+1 NOTE L’arbre le situe en 1765. Son prénom est aussi celui du père présumé de sa mère, Laurentius Kauffeisen.
+1 SOUR @SSKG17@
+1 SOUR @SSKG38@
+1 SOUR @SSKG73@
+1 SOUR @SSKG71@
+0 @I969465@ INDI
+1 NAME Walburga /SUHM/
+2 GIVN Walburga
+2 SURN SUHM
+1 SEX F
+1 FAMC @F969341@
+2 STAT challenged
+1 NOTE L’arbre de Benoît Fichet la situe en 1776. Une Walburga figure aussi dans les relevés des mariages avec Georgii et Kaufeisen comme critères. Le baptême permettrait de comparer les deux mentions.
+1 SOUR @SSKG14@
+1 SOUR @SSKG17@
+1 SOUR @SSKG38@
+1 SOUR @SSKG39@
+1 SOUR @SSKG73@
+0 @I969466@ INDI
+1 NAME Maria Magdalena /SUHM/
+2 GIVN Maria Magdalena
+2 SURN SUHM
+1 SEX F
+1 FAMC @F969341@
+2 STAT challenged
+1 NOTE L’arbre de Benoît Fichet la place en 1778 après Walburga. Filiation et année à vérifier.
+1 SOUR @SSKG17@
+1 SOUR @SSKG38@
+1 SOUR @SSKG73@
+0 @I969467@ INDI
+1 NAME Josephus Benedictus /SUHM/
+2 GIVN Josephus Benedictus
+2 SURN SUHM
+1 SEX M
+1 FAMC @F969341@
+2 STAT challenged
+1 NOTE L’arbre de Benoît Fichet le situe en 1781. Un autre enfant y porte le second prénom Benedictus trois ans plus tard.
+1 SOUR @SSKG17@
+1 SOUR @SSKG38@
+1 SOUR @SSKG73@
+0 @I969468@ INDI
+1 NAME Franciscus Benedictus /SUHM/
+2 GIVN Franciscus Benedictus
+2 SURN SUHM
+1 SEX M
+1 FAMC @F969341@
+2 STAT challenged
+1 NOTE Le plus jeune des huit enfants indiqués dans l’arbre de Benoît Fichet, en 1784. On ignore où placer Michael dans cette fratrie.
+1 SOUR @SSKG17@
+1 SOUR @SSKG38@
+1 SOUR @SSKG73@
+0 @I969469@ INDI
+1 NAME Catharina /SUHM/
+2 GIVN Catharina
+2 SURN SUHM
+1 SEX F
+1 FAMC @F969341@
+2 STAT challenged
+1 NOTE Catharinam dans les relevés de mariages de la période 1780 à 1800. Elle répond aux critères Georgii et Kaufeisen mais manque dans la liste des huit enfants de l’arbre. Son appartenance à la fratrie est particulièrement incertain
+2 CONC e.
+1 SOUR @SSKG14@
+1 SOUR @SSKG39@
+1 SOUR @SSKG17@
+0 @I969470@ INDI
+1 NAME Marie Anna /KAUFFEISEN/
+2 GIVN Marie Anna
+2 SURN KAUFFEISEN
+1 SEX F
+1 FAMC @F969344@
+2 STAT challenged
+1 NOTE L’arbre de Benoît Fichet place cette enfant avant 1735. On ne la confond ni avec Anna Maria, épouse de Georgius Suhm, ni avec Maria Anna, épouse de Josephus Speth.
+1 SOUR @SSKG33@
+1 SOUR @SSKG71@
+1 SOUR @SSKG72@
+0 @I969471@ INDI
+1 NAME Joannes Jacobus /KAUFFEISEN/
+2 GIVN Joannes Jacobus
+2 SURN KAUFFEISEN
+1 SEX M
+1 FAMC @F969344@
+2 STAT challenged
+1 NOTE Le premier garçon signalé dans l’arbre, situé en 1735. Le baptême reste à lire.
+1 SOUR @SSKG33@
+1 SOUR @SSKG71@
+1 SOUR @SSKG72@
+0 @I969472@ INDI
+1 NAME Joannes /KAUFFEISEN/
+2 GIVN Joannes
+2 SURN KAUFFEISEN
+1 SEX M
+1 FAMC @F969344@
+2 STAT challenged
+1 NOTE L’arbre de Benoît Fichet le place en 1739, entre les deux sœurs présumées qui se marieront en 1759 et 1760.
+1 SOUR @SSKG33@
+1 SOUR @SSKG71@
+1 SOUR @SSKG72@
+0 @I969473@ INDI
+1 NAME Maria Catharina /KAUFFEISEN/
+2 GIVN Maria Catharina
+2 SURN KAUFFEISEN
+1 SEX F
+1 FAMC @F969344@
+2 STAT challenged
+1 NOTE La plus jeune des six enfants proposés dans l’arbre de Benoît Fichet, située en 1743. Année et filiation à vérifier.
+1 SOUR @SSKG33@
+1 SOUR @SSKG71@
+1 SOUR @SSKG72@
+0 @I969474@ INDI
+1 NAME Johannes Jacobus /GEORGER/
+2 GIVN Johannes Jacobus
+2 SURN GEORGER
+1 SEX M
+1 FAMS @F969347@
+1 NOTE Joannis Jacobi Georger dans la recherche sur le mariage de Christina en 1734. Jean Jacob Jorger dans l’arbre de Benoît Fichet, né le 25 mai 1676 selon lui. Le rapprochement avec l’époux de Suzanne Marxin reste à vérifier.
+1 SOUR @SSKG104@
+1 SOUR @SSKG101@
+1 SOUR @SSKG106@
+1 SOUR @SSKG75@
+0 @I969475@ INDI
+1 NAME Susanna /MERX/
+2 GIVN Susanna
+2 SURN MERX
+1 SEX F
+1 FAMS @F969347@
+1 NOTE Le relevé de Gengenbach cite Susannae Merx comme mère en 1734. La fiche de Suzanne Marxin, née avant 1680 à Sonderbach et morte le 17 mars 1763 à Haiguerach selon Benoît Fichet, pourrait la concerner.
+1 SOUR @SSKG104@
+1 SOUR @SSKG105@
+1 SOUR @SSKG106@
+1 SOUR @SSKG103@
+1 SOUR @SSKG87@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -72415,6 +72844,31 @@
 1 CHIL @I969339@
 1 CHIL @I969341@
 1 CHIL @I969343@
+1 MARR
+2 DATE 1795
+2 SOUR @SSKG5@
+2 SOUR @SSKG7@
+2 SOUR @SSKG8@
+2 SOUR @SSKG9@
+2 SOUR @SSKG10@
+2 SOUR @SSKG79@
+2 SOUR @SSKG80@
+2 SOUR @SRWG22@
+2 SOUR @SHSF3@
+2 SOUR @SHSF1@
+2 SOUR @SHSF5@
+2 SOUR @SHSF8@
+2 SOUR @SHSF10@
+2 SOUR @SBWJ12@
+2 SOUR @SRWG25@
+2 NOTE Mariage à confirmer sur le registre. Le millésime est celui des relevés des deux conjoints.
+1 SOUR @SSKG5@
+1 SOUR @SSKG7@
+1 SOUR @SSKG8@
+1 SOUR @SSKG9@
+1 SOUR @SSKG10@
+1 SOUR @SSKG79@
+1 SOUR @SSKG80@
 1 SOUR @SRWG22@
 1 SOUR @SHSF3@
 1 SOUR @SHSF1@
@@ -72431,11 +72885,17 @@
 2 DATE 1805
 2 SOUR @SGSU14@
 2 SOUR @SGSU15@
+2 SOUR @SSKG11@
+2 SOUR @SSKG12@
+2 SOUR @SSKG13@
 2 SOUR @SGSU1@
 2 SOUR @SBWJ12@
 2 NOTE Mariage à confirmer sur le registre. Le millésime est celui des relevés des deux conjoints.
 1 SOUR @SGSU14@
 1 SOUR @SGSU15@
+1 SOUR @SSKG11@
+1 SOUR @SSKG12@
+1 SOUR @SSKG13@
 1 SOUR @SGSU1@
 1 SOUR @SBWJ12@
 0 @F969309@ FAM
@@ -72844,6 +73304,121 @@
 2 NOTE Communauté universelle, Gengenbach, registre I, p. 163. La date de la cérémonie reste inconnue.
 1 SOUR @SLMW11@
 1 SOUR @SLMW12@
+0 @F969341@ FAM
+1 HUSB @I969450@
+1 WIFE @I969451@
+1 CHIL @I969321@
+1 CHIL @I969322@
+1 CHIL @I969462@
+1 CHIL @I969463@
+1 CHIL @I969464@
+1 CHIL @I969465@
+1 CHIL @I969466@
+1 CHIL @I969467@
+1 CHIL @I969468@
+1 CHIL @I969469@
+1 MARR
+2 DATE 1760
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSKG1@
+2 SOUR @SSKG2@
+2 SOUR @SSKG26@
+2 SOUR @SSKG31@
+2 SOUR @SSKG73@
+2 SOUR @SSKG100@
+2 NOTE Mariage à confirmer sur le registre de Gengenbach. Année et noms issus des relevés de mariage.
+1 SOUR @SSKG1@
+1 SOUR @SSKG2@
+1 SOUR @SSKG26@
+1 SOUR @SSKG31@
+1 SOUR @SSKG73@
+1 SOUR @SSKG100@
+0 @F969342@ FAM
+1 HUSB @I969452@
+1 WIFE @I969453@
+1 CHIL @I969320@
+1 MARR
+2 DATE 1759
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSKG27@
+2 SOUR @SSKG28@
+2 SOUR @SSKG29@
+2 SOUR @SSKG43@
+2 SOUR @SSKG74@
+2 NOTE Mariage à confirmer sur le registre de Gengenbach. Année et noms issus des relevés de mariage.
+1 SOUR @SSKG27@
+1 SOUR @SSKG28@
+1 SOUR @SSKG29@
+1 SOUR @SSKG43@
+1 SOUR @SSKG74@
+0 @F969343@ FAM
+1 HUSB @I969454@
+1 WIFE @I969455@
+1 CHIL @I969450@
+1 SOUR @SSKG26@
+1 SOUR @SSKG22@
+1 SOUR @SSKG73@
+1 SOUR @SSKG85@
+1 SOUR @SSKG86@
+0 @F969344@ FAM
+1 HUSB @I969456@
+1 WIFE @I969457@
+1 CHIL @I969470@
+1 CHIL @I969471@
+1 CHIL @I969451@
+1 CHIL @I969472@
+1 CHIL @I969453@
+1 CHIL @I969473@
+1 MARR
+2 DATE 1734
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSKG34@
+2 SOUR @SSKG46@
+2 SOUR @SSKG47@
+2 SOUR @SSKG71@
+2 SOUR @SSKG72@
+2 SOUR @SSKG94@
+2 SOUR @SSKG109@
+2 SOUR @SSKG104@
+2 NOTE Mariage à confirmer sur le registre de Gengenbach. Année et noms issus des relevés de mariage.
+1 SOUR @SSKG34@
+1 SOUR @SSKG46@
+1 SOUR @SSKG47@
+1 SOUR @SSKG71@
+1 SOUR @SSKG72@
+1 SOUR @SSKG94@
+1 SOUR @SSKG109@
+1 SOUR @SSKG104@
+0 @F969345@ FAM
+1 HUSB @I969458@
+1 WIFE @I969459@
+1 CHIL @I969452@
+1 SOUR @SSKG43@
+1 SOUR @SSKG44@
+1 SOUR @SSKG45@
+1 SOUR @SSKG92@
+1 SOUR @SSKG83@
+1 SOUR @SSKG84@
+0 @F969346@ FAM
+1 HUSB @I969460@
+1 WIFE @I969461@
+1 CHIL @I969456@
+1 SOUR @SSKG46@
+1 SOUR @SSKG47@
+1 SOUR @SSKG48@
+1 SOUR @SSKG49@
+1 SOUR @SSKG69@
+1 SOUR @SSKG70@
+1 SOUR @SSKG97@
+0 @F969347@ FAM
+1 HUSB @I969474@
+1 WIFE @I969475@
+1 CHIL @I969457@
+1 SOUR @SSKG104@
+1 SOUR @SSKG105@
+1 SOUR @SSKG106@
+1 SOUR @SSKG75@
+1 SOUR @SSKG87@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -98459,4 +99034,423 @@
 0 @SNMG42@ SOUR
 1 TITL Filae • Nicolas Mank au mariage de Berthe Lehmann en 1930, relevé avec deux conjoints
 1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Berthe&pfn=Nicolas&pln=Mank&sy=1930&ey=1930&yf=5
+0 @SSKG1@ SOUR
+1 TITL Filae • Gengenbach, mariage de Georgius Suhm et Anna Kauffeisen, 1760, relevé et arbre
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Georgius&pln=Kauffeisen&pfn=Anna&sy=1760&ey=1760&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG2@ SOUR
+1 TITL Filae • Gengenbach, Anna Maria Kauffeisen et Georgius Suhm, mariage de 1760 et année 1737 proposée par Benoit.F186
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Anna&pln=Suhm&pfn=Georgius&sy=1760&ey=1760&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG3@ SOUR
+1 TITL Filae • Père du marié de 1760, recherche avec Joannis
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Georgius&pln=Kauffeisen&pfn=Anna&sy=1760&ey=1760&yf=5&ffn=Joannis
+0 @SSKG4@ SOUR
+1 TITL Filae • Mère du marié de 1760, recherche avec Catharinae
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Georgius&pln=Kauffeisen&sy=1760&ey=1760&yf=5&mfn=Catharinae
+0 @SSKG5@ SOUR
+1 TITL Filae • Theresia Suhm et Michael Spaeth en 1795, critères Georgii et Annae Kaufeisen
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Georgii&mfn=Annae&pfn=Michael&pln=Spaeth&mln=Kaufeisen&sy=1795&ey=1795&yf=5
+0 @SSKG6@ SOUR
+1 TITL Filae • Theresia Suhm, mariage de 1795, autre prénom de la mère, Mariae
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Georgii&mfn=Mariae&pfn=Michael&pln=Spaeth&mln=Kaufeisen
+0 @SSKG7@ SOUR
+1 TITL Filae • Theresia Suhm, mariage de 1795, recherche par les deux parents, Suhm et Kaufeisen
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Theresia&ffn=Georgii&mfn=Annae+Mariae&pfn=Michael&pln=Spaeth&mln=Kaufeisen&fln=Suhm
+0 @SSKG8@ SOUR
+1 TITL Filae • Michael Spaeth, mariage de 1795 avec Theresia Suhm, père Josephi et mère Kaufeisen
+1 NOTE https://www.filae.com/search?ln=Spaeth&fn=Michael&pln=Suhm&pfn=Theresia&ffn=Josephi&mln=Kaufeisen&sy=1795&ey=1795&yf=5
+0 @SSKG9@ SOUR
+1 TITL Filae • Michael Spaeth, mariage de 1795 avec le prénom maternel Mariae
+1 NOTE https://www.filae.com/search?ln=Spaeth&fn=Michael&pln=Suhm&pfn=Theresia&ffn=Josephi&mln=Kaufeisen&sy=1795&ey=1795&yf=5&mfn=Mariae
+0 @SSKG10@ SOUR
+1 TITL Filae • Michael Spaeth, mariage de 1795 avec le prénom maternel Annae
+1 NOTE https://www.filae.com/search?ln=Spaeth&fn=Michael&pln=Suhm&pfn=Theresia&ffn=Josephi&mln=Kaufeisen&sy=1795&ey=1795&yf=5&mfn=Annae
+0 @SSKG11@ SOUR
+1 TITL Filae • Michael Suhm et Magdalena Bayer en 1805, recherche sous Joannis Georgii Suhm et Mariae Annae Kaufeisen
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&pfn=Magdalena&ffn=Joannis+Georgii&mfn=Mariae+Annae&mln=Kaufeisen&fln=Suhm&sy=1805&ey=1805&yf=5
+0 @SSKG12@ SOUR
+1 TITL Filae • Michael Suhm, mariage de 1805 avec Georgii et Annae Kaufeisen
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&pfn=Magdalena&ffn=Georgii&mfn=Annae&mln=Kaufeisen&sy=1805&ey=1805&yf=5
+0 @SSKG13@ SOUR
+1 TITL Filae • Michael Suhm, mariage de 1805 avec Joannis et Mariae Kaufeisen
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&pfn=Magdalena&ffn=Joannis&mfn=Mariae&mln=Kaufeisen&sy=1805&ey=1805&yf=5
+0 @SSKG14@ SOUR
+1 TITL Filae • Les quatre mariages Suhm, prénoms de Georgii et nom de Kaufeisen
+1 NOTE https://www.filae.com/search?ln=Suhm&ffn=Georgii&mln=Kaufeisen
+0 @SSKG15@ SOUR
+1 TITL Filae • Benoit.F186, Maria Theresia Suhm, née en 1769, épouse Spath, recherche par Joanes
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Theresia&pln=Spath&sy=1769&ey=1769&yf=5&ffn=Joanes
+0 @SSKG16@ SOUR
+1 TITL Filae • Benoit.F186, les parents de Maria Theresia sous Georgius Suhm et Anna
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Theresia&pln=Spath&sy=1769&ey=1769&yf=5&ffn=Georgius&mfn=Anna&fln=Suhm
+0 @SSKG17@ SOUR
+1 TITL Filae • Benoit.F186, huit enfants Suhm cités de 1761 à 1784 sous les prénoms Georgius et Anna
+1 NOTE https://www.filae.com/search?ln=Suhm&ffn=Georgius&mfn=Anna&sy=1745&ey=1795&yf=5
+0 @SSKG18@ SOUR
+1 TITL Filae • Relevés au nom de Suhm avec les variantes latines Georgii et Annae
+1 NOTE https://www.filae.com/search?ln=Suhm&ffn=Georgii&mfn=Annae&sy=1770&ey=1845&yf=5
+0 @SSKG19@ SOUR
+1 TITL Filae • Mariage de 1760, Georgius Suhm, père Joannis Suhm et mère Catharinae, époux d’Anna Kauffeisen
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Georgius&pln=Kauffeisen&sy=1760&ey=1760&yf=5&ffn=Joannis&fln=Suhm&mfn=Catharinae
+0 @SSKG20@ SOUR
+1 TITL Filae • Mariage de Georgius Suhm avec Anna Kauffeisen en 1760, parents recherchés Joannis et Catharinae Wusler
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Georgius&pln=Kauffeisen&sy=1760&ey=1760&yf=5&ffn=Joannis&mfn=Catharinae&mln=Wusler
+0 @SSKG21@ SOUR
+1 TITL Filae • Recherche du mariage de 1760, même requête avec le nom Wussler, sans résultat
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Georgius&pln=Kauffeisen&sy=1760&ey=1760&yf=5&ffn=Joannis&mfn=Catharinae&mln=Wussler
+0 @SSKG22@ SOUR
+1 TITL Geneanet • Reichenbach, arbres de mary0812 et akuckartz, Anna Catharina Wussler et Johannes Suhm, union en 1725
+1 NOTE https://en.geneanet.org/fonds/individus/?go=1&nom=WUSSLER&place__0__=Reichenbach&size=50
+0 @SSKG23@ SOUR
+1 TITL Kastners • Mariages de Gengenbach de 1625 à 1773, film 891255, groupe numérique 7945825, références de la famille Zimmermann
+1 NOTE https://www.kastners.info/schwarzwald.html#F22999
+0 @SPXR18@ SOUR
+1 TITL AD Moselle • Merlebach, décès de Herbert Walter sous Jean Walster, 26 mars 1925, 9 NUM /8E462, vue 343
+1 NOTE https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/343
+0 @SPXR19@ SOUR
+1 TITL AD Moselle • Freyming, François Herbert Walter, 26 mars 1925, n° 120, 9 NUM /8E243, vue 340 à droite
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/340
+0 @SPXR20@ SOUR
+1 TITL Filae • Les deux mariages de Joseph Antoine Schnurr, né en 1890, sous le filtre de Berghaupten
+1 NOTE https://www.filae.com/search?ln=Schnurr&fn=Joseph&lon=7.98672&lat=48.40602&gid=2950492&fc=PPLA4&di=2925180&ri=2953481&pn=Berghaupten%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1890&ey=1890&yf=5
+0 @SPXR21@ SOUR
+1 TITL Filae • Joseph Antoine Schnurr, union de 1913
+1 NOTE https://www.filae.com/search?ln=Schnurr&fn=Joseph&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1913&ey=1913&yf=5
+0 @SPXR22@ SOUR
+1 TITL Filae • Alfred Joseph Schnurr en 1914, père Joseph Antoine
+1 NOTE https://www.filae.com/search?ln=Schnurr&fn=Joseph&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1914&ey=1914&yf=5
+0 @SPXR23@ SOUR
+1 TITL Filae • Joseph Antoine Schnurr, union de 1918
+1 NOTE https://www.filae.com/search?ln=Schnurr&fn=Joseph&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1918&ey=1918&yf=5
+0 @SPXR24@ SOUR
+1 TITL Filae • Le prénom Élisabeth autour de Joseph Schnurr à Freyming-Merlebach
+1 NOTE https://www.filae.com/search?ln=Schnurr&fn=Joseph&pfn=Elisabeth&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1908&ey=1926&yf=5
+0 @SPXR25@ SOUR
+1 TITL Filae • Recherche Schnurr et Lehmann, sans résultat dans les relevés consultés
+1 NOTE https://www.filae.com/search?ln=Schnurr&fn=Joseph&pln=Lehmann&sy=1910&ey=1925&yf=5
+0 @SPXR26@ SOUR
+1 TITL Filae • Joseph Schnur et Élisabeth, autre foyer, époux né en 1892
+1 NOTE https://www.filae.com/search?ln=Schnur&fn=Joseph&pfn=Elisabeth&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1908&ey=1926&yf=5
+0 @SPXR27@ SOUR
+1 TITL Filae • Joseph Schnur, naissance de 1915
+1 NOTE https://www.filae.com/search?ln=Schnur&fn=Joseph&sy=1912&ey=1915&yf=5&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPXR28@ SOUR
+1 TITL AD Moselle • Freyming, Joseph Schnur, 27 mars 1925, n° 36, 9 NUM /8E243, vue 336
+1 NOTE https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/336
+0 @SPXR29@ SOUR
+1 TITL Filae • Baptême d’Adolf Lehmann, filtre Berghaupten de 1867 à 1876
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Adolf&lon=7.98672&lat=48.40602&gid=2950492&fc=PPLA4&di=2925180&ri=2953481&pn=Berghaupten%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1867&ey=1876&yf=5
+0 @SPXR30@ SOUR
+1 TITL Filae • Baptême d’Adolf Lehmann, vérification à Gengenbach
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Adolphe&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1867&ey=1876&yf=5
+0 @SPXR31@ SOUR
+1 TITL Filae • Bertha et Francisca Lehmann avec Adolf et le nom de Wussler, baptêmes de 1897 et 1899
+1 NOTE https://www.filae.com/search?ln=Lehmann&ffn=Adolf&mln=Wussler&sy=1894&ey=1915&yf=5
+0 @SPXR32@ SOUR
+1 TITL Filae • Baptême d’Adolf Lehmann en 1874 avec Josef et Wilhelmine
+1 NOTE https://www.filae.com/search?ln=Lehmann&ffn=Josef&mfn=Wilhelmine&fn=Adolf&sy=1874&ey=1874&yf=5&lon=7.98672&lat=48.40602&gid=2950492&fc=PPLA4&di=2925180&ri=2953481&pn=Berghaupten%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf
+2 CONC =1
+0 @SPXR33@ SOUR
+1 TITL Filae • Baptêmes Lehmann sous les prénoms Josef et Wilhelmine, 1855–1890
+1 NOTE https://www.filae.com/search?ln=Lehmann&ffn=Josef&mfn=Wilhelmine&sy=1855&ey=1890&yf=5
+0 @SSKG26@ SOUR
+1 TITL Filae • Gengenbach, Georgius Suhm avec Anna Maria Kauffeisen, 1760, les deux époux et les deux parents du marié, Joannis Suhm et Catharinae Wusler
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Georgius&pln=Kauffeisen&sy=1760&ey=1760&yf=5&ffn=Joannis&mfn=Catharinae&mln=Wusler&fln=Suhm&pfn=Anna+Maria&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+Distri
+2 CONC ct+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG27@ SOUR
+1 TITL Filae • Gengenbach, Josephus Speth fils de Jacobi et époux Kauffeisen, 1759
+1 NOTE https://www.filae.com/search?ln=Speth&fn=Josephus&pln=Kauffeisen&ffn=Jacobi&pfn=Anna&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1759&ey
+2 CONC =1759&yf=5
+0 @SSKG28@ SOUR
+1 TITL Filae • Gengenbach, Maria Anna Kauffeisen et Josephus Speth, 1759, critères Laurentii et Christinae
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Anna&ffn=Laurentii&pfn=Josephus&pln=Speth&mfn=Christinae&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemag
+2 CONC ne&pf=1&sy=1759&ey=1759&yf=5
+0 @SSKG29@ SOUR
+1 TITL Geneanet • Relevé FamilySearch du mariage de Josephus Speth et Maria Anna Kauffeisen, paroisse catholique de Gengenbach
+1 NOTE https://www.geneanet.org/fonds/individus/?go=1&nom=SPETH&prenom=Josephus&size=50
+0 @SSKG30@ SOUR
+1 TITL Filae • Recherche des époux de 1759 sous les noms de Spath et Kauffeisen dans les arbres
+1 NOTE https://www.filae.com/search?ln=Spath&pln=Kauffeisen&pfn=Anna&sy=1759&ey=1759&yf=5
+0 @SSKG31@ SOUR
+1 TITL Filae • Gengenbach, Anna Maria Kauffeisen et Georgius Suhm, 1760, critères Laurentii et Christinae
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Anna&pln=Suhm&pfn=Georgius&sy=1760&ey=1760&yf=5&ffn=Laurentii&mfn=Christinae&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-W
+2 CONC urtemberg%2C+Allemagne&pf=1
+0 @SSKG32@ SOUR
+1 TITL Filae • Gengenbach, deux mariages de femmes Kauffeisen sous les prénoms de Laurentii et Christinae
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&ffn=Laurentii&mfn=Christinae&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG33@ SOUR
+1 TITL Filae • Benoit.F186, six enfants Kauffeisen, de 1735 à 1743
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&ffn=Laurent*&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG34@ SOUR
+1 TITL Filae • Gengenbach, mariage de Laurentius Kauffeisen avec une Christina en 1734
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Laurentius&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&pfn=Christina&sy=1734&ey=1734&yf=5
+0 @SSKG35@ SOUR
+1 TITL FamilySearch • Recherche du mariage de Laurentius Kauffeisen dans le lot M94363-3, année 1734
+1 NOTE https://www.familysearch.org/search/record/results?count=50&q.batchNumber=M943633&q.surname=Kauffeisen&q.givenName=Laurentius&q.marriageLikeDate.from=1734&q.marriageLikeDate.to=1734
+0 @SSKG36@ SOUR
+1 TITL FamilySearch • Recherche de l’union Speth et Kauffeisen dans le lot M94363-3, année 1759
+1 NOTE https://www.familysearch.org/search/record/results?count=50&q.batchNumber=M943633&q.surname=Speth&q.spouseSurname=Kauffeisen&q.marriageLikeDate.from=1759&q.marriageLikeDate.to=1759
+0 @SSKG37@ SOUR
+1 TITL FamilySearch • Recherche de l’union Suhm et Kauffeisen dans le lot M94363-3, année 1760
+1 NOTE https://www.familysearch.org/search/record/results?count=50&q.batchNumber=M943633&q.surname=Suhm&q.spouseSurname=Kauffeisen&q.marriageLikeDate.from=1760&q.marriageLikeDate.to=1760
+0 @SSKG38@ SOUR
+1 TITL Filae • Les huit enfants attribués à Georgius Suhm et à une Kauffeisen dans l’arbre de Benoit.F186
+1 NOTE https://www.filae.com/search?ln=Suhm&ffn=Georgius&mln=Kauffeisen&sy=1755&ey=1790&yf=5
+0 @SSKG39@ SOUR
+1 TITL Filae • Mariages de Walburga, Catharinam et Theresia Suhm avec les critères Georgii et Kaufeisen, 1780–1800
+1 NOTE https://www.filae.com/search?ln=Suhm&ffn=Georgii&mln=Kaufeisen&sy=1780&ey=1800&yf=5
+0 @SSKG40@ SOUR
+1 TITL Filae • Localisation du mariage de Michael Suhm et Magdalena Bayer en 1805, essai à Gengenbach sans résultat
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Michael&pln=Bayer&mln=Kaufeisen&sy=1805&ey=1805&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG41@ SOUR
+1 TITL Filae • Localisation du mariage de Theresia Suhm et Michael Spaeth en 1795, essai à Gengenbach sans résultat
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Theresia&pln=Spaeth&mln=Kaufeisen&sy=1795&ey=1795&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG42@ SOUR
+1 TITL FamilySearch • Recherche de l’union Spaeth et Suhm dans le lot M94363-4, année 1795
+1 NOTE https://www.familysearch.org/search/record/results?count=50&q.batchNumber=M943634&q.surname=Spaeth&q.spouseSurname=Suhm&q.marriageLikeDate.from=1795&q.marriageLikeDate.to=1795
+0 @SSKG43@ SOUR
+1 TITL Filae • Gengenbach, Josephus Speth et Anna Kauffeisen, recherche conjointe avec les parents Jacobi et Catharinae, 1759
+1 NOTE https://www.filae.com/search?ln=Speth&fn=Josephus&pln=Kauffeisen&pfn=Anna&ffn=Jacobi&mfn=Catharinae&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&
+2 CONC pf=1&sy=1759&ey=1759&yf=5
+0 @SSKG44@ SOUR
+1 TITL Filae • Gengenbach, Jacobus Speth et une Catharina, 1728
+1 NOTE https://www.filae.com/search?ln=Speth&fn=Jacobus&pfn=Catharina&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1728&ey=1728&yf=5
+0 @SSKG45@ SOUR
+1 TITL Filae • Gengenbach, mariages Speth avec les prénoms de Jacobi et de Catharinae
+1 NOTE https://www.filae.com/search?ln=Speth&ffn=Jacobi&mfn=Catharinae&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG46@ SOUR
+1 TITL Filae • Gengenbach, mariage de Laurentius Kauffeisen avec Christina en 1734, critères Alberti et Catharinae Oehler
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Laurentius&ffn=Alberti&mfn=Catharinae&mln=Oehler&pfn=Christina&sy=1734&ey=1734&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C
+2 CONC +Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG47@ SOUR
+1 TITL Filae • Gengenbach, mariage de Laurentius en 1734, recherche avec les noms de ses deux parents
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&pln=Oehler&fn=Alberti&pfn=Catharinae&sy=1734&ey=1734&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne
+2 CONC &pf=1
+0 @SSKG48@ SOUR
+1 TITL Filae • Gengenbach, Catharinae Oehler citée comme mère dans les relevés des mariages
+1 NOTE https://www.filae.com/search?ln=Oehler&pln=Kauffeisen&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG49@ SOUR
+1 TITL Filae • Gengenbach, Alberti Kauffeisen cité comme père dans les relevés des mariages
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&pln=Oehler&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG51@ SOUR
+1 TITL Filae • Arbre de Benoit.F186, mariage attribué à Albertus Kauffeisen et Catharina Oehler en 1689
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Albertus&pln=Oehler&pfn=Catharina&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1689&ey=1689
+2 CONC &yf=5
+0 @SSKG52@ SOUR
+1 TITL Filae • Arbre de Benoit.F186, année 1689, parents proposés pour Albertus, Georgius et Eva Faist
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Albertus&pln=Oehler&pfn=Catharina&ffn=Georgius&mln=Faist&mfn=Eva&sy=1689&ey=1689&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%
+2 CONC 2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG53@ SOUR
+1 TITL Filae • Arbre de Benoit.F186, Albertus Kauffeisen en 1664
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Albertus&ffn=Georgius&mln=Faist&mfn=Eva&sy=1664&ey=1664&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+All
+2 CONC emagne&pf=1
+0 @SSKG54@ SOUR
+1 TITL Filae • Arbre de Benoit.F186, Catharina Oehler en 1665
+1 NOTE https://www.filae.com/search?ln=Oehler&fn=Catharina&pln=Kauffeisen&pfn=Albertus&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1665&ey=1665
+2 CONC &yf=5
+0 @SSKG55@ SOUR
+1 TITL Filae • Arbre de Benoit.F186, enfants attribués à Albertus et Catharina, de 1690 à 1694
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&ffn=Albertus&mln=Oehler&mfn=Catharina
+0 @SSKG56@ SOUR
+1 TITL Filae • Arbre de Benoit.F186, Georgius Kauffeisen, né en 1633, union proposée en 1658
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Georgius&pln=Faist&pfn=Eva&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1658&ey=1658&yf=5
+0 @SSKG57@ SOUR
+1 TITL Filae • Arbre de Benoit.F186, Eva Faist, née en 1631, union proposée en 1658
+1 NOTE https://www.filae.com/search?ln=Faist&fn=Eva&pln=Kauffeisen&pfn=Georgius&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1&sy=1658&ey=1658&yf=5
+0 @SSKG58@ SOUR
+1 TITL Filae • Arbre de Benoit.F186, sept enfants attribués à Georgius Kauffeisen et Eva Faist
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&ffn=Georgius&mln=Faist&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG59@ SOUR
+1 TITL Geneanet • Arbres où figure Eva Faist, dates divergentes pour son mariage, 1658 ou 1668
+1 NOTE https://no.geneanet.org/fonds/individus/?go=1&nom=FAIST&page=2&prenom=Eva&size=50
+0 @SSKG60@ SOUR
+1 TITL FamilySearch • Recherche Kauffeisen et Oehler dans le lot M94363-3, année 1689
+1 NOTE https://www.familysearch.org/search/record/results?count=50&q.batchNumber=M943633&q.surname=Kauffeisen&q.spouseSurname=Oehler&q.marriageLikeDate.from=1689&q.marriageLikeDate.to=1689
+0 @SSKG61@ SOUR
+1 TITL FamilySearch • Recherche Kauffeisen et Faist dans le lot M94363-3, de 1658 à 1668
+1 NOTE https://www.familysearch.org/search/record/results?count=50&q.batchNumber=M943633&q.surname=Kauffeisen&q.spouseSurname=Faist&q.marriageLikeDate.from=1658&q.marriageLikeDate.to=1668
+0 @SSKG62@ SOUR
+1 TITL Filae • Deux arbres proposant Hans et Anna Bruderlin comme parents de Georgius Kauffeisen
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Georgius&ffn=Hans&mfn=Anna&mln=Bruderlin&sy=1633&ey=1633&yf=5
+0 @SSKG63@ SOUR
+1 TITL Filae • Arbre de Benoit.F186, les parents proposés pour Georgius et son épouse Eva Faist
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Georgius&pln=Faist&pfn=Eva&ffn=Hans&mfn=Anna&sy=1658&ey=1658&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2
+2 CONC C+Allemagne&pf=1
+0 @SSKG64@ SOUR
+1 TITL Geneanet • Arbre de schweikert, fratrie de Barbara Kauffeisen, fille de Hans et Anna Brüderle
+1 NOTE https://gw.geneanet.org/schweikert?lang=de&n=kauffeisen&p=barbara
+0 @SSKG65@ SOUR
+1 TITL Geneanet • Arbre de schweikert, Hans Kauffeisen, les parents proposés et le mariage de 1611 à Sondersbach
+1 NOTE https://gw.geneanet.org/schweikert?lang=de&n=kauffeisen&p=hans
+0 @SSKG66@ SOUR
+1 TITL Geneanet • Arbre de schweikert, Anna Brüderle et sa famille à Gengenbach
+1 NOTE https://gw.geneanet.org/schweikert?lang=de&n=bruderle&p=anna
+0 @SSKG67@ SOUR
+1 TITL Historischer Verein für Mittelbaden • Die Ortenau, 1940, vue 75, début du registre des mariages de Gengenbach en mai 1625
+1 NOTE https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/18722/file/BLB_Ortenau_1940.pdf#page=75
+0 @SSKG68@ SOUR
+1 TITL Geneanet • Arbre de schweikert, Georgius Kauffeisen, baptême proposé le 13 avril 1633 et union du 16 février 1658, d’après Benoît Fichet
+1 NOTE https://gw.geneanet.org/schweikert?lang=de&n=kauffeisen&p=georgius
+0 @SSKG69@ SOUR
+1 TITL Geneanet • Arbre de Benoît Fichet, Albertus Kauffeisen et Catharina Oehler, mariage attribué au 11 avril 1689
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=kauffeisen&p=albertus
+0 @SSKG70@ SOUR
+1 TITL Geneanet • Arbre de Benoît Fichet, Catharina Oehler, décès attribué au 3 avril 1729
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=oehler&p=catharina
+0 @SSKG71@ SOUR
+1 TITL Geneanet • Arbre de Benoît Fichet, Laurenty Kauffeisen, union du 21 juin 1734 et enfants du couple
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=kauffeisen&p=laurenty
+0 @SSKG72@ SOUR
+1 TITL Geneanet • Arbre de Benoît Fichet, Christina Jorger, épouse de Laurenty Kauffeisen
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=jorger&p=christina
+0 @SSKG73@ SOUR
+1 TITL Geneanet • Arbre de Benoît Fichet, Joanes Georgius Suhm, époux d’Anna Maria le 18 février 1760
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=joanes+georgius
+0 @SSKG74@ SOUR
+1 TITL Geneanet • Arbre de Benoît Fichet, Maria Anna Kauffeisen, épouse de Josephi Spath le 19 février 1759
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=kauffeisen&oc=1&p=maria+anna
+0 @SSKG75@ SOUR
+1 TITL Geneanet • Arbre de Benoît Fichet, Jean Jacob Jorger et Suzanne Marxin, union proposée le 31 mai 1697
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=jorger&p=jean+jacob
+0 @SSKG76@ SOUR
+1 TITL Filae • Recherche sans résultat sous Jorger, épouse de Laurentius Kauffeisen en 1734 à Gengenbach
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Laurentius&ffn=Alberti&mfn=Catharinae&mln=Oehler&pfn=Christina&pln=Jorger&sy=1734&ey=1734&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+
+2 CONC Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG77@ SOUR
+1 TITL Filae • Recherche sans résultat sous Jorger pour la mère des mariées Kauffeisen, 1759 et 1760
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&ffn=Laurentii&mfn=Christinae&mln=Jorger&sy=1759&ey=1760&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allema
+2 CONC gne&pf=1
+0 @SSKG78@ SOUR
+1 TITL Geneanet • Benoît Fichet, liste des membres de la famille Kauffeisen
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&m=N&v=KAUFFEISEN
+0 @SSKG79@ SOUR
+1 TITL Geneanet • Benoît Fichet, Maria Theresia Suhm, de 1769 à 1837
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&oc=1&p=maria+theresia
+0 @SSKG80@ SOUR
+1 TITL Geneanet • Benoît Fichet, Michael Spath, union proposée le 12 janvier 1795 à Gengenbach
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=spath&p=michael
+0 @SSKG81@ SOUR
+1 TITL Geneanet • Benoît Fichet, Josephi Spath et Maria Anna Kauffeisen, parents de Michael
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=spath&p=josephi
+0 @SSKG82@ SOUR
+1 TITL Geneanet • Benoît Fichet, Anna Maria Kauffeisen et Joanes Georgius Suhm
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=kauffeisen&oc=4&p=anna+maria
+0 @SSKG83@ SOUR
+1 TITL Geneanet • Benoît Fichet, Jacobi Spath et Catharina Hermann, mariage du 16 août 1728
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=spath&p=jacobi
+0 @SSKG84@ SOUR
+1 TITL Geneanet • Benoît Fichet, Catharina Hermann et ses trois fils
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=hermann&p=catharina
+0 @SSKG85@ SOUR
+1 TITL Geneanet • Benoît Fichet, Joannis Suhm à Schwarzenbach
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=suhm&p=joannis
+0 @SSKG86@ SOUR
+1 TITL Geneanet • Benoît Fichet, Catharina Wusler et le mariage du 10 novembre 1725
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=wusler&p=catharina
+0 @SSKG87@ SOUR
+1 TITL Geneanet • Benoît Fichet, Suzanne Marxin, morte à Haiguerach en 1763
+1 NOTE https://gw.geneanet.org/fichbenlax?lang=en&n=marxin&p=suzanne
+0 @SSKG89@ SOUR
+1 TITL Geneanet • Fiche d’Eva Faisst à Pfaffenbach, 1631, parents proposés Michael et Ursula Brüderle
+1 NOTE https://gw.geneanet.org/schweikert?lang=de&n=faisst&p=eva
+0 @SSKG90@ SOUR
+1 TITL Filae • Maria Anna Kauffeisen, union de 1759 ou 1760, mère sous Christinae Jerger
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&ffn=Laurentii&mfn=Christinae&mln=Jerger&sy=1759&ey=1760&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allema
+2 CONC gne&pf=1
+0 @SSKG91@ SOUR
+1 TITL Filae • Anna Maria Kauffeisen, union de 1759 ou 1760, le nom de sa mère commence par G dans le relevé
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Anna&ffn=Laurentii&mfn=Christinae&mln=G*&sy=1759&ey=1760&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Al
+2 CONC lemagne&pf=1
+0 @SSKG92@ SOUR
+1 TITL Filae • Gengenbach, Josephus Speth au mariage de 1759 avec les critères Jacobi et Catharinae Hermann
+1 NOTE https://www.filae.com/search?ln=Speth&fn=Josephus&ffn=Jacobi&mfn=Catharinae&mln=Hermann&sy=1759&ey=1759&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+A
+2 CONC llemagne&pf=1
+0 @SSKG93@ SOUR
+1 TITL Filae • Gengenbach, Maria Anna Kauffeisen épouse Speth en 1759, critères Laurentii et Christinae Jerger
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Anna&ffn=Laurentii&mfn=Christinae&mln=Jerger&pln=Speth&sy=1759&ey=1759&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wu
+2 CONC rtemberg%2C+Allemagne&pf=1
+0 @SSKG94@ SOUR
+1 TITL Filae • Gengenbach, Christina Georger, épouse de Laurentius Kauffeisen, mariage de 1734
+1 NOTE https://www.filae.com/search?ln=Georger&fn=Christina&pln=Kauffeisen&pfn=Laurentius&sy=1734&ey=1734&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allema
+2 CONC gne&pf=1
+0 @SSKG95@ SOUR
+1 TITL Filae • Gengenbach, Anna Maria Kauffeisen et Georgius Suhm en 1760, recherche sous Laurentii et Christinae, initiale G
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Anna&ffn=Laurentii&mfn=Christinae&mln=G*&pln=Suhm&sy=1760&ey=1760&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemb
+2 CONC erg%2C+Allemagne&pf=1
+0 @SSKG96@ SOUR
+1 TITL Filae • Gengenbach, recherche du mariage Kauffeisen de 1760 sous le nom maternel Georger, sans résultat
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Anna&ffn=Laurentii&mfn=Christinae&mln=Georger&sy=1760&ey=1760&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%
+2 CONC 2C+Allemagne&pf=1
+0 @SSKG97@ SOUR
+1 TITL Geneanet • Arbre de Marianne Barth, Albert Kauffeisen, ses descendants et les mariages des deux petites-filles
+1 NOTE https://gw.geneanet.org/mary0812?lang=no&n=kauffeisen&p=albert
+0 @SSKG98@ SOUR
+1 TITL Geneanet • Arbre d’Astrid Kuckartz, Maria Anna Kauffeisen, proposition de décès le 9 octobre 1814 à Schwärzenbach
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=kauffeisen&p=maria+anna
+0 @SSKG99@ SOUR
+1 TITL Paroisse Saint-Ulrich de Nordrach • Historique de la paroisse, autonome depuis 1608
+1 NOTE https://seelsorgeeinheit-zell.de/pfarreien-kirchen-kloster/nordrach/
+0 @SSKG100@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1627, Gengenbach, décès du 9 octobre 1814, p. 35 n° 292 à droite, M. Anna Kaufeisen, veuve de Georg Suhm
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-89
+0 @SSKG101@ SOUR
+1 TITL Filae • Gengenbach, Christina Georger en 1734, mariage avec Laurentius Kauffeisen et critères Joannis Jacobi Georger et Susannae
+1 NOTE https://www.filae.com/search?ln=Georger&fn=Christina&pln=Kauffeisen&pfn=Laurentius&sy=1734&ey=1734&ffn=Joannis+Jacobi&fln=Georger&mfn=Susannae&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+Distr
+2 CONC ict+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG102@ SOUR
+1 TITL Filae • Gengenbach, Christina Georger en 1734, recherche avec les deux prénoms du père et Susannae, initiale M
+1 NOTE https://www.filae.com/search?ln=Georger&fn=Christina&pln=Kauffeisen&pfn=Laurentius&sy=1734&ey=1734&ffn=Joannis+Jacobi&fln=Georger&mfn=Susannae&mln=M*&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2
+2 CONC C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG103@ SOUR
+1 TITL Filae • Gengenbach, recherche du mariage de Christina Georger en 1734 sous le nom maternel Marx, sans résultat
+1 NOTE https://www.filae.com/search?ln=Georger&fn=Christina&ffn=Joannis+Jacobi&fln=Georger&mln=Marx&mfn=Susannae&pln=Kauffeisen&pfn=Laurentius&sy=1734&ey=1734&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach
+2 CONC %2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG104@ SOUR
+1 TITL Filae • Gengenbach, Christina Georger et Laurentius Kauffeisen, mariage de 1734, parents recherchés Joannis Jacobi Georger et Susannae Merx
+1 NOTE https://www.filae.com/search?ln=Georger&fn=Christina&pln=Kauffeisen&pfn=Laurentius&sy=1734&ey=1734&ffn=Joannis+Jacobi&fln=Georger&mfn=Susannae&mln=Merx&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach
+2 CONC %2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG105@ SOUR
+1 TITL Filae • Gengenbach, Susannae Merx citée comme mère dans la recherche avec le nom Georger
+1 NOTE https://www.filae.com/search?ln=Merx&pln=Georger&sy=1650&ey=1750&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG106@ SOUR
+1 TITL Filae • Gengenbach, Susannae Merx, rôle de mère dans le mariage de 1734, recherche avec Joannis Jacobi Georger
+1 NOTE https://www.filae.com/search?ln=Merx&fn=Susannae&pln=Georger&pfn=Joannis+Jacobi&sy=1734&ey=1734&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne
+2 CONC &pf=1
+0 @SSKG107@ SOUR
+1 TITL Filae • Gengenbach, Anna Maria Kauffeisen, épouse de Suhm, critères Laurentii et Christinae Goerger en 1760
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Anna&ffn=Laurentii&mfn=Christinae&mln=Goerger&pln=Suhm&sy=1760&ey=1760&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wu
+2 CONC rtemberg%2C+Allemagne&pf=1
+0 @SSKG108@ SOUR
+1 TITL Filae • Gengenbach, mention de Christinae Goerger comme mère, mariage Kauffeisen de 1760
+1 NOTE https://www.filae.com/search?ln=Goerger&pln=Kauffeisen&sy=1760&ey=1760&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG109@ SOUR
+1 TITL Filae • Gengenbach, Laurentius Kauffeisen et Christina Georger avec les parents du marié Alberti et Catharinae Oehler en 1734
+1 NOTE https://www.filae.com/search?ln=Kauffeisen&fn=Laurentius&pln=Georger&pfn=Christina&sy=1734&ey=1734&ffn=Alberti&mfn=Catharinae&mln=Oehler&yf=5&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de
+2 CONC +Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSKG110@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1627, table des décès de 1814, Kaufeisen M. Anna, page de droite, lettre K, renvoi à la page 35
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-94
+0 @SSKG111@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Anna Maria Kauffeisen placée en 1737 et mariée à Joseph Späth
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=kauffeisen&p=anna+maria
+0 @SSKG112@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Franz Michael Landelin Suhm, dates proposées de 1784 à 1851
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=suhm&p=franz+michael+landelin
+0 @SSKG113@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Franz Michael Späth, dates proposées de 1773 à 1850
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=spath&p=franz+michael
+0 @SSKG114@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Albert Kauffeisen, époux de Catharina Öhler
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=kauffeisen&p=albert
+0 @SSKG115@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Catharina Öhler, née à Nordrach selon cet arbre
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=ohler&p=catharina
+0 @SSKG116@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Hans Öhler, mariage proposé en 1671 à Nordrach
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=ohler&p=hans
+0 @SSKG117@ SOUR
+1 TITL Geneanet • Astrid Kuckartz, Maria Isenmann, épouse présumée de Hans Öhler
+1 NOTE https://gw.geneanet.org/akuckartz?lang=no&n=isenmann&p=maria
+0 @SSKG118@ SOUR
+1 TITL Kastners • Notes des registres de Nordrach, baptêmes de 1608 à 1812, film 905053, groupe 8097628
+1 NOTE https://www.kastners.info/schwarzwald.html
 0 TRLR

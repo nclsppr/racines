@@ -160,7 +160,7 @@ for(const [id,who,parents] of [[969303,26,[969006,969300]],[969359,27,[969350,96
  assert(kinship.get(who).get(id).possible&&kinship.get(id).get(who).possible);
  assert(!P[who].father&&!P[who].mother);
  assert.deepEqual(parentsOf(id),parents);
- assert.deepEqual(levels(id,parentsOf).map(row=>row.length),[2,4,8]);
+ assert.deepEqual(levels(id,parentsOf).map(row=>row.length),id===969303?[2,4,8,4,6,4]:[2,4,8]);
  const chart=kinzigLine(id);
  assert(chart.includes('data-center="'+id+'"'));
  const targets=[...chart.matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1]));
@@ -169,7 +169,7 @@ for(const [id,who,parents] of [[969303,26,[969006,969300]],[969359,27,[969350,96
  assert(kinWarning(familyTrail.get(id)).includes('Rose'));
  assert(bondOf(id).includes('pourrait concerner'));
 }
-for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969443)){
+for(const id of Object.keys(relatives).map(Number).filter(n=>n>=969300&&n<=969475)){
  assert(familyTrail.get(id).possible,'Lien à Rose à vérifier pour '+id);
  assert([...Object.values(kinSections),...Object.values(kinzigChildren)].some(ids=>ids.includes(id)),'Récit à relier pour '+id);
 }
@@ -185,6 +185,19 @@ assert.equal(childrenOf(969362).length,13);
 assert.equal(childrenOf(969350).length,10);
 assert.equal(childrenOf(969006).length,5);
 assert.equal(childrenOf(969320).length,7);
+assert.equal(childrenOf(969450).length,10);
+assert.equal(childrenOf(969456).length,6);
+assert.equal(relatives[969451].died,'9 octobre 1814');
+assert(!relatives[969451].born&&!relatives[969453].born);
+assert.deepEqual(parentsOf(969457),[969474,969475]);
+assert.deepEqual(kinzigRanks(969303)[3][1].children,[969321,969322]);
+assert.deepEqual(kinzigRanks(969303)[4][1].children,[969453,969451]);
+assert.deepEqual([...cousinsSuhm().matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1])),[969450,969451,969321,969320,969318,969322,969323,969319]);
+for(const id of [969320,969321,969322,969450,969451,969452,969453,969456,969457]){
+ assert(disputed.has(id));
+ for(const n of parentsOf(id))assert(kinship.get(id).get(n).possible);
+}
+const georgWithLeads=kinzigLine(969303);
 assert.equal(childrenOf(969430).length,5);
 assert.equal(childrenOf(965815).length,12);
 assert.equal(childrenOf(965795).length,7);
@@ -550,6 +563,8 @@ scope='yvette';kind='Baptême';century=16;
 assert(datesInScope().some(a=>a.p.id===940025));
 scope='all';kind='';century=0;
 pistes=false;
+assert.deepEqual(levels(969303,parentsOf).map(row=>row.length),[2,4,8]);
+assert.equal(kinzigLine(969303),georgWithLeads);
 assert(!datesInScope().some(a=>a.p.id===930004||a.p.id===49));
 assert(!chrono().includes('Lien à vérifier'));
 assert(!kinLinks(6).includes('930004'));
