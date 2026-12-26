@@ -404,6 +404,27 @@ Dans le foyer de Joseph Brüderle et de Maria Anna Zapf, [Johannes Evangelista e
 
 Aucun de ces actes ne suffit à identifier l’Anna née en 1882 avec Anne Wussler, épouse de Georges Walter à Merlebach.
 
+## Au puits Reumaux, les deux foyers Lehmann
+
+Françoise Wussler, tante possible de Rose, était l’épouse d’Adolphe Lehmann. Les [tables de Merlebach](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/334) et de [Freyming](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/326) se recoupent pour Charles, le fils. Ses deux inscriptions renvoient à un seul décès. [Le journal de Bade](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3660300) raconte la mort du père et du fils le 26 mars 1925.
+
+Le lundi 30 mars, les familles se rassemblent dans le hall de paie du puits. [Le Lorrain](https://kiosque.limedia.fr/ark:/79345/d3k607jxkzv5ckgz/p1) et [Le Messin](https://kiosque.limedia.fr/ark:/79345/dbtzt40t0hchf3g0/p1) comptent 32 cercueils sur place. [L’Éclair de l’Est](https://kiosque.limedia.fr/ark:/31124/drl3fq3j702d6bxj/p1) décrit aussi les lampes posées sur chacun. Parmi les [trois cortèges](https://kiosque.limedia.fr/ark:/79345/dbtzt40t0hchf3g0/p3), celui de Merlebach en conduit seize au cimetière.
+
+### Du conseil municipal aux secours
+
+Le [compte rendu de la séance du 31 mai](https://kiosque.limedia.fr/ark:/79345/djzk0m3b8l271xjf/p2) fait état de 37 395,20 francs reçus à cette date. Cinq personnes sont chargées de préparer la répartition des dons. La [liste publiée le 1ᵉʳ juillet](https://kiosque.limedia.fr/ark:/79345/dh8hf46czn6jkfr4/p2) donne Charles à Freyming (I.10) et Adolphe à Merlebach (I.23), avec un enfant compté et 600 francs par foyer. La même liste distingue Jean Walster (I.21) et Herbert Walter (II.3).
+
+| Section de la liste de juillet | Lignes | Addition des lignes en francs | Sous-total imprimé en francs |
+| --- | ---: | ---: | ---: |
+| I. Veuves et orphelins | 39 | 25 400 | 34 400 |
+| II. Parents des célibataires décédés | 17 | 3 800 | 3 800 |
+| III. Blessés à plus de 50 % | 15 | 6 100 | 6 100 |
+| IV. Blessés à moins de 50 % | 9 | 2 200 | 2 200 |
+
+En section I, 29 lignes mentionnent 61 enfants. Les 10 autres ne précisent aucun nombre. Le montant taché à la ligne 15 se lit vraisemblablement 600. En retenant cette lecture, les 80 lignes donnent 37 500 francs. Le montant des dons reçu en mai, les sommes prévues en juillet et les retraits effectifs sont trois questions distinctes. Seuls les comptes de la commune ou les reçus permettraient d’expliquer l’écart du premier sous-total.
+
+Le [tableau du 5 avril](https://kiosque.limedia.fr/ark:/79345/d9hnk5cl4tmhzdhl/p3) porte 54 noms. Les 56 lignes des deux premières sections de juillet concordent en nombre avec le [bilan publié par les Houillères](https://www.declic-communication.fr/wp-content/uploads/2021/10/BrochureFinDuCharbonAFreymingMerlebachHistoireDhommes_compressed.pdf#page=10). Le passage d’une liste à l’autre ne suffit pas à dater deux décès supplémentaires.
+
 ## Frieda et sa mère à Merlebach
 
 Le [Reichsanzeiger du 23 juin 1914, avis n° 29824](https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/135-9543/0664.jp2) donne la naissance de Frieda Wußler le 1ᵉʳ mars, le nom de sa mère Therese et celui du tuteur, Adolph Lehmann. [Le greffier de Forbach signe le 18 juin](https://ub-backup.bib.uni-mannheim.de/iipsrv/iipsrv.fcgi?FIF=/reichsanzeiger/film/135-9543/0664.jp2&RGN=0.520,0.636,0.096,0.213&WID=968&QLT=98&CVT=JPEG). La demande porte sur 45 marks par trimestre. On ignore le jugement. Le 40 Langestr. est l’adresse du tuteur.

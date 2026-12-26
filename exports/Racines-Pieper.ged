@@ -66750,6 +66750,7 @@
 2 SOUR @SPXR5@
 2 SOUR @SPXR7@
 2 SOUR @SPXR8@
+2 SOUR @SPXR39@
 2 SOUR @SLMW6@
 2 SOUR @SLMW13@
 2 SOUR @SLMW30@
@@ -66763,15 +66764,16 @@
 2 SOUR @SPXR3@
 2 SOUR @SLMW6@
 1 FAMS @F969335@
-1 NOTE Adolf dans le journal de Bade. Il quitte Berghaupten en 1912, lorsque la mine du village ne donne plus de travail. Il périt avec son fils au puits Reumaux. L’âge donné dans le journal et un relevé de naissance orientent vers les an
-2 CONC nées 1870. Aucun acte ne donne encore sa date de naissance exacte. Un autre document donne une adresse à vérifier. En juin 1914, le mineur Adolph Lehmann, domicilié au 40 Langestr. à Merlebach, représente Frieda Wußler. Le nom d
-2 CONC e son épouse ne figure pas dans cet avis.
+1 NOTE Adolf dans le journal de Bade. Il quitte Berghaupten en 1912, lorsque la mine du village ne donne plus de travail. Il périt avec son fils au puits Reumaux. La liste des dons publiée le 1ᵉʳ juillet 1925 prévoit 600 francs pour son f
+2 CONC oyer de Merlebach, ligne 23. Elle compte un enfant pour cette aide, sans donner son prénom. L’âge donné dans le journal et un relevé de naissance orientent vers les années 1870. Aucun acte ne donne encore sa date de naissance exac
+2 CONC te. Un autre document donne une adresse à vérifier. En juin 1914, le mineur Adolph Lehmann, domicilié au 40 Langestr. à Merlebach, représente Frieda Wußler. Le nom de son épouse ne figure pas dans cet avis.
 1 SOUR @SPXR1@
 1 SOUR @SPXR2@
 1 SOUR @SPXR3@
 1 SOUR @SPXR5@
 1 SOUR @SPXR7@
 1 SOUR @SPXR8@
+1 SOUR @SPXR39@
 1 SOUR @SLMW6@
 1 SOUR @SLMW13@
 1 SOUR @SLMW30@
@@ -66793,8 +66795,9 @@
 2 SOUR @SLMW26@
 2 SOUR @SLMW29@
 1 FAMS @F969335@
-1 NOTE Les mariages de ses enfants et le décès de Berthe livrent son nom. La Franziska Lehmann née Wußler dont le village de Berghaupten commémore la mort en février 1952 pourrait être cette mère de famille. On ignore encore si elle es
-2 CONC t la fille de Joseph Wüßler et de Theresia Brüderle baptisée en 1871. Pour savoir si le tuteur de Frieda est son mari, il faudrait retrouver l’adresse du ménage Lehmann en 1914.
+1 NOTE Les mariages de ses enfants et le décès de Berthe livrent son nom. En 1925, la liste des secours aux veuves et aux orphelins porte les noms de son mari Adolphe et de son fils présumé Charles. Le nom de la personne qui a retiré chaqu
+2 CONC e somme reste inconnu. La Franziska Lehmann née Wußler dont le village de Berghaupten commémore la mort en février 1952 pourrait être cette mère de famille. On ignore encore si elle est la fille de Joseph Wüßler et de Theresia Br
+2 CONC üderle baptisée en 1871. Pour savoir si le tuteur de Frieda est son mari, il faudrait retrouver l’adresse du ménage Lehmann en 1914.
 1 SOUR @SLMW6@
 1 SOUR @SLMW13@
 1 SOUR @SLMW29@
@@ -66808,6 +66811,8 @@
 1 SOUR @SBAW3@
 1 SOUR @SFRD2@
 1 SOUR @SMIB2@
+1 SOUR @SPXR3@
+1 SOUR @SPXR39@
 0 @I969432@ INDI
 1 NAME Berthe /LEHMANN/
 2 GIVN Berthe
@@ -66876,11 +66881,12 @@
 2 SOUR @SPXR6@
 2 SOUR @SPXR7@
 2 SOUR @SPXR16@
+2 SOUR @SPXR39@
 1 FAMC @F969335@
 2 STAT challenged
 1 FAMS @F969338@
 1 NOTE Karl dans la presse germanophone. Marié à Élisabeth Catherine Zart en juin 1924, il a 23 ans quand la cage du puits Reumaux tombe. Le Lorrain mentionne un enfant, tout en prévenant que les renseignements familiaux datent de plusieur
-2 CONC s mois. Le décès figure aussi dans la table de Freyming.
+2 CONC s mois. Le décès figure aussi dans la table de Freyming. La liste de juillet donne cette commune à la ligne 10 et prévoit 600 francs pour le foyer de Charles. Elle mentionne également un enfant.
 1 SOUR @SLMW6@
 1 SOUR @SLMW13@
 1 SOUR @SLMW19@
@@ -66895,6 +66901,7 @@
 1 SOUR @SPXR6@
 1 SOUR @SPXR7@
 1 SOUR @SPXR16@
+1 SOUR @SPXR39@
 0 @I969434@ INDI
 1 NAME Rose /LEHMANN/
 2 GIVN Rose
@@ -114792,7 +114799,7 @@
 1 TITL Filae • Mariages en Allemagne, 1558–1929, recherche de Magdalena Bayer avec Michael Suhm comme époux en 1805
 1 NOTE https://www.filae.com/search?ln=Bayer&fn=Magdalena&pln=Suhm&pfn=Michael&sy=1805&ey=1805&yf=5
 0 @SEXN14@ SOUR
-1 TITL Houillères du bassin de Lorraine • L’épopée du charbon à Freyming-Merlebach, septembre 2003, p. 8, la cité Reumaux et les sièges d’exploitation de Sarre et Moselle
+1 TITL Houillères du bassin de Lorraine • L’épopée du charbon à Freyming-Merlebach, septembre 2003, p. 8, cité Reumaux, sièges de Sarre et Moselle et bilan de la catastrophe de 1925
 1 NOTE https://www.declic-communication.fr/wp-content/uploads/2021/10/BrochureFinDuCharbonAFreymingMerlebachHistoireDhommes_compressed.pdf#page=10
 0 @SEXN15@ SOUR
 1 TITL Archives nationales • Hommes et femmes de la mine, correspondance des années de naissance et des bobines du versement 19980542, tableau XLSX, lignes 96 à 106
@@ -121720,4 +121727,22 @@
 0 @SJTR27@ SOUR
 1 TITL Filae • Indice dans des arbres en ligne, Marcel Trunzler, décès recherché en 1992 avec Adrien Trunzler et Suzanne Simon pour parents
 1 NOTE https://www.filae.com/search?ln=Trunzler&fn=Marcel&fln=Trunzler&ffn=Adrien&mln=Simon&mfn=Suzanne&sy=1992&ey=1992&yf=5
+0 @SPXR34@ SOUR
+1 TITL Le Messin, 31 mars 1925, une, quatrième colonne • Puits Reumaux, le hall de paie, les trente-deux cercueils et les lampes
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dbtzt40t0hchf3g0/p1
+0 @SPXR35@ SOUR
+1 TITL Le Messin, 31 mars 1925, p. 3, quatrième colonne • Vers les cimetières, les trois cortèges et les seize inhumations à Merlebach
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dbtzt40t0hchf3g0/p3
+0 @SPXR36@ SOUR
+1 TITL Le Lorrain, 31 mars 1925, une, cinquième colonne • Dépêche de Merlebach du 30 mars, familles à droite du hall et lampes de mineur
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d3k607jxkzv5ckgz/p1
+0 @SPXR37@ SOUR
+1 TITL L’Éclair de l’Est, 31 mars 1925, une, deux dernières colonnes • Les lampes au service religieux et le bilan de 54 morts au discours de M. Chavane
+1 NOTE https://kiosque.limedia.fr/ark:/31124/drl3fq3j702d6bxj/p1
+0 @SPXR38@ SOUR
+1 TITL Metzer freies Journal, 18 juin 1925, p. 2, quatrième colonne • Merlebach, séance du conseil municipal du 31 mai, dons reçus et constitution de la commission
+1 NOTE https://kiosque.limedia.fr/ark:/79345/djzk0m3b8l271xjf/p2
+0 @SPXR39@ SOUR
+1 TITL Metzer freies Journal, 1ᵉʳ juillet 1925, p. 2, dernière colonne • Verteilungsliste, répartition des dons reçus à Merlebach, sections I à IV, Lehmann aux lignes I.10 et I.23
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dh8hf46czn6jkfr4/p2
 0 TRLR

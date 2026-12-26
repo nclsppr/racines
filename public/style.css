@@ -439,6 +439,22 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 }
 .kinzig-parents .local-child::before{border-left-style:solid}
 .kinzig-parents figcaption:last-child{margin-top:10px;font-size:14px}
+.dons-reumaux{padding:20px clamp(10px,2vw,24px)}
+.dons-foyers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-block:1px solid var(--line);margin:18px 0;padding:16px 0}
+.dons-foyers>div+div{border-left:1px solid var(--line)}
+.dons-foyers small,.dons-foyers b{display:block}
+.dons-foyers small{font-size:14px;color:var(--muted)}
+.dons-foyers b{font:600 clamp(20px,3vw,24px)/1.1 var(--big);margin:5px 3px;text-wrap:balance}
+.dons-foyers span{font-weight:600;color:var(--link)}
+.passage .dons-reumaux p{font:400 16px/1.45 Barlow,Arial,sans-serif;text-align:left;margin:12px 0}
+.dons-reumaux summary{cursor:pointer;font-size:16px;padding:12px 0}
+.dons-reumaux table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.dons-reumaux caption{margin:8px 0}
+.dons-reumaux :is(td,th){border-bottom:1px solid var(--line);padding:5px 2px;text-align:right}
+.dons-reumaux tr th:first-child{text-align:left}
+.dons-reumaux :is(tfoot,tbody tr:nth-child(10),tbody tr:nth-child(23)){color:var(--link);background:var(--field);font-weight:600}
+.local-tree.dons-reumaux>a{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:6px;min-height:44px}
+.local-tree.dons-reumaux>a::before,.local-tree.dons-reumaux>a::after{content:none}
 .classe-barbe ol{padding:0;margin:20px auto 16px;max-width:400px;list-style:none}
 .classe-barbe li{display:flex;align-items:center;gap:8px;margin:6px 0}
 .classe-barbe li span{display:flex;justify-content:center;flex:1;gap:1.55%}
@@ -878,6 +894,9 @@ main :focus:not(:focus-visible){outline:none}
 .h-medals span:nth-child(9){color:white;background:#843b1c;outline:1px solid #843b1c;outline-offset:2px}
 .h-medals span:nth-child(9):after{content:"Rose";position:absolute;top:calc(100% + 6px);color:#843b1c;font:italic 24px/1.2 var(--read)}
 /* One hour is worth the same height all along the line. */
+.h-reumaux{margin:36px 0 0;padding-top:25px;border-top:1px solid var(--line)}
+.h-reumaux h3{font:600 clamp(27px,4vw,36px)/1.15 var(--big);margin:0 0 18px}
+.h-reumaux p{font:400 clamp(20px,1.5vw,23px)/1.56 var(--read);text-wrap:pretty;margin:0 0 18px}
 .h-clock{list-style:none;padding:0;margin:30px 0}
 .h-clock li{position:relative;display:grid;grid-template-columns:5.4em 1fr;padding-left:30px;min-height:calc(var(--h,0)*17px)}
 .h-clock li:before{content:'';position:absolute;left:5px;top:14px;bottom:-14px;border-left:2px solid #9fb6ca}

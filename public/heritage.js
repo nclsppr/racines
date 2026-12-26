@@ -172,7 +172,14 @@ function heritagePage(){
  </ol>
  <p>Le quotidien lui donne vingt-six ans. Mais la cigogne de la page six permet de refaire le calcul. Son anniversaire tombe en août. Ce mercredi-là, Lucien a encore vingt-cinq ans.</p>
  <p>C’est Nicolas, l’un de ses petits-enfants, qui l’a reconnu dans ${heritageLink('R1','ce récit du Républicain Lorrain')}. Pour retrouver les deux hommes à la sortie du puits, on peut aussi <button class="h-link" data-act="story">descendre avec eux pendant vingt-six heures</button>.</p>
- ${heritageProof('Le récit du sauvetage et la date de naissance','R1 R2 R4 LY3 LMP2 L9 LMP5')}
+ <div class="h-digital h-reumaux">
+ <h3>Les lampes de Reumaux</h3>
+ <p>Le lundi 30 mars 1925, à Reumaux, les familles entrent dans le hall où les mineurs viennent chercher leur paie. Les places de droite leur sont réservées. Sous la verrière, trente-deux cercueils de bois clair. Sur chacun, ${heritagePassage('lampesreumaux','une lampe de mineur allumée')}.</p>
+ <p>Quatre jours plus tôt, la cage du puits est tombée. Parmi les morts, ${heritagePassage('puitsreumaux','Adolphe Lehmann et son fils Charles')}. Le drame a peut-être déjà touché la famille de Lucien, trente-sept ans avant son sauvetage. Françoise Wussler, la femme d’Adolphe, pourrait être une tante de Rose, la mère de Lucien.</p>
+ <p>Pour retrouver les deux veuves dans la liste des dons, il faut chercher leurs maris. À la ligne 10, Charles, marié à Élisabeth Zart depuis moins de dix mois le jour de l’accident. À la ligne 23, son père, Adolphe. ${heritagePassage('secourslehmann','Les deux lignes se terminent de la même façon')}. Un enfant. Six cents francs.</p>
+ <p>Sur le ${heritagePassage('bilanreumaux','tableau du souvenir')} du 5 avril, un seul nom sépare le fils du père. C’est celui de Joseph Schnur. Lui aussi venait de Berghaupten.</p>
+ </div>
+ ${heritageProof('Le sauvetage de Lucien et les familles de 1925','R1 R2 R4 LY3 LMP2 L9 LMP5 PXR1 PXR3 PXR5 PXR7 PXR34 PXR35 PXR36 PXR37 PXR38 PXR39 LMW18 LMW19 LMW6 LMW26 BAW3 WUS2')}
  </section>
 
  <section class="h-leaf h-paint" id="chapitre-4">

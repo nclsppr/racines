@@ -53,6 +53,14 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       assert(dossiers.journaux.sections[passagesDirects.meresfreyming[1]][2].includes(ref));
       assert(count>=5);
     }
+    const dons=donsReumaux();
+    assert.equal(secoursReumaux.length,39);
+    assert.equal(secoursReumaux.filter(([n])=>n===null).length,10);
+    assert.equal(secoursReumaux.reduce((a,[n])=>a+(n??0),0),61);
+    assert.equal(secoursReumaux.reduce((a,[,f])=>a+f,0),25400);
+    for(const i of [10,23])assert.deepEqual(secoursReumaux[i-1],[1,600]);
+    assert(dons.includes(S.PXR39.url));
+    assert(article.includes('Les lampes de Reumaux'));
     const classe=classeSainteBarbe();
     assert.equal((classe.match(/<i><[/]i>/g)||[]).length,52);
     assert.deepEqual([...classe.matchAll(/<b>([0-9]+)<[/]b>/g)].map(m=>Number(m[1])),[7,8,12,12,13]);
@@ -251,6 +259,16 @@ assert(dossiers.journaux.sections[passagesDirects.garderepublicain[1]][2].includ
 assert(!people[14].sources.includes('GLZ1'));
 assert.match(letters[50],/Sulzbach.*1\. September 1821/);
 assert.match(letters[51],/B 03\. 04\.3/);
+// Les chiffres de juillet sont des secours prévus. Garder les bilans successifs séparés.
+for(const [anchor,refs] of Object.entries({
+  lampesreumaux:['PXR34','PXR35','PXR36','PXR37'], secourslehmann:['PXR38','PXR39','LMW18'],
+  bilanreumaux:['PXR5','PXR7','PXR37','PXR39','EXN14'], herbertwalter:['PXR39','PXR18','PXR19'],
+  deuxschnurr:['PXR39','PXR28'], zartlehmann:['PXR39','PXR6']
+})){
+  const [book,i]=passagesDirects[anchor];
+  assert.equal(book,'parentsrose');
+  for(const ref of refs)assert(dossiers[book].sections[i][2].includes(ref),anchor+' / '+ref);
+}
 // W13 est une seule photo. La vue de Delboy et la commande de mobilier sont des documents distincts.
 for(const [anchor,refs] of Object.entries({
   classesaintebarbe:['ECO1','ECO2'], ecolesaintebarbe:['ECO3','EV1','EMV4','MIN4'],
