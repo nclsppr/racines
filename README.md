@@ -91,6 +91,10 @@ Les [trente dossiers](archives/Familles.md) regroupent les photographies, les m�
 
 Deux actes de 1890 nomment Gertrude Pieper à Rosselange. [Son mari meurt en avril](https://racines.pieper.fr/#gertrudepieper) et [sa fille Catherine Félicie en décembre](https://racines.pieper.fr/#catherinefelicie). La filiation de Joachim reste à vérifier dans les registres de Sarrelouis et de Lenzen.
 
+- [Lenzen, 1793](https://racines.pieper.fr/#registreslenzen) · [Le mariage de Christian à retrouver](https://racines.pieper.fr/#actepieper) · [Les films de Leipzig](https://racines.pieper.fr/#filmspieper) · [Les 14 registres et les 18 notices](archives/Pieper-Lenzen.md#les-registres-à-ouvrir-sur-archion)
+- [Les onze Augustin de Nalbach](https://racines.pieper.fr/#enfantsaugustin) · [Les Balzer de Pachten](https://racines.pieper.fr/#angelikabalzer) · [Anna Catherina à Sarrelouis](https://racines.pieper.fr/#laliberte)
+- [Les enfants de Franziska Walter](https://racines.pieper.fr/#bernhardwalter) · [Les Frison en 1788](https://racines.pieper.fr/#gaspardfrison) · [Les deux Merchen](https://racines.pieper.fr/#merchen) · [Les Hamann de Seingbouse](https://racines.pieper.fr/#moulinhamann)
+- [Le verrier et son fils](https://racines.pieper.fr/#lettremartin) · [De Falck à Malden](https://racines.pieper.fr/#malden) · [John à Coaticook](https://racines.pieper.fr/#coaticook)
 - [À Rombas, les trois Valérie](https://racines.pieper.fr/#valeriemichel) · [Marie Michel](https://racines.pieper.fr/#mariemichel) · [Stanislas Lucien Kieffer](https://racines.pieper.fr/#stanislaskieffer) · [Le mariage de Riche](https://racines.pieper.fr/#michelriche)
 - [Les Goussier de Valognes](https://racines.pieper.fr/#charlottegoussier) · [Anne Hentz à Paris](https://racines.pieper.fr/#anneparis) · [Son remariage à Metz](https://racines.pieper.fr/#annemetz) · [Ferdinand au Sig](https://racines.pieper.fr/#ferdinandpoinsignon)
 - [Claudius, ou Claude Alexandre Müller](https://racines.pieper.fr/#claudiusmuller) · [Un même meunier des deux côtés](https://racines.pieper.fr/#deuxbommersbach) · [La façade du maître ferblantier](https://racines.pieper.fr/#ludwigferblantier) · [Toute la ville en 1846](https://racines.pieper.fr/#habitants1846)
@@ -145,8 +149,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 4623 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3063 personnes, dont 1374 fiches dans l’ascendance et 1689 proches, réparties sur 1214 familles
+- [Index des 4794 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3101 personnes, dont 1374 fiches dans l’ascendance et 1727 proches, réparties sur 1226 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

@@ -856,6 +856,12 @@ Le 12 mai 1835, le Franklin arrive à New York. À son bord, une famille de Ried
 
 Sources · [SMR1](https://smithancestry.com/places/alsace/towns/riedseltz.htm) · [RZH1](https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&p=michel) · [RZH19](https://gw.geneanet.org/scmwaltertran?lang=en&n=kolb&p=eve) · [CH19](https://archives67.alsace.eu/ark:/78665/2060080/img:FRAD067_0098NUM40001780_03)
 
+### Le 28 janvier 1788, noces ou décès ?
+
+Une date attribuée au décès de Jean-Caspar Frison à Oberseebach correspond exactement au mariage d’un Jean Michel Frison à Oberlauterbach. Dans l’arbre de Claude Ferber, le père du marié est Gaspard Frison, mort dès 1785. La mère est Anne Marie Koebel, avec le même décès le 18 juillet 1812 que dans la famille de Madeleine. Le mariage de Jean Martin, un autre fils proposé, le 9 septembre 1788, pourrait préciser si le père est défunt. Pour identifier les parents de Madeleine, il faut d’abord retrouver son propre baptême vers avril 1778.
+
+Sources · [GHM77](https://gedbas.genealogy.net/person/show/1445091122) · [GHM75](https://gedbas.genealogy.net/person/show/1445091092) · [GHM76](https://gedbas.genealogy.net/person/show/1445091093) · [FRISJ](https://gedbas.genealogy.net/person/show/1445091090) · [FRISO](https://francearchives.gouv.fr/fr/facomponent/5ff211aca5ff6d236fabb1958fe61f0bb1926814) · [H4](https://gw.geneanet.org/dott?lang=en&m=A&n=huebsch&p=michel&t=Z&v=10&birth=on&death=on&birth_place=on&death_place=on) · [H11](https://gw.geneanet.org/scmwaltertran?lang=en&m=A&n=hubsch&oc=1&p=laurent&t=Z&v=12&birth=on&death=on&birth_place=on&death_place=on)
+
 ## [Tisserands et maçons en Alsace](https://racines.pieper.fr/#altenstadt)
 
 Dans les registres de Riedseltz et d’Altenstadt, les métiers se retrouvent d’une génération à la suivante.
@@ -1215,6 +1221,30 @@ Sources · [PRHL23](https://gw.geneanet.org/hrupp1?lang=fr&n=gehl&oc=18&p=peter)
 En 1844, l’année où Pierre Muller naît à Saint-Avold, une monographie décrit Merlebach, où il passera sa vie. Le village compte 670 habitants. « Le ban est extrêmement pauvre, il n’y a rien que du sable inculte que le vent enlève. » Pour vivre, on y forge des clous. La clouterie occupe 88 personnes, sans parler des colporteurs qui les vendent. À Freyming, un kilomètre plus loin, huit fabriques travaillent pour 580 habitants. Pierre, cloutier comme son père et son grand-père, se marie à Merlebach en 1872. Dix ans plus tard, les actes le disent mineur.
 
 Sources · [VRN1](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_merl_1844.pdf) · [VRN2](https://www.freyming-merlebach.fr/dynamic/pdf/monographies/mono_frey_1844.pdf) · [MD2](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/8) · [MD3](https://www.archives57.com/ark:/23948/1460640.1825804/dao/0/51) · [MD4](https://www.archives57.com/ark:/23948/1454572.1825802/dao/0/436)
+
+### Deux années pour retrouver le couple
+
+En 1808, le registre du 22ᵉ de ligne décrit Pierre Muller, un cloutier de Morsbach né en 1789. Sept ans plus tard, un relevé de mariage de Moselle donne précisément cette année de naissance pour un Pierre Muller. En cherchant cette fois Catherine Mathieu avec Pierre pour époux, on retrouve une mariée née en 1787, comme la Catherine de Saint-Avold. Les deux recherches pourraient mener au même acte. La question décisive tient à un nom. Le 29 avril 1815, l’officier d’état civil a-t-il inscrit Élisabeth Muller, comme le secrétaire du régiment, ou Marguerite Wielf, comme le propose un arbre ?
+
+Sources · [PMH1](https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e0052ab9ca318d83/5e46c310ad60b) · [GHM35](https://www.filae.com/search?ln=Muller&fn=Pierre&sy=1815&ey=1815&pln=Mathieu&pfn=Catherine&fln=Muller&ffn=Nicolas&mln=Muller&mfn=Elisabeth&yf=5&pf=2) · [GHM51](https://www.filae.com/search?ln=Mathieu&fn=Catherine&sy=1815&ey=1815&pln=Muller&pfn=Pierre&fln=Mathieu&ffn=Henri&mln=Durand&mfn=Anne&yf=5&pf=2) · [GHM36](https://www.filae.com/search?ln=Muller&fn=Pierre&sy=1815&ey=1815&pln=Mathieu&pfn=Catherine&fln=Muller&ffn=Nicolas&mln=Wielf&mfn=Marguerite&yf=5&pf=2) · [M18](https://gw.geneanet.org/rberthe?lang=fr&m=A&n=muller&oc=1&p=pierre&t=L&v=8)
+
+### Les deux Merchen de Hombourg-Haut
+
+Le nom de la femme d’Ebert Schmitt se lit deux fois dans l’index de Bous. De petits chiffres romains permettent de distinguer ses deux mariages. La première épouse, Merchen Copp, est morte avant 1633. La seconde porte elle aussi le prénom de Merchen, mais son nom de famille est Manck. Pour retrouver Simon, que la liste familiale donne pour fils d’Ebert, on peut partir de son épouse Suzanne Gries. L’index les réunit à Hombourg-Haut. La question du père de Simon reste entière. Vincent Vion et André Schmitt ont étudié les habitants de la ville à cette époque.
+
+Sources · [GHM1](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=400) · [E](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md) · [GHM2](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=74) · [GHM3](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283) · [GHM4](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=405) · [GHM5](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=146) · [GHM45](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=27)
+
+### Trois mariages à Béning
+
+Dans la famille de Jean Pierre Hamann, les dates de décès permettent de distinguer trois ménages. Selon une reconstitution, Marie Schwartz meurt à Seingbouse le 29 décembre 1703. Au printemps suivant, le laboureur épouse Catherine Brandt à Béning. Celle-ci serait morte le 1ᵉʳ mai 1712. Moins de deux mois plus tard, le 29 juin, Anne Barbe Edert devient sa troisième épouse. Où placer Anne Haman, l’ancêtre de Willy ? Si l’année 1711 donnée par la famille est exacte, elle serait née durant le deuxième mariage. Son baptême devrait permettre de vérifier le nom de sa mère.
+
+Sources · [GHM13](https://gedbas.genealogy.net/person/show/1192853595) · [E](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/muller.md) · [GHM14](https://gedbas.genealogy.net/person/show/1192853614) · [GHM15](https://gedbas.genealogy.net/person/show/1192853615) · [GHM16](https://gedbas.genealogy.net/person/show/1192853616) · [GHM55](https://www.filae.com/search?ln=Hamann&fn=Jean+Pierre&sy=1704&ey=1704&pln=Brandt&pfn=Catherine&fln=Hamann&ffn=Pierre&mln=Becker&mfn=Anne&yf=5&pf=2) · [GHM59](https://www.filae.com/search?ln=Brandt&fn=Catherine&sy=1712&ey=1712&pln=Hamann&pfn=Pierre&yf=5&pf=2)
+
+### Le moulin de Deutschwiller
+
+Une note en allemand situe Barthélémy Muller au moulin de Deutschwiller. Ce détail rejoint la mention du moulin de Ditschwiller, près de Cocheren, dans un autre arbre. Les deux récits donnent aussi le même jour pour son mariage avec Anne Marie Hamann, le 23 janvier 1702 à Seingbouse. Le nom de la mariée pourrait réunir deux branches de la famille. Le couple que la reconstitution lui donne pour parents, Pierre Hamann et Anne Becker, serait aussi celui de Jean Pierre, le laboureur de Seingbouse. La référence B026a/S177 permet de reprendre la recherche du côté de la mariée.
+
+Sources · [GHM62](https://gedbas.genealogy.net/person/show/1192853596) · [BG24](https://gw.geneanet.org/schweikert?lang=fr&n=muller&p=barthelemy) · [BG25](https://gw.geneanet.org/schweikert?lang=fr&n=hamann&p=anne+marie) · [GHM63](https://gedbas.genealogy.net/person/show/1192853617) · [GHM19](https://gedbas.genealogy.net/person/show/1181713825) · [GHM13](https://gedbas.genealogy.net/person/show/1192853595)
 
 ## [Les enfants de Willy et Yvette](https://racines.pieper.fr/#famille)
 
@@ -2777,6 +2807,42 @@ Sources · [MND4](https://hotspot.saarbruecken.de/media/download-68c3bbb316460#p
 À gauche de la ligne qui nomme Marguerite, le numéro 23834 X 26 renvoie au dossier individuel conservé à Pierrefitte-sur-Seine sous la cote BB/11/9615. La feuille reproduite en ligne est celle du décret, classé sous la cote BB/34/470. Dans le dossier de demande, les pièces à chercher sont l’état civil de Marguerite, le nom de son époux et une éventuelle liste de leurs enfants. Si une telle liste comporte Émile Pierre, il faudra comparer sa date de naissance à celle du mari de Rose Walter. Le contenu de ce dossier reste à vérifier.
 
 Sources · [MND2](https://www.siv.archives-nationales.culture.gouv.fr/siv/UD/FRAN_IR_057681/c1cs0y52dj85-1qhhh8oqkzx31) · [MND1](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ084286_D-medium.jpg) · [MND9](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ084284_D-medium.jpg) · [MND10](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ084287_D-medium.jpg) · [MND3](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057681#page=542) · [MND5](https://www.archives-nationales.culture.gouv.fr/dossiers-de-demande-de-naturalisation) · [LY1](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/295) · [FI18](https://www.filae.com/search?ln=Leydinger&fn=Jean&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Marguerite&pln=Mohr&yf=5&pf=2) · [FI19](https://www.filae.com/search?ln=Mohr&fn=Marguerite&sy=1928&ey=1928&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pfn=Jean&pln=Leydinger&yf=5&pf=2)
+
+### Le maître verrier vu par son fils
+
+À la fin de 1800, un militaire du nom de Martin Schmid écrit de Paris aux autorités de Bräunlingen. Il raconte comment son père, lui aussi prénommé Martin, a quitté Bubenbach en mai 1760 pour établir une verrerie à Forbach. Son apprenti Hannes Schmid et son fils aîné Aegidius l’accompagnent. Le nom d’Aegidius est un repère pour retrouver le foyer dans les registres de la Forêt-Noire. La lettre, dont le dernier feuillet porte la date de nivôse an IX, ne nomme pas Eugène.
+
+Sources · [VSO13](https://schmidverriers.e-monsite.com/medias/images/lettre-de-martin-schmid-2.jpg) · [VSO14](https://schmidverriers.e-monsite.com/medias/images/lettre-de-martin-schmid-4.jpg) · [VSO12](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/le-lieutenant.html) · [VSO1](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/eugene.html) · [VSO6](https://editions-jalon.fr/wp-content/uploads/2022/06/Pages-de-schmitt.pdf#page=5)
+
+### Un écart de six ans pour Eugène
+
+Un tableau de la famille Schmid place la naissance d’Eugène à Bubenbach le 4 avril 1754. Il aurait donc eu 72 ans à sa mort, le 31 mai 1826. Or l’acte lui en donne 66. Le tableau propose Gertrud Koerner pour mère et cite Melchior Schmid et Madeleine Sigwarth comme parents du maître verrier. Pour vérifier ces noms, chercher le baptême d’Aegidius vers novembre 1750, puis celui d’Eugène. Les livres de Bubenbach disponibles sur Matricula commencent en 1810. Les microfilms de Fribourg offrent une autre voie.
+
+Sources · [VSO15](https://schmidverriers.e-monsite.com/medias/images/les-enfants-de-martin-schmid.jpg) · [SC33](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/311) · [VSG17](https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-8171/) · [VSG18](https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-13938/) · [GSU16](https://www.ebfr.de/erzdioezese-freiburg/erzbischoefliches-ordinariat/stabsstelle-archive-bibliotheken-schriftgutverwaltung/erzb-archiv/familienforschung/) · [VSG20](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=317) · [VSG21](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77184.php) · [VSO13](https://schmidverriers.e-monsite.com/medias/images/lettre-de-martin-schmid-2.jpg)
+
+### Lequel des deux Charles est le fils de Marguerite ?
+
+Dans le tableau des descendants d’Eugène, deux fils se prénomment Charles. Le cordonnier né en 1798 est le fils de Marguerite Schmitt. Son mariage de 1822 donne le nom de ses deux parents. Pour remonter du côté de Marguerite, chercher leur propre union le 24 messidor an V, soit le 12 juillet 1797. Une généalogie propose pour Marguerite un baptême à Forbach en 1755. Il faudrait y retrouver les mêmes parents que dans le mariage. Les dates de décès de Charles et d’Eugène dans le tableau ont chacune un jour d’écart avec les actes.
+
+Sources · [VSO16](https://schmidverriers.e-monsite.com/medias/images/eugene-schmid-et-ses-descendants.jpg) · [VSG22](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77181.php) · [SC10](https://www.archives57.com/ark:/23948/1444371.1822549/dao/0/85) · [SC18](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/616) · [SC19](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/617) · [SC33](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/311) · [VSO1](https://schmidverriers.e-monsite.com/pages/branche-3-lorraine/eugene.html)
+
+### Un jour d’écart à Falck
+
+Le 5 janvier 1920, à Malden dans le Massachusetts, le recenseur inscrit Catherine Bruhmuller, veuve, 58 ans, née en France. Ses enfants Julius, Josephine et William sont nés dans le Michigan. Deux arbres l’appellent Catherine Leidinger, née à Falck le 27 janvier 1862. Or Mickael Vogt donne le 28 janvier à Anne Catherine. À l’une ou l’autre date, elle aurait encore 57 ans au recensement. Il faut relire les deux journées à Falck en distinguant naissance et déclaration, puis chercher le mariage avec Wilhelm Brühmüller attribué au 4 septembre 1879.
+
+Sources · [MLD1](https://archive.org/details/14thcensusofpopu713unit/page/n781/mode/1up) · [MLD2](https://gedbas.genealogy.net/person/show/1471088218) · [MLD3](https://gedbas.genealogy.net/person/show/1157415547) · [MV29](https://gw.geneanet.org/mickaelvo?lang=en&n=decker&p=catherine) · [MV32](https://gw.geneanet.org/mickaelvo?lang=en&n=leidinger&p=anne+catherine)
+
+### Deux pages du même journal
+
+Le 17 janvier 1925, le Malden Evening News donne deux fois la nouvelle du décès de Catherine. À la page 4, l’avis indique Malden et le 198 Broadway, l’adresse du recensement. Une page plus tôt, le récit précise qu’elle est morte la veille à l’hôpital de Melrose. Il nomme neuf enfants dont John, à Coaticook au Québec. En juin 1913, le même journal annonçait la mort de son mari William et son inhumation à Holy Cross. Les noms des enfants permettent de suivre cette famille. Celui que portait Catherine avant son mariage manque toujours.
+
+Sources · [MLD6](https://drive.google.com/file/d/113208Xp-YvdZtK5CGbTcdSFvUVUvw-0S/view) · [MLD4](https://drive.google.com/file/d/1GN4Urz4Jhpd_Fi7Ylp_x6XdXbqF3Dfqa/view) · [MLD1](https://archive.org/details/14thcensusofpopu713unit/page/n781/mode/1up) · [MLD7](https://drive.google.com/file/d/1OBxoklqjUpm3gSIX90xctl5Y8d6CZApB/view) · [MLD8](https://drive.google.com/file/d/1BHiOPnde6xnHFeIKYaiwK9Zp-OiPtR7K/view) · [MLD9](https://drive.google.com/file/d/1mrTw18dhOxWVHm5iphg2EBEWszzsMN-0/view) · [MLD5](https://sites.google.com/view/malden-library-local-history/digital-newspapers/malden-evening-news)
+
+### Un fils né en novembre 1880
+
+En novembre 1938, le Sherbrooke Daily Record signale que John Bruhmuller, de Coaticook, est appelé à Boston après la mort de son frère Julius. Trois ans plus tard, sa nécrologie précise qu’il était né en Alsace-Lorraine en novembre 1880 et avait suivi ses parents en Amérique à cinq ans. Elle nomme son épouse Ethel Parker et plusieurs membres de la famille de Malden. Un acte de naissance au nom de Johann ou Johannes Brühmüller en novembre 1880 pourrait donner le nom de sa mère. Le journal ne précise pas la commune.
+
+Sources · [MLD11](https://numerique.banq.qc.ca/patrimoine/details/52327/3002708) · [MLD10](https://numerique.banq.qc.ca/patrimoine/details/52327/3004890) · [MLD6](https://drive.google.com/file/d/113208Xp-YvdZtK5CGbTcdSFvUVUvw-0S/view) · [MLD1](https://archive.org/details/14thcensusofpopu713unit/page/n781/mode/1up)
 
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
@@ -4968,6 +5034,18 @@ Une déclaration peut donner la filiation de la personne, sa date et son lieu de
 
 Sources · [R8X1](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/FRAN_ANX_013451.pdf#page=2) · [R8X2](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_059484#page=26) · [R8X3](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_059484#page=27) · [R8X4](https://criminocorpus.org/media/filer_public/61/7e/617e883f-946f-41e8-99e4-9558a6876940/farcy_guide_des_archives_judiciaires.pdf#page=151) · [LY2](https://www.archives57.com/ark:/23948/1206228.1898427/dao/0/308) · [FLP1](https://www.archives57.com/cgi-bin/iipsrv.fcgi?FIF=%2Fdata%2Ffiles%2Fad57.diffusion%2Fimages%2FTD%2FFORBACH%2F8E230_3%2FFRAD057_8E230_3_0099.jpg&HEI=1470&QLT=80&CVT=JPG)
 
+### Deux Franziska, un même couple de grands-parents
+
+En 1829, le registre de Berghaupten contient deux naissances au nom de Franziska Walter. Dix-huit ans plus tard, l’acte de naissance de Bernhard permet de reconnaître sa mère. Le curé cite les parents de Franziska, Anton Walter et Barbara Brüderle. Il s’agit donc de la fille née le 14 juillet. Bernhard naît le 13 septembre 1847 et reçoit le baptême le lendemain. Dans la table, son nom renvoie au n° 25, page 255. Le parrain est Georg Walter, journalier célibataire. Le père de Bernhard n’est pas désigné.
+
+Sources · [BWF1](https://www.landesarchiv-bw.de/plink/?f=5-482249-185) · [BWF2](https://www.landesarchiv-bw.de/plink/?f=5-482249-188) · [GWB3](https://www.landesarchiv-bw.de/plink/?f=5-482246-116) · [GWB4](https://www.landesarchiv-bw.de/plink/?f=5-482246-112) · [GWB5](https://www.landesarchiv-bw.de/plink/?f=5-482246-120)
+
+### Le même jour, à trois heures du matin et de l’après-midi
+
+Le 30 janvier 1851, Luise Walter naît à trois heures du matin. Le curé de Berghaupten la baptise douze heures plus tard. Il nomme à nouveau Franziska Walter, fille d’Anton et de Barbara Brüderle. La mère est celle de Bernhard. Georg Walter apparaît cette fois comme témoin. Aucun des deux actes ne lui attribue la paternité. Une autre enfant, Luise Wilhelmine, est née en 1847 sous le nom de Biedermann. Le lien de cette famille avec Rose dépend encore de l’identification du Georg Walter né en 1869.
+
+Sources · [BWF3](https://www.landesarchiv-bw.de/plink/?f=5-482249-270) · [BWF4](https://www.landesarchiv-bw.de/plink/?f=5-482249-280) · [BWF1](https://www.landesarchiv-bw.de/plink/?f=5-482249-185) · [GWB8](https://www.landesarchiv-bw.de/plink/?f=5-482249-219) · [BGW1](https://www.landesarchiv-bw.de/plink/?f=5-482250-405) · [BGW2](https://www.landesarchiv-bw.de/plink/?f=5-482250-101) · [BLB1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9195364)
+
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
 Dans la famille d’Anne Beringer, les registres et les souvenirs d’un village éclairent les métiers et les mariages de deux générations.
@@ -5914,6 +5992,66 @@ Sources · [SLA1](https://www.deutsche-digitale-bibliothek.de/item/AIE3J4NTMTF2N
 Le 3 décembre 1846, l’adjoint Nikolaus Dimel-Beaumont certifie la liste de tous les habitants civils de Sarrelouis. Elle compte 1 028 foyers et 4 365 personnes. Pour chacune, on lit le numéro de la maison, l’âge, le métier et la religion. Joachim Pieper a alors 53 ans, Suzanne Michel 46 et leur fils Guillaume 23. Anna Maria Müller a une vingtaine d’années et habite peut-être encore chez sa mère. Ce document dirait si Joachim, venu de Lenzen, était protestant et de quoi il vivait. Il est conservé aux archives municipales sous la cote B 03. 04.3 et n’est pas en ligne.
 
 Sources · [SLA3](https://www.deutsche-digitale-bibliothek.de/item/XYAKTJVNAM5YU3K4VWR5WQV4QRCGSHVV) · [P1](https://gw.geneanet.org/anthomas?lang=en&m=A&n=pieper&p=auguste&siblings=on&notes=on&t=T&v=6&image=on&marriage=on&full=on) · [PLU5](https://gw.geneanet.org/anthomas?lang=en&n=muller&p=anna+maria) · [PLJ5](https://gw.geneanet.org/lionelp78?lang=en&n=pieper&p=joachim)
+
+### Les deux registres à comparer à Lenzen
+
+La date du 6 revient dans les sept fiches de Joachim. C’est le mois qui change. Pour contrôler le 6 janvier et le 6 juin 1793, il faut ouvrir le registre général 24138 et le volume des baptêmes 24139/1. La table de ce dernier est très incomplète. Sur chaque page, il faudra distinguer « geboren », né, de « getauft », baptisé. Le métier du père, le nom de naissance de la mère et les parrains permettraient de reconnaître le foyer de Christian Pieper et d’Elisabeth Köhn. Les deux visionneuses demandent un pass. Les feuillets restent à lire.
+
+Sources · [PAV1](https://www.archion.de/de/viewer/churchRegister/347374?cHash=c70d4ce6c9228ff936153d2fcd207376) · [PAV2](https://www.archion.de/de/viewer/churchRegister/347376?cHash=432eb33e182e1b43ed1d87adb80292cb) · [PLZ3](https://www.landeskirchenarchivberlin.de/fileadmin/sites/bk-ekboarchiv/Fotos___Dateien/KB-Datenbank.pdf#page=927) · [PLZ5](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347376?cHash=e34522325d99c908b08fcbd08b4aa46c) · [PLZ6](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347374?cHash=ecf8c2b9efe454e0bd767b038d533017) · [PLJ1](https://gw.geneanet.org/anthomas?lang=en&n=pieper&p=johann+joachim+friderich+baltazar) · [PLJ5](https://gw.geneanet.org/lionelp78?lang=en&n=pieper&p=joachim) · [PKKB0](https://www.landeskirchenarchivberlin.de/standard-titel/kirchenbuecher)
+
+### Où chercher le père de Christian
+
+Si le baptême de Joachim confirme le couple, le mariage de Christian est la prochaine pièce à chercher. À Lenzen, les mariages antérieurs à 1793 figurent dans le registre général. À Rheinsberg, lieu de naissance proposé pour Elisabeth, les volumes 18831 et 18829 couvrent ensemble les années 1768 à 1795. Un nom de père ou un village dans l’acte de mariage permettrait de choisir où chercher le baptême du cordonnier. L’acte civil du mariage de Joachim à Sarrelouis, daté du 19 juillet 1820 par les arbres, pourrait déjà préciser où vivaient ses parents.
+
+Sources · [PLR2](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=6bd0615c-1d1d-47df-95cd-0c2f224c3667) · [PLR3](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=c51b35cf-7427-4990-ae5a-d152b161bdd4) · [PAV9](https://www.archion.de/de/viewer/churchRegister/308824?cHash=96926eada188362dbb49bc9f65fb948b) · [PAV10](https://www.archion.de/de/viewer/churchRegister/308825?cHash=81249de371a894f434d3567fbc313dd2) · [PLZ6](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-perleberg-wittenberge/lenzen/347374?cHash=ecf8c2b9efe454e0bd767b038d533017) · [PAV8](https://www.archion.de/de/viewer/churchRegister/347373?cHash=673758a29a3c3f27d449c95485f6f103) · [PLZ1](https://gw.geneanet.org/pilou1964?lang=en&n=pieper&p=christian) · [PLZ2](https://gw.geneanet.org/laureu?lang=en&n=pieper&p=christian) · [P13](https://gw.geneanet.org/laureu?lang=en&n=kohn&p=elisabeth) · [P14](https://gw.geneanet.org/sichel57?lang=en&n=kohn&p=elisabeth) · [TWE11](https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/) · [PLS1](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=362) · [PKTR3](https://www.bistum-trier.de/archiv/bestaende/erschliessung-einzelner-bestaende/)
+
+### Les trois Pieper de Rheinsberg
+
+À Leipzig, la cote AS 1172-1 couvre les trois décès signalés à Rheinsberg sous le nom de Pieper. Il faut demander le n° 12 de 1804, le n° 24 de 1808 et le n° 29 de 1826. Deux prénoms manquent dans les relevés. La mention Redlich dans le second renvoie au même acte que la fiche de ce conjoint. La troisième personne se prénomme Juliane. Ni le catalogue du film ni les relevés ne permettent de les rattacher à Christian. Les trois années se trouvent aussi dans la période indiquée pour les sépultures du volume 18841 sur Archion.
+
+Sources · [LPG11721](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=b06e8eb6-fd94-4812-998c-b5ed13c97909) · [PLR5](https://gedbas.genealogy.net/person/show/1463761316) · [PLR6](https://gedbas.genealogy.net/person/show/1463761323) · [PLR7](https://gedbas.genealogy.net/person/show/1463761700) · [PKRED](https://gedbas.genealogy.net/person/show/1463761322) · [PKPLUS4](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-ruppin/rheinsberg/308828?cHash=965451b51731edeb113e21151dced832) · [PAV13](https://www.archion.de/de/viewer/churchRegister/308838?cHash=b80ab81913ce8333282e71cb3195aebc) · [PAV14](https://www.archion.de/de/viewer/churchRegister/308828?cHash=0bd1d470dc4b04ffd9d9a4ff0dce8d05)
+
+### Quand le registre change en cours de recherche
+
+Le catalogue de Lenzen affiche 1804 à 1862 pour les sépultures du volume 24150. En ville, la série s’arrête en réalité en 1836. La suite est sous la cote 24151. Pour la campagne, le premier volume ne débute qu’en 1816. Une autre difficulté se présente à Rheinsberg. Archion décrit le film AS 1168 comme un registre de mariages et de sépultures de 1795 et 1796. Leipzig annonce des baptêmes de 1795 à 1896. Le titre sur le film permettrait de savoir ce qu’il contient.
+
+Sources · [PLZ4](https://www.landeskirchenarchivberlin.de/fileadmin/sites/bk-ekboarchiv/Fotos___Dateien/KB-Datenbank.pdf#page=928) · [PAV4](https://www.archion.de/de/viewer/churchRegister/347390?cHash=6d9c3e3c97a0e02c13944664607a6b40) · [PAV5](https://www.archion.de/de/viewer/churchRegister/347391?cHash=4e7ced9ae477f92ec4a0110d508787d8) · [PAV3](https://www.archion.de/de/viewer/churchRegister/347398?cHash=39cf02fcb789fb69465bc37330946582) · [PAV6](https://www.archion.de/de/viewer/churchRegister/347377?cHash=57c92a430c753aac36833162cccecb82) · [PAV7](https://www.archion.de/de/viewer/churchRegister/347385?cHash=eaa57baf5a5f8d7f87d451350a07a217) · [PKPLUS3](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-ruppin/rheinsberg/308826?cHash=fbe447730b0be1497fc4fa94506e1ec2) · [PAV11](https://www.archion.de/de/viewer/churchRegister/308826?cHash=3dbaa394896fdd6e75d2cfaad8d475af) · [LPG1168](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=4291221f-631e-44cb-9f39-bdd8dc3ec86a) · [PAV12](https://www.archion.de/de/viewer/churchRegister/308827?cHash=0e14a66abffd0e03bd2d75e13dbde47b) · [LPG06723](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=71cd047b-0248-4380-a331-31f1950f2311) · [LPG06702](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=be6ad940-00e5-4e4a-8833-86253271ebc7)
+
+### Johann Peter et Peter, deux frères à Diefflen
+
+Deux arbres donnent onze enfants à Johann Friedrich Augustin et Angela Paulus, mariés à Nalbach en 1688. Dans le premier, Johann Peter reçoit le baptême le 12 février 1696 et Peter le 5 mars 1705. Un seul prénom les distingue. Une autre différence tient à un mois. Pour le baptême de leur sœur Margaretha, une fiche indique le 18 mars 1703, l’autre le 18 février. La première base renvoie parfois à des personnages du Moyen Âge sans rapport avec la famille. Pour contrôler ces onze propositions, le diocèse de Trèves recense le livre des familles de Nalbach de 1688 à 1803.
+
+Sources · [PKT268](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=268) · [PAU12](https://gedbas.genealogy.net/person/show/1019396613) · [PAU13](https://gedbas.genealogy.net/person/show/1019396614) · [PAU14](https://gedbas.genealogy.net/person/show/1445133239) · [PAU15](https://gedbas.genealogy.net/person/show/1445133240) · [NAB2](https://gedbas.genealogy.net/person/show/1019398637) · [NAB7](https://gedbas.genealogy.net/person/show/1019398977) · [NAB6](https://gedbas.genealogy.net/person/show/1019396612) · [NAC6](https://gedbas.genealogy.net/person/show/1445126319)
+
+### Deux Johann Jakob dans le même foyer
+
+Le 7 mars 1700 revient chez plusieurs généalogistes pour la mort de Johann Jakob Augustin à Diefflen. Sa naissance oscille entre 1620 environ et 1639. Sa femme apparaît sous le seul prénom de Susanna. Une généalogie leur attribue trois fils. Johann Friedrich aurait épousé Angela Paulus, Paul aurait fondé un foyer avec Helena Strunck et le second Johann Jakob aurait vécu à Rehlingen avec Maria Katharina Speder. Pour distinguer ce fils de son père, le nom de l’épouse compte autant que celui du village.
+
+Sources · [PAU16](https://gedbas.genealogy.net/person/show/1019400843) · [PAU17](https://gedbas.genealogy.net/person/show/1019400844) · [PAU18](https://gedbas.genealogy.net/person/show/1429403085) · [PAU19](https://gedbas.genealogy.net/person/show/1019400841) · [PAU20](https://gedbas.genealogy.net/person/show/1019414853) · [SAL19](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=johannes+joacob)
+
+### Johann Augustin et Agnès Reuter, le 1ᵉʳ mai 1714
+
+Le 1ᵉʳ avril 1691 serait le jour du baptême de Johann à Nalbach. À vingt-trois ans, il aurait épousé Agnès Reuter. Les généalogistes s’accordent sur le 1ᵉʳ mai 1714. Ils hésitent entre Sarrelouis et Pachten. La mort de Johann à Pachten divise aussi les arbres. Philippe Pillet propose le 14 décembre 1750, une autre généalogie le 14 septembre 1749. Les registres de Saint-Maximin inventoriés à Trèves commencent en 1799. Le livre des familles de Pachten pourrait indiquer dans quelle paroisse chercher les actes plus anciens.
+
+Sources · [PKT80](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=80) · [SAL4](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=jean+augustin) · [PAU7](https://gedbas.genealogy.net/person/show/1445240215) · [PAU9](https://gedbas.genealogy.net/person/show/1019427297) · [PAU10](https://gedbas.genealogy.net/person/show/1019427298) · [PAU11](https://gedbas.genealogy.net/person/show/1445133241)
+
+### Balzer, Baltzer ou Balthasar à Pachten
+
+Deux fiches donnent à Angelika, femme de Nikolaus Reuter, les mêmes parents, Jakob et Eva. Son nom oscille entre Balzer, Baltzer et Balthasar. Le décès de Nikolaus le 4 avril 1716 et celui d’Angelika le 22 janvier 1730 concordent avec la famille recherchée. Les deux fiches appartiennent pourtant à une seule base qui reprend des arbres en ligne. Une autre notice donne une Engel Baltzer avec des dates différentes. Pour assurer le lien avec Jakob et Eva, il manque une pièce qui nomme leur fille et son mari.
+
+Sources · [PAU1](https://gedbas.genealogy.net/person/show/1445144526) · [PAU2](https://gedbas.genealogy.net/person/show/1445225253) · [PAU3](https://gedbas.genealogy.net/person/show/1445144530) · [PAU4](https://gedbas.genealogy.net/person/show/1445144531) · [PAU5](https://gedbas.genealogy.net/person/show/1019428567) · [PAU6](https://gedbas.genealogy.net/person/show/1445144524) · [PRHR1](https://gw.geneanet.org/rmichely?lang=fr&n=reuter&oc=3&p=nikolaus) · [PKT80](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=80)
+
+### Une référence de 1984 à vérifier
+
+Une généalogie signale Jakob Reuter à Pachten en 1567 et Theiss de 1567 à 1595. Elle renvoie à A. Deynet dans le deuxième cahier de la revue Unsere Heimat de 1984. Or le sommaire de ce numéro attribue l’étude des habitants de Pachten à Joachim Dollwet. Les pages 100 à 105 doivent encore être lues pour déterminer si Deynet y est cité, quels noms apparaissent et si le Theiss de 1595 est celui qu’un autre arbre donne mort en 1567.
+
+Sources · [PKH84](https://www.vfh-saarlouis.de/publikationen/unsere-heimat-1984-heft-2/) · [PRHR18](https://gw.geneanet.org/dilo061?lang=fr&n=reuter&p=theiss) · [PRHR20](https://gw.geneanet.org/dilo061?lang=fr&n=reuter&p=jakob) · [PRHR17](https://gw.geneanet.org/thomas1805?lang=fr&n=reuter&p=theiss) · [PRHR19](https://gw.geneanet.org/thomas1805?lang=fr&n=reuter&p=jakob)
+
+### Une première union pour Anna Catherina à Sarrelouis
+
+Une généalogie donne à Anna Catherina Lemmersdorf le même jour de décès que chez Pillet, le 22 mars 1740. Le 9 janvier 1691, elle aurait épousé Pierre Laliberté, originaire de Boulay. Dix-huit jours plus tard, Pierre serait mort à Roden. Leur fils Christophe aurait reçu le baptême à Sarrelouis le 24 mars. Pour savoir si sa mère est bien l’ancêtre des Michel, chercher dans le mariage avec Gudendorf, le 21 juillet 1693, une mention de veuvage ou le nom du premier époux.
+
+Sources · [PAU21](https://gedbas.genealogy.net/person/show/1019409537) · [PAU22](https://gedbas.genealogy.net/person/show/1019409536) · [PAU23](https://gedbas.genealogy.net/person/show/1019409538) · [PAU24](https://gedbas.genealogy.net/person/show/1019409505) · [PAU25](https://gedbas.genealogy.net/person/show/1019409506) · [SAL10](https://gw.geneanet.org/pilou1964?lang=fr&n=lemmersdorff&p=anna+catherina) · [SAL3](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacob) · [PKT365](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=365)
 
 ## [La famille dans les journaux](https://racines.pieper.fr/#journaux)
 

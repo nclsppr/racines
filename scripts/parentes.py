@@ -34,7 +34,7 @@ people=[
  (960021,960040,False,'Catherine','DECKER','F',('25 DEC 1818',F),None,'','LF8 LF7 LF10 MV29','Le mariage du 12 mai 1856 nomme Jean Decker et Élisabeth Gaudron comme ses parents. En 1883, l’acte de décès de Pierre Leidinger la nomme comme épouse.'),
  (960022,960008,True,'Catherine','LEIDINGER','F',('1 MAR 1857',F),None,'','MV29 MV30','Première fille du second mariage de Pierre.'),
  (960023,960008,True,'Jean','LEIDINGER','M',('16 OCT 1858',F),None,'','MV29 MV31','Fils attribué à Pierre et Catherine Decker.'),
- (960024,960008,True,'Anne Catherine','LEIDINGER','F',('28 JAN 1862',F),None,'','MV29 MV32','À distinguer de Catherine, née en 1857.'),
+ (960024,960008,True,'Anne Catherine','LEIDINGER','F',('28 JAN 1862',F),None,'','MV29 MV32 MLD1 MLD2 MLD3 MLD4 MLD6','À distinguer de Catherine, née en 1857. Deux arbres donnent le 27 janvier à la future épouse de Wilhelm Brühmüller, contre le 28 chez Vogt. Le recensement et le journal américains ne donnent pas son nom de naissance. Le lien avec la famille de Malden reste à établir.'),
  (960025,960086,False,'Léon','MANK','M',('25 JUL 1917','Freyming'),('18 APR 2002','Forbach'),'Boucher à Freyming en 1938','FI11 LY68 LY72 MKP1 MKP4 MKP12 MKP13','Fils de Jacques Mank et de Marie Mercier selon la table des naissances de Freyming. Époux d’Anne Walter en 1938. L’année de naissance figurant dans le relevé correspond à celle du défunt de Forbach, n° 185.'),
  (960026,None,False,'Louis','RINNER','M',('1905','Allemagne'),None,'Mineur en 1932','LY42 LY43 FI9 MKP14 WLC28','Le 2 juillet 1932, Sophie Walter et Louis Rinner figurent au même n° 33 à Merlebach. L’index renvoie à une Sophie née en 1913. Le relevé du mariage donne pour Louis une naissance en Allemagne en 1905. Le nom de la commune reste masqué.'),
  (960027,None,False,'Emma','HOULLÉ','F',('20 JUL 1908',SW),('16 MAR 2000','Creutzwald'),'Commerçante à Creutzwald','LY13 LY71 FI12 FI13 EG1 LMP17','Elle tient Aux Gourmands au 118 rue de la Gare. Elle épouse Charles Jacques à Merlebach. À Creutzwald, le décès n° 37 porte son nom de naissance, sans accent dans le fichier de l’Insee.'),
@@ -2006,4 +2006,79 @@ unions.extend([
     (968505, 968415, 940016, '16 AUG 1814', 'Ormersviller', 'OR3 WRN2'),
     (968506, 968409, 968408, '12 MAY 1843', 'Hombourg-Haut', 'WRN1'),
     (968507, 968418, 968417, '10 JUL 1828', 'Riedseltz (Bas-Rhin)', 'SMR1'),
+])
+
+# Les Walter de Berghaupten. Le lien avec Rose reste à vérifier.
+people.extend([
+    (969004, None, False, 'Anton', 'WALTER', 'M', ('31 JAN 1799', ''), ('20 JAN 1859', 'Berghaupten, Bade, Allemagne'), 'Journalier', 'RWG30 RWG34 RWG35 BWJ10 BWJ1', 'Le 5 février 1821, au mariage avec Barbara Brüderle, le curé lui donne 21 ans. Lorsqu’il se remarie avec Magdalena Haberer en 1851, le registre précise sa date de naissance. Anton avait donc déjà 22 ans à son premier mariage.'),
+    (969005, None, False, 'Barbara', 'BRÜDERLE', 'F', None, ('4 APR 1849', 'Heiligenreute, Berghaupten, Bade, Allemagne'), '', 'RWG38 RWG39 BWJ10 BGE2', 'Fille de Johannes Brüderle et d’Ursula Billian. Elle meurt à 47 ans. À la page 363, son acte porte le n° 13, alors que la table indique le n° 12.'),
+    (969008, 969007, False, 'Georg', 'WALTER', 'M', ('16 FEB 1826', 'Berghaupten, Bade, Allemagne'), None, 'Mineur', 'GWB1 GWB2 GWB8 GWB9 BWF1 BWF3', 'Le 27 avril 1848, il épouse Karolina Biedermann. Le mariage le dit mineur, « Bergmann ». Un Georg Walter est parrain de Bernhard en 1847 et un Georg Walter est témoin au baptême de Luise en 1851. Ces actes ne précisent pas si le frère de Franziska tient ce rôle.'),
+    (969000, 969007, False, 'Franziska', 'WALTER', 'F', ('14 JUL 1829', 'Berghaupten, Bade, Allemagne'), None, '', 'GWB3 GWB5 GWB4 BWF1 BWF3', 'Le registre de 1829 compte deux Franziska Walter. La fille d’Anton Walter et de Barbara Brüderle naît en juillet. Les actes de ses enfants Bernhard et Luise donnent à nouveau les noms de ses deux parents.'),
+    (969006, 969007, False, 'Johann Evangelist', 'WALTER', 'M', ('11 NOV 1837', 'Berghaupten, Bade, Allemagne'), None, 'Journalier', 'BWJ1 BWJ2 BGW2 BGW1 RWG7 BLB17 WUS2', 'Le 10 mars 1859, Johann épouse Theresia Späth à Berghaupten. Leur fils Georg naît le 27 avril 1869. Il reste à établir si ce fils est le mineur qui a épousé Anna Wüßler et le père de Rose Walter.'),
+    (969001, 969003, False, 'Bernhard', 'WALTER', 'M', ('13 SEP 1847', 'Berghaupten, Bade, Allemagne'), None, '', 'BWF1 BWF2', 'Le registre nomme sa mère Franziska Walter et ses grands-parents maternels, Anton Walter et Barbara Brüderle. Georg Walter, journalier célibataire, est son parrain. L’acte ne nomme aucun père.'),
+    (969002, 969003, False, 'Luise', 'WALTER', 'F', ('30 JAN 1851', 'Berghaupten, Bade, Allemagne'), None, '', 'BWF3 BWF4', 'Née à trois heures du matin, elle reçoit le baptême à trois heures de l’après-midi. L’acte nomme sa mère Franziska Walter et ses grands-parents maternels. Georg Walter figure parmi les témoins. Aucun père n’est indiqué.'),
+])
+unions.extend([
+    (969007, 969004, 969005, '5 FEB 1821', 'Berghaupten, Bade, Allemagne', 'BWJ10 BWJ11'),
+    (969003, None, 969000, None, None, 'BWF1 BWF3'),
+])
+relations.extend([
+    (13, 969006, 'Grand-père paternel possible', 'Petite-fille possible', 'WUS2 BLB17 BLB1 BGW1 BGW2'),
+])
+
+# Hamann et Schmitt. Familles proposées à Seingbouse, Béning et Hombourg-Haut.
+people.extend([
+    (969100, None, False, 'Marie', 'SCHWARTZ', 'F', ('ABT 1675', 'Seingbouse'), ('29 DEC 1703', 'Seingbouse'), '', 'GHM13 GHM14', 'Première épouse de Jean Pierre Hamann selon la reconstitution de Seingbouse. Le décès y est cité sous B079a/1707.1.'),
+    (969101, None, False, 'Anne Barbe', 'EDERT', 'F', ('ABT 1687', 'Cocheren'), ('29 NOV 1758', 'Seingbouse'), '', 'GHM13 GHM16', 'Troisième épouse proposée de Jean Pierre Hamann. Sa fiche la dit fille de Thomas Eder et Suzanne Muller et renvoie à B079a/780 pour son décès.'),
+    (969102, None, False, 'Merchen', 'COPP', 'F', None, ('BEF 1633', ''), '', 'GHM1 GHM2', 'Première épouse d’Ebert Schmitt selon l’index de Bous. Merchen Manck, sa seconde épouse, porte le même prénom.'),
+    (969103, 638, True, 'Nicolas', 'HAMANN', 'M', ('ABT 1671', 'Seingbouse'), None, '', 'GHM19 GHM64', 'Frère présumé de Jean Pierre. La fiche de mariage renvoie à B079a/794.2.'),
+    (969104, None, False, 'Anne', 'GEORG', 'F', ('ABT 1672', ''), None, '', 'GHM65 GHM64', 'Habitante de Betting selon la notice de son mariage avec Nicolas Hamann.'),
+    (969105, 638, True, 'Didier', 'HAMANN', 'M', ('25 JAN 1677', 'Seingbouse'), None, '', 'GHM19 GHM66', 'La reconstitution indique un baptême le jour de la naissance, B026a/S3. Elle donne deux références pour le même jour de mariage, B079a/794.5 et B026a/S178.'),
+    (969106, None, False, 'Anne Catherine', 'GEORG', 'F', ('ABT 1683', ''), None, '', 'GHM67 GHM66', 'Domiciliée à Betting selon la fiche. La naissance est estimée en raison d’une lacune dans les registres.'),
+    (969107, 638, True, 'Madeleine', 'HAMANN', 'F', ('ABT 1683', 'Seingbouse'), ('25 DEC 1759', 'Seingbouse'), '', 'GHM19 GHM68', 'Fille proposée de Pierre Hamann et Anne Becker. Le mariage est cité sous B026a/S181.'),
+    (969108, None, False, 'Nicolas', 'BASTIN', 'M', ('ABT 1680', 'Morhange'), None, '', 'GHM69 GHM68', 'Aussi écrit Bastien dans la notice de son mariage avec Madeleine Hamann.'),
+    (969109, 638, True, 'Anne Marguerite', 'HAMANN', 'F', ('16 FEB 1685', 'Seingbouse'), None, '', 'GHM19 GHM70', 'La fiche cite B026a/S4 pour le baptême du 16 février et B026a/S179 pour le mariage, dont le jour reste inconnu.'),
+    (969110, None, False, 'Clément', 'BASTIAN', 'M', ('ABT 1680', 'Gaubiving'), None, '', 'GHM71 GHM70', 'La notice le situe à Gaubiving et propose une union avec Anne Marguerite Hamann à Seingbouse.'),
+    (969111, 638, True, 'Jean Adam', 'HAMANN', 'M', ('4 DEC 1686', 'Seingbouse'), None, '', 'GHM19 GHM44', 'Le baptême est cité sous B026a/S6. Le même jour est attribué à Jean Pierre dans un autre arbre.'),
+    (969112, 638, True, 'Michel', 'HAMANN', 'M', ('28 DEC 1687', 'Seingbouse'), None, '', 'GHM19 GHM72', 'Baptême cité sous B026a/S7. Un autre Michel est proposé dans la même famille en 1690.'),
+    (969113, 638, True, 'Michel', 'HAMANN', 'M', ('5 OCT 1690', 'Seingbouse'), ('9 MAR 1760', 'Seingbouse'), 'Journalier', 'GHM19 GHM73', 'La fiche cite B026a/S11 pour le baptême. Le mariage avec Marie Kopp est attribué à ce Michel dans la base.'),
+    (969114, None, False, 'Marie', 'KOPP', 'F', ('ABT 1679', 'Seingbouse'), ('15 JUN 1759', 'Seingbouse'), '', 'GHM74 GHM73', 'Fille de Pierre Kopp et Marie Scherer selon la fiche de la base 51420.'),
+])
+unions.extend([
+    (969120, 638, 969100, '7 FEB 1696', 'Béning-lès-Saint-Avold', 'GHM13 GHM14'),
+    (969121, 638, 969101, '29 JUN 1712', 'Béning-lès-Saint-Avold', 'GHM13 GHM16 GHM59'),
+    (969122, 969103, 969104, '23 NOV 1694', 'Béning-lès-Saint-Avold', 'GHM64 GHM65'),
+    (969123, 969105, 969106, '29 JAN 1704', 'Béning-lès-Saint-Avold', 'GHM66 GHM67'),
+    (969124, 969108, 969107, '11 FEB 1710', 'Seingbouse', 'GHM68 GHM69'),
+    (969125, 969110, 969109, 'SEP 1705', 'Seingbouse', 'GHM70 GHM71'),
+    (969126, 969113, 969114, '12 JAN 1712', 'Béning-lès-Saint-Avold', 'GHM73 GHM74'),
+    (969127, 5028, 969102, None, '', 'GHM1 GHM2'),
+])
+
+# Augustin de Diefflen. Les dates de baptême viennent des reconstitutions de Nalbach.
+people.extend([
+    (969200, 266, True, 'Maria', 'AUGUSTIN', 'F', None, ('18 MAR 1698', 'Nalbach (Sarre)'), '', 'NAB1 NAC1 PAU12 PAU14', 'Filiation et dates proposées dans deux arbres. Les deux entrées donnent le 1ᵉʳ février comme jour du baptême.'),
+    (969201, 266, True, 'Johann Peter', 'AUGUSTIN', 'M', None, ('18 MAR 1737', 'Diefflen (Sarre)'), '', 'NAB2 NAC2 PAU12 PAU14', 'Filiation et dates proposées dans deux arbres. À distinguer de Peter, baptisé en 1705. Pour son mariage, les arbres divergent entre 1724 et 1721. Cette dernière année apparaît aussi chez Johann Jakob.'),
+    (969202, 266, True, 'Johann Jakob', 'AUGUSTIN', 'M', None, ('16 SEP 1764', 'Nalbach (Sarre)'), '', 'NAB3 NAC3 PAU12 PAU14', 'Filiation et dates proposées dans deux arbres. Aussi écrit Johann Jacob. Contrôler l’identité du marié du 4 novembre 1721 à Nalbach.'),
+    (969203, 266, True, 'Wilhelm', 'AUGUSTIN', 'M', None, None, '', 'NAB4 NAC4 PAU12 PAU14', 'Filiation et dates proposées dans deux arbres. Son baptême précéderait de deux jours la mort de son grand-père à Diefflen.'),
+    (969204, 266, True, 'Adam', 'AUGUSTIN', 'M', None, ('29 MAR 1759', 'Diefflen (Sarre)'), '', 'NAB5 NAC5 PAU12 PAU14', 'Filiation et dates proposées dans deux arbres. La première fiche lui attribue deux mariages à Nalbach, en 1739 et 1747.'),
+    (969205, 266, True, 'Margaretha', 'AUGUSTIN', 'F', None, ('22 NOV 1772', 'Piesbach (Sarre)'), '', 'NAB6 NAC6 PAU12 PAU14', 'Filiation et dates proposées dans deux arbres. Le 18 février 1703 dans la base 67044, le 18 mars dans la base 20862. Les deux dates sont proposées pour le baptême à Nalbach.'),
+    (969206, 266, True, 'Peter', 'AUGUSTIN', 'M', None, ('28 OCT 1761', 'Nalbach (Sarre)'), '', 'NAB7 NAC7 PAU12 PAU14', 'Filiation et dates proposées dans deux arbres. À distinguer de Johann Peter, baptisé en 1696.'),
+    (969207, 266, True, 'Nikolaus', 'AUGUSTIN', 'M', None, None, '', 'NAB8 NAC8 PAU12 PAU14', 'Filiation et dates proposées dans deux arbres. Une seule des deux fiches le donne mort le jour du baptême.'),
+    (969208, 266, True, 'Anna', 'AUGUSTIN', 'F', None, ('11 JAN 1779', 'Diefflen (Sarre)'), '', 'NAB9 NAC9 PAU12 PAU14', 'Filiation et dates proposées dans deux arbres. Un mariage est proposé à Nalbach en janvier 1734.'),
+    (969209, 266, True, 'Johann Friedrich', 'AUGUSTIN', 'M', None, ('20 NOV 1715', 'Diefflen (Sarre)'), '', 'NAB10 NAC10 PAU12 PAU14', 'Filiation et dates proposées dans deux arbres. Il porte les prénoms de son père. Les deux arbres situent sa mort le lendemain du baptême proposé.'),
+    (969210, 532, True, 'Paul', 'AUGUSTIN', 'M', None, ('30 JUL 1721', 'Nalbach (Sarre)'), '', 'PAU19 PAU16 PAU17 PAU18', 'Époux proposé d’Helena Strunck. Deux arbres le relient à Johann Jakob et Susanna.'),
+    (969211, 532, True, 'Johann Jakob', 'AUGUSTIN', 'M', None, None, '', 'PAU20 PAU16 PAU17', 'Le fils aurait vécu à Rehlingen avec Maria Katharina Speder. Son père porte les mêmes prénoms.'),
+])
+
+# Une première union possible d’Anna Catherina Lemmersdorff à Sarrelouis.
+people.extend([
+    (969212, 969216, True, 'Pierre', 'LALIBERTÉ', 'M', (None, 'Boulay-Moselle'), ('27 JAN 1691', 'Roden (Sarre)'), '', 'PAU22 PAU21 PAU24 PAU25', 'La Liberté dans la base 20862. Le décès à Roden et l’inhumation à Lisdorf restent à vérifier, de même que l’identité de l’épouse.'),
+    (969213, 969217, True, 'Christophe', 'LALIBERTÉ', 'M', None, None, '', 'PAU23 PAU22 PAU21', 'Baptême proposé après le décès du père. À contrôler à Saint-Louis de Sarrelouis.'),
+    (969214, None, False, 'Pasquin', 'LALIBERTÉ', 'M', None, None, '', 'PAU24 PAU22', 'La même généalogie propose Boulay pour le père et pour le fils.'),
+    (969215, None, False, 'Eva', 'SPIDELER', 'F', None, ('18 SEP 1690', 'Sarrelouis (Saarlouis)'), '', 'PAU25 PAU22', 'Spedelerine et Spittel sont aussi proposés. Une inhumation à Lisdorf reste à vérifier.'),
+])
+unions.extend([
+    (969216, 969214, 969215, None, None, 'PAU24 PAU25 PAU22'),
+    (969217, 969212, 531, '9 JAN 1691', 'Sarrelouis (Saarlouis)', 'PAU21 PAU22'),
 ])
