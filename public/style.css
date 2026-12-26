@@ -941,11 +941,11 @@ main :focus:not(:focus-visible){outline:none}
  .h-chart-caption,.heritage figcaption,.h-imprint{font-size:10pt}
  .h-landscape,.h-diptych,.h-leaf blockquote,.h-news,.h-calendar,.h-clock{margin:5mm 0}
  .h-news,.h-calendar{padding-block:3mm}
- .h-paint .h-altarpiece{width:62mm;margin:3mm 0 3mm 7mm;float:right}
+ .h-paint .h-altarpiece{width:53mm;margin:1mm 0 2mm 5mm;float:right}
  .h-paint .h-altarpiece figcaption{font-size:9pt}
- .h-paint>p:not(.h-place){font-size:12pt;line-height:1.21;margin-top:2.2mm}
- .h-paint h3{font-size:21pt;margin-top:4mm}
- .h-paint blockquote{margin:4mm 0;padding:2mm 0;font-size:19pt}
+ .h-paint>p:not(.h-place){font-size:12pt;line-height:1.17;margin-top:1.8mm}
+ .h-paint h3{font-size:21pt;margin-top:3mm}
+ .h-paint blockquote{margin:2mm 0;padding:2mm 0;font-size:19pt}
  .h-paint blockquote span{font-size:13pt}
  .h-landscape img{max-height:58mm;object-fit:cover}
  .h-diptych>div{width:150mm}.h-leaf>.h-place{margin-top:2mm}

@@ -49,6 +49,10 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
 const {people,sources,letters}=data;
 // Distinguish the record, a later identification and the repository guide.
 for(const [alias,keys] of Object.entries({
+  gardemoscou:['GRM5','GRM6','GRM7','CJ1','CF61'],
+  garderepublicain:['CPR9','CPR10','CF2','GRM2','GRM3','GRM4'],
+  flandre1918:['CJ1','ICR1','ICR14','ICR2','ICR3'],julesthionville:['GLZ1','GLZ2','GLZ3','APC19'],
+  zoufftgen:['GLZ1','GLZ4','KTC11','APC19'],evade1928:['GLZ1','EVD1','EVD2'],
   pictor:['MZ14','MZ16','MZ1'],annamariamenzinger:['MZ14','MZ15','MZ16','MZ18'],
   testamentvalentin:['MZ16','MZ2'],trevisse:['VSO9','VSO22','VSO23'],metzinger:['MZ17','MZ6'],
   decrets:['JBV2','JBV3','JBV4','JBV7'],pompesmorgenster:['MGS10','MGS22','MGS23','MGS24'],
@@ -151,6 +155,9 @@ for (const [anchor,ref] of Object.entries({claudiusmuller:'MEG7',deuxbommersbach
   assert(dossiers[key].sections[index][2].includes(ref),anchor);
 }
 assert.equal(people[1115].father,people[1057].father);
+assert(people[14].sources.includes('GRM1') && !sources.GRM1.url);
+assert(dossiers.journaux.sections[passagesDirects.garderepublicain[1]][2].includes('GRM1'));
+assert(!people[14].sources.includes('GLZ1'));
 assert.match(letters[50],/Sulzbach.*1\. September 1821/);
 assert.match(letters[51],/B 03\. 04\.3/);
 // Les verriers de la Forêt-Noire et les trois récits Crouvoisier du 26 décembre 2026.

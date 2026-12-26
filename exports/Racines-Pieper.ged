@@ -1055,19 +1055,26 @@
 2 PLAC Freyming-Merlebach
 2 SOUR @SL6@
 1 EVEN
-2 TYPE Prisonnier de guerre des Français
-2 DATE FROM 19 SEP 1918 TO 15 NOV 1918
+2 TYPE Capture par les Français
+2 DATE BET 19 SEP 1918 AND 15 NOV 1918
 2 PLAC Flandre
-2 NOTE La période est celle de toute la liste des prisonniers. Soldat allemand, 1re compagnie de mitrailleuses du régiment d’infanterie n° 425. Les papiers français écrivent régiment 45, sans doute par oubli d’un chiffre.
+2 NOTE Les dates encadrent les captures de toute la liste. La liste prussienne indique le 425ᵉ régiment, 1ʳᵉ compagnie de mitrailleuses. La liste française P 53898 et la fiche qui en dérive indiquent le 45ᵉ. Jour de capture et date d
+3 CONC e libération inconnus.
 2 SOUR @SICR1@
 2 SOUR @SICR2@
 2 SOUR @SICR3@
+2 SOUR @SICR14@
+1 OCCU Gendarme à cheval
+2 PLAC Dieuze
+2 SOUR @SGRM1@
+2 NOTE D’après le témoignage familial. Le rapprochement avec le garde républicain de novembre 1933 est probable. Le journal ne donne pas de prénom.
 1 FAMC @F14@
 1 FAMS @F7@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Joseph Jean-Baptiste naît à deux heures du matin à Geistkirch, aujourd’hui Juvelize. Son père déclare la naissance le jour même. L’acte n° 6 désigne Johann Baptist Crouvoisier et Félicie Robert. En marge, le mariage avec Él
-2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10. La table de Riedseltz confirme la date du mariage sous les prénoms Jean Baptiste, acte n° 6. Soldat allemand au régiment d’infanterie n° 425
-2 CONC , il est capturé par les Français en Flandre à l’automne 1918.
+2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10. La table de Riedseltz confirme la date du mariage sous les prénoms Jean Baptiste, acte n° 6. Les Français le font prisonnier en Flandre à l’au
+2 CONC tomne 1918. La liste allemande donne Josef Crouvoisier, 425ᵉ régiment, et la liste française Joseph Crowoisier, 45ᵉ. Les deux portent la même date de naissance et le même village. La famille se souvient de lui comme gendarme à c
+2 CONC heval à Dieuze et le reconnaît dans l’annonce du Messin du 25 novembre 1933. Le journal appelle le père « M. Crouvoisier, garde républicain ». L’identification est probable. Son parcours de 1939 à 1945 reste à établir.
 1 SOUR @SCF61@
 1 SOUR @SCF20@
 1 SOUR @SCF21@
@@ -1090,6 +1097,15 @@
 1 SOUR @SICR1@
 1 SOUR @SICR2@
 1 SOUR @SICR3@
+1 SOUR @SICR14@
+1 SOUR @SGLZ4@
+1 SOUR @SGRM1@
+1 SOUR @SCPR9@
+1 SOUR @SCPR10@
+1 SOUR @SCF2@
+1 SOUR @SGRM2@
+1 SOUR @SGRM3@
+1 SOUR @SGRM4@
 0 @I15@ INDI
 1 NAME Élise /HUBSCH/
 2 GIVN Élise
@@ -31849,6 +31865,7 @@
 2 SOUR @SL5@
 2 SOUR @SCPR9@
 2 SOUR @SCPR10@
+2 SOUR @SGRM1@
 1 DEAT
 2 DATE 19 DEC 1944
 2 PLAC Freistroff (Froistroff dans Mémoire des Hommes)
@@ -31861,10 +31878,12 @@
 2 SOUR @SL5@
 2 SOUR @SCPR9@
 2 SOUR @SCPR10@
+2 SOUR @SGRM1@
 1 FAMC @F7@
 2 STAT challenged
 1 NOTE La table de Dieuze date l’acte du 17 novembre. Le Messin félicite un garde républicain nommé Crouvoisier le 25 novembre et publie les prénoms de François Laurent le 6 décembre. Victime civile à onze ans, dossier AC 21 P 32966
-2 CONC 0 à Caen. La référence n° 12/1953 à Bouzonville correspond au même nom et au même jour de décès. La filiation reste à vérifier. Aucun de ces relevés ne donne le prénom Sylvain.
+2 CONC 0 à Caen. La référence n° 12/1953 à Bouzonville correspond au même nom et au même jour de décès. La famille identifie le garde comme Joseph Jean-Baptiste. La filiation reste à vérifier sur l’acte de naissance de Dieuze. Aucu
+2 CONC n de ces relevés ne donne le prénom Sylvain.
 1 SOUR @SDEF1@
 1 SOUR @SCF2@
 1 SOUR @SCF6@
@@ -31874,6 +31893,7 @@
 1 SOUR @SL5@
 1 SOUR @SCPR9@
 1 SOUR @SCPR10@
+1 SOUR @SGRM1@
 0 @I960052@ INDI
 1 NAME Denise Antoinette /CROUVOISIER/
 2 GIVN Denise Antoinette
@@ -42569,28 +42589,24 @@
 1 BIRT
 2 DATE 2 FEB 1858
 2 PLAC Bourdonnay
-2 SOUR @SCJC1@
 2 SOUR @SGHC40@
-2 SOUR @SAPC21@
 2 SOUR @SFTD4@
-2 SOUR @SFTD2@
 1 DEAT
 2 DATE 19 FEB 1930
 2 PLAC Donnelay
-2 SOUR @SCJC1@
 2 SOUR @SGHC40@
-2 SOUR @SAPC21@
-2 SOUR @SFTD4@
-2 SOUR @SFTD2@
 1 FAMC @F28@
 2 STAT challenged
 1 FAMS @F964141@
-1 NOTE La naissance proposée précède le mariage des parents. Vérifier la filiation et une éventuelle légitimation en 1860. En 1926, la troisième liste des souscriptions de Donnelay mentionne un Hippolyte Crouvoisier pour 50 francs.
+1 NOTE La naissance proposée précède le mariage des parents. Vérifier la filiation et une éventuelle légitimation en 1860. En 1926, la troisième liste des souscriptions de Donnelay mentionne un Hippolyte Crouvoisier pour 50 francs. L’a
+2 CONC cte de décès de Jules en 1943 situe la mort de son père à Dieuze. L’arbre propose Donnelay. Le lieu reste incertain.
 1 SOUR @SCJC1@
 1 SOUR @SGHC40@
 1 SOUR @SAPC21@
 1 SOUR @SFTD4@
 1 SOUR @SFTD2@
+1 SOUR @SGLZ1@
+1 SOUR @SGLZ4@
 0 @I965451@ INDI
 1 NAME Marie-Christine /PORGERONT/
 2 GIVN Marie-Christine
@@ -42627,26 +42643,30 @@
 1 BIRT
 2 DATE 11 MAR 1890
 2 PLAC Donnelay
-2 SOUR @SGHC40@
-2 SOUR @SGHC40_39@
 2 SOUR @SAPC19@
-2 SOUR @SAPC20@
-2 SOUR @SKTC3@
-2 SOUR @SKTC11@
-2 SOUR @SKTC12@
-2 SOUR @SKTC13@
-2 SOUR @SKTC14@
+2 SOUR @SGLZ5@
 1 DEAT
 2 DATE 21 FEB 1943
 2 PLAC Glatz (Silésie)
 2 SOUR @SAPC19@
 2 SOUR @SAPC20@
+2 SOUR @SGLZ1@
+2 SOUR @SGLZ2@
+2 NOTE Acte n° 87 du 22 février 1943. Décès à 11 h au Krankenstift Scheibe.
+1 RESI
+2 DATE FEB 1943
+2 PLAC Wallisfurth (Silésie)
+2 SOUR @SGLZ1@
+2 NOTE Domicile déclaré sur l’acte de décès de Jules. Aucun numéro de camp dans l’acte.
+1 OCCU Ancien douanier
+2 SOUR @SGLZ1@
 1 FAMC @F964141@
 2 STAT challenged
 1 FAMS @F964159@
 1 FAMS @F964274@
-1 NOTE En 1920, le relevé d’un mariage à Zoufftgen avec Madeleine Schwartz concorde avec son année de naissance. La recherche par le nom de sa mère donne Porgeron, sans t final. Le Service historique de la Défense conserve à Caen le dos
-2 CONC sier AC 21 P 439 648. En septembre 1951, sa veuve et ses enfants annoncent le retour de son corps et l’inhumation à Thionville-Saint-François. Les noms de ses parents restent à confirmer.
+1 NOTE À Glatz, l’acte n° 87 donne Julius Joseph, ancien douanier, fils de Hipolit et de Maria née Porejeron. Le SHD et le filtre du relevé de mariage orientent vers Donnelay pour sa naissance, contre Diedenhofen/Metz dans l’acte allema
+2 CONC nd. Il mentionne le mariage avec Madeleine Schwartz à Zoufftgen en novembre 1920, n° 6. Les deux époux sont domiciliés à Wallisfurth. Jules meurt à onze heures à l’hôpital Scheibe de Glatz. Dossier de Caen AC 21 P 439 648. Le r
+2 CONC etour du corps à Thionville est annoncé en septembre 1951. La médaille de 1928 est une attribution probable.
 1 SOUR @SGHC40@
 1 SOUR @SGHC40_39@
 1 SOUR @SAPC19@
@@ -42656,6 +42676,13 @@
 1 SOUR @SKTC12@
 1 SOUR @SKTC13@
 1 SOUR @SKTC14@
+1 SOUR @SGLZ1@
+1 SOUR @SGLZ2@
+1 SOUR @SGLZ3@
+1 SOUR @SGLZ4@
+1 SOUR @SGLZ5@
+1 SOUR @SEVD1@
+1 SOUR @SEVD2@
 0 @I965454@ INDI
 1 NAME Louis /CROUVOISIER/
 2 GIVN Louis
@@ -55087,14 +55114,21 @@
 1 BIRT
 2 DATE 1897
 2 SOUR @SKTC12@
+1 RESI
+2 DATE FEB 1943
+2 PLAC Wallisfurth (Silésie)
+2 SOUR @SGLZ1@
+2 NOTE Domicile déclaré sur l’acte de décès de Jules. Aucun numéro de camp dans l’acte.
 1 FAMS @F964274@
-1 NOTE Son prénom et son année de naissance ressortent du relevé de mariage avec Jules Crouvoisier. Le lieu vient de la carte de 1920. Elle serait la mère de Germaine Marie.
+1 NOTE L’acte de Glatz du 22 février 1943 nomme Magdalena née Schwartz, épouse de Julius Joseph Crouvoisier, domiciliée à Wallisfurth. Il renvoie au mariage de Zoufftgen, n° 6 de novembre 1920. Elle serait la mère de Germaine Marie.
 1 SOUR @SKTC11@
 1 SOUR @SKTC12@
 1 SOUR @SKTC13@
 1 SOUR @SKTC7@
 1 SOUR @SKTC8@
 1 SOUR @SKTC0@
+1 SOUR @SGLZ1@
+1 SOUR @SGLZ4@
 0 @I965808@ INDI
 1 NAME Germaine Marie /CROUVOISIER/
 2 GIVN Germaine Marie
@@ -79208,15 +79242,19 @@
 1 WIFE @I965807@
 1 CHIL @I965808@
 1 MARR
-2 DATE 1920
+2 DATE NOV 1920
 2 PLAC Zoufftgen
 2 SOUR @SKTC11@
 2 SOUR @SKTC12@
 2 SOUR @SKTC13@
-2 NOTE Lieu et année d’après l’index du mariage. Identités et filiations à vérifier dans le registre.
+2 SOUR @SGLZ1@
+2 SOUR @SGLZ4@
+2 NOTE Suftgen, n° 6 de 1920, d’après l’acte de décès de Glatz. Le jour pourrait être le 19. À vérifier sur le mariage.
 1 SOUR @SKTC11@
 1 SOUR @SKTC12@
 1 SOUR @SKTC13@
+1 SOUR @SGLZ1@
+1 SOUR @SGLZ4@
 0 @F964275@ FAM
 1 HUSB @I965809@
 1 WIFE @I965808@
@@ -99124,7 +99162,7 @@
 1 TITL Le Messin, 7 avril 1931, p. 4 • Dieuze, bilan du premier trimestre et naissances de mars, Marie-Thérèse Élisabeth Crouvoisier
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dgr8vt3nb1v9crq8/p4
 0 @SCPR9@ SOUR
-1 TITL Le Messin, 25 novembre 1933, p. 4 • Dieuze, félicitations à la famille d’un garde républicain
+1 TITL Le Messin • 25 novembre 1933, p. 4, dernière colonne, Dieuze, félicitations à la famille du garde républicain Crouvoisier
 1 NOTE https://kiosque.limedia.fr/ark:/79345/drdp800s06r9qqp6/p4
 0 @SCPR10@ SOUR
 1 TITL Le Messin, 6 décembre 1933, p. 5 • Dieuze, François-Laurent Crouvoisier parmi les naissances de novembre
@@ -108676,10 +108714,10 @@
 1 TITL Comité international de la Croix-Rouge • Prisonniers de la Première Guerre mondiale, fiche de Joseph « Crowoisier »
 1 NOTE https://grandeguerre.icrc.org/fr/File/Details/4323541/1/2/
 0 @SICR2@ SOUR
-1 TITL Comité international de la Croix-Rouge • Liste P 53898, prisonniers capturés en Flandre, deuxième ligne
+1 TITL Comité international de la Croix-Rouge • Liste P 53898, 2ᵉ ligne, Joseph Crowoisier, né le 3 novembre 1896 à Geistkirch, n° 191
 1 NOTE https://grandeguerre.icrc.org/fr/List/4323541/897/53898/
 0 @SICR3@ SOUR
-1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 1387 du 14 mars 1919, page 29572, régiment 425
+1 TITL Deutsche Verlustlisten • Prusse, n° 1387 du 14 mars 1919, p. 29572, en tête de la colonne centrale, Josef Crouvoisier de Geistkirch, 425ᵉ régiment
 1 NOTE https://files.genealogy.net/verlustlisten/29572.jpeg
 0 @SGDM1@ SOUR
 1 TITL Le Messin • 17 août 1927, p. 3, l’arrestation de Woippy
@@ -110442,4 +110480,43 @@
 0 @SRHG280@ SOUR
 1 TITL Filae • Franz Walter en 1869, avec les critères de parents Fr* et Ag* Sch*
 1 NOTE https://www.filae.com/search?ln=Walter&fn=Fr*&ffn=Fr*&mln=Sch*&mfn=Ag*&sy=1869&ey=1869
+0 @SICR14@ SOUR
+1 TITL Comité international de la Croix-Rouge • Liste P 53897, en-tête des captures en Flandre entre le 19 septembre et le 15 novembre 1918
+1 NOTE https://grandeguerre.icrc.org/fr/List/4323541/897/53897/
+0 @SGLZ1@ SOUR
+1 TITL Archives d’État de Wrocław • Kłodzko (Glatz), décès n° 87 du 22 février 1943, fonds 82/1550/0, registre 3/76, Skanoteka 5865, vue 45 sur 330, à droite
+1 NOTE https://skanoteka.genealodzy.pl/index.php?op=pg&id=5932&sy=5865&kt=1&plik=086-087.jpg
+0 @SGLZ2@ SOUR
+1 TITL Le Républicain lorrain • 11 septembre 1951, p. 2, avis n° 12-3801, les familles de déportés de Thionville annoncent le retour de Jules Crouvoisier
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dtkjfdhn0g64gn0d/p2
+0 @SGLZ3@ SOUR
+1 TITL Journal de Terville • Mai 2005, n° 6, p. 24, « Erna Mikos, patriote résistante », la famille Oswald au camp n° 94 de Wallisfurth
+1 NOTE https://www.terville.fr/wp-content/uploads/2019/09/Le-Journal-de-TERVILLE-n%C2%B06-Mai-2005.pdf#page=24
+0 @SGLZ4@ SOUR
+1 TITL Grensland Docs • Noms français et allemands des communes de Lorraine, Juvelize, Dieuze, Donnelay, Zoufftgen et Thionville
+1 NOTE https://www.grensland-docs.nl/brondocumenten/franse-duitse-plaatsnamen-in-elzas-lotharingen/
+0 @SGLZ5@ SOUR
+1 TITL Filae • Filtre sur la naissance à Donnelay en 1890, Jules Joseph Crouvoisier, mère Porgeron, épouse Madeleine Schwartz, un relevé de mariage
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Jules+Joseph&pln=Schwartz&pfn=Madeleine&mln=Porgeron&sy=1890&ey=1890&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf
+2 CONC =1
+0 @SGRM1@ SOUR
+1 TITL Témoignage familial transmis le 26 décembre 2026 • Joseph Jean-Baptiste Crouvoisier, gendarme à cheval, identifié dans la famille comme le garde de Dieuze
+0 @SGRM2@ SOUR
+1 TITL Ordre de la Libération • Aloïse Eckert, élève garde à cheval à Dieuze en 1931, 4ᵉ légion de garde républicaine mobile
+1 NOTE https://www.ordredelaliberation.fr/fr/medailles/aloise-eckert
+0 @SGRM3@ SOUR
+1 TITL Roland Gautier • Garde républicaine mobile de Moselle, répartition de 1939, 4ᵉ légion, 7ᵉ compagnie à Dieuze
+1 NOTE http://garde.rep.mobile.57.free.fr/repargrm39.htm
+0 @SGRM4@ SOUR
+1 TITL Roland Gautier • Implantation de la garde en Moselle, peloton à cheval de Dieuze en 1929 et photographies des logements des familles, collection Ascomémo
+1 NOTE http://garde.rep.mobile.57.free.fr/implantation.html
+0 @SGRM5@ SOUR
+1 TITL Service historique de la Défense • Archives de la gendarmerie rapatriées de Moscou, p. 18, GD 2007 ZM 1/360056, dossiers des sous-officiers de la 4ᵉ légion, lettre C, 1931–1940
+1 NOTE https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGD_REP_GD_Fonds-MOSCOU.pdf#page=18
+0 @SGRM6@ SOUR
+1 TITL Service historique de la Défense • Le parcours des archives françaises rapatriées de Moscou, p. 4 à 6, remise du fonds n° 172 en novembre 2004
+1 NOTE https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGD_REP_GD_Fonds-MOSCOU.pdf#page=4
+0 @SGRM7@ SOUR
+1 TITL Roland Gautier • Photographie du peloton n° 91 de Dieuze à Lille, collection C. Schwartz, sans identification individuelle
+1 NOTE http://garde.rep.mobile.57.free.fr/organisation.htm
 0 TRLR

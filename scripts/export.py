@@ -718,11 +718,13 @@ for n in sorted(ppl):
     if n==207:event('BURI','2 JAN 1849','Schwarzenholz (Sarre)',['SW15'])
     if n==14:
         raw('1 EVEN')
-        raw('2 TYPE Prisonnier de guerre des Français')
-        raw('2 DATE FROM 19 SEP 1918 TO 15 NOV 1918')
+        raw('2 TYPE Capture par les Français')
+        raw('2 DATE BET 19 SEP 1918 AND 15 NOV 1918')
         raw('2 PLAC Flandre')
-        text_line(2,'NOTE','La période est celle de toute la liste des prisonniers. Soldat allemand, 1re compagnie de mitrailleuses du régiment d’infanterie n° 425. Les papiers français écrivent régiment 45, sans doute par oubli d’un chiffre.')
-        cite(['ICR1','ICR2','ICR3'],2)
+        text_line(2,'NOTE','Les dates encadrent les captures de toute la liste. La liste prussienne indique le 425ᵉ régiment, 1ʳᵉ compagnie de mitrailleuses. La liste française P 53898 et la fiche qui en dérive indiquent le 45ᵉ. Jour de capture et date de libération inconnus.')
+        cite(['ICR1','ICR2','ICR3','ICR14'],2)
+        occupation('Gendarme à cheval',['GRM1'],location='Dieuze')
+        text_line(2,'NOTE','D’après le témoignage familial. Le rapprochement avec le garde républicain de novembre 1933 est probable. Le journal ne donne pas de prénom.')
     if n==10:
         raw('1 EVEN')
         raw('2 TYPE Cité dans une liste de pertes de l’armée allemande')
@@ -1139,7 +1141,10 @@ relative_birth_refs.update({
 })
 relative_death_refs.update({960273:['MKP5','MKP6'],960274:['MFR54'],965785:['MFR4','MFR41'],965790:['MFR13']})
 relative_birth_refs.update({965807:['KTC12'],965808:['KTC17','KTC7'],965809:['KTC18','KTC10']})
-relative_death_refs.update({965453:['APC19','APC20'],965808:['KTC17'],965809:['KTC18'],965811:['KTC0']})
+relative_birth_refs[965453]=['APC19','GLZ5']
+relative_birth_refs[965450]=['GHC40','FTD4']
+relative_death_refs[965450]=['GHC40']
+relative_death_refs.update({965453:['APC19','APC20','GLZ1','GLZ2'],965808:['KTC17'],965809:['KTC18'],965811:['KTC0']})
 # Les index des publications et des actes des enfants ne datent pas la naissance des parents.
 relative_birth_refs.update({
     967029:['CH29','CH28'],967030:['CH30','CH28'],970027:['BE6','BE14'],970043:['BE11'],
@@ -1211,6 +1216,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',965700:'YKM36',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,relative_birth_refs.get(i,refs))
     if death:event('DEAT',*death,relative_death_refs.get(i,refs))
+    if i==965453:text_line(2,'NOTE','Acte n° 87 du 22 février 1943. Décès à 11 h au Krankenstift Scheibe.')
+    if i in (965453,965807):
+        event('RESI','FEB 1943','Wallisfurth (Silésie)',['GLZ1'])
+        text_line(2,'NOTE','Domicile déclaré sur l’acte de décès de Jules. Aucun numéro de camp dans l’acte.')
     if i==960306:
         text_line(2,'NOTE','Ljubljana Saint-Nicolas, 01212, vue 104, p. 204. Valentinus Menzinger, pictor egregius.')
         event('WILL','9 MAR 1759',refs=['MZ16'])
@@ -1223,6 +1232,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'NOTE','Matricule 7078 sous le prénom Lucien.')
     if i==968228:text_line(2,'NOTE','Décès à 17 h à l’hôpital. Acte n° 186 du 29 novembre 1858.')
     if job:occupation(job,{
+        965453:['GLZ1'],
         965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48'],
         960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
         968028:['ROS28'],968031:['ROS31'],968201:['GOU22'],968203:['GOU26'],
@@ -1623,7 +1633,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','4 germinal an III. La pièce de divorce est citée dans le mariage de Metz.')
     if f==968309:text_line(2,'NOTE','8 pluviôse an V.')
     if f in (964239,964240) or 964244<=f<=964252:text_line(2,'NOTE','Mariage à confirmer sur le registre.')
-    if f in (964274,964275):text_line(2,'NOTE','Lieu et année d’après l’index du mariage. Identités et filiations à vérifier dans le registre.')
+    if f==964274:text_line(2,'NOTE','Suftgen, n° 6 de 1920, d’après l’acte de décès de Glatz. Le jour pourrait être le 19. À vérifier sur le mariage.')
+    if f==964275:text_line(2,'NOTE','Lieu et année d’après l’index du mariage. Identités et filiations à vérifier dans le registre.')
     if f==964275:text_line(1,'NOTE','Le faire-part nomme Marcel et sa sœur Paulette. Le prénom de leur mère reste à vérifier.')
     if f==960086:text_line(1,'NOTE','Léon est le seul des sept dont la table de naissance nomme les parents. Les six autres filiations restent à vérifier.')
     if f==964267:text_line(1,'NOTE','Marie Joséphine Schwartz figure comme ex-conjointe au décès de Jean Pierre Mank.')

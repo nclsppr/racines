@@ -136,7 +136,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CJ3 | [AD Moselle • Juvelize, mariage Crouvoisier–Robert, suite de l’acte n° 1, témoins et signatures · 9 NUM /358EC11, vue 13](https://www.archives57.com/ark:/23948/1174967.1824428/dao/0/13) | 3 |
 | CH1 | [Archives d’Alsace • Riedseltz, naissance d’Elisabeth Hübsch, 1898, acte n° 25, vue 13 sur 21, à droite](https://archives67.alsace.eu/ark:/78665/2059950/img:FRAD067_0098NUM40004600_13) | 5 |
 | CF1 | [AD Moselle • Dieuze, table des naissances de 1923 à 1932, Marie-Thérèse Élisabeth Crouvoisier · 9 NUM /8E180, vue 582](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0581) | 1 |
-| CF2 | [AD Moselle • Dieuze, table des naissances de 1933 à 1942, cinq entrées Crouvoisier, à droite · 9 NUM /8E180, vue 618](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) | 1 |
+| CF2 | [AD Moselle • Dieuze, table des naissances de 1933 à 1942, cinq entrées Crouvoisier, à droite · 9 NUM /8E180, vue 618](https://www.archives57.com/ark:/23948/1155107.1898238/img:FRAD057_8E180_0617) | 2 |
 | CF3 | [AD Moselle • Creutzwald, table des naissances, Jean Marie Crouvoisier, 4 septembre 1946, n° 162 · 9 NUM /8E163, vue 518](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/518) | 1 |
 | CF4 | [Insee • Décès portant le nom Crouvoisier, relevés par Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-crouvoisier) | 1 |
 | CF5 | [Le Républicain Lorrain • Bernard Crouvoisier, avis et nécrologie du 3 mai 2025](https://www.libramemoria.com/defunts/crouvoisier-bernard/fc30e675c0824543a980979cb00836fc) | 1 |
@@ -2352,8 +2352,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CPR6 | [Le Lorrain, 27 mars 1935, p. 3 • Metz, Liliane Marie Adrienne, fille du sergent-chef Eugène Hubert Crouvoisier](https://kiosque.limedia.fr/ark:/79345/dvp40pk8d9nzs60d/p3) | 0 |
 | CPR7 | [Metzer freies Journal, 28 mars 1935, p. 3 • Metz, la famille d’Eugène Hubert Crouvoisier rue Gaudrée](https://kiosque.limedia.fr/ark:/79345/d5pdkh0qr23l22g0/p3) | 0 |
 | CPR8 | [Le Messin, 7 avril 1931, p. 4 • Dieuze, bilan du premier trimestre et naissances de mars, Marie-Thérèse Élisabeth Crouvoisier](https://kiosque.limedia.fr/ark:/79345/dgr8vt3nb1v9crq8/p4) | 0 |
-| CPR9 | [Le Messin, 25 novembre 1933, p. 4 • Dieuze, félicitations à la famille d’un garde républicain](https://kiosque.limedia.fr/ark:/79345/drdp800s06r9qqp6/p4) | 0 |
-| CPR10 | [Le Messin, 6 décembre 1933, p. 5 • Dieuze, François-Laurent Crouvoisier parmi les naissances de novembre](https://kiosque.limedia.fr/ark:/79345/djlk10276tx3bk64/p5) | 0 |
+| CPR9 | [Le Messin • 25 novembre 1933, p. 4, dernière colonne, Dieuze, félicitations à la famille du garde républicain Crouvoisier](https://kiosque.limedia.fr/ark:/79345/drdp800s06r9qqp6/p4) | 1 |
+| CPR10 | [Le Messin, 6 décembre 1933, p. 5 • Dieuze, François-Laurent Crouvoisier parmi les naissances de novembre](https://kiosque.limedia.fr/ark:/79345/djlk10276tx3bk64/p5) | 1 |
 | CPR11 | [Le Lorrain, 3 février 1935, p. 5 • Dieuze, état civil du mois de janvier, Crouvoisier et Chaudeur](https://kiosque.limedia.fr/ark:/79345/d0jnpj6pb9cs1rpb/p5) | 0 |
 | CPR12 | [Le Républicain lorrain, 13 septembre 1955, p. 4 • À travers le département, Roland Crouvoisier à Freyming](https://kiosque.limedia.fr/ark:/79345/dl13bd37hjqcn568/p4) | 0 |
 | CPR13 | [Le Républicain lorrain, 15 février 1953, p. 8 • Cross-country du bassin de charbon, juniors du puits Cuvelette](https://kiosque.limedia.fr/ark:/79345/d8rt6rc7nmql3f01/p8) | 0 |
@@ -5511,8 +5511,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SGW3 | [Geneanet • François Binkert, Samuel Siegwart, enfants et parents](https://gw.geneanet.org/frabink?lang=fr&n=siegwart&p=samuel) | 6 |
 | SMF1 | [Smith Ancestry • Forbach, les familles parties en Amérique, Marx et Schmitt](https://www.smithancestry.com/places/lorraine/forbach.htm) | 3 |
 | ICR1 | [Comité international de la Croix-Rouge • Prisonniers de la Première Guerre mondiale, fiche de Joseph « Crowoisier »](https://grandeguerre.icrc.org/fr/File/Details/4323541/1/2/) | 1 |
-| ICR2 | [Comité international de la Croix-Rouge • Liste P 53898, prisonniers capturés en Flandre, deuxième ligne](https://grandeguerre.icrc.org/fr/List/4323541/897/53898/) | 1 |
-| ICR3 | [Verein für Computergenealogie • Liste de pertes prussienne n° 1387 du 14 mars 1919, page 29572, régiment 425](https://files.genealogy.net/verlustlisten/29572.jpeg) | 1 |
+| ICR2 | [Comité international de la Croix-Rouge • Liste P 53898, 2ᵉ ligne, Joseph Crowoisier, né le 3 novembre 1896 à Geistkirch, n° 191](https://grandeguerre.icrc.org/fr/List/4323541/897/53898/) | 1 |
+| ICR3 | [Deutsche Verlustlisten • Prusse, n° 1387 du 14 mars 1919, p. 29572, en tête de la colonne centrale, Josef Crouvoisier de Geistkirch, 425ᵉ régiment](https://files.genealogy.net/verlustlisten/29572.jpeg) | 1 |
 | GDM1 | [Le Messin • 17 août 1927, p. 3, l’arrestation de Woippy](https://kiosque.limedia.fr/ark:/79345/d5vn92d9h7zrs72w/p3) | 0 |
 | GDM2 | [Le Messin • 20 août 1927, p. 1, la souscription pour la veuve](https://kiosque.limedia.fr/ark:/79345/dcw53h0zhn0zxp3d/p1) | 0 |
 | GDM3 | [Le Lorrain • 31 décembre 1927, p. 5, l’arrestation de deux cambrioleurs](https://kiosque.limedia.fr/ark:/79345/ddpg452rc1rbgx48/p5) | 0 |
@@ -6099,6 +6099,19 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RHG278 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1616, décès de Maria Anna Zapf le 18 février et de Franz Joseph Brüderle le 24 février 1814, p. 5 à droite, nᵒˢ 27 et 30](https://www.landesarchiv-bw.de/plink/?f=5-482248-15) | 0 |
 | RHG279 | [Staatsarchiv Freiburg • Berghaupten, L 10 n° 1614, baptême du 13 mars 1814, n° 8, marraine Maria Anna Walter, fille de Joseph Walter et Magdalena Schmid](https://www.landesarchiv-bw.de/plink/?f=5-482246-11) | 0 |
 | RHG280 | [Filae • Franz Walter en 1869, avec les critères de parents Fr* et Ag* Sch*](https://www.filae.com/search?ln=Walter&fn=Fr*&ffn=Fr*&mln=Sch*&mfn=Ag*&sy=1869&ey=1869) | 0 |
+| ICR14 | [Comité international de la Croix-Rouge • Liste P 53897, en-tête des captures en Flandre entre le 19 septembre et le 15 novembre 1918](https://grandeguerre.icrc.org/fr/List/4323541/897/53897/) | 1 |
+| GLZ1 | [Archives d’État de Wrocław • Kłodzko (Glatz), décès n° 87 du 22 février 1943, fonds 82/1550/0, registre 3/76, Skanoteka 5865, vue 45 sur 330, à droite](https://skanoteka.genealodzy.pl/index.php?op=pg&id=5932&sy=5865&kt=1&plik=086-087.jpg) | 0 |
+| GLZ2 | [Le Républicain lorrain • 11 septembre 1951, p. 2, avis n° 12-3801, les familles de déportés de Thionville annoncent le retour de Jules Crouvoisier](https://kiosque.limedia.fr/ark:/79345/dtkjfdhn0g64gn0d/p2) | 0 |
+| GLZ3 | [Journal de Terville • Mai 2005, n° 6, p. 24, « Erna Mikos, patriote résistante », la famille Oswald au camp n° 94 de Wallisfurth](https://www.terville.fr/wp-content/uploads/2019/09/Le-Journal-de-TERVILLE-n%C2%B06-Mai-2005.pdf#page=24) | 0 |
+| GLZ4 | [Grensland Docs • Noms français et allemands des communes de Lorraine, Juvelize, Dieuze, Donnelay, Zoufftgen et Thionville](https://www.grensland-docs.nl/brondocumenten/franse-duitse-plaatsnamen-in-elzas-lotharingen/) | 1 |
+| GLZ5 | [Filae • Filtre sur la naissance à Donnelay en 1890, Jules Joseph Crouvoisier, mère Porgeron, épouse Madeleine Schwartz, un relevé de mariage](https://www.filae.com/search?ln=Crouvoisier&fn=Jules+Joseph&pln=Schwartz&pfn=Madeleine&mln=Porgeron&sy=1890&ey=1890&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1) | 0 |
+| GRM1 | Témoignage familial transmis le 26 décembre 2026 • Joseph Jean-Baptiste Crouvoisier, gendarme à cheval, identifié dans la famille comme le garde de Dieuze | 1 |
+| GRM2 | [Ordre de la Libération • Aloïse Eckert, élève garde à cheval à Dieuze en 1931, 4ᵉ légion de garde républicaine mobile](https://www.ordredelaliberation.fr/fr/medailles/aloise-eckert) | 1 |
+| GRM3 | [Roland Gautier • Garde républicaine mobile de Moselle, répartition de 1939, 4ᵉ légion, 7ᵉ compagnie à Dieuze](http://garde.rep.mobile.57.free.fr/repargrm39.htm) | 1 |
+| GRM4 | [Roland Gautier • Implantation de la garde en Moselle, peloton à cheval de Dieuze en 1929 et photographies des logements des familles, collection Ascomémo](http://garde.rep.mobile.57.free.fr/implantation.html) | 1 |
+| GRM5 | [Service historique de la Défense • Archives de la gendarmerie rapatriées de Moscou, p. 18, GD 2007 ZM 1/360056, dossiers des sous-officiers de la 4ᵉ légion, lettre C, 1931–1940](https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGD_REP_GD_Fonds-MOSCOU.pdf#page=18) | 0 |
+| GRM6 | [Service historique de la Défense • Le parcours des archives françaises rapatriées de Moscou, p. 4 à 6, remise du fonds n° 172 en novembre 2004](https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGD_REP_GD_Fonds-MOSCOU.pdf#page=4) | 0 |
+| GRM7 | [Roland Gautier • Photographie du peloton n° 91 de Dieuze à Lille, collection C. Schwartz, sans identification individuelle](http://garde.rep.mobile.57.free.fr/organisation.htm) | 0 |
 
 ## Pistes annexes
 

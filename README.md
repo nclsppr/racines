@@ -91,6 +91,7 @@ Les [trente dossiers](archives/Familles.md) regroupent les photographies, les m�
 - [Les Pfeiffer de Siewiller à Paris](https://racines.pieper.fr/#pfeiffer) · [Le mariage de Joséphine](https://racines.pieper.fr/#josephineparis) · [Georgette et Aloïse](https://racines.pieper.fr/#aloise) · [Les deux Pfeiffer à Schirmeck](https://racines.pieper.fr/#schirmeck) · [Les descendants d’Erna](https://racines.pieper.fr/#erna)
 - [Yvette et Micheline](https://racines.pieper.fr/#yvette) · [Les Breyer de Merlebach](https://racines.pieper.fr/#breyer) · [La fratrie de Willy](https://racines.pieper.fr/#pieper)
 - [La fratrie de Chantal](https://racines.pieper.fr/#chantal) · [Émile Pierre et Rose](https://racines.pieper.fr/#walter) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien)
+- [Joseph, prisonnier en Flandre](https://racines.pieper.fr/#flandre1918) · [Le garde de Dieuze](https://racines.pieper.fr/#garderepublicain) · [La lettre C des archives de Moscou](https://racines.pieper.fr/#gardemoscou) · [Jules et Madeleine en Silésie](https://racines.pieper.fr/#julesthionville) · [Les noces de Zoufftgen](https://racines.pieper.fr/#zoufftgen)
 - [Autour de Liliane](https://racines.pieper.fr/#liliane) · [Le train n° 55](https://racines.pieper.fr/#convoi) · [Les deux Liliane](https://racines.pieper.fr/#deuxliliane) · [Les Beringer](https://racines.pieper.fr/#beringer) · [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz) · [Juvelize et Riedseltz](https://racines.pieper.fr/#juvelize) · [Les enfants Crouvoisier–Robert](https://racines.pieper.fr/#crouvoisier)
 - [Les Hübsch](https://racines.pieper.fr/#hubsch) · [Les Klein et Stübel](https://racines.pieper.fr/#altenstadt)
 - [Les Pieper, de l’atelier à la vigne](https://racines.pieper.fr/#atelier) · [Les quatorze enfants Muller](https://racines.pieper.fr/#muller)
@@ -167,7 +168,7 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 6093 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 6106 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 3728 personnes, dont 1392 fiches dans l’ascendance et 2336 proches, réparties sur 1425 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
