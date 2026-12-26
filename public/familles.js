@@ -47,6 +47,8 @@ for(const n of pending){
  }
 }
 const kinSections={
+ cousinsrosselange:[960380, 968031, 960382, 968023],
+ augustthiry:[965427],
  josefberinger:[960066, 960075],
  mangsoldats:[965311, 965317, 965312],
  hostenbach1918:[965443, 965420],

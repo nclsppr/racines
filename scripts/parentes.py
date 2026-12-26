@@ -839,7 +839,7 @@ people.extend([
  (965424,964137,False,'Anna','TRUNTZLER','F',('29 NOV 1898',WA),('10 DEC 1959',VO),'','SF4158 SF4087 SF4153',''),
  (965425,None,False,'Johann','THIERY','M',('7 MAY 1859','Lisdorf (Sarre)'),('6 JUN 1939',WA),'','SF4159 SF4088','Son mariage est relevé à Völklingen, les deux premières naissances à Wehrden, puis la plupart des suivantes à Wadgassen.'),
  (965426,964138,False,'Johann','THIERY','M',('27 APR 1887',WE),('14 AUG 1956',SC),'','SF4160 SF4159 SF4088',''),
- (965427,964138,False,'August','THIERY','M',('2 APR 1888',WE),('15 JAN 1970',SC),'','SF4161 SF4159 SF4088',''),
+ (965427,964138,False,'August','THIERY','M',('2 APR 1888',WE),('15 JAN 1970',SC),'','SF4161 SF4159 SF4088 VLW15 VLW16','Il serait le réserviste de Wehrden légèrement blessé en 1914, puis en 1916, au 130ᵉ régiment de réserve.'),
  (965428,964138,False,'Georg','THIRY','M',('31 AUG 1889',WA),('26 DEC 1943',WA),'','SF4162 SF4159 SF4088','Sa naissance est la première de la fratrie située à Wadgassen dans le relevé.'),
  (965429,964138,False,'Mathilde','THIRY','F',('20 MAY 1891',WA),('4 MAR 1953','Gimbweiler (Rhénanie-Palatinat)'),'','SF4163 SF4159 SF4088',''),
  (965430,964138,False,'Nikolaus','THIRY','M',('4 OCT 1892',WA),('24 APR 1894',WA),'','SF4164 SF4159 SF4088','Le relevé attribue aussi son prénom à un autre enfant né en 1905.'),
@@ -1425,7 +1425,7 @@ unions.extend([
 
 # La feuille 7 du décret de décembre 1927 nomme aussi Gauthier (920003).
 people.extend([
- (965779,None,False,'Nicolas','HEWENER','M',('9 APR 1890','Weiskirchen (Allemagne)'),None,'Mineur à Freyming','HWM2 HWM1 HWM3 HWM4 HWM5','Le décret du 13 décembre 1927 situe sa naissance à Weiskirchen et son domicile à Freyming. Dossier 38999 X 27.'),
+ (965779,None,False,'Nicolas','HEWENER','M',('9 APR 1890','Weiskirchen (Allemagne)'),None,'Mineur à Freyming','HWM2 HWM1 HWM3 HWM4 HWM5 VLW21 VLW22','Le décret du 13 décembre 1927 situe sa naissance à Weiskirchen et son domicile à Freyming. Dossier 38999 X 27. Un Nikolaus Hewener de Weiskirchen, soldat au 165ᵉ régiment allemand, est porté disparu puis prisonnier en novembre 1916. C’est probablement lui.'),
  (965780,None,False,'Marie','KARRENBAUER','F',('8 MAY 1894','Altenkessel (Allemagne)'),None,'','HWM2 HWM1 HWM3 HWM4 HWM5','Née à Altenkessel, elle vit à Freyming avec Nicolas Hewener. Le Messin la cite en août 1930 parmi les mères de cinq enfants.'),
  (965781,964263,False,'Marie Anne','HEWENER','F',('17 FEB 1911','Freyming'),('7 FEB 1988','Saint-Avold'),'','HWM2 HWM4 HWM9','Première des cinq personnes inscrites comme enfants mineurs du couple en 1927. Son frère Laurent est mort dix jours avant elle, également à Saint-Avold. Acte de décès n° 60.'),
  (965782,964263,False,'Elfriede Marie','HEWENER','F',('15 AUG 1912','Freyming'),('31 MAR 1985','Freyming-Merlebach'),'','HWM2 HWM4 HWM10','Inscrite en deuxième position parmi les enfants dans le décret de 1927. Acte de décès n° 117.'),
@@ -2015,7 +2015,7 @@ people.extend([
     (968020, None, False, 'Marie Marguerite', 'JACQUIN', 'F', ('29 AUG 1870', 'Rombas'), None, '', 'ROS20 SAL39 ROS40', 'Laureu hésite entre 1957 et 1958 pour son décès. Date à vérifier.'),
     (968021, 968106, True, 'Jules Lucien', 'MICHEL', 'M', ('5 NOV 1893', 'Rosselange'), ('20 JUL 1905', 'Rosselange'), '', 'ROS21 SAL39 ROS20 ROS41', 'Filiation proposée par Philippe Pillet. Les actes restent à vérifier.'),
     (968022, 968106, True, 'Eugénie', 'MICHEL', 'F', ('7 JAN 1898', 'Rosselange'), ('2 MAY 1984', 'Moyeuvre-Grande'), '', 'ROS22 SAL39 ROS20 ROS42 ROS54', 'Décès n° 51 à Moyeuvre-Grande. Filiation attribuée par deux arbres.'),
-    (968023, 968106, True, 'Ernest', 'MICHEL', 'M', ('15 DEC 1899', 'Rosselange'), ('14 MAR 1976', 'Marly'), '', 'ROS23 SAL39 ROS20 ROS43 ROS51 ROS53', 'Décès à Marly n° 10. Les deux pages de la table du mariage n° 1 de Riche ne donnent pas les parents.'),
+    (968023, 968106, True, 'Ernest', 'MICHEL', 'M', ('15 DEC 1899', 'Rosselange'), ('14 MAR 1976', 'Marly'), '', 'ROS23 SAL39 ROS20 ROS43 ROS51 ROS53 VLW20', 'Porté disparu à l’armée allemande dans la liste du 21 janvier 1919. Décès à Marly n° 10. Les deux pages de la table du mariage n° 1 de Riche ne donnent pas les parents.'),
     (968024, 968106, True, 'Marie Émilienne', 'MICHEL', 'F', ('27 JAN 1902', 'Rosselange'), ('3 JUN 1931', 'Rosselange'), 'Religieuse', 'ROS24 SAL39 ROS20 ROS44', 'Deux arbres la disent religieuse et fille de François Charles Michel et Marie Marguerite Jacquin.'),
     (968025, None, False, 'Marie Thérèse Caroline', 'GRUNWALD', 'F', None, None, '', 'ROS25 ROS43 ROS51 ROS52 ROS54', 'Marie Thérèse Caroline sur la table de mariage de Riche. Pour le 22 août 1899 à Riche et le 19 avril 1984 à Metz, dates avancées par laureu, l’Insee donne Marie Henriette Rosaline Grunwald, décès n° 748. Il faut comparer les actes avant de retenir ces dates.'),
     (968026, None, False, 'Marie Anne', 'SCHWENCK', 'F', ('3 JUL 1888', 'Fameck'), ('8 APR 1961', 'Fameck'), '', 'ROS26 ROS45', 'Union indiquée par Philippe Pillet, à confirmer.'),
@@ -2023,7 +2023,7 @@ people.extend([
     (968028, None, False, 'Marie Louis René', 'ABOUT', 'M', ('4 APR 1882', 'Conthil'), ('10 JAN 1925', 'Dieuze'), 'Quincaillier', 'ROS28 ROS46', 'Union indiquée par Philippe Pillet, à confirmer.'),
     (968029, None, False, 'Pauline Julienne', 'DONNEN', 'F', ('21 APR 1894', 'Fontoy'), ('26 NOV 1973', 'Villerupt'), '', 'ROS29 ROS47 ROS58', 'Insee, décès n° 70 à Villerupt le 26 novembre 1973. Philippe Pillet donne le 23.'),
     (968030, None, False, 'Joseph Ludovic', 'ARTISSON', 'M', ('14 JUN 1868', 'Rosselange'), ('15 DEC 1948', 'Rosselange'), '', 'ROS30 SAL40', 'Union indiquée par Philippe Pillet, à confirmer.'),
-    (968031, 968111, True, 'Alfred', 'ARTISSON', 'M', ('14 FEB 1895', 'Rosselange'), ('28 SEP 1963', 'Rosselange'), 'Ouvrier aux forges', 'ROS31 SAL40 ROS30', 'Filiation proposée par Philippe Pillet. Les actes restent à vérifier.'),
+    (968031, 968111, True, 'Alfred', 'ARTISSON', 'M', ('14 FEB 1895', 'Rosselange'), ('28 SEP 1963', 'Rosselange'), 'Ouvrier aux forges', 'ROS31 SAL40 ROS30 VLW17 VLW18 VLW19', 'Filiation proposée par Philippe Pillet. Les actes restent à vérifier. Soldat au 251ᵉ régiment allemand de réserve, il est légèrement blessé en 1915 et fait prisonnier le 21 mars 1916.'),
     (968032, 968112, True, 'Marie Marguerite', 'MICHEL', 'F', ('29 APR 1924', 'Rosselange'), ('1 OCT 1988', 'Schweighouse-sur-Moder'), '', 'ROS32 ROS15 ROS19', 'Filiation et dates proposées par Philippe Pillet. Le fichier Insee de 1988, lacunaire pour la commune, ne permet pas de confirmer le décès.'),
 ])
 unions.extend([

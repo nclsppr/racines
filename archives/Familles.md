@@ -4650,6 +4650,12 @@ En juillet 1668, à Umhausen, Jacob Mang et Catharina Perger font baptiser Henri
 
 Sources · [SFT107](https://matriken.tirol.gv.at/view/699501) · [SFT215](https://matriken.tirol.gv.at/view/701344) · [SFT101](https://matriken.tirol.gv.at/view/699485) · [SFT103](https://matriken.tirol.gv.at/view/699487) · [SFT111](https://matriken.tirol.gv.at/view/699514) · [SFT121](https://matriken.tirol.gv.at/view/699541)
 
+### August Thiry, blessé deux fois
+
+À l’automne 1914, le 130ᵉ régiment de réserve se bat au sud-est de Verdun, autour de Combres et d’Herbeuville. August Thiry, réserviste de Wehrden, est légèrement blessé. La liste du 20 avril 1916 le cite encore, dans le même régiment et la même 14ᵉ compagnie, de nouveau légèrement blessé. August Thiery naît à Wehrden en 1888. Sa mère est Margarethe Mathilde, la sœur de Joséphine Sabine. Le prénom, le village et l’âge concordent, mais la liste ne donne pas sa naissance. Ce serait le quatrième petit-enfant de Paul Trunzler touché par cette guerre. Il meurt à 81 ans.
+
+Sources · [VLW15](https://files.genealogy.net/verlustlisten/02234.jpeg) · [VLW16](https://files.genealogy.net/verlustlisten/12141.jpg) · [SF4161](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&p=august) · [SF4159](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=thiery&oc=1&p=johann) · [SF4088](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=truntzler&p=margarethe+mathilde)
+
 ## [Les Schmitt de la vallée de l’Orne](https://racines.pieper.fr/#moyeuvre)
 
 Une noce rassemble sept frères et sœurs. Deux générations plus tard, la famille compte un peintre qui signe Trévisse.
@@ -7508,6 +7514,12 @@ Sources · [PKH84](https://www.vfh-saarlouis.de/publikationen/unsere-heimat-1984
 Une généalogie donne à Anna Catherina Lemmersdorf le même jour de décès que chez Pillet, le 22 mars 1740. Le 9 janvier 1691, elle aurait épousé Pierre Laliberté, originaire de Boulay. Dix-huit jours plus tard, Pierre serait mort à Roden. Leur fils Christophe aurait reçu le baptême à Sarrelouis le 24 mars. Pour savoir si sa mère est bien l’ancêtre des Michel, chercher dans le mariage avec Gudendorf, le 21 juillet 1693, une mention de veuvage ou le nom du premier époux.
 
 Sources · [PAU21](https://gedbas.genealogy.net/person/show/1019409537) · [PAU22](https://gedbas.genealogy.net/person/show/1019409536) · [PAU23](https://gedbas.genealogy.net/person/show/1019409538) · [PAU24](https://gedbas.genealogy.net/person/show/1019409505) · [PAU25](https://gedbas.genealogy.net/person/show/1019409506) · [SAL10](https://gw.geneanet.org/pilou1964?lang=fr&n=lemmersdorff&p=anna+catherina) · [SAL3](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacob) · [PKT365](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=365)
+
+### Quatre cousins de Rosselange sous l’uniforme allemand
+
+Les arbres en ligne donnent à Gertrude Pieper quatre petits-fils pris dans la guerre sous l’uniforme allemand. Un François Mangenot de Rosselange, dragon, disparaît en 1914 et retrouve sa troupe en 1916. C’est probablement le fils d’Appoline. Alfred Artisson est blessé en 1915, puis fait prisonnier le 21 mars 1916, à 21 ans. Félix Mangenot meurt à l’hôpital d’Ath en avril 1918. Ernest Michel figure parmi les disparus dans la liste de janvier 1919, à 19 ans. Pour Alfred et Ernest, la date de naissance imprimée est exactement la bonne. Tous deux rentrent. Ernest se marie à Riche en 1926, Alfred meurt à Rosselange en 1963.
+
+Sources · [VLW13](https://files.genealogy.net/verlustlisten/03740.jpeg) · [VLW14](https://files.genealogy.net/verlustlisten/15711.jpg) · [VLW17](https://files.genealogy.net/verlustlisten/06048.jpeg) · [VLW18](https://files.genealogy.net/verlustlisten/12164.jpg) · [VLW19](https://files.genealogy.net/verlustlisten/17875.jpeg) · [VLW20](https://files.genealogy.net/verlustlisten/28823.jpeg) · [SAL34](https://gw.geneanet.org/pilou1964?lang=fr&n=mangenot&p=felix) · [SAL28](https://gw.geneanet.org/pilou1964?lang=fr&n=pieper&p=gertrude) · [SAL40](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=marie+caroline)
 
 ## [La famille dans les journaux](https://racines.pieper.fr/#journaux)
 

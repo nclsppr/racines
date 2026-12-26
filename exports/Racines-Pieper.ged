@@ -42083,16 +42083,23 @@
 2 SOUR @SSF4161@
 2 SOUR @SSF4159@
 2 SOUR @SSF4088@
+2 SOUR @SVLW15@
+2 SOUR @SVLW16@
 1 DEAT
 2 DATE 15 JAN 1970
 2 PLAC Schaffhausen, Sarre, Allemagne
 2 SOUR @SSF4161@
 2 SOUR @SSF4159@
 2 SOUR @SSF4088@
+2 SOUR @SVLW15@
+2 SOUR @SVLW16@
 1 FAMC @F964138@
+1 NOTE Il serait le réserviste de Wehrden légèrement blessé en 1914, puis en 1916, au 130ᵉ régiment de réserve.
 1 SOUR @SSF4161@
 1 SOUR @SSF4159@
 1 SOUR @SSF4088@
+1 SOUR @SVLW15@
+1 SOUR @SVLW16@
 0 @I965428@ INDI
 1 NAME Georg /THIRY/
 2 GIVN Georg
@@ -49040,12 +49047,15 @@
 2 SOUR @SHWM2@
 2 SOUR @SHWM4@
 1 FAMS @F964263@
-1 NOTE Le décret du 13 décembre 1927 situe sa naissance à Weiskirchen et son domicile à Freyming. Dossier 38999 X 27.
+1 NOTE Le décret du 13 décembre 1927 situe sa naissance à Weiskirchen et son domicile à Freyming. Dossier 38999 X 27. Un Nikolaus Hewener de Weiskirchen, soldat au 165ᵉ régiment allemand, est porté disparu puis prisonnier en novembre 19
+2 CONC 16. C’est probablement lui.
 1 SOUR @SHWM2@
 1 SOUR @SHWM1@
 1 SOUR @SHWM3@
 1 SOUR @SHWM4@
 1 SOUR @SHWM5@
+1 SOUR @SVLW21@
+1 SOUR @SVLW22@
 0 @I965780@ INDI
 1 NAME Marie /KARRENBAUER/
 2 GIVN Marie
@@ -61073,13 +61083,14 @@
 1 FAMC @F968106@
 2 STAT challenged
 1 FAMS @F968107@
-1 NOTE Décès à Marly n° 10. Les deux pages de la table du mariage n° 1 de Riche ne donnent pas les parents.
+1 NOTE Porté disparu à l’armée allemande dans la liste du 21 janvier 1919. Décès à Marly n° 10. Les deux pages de la table du mariage n° 1 de Riche ne donnent pas les parents.
 1 SOUR @SROS23@
 1 SOUR @SSAL39@
 1 SOUR @SROS20@
 1 SOUR @SROS43@
 1 SOUR @SROS51@
 1 SOUR @SROS53@
+1 SOUR @SVLW20@
 0 @I968024@ INDI
 1 NAME Marie Émilienne /MICHEL/
 2 GIVN Marie Émilienne
@@ -61225,10 +61236,13 @@
 2 SOUR @SROS31@
 1 FAMC @F968111@
 2 STAT challenged
-1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier.
+1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier. Soldat au 251ᵉ régiment allemand de réserve, il est légèrement blessé en 1915 et fait prisonnier le 21 mars 1916.
 1 SOUR @SROS31@
 1 SOUR @SSAL40@
 1 SOUR @SROS30@
+1 SOUR @SVLW17@
+1 SOUR @SVLW18@
+1 SOUR @SVLW19@
 0 @I968032@ INDI
 1 NAME Marie Marguerite /MICHEL/
 2 GIVN Marie Marguerite
@@ -105939,4 +105953,28 @@
 0 @SCH30@ SOUR
 1 TITL Archives d’Alsace • Aschbach, naissance de François Charles Fix, 22 janvier 1810, acte n° 2, vue 2 en bas à gauche
 1 NOTE https://archives67.alsace.eu/ark:/78665/1872983/dao/0/2
+0 @SVLW15@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 68 du 4 novembre 1914, page 2234, August Thiry, de Wehrden
+1 NOTE https://files.genealogy.net/verlustlisten/02234.jpeg
+0 @SVLW16@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 511 du 20 avril 1916, page 12141, August Thiry, de Wehrden
+1 NOTE https://files.genealogy.net/verlustlisten/12141.jpg
+0 @SVLW17@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 206 du 23 avril 1915, page 6048, Alfred Artisson, de Rosselange
+1 NOTE https://files.genealogy.net/verlustlisten/06048.jpeg
+0 @SVLW18@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 512 du 22 avril 1916, page 12164, Alfred Artisson
+1 NOTE https://files.genealogy.net/verlustlisten/12164.jpg
+0 @SVLW19@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 783 du 14 mars 1917, page 17875, Alfred Artisson, né le 14 février 1895
+1 NOTE https://files.genealogy.net/verlustlisten/17875.jpeg
+0 @SVLW20@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 1345 du 21 janvier 1919, page 28823, Ernst Michel, de Rosselange, né le 15 décembre 1899
+1 NOTE https://files.genealogy.net/verlustlisten/28823.jpeg
+0 @SVLW21@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 676 du 3 novembre 1916, page 16026, Nikolaus Hewener, de Weiskirchen
+1 NOTE https://files.genealogy.net/verlustlisten/16026.jpg
+0 @SVLW22@ SOUR
+1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 695 du 27 novembre 1916, page 16528, Nikolaus Hewener prisonnier
+1 NOTE https://files.genealogy.net/verlustlisten/16528.jpg
 0 TRLR
