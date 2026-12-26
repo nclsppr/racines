@@ -1354,10 +1354,10 @@ people.extend([
  (965741,None,False,'Johanna','BERSAL','F',('28 MAR 1815',DIFF_TR),('25 MAR 1887',''),'','JGT7 JGT6 JTR4','Johanna figure sous son nom de naissance dans la notice de sa belle-fille Anna Maria Lorson. Le relevé de Grathwohl situe son décès trois jours avant ses 72 ans.'),
  (965742,964246,True,'Nikolaus','TRUNZLER','M',('14 JUN 1846',DIFF_TR),None,'Mineur','JTR4 JGT8 JGT9 JTR11 JTR9','À Differten, le relevé de Friedrichweiler le dit mineur. On retrouve en Moselle trois naissances en cherchant Nicolas Trunzler et Anne Marie Lorsong. L’année de naissance approximative du père, 1846, concorde.'),
  (965743,None,False,'Anna Maria','LORSON','F',('28 JUN 1844',FRW_TR),('17 NOV 1917',''),'','JTR4 JGT9 JGT8 JTR11','Fille de Peter Lorson et de Barbara Lorson selon Peter Burg. Les recherches à Petite-Rosselle donnent à la mère des trois filles la forme Anne Marie Lorsong, avec un g final.'),
- (965744,964247,True,'Georges','TRUNZLER','M',('10 JAN 1882',FRW_TR),None,'Mineur, ancien soldat de la Légion étrangère','JTR2 JTR1 JTR3 JTR4 JGT10 JGT8 JTR7','À Jœuf, Georges est naturalisé le 20 février 1923. La feuille le nomme « Geroges », rectifié en Georges dans le répertoire. Elle donne aussi la date et le lieu de naissance de son fils Pierre Émile. Les deux dates coïncident avec celles de Georg et de Peter Emil chez Peter Burg, qui indique le métier de mineur et le nom de sa femme. Le décret ne nomme ni ses parents ni son épouse.'),
+ (965744,964247,True,'Georges','TRUNZLER','M',('10 JAN 1882',FRW_TR),None,'Mineur, ancien soldat de la Légion étrangère','JTR2 JTR1 JTR3 JTR4 JGT10 JGT8 JTR7 JTR15 JTR16 JTR20','À Jœuf, Georges est naturalisé le 20 février 1923. La feuille le nomme « Geroges », rectifié en Georges dans le répertoire. Elle donne aussi la date et le lieu de naissance de son fils Pierre Émile. Les deux dates coïncident avec celles de Georg et de Peter Emil chez Peter Burg, qui indique le métier de mineur et le nom de sa femme. Le décret ne nomme ni ses parents ni son épouse. En avril, la publication des bans d’un machiniste du même nom et de Catherine Julienne Reuland à Jœuf ouvre une piste. Il manque le mariage pour les identifier.'),
  (965745,964253,True,'Victorine','KREBS','F',('9 JAN 1888','Créhange'),None,'Domestique','JTR4 JTR10 JTR12 JTR8 JTR7','Viktorina dans le relevé de Friedrichweiler, domestique à Saint-Avold. La recherche par Jean Michel Krebs et Anne Lauer à Créhange retrouve une naissance en 1888. La date complète vient du relevé sarrois. Un arbre mentionne aussi un divorce, sans date vérifiée.'),
  (965746,964248,True,'Nikolaus','TRUNZLER','M',('7 FEB 1910',''),None,'','JTR4 JTR2','Le relevé de Friedrichweiler le place avant Peter Emil. Seul ce dernier apparaît sur la feuille de 1923. L’absence de Nikolaus dans le décret ne renseigne pas sur son sort.'),
- (965747,964248,True,'Pierre Émile','TRUNZLER','M',('13 MAR 1911',FRW_TR),None,'','JTR2 JTR3 JTR4','Le décret de 1923 établit qu’il est le fils de Georges. Le lien avec Victorine Krebs repose sur le relevé de Peter Burg. Sous le prénom Peter Emil, celui-ci indique un mariage le 19 août 1933 à Jœuf, puis un divorce le 30 octobre 1946 devant le tribunal de Briey. L’épouse reste à identifier.'),
+ (965747,964248,True,'Pierre Émile','TRUNZLER','M',('13 MAR 1911',FRW_TR),None,'','JTR2 JTR3 JTR4 JTR17 JTR18 JTR19','Le décret de 1923 établit qu’il est le fils de Georges. Le lien avec Victorine Krebs repose sur le relevé de Peter Burg. Sous le prénom Peter Emil, celui-ci indique un mariage le 19 août 1933 à Jœuf, puis un divorce le 30 octobre 1946 devant le tribunal de Briey. L’épouse reste à identifier. On ignore si l’Émile Trunzler de onze ans dont parle le journal de juillet 1922 est le fils de Georges.'),
  (965748,964247,True,'Nikolaus','TRUNZLER','M',('19 NOV 1870',DIFF_TR),('1926',''),'','JTR4 JGT8','Il porte le prénom de son père. Le relevé de Friedrichweiler donne son mariage avec Maria Baltus en octobre 1895.'),
  (965749,None,False,'Maria','BALTUS','F',('5 DEC 1867',FRW_TR),('1937',''),'','JTR4','Peter Burg la dit fille de Johann Baltus, mineur, et de Margarethe Ballas, de Friedrichweiler.'),
  (965750,964247,True,'Barbara','TRUNZLER','F',('24 MAR 1872',DIFF_TR),('6 JUN 1872',''),'','JTR4 JGT8','Le relevé sarrois mentionne deux petites filles du même prénom dans la famille. Celle-ci meurt à deux mois.'),
@@ -1539,6 +1539,25 @@ people.extend([
  (960314,543,False,'Anne Barbe','GOUT','F',('1668',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.'),
  (960315,543,False,'Suzanne','GOUT','F',('1673',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.'),
  (960316,543,False,'Anne Elisabeth','GOUT','F',('1676',''),None,'','MZ3','Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.')
+])
+
+# Les mariages de Schalbach donnent les deux parents. Le prénom du baptisé
+# de 1685 est explicite, contrairement à ceux des trois autres actes de Weyer.
+people.extend([
+ (960471,1475,True,'Grégoire','UNTEREINER','M',None,None,'','WYP13 WYP14 WYP16','Grégoire Onderainer, fils de Matthieu et d’Anne Marie Krum lors de son mariage en 1702. Anne Marguerite est dite sa veuve en avril 1711. Son rattachement à la famille des autres Untereiner reste proposé.'),
+ (960463,1472,True,'Jean Pierre','PFEIFFER','M',None,None,'','WYP2 WYP11 WYP5','Joannes Petrus, baptisé le 29 avril 1685. L’acte nomme Hanns Adam Pfeiffer et Magdalena de Veckersviller. L’identité de Magdalena avec Madeleine Lehmann est probable. Conserver cette entrée séparée de Mathias et du Pierre marié en 1708 jusqu’à découverte d’un acte reliant leurs prénoms.'),
+ (960464,1472,False,'Christienne','PFEIFFER','F',None,None,'','WYP6 WYP5 WYP3','Le 10 janvier 1708, elle épouse Michel Henrich. L’acte nomme les mêmes parents que pour Matthieu. Le baptême de 1687 ne donne Anna Christina que pour marraine.'),
+ (960465,None,False,'Michel','HENRICH','M',None,None,'','WYP6','Le curé le dit jeune garçon, originaire d’Alsace.'),
+ (960466,1472,False,'Pierre','PFEIFFER','M',None,None,'','WYP7 WYP5 WYP2','Fils de Jean Adam et de Magdelaine Leyman au mariage du 17 avril 1708. Il pourrait être le Jean Pierre baptisé en 1685. Son acte de mariage ne donne ni âge ni second prénom.'),
+ (960467,None,False,'Catherine','SCHIRMAN','F',None,None,'','WYP7 WYP10','Fille de Pierre Schirman selon son mariage. Une Catherine Schirman est marraine de Jean Adam Pfeiffer en 1713. Son époux n’est pas nommé au baptême.'),
+ (960468,736,False,'Anne Élisabeth','PFEIFFER','F',('28 JUL 1708',''),None,'','WYP8 WYP5','Née la veille du baptême. Ses parents habitent Veckersviller. Sa marraine, Anne Élisabeth Bürger de Weyer, lui donne ses deux prénoms. Le curé précise qu’elle ne sait pas écrire.'),
+ (960469,736,False,'Mathieu','PFEIFFER','M',('7 DEC 1710',''),None,'','WYP9 WYP5','Né et baptisé le 7 décembre, il porte le prénom de son père. Le curé le dit fils de Mathieu et de Christienne, habitants de Veckersviller.'),
+ (960470,736,False,'Jean Adam','PFEIFFER','M',('12 APR 1713',''),None,'','WYP10 WYP5','Né la veille de son baptême, d’après la lecture de la marge pâlie. Il porte les deux prénoms de son grand-père paternel. Le parrain et la marraine portent le nom de Schirman.'),
+])
+unions.extend([
+ (960471,960471,1479,'7 FEB 1702','Veckersviller','WYP13'),
+ (960464,960465,960464,'10 JAN 1708','Schalbach','WYP6'),
+ (960466,960466,960467,'17 APR 1708','Schalbach','WYP7'),
 ])
 
 # Les deux héritiers sont nommés dans le testament. Le prénom de leur mère

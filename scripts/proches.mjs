@@ -564,6 +564,13 @@ for(const code of ['RWG22','HSF3','HSF1','HSF5','BWJ12','HSF8','HSF10'])assert(s
 assert.equal((vollmerYears().match(/<li>/g)||[]).length,5);
 assert(vollmerYears().includes(S.VOG1.url));
 assert.equal((heerlenMiners().match(/<li>/g)||[]).length,3);
+assert(!P[1472].birth && !P[1479].birth);
+assert.equal(P[739].wedding,'avril 1711');
+assert.equal(relatives[960463].baptism,'29 avril 1685');
+assert.equal(kinship.get(960468).get(1473).role,'Parents');
+assert.equal(kinship.get(1479).get(960471).role,'Union');
+assert.equal(weyerBaptisms().match(/<li>/g).length,4);
+for(const key of ['WYP1','WYP2','WYP3','WYP4'])assert(weyerBaptisms().includes(e(S[key].url)));
 assert(heerlenMiners().includes(e(S.MGS0.url)));
 const gardens=morgensterGardens();
 assert.equal(gardens.split('<li>').length-1,6);

@@ -512,6 +512,9 @@ joachim = ['PLJ1','PLJ2','P7','PLJ3','PLJ4','PLJ5','PLJ6']
 birth_refs[32]=death_refs[32]=joachim
 birth_refs[33]=death_refs[33]=['PLM1','PLM2','PLM3','PLM4','PLM5']
 marriage_refs[16]=joachim
+marriage_refs[736]=['WYP5','EP1472','EP1473']
+marriage_refs[739]=['WYP14','WYP16','EP1478','EP1479']
+marriage_refs[1478]=['WYP15','EP2956','EP2957']
 
 # Les jours de naissance, de baptême et de déclaration sont distingués dans les registres.
 birth_refs.update({378:['ESC13'],379:['ESC14']})
@@ -581,7 +584,7 @@ for n in sorted(ppl):
         event('BAPM','9 SEP 1897','Hamborn (Allemagne)',['DU4'])
         text_line(2,'NOTE','RBO 193, p. 403, n° 544. Wilhelm, fils de Christian Breyer et de Josephine Sabine Trunzler. Domicile des parents à Fahrn.')
         occupation('Mineur',['JBV2','AN1','AN5'],'5 JAN 1927','Merlebach')
-        event('NATU','5 JAN 1927',refs=['JBV1','JBV2','JBV5','JBV7','AN1','AN3','AN5'])
+        event('NATU','5 JAN 1927',refs=['JBV1','JBV2','JBV5','JBV7','JBV8','ELC7','AN1','AN3','AN5'])
         text_line(2,'NOTE','Décret BB/34/458, document 11, f. 23. Dossier 15270 X 26, BB/11/9444. Remise de 17/20 des droits du sceau.')
         raw('1 FAMS @F920001@')
     if n==11:
@@ -1188,6 +1191,7 @@ relative_death_refs.update({
 })
 relative_birth_refs[960457]=['HAR7']
 relative_death_refs[960455]=['FK143']
+relative_birth_refs.update({960468:['WYP8'],960469:['WYP9'],960470:['WYP10']})
 relative_birth_refs[960306]=['MZ1','MZ16']
 relative_death_refs[960306]=['MZ14']
 relative_death_refs.update({965909:['TYS18'],965920:['TYS30']})
@@ -1195,7 +1199,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960462 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969683 and not 969700<=i<=969724 and not 965812<=i<=965948
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960471 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969683 and not 969700<=i<=969724 and not 965812<=i<=965948
             and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
@@ -1252,6 +1256,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in (965453,965807):
         event('RESI','FEB 1943','Wallisfurth (Silésie)',['GLZ1'])
         text_line(2,'NOTE','Domicile déclaré sur l’acte de décès de Jules. Aucun numéro de camp dans l’acte.')
+    if i==960463:event('BAPM','29 APR 1685','Weyer (Bas-Rhin)',['WYP2'])
+    if i in (960468,960469,960470):
+        day,doc={960468:('29 JUL 1708','WYP8'),960469:('7 DEC 1710','WYP9'),960470:('13 APR 1713','WYP10')}[i]
+        event('BAPM',day,'Schalbach',[doc])
     if i==960306:
         text_line(2,'NOTE','Ljubljana Saint-Nicolas, 01212, vue 104, p. 204. Valentinus Menzinger, pictor egregius.')
         event('WILL','9 MAR 1759',refs=['MZ19','MZ16','MZ24'])
@@ -2168,6 +2176,9 @@ assert '1 BAPM' not in records['@I3084@']
 assert {'1 HUSB @I960460@','1 WIFE @I960301@','1 CHIL @I960461@','1 CHIL @I960462@','2 DATE 1707'}<=set(records['@F960460@'])
 for child in (960461,960462):
     assert {'2 STAT challenged','1 SOUR @SMZ19@','1 SOUR @SMZ20@'}<=set(records[f'@I{child}@'])
+assert '1 BIRT' not in records['@I1472@'] and '1 BIRT' not in records['@I960463@']
+assert {'1 BAPM','2 DATE 29 APR 1685','2 SOUR @SWYP2@','2 STAT challenged'}<=set(records['@I960463@'])
+assert {'1 MARR','2 DATE 1 APR 1704','2 SOUR @SWYP5@','1 CHIL @I960468@','1 CHIL @I960469@','1 CHIL @I960470@'}<=set(records['@F736@'])
 assert '2 STAT challenged' in records['@I960450@']
 assert {'2 DATE FEB 1669','1 HUSB @I960448@','1 WIFE @I960456@','2 SOUR @SFK144@'}<=set(records['@F960103@'])
 assert '1 CHIL @I960013@' in records['@F960003@']

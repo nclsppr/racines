@@ -24,8 +24,8 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(sample.every(row=>row.weekday===0&&row.month===0));
     const dates=heritageWeddings(P);
     const eighteenth=heritageSeries(dates,17,'weekday');
-    assert.equal(eighteenth.bars[1].items.length,79,'Revoir le récit si les mariages du mardi évoluent');
-    assert.equal(eighteenth.rows.length,119);
+    assert.equal(eighteenth.bars[1].items.length,78,'Revoir le récit si les mariages du mardi évoluent');
+    assert.equal(eighteenth.rows.length,118);
     assert.equal(heritageSeries(dates,0,'month').bars.flatMap(b=>b.items).length,dates.length);
     assert.equal(dates.filter(r=>r.date.toISOString().startsWith('1737-02-12')).length,2);
     const article=heritagePage();
@@ -72,7 +72,10 @@ for(const [alias,keys] of Object.entries({
   mariemelling:['MZ30','MZ31'],maisonmarguerite:['WRF1','MD3','PPM17'],radiola:['WRF2','WRF3','D'],
   trevisse:['VSO9','VSO22','VSO23'],metzinger:['MZ17','MZ6'],
   decrets:['JBV2','JBV3','JBV4','JBV7'],pompesmorgenster:['MGS10','MGS22','MGS23','MGS24'],
-  foyerheerlen:['MGS0','MGS20','MGS21'],charlesdonnelay:['DNE1','DNE2'],
+  foyerheerlen:['MGS0','MGS20','MGS21','JBV8','ELC7'],
+  deuxnocesanne:['WYP13','WYP14','WYP5'],troisnocesschalbach:['WYP5','WYP6','WYP7'],
+  jeanpierre1685:['WYP2','WYP4'],marraineweyer:['WYP8','WYP9','WYP10'],deuxoswalt:['WYP15','WYP14'],
+  bansjoeuf:['JTR15','JTR16'],emilejoeuf:['JTR17','JTR18','JTR19'],charlesdonnelay:['DNE1','DNE2'],
   pauloucharles:['DNE4','DNE5','CIN1977','CIN1982','CIN2022','DNE6'],
   apprentiferblantier:['PPM1','PPM18','PPM19'],assesseur:['PPM25','PPM27'],
   cinemakraemer:['PPM20','PPM23'],toitsmerlebach:['PPM29'],

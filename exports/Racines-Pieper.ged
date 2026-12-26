@@ -647,6 +647,8 @@
 2 SOUR @SJBV2@
 2 SOUR @SJBV5@
 2 SOUR @SJBV7@
+2 SOUR @SJBV8@
+2 SOUR @SELC7@
 2 SOUR @SAN1@
 2 SOUR @SAN3@
 2 SOUR @SAN5@
@@ -667,7 +669,8 @@
 2 CONC s son nom, la remise des dix-sept vingtièmes porte sur les droits du sceau. Le nom de Guillaume associé à celui de Marie Kupper permet de retrouver une mention de la mère en 1997 à Forbach, l’année du décès d’Yvette. Le lie
 2 CONC n avec Yvette reste à confirmer sur l’acte. Le décès de Guillaume en 1940 est une indication de MyHeritage à vérifier. En 1936, la presse attribue deux prix de colombophilie à un Guillaume Breyer de Merlebach. L’année suivante
 2 CONC , un Guillaume Breyer habite au 39 rue Longue et siège au comité de l’Œuvre des vieux militaires. Les chroniques ne donnent pas sa date de naissance. En 1930, une moto est à vendre chez un Guillaume Breyer de la rue Longue. Au palm
-2 CONC arès de 1936, Guillaume Breyer reçoit 28 francs pour le vol de Moulins dans la catégorie des pigeons adultes. En 1938, L’Avenir récompense un colombophile de ce nom pour trois prix en 1937.
+2 CONC arès de 1936, Guillaume Breyer reçoit 28 francs pour le vol de Moulins dans la catégorie des pigeons adultes. En 1938, L’Avenir récompense un colombophile de ce nom pour trois prix en 1937. Le décret invoque le § 3 de l’annex
+2 CONC e sur l’Alsace-Lorraine du traité de Versailles. La condition de domicile antérieur au 3 août 1914 situe Guillaume en Alsace-Lorraine avant ses 17 ans, sans en préciser la commune.
 1 SOUR @SJBV2@
 1 SOUR @SJBV1@
 1 SOUR @SJBV5@
@@ -726,6 +729,8 @@
 1 SOUR @SBR27@
 1 SOUR @SVLW1@
 1 SOUR @SVLW2@
+1 SOUR @SJBV8@
+1 SOUR @SELC7@
 0 @I11@ INDI
 1 NAME Marie /KUPPER/
 2 GIVN Marie
@@ -12961,6 +12966,10 @@
 1 SOUR @SEP736@
 1 SOUR @SEP1472@
 1 SOUR @SEP1473@
+1 SOUR @SWYP5@
+1 SOUR @SWYP8@
+1 SOUR @SWYP9@
+1 SOUR @SWYP10@
 0 @I737@ INDI
 1 NAME Anne Madeleine /SISSON/
 2 GIVN Anne Madeleine
@@ -13049,6 +13058,9 @@
 1 SOUR @SEP739@
 1 SOUR @SEP1478@
 1 SOUR @SEP1479@
+1 SOUR @SWYP13@
+1 SOUR @SWYP14@
+1 SOUR @SWYP16@
 0 @I740@ INDI
 1 NAME Jean Pierre /SCHNEIDER/
 2 GIVN Jean Pierre
@@ -17617,10 +17629,6 @@
 2 GIVN Mathias
 2 SURN PFEIFFER
 1 SEX M
-1 BIRT
-2 DATE 29 APR 1685
-2 PLAC Veckersviller
-2 SOUR @SEP1472@
 1 DEAT
 2 DATE 28 SEP 1723
 2 PLAC Veckersviller
@@ -17636,13 +17644,23 @@
 1 FAMS @F736@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Dans le relevé familial, Mathias et Anne Marguerite, épouse de Georges Schirmann, ont les mêmes parents. Cette parenté expliquerait une des deux dispenses nécessaires en 1778. Il meurt le 28 septembre 1723 et est inhumé le 30.
+1 NOTE Matthieu au mariage du 1ᵉʳ avril 1704, fils de Jean Adam et de Magdelaine Leyman. Le 29 avril 1685, date que le relevé familial donne à Mathias, le registre de Weyer baptise Joannes Petrus. Aucun acte ne relie ces deux prénoms à M
+2 CONC athias. Sa naissance reste à chercher. Il meurt le 28 septembre 1723 et est inhumé le 30. Un Matthieu Piffer est témoin aux deux mariages de sa sœur Anne Marguerite. Aucun des deux actes ne précise le lien du témoin avec la mariée
+2 CONC .
 1 SOUR @SVEC38@
 1 SOUR @SVEC39@
 1 SOUR @SVEC40@
 1 SOUR @SEP1472@
 1 SOUR @SEP2944@
 1 SOUR @SEP2945@
+1 SOUR @SWYP5@
+1 SOUR @SWYP2@
+1 SOUR @SWYP11@
+1 SOUR @SWYP8@
+1 SOUR @SWYP9@
+1 SOUR @SWYP10@
+1 SOUR @SWYP13@
+1 SOUR @SWYP14@
 0 @I1473@ INDI
 1 NAME Christine /BIRCKER/
 2 GIVN Christine
@@ -17665,8 +17683,9 @@
 1 FAMS @F736@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Veuve de Mathias Peiffer, elle meurt le 22 mai 1752 à cinq heures du matin. Jörg Jacob Pfeiffer signe à la sépulture, sans indication de parenté. Les parents attribués à Christine viennent du relevé familial. Le relevé de Chrism
-2 CONC an en 1686 ne permet pas de confirmer la naissance attribuée à Christine le 17 novembre 1684.
+1 NOTE Christienne dans le registre de Schalbach. En 1704, le curé indique pour ses parents Matthieu et Marie Zins, de Weyer. La graphie Bürger se retrouve aux baptêmes des enfants. L’identité de Marie Zins avec Marie Anne Élisabeth Sin
+2 CONC s reste à vérifier. Le baptême de Chrisman en 1686 ne permet pas de confirmer la naissance proposée le 17 novembre 1684. Veuve de Mathias Peiffer, elle meurt le 22 mai 1752 à cinq heures. Jörg Jacob Pfeiffer signe à la sépulture
+2 CONC , sans indication de parenté.
 1 SOUR @SVEC39@
 1 SOUR @SVEC38@
 1 SOUR @SVEC40@
@@ -17676,6 +17695,10 @@
 1 SOUR @STYS91@
 1 SOUR @STYS92@
 1 SOUR @STYS93@
+1 SOUR @SWYP5@
+1 SOUR @SWYP8@
+1 SOUR @SWYP9@
+1 SOUR @SWYP10@
 0 @I1474@ INDI
 1 NAME Jean Adam /SISSON/
 2 GIVN Jean Adam
@@ -17801,7 +17824,8 @@
 1 FAMS @F739@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Le père de Catherine signe au mariage en 1750. En janvier 1757, son acte de sépulture le dit veuf de Marguerite Pfeiffer puis de Christine de Hilbesheim. En mars, le curé enterre un autre Georges, mari de Suzanne Muller. La naissanc
-2 CONC e de 1691 donnée par l’arbre reste à contrôler.
+2 CONC e de 1691 donnée par l’arbre reste à contrôler. En 1711, George Schirman est dit fils de Fridrich et d’Elisabeth Thibault. Le mariage relevé le 14 octobre 1684 est inscrit à Weyer. Le prénom double du mari et la graphie du no
+2 CONC m de la mariée demandent un contrôle.
 1 SOUR @SVEC20@
 1 SOUR @SVEC21@
 1 SOUR @SVEC25@
@@ -17810,20 +17834,19 @@
 1 SOUR @SEP1478@
 1 SOUR @SEP2956@
 1 SOUR @SEP2957@
+1 SOUR @SWYP14@
+1 SOUR @SWYP15@
 0 @I1479@ INDI
 1 NAME Anne Marguerite /PFEIFFER/
 2 GIVN Anne Marguerite
 2 SURN PFEIFFER
 1 SEX F
-1 BIRT
-2 DATE 16 MAY 1677
-2 PLAC Hultehouse
-2 SOUR @SEP1479@
 1 DEAT
 2 DATE 16 JAN 1733
 2 PLAC Veckersviller
 2 SOUR @SEP1479@
 2 SOUR @SVEC28@
+1 FAMS @F960471@
 1 BURI
 2 DATE 18 JAN 1733
 2 PLAC Veckersviller
@@ -17833,14 +17856,19 @@
 1 FAMS @F739@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Sa sépulture est inscrite le 18 janvier 1733. Le relevé familial situe sa mort deux jours avant. Elle est dite défunte au mariage de Catherine en 1750. Les parents indiqués pour cette génération sont proposés par le relevé famili
-2 CONC al.
+1 NOTE Le 7 février 1702, Anne Marguerite épouse Grégoire Untereiner. Le curé nomme Jean Adam Pfeiffer et Magdelaine Leyman, les mêmes parents que pour Matthieu en 1704. En avril 1711, Marguerite, veuve de Grégoire, épouse George Schirma
+2 CONC n. Elle est inhumée le 18 janvier 1733. Le 16 mai 1677 proposé comme naissance à Hultehouse correspond à un baptême relevé à Lutzelbourg. L’identité de la baptisée et le jour de naissance restent à vérifier.
 1 SOUR @SEP2944@
 1 SOUR @SEP2945@
 1 SOUR @SVEC20@
 1 SOUR @SVEC25@
 1 SOUR @SVEC28@
 1 SOUR @SEP1479@
+1 SOUR @SWYP12@
+1 SOUR @SWYP11@
+1 SOUR @SWYP13@
+1 SOUR @SWYP14@
+1 SOUR @SWYP16@
 0 @I1480@ INDI
 1 NAME Laurent /SCHNEIDER/
 2 GIVN Laurent
@@ -22055,8 +22083,18 @@
 1 FAMS @F1472@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le relevé fait naître Jean Adam à Hultehouse. Ses enfants Mathias et Anne Marguerite mèneraient chacun à l’un des époux du 28 juillet 1778.
+1 NOTE Hanns Adam ou Joannes Adam à Weyer. Les trois mariages de Matthieu, Christienne et Pierre nomment Jean Adam et Magdelaine Leyman, de Veckersviller. Le mariage d’Anne Marguerite en 1702 et celui de Matthieu en 1704 éclairent l’une d
+2 CONC es deux dispenses de 1778. Son origine à Hultehouse vient du relevé familial.
 1 SOUR @SEP2944@
+1 SOUR @SWYP1@
+1 SOUR @SWYP2@
+1 SOUR @SWYP3@
+1 SOUR @SWYP4@
+1 SOUR @SWYP5@
+1 SOUR @SWYP6@
+1 SOUR @SWYP7@
+1 SOUR @SWYP11@
+1 SOUR @SWYP13@
 0 @I2945@ INDI
 1 NAME Madeleine /LEHMANN/
 2 GIVN Madeleine
@@ -22073,8 +22111,17 @@
 1 FAMS @F1472@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Originaire de La Petite-Pierre selon le relevé, elle aurait épousé Jean Adam Pfeiffer à Phalsbourg en 1672. Leur fils Mathias et leur fille Anne Marguerite figurent dans deux chemins de l’arbre.
+1 NOTE Magdalena dans les baptêmes de Weyer. Quatre mariages donnent le nom de Magdelaine Leyman. Le relevé familial la dit originaire de La Petite-Pierre et situe son mariage avec Jean Adam Pfeiffer à Phalsbourg en 1672.
 1 SOUR @SEP2945@
+1 SOUR @SWYP1@
+1 SOUR @SWYP2@
+1 SOUR @SWYP3@
+1 SOUR @SWYP4@
+1 SOUR @SWYP5@
+1 SOUR @SWYP6@
+1 SOUR @SWYP7@
+1 SOUR @SWYP11@
+1 SOUR @SWYP13@
 0 @I2946@ INDI
 1 NAME Mathias /BIRCKER/
 2 GIVN Mathias
@@ -22097,7 +22144,8 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Éric Pfeiffer donne ce charpentier pour frère de Veit. Le 10 septembre 1645 attribué à sa naissance à Landeck correspond au baptême d’un Matthäus Pircher à See. Il faudrait une pièce qui nomme ses parents ou son village d’or
-2 CONC igine en Alsace pour les identifier au même homme. Le prénom de Matheus et ceux d’Anna Elisabeth se retrouvent dans un relevé de baptême du Bas-Rhin en 1686.
+2 CONC igine en Alsace pour les identifier au même homme. Le prénom de Matheus et ceux d’Anna Elisabeth se retrouvent dans un relevé de baptême du Bas-Rhin en 1686. Le mariage de Christienne à Schalbach en 1704 nomme bien un père Matthi
+2 CONC eu, de Weyer. Il ne précise ni son métier ni son origine.
 1 SOUR @SEP6000@
 1 SOUR @SEP6001@
 1 SOUR @SEP2946@
@@ -22108,6 +22156,7 @@
 1 SOUR @STYS7@
 1 SOUR @STYS91@
 1 SOUR @STYS92@
+1 SOUR @SWYP5@
 0 @I2947@ INDI
 1 NAME Marie Anne Élisabeth /SINS/
 2 GIVN Marie Anne Élisabeth
@@ -22127,7 +22176,7 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le relevé familial la fait naître en Bavière. Il propose Georges Sins et Marie Geyer comme parents, les mêmes que ceux d’Agnès qui épouse Veit Bircker. Les deux prénoms Anna Elisabeth figurent avec Matheus dans un index du Bas-R
-2 CONC hin en 1686. Le patronyme maternel reste à contrôler.
+2 CONC hin en 1686. Le patronyme maternel reste à contrôler. Au mariage de Christienne en 1704, sa mère figure sous le nom de Marie Zins, de Weyer. Le rapprochement avec Marie Anne Élisabeth Sins demeure incertain.
 1 SOUR @SEP6002@
 1 SOUR @SEP6003@
 1 SOUR @SEP2947@
@@ -22135,6 +22184,7 @@
 1 SOUR @STYS66@
 1 SOUR @STYS67@
 1 SOUR @STYS91@
+1 SOUR @SWYP5@
 0 @I2948@ INDI
 1 NAME Jacques /SISSON/
 2 GIVN Jacques
@@ -22186,8 +22236,10 @@
 1 FAMS @F1475@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le laboureur de Munzthal et Anne Marie Krum pourraient être les parents de Marguerite et de Jean Mathias. D’après les années estimées, plusieurs enfants seraient nés avant leur mariage. Cette reconstitution reste à contrôler.
+1 NOTE Le laboureur de Munzthal et Anne Marie Krum pourraient être les parents de Marguerite et de Jean Mathias. D’après les années estimées, plusieurs enfants seraient nés avant leur mariage. Cette reconstitution reste à contrôler. Le
+2 CONC s noms Matthieu Onderainer et Anne Marie Krum figurent ensemble comme parents de Grégoire, marié en 1702. Le lien avec les deux autres enfants supposés reste à établir.
 1 SOUR @SEP2950@
+1 SOUR @SWYP13@
 0 @I2951@ INDI
 1 NAME Anne Marie /KRUM/
 2 GIVN Anne Marie
@@ -22204,8 +22256,10 @@
 1 FAMS @F1475@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le relevé familial place sa naissance vers 1634 à Montbronn. Elle aurait donc eu environ cinquante ans à la naissance de Jean Mathias. Il reste à vérifier les maternités et les dates.
+1 NOTE Le relevé familial place sa naissance vers 1634 à Montbronn. Elle aurait donc eu environ cinquante ans à la naissance de Jean Mathias. Il reste à vérifier les maternités et les dates. Les noms Matthieu Onderainer et Anne Marie Kru
+2 CONC m figurent ensemble comme parents de Grégoire, marié en 1702. Le lien avec les deux autres enfants supposés reste à établir.
 1 SOUR @SEP2951@
+1 SOUR @SWYP13@
 0 @I2954@ INDI
 1 NAME Nicolas /SCHWARTZ/
 2 GIVN Nicolas
@@ -22270,8 +22324,10 @@
 1 FAMS @F1478@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer le cite comme père de Jean Georges Schirmann.
+1 NOTE Fridrich dans le mariage de son fils en 1711. Le 14 octobre 1684, le registre de Weyer nomme un Georg Friderich Scheuerman, fils d’Oswalt, bourgeois de Phalsbourg. Leur identité reste à confirmer.
 1 SOUR @SEP2956@
+1 SOUR @SWYP14@
+1 SOUR @SWYP15@
 0 @I2957@ INDI
 1 NAME Élisabeth /THIEBAUT/
 2 GIVN Élisabeth
@@ -22288,8 +22344,10 @@
 1 FAMS @F1478@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer la cite comme mère de Jean Georges Schirmann.
+1 NOTE Élisabeth Thibault au mariage de George en 1711. À Weyer, en 1684, le nom de la mariée se lit plutôt Thewin. Son père se prénomme Oswalt. Il faudrait une autre pièce pour rapprocher les deux noms.
 1 SOUR @SEP2957@
+1 SOUR @SWYP14@
+1 SOUR @SWYP15@
 0 @I2962@ INDI
 1 NAME Jean Theobald /MASSERAN/
 2 GIVN Jean Theobald
@@ -49017,6 +49075,9 @@
 2 SOUR @SJGT10@
 2 SOUR @SJGT8@
 2 SOUR @SJTR7@
+2 SOUR @SJTR15@
+2 SOUR @SJTR16@
+2 SOUR @SJTR20@
 1 OCCU Mineur, ancien soldat de la Légion étrangère
 2 SOUR @SJTR2@
 2 SOUR @SJTR1@
@@ -49025,11 +49086,15 @@
 2 SOUR @SJGT10@
 2 SOUR @SJGT8@
 2 SOUR @SJTR7@
+2 SOUR @SJTR15@
+2 SOUR @SJTR16@
+2 SOUR @SJTR20@
 1 FAMC @F964247@
 2 STAT challenged
 1 FAMS @F964248@
 1 NOTE À Jœuf, Georges est naturalisé le 20 février 1923. La feuille le nomme « Geroges », rectifié en Georges dans le répertoire. Elle donne aussi la date et le lieu de naissance de son fils Pierre Émile. Les deux dates coïncident av
-2 CONC ec celles de Georg et de Peter Emil chez Peter Burg, qui indique le métier de mineur et le nom de sa femme. Le décret ne nomme ni ses parents ni son épouse.
+2 CONC ec celles de Georg et de Peter Emil chez Peter Burg, qui indique le métier de mineur et le nom de sa femme. Le décret ne nomme ni ses parents ni son épouse. En avril, la publication des bans d’un machiniste du même nom et de Cather
+2 CONC ine Julienne Reuland à Jœuf ouvre une piste. Il manque le mariage pour les identifier.
 1 SOUR @SJTR2@
 1 SOUR @SJTR1@
 1 SOUR @SJTR3@
@@ -49037,6 +49102,9 @@
 1 SOUR @SJGT10@
 1 SOUR @SJGT8@
 1 SOUR @SJTR7@
+1 SOUR @SJTR15@
+1 SOUR @SJTR16@
+1 SOUR @SJTR20@
 0 @I965745@ INDI
 1 NAME Victorine /KREBS/
 2 GIVN Victorine
@@ -49091,13 +49159,19 @@
 2 SOUR @SJTR2@
 2 SOUR @SJTR3@
 2 SOUR @SJTR4@
+2 SOUR @SJTR17@
+2 SOUR @SJTR18@
+2 SOUR @SJTR19@
 1 FAMC @F964248@
 2 STAT challenged
 1 NOTE Le décret de 1923 établit qu’il est le fils de Georges. Le lien avec Victorine Krebs repose sur le relevé de Peter Burg. Sous le prénom Peter Emil, celui-ci indique un mariage le 19 août 1933 à Jœuf, puis un divorce le 30 octobr
-2 CONC e 1946 devant le tribunal de Briey. L’épouse reste à identifier.
+2 CONC e 1946 devant le tribunal de Briey. L’épouse reste à identifier. On ignore si l’Émile Trunzler de onze ans dont parle le journal de juillet 1922 est le fils de Georges.
 1 SOUR @SJTR2@
 1 SOUR @SJTR3@
 1 SOUR @SJTR4@
+1 SOUR @SJTR17@
+1 SOUR @SJTR18@
+1 SOUR @SJTR19@
 0 @I965748@ INDI
 1 NAME Nikolaus /TRUNZLER/
 2 GIVN Nikolaus
@@ -55577,6 +55651,121 @@
 1 FAMC @F543@
 1 NOTE Fille de l’échevin Valentin Gout selon l’arbre de Philippe Pillet.
 1 SOUR @SMZ3@
+0 @I960471@ INDI
+1 NAME Grégoire /UNTEREINER/
+2 GIVN Grégoire
+2 SURN UNTEREINER
+1 SEX M
+1 FAMC @F1475@
+2 STAT challenged
+1 FAMS @F960471@
+1 NOTE Grégoire Onderainer, fils de Matthieu et d’Anne Marie Krum lors de son mariage en 1702. Anne Marguerite est dite sa veuve en avril 1711. Son rattachement à la famille des autres Untereiner reste proposé.
+1 SOUR @SWYP13@
+1 SOUR @SWYP14@
+1 SOUR @SWYP16@
+0 @I960463@ INDI
+1 NAME Jean Pierre /PFEIFFER/
+2 GIVN Jean Pierre
+2 SURN PFEIFFER
+1 SEX M
+1 BAPM
+2 DATE 29 APR 1685
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SWYP2@
+1 FAMC @F1472@
+2 STAT challenged
+1 NOTE Joannes Petrus, baptisé le 29 avril 1685. L’acte nomme Hanns Adam Pfeiffer et Magdalena de Veckersviller. L’identité de Magdalena avec Madeleine Lehmann est probable. Conserver cette entrée séparée de Mathias et du Pierre mari
+2 CONC é en 1708 jusqu’à découverte d’un acte reliant leurs prénoms.
+1 SOUR @SWYP2@
+1 SOUR @SWYP11@
+1 SOUR @SWYP5@
+0 @I960464@ INDI
+1 NAME Christienne /PFEIFFER/
+2 GIVN Christienne
+2 SURN PFEIFFER
+1 SEX F
+1 FAMC @F1472@
+1 FAMS @F960464@
+1 NOTE Le 10 janvier 1708, elle épouse Michel Henrich. L’acte nomme les mêmes parents que pour Matthieu. Le baptême de 1687 ne donne Anna Christina que pour marraine.
+1 SOUR @SWYP6@
+1 SOUR @SWYP5@
+1 SOUR @SWYP3@
+0 @I960465@ INDI
+1 NAME Michel /HENRICH/
+2 GIVN Michel
+2 SURN HENRICH
+1 SEX M
+1 FAMS @F960464@
+1 NOTE Le curé le dit jeune garçon, originaire d’Alsace.
+1 SOUR @SWYP6@
+0 @I960466@ INDI
+1 NAME Pierre /PFEIFFER/
+2 GIVN Pierre
+2 SURN PFEIFFER
+1 SEX M
+1 FAMC @F1472@
+1 FAMS @F960466@
+1 NOTE Fils de Jean Adam et de Magdelaine Leyman au mariage du 17 avril 1708. Il pourrait être le Jean Pierre baptisé en 1685. Son acte de mariage ne donne ni âge ni second prénom.
+1 SOUR @SWYP7@
+1 SOUR @SWYP5@
+1 SOUR @SWYP2@
+0 @I960467@ INDI
+1 NAME Catherine /SCHIRMAN/
+2 GIVN Catherine
+2 SURN SCHIRMAN
+1 SEX F
+1 FAMS @F960466@
+1 NOTE Fille de Pierre Schirman selon son mariage. Une Catherine Schirman est marraine de Jean Adam Pfeiffer en 1713. Son époux n’est pas nommé au baptême.
+1 SOUR @SWYP7@
+1 SOUR @SWYP10@
+0 @I960468@ INDI
+1 NAME Anne Élisabeth /PFEIFFER/
+2 GIVN Anne Élisabeth
+2 SURN PFEIFFER
+1 SEX F
+1 BIRT
+2 DATE 28 JUL 1708
+2 SOUR @SWYP8@
+1 BAPM
+2 DATE 29 JUL 1708
+2 PLAC Schalbach
+2 SOUR @SWYP8@
+1 FAMC @F736@
+1 NOTE Née la veille du baptême. Ses parents habitent Veckersviller. Sa marraine, Anne Élisabeth Bürger de Weyer, lui donne ses deux prénoms. Le curé précise qu’elle ne sait pas écrire.
+1 SOUR @SWYP8@
+1 SOUR @SWYP5@
+0 @I960469@ INDI
+1 NAME Mathieu /PFEIFFER/
+2 GIVN Mathieu
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 7 DEC 1710
+2 SOUR @SWYP9@
+1 BAPM
+2 DATE 7 DEC 1710
+2 PLAC Schalbach
+2 SOUR @SWYP9@
+1 FAMC @F736@
+1 NOTE Né et baptisé le 7 décembre, il porte le prénom de son père. Le curé le dit fils de Mathieu et de Christienne, habitants de Veckersviller.
+1 SOUR @SWYP9@
+1 SOUR @SWYP5@
+0 @I960470@ INDI
+1 NAME Jean Adam /PFEIFFER/
+2 GIVN Jean Adam
+2 SURN PFEIFFER
+1 SEX M
+1 BIRT
+2 DATE 12 APR 1713
+2 SOUR @SWYP10@
+1 BAPM
+2 DATE 13 APR 1713
+2 PLAC Schalbach
+2 SOUR @SWYP10@
+1 FAMC @F736@
+1 NOTE Né la veille de son baptême, d’après la lecture de la marge pâlie. Il porte les deux prénoms de son grand-père paternel. Le parrain et la marraine portent le nom de Schirman.
+1 SOUR @SWYP10@
+1 SOUR @SWYP5@
 0 @I960460@ INDI
 1 NAME Nicolas /MELLING/
 2 GIVN Nicolas
@@ -81880,6 +82069,30 @@
 1 CHIL @I960271@
 1 CHIL @I960272@
 1 SOUR @SFAM4@
+0 @F960471@ FAM
+1 HUSB @I960471@
+1 WIFE @I1479@
+1 MARR
+2 DATE 7 FEB 1702
+2 PLAC Veckersviller
+2 SOUR @SWYP13@
+1 SOUR @SWYP13@
+0 @F960464@ FAM
+1 HUSB @I960465@
+1 WIFE @I960464@
+1 MARR
+2 DATE 10 JAN 1708
+2 PLAC Schalbach
+2 SOUR @SWYP6@
+1 SOUR @SWYP6@
+0 @F960466@ FAM
+1 HUSB @I960466@
+1 WIFE @I960467@
+1 MARR
+2 DATE 17 APR 1708
+2 PLAC Schalbach
+2 SOUR @SWYP7@
+1 SOUR @SWYP7@
 0 @F960460@ FAM
 1 HUSB @I960460@
 1 WIFE @I960301@
@@ -89758,6 +89971,10 @@
 1 SOUR @SEP736@
 1 SOUR @SEP1472@
 1 SOUR @SEP1473@
+1 SOUR @SWYP5@
+1 SOUR @SWYP8@
+1 SOUR @SWYP9@
+1 SOUR @SWYP10@
 1 SOUR @SEP737@
 1 SOUR @SEP1474@
 1 SOUR @SEP1475@
@@ -89784,6 +90001,9 @@
 1 SOUR @SEP739@
 1 SOUR @SEP1478@
 1 SOUR @SEP1479@
+1 SOUR @SWYP13@
+1 SOUR @SWYP14@
+1 SOUR @SWYP16@
 0 @F370@ FAM
 1 HUSB @I740@
 1 WIFE @I741@
@@ -91200,19 +91420,30 @@
 1 HUSB @I1472@
 1 WIFE @I1473@
 1 CHIL @I960167@
+1 CHIL @I960468@
+1 CHIL @I960469@
+1 CHIL @I960470@
 1 CHIL @I736@
 1 MARR
 2 DATE 1 APR 1704
-2 PLAC Veckersviller
+2 SOUR @SWYP5@
 2 SOUR @SEP1472@
 2 SOUR @SEP1473@
-2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+2 NOTE Troisième union dans l’acte de Schalbach. Le curé dit avoir célébré les mariages dans son église paroissiale. Le relevé familial donne Veckersviller, où vivent les parents du marié.
 1 SOUR @SVEC38@
 1 SOUR @SVEC39@
 1 SOUR @SVEC40@
 1 SOUR @SEP1472@
 1 SOUR @SEP2944@
 1 SOUR @SEP2945@
+1 SOUR @SWYP5@
+1 SOUR @SWYP2@
+1 SOUR @SWYP11@
+1 SOUR @SWYP8@
+1 SOUR @SWYP9@
+1 SOUR @SWYP10@
+1 SOUR @SWYP13@
+1 SOUR @SWYP14@
 1 SOUR @SEP1473@
 1 SOUR @SEP2946@
 1 SOUR @SEP2947@
@@ -91261,11 +91492,12 @@
 1 WIFE @I1479@
 1 CHIL @I739@
 1 MARR
-2 DATE 14 APR 1711
-2 PLAC Veckersviller
+2 DATE APR 1711
+2 SOUR @SWYP14@
+2 SOUR @SWYP16@
 2 SOUR @SEP1478@
 2 SOUR @SEP1479@
-2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+2 NOTE Le relevé situe la cérémonie à Veckersviller. Le registre de Schalbach nomme la veuve de Grégoire Untereiner. Le jour se lit plutôt 17 sur la copie, contre 14 dans deux relevés. Vérifier le double avant de retenir un jour.
 1 SOUR @SVEC20@
 1 SOUR @SVEC21@
 1 SOUR @SVEC25@
@@ -91274,10 +91506,16 @@
 1 SOUR @SEP1478@
 1 SOUR @SEP2956@
 1 SOUR @SEP2957@
+1 SOUR @SWYP14@
+1 SOUR @SWYP15@
 1 SOUR @SEP2944@
 1 SOUR @SEP2945@
 1 SOUR @SVEC28@
 1 SOUR @SEP1479@
+1 SOUR @SWYP12@
+1 SOUR @SWYP11@
+1 SOUR @SWYP13@
+1 SOUR @SWYP16@
 0 @F740@ FAM
 1 HUSB @I1480@
 1 WIFE @I1481@
@@ -92640,6 +92878,9 @@
 0 @F1472@ FAM
 1 HUSB @I2944@
 1 WIFE @I2945@
+1 CHIL @I960463@
+1 CHIL @I960464@
+1 CHIL @I960466@
 1 CHIL @I1472@
 1 CHIL @I1479@
 1 MARR
@@ -92649,6 +92890,15 @@
 2 SOUR @SEP2945@
 2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
 1 SOUR @SEP2944@
+1 SOUR @SWYP1@
+1 SOUR @SWYP2@
+1 SOUR @SWYP3@
+1 SOUR @SWYP4@
+1 SOUR @SWYP5@
+1 SOUR @SWYP6@
+1 SOUR @SWYP7@
+1 SOUR @SWYP11@
+1 SOUR @SWYP13@
 1 SOUR @SEP2945@
 0 @F1473@ FAM
 1 HUSB @I2946@
@@ -92670,6 +92920,7 @@
 1 SOUR @STYS7@
 1 SOUR @STYS91@
 1 SOUR @STYS92@
+1 SOUR @SWYP5@
 1 SOUR @SEP6002@
 1 SOUR @SEP6003@
 1 SOUR @SEP2947@
@@ -92691,6 +92942,7 @@
 0 @F1475@ FAM
 1 HUSB @I2950@
 1 WIFE @I2951@
+1 CHIL @I960471@
 1 CHIL @I1475@
 1 CHIL @I1476@
 1 CHIL @I2964@
@@ -92701,6 +92953,7 @@
 2 SOUR @SEP2951@
 2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
 1 SOUR @SEP2950@
+1 SOUR @SWYP13@
 1 SOUR @SEP2951@
 0 @F1477@ FAM
 1 HUSB @I2954@
@@ -92722,11 +92975,13 @@
 1 CHIL @I1478@
 1 MARR
 2 DATE 14 OCT 1684
-2 PLAC Veckersviller
+2 SOUR @SWYP15@
 2 SOUR @SEP2956@
 2 SOUR @SEP2957@
-2 NOTE Date proposée par Éric Pfeiffer. À contrôler dans le registre.
+2 NOTE Weyer, 3 E 528/1, vue 49. Le marié est de Veckersviller. Cette identification avec les parents de George reste proposée.
 1 SOUR @SEP2956@
+1 SOUR @SWYP14@
+1 SOUR @SWYP15@
 1 SOUR @SEP2957@
 0 @F1481@ FAM
 1 HUSB @I2962@
@@ -115073,4 +115328,73 @@
 0 @SAMW310@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, table des naissances de 1846, Carolina Wüßler p. 137
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-34
+0 @SWYP1@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528/1, vue 2, 25 mai 1682, un fils sans prénom dans l’acte, parrain Simon · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=550&medialinkID=582
+0 @SWYP2@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528/1, vue 5, 29 avril 1685, baptême de Joannes Petrus, fils de Hanns Adam Pfeiffer et Magdalena · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=551&medialinkID=583
+0 @SWYP3@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528/1, vue 11, 13 juin 1687, une fille, marraine Anna Christina · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=549&medialinkID=581
+0 @SWYP4@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528/1, vue 20, 9 novembre 1692, un fils, parrain Joannes Georgius Lehman · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=544&medialinkID=576
+0 @SWYP5@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 26, 1ᵉʳ avril 1704, troisième couple, Matthieu et Christienne, à partir de la septième ligne · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1417&medialinkID=1450
+0 @SWYP6@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 27, 10 janvier 1708, Michel Henrich et Christienne Pfeiffer · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1420&medialinkID=1453
+0 @SWYP7@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 27, 17 avril 1708, Pierre Pfeiffer et Catherine Schirman · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1421&medialinkID=1454
+0 @SWYP8@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 18, 29 juillet 1708, baptême d’Anne Élisabeth, née la veille · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1402&medialinkID=1435
+0 @SWYP9@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 21, 7 décembre 1710, naissance et baptême de Mathieu · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1405&medialinkID=1438
+0 @SWYP10@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 31, 13 avril 1713, baptême de Jean Adam, né la veille · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1424&medialinkID=1457
+0 @SWYP11@ SOUR
+1 TITL Wm. L. Gann • Famille F1170, deux entrées distinctes pour Johannes Peter et Mathieu, attribution des prénoms à confronter aux baptêmes
+1 NOTE https://houseofgann.com/genealogy/familygroup.php?familyID=F1170&tree=WLGann
+0 @SWYP12@ SOUR
+1 TITL Wm. L. Gann • Anne Marguerite Pfeiffer, baptême relevé le 16 mai 1677 à Lutzelbourg, 9 NUM /5E289/1, vue 1, image à contrôler
+1 NOTE https://houseofgann.com/genealogy/getperson.php?personID=I4726&tree=WLGann
+0 @SJBV8@ SOUR
+1 TITL Archives nationales • BB/34/458, document 11, f. 30, rappel du § 3 de l’annexe à la section V de la partie III du traité de Versailles et signature du décret du 5 janvier 1927
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ062532_D-medium.jpg
+0 @SJTR15@ SOUR
+1 TITL Limédia • L’Éclair de l’Est, 3 mai 1923, p. 4, Jœuf, état civil de la seconde quinzaine d’avril, publication Trunzler et Reuland
+1 NOTE https://kiosque.limedia.fr/ark:/31124/d2m97szdnqfvfjzd/p4
+0 @SJTR16@ SOUR
+1 TITL Limédia • Le Messin, 30 mai 1923, p. 6, état civil de Jœuf du 15 au 30 avril, publications de mariages
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d4rl9rprqxs6jc90/p6
+0 @SJTR17@ SOUR
+1 TITL Limédia • L’Éclair de l’Est, 11 juillet 1922, p. 2, Jœuf, accident du jeune Émile Trunzler, 11 ans, rue du Commerce
+1 NOTE https://kiosque.limedia.fr/ark:/31124/dl6t5xvp76p49kwd/p2
+0 @SJTR18@ SOUR
+1 TITL Limédia • L’Éclair de l’Est, 15 septembre 1934, p. 3, Jœuf et Bettainvillers, avis de décès de Jean Trunzler
+1 NOTE https://kiosque.limedia.fr/ark:/31124/dfk056gb3d68z6bj/p3
+0 @SJTR19@ SOUR
+1 TITL Archives départementales de Meurthe-et-Moselle • 6 M 33, répertoire des listes nominatives, Jœuf, 6 M 33/278-1 et 278-2, p. 21
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/06_M_33_export.pdf#page=21
+0 @SJTR20@ SOUR
+1 TITL Acte-Décès • Fichier des décès de 1986, Jœuf, n° 24, Catherine Julienne Reuland, née le 21 septembre 1894 à Hayange
+1 NOTE https://www.acte-deces.fr/acte-de-deces-joeuf-1986
+0 @SWYP13@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 26, 7 février 1702, Grégoire Onderainer et Anne Marguerite Pieffer · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1414&medialinkID=1447
+0 @SWYP14@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 28, avril 1711, George Schirman et Margueritte Pieffer, veuve de Grégoire Onderainer · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1422&medialinkID=1455
+0 @SWYP15@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528/1, vue 49, 14 octobre 1684, Georg Friderich et Elisabetha, deux pères appelés Oswalt · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=539&medialinkID=571
+0 @SWYP16@ SOUR
+1 TITL Wm. L. Gann • Anne Marguerite Pfeiffer, deux mariages, la fiche indique le 14 avril 1711 et la transcription le 17
+1 NOTE https://houseofgann.com/genealogy/getperson.php?personID=I2617&tree=WLGann
 0 TRLR

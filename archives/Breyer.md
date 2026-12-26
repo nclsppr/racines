@@ -48,9 +48,17 @@ Les [relevés de Peter Burg](https://peter-burg.de/saarland/friedrichweiler/einw
 
 Le [décret de naturalisation du 20 février 1923](https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ051947_D-medium.jpg) établit le lien entre Georges, ancien soldat de la Légion étrangère habitant Jœuf, et son fils Pierre Émile. Le père et le fils sont nés à Friedrichweiler les 10 janvier 1882 et 13 mars 1911. Le [répertoire, p. 263](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057653#page=263) renvoie au dossier **42240 X 14, BB/11/6503**. À confronter au mariage de Pierre Émile que Peter Burg situe à Jœuf le 19 août 1933 pour vérifier le nom de sa mère.
 
+## La veuve de Grégoire, le frère et le témoin
+
+Dans la branche présumée de Marie Kupper, la double dispense de 1778 suggère deux chemins de parenté. Les extraits du registre de Schalbach reproduits par Wm. L. Gann permettent de contrôler une partie du premier.
+
+- Le [7 février 1702](https://houseofgann.com/genealogy/showmedia.php?mediaID=1414&medialinkID=1447), Anne Marguerite Pieffer épouse Grégoire Onderainer. Jean Adam et Magdelaine Leyman sont les parents de la mariée. Le [1ᵉʳ avril 1704](https://houseofgann.com/genealogy/showmedia.php?mediaID=1417&medialinkID=1450), le curé les nomme comme parents de Matthieu, le troisième marié de la page.
+- En [avril 1711](https://houseofgann.com/genealogy/showmedia.php?mediaID=1422&medialinkID=1455), la mention de Grégoire permet de reconnaître sa veuve dans l’épouse de George Schirman. On lit plutôt 17 sur la copie, contre 14 dans les relevés. Le jour reste en suspens. Aux deux noces, un témoin se nomme Matthieu. Sa parenté avec la mariée reste à vérifier.
+- À [Weyer le 29 avril 1685](https://houseofgann.com/genealogy/showmedia.php?mediaID=551&medialinkID=583) (3 E 528/1, vue 5), le baptisé s’appelle Joannes Petrus. Ce baptême ne date donc pas la naissance de Mathias. Le [mariage de Pierre en 1708](https://houseofgann.com/genealogy/showmedia.php?mediaID=1421&medialinkID=1454) ne suffit pas non plus à l’identifier. Une succession qui énumère les enfants aiderait à départager les prénoms.
+
 ## De Weyer à See, les deux questions de filiation
 
-L’hypothèse tyrolienne concerne **deux** branches de Marie Kupper. Par les Pfeiffer de Veckersviller, on arrive chez Christine Bircker, qui serait fille de Mathias. Par les Gossé de Siewiller, on retrouve Élisabeth Bircker, petite-fille présumée d’Henri. La mère d’Henri et l’origine de Veit demandent des preuves distinctes.
+L’hypothèse tyrolienne concerne **deux** branches de Marie Kupper. Le [mariage de 1704](https://houseofgann.com/genealogy/showmedia.php?mediaID=1417&medialinkID=1450) nomme les parents de Christienne, Matthieu et Marie Zins, de Weyer. Pour y reconnaître le charpentier Mathias Bircker et sa femme, il faut expliquer les variantes du prénom de la mère et retrouver une pièce qui nomme son métier à lui. Par les Gossé de Siewiller, on retrouve Élisabeth Bircker, petite-fille présumée d’Henri. La mère d’Henri et l’origine de Veit demandent des preuves distinctes.
 
 ### Le groupe familial de See
 
