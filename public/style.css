@@ -640,6 +640,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .mine-site{margin-top:22px}.mine-site button{display:block;cursor:zoom-in}
 .mine-site figcaption{font-size:14px}
 
+#lost{position:fixed;inset:auto 0 0;z-index:20;margin:0;padding:16px max(16px,env(safe-area-inset-left)) calc(16px + env(safe-area-inset-bottom));background:var(--accent);color:var(--on-accent);font:500 16px/1.4 Barlow,sans-serif;text-align:center}#lost a{color:inherit;text-decoration:underline}
 /* Questions for the family: on screen each one can be answered, on paper each one has its lines. */
 .recall>button{display:block;width:100%}
 @media(min-width:801px){.recall{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.recall>button{order:1}}

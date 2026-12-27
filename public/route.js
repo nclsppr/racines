@@ -105,3 +105,5 @@ window.addEventListener('popstate',followLink);
 window.addEventListener('hashchange',()=>{if(routed!==location.hash)followLink()});
 routing=true;go(0);routing=false;
 if(location.hash)followLink();
+// Everything has arrived: the next lost file gets its own second chance.
+try{sessionStorage.removeItem('retry')}catch{}
