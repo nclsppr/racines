@@ -674,7 +674,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 }
 @media(max-width:800px){.ask,.ask.key{grid-column:1/-1}.ask.key{display:grid;grid-template-columns:auto;gap:0}}
 @media(max-width:570px){.pair:not(.close) .ask-photos{grid-template-columns:minmax(0,1fr)}.seg button{padding:0 11px}}
-@media(max-width:350px){.seg button{padding:0 6px;font-size:13px}}
+@media(max-width:350px){.seg:has(button:nth-child(4)){display:grid;grid-template-columns:1fr 1fr}}
 @media print{
  @page asks{size:A4;margin:12mm 15mm 11mm}
  main.wrap:has(.asks){page:asks}
