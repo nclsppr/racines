@@ -14,10 +14,10 @@ const reumauxPhoto=[
 const gallery=[
  ['3-0','Auguste Pieper',8,'Le document donne ses dates de naissance et de décès, du 10 mars 1866 au 3 juin 1920.'],
  ['2-2','Marguerite Muller',9,'Sur le support du portrait de Marguerite, on lit « Saargemünd », le nom allemand de Sarreguemines.'],
- ['2-0','Une photographie de mariage',9,'Ce tirage figure dans le dossier de Marguerite Muller. La même image accompagne les documents d’Auguste et du couple Pieper–Muller. La légende ne nomme pas les mariés.'],
+ ['2-0','Une photographie de mariage',9,'Ce tirage figure dans le dossier de Marguerite Muller. La même image accompagne les documents d’Auguste et du couple Pieper–Muller. La légende ne nomme pas les mariés. Le carton porte le nom d’Alb. Kuban, photographe à Sarrebruck et à Forbach.'],
  ['2-1','Un portrait sur papier timbré',9,'Photographie conservée dans le document de Marguerite Muller.'],
  ['1-0','Willy en communiant',4,'Le titre du fichier identifie Willy. Date de prise de vue inconnue.'],
- ['0-1','Willy en uniforme',4,'Ce portrait ovale provient du fichier « Willy en militaire ». Le nombre 121 est visible sur les deux pattes de col. Le cliché seul ne permet pas de dater son service.'],
+ ['0-1','Willy en uniforme',4,'Ce portrait ovale provient du fichier « Willy en militaire ». Le nombre 121 est visible sur les deux pattes de col et sur l’insigne à huit côtés de la poche. L’insigne connu du 121ᵉ régiment d’infanterie, avec un château et un soleil, est différent. Le cliché seul ne permet pas de dater son service.'],
  ['0-0','Willy en extérieur',4,'Second cliché du fichier « Willy en militaire ».'],
  ['5-0','À l’école Sainte-Barbe',5,'On compte 52 élèves sur ce tirage sans date. La légende familiale nomme Micheline Pieper et Yvette Breyer sans préciser leur place. En 1952, Yvette épousera Willy, le frère du père de Micheline, et deviendra sa tante par alliance.',null,'ECO1'],
  ['4-0','Merlebach, le 9 juin 1941',5,'Le panneau date cette communion solennelle. La légende familiale cite Micheline Pieper et Yvette Breyer, toutes deux âgées de treize ans.',null,'ECO2'],

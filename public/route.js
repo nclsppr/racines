@@ -1,7 +1,7 @@
 // Every page, person and window has an address, so the back button and shared links work.
 // Calls made during one action are merged into a single history entry.
 let shown='',routing=false,queued=null,routed=location.hash;
-const pageKey=()=>[personKey(selected),['familles','dossiers','proches'][familyTab],'atlas',tab===3?timeKey():'',['album','metiers','photos'][album],['demarches','sources','incertitudes'][archive],'heritage','lucien'][tab]||'';
+const pageKey=()=>[personKey(selected),['familles','dossiers','proches'][familyTab],'atlas',tab===3?timeKey():'',['album','metiers','photos'][album],['demarches','sources','incertitudes','questions'][archive],'heritage','lucien'][tab]||'';
 function address(key,dialog=false){
  if(!dialog)shown=key;
  if(routing)return;
@@ -49,7 +49,7 @@ function openReference(){
  const someone=/^arbre-(\d+)$/.exec(key);if(someone&&Object.hasOwn(relatives,someone[1]))return pick(+someone[1]);
  if(key==='familles'){familyTab=0;return go(1)}
  if(key==='album'){album=0;return go(4)}
- if(key==='incertitudes'){archive=2;return go(5)}
+ if(key==='incertitudes'||key==='questions'){archive=key==='questions'?3:2;return go(5)}
  if(key.startsWith('chrono')&&readTimeKey(key))return go(3);
  if(key==='proches'||(/^proche-\d+$/.test(key)&&Object.hasOwn(relatives,key.slice(7)))){
    familyTab=2;go(1);

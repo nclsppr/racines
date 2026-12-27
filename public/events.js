@@ -17,6 +17,7 @@ function go(n){
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
  <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} photos et documents</small></span></button></div>
  <section class="poster"><a href="${clip}Racines-affiche-70x100.pdf" target="_blank" rel="noopener" aria-label="Voir l’affiche en grand">${img('affiche','','loading="lazy"')}</a><div><h2>L’arbre à encadrer</h2><p>Une affiche de 70 × 100 cm. Le chêne est au-dessus de Merlebach, et ses racines portent les 1 409 ancêtres connus le 27 décembre 2026, chacun à la profondeur de son année de naissance. Plus on descend, plus on remonte le temps.</p><a class="btn" href="${clip}Racines-affiche-70x100.pdf" download>${ic('save')}Télécharger l’affiche</a><p class="sm">PDF prêt pour l’imprimeur, 11 Mo. En italique, les liens qui restent à confirmer.</p></div></section>
+ <section class="poster recall"><button data-archive="3" aria-label="Voir les questions">${img('5-0','Une classe de l’école Sainte-Barbe, 52 élèves devant une porte vitrée','loading="lazy"')}</button><div><h2>Qui se souvient ?</h2><p>Yvette et Micheline sont quelque part sur cette photo de classe. ${askWords[asks.length].replace(/^./,c=>c.toUpperCase())} questions attendent la mémoire de la famille. Trois d’entre elles décident de ${thousands(asksWeight())} ancêtres.</p><button class="btn" data-archive="3">Voir les questions ${ic('next')}</button></div></section>
  <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Yvette Breyer, d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').insertAdjacentHTML('afterbegin',extra);filmPreview()}}
  if(n===2)mapInit();
  skyPage(reading?4:n);window.scrollTo(0,0);address(pageKey());
@@ -162,6 +163,7 @@ document.addEventListener('click',ev=>{
  if(d.album){album=+d.album;return go(4)}
  if(d.archive){archive=+d.archive;return go(5)}
  if(d.letter)return letter(+d.letter);
+ if(d.ask)return answerAsk(+d.ask,b);
  if(d.photo)return light(+d.photo,d.from?{key:d.from,passage:d.passage}:undefined);
  if(d.photos)return light(gallery.findIndex(t=>t[2]===+d.photos));
  if(d.job)return jobCard(+d.job);
@@ -197,7 +199,8 @@ document.addEventListener('click',ev=>{
  case 'motion':{const off=!sky3.paused;sky3.pause(off);b.innerHTML=ic(off?'play':'pause');b.setAttribute('aria-pressed',off);b.ariaLabel=b.title=off?'Relancer l’animation':'Arrêter l’animation';break}
  case 'skip':{const goal=$(tab?'#page':'#workspace');goal.tabIndex=-1;goal.focus({preventScroll:true});goal.scrollIntoView({block:'start'});break}
  case 'print':window.print();break;
- case 'send-film':{const url=siteUrl+'film',say=x=>b.lastChild.textContent=x;navigator.share?navigator.share({title:'Le film de la famille',url}).catch(()=>{}):navigator.clipboard?.writeText?navigator.clipboard.writeText(url).then(()=>say('Lien copié'),()=>say(url)):say(url);break}
+ case 'send-asks':
+ case 'send-film':{const film=d.act==='send-film',url=film?siteUrl+'film':asksUrl,say=x=>b.lastChild.textContent=x;navigator.share?navigator.share({title:film?'Le film de la famille':'Qui se souvient ?',url}).catch(()=>{}):navigator.clipboard?.writeText?navigator.clipboard.writeText(url).then(()=>say('Lien copié'),()=>say(url)):say(url);break}
  case 'copy-link':{const url=siteUrl+'#'+personKey(selected);navigator.clipboard?.writeText?navigator.clipboard.writeText(url).then(()=>{b.textContent='Lien copié'},()=>{b.textContent=url}):b.textContent=url;break}
  case 'path':modal('Chemin de parenté',ancestors(selected));break;case 'about':about();break;case 'search':search();break;case 'help':help();break;case 'close':A.close();break;
  case 'copy':{let input=$('#model');input.focus();input.select();try{b.textContent=document.execCommand('copy')?'Copié':'Copier la sélection'}catch{b.textContent='Copier la sélection'}break}

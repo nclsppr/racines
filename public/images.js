@@ -42,6 +42,7 @@ const lite={
   "metier-14":"assets/v/metier-14.webp",
   "metier-15":"assets/v/metier-15.webp",
   "metier-16":"assets/v/metier-16.webp",
+  "insigne-121":"assets/v/insigne-121.webp",
   "metier-17":"assets/v/metier-17.webp",
   "metier-18":"assets/v/metier-18.webp",
   "metier-2":"assets/v/metier-2.webp",

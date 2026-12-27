@@ -7,7 +7,7 @@ const base = new URL('../public/', import.meta.url);
 const read = file => readFileSync(new URL(file,base),'utf8');
 const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf} = runInNewContext([
   read('data.js'),read('images.js'),read('icons.js'),read('main.js'),
-  read('pages.js'), read('branches.js'), read('archive.js'), read('proches.js'), read('familles.js'), read('heritage.js'), read('rescue.js'),
+  read('pages.js'), read('branches.js'), read('archive.js'), read('questions.js'), read('proches.js'), read('familles.js'), read('heritage.js'), read('rescue.js'),
   `{
     const records={
       1:{father:8,mother:9,wedding:'1er janvier 1900 à Merlebach'},
@@ -42,6 +42,17 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes(images.lichtenthal));
     for(const k of ['MZ35','MZ36','MZ38','MZ39'])assert(article.includes(S[k].url));
     assert(article.includes(S.ICR15.url)&&article.includes(S.ICR3.url));
+    // Every question leads to a real photo, record or story, and the three big ones keep their weight.
+    const questions=asksPage();
+    assert(!questions.includes('undefined')&&asks.length<askWords.length);
+    assert.equal(asksWeight(),1037,'Un lien a été confirmé ? Retirer la question correspondante');
+    for(const a of asks){
+      assert(/ \\?$/.test(a.q),a.q);
+      for(const n of a.photos||[])assert(gallery[n]&&images[gallery[n][0]],a.q);
+      if(a.detail)assert(lite[a.detail]);
+      if(a.id)assert(P[a.id]);
+      if(a.dossier)assert(dossiers[a.dossier[0]].sections[a.dossier[1]],a.q);
+    }
     const mothers=tableauFreyming();
     assert.equal(new Set(meresFreyming.map(row=>row[0])).size,14);
     assert.equal(meresFreyming.length,14);

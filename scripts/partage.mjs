@@ -78,6 +78,13 @@ assert.equal(filmTag('og:image'),root+jpg('film'));
 assert.deepEqual(jpegSize(read(jpg('film'))),sizes.moselle);
 assert.equal(filmTag('og:video'),root+'assets/film/film.mp4');
 assert.equal(filmTag('description'),filmTag('og:description'));
+// L'adresse courte des questions montre la photo de classe, puis ouvre la page dans les archives.
+const questions=read('questions.html').toString(), questionTag=key=>questions.match(new RegExp('<meta (?:name|property)="'+key+'" content="([^"]+)"'))?.[1];
+assert.equal(questionTag('og:url'),root+'questions');
+assert.equal(questionTag('og:image'),root+jpg('questions'));
+assert.deepEqual(jpegSize(read(jpg('questions'))),sizes.moselle);
+assert.equal(questionTag('description'),questionTag('og:description'));
+assert(questions.includes("location.replace('./#questions')"));
 assert.equal(get('og:image:type'),'image/jpeg');
 assert.equal(get('og:image:width'),'1200');
 assert.equal(get('og:image:height'),'630');

@@ -1094,7 +1094,7 @@ Sources · [C](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famil
 
 ### Le magasin de Willy
 
-Sur les tréteaux s’alignent des cafetières à long bec et des casseroles. Des louches et des écumoires pendent près de la vitrine. Sous les deux stores, la légende familiale situe Willy et sa sœur Maria. Une affiche de l’association des commerçants annonce la Grande Quinzaine Commerciale de Merlebach, du 20 août au 3 septembre. Le millésime est illisible. Le nombre 1904 et les initiales P. M. se trouvent sur les linteaux de la façade. Ils ne datent pas la photo.
+Sur les tréteaux s’alignent des cafetières à long bec et des casseroles. Des louches et des écumoires pendent près de la vitrine. Sous les deux stores, la légende familiale situe Willy et sa sœur Maria. Une affiche de l’association des commerçants annonce la Grande Quinzaine Commerciale de Merlebach, du 20 août au 3 septembre. Le millésime est illisible. Après la guerre, le 20 août tombe un samedi en 1949 et un dimanche en 1950, deux années qui conviennent à une telle quinzaine. La vitrine voisine annonce l’exposition en français et en allemand. Quatre autres personnes se tiennent derrière la vaisselle. Leurs noms ne sont pas écrits. Le nombre 1904 et les initiales P. M. se trouvent sur les linteaux de la façade. Ils ne datent pas la photo.
 
 Sources · [W07](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07) · [BR9](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w07)
 
