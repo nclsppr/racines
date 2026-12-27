@@ -24,7 +24,7 @@ const robots = read('robots.txt').toString();
 assert.ok(robots.includes('User-agent: *\nAllow: /'));
 assert.ok(robots.includes('Sitemap: '+root+'sitemap.xml'));
 assert.doesNotMatch(robots,/Disallow:\s*\//i);
-assert.deepEqual([...read('sitemap.xml').toString().matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]),[root]);
+assert.deepEqual([...read('sitemap.xml').toString().matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]),[root,root+'noms']);
 const [site,page]=JSON.parse(head.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
 assert.equal(site.name,get('og:site_name'));
 assert.equal(site.url,root);

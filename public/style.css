@@ -138,7 +138,7 @@ h1{font-size:clamp(46px,6.3vw,104px);line-height:.88;letter-spacing:0;max-width:
 #sky:not([data-page="0"]) h1{max-width:none;font-size:clamp(44px,5.4vw,84px)}
 #sub{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 26px;font-size:16px;color:#d5e0ea}
 .stats{display:flex;flex-wrap:wrap;gap:10px clamp(24px,4vw,64px);margin-bottom:26px}
-.stats button{align-items:baseline;gap:8px;font-size:16px;color:var(--muted)}.stats button:hover{color:var(--ink)}
+.stats button,.stats a{display:inline-flex;align-items:baseline;gap:8px;font-size:16px;color:var(--muted);text-decoration:none}.stats :hover{color:var(--ink)}
 .stats b{font:600 44px/1 var(--title);color:var(--accent)}
 #sky[data-page="0"] #sub{font-size:18px;gap:4px 14px;color:#fff;text-shadow:0 0 6px #0a1724,0 1px 14px #0a1724}
 #sky[data-page="0"] #sub button{font:600 24px/1.2 var(--big);color:#fff}

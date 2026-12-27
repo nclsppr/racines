@@ -21,7 +21,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-          sparse-checkout: public
+          sparse-checkout: |
+            public
+            scripts
+      - name: Mettre à jour la page des noms
+        run: node scripts/noms.mjs
       # Le film pèse trop lourd pour l'historique du dépôt. Il est rangé dans une version publiée, à part.
       - name: Ajouter le film
         env:

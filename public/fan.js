@@ -296,7 +296,7 @@ function renderTree(){
  const away=root!==1&&!mode,mini=$('#mini'),far=$('#far'),gen=P[root]&&pathFor(root).length;
  mini.hidden=!away;far.hidden=!!mode;far.classList.toggle('guide',root===1);$('#workspace').dataset.title=away?'La famille '+ofName(nameOf(kinName(root))):'La famille de Gérard et Chantal Pieper';
  if(pistes&&down)$('#workspace').dataset.title+=' · Hachures = liens à vérifier';
- if(away){mini.innerHTML=miniature();far.innerHTML=!gen?e(bondOf(root).split(/[,.·]/)[0]):gen>3?`<b>${gen-1}</b> générations<br>jusqu’à nous`:rel(P[root])}else far.textContent='Choisis un nom pour voir ses ancêtres et ses descendants.';
+ if(away){mini.innerHTML=miniature();far.innerHTML=!gen?e(bondOf(root).split(/[,.·]/)[0]):gen>3?`<b>${gen-1}</b> générations<br>jusqu’à nous`:rel(P[root])}else far.textContent='Choisissez un nom pour voir ses ancêtres et ses descendants.';
  profile();if(mode)draw3();else drawFan();move();
 }
 // Sizes are in real pixels, so the drawing is measured again when its place changes. A phone hiding its address bar changes nothing.

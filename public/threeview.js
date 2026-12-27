@@ -6,7 +6,7 @@ function draw3(){
  const T=window.THREE;
  try{
   if(!renderer){renderer=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});renderer.setPixelRatio(Math.min(window.devicePixelRatio,2))}
- }catch(err){space.innerHTML='<div class="no3">La 3D requiert WebGL. Active l’accélération graphique dans le navigateur ou utilise l’éventail.<button class="pill" data-mode="0">Voir l’éventail</button></div>';return}
+ }catch(err){space.innerHTML='<div class="no3">La 3D requiert WebGL. Activez l’accélération graphique dans le navigateur ou utilisez l’éventail.<button class="pill" data-mode="0">Voir l’éventail</button></div>';return}
  const HEIGHT=215,RADIUS=215,scene=new T.Scene(),group=new T.Group(),cam=new T.PerspectiveCamera(34,1,1,4000);
  const path=new Set();
  for(let n=sosaFor(selected);n;n=Math.floor(n/2))path.add(n);

@@ -12,7 +12,7 @@ function go(n){
  $('#title').textContent=titles[n];document.title=n?titles[n]+' · Racines':homepageTitle;
  $('#sub').innerHTML=[`<span>L’arbre de</span>${kinOrder.map(i=>`<button data-family="${i}">${family[i][0]}</button>`).join('')}`,familyTab===2?thousands(kinList.length)+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, Elisabeth, Emilie, Magali et leurs familles',Object.keys(towns).length+' lieux dans l’histoire familiale','L’ascendance et les proches, des dates les plus récentes aux plus anciennes','Récits, métiers et photographies',thousands(Object.keys(S).length)+' références et '+requests.length+' modèles de demandes'][n]||'';
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives,heritagePage,rescuePage][n]():'';
- if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${thousands(people.length)}</b> fiches</button><button data-kin="2"><b>${thousands(kinList.length)}</b> proches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button></div><div class="today">${newsBlock()}${comingBlock()}</div><figure class="film"><button class="tile feature" data-act="film"><picture><source media="${tall}" srcset="${lite['film-portrait']}">${img('film','','loading="lazy"')}</picture><span class="cap"><b>Le film de la famille</b><span>Une goutte de pluie tombe sur Merlebach et descend jusqu’en 1410. Deux minutes cinquante, en trois dimensions.</span><span class="btn">${ic('play')}Regarder</span></span></button></figure><div class="trailers">
+ if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${thousands(people.length)}</b> fiches</button><button data-kin="2"><b>${thousands(kinList.length)}</b> proches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button><a href="${siteUrl}noms"><b>${new Set(people.map(p=>p.surname).filter(Boolean)).size}</b> noms</a></div><div class="today">${newsBlock()}${comingBlock()}</div><figure class="film"><button class="tile feature" data-act="film"><picture><source media="${tall}" srcset="${lite['film-portrait']}">${img('film','','loading="lazy"')}</picture><span class="cap"><b>Le film de la famille</b><span>Une goutte de pluie tombe sur Merlebach et descend jusqu’en 1410. Deux minutes cinquante, en trois dimensions.</span><span class="btn">${ic('play')}Regarder</span></span></button></figure><div class="trailers">
  <button class="tile" data-act="story">${img('metier-13','','loading="lazy"')}<span class="cap"><b>${rescueTitle}</b><small>Lucien Leydinger · Avril 1962</small></span></button>
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
  <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} photos et documents</small></span></button></div>
@@ -184,14 +184,14 @@ document.addEventListener('click',ev=>{
    },selectLink) : selectLink();
    function selectLink(){
      field.focus();field.select();
-     status.textContent='Le lien est sélectionné. Choisis « Copier » dans le menu.';
+     status.textContent='Le lien est sélectionné. Choisissez « Copier » dans le menu.';
    }
    break;
  }
  case 'send-site':{
    const status=$('#share-status');
    navigator.share({title:homepageTitle,url:siteUrl}).catch(err=>{
-     if(err.name!=='AbortError')status.textContent='Partage indisponible. Tu peux copier le lien.';
+     if(err.name!=='AbortError')status.textContent='Partage indisponible. Vous pouvez copier le lien.';
    });
    break;
  }

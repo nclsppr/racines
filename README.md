@@ -164,6 +164,8 @@ Le dossier `public` contient tout le site. Aucun service applicatif, outil de co
 
 [Qui se souvient ?](https://racines.pieper.fr/questions) réunit treize questions que les registres laissent sans réponse. Trois d’entre elles décident de 1 037 ancêtres. La page s’envoie, se remplit depuis un téléphone ou s’imprime sur quatre pages. Les questions sont dans `public/questions.js`. Quand un lien est confirmé, retirer la question correspondante.
 
+[Les noms de l’arbre](https://racines.pieper.fr/noms) range de A à Z les noms de famille des ancêtres, avec leurs villages et leurs dates. Un cousin peut ainsi trouver le site avec un moteur de recherche. `node scripts/noms.mjs` écrit cette page, et la publication la remet à jour.
+
 Le bloc « Du nouveau » de l’accueil vient de la liste `news` dans `public/pages.js`. À chaque publication, ajouter la nouveauté en tête et garder six lignes.
 
 [Le film de la famille](https://racines.pieper.fr/film) suit une goutte de pluie, du clocher de Merlebach jusqu’en 1410. Il a sa propre page, `public/film.html`, avec son image de partage. Sur la page d’accueil, chaque chapitre mène aux fiches des personnes citées. Les décors sont reconstitués. L’église, la ville et le relief viennent des relevés de l’IGN, sous [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/). La seule photographie montre Willy devant son magasin. Elle n’est pas retouchée, seule la caméra bouge. Les pierres, les écorces et les métaux viennent de [Poly Haven](https://polyhaven.com/license), les instruments de [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE), tous deux dans le domaine public.
