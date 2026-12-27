@@ -365,7 +365,7 @@ assert.deepEqual(parentsOf(969701),[3074,3075]);
 assert.deepEqual(parentsOf(969707),[969705,969706]);
 assert.deepEqual(parentsOf(1539),[3078,3079]);
 assert.deepEqual(parentsOf(1538),[3076,3077]);
-for(const id of [1538,1539,969383,969412,969671,969672,969705,969709,969715,969716,969717,969718])assert(disputed.has(id));
+for(const id of [1538,1539,969383,969412,969671,969672,969705,969715,969716,969717,969718])assert(disputed.has(id));
 for(const id of [969665,969666,969668,969677,969678])assert.equal(kinship.get(id).get(969401).role,'Marraine');
 assert.equal(relatives[969313].born,'17 avril 1795');
 assert.equal(relatives[969700].baptism,'27 octobre 1702');

@@ -107,6 +107,7 @@ for(const [alias,keys] of Object.entries({
   deuxfamilles1930:['HWM5','HWB1','HWB2'],
   pecheurdanube:['FK146','FK125','FK126','FK131','FK136','FK144'],
   freresbavarois:['FK28','FK29','FK121','FK139'],
+  soldatteterchen:['TE43','TE44','TE45'],
   gardemoscou:['GRM5','GRM6','GRM7','CJ1','CF61'],
   garderepublicain:['CPR9','CPR10','CF2','GRM2','GRM3','GRM4'],
   flandre1918:['CJ1','ICR1','ICR14','ICR2','ICR3','ICR15','ICR16','ICR17','ICR18','ICR19','ICR20'],julesthionville:['GLZ1','GLZ2','GLZ3','APC19'],

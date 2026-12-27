@@ -52,7 +52,7 @@ La chronologie se filtre par nom, lieu, année, branche et type d’événement.
 
 [Répertoire des proches](https://racines.pieper.fr/#proches) · [La fiche d’Alain Pister](https://racines.pieper.fr/#proche-930022) · [Celle de Juliette Breyer](https://racines.pieper.fr/#proche-920001)
 
-[Alain Pister au conseil municipal de Spicheren](https://racines.pieper.fr/#alain) · [Le mariage Huth et Persem](https://racines.pieper.fr/#huth) · [Les Sackstetter de Falck](https://racines.pieper.fr/#sacksteder) · [Deux frères venus de Bavière](https://racines.pieper.fr/#freresbavarois) · [Un pêcheur près du Danube](https://racines.pieper.fr/#pecheurdanube) · [Les deux filles de Pierre Borr](https://racines.pieper.fr/#borrhargarten) · [Les baptêmes de Falck lus à voix haute](https://racines.pieper.fr/#liste1698) · [Un mariage refait en secret](https://racines.pieper.fr/#mariagesecret1741)
+[Alain Pister au conseil municipal de Spicheren](https://racines.pieper.fr/#alain) · [Le mariage Huth et Persem](https://racines.pieper.fr/#huth) · [Les Sackstetter de Falck](https://racines.pieper.fr/#sacksteder) · [Deux frères venus de Bavière](https://racines.pieper.fr/#freresbavarois) · [Un pêcheur près du Danube](https://racines.pieper.fr/#pecheurdanube) · [Le soldat sans acte de baptême](https://racines.pieper.fr/#soldatteterchen) · [Les deux filles de Pierre Borr](https://racines.pieper.fr/#borrhargarten) · [Les baptêmes de Falck lus à voix haute](https://racines.pieper.fr/#liste1698) · [Un mariage refait en secret](https://racines.pieper.fr/#mariagesecret1741)
 
 Chaque génération renvoie aux sources consultées. Les familles dont le lien reste incertain sont étudiées séparément. Aucune branche n’est mise en avant sur le site. Voici les liens directs vers les dossiers et leurs passages.
 
@@ -182,8 +182,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 6835 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 4091 personnes, dont 1410 fiches dans l’ascendance et 2681 proches, réparties sur 1541 familles
+- [Index des 6896 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 4141 personnes, dont 1413 fiches dans l’ascendance et 2728 proches, réparties sur 1549 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

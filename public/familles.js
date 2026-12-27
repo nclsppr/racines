@@ -47,6 +47,7 @@ for(const n of pending){
  }
 }
 const kinSections={
+ soldatteterchen:[960497,960490,3116,1558,3117],
  ernestcambrai:[968023, 960375],
  alfredsaintrambert:[968031],
  dorchesterhewener:[965779, 965780, 920003],

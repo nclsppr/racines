@@ -13643,6 +13643,11 @@
 2 GIVN Simon
 2 SURN LEIDINGER
 1 SEX M
+1 BIRT
+2 DATE 1721
+2 PLAC Téterchen
+2 SOUR @STE6@
+2 SOUR @STE7@
 1 DEAT
 2 DATE 26 MAR 1755
 2 PLAC Téterchen
@@ -13672,9 +13677,9 @@
 1 FAMC @F768@
 1 FAMS @F384@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Le baptême de février 1721 le nomme Simon. En novembre 1718, la fille de Pierre et Élisabeth est Anne Marguerite. Cordonnier, Simon signe aux baptêmes de 1750 et 1754. Le décès le dit âgé de 36 ans, deux ans de plus que ne le lai
-2 CONC sserait attendre le baptême. Encore garçon, Simon tient sur les fonts le fils de Suzanne Leidinger en novembre 1741. Au lendemain de son mariage il signe comme parrain du petit Simon Schneider. Le 3 mai 1744, le curé le qualifie déj
-2 CONC à de garçon cordonnier lorsqu’il est parrain de Simon Bernard, fils de Mathis et Catherine Crauser.
+1 NOTE Simon est baptisé le 16 février 1721. Son parrain est Simon Schmitt, sa marraine Anna Barbara Gaddon, de Holling. En novembre 1718, la fille de Pierre et Élisabeth est Anne Marguerite. Cordonnier, Simon signe aux baptêmes de 1750 e
+2 CONC t 1754. Le décès le dit âgé de 36 ans, deux ans de plus que ne le laisserait attendre le baptême. Encore garçon, Simon tient sur les fonts le fils de Suzanne Leidinger en novembre 1741. Au lendemain de son mariage il signe comme pa
+2 CONC rrain du petit Simon Schneider. Le 3 mai 1744, le curé le qualifie déjà de garçon cordonnier lorsqu’il est parrain de Simon Bernard, fils de Mathis et Catherine Crauser.
 1 SOUR @STE6@
 1 SOUR @STE7@
 1 SOUR @STE8@
@@ -13918,7 +13923,7 @@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Baptisé à Téterchen le 7 mars 1715 sous le nom de Petrus Bor. Le jour de sa naissance n’est pas indiqué. En 1741, le curé de Hargarten nomme au mariage les mêmes parents, Nicolas Borr et Anne Theobald. Pierre est laboureur. Veu
 2 CONC f de Marie Berviller, il épouse Angélique Gaudron à Falck le 4 mai 1756. Un Pierre Borr meurt à Hargarten le 29 octobre 1759, âgé d’environ quarante ans. C’est très probablement lui, mais le curé ne nomme ni ses parents ni s
-2 CONC a femme.
+2 CONC a femme. En 1736, son frère Jacques épouse à Hargarten Anne Marie Sackstetter, une nièce de François. Pierre s’y marie à son tour cinq ans plus tard.
 1 SOUR @STE37@
 1 SOUR @SHAR1@
 1 SOUR @SHAR2@
@@ -13933,6 +13938,7 @@
 1 SOUR @SFK18@
 1 SOUR @SFKG5@
 1 SOUR @SFKG2@
+1 SOUR @SHAR27@
 0 @I779@ INDI
 1 NAME Marie /BERVILLER/
 2 GIVN Marie
@@ -13950,7 +13956,7 @@
 1 FAMS @F389@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Fille de Jacques Berviller et d’Élisabeth Meyer. Au bas de leur mariage en 1741, Marie et Pierre Borr font chacun leur marque. Leurs noms se suivent sur la liste des paroissiens de 1753. Marie meurt le 12 février 1756. Le curé l’i
-2 CONC nhume le lendemain. Le 22 avril 1721, le curé a baptisé une fille de Jacques et d’Élisabeth. C’est peut-être Marie. Le pli du registre empêche de lire le prénom avec certitude.
+2 CONC nhume le lendemain. Le 22 avril 1721, le curé a baptisé une fille de Jacques et d’Élisabeth. Mais il a oublié d’écrire son prénom. La marraine s’appelle Marie Meyer. C’est probablement Marie.
 1 SOUR @SHAR1@
 1 SOUR @SHAR2@
 1 SOUR @SHAR3@
@@ -18843,19 +18849,31 @@
 2 SURN BORR
 1 SEX M
 1 BIRT
-2 DATE 1676
+2 DATE ABT 1676
 1 DEAT
 2 DATE 26 FEB 1742
 2 PLAC Téterchen
+2 SOUR @STE47@
+1 BURI
+2 DATE 27 FEB 1742
+2 PLAC Téterchen
+2 SOUR @STE47@
 1 FAMS @F778@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Nicolas Borr et Anne Theobald, de Téterchen, sont nommés au mariage de leur fils Pierre à Hargarten en 1741. Les dates de Nicolas restent à vérifier dans les registres.
+1 NOTE Nicolas Borr et Anne Theobald vivent à Téterchen. Sept enfants sont baptisés entre 1701 et 1715. Le mariage de leur fils Pierre les nomme à Hargarten en 1741. Nicolas meurt d’une mort subite le 26 février 1742, à environ 66 ans
+2 CONC . Le curé le dit « second marié » d’Anne Theobald. Jacob Bor, sans doute son fils, signe l’acte.
 1 SOUR @STE37@
 1 SOUR @SHAR1@
 1 SOUR @SHAR2@
 1 SOUR @SFKG9@
 1 SOUR @SFKG5@
+1 SOUR @STE47@
+1 SOUR @STE50@
+1 SOUR @STE51@
+1 SOUR @STE52@
+1 SOUR @STE53@
+1 SOUR @STE54@
+1 SOUR @STE55@
 0 @I1557@ INDI
 1 NAME Anne /THEOBALD/
 2 GIVN Anne
@@ -18865,32 +18883,61 @@
 2 DATE 1672
 1 DEAT
 2 DATE 6 SEP 1742
+1 FAMS @F960105@
 1 FAMC @F1557@
 1 FAMS @F778@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le mariage de Pierre Borr en 1741 donne le nom de sa mère, Anne Theobald. Ses dates et les noms de ses propres parents viennent d’un arbre en ligne et restent à vérifier.
+1 NOTE Anne épouse d’abord David Lauterhauser. Ils ont deux filles, Barbe en 1696 et Élisabeth en 1698. David meurt en 1698 ou 1699. Elle se remarie avant 1701 avec Nicolas Borr. En 1720, au mariage de Barbe, le curé nomme encore ses deu
+2 CONC x parents. Les dates d’Anne et les noms de ses propres parents viennent d’un arbre en ligne et restent à vérifier.
 1 SOUR @STE37@
 1 SOUR @SHAR1@
 1 SOUR @SHAR2@
 1 SOUR @SFKG10@
 1 SOUR @SFKG9@
+1 SOUR @STE41@
+1 SOUR @STE40@
+1 SOUR @STE56@
+1 SOUR @STE49@
+1 SOUR @STE47@
 0 @I1558@ INDI
 1 NAME Jacques /BERVILLER/
 2 GIVN Jacques
 2 SURN BERVILLER
 1 SEX M
 1 BIRT
-2 DATE 10 DEC 1689
+2 DATE 1689
 2 PLAC Téterchen
+2 SOUR @STE38@
 1 DEAT
 2 DATE 30 SEP 1765
 2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR12@
+1 BAPM
+2 DATE 10 DEC 1689
+2 PLAC Téterchen
+2 SOUR @STE38@
+1 OCCU Laboureur
+2 DATE 15 JUL 1733
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR13@
+1 OCCU Maire
+2 DATE 1 JUL 1738
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR14@
+1 BURI
+2 DATE 1 OCT 1765
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR12@
 1 FAMC @F1558@
+2 STAT challenged
 1 FAMS @F779@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le mariage de Marie Berviller en 1741 nomme son père, Jacques. En 1753, son nom précède celui d’Élisabeth Meyer sur la liste de Hargarten. Ses dates et les noms de ses parents restent à vérifier.
+1 NOTE Jacques est baptisé à Téterchen le 10 décembre 1689. Le curé le nomme Jacob Altenmeyer. C’est pourtant bien un Berviller : les curés écrivent tour à tour Altenmeyer, Anthonmeyer et Berviller pour son père Jean, un charron. Jac
+2 CONC ques épouse Élisabeth Meyer à Hargarten le 1er juin 1717. L’acte dit qu’il vient de Téterchen, sans nommer ses parents. Une seule famille Berviller y vit, la filiation est donc très probable. Jacques et Élisabeth ont au moins n
+2 CONC euf enfants. En juillet 1733, il remporte aux enchères une part de la grosse dîme, qui appartient à la marquise d’Haraucourt. À la Saint-Martin, il doit livrer au château de Dalem douze quartes et demie de seigle, autant d’avoin
+2 CONC e, quatre quartes de froment et autant d’orge. Dans la marge, le curé note : « payé et delivré ». En juillet 1738, il est maire de Hargarten. Il ne signe pas, il trace deux lettres, I B. L’acte de décès lui donne environ 78 an
+2 CONC s, il en a 75.
 1 SOUR @SHAR1@
 1 SOUR @SHAR2@
 1 SOUR @SHAR4@
@@ -18899,19 +18946,35 @@
 1 SOUR @SFKG11@
 1 SOUR @SFKG6@
 1 SOUR @SHAR9@
+1 SOUR @STE38@
+1 SOUR @SHAR10@
+1 SOUR @SHAR13@
+1 SOUR @SHAR14@
+1 SOUR @SHAR12@
+1 SOUR @STE43@
+1 SOUR @STE45@
 0 @I1559@ INDI
 1 NAME Élisabeth /MEYER/
 2 GIVN Élisabeth
 2 SURN MEYER
 1 SEX F
 1 BIRT
-2 DATE 1693
+2 DATE ABT 1693
 1 DEAT
 2 DATE 24 JAN 1763
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR11@
+1 BURI
+2 DATE 25 JAN 1763
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR11@
+1 FAMC @F1559@
+2 STAT challenged
 1 FAMS @F779@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Marie Berviller selon son mariage en 1741. Son nom suit celui de Jacques Berviller sur la liste des paroissiens de Hargarten en 1753. Les dates d’Élisabeth restent à vérifier.
+1 NOTE Élisabeth naît vers 1693. Le registre de Hargarten ne garde aucun baptême de cette année-là, et aucun acte ne nomme ses parents. Tout désigne pourtant Nicolas Meyer, venu de Creutzwald, et Élisabeth Schmitt : c’est le seul foye
+2 CONC r Meyer du village. Christian Schmitt, l’oncle maternel de leurs enfants, est le premier témoin de son mariage, le 1er juin 1717. Pierre, Marie, Mathias et Catherine Meyer, quatre enfants de Nicolas, sont parrains ou marraines de se
+2 CONC s enfants. Elle meurt à Hargarten le 24 janvier 1763, à environ 70 ans.
 1 SOUR @SHAR1@
 1 SOUR @SHAR2@
 1 SOUR @SHAR4@
@@ -18919,17 +18982,27 @@
 1 SOUR @SFKG12@
 1 SOUR @SFKG11@
 1 SOUR @SHAR9@
+1 SOUR @SHAR10@
+1 SOUR @SHAR11@
+1 SOUR @STE48@
+1 SOUR @SHAR15@
+1 SOUR @SHAR20@
 0 @I1564@ INDI
 1 NAME Adam /ZIMMER/
 2 GIVN Adam
 2 SURN ZIMMER
 1 SEX M
 1 BIRT
-2 DATE 15 AUG 1683
+2 DATE 1683
 2 PLAC Falck
+2 SOUR @SFK27@
 1 DEAT
 2 DATE 28 MAY 1747
 2 PLAC Falck
+1 BAPM
+2 DATE 15 AUG 1683
+2 PLAC Falck
+2 SOUR @SFK27@
 1 FAMC @F1564@
 2 STAT challenged
 1 FAMS @F782@
@@ -23033,7 +23106,7 @@
 1 FAMS @F1549@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Frère de Benoît. Il est baptisé à Mariaposching, au bord du Danube. Son parrain est Mathias Fischer, tailleur à Loham. Il épouse Anna Barbara Scholer à Falck vers la fin d’octobre 1678. Il a 22 ans. Au moins cinq de leurs enfant
-2 CONC s y sont baptisés entre 1680 et 1695. Un Jacques Sackstetter y meurt le 5 décembre 1727. C’est peut-être lui, il aurait alors 71 ans. Mais un neveu né en 1679 porte presque le même prénom.
+2 CONC s y sont baptisés entre 1680 et 1695. Un Jacques Sackstetter y meurt le 5 décembre 1727. C’est très probablement lui : il a alors 71 ans. Son neveu, qui porte presque le même prénom, est mort à Hargarten dès le 31 janvier 1722.
 1 SOUR @SFK29@
 1 SOUR @SFK26@
 1 SOUR @SFK75@
@@ -23041,6 +23114,7 @@
 1 SOUR @SFK121@
 1 SOUR @SFK125@
 1 SOUR @SFK126@
+1 SOUR @SHAR28@
 0 @I3099@ INDI
 1 NAME Anna Barbara /SCHOLER/
 2 GIVN Anna Barbara
@@ -23155,28 +23229,94 @@
 2 GIVN Jean
 2 SURN BERVILLER
 1 SEX M
-1 BIRT
-2 DATE 1669
 1 DEAT
-2 DATE 1733
+2 DATE 3 MAR 1734
 2 PLAC Brettnach
+2 SOUR @SVAU3@
+1 OCCU Charron
+2 DATE 10 DEC 1689
+2 PLAC Téterchen
+2 SOUR @STE38@
+1 FAMS @F960104@
 1 FAMC @F3116@
 1 FAMS @F1558@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Jacques selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Jean est charron à Téterchen. Il vient de Brettnach. Les curés écrivent son nom de plusieurs façons : Altenmeyer, Anthonmeyer, Berviller. En décembre 1698 et en juin 1699, il trace sa marque au bas des actes de décès de son pèr
+2 CONC e et de sa mère : un trait et deux petits crochets. La même marque figure au mariage de sa fille Barbe en 1722. Veuf de Marguerite Liff en 1698, il se remarie avec Barbe Bougion. Ils ont au moins sept enfants entre 1706 et 1723. Un Jea
+2 CONC n Berviller meurt à Brettnach le 3 mars 1734. C’est probablement lui, mais le curé ne donne ni son âge ni le nom de sa femme.
 1 SOUR @SFKG16@
 1 SOUR @SFKG11@
+1 SOUR @STE38@
+1 SOUR @STE39@
+1 SOUR @STE40@
+1 SOUR @STE42@
+1 SOUR @STE43@
+1 SOUR @STE44@
+1 SOUR @STE45@
+1 SOUR @SVAU1@
+1 SOUR @SVAU2@
+1 SOUR @SVAU3@
 0 @I3117@ INDI
 1 NAME Marguerite /LIFF/
 2 GIVN Marguerite
 2 SURN LIFF
 1 SEX F
+1 BIRT
+2 DATE ABT 1669
+1 DEAT
+2 DATE JUL 1698
+2 PLAC Téterchen
+2 SOUR @STE41@
+1 BURI
+2 DATE 12 JUL 1698
+2 PLAC Téterchen
+2 SOUR @STE41@
 1 FAMS @F1558@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Jacques selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Marguerite meurt en juillet 1698. Elle est inhumée le 12 juillet, à 29 ans. Son mari, le charron Jean Berviller, y est appelé « Anthonmeyer de brettnach ». Elle laisse au moins trois enfants : Jacques, qui a huit ans, Barbe et Margu
+2 CONC erite.
 1 SOUR @SFKG16@
+1 SOUR @STE41@
+1 SOUR @STE38@
+1 SOUR @STE40@
+1 SOUR @STE42@
+0 @I3118@ INDI
+1 NAME Nicolas /MEYER/
+2 GIVN Nicolas
+2 SURN MEYER
+1 SEX M
+1 DEAT
+2 DATE MAR 1717
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR16@
+1 FAMS @F960106@
+1 FAMS @F1559@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Nicolas vient de Creutzwald. Il épouse Élisabeth Schmitt à Hargarten le 2 février 1691. Veuf, il se remarie le 14 septembre 1697 avec Susanne Jager, de Guerting. Il meurt en mars 1717, moins de trois mois avant le mariage de sa fill
+2 CONC e Élisabeth.
+1 SOUR @SHAR15@
+1 SOUR @SHAR16@
+1 SOUR @STE48@
+1 SOUR @SHAR18@
+1 SOUR @SHAR19@
+0 @I3119@ INDI
+1 NAME Élisabeth /SCHMITT/
+2 GIVN Élisabeth
+2 SURN SCHMITT
+1 SEX F
+1 DEAT
+2 DATE BEF SEP 1697
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR17@
+2 SOUR @SHAR19@
+1 FAMC @F3119@
+1 FAMS @F1559@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Fille de Philippe Schmitt. Le curé date sa mort du 12 avril 1696, mais son fils Pierre est baptisé le 25 mai de la même année. Il s’est sans doute trompé d’un an. Nicolas se remarie en septembre 1697.
+1 SOUR @SHAR15@
+1 SOUR @SHAR17@
+1 SOUR @SHAR19@
+1 SOUR @STE48@
 0 @I3128@ INDI
 1 NAME Georges /ZIMMER/
 2 GIVN Georges
@@ -26129,30 +26269,53 @@
 2 GIVN Nicolas
 2 SURN BERVILLER
 1 SEX M
+1 BIRT
+2 DATE ABT 1608
 1 DEAT
 2 DATE 27 DEC 1698
 2 PLAC Brettnach
+2 SOUR @SVAU1@
+1 BURI
+2 DATE 28 DEC 1698
+2 PLAC Brettnach
+2 SOUR @SVAU1@
 1 FAMS @F3116@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père de Jean selon l’arbre consulté. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Nicolas meurt à Brettnach le 27 décembre 1698, à environ 90 ans. Il est enterré dans le cimetière de la chapelle. Le curé l’appelle « Nicolaus altmeijer », alors que ses fils portent le nom de Berviller. Jean Pierre et Jean n
+2 CONC e savent pas écrire. Ils tracent leur marque au bas de l’acte, avec un Claude Berviller, sans doute un autre fils.
 1 SOUR @SFKG18@
 1 SOUR @SFKG16@
+1 SOUR @SVAU1@
+1 SOUR @SVAU4@
+1 SOUR @SVAU5@
 0 @I6233@ INDI
 1 NAME Catherine /KUNTZ/
 2 GIVN Catherine
 2 SURN KUNTZ
 1 SEX F
 1 BIRT
-2 DATE 1619
+2 DATE ABT 1619
 1 DEAT
 2 DATE 29 JUN 1699
+2 PLAC Brettnach
+2 SOUR @SVAU2@
 1 FAMS @F3116@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Née en 1619, elle aurait eu Jean à cinquante ans. L’âge ou la filiation est donc à revoir. Données d’un arbre en ligne, à vérifier dans les registres.
+1 NOTE Catherine meurt à Brettnach le 29 juin 1699, à environ 80 ans. Tous les habitants assistent à son enterrement, dans le cimetière de la chapelle. Ses fils Jean Pierre et Jean tracent leur marque au bas de l’acte.
 1 SOUR @SFKG19@
 1 SOUR @SFKG18@
+1 SOUR @SVAU2@
+1 SOUR @SVAU4@
+1 SOUR @SVAU5@
+0 @I6238@ INDI
+1 NAME Philippe /SCHMITT/
+2 GIVN Philippe
+2 SURN SCHMITT
+1 SEX M
+1 FAMS @F3119@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Trois de ses enfants se marient à Hargarten : Pierre en 1690, Élisabeth en 1691 et Christian en 1693.
+1 SOUR @SHAR15@
 0 @I6258@ INDI
 1 NAME Jean /BREM/
 2 GIVN Jean
@@ -27636,14 +27799,17 @@
 2 PLAC Mariaposching, Bavière, Allemagne
 2 SOUR @SFK132@
 1 FAMS @F960101@
+1 FAMS @F960109@
 1 FAMC @F12337@
 1 FAMS @F6168@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Fille de Georg Stich, de Hundldorf. En juillet 1608, elle épouse Georg Falckh, du Moos. Devenue veuve, elle se remarie en août 1615 avec Andreas Sagstetter. Elle meurt veuve pour la seconde fois.
+1 NOTE Fille de Georg Stich, de Hundldorf. Elle se marie trois fois. En juillet 1608, elle épouse Georg Falckh, du Moos. Devenue veuve, elle épouse Andreas Sagstetter en août 1615. Il meurt en 1634. Dès février 1635, elle se remarie avec J
+2 CONC oannes Pamer, un veuf, paysan à Aichen. À sa mort, le curé l’appelle encore la veuve d’Andreas Sagstetter, du Moos.
 1 SOUR @SFK130@
 1 SOUR @SFK129@
 1 SOUR @SFK125@
 1 SOUR @SFK132@
+1 SOUR @SFK149@
 0 @I12338@ INDI
 1 NAME Caspar /KAISER/
 2 GIVN Caspar
@@ -58319,14 +58485,18 @@
 2 SURN GAUDRON
 1 SEX M
 1 BIRT
-2 DATE ABT 1723
+2 DATE 1723
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR30@
 2 SOUR @SFK80@
 1 DEAT
 2 DATE 3 JUN 1733
 2 PLAC Falck
+2 SOUR @SHAR30@
 2 SOUR @SFK80@
 1 FAMC @F774@
-1 NOTE Il meurt à environ dix ans, cinq mois après son père.
+1 NOTE Ses parents vivent à Falck, mais il est baptisé à Hargarten, le 22 février 1723. Il meurt à dix ans, cinq mois après son père.
+1 SOUR @SHAR30@
 1 SOUR @SFK80@
 0 @I960396@ INDI
 1 NAME Hubert /GAUDRON/
@@ -58334,11 +58504,11 @@
 2 SURN GAUDRON
 1 SEX M
 1 BIRT
-2 DATE 16 OCT 1725
+2 DATE 1725
 2 PLAC Falck
 2 SOUR @SFK109@
 1 FAMC @F774@
-1 NOTE Baptisé ce jour-là. Son parrain est Hubert Zimmer.
+1 NOTE Baptisé le 16 octobre 1725. Son parrain est Hubert Zimmer.
 1 SOUR @SFK109@
 0 @I960397@ INDI
 1 NAME Angélique /GAUDRON/
@@ -58564,7 +58734,7 @@
 2 SURN GAUDRON
 1 SEX F
 1 BIRT
-2 DATE 1 JAN 1687
+2 DATE 1687
 2 PLAC Falck
 2 SOUR @SFK27@
 2 SOUR @SFK106@
@@ -58576,7 +58746,7 @@
 2 SOUR @SFK106@
 2 SOUR @SFK99@
 1 FAMC @F776@
-1 NOTE Baptisée le 1er janvier, elle est la première enfant connue du couple. Veuve de Pierre Aur, elle meurt vers six heures du soir. L’acte lui donne près de 77 ans, elle en a 73.
+1 NOTE Baptisée le 1er janvier 1687, elle est la première enfant connue du couple. Veuve de Pierre Aur, elle meurt vers six heures du soir. L’acte lui donne près de 77 ans, elle en a 73.
 1 SOUR @SFK27@
 1 SOUR @SFK106@
 1 SOUR @SFK99@
@@ -58586,12 +58756,12 @@
 2 SURN GAUDRON
 1 SEX M
 1 BIRT
-2 DATE 6 AUG 1688
+2 DATE 1688
 2 PLAC Falck
 2 SOUR @SFK101@
 2 SOUR @SFK36@
 1 FAMC @F776@
-1 NOTE Il sait écrire et signe « françois Gaudiron ». En 1709, il est le parrain d’Anne Élisabeth Bastong, qui épousera plus tard son frère Jean Henry.
+1 NOTE Baptisé le 6 août 1688. Il sait écrire et signe « françois Gaudiron ». En 1709, il est le parrain d’Anne Élisabeth Bastong, qui épousera plus tard son frère Jean Henry.
 1 SOUR @SFK101@
 1 SOUR @SFK36@
 0 @I960412@ INDI
@@ -58600,7 +58770,7 @@
 2 SURN GAUDRON
 1 SEX M
 1 BIRT
-2 DATE 10 JUL 1690
+2 DATE 1690
 2 PLAC Falck
 2 SOUR @SFK102@
 2 SOUR @SFK55@
@@ -58616,7 +58786,8 @@
 2 SOUR @SFK55@
 2 SOUR @SFK94@
 1 FAMC @F776@
-1 NOTE Son neveu Mathias est appelé « le jeune » pour les distinguer. Mari d’Anne Barbe Ruck, il sait écrire. Il est enterré dans la nouvelle église avec une permission spéciale. L’acte lui donne environ 60 ans, il en a 63.
+1 NOTE Baptisé le 10 juillet 1690. Son neveu Mathias est appelé « le jeune » pour les distinguer. Mari d’Anne Barbe Ruck, il sait écrire. Il est enterré dans la nouvelle église avec une permission spéciale. L’acte lui donne enviro
+2 CONC n 60 ans, il en a 63.
 1 SOUR @SFK102@
 1 SOUR @SFK55@
 1 SOUR @SFK94@
@@ -58626,7 +58797,7 @@
 2 SURN GAUDRON
 1 SEX M
 1 BIRT
-2 DATE 28 MAR 1692
+2 DATE 1692
 2 PLAC Falck
 2 SOUR @SFK103@
 2 SOUR @SFK92@
@@ -58639,7 +58810,7 @@
 2 SOUR @SFK103@
 2 SOUR @SFK92@
 1 FAMC @F776@
-1 NOTE Il porte le prénom de son parrain, Benoît Sackstetter, venu de Bavière.
+1 NOTE Baptisé le 28 mars 1692, il porte le prénom de son parrain, Benoît Sackstetter, venu de Bavière.
 1 SOUR @SFK103@
 1 SOUR @SFK92@
 0 @I960414@ INDI
@@ -58648,7 +58819,7 @@
 2 SURN GAUDRON
 1 SEX F
 1 BIRT
-2 DATE 2 NOV 1708
+2 DATE 1708
 2 PLAC Falck
 2 SOUR @SFK35@
 2 SOUR @SFK67@
@@ -58660,7 +58831,7 @@
 2 SOUR @SFK67@
 2 SOUR @SFK72@
 1 FAMC @F776@
-1 NOTE Femme d’Hubert Schneider. Elle meurt sept jours après sa fille Marie Madeleine, âgée de dix ans, pendant l’hiver meurtrier de 1758.
+1 NOTE Baptisée le 2 novembre 1708. Femme d’Hubert Schneider. Elle meurt sept jours après sa fille Marie Madeleine, âgée de dix ans, pendant l’hiver meurtrier de 1758.
 1 SOUR @SFK35@
 1 SOUR @SFK67@
 1 SOUR @SFK72@
@@ -58670,7 +58841,7 @@
 2 SURN ZIMMER
 1 SEX F
 1 BIRT
-2 DATE 28 MAR 1709
+2 DATE 1709
 2 PLAC Falck
 2 SOUR @SFK35@
 2 SOUR @SFK51@
@@ -58685,7 +58856,8 @@
 2 SOUR @SFK82@
 1 FAMC @F782@
 1 FAMS @F960096@
-1 NOTE Son baptême est le premier acte de Falck qui nomme sa mère, Élisabeth Reinert. Elle épouse Nicolas Jager en 1740, puis de nouveau en secret l’année suivante. L’acte de décès lui donne environ 31 ans, elle en a 33.
+1 NOTE Baptisée le 28 mars 1709. C’est le premier acte de Falck qui nomme sa mère, Élisabeth Reinert. Elle épouse Nicolas Jager en 1740, puis de nouveau en secret l’année suivante. L’acte de décès lui donne environ 31 ans, elle e
+2 CONC n a 33.
 1 SOUR @SFK35@
 1 SOUR @SFK51@
 1 SOUR @SFK53@
@@ -58696,7 +58868,7 @@
 2 SURN ZIMMER
 1 SEX M
 1 BIRT
-2 DATE 19 APR 1711
+2 DATE 1711
 2 PLAC Falck
 2 SOUR @SFK105@
 2 SOUR @SFK60@
@@ -58704,7 +58876,7 @@
 2 SOUR @SFK105@
 2 SOUR @SFK60@
 1 FAMC @F782@
-1 NOTE Jean Gaspard au baptême. Il est présent à la mort de son frère François en 1752.
+1 NOTE Baptisé Jean Gaspard le 19 avril 1711. Il est présent à la mort de son frère François en 1752.
 1 SOUR @SFK105@
 1 SOUR @SFK60@
 0 @I960417@ INDI
@@ -58713,7 +58885,7 @@
 2 SURN ZIMMER
 1 SEX M
 1 BIRT
-2 DATE 1 MAR 1718
+2 DATE 1718
 2 PLAC Falck
 2 SOUR @SFK39@
 2 SOUR @SFK88@
@@ -58723,7 +58895,7 @@
 2 SOUR @SFK88@
 2 SOUR @SFK60@
 1 FAMC @F782@
-1 NOTE Il épouse Catherine Scheiber le 25 novembre 1749. L’acte nomme ses parents, Adam Zimmer et Élisabeth Reinert.
+1 NOTE Baptisé le 1er mars 1718. Il épouse Catherine Scheiber le 25 novembre 1749. L’acte nomme ses parents, Adam Zimmer et Élisabeth Reinert.
 1 SOUR @SFK39@
 1 SOUR @SFK88@
 1 SOUR @SFK60@
@@ -58758,7 +58930,7 @@
 2 SURN SACKSTETTER
 1 SEX M
 1 BIRT
-2 DATE 14 OCT 1688
+2 DATE 1688
 2 PLAC Falck
 2 SOUR @SFK75@
 2 SOUR @SFK106@
@@ -58778,7 +58950,7 @@
 2 SOUR @SFK98@
 1 FAMC @F1549@
 1 FAMS @F960097@
-1 NOTE Il porte le prénom de son oncle et parrain. Il meurt vers sept heures du soir. Son fils Jean, charpentier comme lui, signe l’acte.
+1 NOTE Baptisé le 14 octobre 1688, il porte le prénom de son oncle et parrain. Il meurt vers sept heures du soir. Son fils Jean, charpentier comme lui, signe l’acte.
 1 SOUR @SFK75@
 1 SOUR @SFK106@
 1 SOUR @SFK38@
@@ -58789,7 +58961,7 @@
 2 SURN SACKSTETTER
 1 SEX M
 1 BIRT
-2 DATE 25 MAR 1716
+2 DATE 1716
 2 PLAC Falck
 2 SOUR @SFK38@
 2 SOUR @SFK63@
@@ -58799,7 +58971,7 @@
 2 SOUR @SFK63@
 2 SOUR @SFK89@
 1 FAMC @F960097@
-1 NOTE Filleul de Catherine Sackstetter, la sœur de son père. En 1753, il assiste à l’enterrement de cette tante et signe l’acte. Ces deux actes prouvent que Catherine est la fille de Jacob.
+1 NOTE Baptisé le 25 mars 1716. Filleul de Catherine Sackstetter, la sœur de son père. En 1753, il assiste à l’enterrement de cette tante et signe l’acte. Ces deux actes prouvent que Catherine est la fille de Jacob.
 1 SOUR @SFK38@
 1 SOUR @SFK63@
 1 SOUR @SFK89@
@@ -58823,7 +58995,7 @@
 2 SURN SACKSTETTER
 1 SEX M
 1 BIRT
-2 DATE 25 MAR 1683
+2 DATE 1683
 2 PLAC Falck
 2 SOUR @SFK75@
 2 SOUR @SFK106@
@@ -58835,7 +59007,7 @@
 2 SOUR @SFK45@
 1 FAMC @F1549@
 1 FAMS @F960098@
-1 NOTE Il épouse Marie Bastong à la Toussaint 1710. En février 1727, elle est déjà remariée avec Georges Grotz.
+1 NOTE Baptisé le 25 mars 1683. Il épouse Marie Bastong à la Toussaint 1710. En février 1727, elle est déjà remariée avec Georges Grotz.
 1 SOUR @SFK75@
 1 SOUR @SFK106@
 1 SOUR @SFK45@
@@ -58864,7 +59036,7 @@
 2 SURN ZIMMER
 1 SEX F
 1 BIRT
-2 DATE 5 AUG 1692
+2 DATE 1692
 2 PLAC Falck
 2 SOUR @SFK104@
 2 SOUR @SFK97@
@@ -58874,7 +59046,7 @@
 2 SOUR @SFK104@
 2 SOUR @SFK97@
 1 FAMC @F1564@
-1 NOTE Veuve de Claude Schmitt, charretier et maréchal-ferrant. Elle est la dernière des dix-sept morts de l’hiver 1758.
+1 NOTE Baptisée le 5 août 1692. Veuve de Claude Schmitt, charretier et maréchal-ferrant. Elle est la dernière des dix-sept morts de l’hiver 1758.
 1 SOUR @SFK104@
 1 SOUR @SFK97@
 0 @I960426@ INDI
@@ -58883,12 +59055,12 @@
 2 SURN ZIMMER
 1 SEX F
 1 BIRT
-2 DATE 31 JAN 1698
+2 DATE 1698
 2 PLAC Falck
 2 SOUR @SFK75@
 2 SOUR @SFK46@
 1 FAMC @F1564@
-1 NOTE Elle épouse Pierre Aur, de Dalem, le 11 février 1721. L’acte nomme ses parents, Georges Zimmer et Anne Catherine Brem.
+1 NOTE Baptisée le 31 janvier 1698. Elle épouse Pierre Aur, de Dalem, le 11 février 1721. L’acte nomme ses parents, Georges Zimmer et Anne Catherine Brem.
 1 SOUR @SFK75@
 1 SOUR @SFK46@
 0 @I960427@ INDI
@@ -59110,7 +59282,7 @@
 2 SURN SACKSTETTER
 1 SEX F
 1 BIRT
-2 DATE 22 FEB 1737
+2 DATE 1737
 2 PLAC Falck
 2 SOUR @STE31@
 2 SOUR @SFK113@
@@ -75471,11 +75643,16 @@
 1 SOUR @SFK123@
 1 SOUR @SFK124@
 0 @I960473@ INDI
-1 NAME Georg
+1 NAME Georg /PREÜHERR/
 2 GIVN Georg
+2 SURN PREÜHERR
 1 SEX M
+1 OCCU Cordonnier
+2 SOUR @SFK146@
+2 SOUR @SFK145@
+2 SOUR @SFK147@
 1 FAMS @F960473@
-1 NOTE Georgius dans le registre de Neuhausen. Marié à Eva le 24 juillet 1667. Son père Michael est décédé. La graphie de son nom de famille reste à vérifier.
+1 NOTE Cordonnier, comme son père Michael, déjà mort. Il épouse Eva à Neuhausen le 24 juillet 1667. Le nom se lit Preüherr dans les deux registres. Sa famille vit dans le district de Hengersberg, sans doute à Lalling.
 1 SOUR @SFK146@
 1 SOUR @SFK145@
 1 SOUR @SFK147@
@@ -76394,10 +76571,19 @@
 2 GIVN Suzanne
 2 SURN LEIDINGER
 1 SEX F
+1 BIRT
+2 DATE 1720
+2 PLAC Téterchen
+2 SOUR @STE46@
+2 SOUR @SAMW185@
+2 SOUR @SAMW186@
+2 SOUR @SAMW187@
+2 SOUR @SAMW188@
 1 FAMC @F768@
-2 STAT challenged
 1 FAMS @F969413@
-1 NOTE Mère de Simon Bettinger, baptisé en novembre 1741. Annie Korzen donne le 22 février 1720 pour sa naissance. La filiation repose sur cet arbre et sur la présence de Simon Leidinger comme parrain.
+1 NOTE Baptisée à Téterchen le 21 février 1720, fille de Pierre et d’Élisabeth Crauser. Son parrain est Jean Girlinger, sa marraine Suzanne Crauser. Elle est très probablement la mère de Simon Bettinger, baptisé en novembre 1741, don
+2 CONC t Simon Leidinger est le parrain.
+1 SOUR @STE46@
 1 SOUR @SAMW185@
 1 SOUR @SAMW186@
 1 SOUR @SAMW187@
@@ -80266,6 +80452,650 @@
 2 STAT challenged
 1 NOTE Elle porte les prénoms de sa mère présumée, Anne Barbe Eblinger. Les années viennent de la même fiche.
 1 SOUR @SHEL15@
+0 @I960480@ INDI
+1 NAME Pierre /BERVILLER/
+2 GIVN Pierre
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1718
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR20@
+2 SOUR @SHAR32@
+1 FAMC @F779@
+1 NOTE Baptisé le 20 novembre 1718. Son parrain est Pierre Meyer, très probablement le frère de sa mère. En juillet 1737, il est parrain à son tour.
+1 SOUR @SHAR20@
+1 SOUR @SHAR32@
+0 @I960481@ INDI
+1 NAME Catherine /BERVILLER/
+2 GIVN Catherine
+2 SURN BERVILLER
+1 SEX F
+1 BIRT
+2 DATE 1723
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR21@
+1 FAMC @F779@
+1 NOTE Baptisée le 2 juin 1723. Son parrain, Mathias Ritter, et sa marraine, Catherine Schmitt, viennent de Téterchen.
+1 SOUR @SHAR21@
+0 @I960482@ INDI
+1 NAME Jacques /BERVILLER/
+2 GIVN Jacques
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1725
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR22@
+1 FAMC @F779@
+1 NOTE Baptisé le 24 octobre 1725. Une tache couvre le mois, qui reste probable. Son parrain est Jacob Schütz, le mari de Catherine Meyer.
+1 SOUR @SHAR22@
+0 @I960483@ INDI
+1 NAME Anne Marie Madeleine /BERVILLER/
+2 GIVN Anne Marie Madeleine
+2 SURN BERVILLER
+1 SEX F
+1 BIRT
+2 DATE 1728
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR23@
+1 FAMC @F779@
+1 NOTE Baptisée le 21 mars 1728. Son parrain est Mathias Meyer.
+1 SOUR @SHAR23@
+0 @I960484@ INDI
+1 NAME Henri /BERVILLER/
+2 GIVN Henri
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1730
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR24@
+2 SOUR @SHAR31@
+1 FAMC @F779@
+1 NOTE Baptisé le 8 septembre 1730. En juin 1765, il est parrain à Hargarten et il signe.
+1 SOUR @SHAR24@
+1 SOUR @SHAR31@
+0 @I960485@ INDI
+1 NAME Enfant sans prénom /BERVILLER/
+2 GIVN Enfant sans prénom
+2 SURN BERVILLER
+1 SEX F
+1 BIRT
+2 DATE 15 FEB 1734
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR25@
+1 FAMC @F779@
+1 NOTE Née et baptisée le même jour. Le curé oublie d’écrire son prénom, comme en 1721 pour une autre fille du couple.
+1 SOUR @SHAR25@
+0 @I960486@ INDI
+1 NAME Jean /BERVILLER/
+2 GIVN Jean
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 5 JUN 1736
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR26@
+1 FAMC @F779@
+1 NOTE Né et baptisé le même jour.
+1 SOUR @SHAR26@
+0 @I960487@ INDI
+1 NAME Jean Léopold /BERVILLER/
+2 GIVN Jean Léopold
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1 JUL 1738
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR14@
+2 SOUR @SHAR12@
+1 FAMC @F779@
+1 NOTE Baptisé le lendemain de sa naissance. Son père est alors maire du village. Son parrain est le frère du curé de Dalem, sa marraine la sœur du curé de Hargarten. Avec Anne Madeleine Cognard, il a un fils, Paquin, né le 7 novembre 17
+2 CONC 65. Il signe « leopold berwiller ».
+1 SOUR @SHAR14@
+1 SOUR @SHAR12@
+0 @I960488@ INDI
+1 NAME Barbe /BERVILLER/
+2 GIVN Barbe
+2 SURN BERVILLER
+1 SEX F
+1 BIRT
+2 DATE 1694
+2 PLAC Téterchen
+2 SOUR @STE39@
+2 SOUR @STE42@
+1 FAMC @F1558@
+1 NOTE Baptisée le 24 mai 1694. Elle épouse Christophe Adam à Téterchen le 19 mai 1722. Son père trace sa marque au bas de l’acte.
+1 SOUR @STE39@
+1 SOUR @STE42@
+0 @I960489@ INDI
+1 NAME Marguerite /BERVILLER/
+2 GIVN Marguerite
+2 SURN BERVILLER
+1 SEX F
+1 BIRT
+2 DATE 1696
+2 PLAC Téterchen
+2 SOUR @STE40@
+2 SOUR @STE42@
+1 FAMC @F1558@
+1 NOTE Baptisée à la fin de mars 1696. Elle épouse Jacques Becker à Téterchen en février 1724.
+1 SOUR @STE40@
+1 SOUR @STE42@
+0 @I960490@ INDI
+1 NAME Barbe /BOUGION/
+2 GIVN Barbe
+2 SURN BOUGION
+1 SEX F
+1 DEAT
+2 DATE AFT 31 MAR 1748
+2 SOUR @STE57@
+2 SOUR @STE43@
+2 SOUR @STE45@
+1 FAMS @F960104@
+1 NOTE Seconde femme de Jean Berviller. Les curés écrivent aussi Bucher et Boujenon. En mars 1748, elle témoigne pour son fils Nicolas et trace une croix.
+1 SOUR @STE57@
+1 SOUR @STE43@
+1 SOUR @STE45@
+0 @I960491@ INDI
+1 NAME Jean Christophe /BERVILLER/
+2 GIVN Jean Christophe
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1706
+2 PLAC Téterchen
+2 SOUR @STE57@
+1 FAMC @F960104@
+1 NOTE Baptisé le 18 avril 1706.
+1 SOUR @STE57@
+0 @I960492@ INDI
+1 NAME Nicolas /BERVILLER/
+2 GIVN Nicolas
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1708
+2 PLAC Téterchen
+2 SOUR @STE58@
+1 FAMC @F960104@
+1 NOTE Baptisé le 18 mars 1708.
+1 SOUR @STE58@
+0 @I960493@ INDI
+1 NAME Marie /BERVILLER/
+2 GIVN Marie
+2 SURN BERVILLER
+1 SEX F
+1 BIRT
+2 DATE 1712
+2 PLAC Téterchen
+2 SOUR @STE55@
+1 FAMC @F960104@
+1 NOTE Baptisée le 6 décembre 1712.
+1 SOUR @STE55@
+0 @I960494@ INDI
+1 NAME Anne Catherine /BERVILLER/
+2 GIVN Anne Catherine
+2 SURN BERVILLER
+1 SEX F
+1 BIRT
+2 DATE 1714
+2 PLAC Téterchen
+2 SOUR @STE59@
+1 FAMC @F960104@
+1 NOTE Baptisée le 22 mai 1714. Son parrain, Nicolas Liff, et sa marraine, Anne Catherine Liff, portent le nom de la première femme de son père.
+1 SOUR @STE59@
+0 @I960495@ INDI
+1 NAME Jeannette /BERVILLER/
+2 GIVN Jeannette
+2 SURN BERVILLER
+1 SEX F
+1 BIRT
+2 DATE 1719
+2 PLAC Téterchen
+2 SOUR @STE60@
+1 FAMC @F960104@
+1 NOTE Baptisée le 30 novembre 1719.
+1 SOUR @STE60@
+0 @I960496@ INDI
+1 NAME Joseph /BERVILLER/
+2 GIVN Joseph
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1721
+2 PLAC Téterchen
+2 SOUR @STE61@
+1 FAMC @F960104@
+1 NOTE Baptisé le 12 mars 1721.
+1 SOUR @STE61@
+0 @I960497@ INDI
+1 NAME Jean Nicolas /BERVILLER/
+2 GIVN Jean Nicolas
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1723
+2 PLAC Téterchen
+2 SOUR @STE43@
+2 SOUR @STE44@
+2 SOUR @STE45@
+1 OCCU Tailleur d’habits et soldat
+2 SOUR @STE43@
+2 SOUR @STE44@
+2 SOUR @STE45@
+1 FAMC @F960104@
+1 NOTE Baptisé le 10 mars 1723. Le curé écrit « antohny meyer » pour son père. En mars 1748, Nicolas est soldat au « Regiment de Lamarque ». Il demande son acte de baptême, mais le nouveau curé ne le trouve pas. Son parrain, sa mèr
+2 CONC e et deux échevins d’église viennent alors témoigner.
+1 SOUR @STE43@
+1 SOUR @STE44@
+1 SOUR @STE45@
+0 @I960498@ INDI
+1 NAME Jean Pierre /BERVILLER/
+2 GIVN Jean Pierre
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1657
+2 PLAC Brettnach
+2 SOUR @SVAU5@
+2 SOUR @SVAU1@
+2 SOUR @SVAU2@
+2 SOUR @SVAU6@
+1 DEAT
+2 DATE 18 JUL 1739
+2 PLAC Brettnach
+2 SOUR @SVAU5@
+2 SOUR @SVAU1@
+2 SOUR @SVAU2@
+2 SOUR @SVAU6@
+1 FAMC @F3116@
+1 NOTE Très probablement l’enfant baptisé en mars 1657, sans nom de famille dans le registre recopié. En 1698 et en 1699, il trace une croix au bas des actes de décès de ses parents. À sa mort, le curé le dit presque octogénaire.
+1 SOUR @SVAU5@
+1 SOUR @SVAU1@
+1 SOUR @SVAU2@
+1 SOUR @SVAU6@
+0 @I960499@ INDI
+1 NAME Jacques /BERVILLER/
+2 GIVN Jacques
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1667
+2 PLAC Brettnach
+2 SOUR @SVAU4@
+2 SOUR @STE38@
+1 FAMC @F3116@
+1 NOTE Baptisé le 26 juillet 1667. C’est très probablement le parrain de son neveu Jacques en 1689, « de Bretnach ».
+1 SOUR @SVAU4@
+1 SOUR @STE38@
+0 @I960500@ INDI
+1 NAME Matthieu /BERVILLER/
+2 GIVN Matthieu
+2 SURN BERVILLER
+1 SEX M
+1 BIRT
+2 DATE 1668
+2 PLAC Brettnach
+2 SOUR @SVAU4@
+1 FAMC @F3116@
+2 STAT challenged
+1 NOTE Baptisé le 6 septembre 1668. Le curé nomme ses parents « Nicolaij altmeyer » et Anna Catharina. C’est sans doute le même couple.
+1 SOUR @SVAU4@
+0 @I960501@ INDI
+1 NAME Claude /BERVILLER/
+2 GIVN Claude
+2 SURN BERVILLER
+1 SEX M
+1 DEAT
+2 DATE 9 MAR 1720
+2 PLAC Brettnach
+2 SOUR @SVAU1@
+2 SOUR @SVAU7@
+1 FAMC @F3116@
+2 STAT challenged
+1 NOTE Il trace sa marque au bas de l’acte de décès de Nicolas en 1698, à côté des deux fils. L’acte ne dit pas clairement s’il en est un aussi.
+1 SOUR @SVAU1@
+1 SOUR @SVAU7@
+0 @I960502@ INDI
+1 NAME Philippe /BORR/
+2 GIVN Philippe
+2 SURN BORR
+1 SEX M
+1 BIRT
+2 DATE 1701
+2 PLAC Téterchen
+2 SOUR @STE50@
+1 FAMC @F778@
+1 NOTE Baptisé en 1701, entre le 24 mars et le 17 juillet.
+1 SOUR @STE50@
+0 @I960503@ INDI
+1 NAME Jean /BORR/
+2 GIVN Jean
+2 SURN BORR
+1 SEX M
+1 BIRT
+2 DATE 1702
+2 PLAC Téterchen
+2 SOUR @STE51@
+1 FAMC @F778@
+1 NOTE Baptisé le 28 juin 1702. Son parrain, Jean Muller, vient de Boulay.
+1 SOUR @STE51@
+0 @I960504@ INDI
+1 NAME Pierre /BORR/
+2 GIVN Pierre
+2 SURN BORR
+1 SEX M
+1 BIRT
+2 DATE 1704
+2 PLAC Téterchen
+2 SOUR @STE52@
+1 FAMC @F778@
+1 NOTE Baptisé le 3 juin 1704. Il est probablement mort enfant, car un autre Pierre est baptisé en 1715.
+1 SOUR @STE52@
+0 @I960505@ INDI
+1 NAME Jacques /BORR/
+2 GIVN Jacques
+2 SURN BORR
+1 SEX M
+1 BIRT
+2 DATE 1706
+2 PLAC Téterchen
+2 SOUR @SHAR27@
+2 SOUR @STE53@
+2 SOUR @STE47@
+2 SOUR @SHAR14@
+1 OCCU Laboureur
+2 SOUR @SHAR27@
+2 SOUR @STE53@
+2 SOUR @STE47@
+2 SOUR @SHAR14@
+1 FAMC @F778@
+1 FAMS @F960108@
+1 NOTE Il épouse Anne Marie Sackstetter à Hargarten le 23 juillet 1736. L’acte nomme ses parents. Son baptême est probablement celui du 7 septembre 1706 : la mère est Anne Theobald, mais le curé écrit « Nicolao muller » pour le père.
+1 SOUR @SHAR27@
+1 SOUR @STE53@
+1 SOUR @STE47@
+1 SOUR @SHAR14@
+0 @I960506@ INDI
+1 NAME Suzanne /BORR/
+2 GIVN Suzanne
+2 SURN BORR
+1 SEX F
+1 BIRT
+2 DATE 1708
+2 PLAC Téterchen
+2 SOUR @STE54@
+1 FAMC @F778@
+1 NOTE Baptisée le 28 octobre 1708.
+1 SOUR @STE54@
+0 @I960507@ INDI
+1 NAME Anne Françoise /BORR/
+2 GIVN Anne Françoise
+2 SURN BORR
+1 SEX F
+1 BIRT
+2 DATE 1712
+2 PLAC Téterchen
+2 SOUR @STE55@
+1 FAMC @F778@
+1 NOTE Baptisée le 12 juin 1712. Son parrain, Christophe Theobald, vient de Berviller.
+1 SOUR @STE55@
+0 @I960508@ INDI
+1 NAME David /LAUTERHAUSER/
+2 GIVN David
+2 SURN LAUTERHAUSER
+1 SEX M
+1 DEAT
+2 DATE ABT 1699
+2 PLAC Téterchen
+2 SOUR @STE41@
+2 SOUR @STE40@
+2 SOUR @STE49@
+1 FAMS @F960105@
+1 NOTE Premier mari d’Anne Theobald. Il est enterré à Téterchen en 1698 ou 1699.
+1 SOUR @STE41@
+1 SOUR @STE40@
+1 SOUR @STE49@
+0 @I960509@ INDI
+1 NAME Barbe /LAUTERHAUSER/
+2 GIVN Barbe
+2 SURN LAUTERHAUSER
+1 SEX F
+1 BIRT
+2 DATE 1696
+2 PLAC Téterchen
+2 SOUR @STE40@
+2 SOUR @STE49@
+1 FAMC @F960105@
+1 NOTE Baptisée le 10 avril 1696. Elle épouse Antoine Meyer à Téterchen le 12 novembre 1720 et signe son nom.
+1 SOUR @STE40@
+1 SOUR @STE49@
+0 @I960510@ INDI
+1 NAME Élisabeth /LAUTERHAUSER/
+2 GIVN Élisabeth
+2 SURN LAUTERHAUSER
+1 SEX F
+1 BIRT
+2 DATE 1698
+2 PLAC Téterchen
+2 SOUR @STE56@
+1 FAMC @F960105@
+1 NOTE Baptisée le 7 juin 1698.
+1 SOUR @STE56@
+0 @I960511@ INDI
+1 NAME Christian /MEYER/
+2 GIVN Christian
+2 SURN MEYER
+1 SEX M
+1 BIRT
+2 DATE 1692
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR18@
+2 SOUR @STE48@
+1 FAMC @F1559@
+1 NOTE Baptisé le 19 janvier 1692. Il épouse Suzanne Meyer à Téterchen le 9 novembre 1717. L’acte nomme ses parents, déjà morts, et son oncle Christian Schmitt.
+1 SOUR @SHAR18@
+1 SOUR @STE48@
+0 @I960512@ INDI
+1 NAME Pierre /MEYER/
+2 GIVN Pierre
+2 SURN MEYER
+1 SEX M
+1 BIRT
+2 DATE 1696
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR19@
+2 SOUR @SHAR20@
+2 SOUR @SHAR14@
+1 OCCU Échevin d’église
+2 SOUR @SHAR19@
+2 SOUR @SHAR20@
+2 SOUR @SHAR14@
+1 FAMC @F1559@
+1 NOTE Baptisé le 25 mai 1696. En 1718, il est le parrain de Pierre Berviller et signe « Petter Meijer ». Sa femme s’appelle Jeanne Gille.
+1 SOUR @SHAR19@
+1 SOUR @SHAR20@
+1 SOUR @SHAR14@
+0 @I960513@ INDI
+1 NAME Christian /SCHMITT/
+2 GIVN Christian
+2 SURN SCHMITT
+1 SEX M
+1 FAMC @F3119@
+1 NOTE Frère d’Élisabeth Schmitt. Il épouse Anne Barbe Robert le 19 janvier 1693. Il est le premier témoin du mariage d’Élisabeth Meyer en juin 1717, puis de celui de Christian Meyer en novembre, où le curé le dit oncle.
+1 SOUR @SHAR15@
+1 SOUR @SHAR10@
+1 SOUR @STE48@
+0 @I960514@ INDI
+1 NAME Pierre /SCHMITT/
+2 GIVN Pierre
+2 SURN SCHMITT
+1 SEX M
+1 FAMC @F3119@
+1 NOTE Il épouse Suzanne Bernard le 7 octobre 1690. Il est très probablement le parrain de Pierre Meyer en 1696.
+1 SOUR @SHAR15@
+1 SOUR @SHAR19@
+0 @I960515@ INDI
+1 NAME Susanne /JAGER/
+2 GIVN Susanne
+2 SURN JAGER
+1 SEX F
+1 FAMS @F960106@
+1 NOTE De Guerting. Seconde femme de Nicolas Meyer.
+1 SOUR @SHAR15@
+0 @I960516@ INDI
+1 NAME Anne /SACKSTETTER/
+2 GIVN Anne
+2 SURN SACKSTETTER
+1 SEX F
+1 BIRT
+2 DATE 1677
+2 PLAC Falck
+2 SOUR @SFK151@
+2 SOUR @SFK154@
+1 FAMC @F1542@
+1 NOTE Baptisée le 28 janvier 1677. Elle épouse Henri Schlitter, de Ham, vers la Chandeleur de 1696.
+1 SOUR @SFK151@
+1 SOUR @SFK154@
+0 @I960517@ INDI
+1 NAME Jean Jacques /SACKSTETTER/
+2 GIVN Jean Jacques
+2 SURN SACKSTETTER
+1 SEX M
+1 BIRT
+2 DATE 1679
+2 PLAC Falck
+2 SOUR @SFK150@
+2 SOUR @SHAR28@
+2 SOUR @SHAR29@
+1 DEAT
+2 DATE 31 JAN 1722
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SFK150@
+2 SOUR @SHAR28@
+2 SOUR @SHAR29@
+1 FAMC @F1542@
+1 FAMS @F960107@
+1 NOTE Baptisé le 8 octobre 1679. Il vit à Hargarten avec Susanne Arl. Il y meurt à 42 ans.
+1 SOUR @SFK150@
+1 SOUR @SHAR28@
+1 SOUR @SHAR29@
+0 @I960518@ INDI
+1 NAME Mathias /SACKSTETTER/
+2 GIVN Mathias
+2 SURN SACKSTETTER
+1 SEX M
+1 BIRT
+2 DATE 1686
+2 PLAC Falck
+2 SOUR @SFK151@
+2 SOUR @SHAR29@
+1 FAMC @F1542@
+1 NOTE Baptisé le 7 novembre 1686. En 1731, il est témoin au mariage de sa nièce Élisabeth à Hargarten. Sa marque est une croix dans un cercle.
+1 SOUR @SFK151@
+1 SOUR @SHAR29@
+0 @I960519@ INDI
+1 NAME Jean Gaspard /SACKSTETTER/
+2 GIVN Jean Gaspard
+2 SURN SACKSTETTER
+1 SEX M
+1 BIRT
+2 DATE 1690
+2 PLAC Falck
+2 SOUR @SFK102@
+2 SOUR @SFK115@
+1 DEAT
+2 DATE BEF 5 JUN 1755
+2 SOUR @SFK102@
+2 SOUR @SFK115@
+1 FAMC @F1542@
+1 NOTE Baptisé le 17 avril 1690. Il est le mari de Lucie Brandt, morte veuve en 1755.
+1 SOUR @SFK102@
+1 SOUR @SFK115@
+0 @I960520@ INDI
+1 NAME Nicolas /SACKSTETTER/
+2 GIVN Nicolas
+2 SURN SACKSTETTER
+1 SEX M
+1 BIRT
+2 DATE 1695
+2 PLAC Falck
+2 SOUR @SFK152@
+1 FAMC @F1542@
+1 NOTE Baptisé le 3 avril 1695.
+1 SOUR @SFK152@
+0 @I960521@ INDI
+1 NAME Bernard /SACKSTETTER/
+2 GIVN Bernard
+2 SURN SACKSTETTER
+1 SEX M
+1 BIRT
+2 DATE 1697
+2 PLAC Falck
+2 SOUR @SFK153@
+1 FAMC @F1542@
+1 NOTE Baptisé le 6 décembre 1697.
+1 SOUR @SFK153@
+0 @I960522@ INDI
+1 NAME Élisabeth /SACKSTETTER/
+2 GIVN Élisabeth
+2 SURN SACKSTETTER
+1 SEX F
+1 FAMC @F1542@
+1 NOTE Baptisée à Falck un 29 septembre, dans les années 1680. Le dernier chiffre de l’année est illisible.
+1 SOUR @SFK151@
+0 @I960523@ INDI
+1 NAME Susanne /ARL/
+2 GIVN Susanne
+2 SURN ARL
+1 SEX F
+1 FAMS @F960107@
+1 NOTE Femme de Jean Jacques Sackstetter. Ils vivent à Hargarten.
+1 SOUR @SHAR29@
+1 SOUR @SHAR27@
+0 @I960524@ INDI
+1 NAME Élisabeth /SACKSTETTER/
+2 GIVN Élisabeth
+2 SURN SACKSTETTER
+1 SEX F
+1 BIRT
+2 DATE 1710
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR33@
+2 SOUR @SHAR29@
+1 FAMC @F960107@
+1 NOTE Baptisée le 2 octobre 1710. Elle épouse Michel Haas le 30 octobre 1731. Ses oncles Mathias et François assistent au mariage.
+1 SOUR @SHAR33@
+1 SOUR @SHAR29@
+0 @I960525@ INDI
+1 NAME Anne Marie /SACKSTETTER/
+2 GIVN Anne Marie
+2 SURN SACKSTETTER
+1 SEX F
+1 BIRT
+2 DATE 1718
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR20@
+2 SOUR @SHAR27@
+2 SOUR @SHAR14@
+1 FAMC @F960107@
+1 FAMS @F960108@
+1 NOTE Baptisée le 13 février 1718. Elle épouse Jacques Borr le 23 juillet 1736.
+1 SOUR @SHAR20@
+1 SOUR @SHAR27@
+1 SOUR @SHAR14@
+0 @I960526@ INDI
+1 NAME Joannes /PAMER/
+2 GIVN Joannes
+2 SURN PAMER
+1 SEX M
+1 OCCU Paysan
+2 SOUR @SFK149@
+1 FAMS @F960109@
+1 NOTE Troisième mari d’Ursula Stich. Il est veuf et vit à Aichen, dans la paroisse de Waltendorf.
+1 SOUR @SFK149@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -90023,7 +90853,7 @@
 1 HUSB @I960448@
 1 WIFE @I960456@
 1 MARR
-2 DATE FEB 1669
+2 DATE 14 FEB 1669
 2 PLAC Mariaposching, Bavière, Allemagne
 2 SOUR @SFK144@
 1 SOUR @SFK144@
@@ -90967,6 +91797,72 @@
 2 SOUR @SHEL15@
 2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
 1 SOUR @SHEL15@
+0 @F960104@ FAM
+1 HUSB @I3116@
+1 WIFE @I960490@
+1 CHIL @I960491@
+1 CHIL @I960492@
+1 CHIL @I960493@
+1 CHIL @I960494@
+1 CHIL @I960495@
+1 CHIL @I960496@
+1 CHIL @I960497@
+1 MARR
+2 DATE BEF 18 APR 1706
+2 SOUR @STE57@
+2 SOUR @STE43@
+2 SOUR @STE45@
+1 SOUR @STE57@
+1 SOUR @STE43@
+1 SOUR @STE45@
+0 @F960105@ FAM
+1 HUSB @I960508@
+1 WIFE @I1557@
+1 CHIL @I960509@
+1 CHIL @I960510@
+1 MARR
+2 DATE BEF 10 APR 1696
+2 SOUR @STE40@
+2 SOUR @STE41@
+2 SOUR @STE49@
+1 SOUR @STE40@
+1 SOUR @STE41@
+1 SOUR @STE49@
+0 @F960106@ FAM
+1 HUSB @I3118@
+1 WIFE @I960515@
+1 MARR
+2 DATE 14 SEP 1697
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR15@
+1 SOUR @SHAR15@
+0 @F960107@ FAM
+1 HUSB @I960517@
+1 WIFE @I960523@
+1 CHIL @I960524@
+1 CHIL @I960525@
+1 MARR
+2 DATE BEF 1710
+2 SOUR @SHAR33@
+2 SOUR @SHAR29@
+1 SOUR @SHAR33@
+1 SOUR @SHAR29@
+0 @F960108@ FAM
+1 HUSB @I960505@
+1 WIFE @I960525@
+1 MARR
+2 DATE 23 JUL 1736
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR27@
+1 SOUR @SHAR27@
+0 @F960109@ FAM
+1 HUSB @I960526@
+1 WIFE @I12337@
+1 MARR
+2 DATE 18 FEB 1635
+2 PLAC Mariaposching, Bavière, Allemagne
+2 SOUR @SFK149@
+1 SOUR @SFK149@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -95749,6 +96645,7 @@
 1 SOUR @SFK18@
 1 SOUR @SFKG5@
 1 SOUR @SFKG2@
+1 SOUR @SHAR27@
 1 SOUR @SFKG6@
 1 SOUR @SHAR9@
 1 SOUR @SHARG1@
@@ -97313,6 +98210,12 @@
 0 @F778@ FAM
 1 HUSB @I1556@
 1 WIFE @I1557@
+1 CHIL @I960502@
+1 CHIL @I960503@
+1 CHIL @I960504@
+1 CHIL @I960505@
+1 CHIL @I960506@
+1 CHIL @I960507@
 1 CHIL @I778@
 1 MARR
 2 DATE ABT 1700
@@ -97323,15 +98226,34 @@
 1 SOUR @SHAR2@
 1 SOUR @SFKG9@
 1 SOUR @SFKG5@
+1 SOUR @STE47@
+1 SOUR @STE50@
+1 SOUR @STE51@
+1 SOUR @STE52@
+1 SOUR @STE53@
+1 SOUR @STE54@
+1 SOUR @STE55@
 1 SOUR @SFKG10@
+1 SOUR @STE41@
+1 SOUR @STE40@
+1 SOUR @STE56@
+1 SOUR @STE49@
 0 @F779@ FAM
 1 HUSB @I1558@
 1 WIFE @I1559@
+1 CHIL @I960480@
+1 CHIL @I960481@
+1 CHIL @I960482@
+1 CHIL @I960483@
+1 CHIL @I960484@
+1 CHIL @I960485@
+1 CHIL @I960486@
+1 CHIL @I960487@
 1 CHIL @I779@
 1 MARR
 2 DATE 1 JUN 1717
-2 SOUR @SFKG11@
-2 SOUR @SFKG12@
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR10@
 1 SOUR @SHAR1@
 1 SOUR @SHAR2@
 1 SOUR @SHAR4@
@@ -97340,7 +98262,18 @@
 1 SOUR @SFKG11@
 1 SOUR @SFKG6@
 1 SOUR @SHAR9@
+1 SOUR @STE38@
+1 SOUR @SHAR10@
+1 SOUR @SHAR13@
+1 SOUR @SHAR14@
+1 SOUR @SHAR12@
+1 SOUR @STE43@
+1 SOUR @STE45@
 1 SOUR @SFKG12@
+1 SOUR @SHAR11@
+1 SOUR @STE48@
+1 SOUR @SHAR15@
+1 SOUR @SHAR20@
 0 @F782@ FAM
 1 HUSB @I1564@
 1 WIFE @I1565@
@@ -98670,6 +99603,13 @@
 0 @F1542@ FAM
 1 HUSB @I3084@
 1 WIFE @I3085@
+1 CHIL @I960516@
+1 CHIL @I960517@
+1 CHIL @I960518@
+1 CHIL @I960519@
+1 CHIL @I960520@
+1 CHIL @I960521@
+1 CHIL @I960522@
 1 CHIL @I1542@
 1 MARR
 2 DATE MAY 1676
@@ -98727,6 +99667,7 @@
 1 SOUR @SFK121@
 1 SOUR @SFK125@
 1 SOUR @SFK126@
+1 SOUR @SHAR28@
 1 SOUR @SFK32@
 1 SOUR @SFK41@
 0 @F1552@ FAM
@@ -98760,9 +99701,38 @@
 0 @F1558@ FAM
 1 HUSB @I3116@
 1 WIFE @I3117@
+1 CHIL @I960488@
+1 CHIL @I960489@
 1 CHIL @I1558@
 1 SOUR @SFKG16@
 1 SOUR @SFKG11@
+1 SOUR @STE38@
+1 SOUR @STE39@
+1 SOUR @STE40@
+1 SOUR @STE42@
+1 SOUR @STE43@
+1 SOUR @STE44@
+1 SOUR @STE45@
+1 SOUR @SVAU1@
+1 SOUR @SVAU2@
+1 SOUR @SVAU3@
+1 SOUR @STE41@
+0 @F1559@ FAM
+1 HUSB @I3118@
+1 WIFE @I3119@
+1 CHIL @I960511@
+1 CHIL @I960512@
+1 CHIL @I1559@
+1 MARR
+2 DATE 2 FEB 1691
+2 PLAC Hargarten-aux-Mines
+2 SOUR @SHAR15@
+1 SOUR @SHAR15@
+1 SOUR @SHAR16@
+1 SOUR @STE48@
+1 SOUR @SHAR18@
+1 SOUR @SHAR19@
+1 SOUR @SHAR17@
 0 @F1564@ FAM
 1 HUSB @I3128@
 1 WIFE @I3129@
@@ -99737,10 +100707,24 @@
 0 @F3116@ FAM
 1 HUSB @I6232@
 1 WIFE @I6233@
+1 CHIL @I960498@
+1 CHIL @I960499@
+1 CHIL @I960500@
+1 CHIL @I960501@
 1 CHIL @I3116@
 1 SOUR @SFKG18@
 1 SOUR @SFKG16@
+1 SOUR @SVAU1@
+1 SOUR @SVAU4@
+1 SOUR @SVAU5@
 1 SOUR @SFKG19@
+1 SOUR @SVAU2@
+0 @F3119@ FAM
+1 HUSB @I6238@
+1 CHIL @I960513@
+1 CHIL @I960514@
+1 CHIL @I3119@
+1 SOUR @SHAR15@
 0 @F3129@ FAM
 1 HUSB @I6258@
 1 WIFE @I6259@
@@ -100211,6 +101195,7 @@
 1 SOUR @SFK132@
 1 SOUR @SFK136@
 1 SOUR @SFK130@
+1 SOUR @SFK149@
 0 @F6169@ FAM
 1 HUSB @I12338@
 1 WIFE @I12339@
@@ -121745,4 +122730,187 @@
 0 @SPXR39@ SOUR
 1 TITL Metzer freies Journal, 1ᵉʳ juillet 1925, p. 2, dernière colonne • Verteilungsliste, répartition des dons reçus à Merlebach, sections I à IV, Lehmann aux lignes I.10 et I.23
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dh8hf46czn6jkfr4/p2
+0 @STE38@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Jacques, fils de Jean le charron, nommé Altenmeyer par le curé, 10 décembre 1689, dernier acte à gauche · 9 NUM /670ED1E1, vue 8
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/8
+0 @STE39@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Barbe, fille de Jean le charron, nommé Anthonmeyer par le curé, 24 mai 1694, à gauche · 9 NUM /670ED1E1, vue 10
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/10
+0 @STE40@ SOUR
+1 TITL AD Moselle • Téterchen, baptêmes de Marguerite, fille de Jean et de Marguerite Liff, mars 1696, et de Barbe Lauterhauser, 10 avril 1696, à droite · 9 NUM /670ED1E1, vue 11
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/11
+0 @STE41@ SOUR
+1 TITL AD Moselle • Téterchen, mort de Marguerite Liff, femme de Jean, de Brettnach, inhumée le 12 juillet 1698, et de David Lauterhauser, mari d’Anne Theobald · 9 NUM /670ED1E1, vue 56
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/56
+0 @STE42@ SOUR
+1 TITL AD Moselle • Téterchen, mariages de Barbe Berviller, 19 mai 1722, avec la marque de son père Jean, à gauche, et de Marguerite Berviller, février 1724, à droite · 9 NUM /670ED1E1, vue 53
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/53
+0 @STE43@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Jean Nicolas, fils de Jean et de Barbe Bougion, 10 mars 1723, à gauche, et renvoi du curé Hennequin, à droite · 9 NUM /670ED1E1, vue 46
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/46
+0 @STE44@ SOUR
+1 TITL AD Moselle • Téterchen, début du certificat de baptême du soldat Nicolas Berviller, 31 mars 1748, en bas à droite · 9 NUM /670ED1E2, vue 7
+1 NOTE https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/7
+0 @STE45@ SOUR
+1 TITL AD Moselle • Téterchen, suite du certificat de Nicolas Berviller, avec les marques de sa mère et de son parrain, 31 mars 1748, à gauche · 9 NUM /670ED1E2, vue 8
+1 NOTE https://www.archives57.com/ark:/23948/1164666.1828717/dao/0/8
+0 @STE46@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Suzanne Leidinger, 21 février 1720, à droite · 9 NUM /670ED1E1, vue 37
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/37
+0 @STE47@ SOUR
+1 TITL AD Moselle • Téterchen, décès de Nicolas Borr le 26 février 1742 et inhumation le lendemain, deuxième acte à droite · 9 NUM /670ED1E3, vue 11
+1 NOTE https://www.archives57.com/ark:/23948/1164667.1828718/dao/0/11
+0 @STE48@ SOUR
+1 TITL AD Moselle • Téterchen, mariage de Christian Meyer, fils de Nicolas Meyer et d’Élisabeth Schmitt, 9 novembre 1717, premier acte à droite · 9 NUM /670ED1E1, vue 50
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/50
+0 @STE49@ SOUR
+1 TITL AD Moselle • Téterchen, mariage d’Antoine Meyer et de Barbe Lauterhauser, 12 novembre 1720, dernier acte à droite · 9 NUM /670ED1E1, vue 51
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/51
+0 @STE50@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Philippe Bor, 1701, cinquième acte à gauche · 9 NUM /670ED1E1, vue 14
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/14
+0 @STE51@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Jean Bor, 28 juin 1702, deuxième acte à gauche · 9 NUM /670ED1E1, vue 15
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/15
+0 @STE52@ SOUR
+1 TITL AD Moselle • Téterchen, baptême d’un premier Pierre Bor, 3 juin 1704, troisième acte à droite · 9 NUM /670ED1E1, vue 17
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/17
+0 @STE53@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Jacques, fils d’Anne Theobald et de Nicolas, écrit Muller, 7 septembre 1706, troisième acte à gauche · 9 NUM /670ED1E1, vue 21
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/21
+0 @STE54@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Suzanne Bor, 28 octobre 1708, dernier acte à droite · 9 NUM /670ED1E1, vue 23
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/23
+0 @STE55@ SOUR
+1 TITL AD Moselle • Téterchen, baptêmes d’Anne Françoise Bor, 12 juin 1712, à gauche, et de Marie, fille de Jean et de Barbe, 6 décembre 1712, à droite · 9 NUM /670ED1E1, vue 29
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/29
+0 @STE56@ SOUR
+1 TITL AD Moselle • Téterchen, baptême d’Élisabeth Lauterhauser, 7 juin 1698, à gauche · 9 NUM /670ED1E1, vue 12
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/12
+0 @STE57@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Jean Christophe, fils de Jean et de Barbe, 18 avril 1706, dernier acte à gauche · 9 NUM /670ED1E1, vue 20
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/20
+0 @STE58@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Nicolas, fils de Jean et de Barbe, 18 mars 1708, dernier acte à droite · 9 NUM /670ED1E1, vue 22
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/22
+0 @STE59@ SOUR
+1 TITL AD Moselle • Téterchen, baptême d’Anne Catherine, fille de Jean Berviller et de Barbe, 22 mai 1714, à droite · 9 NUM /670ED1E1, vue 31
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/31
+0 @STE60@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Jeannette, fille de Jean Berviller et de Barbe, 30 novembre 1719, premier acte à gauche · 9 NUM /670ED1E1, vue 41
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/41
+0 @STE61@ SOUR
+1 TITL AD Moselle • Téterchen, baptême de Joseph, fils de Jean Berviller et de Barbe Bougion, 12 mars 1721, quatrième acte à gauche · 9 NUM /670ED1E1, vue 43
+1 NOTE https://www.archives57.com/ark:/23948/1164510.1828716/dao/0/43
+0 @SHAR10@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, mariage de Jacques Berviller et d’Élisabeth Meyer, 1er juin 1717, n° 24, en haut à droite · 9 NUM /298ED/GG1, vue 28
+1 NOTE https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/28
+0 @SHAR11@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, décès d’Élisabeth Meyer le 24 janvier 1763 et inhumation le lendemain, à gauche · 9 NUM /298ED/GG3, vue 152
+1 NOTE https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/152
+0 @SHAR12@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, décès de Jacques Berviller le 30 septembre 1765 et inhumation le lendemain, puis naissance de Paquin Berviller, 7 novembre 1765, à droite · 9 NUM /298ED/GG3, vue 169
+1 NOTE https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/169
+0 @SHAR13@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, part de la grosse dîme laissée à Jacques Berviller, laboureur, 15 juillet 1733, à droite · 9 NUM /298ED/GG2, vue 27
+1 NOTE https://www.archives57.com/ark:/23948/1151774.1823529/dao/0/27
+0 @SHAR14@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptêmes de Jean Léopold Berviller, fils du maire, 2 juillet 1738, et de Jean Borr, 27 juillet 1738, à droite · 9 NUM /298ED/GG2, vue 46
+1 NOTE https://www.archives57.com/ark:/23948/1151774.1823529/dao/0/46
+0 @SHAR15@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, mariages de Nicolas Meyer avec Élisabeth Schmitt, 2 février 1691, n° 4, et avec Susanne Jager, 14 septembre 1697, n° 8, à droite · 9 NUM /298ED/GG1, vue 34
+1 NOTE https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/34
+0 @SHAR16@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, décès de Nicolas Meyer, mars 1717, n° 24, à gauche · 9 NUM /298ED/GG1, vue 32
+1 NOTE https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/32
+0 @SHAR17@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, décès d’Élisabeth Schmitt, femme de Nicolas Meyer, 12 avril 1696 selon le curé, n° 6, à droite · 9 NUM /298ED/GG1, vue 26
+1 NOTE https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/26
+0 @SHAR18@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptême de Christian Meyer, 19 janvier 1692, n° 22, à droite · 9 NUM /298ED/GG1, vue 3
+1 NOTE https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/3
+0 @SHAR19@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptême de Pierre Meyer, 25 mai 1696, n° 44, à gauche · 9 NUM /298ED/GG1, vue 5
+1 NOTE https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/5
+0 @SHAR20@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptêmes d’Anne Marie Sackstetter, 13 février 1718, n° 206, à gauche, et de Pierre Berviller, 20 novembre 1718, n° 215, à droite · 9 NUM /298ED/GG1, vue 19
+1 NOTE https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/19
+0 @SHAR21@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptême de Catherine Berviller, 2 juin 1723, à gauche · 9 NUM /298ED/GG2, vue 5
+1 NOTE https://www.archives57.com/ark:/23948/1151774.1823529/dao/0/5
+0 @SHAR22@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptême de Jacques Berviller, octobre 1725, à gauche · 9 NUM /298ED/GG2, vue 8
+1 NOTE https://www.archives57.com/ark:/23948/1151774.1823529/dao/0/8
+0 @SHAR23@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptême d’Anne Marie Madeleine Berviller, 21 mars 1728, à gauche · 9 NUM /298ED/GG2, vue 11
+1 NOTE https://www.archives57.com/ark:/23948/1151774.1823529/dao/0/11
+0 @SHAR24@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptême d’Henri Berviller, 8 septembre 1730, à gauche · 9 NUM /298ED/GG2, vue 14
+1 NOTE https://www.archives57.com/ark:/23948/1151774.1823529/dao/0/14
+0 @SHAR25@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, naissance et baptême d’une fille de Jacques Berviller et d’Élisabeth Meyer, 15 février 1734, à droite · 9 NUM /298ED/GG2, vue 29
+1 NOTE https://www.archives57.com/ark:/23948/1151774.1823529/dao/0/29
+0 @SHAR26@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, naissance et baptême de Jean Berviller, 5 juin 1736, à droite · 9 NUM /298ED/GG2, vue 37
+1 NOTE https://www.archives57.com/ark:/23948/1151774.1823529/dao/0/37
+0 @SHAR27@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, mariage de Jacques Borr et d’Anne Marie Sackstetter, 23 juillet 1736, à gauche · 9 NUM /298ED/GG2, vue 39
+1 NOTE https://www.archives57.com/ark:/23948/1151774.1823529/dao/0/39
+0 @SHAR28@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, décès de Jacques Sackstetter, 31 janvier 1722, n° 44, à gauche · 9 NUM /298ED/GG1, vue 33
+1 NOTE https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/33
+0 @SHAR29@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, mariage de Michel Haas et d’Élisabeth Sackstetter, 30 octobre 1731, à droite · 9 NUM /298ED/GG2, vue 18
+1 NOTE https://www.archives57.com/ark:/23948/1151774.1823529/dao/0/18
+0 @SHAR30@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptême de Philippe Gaudron, fils de Simon et de Catherine Sackstetter, de Falck, 22 février 1723, n° 272, dernier acte à gauche · 9 NUM /298ED/GG1, vue 25
+1 NOTE https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/25
+0 @SHAR31@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptême du 24 juin 1765, parrain Henri Berviller, à gauche · 9 NUM /298ED/GG3, vue 168
+1 NOTE https://www.archives57.com/ark:/23948/1151775.1823530/dao/0/168
+0 @SHAR32@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptême du 4 juillet 1737, parrain Pierre Berviller, fils de Jacques, à droite · 9 NUM /298ED/GG2, vue 42
+1 NOTE https://www.archives57.com/ark:/23948/1151774.1823529/dao/0/42
+0 @SHAR33@ SOUR
+1 TITL AD Moselle • Hargarten-aux-Mines, baptême d’Élisabeth Sackstetter, fille de Jacques et de Susanne Arl, 2 octobre 1710, n° 148, à droite · 9 NUM /298ED/GG1, vue 14
+1 NOTE https://www.archives57.com/ark:/23948/1151773.1823528/dao/0/14
+0 @SVAU1@ SOUR
+1 TITL AD Moselle • Vaudreching, mort à Brettnach de Nicolas Berviller, nommé Altmeyer par le curé, 27 décembre 1698, premier acte à gauche · 9 NUM /703ED1E2, vue 83
+1 NOTE https://www.archives57.com/ark:/23948/1159081.1829139/dao/0/83
+0 @SVAU2@ SOUR
+1 TITL AD Moselle • Vaudreching, mort à Brettnach de Catherine Kuntz, 29 juin 1699, à gauche · 9 NUM /703ED1E2, vue 84
+1 NOTE https://www.archives57.com/ark:/23948/1159081.1829139/dao/0/84
+0 @SVAU3@ SOUR
+1 TITL AD Moselle • Vaudreching, mort à Brettnach de Jean Berviller, 3 mars 1734, à droite · 9 NUM /703ED1E2, vue 41
+1 NOTE https://www.archives57.com/ark:/23948/1159081.1829139/dao/0/41
+0 @SVAU4@ SOUR
+1 TITL AD Moselle • Vaudreching, baptêmes de Jacques, 26 juillet 1667, et de Matthieu, 6 septembre 1668, fils de Nicolas et de Catherine, de Brettnach, à gauche · 9 NUM /703ED1E1, vue 7
+1 NOTE https://www.archives57.com/ark:/23948/1159080.1829138/dao/0/7
+0 @SVAU5@ SOUR
+1 TITL AD Moselle • Vaudreching, baptême de Jean Pierre, fils de Nicolas et de Catherine, de Brettnach, mars 1657, à droite · 9 NUM /703ED1E1, vue 4
+1 NOTE https://www.archives57.com/ark:/23948/1159080.1829138/dao/0/4
+0 @SVAU6@ SOUR
+1 TITL AD Moselle • Vaudreching, mort à Brettnach de Jean Pierre Berviller, 18 juillet 1739, à droite · 9 NUM /703ED1E2, vue 47
+1 NOTE https://www.archives57.com/ark:/23948/1159081.1829139/dao/0/47
+0 @SVAU7@ SOUR
+1 TITL AD Moselle • Vaudreching, mort de Claude Berviller, de Brettnach, 9 mars 1720, à droite · 9 NUM /703ED1E2, vue 66
+1 NOTE https://www.archives57.com/ark:/23948/1159081.1829139/dao/0/66
+0 @SFK149@ SOUR
+1 TITL Matricula • Mariaposching, fiançailles de Joannes Pamer et d’Ursula, veuve d’Andreas Sagstetter, 2 février 1635, noces le 18 février · Mariaposching008, vue 77, à gauche
+1 NOTE https://data.matricula-online.eu/de/deutschland/regensburg/mariaposching/Mariaposching008/?pg=77
+0 @SFK150@ SOUR
+1 TITL AD Moselle • Falck, baptême de Jean Jacques Sackstetter, fils de Benoît, 8 octobre 1679, n° 10, à droite · 9 NUM /208ED/GG1, vue 3
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/3
+0 @SFK151@ SOUR
+1 TITL AD Moselle • Falck, baptêmes d’Anne, d’Élisabeth et de Mathias Sackstetter, enfants de Benoît, n° 89 à 91, à gauche · 9 NUM /208ED/GG1, vue 13
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/13
+0 @SFK152@ SOUR
+1 TITL AD Moselle • Falck, baptême de Nicolas Sackstetter, fils de Benoît, 3 avril 1695, n° 51, à droite · 9 NUM /208ED/GG1, vue 8
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/8
+0 @SFK153@ SOUR
+1 TITL AD Moselle • Falck, baptême de Bernard Sackstetter, fils de Benoît, 6 décembre 1697, n° 68, à droite · 9 NUM /208ED/GG1, vue 10
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/10
+0 @SFK154@ SOUR
+1 TITL AD Moselle • Falck, mariage d’Henri Schlitter et d’Anne Sackstetter, vers la Chandeleur de 1696, n° 114, en bas à gauche · 9 NUM /208ED/GG1, vue 17
+1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/17
 0 TRLR

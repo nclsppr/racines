@@ -526,6 +526,11 @@ birth_refs.update({389:['HAR3'],778:['TE37']})
 death_refs.update({389:['FK12'],778:['HAR8'],779:['HAR6']})
 marriage_refs.update({194:['FK15'],389:['HAR1','HAR2'],778:['FKG9','FKG10'],779:['FKG11','FKG12']})
 
+# Téterchen, Hargarten et Vaudreching. Les Berviller, nommés aussi Altenmeyer et Anthonmeyer, les Borr et les Meyer.
+birth_refs.update({768:['TE6','TE7'],1558:['TE38'],1564:['FK27']})
+death_refs.update({1556:['TE47'],1558:['HAR12'],1559:['HAR11'],3116:['VAU3'],3117:['TE41'],3118:['HAR16'],3119:['HAR17','HAR19'],6232:['VAU1'],6233:['VAU2']})
+marriage_refs.update({779:['HAR10'],1559:['HAR15']})
+
 # Mariaposching et Berg, en Basse-Bavière. Les registres donnent des baptêmes et des sépultures.
 birth_refs.update({3084:['FK125','FK126','FK140'],3098:['FK121'],6168:['FK127'],6169:['FK128']})
 death_refs.update({6168:['FK127'],6169:['FK128'],12336:['FK131'],12337:['FK132'],12338:['FK137']})
@@ -687,12 +692,19 @@ for n in sorted(ppl):
     if n in (173,346,347):event('BAPM',{173:'7 DEC 1777',346:'23 NOV 1747',347:'21 MAY 1752'}[n],'Völklingen (Sarre)',['SF40'])
     if n==711:event('BAPM','MAR 1707','Ormersviller',['VH15'])
     if n==1419:event('BURI','23 DEC 1737','Volmunster',['VH14'])
-    falck={774: 'FK40', 776: 'FK34', 777: 'FK36', 782: 'FK37', 783: 'FK39', 1542: 'TE29', 1548: 'FK25', 1549: 'FK26'}
+    falck={1564: 'FK27', 774: 'FK40', 776: 'FK34', 777: 'FK36', 782: 'FK37', 783: 'FK39', 1542: 'TE29', 1548: 'FK25', 1549: 'FK26'}
     if n in falck:event('BAPM',datefr(p['baptism']),'Falck',[falck[n]])
     if n==778:event('BAPM',datefr(p['baptism']),p['baptismPlace'],['TE37'])
     if n==389:event('BAPM',datefr(p['baptism']),p['baptismPlace'],['HAR3'])
     if n in (778,779):event('BURI',datefr(p['burial']),p['burialPlace'],['HAR8' if n==778 else 'HAR6'])
     if n==3098:event('BAPM','5 JUL 1656',parentes.MPO,['FK121'])
+    if n==1558:
+        event('BAPM',datefr(p['baptism']),p['baptismPlace'],['TE38'])
+        occupation('Laboureur',['HAR13'],'15 JUL 1733','Hargarten-aux-Mines')
+        occupation('Maire',['HAR14'],'1 JUL 1738','Hargarten-aux-Mines')
+    if n==3116:occupation('Charron',['TE38'],'10 DEC 1689','Téterchen')
+    burials={1556:'TE47',1558:'HAR12',1559:'HAR11',3117:'TE41',6232:'VAU1'}
+    if n in burials:event('BURI',datefr(p['burial']),p['burialPlace'],[burials[n]])
     if n==6168:
         event('BURI','12 JAN 1688',parentes.MPO,['FK127'])
         occupation('Pêcheur et chasseur',['FK127','FK128'])
@@ -1204,7 +1216,7 @@ relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969746 and not 965812<=i<=965948 and not 971500<=i<=971683
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969746 and not 965812<=i<=965948 and not 971500<=i<=971683
             and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
@@ -2210,7 +2222,7 @@ assert '1 BIRT' not in records['@I1472@'] and '1 BIRT' not in records['@I960463@
 assert {'1 BAPM','2 DATE 29 APR 1685','2 SOUR @SWYP2@','2 STAT challenged'}<=set(records['@I960463@'])
 assert {'1 MARR','2 DATE 1 APR 1704','2 SOUR @SWYP5@','1 CHIL @I960468@','1 CHIL @I960469@','1 CHIL @I960470@'}<=set(records['@F736@'])
 assert '2 STAT challenged' in records['@I960450@']
-assert {'2 DATE FEB 1669','1 HUSB @I960448@','1 WIFE @I960456@','2 SOUR @SFK144@'}<=set(records['@F960103@'])
+assert {'2 DATE 14 FEB 1669','1 HUSB @I960448@','1 WIFE @I960456@','2 SOUR @SFK144@'}<=set(records['@F960103@'])
 assert '1 CHIL @I960013@' in records['@F960003@']
 assert '1 CHIL @I960013@' not in records['@F6@']
 assert '2 SOUR @SJO9@' in records['@I25@']
