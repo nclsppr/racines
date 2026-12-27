@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['27 décembre 2026','Le mariage de Jacob et Anna','Saarwellingen, 1882. Deux pages révèlent trois parents.','schwarzenholz'],
  ['27 décembre 2026','Qui se souvient ?','Treize questions que seule la famille peut résoudre','questions'],
  ['27 décembre 2026','Le soldat sans acte de baptême','Téterchen, 1748. Le village se souvient pour lui.','soldatteterchen'],
  ['27 décembre 2026','Trois ancêtres de plus à Hargarten','Nicolas Meyer, Élisabeth Schmitt et Philippe, son père',3118],
  ['26 décembre 2026','Une lampe pour chaque cercueil','Merlebach, 30 mars 1925. Les obsèques des mineurs de Reumaux.','lampesreumaux'],
- ['26 décembre 2026','Rose, la seule de Merlebach','Quatorze mères honorées à Freyming en mai 1939','meresfreyming'],
- ['26 décembre 2026','Les cent ducats de Valentin','Ljubljana, mars 1759. Le testament d’un peintre de Saint-Avold.','testamentvalentin']];
+ ['26 décembre 2026','Rose, la seule de Merlebach','Quatorze mères honorées à Freyming en mai 1939','meresfreyming']];
 const newsAction=to=>to==='questions'?'data-archive="3"':typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);
 const newsBlock=()=>`<section><h2 class="coming">Du nouveau</h2><div class="timeline soon">${news.map(([day,title,line,to])=>`<button ${newsAction(to)} style="--tone:var(--accent)"><span class="when">${day}</span><span><b>${glue(title)}</b><small>${glue(line)}</small></span>${ic('next')}</button>`).join('')}</div></section>`;
 // What happened around the family: a date, a sentence, the page that says so.

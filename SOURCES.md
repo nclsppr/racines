@@ -191,7 +191,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | ENT4 | [Répertoire Sirene • Monique Suzanne Pieper née Houdart, viticulture à Moussy, SIREN 380852269](https://recherche-entreprises.api.gouv.fr/search?q=380852269) | 3 |
 | ENT5 | [Répertoire Sirene • Jean-Marc Pieper, viticulture à Moussy, SIREN 422771485](https://recherche-entreprises.api.gouv.fr/search?q=422771485) | 3 |
 | ENT6 | [Insee • Nomenclatures d’activités, NAF rév. 1, rubriques 45.2J et 01.1G](https://www.insee.fr/fr/statistiques/fichier/2408180/CITI_NACE_NAFrev1_2003.pdf) | 4 |
-| VK1 | [Ville de Völklingen • État civil de Völklingen et Großrosseln](https://www.voelklingen.de/standesamt) | 0 |
+| VK1 | [Ville de Völklingen • État civil de Völklingen et Großrosseln](https://www.voelklingen.de/standesamt) | 1 |
 | ENT7 | [Légifrance • Convention nationale du bâtiment du 8 octobre 1990, rubrique 55.72, couverture et plomberie](https://www.legifrance.gouv.fr/conv_coll/id/KALISCTA000005735937/) | 4 |
 | PP8 | [Insee • Décès de la famille Pieper, relevés par Acte-Décès](https://www.acte-deces.fr/recherche-deces-famille-pieper) | 4 |
 | PP9 | [Le Républicain Lorrain • Albert Pieper, avis, portrait et souvenir de clients, 5 mai 2021](https://www.libramemoria.com/defunts/pieper-albert-/9bbfb306037e4923bc21e773b443313b) | 3 |
@@ -1055,7 +1055,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | NL3 | [Haags Gemeentearchief • Référence permanente de la fiche de Charles François, Hélène et Aimée, 0354-01, n° 1541](https://hdl.handle.net/21.12124/4DB55FC1019149D3B642762971610776) | 0 |
 | SC30 | [AD Moselle • Forbach, Louise Walter, née le 10 et baptisée le 11 juin 1785, n° 150 · 9 NUM /230ED1E13, vue 125](https://www.archives57.com/ark:/23948/1166380.1822597/dao/0/125) | 3 |
 | SC31 | [AD Moselle • Forbach, Jean Adam Walter, décès du 30 juin 1813, en bas à droite · 9 NUM /230EC7, vue 63](https://www.archives57.com/ark:/23948/1447012.1822547/dao/0/63) | 3 |
-| SC32 | [AD Moselle • Forbach, Élisabeth Schmitt, décès du 5 février 1814, n° 57 · 9 NUM /230EC7, vue 167](https://www.archives57.com/ark:/23948/1447012.1822547/dao/0/167) | 2 |
+| SC32 | [AD Moselle • Forbach, Élisabeth Schmitt, décès du 5 février 1814, n° 57 · 9 NUM /230EC7, vue 167](https://www.archives57.com/ark:/23948/1447012.1822547/dao/0/167) | 3 |
 | SC33 | [AD Moselle • Forbach, Eugène Schmitt, décès du 31 mai 1826, n° 115 · 9 NUM /230EC24, vue 311](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/311) | 1 |
 | SC34 | [AD Moselle • Forbach, Christophe Bodeau, décès du 22 mars 1829, n° 67 · 9 NUM /230EC24, vue 698](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/698) | 2 |
 | SC35 | [AD Moselle • Forbach, Christophe Bodeau, suite du n° 67 · 9 NUM /230EC24, vue 699](https://www.archives57.com/ark:/23948/1449170.1822564/dao/0/699) | 2 |
@@ -3687,7 +3687,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KBP117 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 117, Peter Schlang de Geldern près de Sötern et Anna Büch](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=117) | 1 |
 | KBT96 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 94, Eppelborn, Saint-Sébastien, livre des familles OFb 1 pour 1700–1820](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=96) | 1 |
 | KBT221 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 219, Lebach, Dreifaltigkeit und St. Marien, OFb 1 et 2, copie Kb 9 à partir de 1764](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=221) | 3 |
-| KBT382 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 380, Schwarzenholz, Saint-Barthélemy, Kb 2 à 5, 7 et 8, répertoire OFb 3 de Bernd Gauer](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=382) | 8 |
+| KBT382 | [Archives diocésaines de Trèves • Inventaire de mars 2026, p. 380, Schwarzenholz, Saint-Barthélemy, Kb 2 à 5, 7 et 8, répertoire OFb 3 de Bernd Gauer](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=382) | 9 |
 | BZTHE | [Geneanet • go2sellef, Theobald Büch, extraits des registres PP 22/2410, 2411, 2412 et 2414 de 1682 à 1697 et transmission de la ferme en 1705](https://gw.geneanet.org/go2sellef?lang=nl&n=buch&p=theobald) | 8 |
 | BZ179 | [Vereinigung für die Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 179, Christian Hubig et Anna Catharina Büch](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=179) | 2 |
 | BZ42 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 42, les Johann Jacob Gross de Bietschied](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=42) | 1 |
@@ -4786,10 +4786,10 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MLD8 | [Malden Evening News • Maplewood, Julius Bruhmuller rentre de Saratoga après la mort de son père, 28 juin 1913, p. 6, col. 3, rouleau 45, vue 814](https://drive.google.com/file/d/1BHiOPnde6xnHFeIKYaiwK9Zp-OiPtR7K/view) | 0 |
 | MLD9 | [Malden Evening News • Maplewood, Inhumation de Wm Bruhmuller à Holy Cross, 30 juin 1913, p. 8, col. 3, rouleau 45, vue 822](https://drive.google.com/file/d/1mrTw18dhOxWVHm5iphg2EBEWszzsMN-0/view) | 0 |
 | VSG17 | [Matricula • Bubenbach, L 10 n° 3535, registres badois à partir de 1810](https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-8171/) | 2 |
-| VSG18 | [Matricula • Urach, L 10 n° 3566, registres badois à partir de 1810](https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-13938/) | 1 |
+| VSG18 | [Matricula • Urach, L 10 n° 3566, registres badois à partir de 1810](https://data.matricula-online.eu/de/deutschland/baden_wuerttemberg/bw-13938/) | 2 |
 | VSG20 | [Archives diocésaines de Trèves • Outscheid, Saint-Pierre, sépultures de 1791, p. 315](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=317) | 1 |
-| VSG21 | [Genealogie Online • Dancourt et Boudry, Gertrud, variantes Kirner et Koemer](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77184.php) | 1 |
-| VSG22 | [Genealogie Online • Dancourt et Boudry, Marguerite Schmitt à Forbach](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77181.php) | 1 |
+| VSG21 | [Genealogie Online • Dancourt et Boudry, Gertrud, variantes Kirner et Koemer](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77184.php) | 4 |
+| VSG22 | [Genealogie Online • Dancourt et Boudry, Marguerite Schmitt à Forbach](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77181.php) | 3 |
 | VSG23 | [Genealogie Online • Dancourt et Boudry, Jean Guillaume Arnould](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77519.php) | 2 |
 | VSG24 | [Genealogie Online • Dancourt et Boudry, Anne Barbier](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77520.php) | 2 |
 | VSG25 | [GEDBAS • Albert Buchheit, Margaretha Kupper à Ormersviller](https://gedbas.genealogy.net/person/show/1199853012) | 1 |
@@ -6902,6 +6902,61 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | FK152 | [AD Moselle • Falck, baptême de Nicolas Sackstetter, fils de Benoît, 3 avril 1695, n° 51, à droite · 9 NUM /208ED/GG1, vue 8](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/8) | 0 |
 | FK153 | [AD Moselle • Falck, baptême de Bernard Sackstetter, fils de Benoît, 6 décembre 1697, n° 68, à droite · 9 NUM /208ED/GG1, vue 10](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/10) | 0 |
 | FK154 | [AD Moselle • Falck, mariage d’Henri Schlitter et d’Anne Sackstetter, vers la Chandeleur de 1696, n° 114, en bas à gauche · 9 NUM /208ED/GG1, vue 17](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/17) | 0 |
+| SM18821 | [Standesamt Saarwellingen • Registre B, mariage de Jacob Mohr et Anna Weiß, n° 4 de 1882, p. 1 · époux, naissances et filiations](https://racines.pieper.fr/assets/actes/saarwellingen-1882-4-1.jpg) | 6 |
+| SM18822 | [Standesamt Saarwellingen • Registre B, mariage de Jacob Mohr et Anna Weiß, n° 4 de 1882, p. 2 · témoins, déclaration et certification](https://racines.pieper.fr/assets/actes/saarwellingen-1882-4-2.jpg) | 3 |
+| SM1405 | Bernd Gauer • Die Einwohner von Schwarzenholz vor 1906, M–Z, p. 684, foyer 1405, lecture communiquée le 27 décembre 2026 par Dieter Kerpen | 6 |
+| VKA1908 | Völklingen • Orientation du service de l’état civil vers les archives municipales et accusé de réception du 27 décembre 2026, recherche Walter en 1908 | 1 |
+| BIRCG | Centre généalogique de l’Alsace Bossue • Réponse de décembre 2026 au sujet de Veit Bircker ou Burcker et de Bouquenom | 1 |
+| OBIP27 | [Archives diplomatiques • Formulaire de demande, reprise des démarches en janvier 2027](https://demarche.numerique.gouv.fr/commencer/contacter-les-archives-diplomatiques) | 0 |
+| EM1855 | [GEDBAS • Elisabeth Mohr, épouse Martin, morte en 1855 à Schwarzenholz](https://gedbas.genealogy.net/person/show/1370106152) | 1 |
+| AM1845 | [GEDBAS • Anna Maria Leinenbach, 1845–1848](https://gedbas.genealogy.net/person/show/1370105207) | 1 |
+| AM1810 | [GEDBAS • Anna Maria Leinenbach, née en 1810, autre mère proposée](https://gedbas.genealogy.net/person/show/1370105205) | 1 |
+| PL1866 | [GEDBAS • Peter Leinenbach, cordonnier, décès proposé au 10 juin 1866](https://gedbas.genealogy.net/person/show/1370105222) | 1 |
+| PL1796 | [GEDBAS • Peter Leinenbach, né en 1796, époux Spath](https://gedbas.genealogy.net/person/show/1067525609) | 3 |
+| PL1785 | [GEDBAS • Peter Leinenbach, né en 1785 à Saarwellingen](https://gedbas.genealogy.net/person/show/1067525602) | 2 |
+| JL1803 | [GEDBAS • Johann Leinenbach et Katharina Seiwert, union proposée en 1803 à Beckingen](https://gedbas.genealogy.net/person/show/1239342633) | 3 |
+| JL1780 | [GEDBAS • Johann Leinenbach, unions Becker et Seiwert](https://gedbas.genealogy.net/person/show/1067525601) | 3 |
+| SP1793 | [GEDBAS • Anna Maria Spath, naissance proposée à Brotdorf le 6 septembre 1793](https://gedbas.genealogy.net/person/show/1370109343) | 1 |
+| HLFER | [GEDBAS • Hermann Leinenbach, Hofpächter et Sendschöffe](https://gedbas.genealogy.net/person/show/1239336966) | 1 |
+| HLSEN | [GEDBAS • Hermann Leinenbach, renvoi à Klauck, Fraulautern, p. 495](https://gedbas.genealogy.net/person/show/1019400947) | 1 |
+| SL1686 | [GEDBAS • Simon Leinenbach, cultivateur, unions Thönes et Gill](https://gedbas.genealogy.net/person/show/1239336962) | 1 |
+| SLROD | [GEDBAS • Simon Leinenbach, mariage de Roden en 1686](https://gedbas.genealogy.net/person/show/1019404711) | 1 |
+| JLMER | [GEDBAS • Johann Leinenbach, cultivateur et Meier, trois unions proposées](https://gedbas.genealogy.net/person/show/1239336897) | 1 |
+| ME1783 | [GEDBAS • Margaretha Engstler, remariage proposé en 1756 avec Adam Habs](https://gedbas.genealogy.net/person/show/1239336959) | 1 |
+| NEU3302 | [GEDBAS • Nikolaus Neu, cultivateur et tisserand](https://gedbas.genealogy.net/person/show/1239341519) | 1 |
+| NEU6604 | [GEDBAS • Michael Neu, décès proposé en 1702](https://gedbas.genealogy.net/person/show/1239338057) | 2 |
+| NEU6605 | [GEDBAS • Barbara Reichert, morte à Körprich en 1693](https://gedbas.genealogy.net/person/show/1239338058) | 3 |
+| NEUT | [GEDBAS • Theobald Neu, cultivateur et aubergiste à Saarwellingen](https://gedbas.genealogy.net/person/show/1239338051) | 1 |
+| NEUF | [GEDBAS • Maria Friedrich, épouse de Theobald Neu](https://gedbas.genealogy.net/person/show/1239338052) | 1 |
+| LGILL | [GEDBAS • Épouse Gill de Simon Leinenbach, filiation proposée](https://gedbas.genealogy.net/person/show/1239336963) | 1 |
+| EG1748 | [GEDBAS • Idalino Marcio, Johann Engler, mariage à Berviller en 1748](https://gedbas.genealogy.net/person/show/1482269058) | 2 |
+| EG1780 | [GEDBAS • Idalino Marcio, Anne Schneider, décès proposé en 1780 à Berviller](https://gedbas.genealogy.net/person/show/1482269661) | 2 |
+| DB77188 | [Genealogie Online • Généalogie Dancourt–Boudry, Christophe Bodo, 1776–1829](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77188.php) | 3 |
+| DB77189 | [Genealogie Online • Généalogie Dancourt–Boudry, Marguerite Schoenherr, 1773–1829](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77189.php) | 4 |
+| DB77215 | [Genealogie Online • Généalogie Dancourt–Boudry, Christophe Bodo, 1745–1825](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77215.php) | 3 |
+| DB77216 | [Genealogie Online • Généalogie Dancourt–Boudry, Catherine Steininger, 1748–1798](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77216.php) | 3 |
+| DB77217 | [Genealogie Online • Généalogie Dancourt–Boudry, Simon Schoenherr, vers 1738–1788](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77217.php) | 3 |
+| DB77218 | [Genealogie Online • Généalogie Dancourt–Boudry, Elisabeth Ully ou Ulli, 1744–1785](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77218.php) | 3 |
+| DB77185 | [Genealogie Online • Généalogie Dancourt–Boudry, Jean Thibaut Schmitt, vers 1728–1782](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77185.php) | 3 |
+| DB77186 | [Genealogie Online • Généalogie Dancourt–Boudry, Anne Catherine Lutz, 1731–après 1755](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77186.php) | 3 |
+| DB77201 | [Genealogie Online • Généalogie Dancourt–Boudry, Michael II Kirner, vers 1684–1741](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77201.php) | 5 |
+| DB77202 | [Genealogie Online • Généalogie Dancourt–Boudry, Eva Zähringer, vers 1678–1742](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77202.php) | 3 |
+| DB77203 | [Genealogie Online • Généalogie Dancourt–Boudry, Georg Kirner, vers 1645–après 1680](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77203.php) | 4 |
+| DB77204 | [Genealogie Online • Généalogie Dancourt–Boudry, Katharina III Kettlerer, vers 1660–1734](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77204.php) | 3 |
+| DB77205 | [Genealogie Online • Généalogie Dancourt–Boudry, Johann Kirner, vers 1600–vers 1660](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77205.php) | 2 |
+| DB77522 | [Genealogie Online • Généalogie Dancourt–Boudry, Adam Walter, homonyme de Climbach](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77522.php) | 2 |
+| DB14537 | [Genealogie Online • Généalogie Dancourt–Boudry, Catherine Élisabeth Schmitt, Climbach](https://www.genealogieonline.nl/genealogy-dancourt-boudry/I14537.php) | 2 |
+| PRBET | [Cercle généalogique de Moselle • Catalogue des tables, Betting, mariages 1793–1941, 57-073](https://moselle-genealogie.net/boutique/?95,fr_betting) | 1 |
+| PRHEN | [Cercle généalogique de Moselle • Catalogue des tables, Henriville, mariages 1731–1941, 57-316](https://moselle-genealogie.net/boutique/?372,fr_henriville) | 1 |
+| PRSA2 | [Cercle généalogique de Moselle • Catalogue des tables, Saint-Avold, mariages, tome 2, 1770–1821, 57-606](https://moselle-genealogie.net/boutique/?684,fr_saint-avold-2) | 1 |
+| PRSA3 | [Cercle généalogique de Moselle • Catalogue des tables, Saint-Avold, mariages, tome 3, 1822–1872](https://moselle-genealogie.net/boutique/?685,fr_saint-avold-3) | 1 |
+| PRMOR | [Cercle généalogique de Moselle • Catalogue des tables, Morsbach, mariages, à partir de 1794, 57-484](https://moselle-genealogie.net/boutique/?544,fr_morsbach) | 1 |
+| PRHES | [Cercle généalogique de Moselle • Catalogue des tables, Hestroff, mariages jusqu’en 1803, 57-322](https://moselle-genealogie.net/boutique/?377,fr_hestroff) | 2 |
+| PRFAR | [Cercle généalogique de Moselle • Catalogue des tables, Farschviller, mariages 1689–1940, 57-208](https://moselle-genealogie.net/boutique/?249,fr_farschviller) | 3 |
+| B4FAR | [Cercle généalogique du Pays messin • Catalogue, p. 19 · Farschviller, les familles avant 1943, rayon B4](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=19) | 3 |
+| C6HES | [Cercle généalogique du Pays messin • Catalogue, p. 26 · Mansion et Sindt, Hestroff 1620–1907, rayon C6](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=26) | 2 |
+| RB51924 | [Archion • Zentralarchiv der Evangelischen Kirche der Pfalz, Rechtenbach, registre luthérien 1788–1792, vol. 06, microfiche 06/1 · notice, images sur abonnement](https://www.archion.de/de/alle-archive/rheinland-pfalz/zentralarchiv-der-evangelischen-kirche-der-pfalz/bad-bergzabern/rechtenbach/51924?cHash=efcf7c972c230047d777ac476c45d5b4) | 1 |
+| RB51933 | [Archion • Zentralarchiv der Evangelischen Kirche der Pfalz, Rechtenbach, familles à partir de 1819, vol. 5, microfilm 249 · notice, images sur abonnement](https://www.archion.de/de/alle-archive/rheinland-pfalz/zentralarchiv-der-evangelischen-kirche-der-pfalz/bad-bergzabern/rechtenbach/51933?cHash=b22b76e9580d2a26825b1310aefecf27) | 1 |
 
 ## Pistes annexes
 

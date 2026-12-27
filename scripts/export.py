@@ -148,7 +148,7 @@ death_refs[105304]=['KB105304','KBKGPK']
 death_refs[11040]=['KB11040','KBB66']
 death_refs[22083]=['KBB471','KB22083']
 marriage_refs.update({
-    25:['MV3','MV4','KBJAKOBJ','KBJAKOBR','KBANNAR'],
+    25:['SM18821','SM18822','SM1405','KBJAKOBR'],
     822:['KB1644','KB1645'],1645:['KB3290','KB3291'],
     3290:['BZTHE','KB6581','KBB66','KBP23'],13162:['KB26324','KB26325','KBKGP','SB4'],
     26326:['KBB192','KB52652','KB52653','KB22090'],
@@ -218,6 +218,9 @@ def occupation(title,refs,date='',location=''):
     cite(refs,2)
 # Graphies lues dans les actes ou les tables. Les identités en conflit restent en notes.
 recorded_names = {
+    50:('Jacob','MOHR',['SM18821']),
+    51:('Anna','WEIẞ',['SM18821']),
+    102:('Peter','WEIẞ',['SM18821']),
     94:('Jean Georges','REB',['ESC9']),
     126:('Georg','KLEIN',['CH27','CH13']),
     127:('Maria','SIEGFRIT',['CH27']),
@@ -486,11 +489,13 @@ uncertain_parentage = {
     # Familles proposées au-delà des Weis de Schwarzenholz
     207,410,413,825,826,827,1649,1650,1651,1652,1653,1654,1655,3297,3299,3302,3303,6594,6595,13188,13189,13190,13191,26378,
     57,114,115,228,229,231,462,463,924,926,927,1854,1855,
-    *prh_doubt, 5,7,12,13,51,56,72,90,102,103,179,180,181,192,204,205,206,207,
+    *prh_doubt, 5,7,12,13,56,72,90,102,103,179,180,181,192,204,205,206,207,
     356,357,358,359,360,361,362,363,384,392,411,412,413,415,713,714,716,717,
     722,723,724,725,726,727,823,824,1432,1455,1648,2910,2911,4229,5029,
     # De Schwarzenholz aux familles de Herchenbach et de Bietschied
-    25,822,1644,1645,1646,1647,3290,6581,13162,13163,26324,26326,52652,
+    822,1644,1645,1646,1647,3290,6581,13162,13163,26324,26326,52652,
+    # Filiations proposées dans la compilation Dancourt–Boudry
+    393,394,395,785,1570,3140,
     # Branches de Juvelize, Moncourt et Ancy
     116,118,119,232,233,236,237,238,464,466,467,472,473,932,933,934,935,
     944,946,947,1892,1893,1895,
@@ -502,8 +507,11 @@ for n,p in ppl.items():
     if record in p['sources']:
         birth_refs[n]=death_refs[n]=[record]
 death_refs[206]=['SW6','WZG206']
-birth_refs[51]=['MV4','KBANNAR','MZM1859']
-death_refs[51]=['MV4','KBANNAR']
+birth_refs[50]=birth_refs[51]=['SM18821','SM1405']
+death_refs[50]=['SM1405','MV3']
+death_refs[51]=['SM1405','MV4','KBANNAR']
+for n in (786,787,788,789,790,791,1570,1571,3140,3141,6280):
+    birth_refs[n]=death_refs[n]=[code for code in ppl[n]['sources'] if code.startswith('DB')][:2]
 marriage_refs[51].extend(['WZ102','WZ103'])
 marriage_refs.update({413: ['WZ826', 'WZ827'], 826: ['WZ1652', 'WZ1653'], 1654: ['WZ3308', 'WZ3309'], 1653: ['WZ3306', 'WZ3307', 'WZP136', 'WZB459'], 825: ['WZ1650', 'WZ1651'], 6594: ['WZP15', 'WZP82', 'WZGCON', 'WZGBLASS']})
 
@@ -641,7 +649,9 @@ for n in sorted(ppl):
     if n in (50,51):
         event('PROP','7 NOV 1910','Pflugscheid (Sarre)',['AMW84','AMW87','AMW88'])
         text_line(2,'NOTE','Le tribunal cite les deux époux au registre de Güchenbach, article 752, 2 Kurzstraße. La date est celle de la première publication.')
-    if n==50:occupation('Mineur',['LY23'],'1904','Pflugscheid (Sarre)')
+    if n==50:
+        occupation('Mineur',['SM18821'],'18 JAN 1882','Schwarzenholz (Sarre)')
+        occupation('Mineur',['LY23'],'1904','Pflugscheid (Sarre)')
     if n==88:occupation('Journalier',['KA7','KA3'],'1831','Siersthal')
     if n==89:occupation('Journalière',['KA7','KA5'])
     if n in (96,97,194):occupation(p['occupation'],['LY30','LY31'],'1848','Falck')
@@ -753,7 +763,9 @@ for n in sorted(ppl):
     if n==1423:event('BURI',location='Volmunster',refs=['RW27'])
     if n==11386:occupation('Meunier',['RW24','RW25','RW26'],location='Hottviller')
     if n==6594:occupation('Meunier',['WZAM'])
-    if n==102:occupation('Mineur',['SW2','SW4','SW8'])
+    if n==102:
+        occupation('Mineur',['SW2','SW4','SW8'])
+        occupation('Mineur retraité',['SM18821'],'18 JAN 1882','Schwarzenholz (Sarre)')
     if n==206:occupation('Cordonnier',['SW6','SW3'])
     if n==412:occupation('Tailleur',['SW12','SW13'])
     if n==207:event('BURI','2 JAN 1849','Schwarzenholz (Sarre)',['SW15'])
@@ -1843,6 +1855,18 @@ for (dad,mum),kids in links.items():
             text_line(2,'NOTE','Le livret mentionne ND cité La Chapelle. La commune du lieu de culte reste à préciser.')
             cite(['LV5'],2)
         if ppl[ch].get('wedding_comment'):text_line(2,'NOTE',ppl[ch]['wedding_comment'])
+    if key==25:
+        cite(['LY23','LY24'])
+        raw('1 EVEN')
+        raw('2 TYPE Mariage religieux indiqué par Bernd Gauer')
+        raw('2 DATE 23 JAN 1882')
+        raw('2 PLAC Schwarzenholz, Sarre, Allemagne')
+        cite(['SM1405'],2)
+        text_line(2,'NOTE','À confirmer au registre paroissial Kb 7 de Saint-Barthélemy.')
+    if key==50:
+        text_line(1,'NOTE','La filiation du marié nomme sa mère célibataire Elisabeth Mohr. Aucun père n’est indiqué.')
+        cite(['SM18821','SM1405'])
+    if key==51:cite(['SM18821','SM1405'])
     if key==3084:
         event('ENGA','20 FEB 1642',parentes.MPO,['FK125'])
     if key==32:
@@ -1977,7 +2001,7 @@ assert not any(row.startswith(('1 HUSB','1 MARR')) for row in records['@F966118@
 assert '2 STAT challenged' in records['@I966048@'] and '2 STAT challenged' not in records['@I966049@']
 assert {'2 DATE 16 JUN 1934','2 SOUR @SMZMPARIS@','1 DIV Y'} <= set(records['@F966119@'])
 assert '2 DATE 29 APR 1991' in records['@I966050@']
-assert '2 DATE AUG 1859' in records['@I51@']
+assert {'2 DATE 13 AUG 1859','2 SOUR @SSM18821@'} <= set(records['@I51@'])
 assert '1 CHIL @I966027@' in records['@F966111@'] and '1 CHIL @I966024@' in records['@F51@']
 assert sum(line.startswith('1 CHIL ') for line in records['@F966115@'])==13
 assert '2 DATE 12 JAN 1844' in records['@F966101@']
@@ -2005,7 +2029,11 @@ assert '1 BIRT' not in records['@I1892@']
 assert '2 STAT challenged' in records['@I116@']
 assert all('2 STAT challenged' not in records[f'@I{i}@'] for i in (1870,1871))
 assert '2 SOUR @SLRAL1@' in records['@F935@']
-assert '2 DATE JAN 1882' in records['@F25@'] and '2 SOUR @SKBJAKOBR@' in records['@F25@']
+assert {'2 DATE 18 JAN 1882','2 DATE 23 JAN 1882','2 SOUR @SSM18821@','2 SOUR @SSM18822@','2 SOUR @SSM1405@'} <= set(records['@F25@'])
+assert {'1 WIFE @I101@','1 CHIL @I50@','1 SOUR @SSM18821@'} <= set(records['@F50@'])
+assert not any(row.startswith(('1 HUSB','1 MARR')) for row in records['@F50@'])
+assert all('2 STAT challenged' not in records[f'@I{i}@'] for i in (25,50,51))
+assert all('2 STAT challenged' in records[f'@I{i}@'] for i in (12,13,393,394,395,785,1570,3140))
 assert set(ancestry(5,set())) & set(ancestry(6,set())) == {22080,22081,44162}
 assert {'2 DATE BET 27 JUN 1688 AND 9 OCT 1694','2 SOUR @SBZTHE@'} <= set(records['@I6580@'])
 assert {'2 DATE BEF 1683','2 SOUR @SBZTHE@'} <= set(records['@F3290@'])

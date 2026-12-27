@@ -975,7 +975,10 @@
 2 CONC e Rose. Le 16 mai 1939, le compte rendu de la fête des mères à Freyming cite Mme Leydinger-Walter au huitième rang des treize médailles de bronze. La fête était annoncée le dimanche 14 mai à 11 h chez Gabrys, au 36 rue Principal
 2 CONC e. Le texte ne précise pas si Rose y était en personne. Une Irène Walter naît à Merlebach le 1ᵉʳ juin 1926, à la même date et au même endroit qu’Irène Leydinger. Un relevé de son décès à Forbach renforce cette piste. L
 2 CONC e 12 août 1938, Le Lorrain signale à Merlebach la médaille de Rose, mère de six enfants. La liste reprend celle du Journal officiel. Sophie, sa sœur probable, se marie à Merlebach en 1932. La rubrique des évacués donne ensuite St
-2 CONC iring-Wendel comme lieu d’origine de Mme Rinner née Walter.
+2 CONC iring-Wendel comme lieu d’origine de Mme Rinner née Walter. Le service de l’état civil de Völklingen a orienté la recherche vers les archives municipales. La demande du 27 décembre 2026 porte sur les registres de 1908 de Völkli
+2 CONC ngen et de Großrosseln. Leur réponse automatique annonce un traitement le 4 janvier 2027. La commune de naissance de Rose reste inconnue.
+1 SOUR @SVKA1908@
+1 SOUR @SVK1@
 1 SOUR @SL9@
 1 SOUR @SFAMR1@
 1 SOUR @SLY1@
@@ -1747,7 +1750,6 @@
 2 SOUR @SJO10@
 2 SOUR @SJO11@
 1 FAMC @F25@
-2 STAT challenged
 1 FAMS @F12@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Mère probable d’Émile. Domestique à Sainte-Marie-aux-Chênes, elle signe « Margareta Leydinger geb. Mohr » en janvier 1904. Ses parents sont à Pflugscheid. Le couple déclare son fils Johann en août. Les mots allemands « neun u
@@ -1757,6 +1759,9 @@
 2 CONC onds 1675 W des Archives de la Moselle couvre cette seconde publication. La présence d’un dossier à son nom reste à vérifier. Le mariage d’Anne Barbe Mohr à Paris en 1934 situe sa mère Anne à Sainte-Marie-aux-Chênes. La paren
 2 CONC té de cette Anne avec Marguerite reste à vérifier. En 1910, un avis du tribunal réunit à Pflugscheidt les noms de ses deux parents. En février 1932, la presse rapporte les noces d’or d’un mineur retraité du même nom que son p
 2 CONC ère.
+1 SOUR @SSM18821@
+1 SOUR @SSM18822@
+1 SOUR @SSM1405@
 1 SOUR @SLY23@
 1 SOUR @SMND1@
 1 SOUR @SMND4@
@@ -2826,25 +2831,22 @@
 1 NAME Jakob /MOHR/
 2 GIVN Jakob
 2 SURN MOHR
+1 NAME Jacob /MOHR/
+2 TYPE aka
+2 GIVN Jacob
+2 SURN MOHR
+2 SOUR @SSM18821@
 1 SEX M
 1 BIRT
 2 DATE 3 JUN 1858
 2 PLAC Schwarzenholz, Sarre, Allemagne
-2 SOUR @SSWM5@
-2 SOUR @SSW1@
-2 SOUR @SSWM4@
-2 SOUR @SMV3@
-2 SOUR @SMV4@
-2 SOUR @SMV2@
+2 SOUR @SSM18821@
+2 SOUR @SSM1405@
 1 DEAT
 2 DATE 14 OCT 1937
 2 PLAC Pflugscheid, Sarre, Allemagne
-2 SOUR @SSWM5@
-2 SOUR @SSW1@
-2 SOUR @SSWM4@
+2 SOUR @SSM1405@
 2 SOUR @SMV3@
-2 SOUR @SMV4@
-2 SOUR @SMV2@
 1 PROP
 2 DATE 7 NOV 1910
 2 PLAC Pflugscheid, Sarre, Allemagne
@@ -2853,15 +2855,23 @@
 2 SOUR @SAMW88@
 2 NOTE Le tribunal cite les deux époux au registre de Güchenbach, article 752, 2 Kurzstraße. La date est celle de la première publication.
 1 OCCU Mineur
+2 DATE 18 JAN 1882
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSM18821@
+1 OCCU Mineur
 2 DATE 1904
 2 PLAC Pflugscheid, Sarre, Allemagne
 2 SOUR @SLY23@
+1 FAMC @F50@
 1 FAMS @F25@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Mineur à Pflugscheid au mariage de sa fille en 1904. Un mineur retraité du même nom figure dans l’annuaire de 1927. Le livre de Bernd Gauer suit sa famille jusque vers 1730. Falk renvoie à la notice 1405 de Gauer pour le couple e
-2 CONC t aux numéros 551 et 552 d’un autre livre de Schwarzenholz. Chercher les parents de Jakob dans son baptême de juin 1858 au Kb 3. Les Peter Mohr du XVIIIᵉ siècle restent hors de l’ascendance. Le tribunal de Sarrebruck désigne Ja
-2 CONC kob Mohr, mineur, et Anna née Weiß comme propriétaires du 2 Kurzstraße à Pflugscheidt en 1910. L’annuaire de 1927 donne cette même adresse pour Jakob. Un article paru en 1932 annonce les noces d’or du mineur retraité Jakob Moh
-2 CONC r et raconte l’expulsion de sa famille de Lorraine en 1919. Le rapprochement est probable, car le lieu, le métier et l’année du mariage concordent. La femme et les enfants ne sont pas nommés dans l’article.
+1 NOTE Jacob dans le mariage civil n° 4 du 18 janvier 1882. Né le 3 juin 1858 à Schwarzenholz, il y vit et travaille comme mineur. Sa mère Elisabeth Mohr est célibataire. Le registre ne nomme aucun père. Le baptême du Kb 3 aiderait à id
+2 CONC entifier la famille d’Elisabeth. Mineur à Pflugscheid au mariage de sa fille en 1904. Le foyer 1405 de Gauer donne son décès le 14 octobre 1937, à vérifier à Riegelsberg. Le tribunal de Sarrebruck désigne Jakob Mohr, mineur, e
+2 CONC t Anna née Weiß comme propriétaires du 2 Kurzstraße à Pflugscheidt en 1910. L’annuaire de 1927 donne cette même adresse pour Jakob. Un article paru en 1932 annonce les noces d’or du mineur retraité Jakob Mohr et raconte l’ex
+2 CONC pulsion de sa famille de Lorraine en 1919. Le rapprochement est probable, car le lieu, le métier et l’année du mariage concordent. La femme et les enfants ne sont pas nommés dans l’article.
+1 SOUR @SSM18821@
+1 SOUR @SSM18822@
+1 SOUR @SSM1405@
 1 SOUR @SSWM5@
 1 SOUR @SSW1@
 1 SOUR @SCGPM57@
@@ -2897,16 +2907,21 @@
 1 NAME Anna /WEIS/
 2 GIVN Anna
 2 SURN WEIS
+1 NAME Anna /WEIẞ/
+2 TYPE aka
+2 GIVN Anna
+2 SURN WEIẞ
+2 SOUR @SSM18821@
 1 SEX F
 1 BIRT
-2 DATE AUG 1859
+2 DATE 13 AUG 1859
 2 PLAC Schwarzenholz, Sarre, Allemagne
-2 SOUR @SMV4@
-2 SOUR @SKBANNAR@
-2 SOUR @SMZM1859@
+2 SOUR @SSM18821@
+2 SOUR @SSM1405@
 1 DEAT
 2 DATE 28 APR 1933
 2 PLAC Pflugscheid, Sarre, Allemagne
+2 SOUR @SSM1405@
 2 SOUR @SMV4@
 2 SOUR @SKBANNAR@
 1 PROP
@@ -2917,14 +2932,15 @@
 2 SOUR @SAMW88@
 2 NOTE Le tribunal cite les deux époux au registre de Güchenbach, article 752, 2 Kurzstraße. La date est celle de la première publication.
 1 FAMC @F51@
-2 STAT challenged
 1 FAMS @F25@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Le mariage de sa fille en 1904 nomme Anna Weis à Pflugscheid. Vogt et Falk proposent Peter Weis et Anna Maria Leinenbach pour parents. Falk la nomme Anna-Katharina, née le 13 août. Lecoeuvre indique le 5 août et donne pour parents l
-2 CONC e couple que d’autres placent une génération plus haut. Vérifier le baptême dans le Kb 3 de Schwarzenholz. Le livre de Gauer remonte au moins à 1797 dans cette famille. Cette indication ne départage pas les filiations. Le tribuna
-2 CONC l de Sarrebruck désigne Jakob Mohr, mineur, et Anna née Weiß comme propriétaires du 2 Kurzstraße à Pflugscheidt en 1910. L’annuaire de 1927 donne cette même adresse pour Jakob. Un article paru en 1932 annonce les noces d’or d
-2 CONC u mineur retraité Jakob Mohr et raconte l’expulsion de sa famille de Lorraine en 1919. Le rapprochement est probable, car le lieu, le métier et l’année du mariage concordent. La femme et les enfants ne sont pas nommés dans l’ar
-2 CONC ticle.
+1 NOTE L’acte de 1882 porte Anna Weiß, née le 13 août 1859 à Schwarzenholz, fille de Peter Weiß, mineur retraité, et d’Anna Maria Leinenbach. Il écarte le 5 août et la filiation proposée par Lecoeuvre. Son nom devient Anna Weis a
+2 CONC u mariage de Margareta en 1904. Le foyer 1405 de Gauer donne les prénoms Anna Catharina et un décès le 28 avril 1933 à Pflugscheid, à contrôler dans le registre. Le tribunal de Sarrebruck désigne Jakob Mohr, mineur, et Anna née W
+2 CONC eiß comme propriétaires du 2 Kurzstraße à Pflugscheidt en 1910. L’annuaire de 1927 donne cette même adresse pour Jakob. Un article paru en 1932 annonce les noces d’or du mineur retraité Jakob Mohr et raconte l’expulsion de s
+2 CONC a famille de Lorraine en 1919. Le rapprochement est probable, car le lieu, le métier et l’année du mariage concordent. La femme et les enfants ne sont pas nommés dans l’article.
+1 SOUR @SSM18821@
+1 SOUR @SSM18822@
+1 SOUR @SSM1405@
 1 SOUR @SSWM5@
 1 SOUR @SSWM4@
 1 SOUR @SCGPM57@
@@ -3361,8 +3377,12 @@
 1 FAMS @F36@
 1 NOTE Le matricule 5 116 du 22ᵉ de ligne décrit un cloutier né à Morsbach le 11 mai 1789, fils de Nicolas et d’Élisabeth Muller. Il entre au corps le 24 avril 1808. Le décès de François en 1888 donne Peter Müller, cloutier, et Kath
 2 CONC arina Mathieu comme parents. Pour relier le soldat au père de François, il reste à contrôler le mariage du 29 avril 1815 à Saint-Avold. Dans les relevés de Moselle, une recherche en 1815 avec Catherine Mathieu pour épouse et Nicol
-2 CONC as et Élisabeth Muller pour parents retrouve un marié né en 1789. Les noms des parents restent masqués dans l’aperçu.
+2 CONC as et Élisabeth Muller pour parents retrouve un marié né en 1789. Les noms des parents restent masqués dans l’aperçu. Le tome 2 de Saint-Avold couvre le 29 avril 1815. Rechercher aussi le mariage du fils en 1842 au tome 3. La tabl
+2 CONC e de Morsbach débute en 1794, cinq ans après la naissance du cloutier.
 1 NOTE Liste Muller, numéro d’origine 104. Filiation familiale à vérifier par les actes.
+1 SOUR @SPRSA2@
+1 SOUR @SPRSA3@
+1 SOUR @SPRMOR@
 1 SOUR @SPMH1@
 1 SOUR @SPMH2@
 1 SOUR @SPMH3@
@@ -3432,8 +3452,10 @@
 2 DATE 4 AUG 1843
 2 PLAC Betting-lès-Saint-Avold
 1 FAMS @F37@
-1 NOTE Aussi Davailon.
+1 NOTE Aussi Davailon. La table de Betting 57-073 couvre le mariage attribué au 2 pluviôse an XIII, le 22 janvier 1805. Vérifier les noms de ses parents avant de chercher leur union à Henriville.
 1 NOTE Liste Muller, numéro d’origine 107. Filiation familiale à vérifier par les actes.
+1 SOUR @SPRBET@
+1 SOUR @SPRHEN@
 1 SOUR @SE@
 1 SOUR @SM14@
 0 @I76@ INDI
@@ -3449,10 +3471,15 @@
 2 PLAC Hestroff
 1 OCCU Tisserand de lin
 2 SOUR @SMD8@
+1 OCCU Tisserand de lin
+2 SOUR @SPRHES@
 1 FAMC @F76@
 1 FAMS @F38@
-1 NOTE Tisserand de lin, Leinweber dans l’acte de décès de son fils Jakob en 1895. Aussi Dorr ou Dohr. Dernier domicile à Hestroff.
+1 NOTE Tisserand de lin, Leinweber dans l’acte de décès de son fils Jakob en 1895. Aussi Dorr ou Dohr. Dernier domicile à Hestroff. La table 57-322 s’arrête en 1803. Pour les noces de 1820 et de 1845, consulter la reconstitution de Mans
+2 CONC ion et Sindt, Hestroff 1620–1907, rayon C6 du Cercle généalogique du Pays messin.
 1 NOTE Liste Muller, numéro d’origine 108. Filiation familiale à vérifier par les actes.
+1 SOUR @SPRHES@
+1 SOUR @SC6HES@
 1 SOUR @SPMH28@
 1 SOUR @SPMH36@
 1 SOUR @SMD8@
@@ -3474,8 +3501,11 @@
 2 STAT challenged
 1 FAMS @F38@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Anna Kiefer dans l’acte de décès de son fils en 1895. Son dernier domicile était Hestroff. Le mariage de ses parents à Hestroff est proposé par Jean-Pierre Conter et reste à vérifier.
+1 NOTE Anna Kiefer dans l’acte de décès de son fils en 1895. Son dernier domicile était Hestroff. Le mariage de ses parents à Hestroff est proposé par Jean-Pierre Conter et reste à vérifier. La table 57-322 s’arrête en 1803. Pour le
+2 CONC s noces de 1820 et de 1845, consulter la reconstitution de Mansion et Sindt, Hestroff 1620–1907, rayon C6 du Cercle généalogique du Pays messin.
 1 NOTE Liste Muller, numéro d’origine 109. Filiation familiale à vérifier par les actes.
+1 SOUR @SPRHES@
+1 SOUR @SC6HES@
 1 SOUR @SPRHL42@
 1 SOUR @SPMH28@
 1 SOUR @SPMH36@
@@ -4242,10 +4272,28 @@
 1 SOUR @SLY27@
 1 SOUR @SSC5@
 1 SOUR @SSC7@
+0 @I101@ INDI
+1 NAME Elisabeth /MOHR/
+2 GIVN Elisabeth
+2 SURN MOHR
+1 SEX F
+1 FAMS @F50@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE L’acte de mariage n° 4 de 1882 désigne Elisabeth Mohr comme mère de Jacob. Célibataire et sans profession indiquée, elle réside à Schwarzenholz. Aucun père ne figure dans la filiation du marié. La naissance civile du 3 juin 18
+2 CONC 58 et le baptême dans le Kb 3 restent à retrouver. Écarter l’épouse de Nikolaus Martin, une homonyme donnée pour morte en avril 1855, trois ans avant la naissance de Jacob.
+1 SOUR @SSM18821@
+1 SOUR @SSM1405@
+1 SOUR @SKBT382@
+1 SOUR @SEM1855@
 0 @I102@ INDI
 1 NAME Peter /WEIS/
 2 GIVN Peter
 2 SURN WEIS
+1 NAME Peter /WEIẞ/
+2 TYPE aka
+2 GIVN Peter
+2 SURN WEIẞ
+2 SOUR @SSM18821@
 1 SEX M
 1 BIRT
 2 DATE 22 JUL 1828
@@ -4259,15 +4307,20 @@
 2 SOUR @SSW2@
 2 SOUR @SSW4@
 2 SOUR @SSW8@
+1 OCCU Mineur retraité
+2 DATE 18 JAN 1882
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSM18821@
 1 FAMS @F966111@
 1 FAMC @F102@
 2 STAT challenged
 1 FAMS @F51@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mineur de Schwarzenholz, veuf de Katharina Ziegler au moment du mariage proposé avec Anna Maria. L’identité de leur fille Anne est à contrôler en 1859. Le livre de Thalexweiler donne à ses parents présumés une fille Maria né
-2 CONC e à Ensdorf en 1823. Il renvoie aux livres d’Ensdorf et de Lisdorf pour les autres enfants. Le relevé de rfalk1 renvoie aux notices 870 pour la naissance, 872 pour le mariage et le décès et 2108 chez Bernd Gauer. À comparer au bap
-2 CONC tême de 1828 dans le Kb 2.
+1 NOTE Dans le mariage civil de sa fille Anna en 1882, Peter Weiß est mineur retraité à Schwarzenholz. Un premier mariage avec Katharina Ziegler est proposé dans les relevés. Le livre de Thalexweiler donne à ses parents présumés une fil
+2 CONC le Maria née à Ensdorf en 1823. Il renvoie aux livres d’Ensdorf et de Lisdorf pour les autres enfants. Le relevé de rfalk1 renvoie aux notices 870 pour la naissance, 872 pour le mariage et le décès et 2108 chez Bernd Gauer. À com
+2 CONC parer au baptême de 1828 dans le Kb 2.
+1 SOUR @SSM18821@
+1 SOUR @SSM1405@
 1 SOUR @SRSRT544@
 1 SOUR @SRSRT374@
 1 SOUR @SRSRB503@
@@ -4301,9 +4354,12 @@
 2 STAT challenged
 1 FAMS @F51@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Trois relevés sur Schwarzenholz donnent cette épouse à Peter Weis. Le lien avec la mère de Marguerite reste à vérifier. Chez rfalk1, le renvoi 458 concerne la naissance et le 872 le mariage. Les références à Gauer sont 2108 et 1
-2 CONC 167. Le Kb 1 couvre 1823.
+1 NOTE Anna Maria née Leinenbach et Peter Weiß sont nommés comme parents d’Anna dans l’acte de 1882. Ils habitent Schwarzenholz. Les dates de naissance et de décès viennent de relevés. Chez rfalk1, le renvoi 458 concerne la naissanc
+2 CONC e et le 872 le mariage. Les références à Gauer sont 2108 et 1167. Le Kb 1 couvre 1823. La petite Anna Maria de 1845 a pour mère une homonyme née en 1810 selon une autre reconstitution. Sa place dans ce foyer est incertaine.
+1 SOUR @SAM1845@
+1 SOUR @SAM1810@
+1 SOUR @SSM18821@
+1 SOUR @SSM1405@
 1 SOUR @SMV4@
 1 SOUR @SMV6@
 1 SOUR @SSW3@
@@ -4661,7 +4717,10 @@
 2 SOUR @SCH12@
 1 FAMS @F62@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE L’acte de mariage de son fils Jean donne la date de son décès à Altenstadt. Sa naissance dans le Palatinat reste à vérifier.
+1 NOTE L’acte de mariage de son fils Jean donne la date de son décès à Altenstadt. Sa naissance dans le Palatinat reste à vérifier. Le registre luthérien de Rechtenbach, volume 06, microfiche 06/1, couvre septembre 1792. Le registre alp
+2 CONC habétique des familles débute en 1819, trois ans après le mariage proposé à Altenstadt. Seules les notices ont été consultées. La confession de Salomée reste à établir.
+1 SOUR @SRB51924@
+1 SOUR @SRB51933@
 1 SOUR @SCH12@
 1 SOUR @SH3@
 1 SOUR @SH19@
@@ -6641,7 +6700,13 @@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le cordonnier de Schwarzenholz est donné comme fils d’un tailleur de Saarwellingen. Peter chez ejacobs, Andreas Peter chez go2sellef. Même naissance à Saarwellingen, mais le jour du décès diffère, le 10 ou le 18 juin 1866. Vérif
-2 CONC ier le Kb 8 de Schwarzenholz.
+2 CONC ier le Kb 8 de Schwarzenholz. Deux autres relevés privilégient le 10. Les deux Peter de 1785 et 1796 sont attribués au foyer Becker. Un relevé donne Katharina Seiwert pour mère du cadet, mais le remariage avec Johann daterait du 2
+2 CONC 3 novembre 1803 à Beckingen.
+1 SOUR @SPL1866@
+1 SOUR @SPL1796@
+1 SOUR @SPL1785@
+1 SOUR @SJL1803@
+1 SOUR @SJL1780@
 1 SOUR @SSW6@
 1 SOUR @SSW3@
 1 SOUR @SSW12@
@@ -6677,7 +6742,8 @@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Également inscrite sous la graphie Spath. Le relevé propose une inhumation le 2 janvier 1849 à Schwarzenholz et indique uniquement le nom de sa mère. Chez go2sellef, Johann Müller est donné pour père. Le Kb 4 de Brotdorf permettra
-2 CONC it de vérifier le baptême et une éventuelle reconnaissance.
+2 CONC it de vérifier le baptême et une éventuelle reconnaissance. Un autre relevé donne le 6 septembre 1793 à Brotdorf au lieu du 27 janvier 1795. Le mariage et le décès concordent. Vérifier les deux baptêmes avant de retenir un jour.
+1 SOUR @SSP1793@
 1 SOUR @SSW7@
 1 SOUR @SSW15@
 1 SOUR @SSW16@
@@ -9623,18 +9689,22 @@
 2 GIVN Marguerite
 2 SURN SCHMITT
 1 SEX F
+1 FAMC @F393@
+2 STAT challenged
 1 FAMS @F196@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Épouse d’Eugène. Le mariage de leur fils Charles en 1822 donne le même patronyme aux deux parents. Une généalogie propose un baptême le 14 mai 1755 à Forbach, fille de Jean Thibaut Schmitt et d’Anne Catherine Lutz. Vérifier l
 2 CONC es parents dans le mariage attribué au 24 messidor an V, le 12 juillet 1797.
 1 SOUR @SSC10@
+1 SOUR @SVSG22@
+1 SOUR @SDB77185@
+1 SOUR @SDB77186@
 1 SOUR @SSC18@
 1 SOUR @SSC19@
 1 SOUR @SSC11@
 1 SOUR @SVSO1@
 1 SOUR @SVSO2@
 1 SOUR @SVSO16@
-1 SOUR @SVSG22@
 0 @I394@ INDI
 1 NAME Christophe /BODOT/
 2 GIVN Christophe
@@ -9652,11 +9722,20 @@
 1 OCCU Pâtre
 2 SOUR @SSC26@
 2 SOUR @SSC27@
+1 FAMC @F394@
+2 STAT challenged
 1 FAMS @F197@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Manœuvre en 1822, pâtre selon le remariage de sa fille. À son décès à onze heures du matin, à 52 ans, il est dit mari de Marguerite Schoenherr.
+1 NOTE Manœuvre en 1822, pâtre selon le remariage de sa fille. À son décès à onze heures du matin, à 52 ans, il est dit mari de Marguerite Schoenherr. L’arbre Dancourt–Boudry donne les mêmes décès pour les époux et cite leur fill
+2 CONC e Anne Élisabeth. Il propose une naissance le 29 octobre 1776 à Farschviller, compatible avec les 52 ans déclarés en mars 1829. Vérifier le baptême avant de retenir la filiation.
 1 SOUR @SSC34@
 1 SOUR @SSC35@
+1 SOUR @SDB77188@
+1 SOUR @SDB77189@
+1 SOUR @SDB77215@
+1 SOUR @SDB77216@
+1 SOUR @SPRFAR@
+1 SOUR @SB4FAR@
 1 SOUR @SSC26@
 1 SOUR @SSC27@
 1 SOUR @SSC10@
@@ -9671,11 +9750,17 @@
 2 PLAC Verrerie-Sophie
 2 SOUR @SSC26@
 2 SOUR @SSC27@
+1 FAMC @F395@
+2 STAT challenged
 1 FAMS @F197@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Nommée dans la déclaration du décès de Christophe Bodeau en mars 1829. Son propre décès suit de six semaines.
+1 NOTE Nommée dans la déclaration du décès de Christophe Bodeau en mars 1829. Son propre décès suit de six semaines. Une généalogie propose le 22 septembre 1773 dans le secteur de Freyming et de Merlebach, sous le nom moderne de la comm
+2 CONC une. La paroisse et les parents restent à établir.
 1 SOUR @SSC34@
 1 SOUR @SSC35@
+1 SOUR @SDB77189@
+1 SOUR @SDB77217@
+1 SOUR @SDB77218@
 1 SOUR @SSC26@
 1 SOUR @SSC27@
 1 SOUR @SSC10@
@@ -9740,9 +9825,13 @@
 2 SOUR @SSC16@
 1 FAMS @F199@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Adam au baptême de Louise, Jean Adam à son décès à quatre heures du matin en 1813. L’acte le donne âgé de 50 ans et marié à Élisabeth Schmitt.
-1 SOUR @SSC30@
+1 NOTE Adam au baptême de Louise, Jean Adam à son décès à quatre heures du matin en 1813. L’acte le donne âgé de 50 ans et marié à Élisabeth Schmitt. Le couple homonyme de Climbach, mort en 1823 et 1800 selon Dancourt–Boudry, es
+2 CONC t écarté. Les actes du foyer de Verrerie-Sophie donnent 1813 et 1814.
 1 SOUR @SSC31@
+1 SOUR @SSC32@
+1 SOUR @SDB77522@
+1 SOUR @SDB14537@
+1 SOUR @SSC30@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
@@ -9757,9 +9846,12 @@
 2 SOUR @SSC32@
 1 FAMS @F199@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Originaire de Verrerie-Sophie selon le baptême de Louise. Veuve de Jean Adam Walter, elle meurt le 5 février 1814 à onze heures du soir, à 64 ans.
-1 SOUR @SSC32@
+1 NOTE Originaire de Verrerie-Sophie selon le baptême de Louise. Veuve de Jean Adam Walter, elle meurt le 5 février 1814 à onze heures du soir, à 64 ans. Le couple homonyme de Climbach, mort en 1823 et 1800 selon Dancourt–Boudry, est éca
+2 CONC rté. Les actes du foyer de Verrerie-Sophie donnent 1813 et 1814.
 1 SOUR @SSC31@
+1 SOUR @SSC32@
+1 SOUR @SDB77522@
+1 SOUR @SDB14537@
 1 SOUR @SSC30@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
@@ -9838,7 +9930,12 @@
 1 FAMS @F206@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Né à Schwarzenholz, ce tailleur est installé à Saarwellingen selon les reconstitutions.
+1 NOTE Né à Schwarzenholz, ce tailleur est installé à Saarwellingen selon les reconstitutions. Le relevé de Suzanne Jans distingue deux Peter dans le premier foyer. Wolfgang Scherer situe les secondes noces le 23 novembre 1803 à Beckingen
+2 CONC .
+1 SOUR @SJL1780@
+1 SOUR @SJL1803@
+1 SOUR @SPL1785@
+1 SOUR @SPL1796@
 1 SOUR @SRSR824@
 1 SOUR @SRSR825@
 1 SOUR @SSW12@
@@ -9867,7 +9964,11 @@
 1 FAMS @F206@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Épouse de Johann Leinenbach, selon la généalogie de Kurt Grathwohl. D’après go2sellef, elle aurait perdu ses parents à deux ans, son père le 26 février et sa mère le 16 septembre 1762.
+1 NOTE Épouse de Johann Leinenbach, selon la généalogie de Kurt Grathwohl. D’après go2sellef, elle aurait perdu ses parents à deux ans, son père le 26 février et sa mère le 16 septembre 1762. Vérifier quelle épouse est nommée au ba
+2 CONC ptême de Peter en février 1796. Le second mariage de Johann serait postérieur de sept ans.
+1 SOUR @SJL1780@
+1 SOUR @SJL1803@
+1 SOUR @SPL1796@
 1 SOUR @SSW14@
 1 SOUR @SSW13@
 1 SOUR @SSW6@
@@ -13977,7 +14078,10 @@
 1 SEX M
 1 FAMS @F390@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Tisserand à Berviller. Il assiste au mariage de son fils en 1777 et trace une croix.
+1 NOTE Tisserand à Berviller. Il assiste au mariage de son fils en 1777 et trace une croix. Le couple homonyme marié à Berviller le 17 janvier 1748 reste à identifier. Selon Idalino Marcio, Johann serait né à Berus le 11 octobre 1708 de C
+2 CONC hristoph Engler et Anna Katharina Linseler et mort à Berviller le 16 septembre 1778. André manque sur cette fiche.
+1 SOUR @SEG1748@
+1 SOUR @SEG1780@
 1 SOUR @SFK17@
 1 SOUR @SFKG20@
 0 @I781@ INDI
@@ -13987,7 +14091,9 @@
 1 SEX F
 1 FAMS @F390@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Nommée au mariage de son fils André en 1777.
+1 NOTE Nommée au mariage de son fils André en 1777. Une Anne Schneider, épouse de Johann Engler, serait morte à Berviller le 25 janvier 1780. Sa naissance estimée vers 1700 cadre mal avec celle d’André en 1755.
+1 SOUR @SEG1780@
+1 SOUR @SEG1748@
 1 SOUR @SFK17@
 1 SOUR @SFKG20@
 0 @I782@ INDI
@@ -14102,13 +14208,145 @@
 1 DEAT
 2 DATE 16 MAR 1765
 2 PLAC Verrerie-Sophie
+1 FAMC @F785@
+2 STAT challenged
 1 FAMS @F392@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Première épouse de Martin. Un tableau plus récent du même auteur écrit Kirner. Elle meurt à Verrerie-Sophie à 43 ans, cinq ans après le départ de la Forêt-Noire. Martin se remarie dix semaines plus tard.
+1 NOTE Première épouse de Martin. Un tableau plus récent du même auteur écrit Kirner. Elle meurt à Verrerie-Sophie à 43 ans, cinq ans après le départ de la Forêt-Noire. Martin se remarie dix semaines plus tard. Sous les formes Kirne
+2 CONC r ou Koemer, la compilation Dancourt–Boudry la rattache à un couple mort à Schollach. Vérifier son baptême à Urach avant de retenir cette ascendance. Les cinq fiches plus anciennes reprennent une même compilation.
+1 SOUR @SVSG21@
+1 SOUR @SDB77201@
+1 SOUR @SDB77202@
+1 SOUR @SVSG18@
 1 SOUR @SVSO15@
 1 SOUR @SVSO17@
 1 SOUR @SDHM1@
+0 @I786@ INDI
+1 NAME Jean Thibaut /SCHMITT/
+2 GIVN Jean Thibaut
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE ABT 1728
+2 SOUR @SDB77185@
+2 SOUR @SDB77186@
+1 DEAT
+2 DATE 9 JAN 1782
+2 PLAC Forbach
+2 SOUR @SDB77185@
+2 SOUR @SDB77186@
+1 FAMS @F393@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hypothèse de la généalogie Dancourt–Boudry. Couvreur selon la compilation. Elle propose Georges Schmitt et Catherine Zieger pour parents. Le mariage de Marguerite en 1797 puis son baptême en 1755 doivent confirmer le lien.
+1 SOUR @SVSG22@
+1 SOUR @SDB77185@
+1 SOUR @SDB77186@
+0 @I787@ INDI
+1 NAME Anne Catherine /LUTZ/
+2 GIVN Anne Catherine
+2 SURN LUTZ
+1 SEX F
+1 FAMS @F393@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hypothèse de la généalogie Dancourt–Boudry. Baptême proposé à Forbach le 1ᵉʳ mai 1731. Les noms de Jean Adam Lutz et Christine Rewer restent à vérifier au registre.
+1 SOUR @SVSG22@
+1 SOUR @SDB77185@
+1 SOUR @SDB77186@
+0 @I788@ INDI
+1 NAME Christophe /BODO/
+2 GIVN Christophe
+2 SURN BODO
+1 SEX M
+1 BIRT
+2 DATE 15 OCT 1745
+2 PLAC Farschviller
+2 SOUR @SDB77188@
+2 SOUR @SDB77215@
+1 DEAT
+2 DATE 17 JUN 1825
+2 PLAC Farschviller
+2 SOUR @SDB77188@
+2 SOUR @SDB77215@
+1 FAMS @F394@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hypothèse de la généalogie Dancourt–Boudry. Berger et manœuvre selon la compilation. Mariage proposé le 20 février 1770 à Farschviller. Rechercher Charles Bodo et Anne Catherine Borcker dans les actes. Plusieurs épouses sont at
+2 CONC tribuées à ce Christophe.
+1 SOUR @SDB77188@
+1 SOUR @SDB77215@
+1 SOUR @SDB77216@
+1 SOUR @SPRFAR@
+1 SOUR @SB4FAR@
+0 @I789@ INDI
+1 NAME Catherine /STEININGER/
+2 GIVN Catherine
+2 SURN STEININGER
+1 SEX F
+1 BIRT
+2 DATE 14 JUN 1748
+2 PLAC Farschviller
+2 SOUR @SDB77188@
+2 SOUR @SDB77215@
+1 DEAT
+2 DATE 6 NOV 1798
+2 PLAC Farschviller
+2 SOUR @SDB77188@
+2 SOUR @SDB77215@
+1 FAMS @F394@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hypothèse de la généalogie Dancourt–Boudry. Wenceslas Steininger et Anne Marie Schreiner sont les parents proposés. La compilation lui attribue aussi deux enfants après la date indiquée pour son décès. Contrôler chaque baptêm
+2 CONC e.
+1 SOUR @SDB77188@
+1 SOUR @SDB77215@
+1 SOUR @SDB77216@
+1 SOUR @SPRFAR@
+1 SOUR @SB4FAR@
+0 @I790@ INDI
+1 NAME Simon /SCHOENHERR/
+2 GIVN Simon
+2 SURN SCHOENHERR
+1 SEX M
+1 BIRT
+2 DATE ABT 1738
+2 SOUR @SDB77189@
+2 SOUR @SDB77217@
+1 DEAT
+2 DATE 26 JAN 1788
+2 SOUR @SDB77189@
+2 SOUR @SDB77217@
+1 FAMS @F395@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hypothèse de la généalogie Dancourt–Boudry. La compilation propose un mariage le 27 octobre 1772 dans le secteur de Freyming puis une seconde épouse en 1786. Vérifier les noms de Jean Schoenherr et Marguerite Tacqueret dans le reg
+2 CONC istre.
+1 SOUR @SDB77189@
+1 SOUR @SDB77217@
+1 SOUR @SDB77218@
+0 @I791@ INDI
+1 NAME Élisabeth /ULLY/
+2 GIVN Élisabeth
+2 SURN ULLY
+1 SEX F
+1 BIRT
+2 DATE 10 FEB 1744
+2 SOUR @SDB77189@
+2 SOUR @SDB77217@
+1 DEAT
+2 DATE 16 DEC 1785
+2 SOUR @SDB77189@
+2 SOUR @SDB77217@
+1 FAMS @F395@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hypothèse de la généalogie Dancourt–Boudry. Aussi Ulli. Rechercher la mention d’un veuvage de Jean Sosson lors du mariage proposé en 1772. Le premier mariage daterait du 13 mai 1766. Les parents proposés sont Jean Ully et Cather
+2 CONC ine Muller.
+1 SOUR @SDB77189@
+1 SOUR @SDB77217@
+1 SOUR @SDB77218@
 0 @I820@ INDI
 1 NAME Franz /JÄGER/
 2 GIVN Franz
@@ -14201,7 +14439,9 @@
 1 FAMS @F412@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE L’index de Bous cite une union avec Anna Maria Neu. Le tailleur né en 1750 serait issu de l’union suivante, avec Margarethe Engstler.
+1 NOTE L’index de Bous cite une union avec Anna Maria Neu. Le tailleur né en 1750 serait issu de l’union suivante, avec Margarethe Engstler. Scherer cite trois mariages, avec Anna Maria Neu en 1727, Margaretha Kutscher en 1741 puis Margare
+2 CONC tha Engstler en 1742. Il le dit cultivateur et Meier à Schwarzenholz.
+1 SOUR @SJLMER@
 1 SOUR @SRSRB247@
 1 SOUR @SRSRP75@
 1 SOUR @SRSR1648@
@@ -14228,7 +14468,8 @@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le relevé de Kurt Grathwohl donne quatre enfants à Margarethe et Johann, trois filles puis le futur tailleur. Les deux généalogies situent la naissance au Geisweilerhof. La date de 1718 et le mariage proposé des parents en 1706 sera
-2 CONC ient à rechercher dans le livre de familles Fb 4 de Reimsbach.
+2 CONC ient à rechercher dans le livre de familles Fb 4 de Reimsbach. Scherer situe le baptême au 27 février 1718, un remariage avec Adam Habs au 10 septembre 1756 et le décès au 5 janvier 1783 au lieu du 5 juin. Vérifier les deux mois.
+1 SOUR @SME1783@
 1 SOUR @SRSR825@
 1 SOUR @SSW13@
 1 SOUR @SRSR824@
@@ -19080,6 +19321,52 @@
 1 SOUR @SDHM2@
 1 SOUR @SLCT1@
 1 SOUR @SSGW1@
+0 @I1570@ INDI
+1 NAME Michael /KIRNER/
+2 GIVN Michael
+2 SURN KIRNER
+1 SEX M
+1 BIRT
+2 DATE ABT 1684
+2 SOUR @SDB77201@
+2 SOUR @SDB77202@
+1 DEAT
+2 DATE 4 AUG 1741
+2 PLAC Schollach (Forêt-Noire)
+2 SOUR @SDB77201@
+2 SOUR @SDB77202@
+1 FAMC @F1570@
+2 STAT challenged
+1 FAMS @F785@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hypothèse de la généalogie Dancourt–Boudry. Dit Michael II dans la compilation. Vérifier les parents de Gertrud à Urach en 1722, puis le décès de Michael à Schollach.
+1 SOUR @SVSG21@
+1 SOUR @SDB77201@
+1 SOUR @SDB77202@
+1 SOUR @SDB77203@
+1 SOUR @SDB77204@
+0 @I1571@ INDI
+1 NAME Eva /ZÄHRINGER/
+2 GIVN Eva
+2 SURN ZÄHRINGER
+1 SEX F
+1 BIRT
+2 DATE ABT 1678
+2 SOUR @SDB77202@
+2 SOUR @SDB77201@
+1 DEAT
+2 DATE 27 OCT 1742
+2 PLAC Schollach (Forêt-Noire)
+2 SOUR @SDB77202@
+2 SOUR @SDB77201@
+1 FAMS @F785@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hypothèse de la généalogie Dancourt–Boudry. Épouse proposée de Michael Kirner. Son décès à Schollach suivrait de quatorze mois celui de Michael.
+1 SOUR @SVSG21@
+1 SOUR @SDB77202@
+1 SOUR @SDB77201@
 0 @I1644@ INDI
 1 NAME Johann Peter /FISCHBACH/
 2 GIVN Johann Peter
@@ -19193,7 +19480,9 @@
 1 FAMS @F824@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Bous lui attribue deux unions, avec Margaretha Thönes puis une femme nommée Gill. Le relevé de Grathwohl rattache Johann à la seconde.
+1 NOTE Bous lui attribue deux unions, avec Margaretha Thönes puis une femme nommée Gill. Le relevé de Grathwohl rattache Johann à la seconde. Un relevé le dit cultivateur et situe le premier mariage le 13 janvier 1686 à Roden.
+1 SOUR @SSL1686@
+1 SOUR @SSLROD@
 1 SOUR @SRSRB246@
 1 SOUR @SRSRB290@
 1 SOUR @SRSR3296@
@@ -19218,7 +19507,8 @@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Anna à Bous, Anna Katharina à Püttlingen et Katharina Gertrud chez Grathwohl. Le prénom et la date de naissance restent ouverts. Go2sellef retient Anna Catharina. Les index donnent un couple Gill et Franck à Schwarzenholz sans étab
-2 CONC lir sa filiation.
+2 CONC lir sa filiation. Le relevé de Scherer propose également une filiation pour l’épouse Gill de Simon.
+1 SOUR @SLGILL@
 1 SOUR @SRSR1649@
 1 SOUR @SRSR824@
 1 SOUR @SRSR1648@
@@ -22769,7 +23059,9 @@
 1 NOTE Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Éric Pfeiffer lui attribue la mairie de Siewiller de 1684 à 1690 et le titre de maître des grandes œuvres. La naissance proposée à See en 1645 reste introuvable. D’autres arbres donnent 1647 ou environ 1655. Le prénom de Veit fi
-2 CONC gure avec celui d’Agnès dans un relevé de baptême du Bas-Rhin en 1684. L’union antérieure avec Marie Friedrich et la parenté avec Elias Pircher restent à vérifier.
+2 CONC gure avec celui d’Agnès dans un relevé de baptême du Bas-Rhin en 1684. L’union antérieure avec Marie Friedrich et la parenté avec Elias Pircher restent à vérifier. Le Centre généalogique de l’Alsace Bossue ne signale aucun
+2 CONC e occurrence à Bouquenom dans sa réponse. La graphie Burcker invite à vérifier également les variantes à Siewiller.
+1 SOUR @SBIRCG@
 1 SOUR @SEP3000@
 1 SOUR @SEP6000@
 1 SOUR @SEP6001@
@@ -23443,6 +23735,46 @@
 1 SOUR @SSGW2@
 1 SOUR @SSGW1@
 1 SOUR @SSGW3@
+0 @I3140@ INDI
+1 NAME Georg /KIRNER/
+2 GIVN Georg
+2 SURN KIRNER
+1 SEX M
+1 BIRT
+2 DATE ABT 1645
+2 SOUR @SDB77201@
+2 SOUR @SDB77203@
+1 FAMC @F3140@
+2 STAT challenged
+1 FAMS @F1570@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hypothèse de la généalogie Dancourt–Boudry. Vérifier le lien avec Michael à travers le baptême du fils vers 1684. La génération précédente repose sur des années estimées.
+1 SOUR @SDB77201@
+1 SOUR @SDB77203@
+1 SOUR @SDB77204@
+1 SOUR @SDB77205@
+0 @I3141@ INDI
+1 NAME Katharina /KETTLERER/
+2 GIVN Katharina
+2 SURN KETTLERER
+1 SEX F
+1 BIRT
+2 DATE ABT 1660
+2 SOUR @SDB77201@
+2 SOUR @SDB77203@
+1 DEAT
+2 DATE 28 JUN 1734
+2 PLAC Urach (Forêt-Noire)
+2 SOUR @SDB77201@
+2 SOUR @SDB77203@
+1 FAMS @F1570@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hypothèse de la généalogie Dancourt–Boudry. Dite Katharina III dans cette généalogie. Contrôler son identité au décès d’Urach et rechercher l’union avec Georg Kirner.
+1 SOUR @SDB77201@
+1 SOUR @SDB77203@
+1 SOUR @SDB77204@
 0 @I3288@ INDI
 1 NAME Michael /FISCHBACH/
 2 GIVN Michael
@@ -23582,7 +23914,10 @@
 1 FAMS @F1648@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE La première épouse est Elisabeth Mayer. L’index de Bous donne une seconde épouse à Hermann, Barbara, vers 1673.
+1 NOTE La première épouse est Elisabeth Mayer. L’index de Bous donne une seconde épouse à Hermann, Barbara, vers 1673. Hermann est présenté comme fermier à bail et assesseur d’une juridiction ecclésiastique locale. Un autre relev
+2 CONC é le qualifie de messager du monastère. Les deux fonctions restent à documenter.
+1 SOUR @SHLFER@
+1 SOUR @SHLSEN@
 1 SOUR @SRSR3296@
 1 SOUR @SRSR1648@
 1 SOUR @SRSR3297@
@@ -23693,7 +24028,10 @@
 1 FAMS @F1651@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE L’arbre lui attribue deux filles du même prénom. Chercher les filiations dans les mariages.
+1 NOTE L’arbre lui attribue deux filles du même prénom. Chercher les filiations dans les mariages. Scherer le dit cultivateur et tisserand, fils de Michael Neu et de Barbara Reichert. La chronologie du couple reste à vérifier.
+1 SOUR @SNEU3302@
+1 SOUR @SNEU6604@
+1 SOUR @SNEU6605@
 1 SOUR @SWZ3302@
 1 SOUR @SWZ1651@
 1 SOUR @SWZ6604@
@@ -26398,6 +26736,25 @@
 1 NOTE Verena Wiedmann, née en 1610, dans un arbre. Veronica Widmer, née en 1621 et morte en 1654, dans un autre. Le registre doit trancher.
 1 SOUR @SSGW1@
 1 SOUR @SSGW3@
+0 @I6280@ INDI
+1 NAME Johann /KIRNER/
+2 GIVN Johann
+2 SURN KIRNER
+1 SEX M
+1 BIRT
+2 DATE ABT 1600
+2 SOUR @SDB77203@
+2 SOUR @SDB77205@
+1 DEAT
+2 DATE ABT 1660
+2 SOUR @SDB77203@
+2 SOUR @SDB77205@
+1 FAMS @F3140@
+1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Hypothèse de la généalogie Dancourt–Boudry. Père proposé pour Georg par la compilation Dancourt–Boudry. Les deux années sont approximatives et aucun acte ne permet encore de nommer la mère de Georg.
+1 SOUR @SDB77203@
+1 SOUR @SDB77205@
 0 @I6580@ INDI
 1 NAME Peter /SCHLANG/
 2 GIVN Peter
@@ -26523,7 +26880,12 @@
 1 FAMS @F3302@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le repère retenu par go2sellef correspond au décès de Barbara.
+1 NOTE Le repère retenu par go2sellef correspond au décès de Barbara. Scherer place le décès le 22 septembre 1702. Il propose Theobald Neu, cultivateur et aubergiste, et Maria Friedrich, morts à Saarwellingen en 1671, pour parents de Mich
+2 CONC ael. L’union de 1670 serait postérieure à la naissance de plusieurs enfants. Ces parents restent en dehors de l’arbre.
+1 SOUR @SNEU6604@
+1 SOUR @SNEU6605@
+1 SOUR @SNEUT@
+1 SOUR @SNEUF@
 1 SOUR @SWZ6604@
 1 SOUR @SWZ3302@
 0 @I6605@ INDI
@@ -26537,7 +26899,8 @@
 1 FAMS @F3302@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Seul le prénom figure dans le relevé. Vérifier si le décès mentionne ses enfants.
+1 NOTE Seul le prénom figure dans le relevé. Vérifier si le décès mentionne ses enfants. Scherer propose le nom Reichert et la même date de décès à Körprich. Le lien avec Peter Reichert demeure incertain dans cette source.
+1 SOUR @SNEU6605@
 1 SOUR @SWZ6605@
 1 SOUR @SWZ3302@
 0 @I6606@ INDI
@@ -61652,16 +62015,22 @@
 2 PLAC Schwarzenholz, Sarre, Allemagne
 2 SOUR @STWZ966028@
 2 SOUR @SWZ103@
+2 SOUR @SAM1845@
+2 SOUR @SAM1810@
 1 DEAT
 2 DATE 12 MAY 1848
 2 PLAC Schwarzenholz, Sarre, Allemagne
 2 SOUR @STWZ966028@
 2 SOUR @SWZ103@
+2 SOUR @SAM1845@
+2 SOUR @SAM1810@
 1 FAMC @F966112@
 2 STAT challenged
-1 NOTE Le relevé de Falk donne pour mère Anna Maria Leinenbach et ne nomme aucun père. La fillette serait morte avant le mariage de sa mère avec Peter Weis.
+1 NOTE Falk la donne pour fille d’Anna Maria Leinenbach, future épouse de Peter Weis. Un autre relevé la rattache à l’homonyme née le 15 mars 1810, fille de Johann Leinenbach et Barbara Schmitt. Vérifier la naissance de 1845.
 1 SOUR @STWZ966028@
 1 SOUR @SWZ103@
+1 SOUR @SAM1845@
+1 SOUR @SAM1810@
 0 @I966029@ INDI
 1 NAME Anna Maria /SCHNEIDER/
 2 GIVN Anna Maria
@@ -92359,6 +92728,9 @@
 1 SOUR @SSEL4@
 1 SOUR @SJML1@
 1 SOUR @SLF2@
+1 SOUR @SSM18821@
+1 SOUR @SSM18822@
+1 SOUR @SSM1405@
 1 SOUR @SMND1@
 1 SOUR @SMND4@
 1 SOUR @SMND2@
@@ -92832,14 +93204,24 @@
 1 CHIL @I966048@
 1 CHIL @I25@
 1 MARR
-2 DATE JAN 1882
-2 SOUR @SMV3@
-2 SOUR @SMV4@
-2 SOUR @SKBJAKOBJ@
+2 DATE 18 JAN 1882
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSM18821@
+2 SOUR @SSM18822@
+2 SOUR @SSM1405@
 2 SOUR @SKBJAKOBR@
-2 SOUR @SKBANNAR@
-2 NOTE Les arbres citent le 18 à Saarwellingen et le 23 à Schwarzenholz. Vérifier si ces dates correspondent au civil et au religieux. Le récit des noces d’or publié le 1ᵉʳ février 1932 appuie l’année 1882 sans départager les deu
-3 CONC x dates.
+2 NOTE Mariage civil n° 4, date lue en tête du registre B. La certification finale semble datée du 16. Le foyer 1405 de Gauer donne le 18 au civil et le 23 janvier à Schwarzenholz pour la cérémonie religieuse, à vérifier au Kb 7.
+1 SOUR @SLY23@
+1 SOUR @SLY24@
+1 EVEN
+2 TYPE Mariage religieux indiqué par Bernd Gauer
+2 DATE 23 JAN 1882
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSM1405@
+2 NOTE À confirmer au registre paroissial Kb 7 de Saint-Barthélemy.
+1 SOUR @SSM18821@
+1 SOUR @SSM18822@
+1 SOUR @SSM1405@
 1 SOUR @SSWM5@
 1 SOUR @SSW1@
 1 SOUR @SCGPM57@
@@ -93046,6 +93428,9 @@
 2 SOUR @SGHM35@
 2 SOUR @SGHM51@
 2 NOTE La date et les noms des époux concordent dans les généalogies. Vérifier la filiation de Pierre dans l’acte de mariage et la comparer au matricule 5 116.
+1 SOUR @SPRSA2@
+1 SOUR @SPRSA3@
+1 SOUR @SPRMOR@
 1 SOUR @SPMH1@
 1 SOUR @SPMH2@
 1 SOUR @SPMH3@
@@ -93075,6 +93460,8 @@
 1 SOUR @SM13@
 1 SOUR @SM1@
 1 SOUR @SGHM58@
+1 SOUR @SPRBET@
+1 SOUR @SPRHEN@
 1 SOUR @SM14@
 0 @F38@ FAM
 1 HUSB @I76@
@@ -93088,6 +93475,8 @@
 2 DATE 16 MAY 1820
 2 PLAC Hestroff
 2 SOUR @SM15@
+1 SOUR @SPRHES@
+1 SOUR @SC6HES@
 1 SOUR @SPMH28@
 1 SOUR @SPMH36@
 1 SOUR @SMD8@
@@ -93400,6 +93789,16 @@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
 1 SOUR @SSC7@
+0 @F50@ FAM
+1 WIFE @I101@
+1 CHIL @I50@
+1 NOTE La filiation du marié nomme sa mère célibataire Elisabeth Mohr. Aucun père n’est indiqué.
+1 SOUR @SSM18821@
+1 SOUR @SSM1405@
+1 SOUR @SSM18821@
+1 SOUR @SSM1405@
+1 SOUR @SKBT382@
+1 SOUR @SEM1855@
 0 @F51@ FAM
 1 HUSB @I102@
 1 WIFE @I103@
@@ -93418,6 +93817,10 @@
 2 SOUR @SWZ102@
 2 SOUR @SWZ103@
 2 NOTE Le 23 à Saarwellingen ou le 27 à Schwarzenholz selon les relevés. Vérifier si deux cérémonies ont eu lieu.
+1 SOUR @SSM18821@
+1 SOUR @SSM1405@
+1 SOUR @SSM18821@
+1 SOUR @SSM1405@
 1 SOUR @SRSRT544@
 1 SOUR @SRSRT374@
 1 SOUR @SRSRB503@
@@ -93433,6 +93836,8 @@
 1 SOUR @SWZ102@
 1 SOUR @SWZ103@
 1 SOUR @SKBT382@
+1 SOUR @SAM1845@
+1 SOUR @SAM1810@
 1 SOUR @SMV6@
 1 SOUR @SSW3@
 1 SOUR @SSW5@
@@ -93582,6 +93987,8 @@
 1 SOUR @SH3@
 1 SOUR @SH12@
 1 SOUR @SH13@
+1 SOUR @SRB51924@
+1 SOUR @SRB51933@
 1 SOUR @SH19@
 0 @F63@ FAM
 1 HUSB @I126@
@@ -94266,6 +94673,11 @@
 2 PLAC Schwarzenholz, Sarre, Allemagne
 2 SOUR @SSW6@
 2 SOUR @SSW7@
+1 SOUR @SPL1866@
+1 SOUR @SPL1796@
+1 SOUR @SPL1785@
+1 SOUR @SJL1803@
+1 SOUR @SJL1780@
 1 SOUR @SSW6@
 1 SOUR @SSW3@
 1 SOUR @SSW12@
@@ -94274,6 +94686,7 @@
 1 SOUR @SKBT382@
 1 SOUR @SWZG206@
 1 SOUR @SWZG413@
+1 SOUR @SSP1793@
 1 SOUR @SSW7@
 1 SOUR @SSW15@
 1 SOUR @SSW16@
@@ -95253,16 +95666,26 @@
 1 SOUR @SVSG21@
 1 SOUR @SDHM1@
 1 SOUR @SVSG22@
+1 SOUR @SDB77185@
+1 SOUR @SDB77186@
 0 @F197@ FAM
 1 HUSB @I394@
 1 WIFE @I395@
 1 CHIL @I197@
 1 SOUR @SSC34@
 1 SOUR @SSC35@
+1 SOUR @SDB77188@
+1 SOUR @SDB77189@
+1 SOUR @SDB77215@
+1 SOUR @SDB77216@
+1 SOUR @SPRFAR@
+1 SOUR @SB4FAR@
 1 SOUR @SSC26@
 1 SOUR @SSC27@
 1 SOUR @SSC10@
 1 SOUR @SSC11@
+1 SOUR @SDB77217@
+1 SOUR @SDB77218@
 0 @F198@ FAM
 1 HUSB @I396@
 1 WIFE @I397@
@@ -95280,13 +95703,15 @@
 1 CHIL @I971091@
 1 CHIL @I971092@
 1 CHIL @I199@
-1 SOUR @SSC30@
 1 SOUR @SSC31@
+1 SOUR @SSC32@
+1 SOUR @SDB77522@
+1 SOUR @SDB14537@
+1 SOUR @SSC30@
 1 SOUR @SSC12@
 1 SOUR @SSC13@
 1 SOUR @SSC16@
 1 SOUR @SSMF1@
-1 SOUR @SSC32@
 0 @F205@ FAM
 1 HUSB @I410@
 1 WIFE @I411@
@@ -95319,6 +95744,10 @@
 2 SOUR @SSW12@
 2 SOUR @SSW13@
 2 SOUR @SSW14@
+1 SOUR @SJL1780@
+1 SOUR @SJL1803@
+1 SOUR @SPL1785@
+1 SOUR @SPL1796@
 1 SOUR @SRSR824@
 1 SOUR @SRSR825@
 1 SOUR @SSW12@
@@ -96654,6 +97083,8 @@
 1 WIFE @I781@
 1 CHIL @I960394@
 1 CHIL @I390@
+1 SOUR @SEG1748@
+1 SOUR @SEG1780@
 1 SOUR @SFK17@
 1 SOUR @SFKG20@
 0 @F391@ FAM
@@ -96706,6 +97137,33 @@
 1 SOUR @SVSO19@
 1 SOUR @SDHM1@
 1 SOUR @SLCT1@
+1 SOUR @SVSG21@
+1 SOUR @SDB77201@
+1 SOUR @SDB77202@
+1 SOUR @SVSG18@
+0 @F393@ FAM
+1 HUSB @I786@
+1 WIFE @I787@
+1 CHIL @I393@
+1 SOUR @SVSG22@
+1 SOUR @SDB77185@
+1 SOUR @SDB77186@
+0 @F394@ FAM
+1 HUSB @I788@
+1 WIFE @I789@
+1 CHIL @I394@
+1 SOUR @SDB77188@
+1 SOUR @SDB77215@
+1 SOUR @SDB77216@
+1 SOUR @SPRFAR@
+1 SOUR @SB4FAR@
+0 @F395@ FAM
+1 HUSB @I790@
+1 WIFE @I791@
+1 CHIL @I395@
+1 SOUR @SDB77189@
+1 SOUR @SDB77217@
+1 SOUR @SDB77218@
 0 @F410@ FAM
 1 HUSB @I820@
 1 WIFE @I821@
@@ -96742,6 +97200,7 @@
 2 SOUR @SRSR824@
 2 SOUR @SRSR825@
 2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SJLMER@
 1 SOUR @SRSRB247@
 1 SOUR @SRSRP75@
 1 SOUR @SRSR1648@
@@ -96750,6 +97209,7 @@
 1 SOUR @SSW13@
 1 SOUR @SRSR825@
 1 SOUR @SRSRB246@
+1 SOUR @SME1783@
 1 SOUR @SWZGENG@
 1 SOUR @SWZT340@
 1 SOUR @SWZ1650@
@@ -98312,6 +98772,15 @@
 1 SOUR @SDHM2@
 1 SOUR @SLCT1@
 1 SOUR @SSGW1@
+0 @F785@ FAM
+1 HUSB @I1570@
+1 WIFE @I1571@
+1 CHIL @I785@
+1 SOUR @SVSG21@
+1 SOUR @SDB77201@
+1 SOUR @SDB77202@
+1 SOUR @SDB77203@
+1 SOUR @SDB77204@
 0 @F822@ FAM
 1 HUSB @I1644@
 1 WIFE @I1645@
@@ -98357,6 +98826,8 @@
 2 SOUR @SRSR1648@
 2 SOUR @SRSR1649@
 2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SSL1686@
+1 SOUR @SSLROD@
 1 SOUR @SRSRB246@
 1 SOUR @SRSRB290@
 1 SOUR @SRSR3296@
@@ -98368,6 +98839,7 @@
 1 SOUR @SRSRP75@
 1 SOUR @SWZGLE4@
 1 SOUR @SWZGLE0@
+1 SOUR @SLGILL@
 1 SOUR @SRSRB140@
 1 SOUR @SRSRP39@
 1 SOUR @SWZGGILL@
@@ -99499,6 +99971,7 @@
 2 SOUR @SEP3000@
 2 SOUR @SEP3001@
 2 NOTE Éric Pfeiffer propose cette union environ cinq ans après la naissance estimée d’Henri. Marie Friedrich pourrait être sa mère.
+1 SOUR @SBIRCG@
 1 SOUR @SEP3000@
 1 SOUR @SEP6000@
 1 SOUR @SEP6001@
@@ -99789,6 +100262,14 @@
 1 SOUR @SSGW1@
 1 SOUR @SSGW3@
 1 SOUR @SDHS1@
+0 @F1570@ FAM
+1 HUSB @I3140@
+1 WIFE @I3141@
+1 CHIL @I1570@
+1 SOUR @SDB77201@
+1 SOUR @SDB77203@
+1 SOUR @SDB77204@
+1 SOUR @SDB77205@
 0 @F1644@ FAM
 1 HUSB @I3288@
 1 WIFE @I3289@
@@ -99842,6 +100323,8 @@
 2 SOUR @SRSR3296@
 2 SOUR @SRSR3297@
 2 NOTE Union proposée par les relevés. À vérifier dans le registre.
+1 SOUR @SHLFER@
+1 SOUR @SHLSEN@
 1 SOUR @SRSR3296@
 1 SOUR @SRSR1648@
 1 SOUR @SRSR3297@
@@ -99875,6 +100358,9 @@
 1 HUSB @I3302@
 1 WIFE @I3303@
 1 CHIL @I1651@
+1 SOUR @SNEU3302@
+1 SOUR @SNEU6604@
+1 SOUR @SNEU6605@
 1 SOUR @SWZ3302@
 1 SOUR @SWZ1651@
 1 SOUR @SWZ6604@
@@ -100754,6 +101240,11 @@
 1 CHIL @I3138@
 1 SOUR @SSGW1@
 1 SOUR @SSGW3@
+0 @F3140@ FAM
+1 HUSB @I6280@
+1 CHIL @I3140@
+1 SOUR @SDB77203@
+1 SOUR @SDB77205@
 0 @F3290@ FAM
 1 HUSB @I6580@
 1 WIFE @I6581@
@@ -100807,6 +101298,10 @@
 1 HUSB @I6604@
 1 WIFE @I6605@
 1 CHIL @I3302@
+1 SOUR @SNEU6604@
+1 SOUR @SNEU6605@
+1 SOUR @SNEUT@
+1 SOUR @SNEUF@
 1 SOUR @SWZ6604@
 1 SOUR @SWZ3302@
 1 SOUR @SWZ6605@
@@ -122913,4 +123408,166 @@
 0 @SFK154@ SOUR
 1 TITL AD Moselle • Falck, mariage d’Henri Schlitter et d’Anne Sackstetter, vers la Chandeleur de 1696, n° 114, en bas à gauche · 9 NUM /208ED/GG1, vue 17
 1 NOTE https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/17
+0 @SSM18821@ SOUR
+1 TITL Standesamt Saarwellingen • Registre B, mariage de Jacob Mohr et Anna Weiß, n° 4 de 1882, p. 1 · époux, naissances et filiations
+1 NOTE https://racines.pieper.fr/assets/actes/saarwellingen-1882-4-1.jpg
+0 @SSM18822@ SOUR
+1 TITL Standesamt Saarwellingen • Registre B, mariage de Jacob Mohr et Anna Weiß, n° 4 de 1882, p. 2 · témoins, déclaration et certification
+1 NOTE https://racines.pieper.fr/assets/actes/saarwellingen-1882-4-2.jpg
+0 @SSM1405@ SOUR
+1 TITL Bernd Gauer • Die Einwohner von Schwarzenholz vor 1906, M–Z, p. 684, foyer 1405, lecture communiquée le 27 décembre 2026 par Dieter Kerpen
+0 @SVKA1908@ SOUR
+1 TITL Völklingen • Orientation du service de l’état civil vers les archives municipales et accusé de réception du 27 décembre 2026, recherche Walter en 1908
+0 @SBIRCG@ SOUR
+1 TITL Centre généalogique de l’Alsace Bossue • Réponse de décembre 2026 au sujet de Veit Bircker ou Burcker et de Bouquenom
+0 @SOBIP27@ SOUR
+1 TITL Archives diplomatiques • Formulaire de demande, reprise des démarches en janvier 2027
+1 NOTE https://demarche.numerique.gouv.fr/commencer/contacter-les-archives-diplomatiques
+0 @SEM1855@ SOUR
+1 TITL GEDBAS • Elisabeth Mohr, épouse Martin, morte en 1855 à Schwarzenholz
+1 NOTE https://gedbas.genealogy.net/person/show/1370106152
+0 @SAM1845@ SOUR
+1 TITL GEDBAS • Anna Maria Leinenbach, 1845–1848
+1 NOTE https://gedbas.genealogy.net/person/show/1370105207
+0 @SAM1810@ SOUR
+1 TITL GEDBAS • Anna Maria Leinenbach, née en 1810, autre mère proposée
+1 NOTE https://gedbas.genealogy.net/person/show/1370105205
+0 @SPL1866@ SOUR
+1 TITL GEDBAS • Peter Leinenbach, cordonnier, décès proposé au 10 juin 1866
+1 NOTE https://gedbas.genealogy.net/person/show/1370105222
+0 @SPL1796@ SOUR
+1 TITL GEDBAS • Peter Leinenbach, né en 1796, époux Spath
+1 NOTE https://gedbas.genealogy.net/person/show/1067525609
+0 @SPL1785@ SOUR
+1 TITL GEDBAS • Peter Leinenbach, né en 1785 à Saarwellingen
+1 NOTE https://gedbas.genealogy.net/person/show/1067525602
+0 @SJL1803@ SOUR
+1 TITL GEDBAS • Johann Leinenbach et Katharina Seiwert, union proposée en 1803 à Beckingen
+1 NOTE https://gedbas.genealogy.net/person/show/1239342633
+0 @SJL1780@ SOUR
+1 TITL GEDBAS • Johann Leinenbach, unions Becker et Seiwert
+1 NOTE https://gedbas.genealogy.net/person/show/1067525601
+0 @SSP1793@ SOUR
+1 TITL GEDBAS • Anna Maria Spath, naissance proposée à Brotdorf le 6 septembre 1793
+1 NOTE https://gedbas.genealogy.net/person/show/1370109343
+0 @SHLFER@ SOUR
+1 TITL GEDBAS • Hermann Leinenbach, Hofpächter et Sendschöffe
+1 NOTE https://gedbas.genealogy.net/person/show/1239336966
+0 @SHLSEN@ SOUR
+1 TITL GEDBAS • Hermann Leinenbach, renvoi à Klauck, Fraulautern, p. 495
+1 NOTE https://gedbas.genealogy.net/person/show/1019400947
+0 @SSL1686@ SOUR
+1 TITL GEDBAS • Simon Leinenbach, cultivateur, unions Thönes et Gill
+1 NOTE https://gedbas.genealogy.net/person/show/1239336962
+0 @SSLROD@ SOUR
+1 TITL GEDBAS • Simon Leinenbach, mariage de Roden en 1686
+1 NOTE https://gedbas.genealogy.net/person/show/1019404711
+0 @SJLMER@ SOUR
+1 TITL GEDBAS • Johann Leinenbach, cultivateur et Meier, trois unions proposées
+1 NOTE https://gedbas.genealogy.net/person/show/1239336897
+0 @SME1783@ SOUR
+1 TITL GEDBAS • Margaretha Engstler, remariage proposé en 1756 avec Adam Habs
+1 NOTE https://gedbas.genealogy.net/person/show/1239336959
+0 @SNEU3302@ SOUR
+1 TITL GEDBAS • Nikolaus Neu, cultivateur et tisserand
+1 NOTE https://gedbas.genealogy.net/person/show/1239341519
+0 @SNEU6604@ SOUR
+1 TITL GEDBAS • Michael Neu, décès proposé en 1702
+1 NOTE https://gedbas.genealogy.net/person/show/1239338057
+0 @SNEU6605@ SOUR
+1 TITL GEDBAS • Barbara Reichert, morte à Körprich en 1693
+1 NOTE https://gedbas.genealogy.net/person/show/1239338058
+0 @SNEUT@ SOUR
+1 TITL GEDBAS • Theobald Neu, cultivateur et aubergiste à Saarwellingen
+1 NOTE https://gedbas.genealogy.net/person/show/1239338051
+0 @SNEUF@ SOUR
+1 TITL GEDBAS • Maria Friedrich, épouse de Theobald Neu
+1 NOTE https://gedbas.genealogy.net/person/show/1239338052
+0 @SLGILL@ SOUR
+1 TITL GEDBAS • Épouse Gill de Simon Leinenbach, filiation proposée
+1 NOTE https://gedbas.genealogy.net/person/show/1239336963
+0 @SEG1748@ SOUR
+1 TITL GEDBAS • Idalino Marcio, Johann Engler, mariage à Berviller en 1748
+1 NOTE https://gedbas.genealogy.net/person/show/1482269058
+0 @SEG1780@ SOUR
+1 TITL GEDBAS • Idalino Marcio, Anne Schneider, décès proposé en 1780 à Berviller
+1 NOTE https://gedbas.genealogy.net/person/show/1482269661
+0 @SDB77188@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Christophe Bodo, 1776–1829
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77188.php
+0 @SDB77189@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Marguerite Schoenherr, 1773–1829
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77189.php
+0 @SDB77215@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Christophe Bodo, 1745–1825
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77215.php
+0 @SDB77216@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Catherine Steininger, 1748–1798
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77216.php
+0 @SDB77217@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Simon Schoenherr, vers 1738–1788
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77217.php
+0 @SDB77218@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Elisabeth Ully ou Ulli, 1744–1785
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77218.php
+0 @SDB77185@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Jean Thibaut Schmitt, vers 1728–1782
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77185.php
+0 @SDB77186@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Anne Catherine Lutz, 1731–après 1755
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77186.php
+0 @SDB77201@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Michael II Kirner, vers 1684–1741
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77201.php
+0 @SDB77202@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Eva Zähringer, vers 1678–1742
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77202.php
+0 @SDB77203@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Georg Kirner, vers 1645–après 1680
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77203.php
+0 @SDB77204@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Katharina III Kettlerer, vers 1660–1734
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77204.php
+0 @SDB77205@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Johann Kirner, vers 1600–vers 1660
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77205.php
+0 @SDB77522@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Adam Walter, homonyme de Climbach
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I77522.php
+0 @SDB14537@ SOUR
+1 TITL Genealogie Online • Généalogie Dancourt–Boudry, Catherine Élisabeth Schmitt, Climbach
+1 NOTE https://www.genealogieonline.nl/genealogy-dancourt-boudry/I14537.php
+0 @SPRBET@ SOUR
+1 TITL Cercle généalogique de Moselle • Catalogue des tables, Betting, mariages 1793–1941, 57-073
+1 NOTE https://moselle-genealogie.net/boutique/?95,fr_betting
+0 @SPRHEN@ SOUR
+1 TITL Cercle généalogique de Moselle • Catalogue des tables, Henriville, mariages 1731–1941, 57-316
+1 NOTE https://moselle-genealogie.net/boutique/?372,fr_henriville
+0 @SPRSA2@ SOUR
+1 TITL Cercle généalogique de Moselle • Catalogue des tables, Saint-Avold, mariages, tome 2, 1770–1821, 57-606
+1 NOTE https://moselle-genealogie.net/boutique/?684,fr_saint-avold-2
+0 @SPRSA3@ SOUR
+1 TITL Cercle généalogique de Moselle • Catalogue des tables, Saint-Avold, mariages, tome 3, 1822–1872
+1 NOTE https://moselle-genealogie.net/boutique/?685,fr_saint-avold-3
+0 @SPRMOR@ SOUR
+1 TITL Cercle généalogique de Moselle • Catalogue des tables, Morsbach, mariages, à partir de 1794, 57-484
+1 NOTE https://moselle-genealogie.net/boutique/?544,fr_morsbach
+0 @SPRHES@ SOUR
+1 TITL Cercle généalogique de Moselle • Catalogue des tables, Hestroff, mariages jusqu’en 1803, 57-322
+1 NOTE https://moselle-genealogie.net/boutique/?377,fr_hestroff
+0 @SPRFAR@ SOUR
+1 TITL Cercle généalogique de Moselle • Catalogue des tables, Farschviller, mariages 1689–1940, 57-208
+1 NOTE https://moselle-genealogie.net/boutique/?249,fr_farschviller
+0 @SB4FAR@ SOUR
+1 TITL Cercle généalogique du Pays messin • Catalogue, p. 19 · Farschviller, les familles avant 1943, rayon B4
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=19
+0 @SC6HES@ SOUR
+1 TITL Cercle généalogique du Pays messin • Catalogue, p. 26 · Mansion et Sindt, Hestroff 1620–1907, rayon C6
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=26
+0 @SRB51924@ SOUR
+1 TITL Archion • Zentralarchiv der Evangelischen Kirche der Pfalz, Rechtenbach, registre luthérien 1788–1792, vol. 06, microfiche 06/1 · notice, images sur abonnement
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/zentralarchiv-der-evangelischen-kirche-der-pfalz/bad-bergzabern/rechtenbach/51924?cHash=efcf7c972c230047d777ac476c45d5b4
+0 @SRB51933@ SOUR
+1 TITL Archion • Zentralarchiv der Evangelischen Kirche der Pfalz, Rechtenbach, familles à partir de 1819, vol. 5, microfilm 249 · notice, images sur abonnement
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/zentralarchiv-der-evangelischen-kirche-der-pfalz/bad-bergzabern/rechtenbach/51933?cHash=b22b76e9580d2a26825b1310aefecf27
 0 TRLR

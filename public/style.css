@@ -1249,3 +1249,31 @@ main :focus:not(:focus-visible){outline:none}
  .r-more{display:none}
  .r-last .h-finish{font-size:16pt;margin:2mm 0}.r-last .h-imprint{margin-top:3mm}
 }
+
+/* Le double du mariage de Saarwellingen, avec les deux feuillets à leur rapport d’origine. */
+.mohr-register{margin:1.55rem 0;color:var(--ink)}
+.mohr-rubric{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem;align-items:baseline;color:var(--accent);border-top:1px solid var(--line);padding:.8rem 0;font:600 .82rem/1.45 Barlow,sans-serif;letter-spacing:.11em;text-transform:uppercase}
+.mohr-sheets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,27px)}
+.mohr-sheets figure{margin:0;min-width:0}
+.mohr-sheets figure>a{display:block;color:var(--on-accent);background:var(--accent);text-decoration:none;border-radius:4px;box-shadow:0 4px 12px #10243a20;overflow:hidden}
+.mohr-sheets img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;aspect-ratio:3680/5492;background:#efece4}
+.mohr-sheets a>span{display:flex;gap:.6rem;align-items:center;justify-content:center;min-height:44px;font:600 .96rem/1.3 Barlow,sans-serif}
+.mohr-sheets a:hover,.mohr-sheets a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.mohr-sheets figcaption{margin-top:1rem;text-align:left;color:var(--ink);font:400 1rem/1.48 Barlow,sans-serif}
+.mohr-sheets strong{display:block;color:var(--accent);font:600 1.38rem/1.1 Grenze,Georgia,serif;margin:0 0 .45rem}
+.mohr-register p.mohr-credit{color:var(--muted);font:400 .9rem/1.45 Barlow,sans-serif;margin:1.15rem 0}
+.mohr-reading{border-block:1px solid var(--line);margin:1rem 0}
+.mohr-reading summary{cursor:pointer;padding:1rem 0;color:var(--link);font:600 1.08rem/1.4 Barlow,sans-serif}
+.mohr-reading dl{margin:0 0 1rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;font:400 1rem/1.5 Barlow,sans-serif}
+.mohr-reading dd{margin:0}
+.mohr-reading dt{color:var(--accent);font-weight:600}
+@media(max-width:560px){
+ .mohr-sheets,.mohr-reading dl{grid-template-columns:1fr}
+ .mohr-sheets{gap:1.5rem}
+ .mohr-reading dl{gap:.4rem}
+ .mohr-reading dd{margin:0 0 .6rem}
+}
+.mohr-tools{display:flex;align-items:center;justify-content:space-between;gap:0 12px;flex-wrap:wrap;margin:-.35rem 0 .7rem}
+.mohr-tools label,.mohr-tools a.under{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;font:500 1rem/1.3 Barlow,sans-serif;cursor:pointer}
+.mohr-tools input{accent-color:var(--accent);height:18px;width:18px;margin:0}
+.mohr-register:has(.mohr-contrast:checked) .mohr-sheets img{filter:grayscale(1) brightness(.68) contrast(4.5)}

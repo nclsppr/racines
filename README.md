@@ -4,6 +4,10 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## À lire
 
+[Le mariage de Jacob Mohr et Anna Weiß, le 18 janvier 1882](https://racines.pieper.fr/#schwarzenholz) · [Dossier imprimable de trois pages](public/assets/actes/saarwellingen-1882-4.pdf) · [Photographies et lecture de l’acte](archives/Schwarzenholz-1882.md)
+
+Le registre nomme Elisabeth Mohr, mère de Jacob, et confirme les parents d’Anna. Les [recherches du 27 décembre](archives/Registres-2026-12-27.md) distinguent cette avancée des onze autres fiches ajoutées sous réserve. Voir les [pistes maternelles](archives/Pistes-maternelles.md) et les [tables et reconstitutions des branches paternelles](archives/Pistes-paternelles.md).
+
 [La médaille de papier de Willy Pieper](https://racines.pieper.fr/#heritage) · Une histoire en sept chapitres. La photographie de la devanture se rapproche du détail dont parle le texte, au fil de la lecture. Chaque chapitre renvoie à ses pièces. « Imprimer » prépare une version A4.
 
 [Vingt-six heures sous terre](https://racines.pieper.fr/#lucien) · En avril 1962, Lucien Leydinger et René Pfeiffer restent prisonniers du puits Reumaux, à Merlebach. L’horloge avance au fil de la lecture, du premier craquement de la roche jusqu’à la remontée. Chaque tronçon de conduite représente une heure.
@@ -121,9 +125,9 @@ Deux actes de 1890 nomment Gertrude Pieper à Rosselange. [Son mari meurt en avr
 
 ### De Schwarzenholz à Sainte-Marie-aux-Chênes
 
-Le [mariage du 16 juin 1934 à Paris](https://racines.pieper.fr/#annemohrparis) identifie la mère d’Anne Barbe Mohr. Son lien avec Margareta, mariée en 1904 à Sainte-Marie-aux-Chênes, reste à établir. Pour [Jakob Mohr et Anna Weis](https://racines.pieper.fr/#livremohr), le renvoi au foyer 1405 du livre de Bernd Gauer vient du relevé de Rainer Falk. Les deux tomes sont répertoriés à la cote F4 du Cercle généalogique du Pays messin.
+Le [mariage du 16 juin 1934 à Paris](https://racines.pieper.fr/#annemohrparis) identifie la mère d’Anne Barbe Mohr. Son lien avec Margareta, mariée en 1904 à Sainte-Marie-aux-Chênes, reste à établir. Pour [Jakob Mohr et Anna Weis](https://racines.pieper.fr/#livremohr), Dieter Kerpen confirme le renvoi de Rainer Falk au foyer 1405 du livre de Bernd Gauer, p. 684. Les deux tomes sont répertoriés à la cote F4 du Cercle généalogique du Pays messin.
 
-- [Les trois Peter Mohr](https://racines.pieper.fr/#troispetermohr) · [Les deux filiations d’Anne Weiss](https://racines.pieper.fr/#anneweissgeneration) · [Le foyer 2108](https://racines.pieper.fr/#foyerweis)
+- [Les trois Peter Mohr](https://racines.pieper.fr/#troispetermohr) · [Les parents d’Anna Weiß](https://racines.pieper.fr/#anneweissgeneration) · [Le foyer 2108](https://racines.pieper.fr/#foyerweis)
 - [Les deux Johann Weis](https://racines.pieper.fr/#deuxjohannweis) · [Les trois foyers](https://racines.pieper.fr/#troisfoyersweis) · [Maas et Weiss](https://racines.pieper.fr/#maasweis) · [Antonia Bartosch](https://racines.pieper.fr/#antoniabartosch)
 - [Le meunier de 1622](https://racines.pieper.fr/#moulinmeyet) · [Les créances de 1629](https://racines.pieper.fr/#dettesweisgerber) · [L’héritage de Peter Büchen](https://racines.pieper.fr/#heritagebuch) · [Le veuvage d’Anna Büch](https://racines.pieper.fr/#veuveschlang) · [Anna Cett en 1697](https://racines.pieper.fr/#annacett)
 
@@ -148,7 +152,7 @@ Un [rapprochement à vérifier à Bietschied](https://racines.pieper.fr/#bietsch
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 531 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 224 fiches qui dépendent de la filiation d’Émile et deux de celle de Rose. Les 277 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les 531 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 239 fiches qui dépendent de la filiation d’Émile, dont trois communes avec la branche Breyer, et deux qui dépendent de celle de Rose. Les 277 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ### Lire les hypothèses dans l’arbre
 
@@ -162,7 +166,7 @@ Le dossier `public` contient tout le site. Aucun service applicatif, outil de co
 
 ### Le film
 
-[Qui se souvient ?](https://racines.pieper.fr/questions) réunit treize questions que les registres laissent sans réponse. Trois d’entre elles décident de 1 037 ancêtres. La page s’envoie, se remplit depuis un téléphone ou s’imprime sur quatre pages. Les questions sont dans `public/questions.js`. Quand un lien est confirmé, retirer la question correspondante.
+[Qui se souvient ?](https://racines.pieper.fr/questions) réunit treize questions que les registres laissent sans réponse. Trois d’entre elles concernent 1 049 fiches en comptant les liens communs à deux branches. La page s’envoie, se remplit depuis un téléphone ou s’imprime sur quatre pages. Les questions sont dans `public/questions.js`. Quand un lien est confirmé, retirer la question correspondante.
 
 [Les noms de l’arbre](https://racines.pieper.fr/noms) range de A à Z les noms de famille des ancêtres, avec leurs villages et leurs dates. Un cousin peut ainsi trouver le site avec un moteur de recherche. `node scripts/noms.mjs` écrit cette page, et la publication la remet à jour.
 
@@ -188,8 +192,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 6896 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 4141 personnes, dont 1413 fiches dans l’ascendance et 2728 proches, réparties sur 1549 familles
+- [Index des 6951 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 4153 personnes, dont 1425 fiches dans l’ascendance et 2728 proches, réparties sur 1556 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

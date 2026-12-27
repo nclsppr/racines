@@ -45,7 +45,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     // Every question leads to a real photo, record or story, and the three big ones keep their weight.
     const questions=asksPage();
     assert(!questions.includes('undefined')&&asks.length<askWords.length);
-    assert.equal(asksWeight(),1037,'Un lien a été confirmé ? Retirer la question correspondante');
+    assert.equal(asksWeight(),1049,'Un lien a été confirmé ? Retirer la question correspondante');
     for(const a of asks){
       assert(/ \\?$/.test(a.q),a.q);
       for(const n of a.photos||[])assert(gallery[n]&&images[gallery[n][0]],a.q);
@@ -452,10 +452,16 @@ assert.deepEqual(lengths(6,22080),[14]);
 assert(people[44162].leydinger && people[44162].breyer);
 assert.equal(people[5522].father,null);
 assert.equal(people[105304].father,null);
-assert.equal(people[25].wedding,'janvier 1882');
-assert.equal(people[51].birth,'AUG 1859');
+assert.equal(people[25].wedding,'18 janvier 1882 à Saarwellingen (Sarre)');
+assert.equal(people[51].birth,'13 AUG 1859');
 assert.match(people[51].note,/13 août.*5 août/);
-assert.match(letters[33],/5\. oder 13\. August 1859/);
+assert.match(letters[33],/13\. August 1859/);
+assert.equal(people[101].given,'Elisabeth');
+assert.equal(people[50].mother,101);
+assert.equal(people[50].father,null);
+for(const id of [50,51,101,102,103])assert(people[id].sources.includes('SM18821'));
+for(const n of [1,2])assert(sources['SM1882'+n].url.endsWith(images['mohr1882-'+n]));
+assert(existsSync(new URL('assets/actes/saarwellingen-1882-4.pdf',base)));
 assert.equal(people[206].death,'JUN 1866');
 for(const [slug,ref] of Object.entries({livremohr:'CGPM57',annemohrparis:'MZMPARIS',anneweissgeneration:'MZM1859',deuxjohannweis:'TWZ966027',maasweis:'TWZ966035',antoniabartosch:'TWZP60',troisfoyersweis:'TWZ966028',foyerweis:'WZ102'})){
   const [book,i]=passagesDirects[slug];
