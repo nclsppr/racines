@@ -846,6 +846,8 @@ body.expanded #profile{overflow:auto}
 main :focus:not(:focus-visible){outline:none}
 .soon{margin:0 0 34px}
 .coming{font-size:30px;margin-bottom:12px}
+.today{display:grid;gap:clamp(26px,4vw,64px)}.today>section{min-width:0}
+@media(min-width:1000px){.today{grid-template-columns:repeat(auto-fit,minmax(420px,1fr))}}
 .soon button{border-bottom:1px solid var(--line)}
 .soon button:before{display:none}
 .soon button{padding-left:0}

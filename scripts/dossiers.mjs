@@ -53,6 +53,9 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       if(a.id)assert(P[a.id]);
       if(a.dossier)assert(dossiers[a.dossier[0]].sections[a.dossier[1]],a.q);
     }
+    const latest=newsBlock();
+    assert(!latest.includes('undefined')&&news.length===6);
+    for(const [,title,,to] of news)assert(to==='questions'||P[to]||passagesDirects[to],title);
     const mothers=tableauFreyming();
     assert.equal(new Set(meresFreyming.map(row=>row[0])).size,14);
     assert.equal(meresFreyming.length,14);
