@@ -693,7 +693,7 @@ body.expanded #profile{overflow:auto}
  .strip{grid-template-columns:1fr;gap:0}.strip>div{margin-top:7px}.strip+.strip:not(.years){margin-top:12px}.strip>div>i{font-size:0;padding:0}.years b{display:none}.years span:nth-child(even){display:none}
 }
 @media(max-width:570px){
- #sky[data-page="0"] #launch{gap:8px}#launch button{padding:0 11px}#launch [data-act=film] span{display:none}
+ #sky[data-page="0"] #launch{gap:8px}#launch button{padding:0 11px}
  #sky[data-page="1"]{height:305px}
  #sky[data-page="1"] .view:before{top:0;bottom:auto;height:214px}
  #sky[data-page="1"] .view:after{background:linear-gradient(#0a1724b0,#0a17241a 32%,#0a172425 52%,var(--ground) 70%)}
