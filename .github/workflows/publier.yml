@@ -22,6 +22,17 @@ jobs:
         with:
           persist-credentials: false
           sparse-checkout: public
+      # Le film pèse trop lourd pour l'historique du dépôt. Il est rangé dans une version publiée, à part.
+      - name: Ajouter le film
+        env:
+          FILM: film-2026-12
+          EMPREINTE: 2201cb5bc6d861cd11f8fedce0a96515e32e4c09ebd4c1fa9f93e0806a6f5a6b
+        run: |
+          curl --silent --show-error --fail --location --retry 5 --retry-all-errors --output "$RUNNER_TEMP/film.tar" "https://github.com/$GITHUB_REPOSITORY/releases/download/$FILM/film.tar"
+          echo "$EMPREINTE  $RUNNER_TEMP/film.tar" | sha256sum --check
+          mkdir -p public/assets/film
+          tar --extract --file "$RUNNER_TEMP/film.tar" --directory public/assets/film
+          test -s public/assets/film/film.m3u8
       - name: Publier le dossier public
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}

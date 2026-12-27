@@ -1,5 +1,6 @@
 // Light WebP versions for display. The original scans stay in assets and open on zoom or download.
 const lite={
+  "affiche":"assets/v/affiche.webp",
   "devanture":"assets/v/devanture.webp",
   "galerie":"assets/v/galerie.webp",
   "vitrine":"assets/v/vitrine.webp",
@@ -37,6 +38,7 @@ const lite={
   "metier-12":"assets/v/metier-12.webp",
   "metier-13":"assets/v/metier-13.webp",
   "film":"assets/v/film.webp",
+  "film-portrait":"assets/v/film-portrait.webp",
   "metier-14":"assets/v/metier-14.webp",
   "metier-15":"assets/v/metier-15.webp",
   "metier-16":"assets/v/metier-16.webp",

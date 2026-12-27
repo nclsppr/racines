@@ -49,7 +49,7 @@ function sosaFor(id,from=activeSosa){
 const pathFor=id=>paths[id][sosaByPath[id].indexOf(sosaFor(id))];
 const sideOf=sosa=>sosa<4?sosa:parseInt(sosa.toString(2).slice(0,3),2);
 const strokes={
- layers:'M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5',undo:'M9 5l-6 6 6 6M3 11h11a6 6 0 0 1 6 6v2',down:'M6 9l6 6 6-6',next:'M9 5l7 7-7 7',arrow:'M3 12h17M14 6l6 6-6 6',minus:'M5 12h14',plus:'M5 12h14M12 5v14',pause:'M9 5v14M15 5v14',play:'M8 5l11 7-11 7z',expand:'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6',x:'M5 5l14 14m0-14L5 19',lock:'M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3m-4 5v2',external:'M13 4h7v7m0-7L10 14m-1-9H4v15h15v-5',center:'M19 12a7 7 0 1 1-14 0 7 7 0 1 1 14 0M2 12h5m10 0h5M12 2v5m0 10v5'};
+ layers:'M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5',undo:'M9 5l-6 6 6 6M3 11h11a6 6 0 0 1 6 6v2',down:'M6 9l6 6 6-6',save:'M12 3v12M7 10l5 5 5-5M4 20h16',next:'M9 5l7 7-7 7',arrow:'M3 12h17M14 6l6 6-6 6',minus:'M5 12h14',plus:'M5 12h14M12 5v14',pause:'M9 5v14M15 5v14',play:'M8 5l11 7-11 7z',expand:'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6',x:'M5 5l14 14m0-14L5 19',lock:'M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3m-4 5v2',external:'M13 4h7v7m0-7L10 14m-1-9H4v15h15v-5',center:'M19 12a7 7 0 1 1-14 0 7 7 0 1 1 14 0M2 12h5m10 0h5M12 2v5m0 10v5'};
 const ic=x=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${glyphs[x]||`<path d="${strokes[x]}"/>`}</svg>`;
 // Number 1 stands for the four children: they share every ancestor.
 const FOUR='Nicolas, Elisabeth, Emilie et Magali',who=p=>p.id===1?FOUR:short(p);

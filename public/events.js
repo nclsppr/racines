@@ -2,7 +2,7 @@ const homepageTitle=document.title, siteUrl=$('link[rel=canonical]').href;
 let extra='';
 const titles=['La famille de Gérard et Chantal Pieper','Les familles','L’atlas familial','Au fil du temps','L’album de famille','Le carnet de recherche',heritageTitle,rescueTitle];
 function go(n){
- tab=n;A.close();if(n){expand(false);$('video.film')?.pause()}
+ tab=n;A.close();if(n){expand(false);$('.film video[controls]')?.pause()}
  $$('#nav button').forEach((el,i)=>{const on=i===(n>5?4:n);el.classList.toggle('active',on);el.setAttribute('aria-current',on?'page':'false')});
  $('#tree').hidden=$('#extra').hidden=!!n;$('#page').hidden=!n;
  const reading=n>5;
@@ -12,26 +12,62 @@ function go(n){
  $('#title').textContent=titles[n];document.title=n?titles[n]+' · Racines':homepageTitle;
  $('#sub').innerHTML=[`<span>L’arbre de</span>${kinOrder.map(i=>`<button data-family="${i}">${family[i][0]}</button>`).join('')}`,familyTab===2?thousands(kinList.length)+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, Elisabeth, Emilie, Magali et leurs familles',Object.keys(towns).length+' lieux dans l’histoire familiale','L’ascendance et les proches, des dates les plus récentes aux plus anciennes','Récits, métiers et photographies',thousands(Object.keys(S).length)+' références et '+requests.length+' modèles de demandes'][n]||'';
  $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives,heritagePage,rescuePage][n]():'';
- if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${thousands(people.length)}</b> fiches</button><button data-kin="2"><b>${thousands(kinList.length)}</b> proches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button></div>${comingBlock()}<button class="tile feature film" data-act="film">${img('film','','loading="lazy"')}<span class="cap"><b>Le film de la famille</b><span>Une minute et demie, du chêne jusqu’aux plus anciennes racines.</span><span class="btn">${ic('play')}Regarder</span></span></button><div class="trailers">
+ if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${thousands(people.length)}</b> fiches</button><button data-kin="2"><b>${thousands(kinList.length)}</b> proches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button></div>${comingBlock()}<figure class="film"><button class="tile feature" data-act="film"><picture><source media="${tall}" srcset="${lite['film-portrait']}">${img('film','','loading="lazy"')}</picture><span class="cap"><b>Le film de la famille</b><span>Une goutte de pluie tombe sur Merlebach et descend jusqu’en 1410. Deux minutes cinquante, en trois dimensions.</span><span class="btn">${ic('play')}Regarder</span></span></button></figure><div class="trailers">
  <button class="tile" data-act="story">${img('metier-13','','loading="lazy"')}<span class="cap"><b>${rescueTitle}</b><small>Lucien Leydinger · Avril 1962</small></span></button>
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
  <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} photos et documents</small></span></button></div>
- <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Yvette Breyer, d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').insertAdjacentHTML('afterbegin',extra)}}
+ <section class="poster"><a href="${clip}Racines-affiche-70x100.pdf" target="_blank" rel="noopener" aria-label="Voir l’affiche en grand">${img('affiche','','loading="lazy"')}</a><div><h2>L’arbre à encadrer</h2><p>Une affiche de 70 × 100 cm. Le chêne est au-dessus de Merlebach, et ses racines portent les ${thousands(people.length-1)} ancêtres, chacun à la profondeur de son année de naissance. Plus on descend, plus on remonte le temps.</p><a class="btn" href="${clip}Racines-affiche-70x100.pdf" download>${ic('save')}Télécharger l’affiche</a><p class="sm">PDF prêt pour l’imprimeur, 11 Mo. En italique, les liens qui restent à confirmer.</p></div></section>
+ <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Yvette Breyer, d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').insertAdjacentHTML('afterbegin',extra);filmPreview()}}
  if(n===2)mapInit();
  skyPage(reading?4:n);window.scrollTo(0,0);address(pageKey());
  heritageStart();rescueStart();
 }
-// The film loads only when someone asks for it. Safari needs the playlist in short pieces, other browsers read the single file.
-function film(){
+const clip='assets/film/', tall='(max-width:570px)';
+// What the film shows: the second to jump to, a title, then the way to the records behind it.
+const filmParts=[
+ [0,'Le clocher de Merlebach','L’église et la ville, d’après le relevé laser de l’IGN'],
+ [17,'Le toit',[2,5,4,8]],
+ [31,'Le magasin','<button class="under" data-id="4">Willy, 11, rue de Forbach</button>'],
+ [54,'La mine, avril 1962','<button class="under" data-act="story">Le sauvetage de Lucien Leydinger</button>'],
+ [74,'Le fil',[76,94,194,60]],
+ [87,'Le pays',()=>`<button class="under" data-nav="2">Les ${Object.keys(towns).length} lieux sur la carte</button>`],
+ [104,'Le verre, 1622',[12544]],
+ [114,'La source, vers 1410',[135344]],
+ [127,'Les ancêtres','<button class="under" data-act="tree">L’arbre complet</button>'],
+ [144,'L’aube','<button class="under" data-id="1">Nicolas, Elisabeth, Emilie et Magali</button>']];
+const clock=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+const filmPeople=ids=>ids.map(id=>`<button class="under" data-id="${id}">${short(P[id])}</button>`).join('');
+// The film loads only when someone asks for it. It comes in short pieces, in the size the connection can carry; a browser that cannot read pieces gets one file.
+function film(at){
  if(tab)go(0);
- let box=$('.film');
- if(box.tagName!=='VIDEO'){
-  const v=document.createElement('video');
-  v.className='film';v.controls=v.playsInline=true;v.poster=lite.film;v.ariaLabel='Le film de la famille, avec de la musique et des textes à l’écran';
-  v.innerHTML='<source src="assets/film/racines.m3u8" type="application/vnd.apple.mpegurl"><source src="assets/film/racines.mp4" type="video/mp4">';
-  box.replaceWith(v);box=v;
+ const box=$('.film');let v=box.querySelector('video[controls]');
+ // On a phone it opens full screen: held sideways, the wide picture fills it.
+ const phone=matchMedia('(pointer:coarse) and (max-width:950px)').matches;
+ if(!v){
+  v=document.createElement('video');
+  v.controls=true;v.playsInline=!phone;v.poster=lite.film;v.ariaLabel='Le film de la famille : une goutte de pluie descend du clocher de Merlebach jusqu’en 1410';
+  v.innerHTML=`<source src="${clip}film.m3u8" type="application/vnd.apple.mpegurl"><source src="${clip}film.mp4" type="video/mp4"><track kind="captions" srclang="fr" label="Français" src="${clip}film.vtt">`;
+  box.replaceChildren(v);
+  box.insertAdjacentHTML('beforeend',`<figcaption><ol>${filmParts.map(([s,name,more])=>`<li><button data-seek="${s}"><span>${clock(s)}</span> ${name}</button><div>${Array.isArray(more)?filmPeople(more):typeof more==='function'?more():more}</div></li>`).join('')}</ol><p>Décors reconstitués. Ville et relief : IGN. Photographie : fonds familial. Instruments : VSCO 2 Community Edition. Film achevé le 27 décembre 2026, avec les 1 409 ancêtres retrouvés ce jour-là.</p></figcaption>`);
  }
- box.scrollIntoView({block:'center'});box.focus({preventScroll:true});box.play().catch(()=>{});
+ if(at!==undefined)v.currentTime=at;
+ v.scrollIntoView({block:'center'});v.focus({preventScroll:true});v.play().catch(()=>{});
+ if(phone)v.requestFullscreen?.().then(()=>screen.orientation?.lock?.('landscape')).catch(()=>{});
+}
+// The poster comes alive on screen: a short silent loop, never with reduced motion or a data saver.
+function filmPreview(){
+ const tile=$('.film .tile');
+ if(!tile||matchMedia('(prefers-reduced-motion:reduce)').matches||navigator.connection?.saveData)return;
+ let v;
+ new IntersectionObserver(([seen])=>{
+  if(!v&&seen.isIntersecting){
+   v=document.createElement('video');
+   v.muted=v.loop=v.playsInline=true;v.tabIndex=-1;v.ariaHidden='true';v.src=clip+(matchMedia(tall).matches?'apercu-portrait.mp4':'apercu.mp4');
+   v.onplaying=()=>v.classList.add('on');
+   tile.querySelector('picture').after(v);
+  }
+  if(v)seen.isIntersecting?v.play().catch(()=>{}):v.pause();
+ },{rootMargin:'120px'}).observe(tile);
 }
 function toTree(smooth){$('#tree').scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'})}
 function expand(on){const back=!on&&document.body.classList.contains('expanded');document.body.classList.toggle('expanded',on);if(back)toTree();$('#expand').innerHTML=ic(on?'x':'expand');$('#expand').ariaLabel=on?'Réduire la vue':'Plein écran';$('#expand').title=$('#expand').ariaLabel}
@@ -109,6 +145,8 @@ document.addEventListener('click',ev=>{
    }
    return;
  }
+ if(d.seek)return film(+d.seek);
+ if(b.closest('.film figcaption'))$('.film video')?.pause();
  if(d.dossier)return dossier(d.dossier,d.section);
  if(d.kin!==undefined){familyTab=+d.kin;return go(1)}
  // From the tree and the search, everyone takes the centre. Elsewhere, relatives open their card.

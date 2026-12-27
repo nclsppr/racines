@@ -160,6 +160,16 @@ Une filiation est probable si plusieurs indices concordent sur le foyer, les lie
 
 Le dossier `public` contient tout le site. Aucun service applicatif, outil de compilation ou CDN nécessaire. Ouvrir `public/index.html` ou lancer un serveur local avec `python3 -m http.server 8080 --directory public --bind 127.0.0.1`.
 
+### Le film
+
+[Le film de la famille](https://racines.pieper.fr/#film) suit une goutte de pluie, du clocher de Merlebach jusqu’en 1410. Sous l’image, chaque chapitre mène aux fiches des personnes citées. Les décors sont reconstitués. L’église, la ville et le relief viennent des relevés de l’IGN, sous [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/). La seule photographie montre Willy devant son magasin. Elle n’est pas retouchée, seule la caméra bouge. Les pierres, les écorces et les métaux viennent de [Poly Haven](https://polyhaven.com/license), les instruments de [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE), tous deux dans le domaine public.
+
+Le film pèse trop lourd pour le dépôt. Il se trouve dans la version [film-2026-12](https://github.com/nclsppr/racines/releases/tag/film-2026-12), que la publication ajoute au site. Pour le voir en local, lancer `mkdir -p public/assets/film && curl -L https://github.com/nclsppr/racines/releases/download/film-2026-12/film.tar | tar x -C public/assets/film`.
+
+### L’affiche à encadrer
+
+`Racines-affiche-70x100.pdf` se télécharge depuis la page d’accueil. Une page de 70 × 100 cm, avec un nom par ancêtre, placé à la profondeur de son année de naissance. L’italique signale un lien à confirmer, comme les hachures de l’arbre. Le fichier est rangé avec le film, dans la même version publiée : il n’est pas dans le dépôt. Son aperçu est `public/assets/v/affiche.webp`. L’affiche se redessine quand le nombre d’ancêtres change, sinon elle ne dit plus la même chose que le site.
+
 ## Hébergement Cloudflare
 
 Les fichiers de `public` sont destinés à Cloudflare Workers Static Assets. Le projet `racines` sert uniquement des fichiers statiques. Chaque push sur `main` lance [la publication GitHub Actions](.github/workflows/publier.yml), sans approbation manuelle. Seul `public/` est envoyé au Worker. Le workflow vérifie ensuite le contenu de `data.js` sur les deux domaines. Pour relancer une publication, choisir la branche `main` dans [Actions](https://github.com/nclsppr/racines/actions/workflows/publier.yml).

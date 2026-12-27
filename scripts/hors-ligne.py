@@ -23,7 +23,7 @@ def script(match):
     name = match[1]
     code = read(name)
     # Le film reste en ligne, il pèserait trop dans le fichier autonome.
-    code = code.replace('src="assets/film/','src="https://racines.pieper.fr/assets/film/')
+    code = code.replace("clip='assets/film/'","clip='https://racines.pieper.fr/assets/film/'")
     if name in ('data.js','images.js'):
         code = re.sub(r'"(assets/[^"]+)"', lambda f: json.dumps(uri(f[1])), code)
     return '<script>' + code.replace('</script>',r'<\/script>') + '</script>'
@@ -38,7 +38,7 @@ site = re.sub(r'<script src="([^"]+)"></script>',script,site)
 (out/'Racines.html').write_text(site,encoding='utf-8')
 with zipfile.ZipFile(out/'Racines-statique.zip','w',zipfile.ZIP_DEFLATED) as z:
     for path in sorted(src.rglob('*')):
-        if path.is_file():
+        if path.is_file() and path.parent != src/'assets'/'film':
             z.write(path,path.relative_to(src))
 print("Fichiers enregistrés dans",out)
 
