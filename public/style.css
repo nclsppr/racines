@@ -281,6 +281,7 @@ h1{font-size:clamp(46px,6.3vw,104px);line-height:.88;letter-spacing:0;max-width:
 .film li>button span{font:500 14px/1 Barlow,sans-serif;color:var(--muted);font-variant-numeric:tabular-nums}
 .film li div{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:5px;font-size:14px;color:var(--muted)}
 .film li .under{padding:4px 0}
+.film .pill{display:inline-flex;align-items:center;gap:9px;margin-bottom:16px}
 .film figcaption p{font-size:13px;color:var(--muted);max-width:90ch}
 .crafts .tile{aspect-ratio:3/2}
 .crafts .tile:after{background:linear-gradient(#0a172400 48%,#0a1724e6)}

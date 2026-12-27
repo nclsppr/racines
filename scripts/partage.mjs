@@ -71,6 +71,13 @@ for(const [name,n] of [['apple-touch-icon.png',180],['favicon-32.png',32],['favi
  assert.equal(data.readUInt32BE(16),n);
  assert.equal(data.readUInt32BE(20),n);
 }
+// La page du film a sa propre carte, pour que le lien partagé montre le film.
+const film=read('film.html').toString(), filmTag=key=>film.match(new RegExp('<meta (?:name|property)="'+key+'" content="([^"]+)"'))?.[1];
+assert.equal(filmTag('og:url'),root+'film');
+assert.equal(filmTag('og:image'),root+jpg('film'));
+assert.deepEqual(jpegSize(read(jpg('film'))),sizes.moselle);
+assert.equal(filmTag('og:video'),root+'assets/film/film.mp4');
+assert.equal(filmTag('description'),filmTag('og:description'));
 assert.equal(get('og:image:type'),'image/jpeg');
 assert.equal(get('og:image:width'),'1200');
 assert.equal(get('og:image:height'),'630');

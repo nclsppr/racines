@@ -48,7 +48,7 @@ function film(at){
   v.controls=true;v.playsInline=!phone;v.poster=lite.film;v.ariaLabel='Le film de la famille : une goutte de pluie descend du clocher de Merlebach jusqu’en 1410';
   v.innerHTML=`<source src="${clip}film.m3u8" type="application/vnd.apple.mpegurl"><source src="${clip}film.mp4" type="video/mp4"><track kind="captions" srclang="fr" label="Français" src="${clip}film.vtt">`;
   box.replaceChildren(v);
-  box.insertAdjacentHTML('beforeend',`<figcaption><ol>${filmParts.map(([s,name,more])=>`<li><button data-seek="${s}"><span>${clock(s)}</span> ${name}</button><div>${Array.isArray(more)?filmPeople(more):typeof more==='function'?more():more}</div></li>`).join('')}</ol><p>Décors reconstitués. Ville et relief : IGN. Photographie : fonds familial. Instruments : VSCO 2 Community Edition. Film achevé le 27 décembre 2026, avec les 1 409 ancêtres retrouvés ce jour-là.</p></figcaption>`);
+  box.insertAdjacentHTML('beforeend',`<figcaption><ol>${filmParts.map(([s,name,more])=>`<li><button data-seek="${s}"><span>${clock(s)}</span> ${name}</button><div>${Array.isArray(more)?filmPeople(more):typeof more==='function'?more():more}</div></li>`).join('')}</ol><button class="pill" data-act="send-film">${ic('external')}<span>Partager le film</span></button><p>Décors reconstitués. Ville et relief : IGN. Photographie : fonds familial. Instruments : VSCO 2 Community Edition. Film achevé le 27 décembre 2026, avec les 1 409 ancêtres retrouvés ce jour-là.</p></figcaption>`);
  }
  if(at!==undefined)v.currentTime=at;
  v.scrollIntoView({block:'center'});v.focus({preventScroll:true});v.play().catch(()=>{});
@@ -197,6 +197,7 @@ document.addEventListener('click',ev=>{
  case 'motion':{const off=!sky3.paused;sky3.pause(off);b.innerHTML=ic(off?'play':'pause');b.setAttribute('aria-pressed',off);b.ariaLabel=b.title=off?'Relancer l’animation':'Arrêter l’animation';break}
  case 'skip':{const goal=$(tab?'#page':'#workspace');goal.tabIndex=-1;goal.focus({preventScroll:true});goal.scrollIntoView({block:'start'});break}
  case 'print':window.print();break;
+ case 'send-film':{const url=siteUrl+'film',say=x=>b.lastChild.textContent=x;navigator.share?navigator.share({title:'Le film de la famille',url}).catch(()=>{}):navigator.clipboard?.writeText?navigator.clipboard.writeText(url).then(()=>say('Lien copié'),()=>say(url)):say(url);break}
  case 'copy-link':{const url=siteUrl+'#'+personKey(selected);navigator.clipboard?.writeText?navigator.clipboard.writeText(url).then(()=>{b.textContent='Lien copié'},()=>{b.textContent=url}):b.textContent=url;break}
  case 'path':modal('Chemin de parenté',ancestors(selected));break;case 'about':about();break;case 'search':search();break;case 'help':help();break;case 'close':A.close();break;
  case 'copy':{let input=$('#model');input.focus();input.select();try{b.textContent=document.execCommand('copy')?'Copié':'Copier la sélection'}catch{b.textContent='Copier la sélection'}break}
