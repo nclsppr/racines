@@ -6109,7 +6109,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | GRM4 | [Roland Gautier • Implantation de la garde en Moselle, peloton à cheval de Dieuze en 1929 et photographies des logements des familles, collection Ascomémo](http://garde.rep.mobile.57.free.fr/implantation.html) | 1 |
 | GRM5 | [Service historique de la Défense • Archives de la gendarmerie rapatriées de Moscou, p. 18, GD 2007 ZM 1/360056, dossiers des sous-officiers de la 4ᵉ légion, lettre C, 1931–1940](https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGD_REP_GD_Fonds-MOSCOU.pdf#page=18) | 0 |
 | GRM6 | [Service historique de la Défense • Le parcours des archives françaises rapatriées de Moscou, p. 4 à 6, remise du fonds n° 172 en novembre 2004](https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGD_REP_GD_Fonds-MOSCOU.pdf#page=4) | 0 |
-| GRM7 | [Roland Gautier • Photographie du peloton n° 91 de Dieuze à Lille, collection C. Schwartz, sans identification individuelle](http://garde.rep.mobile.57.free.fr/organisation.htm) | 0 |
+| GRM7 | [Roland Gautier • Photographie du peloton n° 91 de Dieuze à Lille, collection C. Schwartz, sans identification individuelle](http://garde.rep.mobile.57.free.fr/organisation.htm) | 1 |
 | TYS1 | [Tiroler Landesarchiv • See, MF 0913-2, index rétrospectif des baptêmes, Pircher, p. 6](https://matriken.tirol.gv.at/view/576275) | 1 |
 | TYS2 | [Tiroler Landesarchiv • See, MF 0913-3, baptême d’Anna, 25 septembre 1642, p. 17 en haut à droite](https://matriken.tirol.gv.at/view/575149) | 1 |
 | TYS3 | [Tiroler Landesarchiv • See, MF 0913-3, début de l’année 1642, p. 15](https://matriken.tirol.gv.at/view/575151) | 0 |
@@ -6687,9 +6687,9 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | CJF2 | [Metzer freies Journal, 9 novembre 1937, vue 4 • Falck, Von der Versammlung der A. S. F., composition du nouveau bureau du club](https://kiosque.limedia.fr/ark:/79345/dhvggvp7hkwtx40k/p4) | 0 |
 | GRM8 | [Le Lorrain, 30 décembre 1938, p. 4, col. 7 • Dieuze, la fête de l’Arbre de Noël de la Garde républicaine, 7ᵉ compagnie, 138 enfants](https://kiosque.limedia.fr/ark:/79345/dmcp0pjq7nbrzs6b/p4) | 0 |
 | GRM9 | [Le Messin, 30 décembre 1938, p. 4, col. 5 • Dieuze, la fête de l’arbre de Noël de la Garde républicaine dans la salle du mess, 138 enfants](https://kiosque.limedia.fr/ark:/79345/dv6wf9b44k6z33k3/p4) | 0 |
-| GRM10 | [Le Lorrain, 11 juillet 1933, p. 4, col. 6 • Dieuze, six gardes du 91ᵉ peloton, match de polo contre le 8ᵉ dragons de Lunéville et cors de chasse dans la forêt](https://kiosque.limedia.fr/ark:/79345/d220bp83f8jqfjsn/p4) | 0 |
+| GRM10 | [Le Lorrain, 11 juillet 1933, p. 4, col. 6 • Dieuze, six gardes du 91ᵉ peloton, match de polo contre le 8ᵉ dragons de Lunéville et cors de chasse dans la forêt](https://kiosque.limedia.fr/ark:/79345/d220bp83f8jqfjsn/p4) | 1 |
 | DNE7 | [L’Est Républicain, 21 juin 1933, p. 3, bas de la 2ᵉ colonne • Alsaciens-Lorrains, Médaille des Évadés, Charles Crouvoisier, soldat de réserve à la 23ᵉ section d’infirmiers militaires](https://kiosque.limedia.fr/ark:/31124/dhc7j73x7xgl2hr5/p3) | 0 |
-| GRM11 | [Le Messin, 9 août 1932, p. 4, col. 5 • Grande fête militaire à Dieuze, carrousel du peloton 91 et victoire au polo par 6 à 1 contre le 8ᵉ dragons](https://kiosque.limedia.fr/ark:/79345/d3h6l53dfh4wqsk4/p4) | 0 |
+| GRM11 | [Le Messin, 9 août 1932, p. 4, col. 5 • Grande fête militaire à Dieuze, carrousel du peloton 91 et victoire au polo par 6 à 1 contre le 8ᵉ dragons](https://kiosque.limedia.fr/ark:/79345/d3h6l53dfh4wqsk4/p4) | 1 |
 | HEL1 | [Geneanet • Hubert Betting, Georges Eblinger, laboureur, et ses trois enfants](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=georges) | 5 |
 | HEL2 | [Geneanet • Hubert Betting, Jeanne Chatel et Georges Eblinger](https://gw.geneanet.org/hbetting?lang=en&n=chatel&p=jeanne) | 3 |
 | HEL3 | [Geneanet • Hubert Betting, Jean Eblinger et Catherine Schoumacher, mariage attribué à Valmunster](https://gw.geneanet.org/hbetting?lang=en&n=eblinger&p=jean) | 2 |
@@ -6972,6 +6972,11 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MZARS1 | [Archives de la République de Slovénie • SI AS 308, série I, Maja Kološa, index de 2004, p. 22. Menzinger Valentin, M 91 et Melling Maria, M 157](https://github.com/nclsppr/racines/blob/main/archives/Ljubljana-1759.md) | 0 |
 | MZARS3 | [Archives de la République de Slovénie • SI AS 308, série III, répertoire manuscrit, vue 114. Melin et Mellin, 1797, M 174 et M 175](https://github.com/nclsppr/racines/blob/main/archives/Ljubljana-1759.md) | 0 |
 | KBA28 | [Gengenbach • Orientation du 28 décembre 2026 pour les registres de Saint-Georges de Berghaupten, Kirchenbuchamt de Rheinbischofsheim et archives diocésaines de Fribourg](https://www.ebfr.de/erzdioezese-freiburg/erzbischoefliches-ordinariat/stabsstelle-archive-bibliotheken-schriftgutverwaltung/erzb-archiv/familienforschung/) | 1 |
+| DIE31 | [Dieuze • Marie-Thérèse Élisabeth Crouvoisier, naissance n° 12 du 5 mars 1931, copie communiquée le 28 décembre 2026, p. 1](https://github.com/nclsppr/racines/blob/main/archives/Dieuze-1931-1941.md) | 3 |
+| DIE33 | [Dieuze • François Laurent Crouvoisier, naissance n° 56 du 17 novembre 1933, mention de Freistroff, copie communiquée le 28 décembre 2026, p. 2](https://github.com/nclsppr/racines/blob/main/archives/Dieuze-1931-1941.md) | 3 |
+| DIE41 | [Duss (Dieuze) • Roland Alfred Crouvoisier, naissance le 12 juillet 1941, acte n° 12 du 16 juillet, copie communiquée le 28 décembre 2026, p. 3](https://github.com/nclsppr/racines/blob/main/archives/Dieuze-1931-1941.md) | 3 |
+| MGS28 | [Moyeuvre-Grande • Naissance n° 183 de 1912, parents d’Anna Leidinger confirmés par l’état civil le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Dieuze-1931-1941.md#anna-leidinger-à-moyeuvre-grande) | 0 |
+| SYL28 | [Insee • Fichiers nationaux de décès de 1992 à 2015, contrôle du prénom Sylvain et des variantes de Crouvoisier](https://github.com/nclsppr/racines/blob/main/archives/Sylvain-Crouvoisier.md) | 1 |
 
 ## Pistes annexes
 

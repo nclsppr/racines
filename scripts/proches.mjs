@@ -715,6 +715,8 @@ assert.equal(relatives[965768].died,'10 novembre 2012');
 assert.equal(kinship.get(965768).get(965771).role,'Enfants');
 assert(!kinship.get(965766).has(965771));
 assert.equal(kinship.get(965762).get(960016).possible,true);
+assert.equal(relatives[965762].surname,'STEFFEN');
+assert(relatives[965763].sources.includes('MGS28')&&disputed.has(965763));
 assert.equal(kinship.get(965770).get(965769).role,'Union');
 assert(dossiers.originesbreyer.sections[passagesDirects.decrets[1]][2].includes('JBV2'));
 assert(dossiers.originesbreyer.sections[passagesDirects.juliette[1]][2].includes('JBV2'));
@@ -778,6 +780,13 @@ assert(kinship.get(900101).get(965079).role==='Union');
 assert(kinship.get(900102).get(965080).role==='Union');
 assert(kinship.get(14).get(965077).possible);
 assert(kinship.get(14).get(965078).possible);
+for(const n of [960050,960051,960054]){
+ assert.deepEqual(parentsOf(n),[14,15]);
+ assert(!disputed.has(n));
+ assert(!kinship.get(n).get(14).possible&&!kinship.get(n).get(15).possible);
+ assert(kinship.get(7).get(n).possible);
+}
+assert(!kinship.get(960050).get(960054).possible);
 assert.equal(relatives[960051].born,'17 novembre 1933');
 assert(relatives[965077].sources.includes('DEF2'));
 assert(!kinship.get(965077).has(960133));

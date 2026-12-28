@@ -56,6 +56,9 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.equal(openRequests.length,requests.length-received.size);
     for(const [i,src] of received)assert(!openRequests.some(r=>r[0]===i)&&S[src]);
     assert.equal(asks.filter(a=>a.on).map(a=>a.id).join(','),'7,12');
+    const dieuze=familleDieuze();
+    for(const n of [960050,960051,960054])assert(dieuze.includes('data-relative="'+n+'"'));
+    assert(dieuze.includes('data-id="7"')&&received.has(44));
     const latest=newsBlock();
     assert(!latest.includes('undefined')&&news.length===6);
     for(const [,title,,to] of news)assert(to==='questions'||P[to]||passagesDirects[to],title);
@@ -272,6 +275,12 @@ for (const [anchor,ref] of Object.entries({claudiusmuller:'MEG7',deuxbommersbach
   assert(dossiers[key].sections[index][2].includes(ref),anchor);
 }
 assert.equal(people[1115].father,people[1057].father);
+for(const [alias,source] of [['dieuzemarie','DIE31'],['francoislaurent','DIE33'],['rolanddieuze','DIE41']]){
+  const [book,i]=passagesDirects[alias];
+  assert(dossiers[book].sections[i][2].includes(source));
+  for(const id of [14,15])assert(people[id].sources.includes(source));
+}
+assert(!dossiers.liliane.sections[9][1].includes('mort enfant'));
 assert(people[14].sources.includes('GRM1') && !sources.GRM1.url);
 assert(dossiers.journaux.sections[passagesDirects.garderepublicain[1]][2].includes('GRM1'));
 assert(!people[14].sources.includes('GLZ1'));
