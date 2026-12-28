@@ -2,6 +2,9 @@
 
 ## Parcourir les documents
 
+- [Les dix baptêmes de Heimsbrunn](Heimsbrunn.md) · [Deux Jacob à Umhausen](Umhausen-2026.md)
+- [Trois décrets en Moselle](Moselle-2026-12-28.md) · [Vérification des filiations et des dates du 28 décembre 2026](Controles-2026-12-28.md)
+
 - [Les deux filles de Pierre Borr et les actes de Téterchen et Hargarten](Hargarten.md)
 - [Fichier des prisonniers de 1914-1918, quatre recherches d’homonymes](Prisonniers-1914-1918.md)
 - [Les registres du Bas-Rhin, de Bade, du Tyrol et les index de Namur, 26 décembre 2026](Registres-2026-12-26.md)

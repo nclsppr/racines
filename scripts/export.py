@@ -129,6 +129,7 @@ death_refs.update({24:['LY26','MV1'],96:['LF10','MV24'],97:['GA2'],193:['LF9','M
 for n in (50,51,102,103,204,205,206,207,412,413,415):
     birth_refs[n]=death_refs[n]=[k for k in ppl[n]['sources'] if k.startswith(('SW','MV'))]
 marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['RSRT544','SW10','SW11','TWE2'],103:['SW6','SW7'],206:['SW12','SW13','SW14']})
+birth_refs[7207]=death_refs[7207]=['C2']
 birth_refs.update({56:['C1','C2','FTD1'],115:['C1','C3','FTD6']})
 marriage_refs.update({28:['C1','FTD5','FTD19','FTD20'],57:['C1','FTD6']})
 birth_refs.update({92:['VEC1','SIE3'],93:['SIE8','SIE14'],186:['SIE10'],187:['SIE20']})
@@ -395,6 +396,19 @@ text_line(1,'NOTE','Fichier de travail contenant des données de personnes vivan
 raw('0 @U1@ SUBM')
 raw('1 NAME Nicolas Pieper')
 # Additional siblings in the same register, kept apart when the given names differ.
+# Dates lues dans la colonne des baptêmes de Saint-Amarin (EDEPOT/141/RP/2).
+# Vincentius figure déjà dans l’ascendance proposée, sous le numéro 716.
+rimelin_baptisms={
+    940037:('Joannes Petrus','M','7 MAY 1692','RM23','Le curé écrit Rimele. Sous une rature, il précise que Maria est fille de Jean Meyer.'),
+    940038:('Ottilia','F','14 FEB 1694','RM24','Le père est inscrit sous la forme Rimele. La marraine se prénomme aussi Ottilia.'),
+    940039:('Nicolaus','M','23 NOV 1696','RM25','Le registre porte « 23. 9bris ». Le millésime figure sur la page en regard.'),
+    940017:('Anna Maria','F','OCT 1698','RM15','Entre Elisabetha et Catharina. Le jour paraît être le 15, lecture à confirmer.'),
+    940040:('Catharina','F','22 SEP 1700','RM26','Une autre Catharina est baptisée en décembre 1704. Les sépultures des pages 274 à 277 ne permettent pas d’identifier la première fille. Le registre passe de juin 1700 à juin 1701.'),
+    940041:('Catharina','F','17 DEC 1704','RM27','Dernier baptême de 1704. Le père est inscrit sous la forme Rümelin. Une sœur du même prénom a été baptisée en septembre 1700.'),
+    940042:('Joannes Theobaldus','M','17 APR 1706','RM28','Le curé abrège Joannes en « Jo ». Joannes Krafft et Catharina Junckerin sont parrain et marraine.'),
+    940043:('Joannes','M','7 JAN 1708','RM29','Premier baptême de 1708. À la ligne précédente, la mère porte le même nom, mais le père est Nicolas Korb.'),
+    940044:('Josephus','M','9 JAN 1710','RM30','Premier baptême de 1710. Le nom de Catharina Junckerin revient parmi les marraines.')
+}
 other_children = [
     (940033,90,'Elisabeth','WACHS','F','11 JUN 1820','Großrosseln (Sarre)','WX9 WX10 WX11',True,'Mariage proposé à Ludweiler avec Nikolaus Kessler, le 29 septembre 1849.'),
     (940034,90,'Johann','WACHS','M','30 DEC 1822','Großrosseln (Sarre)','WX9 WX10 WX12',True,'Mariage proposé à Ludweiler avec Barbara Kessler, le 5 février 1850.'),
@@ -425,7 +439,8 @@ other_children = [
     (940015,385,'Jean Nicolas','POSSERT','M','','Falck','TE21 TE4 TE16',False,'Tisserand et témoin des mariages de sa sœur Anne.'),
     (940016,88,'Catherine','KUPPER','F','','Ormersviller','OR3 OR4 WRN2',False,'Épouse Frédéric Bour en 1814. Sa mère Cécile et elle font une croix au mariage. Albert Buchheit la fait naître vers 1786 et mourir à Ormersviller le 4 février 1868.'),
     (940018,192,'Anne Marie','LEIDINGER','F','11 SEP 1789','Téterchen','TE25 TE26',False,'Son père Peter Leidinger signe le baptême le jour même.'),
-    (940017,716,'Anna Maria','RIMELIN','F','','Heimsbrunn (Haut-Rhin)','RM15',False,'Même couple de parents au baptême de Vincent en 1702.')
+    *((i,716,name,'RIMELIN',sex,'','Heimsbrunn (Haut-Rhin)',source,False,note)
+      for i,(name,sex,_,source,note) in rimelin_baptisms.items())
 ]
 # Les mariages renseignés sur la fiche d’un enfant sont ceux de ses parents.
 for n,p in ppl.items():
@@ -481,6 +496,7 @@ death_refs[266]=['SAL4','PAU11']
 marriage_refs[133]=['SAL4','PAU7','PAU9','PAU10']
 marriage_refs[266].extend(['PAU12','PAU13','PAU14','PAU15'])
 uncertain_parentage = {
+    7207,  # Catherine Prieur, née vers 1603, mariage des parents proposé en 1605.
     1538,1539,3078,6156,  # Pistes Schneider et Eblinger à confirmer.
     121,242,319,2514,  # Parents des Frison, d’Anne Haman et de Simon Schmitt à vérifier.
     133,532,  # Les familles Augustin restent à contrôler sur les registres de la Sarre.
@@ -1107,7 +1123,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     if i==940015:
         event('BAPM','DEC 1754',town,['TE21'])
         occupation('Tisserand',['TE4','TE16'],'1787','Falck')
-    if i==940017:event('BAPM','OCT 1698',town,['RM15'])
+    if i in rimelin_baptisms:event('BAPM',rimelin_baptisms[i][2],town,refs.split())
     if i==940019:event('DEAT','27 JUL 1886',town,['KG13'])
     if i==940020:event('DEAT','5 AUG 1887',town,['KG14'])
     if i==940003:event('DEAT','24 MAY 2000','Freyming-Merlebach',['BREI2000','BR7','BR37'])
@@ -1125,9 +1141,10 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     if doubt:raw('2 STAT challenged')
     text_line(1,'NOTE',note)
     cite(refs.split())
+    if i==940040:cite(['RM31','RM32'])
 # Distinguer les actes du mariage parisien et des décès du couple.
-relative_birth_refs={966049:['MZMPARIS','EG10'],966050:['MZMPARIS','MZM1991']}
-relative_death_refs={966049:['EG10','MZM2003'],966050:['MZM1991']}
+relative_birth_refs={965039:['LIMB371','THAL522'],965044:['LIMB262'],965232:['SFW2','SF3760'],966049:['MZMPARIS','EG10'],966050:['MZMPARIS','MZM1991']}
+relative_death_refs={965039:['THAL522'],965232:['SFW2','SF3760'],966049:['EG10','MZM2003'],966050:['MZM1991']}
 # Réserver les deux actes de Rosselange aux faits qu’ils documentent.
 for i,records in {960320:['SAL29','SAL21'],960362:['SAL31','SAL29'],960361:['SAL28','PLG2','PLG3'],
                   960364:['SAL30'],960369:['SAL35']}.items():
@@ -1278,6 +1295,11 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'SURN',married)
         cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',965700:'YKM36',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,relative_birth_refs.get(i,refs))
+    if i==965039:text_line(2,'NOTE','Vers 1686 selon l’index de Limbach. Le foyer 2996 de Thalexweiler donne seulement une naissance avant 1700.')
+    if i in (965039,965044):
+        event('EVEN','27 NOV 1732',refs=['THAL132'])
+        text_line(2,'TYPE','Emprunt de trente thalers')
+        text_line(2,'NOTE','Michael Groß prête à Nikolaus Naumann de Neipel et à son épouse Anna Catharina Traud. Notariat de Schaumburg, 2/159–162, d’après le livre de Thalexweiler.')
     if death:event('DEAT',*death,relative_death_refs.get(i,refs))
     if i==965453:text_line(2,'NOTE','Acte n° 87 du 22 février 1943. Décès à 11 h au Krankenstift Scheibe.')
     if i in (965453,965807):
@@ -2276,6 +2298,14 @@ assert not any(item.startswith('1 WIFE') for item in records['@F930004@'])
 for i,f,_,_,_,_,_,_,doubt,_ in other_children:
     assert ('2 STAT challenged' in records[f'@I{i}@'])==doubt
     assert f'1 CHIL @I{i}@' in records[f'@F{f}@']
+for i in [*rimelin_baptisms,716]:
+    rec=records[f'@I{i}@']
+    assert '1 BAPM' in rec and '1 BIRT' not in rec
+    assert ('2 STAT challenged' in rec)==(i==716)
+assert '2 STAT challenged' in records['@I7207@']
+assert '2 STAT challenged' not in records['@I1433@']
+assert {'1 SOUR @SRM14@','1 SOUR @SRM23@'} <= set(records['@F1433@'])
+assert all('1 DEAT' not in records[f'@I{i}@'] for i in [940040,940041])
 relatives=added_relatives+len(other_children)+1+len(recent)+len(muller)+len(pieper)+sum(2+len(kids) for *_,kids in sisters)+len(crouvoisier)
 assert sum(i.startswith('@I') for i in records)==len(ppl)+relatives
 assert sum(i.startswith('@F') for i in records)==len(links)+len(sisters)+len(pieper_families)+len(recent_families)+added_families

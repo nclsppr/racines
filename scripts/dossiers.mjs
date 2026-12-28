@@ -42,10 +42,26 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes(images.lichtenthal));
     for(const k of ['MZ35','MZ36','MZ38','MZ39'])assert(article.includes(S[k].url));
     assert(article.includes(S.ICR15.url)&&article.includes(S.ICR3.url));
-    // Every question leads to a real photo, record or story, and the three big ones keep their weight.
+    // Every question leads to a real photo, record or story, and the two questions on parentage keep their weight.
     const questions=asksPage();
     assert(!questions.includes('undefined')&&asks.length<askWords.length);
-    assert.equal(asksWeight(),518,'Un lien a été confirmé ? Retirer la question correspondante');
+    assert.equal(asksWeight(),515,'Un lien a été confirmé ? Retirer la question correspondante');
+    const ranked=priorities();
+    assert.equal(ranked.length,people.filter(p=>disputed.has(p.id)).length);
+    assert.deepEqual(ranked.slice(0,3).map(r=>[r.id,r.exclusive,r.total]),[[7,277,277],[12,236,239],[21,209,212]]);
+    assert.equal(dependsOn([12,13]),238);
+    assert(reviewResults('716').includes('data-letter="52"'));
+    for(const n of [56,1498,2964,7207])assert(disputed.has(n)&&researchTargets[n]);
+    assert.equal(dependsOn([12,12]),236);
+    for(const [id,[target,request]] of Object.entries(researchTargets)){
+      assert(disputed.has(+id)&&P[id]&&target,id);
+      if(request)assert(openRequests.some(([n])=>n===request));
+    }
+    assert(reviewResults('Emile Pierre Leydinger',6).includes('data-letter="12"'));
+    assert(!reviewResults('12',5).includes('data-id="12"'));
+    assert(reviewResults('12',6).includes('data-id="12"'));
+    assert(reviewResults('impossible-nom-introuvable').includes('Aucune filiation'));
+    assert(!reviewPage().includes('undefined'));
     for(const a of asks){
       assert(/ \\?$/.test(a.q),a.q);
       for(const n of a.photos||[])assert(gallery[n]&&images[gallery[n][0]],a.q);
@@ -276,6 +292,7 @@ assert(people[14].sources.includes('GRM1') && !sources.GRM1.url);
 assert(dossiers.journaux.sections[passagesDirects.garderepublicain[1]][2].includes('GRM1'));
 assert(!people[14].sources.includes('GLZ1'));
 assert.match(letters[50],/Sulzbach.*1\. September 1821/);
+assert.match(letters[52],/15 février 1735.*626 071/);
 assert.match(letters[51],/B 03\. 04\.3/);
 // Les chiffres de juillet sont des secours prévus. Garder les bilans successifs séparés.
 for(const [anchor,refs] of Object.entries({

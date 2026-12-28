@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['28 décembre 2026','Les dix baptêmes de Heimsbrunn','En 1692, sous une rature, le curé précise le nom du grand-père de Joannes Petrus.','rimelin'],
  ['28 décembre 2026','Yvette et Juliette, deux sœurs','À Forbach et à Creutzwald, les actes nomment Guillaume Breyer et Marie Kupper.','mereyvette'],
  ['28 décembre 2026','Deux sœurs et un frère pour Lucien','Irène, Émile René et Anne Rose, des métiers de la vente à la cokerie.','enfantsderose'],
  ['28 décembre 2026','Le testament du peintre à Ljubljana','Cinq lignes au-dessus de Valentin Menzinger, une Maria Melling. Est-ce sa nièce ?','testamentvalentin'],
  ['27 décembre 2026','Le mariage de Jacob et Anna','Saarwellingen, 1882. Deux pages révèlent trois parents.','schwarzenholz'],
- ['27 décembre 2026','Qui se souvient ?','Douze questions à poser à la famille','questions'],
- ['27 décembre 2026','Le soldat sans acte de baptême','Téterchen, 1748. Le village se souvient pour lui.','soldatteterchen']];
+ ['27 décembre 2026','Qui se souvient ?','Douze questions à poser à la famille','questions']];
 const newsAction=to=>to==='questions'?'data-archive="3"':typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);
 const newsBlock=()=>`<section><h2 class="coming">Du nouveau</h2><div class="timeline soon">${news.map(([day,title,line,to])=>`<button ${newsAction(to)} style="--tone:var(--accent)"><span class="when">${day}</span><span><b>${glue(title)}</b><small>${glue(line)}</small></span>${ic('next')}</button>`).join('')}</div></section>`;
 // What happened around the family: a date, a sentence, the page that says so.

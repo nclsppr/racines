@@ -26,6 +26,20 @@ assert.equal(kinship.get(965501).get(112).possible,true);
 assert(kinship.get(965595).get(965523).possible);
 assert.equal(kinship.get(965531).get(966003).role,'Enfants');
 assert(!P[204].mother&&!P[204].father);
+// Heimsbrunn. Les neuf collatéraux sont baptisés, la filiation de Vincent reste proposée.
+const rimelin=kinSections.rimelin.slice(3);
+assert.equal(new Set(rimelin).size,10);
+for (const id of rimelin) {
+ const child=P[id]||relatives[id];
+ assert(child.baptism&&!child.born,id);
+ assert.equal(disputed.has(id),id===716);
+ for(const parent of [1432,1433])assert.equal(kinship.get(id).get(parent).possible,id===716);
+}
+assert.equal(relatives[940040].baptism,'22 septembre 1700');
+assert.equal(relatives[940041].baptism,'17 décembre 1704');
+assert(P[2866].sources.includes('RM23'));
+assert(familyDocument(...passagesDirects.rimelin).includes(data.sources.RM23.url));
+for(const id of [965239,965240])assert(disputed.has(id));
 // Hargarten. Les deux demi-sœurs ont le même père et chacune sa mère.
 for(const [id,mother,other] of [[389,779,960397],[960457,960397,779]]){
   assert.equal(kinship.get(id).get(778).role,'Parents');

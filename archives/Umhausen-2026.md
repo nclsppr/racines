@@ -51,4 +51,20 @@ Un [arbre Geneanet](https://gw.geneanet.org/genede?lang=en&n=mang&p=philipp) pro
 
 [Vue 68, en haut à droite](https://matriken.tirol.gv.at/view/699369). Le baptême de Marcus est la **cinquième entrée de la page, troisième entrée d’avril**, après les deux entrées de mars puis les baptêmes du 5 et du 7 avril et avant celui du 12 avril 1640. Ce repère figure dans « Le baptême de Marcus dans le Tyrol ». Au-dessus du chiffre noirci apparaissent deux points, compatibles avec un 11 dans la graphie du registre. Garder **avril 1640** dans la date structurée. Le rapprochement avec les Jacob de [1635](https://matriken.tirol.gv.at/view/699346) et [1637](https://matriken.tirol.gv.at/view/699358) repose sur les deux parents et le nom du parrain, de lecture probable Joan. Finkh, équivalent de Hans Finkh.
 
+## 5. Les deux Jacob et les témoins de 1662
+
+Entre les baptêmes du [10 juillet 1635](https://matriken.tirol.gv.at/view/699346) et du [14 février 1637](https://matriken.tirol.gv.at/view/699358), le registre des décès d’Umhausen ne livre pas de réponse sur le sort du premier Jacob. La [vue 237](https://matriken.tirol.gv.at/view/700365) donne à droite les décès de 1635 jusqu’en octobre. Sur la [vue 238](https://matriken.tirol.gv.at/view/700374), on retrouve « 2. filiæ Phillippi mang » le 5 décembre 1635. La première entrée sous 1637, à droite, concerne un **Hans** Mang qualifié d’« uxoratus » (marié). Aucune entrée relevée dans cet intervalle ne nomme Jacob, fils de Philipp. Ce silence ne prouve ni le décès ni la survie du premier Jacob. Les fiches 965847 et 965848 restent distinctes.
+
+Un autre indice apparaît dans les [mariages de 1662, vue 215](https://matriken.tirol.gv.at/view/701344). À droite, sous le millésime, un Abraham Schöpff est témoin au mariage de Jacob Mang et Catharina Perger en janvier. Dans l’acte qui suit, en février, l’époux est Abraham Schöpff, fils d’Abraham, et parmi les témoins figure un « Jacobus Mang ». À quelques lignes de distance, les deux noms ont changé de rôle. Les témoins ne sont pas identifiés par leurs parents. Impossible d’assurer que ce sont les mêmes hommes dans ces deux actes.
+
+## 6. Peter Mang, déjà père avant 1631
+
+* [Baptêmes, vue 38](https://matriken.tirol.gv.at/view/699289), page de gauche, juste avant le grand blanc. L’entrée du 2 juillet donne « […] Petri Mang et Mariæ Maurerin […] ». L’année 1618 se déduit de la succession des mois entre [la fin de 1617, vue 37](https://matriken.tirol.gv.at/view/699287) et le tableau de janvier 1619 à droite de la vue 38. Le millésime n’est pas écrit sur la ligne. Le prénom de l’enfant reste à relire.
+* [Baptêmes, vue 43](https://matriken.tirol.gv.at/view/699297), tableau de droite, sous 1626, entre les 6 et 12 mars. Le **7 mars 1626**, « Gertrudam […] Petri Mang et Mariæ Maurerin in Östen ». La lecture du nom maternel est probable. On retrouve les mêmes noms de parents et le lieu d’Östen.
+* [Décès, vue 242](https://matriken.tirol.gv.at/view/700385), page de droite, entre mai et juillet 1657. « Petrus Mang sutor in Östen » désigne un cordonnier. L’âge et le jour de juin restent à confirmer. Aucune épouse n’est désignée dans cette entrée.
+
+Un Peter Mang était donc déjà père quand Philipp a épousé Elisabeth en [1631](https://matriken.tirol.gv.at/view/701312). On ignore si ce père de famille, le cordonnier et le témoin du mariage sont un seul homme. Pour rattacher le témoin à Philipp et Anna, il faudrait trouver un acte qui précise sa filiation, par exemple un contrat de mariage ou un partage.
+
+Ces deux vérifications datent du 28 décembre 2026. La cote MF 0793-5 figure dans les répertoires du Tiroler Landesarchiv pour les baptêmes (6396), les décès (6405) et les mariages (6413). Les numéros de vues suivent les titres des documents numérisés. Les citations sont des lectures de travail.
+
 [Retour aux résultats et aux niveaux de preuve](Registres-2026-12-26.md)

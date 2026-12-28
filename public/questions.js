@@ -1,11 +1,11 @@
 // Questions for the family. No register holds these answers: they are in a drawer, an album or someone's memory.
 // The page can be sent, answered from a phone, or printed and filled in by hand.
 const asks=[
- // The two questions on parentage. Each flag in `on` identifies records depending on the link.
- {q:'Comment s’appelaient les parents de Liliane Crouvoisier ?',on:['hyp'],id:7,
+ // The two questions on parentage. Each number identifies a child whose parents are proposed.
+ {q:'Comment s’appelaient les parents de Liliane Crouvoisier ?',on:[7],id:7,
   know:'Sans doute Joseph Crouvoisier et Élise Hubsch, mariés à Riedseltz le 22 mai 1923. Trois arbres le disent, aucun acte ne le montre encore.',
   look:'Le livret de famille de Lucien et Liliane. Ou les faire-part de Joseph, mort en janvier 1981, et d’Élise, morte en juin 1995.'},
- {q:'Où reposent Émile Leydinger et Rose Walter ?',on:['leydinger','walter'],id:12,
+ {q:'Où reposent Émile Leydinger et Rose Walter ?',on:[12,13],id:12,
   know:'Ils se marient à Freyming le 22 août 1928. À la mort de leur fils Émile René, le 9 août 1982, tous deux sont déjà décédés. Leurs parents sont sans doute Jean Leydinger et Marguerite Mohr pour lui, Georges Walter et Anne Wussler pour elle.',
   look:'Leur livret de famille, ou une photo de leur tombe. Les dates gravées mèneraient à leurs actes de décès, qui nomment d’ordinaire les parents.'},
  // Faces to name. The numbers are places in the album.
@@ -31,8 +31,8 @@ const asks=[
   know:'Une école, une église, la maison d’un voisin ? Un ancien apprenti ou un client s’en souvient peut-être. Le nom de la rue suffit.'},
  {q:'Quels mots, quelles chansons, quels plats sont restés ?',
   know:'Un juron en platt, une berceuse, la recette des jours de fête. Écrivez-les comme ils se prononcent. Ou enregistrez la voix de quelqu’un qui les connaît encore.'}];
-const asksUrl='https://racines.pieper.fr/questions', waitingOn=a=>people.filter(p=>a.on.some(flag=>p[flag])).length;
-const asksWeight=()=>asks.reduce((n,a)=>n+(a.on?waitingOn(a):0),0);
+const asksUrl='https://racines.pieper.fr/questions', waitingOn=a=>dependsOn(a.on);
+const asksWeight=()=>dependsOn(asks.flatMap(a=>a.on||[]));
 const askWords=['zéro','une','deux','trois','quatre','cinq','six','sept','huit','neuf','dix','onze','douze','treize','quatorze','quinze','seize'];
 function asksPage(){
  const card=(a,i)=>{

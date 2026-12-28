@@ -4034,7 +4034,7 @@ Sources · [RM1](https://gw.geneanet.org/anniedupere1?lang=en&n=rimlinger&oc=1&p
 
 ### Une dispense obtenue à Lucerne
 
-Le 26 février 1692 à Heimsbrunn, le mariage de Nicolas Rimelin et de Maria Meyerin donne les prénoms des deux pères. Celui de Nicolas est Jean Thiébaut. Celui de Maria, Jean Meyer, est juré du lieu. Le curé mentionne une dispense de consanguinité au quatrième degré obtenue à Lucerne. On retrouve les époux au baptême d’Anna Maria en octobre 1698, puis de Vincent en 1702. Dans le registre précédent, un Nicolas baptisé en 1667 a lui aussi pour père Jean Thiébaut. Sa mère s’appelle Madeleine. Le 4 février 1663, un mariage unit un Jean Thiébaut de Heimsbrunn à une Madeleine de Galfingue. Le nom de famille dans cette ligne ne suffit pas pour leur attribuer ce mariage.
+Le 26 février 1692 à Heimsbrunn, le mariage de Nicolas Rimelin et de Maria Meyerin donne les prénoms des deux pères. Celui de Nicolas est Jean Thiébaut. Celui de Maria, Jean Meyer, est juré du lieu. Le curé mentionne une dispense de consanguinité au quatrième degré obtenue à Lucerne. De 1692 à 1710, on retrouve les époux dans dix actes de baptême, dont celui de Vincentius en 1702. Dans le registre précédent, un Nicolas baptisé en 1667 a lui aussi pour père Jean Thiébaut. Sa mère s’appelle Madeleine. Le 4 février 1663, un mariage unit un Jean Thiébaut de Heimsbrunn à une Madeleine de Galfingue. Le nom de famille dans cette ligne ne suffit pas pour leur attribuer ce mariage.
 
 Sources · [RM14](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/e9e00d6a-1574-45da-ac97-93dbd08fc18e) · [RM15](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/7c99c5f5-fa18-4741-b5f8-68526440af10) · [RM9](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/5c78877d-c2ec-4f7e-80dc-1399c50fff8c) · [RM16](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/1dfacbe1-abb8-49e2-8e0d-151886a8e34c) · [RM17](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/3022e603-8d64-4d3b-8c91-4c52cf73df5d) · [RM18](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/c0554430-d97b-435b-81db-59255fc86be1)
 
@@ -4193,6 +4193,12 @@ Sources · [RW23](https://gw.geneanet.org/dbrauncourtot?lang=en&n=grauenvogel+mu
 Sur le feuillet 52, au bas de la page de gauche, le prêtre Joannes Gilson inscrit Marie Madeleine le 12 mai 1692. Les parents se prénomment Jean et Catherine. La forme Diedehever de l’acte devient Diedenhoffer ou Didenhoffer dans les arbres. Uhrwiller dépend de la paroisse d’Oberbronn, mais l’acte ne précise pas où vit le couple. Pour relier cette enfant à la famille Metz de Lambach, les relevés indiquent deux mariages à Siersthal, en 1713 avec Jean Henri Metz et en 1744 avec Jacques Obringer.
 
 Sources · [OBR1](https://archives67.alsace.eu/ark:/78665/2032005/img:FRAD067_0098NUM34000010_29) · [OBR2](https://archives67.alsace.eu/ark:/78665/2109877) · [OBR3](https://gw.geneanet.org/dahlem?lang=en&n=diedenhoffer&p=madeleine) · [RW13](https://www.genealogieonline.nl/de/genealogy-dancourt-boudry/I29704.php)
+
+### Les dix baptêmes de Heimsbrunn
+
+Le 7 mai 1692, le curé de Heimsbrunn baptise Joannes Petrus. Dans la colonne des parents, il raye un mot après Maria et précise qu’elle est fille de Jean Meyer. On retrouve ainsi le grand-père que le mariage de février désignait comme juré du village. En dix-huit ans, le curé inscrit dix enfants de Nicolas Rimelin et Maria Meyer. Deux filles portent le prénom de Catharina, en 1700 et en 1704. Les pages des sépultures passent de juin 1700 à juin 1701. Rien de ce qu’on y lit ne permet de dire ce que devient la première. En 1708, il faut regarder les deux parents de près. Juste au-dessus de Joannes, une autre Maria Meyerin a pour époux Nicolas Korb. Vincentius, le sixième enfant retrouvé, est-il le Vincent Rimlinger de Siersthal ? Le mariage de 1735 reste à lire.
+
+Sources · [RM14](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/e9e00d6a-1574-45da-ac97-93dbd08fc18e) · [RM23](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/28bb42c5-075f-44d3-b242-3bcfbd6c3b3e) · [RM24](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/2e9f5e8b-62eb-4683-bf8e-7cad7d9dd95c) · [RM25](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/376d11d5-04d1-4a91-bf75-fee21ccf8a3d) · [RM15](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/7c99c5f5-fa18-4741-b5f8-68526440af10) · [RM26](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/2ad57e13-9d1b-4dd3-ac50-836e95f70d4e) · [RM9](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/5c78877d-c2ec-4f7e-80dc-1399c50fff8c) · [RM27](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/a6a14dc4-43ce-4de5-9651-ece0eb47bf47) · [RM28](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/f7348062-27c2-45b9-9b81-828069f88ec1) · [RM29](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/7d454d9c-0116-46ab-b0b5-34375f72209f) · [RM30](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/dfa4c538-75e6-4026-b45a-cec53178f0f7) · [RM31](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/b680c67d-56e3-4856-adca-350c13c98735) · [RM32](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/ed411ebd-a056-4b75-883d-4fac18df68da) · [RM6](https://gw.geneanet.org/anniedupere1?lang=fr&n=rimlinger&p=vincent) · [RM5](https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=39)
 
 ## [Les Breyer, de la Sarre au Limbourg](https://racines.pieper.fr/#sarre)
 
@@ -4700,9 +4706,9 @@ Sources · [SFT68](https://matriken.tirol.gv.at/view/699369) · [SFT67](https://
 
 ### D’un mariage à l’autre, le nom du premier mari
 
-Le 29 avril 1631, le prêtre d’Umhausen dit Philipp Mang veuf et fait venir Elisabeth Santer de Längenfeld. Hans et Peter Mang sont témoins. Le 5 novembre 1654, une dernière ligne clôt la page des morts avec le nom de Philipp. Le 14 janvier 1655, Elisabeth se remarie. Le prêtre prend soin d’écrire le nom de son défunt mari, Philipp Mang, à côté de celui du nouveau, Abraham Schöpff. Dix ans plus tard, la même page du registre des morts réunit Abraham le 27 janvier et Elisabeth le 1ᵉʳ février.
+Le 29 avril 1631, le prêtre d’Umhausen dit Philipp Mang veuf et fait venir Elisabeth Santer de Längenfeld. Hans et Peter Mang sont témoins. Dans deux actes de baptême, dont celui de Gertrud le 7 mars 1626, le prêtre nomme un père du même nom, Peter Mang, d’Östen. En juin 1657, le registre des décès nomme un Peter Mang, cordonnier à Östen. Rien ne dit si le témoin est ce père ou ce cordonnier. Pour Philipp, le registre est plus précis. Son nom clôt la page des morts le 5 novembre 1654. Le 14 janvier 1655, quand Elisabeth se remarie, le prêtre inscrit le nom de son défunt mari à côté de celui du nouveau, Abraham Schöpff. Dix ans plus tard, la même page du registre des morts réunit Abraham le 27 janvier et Elisabeth le 1ᵉʳ février.
 
-Sources · [SFT205](https://matriken.tirol.gv.at/view/701312) · [SFT241](https://matriken.tirol.gv.at/view/700376) · [SFT212](https://matriken.tirol.gv.at/view/701337) · [SFT246](https://matriken.tirol.gv.at/view/700311) · [SF3855](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=philipp) · [SF3856](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=santer&p=elisabeth) · [SFW5](https://gw.geneanet.org/hbetting?lang=en&n=santer&p=elisabeth)
+Sources · [SFT205](https://matriken.tirol.gv.at/view/701312) · [SFT38](https://matriken.tirol.gv.at/view/699289) · [SFT43](https://matriken.tirol.gv.at/view/699297) · [SFT242](https://matriken.tirol.gv.at/view/700385) · [SFT241](https://matriken.tirol.gv.at/view/700376) · [SFT212](https://matriken.tirol.gv.at/view/701337) · [SFT246](https://matriken.tirol.gv.at/view/700311) · [SF3855](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=philipp) · [SF3856](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=santer&p=elisabeth) · [SFW5](https://gw.geneanet.org/hbetting?lang=en&n=santer&p=elisabeth)
 
 ### Huit florins à Völklingen
 
@@ -5036,9 +5042,9 @@ Sources · [SFT55](https://matriken.tirol.gv.at/view/699331) · [SFT61](https://
 
 ### Deux baptêmes, le même parrain
 
-Le 10 juillet 1635, le prêtre inscrit le baptême d’un Jacobus. Le 14 février 1637, on lit à nouveau ce prénom, ceux des deux parents et le nom du parrain, Hans Finkh. Les pages sont distinctes et les années se suivent dans le registre. Aucun décès identifié ne permet encore de dire ce qu’est devenu le premier enfant.
+Le 10 juillet 1635, le prêtre inscrit le baptême d’un Jacobus. Le 14 février 1637, on lit à nouveau ce prénom, ceux des deux parents et le nom du parrain, Hans Finkh. Entre ces deux dates, le registre des décès mentionne deux filles de Philipp en décembre 1635. Le premier Mang inscrit en 1637 se prénomme Hans et il est marié. Aucune des entrées relevées entre les deux baptêmes ne dit ce qu’est devenu le premier Jacob.
 
-Sources · [SFT61](https://matriken.tirol.gv.at/view/699346) · [SFT64](https://matriken.tirol.gv.at/view/699358)
+Sources · [SFT61](https://matriken.tirol.gv.at/view/699346) · [SFT64](https://matriken.tirol.gv.at/view/699358) · [SFT237](https://matriken.tirol.gv.at/view/700365) · [SFT238](https://matriken.tirol.gv.at/view/700374)
 
 ### Deux filles sans prénom dans le registre
 

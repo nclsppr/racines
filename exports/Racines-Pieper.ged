@@ -17268,7 +17268,8 @@
 2 STAT challenged
 1 FAMS @F716@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le marié de 1692 et le baptisé de 1667 ont pour père Jean Thiébaut. Madeleine est la mère de l’enfant. Son nom de naissance n’est pas établi. Le 5 octobre 1667 est une lecture probable du registre.
+1 NOTE Le marié de 1692 et le baptisé de 1667 ont pour père Jean Thiébaut. Madeleine est la mère de l’enfant. Son nom de naissance n’est pas établi. Le 5 octobre 1667 est une lecture probable du registre. De 1692 à 1710, dix baptême
+2 CONC s à Heimsbrunn nomment les époux, dont deux pour des filles prénommées Catharina.
 1 SOUR @SRM14@
 1 SOUR @SRM16@
 1 SOUR @SRM17@
@@ -17277,6 +17278,14 @@
 1 SOUR @SRM15@
 1 SOUR @SRM6@
 1 SOUR @SRM8@
+1 SOUR @SRM23@
+1 SOUR @SRM24@
+1 SOUR @SRM25@
+1 SOUR @SRM26@
+1 SOUR @SRM27@
+1 SOUR @SRM28@
+1 SOUR @SRM29@
+1 SOUR @SRM30@
 0 @I1433@ INDI
 1 NAME Maria /MEYER/
 2 GIVN Maria
@@ -17284,14 +17293,22 @@
 1 SEX F
 1 FAMC @F1433@
 1 FAMS @F716@
-1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le mariage de 1692 indique Jean Meyer comme père. Le baptême d’une Maria de Jean et Maria en 1671 reste une piste. La mère du baptême n’est pas encore rattachée.
+1 NOTE Le mariage du 26 février 1692 et une correction au baptême de Joannes Petrus le 7 mai nomment tous deux son père Jean Meyer. Le baptême d’une Maria de Jean et Maria en 1671 reste une piste. La mère du baptême n’est pas encore r
+2 CONC attachée.
 1 SOUR @SRM14@
 1 SOUR @SRM17@
 1 SOUR @SRM9@
 1 SOUR @SRM15@
 1 SOUR @SRM6@
 1 SOUR @SRM8@
+1 SOUR @SRM23@
+1 SOUR @SRM24@
+1 SOUR @SRM25@
+1 SOUR @SRM26@
+1 SOUR @SRM27@
+1 SOUR @SRM28@
+1 SOUR @SRM29@
+1 SOUR @SRM30@
 0 @I1434@ INDI
 1 NAME Frédéric /WURTZ/
 2 GIVN Frédéric
@@ -22031,8 +22048,9 @@
 2 PLAC Heimsbrunn, Haut-Rhin, France
 2 SOUR @SRM14@
 1 FAMS @F1433@
-1 NOTE Au mariage de Maria à Heimsbrunn en 1692, son père Jean est désigné comme juré du lieu.
+1 NOTE Au mariage de Maria à Heimsbrunn en 1692, son père Jean est désigné comme juré du lieu. Le 7 mai, à la ligne du baptême de son petit-fils Joannes Petrus, le curé précise à nouveau que Maria est fille de Jean Meyer.
 1 SOUR @SRM14@
+1 SOUR @SRM23@
 0 @I2910@ INDI
 1 NAME Michel /BAUER/
 2 GIVN Michel
@@ -22528,7 +22546,8 @@
 2 STAT challenged
 1 FAMS @F1482@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer le cite comme père de Laurent Untereiner.
+1 NOTE Éric Pfeiffer le cite comme père de Laurent Untereiner. Sa naissance estimée vers 1654 à Soucht précéderait d’environ dix ans le mariage attribué à Mathias Untereiner et Anne Marie Krum à Siewiller. Les deux années sont appro
+2 CONC ximatives et le lien reste à établir.
 1 SOUR @SEP2950@
 1 SOUR @SEP2951@
 1 SOUR @SEP2964@
@@ -26602,12 +26621,17 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1603
+2 SOUR @SC2@
 1 DEAT
 2 DATE 6 DEC 1683
 2 PLAC Château-Salins
+2 SOUR @SC2@
 1 FAMC @F7207@
+2 STAT challenged
 1 FAMS @F3603@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 NOTE Le même arbre situe sa naissance vers 1603 et le mariage de Jacquemin Prieur et Marie Tallon en 1605. L’année de naissance est estimée. Vérifier la filiation au décès de Catherine à Château-Salins, le 6 décembre 1683, puis rec
+2 CONC hercher son mariage.
 1 SOUR @SC2@
 0 @I7232@ INDI
 1 NAME Charles /MERCIER/
@@ -31297,6 +31321,42 @@
 1 NOTE Son père Peter Leidinger signe le baptême le jour même.
 1 SOUR @STE25@
 1 SOUR @STE26@
+0 @I940037@ INDI
+1 NAME Joannes Petrus /RIMELIN/
+2 GIVN Joannes Petrus
+2 SURN RIMELIN
+1 SEX M
+1 BAPM
+2 DATE 7 MAY 1692
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SRM23@
+1 FAMC @F716@
+1 NOTE Le curé écrit Rimele. Sous une rature, il précise que Maria est fille de Jean Meyer.
+1 SOUR @SRM23@
+0 @I940038@ INDI
+1 NAME Ottilia /RIMELIN/
+2 GIVN Ottilia
+2 SURN RIMELIN
+1 SEX F
+1 BAPM
+2 DATE 14 FEB 1694
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SRM24@
+1 FAMC @F716@
+1 NOTE Le père est inscrit sous la forme Rimele. La marraine se prénomme aussi Ottilia.
+1 SOUR @SRM24@
+0 @I940039@ INDI
+1 NAME Nicolaus /RIMELIN/
+2 GIVN Nicolaus
+2 SURN RIMELIN
+1 SEX M
+1 BAPM
+2 DATE 23 NOV 1696
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SRM25@
+1 FAMC @F716@
+1 NOTE Le registre porte « 23. 9bris ». Le millésime figure sur la page en regard.
+1 SOUR @SRM25@
 0 @I940017@ INDI
 1 NAME Anna Maria /RIMELIN/
 2 GIVN Anna Maria
@@ -31307,8 +31367,70 @@
 2 PLAC Heimsbrunn, Haut-Rhin, France
 2 SOUR @SRM15@
 1 FAMC @F716@
-1 NOTE Même couple de parents au baptême de Vincent en 1702.
+1 NOTE Entre Elisabetha et Catharina. Le jour paraît être le 15, lecture à confirmer.
 1 SOUR @SRM15@
+0 @I940040@ INDI
+1 NAME Catharina /RIMELIN/
+2 GIVN Catharina
+2 SURN RIMELIN
+1 SEX F
+1 BAPM
+2 DATE 22 SEP 1700
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SRM26@
+1 FAMC @F716@
+1 NOTE Une autre Catharina est baptisée en décembre 1704. Les sépultures des pages 274 à 277 ne permettent pas d’identifier la première fille. Le registre passe de juin 1700 à juin 1701.
+1 SOUR @SRM26@
+1 SOUR @SRM31@
+1 SOUR @SRM32@
+0 @I940041@ INDI
+1 NAME Catharina /RIMELIN/
+2 GIVN Catharina
+2 SURN RIMELIN
+1 SEX F
+1 BAPM
+2 DATE 17 DEC 1704
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SRM27@
+1 FAMC @F716@
+1 NOTE Dernier baptême de 1704. Le père est inscrit sous la forme Rümelin. Une sœur du même prénom a été baptisée en septembre 1700.
+1 SOUR @SRM27@
+0 @I940042@ INDI
+1 NAME Joannes Theobaldus /RIMELIN/
+2 GIVN Joannes Theobaldus
+2 SURN RIMELIN
+1 SEX M
+1 BAPM
+2 DATE 17 APR 1706
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SRM28@
+1 FAMC @F716@
+1 NOTE Le curé abrège Joannes en « Jo ». Joannes Krafft et Catharina Junckerin sont parrain et marraine.
+1 SOUR @SRM28@
+0 @I940043@ INDI
+1 NAME Joannes /RIMELIN/
+2 GIVN Joannes
+2 SURN RIMELIN
+1 SEX M
+1 BAPM
+2 DATE 7 JAN 1708
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SRM29@
+1 FAMC @F716@
+1 NOTE Premier baptême de 1708. À la ligne précédente, la mère porte le même nom, mais le père est Nicolas Korb.
+1 SOUR @SRM29@
+0 @I940044@ INDI
+1 NAME Josephus /RIMELIN/
+2 GIVN Josephus
+2 SURN RIMELIN
+1 SEX M
+1 BAPM
+2 DATE 9 JAN 1710
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SRM30@
+1 FAMC @F716@
+1 NOTE Premier baptême de 1710. Le nom de Catharina Junckerin revient parmi les marraines.
+1 SOUR @SRM30@
 0 @I972001@ INDI
 1 NAME Gilbert Charles Émile /LEYDINGER/
 2 GIVN Gilbert Charles Émile
@@ -35402,21 +35524,28 @@
 2 SURN TRAUT
 1 SEX F
 1 BIRT
-2 DATE BEF 1700
+2 DATE ABT 1686
+2 PLAC Neipel, Sarre, Allemagne
+2 SOUR @SLIMB371@
 2 SOUR @STHAL522@
-2 SOUR @STHAL523@
+2 NOTE Vers 1686 selon l’index de Limbach. Le foyer 2996 de Thalexweiler donne seulement une naissance avant 1700.
+1 EVEN
+2 DATE 27 NOV 1732
 2 SOUR @STHAL132@
+2 TYPE Emprunt de trente thalers
+2 NOTE Michael Groß prête à Nikolaus Naumann de Neipel et à son épouse Anna Catharina Traud. Notariat de Schaumburg, 2/159–162, d’après le livre de Thalexweiler.
 1 DEAT
 2 DATE BEF 27 MAR 1761
 2 SOUR @STHAL522@
-2 SOUR @STHAL523@
-2 SOUR @STHAL132@
 1 FAMC @F335@
 1 FAMS @F964024@
-1 NOTE À Neipel, le couple Naumann et Traut emprunte trente thalers à Michael Groß le 27 novembre 1732. Son nom est aussi écrit Traud.
+1 NOTE L’index de Limbach la situe vers 1686 à Neipel sous le nom d’Anna Katharina. Le livre de Thalexweiler (foyer 2996, enfant 6) indique seulement « avant 1700 ». Le mariage est donné avant 1706. Ces deux limites ne donnent aucun âg
+2 CONC e exact. Le 27 novembre 1732, le couple emprunte trente thalers à Michael Groß. Le relevé du notariat de Schaumburg (2/159–162) la nomme Anna Catharina Traud.
 1 SOUR @STHAL522@
 1 SOUR @STHAL523@
 1 SOUR @STHAL132@
+1 SOUR @SLIMB371@
+1 SOUR @SLIMB262@
 0 @I965040@ INDI
 1 NAME Maria /TRAUT/
 2 GIVN Maria
@@ -35497,16 +35626,24 @@
 1 SOUR @STHAL132@
 1 SOUR @STHAL97@
 0 @I965044@ INDI
-1 RESN privacy
 1 NAME Nikolaus /NAUMANN/
 2 GIVN Nikolaus
 2 SURN NAUMANN
 1 SEX M
+1 BIRT
+2 DATE ABT 1685
+2 SOUR @SLIMB262@
+1 EVEN
+2 DATE 27 NOV 1732
+2 SOUR @STHAL132@
+2 TYPE Emprunt de trente thalers
+2 NOTE Michael Groß prête à Nikolaus Naumann de Neipel et à son épouse Anna Catharina Traud. Notariat de Schaumburg, 2/159–162, d’après le livre de Thalexweiler.
 1 FAMS @F964024@
-1 NOTE Beau-frère de Michael Groß, cité à Neipel au partage de 1728. L’index de Limbach place son mariage avant 1706.
+1 NOTE L’index de Limbach le situe vers 1685 dans les environs de Neipel (« Raum Neipel »). Beau-frère de Michael Groß, il est cité au partage du 22 mars 1728 dans le relevé du notariat de Schaumburg (1/986–989).
 1 SOUR @STHAL523@
 1 SOUR @STHAL132@
 1 SOUR @SLIMB371@
+1 SOUR @SLIMB262@
 0 @I965045@ INDI
 1 RESN privacy
 1 NAME Johann Peter /THIES/
@@ -39060,20 +39197,21 @@
 1 BIRT
 2 DATE 10 JAN 1690
 2 PLAC Laning
-2 SOUR @SSF3760@
 2 SOUR @SSFW2@
-2 SOUR @SSF3759@
+2 SOUR @SSF3760@
 1 DEAT
 2 DATE 9 JUN 1781
 2 PLAC Werbeln, Sarre, Allemagne
-2 SOUR @SSF3760@
 2 SOUR @SSFW2@
-2 SOUR @SSF3759@
+2 SOUR @SSF3760@
 1 FAMS @F964087@
-1 NOTE Le tableau de Werbeln indique Laning. La date de naissance attribuée à Anna lui donnerait 57 ans à la naissance de Margarethe. Son identité et la maternité des derniers enfants demandent vérification.
+1 NOTE L’index de Bous donne une Anna Schmidt née en 1690 à Laningen, mariée en 1728 à Joes Wilhelm Mang. Le tableau de Werbeln situe sa naissance à Laning le 10 janvier et la relie à Andreas, né en 1737. Elle aurait eu 53 ans à la na
+2 CONC issance de Michael et 57 à celle de Margarethe. Vérifier le nom de la mère aux baptêmes de 1743 et 1747 avant de confirmer ces liens.
 1 SOUR @SSF3760@
 1 SOUR @SSFW2@
 1 SOUR @SSF3759@
+1 SOUR @SSFB393@
+1 SOUR @SSFB283@
 0 @I965233@ INDI
 1 NAME Johannes /MANG/
 2 GIVN Johannes
@@ -72814,11 +72952,13 @@
 2 PLAC Umhausen, Tyrol, Autriche
 2 SOUR @SSFT61@
 1 FAMC @F2704@
-1 NOTE Le premier des deux baptêmes au nom de Jacobus. Les cinq baptêmes du couple Mang et Perger de 1665 à 1674 restent à part. Hans Finkh est inscrit comme parrain. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp
-2 CONC . Le baptême auquel le rattacher reste inconnu.
+1 NOTE Le premier des deux baptêmes au nom de Jacobus. Aucun décès de Jacob fils de Philipp n’a été identifié entre les deux baptêmes aux vues 237 et 238. Les cinq baptêmes du couple Mang et Perger de 1665 à 1674 restent à part. Han
+2 CONC s Finkh est inscrit comme parrain. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu.
 1 SOUR @SSFT61@
 1 SOUR @SSFT64@
 1 SOUR @SSFT215@
+1 SOUR @SSFT237@
+1 SOUR @SSFT238@
 1 SOUR @SSFT101@
 1 SOUR @SSFT103@
 1 SOUR @SSFT107@
@@ -72834,11 +72974,13 @@
 2 PLAC Umhausen, Tyrol, Autriche
 2 SOUR @SSFT64@
 1 FAMC @F2704@
-1 NOTE Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain. Les cinq baptêmes du couple Mang et Perger de 1665 à 1674 restent à part. Le mari de Catharina Perger, en janvier 1662, est dit fils d
-2 CONC e feu Philipp. Le baptême auquel le rattacher reste inconnu.
+1 NOTE Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain. Aucun décès de Jacob fils de Philipp n’a été identifié entre les deux baptêmes aux vues 237 et 238. Les cinq baptêmes du couple M
+2 CONC ang et Perger de 1665 à 1674 restent à part. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu.
 1 SOUR @SSFT64@
 1 SOUR @SSFT61@
 1 SOUR @SSFT215@
+1 SOUR @SSFT237@
+1 SOUR @SSFT238@
 1 SOUR @SSFT101@
 1 SOUR @SSFT103@
 1 SOUR @SSFT107@
@@ -83787,10 +83929,12 @@
 2 SOUR @STHAL523@
 2 SOUR @STHAL132@
 2 SOUR @SLIMB371@
+2 SOUR @SLIMB262@
 1 SOUR @STHAL522@
 1 SOUR @STHAL523@
 1 SOUR @STHAL132@
 1 SOUR @SLIMB371@
+1 SOUR @SLIMB262@
 0 @F964025@ FAM
 1 HUSB @I965045@
 1 WIFE @I965040@
@@ -84497,10 +84641,12 @@
 2 SOUR @SSF3759@
 2 SOUR @SSF3760@
 2 SOUR @SSFB283@
+2 SOUR @SSFB393@
 2 SOUR @SSFW2@
 1 SOUR @SSF3759@
 1 SOUR @SSF3760@
 1 SOUR @SSFB283@
+1 SOUR @SSFB393@
 1 SOUR @SSFW2@
 0 @F964088@ FAM
 1 HUSB @I965238@
@@ -97781,7 +97927,15 @@
 0 @F716@ FAM
 1 HUSB @I1432@
 1 WIFE @I1433@
+1 CHIL @I940037@
+1 CHIL @I940038@
+1 CHIL @I940039@
 1 CHIL @I940017@
+1 CHIL @I940040@
+1 CHIL @I940041@
+1 CHIL @I940042@
+1 CHIL @I940043@
+1 CHIL @I940044@
 1 CHIL @I716@
 1 MARR
 2 DATE 26 FEB 1692
@@ -97795,6 +97949,14 @@
 1 SOUR @SRM15@
 1 SOUR @SRM6@
 1 SOUR @SRM8@
+1 SOUR @SRM23@
+1 SOUR @SRM24@
+1 SOUR @SRM25@
+1 SOUR @SRM26@
+1 SOUR @SRM27@
+1 SOUR @SRM28@
+1 SOUR @SRM29@
+1 SOUR @SRM30@
 0 @F717@ FAM
 1 HUSB @I1434@
 1 WIFE @I1435@
@@ -99387,6 +99549,7 @@
 1 HUSB @I2866@
 1 CHIL @I1433@
 1 SOUR @SRM14@
+1 SOUR @SRM23@
 0 @F1455@ FAM
 1 HUSB @I2910@
 1 WIFE @I2911@
@@ -108937,7 +109100,7 @@
 1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 269, Maria Oswald, épouse Görgen puis Langenfeld
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=269
 0 @SLIMB371@ SOUR
-1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 371, Susanna Traut de Neipel, épouse de Johann Brill
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 371, Susanna Traut de Neipel, épouse de Johann Brill et Anna Katharina Traut, épouse de Nikolaus Naumann
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=371
 0 @SKONF9@ SOUR
 1 TITL Westdeutsche Gesellschaft für Familienkunde • Index de Konfeld et Morscholz, 1801–1899, p. 9, Barbara Barth et Nikolaus Langenfeld, estimation de la naissance de Barbara
@@ -123285,4 +123448,52 @@
 0 @SKBA28@ SOUR
 1 TITL Gengenbach • Orientation du 28 décembre 2026 pour les registres de Saint-Georges de Berghaupten, Kirchenbuchamt de Rheinbischofsheim et archives diocésaines de Fribourg
 1 NOTE https://www.ebfr.de/erzdioezese-freiburg/erzbischoefliches-ordinariat/stabsstelle-archive-bibliotheken-schriftgutverwaltung/erzb-archiv/familienforschung/
+0 @SRM23@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 13, p. 21, baptême de Joannes Petrus Rimelin le 7 mai 1692. Consultation du 28 décembre 2026
+1 NOTE https://archives68.alsace.eu/ark:/46858/pk124thc78qx/28bb42c5-075f-44d3-b242-3bcfbd6c3b3e
+0 @SRM24@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 15, p. 24, baptême d’Ottilia Rimelin le 14 février 1694. Consultation du 28 décembre 2026
+1 NOTE https://archives68.alsace.eu/ark:/46858/pk124thc78qx/2e9f5e8b-62eb-4683-bf8e-7cad7d9dd95c
+0 @SRM25@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 17, p. 29, baptême de Nicolaus Rimelin le 23 novembre 1696. Consultation du 28 décembre 2026
+1 NOTE https://archives68.alsace.eu/ark:/46858/pk124thc78qx/376d11d5-04d1-4a91-bf75-fee21ccf8a3d
+0 @SRM26@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 20, p. 34, baptême de Catharina Rimelin le 22 septembre 1700. Consultation du 28 décembre 2026
+1 NOTE https://archives68.alsace.eu/ark:/46858/pk124thc78qx/2ad57e13-9d1b-4dd3-ac50-836e95f70d4e
+0 @SRM27@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 22, p. 39, baptême de Catharina Rimelin le 17 décembre 1704. Consultation du 28 décembre 2026
+1 NOTE https://archives68.alsace.eu/ark:/46858/pk124thc78qx/a6a14dc4-43ce-4de5-9651-ece0eb47bf47
+0 @SRM28@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 23, p. 41, baptême de Joannes Theobaldus Rimelin le 17 avril 1706. Consultation du 28 décembre 2026
+1 NOTE https://archives68.alsace.eu/ark:/46858/pk124thc78qx/f7348062-27c2-45b9-9b81-828069f88ec1
+0 @SRM29@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 24, p. 43, baptême de Joannes Rimelin le 7 janvier 1708. Consultation du 28 décembre 2026
+1 NOTE https://archives68.alsace.eu/ark:/46858/pk124thc78qx/7d454d9c-0116-46ab-b0b5-34375f72209f
+0 @SRM30@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 26, p. 46, baptême de Josephus Rimelin le 9 janvier 1710. Consultation du 28 décembre 2026
+1 NOTE https://archives68.alsace.eu/ark:/46858/pk124thc78qx/dfa4c538-75e6-4026-b45a-cec53178f0f7
+0 @SRM31@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 135, p. 274–275, sépultures consultées pour Catharina Rimelin, sans identification. Consultation du 28 décembre 2026
+1 NOTE https://archives68.alsace.eu/ark:/46858/pk124thc78qx/b680c67d-56e3-4856-adca-350c13c98735
+0 @SRM32@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 136, p. 276–277, sépultures consultées pour Catharina Rimelin, sans identification. Consultation du 28 décembre 2026
+1 NOTE https://archives68.alsace.eu/ark:/46858/pk124thc78qx/ed411ebd-a056-4b75-883d-4fac18df68da
+0 @SLIMB262@ SOUR
+1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 262, Nikolaus Naumann, environs de Neipel, et Anna Katharina Traut, mariage avant 1706
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=262
+0 @SSFB393@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 393, Anna Schmidt, Laningen, mariage avec Joes Wilhelm Mang en 1728
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=393
+0 @SSFT237@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 237, sépultures de 1635, à droite
+1 NOTE https://matriken.tirol.gv.at/view/700365
+0 @SSFT38@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 38, baptême du 2 juillet, probablement en 1618, Petri Mang et Mariæ Maurerin, à gauche
+1 NOTE https://matriken.tirol.gv.at/view/699289
+0 @SSFT43@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 43, baptême de Gertrudam, 7 mars 1626, à droite, famille Mang à Östen
+1 NOTE https://matriken.tirol.gv.at/view/699297
+0 @SSFT242@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 242, juin 1657, à droite, sépulture de Petrus Mang, cordonnier à Östen
+1 NOTE https://matriken.tirol.gv.at/view/700385
 0 TRLR

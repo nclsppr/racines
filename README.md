@@ -4,6 +4,10 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## À lire
 
+**28 décembre 2026** · [Les dix baptêmes de Heimsbrunn](archives/Heimsbrunn.md). Le 7 mai 1692, une rature au baptême de Joannes Petrus révèle le nom de son grand-père maternel. Huit enfants rejoignent les deux déjà repérés. Le lien avec Vincent Rimlinger de Siersthal demeure à vérifier.
+
+[Le contrôle des filiations](archives/Controles-2026-12-28.md) revient sur quatre naissances avant mariage et sur les dates de Neipel et de Werbeln. Voir aussi les [trois décrets de Moselle](archives/Moselle-2026-12-28.md) et les [deux Jacob d’Umhausen](archives/Umhausen-2026.md).
+
 **28 décembre 2026** · [Dix actes dans sept communes](archives/Actes-2026-12-28.md). Les décès d’[Yvette](https://racines.pieper.fr/#mereyvette) et de [Juliette](https://racines.pieper.fr/#juliettecreutzwald) confirment les noms de Guillaume Breyer et de Marie Kupper. [Irène, Émile René et Anne Rose](https://racines.pieper.fr/#enfantsderose) sont les aînés de Lucien. Le décès de leur frère en 1982 indique que leurs deux parents étaient déjà décédés.
 
 [Le testament de Valentin Metzinger à Ljubljana](archives/Ljubljana-1759.md) figure sous le nom de Menzinger, à la date du 9 mars 1759. L’index signale une Maria Melling à la même page. Son identification reste ouverte.
@@ -156,9 +160,11 @@ Un [rapprochement à vérifier à Bietschied](https://racines.pieper.fr/#bietsch
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les décès d’Yvette et de sa sœur Juliette confirment la première filiation vers les 531 fiches de la branche Breyer et Kupper. Chaque lien plus ancien garde son propre niveau de preuve. La branche de Lucien comprend 239 fiches qui dépendent de la filiation d’Émile, dont trois communes avec la branche Breyer, et deux qui dépendent de celle de Rose. Les 277 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les décès d’Yvette et de sa sœur Juliette confirment la première filiation vers les 531 fiches de la branche Breyer et Kupper. Chaque lien plus ancien garde son propre niveau de preuve. Parmi les 239 fiches en amont d’Émile, 236 dépendent exclusivement de sa filiation et trois restent accessibles par Yvette. Deux autres dépendent de Rose. Les 277 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ### Lire les hypothèses dans l’arbre
+
+Le carnet « À vérifier » (`#incertitudes`) classe 382 filiations de l’ascendance par le nombre de fiches qui en dépendent. On peut chercher un nom, un lieu ou un numéro Sosa, choisir une branche et ouvrir les sources. Vingt fiches indiquent un acte précis à rechercher. Des modèles de demande sont disponibles, notamment pour le mariage de Freyming de 1928 et celui de Siersthal attribué à 1735.
 
 [L’éventail de Rose](https://racines.pieper.fr/#arbrerose) montre ses deux parents probables et, au-delà, 46 ascendants possibles distincts. Les deux pistes se rejoignent sur dix personnes. Le bouton « Hypothèses » masque ou rétablit ces branches. Les fiches indiquent les indices et les actes manquants.
 
@@ -170,7 +176,7 @@ Le dossier `public` contient tout le site. Aucun service applicatif, outil de co
 
 ### Le film
 
-[Qui se souvient ?](https://racines.pieper.fr/questions) réunit douze questions que les registres laissent sans réponse. Deux d’entre elles concernent 518 fiches. La page s’envoie, se remplit depuis un téléphone ou s’imprime sur quatre pages. Les questions sont dans `public/questions.js`. Quand un lien est confirmé, retirer la question correspondante.
+[Qui se souvient ?](https://racines.pieper.fr/questions) réunit douze questions que les registres laissent sans réponse. Deux d’entre elles concernent 515 fiches. La page s’envoie, se remplit depuis un téléphone ou s’imprime sur quatre pages. Les questions sont dans `public/questions.js`. Quand un lien est confirmé, retirer la question correspondante.
 
 [Les noms de l’arbre](https://racines.pieper.fr/noms) range de A à Z les noms de famille des ancêtres, avec leurs villages et leurs dates. Un cousin peut ainsi trouver le site avec un moteur de recherche. `node scripts/noms.mjs` écrit cette page, et la publication la remet à jour.
 
@@ -196,11 +202,13 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 6966 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 4159 personnes, dont 1425 fiches dans l’ascendance et 2734 proches, réparties sur 1558 familles
+- [Index des 6982 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4167 personnes, dont 1425 fiches dans l’ascendance et 2742 proches, réparties sur 1558 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
+
+**Partage familial.** Le GEDCOM de travail contient des informations personnelles. Après régénération, `python3 scripts/partage.py` produit `dist/Racines-partage.ged`. La copie masque les personnes sous restriction et celles sans décès établi dont l’ancienneté reste incertaine. Elle conserve les liens de parenté, qui peuvent permettre une identification indirecte. La commande `python3 scripts/test_partage.py` vérifie le masquage et les liens. Les [contrôles généalogiques](archives/Controles-2026-12-28.md) détaillent la méthode et ses limites.
 
 Les scripts Python utilisent la bibliothèque standard de Python 3.9 ou ultérieur. Depuis la racine du dépôt, `python3 scripts/hors-ligne.py` produit le fichier autonome et le ZIP statique dans `dist`. La commande `python3 scripts/export.py` régénère le GEDCOM, le répertoire des proches dans `public/proches.js`, le CSV et le tableau de `SOURCES.md`. Avec Node.js, `node scripts/dossiers.mjs` produit `archives/Familles.md` depuis `public/branches.js` et vérifie les renvois aux sources, aux courriers et aux photographies. Ajouter `--check` pour contrôler le document sans le réécrire. La commande `node scripts/proches.mjs` vérifie les fiches et les liens réciproques à chaque mise à jour des fratries. Les dates issues des tableaux de famille et les filiations à confirmer sont signalées dans les notes du GEDCOM.
 
