@@ -1,5 +1,6 @@
 let civic='https://www.freyming-merlebach.fr/',forbach='https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html',saar='https://www.saarlouis.de/leben-in-saarlouis/kultur/stadtarchiv/';
 const requests=[
+ [52,'Siersthal · Moselle','Le mariage de Vincent Rimlinger en 1735','Vérifier l’origine du marié, les noms de ses parents et les témoins. Le Cercle généalogique de Metz recense les registres de Siersthal sous le numéro de microfilm 626 071.','Archives départementales de la Moselle',S.LF14A.url],
  [50,'Dudweiler · Sarrebruck','Naissance et décès de Nikolaus Breyer','Sulzbach, 1ᵉʳ septembre 1821 et 1ᵉʳ mars 1865. De 1799 à 1865, ces actes étaient tenus à Dudweiler. La naissance nommera ses parents.','Stadtarchiv Saarbrücken',S.DUD1.url],
  [51,'Sarrelouis · Allemagne','Le mariage de 1821 et la ville de 1846','Demander le mariage de Claude Alexandre Müller et Marie Catherine Egless, puis les foyers Pieper et Müller dans la liste des habitants, cote B 03. 04.3.','stadtarchiv@saarlouis.de',saar],
  [43,'Rombas · Moselle','Peter Leidinger, né en 1909','Vérifier ses prénoms et les éventuelles mentions en marge de l’acte n° 113.','État civil de Rombas',S.RMB3.url],
@@ -529,17 +530,113 @@ Vielen Dank für Ihre Unterstützung.
 
 Mit freundlichen Grüßen
 Nicolas Pieper`);
+data.letters.push(`Objet — Siersthal, mariage Rimlinger et Wurtz, février 1735
+
+Madame, Monsieur,
+
+Je cherche à consulter l’acte de mariage de Vincent Rimlinger et Anne Élisabeth Wurtz, que des relevés situent à Siersthal le 15 février 1735. Le catalogue du Cercle généalogique de Metz mentionne le microfilm 626 071 pour les registres paroissiaux de Siersthal de 1682 à 1785.
+
+Pourriez-vous m’indiquer la cote et la vue de cet acte, ou les conditions pour en obtenir une reproduction complète avec les signatures et les mentions en marge ?
+
+Je souhaite vérifier le lieu d’origine et les parents de l’époux, ainsi que l’identité des témoins. Un Vincentius, fils de Nicolas Rimelin et de Maria Meyer, a été baptisé le 17 août 1702 à Heimsbrunn. Je cherche à savoir s’il s’agit du même homme.
+
+Merci de me prévenir avant toute reproduction payante.
+
+Bien cordialement,
+Nicolas Pieper`);
 // Conserver les numéros des anciens renvois pour les favoris.
 const received=new Map([
  [0,'CIV28Y'],[17,'CIV28I'],[21,'CIV28G'],[23,'CIV28A'],[38,'CIV28J'],[41,'CIV28M'],[43,'CIV28P'],[44,'DIE31']
 ]);
 const openRequests=requests.filter(([i])=>!received.has(i));
 function letter(i){if(received.has(i))return modal('Réponse reçue le 28 décembre 2026',ref(received.get(i)));let [,where,t,why,contact,url]=requests.find(r=>r[0]===i);modal(t,`<div class="eyebrow">${where}</div><p class="mt">${glue(why)}</p><p class="mt"><b>${contact}</b> · <a href="${url}" target="_blank" rel="noreferrer">Service ${ic('external')}</a></p><textarea id="model" rows="15" class="mt" aria-label="Demande modifiable">${e(data.letters[i]).replace(/\u00a0/g,' ')}</textarea><div class="row"><button class="btn" data-act="copy">Copier le texte</button><small>À compléter · aucun envoi automatique</small></div>`)}
+// Une ligne par filiation contestée dans le GEDCOM. La dernière personne du
+// chemin reste accessible quand on retire ses parents, on ne la compte donc pas.
+const upstreamPaths=Object.values(paths).map(routes=>routes.map(path=>path.slice(0,-1)));
+function dependsOn(ids){
+ return upstreamPaths.filter(routes=>routes.every(path=>path.some(id=>ids.includes(id)))).length;
+}
+const researchTargets={
+ 7:['Les actes de Joseph et d’Élise établissent leur mariage. Pour connaître les parents de Liliane, vérifier sa filiation dans son acte de naissance ou son mariage avec Lucien.',14],
+ 12:['Lire à Freyming le mariage n° 50 du 22 août 1928. Les deux entrées de la table renvoient au même acte. Comparer les noms des parents d’Émile et de Rose avec les deux couples proposés.',12],
+ 13:['Relever le lieu de naissance de Rose et ses deux parents au mariage de Freyming, n° 50 du 22 août 1928. Les homonymes de Berghaupten restent à départager.',12],
+ 21:['Chercher la naissance du 28 août 1867 à Wadgassen sous Trunzler et Truntzler. Le baptême de son fils indique le village. Il reste à identifier les parents de Joséphine.',37],
+ 56:['Comparer la naissance du 20 mai 1830 à Donnelay au mariage des parents proposé le 11 novembre 1834. Chercher une reconnaissance et distinguer le François donné comme né en 1833.'],
+ 43:['Au mariage du 13 mars 1862 à Wadgassen, vérifier le prénom du père et le mois de naissance de la mariée. Les relevés hésitent entre deux frères et entre février et avril 1839.',37],
+ 86:['Comparer la naissance de Johann Sebastian à Völklingen en octobre 1798 avec son mariage de février 1827. Son frère Johann Peter se marie la même année.'],
+ 42:['Relever les parents de Paul à sa naissance à Wadgassen le 26 octobre 1836, puis comparer avec son mariage du 13 mars 1862.',37],
+ 77:['Chercher le baptême ou la naissance à Hestroff autour du 15 janvier 1802, puis le mariage avec Jean Dor le 16 mai 1820. Vérifier les graphies Kiefer et Kieffer.'],
+ 84:['Lire à Berus la naissance proposée le 14 mai 1808. Vérifier le métier du père et comparer les parents avec ceux du marié de Wadgassen en décembre 1833.'],
+ 103:['Relever la filiation au baptême du 8 mars 1823 ou aux jours suivants à Schwarzenholz. Comparer les parents au mariage du 1er juin 1819 et écarter l’homonyme née en 1810.'],
+ 206:['Comparer la naissance du 1er février 1796 à Saarwellingen au mariage du 1er juin 1819 à Schwarzenholz. Vérifier les prénoms Peter ou Andreas Peter et le métier du père.'],
+ 155:['À Hestroff, lire le mariage du 2 février 1796 avec Jean Kieffer et le rapprocher du baptême de juillet 1768. Chercher Marie et Anne Marie.'],
+ 32:['Chercher un extrait de baptême parmi les annexes du mariage à Sarrelouis le 19 juillet 1820. Comparer les mentions de janvier et de juin 1793.',11],
+ 72:['Vérifier au mariage de Saint-Avold le 29 avril 1815 si les parents sont ceux du cloutier du matricule 5 116.',49],
+ 1498:['Vérifier le mariage du 19 août 1686 à Weyer et chercher le baptême de Jean Michel Briedt dans les années voisines. Sa naissance vers 1685 est une estimation.'],
+ 2964:['À Soucht et à Siewiller, comparer le décès de Jean du 14 novembre 1729 avec les actes de mariage et de baptême. Sa naissance vers 1654 et le mariage de ses parents vers 1664 sont deux estimations.'],
+ 7207:['Relire la sépulture attribuée à Catherine le 6 décembre 1683 à Château-Salins. Chercher son âge et des parents cités. Le même arbre donne sa naissance vers 1603 et le mariage de ses parents en 1605.'],
+ 716:['Lire le mariage attribué au 15 février 1735 à Siersthal. Les baptêmes de Heimsbrunn identifient un foyer, mais le nom du marié ne suffit pas pour y rattacher Vincent.',52],
+ 394:['Rechercher le baptême de Christophe à Farschviller autour du 29 octobre 1776, puis le mariage du 20 février 1770. Le père proposé porte le même prénom.']
+};
+let priorityRows;
+function priorities(){
+ if(priorityRows)return priorityRows;
+ const counts=new Map();
+ for(const routes of upstreamPaths){
+   const links=new Set(routes.flat());
+   for(const id of links){
+     if(!disputed.has(id))continue;
+     if(!counts.has(id))counts.set(id,{id,total:0,exclusive:0});
+     const row=counts.get(id);
+     row.total++;
+     if(routes.every(path=>path.includes(id)))row.exclusive++;
+   }
+ }
+ priorityRows=[...counts.values()].sort((a,b)=>b.exclusive-a.exclusive||a.id-b.id);
+ return priorityRows;
+}
+function reviewResults(query='',side=0){
+ const term=fold(query.trim());
+ const rows=priorities().filter(({id})=>{
+   if(side&&!paths[id].some(path=>path[2]===side))return false;
+   if(!term)return true;
+   if(/^\d+$/.test(term))return personBySosa.get(term)===id;
+   const p=P[id];
+   return [id,p.father,p.mother].filter(Boolean).some(i=>fold([nameOf(P[i]),P[i].bp,P[i].dp].join(' ')).includes(term));
+ });
+ const entry=({id,total,exclusive})=>{
+   const p=P[id],parents=[p.father,p.mother].filter(Boolean);
+   const [target,request]=researchTargets[id]||[];
+   const also=total-exclusive;
+   return `<details class="proof">
+    <summary><span class="weight">${exclusive}<small>${exclusive===1?'fiche':'fiches'}</small></span>
+    <span><strong>${e(nameOf(p))}</strong><small>${e(parents.map(i=>nameOf(P[i])).join(' et '))}</small></span>${ic('down')}</summary>
+    <div class="proof-body"><small>Sosa ${sosaNumbers(id)}${also?' · '+also+(also===1?' autre fiche reste accessible':' autres fiches restent accessibles')+' par un autre chemin.':''}</small>
+    ${target?'<p><b>Acte à chercher</b> · '+e(target)+'</p>':p.note?'<p>'+e(p.note)+'</p>':''}
+    <div class="row"><button class="under" data-id="${id}">Voir la fiche ${ic('arrow')}</button>
+    <button class="under" data-source="${id}">Sources (${p.sources.length})</button>
+    ${request?`<button class="under" data-letter="${request}">Modèle de demande ${ic('file')}</button>`:''}</div></div></details>`;
+ };
+ return `<p class="sm" role="status">${rows.length===0?'Aucune filiation trouvée. Essayez un autre nom ou une autre branche.':rows.length===1?'1 filiation à vérifier':rows.length+' filiations à vérifier'}</p>
+   ${rows.slice(0,8).map(entry).join('')}${rows.length>8?`<details class="more-proofs"><summary>Afficher les autres filiations (${rows.length-8})</summary>${rows.slice(8).map(entry).join('')}</details>`:''}`;
+}
+function reviewPage(){
+ return `<section class="review sheet pad mt"><div class="review-intro">
+   <div><h2>Les filiations à vérifier</h2><p>Chaque ligne donne le nombre de fiches qui dépendent du lien avec les parents proposés. Ouvrez-la pour consulter les indices et les sources.</p>
+   <details><summary>Comment lire les chiffres ?</summary><p>On écarte une filiation à la fois, en partant de la fratrie. Un ancêtre accessible par un autre chemin reste dans l’arbre. Le filtre choisit les lignes à voir, le calcul porte toujours sur tout l’arbre. Les nombres ne s’additionnent pas.</p><p>La liste reprend les liens signalés « à confirmer » dans le GEDCOM. Une référence peut être un simple relevé. L’absence d’une fiche dans cette liste ne garantit donc pas sa filiation.</p></details></div>
+   <aside><div class="eyebrow">Freyming · 22 août 1928</div><h3>Un acte pour deux lignées</h3>
+   <p>Le mariage n° 50 pourrait nommer les parents d’Émile et ceux de Rose. Ensemble, ces liens concernent ${dependsOn([12,13])} fiches.</p>
+   <button class="under" data-letter="12">Préparer la demande ${ic('arrow')}</button></aside></div>
+   <div class="review-tools"><label class="find">${ic('search')}<input type="search" id="proof-query" aria-label="Nom, lieu ou numéro Sosa" placeholder="Nom, lieu ou numéro Sosa"></label>
+   <select id="proof-side" aria-label="Branche"><option value="0">Toutes les branches</option>${[4,5,6,7].map(i=>`<option value="${i}">${e(short(P[i]))}</option>`).join('')}</select></div>
+   <div id="proof-results">${reviewResults()}</div></section>`;
+}
+
 function archives(){return segments('archive',['Démarches','Sources','À vérifier','Questions'],archive)+[
- `<div class="sheet pad mt"><div class="eyebrow">28 décembre 2026 · État civil</div><h3>Treize actes, huit communes</h3><p>Les décès d’Yvette et de Juliette nomment les mêmes parents. Trois autres actes permettent de retrouver les aînés de Lucien. À Dieuze, trois naissances documentent la famille de Joseph Crouvoisier, garde du peloton 91.</p><div class="row"><button class="btn" data-dossier="originesbreyer" data-section="75">Les sœurs Breyer</button><button class="btn" data-dossier="fratries" data-section="0">Chez Émile et Rose</button><button class="btn" data-dossier="liliane" data-section="0">Le foyer de Dieuze</button></div><p class="mt"><a href="${e(S.CIV28Y.url)}" target="_blank" rel="noopener noreferrer">Dix actes et leurs références ${ic('external')}</a> · <a href="${e(S.DIE31.url)}" target="_blank" rel="noopener noreferrer">Les trois naissances de Dieuze ${ic('external')}</a></p></div><p class="mt">${openRequests.length} modèles en français et en allemand. Chaque demande peut être modifiée avant de la copier.</p><div class="letters mt">${openRequests.map(([i,w,t,d])=>`<button data-letter="${i}"><small>${w}</small><span><b>${glue(t)}</b><span>${glue(d)}</span></span>${ic('next')}</button>`).join('')}</div>`,
- `<div class="sheet pad mt"><label class="find">${ic('search')}<input id="filter" type="search" placeholder="Filtrer les ${thousands(Object.keys(S).length)} références"></label><div id="sources">${Object.keys(S).map(ref).join('')}</div></div>`,
- `<div class="sheet pad mt"><div class="issue"><h3>Les deux familles de Rose Walter</h3><p>Le couple Walter et Wussler est probable. Les deux identités proposées à Berghaupten restent possibles. Le mariage de 1928 et les décès de 1951 et 1952 pourraient départager les homonymes.</p><button class="under" data-branch="13">Explorer les deux branches ${ic('arrow')}</button></div>${[[7,'Le maillon de Liliane',people.filter(p=>p.hyp).length+' fiches dépendent du lien avec Joseph Crouvoisier et Élise Hubsch. Vérifier en priorité la copie intégrale de sa naissance ou de son mariage avec Lucien.'],[12,'Les parents des époux de Freyming','Le 22 août 1928, Émile Pierre Leydinger et Rose Walter se marient à Freyming. L’acte n° 50 doit permettre de vérifier les noms de Georges Walter et d’Anne Wussler pour les parents de Rose et le couple Jean Leydinger et Marguerite Mohr pour Émile.'],[14,'Deux mariages Crouvoisier à Riedseltz','La table confirme le 22 mai 1923, n° 6. Comparer les parents des mariés à ceux du mariage n° 5 du 4 mai 1929 pour établir si Joseph et Eugène Hubert étaient frères.'],[32,'Une date en janvier ou en juin','Le mariage à Sarrelouis en 1820 pourrait contenir un extrait de baptême de Joachim.'],[145,'Deux mères proposées','Le registre militaire nomme Élisabeth Muller. Pour savoir si le soldat est le mari de Catherine Mathieu, comparer son matricule au mariage de 1815 et au décès de 1860 à Saint-Avold.'],[56,'Une naissance avant le mariage','Chercher une reconnaissance de François Crouvoisier, né en 1830. Le mariage proposé date de 1834.'],[5029,'Une double mention','Comparer Thilman Manck et Suzanne Christina au couple Thiel Mänck et Christina avant de valider la branche d’Adam.'],[8459,'Le mariage de Mayeten','Une naissance vers 1550 et un mariage vers 1560 forment une chronologie incohérente. Les six fiches qui dépendent de ce lien sont isolées.'],[135344,'Une piste vers 1410','L’arbre de Hans-Martin Rupp évoque Gerstlis von Ensdorf. Aucun acte vérifié ne permet d’affirmer cette ascendance.']].map(([n,t,d])=>`<div class="issue"><h3>${t}</h3><p>${d}</p>${member(P[n])}</div>`).join('')}</div>`,
- asksPage()][archive]}
+ ()=>`<div class="sheet pad mt"><div class="eyebrow">28 décembre 2026 · État civil</div><h3>Quatorze actes, huit communes</h3><p>Les décès d’Yvette et de Juliette nomment les mêmes parents. Trois autres actes permettent de retrouver les aînés de Lucien. À Dieuze, trois naissances documentent la famille de Joseph Crouvoisier, garde du peloton 91. À Creutzwald, la naissance de Jean-Marie en 1946 confirme un quatrième enfant.</p><div class="row"><button class="btn" data-dossier="originesbreyer" data-section="75">Les sœurs Breyer</button><button class="btn" data-dossier="fratries" data-section="0">Chez Émile et Rose</button><button class="btn" data-dossier="liliane" data-section="0">Le foyer de Dieuze</button><button class="btn" data-dossier="liliane" data-section="7">Jean-Marie à Creutzwald</button></div><p class="mt"><a href="${e(S.CIV28Y.url)}" target="_blank" rel="noopener noreferrer">Dix actes et leurs références ${ic('external')}</a> · <a href="${e(S.DIE31.url)}" target="_blank" rel="noopener noreferrer">Les trois naissances de Dieuze ${ic('external')}</a></p></div><p class="mt">${openRequests.length} modèles en français et en allemand. Chaque demande peut être modifiée avant de la copier.</p><div class="letters mt">${openRequests.map(([i,w,t,d])=>`<button data-letter="${i}"><small>${w}</small><span><b>${glue(t)}</b><span>${glue(d)}</span></span>${ic('next')}</button>`).join('')}</div>`,
+ ()=>`<div class="sheet pad mt"><label class="find">${ic('search')}<input id="filter" type="search" placeholder="Filtrer les ${thousands(Object.keys(S).length)} références"></label><div id="sources">${Object.keys(S).map(ref).join('')}</div></div>`,
+ ()=>reviewPage()+`<div class="sheet pad mt"><h2>Autres questions</h2><div class="issue"><h3>Les deux familles de Rose Walter</h3><p>Le couple Walter et Wussler est probable. Les deux identités proposées à Berghaupten restent possibles. Le mariage de 1928 et les décès de 1951 et 1952 pourraient départager les homonymes.</p><button class="under" data-branch="13">Explorer les deux branches ${ic('arrow')}</button></div>${[[14,'Deux mariages Crouvoisier à Riedseltz','La table confirme le 22 mai 1923, n° 6. Comparer les parents des mariés à ceux du mariage n° 5 du 4 mai 1929 pour établir si Joseph et Eugène Hubert étaient frères.'],[32,'Une date en janvier ou en juin','Le mariage à Sarrelouis en 1820 pourrait contenir un extrait de baptême de Joachim.'],[145,'Deux mères proposées','Le registre militaire nomme Élisabeth Muller. Pour savoir si le soldat est le mari de Catherine Mathieu, comparer son matricule au mariage de 1815 et au décès de 1860 à Saint-Avold.'],[5029,'Une double mention','Comparer Thilman Manck et Suzanne Christina au couple Thiel Mänck et Christina avant de valider la branche d’Adam.'],[8459,'Le mariage de Mayeten','Une naissance vers 1550 et un mariage vers 1560 forment une chronologie incohérente. Les six fiches qui dépendent de ce lien sont isolées.'],[135344,'Une piste vers 1410','L’arbre de Hans-Martin Rupp évoque Gerstlis von Ensdorf. Aucun acte vérifié ne permet d’affirmer cette ascendance.']].map(([n,t,d])=>`<div class="issue"><h3>${t}</h3><p>${d}</p>${member(P[n])}</div>`).join('')}</div>`,
+ asksPage][archive]()}
 function help(){modal('Explorer Racines',`<svg class="logo" viewBox="0 0 668 241" role="img" aria-label="Racines"><use class="oak" href="#logo-oak"/><use class="word" href="#logo-word"/></svg><p>Le R est un chêne. Ses quatre feuilles sont Nicolas, Elisabeth, Emilie et Magali. Ses deux racines sont Gérard et Chantal.</p><h3>Lire l’arbre</h3><p>Au-dessus du sol, le feuillage réunit Nicolas, Elisabeth, Emilie et Magali, puis leurs enfants. En dessous, les racines partent de Gérard et de Chantal, et chaque anneau remonte d’une génération. Les années écrites le long du sol, à droite, donnent la naissance médiane de chaque anneau. Un signe + indique un parent à identifier.</p><h3>Choisir une personne</h3><p>Un clic sur un nom place la personne au centre. Ses ancêtres s’enracinent sous le sol, le père à gauche et la mère à droite, avec leurs dates et leur âge quand la place le permet. Les racines s’étalent là où des ancêtres sont connus. Un petit chevelu au bout d’un nom annonce que la lignée continue plus loin. Un bourgeon + marque un parent à identifier. Au-dessus, le tronc monte d’enfant en enfant jusqu’à Nicolas, Elisabeth, Emilie et Magali. Les feuilles de chaque côté sont les frères et sœurs, avec leurs enfants quand la place le permet. Pour un oncle ou une cousine, le tronc suit ses propres descendants.</p><p>Les deux interrupteurs montrent ou cachent ses descendants et ses ancêtres. Le petit éventail en haut à gauche situe la personne et ramène à toute la famille. La fiche dit ce qui nous relie à elle et son âge au décès. La flèche de retour rétablit la vue précédente. La loupe ou la touche / retrouve une personne, un lieu, un métier ou un passage des dossiers familiaux. Dans Famille, choisis Autres générations pour explorer les fratries anciennes et récentes.</p><h3>Retrouver un nom</h3><p>La recherche accepte les orthographes voisines, comme Schmitt et Schmidt ou Trunzler et Truntzler. Elle rapproche aussi les prénoms français et allemands. En cherchant Pierre Mang, on trouve Peter Mang.</p><h3>Comprendre les couleurs</h3><p>Chaque grand-parent donne sa couleur à une branche, en bleu du côté de Gérard, en or et cuivre du côté de Chantal. Les hachures signalent un lien à vérifier dans cette lignée. En 3D, suis les pointillés. Décoche « Hypothèses » pour masquer ces branches dans l’arbre et la chronologie. Les autres fiches restent de valeur variable. Consulte leurs sources.</p><h3>Quand afficher une hypothèse ?</h3><p>Une filiation est probable quand plusieurs indices concordent sur la famille, les lieux et les dates. Une identité reste possible si les documents situent le bon foyer sans distinguer tous les homonymes. Dans ce cas, les deux fiches restent séparées. Un nom seul ou une contradiction majeure ne suffit pas pour prolonger la branche. Les <button class="under" data-archive="2">points à vérifier</button> indiquent quel acte rechercher.</p><h3>Zoom et vue 3D</h3><p>Pince l’éventail ou utilise les boutons + et −. En 3D, fais glisser pour tourner et touche un point pour ouvrir la fiche. La sélection éclaire un chemin en or. Le pourcentage rétablit la vue initiale. La 3D nécessite WebGL.</p><h3>Numéros Sosa</h3><p>Les quatre enfants partagent le n° 1, car ils ont les mêmes ancêtres. Le père de chaque personne porte en principe le double de son numéro, la mère le double plus un. Une personne peut apparaître à plusieurs endroits. Sa fiche rassemble alors les chemins.</p><button class="pill mt" data-act="about">Méthode et crédits</button>`)}
 function about(){modal('Méthode et crédits',`<p>Le fonds rassemble ${thousands(people.length)} fiches dans l’ascendance, la fratrie comprise, et ${thousands(kinList.length)} proches. <button data-kin="2" class="under">Retrouver les proches par nom ou par famille</button>. <a href="https://github.com/nclsppr/racines/tree/main/archives/fonds" target="_blank" rel="noopener noreferrer">Ouvrir les documents de famille et les transcriptions</a>. Certains ancêtres apparaissent par plusieurs chemins, pour un total de ${Object.values(paths).flat().length} positions. La profondeur de 18 générations inclut des pistes sans preuve d’état civil.</p><h3>Lire les sources</h3><p>Les copies intégrales, les relevés de l’Insee, les souvenirs et les arbres publiés n’apportent pas le même degré de certitude. Plusieurs arbres peuvent recopier une seule information. Les dates conservées dans les notes permettent de retrouver les divergences.</p><h3>Les parents d’Yvette</h3><p>Les actes de décès d’Yvette à Forbach et de Juliette à Creutzwald nomment les mêmes parents, Guillaume Breyer et Marie Kupper. Ce couple donne accès à ${people.filter(p=>p.breyer).length} fiches. Les générations plus anciennes demandent chacune leurs propres preuves.</p><h3>Quatre liens à vérifier</h3><p>${people.filter(p=>p.hyp).length} fiches dépendent de l’identité des parents de Liliane. Jean Leydinger et Marguerite Mohr sont les parents probables d’Émile. Georges Walter et Anne Wussler sont les parents présumés de Rose Walter. Six autres passent par Mayeten Breinings. Un filtre permet de les écarter. Les autres filiations peuvent aussi demander des vérifications.</p><h3>Iconographie</h3><p>Les 23 photographies de famille proviennent des documents de décembre 2014. La <a href="https://commons.wikimedia.org/wiki/File:Puits_de_Reumaux.jpg" target="_blank" rel="noreferrer">photographie du puits Reumaux</a> est d’Alain meier, 3 octobre 2017, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>. Les paysages, les métiers et la scène minière sont des illustrations. Les scènes sont imaginées et les personnages anonymes. Le logo a été redessiné en vectoriel pour rester net à toutes les tailles.</p><h3>Carte et technique</h3><p>Les points de la carte représentent des lieux approximatifs. Communes françaises d’après l’<a href="https://geo.api.gouv.fr/" target="_blank" rel="noreferrer">API Géo</a> et contours départementaux d’après <a href="https://github.com/gregoiredavid/france-geojson" target="_blank" rel="noreferrer">France GeoJSON</a>, Grégoire David, données IGN, Licence Ouverte. Lieux historiques et allemands placés approximativement. Les ressources graphiques sont intégrées. Aucun suivi de navigation.</p><details class="mt"><summary>Licences · Three.js, Barlow et EB Garamond</summary><pre>${e($('#credits').content.textContent)}</pre></details>`)}
 

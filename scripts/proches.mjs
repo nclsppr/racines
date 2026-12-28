@@ -26,6 +26,20 @@ assert.equal(kinship.get(965501).get(112).possible,true);
 assert(kinship.get(965595).get(965523).possible);
 assert.equal(kinship.get(965531).get(966003).role,'Enfants');
 assert(!P[204].mother&&!P[204].father);
+// Heimsbrunn. Les neuf collatéraux sont baptisés, la filiation de Vincent reste proposée.
+const rimelin=kinSections.rimelin.slice(3);
+assert.equal(new Set(rimelin).size,10);
+for (const id of rimelin) {
+ const child=P[id]||relatives[id];
+ assert(child.baptism&&!child.born,id);
+ assert.equal(disputed.has(id),id===716);
+ for(const parent of [1432,1433])assert.equal(kinship.get(id).get(parent).possible,id===716);
+}
+assert.equal(relatives[940040].baptism,'22 septembre 1700');
+assert.equal(relatives[940041].baptism,'17 décembre 1704');
+assert(P[2866].sources.includes('RM23'));
+assert(familyDocument(...passagesDirects.rimelin).includes(data.sources.RM23.url));
+for(const id of [965239,965240])assert(disputed.has(id));
 // Hargarten. Les deux demi-sœurs ont le même père et chacune sa mère.
 for(const [id,mother,other] of [[389,779,960397],[960457,960397,779]]){
   assert.equal(kinship.get(id).get(778).role,'Parents');
@@ -780,13 +794,20 @@ assert(kinship.get(900101).get(965079).role==='Union');
 assert(kinship.get(900102).get(965080).role==='Union');
 assert(kinship.get(14).get(965077).possible);
 assert(kinship.get(14).get(965078).possible);
-for(const n of [960050,960051,960054]){
+for(const n of [960050,960051,960054,960055]){
  assert.deepEqual(parentsOf(n),[14,15]);
  assert(!disputed.has(n));
  assert(!kinship.get(n).get(14).possible&&!kinship.get(n).get(15).possible);
  assert(kinship.get(7).get(n).possible);
 }
 assert(!kinship.get(960050).get(960054).possible);
+assert(!kinship.get(960050).get(960055).possible);
+assert.equal(relatives[968032].died,'1er octobre 1998');
+assert(disputed.has(968032));
+assert(disputed.has(902121));
+assert(relatives[902122].sources.includes('PLU11'));
+assert.equal(relatives[901010].given,'Adrien Victor Raymond');
+assert(relatives[901007].sources.includes('PPI83'));
 assert.equal(relatives[960051].born,'17 novembre 1933');
 assert(relatives[965077].sources.includes('DEF2'));
 assert(!kinship.get(965077).has(960133));

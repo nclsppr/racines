@@ -42,10 +42,26 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes(images.lichtenthal));
     for(const k of ['MZ35','MZ36','MZ38','MZ39'])assert(article.includes(S[k].url));
     assert(article.includes(S.ICR15.url)&&article.includes(S.ICR3.url));
-    // Every question leads to a real photo, record or story, and the three big ones keep their weight.
+    // Every question leads to a real photo, record or story, and the two questions on parentage keep their weight.
     const questions=asksPage();
     assert(!questions.includes('undefined')&&asks.length<askWords.length);
-    assert.equal(asksWeight(),518,'Un lien a été confirmé ? Retirer la question correspondante');
+    assert.equal(asksWeight(),515,'Un lien a été confirmé ? Retirer la question correspondante');
+    const ranked=priorities();
+    assert.equal(ranked.length,people.filter(p=>disputed.has(p.id)).length);
+    assert.deepEqual(ranked.slice(0,3).map(r=>[r.id,r.exclusive,r.total]),[[7,277,277],[12,236,239],[21,209,212]]);
+    assert.equal(dependsOn([12,13]),238);
+    assert(reviewResults('716').includes('data-letter="52"'));
+    for(const n of [56,1498,2964,7207])assert(disputed.has(n)&&researchTargets[n]);
+    assert.equal(dependsOn([12,12]),236);
+    for(const [id,[target,request]] of Object.entries(researchTargets)){
+      assert(disputed.has(+id)&&P[id]&&target,id);
+      if(request)assert(openRequests.some(([n])=>n===request));
+    }
+    assert(reviewResults('Emile Pierre Leydinger',6).includes('data-letter="12"'));
+    assert(!reviewResults('12',5).includes('data-id="12"'));
+    assert(reviewResults('12',6).includes('data-id="12"'));
+    assert(reviewResults('impossible-nom-introuvable').includes('Aucune filiation'));
+    assert(!reviewPage().includes('undefined'));
     for(const a of asks){
       assert(/ \\?$/.test(a.q),a.q);
       for(const n of a.photos||[])assert(gallery[n]&&images[gallery[n][0]],a.q);
@@ -81,6 +97,13 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const i of [10,23])assert.deepEqual(secoursReumaux[i-1],[1,600]);
     assert(dons.includes(S.PXR39.url));
     assert(article.includes('Les lampes de Reumaux'));
+    const portraits=portraitsDeClasse();
+    assert.equal((portraits.match(/class="school-zone"/g)||[]).length,4);
+    for(const {photo,boxes} of portraitsEcole){
+      assert(portraits.includes(images[gallery[photo][0]]));
+      assert.equal(boxes.length,2);
+      for(const [l,t,r,b] of boxes)assert(l+r<100000&&t+b<100000);
+    }
     const classe=classeSainteBarbe();
     assert.equal((classe.match(/<i><[/]i>/g)||[]).length,52);
     assert.deepEqual([...classe.matchAll(/<b>([0-9]+)<[/]b>/g)].map(m=>Number(m[1])),[7,8,12,12,13]);
@@ -234,6 +257,11 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
   assert(dossiers[key].paths.some(([,rows])=>rows.some(([n])=>n===i)),alias);
 }
 // Les deux dates de Joachim restent visibles, les homonymes de Rheinsberg restent hors de l’arbre.
+for(const [alias,ref] of Object.entries({successionpieper:'SIR88',pierremadeleine:'PPI83',adrienthomas:'PPI00',
+    ludwigpieper:'PLU11',ludwigannuaire:'PLU16',pieperrheinsberg:'RHB4',filmspieper:'RHB6',briestiel:'PPI99'})){
+  const [book,i]=passagesDirects[alias];
+  assert(dossiers[book].sections[i][2].includes(ref),alias);
+}
 assert.equal(people[32].birth,'1793');
 assert.match(people[32].note,/6 janvier 1793.*6 juin/);
 assert.match(letters[9],/24139\/1 und 24138/);
@@ -257,7 +285,7 @@ assert.equal(people[266].death,'');
 assert.equal(people[535].father,null);
 for (let i=1;i<=14;i++)assert(sources['PAV'+i].url.includes('/viewer/churchRegister/'));
 for (const [anchor,ref] of Object.entries({
-    registreslenzen:'PAV1',actepieper:'PLR2',filmspieper:'LPG11721',volumespieper:'PLZ4',
+    registreslenzen:'PAV1',actepieper:'PLR2',filmspieper:'RHB2',volumespieper:'PLZ4',
     enfantsaugustin:'PKT268',freresaugustin:'PAU16',pachtenaugustin:'PKT80',angelikabalzer:'PAU1',
     articlepachten:'PKH84',laliberte:'PAU21',bernhardwalter:'BWF1',luisewalter:'BWF3',
     lettremartin:'VSO13',bubenbach:'VSO15',forbachschmitt:'VSO16',malden:'MLD1',
@@ -275,7 +303,7 @@ for (const [anchor,ref] of Object.entries({claudiusmuller:'MEG7',deuxbommersbach
   assert(dossiers[key].sections[index][2].includes(ref),anchor);
 }
 assert.equal(people[1115].father,people[1057].father);
-for(const [alias,source] of [['dieuzemarie','DIE31'],['francoislaurent','DIE33'],['rolanddieuze','DIE41']]){
+for(const [alias,source] of [['dieuzemarie','DIE31'],['francoislaurent','DIE33'],['rolanddieuze','DIE41'],['jeanmariecreutzwald','CRE46']]){
   const [book,i]=passagesDirects[alias];
   assert(dossiers[book].sections[i][2].includes(source));
   for(const id of [14,15])assert(people[id].sources.includes(source));
@@ -285,6 +313,7 @@ assert(people[14].sources.includes('GRM1') && !sources.GRM1.url);
 assert(dossiers.journaux.sections[passagesDirects.garderepublicain[1]][2].includes('GRM1'));
 assert(!people[14].sources.includes('GLZ1'));
 assert.match(letters[50],/Sulzbach.*1\. September 1821/);
+assert.match(letters[52],/15 février 1735.*626 071/);
 assert.match(letters[51],/B 03\. 04\.3/);
 // Les chiffres de juillet sont des secours prévus. Garder les bilans successifs séparés.
 for(const [anchor,refs] of Object.entries({

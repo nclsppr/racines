@@ -15,7 +15,7 @@ Le souvenir de Nicolas situe la mort du jeune frère de Liliane **pendant la jeu
 
 Dans les mêmes fichiers, une autre **Yvette Crouvoisier** est née à Dieuze le 17 août 1921 et y est morte le 21 janvier 2013, [acte n° 5](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191938/deces-2013.txt). Elle est née avant le mariage de Joseph et d’Élise. Son identité reste distincte d’Yvette Breyer.
 
-Ces dates et lieux permettent de retrouver les registres. Les fiches de l’Insee ne donnent ni les parents, ni les liens de fratrie, ni les surnoms. Aucun élément ne permet d’attribuer à Jean Marie ou à un autre enfant le prénom d’usage Sylvain.
+Ces dates et lieux permettent de retrouver les registres. Pour Jean-Marie, [la naissance de Creutzwald](Dieuze-1931-1941.md#jean-marie-à-creutzwald) confirme les deux parents et la mention marginale concorde avec le décès de 2002. Les fiches de l’Insee ne donnent ni les parents, ni les liens de fratrie, ni les surnoms. Aucun élément ne permet d’attribuer à Jean Marie ou à un autre enfant le prénom d’usage Sylvain.
 
 ## Graphies voisines et limites
 

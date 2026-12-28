@@ -17,7 +17,7 @@ function go(n){
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
  <button class="tile" data-album="2">${img('W07-05','','loading="lazy"')}<span class="cap"><b>Les photographies</b><small>${gallery.length} photos et documents</small></span></button></div>
  <section class="poster"><a href="${clip}Racines-affiche-70x100.pdf" target="_blank" rel="noopener" aria-label="Voir l’affiche en grand">${img('affiche','','loading="lazy"')}</a><div><h2>L’arbre à encadrer</h2><p>Une affiche de 70 × 100 cm. Le chêne est au-dessus de Merlebach, et ses racines portent les 1 409 ancêtres connus le 27 décembre 2026, chacun à la profondeur de son année de naissance. Plus on descend, plus on remonte le temps.</p><a class="btn" href="${clip}Racines-affiche-70x100.pdf" download>${ic('save')}Télécharger l’affiche</a><p class="sm">PDF prêt pour l’imprimeur, 11 Mo. En italique, les liens qui restent à confirmer.</p></div></section>
- <section class="poster recall"><button data-archive="3" aria-label="Voir les questions">${img('5-0','Une classe de l’école Sainte-Barbe, 52 élèves devant une porte vitrée','loading="lazy"')}</button><div><h2>Qui se souvient ?</h2><p>Yvette et Micheline sont quelque part sur cette photo de classe. ${askWords[asks.length].replace(/^./,c=>c.toUpperCase())} questions attendent la mémoire de la famille. Trois d’entre elles décident de ${thousands(asksWeight())} ancêtres.</p><button class="btn" data-archive="3">Voir les questions ${ic('next')}</button></div></section>
+ <section class="poster recall"><button data-archive="3" aria-label="Voir les questions">${img('5-0','Une classe de l’école Sainte-Barbe, 52 élèves devant une porte vitrée','loading="lazy"')}</button><div><h2>Qui se souvient ?</h2><p>La famille a repéré Yvette et Micheline sur la photo de classe. En quelle année a-t-elle été prise ? ${askWords[asks.length].replace(/^./,c=>c.toUpperCase())} questions attendent la mémoire de la famille. Deux d’entre elles concernent ${thousands(asksWeight())} fiches de l’arbre.</p><button class="btn" data-archive="3">Voir les questions ${ic('next')}</button></div></section>
  <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').insertAdjacentHTML('afterbegin',extra);filmPreview()}}
  if(n===2)mapInit();
  skyPage(reading?4:n);window.scrollTo(0,0);address(pageKey());
@@ -230,6 +230,11 @@ function refreshTime(){
  try{history.replaceState(history.state,'','#'+shown);routed=location.hash}catch{}
 }
 document.addEventListener('input',ev=>{
+ if(['proof-query','proof-side'].includes(ev.target.id)){
+   $('#proof-results').innerHTML=reviewResults($('#proof-query').value,+$('#proof-side').value);
+   return;
+ }
+
  if(ev.target.id!=='time-query')return;
  timeQuery=ev.target.value;
  clearTimeout(timeDelay);
