@@ -299,26 +299,26 @@ assert aschild[14] == 14 and 14 in links[28,29]
 pieper = [
     (901001,'Marie Marguerite','PIEPER','F','10 DEC 1901','Sarreguemines','','','C D BR9',
      'Dite Maria, épouse de Karl Bechtel. Une légende la situe devant le magasin de son frère Willy.'),
-    (901002,'Pierre Auguste','PIEPER','M','23 JAN 1903','Sarrelouis (Saarlouis)','7 JUL 1990','Freyming-Merlebach','C D PP8 PP2 PPM16',
-     'Dit Auguste. Le relevé du décès indique l’Allemagne, le tableau familial précise Sarrelouis.'),
+    (901002,'Pierre Auguste','PIEPER','M','23 JAN 1903','Sarrelouis (Saarlouis)','7 JUL 1990','Freyming-Merlebach','C D PP8 PP2 PPM16 PPI90',
+     'Dit Auguste. Le fichier Insee porte SAARLOUIS en toutes lettres. Décès n° 204.'),
     (901003,'Frédéric','PIEPER','M','23 JAN 1903','Sarrelouis (Saarlouis)','23 JAN 1903','Sarrelouis (Saarlouis)','C D',
      'Jumeau mort-né de Pierre Auguste. Prénom de mémoire familiale. Le tableau simplifié précise qu’il n’avait pas reçu de prénom à la naissance.'),
-    (901004,'Pauline Marie','PIEPER','F','OCT 1905','Merlebach','5 OCT 1997','Freyming-Merlebach','C D PP8',
+    (901004,'Pauline Marie','PIEPER','F','OCT 1905','Merlebach','5 OCT 1997','Freyming-Merlebach','C D PP8 PPI97',
      'Dite Paula, épouse de Jacob Kreuz. Le relevé du décès donne une naissance le 9, les tableaux familiaux le 7.'),
     (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','','','C D PPM17','Dite Élise. Le décès d’une Élisabeth Pieper à 46 ans en 1954 est une piste à vérifier.'),
-    (901006,'Paula Jeanne','PIEPER','F','22 SEP 1917','Merlebach','16 FEB 2006','Freyming-Merlebach','C D PP8',
+    (901006,'Paula Jeanne','PIEPER','F','22 SEP 1917','Merlebach','16 FEB 2006','Freyming-Merlebach','C D PP8 PPI06',
      'Dite Jeanne ou Jeannelé. Le tableau familial nomme son mari Hans Meneghetti et précise que deux enfants sont issus du premier mariage de celui-ci. Le marchand Jean Meneghetti, au 11, rue de Forbach en 1951 et 1953, pourrait être son mari. Il reste à comparer les prénoms de leur acte de mariage.'),
-    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','','21 FEB 1983','','BR9 PP3 PP9 PPM16','À la naissance d’Albert, le journal indique que son père Auguste est le gendre de M. Babilon, employé des chemins de fer.'),
-    (901008,'Micheline Catherine Madeleine Augustine','PIEPER','F','18 MAR 1928','Merlebach','6 MAY 2026','Freyming-Merlebach','PP4 PP8 PP12 BR9 D2',
+    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','Merlebach','21 FEB 1983','Freyming-Merlebach','BR9 PP3 PP9 PPM16 PPI83','À la naissance d’Albert, le journal indique que son père Auguste est le gendre de M. Babilon, employé des chemins de fer.'),
+    (901008,'Micheline Catherine Madeleine Augustine','PIEPER','F','18 MAR 1928','Merlebach','6 MAY 2026','Freyming-Merlebach','PP4 PP8 PP12 BR9 D2 ECO1 ECO2 PPI26 PPV26',
      'Camarade de classe puis nièce par alliance d’Yvette Breyer. Naissance n° 66 et décès n° 87.'),
-    (901009,'Albert Michel Auguste','PIEPER','M','18 MAR 1933','Merlebach','3 MAY 2021','Sarreguemines','BR9 PP8 PP9 PPM16 BUC3',
-     'La chronique du 23 mars 1933 annonce ses trois prénoms. Apprenti chez son oncle Willy. Décès n° 249, daté du 3 mai dans le relevé de l’Insee et dans l’avis de la famille.'),
-    (901010,'Adrien','THOMAS','M','20 MAY 1924','','30 DEC 1999','','BR9 PP5 PP12','Dates du tableau familial.'),
-    (901011,'Monique Suzanne','HOUDART','F','26 DEC 1933','Moussy (Marne)','3 JAN 2024','Forbach','PP10 PP11 BR9 BUC4',
+    (901009,'Albert Michel Auguste','PIEPER','M','18 MAR 1933','Merlebach','3 MAY 2021','Sarreguemines','BR9 PP8 PP9 PPM16 BUC3 PPI21A',
+     'La chronique du 23 mars 1933 annonce ses trois prénoms. Apprenti chez son oncle Willy. Décès n° 249, daté du 3 mai dans le relevé de l’Insee et dans l’avis de la famille. Le bulletin municipal donne le 5 mai.'),
+    (901010,'Adrien Victor Raymond','THOMAS','M','20 MAY 1924','Silly-en-Gouffern (Orne)','30 DEC 1999','Freyming-Merlebach','BR9 PP5 PP12 PPI00','Décès n° 363. Le fichier de 2000 précise les trois prénoms et les lieux. Les deux dates concordent avec celles du tableau familial.'),
+    (901011,'Monique Suzanne','HOUDART','F','26 DEC 1933','Moussy (Marne)','3 JAN 2024','Forbach','PP10 PP11 BR9 BUC4 PPI24 PPMOUS',
      'Son avis et celui de son époux confirment la graphie Houdart. Décès n° 10.'),
-    (901012,'Jean-Marc Georges Auguste','PIEPER','M','7 AUG 1958','Épernay (Marne)','10 MAR 2021','Moussy (Marne)','PP8 PP9 PP10',
+    (901012,'Jean-Marc Georges Auguste','PIEPER','M','7 AUG 1958','Épernay (Marne)','10 MAR 2021','Moussy (Marne)','PP8 PP9 PP10 PPI21J',
      'Décès n° 1. Une activité viticole est inscrite au nom de Jean-Marc Pieper à Moussy le 18 décembre 1998. Identité à contrôler.'),
-    (901013,'Thierry Albert André','PIEPER','M','20 MAR 1960','Épernay (Marne)','11 JUL 1982','Lunéville (Meurthe-et-Moselle)','PP8 PP9 PP10',
+    (901013,'Thierry Albert André','PIEPER','M','20 MAR 1960','Épernay (Marne)','11 JUL 1982','Lunéville (Meurthe-et-Moselle)','PP8 PP9 PP10 PPI82',
      'Décès n° 227, à 22 ans.'),
     (901014,'Michel','THOMAS','M','11 DEC 1953','','1956','','BR9 C PP12',
      'Le tableau familial et l’avis de sa mère précisent qu’il est mort à trois ans.'),
@@ -587,17 +587,17 @@ for n in sorted(ppl):
         text_line(2,'NOTE','Annonce de réouverture de la ferblanterie après le service militaire.')
         event('EVEN','FEB 1939','Merlebach',['PPM7','PPM25'])
         text_line(2,'NOTE','Élection de Guillaume Pieper comme assesseur de l’Union des artisans de Merlebach et Freyming annoncée dans la presse.')
-        occupation('Plombier et commerçant',['P10','ENT2','ENT7','PPM29'])
+        occupation('Plombier et commerçant',['P10','ENT2','ENT7','PPM29','SIR88'])
         text_line(2,'NOTE','Métier indiqué par André Thomas. Sirene enregistre une entreprise de couverture et plomberie au nom de Guillaume Pieper.')
     if n==5:
         occupation('Commerçante retraitée',['CIV28Y'])
-        occupation('Entreprise individuelle de couverture à son nom',['ENT1','ENT6'],'FROM 26 OCT 1988 TO 31 MAR 1993','Freyming-Merlebach')
-        text_line(2,'NOTE','Période d’inscription de l’entreprise. Les tâches exercées personnellement ne sont pas précisées.')
+        occupation('Entreprise individuelle de couverture à son nom',['ENT1','ENT6','SIR88','SIR88D'],'FROM 26 OCT 1988 TO 31 MAR 1993','Freyming-Merlebach')
+        text_line(2,'NOTE','Sirene enregistre une succession avec continuité économique le 26 octobre 1988. Les tâches exercées personnellement ne sont pas précisées.')
         raw('1 EVEN')
         raw('2 TYPE Communion solennelle')
         raw('2 DATE 9 JUN 1941')
         raw('2 PLAC Merlebach')
-        cite(['D2','BR9'],2)
+        cite(['D2','BR9','ECO2'],2)
     if n==6:
         occupation('Mineur',['L9','R1'])
         raw('1 EVEN')
@@ -797,6 +797,8 @@ for n in sorted(ppl):
         occupation('Garde républicain',['DIE33','CPR9','CPR10'],'17 NOV 1933','Dieuze')
         occupation('Gendarme',['DIE41'],'16 JUL 1941','Dieuze')
         text_line(2,'NOTE','L’acte est rédigé en allemand à Duss, nom de Dieuze. Le père y figure sous les prénoms Josef Johann Baptist.')
+        occupation('Garde',['CRE46'],'4 SEP 1946')
+    if n in (14,15):event('RESI','4 SEP 1946','L’Hôpital',['CRE46'])
     if n==10:
         raw('1 EVEN')
         raw('2 TYPE Cité dans une liste de pertes de l’armée allemande')
@@ -1243,6 +1245,10 @@ for i,refs in [(960474,['MZ7','MZ34']),(960476,['MZ35','MZ34']),(960477,['MZ43']
     relative_birth_refs[i]=refs
     relative_death_refs[i]=refs
 relative_death_refs.update({965909:['TYS18'],965920:['TYS30']})
+relative_birth_refs.update({960055:['CRE46','CF3','CRE02'],968032:['ROS32','PPI99']})
+relative_birth_refs[902122]=['PMH47']
+relative_death_refs[902121]=['PMH46','PLU11','PLU12','PLU13']
+relative_death_refs.update({960055:['CF4','CRE46','CRE02'],968032:['PPI99']})
 relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
@@ -1305,6 +1311,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Emprunt de trente thalers')
         text_line(2,'NOTE','Michael Groß prête à Nikolaus Naumann de Neipel et à son épouse Anna Catharina Traud. Notariat de Schaumburg, 2/159–162, d’après le livre de Thalexweiler.')
     if death:event('DEAT',*death,relative_death_refs.get(i,refs))
+    if i==902121:text_line(2,'NOTE','L’avis familial est daté du 12 janvier. L’acte de décès reste à lire pour contrôler le jour et le lieu exacts.')
     if i==965453:text_line(2,'NOTE','Acte n° 87 du 22 février 1943. Décès à 11 h au Krankenstift Scheibe.')
     if i in (965453,965807):
         event('RESI','FEB 1943','Wallisfurth (Silésie)',['GLZ1'])
@@ -1335,7 +1342,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==968228:text_line(2,'NOTE','Décès à 17 h à l’hôpital. Acte n° 186 du 29 novembre 1858.')
     if job:occupation(job,{
         965453:['GLZ1'],
-        965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48'],
+        965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48','PLU3','PLU12','PLU14'],
         960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
         968028:['ROS28'],968031:['ROS31'],968201:['GOU22'],968203:['GOU26'],
         968217:['GOU33'],968225:['GOU38'],967030:['CH28','CH14','CH15'],
@@ -1387,6 +1394,19 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==965077:
         event('EVEN','FROM 28 AUG 1944 TO 30 SEP 1944','Haute-Marne',['APC22'])
         text_line(2,'TYPE','Maquis de La Salle, période proposée par L. Fontaine')
+    if i==902122:
+        event('EVEN','12 JAN 1938','Sarrelouis (Saarlouis)',['PLU11'])
+        text_line(2,'TYPE','Annonce familiale')
+        text_line(2,'NOTE','Avis daté du 12 janvier, publié le 14. Johanna Pieper née Fuhrmann annonce la mort de son mari Ludwig.')
+        event('EVEN','18 JAN 1938','Sarrelouis (Saarlouis)',['PLU13'])
+        text_line(2,'TYPE','Remerciements')
+        text_line(2,'NOTE','Remerciements de Johanna et de sa famille publiés le 19 janvier.')
+    if i==960055:
+        event('EVEN','4 SEP 1946','Creutzwald',['CRE46'])
+        text_line(2,'TYPE','Déclaration de naissance')
+        text_line(2,'NOTE','Naissance à 4 h 50. Déclaration à 11 h par la sage-femme qui a assisté à l’accouchement.')
+        event('EVEN','22 SEP 1979','Porcelette',['CRE46'])
+        text_line(2,'TYPE','Mariage mentionné en marge de la naissance')
     if i==960245:event('BAPM','11 OCT 1788','Mittersheim',['MIT8'])
     if i==960254:event('BAPM','17 MAY 1701','Kuttolsheim (Bas-Rhin)',['KUT8'])
     if i==960228:event('BAPM','27 JUN 1791','Niederstinzel',['NIE3'])
@@ -1571,10 +1591,18 @@ for i,first,last,sex,birth,br,death,dr,note in muller:
 for i,first,last,sex,birth,town,death,where,refs,note in pieper:
     codes=refs.split()
     person(i,first,last,sex,private=False)
-    event('BIRT',birth,town,codes)
-    if death:event('DEAT',death,where,codes)
+    # Les portraits, la succession commerciale et les bulletins de décès ne datent pas la naissance.
+    dates=[c for c in codes if not c.startswith(('ECO','PPV','PPMOUS'))]
+    event('BIRT',birth,town,dates)
+    if death:event('DEAT',death,where,dates+[c for c in codes if c.startswith('PPV')])
+    if i==901008:
+        raw('1 EVEN')
+        raw('2 TYPE Communion solennelle')
+        raw('2 DATE 9 JUN 1941')
+        raw('2 PLAC Merlebach')
+        cite(['ECO2'],2)
     if i==901009:occupation('Couverture, plomberie et zinguerie',['ENT3','ENT7','PP9'])
-    if i==901011:occupation('Viticulture',['ENT4','PP13'],'1991','Moussy (Marne)')
+    if i==901011:occupation('Viticulture',['ENT4','PP13','PPMOUS'],'1991','Moussy (Marne)')
     if i==901006:cite(['WRF2','WRF3'])
     if i==901012:cite(['ENT5'])
     if i in origin:raw(f'1 FAMC @F{origin[i]}@')
@@ -1918,7 +1946,7 @@ for (dad,mum),kids in links.items():
     if any(ppl[k].get('fragile') for k in [dad,mum,*kids] if k):
         text_line(1,'NOTE','Filiation incertaine dans la branche de Mayeten Breinings. Vérifier la chronologie et les actes.')
     refs={1:['LV1','LV2','LV3','LV4','LV5','LV6','A','J1','B','C'],2:['LV1','B','BR3'],3:['LV1','L1','L9'],4:['C','D','PP1'],5:['BR4','BR5','MH8','MH9','BR26','MH1','MH13','YFF1','YFF2','YFF3'],6:['L9','FAMR1','LY1','LY2','LY3'],
-          7:['DIE31','DIE33','DIE41','L3','L4','L5','CJ1','CH1'],9:['MD2','MD1','MD3','MD4','MD5','MD6','MD10','C'],14:['CJ1','CJ2','CJ3','CJ4','CJ5','CJ6'],
+          7:['DIE31','DIE33','DIE41','CRE46','L3','L4','L5','CJ1','CH1'],9:['MD2','MD1','MD3','MD4','MD5','MD6','MD10','C'],14:['CJ1','CJ2','CJ3','CJ4','CJ5','CJ6'],
           16:['PLJ3','PLJ4','PLG1','PLG2','PLG3'],32:['PLJ2','P7','PLJ3','P12','P13','P14'],
           63:['CH27','CH29','CH28','CH12','CH13','CH16']}.get(key)
     if refs is None:refs=[s for k in [dad,mum] if k for s in ppl[k]['sources'] if s not in ('L6','L2','L7','T1','T2')]
@@ -2004,7 +2032,7 @@ for i,_,_,_,source,*_ in crouvoisier:
     assert child.count('1 FAMC @F14@')==1 and records['@F14@'].count(f'1 CHIL @I{i}@')==1
     assert f'2 SOUR @S{source}@' in child and '2 SOUR @SCF4@' in child
     assert child.count('1 BIRT')==child.count('1 DEAT')==1
-for child,source in [(960050,'DIE31'),(960051,'DIE33'),(960054,'DIE41')]:
+for child,source in [(960050,'DIE31'),(960051,'DIE33'),(960054,'DIE41'),(960055,'CRE46')]:
     record=records[f'@I{child}@']
     assert '1 FAMC @F7@' in record and '2 STAT challenged' not in record
     assert f'1 CHIL @I{child}@' in records['@F7@']

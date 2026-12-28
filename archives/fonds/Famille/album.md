@@ -50,7 +50,7 @@ Une inscription visible au bas de la photographie permet de dater l’événemen
 > COMMUNION SOLENNELLE  
 > MERLEBACH, le 9 Juin 1941.
 
-La légende cite **Micheline Pieper** et **Yvette Breyer**, également citées dans la [photo de classe W13](#w13). Toutes deux avaient treize ans ce jour-là. La table de Merlebach donne le [30 janvier 1928 pour Yvette](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) et le [18 mars 1928 pour Micheline](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/282). Les deux mariages qu’évoque la légende figurent aussi dans les tables, [Micheline et Adrien Thomas le 21 mai 1948](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/508), puis [Yvette et Frédéric Pieper le 27 août 1952](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/503). En épousant Guillaume, dit Willy, en 1952, Yvette est devenue la tante par alliance de son ancienne camarade. La photographie seule ne permet pas d’attribuer un visage précis à chaque nom.
+La légende cite **Micheline Pieper** et **Yvette Breyer**, également citées dans la [photo de classe W13](#w13). Toutes deux avaient treize ans ce jour-là. La table de Merlebach donne le [30 janvier 1928 pour Yvette](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/257) et le [18 mars 1928 pour Micheline](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/282). Les deux mariages qu’évoque la légende figurent aussi dans les tables, [Micheline et Adrien Thomas le 21 mai 1948](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/508), puis [Yvette et Frédéric Pieper le 27 août 1952](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/503). En épousant Guillaume, dit Willy, en 1952, Yvette est devenue la tante par alliance de son ancienne camarade. Sous la photographie, le document familial isole deux portraits, celui de Micheline à gauche et celui d’Yvette à droite. [Revoir leurs positions dans le groupe](https://racines.pieper.fr/#classesaintebarbe).
 
 ## W11
 
@@ -66,7 +66,7 @@ Aucune autre légende exploitable n’a été trouvée dans le texte Word. Le ti
 
 La mention « Ecole Sainte-Barbe - photo de classe » accompagne un groupe posé devant une double porte vitrée. Du haut vers le bas, on compte 7, 8, 12, 12 et 13 élèves, soit **52 élèves visibles** en incluant les bords du cliché. On ignore si toute la classe était présente. La fiche cite **Micheline Pieper** et **Yvette Breyer**. La légende précise qu’Yvette « est devenue la tante de Micheline par son mariage en 1952 avec Willy ».
 
-Le document ne donne pas l’année scolaire. Les deux copies numériques de la scène contenues dans le Word sont identiques et correspondent à une seule image.
+Le document ne donne pas l’année scolaire. Les copies numériques correspondent à un seul tirage. Les recadrages placés sous le groupe identifient Micheline, près de la porte, et Yvette, au premier rang. Les deux positions reprennent les légendes du document. [Vérifier les quatre cadrages de W10 et W13](../../Pieper-portraits.md).
 
 ## W14
 

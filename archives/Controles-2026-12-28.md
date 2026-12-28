@@ -1,8 +1,18 @@
 # Contrôle des filiations du 28 décembre 2026
 
+Ce relevé porte sur [la version 1bc5d4a](https://github.com/nclsppr/racines/tree/1bc5d4a), avant la réunion des recherches de [Dieuze et Creutzwald](Dieuze-1931-1941.md) et des [Pieper](Pieper-Merlebach-2026.md).
+
 La comparaison avec [la version précédente de Racines](https://github.com/nclsppr/racines/tree/e1c6312a7e172d1ad20c8ec6ddf0667c418f139c) donne **huit proches supplémentaires**, aucune fiche retirée et seize références nouvelles. Le GEDCOM compte 4 167 personnes et 1 558 familles. Les 1 425 fiches d’ascendance, point de départ compris, occupent 1 648 positions Sosa sur dix-huit générations. Un même ancêtre peut occuper plusieurs positions.
 
-## Ce qui a changé
+## Après intégration des actes et des Pieper
+
+Par rapport à [la publication d565ad3](https://github.com/nclsppr/racines/tree/d565ad3), le contrôle final compte 8 proches supplémentaires à Heimsbrunn, 30 fiches modifiées et 61 références supplémentaires. Aucune fiche retirée. La comparaison des GEDCOM ne signale aucune régression critique. Les 4 167 fiches ont chacune au moins une source. Le catalogue totalise 7 032 références.
+
+Les trois naissances de Dieuze et [celle de Jean-Marie à Creutzwald](Dieuze-1931-1941.md#jean-marie-à-creutzwald) portent à quatre les enfants du couple confirmés par ces actes. Après ces quatre vérifications, 1 359 liens gardent la mention `STAT challenged`, proches compris. Aucun des [six actes de Rheinsberg](Pieper-Lenzen.md#six-actes-lus-dans-les-doubles-de-rheinsberg) ne justifie de rattacher les homonymes à Christian Pieper.
+
+Les alertes sur les âges d’Anna Schmidt et sur les 35 fiches récentes du fichier de travail subsistent. La copie de partage masque 963 personnes. Le contrôle GEDCOM y a reconnu les 963 masques sans y détecter de champ interdit. L’autre lecteur ne reconnaît aucune fiche comme vivante dans cette copie, ce qui limite la portée de son résultat.
+
+## Ce qui avait changé dans la première version
 
 - [Heimsbrunn](Heimsbrunn.md). Dix baptêmes du couple Rimelin et Meyer entre 1692 et 1710. Le mariage et le premier baptême nomment Jean Meyer, père de Maria. Le mariage de Siersthal attribué à 1735 reste décisif pour relier ce foyer à Vincent Rimlinger.
 - [Umhausen](Umhausen-2026.md). La lecture des sépultures ne départage pas les deux Jacob. Le métier du Peter Mang mort en 1657 ne suffit pas à reconnaître le témoin du mariage de 1631.

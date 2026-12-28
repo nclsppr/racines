@@ -1313,3 +1313,37 @@ main :focus:not(:focus-visible){outline:none}
  .proof .weight{font-size:27px}
  .proof-body{padding:0 0 18px}
 }
+
+/* Cadrages de la famille sur les tirages de l’école et de la communion. */
+.school{margin:22px auto 16px;max-width:740px;font:500 16px/1.3 Barlow,Arial,sans-serif;break-inside:avoid}
+.school-tools,.school-foot,.school-tools>div,.school-tools>label{display:flex;align-items:center}
+.school-tools,.school-foot{justify-content:space-between;gap:6px;flex-wrap:wrap}
+.school-tools{margin-bottom:10px}
+.school-tools label{cursor:pointer;min-height:40px}
+.school-tools>label{gap:6px;font-size:15px}
+.school-tools>div{border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.school-tools>div input{position:absolute;opacity:0;width:1px;height:1px}
+.school-tools>div span{display:block;padding:10px clamp(8px,2vw,18px)}
+.school-tools input:checked+span{background:var(--ink);color:var(--ground)}
+.school-tools input:focus-visible+span{outline:2px solid var(--link);outline-offset:-4px}
+.school-marks{width:18px;height:18px;accent-color:var(--link)}
+.school-panel{display:none}
+.school:has(.school-tools div label:first-child input:checked) .school-panel:nth-child(2),
+.school:has(.school-tools div label:last-child input:checked) .school-panel:last-child{display:block}
+.school-group,.school-crop{display:block;position:relative;overflow:hidden;border-radius:4px}
+.school-group img{display:block;width:100%;height:auto}
+.school-zone{position:absolute;outline:2px solid white;box-shadow:0 0 0 4px #163f5d}
+.school-zone span,.school-portraits em{display:inline-grid;place-items:center;min-width:1.55em;height:1.55em;background:#163f5d;color:white;border-radius:50%;font:600 14px/1 Barlow,Arial,sans-serif}
+.school-zone span{position:absolute;right:100%;bottom:100%;transform:translate(25%,25%);border:1px solid white}
+.school:has(.school-marks:not(:checked)) .school-zone{display:none}
+.school-portraits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:end;text-align:center;padding:18px 0 12px;background:var(--raised);border-bottom:1px solid var(--line)}
+.school-crop{height:clamp(88px,15vw,128px);margin:0 auto 10px}
+.school-crop img{position:absolute;max-width:none;height:auto}
+.school-foot{margin-top:8px}
+.school-foot small{color:var(--muted)}
+.school-foot button{min-height:40px}
+@media(max-width:520px){
+ .school-tools{font-size:14px}
+ .school-portraits{font-size:15px}
+ .school-zone span{font-size:11px}
+}

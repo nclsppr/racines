@@ -5808,8 +5808,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BMP21 | [Metzer freies Journal, 18 septembre 1936, p. 7, col. 4 • Sainte-Menehould, Breyer de Merlebach au deuxième rang, sans prénom](https://kiosque.limedia.fr/ark:/79345/dxnpf97ds5858gpn/p7) | 0 |
 | LMP20 | [Metzer freies Journal, 11 mai 1939, p. 6, col. 4 et 5 • Report à Merlebach, répétition en uniforme à Freyming avant la fête des mères](https://kiosque.limedia.fr/ark:/79345/dqz7ptcnbn37ht0f/p6) | 1 |
 | LMP21 | [Le Républicain lorrain, 11 mai 1939, p. 7, col. 4 • Petites nouvelles, les horaires de l’harmonie et de la fête à Freyming](https://kiosque.limedia.fr/ark:/79345/db4nq5j9phbhlm1j/p7) | 1 |
-| ECO1 | [Fonds familial • W13, photo de classe de Sainte-Barbe, 52 élèves visibles et deux noms dans la légende](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w13) | 1 |
-| ECO2 | [Fonds familial • W10, la communion solennelle de Merlebach, panneau du 9 juin 1941](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w10) | 1 |
+| ECO1 | [Fonds familial • W13, classe de Sainte-Barbe, vue des 52 élèves et cadrages légendés de Micheline Pieper et Yvette Breyer](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w13) | 1 |
+| ECO2 | [Fonds familial • W10, communion de Merlebach du 9 juin 1941, panneau et deux portraits légendés au bas de la page](https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w10) | 1 |
 | PPM30 | [Le Républicain lorrain, 12 janvier 1937, p. 7, col. 3 • Les métiers des membres du comité de l’Union des artisans](https://kiosque.limedia.fr/ark:/79345/dczs02xh69zv32qd/p7) | 0 |
 | PPM31 | [Le Messin, 17 février 1938, p. 5, col. 1 • Comité de l’Union des artisans de Merlebach et Freyming, Ripp et Dolisy](https://kiosque.limedia.fr/ark:/79345/d18p8w3t0km5hmcg/p5) | 0 |
 | MGS20 | [M. A. van der Wijst • Archives communales de Heerlen, registres de population et classement alphabétique à partir de 1862, Limburgs Tijdschrift voor Genealogie, 1978, n° 2, p. 78-31](https://ltvg.fredbaltus.nl/ltvg-pdf/JRG-06-1978-2.pdf#page=11) | 0 |
@@ -6993,6 +6993,51 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SFT38 | [Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 38, baptême du 2 juillet, probablement en 1618, Petri Mang et Mariæ Maurerin, à gauche](https://matriken.tirol.gv.at/view/699289) | 0 |
 | SFT43 | [Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 43, baptême de Gertrudam, 7 mars 1626, à droite, famille Mang à Östen](https://matriken.tirol.gv.at/view/699297) | 0 |
 | SFT242 | [Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 242, juin 1657, à droite, sépulture de Petrus Mang, cordonnier à Östen](https://matriken.tirol.gv.at/view/700385) | 0 |
+| CRE46 | [Creutzwald • Jean-Marie Crouvoisier, naissance n° 162 du 4 septembre 1946, copie du registre communiquée le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Dieuze-1931-1941.md#jean-marie-à-creutzwald) | 2 |
+| SIR88 | [Insee • Sirene, liens de succession au 1ᵉʳ décembre 2026, ligne 6 954 058. Guillaume Pieper et Yvette Breyer, 26 octobre 1988](https://github.com/nclsppr/racines/blob/main/archives/Pieper-Merlebach-2026.md#au-11-rue-de-forbach-le-lendemain-de-la-mort-de-willy) | 2 |
+| SIR88D | [Insee • Liens de succession entre établissements, définition de la continuité économique, 29 janvier 2026, p. 2](https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20260129-104940/stocketablissementlienssuccession-311-description-fichier-29-01-2026.pdf#page=2) | 2 |
+| PPI82 | [Insee • Fichier des décès de 1982, ligne 204 874, Thierry Albert André Pieper, n° 227](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184439/deces-1982.txt) | 0 |
+| PPI83 | [Insee • Fichier des décès de 1983, ligne 245 705, Madeleine Catherine Babilon, n° 61](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184521/deces-1983.txt) | 0 |
+| PPI88 | [Insee • Fichier des décès de 1988, ligne 235 206, Friederic Guillaume Nicolas Pieper, n° 301](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184849/deces-1988.txt) | 1 |
+| PPI90 | [Insee • Fichier des décès de 1990, ligne 292 130, Pierre Auguste Pieper, n° 204](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185413/deces-1990.txt) | 0 |
+| PPI97 | [Insee • Fichier des décès de 1997, ligne 464 088, Pauline Marie Pieper, n° 296](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185942/deces-1997.txt) | 0 |
+| PPI99 | [Insee • Fichier des décès de 1999, ligne 8 106, Marie Marguerite Michel, décédée le 1ᵉʳ octobre 1998, n° 34](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190038/deces-1999.txt) | 0 |
+| PPI00 | [Insee • Fichier des décès de 2000, ligne 84 912, Adrien Victor Raymond Thomas, décédé le 30 décembre 1999, n° 363](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190504/deces-2000.txt) | 0 |
+| PPI06 | [Insee • Fichier des décès de 2006, ligne 79 640, Paula Jeanne Pieper, n° 61](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191027/deces-2006.txt) | 0 |
+| PPI16 | [Insee • Fichier des décès de 2016, ligne 376 288, Gérard Léon Pieper, n° 375](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192203/deces-2016.txt) | 1 |
+| PPI21A | [Insee • Fichier des décès de 2021, ligne 270 435, Albert Michel Auguste Pieper, n° 249](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20220112-114131/deces-2021.txt) | 0 |
+| PPI21J | [Insee • Fichier des décès de 2021, ligne 152 401, Jean-Marc Georges Auguste Pieper, n° 1](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20220112-114131/deces-2021.txt) | 0 |
+| PPI24 | [Insee • Fichier des décès de 2024, ligne 32 693, Monique Suzanne Houdart, n° 10](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20250210-094840/deces-2024.txt) | 0 |
+| PPI26 | [Insee • Fichier des décès de mai 2026, ligne 23 894, Micheline Catherine Madeleine Augustine Pieper, n° 87](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260608-122742/deces-2026-m05.txt) | 0 |
+| PPV26 | [Freyming-Merlebach • Bulletin municipal, Micheline Pieper, veuve Thomas, septembre 2026, p. 14](https://www.freyming-merlebach.fr/view_document.php?ebook=28#page=14) | 0 |
+| PPMOUS | [Sirene • Monique Suzanne Pieper née Houdart, établissement de Moussy fermé le 19 décembre 1998](https://recherche-entreprises.api.gouv.fr/search?q=38085226900014) | 0 |
+| PLU11 | [Saar-Zeitung • 14 janvier 1938, n° 11, décès de Ludwig Pieper annoncé par Johanna née Fuhrmann, vue 95](https://digital.sulb.uni-saarland.de/viewer/!image/1776444434_1938/95/-/) | 0 |
+| PLU12 | [Saar-Zeitung • 15 janvier 1938, n° 12, hommage du personnel à Ludwig Pieper, fondateur de la maison, vue 103](https://digital.sulb.uni-saarland.de/viewer/!image/1776444434_1938/103/-/) | 0 |
+| PLU13 | [Saar-Zeitung • 19 janvier 1938, remerciements de Johanna Pieper et de sa famille, vue 136](https://digital.sulb.uni-saarland.de/viewer/!image/1776444434_1938/136/-/) | 0 |
+| PLU14 | [Südwestdeutsche Wirtschaftszeitung • 15 septembre 1911, n° 37, p. 408, A 396, Ludwig Pieper, vue 413](https://digital.sulb.uni-saarland.de/viewer/!image/1924821567_1911/413/-/) | 0 |
+| PLU15 | [Saarwirtschaftszeitung • 17 avril 1920, n° 16, p. 228, A 396, Franz, Jakob et Ludwig Pieper le jeune, vue 238](https://digital.sulb.uni-saarland.de/viewer/!image/1913860582_1920/238/-/) | 0 |
+| PLU16 | [Saarpfälzische Wirtschaftszeitung • 30 septembre 1938, n° 39, p. 706, Jakob Pieper et le grand magasin Ludwig Pieper, vue 729](https://digital.sulb.uni-saarland.de/viewer/!image/1919524088_1938/729/-/) | 0 |
+| RHB1 | [BLHA • Rheinsberg, 5KB 719, vue 14, 1804 n° 12, veuve Pieper de Berkholzofen, p. 2](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=4qLIiracc1#page=2) | 1 |
+| RHB2 | [BLHA • Rheinsberg, 5KB 719, vue 17, 1806 n° 17, Caroline Christine Friederique, fille de la veuve Pieper de Köpernitz, p. 2](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=pWq83t2uwg#page=2) | 1 |
+| RHB3 | [BLHA • Rheinsberg, 5KB 719, vue 22, 1808 n° 9, Redlich, journalier, p. 2](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=A6EzziCEjA#page=2) | 1 |
+| RHB4 | [BLHA • Rheinsberg, 5KB 719, vue 23, 1808 n° 24, veuve Redlich née Pieper, p. 2](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=fpsE1uknhe#page=2) | 1 |
+| RHB5 | [BLHA • Rheinsberg, 5KB 720, vue 36, 1826 n° 29, Juliane née Pieper, p. 2](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=hCAAg7fKFv#page=2) | 1 |
+| RHB6 | [BLHA • Rheinsberg, 5KB 719, vue 9, mariage n° 6, 23 avril 1810, Charl. Pieper et Carl Fr. Köppen, p. 2](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=xEFZ8wnTFk#page=2) | 1 |
+| LENB1 | [BLHA • 5KB, doubles des registres paroissiaux, loi de 1794 et lacunes de Westprignitz](https://blha-recherche.brandenburg.de/de/#/details?selectedId=47961) | 1 |
+| LENB2 | [BLHA • 8 Lenzen 4286, comptes de 1792–1793, inventaire](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1166942) | 1 |
+| LENB3 | [BLHA • 8 Lenzen 4287, comptes de 1793–1794, inventaire](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1166943) | 1 |
+| SLP19 | [Stadtarchiv Saarlouis • XIII/13, patentes de 1819 et 1820, inventaire](https://www.saarlouis.de/media/b3sd4ihf/13_findbuch-abt-xiii-steuerlisten-1807-1820-milit%C3%A4rdienstpflichtige-1855-feldfrevel-etc.pdf#page=1) | 1 |
+| SLP20 | [ZDB • Intelligenz-Blatt des Kreises Saarlouis, 1816–1837, collections](https://zdb-katalog.de/title.xhtml?idn=016433777) | 1 |
+| SLINV6 | [Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 6, XXIX/9, renvoi XII/361, listes de 1846](https://www.saarlouis.de/media/xwpjea34/findbuch-saarlouis-1815-1941.pdf#page=6) | 1 |
+| SLINV29 | [Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 29, CLXX/3, population et fiscalité, 1846–1857](https://www.saarlouis.de/media/xwpjea34/findbuch-saarlouis-1815-1941.pdf#page=29) | 1 |
+| SLINV30 | [Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 30, CLXX/4, renvoi XII/356, 1871–1885](https://www.saarlouis.de/media/xwpjea34/findbuch-saarlouis-1815-1941.pdf#page=30) | 1 |
+| SLINV31 | [Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 31, CLXXVII/3, annexes aux mariages de 1922–1923](https://www.saarlouis.de/media/xwpjea34/findbuch-saarlouis-1815-1941.pdf#page=31) | 1 |
+| PADR1 | [SULB • Annuaire de 1905, état au 1ᵉʳ décembre 1904, vue 5](https://digital.sulb.uni-saarland.de/viewer/!image/1877460729_1905/5/-/) | 1 |
+| PADR2 | [SULB • Annuaire de 1905, Sarrelouis, col. 163, Pieper L., ferblantier et la veuve Maria Pieper, vue 114](https://digital.sulb.uni-saarland.de/viewer/!image/1877460729_1905/114/-/) | 0 |
+| PADR3 | [SULB • Annuaire de 1905, Sarrelouis, col. 165–166, Pieper P., serrurier et la veuve Maria Pieper, vue 115](https://digital.sulb.uni-saarland.de/viewer/!image/1877460729_1905/115/-/) | 0 |
+| PADR4 | [SULB • Annuaire de 1905, Merlenbach, col. 69, le ferblantier Pieber J., identité à vérifier, vue 67](https://digital.sulb.uni-saarland.de/viewer/!image/1877460729_1905/67/-/) | 1 |
+| PADR5 | [SULB • Annuaire de 1911, Sarrelouis, p. 28, Peter Pieper, serrurier, vue 37](https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/37/-/) | 0 |
+| CRE02 | [Insee • Fichier des décès de 2002, ligne 258 633, Jean Marie Crouvoisier, Freyming-Merlebach, n° 146](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190702/deces-2002.txt) | 0 |
 
 ## Pistes annexes
 

@@ -1,6 +1,6 @@
 # Les Pieper entre la Sarre et le Brandebourg
 
-Recherche du 25 décembre 2026 · [Ouvrir le dossier dans Racines](https://racines.pieper.fr/#joachimpieper)
+Recherche du 25 décembre, complétée le 28 décembre 2026 · [Ouvrir le dossier dans Racines](https://racines.pieper.fr/#joachimpieper)
 
 **Le point à établir est l’identité des parents de Joachim Pieper.** Trois arbres nomment Christian Pieper et Elisabeth Köhn. Aucun des documents familiaux lus à ce jour ne permet de leur attribuer des parents à leur tour. La branche directe s’arrête donc aux fiches 64 et 65. L’export GEDCOM signale la filiation de Joachim comme incertaine.
 
@@ -22,6 +22,41 @@ Les sept fiches donnent le 19 juillet 1820 pour le mariage avec Suzanne Michel e
 | 6 juin 1793 | [nadine35135][PLJ4], [lionelp78][PLJ5], [antongeorgrossi][PLJ6] | Lionelp78 cite nadine35135. Antongeorgrossi cite un index d’arbres Geneanet via Ancestry. Ces fiches ne constituent donc pas trois témoignages directs. |
 
 Pour Suzanne Michel, dite Nanette, [Pillet][PLM2] et [nadine35135][PLM5] donnent le 3 janvier 1872. [Thomas][PLM1], [laureu][PLM3] et [sichel57][PLM4] donnent le 3 février. Les champs de date restent limités à 1793 pour la naissance de Joachim et 1872 pour la mort de Suzanne.
+
+## Les doubles du Brandebourg, vérification du 28 décembre 2026
+
+### Joachim Pieper et les limites des doubles de Lenzen
+
+Le [Brandenburgisches Landeshauptarchiv (BLHA), fonds 5KB](https://blha-recherche.brandenburg.de/de/#/details?selectedId=47961), explique que la loi prussienne de 1794 a prescrit le dépôt annuel de copies des registres paroissiaux auprès des tribunaux. Les lacunes sont particulièrement importantes en Westprignitz. Les recherches sous Lenzen, Lentzen, Lensen et Gandow n’ont pas permis de localiser dans ce fonds un double de Sainte-Catherine pour 1793. Le [volume 5KB 1080](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1514234) concerne Wittenberge et ses annexes. La notice fixe le début de ce registre à l’Avent 1793.
+
+**Les deux dates proposées pour Joachim restent à départager.** Ni janvier ni juin 1793 n’ont pu être vérifiés dans les registres de Lenzen même. Le contrôle prioritaire porte toujours sur 24138 et 24139/1. Pour rechercher ensuite un éventuel domicile de Christian, les [archives municipales de Lenzen](https://blha-recherche.brandenburg.de/de/#/details?selectedId=97947) conservent les comptes de [1792–1793, 8 Lenzen 4286](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1166942), leurs [pièces justificatives, 1904](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1166995) et les [comptes de 1793–1794, 4287](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1166943). Une autre série comprend les [justificatifs de la caisse de ville de 1793–1794, 1925](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1167085). Aucune de ces notices ne nomme Christian ni ne garantit une liste d’habitants.
+
+### Six actes lus dans les doubles de Rheinsberg
+
+Les deux volumes du BLHA permettent de contrôler les trois relevés de la base GEDBAS 68365. En parcourant aussi les années voisines, on trouve deux jeunes femmes de Köpernitz et un journalier de Rheinsberg. Les liens de chaque ligne ouvrent le PDF officiel de la vue. La première page donne la cote et la seconde reproduit le registre.
+
+| Double et vue | Événement | Ce que dit le registre |
+|---|---|---|
+| [5KB 719, vue 14 sur 247](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=4qLIiracc1#page=2) | 1804, n° 12, décès le 25 mars, sépulture le 27 mars | « Wittwe Piepern von Berkholz=Ofen », veuve de 86 ans, sans prénom. Le nom de naissance n’est pas indiqué. [Relevé GEDBAS](https://gedbas.genealogy.net/person/show/1463761316). |
+| [5KB 719, vue 17](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=pWq83t2uwg#page=2) | 1806, n° 17, décès le 25 juin, sépulture le 27 juin à Cöpernitz | « Caroline Christine Friederique », 19 ans, « Tochter der Wittwe Piepern zu Cöpernitz ». La colonne des proches survivants indique « ihre Mutter », sa mère. |
+| [5KB 719, vue 22](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=A6EzziCEjA#page=2) | 1808, n° 9, décès le 26 février, sépulture le 27 février à Rheinsberg | Redlich, journalier de 51 ans, sans prénom. Il laisse sa femme et quatre filles mineures. La série de 1808 commence dans la partie basse de la vue sous la fin de 1807. |
+| [5KB 719, vue 23](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=fpsE1uknhe#page=2) | 1808, n° 24, décès le 15 mai, sépulture le 17 mai à Rheinsberg | « geb. Pieper […] Wittwe […] Redlich », née Pieper, veuve Redlich, 55 ans, sans prénom. Elle laisse « 4 min. Töchter », quatre filles mineures. Les [deux](https://gedbas.genealogy.net/person/show/1463761323) [fiches GEDBAS](https://gedbas.genealogy.net/person/show/1463761322) du couple renvoient à ce même décès. |
+| [5KB 719, vue 9](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=xEFZ8wnTFk#page=2) | 1810, mariage n° 6, le 23 avril à Rheinsberg | « Charl. Pieper », 22 ans, fille du défunt journalier Pieper à Cöpernitz, épouse « Carl Fr. Köppen », 32 ans, fabricant de faïence. Le prénom du père de la mariée manque. |
+| [5KB 720, vue 36 sur 209](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=hCAAg7fKFv#page=2) | 1826, n° 29, décès le 10 mai à 3 h du matin, sépulture le 13 mai à Rheinsberg | « Juliane geb. Pieper », veuve, 73 ans et probablement 4 mois, laisse « 2 maj. Söhne », deux fils majeurs. La lecture des noms qui suivent la mention de veuvage reste incertaine. [Relevé GEDBAS](https://gedbas.genealogy.net/person/show/1463761700). |
+
+**Deux veuves distinctes.** La mère de Caroline vit encore en juin 1806. Elle ne peut donc pas être la veuve de Berkholzofen morte en 1804. Les deux localités, Berkholzofen et Köpernitz, relèvent du même [double de Rheinsberg, 1804–1824](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1513691). La forme *Piepern* s’applique ici à une veuve. La mention *geb. Pieper* des deux autres femmes établit en revanche leur nom de naissance.
+
+**Deux jeunes femmes à Köpernitz.** Caroline et la mariée de 1810 ont le même nom dans le même village. Leurs âges orientent vers les baptêmes de 1786 à 1788, à rechercher dans les registres de Rheinsberg 18831 puis 18829. Sans les noms des deux parents, rien ne permet d’affirmer qu’elles étaient sœurs.
+
+**Un couple probable à Rheinsberg.** À moins de trois mois d’intervalle, le journalier Redlich et la veuve Redlich née Pieper laissent chacun quatre filles mineures. Le lieu, l’ordre des décès et la composition du foyer rendent probable l’identification du mari. Les prénoms des parents et ceux des filles manquent. Un baptême ou une tutelle des quatre orphelines permettrait de contrôler le rapprochement. Le [double de 1825–1834](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1513692) décrit encore un autre foyer, celui de Juliane. **Ces actes ne relient aucune de ces personnes à Joachim, Christian Pieper ou Elisabeth Köhn.**
+
+### Trois homonymes à distinguer dans les inventaires
+
+- Le [testament du maître cordonnier Joachim Heinrich Pieper de Wittstock](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1141863), BLHA 5D Wittstock 525, est classé sous 1788–1792. Il précède les dates proposées pour la naissance de Joachim. Pour envisager un lien avec Christian, il faudrait y lire les noms des héritiers et leurs lieux de résidence.
+- Un [procès de Johann Friedrich Pieper](https://blha-recherche.brandenburg.de/de/#/details?selectedId=2244287), BLHA 2 Kurmärkische Kammer Kms 381, 1808–1810, concerne une fracture du bras. La notice appelle le plaignant *Bursche*, sans donner son âge. Sellenwalde près de Rheinsberg qualifie le lieu d’exercice du garde forestier Rademacher, son adversaire. Rien n’identifie le jeune homme à Joachim.
+- Un [dossier hypothécaire de 1832–1834](https://blha-recherche.brandenburg.de/de/#/details?selectedId=823190), BLHA 5B Altruppin 12, nomme Christian Pieper, petit exploitant à Nietwerder. Aucun conjoint ni lien avec Lenzen n’y est signalé dans la notice.
+
+Les trois dossiers et les comptes de Lenzen ne sont connus ici que par leurs descriptions archivistiques. Aucun nouveau lien de parenté n’est retenu dans la branche directe.
 
 ## Les documents qui permettraient de remonter au-delà de Christian
 
@@ -56,6 +91,8 @@ Pour 1793, commencer au **6 janvier** et au **6 juin** et regarder les semaines 
 Le meilleur indice pour la génération suivante serait un mariage qui nomme le père de Christian. Si un homonyme apparaît, conserver deux relevés distincts jusqu’à ce qu’un domicile, un conjoint ou un témoin permette de les départager.
 
 ### À Sarrelouis et à Metz
+
+Voir les [patentes de 1819 et 1820 et les listes de population de 1846](Pieper-Sarrelouis-1938.md#quels-documents-consulter-pour-joachim-et-ses-parents-). Les annexes de mariage répertoriées sous CLXXVII/3 concernent 1922 et 1923.
 
 Le [catalogue de Metz, p. 54][CGPM54], cote **F1**, répertorie les volumes de Hans Peter Klauck sur Sarrelouis. Le [volume 45, M–Z][PLS2] couvre 1816–1850, le [volume 50, I–R][PLS3] couvre 1851–1902. Les deux tranches alphabétiques incluent Michel et Pieper. Ces notices ne garantissent pas la disponibilité immédiate des livres.
 

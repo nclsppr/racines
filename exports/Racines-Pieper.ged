@@ -94,6 +94,7 @@
 1 SOUR @SJ1@
 1 SOUR @SENT2@
 1 SOUR @SENT7@
+1 SOUR @SPPI16@
 0 @I3@ INDI
 1 RESN privacy
 1 NAME Chantal Michèle Elisabeth Rose /LEYDINGER/
@@ -182,6 +183,7 @@
 2 SOUR @SENT2@
 2 SOUR @SENT7@
 2 SOUR @SPPM29@
+2 SOUR @SSIR88@
 2 NOTE Métier indiqué par André Thomas. Sirene enregistre une entreprise de couverture et plomberie au nom de Guillaume Pieper.
 1 FAMC @F4@
 1 FAMS @F2@
@@ -191,7 +193,8 @@
 2 CONC s Gérard en 1979, le livret porte « Frédéric, Guillaume, Nicolas ». En octobre 2024, une messe est annoncée à la Nativité pour les noces d’or de sa fille Marie-Claire et de Charles Mager. À dix-sept ans, Willy remporte le bron
 2 CONC ze parmi les apprentis ferblantiers à l’exposition artisanale de Merlebach. Le rectificatif du 15 septembre 1931 précise que les lauréats reçoivent uniquement un diplôme portant la mention du métal. Il annonce la réouverture d
 2 CONC e son atelier en avril 1937, à son retour du service militaire. Le 1ᵉʳ janvier 1938, ses vœux paraissent dans les éditions française et allemande. En février 1939, Le Messin le cite parmi les assesseurs élus de l’Union des art
-2 CONC isans. Du 19 au 21 juillet 1949, il cherche deux apprentis à son tour. Du 5 au 7 juillet 1951, il recrute des couvreurs-plombiers au 11, rue de Forbach. Une annonce de septembre 1955 situe le magasin en face de la place du Marché.
+2 CONC isans. Du 19 au 21 juillet 1949, il cherche deux apprentis à son tour. Du 5 au 7 juillet 1951, il recrute des couvreurs-plombiers au 11, rue de Forbach. Une annonce de septembre 1955 situe le magasin en face de la place du Marché. Le 2
+2 CONC 6 octobre 1988, Sirene enregistre la succession de son établissement par celui d’Yvette Breyer avec continuité économique.
 1 SOUR @SPPM1@
 1 SOUR @SPPM18@
 1 SOUR @SPPM19@
@@ -246,6 +249,9 @@
 1 SOUR @SENT5@
 1 SOUR @SENT6@
 1 SOUR @SPP13@
+1 SOUR @SPPI88@
+1 SOUR @SSIR88@
+1 SOUR @SSIR88D@
 0 @I5@ INDI
 1 NAME Marguerite Yvette /BREYER/
 2 GIVN Marguerite Yvette
@@ -274,20 +280,24 @@
 2 PLAC Freyming-Merlebach
 2 SOUR @SENT1@
 2 SOUR @SENT6@
-2 NOTE Période d’inscription de l’entreprise. Les tâches exercées personnellement ne sont pas précisées.
+2 SOUR @SSIR88@
+2 SOUR @SSIR88D@
+2 NOTE Sirene enregistre une succession avec continuité économique le 26 octobre 1988. Les tâches exercées personnellement ne sont pas précisées.
 1 EVEN
 2 TYPE Communion solennelle
 2 DATE 9 JUN 1941
 2 PLAC Merlebach
 2 SOUR @SD2@
 2 SOUR @SBR9@
+2 SOUR @SECO2@
 1 FAMC @F5@
 1 FAMS @F2@
 1 NOTE À Merlebach, la table du 30 janvier 1928 porte « Marguerite Ivette », n° 24. Dans le livret de famille de Gérard et Chantal, on lit « Marguerite, Yvette BREYER ». La légende de la photo de classe de Sainte-Barbe nomme Yvette et M
 2 CONC icheline Pieper parmi les 52 élèves visibles. À treize ans, Yvette fait sa communion avec Micheline. Onze ans plus tard, elle épouse l’oncle de Micheline, Willy. Ils auront quatre enfants. Le 26 octobre 1988, au lendemain du décè
 2 CONC s de Willy, une entreprise de couverture est enregistrée à son nom, rue de Forbach. Elle ferme le 31 mars 1993. Aucun document ne montre qu’Yvette exerçait elle-même ce métier. Nicolas raconte que sa fille Marie-Jeanne dirigeait l
 2 CONC a maison. Yvette meurt à Forbach le 16 octobre 1997 à 23 h 15, à 69 ans. Le décès n° 379 la dit commerçante retraitée, veuve de Frédéric Guillaume Nicolas Pieper et fille de Guillaume Breyer et de Marie Kupper. À Creutzwald, l
-2 CONC e décès de sa sœur Juliette donne les mêmes parents.
+2 CONC e décès de sa sœur Juliette donne les mêmes parents. Le fichier des liens de succession de Sirene la désigne expressément comme successeur de l’établissement de Willy, avec continuité économique. Ses tâches quotidiennes reste
+2 CONC nt à documenter.
 1 SOUR @SCIV28Y@
 1 SOUR @SCIV28J@
 1 SOUR @SJBV2@
@@ -363,6 +373,8 @@
 1 SOUR @SECO1@
 1 SOUR @SECO2@
 1 SOUR @SMAG3@
+1 SOUR @SSIR88@
+1 SOUR @SSIR88D@
 0 @I6@ INDI
 1 NAME Lucien Armand /LEYDINGER/
 2 GIVN Lucien Armand
@@ -552,7 +564,7 @@
 1 FAMC @F8@
 1 FAMS @F4@
 1 NOTE Plombier. Selon le tableau familial, en France depuis 1884, installé à Merlebach le 3 juin 1903. Son mariage de 1901 et sa naissance à Sarrelouis sont à rechercher. L’arbre de sichel57 lui donne un frère, Ludwig, commerçant à Sa
-2 CONC rrelouis. Les actes de naissance des deux hommes restent à comparer.
+2 CONC rrelouis. Les actes de naissance des deux hommes restent à comparer. Au 1ᵉʳ décembre 1904, l’annuaire inscrit à Merlenbach un ferblantier « Pieber J. ». Le b et l’initiale J. empêchent de l’identifier à Auguste.
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
 1 SOUR @SPWR4@
@@ -582,6 +594,8 @@
 1 SOUR @SENT6@
 1 SOUR @SENT7@
 1 SOUR @SPP13@
+1 SOUR @SPADR1@
+1 SOUR @SPADR4@
 0 @I9@ INDI
 1 NAME Marguerite /MULLER/
 2 GIVN Marguerite
@@ -1146,6 +1160,13 @@
 2 PLAC Dieuze
 2 SOUR @SDIE41@
 2 NOTE L’acte est rédigé en allemand à Duss, nom de Dieuze. Le père y figure sous les prénoms Josef Johann Baptist.
+1 OCCU Garde
+2 DATE 4 SEP 1946
+2 SOUR @SCRE46@
+1 RESI
+2 DATE 4 SEP 1946
+2 PLAC L’Hôpital
+2 SOUR @SCRE46@
 1 FAMC @F14@
 1 FAMS @F7@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
@@ -1155,7 +1176,7 @@
 2 CONC e prussienne le nomme en toutes lettres sous la 1ʳᵉ compagnie de mitrailleuses de ce régiment. La fiche de la Croix-Rouge reprend la liste française. La famille se souvient de lui comme gendarme à cheval à Dieuze. Le 5 mars 1931
 2 CONC , Joseph déclare la naissance de sa fille Marie-Thérèse Élisabeth. Après son nom, l’officier d’état civil écrit « garde républicain, peloton 91 ». En novembre 1933, il déclare la naissance de François Laurent dans le mêm
 2 CONC e quartier Boussat. Le Messin félicite le garde Crouvoisier quelques jours après. En juillet 1941, sous le nom de Josef Johann Baptist, il déclare la naissance de Roland Alfred. Le registre de Duss le dit gendarme. Le détail de ses a
-2 CONC ffectations pendant la guerre reste inconnu.
+2 CONC ffectations pendant la guerre reste inconnu. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y est dit garde.
 1 SOUR @SDIE31@
 1 SOUR @SDIE33@
 1 SOUR @SDIE41@
@@ -1198,6 +1219,7 @@
 1 SOUR @SGRM7@
 1 SOUR @SGRM10@
 1 SOUR @SGRM11@
+1 SOUR @SCRE46@
 0 @I15@ INDI
 1 NAME Élise /HUBSCH/
 2 GIVN Élise
@@ -1211,13 +1233,18 @@
 2 DATE 5 JUN 1995
 2 PLAC Freyming-Merlebach
 2 SOUR @SL6@
+1 RESI
+2 DATE 4 SEP 1946
+2 PLAC L’Hôpital
+2 SOUR @SCRE46@
 1 FAMC @F15@
 1 FAMS @F7@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Inscrite Elisabeth Hübsch à Riedseltz et Élise Hubsch dans l’index des décès (n° 190). Née à deux heures du matin au domicile familial, elle est déclarée le lendemain par son père Lorenz, cultivateur, époux de Margaretha St
 2 CONC übel. La mention de son mariage porte une date incohérente. Celle de Joseph donne le 22 mai 1923. Le même jour est inscrit dans la table de Riedseltz à la lettre C, acte n° 6. Le registre de Duss de juillet 1941 donne la même dat
 2 CONC e et le même lieu pour le mariage des parents de Roland Alfred. Les naissances de Marie-Thérèse Élisabeth en 1931 et de François Laurent en 1933 à Dieuze la nomment également auprès de Joseph. L’index national de 1973 ne perme
-2 CONC t pas de confirmer le décès attribué à sa sœur présumée Anne Marie le 21 janvier à Haguenau.
+2 CONC t pas de confirmer le décès attribué à sa sœur présumée Anne Marie le 21 janvier à Haguenau. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y es
+2 CONC t dit garde.
 1 SOUR @SDIE31@
 1 SOUR @SDIE33@
 1 SOUR @SDIE41@
@@ -1248,6 +1275,7 @@
 1 SOUR @SCH24@
 1 SOUR @SRZH25@
 1 SOUR @SRZH73@
+1 SOUR @SCRE46@
 0 @I16@ INDI
 1 NAME Guillaume /PIEPER/
 2 GIVN Guillaume
@@ -2204,7 +2232,8 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Sept fiches donnent le mariage avec Suzanne Michel le 19 juillet 1820 et le décès le 6 octobre 1873. Pour la naissance, quatre indiquent le 6 janvier 1793 et trois le 6 juin. Certaines se recopient. Lenzen sur l’Elbe est proposé, Pi
 2 CONC llet mentionne aussi « Lensen ». Trois fiches nomment Christian Pieper et Elisabeth Köhn comme parents. Comparer les pièces du mariage aux baptêmes de Lenzen sous les cotes 24139/1 et 24138. Les visionneuses des deux registres de 17
-2 CONC 93 demandent un pass. Les feuillets restent à lire.
+2 CONC 93 demandent un pass. Les feuillets restent à lire. Les patentes de Sarrelouis de 1819 et 1820 pourraient documenter son arrivée. Les annexes de mariage décrites sous CLXXVII/3 concernent 1922–1923. La conservation de celles de 182
+2 CONC 0 reste à confirmer.
 1 SOUR @SP1@
 1 SOUR @SP2@
 1 SOUR @SP7@
@@ -2230,6 +2259,13 @@
 1 SOUR @SPAV3@
 1 SOUR @SPKKB0@
 1 SOUR @SPKTR3@
+1 SOUR @SLENB1@
+1 SOUR @SSLP19@
+1 SOUR @SSLP20@
+1 SOUR @SSLINV6@
+1 SOUR @SSLINV29@
+1 SOUR @SSLINV30@
+1 SOUR @SSLINV31@
 0 @I33@ INDI
 1 NAME Suzanne /MICHEL/
 2 GIVN Suzanne
@@ -3267,7 +3303,8 @@
 1 FAMS @F32@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Père présumé de Joachim. Pillet, laureu et sichel57 le disent cordonnier et originaire de Lenzen. Aucun de ces arbres ne nomme ses parents. Vérifier son nom, son domicile et son métier au mariage de Joachim en 1820, puis chercher s
-2 CONC a propre union avec Elisabeth Köhn dans les mariages de Lenzen et de Rheinsberg. Pour les sépultures de la ville de Lenzen, passer du volume 24150 au 24151 en 1837.
+2 CONC a propre union avec Elisabeth Köhn dans les mariages de Lenzen et de Rheinsberg. Pour les sépultures de la ville de Lenzen, passer du volume 24150 au 24151 en 1837. Les comptes de Lenzen de 1792 à 1794 sont inventoriés sous 8 Lenze
+2 CONC n 4286 et 4287. La présence de Christian reste à vérifier.
 1 SOUR @SP2@
 1 SOUR @SP7@
 1 SOUR @SP11@
@@ -3290,6 +3327,8 @@
 1 SOUR @SPAV7@
 1 SOUR @SPAV8@
 1 SOUR @SPLZ4@
+1 SOUR @SLENB2@
+1 SOUR @SLENB3@
 0 @I65@ INDI
 1 NAME Elisabeth /KÖHN/
 2 GIVN Elisabeth
@@ -3298,7 +3337,8 @@
 1 FAMS @F32@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mère présumée de Joachim. Deux arbres proposent Rheinsberg sans dater sa naissance. Les originaux des registres 18829 et 18831 ont disparu. Les films de Leipzig couvrent les mariages de 1768 à 1795. Y chercher le couple Pieper et Kö
-2 CONC hn avant de retenir un baptême au nom de Köhn, Koehn ou Kohn. Aucun acte familial de Rheinsberg vérifié. Pour 1796, la notice de Rheinsberg 18839 et celle du film AS 1168 à Leipzig se contredisent.
+2 CONC hn avant de retenir un baptême au nom de Köhn, Koehn ou Kohn. Six actes de Rheinsberg ont été lus dans les doubles de 1804 à 1826. Aucun ne mentionne le couple recherché. Pour 1796, la notice de Rheinsberg 18839 et celle du film A
+2 CONC S 1168 à Leipzig se contredisent.
 1 SOUR @SP2@
 1 SOUR @SP7@
 1 SOUR @SP11@
@@ -3318,6 +3358,12 @@
 1 SOUR @SLPG1168@
 1 SOUR @SLPG06702@
 1 SOUR @SLPG06723@
+1 SOUR @SRHB1@
+1 SOUR @SRHB2@
+1 SOUR @SRHB3@
+1 SOUR @SRHB4@
+1 SOUR @SRHB5@
+1 SOUR @SRHB6@
 0 @I66@ INDI
 1 NAME Antoine /MICHEL/
 2 GIVN Antoine
@@ -33186,22 +33232,30 @@
 1 BIRT
 2 DATE 4 SEP 1946
 2 PLAC Creutzwald
+2 SOUR @SCRE46@
 2 SOUR @SCF3@
-2 SOUR @SCF4@
-2 SOUR @SL3@
-2 SOUR @SL4@
-2 SOUR @SL5@
+2 SOUR @SCRE02@
 1 DEAT
 2 DATE 15 MAY 2002
 2 PLAC Freyming-Merlebach
-2 SOUR @SCF3@
 2 SOUR @SCF4@
-2 SOUR @SL3@
-2 SOUR @SL4@
-2 SOUR @SL5@
+2 SOUR @SCRE46@
+2 SOUR @SCRE02@
+1 EVEN
+2 DATE 4 SEP 1946
+2 PLAC Creutzwald
+2 SOUR @SCRE46@
+2 TYPE Déclaration de naissance
+2 NOTE Naissance à 4 h 50. Déclaration à 11 h par la sage-femme qui a assisté à l’accouchement.
+1 EVEN
+2 DATE 22 SEP 1979
+2 PLAC Porcelette
+2 SOUR @SCRE46@
+2 TYPE Mariage mentionné en marge de la naissance
 1 FAMC @F7@
-2 STAT challenged
-1 NOTE Naissance n° 162 à Creutzwald, décès n° 146 à Freyming-Merlebach.
+1 NOTE Naissance n° 162 à Creutzwald à 4 h 50. La sage-femme nomme Joseph Jean Baptiste Crouvoisier, garde, et Élise Hubsch, domiciliés à L’Hôpital. La mention marginale concorde avec le décès n° 146 à Freyming-Merlebach.
+1 SOUR @SCRE46@
+1 SOUR @SCRE02@
 1 SOUR @SCF3@
 1 SOUR @SCF4@
 1 SOUR @SL3@
@@ -61146,14 +61200,22 @@
 2 DATE 12 JAN 1938
 2 PLAC Saarlouis, Sarre, Allemagne
 2 SOUR @SPMH46@
+2 SOUR @SPLU11@
+2 SOUR @SPLU12@
+2 SOUR @SPLU13@
+2 NOTE L’avis familial est daté du 12 janvier. L’acte de décès reste à lire pour contrôler le jour et le lieu exacts.
 1 OCCU Commerçant
 2 SOUR @SPMH46@
 2 SOUR @SPMH48@
+2 SOUR @SPLU3@
+2 SOUR @SPLU12@
+2 SOUR @SPLU14@
 1 FAMC @F8@
 2 STAT challenged
 1 FAMS @F902108@
 1 NOTE La maison Pieper situe en 1885 la fondation du commerce par Ludwig et son épouse Johanna. Le tribunal de Sarrelouis inscrit la maison Ludwig Pieper sous le n° A 396 le 21 août 1911 et nomme son propriétaire Ludwig, commerçant. L’a
-2 CONC nnuaire de 1911 donne un Louis Pieper au 2 Schlächterstraße et celui de 1927 un Ludwig Pieper au 4 General-Wildstraße. Identité à vérifier, de même que la fraternité avec Auguste proposée par sichel57.
+2 CONC nnuaire de 1911 donne un Louis Pieper au 2 Schlächterstraße et celui de 1927 un Ludwig Pieper au 4 General-Wildstraße. En janvier 1938, Johanna Pieper née Fuhrmann annonce la mort de son mari à la suite d’un accident. Le cortèg
+2 CONC e est annoncé au départ du 4 General-Wildstraße. Le personnel du magasin rend hommage à son fondateur. La fraternité avec Auguste proposée par sichel57 reste à établir.
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
 1 SOUR @SPMH48@
@@ -61164,6 +61226,16 @@
 1 SOUR @SPLU8@
 1 SOUR @SPLU9@
 1 SOUR @SPLU10@
+1 SOUR @SPLU11@
+1 SOUR @SPLU12@
+1 SOUR @SPLU13@
+1 SOUR @SPLU14@
+1 SOUR @SPLU15@
+1 SOUR @SPLU16@
+1 SOUR @SPADR1@
+1 SOUR @SPADR2@
+1 SOUR @SPADR3@
+1 SOUR @SPADR5@
 0 @I902122@ INDI
 1 NAME Johanna /FUHRMANN/
 2 GIVN Johanna
@@ -61171,16 +61243,27 @@
 1 SEX F
 1 BIRT
 2 DATE 1861
-2 SOUR @SPMH46@
 2 SOUR @SPMH47@
-2 SOUR @SPLU9@
-2 SOUR @SPLU10@
+1 EVEN
+2 DATE 12 JAN 1938
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SPLU11@
+2 TYPE Annonce familiale
+2 NOTE Avis daté du 12 janvier, publié le 14. Johanna Pieper née Fuhrmann annonce la mort de son mari Ludwig.
+1 EVEN
+2 DATE 18 JAN 1938
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SPLU13@
+2 TYPE Remerciements
+2 NOTE Remerciements de Johanna et de sa famille publiés le 19 janvier.
 1 FAMS @F902108@
-1 NOTE L’arbre de sichel57 la donne pour épouse de Ludwig en 1882. Les deux chroniques nomment Johanna sans préciser son nom de naissance. Le mariage reste à retrouver.
+1 NOTE L’arbre de sichel57 la donne pour épouse de Ludwig en 1882. Elle signe l’avis de décès de Ludwig publié le 14 janvier 1938 sous le nom de Johanna Pieper née Fuhrmann. La date du mariage reste à vérifier.
 1 SOUR @SPMH46@
 1 SOUR @SPMH47@
 1 SOUR @SPLU9@
 1 SOUR @SPLU10@
+1 SOUR @SPLU11@
+1 SOUR @SPLU13@
 0 @I902123@ INDI
 1 NAME Anne Élisabeth /MATHIEU/
 2 GIVN Anne Élisabeth
@@ -62973,16 +63056,19 @@
 2 DATE 29 APR 1924
 2 PLAC Rosselange
 2 SOUR @SROS32@
+2 SOUR @SPPI99@
 1 DEAT
-2 DATE 1 OCT 1988
+2 DATE 1 OCT 1998
 2 PLAC Schweighouse-sur-Moder
-2 SOUR @SROS32@
+2 SOUR @SPPI99@
 1 FAMC @F968112@
 2 STAT challenged
-1 NOTE Filiation et dates proposées par Philippe Pillet. Le fichier Insee de 1988, lacunaire pour la commune, ne permet pas de confirmer le décès.
+1 NOTE Le fichier Insee de 1999, ligne 8 106, donne le 1ᵉʳ octobre 1998, acte n° 34. Les deux prénoms, la date et la commune de naissance concordent. Le relevé familial donnait 1988. Les parents proposés par Philippe Pillet restent à v
+2 CONC érifier.
 1 SOUR @SROS32@
 1 SOUR @SROS15@
 1 SOUR @SROS19@
+1 SOUR @SPPI99@
 0 @I968201@ INDI
 1 NAME Pierre Marie /GOUSSIER/
 2 GIVN Pierre Marie
@@ -82355,6 +82441,7 @@
 2 SOUR @SPP8@
 2 SOUR @SPP2@
 2 SOUR @SPPM16@
+2 SOUR @SPPI90@
 1 DEAT
 2 DATE 7 JUL 1990
 2 PLAC Freyming-Merlebach
@@ -82363,14 +82450,16 @@
 2 SOUR @SPP8@
 2 SOUR @SPP2@
 2 SOUR @SPPM16@
+2 SOUR @SPPI90@
 1 FAMC @F4@
 1 FAMS @F901020@
-1 NOTE Dit Auguste. Le relevé du décès indique l’Allemagne, le tableau familial précise Sarrelouis.
+1 NOTE Dit Auguste. Le fichier Insee porte SAARLOUIS en toutes lettres. Décès n° 204.
 1 SOUR @SC@
 1 SOUR @SD@
 1 SOUR @SPP8@
 1 SOUR @SPP2@
 1 SOUR @SPPM16@
+1 SOUR @SPPI90@
 0 @I901003@ INDI
 1 NAME Frédéric /PIEPER/
 2 GIVN Frédéric
@@ -82401,17 +82490,20 @@
 2 SOUR @SC@
 2 SOUR @SD@
 2 SOUR @SPP8@
+2 SOUR @SPPI97@
 1 DEAT
 2 DATE 5 OCT 1997
 2 PLAC Freyming-Merlebach
 2 SOUR @SC@
 2 SOUR @SD@
 2 SOUR @SPP8@
+2 SOUR @SPPI97@
 1 FAMC @F4@
 1 NOTE Dite Paula, épouse de Jacob Kreuz. Le relevé du décès donne une naissance le 9, les tableaux familiaux le 7.
 1 SOUR @SC@
 1 SOUR @SD@
 1 SOUR @SPP8@
+1 SOUR @SPPI97@
 0 @I901005@ INDI
 1 NAME Joséphine Élisabeth /PIEPER/
 2 GIVN Joséphine Élisabeth
@@ -82439,12 +82531,14 @@
 2 SOUR @SC@
 2 SOUR @SD@
 2 SOUR @SPP8@
+2 SOUR @SPPI06@
 1 DEAT
 2 DATE 16 FEB 2006
 2 PLAC Freyming-Merlebach
 2 SOUR @SC@
 2 SOUR @SD@
 2 SOUR @SPP8@
+2 SOUR @SPPI06@
 1 SOUR @SWRF2@
 1 SOUR @SWRF3@
 1 FAMC @F4@
@@ -82453,6 +82547,7 @@
 1 SOUR @SC@
 1 SOUR @SD@
 1 SOUR @SPP8@
+1 SOUR @SPPI06@
 0 @I901007@ INDI
 1 NAME Madeleine Catherine /BABILON/
 2 GIVN Madeleine Catherine
@@ -82460,22 +82555,27 @@
 1 SEX F
 1 BIRT
 2 DATE 5 JUN 1904
+2 PLAC Merlebach
 2 SOUR @SBR9@
 2 SOUR @SPP3@
 2 SOUR @SPP9@
 2 SOUR @SPPM16@
+2 SOUR @SPPI83@
 1 DEAT
 2 DATE 21 FEB 1983
+2 PLAC Freyming-Merlebach
 2 SOUR @SBR9@
 2 SOUR @SPP3@
 2 SOUR @SPP9@
 2 SOUR @SPPM16@
+2 SOUR @SPPI83@
 1 FAMS @F901020@
 1 NOTE À la naissance d’Albert, le journal indique que son père Auguste est le gendre de M. Babilon, employé des chemins de fer.
 1 SOUR @SBR9@
 1 SOUR @SPP3@
 1 SOUR @SPP9@
 1 SOUR @SPPM16@
+1 SOUR @SPPI83@
 0 @I901008@ INDI
 1 NAME Micheline Catherine Madeleine Augustine /PIEPER/
 2 GIVN Micheline Catherine Madeleine Augustine
@@ -82489,6 +82589,7 @@
 2 SOUR @SPP12@
 2 SOUR @SBR9@
 2 SOUR @SD2@
+2 SOUR @SPPI26@
 1 DEAT
 2 DATE 6 MAY 2026
 2 PLAC Freyming-Merlebach
@@ -82497,6 +82598,13 @@
 2 SOUR @SPP12@
 2 SOUR @SBR9@
 2 SOUR @SD2@
+2 SOUR @SPPI26@
+2 SOUR @SPPV26@
+1 EVEN
+2 TYPE Communion solennelle
+2 DATE 9 JUN 1941
+2 PLAC Merlebach
+2 SOUR @SECO2@
 1 FAMC @F901020@
 1 FAMS @F901021@
 1 NOTE Camarade de classe puis nièce par alliance d’Yvette Breyer. Naissance n° 66 et décès n° 87.
@@ -82505,6 +82613,10 @@
 1 SOUR @SPP12@
 1 SOUR @SBR9@
 1 SOUR @SD2@
+1 SOUR @SECO1@
+1 SOUR @SECO2@
+1 SOUR @SPPI26@
+1 SOUR @SPPV26@
 0 @I901009@ INDI
 1 NAME Albert Michel Auguste /PIEPER/
 2 GIVN Albert Michel Auguste
@@ -82518,6 +82630,7 @@
 2 SOUR @SPP9@
 2 SOUR @SPPM16@
 2 SOUR @SBUC3@
+2 SOUR @SPPI21A@
 1 DEAT
 2 DATE 3 MAY 2021
 2 PLAC Sarreguemines
@@ -82526,38 +82639,45 @@
 2 SOUR @SPP9@
 2 SOUR @SPPM16@
 2 SOUR @SBUC3@
+2 SOUR @SPPI21A@
 1 OCCU Couverture, plomberie et zinguerie
 2 SOUR @SENT3@
 2 SOUR @SENT7@
 2 SOUR @SPP9@
 1 FAMC @F901020@
 1 FAMS @F901022@
-1 NOTE La chronique du 23 mars 1933 annonce ses trois prénoms. Apprenti chez son oncle Willy. Décès n° 249, daté du 3 mai dans le relevé de l’Insee et dans l’avis de la famille.
+1 NOTE La chronique du 23 mars 1933 annonce ses trois prénoms. Apprenti chez son oncle Willy. Décès n° 249, daté du 3 mai dans le relevé de l’Insee et dans l’avis de la famille. Le bulletin municipal donne le 5 mai.
 1 SOUR @SBR9@
 1 SOUR @SPP8@
 1 SOUR @SPP9@
 1 SOUR @SPPM16@
 1 SOUR @SBUC3@
+1 SOUR @SPPI21A@
 0 @I901010@ INDI
-1 NAME Adrien /THOMAS/
-2 GIVN Adrien
+1 NAME Adrien Victor Raymond /THOMAS/
+2 GIVN Adrien Victor Raymond
 2 SURN THOMAS
 1 SEX M
 1 BIRT
 2 DATE 20 MAY 1924
+2 PLAC Silly-en-Gouffern (Orne)
 2 SOUR @SBR9@
 2 SOUR @SPP5@
 2 SOUR @SPP12@
+2 SOUR @SPPI00@
 1 DEAT
 2 DATE 30 DEC 1999
+2 PLAC Freyming-Merlebach
 2 SOUR @SBR9@
 2 SOUR @SPP5@
 2 SOUR @SPP12@
+2 SOUR @SPPI00@
 1 FAMS @F901021@
-1 NOTE Dates du tableau familial.
+1 NOTE Décès n° 363. Le fichier de 2000 précise les trois prénoms et les lieux. Les deux dates concordent avec celles du tableau familial.
 1 SOUR @SBR9@
 1 SOUR @SPP5@
 1 SOUR @SPP12@
+1 SOUR @SPPI00@
 0 @I901011@ INDI
 1 NAME Monique Suzanne /HOUDART/
 2 GIVN Monique Suzanne
@@ -82570,6 +82690,7 @@
 2 SOUR @SPP11@
 2 SOUR @SBR9@
 2 SOUR @SBUC4@
+2 SOUR @SPPI24@
 1 DEAT
 2 DATE 3 JAN 2024
 2 PLAC Forbach
@@ -82577,17 +82698,21 @@
 2 SOUR @SPP11@
 2 SOUR @SBR9@
 2 SOUR @SBUC4@
+2 SOUR @SPPI24@
 1 OCCU Viticulture
 2 DATE 1991
 2 PLAC Moussy, Marne, France
 2 SOUR @SENT4@
 2 SOUR @SPP13@
+2 SOUR @SPPMOUS@
 1 FAMS @F901022@
 1 NOTE Son avis et celui de son époux confirment la graphie Houdart. Décès n° 10.
 1 SOUR @SPP10@
 1 SOUR @SPP11@
 1 SOUR @SBR9@
 1 SOUR @SBUC4@
+1 SOUR @SPPI24@
+1 SOUR @SPPMOUS@
 0 @I901012@ INDI
 1 NAME Jean-Marc Georges Auguste /PIEPER/
 2 GIVN Jean-Marc Georges Auguste
@@ -82599,12 +82724,14 @@
 2 SOUR @SPP8@
 2 SOUR @SPP9@
 2 SOUR @SPP10@
+2 SOUR @SPPI21J@
 1 DEAT
 2 DATE 10 MAR 2021
 2 PLAC Moussy, Marne, France
 2 SOUR @SPP8@
 2 SOUR @SPP9@
 2 SOUR @SPP10@
+2 SOUR @SPPI21J@
 1 SOUR @SENT5@
 1 FAMC @F901022@
 1 FAMS @F910009@
@@ -82612,6 +82739,7 @@
 1 SOUR @SPP8@
 1 SOUR @SPP9@
 1 SOUR @SPP10@
+1 SOUR @SPPI21J@
 0 @I901013@ INDI
 1 NAME Thierry Albert André /PIEPER/
 2 GIVN Thierry Albert André
@@ -82623,17 +82751,20 @@
 2 SOUR @SPP8@
 2 SOUR @SPP9@
 2 SOUR @SPP10@
+2 SOUR @SPPI82@
 1 DEAT
 2 DATE 11 JUL 1982
 2 PLAC Lunéville, Meurthe-et-Moselle, France
 2 SOUR @SPP8@
 2 SOUR @SPP9@
 2 SOUR @SPP10@
+2 SOUR @SPPI82@
 1 FAMC @F901022@
 1 NOTE Décès n° 227, à 22 ans.
 1 SOUR @SPP8@
 1 SOUR @SPP9@
 1 SOUR @SPP10@
+1 SOUR @SPPI82@
 0 @I901014@ INDI
 1 NAME Michel /THOMAS/
 2 GIVN Michel
@@ -92303,6 +92434,7 @@
 1 SOUR @SDIE31@
 1 SOUR @SDIE33@
 1 SOUR @SDIE41@
+1 SOUR @SCRE46@
 1 SOUR @SL3@
 1 SOUR @SL4@
 1 SOUR @SL5@
@@ -120009,10 +120141,10 @@
 1 TITL Le Républicain lorrain, 11 mai 1939, p. 7, col. 4 • Petites nouvelles, les horaires de l’harmonie et de la fête à Freyming
 1 NOTE https://kiosque.limedia.fr/ark:/79345/db4nq5j9phbhlm1j/p7
 0 @SECO1@ SOUR
-1 TITL Fonds familial • W13, photo de classe de Sainte-Barbe, 52 élèves visibles et deux noms dans la légende
+1 TITL Fonds familial • W13, classe de Sainte-Barbe, vue des 52 élèves et cadrages légendés de Micheline Pieper et Yvette Breyer
 1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w13
 0 @SECO2@ SOUR
-1 TITL Fonds familial • W10, la communion solennelle de Merlebach, panneau du 9 juin 1941
+1 TITL Fonds familial • W10, communion de Merlebach du 9 juin 1941, panneau et deux portraits légendés au bas de la page
 1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/album.md#w10
 0 @SPPM30@ SOUR
 1 TITL Le Républicain lorrain, 12 janvier 1937, p. 7, col. 3 • Les métiers des membres du comité de l’Union des artisans
@@ -123563,4 +123695,139 @@
 0 @SSFT242@ SOUR
 1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 242, juin 1657, à droite, sépulture de Petrus Mang, cordonnier à Östen
 1 NOTE https://matriken.tirol.gv.at/view/700385
+0 @SCRE46@ SOUR
+1 TITL Creutzwald • Jean-Marie Crouvoisier, naissance n° 162 du 4 septembre 1946, copie du registre communiquée le 28 décembre 2026
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-1931-1941.md#jean-marie-à-creutzwald
+0 @SSIR88@ SOUR
+1 TITL Insee • Sirene, liens de succession au 1ᵉʳ décembre 2026, ligne 6 954 058. Guillaume Pieper et Yvette Breyer, 26 octobre 1988
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Pieper-Merlebach-2026.md#au-11-rue-de-forbach-le-lendemain-de-la-mort-de-willy
+0 @SSIR88D@ SOUR
+1 TITL Insee • Liens de succession entre établissements, définition de la continuité économique, 29 janvier 2026, p. 2
+1 NOTE https://static.data.gouv.fr/resources/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/20260129-104940/stocketablissementlienssuccession-311-description-fichier-29-01-2026.pdf#page=2
+0 @SPPI82@ SOUR
+1 TITL Insee • Fichier des décès de 1982, ligne 204 874, Thierry Albert André Pieper, n° 227
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184439/deces-1982.txt
+0 @SPPI83@ SOUR
+1 TITL Insee • Fichier des décès de 1983, ligne 245 705, Madeleine Catherine Babilon, n° 61
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184521/deces-1983.txt
+0 @SPPI88@ SOUR
+1 TITL Insee • Fichier des décès de 1988, ligne 235 206, Friederic Guillaume Nicolas Pieper, n° 301
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184849/deces-1988.txt
+0 @SPPI90@ SOUR
+1 TITL Insee • Fichier des décès de 1990, ligne 292 130, Pierre Auguste Pieper, n° 204
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185413/deces-1990.txt
+0 @SPPI97@ SOUR
+1 TITL Insee • Fichier des décès de 1997, ligne 464 088, Pauline Marie Pieper, n° 296
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185942/deces-1997.txt
+0 @SPPI99@ SOUR
+1 TITL Insee • Fichier des décès de 1999, ligne 8 106, Marie Marguerite Michel, décédée le 1ᵉʳ octobre 1998, n° 34
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190038/deces-1999.txt
+0 @SPPI00@ SOUR
+1 TITL Insee • Fichier des décès de 2000, ligne 84 912, Adrien Victor Raymond Thomas, décédé le 30 décembre 1999, n° 363
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190504/deces-2000.txt
+0 @SPPI06@ SOUR
+1 TITL Insee • Fichier des décès de 2006, ligne 79 640, Paula Jeanne Pieper, n° 61
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191027/deces-2006.txt
+0 @SPPI16@ SOUR
+1 TITL Insee • Fichier des décès de 2016, ligne 376 288, Gérard Léon Pieper, n° 375
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192203/deces-2016.txt
+0 @SPPI21A@ SOUR
+1 TITL Insee • Fichier des décès de 2021, ligne 270 435, Albert Michel Auguste Pieper, n° 249
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20220112-114131/deces-2021.txt
+0 @SPPI21J@ SOUR
+1 TITL Insee • Fichier des décès de 2021, ligne 152 401, Jean-Marc Georges Auguste Pieper, n° 1
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20220112-114131/deces-2021.txt
+0 @SPPI24@ SOUR
+1 TITL Insee • Fichier des décès de 2024, ligne 32 693, Monique Suzanne Houdart, n° 10
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20250210-094840/deces-2024.txt
+0 @SPPI26@ SOUR
+1 TITL Insee • Fichier des décès de mai 2026, ligne 23 894, Micheline Catherine Madeleine Augustine Pieper, n° 87
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20260608-122742/deces-2026-m05.txt
+0 @SPPV26@ SOUR
+1 TITL Freyming-Merlebach • Bulletin municipal, Micheline Pieper, veuve Thomas, septembre 2026, p. 14
+1 NOTE https://www.freyming-merlebach.fr/view_document.php?ebook=28#page=14
+0 @SPPMOUS@ SOUR
+1 TITL Sirene • Monique Suzanne Pieper née Houdart, établissement de Moussy fermé le 19 décembre 1998
+1 NOTE https://recherche-entreprises.api.gouv.fr/search?q=38085226900014
+0 @SPLU11@ SOUR
+1 TITL Saar-Zeitung • 14 janvier 1938, n° 11, décès de Ludwig Pieper annoncé par Johanna née Fuhrmann, vue 95
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1776444434_1938/95/-/
+0 @SPLU12@ SOUR
+1 TITL Saar-Zeitung • 15 janvier 1938, n° 12, hommage du personnel à Ludwig Pieper, fondateur de la maison, vue 103
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1776444434_1938/103/-/
+0 @SPLU13@ SOUR
+1 TITL Saar-Zeitung • 19 janvier 1938, remerciements de Johanna Pieper et de sa famille, vue 136
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1776444434_1938/136/-/
+0 @SPLU14@ SOUR
+1 TITL Südwestdeutsche Wirtschaftszeitung • 15 septembre 1911, n° 37, p. 408, A 396, Ludwig Pieper, vue 413
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1924821567_1911/413/-/
+0 @SPLU15@ SOUR
+1 TITL Saarwirtschaftszeitung • 17 avril 1920, n° 16, p. 228, A 396, Franz, Jakob et Ludwig Pieper le jeune, vue 238
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1913860582_1920/238/-/
+0 @SPLU16@ SOUR
+1 TITL Saarpfälzische Wirtschaftszeitung • 30 septembre 1938, n° 39, p. 706, Jakob Pieper et le grand magasin Ludwig Pieper, vue 729
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1919524088_1938/729/-/
+0 @SRHB1@ SOUR
+1 TITL BLHA • Rheinsberg, 5KB 719, vue 14, 1804 n° 12, veuve Pieper de Berkholzofen, p. 2
+1 NOTE https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=4qLIiracc1#page=2
+0 @SRHB2@ SOUR
+1 TITL BLHA • Rheinsberg, 5KB 719, vue 17, 1806 n° 17, Caroline Christine Friederique, fille de la veuve Pieper de Köpernitz, p. 2
+1 NOTE https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=pWq83t2uwg#page=2
+0 @SRHB3@ SOUR
+1 TITL BLHA • Rheinsberg, 5KB 719, vue 22, 1808 n° 9, Redlich, journalier, p. 2
+1 NOTE https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=A6EzziCEjA#page=2
+0 @SRHB4@ SOUR
+1 TITL BLHA • Rheinsberg, 5KB 719, vue 23, 1808 n° 24, veuve Redlich née Pieper, p. 2
+1 NOTE https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=fpsE1uknhe#page=2
+0 @SRHB5@ SOUR
+1 TITL BLHA • Rheinsberg, 5KB 720, vue 36, 1826 n° 29, Juliane née Pieper, p. 2
+1 NOTE https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=hCAAg7fKFv#page=2
+0 @SRHB6@ SOUR
+1 TITL BLHA • Rheinsberg, 5KB 719, vue 9, mariage n° 6, 23 avril 1810, Charl. Pieper et Carl Fr. Köppen, p. 2
+1 NOTE https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=xEFZ8wnTFk#page=2
+0 @SLENB1@ SOUR
+1 TITL BLHA • 5KB, doubles des registres paroissiaux, loi de 1794 et lacunes de Westprignitz
+1 NOTE https://blha-recherche.brandenburg.de/de/#/details?selectedId=47961
+0 @SLENB2@ SOUR
+1 TITL BLHA • 8 Lenzen 4286, comptes de 1792–1793, inventaire
+1 NOTE https://blha-recherche.brandenburg.de/de/#/details?selectedId=1166942
+0 @SLENB3@ SOUR
+1 TITL BLHA • 8 Lenzen 4287, comptes de 1793–1794, inventaire
+1 NOTE https://blha-recherche.brandenburg.de/de/#/details?selectedId=1166943
+0 @SSLP19@ SOUR
+1 TITL Stadtarchiv Saarlouis • XIII/13, patentes de 1819 et 1820, inventaire
+1 NOTE https://www.saarlouis.de/media/b3sd4ihf/13_findbuch-abt-xiii-steuerlisten-1807-1820-milit%C3%A4rdienstpflichtige-1855-feldfrevel-etc.pdf#page=1
+0 @SSLP20@ SOUR
+1 TITL ZDB • Intelligenz-Blatt des Kreises Saarlouis, 1816–1837, collections
+1 NOTE https://zdb-katalog.de/title.xhtml?idn=016433777
+0 @SSLINV6@ SOUR
+1 TITL Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 6, XXIX/9, renvoi XII/361, listes de 1846
+1 NOTE https://www.saarlouis.de/media/xwpjea34/findbuch-saarlouis-1815-1941.pdf#page=6
+0 @SSLINV29@ SOUR
+1 TITL Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 29, CLXX/3, population et fiscalité, 1846–1857
+1 NOTE https://www.saarlouis.de/media/xwpjea34/findbuch-saarlouis-1815-1941.pdf#page=29
+0 @SSLINV30@ SOUR
+1 TITL Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 30, CLXX/4, renvoi XII/356, 1871–1885
+1 NOTE https://www.saarlouis.de/media/xwpjea34/findbuch-saarlouis-1815-1941.pdf#page=30
+0 @SSLINV31@ SOUR
+1 TITL Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 31, CLXXVII/3, annexes aux mariages de 1922–1923
+1 NOTE https://www.saarlouis.de/media/xwpjea34/findbuch-saarlouis-1815-1941.pdf#page=31
+0 @SPADR1@ SOUR
+1 TITL SULB • Annuaire de 1905, état au 1ᵉʳ décembre 1904, vue 5
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1877460729_1905/5/-/
+0 @SPADR2@ SOUR
+1 TITL SULB • Annuaire de 1905, Sarrelouis, col. 163, Pieper L., ferblantier et la veuve Maria Pieper, vue 114
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1877460729_1905/114/-/
+0 @SPADR3@ SOUR
+1 TITL SULB • Annuaire de 1905, Sarrelouis, col. 165–166, Pieper P., serrurier et la veuve Maria Pieper, vue 115
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1877460729_1905/115/-/
+0 @SPADR4@ SOUR
+1 TITL SULB • Annuaire de 1905, Merlenbach, col. 69, le ferblantier Pieber J., identité à vérifier, vue 67
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1877460729_1905/67/-/
+0 @SPADR5@ SOUR
+1 TITL SULB • Annuaire de 1911, Sarrelouis, p. 28, Peter Pieper, serrurier, vue 37
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/37/-/
+0 @SCRE02@ SOUR
+1 TITL Insee • Fichier des décès de 2002, ligne 258 633, Jean Marie Crouvoisier, Freyming-Merlebach, n° 146
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190702/deces-2002.txt
 0 TRLR

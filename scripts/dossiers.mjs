@@ -97,6 +97,13 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const i of [10,23])assert.deepEqual(secoursReumaux[i-1],[1,600]);
     assert(dons.includes(S.PXR39.url));
     assert(article.includes('Les lampes de Reumaux'));
+    const portraits=portraitsDeClasse();
+    assert.equal((portraits.match(/class="school-zone"/g)||[]).length,4);
+    for(const {photo,boxes} of portraitsEcole){
+      assert(portraits.includes(images[gallery[photo][0]]));
+      assert.equal(boxes.length,2);
+      for(const [l,t,r,b] of boxes)assert(l+r<100000&&t+b<100000);
+    }
     const classe=classeSainteBarbe();
     assert.equal((classe.match(/<i><[/]i>/g)||[]).length,52);
     assert.deepEqual([...classe.matchAll(/<b>([0-9]+)<[/]b>/g)].map(m=>Number(m[1])),[7,8,12,12,13]);
@@ -250,6 +257,11 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
   assert(dossiers[key].paths.some(([,rows])=>rows.some(([n])=>n===i)),alias);
 }
 // Les deux dates de Joachim restent visibles, les homonymes de Rheinsberg restent hors de l’arbre.
+for(const [alias,ref] of Object.entries({successionpieper:'SIR88',pierremadeleine:'PPI83',adrienthomas:'PPI00',
+    ludwigpieper:'PLU11',ludwigannuaire:'PLU16',pieperrheinsberg:'RHB4',filmspieper:'RHB6',briestiel:'PPI99'})){
+  const [book,i]=passagesDirects[alias];
+  assert(dossiers[book].sections[i][2].includes(ref),alias);
+}
 assert.equal(people[32].birth,'1793');
 assert.match(people[32].note,/6 janvier 1793.*6 juin/);
 assert.match(letters[9],/24139\/1 und 24138/);
@@ -273,7 +285,7 @@ assert.equal(people[266].death,'');
 assert.equal(people[535].father,null);
 for (let i=1;i<=14;i++)assert(sources['PAV'+i].url.includes('/viewer/churchRegister/'));
 for (const [anchor,ref] of Object.entries({
-    registreslenzen:'PAV1',actepieper:'PLR2',filmspieper:'LPG11721',volumespieper:'PLZ4',
+    registreslenzen:'PAV1',actepieper:'PLR2',filmspieper:'RHB2',volumespieper:'PLZ4',
     enfantsaugustin:'PKT268',freresaugustin:'PAU16',pachtenaugustin:'PKT80',angelikabalzer:'PAU1',
     articlepachten:'PKH84',laliberte:'PAU21',bernhardwalter:'BWF1',luisewalter:'BWF3',
     lettremartin:'VSO13',bubenbach:'VSO15',forbachschmitt:'VSO16',malden:'MLD1',
@@ -291,7 +303,7 @@ for (const [anchor,ref] of Object.entries({claudiusmuller:'MEG7',deuxbommersbach
   assert(dossiers[key].sections[index][2].includes(ref),anchor);
 }
 assert.equal(people[1115].father,people[1057].father);
-for(const [alias,source] of [['dieuzemarie','DIE31'],['francoislaurent','DIE33'],['rolanddieuze','DIE41']]){
+for(const [alias,source] of [['dieuzemarie','DIE31'],['francoislaurent','DIE33'],['rolanddieuze','DIE41'],['jeanmariecreutzwald','CRE46']]){
   const [book,i]=passagesDirects[alias];
   assert(dossiers[book].sections[i][2].includes(source));
   for(const id of [14,15])assert(people[id].sources.includes(source));

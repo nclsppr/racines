@@ -794,13 +794,20 @@ assert(kinship.get(900101).get(965079).role==='Union');
 assert(kinship.get(900102).get(965080).role==='Union');
 assert(kinship.get(14).get(965077).possible);
 assert(kinship.get(14).get(965078).possible);
-for(const n of [960050,960051,960054]){
+for(const n of [960050,960051,960054,960055]){
  assert.deepEqual(parentsOf(n),[14,15]);
  assert(!disputed.has(n));
  assert(!kinship.get(n).get(14).possible&&!kinship.get(n).get(15).possible);
  assert(kinship.get(7).get(n).possible);
 }
 assert(!kinship.get(960050).get(960054).possible);
+assert(!kinship.get(960050).get(960055).possible);
+assert.equal(relatives[968032].died,'1er octobre 1998');
+assert(disputed.has(968032));
+assert(disputed.has(902121));
+assert(relatives[902122].sources.includes('PLU11'));
+assert.equal(relatives[901010].given,'Adrien Victor Raymond');
+assert(relatives[901007].sources.includes('PPI83'));
 assert.equal(relatives[960051].born,'17 novembre 1933');
 assert(relatives[965077].sources.includes('DEF2'));
 assert(!kinship.get(965077).has(960133));
