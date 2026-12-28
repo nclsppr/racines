@@ -105,6 +105,6 @@ def publish_relatives(records,ancestors,sources,path):
     covered.update(i for pair in siblings for i in pair)
     assert set(people)<=covered<=set(people)|set(ancestors)
     # Sibling leads without assigning additional parents.
-    possible=[[5,920001],[6,930004],[6,930006]]
+    possible=[[6,930006]]
     result=dict(associations=associations,siblings=siblings,parish=parish,people=people,families=families,challenged=challenged,possible=possible)
     path.write_text('const entourage='+json.dumps(result,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf8')

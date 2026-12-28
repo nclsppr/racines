@@ -6957,6 +6957,21 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | C6HES | [Cercle généalogique du Pays messin • Catalogue, p. 26 · Mansion et Sindt, Hestroff 1620–1907, rayon C6](https://genealogie-metz-moselle.fr/wp-content/uploads/2026/03/2026_03_25-bibliotheque-ordre-alpha.pdf#page=26) | 2 |
 | RB51924 | [Archion • Zentralarchiv der Evangelischen Kirche der Pfalz, Rechtenbach, registre luthérien 1788–1792, vol. 06, microfiche 06/1 · notice, images sur abonnement](https://www.archion.de/de/alle-archive/rheinland-pfalz/zentralarchiv-der-evangelischen-kirche-der-pfalz/bad-bergzabern/rechtenbach/51924?cHash=efcf7c972c230047d777ac476c45d5b4) | 1 |
 | RB51933 | [Archion • Zentralarchiv der Evangelischen Kirche der Pfalz, Rechtenbach, familles à partir de 1819, vol. 5, microfilm 249 · notice, images sur abonnement](https://www.archion.de/de/alle-archive/rheinland-pfalz/zentralarchiv-der-evangelischen-kirche-der-pfalz/bad-bergzabern/rechtenbach/51933?cHash=b22b76e9580d2a26825b1310aefecf27) | 1 |
+| CIV28Y | [Forbach • Marguerite Yvette Breyer, décès n° 379/1997, copie du registre reçue le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 3 |
+| CIV28J | [Creutzwald • Juliette Breyer, décès n° 90/2008, page 2, copie du registre reçue le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 3 |
+| CIV28I | [Forbach • Irène Leydinger, décès n° 86/2015, copie du registre reçue le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 3 |
+| CIV28A | [Forbach • Anne Rose Leydinger, décès n° 101/2025, copie du registre reçue le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 3 |
+| CIV28E | [L’Hôpital • Émile René Leydinger, décès n° 35/1982, copie du registre reçue le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 3 |
+| CIV28G | [Creutzwald • Gilbert Charles Émile Leydinger, décès n° 18/1935, page 1, copie du registre reçue le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 1 |
+| CIV28O | [Stiring-Wendel • Odile Walter, décès n° 115/2006, copie du registre reçue le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 3 |
+| CIV28D | [Contamine-sur-Arve • Adrien Robert Leydinger, décès n° 188/2022, copie du registre reçue le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 0 |
+| CIV28S | [Sarralbe • Jean Marie Émile Leydinger, décès n° 20/2007, copie du registre reçue le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 0 |
+| CIV28P | [Rombas • Peter Leidinger, naissance A n° 113/1909, mentions de mariage et de décès, copie du registre reçue le 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 1 |
+| CIV28H | [Stiring-Wendel • Parents d’Hildegarde Marianne Rinner, réponse de l’état civil du 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 1 |
+| CIV28M | [Carling • Décès de Marie Rose Moser n° 11/2008, parents et époux, réponse de l’état civil du 28 décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Actes-2026-12-28.md) | 0 |
+| MZARS1 | [Archives de la République de Slovénie • SI AS 308, série I, Maja Kološa, index de 2004, p. 22. Menzinger Valentin, M 91 et Melling Maria, M 157](https://github.com/nclsppr/racines/blob/main/archives/Ljubljana-1759.md) | 0 |
+| MZARS3 | [Archives de la République de Slovénie • SI AS 308, série III, répertoire manuscrit, vue 114. Melin et Mellin, 1797, M 174 et M 175](https://github.com/nclsppr/racines/blob/main/archives/Ljubljana-1759.md) | 0 |
+| KBA28 | [Gengenbach • Orientation du 28 décembre 2026 pour les registres de Saint-Georges de Berghaupten, Kirchenbuchamt de Rheinbischofsheim et archives diocésaines de Fribourg](https://www.ebfr.de/erzdioezese-freiburg/erzbischoefliches-ordinariat/stabsstelle-archive-bibliotheken-schriftgutverwaltung/erzb-archiv/familienforschung/) | 1 |
 
 ## Pistes annexes
 

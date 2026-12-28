@@ -45,7 +45,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     // Every question leads to a real photo, record or story, and the three big ones keep their weight.
     const questions=asksPage();
     assert(!questions.includes('undefined')&&asks.length<askWords.length);
-    assert.equal(asksWeight(),1049,'Un lien a été confirmé ? Retirer la question correspondante');
+    assert.equal(asksWeight(),518,'Un lien a été confirmé ? Retirer la question correspondante');
     for(const a of asks){
       assert(/ \\?$/.test(a.q),a.q);
       for(const n of a.photos||[])assert(gallery[n]&&images[gallery[n][0]],a.q);
@@ -53,6 +53,9 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       if(a.id)assert(P[a.id]);
       if(a.dossier)assert(dossiers[a.dossier[0]].sections[a.dossier[1]],a.q);
     }
+    assert.equal(openRequests.length,requests.length-received.size);
+    for(const [i,src] of received)assert(!openRequests.some(r=>r[0]===i)&&S[src]);
+    assert.equal(asks.filter(a=>a.on).map(a=>a.id).join(','),'7,12');
     const latest=newsBlock();
     assert(!latest.includes('undefined')&&news.length===6);
     for(const [,title,,to] of news)assert(to==='questions'||P[to]||passagesDirects[to],title);
@@ -97,7 +100,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     const rescue=rescuePage();
     assert.equal(rescueStops[0][0],0);
     assert.equal((rescue.match(/class="r-joint"/g)||[]).length,26);
-    for(const id of [930003,960038])assert(rescue.includes('data-relative="'+id+'"')&&disputed.has(id));
+    for(const id of [930003,960038])assert(rescue.includes('data-relative="'+id+'"')&&disputed.has(id)===(id===930003));
     for(const [page,image] of chronicles)assert(albumPage().includes('data-nav="'+page+'"')&&lite[image]);
     assert(!/undefined|votre |Nico,/.test(rescue),'Le sauvetage s’adresse à tous les lecteurs');
     rescueStops.forEach(([at,hours],i)=>assert(Math.abs(at+hours-(rescueStops[i+1]?.[0]??25+55/60))<.001,'étape '+i));

@@ -4,6 +4,8 @@
 
 **Rose Walter et Émile Pierre Leydinger sont les parents de Lucien Armand Leydinger.** Le témoignage de Chantal, fille de Lucien, rejoint [l’acte de décès de son père, n° 64 de Sarreguemines](fonds/Famille/actes.md). Lucien, mineur retraité et époux de Liliane Marguerite Crouvoisier, est mort le 2 février 2022. Sa naissance figure au [n° 116 de Merlebach, le 30 août 1936](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/368). Le journal local annonce [la naissance chez les Leydinger-Walter](https://kiosque.limedia.fr/ark:/79345/d1jx0206c0mrsrkz/p6.item.r=Leydinger), puis [les deux prénoms de Lucien](https://kiosque.limedia.fr/ark:/79345/ddg9dtkq0w45nx70/p6.item.r=Leydinger).
 
+[Les décès d’Irène, d’Émile René et d’Anne Rose](Actes-2026-12-28.md) permettent de reconstituer une partie de la fratrie. L’acte de L’Hôpital fixe une limite à la recherche des décès des deux parents. Ils étaient déjà morts le 9 août 1982.
+
 L’éventail de Rose montre deux parents probables, puis 46 personnes distinctes si les deux identités proposées à Berghaupten se vérifient. Sur six générations, les 30 fiches du côté de Georg et les 26 du côté d’Anna ont dix personnes en commun. Plusieurs de ces liens anciens restent eux-mêmes à documenter.
 
 ## Le mariage qui départagera les deux lignées
@@ -295,7 +297,7 @@ Le [palmarès du concours de Noël](https://kiosque.limedia.fr/ark:/79345/ddw095
 
 Pour chercher Émile parmi les mineurs, les [bordereaux de Sarre et Moselle](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_009891#page=25) portent les cotes 19980541/571 à 578 et 664. Pour Jean, les [15 000 comptes des mineurs nés en 1879](https://girophares.archives-nationales.culture.gouv.fr/ressources/hommes-et-femmes-de-la-mine/832) occupent les bobines 19980542/95 à 105. [Le rôle des caisses locales avant 1946](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_061781#page=6) limite la couverture de la Moselle. Aucune fiche nominative ne permet encore de leur attribuer un employeur.
 
-Le décès de [Gilbert Charles Émile, le 23 mars 1935](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/489), précède la naissance de Lucien de dix-sept mois. Ce prénom composé a induit une confusion. **La naissance d’Émile Pierre reste à retrouver.**
+Le décès de [Gilbert Charles Émile, le 23 mars 1935](https://www.archives57.com/ark:/23948/1159501.1898200/dao/0/489), précède la naissance de Lucien de dix-sept mois. L’acte n° 18 de Creutzwald nomme un enfant de six mois, fils de Charles Jacques et d’Emma Houllé. **La naissance d’Émile Pierre reste à retrouver.**
 
 Le [2 janvier 1904, à Sainte-Marie-aux-Chênes](https://www.archives57.com/ark:/23948/1495253.1828160/dao/0/57), Johann Leydinger, mineur, épouse Margareta Mohr, domestique. Ils sont les parents proposés pour Émile. Le [décret de février 1931, page 1745](https://gallica.bnf.fr/ark:/12148/bpt6k65429912/f41.item), compte sept enfants chez Jean Leidinger et Marguerite Mohr à Freyming. Les prénoms manquent. [La même famille réapparaît en 1949](https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/04-mai-1949/38/9593504f-9798-4ce2-afda-11da6f7468fc). Le décompte seul ne permet pas de désigner Émile comme le septième.
 
@@ -439,7 +441,7 @@ Le [relevé par double page](Naissances-1907.md) permet de retrouver 13 numéros
 
 1. **Freyming, mariage n° 50 de 1928.** Transcrire séparément les deux filiations, les domiciles et les professions. Chercher une éventuelle mention concernant Irène, née avant ce mariage.
 2. **Merlebach, décès n° 97 de 1951 et n° 61 de 1952.** Vérifier les conjoints et les lieux de naissance avant de rapprocher les deux familles de Berghaupten.
-3. **Berghaupten, 1905 et 1908.** Chercher les naissances de Luise et Rosa. Dans les registres de famille de la paroisse, relever aussi le lieu et la date du mariage des parents.
+3. **Berghaupten, 1905 et 1908.** Chercher les naissances de Luise et Rosa. Pour les baptêmes de Saint-Georges, Gengenbach renvoie au Kirchenbuchamt de Rheinbischofsheim. Dans les registres de famille de la paroisse, relever aussi le lieu et la date du mariage des parents.
 4. **Schwarzenholz et Saarwellingen, janvier 1882.** Le [mariage civil n° 4](Schwarzenholz-1882.md) est retrouvé. Identifier Elisabeth Mohr au baptême de son fils en juin 1858. Comparer les dates de la certification et du registre principal. Vérifier la cérémonie du 23 janvier dans le Kb 7.
 5. **Pierrefitte, dossier 23834 X 26.** Chercher les pièces où Marguerite indique le nom de son conjoint et les enfants du foyer.
 6. **Archives des mines et dossiers d’évacuation.** Examiner les noms des épouses et les années de naissance des enfants. [Le foyer de Thollet](https://racines.pieper.fr/#dossierthollet) peut concerner deux Jean de générations différentes.

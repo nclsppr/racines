@@ -29,10 +29,10 @@ marriage_refs = {
 for s, cc in [('C1',(28,29,56,57,112,113,114,225,226,451,452,453,907,1809,1813,3628,14504,29028)),
               ('C2',(900,1800,3601,3603,7206,7207)),('C3',(58,59,116,117,911))]:
     marriage_refs.update({ch:[s] for ch in cc})
-birth_refs = {1:['LV2','A'], 2:['LV1','A','G'], 3:['LV1','A'], 4:['PP1','H','B'], 5:['BR2','BR8','B'],
+birth_refs = {1:['LV2','A'], 2:['LV1','A','G'], 3:['LV1','A'], 4:['PP1','H','B'], 5:['CIV28Y','BR2','BR8','B'],
               6:['LY3','L9','LMP1','LMP2'], 9:['MD3'], 19:['MD12'], 78:['MD15'], 14:['CJ1'], 15:['CH1'], 28:['CJ2'], 29:['CJ2'],
               30:['CH9'], 31:['CH11'], 60:['CH19'], 61:['CH19'], 62:['CH12'], 63:['CH13','CH12'], 126:['CH14'], 127:['CH15']}
-death_refs = {2:['LV2','G','F'], 4:['H'], 5:['BR8','I','BR26','YFF1','YFF2'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
+death_refs = {2:['LV2','G','F'], 4:['H'], 5:['CIV28Y','BR8','I','BR26','YFF1','YFF2'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
               9:['MD3','PP6','PP7','WRF1'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
 
 birth_refs.update({10:['DU4','AN1','AN5','JBV2','GNF','BR11'],11:['BR12','JBV4'],22:['NK1','NK2','BR14'],23:['KP1'],44:['KP4'],45:['KP5'],46:['KP1'],90:['KP6'],91:['KP7'],182:['KP8'],183:['KP9'],366:['KP9'],367:['KP9']})
@@ -489,7 +489,7 @@ uncertain_parentage = {
     # Familles proposées au-delà des Weis de Schwarzenholz
     207,410,413,825,826,827,1649,1650,1651,1652,1653,1654,1655,3297,3299,3302,3303,6594,6595,13188,13189,13190,13191,26378,
     57,114,115,228,229,231,462,463,924,926,927,1854,1855,
-    *prh_doubt, 5,7,12,13,56,72,90,102,103,179,180,181,192,204,205,206,207,
+    *prh_doubt, 7,12,13,56,72,90,102,103,179,180,181,192,204,205,206,207,
     356,357,358,359,360,361,362,363,384,392,411,412,413,415,713,714,716,717,
     722,723,724,725,726,727,823,824,1432,1455,1648,2910,2911,4229,5029,
     # De Schwarzenholz aux familles de Herchenbach et de Bietschied
@@ -552,12 +552,12 @@ def extra_unions(n):
         if n in (dad,mum):raw(f'1 FAMS @F{f}@')
 
 death_refs[11112]=['RSRB146']
+death_refs.update({12:['CIV28E','L9'],13:['CIV28E','L9']})
 for n in sorted(ppl):
     p=ppl[n]
     person(n,p['given'],p['surname'],'M' if n==1 or n%2==0 else 'F',n in (1,3,7),'Willy' if n==4 else '')
     for ev,field,loc,refs in [('BIRT','birth','bp',birth_refs),('DEAT','death','dp',death_refs)]:
         if p[field] or p[loc]:event(ev,p[field],p[loc],refs.get(n,()))
-        elif ev=='DEAT' and n in (12,13):event('DEAT',refs=['L9'])
     if n==1:
         event('BAPM','18 OCT 1992','Merlebach (église de la Nativité)',['LV5'])
         text_line(2,'NOTE','Acte de baptême n° 88.')
@@ -574,6 +574,7 @@ for n in sorted(ppl):
         occupation('Plombier et commerçant',['P10','ENT2','ENT7','PPM29'])
         text_line(2,'NOTE','Métier indiqué par André Thomas. Sirene enregistre une entreprise de couverture et plomberie au nom de Guillaume Pieper.')
     if n==5:
+        occupation('Commerçante retraitée',['CIV28Y'])
         occupation('Entreprise individuelle de couverture à son nom',['ENT1','ENT6'],'FROM 26 OCT 1988 TO 31 MAR 1993','Freyming-Merlebach')
         text_line(2,'NOTE','Période d’inscription de l’entreprise. Les tâches exercées personnellement ne sont pas précisées.')
         raw('1 EVEN')
@@ -600,7 +601,6 @@ for n in sorted(ppl):
         occupation('Mineur',['JBV2','AN1','AN5'],'5 JAN 1927','Merlebach')
         event('NATU','5 JAN 1927',refs=['JBV1','JBV2','JBV5','JBV7','JBV8','ELC7','AN1','AN3','AN5'])
         text_line(2,'NOTE','Décret BB/34/458, document 11, f. 23. Dossier 15270 X 26, BB/11/9444. Remise de 17/20 des droits du sceau.')
-        raw('1 FAMS @F920001@')
     if n==11:
         raw('1 EVEN')
         raw('2 TYPE Réintégration dans la nationalité française')
@@ -608,7 +608,6 @@ for n in sorted(ppl):
         cite(['JBV3','JBV4','JBV6','JBV7','AN2','AN4','AN6'],2)
         text_line(2,'NOTE','Décret BB/34/458, document 8, f. 13. Dossier 15270 X 26, BB/11/9444. Remise totale des droits du sceau.')
     if n==6:
-        association(930004,'Sœur possible',['MH10','LY51','LY9'])
         association(930006,'Sœur possible',['MH10','T1','LY6'])
     if n==12:occupation('Mineur',['LMP5'],'1937','Merlebach')
     if n==13:
@@ -953,7 +952,6 @@ for n in sorted(ppl):
         text_line(1,'NOTE','Les tableaux W03 et W06 rattachent les quatre enfants à Gérard Pieper et Chantal Leydinger.')
         if 'FAM' not in p['sources']:cite(['FAM'])
     if p.get('leydinger'):text_line(1,'NOTE','Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.')
-    if p.get('breyer'):text_line(1,'NOTE','Filiation probable à confirmer. Ce chemin dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.')
     if p.get('fragile'):text_line(1,'NOTE','Piste fragile. Cette ascendance dépend de Mayeten Breinings. La chronologie du mariage proposé est incohérente. Aucune filiation à ce niveau n’est considérée comme établie.')
     elif p.get('hyp'):text_line(1,'NOTE','Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.')
     elif p.get('online'):text_line(1,'NOTE','Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.')
@@ -983,14 +981,14 @@ text_line(1,'NOTE','Frère possible de Lucien. L’index français fait ressorti
 cite(['LY49','MH10','MH14','LY15','LY16'])
 
 person(930004,'Anne Rose','LEYDINGER','F',private=False)
-event('BIRT','15 APR 1933','Merlebach',['LY3','LY60','LMP4'])
-event('DEAT','16 FEB 2025','Forbach',['LY9','LY60'])
+event('BIRT','15 APR 1933','Merlebach',['CIV28A','LY3','LY60','LMP4'])
+event('DEAT','16 FEB 2025','Forbach',['CIV28A','LY9','LY60'])
 raw('1 FAMS @F930002@')
-association(6,'Frère possible',['MH10','LY51','LY9'])
-text_line(1,'NOTE','Vérifier la filiation de l’épouse de Robert Pister dans le décès n° 101 de Forbach.')
+raw('1 FAMC @F6@')
+text_line(1,'NOTE','Le décès n° 101 nomme Émile Pierre Leydinger et Rose Walter, et la dit veuve de Robert Joseph Pister.')
 occupation('Restauration, rue Nationale',['PIS1','PIS2','PIS3'],location='Forbach')
 text_line(2,'NOTE','Le répertoire Sirene enregistre la fermeture de l’établissement au 25 décembre 1984.')
-cite(['LY51','LY9','LY60','PI1'])
+cite(['CIV28A','LY51','LY9','LY60','PI1'])
 person(930005,'Robert Joseph','PISTER','M',private=False)
 event('BIRT','25 JUN 1929','Freyming',['LY59'])
 event('DEAT','16 APR 2017','Stiring-Wendel',['LY59','LY51'])
@@ -1087,7 +1085,7 @@ for i,f,given,sex,birth,death,town,ref in collateral:
     extra_unions(i)
     if i==930013:raw('1 FAMS @F930005@')
     if i==930014:raw('1 FAMS @F930006@')
-    text_line(1,'NOTE',('Naissance déclarée par son père. ' if i in documented_children else 'Filiation proposée par Édouard Jacobs. ')+'La branche dépend du rattachement d’Yvette à Guillaume Breyer et Marie Kupper.')
+    text_line(1,'NOTE','Naissance déclarée par son père.' if i in documented_children else 'Filiation proposée par Édouard Jacobs.')
     cite(refs)
 for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     person(i,given,surname,sex,private=False)
@@ -1418,20 +1416,20 @@ cite(['KP18','KUX48','KUX49','KUX15'])
 person(920001,'Juliette','BREYER','F',private=False)
 extra_unions(920001)
 event('BIRT','9 NOV 1924','Merlebach',['BR2','JBV2','AN1','AN5','JBV5'])
-event('DEAT','3 JUL 2008','Creutzwald',['BR7','EG8','BR36'])
-raw('1 FAMC @F920001@')
-text_line(1,'NOTE','La feuille 23 du décret du 5 janvier 1927 la donne pour fille de Guillaume, sans nommer sa mère. Mariage à vérifier avec Marcel Lucas en 1946.')
-cite(['BR19','JBV2','AN1','BR2'])
+event('DEAT','3 JUL 2008','Creutzwald',['CIV28J','BR7','EG8','BR36'])
+raw('1 FAMC @F5@')
+text_line(1,'NOTE','Le décès n° 90 nomme Guillaume Breyer et Marie Kupper, et la dit veuve de Marcel Eugène Lucas.')
+cite(['CIV28J','BR19','JBV2','AN1','BR2'])
 
 person(920002,'Irène','LEYDINGER','F',private=False)
-event('BIRT','1 JUN 1926','Merlebach',['LY45','LY8'])
-event('DEAT','16 FEB 2015','Forbach',['LY45','LY46','IRF3','IRF1','IRF2'])
+event('BIRT','1 JUN 1926','Merlebach',['CIV28I','LY45','LY8'])
+event('DEAT','16 FEB 2015','Forbach',['CIV28I','LY45','LY46','IRF3','IRF1','IRF2'])
 raw('1 FAMC @F6@')
-raw('2 STAT challenged')
 raw('1 FAMS @F920002@')
 raw('1 FAMS @F920003@')
-text_line(1,'NOTE','Sœur probable de Lucien. La naissance Walter n° 74 et la reconnaissance n° 110 sont à comparer au décès n° 86 à Forbach. Dans l’index de 2015, les recherches avec Rose Walter et Gauthier Hewener concordent aussi bien avec Pierre qu’avec Émile comme prénom du père. Le nom des parents d’Irène reste à lire dans l’acte.')
-cite(['LY38','LY39','LY40','LY45','LY46','FI1','FI2','MH3','MH7','WLC38','WLC39','WLC40','WLC41','WLC42','WLC43'])
+occupation('Vendeuse retraitée',['CIV28I'])
+text_line(1,'NOTE','Fille d’Émile Pierre Leydinger et de Rose Walter, veuve de Gauthier Frédéric Jean Hewener. Restent à comparer la naissance Walter n° 74 et la reconnaissance n° 110, à Merlebach en 1926.')
+cite(['CIV28I','LY38','LY39','LY40','LY45','LY46','FI1','FI2','MH3','MH7','WLC38','WLC39','WLC40','WLC41','WLC42','WLC43'])
 
 person(920003,'Gauthier Frédéric Jean','HEWENER','M',private=False)
 event('BIRT','24 APR 1922','Freyming',['HWM2','LY41','HWM4'])
@@ -1696,7 +1694,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'PLAC',place('Hülzweiler (Sarre)' if f==966101 else 'Thalexweiler (Sarre)'))
         cite(['RSRT374'],2)
     extra_children(f)
-    if when or f in (960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303,969420):event('MARR',when,where,ref.split())
+    if when or f in (972003,960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303,969420):event('MARR',when,where,ref.split())
     if when and (971700<=f<=971761 or f in (964287,964288)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les relevés de Sarre.')
     if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311) or 969421<=f<=969423):
@@ -1783,10 +1781,6 @@ raw('1 HUSB @I940027@')
 raw('1 WIFE @I940028@')
 raw('1 CHIL @I940026@')
 cite(['BT7'])
-raw('0 @F920001@ FAM')
-raw('1 HUSB @I10@')
-raw('1 CHIL @I920001@')
-cite(['JBV2','AN1','AN5'])
 raw('0 @F920002@ FAM')
 raw('1 HUSB @I920003@')
 raw('1 WIFE @I920002@')
@@ -1821,7 +1815,9 @@ for (dad,mum),kids in links.items():
         cite(['TYS2','TYS4','TYS16','TYS8'])
     if key==63:raw('1 CHIL @I900104@')
     if key==3:raw('1 CHIL @I930001@')
+    if key==5:raw('1 CHIL @I920001@')
     if key==6:
+        raw('1 CHIL @I930004@')
         raw('1 CHIL @I920002@')
         raw('1 CHIL @I930003@')
     for i,f,*_ in collateral+other_children:
@@ -1873,8 +1869,8 @@ for (dad,mum),kids in links.items():
         text_line(1,'NOTE','Parents proposés de Joachim Pieper. Aucun acte familial de Lenzen ou de Rheinsberg vérifié.')
     if key==3 and not used:event('MARR',refs=['L9'])
     if key==6:
-        text_line(1,'NOTE','Filiation de Lucien établie par son acte de décès. Sa fille Chantal confirme que Rose Walter était sa mère. Les annonces d’Émile René et d’Hildegarde Émilie nomment le père seul. Les filiations d’Irène, Pierre Jean, Émile René et Hildegarde Émilie restent à vérifier dans les actes.')
-        cite(['FI1','MH3','LY46','LY49','MH14','MH10','LMP3','LMP5'])
+        text_line(1,'NOTE','Les décès de Lucien, Irène, Anne Rose et Émile René nomment leurs parents. Pour Pierre Jean et Hildegarde Émilie, la filiation reste à vérifier.')
+        cite(['CIV28I','CIV28A','CIV28E','FI1','MH3','LY46','LY49','MH14','MH10','LMP3','LMP5'])
     if key==3:
         text_line(1,'NOTE','Le livret confirme les parents de Chantal. Nicolas nomme aussi Patrick, Emmanuel, Christiane et Murielle dans la fratrie. L’avis de Patrick cite son frère et ses sœurs.')
         cite(['FOS1','FAM2','LY4','LY61','LV1'])
@@ -1888,7 +1884,9 @@ for (dad,mum),kids in links.items():
         text_line(1,'NOTE','Georges Walter et Anne Wussler, parents probables de Rose. Les recherches sur trois mariages convergent. La filiation reste à lire dans le mariage de 1928. La date de leur propre union est inconnue.')
         cite(['LY1','LY2','FI16','FI17','LY70','WUS1','WUS2','WUS7','WUS8'])
     if key==46:text_line(1,'NOTE','Le mariage de Nicolas et Marguerite à Eschwiller confirme le nom des parents du tailleur de pierre.')
-    if key==5:text_line(1,'NOTE','Marie Kupper, recherchée avec Guillaume Breyer, apparaît comme mère dans un décès à Forbach en 1997. Filiation très probable, à confirmer sur l’acte n° 379 d’Yvette.')
+    if key==5:
+        text_line(1,'NOTE','Les actes de décès d’Yvette à Forbach et de Juliette à Creutzwald nomment Guillaume Breyer et Marie Kupper comme parents.')
+        cite(['CIV28Y','CIV28J'])
     if key==7:text_line(1,'NOTE','Filiation de Liliane avec Joseph Crouvoisier et Élise Hubsch à confirmer.')
     if key==5029:text_line(1,'NOTE','Parents de Marie Merchen Manck incertains.')
     if any(ppl[k].get('fragile') for k in [dad,mum,*kids] if k):
@@ -1980,7 +1978,7 @@ for i,_,_,_,source,*_ in crouvoisier:
     assert child.count('1 FAMC @F14@')==1 and records['@F14@'].count(f'1 CHIL @I{i}@')==1
     assert f'2 SOUR @S{source}@' in child and '2 SOUR @SCF4@' in child
     assert child.count('1 BIRT')==child.count('1 DEAT')==1
-assert '2 STAT challenged' in records['@I7@'] and '2 STAT challenged' in records['@I5@']
+assert '2 STAT challenged' in records['@I7@'] and '2 STAT challenged' not in records['@I5@']
 assert {n for n,p in ppl.items() if p.get('breyer')}==set(ancestry(5,set()))-{5}
 assert '2 STAT challenged' not in records['@I46@']
 assert '2 DATE 25 OCT 1839' in records['@I46@']
@@ -2024,7 +2022,7 @@ for child,flag in [(12,'leydinger'),(13,'walter')]:
     assert '2 STAT challenged' in records[f'@I{child}@']
     assert {n for n,p in ppl.items() if p.get(flag)}==set(ancestry(child,set()))-{child}
 assert '2 STAT challenged' not in records['@I10@']
-assert '2 STAT challenged' in records['@I5@']
+assert '2 STAT challenged' not in records['@I5@']
 assert '1 BIRT' not in records['@I1892@']
 assert '2 STAT challenged' in records['@I116@']
 assert all('2 STAT challenged' not in records[f'@I{i}@'] for i in (1870,1871))
@@ -2067,15 +2065,19 @@ assert sum(line.startswith('1 CHIL ') for line in records['@F9@'])==14
 assert all(records['@F9@'].count(f'1 CHIL @I{i}@')==1 for i,*_ in muller)
 assert records['@I910006@'].count('1 FAMS @F910003@')==1
 assert all(sum(t.startswith('1 CHIL ') for t in records[f'@F{i}@'])==4 for i in [1,2])
-assert '2 STAT challenged' in records['@I920002@'] and '1 CHIL @I920002@' in records['@F6@']
+for child,family,proof in [(5,5,'Y'),(920001,5,'J'),(920002,6,'I'),(930004,6,'A'),(960038,6,'E'),(965679,960002,'S'),(965685,964232,'D'),(972001,960011,'G'),(972002,13,'O'),(972004,960010,'H'),(960036,972005,'M')]:
+    record=records[f'@I{child}@']
+    assert f'1 FAMC @F{family}@' in record and '2 STAT challenged' not in record,child
+    assert f'1 CHIL @I{child}@' in records[f'@F{family}@']
+    assert any('CIV28'+proof in line for line in record),child
 assert {'1 HUSB @I960040@','1 CHIL @I960042@','1 CHIL @I960132@','1 CHIL @I960133@'} <= set(records['@F964038@'])
 assert not any(item.startswith(('1 WIFE','1 MARR')) for item in records['@F964038@'])
-assert not any(item.startswith('1 WIFE') for item in records['@F920001@'])
+assert '@F920001@' not in records and '1 WIFE @I920001@' in records['@F972001@']
 added_relatives=sum(f'@I{i}@' in records for i in range(920001,920008))
 added_families=sum(f'@F{i}@' in records for i in range(920001,920005))
 added_relatives+=sum(f'@I{i}@' in records for i in range(930001,930029))
 added_families+=sum(f'@F{i}@' in records for i in range(930001,930011))
-assert (added_relatives,added_families)==(35,14)
+assert (added_relatives,added_families)==(35,13)
 for child in (930020,965699,965711,965712):
     assert '2 STAT challenged' in records[f'@I{child}@']
 assert '1 CHIL @I965699@' in records['@F930005@']
@@ -2163,7 +2165,7 @@ assert {'1 BAPM','2 DATE 30 JAN 1851','2 SOUR @SBWF3@'} <= set(records['@I969002
 for child in range(965707,965710):
     assert not any(line.startswith('1 FAMC') for line in records[f'@I{child}@'])
     assert '1 ASSO @I965699@' in records[f'@I{child}@']
-for child in (965679,965680,965683,965685,965686,965687,965688,965690,965692):
+for child in (965680,965683,965686,965687,965688,965690,965692):
     assert '2 STAT challenged' in records[f'@I{child}@']
 assert '1 WIFE @I965681@' not in records['@F964233@']
 for child in range(965695,965699):
@@ -2263,10 +2265,10 @@ assert '2 DATE 5 APR 1910' in records['@F960086@']
 for i in [930001,960259,960260,960261]:
     assert '2 STAT challenged' not in records[f'@I{i}@']
     assert f'1 CHIL @I{i}@' in records['@F3@']
-for i in [960038,960255,960256]:assert '2 STAT challenged' in records[f'@I{i}@']
+for i in [960255,960256]:assert '2 STAT challenged' in records[f'@I{i}@']
 for i in [930003,*[r[0] for r in collateral if r[0] not in documented_children]]:
     assert '2 STAT challenged' in records[f'@I{i}@']
-for i in [930004,930006]:
+for i in [930006]:
     assert f'1 ASSO @I{i}@' in records['@I6@']
     assert '1 ASSO @I6@' in records[f'@I{i}@']
     assert f'1 CHIL @I{i}@' not in records['@F6@']

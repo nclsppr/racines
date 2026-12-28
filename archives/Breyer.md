@@ -1,4 +1,4 @@
-# Marguerite Yvette Breyer • Filiation à établir
+# Marguerite Yvette Breyer et sa sœur Juliette
 
 Née le 30 janvier 1928, Marguerite Yvette Breyer est morte le 16 octobre 1997 à Forbach, à 69 ans. Le fichier Insee donne le numéro d’acte **379**. Le tableau familial place son mariage avec Friederic Guillaume Nicolas Pieper, dit Willy, le 27 août 1952 à Merlebach.
 
@@ -12,17 +12,23 @@ La [notice de Marguerite publiée par Libra Memoria](https://www.libramemoria.co
 
 [Parcourir les deux familles, génération par génération](https://racines.pieper.fr/#originesbreyer) · [Retrouver les dossiers des évacués de Merlebach](https://racines.pieper.fr/#civray)
 
-## Trois actes à croiser
+## Le décès d’Yvette et les registres de Merlebach
 
-1. [Forbach, décès n° 379 du 16 octobre 1997](https://www.forbach.fr/fr/cnie-passeport-etat-civil-population/extrait-d-acte-de-deces_-fo.html). Choisir « Copie intégrale », puis « Autre lien » et préciser « petit-fils ». Relever les noms des parents tels que le déclarant les a indiqués.
+1. **Forbach, décès n° 379 de 1997, copie intégrale délivrée le 28 décembre 2026** (CIV28Y). Yvette meurt le 16 octobre à 23 h 15. L’acte, dressé le 17 octobre à 15 h 50, la dit commerçante retraitée, « fille de Guillaume BREYER et de Marie KUPPER, décédés », veuve de Frédéric Guillaume Nicolas Pieper. La date de naissance et la commune concordent avec la table de Merlebach. [Lire le récit de Forbach](https://racines.pieper.fr/#mereyvette).
 2. [Freyming-Merlebach, naissance n° 24 du 30 janvier 1928](https://www.freyming-merlebach.fr/Votre-mairie/Vos-demarches/Etat-Civil-Population-Elections/Naissances.html). Demander la copie intégrale avec les mentions marginales. Contrôler le mariage de 1952 pour lever une éventuelle homonymie.
 3. [Mairie de Freyming-Merlebach](https://www.freyming-merlebach.fr/), mariage n° 80 du 27 août 1952 à Merlebach. Relever les parents des deux époux, leurs métiers et leurs domiciles. Si des divergences apparaissent, conserver chaque forme du nom avec sa source.
 
-## Pourquoi retenir Guillaume Breyer et Marie Kupper comme parents probables
+## Comment les index ont orienté la recherche
 
 Les recherches sur [Guillaume Breyer](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Guillaume+fnmo.1+ln.Breyer+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Marie+ln.Kupper&qrelatives=List) et [Marie Kupper](https://www.myheritage.fr/research?s=1&formId=master&formMode=1&useTranslation=1&exactSearch=&p=1&action=query&view_mode=card&qname=Name+fn.Marie+fnmo.1+ln.Kupper+lnmsrs.false&qrelatives-relative=Relative+rt.spouse+rn.*qrelative_relativeName&qrelative_relativeName=Name+fn.Guillaume+ln.Breyer&qrelatives=List) dans l’index français de l’état civil de MyHeritage affichent chacune un enfant né en 1928 et décédé en 1997. Les deux résultats peuvent provenir du même acte. Le nom de l’enfant reste masqué dans l’aperçu.
 
-Le fichier national Insee de 1997 contient une seule ligne commençant par `BREYER*`, celle de Marguerite Yvette. L’index français de MyHeritage contient aussi à son nom une notice de 1928 à 1997 avec deux rubriques relatives aux parents. Cette convergence justifie une branche provisoire dans l’éventail. Le GEDCOM conserve la réserve sur le lien familial sous `FAMC` avec `STAT challenged`. La comparaison avec les actes indiqués plus haut reste nécessaire.
+Le fichier national Insee de 1997 contient une seule ligne commençant par `BREYER*`, celle de Marguerite Yvette. L’index français de MyHeritage contient aussi à son nom une notice de 1928 à 1997 avec deux rubriques relatives aux parents. Ces résultats ont conduit à la demande du décès n° 379. La copie intégrale établit la filiation d’Yvette. Les générations plus anciennes conservent chacune leur niveau de preuve.
+
+## Les deux sœurs dans les registres
+
+**Creutzwald, décès n° 90 de 2008, copie délivrée le 28 décembre 2026** (CIV28J). Juliette Breyer est née le 9 novembre 1924 à Merlebach. Son décès du 3 juillet 2008 la dit fille de Guillaume Breyer et Marie Kupper et veuve de Marcel Eugène Lucas. Le rapprochement avec l’acte de Forbach identifie la sœur aînée d’Yvette.
+
+La [table des mariages de Merlebach, vue 499](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/499) réunit Marcel Lucas et Juliette Breyer le 26 avril 1946, sous le n° 27. Le texte du mariage permettra de comparer la date de naissance de la mariée à celle du 9 novembre 1924. [Lire le récit de Creutzwald](https://racines.pieper.fr/#juliettecreutzwald).
 
 ## À Merlebach, deux décrets le même jour
 
@@ -54,7 +60,7 @@ Au décès de [Jean en 1934](https://kiosque.limedia.fr/ark:/31124/dfk056gb3d68z
 
 ## La veuve de Grégoire, le frère et le témoin
 
-Dans la branche présumée de Marie Kupper, la double dispense de 1778 suggère deux chemins de parenté. Les extraits du registre de Schalbach reproduits par Wm. L. Gann permettent de contrôler une partie du premier.
+Dans la branche de Marie Kupper, la double dispense de 1778 suggère deux chemins de parenté. Les extraits du registre de Schalbach reproduits par Wm. L. Gann permettent de contrôler une partie du premier.
 
 - Le [7 février 1702](https://houseofgann.com/genealogy/showmedia.php?mediaID=1414&medialinkID=1447), Anne Marguerite Pieffer épouse Grégoire Onderainer. Jean Adam et Magdelaine Leyman sont les parents de la mariée. Le [1ᵉʳ avril 1704](https://houseofgann.com/genealogy/showmedia.php?mediaID=1417&medialinkID=1450), le curé les nomme comme parents de Matthieu, le troisième marié de la page.
 - En [avril 1711](https://houseofgann.com/genealogy/showmedia.php?mediaID=1422&medialinkID=1455), la mention de Grégoire permet de reconnaître sa veuve dans l’épouse de George Schirman. On lit plutôt 17 sur la copie, contre 14 dans les relevés. Le jour reste en suspens. Aux deux noces, un témoin se nomme Matthieu. Sa parenté avec la mariée reste à vérifier.
@@ -116,7 +122,7 @@ Les [index des décès de la famille Breyer](https://www.acte-deces.fr/recherche
 
 Le décès du 9 septembre 1947 porte le numéro 74 sous [Marie Breyer](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/517) et sous [Marie Muller](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/538). La [naissance de Maria Müller du 24 mai 1897, n° 18](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/249) donne en marge son mariage à Ludweiler avec Jacques Breyer et son décès en 1947. Il s’agit donc d’une autre personne que la [Marie Breyer née le 3 avril 1921](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/196). Le même double classement se retrouve pour Marguerite Muller, mère de Willy, inscrite aussi sous [Pieper](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/541) le 8 janvier 1951, n° 9.
 
-Le [registre de 1899](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) donne les parents de Maria Kupper, Nikolaus Kupper et Anna Pfeiffer. La marge fixe son décès au 4 juin 1971. On retrouve le couple au [mariage du 12 avril 1894](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18), avec [les signatures](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/19). Cette filiation est celle de Maria. Le lien avec Yvette reste ouvert.
+Le [registre de 1899](https://www.archives57.com/ark:/23948/1174168.1825807/dao/0/285) donne les parents de Maria Kupper, Nikolaus Kupper et Anna Pfeiffer. La marge fixe son décès au 4 juin 1971. On retrouve le couple au [mariage du 12 avril 1894](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/18), avec [les signatures](https://www.archives57.com/ark:/23948/1490172.1825806/dao/0/19). La copie intégrale du décès de leur petite-fille Yvette complète cette filiation.
 
 [Lire les pistes concernant Juliette et Catherine Irène](https://racines.pieper.fr/#breyer) · [Retrouver Yvette et Micheline à Sainte-Barbe](https://racines.pieper.fr/#yvette)
 
@@ -128,7 +134,7 @@ Dans le [journal du 29 juin 1932, p. 10](https://kiosque.limedia.fr/ark:/79345/d
 
 ## Une activité au nom d’Yvette
 
-[La fiche Sirene de Guillaume Pieper](https://recherche-entreprises.api.gouv.fr/search?q=655972875) enregistre une activité de couverture et plomberie rue de Forbach. Le 25 octobre 1988, Willy décède. Le lendemain, l’Insee enregistre [une entreprise individuelle de couverture au nom d’Yvette Marguerite Pieper née Breyer](https://recherche-entreprises.api.gouv.fr/search?q=349922526), à la même adresse professionnelle. Elle reste inscrite jusqu’au 31 mars 1993. La proximité des dates et du lieu suggère que l’activité familiale s’est poursuivie. Les modalités de cette éventuelle reprise et les tâches qu’Yvette assumait elle-même restent à établir.
+[La fiche Sirene de Guillaume Pieper](https://recherche-entreprises.api.gouv.fr/search?q=655972875) enregistre une activité de couverture et plomberie rue de Forbach. Le 25 octobre 1988, Willy décède. Le lendemain, l’Insee enregistre [une entreprise individuelle de couverture au nom d’Yvette Marguerite Pieper née Breyer](https://recherche-entreprises.api.gouv.fr/search?q=349922526), à la même adresse professionnelle. Elle reste inscrite jusqu’au 31 mars 1993. La proximité des dates et du lieu suggère que l’activité familiale s’est poursuivie. L’acte de décès de 1997 qualifie Yvette de commerçante retraitée. Les modalités de cette éventuelle reprise et les tâches qu’Yvette assumait elle-même restent à établir.
 
 [Découvrir l’atelier et le parcours d’Albert](https://racines.pieper.fr/#atelier)
 

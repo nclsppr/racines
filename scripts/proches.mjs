@@ -531,14 +531,14 @@ assert.equal(kinship.get(960033).get(960029).role,'Grand-père');
 assert.equal(kinship.get(960029).get(960031).role,'Enfants');
 assert(!kinship.get(960031).has(960033));
 assert(!kinship.get(960031).has(960030));
-for(const id of [960038,960255]){
+for(const id of [960255]){
  assert(kinship.get(id).get(12).possible);
  assert(kinship.get(id).get(13).possible);
 }
-assert.equal(kinship.get(6).get(960038).possible,true);
-assert.equal(kinship.get(920001).get(960037).possible,true);
+assert.equal(kinship.get(6).get(960038).possible,false);
+assert.equal(kinship.get(920001).get(960037).possible,false);
 assert.equal(kinship.get(930003).get(960036).possible,true);
-assert.equal(relatives[960036].died,'');
+assert.equal(relatives[960036].died,'2 avril 2008');
 assert(relatives[960036].sources.includes('MOS1'));
 assert.equal(relatives[965076].born,'6 mai 1938');
 assert(kinship.get(965076).get(965070).possible);
@@ -552,11 +552,19 @@ assert(!kinship.get(965702).has(965707));
 assert(kinship.get(965699).get(965707).role==='Petits-enfants');
 assert(dossiers.parentsrose.sections[passagesDirects.felixspaeth[1]][2].includes('RWG28'));
 assert.equal(kinship.get(930022).get(930004).role,'Parents');
-assert.equal(kinship.get(930004).get(6).possible,true);
-assert.equal(kinship.get(920001).get(5).possible,true);
+assert.equal(kinship.get(930004).get(6).possible,false);
+assert.equal(kinship.get(920001).get(5).possible,false);
 assert(!kinship.get(930008).has(930006));
 assert(!kinship.get(930024).has(930023));
-assert(!kinship.get(920001).has(11));
+for(const [id,father,mother] of [[920001,10,11],[920002,12,13],[960038,12,13],[930004,12,13],
+ [972001,960001,960027],[972002,26,27],[972004,960026,940006],[960036,972005,972006],
+ [965679,960005,960007],[965685,965683,965684]]){
+ assert.deepEqual(parentsOf(id),[father,mother]);
+ assert(!disputed.has(id));
+}
+assert(disputed.has(13)&&disputed.has(12));
+assert(kinship.get(972002).get(13).possible);
+assert(kinship.get(920001).has(11));
 for(const id of [930001,960259,960260,960261]){
  for(const parent of [6,7])assert.equal(kinship.get(id).get(parent).possible,false);
  assert.equal(kinship.get(id).get(3).possible,false);
@@ -714,7 +722,7 @@ assert.equal(relatives[965747].born,'13 mars 1911');
 assert(relatives[965744].occupation.includes('Légion étrangère'));
 assert(kinship.get(965744).get(965745).possible);
 assert(kinship.get(965736).get(672).possible);
-assert(!kinship.get(920001).has(11));
+assert(kinship.get(920001).has(11));
 for(const code of ['LY23','MND1','J31F41'])assert(mohrNames().includes(S[code].url));
 assert(kinzigGenerations().includes('Magdalena Bayer'));
 assert(wusslerBirths().includes('Acte n° 204'));
@@ -911,9 +919,10 @@ assert(!lineage(13).includes('969006'));
 assert(!levels(1,parentsOf).flat().some(([id])=>!P[id]));
 assert.deepEqual(levels(969303,parentsOf).map(row=>row.length),[2,4,8]);
 assert.equal(kinzigLine(969303),georgWithLeads);
-assert(!datesInScope().some(a=>a.p.id===930004||a.p.id===49));
+assert(datesInScope().some(a=>a.p.id===930004));
+assert(!datesInScope().some(a=>a.p.id===49));
 assert(!chrono().includes('Lien à vérifier'));
-assert(!kinLinks(6).includes('930004'));
+assert(kinLinks(6).includes('930004'));
 assert(kinLinks(1).includes('900001'));
 assert(!Object.values(images).some(path=>path.includes('livret')));
 assert.equal(dossiers.livret.sections.length,6);

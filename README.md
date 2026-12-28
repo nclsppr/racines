@@ -4,6 +4,10 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## À lire
 
+**28 décembre 2026** · [Dix actes dans sept communes](archives/Actes-2026-12-28.md). Les décès d’[Yvette](https://racines.pieper.fr/#mereyvette) et de [Juliette](https://racines.pieper.fr/#juliettecreutzwald) confirment les noms de Guillaume Breyer et de Marie Kupper. [Irène, Émile René et Anne Rose](https://racines.pieper.fr/#enfantsderose) sont les aînés de Lucien. Le décès de leur frère en 1982 indique que leurs deux parents étaient déjà décédés.
+
+[Le testament de Valentin Metzinger à Ljubljana](archives/Ljubljana-1759.md) figure sous le nom de Menzinger, à la date du 9 mars 1759. L’index signale une Maria Melling à la même page. Son identification reste ouverte.
+
 [Le mariage de Jacob Mohr et Anna Weiß, le 18 janvier 1882](https://racines.pieper.fr/#schwarzenholz) · [Dossier imprimable de trois pages](public/assets/actes/saarwellingen-1882-4.pdf) · [Photographies et lecture de l’acte](archives/Schwarzenholz-1882.md)
 
 Le registre nomme Elisabeth Mohr, mère de Jacob, et confirme les parents d’Anna. Les [recherches du 27 décembre](archives/Registres-2026-12-27.md) distinguent cette avancée des onze autres fiches ajoutées sous réserve. Voir les [pistes maternelles](archives/Pistes-maternelles.md) et les [tables et reconstitutions des branches paternelles](archives/Pistes-paternelles.md).
@@ -152,7 +156,7 @@ Un [rapprochement à vérifier à Bietschied](https://racines.pieper.fr/#bietsch
 
 Accès direct aux [métiers](https://racines.pieper.fr/#metiers), aux [photos](https://racines.pieper.fr/#photos), aux [sources](https://racines.pieper.fr/#sources) et aux [modèles de demandes](https://racines.pieper.fr/#demarches).
 
-Les 531 fiches qui passent par Guillaume Breyer et Marie Kupper dépendent de la confirmation de leur lien avec Yvette. La branche de Lucien comprend 239 fiches qui dépendent de la filiation d’Émile, dont trois communes avec la branche Breyer, et deux qui dépendent de celle de Rose. Les 277 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
+Les décès d’Yvette et de sa sœur Juliette confirment la première filiation vers les 531 fiches de la branche Breyer et Kupper. Chaque lien plus ancien garde son propre niveau de preuve. La branche de Lucien comprend 239 fiches qui dépendent de la filiation d’Émile, dont trois communes avec la branche Breyer, et deux qui dépendent de celle de Rose. Les 277 fiches de la branche présumée de Liliane dépendent d’un lien à confirmer. Les familles que les registres établissent en amont de cette incertitude sont documentées séparément.
 
 ### Lire les hypothèses dans l’arbre
 
@@ -166,7 +170,7 @@ Le dossier `public` contient tout le site. Aucun service applicatif, outil de co
 
 ### Le film
 
-[Qui se souvient ?](https://racines.pieper.fr/questions) réunit treize questions que les registres laissent sans réponse. Trois d’entre elles concernent 1 049 fiches en comptant les liens communs à deux branches. La page s’envoie, se remplit depuis un téléphone ou s’imprime sur quatre pages. Les questions sont dans `public/questions.js`. Quand un lien est confirmé, retirer la question correspondante.
+[Qui se souvient ?](https://racines.pieper.fr/questions) réunit douze questions que les registres laissent sans réponse. Deux d’entre elles concernent 518 fiches. La page s’envoie, se remplit depuis un téléphone ou s’imprime sur quatre pages. Les questions sont dans `public/questions.js`. Quand un lien est confirmé, retirer la question correspondante.
 
 [Les noms de l’arbre](https://racines.pieper.fr/noms) range de A à Z les noms de famille des ancêtres, avec leurs villages et leurs dates. Un cousin peut ainsi trouver le site avec un moteur de recherche. `node scripts/noms.mjs` écrit cette page, et la publication la remet à jour.
 
@@ -192,8 +196,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 6951 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 4153 personnes, dont 1425 fiches dans l’ascendance et 2728 proches, réparties sur 1556 familles
+- [Index des 6966 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Fichier GEDCOM](exports/Racines-Pieper.ged) avec 4159 personnes, dont 1425 fiches dans l’ascendance et 2734 proches, réparties sur 1558 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

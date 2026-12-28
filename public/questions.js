@@ -1,15 +1,12 @@
 // Questions for the family. No register holds these answers: they are in a drawer, an album or someone's memory.
 // The page can be sent, answered from a phone, or printed and filled in by hand.
 const asks=[
- // The three answers most ancestors hang on. `on` names the flags of the records waiting behind the link.
- {q:'Comment s’appelaient les parents d’Yvette Breyer ?',on:['breyer'],id:5,
-  know:'Sans doute Guillaume Breyer et Marie Kupper, mariés à Merlebach le 2 juin 1920. Aucun acte retrouvé ne les nomme encore comme ses parents.',
-  look:'Le livret de famille d’Yvette et Willy, mariés à Merlebach le 27 août 1952. Ou le faire-part de Marie Kupper, morte en juin 1971.'},
+ // The two questions on parentage. Each flag in `on` identifies records depending on the link.
  {q:'Comment s’appelaient les parents de Liliane Crouvoisier ?',on:['hyp'],id:7,
   know:'Sans doute Joseph Crouvoisier et Élise Hubsch, mariés à Riedseltz le 22 mai 1923. Trois arbres le disent, aucun acte ne le montre encore.',
   look:'Le livret de famille de Lucien et Liliane. Ou les faire-part de Joseph, mort en janvier 1981, et d’Élise, morte en juin 1995.'},
  {q:'Où reposent Émile Leydinger et Rose Walter ?',on:['leydinger','walter'],id:12,
-  know:'Ils se marient à Freyming le 22 août 1928. Leurs parents sont sans doute Jean Leydinger et Marguerite Mohr pour lui, Georges Walter et Anne Wussler pour elle.',
+  know:'Ils se marient à Freyming le 22 août 1928. À la mort de leur fils Émile René, le 9 août 1982, tous deux sont déjà décédés. Leurs parents sont sans doute Jean Leydinger et Marguerite Mohr pour lui, Georges Walter et Anne Wussler pour elle.',
   look:'Leur livret de famille, ou une photo de leur tombe. Les dates gravées mèneraient à leurs actes de décès, qui nomment d’ordinaire les parents.'},
  // Faces to name. The numbers are places in the album.
  {q:'Où sont Yvette et Micheline ?',photos:[7,8],
@@ -41,12 +38,12 @@ function asksPage(){
  const card=(a,i)=>{
   const more=a.id?`<button class="under" data-id="${a.id}">Voir sa fiche ${ic('next')}</button>`:a.dossier?`<button class="under" data-dossier="${a.dossier[0]}" data-section="${a.dossier[1]}">Ce qu’on sait déjà ${ic('next')}</button>`:'';
   const pictures=a.photos?`<div class="ask-photos">${a.photos.map(n=>`<button data-photo="${n}" aria-label="Agrandir : ${e(gallery[n][1])}">${img(gallery[n][0],gallery[n][1],'loading="lazy"')}</button>`).join('')}${a.detail?`<button data-photo="${a.photos[0]}" aria-label="Agrandir : ${e(gallery[a.photos[0]][1])}">${img(a.detail,'Le col et l’insigne, agrandis','loading="lazy"')}</button>`:''}</div>`:'';
-  return `<li class="ask${a.on?' key':a.photos?a.detail?' pair close':a.photos.length>1?' pair':a.tall?' tall':' face':' tale'}" id="question-${i+1}">${pictures}<div>${a.on?`<p class="ask-count"><b>${waitingOn(a)}</b> ancêtres en attente</p>`:''}<h3>${a.q}</h3><p>${glue(a.know)}</p>${a.also?`<p>${glue(a.also)}</p>`:''}${a.look?`<p class="ask-look"><b>À chercher</b> ${glue(a.look)}</p>`:''}<div class="ask-lines" aria-hidden="true"><i></i><i></i><i></i></div><div class="row"><button class="pill" data-ask="${i}"><span>Répondre</span></button>${more}</div></div></li>`};
+  return `<li class="ask${a.on?' key':a.photos?a.detail?' pair close':a.photos.length>1?' pair':a.tall?' tall':' face':' tale'}" id="question-${i+1}">${pictures}<div>${a.on?`<p class="ask-count"><b>${waitingOn(a)}</b> fiches en attente</p>`:''}<h3>${a.q}</h3><p>${glue(a.know)}</p>${a.also?`<p>${glue(a.also)}</p>`:''}${a.look?`<p class="ask-look"><b>À chercher</b> ${glue(a.look)}</p>`:''}<div class="ask-lines" aria-hidden="true"><i></i><i></i><i></i></div><div class="row"><button class="pill" data-ask="${i}"><span>Répondre</span></button>${more}</div></div></li>`};
  const part=(title,text,test)=>`<h2>${title}</h2><p class="ask-lead">${text}</p><ol class="ask-list">${asks.map((a,i)=>test(a)?card(a,i):'').join('')}</ol>`;
  return `<section class="asks"><div class="ask-top"><h2>Qui se souvient ?</h2><p class="ask-lead">Certaines réponses ne sont dans aucun registre. Elles dorment dans un tiroir, dans un album ou dans la mémoire de quelqu’un. Une réponse partielle aide déjà.</p>
  <div class="row"><button class="btn" data-act="send-asks">${ic('external')}<span>Envoyer ces questions</span></button><button class="pill" data-act="print">${ic('file')}<span>Imprimer la liste</span></button></div>
  <p class="sm">« Répondre » prépare un message. Vous choisissez à qui l’envoyer. Rien n’est enregistré sur ce site.</p></div>
- ${part('Trois réponses pour '+thousands(asksWeight())+' ancêtres','Sur '+thousands(people.length-1)+' ancêtres, '+thousands(asksWeight())+' dépendent de trois liens qu’aucun acte ne prouve encore. Un nom donné de mémoire oriente la recherche. Un papier la termine.',a=>a.on)}
+ ${part('Deux réponses pour '+thousands(asksWeight())+' fiches','Ces branches dépendent des parents de Liliane, d’Émile et de Rose. Un nom donné de mémoire peut orienter la recherche. Un livret de famille peut confirmer le lien.',a=>a.on)}
  ${part('Des visages à nommer','<span class="on-screen">Touchez une photo pour l’agrandir.</span>',a=>a.photos)}
  ${part('Des souvenirs à raconter','Pas besoin de papier pour celles-ci.',a=>!a.on&&!a.photos)}
  <p class="ask-foot">Merci de rendre cette feuille à la personne qui vous l’a donnée. Les réponses rejoindront l’arbre de la famille, sur racines.pieper.fr</p></section>`;

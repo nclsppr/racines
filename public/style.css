@@ -656,7 +656,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .asks .btn,.asks .pill{display:inline-flex;align-items:center;gap:9px}
 .ask-list{list-style:none;margin:clamp(24px,3vw,44px) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(40px,4.6vw,72px) clamp(22px,3vw,48px)}
 .ask{grid-column:span 3;min-width:0}
-.ask.key{grid-column:span 2}
+.ask.key{grid-column:span 3}
 .asks .ask-count{font:500 15px/1.2 Barlow,sans-serif;color:var(--muted);margin:0 0 16px}
 .ask-count b{display:block;font:600 clamp(76px,8.4vw,128px)/.82 var(--big);color:var(--accent);margin-bottom:10px}
 .ask-look b{font-weight:500;color:var(--accent)}

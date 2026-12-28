@@ -160,7 +160,7 @@ const kinSections={
   bachrahling:[960250,960252,960251,960253],fery:[960245,960246,960247,960248,960249,960228],deuxhauswald:[960254],annefreyming:[960003],johann:[940010],
   onclesbach:[960228,960245,960230,960231,960243,960244,960246],
   josephpfeiffer:[960225,960226,960227],josephreb:[960228,960229],thal:[960230,960231],annebach:[960232,960233,960234,960235],hauswald:[960235],
-  marierosemoser:[930003,960036],monteurfluck:[965076,965074,965070,965069],
+  marierosemoser:[930003,960036,972005,972006],monteurfluck:[965076,965074,965070,965069],
   soeurskupper:[930011,930012,965067,965068],enfantsmuller:[930011,965067,965069,965070,965071],margueritejulie:[930012,965068,965072],guillaumeauguste:[965073],
   flucktomczak:[965069,965070,965074,965075],thannenkirch:[965074],saintromain:[930012,965072],savigne:[960286,940003],
   soeursmetzen:[965013,965014,965015,965016],jungfernhof:[965035,965041],pretdunfoin:[965018,965038],
@@ -304,6 +304,7 @@ const kinSections={
  baguesjean:[960256],
  sectionalbrecht:[930013, 930020],
  noelerich:[960005,24,25], salairesmine:[12,24], retraitesjean:[24,12], registre219:[26,27,13], merlenbach:[26,27],
+ mereyvette:[5,10,11,920001],indicesyvette:[5,10,11],juliettecreutzwald:[920001,960037,5,10,11],
  decrets:[10,11,920001,5], wehrden1738:[672,673,336,965736,965737,21,10], bousdifferten:[965738,965739,965740,965741,965742],
  lorsong:[965742,965743,965748,965749,965750,965751,965758,965759], saintcharles:[965753,965755,965757], noceslorson:[965753,965754,965755,965756],
  deuxnocesanne:[1479,1472,960471,1478], troisnocesschalbach:[1472,1473,2944,2945,960464,960465,960466,960467],
@@ -762,7 +763,7 @@ const kinSections={
  deuxfoisleber:[971679, 971668, 971672, 971682, 971683, 971669, 971680, 971681],
  annabarbara1735:[971662, 971665, 971666, 971674, 971675, 971676, 971677],
  stiringcharente:[940006, 960026],
- rinner1937:[940006, 960026],
+ rinner1937:[940006,960026,972004],
  frieda1914:[969737, 969736, 969738],
  tuteurfrieda:[969738, 969737, 969736],
  ruelongue1914:[969738],
@@ -827,7 +828,7 @@ const kinSections={
  foret:[960099,960100,960101,960102],deuxtailleurs:[960098,960105,960103,960104],mittersheim:[960158,960159,960162],veuvepeifer:[960166],
  bircker:[960088,960109,960155],dorothee:[960088,960109],margueritekling:[960039],
  houlle:[960001,960027],brambauer:[960004,960028,960029],guenviller:[960029,960030,960031,960032,960033,960034,960035],
- rene:[960038,960029],
+ enfantsderose:[12,13,920002,960038,930004,6],gilbert:[972001,960001,960027],georgesodile:[972002,972003,26,27],rene:[960038,960029],
  septenfants:[940010,960001,960002,960003,960004,960005],porta:[940010,960006,960008,960009],
  ritchen:[960005,960007,960010,960011],mariette:[960002,960012,960013,960014],hoffmann:[960015,960016,960017],
  deuxfamilles:[960018,960019,960020,960021,960022,960023,960024],mank:[940008,960025],rinner:[940006,960026],
@@ -922,7 +923,6 @@ const parentReviews=new Map([
  [393,{grade:'Possible',story:'originesleydinger',section:135,why:'Le baptême proposé en 1755 et le mariage de 1797 restent à vérifier à Forbach.'}],
  ...[394,395].map(id=>[id,{grade:'Possible',story:'originesleydinger',section:38,why:'Les dates de décès du couple et le nom de sa fille concordent avec la compilation Dancourt–Boudry. Les actes nommant les parents restent à lire.'}]),
  ...[785,1570,3140].map(id=>[id,{grade:'Possible',story:'originesleydinger',section:134,why:'Ces trois générations de la Forêt-Noire viennent d’une même compilation. Le premier lien à vérifier est le baptême de Gertrud à Urach en 1722.'}]),
- [5,{grade:'Probable',story:'originesbreyer',section:76,why:'Les index de décès concordent sur Marie Kupper et Guillaume Breyer. Le décès n° 379 de Forbach permettrait de vérifier la filiation.'}],
  [7,{grade:'Possible',story:'liliane',section:0,why:'Trois arbres proposent Joseph Crouvoisier et Élise Hubsch. Leur mariage est documenté. Il reste à lire un acte nommant Liliane comme leur fille.'}],
  [3078,{grade:'Possible',story:'originesleydinger',section:186,why:'Le mariage de Jean nomme son père Jean Adam. L’étape suivante vers Georges Eblinger et Jeanne Chatel repose sur un arbre dont il reste à retrouver les sources.'}],
  [6156,{grade:'Possible',story:'originesleydinger',section:187,why:'La piste de 1618 est antérieure au début du registre numérisé de Valmunster. Les parents de Georges restent à vérifier.'}],
@@ -1011,7 +1011,7 @@ function sharedWith(id,trail){
 }
 function bondOf(id){
  if(P[id]){
-  if(P[id].breyer&&P[id].leydinger)return 'Deux lignées proposées, l’une par Yvette et l’autre par Lucien. Les numéros Sosa indiquent les différentes places dans l’arbre.';
+  if(P[id].breyer&&P[id].leydinger)return 'La parenté entre les branches d’Yvette et de Lucien reste à vérifier. Les numéros Sosa indiquent les différentes places dans l’arbre.';
   const a=pathFor(id),g=a.length,F=femaleOf(id);
   const role=['','',F?'Mère':'Père',F?'Grand-mère':'Grand-père',F?'Arrière-grand-mère':'Arrière-grand-père',F?'Arrière-arrière-grand-mère':'Arrière-arrière-grand-père'][g]||(F?'Aïeule directe':'Aïeul direct')+', '+(g-1)+' générations au-dessus de la fratrie';
   return role+(g>3?', du côté '+ofName(P[a[1]].given.split(' ')[0])+(g>4?' par '+short(P[a[2]]):''):'');
