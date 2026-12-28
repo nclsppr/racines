@@ -8,6 +8,8 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 [Le contrôle des filiations](archives/Controles-2026-12-28.md) revient sur quatre naissances avant mariage et sur les dates de Neipel et de Werbeln. Voir aussi les [trois décrets de Moselle](archives/Moselle-2026-12-28.md) et les [deux Jacob d’Umhausen](archives/Umhausen-2026.md).
 
+**28 décembre 2026 · [Le peloton 91 à Dieuze](archives/Dieuze-1931-1941.md)**. [Les trois actes de naissance](https://racines.pieper.fr/#fratriecl) nomment Joseph Crouvoisier et Élise Hubsch. Le registre de 1931 précise le peloton de Joseph. Celui de 1941 reprend le mariage à Riedseltz. Le rattachement de Liliane reste ouvert. [La recherche de Sylvain](archives/Sylvain-Crouvoisier.md) couvre les 24 fichiers de décès de 1992 à 2015. À [Moyeuvre-Grande](https://racines.pieper.fr/#jacquesanne), les parents d’Anna sont Jakob Leidinger et Anne Steffen.
+
 **28 décembre 2026** · [Dix actes dans sept communes](archives/Actes-2026-12-28.md). Les décès d’[Yvette](https://racines.pieper.fr/#mereyvette) et de [Juliette](https://racines.pieper.fr/#juliettecreutzwald) confirment les noms de Guillaume Breyer et de Marie Kupper. [Irène, Émile René et Anne Rose](https://racines.pieper.fr/#enfantsderose) sont les aînés de Lucien. Le décès de leur frère en 1982 indique que leurs deux parents étaient déjà décédés.
 
 [Le testament de Valentin Metzinger à Ljubljana](archives/Ljubljana-1759.md) figure sous le nom de Menzinger, à la date du 9 mars 1759. L’index signale une Maria Melling à la même page. Son identification reste ouverte.
@@ -202,7 +204,7 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 6982 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 6987 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4167 personnes, dont 1425 fiches dans l’ascendance et 2742 proches, réparties sur 1558 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)

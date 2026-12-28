@@ -490,10 +490,15 @@
 2 STAT challenged
 1 FAMS @F3@
 1 NOTE Le livret de Gérard et Chantal nomme Lucien Armand Leydinger et Liliane Marguerite Crouvoisier comme parents de la mariée. La copie intégrale du décès de Lucien confirme les prénoms de Liliane et l’orthographe Crouvoisier. Troi
-2 CONC s arbres lui donnent les mêmes parents. Les actes de Joseph et d’Élisabeth confirment leur union. Il manque encore un acte qui les nomme comme parents de Liliane. Nicolas se souvient de Sylvain, un frère cadet. Cette piste reste dis
-2 CONC tincte des neuf noms proposés par les arbres. Une Liliane âgée de cinq ans figure sur la liste du train n° 55 en 1940 avec un groupe de sept Crouvoisier de Dieuze. L’acte de décès de Lucien donne à son épouse les prénoms Lilia
-2 CONC ne Marguerite. La jeune voyageuse pourrait être Liliane Marie Adrienne, inscrite à Metz en mars 1935. Les deux identités restent distinctes. Nicolas confirme que Patrick Leydinger, né en 1959, est le frère de Chantal. Le livret nomm
-2 CONC e les parents de Chantal et l’avis de Patrick cite M. et Mme Lucien Leydinger. La fratrie de Chantal comprend aussi Emmanuel Leydinger, Christiane Bros et Murielle Bon.
+2 CONC s arbres lui donnent les mêmes parents. Les actes de Joseph et d’Élise confirment leur union. Il manque encore un acte qui les nomme comme parents de Liliane. Les naissances de Dieuze nomment trois enfants de Joseph et d’Élise, Ma
+2 CONC rie-Thérèse Élisabeth, François Laurent et Roland Alfred. Elles ne donnent pas la filiation de Liliane. Nicolas se souvient de Sylvain, frère cadet de Liliane, décédé quand Nicolas était jeune. François Laurent était déjà mo
+2 CONC rt en 1944. Dans les fichiers des décès de 1992 à 2015, aucune des 22 personnes portant le nom Crouvoisier n’a Sylvain parmi ses prénoms. Une Liliane âgée de cinq ans figure sur la liste du train n° 55 en 1940 avec un groupe d
+2 CONC e sept Crouvoisier de Dieuze. L’acte de décès de Lucien donne à son épouse les prénoms Liliane Marguerite. La jeune voyageuse pourrait être Liliane Marie Adrienne, inscrite à Metz en mars 1935. Les deux identités restent distin
+2 CONC ctes. Nicolas confirme que Patrick Leydinger, né en 1959, est le frère de Chantal. Le livret nomme les parents de Chantal et l’avis de Patrick cite M. et Mme Lucien Leydinger. La fratrie de Chantal comprend aussi Emmanuel Leydinger
+2 CONC , Christiane Bros et Murielle Bon.
+1 SOUR @SDIE31@
+1 SOUR @SDIE33@
+1 SOUR @SDIE41@
 1 SOUR @SFAM2@
 1 SOUR @SFAM3@
 1 SOUR @SFAM4@
@@ -530,6 +535,7 @@
 1 SOUR @SCF6@
 1 SOUR @SCF7@
 1 SOUR @SCF8@
+1 SOUR @SSYL28@
 0 @I8@ INDI
 1 NAME Auguste /PIEPER/
 2 GIVN Auguste
@@ -1121,18 +1127,38 @@
 2 SOUR @SICR14@
 2 SOUR @SICR15@
 2 SOUR @SICR16@
-1 OCCU Gendarme à cheval
+1 OCCU Garde républicain, peloton 91
+2 DATE 5 MAR 1931
 2 PLAC Dieuze
+2 SOUR @SDIE31@
+2 NOTE Le témoignage familial précise qu’il était à cheval. Les journaux décrivent les cavaliers du peloton sans les nommer.
 2 SOUR @SGRM1@
-2 NOTE D’après le témoignage familial. Le rapprochement avec le garde républicain de novembre 1933 est probable. Le journal ne donne pas de prénom.
+2 SOUR @SGRM10@
+2 SOUR @SGRM11@
+1 OCCU Garde républicain
+2 DATE 17 NOV 1933
+2 PLAC Dieuze
+2 SOUR @SDIE33@
+2 SOUR @SCPR9@
+2 SOUR @SCPR10@
+1 OCCU Gendarme
+2 DATE 16 JUL 1941
+2 PLAC Dieuze
+2 SOUR @SDIE41@
+2 NOTE L’acte est rédigé en allemand à Duss, nom de Dieuze. Le père y figure sous les prénoms Josef Johann Baptist.
 1 FAMC @F14@
 1 FAMS @F7@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Joseph Jean-Baptiste naît à deux heures du matin à Geistkirch, aujourd’hui Juvelize. Son père déclare la naissance le jour même. L’acte n° 6 désigne Johann Baptist Crouvoisier et Félicie Robert. En marge, le mariage avec Él
 2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10. La table de Riedseltz confirme la date du mariage sous les prénoms Jean Baptiste, acte n° 6. Les Français le font prisonnier en Flandre à l’au
 2 CONC tomne 1918. La liste allemande donne Josef Crouvoisier, 425ᵉ régiment, et la liste française Joseph Crowoisier, 45ᵉ. Même date de naissance, même village et même indication de compagnie. Le 425ᵉ est le plus probable. La list
-2 CONC e prussienne le nomme en toutes lettres sous la 1ʳᵉ compagnie de mitrailleuses de ce régiment. La fiche de la Croix-Rouge reprend la liste française. La famille se souvient de lui comme gendarme à cheval à Dieuze et le reconnaî
-2 CONC t dans l’annonce du Messin du 25 novembre 1933. Le journal appelle le père « M. Crouvoisier, garde républicain ». L’identification est probable. Son parcours de 1939 à 1945 reste à établir.
+2 CONC e prussienne le nomme en toutes lettres sous la 1ʳᵉ compagnie de mitrailleuses de ce régiment. La fiche de la Croix-Rouge reprend la liste française. La famille se souvient de lui comme gendarme à cheval à Dieuze. Le 5 mars 1931
+2 CONC , Joseph déclare la naissance de sa fille Marie-Thérèse Élisabeth. Après son nom, l’officier d’état civil écrit « garde républicain, peloton 91 ». En novembre 1933, il déclare la naissance de François Laurent dans le mêm
+2 CONC e quartier Boussat. Le Messin félicite le garde Crouvoisier quelques jours après. En juillet 1941, sous le nom de Josef Johann Baptist, il déclare la naissance de Roland Alfred. Le registre de Duss le dit gendarme. Le détail de ses a
+2 CONC ffectations pendant la guerre reste inconnu.
+1 SOUR @SDIE31@
+1 SOUR @SDIE33@
+1 SOUR @SDIE41@
 1 SOUR @SCF61@
 1 SOUR @SCF20@
 1 SOUR @SCF21@
@@ -1169,6 +1195,9 @@
 1 SOUR @SICR17@
 1 SOUR @SICR18@
 1 SOUR @SICR19@
+1 SOUR @SGRM7@
+1 SOUR @SGRM10@
+1 SOUR @SGRM11@
 0 @I15@ INDI
 1 NAME Élise /HUBSCH/
 2 GIVN Élise
@@ -1186,8 +1215,12 @@
 1 FAMS @F7@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Inscrite Elisabeth Hübsch à Riedseltz et Élise Hubsch dans l’index des décès (n° 190). Née à deux heures du matin au domicile familial, elle est déclarée le lendemain par son père Lorenz, cultivateur, époux de Margaretha St
-2 CONC übel. La mention de son mariage porte une date incohérente. Celle de Joseph donne le 22 mai 1923. Le même jour est inscrit dans la table de Riedseltz à la lettre C, acte n° 6. L’index national de 1973 ne permet pas de confirmer l
-2 CONC e décès attribué à sa sœur présumée Anne Marie le 21 janvier à Haguenau.
+2 CONC übel. La mention de son mariage porte une date incohérente. Celle de Joseph donne le 22 mai 1923. Le même jour est inscrit dans la table de Riedseltz à la lettre C, acte n° 6. Le registre de Duss de juillet 1941 donne la même dat
+2 CONC e et le même lieu pour le mariage des parents de Roland Alfred. Les naissances de Marie-Thérèse Élisabeth en 1931 et de François Laurent en 1933 à Dieuze la nomment également auprès de Joseph. L’index national de 1973 ne perme
+2 CONC t pas de confirmer le décès attribué à sa sœur présumée Anne Marie le 21 janvier à Haguenau.
+1 SOUR @SDIE31@
+1 SOUR @SDIE33@
+1 SOUR @SDIE41@
 1 SOUR @SCF61@
 1 SOUR @SCF20@
 1 SOUR @SCF21@
@@ -32006,6 +32039,7 @@
 2 SOUR @SMLE2@
 2 SOUR @SMLE7@
 2 SOUR @SMLE6@
+2 SOUR @SMGS28@
 1 DEAT
 2 DATE 16 AUG 1963
 2 PLAC Moyeuvre-Grande
@@ -32021,6 +32055,7 @@
 2 SOUR @SMLE2@
 2 SOUR @SMLE7@
 2 SOUR @SMLE6@
+2 SOUR @SMGS28@
 1 OCCU Ouvrier à Moyeuvre-Grande, probablement machiniste chez de Wendel
 2 SOUR @SLF2@
 2 SOUR @SLY23@
@@ -32034,12 +32069,13 @@
 2 SOUR @SMLE2@
 2 SOUR @SMLE7@
 2 SOUR @SMLE6@
+2 SOUR @SMGS28@
 1 FAMC @F24@
 1 FAMS @F964254@
 1 FAMS @F964255@
-1 NOTE Les relevés de Moyeuvre indiquent un mariage probable avec Anne en 1911. Le Lorrain du 30 juillet 1939 cite un Jacques Leydinger à Moyeuvre pour ses quarante ans de service chez de Wendel. L’identité de cet ouvrier reste à confirme
-2 CONC r. La fiche matricule n° 654 donne le prénom Marie à sa mère Schmitt, alors que le registre de naissance donne Marguerite. Le père déclare la naissance de Jacob, à une heure du matin. Le lieu et la date de son décès figurent e
-2 CONC n marge. Sa mère vit déjà à Moyeuvre-Grande en 1904.
+1 NOTE Les relevés indiquent un mariage probable à Moyeuvre en 1911. L’état civil nomme Jakob Leidinger et Anne Steffen comme parents d’Anna en 1912. L’acte de mariage doit encore confirmer que le père est ce Jacques, né en 1876. L
+2 CONC e Lorrain du 30 juillet 1939 cite un Jacques Leydinger à Moyeuvre pour ses quarante ans de service chez de Wendel. L’identité de cet ouvrier reste à confirmer. La fiche matricule n° 654 donne le prénom Marie à sa mère Schmitt, a
+2 CONC lors que le registre de naissance donne Marguerite. Le père déclare la naissance de Jacob, à une heure du matin. Le lieu et la date de son décès figurent en marge. Sa mère vit déjà à Moyeuvre-Grande en 1904.
 1 SOUR @SLF2@
 1 SOUR @SLY23@
 1 SOUR @SMV23@
@@ -32052,6 +32088,7 @@
 1 SOUR @SMLE2@
 1 SOUR @SMLE7@
 1 SOUR @SMLE6@
+1 SOUR @SMGS28@
 0 @I960017@ INDI
 1 NAME Jean /HOFFMANN/
 2 GIVN Jean
@@ -32960,6 +32997,7 @@
 1 BIRT
 2 DATE 5 MAR 1931
 2 PLAC Dieuze
+2 SOUR @SDIE31@
 2 SOUR @SL3@
 2 SOUR @SL4@
 2 SOUR @SL5@
@@ -32970,6 +33008,7 @@
 1 DEAT
 2 DATE 19 APR 2008
 2 PLAC Cocheren
+2 SOUR @SDIE31@
 2 SOUR @SL3@
 2 SOUR @SL4@
 2 SOUR @SL5@
@@ -32978,8 +33017,8 @@
 2 SOUR @SCF20@
 2 SOUR @SCPR8@
 1 FAMC @F7@
-2 STAT challenged
-1 NOTE La table des naissances semble porter le n° 12. Le Messin compte quatorze naissances au premier trimestre. Décès n° 10. Les prénoms, le lieu et l’année concordent avec le résultat de la recherche par parents.
+1 NOTE Née à 7 h au quartier Boussat et déclarée par son père Joseph, garde républicain du peloton 91. Sa mère est Élise Hubsch. Le mariage est porté en marge à Nouméa le 19 août 1955. Décès à Cocheren, n° 10.
+1 SOUR @SDIE31@
 1 SOUR @SL3@
 1 SOUR @SL4@
 1 SOUR @SL5@
@@ -32995,6 +33034,7 @@
 1 BIRT
 2 DATE 17 NOV 1933
 2 PLAC Dieuze
+2 SOUR @SDIE33@
 2 SOUR @SDEF1@
 2 SOUR @SCF2@
 2 SOUR @SCF6@
@@ -33007,7 +33047,8 @@
 2 SOUR @SGRM1@
 1 DEAT
 2 DATE 19 DEC 1944
-2 PLAC Freistroff (Froistroff dans Mémoire des Hommes)
+2 PLAC Freistroff
+2 SOUR @SDIE33@
 2 SOUR @SDEF1@
 2 SOUR @SCF2@
 2 SOUR @SCF6@
@@ -33019,10 +33060,9 @@
 2 SOUR @SCPR10@
 2 SOUR @SGRM1@
 1 FAMC @F7@
-2 STAT challenged
-1 NOTE La table de Dieuze date l’acte du 17 novembre. Le Messin félicite un garde républicain nommé Crouvoisier le 25 novembre et publie les prénoms de François Laurent le 6 décembre. Victime civile à onze ans, dossier AC 21 P 32966
-2 CONC 0 à Caen. La référence n° 12/1953 à Bouzonville correspond au même nom et au même jour de décès. La famille identifie le garde comme Joseph Jean-Baptiste. La filiation reste à vérifier sur l’acte de naissance de Dieuze. Aucu
-2 CONC n de ces relevés ne donne le prénom Sylvain.
+1 NOTE Né à 1 h 30 au quartier Boussat. L’acte n° 56 le dit fils de Joseph Jean Baptiste Crouvoisier, garde républicain, et d’Élise Hubsch. La marge donne Freistroff le 19 décembre 1944. Victime civile à onze ans, dossier AC 21 P 329
+2 CONC 660 à Caen. La table de Bouzonville renvoie au n° 12/1953.
+1 SOUR @SDIE33@
 1 SOUR @SDEF1@
 1 SOUR @SCF2@
 1 SOUR @SCF6@
@@ -33111,6 +33151,7 @@
 1 BIRT
 2 DATE 12 JUL 1941
 2 PLAC Dieuze
+2 SOUR @SDIE41@
 2 SOUR @SCF2@
 2 SOUR @SCF4@
 2 SOUR @SL3@
@@ -33120,6 +33161,7 @@
 1 DEAT
 2 DATE 1 JAN 2021
 2 PLAC Thionville
+2 SOUR @SDIE41@
 2 SOUR @SCF2@
 2 SOUR @SCF4@
 2 SOUR @SL3@
@@ -33127,9 +33169,9 @@
 2 SOUR @SL5@
 2 SOUR @SCPR12@
 1 FAMC @F7@
-2 STAT challenged
-1 NOTE En septembre 1955, le journal de Freyming relate la chute d’un garçon nommé Roland Crouvoisier. L’identification reste à vérifier. La date de juillet 1941 est corrigée dans la table. Le fichier des décès donne le 12. Décès n
-2 CONC ° 11.
+1 NOTE À Duss, nom allemand de Dieuze, son père déclare sa naissance quatre jours après celle-ci. Le n° 12 donne Josef Johann Baptist Crouvoisier et Elise Hübsch. La ligne réservée au mariage des parents indique le 22 mai 1923 à Riedse
+2 CONC ltz. La marge confirme le décès à Thionville. On ignore s’il est le garçon cité dans le journal de Freyming en septembre 1955.
+1 SOUR @SDIE41@
 1 SOUR @SCF2@
 1 SOUR @SCF4@
 1 SOUR @SL3@
@@ -50033,19 +50075,21 @@
 1 SOUR @SJTR12@
 0 @I965762@ INDI
 1 RESN privacy
-1 NAME Anne
+1 NAME Anne /STEFFEN/
 2 GIVN Anne
+2 SURN STEFFEN
 1 SEX F
 1 FAMS @F964254@
-1 NOTE Prénom recherché au mariage de Jacques en 1911 et à celui d’Edmond en 1938. Nom de naissance à lire dans les actes.
+1 NOTE L’état civil de Moyeuvre-Grande nomme Anne Steffen et Jakob Leidinger comme parents d’Anna en 1912. Il reste à comparer ce couple au mariage de 1911 et aux autres naissances.
+1 SOUR @SMGS28@
 1 SOUR @SMLE1@
 1 SOUR @SMLE2@
 1 SOUR @SMLE4@
 1 SOUR @SMLE6@
 1 SOUR @SMLE25@
 0 @I965763@ INDI
-1 NAME Anne /LEIDINGER/
-2 GIVN Anne
+1 NAME Anna /LEIDINGER/
+2 GIVN Anna
 2 SURN LEIDINGER
 1 SEX F
 1 BIRT
@@ -50053,9 +50097,12 @@
 2 PLAC Moyeuvre-Grande
 2 SOUR @SLY115@
 2 SOUR @SMLE2@
+2 SOUR @SMGS28@
 1 FAMC @F964254@
 2 STAT challenged
-1 NOTE Anna dans la table des naissances, n° 183. Les recherches avec Jacques et Anne donnent une Anne de 1912. Rien ne permet encore de lui attribuer le décès de 1926.
+1 NOTE L’état civil confirme les parents du n° 183, Jakob (Jacques) Leidinger et Anne Steffen. Le rattachement au Jacques de Stiring-Wendel attend la comparaison avec le mariage des parents. La date de la table et la piste du décès en 192
+2 CONC 6 restent à contrôler sur les actes.
+1 SOUR @SMGS28@
 1 SOUR @SLY115@
 1 SOUR @SMLE2@
 1 SOUR @SMLE24@
@@ -86586,7 +86633,7 @@
 2 SOUR @SMLE1@
 2 SOUR @SMLE2@
 2 SOUR @SMLE6@
-2 NOTE Mariage à confirmer sur le registre. Le prénom Anne ressort du relevé de 1911.
+2 NOTE Le n° 183 de 1912 nomme Anne Steffen et Jakob Leidinger. L’identité du marié de 1911 avec le père d’Anna et sa naissance à Stiring-Wendel restent à vérifier.
 1 SOUR @SMLE1@
 1 SOUR @SMLE2@
 1 SOUR @SMLE6@
@@ -92246,11 +92293,16 @@
 2 SOUR @SCF61@
 2 SOUR @SCJ1@
 2 SOUR @SCH1@
+2 SOUR @SDIE41@
 2 SOUR @SL8@
 2 SOUR @SH8@
 2 SOUR @SCH8@
-2 NOTE La table des mariages de Riedseltz indique le 22 mai 1923, n° 6, au nom de Jean Baptiste Crouvoisier. La marge de la naissance de Joseph Jean-Baptiste donne la même date et nomme Élise.
-1 NOTE Filiation de Liliane avec Joseph Crouvoisier et Élise Hubsch à confirmer.
+2 NOTE La table des mariages de Riedseltz indique le 22 mai 1923, n° 6, au nom de Jean Baptiste Crouvoisier. La marge de la naissance de Joseph Jean-Baptiste donne la même date et nomme Élise. Le registre de Dieuze de 1941 reprend cette dat
+3 CONC e et le nom de Riedseltz sous la naissance de Roland Alfred.
+1 NOTE Les actes de Dieuze nomment les parents de Marie-Thérèse Élisabeth, François Laurent et Roland Alfred. Pour Liliane, la filiation avec Joseph Crouvoisier et Élise Hubsch reste à confirmer.
+1 SOUR @SDIE31@
+1 SOUR @SDIE33@
+1 SOUR @SDIE41@
 1 SOUR @SL3@
 1 SOUR @SL4@
 1 SOUR @SL5@
@@ -123448,6 +123500,21 @@
 0 @SKBA28@ SOUR
 1 TITL Gengenbach • Orientation du 28 décembre 2026 pour les registres de Saint-Georges de Berghaupten, Kirchenbuchamt de Rheinbischofsheim et archives diocésaines de Fribourg
 1 NOTE https://www.ebfr.de/erzdioezese-freiburg/erzbischoefliches-ordinariat/stabsstelle-archive-bibliotheken-schriftgutverwaltung/erzb-archiv/familienforschung/
+0 @SDIE31@ SOUR
+1 TITL Dieuze • Marie-Thérèse Élisabeth Crouvoisier, naissance n° 12 du 5 mars 1931, copie communiquée le 28 décembre 2026, p. 1
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-1931-1941.md
+0 @SDIE33@ SOUR
+1 TITL Dieuze • François Laurent Crouvoisier, naissance n° 56 du 17 novembre 1933, mention de Freistroff, copie communiquée le 28 décembre 2026, p. 2
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-1931-1941.md
+0 @SDIE41@ SOUR
+1 TITL Duss (Dieuze) • Roland Alfred Crouvoisier, naissance le 12 juillet 1941, acte n° 12 du 16 juillet, copie communiquée le 28 décembre 2026, p. 3
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-1931-1941.md
+0 @SMGS28@ SOUR
+1 TITL Moyeuvre-Grande • Naissance n° 183 de 1912, parents d’Anna Leidinger confirmés par l’état civil le 28 décembre 2026
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-1931-1941.md#anna-leidinger-à-moyeuvre-grande
+0 @SSYL28@ SOUR
+1 TITL Insee • Fichiers nationaux de décès de 1992 à 2015, contrôle du prénom Sylvain et des variantes de Crouvoisier
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Sylvain-Crouvoisier.md
 0 @SRM23@ SOUR
 1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/2, vue 13, p. 21, baptême de Joannes Petrus Rimelin le 7 mai 1692. Consultation du 28 décembre 2026
 1 NOTE https://archives68.alsace.eu/ark:/46858/pk124thc78qx/28bb42c5-075f-44d3-b242-3bcfbd6c3b3e

@@ -3,7 +3,7 @@
 const asks=[
  // The two questions on parentage. Each number identifies a child whose parents are proposed.
  {q:'Comment s’appelaient les parents de Liliane Crouvoisier ?',on:[7],id:7,
-  know:'Sans doute Joseph Crouvoisier et Élise Hubsch, mariés à Riedseltz le 22 mai 1923. Trois arbres le disent, aucun acte ne le montre encore.',
+  know:'Sans doute Joseph Crouvoisier et Élise Hubsch, mariés à Riedseltz le 22 mai 1923. Les actes de Dieuze nomment trois de leurs enfants, Marie-Thérèse, François Laurent et Roland. Il manque encore une pièce qui nomme Liliane.',
   look:'Le livret de famille de Lucien et Liliane. Ou les faire-part de Joseph, mort en janvier 1981, et d’Élise, morte en juin 1995.'},
  {q:'Où reposent Émile Leydinger et Rose Walter ?',on:[12,13],id:12,
   know:'Ils se marient à Freyming le 22 août 1928. À la mort de leur fils Émile René, le 9 août 1982, tous deux sont déjà décédés. Leurs parents sont sans doute Jean Leydinger et Marguerite Mohr pour lui, Georges Walter et Anne Wussler pour elle.',

@@ -21,7 +21,7 @@ src = data['sources']
 marriage_refs = {
     1:['LV1','J1'], 2:['BR3','B'], 3:['L9'], 4:['D'], 6:['LY1','LY2'],
     5:['BR4','BR5'], 11:['BR14','BR15'], 22:['KP4','KP5'], 45:['KP6','KP7'], 91:['KP8','KP9'],
-    7:['CF61','CJ1','CH1','L8','H8','CH8'], 8:['P1','PLU5'], 9:['MD2'], 14:['CJ2','CJ3'],
+    7:['CF61','CJ1','CH1','DIE41','L8','H8','CH8'], 8:['P1','PLU5'], 9:['MD2'], 14:['CJ2','CJ3'],
     15:['CH9','CH10','H1'], 16:['P2'], 18:['M7'], 19:['M9'], 30:['CH19','H6'], 31:['CH12','H3'],
     33:['P2'], 36:['M11'], 37:['M13'], 38:['M15'], 39:['MD15','MD16'],
     61:['CH21','H7'], 62:['H3'], 124:['H3'],
@@ -791,8 +791,12 @@ for n in sorted(ppl):
         raw('2 PLAC Flandre')
         text_line(2,'NOTE','Les dates encadrent les captures de toute la liste. La liste prussienne du 14 mars 1919 place Josef Crouvoisier sous la 1ʳᵉ compagnie de mitrailleuses du 425ᵉ. La liste française P 53898 et la fiche qui en dérive portent 45. La compagnie, la naissance et le rapprochement de trois autres noms du 425ᵉ sur les deux listes font préférer le 425ᵉ. Le 17 février 1919 est la date de la liste n° 603. Jour de capture et date de libération inconnus.')
         cite(['ICR1','ICR2','ICR3','ICR14','ICR15','ICR16'],2)
-        occupation('Gendarme à cheval',['GRM1'],location='Dieuze')
-        text_line(2,'NOTE','D’après le témoignage familial. Le rapprochement avec le garde républicain de novembre 1933 est probable. Le journal ne donne pas de prénom.')
+        occupation('Garde républicain, peloton 91',['DIE31'],'5 MAR 1931','Dieuze')
+        text_line(2,'NOTE','Le témoignage familial précise qu’il était à cheval. Les journaux décrivent les cavaliers du peloton sans les nommer.')
+        cite(['GRM1','GRM10','GRM11'],2)
+        occupation('Garde républicain',['DIE33','CPR9','CPR10'],'17 NOV 1933','Dieuze')
+        occupation('Gendarme',['DIE41'],'16 JUL 1941','Dieuze')
+        text_line(2,'NOTE','L’acte est rédigé en allemand à Duss, nom de Dieuze. Le père y figure sous les prénoms Josef Johann Baptist.')
     if n==10:
         raw('1 EVEN')
         raw('2 TYPE Cité dans une liste de pertes de l’armée allemande')
@@ -1194,7 +1198,7 @@ relative_birth_refs.update({
 relative_death_refs.update({969004:['RWG34','RWG35'],969005:['RWG38']})
 baptisms_nalbach={969200: '1 FEB 1693', 969201: '12 FEB 1696', 969202: '27 OCT 1697', 969203: '5 MAR 1700', 969204: '3 NOV 1701', 969206: '5 MAR 1705', 969207: '8 MAR 1707', 969208: '22 JUN 1709', 969209: '19 NOV 1715'}
 relative_birth_refs.update({
-    965763:['LY115','MLE2'],965764:['MLE2'],965765:['MLE2','MLE3'],965766:['MLE17','MLE2','MLE4'],
+    965763:['LY115','MLE2','MGS28'],965764:['MLE2'],965765:['MLE2','MLE3'],965766:['MLE17','MLE2','MLE4'],
     965767:['MLE17','MLE26','MLE7'],965768:['MLE19'],965769:['MLE20','MLE27','MLE13'],965770:['MLE22','MLE21']
 })
 relative_death_refs.update({
@@ -1763,7 +1767,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==964263:
         event('MARR',refs=['HWM2','HWM4'])
         text_line(1,'NOTE','Les cinq enfants mineurs sont cités dans l’ordre du décret du 13 décembre 1927.')
-    if f==964254:text_line(2,'NOTE','Mariage à confirmer sur le registre. Le prénom Anne ressort du relevé de 1911.')
+    if f==964254:text_line(2,'NOTE','Le n° 183 de 1912 nomme Anne Steffen et Jakob Leidinger. L’identité du marié de 1911 avec le père d’Anna et sa naissance à Stiring-Wendel restent à vérifier.')
     if f==964255:text_line(1,'NOTE','Le journal cite le père seul, sans préciser si la mère est Anne.')
     if f==964256:
         text_line(2,'NOTE','État civil du 1er au 15 décembre 1938, paru le 20 décembre.')
@@ -1909,12 +1913,12 @@ for (dad,mum),kids in links.items():
     if key==5:
         text_line(1,'NOTE','Les actes de décès d’Yvette à Forbach et de Juliette à Creutzwald nomment Guillaume Breyer et Marie Kupper comme parents.')
         cite(['CIV28Y','CIV28J'])
-    if key==7:text_line(1,'NOTE','Filiation de Liliane avec Joseph Crouvoisier et Élise Hubsch à confirmer.')
+    if key==7:text_line(1,'NOTE','Les actes de Dieuze nomment les parents de Marie-Thérèse Élisabeth, François Laurent et Roland Alfred. Pour Liliane, la filiation avec Joseph Crouvoisier et Élise Hubsch reste à confirmer.')
     if key==5029:text_line(1,'NOTE','Parents de Marie Merchen Manck incertains.')
     if any(ppl[k].get('fragile') for k in [dad,mum,*kids] if k):
         text_line(1,'NOTE','Filiation incertaine dans la branche de Mayeten Breinings. Vérifier la chronologie et les actes.')
     refs={1:['LV1','LV2','LV3','LV4','LV5','LV6','A','J1','B','C'],2:['LV1','B','BR3'],3:['LV1','L1','L9'],4:['C','D','PP1'],5:['BR4','BR5','MH8','MH9','BR26','MH1','MH13','YFF1','YFF2','YFF3'],6:['L9','FAMR1','LY1','LY2','LY3'],
-          7:['L3','L4','L5','CJ1','CH1'],9:['MD2','MD1','MD3','MD4','MD5','MD6','MD10','C'],14:['CJ1','CJ2','CJ3','CJ4','CJ5','CJ6'],
+          7:['DIE31','DIE33','DIE41','L3','L4','L5','CJ1','CH1'],9:['MD2','MD1','MD3','MD4','MD5','MD6','MD10','C'],14:['CJ1','CJ2','CJ3','CJ4','CJ5','CJ6'],
           16:['PLJ3','PLJ4','PLG1','PLG2','PLG3'],32:['PLJ2','P7','PLJ3','P12','P13','P14'],
           63:['CH27','CH29','CH28','CH12','CH13','CH16']}.get(key)
     if refs is None:refs=[s for k in [dad,mum] if k for s in ppl[k]['sources'] if s not in ('L6','L2','L7','T1','T2')]
@@ -2000,6 +2004,13 @@ for i,_,_,_,source,*_ in crouvoisier:
     assert child.count('1 FAMC @F14@')==1 and records['@F14@'].count(f'1 CHIL @I{i}@')==1
     assert f'2 SOUR @S{source}@' in child and '2 SOUR @SCF4@' in child
     assert child.count('1 BIRT')==child.count('1 DEAT')==1
+for child,source in [(960050,'DIE31'),(960051,'DIE33'),(960054,'DIE41')]:
+    record=records[f'@I{child}@']
+    assert '1 FAMC @F7@' in record and '2 STAT challenged' not in record
+    assert f'1 CHIL @I{child}@' in records['@F7@']
+    assert f'2 SOUR @S{source}@' in record and f'1 SOUR @S{source}@' in records['@F7@']
+assert '1 OCCU Garde républicain, peloton 91' in records['@I14@']
+assert '2 SOUR @SDIE41@' in records['@F7@']
 assert '2 STAT challenged' in records['@I7@'] and '2 STAT challenged' not in records['@I5@']
 assert {n for n,p in ppl.items() if p.get('breyer')}==set(ancestry(5,set()))-{5}
 assert '2 STAT challenged' not in records['@I46@']
