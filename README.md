@@ -202,7 +202,7 @@ Le film pèse trop lourd pour le dépôt. Il se trouve dans la version [film-202
 
 ## Hébergement Cloudflare
 
-Les fichiers de `public` sont destinés à Cloudflare Workers Static Assets. Le projet `racines` sert uniquement des fichiers statiques. Chaque push sur `main` lance [la publication GitHub Actions](.github/workflows/publier.yml), sans approbation manuelle. Seul `public/` est envoyé au Worker. Le workflow vérifie ensuite le contenu de `data.js` sur les deux domaines. Pour relancer une publication, choisir la branche `main` dans [Actions](https://github.com/nclsppr/racines/actions/workflows/publier.yml).
+Les fichiers de `public` sont destinés à Cloudflare Workers Static Assets. Le projet `racines` sert uniquement des fichiers statiques. Chaque push sur `main` lance [la publication GitHub Actions](.github/workflows/publier.yml), sans approbation manuelle. Seul `public/` est envoyé au Worker. Avant l’envoi, la copie de publication de `index.html` ajoute la révision Git aux adresses des scripts et du style. Les navigateurs peuvent ainsi distinguer les fichiers de deux publications successives. La page locale et la version hors ligne gardent leurs chemins simples. Le workflow vérifie ensuite `index.html` et `data.js` sur les deux domaines. Pour relancer une publication, choisir la branche `main` dans [Actions](https://github.com/nclsppr/racines/actions/workflows/publier.yml).
 
 Le nom du Worker est défini dans `cloudflare.config.ts`. GitHub Actions utilise la variable `CLOUDFLARE_ACCOUNT_ID` et le secret `CLOUDFLARE_API_TOKEN`, limité à ce Worker. Les domaines restent configurés dans Cloudflare. Pour vérifier le contenu avant envoi en local, lancer `npx --yes cf@1.4.0 deploy public --dry-run`.
 

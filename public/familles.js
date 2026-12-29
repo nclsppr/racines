@@ -850,10 +850,12 @@ const kinSections={
  alfred:[940009],fratrierose:[940006,940007,940008,940009]
 };
 function expandKin(key,i){
- const found=Object.entries(kinSections).find(([name])=>passagesDirects[name][0]===key&&passagesDirects[name][1]===i);
- if(!found)return '';
- const names=found[1].map(n=>nameOf(kinName(n)));
- return '<div class="kin-jumps">'+found[1].map((n,j)=>{
+ const found=Object.entries(kinSections).find(([name])=>passagesDirects[name]?.[0]===key&&passagesDirects[name][1]===i);
+ // Une ancienne copie de proches.js peut manquer une fiche au moment de la publication.
+ const ids=found?.[1].filter(kinName);
+ if(!ids?.length)return '';
+ const names=ids.map(n=>nameOf(kinName(n)));
+ return '<div class="kin-jumps">'+ids.map((n,j)=>{
   const name=names[j], homonym=names.indexOf(name)!==names.lastIndexOf(name);
   const manck=key==='journaux'&&i===87&&[969436,965832].includes(n);
   const label=manck?name+' · '+(n===969436?'Merlebach 1918':'Guenviller 1893'):homonym?[name,relativeDates(kinName(n))].filter(Boolean).join(' · '):name;

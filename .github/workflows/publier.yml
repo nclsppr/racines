@@ -37,6 +37,12 @@ jobs:
           mkdir -p public/assets/film
           tar --extract --file "$RUNNER_TEMP/film.tar" --directory public/assets/film
           test -s public/assets/film/film.m3u8
+      - name: Relier la page aux scripts et au style de cette version
+        run: |
+          sed -E -i "s@((src|href)=\"[a-zA-Z0-9_./-]+\.(js|css))\"@\1?version=$GITHUB_SHA\"@g" public/index.html
+          for file in data.js branches.js proches.js familles.js heritage.js style.css; do
+            grep -Fq "\"$file?version=$GITHUB_SHA\"" public/index.html
+          done
       - name: Publier le dossier public
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
@@ -46,8 +52,9 @@ jobs:
         run: |
           for site in racines.pieper.fr racines.nicolaspieper.com; do
             for i in {1..12}; do
-              if curl --silent --show-error --fail --max-time 10 "https://$site/data.js?version=$GITHUB_SHA" | cmp -s public/data.js -; then
-                echo "$site sert les données attendues"
+              if curl --silent --show-error --fail --max-time 10 "https://$site/?version=$GITHUB_SHA" | cmp -s public/index.html - &&
+                 curl --silent --show-error --fail --max-time 10 "https://$site/data.js?version=$GITHUB_SHA" | cmp -s public/data.js -; then
+                echo "$site sert la page et les données attendues"
                 break
               fi
               if [ "$i" = 12 ]; then echo "::error::Vérifier la publication sur $site"; exit 1; fi

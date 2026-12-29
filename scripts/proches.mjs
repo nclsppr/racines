@@ -582,6 +582,14 @@ assert.equal(kinship.get(965466).get(965949).role,'Union');
 assert(!kinship.get(965466).has(965487));
 assert.equal(relatives[965949].marriedName,'CROUVOISIER');
 assert.equal(relatives[965463].surname,'GISSEL');
+// Pendant la propagation de la page, une fiche manquante ne doit pas bloquer le récit.
+const conseillere=relatives[965949];
+try{
+ delete relatives[965949];
+ const links=expandKin('crouvoisier',67);
+ assert(!links.includes('965949') && links.includes('965466') && links.includes('965487'));
+}finally{relatives[965949]=conseillere;}
+assert(expandKin('crouvoisier',67).includes('965949'));
 assert(kinship.get(972002).get(13).possible);
 assert(kinship.get(920001).has(11));
 for(const id of [930001,960259,960260,960261]){
