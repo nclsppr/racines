@@ -308,7 +308,7 @@ pieper = [
     (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','','','C D PPM17','Dite Élise. Le décès d’une Élisabeth Pieper à 46 ans en 1954 est une piste à vérifier.'),
     (901006,'Paula Jeanne','PIEPER','F','22 SEP 1917','Merlebach','16 FEB 2006','Freyming-Merlebach','C D PP8 PPI06',
      'Dite Jeanne ou Jeannelé. Le tableau familial nomme son mari Hans Meneghetti et précise que deux enfants sont issus du premier mariage de celui-ci. Le marchand Jean Meneghetti, au 11, rue de Forbach en 1951 et 1953, pourrait être son mari. Il reste à comparer les prénoms de leur acte de mariage.'),
-    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','Merlebach','21 FEB 1983','Freyming-Merlebach','BR9 PP3 PP9 PPM16 PPI83','À la naissance d’Albert, le journal indique que son père Auguste est le gendre de M. Babilon, employé des chemins de fer.'),
+    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','Merlebach','21 FEB 1983','Freyming-Merlebach','BR9 PP2 PP3 PP9 PPM16 PPI83 PPM37 PPM38 YKM7','En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Le père de Madeleine reste à identifier par sa naissance ou son mariage, n° 19 en 1927. Le décès du mari de Marie Catherine Bernecker en 1937 ne suffit pas à établir la filiation.'),
     (901008,'Micheline Catherine Madeleine Augustine','PIEPER','F','18 MAR 1928','Merlebach','6 MAY 2026','Freyming-Merlebach','PP4 PP8 PP12 BR9 D2 ECO1 ECO2 PPI26 PPV26',
      'Camarade de classe puis nièce par alliance d’Yvette Breyer. Naissance n° 66 et décès n° 87.'),
     (901009,'Albert Michel Auguste','PIEPER','M','18 MAR 1933','Merlebach','3 MAY 2021','Sarreguemines','BR9 PP8 PP9 PPM16 BUC3 PPI21A',
@@ -1257,6 +1257,8 @@ relative_death_refs.update({
     965077:['CIN1995','CF4'],965949:['CIN1996'],965466:['CIV29P','CIN1977'],
     965473:['CIV29V','CF4'],965683:['CIV29J','EML14','LY8'],
 })
+relative_birth_refs[968031]=['ROS31','VLW19','ICR4','ICR5','ICR6']
+relative_death_refs[968031]=['ROS31']
 relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
@@ -1348,6 +1350,13 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Immatriculation au camp de Natzweiler')
         text_line(2,'NOTE','Matricule 7078 sous le prénom Lucien.')
     if i==968228:text_line(2,'NOTE','Décès à 17 h à l’hôpital. Acte n° 186 du 29 novembre 1858.')
+    if i==968031:
+        event('EVEN','SEP 1916','Saint-Rambert-sur-Loire (Loire)',['ICR4','ICR5'])
+        text_line(2,'TYPE','Arrivée au dépôt en provenance de Russie')
+        text_line(2,'NOTE','Quatrième ligne de P 13806 sous le nom d’Artissen. Le 20 novembre est la date du tampon.')
+        event('EVEN','JUN 1917','Saint-Étienne (Loire)',['ICR4','ICR6'])
+        text_line(2,'TYPE','Hospitalisation')
+        text_line(2,'NOTE','Hôpital mixte, fracture du troisième orteil droit. P 23019 donne le numéro 25 et P 13806 le 251.')
     if job:occupation(job,{
         965453:['GLZ1'],
         965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48','PLU3','PLU12','PLU14'],
@@ -1603,6 +1612,7 @@ for i,first,last,sex,birth,town,death,where,refs,note in pieper:
     person(i,first,last,sex,private=False)
     # Les portraits, la succession commerciale et les bulletins de décès ne datent pas la naissance.
     dates=[c for c in codes if not c.startswith(('ECO','PPV','PPMOUS'))]
+    if i==901007:dates=['BR9','PPI83']
     event('BIRT',birth,town,dates)
     if death:event('DEAT',death,where,dates+[c for c in codes if c.startswith('PPV')])
     if i==901008:
@@ -2331,6 +2341,9 @@ assert '1 BIRT' not in records['@I1472@'] and '1 BIRT' not in records['@I960463@
 assert {'1 BAPM','2 DATE 29 APR 1685','2 SOUR @SWYP2@','2 STAT challenged'}<=set(records['@I960463@'])
 assert {'1 MARR','2 DATE 1 APR 1704','2 SOUR @SWYP5@','1 CHIL @I960468@','1 CHIL @I960469@','1 CHIL @I960470@'}<=set(records['@F736@'])
 assert '2 STAT challenged' in records['@I960450@']
+assert '2 STAT challenged' in records['@I960382@']
+assert {'2 DATE SEP 1916','2 DATE JUN 1917','2 SOUR @SICR5@','2 SOUR @SICR6@'}<=set(records['@I968031@'])
+assert '1 SOUR @SPPM37@' in records['@I901007@']
 assert {'2 DATE 14 FEB 1669','1 HUSB @I960448@','1 WIFE @I960456@','2 SOUR @SFK144@'}<=set(records['@F960103@'])
 assert '1 CHIL @I960013@' in records['@F960003@']
 assert '1 CHIL @I960013@' not in records['@F6@']

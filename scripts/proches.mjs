@@ -61,6 +61,11 @@ assert.equal(P[6168].burial,'12 janvier 1688');
 assert.equal(relatives[960444].baptism,'23 juillet 1658');
 assert.equal(kinship.get(6169).get(960450).role,'Fratrie');
 assert(disputed.has(960450));
+assert(disputed.has(960382)&&kinship.get(960373).get(960382).possible);
+assert(relatives[901007].sources.includes('PPM37'));
+for(const [slug,ref] of [['noelpieper','PLU19'],['alfredsaintrambert','ICR5'],['albertmichel','PPM37']]){
+  assert(familyDocument(...passagesDirects[slug]).includes(data.sources[ref].url),slug);
+}
 for(const spouse of [960455,960456])assert.equal(kinship.get(960448).get(spouse).role,'Union');
 assert(relatives[960448].sources.includes('FK144'));
 assert.equal(kinship.get(960454).get(12337).role,'Union');

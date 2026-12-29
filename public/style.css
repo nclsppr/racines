@@ -507,6 +507,15 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .mothers-list>div{color:var(--muted);font:400 14px/1.4 Barlow,sans-serif}
 .mothers-list>div a{display:inline}
 @media(max-width:420px){.mothers-list table{font-size:14px}.mothers-list th,.mothers-list td{padding-inline:2px}.mothers-list td:last-child{width:29%}}
+.decompte-alfred{max-width:60ch;margin:1.2em auto;color:var(--muted);font:400 16px/1.5 Barlow,sans-serif}
+.decompte-alfred a{display:block;color:var(--link);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.deux-sources dl{margin:12px 0;text-align:left}
+.deux-sources dl>div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:12px;padding:13px 0;border-top:1px solid var(--line)}
+.deux-sources dt{font-weight:600;color:var(--link)}
+.deux-sources dd{margin:0}
+.deux-sources dd a{margin-top:5px}
+.deux-sources>div{color:var(--muted);font-size:15px;text-align:left}
+@media(max-width:540px){.deux-sources dl>div{grid-template-columns:1fr;gap:4px}}
 .forbach-notice{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center;text-align:left;border-top:1px solid var(--line);margin-top:12px;padding:12px 4px 0}
 .forbach-notice b{font:600 36px/1.35 var(--big);text-align:center;border:1px solid var(--link);border-radius:4px;color:var(--link);background:var(--field)}
 .forbach-notice a{margin-top:4px}

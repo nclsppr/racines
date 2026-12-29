@@ -4,6 +4,17 @@ Recherche du 28 décembre 2026 · [Ouvrir le dossier de Ludwig dans Racines](htt
 
 **Trois annonces de janvier 1938 relient le fondateur de la maison Pieper à son épouse Johanna, née Fuhrmann, et au 4 de la General-Wildstraße.** Aucune ne nomme ses parents ou Auguste. Pour établir la fraternité proposée par [sichel57](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=wilhem+guillaume), il reste à comparer les actes de naissance de Ludwig et d’Auguste, à chercher à Sarrelouis en février 1856 et mars 1866.
 
+## Deux Noëls chez le chausseur d’en face
+
+Pour trouver les chaussons de Hecker, les lecteurs de la *Saar-Zeitung* pouvaient se fier à un nom souligné, celui de Ludwig Pieper.
+
+| L’annonce | Ce qui sert de repère |
+|---|---|
+| [14 décembre 1935, n° 288, vue 3012](https://digital.sulb.uni-saarland.de/viewer/!image/1776444434_1935/3012/-/) · [Voir les souliers dessinés](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1776444434_1935/files/images/saarzeitung_1776444434_1935.4_0666.tif/68,70,2190,1440/1060,/0/default.jpg) | Sous les chaussons pour petits et grands, « gegenüber Ludwig Pieper ». Le numéro 26 de la place à Saarlouis est celui **du chausseur**. |
+| [12 décembre 1936, n° 290, vue 3102](https://digital.sulb.uni-saarland.de/viewer/!image/1776444434_1936/3102/-/) · [Voir le dimanche d’ouverture](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1776444434_1936/files/images/saarzeitung_1776444434_1936.4_0680.tif/79,1470,1819,1715/996,/0/default.jpg) | « Saarlautern 1, gegenüber Kaufhaus Pieper ». Le nom du grand magasin suffit à situer la boutique. L’ouverture dominicale annoncée concerne Hecker. |
+
+Deux années, un seul annonceur. Ces encarts situent le commerce sans préciser qui le tient. Le registre mentionne aussi un Ludwig plus jeune. La parenté du fondateur avec Auguste, le père de Willy à Merlebach, reste à établir.
+
 ## Les avis publiés à la mort de Ludwig
 
 La *Saar-Zeitung* donne à Sarrelouis le nom de **Saarlautern** qu’elle portait en 1938. Les trois encadrés ont été lus sur les images de la Bibliothèque universitaire et régionale de la Sarre, SULB, 67ᵉ année, identifiant [1776444434_1938](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1776444434_1938/manifest/).

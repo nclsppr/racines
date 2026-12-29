@@ -258,7 +258,7 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
 }
 // Les deux dates de Joachim restent visibles, les homonymes de Rheinsberg restent hors de l’arbre.
 for(const [alias,ref] of Object.entries({successionpieper:'SIR88',pierremadeleine:'PPI83',adrienthomas:'PPI00',
-    ludwigpieper:'PLU11',ludwigannuaire:'PLU16',pieperrheinsberg:'RHB4',filmspieper:'RHB6',briestiel:'PPI99'})){
+    noelpieper:'PLU18',alfredsaintrambert:'ICR23',ludwigpieper:'PLU11',ludwigannuaire:'PLU16',pieperrheinsberg:'RHB4',filmspieper:'RHB6',briestiel:'PPI99'})){
   const [book,i]=passagesDirects[alias];
   assert(dossiers[book].sections[i][2].includes(ref),alias);
 }
