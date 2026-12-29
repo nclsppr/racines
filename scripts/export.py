@@ -78,6 +78,9 @@ for n,p in ppl.items():
         birth_refs[n]=refs
         death_refs[n]=refs
 marriage_refs.update({20:['LGF1','LGF2','SB3','LIMB234'],41:['LIMB235','LIMB129','LGF2'],82:['LIMB17','LIMB235','LAGF1'],83:['LIMB54','LIMB131','THAL65'],167:['LIMB56','LIMB371','THAL64','THAL522'],334:['THAL64'],335:['THAL522','THAL281']})
+birth_refs.update({41:['LGF2','LGF3','LIMB234'],82:['LIMB235','LAGF1','YIL3'],83:['LIMB129','YIL2'],166:['LIMB131','HVS7'],332:['LIMB130'],333:['LIMB399','HVS21'],666:['HVS21']})
+death_refs.update({41:['LGF2','LGF3'],82:['LAGF1','YIL3'],83:['YIL2'],666:['HVS21'],667:['HVS21']})
+marriage_refs.update({41:['YIL1','YIL2','YIL3','LIMB235','LIMB129'],166:['LIMB130','LIMB399','HVS21'],333:['HVS21']})
 marriage_refs.update({10:['KG7','KG8','LB1'],21:['KG9','KG10','SF1'],43:['SF2','SF7','KG11'],85:['KG16','KG17','SB4'],171:['KG19','KG20'],342:['KG21','KG22'],337:['KG30','KG31','KG32'],349:['KG40'],350:['KG41'],86:['KG1','KG2','SF6','SF7'],87:['HZ174','HZ175'],172:['SF7'],173:['KG4','KG5'],174:['HZ174','HZ348'],
  344:['SF7'],345:['SF9'],346:['SF12','SF13'],347:['KG28','KG29'],348:['HZ348','HZ696'],677:['TJ1354','TJ1355'],
  690:['SF10'],692:['SF15','SF16','KG26','KG27'],693:['SF20','SF14'],695:['KG27','KG28'],1382:['SF17','SF18'],1383:['SF28','SF19'],708:['VH10'],709:['VH12','VH13'],710:['VH11','BK1'],1355:['TJ1355','TJ2710'],
@@ -610,6 +613,8 @@ for n in sorted(ppl):
     if n==1389:event('BAPM','18 FEB 1691','Völklingen (Sarre)',['SRX5','RSRP41'])
     if n in (694,695,1389,1391):
         event('CONF',{694:'1740',695:'1742',1389:'1705',1391:'1721'}[n],refs=['SRX5'])
+    if n==82:event('BAPM','','Konfeld (Sarre)',['YIL3'])
+    if n==667:event('BURI','27 OCT 1747','Bettingen (Sarre)',['HVS21'])
     if n==2704:event('BAPM','APR 1640',p['baptismPlace'],['SFT68'])
     if n==10:
         event('BAPM','9 SEP 1897','Hamborn (Allemagne)',['DU4'])
@@ -1257,6 +1262,8 @@ relative_death_refs.update({
     965077:['CIN1995','CF4'],965949:['CIN1996'],965466:['CIV29P','CIN1977'],
     965473:['CIV29V','CF4'],965683:['CIV29J','EML14','LY8'],
 })
+relative_birth_refs[974013]=['YIL6','YIL13']
+relative_death_refs[974013]=['YIL13']
 relative_birth_refs[968031]=['ROS31','VLW19','ICR4','ICR5','ICR6']
 relative_death_refs[968031]=['ROS31']
 relative_birth_refs.update(parentes.kinzig.birth_refs)
@@ -1264,7 +1271,7 @@ relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969746 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (960319,967051,967052) and not 970118<=i<=970162 and not birth) and not death)
+            and i not in (960319,967051,967052,974015,974016) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -1926,6 +1933,10 @@ for (dad,mum),kids in links.items():
             raw('2 PLAC Église Notre-Dame, cité La Chapelle')
             text_line(2,'NOTE','Le livret mentionne ND cité La Chapelle. La commune du lieu de culte reste à préciser.')
             cite(['LV5'],2)
+        if ch==41:
+            text_line(2,'TYPE','Mariage civil')
+            event('EVEN','30 JAN 1816','Limbach (Sarre)',['YIL1','YIL2','YIL3'])
+            text_line(2,'TYPE','Mariage religieux')
         if ppl[ch].get('wedding_comment'):text_line(2,'NOTE',ppl[ch]['wedding_comment'])
     if key==25:
         cite(['LY23','LY24'])
@@ -2342,6 +2353,11 @@ assert {'1 BAPM','2 DATE 29 APR 1685','2 SOUR @SWYP2@','2 STAT challenged'}<=set
 assert {'1 MARR','2 DATE 1 APR 1704','2 SOUR @SWYP5@','1 CHIL @I960468@','1 CHIL @I960469@','1 CHIL @I960470@'}<=set(records['@F736@'])
 assert '2 STAT challenged' in records['@I960450@']
 assert '2 STAT challenged' in records['@I960382@']
+for child in [41,83,166,333,974004,974005,974022,974025]:
+    assert '2 STAT challenged' in records[f'@I{child}@']
+assert {'2 DATE 25 JAN 1816','2 DATE 30 JAN 1816','2 TYPE Mariage religieux'}<=set(records['@F41@'])
+assert '2 DATE MAY 1822' in records['@I41@']
+assert '1 CHIL @I974021@' in records['@F974109@'] and '1 CHIL @I974021@' not in records['@F974110@']
 assert {'2 DATE SEP 1916','2 DATE JUN 1917','2 SOUR @SICR5@','2 SOUR @SICR6@'}<=set(records['@I968031@'])
 assert '1 SOUR @SPPM37@' in records['@I901007@']
 assert {'2 DATE 14 FEB 1669','1 HUSB @I960448@','1 WIFE @I960456@','2 SOUR @SFK144@'}<=set(records['@F960103@'])

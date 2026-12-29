@@ -229,6 +229,19 @@ for(const [id,review] of identityReviews){
  assert.equal(reviewedIdentity(id),review);
  assert(reviewNote(id).includes('Identité possible'));
 }
+// Les enfants ont les quatre mêmes grands-parents. Ne pas fusionner les Joseph.
+const illingenHomes=[974107,974108].map(id=>entourage.families.find(f=>f.id===id));
+const illingenKids=new Set(illingenHomes.flatMap(f=>f.children));
+assert.equal(illingenKids.size,7);
+assert.equal([...illingenKids].filter(id=>relatives[id].note.includes('Hackenspielhaus')).length,5);
+for(const home of illingenHomes){
+  const grandparents=home.adults.flatMap(id=>[...kinship.get(id).values()].filter(link=>link.role==='Parents').map(link=>link.id));
+  assert.deepEqual(grandparents.sort(),[974005,974011,974015,974016]);
+}
+assert.equal(relatives[974022].given,relatives[974025].given);
+assert.notEqual(relatives[974022].born,relatives[974025].born);
+assert(naissancesIllingen().includes('5 sur 7'));
+assert.equal(P[41].birth,'MAY 1822');
 for(const [id,review] of parentReviews){
  assert(dossiers[review.story].sections[review.section][2].length);
  assert(reviewNote(id).includes(review.grade.toLowerCase()));

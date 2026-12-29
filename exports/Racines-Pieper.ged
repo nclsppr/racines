@@ -2498,7 +2498,8 @@
 1 FAMS @F20@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Père de Christian selon les arbres cités par Luca Breyer. Il est très probablement le Nikolaus Breyer, mineur né à Sulzbach, qui épouse Maria Langenfeld en 1852. Christian aurait eu six ans à sa mort. Les deux actes civils de Niko
-2 CONC laus sont à chercher à Dudweiler. L’identité reste probable tant que la naissance de Christian n’est pas lue. De 1799 à 1865, l’état civil de Sulzbach était tenu à Dudweiler.
+2 CONC laus sont à chercher à Dudweiler. L’identité reste probable tant que la naissance de Christian n’est pas lue. De 1799 à 1865, l’état civil de Sulzbach était tenu à Dudweiler. Johannette, épouse de Martin Breyer, serait mort
+2 CONC e en 1815, six ans avant cette naissance. La paternité de Martin reste à établir.
 1 SOUR @SLGF1@
 1 SOUR @STR5@
 1 SOUR @SLB1@
@@ -2511,37 +2512,32 @@
 1 SOUR @SBVL7@
 1 SOUR @SBVL8@
 1 SOUR @SBVL10@
+1 SOUR @STR2@
+1 SOUR @SYIL15@
+1 SOUR @SYIL16@
+1 SOUR @SYIL17@
 0 @I41@ INDI
 1 NAME Marie /LANGENFELD/
 2 GIVN Marie
 2 SURN LANGENFELD
 1 SEX F
 1 BIRT
-2 DATE 8 MAY 1822
+2 DATE MAY 1822
 2 PLAC Limbach, Sarre, Allemagne
-2 SOUR @SLIMB234@
-2 SOUR @SSB3@
-2 SOUR @SLIMB235@
-2 SOUR @SLIMB129@
 2 SOUR @SLGF2@
 2 SOUR @SLGF3@
-2 SOUR @SLB1@
+2 SOUR @SLIMB234@
 1 DEAT
 2 DATE 6 NOV 1881
 2 PLAC Holz, Sarre, Allemagne
-2 SOUR @SLIMB234@
-2 SOUR @SSB3@
-2 SOUR @SLIMB235@
-2 SOUR @SLIMB129@
 2 SOUR @SLGF2@
 2 SOUR @SLGF3@
-2 SOUR @SLB1@
 1 FAMC @F41@
 2 STAT challenged
 1 FAMS @F20@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Mère de Christian. Une Maria Langenfeld née à Limbach épouse Nikolaus Breyer en 1852 et meurt à Holz, le village natal de Christian. Un second arbre la fait naître le 7 mai. L’identité reste probable tant que la naissance de Chr
-2 CONC istian n’est pas lue. Les époux sont inscrits tous les deux dans l’index de Limbach. À la lettre L, Maria est donnée comme née sur place en 1822.
+1 NOTE Mère présumée de Christian Breyer. À Limbach, deux dates sont proposées pour la naissance de Maria, le 7 et le 8 mai 1822. L’index confirme seulement l’année et le mariage de 1852 avec Nikolaus Breyer. Peter Langenfeld et Eva H
+2 CONC eck sont les parents proposés. Le livre d’Illingen ne cite que deux filles dans ce foyer et ne nomme pas Maria. Vérifier la naissance puis le mariage de Heusweiler, en cherchant aussi Langfeld.
 1 SOUR @SLIMB234@
 1 SOUR @SSB3@
 1 SOUR @SLIMB235@
@@ -2553,6 +2549,13 @@
 1 SOUR @SBVL10@
 1 SOUR @SBVL12@
 1 SOUR @STR6@
+1 SOUR @SHVS8@
+1 SOUR @SHVS10@
+1 SOUR @SHVS11@
+1 SOUR @SHVS13@
+1 SOUR @SYIL1@
+1 SOUR @SYIL6@
+1 SOUR @SYIL31@
 0 @I42@ INDI
 1 NAME Paul /TRUNZLER/
 2 GIVN Paul
@@ -3686,62 +3689,65 @@
 2 DATE 29 APR 1796
 2 PLAC Rappweiler, Sarre, Allemagne
 2 SOUR @SLIMB235@
-2 SOUR @SLIMB129@
 2 SOUR @SLAGF1@
-2 SOUR @SLGF2@
-2 SOUR @SLGF3@
+2 SOUR @SYIL3@
 1 DEAT
 2 DATE 19 FEB 1835
 2 PLAC Holz, Sarre, Allemagne
-2 SOUR @SLIMB235@
-2 SOUR @SLIMB129@
 2 SOUR @SLAGF1@
-2 SOUR @SLGF2@
-2 SOUR @SLGF3@
+2 SOUR @SYIL3@
+1 BAPM
+2 PLAC Konfeld, Sarre, Allemagne
+2 SOUR @SYIL3@
 1 FAMC @F82@
 2 STAT challenged
 1 FAMS @F41@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le relevé d’aschum place la naissance de Peter à Rappweiler le 29 avril 1796 et sa mort à Holz le 19 février 1835. Il donne Nikolaus Langenfeld et Barbara Barth pour parents. Le répertoire de Limbach confirme le lieu et l’anné
-2 CONC e de naissance et le mariage avec Eva Heck en 1816. Les jours précis restent à contrôler.
+1 NOTE Le livre d’Illingen distingue la naissance du 29 avril 1796 à Rappweiler du baptême à Konfeld. À 19 ans, Peter épouse Eva Heck à Bettingen le 25 janvier 1816, puis à l’église à Limbach cinq jours après. Son décès du 19 f
+2 CONC évrier 1835 à Holz concorde avec le relevé d’aschum. Sa filiation avec Nikolaus et Barbara Barth reste à contrôler.
 1 SOUR @SLIMB235@
 1 SOUR @SLIMB129@
 1 SOUR @SLAGF1@
 1 SOUR @SLGF2@
 1 SOUR @SLGF3@
+1 SOUR @SYIL1@
+1 SOUR @SYIL3@
+1 SOUR @SHVS9@
+1 SOUR @SHVS12@
 0 @I83@ INDI
 1 NAME Eva /HECK/
 2 GIVN Eva
 2 SURN HECK
 1 SEX F
 1 BIRT
-2 DATE 1791
+2 DATE 2 OCT 1791
 2 PLAC Limbach, Sarre, Allemagne
-2 SOUR @STHAL65@
-2 SOUR @SLIMB54@
-2 SOUR @SLIMB131@
 2 SOUR @SLIMB129@
-2 SOUR @SLIMB235@
-2 SOUR @SLGF2@
+2 SOUR @SYIL2@
 1 DEAT
-2 DATE 1865
-2 SOUR @STHAL65@
-2 SOUR @SLIMB54@
-2 SOUR @SLIMB131@
-2 SOUR @SLIMB129@
-2 SOUR @SLIMB235@
-2 SOUR @SLGF2@
+2 DATE 10 NOV 1865
+2 PLAC Holz, Sarre, Allemagne
+2 SOUR @SYIL2@
 1 FAMC @F83@
 2 STAT challenged
 1 FAMS @F41@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE À la lettre H de l’index de Limbach, Eva est née dans cette localité en 1791 et a épousé Peter Langenfeld en 1816. Leur fille présumée Maria est née en 1822. À la mort de Peter en 1835, Eva avait environ 44 ans.
+1 NOTE Eva a 24 ans aux deux cérémonies de janvier 1816. Elle en a 43 lorsque Peter meurt à Holz en février 1835. Le livre d’Illingen nomme deux filles, Katharina et Anna Maria. Le lien avec Maria, née en 1822, reste à contrôler. Pou
+2 CONC r la naissance d’Eva, le registre à vérifier est celui de Limbach en octobre 1791.
 1 SOUR @STHAL65@
 1 SOUR @SLIMB54@
 1 SOUR @SLIMB131@
 1 SOUR @SLIMB129@
 1 SOUR @SLIMB235@
 1 SOUR @SLGF2@
+1 SOUR @SYIL1@
+1 SOUR @SYIL2@
+1 SOUR @SYIL3@
+1 SOUR @SHVS3@
+1 SOUR @SHVS8@
+1 SOUR @SHVS9@
+1 SOUR @SHVS12@
+1 SOUR @STR5@
 0 @I84@ INDI
 1 NAME Johann /TRUNZLER/
 2 GIVN Johann
@@ -5340,23 +5346,34 @@
 1 BIRT
 2 DATE 1753
 2 PLAC Bettingen, Sarre, Allemagne
-2 SOUR @STHAL65@
 2 SOUR @SLIMB131@
-2 SOUR @SLIMB54@
-2 SOUR @SLGF2@
+2 SOUR @SHVS7@
 1 DEAT
 2 DATE 1815
 2 SOUR @STHAL65@
 2 SOUR @SLIMB131@
 2 SOUR @SLIMB54@
 2 SOUR @SLGF2@
+2 SOUR @SLIMB130@
+2 SOUR @SLIMB399@
+2 SOUR @SLIMB141@
+1 FAMC @F166@
+2 STAT challenged
 1 FAMS @F83@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Les Peter Heck sont nombreux dans les pages de Limbach. Celui qui épouse Agnes Brill en 1786 est donné comme né à Bettingen en 1753. Le lien avec Eva est proposé dans l’arbre de nadette57880.
+1 NOTE Le mari d’Agnes Brill est celui de 1753 dans l’index de Limbach. Une piste le situe le 10 avril à Gresaubach, alors annexe de Bettingen. Le répertoire indique Bettingen. Le baptême permettrait de vérifier le lieu et la filiatio
+2 CONC n proposée avec Peter Heck et Barbara Zenner. Écarter le mari d’Eva Pusse, né en 1746.
 1 SOUR @STHAL65@
 1 SOUR @SLIMB131@
 1 SOUR @SLIMB54@
 1 SOUR @SLGF2@
+1 SOUR @SLIMB130@
+1 SOUR @SLIMB399@
+1 SOUR @SLIMB141@
+1 SOUR @SHVS7@
+1 SOUR @SHVS19@
+1 SOUR @SHVS2@
+1 SOUR @SHVS8@
 0 @I167@ INDI
 1 NAME Agnes /BRILL/
 2 GIVN Agnes
@@ -5373,6 +5390,8 @@
 2 SOUR @SLIMB56@
 2 SOUR @SLIMB371@
 2 SOUR @SLGF2@
+2 SOUR @SLIMB129@
+2 SOUR @SLIMB130@
 1 DEAT
 2 DATE 1817
 2 SOUR @STHAL65@
@@ -5383,13 +5402,15 @@
 2 SOUR @SLIMB56@
 2 SOUR @SLIMB371@
 2 SOUR @SLGF2@
+2 SOUR @SLIMB129@
+2 SOUR @SLIMB130@
 1 FAMS @F964013@
 1 FAMC @F167@
 2 STAT challenged
 1 FAMS @F83@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Agnes est la huitième enfant de Johann Brill et Susanna Traut selon le livre des familles de Thalexweiler. Il situe sa naissance vers 1750, contre 1751 dans l’index de Limbach. Ses mariages à Limbach permettent de la reconnaître. El
-2 CONC le épouse Johann Klinkner le 7 février 1775, puis Peter Heck le 25 avril 1786. Son baptême et la naissance d’Eva Heck restent à retrouver.
+1 NOTE Agnes est la huitième enfant de Johann Brill et Susanna Traut selon le livre de Thalexweiler. Elle serait née vers 1750, contre 1751 dans l’index de Limbach. Elle épouse Johann Klinkner le 7 février 1775 et Peter Heck le 25 avril 1
+2 CONC 786. Trois baptêmes restent à comparer pour Johann, Michael et Eva Heck.
 1 SOUR @STHAL65@
 1 SOUR @STHAL64@
 1 SOUR @SLIMB54@
@@ -5398,6 +5419,9 @@
 1 SOUR @SLIMB56@
 1 SOUR @SLIMB371@
 1 SOUR @SLGF2@
+1 SOUR @SHVS8@
+1 SOUR @SLIMB129@
+1 SOUR @SLIMB130@
 0 @I168@ INDI
 1 NAME Johann /TRUNZLER/
 2 GIVN Johann
@@ -7927,6 +7951,47 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Mère proposée pour Barbara Barth dans le relevé de Rappweiler. Sa filiation avec Barbara reste à vérifier.
 1 SOUR @SLAGF1@
+0 @I332@ INDI
+1 NAME Peter /HECK/
+2 GIVN Peter
+2 SURN HECK
+1 SEX M
+1 BIRT
+2 DATE 1725
+2 PLAC Nunkirchen, Sarre, Allemagne
+2 SOUR @SLIMB130@
+1 FAMS @F974101@
+1 FAMS @F166@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père possible de Peter, né en 1753. Le même homme de Nunkirchen épouse Barbara Zenner en 1747, puis Johannetta Hermann en 1754 selon l’index. Les deux unions encadrent la naissance supposée du fils. Vérifier le baptême de 175
+2 CONC 3 à Bettingen.
+1 SOUR @SLIMB130@
+1 SOUR @SLIMB399@
+1 SOUR @SLIMB141@
+1 SOUR @SHVS15@
+1 SOUR @SHVS7@
+0 @I333@ INDI
+1 NAME Barbara /ZENNER/
+2 GIVN Barbara
+2 SURN ZENNER
+1 SEX F
+1 BIRT
+2 DATE 1729
+2 PLAC Gresaubach, Sarre, Allemagne
+2 SOUR @SLIMB399@
+2 SOUR @SHVS21@
+1 FAMC @F333@
+2 STAT challenged
+1 FAMS @F166@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère possible de Peter Heck. Le répertoire donne Gresaubach et 1729. Le relevé du foyer 1880 propose le 24 avril et la place au quatrième rang de cinq enfants. Le mariage avec Peter Heck en 1747 concorde. Sa naissance, son mariage e
+2 CONC t le baptême de Peter restent à vérifier.
+1 SOUR @SLIMB399@
+1 SOUR @SLIMB130@
+1 SOUR @SHVS21@
+1 SOUR @SHVS20@
+1 SOUR @SHVS2@
+1 SOUR @SHVS22@
 0 @I334@ INDI
 1 NAME Johann /BRILL/
 2 GIVN Johann
@@ -11453,6 +11518,42 @@
 1 SOUR @SGHM59@
 1 SOUR @SGHM43@
 1 SOUR @SGHM14@
+0 @I666@ INDI
+1 NAME Johann Peter /ZENNER/
+2 GIVN Johann Peter
+2 SURN ZENNER
+1 SEX M
+1 DEAT
+2 DATE 6 MAR 1748
+2 PLAC Gresaubach, Sarre, Allemagne
+2 SOUR @SHVS21@
+1 OCCU Vacher et berger
+2 SOUR @SHVS21@
+1 FAMS @F333@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Père présumé de Barbara. Un relevé le dit vacher et berger et cite le décès n° 7. L’année 1698 indiquée dans ce relevé ne concorde pas avec les 60 ans rapportés en 1748. Aucune naissance retenue. La présence d’une autre f
+2 CONC amille Zenner ne suffit pas à l’identifier.
+1 SOUR @SHVS21@
+1 SOUR @SHVS22@
+1 SOUR @SHVS14@
+0 @I667@ INDI
+1 NAME Barbara /WILHELM/
+2 GIVN Barbara
+2 SURN WILHELM
+1 SEX F
+1 DEAT
+2 DATE 26 OCT 1747
+2 PLAC Gresaubach, Sarre, Allemagne
+2 SOUR @SHVS21@
+1 BURI
+2 DATE 27 OCT 1747
+2 PLAC Bettingen, Sarre, Allemagne
+2 SOUR @SHVS21@
+1 FAMS @F333@
+1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
+1 NOTE Mère présumée de Barbara Zenner. D’après le relevé du foyer 1880, elle meurt le 26 octobre 1747 à Gresaubach et est inhumée le lendemain à Bettingen. Vérifier le n° 4 du registre des décès.
+1 SOUR @SHVS21@
+1 SOUR @SHVS14@
 0 @I668@ INDI
 1 NAME Nikolaus /BRILL/
 2 GIVN Nikolaus
@@ -81453,6 +81554,502 @@
 1 FAMS @F960109@
 1 NOTE Troisième mari d’Ursula Stich. Il est veuf et vit à Aichen, dans la paroisse de Waltendorf.
 1 SOUR @SFK149@
+0 @I974001@ INDI
+1 NAME Johannetta /HERMANN/
+2 GIVN Johannetta
+2 SURN HERMANN
+1 SEX F
+1 BIRT
+2 DATE 1726
+2 PLAC Niedersalbach, Sarre, Allemagne
+2 SOUR @SLIMB130@
+2 SOUR @SLIMB141@
+1 FAMS @F974101@
+1 NOTE L’index la donne comme seconde épouse du Peter Heck né en 1725 à Nunkirchen. Le mariage est situé en 1754.
+1 SOUR @SLIMB130@
+1 SOUR @SLIMB141@
+0 @I974002@ INDI
+1 NAME Johann /HECK/
+2 GIVN Johann
+2 SURN HECK
+1 SEX M
+1 BIRT
+2 DATE 1787
+2 PLAC Limbach, Sarre, Allemagne
+2 SOUR @SLIMB129@
+2 SOUR @SHVS8@
+2 SOUR @SHVS3@
+1 FAMC @F83@
+2 STAT challenged
+1 NOTE Frère possible d’Eva, né en 1787. Chercher son baptême autour du 24 mai. L’index ne donne pas les parents.
+1 SOUR @SLIMB129@
+1 SOUR @SHVS8@
+1 SOUR @SHVS3@
+0 @I974003@ INDI
+1 NAME Michael /HECK/
+2 GIVN Michael
+2 SURN HECK
+1 SEX M
+1 BIRT
+2 DATE 1789
+2 PLAC Limbach, Sarre, Allemagne
+2 SOUR @SLIMB130@
+2 SOUR @SHVS8@
+2 SOUR @SHVS3@
+1 FAMC @F83@
+2 STAT challenged
+1 NOTE Frère possible d’Eva, né en 1789. Chercher son baptême autour du 2 juin. Plusieurs Michael figurent dans l’index.
+1 SOUR @SLIMB130@
+1 SOUR @SHVS8@
+1 SOUR @SHVS3@
+0 @I974004@ INDI
+1 NAME Katharina /LANGENFELD/
+2 GIVN Katharina
+2 SURN LANGENFELD
+1 SEX F
+1 BIRT
+2 DATE 18 OCT 1820
+2 PLAC Limbach, Sarre, Allemagne
+2 SOUR @SYIL1@
+2 SOUR @SYIL4@
+2 SOUR @SLIMB234@
+2 SOUR @SLIMB352@
+1 DEAT
+2 DATE 7 MAR 1857
+2 PLAC Holz, Sarre, Allemagne
+2 SOUR @SYIL1@
+2 SOUR @SYIL4@
+2 SOUR @SLIMB234@
+2 SOUR @SLIMB352@
+1 FAMC @F41@
+2 STAT challenged
+1 FAMS @F974102@
+1 NOTE Sœur possible de Maria. Le livre d’Illingen la donne pour fille de Peter et Eva. Distinguer sa tante possible de Rappweiler, née en 1811 et morte à Limbach en 1858.
+1 SOUR @SYIL1@
+1 SOUR @SYIL4@
+1 SOUR @SLIMB234@
+1 SOUR @SLIMB352@
+0 @I974005@ INDI
+1 NAME Anna Maria /LANGENFELD/
+2 GIVN Anna Maria
+2 SURN LANGENFELD
+1 SEX F
+1 BIRT
+2 DATE 9 MAR 1830
+2 PLAC Limbach, Sarre, Allemagne
+2 SOUR @SYIL1@
+2 SOUR @SYIL5@
+2 SOUR @SYIL6@
+2 SOUR @SLIMB234@
+2 SOUR @SLIMB123@
+1 FAMC @F41@
+2 STAT challenged
+1 FAMS @F974105@
+1 NOTE Sœur possible de Maria. Au mariage H/10/1855, la note du relevé cite Langfeld. Distinguer Anna Maria née en 1833 et mariée à Christian Scheidhauer en 1850.
+1 SOUR @SYIL1@
+1 SOUR @SYIL5@
+1 SOUR @SYIL6@
+1 SOUR @SLIMB234@
+1 SOUR @SLIMB123@
+0 @I974006@ INDI
+1 NAME Peter /SCHWINDLING/
+2 GIVN Peter
+2 SURN SCHWINDLING
+1 SEX M
+1 BIRT
+2 DATE 29 JAN 1816
+2 PLAC Kaisen, Uchtelfangen, Sarre, Allemagne
+2 SOUR @SYIL22@
+2 SOUR @SLIMB352@
+1 FAMS @F974102@
+1 NOTE Époux de Katharina en septembre 1838. Aucun lien déduit avec Margarethe Schwindling.
+1 SOUR @SYIL22@
+1 SOUR @SLIMB352@
+0 @I974007@ INDI
+1 NAME Martin /BREYER/
+2 GIVN Martin
+2 SURN BREYER
+1 SEX M
+1 BIRT
+2 DATE ABT 1774
+2 PLAC Spiesen, Sarre, Allemagne
+2 SOUR @SYIL16@
+2 SOUR @SYIL15@
+2 SOUR @SDSB6@
+1 DEAT
+2 DATE 21 JAN 1848
+2 PLAC Holz, Sarre, Allemagne
+2 SOUR @SYIL16@
+2 SOUR @SYIL15@
+2 SOUR @SDSB6@
+1 FAMS @F974103@
+1 NOTE Aussi appelé Dreyer. Père proposé d’Elisabeth Breier. Aucun rattachement de Nikolaus Breyer à ce couple.
+1 SOUR @SYIL16@
+1 SOUR @SYIL15@
+1 SOUR @SDSB6@
+0 @I974008@ INDI
+1 NAME Johannette /SIEBER/
+2 GIVN Johannette
+2 SURN SIEBER
+1 SEX F
+1 BIRT
+2 DATE 1773
+2 PLAC Spiesen, Sarre, Allemagne
+2 SOUR @SYIL17@
+2 SOUR @SYIL15@
+2 SOUR @SDSB6@
+1 DEAT
+2 DATE 26 FEB 1815
+2 PLAC Saint-Ingbert, Sarre, Allemagne
+2 SOUR @SYIL17@
+2 SOUR @SYIL15@
+2 SOUR @SDSB6@
+1 FAMS @F974103@
+1 NOTE La date de décès rejoint celle donnée pour Johanetta Sieffert ou Seiffert. Vérifier la graphie au décès de sa fille présumée, Illingen T/119/1867.
+1 SOUR @SYIL17@
+1 SOUR @SYIL15@
+1 SOUR @SDSB6@
+0 @I974009@ INDI
+1 NAME Elisabeth /BREIER/
+2 GIVN Elisabeth
+2 SURN BREIER
+1 SEX F
+1 BIRT
+2 DATE 10 FEB 1797
+2 PLAC Schiffweiler, Sarre, Allemagne
+2 SOUR @SYIL15@
+2 SOUR @SYIL16@
+2 SOUR @SYIL17@
+1 DEAT
+2 DATE 3 AUG 1867
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL15@
+2 SOUR @SYIL16@
+2 SOUR @SYIL17@
+1 FAMC @F974103@
+2 STAT challenged
+1 FAMS @F974104@
+1 NOTE Le livre cite la naissance d’après le mariage de 1824 et les parents d’après le décès de 1867. Les dates donnent 70 ans au décès, contre 73 dans la note.
+1 SOUR @SYIL15@
+1 SOUR @SYIL16@
+1 SOUR @SYIL17@
+0 @I974010@ INDI
+1 NAME Ludwig /HACKENSPIEL/
+2 GIVN Ludwig
+2 SURN HACKENSPIEL
+1 SEX M
+1 BIRT
+2 DATE 12 DEC 1797
+2 PLAC Saint-Jean, Sarrebruck, Sarre, Allemagne
+2 SOUR @SYIL18@
+2 SOUR @SYIL15@
+1 DEAT
+2 DATE 27 DEC 1873
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL18@
+2 SOUR @SYIL15@
+1 FAMS @F974104@
+1 NOTE Les dates du relevé donnent 76 ans au décès, la fiche rapporte aussi 79 ans.
+1 SOUR @SYIL18@
+1 SOUR @SYIL15@
+0 @I974011@ INDI
+1 NAME Joseph /HACKENSPIEL/
+2 GIVN Joseph
+2 SURN HACKENSPIEL
+1 SEX M
+1 BIRT
+2 DATE 1 FEB 1830
+2 PLAC Holz, Sarre, Allemagne
+2 SOUR @SYIL19@
+2 SOUR @SYIL6@
+2 SOUR @SLIMB123@
+2 SOUR @SYIL15@
+1 OCCU Mineur
+2 SOUR @SYIL19@
+2 SOUR @SYIL6@
+2 SOUR @SLIMB123@
+2 SOUR @SYIL15@
+1 FAMC @F974104@
+2 STAT challenged
+1 FAMS @F974105@
+1 NOTE Hackspiel dans la note du mariage H/10/1855. Les dates donnent 25 ans ce jour-là, contre 24 dans le relevé.
+1 SOUR @SYIL19@
+1 SOUR @SYIL6@
+1 SOUR @SLIMB123@
+1 SOUR @SYIL15@
+0 @I974012@ INDI
+1 NAME Elisabeth /HACKENSPIEL/
+2 GIVN Elisabeth
+2 SURN HACKENSPIEL
+1 SEX F
+1 BIRT
+2 DATE 16 FEB 1857
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL6@
+2 SOUR @SYIL12@
+1 FAMC @F974105@
+2 STAT challenged
+1 FAMS @F974110@
+1 NOTE Naissance donnée sous le n° 42 de 1857 à Illingen. Épouse de Matthias Herrmann en 1880 puis de Karl Nied en 1885. Belle-mère d’Anna Maria Nied.
+1 SOUR @SYIL6@
+1 SOUR @SYIL12@
+0 @I974013@ INDI
+1 NAME Margaretha /HACKENSPIEL/
+2 GIVN Margaretha
+2 SURN HACKENSPIEL
+1 SEX F
+1 BIRT
+2 DATE 1 FEB 1860
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL6@
+2 SOUR @SYIL13@
+1 DEAT
+2 DATE 1936
+2 PLAC Sarrebruck, Sarre, Allemagne
+2 SOUR @SYIL13@
+1 FAMC @F974105@
+2 STAT challenged
+1 FAMS @F974107@
+1 NOTE Illingen G/34/1860 et Sarrebruck T/1531/1936 selon le relevé. Elle épouse Anton. Sa sœur Maria épouse Martin, frère d’Anton.
+1 SOUR @SYIL6@
+1 SOUR @SYIL13@
+1 SOUR @SYIL8@
+0 @I974014@ INDI
+1 NAME Maria /HACKENSPIEL/
+2 GIVN Maria
+2 SURN HACKENSPIEL
+1 SEX F
+1 BIRT
+2 DATE 3 SEP 1863
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL6@
+2 SOUR @SYIL14@
+2 SOUR @SYIL9@
+1 FAMC @F974105@
+2 STAT challenged
+1 FAMS @F974108@
+1 NOTE Naissance donnée sous le n° 222 de 1863 à Illingen. Le relevé la distingue de Margaretha et d’Elisabeth.
+1 SOUR @SYIL6@
+1 SOUR @SYIL14@
+1 SOUR @SYIL9@
+0 @I974015@ INDI
+1 NAME Peter /BREIER/
+2 GIVN Peter
+2 SURN BREIER
+1 SEX M
+1 OCCU Maître bûcheron
+2 SOUR @SYIL7@
+2 SOUR @SYIL25@
+1 FAMS @F974106@
+1 NOTE Père d’Anton et de Martin selon le foyer 1440. Dates inconnues. Son nom ne démontre aucun lien avec les Breyer.
+1 SOUR @SYIL7@
+1 SOUR @SYIL25@
+0 @I974016@ INDI
+1 NAME Margarethe /SCHWINDLING/
+2 GIVN Margarethe
+2 SURN SCHWINDLING
+1 SEX F
+1 FAMS @F974106@
+1 NOTE Mère d’Anton et de Martin selon le foyer 1440. Aucun lien établi avec Peter Schwindling de Kaisen.
+1 SOUR @SYIL7@
+1 SOUR @SYIL26@
+0 @I974017@ INDI
+1 NAME Anton /BREIER/
+2 GIVN Anton
+2 SURN BREIER
+1 SEX M
+1 BIRT
+2 DATE 24 APR 1857
+2 PLAC Holz, Sarre, Allemagne
+2 SOUR @SYIL7@
+2 SOUR @SYIL8@
+2 SOUR @SYIL23@
+1 OCCU Journalier
+2 SOUR @SYIL7@
+2 SOUR @SYIL8@
+2 SOUR @SYIL23@
+1 FAMC @F974106@
+2 STAT challenged
+1 FAMS @F974107@
+1 NOTE Le relevé donne un mariage à Illingen le 28 octobre 1881. Le couple a deux fils prénommés Joseph.
+1 SOUR @SYIL7@
+1 SOUR @SYIL8@
+1 SOUR @SYIL23@
+0 @I974018@ INDI
+1 NAME Martin /BREIER/
+2 GIVN Martin
+2 SURN BREIER
+1 SEX M
+1 BIRT
+2 DATE 12 MAY 1862
+2 PLAC Neuhaus
+2 SOUR @SYIL7@
+2 SOUR @SYIL9@
+2 SOUR @SYIL24@
+1 OCCU Journalier
+2 SOUR @SYIL7@
+2 SOUR @SYIL9@
+2 SOUR @SYIL24@
+1 FAMC @F974106@
+2 STAT challenged
+1 FAMS @F974108@
+1 NOTE Époux de Maria Hackenspiel. Distinguer le Martin Breyer mort en 1848 à Holz.
+1 SOUR @SYIL7@
+1 SOUR @SYIL9@
+1 SOUR @SYIL24@
+0 @I974019@ INDI
+1 NAME Karl /NIED/
+2 GIVN Karl
+2 SURN NIED
+1 SEX M
+1 BIRT
+2 DATE 30 APR 1843
+2 PLAC Weitersborn
+2 SOUR @SYIL20@
+2 SOUR @SYIL10@
+1 DEAT
+2 DATE 11 AUG 1898
+2 PLAC Landsweiler, Schiffweiler, Sarre, Allemagne
+2 SOUR @SYIL20@
+2 SOUR @SYIL10@
+1 FAMS @F974109@
+1 FAMS @F974110@
+1 NOTE Père d’Anna Maria. Il se remarie avec Elisabeth Hackenspiel en 1885.
+1 SOUR @SYIL20@
+1 SOUR @SYIL10@
+0 @I974020@ INDI
+1 NAME Katharina /BRABENDER/
+2 GIVN Katharina
+2 SURN BRABENDER
+1 SEX F
+1 DEAT
+2 DATE 10 NOV 1884
+2 PLAC Landsweiler, Schiffweiler, Sarre, Allemagne
+2 SOUR @SYIL21@
+2 SOUR @SYIL10@
+1 FAMS @F974109@
+1 NOTE Mère d’Anna Maria selon le relevé. Elle meurt avant le remariage de Karl avec Elisabeth Hackenspiel.
+1 SOUR @SYIL21@
+1 SOUR @SYIL10@
+0 @I974021@ INDI
+1 NAME Anna Maria /NIED/
+2 GIVN Anna Maria
+2 SURN NIED
+1 SEX F
+1 BIRT
+2 DATE 1 JAN 1880
+2 PLAC Landsweiler, Schiffweiler, Sarre, Allemagne
+2 SOUR @SYIL10@
+2 SOUR @SYIL20@
+2 SOUR @SYIL21@
+1 FAMC @F974109@
+2 STAT challenged
+1 FAMS @F974111@
+1 NOTE Sa mère est Katharina Brabender. Son père épouse Elisabeth Hackenspiel en 1885. Anna Maria épouse un neveu de cette dernière en 1903.
+1 SOUR @SYIL10@
+1 SOUR @SYIL20@
+1 SOUR @SYIL21@
+0 @I974022@ INDI
+1 NAME Joseph /BREIER/
+2 GIVN Joseph
+2 SURN BREIER
+1 SEX M
+1 BIRT
+2 DATE 14 AUG 1882
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL8@
+2 SOUR @SYIL11@
+1 DEAT
+2 DATE BEF 5 NOV 1924
+2 SOUR @SYIL8@
+2 SOUR @SYIL11@
+1 OCCU Mineur
+2 SOUR @SYIL8@
+2 SOUR @SYIL11@
+1 FAMC @F974107@
+2 STAT challenged
+1 FAMS @F974111@
+1 NOTE Le relevé donne Göttelborn sans autre précision. Le Joseph qui épouse Anna Maria Nied en 1903 est celui de 1882. Il est déjà mort lors du remariage de son épouse le 5 novembre 1924.
+1 SOUR @SYIL8@
+1 SOUR @SYIL11@
+0 @I974023@ INDI
+1 NAME Anna Maria /BREIER/
+2 GIVN Anna Maria
+2 SURN BREIER
+1 SEX F
+1 BIRT
+2 DATE 27 MAY 1885
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL8@
+1 FAMC @F974107@
+2 STAT challenged
+1 NOTE Le relevé précise Hackenspielhaus à Göttelborn.
+1 SOUR @SYIL8@
+0 @I974024@ INDI
+1 NAME Margarethe /BREIER/
+2 GIVN Margarethe
+2 SURN BREIER
+1 SEX F
+1 BIRT
+2 DATE 6 APR 1887
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL8@
+1 FAMC @F974107@
+2 STAT challenged
+1 NOTE Le relevé précise Hackenspielhaus à Göttelborn.
+1 SOUR @SYIL8@
+0 @I974025@ INDI
+1 NAME Joseph /BREIER/
+2 GIVN Joseph
+2 SURN BREIER
+1 SEX M
+1 BIRT
+2 DATE 29 MAY 1891
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL8@
+1 FAMC @F974107@
+2 STAT challenged
+1 NOTE Le relevé précise Hackenspielhaus à Göttelborn. Sa date le distingue de son frère du même prénom, né en 1882.
+1 SOUR @SYIL8@
+0 @I974026@ INDI
+1 NAME Katharina /BREIER/
+2 GIVN Katharina
+2 SURN BREIER
+1 SEX F
+1 BIRT
+2 DATE 12 JUL 1894
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL8@
+1 FAMC @F974107@
+2 STAT challenged
+1 NOTE Le relevé précise Hackenspielhaus à Göttelborn.
+1 SOUR @SYIL8@
+0 @I974027@ INDI
+1 NAME Maria /BREIER/
+2 GIVN Maria
+2 SURN BREIER
+1 SEX F
+1 BIRT
+2 DATE 6 JUL 1890
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL9@
+1 FAMC @F974108@
+2 STAT challenged
+1 NOTE Le relevé précise Hackenspielhaus à Göttelborn.
+1 SOUR @SYIL9@
+0 @I974028@ INDI
+1 NAME Elisabeth /BREIER/
+2 GIVN Elisabeth
+2 SURN BREIER
+1 SEX F
+1 BIRT
+2 DATE 23 OCT 1892
+2 PLAC Göttelborn, Sarre, Allemagne
+2 SOUR @SYIL9@
+1 FAMC @F974108@
+2 STAT challenged
+1 NOTE Le relevé donne Göttelborn sans autre précision.
+1 SOUR @SYIL9@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -92304,6 +92901,134 @@
 2 PLAC Mariaposching, Bavière, Allemagne
 2 SOUR @SFK149@
 1 SOUR @SFK149@
+0 @F974101@ FAM
+1 HUSB @I332@
+1 WIFE @I974001@
+1 MARR
+2 DATE 1754
+2 SOUR @SLIMB130@
+2 SOUR @SLIMB141@
+1 SOUR @SLIMB130@
+1 SOUR @SLIMB141@
+0 @F974102@ FAM
+1 HUSB @I974006@
+1 WIFE @I974004@
+1 MARR
+2 DATE 7 SEP 1838
+2 PLAC Heusweiler, Sarre, Allemagne
+2 SOUR @SYIL4@
+2 SOUR @SYIL22@
+2 SOUR @SLIMB352@
+1 SOUR @SYIL4@
+1 SOUR @SYIL22@
+1 SOUR @SLIMB352@
+0 @F974103@ FAM
+1 HUSB @I974007@
+1 WIFE @I974008@
+1 CHIL @I974009@
+1 SOUR @SYIL16@
+1 SOUR @SYIL17@
+1 SOUR @SYIL15@
+0 @F974104@ FAM
+1 HUSB @I974010@
+1 WIFE @I974009@
+1 CHIL @I974011@
+1 MARR
+2 DATE 1 FEB 1824
+2 PLAC Sellerbach, Sarre, Allemagne
+2 SOUR @SYIL15@
+2 SOUR @SYIL18@
+1 SOUR @SYIL15@
+1 SOUR @SYIL18@
+0 @F974105@ FAM
+1 HUSB @I974011@
+1 WIFE @I974005@
+1 CHIL @I974012@
+1 CHIL @I974013@
+1 CHIL @I974014@
+1 MARR
+2 DATE 20 FEB 1855
+2 PLAC Heusweiler, Sarre, Allemagne
+2 SOUR @SYIL6@
+2 SOUR @SLIMB123@
+2 SOUR @SLIMB234@
+1 SOUR @SYIL6@
+1 SOUR @SLIMB123@
+1 SOUR @SLIMB234@
+0 @F974106@ FAM
+1 HUSB @I974015@
+1 WIFE @I974016@
+1 CHIL @I974017@
+1 CHIL @I974018@
+1 SOUR @SYIL7@
+1 SOUR @SYIL25@
+1 SOUR @SYIL26@
+0 @F974107@ FAM
+1 HUSB @I974017@
+1 WIFE @I974013@
+1 CHIL @I974022@
+1 CHIL @I974023@
+1 CHIL @I974024@
+1 CHIL @I974025@
+1 CHIL @I974026@
+1 MARR
+2 DATE 28 OCT 1881
+2 PLAC Illingen, Sarre, Allemagne
+2 SOUR @SYIL8@
+2 SOUR @SYIL13@
+2 SOUR @SYIL23@
+1 SOUR @SYIL8@
+1 SOUR @SYIL13@
+1 SOUR @SYIL23@
+0 @F974108@ FAM
+1 HUSB @I974018@
+1 WIFE @I974014@
+1 CHIL @I974027@
+1 CHIL @I974028@
+1 MARR
+2 DATE 24 JAN 1887
+2 PLAC Illingen, Sarre, Allemagne
+2 SOUR @SYIL9@
+2 SOUR @SYIL14@
+2 SOUR @SYIL24@
+1 SOUR @SYIL9@
+1 SOUR @SYIL14@
+1 SOUR @SYIL24@
+0 @F974109@ FAM
+1 HUSB @I974019@
+1 WIFE @I974020@
+1 CHIL @I974021@
+1 MARR
+2 DATE 8 JUN 1869
+2 PLAC Landsweiler-Reden, Sarre, Allemagne
+2 SOUR @SYIL20@
+2 SOUR @SYIL21@
+1 SOUR @SYIL20@
+1 SOUR @SYIL21@
+0 @F974110@ FAM
+1 HUSB @I974019@
+1 WIFE @I974012@
+1 MARR
+2 DATE 3 FEB 1885
+2 PLAC Landsweiler, Schiffweiler, Sarre, Allemagne
+2 SOUR @SYIL12@
+2 SOUR @SYIL20@
+2 SOUR @SYIL10@
+1 SOUR @SYIL12@
+1 SOUR @SYIL20@
+1 SOUR @SYIL10@
+0 @F974111@ FAM
+1 HUSB @I974022@
+1 WIFE @I974021@
+1 MARR
+2 DATE 31 DEC 1903
+2 PLAC Illingen, Sarre, Allemagne
+2 SOUR @SYIL10@
+2 SOUR @SYIL11@
+2 SOUR @SYIL8@
+1 SOUR @SYIL10@
+1 SOUR @SYIL11@
+1 SOUR @SYIL8@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -93109,6 +93834,10 @@
 1 SOUR @SBVL7@
 1 SOUR @SBVL8@
 1 SOUR @SBVL10@
+1 SOUR @STR2@
+1 SOUR @SYIL15@
+1 SOUR @SYIL16@
+1 SOUR @SYIL17@
 1 SOUR @SLIMB234@
 1 SOUR @SLIMB235@
 1 SOUR @SLIMB129@
@@ -93116,6 +93845,13 @@
 1 SOUR @SLGF3@
 1 SOUR @SBVL12@
 1 SOUR @STR6@
+1 SOUR @SHVS8@
+1 SOUR @SHVS10@
+1 SOUR @SHVS11@
+1 SOUR @SHVS13@
+1 SOUR @SYIL1@
+1 SOUR @SYIL6@
+1 SOUR @SYIL31@
 0 @F21@ FAM
 1 HUSB @I42@
 1 WIFE @I43@
@@ -93598,20 +94334,42 @@
 0 @F41@ FAM
 1 HUSB @I82@
 1 WIFE @I83@
+1 CHIL @I974004@
+1 CHIL @I974005@
 1 CHIL @I41@
 1 MARR
-2 DATE 1816
+2 DATE 25 JAN 1816
+2 PLAC Bettingen, Sarre, Allemagne
+2 SOUR @SYIL1@
+2 SOUR @SYIL2@
+2 SOUR @SYIL3@
 2 SOUR @SLIMB235@
 2 SOUR @SLIMB129@
-2 SOUR @SLGF2@
+2 TYPE Mariage civil
+1 EVEN
+2 DATE 30 JAN 1816
+2 PLAC Limbach, Sarre, Allemagne
+2 SOUR @SYIL1@
+2 SOUR @SYIL2@
+2 SOUR @SYIL3@
+2 TYPE Mariage religieux
+2 NOTE Le relevé d’Illingen distingue le mariage civil à Bettingen et la cérémonie religieuse du 30 janvier 1816 à Limbach.
 1 SOUR @SLIMB235@
 1 SOUR @SLIMB129@
 1 SOUR @SLAGF1@
 1 SOUR @SLGF2@
 1 SOUR @SLGF3@
+1 SOUR @SYIL1@
+1 SOUR @SYIL3@
+1 SOUR @SHVS9@
+1 SOUR @SHVS12@
 1 SOUR @STHAL65@
 1 SOUR @SLIMB54@
 1 SOUR @SLIMB131@
+1 SOUR @SYIL2@
+1 SOUR @SHVS3@
+1 SOUR @SHVS8@
+1 SOUR @STR5@
 0 @F42@ FAM
 1 HUSB @I84@
 1 WIFE @I85@
@@ -94259,6 +95017,8 @@
 0 @F83@ FAM
 1 HUSB @I166@
 1 WIFE @I167@
+1 CHIL @I974002@
+1 CHIL @I974003@
 1 CHIL @I83@
 1 MARR
 2 DATE 25 APR 1786
@@ -94270,10 +95030,18 @@
 1 SOUR @SLIMB131@
 1 SOUR @SLIMB54@
 1 SOUR @SLGF2@
+1 SOUR @SLIMB130@
+1 SOUR @SLIMB399@
+1 SOUR @SLIMB141@
+1 SOUR @SHVS7@
+1 SOUR @SHVS19@
+1 SOUR @SHVS2@
+1 SOUR @SHVS8@
 1 SOUR @STHAL64@
 1 SOUR @SLIMB207@
 1 SOUR @SLIMB56@
 1 SOUR @SLIMB371@
+1 SOUR @SLIMB129@
 0 @F84@ FAM
 1 HUSB @I168@
 1 WIFE @I169@
@@ -95150,6 +95918,24 @@
 1 WIFE @I331@
 1 CHIL @I165@
 1 SOUR @SLAGF1@
+0 @F166@ FAM
+1 HUSB @I332@
+1 WIFE @I333@
+1 CHIL @I166@
+1 MARR
+2 DATE 1747
+2 SOUR @SLIMB130@
+2 SOUR @SLIMB399@
+2 SOUR @SHVS21@
+1 SOUR @SLIMB130@
+1 SOUR @SLIMB399@
+1 SOUR @SLIMB141@
+1 SOUR @SHVS15@
+1 SOUR @SHVS7@
+1 SOUR @SHVS21@
+1 SOUR @SHVS20@
+1 SOUR @SHVS2@
+1 SOUR @SHVS22@
 0 @F167@ FAM
 1 HUSB @I334@
 1 WIFE @I335@
@@ -96312,6 +97098,16 @@
 1 SOUR @SGHM17@
 1 SOUR @SGHM59@
 1 SOUR @SGHM43@
+0 @F333@ FAM
+1 HUSB @I666@
+1 WIFE @I667@
+1 CHIL @I333@
+1 MARR
+2 DATE BEF 1720
+2 SOUR @SHVS21@
+1 SOUR @SHVS21@
+1 SOUR @SHVS22@
+1 SOUR @SHVS14@
 0 @F334@ FAM
 1 HUSB @I668@
 1 WIFE @I669@
@@ -104788,7 +105584,7 @@
 1 TITL Bistumsarchiv Trier • Inventaire des registres, mars 2026, Holz, Saint-Joseph, état civil de Heusweiler
 1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=152
 0 @STR2@ SOUR
-1 TITL Bistumsarchiv Trier • Inventaire des registres, mars 2026, Heusweiler, Maria Heimsuchung, baptêmes Kb 3, 1856–1893
+1 TITL Bistumsarchiv Trier • Mars 2026, Heusweiler, Maria Heimsuchung, Kb 3, 5a, 5b et 7, p. 144
 1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=146
 0 @STR3@ SOUR
 1 TITL Bistumsarchiv Trier • Inventaire des registres, mars 2026, Berus, Saint-Martin, registres Kb 1 et 2, état civil d’Überherrn
@@ -105112,7 +105908,7 @@
 1 TITL Bistumsarchiv Trier • Répertoire de mars 2026, Wadgassen, Maria Heimsuchung, Kb 2, 6, 8 et 10, page 435
 1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=437
 0 @STR5@ SOUR
-1 TITL Bistumsarchiv Trier • Répertoire de mars 2026, Limbach, St. Willibrord, Kb 3 et 5, page 225
+1 TITL Bistumsarchiv Trier • Mars 2026, Limbach, St. Willibrord, Kb 1, 3 et 5, p. 225
 1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=227
 0 @STR6@ SOUR
 1 TITL Archion • Bistumsarchiv Trier, Heusweiler, Maria Heimsuchung, registre des baptêmes 1856–1893, Kb 3
@@ -109346,7 +110142,7 @@
 1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 108, Peter Görgen et Maria Oswald
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=108
 0 @SLIMB129@ SOUR
-1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 129, Eva Heck et Johann Willibrord Heck
+1 TITL Index de Limbach • p. 129, Eva, Johann et Johann Willibrord Heck
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=129
 0 @SLIMB131@ SOUR
 1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 131, Peter Heck de Bettingen et Agnes Brill
@@ -109355,7 +110151,7 @@
 1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 207, Johann Klinkner et Agnes Brill
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=207
 0 @SLIMB234@ SOUR
-1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 234, Katharina et Maria Langenfeld, les époux Heck, Busche et Breyer
+1 TITL Index de Limbach • p. 234, Maria, deux Katharina et deux Anna Maria Langenfeld
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=234
 0 @SLIMB235@ SOUR
 1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 235, Nikolaus et Peter Langenfeld, les deux mariages de Nikolaus, les deux mariages de Peter Josef né à Holz en 1832
@@ -109400,7 +110196,7 @@
 1 TITL GeoNames • Zwalbach en Sarre, repère cartographique du village
 1 NOTE https://www.geonames.org/2803639/zwalbach.html
 0 @SLIMB130@ SOUR
-1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 130, le mariage Heck et Pusse de 1785
+1 TITL Index de Limbach • p. 130, Michael de 1789 et les Peter Heck de Nunkirchen et de Limbach
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=130
 0 @SLIMB79@ SOUR
 1 TITL Verein für Heimatkunde im Kreis Saarlouis • Index de Limbach, p. 79, Johannetta Dräger, née à Dirmingen en 1810
@@ -123979,4 +124775,172 @@
 0 @SICR23@ SOUR
 1 TITL Racines • Alfred Artisson, les 22 feuillets de Saint-Rambert et la mention A. N. dans la liste prussienne
 1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Alfred-Artisson.md
+0 @SLIMB123@ SOUR
+1 TITL Index de Limbach • p. 123, Josef Hackspiel de Holz et Anna Maria Langenfeld
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=123
+0 @SLIMB141@ SOUR
+1 TITL Index de Limbach • p. 141, Johannetta Hermann, mariage de 1754
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=141
+0 @SLIMB242@ SOUR
+1 TITL Index de Limbach • p. 242, Mathias Leidums et Eva Pusse
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=242
+0 @SLIMB288@ SOUR
+1 TITL Index de Limbach • p. 288, Eva Pusse et ses deux époux
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=288
+0 @SLIMB308@ SOUR
+1 TITL Index de Limbach • p. 308, Christian Scheidhauer et la seconde Anna Maria
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=308
+0 @SLIMB352@ SOUR
+1 TITL Index de Limbach • p. 352, Peter Schwindling et Katharina Langenfeld
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=352
+0 @SLIMB399@ SOUR
+1 TITL Index de Limbach • p. 399, Barbara Zenner de Gresaubach et Peter Heck
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-limbach.pdf#page=399
+0 @SHVS8@ SOUR
+1 TITL M. Fuhr, R. Reinhard et I. Riedel • Die Einwohner von Limbach und Dorf vor 1902, réédition sur CD n° 24 et index en libre accès
+1 NOTE https://www.vfh-saarlouis.de/publikationen/die-einwohner-von-limbach-und-dorf-im-bohnental-vor-1902/
+0 @SHVS9@ SOUR
+1 TITL Historischer Verein Schmelz • Guide du 8 juillet 2025, p. 2, mariages de Bettingen 1815–1832, film 1 051 516, article 2
+1 NOTE https://historischer-verein-schmelz.de/images/attachments/Zivilstandsregister_-_Bettingen_1801-1875_-_Limbach_1801-1814_-_Familysearch_-_Adressen.pdf#page=2
+0 @SHVS10@ SOUR
+1 TITL Historischer Verein Schmelz • Guide du 8 juillet 2025, p. 1, naissances de Bettingen 1815–1823, film 1 051 508
+1 NOTE https://historischer-verein-schmelz.de/images/attachments/Zivilstandsregister_-_Bettingen_1801-1875_-_Limbach_1801-1814_-_Familysearch_-_Adressen.pdf#page=1
+0 @SHVS11@ SOUR
+1 TITL Historischer Verein Schmelz • Guide du 8 juillet 2025, p. 3, registres civils de Limbach, 1801–1814
+1 NOTE https://historischer-verein-schmelz.de/images/attachments/Zivilstandsregister_-_Bettingen_1801-1875_-_Limbach_1801-1814_-_Familysearch_-_Adressen.pdf#page=3
+0 @SHVS12@ SOUR
+1 TITL FamilySearch • Groupe 008229921, mariages civils de Bettingen, article 2, repère du guide de Schmelz, actes non lus
+1 NOTE https://www.familysearch.org/en/search/film/008229921?cat=68103
+0 @SHVS13@ SOUR
+1 TITL FamilySearch • Groupe 008229919, naissances civiles de Bettingen, repère du guide de Schmelz, actes non lus
+1 NOTE https://www.familysearch.org/en/search/film/008229919?cat=68103
+0 @SHVS14@ SOUR
+1 TITL FamilySearch • Groupe 008206496, décès paroissiaux de Bettingen, article 1, repère du guide de Schmelz, actes non lus
+1 NOTE https://www.familysearch.org/en/search/film/008206496?cat=68088
+0 @SHVS15@ SOUR
+1 TITL Bistumsarchiv Trier • Répertoire de mars 2026, p. 296, Nunkirchen/Saar, Herz Jesu, Kb 1 et OFb 6–7
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=298
+0 @SHVS16@ SOUR
+1 TITL Bistumsarchiv Trier • Répertoire de mars 2026, p. 376, Schmelz-Bettingen, St. Stephanus, lacunes des baptêmes
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=378
+0 @SHVS17@ SOUR
+1 TITL Bistumsarchiv Trier • Répertoire de mars 2026, p. 246, Merchweiler, Kb 1a, extraits des baptêmes d’Illingen, puis Kb 1
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=248
+0 @SHVS18@ SOUR
+1 TITL Bistumsarchiv Trier • Répertoire de mars 2026, p. 159, Illingen, limites des registres et des relevés de Gerber
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=161
+0 @SHVS19@ SOUR
+1 TITL Paroisse de Schmelz • Gresaubach, ancienne annexe de Bettingen, histoire de l’église
+1 NOTE https://www.pfarrei-schmelz.de/kirchorte/unsere-kirchen/kirche-gresaubach/index.html
+0 @SHVS20@ SOUR
+1 TITL Gresaubach • Chapelle Saint-Wendelin, notariat du Schaumberg, livre 04, p. 680, 27 juillet 1735, acte cité
+1 NOTE https://www.gresaubach.de/geschichte/
+0 @SHVS21@ SOUR
+1 TITL Josef Both • Relevé publié le 1ᵉʳ janvier 2016, message 3, foyer 1880 du livre de Bettingen I, Zenner et Wilhelm
+1 NOTE https://forum.ahnenforschung.net/forum/thread/103006-osb-bettngen-gresaubach-gesucht/?postID=1198475#post1198475
+0 @SHVS22@ SOUR
+1 TITL Josef Even • Frühe Familien in Außen, Bettingen und Goldbach, Schmelzer Heimathefte 1, 1989, p. 32, Zenner
+1 NOTE https://historischer-verein-schmelz.de/images/hv-schmelz/texte-hvschmelz/SHH01_1989_vergriffen.pdf#page=18
+0 @SHVS23@ SOUR
+1 TITL Josef Both • Relevé publié le 1ᵉʳ janvier 2016, message 2, foyer 1757, marraine de Barbara Warken
+1 NOTE https://forum.ahnenforschung.net/forum/thread/103006-osb-bettngen-gresaubach-gesucht/?postID=1198474#post1198474
+0 @SYIL1@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, 7569, Peter Langenfeld et Eva Heck, deux filles relevées
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/family/F15697
+0 @SYIL2@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Eva Heck, naissance en 1791, deux cérémonies en 1816 et décès à Holz en 1865
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I15699
+0 @SYIL3@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Peter Langenfeld, né à Rappweiler, baptisé à Konfeld
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I15698
+0 @SYIL4@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Katharina Langenfeld, 1820–1857
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I15701
+0 @SYIL5@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Anna Maria Langenfeld et les naissances de ses petits-enfants
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I021679
+0 @SYIL6@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, 4169, Joseph Hackenspiel et Anna Maria Langenfeld, H/10/1855 à Heusweiler
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/family/F9152
+0 @SYIL7@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, 1440, Peter Breier et Margarethe Schwindling, parents d’Anton et de Martin
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/family/F12564
+0 @SYIL8@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, 1432, Margaretha et Anton, mariage de 1881 et cinq enfants
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/family/F12563
+0 @SYIL9@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, 1433, Maria et Martin, mariage de 1887 et deux filles
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/family/F12557
+0 @SYIL10@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Anna Maria Nied, sa mère, le remariage de son père et ses noces en 1903
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I005899
+0 @SYIL11@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Joseph Breier, mineur, né en 1882
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I005880
+0 @SYIL12@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Elisabeth Hackenspiel, Illingen G/42/1857, et ses deux unions
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I021680
+0 @SYIL13@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Margaretha Hackenspiel, Illingen G/34/1860, Sarrebruck T/1531/1936
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I005879
+0 @SYIL14@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Maria Hackenspiel, Illingen G/222/1863
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I005908
+0 @SYIL15@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Elisabeth Breier, références Sellerbach H/5/1824 et Illingen T/119/1867
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I020275
+0 @SYIL16@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Martin Breyer, dit aussi Dreyer, mort à Holz en 1848
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I015980
+0 @SYIL17@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Johannette Sieber, morte le 26 février 1815 à Saint-Ingbert
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I015981
+0 @SYIL18@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Ludwig Hackenspiel, né en 1797 à Saint-Jean
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I020274
+0 @SYIL19@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Joseph Hackenspiel, mineur né à Holz en 1830
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I021678
+0 @SYIL20@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Karl Nied, mariage de 1885 à Landsweiler
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I005900
+0 @SYIL21@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Katharina Brabender, mère d’Anna Maria Nied
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I005901
+0 @SYIL22@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Peter Schwindling, union du 7 septembre 1838
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I51190
+0 @SYIL23@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Anton Breier, journalier né à Holz en 1857
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I005876
+0 @SYIL24@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Martin Breier, journalier né à Neuhaus en 1862
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I005907
+0 @SYIL25@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Peter Breier, maître bûcheron
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I005877
+0 @SYIL26@ SOUR
+1 TITL Dieter Eckstein • Familienbuch Illingen, Margarethe Schwindling, mère des deux frères
+1 NOTE https://fbillingen.de/webtrees/tree/FBILLINGEN/individual/I005878
+0 @SYIL27@ SOUR
+1 TITL Delf Slotta • Vom Bergwerk zum Zukunftsort, p. 125, début du creusement à Göttelborn le 9 mai 1887
+1 NOTE https://www.delfslotta.de/download/themen/bergbau/2006-Bergwerk_und_Zukunftsort_Goettelborn.pdf#page=1
+0 @SYIL28@ SOUR
+1 TITL Der Bergmannsfreund • 14 août 1885, n° 34, p. 135, les écoles des petits passent à l’administration des mines
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1879988488_1885/142/-/
+0 @SYIL29@ SOUR
+1 TITL Der Bergmannsfreund • 14 août 1885, p. 136, quinze écoles, les institutrices et les horaires
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1879988488_1885/143/-/
+0 @SYIL30@ SOUR
+1 TITL Bibliothèque universitaire de la Sarre • Détail du tableau de 1885, Holz et Sulzbach, lignes 9 et 10
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1879988488_1885/files/images/Der_Bergmannsfreund_1879988488_1885_0143.tif/80,1050,1150,1870/985,/0/default.jpg
+0 @SYIL31@ SOUR
+1 TITL Racines • Les deux sœurs de Göttelborn, preuves et incertitudes du lien avec Yvette, décompte des sept naissances
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Deux-soeurs-de-Goettelborn.md
+0 @SYIL32@ SOUR
+1 TITL GeoGREIF • Feuille Illingen, 6608/1, ancien n° 3540, levé de 1905 publié en 1907, près du bord gauche
+1 NOTE https://geogreif.uni-greifswald.de/geogreif-content/upload/mtbl/6608Illingen1906Kopie.jpg
+0 @SYIL33@ SOUR
+1 TITL Université de Greifswald • Catalogue GeoGREIF, notice 17672, feuille topographique Illingen au 1/25 000
+1 NOTE https://geogreif.uni-greifswald.de/search/?map=search&map_id=17672
 0 TRLR

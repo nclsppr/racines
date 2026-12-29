@@ -384,6 +384,12 @@ assert.match(sources.BR31.title,/mariages de .*Paul/);
 assert.equal(people[164].father,328);
 assert.equal(people[165].mother,331);
 assert(people[329].saar && people[329].breyer);
+for(const [key,ref] of Object.entries({hackenspiel:'YIL8',cartegoettelborn:'YIL32',soeurslimbach:'LIMB308',nocesdecembre:'YIL10',noceseva:'YIL2',boisgresaubach:'LIMB399',bergerzenner:'HVS21',ecolesholzsulzbach:'YIL30'})){
+ const [book,index]=passagesDirects[key];
+ assert.equal(book,'sarre');
+ assert(dossiers[book].sections[index][2].includes(ref));
+ assert(dossiers[book].paths.some(([,rows])=>rows.some(([i])=>i===index)));
+}
 assert(dossiers.sarre.sections[passagesDirects.bernardi[1]][2].includes('KONF15'));
 assert.match(letters[36],/Holz.*Heusweiler/);
 assert.match(letters[37],/Johann Sebastian und Johann Peter/);

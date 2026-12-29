@@ -507,6 +507,23 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .mothers-list>div{color:var(--muted);font:400 14px/1.4 Barlow,sans-serif}
 .mothers-list>div a{display:inline}
 @media(max-width:420px){.mothers-list table{font-size:14px}.mothers-list th,.mothers-list td{padding-inline:2px}.mothers-list td:last-child{width:29%}}
+#heritage-soeurs{margin-top:42px;padding-top:24px;border-top:1px solid var(--line)}
+.ill-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;text-align:left;margin:16px 0 0}
+.ill-cols b{font:600 19px/1.2 var(--big)}
+.ill-cols a{margin:4px 0 10px;font-size:15px}
+.ill-cols ul{padding:0;list-style:none;margin:0}
+.ill-cols li{padding:0;margin:0;border-top:1px solid var(--line)}
+.ill-cols button{display:block;width:100%;padding:9px 5px 9px 15px;text-align:left;color:var(--link);position:relative}
+.ill-cols button:hover span{text-decoration:underline}
+.ill-cols button span{font-weight:600}
+.ill-cols time,.ill-cols small,.ill-map>div{display:block;color:var(--muted);font:400 15px/1.4 Barlow,sans-serif}
+.ill-cols .ill-home:before{content:'';position:absolute;left:1px;top:15px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.ill-key{border-top:1px solid var(--line);margin-top:5px;padding-top:12px;text-align:left}
+.ill-key strong{font:600 22px/1.2 var(--big);color:var(--link)}
+.local-tree.ill-map>a{display:flex;align-items:center;text-align:left;gap:18px;margin-block:16px}
+.ill-map .ill-grid{position:relative;display:block;width:30%;flex:none;aspect-ratio:1;border:1px solid var(--muted);background:linear-gradient(to right,var(--line) 1px,transparent 1px),linear-gradient(to bottom,var(--line) 1px,transparent 1px);background-size:20% 20%;box-shadow:inset 0 0 0 5px var(--field)}
+.ill-grid i{position:absolute;left:16%;top:51%;transform:translate(-50%,-50%);width:12px;height:12px;border-radius:50%;background:var(--link);box-shadow:0 0 0 3px var(--raised),0 0 0 5px var(--link)}
+@media(max-width:500px){.ill-cols{grid-template-columns:1fr}.ill-cols button{display:flex;flex-flow:row wrap;gap:1px 9px;justify-content:space-between}.ill-cols small{flex-basis:100%}.ill-map>a{flex-direction:column;align-items:flex-start}.ill-map .ill-grid{width:102px;align-self:center}}
 .decompte-alfred{max-width:60ch;margin:1.2em auto;color:var(--muted);font:400 16px/1.5 Barlow,sans-serif}
 .decompte-alfred a{display:block;color:var(--link);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .deux-sources dl{margin:12px 0;text-align:left}

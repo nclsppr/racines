@@ -180,7 +180,13 @@ const kinSections={
   beyrend:[965168,965169,965127,965172,965184,965186,965276],
   deuxgeorg:[965123,965129],
   deuxeverhard:[965086,965088,965090,965091,965089],
-  rappweiler:[965001,965002,965003,965004,965007],katharinalangenfeld:[965005,965006,965008,965009,965011],peterheck:[965010],
+  rappweiler:[965001,965002,965003,965004,965007],katharinalangenfeld:[965005,965006,965008,965009,965011],peterheck:[965010,166,167,974002,974003],
+  hackenspiel:[974013,974017,974014,974018,974005,974011,974015,974016],
+  soeurslimbach:[41,974005,974004,974006,974011],
+  nocesdecembre:[974021,974022,974012,974019,974020],
+  noceseva:[83,82,974004,41,974005],boisgresaubach:[332,333,974001,166],
+  bergerzenner:[333,666,667],ecolesholzsulzbach:[20,40,41],
+  cartegoettelborn:[974022,974023,974024,974027,974025,974028,974026],
   knoepfly:[960242,960241],mariannewucher:[960287,940005,960282],egisto:[960288,960289,960290,960281,960291],modene:[960289,960281,960292,960293],iris:[960294,960290],
   cinqbreyer:[940003,940004,940005,960241],deuxchretien:[960241],aloyserauschenberger:[940003,960240],serenade:[940004,960281],catherineschneider:[940003,960286],annemarieadt:[960241,960242,960280,960257],philippebreyer:[940005,960282,960283],rauschenberger:[960284,960285,940003,960240],famillecatherine:[940003,960284,960285],francoisebreyer:[940005,960283],cavallini:[960281],vaudreching:[960241],
   nocesheinz:[960236,960237],heinz:[960238,960236,960237],bening:[940002,960239],mariagesbreyer:[940003,960240,960241,960242],enfantsfreyming:[940003,940004,940005],
@@ -927,6 +933,10 @@ function couple(id){
 const parentsOf=id=>couple(id).filter(Boolean);
 // Here the grade concerns one relationship, not every event in the person's life.
 const parentReviews=new Map([
+ [41,{grade:'Possible',story:'sarre',section:48,why:'L’index nomme le mari de Maria mais pas ses parents. Le relevé d’Illingen ne mentionne pas Maria parmi les deux filles recensées. Comparer les actes de 1822 et de 1852.'}],
+ [83,{grade:'Possible',story:'sarre',section:65,why:'Distinguer le mari d’Agnes Brill du mari d’Eva Pusse. Vérifier les parents au baptême d’Eva vers le 2 octobre 1791.'}],
+ [166,{grade:'Possible',story:'sarre',section:209,why:'Le premier mariage de Peter Heck et son remariage encadrent 1753. Le baptême de cette année à Bettingen doit encore nommer les parents.'}],
+ [333,{grade:'Possible',story:'sarre',section:210,why:'Le foyer 1880 cité dans le relevé propose ce couple. Vérifier le baptême de Barbara en avril 1729 et son mariage en 1747.'}],
  [393,{grade:'Possible',story:'originesleydinger',section:135,why:'Le baptême proposé en 1755 et le mariage de 1797 restent à vérifier à Forbach.'}],
  ...[394,395].map(id=>[id,{grade:'Possible',story:'originesleydinger',section:38,why:'Les dates de décès du couple et le nom de sa fille concordent avec la compilation Dancourt–Boudry. Les actes nommant les parents restent à lire.'}]),
  ...[785,1570,3140].map(id=>[id,{grade:'Possible',story:'originesleydinger',section:134,why:'Ces trois générations de la Forêt-Noire viennent d’une même compilation. Le premier lien à vérifier est le baptême de Gertrud à Urach en 1722.'}]),
@@ -1014,7 +1024,10 @@ function sharedWith(id,trail){
  const {anchor}=familyTrail.get(id);
  if(anchor===1||!trail.slice(1).every(l=>l.role==='Enfants')||!['Fratrie','Enfants'].includes(trail[0].role))return '';
  const theirs=linked(trail[0].id,'Parents'),pair=trail[0].role==='Enfants'?theirs.filter(n=>P[n]):parentsOf(anchor).filter(n=>theirs.includes(n));
- return pair.length?'. '+(pair.length>1?'Nos ancêtres communs sont ':'Notre ancêtre commun est ')+pair.map(n=>short(kinName(n))).join(' et ')+'.':'';
+ if(!pair.length)return '';
+ const possible=trail.some(l=>l.possible);
+ const label=pair.length>1?(possible?'Nos ancêtres communs seraient ':'Nos ancêtres communs sont '):(possible?'Notre ancêtre commun serait ':'Notre ancêtre commun est ');
+ return '. '+label+pair.map(n=>short(kinName(n))).join(' et ')+'.';
 }
 function bondOf(id){
  if(P[id]){

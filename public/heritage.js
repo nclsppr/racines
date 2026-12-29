@@ -89,9 +89,10 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Copier le lien</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Quatre histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Cinq histoires à découvrir">
  <a href="#heritage-valentin"><span>1759</span>Les cent ducats du peintre de Saint-Avold ${ic('arrow')}</a>
  <a href="#heritage-rosa"><span>1796</span>Sœur Rosa et l’abbaye épargnée ${ic('arrow')}</a>
+ <a href="#heritage-soeurs"><span>1887</span>Deux sœurs épousent deux frères, une piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-lucien"><span>1962</span>Vingt-six heures sous terre avec Lucien ${ic('arrow')}</a>
  <a href="#heritage-trevisse"><span>1982</span>Le pinceau noir de Trévisse ${ic('arrow')}</a>
  </div>
@@ -134,6 +135,12 @@ function heritagePage(){
  <p class="h-digital">Bien avant le mariage de Willy et d’Yvette, on retrouve déjà les deux familles ${heritagePassage('deuxmaisons','dans la même rue')}. En juillet 1937, pour les obsèques d’Anne Pfeiffer, la grand-mère maternelle d’Yvette, rendez-vous au 12, rue de Forbach. En janvier 1951, pour ${heritagePassage('maisonmarguerite','Marguerite, la mère de Willy')}, rendez-vous au 11. Aujourd’hui, les deux numéros se font presque face.</p>
  <p class="h-digital">En juillet 1951, Willy cherche des couvreurs au 11. En décembre, on peut y acheter un poste de radio à crédit. Deux ans plus tard, dans une réclame pour ${heritagePassage('radiola','un tourne-disques en forme de valise')}, on reconnaît le nom du mari de Jeanne, la petite sœur de Willy. Il reste à vérifier que c’est bien lui.</p>
  <p>Des années plus tard, on retrouve le nom d’Yvette rue de Forbach, cette fois au registre des entreprises de couverture. Son acte de décès la dit « commerçante retraitée ». Dans les souvenirs de la famille, c’est leur fille Marie-Jeanne qui dirige la maison après la mort de Willy.</p>
+ <h3 class="h-digital" id="heritage-soeurs" tabindex="-1">Sept enfants, les mêmes quatre grands-parents</h3>
+ <p class="h-digital">Maria Langenfeld, qui serait l’arrière-grand-mère d’Yvette, avait-elle une sœur prénommée Anna Maria&nbsp;? Chez les filles d’Anna Maria, le ${heritageLink('YIL6','livre des familles d’Illingen')} raconte une drôle d’histoire de cousins.</p>
+ <p class="h-digital">Le 24 janvier 1887, Maria Hackenspiel épouse Martin Breier. Sa grande sœur Margaretha connaît déjà le marié. Cinq ans plus tôt, elle a épousé Anton, le frère de Martin. Les enfants des deux couples seront cousins germains deux fois, par leurs mères et par leurs pères.</p>
+ <p class="h-digital">Sur les ${heritagePassage('hackenspiel','sept naissances à Göttelborn')}, cinq portent un nom qu’on peut encore déchiffrer sur la ${heritagePassage('cartegoettelborn','carte de 1907')}. On y reconnaît le nom de jeune fille des deux sœurs.</p>
+ <p class="h-digital">Le dernier jour de 1903, Joseph, le fils aîné de Margaretha, épouse ${heritagePassage('nocesdecembre','la belle-fille d’Elisabeth, la troisième sœur')}. Le lendemain, la mariée fête ses vingt-quatre ans.</p>
+ ${heritageProof('Deux sœurs, deux frères et le lieu-dit de Göttelborn','YIL1 YIL6 YIL7 YIL8 YIL9 YIL10 YIL11 YIL12 YIL31 YIL32')}
  ${heritageProof('Les deux écolières, le mariage et le magasin','ECO1 ECO2 ECO3 EV1 EMV4 MIN4 BR2 PP4 D W02 BR3 B W07 MAG PPM6 PPM34 PPM8 PPM9 PPM35 PP8 PPM29 ENT1 CIV28Y MAG3 BMP8 BR12 YFF1 BR26 WRF1 MD3 PPM11 PPM36 PPM12 WRF2 WRF3 PLU17 PLU18 PPM16 PPM37 PP3')}
  </section>
 
