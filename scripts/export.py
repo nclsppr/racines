@@ -792,8 +792,8 @@ for n in sorted(ppl):
         text_line(2,'NOTE','Les dates encadrent les captures de toute la liste. La liste prussienne du 14 mars 1919 place Josef Crouvoisier sous la 1ʳᵉ compagnie de mitrailleuses du 425ᵉ. La liste française P 53898 et la fiche qui en dérive portent 45. La compagnie, la naissance et le rapprochement de trois autres noms du 425ᵉ sur les deux listes font préférer le 425ᵉ. Le 17 février 1919 est la date de la liste n° 603. Jour de capture et date de libération inconnus.')
         cite(['ICR1','ICR2','ICR3','ICR14','ICR15','ICR16'],2)
         occupation('Garde républicain, peloton 91',['DIE31'],'5 MAR 1931','Dieuze')
-        text_line(2,'NOTE','Le témoignage familial précise qu’il était à cheval. Les journaux décrivent les cavaliers du peloton sans les nommer.')
-        cite(['GRM1','GRM10','GRM11'],2)
+        text_line(2,'NOTE','La famille se souvient de Joseph à cheval. Dès mai 1930, la presse parle du peloton à cheval n° 91 de Dieuze. Rien ne dit si Joseph participait à ses fêtes.')
+        cite(['GRM1','GRM10','GRM11','GRM12','GRM13'],2)
         occupation('Garde républicain',['DIE33','CPR9','CPR10'],'17 NOV 1933','Dieuze')
         occupation('Gendarme',['DIE41'],'16 JUL 1941','Dieuze')
         text_line(2,'NOTE','L’acte est rédigé en allemand à Duss, nom de Dieuze. Le père y figure sous les prénoms Josef Johann Baptist.')
@@ -1249,6 +1249,14 @@ relative_birth_refs.update({960055:['CRE46','CF3','CRE02'],968032:['ROS32','PPI9
 relative_birth_refs[902122]=['PMH47']
 relative_death_refs[902121]=['PMH46','PLU11','PLU12','PLU13']
 relative_death_refs.update({960055:['CF4','CRE46','CRE02'],968032:['PPI99']})
+relative_birth_refs.update({
+    965077:['CJ9','DEF2','FFI52M'],965949:['CIN1996'],965466:['CIV29P','CIN1977'],
+    965473:['CIV29V','CJ9','CF4'],965683:['CIV29J','LY8'],
+})
+relative_death_refs.update({
+    965077:['CIN1995','CF4'],965949:['CIN1996'],965466:['CIV29P','CIN1977'],
+    965473:['CIV29V','CF4'],965683:['CIV29J','EML14','LY8'],
+})
 relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
@@ -1303,7 +1311,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         raw('2 TYPE married')
         text_line(2,'GIVN',g)
         text_line(2,'SURN',married)
-        cite([{960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',965700:'YKM36',960242:'BRX1'}.get(i,'FAM2')],2)
+        cite([{965949:'CIV29P',960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',965700:'YKM36',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,relative_birth_refs.get(i,refs))
     if i==965039:text_line(2,'NOTE','Vers 1686 selon l’index de Limbach. Le foyer 2996 de Thalexweiler donne seulement une naissance avant 1700.')
     if i in (965039,965044):
@@ -1392,8 +1400,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'PLAC',where)
         cite([record],2)
     if i==965077:
-        event('EVEN','FROM 28 AUG 1944 TO 30 SEP 1944','Haute-Marne',['APC22'])
-        text_line(2,'TYPE','Maquis de La Salle, période proposée par L. Fontaine')
+        event('EVEN','FROM 30 AUG 1944 TO 13 SEP 1944','Haute-Marne',['FFI52M','DEF2'])
+        text_line(2,'TYPE','Services homologués, maquis Max et Vivay')
+        text_line(2,'NOTE','Le groupe d’Auberive inscrit un adjudant du même nom du 28 août au 30 septembre 1944. Rapprochement probable.')
+        cite(['FFI52A','APC22'],2)
     if i==902122:
         event('EVEN','12 JAN 1938','Sarrelouis (Saarlouis)',['PLU11'])
         text_line(2,'TYPE','Annonce familiale')
@@ -1806,6 +1816,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(1,'NOTE','Le décret de naturalisation nomme Pierre Émile comme fils de Georges. Le rattachement à Victorine reste à vérifier.')
         cite(['JTR2','JTR4'])
     if f==964236:text_line(2,'NOTE','Mariage à confirmer sur le registre de Varsberg.')
+    if f in (964143,964146):text_line(2,'NOTE','Mariage à confirmer pour la date et le lieu. Le décès identifie les époux ou les parents.')
+    if f==964312:text_line(2,'NOTE','Guéblange-lès-Dieuze, acte n° 4.')
     if f in (964231,964232):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. L’année est proposée par deux arbres.')
     if f==960087:cite(['PLG4'])
@@ -2226,7 +2238,13 @@ assert {'1 BAPM','2 DATE 30 JAN 1851','2 SOUR @SBWF3@'} <= set(records['@I969002
 for child in range(965707,965710):
     assert not any(line.startswith('1 FAMC') for line in records[f'@I{child}@'])
     assert '1 ASSO @I965699@' in records[f'@I{child}@']
-for child in (965680,965683,965686,965687,965688,965690,965692):
+for child,family,proof in [(965683,960003,'CIV29J'),(965473,964144,'CIV29V'),(965466,964143,'CIV29P')]:
+    record=records[f'@I{child}@']
+    assert {'1 FAMC @F%d@'%family, '2 SOUR @S%s@'%proof} <= set(record)
+    assert '2 STAT challenged' not in record and f'1 CHIL @I{child}@' in records[f'@F{family}@']
+assert {'1 HUSB @I965466@','1 WIFE @I965949@','2 DATE 27 JUL 1928','2 SOUR @SCIV29G@'} <= set(records['@F964312@'])
+assert '2 DATE FROM 30 AUG 1944 TO 13 SEP 1944' in records['@I965077@']
+for child in (965680,965686,965687,965688,965690,965692):
     assert '2 STAT challenged' in records[f'@I{child}@']
 assert '1 WIFE @I965681@' not in records['@F964233@']
 for child in range(965695,965699):

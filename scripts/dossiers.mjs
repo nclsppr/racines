@@ -152,7 +152,7 @@ for(const [alias,keys] of Object.entries({
   freresbavarois:['FK28','FK29','FK121','FK139'],
   soldatteterchen:['TE43','TE44','TE45'],
   gardemoscou:['GRM5','GRM6','GRM7','CJ1','CF61'],
-  garderepublicain:['CPR9','CPR10','CF2','GRM2','GRM3','GRM4'],
+  garderepublicain:['GRM12','GRM13','GRM14','CPR9','CPR10','CF2','GRM2','GRM3','GRM4'],
   flandre1918:['CJ1','ICR1','ICR14','ICR2','ICR3','ICR15','ICR16','ICR17','ICR18','ICR19','ICR20'],julesthionville:['GLZ1','GLZ2','GLZ3','APC19'],
   zoufftgen:['GLZ1','GLZ4','KTC11','APC19'],evade1928:['GLZ1','EVD1','EVD2'],
   pictor:['MZ14','MZ16','MZ1'],annamariamenzinger:['MZ14','MZ15','MZ16','MZ18'],
@@ -175,7 +175,7 @@ for(const [alias,keys] of Object.entries({
   harmoniefreyming:['LMP20','LMP21','LMP9','RFM6','LMP10','RFM7'],
   medaillerose:['LMP20','LMP21','LMP10'],treizeminutes:['BMP21'],
   deuxparoisses:['DIOW4','DIOW5'],hamborn:['DU4','DU6'],
-  louismercerie:['PLU8'],franklin:['SMR1','SMR2','SMR3','SMR4']
+  louismercerie:['PLU8'],franklin:['FB35A','FB35B','SMR1','SMR2','SMR3','SMR4']
 })){
   const [book,index]=passagesDirects[alias];
   const [,text,refs]=dossiers[book].sections[index];
@@ -349,7 +349,7 @@ for(const [anchor,refs] of Object.entries({
 // Les journaux identifient les lieux et les événements. Les parentés restent à vérifier.
 for(const [anchor,refs] of Object.entries({
   quatrestoll:['CJT1','CJT2','CJT3','KTC20','KTC21','CF63'],
-  apolline1953:['CJA1','CF4'], tombolafalck:['CJF1','CJF2','EVD1'], noeldieuze:['GRM8','GRM9'], polodieuze:['GRM11','GRM10','CPR9']
+  maquislasalle:['FFI52A','FFI52M','DEF2'], apolline1953:['CJA1','CJA2','CIV29G','CIV29P','CIN1996','CF4'], tombolafalck:['CJF1','CJF2','EVD1'], noeldieuze:['GRM8','GRM9'], polodieuze:['GRM11','GRM10','CPR9']
 })){
   const [book,i]=passagesDirects[anchor];
   assert.equal(book,'crouvoisier');

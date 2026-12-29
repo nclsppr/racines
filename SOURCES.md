@@ -7038,6 +7038,19 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | PADR4 | [SULB • Annuaire de 1905, Merlenbach, col. 69, le ferblantier Pieber J., identité à vérifier, vue 67](https://digital.sulb.uni-saarland.de/viewer/!image/1877460729_1905/67/-/) | 1 |
 | PADR5 | [SULB • Annuaire de 1911, Sarrelouis, p. 28, Peter Pieper, serrurier, vue 37](https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/37/-/) | 0 |
 | CRE02 | [Insee • Fichier des décès de 2002, ligne 258 633, Jean Marie Crouvoisier, Freyming-Merlebach, n° 146](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190702/deces-2002.txt) | 0 |
+| CIV29P | [Vandœuvre-lès-Nancy • Décès de Paul Victor Crouvoisier, 10 mars 1977, n° 308, épouse et parents](https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#paul-victor) | 0 |
+| CIV29V | [Vandœuvre-lès-Nancy • Décès de Victor Marie Stanislas Crouvoisier, 15 juin 1983, n° 726, épouse et parents](https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#victor-marie-stanislas) | 0 |
+| CIV29J | [Gœrsdorf • Décès de Jean Charles Leydinger le 20 août 2015, n° 20 dressé le 21, parents et épouse](https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#jean-charles) | 0 |
+| CIV29G | [Guéblange-lès-Dieuze • Mariage n° 4 du 27 juillet 1928, Paul Victor Crouvoisier et Appoline Deprez, relevé municipal](https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#le-mariage) | 0 |
+| CJA2 | [Guéblange-lès-Dieuze • Identification de la conseillère de 1953 par un témoin du village, décembre 2026](https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#le-scrutin) | 0 |
+| CIN1996 | [Insee • Décès de 1996, ligne 154435, Appoline Deprez, naissance à Guéblange-lès-Dieuze et décès à Dieuze, n° 21](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185847/deces-1996.txt) | 0 |
+| FFI52M | [SHD • GR 19 P 52/7, ORA, maquis Max et Vivay, vue 2 sur 12, 11ᵉ ligne, services homologués d’Eugène Crouvoisier, né le 17 octobre 1911](https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e006175bb7195990/6175bb719986b.fiche=arko_fiche_669eccf931fc0.moteur=arko_default_66b0ec7881abb) | 0 |
+| FFI52A | [SHD • GR 19 P 52/1, Haute-Marne, vue 575 sur 637, p. 84, groupe d’Auberive, 3ᵉ ligne, n° 1633 bis, adjudant Eugène Crouvoisier](https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e00614f8d569ef2c/614f8d5ac129a.fiche=arko_fiche_669eccf90252a.moteur=arko_default_66b0ec7881abb) | 0 |
+| GRM12 | [Le Messin, 14 mai 1930, p. 4 • Dieuze, Grande fête militaire, remise du fanion le 25 mai et polo, texte indexé](https://kiosque.limedia.fr/ark:/79345/d0px908jtwsljxdp/p4) | 1 |
+| GRM13 | [Le Lorrain, 14 mai 1930 • Dieuze, souscription des femmes pour le fanion du peloton 91, extrait indexé](https://kiosque.limedia.fr/ark:/79345/dttth12f8cqvh96z/) | 1 |
+| GRM14 | [Le Messin, 2 juin 1930 • Remise du fanion au peloton de Dieuze, titre indexé](https://kiosque.limedia.fr/ark:/79345/d0b5n4smdrx0f2j1/) | 0 |
+| FB35A | [NARA • RG 36, M237, bobine 26, manifeste n° 264, Franklin, Le Havre–New York, serment du capitaine John Coffin, 12 mai 1835](https://archive.org/details/passengerlistsof0026unix/page/n347/mode/1up) | 0 |
+| FB35B | [NARA • RG 36, M237, bobine 26, manifeste n° 264, Franklin, Le Havre–New York, liste des passagers, lignes 1 à 10, huit Brauner](https://archive.org/details/passengerlistsof0026unix/page/n348/mode/1up) | 0 |
 
 ## Pistes annexes
 

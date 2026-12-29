@@ -1145,10 +1145,12 @@
 2 DATE 5 MAR 1931
 2 PLAC Dieuze
 2 SOUR @SDIE31@
-2 NOTE Le témoignage familial précise qu’il était à cheval. Les journaux décrivent les cavaliers du peloton sans les nommer.
+2 NOTE La famille se souvient de Joseph à cheval. Dès mai 1930, la presse parle du peloton à cheval n° 91 de Dieuze. Rien ne dit si Joseph participait à ses fêtes.
 2 SOUR @SGRM1@
 2 SOUR @SGRM10@
 2 SOUR @SGRM11@
+2 SOUR @SGRM12@
+2 SOUR @SGRM13@
 1 OCCU Garde républicain
 2 DATE 17 NOV 1933
 2 PLAC Dieuze
@@ -1174,9 +1176,10 @@
 2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10. La table de Riedseltz confirme la date du mariage sous les prénoms Jean Baptiste, acte n° 6. Les Français le font prisonnier en Flandre à l’au
 2 CONC tomne 1918. La liste allemande donne Josef Crouvoisier, 425ᵉ régiment, et la liste française Joseph Crowoisier, 45ᵉ. Même date de naissance, même village et même indication de compagnie. Le 425ᵉ est le plus probable. La list
 2 CONC e prussienne le nomme en toutes lettres sous la 1ʳᵉ compagnie de mitrailleuses de ce régiment. La fiche de la Croix-Rouge reprend la liste française. La famille se souvient de lui comme gendarme à cheval à Dieuze. Le 5 mars 1931
-2 CONC , Joseph déclare la naissance de sa fille Marie-Thérèse Élisabeth. Après son nom, l’officier d’état civil écrit « garde républicain, peloton 91 ». En novembre 1933, il déclare la naissance de François Laurent dans le mêm
-2 CONC e quartier Boussat. Le Messin félicite le garde Crouvoisier quelques jours après. En juillet 1941, sous le nom de Josef Johann Baptist, il déclare la naissance de Roland Alfred. Le registre de Duss le dit gendarme. Le détail de ses a
-2 CONC ffectations pendant la guerre reste inconnu. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y est dit garde.
+2 CONC , Joseph déclare la naissance de sa fille Marie-Thérèse Élisabeth. Après son nom, l’officier d’état civil écrit « garde républicain, peloton 91 ». En mai 1930, la presse de Dieuze avait annoncé la remise d’un fanion à c
+2 CONC e peloton à cheval. En novembre 1933, il déclare la naissance de François Laurent dans le même quartier Boussat. Le Messin félicite le garde Crouvoisier quelques jours après. En juillet 1941, sous le nom de Josef Johann Baptist, i
+2 CONC l déclare la naissance de Roland Alfred. Le registre de Duss le dit gendarme. Le détail de ses affectations pendant la guerre reste inconnu. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents
+2 CONC , domiciliés à L’Hôpital. Joseph y est dit garde.
 1 SOUR @SDIE31@
 1 SOUR @SDIE33@
 1 SOUR @SDIE41@
@@ -1220,6 +1223,8 @@
 1 SOUR @SGRM10@
 1 SOUR @SGRM11@
 1 SOUR @SCRE46@
+1 SOUR @SGRM12@
+1 SOUR @SGRM13@
 0 @I15@ INDI
 1 NAME Élise /HUBSCH/
 2 GIVN Élise
@@ -31657,6 +31662,7 @@
 2 SOUR @SAMW104@
 2 SOUR @SAMW105@
 2 SOUR @SLY83@
+2 SOUR @SCIV29J@
 1 DEAT
 2 DATE 9 FEB 1994
 2 PLAC Haguenau
@@ -31669,6 +31675,7 @@
 2 SOUR @SAMW104@
 2 SOUR @SAMW105@
 2 SOUR @SLY83@
+2 SOUR @SCIV29J@
 1 FAMC @F12@
 2 STAT challenged
 1 FAMS @F960003@
@@ -31683,6 +31690,7 @@
 1 SOUR @SAMW104@
 1 SOUR @SAMW105@
 1 SOUR @SLY83@
+1 SOUR @SCIV29J@
 0 @I960003@ INDI
 1 NAME Anne /LEYDINGER/
 2 GIVN Anne
@@ -31973,6 +31981,7 @@
 2 SOUR @SLY58@
 2 SOUR @SEG7@
 2 SOUR @SLMP18@
+2 SOUR @SCIV29J@
 1 DEAT
 2 DATE 12 JAN 1994
 2 PLAC Kaltenhouse
@@ -31982,6 +31991,7 @@
 2 SOUR @SLY58@
 2 SOUR @SEG7@
 2 SOUR @SLMP18@
+2 SOUR @SCIV29J@
 1 FAMS @F960003@
 1 NOTE La presse la cite parmi les médaillées de bronze en 1954. Le mariage est relevé à Oberdorf-Spachbach en 1931. La filiation de Mariette, née deux ans plus tôt, est une hypothèse. Claude Ferber indique le report de ce mariage en mar
 2 CONC ge de l’acte de naissance n° 15 de Kaltenhouse. La marge reste à relire.
@@ -31991,6 +32001,7 @@
 1 SOUR @SLY58@
 1 SOUR @SEG7@
 1 SOUR @SLMP18@
+1 SOUR @SCIV29J@
 0 @I960013@ INDI
 1 NAME Mariette /LEYDINGER/
 2 GIVN Mariette
@@ -34124,40 +34135,39 @@
 2 PLAC Juvelize
 2 SOUR @SCJ9@
 2 SOUR @SDEF2@
-2 SOUR @SAPC22@
-2 SOUR @SCF4@
-2 SOUR @SCIN1995@
-2 SOUR @SL3@
-2 SOUR @SL4@
+2 SOUR @SFFI52M@
 1 DEAT
 2 DATE 10 AUG 1995
 2 PLAC Metz
-2 SOUR @SCJ9@
-2 SOUR @SDEF2@
-2 SOUR @SAPC22@
-2 SOUR @SCF4@
 2 SOUR @SCIN1995@
-2 SOUR @SL3@
-2 SOUR @SL4@
-1 OCCU Adjudant FFI au maquis de La Salle selon L. Fontaine
+2 SOUR @SCF4@
+1 OCCU Résistant FFI. Probablement l’adjudant du groupe d’Auberive
 2 SOUR @SCJ9@
 2 SOUR @SDEF2@
+2 SOUR @SFFI52M@
+2 SOUR @SFFI52A@
 2 SOUR @SAPC22@
 2 SOUR @SCF4@
 2 SOUR @SCIN1995@
 2 SOUR @SL3@
 2 SOUR @SL4@
 1 EVEN
-2 DATE FROM 28 AUG 1944 TO 30 SEP 1944
+2 DATE FROM 30 AUG 1944 TO 13 SEP 1944
 2 PLAC Haute-Marne
+2 SOUR @SFFI52M@
+2 SOUR @SDEF2@
+2 TYPE Services homologués, maquis Max et Vivay
+2 NOTE Le groupe d’Auberive inscrit un adjudant du même nom du 28 août au 30 septembre 1944. Rapprochement probable.
+2 SOUR @SFFI52A@
 2 SOUR @SAPC22@
-2 TYPE Maquis de La Salle, période proposée par L. Fontaine
 1 FAMC @F14@
 2 STAT challenged
-1 NOTE Naissance n° 7. Le dossier GR 16 P 151738 à Vincennes, classé sous les Forces françaises de l’intérieur, donne le 17 octobre 1911 à Juvelize. L. Fontaine le situe au maquis de La Salle en Haute-Marne du 28 août au 30 septembre 1
-2 CONC 944. Le sergent-chef Eugène Hubert né en 1905 est un autre homme. Décès n° 1289. Le lien avec Joseph reste à confirmer.
+1 NOTE Naissance n° 7. Le dossier GR 16 P 151738 et la liste du maquis Max et Vivay donnent le 17 octobre 1911. Du 30 août au 13 septembre 1944, ses services sont homologués. Le registre d’Auberive porte le même nom au n° 1633 bis, ave
+2 CONC c une période plus longue et sans date de naissance. L. Fontaine identifie l’adjudant à l’homme de Juvelize. Le sergent-chef Eugène Hubert né en 1905 est un autre homme. Décès n° 1289. Le lien avec Joseph reste à confirmer.
 1 SOUR @SCJ9@
 1 SOUR @SDEF2@
+1 SOUR @SFFI52M@
+1 SOUR @SFFI52A@
 1 SOUR @SAPC22@
 1 SOUR @SCF4@
 1 SOUR @SCIN1995@
@@ -44097,29 +44107,31 @@
 2 SOUR @SCJC1@
 2 SOUR @SGHC42@
 2 SOUR @SFTD2@
+2 SOUR @SCIV29P@
 1 DEAT
 2 DATE 25 DEC 1933
 2 PLAC Donnelay
 2 SOUR @SCJC1@
 2 SOUR @SGHC42@
 2 SOUR @SFTD2@
+2 SOUR @SCIV29P@
 1 FAMC @F28@
 2 STAT challenged
 1 FAMS @F964143@
 1 SOUR @SCJC1@
 1 SOUR @SGHC42@
 1 SOUR @SFTD2@
+1 SOUR @SCIV29P@
 0 @I965463@ INDI
-1 NAME Marie-Louise /KISSEL/
-2 GIVN Marie-Louise
-2 SURN KISSEL
+1 NAME Marie Louise /GISSEL/
+2 GIVN Marie Louise
+2 SURN GISSEL
 1 SEX F
-1 BIRT
-2 DATE 1862
-2 PLAC Leintrey, Meurthe-et-Moselle, France
-2 SOUR @SGHC42@
-2 SOUR @SGHC42_36@
 1 FAMS @F964143@
+1 NOTE Au mariage de Paul Victor en 1928, puis à son décès en 1977, le nom de sa mère s’écrit Gissel. L’arbre hthomas donne Kissel et une naissance à Leintrey en 1862. Vérifier la naissance et le mariage de Donnelay avant de reteni
+2 CONC r cette origine.
+1 SOUR @SCIV29P@
+1 SOUR @SCIV29G@
 1 SOUR @SGHC42@
 1 SOUR @SGHC42_36@
 0 @I965464@ INDI
@@ -44159,24 +44171,56 @@
 1 BIRT
 2 DATE 14 JUL 1899
 2 PLAC Donnelay
-2 SOUR @SGHC42@
-2 SOUR @SCF4@
-2 SOUR @SGHC42_40@
+2 SOUR @SCIV29P@
 2 SOUR @SCIN1977@
 1 DEAT
 2 DATE 10 MAR 1977
 2 PLAC Vandœuvre-lès-Nancy
+2 SOUR @SCIV29P@
+2 SOUR @SCIN1977@
+1 OCCU Retraité
+2 SOUR @SCIV29P@
+2 SOUR @SCIV29G@
 2 SOUR @SGHC42@
 2 SOUR @SCF4@
 2 SOUR @SGHC42_40@
 2 SOUR @SCIN1977@
 1 FAMC @F964143@
-2 STAT challenged
-1 NOTE Décès n° 308 à Vandœuvre-lès-Nancy. La ligne précédente du fichier concerne Charles François, lui aussi né à Donnelay, en 1897.
+1 FAMS @F964312@
+1 NOTE L’acte de décès n° 308 le dit fils de François Crouvoisier et de Marie Louise Gissel, époux d’Appoline Deprez et domicilié à Guéblange-lès-Dieuze. Mariage n° 4 dans ce village. Charles François, né en 1897, est son voisi
+2 CONC n de ligne dans le fichier de 1977.
+1 SOUR @SCIV29P@
+1 SOUR @SCIV29G@
 1 SOUR @SGHC42@
 1 SOUR @SCF4@
 1 SOUR @SGHC42_40@
 1 SOUR @SCIN1977@
+0 @I965949@ INDI
+1 NAME Appoline /DEPREZ/
+2 GIVN Appoline
+2 SURN DEPREZ
+1 SEX F
+1 NAME Appoline /CROUVOISIER/
+2 TYPE married
+2 GIVN Appoline
+2 SURN CROUVOISIER
+2 SOUR @SCIV29P@
+1 BIRT
+2 DATE 12 OCT 1906
+2 PLAC Guéblange-lès-Dieuze
+2 SOUR @SCIN1996@
+1 DEAT
+2 DATE 22 MAR 1996
+2 PLAC Dieuze
+2 SOUR @SCIN1996@
+1 FAMS @F964312@
+1 NOTE Épouse de Paul Victor Crouvoisier. Un témoin du village la reconnaît parmi les onze élus d’avril 1953. Le journal donne le nom d’épouse et écrit le prénom Apolline. Identification très probable, à contrôler sur la liste él
+2 CONC ectorale. Décès n° 21. À distinguer d’Apolline Léa née Crouvoisier à Juvelize en 1914.
+1 SOUR @SCIN1996@
+1 SOUR @SCIV29G@
+1 SOUR @SCIV29P@
+1 SOUR @SCJA1@
+1 SOUR @SCJA2@
 0 @I965467@ INDI
 1 NAME Victor /CROUVOISIER/
 2 GIVN Victor
@@ -44205,6 +44249,7 @@
 2 SOUR @SAPC29@
 2 SOUR @SFTD2@
 2 SOUR @SVPT12@
+2 SOUR @SCIV29V@
 1 DEAT
 2 DATE 7 AUG 1950
 2 PLAC Juvelize
@@ -44228,6 +44273,7 @@
 2 SOUR @SAPC29@
 2 SOUR @SFTD2@
 2 SOUR @SVPT12@
+2 SOUR @SCIV29V@
 1 OCCU Journalier en 1900, ouvrier de saline en 1921, journalier en 1925
 2 SOUR @SAPC1@
 2 SOUR @SAPC2@
@@ -44249,6 +44295,7 @@
 2 SOUR @SAPC29@
 2 SOUR @SFTD2@
 2 SOUR @SVPT12@
+2 SOUR @SCIV29V@
 1 FAMC @F28@
 2 STAT challenged
 1 FAMS @F964144@
@@ -44274,6 +44321,7 @@
 1 SOUR @SAPC29@
 1 SOUR @SFTD2@
 1 SOUR @SVPT12@
+1 SOUR @SCIV29V@
 0 @I965468@ INDI
 1 NAME Appoline /DEMANGE/
 2 GIVN Appoline
@@ -44295,6 +44343,7 @@
 2 SOUR @SGHC36@
 2 SOUR @SAPC28@
 2 SOUR @SAPC29@
+2 SOUR @SCIV29V@
 1 DEAT
 2 DATE 14 AUG 1943
 2 PLAC Muret, Haute-Garonne, France
@@ -44311,6 +44360,7 @@
 2 SOUR @SGHC36@
 2 SOUR @SAPC28@
 2 SOUR @SAPC29@
+2 SOUR @SCIV29V@
 1 OCCU Ménagère en 1921, journalière en 1925
 2 SOUR @SAPC1@
 2 SOUR @SAPC2@
@@ -44325,6 +44375,7 @@
 2 SOUR @SGHC36@
 2 SOUR @SAPC28@
 2 SOUR @SAPC29@
+2 SOUR @SCIV29V@
 1 FAMS @F964144@
 1 NOTE Elle signe Appoline à son mariage. Les actes parisiens des filles emploient Apolline. Lors du mariage d’Eugénie, elle signe de son nom de naissance, Demange. Deux relevés situent son décès à Muret après l’expulsion des famille
 2 CONC s de Juvelize. L’acte reste à vérifier.
@@ -44341,6 +44392,7 @@
 1 SOUR @SGHC36@
 1 SOUR @SAPC28@
 1 SOUR @SAPC29@
+1 SOUR @SCIV29V@
 0 @I965469@ INDI
 1 NAME Marie /CROUVOISIER/
 2 GIVN Marie
@@ -44495,28 +44547,16 @@
 1 BIRT
 2 DATE 10 MAR 1904
 2 PLAC Juvelize
-2 SOUR @SDGC50@
+2 SOUR @SCIV29V@
 2 SOUR @SCJ9@
 2 SOUR @SCF4@
-2 SOUR @SGHC39@
-2 SOUR @SAPC13@
-2 SOUR @SAPC14@
-2 SOUR @SAPC15@
-2 SOUR @SAPC16@
-2 SOUR @SVPT12@
 1 DEAT
 2 DATE 15 JUN 1983
 2 PLAC Vandœuvre-lès-Nancy
-2 SOUR @SDGC50@
-2 SOUR @SCJ9@
+2 SOUR @SCIV29V@
 2 SOUR @SCF4@
-2 SOUR @SGHC39@
-2 SOUR @SAPC13@
-2 SOUR @SAPC14@
-2 SOUR @SAPC15@
-2 SOUR @SAPC16@
-2 SOUR @SVPT12@
 1 OCCU Ouvrier de saline en 1933 selon Dominique Graffard
+2 SOUR @SCIV29V@
 2 SOUR @SDGC50@
 2 SOUR @SCJ9@
 2 SOUR @SCF4@
@@ -44527,9 +44567,10 @@
 2 SOUR @SAPC16@
 2 SOUR @SVPT12@
 1 FAMC @F964144@
-2 STAT challenged
 1 FAMS @F964146@
-1 NOTE La table de Juvelize et le fichier de décès donnent le 10 mars 1904. Le 10 avril 1904 et le 10 mai 1905 des arbres contredisent ces deux sources. Naissance n° 2, décès n° 726. Parents à confirmer.
+1 NOTE Le décès n° 726 nomme ses parents Victor Crouvoisier et Appoline Demange, ainsi que son épouse Berthe Marie Léonard. La naissance du 10 mars 1904 concorde avec le n° 2 de Juvelize. Les dates du 10 avril 1904 et du 10 mai 1905 propo
+2 CONC sées par les arbres sont écartées. Il vivait à Donnelay.
+1 SOUR @SCIV29V@
 1 SOUR @SDGC50@
 1 SOUR @SCJ9@
 1 SOUR @SCF4@
@@ -44547,10 +44588,12 @@
 1 BIRT
 2 DATE 1904
 2 PLAC Donnelay
+2 SOUR @SCIV29V@
 2 SOUR @SGHC39@
 2 SOUR @SGHC39_36@
 1 FAMS @F964146@
-1 NOTE Autre graphie du relevé, Léonnard.
+1 NOTE Le décès de Victor n° 726 la nomme Berthe Marie Léonard. Autre graphie du relevé, Léonnard.
+1 SOUR @SCIV29V@
 1 SOUR @SGHC39@
 1 SOUR @SGHC39_36@
 0 @I965475@ INDI
@@ -44873,22 +44916,19 @@
 2 SOUR @SCF4@
 2 SOUR @SDGC52@
 2 SOUR @SDGC48@
-2 SOUR @SCJA1@
 1 DEAT
 2 DATE 3 FEB 2000
 2 PLAC Mallemort, Bouches-du-Rhône, France
 2 SOUR @SCF4@
 2 SOUR @SDGC52@
 2 SOUR @SDGC48@
-2 SOUR @SCJA1@
 1 FAMC @F964144@
 2 STAT challenged
-1 NOTE Le fichier de décès donne Apolline Léa, acte n° 4. Dominique Graffard inverse les prénoms et propose un mariage Courteau. Sa filiation reste à vérifier. Est-ce elle que le journal cite parmi les élus de Guéblange-lès-Dieuze e
-2 CONC n avril 1953 ? La liste électorale de 1953 permettrait de comparer les dates de naissance.
+1 NOTE Le fichier de décès donne Apolline Léa, acte n° 4. Dominique Graffard inverse les prénoms et propose un mariage Courteau. Sa filiation reste à vérifier. L’élue de Guéblange de 1953 est très probablement une autre femme, Appol
+2 CONC ine Deprez, épouse Crouvoisier.
 1 SOUR @SCF4@
 1 SOUR @SDGC52@
 1 SOUR @SDGC48@
-1 SOUR @SCJA1@
 0 @I965488@ INDI
 1 NAME Magdeleine /CROUVOISIER/
 2 GIVN Magdeleine
@@ -48548,15 +48588,16 @@
 1 BIRT
 2 DATE 4 SEP 1932
 2 PLAC Kaltenhouse
-2 SOUR @SEML11@
-2 SOUR @SEML12@
+2 SOUR @SCIV29J@
 2 SOUR @SLY8@
-2 SOUR @SEML13@
-2 SOUR @SEML14@
-2 SOUR @SEML15@
 1 DEAT
 2 DATE 20 AUG 2015
 2 PLAC Gœrsdorf
+2 SOUR @SCIV29J@
+2 SOUR @SEML14@
+2 SOUR @SLY8@
+1 OCCU Ouvrier à la retraite
+2 SOUR @SCIV29J@
 2 SOUR @SEML11@
 2 SOUR @SEML12@
 2 SOUR @SLY8@
@@ -48564,10 +48605,10 @@
 2 SOUR @SEML14@
 2 SOUR @SEML15@
 1 FAMC @F960003@
-2 STAT challenged
 1 FAMS @F964232@
-1 NOTE Deux arbres proposent les mêmes parents. Le bulletin de Gries et le fichier de l’Insee donnent le 20 août 2015 pour son décès. L’avis familial indique le 21. Le décès est inscrit à Gœrsdorf sous le n° 20. Son mariage avec Ma
-2 CONC rguerite, situé en 1957 par deux arbres, reste à confirmer.
+1 NOTE L’acte de Gœrsdorf n° 20 nomme ses parents François Adam Leydinger et Mathilde Bossenmeyer et son épouse Marguerite Blaes. Le décès a eu lieu le 20 août 2015 à 21 h 50. Le 21, jour indiqué par l’avis familial pour le décès
+2 CONC , est celui de la déclaration. L’année 1957 reste à vérifier pour le mariage.
+1 SOUR @SCIV29J@
 1 SOUR @SEML11@
 1 SOUR @SEML12@
 1 SOUR @SLY8@
@@ -48590,6 +48631,7 @@
 2 SOUR @SEML28@
 2 SOUR @SEML29@
 2 SOUR @SEML30@
+2 SOUR @SCIV29J@
 1 DEAT
 2 DATE 17 MAY 2022
 2 PLAC Haguenau
@@ -48601,6 +48643,7 @@
 2 SOUR @SEML28@
 2 SOUR @SEML29@
 2 SOUR @SEML30@
+2 SOUR @SCIV29J@
 1 FAMS @F964232@
 1 NOTE La paroisse écrit Bleez. Le décès de Marguerite Blaes, n° 410 à Haguenau, concorde avec le jour de son anniversaire relevé à Gries et la date de décès paroissiale. L’acte de décès de leur fils Adrien en 2022 nomme Marguerit
 2 CONC e Blaes et Jean Charles Leydinger.
@@ -48612,6 +48655,7 @@
 1 SOUR @SEML28@
 1 SOUR @SEML29@
 1 SOUR @SEML30@
+1 SOUR @SCIV29J@
 0 @I965685@ INDI
 1 NAME Adrien Robert /LEYDINGER/
 2 GIVN Adrien Robert
@@ -85508,6 +85552,15 @@
 2 SOUR @SGHC41_36@
 1 SOUR @SGHC41@
 1 SOUR @SGHC41_36@
+0 @F964312@ FAM
+1 HUSB @I965466@
+1 WIFE @I965949@
+1 MARR
+2 DATE 27 JUL 1928
+2 PLAC Guéblange-lès-Dieuze
+2 SOUR @SCIV29G@
+2 NOTE Guéblange-lès-Dieuze, acte n° 4.
+1 SOUR @SCIV29G@
 0 @F964143@ FAM
 1 HUSB @I965462@
 1 WIFE @I965463@
@@ -85519,6 +85572,7 @@
 2 PLAC Donnelay
 2 SOUR @SGHC42@
 2 SOUR @SGHC42_36@
+2 NOTE Mariage à confirmer pour la date et le lieu. Le décès identifie les époux ou les parents.
 1 SOUR @SGHC42@
 1 SOUR @SGHC42_36@
 0 @F964144@ FAM
@@ -85568,6 +85622,7 @@
 2 PLAC Donnelay
 2 SOUR @SGHC39@
 2 SOUR @SGHC39_36@
+2 NOTE Mariage à confirmer pour la date et le lieu. Le décès identifie les époux ou les parents.
 1 SOUR @SGHC39@
 1 SOUR @SGHC39_36@
 0 @F964147@ FAM
@@ -123830,4 +123885,43 @@
 0 @SCRE02@ SOUR
 1 TITL Insee • Fichier des décès de 2002, ligne 258 633, Jean Marie Crouvoisier, Freyming-Merlebach, n° 146
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190702/deces-2002.txt
+0 @SCIV29P@ SOUR
+1 TITL Vandœuvre-lès-Nancy • Décès de Paul Victor Crouvoisier, 10 mars 1977, n° 308, épouse et parents
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#paul-victor
+0 @SCIV29V@ SOUR
+1 TITL Vandœuvre-lès-Nancy • Décès de Victor Marie Stanislas Crouvoisier, 15 juin 1983, n° 726, épouse et parents
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#victor-marie-stanislas
+0 @SCIV29J@ SOUR
+1 TITL Gœrsdorf • Décès de Jean Charles Leydinger le 20 août 2015, n° 20 dressé le 21, parents et épouse
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#jean-charles
+0 @SCIV29G@ SOUR
+1 TITL Guéblange-lès-Dieuze • Mariage n° 4 du 27 juillet 1928, Paul Victor Crouvoisier et Appoline Deprez, relevé municipal
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#le-mariage
+0 @SCJA2@ SOUR
+1 TITL Guéblange-lès-Dieuze • Identification de la conseillère de 1953 par un témoin du village, décembre 2026
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#le-scrutin
+0 @SCIN1996@ SOUR
+1 TITL Insee • Décès de 1996, ligne 154435, Appoline Deprez, naissance à Guéblange-lès-Dieuze et décès à Dieuze, n° 21
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185847/deces-1996.txt
+0 @SFFI52M@ SOUR
+1 TITL SHD • GR 19 P 52/7, ORA, maquis Max et Vivay, vue 2 sur 12, 11ᵉ ligne, services homologués d’Eugène Crouvoisier, né le 17 octobre 1911
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e006175bb7195990/6175bb719986b.fiche=arko_fiche_669eccf931fc0.moteur=arko_default_66b0ec7881abb
+0 @SFFI52A@ SOUR
+1 TITL SHD • GR 19 P 52/1, Haute-Marne, vue 575 sur 637, p. 84, groupe d’Auberive, 3ᵉ ligne, n° 1633 bis, adjudant Eugène Crouvoisier
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e00614f8d569ef2c/614f8d5ac129a.fiche=arko_fiche_669eccf90252a.moteur=arko_default_66b0ec7881abb
+0 @SGRM12@ SOUR
+1 TITL Le Messin, 14 mai 1930, p. 4 • Dieuze, Grande fête militaire, remise du fanion le 25 mai et polo, texte indexé
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d0px908jtwsljxdp/p4
+0 @SGRM13@ SOUR
+1 TITL Le Lorrain, 14 mai 1930 • Dieuze, souscription des femmes pour le fanion du peloton 91, extrait indexé
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dttth12f8cqvh96z/
+0 @SGRM14@ SOUR
+1 TITL Le Messin, 2 juin 1930 • Remise du fanion au peloton de Dieuze, titre indexé
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d0b5n4smdrx0f2j1/
+0 @SFB35A@ SOUR
+1 TITL NARA • RG 36, M237, bobine 26, manifeste n° 264, Franklin, Le Havre–New York, serment du capitaine John Coffin, 12 mai 1835
+1 NOTE https://archive.org/details/passengerlistsof0026unix/page/n347/mode/1up
+0 @SFB35B@ SOUR
+1 TITL NARA • RG 36, M237, bobine 26, manifeste n° 264, Franklin, Le Havre–New York, liste des passagers, lignes 1 à 10, huit Brauner
+1 NOTE https://archive.org/details/passengerlistsof0026unix/page/n348/mode/1up
 0 TRLR

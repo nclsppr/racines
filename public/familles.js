@@ -198,6 +198,7 @@ const kinSections={
  lucienkampot:[965486,965485],
  julesthionville:[965453,965807,965450,965451],
  maquislasalle:[965077],
+ apolline1953:[965949,965466,965487],
  medaillemetz:[900102],
  constanceparis:[965472,965484,965482],
  donnelay:[965450,965454,965462,965467,965475,965479],

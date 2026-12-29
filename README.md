@@ -4,6 +4,8 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## À lire
 
+**29 décembre 2026 · [Du fanion de Dieuze aux registres d’Auberive](archives/Dieuze-et-Auberive.md)**. [Deux listes militaires](https://racines.pieper.fr/#maquislasalle) donnent à Eugène Crouvoisier deux périodes distinctes en 1944. [L’élue de Guéblange](https://racines.pieper.fr/#apolline1953) portait vraisemblablement le nom de son mari. Trois actes de décès précisent les filiations de Victor Marie Stanislas, de Paul Victor et de [Jean Charles](https://racines.pieper.fr/#jeancharlesgries).
+
 **28 décembre 2026 · [Les Pieper, de Merlebach à Sarrelouis](archives/Pieper-Merlebach-2026.md)**. [Rue de Forbach](https://racines.pieper.fr/#successionpieper), le fichier des liens de succession relie l’établissement de Willy à celui d’Yvette dès le 26 octobre 1988. Dans l’album, [quatre portraits légendés](archives/Pieper-portraits.md) permettent de retrouver [Micheline et Yvette dans deux groupes](https://racines.pieper.fr/#classesaintebarbe). Les lignes de décès de Madeleine Babilon et d’Adrien Thomas complètent leurs lieux de vie. Celle de Marie Marguerite Michel date son décès de 1998.
 
 À Sarrelouis, [trois annonces de janvier 1938](archives/Pieper-Sarrelouis-1938.md) donnent le nom de naissance de Johanna Fuhrmann et identifient le fondateur de la maison Pieper. [Six actes de Rheinsberg](archives/Pieper-Lenzen.md#six-actes-lus-dans-les-doubles-de-rheinsberg) permettent de distinguer plusieurs foyers. [La date de naissance de Joachim](https://racines.pieper.fr/#joachimpieper) reste à vérifier.
@@ -210,8 +212,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 7032 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4167 personnes, dont 1425 fiches dans l’ascendance et 2742 proches, réparties sur 1558 familles
+- [Index des 7045 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4168 personnes, dont 1425 fiches dans l’ascendance et 2743 proches, réparties sur 1559 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
