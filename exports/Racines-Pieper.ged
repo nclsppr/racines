@@ -399,9 +399,14 @@
 2 TYPE Sauvetage au puits Reumaux
 2 DATE 11 APR 1962
 2 PLAC Merlebach
+2 NOTE Le Républicain Lorrain situe le retour au jour à 13 h 55. La durée varie selon les récits. Le Luxemburger Wort nomme les deux mineurs et signale les conduites restées intactes.
 2 SOUR @SR1@
 2 SOUR @SR2@
 2 SOUR @SR4@
+2 SOUR @SR7@
+2 SOUR @SR8@
+2 SOUR @SR9@
+2 SOUR @SR14@
 1 ASSO @I930006@
 2 RELA Sœur possible
 2 SOUR @SMH10@
@@ -410,11 +415,12 @@
 1 FAMC @F6@
 1 FAMS @F3@
 1 NOTE Le livret de Gérard et Chantal nomme Lucien Armand Leydinger et Liliane Marguerite Crouvoisier comme parents de la mariée. La table de Merlebach le nomme Lucien (n° 116). Son acte de décès n° 64, dressé le 3 février 2022, donne s
-2 CONC on second prénom Armand, ses parents Émile Pierre Leydinger et Rose Walter et son épouse Liliane Marguerite Crouvoisier. Chantal confirme que Rose Walter était sa grand-mère paternelle. Le 11 avril 1962, Lucien et René Pfeiffer ret
-2 CONC rouvent le jour au puits Reumaux. Le journal décrit Lucien comme un mineur de Freyming, marié et père de trois enfants. Trois actes nomment ses aînés, Irène (1926), Émile René (1931) et Anne Rose (1933). Ses deux sœurs sont mort
-2 CONC es à Forbach un 16 février, à dix ans d’intervalle. Son frère était ouvrier de cokerie. On ignore encore le prénom du frère photographié lors du sauvetage. Le 2 septembre 1936, la presse raconte le passage de la cigogne chez le
-2 CONC s Leydinger-Walter. Le 6, elle donne les prénoms de Lucien. Son fils Patrick, frère de Chantal, est mort en 2019 à Fos-sur-Mer. Nicolas nomme les cinq enfants de Lucien et Liliane, Chantal, Patrick, Emmanuel, Christiane et Murielle Le
-2 CONC ydinger. Le bulletin de Cocheren de décembre 2022 reprend la date de son décès à Sarreguemines.
+2 CONC on second prénom Armand, ses parents Émile Pierre Leydinger et Rose Walter et son épouse Liliane Marguerite Crouvoisier. Chantal confirme que Rose Walter était sa grand-mère paternelle. Le 11 avril 1962 à 13 h 55, Lucien et René P
+2 CONC feiffer retrouvent le jour au puits Reumaux. Vingt minutes plus tard, les mineurs du poste suivant sont encore en haut. Ils font grève pour leur sécurité. À Luxembourg, une dépêche donne les deux noms mais vieillit Lucien d’un an
+2 CONC . Le journal décrit Lucien comme un mineur de Freyming, marié et père de trois enfants. Trois actes nomment ses aînés, Irène (1926), Émile René (1931) et Anne Rose (1933). Ses deux sœurs sont mortes à Forbach un 16 février
+2 CONC , à dix ans d’intervalle. Son frère était ouvrier de cokerie. On ignore encore le prénom du frère photographié lors du sauvetage. Le 2 septembre 1936, la presse raconte le passage de la cigogne chez les Leydinger-Walter. Le 6, el
+2 CONC le donne les prénoms de Lucien. Son fils Patrick, frère de Chantal, est mort en 2019 à Fos-sur-Mer. Nicolas nomme les cinq enfants de Lucien et Liliane, Chantal, Patrick, Emmanuel, Christiane et Murielle Leydinger. Le bulletin de Coch
+2 CONC eren de décembre 2022 reprend la date de son décès à Sarreguemines.
 1 SOUR @SCIV28I@
 1 SOUR @SCIV28A@
 1 SOUR @SCIV28E@
@@ -492,6 +498,12 @@
 1 SOUR @SLY13@
 1 SOUR @SLY15@
 1 SOUR @SLY16@
+1 SOUR @SR7@
+1 SOUR @SR8@
+1 SOUR @SR9@
+1 SOUR @SR10@
+1 SOUR @SR11@
+1 SOUR @SR14@
 0 @I7@ INDI
 1 RESN privacy
 1 NAME Liliane Marguerite /CROUVOISIER/
@@ -2450,18 +2462,19 @@
 2 SURN MANQUE
 1 SEX F
 1 BIRT
-2 DATE 12 APR 1821
+2 DATE 11 APR 1821
 2 PLAC Apach
+2 SOUR @SAPCH1@
+2 NOTE Victoire Manck dans le registre commun à Kirsch et Apach. Le 11 est la lecture la plus probable du jour manuscrit. La date du 12 avril donnée auparavant reste à comparer au mariage de 1845.
 1 DEAT
 2 DATE 26 JAN 1889
 2 PLAC Merlebach
 2 SOUR @SMD7@
 1 FAMC @F39@
 1 FAMS @F19@
-1 NOTE Victoire Manque au mariage de Marie, Viktorin Manck dans la déclaration de son mari le 26 janvier 1889. Elle meurt à Merlebach à 7 h. L’acte confirme Apach comme lieu de naissance et nomme ses parents, Nicolas Manck et Catherine Bou
-2 CONC r. L’âge indiqué et les années proposées, 1821 et 1823, demandent une vérification à Apach. Le mariage de ses parents est daté du 31 décembre dans l’acte, du 30 dans les relevés. Le relevé du décès sous le nom de Victorin
-2 CONC e Manck estime sa naissance vers 1821. Le Cercle de Metz conserve un ouvrage sur les familles d’Apach de 1680 à 1908, coté A1. Les relevés du mariage de Charles Joseph Manck en 1854 et de son décès en 1889 indiquent les mêmes par
-2 CONC ents que ceux de Victorine.
+1 NOTE Sous le prénom de Victoire, dans le registre commun à Kirsch et Apach, on lit le 11 avril 1821 et une naissance à Apach le jour même. L’écriture du jour est délicate. Le 12 avril de l’arbre antérieur et l’année 1823 propos
+2 CONC ée ailleurs ne sont pas retenus. Son père Nicolas, préposé des douanes au poste d’Apach, la présente comme fille de Catherine Bour. On lit Victoire Manque au mariage de Marie et Viktorin Manck dans la déclaration de son mari le 2
+2 CONC 6 janvier 1889. Elle meurt à sept heures à Merlebach. L’acte de décès confirme Apach et les deux parents.
 1 NOTE Liste Muller, numéro d’origine 55. Filiation familiale à vérifier par les actes.
 1 SOUR @SPMH37@
 1 SOUR @SMD12@
@@ -2478,6 +2491,7 @@
 1 SOUR @SNMG14@
 1 SOUR @SNMG16@
 1 SOUR @SNMG17@
+1 SOUR @SAPCH1@
 0 @I40@ INDI
 1 NAME Johann Nicolaus /BREYER/
 2 GIVN Johann Nicolaus
@@ -3629,6 +3643,10 @@
 2 DATE 1816
 2 PLAC Merlebach
 2 SOUR @SMD15@
+1 OCCU Préposé des douanes
+2 DATE APR 1821
+2 PLAC Apach
+2 SOUR @SAPCH1@
 1 OCCU Garde-frontière
 2 SOUR @SMD7@
 2 SOUR @SMD14@
@@ -3636,8 +3654,9 @@
 2 NOTE Pensionnaire des douanes au décès de Catherine Bour en 1862.
 1 FAMC @F78@
 1 FAMS @F39@
-1 NOTE Charpentier à 24 ans au mariage de 1816, pensionnaire des douanes en 1862. Le décès de sa fille en 1889 le dit Grenzaufseher, garde-frontière. Nicolas meurt à 5 h 30 chez le maçon Johann Dor. L’acte cite sa mère Anne-Marie Manck
-2 CONC , sans nommer son père. Son petit-fils Nicolas, fils de Charles et de Catherine Bobitsch, épouse lui aussi une Catherine Bour en 1892.
+1 NOTE Charpentier à 24 ans au mariage de 1816. En avril 1821, à la naissance de Victoire, il est déjà préposé des douanes au poste d’Apach. Il est pensionnaire des douanes en 1862. Le décès de sa fille en 1889 le dit Grenzaufseher, g
+2 CONC arde-frontière. Nicolas meurt à 5 h 30 chez le maçon Johann Dor. L’acte cite sa mère Anne-Marie Manck, sans nommer son père. Son petit-fils Nicolas, fils de Charles et de Catherine Bobitsch, épouse lui aussi une Catherine Bour e
+2 CONC n 1892.
 1 NOTE Liste Muller, numéro d’origine 110. Filiation familiale à vérifier par les actes.
 1 SOUR @SPMH37@
 1 SOUR @SMD15@
@@ -3651,6 +3670,7 @@
 1 SOUR @SNMG14@
 1 SOUR @SNMG16@
 1 SOUR @SNMG17@
+1 SOUR @SAPCH1@
 0 @I79@ INDI
 1 NAME Catherine /BOUR/
 2 GIVN Catherine
@@ -3665,9 +3685,9 @@
 2 SOUR @SMD14@
 1 FAMC @F79@
 1 FAMS @F39@
-1 NOTE Âgée de 24 ans à son mariage en 1816. Son mari et son fils Simon déclarent sa mort à Merlebach le 20 octobre 1862 à 13 h. On lit « Nasswiller, Prusse » dans le décès. Le rapprochement avec Naßweiler, dans la Sarre actuelle, re
-2 CONC pose aussi sur le mariage. Les parents, Jean Bour et Anne-Marie Virig, sont tous deux dits décédés dans cette localité. Dans le relevé de la famille de Charles, un petit-fils prénommé Simon meurt dès 1859. Il faut le distinguer d
-2 CONC u fils qui déclare le décès de Catherine trois ans après.
+1 NOTE Âgée de 24 ans à son mariage en 1816. En avril 1821, elle met au monde Victoire à Apach. Le registre est classé à Kirsch-lès-Sierck. Son mari et son fils Simon déclarent sa mort à Merlebach le 20 octobre 1862 à 13 h. On li
+2 CONC t « Nasswiller, Prusse » dans le décès. Le rapprochement avec Naßweiler, dans la Sarre actuelle, repose aussi sur le mariage. Les parents, Jean Bour et Anne-Marie Virig, sont tous deux dits décédés dans cette localité. Dans le r
+2 CONC elevé de la famille de Charles, un petit-fils prénommé Simon meurt dès 1859. Il faut le distinguer du fils qui déclare le décès de Catherine trois ans après.
 1 NOTE Liste Muller, numéro d’origine 111. Filiation familiale à vérifier par les actes.
 1 SOUR @SPMH37@
 1 SOUR @SMD14@
@@ -3680,6 +3700,7 @@
 1 SOUR @SNMG14@
 1 SOUR @SNMG16@
 1 SOUR @SNMG17@
+1 SOUR @SAPCH1@
 0 @I82@ INDI
 1 NAME Peter /LANGENFELD/
 2 GIVN Peter
@@ -32403,8 +32424,8 @@
 2 SOUR @SMV32@
 1 FAMC @F960008@
 2 STAT challenged
-1 NOTE À distinguer de Catherine, née en 1857. Deux arbres donnent le 27 janvier à la future épouse de Wilhelm Brühmüller, contre le 28 chez Vogt. Le recensement et le journal américains ne donnent pas son nom de naissance. Le lien ave
-2 CONC c la famille de Malden reste à établir.
+1 NOTE À distinguer de Catherine, née en 1857. Deux arbres donnent le 27 janvier à la future épouse de Wilhelm Brühmüller, contre le 28 chez Vogt. Le Boston Evening Globe situe les obsèques de la veuve Bruhmuller à Saint-Joseph, à Mald
+2 CONC en. Ni ce journal ni celui de Malden ne donnent son nom de naissance. Le lien avec la famille de Malden reste à établir.
 1 SOUR @SMV29@
 1 SOUR @SMV32@
 1 SOUR @SMLD1@
@@ -32412,6 +32433,8 @@
 1 SOUR @SMLD3@
 1 SOUR @SMLD4@
 1 SOUR @SMLD6@
+1 SOUR @SMLD12@
+1 SOUR @SMLD13@
 0 @I960025@ INDI
 1 NAME Léon /MANK/
 2 GIVN Léon
@@ -65140,14 +65163,21 @@
 2 SOUR @SRWG10@
 2 SOUR @SVWL1@
 2 SOUR @SBGW1@
+2 SOUR @SKWA6@
+2 SOUR @SWKG1@
+2 SOUR @SGWB4@
 1 FAMS @F969309@
-1 NOTE Fils de Martin, époux de Franziska Späth. À distinguer du mineur Georg, époux de Karolina Biedermann. Le baptême de son neveu en 1869 ne précise pas si le parrain du même nom est bien lui.
+1 NOTE Fils de Martin, époux de Franziska Späth. Le n° 13 du 8 juin 1835 donne les mêmes noms de parents que le mariage. Le jour indiqué au mariage est difficile à lire. Ce rapprochement reste à vérifier. À distinguer du mineur Georg
+2 CONC , époux de Karolina Biedermann. Le baptême de son neveu en 1869 ne précise pas si le parrain du même nom est bien lui.
 1 SOUR @SBGW3@
 1 SOUR @SRWG5@
 1 SOUR @SRWG7@
 1 SOUR @SRWG10@
 1 SOUR @SVWL1@
 1 SOUR @SBGW1@
+1 SOUR @SKWA6@
+1 SOUR @SWKG1@
+1 SOUR @SGWB4@
 0 @I969326@ INDI
 1 NAME Caroline /WALTER/
 2 GIVN Caroline
@@ -67262,15 +67292,17 @@
 2 SOUR @SKWA3@
 2 SOUR @SKWA5@
 2 SOUR @SAMW36@
+2 SOUR @SWKG2@
 1 FAMC @F969329@
 1 FAMS @F969328@
-1 NOTE Le mariage désigne le fils de Josef et de Franziska Lienhard, né en mai. L’autre Georg, fils de Josef et de Katharina Walter, est né en avril. Le tribunal classe un contrat de mariage à ces deux noms en 1899, quarante-deux ans apr
-2 CONC ès les noces. Identification à vérifier.
+1 NOTE Le mariage désigne le fils de Josef et de Franziska Lienhard, né en mai. Le n° 12 de 1835 donne le 13 mai. Le mariage de 1857 semble porter le 12. Seul le mois est retenu. L’autre Georg, fils de Josef et de Katharina Walter, est n
+2 CONC é en avril. Le tribunal classe un contrat de mariage à ces deux noms en 1899, quarante-deux ans après les noces. Identification à vérifier.
 1 SOUR @SKWA6@
 1 SOUR @SKWA7@
 1 SOUR @SKWA3@
 1 SOUR @SKWA5@
 1 SOUR @SAMW36@
+1 SOUR @SWKG2@
 0 @I969419@ INDI
 1 NAME Josef /GEPPERT/
 2 GIVN Josef
@@ -67383,6 +67415,8 @@
 2 SOUR @SLMF10@
 2 SOUR @SFRD2@
 2 SOUR @SFRD4@
+2 SOUR @SABLH1@
+2 SOUR @SABLH2@
 1 ASSO @I969738@
 2 RELA Identité possible
 2 SOUR @SFRD2@
@@ -67406,6 +67440,8 @@
 1 SOUR @SLMF10@
 1 SOUR @SFRD2@
 1 SOUR @SFRD4@
+1 SOUR @SABLH1@
+1 SOUR @SABLH2@
 0 @I969431@ INDI
 1 NAME Françoise /WUSSLER/
 2 GIVN Françoise
@@ -67423,7 +67459,8 @@
 1 FAMS @F969335@
 1 NOTE Les mariages de ses enfants et le décès de Berthe livrent son nom. En 1925, la liste des secours aux veuves et aux orphelins porte les noms de son mari Adolphe et de son fils présumé Charles. Le nom de la personne qui a retiré chaqu
 2 CONC e somme reste inconnu. La Franziska Lehmann née Wußler dont le village de Berghaupten commémore la mort en février 1952 pourrait être cette mère de famille. On ignore encore si elle est la fille de Joseph Wüßler et de Theresia Br
-2 CONC üderle baptisée en 1871. Pour savoir si le tuteur de Frieda est son mari, il faudrait retrouver l’adresse du ménage Lehmann en 1914.
+2 CONC üderle baptisée en 1871. En 1951 et 1952, aucun des cinq décès Lehmann relevés dans huit bureaux de Sarrebruck ne permet de la retrouver. Pour savoir si le tuteur de Frieda est son mari, il faudrait retrouver l’adresse du ménag
+2 CONC e Lehmann en 1914.
 1 SOUR @SLMW6@
 1 SOUR @SLMW13@
 1 SOUR @SLMW29@
@@ -67439,6 +67476,16 @@
 1 SOUR @SMIB2@
 1 SOUR @SPXR3@
 1 SOUR @SPXR39@
+1 SOUR @SMIB12@
+1 SOUR @SMIB13@
+1 SOUR @SABLH3@
+1 SOUR @SABLH4@
+1 SOUR @SABLH5@
+1 SOUR @SABLH6@
+1 SOUR @SABLH7@
+1 SOUR @SABLH8@
+1 SOUR @SABLH9@
+1 SOUR @SABLH10@
 0 @I969432@ INDI
 1 NAME Berthe /LEHMANN/
 2 GIVN Berthe
@@ -93811,6 +93858,7 @@
 1 SOUR @SNMG14@
 1 SOUR @SNMG16@
 1 SOUR @SNMG17@
+1 SOUR @SAPCH1@
 0 @F20@ FAM
 1 HUSB @I40@
 1 WIFE @I41@
@@ -94330,6 +94378,7 @@
 1 SOUR @SNMG14@
 1 SOUR @SNMG16@
 1 SOUR @SNMG17@
+1 SOUR @SAPCH1@
 1 SOUR @SGEO1@
 0 @F41@ FAM
 1 HUSB @I82@
@@ -118163,7 +118212,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance du premier Georg Geppert en avril 1835, n° 9, en bas à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-143
 0 @SKWA6@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance du second Georg Geppert en mai 1835, n° 12 à gauche, fils de Josef et Franziska
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissances de Georg Geppert en mai et Georg Walter en juin 1835, n° 12 et 13 à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-144
 0 @SKWA7@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, table des naissances de 1835, Geppert sous la forme Gebhard, n° 9 et 12, à droite
@@ -124943,4 +124992,73 @@
 0 @SYIL33@ SOUR
 1 TITL Université de Greifswald • Catalogue GeoGREIF, notice 17672, feuille topographique Illingen au 1/25 000
 1 NOTE https://geogreif.uni-greifswald.de/search/?map=search&map_id=17672
+0 @SR7@ SOUR
+1 TITL Luxemburger Wort • 12 avril 1962, p. 2, dépêche AP, Zwei verschüttete Bergleute in Merlebach gerettet, les deux noms et les conduites
+1 NOTE https://viewer.eluxemburgensia.lu/ark:70795/wk9fm9hct/articles/DIVL177?from=eluxemburgensia&search=Merlebach
+0 @SR8@ SOUR
+1 TITL Tageblatt • 12 avril 1962, p. 2, Verschüttete Bergleute gerettet, les secours au puits Reumaux
+1 NOTE https://viewer.eluxemburgensia.lu/ark:70795/4cssrr9z07/articles/DIVL296?from=eluxemburgensia&search=Merlebach
+0 @SR9@ SOUR
+1 TITL Letzeburger Journal • 12 avril 1962, p. 1, Kurznachrichten aus aller Welt, Merlebach, à droite sous Paris
+1 NOTE https://viewer.eluxemburgensia.lu/ark:70795/rjv2m9zjqh/articles/DIVL128?from=eluxemburgensia&search=Merlebach
+0 @SR10@ SOUR
+1 TITL Le Républicain Lorrain • Archives photographiques, avril 1962, les mineurs qui protestent au puits Reumaux, sixième photo
+1 NOTE https://www.republicain-lorrain.fr/actualite/2015/02/21/drame-minier-au-denouement-heureux-les-emmures-de-merlebach-en-1962#slide-8
+0 @SR11@ SOUR
+1 TITL Le Républicain Lorrain • Archives photographiques, avril 1962, les sauveteurs, septième photo
+1 NOTE https://www.republicain-lorrain.fr/actualite/2015/02/21/drame-minier-au-denouement-heureux-les-emmures-de-merlebach-en-1962#slide-9
+0 @SR12@ SOUR
+1 TITL Sébastien Mellard • Accidents du travail aux Houillères du bassin de Lorraine, sous-série 68 HBL, 1946–2004, description du corpus anonymisé
+1 NOTE https://doi.org/10.57745/Q1QNDO
+0 @SR13@ SOUR
+1 TITL Guide des sources de l’histoire industrielle en Lorraine • CAITM, 55 HBL et 59 HBL, p. 95
+1 NOTE https://www.archives.developpement-durable.gouv.fr/IMG/guide_region_archives_indus/Guide_source_Lorraine.pdf#page=95
+0 @SR14@ SOUR
+1 TITL Racines • Reumaux, le 11 avril 1962, comparaison des horaires, des noms et des coupures de presse
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Reumaux-1962.md
+0 @SAPCH1@ SOUR
+1 TITL AD Moselle • Kirsch-lès-Sierck et Apach, naissance de Victoire Manck à Apach, avril 1821, 9NUM/369EC1, vue 33 sur 606
+1 NOTE https://www.archives57.com/ark:/23948/1258436.1824597/dao/0/33
+0 @SABLH1@ SOUR
+1 TITL Stadtarchiv Saarbrücken • AB 22, annuaire de 1914, p. 187, à gauche, deux Adolf Lehmann à des adresses distinctes
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340368.pdf#page=210
+0 @SABLH2@ SOUR
+1 TITL Stadtarchiv Saarbrücken • AB 17, annuaire de 1907, p. 155, Adolf Frdr. Lehmann, installateur
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/68/D340363.pdf#page=176
+0 @SABLH3@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de Altenkessel, Anna née Wolsdorfer, n° 23 en 1951, lettre L, vue 54
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349896.pdf#page=54
+0 @SABLH4@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de Ensheim, Margareta née Lang, n° 2 en 1951, lettre L, vue 40
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349923.pdf#page=40
+0 @SABLH5@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de Dudweiler, lettre L, vue 218
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349919.pdf#page=218
+0 @SABLH6@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de Dudweiler, suite, lettre L, vue 219
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349919.pdf#page=219
+0 @SABLH7@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de Eschringen, lettre L, vue 2
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349925.pdf#page=2
+0 @SABLH8@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de Klarenthal, lettre L, vue 8
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349926.pdf#page=8
+0 @SABLH9@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de Gersweiler, lettre L, vue 66
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349927.pdf#page=66
+0 @SABLH10@ SOUR
+1 TITL Stadtarchiv Saarbrücken • Décès de Brebach, lettre L, vue 165
+1 NOTE https://scopearchiv.saarbruecken.de/Dateien/69/D349943.pdf#page=165
+0 @SWKG1@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, table de 1835, Georg Walter au n° 13 sous Wagner
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482246-149
+0 @SWKG2@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariage de Joseph Geppert et Katharina Walter, 23 juin 1823, n° 2, en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482247-31
+0 @SMLD12@ SOUR
+1 TITL Boston Evening Globe • 17 janvier 1925, p. 11, avis Bruhmuller, départ du 198 Broadway et office à Saint-Joseph, coupure consultée
+1 NOTE https://bostonglobe.newspapers.com/image/430609029/
+0 @SMLD13@ SOUR
+1 TITL St. Joseph Parish, Malden • Histoire de la paroisse, Maplewood dès mars 1902 et église actuelle de 1962
+1 NOTE https://www.stjosephparishmalden.com/about-us
 0 TRLR

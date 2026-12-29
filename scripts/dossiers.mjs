@@ -130,9 +130,18 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const [page,image] of chronicles)assert(albumPage().includes('data-nav="'+page+'"')&&lite[image]);
     assert(!/undefined|votre |Nico,/.test(rescue),'Le sauvetage s’adresse à tous les lecteurs');
     rescueStops.forEach(([at,hours],i)=>assert(Math.abs(at+hours-(rescueStops[i+1]?.[0]??25+55/60))<.001,'étape '+i));
+    for(const k of ['R7','R8','R10','R11','R14'])assert(rescue.includes(e(S[k].url)),k);
+    assert(article.includes(e(S.R7.url))&&article.includes('data-section="195"'));
+    const times=Array.from(rescue.matchAll(/datetime="1962-04-11T([0-9]{2}):([0-9]{2})"/g),m=>Number(m[1])*60+Number(m[2]));
+    assert.equal(times.join(','),'825,835,855');
+    assert.equal(times[2]-times[1],20);
+    assert(rescue.includes('23 heures d’enfermement')&&rescue.includes('26 h 45'));
     assert(rescue.includes(S.R1.url)&&rescue.includes(S.R4.url)&&rescue.includes(S.MIN6.url));
     for(const [,book,i] of rescue.matchAll(/data-dossier="(\\w+)" data-section="(\\d+)"/g))
       assert(dossiers[book].sections[i],book+' · '+i);
+    assert(dossiers.originesleydinger.sections[137][2].includes('MLD12'));
+    assert(dossiers.parentsrose.sections[412][2].includes('ABLH10'));
+    assert(dossiers.muller.sections[10][2].includes('APCH1'));
     assert(article.includes(S.PPM18.url)&&article.includes(S.LMP20.url));
     for(const [,book,i] of article.matchAll(/data-dossier="(\\w+)" data-section="(\\d+)"/g))
       assert(dossiers[book].sections[i],book+' · '+i);

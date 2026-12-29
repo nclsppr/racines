@@ -1192,6 +1192,11 @@ main :focus:not(:focus-visible){outline:none}
 .r-notes p+:is(p,.btn,figure),.r-notes .h-folk+p{margin-top:.9em}
 .r-notes small{color:var(--muted);font-size:14px}
 .r-notes .h-folk{display:grid;grid-template-columns:1fr 1fr;justify-items:start;margin:22px 0 4px}
+.r-minutes{list-style:none;padding:0;margin:24px 0}
+.r-minutes li{display:grid;grid-template-columns:4.7em minmax(0,1fr);gap:12px;padding:17px 0;border-top:1px solid var(--line);align-items:baseline}
+.r-minutes time{font:600 clamp(21px,1.8vw,25px)/1.2 var(--big);color:var(--link);font-variant-numeric:tabular-nums;white-space:nowrap}
+.r-minutes p{margin:0}
+@media(max-width:500px){.r-minutes li{grid-template-columns:1fr;gap:6px;padding:14px 0}}
 .r-photos{display:flex;flex-wrap:wrap;gap:6px 28px}
 .r-notes figure img{display:block;width:100%;height:auto}
 .r-notes figcaption small{display:block}
@@ -1276,23 +1281,25 @@ main :focus:not(:focus-visible){outline:none}
  .r-front,.r-deep,.r-day{--link:#1a5585;--accent:#1a5585;--muted:#51616a;--line:#cbd7e2;display:block;padding:0;color:#172b3b;background:white}
  .r-front .h-deck,.r-front figure,.r-front figcaption,.r-day>div{position:static;width:auto;padding:0;text-shadow:none}
  .r-front figure{margin:5mm 0}
- .r-front img{width:100mm;height:auto;-webkit-mask:none;mask:none}
+ .r-front img{width:93mm;height:auto;-webkit-mask:none;mask:none}
  .r-clock,.r-lamp,.r-pipes,.r-key,.r-knock,.r-hint,.r-photos,.r-day figure,.r-credit,.r-notes .btn{display:none!important}
  .r-line{padding:0}
  .r-stop{min-height:0;padding:0 0 0 6mm;border-left:.6mm solid #9fb6ca;break-inside:avoid}
- .r-stop>div{opacity:1;transform:none;max-width:none;padding-bottom:4mm}
+ .r-stop>div{opacity:1;transform:none;max-width:none;padding-bottom:3mm}
  .r-stop h2{font-size:19pt;margin:0 0 1mm}
- .r-stop p,.r-day p,.r-notes p:not(.h-finish,.r-credit){font:400 12.5pt/1.32 var(--read)}
+ .r-stop p,.r-day p,.r-notes p:not(.h-finish,.r-credit){font:400 12pt/1.3 var(--read)}
  .r-gallery{width:120mm;margin:3mm 0}
  .r-day{padding:0 0 4mm 6mm;border-left:.6mm solid #9fb6ca}
  .r-day h2{font-size:34pt;margin:0 0 1mm}.r-day p{text-shadow:none}
  .r-notes{max-width:none;padding:0}
- .r-notes>section{display:block;padding:3mm 0;break-inside:avoid}
+ .r-notes>section{display:block;padding:2.4mm 0;break-inside:avoid}
+ .r-notes p+p{margin-top:2mm}
  .r-notes h2{font-size:15pt;margin:0}
+ .r-minutes{margin:2mm 0 0}.r-minutes li{grid-template-columns:20mm 1fr;padding:1.6mm 0;gap:2mm}.r-minutes time{font-size:13pt}
  .r-notes .h-folk{margin:2mm 0}
  .r-notes figure{display:flex;gap:5mm;align-items:end;margin-top:2mm}.r-notes figure button{width:auto}.r-notes figure img{width:42mm}
  .r-more{display:none}
- .r-last .h-finish{font-size:16pt;margin:2mm 0}.r-last .h-imprint{margin-top:3mm}
+ .r-last .h-finish{font-size:15pt;margin:2mm 0}.r-last .h-imprint{margin-top:3mm}
 }
 
 /* Le double du mariage de Saarwellingen, avec les deux feuillets à leur rapport d’origine. */

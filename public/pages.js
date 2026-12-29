@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['29 décembre 2026','Vingt minutes après le retour de Lucien','Le 11 avril 1962, les sauveteurs remontent. Les hommes de quatorze heures refusent de descendre.','apresreumaux'],
+ ['29 décembre 2026','Sept enfants, les mêmes quatre grands-parents','Deux sœurs épousent deux frères à Illingen. Leur lien avec Yvette reste à vérifier.','hackenspiel'],
+ ['29 décembre 2026','À la douane d’Apach','Le registre de Kirsch-lès-Sierck situe Nicolas Manck au poste des douanes dès la naissance de Victoire en 1821.','douaneapach'],
  ['28 décembre 2026','Willy et Yvette, rue de Forbach','Le 26 octobre 1988, l’établissement d’Yvette succède à celui de Willy. Le fichier Sirene relie les deux numéros.','successionpieper'],
  ['28 décembre 2026','Micheline et Yvette retrouvées','Quatre portraits légendés permettent de les situer en classe et le jour de leur communion.','classesaintebarbe'],
- ['28 décembre 2026','Johanna signe l’avis de Ludwig','En janvier 1938, le journal de Sarrelouis donne le nom de naissance de son épouse.','ludwigpieper'],
- ['28 décembre 2026','Les homonymes de Rheinsberg','Six actes, deux veuves Pieper à distinguer et quatre filles mineures dans le foyer Redlich.','pieperrheinsberg'],
- ['28 décembre 2026','Le quatrième enfant du foyer de Dieuze','En 1946, la sage-femme de Creutzwald nomme les parents de Jean-Marie.','jeanmariecreutzwald'],
- ['28 décembre 2026','Les dix baptêmes de Heimsbrunn','En 1692, sous une rature, le curé précise le nom du grand-père de Joannes Petrus.','rimelin']];
+ ['28 décembre 2026','Johanna signe l’avis de Ludwig','En janvier 1938, le journal de Sarrelouis donne le nom de naissance de son épouse.','ludwigpieper']];
 const newsAction=to=>to==='questions'?'data-archive="3"':typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);
 const newsBlock=()=>`<section><h2 class="coming">Du nouveau</h2><div class="timeline soon">${news.map(([day,title,line,to])=>`<button ${newsAction(to)} style="--tone:var(--accent)"><span class="when">${day}</span><span><b>${glue(title)}</b><small>${glue(line)}</small></span>${ic('next')}</button>`).join('')}</div></section>`;
 // What happened around the family: a date, a sentence, the page that says so.

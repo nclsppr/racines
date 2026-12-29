@@ -4870,7 +4870,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KWA3 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, mariages, p. 81 à gauche, Michael Zapf et Franziska Walter le 9 juillet 1857, puis Georg Geppert et Carolina Brüderle le 13 août](https://www.landesarchiv-bw.de/plink/?f=5-482250-48) | 0 |
 | KWA4 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des mariages de 1857, en bas à gauche, Geppert et Brüderle en tête, Zapf et Walter au dernier rang](https://www.landesarchiv-bw.de/plink/?f=5-482250-49) | 0 |
 | KWA5 | [Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance du premier Georg Geppert en avril 1835, n° 9, en bas à droite](https://www.landesarchiv-bw.de/plink/?f=5-482246-143) | 0 |
-| KWA6 | [Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissance du second Georg Geppert en mai 1835, n° 12 à gauche, fils de Josef et Franziska](https://www.landesarchiv-bw.de/plink/?f=5-482246-144) | 0 |
+| KWA6 | [Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, naissances de Georg Geppert en mai et Georg Walter en juin 1835, n° 12 et 13 à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482246-144) | 0 |
 | KWA7 | [Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, table des naissances de 1835, Geppert sous la forme Gebhard, n° 9 et 12, à droite](https://www.landesarchiv-bw.de/plink/?f=5-482246-148) | 0 |
 | KWA8 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, Barbara Geppert, 4 décembre 1857, n° 35, p. 391 à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482250-45) | 0 |
 | KWA9 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des naissances 1857, Barbara et Georg Geppert, colonne de gauche sur la page de droite](https://www.landesarchiv-bw.de/plink/?f=5-482250-46) | 0 |
@@ -7117,6 +7117,29 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | YIL31 | [Racines • Les deux sœurs de Göttelborn, preuves et incertitudes du lien avec Yvette, décompte des sept naissances](https://github.com/nclsppr/racines/blob/main/archives/Deux-soeurs-de-Goettelborn.md) | 1 |
 | YIL32 | [GeoGREIF • Feuille Illingen, 6608/1, ancien n° 3540, levé de 1905 publié en 1907, près du bord gauche](https://geogreif.uni-greifswald.de/geogreif-content/upload/mtbl/6608Illingen1906Kopie.jpg) | 0 |
 | YIL33 | [Université de Greifswald • Catalogue GeoGREIF, notice 17672, feuille topographique Illingen au 1/25 000](https://geogreif.uni-greifswald.de/search/?map=search&map_id=17672) | 0 |
+| R7 | [Luxemburger Wort • 12 avril 1962, p. 2, dépêche AP, Zwei verschüttete Bergleute in Merlebach gerettet, les deux noms et les conduites](https://viewer.eluxemburgensia.lu/ark:70795/wk9fm9hct/articles/DIVL177?from=eluxemburgensia&search=Merlebach) | 1 |
+| R8 | [Tageblatt • 12 avril 1962, p. 2, Verschüttete Bergleute gerettet, les secours au puits Reumaux](https://viewer.eluxemburgensia.lu/ark:70795/4cssrr9z07/articles/DIVL296?from=eluxemburgensia&search=Merlebach) | 1 |
+| R9 | [Letzeburger Journal • 12 avril 1962, p. 1, Kurznachrichten aus aller Welt, Merlebach, à droite sous Paris](https://viewer.eluxemburgensia.lu/ark:70795/rjv2m9zjqh/articles/DIVL128?from=eluxemburgensia&search=Merlebach) | 1 |
+| R10 | [Le Républicain Lorrain • Archives photographiques, avril 1962, les mineurs qui protestent au puits Reumaux, sixième photo](https://www.republicain-lorrain.fr/actualite/2015/02/21/drame-minier-au-denouement-heureux-les-emmures-de-merlebach-en-1962#slide-8) | 1 |
+| R11 | [Le Républicain Lorrain • Archives photographiques, avril 1962, les sauveteurs, septième photo](https://www.republicain-lorrain.fr/actualite/2015/02/21/drame-minier-au-denouement-heureux-les-emmures-de-merlebach-en-1962#slide-9) | 1 |
+| R12 | [Sébastien Mellard • Accidents du travail aux Houillères du bassin de Lorraine, sous-série 68 HBL, 1946–2004, description du corpus anonymisé](https://doi.org/10.57745/Q1QNDO) | 0 |
+| R13 | [Guide des sources de l’histoire industrielle en Lorraine • CAITM, 55 HBL et 59 HBL, p. 95](https://www.archives.developpement-durable.gouv.fr/IMG/guide_region_archives_indus/Guide_source_Lorraine.pdf#page=95) | 0 |
+| R14 | [Racines • Reumaux, le 11 avril 1962, comparaison des horaires, des noms et des coupures de presse](https://github.com/nclsppr/racines/blob/main/archives/Reumaux-1962.md) | 1 |
+| APCH1 | [AD Moselle • Kirsch-lès-Sierck et Apach, naissance de Victoire Manck à Apach, avril 1821, 9NUM/369EC1, vue 33 sur 606](https://www.archives57.com/ark:/23948/1258436.1824597/dao/0/33) | 3 |
+| ABLH1 | [Stadtarchiv Saarbrücken • AB 22, annuaire de 1914, p. 187, à gauche, deux Adolf Lehmann à des adresses distinctes](https://scopearchiv.saarbruecken.de/Dateien/68/D340368.pdf#page=210) | 0 |
+| ABLH2 | [Stadtarchiv Saarbrücken • AB 17, annuaire de 1907, p. 155, Adolf Frdr. Lehmann, installateur](https://scopearchiv.saarbruecken.de/Dateien/68/D340363.pdf#page=176) | 0 |
+| ABLH3 | [Stadtarchiv Saarbrücken • Décès de Altenkessel, Anna née Wolsdorfer, n° 23 en 1951, lettre L, vue 54](https://scopearchiv.saarbruecken.de/Dateien/69/D349896.pdf#page=54) | 0 |
+| ABLH4 | [Stadtarchiv Saarbrücken • Décès de Ensheim, Margareta née Lang, n° 2 en 1951, lettre L, vue 40](https://scopearchiv.saarbruecken.de/Dateien/69/D349923.pdf#page=40) | 0 |
+| ABLH5 | [Stadtarchiv Saarbrücken • Décès de Dudweiler, lettre L, vue 218](https://scopearchiv.saarbruecken.de/Dateien/69/D349919.pdf#page=218) | 0 |
+| ABLH6 | [Stadtarchiv Saarbrücken • Décès de Dudweiler, suite, lettre L, vue 219](https://scopearchiv.saarbruecken.de/Dateien/69/D349919.pdf#page=219) | 0 |
+| ABLH7 | [Stadtarchiv Saarbrücken • Décès de Eschringen, lettre L, vue 2](https://scopearchiv.saarbruecken.de/Dateien/69/D349925.pdf#page=2) | 0 |
+| ABLH8 | [Stadtarchiv Saarbrücken • Décès de Klarenthal, lettre L, vue 8](https://scopearchiv.saarbruecken.de/Dateien/69/D349926.pdf#page=8) | 0 |
+| ABLH9 | [Stadtarchiv Saarbrücken • Décès de Gersweiler, lettre L, vue 66](https://scopearchiv.saarbruecken.de/Dateien/69/D349927.pdf#page=66) | 0 |
+| ABLH10 | [Stadtarchiv Saarbrücken • Décès de Brebach, lettre L, vue 165](https://scopearchiv.saarbruecken.de/Dateien/69/D349943.pdf#page=165) | 0 |
+| WKG1 | [Staatsarchiv Freiburg • L 10 n° 1614, Berghaupten, table de 1835, Georg Walter au n° 13 sous Wagner](https://www.landesarchiv-bw.de/plink/?f=5-482246-149) | 0 |
+| WKG2 | [Staatsarchiv Freiburg • L 10 n° 1615, Berghaupten, mariage de Joseph Geppert et Katharina Walter, 23 juin 1823, n° 2, en bas à droite](https://www.landesarchiv-bw.de/plink/?f=5-482247-31) | 0 |
+| MLD12 | [Boston Evening Globe • 17 janvier 1925, p. 11, avis Bruhmuller, départ du 198 Broadway et office à Saint-Joseph, coupure consultée](https://bostonglobe.newspapers.com/image/430609029/) | 0 |
+| MLD13 | [St. Joseph Parish, Malden • Histoire de la paroisse, Maplewood dès mars 1902 et église actuelle de 1962](https://www.stjosephparishmalden.com/about-us) | 0 |
 
 ## Pistes annexes
 

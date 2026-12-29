@@ -30,7 +30,7 @@ for s, cc in [('C1',(28,29,56,57,112,113,114,225,226,451,452,453,907,1809,1813,3
               ('C2',(900,1800,3601,3603,7206,7207)),('C3',(58,59,116,117,911))]:
     marriage_refs.update({ch:[s] for ch in cc})
 birth_refs = {1:['LV2','A'], 2:['LV1','A','G'], 3:['LV1','A'], 4:['PP1','H','B'], 5:['CIV28Y','BR2','BR8','B'],
-              6:['LY3','L9','LMP1','LMP2'], 9:['MD3'], 19:['MD12'], 78:['MD15'], 14:['CJ1'], 15:['CH1'], 28:['CJ2'], 29:['CJ2'],
+              6:['LY3','L9','LMP1','LMP2'], 9:['MD3'], 19:['MD12'], 39:['APCH1'], 78:['MD15'], 14:['CJ1'], 15:['CH1'], 28:['CJ2'], 29:['CJ2'],
               30:['CH9'], 31:['CH11'], 60:['CH19'], 61:['CH19'], 62:['CH12'], 63:['CH13','CH12'], 126:['CH14'], 127:['CH15']}
 death_refs = {2:['LV2','G','F'], 4:['H'], 5:['CIV28Y','BR8','I','BR26','YFF1','YFF2'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
               9:['MD3','PP6','PP7','WRF1'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
@@ -576,7 +576,10 @@ for n in sorted(ppl):
     p=ppl[n]
     person(n,p['given'],p['surname'],'M' if n==1 or n%2==0 else 'F',n in (1,3,7),'Willy' if n==4 else '')
     for ev,field,loc,refs in [('BIRT','birth','bp',birth_refs),('DEAT','death','dp',death_refs)]:
-        if p[field] or p[loc]:event(ev,p[field],p[loc],refs.get(n,()))
+        if p[field] or p[loc]:
+            event(ev,p[field],p[loc],refs.get(n,()))
+            if n==39 and ev=='BIRT':
+                text_line(2,'NOTE','Victoire Manck dans le registre commun à Kirsch et Apach. Le 11 est la lecture la plus probable du jour manuscrit. La date du 12 avril donnée auparavant reste à comparer au mariage de 1845.')
     if n==1:
         event('BAPM','18 OCT 1992','Merlebach (église de la Nativité)',['LV5'])
         text_line(2,'NOTE','Acte de baptême n° 88.')
@@ -607,7 +610,8 @@ for n in sorted(ppl):
         raw('2 TYPE Sauvetage au puits Reumaux')
         raw('2 DATE 11 APR 1962')
         raw('2 PLAC Merlebach')
-        cite(['R1','R2','R4'],2)
+        text_line(2,'NOTE','Le Républicain Lorrain situe le retour au jour à 13 h 55. La durée varie selon les récits. Le Luxemburger Wort nomme les deux mineurs et signale les conduites restées intactes.')
+        cite(['R1','R2','R4','R7','R8','R9','R14'],2)
     if n==8:occupation('Plombier',['D'])
     if n==694:event('BAPM','16 DEC 1725','Völklingen (Sarre)',['SRX5','SRX6'])
     if n==1389:event('BAPM','18 FEB 1691','Völklingen (Sarre)',['SRX5','RSRP41'])
@@ -948,6 +952,7 @@ for n in sorted(ppl):
     if n==76:occupation('Tisserand de lin',['MD8'])
     if n==78:
         occupation('Charpentier',['MD15'],'1816','Merlebach')
+        occupation('Préposé des douanes',['APCH1'],'APR 1821','Apach')
         occupation('Garde-frontière',['MD7','MD14','LEX2'])
         text_line(2,'NOTE','Pensionnaire des douanes au décès de Catherine Bour en 1862.')
     if n==30:occupation('Cultivateur',['CH1'],'26 AUG 1898','Riedseltz (Bas-Rhin)')
@@ -2357,6 +2362,8 @@ for child in [41,83,166,333,974004,974005,974022,974025]:
     assert '2 STAT challenged' in records[f'@I{child}@']
 assert {'2 DATE 25 JAN 1816','2 DATE 30 JAN 1816','2 TYPE Mariage religieux'}<=set(records['@F41@'])
 assert '2 DATE MAY 1822' in records['@I41@']
+assert {'2 DATE 11 APR 1821','2 SOUR @SAPCH1@'}<=set(records['@I39@'])
+assert {'2 DATE 11 APR 1962','2 SOUR @SR7@','2 SOUR @SR8@'}<=set(records['@I6@'])
 assert '1 CHIL @I974021@' in records['@F974109@'] and '1 CHIL @I974021@' not in records['@F974110@']
 assert {'2 DATE SEP 1916','2 DATE JUN 1917','2 SOUR @SICR5@','2 SOUR @SICR6@'}<=set(records['@I968031@'])
 assert '1 SOUR @SPPM37@' in records['@I901007@']

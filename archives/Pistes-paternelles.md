@@ -22,6 +22,8 @@ Comparer les parents du marié au matricule 5 116 du 22ᵉ de ligne. Celui-ci d�
 
 La [table de Hestroff, 57-322](https://moselle-genealogie.net/boutique/?377,fr_hestroff) s’arrête en **1803**. Pour le mariage du 16 mai 1820 et celui de Jean Jacques Dor et Victorine Manck le 3 avril 1845, commencer par **Mansion et Sindt, Hestroff 1620–1907, rayon C6**. Vérifier les variantes Dor, Dorr, Dohr et Kiefer, Kieffer. Relever les parents de Jean, puis consulter les tables de Freistroff [1618–1799](https://moselle-genealogie.net/boutique/?284,fr_freistroff-1) et [1800–1900](https://moselle-genealogie.net/boutique/?285,fr_freistroff-2).
 
+La naissance de **Victoire Manck** se trouve à [Kirsch-lès-Sierck, 9NUM/369EC1, vue 33](https://www.archives57.com/ark:/23948/1258436.1824597/dao/0/33). L’acte réunit Apach, les noms de Nicolas Manck et de Catherine Bour et le poste des douanes. Le 11 avril 1821 est la lecture retenue du jour manuscrit, à confronter à la copie du mariage de 1845.
+
 Du côté de Victorine, la [table de Merlebach, 57-458, 1701–1894](https://moselle-genealogie.net/boutique/?517,fr_merlebach) couvre le mariage de Nicolas Manck et Catherine Bour daté du 31 décembre 1816. Elle couvre aussi le mariage des parents de Suzanne Vachs le 2 mars 1840. Les volumes suivants portent sur [1895–1900](https://moselle-genealogie.net/boutique/?898,fr_merlebach-1) et [1901–1945](https://moselle-genealogie.net/boutique/?899,fr_merlebach-2).
 
 ## Völklingen et Wadgassen · deux frères et une naissance à retrouver

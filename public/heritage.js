@@ -93,7 +93,7 @@ function heritagePage(){
  <a href="#heritage-valentin"><span>1759</span>Les cent ducats du peintre de Saint-Avold ${ic('arrow')}</a>
  <a href="#heritage-rosa"><span>1796</span>Sœur Rosa et l’abbaye épargnée ${ic('arrow')}</a>
  <a href="#heritage-soeurs"><span>1887</span>Deux sœurs épousent deux frères, une piste côté Yvette ${ic('arrow')}</a>
- <a href="#heritage-lucien"><span>1962</span>Vingt-six heures sous terre avec Lucien ${ic('arrow')}</a>
+ <a href="#heritage-lucien"><span>1962</span>Lucien remonte. Ses camarades refusent de descendre ${ic('arrow')}</a>
  <a href="#heritage-trevisse"><span>1982</span>Le pinceau noir de Trévisse ${ic('arrow')}</a>
  </div>
  </div>
@@ -179,7 +179,9 @@ function heritagePage(){
  <li style="--h:11"><b>3 h</b><span>En pleine nuit, les sauveteurs leur font passer du lait par la conduite d’eau. Les deux hommes voient arriver un liquide blanc. Faute de savoir ce que c’est, ils n’y touchent pas.</span></li>
  <li><b>13 h 55</b><span>Mercredi, retour au jour après près de vingt-six heures. Sur une photographie du journal, Lucien retrouve son frère. Lui aussi est mineur.</span></li>
  </ol>
- <p>Le quotidien lui donne vingt-six ans. Mais la cigogne de la page six permet de refaire le calcul. Son anniversaire tombe en août. Ce mercredi-là, Lucien a encore vingt-cinq ans.</p>
+ <p class="h-digital">Dix minutes avant de les voir, on savait déjà que les deux hommes buvaient du café. Le téléphone venait de l’annoncer. Vingt minutes après leur retour, ${heritagePassage('apresreumaux','leurs camarades sont encore en haut')}. L’équipe de quatorze heures refuse de descendre. Elle veut des garanties pour sa sécurité.</p>
+ <p class="h-digital">Le lendemain, le ${heritageLink('R7','Luxemburger Wort')} imprime les noms de Lucien et de René. À plus de six cents mètres sous terre, les deux conduites ont tenu. On lit vingt-trois heures d’enfermement. Les horaires du Républicain Lorrain donnent près de vingt-six heures jusqu’à la surface. ${heritagePassage('pressemerlebach','Comparer les horaires')}</p>
+ <p>Le Républicain Lorrain donne vingt-six ans à Lucien. La cigogne de la page six permet de refaire le calcul. Son anniversaire tombe en août. Ce mercredi-là, Lucien a encore vingt-cinq ans.</p>
  <p>C’est Nicolas, l’un de ses petits-enfants, qui l’a reconnu dans ${heritageLink('R1','ce récit du Républicain Lorrain')}. Pour retrouver les deux hommes à la sortie du puits, on peut aussi <button class="h-link" data-act="story">descendre avec eux pendant vingt-six heures</button>.</p>
  <div class="h-digital h-reumaux">
  <h3>Les lampes de Reumaux</h3>
@@ -188,7 +190,7 @@ function heritagePage(){
  <p>Pour retrouver les deux veuves dans la liste des dons, il faut chercher leurs maris. À la ligne 10, Charles, marié à Élisabeth Zart depuis moins de dix mois le jour de l’accident. À la ligne 23, son père, Adolphe. ${heritagePassage('secourslehmann','Les deux lignes se terminent de la même façon')}. Un enfant. Six cents francs.</p>
  <p>Sur le ${heritagePassage('bilanreumaux','tableau du souvenir')} du 5 avril, un seul nom sépare le fils du père. C’est celui de Joseph Schnur. Lui aussi venait de Berghaupten.</p>
  </div>
- ${heritageProof('Le sauvetage de Lucien et les familles de 1925','R1 R2 R4 LY3 LMP2 L9 LMP5 PXR1 PXR3 PXR5 PXR7 PXR34 PXR35 PXR36 PXR37 PXR38 PXR39 LMW18 LMW19 LMW6 LMW26 BAW3 WUS2')}
+ ${heritageProof('Le sauvetage de Lucien et les familles de 1925','R1 R2 R4 R7 R8 R9 R10 R11 R14 LY3 LMP2 L9 LMP5 PXR1 PXR3 PXR5 PXR7 PXR34 PXR35 PXR36 PXR37 PXR38 PXR39 LMW18 LMW19 LMW6 LMW26 BAW3 WUS2')}
  </section>
 
  <section class="h-leaf h-paint" id="chapitre-4">
