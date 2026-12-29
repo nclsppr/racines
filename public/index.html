@@ -3,14 +3,14 @@
 <meta name="referrer" content="no-referrer"><meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0a1724">
 <title>Racines · La famille de Gérard et Chantal Pieper</title>
-<meta name="description" content="Explore l’arbre généalogique de la famille de Gérard et Chantal Pieper. Photos de famille, récits et actes d’état civil racontent leur histoire de la Moselle à la Sarre.">
+<meta name="description" content="Explorez l’arbre généalogique de la famille de Gérard et Chantal Pieper. Photos de famille, récits et actes d’état civil racontent leur histoire de la Moselle à la Sarre.">
 <link rel="canonical" href="https://racines.pieper.fr/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Racines">
 <meta property="og:url" content="https://racines.pieper.fr/">
 <meta property="og:title" content="Racines · Notre histoire de famille">
-<meta property="og:description" content="De Merlebach à la Sarre, découvre les visages et les souvenirs de la famille de Gérard et Chantal Pieper. Feuillette l’album et remonte les branches de notre arbre.">
+<meta property="og:description" content="De Merlebach à la Sarre, découvrez les visages et les souvenirs de la famille de Gérard et Chantal Pieper. Feuilletez l’album et remontez les branches de notre arbre.">
 <meta property="og:image" content="https://racines.pieper.fr/assets/social/racines-famille.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="Racines, Pieper et Leydinger. Un chêne doré domine un village de Moselle et un chevalement de mine.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Racines · Notre histoire de famille">
-<meta name="twitter:description" content="De Merlebach à la Sarre, découvre les visages et les souvenirs de la famille de Gérard et Chantal Pieper. Feuillette l’album et remonte les branches de notre arbre.">
+<meta name="twitter:description" content="De Merlebach à la Sarre, découvrez les visages et les souvenirs de la famille de Gérard et Chantal Pieper. Feuilletez l’album et remontez les branches de notre arbre.">
 <meta name="twitter:image" content="https://racines.pieper.fr/assets/social/racines-famille.jpg">
 <meta name="twitter:image:alt" content="Racines, Pieper et Leydinger. Un chêne doré domine un village de Moselle et un chevalement de mine.">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -43,7 +43,7 @@
       "@type": "CollectionPage",
       "url": "https://racines.pieper.fr/",
       "name": "Racines · La famille de Gérard et Chantal Pieper",
-      "description": "Explore l’arbre généalogique de la famille de Gérard et Chantal Pieper. Photos de famille, récits et actes d’état civil racontent leur histoire de la Moselle à la Sarre.",
+      "description": "Explorez l’arbre généalogique de la famille de Gérard et Chantal Pieper. Photos de famille, récits et actes d’état civil racontent leur histoire de la Moselle à la Sarre.",
       "inLanguage": "fr-FR",
       "isPartOf": {"@id": "https://racines.pieper.fr/#website"},
       "primaryImageOfPage": {
@@ -55,6 +55,9 @@
   ]
 }
 </script>
+<link rel="preload" href="assets/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/barlow-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <button class="skip btn" data-act="skip">Aller au contenu</button>
@@ -64,7 +67,15 @@
 <button id="goSearch" data-act="search" aria-label="Rechercher une personne"><i data-i="search"></i><span>Rechercher</span><kbd>/</kbd></button>
 <button class="ib" data-act="help" aria-label="Guide du site" title="Guide du site"><i data-i="help"></i></button>
 </div></header>
-<div id="sky"><div class="view"><div class="wrap"><h1 id="title">La famille de Gérard et Chantal Pieper</h1><div id="sub"></div><div id="launch"><button class="btn" data-act="descend"><i data-i="lamp"></i>Descendre dans le temps</button><button class="pill" data-act="tree">Voir l’arbre</button><button class="pill" data-act="film" aria-label="Le film"><i data-i="play"></i><span>Le film</span></button><button class="pill" data-album="0" aria-label="Lire les récits de famille"><i data-i="book"></i>Nos histoires</button></div></div>
+<div id="sky" data-page="0"><script>
+// The scene keeps its place from the first paint, so nothing jumps when the 3D arrives a second later.
+// On a direct link to another page, the home stays out of sight until that page is ready.
+(()=>{const sky=document.getElementById('sky'),key=location.hash.slice(1),art=x=>sky.style.setProperty('--art','url("assets/'+x+'")');
+ if(key&&!/^(personne-|arbre|film$)/.test(key)){document.documentElement.classList.add('opening');sky.hidden=/^(heritage|lucien$)/.test(key);sky.dataset.page='';return}
+ if(location.protocol==='file:')return;
+ art('v/mine.webp');
+ if(window.WebGL2RenderingContext&&!matchMedia('(prefers-reduced-motion:reduce)').matches)sky.classList.add('descent')})()
+</script><div class="view"><div class="wrap"><h1 id="title">La famille de Gérard et Chantal Pieper</h1><div id="sub"></div><div id="launch"><button class="btn" data-act="descend"><i data-i="lamp"></i>Descendre dans le temps</button><button class="pill" data-act="tree">Voir l’arbre</button><button class="pill" data-act="film" aria-label="Le film"><i data-i="play"></i><span>Le film</span></button><button class="pill" data-album="0" aria-label="Lire les récits de famille"><i data-i="book"></i>Nos histoires</button></div></div>
 <div id="hud"></div><div id="ride"><button class="pill" data-act="tree">Passer à l’arbre</button><button class="ib" data-act="motion" aria-pressed="false" aria-label="Arrêter l’animation" title="Arrêter l’animation"><i data-i="pause"></i></button></div></div></div>
 <main class="wrap"><div id="tree">
 <section id="workspace">

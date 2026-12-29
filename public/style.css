@@ -30,6 +30,11 @@ b,strong{font-weight:600}
 small,.sm{font-size:13px;color:var(--muted);line-height:1.45}
 .icon{width:18px;height:18px;flex-shrink:0;vertical-align:middle}
 i[data-i],.sel i{display:inline-flex}
+/* Icons are drawn by the script. Their place is kept until then. */
+i[data-i]:empty{width:18px;height:18px}
+/* On a direct link, the home stays out of sight until the page asked for is ready, nine seconds at most. */
+.opening :is(main,#title,#sub){visibility:hidden;animation:arrive 0s 9s forwards}
+@keyframes arrive{to{visibility:visible}}
 [hidden]{display:none!important}
 .wrap{max-width:1720px;padding-inline:var(--pad);margin-inline:auto}
 .hint,.eyebrow{font-size:13px;font-weight:500;color:var(--muted)}
@@ -41,6 +46,7 @@ i[data-i],.sel i{display:inline-flex}
 .under .icon{width:15px}
 .pill,.btn{min-height:42px;padding:0 16px;border-radius:var(--round);font-size:14px;font-weight:500;border:1px solid var(--line)}
 .btn{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+a:is(.btn,.pill){display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
 .btn:hover{filter:brightness(1.1)}
 .pill:hover,.ib:hover:not(:disabled){background:var(--raised)}
 .ib{width:40px;height:40px;flex:none;border-radius:var(--round)}

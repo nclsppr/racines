@@ -281,7 +281,7 @@ function timeResults(){
  return `<div class="time-overview" role="group" aria-label="Événements par période de cent ans">${bars}</div>
  <div class="line time-summary"><span role="status">${count(list.length)}${century?' de '+century+'00 à '+century+'99':''}</span>
  ${filtered?'<button class="under" data-time-clear>Effacer les filtres</button>':''}</div>
- ${list.length?decades(list):'<p class="mt">Aucun événement trouvé. Essaie un autre nom ou élargis la période.</p>'}`;
+ ${list.length?decades(list):'<p class="mt">Aucun événement trouvé. Essayez un autre nom ou élargissez la période.</p>'}`;
 }
 function chrono(){
  const control=(id,title,options,sel)=>`<label class="sel"><select id="${id}" aria-label="${title}">${options.map(([k,v])=>`<option value="${e(k)}" ${k===sel?'selected':''}>${e(v)}</option>`).join('')}</select><i>${ic('down')}</i></label>`;

@@ -63,7 +63,25 @@ const avatar=p=>`<span class="avatar" style="background:${color[branches[p.id]]}
 const rel=p=>['','Enfants de Gérard et Chantal',p.id===2?'Père':'Mère',p.id%2?'Grand-mère':'Grand-père',p.id%2?'Arrière-grand-mère':'Arrière-grand-père'][p.generation]||'Génération '+p.generation;
 const tag=p=>p.breyer&&p.leydinger?'Parenté commune à vérifier':p.leydinger?'Parents d’Émile à confirmer':p.walter?'Parents de Rose à confirmer':p.fragile?'Chronologie incohérente':p.hyp?'Filiation de Liliane à vérifier':p.online?'Arbre en ligne à vérifier':'';
 const ofName=name=>(/^[aeiouyhàéèêëîïôùü]/i.test(name)?'d’':'de ')+name;
-const member=(p,desc='',sosa)=>`<button class="member" data-id="${p.id}"${sosa?' data-sosa="'+sosa+'"':''}>${avatar(p)}<span><b>${e(p.id===1&&!/^(Naissance|Décès)$/.test(desc)?FOUR:p.id===3||p.id===1?short(p):nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:desc==='Baptême'?p.baptism:desc==='Inhumation'?p.burial:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
+const member=(p,desc='',sosa)=>`<button class="member" data-id="${p.id}"${sosa?' data-sosa="'+sosa+'"':''}>${avatar(p)}<span><b>${e(p.id===1&&!/^(Naissance|Décès|Baptême|Inhumation)$/.test(desc)?FOUR:p.id===3||p.id===1?short(p):nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:desc==='Baptême'?p.baptism:desc==='Inhumation'?p.burial:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
+// Long lists are written a hundred rows at a time, as the reader scrolls. The button serves the keyboard.
+const lists={};
+let nearEnd;
+function longList(id,items,row,attributes=''){
+ lists[id]={items,row,at:0};
+ return `<div data-list="${id}" ${attributes}>${nextRows(id)}</div>${restOf(id)}`;
+}
+function nextRows(id){const l=lists[id];return l.items.slice(l.at,l.at+=100).map(l.row).join('')}
+function restOf(id){const left=lists[id].items.length-lists[id].at;return left>0?`<button class="pill wide mt" data-rest="${id}">Afficher la suite · encore ${thousands(left)}</button>`:''}
+function growList(button,focus){
+ const id=button.dataset.rest,box=$(`[data-list="${id}"]`),first=box.children.length;
+ box.insertAdjacentHTML('beforeend',nextRows(id));button.outerHTML=restOf(id);watchLists();
+ if(focus){const row=box.children[first],goal=row.matches('button,a')?row:row.querySelector('button,a')||row;goal.tabIndex=0;goal.focus({preventScroll:true})}
+}
+function watchLists(){
+ nearEnd??=new IntersectionObserver(all=>all.forEach(x=>x.isIntersecting&&x.target.isConnected&&growList(x.target)),{rootMargin:'1500px'});
+ nearEnd.disconnect();$$('[data-rest]').forEach(b=>nearEnd.observe(b));
+}
 const ref=k=>{let s=S[k];return `<div class="ref"><b>${k}</b><div>${s.url?`<a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)} ${ic('external')}</a>`:e(s.title)}${s.url.includes('mail.google')?'<small>Gmail privé · compte du destinataire requis</small>':''}</div></div>`};
 const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800,stacked=()=>innerWidth<=980;
 let tab=0,mode=0,root=1,selected=1,depth=small()?4:6,pistes=true,hist=[],album=0,archive=0;
@@ -175,6 +193,6 @@ function results(){
  const proches=family.map((f,i)=>[f,i]).filter(([f])=>q&&a.every(t=>fold(f.flat(Infinity).join(' ')).includes(t)));
  // Whoever bears the name comes before those whose notes mention it, ancestors first when it is a tie.
  const rows=[...all.map(([p,s])=>[s,()=>member(p,'Sosa '+sosaNumbers(p.id),p.id===byNumber?+q:undefined)]),...persons.map(([p,s])=>[s,()=>relativeMember(p.id)])].sort((x,y)=>y[0]-x[0]);
- $('#results').innerHTML=`<div class="hint mt">${q?[[all,'fiche'],[persons,'proche'],[proches,'foyer'],[passages,'passage']].map(([l,w])=>l.length+' '+w+(l.length>1?'s':'')).join(' · '):'La fratrie, les parents et les grands-parents'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${[f[0]+(f[1]?' et '+f[1]:''),f[3].map(x=>x[0]).join(', ')].filter(Boolean).join(' · ')}</button>`).join('')}${rows.map(([,row])=>row()).join('')}${passages.join('')}${q&&!persons.length&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essaie un nom plus court ou une autre orthographe.</p>':''}`;
+ $('#results').innerHTML=`<div class="hint mt">${q?[[all,'fiche'],[persons,'proche'],[proches,'foyer'],[passages,'passage']].map(([l,w])=>l.length+' '+w+(l.length>1?'s':'')).join(' · '):'La fratrie, les parents et les grands-parents'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${[f[0]+(f[1]?' et '+f[1]:''),f[3].map(x=>x[0]).join(', ')].filter(Boolean).join(' · ')}</button>`).join('')}${rows.map(([,row])=>row()).join('')}${passages.join('')}${q&&!persons.length&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essayez un nom plus court ou une autre orthographe.</p>':''}`;
 }
 

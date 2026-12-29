@@ -2223,7 +2223,7 @@ function evacMatches(q){
 function evacResults(q=''){
  const rows=evacMatches(q);
  const total=rows.length;
- if(!total)return '<p role="status">Aucune mention dans cette sélection. Essaie un nom seul ou une autre orthographe.</p>';
+ if(!total)return '<p role="status">Aucune mention dans cette sélection. Essayez un nom seul ou une autre orthographe.</p>';
  return `<div class="evac-total" role="status">${total} mention${total>1?'s':''} sur ${evacuation.length} · Ouvrir la page de l’index</div>
  <div class="evac-list" tabindex="0" role="region" aria-label="Dossiers des évacués">${rows.map(([who,where,from,box,k,note])=>
    `<a href="${e(S[k].url)}" target="_blank" rel="noopener noreferrer">
@@ -2751,7 +2751,7 @@ function lineageGuide(d){
   if(!d.paths)return '';
   return `<div class="lineages" id="lineages">
     <h3>${d===dossiers.journaux?'Feuilleter les chroniques':d===dossiers.chantal?'Les cinq enfants et leurs familles':d===dossiers.livret?'Au fil des naissances':d===dossiers.civray?'Sur les traces des évacués':'De génération en génération'}</h3>
-    <p class="sm">${d===dossiers.journaux?'Choisis une histoire pour retrouver la coupure de presse ou le registre.':d===dossiers.chantal?'Ouvre chaque foyer pour retrouver les enfants et leurs fiches.':d===dossiers.livret?'Choisis une date pour lire le passage et voir ses sources.':d===dossiers.civray?'Retrouve les dossiers et les communes d’accueil dans les deux index.':'Choisis une génération pour lire le récit et voir ses sources.'}</p>
+    <p class="sm">${d===dossiers.journaux?'Choisissez une histoire pour retrouver la coupure de presse ou le registre.':d===dossiers.chantal?'Ouvrez chaque foyer pour retrouver les enfants et leurs fiches.':d===dossiers.livret?'Choisissez une date pour lire le passage et voir ses sources.':d===dossiers.civray?'Retrouvez les dossiers et les communes d’accueil dans les deux index.':'Choisissez une génération pour lire le récit et voir ses sources.'}</p>
     ${d.paths.map(([label,rows],i)=>`<details ${i===0||i===1&&d.ids[0]===6?'open':''}>
       <summary>${e(label)}</summary>
       <ol>${rows.map(([index,relation])=>`<li><button data-jump="${index}">

@@ -215,7 +215,7 @@ function mountSky(){
     // Head lamps of the two miners
     float l=exp(-length(px-vec2(272.,660.))*.045)+exp(-length(px-vec2(379.,691.))*.05);c+=PALE*l*(.75+.25*sin(uTime*2.1)*noise(vec2(uTime*3.,1.)));
     c*=mix(1.,.42,smoothstep(.42,0.,vUv.x)*smoothstep(.35,.75,vUv.y));
-    c=mix(c,INK*1.2,smoothstep(.10,.0,vUv.y)*.85);gl_FragColor=vec4(c,1.);}`},{uMap:{value:texture(images.mine,()=>{home.loaded=true;if(page===0)$('#sky').classList.add('live')})},uDepth:{value:depthMap},uMouse:mouse}));
+    c=mix(c,INK*1.2,smoothstep(.10,.0,vUv.y)*.85);gl_FragColor=vec4(c,1.);}`},{uMap:{value:texture(lite['mine-scene'],()=>{home.loaded=true;if(page===0)$('#sky').classList.add('live')})},uDepth:{value:depthMap},uMouse:mouse}));
   scene.add(art);
 
   /* Rock, drawn in world coordinates behind the roots */

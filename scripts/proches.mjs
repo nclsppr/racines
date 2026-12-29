@@ -123,7 +123,12 @@ assert.deepEqual([...portrait.matchAll(/data-relative="([0-9]+)"/g)].map(m=>Numb
 assert.equal((mangPaths().match(/data-(?:relative|id)=/g)||[]).length,11);
 const markup=relativesIndex();
 assert(kinList.length>100);
-assert.equal((markup.match(/data-relative=/g)||[]).length,kinList.length);
+// The list is written a hundred rows at a time: unroll it to the end, everyone must be there once.
+let unrolled=markup;
+while(restOf('proches'))unrolled+=nextRows('proches');
+const listed=[...unrolled.matchAll(/data-relative="([0-9]+)"/g)].map(m=>m[1]);
+assert.equal(listed.length,kinList.length);
+assert.equal(new Set(listed).size,kinList.length);
 for(const p of kinList){
  const id=p.id;
  assert(!P[id]&&kinship.get(id).size&&P[familyTrail.get(id).anchor],id);

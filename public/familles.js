@@ -986,7 +986,7 @@ function treeReview(id){
  const match=reviewedIdentity(id),info=parentReviews.get(id);
  if(match)return `<button class="review-link" data-dossier="parentsrose" data-section="${match.section}">Identité possible · ${e(short(kinName(match.candidate)))} (${yr(kinName(match.candidate).born)}) ${ic('next')}</button>`;
  if(!P[id]&&[13,26,27].includes(familyTrail.get(id)?.anchor))return `<button class="review-link" data-branch="13">Lien avec Rose à vérifier · Revenir à son arbre ${ic('arrow')}</button>`;
- if(id===1||id===6||id===13){
+ if(id===6||id===13){
   const count=roseCount();
   if(!count)return '';
   return id===13
@@ -1120,11 +1120,11 @@ function relativePage(id){
 }
 function relativeResults(query=''){
  const list=relativeMatches(fold(query.trim()).split(/\s+/),true);
- return `<p class="hint mt" role="status">${list.length} ${list.length===1?'proche':'proches'}${!list.length?' · Essaie un prénom ou un nom plus court.':''}</p>
- <div class="kin-list">${list.map(([p])=>relativeMember(p.id)).join('')}</div>`;
+ return `<p class="hint mt" role="status">${thousands(list.length)} ${list.length===1?'proche':'proches'}${!list.length?' · Essayez un prénom ou un nom plus court.':''}</p>
+ ${longList('proches',list,([p])=>relativeMember(p.id),'class="kin-list"')}`;
 }
 function relativesIndex(){
- return `<div class="kin-tools"><div><h2>Les proches</h2><p class="sm">Retrouve les frères, sœurs, conjoints et enfants qui prolongent les branches de l’arbre. Une fiche permet de passer d’une génération à l’autre.</p></div>
+ return `<div class="kin-tools"><div><h2>Les proches</h2><p class="sm">Retrouvez les frères, sœurs, conjoints et enfants qui prolongent les branches de l’arbre. Une fiche permet de passer d’une génération à l’autre.</p></div>
  <label class="find">${ic('search')}<input type="search" aria-label="Filtrer les proches" id="kin-query" autocomplete="off" placeholder="Nom, lieu, métier ou parent"></label></div>
  <div id="kin-results">${relativeResults()}</div>`;
 }

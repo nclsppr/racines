@@ -54,12 +54,13 @@ const lite={
   "metier-8":"assets/v/metier-8.webp",
   "metier-9":"assets/v/metier-9.webp",
   "mine":"assets/v/mine.webp",
+  "mine-scene":"assets/v/mine-scene.webp",
   "reumaux":"assets/v/reumaux.webp",
   "source":"assets/v/source.webp"
 };
 // One banner per page: tree, families, atlas, timeline, album, archives.
 const banners=[
-  "assets/mine.webp",
+  "assets/v/mine.webp",
   "assets/banner-famille.webp",
   "assets/banner-atlas.webp",
   "assets/banner-chronologie.webp",

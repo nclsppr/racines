@@ -22,9 +22,10 @@ A.addEventListener('close',()=>{
  if(history.state?.dialog)history.back();
  else if(location.hash.slice(1)!==shown){try{history.replaceState(null,'',location.pathname+location.search+(shown?'#'+shown:''))}catch{}routed=location.hash}
 });
-// Direct links open the right page, offline too.
+// Direct links open the right page, offline too. Some words are typed by hand.
+const byHand={arbre:'',accueil:'',carte:'atlas',chronologie:'chrono',archives:'demarches',histoires:'album',recits:'dossiers'};
 function openReference(){
- const key=location.hash.slice(1);
+ const typed=location.hash.slice(1),key=byHand[typed]??typed;
  if(!key){activeSosa=root=selected=1;mode=0;return go(0)}
  if(key==='heritage')return go(6);
  if(key==='lucien')return go(7);
@@ -103,7 +104,10 @@ function followLink(){
 window.addEventListener('popstate',followLink);
 // Links inside the page: some browsers only announce the new hash.
 window.addEventListener('hashchange',()=>{if(routed!==location.hash)followLink()});
-routing=true;go(0);routing=false;
+// A direct link opens its page straight away. The tree, its 3D scene and the home are built only for those who go there.
+if(!location.hash||/^#(personne-|arbre|film$)/.test(location.hash)){routing=true;go(0);routing=false}
 if(location.hash)followLink();
+if(!$('#nav .active')){routing=true;go(0);routing=false}
+document.documentElement.classList.remove('opening');
 // Everything has arrived: the next lost file gets its own second chance.
 try{sessionStorage.removeItem('retry')}catch{}

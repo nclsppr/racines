@@ -19,8 +19,9 @@ function go(n){
  <section class="poster"><a href="${clip}Racines-affiche-70x100.pdf" target="_blank" rel="noopener" aria-label="Voir l’affiche en grand">${img('affiche','','loading="lazy"')}</a><div><h2>L’arbre à encadrer</h2><p>Une affiche de 70 × 100 cm. Le chêne est au-dessus de Merlebach, et ses racines portent les 1 409 ancêtres connus le 27 décembre 2026, chacun à la profondeur de son année de naissance. Plus on descend, plus on remonte le temps.</p><a class="btn" href="${clip}Racines-affiche-70x100.pdf" download>${ic('save')}Télécharger l’affiche</a><p class="sm">PDF prêt pour l’imprimeur, 11 Mo. En italique, les liens qui restent à confirmer.</p></div></section>
  <section class="poster recall"><button data-archive="3" aria-label="Voir les questions">${img('5-0','Une classe de l’école Sainte-Barbe, 52 élèves devant une porte vitrée','loading="lazy"')}</button><div><h2>Qui se souvient ?</h2><p>La famille a repéré Yvette et Micheline sur la photo de classe. En quelle année a-t-elle été prise ? ${askWords[asks.length].replace(/^./,c=>c.toUpperCase())} questions attendent la mémoire de la famille. Deux d’entre elles concernent ${thousands(asksWeight())} fiches de l’arbre.</p><button class="btn" data-archive="3">Voir les questions ${ic('next')}</button></div></section>
  <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').insertAdjacentHTML('afterbegin',extra);filmPreview()}}
+ watchLists();
  if(n===2)mapInit();
- skyPage(reading?4:n);window.scrollTo(0,0);address(pageKey());
+ if(!reading)skyPage(n);window.scrollTo(0,0);address(pageKey());
  heritageStart();rescueStart();
 }
 const clip='assets/film/', tall='(max-width:570px)';
@@ -146,6 +147,7 @@ document.addEventListener('click',ev=>{
    }
    return;
  }
+ if(d.rest)return growList(b,!ev.detail);
  if(d.seek)return film(+d.seek);
  if(b.closest('.film figcaption'))$('.film video')?.pause();
  if(d.dossier)return dossier(d.dossier,d.section);
@@ -258,7 +260,7 @@ document.addEventListener('change',ev=>{
   refreshTime();
  }
 });
-document.addEventListener('input',ev=>{if(ev.target.id==='evac-query')$('#evac-results').innerHTML=evacResults(ev.target.value);if(ev.target.id==='kin-query')$('#kin-results').innerHTML=relativeResults(ev.target.value);if(ev.target.id==='filter')$$('#sources .ref').forEach(r=>r.hidden=!fold(r.textContent).includes(fold(ev.target.value)))});
+document.addEventListener('input',ev=>{if(ev.target.id==='evac-query')$('#evac-results').innerHTML=evacResults(ev.target.value);if(ev.target.id==='kin-query'){$('#kin-results').innerHTML=relativeResults(ev.target.value);watchLists()}if(ev.target.id==='filter'){$('#source-results').innerHTML=sourceResults(ev.target.value);watchLists()}});
 document.addEventListener('keydown',ev=>{
  if(ev.target.id==='q'&&ev.key==='Enter'){ev.preventDefault();return $('#results button')?.click()}
  if(ev.target.matches('input,textarea,select'))return;
