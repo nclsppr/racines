@@ -1791,3 +1791,29 @@ main :focus:not(:focus-visible){outline:none}
 .rue-mohr details{margin-top:12px}
 .rue-mohr dl>div{grid-template-columns:44px 1fr;border-top:1px dotted #c8b692}
 .rue-mohr dd a[href]{display:block;padding:9px 0;color:#184257;text-decoration:underline;text-underline-offset:3px}
+
+/* Chaque ligne renvoie à la page d’archive correspondante. */
+.jo-meres,.jo-listes{margin:28px auto;padding:clamp(12px,3vw,26px);background:#f5eddb;color:#382d20;box-shadow:inset 0 3px #8d5e36,inset 0 -1px #b89f77;font:500 16px/1.35 Barlow,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.jo-meres figcaption,.jo-listes figcaption{font:600 clamp(25px,4vw,36px)/1.12 var(--big);letter-spacing:-.02em;color:#3e3426;margin:0 0 16px}
+.jo-meres figcaption span,.jo-listes figcaption span{display:block;color:#725537;font:500 15px/1.3 Barlow,Arial,sans-serif;letter-spacing:.03em;margin-top:5px}
+.jo-meres>a,.jo-listes>div{display:grid;align-items:center;gap:6px 12px;min-height:44px;border-top:1px solid #b89f777d;color:inherit}
+.jo-meres>a{grid-template-columns:1fr auto;text-decoration:none;padding:12px 0}
+.jo-meres>a:hover,.jo-listes a:hover{color:#8e3020}
+.jo-meres b,.jo-listes a{color:#733721;text-decoration:underline;text-underline-offset:3px}
+.jo-meres b{font:600 24px/1.25 var(--big);margin-right:5px}
+.jo-meres>a span:nth-child(even){text-align:right}
+.jo-meres .jo-score{font-weight:600}
+.jo-points{display:flex;align-items:center;gap:clamp(2px,.55vw,6px)}
+.jo-points i{display:block;width:clamp(10px,1.7vw,15px);aspect-ratio:1;border-radius:50%;background:#a96137;box-shadow:inset 0 0 0 2px #f5eddb;outline:1px solid #965330}
+.jo-meres>a:first-of-type i{background:#626e74;outline-color:#626e74}
+.jo-listes>div{grid-template-columns:46px 1fr 66px auto}
+.jo-listes>div:nth-of-type(3){font-weight:700}
+.jo-listes i:last-child:nth-child(3){background:#2b624f;outline-color:#2b624f}
+.jo-meres>p,.jo-listes>p{font:400 15px/1.4 Barlow,Arial,sans-serif;margin:12px 0 0;color:#5d4c37}
+@media(max-width:480px){
+ .jo-meres,.jo-listes{font-size:14px}
+ .jo-listes>div{grid-template-columns:36px 1fr 40px auto;gap:4px}
+ .jo-meres b{display:block;margin-bottom:3px}
+ .jo-meres>a{gap:7px 5px}
+ .jo-points{gap:4px}
+}

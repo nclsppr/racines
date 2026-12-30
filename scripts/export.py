@@ -839,6 +839,11 @@ for n in sorted(ppl):
         text_line(2,'NOTE','La famille se souvient de Joseph à cheval. Dès mai 1930, la presse parle du peloton à cheval n° 91 de Dieuze. Rien ne dit si Joseph participait à ses fêtes.')
         cite(['GRM1','GRM10','GRM11','GRM12','GRM13'],2)
         occupation('Garde républicain',['DIE33','CPR9','CPR10'],'17 NOV 1933','Dieuze')
+        raw('1 EVEN')
+        raw('2 TYPE Médaille militaire')
+        raw('2 DATE 29 JUN 1934')
+        text_line(2,'NOTE','Date du décret. Garde, 4ᵉ légion de garde républicaine mobile, 18 ans de services. Publication le 8 juillet 1934.')
+        cite(['JCR14','JCR1','JCR2'],2)
         occupation('Gendarme',['DIE41'],'16 JUL 1941','Dieuze')
         text_line(2,'NOTE','L’acte est rédigé en allemand à Duss, nom de Dieuze. Le père y figure sous les prénoms Josef Johann Baptist.')
         occupation('Garde',['CRE46'],'4 SEP 1946')
@@ -1372,6 +1377,8 @@ relative_birth_refs.update({
 relative_death_refs.update({965479:['GHC45'],965481:['CIN1984'],974233:['JRF2','JRF12'],974528:['VS80']})
 relative_birth_refs.update({974549: ['AVS18', 'AVS21'], 974550: ['AVS10', 'AVS13', 'AVS11'], 974551: ['AVS15'], 974552: ['AVE1', 'AVE5'], 974553: ['AVE5'], 974554: ['AVS22'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24'], 974557: ['AVS25'], 974558: ['AVS26', 'PPI88']})
 relative_death_refs.update({974547: ['AVS1', 'AVS15'], 974548: ['AVS1', 'AVS15'], 974549: ['AVS18', 'AVS19', 'AVS20'], 974550: ['AVS13', 'AVS14'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24'], 974557: ['AVS25'], 974558: ['AVS26', 'PPI88']})
+relative_birth_refs.update({974571:['BCM16','BCM17'],974520:['BCM1','BCN2','BCN4','MNC19'],974537:['BCM1','BCN3','BCN14']})
+relative_death_refs.update({974538:['BCM1'],974571:['BCM16','BCM17']})
 relative_birth_refs.update({974264:['MLD14'],974517:['MLD49'],974561:['MLD16'],974562:['MLD16','MLD47'],974563:['MLD43'],974564:['MLD43'],974565:['MLD43'],974566:['MLD43'],974567:['MLD50'],974568:['MLD43']})
 relative_death_refs.update({974264:['MLD20'],974517:['MLD49'],974562:['MLD48'],974563:['MLD44'],974564:['MLD55'],974565:['MLD44'],974568:['MLD55'],974567:['MLD50']})
 relative_birth_refs[965758]=['JTR4']
@@ -1415,6 +1422,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         raw('2 DATE 4 SEP 1898')
         cite(['BCN3','BCN5','BCN8'],2)
     if i in (974520,974537):
+        for an,cles in [('1901','BCM3'),('1906','BCM4'),('1911','BCM13'),('1921','BCM5'),('1926','BCM14 BCM15'),('1931','BCM6'),('1936','BCM7')]:
+            event('CENS',an,'Bar-le-Duc',cles.split())
         event('RESI','4 SEP 1898','Bar-le-Duc',['BCN3' if i==974537 else 'BCN4'])
     if i in (974537,974539,974540,974541,974542):
         day,code={974537:('28 JUL 1869','BCN14'),974539:('8 MAR 1836','BCN16'),
@@ -1779,8 +1788,13 @@ for i,given,sex,birth,source,death,town,number,note in crouvoisier:
     if i==900101:cite(['CJ8','CIN1974'])
     if i==900102:
         occupation('Gendarme à pied',['CPR15','PTD2','PTD3'],'20 JAN 1925','Metz')
+        raw('1 EVEN')
+        raw('2 TYPE Médaille militaire')
+        raw('2 DATE 10 DEC 1936')
+        text_line(2,'NOTE','Date du décret. Le Journal officiel du 17 décembre donne les deux prénoms, dix-sept ans de services et une campagne.')
+        cite(['JCR16','JCR4','APC24'],2)
         text_line(1,'NOTE','Le tableau de concours de 1936 pour la Médaille militaire le nomme en toutes lettres. En janvier 1937, la brigade de Metz fête un gendarme Crouvoisier, très probablement Alphonse Edmond.')
-        cite(['CPR15','CIN1984','APC23','APC24','APC25','APC26'])
+        cite(['JCR4','CPR15','CIN1984','APC23','APC24','APC25','APC26'])
 
 # The margin repeats the father's name. The text names the child Joseph.
 assert aschild[63] == 63 and 63 in links[126,127]
@@ -1997,6 +2011,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f in (974366,974367,974368,974379,974380,974381):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Union proposée à vérifier dans le registre. Jour et lieu non établis.')
+    if f in (974396,974397):
+        text_line(1,'NOTE','Couple recensé à Bar-le-Duc. Identification de la sœur Camus à confirmer par le mariage.')
     if f in (974386,974387):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Époux nommés dans les actes. Date et lieu du mariage à rechercher.')
@@ -2584,6 +2600,9 @@ assert '1 BIRT' not in records['@I974407@']
 assert '2 DATE FROM 1 APR 1914 TO 31 MAR 1922' in records['@I974285@']
 assert '2 DATE APR 1959' in records['@I965758@']
 assert '2 DATE 25 APR 1959' not in records['@I965758@']
+assert '2 DATE 21 FEB 1898' in records['@F974382@']
+assert '2 DATE 29 JUN 1934' in records['@I14@'] and '2 DATE 10 DEC 1936' in records['@I900102@']
+assert all(records[f'@I{i}@'].count('1 CENS')==7 for i in (974520,974537))
 assert '1 NATU' in records['@I974520@'] and '1 NATU' not in records['@I974537@']
 assert '1 BIRT' not in records['@I974542@'] and '1 BAPM' in records['@I974542@']
 for key,count in [(225,12),(935,10),(59,5),(974333,9),(974379,9),(974380,5),(974381,1)]:

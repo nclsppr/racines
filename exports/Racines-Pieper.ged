@@ -1215,6 +1215,13 @@
 2 SOUR @SDIE33@
 2 SOUR @SCPR9@
 2 SOUR @SCPR10@
+1 EVEN
+2 TYPE Médaille militaire
+2 DATE 29 JUN 1934
+2 NOTE Date du décret. Garde, 4ᵉ légion de garde républicaine mobile, 18 ans de services. Publication le 8 juillet 1934.
+2 SOUR @SJCR14@
+2 SOUR @SJCR1@
+2 SOUR @SJCR2@
 1 OCCU Gendarme
 2 DATE 16 JUL 1941
 2 PLAC Dieuze
@@ -1240,7 +1247,11 @@
 2 CONC essin félicite le garde Crouvoisier quelques jours après. En juillet 1941, sous le nom de Josef Johann Baptist, il déclare la naissance de Roland Alfred. Le registre de Duss le dit gendarme. Le détail de ses affectations pendant la g
 2 CONC uerre reste inconnu. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y est dit garde. Le décès d’Eugène Hubert à Haguenau en 1976 donne les mêmes p
 2 CONC arents que la naissance de Joseph à Juvelize. Son frère cadet, gendarme retraité, était médaillé militaire. La fiche de prisonnier de 1918 se trouve entre Krowke et Kroworsch. Son verso porte un cachet du 24 mars 1919. La date de s
-2 CONC on retour reste à établir.
+2 CONC on retour reste à établir. Le décret du 29 juin 1934 lui confère la Médaille militaire. Le Journal officiel du 8 juillet donne ses trois prénoms, son grade de garde et dix-huit ans de services dans la liste de la 4ᵉ légion de ga
+2 CONC rde républicaine mobile. On ignore la date de remise.
+1 SOUR @SJCR1@
+1 SOUR @SJCR14@
+1 SOUR @SJCR2@
 1 SOUR @SICR24@
 1 SOUR @SICR25@
 1 SOUR @SICR26@
@@ -1321,7 +1332,10 @@
 2 CONC übel. La mention de son mariage porte une date incohérente. Celle de Joseph donne le 22 mai 1923. Le même jour est inscrit dans la table de Riedseltz à la lettre C, acte n° 6. Le registre de Duss de juillet 1941 donne la même dat
 2 CONC e et le même lieu pour le mariage des parents de Roland Alfred. Les naissances de Marie-Thérèse Élisabeth en 1931 et de François Laurent en 1933 à Dieuze la nomment également auprès de Joseph. L’index national de 1973 ne perme
 2 CONC t pas de confirmer le décès attribué à sa sœur présumée Anne Marie le 21 janvier à Haguenau. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y es
-2 CONC t dit garde. À la naissance d’Élise, sa sœur Anne Marie a déjà seize ans. L’acte de décès de cette dernière à Haguenau nomme leurs deux parents.
+2 CONC t dit garde. À la naissance d’Élise, sa sœur Anne Marie a déjà seize ans. L’acte de décès de cette dernière à Haguenau nomme leurs deux parents. Très probablement la médaillée d’argent de la Famille française publié
+2 CONC e le 18 avril 1948 sous le nom de Crouvoisier née Hubch, Élise, à L’Hôpital. Le palmarès compte neuf enfants sans les nommer. Le domicile concorde avec celui de 1946. La graphie et le lien restent à vérifier dans le dossier de p
+2 CONC roposition.
+1 SOUR @SJCR8@
 1 SOUR @SDIE31@
 1 SOUR @SDIE33@
 1 SOUR @SDIE41@
@@ -33329,7 +33343,7 @@
 2 PLAC Haguenau, Bas-Rhin, France
 2 SOUR @SHAG76@
 2 SOUR @SCIN1976@
-1 OCCU Sergent-chef au 146ᵉ régiment d’infanterie en 1931, gendarme à la retraite en 1976
+1 OCCU Sergent-chef au 146ᵉ régiment d’infanterie en 1931, gendarme en 1947, à la retraite en 1976
 2 SOUR @SCPR1@
 2 SOUR @SCPR6@
 2 SOUR @SHAG76@
@@ -33350,7 +33364,8 @@
 1 FAMS @F964038@
 1 NOTE Eugen Hubert à Juvelize, n° 7. À Haguenau, son acte de décès n° 465 le dit fils de Jean-Baptiste Crouvoisier et de Félicie Robert, comme Joseph. Il le dit aussi « médaillé militaire » et « gendarme retraité ». La date de l
 2 CONC a décoration reste inconnue. De 1931 à 1935, les annonces des naissances d’Odette, André et Liliane Marie Adrienne le situent au 2 bis, rue Gaudrée à Metz. Le prénom Hubert, le grade de sous-officier et l’âge concordent avec l
-2 CONC a liste du train n° 55. Il meurt chez lui à vingt heures. Sa veuve, Anne Cécile Beringer, est encore domiciliée à cette adresse en 1996.
+2 CONC a liste du train n° 55. Il meurt chez lui à vingt heures. Sa veuve, Anne Cécile Beringer, est encore domiciliée à cette adresse en 1996. Le tableau de concours de 1947 le nomme au huitième rang de la liste de la 6ᵉ légion « te
+2 CONC r » de gendarmerie. Il ne date pas la remise.
 1 SOUR @SHAG76@
 1 SOUR @SCJ1@
 1 SOUR @SCJ2@
@@ -33371,6 +33386,9 @@
 1 SOUR @SCPR5@
 1 SOUR @SCPR6@
 1 SOUR @SCPR7@
+1 SOUR @SJCR6@
+1 SOUR @SJCR7@
+1 SOUR @SJCR15@
 0 @I960041@ INDI
 1 NAME Anne Cécile /BERINGER/
 2 GIVN Anne Cécile
@@ -33390,7 +33408,8 @@
 1 FAMC @F960014@
 1 FAMS @F960025@
 1 NOTE Anna Cäcilia naît à vingt heures. Le lendemain, son père signe la déclaration n° 5. Le mariage n’est pas noté en marge. La table de Riedseltz lui donne le même numéro et la même date qu’à Eugène Hubert Crouvoisier. À Hag
-2 CONC uenau, le n° 606 la dit fille d’Aloyse Beringer et de Thérèse Jud, veuve d’Eugène Hubert Crouvoisier. Elle y meurt le 27 septembre 1996 à 8 h 15, à 90 ans. L’acte est dressé le lendemain.
+2 CONC uenau, le n° 606 la dit fille d’Aloyse Beringer et de Thérèse Jud, veuve d’Eugène Hubert Crouvoisier. Elle y meurt le 27 septembre 1996 à 8 h 15, à 90 ans. L’acte est dressé le lendemain. Le nom de naissance, le nom marital
+2 CONC , le prénom et la commune concordent avec la médaille de bronze de la Famille française publiée en janvier 1949 à Haguenau pour cinq enfants. Le second prénom manque.
 1 SOUR @SCF34@
 1 SOUR @SHAG96@
 1 SOUR @SHAG76@
@@ -33401,6 +33420,7 @@
 1 SOUR @SCF32@
 1 SOUR @SCF29@
 1 SOUR @SCF33@
+1 SOUR @SJCR9@
 0 @I960042@ INDI
 1 NAME Odette Marie Suzanne /CROUVOISIER/
 2 GIVN Odette Marie Suzanne
@@ -44562,7 +44582,8 @@
 1 FAMS @F964274@
 1 NOTE À Glatz, l’acte n° 87 donne Julius Joseph, ancien douanier, fils de Hipolit et de Maria née Porejeron. Le SHD et le filtre du relevé de mariage orientent vers Donnelay pour sa naissance, contre Diedenhofen/Metz dans l’acte allema
 2 CONC nd. Il mentionne le mariage avec Madeleine Schwartz à Zoufftgen en novembre 1920, n° 6. Les deux époux sont domiciliés à Wallisfurth. Jules meurt à onze heures à l’hôpital Scheibe de Glatz. Dossier de Caen AC 21 P 439 648. Le r
-2 CONC etour du corps à Thionville est annoncé en septembre 1951. La médaille de 1928 est une attribution probable.
+2 CONC etour du corps à Thionville est annoncé en septembre 1951. La médaille de 1928 est une attribution probable. Le 11 octobre 1940, le Journal officiel publie une pension avec effet au 16 mars 1938 au nom de Jules Joseph Crouvoisier, pr
+2 CONC éposé des douanes. Les deux prénoms et la profession concordent. Vérifier la naissance sur le dossier de pension.
 1 SOUR @SGHC40@
 1 SOUR @SGHC40_39@
 1 SOUR @SAPC19@
@@ -44579,6 +44600,7 @@
 1 SOUR @SGLZ5@
 1 SOUR @SEVD1@
 1 SOUR @SEVD2@
+1 SOUR @SJCR5@
 0 @I965454@ INDI
 1 NAME Louis /CROUVOISIER/
 2 GIVN Louis
@@ -44817,16 +44839,20 @@
 2 SOUR @SCF4@
 2 SOUR @SGHC42_40@
 2 SOUR @SCIN1977@
+2 SOUR @SJCR12@
+2 SOUR @SJCR13@
 1 FAMC @F964143@
 1 FAMS @F964312@
 1 NOTE L’acte de décès n° 308 le dit fils de François Crouvoisier et de Marie Louise Gissel, époux d’Appoline Deprez et domicilié à Guéblange-lès-Dieuze. Mariage n° 4 dans ce village. Charles François, né en 1897, est son voisi
-2 CONC n de ligne dans le fichier de 1977.
+2 CONC n de ligne dans le fichier de 1977. Candidat probable pour le tireur Paul Crouvoisier de Guéblange en juillet 1932. Son second prénom manque au classement provisoire.
 1 SOUR @SCIV29P@
 1 SOUR @SCIV29G@
 1 SOUR @SGHC42@
 1 SOUR @SCF4@
 1 SOUR @SGHC42_40@
 1 SOUR @SCIN1977@
+1 SOUR @SJCR12@
+1 SOUR @SJCR13@
 0 @I965949@ INDI
 1 NAME Appoline /DEPREZ/
 2 GIVN Appoline
@@ -45376,7 +45402,7 @@
 2 STAT challenged
 1 FAMS @F964148@
 1 NOTE Probablement la Marie Crouvoisier de Haraucourt-sur-Seille, veuve de Louis Mercy, citée en février 1936 pour la médaille de bronze de la Famille française. Six enfants selon les deux journaux. Le prénom Clémentine ne figure pas dan
-2 CONC s le palmarès.
+2 CONC s le palmarès. Le Journal officiel confirme le bronze, le veuvage, le lieu et les six enfants sous le seul prénom Marie.
 1 SOUR @SCJC1@
 1 SOUR @SGHC45@
 1 SOUR @SFTD3@
@@ -45384,6 +45410,7 @@
 1 SOUR @SMRC2@
 1 SOUR @SMRC3@
 1 SOUR @SMRC5@
+1 SOUR @SJCR3@
 0 @I965480@ INDI
 1 NAME Louis /MERCY/
 2 GIVN Louis
@@ -85916,6 +85943,35 @@
 2 SOUR @SBCN3@
 2 SOUR @SBCN5@
 2 SOUR @SBCN8@
+1 CENS
+2 DATE 1901
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM3@
+1 CENS
+2 DATE 1906
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM4@
+1 CENS
+2 DATE 1911
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM13@
+1 CENS
+2 DATE 1921
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM5@
+1 CENS
+2 DATE 1926
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM14@
+2 SOUR @SBCM15@
+1 CENS
+2 DATE 1931
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM6@
+1 CENS
+2 DATE 1936
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM7@
 1 RESI
 2 DATE 4 SEP 1898
 2 PLAC Bar-le-Duc
@@ -85927,13 +85983,13 @@
 1 BIRT
 2 DATE 28 JUL 1869
 2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCM1@
 2 SOUR @SBCN3@
 2 SOUR @SBCN14@
 1 FAMC @F974383@
-2 STAT challenged
 1 FAMS @F974382@
 1 NOTE Réintégrée dans la nationalité française le 4 septembre 1898 à la même date que la naturalisation de son mari. Le relevé du baptême à Vandeléville recoupe les prénoms et la date du décret. L’inventaire écrit Vaudeléville
-2 CONC .
+2 CONC . Le mariage n° 23 confirme sa naissance et ses parents. Elle signe Célina Camus. Sept recensements du couple à Bar-le-Duc de 1901 à 1936. En 1911, un neveu habite chez eux.
 1 SOUR @SBCN3@
 1 SOUR @SBCN5@
 1 SOUR @SBCN8@
@@ -85943,6 +85999,16 @@
 1 SOUR @SMNC21@
 1 SOUR @SMNC26@
 1 SOUR @SBCN13@
+1 SOUR @SBCM1@
+1 SOUR @SBCM2@
+1 SOUR @SBCM3@
+1 SOUR @SBCM4@
+1 SOUR @SBCM13@
+1 SOUR @SBCM5@
+1 SOUR @SBCM14@
+1 SOUR @SBCM15@
+1 SOUR @SBCM6@
+1 SOUR @SBCM7@
 0 @I974520@ INDI
 1 NAME Charles Mansuy /BARBIER/
 2 GIVN Charles Mansuy
@@ -85961,6 +86027,35 @@
 2 SOUR @SBCN4@
 2 SOUR @SBCN6@
 2 SOUR @SBCN9@
+1 CENS
+2 DATE 1901
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM3@
+1 CENS
+2 DATE 1906
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM4@
+1 CENS
+2 DATE 1911
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM13@
+1 CENS
+2 DATE 1921
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM5@
+1 CENS
+2 DATE 1926
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM14@
+2 SOUR @SBCM15@
+1 CENS
+2 DATE 1931
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM6@
+1 CENS
+2 DATE 1936
+2 PLAC Bar-le-Duc
+2 SOUR @SBCM7@
 1 RESI
 2 DATE 4 SEP 1898
 2 PLAC Bar-le-Duc
@@ -85968,6 +86063,7 @@
 1 BIRT
 2 DATE 26 FEB 1871
 2 PLAC Moncourt
+2 SOUR @SBCM1@
 2 SOUR @SBCN2@
 2 SOUR @SBCN4@
 2 SOUR @SMNC19@
@@ -85985,11 +86081,20 @@
 2 SOUR @SBCN7@
 2 SOUR @SBCN9@
 2 SOUR @SBCN13@
+2 SOUR @SBCM1@
+2 SOUR @SBCM2@
+2 SOUR @SBCM3@
+2 SOUR @SBCM4@
+2 SOUR @SBCM13@
+2 SOUR @SBCM5@
+2 SOUR @SBCM14@
+2 SOUR @SBCM15@
+2 SOUR @SBCM6@
+2 SOUR @SBCM7@
 1 FAMC @F974379@
-2 STAT challenged
 1 FAMS @F974382@
-1 NOTE Mécanicien, admis à domicile en 1896, naturalisé le jour où Marie Célina Camus est réintégrée en 1898. Les deux décrets le font naître à Moncourt le 26 février 1871. Le relevé du mariage suggère 1872. Vérifier les parent
-2 CONC s sur l’acte de Bar-le-Duc.
+1 NOTE Mécanicien, admis à domicile en 1896, naturalisé le jour où Marie Célina Camus est réintégrée en 1898. Les deux décrets le font naître à Moncourt le 26 février 1871. Le mariage n° 23 confirme cette date et le nom de ses pare
+2 CONC nts, Jean Joseph Barbier et Marie Joséphine Guépratte, tous deux domiciliés à Moncourt. À Bar-le-Duc on le retrouve chez Durenne de 1901 à 1911 puis chez Dyckhoff en 1921, 1926 et 1931.
 1 SOUR @SMNC19@
 1 SOUR @SMNC25@
 1 SOUR @SMNC21@
@@ -86003,6 +86108,16 @@
 1 SOUR @SBCN7@
 1 SOUR @SBCN9@
 1 SOUR @SBCN13@
+1 SOUR @SBCM1@
+1 SOUR @SBCM2@
+1 SOUR @SBCM3@
+1 SOUR @SBCM4@
+1 SOUR @SBCM13@
+1 SOUR @SBCM5@
+1 SOUR @SBCM14@
+1 SOUR @SBCM15@
+1 SOUR @SBCM6@
+1 SOUR @SBCM7@
 0 @I974521@ INDI
 1 NAME Edmond Joseph /BARBIER/
 2 GIVN Edmond Joseph
@@ -86137,13 +86252,18 @@
 2 DATE 10 JUL 1833
 2 PLAC Fécocourt, Meurthe-et-Moselle, France
 2 SOUR @SBCN17@
+1 DEAT
+2 DATE 21 DEC 1896
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCM1@
 1 FAMC @F974384@
 2 STAT challenged
 1 FAMS @F974383@
-1 NOTE Naissance donnée par le relevé de son mariage à Vandeléville le 7 janvier 1862.
+1 NOTE Naissance donnée par le relevé de son mariage à Vandeléville le 7 janvier 1862. Décès indiqué dans le mariage de sa fille Marie Célina, qui mentionne la production de son acte de décès.
 1 SOUR @SBCN17@
 1 SOUR @SBCN18@
 1 SOUR @SBCN14@
+1 SOUR @SBCM1@
 0 @I974539@ INDI
 1 NAME Marie Rose Félicienne /THOMAS/
 2 GIVN Marie Rose Félicienne
@@ -86161,11 +86281,15 @@
 1 FAMC @F974385@
 2 STAT challenged
 1 FAMS @F974383@
-1 NOTE Le relevé du mariage donne la même date et les mêmes parents que celui du baptême.
+1 NOTE Le relevé du mariage donne la même date et les mêmes parents que celui du baptême. Elle assiste au mariage de sa fille et signe Félicienne Thomas. En 1911, Félicienne veuve Camus, née en 1836 à Vandeléville, habite chez son gend
+2 CONC re présumé Lucien Bichet.
 1 SOUR @SBCN16@
 1 SOUR @SBCN18@
 1 SOUR @SBCN17@
 1 SOUR @SBCN14@
+1 SOUR @SBCM1@
+1 SOUR @SBCM10@
+1 SOUR @SBCM9@
 0 @I974540@ INDI
 1 NAME Marie Félicie /CAMUS/
 2 GIVN Marie Félicie
@@ -86179,10 +86303,20 @@
 2 DATE 8 JUN 1862
 2 PLAC Vandeléville, Meurthe-et-Moselle, France
 2 SOUR @SBCN14@
+2 SOUR @SBCM1@
+2 SOUR @SBCM8@
+2 SOUR @SBCM9@
+2 SOUR @SBCM10@
 1 FAMC @F974383@
 2 STAT challenged
-1 NOTE Baptisée le 9 juin selon le relevé.
+1 FAMS @F974397@
+1 NOTE Baptisée le 9 juin selon le relevé. Très probablement la Marie Camus que le recenseur de 1911 dit née en 1863 à Vandeléville et épouse de Lucien Bichet, témoin au mariage de Célina. Sa mère vit avec eux. Le mariage Bichet et Ca
+2 CONC mus permettrait de contrôler le prénom et la date.
 1 SOUR @SBCN14@
+1 SOUR @SBCM1@
+1 SOUR @SBCM8@
+1 SOUR @SBCM9@
+1 SOUR @SBCM10@
 0 @I974541@ INDI
 1 NAME Marie Adèle /CAMUS/
 2 GIVN Marie Adèle
@@ -86196,10 +86330,19 @@
 2 DATE 21 FEB 1864
 2 PLAC Vandeléville, Meurthe-et-Moselle, France
 2 SOUR @SBCN14@
+2 SOUR @SBCM1@
+2 SOUR @SBCM11@
+2 SOUR @SBCM12@
+2 SOUR @SBCM13@
 1 FAMC @F974383@
 2 STAT challenged
-1 NOTE Baptisée le jour même selon le relevé.
+1 FAMS @F974396@
+1 NOTE Baptisée le jour même selon le relevé. L’âge et les prénoms de la femme de Charles Joseph Legrand en 1901 concordent. En 1898 cet homme est désigné comme beau-frère de Célina. Vérifier les parents à leur mariage.
 1 SOUR @SBCN14@
+1 SOUR @SBCM1@
+1 SOUR @SBCM11@
+1 SOUR @SBCM12@
+1 SOUR @SBCM13@
 0 @I974542@ INDI
 1 NAME Auguste Eugène /CAMUS/
 2 GIVN Auguste Eugène
@@ -86702,6 +86845,95 @@
 1 NOTE Les entrées Parker et Whitcomb se répondent dans le même relevé du cimetière de Hatley.
 1 SOUR @SMLD49@
 1 SOUR @SMLD50@
+0 @I974569@ INDI
+1 NAME Charles Joseph /LEGRAND/
+2 GIVN Charles Joseph
+2 SURN LEGRAND
+1 SEX M
+1 BIRT
+2 DATE ABT 1866
+2 SOUR @SBCM1@
+2 SOUR @SBCM11@
+2 SOUR @SBCM12@
+1 OCCU Chauffeur chez Durenne
+2 SOUR @SBCM1@
+2 SOUR @SBCM11@
+2 SOUR @SBCM12@
+1 FAMS @F974396@
+1 NOTE Le témoin de 1898, 32 ans, est beau-frère de Célina. En 1901, même nom, même métier, 35 ans. Son épouse est inscrite Marie Adèle Camus.
+1 SOUR @SBCM1@
+1 SOUR @SBCM11@
+1 SOUR @SBCM12@
+0 @I974570@ INDI
+1 NAME Jean Baptiste Lucien /BICHET/
+2 GIVN Jean Baptiste Lucien
+2 SURN BICHET
+1 SEX M
+1 BIRT
+2 DATE ABT 1861
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCM1@
+2 SOUR @SBCM8@
+2 SOUR @SBCM9@
+2 SOUR @SBCM10@
+1 OCCU Manœuvre, fondeur chez Durenne en 1906
+2 SOUR @SBCM1@
+2 SOUR @SBCM8@
+2 SOUR @SBCM9@
+2 SOUR @SBCM10@
+1 FAMS @F974397@
+1 NOTE Beau-frère de Célina et témoin à son mariage, 37 ans. La liste de 1906 donne 1861 et celle de 1911 donne 1860. Marie Camus et Félicienne, sa belle-mère, sont toutes deux présentes en 1911.
+1 SOUR @SBCM1@
+1 SOUR @SBCM8@
+1 SOUR @SBCM9@
+1 SOUR @SBCM10@
+0 @I974571@ INDI
+1 NAME Marc Auguste /LEGRAND/
+2 GIVN Marc Auguste
+2 SURN LEGRAND
+1 SEX M
+1 BIRT
+2 DATE 11 FEB 1888
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCM16@
+2 SOUR @SBCM17@
+1 DEAT
+2 DATE 20 JUL 1915
+2 PLAC Châlons-sur-Marne
+2 SOUR @SBCM16@
+2 SOUR @SBCM17@
+1 OCCU Comptable
+2 SOUR @SBCM16@
+2 SOUR @SBCM17@
+2 SOUR @SBCM18@
+2 SOUR @SBCM13@
+2 SOUR @SBCM11@
+2 SOUR @SBCM12@
+2 SOUR @SBCM1@
+1 FAMC @F974396@
+1 NOTE Auguste en 1896, Marie Auguste en 1901, Marc Auguste chez son oncle et sa tante en 1911 et dans le registre militaire. Le recrutement le donne fils de Charles Joseph et de feue Marie Camus, prénom suivant abrégé. La fiche Mort pour l
+2 CONC a France porte Marcel et Vaudeville. Les deux matricules, les dates et la 6ᵉ section d’infirmiers concordent.
+1 SOUR @SBCM16@
+1 SOUR @SBCM17@
+1 SOUR @SBCM18@
+1 SOUR @SBCM13@
+1 SOUR @SBCM11@
+1 SOUR @SBCM12@
+1 SOUR @SBCM1@
+0 @I974572@ INDI
+1 NAME Émile Lucien /LEGRAND/
+2 GIVN Émile Lucien
+2 SURN LEGRAND
+1 SEX M
+1 BIRT
+2 DATE ABT 1891
+2 SOUR @SBCM11@
+2 SOUR @SBCM12@
+1 FAMC @F974396@
+2 STAT challenged
+1 NOTE Émile dans le ménage Legrand en 1896, Émile Lucien, dix ans, en 1901. L’acte de naissance reste à retrouver.
+1 SOUR @SBCM11@
+1 SOUR @SBCM12@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -87770,7 +88002,15 @@
 2 SOUR @SCPR15@
 2 SOUR @SPTD2@
 2 SOUR @SPTD3@
+1 EVEN
+2 TYPE Médaille militaire
+2 DATE 10 DEC 1936
+2 NOTE Date du décret. Le Journal officiel du 17 décembre donne les deux prénoms, dix-sept ans de services et une campagne.
+2 SOUR @SJCR16@
+2 SOUR @SJCR4@
+2 SOUR @SAPC24@
 1 NOTE Le tableau de concours de 1936 pour la Médaille militaire le nomme en toutes lettres. En janvier 1937, la brigade de Metz fête un gendarme Crouvoisier, très probablement Alphonse Edmond.
+1 SOUR @SJCR4@
 1 SOUR @SCPR15@
 1 SOUR @SCIN1984@
 1 SOUR @SAPC23@
@@ -99122,11 +99362,15 @@
 1 HUSB @I974520@
 1 WIFE @I974537@
 1 MARR
-2 DATE 1898
+2 DATE 21 FEB 1898
 2 PLAC Bar-le-Duc
+2 SOUR @SBCM1@
+2 SOUR @SBCM2@
 2 SOUR @SMNC21@
 2 SOUR @SMNC22@
 2 SOUR @SBCN13@
+1 SOUR @SBCM1@
+1 SOUR @SBCM2@
 1 SOUR @SMNC21@
 1 SOUR @SMNC22@
 1 SOUR @SBCN13@
@@ -99268,6 +99512,23 @@
 2 NOTE Date et lieu du mariage à retrouver.
 1 SOUR @SMLD49@
 1 SOUR @SMLD50@
+0 @F974396@ FAM
+1 HUSB @I974569@
+1 WIFE @I974541@
+1 NOTE Couple recensé à Bar-le-Duc. Identification de la sœur Camus à confirmer par le mariage.
+1 CHIL @I974571@
+1 CHIL @I974572@
+1 SOUR @SBCM1@
+1 SOUR @SBCM11@
+1 SOUR @SBCM12@
+0 @F974397@ FAM
+1 HUSB @I974570@
+1 WIFE @I974540@
+1 NOTE Couple recensé à Bar-le-Duc. Identification de la sœur Camus à confirmer par le mariage.
+1 SOUR @SBCM1@
+1 SOUR @SBCM8@
+1 SOUR @SBCM9@
+1 SOUR @SBCM10@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -133450,4 +133711,106 @@
 0 @SMLD55@ SOUR
 1 TITL Revere Journal • 8 décembre 2010, avis de décès de Robert J. Patenaude Sr., Delphine Bruhmuller citée parmi ses sœurs
 1 NOTE https://reverejournal.com/2010/12/08/obituaries-12-08-2010/
+0 @SJCR1@ SOUR
+1 TITL Journal officiel de la République française • 8 juillet 1934, p. 6895, col. 3 · 4ᵉ légion de garde républicaine mobile, Joseph Jean-Baptiste Crouvoisier · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/08-juillet-1934/47/fb8fa913-9f7a-4f26-a5a3-06d6dacd6547
+0 @SJCR2@ SOUR
+1 TITL Journal officiel de la République française • 8 juillet 1934, p. 6850 · Ministère de la Guerre, sommaire des décrets · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/08-juillet-1934/2/fb8fa913-9f7a-4f26-a5a3-06d6dacd6547
+0 @SJCR3@ SOUR
+1 TITL Journal officiel de la République française • 10 et 11 février 1936, p. 1782, col. 1 et 3 · Famille française, bronze, Marie Crouvoisier, veuve Mercy · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-fevrier-1936/38/022d7dda-5de8-4676-99a2-b1002686e9b6
+0 @SJCR4@ SOUR
+1 TITL Journal officiel de la République française • 17 décembre 1936, p. 12980, col. 2 · Gendarmerie d’Alsace-Lorraine, Alphonse Edmond Crouvoisier · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/17-decembre-1936/52/23114cd0-6fc1-4e9c-8776-f00d7a56eda0
+0 @SJCR5@ SOUR
+1 TITL Journal officiel de la République française • 11 octobre 1940, p. 5267, col. 3 · Pensions civiles, Jules Joseph Crouvoisier, douanes · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/11-octobre-1940/7/767fe2a7-da1d-4402-8014-fcaf8cca86f2
+0 @SJCR6@ SOUR
+1 TITL Journal officiel de la République française • 12 juillet 1947, p. 6595, col. 1 · 6ᵉ légion « ter », n° 8, Eugène Hubert Crouvoisier · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/12-juillet-1947/15/7a31041e-c044-484d-8478-5dfd81edebe6
+0 @SJCR7@ SOUR
+1 TITL Journal officiel de la République française • 12 juillet 1947, p. 6581 · Ministère de la Guerre, rubrique du tableau de concours pour la Médaille militaire · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/12-juillet-1947/1/7a31041e-c044-484d-8478-5dfd81edebe6
+0 @SJCR8@ SOUR
+1 TITL Journal officiel de la République française • 18 avril 1948, supplément, p. 62 F. F., col. 1 et 2 · Médaille d’argent, Élise Crouvoisier née Hubch, L’Hôpital · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/18-avril-1948/78/bd866ed2-2fb5-45a8-9a50-d89c6c45573d
+0 @SJCR9@ SOUR
+1 TITL Journal officiel de la République française • 17 et 18 janvier 1949, supplément, p. 82 F. F., col. 1 et 2 · Médaille de bronze, Anne Crouvoisier née Beringer, Haguenau · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/17-janvier-1949/68/d97e9f7c-76bb-4911-8df3-d844bb1a49d6
+0 @SJCR10@ SOUR
+1 TITL Le Messin • 16 juillet 1934, p. 3, col. 5 · Fête de la garde de Dieuze, coupe de polo et automobile sans conducteur · Limédia Kiosque
+1 NOTE https://kiosque.limedia.fr/ark:/79345/df1s7dfzj62mqfw2/p3
+0 @SJCR11@ SOUR
+1 TITL Le Messin • 14 juillet 1934, p. 4, col. 6 · Annonce du tournoi de polo des officiers à Dieuze · Limédia Kiosque
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dhvvp2s5m834h2hj/p4
+0 @SJCR12@ SOUR
+1 TITL Le Messin • 20 juillet 1932, p. 4, col. 5 · Vigilante Lorraine, concours de tir de Guéblange, liste provisoire · Limédia Kiosque
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d99srnj5qj8c7lhp/p4
+0 @SJCR13@ SOUR
+1 TITL Le Lorrain • 20 juillet 1932, p. 4, col. 6 · Tir à 200 mètres, résultats des deux premiers dimanches · Limédia Kiosque
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dj7psf00rjbhlnzb/p4
+0 @SBCM1@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, 2 E 29 (121), vue 182 · Mariage n° 23 du 21 février 1898, Barbier et Camus, signatures et témoins
+1 NOTE https://archives.meuse.fr/ark:/52669/kv7wdmcj0nb8/687843a1-fd8f-413d-8fb2-9255e5272731
+0 @SBCM2@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, 2 E 29 (121), vue 241 · Table annuelle des mariages, 1898, dernière ligne de gauche
+1 NOTE https://archives.meuse.fr/ark:/52669/kv7wdmcj0nb8/7b85791b-3a4d-43ec-afc7-74f2e9eeb391
+0 @SBCM3@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (23), 1901, vue 147, p. 208 · Ménage 2075, nos 6237 et 6238, Barbier et Camus
+1 NOTE https://archives.meuse.fr/ark:/52669/dvgtf1n35qwz/8933d787-0298-42f8-9b67-202d399824ca
+0 @SBCM4@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (24), 1906, vue 108, p. 212 · Ménage 2082, nos 6335 et 6336, Barbier et Camus
+1 NOTE https://archives.meuse.fr/ark:/52669/k4m86tsnr51f/1aa3596c-f964-44bd-9ccc-7e14fd0cb4a6
+0 @SBCM5@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (26), 1921, vue 107, p. 211 · Ménage 2289, nos 6302 et 6303, Barbier et Camus
+1 NOTE https://archives.meuse.fr/ark:/52669/vsjlp2b7z0nc/e8832ccc-37b7-43b3-8af9-1482b82970fd
+0 @SBCM6@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, 6 M 26, 1931, vue 154, p. 303 · Ménage 242, lignes 12 et 13, Barbier et Camus
+1 NOTE https://archives.meuse.fr/ark:/52669/8ntzj52w0mxr/def772bb-3c1b-4ed5-86f2-946501abd3e0
+0 @SBCM7@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, 6 M 26, 1936, vue 143, p. 284 · Ménage 238, nos 8435 et 8436, Barbier et Camus
+1 NOTE https://archives.meuse.fr/ark:/52669/2l15zhpq0j93/8de459cd-7c43-4dfb-8923-e4484f9544ca
+0 @SBCM8@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (23), 1901, vue 258, p. 430 · 106 rue de Saint-Mihiel, nos 12895 à 12897, Millot, Bichet et Camus
+1 NOTE https://archives.meuse.fr/ark:/52669/dvgtf1n35qwz/c2b4c87d-a88d-4576-91ca-acaac53700b9
+0 @SBCM9@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (24), 1906, vue 178, p. 352 · Ménage 3511, nos 10550 et 10551, Bichet et Camus
+1 NOTE https://archives.meuse.fr/ark:/52669/k4m86tsnr51f/a61ee4b6-975f-406a-8ada-5ad466882d82
+0 @SBCM10@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (25), 1911, vue 141, p. 278 · Ménage 2908, nos 8333 à 8335, Lucien, Marie et Félicienne
+1 NOTE https://archives.meuse.fr/ark:/52669/wzs98f0vjt76/7b2d0df9-9726-4b38-a50e-757a708d20d3
+0 @SBCM11@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (23), 1901, vue 85, p. 83 · Ménage 850, nos 2481 à 2484, Legrand et Camus
+1 NOTE https://archives.meuse.fr/ark:/52669/dvgtf1n35qwz/d9815132-e7b1-4385-9e32-c46051aaa825
+0 @SBCM12@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (22), 1896, vue 65 · Ménage 360, nos 1223 à 1226, Legrand et Camus
+1 NOTE https://archives.meuse.fr/ark:/52669/z9jhgq51dxs6/99b56f47-9241-4a27-8c95-63dea88add1d
+0 @SJCR14@ SOUR
+1 TITL Journal officiel de la République française • 8 juillet 1934, p. 6878, col. 3 · Médaille militaire, décret du 29 juin 1934, armée active · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/08-juillet-1934/30/fb8fa913-9f7a-4f26-a5a3-06d6dacd6547
+0 @SJCR15@ SOUR
+1 TITL Journal officiel de la République française • 12 juillet 1947, p. 6586, col. 1 · Tableau de concours pour la Médaille militaire, année 1947, armée active · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/12-juillet-1947/6/7a31041e-c044-484d-8478-5dfd81edebe6
+0 @SBCM13@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (25), 1911, vue 106, p. 207 · Ménage 2142, nos 6191 à 6193, le neveu Legrand
+1 NOTE https://archives.meuse.fr/ark:/52669/wzs98f0vjt76/e1f6c63e-a7a9-4cc8-90c6-0fcd7dd3533e
+0 @SBCM14@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, 6 M 25, 1926, vue 150, p. 296 · Ménage 3252, n° 8880, Charles Barbier en dernière ligne
+1 NOTE https://archives.meuse.fr/ark:/52669/9lhxzkm38r6d/9e9229d1-af10-4705-87e8-7636168e2f3a
+0 @SBCM15@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, 6 M 25, 1926, vue 151, p. 297 · Ménage 3252, n° 8881, Marie Célina Camus en première ligne
+1 NOTE https://archives.meuse.fr/ark:/52669/9lhxzkm38r6d/6bcc4da3-4813-46ec-80c3-9a1f53294ea9
+0 @SJCR16@ SOUR
+1 TITL Journal officiel de la République française • 17 décembre 1936, p. 12955, col. 1 · Médaille militaire, décret du 10 décembre 1936, armée active · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/17-decembre-1936/27/23114cd0-6fc1-4e9c-8776-f00d7a56eda0
+0 @SBCM16@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, 1 R 588, classe 1908, vue 188 · Marc Auguste Legrand, matricule 1633, corps 01502
+1 NOTE https://archives.meuse.fr/ark:/52669/qdscx391rn2l/c9e722bc-3840-404a-be66-01c3e5ba3f28
+0 @SBCM17@ SOUR
+1 TITL Mémoire des hommes • Morts pour la France, 1914–1918, notice 5244056 · Marcel Auguste Legrand, matricules 1633 et 01502
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239f3161cb45
+0 @SBCM18@ SOUR
+1 TITL Archives de la Meuse • 1 R 590, vue 12 · Table de la classe 1908 à Bar-le-Duc, Legrand Marc Auguste, registre 4
+1 NOTE https://archives.meuse.fr/ark:/52669/bvxm63f514kp/90d78361-589a-4fcd-b6be-e9699731496e
 0 TRLR

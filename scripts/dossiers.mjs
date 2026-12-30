@@ -197,6 +197,10 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes('id="heritage-august"')&&article.includes('data-section="196"')&&article.includes('data-section="197"'));
     assert(article.includes('id="heritage-freres"')&&article.includes('href="#heritage-freres"'));
     assert(dossiers.crouvoisier.sections[6][2].includes('HAG76'));
+    assert([S.JCR14,S.JCR1,S.JCR8,S.JCR9,S.BCM16,S.BCM17].every(src=>article.includes(e(src.url))));
+    assert.equal((palmaresMeres().match(/<i>/g)||[]).length,9+6+5);
+    assert.equal((septRecensements().match(/<i>/g)||[]).length,6*2+3);
+    assert(!article.includes('il manque encore l’acte de mariage de Bar-le-Duc'));
     assert(dossiers.liliane.sections[11][2].includes('HAG96'));
     assert(dossiers.hubsch.sections[1][2].includes('HAG73'));
     assert.equal(actesHaguenau().split('class="insee"').length-1,6);
