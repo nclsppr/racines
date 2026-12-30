@@ -194,7 +194,7 @@ assert(!disputed.has(94)&&!disputed.has(189)&&disputed.has(379));
 for(const [a,b] of [[967003,967004],[967017,967015],[967016,967018],[960045,960046],[967030,967029]]){
  assert.equal(kinship.get(a).get(b).role,'Union');
 }
-for(const [a,b] of [[967017,967018],[967015,967016],[967034,960060],[960046,967031],[967005,120],[967042,15]]){
+for(const [a,b] of [[967017,967018],[967015,967016],[967034,960060],[960046,967031],[967005,120]]){
  assert(kinship.get(a).get(b).possible);
 }
 for(const id of [968201,968224,968225])assert.equal(kinship.get(968202).get(id).role,'Union');
@@ -831,7 +831,7 @@ for(const i of [960042,960132,960133]){
  assert.equal(kinship.get(i).get(960040).role,'Parents');
  assert(!kinship.get(i).get(960040).possible);
  assert(!kinship.get(i).has(960041));
- assert(familyTrail.get(i).localDoubt);
+ assert(!familyTrail.get(i).localDoubt);
 }
 assert(relatives[960042].given.includes('Suzanne'));
 assert(kinship.get(900101).get(965079).role==='Union');
@@ -862,7 +862,14 @@ for(const i of [960089,960134]){
 }
 assert.notEqual(relatives[960133].given,P[7].given);
 assert(!disputed.has(960043) && !disputed.has(960044));
-for(const n of [960040,960041,960042,960043,960044,960049,960050,960051,960052,960053,960054,960055]){
+for(const [a,b] of [[967042,15],[960040,14],[967042,967053]]){
+ assert.equal(kinship.get(a).get(b).possible,false);
+}
+for(const n of [967042,967053,960040,960041,960042,960043,960044]){
+ assert(!familyTrail.get(n).localDoubt);
+}
+assert(kinship.get(965077).get(14).possible);
+for(const n of [960049,960050,960051,960052,960053,960054,960055]){
  assert(familyTrail.get(n).localDoubt);
 }
 assert(relativeMatches(['pister','conseiller']).some(([p])=>p.id===930022));

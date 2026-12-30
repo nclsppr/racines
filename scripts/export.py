@@ -1279,6 +1279,12 @@ relative_birth_refs[974013]=['YIL6','YIL13']
 relative_death_refs[974013]=['YIL13']
 relative_birth_refs[968031]=['ROS31','VLW19','ICR4','ICR5','ICR6']
 relative_death_refs[968031]=['ROS31']
+relative_birth_refs.update({
+    960040:['CJ9','HAG76','CIN1976'],960041:['CF34','HAG96','CIN1996'],967042:['HAG73','CH3','H8']
+})
+relative_death_refs.update({
+    960040:['HAG76','CIN1976'],960041:['HAG96','CIN1996'],967042:['HAG73'],967053:['HAG73']
+})
 relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
@@ -1386,12 +1392,20 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48','PLU3','PLU12','PLU14','PLU20'],
         960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
         968028:['ROS28'],968031:['ROS31'],968201:['GOU22'],968203:['GOU26'],
+        960040:['CPR1','CPR6','HAG76'],967042:['HAG73'],
         968217:['GOU33'],968225:['GOU38'],967030:['CH28','CH14','CH15'],
         969004:['BWJ1','RWG30'],969006:['RWG7'],969008:['GWB8']
     }.get(i,refs))
     if i in (965487,965470):
         event('RESI','23 APR 1940','Paris 19ᵉ',['LEA40'])
         text_line(2,'ADDR','148, avenue Jean-Jaurès')
+    if i==960040:
+        raw('1 EVEN')
+        text_line(2,'TYPE','Médaille militaire')
+        text_line(2,'NOTE','L’acte de décès indique la distinction sans date d’attribution.')
+        cite(['HAG76'],2)
+    if i==967042:
+        event('RESI','21 JAN 1973','Batzendorf (Bas-Rhin)',['HAG73'])
     if i==972010:
         raw('1 EVEN')
         text_line(2,'TYPE','Homologation au titre des Forces françaises de l’intérieur')
@@ -2327,6 +2341,10 @@ added_families+=3+len(vallee.families)+len(parentes.unions)
 for i,f,doubt,*_ in parentes.people:
     assert ('2 STAT challenged' in records[f'@I{i}@'])==doubt
     if f:assert f'1 CHIL @I{i}@' in records[f'@F{f}@']
+assert {'1 FAMC @F14@','2 SOUR @SHAG76@','2 TYPE Médaille militaire'} <= set(records['@I960040@'])
+assert {'1 FAMC @F15@','2 DATE 21 JAN 1973','2 SOUR @SHAG73@'} <= set(records['@I967042@'])
+assert {'1 HUSB @I967053@','1 WIFE @I967042@','1 SOUR @SHAG73@'} <= set(records['@F967521@'])
+assert '1 MARR' not in records['@F967521@']
 # Les trois unions d’Anne Hentz et le divorce sont des événements distincts.
 for fid,day in [(968301,'27 AUG 1783'),(968308,'3 MAR 1794'),(968309,'27 JAN 1797')]:
     assert {'1 WIFE @I968202@','2 DATE '+day} <= set(records[f'@F{fid}@'])

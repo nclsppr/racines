@@ -177,6 +177,13 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       assert(dossiers[book].sections[i],book+' · '+i);
     assert(dossiers.originesleydinger.sections[137][2].includes('MLD12'));
     assert(article.includes('id="heritage-august"')&&article.includes('data-section="196"')&&article.includes('data-section="197"'));
+    assert(article.includes('id="heritage-freres"')&&article.includes('href="#heritage-freres"'));
+    assert(dossiers.crouvoisier.sections[6][2].includes('HAG76'));
+    assert(dossiers.liliane.sections[11][2].includes('HAG96'));
+    assert(dossiers.hubsch.sections[1][2].includes('HAG73'));
+    assert.equal(actesHaguenau().split('class="insee"').length-1,6);
+    assert.equal(actesHaguenau().split('class="absent"').length-1,3);
+    assert(actesHaguenau().includes('class="mairie"><b>70</b>21 janv.'));
     const maldenBook=dossiers.originesleydinger.sections;
     assert(maldenBook[136][2].includes('MLD18')&&maldenBook[136][1].includes('Ledinger'));
     assert(maldenBook[198][1].includes('Elisab.')&&maldenBook[198][1].includes('pourraient'));

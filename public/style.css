@@ -523,6 +523,14 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .classe-barbe li:nth-child(even) i{color:var(--muted)}
 .classe-barbe b{width:1.4em;font:600 19px/1 var(--big);text-align:right}
 .classe-barbe small{display:block;color:var(--muted);margin:10px auto 0}
+.actes-haguenau ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:16px 0;padding:0;list-style:none}
+.actes-haguenau li{padding:9px 0;font:500 14px/1.35 Barlow,Arial,sans-serif;border:1px solid var(--line);border-radius:5px;text-align:center;background:var(--field)}
+.actes-haguenau li b{display:block;font:600 24px/1.2 var(--big)}
+.actes-haguenau .mairie{background:var(--accent);color:var(--on-accent)}
+.actes-haguenau .absent{background:none;color:var(--muted);border-style:dashed}
+.actes-haguenau>div{margin-top:10px;font:400 16px/1.4 Barlow,Arial,sans-serif;text-align:left}
+.actes-haguenau>div a{display:inline}
+@media(max-width:370px){.actes-haguenau ol{gap:3px}.actes-haguenau li{font-size:12px}}
 .mothers-list table{width:100%;margin:12px 0;border-collapse:collapse;font:400 15px/1.2 Barlow,sans-serif}
 .mothers-list th,.mothers-list td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:center}
 .mothers-list th:first-child{text-align:left;overflow-wrap:anywhere}
@@ -535,7 +543,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .mothers-list>div{color:var(--muted);font:400 14px/1.4 Barlow,sans-serif}
 .mothers-list>div a{display:inline}
 @media(max-width:420px){.mothers-list table{font-size:14px}.mothers-list th,.mothers-list td{padding-inline:2px}.mothers-list td:last-child{width:29%}}
-#heritage-soeurs,#heritage-lea,#heritage-august{margin-top:42px;padding-top:24px;border-top:1px solid var(--line)}
+#heritage-soeurs,#heritage-lea,#heritage-freres,#heritage-august{margin-top:42px;padding-top:24px;border-top:1px solid var(--line)}
 .ill-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;text-align:left;margin:16px 0 0}
 .ill-cols b{font:600 19px/1.2 var(--big)}
 .ill-cols a{margin:4px 0 10px;font-size:15px}

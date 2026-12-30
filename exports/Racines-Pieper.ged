@@ -1200,7 +1200,8 @@
 2 CONC a capture de Joseph reste inconnu. La famille se souvient de lui comme gendarme à cheval à Dieuze. Le 5 mars 1931, Joseph déclare la naissance de sa fille Marie-Thérèse Élisabeth. Après son nom, l’officier d’état civil écri
 2 CONC t « garde républicain, peloton 91 ». En mai 1930, la presse de Dieuze avait annoncé la remise d’un fanion à ce peloton à cheval. En novembre 1933, il déclare la naissance de François Laurent dans le même quartier Boussat. Le M
 2 CONC essin félicite le garde Crouvoisier quelques jours après. En juillet 1941, sous le nom de Josef Johann Baptist, il déclare la naissance de Roland Alfred. Le registre de Duss le dit gendarme. Le détail de ses affectations pendant la g
-2 CONC uerre reste inconnu. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y est dit garde.
+2 CONC uerre reste inconnu. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y est dit garde. Le décès d’Eugène Hubert à Haguenau en 1976 donne les mêmes p
+2 CONC arents que la naissance de Joseph à Juvelize. Son frère cadet, gendarme retraité, était médaillé militaire.
 1 SOUR @SDIE31@
 1 SOUR @SDIE33@
 1 SOUR @SDIE41@
@@ -1253,6 +1254,7 @@
 1 SOUR @SJFL5@
 1 SOUR @SJFL6@
 1 SOUR @SJFL7@
+1 SOUR @SHAG76@
 0 @I15@ INDI
 1 NAME Élise /HUBSCH/
 2 GIVN Élise
@@ -1277,7 +1279,7 @@
 2 CONC übel. La mention de son mariage porte une date incohérente. Celle de Joseph donne le 22 mai 1923. Le même jour est inscrit dans la table de Riedseltz à la lettre C, acte n° 6. Le registre de Duss de juillet 1941 donne la même dat
 2 CONC e et le même lieu pour le mariage des parents de Roland Alfred. Les naissances de Marie-Thérèse Élisabeth en 1931 et de François Laurent en 1933 à Dieuze la nomment également auprès de Joseph. L’index national de 1973 ne perme
 2 CONC t pas de confirmer le décès attribué à sa sœur présumée Anne Marie le 21 janvier à Haguenau. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y es
-2 CONC t dit garde.
+2 CONC t dit garde. À la naissance d’Élise, sa sœur Anne Marie a déjà seize ans. L’acte de décès de cette dernière à Haguenau nomme leurs deux parents.
 1 SOUR @SDIE31@
 1 SOUR @SDIE33@
 1 SOUR @SDIE41@
@@ -1309,6 +1311,7 @@
 1 SOUR @SRZH25@
 1 SOUR @SRZH73@
 1 SOUR @SCRE46@
+1 SOUR @SHAG73@
 0 @I16@ INDI
 1 NAME Guillaume /PIEPER/
 2 GIVN Guillaume
@@ -2200,7 +2203,8 @@
 1 FAMS @F15@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Lorenz Hübsch, cultivateur célibataire à Riedseltz, épouse Margaretha Stübel le 4 octobre 1879. Le registre confirme sa naissance le 5 juillet 1844 et nomme son père Michael, tisserand, et sa mère Maria Eva Kolb. Il déclare sa fi
-2 CONC lle Elisabeth le 26 août 1898. Les mariages de deux sœurs et deux frères présumés figurent dans les relevés de Riedseltz entre 1852 et 1872. Les actes devront confirmer leurs parents.
+2 CONC lle Elisabeth le 26 août 1898. Les mariages de deux sœurs et deux frères présumés figurent dans les relevés de Riedseltz entre 1852 et 1872. Les actes devront confirmer leurs parents. Son nom et celui de son épouse figurent égale
+2 CONC ment sur l’acte de décès de leur fille Anne Marie à Haguenau en 1973.
 1 SOUR @SCH1@
 1 SOUR @SCH25@
 1 SOUR @SCH26@
@@ -2220,6 +2224,7 @@
 1 SOUR @SRZT699@
 1 SOUR @SRZT758@
 1 SOUR @SRZT760@
+1 SOUR @SHAG73@
 0 @I31@ INDI
 1 NAME Marguerite /STÜBEL/
 2 GIVN Marguerite
@@ -2233,7 +2238,8 @@
 1 FAMS @F15@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Le 26 janvier 1859, à dix heures du matin, Marguerite naît à Riedseltz. Son père déclare sa naissance à midi et signe. Le registre des naissances corrige le 25 janvier de certains relevés. À son mariage en 1879, elle est inscrit
-2 CONC e sous le prénom Margaretha et déclarée sans profession.
+2 CONC e sous le prénom Margaretha et déclarée sans profession. Au décès de sa fille Anne Marie, le 21 janvier 1973, ses parents Laurent Hubsch et Marguerite Stubel sont tous deux dits décédés. La date et le lieu du décès de Marguerit
+2 CONC e restent à trouver.
 1 SOUR @SCH1@
 1 SOUR @SCH25@
 1 SOUR @SCH26@
@@ -2247,6 +2253,7 @@
 1 SOUR @SH1@
 1 SOUR @SH9@
 1 SOUR @SH10@
+1 SOUR @SHAG73@
 0 @I32@ INDI
 1 NAME Johann Joachim Friderich Baltazar /PIEPER/
 2 GIVN Johann Joachim Friderich Baltazar
@@ -32902,57 +32909,23 @@
 1 BIRT
 2 DATE 14 JUN 1905
 2 PLAC Juvelize
-2 SOUR @SCF61@
-2 SOUR @SCF60@
 2 SOUR @SCJ9@
-2 SOUR @SCF4@
-2 SOUR @SCF29@
-2 SOUR @SCF30@
-2 SOUR @SCF31@
-2 SOUR @SCF32@
-2 SOUR @SCPR1@
-2 SOUR @SCPR2@
-2 SOUR @SCPR3@
-2 SOUR @SCPR4@
-2 SOUR @SCPR5@
-2 SOUR @SCPR6@
-2 SOUR @SCPR7@
+2 SOUR @SHAG76@
+2 SOUR @SCIN1976@
 1 DEAT
 2 DATE 15 AUG 1976
 2 PLAC Haguenau, Bas-Rhin, France
-2 SOUR @SCF61@
-2 SOUR @SCF60@
-2 SOUR @SCJ9@
-2 SOUR @SCF4@
-2 SOUR @SCF29@
-2 SOUR @SCF30@
-2 SOUR @SCF31@
-2 SOUR @SCF32@
+2 SOUR @SHAG76@
+2 SOUR @SCIN1976@
+1 OCCU Sergent-chef au 146ᵉ régiment d’infanterie en 1931, gendarme à la retraite en 1976
 2 SOUR @SCPR1@
-2 SOUR @SCPR2@
-2 SOUR @SCPR3@
-2 SOUR @SCPR4@
-2 SOUR @SCPR5@
 2 SOUR @SCPR6@
-2 SOUR @SCPR7@
-1 OCCU Sergent-chef au 146ᵉ régiment d’infanterie en 1931
-2 SOUR @SCF61@
-2 SOUR @SCF60@
-2 SOUR @SCJ9@
-2 SOUR @SCF4@
-2 SOUR @SCF29@
-2 SOUR @SCF30@
-2 SOUR @SCF31@
-2 SOUR @SCF32@
-2 SOUR @SCPR1@
-2 SOUR @SCPR2@
-2 SOUR @SCPR3@
-2 SOUR @SCPR4@
-2 SOUR @SCPR5@
-2 SOUR @SCPR6@
-2 SOUR @SCPR7@
+2 SOUR @SHAG76@
+1 EVEN
+2 TYPE Médaille militaire
+2 NOTE L’acte de décès indique la distinction sans date d’attribution.
+2 SOUR @SHAG76@
 1 FAMC @F14@
-2 STAT challenged
 1 ASSO @I960089@
 2 RELA Même convoi possible
 2 SOUR @SCF29@
@@ -32963,8 +32936,14 @@
 2 SOUR @SCF29@
 1 FAMS @F960025@
 1 FAMS @F964038@
-1 NOTE Eugen Hubert à Juvelize, n° 7. Le prénom Hubert est placé en premier dans l’arbre. De 1931 à 1935, les annonces des naissances d’Odette, André et Liliane Marie Adrienne le situent au 2 bis, rue Gaudrée à Metz. Le prénom Hube
-2 CONC rt, le grade de sous-officier et l’âge concordent avec la liste du train n° 55. Son décès porte le n° 465.
+1 NOTE Eugen Hubert à Juvelize, n° 7. À Haguenau, son acte de décès n° 465 le dit fils de Jean-Baptiste Crouvoisier et de Félicie Robert, comme Joseph. Il le dit aussi « médaillé militaire » et « gendarme retraité ». La date de l
+2 CONC a décoration reste inconnue. De 1931 à 1935, les annonces des naissances d’Odette, André et Liliane Marie Adrienne le situent au 2 bis, rue Gaudrée à Metz. Le prénom Hubert, le grade de sous-officier et l’âge concordent avec l
+2 CONC a liste du train n° 55. Il meurt chez lui à vingt heures. Sa veuve, Anne Cécile Beringer, est encore domiciliée à cette adresse en 1996.
+1 SOUR @SHAG76@
+1 SOUR @SCJ1@
+1 SOUR @SCJ2@
+1 SOUR @SHAG96@
+1 SOUR @SCIN1976@
 1 SOUR @SCF61@
 1 SOUR @SCF60@
 1 SOUR @SCJ9@
@@ -32988,30 +32967,24 @@
 1 BIRT
 2 DATE 20 JAN 1906
 2 PLAC Riedseltz, Bas-Rhin, France
-2 SOUR @SCF60@
-2 SOUR @SCF61@
 2 SOUR @SCF34@
-2 SOUR @SCF35@
-2 SOUR @SCF32@
-2 SOUR @SCF29@
-2 SOUR @SCF33@
+2 SOUR @SHAG96@
+2 SOUR @SCIN1996@
 1 DEAT
 2 DATE 27 SEP 1996
 2 PLAC Haguenau, Bas-Rhin, France
-2 SOUR @SCF60@
-2 SOUR @SCF61@
-2 SOUR @SCF34@
-2 SOUR @SCF35@
-2 SOUR @SCF32@
-2 SOUR @SCF29@
-2 SOUR @SCF33@
+2 SOUR @SHAG96@
+2 SOUR @SCIN1996@
 1 FAMC @F960014@
 1 FAMS @F960025@
 1 NOTE Anna Cäcilia naît à vingt heures. Le lendemain, son père signe la déclaration n° 5. Le mariage n’est pas noté en marge. La table de Riedseltz lui donne le même numéro et la même date qu’à Eugène Hubert Crouvoisier. À Hag
-2 CONC uenau, son décès porte le n° 606.
+2 CONC uenau, le n° 606 la dit fille d’Aloyse Beringer et de Thérèse Jud, veuve d’Eugène Hubert Crouvoisier. Elle y meurt le 27 septembre 1996 à 8 h 15, à 90 ans. L’acte est dressé le lendemain.
+1 SOUR @SCF34@
+1 SOUR @SHAG96@
+1 SOUR @SHAG76@
+1 SOUR @SCIN1996@
 1 SOUR @SCF60@
 1 SOUR @SCF61@
-1 SOUR @SCF34@
 1 SOUR @SCF35@
 1 SOUR @SCF32@
 1 SOUR @SCF29@
@@ -60763,24 +60736,43 @@
 1 BIRT
 2 DATE 18 MAR 1882
 2 PLAC Riedseltz, Bas-Rhin, France
+2 SOUR @SHAG73@
 2 SOUR @SCH3@
 2 SOUR @SH8@
-2 SOUR @SRZH25@
-2 SOUR @SRZH73@
 1 DEAT
-2 DATE 1973
+2 DATE 21 JAN 1973
 2 PLAC Haguenau, Bas-Rhin, France
-2 SOUR @SCH3@
-2 SOUR @SH8@
-2 SOUR @SRZH25@
-2 SOUR @SRZH73@
+2 SOUR @SHAG73@
+1 OCCU Retraitée
+2 SOUR @SHAG73@
+1 RESI
+2 DATE 21 JAN 1973
+2 PLAC Batzendorf, Bas-Rhin, France
+2 SOUR @SHAG73@
 1 FAMC @F15@
-2 STAT challenged
-1 NOTE Les arbres proposent le 10 septembre 1912 pour le mariage avec Michel Burkhardt. Le décès du 21 janvier 1973 à Haguenau n’a pas été retrouvé dans le fichier national. L’année et le lieu viennent des arbres.
+1 FAMS @F967521@
+1 NOTE L’acte n° 70 la nomme Hubsch, fille de Laurent Hubsch et de Marguerite Stubel, veuve de Michel Burckhardt. Domiciliée à Batzendorf, elle meurt à Haguenau à 3 h 25, à 90 ans. Les généalogies proposent le 10 septembre 1912 pour l
+2 CONC e mariage. Il reste à en lire l’acte.
+1 SOUR @SHAG73@
+1 SOUR @SCH1@
+1 SOUR @SCH9@
 1 SOUR @SCH3@
 1 SOUR @SH8@
 1 SOUR @SRZH25@
 1 SOUR @SRZH73@
+0 @I967053@ INDI
+1 NAME Michel /BURCKHARDT/
+2 GIVN Michel
+2 SURN BURCKHARDT
+1 SEX M
+1 DEAT
+2 DATE BEF 21 JAN 1973
+2 SOUR @SHAG73@
+1 FAMS @F967521@
+1 NOTE Anne Marie est déjà veuve à son décès à Haguenau. Le registre écrit Burckhardt, avec ck et dt. La date et le lieu de son décès restent inconnus.
+1 SOUR @SHAG73@
+1 SOUR @SRZH25@
+1 SOUR @SH8@
 0 @I967043@ INDI
 1 NAME Marguerite /HÜBSCH/
 2 GIVN Marguerite
@@ -84767,8 +84759,12 @@
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF60@
 2 SOUR @SCF61@
+2 SOUR @SHAG76@
+2 SOUR @SHAG96@
 1 SOUR @SCF60@
 1 SOUR @SCF61@
+1 SOUR @SHAG76@
+1 SOUR @SHAG96@
 0 @F964039@ FAM
 1 HUSB @I965079@
 1 WIFE @I900101@
@@ -89517,6 +89513,10 @@
 1 CHIL @I967030@
 1 SOUR @SCH30@
 1 SOUR @SCH28@
+0 @F967521@ FAM
+1 HUSB @I967053@
+1 WIFE @I967042@
+1 SOUR @SHAG73@
 0 @F966101@ FAM
 1 HUSB @I966002@
 1 WIFE @I966001@
@@ -94079,6 +94079,7 @@
 1 SOUR @SRZT699@
 1 SOUR @SRZT758@
 1 SOUR @SRZT760@
+1 SOUR @SHAG73@
 1 SOUR @SCH11@
 1 SOUR @SCH12@
 1 SOUR @SH3@
@@ -111410,7 +111411,7 @@
 1 TITL Geneanet • Michel Hubsch et Maria Eva Kolb, arbre de scmwaltertran
 1 NOTE https://gw.geneanet.org/scmwaltertran?lang=en&n=hubsch&oc=1&p=michel
 0 @SRZH73@ SOUR
-1 TITL Insee • Décès de 1973, contrôle du 21 janvier à Haguenau (67180), sans correspondance pour Anne Marie Hübsch
+1 TITL Insee • Décès de 1973, Haguenau (67180), actes 73, 75, 76, 77, 78 et 79 aux lignes 256122, 256139, 254379, 259984, 255593 et 259612. Le n° 70 manque dans ce fichier.
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt
 0 @SRSRT544@ SOUR
 1 TITL G. Storb, J. Naumann et G. Naumann • Die Einwohner der Pfarrei St. Albanus Thalexweiler, 2002, vue 544, p. 1115, foyer 3121, le maître d’école Johann Peter Weiß, Maria Josephine Jager et leur fille Maria
@@ -125098,7 +125099,7 @@
 1 TITL Guéblange-lès-Dieuze • Identification de la conseillère de 1953 par un témoin du village, décembre 2026
 1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#le-scrutin
 0 @SCIN1996@ SOUR
-1 TITL Insee • Décès de 1996, ligne 154435, Appoline Deprez, naissance à Guéblange-lès-Dieuze et décès à Dieuze, n° 21
+1 TITL Insee • Décès de 1996, ligne 154435, Appoline Deprez, naissance à Guéblange-lès-Dieuze et décès à Dieuze, n° 21 · Ligne 488135, Anne Cécile Beringer, Riedseltz le 20 janvier 1906, Haguenau le 27 septembre 1996, acte n° 606
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185847/deces-1996.txt
 0 @SFFI52M@ SOUR
 1 TITL SHD • GR 19 P 52/7, ORA, maquis Max et Vivay, vue 2 sur 12, 16 lignes dont Geneviève Aubertin à la 3ᵉ et Louis à la 4ᵉ. À la 11ᵉ, services homologués d’Eugène Crouvoisier, né le 17 octobre 1911
@@ -125550,4 +125551,25 @@
 0 @SMLD29@ SOUR
 1 TITL Thomas W. Breu • Fiche de Wilhelm Brühmüller, DPF0451, 4 janvier 2005, naissance proposée en octobre 1853
 1 NOTE https://www.thower.de/pdfs/ahn/pers/04/0451.pdf#page=1
+0 @SHAG73@ SOUR
+1 TITL État civil de Haguenau • Décès de 1973, acte n° 70 dressé le 22 janvier, Anne Marie Hubsch, veuve de Michel Burckhardt
+0 @SHAG76@ SOUR
+1 TITL État civil de Haguenau • Décès de 1976, acte n° 465 dressé le 16 août, Eugène Hubert Crouvoisier, époux d’Anne Cécile Beringer
+0 @SHAG96@ SOUR
+1 TITL État civil de Haguenau • Décès de 1996, acte n° 606 dressé le 28 septembre, Anne Cécile Beringer, veuve d’Eugène Hubert Crouvoisier
+0 @SCIN1976@ SOUR
+1 TITL Insee • Décès de 1976, ligne 210687, Eugène Hubert Crouvoisier, Juvelize le 14 juin 1905, Haguenau le 15 août 1976, acte n° 465
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183230/deces-1976.txt
+0 @SGRM15@ SOUR
+1 TITL Bulletin officiel des armées • Liste du 16 septembre 1954 modifiée, BOEM/G 328-2, VII, GRM, peloton n° 91, séjour en zone de combat, vue 36
+1 NOTE https://www.fichier-pdf.fr/2013/11/29/unites-toutes-armes-du-2-sept-1939-au-9-mai-1940/unites-toutes-armes-du-2-sept-1939-au-9-mai-1940.pdf#page=36
+0 @SGRM16@ SOUR
+1 TITL Bulletin officiel des armées • BOEM/G 328-2, VII, 7ᵉ et 12ᵉ compagnies de la 4ᵉ légion de garde républicaine mobile, vue 38
+1 NOTE https://www.fichier-pdf.fr/2013/11/29/unites-toutes-armes-du-2-sept-1939-au-9-mai-1940/unites-toutes-armes-du-2-sept-1939-au-9-mai-1940.pdf#page=38
+0 @SGRM17@ SOUR
+1 TITL Bulletin officiel des armées • BOEM/G 328-2, gendarmerie, table 5, p. 229, 12ᵉ compagnie de Sarreguemines puis 7ᵉ de la 20ᵉ légion, vue 6
+1 NOTE https://www.fichier-pdf.fr/2013/11/29/unites-gendarmerie-10-mai-au-25-juin-40/unites-gendarmerie-10-mai-au-25-juin-40.pdf#page=6
+0 @SRZH74@ SOUR
+1 TITL Insee • Fichiers des personnes décédées depuis 1970, avertissement sur les omissions et erreurs possibles
+1 NOTE https://www.insee.fr/fr/information/4190491
 0 TRLR
