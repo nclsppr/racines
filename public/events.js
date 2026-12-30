@@ -11,7 +11,7 @@ function go(n){
  document.body.classList.toggle('reading-heritage',reading);
  if(!reading)$('#sky').style.setProperty('--art','url("'+(n||!$('#sky').matches('.descent')?banners[n]:lite.mine)+'")');
  $('#title').textContent=titles[n];document.title=pageTitle();
- $('#sub').innerHTML=[`<span>L’arbre de</span>${kinOrder.map(i=>`<button data-family="${i}">${family[i][0]}</button>`).join('')}`,familyTab===2?thousands(kinList.length)+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, Elisabeth, Emilie, Magali et leurs familles',Object.keys(towns).length+' lieux dans l’histoire familiale','L’ascendance et les proches, des dates les plus récentes aux plus anciennes','Récits, métiers et photographies',thousands(Object.keys(S).length)+' références et '+requests.length+' modèles de demandes'][n]||'';
+ $('#sub').innerHTML=[`<span>L’arbre de</span>${kinOrder.map(i=>`<button data-family="${i}">${family[i][0]}</button>`).join('')}`,familyTab===2?thousands(kinList.length)+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, Elisabeth, Emilie, Magali et leurs familles',Object.keys(towns).length+' lieux dans l’histoire familiale','L’ascendance et les proches, des dates les plus récentes aux plus anciennes','Récits, métiers et photographies',thousands(Object.keys(S).length)+' références et '+openRequests.length+' modèles de demandes'][n]||'';
  // The publication may have written this story in the page already: it stays, and so does the reader's place.
  const written=$('#page').dataset.written===pageKey();
  delete $('#page').dataset.written;
@@ -110,11 +110,13 @@ document.addEventListener('click',ev=>{
  let d=b.dataset;
  if('home'in d)return home();
  if(b.closest('.heritage')&&(heritageAction(b)||rescueAction(b)))return;
+ if('toc' in d)return unfold(b.getAttribute('aria-expanded')!=='true');
  if('index' in d){
    markPassage(b.closest('section').id.slice(8));
    const here=A.querySelector('.lineages [aria-current]');
+   unfold(true);
    A.scrollTop=0;
-   if(here&&small())here.scrollIntoView({block:'center'});
+   if(here&&stacked())here.scrollIntoView({block:'center'});
    (here||A.querySelector('.lineages summary')).focus({preventScroll:true});
    return;
  }

@@ -5262,12 +5262,18 @@ function storyBanner(key){
   const cover=covers[key]||'lorraine',print=!/^(metier|mine|lorraine|gravure|reumaux)/.test(cover);
   return `<figure class="banner${print?' print':''}">${print?img(cover,'','class="haze" aria-hidden="true"'):''}${img(cover,'')}<figcaption>${coverCredit(cover)}</figcaption></figure>`;
 }
+// Its opening sentence, then the column beside it, then the passages. On a phone the column folds under one button,
+// so that the story begins on the first screen.
+const storyReader=(key,passages)=>`${storyBanner(key)}
+   <div class="reader"><p class="lead">${e(dossiers[key].subtitle)}</p><div class="aside">${storyAside(key)}</div><article>
+${passages}</article></div>`;
 // The column beside a story: what remains to be proved, the branches it follows, its passages.
 function storyAside(key){
   const d=dossiers[key];
   return `
     ${d.research?`<p class="alert mt">${e(d.warning||'Parentés à vérifier. Les rapprochements proposés restent distincts des liens établis.')}</p>`:''}
     ${!d.research&&d.ids.some(id=>P[id].hyp)?'<p class="alert mt">Les actes documentent ces familles. Leur rattachement à Liliane Crouvoisier reste à confirmer.</p>':''}
+    <button class="toc" data-toc aria-expanded="false" aria-controls="sommaire">Sommaire <span>${d.sections.length} passages</span>${ic('down')}</button><div id="sommaire">
     ${['originesbreyer','breyer'].includes(key)?dossierLink('sarre','Les parents de Guillaume et la famille Trunzler'):''}
     ${key==='originesbreyer'?dossierLink('pfeiffer','Les familles d’Anne Catherine, Jacques et Georges'):''}
     ${key==='pfeiffer'?dossierLink('originesbreyer','Le mariage de Nicolas et Marguerite en 1871',41):''}
@@ -5286,10 +5292,11 @@ function storyAside(key){
     ${key==='originesbreyer'?dossierLink('bonhomme','Continuer jusqu’aux verriers vers 1590'):''}
     ${key==='bonhomme'?'<button class="btn mt" data-branch="183">Voir l’arbre des Bonhomme</button>':''}
     ${lineageGuide(d)}
-    <details class="contents mt" ${small()?'':'open'}><summary>Dans ce dossier · ${d.sections.length} passages</summary>
-      ${d.sections.map(([t],i)=>`<button data-jump="${i}">${e(t)} ${ic('down')}</button>`).join('')}</details>
+    <details class="contents mt" ${stacked()&&d.paths?'':'open'}><summary>Dans ce dossier · ${d.sections.length} passages</summary>
+      ${d.sections.map(([t],i)=>`<button data-jump="${i}">${e(t)} ${ic('down')}</button>`).join('')}</details></div>
     `;
 }
+function unfold(open){A.querySelector('.toc')?.setAttribute('aria-expanded',open)}
 // A story can hold four hundred passages. The first ones open at once, the others follow while the reader begins.
 let moreOfStory=()=>{};
 const whenIdle=globalThis.requestIdleCallback||(f=>setTimeout(f,30));
@@ -6429,9 +6436,7 @@ function dossier(key,section) {
     breyer:['originesbreyer','yvette','atelier'],walter:['originesleydinger','chantal','civray'],
     riedseltz:['liliane','juvelize','hubsch'],liliane:['riedseltz','crouvoisier','juvelize'],beauraing:['originesleydinger','fratries'],civray:['originesbreyer','originesleydinger'],yvette:['originesbreyer','famille','atelier'],atelier:['famille','memoire','pieper'],famille:['yvette','atelier','chantal'],memoire:['atelier','pieper','yvette'],chantal:['walter','liliane','famille'],pieper:['sarrelouis','peintre','muller','memoire']};
   const related=neighbours[key]||Object.keys(dossiers).filter(k=>k!==key&&dossiers[k].ids.some(i=>d.ids.includes(i))).slice(0,3);
-  modal(e(d.title),`${storyBanner(key)}
-   <div class="reader"><div class="aside">${storyAside(key)}</div><article>
-    <p class="lead">${e(d.subtitle)}</p>
+  modal(e(d.title),storyReader(key,`
     ${d.sections.slice(0,written).map(passage).join('')}<span id="story-end" hidden></span>
     ${key==='chantal'||key==='walter'?'<button class="btn mt" data-act="story">Le sauvetage de Lucien</button>':''}
     ${related.length?'<h3>Dans la même famille</h3>'+related.map(k=>dossierLink(k)).join(''):''}
@@ -6439,7 +6444,7 @@ function dossier(key,section) {
     ${d.letters.some(i=>!received.has(i))?'<h3>Retrouver les actes</h3>':''}
     ${d.letters.filter(i=>!received.has(i)).map(i=>`<button class="member" data-letter="${i}">${ic('file')}${e(requests.find(r=>r[0]===i)[2])}${ic('next')}</button>`).join('')}
     <div class="line mt"><button class="pill" data-act="dossiers">Tous les dossiers</button>
-    ${shareLink(key,'Partager ce récit')}</div></article></div>`,'story',shareLink(key,'Partager','pill'));
+    ${shareLink(key,'Partager ce récit')}</div>`),'story',shareLink(key,'Partager','pill'));
   A.dataset.dossier=key;
   document.title=d.title+' · Racines';
   address(section===undefined?key:addressOf(key,section)||key,true);
@@ -6466,11 +6471,11 @@ function markPassage(i){
  links.forEach(b=>b.setAttribute('aria-current','true'));
  const link=links.find(b=>b.closest('.lineages'))||links[0],chapter=link?.closest('.lineages details');
  if(chapter)[...aside.querySelectorAll('.lineages details')].forEach(d=>d.open=d===chapter);
- if(link&&!small())aside.scrollTop+=link.getBoundingClientRect().top-aside.getBoundingClientRect().top-aside.clientHeight/3;
+ if(link&&!stacked())aside.scrollTop+=link.getBoundingClientRect().top-aside.getBoundingClientRect().top-aside.clientHeight/3;
 }
 function followPassages(){
  passageWatch?.disconnect();
- if(small())return;
+ if(stacked())return;
  let here;
  passageWatch=new IntersectionObserver(()=>{
   const line=A.getBoundingClientRect().top+A.clientHeight/3;
@@ -6484,7 +6489,7 @@ function jumpToPassage(i){
  if(!$('#passage-'+i))moreOfStory(true);
  const el=$('#passage-'+i);
  if(!el)return;
- if(small())A.querySelector('.contents').open=false;
+ unfold(false);
  markPassage(i);
  const top=A.querySelector('.mhead').offsetHeight;
  A.scrollTop+=el.getBoundingClientRect().top-A.getBoundingClientRect().top-top;

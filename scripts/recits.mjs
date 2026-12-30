@@ -12,8 +12,8 @@ import assert from 'node:assert/strict';
 const site='https://racines.pieper.fr/';
 const source=new URL('../public/',import.meta.url), read=(f,from=source)=>readFileSync(new URL(f,from),'utf8');
 const code=['data.js','images.js','icons.js','main.js','pages.js','branches.js','archive.js','questions.js','proches.js','familles.js','heritage.js','rescue.js'];
-const {P,relatives,dossiers,passagesDirects,kinSections,covers,images,banners,lite,e,fold,nameOf,yr,storyBanner,rescuePage,heritagePage,rescueTitle,heritageTitle,familyPage,pageNames,ic,sheet,shareLink,storyAside,menuButtons}=
- runInNewContext(code.map(f=>read(f)).join('\n')+'\n;familyTab=1;({P,relatives,dossiers,passagesDirects,kinSections,covers,images,banners,lite,e,fold,nameOf,yr,storyBanner,rescuePage,heritagePage,rescueTitle,heritageTitle,familyPage,pageNames,ic,sheet,shareLink,storyAside,menuButtons})',
+const {P,relatives,dossiers,passagesDirects,kinSections,covers,images,banners,lite,e,fold,nameOf,yr,storyReader,rescuePage,heritagePage,rescueTitle,heritageTitle,familyPage,pageNames,ic,sheet,shareLink,menuButtons}=
+ runInNewContext(code.map(f=>read(f)).join('\n')+'\n;familyTab=1;({P,relatives,dossiers,passagesDirects,kinSections,covers,images,banners,lite,e,fold,nameOf,yr,storyReader,rescuePage,heritagePage,rescueTitle,heritageTitle,familyPage,pageNames,ic,sheet,shareLink,menuButtons})',
   {innerWidth:1000,document:{documentElement:{dataset:{recits:''}},querySelector:()=>({}),querySelectorAll:()=>[]},console,location:{hash:'',pathname:'/',origin:site}});
 
 // Les récits qui parlent de proches encore en vie se partagent, mais les moteurs de recherche ne les proposent pas.
@@ -102,14 +102,10 @@ export function page(r){
   return swap(html,'<section id="page" hidden></section>',`<section id="page" data-written="${r.key}">${r.page}</section>`);
  }
  // La fenêtre du récit, telle que le site l'ouvrira. Le lecteur peut commencer, et retrouver sa page si le téléphone recharge l'onglet.
- return swap(html,'<dialog id="modal"><div id="dialogwrap"></div></dialog>',`<dialog id="modal" class="story written" open><div id="dialogwrap">${sheet(e(r.title),`${storyBanner(r.key)}
-   <div class="reader"><div class="aside">${storyAside(r.key)}</div><article>
-    <p class="lead">${e(r.about)}</p>
-${passages(r.dossier,r.key)}
-</article></div>`,shareLink(r.key,'Partager','pill'))}</div></dialog>
+ return swap(html,'<dialog id="modal"><div id="dialogwrap"></div></dialog>',`<dialog id="modal" class="story written" open><div id="dialogwrap">${sheet(e(r.title),`${storyReader(r.key,passages(r.dossier,r.key))}`,shareLink(r.key,'Partager','pill'))}</div></dialog>
 <script>(()=>{
  const A=document.getElementById('modal'),p=history.state?.place,s=p?.id&&document.getElementById(p.id);
- if(innerWidth<=800)A.querySelector('.contents').open=false;
+ if(innerWidth<=980&&A.querySelector('.lineages'))A.querySelector('.contents').open=false;
  if(p)A.scrollTop=s?s.getBoundingClientRect().top-A.getBoundingClientRect().top-A.querySelector('.mhead').offsetHeight-1-p.offset:p.top||0;
 })()</script>`);
 }

@@ -135,6 +135,8 @@ function rescueStart(){
  if(!clock)return;
  // The single file to keep on a computer has no room for the voice.
  if(location.protocol==='file:')$('[data-listen]')?.remove();
+ // The mouse is on its way to the button: the sound can already set off.
+ else $('[data-listen]')?.addEventListener('pointerenter',ev=>{if(ev.pointerType==='mouse')loadVoice().catch(()=>{})},{once:true});
  const [time,day,since]=clock.children,rows=$$('.r-stop');
  let previous;
  const read=()=>{
