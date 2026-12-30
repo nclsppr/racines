@@ -3023,11 +3023,11 @@
 1 FAMC @F50@
 1 FAMS @F25@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Le 5 juin 1858 à neuf heures, la sage-femme de Schwarzenholz déclare à Saarwellingen sa naissance survenue le 3 juin. Elle y a assisté. L’acte n° 52 donne 26 ans à sa mère Elisabeth Mohr. Aucun père n’est nommé. Jacob est mi
-2 CONC neur à Schwarzenholz à son mariage du 18 janvier 1882 avec Anna Weiß, puis à Pflugscheid au mariage de sa fille en 1904. Le renvoi en marge de la naissance confirme le 14 octobre 1937 et indique le décès n° 64/1937, vraisemblablem
-2 CONC ent à l’état civil de Riegelsberg. Le lieu de décès, Pflugscheid, vient du foyer 1405 de Gauer. Le tribunal de Sarrebruck désigne Jakob Mohr, mineur, et Anna née Weiß comme propriétaires du 2 Kurzstraße à Pflugscheidt en 1910
-2 CONC . L’annuaire de 1927 donne cette même adresse pour Jakob. Un article paru en 1932 annonce les noces d’or du mineur retraité Jakob Mohr et raconte l’expulsion de sa famille de Lorraine en 1919. Le rapprochement est probable, car l
-2 CONC e lieu, le métier et l’année du mariage concordent. La femme et les enfants ne sont pas nommés dans l’article.
+1 NOTE Le 5 juin 1858 à neuf heures, la sage-femme de Schwarzenholz déclare à Saarwellingen sa naissance survenue le 3 juin. Elle y a assisté. La signature pourrait être celle d’Anna Maria Gärtner, sage-femme du village d’après Rolan
+2 CONC d Schober. L’acte n° 52 donne 26 ans à sa mère Elisabeth Mohr. Aucun père n’est nommé. Jacob est mineur à Schwarzenholz à son mariage du 18 janvier 1882 avec Anna Weiß, puis à Pflugscheid au mariage de sa fille en 1904. Le r
+2 CONC envoi en marge de la naissance confirme le 14 octobre 1937 et indique le décès n° 64/1937, vraisemblablement à l’état civil de Riegelsberg. Le lieu de décès, Pflugscheid, vient du foyer 1405 de Gauer. Le tribunal de Sarrebruck d
+2 CONC ésigne Jakob Mohr, mineur, et Anna née Weiß comme propriétaires du 2 Kurzstraße à Pflugscheidt en 1910. L’annuaire de 1927 donne cette même adresse pour Jakob. Un article paru en 1932 annonce les noces d’or du mineur retrait
+2 CONC é Jakob Mohr et raconte l’expulsion de sa famille de Lorraine en 1919. Le rapprochement est probable, car le lieu, le métier et l’année du mariage concordent. La femme et les enfants ne sont pas nommés dans l’article.
 1 SOUR @SSM1858@
 1 SOUR @SSM18821@
 1 SOUR @SSM18822@
@@ -3065,6 +3065,7 @@
 1 SOUR @SAMW93@
 1 SOUR @SRIE2@
 1 SOUR @SSWMAI@
+1 SOUR @SSWG28327@
 0 @I51@ INDI
 1 NAME Anna /WEIS/
 2 GIVN Anna
@@ -40381,7 +40382,8 @@
 2 SOUR @SSF3733@
 2 SOUR @SSF3767@
 1 FAMC @F964083@
-1 NOTE Il épouse Anna Renckes en 1801, puis Elisabeth Koehler en 1814 selon Grathwohl.
+1 FAMS @F974346@
+1 NOTE Il épouse Anna Renckes en 1801, puis Elisabeth Koehler en 1814 selon Grathwohl. Deux filles du premier lit portent le prénom Elisabeth. La seconde pourrait être la mère d’Anna Maria Gärtner.
 1 SOUR @SSF3833@
 1 SOUR @SSF3733@
 1 SOUR @SSF3767@
@@ -66281,13 +66283,15 @@
 2 PLAC Berghaupten, Bade, Allemagne
 2 SOUR @SBAW4@
 2 SOUR @SBAW17@
-2 SOUR @SBAW15@
 1 FAMC @F969316@
 2 STAT challenged
-1 NOTE Comme le père de Joseph, il porte le prénom Andreas. Son acte complet reste à lire.
+1 NOTE Un policier d’Ohlsbach du même nom meurt à Offenburg en 1934. Les journaux ne donnent ni son âge ni ses parents. Vérifier séparément la naissance à Berghaupten et le décès à Offenburg avant de les identifier.
 1 SOUR @SBAW4@
 1 SOUR @SBAW17@
 1 SOUR @SBAW15@
+1 SOUR @SOWPOL@
+1 SOUR @SOWA2@
+1 SOUR @SOWA3@
 0 @I969359@ INDI
 1 NAME Anna /WÜSSLER/
 2 GIVN Anna
@@ -83393,6 +83397,534 @@
 1 SOUR @SJTR54@
 1 SOUR @SJTR57@
 1 SOUR @SJTR58@
+0 @I974424@ INDI
+1 NAME Anna /RENCKES/
+2 GIVN Anna
+2 SURN RENCKES
+1 SEX F
+1 BIRT
+2 DATE 1774
+2 SOUR @SSF3833@
+1 DEAT
+2 DATE 1814
+2 SOUR @SSF3833@
+1 FAMS @F974346@
+1 NOTE Renkes chez Schober. Deux filles du couple portent successivement le prénom Elisabeth.
+1 SOUR @SSF3833@
+1 SOUR @SMANGJA@
+1 SOUR @SSWG27991@
+0 @I974425@ INDI
+1 NAME Elisabeth /MANG/
+2 GIVN Elisabeth
+2 SURN MANG
+1 SEX F
+1 BIRT
+2 DATE 14 FEB 1806
+2 PLAC Schaffhausen, Sarre, Allemagne
+2 SOUR @SSWG27991@
+1 DEAT
+2 DATE 12 MAY 1894
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG27991@
+1 OCCU Domestique
+2 SOUR @SSWG27991@
+1 FAMC @F974346@
+2 STAT challenged
+1 FAMS @F974347@
+1 NOTE Une première Elisabeth est morte en 1805. Le répertoire de Bous donne à celle qui épouse Josef Gärtner l’année 1806 et le lieu de Schaffhausen. Le mariage de 1827 reste à lire pour confirmer les parents.
+1 SOUR @SSWG27991@
+1 SOUR @SSFB283@
+1 SOUR @SRSRB124@
+1 SOUR @SSF3833@
+1 SOUR @SMANGJA@
+0 @I974426@ INDI
+1 NAME Josef /GÄRTNER/
+2 GIVN Josef
+2 SURN GÄRTNER
+1 SEX M
+1 BIRT
+2 DATE 15 MAR 1800
+2 PLAC Gerlfangen, Sarre, Allemagne
+2 SOUR @SSWG27990@
+1 DEAT
+2 DATE 17 FEB 1882
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG27990@
+1 OCCU Cultivateur
+2 SOUR @SSWG27990@
+1 FAMS @F974347@
+1 NOTE Joseph chez Jacobs, avec une naissance en 1801. Schober et le répertoire de Bous indiquent 1800.
+1 SOUR @SSWG27990@
+1 SOUR @SRSRB124@
+1 SOUR @SSFB283@
+1 SOUR @SMANGJA@
+0 @I974427@ INDI
+1 NAME Anna Maria /GÄRTNER/
+2 GIVN Anna Maria
+2 SURN GÄRTNER
+1 SEX F
+1 BIRT
+2 DATE 2 JUL 1830
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SSWG28327@
+1 DEAT
+2 DATE 29 JAN 1901
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28327@
+1 OCCU Sage-femme
+2 SOUR @SSWG28327@
+1 FAMC @F974347@
+2 STAT challenged
+1 FAMS @F974348@
+1 NOTE Probablement la sage-femme de Schwarzenholz qui déclare Jacob Mohr à Saarwellingen le 5 juin 1858. Le nom au bas de l’acte semble se lire Gärtner. Il faudrait une autre signature ou une nomination pour le vérifier. Schober rapport
+2 CONC e les surnoms Hebams et Hewams pour sa descendance.
+1 SOUR @SSWG28327@
+1 SOUR @SSM1858@
+1 SOUR @SSWG27991@
+1 SOUR @SSWG28326@
+0 @I974428@ INDI
+1 NAME Konrad /PETER/
+2 GIVN Konrad
+2 SURN PETER
+1 SEX M
+1 BIRT
+2 DATE 18 JUL 1827
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28326@
+1 DEAT
+2 DATE 11 AUG 1894
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28326@
+1 OCCU Mineur
+2 SOUR @SSWG28326@
+1 FAMC @F974354@
+2 STAT challenged
+1 FAMS @F974348@
+1 NOTE Une seconde date suit le mariage du 17 juillet 1856. Le relevé indique le 26 juillet à Schwarzenholz.
+1 SOUR @SSWG28326@
+1 SOUR @SSWG28327@
+1 SOUR @SSWG28720@
+0 @I974429@ INDI
+1 NAME Elisabeth /PETER/
+2 GIVN Elisabeth
+2 SURN PETER
+1 SEX F
+1 BIRT
+2 DATE 2 NOV 1857
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29638@
+1 DEAT
+2 DATE 25 MAY 1906
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29638@
+1 FAMC @F974348@
+2 STAT challenged
+1 FAMS @F974349@
+1 NOTE Elle aurait eu sept mois et un jour à la naissance de Jacob Mohr. Son mariage avec Johann Wolf est suivi d’une cérémonie à Schwarzenholz le 1er février 1877 selon Schober.
+1 SOUR @SSWG29638@
+1 SOUR @SSWG28327@
+1 SOUR @SSWG29637@
+0 @I974430@ INDI
+1 NAME Johann /WOLF/
+2 GIVN Johann
+2 SURN WOLF
+1 SEX M
+1 BIRT
+2 DATE 27 JUL 1851
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29637@
+1 DEAT
+2 DATE 19 MAR 1918
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29637@
+1 OCCU Mineur et journalier
+2 SOUR @SSWG29637@
+1 FAMC @F974355@
+2 STAT challenged
+1 FAMS @F974349@
+1 NOTE Frère probable de Johann Peter, l’époux de Margaretha Löw.
+1 SOUR @SSWG29637@
+1 SOUR @SSWG29617@
+1 SOUR @SSWG29638@
+0 @I974431@ INDI
+1 NAME Maria /PETER/
+2 GIVN Maria
+2 SURN PETER
+1 SEX F
+1 BIRT
+2 DATE 28 NOV 1861
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28135@
+1 DEAT
+2 DATE 7 DEC 1933
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28135@
+1 FAMC @F974348@
+2 STAT challenged
+1 FAMS @F974350@
+1 NOTE Le relevé la donne pour seconde fille du mineur Konrad Peter et de la sage-femme Anna Maria Gärtner.
+1 SOUR @SSWG28135@
+1 SOUR @SSWG28327@
+1 SOUR @SSWG28134@
+0 @I974432@ INDI
+1 NAME Theodor /NEU/
+2 GIVN Theodor
+2 SURN NEU
+1 SEX M
+1 BIRT
+2 DATE 26 JUN 1855
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28134@
+1 DEAT
+2 DATE 7 JUN 1928
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28134@
+1 OCCU Mineur
+2 SOUR @SSWG28134@
+1 FAMS @F974350@
+1 NOTE Il aurait 41 ans en septembre 1896. Le pompier Theodor Neu de la ligne 29 est né en 1875, vingt ans après lui.
+1 SOUR @SSWG28134@
+1 SOUR @SSWG28135@
+1 SOUR @SSHZF@
+0 @I974433@ INDI
+1 NAME Aloys /WOLF/
+2 GIVN Aloys
+2 SURN WOLF
+1 SEX M
+1 BIRT
+2 DATE 27 AUG 1891
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29635@
+1 DEAT
+2 DATE 26 NOV 1952
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29635@
+1 OCCU Mineur
+2 SOUR @SSWG29635@
+1 FAMC @F974349@
+2 STAT challenged
+1 FAMS @F974351@
+1 NOTE Fils présumé d’Elisabeth Peter et Johann Wolf. Le relevé fait de Paulina, mariée en 1950, sa fille.
+1 SOUR @SSWG29635@
+1 SOUR @SSWG29638@
+1 SOUR @SSWG28502@
+0 @I974434@ INDI
+1 NAME Katharina /MAAS/
+2 GIVN Katharina
+2 SURN MAAS
+1 SEX F
+1 BIRT
+2 DATE 23 SEP 1895
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29636@
+1 DEAT
+2 DATE 9 NOV 1971
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29636@
+1 FAMS @F974351@
+1 NOTE Mère présumée de Paulina Wolf, photographiée le jour de ses noces.
+1 SOUR @SSWG29636@
+1 SOUR @SSWG29635@
+1 SOUR @SSWG28502@
+0 @I974435@ INDI
+1 NAME Paulina /WOLF/
+2 GIVN Paulina
+2 SURN WOLF
+1 SEX F
+1 BIRT
+2 DATE 21 OCT 1927
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28502@
+1 DEAT
+2 DATE 20 OCT 1986
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28502@
+1 FAMC @F974351@
+2 STAT challenged
+1 FAMS @F974352@
+1 NOTE La photographie municipale du 17 octobre 1950 donne les deux noms et le même jour que le relevé. Paulina allait avoir 23 ans quatre jours plus tard.
+1 SOUR @SSWG28502@
+1 SOUR @SSHZ1758@
+1 SOUR @SSWG29635@
+0 @I974436@ INDI
+1 NAME Josef /NEU/
+2 GIVN Josef
+2 SURN NEU
+1 SEX M
+1 BIRT
+2 DATE 31 AUG 1927
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28501@
+1 DEAT
+2 DATE 25 DEC 1994
+2 PLAC Püttlingen, Sarre, Allemagne
+2 SOUR @SSWG28501@
+1 EVEN
+2 DATE FROM 10 JUL 1984 TO 24 AUG 1989
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSHZN@
+2 SOUR @SSWG28501@
+2 TYPE Mandat local
+2 NOTE Ortsvorsteher de Schwarzenholz. Identification au mari de Paulina Wolf probable.
+1 OCCU Mineur
+2 SOUR @SSWG28501@
+1 FAMS @F974352@
+1 NOTE La chronique municipale donne Josef Neu comme responsable de la localité de Schwarzenholz du 10 juillet 1984 au 24 août 1989. Le relevé attribue cette fonction au mari de Paulina.
+1 SOUR @SSWG28501@
+1 SOUR @SSHZN@
+1 SOUR @SSHZ1758@
+1 SOUR @SSWG28502@
+0 @I974437@ INDI
+1 NAME Franziska /NEU/
+2 GIVN Franziska
+2 SURN NEU
+1 SEX F
+1 BIRT
+2 DATE 11 JUL 1902
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28337@
+1 DEAT
+2 DATE 18 MAY 1958
+2 PLAC Heidelberg, Allemagne
+2 SOUR @SSWG28337@
+1 FAMC @F974350@
+2 STAT challenged
+1 FAMS @F974353@
+1 NOTE La commune attribue au couple une maison avec boulangerie. Le cliché, daté approximativement de 1920, est antérieur à leur mariage.
+1 SOUR @SSWG28337@
+1 SOUR @SSHZ1728@
+1 SOUR @SSWG28135@
+0 @I974438@ INDI
+1 NAME Peter /LAUER/
+2 GIVN Peter
+2 SURN LAUER
+1 SEX M
+1 BIRT
+2 DATE 18 SEP 1893
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28338@
+1 DEAT
+2 DATE 25 DEC 1967
+2 PLAC Sarrelouis, Sarre, Allemagne
+2 SOUR @SSWG28338@
+1 OCCU Mineur
+2 SOUR @SSWG28338@
+1 FAMC @F974357@
+2 STAT challenged
+1 FAMS @F974353@
+1 NOTE Le relevé le dit mineur. À l’adresse de la boulangerie que la commune associe à Peter Lauer et Franziska Neu, les annuaires placent un Peter Lauer en 1927 et un maître boulanger de ce nom en 1953. Vérifier la profession et le domi
+2 CONC cile du marié de 1938.
+1 SOUR @SSWG28338@
+1 SOUR @SSHZ1728@
+1 SOUR @SSWG28337@
+1 SOUR @SSHZL27@
+1 SOUR @SSHZL53@
+1 SOUR @SSWG28547@
+0 @I974439@ INDI
+1 NAME Johann Konrad /PETER/
+2 GIVN Johann Konrad
+2 SURN PETER
+1 SEX M
+1 BIRT
+2 DATE 29 NOV 1787
+2 PLAC Wolfsgarten, Kölln, Sarre, Allemagne
+2 SOUR @SSWG28720@
+1 DEAT
+2 DATE 17 NOV 1865
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28720@
+1 OCCU Cultivateur et journalier
+2 SOUR @SSWG28720@
+1 FAMS @F974354@
+1 NOTE Le relevé place Peter et Konrad au deuxième et au troisième rang des enfants du couple.
+1 SOUR @SSWG28720@
+1 SOUR @SSWG28721@
+0 @I974440@ INDI
+1 NAME Anna Katharina Romy /WEISGERBER/
+2 GIVN Anna Katharina Romy
+2 SURN WEISGERBER
+1 SEX F
+1 BIRT
+2 DATE 17 JUL 1796
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28721@
+1 DEAT
+2 DATE 4 JUN 1852
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28721@
+1 FAMS @F974354@
+1 NOTE Mère présumée du pompier Peter Peter et de Konrad, tous deux mineurs.
+1 SOUR @SSWG28721@
+1 SOUR @SSWG28720@
+0 @I974441@ INDI
+1 NAME Peter /PETER/
+2 GIVN Peter
+2 SURN PETER
+1 SEX M
+1 BIRT
+2 DATE 4 APR 1825
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG30106@
+1 DEAT
+2 DATE 4 MAY 1900
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG30106@
+1 OCCU Mineur
+2 SOUR @SSWG30106@
+1 FAMC @F974354@
+2 STAT challenged
+1 NOTE Le n° 9 des volontaires actifs du 1er septembre 1896 est un mineur du même nom et des mêmes années de vie. Il aurait alors 71 ans. Schober le dit aussi membre fondateur de l’association des mineurs en 1851.
+1 SOUR @SSWG30106@
+1 SOUR @SSWG28720@
+1 SOUR @SSHZF@
+0 @I974442@ INDI
+1 NAME Mathias /WOLF/
+2 GIVN Mathias
+2 SURN WOLF
+1 SEX M
+1 BIRT
+2 DATE 23 APR 1821
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29617@
+1 DEAT
+2 DATE 26 JAN 1883
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29617@
+1 OCCU Mineur et maçon
+2 SOUR @SSWG29617@
+1 FAMS @F974355@
+1 NOTE Le relevé lui donne pour frère Peter Wolf, marié à Katharina Mohr le 25 janvier 1862.
+1 SOUR @SSWG29617@
+1 SOUR @SSWG29627@
+1 SOUR @SSWG29618@
+0 @I974443@ INDI
+1 NAME Anna Maria /THEOBALD/
+2 GIVN Anna Maria
+2 SURN THEOBALD
+1 SEX F
+1 BIRT
+2 DATE 9 FEB 1819
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29618@
+1 DEAT
+2 DATE 26 JUN 1900
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG29618@
+1 FAMS @F974355@
+1 NOTE Donnée pour mère de Johann et de Johann Peter Wolf.
+1 SOUR @SSWG29618@
+1 SOUR @SSWG29617@
+0 @I974444@ INDI
+1 NAME Johann Peter /WOLF/
+2 GIVN Johann Peter
+2 SURN WOLF
+1 SEX M
+1 BIRT
+2 DATE 5 MAY 1861
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG27977@
+1 OCCU Épicier
+2 SOUR @SSWG27977@
+1 FAMC @F974355@
+2 STAT challenged
+1 FAMS @F974356@
+1 NOTE Le marié de 1885 est surnommé Feexen Pitt dans la photothèque. Elle situe sa mort en 1934 comme GEDBAS et la liste annotée des pompiers pour le mineur n° 19. Schober propose le 15 mars 1931. Décès laissé ouvert en attendant l’a
+2 CONC cte. Il existe deux Johann Peter Wolf, mineurs retraités, dans l’annuaire de 1927.
+1 SOUR @SSWG27977@
+1 SOUR @SSWG29617@
+1 SOUR @SSHZ1828@
+1 SOUR @SSHZ1829@
+1 SOUR @SSHZF@
+1 SOUR @SSHZW@
+1 SOUR @SSHZW27@
+0 @I974445@ INDI
+1 NAME Margaretha /LÖW/
+2 GIVN Margaretha
+2 SURN LÖW
+1 SEX F
+1 BIRT
+2 DATE 2 DEC 1862
+2 PLAC Sprengen, Sarre, Allemagne
+2 SOUR @SSWG27978@
+1 DEAT
+2 DATE 29 MAR 1931
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG27978@
+1 FAMS @F974356@
+1 NOTE La commune conserve deux photographies associées aux époux, leurs noces de 1885 et le magasin.
+1 SOUR @SSWG27978@
+1 SOUR @SSHZ1828@
+1 SOUR @SSHZ1829@
+0 @I974446@ INDI
+1 NAME Elisabeth /MANG/
+2 GIVN Elisabeth
+2 SURN MANG
+1 SEX F
+1 BIRT
+2 DATE 1802
+2 SOUR @SSF3833@
+1 DEAT
+2 DATE 1805
+2 SOUR @SSF3833@
+1 FAMC @F974346@
+2 STAT challenged
+1 NOTE La première des deux Elisabeth mentionnées par Grathwohl et Jacobs.
+1 SOUR @SSF3833@
+1 SOUR @SMANGJA@
+0 @I974447@ INDI
+1 NAME Margarethe /MANG/
+2 GIVN Margarethe
+2 SURN MANG
+1 SEX F
+1 BIRT
+2 DATE 1804
+2 SOUR @SSF3833@
+1 DEAT
+2 DATE 1805
+2 SOUR @SSF3833@
+1 FAMC @F974346@
+2 STAT challenged
+1 NOTE Les deux premières filles citées par les relevés meurent en 1805.
+1 SOUR @SSF3833@
+1 SOUR @SMANGJA@
+0 @I974448@ INDI
+1 NAME Johann /LAUER/
+2 GIVN Johann
+2 SURN LAUER
+1 SEX M
+1 BIRT
+2 DATE 12 DEC 1858
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28547@
+1 DEAT
+2 DATE 2 MAR 1948
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28547@
+1 OCCU Mineur et cultivateur
+2 SOUR @SSWG28547@
+1 FAMS @F974357@
+1 NOTE Père présumé de Peter. L’annuaire de 1927 donne un cultivateur de ce nom au 6 Dorfstraße, à la même adresse que la boulangerie de Peter Lauer.
+1 SOUR @SSWG28547@
+1 SOUR @SSHZL27@
+1 SOUR @SSWG28338@
+0 @I974449@ INDI
+1 NAME Katharina /KELKEL/
+2 GIVN Katharina
+2 SURN KELKEL
+1 SEX F
+1 BIRT
+2 DATE 30 SEP 1865
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28548@
+1 DEAT
+2 DATE 15 JAN 1932
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28548@
+1 FAMS @F974357@
+1 NOTE Le relevé donne une cérémonie à Schwarzenholz le 7 novembre 1885 après le mariage à Saarwellingen.
+1 SOUR @SSWG28548@
+1 SOUR @SSWG28547@
+1 SOUR @SSWG28338@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -95237,6 +95769,147 @@
 1 CHIL @I974400@
 1 CHIL @I974421@
 1 SOUR @SJTR50@
+0 @F974346@ FAM
+1 HUSB @I965268@
+1 WIFE @I974424@
+1 CHIL @I974425@
+1 CHIL @I974446@
+1 CHIL @I974447@
+1 MARR
+2 DATE 24 OCT 1801
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SSF3833@
+2 SOUR @SMANGJA@
+1 SOUR @SSF3833@
+1 SOUR @SMANGJA@
+0 @F974347@ FAM
+1 HUSB @I974426@
+1 WIFE @I974425@
+1 CHIL @I974427@
+1 MARR
+2 DATE 31 MAY 1827
+2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SSWG27991@
+2 SOUR @SSWG27990@
+2 SOUR @SRSRB124@
+2 SOUR @SSFB283@
+1 SOUR @SSWG27991@
+1 SOUR @SSWG27990@
+1 SOUR @SRSRB124@
+1 SOUR @SSFB283@
+0 @F974348@ FAM
+1 HUSB @I974428@
+1 WIFE @I974427@
+1 CHIL @I974429@
+1 CHIL @I974431@
+1 MARR
+2 DATE 17 JUL 1856
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSWG28327@
+2 SOUR @SSWG28326@
+1 SOUR @SSWG28327@
+1 SOUR @SSWG28326@
+0 @F974349@ FAM
+1 HUSB @I974430@
+1 WIFE @I974429@
+1 CHIL @I974433@
+1 MARR
+2 DATE 20 JAN 1877
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSWG29638@
+2 SOUR @SSWG29637@
+1 SOUR @SSWG29638@
+1 SOUR @SSWG29637@
+0 @F974350@ FAM
+1 HUSB @I974432@
+1 WIFE @I974431@
+1 CHIL @I974437@
+1 MARR
+2 DATE 24 OCT 1882
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSWG28135@
+2 SOUR @SSWG28134@
+1 SOUR @SSWG28135@
+1 SOUR @SSWG28134@
+0 @F974351@ FAM
+1 HUSB @I974433@
+1 WIFE @I974434@
+1 CHIL @I974435@
+1 MARR
+2 DATE 26 SEP 1917
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSWG29635@
+2 SOUR @SSWG29636@
+1 SOUR @SSWG29635@
+1 SOUR @SSWG29636@
+0 @F974352@ FAM
+1 HUSB @I974436@
+1 WIFE @I974435@
+1 MARR
+2 DATE 17 OCT 1950
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG28502@
+2 SOUR @SSWG28501@
+2 SOUR @SSHZ1758@
+1 SOUR @SSWG28502@
+1 SOUR @SSWG28501@
+1 SOUR @SSHZ1758@
+0 @F974353@ FAM
+1 HUSB @I974438@
+1 WIFE @I974437@
+1 MARR
+2 DATE 21 JUL 1938
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSWG28337@
+2 SOUR @SSWG28338@
+1 SOUR @SSWG28337@
+1 SOUR @SSWG28338@
+0 @F974354@ FAM
+1 HUSB @I974439@
+1 WIFE @I974440@
+1 CHIL @I974428@
+1 CHIL @I974441@
+1 MARR
+2 DATE 19 JAN 1818
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSWG28720@
+2 SOUR @SSWG28721@
+1 SOUR @SSWG28720@
+1 SOUR @SSWG28721@
+0 @F974355@ FAM
+1 HUSB @I974442@
+1 WIFE @I974443@
+1 CHIL @I974430@
+1 CHIL @I974444@
+1 MARR
+2 DATE 26 JAN 1844
+2 SOUR @SSWG29617@
+2 SOUR @SSWG29618@
+1 SOUR @SSWG29617@
+1 SOUR @SSWG29618@
+0 @F974356@ FAM
+1 HUSB @I974444@
+1 WIFE @I974445@
+1 MARR
+2 DATE 26 OCT 1885
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSWG27977@
+2 SOUR @SSWG27978@
+2 SOUR @SSHZ1828@
+1 SOUR @SSWG27977@
+1 SOUR @SSWG27978@
+1 SOUR @SSHZ1828@
+0 @F974357@ FAM
+1 HUSB @I974448@
+1 WIFE @I974449@
+1 CHIL @I974438@
+1 MARR
+2 DATE 31 OCT 1885
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSWG28547@
+2 SOUR @SSWG28548@
+1 SOUR @SSWG28547@
+1 SOUR @SSWG28548@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -96351,6 +97024,7 @@
 1 SOUR @SAMW93@
 1 SOUR @SRIE2@
 1 SOUR @SSWMAI@
+1 SOUR @SSWG28327@
 1 SOUR @SSW2@
 1 SOUR @SSW3@
 1 SOUR @SSW4@
@@ -113414,7 +114088,7 @@
 1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 104, Elisabeth Fischbach et Johann Jager, région de Blieskastel
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=104
 0 @SRSRB124@ SOUR
-1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 124, Mathias Gärtner et Anna Maria Jager en 1834
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 124, Mathias Gärtner et Anna Maria Jager en 1834, Josef Gärtner et Elisabeth Mang en 1827
 1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=124
 0 @SRSRB129@ SOUR
 1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 129, Johann Georg Geber, né à Derlen, second mariage en 1826
@@ -127986,4 +128660,142 @@
 0 @SJTR59@ SOUR
 1 TITL Dictionnaire de l’Académie française • 5ᵉ édition, 1798, « sou », unité de compte de douze deniers
 1 NOTE https://www.dictionnaire-academie.fr/article/A5S1075
+0 @SMANGJA@ SOUR
+1 TITL E. Jacobs • Généalogie Jacobs / Adier, lignée Mang, Jakob et Anna Renckes, les deux Elisabeth, alliance Gärtner en 1827
+1 NOTE https://gw.geneanet.org/ejacobs?lang=en&m=N&v=mang
+0 @SSHZF@ SOUR
+1 TITL Freiwillige Feuerwehr Schwarzenholz • 125 ans, 2002, p. 27, transcription de la liste des 29 volontaires actifs du 1er septembre 1896, Gemeindearchiv Saarwellingen, Fach 45, Heft 6, Blatt 2
+1 NOTE https://www.kfv-saarlouis.de/PDF/Festschrift/Saarwellingen/2002_Fw_Schwarzenholz_125J.pdf#page=29
+0 @SSHZN@ SOUR
+1 TITL Commune de Saarwellingen • Chronologie municipale, p. 2, Schwarzenholz, mandats de Josef Neu et de Rudolf Wolf
+1 NOTE https://www.saarwellingen.de/fileadmin/user_upload/4_Politik_und_Wirtschaft/Buergermeisterchronik_1795-2024.pdf#page=2
+0 @SSHZW@ SOUR
+1 TITL GEDBAS • Johann Peter Wolf, époux de Margaretha Loew, décès proposé en 1934, notice 1370111148
+1 NOTE https://gedbas.genealogy.net/person/show/1370111148
+0 @SSHZ1758@ SOUR
+1 TITL Bildarchiv der Gemeinde Saarwellingen • Schwarzenholz, 006328_SHZ, Noces de Paulina Wolf et Josef Neu le 17 octobre 1950
+1 NOTE https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Neu&bild_id=1758
+0 @SSHZ1728@ SOUR
+1 TITL Bildarchiv der Gemeinde Saarwellingen • Schwarzenholz, 006298_SHZ, Maison attribuée à Peter Lauer et Franziska Neu, boulangerie, vers 1920
+1 NOTE https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Lauer&bild_id=1728
+0 @SSHZ1828@ SOUR
+1 TITL Bildarchiv der Gemeinde Saarwellingen • Schwarzenholz, 006401_SHZ, Mariage de Johann Peter Wolf et Margaretha Löw le 26 octobre 1885
+1 NOTE https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Wolf&bild_id=1828
+0 @SSHZ1829@ SOUR
+1 TITL Bildarchiv der Gemeinde Saarwellingen • Schwarzenholz, 006402_SHZ, Le magasin de Johann Peter Wolf et Margaretha Löw
+1 NOTE https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Wolf&bild_id=1829
+0 @SOWPOL@ SOUR
+1 TITL Badische Landesbibliothek • Annuaire de 1927, Ohlsbach, p. 109, colonne de droite, Andreas Wußler
+1 NOTE https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/9016139
+0 @SOWA1@ SOUR
+1 TITL Badische Landesbibliothek • Badische Presse, 2 juin 1934, n° 246, vue 3, accident à Ohlsbach
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2120148
+0 @SOWA2@ SOUR
+1 TITL Badische Landesbibliothek • Badische Presse, 5 juin 1934, n° 250, vue 5, décès à Offenburg
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2120196
+0 @SOWA3@ SOUR
+1 TITL Badische Landesbibliothek • Badischer Beobachter, 7 juin 1934, n° 153, vue 5, famille du policier d’Ohlsbach
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2286339
+0 @SSWG29628@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I29628, Katharina Mohr, les deux noces du 25 janvier
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I29628&tree=tree91
+0 @SSWG29627@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I29627, Peter Wolf, époux de Katharina Mohr
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I29627&tree=tree91
+0 @SSWG29630@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I29630, Barbara Wolf, épouse de Peter Mohr
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I29630&tree=tree91
+0 @SSWG27991@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I27991, Elisabeth Mang, née en 1806
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I27991&tree=tree91
+0 @SSWG27990@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I27990, Josef Gärtner, né en 1800
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I27990&tree=tree91
+0 @SSWG28327@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28327, Anna Maria Gärtner, née en 1830, sage-femme et surnom de ses descendants
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28327&tree=tree91
+0 @SSWG28326@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28326, Konrad Peter, né en 1827
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28326&tree=tree91
+0 @SSWG29638@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I29638, Elisabeth Peter, née en 1857
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I29638&tree=tree91
+0 @SSWG29637@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I29637, Johann Wolf, né en 1851
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I29637&tree=tree91
+0 @SSWG28135@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28135, Maria Peter, née en 1861
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28135&tree=tree91
+0 @SSWG28134@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28134, Theodor Neu, né en 1855
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28134&tree=tree91
+0 @SSWG29635@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I29635, Aloys Wolf, né en 1891
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I29635&tree=tree91
+0 @SSWG29636@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I29636, Katharina Maas, née en 1895
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I29636&tree=tree91
+0 @SSWG28502@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28502, Paulina Wolf, née en 1927
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28502&tree=tree91
+0 @SSWG28501@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28501, Josef Neu, né en 1927
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28501&tree=tree91
+0 @SSWG28337@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28337, Franziska Neu, née en 1902
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28337&tree=tree91
+0 @SSWG28338@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28338, Peter Lauer, né en 1893
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28338&tree=tree91
+0 @SSWG28720@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28720, Johann Konrad Peter, né en 1787
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28720&tree=tree91
+0 @SSWG28721@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28721, Anna Katharina Romy Weisgerber, née en 1796
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28721&tree=tree91
+0 @SSWG30106@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I30106, Peter Peter, né en 1825
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I30106&tree=tree91
+0 @SSWG29617@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I29617, Mathias Wolf, né en 1821
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I29617&tree=tree91
+0 @SSWG29618@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I29618, Anna Maria Theobald, née en 1819
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I29618&tree=tree91
+0 @SSWG27977@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I27977, Johann Peter Wolf, né en 1861
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I27977&tree=tree91
+0 @SSWG27978@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I27978, Margaretha Löw, née en 1862
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I27978&tree=tree91
+0 @SSHZL27@ SOUR
+1 TITL SULB • Annuaire, Schwarzenholz, 1927, p. 941, vue 971, trois Lauer au 6 Dorfstraße, dont Johann et Peter
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000971.tif/1460,862,915,215/full/0/default.jpg
+0 @SSHZL53@ SOUR
+1 TITL SULB • Annuaire, Schwarzenholz, 1953, p. 287, vue 297, Peter Lauer maître boulanger au 6 Dorfstraße
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000297.tif/0,2930,702,350/full/0/default.jpg
+0 @SSHZW27@ SOUR
+1 TITL SULB • Annuaire, Schwarzenholz, 1927, p. 943, vue 973, colonne 3, deux Johann Peter Wolf mineurs retraités
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000973.tif/1528,165,885,763/full/0/default.jpg
+0 @SSHZA27@ SOUR
+1 TITL SULB • Annuaire, Schwarzenholz, 1927, p. 943, vue 973, colonne 2, deux mineurs Aloysius Wolf
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000973.tif/688,1123,884,420/full/0/default.jpg
+0 @SSHZA53@ SOUR
+1 TITL SULB • Annuaire, Schwarzenholz, 1953, p. 289, vue 299, Alois Wolf au 27 Waldstraße et Katharina Wolf veuve au 6 Forststraße
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000299.tif/676,396,760,861/full/0/default.jpg
+0 @SSHZJ53@ SOUR
+1 TITL SULB • Annuaire, Schwarzenholz, 1953, p. 288, vue 298, trois Josef Neu dont un au 27 Waldstraße
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000298.tif/126,164,730,270/full/0/default.jpg
+0 @SSWG28547@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28547, Johann Lauer, né en 1858
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28547&tree=tree91
+0 @SSWG28548@ SOUR
+1 TITL Roland Schober • Geneal-Forum, arbre 91, I28548, Katharina Kelkel, née en 1865
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28548&tree=tree91
+0 @SSHZB53@ SOUR
+1 TITL SULB • Annuaire du cercle de Sarrelouis, 1953, p. 372, vue 382, début de la rubrique Bäckereien en bas à gauche
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000382.tif/full/1350,/0/default.jpg
+0 @SSHZB54@ SOUR
+1 TITL SULB • Annuaire du cercle de Sarrelouis, 1953, p. 373, vue 383, les trois boulangeries de Schwarzenholz
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000383.tif/653,1838,788,214/full/0/default.jpg
 0 TRLR

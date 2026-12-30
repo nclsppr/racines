@@ -219,6 +219,14 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(pieperKopernitz().includes(S.RHB7.url)&&dossiers.sarrelouis.sections[41][2].includes('RHB7'));
     assert(pieperPhotographies().includes('8/78')&&dossiers.sarrelouis.sections[8][2].includes('PLU28'));
     const maldenBook=dossiers.originesleydinger.sections;
+    const pompiers=pompiersSchwarzenholz();
+    assert.equal(pompiers.split('<li ').length-1,29);
+    assert.equal(pompiers.split('title="Mineur"').length-1,24);
+    assert(article.includes('id="heritage-hebams"')&&article.includes('id="heritage-jacob"')&&article.includes(pompiers));
+    for(const k of ['SHZ1758','SHZ1828','SWG28327'])assert(article.includes(e(S[k].url)));
+    assert(maldenBook[94][2].includes('SWG28327'));
+    assert(dossiers.parentsrose.sections[424][2].includes('OWA3'));
+    for(let i=201;i<=208;i++)assert(autourDeJacob('originesleydinger',i).includes(e(S[maldenBook[i][2][0]].url)));
     assert(maldenBook[136][2].includes('MLD18')&&maldenBook[136][1].includes('Ledinger'));
     assert(maldenBook[198][1].includes('Elisab.')&&maldenBook[198][1].includes('pourraient'));
     assert(maldenSupplement(197).includes(images.royalvictoria));
@@ -319,6 +327,7 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     christinaboschert:'SWN20',nocesarmbruster:'SWN17',magdalena1845:'SWN15',actearmbruster:'SWN27',mairesuhm:'GSU22',ecoleohlsbach:'GSU24',contratssuhm:'GSU29',permis1866:'GCH2',
     registredomicile:'RXE3',mohr1930:'MND1',neudorf1883:'MND4',dossier23834:'MND2',
     wehrden1738:'JGT1',bousdifferten:'JGT4',lorsong:'JTR11',saintcharles:'JTR5',noceslorson:'JTR4',georgtrunzler:'JGT11',
+    waldstrasse:'SHZJ53',hebams:'SWG28327',manggartner:'SFB283',volontairessarre:'SHZF',noceswolf:'SHZ1758',feexen:'SHZ1829',maisonlauer:'SHZ1728',janvierwolf:'SWG29629',policierohlsbach:'OWA2',
     coffre1798:'RUG5',cahiersrug:'RUGA3',marrainerug:'RUG1',seldefriedrichweiler:'JTR59',lievreslorson:'JTR58',maisonlorson:'JTR50',chevaldifferten:'JTR55',frereslorson:'JTR51',nocesremark:'JTR53',albertlouis:'JTR47',ecoletrunzler:'JTR49',
     veuvesdifferten:'JTR35',retourlorson:'JTR28',placetrunzler:'JTR39',
     legionjoeuf:'JTR2',victorinekrebs:'JTR10',pierreemile:'JTR4',declarations1928:'R8X1',declarations8x:'R8X2',

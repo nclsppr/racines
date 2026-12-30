@@ -2511,7 +2511,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RSRT374 | [G. Storb, J. Naumann et G. Naumann • Die Einwohner der Pfarrei St. Albanus Thalexweiler, 2002, vue 374, p. 778–779, foyers 2153 et 2156, les deux mariages de la famille Rollar à Eppelborn et la filiation de Maria Weiß](https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=374) | 3 |
 | RSRB55 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 55, Sebastian Bommersbach, de Schwarzenholz, et Elisabeth Weiss](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=55) | 0 |
 | RSRB104 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 104, Elisabeth Fischbach et Johann Jager, région de Blieskastel](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=104) | 3 |
-| RSRB124 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 124, Mathias Gärtner et Anna Maria Jager en 1834](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=124) | 0 |
+| RSRB124 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 124, Mathias Gärtner et Anna Maria Jager en 1834, Josef Gärtner et Elisabeth Mang en 1827](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=124) | 0 |
 | RSRB129 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 129, Johann Georg Geber, né à Derlen, second mariage en 1826](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=129) | 0 |
 | RSRB181 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 181, Maria Josefine Jacher et Johann Peter Weiss](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=181) | 3 |
 | RSRB183 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 183, les deux unions d’Anna Maria Jager, née en 1795, et le ménage Jager et Fischbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=183) | 3 |
@@ -7346,6 +7346,52 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | JTR57 | [Michael Tritz • Geschichte der Abtei Wadgassen, 1901, p. 153, vue 180, les cinq noms de Friedrichweiler et Joannes Mang à Schaffhausen, SULB](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1757099107/files/images/00000180.tif/full/1350,/0/default.jpg) | 0 |
 | JTR58 | [Michael Tritz • Geschichte der Abtei Wadgassen, 1901, p. 154, vue 181, les quatre lièvres et la remise du droit de chasse, SULB](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1757099107/files/images/00000181.tif/full/1350,/0/default.jpg) | 0 |
 | JTR59 | [Dictionnaire de l’Académie française • 5ᵉ édition, 1798, « sou », unité de compte de douze deniers](https://www.dictionnaire-academie.fr/article/A5S1075) | 0 |
+| MANGJA | [E. Jacobs • Généalogie Jacobs / Adier, lignée Mang, Jakob et Anna Renckes, les deux Elisabeth, alliance Gärtner en 1827](https://gw.geneanet.org/ejacobs?lang=en&m=N&v=mang) | 0 |
+| SHZF | [Freiwillige Feuerwehr Schwarzenholz • 125 ans, 2002, p. 27, transcription de la liste des 29 volontaires actifs du 1er septembre 1896, Gemeindearchiv Saarwellingen, Fach 45, Heft 6, Blatt 2](https://www.kfv-saarlouis.de/PDF/Festschrift/Saarwellingen/2002_Fw_Schwarzenholz_125J.pdf#page=29) | 0 |
+| SHZN | [Commune de Saarwellingen • Chronologie municipale, p. 2, Schwarzenholz, mandats de Josef Neu et de Rudolf Wolf](https://www.saarwellingen.de/fileadmin/user_upload/4_Politik_und_Wirtschaft/Buergermeisterchronik_1795-2024.pdf#page=2) | 0 |
+| SHZW | [GEDBAS • Johann Peter Wolf, époux de Margaretha Loew, décès proposé en 1934, notice 1370111148](https://gedbas.genealogy.net/person/show/1370111148) | 0 |
+| SHZ1758 | [Bildarchiv der Gemeinde Saarwellingen • Schwarzenholz, 006328_SHZ, Noces de Paulina Wolf et Josef Neu le 17 octobre 1950](https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Neu&bild_id=1758) | 0 |
+| SHZ1728 | [Bildarchiv der Gemeinde Saarwellingen • Schwarzenholz, 006298_SHZ, Maison attribuée à Peter Lauer et Franziska Neu, boulangerie, vers 1920](https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Lauer&bild_id=1728) | 0 |
+| SHZ1828 | [Bildarchiv der Gemeinde Saarwellingen • Schwarzenholz, 006401_SHZ, Mariage de Johann Peter Wolf et Margaretha Löw le 26 octobre 1885](https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Wolf&bild_id=1828) | 0 |
+| SHZ1829 | [Bildarchiv der Gemeinde Saarwellingen • Schwarzenholz, 006402_SHZ, Le magasin de Johann Peter Wolf et Margaretha Löw](https://www.bildarchiv-saarwellingen.de/DE/inhalte/bilder/bilder_einzelansicht.php?seite=1&srcb=kw&searchstring=Wolf&bild_id=1829) | 0 |
+| OWPOL | [Badische Landesbibliothek • Annuaire de 1927, Ohlsbach, p. 109, colonne de droite, Andreas Wußler](https://digital.blb-karlsruhe.de/blbihd/periodical/pageview/9016139) | 0 |
+| OWA1 | [Badische Landesbibliothek • Badische Presse, 2 juin 1934, n° 246, vue 3, accident à Ohlsbach](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2120148) | 0 |
+| OWA2 | [Badische Landesbibliothek • Badische Presse, 5 juin 1934, n° 250, vue 5, décès à Offenburg](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2120196) | 0 |
+| OWA3 | [Badische Landesbibliothek • Badischer Beobachter, 7 juin 1934, n° 153, vue 5, famille du policier d’Ohlsbach](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2286339) | 0 |
+| SWG29628 | [Roland Schober • Geneal-Forum, arbre 91, I29628, Katharina Mohr, les deux noces du 25 janvier](https://www.geneal-forum.com/tng/getperson.php?personID=I29628&tree=tree91) | 0 |
+| SWG29627 | [Roland Schober • Geneal-Forum, arbre 91, I29627, Peter Wolf, époux de Katharina Mohr](https://www.geneal-forum.com/tng/getperson.php?personID=I29627&tree=tree91) | 0 |
+| SWG29630 | [Roland Schober • Geneal-Forum, arbre 91, I29630, Barbara Wolf, épouse de Peter Mohr](https://www.geneal-forum.com/tng/getperson.php?personID=I29630&tree=tree91) | 0 |
+| SWG27991 | [Roland Schober • Geneal-Forum, arbre 91, I27991, Elisabeth Mang, née en 1806](https://www.geneal-forum.com/tng/getperson.php?personID=I27991&tree=tree91) | 0 |
+| SWG27990 | [Roland Schober • Geneal-Forum, arbre 91, I27990, Josef Gärtner, né en 1800](https://www.geneal-forum.com/tng/getperson.php?personID=I27990&tree=tree91) | 0 |
+| SWG28327 | [Roland Schober • Geneal-Forum, arbre 91, I28327, Anna Maria Gärtner, née en 1830, sage-femme et surnom de ses descendants](https://www.geneal-forum.com/tng/getperson.php?personID=I28327&tree=tree91) | 1 |
+| SWG28326 | [Roland Schober • Geneal-Forum, arbre 91, I28326, Konrad Peter, né en 1827](https://www.geneal-forum.com/tng/getperson.php?personID=I28326&tree=tree91) | 0 |
+| SWG29638 | [Roland Schober • Geneal-Forum, arbre 91, I29638, Elisabeth Peter, née en 1857](https://www.geneal-forum.com/tng/getperson.php?personID=I29638&tree=tree91) | 0 |
+| SWG29637 | [Roland Schober • Geneal-Forum, arbre 91, I29637, Johann Wolf, né en 1851](https://www.geneal-forum.com/tng/getperson.php?personID=I29637&tree=tree91) | 0 |
+| SWG28135 | [Roland Schober • Geneal-Forum, arbre 91, I28135, Maria Peter, née en 1861](https://www.geneal-forum.com/tng/getperson.php?personID=I28135&tree=tree91) | 0 |
+| SWG28134 | [Roland Schober • Geneal-Forum, arbre 91, I28134, Theodor Neu, né en 1855](https://www.geneal-forum.com/tng/getperson.php?personID=I28134&tree=tree91) | 0 |
+| SWG29635 | [Roland Schober • Geneal-Forum, arbre 91, I29635, Aloys Wolf, né en 1891](https://www.geneal-forum.com/tng/getperson.php?personID=I29635&tree=tree91) | 0 |
+| SWG29636 | [Roland Schober • Geneal-Forum, arbre 91, I29636, Katharina Maas, née en 1895](https://www.geneal-forum.com/tng/getperson.php?personID=I29636&tree=tree91) | 0 |
+| SWG28502 | [Roland Schober • Geneal-Forum, arbre 91, I28502, Paulina Wolf, née en 1927](https://www.geneal-forum.com/tng/getperson.php?personID=I28502&tree=tree91) | 0 |
+| SWG28501 | [Roland Schober • Geneal-Forum, arbre 91, I28501, Josef Neu, né en 1927](https://www.geneal-forum.com/tng/getperson.php?personID=I28501&tree=tree91) | 0 |
+| SWG28337 | [Roland Schober • Geneal-Forum, arbre 91, I28337, Franziska Neu, née en 1902](https://www.geneal-forum.com/tng/getperson.php?personID=I28337&tree=tree91) | 0 |
+| SWG28338 | [Roland Schober • Geneal-Forum, arbre 91, I28338, Peter Lauer, né en 1893](https://www.geneal-forum.com/tng/getperson.php?personID=I28338&tree=tree91) | 0 |
+| SWG28720 | [Roland Schober • Geneal-Forum, arbre 91, I28720, Johann Konrad Peter, né en 1787](https://www.geneal-forum.com/tng/getperson.php?personID=I28720&tree=tree91) | 0 |
+| SWG28721 | [Roland Schober • Geneal-Forum, arbre 91, I28721, Anna Katharina Romy Weisgerber, née en 1796](https://www.geneal-forum.com/tng/getperson.php?personID=I28721&tree=tree91) | 0 |
+| SWG30106 | [Roland Schober • Geneal-Forum, arbre 91, I30106, Peter Peter, né en 1825](https://www.geneal-forum.com/tng/getperson.php?personID=I30106&tree=tree91) | 0 |
+| SWG29617 | [Roland Schober • Geneal-Forum, arbre 91, I29617, Mathias Wolf, né en 1821](https://www.geneal-forum.com/tng/getperson.php?personID=I29617&tree=tree91) | 0 |
+| SWG29618 | [Roland Schober • Geneal-Forum, arbre 91, I29618, Anna Maria Theobald, née en 1819](https://www.geneal-forum.com/tng/getperson.php?personID=I29618&tree=tree91) | 0 |
+| SWG27977 | [Roland Schober • Geneal-Forum, arbre 91, I27977, Johann Peter Wolf, né en 1861](https://www.geneal-forum.com/tng/getperson.php?personID=I27977&tree=tree91) | 0 |
+| SWG27978 | [Roland Schober • Geneal-Forum, arbre 91, I27978, Margaretha Löw, née en 1862](https://www.geneal-forum.com/tng/getperson.php?personID=I27978&tree=tree91) | 0 |
+| SHZL27 | [SULB • Annuaire, Schwarzenholz, 1927, p. 941, vue 971, trois Lauer au 6 Dorfstraße, dont Johann et Peter](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000971.tif/1460,862,915,215/full/0/default.jpg) | 0 |
+| SHZL53 | [SULB • Annuaire, Schwarzenholz, 1953, p. 287, vue 297, Peter Lauer maître boulanger au 6 Dorfstraße](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000297.tif/0,2930,702,350/full/0/default.jpg) | 0 |
+| SHZW27 | [SULB • Annuaire, Schwarzenholz, 1927, p. 943, vue 973, colonne 3, deux Johann Peter Wolf mineurs retraités](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000973.tif/1528,165,885,763/full/0/default.jpg) | 0 |
+| SHZA27 | [SULB • Annuaire, Schwarzenholz, 1927, p. 943, vue 973, colonne 2, deux mineurs Aloysius Wolf](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000973.tif/688,1123,884,420/full/0/default.jpg) | 0 |
+| SHZA53 | [SULB • Annuaire, Schwarzenholz, 1953, p. 289, vue 299, Alois Wolf au 27 Waldstraße et Katharina Wolf veuve au 6 Forststraße](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000299.tif/676,396,760,861/full/0/default.jpg) | 0 |
+| SHZJ53 | [SULB • Annuaire, Schwarzenholz, 1953, p. 288, vue 298, trois Josef Neu dont un au 27 Waldstraße](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000298.tif/126,164,730,270/full/0/default.jpg) | 0 |
+| SWG28547 | [Roland Schober • Geneal-Forum, arbre 91, I28547, Johann Lauer, né en 1858](https://www.geneal-forum.com/tng/getperson.php?personID=I28547&tree=tree91) | 0 |
+| SWG28548 | [Roland Schober • Geneal-Forum, arbre 91, I28548, Katharina Kelkel, née en 1865](https://www.geneal-forum.com/tng/getperson.php?personID=I28548&tree=tree91) | 0 |
+| SHZB53 | [SULB • Annuaire du cercle de Sarrelouis, 1953, p. 372, vue 382, début de la rubrique Bäckereien en bas à gauche](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000382.tif/full/1350,/0/default.jpg) | 0 |
+| SHZB54 | [SULB • Annuaire du cercle de Sarrelouis, 1953, p. 373, vue 383, les trois boulangeries de Schwarzenholz](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000383.tif/653,1838,788,214/full/0/default.jpg) | 0 |
 
 ## Pistes annexes
 

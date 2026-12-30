@@ -518,10 +518,19 @@ assert.deepEqual(parentsOf(974407),[974410,974411]);
 assert.deepEqual(parentsOf(974412),[974410,974411]);
 assert.deepEqual(parentsOf(974416),parentsOf(974404));
 assert.deepEqual(parentsOf(974421),parentsOf(974400));
+assert.deepEqual(parentsOf(974425),[965268,974424]);
+assert.deepEqual(parentsOf(974427),[974426,974425]);
+assert.deepEqual(parentsOf(974441),parentsOf(974428));
+assert.deepEqual(parentsOf(974429),[974428,974427]);
+assert.deepEqual(parentsOf(974430),parentsOf(974444));
+assert.deepEqual(parentsOf(974433),[974430,974429]);
+assert.deepEqual(parentsOf(974435),[974433,974434]);
+assert.deepEqual(parentsOf(974437),[974432,974431]);
+assert.deepEqual(parentsOf(974438),[974448,974449]);
 assert.deepEqual(parentsOf(974419),[974402,974403]);
 assert.deepEqual(parentsOf(974418),[974400,974401]);
 assert.equal(childrenOf(965749).length,9);
-for(const [a,b] of [[974281,974289],[974400,974423]])for(let n=a;n<=b;n++){
+for(const [a,b] of [[974281,974289],[974400,974449]])for(let n=a;n<=b;n++){
  assert(familyTrail.get(n).possible,'Lien aux Breyer à vérifier pour '+n);
  assert(Object.values(kinSections).some(ids=>ids.includes(n)),'Récit absent pour '+n);
 }

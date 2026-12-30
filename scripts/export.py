@@ -1315,8 +1315,12 @@ for num,keys in {
     974404:'JTR51 JTR52',974406:'JTR52 JTR53',974411:'JTR52',974418:'JTR50 JTR51',974420:'JTR52 JTR51'
 }.items():
     relative_birth_refs[num]=relative_death_refs[num]=keys.split()
+# Les photos et la liste des pompiers ne datent pas les actes d’état civil.
+for num,key in {974424: 'SF3833', 974425: 'SWG27991', 974426: 'SWG27990', 974427: 'SWG28327', 974428: 'SWG28326', 974429: 'SWG29638', 974430: 'SWG29637', 974431: 'SWG28135', 974432: 'SWG28134', 974433: 'SWG29635', 974434: 'SWG29636', 974435: 'SWG28502', 974436: 'SWG28501', 974437: 'SWG28337', 974438: 'SWG28338', 974439: 'SWG28720', 974440: 'SWG28721', 974441: 'SWG30106', 974442: 'SWG29617', 974443: 'SWG29618', 974444: 'SWG27977', 974445: 'SWG27978', 974446: 'SF3833', 974447: 'SF3833', 974448: 'SWG28547', 974449: 'SWG28548'}.items():
+    relative_birth_refs[num]=relative_death_refs[num]=[key]
 relative_death_refs[974204]=['RUGS1','RUGP','RUGA4']
 relative_birth_refs[965758]=['JTR4']
+relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969746 and not 965812<=i<=965948 and not 971500<=i<=971683
@@ -1394,6 +1398,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Emprunt de trente thalers')
         text_line(2,'NOTE','Michael Groß prête à Nikolaus Naumann de Neipel et à son épouse Anna Catharina Traud. Notariat de Schaumburg, 2/159–162, d’après le livre de Thalexweiler.')
     if death:event('DEAT',*death,relative_death_refs.get(i,refs))
+    if i==974436:
+        event('EVEN','FROM 10 JUL 1984 TO 24 AUG 1989','Schwarzenholz (Sarre)',['SHZN','SWG28501'])
+        text_line(2,'TYPE','Mandat local')
+        text_line(2,'NOTE','Ortsvorsteher de Schwarzenholz. Identification au mari de Paulina Wolf probable.')
     if i==974285:
         event('EVEN','FROM 1 APR 1914 TO 31 MAR 1922',refs=['JTR34'])
         text_line(2,'TYPE','Scolarité')
@@ -1441,6 +1449,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==974221:occupation(job,['SM1831'],'16 MAY 1831','Schwarzenholz (Sarre)')
     elif i==974280:occupation(job,['PLU52'],'FROM 1969','Sarrelouis (Saarlouis)')
     elif job:occupation(job,{
+        974425:['SWG27991'],974426:['SWG27990'],974427:['SWG28327'],974428:['SWG28326'],974430:['SWG29637'],974432:['SWG28134'],974433:['SWG29635'],974436:['SWG28501'],974438:['SWG28338'],974439:['SWG28720'],974441:['SWG30106'],974442:['SWG29617'],974444:['SWG27977'],974448:['SWG28547'],
         974404:['JTR52'],974406:['JTR52'],974408:['JTR32'],974416:['JTR52'],965759:['JTR32'],
         960138:['PFD26','PFD22'],960156:['PFD23','PFD26','PFD22','PFD47'],960157:['PFD46','PFD22'],
         960223:['PFD47'],975001:['PFD47'],975002:['PFD47'],960168:['PFD26','PFD47'],
