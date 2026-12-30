@@ -61777,13 +61777,18 @@
 2 SOUR @SPLU20@
 1 FAMC @F8@
 2 STAT challenged
+1 ASSO @I974280@
+2 RELA Petit-fils
+2 SOUR @SPLU52@
+2 SOUR @SPLU9@
 1 FAMS @F902108@
 1 NOTE La maison Pieper situe en 1885 la fondation du commerce par Ludwig et son épouse Johanna. Le fonds Schleiden à Sarrebruck décrit huit vues du magasin de Sarrelouis. Sur la neuvième notice, celle d’un groupe vers 1920, personne n’
 2 CONC est identifié. Le tribunal de Sarrelouis inscrit la maison Ludwig Pieper sous le n° A 396 le 21 août 1911 et nomme son propriétaire Ludwig, commerçant. L’annuaire de 1911 donne un Louis Pieper au 2 Schlächterstraße. En 1927, l
 2 CONC e commerçant Ludwig Pieper du 4 General-Wildstraße est très probablement le fondateur, vu le point de départ des obsèques. Il existe aussi un Ludwig le jeune, associé en 1920. À Dillingen, le relevé d’un bail de 1925 nomme la f
 2 CONC irme Ludwig Pieper et Eugen Levy. En 1927, l’annuaire inscrit au 59 Stummstraße Eugen Levy et un commerce de linge au nom de Franz Pieper. Il reste à comparer les inscriptions des deux entreprises au registre du commerce. À Noël 19
 2 CONC 35 et 1936, le chausseur Hecker situe sa boutique en face de la maison Pieper. En janvier 1938, Johanna Pieper née Fuhrmann annonce la mort de son mari à la suite d’un accident. Le cortège est annoncé au départ du 4 General-Wildst
-2 CONC raße. Le personnel du magasin rend hommage à son fondateur. La fraternité avec Auguste proposée par sichel57 reste à établir.
+2 CONC raße. Le personnel du magasin rend hommage à son fondateur. Le Ludwig du paquebot Bremen en 1936 est un autre homme. Il a 36 ans et nomme son épouse Meta. La chambre de commerce de la Sarre présente Hans Pieper, dirigeant à partir d
+2 CONC e 1969, comme le petit-fils du fondateur, sans préciser la génération intermédiaire. La fraternité avec Auguste proposée par sichel57 reste à établir.
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
 1 SOUR @SPMH48@
@@ -61812,6 +61817,11 @@
 1 SOUR @SPLU27@
 1 SOUR @SPLU28@
 1 SOUR @SPLU29@
+1 SOUR @SPLU30@
+1 SOUR @SPLU37@
+1 SOUR @SPLU38@
+1 SOUR @SPLU52@
+1 SOUR @SPLU67@
 1 SOUR @SPADR1@
 1 SOUR @SPADR2@
 1 SOUR @SPADR3@
@@ -61837,13 +61847,56 @@
 2 TYPE Remerciements
 2 NOTE Remerciements de Johanna et de sa famille publiés le 19 janvier.
 1 FAMS @F902108@
-1 NOTE L’arbre de sichel57 la donne pour épouse de Ludwig en 1882. Elle signe l’avis de décès de Ludwig publié le 14 janvier 1938 sous le nom de Johanna Pieper née Fuhrmann. La date du mariage reste à vérifier.
+1 NOTE Une habitante de Sarrelouis se souvenait du petit poêle à charbon autour duquel Johanna et Ludwig se réchauffaient au marché. Florian Russi rapporte son récit. L’arbre de sichel57 la donne pour épouse de Ludwig en 1882. Elle sign
+2 CONC e l’avis de décès de Ludwig publié le 14 janvier 1938 sous le nom de Johanna Pieper née Fuhrmann. La date du mariage reste à vérifier.
 1 SOUR @SPMH46@
 1 SOUR @SPMH47@
 1 SOUR @SPLU9@
 1 SOUR @SPLU10@
 1 SOUR @SPLU11@
 1 SOUR @SPLU13@
+1 SOUR @SPLU30@
+0 @I974280@ INDI
+1 NAME Hans /PIEPER/
+2 GIVN Hans
+2 SURN PIEPER
+1 SEX M
+1 BIRT
+2 DATE 31 OCT 1929
+2 SOUR @SPLU53@
+1 DEAT
+2 DATE MAR 2019
+2 SOUR @SPLU52@
+2 SOUR @SPLU53@
+1 OCCU Dirigeant du grand magasin Ludwig Pieper
+2 DATE FROM 1969
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SPLU52@
+1 EVEN
+2 DATE 1957
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SPLU52@
+2 TYPE Entrée dans le grand magasin Ludwig Pieper
+1 OCCU Vice-président de la chambre de commerce et d’industrie de la Sarre
+2 DATE FROM 1977 TO 1993
+2 SOUR @SPLU52@
+1 EVEN Y
+2 SOUR @SPLU52@
+2 TYPE Croix du Mérite de première classe de la République fédérale d’Allemagne
+1 EVEN Y
+2 SOUR @SPLU52@
+2 TYPE Médaille d’honneur de la CCI de Sarre
+1 ASSO @I902121@
+2 RELA Grand-père
+2 SOUR @SPLU52@
+2 SOUR @SPLU9@
+1 NOTE Le lien avec Willy reste hypothétique. La chambre de commerce de la Sarre dit Hans petit-fils du fondateur de 1885. Elle ne nomme pas ses parents. Après des études d’économie, il entre dans la maison en 1957 et en prend seul la dir
+2 CONC ection en 1969. Vice-président de la chambre de 1977 à 1993, il reçoit la croix du Mérite de première classe de la République fédérale d’Allemagne et la médaille d’honneur de la chambre. La revue de la chambre date sa mort d
+2 CONC u 13 mars 2019. Saarland Biografien, qui cite cette revue, donne le 12.
+1 SOUR @SPLU52@
+1 SOUR @SPLU53@
+1 SOUR @SPLU9@
+1 SOUR @SPLU54@
 0 @I902123@ INDI
 1 NAME Anne Élisabeth /MATHIEU/
 2 GIVN Anne Élisabeth
@@ -127046,4 +127099,124 @@
 1 NOTE https://www.interment.net/united-states/maine/kennebec-county/chelsea/togus-national-cemetery-east/transcription/214.php?page=2
 0 @SMLD30@ SOUR
 1 TITL New York City Municipal Archives • Manhattan, décès de Julius J. Bruhmuller, certificat n° 23333, 21 novembre 1938, recto et verso. D-M-1938-0023333
+0 @SPLU30@ SOUR
+1 TITL Bremer Passagierlisten • Bremen, 9 juillet 1936, AIII15-09.07.1936_N, feuille 1, ligne 2-10, Ludwig Pieper et la mention de Meta, transcription détaillée
+1 NOTE https://www.public-juling.de/passagierlisten/listen.php?ArchivIdent=AIII15-09.07.1936_N&abreisehafen=Bremen&ankunftshafen=New%20York&lang=de&start=1&more=607711#607711
+0 @SPLU31@ SOUR
+1 TITL Bremer Passagierlisten • Europa, 14 juin 1938, AIII15-14.06.1938-5_N, feuille 7, troisième classe, ligne 11, Jakob Pieper
+1 NOTE https://www.public-juling.de/passagierlisten/listen.php?ArchivIdent=AIII15-14.06.1938-5_N&pass=Pieper&abreisehafen=Bremen&ankunftshafen=New%20York&ID=579355&lang=de#579355
+0 @SPLU32@ SOUR
+1 TITL Bremer Passagierlisten • General von Steuben, 7 août 1939, AIII15-07.08.1939_N, feuille 9, ligne 9/19, Jakob Pieper
+1 NOTE https://www.public-juling.de/passagierlisten/listen.php?ArchivIdent=AIII15-07.08.1939_N&pass=Pieper&abreisehafen=Bremen&ankunftshafen=Gesellschaftsreise,%20Island-Norwegen%20Aug.1939&ID=685627&lang=de#685627
+0 @SPLU33@ SOUR
+1 TITL Bremer Passagierlisten • Index des passages enregistrés sous le nom de ville Saarlautern, transcriptions du projet de Brême
+1 NOTE https://www.public-juling.de/passagierlisten/passagen.php?heimatort=Saarlautern&lang=de
+0 @SPLU34@ SOUR
+1 TITL Staatsarchiv Bremen • Leitfaden zu den Auswanderungsquellen, p. 4, conservation des listes de passagers de 1920 à 1939
+1 NOTE https://www.staatsarchiv.bremen.de/sixcms/media.php/13/Leitfaden%20Auswanderungsquellen%202026-02-27.pdf#page=4
+0 @SPLU35@ SOUR
+1 TITL The Key Reporter • Été 1936, p. 95, annonce du New Weston à New York, vue 29 en bas
+1 NOTE https://www.keyreporter.org/Media/Default/PdfArchives/TKRSummer1936.pdf#page=29
+0 @SPLU36@ SOUR
+1 TITL Bundesarchiv • Bild 102-01055, Dampfer « Bremen » im Hafen, 1929, photographe inconnu, CC BY-SA 3.0 DE
+1 NOTE https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_102-01055%2C_Dampfer_%22Bremen%22_im_Hafen.jpg
+0 @SPLU37@ SOUR
+1 TITL Saarpfälzische Wirtschaftszeitung • 30 septembre 1938, n° 39, p. 706, l’adresse du grand magasin dans la colonne de gauche, détail de PLU16
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1919524088_1938/files/images/saarpfaelzische_wirtschaftszeitung_1919524088_1938_0729.tif/40,1823,1479,372/1107,/0/default.jpg
+0 @SPLU38@ SOUR
+1 TITL SULB • Einwohnerbuch der Stadt und des Kreises Saarlouis, 1953, p. 29, vue 35, les cinq lignes Pieper
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000035.tif/700,2990,735,345/857,/0/default.jpg
+0 @SPLU39@ SOUR
+1 TITL Saar-Sänger-Bund • Décembre 1933, n° 9, vue 230, réclame de Franz Pieper, deux adresses
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1909331708_1933/files/images/saarsaenger_1909331708_1933-1934_0230.tif/32,2686,2258,369/1124,/0/default.jpg
+0 @SPLU40@ SOUR
+1 TITL Saarpfälzische Wirtschaftszeitung • 19 août 1938, n° 33, p. 622, vue 645, début de la rubrique du registre du commerce
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1919524088_1938/645/-/
+0 @SPLU41@ SOUR
+1 TITL Saarpfälzische Wirtschaftszeitung • 19 août 1938, p. 623, vue 646, Veränderungen, Franz Pieper, 21 juin 1938
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1919524088_1938/files/images/saarpfaelzische_wirtschaftszeitung_1919524088_1938_0646.tif/1120,2080,1120,880/960,/0/default.jpg
+0 @SPLU42@ SOUR
+1 TITL Saarpfälzische Wirtschaftszeitung • 1ᵉʳ août 1940, n° 7, p. 134 imprimée, vue 149, quatrième supplément des adresses des entreprises de la zone évacuée
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1919524088_1940/149/-/
+0 @SPLU43@ SOUR
+1 TITL Saarpfälzische Wirtschaftszeitung • 1ᵉʳ août 1940, p. 135 imprimée, vue 150, les entreprises Franz Pieper et Ludwig Pieper
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1919524088_1940/files/images/saarpfaelzische_wirtschaftszeitung_1919524088_1940_0150.tif/60,2525,1076,296/854,/0/default.jpg
+0 @SPLU44@ SOUR
+1 TITL SULB • Handels-, Wirtschafts- und Verwaltungs-Adressbuch der Saar, 1948–1949, Dillingen, p. 24, vue 29, ligne et encart Franz Pieper
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/181813487X_1948/files/images/00000029.tif/1426,650,605,685/707,/0/default.jpg
+0 @SPLU45@ SOUR
+1 TITL SULB • Einwohnerbuch der Stadt und des Kreises Saarlouis, 1953, p. 388, vue 398, Franz à Dillingen, Ludwig à Sarrelouis
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000398.tif/56,226,754,1348/753,/0/default.jpg
+0 @SPLU46@ SOUR
+1 TITL SULB • Même annuaire de 1953, p. 410, vue 420, Franz à l’angle de la Stummstraße et de la Kelkelstraße
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000420.tif/80,950,779,506/750,/0/default.jpg
+0 @SPLU47@ SOUR
+1 TITL Nach der Schicht • 14 décembre 1952, vue 801, réclame de Noël de la maison Franz Pieper
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1867446553_1952/files/images/Nach_der_Schicht_166489573_1952_0801.tif/913,2522,897,766/691,/0/default.jpg
+0 @SPLU48@ SOUR
+1 TITL Nach der Schicht • 3 janvier 1954, vue 15, dessin des deux façades et adresses de Franz Pieper
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1867446553_1954/files/images/Nach_der_Schicht_166489573_1954_0015.tif/1844,2788,1032,813/795,/0/default.jpg
+0 @SPLU49@ SOUR
+1 TITL SULB • Branchen-Adreßbuch des Saarlandes, 1959, Sarrelouis, p. 166, vue 174, Franz, Ludwig et Wilhelm A. Pieper
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1877463558_1959/files/images/1959+Branchen-Adressbuch+des+Saarlandes_Seite_174.tif/641,2580,720,229/808,/0/default.jpg
+0 @SPLU50@ SOUR
+1 TITL Saarpfälzische Wirtschaftszeitung • 5 mai 1939, n° 18, p. 386, vue 402, Saarpfälzische Musterbetriebe, colonne droite
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1919524088_1939/files/images/saarpfaelzische_wirtschaftszeitung_1919524088_1939_0402.tif/1118,1097,1110,1397/963,/0/default.jpg
+0 @SPLU51@ SOUR
+1 TITL Deutsches Historisches Museum • LeMO, Leistungskampf der deutschen Betriebe, le concours du Front allemand du travail et les diplômes régionaux
+1 NOTE https://www.dhm.de/lemo/kapitel/ns-regime/innenpolitik/leistungskampf-der-deutschen-betriebe
+0 @SPLU52@ SOUR
+1 TITL CCI de Sarre • Hans Pieper gestorben, SaarWirtschaft, avril 2019, p. 56, première colonne, photographie de Rolf Ruppenthal, vue 74
+1 NOTE https://s3-eu-west-1.amazonaws.com/editor.production.pressmatrix.com/emags/134392/pdfs/original/b712e0fd-7db2-4e50-880b-19b4222d74f4.pdf#page=74
+0 @SPLU53@ SOUR
+1 TITL Saarland Biografien • Hans Pieper, notice n° 4314, date de décès divergente, renvoi à SaarWirtschaft
+1 NOTE http://www.saarland-biografien.de/frontend/php/ergebnis_detail.php?id=4314
+0 @SPLU54@ SOUR
+1 TITL CCI de Sarre • Richard Weber, 125ᵉ anniversaire de la maison Pieper, 29 octobre 2010, p. 2, formation et jurys
+1 NOTE https://www.saarland.ihk.de/api/media/file/3429_full.pdf#page=2
+0 @SPLU55@ SOUR
+1 TITL Mémorial de Sarrebruck • Fiche de Johanna Levy, épouse d’Eugen, notice 6113
+1 NOTE https://gedenkbuch.saarbruecken.de/fr/livre_commemoratif/page_de_d_tail_des_personnes/person-6113
+0 @SPLU56@ SOUR
+1 TITL Mémorial de Sarrebruck • Eugen Levy, notice 5988, état civil et reprise du relevé de Roland Geiger
+1 NOTE https://gedenkbuch.saarbruecken.de/en/memorial_book/person_details/person-5988
+0 @SPLU57@ SOUR
+1 TITL Archives nationales • BB/34/487, 30 novembre 1934, D458, f. 43, dernière ligne, dossier 32215 X 34, Eugène Levy
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/FRAN_0312_22752_L-medium.jpg
+0 @SPLU58@ SOUR
+1 TITL Archives nationales • BB/34/487, D458, f. 44, suite de la notice d’Eugène Levy en haut de page
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/FRAN_0312_22753_L-medium.jpg
+0 @SPLU59@ SOUR
+1 TITL Archives nationales • BB/34/487, 30 novembre 1934, D460, f. 14, première ligne, 32215 X 34, Jeanne Levy, femme Levy
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/FRAN_0312_22784_L-medium.jpg
+0 @SPLU60@ SOUR
+1 TITL Meyers Orts- und Verkehrs-Lexikon • Itzbach, tome I, p. 883, état civil de Rehlingen
+1 NOTE https://www.meyersgaz.org/place/10883056
+0 @SPLU61@ SOUR
+1 TITL Katharina Best • Unsere Heimat, 13ᵉ année, n° 3–4, 1988, Dillingen et Nalbach, traduction anglaise, conseil municipal et registre des habitants
+1 NOTE https://www.jewishgen.org/Yizkor/Dilligen-Nalbach/dil000.html#:~:text=The%20businessman%20Eugen%20Levy
+0 @SPLU62@ SOUR
+1 TITL Archives nationales • BB/34/487, D458, f. 47, date et signatures du décret
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/FRAN_0312_22756_L-medium.jpg
+0 @SPLU63@ SOUR
+1 TITL Archives nationales • BB/34/487, D460, f. 15, date et signatures du décret
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/FRAN_0312_22785_L-medium.jpg
+0 @SPLU64@ SOUR
+1 TITL Oldthing • Carte de l’école supérieure de jeunes filles à Sarrelouis, verso du lot 0052141020. Datation commerciale non vérifiée
+1 NOTE https://img.oldthing.net/i/jpg/9985/52/14/10/52141020_1_n.jpg?t=1796824917
+0 @SPLU65@ SOUR
+1 TITL Klaus Ollinger • Beiträge zur Geschichte der Heimerziehung im Saarland, fig. 11, couvent franciscain de Sarrelouis, vue 16
+1 NOTE https://www.partnerschaftliche-erziehungshilfe.de/_media/klaus_ollinger-beitraege_zur_geschichte_der_heimerziehung_im_saarland.pdf#page=16
+0 @SPLU66@ SOUR
+1 TITL Klaus Ollinger • Crédit de la figure 11, Verlag Ludwig Pieper, Saarlouis, vue 315
+1 NOTE https://www.partnerschaftliche-erziehungshilfe.de/_media/klaus_ollinger-beitraege_zur_geschichte_der_heimerziehung_im_saarland.pdf#page=315
+0 @SPLU67@ SOUR
+1 TITL Online-Handelsregister • Répertoire commercial, HRA 21066 à Sarrebruck, date d’inscription à comparer avec Sarrelouis A 396
+1 NOTE https://www.online-handelsregister.de/handelsregisterauszug/sl/Saarbruecken/HRA/21066/Ludwig-Pieper-GmbH-Co-KG
+0 @SPLU68@ SOUR
+1 TITL Saar-Nostalgie • Straßennamen und Umbenennungen, tableau de Sarrelouis. Lignes General-Wild-Straße et Kaiser-Friedrich-Ring
+1 NOTE https://www.saar-nostalgie.de/Strassennamen.htm#:~:text=Pasteur-Ring
+0 @SPLU69@ SOUR
+1 TITL SULB • Einwohnerbuch der Stadt und des Kreises Saarlouis, 1953, p. 4, vue 6, liste des rues, première colonne
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/184335764X_1953/6/-/
 0 TRLR

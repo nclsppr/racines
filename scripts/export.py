@@ -1268,6 +1268,8 @@ for i,refs in [(960474,['MZ7','MZ34']),(960476,['MZ35','MZ34']),(960477,['MZ43']
     relative_death_refs[i]=refs
 relative_death_refs.update({965909:['TYS18'],965920:['TYS30']})
 relative_birth_refs.update({960055:['CRE46','CF3','CRE02'],968032:['ROS32','PPI99']})
+relative_birth_refs[974280]=['PLU53']
+relative_death_refs[974280]=['PLU52','PLU53']
 relative_birth_refs[902122]=['PMH47']
 relative_birth_refs[960138]=['PFD23','PFD22']
 relative_death_refs[960138]=['PFD23','PFD4']
@@ -1427,6 +1429,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Hospitalisation')
         text_line(2,'NOTE','Hôpital mixte, fracture du troisième orteil droit. P 23019 donne le numéro 25 et P 13806 le 251.')
     if i==974221:occupation(job,['SM1831'],'16 MAY 1831','Schwarzenholz (Sarre)')
+    elif i==974280:occupation(job,['PLU52'],'FROM 1969','Sarrelouis (Saarlouis)')
     elif job:occupation(job,{
         960138:['PFD26','PFD22'],960156:['PFD23','PFD26','PFD22','PFD47'],960157:['PFD46','PFD22'],
         960223:['PFD47'],975001:['PFD47'],975002:['PFD47'],960168:['PFD26','PFD47'],
@@ -1509,6 +1512,13 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Services homologués, maquis Max et Vivay')
         text_line(2,'NOTE','Groupe d’Auberive, n° 1633 bis, 28 août au 30 septembre 1944. Le nom de l’adjudant semble écrit Courvoisier. L. Fontaine le rattache à Juvelize. Identification probable, sans cumul des périodes.')
         cite(['FFI52A','APC22'],2)
+    if i==974280:
+        event('EVEN','1957','Sarrelouis (Saarlouis)',['PLU52'])
+        text_line(2,'TYPE','Entrée dans le grand magasin Ludwig Pieper')
+        occupation('Vice-président de la chambre de commerce et d’industrie de la Sarre',['PLU52'],'FROM 1977 TO 1993')
+        for title in ('Croix du Mérite de première classe de la République fédérale d’Allemagne','Médaille d’honneur de la CCI de Sarre'):
+            event('EVEN',refs=['PLU52'])
+            text_line(2,'TYPE',title)
     if i==902122:
         event('EVEN','12 JAN 1938','Sarrelouis (Saarlouis)',['PLU11'])
         text_line(2,'TYPE','Annonce familiale')
@@ -2402,6 +2412,10 @@ for key,count in [(225,12),(935,10),(59,4),(974333,9)]:
 assert {'2 DATE 12 FEB 1754','2 SOUR @SJRF1@'} <= set(records['@F225@'])
 assert '1 ASSO @I974260@' in records['@I960024@'] and '1 FAMS @F974333@' not in records['@I960024@']
 assert '2 DATE 21 NOV 1938' in records['@I974262@']
+hans=records['@I974280@']
+assert '2 DATE MAR 2019' in hans and not any(l.startswith('1 FAMC ') for l in hans)
+assert '1 ASSO @I902121@' in hans and '2 RELA Grand-père' in hans
+assert len([l for l in hans if l.startswith('1 OCCU ')])==2
 assert '1 CHIL @I974200@' in records['@F43@']
 assert '1 CHIL @I974202@' in records['@F974300@']
 assert '1 CHIL @I974204@' in records['@F974301@']

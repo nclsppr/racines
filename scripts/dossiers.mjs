@@ -124,6 +124,21 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.equal(finsMaquis.map((fin,i)=>fin==='09-13'?i+1:null).filter(Boolean).join(','),'1,2,4,6,7,9,10,11,12,13');
     assert(maquis.includes('10 lignes sur 16')&&maquis.includes('eugene">11</li>')&&maquis.includes('Courvoisier'));
     for(const ref of ['FFI52A','FFI52M','FFI52G','FFI52S'])assert(maquis.includes(e(S[ref].url)));
+    assert(article.includes('href="#heritage-bremen"')&&article.includes('id="heritage-bremen"'));
+    assert(article.includes(images.bremen1929)&&article.includes('Bild 102-01055'));
+    for(const [name,section,ref] of [['bremen',54,'PLU30'],['europapieper',55,'PLU32'],['diplomepieper',56,'PLU51'],
+        ['hanspieper',57,'PLU52'],['susannepieper',58,'PLU48'],['jeannelevy',59,'PLU59'],['cartespieper',60,'PLU66']]){
+      assert.deepEqual(passagesDirects[name],['sarrelouis',section]);
+      assert(dossiers.sarrelouis.sections[section][2].includes(ref));
+      assert(pieperVoyages(section).includes(e(S[ref].url)));
+    }
+    assert(pieperVoyages(54).includes(images.bremen1929));
+    assert.deepEqual(pieper1953.map(row=>row[0]),['Jakob','Ludwig','Luise','Susanne','Wilhelm']);
+    assert.equal(new Set(pieper1953.filter(row=>row[3]).map(row=>row[2])).size,2);
+    assert(adressesPieper().includes('3 lignes sur 5')&&adressesPieper().includes(e(S.PLU68.url)));
+    for(const k of Object.keys(suitePieper))assert(dossiers.sarrelouis.sections[suitePieper[k][1]]);
+    assert(dossiers.sarrelouis.sections[58][1].includes('cinq lignes'));
+    assert(S.PLU30.url.endsWith('more=607711#607711'));
     const sarrelouis=pieperSarrelouis(),dillingen=bailDillingen();
     assert.equal(pieper1927.length,6);
     assert.equal(new Set(pieper1927.map(row=>row[2])).size,4);

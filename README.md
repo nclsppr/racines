@@ -4,6 +4,8 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## À lire
 
+**30 décembre 2026 · [Quel Ludwig Pieper part pour New York ?](https://racines.pieper.fr/#heritage-bremen)** Le prénom de Meta permet de distinguer le passager du fondateur du magasin, possible frère d’Auguste. [Les deux distinctions de Hans](https://racines.pieper.fr/recits/sarrelouis#hanspieper), [la propriétaire de 1953](https://racines.pieper.fr/recits/sarrelouis#susannepieper) et [les décrets de Jeanne et Eugène Levy](https://racines.pieper.fr/recits/sarrelouis#jeannelevy) prolongent l’enquête. [Pièces et limites](archives/Pieper-Sarrelouis-1938.md).
+
 **30 décembre 2026 · [Léa et sa nièce, 193 jours d’écart](https://racines.pieper.fr/#heritage-lea)**. Au 148, avenue Jean-Jaurès, le recenseur a noté deux vendeuses. [Trois actes de mariage](archives/Dieuze-et-Auberive.md#les-deux-vendeuses) expliquent leur parenté. L’un des mariés, [Livier Courteau](https://racines.pieper.fr/#leacourteau), figure dans l’inventaire des résistants. Le lien avec Joseph reste à établir. Pour [Joseph en 1918](https://racines.pieper.fr/#flandre1918), les itinéraires de deux divisions renforcent l’hypothèse du 425ᵉ.
 
 **29 décembre 2026 · [Du fanion de Dieuze aux registres d’Auberive](archives/Dieuze-et-Auberive.md)**. [Deux listes militaires](https://racines.pieper.fr/#maquislasalle) donnent deux périodes distinctes en 1944. La liste du maquis nomme Eugène Crouvoisier. Le registre d’Auberive semble porter « Courvoisier ». [L’élue de Guéblange](https://racines.pieper.fr/#apolline1953) portait vraisemblablement le nom de son mari. Trois actes de décès précisent les filiations de Victor Marie Stanislas, de Paul Victor et de [Jean Charles](https://racines.pieper.fr/#jeancharlesgries).
@@ -226,8 +228,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 7281 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4260 fiches, dont 1429 dans l’ascendance et 2831 parmi les proches, réparties sur 1586 familles
+- [Index des 7321 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4261 fiches, dont 1429 dans l’ascendance et 2832 parmi les proches, réparties sur 1586 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
