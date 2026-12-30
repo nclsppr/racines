@@ -47,6 +47,11 @@ for(const n of pending){
  }
 }
 const kinSections={
+ coffre1798:[87,175,974202,974204],
+ cahiersrug:[974204,974202,974203,974200,974201],
+ marrainerug:[43,42,86,87,974200,974202,965884],
+ veuvesdifferten:[965749,965748,974207,965758,965759,974208,974209,974210],
+ retourlorson:[974206,974205,965749,965748],
  soldatteterchen:[960497,960490,3116,1558,3117],
  ernestcambrai:[968023, 960375],
  alfredsaintrambert:[968031],
@@ -937,6 +942,8 @@ function couple(id){
 const parentsOf=id=>couple(id).filter(Boolean);
 // Here the grade concerns one relationship, not every event in the person's life.
 const parentReviews=new Map([
+ [21,{grade:'Probable',story:'sarre',section:6,why:'Les relevés de Wadgassen proposent Paul Trunzler et Margaretha Forster. L’acte de naissance de Joséphine Sabine en août 1867 dans la série de Differten permettrait de vérifier leurs noms.'}],
+ [43,{grade:'Probable',story:'sarre',section:215,why:'Le rôle de marraine attribué à Margaretha rapproche sa famille de celle de Sabine. Deux frères Forster restent en concurrence. Vérifier la filiation au mariage du 13 mars 1862 et le baptême du filleul en 1874.'}],
  [41,{grade:'Possible',story:'sarre',section:48,why:'L’index nomme le mari de Maria mais pas ses parents. Le relevé d’Illingen ne mentionne pas Maria parmi les deux filles recensées. Comparer les actes de 1822 et de 1852.'}],
  [83,{grade:'Possible',story:'sarre',section:65,why:'Distinguer le mari d’Agnes Brill du mari d’Eva Pusse. Vérifier les parents au baptême d’Eva vers le 2 octobre 1791.'}],
  [166,{grade:'Possible',story:'sarre',section:209,why:'Le premier mariage de Peter Heck et son remariage encadrent 1753. Le baptême de cette année à Bettingen doit encore nommer les parents.'}],

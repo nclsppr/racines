@@ -1580,7 +1580,7 @@
 2 CONC able servait de plan de travail. Deux autres naissances de septembre 1907 portent les numéros 181 et 176 à Morgenster. Le 183 relève vraisemblablement de l’ancienne numérotation du quartier. Sa correspondance avec les 24 logement
 2 CONC s de la cité reste à vérifier. Des recueils allemands écrivent Truntzler. Le lieu de décès est donné comme Emmersweiler chez Jacobs et Emweiler chez Grathwohl. Si la première lecture est exacte, le registre à consulter pour 195
 2 CONC 3 est celui de Ludweiler, conservé aux archives de Völklingen. Aucune des deux localités n’est encore retenue sur la fiche. Cinquième des huit enfants recensés de Paul Truntzler et de Margaretha Karolina Forster. Son frère Nikola
-2 CONC us naît dix-huit jours après la mort de leur père.
+2 CONC us naît dix-huit jours après la mort de leur père. Pour retrouver les actes civils de cette époque à Wadgassen, le bureau indiqué est celui de Differten.
 1 SOUR @SMGS0@
 1 SOUR @SMGS2@
 1 SOUR @SMGS6@
@@ -1635,6 +1635,8 @@
 1 SOUR @SMGS29@
 1 SOUR @SMGS31@
 1 SOUR @SMGS32@
+1 SOUR @SRUGD932@
+1 SOUR @SRUGM1@
 0 @I22@ INDI
 1 NAME Nicolas /KUPPER/
 2 GIVN Nicolas
@@ -2653,7 +2655,8 @@
 2 STAT challenged
 1 FAMS @F21@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Paul est le deuxième des sept enfants recensés à Wadgassen. Ses parents donnent à deux fils le prénom Joseph, puis à la benjamine le prénom Josephine. Sa propre fille Joséphine Sabine a quatre ans et demi à sa mort.
+1 NOTE Paul est le deuxième des sept enfants recensés à Wadgassen. Ses parents donnent à deux fils le prénom Joseph, puis à la benjamine le prénom Josephine. Sa propre fille Joséphine Sabine a quatre ans et demi à sa mort. Pour Reinhol
+2 CONC d Schlimm, il est charpentier, comme son père. Schaffhausen dépend alors du bureau de Differten pour l’état civil.
 1 SOUR @SSF3973@
 1 SOUR @SKG16@
 1 SOUR @SSF4061@
@@ -2668,6 +2671,9 @@
 1 SOUR @SSF1@
 1 SOUR @STJ21@
 1 SOUR @SSB1@
+1 SOUR @SRUG1@
+1 SOUR @SRUGD795@
+1 SOUR @SRUGM2@
 0 @I43@ INDI
 1 NAME Margaretha Karolina /FORSTER/
 2 GIVN Margaretha Karolina
@@ -2710,7 +2716,9 @@
 1 FAMS @F21@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le même mariage de 1862 donne lieu à deux lectures. Le livre des familles Büch propose le 12 février 1839 et Johann Sebastian comme père. Les arbres donnent le 12 avril et Luca Breyer retient Johann Peter. Les frères ont épousé d
-2 CONC eux femmes différentes à quelques mois d’intervalle. La filiation par Johann Sebastian reste une hypothèse. Grathwohl retient le 12 avril et Johann Sebastian. Le mariage des parents est donné le 26 ou le 27 février.
+2 CONC eux femmes différentes à quelques mois d’intervalle. La filiation par Johann Sebastian reste une hypothèse. Grathwohl retient le 12 avril et Johann Sebastian. Le mariage des parents est donné le 26 ou le 27 février. Schlimm donn
+2 CONC e le 12 février, Sebastian et Katharine Huppert. Il précise que Margaretha, épouse de Paul, habite Schaffhausen en 1874 et qu’elle est marraine de Christian Wilhelm Rug, fils de Sabine Forster. À vérifier au baptême du 22 févrie
+2 CONC r dans le registre 312/6 de Völklingen.
 1 SOUR @SKG9@
 1 SOUR @SKG10@
 1 SOUR @SKG11@
@@ -2725,6 +2733,10 @@
 1 SOUR @STJ43@
 1 SOUR @SLB4@
 1 SOUR @SLB7@
+1 SOUR @SRUG1@
+1 SOUR @SRUGS1@
+1 SOUR @SRUGV6@
+1 SOUR @SRUGV5@
 0 @I44@ INDI
 1 NAME André /KUPPER/
 2 GIVN André
@@ -3943,7 +3955,8 @@
 2 STAT challenged
 1 FAMS @F43@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Père probable de Margaretha. Son frère Johann Peter a épousé Maria Katharina Kreis le 29 mai 1827 selon la table des familles Karrenbauer.
+1 NOTE Père probable de Margaretha. Son frère Johann Peter a épousé Maria Katharina Kreis le 29 mai 1827 selon la table des familles Karrenbauer. Dans ses souvenirs, Karl Rug retient le 27 février 1827 pour le mariage. Il raconte que le cu
+2 CONC ltivateur transportait aussi du minerai jusqu’aux forges de Geislautern dans un chariot tiré par des bœufs.
 1 SOUR @SKG1@
 1 SOUR @SKG2@
 1 SOUR @SKG3@
@@ -3957,6 +3970,10 @@
 1 SOUR @SSF4@
 1 SOUR @SSF5@
 1 SOUR @SLB7@
+1 SOUR @SRUG4@
+1 SOUR @SRUGS2@
+1 SOUR @SRUGV5@
+1 SOUR @SRUGV10@
 0 @I87@ INDI
 1 NAME Katharina Elisabeth /HUPPERT/
 2 GIVN Katharina Elisabeth
@@ -3984,13 +4001,18 @@
 2 STAT challenged
 1 FAMS @F43@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le livre Büch et Grathwohl la donnent pour fille de Georg Friedrich et Katharina Elisabeth. Grathwohl propose janvier 1807. Le relevé de Zewe ne mentionne que le garçon de 1799.
+1 NOTE Le livre Büch et Grathwohl la donnent pour fille de Georg Friedrich et Katharina Elisabeth. Grathwohl propose janvier 1807. Le relevé de Zewe ne mentionne que le garçon de 1799. Son arrière-petit-fils Karl Rug évoque 1806. Schlimm d
+2 CONC onne janvier 1807. Le récit de Karl conserve le plan de sa chambre et le souvenir des jeux de ses petits-enfants au pied de son lit.
 1 SOUR @SKG11@
 1 SOUR @SSF2@
 1 SOUR @SHZ174@
 1 SOUR @SHZ175@
 1 SOUR @SSF1@
 1 SOUR @SLB8@
+1 SOUR @SRUG4@
+1 SOUR @SRUG5@
+1 SOUR @SRUGS2@
+1 SOUR @SRUGV10@
 0 @I88@ INDI
 1 NAME Gaspard /KUPPER/
 2 GIVN Gaspard
@@ -5798,12 +5820,14 @@
 2 STAT challenged
 1 FAMS @F87@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE La fille porte les prénoms de la mère, née à Engelfangen.
+1 NOTE La fille porte les prénoms de la mère, née à Engelfangen. D’après Karl Rug, le coffre de 1798 sur lequel jouait son père venait de cette Katharina Elisabetha. La date correspond à l’année de son mariage.
 1 SOUR @SKG39@
 1 SOUR @SKG41@
 1 SOUR @SHZ175@
 1 SOUR @SHZ174@
 1 SOUR @SSF2@
+1 SOUR @SRUG5@
+1 SOUR @SRUG4@
 0 @I176@ INDI
 1 NAME Jean Gaspard /KUPPER/
 2 GIVN Jean Gaspard
@@ -50263,13 +50287,18 @@
 1 BIRT
 2 DATE 5 DEC 1867
 2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR33@
 2 SOUR @SJTR4@
 1 DEAT
 2 DATE 1937
+2 SOUR @SJTR33@
 2 SOUR @SJTR4@
 1 FAMS @F964249@
-1 NOTE Peter Burg la dit fille de Johann Baltus, mineur, et de Margarethe Ballas, de Friedrichweiler.
+1 NOTE Probablement la veuve Maria Trunzler au n° 67 à Friedrichweiler en 1927. Le nom du mineur inscrit au même numéro est aussi celui de son gendre Albert Louis selon le relevé de Peter Burg.
 1 SOUR @SJTR4@
+1 SOUR @SJTR33@
+1 SOUR @SJTR35@
+1 SOUR @SJTR37@
 0 @I965750@ INDI
 1 NAME Barbara /TRUNZLER/
 2 GIVN Barbara
@@ -50455,17 +50484,20 @@
 1 SEX F
 1 BIRT
 2 DATE 1 FEB 1884
+2 PLAC Friedrichweiler, Sarre, Allemagne
 2 SOUR @SJTR4@
-2 SOUR @SJGT8@
 1 DEAT
-2 DATE 25 APR 1959
+2 DATE APR 1959
 2 SOUR @SJTR4@
-2 SOUR @SJGT8@
+2 SOUR @SJTR32@
+2 NOTE 5 ou 25 avril selon les rubriques du même relevé. Jour à vérifier.
 1 FAMC @F964247@
 2 STAT challenged
 1 FAMS @F964252@
-1 NOTE Elle porte les prénoms de sa mère. Son mariage avec Johann Remark précède d’un an ceux de ses sœurs Marie et Barbe.
+1 NOTE Le même relevé donne le 25 avril 1959 chez les Trunzler et le 5 chez les Remark. Date de naissance, parents et mariage concordent. La veuve Anna Remark du n° 68 en 1927 pourrait être elle. Vérifier le registre des décès.
 1 SOUR @SJTR4@
+1 SOUR @SJTR32@
+1 SOUR @SJTR36@
 1 SOUR @SJGT8@
 0 @I965759@ INDI
 1 NAME Johann /REMARK/
@@ -50475,9 +50507,19 @@
 1 BIRT
 2 DATE 20 JUL 1880
 2 SOUR @SJTR4@
+2 SOUR @SJTR32@
+1 DEAT
+2 DATE 20 APR 1911
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR4@
+2 SOUR @SJTR32@
+1 OCCU Mineur
+2 SOUR @SJTR4@
+2 SOUR @SJTR32@
 1 FAMS @F964252@
-1 NOTE Le relevé sarrois donne Peter Remark et Anna Burg comme parents.
+1 NOTE Le relevé le dit fils de Peter Remark et Anna Burg. Il meurt cinquante-quatre jours après Johann Josef, le dernier des trois enfants de son ménage.
 1 SOUR @SJTR4@
+1 SOUR @SJTR32@
 0 @I965760@ INDI
 1 NAME Jean Michel /KREBS/
 2 GIVN Jean Michel
@@ -74381,8 +74423,9 @@
 2 SURN FORSTER
 1 SEX F
 1 FAMS @F964290@
-1 NOTE Épouse de Johann Friedrich Rupprecht dans le relevé du mariage de 1854. Le lien avec les autres Forster reste à vérifier.
+1 NOTE Au 15 juin 1854, Schlimm rattache la femme de Johann Rupprecht aux Forster et Huppert. Il hésite entre des naissances en 1830 et en 1834. Attendre la filiation et l’âge du mariage avant de la relier à Margaretha.
 1 SOUR @SSRX8@
+1 SOUR @SRUG1@
 0 @I965885@ INDI
 1 NAME Margaretha Magdalena /KUNKEL/
 2 GIVN Margaretha Magdalena
@@ -82374,6 +82417,245 @@
 2 STAT challenged
 1 NOTE Le relevé donne Göttelborn sans autre précision.
 1 SOUR @SYIL9@
+0 @I974200@ INDI
+1 NAME Sabine Katharina /FORSTER/
+2 GIVN Sabine Katharina
+2 SURN FORSTER
+1 SEX F
+1 BIRT
+2 DATE 16 APR 1843
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRUGS1@
+2 SOUR @SRUG1@
+1 DEAT
+2 DATE 20 JAN 1916
+2 PLAC Obervölklingen, Sarre, Allemagne
+2 SOUR @SRUGS1@
+2 SOUR @SRUG1@
+1 FAMC @F43@
+2 STAT challenged
+1 FAMS @F974300@
+1 NOTE Sœur possible de Margaretha Karolina. Son fils Christian raconte son départ à quinze ans pour Sarrebruck, puis les vêtements qu’elle cousait pour tous les siens.
+1 SOUR @SRUGS1@
+1 SOUR @SRUGS2@
+1 SOUR @SRUG1@
+1 SOUR @SRUG4@
+1 SOUR @SRUG7@
+1 SOUR @SRUGA9@
+0 @I974201@ INDI
+1 NAME Karl Peter /RUG/
+2 GIVN Karl Peter
+2 SURN RUG
+1 SEX M
+1 BIRT
+2 DATE 27 JUL 1839
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRUGS1@
+2 SOUR @SRUG1@
+1 DEAT
+2 DATE 23 MAR 1900
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRUGS1@
+2 SOUR @SRUG1@
+1 FAMS @F974300@
+1 NOTE Époux de Sabine. Leur fils Christian a laissé un récit de la vie de ses parents.
+1 SOUR @SRUGS1@
+1 SOUR @SRUG1@
+1 SOUR @SRUG5@
+1 SOUR @SRUGA9@
+0 @I974202@ INDI
+1 NAME Christian Wilhelm /RUG/
+2 GIVN Christian Wilhelm
+2 SURN RUG
+1 SEX M
+1 BIRT
+2 DATE 4 FEB 1874
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRUGS1@
+2 SOUR @SRUG1@
+1 BAPM
+2 DATE 22 FEB 1874
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRUG1@
+1 DEAT
+2 DATE 8 MAR 1949
+2 SOUR @SRUGS1@
+2 SOUR @SRUG1@
+1 OCCU Chaudronnier, maître forgeron
+2 SOUR @SRUGS1@
+2 SOUR @SRUG1@
+2 SOUR @SRUG4@
+2 SOUR @SRUG5@
+2 SOUR @SRUG12@
+2 SOUR @SRUG13@
+2 SOUR @SRUGA4@
+1 FAMC @F974300@
+1 FAMS @F974301@
+1 NOTE Christian raconte les visites à sa grand-mère. Sa marraine serait Margaretha Karolina Forster, épouse de Paul Trunzler. Le récit sur la panne à Gerhard et la notice sur son intervention à Victoria pourraient décrire deux épisode
+2 CONC s distincts.
+1 SOUR @SRUGS1@
+1 SOUR @SRUG1@
+1 SOUR @SRUG4@
+1 SOUR @SRUG5@
+1 SOUR @SRUG12@
+1 SOUR @SRUG13@
+1 SOUR @SRUGA4@
+0 @I974203@ INDI
+1 NAME Karoline Sophie /DIENER/
+2 GIVN Karoline Sophie
+2 SURN DIENER
+1 SEX F
+1 BIRT
+2 DATE 8 APR 1877
+2 PLAC Bischmisheim, Sarre, Allemagne
+2 SOUR @SRUGS1@
+2 SOUR @SRUG1@
+1 DEAT
+2 DATE 9 JUN 1933
+2 PLAC Kölln, Sarre, Allemagne
+2 SOUR @SRUGS1@
+2 SOUR @SRUG1@
+1 FAMS @F974301@
+1 NOTE Karl rapporte que sa mère aidait Christian le soir en calcul et en orthographe.
+1 SOUR @SRUGS1@
+1 SOUR @SRUG1@
+1 SOUR @SRUGA4@
+1 SOUR @SRUG12@
+0 @I974204@ INDI
+1 NAME Karl Ludwig /RUG/
+2 GIVN Karl Ludwig
+2 SURN RUG
+1 SEX M
+1 BIRT
+2 DATE 5 OCT 1901
+2 SOUR @SRUGS1@
+2 SOUR @SRUGA4@
+2 SOUR @SRUGP@
+1 DEAT
+2 DATE 19 JUN 1985
+2 PLAC Püttlingen, Sarre, Allemagne
+2 SOUR @SRUGS1@
+2 SOUR @SRUGP@
+2 SOUR @SRUGA4@
+1 OCCU Pasteur et historien
+2 SOUR @SRUGA4@
+2 SOUR @SRUGS1@
+2 SOUR @SRUGP@
+2 SOUR @SRUGA3@
+2 SOUR @SRUGA7@
+2 SOUR @SRUGA9@
+2 SOUR @SRUG4@
+2 SOUR @SRUG5@
+2 SOUR @SRUG13@
+2 SOUR @SRUGC@
+1 FAMC @F974301@
+1 NOTE Né à Obervölklingen selon les archives évangéliques et Schlimm, à Püttlingen selon la ville. Il a dessiné la chambre de son arrière-grand-mère et conservé dans ses souvenirs la voix de son père. Citoyen d’honneur de Püttli
+2 CONC ngen le 11 décembre 1981.
+1 SOUR @SRUGA4@
+1 SOUR @SRUGS1@
+1 SOUR @SRUGP@
+1 SOUR @SRUGA3@
+1 SOUR @SRUGA7@
+1 SOUR @SRUGA9@
+1 SOUR @SRUG4@
+1 SOUR @SRUG5@
+1 SOUR @SRUG13@
+1 SOUR @SRUGC@
+0 @I974205@ INDI
+1 NAME Johann /TRUNZLER/
+2 GIVN Johann
+2 SURN TRUNZLER
+1 SEX M
+1 BIRT
+2 DATE 28 MAR 1901
+2 SOUR @SJTR34@
+2 SOUR @SJTR33@
+1 DEAT
+2 DATE 20 JAN 1956
+2 SOUR @SJTR34@
+2 SOUR @SJTR33@
+1 FAMC @F964249@
+2 STAT challenged
+1 FAMS @F974302@
+1 NOTE Le relevé le donne pour fils de Nikolaus et Maria Baltus. Dans l’index du récit de Pierre Lorson il est le beau-frère de l’auteur.
+1 SOUR @SJTR34@
+1 SOUR @SJTR33@
+1 SOUR @SJTR30@
+0 @I974206@ INDI
+1 NAME Margarethe /LORSON/
+2 GIVN Margarethe
+2 SURN LORSON
+1 SEX F
+1 BIRT
+2 DATE 1902
+2 SOUR @SJTR29@
+2 SOUR @SJTR30@
+1 DEAT
+2 DATE 1995
+2 SOUR @SJTR29@
+2 SOUR @SJTR30@
+1 FAMS @F974302@
+1 NOTE Margareta chez Peter Burg, Marguerite dans les souvenirs de son frère Pierre. Au printemps 1945 ils se retrouvent à Friedrichweiler, où elle lui présente ses quatre enfants.
+1 SOUR @SJTR29@
+1 SOUR @SJTR30@
+1 SOUR @SJTR28@
+1 SOUR @SJTR34@
+0 @I974207@ INDI
+1 NAME Barbara /TRUNZLER/
+2 GIVN Barbara
+2 SURN TRUNZLER
+1 SEX F
+1 BIRT
+2 DATE 15 JUN 1899
+2 SOUR @SJTR33@
+1 DEAT
+2 DATE 22 APR 1977
+2 SOUR @SJTR33@
+1 FAMC @F964249@
+2 STAT challenged
+1 NOTE Sœur probable de Johann. Le relevé la donne pour épouse d’Albert Louis. Un mineur de ce nom est inscrit au même numéro que la veuve Maria Trunzler en 1927.
+1 SOUR @SJTR33@
+1 SOUR @SJTR35@
+1 SOUR @SJTR37@
+0 @I974208@ INDI
+1 NAME Maria /REMARK/
+2 GIVN Maria
+2 SURN REMARK
+1 SEX F
+1 BIRT
+2 DATE 17 DEC 1906
+2 SOUR @SJTR4@
+1 FAMC @F964252@
+2 STAT challenged
+1 NOTE Aînée du foyer Remark et Trunzler selon la notice R1.6.5.9.4.8 de Friedrichweiler.
+1 SOUR @SJTR4@
+0 @I974209@ INDI
+1 NAME Elisabetha /REMARK/
+2 GIVN Elisabetha
+2 SURN REMARK
+1 SEX F
+1 BIRT
+2 DATE 15 SEP 1908
+2 SOUR @SJTR4@
+1 FAMC @F964252@
+2 STAT challenged
+1 NOTE Deuxième des trois enfants dans le relevé de Friedrichweiler.
+1 SOUR @SJTR4@
+0 @I974210@ INDI
+1 NAME Johann Josef /REMARK/
+2 GIVN Johann Josef
+2 SURN REMARK
+1 SEX M
+1 BIRT
+2 DATE 23 MAR 1910
+2 SOUR @SJTR4@
+1 DEAT
+2 DATE 25 FEB 1911
+2 SOUR @SJTR4@
+1 FAMC @F964252@
+2 STAT challenged
+1 NOTE Le plus jeune des trois enfants du foyer Remark et Trunzler. Son père meurt moins de deux mois plus tard selon le même relevé.
+1 SOUR @SJTR4@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -87761,6 +88043,8 @@
 0 @F964249@ FAM
 1 HUSB @I965748@
 1 WIFE @I965749@
+1 CHIL @I974205@
+1 CHIL @I974207@
 1 MARR
 2 DATE 24 OCT 1895
 2 SOUR @SJTR4@
@@ -87785,6 +88069,9 @@
 0 @F964252@ FAM
 1 HUSB @I965759@
 1 WIFE @I965758@
+1 CHIL @I974208@
+1 CHIL @I974209@
+1 CHIL @I974210@
 1 MARR
 2 DATE 19 FEB 1906
 2 SOUR @SJTR4@
@@ -93410,6 +93697,36 @@
 1 SOUR @SYIL10@
 1 SOUR @SYIL11@
 1 SOUR @SYIL8@
+0 @F974300@ FAM
+1 HUSB @I974201@
+1 WIFE @I974200@
+1 CHIL @I974202@
+1 MARR
+2 DATE 8 AUG 1867
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SRUG1@
+2 SOUR @SRUG5@
+2 SOUR @SRUGA9@
+1 SOUR @SRUG1@
+1 SOUR @SRUG5@
+1 SOUR @SRUGA9@
+0 @F974301@ FAM
+1 HUSB @I974202@
+1 WIFE @I974203@
+1 CHIL @I974204@
+1 MARR
+2 DATE 29 NOV 1900
+2 PLAC Bischmisheim, Sarre, Allemagne
+2 SOUR @SRUG1@
+2 SOUR @SRUGA4@
+1 SOUR @SRUG1@
+1 SOUR @SRUGA4@
+0 @F974302@ FAM
+1 HUSB @I974205@
+1 WIFE @I974206@
+1 SOUR @SJTR34@
+1 SOUR @SJTR30@
+1 SOUR @SJTR29@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -93782,6 +94099,8 @@
 1 SOUR @SBVL33@
 1 SOUR @SSAW40@
 1 SOUR @SBVL34@
+1 SOUR @SRUGD932@
+1 SOUR @SRUGM1@
 0 @F11@ FAM
 1 HUSB @I22@
 1 WIFE @I23@
@@ -94271,6 +94590,9 @@
 1 SOUR @SSF1@
 1 SOUR @STJ21@
 1 SOUR @SSB1@
+1 SOUR @SRUG1@
+1 SOUR @SRUGD795@
+1 SOUR @SRUGM2@
 1 SOUR @SKG11@
 1 SOUR @SKG12@
 1 SOUR @SSF7@
@@ -94281,6 +94603,9 @@
 1 SOUR @STJ43@
 1 SOUR @SLB4@
 1 SOUR @SLB7@
+1 SOUR @SRUGS1@
+1 SOUR @SRUGV6@
+1 SOUR @SRUGV5@
 0 @F22@ FAM
 1 HUSB @I44@
 1 WIFE @I45@
@@ -94793,6 +95118,7 @@
 0 @F43@ FAM
 1 HUSB @I86@
 1 WIFE @I87@
+1 CHIL @I974200@
 1 CHIL @I43@
 1 MARR
 2 DATE FEB 1827
@@ -94814,10 +95140,15 @@
 1 SOUR @SSF4@
 1 SOUR @SSF5@
 1 SOUR @SLB7@
+1 SOUR @SRUG4@
+1 SOUR @SRUGS2@
+1 SOUR @SRUGV5@
+1 SOUR @SRUGV10@
 1 SOUR @SKG11@
 1 SOUR @SHZ174@
 1 SOUR @SHZ175@
 1 SOUR @SLB8@
+1 SOUR @SRUG5@
 0 @F44@ FAM
 1 HUSB @I88@
 1 WIFE @I89@
@@ -95523,6 +95854,8 @@
 1 SOUR @SKG39@
 1 SOUR @SKG41@
 1 SOUR @SHZ175@
+1 SOUR @SRUG5@
+1 SOUR @SRUG4@
 0 @F88@ FAM
 1 HUSB @I176@
 1 WIFE @I177@
@@ -125625,4 +125958,121 @@
 0 @SPLU29@ SOUR
 1 TITL Unsere Archive • N° 63, 2018, p. 49, le fonds photographique de Karl-August Schleiden à Sarrebruck, entré en 2009
 1 NOTE https://lav.rlp.de/fileadmin/lav/Downloads/Publikationen/Unsere_Archive/Heft_63.pdf#page=49
+0 @SRUG4@ SOUR
+1 TITL Karl L. Rug • Völklinger Erinnerungen, p. 4, Johann Sebastian, les gaufres de Katharina Elisabeth et le plan de la chambre
+1 NOTE http://www.rschlimm.de/ahnen/VoelklingerErinnerungen.pdf#page=4
+0 @SRUG5@ SOUR
+1 TITL Karl L. Rug • Völklinger Erinnerungen, p. 5, Les enfants, le coffre de 1798 et le pain du boulanger
+1 NOTE http://www.rschlimm.de/ahnen/VoelklingerErinnerungen.pdf#page=5
+0 @SRUG7@ SOUR
+1 TITL Karl L. Rug • Völklinger Erinnerungen, p. 7, Le portrait de Sabine Forster et le témoignage de son fils
+1 NOTE http://www.rschlimm.de/ahnen/VoelklingerErinnerungen.pdf#page=7
+0 @SRUG12@ SOUR
+1 TITL Karl L. Rug • Völklinger Erinnerungen, p. 12, La panne à la mine Gerhard et les leçons du soir
+1 NOTE http://www.rschlimm.de/ahnen/VoelklingerErinnerungen.pdf#page=12
+0 @SRUG13@ SOUR
+1 TITL Karl L. Rug • Völklinger Erinnerungen, p. 13, Portrait de Christian Rug sur tissu, d’après deux linogravures de son fils
+1 NOTE http://www.rschlimm.de/ahnen/VoelklingerErinnerungen.pdf#page=13
+0 @SRUG1@ SOUR
+1 TITL Reinhold Schlimm • Répertoire familial, fichier KML, entrées Forster Margaretha Karolina, Forster Sabine Katharine, Trunzler Paul et Rug Christian Wilhelm
+1 NOTE http://www.rschlimm.de/ahnen/Ahnenblatt_RS_ohne_Lebende.kml
+0 @SRUGS1@ SOUR
+1 TITL Reinhold Schlimm • Ahnen nach Kekulé, p. 1, nos 10, 20, 21, 40 et 41, de Karl à Sabine
+1 NOTE http://www.rschlimm.de/ahnen/Ahnen_Schlimm_n_Kekule.pdf#page=1
+0 @SRUGS2@ SOUR
+1 TITL Reinhold Schlimm • Ahnen nach Kekulé, p. 2, nos 82 et 83, Johann Sebastian Forster et Katharine Elisabetha Huppert
+1 NOTE http://www.rschlimm.de/ahnen/Ahnen_Schlimm_n_Kekule.pdf#page=2
+0 @SRUGA3@ SOUR
+1 TITL Evangelisches Zentralarchiv Saar • Joachim Conrad, Best. 05,2 Nachlass Rug, 2024, p. 3, Copies de manuscrits de Saint-Arnual et bombardement du 5 octobre 1944
+1 NOTE https://dwevks.de/upload/upload/3/2698/Repertorium_Best._052_Nachlass_Rug.pdf?129=#page=3
+0 @SRUGA4@ SOUR
+1 TITL Evangelisches Zentralarchiv Saar • Joachim Conrad, Best. 05,2 Nachlass Rug, 2024, p. 4, Fanny, naissance de Karl et promotion de Christian à la mine Victoria en note 3
+1 NOTE https://dwevks.de/upload/upload/3/2698/Repertorium_Best._052_Nachlass_Rug.pdf?129=#page=4
+0 @SRUGA7@ SOUR
+1 TITL Evangelisches Zentralarchiv Saar • Joachim Conrad, Best. 05,2 Nachlass Rug, 2024, p. 7, Les archives du chapitre et la croix fédérale du Mérite en 1967
+1 NOTE https://dwevks.de/upload/upload/3/2698/Repertorium_Best._052_Nachlass_Rug.pdf?129=#page=7
+0 @SRUGA9@ SOUR
+1 TITL Evangelisches Zentralarchiv Saar • Joachim Conrad, Best. 05,2 Nachlass Rug, 2024, p. 9, Article 1, AZ 0, souvenirs de famille et grand-mère Sabine née Forster
+1 NOTE https://dwevks.de/upload/upload/3/2698/Repertorium_Best._052_Nachlass_Rug.pdf?129=#page=9
+0 @SRUGC@ SOUR
+1 TITL Ville de Sarrebruck • Chronique, commémoration du bombardement du 5 octobre 1944
+1 NOTE https://www.saarbruecken.de/kultur/stadtgeschichte/chronik
+0 @SRUGP@ SOUR
+1 TITL Ville de Püttlingen • Karl Ludwig Rug, citoyen d’honneur depuis le 11 décembre 1981
+1 NOTE https://www.puettlingen.de/freizeit-tourismus/kultur-geschichte/ehrenbuerger
+0 @SRUGV5@ SOUR
+1 TITL Archion • Église évangélique de Rhénanie, Völklingen 312/5, notice, 1819–1839, mariages de 1827 et baptêmes de 1839
+1 NOTE https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268720
+0 @SRUGV6@ SOUR
+1 TITL Archion • Église évangélique de Rhénanie, Völklingen 312/6, notice, baptêmes 1840–1876, dont les années 1843 et 1874
+1 NOTE https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268721
+0 @SRUGV10@ SOUR
+1 TITL Archion • Église évangélique de Rhénanie, Völklingen 312/10, notice, sépultures, à vérifier en 1842 et 1887
+1 NOTE https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268725
+0 @SJTR28@ SOUR
+1 TITL Pierre Lorson • Franco-Sarrois. Histoire d’une vie, édition de Peter Burg, chapitre 8, Réfugié, 2 juin 1945, repères 196–197 et notes 19 à 22
+1 NOTE https://peter-burg.de/wordpress/pierre-lorson-sj-texte/histoire-d-une-vie/refugie
+0 @SJTR29@ SOUR
+1 TITL Pierre Lorson • Franco-Sarrois. Histoire d’une vie, édition de Peter Burg, Enfance sarroise, note 15, les sept sœurs, Margarethe épouse Trunzler
+1 NOTE https://peter-burg.de/wordpress/pierre-lorson-sj-texte/histoire-d-une-vie/enfance-sarroise
+0 @SJTR30@ SOUR
+1 TITL Pierre Lorson • Franco-Sarrois. Histoire d’une vie, édition de Peter Burg, index des noms, Johann Trunzler, beau-frère de l’auteur
+1 NOTE https://peter-burg.de/wordpress/pierre-lorson-sj-texte/histoire-d-une-vie/personenregister
+0 @SJTR31@ SOUR
+1 TITL Pierre Lorson • Franco-Sarrois. Histoire d’une vie, édition de Peter Burg, sommaire de l’autobiographie publiée sous le nom de René Baltus
+1 NOTE https://peter-burg.de/wordpress/pierre-lorson-sj-texte/histoire-d-une-vie
+0 @SJTR32@ SOUR
+1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 5, foyer Peter Remark et Anna Burg, huitième enfant, 5 avril 1959
+1 NOTE https://peter-burg.de/wordpress/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-friedrichweiler-5
+0 @SJTR33@ SOUR
+1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 7, L1.4.7.5.2.1.1, Barbara, Johann et leurs parents Nikolaus Trunzler et Maria Baltus
+1 NOTE https://peter-burg.de/wordpress/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-friedrichweiler-7
+0 @SJTR34@ SOUR
+1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 8, L1.4.7.5.2.1.1.3, Johann Trunzler, Margareta Lorson et leurs quatre enfants
+1 NOTE https://peter-burg.de/wordpress/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-8
+0 @SJTR35@ SOUR
+1 TITL CompGen • Annuaire de la Sarre, 1927, Differten, p. 750, index de Friedrichweiler, Maria Trunzler, veuve, n° 67 · e2925e6d-bc9f-4981-b200-e33dbfe959df
+1 NOTE https://des.genealogy.net/search/show/27250800
+0 @SJTR36@ SOUR
+1 TITL CompGen • Annuaire de la Sarre, 1927, Differten, p. 750, index de Friedrichweiler, Anna Remark, veuve, n° 68 · 32e3e971-d6ef-4704-9bc2-160c591abe18
+1 NOTE https://des.genealogy.net/search/show/27249337
+0 @SJTR37@ SOUR
+1 TITL CompGen • Annuaire de la Sarre, 1927, Differten, p. 749, index de Friedrichweiler, Albert Louis, mineur, n° 67 · fb441c7c-0364-4100-9a1a-015fb94b2c78
+1 NOTE https://des.genealogy.net/search/show/27195745
+0 @SJTR38@ SOUR
+1 TITL Ville de Jœuf • Conseil municipal du 15 février 2011, § 0.1, p. 1, dénomination de la place Trunzler
+1 NOTE https://www.ville-joeuf.fr/wp-content/uploads/2015/07/cm20110215.pdf#page=1
+0 @SJTR39@ SOUR
+1 TITL Ville de Jœuf • Le Jovicien n° 62, octobre–novembre 2004, p. 2, commémoration du 12 septembre, Marcel Trunzler cité dans le discours
+1 NOTE https://www.yumpu.com/fr/document/view/10298529/le-jovicien-joeuf
+0 @SJTR40@ SOUR
+1 TITL OpenStreetMap • Place Marcel Trunzler à Jœuf, dénomination sur la carte, chemin 610807717
+1 NOTE https://www.openstreetmap.org/way/610807717
+0 @SJTR41@ SOUR
+1 TITL SHD • Inventaire GR 16 P 579638, Marcel Jean Trunzler, né à Jœuf le 17 janvier 1925, p. 394
+1 NOTE https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_T.pdf#page=394
+0 @SJTR42@ SOUR
+1 TITL SHD • Inventaire AC 21 P 684680, Marcel Trunzler, né à Jœuf le 17 janvier 1925, p. 1824
+1 NOTE https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/249.pdf#page=1824
+0 @SJTR43@ SOUR
+1 TITL Fondation pour la mémoire de la déportation • Transport du 25 février 1943, I.80, n° 6322, lieu de naissance divergent
+1 NOTE https://www.bddm.org/liv/details.php?id=I.80.
+0 @SRUGD932@ SOUR
+1 TITL Wohnplatzverzeichnis • Wadgassen, code 10044120, état civil à Differten jusqu’à fin 1920, vue 932
+1 NOTE https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=932
+0 @SRUGD795@ SOUR
+1 TITL Wohnplatzverzeichnis • Schaffhausen, code 10044120, état civil à Differten jusqu’à fin 1920, vue 795
+1 NOTE https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=795
+0 @SRUGM1@ SOUR
+1 TITL Meyers Orts- und Verkehrs-Lexikon • Wadgassen Saar, tome II p. 1050, état civil à Differten
+1 NOTE https://www.meyersgaz.org/place/21050013
+0 @SRUGM2@ SOUR
+1 TITL Meyers Orts- und Verkehrs-Lexikon • Schaffhausen, cercle de Sarrelouis, tome II p. 692, état civil à Differten
+1 NOTE https://www.meyersgaz.org/place/20692172
+0 @SRUGD9@ SOUR
+1 TITL Archion • Diocèse de Trèves, Differten, Saint-Gangolf, registre Kb 9, sépultures 1850–1914, notice
+1 NOTE https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/differten-st-gangolf/392662
+0 @SRUGD13@ SOUR
+1 TITL Bistumsarchiv Trier • Répertoire de mars 2026, Wadgassen, Maria Heimsuchung, décès Kb 13, 1863–1909, p. 436
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=438
 0 TRLR

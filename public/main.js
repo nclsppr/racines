@@ -3,7 +3,26 @@ const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll
 // French spacing: a line never starts with « ? » and never cuts a number, « n° 5 » or « 5 mars ».
 const glue=s=>s.replace(/ (?=[»?!:;])/g,'\u00a0').replace(/« /g,'«\u00a0').replace(/(\d) (?=\d{3}(?!\d))/g,'$1\u00a0').replace(/(n°|nos|p\.) (?=\d)/g,'$1\u00a0').replace(/(\d|er|ᵉʳ) (?=(?:janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)(?!\p{L}))/gu,'$1\u00a0');
 const thousands=n=>String(n).replace(/(\d)(?=(\d{3})+$)/g,'$1\u00a0');
-const e=s=>glue(String(s??'')).replace(/[<>&"']/g,x=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[x])),fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/ł/g,'l').replace(/[-.’']/g,' '),caps=s=>s.toLowerCase().replace(/(^|[- '])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase()).replace(/^Von /,'von '),nameOf=p=>[p.given,caps(p.marriedName?.includes('-')?p.marriedName:p.surname)].filter(Boolean).join(' '),short=p=>[{4:'Willy',5:'Yvette'}[p.id]||p.given.split(' ')[0],caps(p.surname)].filter(Boolean).join(' '), yr=s=>(s||'').match(/\d{4}/)?.[0]||'', fmt=s=>s?(/^(avant|vers|après|entre)/.test(s)?s:yr(s)):'',dates=p=>p.born&&p.died?[fmt(p.born)+' - '+fmt(p.died),ageAtDeath(p)].filter(Boolean).join(' · '):p.born?fmt(p.born):p.died?'† '+fmt(p.died):'', uncertain=p=>!!(p.leydinger||p.walter||p.hyp||p.fragile);
+// Ne masquer que les ancêtres dont le seul chemin passe par la filiation
+// proposée de Joséphine. Un autre chemin peut mener à la même personne.
+const trunzlerLine=(()=>{
+ const without=new Set(),above=new Set(),pending=[1];
+ while(pending.length){
+  const n=pending.pop();
+  if(!P[n]||without.has(n))continue;
+  without.add(n);
+  if(n!==21)pending.push(P[n].father,P[n].mother);
+ }
+ pending.push(P[21].father,P[21].mother);
+ while(pending.length){
+  const n=pending.pop();
+  if(!P[n]||above.has(n)||without.has(n))continue;
+  above.add(n);
+  pending.push(P[n].father,P[n].mother);
+ }
+ return above;
+})();
+const e=s=>glue(String(s??'')).replace(/[<>&"']/g,x=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[x])),fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/ł/g,'l').replace(/[-.’']/g,' '),caps=s=>s.toLowerCase().replace(/(^|[- '])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase()).replace(/^Von /,'von '),nameOf=p=>[p.given,caps(p.marriedName?.includes('-')?p.marriedName:p.surname)].filter(Boolean).join(' '),short=p=>[{4:'Willy',5:'Yvette'}[p.id]||p.given.split(' ')[0],caps(p.surname)].filter(Boolean).join(' '), yr=s=>(s||'').match(/\d{4}/)?.[0]||'', fmt=s=>s?(/^(avant|vers|après|entre)/.test(s)?s:yr(s)):'',dates=p=>p.born&&p.died?[fmt(p.born)+' - '+fmt(p.died),ageAtDeath(p)].filter(Boolean).join(' · '):p.born?fmt(p.born):p.died?'† '+fmt(p.died):'', uncertain=p=>!!(p.leydinger||p.walter||p.hyp||p.fragile||trunzlerLine.has(p.id));
 // Age at death, exact when both days are known and rounded otherwise. The baptism stands in for a missing birth.
 function ageAtDeath(p){
  const read=s=>!yr(s)||/^(avant|après|entre)/.test(s)?null:{y:+yr(s),m:months.findIndex(t=>s.includes(t)),d:+(s.match(/(\d{1,2})(?:er)? \p{L}/u)?.[1]||0),near:s.startsWith('vers')};
@@ -62,7 +81,7 @@ const color=['','#f3cf86','#6ea6cf','#dd9a4e','#5f9ed0','#8fd1d6','#eeb24a','#dd
 const pics={4:'0-1',8:'3-0',9:'2-2'}, initials=p=>[p.given[0],p.surname[0]].join(''),img=(src,alt,att='')=>`<img src="${lite[src]||images[src]}" alt="${e(alt)}" decoding="async" ${att}>`;
 const avatar=p=>`<span class="avatar" style="background:${color[branches[p.id]]}">${p.id===1?ic('mark'):pics[p.id]?img(pics[p.id],''):initials(p)}</span>`;
 const rel=p=>['','Enfants de Gérard et Chantal',p.id===2?'Père':'Mère',p.id%2?'Grand-mère':'Grand-père',p.id%2?'Arrière-grand-mère':'Arrière-grand-père'][p.generation]||'Génération '+p.generation;
-const tag=p=>p.breyer&&p.leydinger?'Parenté commune à vérifier':p.leydinger?'Parents d’Émile à confirmer':p.walter?'Parents de Rose à confirmer':p.fragile?'Chronologie incohérente':p.hyp?'Filiation de Liliane à vérifier':p.online?'Arbre en ligne à vérifier':'';
+const tag=p=>p.breyer&&p.leydinger?'Parenté commune à vérifier':p.leydinger?'Parents d’Émile à confirmer':p.walter?'Parents de Rose à confirmer':p.fragile?'Chronologie incohérente':p.hyp?'Filiation de Liliane à vérifier':trunzlerLine.has(p.id)?'Filiation de Joséphine Sabine à vérifier':p.online?'Arbre en ligne à vérifier':'';
 const ofName=name=>(/^[aeiouyhàéèêëîïôùü]/i.test(name)?'d’':'de ')+name;
 const member=(p,desc='',sosa)=>`<button class="member" data-id="${p.id}"${sosa?' data-sosa="'+sosa+'"':''}>${avatar(p)}<span><b>${e(p.id===1&&!/^(Naissance|Décès|Baptême|Inhumation)$/.test(desc)?FOUR:p.id===3||p.id===1?short(p):nameOf(p))}</b><small>${e([desc,desc==='Naissance'?p.born:desc==='Décès'?p.died:desc==='Baptême'?p.baptism:desc==='Inhumation'?p.burial:dates(p),uncertain(p)?'Piste':''].filter(Boolean).join(' · ')||rel(p))}</small></span>${ic('next')}</button>`;
 // Long lists are written a hundred rows at a time, as the reader scrolls. The button serves the keyboard.

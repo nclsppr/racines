@@ -185,6 +185,9 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.equal(actesHaguenau().split('class="absent"').length-1,3);
     assert(actesHaguenau().includes('class="mairie"><b>70</b>21 janv.'));
     for(const [section,key] of [[40,'PLR2'],[41,'RHB2'],[42,'PLZ4']])assert(dossiers.sarrelouis.sections[section][2].includes(key));
+    assert(chambreHuppert().includes(e(S.RUG4.url))&&chambreHuppert().includes(e(S.RUG5.url)));
+    assert(dossiers.sarre.sections[215][2].includes('RUGV6'));
+    assert(dossiers.originesbreyer.sections[157][2].includes('JTR43'));
     const lenzen=metiersLenzen();
     assert(lenzen.includes(images.lenzen1800)&&lenzen.includes('47 habitants')&&lenzen.includes('>45</b>'));
     assert.equal(lenzen.split('<dt>').length-1,5);
@@ -284,6 +287,7 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     christinaboschert:'SWN20',nocesarmbruster:'SWN17',magdalena1845:'SWN15',actearmbruster:'SWN27',mairesuhm:'GSU22',ecoleohlsbach:'GSU24',contratssuhm:'GSU29',permis1866:'GCH2',
     registredomicile:'RXE3',mohr1930:'MND1',neudorf1883:'MND4',dossier23834:'MND2',
     wehrden1738:'JGT1',bousdifferten:'JGT4',lorsong:'JTR11',saintcharles:'JTR5',noceslorson:'JTR4',georgtrunzler:'JGT11',
+    coffre1798:'RUG5',cahiersrug:'RUGA3',marrainerug:'RUG1',veuvesdifferten:'JTR35',retourlorson:'JTR28',placetrunzler:'JTR39',
     legionjoeuf:'JTR2',victorinekrebs:'JTR10',pierreemile:'JTR4',declarations1928:'R8X1',declarations8x:'R8X2',
     fratriespath:'BWJ12', josephhaigerach:'HSF3', kreszentiaspath:'HSF1', jakobinaspath:'HSF5', bansnordrach:'HSF8', franziskawussler:'HSF10', benediktnordrach:'HSF12', ameriquespath:'HSF16', emilemineur:'MND1', questionnaire1926:'ELC13', domicile1918:'ELC7', livresainte:'ELC1', successionjean:'LY26',
     jacquesanne:'MLE1', quatreenfantsmoyeuvre:'MLE2', edouardmoyeuvre:'MLE7', montreedmond:'MLE8', citesaintrobert:'MLE10', irenejeannine:'MLE27', albertjacques:'MLE14', marcellereifer:'MLE16',

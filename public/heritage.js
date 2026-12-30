@@ -80,6 +80,7 @@ const heritageHead=(i,anchor)=>{
 };
 function heritagePage(){
  const unions=heritageWeddings(P);
+ const viaJosephine=unions.filter(({father,mother})=>trunzlerLine.has(father)&&trunzlerLine.has(mother)).length;
  const counts=period=>heritageSeries(unions,period,'weekday').bars.map(b=>b.items.length);
  const old=counts(17),middle=counts(18),all=counts(0);
  const total=a=>a.reduce((x,y)=>x+y,0);
@@ -89,9 +90,10 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Huit histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Neuf histoires à découvrir">
  <a href="#heritage-valentin"><span>1759</span>Les cent ducats du peintre de Saint-Avold ${ic('arrow')}</a>
  <a href="#heritage-rosa"><span>1796</span>Sœur Rosa et l’abbaye épargnée ${ic('arrow')}</a>
+ <a href="#heritage-coffre"><span>1798</span>Le coffre et le jeu du rideau, une piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-soeurs"><span>1887</span>Deux sœurs épousent deux frères, une piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-lea"><span>1936</span>La tante et la nièce, 193 jours d’écart. Une piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-freres"><span>1937</span>Trois frères dans la gendarmerie. Lequel est à l’honneur à Metz&nbsp;? ${ic('arrow')}</a>
@@ -143,6 +145,13 @@ function heritagePage(){
  <p class="h-digital">Bien avant le mariage de Willy et d’Yvette, on retrouve déjà les deux familles ${heritagePassage('deuxmaisons','dans la même rue')}. En juillet 1937, pour les obsèques d’Anne Pfeiffer, la grand-mère maternelle d’Yvette, rendez-vous au 12, rue de Forbach. En janvier 1951, pour ${heritagePassage('maisonmarguerite','Marguerite, la mère de Willy')}, rendez-vous au 11. Aujourd’hui, les deux numéros se font presque face.</p>
  <p class="h-digital">En juillet 1951, Willy cherche des couvreurs au 11. En décembre, on peut y acheter un poste de radio à crédit. Deux ans plus tard, dans une réclame pour ${heritagePassage('radiola','un tourne-disques en forme de valise')}, on reconnaît le nom du mari de Jeanne, la petite sœur de Willy. Il reste à vérifier que c’est bien lui.</p>
  <p>Des années plus tard, on retrouve le nom d’Yvette rue de Forbach, cette fois au registre des entreprises de couverture. Son acte de décès la dit « commerçante retraitée ». Dans les souvenirs de la famille, c’est leur fille Marie-Jeanne qui dirige la maison après la mort de Willy.</p>
+ <h3 class="h-digital" id="heritage-coffre" tabindex="-1">Il suffit de dire «&nbsp;du pain de boulanger&nbsp;»</h3>
+ <p class="h-digital">Christian Rug, un cousin possible du côté d’Yvette, a gardé un souvenir très précis de sa grand-mère. Chez elle, à Völklingen, les enfants grimpent sur un coffre et soulèvent un coin du rideau du lit. Katharina Elisabeth les attend.</p>
+ <p class="h-digital">«&nbsp;Kss, kss&nbsp;!&nbsp;» C’est elle qui leur fait peur. Quand le jeu a assez duré, Katharina Elisabeth demande à sa fille de sortir du pain de boulanger. Aussitôt, les enfants dégagent le couvercle. Chez eux, ils ne mangent que le pain cuit à la maison.</p>
+ <div class="h-digital">${chambreHuppert()}</div>
+ <p class="h-digital">Christian a raconté la scène à son fils Karl. En la mettant par écrit, Karl précise qu’il a encore le coffre. Il porte la date de 1798, l’année où se serait mariée la mère de Katharina Elisabeth. ${heritagePassage('marrainerug','La marraine de Christian')} pourrait être Margaretha Forster, l’arrière-grand-mère d’Yvette.</p>
+ <p class="h-digital">Le 5 octobre 1944, jour des 43 ans de Karl, les bombes détruisent à Sarrebruck des manuscrits du XVIIIᵉ siècle dont ${heritagePassage('cahiersrug','il avait pris le temps de faire des copies')}. On lui doit aussi le plan d’une chambre où des enfants jouaient à se faire peur.</p>
+ ${heritageProof('Le récit de Christian, le portrait et les copies de Karl','RUG5 RUG4 RUG13 RUGS1 RUG1 RUGA3 RUGA7 RUGC')}
  <h3 class="h-digital" id="heritage-soeurs" tabindex="-1">Sept enfants, les mêmes quatre grands-parents</h3>
  <p class="h-digital">Maria Langenfeld, qui serait l’arrière-grand-mère d’Yvette, avait-elle une sœur prénommée Anna Maria&nbsp;? Chez les filles d’Anna Maria, le ${heritageLink('YIL6','livre des familles d’Illingen')} raconte une drôle d’histoire de cousins.</p>
  <p class="h-digital">Le 24 janvier 1887, Maria Hackenspiel épouse Martin Breier. Sa grande sœur Margaretha connaît déjà le marié. Cinq ans plus tôt, elle a épousé Anton, le frère de Martin. Les enfants des deux couples seront cousins germains deux fois, par leurs mères et par leurs pères.</p>
@@ -245,6 +254,7 @@ function heritagePage(){
  <p>Willy et Yvette se marient le mercredi 27 août 1952. Rose et Émile, les parents de Lucien, un mercredi d’août eux aussi, en 1928. Dans l’arbre de la famille, un autre jour revient beaucoup plus souvent.</p>
  <figure class="h-calendar"><div class="h-data">${heritageChart(unions)}</div>
  <figcaption>Une date complète par couple de l’arbre d’ascendance, en calendrier grégorien. Les ${unions.length} couples comprennent des filiations hypothétiques.<span class="h-digital"> Décochez la case pour écarter les couples dont au moins une fiche porte un avertissement de filiation ou de chronologie.</span></figcaption></figure>
+ <p class="h-digital">À elle seule, une question sur ${heritagePassage('josephine','les parents de Joséphine Sabine')} change la lecture du graphique. Sur les ${unions.length} couples mariés entre 1700 et 1999 qui y figurent, <strong>${viaJosephine} ne sont reliés à Nicolas que par elle</strong>. L’acte de naissance de 1867 permettrait de vérifier le premier lien de cette branche. Il resterait ensuite à contrôler les générations précédentes.</p>
  <p>De 1700 à 1799, on compte ${old[1]} mardis et seulement ${old[5]} samedis sur ${total(old)} mariages datés, toutes branches comprises. Au siècle suivant, on compte encore ${middle[1]} mardis sur ${total(middle)} dates. Et les vendredis&nbsp;?</p>
  <p>On en compte ${all[4]} parmi les ${unions.length} couples des trois siècles. Deux appartiennent à une mère et à sa fille. À Merlebach, le vendredi 18 octobre 1872, Marie Dor épouse Pierre Muller. Leur fille Marguerite se marie avec Auguste Pieper à Sarreguemines le vendredi 8 février 1901, d’après le tableau de famille. Ce sont les parents de Willy.</p>
  <p>Il y a même deux noces le mardi 12 février 1737. À Volmunster, le registre donne Nicolas Persem et Odile Klein. À Béning, des arbres de famille proposent cette même date pour Nicolas Muller et Anne Élisabeth Mohr. Si la seconde date se confirme, les deux Nicolas auront un autre point commun. Chacun a une fille prénommée Anne Élisabeth.</p>
@@ -255,6 +265,7 @@ function heritagePage(){
  <p>En épousant Guillaume Breyer, Marie Kupper, la mère d’Yvette, avait perdu la nationalité française. Le 5 janvier 1927, elle la retrouve le jour même où Guillaume l’obtient. En marge des ${heritagePassage('decrets','deux décrets')}, cherchez le même numéro, 15270 X 26. Le décret de Guillaume cite aussi une petite fille de deux ans, Juliette. Yvette naîtra l’année suivante. ${heritagePassage('juliettecreutzwald','Les actes de décès des deux sœurs')} donnent les mêmes parents.</p>
  <p class="h-digital">Allez maintenant à la ${heritageLink('JBV8','dernière feuille du décret de Guillaume')}. Tout en haut, une ligne manuscrite renvoie au traité de Versailles. Elle nous apprend qu’avant même ses dix-sept ans, Guillaume devait déjà avoir son domicile en Alsace-Lorraine. ${heritagePassage('foyerheerlen','Où vivait-il à neuf ans, quand sa petite sœur est née aux Pays-Bas ?')}</p>
  <h3 class="h-digital">Le 183 dans une cité de 24 logements</h3>
+ <p class="h-digital">Un autre récit nous ramène chez les Trunzler de Friedrichweiler, dont le lien avec Yvette reste à établir. Au printemps 1945, Pierre Lorson rentre en Sarre. Il vient d’apprendre la mort de sa mère. Chez ${heritagePassage('retourlorson','sa sœur Marguerite Trunzler')}, il retrouve les visages de ses sœurs enfants dans ceux de ses neveux et de sa nièce. Le temps d’un instant, il a de nouveau dix ans.</p>
  <p class="h-digital">Le 27 février 1907, à cinq heures du matin, Josephine Sabine Trunzler, la grand-mère d’Yvette, met au monde Josephina Maria. À la ligne du numéro de maison, le secrétaire de Heerlen écrit en néerlandais «&nbsp;eenhonderd drie en tachtig&nbsp;». Cent quatre-vingt-trois. Pourtant, à Morgenster, il n’y a que vingt-quatre logements. En septembre, ${heritagePassage('morgenster','deux bébés nés le même jour')} donnent un indice. L’un naît au 181, l’autre au 176. Les trois numéros suivent sans doute l’ancien usage de Heerlen. On comptait les maisons à l’échelle de tout un quartier.</p>
  <p class="h-digital">Dans la plupart de ces maisons jumelles, il fallait longer le mur pour trouver la porte, tout au fond sur le côté. Après la moisson, les ${heritagePassage('pompesmorgenster','glaneuses de Morgenster')} portaient leur grain au moulin, puis leur farine à la coopérative pour en faire du pain. C’est un souvenir du quartier. On ignore si Josephine Sabine a fait ce chemin.</p>
  ${heritageProof('La naissance de Josephina et les maisons de Morgenster','MGS0 MGS25 MGS27 MGS29 MGS15 MGS30 MGS31')}

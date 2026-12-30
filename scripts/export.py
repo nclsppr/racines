@@ -1287,6 +1287,16 @@ relative_death_refs.update({
 })
 relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
+# Préserver les sources propres à chaque événement des proches.
+for num,keys in {
+    965758:'JTR4 JTR32',965759:'JTR4 JTR32',965749:'JTR33 JTR4',
+    974200:'RUGS1 RUG1',974201:'RUGS1 RUG1',974202:'RUGS1 RUG1',
+    974203:'RUGS1 RUG1',974204:'RUGS1 RUGA4 RUGP',974205:'JTR34 JTR33',
+    974206:'JTR29 JTR30',974207:'JTR33'
+}.items():
+    relative_birth_refs[num]=relative_death_refs[num]=keys.split()
+relative_death_refs[974204]=['RUGS1','RUGP','RUGA4']
+relative_birth_refs[965758]=['JTR4']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969746 and not 965812<=i<=965948 and not 971500<=i<=971683
@@ -1341,12 +1351,14 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'SURN',married)
         cite([{965949:'CIV29P',960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',965700:'YKM36',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,relative_birth_refs.get(i,refs))
+    if i==974202:event('BAPM','22 FEB 1874','Völklingen (Sarre)',['RUG1'])
     if i==965039:text_line(2,'NOTE','Vers 1686 selon l’index de Limbach. Le foyer 2996 de Thalexweiler donne seulement une naissance avant 1700.')
     if i in (965039,965044):
         event('EVEN','27 NOV 1732',refs=['THAL132'])
         text_line(2,'TYPE','Emprunt de trente thalers')
         text_line(2,'NOTE','Michael Groß prête à Nikolaus Naumann de Neipel et à son épouse Anna Catharina Traud. Notariat de Schaumburg, 2/159–162, d’après le livre de Thalexweiler.')
     if death:event('DEAT',*death,relative_death_refs.get(i,refs))
+    if i==965758:text_line(2,'NOTE','5 ou 25 avril selon les rubriques du même relevé. Jour à vérifier.')
     if i==902121:text_line(2,'NOTE','L’avis familial est daté du 12 janvier. L’acte de décès reste à lire pour contrôler le jour et le lieu exacts.')
     if i==965453:text_line(2,'NOTE','Acte n° 87 du 22 février 1943. Décès à 11 h au Krankenstift Scheibe.')
     if i in (965453,965807):
@@ -2341,6 +2353,12 @@ added_families+=3+len(vallee.families)+len(parentes.unions)
 for i,f,doubt,*_ in parentes.people:
     assert ('2 STAT challenged' in records[f'@I{i}@'])==doubt
     if f:assert f'1 CHIL @I{i}@' in records[f'@F{f}@']
+assert '2 DATE APR 1959' in records['@I965758@']
+assert '2 DATE 25 APR 1959' not in records['@I965758@']
+assert '1 CHIL @I974200@' in records['@F43@']
+assert '1 CHIL @I974202@' in records['@F974300@']
+assert '1 CHIL @I974204@' in records['@F974301@']
+assert '1 CHIL @I974205@' in records['@F964249@']
 assert {'1 FAMC @F14@','2 SOUR @SHAG76@','2 TYPE Médaille militaire'} <= set(records['@I960040@'])
 assert {'1 FAMC @F15@','2 DATE 21 JAN 1973','2 SOUR @SHAG73@'} <= set(records['@I967042@'])
 assert {'1 HUSB @I967053@','1 WIFE @I967042@','1 SOUR @SHAG73@'} <= set(records['@F967521@'])

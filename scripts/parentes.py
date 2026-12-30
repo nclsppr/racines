@@ -1379,7 +1379,7 @@ people.extend([
  (965746,964248,True,'Nikolaus','TRUNZLER','M',('7 FEB 1910',''),None,'','JTR4 JTR2','Le relevé de Friedrichweiler le place avant Peter Emil. Seul ce dernier apparaît sur la feuille de 1923. L’absence de Nikolaus dans le décret ne renseigne pas sur son sort.'),
  (965747,964248,True,'Pierre Émile','TRUNZLER','M',('13 MAR 1911',FRW_TR),None,'','JTR2 JTR3 JTR4 JTR17 JTR18 JTR19','Le décret de 1923 établit qu’il est le fils de Georges. Le lien avec Victorine Krebs repose sur le relevé de Peter Burg. Sous le prénom Peter Emil, celui-ci indique un mariage le 19 août 1933 à Jœuf, puis un divorce le 30 octobre 1946 devant le tribunal de Briey. L’épouse reste à identifier. On ignore si l’Émile Trunzler de onze ans dont parle le journal de juillet 1922 est le fils de Georges.'),
  (965748,964247,True,'Nikolaus','TRUNZLER','M',('19 NOV 1870',DIFF_TR),('1926',''),'','JTR4 JGT8','Il porte le prénom de son père. Le relevé de Friedrichweiler donne son mariage avec Maria Baltus en octobre 1895.'),
- (965749,None,False,'Maria','BALTUS','F',('5 DEC 1867',FRW_TR),('1937',''),'','JTR4','Peter Burg la dit fille de Johann Baltus, mineur, et de Margarethe Ballas, de Friedrichweiler.'),
+ (965749,None,False,'Maria','BALTUS','F',('5 DEC 1867',FRW_TR),('1937',''),'','JTR4 JTR33 JTR35 JTR37','Probablement la veuve Maria Trunzler au n° 67 à Friedrichweiler en 1927. Le nom du mineur inscrit au même numéro est aussi celui de son gendre Albert Louis selon le relevé de Peter Burg.'),
  (965750,964247,True,'Barbara','TRUNZLER','F',('24 MAR 1872',DIFF_TR),('6 JUN 1872',''),'','JTR4 JGT8','Le relevé sarrois mentionne deux petites filles du même prénom dans la famille. Celle-ci meurt à deux mois.'),
  (965751,964247,True,'Maria','TRUNZLER','F',('16 APR 1873',''),('6 APR 1874',''),'','JTR4 JGT8','Elle meurt dix jours avant son premier anniversaire selon Peter Burg. Une autre Maria naît en 1877.'),
  (965752,964247,True,'Georg','TRUNTZLER','M',('10 JAN 1875',WA),('10 JUN 1876',WA),'','JGT11 JGT8 JGT10 JTR4','Kurt Grathwohl distingue deux Georg nés le 10 janvier, à sept ans d’écart. Le premier, mort à dix-sept mois, manque dans la liste des huit enfants de Peter Burg. Son existence reste à vérifier sur l’acte.'),
@@ -1388,8 +1388,8 @@ people.extend([
  (965755,964247,True,'Barbe','TRUNZLER','F',('7 AUG 1879','Petite-Rosselle'),('9 AUG 1972',''),'','JTR11 JTR9 JTR4 JTR5','Barbara dans le relevé sarrois, née à Saint-Charles. Le relevé mosellan retrouve Barbe et Élisabeth la même année. Les deux actes restent à comparer.'),
  (965756,None,False,'Johann Peter','LORSON','M',('16 FEB 1877',''),('2 SEP 1938',''),'Mineur et ouvrier forestier','JTR4','Il serait le frère cadet de Johann Lorson. Peter Burg donne les mêmes parents aux deux époux des sœurs Trunzler.'),
  (965757,964247,True,'Élisabeth','TRUNZLER','F',('1879','Petite-Rosselle'),('20 APR 1881',''),'','JTR11 JTR9 JGT12 JTR4 JTR5','1879 dans les résultats de la recherche par les deux parents et chez Grathwohl. Peter Burg donne 1880 pour la naissance et le 20 avril 1881 pour le décès. Le rapprochement et l’année restent à vérifier.'),
- (965758,964247,True,'Anna Maria','TRUNZLER','F',('1 FEB 1884',''),('25 APR 1959',''),'','JTR4 JGT8','Elle porte les prénoms de sa mère. Son mariage avec Johann Remark précède d’un an ceux de ses sœurs Marie et Barbe.'),
- (965759,None,False,'Johann','REMARK','M',('20 JUL 1880',''),None,'','JTR4','Le relevé sarrois donne Peter Remark et Anna Burg comme parents.'),
+ (965758,964247,True,'Anna Maria','TRUNZLER','F',('1 FEB 1884',FRW_TR),('APR 1959',''),'','JTR4 JTR32 JTR36 JGT8','Le même relevé donne le 25 avril 1959 chez les Trunzler et le 5 chez les Remark. Date de naissance, parents et mariage concordent. La veuve Anna Remark du n° 68 en 1927 pourrait être elle. Vérifier le registre des décès.'),
+ (965759,None,False,'Johann','REMARK','M',('20 JUL 1880',''),('20 APR 1911',FRW_TR),'Mineur','JTR4 JTR32','Le relevé le dit fils de Peter Remark et Anna Burg. Il meurt cinquante-quatre jours après Johann Josef, le dernier des trois enfants de son ménage.'),
  (965760,None,False,'Jean Michel','KREBS','M',('ABT 1846',''),None,'','JTR12 JTR10 JTR4','Johann Michel dans le relevé de Friedrichweiler. L’année approchée vient du résultat de la recherche par Anne Lauer à Créhange en 1888.'),
  (965761,None,False,'Anne','LAUER','F',None,None,'','JTR10 JTR4 JTR12','Peter Burg donne Anna Lauer pour mère de Viktorina. On retrouve Victorine en cherchant les deux parents sous leurs prénoms français.'),
 ])
@@ -2325,7 +2325,7 @@ people.extend([
  (965881,964286,True,'Peter Andreas','RUPPRECHT','M',('22 APR 1831',VO),('12 OCT 1900',VO),'','SRX8','Mariage avec Margaretha Magdalena Kunkel en juin 1856.'),
  (965882,964286,True,'Jakob Sebastian','RUPPRECHT','M',('15 SEP 1833',VO),('23 DEC 1833',VO),'','SRX8','Baptisé le 19 septembre 1833.'),
  (965883,964286,True,'Jakob','RUPPRECHT','M',('11 MAY 1835',VO),('11 FEB 1838',VO),'','SRX8','Le prénom est imprimé Jokob dans le livre Reppert.'),
- (965884,None,False,'Louisa Katharina','FORSTER','F',None,None,'','SRX8','Épouse de Johann Friedrich Rupprecht dans le relevé du mariage de 1854. Le lien avec les autres Forster reste à vérifier.'),
+ (965884,None,False,'Louisa Katharina','FORSTER','F',None,None,'','SRX8 RUG1','Au 15 juin 1854, Schlimm rattache la femme de Johann Rupprecht aux Forster et Huppert. Il hésite entre des naissances en 1830 et en 1834. Attendre la filiation et l’âge du mariage avant de la relier à Margaretha.'),
  (965885,None,False,'Margaretha Magdalena','KUNKEL','F',None,None,'','SRX8','Épouse de Peter Andreas dans le relevé du mariage de 1856.'),
  (965886,964288,True,'Katharina Margaretha','RUPPRECHT','F',('21 JUL 1816',VO),('25 SEP 1852',VO),'','SRX8','Les trois premières naissances de son foyer sont à Bous, les suivantes à Völklingen. Après son décès, son mari épouse sa sœur Sophie.'),
  (965887,964288,True,'Georg Friedrich','RUPPRECHT','M',('1 AUG 1819',VO),('9 JUN 1865',VO),'','SRX8','Le livre lui donne la même date de décès qu’à son frère Johann Sebastian. Une vérification des deux actes est nécessaire.'),
@@ -2875,4 +2875,25 @@ unions.extend([
     (974109, 974019, 974020, '8 JUN 1869', 'Landsweiler-Reden (Sarre)', 'YIL20 YIL21'),
     (974110, 974019, 974012, '3 FEB 1885', 'Landsweiler, Schiffweiler (Sarre)', 'YIL12 YIL20 YIL10'),
     (974111, 974022, 974021, '31 DEC 1903', 'Illingen (Sarre)', 'YIL10 YIL11 YIL8'),
+])
+
+# Völklingen et Friedrichweiler. Les liens proposés dans les compilations
+# restent signalés comme hypothèses, y compris les fratries collatérales.
+people.extend([
+ (974200,43,True,'Sabine Katharina','FORSTER','F',('16 APR 1843',VO),('20 JAN 1916','Obervölklingen (Sarre)'),'','RUGS1 RUGS2 RUG1 RUG4 RUG7 RUGA9','Sœur possible de Margaretha Karolina. Son fils Christian raconte son départ à quinze ans pour Sarrebruck, puis les vêtements qu’elle cousait pour tous les siens.'),
+ (974201,None,False,'Karl Peter','RUG','M',('27 JUL 1839',VO),('23 MAR 1900',VO),'','RUGS1 RUG1 RUG5 RUGA9','Époux de Sabine. Leur fils Christian a laissé un récit de la vie de ses parents.'),
+ (974202,974300,False,'Christian Wilhelm','RUG','M',('4 FEB 1874',VO),('8 MAR 1949',''),'Chaudronnier, maître forgeron','RUGS1 RUG1 RUG4 RUG5 RUG12 RUG13 RUGA4','Christian raconte les visites à sa grand-mère. Sa marraine serait Margaretha Karolina Forster, épouse de Paul Trunzler. Le récit sur la panne à Gerhard et la notice sur son intervention à Victoria pourraient décrire deux épisodes distincts.'),
+ (974203,None,False,'Karoline Sophie','DIENER','F',('8 APR 1877','Bischmisheim (Sarre)'),('9 JUN 1933','Kölln (Sarre)'),'','RUGS1 RUG1 RUGA4 RUG12','Karl rapporte que sa mère aidait Christian le soir en calcul et en orthographe.'),
+ (974204,974301,False,'Karl Ludwig','RUG','M',('5 OCT 1901',''),('19 JUN 1985','Püttlingen (Sarre)'),'Pasteur et historien','RUGA4 RUGS1 RUGP RUGA3 RUGA7 RUGA9 RUG4 RUG5 RUG13 RUGC','Né à Obervölklingen selon les archives évangéliques et Schlimm, à Püttlingen selon la ville. Il a dessiné la chambre de son arrière-grand-mère et conservé dans ses souvenirs la voix de son père. Citoyen d’honneur de Püttlingen le 11 décembre 1981.'),
+ (974205,964249,True,'Johann','TRUNZLER','M',('28 MAR 1901',''),('20 JAN 1956',''),'','JTR34 JTR33 JTR30','Le relevé le donne pour fils de Nikolaus et Maria Baltus. Dans l’index du récit de Pierre Lorson il est le beau-frère de l’auteur.'),
+ (974206,None,False,'Margarethe','LORSON','F',('1902',''),('1995',''),'','JTR29 JTR30 JTR28 JTR34','Margareta chez Peter Burg, Marguerite dans les souvenirs de son frère Pierre. Au printemps 1945 ils se retrouvent à Friedrichweiler, où elle lui présente ses quatre enfants.'),
+ (974207,964249,True,'Barbara','TRUNZLER','F',('15 JUN 1899',''),('22 APR 1977',''),'','JTR33 JTR35 JTR37','Sœur probable de Johann. Le relevé la donne pour épouse d’Albert Louis. Un mineur de ce nom est inscrit au même numéro que la veuve Maria Trunzler en 1927.'),
+ (974208,964252,True,'Maria','REMARK','F',('17 DEC 1906',''),None,'','JTR4','Aînée du foyer Remark et Trunzler selon la notice R1.6.5.9.4.8 de Friedrichweiler.'),
+ (974209,964252,True,'Elisabetha','REMARK','F',('15 SEP 1908',''),None,'','JTR4','Deuxième des trois enfants dans le relevé de Friedrichweiler.'),
+ (974210,964252,True,'Johann Josef','REMARK','M',('23 MAR 1910',''),('25 FEB 1911',''),'','JTR4','Le plus jeune des trois enfants du foyer Remark et Trunzler. Son père meurt moins de deux mois plus tard selon le même relevé.'),
+])
+unions.extend([
+ (974300,974201,974200,'8 AUG 1867',VO,'RUG1 RUG5 RUGA9'),
+ (974301,974202,974203,'29 NOV 1900','Bischmisheim (Sarre)','RUG1 RUGA4'),
+ (974302,974205,974206,None,None,'JTR34 JTR30 JTR29'),
 ])

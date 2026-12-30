@@ -543,7 +543,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .mothers-list>div{color:var(--muted);font:400 14px/1.4 Barlow,sans-serif}
 .mothers-list>div a{display:inline}
 @media(max-width:420px){.mothers-list table{font-size:14px}.mothers-list th,.mothers-list td{padding-inline:2px}.mothers-list td:last-child{width:29%}}
-#heritage-soeurs,#heritage-lea,#heritage-freres,#heritage-august{margin-top:42px;padding-top:24px;border-top:1px solid var(--line)}
+#heritage-coffre,#heritage-soeurs,#heritage-lea,#heritage-freres,#heritage-august{margin-top:42px;padding-top:24px;border-top:1px solid var(--line)}
 .ill-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;text-align:left;margin:16px 0 0}
 .ill-cols b{font:600 19px/1.2 var(--big)}
 .ill-cols a{margin:4px 0 10px;font-size:15px}
@@ -1092,6 +1092,11 @@ main :focus:not(:focus-visible){outline:none}
 .h-link{display:inline;color:var(--link);text-decoration:underline;text-underline-offset:3px;text-align:inherit}
 .heritage a,.heritage .h-link{text-decoration-thickness:1px}
 .heritage :is(a,.h-link):hover{text-decoration-thickness:2px}
+.room-rug{margin:24px auto;text-align:left;max-width:580px}
+.room-rug svg{display:block;width:100%;height:auto;background:#fbf5e8;border-radius:4px}
+.room-rug figcaption{font:400 15px/1.45 Barlow,Arial,sans-serif;color:var(--muted);margin:10px 0 0}
+.room-rug figcaption a{color:var(--link);text-underline-offset:3px}
+.room-rug a:focus-visible{outline:2px solid currentColor}
 .h-proof{color:var(--muted);border-top:1px solid var(--line);margin-top:32px}
 .h-proof summary{padding:14px 0;font-weight:600;color:var(--link);font-size:16px}
 .h-leaf blockquote{margin:40px 0;font:400 italic clamp(28px,2.7vw,40px)/1.18 var(--read);color:var(--link)}

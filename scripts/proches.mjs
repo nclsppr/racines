@@ -247,6 +247,23 @@ assert.equal(relatives[974022].given,relatives[974025].given);
 assert.notEqual(relatives[974022].born,relatives[974025].born);
 assert(naissancesIllingen().includes('5 sur 7'));
 assert.equal(P[41].birth,'MAY 1822');
+assert(!uncertain(P[21])&&uncertain(P[87])&&uncertain(P[175]));
+assert(!trunzlerLine.has(20)&&!trunzlerLine.has(41));
+assert([...trunzlerLine].every(n=>P[n].saar));
+pistes=false;
+assert(allowed(21)&&!allowed(43)&&!allowed(87));
+pistes=true;
+assert.equal(treeStatus(86,43),'Filiation probable');
+assert.equal(treeStatus(42,21),'Filiation probable');
+assert.equal(relatives[965758].died,'avril 1959');
+assert.deepEqual(parentsOf(974200),[86,87]);
+assert.deepEqual(parentsOf(974202),[974201,974200]);
+assert.deepEqual(parentsOf(974204),[974202,974203]);
+assert.deepEqual(parentsOf(974205),[965748,965749]);
+for(let n=974200;n<=974210;n++){
+ assert(familyTrail.get(n).possible,'Lien aux Breyer à vérifier pour '+n);
+ assert(Object.values(kinSections).some(ids=>ids.includes(n)),'Récit absent pour '+n);
+}
 for(const [id,review] of parentReviews){
  assert(dossiers[review.story].sections[review.section][2].length);
  assert(reviewNote(id).includes(review.grade.toLowerCase()));
