@@ -1,7 +1,8 @@
-# Les images et les polices restent un jour dans le navigateur, qui vérifie ensuite sans faire attendre.
+# Le navigateur garde les images et les polices. Après dix minutes, il les montre tout de suite et vérifie ensuite.
+# Pas plus de dix minutes : juste après une publication, une image neuve peut manquer, et cette absence serait retenue aussi.
 # Les pages, les scripts et le style sont contrôlés à chaque visite. Le film aussi, car ses morceaux doivent rester ensemble.
 /assets/*
-  Cache-Control: public, max-age=86400, stale-while-revalidate=2592000
+  Cache-Control: public, max-age=600, stale-while-revalidate=2592000
 /assets/film/*
   ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate

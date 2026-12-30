@@ -38,11 +38,7 @@ jobs:
           tar --extract --file "$RUNNER_TEMP/film.tar" --directory public/assets/film
           test -s public/assets/film/film.m3u8
       - name: Relier la page aux scripts et au style de cette version
-        run: |
-          sed -E -i "s@((src|href)=\"[a-zA-Z0-9_./-]+\.(js|css))\"@\1?version=$GITHUB_SHA\"@g" public/index.html
-          for file in data.js branches.js proches.js familles.js heritage.js style.css; do
-            grep -Fq "\"$file?version=$GITHUB_SHA\"" public/index.html
-          done
+        run: node scripts/empreintes.mjs public
       # Un lien vers un récit montre son titre et son image. Sans ces pages, le site fonctionne quand même.
       - name: Écrire une page par récit
         run: node scripts/recits.mjs public || echo "::warning::Les pages des récits n'ont pas été écrites. Lancer node scripts/recits.mjs pour voir pourquoi."
@@ -53,14 +49,17 @@ jobs:
         run: npx --yes cf@1.4.0 deploy public
       - name: Contrôler les deux domaines
         run: |
+          sert() { curl --silent --show-error --fail --max-time 10 "https://$1/$2" | cmp -s "public/$3" -; }
+          complet() {
+            sert "$1" "?version=$GITHUB_SHA" index.html || return 1
+            if [ -f public/recits/lucien.html ]; then sert "$1" "recits/lucien?version=$GITHUB_SHA" recits/lucien.html || return 1; fi
+            for file in $(grep -oE '"[a-zA-Z0-9_./-]+\.(js|css)\?version=[0-9a-f]+"' public/index.html | tr -d '"'); do
+              sert "$1" "$file" "${file%%\?*}" || return 1
+            done
+          }
           for site in racines.pieper.fr racines.nicolaspieper.com; do
             for i in {1..12}; do
-              if curl --silent --show-error --fail --max-time 10 "https://$site/?version=$GITHUB_SHA" | cmp -s public/index.html - &&
-                 curl --silent --show-error --fail --max-time 10 "https://$site/data.js?version=$GITHUB_SHA" | cmp -s public/data.js - &&
-                 { [ ! -f public/recits/lucien.html ] || curl --silent --show-error --fail --max-time 10 "https://$site/recits/lucien?version=$GITHUB_SHA" | cmp -s public/recits/lucien.html -; }; then
-                echo "$site sert la page et les données attendues"
-                break
-              fi
+              if complet "$site"; then echo "$site sert la page, ses scripts et ses récits"; break; fi
               if [ "$i" = 12 ]; then echo "::error::Vérifier la publication sur $site"; exit 1; fi
               sleep 5
             done

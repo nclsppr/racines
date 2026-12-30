@@ -58,6 +58,22 @@
 <link rel="preload" href="assets/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/barlow-500.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+// On a weak connection a file can go missing. In the minute after an update it may not match the page, and the browser refuses it.
+// Try again, a little later each time, then say so.
+addEventListener('error',({target})=>{
+ if(target.tagName==='IMG'){
+  const n=+target.dataset.again||0;
+  if(n<2&&/^http/.test(target.src))setTimeout(()=>{target.dataset.again=n+1;target.src=target.src.split('?')[0]+'?again='+(n+1)},[1500,8000][n]);
+  return;
+ }
+ if(window.again||target.tagName!=='SCRIPT'&&target.rel!=='stylesheet')return;
+ window.again=true;
+ let tries=3;try{tries=+sessionStorage.getItem('retry')||0;sessionStorage.setItem('retry',tries+1)}catch{}
+ if(tries<3)setTimeout(()=>location.reload(),[200,2500,7000][tries]);
+ else (function tell(){const lost=document.getElementById('lost');if(lost)lost.hidden=false;else setTimeout(tell,200)})();
+},true);
+</script>
 <link rel="stylesheet" href="style.css">
 <script>
 // A tap made while the site is still loading is answered as soon as it is ready, and nothing scrolls under the reader's finger.
@@ -251,14 +267,6 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 </template>
 <p id="lost" hidden>Une partie du site s’est perdue en route. <a href="">Réessayer</a></p>
-<script>
-// On a weak connection a file can go missing and leave the page half empty. Try once more, then say so.
-addEventListener('error',ev=>{
- if(ev.target.tagName!=='SCRIPT')return;
- let tried=true;try{tried=sessionStorage.getItem('retry');sessionStorage.setItem('retry','1')}catch{}
- if(tried)document.getElementById('lost').hidden=false;else location.reload();
-},true);
-</script>
 <script src="assets/three.min.js"></script>
 <script src="data.js"></script>
 <script src="images.js"></script>

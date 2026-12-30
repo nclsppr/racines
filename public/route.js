@@ -169,4 +169,4 @@ document.documentElement.classList.remove('opening');
 removeEventListener('click',window.tap,true);
 if(window.tapped)(window.tapped.isConnected?window.tapped:twinOf(window.tapped))?.click();
 // Everything has arrived: the next lost file gets its own second chance.
-try{sessionStorage.removeItem('retry')}catch{}
+if(!window.again)try{sessionStorage.removeItem('retry')}catch{}
