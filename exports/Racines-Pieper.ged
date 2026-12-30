@@ -85747,14 +85747,23 @@
 1 SOUR @SMLD32@
 1 SOUR @SMLD41@
 0 @I974517@ INDI
-1 NAME Ethel /PARKER/
-2 GIVN Ethel
+1 NAME Ethel Florence /PARKER/
+2 GIVN Ethel Florence
 2 SURN PARKER
 1 SEX F
+1 BIRT
+2 DATE 5 JAN 1889
+2 SOUR @SMLD49@
+1 DEAT
+2 DATE 26 MAR 1975
+2 SOUR @SMLD49@
 1 FAMS @F974378@
-1 NOTE De Hatley selon la notice de John. Ne pas la confondre avec leur fille Ethel. Ni le lieu ni la date du mariage ne sont établis.
+1 FAMS @F974395@
+1 NOTE De Hatley selon la notice de John. Les deux dates viennent du relevé de Saint James, où Ethel figure avec ses deux époux. À distinguer de sa fille Ethel. Ni le lieu ni la date des mariages ne sont établis.
 1 SOUR @SMLD11@
 1 SOUR @SMLD39@
+1 SOUR @SMLD49@
+1 SOUR @SMLD50@
 0 @I974518@ INDI
 1 NAME Marie Virginie /GUÉPRATTE/
 2 GIVN Marie Virginie
@@ -86508,6 +86517,191 @@
 1 NOTE Il a 26 ans lors de son mariage avec Héloïse Prudence Fritz.
 1 SOUR @SAVE8@
 1 SOUR @SAVE9@
+0 @I974561@ INDI
+1 NAME Anna /CHISHOLM/
+2 GIVN Anna
+2 SURN CHISHOLM
+1 SEX F
+1 BIRT
+2 DATE ABT 1886
+2 PLAC Canada
+2 SOUR @SMLD16@
+1 FAMS @F974392@
+1 NOTE En 1910, Anna a 24 ans. Daniel Chisholm est donné comme beau-frère du chef de famille. La notice de son mari en 1959 précise son nom de naissance.
+1 SOUR @SMLD16@
+1 SOUR @SMLD20@
+0 @I974562@ INDI
+1 NAME Harold B. /BRUHMULLER/
+2 GIVN Harold B.
+2 SURN BRUHMULLER
+1 SEX M
+1 BIRT
+2 DATE ABT 1910
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD16@
+2 SOUR @SMLD47@
+1 DEAT
+2 DATE BEF 10 MAY 1983
+2 PLAC Derry, New Hampshire, États-Unis
+2 SOUR @SMLD48@
+1 OCCU Responsable des travaux de peinture dans un arsenal de la marine
+2 DATE 1950
+2 SOUR @SMLD47@
+1 FAMC @F974392@
+1 NOTE Nourrisson en 1910, quarante ans en 1950. L’adresse de Malden concorde avec celle du fils d’August cité en 1959 et celle de l’index de la bibliothèque. Son décès est annoncé le 9 mai 1983.
+1 SOUR @SMLD16@
+1 SOUR @SMLD20@
+1 SOUR @SMLD47@
+1 SOUR @SMLD48@
+1 SOUR @SMLD54@
+0 @I974563@ INDI
+1 NAME Joseph D. /BRUHMULLER/
+2 GIVN Joseph D.
+2 SURN BRUHMULLER
+1 SEX M
+1 RESI
+2 DATE 1950
+2 PLAC Revere, Massachusetts, États-Unis
+2 SOUR @SMLD43@
+1 BIRT
+2 DATE ABT 1917
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD43@
+1 DEAT
+2 DATE BEF 1 JUN 2012
+2 SOUR @SMLD44@
+1 OCCU Tôlier dans une usine de chauffage et de ventilation
+2 DATE 1950
+2 SOUR @SMLD43@
+1 FAMC @F974392@
+1 FAMS @F974393@
+1 NOTE Joseph a 33 ans à Revere en 1950. L’adresse concorde avec celle du fils d’August en 1959. La notice de Kenneth, qui le donne déjà décédé, nomme aussi Delphine.
+1 SOUR @SMLD20@
+1 SOUR @SMLD43@
+1 SOUR @SMLD44@
+0 @I974564@ INDI
+1 NAME Delphine /PATENAUDE/
+2 GIVN Delphine
+2 SURN PATENAUDE
+1 SEX F
+1 RESI
+2 DATE 1950
+2 PLAC Revere, Massachusetts, États-Unis
+2 SOUR @SMLD43@
+1 BIRT
+2 DATE ABT 1915
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD43@
+1 DEAT
+2 DATE BEF 30 NOV 2010
+2 SOUR @SMLD55@
+1 FAMC @F974394@
+2 STAT challenged
+1 FAMS @F974393@
+1 NOTE En 1950, Delphine a 35 ans. Le nom de naissance de la mère de Kenneth et le nom de son grand-père viennent de la notice de 2012. Il faudrait l’acte de naissance de Delphine pour prouver sa filiation. En 2010, l’avis de décès de R
+2 CONC obert, fils de Joseph à la ligne 9 du recensement, cite sa sœur Delphine Bruhmuller parmi les personnes déjà décédées.
+1 SOUR @SMLD43@
+1 SOUR @SMLD44@
+1 SOUR @SMLD55@
+0 @I974568@ INDI
+1 NAME Robert J. /PATENAUDE/
+2 GIVN Robert J.
+2 SURN PATENAUDE
+1 SEX M
+1 RESI
+2 DATE 1950
+2 PLAC Revere, Massachusetts, États-Unis
+2 SOUR @SMLD43@
+1 BIRT
+2 DATE ABT 1935
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD43@
+1 DEAT
+2 DATE 30 NOV 2010
+2 SOUR @SMLD55@
+1 OCCU Ancien agent de patrouille de la MDC
+2 SOUR @SMLD55@
+1 FAMC @F974394@
+1 NOTE Le fils de Joseph a quinze ans en 1950. La notice de Robert J. Patenaude père, 75 ans, ancien habitant de Revere, cite Delphine Bruhmuller parmi ses sœurs.
+1 SOUR @SMLD43@
+1 SOUR @SMLD55@
+0 @I974565@ INDI
+1 NAME Kenneth Joseph /BRUHMULLER/
+2 GIVN Kenneth Joseph
+2 SURN BRUHMULLER
+1 SEX M
+1 RESI
+2 DATE 1950
+2 PLAC Revere, Massachusetts, États-Unis
+2 SOUR @SMLD43@
+1 EVEN
+2 TYPE Bénévolat au Seashore Trolley Museum
+2 DATE 2007
+2 PLAC Kennebunkport, Maine, États-Unis
+2 NOTE 250 à 500 heures déclarées dans le rapport annuel.
+2 SOUR @SMLD45@
+1 EVEN
+2 TYPE Bénévolat au Seashore Trolley Museum
+2 DATE 2008
+2 PLAC Kennebunkport, Maine, États-Unis
+2 NOTE 50 à 100 heures déclarées dans le rapport annuel.
+2 SOUR @SMLD46@
+1 BIRT
+2 DATE ABT 1945
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD43@
+1 DEAT
+2 DATE 1 JUN 2012
+2 PLAC Phoenix, Arizona, États-Unis
+2 SOUR @SMLD44@
+1 OCCU Conducteur d’autocar et instructeur bénévole au musée des tramways
+2 SOUR @SMLD44@
+2 SOUR @SMLD45@
+2 SOUR @SMLD46@
+1 FAMC @F974393@
+1 NOTE Kenneth, cinq ans à Revere en 1950. Son grand-père Joseph Patenaude lui a transmis sa passion des tramways. Ne pas le confondre avec son fils homonyme, également cité en 2012.
+1 SOUR @SMLD43@
+1 SOUR @SMLD44@
+1 SOUR @SMLD45@
+1 SOUR @SMLD46@
+1 SOUR @SMLD51@
+0 @I974566@ INDI
+1 NAME Joseph /PATENAUDE/
+2 GIVN Joseph
+2 SURN PATENAUDE
+1 SEX M
+1 RESI
+2 DATE 1950
+2 PLAC Revere, Massachusetts, États-Unis
+2 SOUR @SMLD43@
+1 BIRT
+2 DATE ABT 1890
+2 PLAC Canada
+2 SOUR @SMLD43@
+1 OCCU Conducteur de tramway à Revere
+2 SOUR @SMLD43@
+2 SOUR @SMLD44@
+1 FAMS @F974394@
+1 NOTE L’agent du recensement lui donne 60 ans et le place au-dessus des Bruhmuller. Le journal nomme le grand-père de Kenneth et précise son métier. Sa paternité envers Delphine est déduite.
+1 SOUR @SMLD43@
+1 SOUR @SMLD44@
+1 SOUR @SMLD52@
+1 SOUR @SMLD53@
+0 @I974567@ INDI
+1 NAME Charles Gerald Harvey /WHITCOMB/
+2 GIVN Charles Gerald Harvey
+2 SURN WHITCOMB
+1 SEX M
+1 BIRT
+2 DATE 1887
+2 SOUR @SMLD50@
+1 DEAT
+2 DATE 1968
+2 SOUR @SMLD50@
+1 FAMS @F974395@
+1 NOTE Les entrées Parker et Whitcomb se répondent dans le même relevé du cimetière de Hatley.
+1 SOUR @SMLD49@
+1 SOUR @SMLD50@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -87117,18 +87311,32 @@
 1 SOUR @SMLD18@
 1 SOUR @SMLD30@
 0 @I974264@ INDI
-1 RESN privacy
 1 NAME August Joseph /BRUHMULLER/
 2 GIVN August Joseph
 2 SURN BRUHMULLER
 1 SEX M
+1 BIRT
+2 DATE FEB 1884
+2 PLAC Allemagne
+2 SOUR @SMLD14@
+1 DEAT
+2 DATE 22 MAR 1959
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD20@
+1 OCCU Contremaître à l’arsenal de Charlestown
+2 SOUR @SMLD19@
+2 SOUR @SMLD20@
 1 FAMC @F974333@
-1 NOTE Augustus dans le journal de 1944. Son guide pour la découpe des bouchons de bois est décrit par le Malden Evening News.
+1 FAMS @F974392@
+1 NOTE Augustus dans le journal de 1944. Son guide pour la découpe des bouchons de bois est décrit par le Malden Evening News. Février 1884 selon le recensement de 1900. Le journal du lundi 23 mars 1959 situe la mort au dimanche précédent
+2 CONC , soit le 22 par déduction. Parmi ses enfants, Harold et Joseph sont identifiables en 1950 par le nom et les deux domiciles indiqués en 1959.
 1 SOUR @SMLD14@
 1 SOUR @SMLD16@
 1 SOUR @SMLD17@
 1 SOUR @SMLD19@
 1 SOUR @SMLD20@
+1 SOUR @SMLD43@
+1 SOUR @SMLD47@
 0 @I974265@ INDI
 1 NAME John /BRUHMULLER/
 2 GIVN John
@@ -98860,8 +99068,14 @@
 0 @F974378@ FAM
 1 HUSB @I974265@
 1 WIFE @I974517@
+1 MARR Y
+2 SOUR @SMLD11@
+2 SOUR @SMLD39@
+2 SOUR @SMLD49@
+2 NOTE Date et lieu du mariage à retrouver.
 1 SOUR @SMLD11@
 1 SOUR @SMLD39@
+1 SOUR @SMLD49@
 0 @F974379@ FAM
 1 HUSB @I974519@
 1 WIFE @I974251@
@@ -99016,6 +99230,44 @@
 2 SOUR @SAVE9@
 1 SOUR @SAVE8@
 1 SOUR @SAVE9@
+0 @F974392@ FAM
+1 HUSB @I974264@
+1 WIFE @I974561@
+1 MARR Y
+2 SOUR @SMLD16@
+2 SOUR @SMLD20@
+2 NOTE Date et lieu du mariage à retrouver.
+1 CHIL @I974562@
+1 CHIL @I974563@
+1 SOUR @SMLD16@
+1 SOUR @SMLD20@
+0 @F974393@ FAM
+1 HUSB @I974563@
+1 WIFE @I974564@
+1 MARR Y
+2 SOUR @SMLD43@
+2 SOUR @SMLD44@
+2 NOTE Date et lieu du mariage à retrouver.
+1 CHIL @I974565@
+1 SOUR @SMLD43@
+1 SOUR @SMLD44@
+0 @F974394@ FAM
+1 HUSB @I974566@
+1 NOTE Père probable de Delphine, à vérifier dans son acte de naissance.
+1 CHIL @I974564@
+1 CHIL @I974568@
+1 SOUR @SMLD43@
+1 SOUR @SMLD44@
+1 SOUR @SMLD55@
+0 @F974395@ FAM
+1 HUSB @I974567@
+1 WIFE @I974517@
+1 MARR Y
+2 SOUR @SMLD49@
+2 SOUR @SMLD50@
+2 NOTE Date et lieu du mariage à retrouver.
+1 SOUR @SMLD49@
+1 SOUR @SMLD50@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -133114,4 +133366,88 @@
 0 @SAVE13@ SOUR
 1 TITL AD Eure • Saint-Germain-sur-Avre, 8 Mi 5035, vue 286, fin de la publication n° 19 et publication n° 20 du 29 décembre 1895, Étienne Fritz et Alexandrine Augustine Oursel
 1 NOTE https://archives.eure.fr/ark:/26335/xjq23v7491h0/f3d35881-a693-4ffa-8635-6371a887492f
+0 @SMLD43@ SOUR
+1 TITL NARA • Recensement de 1950, Revere (Massachusetts), district 13-102, feuille 72, lignes 3 à 9, logements 60 et 67, image 2249181
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-124541%2F43290879-Massachusetts-124541-0011.jpg/full/2780,/0/default.jpg
+0 @SMLD44@ SOUR
+1 TITL Revere Journal • 6 juin 2012, avis de décès de Kenneth Joseph Bruhmuller, ses parents, son grand-père et les tramways
+1 NOTE https://reverejournal.com/2012/06/06/obituaries-06-06-2012/
+0 @SMLD45@ SOUR
+1 TITL New England Electric Railway Historical Society • Rapport 2007, p. 22, Museum Volunteers, heures déclarées par Kenneth Bruhmuller
+1 NOTE https://trolleymuseum.org/wp-content/uploads/2020/05/AnnualReport2007.pdf#page=24
+0 @SMLD46@ SOUR
+1 TITL New England Electric Railway Historical Society • Rapport 2008, p. 20, Museum Volunteers, heures déclarées par Kenneth Bruhmuller
+1 NOTE https://trolleymuseum.org/wp-content/uploads/2020/05/AnnualReport2008.pdf#page=22
+0 @SMLD47@ SOUR
+1 TITL NARA • Recensement de 1950, Malden (Massachusetts), district 23-69, feuille 17, logement 152, ligne 19, Harold B. Bruhmuller, image 2302498
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165882%2F43290879-Massachusetts-165882-0018.jpg/full/2780,/0/default.jpg
+0 @SMLD48@ SOUR
+1 TITL Malden Public Library • Index B_-10072, Harold B. Bruhmuller, le comité consultatif et le décès signalé en une du Malden Evening News du 9 mai 1983, col. 7
+1 NOTE https://drive.google.com/file/d/1TR23I89JQHrfm00H9XYgoVq5A33hRpZ-/view
+0 @SMLD49@ SOUR
+1 TITL Leslie et Susan Nutbrown • Interment.net, cimetière Saint James de Hatley, Québec, relevé, entrée Parker, Ethel Florence, et ses deux époux
+1 NOTE https://www.interment.net/canada/quebec/stanstead-county/hatley/saint-james-cemetery/transcription/1801.php?page=2&sort=za
+0 @SMLD50@ SOUR
+1 TITL Leslie et Susan Nutbrown • Interment.net, cimetière Saint James de Hatley, Québec, relevé, entrée Whitcomb, Charles Gerald Harvey, époux d’Ethel Parker
+1 NOTE https://www.interment.net/canada/quebec/stanstead-county/hatley/saint-james-cemetery/transcription/1801.php?page=1&sort=za
+0 @SMLD51@ SOUR
+1 TITL NARA • Recensement de 1950, extrait, Revere, lignes 3 à 5, Joseph, Delphine et Kenneth
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-124541%2F43290879-Massachusetts-124541-0011.jpg/795,1251,966,210/full/0/default.jpg
+0 @SMLD52@ SOUR
+1 TITL NARA • Recensement de 1950, extrait, Revere, ligne 7, Joseph Patenaude
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-124541%2F43290879-Massachusetts-124541-0011.jpg/795,1511,966,75/full/0/default.jpg
+0 @SMLD53@ SOUR
+1 TITL NARA • Recensement de 1950, extrait, Revere, ligne 7, colonnes 20a et 20b, métier et secteur de Joseph
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-124541%2F43290879-Massachusetts-124541-0011.jpg/2749,1530,668,69/full/0/default.jpg
+0 @SMLD54@ SOUR
+1 TITL NARA • Recensement de 1950, extrait, Malden, district 23-69, ligne 19, le métier de Harold
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165882%2F43290879-Massachusetts-165882-0018.jpg/2765,2555,805,75/full/0/default.jpg
+0 @SRUE281@ SOUR
+1 TITL SULB • Annuaire de la Sarre de 1927, II, Güchenbach, p. 263
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/281/
+0 @SRUE283@ SOUR
+1 TITL SULB • Annuaire de la Sarre de 1927, II, Güchenbach, p. 265
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/283/
+0 @SRUE284@ SOUR
+1 TITL SULB • Annuaire de la Sarre de 1927, II, Güchenbach, p. 266
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/284/
+0 @SRUE285@ SOUR
+1 TITL SULB • Annuaire de la Sarre de 1927, II, Güchenbach, p. 267
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/285/
+0 @SRUE288@ SOUR
+1 TITL SULB • Annuaire de la Sarre de 1927, II, Güchenbach, p. 270
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/288/
+0 @SRUE290@ SOUR
+1 TITL SULB • Annuaire de la Sarre de 1927, II, Güchenbach, p. 272
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/image/870582461_1927/290/
+0 @SRUE286@ SOUR
+1 TITL SULB • Annuaire de la Sarre de 1927, II, p. 268, extrait, les Kühlwetter au 15
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000286.tif/859,810,742,114/742,/0/default.jpg
+0 @SRUE287@ SOUR
+1 TITL SULB • Annuaire de la Sarre de 1927, II, p. 269, extrait, Jakob Mohr au 2
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000287.tif/792,1842,697,41/697,/0/default.jpg
+0 @SRWM2@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, n° 11 du 26 janvier 1954, p. 3, col. 3, Berghaupten, Geburtstag, Franz Xaver Walter
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198596
+0 @SRWM3@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, n° 9 du 22 janvier 1955, p. 3, dernière colonne, Berghaupten, Altersjubilare, Franz Karl Walter
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199873
+0 @SBLK1@ SOUR
+1 TITL Stadtarchiv Blieskastel • Inventaire du fonds 58, p. 1, n° 5 et 6, baptêmes de 1789 à 1798 et naissances de 1801 à 1805
+1 NOTE https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Stadtarchiv/Bestand_58_Kirchenbuecher_und_Standesamtsunterlagen_Findbuch.pdf#page=13
+0 @SBLK2@ SOUR
+1 TITL Stadtarchiv Blieskastel • Inventaire du fonds 58, p. 7, n° 55, registre mixte de 1798 à 1800
+1 NOTE https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Stadtarchiv/Bestand_58_Kirchenbuecher_und_Standesamtsunterlagen_Findbuch.pdf#page=19
+0 @SBLK3@ SOUR
+1 TITL Stadtarchiv Blieskastel • Inventaire du fonds 58, p. 34, n° 294 et 295, mariages, registres 58-1-H-1 et 58-1-H-2
+1 NOTE https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Stadtarchiv/Bestand_58_Kirchenbuecher_und_Standesamtsunterlagen_Findbuch.pdf#page=46
+0 @SEMV40@ SOUR
+1 TITL Limédia • Le Messin, n° 260 du 19 septembre 1938, p. 5, col. 1, médaille de vermeil, Leydinger Jacques, machiniste à Moyeuvre-Grande
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dw0kwrkchtfsnvcs/p5
+0 @SEMV41@ SOUR
+1 TITL Limédia • Metzer freies Journal, n° 186 du 12 août 1938, p. 3, médailles de bronze, Leydinger à Merlebach, sans prénom
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d49ftx55dqpmc1bw/p3
+0 @SMLD55@ SOUR
+1 TITL Revere Journal • 8 décembre 2010, avis de décès de Robert J. Patenaude Sr., Delphine Bruhmuller citée parmi ses sœurs
+1 NOTE https://reverejournal.com/2010/12/08/obituaries-12-08-2010/
 0 TRLR

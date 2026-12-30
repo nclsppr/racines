@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['30 décembre 2026','Le grand-père du dessus','Dans la maison de Kenneth, cinq ans, le conducteur de tramway habite à l’étage. Une passion transmise côté Bruhmuller, sur la piste de Lucien.','tramwayken'],
+ ['30 décembre 2026','La rue de Jakob Mohr','Une institutrice et une vendeuse au numéro 15. Au numéro 4, un employé du tramway. Une rue de la Sarre en 23 noms à l’automne 1926.','ruedejakob'],
  ['30 décembre 2026','La grande roue de Karl','Six balançoires pour les poupées, un moulin et deux machines à vapeur dans l’atelier d’un cousin possible d’Yvette.','rouerug'],
  ['30 décembre 2026','Marie épouse un autre horloger','Son second mariage révèle son métier. Une erreur de prénom nous met sur la piste de sa sœur Marguerite.','mariemerker'],
  ['30 décembre 2026','« Lisez Mothern »','Deux mots dans la marge donnent le village où Maria, la sœur aînée de Willy, a épousé Charles Bechtel. Plus bas, une date corrige son âge.','mariabechtel'],
  ['30 décembre 2026','Marguerite signe la deuxième','Un organiste et un aubergiste signent après les parents de Willy. Le mariage de 1901 remet aussi en cause un décès en 1866.','signaturespieper'],
- ['30 décembre 2026','Le même numéro sur deux décrets','Deux époux de Bar-le-Duc en tête de deux listes le même jour. Une piste du côté de Liliane.','deuxdecrets'],
- ['30 décembre 2026','Retrouver Marie sous le prénom de Louis','Le prénom de la médaillée de Haraucourt est rejeté à la ligne suivante. Le palmarès compte six enfants.','mariemercy'],
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

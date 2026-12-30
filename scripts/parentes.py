@@ -3110,12 +3110,12 @@ people.extend([
  (974514,974376,True,'Jacob Hermann','ROLLAR','M',('11 AUG 1881','Schwarzenholz (Sarre)'),('25 MAR 1955','Saarwellingen (Sarre)'),'Mineur','SWG30033 SWG30035 SWG30036','Les trois fiches de la même généalogie donnent ses parents. Le mariage avec Gertrud Weisgerber est à contrôler à Saarwellingen le 4 juin 1904.'),
  (974515,966101,True,'Apollonia','ROLLAR','F',('13 FEB 1850','Thalexweiler (Sarre)'),None,'','SWG18542 SWG30030','Sœur de Karl selon Schober. Chercher son mariage avec Mathias Jenal à Saarwellingen le 4 décembre 1875 pour vérifier les prénoms de sa mère.'),
  (974516,None,False,'Charles','CURE','M',('ABT 1899','New Jersey, États-Unis'),None,'','MLD1 MLD18 MLD32 MLD41','Gendre de Catherine au recensement de janvier 1920. Vingt ans, puis 51 en 1950. Il se prénomme Charles J. sur cette dernière feuille.'),
- (974517,None,False,'Ethel','PARKER','F',None,None,'','MLD11 MLD39','De Hatley selon la notice de John. Ne pas la confondre avec leur fille Ethel. Ni le lieu ni la date du mariage ne sont établis.'),
+ (974517,None,False,'Ethel Florence','PARKER','F',('5 JAN 1889',''),('26 MAR 1975',''),'','MLD11 MLD39 MLD49 MLD50','De Hatley selon la notice de John. Les deux dates viennent du relevé de Saint James, où Ethel figure avec ses deux époux. À distinguer de sa fille Ethel. Ni le lieu ni la date des mariages ne sont établis.'),
 ])
 unions.extend([
  (974376,974512,974513,'6 FEB 1869','Saarwellingen (Sarre)','SWG30035 SWG30036'),
  (974377,974516,974270,None,None,'MLD1 MLD17 MLD18 MLD32'),
- (974378,974265,974517,None,None,'MLD11 MLD39')
+ (974378,974265,974517,None,None,'MLD11 MLD39 MLD49')
 ])
 
 # Noms et années relevés sous les deux parents. Ne pas doubler une naissance
@@ -3212,6 +3212,24 @@ unions.extend([
  (974391,974560,974509,'3 FEB 1887','Saint-Germain-sur-Avre (Eure)','AVE8 AVE9'),
 ])
 
+# Deux ménages au même numéro à Revere. Le journal précise la parenté entre les étages.
+people.extend([
+ (974561,None,False,'Anna','CHISHOLM','F',('ABT 1886','Canada'),None,'','MLD16 MLD20','En 1910, Anna a 24 ans. Daniel Chisholm est donné comme beau-frère du chef de famille. La notice de son mari en 1959 précise son nom de naissance.'),
+ (974562,974392,False,'Harold B.','BRUHMULLER','M',('ABT 1910','Massachusetts, États-Unis'),('BEF 10 MAY 1983','Derry, New Hampshire, États-Unis'),'Responsable des travaux de peinture dans un arsenal de la marine','MLD16 MLD20 MLD47 MLD48 MLD54','Nourrisson en 1910, quarante ans en 1950. L’adresse de Malden concorde avec celle du fils d’August cité en 1959 et celle de l’index de la bibliothèque. Son décès est annoncé le 9 mai 1983.'),
+ (974563,974392,False,'Joseph D.','BRUHMULLER','M',('ABT 1917','Massachusetts, États-Unis'),('BEF 1 JUN 2012',''),'Tôlier dans une usine de chauffage et de ventilation','MLD20 MLD43 MLD44','Joseph a 33 ans à Revere en 1950. L’adresse concorde avec celle du fils d’August en 1959. La notice de Kenneth, qui le donne déjà décédé, nomme aussi Delphine.'),
+ (974564,974394,True,'Delphine','PATENAUDE','F',('ABT 1915','Massachusetts, États-Unis'),('BEF 30 NOV 2010',''),'','MLD43 MLD44 MLD55','En 1950, Delphine a 35 ans. Le nom de naissance de la mère de Kenneth et le nom de son grand-père viennent de la notice de 2012. Il faudrait l’acte de naissance de Delphine pour prouver sa filiation. En 2010, l’avis de décès de Robert, fils de Joseph à la ligne 9 du recensement, cite sa sœur Delphine Bruhmuller parmi les personnes déjà décédées.'),
+ (974568,974394,False,'Robert J.','PATENAUDE','M',('ABT 1935','Massachusetts, États-Unis'),('30 NOV 2010',''),'Ancien agent de patrouille de la MDC','MLD43 MLD55','Le fils de Joseph a quinze ans en 1950. La notice de Robert J. Patenaude père, 75 ans, ancien habitant de Revere, cite Delphine Bruhmuller parmi ses sœurs.'),
+ (974565,974393,False,'Kenneth Joseph','BRUHMULLER','M',('ABT 1945','Massachusetts, États-Unis'),('1 JUN 2012','Phoenix, Arizona, États-Unis'),'Conducteur d’autocar et instructeur bénévole au musée des tramways','MLD43 MLD44 MLD45 MLD46 MLD51','Kenneth, cinq ans à Revere en 1950. Son grand-père Joseph Patenaude lui a transmis sa passion des tramways. Ne pas le confondre avec son fils homonyme, également cité en 2012.'),
+ (974566,None,False,'Joseph','PATENAUDE','M',('ABT 1890','Canada'),None,'Conducteur de tramway à Revere','MLD43 MLD44 MLD52 MLD53','L’agent du recensement lui donne 60 ans et le place au-dessus des Bruhmuller. Le journal nomme le grand-père de Kenneth et précise son métier. Sa paternité envers Delphine est déduite.'),
+ (974567,None,False,'Charles Gerald Harvey','WHITCOMB','M',('1887',''),('1968',''),'','MLD49 MLD50','Les entrées Parker et Whitcomb se répondent dans le même relevé du cimetière de Hatley.'),
+])
+unions.extend([
+ (974392,974264,974561,None,None,'MLD16 MLD20'),
+ (974393,974563,974564,None,None,'MLD43 MLD44'),
+ (974394,974566,None,None,None,'MLD43 MLD44 MLD55'),
+ (974395,974567,974517,None,None,'MLD49 MLD50'),
+])
+
 # Deux Elisabeth possibles. Seul l’acte de 1831 attribue des parents à l’enfant.
 people.extend([
  (974220,974320,False,'Elisabeth','MOHR','F',('16 MAY 1831','Schwarzenholz (Sarre)'),None,'','SM1831','Née à neuf heures du matin, déclarée à quinze heures par son père. Elle aurait eu 27 ans et 18 jours à la naissance de Jacob, dont la mère est dite âgée de 26 ans. Identité possible, à vérifier.'),
@@ -3282,7 +3300,7 @@ people.extend([
  (974261,None,False,'William','BRUHMULLER','M',None,('JUN 1913','Massachusetts, États-Unis'),'','MLD30 MLD7 MLD8 MLD9 MLD14 MLD15 MLD1 MLD32','Le journal annonce son décès à Roxbury et son inhumation à Holy Cross. Son fils Julius rentre de Saratoga. En 1920 le père de Catherine Cure est inscrit comme né dans le Michigan, en désaccord avec l’Allemagne en 1910 et en 1950.'),
  (974262,974333,False,'Julius J.','BRUHMULLER','M',('BET 1887 AND 1888','Michigan, États-Unis'),('21 NOV 1938',MANHATTAN_NY),'','MLD30 MLD14 MLD15 MLD17 MLD10 MLD8','Le recensement de 1900 donne octobre 1887. Le certificat de Manhattan donne le 23 octobre 1888 et nomme William et Catherine Lidenger. À Malden, le journal lui donne 51 ans. Bijoutier en 1910, puis directeur du Royal Victoria à Nassau. Son frère William N. organise les obsèques.'),
  (974263,974333,False,'William N.','BRUHMULLER','M',('1891','Michigan, États-Unis'),('7 APR 1941','Boston, Massachusetts, États-Unis'),'','MLD14 MLD15 MLD17 MLD18 MLD30','Le journal du 8 avril 1941 le dit né à Au Sable et mort la veille à Boston. Ancien soldat du 3ᵉ régiment provisoire à Camp Hancock, il a été conducteur de tramway puis vendeur de combustible. Au verso du certificat de Julius en 1938, William N. est désigné comme son frère, au 198 Broadway à Malden.'),
- (974264,974333,False,'August Joseph','BRUHMULLER','M',None,None,'','MLD14 MLD16 MLD17 MLD19 MLD20','Augustus dans le journal de 1944. Son guide pour la découpe des bouchons de bois est décrit par le Malden Evening News.'),
+ (974264,974333,False,'August Joseph','BRUHMULLER','M',('FEB 1884','Allemagne'),('22 MAR 1959','Malden, Massachusetts, États-Unis'),'Contremaître à l’arsenal de Charlestown','MLD14 MLD16 MLD17 MLD19 MLD20 MLD43 MLD47','Augustus dans le journal de 1944. Son guide pour la découpe des bouchons de bois est décrit par le Malden Evening News. Février 1884 selon le recensement de 1900. Le journal du lundi 23 mars 1959 situe la mort au dimanche précédent, soit le 22 par déduction. Parmi ses enfants, Harold et Joseph sont identifiables en 1950 par le nom et les deux domiciles indiqués en 1959.'),
  (974265,974333,False,'John','BRUHMULLER','M',('NOV 1880','Alsace-Lorraine'),('1 DEC 1941','Coaticook (Québec), Canada'),'Directeur d’une fabrique de tuyaux d’incendie','MLD6 MLD10 MLD11 MLD17 MLD23 MLD35 MLD36 MLD39','La nécrologie de Sherbrooke le présente comme directeur d’une fabrique de tuyaux d’incendie à Coaticook. Novembre 1880 en Alsace-Lorraine selon le journal. Son emploi et ses liens familiaux sont documentés, la date d’installation à Coaticook reste à établir.'),
  (974266,974333,False,'Jacob','BRUHMULLER','M',None,None,'','MLD14 MLD15 MLD6 MLD17 MLD18 MLD31','Jacob dans les recensements de Malden. Les avis de la famille citent un frère Frank J. à Auburn, dans le Maine. Un ancien soldat Frank Jacob Bruhmuller est inhumé dans cet État à Togus. Aucun acte consulté ne relie les trois noms avec certitude.'),
  (974267,974333,False,'Josephine','BRUHMULLER','F',None,None,'','MLD14 MLD15 MLD1 MLD17','Écolière en 1900, repasseuse en 1920. Le journal de 1938 la nomme Josephine Masters.'),

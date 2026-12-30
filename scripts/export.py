@@ -1372,12 +1372,24 @@ relative_birth_refs.update({
 relative_death_refs.update({965479:['GHC45'],965481:['CIN1984'],974233:['JRF2','JRF12'],974528:['VS80']})
 relative_birth_refs.update({974549: ['AVS18', 'AVS21'], 974550: ['AVS10', 'AVS13', 'AVS11'], 974551: ['AVS15'], 974552: ['AVE1', 'AVE5'], 974553: ['AVE5'], 974554: ['AVS22'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24'], 974557: ['AVS25'], 974558: ['AVS26', 'PPI88']})
 relative_death_refs.update({974547: ['AVS1', 'AVS15'], 974548: ['AVS1', 'AVS15'], 974549: ['AVS18', 'AVS19', 'AVS20'], 974550: ['AVS13', 'AVS14'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24'], 974557: ['AVS25'], 974558: ['AVS26', 'PPI88']})
+relative_birth_refs.update({974264:['MLD14'],974517:['MLD49'],974561:['MLD16'],974562:['MLD16','MLD47'],974563:['MLD43'],974564:['MLD43'],974565:['MLD43'],974566:['MLD43'],974567:['MLD50'],974568:['MLD43']})
+relative_death_refs.update({974264:['MLD20'],974517:['MLD49'],974562:['MLD48'],974563:['MLD44'],974564:['MLD55'],974565:['MLD44'],974568:['MLD55'],974567:['MLD50']})
 relative_birth_refs[965758]=['JTR4']
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969751 and not 965812<=i<=965948 and not 971500<=i<=971683
             and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546) and not 970118<=i<=970162 and not birth) and not death)
+    if i in (974563,974564,974565,974566,974568):
+        event('RESI','1950','Revere, Massachusetts, États-Unis',['MLD43'])
+    if i==974565:
+        for year,limits,report_ref in [(2007,'250 à 500','MLD45'),(2008,'50 à 100','MLD46')]:
+            raw('1 EVEN')
+            raw('2 TYPE Bénévolat au Seashore Trolley Museum')
+            raw('2 DATE '+str(year))
+            text_line(2,'PLAC','Kennebunkport, Maine, États-Unis')
+            text_line(2,'NOTE',limits+' heures déclarées dans le rapport annuel.')
+            cite([report_ref],2)
     if i==974510:
         raw('1 EVEN')
         raw('2 TYPE Appel au service militaire')
@@ -1540,6 +1552,12 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Hospitalisation')
         text_line(2,'NOTE','Hôpital mixte, fracture du troisième orteil droit. P 23019 donne le numéro 25 et P 13806 le 251.')
     if i==974452:occupation(job,['BIS1'],'6 SEP 1740')
+    elif i==974264:occupation(job,['MLD19','MLD20'])
+    elif i==974562:occupation(job,['MLD47'],'1950')
+    elif i==974563:occupation(job,['MLD43'],'1950')
+    elif i==974565:occupation(job,['MLD44','MLD45','MLD46'])
+    elif i==974566:occupation(job,['MLD43','MLD44'])
+    elif i==974568:occupation(job,['MLD55'])
     elif i==974453:occupation(job,['BIS8'])
     elif i==974221:occupation(job,['SM1831'],'16 MAY 1831','Schwarzenholz (Sarre)')
     elif i==974280:occupation(job,['PLU52'],'FROM 1969','Sarrelouis (Saarlouis)')
@@ -1982,6 +2000,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f in (974386,974387):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Époux nommés dans les actes. Date et lieu du mariage à rechercher.')
+    if f in (974378,974392,974393,974395):
+        event('MARR',refs=ref.split())
+        text_line(2,'NOTE','Date et lieu du mariage à retrouver.')
+    if f==974394:text_line(1,'NOTE','Père probable de Delphine, à vérifier dans son acte de naissance.')
     if f==974389:text_line(1,'NOTE','Rapprochement probable avec le couple de 1832, vérifier les prénoms de la mère.')
     if f==974369:text_line(1,'NOTE','Enfants attribués au premier mariage de Jean Jules, mère à rechercher.')
     if f==974333:event('MARR',refs=['MLD14','MLD15'])
@@ -2340,6 +2362,10 @@ assert '2 DATE 29 JUL 1893' in records['@F974388@'] and '1 WIFE @I974511@' in re
 assert '1 WIFE @I974549@' in records['@F974387@'] and '1 WIFE @I974511@' in records['@F974375@']
 assert '1 NATU' not in records['@I974494@'] and '1 RESI' in records['@I974494@']
 assert '2 DATE 7 DEC 1868' in records['@I974509@'] and '2 DATE 2 FEB 1865' in records['@I974508@']
+assert '2 DATE 1 JUN 2012' in records['@I974565@'] and records['@I974565@'].count('2 TYPE Bénévolat au Seashore Trolley Museum')==2
+assert '2 DATE 26 MAR 1975' in records['@I974517@'] and '1 WIFE @I974517@' in records['@F974395@']
+assert '1 MARR' not in records['@F974394@']
+assert '2 STAT challenged' in records['@I974564@'] and '2 STAT challenged' not in records['@I974568@']
 assert '1 MARR' not in records['@F13@']
 for n in (205,411,412,415,823,824,1648,678,685,694,1389,1390,2710):
     assert '2 STAT challenged' in records[f'@I{n}@']

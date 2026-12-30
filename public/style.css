@@ -1769,3 +1769,25 @@ main :focus:not(:focus-visible){outline:none}
  .vol-limoges>div{width:min(100%,170px);float:none;margin:17px auto}
  .table-laroche a{font-size:15px;gap:4px}
 }
+
+/* Revere, étage par étage, et le relevé de Güchenbach. */
+.revere-etage{margin-top:16px;border-inline-start:3px solid #215366;padding-inline-start:12px}
+.revere-etage+.revere-etage{border-color:#a96e29}
+.revere-etage b{display:block;color:#734817;line-height:1.55}
+.revere-etage .malden-strip{margin:8px 0 12px}
+.revere-etage details{border-bottom:0}
+.revere .ken-fratrie{margin-top:16px;border-bottom:0}
+.ken-heures{border-top:1px solid #c8b692;margin-top:18px;padding-top:16px;font-variant-numeric:tabular-nums}
+.ken-heures strong{display:block;font:600 21px/1.2 Georgia,serif;margin-bottom:8px}
+.ken-heures a[href]{display:grid;grid-template-columns:37px minmax(0,1fr) 78px;align-items:center;gap:8px;min-height:44px;font:500 14px/1.2 Barlow,Arial,sans-serif;color:#724513;text-underline-offset:3px}
+.ken-heures a span{display:grid;grid-template-columns:repeat(10,1fr);gap:2px}
+.ken-heures i{height:17px;border-radius:2px;border:1px solid #47737c}
+.ken-heures i.certain,.rue-numeros i.mine{background:#1c4855}
+.ken-heures small{margin-top:8px}
+.rue-numeros{display:grid;grid-template-columns:repeat(12,1fr);margin:18px 0 12px;gap:1px}
+.rue-numeros>div{display:flex;align-items:center;flex-direction:column;justify-content:end;gap:4px}
+.rue-numeros b{font-size:14px;min-width:100%;text-align:center;border-top:1px solid #c8b692;margin-top:3px;padding-top:3px}
+.rue-numeros i{width:12px;height:12px;border-radius:50%;box-sizing:border-box;border:1.5px solid #1c4855}
+.rue-mohr details{margin-top:12px}
+.rue-mohr dl>div{grid-template-columns:44px 1fr;border-top:1px dotted #c8b692}
+.rue-mohr dd a[href]{display:block;padding:9px 0;color:#184257;text-decoration:underline;text-underline-offset:3px}
