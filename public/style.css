@@ -562,6 +562,17 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 @media(max-width:500px){.ill-cols{grid-template-columns:1fr}.ill-cols button{display:flex;flex-flow:row wrap;gap:1px 9px;justify-content:space-between}.ill-cols small{flex-basis:100%}.ill-map>a{flex-direction:column;align-items:flex-start}.ill-map .ill-grid{width:102px;align-self:center}}
 .decompte-alfred{max-width:60ch;margin:1.2em auto;color:var(--muted);font:400 16px/1.5 Barlow,sans-serif}
 .decompte-alfred a{display:block;color:var(--link);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.cassini-pair{margin:22px 0;container-type:inline-size}
+.cassini-maps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cassini-maps figure{margin:0;text-align:left;min-width:0}
+.cassini-maps figure a{display:block;color:var(--link);text-decoration:none}
+.cassini-maps figure img{display:block;width:100%;height:auto;border-radius:4px}
+.cassini-maps figure a span{display:flex;align-items:center;gap:7px;margin:9px 0 3px;font:600 20px/1.15 var(--read)}
+.cassini-maps figcaption,.cassini-pair details{color:var(--muted);font:400 15px/1.45 Barlow,Arial,sans-serif}
+.cassini-pair details{margin-top:13px;border-top:1px solid var(--line);padding-top:12px}
+.cassini-pair details summary{color:var(--link);cursor:pointer}
+.cassini-pair details p{margin:10px 0;font:inherit}
+@container(max-width:480px){.cassini-maps{grid-template-columns:1fr}}
 .deux-sources dl{margin:12px 0;text-align:left}
 .deux-sources dl>div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:12px;padding:13px 0;border-top:1px solid var(--line)}
 .deux-sources dt{font-weight:600;color:var(--link)}

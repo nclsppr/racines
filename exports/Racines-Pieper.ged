@@ -3234,6 +3234,7 @@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Le mariage de Marie Félicie en 1896 le dit journalier à Geistkirch, aujourd’hui Juvelize. Les relevés généalogiques lui attribuent également le métier de meunier. La table de Juvelize indique un Alfons Robert le 22 mars 1911, ac
 2 CONC te de décès n° 2. Son identité reste à contrôler.
+1 SOUR @SMNC2@
 1 SOUR @SCJ2@
 1 SOUR @SCJ10@
 1 SOUR @SLEX1@
@@ -3254,8 +3255,10 @@
 1 FAMC @F59@
 1 FAMS @F29@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Le mariage de Marie Félicie en 1896 cite Marie Sophie Guépratte. À Juvelize, un acte de décès n° 4 du 20 avril 1917 est indexé à Guépratte et à Robert sous ces deux prénoms. La date de l’acte reste à distinguer du jour du d
-2 CONC écès.
+1 NOTE Le foyer 604 de Moncourt la dit fille de Jean Baptiste Guépratte et de Marguerite Boileau, épouse d’Alphonse Robert. L’année approximative 1838 concorde. Il reste à contrôler le jour de naissance à Vaucourt. Le mariage de Mari
+2 CONC e Félicie en 1896 cite Marie Sophie Guépratte. À Juvelize, un acte de décès n° 4 du 20 avril 1917 est indexé à Guépratte et à Robert sous ces deux prénoms. La date de l’acte reste à distinguer du jour du décès.
+1 SOUR @SMNC2@
+1 SOUR @SMNC9@
 1 SOUR @SCJ2@
 1 SOUR @SCJ11@
 1 SOUR @SC1@
@@ -4729,16 +4732,26 @@
 2 PLAC Bathelémont-lès-Bauzemont, Meurthe-et-Moselle, France
 2 SOUR @SLRTC40@
 2 SOUR @SLRTB41@
+2 SOUR @SMNC2@
 1 DEAT
-2 DATE 7 JAN 1858
+2 DATE BET 1857 AND 1858
 2 PLAC Vaucourt, Meurthe-et-Moselle, France
 2 SOUR @SLRTC40@
 2 SOUR @SC3@
+1 OCCU Vigneron
+2 DATE 1836
+2 PLAC Emberménil, Meurthe-et-Moselle, France
+2 SOUR @SMNC2@
 1 FAMC @F118@
 2 STAT challenged
 1 FAMS @F59@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Vigneron, manœuvre, journalier. Les arbres le rattachent à Claude Guépratte et Marie Martin. Guépratte et Joubert datent le décès du 7 janvier 1857, Dalloz et Guerquin de 1858. Vérifier les deux années à Vaucourt.
+1 NOTE Le foyer 604 de Moncourt le dit fils de feu Claude Guépratte et de feue Marie Martin, vigneron à Emberménil en 1836. Autres métiers relevés, manœuvre et journalier. Les généalogistes divergent sur son décès à Vaucourt, le 7 ja
+2 CONC nvier 1857 ou le 7 janvier 1858. Le livre ne permet pas de trancher. Contrôler les deux années dans le 5 Mi 550/R 2.
+1 SOUR @SMNC2@
+1 SOUR @SMNC5@
+1 SOUR @SMNC6@
+1 SOUR @SMNC9@
 1 SOUR @SC3@
 1 SOUR @SC1@
 1 SOUR @SLRTC40@
@@ -4755,16 +4768,24 @@
 2 PLAC Moncourt
 2 SOUR @SLRTC30@
 2 SOUR @SLRTB32@
+2 SOUR @SMNC2@
 1 DEAT
-2 DATE 27 MAY 1860
+2 DATE MAY 1860
 2 PLAC Vaucourt, Meurthe-et-Moselle, France
 2 SOUR @SLRTC30@
 2 SOUR @SLRTB32@
+1 OCCU Domestique
+2 DATE 1836
+2 PLAC Emberménil, Meurthe-et-Moselle, France
+2 SOUR @SMNC2@
 1 FAMC @F119@
 2 STAT challenged
 1 FAMS @F59@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Domestique. La naissance à Moncourt et le mariage de 1836 concordent. Lorrains du Banat donne le 8 mai 1860 pour son décès, Dalloz et Guépratte le 27.
+1 NOTE Domestique à Emberménil en 1836 selon le foyer 604 de Moncourt, fille de Nicolas Boileau et de feue Marguerite Vogin. La naissance du 30 décembre 1813 concorde. À Vaucourt, Lorrains du Banat donne le 8 mai 1860 pour son décès, Dall
+2 CONC oz et Guépratte le 27. Consulter le registre 5 Mi 550/R 2.
+1 SOUR @SMNC2@
+1 SOUR @SMNC9@
 1 SOUR @SC3@
 1 SOUR @SC1@
 1 SOUR @SLRTC30@
@@ -6957,6 +6978,8 @@
 1 FAMC @F224@
 1 FAMS @F112@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 NOTE Le foyer 588 du livre de Juvrecourt appelle le mari d’Elisabeth Friche Jean Nicolas Croisier. Comparer les signatures sur le mariage de Juvelize avant de retenir cette variante.
+1 SOUR @SJRF2@
 1 SOUR @SC1@
 1 SOUR @SC2@
 1 SOUR @SC3@
@@ -6968,12 +6991,18 @@
 1 BIRT
 2 DATE 2 APR 1767
 2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SC1@
 1 DEAT
 2 DATE 28 MAR 1831
 2 PLAC Juvrecourt, Meurthe-et-Moselle, France
 1 FAMC @F225@
 1 FAMS @F112@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 NOTE Septième des douze enfants du foyer Friche et Barbelin à Juvrecourt. Le livre la dit épouse de Jean Nicolas Croisier, n° 412. Elle est à distinguer de sa mère Elisabeth Barbelin, morte en 1778. Vérifier le mariage de 1796 à Juvel
+2 CONC ize pour la graphie Crouvoisier.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
 1 SOUR @SC1@
 1 SOUR @SC2@
 1 SOUR @SC3@
@@ -7181,6 +7210,7 @@
 1 FAMS @F118@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Vigneron. La table d’Arnaville nomme les époux, sans leurs parents. Le relevé d’Ancy donne le 26 novembre pour le mariage de ses parents. Guillaume Guépratte donne le 16. Vérifier la page 61.
+1 SOUR @SMNC2@
 1 SOUR @SLRTC40@
 1 SOUR @SLRTB41@
 1 SOUR @SLRTB42@
@@ -7204,6 +7234,7 @@
 1 FAMS @F118@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Guépratte situe son décès le 28 avril et Dalloz le 29.
+1 SOUR @SMNC2@
 1 SOUR @SLRTC40@
 1 SOUR @SLRTB41@
 1 SOUR @SLRM681@
@@ -7230,6 +7261,7 @@
 1 FAMS @F119@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Tisserand. La date de naissance complète vient du tableau des Lorrains du Banat.
+1 SOUR @SMNC2@
 1 SOUR @SLRTC30@
 1 SOUR @SLRTB31@
 1 SOUR @SLRTB32@
@@ -7252,6 +7284,7 @@
 1 FAMS @F119@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Les arbres hésitent entre le 8 et le 9 mai. La naissance est estimée en 1787 ou 1788.
+1 SOUR @SMNC2@
 1 SOUR @SLRTC30@
 1 SOUR @SLRTB31@
 1 SOUR @SLRTB32@
@@ -10224,11 +10257,19 @@
 1 SEX M
 1 BIRT
 2 DATE 4 JAN 1725
-2 PLAC Guéblange les Dieuze
+2 SOUR @SC1@
+2 SOUR @SC2@
+1 OCCU Manœuvre et vigneron
+2 SOUR @SJRF2@
 1 FAMC @F450@
 1 FAMS @F225@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Lieu de naissance à vérifier. Jetienne donne Conthil et Strauss Guéblange-lès-Dieuze.
+1 NOTE Fils de feu André Friche et de Marguerite Niquel. Joseph signe à Juvrecourt le 12 février 1754. Les bans ont aussi été publiés à « Gueblanche », très probablement Guéblange-lès-Dieuze. Le mariage ne donne pas sa naissance. Po
+2 CONC ur le 4 janvier 1725, Strauss propose Guéblange-lès-Dieuze et jetienne Conthil. Vérifier les baptêmes des deux paroisses. Le foyer 588 le dit manœuvre et vigneron.
+1 SOUR @SJRF1@
+1 SOUR @SJRF2@
+1 SOUR @SJRF5@
+1 SOUR @SJRF10@
 1 SOUR @SC1@
 1 SOUR @SC2@
 0 @I451@ INDI
@@ -10237,14 +10278,24 @@
 2 SURN BARBELIN
 1 SEX F
 1 BIRT
-2 DATE 1736
+2 DATE ABT 1736
 2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF12@
+2 SOUR @SC1@
 1 DEAT
 2 DATE 13 MAR 1778
 2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF12@
 1 FAMC @F451@
 1 FAMS @F225@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 NOTE Elisabeth signe son mariage en 1754. Elle est fille de feu Jacques Barbelin et de Catherine Maldiné. Le relevé de Juvrecourt situe sa naissance en 1735 ou 1736, Hubert Betting propose 1737. Le volume 5 Mi 283/R 1 présente une lacune p
+2 CONC our 1727–1736. Les douze enfants viennent du foyer 588. Vérifier les sépultures de 1777 et 1778.
+1 SOUR @SJRF1@
+1 SOUR @SJRF2@
+1 SOUR @SJRF12@
 1 SOUR @SC1@
 1 SOUR @SC2@
 0 @I452@ INDI
@@ -14723,7 +14774,9 @@
 1 FAMC @F900@
 1 FAMS @F450@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE laboureur et maire.
+1 NOTE Le mariage de son fils Joseph le donne pour défunt le 12 février 1754. Laboureur et maire selon les relevés.
+1 SOUR @SJRF1@
+1 SOUR @SJRF2@
 1 SOUR @SC1@
 1 SOUR @SC2@
 0 @I901@ INDI
@@ -14737,7 +14790,9 @@
 2 DATE AFT 1745
 1 FAMS @F450@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Jetienne propose les variantes Nikel et Miquel.
+1 NOTE Le nom de la mère de Joseph se lit Niquel à son mariage en 1754. Variantes Nikel et Miquel dans les relevés.
+1 SOUR @SJRF1@
+1 SOUR @SJRF2@
 1 SOUR @SC1@
 1 SOUR @SC2@
 0 @I902@ INDI
@@ -14755,6 +14810,8 @@
 1 FAMS @F451@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Hôtelier.
+1 SOUR @SJRF1@
+1 SOUR @SJRF2@
 1 SOUR @SC1@
 1 SOUR @SC2@
 0 @I903@ INDI
@@ -14771,6 +14828,9 @@
 1 FAMC @F903@
 1 FAMS @F451@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 NOTE Le mariage de sa fille à Juvrecourt en 1754 donne le nom de Catherine. Le foyer 588 écrit Maldiné.
+1 SOUR @SJRF1@
+1 SOUR @SJRF2@
 1 SOUR @SC1@
 1 SOUR @SC2@
 0 @I904@ INDI
@@ -15112,6 +15172,7 @@
 1 FAMS @F467@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Gaspar dans le tableau de Dalloz. Le lien avec Jeanne est à vérifier dans le mariage de Lezey, page 145.
+1 SOUR @SMNC1@
 1 SOUR @SLRTE10@
 1 SOUR @SLRTD17@
 1 SOUR @SLRTE12@
@@ -15121,16 +15182,18 @@
 2 SURN BAGARD
 1 SEX F
 1 BIRT
-2 DATE ABT 1704
+2 DATE ABT 1700
 2 PLAC Moncourt
+2 SOUR @SMNC1@
 2 SOUR @SLRTE10@
-2 SOUR @SLRTE11@
-2 SOUR @SLRTD17@
 1 FAMC @F935@
 2 STAT challenged
 1 FAMS @F467@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE La filiation proposée par Michel Dalloz demande lecture du mariage de 1728. Celui de 1695 nomme ses parents présumés et ses quatre grands-parents.
+1 NOTE Le foyer 39 de Moncourt appelle Christienne la fille du charron Charles Bagard et de Barbe Boubel, épouse de Gaspard Louis, et la situe vers 1700. L’arbre de Michel Dalloz la situe vers 1704. Vérifier la filiation au mariage du 2 ma
+2 CONC i 1728, 9 NUM /5E339, p. 58. Deux Nicolas et deux garçons datés du 2 novembre 1703 figurent dans sa fratrie.
+1 SOUR @SMNC1@
+1 SOUR @SCGPM42@
 1 SOUR @SLRTE10@
 1 SOUR @SLRTE11@
 1 SOUR @SLRTD17@
@@ -20185,6 +20248,7 @@
 1 FAMS @F935@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Charron à Moncourt au mariage de 1695. L’acte cite Serres pour sa famille. L’âge au décès, 72 ans, situe sa naissance vers 1671. Le curé indique l’inhumation le lendemain dans le cimetière de la paroisse.
+1 SOUR @SMNC1@
 1 SOUR @SLRAL1@
 1 SOUR @SLRAL2@
 1 SOUR @SLRTE11@
@@ -20209,6 +20273,7 @@
 1 FAMS @F935@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Le curé écrit Boubel au décès et lui donne 75 ans. Le mariage la présente comme fille de feu Louis Boubelle et de Marguerite Masson.
+1 SOUR @SMNC1@
 1 SOUR @SLRAL1@
 1 SOUR @SLRAL6@
 1 SOUR @SLRTE11@
@@ -32584,9 +32649,16 @@
 2 SOUR @SMV32@
 1 FAMC @F960008@
 2 STAT challenged
-1 NOTE À distinguer de Catherine, née en 1857. À Malden, la mère de William N. Bruhmuller est appelée Catherine « Ledinger » dans le journal du 8 avril 1941. Le recensement de 1900 donne janvier et un âge de 38 ans. La fiche de Thomas B
-2 CONC reu propose le 27 janvier 1862, sans identifier ses parents. Vogt donne le 28 pour Anne Catherine. Chercher à Falck les actes des deux jours et la filiation au mariage attribué au 4 septembre 1879. Le lien avec les Bruhmuller rest
-2 CONC e à établir.
+1 ASSO @I974260@
+2 RELA Identité possible
+2 SOUR @SMLD30@
+2 SOUR @SMLD18@
+2 SOUR @SMLD14@
+2 SOUR @SMLD24@
+2 SOUR @SMV29@
+1 NOTE À distinguer de Catherine, née en 1857. À New York, la mère de Julius J. Bruhmuller est nommée Catherine Lidenger en 1938. Dans le journal de Malden du 8 avril 1941, on lit Ledinger pour le décès de son frère William. Cette Cathe
+2 CONC rine a sa propre fiche. Le recensement de 1900 donne janvier et un âge de 38 ans. La fiche de Thomas Breu propose le 27 janvier 1862, sans identifier ses parents. Vogt donne le 28 pour Anne Catherine. Chercher à Falck les actes des deu
+2 CONC x jours et la filiation au mariage attribué au 4 septembre 1879. Le lien avec les Bruhmuller reste à établir.
 1 SOUR @SMV29@
 1 SOUR @SMV32@
 1 SOUR @SMLD1@
@@ -32600,6 +32672,7 @@
 1 SOUR @SMLD15@
 1 SOUR @SMLD18@
 1 SOUR @SMLD24@
+1 SOUR @SMLD30@
 0 @I960025@ INDI
 1 NAME Léon /MANK/
 2 GIVN Léon
@@ -82732,6 +82805,614 @@
 1 FAMS @F974320@
 1 NOTE Épouse de Peter Mohr et mère d’Elisabeth. Le registre de 1831 lui donne 25 ans et la domicilie à Schwarzenholz. Lecture probable du patronyme Wolf.
 1 SOUR @SSM1831@
+0 @I974230@ INDI
+1 NAME Christophe Alexis /FRICHE/
+2 GIVN Christophe Alexis
+2 SURN FRICHE
+1 SEX M
+1 BIRT
+2 DATE 27 JAN 1755
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 FAMC @F225@
+2 STAT challenged
+1 NOTE Fratrie d’Elisabeth Friche selon le foyer 588. Vérifier dans le registre paroissial de Juvrecourt.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
+0 @I974231@ INDI
+1 NAME Pierre /FRICHE/
+2 GIVN Pierre
+2 SURN FRICHE
+1 SEX M
+1 BIRT
+2 DATE 27 APR 1756
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 DEAT
+2 DATE 18 AUG 1756
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 FAMC @F225@
+2 STAT challenged
+1 NOTE Fratrie d’Elisabeth Friche selon le foyer 588. Vérifier dans le registre paroissial de Juvrecourt.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
+0 @I974232@ INDI
+1 NAME Anne Marie /FRICHE/
+2 GIVN Anne Marie
+2 SURN FRICHE
+1 SEX F
+1 BIRT
+2 DATE 12 NOV 1757
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 FAMC @F225@
+2 STAT challenged
+1 NOTE Fratrie d’Elisabeth Friche selon le foyer 588. Vérifier dans le registre paroissial de Juvrecourt.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
+0 @I974233@ INDI
+1 NAME Jeanne /FRICHE/
+2 GIVN Jeanne
+2 SURN FRICHE
+1 SEX F
+1 BIRT
+2 DATE 30 NOV 1759
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+2 SOUR @SJRF12@
+1 DEAT
+2 DATE 29 AUG 1817
+2 PLAC Bezange-la-Petite
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+2 SOUR @SJRF12@
+1 FAMC @F225@
+2 STAT challenged
+1 NOTE Le foyer 588 indique 1759, puis deux unions, avec Jean Claude Huron et Christophe Benedic. Un autre arbre situe sa naissance en 1762.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
+1 SOUR @SJRF12@
+0 @I974234@ INDI
+1 NAME François /FRICHE/
+2 GIVN François
+2 SURN FRICHE
+1 SEX M
+1 BIRT
+2 DATE 2 MAY 1762
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 FAMC @F225@
+2 STAT challenged
+1 NOTE Fratrie d’Elisabeth Friche selon le foyer 588. Vérifier dans le registre paroissial de Juvrecourt.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
+0 @I974235@ INDI
+1 NAME Jean Louis /FRICHE/
+2 GIVN Jean Louis
+2 SURN FRICHE
+1 SEX M
+1 BIRT
+2 DATE 15 SEP 1764
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 FAMC @F225@
+2 STAT challenged
+1 NOTE Fratrie d’Elisabeth Friche selon le foyer 588. Vérifier dans le registre paroissial de Juvrecourt.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
+0 @I974236@ INDI
+1 NAME Catherine /FRICHE/
+2 GIVN Catherine
+2 SURN FRICHE
+1 SEX F
+1 BIRT
+2 DATE 18 NOV 1768
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 FAMC @F225@
+2 STAT challenged
+1 NOTE Le foyer 588 cite Joseph Royer, renvoi au n° 1374.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
+0 @I974237@ INDI
+1 NAME Nicolas /FRICHE/
+2 GIVN Nicolas
+2 SURN FRICHE
+1 SEX M
+1 BIRT
+2 DATE 27 NOV 1770
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 DEAT
+2 DATE 24 OCT 1777
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 FAMC @F225@
+2 STAT challenged
+1 NOTE Fratrie d’Elisabeth Friche selon le foyer 588. Vérifier dans le registre paroissial de Juvrecourt.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
+0 @I974238@ INDI
+1 NAME Césaire /FRICHE/
+2 GIVN Césaire
+2 SURN FRICHE
+1 SEX M
+1 BIRT
+2 DATE 10 SEP 1773
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 DEAT
+2 DATE 13 AUG 1777
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 FAMC @F225@
+2 STAT challenged
+1 NOTE Fratrie d’Elisabeth Friche selon le foyer 588. Vérifier dans le registre paroissial de Juvrecourt.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
+0 @I974239@ INDI
+1 NAME Joseph /FRICHE/
+2 GIVN Joseph
+2 SURN FRICHE
+1 SEX M
+1 BIRT
+2 DATE SEP 1775
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+2 SOUR @SJRF11@
+1 DEAT
+2 DATE 28 JAN 1776
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+2 SOUR @SJRF11@
+1 FAMC @F225@
+2 STAT challenged
+1 NOTE Le foyer 588 porte le 7 septembre, le relevé Strauss le 8. Vérifier naissance et baptême avant de retenir un jour.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
+1 SOUR @SJRF11@
+0 @I974240@ INDI
+1 NAME Marguerite /FRICHE/
+2 GIVN Marguerite
+2 SURN FRICHE
+1 SEX F
+1 BIRT
+2 DATE 17 MAY 1777
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 DEAT
+2 DATE 2 JAN 1778
+2 PLAC Juvrecourt, Meurthe-et-Moselle, France
+2 SOUR @SJRF2@
+2 SOUR @SJRF10@
+1 FAMC @F225@
+2 STAT challenged
+1 NOTE Fratrie d’Elisabeth Friche selon le foyer 588. Vérifier dans le registre paroissial de Juvrecourt.
+1 SOUR @SJRF2@
+1 SOUR @SJRF10@
+0 @I974241@ INDI
+1 NAME Nicolas /BAGARD/
+2 GIVN Nicolas
+2 SURN BAGARD
+1 SEX M
+1 BIRT
+2 DATE 18 FEB 1698
+2 PLAC Moncourt
+2 SOUR @SMNC1@
+1 FAMC @F935@
+2 STAT challenged
+1 NOTE Première des deux mentions de Nicolas, sous la date du 18 février 1698.
+1 SOUR @SMNC1@
+0 @I974242@ INDI
+1 NAME Nicolas /BAGARD/
+2 GIVN Nicolas
+2 SURN BAGARD
+1 SEX M
+1 BIRT
+2 DATE 25 OCT 1702
+2 PLAC Moncourt
+2 SOUR @SMNC1@
+1 FAMC @F935@
+2 STAT challenged
+1 NOTE Seconde mention de Nicolas. Le relevé ne dit pas ce qu’est devenu le premier enfant de ce prénom.
+1 SOUR @SMNC1@
+0 @I974243@ INDI
+1 NAME Thomas /BAGARD/
+2 GIVN Thomas
+2 SURN BAGARD
+1 SEX M
+1 BIRT
+2 DATE 2 NOV 1703
+2 PLAC Moncourt
+2 SOUR @SMNC1@
+1 FAMC @F935@
+2 STAT challenged
+1 NOTE Même date que Georges. Vérifier les baptêmes avant de parler de jumeaux.
+1 SOUR @SMNC1@
+0 @I974244@ INDI
+1 NAME Georges /BAGARD/
+2 GIVN Georges
+2 SURN BAGARD
+1 SEX M
+1 BIRT
+2 DATE 2 NOV 1703
+2 PLAC Moncourt
+2 SOUR @SMNC1@
+1 FAMC @F935@
+2 STAT challenged
+1 NOTE Même date que Thomas. La gémellité reste à établir.
+1 SOUR @SMNC1@
+0 @I974245@ INDI
+1 NAME Marguerite /BAGARD/
+2 GIVN Marguerite
+2 SURN BAGARD
+1 SEX F
+1 BIRT
+2 DATE ABT 1707
+2 SOUR @SMNC1@
+2 SOUR @SMNC4@
+1 FAMC @F935@
+2 STAT challenged
+1 FAMS @F974330@
+1 NOTE Foyer 39, épouse de Joseph Antoine, n° 17. Hubert Betting propose vers 1709 et écrit Loubelle pour la mère.
+1 SOUR @SMNC1@
+1 SOUR @SMNC4@
+0 @I974246@ INDI
+1 NAME Étienne /BAGARD/
+2 GIVN Étienne
+2 SURN BAGARD
+1 SEX M
+1 BIRT
+2 DATE 13 JUL 1709
+2 PLAC Moncourt
+2 SOUR @SMNC1@
+1 FAMC @F935@
+2 STAT challenged
+1 NOTE Le foyer 39 le place après Marguerite et avant Anne.
+1 SOUR @SMNC1@
+0 @I974247@ INDI
+1 NAME Anne /BAGARD/
+2 GIVN Anne
+2 SURN BAGARD
+1 SEX F
+1 BIRT
+2 DATE 22 DEC 1710
+2 PLAC Moncourt
+2 SOUR @SMNC1@
+2 SOUR @SMNC3@
+1 FAMC @F935@
+2 STAT challenged
+1 FAMS @F974331@
+1 NOTE Foyer 39, épouse de Joseph Breton, n° 224. Le relevé Strauss la situe en 1711.
+1 SOUR @SMNC1@
+1 SOUR @SMNC3@
+0 @I974248@ INDI
+1 NAME Barthélémy /BAGARD/
+2 GIVN Barthélémy
+2 SURN BAGARD
+1 SEX M
+1 BIRT
+2 DATE ABT 1713
+2 SOUR @SMNC1@
+1 DEAT
+2 DATE 10 DEC 1726
+2 PLAC Moncourt
+2 SOUR @SMNC1@
+1 FAMC @F935@
+2 STAT challenged
+1 NOTE Seul des dix enfants pour lequel le foyer 39 indique une date de décès sur la page consultée.
+1 SOUR @SMNC1@
+0 @I974249@ INDI
+1 NAME Pierre /BAGARD/
+2 GIVN Pierre
+2 SURN BAGARD
+1 SEX M
+1 BIRT
+2 DATE 6 APR 1715
+2 PLAC Moncourt
+2 SOUR @SMNC1@
+1 FAMC @F935@
+2 STAT challenged
+1 NOTE Le foyer 39 le dit époux de Barbe Janin et renvoie au n° 41.
+1 SOUR @SMNC1@
+0 @I974250@ INDI
+1 NAME Augustine /GUÉPRATTE/
+2 GIVN Augustine
+2 SURN GUÉPRATTE
+1 SEX F
+1 BIRT
+2 DATE ABT 1845
+2 SOUR @SMNC2@
+1 FAMC @F59@
+2 STAT challenged
+1 NOTE Deuxième fille du foyer 604, renvoi au n° 605.
+1 SOUR @SMNC2@
+0 @I974251@ INDI
+1 NAME Marie Joséphine /GUÉPRATTE/
+2 GIVN Marie Joséphine
+2 SURN GUÉPRATTE
+1 SEX F
+1 BIRT
+2 DATE 23 DEC 1849
+2 PLAC Vaucourt, Meurthe-et-Moselle, France
+2 SOUR @SMNC2@
+1 FAMC @F59@
+2 STAT challenged
+1 NOTE Le foyer 604 la donne pour épouse de Jean Joseph Barbier, n° 100. Vérifier la naissance dans le registre de Vaucourt.
+1 SOUR @SMNC2@
+0 @I974252@ INDI
+1 NAME Joseph /GUÉPRATTE/
+2 GIVN Joseph
+2 SURN GUÉPRATTE
+1 SEX M
+1 BIRT
+2 DATE 8 MAR 1837
+2 PLAC Vaucourt, Meurthe-et-Moselle, France
+2 SOUR @SMNC5@
+2 SOUR @SMNC6@
+1 FAMC @F59@
+2 STAT challenged
+1 FAMS @F974332@
+1 NOTE Frère possible de Marie Sophie. Deux entrées du même arbre le disent fils de Jean Baptiste et de Marguerite Boileau. Il ne figure pas parmi les trois filles du foyer 604. Vérifier le mariage de Xanrey.
+1 SOUR @SMNC5@
+1 SOUR @SMNC6@
+1 SOUR @SMNC2@
+0 @I974253@ INDI
+1 RESN privacy
+1 NAME Joseph /ANTOINE/
+2 GIVN Joseph
+2 SURN ANTOINE
+1 SEX M
+1 FAMS @F974330@
+1 NOTE Le foyer 39 nomme le mari de Marguerite. La date de mariage vient du relevé d’Hubert Betting.
+1 SOUR @SMNC1@
+1 SOUR @SMNC4@
+0 @I974254@ INDI
+1 RESN privacy
+1 NAME Joseph /BRETON/
+2 GIVN Joseph
+2 SURN BRETON
+1 SEX M
+1 FAMS @F974331@
+1 NOTE Le foyer 39 nomme le mari d’Anne. Le jour du mariage est donné par Jean Louis Strauss.
+1 SOUR @SMNC1@
+1 SOUR @SMNC3@
+0 @I974255@ INDI
+1 RESN privacy
+1 NAME Rosalie /DEVOGE/
+2 GIVN Rosalie
+2 SURN DEVOGE
+1 SEX F
+1 FAMS @F974332@
+1 NOTE Épouse proposée de Joseph Guépratte dans deux notices du même auteur.
+1 SOUR @SMNC5@
+1 SOUR @SMNC6@
+0 @I974260@ INDI
+1 NAME Catherine /LIDENGER/
+2 GIVN Catherine
+2 SURN LIDENGER
+1 SEX F
+1 DEAT
+2 DATE 16 JAN 1925
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD6@
+2 SOUR @SMLD4@
+2 SOUR @SMLD12@
+1 ASSO @I960024@
+2 RELA Identité possible
+2 SOUR @SMLD30@
+2 SOUR @SMLD18@
+2 SOUR @SMLD14@
+2 SOUR @SMLD24@
+2 SOUR @SMV29@
+1 FAMS @F974333@
+1 NOTE Lidenger dans le certificat du fils Julius, Ledinger dans la presse au décès de William N. Le journal situe sa mort à l’hôpital de Melrose, les avis la situent à Malden. L’identité avec Anne Catherine Leidinger de Falck rest
+2 CONC e à établir.
+1 SOUR @SMLD30@
+1 SOUR @SMLD18@
+1 SOUR @SMLD14@
+1 SOUR @SMLD1@
+1 SOUR @SMLD6@
+1 SOUR @SMLD4@
+1 SOUR @SMLD12@
+0 @I974261@ INDI
+1 NAME William /BRUHMULLER/
+2 GIVN William
+2 SURN BRUHMULLER
+1 SEX M
+1 DEAT
+2 DATE JUN 1913
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD7@
+2 SOUR @SMLD9@
+1 FAMS @F974333@
+1 NOTE Le journal annonce son décès à Roxbury et son inhumation à Holy Cross. Son fils Julius rentre de Saratoga.
+1 SOUR @SMLD30@
+1 SOUR @SMLD7@
+1 SOUR @SMLD8@
+1 SOUR @SMLD9@
+1 SOUR @SMLD14@
+0 @I974262@ INDI
+1 NAME Julius J. /BRUHMULLER/
+2 GIVN Julius J.
+2 SURN BRUHMULLER
+1 SEX M
+1 BIRT
+2 DATE BET 1887 AND 1888
+2 PLAC Michigan, États-Unis
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
+2 SOUR @SMLD30@
+2 NOTE Octobre 1887 en 1900, 23 octobre 1888 au décès. Le Michigan vient des recensements.
+1 OCCU Bijoutier
+2 DATE 22 APR 1910
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD15@
+1 OCCU Directeur d’hôtel
+2 DATE 1938
+2 SOUR @SMLD30@
+2 SOUR @SMLD17@
+1 BURI
+2 DATE NOV 1938
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD30@
+2 SOUR @SMLD17@
+2 NOTE Holy Cross. Le certificat donne le 23 novembre, le journal annonce les obsèques le jeudi 24. Vérifier le registre du cimetière.
+1 RESI
+2 DATE NOV 1938
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD30@
+2 ADDR 198 Broadway
+1 DEAT
+2 DATE 21 NOV 1938
+2 PLAC Manhattan, New York, États-Unis
+2 SOUR @SMLD30@
+2 SOUR @SMLD17@
+1 FAMC @F974333@
+1 NOTE Le recensement de 1900 donne octobre 1887. Le certificat de Manhattan donne le 23 octobre 1888 et nomme William et Catherine Lidenger. À Malden, le journal lui donne 51 ans. Bijoutier en 1910, puis directeur du Royal Victoria à Nassau
+2 CONC . Son frère William N. organise les obsèques.
+1 SOUR @SMLD30@
+1 SOUR @SMLD14@
+1 SOUR @SMLD15@
+1 SOUR @SMLD17@
+1 SOUR @SMLD10@
+1 SOUR @SMLD8@
+0 @I974263@ INDI
+1 NAME William N. /BRUHMULLER/
+2 GIVN William N.
+2 SURN BRUHMULLER
+1 SEX M
+1 BIRT
+2 DATE 1891
+2 PLAC Michigan, États-Unis
+2 SOUR @SMLD14@
+1 OCCU Conducteur de tramway
+2 DATE 22 APR 1910
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD15@
+1 OCCU Vendeur de combustible
+2 SOUR @SMLD18@
+1 EVEN
+2 PLAC Camp Hancock, États-Unis
+2 SOUR @SMLD18@
+2 TYPE Service militaire
+2 NOTE Soldat, compagnie de remplacement du 3ᵉ régiment provisoire, selon le Malden Evening News du 8 avril 1941.
+1 DEAT
+2 DATE 7 APR 1941
+2 PLAC Boston, Massachusetts, États-Unis
+2 SOUR @SMLD18@
+1 FAMC @F974333@
+1 NOTE Le journal du 8 avril 1941 le dit né à Au Sable et mort la veille à Boston. Ancien soldat du 3ᵉ régiment provisoire à Camp Hancock, il a été conducteur de tramway puis vendeur de combustible. Au verso du certificat de Julius e
+2 CONC n 1938, William N. est désigné comme son frère, au 198 Broadway à Malden.
+1 SOUR @SMLD14@
+1 SOUR @SMLD15@
+1 SOUR @SMLD17@
+1 SOUR @SMLD18@
+1 SOUR @SMLD30@
+0 @I974264@ INDI
+1 RESN privacy
+1 NAME August Joseph /BRUHMULLER/
+2 GIVN August Joseph
+2 SURN BRUHMULLER
+1 SEX M
+1 FAMC @F974333@
+1 NOTE Augustus dans le journal de 1944. Son guide pour la découpe des bouchons de bois est décrit par le Malden Evening News.
+1 SOUR @SMLD14@
+1 SOUR @SMLD16@
+1 SOUR @SMLD17@
+1 SOUR @SMLD19@
+1 SOUR @SMLD20@
+0 @I974265@ INDI
+1 RESN privacy
+1 NAME John /BRUHMULLER/
+2 GIVN John
+2 SURN BRUHMULLER
+1 SEX M
+1 FAMC @F974333@
+1 NOTE La nécrologie de Sherbrooke le présente comme directeur d’une fabrique de tuyaux d’incendie à Coaticook.
+1 SOUR @SMLD6@
+1 SOUR @SMLD10@
+1 SOUR @SMLD11@
+1 SOUR @SMLD17@
+0 @I974266@ INDI
+1 RESN privacy
+1 NAME Jacob /BRUHMULLER/
+2 GIVN Jacob
+2 SURN BRUHMULLER
+1 SEX M
+1 FAMC @F974333@
+1 NOTE Jacob dans les recensements de Malden. Les avis de la famille citent un frère Frank J. à Auburn, dans le Maine. Un ancien soldat Frank Jacob Bruhmuller est inhumé dans cet État à Togus. Aucun acte consulté ne relie les trois noms a
+2 CONC vec certitude.
+1 SOUR @SMLD14@
+1 SOUR @SMLD15@
+1 SOUR @SMLD6@
+1 SOUR @SMLD17@
+1 SOUR @SMLD18@
+1 SOUR @SMLD31@
+0 @I974267@ INDI
+1 RESN privacy
+1 NAME Josephine /BRUHMULLER/
+2 GIVN Josephine
+2 SURN BRUHMULLER
+1 SEX F
+1 FAMC @F974333@
+1 NOTE Écolière en 1900, repasseuse en 1920. Le journal de 1938 la nomme Josephine Masters.
+1 SOUR @SMLD14@
+1 SOUR @SMLD15@
+1 SOUR @SMLD1@
+1 SOUR @SMLD17@
+0 @I974268@ INDI
+1 RESN privacy
+1 NAME Mary /BRUHMULLER/
+2 GIVN Mary
+2 SURN BRUHMULLER
+1 SEX F
+1 FAMC @F974333@
+1 NOTE Mary Casey dans l’article sur Julius. La date de décès de son homonyme de 1960 ne lui est pas attribuée.
+1 SOUR @SMLD14@
+1 SOUR @SMLD15@
+1 SOUR @SMLD17@
+0 @I974269@ INDI
+1 RESN privacy
+1 NAME Anna /BRUHMULLER/
+2 GIVN Anna
+2 SURN BRUHMULLER
+1 SEX F
+1 FAMC @F974333@
+1 NOTE Tient les livres de comptes d’un bureau en 1920. Anna Vint dans la presse en 1938, épouse de Roger Vint.
+1 SOUR @SMLD14@
+1 SOUR @SMLD1@
+1 SOUR @SMLD17@
+1 SOUR @SMLD18@
+1 SOUR @SMLD21@
+0 @I974270@ INDI
+1 RESN privacy
+1 NAME Catherine /BRUHMULLER/
+2 GIVN Catherine
+2 SURN BRUHMULLER
+1 SEX F
+1 FAMC @F974333@
+1 NOTE Âgée de cinq ans en 1910 et de quinze en janvier 1920. Le journal de 1938 la nomme Catherine Cure. À distinguer de sa mère.
+1 SOUR @SMLD15@
+1 SOUR @SMLD1@
+1 SOUR @SMLD17@
+1 SOUR @SMLD18@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -93811,6 +94492,54 @@
 2 NOTE Époux lors de la déclaration du 16 mai 1831. Date du mariage inconnue.
 1 CHIL @I974220@
 1 SOUR @SSM1831@
+0 @F974330@ FAM
+1 HUSB @I974253@
+1 WIFE @I974245@
+1 MARR
+2 DATE 30 JAN 1731
+2 PLAC Moncourt
+2 SOUR @SMNC4@
+2 NOTE Mariage à confirmer dans le registre. Date d’après un arbre publié.
+1 SOUR @SMNC4@
+0 @F974331@ FAM
+1 HUSB @I974254@
+1 WIFE @I974247@
+1 MARR
+2 DATE 12 JAN 1732
+2 PLAC Moncourt
+2 SOUR @SMNC3@
+2 NOTE Mariage à confirmer dans le registre. Date d’après un arbre publié.
+1 SOUR @SMNC3@
+0 @F974332@ FAM
+1 HUSB @I974252@
+1 WIFE @I974255@
+1 MARR
+2 DATE 24 NOV 1863
+2 PLAC Xanrey
+2 SOUR @SMNC5@
+2 SOUR @SMNC6@
+2 NOTE Mariage à confirmer dans le registre. Date d’après un arbre publié.
+1 SOUR @SMNC5@
+1 SOUR @SMNC6@
+0 @F974333@ FAM
+1 HUSB @I974261@
+1 WIFE @I974260@
+1 MARR Y
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
+1 CHIL @I974262@
+1 CHIL @I974263@
+1 CHIL @I974264@
+1 CHIL @I974265@
+1 CHIL @I974266@
+1 CHIL @I974267@
+1 CHIL @I974268@
+1 CHIL @I974269@
+1 CHIL @I974270@
+1 SOUR @SMLD14@
+1 SOUR @SMLD15@
+1 SOUR @SMLD6@
+1 SOUR @SMLD30@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -94929,11 +95658,13 @@
 2 DATE 21 JUL 1869
 2 PLAC Moncourt
 2 SOUR @SC1@
+1 SOUR @SMNC2@
 1 SOUR @SCJ2@
 1 SOUR @SCJ10@
 1 SOUR @SLEX1@
 1 SOUR @SC1@
 1 SOUR @SC3@
+1 SOUR @SMNC9@
 1 SOUR @SCJ11@
 0 @F30@ FAM
 1 HUSB @I60@
@@ -95564,12 +96295,20 @@
 0 @F59@ FAM
 1 HUSB @I118@
 1 WIFE @I119@
+1 CHIL @I974250@
+1 CHIL @I974251@
+1 CHIL @I974252@
 1 CHIL @I59@
 1 MARR
 2 DATE 20 JAN 1836
 2 PLAC Moncourt
 2 SOUR @SLRTC30@
 2 SOUR @SLRTC40@
+2 SOUR @SMNC2@
+1 SOUR @SMNC2@
+1 SOUR @SMNC5@
+1 SOUR @SMNC6@
+1 SOUR @SMNC9@
 1 SOUR @SC3@
 1 SOUR @SC1@
 1 SOUR @SLRTC40@
@@ -96362,9 +97101,11 @@
 2 DATE 3 NOV 1796
 2 PLAC Juvelize
 2 SOUR @SC1@
+1 SOUR @SJRF2@
 1 SOUR @SC1@
 1 SOUR @SC2@
 1 SOUR @SC3@
+1 SOUR @SJRF10@
 0 @F113@ FAM
 1 HUSB @I226@
 1 WIFE @I227@
@@ -96451,6 +97192,7 @@
 2 PLAC Arnaville, Meurthe-et-Moselle, France
 2 SOUR @SLRM681@
 2 SOUR @SLRTB41@
+1 SOUR @SMNC2@
 1 SOUR @SLRTC40@
 1 SOUR @SLRTB41@
 1 SOUR @SLRTB42@
@@ -96466,6 +97208,7 @@
 2 PLAC Moncourt
 2 SOUR @SLRTB31@
 2 SOUR @SLRTB32@
+1 SOUR @SMNC2@
 1 SOUR @SLRTC30@
 1 SOUR @SLRTB31@
 1 SOUR @SLRTB32@
@@ -97460,13 +98203,30 @@
 0 @F225@ FAM
 1 HUSB @I450@
 1 WIFE @I451@
+1 CHIL @I974230@
+1 CHIL @I974231@
+1 CHIL @I974232@
+1 CHIL @I974233@
+1 CHIL @I974234@
+1 CHIL @I974235@
+1 CHIL @I974236@
+1 CHIL @I974237@
+1 CHIL @I974238@
+1 CHIL @I974239@
+1 CHIL @I974240@
 1 CHIL @I225@
 1 MARR
 2 DATE 12 FEB 1754
 2 PLAC Juvrecourt, Meurthe-et-Moselle, France
-2 SOUR @SC1@
+2 SOUR @SJRF1@
+2 SOUR @SJRF2@
+1 SOUR @SJRF1@
+1 SOUR @SJRF2@
+1 SOUR @SJRF5@
+1 SOUR @SJRF10@
 1 SOUR @SC1@
 1 SOUR @SC2@
+1 SOUR @SJRF12@
 0 @F226@ FAM
 1 HUSB @I452@
 1 WIFE @I453@
@@ -98946,6 +99706,8 @@
 1 HUSB @I900@
 1 WIFE @I901@
 1 CHIL @I450@
+1 SOUR @SJRF1@
+1 SOUR @SJRF2@
 1 SOUR @SC1@
 1 SOUR @SC2@
 0 @F451@ FAM
@@ -98956,6 +99718,8 @@
 2 DATE 6 FEB 1725
 2 PLAC Mulcey
 2 SOUR @SC1@
+1 SOUR @SJRF1@
+1 SOUR @SJRF2@
 1 SOUR @SC1@
 1 SOUR @SC2@
 0 @F452@ FAM
@@ -99065,9 +99829,11 @@
 2 DATE 2 MAY 1728
 2 PLAC Moncourt
 2 SOUR @SLRTE10@
+1 SOUR @SMNC1@
 1 SOUR @SLRTE10@
 1 SOUR @SLRTD17@
 1 SOUR @SLRTE12@
+1 SOUR @SCGPM42@
 1 SOUR @SLRTE11@
 1 SOUR @SLRAL1@
 0 @F472@ FAM
@@ -100749,11 +101515,22 @@
 0 @F935@ FAM
 1 HUSB @I1870@
 1 WIFE @I1871@
+1 CHIL @I974241@
+1 CHIL @I974242@
+1 CHIL @I974243@
+1 CHIL @I974244@
+1 CHIL @I974245@
+1 CHIL @I974246@
+1 CHIL @I974247@
+1 CHIL @I974248@
+1 CHIL @I974249@
 1 CHIL @I935@
 1 MARR
 2 DATE 31 MAY 1695
 2 PLAC Moncourt
 2 SOUR @SLRAL1@
+2 SOUR @SMNC1@
+1 SOUR @SMNC1@
 1 SOUR @SLRAL1@
 1 SOUR @SLRAL2@
 1 SOUR @SLRTE11@
@@ -126204,4 +126981,69 @@
 0 @SSWG28860@ SOUR
 1 TITL Geneal-Tree • Roland Schober, Mathias Blass, 1811–1886, époux de Barbara Mayer
 1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28860&tree=tree91
+0 @SJRF1@ SOUR
+1 TITL AD54 • Juvrecourt, registre paroissial, 5 Mi 283/R 1, mariage de Joseph Friche et Elisabeth Barbelin, 12 février 1754. Deux extraits lus, filiation, bans et signatures
+0 @SJRF2@ SOUR
+1 TITL Robert Huron • Familles de Juvrecourt, 1693–1906, foyers 587 et 588, Friche–Niquel et Friche–Barbelin, relevé de douze enfants
+0 @SJRF3@ SOUR
+1 TITL AD54 • Inventaire des microfilms, Juvrecourt, 5 Mi 283/R 1–2. Registres paroissiaux et état civil, vue 84
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/5Mi.pdf#page=84
+0 @SJRF4@ SOUR
+1 TITL Livres de familles de nos villages • Juvrecourt, 1693–1906, Robert Huron, 167 pages. Catalogue, vue 5
+1 NOTE https://cdn.website-start.de/proxy/apps/b4rna7/uploads/gleichzwei/instances/5410CCCF-40AE-4A90-AA8B-3D27C27B6679/wcinstances/epaper/c07f0119-2a39-46e2-94fd-2381e2cea24f/pdf/2022-LIVRES-FAMILLE-DE-NOS-VILLAGES.pdf#page=5
+0 @SJRF5@ SOUR
+1 TITL Henri Lepage • Dictionnaire topographique du département de la Meurthe, p. 62, entrée Gueblange, canton de Dieuze, vue 98
+1 NOTE https://upload.wikimedia.org/wikipedia/commons/d/d5/Dictionnaire_topographique_du_d%C3%A9partement_de_la_Meurthe_%28IA_dictionnairetopo00lepa%29.pdf#page=98
+0 @SJRF6@ SOUR
+1 TITL Carte de Cassini • Gueblanche, exemplaire du roi, Archives nationales et IGN, extrait de la Géoplateforme
+1 NOTE https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=AN-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI&STYLES=normal&CRS=EPSG:3857&BBOX=740716.635,6235273.720,748070.235,6238940.920&WIDTH=766&HEIGHT=382&FORMAT=image/jpeg
+0 @SJRF7@ SOUR
+1 TITL Carte de Cassini • Gueblange, exemplaire dit de Marie-Antoinette, BnF et IGN, extrait de la Géoplateforme
+1 NOTE https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=BNF-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI&STYLES=normal&CRS=EPSG:3857&BBOX=743054.344,6235273.720,750407.944,6238940.920&WIDTH=766&HEIGHT=382&FORMAT=image/jp
+2 CONC eg
+0 @SJRF8@ SOUR
+1 TITL GéoBretagne • Carte de Cassini, exemplaire du roi, description du fonds et réutilisation
+1 NOTE https://geobretagne.fr/geonetwork/srv/api/records/ARCHIVES-NATIONALES_CASSINI-ROI
+0 @SJRF9@ SOUR
+1 TITL GéoBretagne • Carte de Cassini, exemplaire dit de Marie-Antoinette, description du fonds et réutilisation
+1 NOTE https://geobretagne.fr/geonetwork/srv/api/records/BNF_CASSINI-MARIE-ANTOINETTE
+0 @SJRF10@ SOUR
+1 TITL Geneanet • Jean Louis Strauss, Joseph Friche et Elisabeth Barbelin, la fratrie de Juvrecourt
+1 NOTE https://gw.geneanet.org/straussjeanloui?lang=en&n=friche&p=joseph
+0 @SJRF11@ SOUR
+1 TITL Geneanet • Jean Louis Strauss, Joseph Friche fils, date du 8 septembre 1775 et fratrie
+1 NOTE https://gw.geneanet.org/straussjeanloui?lang=en&n=friche&oc=1&p=joseph
+0 @SJRF12@ SOUR
+1 TITL Geneanet • Hubert Betting, Elisabeth Barbelin et les parents de son père, d’après Roger Harnichard
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=barbelin&p=elisabeth
+0 @SMNC1@ SOUR
+1 TITL Michel Rassemusse • Moncourt à travers ses familles, 1694–1905, 2005, n° 39, Charles Bagard et Barbe Boubel, dix enfants dont Christienne, renvoi au foyer 782
+0 @SMNC2@ SOUR
+1 TITL Michel Rassemusse • Moncourt à travers ses familles, 1694–1905, 2005, n° 604, Jean Baptiste Guépratte et Marguerite Boileau. Trois filles dans l’extrait, renvois 1180, 605 et 100
+0 @SMNC3@ SOUR
+1 TITL Geneanet • Jean Louis Strauss, Joseph Breton et Anne Bagard à Moncourt
+1 NOTE https://gw.geneanet.org/straussjeanloui?lang=en&n=breton&oc=1&p=joseph
+0 @SMNC4@ SOUR
+1 TITL Geneanet • Hubert Betting, Marguerite Bagard et Joseph Antoine à Moncourt, d’après Guy Georgeton
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=bagard&oc=7&p=marguerite
+0 @SMNC5@ SOUR
+1 TITL Geneanet • Jean Louis Strauss, Joseph Guépratte de Vaucourt et Rosalie Devoge à Xanrey, première fiche
+1 NOTE https://gw.geneanet.org/straussjeanloui?lang=en&n=guepratte&p=joseph
+0 @SMNC6@ SOUR
+1 TITL Geneanet • Jean Louis Strauss, Joseph Guépratte, seconde fiche du même arbre
+1 NOTE https://gw.geneanet.org/straussjeanloui?lang=en&n=guepratte&oc=1&p=joseph
+0 @SMNC7@ SOUR
+1 TITL Henri Lepage • Le département de la Meurthe, tome II, 1843, p. 172, colonne de droite, Emberménil et les vignes
+1 NOTE https://archive.org/details/bub_gb_8A5XAAAAMAAJ/page/n180/mode/1up
+0 @SMNC8@ SOUR
+1 TITL Henri Lepage • Le département de la Meurthe, tome II, 1843, p. 591, colonne de gauche, Vaucourt sur le chemin n° 16
+1 NOTE https://archive.org/details/bub_gb_8A5XAAAAMAAJ/page/n599/mode/1up
+0 @SMNC9@ SOUR
+1 TITL AD54 • Vaucourt, registre des naissances, mariages et décès, 5 Mi 550/R 2, inventaire, vue 171
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/5Mi.pdf#page=171
+0 @SMLD31@ SOUR
+1 TITL Interment.net • D’après Veterans Affairs, Togus National Cemetery (East), Maine, Frank Jacob Bruhmuller, US Army, section U, emplacement 5028. Identité à vérifier
+1 NOTE https://www.interment.net/united-states/maine/kennebec-county/chelsea/togus-national-cemetery-east/transcription/214.php?page=2
+0 @SMLD30@ SOUR
+1 TITL New York City Municipal Archives • Manhattan, décès de Julius J. Bruhmuller, certificat n° 23333, 21 novembre 1938, recto et verso. D-M-1938-0023333
 0 TRLR

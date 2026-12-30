@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['30 décembre 2026','Cherchez le clocher','Côté Liliane, le curé de Juvrecourt écrit deux fois « Gueblanche » en 1754. Deux cartes de Cassini permettent de retrouver le village des bans.','gueblanche'],
+ ['30 décembre 2026','Le nom de la mère de Julius','Sur le certificat de New York, une autre graphie du nom de Catherine. Le journal de Malden et deux recensements se contredisent sur l’âge du directeur d’hôtel.','royalvictoria'],
  ['30 décembre 2026','La sage-femme de Schwarzenholz','Côté Lucien, la naissance de Jacob Mohr donne l’âge de sa mère et, dans la marge, le numéro de son propre décès. Une piste pour Elisabeth reste à vérifier.','livremohr'],
  ['30 décembre 2026','Le village de Marcus Mang','Une piste côté Yvette. Au mariage de 1668 en Sarre, le village du marié et les prénoms de ses parents ramènent au même baptême dans le Tyrol.','umhausen'],
  ['30 décembre 2026','Le coffre de 1798','Sur une branche possible d’Yvette, un petit garçon a raconté le jeu du rideau à son fils. Il nous reste le récit et le plan de la chambre.','coffre1798'],
- ['30 décembre 2026','Les 45 cordonniers de Lenzen','Le père de Suzanne Michel était cordonnier. Celui de Joachim Pieper aurait exercé le même métier. À Lenzen, un livre de 1804 donne la mesure du défi.','christianpieper'],
- ['30 décembre 2026','Trois frères dans la gendarmerie','À Metz, la brigade fête un gendarme décoré. Le journal donne son nom, Crouvoisier. Lequel des trois frères est à l’honneur ?','medaillemetz'],
- ['30 décembre 2026','Les 90 000 bouchons d’August','Un inventeur sur la piste des Leydinger de Falck. Le journal de Malden raconte son idée et donne un indice sur sa mère. Le lien reste à vérifier.','atelieraugust']];
+ ['30 décembre 2026','Les 45 cordonniers de Lenzen','Le père de Suzanne Michel était cordonnier. Celui de Joachim Pieper aurait exercé le même métier. À Lenzen, un livre de 1804 donne la mesure du défi.','christianpieper']];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);
 const newsBlock=()=>`<section><h2 class="coming">Du nouveau</h2><div class="timeline soon">${news.map(([day,title,line,to])=>`<button ${newsAction(to)} style="--tone:var(--accent)"><span class="when">${day}</span><span><b>${glue(title)}</b><small>${glue(line)}</small></span>${ic('next')}</button>`).join('')}</div></section>`;

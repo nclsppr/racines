@@ -24,6 +24,8 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 [Le testament de Valentin Metzinger à Ljubljana](archives/Ljubljana-1759.md) figure sous le nom de Menzinger, à la date du 9 mars 1759. L’index signale une Maria Melling à la même page. Son identification reste ouverte.
 
+[Les deux cartes de Cassini et la signature d’Elisabeth](https://racines.pieper.fr/#heritage-gueblanche) · [La fratrie de Juvrecourt](https://racines.pieper.fr/recits/juvelize#enfantsfriche) · [Les filles de Moncourt](https://racines.pieper.fr/recits/juvelize#fillesguepratte) · [Julius à Manhattan](https://racines.pieper.fr/recits/originesleydinger#royalvictoria)
+
 [La sage-femme de Schwarzenholz en 1858](https://racines.pieper.fr/#heritage-jacob) · [La naissance de Jacob et son décès en marge](https://racines.pieper.fr/recits/originesleydinger#livremohr) · [L’âge d’Elisabeth Mohr](https://racines.pieper.fr/recits/originesleydinger#mohrwolf)
 
 [Le mariage de Jacob Mohr et Anna Weiß, le 18 janvier 1882](https://racines.pieper.fr/#schwarzenholz) · [Dossier imprimable de trois pages](public/assets/actes/saarwellingen-1882-4.pdf) · [Photographies et lecture de l’acte](archives/Schwarzenholz-1882.md)
@@ -224,8 +226,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 7258 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4223 fiches, dont 1429 dans l’ascendance et 2794 parmi les proches, réparties sur 1582 familles
+- [Index des 7281 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4260 fiches, dont 1429 dans l’ascendance et 2831 parmi les proches, réparties sur 1586 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

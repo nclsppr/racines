@@ -78,7 +78,7 @@ def publish_relatives(records,ancestors,sources,path):
             married=any(s.startswith('1 MARR') for s in lines),wedding=' · '.join(filter(None,[date,town])),
             sources=references(lines)))
         # Pour ces ménages, l’identité du conjoint elle-même est proposée.
-        if (key in {'@F964310@','@F964304@','@F964305@','@F964278@','@F964283@','@F964239@','@F964240@','@F969216@','@F969217@','@F969327@'}
+        if (key in {'@F974330@','@F974331@','@F974332@','@F964310@','@F964304@','@F964305@','@F964278@','@F964283@','@F964239@','@F964240@','@F969216@','@F969217@','@F969327@'}
                 or 970047<=int(key[2:-1])<=970065
                 or 971700<=int(key[2:-1])<=971761 or 969421<=int(key[2:-1])<=969423 or int(key[2:-1]) in (2778,1389,694,964287,964288)
                 or 969343<=int(key[2:-1])<=969347 or 964244<=int(key[2:-1])<=964254 or 969120<=int(key[2:-1])<=969126):

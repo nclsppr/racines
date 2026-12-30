@@ -199,6 +199,15 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(maldenBook[136][2].includes('MLD18')&&maldenBook[136][1].includes('Ledinger'));
     assert(maldenBook[198][1].includes('Elisab.')&&maldenBook[198][1].includes('pourraient'));
     assert(maldenSupplement(197).includes(images.royalvictoria));
+    assert(maldenBook[197][2].includes('MLD30')&&maldenBook[136][2].includes('MLD30'));
+    assert(article.includes('id="heritage-gueblanche"')&&article.includes('Catherine Lidenger'));
+    for(const src of ['cassiniRoi','cassiniBnf'])assert(article.includes(images[src])&&cartesGueblanche().includes(images[src]));
+    assert(fricheChronique().includes('douze enfants'));
+    for(const slug of ['gueblanche','enfantsfriche','christienne','fillesguepratte']){
+      const [k,i]=passagesDirects[slug];
+      assert.equal(k,'juvelize');
+      assert(dossiers[k].sections[i][2].length>=5);
+    }
     assert.equal(maldenSupplement(196).split('<i></i>').length,18);
     for(const n of [136,196,197,198,199,200])assert(familyDocument('originesleydinger',n).includes(e(S[({136:'MLD18',196:'MLD19',197:'MLD17',198:'MLD27',199:'MLD14',200:'MLD21'})[n]].url)));
     assert(dossiers.parentsrose.sections[412][2].includes('ABLH10'));

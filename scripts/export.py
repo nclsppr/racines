@@ -526,6 +526,13 @@ for n,p in ppl.items():
     if record in p['sources']:
         birth_refs[n]=death_refs[n]=[record]
 death_refs[206]=['SW6','WZG206']
+birth_refs.update({225:['JRF2','C1'],450:['C1','C2'],451:['JRF2','JRF12','C1'],935:['MNC1','LRTE10']})
+birth_refs[118].append('MNC2')
+birth_refs[119].append('MNC2')
+death_refs[451]=['JRF2','JRF12']
+marriage_refs[225]=['JRF1','JRF2']
+marriage_refs[59].append('MNC2')
+marriage_refs[935].append('MNC1')
 birth_refs[50]=['SM1858','SM18821']
 birth_refs[51]=['SM18821','SM1405']
 death_refs[50]=['SM1858','SM1405','MV3']
@@ -967,6 +974,9 @@ for n in sorted(ppl):
     if n==62:
         occupation('Maçon',['CH12','CH11'])
         occupation('Maître maçon',['CH9'])
+    if n==450:occupation('Manœuvre et vigneron',['JRF2'])
+    if n in (118,119):
+        occupation('Vigneron' if n==118 else 'Domestique',['MNC2'],'1836','Emberménil (Meurthe-et-Moselle)')
     if n==1870:
         occupation('Charron',['LRAL1'],'31 MAY 1695','Moncourt')
         event('BURI','6 FEB 1743','Moncourt',['LRAL2'])
@@ -1287,6 +1297,8 @@ relative_birth_refs.update({
 relative_death_refs.update({
     960040:['HAG76','CIN1976'],960041:['HAG96','CIN1996'],967042:['HAG73'],967053:['HAG73']
 })
+relative_birth_refs.update({974262:['MLD14','MLD15','MLD30'],974263:['MLD14'],974252:['MNC5','MNC6']})
+relative_death_refs.update({974260:['MLD6','MLD4','MLD12'],974261:['MLD7','MLD9'],974262:['MLD30','MLD17'],974263:['MLD18']})
 relative_birth_refs.update(parentes.kinzig.birth_refs)
 relative_death_refs.update(parentes.kinzig.death_refs)
 # Préserver les sources propres à chaque événement des proches.
@@ -1353,6 +1365,20 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'SURN',married)
         cite([{965949:'CIV29P',960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',965700:'YKM36',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,relative_birth_refs.get(i,refs))
+    if i==974262:
+        text_line(2,'NOTE','Octobre 1887 en 1900, 23 octobre 1888 au décès. Le Michigan vient des recensements.')
+        occupation('Bijoutier',['MLD15'],'22 APR 1910',parentes.MALDEN_MA)
+        occupation('Directeur d’hôtel',['MLD30','MLD17'],'1938')
+        event('BURI','NOV 1938',parentes.MALDEN_MA,['MLD30','MLD17'])
+        text_line(2,'NOTE','Holy Cross. Le certificat donne le 23 novembre, le journal annonce les obsèques le jeudi 24. Vérifier le registre du cimetière.')
+        event('RESI','NOV 1938',parentes.MALDEN_MA,['MLD30'])
+        text_line(2,'ADDR','198 Broadway')
+    if i==974263:
+        occupation('Conducteur de tramway',['MLD15'],'22 APR 1910',parentes.MALDEN_MA)
+        occupation('Vendeur de combustible',['MLD18'])
+        event('EVEN',location='Camp Hancock, États-Unis',refs=['MLD18'])
+        text_line(2,'TYPE','Service militaire')
+        text_line(2,'NOTE','Soldat, compagnie de remplacement du 3ᵉ régiment provisoire, selon le Malden Evening News du 8 avril 1941.')
     if i==974220:text_line(2,'NOTE','Naissance à 9 h. Déclaration du père le jour même à 15 h, acte n° 46.')
     if i in (974221,974222):event('RESI','16 MAY 1831','Schwarzenholz (Sarre)',['SM1831'])
     if i==974202:event('BAPM','22 FEB 1874','Völklingen (Sarre)',['RUG1'])
@@ -1812,6 +1838,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==960474:text_line(1,'NOTE','Date et lieu à vérifier. Le 6 février à Daxlanden selon Badische Heimat, le 6 août à Flaxlanden selon la notice alsacienne.')
     if f==960472:text_line(1,'NOTE','Le père est identifié par son métier et son hameau. Les deux actes de 1667 ne nomment pas la mère. Rien ne permet de déduire une autre union.')
     if f==964308:event('MARR',location=parentes.SEE,refs=ref.split())
+    if f==974333:event('MARR',refs=['MLD14','MLD15'])
     if f==974320:
         event('MARR',refs=['SM1831'])
         text_line(2,'NOTE','Époux lors de la déclaration du 16 mai 1831. Date du mariage inconnue.')
@@ -1842,6 +1869,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
         cite(['RSRT374'],2)
     extra_children(f)
     if when or f in (972003,972008,972011,960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303,969420):event('MARR',when,where,ref.split())
+    if 974330<=f<=974332:text_line(2,'NOTE','Mariage à confirmer dans le registre. Date d’après un arbre publié.')
     if when and (971700<=f<=971761 or f in (964287,964288)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les relevés de Sarre.')
     if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311) or 969421<=f<=969423):
@@ -2368,6 +2396,12 @@ for i,f,doubt,*_ in parentes.people:
     if f:assert f'1 CHIL @I{i}@' in records[f'@F{f}@']
 assert '2 DATE APR 1959' in records['@I965758@']
 assert '2 DATE 25 APR 1959' not in records['@I965758@']
+for key,count in [(225,12),(935,10),(59,4),(974333,9)]:
+    rows=[s for s in records[f'@F{key}@'] if s.startswith('1 CHIL ')]
+    assert len(rows)==len(set(rows))==count,(key,rows)
+assert {'2 DATE 12 FEB 1754','2 SOUR @SJRF1@'} <= set(records['@F225@'])
+assert '1 ASSO @I974260@' in records['@I960024@'] and '1 FAMS @F974333@' not in records['@I960024@']
+assert '2 DATE 21 NOV 1938' in records['@I974262@']
 assert '1 CHIL @I974200@' in records['@F43@']
 assert '1 CHIL @I974202@' in records['@F974300@']
 assert '1 CHIL @I974204@' in records['@F974301@']

@@ -43,7 +43,7 @@ people=[
  (960021,960040,False,'Catherine','DECKER','F',('25 DEC 1818',F),None,'','LF8 LF7 LF10 MV29','Le mariage du 12 mai 1856 nomme Jean Decker et Élisabeth Gaudron comme ses parents. En 1883, l’acte de décès de Pierre Leidinger la nomme comme épouse.'),
  (960022,960008,True,'Catherine','LEIDINGER','F',('1 MAR 1857',F),None,'','MV29 MV30','Première fille du second mariage de Pierre.'),
  (960023,960008,True,'Jean','LEIDINGER','M',('16 OCT 1858',F),None,'','MV29 MV31','Fils attribué à Pierre et Catherine Decker.'),
- (960024,960008,True,'Anne Catherine','LEIDINGER','F',('28 JAN 1862',F),None,'','MV29 MV32 MLD1 MLD2 MLD3 MLD4 MLD6 MLD12 MLD13 MLD14 MLD15 MLD18 MLD24','À distinguer de Catherine, née en 1857. À Malden, la mère de William N. Bruhmuller est appelée Catherine « Ledinger » dans le journal du 8 avril 1941. Le recensement de 1900 donne janvier et un âge de 38 ans. La fiche de Thomas Breu propose le 27 janvier 1862, sans identifier ses parents. Vogt donne le 28 pour Anne Catherine. Chercher à Falck les actes des deux jours et la filiation au mariage attribué au 4 septembre 1879. Le lien avec les Bruhmuller reste à établir.'),
+ (960024,960008,True,'Anne Catherine','LEIDINGER','F',('28 JAN 1862',F),None,'','MV29 MV32 MLD1 MLD2 MLD3 MLD4 MLD6 MLD12 MLD13 MLD14 MLD15 MLD18 MLD24 MLD30','À distinguer de Catherine, née en 1857. À New York, la mère de Julius J. Bruhmuller est nommée Catherine Lidenger en 1938. Dans le journal de Malden du 8 avril 1941, on lit Ledinger pour le décès de son frère William. Cette Catherine a sa propre fiche. Le recensement de 1900 donne janvier et un âge de 38 ans. La fiche de Thomas Breu propose le 27 janvier 1862, sans identifier ses parents. Vogt donne le 28 pour Anne Catherine. Chercher à Falck les actes des deux jours et la filiation au mariage attribué au 4 septembre 1879. Le lien avec les Bruhmuller reste à établir.'),
  (960025,960086,False,'Léon','MANK','M',('25 JUL 1917','Freyming'),('18 APR 2002','Forbach'),'Boucher à Freyming en 1938','FI11 LY68 LY72 MKP1 MKP4 MKP12 MKP13','Fils de Jacques Mank et de Marie Mercier selon la table des naissances de Freyming. Époux d’Anne Walter en 1938. L’année de naissance figurant dans le relevé correspond à celle du défunt de Forbach, n° 185.'),
  (960026,None,False,'Louis','RINNER','M',('1905','Allemagne'),None,'Mineur en 1932','LY42 LY43 FI9 MKP14 WLC28 SRW1','Le 2 juillet 1932, Sophie Walter et Louis Rinner figurent au même n° 33 à Merlebach. L’index renvoie à une Sophie née en 1913. Le relevé du mariage donne pour Louis une naissance en Allemagne en 1905. Le nom de la commune reste masqué. Une annonce de recherche de décembre 1939 donne Stiring-Wendel comme provenance de Sophie Rinner née Walter.'),
  (960027,None,False,'Emma','HOULLÉ','F',('20 JUL 1908',SW),('16 MAR 2000','Creutzwald'),'Commerçante à Creutzwald','LY13 LY71 FI12 FI13 EG1 LMP17','Elle tient Aux Gourmands au 118 rue de la Gare. Elle épouse Charles Jacques à Merlebach. À Creutzwald, le décès n° 37 porte son nom de naissance, sans accent dans le fichier de l’Insee.'),
@@ -2906,3 +2906,75 @@ people.extend([
 ])
 unions.append((974320,974221,974222,None,None,'SM1831'))
 relations.append((101,974220,'Identité possible','Identité possible','SM1831 SM1858 SM18821'))
+
+# Juvrecourt. Le foyer 588 compte aussi Elisabeth (225), déjà dans l’ascendance.
+JUVREC='Juvrecourt (Meurthe-et-Moselle)'
+for ident,g,sex,b,d in [
+ (974230,'Christophe Alexis','M','27 JAN 1755',None),
+ (974231,'Pierre','M','27 APR 1756','18 AUG 1756'),
+ (974232,'Anne Marie','F','12 NOV 1757',None),
+ (974233,'Jeanne','F','30 NOV 1759','29 AUG 1817'),
+ (974234,'François','M','2 MAY 1762',None),
+ (974235,'Jean Louis','M','15 SEP 1764',None),
+ (974236,'Catherine','F','18 NOV 1768',None),
+ (974237,'Nicolas','M','27 NOV 1770','24 OCT 1777'),
+ (974238,'Césaire','M','10 SEP 1773','13 AUG 1777'),
+ (974239,'Joseph','M','SEP 1775','28 JAN 1776'),
+ (974240,'Marguerite','F','17 MAY 1777','2 JAN 1778'),
+]:
+    info={
+        974233:'Le foyer 588 indique 1759, puis deux unions, avec Jean Claude Huron et Christophe Benedic. Un autre arbre situe sa naissance en 1762.',
+        974236:'Le foyer 588 cite Joseph Royer, renvoi au n° 1374.',
+        974239:'Le foyer 588 porte le 7 septembre, le relevé Strauss le 8. Vérifier naissance et baptême avant de retenir un jour.',
+    }.get(ident,'Fratrie d’Elisabeth Friche selon le foyer 588. Vérifier dans le registre paroissial de Juvrecourt.')
+    codes='JRF2 JRF10'+{974233:' JRF12',974239:' JRF11'}.get(ident,'')
+    death=(d,'Bezange-la-Petite' if ident==974233 else JUVREC) if d else None
+    people.append((ident,225,True,g,'FRICHE',sex,(b,JUVREC),death,'',codes,info))
+
+# Moncourt. Les deux Nicolas font l’objet de lignes distinctes. Ne pas ajouter Christienne une seconde fois.
+for ident,g,sex,b,info in [
+ (974241,'Nicolas','M','18 FEB 1698','Première des deux mentions de Nicolas, sous la date du 18 février 1698.'),
+ (974242,'Nicolas','M','25 OCT 1702','Seconde mention de Nicolas. Le relevé ne dit pas ce qu’est devenu le premier enfant de ce prénom.'),
+ (974243,'Thomas','M','2 NOV 1703','Même date que Georges. Vérifier les baptêmes avant de parler de jumeaux.'),
+ (974244,'Georges','M','2 NOV 1703','Même date que Thomas. La gémellité reste à établir.'),
+ (974245,'Marguerite','F','ABT 1707','Foyer 39, épouse de Joseph Antoine, n° 17. Hubert Betting propose vers 1709 et écrit Loubelle pour la mère.'),
+ (974246,'Étienne','M','13 JUL 1709','Le foyer 39 le place après Marguerite et avant Anne.'),
+ (974247,'Anne','F','22 DEC 1710','Foyer 39, épouse de Joseph Breton, n° 224. Le relevé Strauss la situe en 1711.'),
+ (974248,'Barthélémy','M','ABT 1713','Seul des dix enfants pour lequel le foyer 39 indique une date de décès sur la page consultée.'),
+ (974249,'Pierre','M','6 APR 1715','Le foyer 39 le dit époux de Barbe Janin et renvoie au n° 41.'),
+]:
+    where='Moncourt' if not b.startswith('ABT') else ''
+    codes='MNC1'+{974245:' MNC4',974247:' MNC3'}.get(ident,'')
+    people.append((ident,935,True,g,'BAGARD',sex,(b,where),('10 DEC 1726','Moncourt') if ident==974248 else None,'',codes,info))
+people.extend([
+ (974250,59,True,'Augustine','GUÉPRATTE','F',('ABT 1845',''),None,'','MNC2','Deuxième fille du foyer 604, renvoi au n° 605.'),
+ (974251,59,True,'Marie Joséphine','GUÉPRATTE','F',('23 DEC 1849','Vaucourt (Meurthe-et-Moselle)'),None,'','MNC2','Le foyer 604 la donne pour épouse de Jean Joseph Barbier, n° 100. Vérifier la naissance dans le registre de Vaucourt.'),
+ (974252,59,True,'Joseph','GUÉPRATTE','M',('8 MAR 1837','Vaucourt (Meurthe-et-Moselle)'),None,'','MNC5 MNC6 MNC2','Frère possible de Marie Sophie. Deux entrées du même arbre le disent fils de Jean Baptiste et de Marguerite Boileau. Il ne figure pas parmi les trois filles du foyer 604. Vérifier le mariage de Xanrey.'),
+ (974253,None,False,'Joseph','ANTOINE','M',None,None,'','MNC1 MNC4','Le foyer 39 nomme le mari de Marguerite. La date de mariage vient du relevé d’Hubert Betting.'),
+ (974254,None,False,'Joseph','BRETON','M',None,None,'','MNC1 MNC3','Le foyer 39 nomme le mari d’Anne. Le jour du mariage est donné par Jean Louis Strauss.'),
+ (974255,None,False,'Rosalie','DEVOGE','F',None,None,'','MNC5 MNC6','Épouse proposée de Joseph Guépratte dans deux notices du même auteur.'),
+])
+unions.extend([
+ (974330,974253,974245,'30 JAN 1731','Moncourt','MNC4'),
+ (974331,974254,974247,'12 JAN 1732','Moncourt','MNC3'),
+ (974332,974252,974255,'24 NOV 1863','Xanrey','MNC5 MNC6'),
+])
+
+# Malden. La famille américaine reste séparée de la fille née à Falck.
+MALDEN_MA='Malden, Massachusetts, États-Unis'
+MANHATTAN_NY='Manhattan, New York, États-Unis'
+people.extend([
+ (974260,None,False,'Catherine','LIDENGER','F',None,('16 JAN 1925','Massachusetts, États-Unis'),'','MLD30 MLD18 MLD14 MLD1 MLD6 MLD4 MLD12','Lidenger dans le certificat du fils Julius, Ledinger dans la presse au décès de William N. Le journal situe sa mort à l’hôpital de Melrose, les avis la situent à Malden. L’identité avec Anne Catherine Leidinger de Falck reste à établir.'),
+ (974261,None,False,'William','BRUHMULLER','M',None,('JUN 1913','Massachusetts, États-Unis'),'','MLD30 MLD7 MLD8 MLD9 MLD14','Le journal annonce son décès à Roxbury et son inhumation à Holy Cross. Son fils Julius rentre de Saratoga.'),
+ (974262,974333,False,'Julius J.','BRUHMULLER','M',('BET 1887 AND 1888','Michigan, États-Unis'),('21 NOV 1938',MANHATTAN_NY),'','MLD30 MLD14 MLD15 MLD17 MLD10 MLD8','Le recensement de 1900 donne octobre 1887. Le certificat de Manhattan donne le 23 octobre 1888 et nomme William et Catherine Lidenger. À Malden, le journal lui donne 51 ans. Bijoutier en 1910, puis directeur du Royal Victoria à Nassau. Son frère William N. organise les obsèques.'),
+ (974263,974333,False,'William N.','BRUHMULLER','M',('1891','Michigan, États-Unis'),('7 APR 1941','Boston, Massachusetts, États-Unis'),'','MLD14 MLD15 MLD17 MLD18 MLD30','Le journal du 8 avril 1941 le dit né à Au Sable et mort la veille à Boston. Ancien soldat du 3ᵉ régiment provisoire à Camp Hancock, il a été conducteur de tramway puis vendeur de combustible. Au verso du certificat de Julius en 1938, William N. est désigné comme son frère, au 198 Broadway à Malden.'),
+ (974264,974333,False,'August Joseph','BRUHMULLER','M',None,None,'','MLD14 MLD16 MLD17 MLD19 MLD20','Augustus dans le journal de 1944. Son guide pour la découpe des bouchons de bois est décrit par le Malden Evening News.'),
+ (974265,974333,False,'John','BRUHMULLER','M',None,None,'','MLD6 MLD10 MLD11 MLD17','La nécrologie de Sherbrooke le présente comme directeur d’une fabrique de tuyaux d’incendie à Coaticook.'),
+ (974266,974333,False,'Jacob','BRUHMULLER','M',None,None,'','MLD14 MLD15 MLD6 MLD17 MLD18 MLD31','Jacob dans les recensements de Malden. Les avis de la famille citent un frère Frank J. à Auburn, dans le Maine. Un ancien soldat Frank Jacob Bruhmuller est inhumé dans cet État à Togus. Aucun acte consulté ne relie les trois noms avec certitude.'),
+ (974267,974333,False,'Josephine','BRUHMULLER','F',None,None,'','MLD14 MLD15 MLD1 MLD17','Écolière en 1900, repasseuse en 1920. Le journal de 1938 la nomme Josephine Masters.'),
+ (974268,974333,False,'Mary','BRUHMULLER','F',None,None,'','MLD14 MLD15 MLD17','Mary Casey dans l’article sur Julius. La date de décès de son homonyme de 1960 ne lui est pas attribuée.'),
+ (974269,974333,False,'Anna','BRUHMULLER','F',None,None,'','MLD14 MLD1 MLD17 MLD18 MLD21','Tient les livres de comptes d’un bureau en 1920. Anna Vint dans la presse en 1938, épouse de Roger Vint.'),
+ (974270,974333,False,'Catherine','BRUHMULLER','F',None,None,'','MLD15 MLD1 MLD17 MLD18','Âgée de cinq ans en 1910 et de quinze en janvier 1920. Le journal de 1938 la nomme Catherine Cure. À distinguer de sa mère.'),
+])
+unions.append((974333,974261,974260,None,None,'MLD14 MLD15 MLD6 MLD30'))
+relations.append((960024,974260,'Identité possible','Identité possible','MLD30 MLD18 MLD14 MLD24 MV29'))
