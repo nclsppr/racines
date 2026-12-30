@@ -879,11 +879,9 @@ const around=p=>'Autour '+ofName(circle(p));
 const kinList=Object.values(relatives).sort((a,b)=>
  (a.surname||a.given).localeCompare(b.surname||b.given,'fr')||a.given.localeCompare(b.given,'fr')||a.id-b.id);
 // Pairs of a relative and a score, best names first.
+const relativeText=(p,withKin)=>flatOnce((withKin?'famille de ':'fiche de ')+p.id,()=>[nameOf(p),p.surname,p.marriedName,p.birthName,p.bp,p.born,p.dp,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,...withKin?[...kinship.get(p.id).keys()].map(n=>nameOf(kinName(n))):[]].join(' '));
 function relativeMatches(terms,withKin=false){
- return byScore(kinList,p=>{
-  const names=withKin?[...kinship.get(p.id).keys()].map(n=>nameOf(kinName(n))):[];
-  return matchScore(p,terms,fold([nameOf(p),p.surname,p.marriedName,p.birthName,p.bp,p.born,p.dp,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,...names].join(' ')));
- });
+ return byScore(kinList,p=>matchScore(p,terms,()=>relativeText(p,withKin)));
 }
 function relativeMember(id,detail,withYears=true){
  const p=relatives[id],t=familyTrail.get(id),anchor=P[t.anchor],b=branches[t.anchor];
@@ -1125,7 +1123,7 @@ function relativePage(id){
  A.querySelector('[data-act="close"]').focus({preventScroll:true});
 }
 function relativeResults(query=''){
- const list=relativeMatches(fold(query.trim()).split(/\s+/),true);
+ const list=relativeMatches(termsOf(query),true);
  return `<p class="hint mt" role="status">${thousands(list.length)} ${list.length===1?'proche':'proches'}${!list.length?' · Essayez un prénom ou un nom plus court.':''}</p>
  ${longList('proches',list,([p])=>relativeMember(p.id),'class="kin-list"')}`;
 }

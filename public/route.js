@@ -49,6 +49,13 @@ function keepPlace(){
 }
 A.addEventListener('click',keepPlace,true);
 A.addEventListener('scroll',()=>{clearTimeout(keepPlace.soon);keepPlace.soon=setTimeout(keepPlace,400)},{passive:true});
+// The search keeps its words in the address when someone opens an answer: the way back leads to the list, at the same place.
+const readSearch=key=>{try{return decodeURIComponent(key.slice(9))}catch{return ''}};
+A.addEventListener('click',ev=>{
+ const row=ev.target.closest?.('#results .member'),state=history.state;
+ if(!row||!asked)return;
+ try{history.replaceState({...state,own:true,story:state?.dialog?'chercher':'',place:{top:Math.round(A.scrollTop),row:$$('#results .member').indexOf(row)}},'',urlOf('chercher='+encodeURIComponent(asked)));routed=location.href}catch{}
+},true);
 A.addEventListener('close',()=>{
  if(A.open||queued)return;
  document.title=pageTitle();
@@ -57,27 +64,32 @@ A.addEventListener('close',()=>{
  if(dialog)history.go(story?-(depth||1):-1);
  else if(wanted()!==shown){try{history.replaceState(null,'',urlOf(shown))}catch{}routed=location.href}
 });
+// A chapter stays in place while the pictures above it arrive, until the reader moves.
+function settleOn(target){
+ let moved=false;const stop=()=>moved=true,kinds=['wheel','touchmove','keydown'];
+ for(const kind of kinds)addEventListener(kind,stop,{passive:true,once:true});
+ target.tabIndex=-1;target.focus({preventScroll:true});
+ const align=()=>{if(!moved&&target.isConnected)target.scrollIntoView({block:'start'})};
+ align();
+ Promise.all([document.fonts.ready,...Array.from(document.querySelectorAll('#page img'),image=>{
+  if(!(image.compareDocumentPosition(target)&Node.DOCUMENT_POSITION_FOLLOWING))return;
+  image.loading='eager';
+  return image.decode().catch(()=>{});
+ })]).then(()=>{align();for(const kind of kinds)removeEventListener(kind,stop)});
+}
 // Direct links open the right page, offline too. Some words are typed by hand.
 const byHand={arbre:'',accueil:'',carte:'atlas',chronologie:'chrono',archives:'demarches',histoires:'album',recits:'dossiers',willy:'heritage'};
 function openReference(){
  const typed=wanted(),key=byHand[typed]??typed;
  if(!key){activeSosa=root=selected=1;mode=0;return go(0)}
+ if(key.startsWith('chercher='))return search(readSearch(key));
  if(key==='heritage')return go(6);
  if(key==='lucien')return go(7);
  if(['heritage-valentin','heritage-rosa','heritage-soeurs','heritage-lea','heritage-lucien','heritage-trevisse'].includes(key)){
    if(tab!==6)go(6);
    A.close();
    address(key);
-   const target=document.getElementById(key);
-   target.focus({preventScroll:true});
-   const align=()=>{if(wanted()===key&&target.isConnected)target.scrollIntoView({block:'start'})};
-   align();
-   Promise.all([document.fonts.ready,...Array.from(document.querySelectorAll('.heritage img'),image=>{
-     if(!(image.compareDocumentPosition(target)&Node.DOCUMENT_POSITION_FOLLOWING))return;
-     image.loading='eager';
-     return image.decode().catch(()=>{});
-   })]).then(align);
-   return;
+   return settleOn(document.getElementById(key));
  }
  if(key==='atlas')return go(2);
  if(key==='film'){go(0);return film()}
@@ -139,6 +151,7 @@ function followLink(){
  routing=true;try{openReference()}finally{routing=false}
  const place=history.state?.place;
  if(place&&A.dataset.dossier===storyOf(key))resumeReading(place);
+ if(place&&key.startsWith('chercher=')){A.scrollTop=place.top;$$('#results .member')[place.row]?.focus({preventScroll:true})}
 }
 window.addEventListener('popstate',followLink);
 // Links inside the page: some browsers only announce the new hash.
@@ -157,7 +170,7 @@ const first=wanted();
 // The publication wrote the text of this story in the page. Its links and records arrive without moving the reader:
 // back to the kept place after a reload, unless the page has been scrolled meanwhile.
 const reading=A.open&&(!window.moved&&history.state?.place||A.scrollTop>0&&readingPlace());
-if(!first||/^(personne-|arbre|film$)/.test(first)){routing=true;go(0);routing=false}
+if(!first||/^(personne-|arbre|film$|chercher=)/.test(first)){routing=true;go(0);routing=false}
 if(first)followLink();
 if(!$('#nav .active')){routing=true;go(0);routing=false}
 if(reading&&A.dataset.dossier){

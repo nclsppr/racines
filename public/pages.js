@@ -203,10 +203,10 @@ const news=[
  ['30 décembre 2026','Le sauvetage de Lucien, à\u00a0écouter','Une voix raconte les vingt-six heures sous terre. La lampe descend avec elle et les coups résonnent dans le tuyau.','lucien'],
  ['30 décembre 2026','Le 183 dans une cité de 24 logements','À la naissance de la petite sœur de Guillaume Breyer, le numéro de la maison intrigue. Deux bébés nés le même jour à Morgenster donnent un indice.','morgenster'],
  ['30 décembre 2026','La petite étoile devant Franz Pieper','À Dillingen, un marchand de linge et un négociant en bétail ont la même adresse. Un bail de 1925 cite la maison Ludwig Pieper. Le lien avec Willy reste ouvert.','pieperdillingen'],
- ['30 décembre 2026','Une page pour chaque récit','Envoyez une histoire à quelqu’un. Son titre et son image apparaissent dans le message.','dossiers'],
+ ['30 décembre 2026','Cherchez un mot dans tous les récits','Un nom, un village, un métier. La recherche montre la phrase où il apparaît.','search'],
  ['30 décembre 2026','Léa et sa nièce, 193 jours d’écart','Deux vendeuses du même âge ou presque, à la même adresse à Paris. Trois mariages racontent leur parenté.','leacourteau'],
  ['30 décembre 2026','Joseph, le 45ᵉ ou le 425ᵉ ?','Un mot en tête de la liste des prisonniers de 1918 aide à départager les deux régiments.','flandre1918']];
-const newsPages={questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
+const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);
 const newsBlock=()=>`<section><h2 class="coming">Du nouveau</h2><div class="timeline soon">${news.map(([day,title,line,to])=>`<button ${newsAction(to)} style="--tone:var(--accent)"><span class="when">${day}</span><span><b>${glue(title)}</b><small>${glue(line)}</small></span>${ic('next')}</button>`).join('')}</div></section>`;
 // What happened around the family: a date, a sentence, the page that says so.

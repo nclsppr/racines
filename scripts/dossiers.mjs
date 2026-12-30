@@ -7,7 +7,7 @@ const base = new URL('../public/', import.meta.url);
 const read = file => readFileSync(new URL(file,base),'utf8');
 const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf} = runInNewContext([
   read('data.js'),read('images.js'),read('icons.js'),read('main.js'),
-  read('pages.js'), read('branches.js'), read('archive.js'), read('questions.js'), read('proches.js'), read('familles.js'), read('heritage.js'), read('rescue.js'), read('listen.js'),
+  read('pages.js'), read('branches.js'), read('archive.js'), read('questions.js'), read('proches.js'), read('familles.js'), read('heritage.js'), read('rescue.js'), read('listen.js'), read('search.js'),
   `{
     const records={
       1:{father:8,mother:9,wedding:'1er janvier 1900 à Merlebach'},
@@ -183,8 +183,25 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       assert(dossiers[book].sections[i],book+' · '+i);
     assert.match(dossiers.liliane.sections[passagesDirects.convoi[1]][0],/train n° 55/);
   }`,
+  // La recherche : chaque page citée a son image et un bouton qui l’ouvre, et les réponses attendues arrivent en tête.
+  `{
+    const actions=${JSON.stringify(read('events.js'))},first=q=>thingsWith(termsOf(q))[0]?.[1]();
+    for(const [pic,title,,,go] of doors()){
+      assert(lite[pic]||images[pic]||glyphs[pic]||strokes[pic],'Recherche : image inconnue pour '+title);
+      const act=/^data-act="([a-z-]+)"$/.exec(go);
+      assert(act?actions.includes("case '"+act[1]+"':"):/^(href="http|data-(nav|album|archive)="[0-9]"$)/.test(go),'Recherche : bouton sans effet pour '+title);
+    }
+    assert(first('film').includes('data-act="film"')&&first('affiche').includes('data-act="poster"')&&first('sauvetage').includes('data-nav="7"'));
+    assert(first('Merlebach').includes('data-place="Merlebach"'),'Recherche : Merlebach ne mène plus à la carte');
+    const sisters=passagesWith(termsOf('sœurs'));
+    assert(sisters.length>100&&sisters.length===passagesWith(termsOf('soeur')).length,'Recherche : « soeur » et « sœur » doivent donner les mêmes passages');
+    assert(sisters.every(([,row])=>!/undefined|NaN/.test(row())));
+    assert(chapters().filter(c=>c.page===6).length>6&&chapters().every(c=>c.name&&c.text&&!/[<>]|undefined/.test(c.name+c.text)),'Recherche : relire les chapitres des deux pages de récit');
+    assert.match(passagesWith(termsOf('sœur Rosa'))[0][1](),/data-tale="6"/);
+    assert.match(quote('Il part. Le moulin tourne encore.',['moulin']),/^<span class="cite">Le <mark>moulin<.mark> tourne encore[.]<.span>$/);
+  }`,
   '({data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf})'
-].join('\n'),{assert,innerWidth:1000,document:{querySelector:()=>({}),querySelectorAll:()=>[]}});
+].join('\n'),{assert,innerWidth:1000,siteUrl:'https://racines.pieper.fr/',document:{querySelector:()=>({}),querySelectorAll:()=>[]}});
 const {people,sources,letters}=data;
 // Distinguish the record, a later identification and the repository guide.
 for(const [alias,keys] of Object.entries({

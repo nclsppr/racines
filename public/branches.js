@@ -2615,14 +2615,6 @@ function dossierLinks(id) {
   }).join('')}</div>` : '';
 }
 
-function dossierResults(terms) {
-  return Object.entries(dossiers).flatMap(([key,d])=>{
-    const matches=text=>terms.every(t=>fold(text).includes(t));
-    if(matches(d.title+' '+d.subtitle))return [dossierLink(key)];
-    return d.sections.flatMap(([label,body],i)=>matches(label+' '+body)?[dossierLink(key,label,i)]:[]);
-  });
-}
-
 let familySide='all';
 const covers={verriers:'metier-17',sarrelouis:'sarrelouis-1767',journaux:'W07-01',peintre:'saint-valentin',livret:'gravure-faubourg',pfeiffer:'metier-14',riedseltz:'gravure-vigne',beauraing:'gravure-ardennes',moyeuvre:'metier-3',sarre:'metier-13',siersthal:'metier-5',parentsrose:'gravure-faubourg',yvette:'W03-01',breyer:'metier-13',chantal:'reumaux',walter:'mine',liliane:'metier-14',juvelize:'metier-15',crouvoisier:'metier-8',hubsch:'metier-6',altenstadt:'metier-7',
  pieper:'W07-05',atelier:'W07-01',muller:'metier-3',famille:'W01-01',memoire:'W04-01',originesbreyer:'metier-5',originesleydinger:'metier-4',bonhomme:'metier-17',fratries:'metier-12',civray:'lorraine'};

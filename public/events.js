@@ -168,6 +168,11 @@ document.addEventListener('click',ev=>{
    return;
  }
  if(d.rest)return growList(b,!ev.detail);
+ if('only' in d){only=d.only;results();A.scrollTop=0;return $('#results [data-only="'+only+'"]')?.focus({preventScroll:true})}
+ if(d.try){$('#q').value=d.try;results();if(!ev.detail)$('#q').focus();return}
+ if(d.place){town=d.place;tx=ty=0;mapScale=1;return go(2)}
+ if(d.tale){go(+d.tale);if(+d.part)settleOn($$('#page :is(h2,h3)')[d.part-1]);return}
+ if('sources' in d){archive=1;go(5);$('#filter').value=asked;return $('#filter').dispatchEvent(new Event('input',{bubbles:true}))}
  if(d.seek)return film(+d.seek);
  if(b.closest('.film figcaption'))$('.film video')?.pause();
  if(d.dossier)return dossier(d.dossier,d.section);
@@ -217,7 +222,7 @@ document.addEventListener('click',ev=>{
    });
    break;
  }
- case 'dossiers':familySide='all';familyTab=1;go(1);break;case 'story':go(7);break;case 'film':film();break;case 'tree':toTree();break;case 'descend':sky3?sky3.dive(1986):toTree();break;case 'surface':scrollTo({top:0,behavior:'smooth'});break;
+ case 'dossiers':familySide='all';familyTab=1;go(1);break;case 'story':go(7);break;case 'film':if(A.open)go(0);film();break;case 'poster':go(0);settleOn($('.poster'));break;case 'tree':toTree();break;case 'descend':sky3?sky3.dive(1986):toTree();break;case 'surface':scrollTo({top:0,behavior:'smooth'});break;
  case 'motion':{const off=!sky3.paused;sky3.pause(off);b.innerHTML=ic(off?'play':'pause');b.setAttribute('aria-pressed',off);b.ariaLabel=b.title=off?'Relancer l’animation':'Arrêter l’animation';break}
  case 'skip':{const goal=$(tab?'#page':'#workspace');goal.tabIndex=-1;goal.focus({preventScroll:true});goal.scrollIntoView({block:'start'});break}
  case 'print':window.print();break;
@@ -289,7 +294,13 @@ document.addEventListener('change',ev=>{
 });
 document.addEventListener('input',ev=>{if(ev.target.id==='evac-query')$('#evac-results').innerHTML=evacResults(ev.target.value);if(ev.target.id==='kin-query'){$('#kin-results').innerHTML=relativeResults(ev.target.value);watchLists()}if(ev.target.id==='filter'){$('#source-results').innerHTML=sourceResults(ev.target.value);watchLists()}});
 document.addEventListener('keydown',ev=>{
- if(ev.target.id==='q'&&ev.key==='Enter'){ev.preventDefault();return $('#results button')?.click()}
+ if(ev.target.id==='q'&&ev.key==='Enter'){ev.preventDefault();if(matchMedia('(pointer:coarse)').matches)return ev.target.blur();return $('#results .member')?.click()}
+ // The arrows go down the list of answers, and back up to the field.
+ if(['ArrowDown','ArrowUp'].includes(ev.key)&&A.open&&$('#q')){
+  const stops=[$('#q'),...$$('#results .member')],at=stops.indexOf(document.activeElement);
+  if(at>=0){ev.preventDefault();stops[Math.min(stops.length-1,Math.max(0,at+(ev.key==='ArrowDown'?1:-1)))].focus()}
+  return;
+ }
  if(ev.target.matches('input,textarea,select'))return;
  if(A.open){if(A.classList.contains('photo')&&['ArrowRight','ArrowLeft'].includes(ev.key))light(photoIndex(+A.dataset.photo+(ev.key==='ArrowRight'?1:-1)));return}
  if(ev.key==='/'){ev.preventDefault();search()}

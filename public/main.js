@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll
 // French spacing: a line never starts with « ? » and never cuts a number, « n° 5 » or « 5 mars ».
 const glue=s=>s.replace(/ (?=[»?!:;])/g,'\u00a0').replace(/« /g,'«\u00a0').replace(/(\d) (?=\d{3}(?!\d))/g,'$1\u00a0').replace(/(n°|nos|p\.) (?=\d)/g,'$1\u00a0').replace(/(\d|er|ᵉʳ) (?=(?:janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)(?!\p{L}))/gu,'$1\u00a0');
 const thousands=n=>String(n).replace(/(\d)(?=(\d{3})+$)/g,'$1\u00a0');
-const e=s=>glue(String(s??'')).replace(/[<>&"']/g,x=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[x])),fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[-.’']/g,' '),caps=s=>s.toLowerCase().replace(/(^|[- '])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase()).replace(/^Von /,'von '),nameOf=p=>[p.given,caps(p.marriedName?.includes('-')?p.marriedName:p.surname)].filter(Boolean).join(' '),short=p=>[{4:'Willy',5:'Yvette'}[p.id]||p.given.split(' ')[0],caps(p.surname)].filter(Boolean).join(' '), yr=s=>(s||'').match(/\d{4}/)?.[0]||'', fmt=s=>s?(/^(avant|vers|après|entre)/.test(s)?s:yr(s)):'',dates=p=>p.born&&p.died?[fmt(p.born)+' - '+fmt(p.died),ageAtDeath(p)].filter(Boolean).join(' · '):p.born?fmt(p.born):p.died?'† '+fmt(p.died):'', uncertain=p=>!!(p.leydinger||p.walter||p.hyp||p.fragile);
+const e=s=>glue(String(s??'')).replace(/[<>&"']/g,x=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[x])),fold=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/ł/g,'l').replace(/[-.’']/g,' '),caps=s=>s.toLowerCase().replace(/(^|[- '])(\p{L})/gu,(_,a,b)=>a+b.toUpperCase()).replace(/^Von /,'von '),nameOf=p=>[p.given,caps(p.marriedName?.includes('-')?p.marriedName:p.surname)].filter(Boolean).join(' '),short=p=>[{4:'Willy',5:'Yvette'}[p.id]||p.given.split(' ')[0],caps(p.surname)].filter(Boolean).join(' '), yr=s=>(s||'').match(/\d{4}/)?.[0]||'', fmt=s=>s?(/^(avant|vers|après|entre)/.test(s)?s:yr(s)):'',dates=p=>p.born&&p.died?[fmt(p.born)+' - '+fmt(p.died),ageAtDeath(p)].filter(Boolean).join(' · '):p.born?fmt(p.born):p.died?'† '+fmt(p.died):'', uncertain=p=>!!(p.leydinger||p.walter||p.hyp||p.fragile);
 // Age at death, exact when both days are known and rounded otherwise. The baptism stands in for a missing birth.
 function ageAtDeath(p){
  const read=s=>!yr(s)||/^(avant|après|entre)/.test(s)?null:{y:+yr(s),m:months.findIndex(t=>s.includes(t)),d:+(s.match(/(\d{1,2})(?:er)? \p{L}/u)?.[1]||0),near:s.startsWith('vers')};
@@ -83,9 +83,11 @@ function watchLists(){
  nearEnd??=new IntersectionObserver(all=>all.forEach(x=>x.isIntersecting&&x.target.isConnected&&growList(x.target)),{rootMargin:'1500px'});
  nearEnd.disconnect();$$('[data-rest]').forEach(b=>nearEnd.observe(b));
 }
-const ref=k=>{let s=S[k];return `<div class="ref"><b>${k}</b><div>${s.url?`<a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)} ${ic('external')}</a>`:e(s.title)}${s.url.includes('mail.google')?'<small>Gmail privé · compte du destinataire requis</small>':''}</div></div>`};
+// An icon that never falls alone on the next line.
+const tied=(text,icon)=>{const i=text.lastIndexOf(' ')+1;return text.slice(0,i)+`<span class="nb">${text.slice(i)} ${icon}</span>`};
+const ref=k=>{let s=S[k];return `<div class="ref"><b>${k}</b><div>${s.url?`<a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${tied(e(s.title),ic('external'))}</a>`:e(s.title)}${s.url.includes('mail.google')?'<small>Gmail privé · compte du destinataire requis</small>':''}</div></div>`};
 // A passage can cite thirty records, and a story four hundred passages: each list is written when someone opens it.
-const sourceList=refs=>`<details data-refs="${refs.join(' ')}"><summary>Sources · ${refs.join(' · ')}</summary></details>`;
+const sourceList=refs=>`<details class="refs" data-refs="${refs.join(' ')}"><summary>Sources · ${refs.join(' · ')}</summary></details>`;
 function openSources(list){
  const refs=list?.dataset.refs;if(!refs)return;
  delete list.dataset.refs;list.insertAdjacentHTML('beforeend',refs.split(' ').map(ref).join(''));
@@ -189,31 +191,29 @@ const twins=new Map('jean johann johannes joannes joes hans|pierre peter petrus|
 const byEar=s=>[[/sch/g,'s'],[/ch/g,'x'],[/ck|q|c(?![eiy])/g,'k'],[/c/g,'s'],[/ph/g,'f'],[/t?h(?![aeiouy])/g,m=>m[0]==='t'?'t':''],[/th/g,'t'],[/dt|d$/g,'t'],[/tz|ts|z/g,'s'],[/w/g,'v'],[/y/g,'i'],[/ou/g,'u'],[/(.)\1+/g,'$1'],[/([ao])[eu]/g,'$1'],[/[ae]i/g,'e'],[/ie/g,'i'],[/ue/g,'u']].reduce((r,[a,b])=>r.replace(a,b),s);
 const heard=new WeakMap();
 function nameWords(p){
- if(!heard.has(p)){const name=fold([p.given,p.surname,p.marriedName,p.birthName].filter(Boolean).join(' '));heard.set(p,{name,words:name.split(/\s+/).map(w=>[w,byEar(w)])})}
+ if(!heard.has(p)){const name=fold([p.given,p.surname,p.marriedName,p.birthName,p.id===4&&'Willy'].filter(Boolean).join(' '));heard.set(p,{name,words:name.split(/\s+/).map(w=>[w,byEar(w)])})}
  return heard.get(p);
 }
-// Three points for the name as typed, two for a close spelling, one for any other mention. No points, no result.
+// What is searched is flattened once: lower case, no accents, no punctuation, a space before every word.
+const flat=s=>' '+fold(s).replace(/[^\p{L}\p{N}]+/gu,' ').trim(),flats=new Map();
+const flatOnce=(key,text)=>{let t=flats.get(key);if(t===undefined)flats.set(key,t=flat(text()));return t};
+const termsOf=q=>{const words=flat(q).slice(1).split(' ');return words};
+// A word is found by its first letters, and « mineurs » also finds « mineur ».
+const stem=t=>t.length>4?t.replace(/[sx]$/,''):t,has=(text,t)=>text.includes(' '+stem(t));
+const sounds=new Map(),sound=t=>{if(!sounds.has(t))sounds.set(t,t.length>3&&/^[a-z]+$/.test(t)?byEar(t):'');return sounds.get(t)};
+// Three points for the name as typed, two for a close spelling or its French or German twin.
+function named(p,t){
+ const {name,words}=nameWords(p),ear=sound(t),twin=twins.get(t);
+ return (' '+name).includes(' '+t)?3:ear.length>2&&words.some(([,k])=>k.startsWith(ear))||twin!==undefined&&words.some(([w])=>twins.get(w)===twin)?2:0;
+}
+// One point for any other mention. No points, no result.
 function matchScore(p,terms,text){
- const {name,words}=nameWords(p);let sum=0;
+ let sum=0;
  for(const t of terms){
-  const ear=t.length>3&&/^[a-z]+$/.test(t)&&byEar(t),twin=twins.get(t);
-  const s=name.includes(t)?3:ear&&ear.length>2&&words.some(([w,k])=>k.startsWith(ear))||twin!==undefined&&words.some(([w])=>twins.get(w)===twin)?2:text.includes(t)?1:0;
+  const s=named(p,t)||(t.length>2&&nameWords(p).name.includes(t)||has(text(),t)?1:0);
   if(!s)return 0;
   sum+=s;
  }
  return sum;
 }
 const byScore=(list,score)=>list.map(p=>[p,score(p)]).filter(([,s])=>s).sort((a,b)=>b[1]-a[1]);
-function search(){modal('Rechercher',`<label class="find">${ic('search')}<input type="search" id="q" autocomplete="off" placeholder="Nom, lieu, métier, année ou n° Sosa"></label><div id="results"></div>`);$('#q').focus();$('#q').oninput=results;results()}
-function results(){
- const q=fold($('#q').value.trim()),a=q.split(/\s+/),byNumber=personBySosa.get(q);
- const all=q?byScore(people,p=>p.id===byNumber?99:matchScore(p,a,fold([nameOf(p),short(p),p.bp,p.dp,p.born,p.died,p.baptism,p.baptismPlace,p.burial,p.burialPlace,p.occupation,p.note,p.id===1?FOUR+' ingénieur informatique manager':''].join(' '))))
-  .sort(([x,s],[y,t])=>t-s||Number(fold(short(y))===q)-Number(fold(short(x))===q)||Number(fold(nameOf(y)).includes(q))-Number(fold(nameOf(x)).includes(q))):[1,2,3,4,5,6,7].map(i=>[P[i],0]);
- const persons=q?relativeMatches(a):[];
- const passages=q?dossierResults(a):[];
- const proches=family.map((f,i)=>[f,i]).filter(([f])=>q&&a.every(t=>fold(f.flat(Infinity).join(' ')).includes(t)));
- // Whoever bears the name comes before those whose notes mention it, ancestors first when it is a tie.
- const rows=[...all.map(([p,s])=>[s,()=>member(p,'Sosa '+sosaNumbers(p.id),p.id===byNumber?+q:undefined)]),...persons.map(([p,s])=>[s,()=>relativeMember(p.id)])].sort((x,y)=>y[0]-x[0]);
- $('#results').innerHTML=`<div class="hint mt">${q?[[all,'fiche'],[persons,'proche'],[proches,'foyer'],[passages,'passage']].map(([l,w])=>l.length+' '+w+(l.length>1?'s':'')).join(' · '):'La fratrie, les parents et les grands-parents'}</div>${proches.map(([f,i])=>`<button class="member" data-family="${i}">${ic('people')}${[f[0]+(f[1]?' et '+f[1]:''),f[3].map(x=>x[0]).join(', ')].filter(Boolean).join(' · ')}</button>`).join('')}${rows.map(([,row])=>row()).join('')}${passages.join('')}${q&&!persons.length&&!all.length&&!proches.length&&!passages.length?'<p class="mt">Essayez un nom plus court ou une autre orthographe.</p>':''}`;
-}
-

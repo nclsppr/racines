@@ -194,6 +194,8 @@ Le dossier `public` contient tout le site. Aucun service applicatif, outil de co
 
 Chaque récit a sa page, comme [racines.pieper.fr/recits/lucien](https://racines.pieper.fr/recits/lucien). Un lien envoyé à quelqu’un montre ainsi le titre et l’image de ce récit, et le texte se lit avant l’arrivée des scripts. La publication écrit ces pages avec `node scripts/recits.mjs public`, dans sa propre copie. Dans le dépôt et hors ligne, le site garde ses adresses derrière le `#`. Elles restent valables partout. Les récits qui nomment des proches en vie se partagent sans être proposés aux moteurs de recherche. `node scripts/recits.mjs --liste` montre lesquels.
 
+La recherche se trouve dans `public/search.js`. Elle répond par les personnes, par ce qu’il y a à voir (pages, lieux, métiers, photographies) et par les passages des récits, avec la phrase où se trouve le mot. Pour qu’une nouvelle page du site s’y trouve, ajouter sa ligne à la liste `doors`.
+
 L’image de partage d’un récit réunit son titre et sa couverture. Quand l’un des deux change, lancer `node scripts/cartes.mjs` et enregistrer la nouvelle image. Il faut Google Chrome. En attendant, le lien montre l’illustration de la famille.
 
 Le sauvetage de Lucien s’écoute. Le son est dans `public/assets/voix/lucien.m4a`, et `public/listen.js` indique à quelle seconde commence chaque phrase. Les bruits de la mine sont reconstitués. Quand une phrase de la page change, la voix ne raconte plus la même chose. `node scripts/dossiers.mjs --check` s’arrête alors et le dit. Il compare la page à `scripts/lucien-lu.txt`, le texte du jour de l’enregistrement. Rétablir la phrase, ou refaire la voix, ses temps et ce fichier.
