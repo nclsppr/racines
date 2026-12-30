@@ -45,11 +45,21 @@ Un [arbre Geneanet](https://gw.geneanet.org/genede?lang=en&n=mang&p=philipp) pro
 * [Vue 238, à gauche](https://matriken.tirol.gv.at/view/700374). « 5. decẽb. et 2. filiæ Phillippi mang », puis le 8 décembre. Retenir une mention collective de deux filles anonymes au **5 décembre 1635**. Ni prénom ni mère ne sont donnés. Le relevé ne justifie ni le rattachement à Apolonia (965843) ou Barbara (965846), ni le dédoublement de cette mention en deux décès datés à un an d’intervalle comme le suggèrent les fiches [Apollonia](https://gw.geneanet.org/genede?lang=en&n=mang&p=apollonia) et [Katharina](https://gw.geneanet.org/genede?lang=en&n=mang&oc=1&p=katharina). Aucun second décès du 5 décembre 1636 n’a été lu dans cette série.
 * Pour [Peter](https://gw.geneanet.org/genede?lang=en&n=mang&oc=2&p=peter), un porteur du nom apparaît dans les témoins de 1631. La filiation reste à établir.
 
-**Portée.** Ces actes éclairent le foyer d’Umhausen et ses proches. Ils ne démontrent pas le passage de Marcus (2704) à Schaffhausen en Sarre ni l’identité du mari de Maria Löw en 1668. Une recherche de bourgeoisie, de contrat de mariage ou d’attestation d’origine le concernant serait décisive.
+**Portée.** Ces actes éclairent le foyer d’Umhausen et ses proches. Un second registre, en Sarre, donne maintenant un point de comparaison pour Marcus.
 
 ## 4. Repère précis pour Marcus (2704)
 
 [Vue 68, en haut à droite](https://matriken.tirol.gv.at/view/699369). Le baptême de Marcus est la **cinquième entrée de la page, troisième entrée d’avril**, après les deux entrées de mars puis les baptêmes du 5 et du 7 avril et avant celui du 12 avril 1640. Ce repère figure dans « Le baptême de Marcus dans le Tyrol ». Au-dessus du chiffre noirci apparaissent deux points, compatibles avec un 11 dans la graphie du registre. Garder **avril 1640** dans la date structurée. Le rapprochement avec les Jacob de [1635](https://matriken.tirol.gv.at/view/699346) et [1637](https://matriken.tirol.gv.at/view/699358) repose sur les deux parents et le nom du parrain, de lecture probable Joan. Finkh, équivalent de Hans Finkh.
+
+### Le mariage en Sarre
+
+**Wadgassen, registre paroissial des mariages, première inscription de 1668 sous le titre, février, référence MNG68.** Lecture sur copie photographique. Le nom du marié est souligné. La graphie de l’origine se lit vraisemblablement « von Umbhaußen ». La ligne suivante donne « Philippi Mang et Elisabethæ filius ». Le nom de naissance de la mère ne se lit pas ici. Il vient du [baptême tyrolien](https://matriken.tirol.gv.at/view/699369). Le prénom, le nom, l’origine et les deux parents rendent **très probable** l’identité de l’enfant baptisé en avril 1640 et de l’époux de Maria Löw. On ne peut exclure un homonyme de même filiation sur cette seule comparaison.
+
+La mention de janvier est liée aux fiançailles, *sponsalibus*. La fin de l’inscription porte le mois de février. Le 12 proposé par [Grathwohl](https://gw.geneanet.org/kurtgrathwohl?lang=en&n=mang&p=markus) et [WikiTree](https://www.wikitree.com/wiki/Mang-235) est compatible avec la copie, mais le jour est pâle. L’index de Bous associe [Marcus à Umhausen en 1640](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283) et [Maria à ses deux époux](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=260). Ce sont deux entrées du même ouvrage.
+
+Le [diocèse de Trèves](https://www.bistum-trier.de/news/aktuell/news/artikel/Als-Wadgassen-noch-kein-Ort-war-00001/) indique l’ancien nom de la paroisse, Oberkirch zu Wadgassen. Le [musée local](https://museum.academia-wadegotia.de/index.php?id=art-Mariae_Heimsuchung_die_Pfarrkirche_von_Wadgassen_in_alter_Tradition) distingue l’ancienne église Saint-Nicolas de l’abbatiale. Le lieu exact de la cérémonie reste à établir.
+
+**À contrôler.** Cote, folio et lecture du jour sur le registre original. Le numéro 2441 renvoie à la famille dans le livre de Burg et Treinen. Le [Kb 1 de Wadgassen à Trèves](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=437) commence en 1803. La date de départ de 1664 reste celle de l’histoire locale. Ce rapprochement ne suffit pas à valider toutes les générations qui séparent Marcus d’Yvette.
 
 ## 5. Les deux Jacob et les témoins de 1662
 

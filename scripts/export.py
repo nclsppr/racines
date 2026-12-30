@@ -85,7 +85,7 @@ marriage_refs.update({10:['KG7','KG8','LB1'],21:['KG9','KG10','SF1'],43:['SF2','
  344:['SF7'],345:['SF9'],346:['SF12','SF13'],347:['KG28','KG29'],348:['HZ348','HZ696'],677:['TJ1354','TJ1355'],
  690:['SF10'],692:['SF15','SF16','KG26','KG27'],693:['SF20','SF14'],695:['KG27','KG28'],1382:['SF17','SF18'],1383:['SF28','SF19'],708:['VH10'],709:['VH12','VH13'],710:['VH11','BK1'],1355:['TJ1355','TJ2710'],
  2766:['SF28','SF32','SF37'],2689:['TJ5378','TJ5379'],5532:['SF29','SF33'],11065:['SF29','SF30'],22128:['SF29']})
-marriage_refs.update({1352:['SF3823','SF3824','SFB283'],2704:['SFT205','SF3855','SF3856'],2705:['SFB257','SFB202'],43290:['SFR1','SFB363','SFR7']})
+marriage_refs.update({1352:['MNG68','SFB283','SFB260','SF3823','SF3824','SFW4'],2704:['SFT205','SF3855','SF3856'],2705:['SFB257','SFB202'],43290:['SFR1','SFB363','SFR7']})
 marriage_refs.update({337:['KG31','KG32','SFB193','SFK158','SFP60'],693:['SFL16','SFK155','SF20','SF14'],674:['SFB86','SF3600','SF3601'],675:['SFB194','SF3617','SFP62'],1382:['SF17','SFP79','SFL15'],2764:['SFB235','SFL24'],2765:['SFP79'],5530:['SFL32','SFP79','SFP122'],5548:['SFP79','SFP124','SF3620'],11057:['SFL39'],11061:['SFL39','SFSCH9'],22192:['SFL42','SFP80','SF3628'],44385:['SFL47','SFP126']})
 # Les dates des généalogies sarroises restent à vérifier dans les registres.
 for n,p in ppl.items():
@@ -2287,6 +2287,8 @@ for f,year in [(969307,1795),(969308,1805),(969341,1760),(969342,1759),(969344,1
     assert f'2 DATE {year}' in records[f'@F{f}@']
     assert any(line.startswith('2 NOTE Mariage à confirmer') for line in records[f'@F{f}@'])
 assert {'1 HUSB @I5408@','1 WIFE @I965841@','1 CHIL @I965842@'} <= set(records['@F964278@'])
+assert {'2 DATE 12 FEB 1668','2 SOUR @SMNG68@','2 SOUR @SSFB283@'} <= set(records['@F1352@'])
+assert '2 STAT challenged' in records['@I2704@']
 assert '1 CHIL @I965842@' not in records['@F2704@']
 assert '2 STAT challenged' in records['@I965842@']
 assert {'1 CHIL @I965846@','1 CHIL @I965847@','1 CHIL @I965848@','1 CHIL @I2704@','1 CHIL @I965849@'} <= set(records['@F2704@'])

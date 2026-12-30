@@ -2941,7 +2941,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SFK161 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 161, nos 1302 à 1304, foyers Sonnhalter, Hubig et mariage de Varsberg](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=161) | 0 |
 | SFK162 | [Rudolf Klein • Nachkommen von Franz Karrenbauer, p. 162, nos 1310 et 1311, Johann Georg et ses deux épouses](https://ahnen-im-saarland.de/Familienbuecher/FB%20Karrenbauer%201630-1675.pdf#page=162) | 0 |
 | SFDECK | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 76, Margaretha Catharina Decker et Johann Peter Karrenbauer](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=76) | 0 |
-| SFB283 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 283, les familles Mang de Hostenbach et de Schaffhausen](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283) | 6 |
+| SFB283 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 283, les familles Mang de Hostenbach et de Schaffhausen](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=283) | 7 |
 | SFP21 | [Josef Hubertus et Inge Riedel • Die Einwohner von Püttlingen vor 1720, tome 38, index p. 21, Johannes Bruchhelker](https://www.vfh-saarlouis.de/nl-puettlingen.pdf#page=21) | 0 |
 | SFB26 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 26, le remariage de Maria Loew avec Joes Baur](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=26) | 1 |
 | SFB135 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 135, Gerstlis à Ensdorf](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=135) | 1 |
@@ -2951,7 +2951,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SFB206 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 206, Agnes Klein et Michael Mang](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=206) | 2 |
 | SFB211 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 211, Wendel Klein et Anna Heymes](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=211) | 3 |
 | SFB257 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 257, Joes Georg Loew et Susanne Kiefer](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=257) | 3 |
-| SFB260 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 260, les deux mariages de Maria Loew](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=260) | 1 |
+| SFB260 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 260, les deux mariages de Maria Loew](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=260) | 2 |
 | SFB262 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 262, Peter Loew à Hostenbach](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=262) | 2 |
 | SFB363 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 363, Rupert von Ensdorf et Katharina](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=363) | 2 |
 | SFB379 | [Verein für Heimatkunde im Landkreis Saarlouis • Index de Bous, p. 379, Elisabeth Santer et Philipp Mang à Umhausen](https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/nl-bous.pdf#page=379) | 1 |
@@ -7252,6 +7252,9 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | RUGM2 | [Meyers Orts- und Verkehrs-Lexikon • Schaffhausen, cercle de Sarrelouis, tome II p. 692, état civil à Differten](https://www.meyersgaz.org/place/20692172) | 1 |
 | RUGD9 | [Archion • Diocèse de Trèves, Differten, Saint-Gangolf, registre Kb 9, sépultures 1850–1914, notice](https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/differten-st-gangolf/392662) | 0 |
 | RUGD13 | [Bistumsarchiv Trier • Répertoire de mars 2026, Wadgassen, Maria Heimsuchung, décès Kb 13, 1863–1909, p. 436](https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=438) | 0 |
+| MNG68 | Wadgassen • Registre paroissial des mariages, première inscription de 1668 sous le titre, Marcus Mang et Maria Löw, février, copie photographique de la page, cote et folio à retrouver | 5 |
+| MNG69 | [Diocèse de Trèves • Als Wadgassen noch kein Ort war, la paroisse d’Oberkirch zu Wadgassen avant la Révolution](https://www.bistum-trier.de/news/aktuell/news/artikel/Als-Wadgassen-noch-kein-Ort-war-00001/) | 0 |
+| MNG70 | [Musée de Wadgassen • Mariae Heimsuchung, die Pfarrkirche von Wadgassen in alter Tradition, l’ancienne église Saint-Nicolas au-dessus de l’abbaye](https://museum.academia-wadegotia.de/index.php?id=art-Mariae_Heimsuchung_die_Pfarrkirche_von_Wadgassen_in_alter_Tradition) | 0 |
 
 ## Pistes annexes
 

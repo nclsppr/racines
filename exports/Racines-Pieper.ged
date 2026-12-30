@@ -16530,8 +16530,8 @@
 2 SOUR @SSF3823@
 2 SOUR @SSF3824@
 2 SOUR @SSFB283@
-2 SOUR @SSFW2@
 2 SOUR @SSFW4@
+2 SOUR @SSFW2@
 2 SOUR @SSF3806@
 2 SOUR @SSF3807@
 2 SOUR @SSF3713@
@@ -16543,8 +16543,8 @@
 2 SOUR @SSF3823@
 2 SOUR @SSF3824@
 2 SOUR @SSFB283@
-2 SOUR @SSFW2@
 2 SOUR @SSFW4@
+2 SOUR @SSFW2@
 2 SOUR @SSF3806@
 2 SOUR @SSF3807@
 2 SOUR @SSF3713@
@@ -16556,8 +16556,8 @@
 2 SOUR @SSF3823@
 2 SOUR @SSF3824@
 2 SOUR @SSFB283@
-2 SOUR @SSFW2@
 2 SOUR @SSFW4@
+2 SOUR @SSFW2@
 2 SOUR @SSF3806@
 2 SOUR @SSF3807@
 2 SOUR @SSF3713@
@@ -16570,9 +16570,10 @@
 1 NOTE Cultivateur, comme le sera son fils Johannes. La généalogie de Grathwohl relève neuf enfants entre 1693 et 1712. La date de Margarethe précède d’un an celle du mariage proposée dans les relevés.
 1 SOUR @SSF3823@
 1 SOUR @SSF3824@
+1 SOUR @SMNG68@
 1 SOUR @SSFB283@
-1 SOUR @SSFW2@
 1 SOUR @SSFW4@
+1 SOUR @SSFW2@
 1 SOUR @SSF3806@
 1 SOUR @SSF3807@
 1 SOUR @SSF3713@
@@ -21261,6 +21262,8 @@
 2 DATE ABT 1680
 2 PLAC Schaffhausen, Sarre, Allemagne
 2 SOUR @SSFT68@
+2 SOUR @SSFB283@
+2 SOUR @SSFB260@
 2 SOUR @SSFT55@
 2 SOUR @SSFT61@
 2 SOUR @SSFT64@
@@ -21270,7 +21273,6 @@
 2 SOUR @SSFW1@
 2 SOUR @SSFW2@
 2 SOUR @SSFW4@
-2 SOUR @SSFB283@
 2 SOUR @SSF3823@
 2 SOUR @SSF3855@
 2 SOUR @SSF3856@
@@ -21285,10 +21287,13 @@
 2 STAT challenged
 1 FAMS @F1352@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE En avril 1640, le prêtre d’Umhausen baptise Marcus, fils de Philipp Mang et d’Elisabeth Santer. Le baptême, entre ceux du 7 et du 12 avril, est le troisième du mois sur la page de droite. Une tache masque le jour. Le tableau de We
-2 CONC rbeln et WikiTree proposent une naissance le 1ᵉʳ avril 1639, que le registre de baptêmes ne permet pas de confirmer. L’index de Bous donne 1640. Selon Hermann Mang, Markus part pour Schaffhausen en 1664. Son identification au mar
-2 CONC i de Maria Löw en 1668 reste à vérifier dans le mariage sarrois.
+1 NOTE Au mariage de Wadgassen en février 1668, le nom de Marcus Mang est souligné. On lit une origine à Umhausen et les noms de ses parents, Philipp Mang et Elisabeth. À Umhausen, sur la page de droite, le troisième baptême d’avril 164
+2 CONC 0 donne Marcus pour fils de Philipp Mang et d’Elisabeth Santer. Cette concordance rend l’identification très probable. Le jour du baptême est taché. Le 1ᵉʳ avril 1639 de certains arbres reste sans confirmation. Le départ en 16
+2 CONC 64 est rapporté dans l’histoire de Werbeln.
 1 SOUR @SSFT68@
+1 SOUR @SMNG68@
+1 SOUR @SSFB283@
+1 SOUR @SSFB260@
 1 SOUR @SSFT55@
 1 SOUR @SSFT61@
 1 SOUR @SSFT64@
@@ -21298,7 +21303,6 @@
 1 SOUR @SSFW1@
 1 SOUR @SSFW2@
 1 SOUR @SSFW4@
-1 SOUR @SSFB283@
 1 SOUR @SSF3823@
 1 SOUR @SSF3855@
 1 SOUR @SSF3856@
@@ -21312,8 +21316,9 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1645
-2 SOUR @SSFW2@
 2 SOUR @SSFB260@
+2 SOUR @SSFB283@
+2 SOUR @SSFW2@
 2 SOUR @SSFB26@
 2 SOUR @SSF3824@
 2 SOUR @SSF3857@
@@ -21324,8 +21329,9 @@
 1 DEAT
 2 DATE 15 SEP 1729
 2 PLAC Differten, Sarre, Allemagne
-2 SOUR @SSFW2@
 2 SOUR @SSFB260@
+2 SOUR @SSFB283@
+2 SOUR @SSFW2@
 2 SOUR @SSFB26@
 2 SOUR @SSF3824@
 2 SOUR @SSF3857@
@@ -21337,9 +21343,12 @@
 2 STAT challenged
 1 FAMS @F1352@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Maria Loew dans le tableau de Werbeln. Les relevés placent sa naissance vers 1645 ou 1648. Après la mort de Markus, elle épouse Joes Baur de Differten en 1681. Le tableau familial donne la date exacte du décès.
-1 SOUR @SSFW2@
+1 NOTE Maria Loew dans le tableau de Werbeln. Les relevés placent sa naissance vers 1645 ou 1648. Après la mort de Markus, elle épouse Joes Baur de Differten en 1681. Le tableau familial donne la date exacte du décès. Son nom est soulign
+2 CONC é dans l’acte de février 1668. La fin de la copie est trop pâle pour en tirer une filiation certaine.
+1 SOUR @SMNG68@
 1 SOUR @SSFB260@
+1 SOUR @SSFB283@
+1 SOUR @SSFW2@
 1 SOUR @SSFB26@
 1 SOUR @SSF3824@
 1 SOUR @SSF3857@
@@ -25079,6 +25088,7 @@
 1 SEX M
 1 BIRT
 2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT68@
 2 SOUR @SSFT212@
 2 SOUR @SSFT215@
 2 SOUR @SSFT205@
@@ -25089,7 +25099,6 @@
 2 SOUR @SSFT55@
 2 SOUR @SSFT61@
 2 SOUR @SSFT64@
-2 SOUR @SSFT68@
 2 SOUR @SSFT71@
 2 SOUR @SSFT235@
 2 SOUR @SSFT238@
@@ -25111,7 +25120,9 @@
 1 NOTE Le registre d’Umhausen nomme Philipp Mang auprès d’Anna Frischmann de 1614 à 1627, puis d’Elisabeth Santer de 1632 à 1643. Le marié de 1631 est veuf. Le rapprochement des deux Philipp suit les généalogistes. La première épo
 2 CONC use n’est pas nommée au remariage. L’année de naissance de Philipp proposée vers 1610 ne convient pas au père de Christian. Son décès, le 5 novembre, clôt la page de 1654. Le 14 janvier suivant, le curé nomme Philipp lors d
 2 CONC u remariage de sa veuve Elisabeth Santer. En janvier 1662, le mari de Catharina Perger est dit fils de feu Philipp Mang. L’identité de ce fils reste à préciser. Le mariage de 1631 figure à Umhausen. Le registre de Längenfeld pass
-2 CONC e du 3 mars au 9 juin.
+2 CONC e du 3 mars au 9 juin. Le mariage de Marcus à Wadgassen donne Philipp Mang pour père du marié.
+1 SOUR @SSFT68@
+1 SOUR @SMNG68@
 1 SOUR @SSFT212@
 1 SOUR @SSFT215@
 1 SOUR @SSFT205@
@@ -25122,7 +25133,6 @@
 1 SOUR @SSFT55@
 1 SOUR @SSFT61@
 1 SOUR @SSFT64@
-1 SOUR @SSFT68@
 1 SOUR @SSFT71@
 1 SOUR @SSFT235@
 1 SOUR @SSFT238@
@@ -25149,14 +25159,15 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le 29 avril 1631, le prêtre d’Umhausen dit Elisabeth Santerin originaire de Längenfeld. On ignore où elle est née. Cinq baptêmes la nomment auprès de Philipp Mang, de Barbara en 1632 à Georg en 1643. Veuve de Philipp, elle épou
 2 CONC se Abraham Schöpff, lui aussi veuf, le 14 janvier 1655. Elle meurt le 1ᵉʳ février 1665, cinq jours après Abraham. En 1662, au mariage de Jacob, fils de feu Philipp Mang, un Abraham Schöpff est cité comme témoin. Il existe au moi
-2 CONC ns deux hommes de ce nom dans le registre.
+2 CONC ns deux hommes de ce nom dans le registre. Le mariage de Marcus à Wadgassen donne Elisabeth pour mère. Son nom de naissance, Santer, se lit au baptême du Tyrol.
+1 SOUR @SSFT68@
+1 SOUR @SMNG68@
 1 SOUR @SSFT212@
 1 SOUR @SSFT241@
 1 SOUR @SSFT205@
 1 SOUR @SSFT55@
 1 SOUR @SSFT61@
 1 SOUR @SSFT64@
-1 SOUR @SSFT68@
 1 SOUR @SSFT71@
 1 SOUR @SSFT246@
 1 SOUR @SSFB283@
@@ -99393,9 +99404,10 @@
 2 NOTE L’année 1694 est donnée par l’index de Bous. Selon les relevés, le lieu apparaît comme Wadgassen ou Schaffhausen.
 1 SOUR @SSF3823@
 1 SOUR @SSF3824@
+1 SOUR @SMNG68@
 1 SOUR @SSFB283@
-1 SOUR @SSFW2@
 1 SOUR @SSFW4@
+1 SOUR @SSFW2@
 1 SOUR @SSF3806@
 1 SOUR @SSF3807@
 1 SOUR @SSF3713@
@@ -100978,11 +100990,17 @@
 1 MARR
 2 DATE 12 FEB 1668
 2 PLAC Wadgassen, Sarre, Allemagne
+2 SOUR @SMNG68@
+2 SOUR @SSFB283@
+2 SOUR @SSFB260@
 2 SOUR @SSF3823@
 2 SOUR @SSF3824@
-2 SOUR @SSFB283@
-2 NOTE Les arbres concordent sur le jour. Grathwohl précise Wadgassen, WikiTree situe le mariage dans le secteur de Sarrelouis.
+2 SOUR @SSFW4@
+2 NOTE Le 12 février 1668 est la date des relevés. Sur la copie de Wadgassen, le mois se lit en bas de l’acte, le jour est pâle. La date de janvier concerne les fiançailles. Le mariage ne donne pas la filiation de Michael.
 1 SOUR @SSFT68@
+1 SOUR @SMNG68@
+1 SOUR @SSFB283@
+1 SOUR @SSFB260@
 1 SOUR @SSFT55@
 1 SOUR @SSFT61@
 1 SOUR @SSFT64@
@@ -100992,14 +101010,12 @@
 1 SOUR @SSFW1@
 1 SOUR @SSFW2@
 1 SOUR @SSFW4@
-1 SOUR @SSFB283@
 1 SOUR @SSF3823@
 1 SOUR @SSF3855@
 1 SOUR @SSF3856@
 1 SOUR @SSFTY@
 1 SOUR @SSFW6@
 1 SOUR @STJ1352@
-1 SOUR @SSFB260@
 1 SOUR @SSFB26@
 1 SOUR @SSF3824@
 1 SOUR @SSF3857@
@@ -102320,6 +102336,8 @@
 2 SOUR @SSF3855@
 2 SOUR @SSF3856@
 2 NOTE Le jour semble être le 29, sur la page de droite, à la fin de la série de 1631. Plusieurs arbres donnent le 26 avril. Cette inscription est placée après celle du mois d’août.
+1 SOUR @SSFT68@
+1 SOUR @SMNG68@
 1 SOUR @SSFT212@
 1 SOUR @SSFT215@
 1 SOUR @SSFT205@
@@ -102330,7 +102348,6 @@
 1 SOUR @SSFT55@
 1 SOUR @SSFT61@
 1 SOUR @SSFT64@
-1 SOUR @SSFT68@
 1 SOUR @SSFT71@
 1 SOUR @SSFT235@
 1 SOUR @SSFT238@
@@ -126075,4 +126092,12 @@
 0 @SRUGD13@ SOUR
 1 TITL Bistumsarchiv Trier • Répertoire de mars 2026, Wadgassen, Maria Heimsuchung, décès Kb 13, 1863–1909, p. 436
 1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=438
+0 @SMNG68@ SOUR
+1 TITL Wadgassen • Registre paroissial des mariages, première inscription de 1668 sous le titre, Marcus Mang et Maria Löw, février, copie photographique de la page, cote et folio à retrouver
+0 @SMNG69@ SOUR
+1 TITL Diocèse de Trèves • Als Wadgassen noch kein Ort war, la paroisse d’Oberkirch zu Wadgassen avant la Révolution
+1 NOTE https://www.bistum-trier.de/news/aktuell/news/artikel/Als-Wadgassen-noch-kein-Ort-war-00001/
+0 @SMNG70@ SOUR
+1 TITL Musée de Wadgassen • Mariae Heimsuchung, die Pfarrkirche von Wadgassen in alter Tradition, l’ancienne église Saint-Nicolas au-dessus de l’abbaye
+1 NOTE https://museum.academia-wadegotia.de/index.php?id=art-Mariae_Heimsuchung_die_Pfarrkirche_von_Wadgassen_in_alter_Tradition
 0 TRLR

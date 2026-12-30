@@ -47,6 +47,7 @@ for(const n of pending){
  }
 }
 const kinSections={
+ umhausen:[2704,2705,5408,5409,1352],
  coffre1798:[87,175,974202,974204],
  cahiersrug:[974204,974202,974203,974200,974201],
  marrainerug:[43,42,86,87,974200,974202,965884],
@@ -942,6 +943,7 @@ function couple(id){
 const parentsOf=id=>couple(id).filter(Boolean);
 // Here the grade concerns one relationship, not every event in the person's life.
 const parentReviews=new Map([
+ [2704,{grade:'Probable',story:'sarre',section:82,why:'Les prénoms des deux parents et le village d’origine concordent entre le baptême et le mariage. Le nom Santer vient du registre tyrolien. Il faut encore contrôler la copie du mariage sur le registre de Wadgassen.'}],
  [21,{grade:'Probable',story:'sarre',section:6,why:'Les relevés de Wadgassen proposent Paul Trunzler et Margaretha Forster. L’acte de naissance de Joséphine Sabine en août 1867 dans la série de Differten permettrait de vérifier leurs noms.'}],
  [43,{grade:'Probable',story:'sarre',section:215,why:'Le rôle de marraine attribué à Margaretha rapproche sa famille de celle de Sabine. Deux frères Forster restent en concurrence. Vérifier la filiation au mariage du 13 mars 1862 et le baptême du filleul en 1874.'}],
  [41,{grade:'Possible',story:'sarre',section:48,why:'L’index nomme le mari de Maria mais pas ses parents. Le relevé d’Illingen ne mentionne pas Maria parmi les deux filles recensées. Comparer les actes de 1822 et de 1852.'}],
