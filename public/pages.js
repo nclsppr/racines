@@ -200,12 +200,14 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['30 décembre 2026','Les deux pères étaient témoins','À Gengenbach en 1815, cinq personnes sur six portent le même nom. Une piste dans la famille de Rose Walter.','pereswussler'],
+ ['30 décembre 2026','La ligne 15 de Catherine','Sur la piste de Falck, un numéro entouré conduit au pays de naissance de sa mère.','lignequinze'],
  ['30 décembre 2026','Marie signe entre deux horlogers du même nom','Dans une branche probable d’Yvette, deux Johann Fritz signent à Sarreguemines. L’un se marie. L’autre vient de la vallée où le premier est né.','horlogersavre'],
  ['30 décembre 2026','Combien pèse Noël chez les Pieper ?','Sur la piste d’un oncle possible de Willy, cherchez le n° 657 dans deux journaux de Sarrelouis. En trois semaines, le poids des jouets a changé.','noelpieper1926'],
  ['30 décembre 2026','Trois Christophe et la signature de Louise','Le 6 septembre 1740 à Bisping, le fils, le père et le parrain portent le même prénom. Deux chemins pourraient relier ce baptême à Joseph Crouvoisier.','bisping'],
  ['30 décembre 2026','Le surnom de la sage-femme','En 1858, elle déclare la naissance de Jacob Mohr. Et si sa signature reliait les branches de Lucien et d’Yvette ?','hebams'],
- ['30 décembre 2026','Les grandes lettres au-dessus du marié','Deux fois 1708, puis 1668. Faites l’addition dans le titre du registre où Marcus Mang épouse Maria Löw, sur une piste côté Yvette.','umhausen'],
- ['30 décembre 2026','Quel Ludwig part pour New York ?','Sur une piste côté Willy, le prénom de Meta distingue deux Ludwig Pieper. Son adresse en 1936 nous ramène à la porte du grand magasin de Sarrelouis.','bremen'],
+
+
 
 
 

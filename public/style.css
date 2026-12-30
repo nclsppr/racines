@@ -1648,3 +1648,30 @@ main :focus:not(:focus-visible){outline:none}
 .avre-noces summary{cursor:pointer;color:var(--link);font-weight:500;min-height:44px;padding-block:12px}
 .avre-noces a{color:var(--link)}
 @media(max-width:480px){.avre-noces b{display:block}}
+
+.shz-list a[href]+a[href]{margin-inline-start:14px}
+.malden-quinze,.wendel-noms{margin:24px auto;padding:clamp(14px,4vw,25px);color:#142f3e;background:#f8f2e5;border:1px solid #c8b692;border-radius:4px;font:400 16px/1.45 Barlow,Arial,sans-serif}
+.malden-quinze figcaption,.wendel-noms figcaption{display:grid;gap:6px;margin:0;color:#775222;text-align:left;font:600 14px/1.4 Barlow,Arial,sans-serif}
+.malden-quinze figcaption strong,.wendel-noms figcaption strong{font:600 clamp(22px,4vw,28px)/1.16 Georgia,serif;color:#142f3e;text-wrap:balance}
+.malden-quinze ol{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;padding:0;list-style:none;margin:17px 0}
+.malden-quinze ol li{display:grid;place-items:center;min-height:26px;margin:0;padding:0;color:#4b5e63;border-bottom:1px solid #b2aa95;font:500 14px/1 Barlow,Arial,sans-serif}
+.malden-quinze ol .retenue,.malden-quinze ol .catherine{background:#1c4855;color:white;border:0;border-radius:3px}
+.malden-quinze ol .catherine{color:#172e3c;background:#f4bc64;font-weight:bold}
+.malden-quinze a.malden-strip{display:block;width:100%;margin:16px 0}
+.malden-quinze img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.malden-quinze details{margin:0 0 14px;border-block:1px solid #c8b692;padding:0}
+.malden-quinze details[open]{padding-bottom:10px}
+.malden-quinze summary{cursor:pointer;padding:12px 0;min-height:44px;font:600 16px/1.35 Barlow,Arial,sans-serif;color:#724513}
+.malden-quinze small,.wendel-noms small{display:block;color:#465964;font:400 14px/1.45 Barlow,Arial,sans-serif}
+.malden-quinze small a[href],.wendel-noms a[href]{color:#724513;text-underline-offset:3px;text-decoration:underline}
+.malden-quinze dl,.wendel-noms dl{display:grid;gap:10px;margin:16px 0}
+.malden-quinze dl>div,.wendel-noms dl>div{display:grid;grid-template-columns:74px 1fr;gap:8px;align-items:baseline}
+.malden-quinze dt,.wendel-noms dt{font-weight:600}
+.malden-quinze dd,.wendel-noms dd{color:#142f3e;margin:0}
+.wendel-noms dl>div{grid-template-columns:54px auto;align-items:center}
+.wendel-noms dd{display:flex;align-items:center;gap:8px;font-variant-numeric:tabular-nums}
+.wendel-noms dd span{background:#1c4855;display:block;height:16px}
+.wendel-noms dl>div:nth-child(2) span{background:#a3621b}
+.wendel-noms a[href]{display:inline-flex;align-items:center;min-height:44px;gap:6px}
+.wendel-noms a svg{width:16px;height:16px}
+@media(max-width:440px){.malden-quinze ol{gap:2px}.malden-quinze ol li{font-size:12px}.shz-list a[href]+a[href]{margin-inline-start:0}}

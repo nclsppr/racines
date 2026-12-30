@@ -408,6 +408,20 @@ assert(!disputed.has(969401)&&disputed.has(969400));
 assert(!kinship.get(969401).get(969618).possible);
 assert(kinship.get(969359).get(969351).possible);
 assert.deepEqual([...childrenOf(969406)].sort(),[969401,969408,969409,969410,969411,969618,969657,969739,969743,969745]);
+for(const [id,given,source] of [
+ [969344,'Franziska','MWU1'],[969486,'Jakob','MWU3'],[969488,'Heinrich','MWU1'],[969489,'Agatha','MWU1'],
+ [960016,'Jacques','EMV39'],[966001,'Maria','SWG30030'],[966002,'Johann','KBT155'],
+ [966007,'Elisabeth','SWG8848'],[966008,'Sebastian','SWG6776'],[966031,'Antonie','SWG36075'],
+ [974260,'Catherine','MLD32'],[974261,'William','MLD32'],[974265,'John','MLD35'],[974270,'Catherine','MLD42']
+]){
+ assert.equal(relatives[id].given,given);
+ assert(relatives[id].sources.includes(source),id+' / '+source);
+}
+assert.deepEqual(parentsOf(969747),[969488,969489]);
+assert.deepEqual(parentsOf(969748),[969749,969750]);
+for(const id of [969344,969751])assert.deepEqual(parentsOf(id),[969748,969747]);
+for(const id of [974512,974515])assert.deepEqual(parentsOf(id),[966002,966001]);
+assert.deepEqual(parentsOf(974514),[974512,974513]);
 assert.deepEqual(parentsOf(969745),[969406,969407]);
 assert.equal(relatives[969408].born,relatives[969408].baptism);
 assert.deepEqual(parentsOf(969740),[969741,969742]);

@@ -78,3 +78,5 @@ images.annonceNoel="assets/avent-pieper-1953.jpg";
 images.coupeBishop="assets/phare-bishop-rock-1911.jpg";
 images.farst="assets/umhausen-depuis-farst.jpg";
 images.oetztal="assets/vallee-oetztal-374.jpg";
+images.ligneCure="assets/malden-1950-cure.jpg";
+images.parentsCure="assets/malden-1950-parents.jpg";

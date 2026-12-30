@@ -1344,12 +1344,19 @@ relative_birth_refs.update({
     974509:['AVF21','AVF23'],974510:['AVF18','AVF19','AVF20']
 })
 relative_death_refs.update({974490:['AVS3','AVS7'],974503:['AVS4','AVS8'],974500:['AVS5','AVS9'],974504:['AVF13','AVR1'],974505:['AVF15','AVF29']})
+relative_birth_refs.update({
+    966008:['RSRBOMMER','SWG6776'],974265:['MLD11'],974270:['MLD15','MLD1','MLD32'],
+    974512:['SWG30035','SWG30030'],974513:['SWG30036'],974514:['SWG30033'],
+    974515:['SWG18542'],974516:['MLD1','MLD32']
+})
+relative_death_refs.update({974265:['MLD11'],974512:['SWG30035','SHZF'],
+    974513:['SWG30036'],974514:['SWG30033']})
 relative_birth_refs[965758]=['JTR4']
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969746 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475) and not 970118<=i<=970162 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969751 and not 965812<=i<=965948 and not 971500<=i<=971683
+            and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')

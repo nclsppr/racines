@@ -242,6 +242,14 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes(images.oetztal)&&paysageAvre('farst').includes(images.farst));
     assert.equal((nocesAvre().match(/avre-Fritz/g)||[]).length,2);
     assert.equal((nocesAvre().match(/avre-Bolay/g)||[]).length,2);
+    assert(article.includes('href="#heritage-wussler"')&&article.includes('id="heritage-wussler"'));
+    assert(article.includes('href="#heritage-catherine"')&&article.includes('id="heritage-catherine"'));
+    assert(article.includes(images.ligneCure)&&article.includes(images.parentsCure));
+    assert.equal(ligneCatherine().split('<li ').length-1,30);
+    assert.equal(ligneCatherine().split('class="retenue"').length-1,5);
+    assert(ligneCatherine().includes('class="catherine">15</li>'));
+    assert(medaillesWendel().includes('43 noms sur 66'));
+    assert(pompiersSchwarzenholz().includes(e(S.SHZMAN.url)));
     const maldenBook=dossiers.originesleydinger.sections;
     const pompiers=pompiersSchwarzenholz();
     assert.equal(pompiers.split('<li ').length-1,29);
@@ -320,6 +328,9 @@ for(const [alias,keys] of Object.entries({
   jeanpierre1685:['WYP2','WYP4'],marraineweyer:['WYP8','WYP9','WYP10'],deuxoswalt:['WYP15','WYP14'],
   bansjoeuf:['JTR15','JTR16'],emilejoeuf:['JTR17','JTR18','JTR19'],charlesdonnelay:['DNE1','DNE7','DNE2'],
   pauloucharles:['DNE4','DNE5','CIN1977','CIN1982','CIN2022','DNE6'],
+  pereswussler:['MWU1','MWU2'],deuxannamaria:['MWU3'],dixseptans:['HSF10','WHK68'],onclejakob:['MWU1','BLB37'],
+  lignequinze:['MLD32','MLD41','MLD42'],frontierescure:['MLD32','MLD1','MLD15'],ethelparker:['MLD11','MLD36'],deuxusines:['MLD23','MLD35'],
+  portelance:['SHZMAN','SWG30035'],nocesrollar:['KBT155','KBT405'],dixjoursweis:['SWG8848','SWG19491'],palmareswendel:['EMV39','EMV3'],
   horlogersavre:['AVS1','AVS2'],temoindessin:['AVS2','AVS4','AVS10','AVS13','AVS14'],troiscorbeil:['AVS3','AVS5'],
   nocesavre:['AVR1','AVF1','AVF2'],trouzler:['AVF5','AVF8'],neuffritz:['AVR6','AVR7'],cousinsavre:['AVF11','AVF12'],
   corbeilfritz:['AVF21','AVR12'],amelieleger:['AVF17','AVF27'],parrainmarcus:['SFT61','SFT68'],

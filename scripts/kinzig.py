@@ -68,7 +68,7 @@ people = [
     (969341,969307,False,'Benedict','SPÄTH','M',None,None,'Cultivateur','HSF7 HSF8 HSF9 HSF12','Les bans figurent à Gengenbach en juin 1831. La cérémonie se déroule le mois suivant à Nordrach.'),
     (969342,None,False,'Katharina','HIMBELE','F',None,None,'','HSF8 HSF9 HSF12','Le mariage est inscrit au n° 11 à Nordrach, page 49. Elle a un fils prénommé Benedikt en 1837.'),
     (969343,969307,False,'Michael','SPÄTH','M',None,None,'Cultivateur','HSF10 HSF11 HSF12','Comme son père, il est cultivateur à Haigerach. Le registre de Nordrach le nomme au baptême de son neveu.'),
-    (969344,None,False,'Franziska','WÜSSLER','F',None,None,'','HSF10 HSF11 HSF12','Fille de Georg Wüßler de Mittelbach et épouse de Michael Späth. Son nom apparaît aussi au baptême de Benedikt à Nordrach.'),
+    (969344,969428,False,'Franziska','WÜSSLER','F',None,None,'','HSF10 HSF11 HSF12 MWU1 WHK68 WHK69 RWG23 RHG58 RHG59 MWU4','Fille de Georg Wüßler de Mittelbach et épouse de Michael Späth. Son nom apparaît aussi au baptême de Benedikt à Nordrach. Le mariage nomme ses deux parents. Leur fille née le 10 avril 1816 est la candidate la plus vraisemblable, mais elle aurait 17 ans et non les 20 de la mariée. Vérifier son décès avant de lui attribuer cette naissance.'),
     (969345,969314,False,'Benedikt','SPÄTH','M',('31 MAR 1837',N),None,'','HSF12 HSF13 HSF8','Né à une heure du matin et baptisé le lendemain. Il porte le prénom de son père.'),
 
     # Branche de la petite Anna. Le relevé de 1882 ne démontre pas son identité à Merlebach.
@@ -368,12 +368,12 @@ people.extend([
     (969483,969353,False,'Heinrich','WÜSSLER','M',('13 DEC 1821',S),None,'Cultivateur','WSGQ25 WSGQ26 WSGQ23 WSGQ24 BLB36 BLB37 WSGQ55','Le jour de naissance se lit plus facilement au mariage qu’au baptême. Georg Wüßler de Mittelbach est présent aux deux occasions. Heinrich épouse Magdalena Suhm le jour où Georg, le frère de Magdalena, épouse Cunegund Braun.'),
     (969484,969362,False,'Johann','BRAUN','M',None,None,'Cultivateur','WSGQ23 WHK80 WHK82 WHK85 WHK90','Fils de Lorenz Braun et de Magdalena Späth. Son acte de mariage, au nom de Johannes, figure entre ceux de ses frères Andreas et Benedikt le 25 novembre 1822.'),
     (969485,None,False,'Franziska','HURST','F',None,None,'','WSGQ23 WHK80 WHK85 WHK90','Épouse de Johann Braun en novembre 1822. Les registres la nomment au baptême de sa fille en 1823, puis au mariage de celle-ci en 1847.'),
-    (969486,969354,False,'Jakob','WÜSSLER','M',None,('15 JUN 1867',S),'Cultivateur','BLB36 BLB37 BLB38 BLB39 BLB40 WSGQ25 WSGQ23 WSGQ30 WSGQ54 WSGQ55 WHK68 WHK70 WHK46 WHK48 WHK50 SWN3 WHK54','Époux d’Anastasia, père de Heinrich. Le cultivateur du même nom qui déclare un vol de toile en 1826 habite le même hameau.'),
+    (969486,969354,False,'Jakob','WÜSSLER','M',None,('15 JUN 1867',S),'Cultivateur','BLB36 BLB37 BLB38 BLB39 BLB40 WSGQ25 WSGQ23 WSGQ30 WSGQ54 WSGQ55 WHK68 WHK70 WHK46 WHK48 WHK50 SWN3 WHK54 MWU1 MWU3','Époux d’Anastasia, père de Heinrich. Le cultivateur du même nom qui déclare un vol de toile en 1826 habite le même hameau. Georg de Mittelbach, parrain chez Jakob, est probablement son beau-frère. La mariée de janvier 1815 et Jakob ont les mêmes noms de parents à Schwärzenbach.'),
     (969487,969355,False,'Anastasia','MAILE','F',None,None,'','BLB36 BLB37 BLB38 WSGQ25 WSGQ23 WSGQ54 WSGQ55 WHK46 WHK48 WHK50 SWN3 WHK54','Anastasia Maile dans le relevé de naissance de son fils Heinrich en 1821. Le nom est aussi lisible au mariage de Heinrich et au décès de Jakob en 1867.'),
     (969490,None,False,'Joseph','MAILE','M',None,None,'','BLB36 BLB37 WSGQ54','Père d’Anastasia selon son mariage à Gengenbach. Son nom est transcrit ici comme celui de sa fille dans le relevé de 1821.'),
     (969491,None,False,'Catharina','ARMBRUSTER','F',None,None,'','BLB36 BLB37','Mère d’Anastasia Maile. Le nom de famille est à lire sur la page qui suit le début de l’acte de mariage.'),
-    (969488,969357,True,'Heinrich','WÜSSLER','M',None,('5 SEP 1827',S),'Cultivateur','BLB37 WSGQ25 WSGQ60 WSGQ61 WSGQ58 WSGQ64 WHK30 WHK11 WHK56','Père de Jakob, de Magdalena et de M. Agatha. L’âge au décès, 68 ans, cadre mal avec la naissance en 1761 proposée dans un arbre. La piste Mathias Wüßler et Susanna Bayer vient aussi du relevé de mariage de 1788.'),
-    (969489,969356,True,'Agatha','WÜSSLER','F',None,('5 MAR 1838',S),'','BLB37 WSGQ25 WSGQ58 WSGQ59 WSGQ60 WSGQ62 WSGQ63 WHK29 WHK31 WHK7 WHK11 WHK56','Veuve de Heinrich, elle meurt à 75 ans. Jakob Wüßler est témoin. Une fille porte son prénom, M. Agatha, mariée en 1823. Les noms de parents proposés dans un arbre concordent avec les critères de recherche du mariage de 1788.'),
+    (969488,969357,True,'Heinrich','WÜSSLER','M',None,('5 SEP 1827',S),'Cultivateur','BLB37 WSGQ25 WSGQ60 WSGQ61 WSGQ58 WSGQ64 WHK30 WHK11 WHK56 MWU1 MWU2','Père de Jakob, de Magdalena et de M. Agatha. L’âge au décès, 68 ans, cadre mal avec la naissance en 1761 proposée dans un arbre. La piste Mathias Wüßler et Susanna Bayer vient aussi du relevé de mariage de 1788. M. Anna porte les mêmes noms de parents à son mariage en 1815. Les pères des mariés sont donnés comme témoins.'),
+    (969489,969356,True,'Agatha','WÜSSLER','F',None,('5 MAR 1838',S),'','BLB37 WSGQ25 WSGQ58 WSGQ59 WSGQ60 WSGQ62 WSGQ63 WHK29 WHK31 WHK7 WHK11 WHK56 MWU1 MWU2','Veuve de Heinrich, elle meurt à 75 ans. Jakob Wüßler est témoin. Une fille porte son prénom, M. Agatha, mariée en 1823. Les noms de parents proposés dans un arbre concordent avec les critères de recherche du mariage de 1788. Autre fille très probable, M. Anna, épouse de Georg de Mittelbach en 1815.'),
 ])
 unions.extend([
     (969348,969320,969476,'2 DEC 1844',G,'WAI31 WSGQ4 WSGQ1 RWG25 RWG26'),
@@ -1048,3 +1048,17 @@ people.extend([
 unions.append((969427,969746,969745,'1 JUN 1843',G,'KZP16 KZP17'))
 birth_refs[969745]=['KZP16']
 birth_refs[969746]=['KZP16']
+
+# Les parents nommés dans le mariage de 1815 et les foyers des deux parrains.
+people.extend([
+    (969747,969354,False,'M. Anna','WÜSSLER','F',None,None,'','MWU1 MWU2 MWU3 HSF10 WHK68 WHK70 BLB37 WHK56 WHK11','Fille de Heinrich et Agatha de Schwärzenbach. Sœur très probable de Jakob, les deux actes citent les mêmes parents à six ans de distance. Marraine de Michael en juillet 1815 à distinguer de sa mère homonyme et de sa propre tante, épouse Späth.'),
+    (969748,969429,False,'Georg','WÜSSLER','M',None,None,'Cultivateur à Mittelbach','MWU1 MWU2 MWU3 MWU5 HSF10 WHK68 WHK70 WHK46 WHK54','Georg et son épouse portent tous deux le nom Wüßler avant leurs noces. Un homme du même nom et du même hameau est parrain dans la famille de Jakob.'),
+    (969749,None,False,'Mathias','WÜSSLER','M',None,None,'','MWU1 MWU5','Père de Georg, bourgeois de Mittelbach selon le mariage en 1815.'),
+    (969750,None,False,'Catharina','HUBER','F',None,None,'','MWU1 MWU5','La lecture Huber au mariage de Georg est confortée par la recherche dans le relevé avec le prénom Katharina.'),
+    (969751,969428,False,'Joseph','WÜSSLER','M',('FEB 1818',M),None,'','WHK70 WHK71 WHK68 MWU1','Acte n° 24. Jakob, fils de Heinrich, est parrain comme dans le baptême de Franziska en 1816.')
+])
+unions.extend([
+    (969428,969748,969747,'30 JAN 1815',G,'MWU1 MWU2 MWU3'),
+    (969429,969749,969750,None,None,'MWU1 MWU5')
+])
+birth_refs[969751]=['WHK70','WHK71']

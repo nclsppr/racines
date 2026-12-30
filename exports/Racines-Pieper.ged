@@ -32647,6 +32647,7 @@
 2 SOUR @SMLE7@
 2 SOUR @SMLE6@
 2 SOUR @SMGS28@
+2 SOUR @SEMV39@
 1 DEAT
 2 DATE 16 AUG 1963
 2 PLAC Moyeuvre-Grande
@@ -32663,6 +32664,7 @@
 2 SOUR @SMLE7@
 2 SOUR @SMLE6@
 2 SOUR @SMGS28@
+2 SOUR @SEMV39@
 1 OCCU Ouvrier à Moyeuvre-Grande, probablement machiniste chez de Wendel
 2 SOUR @SLF2@
 2 SOUR @SLY23@
@@ -32677,12 +32679,14 @@
 2 SOUR @SMLE7@
 2 SOUR @SMLE6@
 2 SOUR @SMGS28@
+2 SOUR @SEMV39@
 1 FAMC @F24@
 1 FAMS @F964254@
 1 FAMS @F964255@
 1 NOTE Les relevés indiquent un mariage probable à Moyeuvre en 1911. L’état civil nomme Jakob Leidinger et Anne Steffen comme parents d’Anna en 1912. L’acte de mariage doit encore confirmer que le père est ce Jacques, né en 1876. L
 2 CONC e Lorrain du 30 juillet 1939 cite un Jacques Leydinger à Moyeuvre pour ses quarante ans de service chez de Wendel. L’identité de cet ouvrier reste à confirmer. La fiche matricule n° 654 donne le prénom Marie à sa mère Schmitt, a
-2 CONC lors que le registre de naissance donne Marguerite. Le père déclare la naissance de Jacob, à une heure du matin. Le lieu et la date de son décès figurent en marge. Sa mère vit déjà à Moyeuvre-Grande en 1904.
+2 CONC lors que le registre de naissance donne Marguerite. Le père déclare la naissance de Jacob, à une heure du matin. Le lieu et la date de son décès figurent en marge. Sa mère vit déjà à Moyeuvre-Grande en 1904. La seconde liste d
+2 CONC e la remise du 29 juillet 1939 reprend le nom de Jacques, sixième dans la rubrique des quarante ans à Moyeuvre. Le lien avec le machiniste né en 1876 est probable.
 1 SOUR @SLF2@
 1 SOUR @SLY23@
 1 SOUR @SMV23@
@@ -32696,6 +32700,7 @@
 1 SOUR @SMLE7@
 1 SOUR @SMLE6@
 1 SOUR @SMGS28@
+1 SOUR @SEMV39@
 0 @I960017@ INDI
 1 NAME Jean /HOFFMANN/
 2 GIVN Jean
@@ -61351,6 +61356,11 @@
 2 SOUR @SRSRMARIA1823@
 2 SOUR @SSW11@
 2 SOUR @STWE2@
+2 SOUR @SSWG30030@
+2 SOUR @SSWG30035@
+2 SOUR @SSWG18542@
+2 SOUR @SKBT155@
+2 SOUR @SKBT405@
 1 DEAT
 2 DATE 28 JAN 1894
 2 PLAC Schwarzenholz, Sarre, Allemagne
@@ -61359,15 +61369,26 @@
 2 SOUR @SRSRMARIA1823@
 2 SOUR @SSW11@
 2 SOUR @STWE2@
+2 SOUR @SSWG30030@
+2 SOUR @SSWG30035@
+2 SOUR @SSWG18542@
+2 SOUR @SKBT155@
+2 SOUR @SKBT405@
 1 FAMC @F102@
 2 STAT challenged
 1 FAMS @F966101@
-1 NOTE Le livre de Thalexweiler écrit Weiß. Il nomme Johann Peter et Maria Josephine Jager comme parents. Le rattachement de son frère présumé Peter à ce foyer reste à vérifier.
+1 NOTE Le livre de Thalexweiler écrit Weiß. Il nomme Johann Peter et Maria Josephine Jager comme parents. Le rattachement de son frère présumé Peter à ce foyer reste à vérifier. Maria Katharina chez Schober. Deux dates et deux paroisse
+2 CONC s sont proposées pour la cérémonie religieuse. La date civile concorde.
 1 SOUR @SRSRT374@
 1 SOUR @SRSRT544@
 1 SOUR @SRSRMARIA1823@
 1 SOUR @SSW11@
 1 SOUR @STWE2@
+1 SOUR @SSWG30030@
+1 SOUR @SSWG30035@
+1 SOUR @SSWG18542@
+1 SOUR @SKBT155@
+1 SOUR @SKBT405@
 0 @I966002@ INDI
 1 NAME Johann /ROLLAR/
 2 GIVN Johann
@@ -61379,22 +61400,43 @@
 2 SOUR @SRSRT374@
 2 SOUR @SRSRROLLAR@
 2 SOUR @STWE3@
+2 SOUR @SSWG30030@
+2 SOUR @SSWG30035@
+2 SOUR @SSWG18542@
+2 SOUR @SKBT155@
+2 SOUR @SKBT405@
 1 DEAT
 2 DATE 20 MAY 1893
 2 PLAC Schwarzenholz, Sarre, Allemagne
 2 SOUR @SRSRT374@
 2 SOUR @SRSRROLLAR@
 2 SOUR @STWE3@
+2 SOUR @SSWG30030@
+2 SOUR @SSWG30035@
+2 SOUR @SSWG18542@
+2 SOUR @SKBT155@
+2 SOUR @SKBT405@
 1 OCCU Tuilier et journalier
 2 SOUR @SRSRT374@
 2 SOUR @SRSRROLLAR@
 2 SOUR @STWE3@
+2 SOUR @SSWG30030@
+2 SOUR @SSWG30035@
+2 SOUR @SSWG18542@
+2 SOUR @SKBT155@
+2 SOUR @SKBT405@
 1 FAMC @F966102@
 1 FAMS @F966101@
-1 NOTE Rollar ou Rollard. Le foyer 2156 distingue le mariage civil à Eppelborn le 12 janvier 1844 du mariage religieux à Hülzweiler le 24 février.
+1 NOTE Rollar ou Rollard. Le foyer 2156 distingue le mariage civil à Eppelborn le 12 janvier 1844 du mariage religieux à Hülzweiler le 24 février. Pour la seconde cérémonie, Schober propose le 18 janvier à Thalexweiler. Comparer les deu
+2 CONC x registres Kb 6 avant de choisir.
 1 SOUR @SRSRT374@
 1 SOUR @SRSRROLLAR@
 1 SOUR @STWE3@
+1 SOUR @SSWG30030@
+1 SOUR @SSWG30035@
+1 SOUR @SSWG18542@
+1 SOUR @SKBT155@
+1 SOUR @SKBT405@
 0 @I966003@ INDI
 1 NAME Nikolaus /ROLLAR/
 2 GIVN Nikolaus
@@ -61519,27 +61561,29 @@
 2 SOUR @SRSRB503@
 2 SOUR @SRSRB55@
 2 SOUR @SSW11@
+2 SOUR @SSWG8848@
+2 SOUR @SSWG29887@
 1 FAMC @F102@
 2 STAT challenged
 1 FAMS @F966104@
 1 NOTE L’index de Bous indique Thalexweiler, la généalogie de go2sellef Schwarzenholz. Les deux donnent Sebastian Bommersbach pour époux. La naissance proposée précède de quatre ans le mariage de ses parents présumés. Vérifier la fil
-2 CONC iation dans son acte de mariage.
+2 CONC iation dans son acte de mariage. Schober propose le 29 avril à Schwarzenholz et un mariage au village le 7 août 1841, dix jours après la date de Saarwellingen.
 1 SOUR @SRSRELI1821@
 1 SOUR @SRSRB503@
 1 SOUR @SRSRB55@
 1 SOUR @SSW11@
+1 SOUR @SSWG8848@
+1 SOUR @SSWG29887@
 0 @I966008@ INDI
 1 NAME Sebastian /BOMMERSBACH/
 2 GIVN Sebastian
 2 SURN BOMMERSBACH
 1 SEX M
 1 BIRT
-2 DATE 19 OCT 1803
+2 DATE 1803
 2 PLAC Schwarzenholz, Sarre, Allemagne
 2 SOUR @SRSRBOMMER@
-2 SOUR @SRSRB55@
-2 SOUR @SRSRB503@
-2 SOUR @SRSRELI1821@
+2 SOUR @SSWG6776@
 1 DEAT
 2 DATE 10 NOV 1861
 2 PLAC Gravelotte
@@ -61547,12 +61591,16 @@
 2 SOUR @SRSRB55@
 2 SOUR @SRSRB503@
 2 SOUR @SRSRELI1821@
+2 SOUR @SSWG6776@
+2 SOUR @SSWG8848@
 1 FAMS @F966104@
-1 NOTE Le relevé de go2sellef donne d’abord Katharina Folz puis Elisabeth Weis pour épouses.
+1 NOTE Le relevé de go2sellef donne d’abord Katharina Folz puis Elisabeth Weis pour épouses. Le jour et l’année de naissance concordent entre les relevés. Le mois hésite entre janvier et octobre. Schober le dit menuisier.
 1 SOUR @SRSRBOMMER@
 1 SOUR @SRSRB55@
 1 SOUR @SRSRB503@
 1 SOUR @SRSRELI1821@
+1 SOUR @SSWG6776@
+1 SOUR @SSWG8848@
 0 @I902101@ INDI
 1 NAME Madeleine /MULLER/
 2 GIVN Madeleine
@@ -62868,17 +62916,21 @@
 2 SOUR @STWZ966031@
 2 SOUR @STWZP60@
 2 SOUR @STWZP7@
+2 SOUR @SSWG36075@
 1 DEAT
 2 DATE 1941
 2 PLAC Saarwellingen, Sarre, Allemagne
 2 SOUR @STWZ966031@
 2 SOUR @STWZP60@
 2 SOUR @STWZP7@
+2 SOUR @SSWG36075@
 1 FAMS @F966116@
-1 NOTE Le relevé la marie à Heinrich Weis en 1886. L’index signale une Antonia Bartosch née la même année à Petite-Rosselle, épouse de Johann Alt en 1889. Pour les identifier, vérifier le veuvage dans ce second acte.
+1 NOTE Le relevé la marie à Heinrich Weis en 1886. L’index signale une Antonia Bartosch née la même année à Petite-Rosselle, épouse de Johann Alt en 1889. Pour les identifier, vérifier le veuvage dans ce second acte. Rechercher égale
+2 CONC ment sous Bartusch, graphie relevée pour la femme de Johann Alt. Le mariage de 1889 pourrait préciser le veuvage.
 1 SOUR @STWZ966031@
 1 SOUR @STWZP60@
 1 SOUR @STWZP7@
+1 SOUR @SSWG36075@
 0 @I966032@ INDI
 1 NAME Anna /KLEIN/
 2 GIVN Anna
@@ -66273,11 +66325,20 @@
 2 GIVN Franziska
 2 SURN WÜSSLER
 1 SEX F
+1 FAMC @F969428@
 1 FAMS @F969315@
-1 NOTE Fille de Georg Wüßler de Mittelbach et épouse de Michael Späth. Son nom apparaît aussi au baptême de Benedikt à Nordrach.
+1 NOTE Fille de Georg Wüßler de Mittelbach et épouse de Michael Späth. Son nom apparaît aussi au baptême de Benedikt à Nordrach. Le mariage nomme ses deux parents. Leur fille née le 10 avril 1816 est la candidate la plus vraisemblable
+2 CONC , mais elle aurait 17 ans et non les 20 de la mariée. Vérifier son décès avant de lui attribuer cette naissance.
 1 SOUR @SHSF10@
 1 SOUR @SHSF11@
 1 SOUR @SHSF12@
+1 SOUR @SMWU1@
+1 SOUR @SWHK68@
+1 SOUR @SWHK69@
+1 SOUR @SRWG23@
+1 SOUR @SRHG58@
+1 SOUR @SRHG59@
+1 SOUR @SMWU4@
 0 @I969345@ INDI
 1 NAME Benedikt /SPÄTH/
 2 GIVN Benedikt
@@ -69142,13 +69203,16 @@
 2 SOUR @SWHK50@
 2 SOUR @SSWN3@
 2 SOUR @SWHK54@
+2 SOUR @SMWU1@
+2 SOUR @SMWU3@
 1 BURI
 2 DATE 17 JUN 1867
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SBLB38@
 1 FAMC @F969354@
 1 FAMS @F969353@
-1 NOTE Époux d’Anastasia, père de Heinrich. Le cultivateur du même nom qui déclare un vol de toile en 1826 habite le même hameau.
+1 NOTE Époux d’Anastasia, père de Heinrich. Le cultivateur du même nom qui déclare un vol de toile en 1826 habite le même hameau. Georg de Mittelbach, parrain chez Jakob, est probablement son beau-frère. La mariée de janvier 1815 et Ja
+2 CONC kob ont les mêmes noms de parents à Schwärzenbach.
 1 SOUR @SBLB36@
 1 SOUR @SBLB37@
 1 SOUR @SBLB38@
@@ -69166,6 +69230,8 @@
 1 SOUR @SWHK50@
 1 SOUR @SSWN3@
 1 SOUR @SWHK54@
+1 SOUR @SMWU1@
+1 SOUR @SMWU3@
 0 @I969487@ INDI
 1 NAME Anastasia /MAILE/
 2 GIVN Anastasia
@@ -69225,6 +69291,8 @@
 2 SOUR @SWHK30@
 2 SOUR @SWHK11@
 2 SOUR @SWHK56@
+2 SOUR @SMWU1@
+2 SOUR @SMWU2@
 1 BURI
 2 DATE 7 SEP 1827
 2 PLAC Gengenbach, Bade, Allemagne
@@ -69232,7 +69300,8 @@
 1 FAMC @F969357@
 2 STAT challenged
 1 FAMS @F969354@
-1 NOTE Père de Jakob, de Magdalena et de M. Agatha. L’âge au décès, 68 ans, cadre mal avec la naissance en 1761 proposée dans un arbre. La piste Mathias Wüßler et Susanna Bayer vient aussi du relevé de mariage de 1788.
+1 NOTE Père de Jakob, de Magdalena et de M. Agatha. L’âge au décès, 68 ans, cadre mal avec la naissance en 1761 proposée dans un arbre. La piste Mathias Wüßler et Susanna Bayer vient aussi du relevé de mariage de 1788. M. Anna porte l
+2 CONC es mêmes noms de parents à son mariage en 1815. Les pères des mariés sont donnés comme témoins.
 1 SOUR @SBLB37@
 1 SOUR @SWSGQ25@
 1 SOUR @SWSGQ60@
@@ -69242,6 +69311,8 @@
 1 SOUR @SWHK30@
 1 SOUR @SWHK11@
 1 SOUR @SWHK56@
+1 SOUR @SMWU1@
+1 SOUR @SMWU2@
 0 @I969489@ INDI
 1 NAME Agatha /WÜSSLER/
 2 GIVN Agatha
@@ -69255,7 +69326,8 @@
 1 FAMC @F969356@
 2 STAT challenged
 1 FAMS @F969354@
-1 NOTE Veuve de Heinrich, elle meurt à 75 ans. Jakob Wüßler est témoin. Une fille porte son prénom, M. Agatha, mariée en 1823. Les noms de parents proposés dans un arbre concordent avec les critères de recherche du mariage de 1788.
+1 NOTE Veuve de Heinrich, elle meurt à 75 ans. Jakob Wüßler est témoin. Une fille porte son prénom, M. Agatha, mariée en 1823. Les noms de parents proposés dans un arbre concordent avec les critères de recherche du mariage de 1788. Autr
+2 CONC e fille très probable, M. Anna, épouse de Georg de Mittelbach en 1815.
 1 SOUR @SBLB37@
 1 SOUR @SWSGQ25@
 1 SOUR @SWSGQ58@
@@ -69268,6 +69340,8 @@
 1 SOUR @SWHK7@
 1 SOUR @SWHK11@
 1 SOUR @SWHK56@
+1 SOUR @SMWU1@
+1 SOUR @SMWU2@
 0 @I969492@ INDI
 1 NAME Michael /WÜSSLER/
 2 GIVN Michael
@@ -73390,6 +73464,85 @@
 1 SOUR @SKZP16@
 1 SOUR @SKZP17@
 1 SOUR @SKZP19@
+0 @I969747@ INDI
+1 NAME M. Anna /WÜSSLER/
+2 GIVN M. Anna
+2 SURN WÜSSLER
+1 SEX F
+1 FAMC @F969354@
+1 FAMS @F969428@
+1 NOTE Fille de Heinrich et Agatha de Schwärzenbach. Sœur très probable de Jakob, les deux actes citent les mêmes parents à six ans de distance. Marraine de Michael en juillet 1815 à distinguer de sa mère homonyme et de sa propre tante
+2 CONC , épouse Späth.
+1 SOUR @SMWU1@
+1 SOUR @SMWU2@
+1 SOUR @SMWU3@
+1 SOUR @SHSF10@
+1 SOUR @SWHK68@
+1 SOUR @SWHK70@
+1 SOUR @SBLB37@
+1 SOUR @SWHK56@
+1 SOUR @SWHK11@
+0 @I969748@ INDI
+1 NAME Georg /WÜSSLER/
+2 GIVN Georg
+2 SURN WÜSSLER
+1 SEX M
+1 OCCU Cultivateur à Mittelbach
+2 SOUR @SMWU1@
+2 SOUR @SMWU2@
+2 SOUR @SMWU3@
+2 SOUR @SMWU5@
+2 SOUR @SHSF10@
+2 SOUR @SWHK68@
+2 SOUR @SWHK70@
+2 SOUR @SWHK46@
+2 SOUR @SWHK54@
+1 FAMC @F969429@
+1 FAMS @F969428@
+1 NOTE Georg et son épouse portent tous deux le nom Wüßler avant leurs noces. Un homme du même nom et du même hameau est parrain dans la famille de Jakob.
+1 SOUR @SMWU1@
+1 SOUR @SMWU2@
+1 SOUR @SMWU3@
+1 SOUR @SMWU5@
+1 SOUR @SHSF10@
+1 SOUR @SWHK68@
+1 SOUR @SWHK70@
+1 SOUR @SWHK46@
+1 SOUR @SWHK54@
+0 @I969749@ INDI
+1 NAME Mathias /WÜSSLER/
+2 GIVN Mathias
+2 SURN WÜSSLER
+1 SEX M
+1 FAMS @F969429@
+1 NOTE Père de Georg, bourgeois de Mittelbach selon le mariage en 1815.
+1 SOUR @SMWU1@
+1 SOUR @SMWU5@
+0 @I969750@ INDI
+1 NAME Catharina /HUBER/
+2 GIVN Catharina
+2 SURN HUBER
+1 SEX F
+1 FAMS @F969429@
+1 NOTE La lecture Huber au mariage de Georg est confortée par la recherche dans le relevé avec le prénom Katharina.
+1 SOUR @SMWU1@
+1 SOUR @SMWU5@
+0 @I969751@ INDI
+1 NAME Joseph /WÜSSLER/
+2 GIVN Joseph
+2 SURN WÜSSLER
+1 SEX M
+1 BIRT
+2 DATE FEB 1818
+2 PLAC Mittelbach, Bade, Allemagne
+2 SOUR @SWHK70@
+2 SOUR @SWHK71@
+1 FAMC @F969428@
+1 NOTE Acte n° 24. Jakob, fils de Heinrich, est parrain comme dans le baptême de Franziska en 1816.
+1 SOUR @SWHK70@
+1 SOUR @SWHK71@
+1 SOUR @SWHK68@
+1 SOUR @SMWU1@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -85243,6 +85396,117 @@
 1 SOUR @SAVS2@
 1 SOUR @SAVS4@
 1 SOUR @SAVS6@
+0 @I974512@ INDI
+1 NAME Karl /ROLLAR/
+2 GIVN Karl
+2 SURN ROLLAR
+1 SEX M
+1 BIRT
+2 DATE 14 JUL 1844
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG30035@
+2 SOUR @SSWG30030@
+1 DEAT
+2 DATE 1 FEB 1910
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG30035@
+2 SOUR @SSHZF@
+1 OCCU Pâtre selon Schober, probablement mineur retraité sur le rôle de 1896
+2 SOUR @SSWG30035@
+2 SOUR @SSWG30030@
+2 SOUR @SSHZMAN@
+2 SOUR @SSHZF@
+2 SOUR @SKBT382@
+1 FAMC @F966101@
+2 STAT challenged
+1 FAMS @F974376@
+1 NOTE Carl dans le rôle des pompiers, premier porte-lance. La liste imprimée donne les années 1844 et 1910. Rattachement probable à la famille de Maria Weis. Son oncle Karl est mort en 1858.
+1 SOUR @SSWG30035@
+1 SOUR @SSWG30030@
+1 SOUR @SSHZMAN@
+1 SOUR @SSHZF@
+1 SOUR @SKBT382@
+0 @I974513@ INDI
+1 NAME Katharina /KOCKLER/
+2 GIVN Katharina
+2 SURN KOCKLER
+1 SEX F
+1 BIRT
+2 DATE 7 JUL 1843
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG30036@
+1 DEAT
+2 DATE 25 APR 1910
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG30036@
+1 FAMS @F974376@
+1 NOTE Deux dates de mariage chez Schober, le 6 février 1869 à Saarwellingen puis le 10 à Schwarzenholz. Selon ce relevé, elle survit 83 jours à Karl.
+1 SOUR @SSWG30036@
+1 SOUR @SSWG30035@
+1 SOUR @SSWG30033@
+1 SOUR @SKBT382@
+0 @I974514@ INDI
+1 NAME Jacob Hermann /ROLLAR/
+2 GIVN Jacob Hermann
+2 SURN ROLLAR
+1 SEX M
+1 BIRT
+2 DATE 11 AUG 1881
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSWG30033@
+1 DEAT
+2 DATE 25 MAR 1955
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSWG30033@
+1 OCCU Mineur
+2 SOUR @SSWG30033@
+2 SOUR @SSWG30035@
+2 SOUR @SSWG30036@
+1 FAMC @F974376@
+2 STAT challenged
+1 NOTE Les trois fiches de la même généalogie donnent ses parents. Le mariage avec Gertrud Weisgerber est à contrôler à Saarwellingen le 4 juin 1904.
+1 SOUR @SSWG30033@
+1 SOUR @SSWG30035@
+1 SOUR @SSWG30036@
+0 @I974515@ INDI
+1 NAME Apollonia /ROLLAR/
+2 GIVN Apollonia
+2 SURN ROLLAR
+1 SEX F
+1 BIRT
+2 DATE 13 FEB 1850
+2 PLAC Thalexweiler, Sarre, Allemagne
+2 SOUR @SSWG18542@
+1 FAMC @F966101@
+2 STAT challenged
+1 NOTE Sœur de Karl selon Schober. Chercher son mariage avec Mathias Jenal à Saarwellingen le 4 décembre 1875 pour vérifier les prénoms de sa mère.
+1 SOUR @SSWG18542@
+1 SOUR @SSWG30030@
+0 @I974516@ INDI
+1 NAME Charles /CURE/
+2 GIVN Charles
+2 SURN CURE
+1 SEX M
+1 BIRT
+2 DATE ABT 1899
+2 PLAC New Jersey, États-Unis
+2 SOUR @SMLD1@
+2 SOUR @SMLD32@
+1 FAMS @F974377@
+1 NOTE Gendre de Catherine au recensement de janvier 1920. Vingt ans, puis 51 en 1950. Il se prénomme Charles J. sur cette dernière feuille.
+1 SOUR @SMLD1@
+1 SOUR @SMLD18@
+1 SOUR @SMLD32@
+1 SOUR @SMLD41@
+0 @I974517@ INDI
+1 NAME Ethel /PARKER/
+2 GIVN Ethel
+2 SURN PARKER
+1 SEX F
+1 FAMS @F974378@
+1 NOTE De Hatley selon la notice de John. Ne pas la confondre avec leur fille Ethel. Ni le lieu ni la date du mariage ne sont établis.
+1 SOUR @SMLD11@
+1 SOUR @SMLD39@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -85709,7 +85973,7 @@
 2 SOUR @SMV29@
 1 FAMS @F974333@
 1 NOTE Lidenger dans le certificat du fils Julius, Ledinger dans la presse au décès de William N. Le journal situe sa mort à l’hôpital de Melrose, les avis la situent à Malden. L’identité avec Anne Catherine Leidinger de Falck rest
-2 CONC e à établir.
+2 CONC e à établir. La colonne de naissance donne l’Allemagne en 1900 et 1910, puis la France en 1920. On lit aussi France pour la mère de Catherine Cure en 1950. Aucune de ces indications ne précise la commune.
 1 SOUR @SMLD30@
 1 SOUR @SMLD18@
 1 SOUR @SMLD14@
@@ -85717,6 +85981,10 @@
 1 SOUR @SMLD6@
 1 SOUR @SMLD4@
 1 SOUR @SMLD12@
+1 SOUR @SMLD15@
+1 SOUR @SMLD32@
+1 SOUR @SMLD33@
+1 SOUR @SMLD40@
 0 @I974261@ INDI
 1 NAME William /BRUHMULLER/
 2 GIVN William
@@ -85728,12 +85996,16 @@
 2 SOUR @SMLD7@
 2 SOUR @SMLD9@
 1 FAMS @F974333@
-1 NOTE Le journal annonce son décès à Roxbury et son inhumation à Holy Cross. Son fils Julius rentre de Saratoga.
+1 NOTE Le journal annonce son décès à Roxbury et son inhumation à Holy Cross. Son fils Julius rentre de Saratoga. En 1920 le père de Catherine Cure est inscrit comme né dans le Michigan, en désaccord avec l’Allemagne en 1910 et en 1950
+2 CONC .
 1 SOUR @SMLD30@
 1 SOUR @SMLD7@
 1 SOUR @SMLD8@
 1 SOUR @SMLD9@
 1 SOUR @SMLD14@
+1 SOUR @SMLD15@
+1 SOUR @SMLD1@
+1 SOUR @SMLD32@
 0 @I974262@ INDI
 1 NAME Julius J. /BRUHMULLER/
 2 GIVN Julius J.
@@ -85825,17 +86097,39 @@
 1 SOUR @SMLD19@
 1 SOUR @SMLD20@
 0 @I974265@ INDI
-1 RESN privacy
 1 NAME John /BRUHMULLER/
 2 GIVN John
 2 SURN BRUHMULLER
 1 SEX M
+1 BIRT
+2 DATE NOV 1880
+2 PLAC Alsace-Lorraine
+2 SOUR @SMLD11@
+1 DEAT
+2 DATE 1 DEC 1941
+2 PLAC Coaticook (Québec), Canada
+2 SOUR @SMLD11@
+1 OCCU Directeur d’une fabrique de tuyaux d’incendie
+2 SOUR @SMLD6@
+2 SOUR @SMLD10@
+2 SOUR @SMLD11@
+2 SOUR @SMLD17@
+2 SOUR @SMLD23@
+2 SOUR @SMLD35@
+2 SOUR @SMLD36@
+2 SOUR @SMLD39@
 1 FAMC @F974333@
-1 NOTE La nécrologie de Sherbrooke le présente comme directeur d’une fabrique de tuyaux d’incendie à Coaticook.
+1 FAMS @F974378@
+1 NOTE La nécrologie de Sherbrooke le présente comme directeur d’une fabrique de tuyaux d’incendie à Coaticook. Novembre 1880 en Alsace-Lorraine selon le journal. Son emploi et ses liens familiaux sont documentés, la date d’installati
+2 CONC on à Coaticook reste à établir.
 1 SOUR @SMLD6@
 1 SOUR @SMLD10@
 1 SOUR @SMLD11@
 1 SOUR @SMLD17@
+1 SOUR @SMLD23@
+1 SOUR @SMLD35@
+1 SOUR @SMLD36@
+1 SOUR @SMLD39@
 0 @I974266@ INDI
 1 RESN privacy
 1 NAME Jacob /BRUHMULLER/
@@ -85888,17 +86182,30 @@
 1 SOUR @SMLD18@
 1 SOUR @SMLD21@
 0 @I974270@ INDI
-1 RESN privacy
 1 NAME Catherine /BRUHMULLER/
 2 GIVN Catherine
 2 SURN BRUHMULLER
 1 SEX F
+1 BIRT
+2 DATE BET 1904 AND 1905
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD15@
+2 SOUR @SMLD1@
+2 SOUR @SMLD32@
 1 FAMC @F974333@
-1 NOTE Âgée de cinq ans en 1910 et de quinze en janvier 1920. Le journal de 1938 la nomme Catherine Cure. À distinguer de sa mère.
+1 FAMS @F974377@
+1 NOTE Âgée de cinq ans en 1910 et de quinze en janvier 1920. Le journal de 1938 la nomme Catherine Cure. À distinguer de sa mère. Catherine et Charles Cure sont inscrits comme fille et gendre chez sa mère en 1920. En 1950, à Malden, le
+2 CONC s âges et les lieux de naissance concordent pour le couple. Ligne 15, douzième année achevée selon les colonnes 26 et 27.
 1 SOUR @SMLD15@
 1 SOUR @SMLD1@
 1 SOUR @SMLD17@
 1 SOUR @SMLD18@
+1 SOUR @SMLD32@
+1 SOUR @SMLD33@
+1 SOUR @SMLD34@
+1 SOUR @SMLD40@
+1 SOUR @SMLD41@
+1 SOUR @SMLD42@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -93112,6 +93419,8 @@
 2 DATE 24 FEB 1844
 2 PLAC Hülzweiler, Sarre, Allemagne
 2 SOUR @SRSRT374@
+1 CHIL @I974512@
+1 CHIL @I974515@
 1 MARR
 2 DATE 12 JAN 1844
 2 PLAC Eppelborn, Sarre, Allemagne
@@ -94575,6 +94884,7 @@
 1 CHIL @I969486@
 1 CHIL @I969500@
 1 CHIL @I969501@
+1 CHIL @I969747@
 1 MARR
 2 DATE 1788
 2 SOUR @SBLB37@
@@ -95309,6 +95619,26 @@
 2 SOUR @SKZP17@
 1 SOUR @SKZP16@
 1 SOUR @SKZP17@
+0 @F969428@ FAM
+1 HUSB @I969748@
+1 WIFE @I969747@
+1 CHIL @I969344@
+1 CHIL @I969751@
+1 MARR
+2 DATE 30 JAN 1815
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SMWU1@
+2 SOUR @SMWU2@
+2 SOUR @SMWU3@
+1 SOUR @SMWU1@
+1 SOUR @SMWU2@
+1 SOUR @SMWU3@
+0 @F969429@ FAM
+1 HUSB @I969749@
+1 WIFE @I969750@
+1 CHIL @I969748@
+1 SOUR @SMWU1@
+1 SOUR @SMWU5@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -97466,6 +97796,29 @@
 1 SOUR @SAVS2@
 1 SOUR @SAVS6@
 1 SOUR @SAVS4@
+0 @F974376@ FAM
+1 HUSB @I974512@
+1 WIFE @I974513@
+1 CHIL @I974514@
+1 MARR
+2 DATE 6 FEB 1869
+2 PLAC Saarwellingen, Sarre, Allemagne
+2 SOUR @SSWG30035@
+2 SOUR @SSWG30036@
+1 SOUR @SSWG30035@
+1 SOUR @SSWG30036@
+0 @F974377@ FAM
+1 HUSB @I974516@
+1 WIFE @I974270@
+1 SOUR @SMLD1@
+1 SOUR @SMLD17@
+1 SOUR @SMLD18@
+1 SOUR @SMLD32@
+0 @F974378@ FAM
+1 HUSB @I974265@
+1 WIFE @I974517@
+1 SOUR @SMLD11@
+1 SOUR @SMLD39@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -131109,4 +131462,94 @@
 0 @SAVS14@ SOUR
 1 TITL Archives municipales de Sarreguemines • 11E/45, table de 1912, vue 10, ligne 225, Laroche
 1 NOTE https://archives.sarreguemines.fr/ark:/84138/3r847hk1jvxs/15afd737-19ff-4e10-8583-38bb78c12ab9
+0 @SMWU1@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, acte de mariage n° 7, p. 3 à gauche, Georg Wüßler et M. Anna Wüßler, 30 janvier 1815
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-63
+0 @SMWU2@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, table des mariages de 1815, les deux époux à la lettre W
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-70
+0 @SMWU3@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Michael Wüßler, n° 88, p. 18 à gauche, mère et marraine, juillet 1815
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-167
+0 @SMWU4@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1815, lettre W, Michael Wüßler p. 18
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-182
+0 @SMWU5@ SOUR
+1 TITL Filae • Gengenbach, 1815, mariage Wussler, contrôle du nom de la mère de Georg avec Katharina Huber. Index dérivé
+1 NOTE https://www.filae.com/search?ln=Wussler&pln=Wussler&sy=1815&ey=1815&yf=5&fn=Georg&ffn=Mathias&mfn=Katharina&mln=Huber
+0 @SSWG30030@ SOUR
+1 TITL Roland Schober • Maria Katharina Weis et Johann Rollar, seconde date à Thalexweiler, Geneal-Forum, arbre 91, I30030
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I30030&tree=tree91
+0 @SSWG30035@ SOUR
+1 TITL Roland Schober • Karl Rollar, pâtre et porte-lance, Geneal-Forum, arbre 91, I30035
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I30035&tree=tree91
+0 @SSWG30036@ SOUR
+1 TITL Roland Schober • Katharina Kockler, épouse Rollar, Geneal-Forum, arbre 91, I30036
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I30036&tree=tree91
+0 @SSWG30033@ SOUR
+1 TITL Roland Schober • Jacob Hermann Rollar, mineur, Geneal-Forum, arbre 91, I30033
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I30033&tree=tree91
+0 @SSWG18542@ SOUR
+1 TITL Roland Schober • Apollonia Rollar et Mathias Jenal, Geneal-Forum, arbre 91, I18542
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I18542&tree=tree91
+0 @SSWG19491@ SOUR
+1 TITL Roland Schober • Peter Weis, les deux unions à Saarwellingen et Schwarzenholz, Geneal-Forum, arbre 91, I19491
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I19491&tree=tree91
+0 @SSWG8848@ SOUR
+1 TITL Roland Schober • Elisabeth Weis et Sebastian Bommersbach, Geneal-Forum, arbre 91, I8848
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I8848&tree=tree91
+0 @SSWG6776@ SOUR
+1 TITL Roland Schober • Sebastian Bommersbach, menuisier, Geneal-Forum, arbre 91, I6776
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I6776&tree=tree91
+0 @SSWG36075@ SOUR
+1 TITL Roland Schober • Johann Alt et la variante Bartusch, Geneal-Forum, arbre 91, I36075
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I36075&tree=tree91
+0 @SSWG29887@ SOUR
+1 TITL Roland Schober • Johann Peter Weis et les enfants du couple Weis et Jager, Geneal-Forum, arbre 91, I29887
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I29887&tree=tree91
+0 @SKBT155@ SOUR
+1 TITL Archives diocésaines de Trèves • Inventaire de mars 2026, p. 153, Hülzweiler, Saint-Laurent, Kb 6, mariages 1829–1865
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=155
+0 @SKBT405@ SOUR
+1 TITL Archives diocésaines de Trèves • Inventaire de mars 2026, p. 403, Thalexweiler, Saint-Alban, Kb 6, mariages de 1807 et de 1820 à 1872
+1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=405
+0 @SSHZMAN@ SOUR
+1 TITL Gemeindearchiv Saarwellingen • Fach 45, Heft 6, Blatt 2, état manuscrit des pompiers de Schwarzenholz reproduit dans le livre du 125ᵉ anniversaire, 2002, p. 29, vue 31, ligne 7
+1 NOTE https://www.kfv-saarlouis.de/PDF/Festschrift/Saarwellingen/2002_Fw_Schwarzenholz_125J.pdf#page=31
+0 @SEMV39@ SOUR
+1 TITL Limédia • Metzer freies Journal, n° 178 du 2 août 1939, p. 8, colonnes 4 et 6, cérémonie de la maison de Wendel du 29 juillet et palmarès de Moyeuvre
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d6dx14tw2k0g4hpp/p8
+0 @SMLD32@ SOUR
+1 TITL NARA • Recensement de 1950, Massachusetts, Malden, Middlesex, district 23-73, feuille 15 commencée le 28 avril, logement 127, lignes 14–15 et complément 15, image 2302697
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165886%2F43290879-Massachusetts-165886-0016.jpg/full/3200,/0/default.jpg
+0 @SMLD33@ SOUR
+1 TITL U.S. Census Bureau • 1950, instructions aux agents, § 128 et 204 à 212, frontières, pays de naissance des parents et scolarité, transcription IPUMS
+1 NOTE https://usa.ipums.org/usa/voliii/inst1950.shtml
+0 @SMLD34@ SOUR
+1 TITL National Archives • Recensement de 1950, questionnaire P1 vierge, trente lignes principales et six lignes supplémentaires
+1 NOTE https://www.archives.gov/files/research/census/1950/1950-population-questionnaire.pdf#page=1
+0 @SMLD35@ SOUR
+1 TITL Ville de Coaticook • Guide du patrimoine industriel, notice 5, Niedner, 190 rue Cutting et l’atelier de la rue Saint-Paul
+1 NOTE https://www.coaticook.ca/fr/ville/documents/Guide_industrie.pdf#page=13
+0 @SMLD36@ SOUR
+1 TITL Eastern Townships Resource Centre • Tableau d’honneur des Cantons-de-l’Est, liste alphabétique, p. 12, Bruhmuller de Coaticook
+1 NOTE https://www.townshipsarchives.ca/uploads/r/eastern-townships-resource-centre/2/b/6/2b6ece1a18003f6b965476126a16ec81c46f12b21df8625d01bcad385b7803cc/ET_Honour_Roll_-_alphabetical.pdf#page=12
+0 @SMLD37@ SOUR
+1 TITL Mes Aïeux • Index Paré, mention du mariage de Paul Bruhmuller et de Cécile Paré à Coaticook en 1943
+1 NOTE https://www.mesaieux.com/genealogie/cecile_pare
+0 @SMLD38@ SOUR
+1 TITL Interment.net • Relevé du cimetière Saint-Edmond, Coaticook, noms Bj à Bz, Paul Bruhmuller, 1923–1994
+1 NOTE https://www.interment.net/data/canada/qc/stanstead/edmond/edmond_bjbz.htm
+0 @SMLD39@ SOUR
+1 TITL Généalogie des familles Paré d’Amérique • arbre spare, prénom Paul, Brühmüller et Paré, parents donnés par la généalogie
+1 NOTE https://gw.geneanet.org/spare?lang=fr&m=P&v=paul
+0 @SMLD40@ SOUR
+1 TITL U.S. Census Bureau • 1920, instructions aux agents, § 139 et 147–148, pays et province de naissance avant la guerre, transcription IPUMS
+1 NOTE https://usa.ipums.org/usa/voliii/inst1920.shtml
+0 @SMLD41@ SOUR
+1 TITL NARA • Extrait de la feuille 15 de Malden, district 23-73, 1950, lignes de Charles et Catherine
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165886%2F43290879-Massachusetts-165886-0016.jpg/866,1983,935,118/full/0/default.jpg
+0 @SMLD42@ SOUR
+1 TITL NARA • Extrait de la feuille 15 de Malden, district 23-73, 1950, ligne supplémentaire de Catherine, colonnes 25 à 27
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165886%2F43290879-Massachusetts-165886-0016.jpg/1483,3861,580,89/full/0/default.jpg
 0 TRLR
