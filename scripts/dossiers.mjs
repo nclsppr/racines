@@ -184,6 +184,14 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.equal(actesHaguenau().split('class="insee"').length-1,6);
     assert.equal(actesHaguenau().split('class="absent"').length-1,3);
     assert(actesHaguenau().includes('class="mairie"><b>70</b>21 janv.'));
+    for(const [section,key] of [[40,'PLR2'],[41,'RHB2'],[42,'PLZ4']])assert(dossiers.sarrelouis.sections[section][2].includes(key));
+    const lenzen=metiersLenzen();
+    assert(lenzen.includes(images.lenzen1800)&&lenzen.includes('47 habitants')&&lenzen.includes('>45</b>'));
+    assert.equal(lenzen.split('<dt>').length-1,5);
+    assert(article.includes('45 Schuster')&&article.includes('fonds Schleiden'));
+    assert(dossiers.sarrelouis.sections[13][2].includes('LENB6'));
+    assert(pieperKopernitz().includes(S.RHB7.url)&&dossiers.sarrelouis.sections[41][2].includes('RHB7'));
+    assert(pieperPhotographies().includes('8/78')&&dossiers.sarrelouis.sections[8][2].includes('PLU28'));
     const maldenBook=dossiers.originesleydinger.sections;
     assert(maldenBook[136][2].includes('MLD18')&&maldenBook[136][1].includes('Ledinger'));
     assert(maldenBook[198][1].includes('Elisab.')&&maldenBook[198][1].includes('pourraient'));
@@ -362,7 +370,7 @@ assert.equal(people[266].death,'');
 assert.equal(people[535].father,null);
 for (let i=1;i<=14;i++)assert(sources['PAV'+i].url.includes('/viewer/churchRegister/'));
 for (const [anchor,ref] of Object.entries({
-    registreslenzen:'PAV1',actepieper:'PLR2',filmspieper:'RHB2',volumespieper:'PLZ4',
+    registreslenzen:'PAV1',actepieper:'LENB6',filmspieper:'RHB6',volumespieper:'PLR1',
     enfantsaugustin:'PKT268',freresaugustin:'PAU16',pachtenaugustin:'PKT80',angelikabalzer:'PAU1',
     articlepachten:'PKH84',laliberte:'PAU21',bernhardwalter:'BWF1',luisewalter:'BWF3',
     lettremartin:'VSO13',bubenbach:'VSO15',forbachschmitt:'VSO16',malden:'MLD1',

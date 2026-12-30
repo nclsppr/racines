@@ -15,6 +15,21 @@ Pour trouver les chaussons de Hecker, les lecteurs de la *Saar-Zeitung* pouvaien
 
 Deux années, un seul annonceur. Ces encarts situent le commerce sans préciser qui le tient. Le registre mentionne aussi un Ludwig plus jeune. La parenté du fondateur avec Auguste, le père de Willy à Merlebach, reste à établir.
 
+## Les photographies du fonds Schleiden
+
+Au Stadtarchiv de Sarrebruck, huit des neuf notices de la série **Nl Schleiden 8/73 à 8/81** désignent le magasin de Sarrelouis. Le rattachement de la photo de groupe reste incertain. Le lien entre Ludwig et Auguste Pieper reste lui aussi à vérifier.
+
+| Cotes Nl Schleiden | Descriptions indexées |
+|---|---|
+| 8/73 et 8/76 | Débuts de la maison Ludwig Pieper vers 1900 |
+| 8/74 et 8/75 | Vue en hiver et vue aérienne, sans date dans la liste |
+| 8/77 | Magasin détruit, photographie datée approximativement de 1942. Cette estimation ne date pas la destruction. |
+| 8/78 | Groupe vers 1920. Il s’agit peut-être des propriétaires avec leurs employés. Aucun nom n’est donné. |
+| 8/79 et 8/80 | Deux vues du magasin vers 1950 |
+| 8/81 | Place du marché avec le magasin vers 1910 |
+
+[Accès municipal au catalogue](https://www.saarbruecken.de/kultur/stadtarchiv/recherche_in_den_online_findmitteln) · Les notices indexées de scopeArchiv ont pu être lues. Le lien vers le plan d’archives (ID 181872) redirigeait le 30 décembre 2026. Aucune photographie de cette série n’a été examinée. Le fonds de Karl-August Schleiden, entré en 2009, comprend des photographies achetées. On ne peut lui en attribuer la prise de vue d’après le seul nom du fonds. Voir [Unsere Archive, n° 63, 2018, p. 49](https://lav.rlp.de/fileadmin/lav/Downloads/Publikationen/Unsere_Archive/Heft_63.pdf#page=49).
+
 ## Les avis publiés à la mort de Ludwig
 
 La *Saar-Zeitung* donne à Sarrelouis le nom de **Saarlautern** qu’elle portait en 1938. Les trois encadrés ont été lus sur les images de la Bibliothèque universitaire et régionale de la Sarre, SULB, 67ᵉ année, identifiant [1776444434_1938](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1776444434_1938/manifest/).

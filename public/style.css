@@ -626,6 +626,19 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .gardens li i{border-radius:9px;height:auto;aspect-ratio:1}
 .gardens li strong{text-align:right;font-variant-numeric:tabular-nums}
 .passage .gardens p{font:400 16px/1.45 Barlow,Arial,sans-serif;text-align:left;margin:12px 6px 0}
+.lenzen-metiers{max-width:540px}
+.lenzen-metiers dl{margin:18px 0}
+.lenzen-metiers dl div{display:grid;grid-template-columns:6.2em minmax(0,1fr);align-items:center;margin:5px 0;font:500 16px/1.35 Barlow,Arial,sans-serif;text-align:left}
+.lenzen-metiers dd{margin:0;display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 2em;text-align:right;font-variant-numeric:tabular-nums}
+.lenzen-metiers i{height:10px;background:var(--muted)}
+.lenzen-metiers dl div:first-child{color:var(--link);font-weight:600}
+.lenzen-metiers dl div:first-child i{background:var(--link)}
+.lenzen-metiers>div{font:400 16px/1.4 Barlow,Arial,sans-serif;text-align:left;margin-top:14px}
+.lenzen-metiers>div a{display:inline}
+.lenzen-metiers small{display:block;color:var(--muted);font:400 14px/1.35 Barlow,Arial,sans-serif;margin-top:6px}
+.lenzen-metiers svg{width:15px;height:15px;vertical-align:middle}
+.lenzen-ligne{position:relative;display:block;overflow:hidden;aspect-ratio:6/1;margin:0 0 8px}
+.lenzen-ligne img{position:absolute;width:241%;max-width:none;height:auto;left:-74%;top:-1053%}
 .malden-outil{max-width:510px}
 .malden-quantite{margin:14px auto;text-align:left;width:min(100%,390px)}
 .malden-quantite>span{display:flex;justify-content:space-between;font-weight:600;align-items:baseline}

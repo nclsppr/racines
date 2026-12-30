@@ -1939,7 +1939,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | WUS15 | [Filae • État civil, relevés associatifs, variante Anne Wüssler au mariage de Rose Walter en 1928](https://www.filae.com/search?ln=Walter&fn=Rose&sy=1928&ey=1928&ffn=Georges&fln=Walter&pfn=Emile+Pierre&pln=Leydinger&yf=5&mfn=Anne&mln=W%C3%BCssler) | 2 |
 | WUS16 | [Filae • Louise Walter née en Allemagne en 1905, recherche par Georges Walter et Anne Wussler, filtre sur l’année 1956](https://www.filae.com/search?ln=Walter&ffn=Georges&fln=Walter&mfn=Anne&mln=Wussler&yf=5&fn=Louise&sy=1956&ey=1956) | 1 |
 | FAM5 | Témoignage de Nicolas Pieper • Carine Reif, épouse d’Emmanuel Leydinger et mère de Jonathan et Laura | 1 |
-| SAL1 | [Geneanet • Philippe Pillet, Charles Alexandre Michel, tanneur à Sarrelouis](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=charles+alexandre) | 2 |
+| SAL1 | [Geneanet • Philippe Pillet, Charles Alexandre Michel, tanneur à Sarrelouis](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=charles+alexandre) | 4 |
 | SAL2 | [Geneanet • Philippe Pillet, Angélique Augustin (Sarrelouis, 1719 − 1803)](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=angelique) | 1 |
 | SAL3 | [Geneanet • Philippe Pillet, Jacob Michel, Magareth Gudendorf et leurs dix enfants](https://gw.geneanet.org/pilou1964?lang=fr&n=michel&p=jacob) | 3 |
 | SAL4 | [Geneanet • Philippe Pillet, Jean Augustin Augustin (Dieffen, 1691 − Pachten, 1750)](https://gw.geneanet.org/pilou1964?lang=fr&n=augustin&p=jean+augustin) | 1 |
@@ -3890,8 +3890,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | PLM5 | [Geneanet • nadine35135, Suzanne dite Nanette Michel, décès en janvier](https://gw.geneanet.org/nadine35135?lang=en&n=michel&p=suzanne+dite+nanette) | 1 |
 | PLG1 | [Geneanet • nadine35135, Guillaume Pieper, frère de Gertrude](https://gw.geneanet.org/nadine35135?lang=en&n=pieper&p=guillaume) | 1 |
 | PLG2 | [Geneanet • nadine35135, Gertrude Pieper, épouse de Jacques Charles Michel](https://gw.geneanet.org/nadine35135?lang=en&n=pieper&p=gertrude) | 1 |
-| PLZ1 | [Geneanet • Philippe Pillet, Christian Pieper, cordonnier, origine proposée à Lenzen](https://gw.geneanet.org/pilou1964?lang=en&n=pieper&p=christian) | 1 |
-| PLZ2 | [Geneanet • laureu, Christian Pieper et Elisabeth Köhn](https://gw.geneanet.org/laureu?lang=en&n=pieper&p=christian) | 1 |
+| PLZ1 | [Geneanet • Philippe Pillet, Christian Pieper, cordonnier, origine proposée à Lenzen](https://gw.geneanet.org/pilou1964?lang=en&n=pieper&p=christian) | 3 |
+| PLZ2 | [Geneanet • laureu, Christian Pieper et Elisabeth Köhn](https://gw.geneanet.org/laureu?lang=en&n=pieper&p=christian) | 3 |
 | PLZ3 | [Archives ecclésiastiques de Berlin • Inventaire du 4 décembre 2025, p. 927, Lenzen, Sainte-Catherine, Gandow, doubles et limites de la table des baptêmes](https://www.landeskirchenarchivberlin.de/fileadmin/sites/bk-ekboarchiv/Fotos___Dateien/KB-Datenbank.pdf#page=927) | 2 |
 | PLZ4 | [Archives ecclésiastiques de Berlin • Inventaire du 4 décembre 2025, p. 928, Lenzen, confirmations 24156 et sépultures 24150](https://www.landeskirchenarchivberlin.de/fileadmin/sites/bk-ekboarchiv/Fotos___Dateien/KB-Datenbank.pdf#page=928) | 1 |
 | PLR1 | [Archives ecclésiastiques de Berlin • Inventaire du 4 décembre 2025, p. 1080, Rheinsberg, pertes et copies des registres 18829 et 18831](https://www.landeskirchenarchivberlin.de/fileadmin/sites/bk-ekboarchiv/Fotos___Dateien/KB-Datenbank.pdf#page=1080) | 1 |
@@ -4635,7 +4635,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | PAV6 | [Archion • Lenzen, 24140, baptêmes, 1804–1838, visionneuse sur abonnement](https://www.archion.de/de/viewer/churchRegister/347377?cHash=57c92a430c753aac36833162cccecb82) | 1 |
 | PAV7 | [Archion • Lenzen, 24147, mariages, 1804–1856, visionneuse sur abonnement](https://www.archion.de/de/viewer/churchRegister/347385?cHash=eaa57baf5a5f8d7f87d451350a07a217) | 1 |
 | PAV8 | [Archion • Lenzen, 24137, registre général, 1601–1767, visionneuse sur abonnement](https://www.archion.de/de/viewer/churchRegister/347373?cHash=673758a29a3c3f27d449c95485f6f103) | 1 |
-| PAV9 | [Archion • Rheinsberg, 18831, registre général, 1768–1795, visionneuse sur abonnement](https://www.archion.de/de/viewer/churchRegister/308824?cHash=96926eada188362dbb49bc9f65fb948b) | 1 |
+| PAV9 | [Archion • Rheinsberg, 18831, baptêmes de 1768 à 1786, mariages et sépultures de 1768 à 1786 et en 1795, visionneuse sur abonnement](https://www.archion.de/de/viewer/churchRegister/308824?cHash=96926eada188362dbb49bc9f65fb948b) | 1 |
 | PAV10 | [Archion • Rheinsberg, 18829, registre général, 1787–1795, visionneuse sur abonnement](https://www.archion.de/de/viewer/churchRegister/308825?cHash=81249de371a894f434d3567fbc313dd2) | 1 |
 | PAV11 | [Archion • Rheinsberg, 18839, mariages et sépultures, 1795–1796, visionneuse sur abonnement](https://www.archion.de/de/viewer/churchRegister/308826?cHash=3dbaa394896fdd6e75d2cfaad8d475af) | 1 |
 | PAV12 | [Archion • Rheinsberg, 18830, registre général, 1797–1802, visionneuse sur abonnement](https://www.archion.de/de/viewer/churchRegister/308827?cHash=0e14a66abffd0e03bd2d75e13dbde47b) | 1 |
@@ -4648,7 +4648,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | PKPLUS4 | [Archion • Rheinsberg, 18841, périodes distinctes des mariages et des sépultures](https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-ruppin/rheinsberg/308828?cHash=965451b51731edeb113e21151dced832) | 0 |
 | LPG06702 | [Staatsarchiv Leipzig • Fonds 21962, AS 0670-2, Rheinsberg, baptêmes, 1787–1795, notice](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=be6ad940-00e5-4e4a-8833-86253271ebc7) | 1 |
 | LPG06723 | [Staatsarchiv Leipzig • Fonds 21962, AS 0672-3, Rheinsberg, mariages, 1797–1802, notice](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=71cd047b-0248-4380-a331-31f1950f2311) | 1 |
-| LPG1168 | [Staatsarchiv Leipzig • Fonds 21962, AS 1168, Rheinsberg, baptêmes selon leipzig, 1795–1896, notice](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=4291221f-631e-44cb-9f39-bdd8dc3ec86a) | 1 |
+| LPG1168 | [Staatsarchiv Leipzig • Fonds 21962, AS 1168, Rheinsberg, notice discordante qui annonce des baptêmes de 1795 à 1896](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=4291221f-631e-44cb-9f39-bdd8dc3ec86a) | 1 |
 | LPG11721 | [Staatsarchiv Leipzig • Fonds 21962, AS 1172-1, Rheinsberg, sépultures, 1804–1856, notice](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=b06e8eb6-fd94-4812-998c-b5ed13c97909) | 0 |
 | BWF1 | [Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, naissance de Bernhard Walter en septembre 1847, n° 25, p. 255, en bas à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482249-185) | 0 |
 | BWF2 | [Staatsarchiv Freiburg • L 10 n° 1617, Berghaupten, table des naissances de 1847, Walter Bernhard, rang 34 à droite, n° 25, p. 255, et naissances de Serafina Armbruster et Leopold Repple, nᵒˢ 35 et 36 p. 259](https://www.landesarchiv-bw.de/plink/?f=5-482249-188) | 0 |
@@ -7202,6 +7202,17 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | GRM16 | [Bulletin officiel des armées • BOEM/G 328-2, VII, 7ᵉ et 12ᵉ compagnies de la 4ᵉ légion de garde républicaine mobile, vue 38](https://www.fichier-pdf.fr/2013/11/29/unites-toutes-armes-du-2-sept-1939-au-9-mai-1940/unites-toutes-armes-du-2-sept-1939-au-9-mai-1940.pdf#page=38) | 0 |
 | GRM17 | [Bulletin officiel des armées • BOEM/G 328-2, gendarmerie, table 5, p. 229, 12ᵉ compagnie de Sarreguemines puis 7ᵉ de la 20ᵉ légion, vue 6](https://www.fichier-pdf.fr/2013/11/29/unites-gendarmerie-10-mai-au-25-juin-40/unites-gendarmerie-10-mai-au-25-juin-40.pdf#page=6) | 0 |
 | RZH74 | [Insee • Fichiers des personnes décédées depuis 1970, avertissement sur les omissions et erreurs possibles](https://www.insee.fr/fr/information/4190491) | 0 |
+| PLZ13 | [Friedrich Wilhelm August Bratring • Statistisch-topographische Beschreibung der gesammten Mark Brandenburg, t. I, Berlin, 1804, p. 430, tableau de population, ligne Stadt, 2 095 habitants en 1800](https://archive.org/details/10000735bsb/page/n451/mode/1up) | 1 |
+| PLZ14 | [Friedrich Wilhelm August Bratring • Statistisch-topographische Beschreibung der gesammten Mark Brandenburg, t. I, Berlin, 1804, p. 431, Lenzen, seule ville du district, les jardins dans le fossé et le marché près de l’église](https://archive.org/details/10000735bsb/page/n452/mode/1up) | 1 |
+| PLZ15 | [Friedrich Wilhelm August Bratring • Statistisch-topographische Beschreibung der gesammten Mark Brandenburg, t. I, Berlin, 1804, p. 432, § 6 et 7, renvoi au tableau du district et liste des métiers de Lenzen en 1800](https://archive.org/details/10000735bsb/page/n453/mode/1up) | 2 |
+| LENB4 | [Brandenburgisches Landeshauptarchiv • 3 Neumärkische Kammer 11640, Lenzen, assurance contre l’incendie, 1796–1800, noms des propriétaires de maisons, notice](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1390700) | 1 |
+| LENB5 | [Brandenburgisches Landeshauptarchiv • 3 Neumärkische Kammer 11712, Lenzen, assurance contre l’incendie, 1801–1806, noms des propriétaires de maisons, notice](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1390701) | 1 |
+| LENB6 | [Brandenburgisches Landeshauptarchiv • 3 Neumärkische Kammer 11791, Lenzen, assurance contre l’incendie, 1806–1811, noms et métiers des propriétaires de maisons, notice](https://blha-recherche.brandenburg.de/de/#/details?selectedId=1390702) | 1 |
+| RHB7 | [Brandenburgisches Landeshauptarchiv • Rheinsberg, 5KB 719, vue 50 sur 247, page 46, n° 39, naissance le 12 et baptême le 19 août 1810, Cöpernitz, mère née Pieper, p. 2](https://blha-digi.brandenburg.de/rest/dfg/pdf?imageId=4E1ZRINODs#page=2) | 1 |
+| PLR8 | [Staatsarchiv Leipzig • Fonds 21962, présentation et historique du fonds, limite des microfilmages et erreurs possibles sur les dates et les registres](https://www.archiv.sachsen.de/archiv/bestand.jsp?bestandid=21962) | 1 |
+| PLR9 | [Archives ecclésiastiques de Berlin • Inventaire du 4 décembre 2025, p. 1081, Rheinsberg, baptêmes à rechercher en 18832 et 18833, lecture difficile](https://www.landeskirchenarchivberlin.de/fileadmin/sites/bk-ekboarchiv/Fotos___Dateien/KB-Datenbank.pdf#page=1081) | 1 |
+| PLU28 | [Stadtarchiv Saarbrücken • Nl Schleiden 8/73 à 8/81, vues du magasin Pieper à Sarrelouis et groupe non identifié au 8/78. Notices indexées, accès au catalogue depuis le site de la ville](https://www.saarbruecken.de/kultur/stadtarchiv/recherche_in_den_online_findmitteln) | 0 |
+| PLU29 | [Unsere Archive • N° 63, 2018, p. 49, le fonds photographique de Karl-August Schleiden à Sarrebruck, entré en 2009](https://lav.rlp.de/fileadmin/lav/Downloads/Publikationen/Unsere_Archive/Heft_63.pdf#page=49) | 0 |
 
 ## Pistes annexes
 
