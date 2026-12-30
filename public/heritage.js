@@ -89,11 +89,12 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Six histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Sept histoires à découvrir">
  <a href="#heritage-valentin"><span>1759</span>Les cent ducats du peintre de Saint-Avold ${ic('arrow')}</a>
  <a href="#heritage-rosa"><span>1796</span>Sœur Rosa et l’abbaye épargnée ${ic('arrow')}</a>
  <a href="#heritage-soeurs"><span>1887</span>Deux sœurs épousent deux frères, une piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-lea"><span>1936</span>La tante et la nièce, 193 jours d’écart. Une piste côté Liliane ${ic('arrow')}</a>
+ <a href="#heritage-august"><span>1944</span>Les 90 000 bouchons d’August, une piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-lucien"><span>1962</span>Lucien remonte. Ses camarades refusent de descendre ${ic('arrow')}</a>
  <a href="#heritage-trevisse"><span>1982</span>Le pinceau noir de Trévisse ${ic('arrow')}</a>
  </div>
@@ -170,6 +171,11 @@ function heritagePage(){
  <p class="h-digital">Neuf mois plus tôt, le samedi 13 août 1938, on trouvait Rose à la ${heritageLink('LMP8','page 5 du Messin')}. À la ${heritageLink('ASF2','page 7')}, on pouvait préparer son dimanche. À 14 heures, départ du Grand Prix des commerçants de Merlebach, avec signature obligatoire à la cantine de la mine. À 14 h 30, les joueurs de la réserve de l’AS Freyming devaient partir jouer à Béning. Un des joueurs portait le nom du mari d’Anne Walter, sœur possible de Rose. ${heritagePassage('asfreyming','Qui était le footballeur Mank ?')}</p>
  <p class="h-digital">Six ans après la fête, le journal imprime quatre fois le nom de Merlebach dans une liste de Lorrains en Norvège. Au bas de la ${heritageLink('LYG1','colonne du Messin')}, un nom qui pourrait être celui d’un frère de Rose. ${heritagePassage('alfred','Qui est cet Alfred Walter qui attend sa libération à Lyngdal ?')}</p>
  ${heritageProof('Les concours, les dix-huit naissances et la fête de Rose','BMP1 BMP3 CIV28Y YKM6 YKM21 BR4 BR5 LMP1 LMP2 RFB7 RFB8 LY3 L9 JO3 LMP8 ASF2 ASF3 LMP20 LMP21 LMP9 LMP10 RFM1 RFM2 RFM3 RFM4 RFM5 RFM7')}
+ <h3 class="h-digital" id="heritage-august" tabindex="-1">Les 90 000 bouchons d’August</h3>
+ <p class="h-digital">Sur la piste des Leydinger de Falck, on a rencontré un inventeur. Sa mère, Catherine, pourrait être la demi-sœur de Pierre Leidinger, l’ouvrier des forges de Stiring. En 1900, August Bruhmuller a seize ans. À Malden, près de Boston, le recenseur note qu’il travaille dans une fabrique de chaussures en caoutchouc. Dix ans plus tard, il travaille le bois dans une fabrique de brosses.</p>
+ <p class="h-digital">Juillet 1944. À l’arsenal de Charlestown, August a une commande de 90&nbsp;000 bouchons en bois sur les bras. L’atelier en sort 300 par jour. À ce rythme, il faudrait 300 jours de travail. August imagine une lame qui descend le long d’un guide et taille le bouchon en cône d’un seul geste. La cadence monte à ${heritagePassage('atelieraugust','1 400 par jour')}. Sur le même chantier, deux de ses fils travaillent, l’un à la peinture, l’autre à la tôlerie.</p>
+ <p class="h-digital">Et son frère Julius&nbsp;? En 1910, il est bijoutier. On le retrouve des années plus tard à la tête d’un ${heritagePassage('royalvictoria','hôtel aux Bahamas')}. Pour raccrocher cette fratrie à Falck, on dispose désormais d’un mot imprimé en bas de page dans le journal de Malden. À côté du prénom de Catherine, leur mère, on lit ${heritagePassage('malden','«&nbsp;Ledinger&nbsp;»')}.</p>
+ ${heritageProof('La famille de Malden, la commande de l’arsenal et l’hôtel de Nassau','MLD19 MLD20 MLD17 MLD22 MLD18 MLD14 MLD15 MLD16 MLD24 MV32')}
  </section>
 
  <section class="h-leaf h-mine" id="chapitre-3">

@@ -529,6 +529,7 @@ assert(!relatives[969205].baptism);
 assert.equal(relatives[969111].baptism,'4 décembre 1686');
 assert.equal(kinship.get(5028).get(969102).role,'Union');
 assert(!relatives[960024].died);
+assert(relatives[960024].note.includes('Ledinger')&&relatives[960024].note.includes('reste à établir'));
 assert.equal(relatives[967034].birthName,'GRIMM');
 assert.equal(relatives[960046].born,'1826');
 assert.equal(relatives[967045].born,'août 1891');

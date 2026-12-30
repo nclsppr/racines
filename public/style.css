@@ -531,7 +531,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .mothers-list>div{color:var(--muted);font:400 14px/1.4 Barlow,sans-serif}
 .mothers-list>div a{display:inline}
 @media(max-width:420px){.mothers-list table{font-size:14px}.mothers-list th,.mothers-list td{padding-inline:2px}.mothers-list td:last-child{width:29%}}
-#heritage-soeurs,#heritage-lea{margin-top:42px;padding-top:24px;border-top:1px solid var(--line)}
+#heritage-soeurs,#heritage-lea,#heritage-august{margin-top:42px;padding-top:24px;border-top:1px solid var(--line)}
 .ill-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;text-align:left;margin:16px 0 0}
 .ill-cols b{font:600 19px/1.2 var(--big)}
 .ill-cols a{margin:4px 0 10px;font-size:15px}
@@ -614,6 +614,17 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .gardens li i{border-radius:9px;height:auto;aspect-ratio:1}
 .gardens li strong{text-align:right;font-variant-numeric:tabular-nums}
 .passage .gardens p{font:400 16px/1.45 Barlow,Arial,sans-serif;text-align:left;margin:12px 6px 0}
+.malden-outil{max-width:510px}
+.malden-quantite{margin:14px auto;text-align:left;width:min(100%,390px)}
+.malden-quantite>span{display:flex;justify-content:space-between;font-weight:600;align-items:baseline}
+.malden-quantite>div{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:clamp(2px,1vw,6px);margin-top:5px}
+.malden-quantite i{aspect-ratio:3/4;background:currentColor;clip-path:polygon(5% 0,95% 0,95% 18%,82% 18%,69% 100%,31% 100%,18% 18%,5% 18%);color:var(--link)}
+.malden-quantite:first-of-type i{color:var(--muted)}
+.malden-outil small,.malden-hotel figcaption{display:block;color:var(--muted);font:400 15px/1.45 Barlow,Arial,sans-serif}
+.malden-hotel{max-width:590px;margin:20px auto}
+.malden-hotel img{width:100%;height:auto;display:block;margin-bottom:8px}
+.malden-hotel figcaption a{color:var(--link);font-weight:600}
+.malden-hotel svg{vertical-align:middle;width:15px;height:15px}
 .morgenster-rang{display:grid;grid-template-columns:repeat(6,1fr);gap:10px 6px;margin:17px auto 12px;max-width:440px;color:var(--link)}
 .morgenster-rang svg{display:block;width:100%;height:auto}
 .morgenster-rang .variante{color:#ae5d2f}

@@ -176,6 +176,13 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const [,book,i] of rescue.matchAll(/data-dossier="(\\w+)" data-section="(\\d+)"/g))
       assert(dossiers[book].sections[i],book+' · '+i);
     assert(dossiers.originesleydinger.sections[137][2].includes('MLD12'));
+    assert(article.includes('id="heritage-august"')&&article.includes('data-section="196"')&&article.includes('data-section="197"'));
+    const maldenBook=dossiers.originesleydinger.sections;
+    assert(maldenBook[136][2].includes('MLD18')&&maldenBook[136][1].includes('Ledinger'));
+    assert(maldenBook[198][1].includes('Elisab.')&&maldenBook[198][1].includes('pourraient'));
+    assert(maldenSupplement(197).includes(images.royalvictoria));
+    assert.equal(maldenSupplement(196).split('<i></i>').length,18);
+    for(const n of [136,196,197,198,199,200])assert(familyDocument('originesleydinger',n).includes(e(S[({136:'MLD18',196:'MLD19',197:'MLD17',198:'MLD27',199:'MLD14',200:'MLD21'})[n]].url)));
     assert(dossiers.parentsrose.sections[412][2].includes('ABLH10'));
     assert(dossiers.muller.sections[10][2].includes('APCH1'));
     assert(article.includes(S.PPM18.url)&&article.includes(S.LMP20.url));
@@ -352,7 +359,7 @@ for (const [anchor,ref] of Object.entries({
     enfantsaugustin:'PKT268',freresaugustin:'PAU16',pachtenaugustin:'PKT80',angelikabalzer:'PAU1',
     articlepachten:'PKH84',laliberte:'PAU21',bernhardwalter:'BWF1',luisewalter:'BWF3',
     lettremartin:'VSO13',bubenbach:'VSO15',forbachschmitt:'VSO16',malden:'MLD1',
-    melrose:'MLD6',coaticook:'MLD11',mullermathieu:'PMH1',merchen:'GHM1',
+    melrose:'MLD6',coaticook:'MLD11',atelieraugust:'MLD19',royalvictoria:'MLD17',westernland:'MLD27',silverstreet:'MLD14',soeursmalden:'MLD17',mullermathieu:'PMH1',merchen:'GHM1',
     beninghamann:'GHM13',moulinhamann:'GHM62',gaspardfrison:'GHM77'
 })){
   const [book,i]=passagesDirects[anchor];

@@ -7178,6 +7178,22 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MGS32 | [Historisch Centrum Limburg • Heerlen, 016-NT2, carnets des contrôleurs de population, 1912–1958](https://historischcentrumlimburg.nl/bronnen/archieven/archieven-heerlen?mivast=1540&mizig=210&miadt=62&miview=inv2&milang=nl&micode=016-NT2) | 2 |
 | PFD67 | [Archives de Paris • 18D 524, vue 18, n° 1175, décès de Jeanne Marie Louise Rouault, épouse Rufin, le 13 juin 1978](https://archives.paris.fr/_recherche-images/show/427270/image/304391/17/1630,1941,1355,451/1290,/0/default.jpg) | 0 |
 | PFD68 | [Archives de Paris • D2M8 620, zone de Montrouge, 1936, vue 3, bas du feuillet 1535, ménage au 5 allée des Violettes](https://archives.paris.fr/_recherche-images/show/21575/image/21505/2/167,1870,1350,309/1350,/0/default.jpg) | 0 |
+| MLD14 | [NARA • Malden, 8 juin 1900, T623/662, district 847, feuille 11A, p. 101, lignes 12 à 20, les neuf personnes du 1 Silver Street](https://archive.org/details/12thcensusofpopu662unit/page/n544/mode/1up) | 0 |
+| MLD15 | [NARA • Malden, 22 avril 1910, T624/601, district 904, feuille 16A, p. 123, lignes 3 à 11, William et Catherine avec sept enfants](https://archive.org/details/13thcensus1910po601unit/page/n1206/mode/1up) | 0 |
+| MLD16 | [NARA • Malden, T624/601, district 904, feuille 15B, lignes 59 à 62, August, Anna et leur foyer en 1910](https://archive.org/details/13thcensus1910po601unit/page/n1205/mode/1up) | 0 |
+| MLD17 | [Malden Evening News • 22 novembre 1938, une, col. 6, Julius J. Bruhmuller, le Royal Victoria et ses huit frères et sœurs, rouleau 133, vue 160](https://drive.google.com/file/d/18jbBmQIZWEntBcKeZL3gqgGvUc61ZahE/view) | 0 |
+| MLD18 | [Malden Evening News • 8 avril 1941, p. 4, col. 4, décès de William N. Bruhmuller, nom de sa mère, rouleau 142, vue 433](https://drive.google.com/file/d/1VEo_txyF1RbQRntg3MG22K_Sbw7F4Vwv/view) | 0 |
+| MLD19 | [Malden Evening News • 10 juillet 1944, p. 2, col. 4, Maplewood, l’outil d’Augustus J. Bruhmuller, rouleau 153, vue 442](https://drive.google.com/file/d/1GjP5lBrFWEYAEjrpD_XfQJywPorsLFcJ/view) | 0 |
+| MLD20 | [Malden Evening News • 23 mars 1959, p. 7, col. 3, August Joseph Bruhmuller et l’arsenal de Charlestown, rouleau 211, vue 621](https://drive.google.com/file/d/1bttThc6OCaZfoWNwsScMaqSxxb1-tTZh/view) | 0 |
+| MLD21 | [Malden Evening News • 22 mai 1972, p. 3, col. 5–6, décès de Roger A. Vint, époux d’Anna Bruhmuller, rouleau 264, vue 516](https://drive.google.com/file/d/1loMfWTQQfbptdAS5qIkNyJmxPCuZH59F/view) | 0 |
+| MLD22 | [Library of Congress • Detroit Publishing Co., The Royal Victoria, Nassau, vers 1901, LC-DIG-det-4a06262, aucune restriction de publication connue](https://www.loc.gov/item/2016800848/) | 0 |
+| MLD23 | [Répertoire du patrimoine culturel du Québec • Les usines des frères Niedner, de Montréal à Coaticook, fiche 212473](https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=212473&methode=consulter&type=bien) | 0 |
+| MLD24 | [Thomas W. Breu • Fiche de Catherine Leidinger, DPF0452, 4 janvier 2005, parents inconnus et mariage sans commune. Même recherche que MLD3](https://www.thower.de/pdfs/ahn/pers/04/0452.pdf#page=1) | 0 |
+| MLD25 | [NARA • RG 36, M237, bobine 501, n° 1464, Westernland, Anvers–New York, 2 décembre 1886, vue 822](https://archive.org/details/passengerlistsof0501unit/page/n822/mode/1up) | 0 |
+| MLD26 | [NARA • RG 36, M237, bobine 501, n° 1464, serment du capitaine du Westernland, vue 823](https://archive.org/details/passengerlistsof0501unit/page/n823/mode/1up) | 0 |
+| MLD27 | [NARA • RG 36, M237, bobine 501, n° 1464, Westernland, vue 832, lignes 453 à 457, destination Chicago](https://archive.org/details/passengerlistsof0501unit/page/n832/mode/1up) | 0 |
+| MLD28 | [NARA • Germans to America, 1746067, fichiers CIR0603.GRM.Y5097 et HDRSDAT, voyage 00080943, index sous Bruhwitler](https://catalog.archives.gov/id/1746067) | 0 |
+| MLD29 | [Thomas W. Breu • Fiche de Wilhelm Brühmüller, DPF0451, 4 janvier 2005, naissance proposée en octobre 1853](https://www.thower.de/pdfs/ahn/pers/04/0451.pdf#page=1) | 0 |
 
 ## Pistes annexes
 
