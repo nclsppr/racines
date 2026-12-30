@@ -70,6 +70,11 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       if(a.dossier)assert(dossiers[a.dossier[0]].sections[a.dossier[1]],a.q);
     }
     assert.deepEqual(dossiers.muller.sections[passagesDirects.bernardprintz[1]][2].slice(0,3),['PMT1','PMT2','PMT3']);
+    assert(article.includes('id="heritage-mayenne"')&&article.includes('21 h 30')&&article.includes('11 h 30'));
+    for(const k of ['AVM1','AVM2','AVM3'])assert(article.includes(e(S[k].url)));
+    assert.deepEqual(passagesDirects.pavemorin,['sarre',234]);
+    assert.deepEqual(passagesDirects.albertlouis,['originesbreyer',162]);
+    for(const id of ['JTR47','JTR48','JTR60','JTR61','JTR32','JTR34'])assert(dossiers.originesbreyer.sections[162][2].includes(id));
     assert(suitePieper[67]&&pieperVoyages(67).includes('47 fois sur 48'));
     assert.deepEqual(vente1939.map(r=>r[0]),[1,2,3,4,5,6,7,8,9,10,12,14]);
     assert(vente1939.every(r=>r.length===9&&r.every(Number.isInteger)));
@@ -394,7 +399,7 @@ for(const [alias,keys] of Object.entries({
   lignequinze:['MLD32','MLD41','MLD42'],frontierescure:['MLD32','MLD1','MLD15'],ethelparker:['MLD11','MLD36'],deuxusines:['MLD23','MLD35'],
   portelance:['SHZMAN','SWG30035'],nocesrollar:['KBT155','KBT405'],dixjoursweis:['SWG8848','SWG19491'],palmareswendel:['EMV39','EMV3'],
   mariemerker:['AVS15','AVS16','AVS22','AVS26'],soeursmuller:['AVS18','AVS19','AVS20','AVS23'],
-  deuxjosephleger:['AVE1','AVE5','AVE6'],ruedefrance:['AVE2','AVE3','AVE4','AVE11','AVE12','AVE13'],rouerug:['RUG10','RUG26','RUG27'],
+  deuxjosephleger:['AVE1','AVE5','AVE6'],ruedefrance:['AVE2','AVE3','AVE4','AVE11','AVE12','AVE13'],pavemorin:['AVM1','AVM2','AVM3','AVE13','AVF30','AVF31','AVF32'],rouerug:['RUG10','RUG26','RUG27'],
   horlogersavre:['AVS1','AVS2'],temoindessin:['AVS2','AVS4','AVS10','AVS13','AVS14'],troiscorbeil:['AVS3','AVS5'],
   nocesavre:['AVR1','AVF1','AVF2'],trouzler:['AVF5','AVF8'],neuffritz:['AVR6','AVR7'],cousinsavre:['AVF11','AVF12'],
   corbeilfritz:['AVF21','AVR12'],amelieleger:['AVF17','AVF27'],parrainmarcus:['SFT61','SFT68'],

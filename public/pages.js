@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026','Les deux heures du petit-fils de l’horloger','Deux tables donnent la même date. À Mayenne, la déclaration du père permet de remonter quatorze heures plus tôt, chez l’imprimeur et la brodeuse.','pavemorin'],
+ ['31 décembre 2026','Deux fois la même ligne','Le même mineur inscrit deux fois au 5 de la Neustraße ? Deux petites abréviations ont disparu entre les annuaires de 1953 et 1964.','albertlouis'],
  ['31 décembre 2026','Les deux Bernard du 4 rue de la Chine','Le père et le fils, tous deux de Saint-Avold, meurent à Paris à sept ans d’intervalle ou presque. Un seul mot corrige les deux dates.','bernardprintz'],
  ['31 décembre 2026','Après trois ans à égalité','À Sarrelouis en 1939, le barème sépare filles et garçons au premier salaire. Sur 48 comparaisons, une seule déroge aux 10 %.','bareme1939'],
  ['30 décembre 2026','Les dix-huit ans de services de Joseph','Entre les gardes Pitois et Bur, les trois prénoms du père présumé de Liliane. Dix-sept pages plus tôt, le décret qui lui décerne la Médaille militaire.','medaillejoseph'],
  ['30 décembre 2026','Les neuf enfants d’Élise','Une lettre manque au nom de la probable médaillée d’argent de L’Hôpital. À Haguenau, sa belle-sœur semble avoir reçu le bronze.','medailleelise'],
- ['30 décembre 2026','Le grand-père du dessus','Dans la maison de Kenneth, cinq ans, le conducteur de tramway habite à l’étage. Une passion transmise côté Bruhmuller, sur la piste de Lucien.','tramwayken'],
- ['30 décembre 2026','La rue de Jakob Mohr','Une institutrice et une vendeuse au numéro 15. Au numéro 4, un employé du tramway. Une rue de la Sarre en 23 noms à l’automne 1926.','ruedejakob'],
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

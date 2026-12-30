@@ -1389,11 +1389,14 @@ relative_death_refs.update({974538:['BCM1'],974571:['BCM16','BCM17']})
 relative_birth_refs.update({974264:['MLD14'],974517:['MLD49'],974561:['MLD16'],974562:['MLD16','MLD47'],974563:['MLD43'],974564:['MLD43'],974565:['MLD43'],974566:['MLD43'],974567:['MLD50'],974568:['MLD43']})
 relative_death_refs.update({974264:['MLD20'],974517:['MLD49'],974562:['MLD48'],974563:['MLD44'],974564:['MLD55'],974565:['MLD44'],974568:['MLD55'],974567:['MLD50']})
 relative_birth_refs[965758]=['JTR4']
+relative_birth_refs[974573]=['AVE13','AVM1','AVF30']
+relative_birth_refs[974574]=relative_death_refs[974574]=['AVM1']
+relative_death_refs[974576]=['AVE13']
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969751 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546) and not 970118<=i<=970162 and not birth) and not death)
+            and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575) and not 970118<=i<=970162 and not birth) and not death)
     if i in (974563,974564,974565,974566,974568):
         event('RESI','1950','Revere, Massachusetts, États-Unis',['MLD43'])
     if i==974565:
@@ -1404,6 +1407,13 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
             text_line(2,'PLAC','Kennebunkport, Maine, États-Unis')
             text_line(2,'NOTE',limits+' heures déclarées dans le rapport annuel.')
             cite([report_ref],2)
+    if i in (974510,974573):
+        event('RESI','12 MAY 1897','Mayenne (Mayenne)',['AVM1'])
+        text_line(2,'NOTE','Au Pavé Morin, dans la déclaration de naissance de leur fils Marcel.')
+    if i==974574:
+        event('EVEN','6 MAY 1924','Le Mans (Sarthe)',['AVM1'])
+        text_line(2,'TYPE','Mariage mentionné en marge de la naissance')
+        text_line(2,'NOTE','Prénoms lus Juliette Renée. Nom de l’épouse à confirmer avant de créer sa fiche.')
     if i==974510:
         raw('1 EVEN')
         raw('2 TYPE Appel au service militaire')
@@ -1568,6 +1578,13 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Hospitalisation')
         text_line(2,'NOTE','Hôpital mixte, fracture du troisième orteil droit. P 23019 donne le numéro 25 et P 13806 le 251.')
     if i==974452:occupation(job,['BIS1'],'6 SEP 1740')
+    elif i==974573:
+        occupation('Tisseuse',['AVE13'],'DEC 1895','Saint-Rémy-sur-Avre (Eure-et-Loir)')
+        occupation('Brodeuse',['AVM1'],'12 MAY 1897','Mayenne (Mayenne)')
+    elif i==974575:occupation(job,['AVE13'],'DEC 1895','Saint-Rémy-sur-Avre (Eure-et-Loir)')
+    elif i==974510:
+        occupation('Typographe',['AVE2','AVE11','AVE13'])
+        occupation('Imprimeur',['AVM1'],'12 MAY 1897','Mayenne (Mayenne)')
     elif i==902107:
         occupation('Cloutier',['PMH17','PMH18'])
         occupation('Journalier',['PMT1','PMT2'],'','Paris 20ᵉ')
@@ -2024,6 +2041,9 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','Union proposée à vérifier dans le registre. Jour et lieu non établis.')
     if f in (974396,974397):
         text_line(1,'NOTE','Couple recensé à Bar-le-Duc. Identification de la sœur Camus à confirmer par le mariage.')
+    if f==974398:
+        event('MARR',refs=['AVM1','AVE13','AVF31'])
+        text_line(2,'NOTE','Époux dans l’acte du fils. L’index suggère 1896, vérifier le jour et le lieu dans le registre.')
     if f in (974386,974387):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Époux nommés dans les actes. Date et lieu du mariage à rechercher.')
@@ -2392,6 +2412,9 @@ assert '2 DATE 7 DEC 1868' in records['@I974509@'] and '2 DATE 2 FEB 1865' in re
 assert '2 DATE 1 JUN 2012' in records['@I974565@'] and records['@I974565@'].count('2 TYPE Bénévolat au Seashore Trolley Museum')==2
 assert '2 DATE 26 MAR 1975' in records['@I974517@'] and '1 WIFE @I974517@' in records['@F974395@']
 assert '1 MARR' not in records['@F974394@']
+assert '1 MARR Y' in records['@F974398@'] and '1 CHIL @I974574@' in records['@F974398@']
+assert '2 DATE 11 MAY 1897' in records['@I974574@'] and '2 DATE 18 OCT 1948' in records['@I974574@']
+assert '1 OCCU Brodeuse' in records['@I974573@']
 assert '2 STAT challenged' in records['@I974564@'] and '2 STAT challenged' not in records['@I974568@']
 assert '1 MARR' not in records['@F13@']
 for n in (205,411,412,415,823,824,1648,678,685,694,1389,1390,2710):

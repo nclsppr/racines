@@ -1836,3 +1836,12 @@ main :focus:not(:focus-visible){outline:none}
 .vente-1939 .exception>*{background:var(--raised);color:var(--link);font-weight:600}
 .vente-1939>a{display:inline-flex;align-items:center;color:var(--link);gap:6px;min-height:44px}
 @media(max-width:390px){.vente-1939 table{font-size:14px}.heritage .h-comptoir{font-size:15px}}
+/* Les deux heures du 11 et du 12 mai 1897 */
+.heures-marcel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:24px auto;text-align:center;padding:18px 0 14px;border-block:1px solid var(--line);font:400 16px/1.35 Barlow,Arial,sans-serif}
+.heures-marcel svg{display:block;color:var(--link);margin:0 auto 10px;width:min(78%,108px);height:auto}
+.heures-marcel strong,.heures-marcel span{display:block}
+.heures-marcel strong{font:600 26px/1.15 var(--big);color:var(--link);font-variant-numeric:tabular-nums}
+.heures-marcel span{margin-top:4px}
+.heures-marcel>div+div{border-left:1px solid var(--line)}
+.heures-marcel figcaption,.heritage .heures-marcel figcaption{grid-column:1/-1;margin:16px auto 0;color:var(--muted);max-width:43ch;font:400 15px/1.45 Barlow,Arial,sans-serif}
+.heures-marcel a{color:var(--link);text-decoration:underline;text-underline-offset:3px}

@@ -7827,6 +7827,14 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | PMT1 | [Archives de Paris • Paris 20ᵉ, V4E 8014, acte n° 4480 du 24 décembre 1891, lot 4409 à 4566, vue 10, en haut à droite, Bernard Muller fils](https://archives.paris.fr/_recherche-images/show/397748/image/274869/9/full/3160,/0/default.jpg) | 0 |
 | PMT2 | [Archives de Paris • Paris 20ᵉ, V4E 10758, acte n° 3542 du 25 août 1898, lot 3342 à 3574, vue 27, en haut à gauche, Bernard Muller père](https://archives.paris.fr/_recherche-images/show/411140/image/288261/26/full/3190,/0/default.jpg) | 0 |
 | PMT3 | [Archives de l’AP-HP • Guide des fonds de l’hôpital Tenon, p. 1, le 4 rue de la Chine et le nom de l’hôpital depuis 1879](https://blogs.aphp.fr/wp-content/blogs.dir/113/files/2024/06/Tenon.pdf) | 0 |
+| AVM1 | [AD Mayenne • Mayenne, 4 E 179/105, 5 Mi 938, vue 51, acte n° 238 du 12 mai 1897, page de droite au milieu, naissance et mentions marginales de Marcel Étienne Fritz](https://archives.lamayenne.fr/archives-en-ligne/ark:/37963/r12603eyyclk/AD53_5MI_0938_004_0051.JPG?context=ead2::FRAD053_2NUM200_M_RM_de-450) | 0 |
+| AVM2 | [AD Mayenne • Mayenne, 4 E 179/105, vue 142, table annuelle des naissances de 1897, n° 84 de la table, acte n° 238](https://archives.lamayenne.fr/archives-en-ligne/ark:/37963/r12603eyyclk/AD53_5MI_0938_004_0142.JPG?context=ead2::FRAD053_2NUM200_M_RM_de-450) | 0 |
+| AVM3 | [AD Mayenne • Mayenne, 4 E 335/22, naissances 1893–1902, vue 19, quatrième ligne de gauche, Fritz Marcel Étienne, colonne « Dates des actes »](https://archives.lamayenne.fr/archives-en-ligne/ark:/37963/r12641kpfehk/147_4E335_22_21_0019.JPG?context=ead2::FRAD053_2NUM200_M_RM_de-488) | 0 |
+| AVF30 | [Filae • Index de l’état civil d’Eure-et-Loir, Alexandrine Augustine Oursel née en 1874, critères Louis et Mallet. L’acte reste à lire](https://www.filae.com/search?ln=Oursel&fn=Alexandrine&ffn=Louis&mln=Mallet&sy=1873&ey=1875&yf=5) | 0 |
+| AVF31 | [Filae • Index de l’état civil d’Eure-et-Loir, mariage recherché en 1896 sous Oursel et Fritz. La date exacte reste à vérifier](https://www.filae.com/search?ln=Oursel&fn=Alexandrine&pln=Fritz&sy=1896&ey=1896&yf=5) | 0 |
+| AVF32 | [Filae • Index des actes de l’Eure et de l’Eure-et-Loir, recherche sous Mallet et Oursel. Amélie Antoinette figure comme mère](https://www.filae.com/search?ln=Mallet&fn=Amelie&pln=Oursel&sy=1845&ey=1895&yf=5) | 0 |
+| JTR60 | [SULB • Annuaire de 1964, Friedrichweiler, p. 371, vue 379, col. 2, les deux lignes Louis Albert au 5 de la Neustraße](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1843358085_1964/files/images/00000379.tif/836,493,770,68/770,/0/default.jpg) | 0 |
+| JTR61 | [SULB • Annuaire de 1964, Friedrichweiler, p. 371, vue 379, col. 3, Margareta Trunzler au 3 et Nikolaus Trunzler au 1](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1843358085_1964/files/images/00000379.tif/1642,1771,733,71/733,/0/default.jpg) | 0 |
 
 ## Pistes annexes
 

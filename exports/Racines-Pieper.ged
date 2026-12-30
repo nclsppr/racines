@@ -83307,11 +83307,14 @@
 1 FAMC @F964249@
 2 STAT challenged
 1 FAMS @F974302@
-1 NOTE Le relevé le donne pour fils de Nikolaus et Maria Baltus. Dans l’index du récit de Pierre Lorson il est le beau-frère de l’auteur. Le Johann de la Neustraße en 1953 n’est pas identifié avec certitude.
+1 NOTE Le relevé le donne pour fils de Nikolaus et Maria Baltus. Dans l’index du récit de Pierre Lorson il est le beau-frère de l’auteur. Le Johann de la Neustraße en 1953 n’est pas identifié avec certitude. Une veuve Margareta Trunz
+2 CONC ler figure au 3 en 1964, ce qui concorde avec le décès de Johann en 1956. Un second couple Johann et Margaretha reste à écarter.
 1 SOUR @SJTR34@
 1 SOUR @SJTR33@
 1 SOUR @SJTR30@
 1 SOUR @SJTR48@
+1 SOUR @SJTR61@
+1 SOUR @SJTR32@
 0 @I974206@ INDI
 1 NAME Margarethe /LORSON/
 2 GIVN Margarethe
@@ -83326,11 +83329,15 @@
 2 SOUR @SJTR29@
 2 SOUR @SJTR30@
 1 FAMS @F974302@
-1 NOTE Margareta chez Peter Burg, Marguerite dans les souvenirs de son frère Pierre. Au printemps 1945 ils se retrouvent à Friedrichweiler, où elle lui présente ses quatre enfants.
+1 NOTE Margareta chez Peter Burg, Marguerite dans les souvenirs de son frère Pierre. Au printemps 1945 ils se retrouvent à Friedrichweiler, où elle lui présente ses quatre enfants. La veuve du n° 3 en 1964 pourrait être Margarethe. Au mê
+2 CONC me numéro en 1953, on lit Johann Trunzler. Un autre Johann avait épousé Margaretha Kiefer. Un registre de population permettrait de vérifier le nom de naissance de la veuve.
 1 SOUR @SJTR29@
 1 SOUR @SJTR30@
 1 SOUR @SJTR28@
 1 SOUR @SJTR34@
+1 SOUR @SJTR48@
+1 SOUR @SJTR61@
+1 SOUR @SJTR32@
 0 @I974207@ INDI
 1 NAME Barbara /TRUNZLER/
 2 GIVN Barbara
@@ -83345,13 +83352,14 @@
 1 FAMC @F964249@
 2 STAT challenged
 1 NOTE Sœur probable de Johann. Elle a vingt-trois jours quand meurt son frère aîné, selon le relevé. Son mari et son fils portent le nom d’Albert Louis. L’annuaire de 1953 donne deux mineurs de ce nom au 5 de la Neustraße, sans cite
-2 CONC r Barbara.
+2 CONC r Barbara. En 1964, deux lignes identiques reprennent le nom et le métier des deux Albert à la même adresse, sans distinguer le père du fils.
 1 SOUR @SJTR33@
 1 SOUR @SJTR44@
 1 SOUR @SJTR45@
 1 SOUR @SJTR47@
 1 SOUR @SJTR35@
 1 SOUR @SJTR37@
+1 SOUR @SJTR60@
 0 @I974208@ INDI
 1 NAME Maria /REMARK/
 2 GIVN Maria
@@ -85602,6 +85610,11 @@
 2 GIVN Étienne Victor
 2 SURN FRITZ
 1 SEX M
+1 RESI
+2 DATE 12 MAY 1897
+2 PLAC Mayenne (Mayenne)
+2 SOUR @SAVM1@
+2 NOTE Au Pavé Morin, dans la déclaration de naissance de leur fils Marcel.
 1 EVEN
 2 TYPE Appel au service militaire
 2 DATE 13 NOV 1894
@@ -85621,17 +85634,17 @@
 2 SOUR @SAVF20@
 1 OCCU Typographe
 2 SOUR @SAVE2@
-2 SOUR @SAVE10@
 2 SOUR @SAVE11@
-2 SOUR @SAVE8@
-2 SOUR @SAVF18@
-2 SOUR @SAVF19@
-2 SOUR @SAVF20@
-2 SOUR @SAVE12@
 2 SOUR @SAVE13@
+1 OCCU Imprimeur
+2 DATE 12 MAY 1897
+2 PLAC Mayenne (Mayenne)
+2 SOUR @SAVM1@
 1 FAMC @F974374@
+1 FAMS @F974398@
 1 NOTE Le matricule 337 donne les prénoms, les parents et le métier du fils de Jean et Amélie, recensé en 1891. Son beau-frère Jean Émile Lesueur était déjà typographe en 1887. Appelé le 13 novembre 1894. En 1919, Étienne se retire a
-2 CONC u Mans. Les bans des 22 et 29 décembre 1895 annoncent son mariage avec Alexandrine Augustine Oursel, tisseuse de Saint-Rémy. Il fête ses 23 ans entre les deux publications. Retrouver la célébration pour établir la date des noces.
+2 CONC u Mans. Les bans des 22 et 29 décembre 1895 annoncent son mariage avec Alexandrine Augustine Oursel, tisseuse de Saint-Rémy. Il fête ses 23 ans entre les deux publications. L’index oriente vers 1896. Le jour et le lieu des noces res
+2 CONC tent à vérifier. Le 12 mai 1897, Étienne présente son fils Marcel à la mairie de Mayenne. Il se déclare imprimeur et habite au Pavé Morin. Alexandrine est expressément désignée comme son épouse.
 1 SOUR @SAVE2@
 1 SOUR @SAVE10@
 1 SOUR @SAVE11@
@@ -85641,6 +85654,8 @@
 1 SOUR @SAVF20@
 1 SOUR @SAVE12@
 1 SOUR @SAVE13@
+1 SOUR @SAVM1@
+1 SOUR @SAVF31@
 0 @I974511@ INDI
 1 NAME Marie /MÜLLER/
 2 GIVN Marie
@@ -86947,6 +86962,87 @@
 1 NOTE Émile dans le ménage Legrand en 1896, Émile Lucien, dix ans, en 1901. L’acte de naissance reste à retrouver.
 1 SOUR @SBCM11@
 1 SOUR @SBCM12@
+0 @I974573@ INDI
+1 NAME Alexandrine Augustine /OURSEL/
+2 GIVN Alexandrine Augustine
+2 SURN OURSEL
+1 SEX F
+1 RESI
+2 DATE 12 MAY 1897
+2 PLAC Mayenne (Mayenne)
+2 SOUR @SAVM1@
+2 NOTE Au Pavé Morin, dans la déclaration de naissance de leur fils Marcel.
+1 BIRT
+2 DATE ABT 1874
+2 SOUR @SAVE13@
+2 SOUR @SAVM1@
+2 SOUR @SAVF30@
+1 OCCU Tisseuse
+2 DATE DEC 1895
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVE13@
+1 OCCU Brodeuse
+2 DATE 12 MAY 1897
+2 PLAC Mayenne (Mayenne)
+2 SOUR @SAVM1@
+1 FAMC @F974399@
+1 FAMS @F974398@
+1 NOTE Tisseuse de 21 ans, elle habite avec son père à Saint-Rémy-sur-Avre en décembre 1895. Sa mère est déjà morte. En mai 1897, la naissance de Marcel la donne brodeuse de 22 ans à Mayenne, au Pavé Morin. Les deux âges concordent av
+2 CONC ec 1874, année donnée par l’index.
+1 SOUR @SAVE13@
+1 SOUR @SAVM1@
+1 SOUR @SAVF30@
+1 SOUR @SAVF31@
+0 @I974574@ INDI
+1 NAME Marcel Étienne /FRITZ/
+2 GIVN Marcel Étienne
+2 SURN FRITZ
+1 SEX M
+1 EVEN
+2 DATE 6 MAY 1924
+2 PLAC Le Mans (Sarthe)
+2 SOUR @SAVM1@
+2 TYPE Mariage mentionné en marge de la naissance
+2 NOTE Prénoms lus Juliette Renée. Nom de l’épouse à confirmer avant de créer sa fiche.
+1 BIRT
+2 DATE 11 MAY 1897
+2 PLAC Mayenne (Mayenne)
+2 SOUR @SAVM1@
+1 DEAT
+2 DATE 18 OCT 1948
+2 PLAC Lanvallay (Côtes-d’Armor)
+2 SOUR @SAVM1@
+1 FAMC @F974398@
+1 NOTE Né au Pavé Morin le 11 mai à 21 h 30. Son père le présente le lendemain à 11 h 30. En marge, mariage le 6 mai 1924 au Mans et décès le 18 octobre 1948 à Lanvallay, alors dans les Côtes-du-Nord. On lit Juliette Renée. Le nom d
+2 CONC e son épouse reste à vérifier dans le registre du Mans.
+1 SOUR @SAVM1@
+1 SOUR @SAVM2@
+1 SOUR @SAVM3@
+0 @I974575@ INDI
+1 NAME Louis Félix /OURSEL/
+2 GIVN Louis Félix
+2 SURN OURSEL
+1 SEX M
+1 OCCU Journalier
+2 DATE DEC 1895
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVE13@
+1 FAMS @F974399@
+1 NOTE En décembre 1895, sa fille Alexandrine, tisseuse, habite avec lui à Saint-Rémy-sur-Avre. Les deux publications donnent les deux prénoms du père.
+1 SOUR @SAVE13@
+0 @I974576@ INDI
+1 NAME Amélie Antoinette /MALLET/
+2 GIVN Amélie Antoinette
+2 SURN MALLET
+1 SEX F
+1 DEAT
+2 DATE BEF 22 DEC 1895
+2 SOUR @SAVE13@
+1 FAMS @F974399@
+1 NOTE Les deux publications de décembre 1895 la disent décédée. La seconde permet de lire son nom sans la marque qui couvre une partie de la première.
+1 SOUR @SAVE13@
+1 SOUR @SAVF30@
+1 SOUR @SAVF32@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -99542,6 +99638,24 @@
 1 SOUR @SBCM8@
 1 SOUR @SBCM9@
 1 SOUR @SBCM10@
+0 @F974398@ FAM
+1 HUSB @I974510@
+1 WIFE @I974573@
+1 MARR Y
+2 SOUR @SAVM1@
+2 SOUR @SAVE13@
+2 SOUR @SAVF31@
+2 NOTE Époux dans l’acte du fils. L’index suggère 1896, vérifier le jour et le lieu dans le registre.
+1 CHIL @I974574@
+1 SOUR @SAVE12@
+1 SOUR @SAVE13@
+1 SOUR @SAVM1@
+1 SOUR @SAVF31@
+0 @F974399@ FAM
+1 HUSB @I974575@
+1 WIFE @I974576@
+1 CHIL @I974573@
+1 SOUR @SAVE13@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -133853,4 +133967,28 @@
 0 @SPMT3@ SOUR
 1 TITL Archives de l’AP-HP • Guide des fonds de l’hôpital Tenon, p. 1, le 4 rue de la Chine et le nom de l’hôpital depuis 1879
 1 NOTE https://blogs.aphp.fr/wp-content/blogs.dir/113/files/2024/06/Tenon.pdf
+0 @SAVM1@ SOUR
+1 TITL AD Mayenne • Mayenne, 4 E 179/105, 5 Mi 938, vue 51, acte n° 238 du 12 mai 1897, page de droite au milieu, naissance et mentions marginales de Marcel Étienne Fritz
+1 NOTE https://archives.lamayenne.fr/archives-en-ligne/ark:/37963/r12603eyyclk/AD53_5MI_0938_004_0051.JPG?context=ead2::FRAD053_2NUM200_M_RM_de-450
+0 @SAVM2@ SOUR
+1 TITL AD Mayenne • Mayenne, 4 E 179/105, vue 142, table annuelle des naissances de 1897, n° 84 de la table, acte n° 238
+1 NOTE https://archives.lamayenne.fr/archives-en-ligne/ark:/37963/r12603eyyclk/AD53_5MI_0938_004_0142.JPG?context=ead2::FRAD053_2NUM200_M_RM_de-450
+0 @SAVM3@ SOUR
+1 TITL AD Mayenne • Mayenne, 4 E 335/22, naissances 1893–1902, vue 19, quatrième ligne de gauche, Fritz Marcel Étienne, colonne « Dates des actes »
+1 NOTE https://archives.lamayenne.fr/archives-en-ligne/ark:/37963/r12641kpfehk/147_4E335_22_21_0019.JPG?context=ead2::FRAD053_2NUM200_M_RM_de-488
+0 @SAVF30@ SOUR
+1 TITL Filae • Index de l’état civil d’Eure-et-Loir, Alexandrine Augustine Oursel née en 1874, critères Louis et Mallet. L’acte reste à lire
+1 NOTE https://www.filae.com/search?ln=Oursel&fn=Alexandrine&ffn=Louis&mln=Mallet&sy=1873&ey=1875&yf=5
+0 @SAVF31@ SOUR
+1 TITL Filae • Index de l’état civil d’Eure-et-Loir, mariage recherché en 1896 sous Oursel et Fritz. La date exacte reste à vérifier
+1 NOTE https://www.filae.com/search?ln=Oursel&fn=Alexandrine&pln=Fritz&sy=1896&ey=1896&yf=5
+0 @SAVF32@ SOUR
+1 TITL Filae • Index des actes de l’Eure et de l’Eure-et-Loir, recherche sous Mallet et Oursel. Amélie Antoinette figure comme mère
+1 NOTE https://www.filae.com/search?ln=Mallet&fn=Amelie&pln=Oursel&sy=1845&ey=1895&yf=5
+0 @SJTR60@ SOUR
+1 TITL SULB • Annuaire de 1964, Friedrichweiler, p. 371, vue 379, col. 2, les deux lignes Louis Albert au 5 de la Neustraße
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1843358085_1964/files/images/00000379.tif/836,493,770,68/770,/0/default.jpg
+0 @SJTR61@ SOUR
+1 TITL SULB • Annuaire de 1964, Friedrichweiler, p. 371, vue 379, col. 3, Margareta Trunzler au 3 et Nikolaus Trunzler au 1
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1843358085_1964/files/images/00000379.tif/1642,1771,733,71/733,/0/default.jpg
 0 TRLR
