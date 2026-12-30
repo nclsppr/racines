@@ -1373,13 +1373,13 @@ people.extend([
  (965740,964245,True,'Johann','TRUNTZLER','M',('18 FEB 1802',DIFF_TR),('24 AUG 1880',''),'','JGT6 JGT4 JGT5 JTR4','Peter Burg écrit Johann Trunzler et donne Johanna Bersal pour mère de leur fils Nikolaus, mineur à Differten. Les dates de Johann viennent de l’arbre de Grathwohl.'),
  (965741,None,False,'Johanna','BERSAL','F',('28 MAR 1815',DIFF_TR),('25 MAR 1887',''),'','JGT7 JGT6 JTR4','Johanna figure sous son nom de naissance dans la notice de sa belle-fille Anna Maria Lorson. Le relevé de Grathwohl situe son décès trois jours avant ses 72 ans.'),
  (965742,964246,True,'Nikolaus','TRUNZLER','M',('14 JUN 1846',DIFF_TR),None,'Mineur','JTR4 JGT8 JGT9 JTR11 JTR9','À Differten, le relevé de Friedrichweiler le dit mineur. On retrouve en Moselle trois naissances en cherchant Nicolas Trunzler et Anne Marie Lorsong. L’année de naissance approximative du père, 1846, concorde.'),
- (965743,None,False,'Anna Maria','LORSON','F',('28 JUN 1844',FRW_TR),('17 NOV 1917',''),'','JTR4 JGT9 JGT8 JTR11','Fille de Peter Lorson et de Barbara Lorson selon Peter Burg. Les recherches à Petite-Rosselle donnent à la mère des trois filles la forme Anne Marie Lorsong, avec un g final.'),
+ (965743,974339,True,'Anna Maria','LORSON','F',('28 JUN 1844',FRW_TR),('17 NOV 1917',''),'','JTR4 JTR32 JGT9 JGT8 JTR11','Fille de Peter Lorson et de Barbara Lorson selon Peter Burg. Les recherches à Petite-Rosselle donnent à la mère des trois filles la forme Anne Marie Lorsong, avec un g final.'),
  (965744,964247,True,'Georges','TRUNZLER','M',('10 JAN 1882',FRW_TR),None,'Mineur, ancien soldat de la Légion étrangère','JTR2 JTR1 JTR3 JTR4 JGT10 JGT8 JTR7 JTR15 JTR16 JTR20','À Jœuf, Georges est naturalisé le 20 février 1923. La feuille le nomme « Geroges », rectifié en Georges dans le répertoire. Elle donne aussi la date et le lieu de naissance de son fils Pierre Émile. Les deux dates coïncident avec celles de Georg et de Peter Emil chez Peter Burg, qui indique le métier de mineur et le nom de sa femme. Le décret ne nomme ni ses parents ni son épouse. En avril, la publication des bans d’un machiniste du même nom et de Catherine Julienne Reuland à Jœuf ouvre une piste. Il manque le mariage pour les identifier.'),
  (965745,964253,True,'Victorine','KREBS','F',('9 JAN 1888','Créhange'),None,'Domestique','JTR4 JTR10 JTR12 JTR8 JTR7','Viktorina dans le relevé de Friedrichweiler, domestique à Saint-Avold. La recherche par Jean Michel Krebs et Anne Lauer à Créhange retrouve une naissance en 1888. La date complète vient du relevé sarrois. Un arbre mentionne aussi un divorce, sans date vérifiée.'),
  (965746,964248,True,'Nikolaus','TRUNZLER','M',('7 FEB 1910',''),None,'','JTR4 JTR2','Le relevé de Friedrichweiler le place avant Peter Emil. Seul ce dernier apparaît sur la feuille de 1923. L’absence de Nikolaus dans le décret ne renseigne pas sur son sort.'),
  (965747,964248,True,'Pierre Émile','TRUNZLER','M',('13 MAR 1911',FRW_TR),None,'','JTR2 JTR3 JTR4 JTR17 JTR18 JTR19','Le décret de 1923 établit qu’il est le fils de Georges. Le lien avec Victorine Krebs repose sur le relevé de Peter Burg. Sous le prénom Peter Emil, celui-ci indique un mariage le 19 août 1933 à Jœuf, puis un divorce le 30 octobre 1946 devant le tribunal de Briey. L’épouse reste à identifier. On ignore si l’Émile Trunzler de onze ans dont parle le journal de juillet 1922 est le fils de Georges.'),
  (965748,964247,True,'Nikolaus','TRUNZLER','M',('19 NOV 1870',DIFF_TR),('1926',''),'','JTR4 JGT8','Il porte le prénom de son père. Le relevé de Friedrichweiler donne son mariage avec Maria Baltus en octobre 1895.'),
- (965749,None,False,'Maria','BALTUS','F',('5 DEC 1867',FRW_TR),('1937',''),'','JTR4 JTR33 JTR35 JTR37','Probablement la veuve Maria Trunzler au n° 67 à Friedrichweiler en 1927. Le nom du mineur inscrit au même numéro est aussi celui de son gendre Albert Louis selon le relevé de Peter Burg.'),
+ (965749,None,False,'Maria','BALTUS','F',('5 DEC 1867',FRW_TR),('1937',''),'','JTR4 JTR33 JTR45 JTR44 JTR35 JTR37','Probablement la veuve Maria Trunzler au n° 67 à Friedrichweiler en 1927. Le nom du mineur inscrit au même numéro est aussi celui de son gendre Albert Louis selon le relevé de Peter Burg.'),
  (965750,964247,True,'Barbara','TRUNZLER','F',('24 MAR 1872',DIFF_TR),('6 JUN 1872',''),'','JTR4 JGT8','Le relevé sarrois mentionne deux petites filles du même prénom dans la famille. Celle-ci meurt à deux mois.'),
  (965751,964247,True,'Maria','TRUNZLER','F',('16 APR 1873',''),('6 APR 1874',''),'','JTR4 JGT8','Elle meurt dix jours avant son premier anniversaire selon Peter Burg. Une autre Maria naît en 1877.'),
  (965752,964247,True,'Georg','TRUNTZLER','M',('10 JAN 1875',WA),('10 JUN 1876',WA),'','JGT11 JGT8 JGT10 JTR4','Kurt Grathwohl distingue deux Georg nés le 10 janvier, à sept ans d’écart. Le premier, mort à dix-sept mois, manque dans la liste des huit enfants de Peter Burg. Son existence reste à vérifier sur l’acte.'),
@@ -1388,8 +1388,8 @@ people.extend([
  (965755,964247,True,'Barbe','TRUNZLER','F',('7 AUG 1879','Petite-Rosselle'),('9 AUG 1972',''),'','JTR11 JTR9 JTR4 JTR5','Barbara dans le relevé sarrois, née à Saint-Charles. Le relevé mosellan retrouve Barbe et Élisabeth la même année. Les deux actes restent à comparer.'),
  (965756,None,False,'Johann Peter','LORSON','M',('16 FEB 1877',''),('2 SEP 1938',''),'Mineur et ouvrier forestier','JTR4','Il serait le frère cadet de Johann Lorson. Peter Burg donne les mêmes parents aux deux époux des sœurs Trunzler.'),
  (965757,964247,True,'Élisabeth','TRUNZLER','F',('1879','Petite-Rosselle'),('20 APR 1881',''),'','JTR11 JTR9 JGT12 JTR4 JTR5','1879 dans les résultats de la recherche par les deux parents et chez Grathwohl. Peter Burg donne 1880 pour la naissance et le 20 avril 1881 pour le décès. Le rapprochement et l’année restent à vérifier.'),
- (965758,964247,True,'Anna Maria','TRUNZLER','F',('1 FEB 1884',FRW_TR),('APR 1959',''),'','JTR4 JTR32 JTR36 JGT8','Le même relevé donne le 25 avril 1959 chez les Trunzler et le 5 chez les Remark. Date de naissance, parents et mariage concordent. La veuve Anna Remark du n° 68 en 1927 pourrait être elle. Vérifier le registre des décès.'),
- (965759,None,False,'Johann','REMARK','M',('20 JUL 1880',''),('20 APR 1911',FRW_TR),'Mineur','JTR4 JTR32','Le relevé le dit fils de Peter Remark et Anna Burg. Il meurt cinquante-quatre jours après Johann Josef, le dernier des trois enfants de son ménage.'),
+ (965758,964247,True,'Anna Maria','TRUNZLER','F',('1 FEB 1884',FRW_TR),('APR 1959',''),'','JTR4 JTR32 JTR46 JTR36 JGT8','Le même relevé donne le 25 avril 1959 chez les Trunzler et le 5 chez les Remark. Date de naissance, parents et mariage concordent. La veuve Anna Remark du n° 68 en 1927 pourrait être elle. Vérifier le registre des décès.'),
+ (965759,974342,True,'Johann','REMARK','M',('20 JUL 1880',''),('20 APR 1911',FRW_TR),'Mineur','JTR4 JTR32','Le relevé le dit fils de Peter Remark et Anna Burg. Il meurt cinquante-quatre jours après Johann Josef, le dernier des trois enfants de son ménage.'),
  (965760,None,False,'Jean Michel','KREBS','M',('ABT 1846',''),None,'','JTR12 JTR10 JTR4','Johann Michel dans le relevé de Friedrichweiler. L’année approchée vient du résultat de la recherche par Anne Lauer à Créhange en 1888.'),
  (965761,None,False,'Anne','LAUER','F',None,None,'','JTR10 JTR4 JTR12','Peter Burg donne Anna Lauer pour mère de Viktorina. On retrouve Victorine en cherchant les deux parents sous leurs prénoms français.'),
 ])
@@ -2264,16 +2264,17 @@ people.extend([
  (965843,964278,True,'Apolonia','MANG','F',None,None,'','SFT37 SFT238','Le baptême est en septembre 1616. Le jour pourrait se lire 29. Les deux filles que le prêtre évoque en 1635 restent anonymes.'),
  (965844,964278,True,'Bartholomäus','MANG','M',None,None,'','SFT40','Son prénom tient sur deux lignes du tableau des baptêmes. La date semble être le 22 août. Une surcharge touche le jour.'),
  (965845,964278,True,'Georg','MANG','M',None,None,'','SFT46 SFT71','La mère de ce Georg est Anna Frischmann. Un autre Georg est baptisé en 1643, fils d’Elisabeth Santer.'),
- (965846,2704,False,'Barbara','MANG','F',None,None,'','SFT55 SFT205 SFT238','Baptisée l’année suivant le mariage de ses parents. Le registre ne nomme aucune des deux filles de Philipp Mang mortes en 1635.'),
+ (965846,2704,False,'Barbara','MANG','F',None,None,'','SFT55 SFT205 SFT238 SFT73','Baptisée l’année suivant le mariage de ses parents. Le prénom paraît une seconde fois en 1644. Le registre ne nomme aucune des deux filles de Philipp Mang mortes en 1635.'),
  (965847,2704,False,'Jacob','MANG','M',None,None,'','SFT61 SFT64 SFT215 SFT237 SFT238 SFT101 SFT103 SFT107 SFT111 SFT121','Le premier des deux baptêmes au nom de Jacobus. Aucun décès de Jacob fils de Philipp n’a été identifié entre les deux baptêmes aux vues 237 et 238. Les cinq baptêmes du couple Mang et Perger de 1665 à 1674 restent à part. Hans Finkh est inscrit comme parrain. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu.'),
  (965848,2704,False,'Jacob','MANG','M',None,None,'','SFT64 SFT61 SFT215 SFT237 SFT238 SFT101 SFT103 SFT107 SFT111 SFT121','Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain. Aucun décès de Jacob fils de Philipp n’a été identifié entre les deux baptêmes aux vues 237 et 238. Les cinq baptêmes du couple Mang et Perger de 1665 à 1674 restent à part. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu.'),
+ (974281,2704,True,'Barbara','MANG','F',None,None,'','SFT73 SFT55 SFT238','Première inscription à droite, vue 73. On lit Barb., Philipp Mang et, semble-t-il, Elsa Santerin. Le 11 est visible, le mois manque. Ce deuxième baptême ne permet pas de dater le décès de Barbara baptisée en 1632.'),
  (965849,2704,False,'Georg','MANG','M',None,None,'','SFT71 SFT46','Sous le millésime 1643, la première des deux inscriptions du 22 février nomme Georgius, fils de Philipp et d’Elisabeth.'),
 ])
 unions.append((964278,5408,965841,None,None,'SFT33 SFT37 SFT40 SFT46 SFT205 SF3855'))
 tyrol_baptisms={
  965842:('6 DEC 1614','SFT33'),965843:('SEP 1616','SFT37'),965844:('AUG 1622','SFT40'),
  965845:('19 APR 1627','SFT46'),965846:('30 AUG 1632','SFT55'),965847:('10 JUL 1635','SFT61'),
- 965848:('14 FEB 1637','SFT64'),965849:('22 FEB 1643','SFT71')
+ 965848:('14 FEB 1637','SFT64'),965849:('22 FEB 1643','SFT71'),974281:('1644','SFT73')
 }
 
 # Les deux doubles noces de 1740 et 1774 à Völklingen, d’après les relevés de Rudolf Klein.
@@ -2888,17 +2889,68 @@ people.extend([
  (974202,974300,False,'Christian Wilhelm','RUG','M',('4 FEB 1874',VO),('8 MAR 1949',''),'Chaudronnier, maître forgeron','RUGS1 RUG1 RUG4 RUG5 RUG12 RUG13 RUGA4','Christian raconte les visites à sa grand-mère. Sa marraine serait Margaretha Karolina Forster, épouse de Paul Trunzler. Le récit sur la panne à Gerhard et la notice sur son intervention à Victoria pourraient décrire deux épisodes distincts.'),
  (974203,None,False,'Karoline Sophie','DIENER','F',('8 APR 1877','Bischmisheim (Sarre)'),('9 JUN 1933','Kölln (Sarre)'),'','RUGS1 RUG1 RUGA4 RUG12','Karl rapporte que sa mère aidait Christian le soir en calcul et en orthographe.'),
  (974204,974301,False,'Karl Ludwig','RUG','M',('5 OCT 1901',''),('19 JUN 1985','Püttlingen (Sarre)'),'Pasteur et historien','RUGA4 RUGS1 RUGP RUGA3 RUGA7 RUGA9 RUG4 RUG5 RUG13 RUGC','Né à Obervölklingen selon les archives évangéliques et Schlimm, à Püttlingen selon la ville. Il a dessiné la chambre de son arrière-grand-mère et conservé dans ses souvenirs la voix de son père. Citoyen d’honneur de Püttlingen le 11 décembre 1981.'),
- (974205,964249,True,'Johann','TRUNZLER','M',('28 MAR 1901',''),('20 JAN 1956',''),'','JTR34 JTR33 JTR30','Le relevé le donne pour fils de Nikolaus et Maria Baltus. Dans l’index du récit de Pierre Lorson il est le beau-frère de l’auteur.'),
+ (974205,964249,True,'Johann','TRUNZLER','M',('28 MAR 1901',''),('20 JAN 1956',''),'','JTR34 JTR33 JTR30 JTR48','Le relevé le donne pour fils de Nikolaus et Maria Baltus. Dans l’index du récit de Pierre Lorson il est le beau-frère de l’auteur. Le Johann de la Neustraße en 1953 n’est pas identifié avec certitude.'),
  (974206,None,False,'Margarethe','LORSON','F',('1902',''),('1995',''),'','JTR29 JTR30 JTR28 JTR34','Margareta chez Peter Burg, Marguerite dans les souvenirs de son frère Pierre. Au printemps 1945 ils se retrouvent à Friedrichweiler, où elle lui présente ses quatre enfants.'),
- (974207,964249,True,'Barbara','TRUNZLER','F',('15 JUN 1899',''),('22 APR 1977',''),'','JTR33 JTR35 JTR37','Sœur probable de Johann. Le relevé la donne pour épouse d’Albert Louis. Un mineur de ce nom est inscrit au même numéro que la veuve Maria Trunzler en 1927.'),
+ (974207,964249,True,'Barbara','TRUNZLER','F',('15 JUN 1899',''),('22 APR 1977',''),'','JTR33 JTR44 JTR45 JTR47 JTR35 JTR37','Sœur probable de Johann. Elle a vingt-trois jours quand meurt son frère aîné, selon le relevé. Son mari et son fils portent le nom d’Albert Louis. L’annuaire de 1953 donne deux mineurs de ce nom au 5 de la Neustraße, sans citer Barbara.'),
  (974208,964252,True,'Maria','REMARK','F',('17 DEC 1906',''),None,'','JTR4','Aînée du foyer Remark et Trunzler selon la notice R1.6.5.9.4.8 de Friedrichweiler.'),
  (974209,964252,True,'Elisabetha','REMARK','F',('15 SEP 1908',''),None,'','JTR4','Deuxième des trois enfants dans le relevé de Friedrichweiler.'),
+ (974282,964249,True,'Nikolaus','TRUNZLER','M',('8 JAN 1896',''),('8 JUL 1899',''),'','JTR33','Le premier enfant du relevé meurt à trois ans et demi, vingt-trois jours après la naissance de Barbara.'),
+ (974283,964249,True,'Maria','TRUNZLER','F',('25 SEP 1902',''),('12 MAR 1958',''),'','JTR33','Le relevé distingue Maria, mariée en février 1924, de la dernière enfant du couple, Maria Agnes.'),
+ (974284,None,False,'Johann Joseph','LORSON','M',('15 SEP 1898',''),('7 NOV 1978',''),'','JTR33','Époux de Maria Trunzler, fils de Johann Lorson et de Margarethe Reinstädtler d’après Peter Burg.'),
+ (974285,964249,True,'Joseph Nikolaus','TRUNZLER','M',('24 DEC 1907',''),None,'','JTR33 JTR34','Le relevé donne son entrée à l’école le 1ᵉʳ avril 1914 et sa sortie le 31 mars 1922.'),
+ (974286,964249,True,'Nikolaus','TRUNZLER','M',('30 MAR 1905',''),None,'','JTR33 JTR48','Le prénom du premier enfant réapparaît en 1905. Mariage indiqué à Bisten en 1930. L’annuaire de 1953 ne donne pas l’âge du Nikolaus de la Neustraße.'),
+ (974287,964249,True,'Anna','TRUNZLER','F',('27 OCT 1906',''),None,'','JTR33','Sixième enfant dans le relevé. Sa tante Anna Maria, épouse Remark, est née en 1884.'),
+ (974288,964249,True,'Viktor','TRUNZLER','M',('17 OCT 1909',''),None,'','JTR33 JTR34 JTR48','Entrée à l’école le 1ᵉʳ avril 1916 selon le relevé. Le serrurier de mine de 1953 porte le même nom. L’annuaire ne cite pas les parents.'),
+ (974289,964249,True,'Maria Agnes','TRUNZLER','F',('15 OCT 1913',''),None,'','JTR33','La neuvième enfant de la liste est donnée pour épouse de Friedrich Theodor Bersin en 1936.'),
  (974210,964252,True,'Johann Josef','REMARK','M',('23 MAR 1910',''),('25 FEB 1911',''),'','JTR4','Le plus jeune des trois enfants du foyer Remark et Trunzler. Son père meurt moins de deux mois plus tard selon le même relevé.'),
 ])
 unions.extend([
  (974300,974201,974200,'8 AUG 1867',VO,'RUG1 RUG5 RUGA9'),
  (974301,974202,974203,'29 NOV 1900','Bischmisheim (Sarre)','RUG1 RUGA4'),
  (974302,974205,974206,None,None,'JTR34 JTR30 JTR29'),
+ (974334,974284,974283,'5 FEB 1924',None,'JTR33'),
+])
+
+# Friedrichweiler. Filiations proposées par les foyers de Peter Burg.
+# La marque du contrat de 1768 ne suffit pas à identifier la veuve.
+people.extend([
+ (974400,974345,True,'Clemens','LORSON','M',('1695',''),('30 SEP 1760',FRW_TR),'','JTR50 JTR54','Clément chez Nicolas Motte, qui lui attribue la première maison du village en 1726. Quatre enfants du foyer sont situés dans la forêt avant cette date.'),
+ (974401,None,False,'Anna Maria','REMARQUE','F',('1698',''),('19 DEC 1763',FRW_TR),'','JTR50','Fille de Johannes Remark et de Maria Georgia Bourbon selon Peter Burg. Le relevé fait naître ses quatre premiers enfants dans la forêt.'),
+ (974402,974335,True,'Johannes Nikolaus','LORSON','M',('OCT 1725',''),('27 DEC 1763',FRW_TR),'','JTR50 JTR51','Son parrain et sa marraine sont eux aussi indiqués dans la forêt. Le relevé donne le 15 octobre dans le foyer des parents et le 16 dans le sien.'),
+ (974403,None,False,'Barbara','DREYSTADT','F',('4 APR 1722',DIFF_TR),('31 DEC 1781',FRW_TR),'','JTR50 JTR51 JTR54 JTR55','Dreystat chez Peter Burg, Dreistadt dans le contrat de 1768. La veuve de Johannes Nikolaus pourrait être la femme qui a fait une croix, mais le nom de son époux manque.'),
+ (974404,974336,True,'Johannes Martin','LORSON','M',('18 APR 1756',DIFF_TR),('3 NOV 1820',FRW_TR),'Cultivateur','JTR51 JTR52 JTR53','Le mari de Margarethe Zang serait le septième enfant. Le forgeron de Differten, son aîné de six ans, porte les mêmes prénoms.'),
+ (974405,None,False,'Margarethe','ZANG','F',('24 AUG 1755',SC),('23 DEC 1825',FRW_TR),'','JTR52','Fille de Peter Zang et Anna Renckes, citée comme mère de Jakob au foyer L1.4.7.'),
+ (974406,974337,True,'Jakob','LORSON','M',('9 FEB 1792',FRW_TR),('21 NOV 1841',FRW_TR),'Cultivateur','JTR52 JTR53 JTR32','Jakob est associé à Anna Maria Remarque au mariage du 28 décembre 1815. Cet acte permettrait de comparer les noms des deux couples de parents.'),
+ (974407,974340,True,'Anna Maria','REMARQUE','F',None,None,'','JTR52 JTR53 JTR32','Même mariage et mêmes parents, mais le relevé hésite entre Überherrn le 22 septembre 1791 et Friedrichweiler en 1792. Les deux indications sont à contrôler.'),
+ (974408,974338,True,'Peter','LORSON','M',('13 NOV 1817',FRW_TR),('23 DEC 1879',''),'Cultivateur, mineur','JTR32 JTR53','Fils de Jakob et d’Anna Maria Remark. Les deux époux de 1843 portent le même nom de famille.'),
+ (974409,None,False,'Barbara','LORSON','F',('7 APR 1817',FRW_TR),('12 JUL 1878',''),'','JTR32 JTR53','Fille de Nikolaus Lorson et d’Elisabeth Renkes. Une mention de départ aux États-Unis reste à vérifier.'),
+ (974410,None,False,'Johannes','REMARK','M',('21 FEB 1761',FRW_TR),('11 MAR 1841',FRW_TR),'','JTR52','Peter Burg le dit fils de Johannes Michael Remark et de Katharina Zipp. Les deux époux de 1906 pourraient descendre de lui.'),
+ (974411,None,False,'Anna Elisabeth','FETICK','F',('22 AUG 1770','Überherrn (Sarre)'),('15 JAN 1827',FRW_TR),'','JTR52 JTR53','Le nom de la mère s’écrit aussi Fetique au mariage de sa fille avec Jakob Lorson.'),
+ (974412,974340,True,'Bernhard','REMARK','M',('10 SEP 1803',FRW_TR),('11 SEP 1842',''),'','JTR52 JTR53','Neuvième enfant du foyer R1.6.5. Le relevé place son décès le lendemain de ses trente-neuf ans.'),
+ (974413,None,False,'Katharina','RENKES','F',('29 DEC 1807',SC),None,'','JTR53 JTR32','Le relevé donne Bernhard Remark pour premier mari et Paul Ahr pour second.'),
+ (974414,974341,True,'Peter','REMARK','M',('26 FEB 1836',FRW_TR),None,'','JTR32 JTR53','Le foyer R1.6.5.9.4 le dit fils de Bernhard Remark et de Katharina Renkes.'),
+ (974415,None,False,'Anna','BURG','F',('19 OCT 1836',FRW_TR),('12 MAR 1907',''),'','JTR32','Fille de Michel Burg et de Margarethe Dreystadt. Le relevé lui donne Johann pour huitième enfant.'),
+ (974416,974336,True,'Johannes Martin','LORSON','M',('17 APR 1750',FRW_TR),('25 OCT 1819',DIFF_TR),'Forgeron','JTR51 JTR52','Jumeau de Maria selon le relevé. Il épouse Anna Katharina Müller en 1779. Son frère homonyme se marie en 1784.'),
+ (974417,None,False,'Anna Katharina','MÜLLER','F',('1755',''),None,'','JTR51 JTR52','Le foyer L1.4.3 la distingue de Margarethe Zang, épouse de l’autre Johannes Martin.'),
+ (974420,None,False,'Angelika','KLEIN','F',('10 JUN 1747',HO),('21 MAR 1816',FRW_TR),'','JTR52 JTR51 JTR54','Le décès de Bernhard Lorson en janvier 1789 et le remariage d’Angelika avec Jean Mohr en 1792 en font une candidate pour la veuve Bernard Lourson du cahier de doléances. La liste omet son prénom et son nom de naissance.'),
+ (974421,974345,True,'Bernhard','LORSON','M',('9 FEB 1704','Avril'),None,'','JTR50','Frère de Clément et parrain de son neveu Bernhardinus en 1728. Le relevé situe son décès à Felsberg sans en donner l’année.'),
+ (974422,None,False,'Gaspard','LORSON','M',('2 FEB 1661','Mettet (Belgique)'),('12 OCT 1720','Avril'),'','JTR50','Caspar ou Gaspard dans le relevé de Peter Burg. Père présumé de Clément et de Bernhard, né à Avril en 1704.'),
+ (974423,None,False,'Marie','LHUILIER','F',('ABT 1666',''),None,'','JTR50','Fille de Jean Lhuilier et d’Anne Barbier selon le relevé. La date de mars 1720 suit le nom de sa mère et reste à vérifier.'),
+ (974419,974336,True,'Bernhard','LORSON','M',('29 NOV 1748',''),('21 JAN 1789',FRW_TR),'','JTR51 JTR52','Le neveu du Bernhard né en 1728. Son parrain est appelé Bernhard Lorsong dans le relevé. À son mariage avec Angelika Klein le 15 mai 1769, le relevé cite un témoin nommé Caspar Louis.'),
+ (974418,974335,True,'Bernhardinus','LORSON','M',('15 JUN 1728',FRW_TR),('15 SEP 1796',FRW_TR),'','JTR50 JTR51 JTR54 JTR57 JTR58','Le premier des enfants de Clément et d’Anna Maria situé à Friedrichweiler. En février 1762 il a trente-trois ans et son neveu homonyme treize. Entre les deux, l’âge favorise l’oncle. Le parrain de ce dernier est aussi un Bernhard Lorson. La croix de 1768 reste à identifier.'),
+])
+unions.extend([
+ (974335,974400,974401,'29 AUG 1719',None,'JTR50'),
+ (974336,974402,974403,'21 FEB 1746',None,'JTR50 JTR51'),
+ (974337,974404,974405,'9 NOV 1784',None,'JTR51 JTR52'),
+ (974338,974406,974407,'28 DEC 1815',None,'JTR52 JTR53'),
+ (974339,974408,974409,'20 NOV 1843',None,'JTR32 JTR53'),
+ (974340,974410,974411,'10 NOV 1789','Bisten (Sarre)','JTR52'),
+ (974341,974412,974413,'25 FEB 1829',None,'JTR52 JTR53'),
+ (974342,974414,974415,'14 JAN 1863',None,'JTR32'),
+ (974343,974416,974417,'9 NOV 1779',None,'JTR51 JTR52'),
+ (974344,974419,974420,'15 MAY 1769',None,'JTR51 JTR52'),
+ (974345,974422,974423,None,None,'JTR50'),
 ])
 
 # Deux Elisabeth possibles. Seul l’acte de 1831 attribue des parents à l’enfant.

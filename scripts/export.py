@@ -85,7 +85,7 @@ marriage_refs.update({10:['KG7','KG8','LB1'],21:['KG9','KG10','SF1'],43:['SF2','
  344:['SF7'],345:['SF9'],346:['SF12','SF13'],347:['KG28','KG29'],348:['HZ348','HZ696'],677:['TJ1354','TJ1355'],
  690:['SF10'],692:['SF15','SF16','KG26','KG27'],693:['SF20','SF14'],695:['KG27','KG28'],1382:['SF17','SF18'],1383:['SF28','SF19'],708:['VH10'],709:['VH12','VH13'],710:['VH11','BK1'],1355:['TJ1355','TJ2710'],
  2766:['SF28','SF32','SF37'],2689:['TJ5378','TJ5379'],5532:['SF29','SF33'],11065:['SF29','SF30'],22128:['SF29']})
-marriage_refs.update({1352:['MNG68','SFB283','SFB260','SF3823','SF3824','SFW4'],2704:['SFT205','SF3855','SF3856'],2705:['SFB257','SFB202'],43290:['SFR1','SFB363','SFR7']})
+marriage_refs.update({1352:['MNG68','MNG71','SFB283','SFB260','SF3823','SF3824','SFW4'],2704:['SFT205','SF3855','SF3856'],2705:['SFB257','SFB202'],43290:['SFR1','SFB363','SFR7']})
 marriage_refs.update({337:['KG31','KG32','SFB193','SFK158','SFP60'],693:['SFL16','SFK155','SF20','SF14'],674:['SFB86','SF3600','SF3601'],675:['SFB194','SF3617','SFP62'],1382:['SF17','SFP79','SFL15'],2764:['SFB235','SFL24'],2765:['SFP79'],5530:['SFL32','SFP79','SFP122'],5548:['SFP79','SFP124','SF3620'],11057:['SFL39'],11061:['SFL39','SFSCH9'],22192:['SFL42','SFP80','SF3628'],44385:['SFL47','SFP126']})
 # Les dates des généalogies sarroises restent à vérifier dans les registres.
 for n,p in ppl.items():
@@ -1308,7 +1308,11 @@ for num,keys in {
     965758:'JTR4 JTR32',965759:'JTR4 JTR32',965749:'JTR33 JTR4',
     974200:'RUGS1 RUG1',974201:'RUGS1 RUG1',974202:'RUGS1 RUG1',
     974203:'RUGS1 RUG1',974204:'RUGS1 RUGA4 RUGP',974205:'JTR34 JTR33',
-    974206:'JTR29 JTR30',974207:'JTR33'
+    974206:'JTR29 JTR30',974207:'JTR33',965743:'JTR4 JTR32',
+    **{i:'JTR33' for i in range(974282,974290) if i not in (974285,974288)},
+    974285:'JTR33 JTR34',974288:'JTR33 JTR34',
+    974400:'JTR50',974402:'JTR50 JTR51',974403:'JTR50 JTR51',
+    974404:'JTR51 JTR52',974406:'JTR52 JTR53',974411:'JTR52',974418:'JTR50 JTR51',974420:'JTR52 JTR51'
 }.items():
     relative_birth_refs[num]=relative_death_refs[num]=keys.split()
 relative_death_refs[974204]=['RUGS1','RUGP','RUGA4']
@@ -1316,7 +1320,7 @@ relative_birth_refs[965758]=['JTR4']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969746 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (960319,967051,967052,974015,974016) and not 970118<=i<=970162 and not birth) and not death)
+            and i not in (960319,967051,967052,974015,974016,974281,974407) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -1390,6 +1394,12 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Emprunt de trente thalers')
         text_line(2,'NOTE','Michael Groß prête à Nikolaus Naumann de Neipel et à son épouse Anna Catharina Traud. Notariat de Schaumburg, 2/159–162, d’après le livre de Thalexweiler.')
     if death:event('DEAT',*death,relative_death_refs.get(i,refs))
+    if i==974285:
+        event('EVEN','FROM 1 APR 1914 TO 31 MAR 1922',refs=['JTR34'])
+        text_line(2,'TYPE','Scolarité')
+    if i==974288:
+        event('EVEN','1 APR 1916',refs=['JTR34'])
+        text_line(2,'TYPE','Entrée à l’école')
     if i==965758:text_line(2,'NOTE','5 ou 25 avril selon les rubriques du même relevé. Jour à vérifier.')
     if i==902121:text_line(2,'NOTE','L’avis familial est daté du 12 janvier. L’acte de décès reste à lire pour contrôler le jour et le lieu exacts.')
     if i==965453:text_line(2,'NOTE','Acte n° 87 du 22 février 1943. Décès à 11 h au Krankenstift Scheibe.')
@@ -1431,6 +1441,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==974221:occupation(job,['SM1831'],'16 MAY 1831','Schwarzenholz (Sarre)')
     elif i==974280:occupation(job,['PLU52'],'FROM 1969','Sarrelouis (Saarlouis)')
     elif job:occupation(job,{
+        974404:['JTR52'],974406:['JTR52'],974408:['JTR32'],974416:['JTR52'],965759:['JTR32'],
         960138:['PFD26','PFD22'],960156:['PFD23','PFD26','PFD22','PFD47'],960157:['PFD46','PFD22'],
         960223:['PFD47'],975001:['PFD47'],975002:['PFD47'],960168:['PFD26','PFD47'],
         965469:['APC1','GEN37M'],965470:['APC1','GEN36','GEN37M','LEA40'],965471:['GEN36','GEN37M'],
@@ -2336,7 +2347,7 @@ for f,year in [(969307,1795),(969308,1805),(969341,1760),(969342,1759),(969344,1
     assert f'2 DATE {year}' in records[f'@F{f}@']
     assert any(line.startswith('2 NOTE Mariage à confirmer') for line in records[f'@F{f}@'])
 assert {'1 HUSB @I5408@','1 WIFE @I965841@','1 CHIL @I965842@'} <= set(records['@F964278@'])
-assert {'2 DATE 12 FEB 1668','2 SOUR @SMNG68@','2 SOUR @SSFB283@'} <= set(records['@F1352@'])
+assert {'2 DATE 12 FEB 1668','2 SOUR @SMNG68@','2 SOUR @SMNG71@','2 SOUR @SSFB283@'} <= set(records['@F1352@'])
 assert '2 STAT challenged' in records['@I2704@']
 assert '1 CHIL @I965842@' not in records['@F2704@']
 assert '2 STAT challenged' in records['@I965842@']
@@ -2404,6 +2415,10 @@ added_families+=3+len(vallee.families)+len(parentes.unions)
 for i,f,doubt,*_ in parentes.people:
     assert ('2 STAT challenged' in records[f'@I{i}@'])==doubt
     if f:assert f'1 CHIL @I{i}@' in records[f'@F{f}@']
+assert '2 DATE 1644' in records['@I974281@'] and '1 BIRT' not in records['@I974281@']
+assert '2 DATE OCT 1725' in records['@I974402@']
+assert '1 BIRT' not in records['@I974407@']
+assert '2 DATE FROM 1 APR 1914 TO 31 MAR 1922' in records['@I974285@']
 assert '2 DATE APR 1959' in records['@I965758@']
 assert '2 DATE 25 APR 1959' not in records['@I965758@']
 for key,count in [(225,12),(935,10),(59,4),(974333,9)]:

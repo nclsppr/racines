@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['30 décembre 2026','Les grandes lettres au-dessus du marié','Deux fois 1708, puis 1668. Faites l’addition dans le titre du registre où Marcus Mang épouse Maria Löw, sur une piste côté Yvette.','umhausen'],
  ['30 décembre 2026','Quel Ludwig part pour New York ?','Sur une piste côté Willy, le prénom de Meta distingue deux Ludwig Pieper. Son adresse en 1936 nous ramène à la porte du grand magasin de Sarrelouis.','bremen'],
  ['30 décembre 2026','Les deux distinctions de Hans','La chambre de commerce de la Sarre publie le portrait du petit-fils du fondateur du magasin. La parenté avec Willy reste à prouver.','hanspieper'],
  ['30 décembre 2026','Cherchez le clocher','Côté Liliane, le curé de Juvrecourt écrit deux fois « Gueblanche » en 1754. Deux cartes de Cassini permettent de retrouver le village des bans.','gueblanche'],
  ['30 décembre 2026','Le nom de la mère de Julius','Sur le certificat de New York, une autre graphie du nom de Catherine. Le journal de Malden et deux recensements se contredisent sur l’âge du directeur d’hôtel.','royalvictoria'],
- ['30 décembre 2026','La sage-femme de Schwarzenholz','Côté Lucien, la naissance de Jacob Mohr donne l’âge de sa mère et, dans la marge, le numéro de son propre décès. Une piste pour Elisabeth reste à vérifier.','livremohr'],
- ['30 décembre 2026','Le village de Marcus Mang','Une piste côté Yvette. Au mariage de 1668 en Sarre, le village du marié et les prénoms de ses parents ramènent au même baptême dans le Tyrol.','umhausen']];
+ ['30 décembre 2026','La sage-femme de Schwarzenholz','Côté Lucien, la naissance de Jacob Mohr donne l’âge de sa mère et, dans la marge, le numéro de son propre décès. Une piste pour Elisabeth reste à vérifier.','livremohr']];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);
 const newsBlock=()=>`<section><h2 class="coming">Du nouveau</h2><div class="timeline soon">${news.map(([day,title,line,to])=>`<button ${newsAction(to)} style="--tone:var(--accent)"><span class="when">${day}</span><span><b>${glue(title)}</b><small>${glue(line)}</small></span>${ic('next')}</button>`).join('')}</div></section>`;

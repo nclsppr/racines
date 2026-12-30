@@ -509,7 +509,22 @@ for(const id of [969320,969321,969322,969450,969451,969452,969453,969456,969457]
 }
 const georgWithLeads=kinzigLine(969303);
 assert.equal(childrenOf(969430).length,5);
-assert.deepEqual(childrenOf(5409),[965846,965847,965848,2704,965849]);
+assert.deepEqual(childrenOf(5409),[965846,965847,965848,2704,965849,974281]);
+assert.equal(relatives[974281].baptism,'1644');
+assert(kinship.get(5409).get(974281).possible);
+assert.deepEqual(parentsOf(965743),[974408,974409]);
+assert.deepEqual(parentsOf(965759),[974414,974415]);
+assert.deepEqual(parentsOf(974407),[974410,974411]);
+assert.deepEqual(parentsOf(974412),[974410,974411]);
+assert.deepEqual(parentsOf(974416),parentsOf(974404));
+assert.deepEqual(parentsOf(974421),parentsOf(974400));
+assert.deepEqual(parentsOf(974419),[974402,974403]);
+assert.deepEqual(parentsOf(974418),[974400,974401]);
+assert.equal(childrenOf(965749).length,9);
+for(const [a,b] of [[974281,974289],[974400,974423]])for(let n=a;n<=b;n++){
+ assert(familyTrail.get(n).possible,'Lien aux Breyer à vérifier pour '+n);
+ assert(Object.values(kinSections).some(ids=>ids.includes(n)),'Récit absent pour '+n);
+}
 assert.deepEqual(childrenOf(965841),[965842,965843,965844,965845]);
 assert(kinship.get(5408).get(965841).possible);
 assert(kinship.get(5408).get(965842).possible);

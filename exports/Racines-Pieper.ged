@@ -16651,6 +16651,7 @@
 1 SOUR @SSF3823@
 1 SOUR @SSF3824@
 1 SOUR @SMNG68@
+1 SOUR @SMNG71@
 1 SOUR @SSFB283@
 1 SOUR @SSFW4@
 1 SOUR @SSFW2@
@@ -21361,6 +21362,7 @@
 2 SOUR @SSFTY@
 2 SOUR @SSFW6@
 2 SOUR @STJ1352@
+2 SOUR @SSFT73@
 1 BAPM
 2 DATE APR 1640
 2 PLAC Umhausen, Tyrol, Autriche
@@ -21369,11 +21371,12 @@
 2 STAT challenged
 1 FAMS @F1352@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Au mariage de Wadgassen en février 1668, le nom de Marcus Mang est souligné. On lit une origine à Umhausen et les noms de ses parents, Philipp Mang et Elisabeth. À Umhausen, sur la page de droite, le troisième baptême d’avril 164
-2 CONC 0 donne Marcus pour fils de Philipp Mang et d’Elisabeth Santer. Cette concordance rend l’identification très probable. Le jour du baptême est taché. Le 1ᵉʳ avril 1639 de certains arbres reste sans confirmation. Le départ en 16
-2 CONC 64 est rapporté dans l’histoire de Werbeln.
+1 NOTE Sur la transcription du mariage de février 1668 à Wadgassen, le nom de Marcus Mang est souligné. On lit une origine à Umhausen et les noms de ses parents, Philipp Mang et Elisabeth. À Umhausen, sur la page de droite, le troisième b
+2 CONC aptême d’avril 1640 donne Marcus pour fils de Philipp Mang et d’Elisabeth Santer. Cette concordance rend l’identification très probable. Le jour du baptême est taché. Le 1ᵉʳ avril 1639 de certains arbres reste sans confirmat
+2 CONC ion. Le départ en 1664 est rapporté dans l’histoire de Werbeln. Le titre latin indique deux fois 1708, année d’ouverture du livre, puis 1668, début des mariages recopiés.
 1 SOUR @SSFT68@
 1 SOUR @SMNG68@
+1 SOUR @SMNG71@
 1 SOUR @SSFB283@
 1 SOUR @SSFB260@
 1 SOUR @SSFT55@
@@ -21391,6 +21394,8 @@
 1 SOUR @SSFTY@
 1 SOUR @SSFW6@
 1 SOUR @STJ1352@
+1 SOUR @SSFT73@
+1 SOUR @SMNG72@
 0 @I2705@ INDI
 1 NAME Maria /LÖW/
 2 GIVN Maria
@@ -21426,8 +21431,9 @@
 1 FAMS @F1352@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Maria Loew dans le tableau de Werbeln. Les relevés placent sa naissance vers 1645 ou 1648. Après la mort de Markus, elle épouse Joes Baur de Differten en 1681. Le tableau familial donne la date exacte du décès. Son nom est soulign
-2 CONC é dans l’acte de février 1668. La fin de la copie est trop pâle pour en tirer une filiation certaine.
+2 CONC é dans l’acte de février 1668. La fin de la copie est trop pâle pour en tirer une filiation certaine. Les noces avec Marcus figurent en tête des mariages de 1668 recopiés dans un livre ouvert en 1708.
 1 SOUR @SMNG68@
+1 SOUR @SMNG71@
 1 SOUR @SSFB260@
 1 SOUR @SSFB283@
 1 SOUR @SSFW2@
@@ -25192,6 +25198,7 @@
 2 SOUR @SSF3855@
 2 SOUR @SSF3856@
 2 SOUR @SSF3823@
+2 SOUR @SSFT73@
 1 DEAT
 2 DATE 5 NOV 1654
 2 PLAC Umhausen, Tyrol, Autriche
@@ -25199,12 +25206,13 @@
 1 FAMS @F964278@
 1 FAMS @F2704@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le registre d’Umhausen nomme Philipp Mang auprès d’Anna Frischmann de 1614 à 1627, puis d’Elisabeth Santer de 1632 à 1643. Le marié de 1631 est veuf. Le rapprochement des deux Philipp suit les généalogistes. La première épo
-2 CONC use n’est pas nommée au remariage. L’année de naissance de Philipp proposée vers 1610 ne convient pas au père de Christian. Son décès, le 5 novembre, clôt la page de 1654. Le 14 janvier suivant, le curé nomme Philipp lors d
-2 CONC u remariage de sa veuve Elisabeth Santer. En janvier 1662, le mari de Catharina Perger est dit fils de feu Philipp Mang. L’identité de ce fils reste à préciser. Le mariage de 1631 figure à Umhausen. Le registre de Längenfeld pass
-2 CONC e du 3 mars au 9 juin. Le mariage de Marcus à Wadgassen donne Philipp Mang pour père du marié.
+1 NOTE Le registre d’Umhausen nomme Philipp Mang auprès d’Anna Frischmann de 1614 à 1627, puis d’Elisabeth Santer de 1632 à 1643. Une autre Barbara, baptisée en 1644, semble fille du même couple. Le marié de 1631 est veuf. Le rappro
+2 CONC chement des deux Philipp suit les généalogistes. La première épouse n’est pas nommée au remariage. L’année de naissance de Philipp proposée vers 1610 ne convient pas au père de Christian. Son décès, le 5 novembre, clôt l
+2 CONC a page de 1654. Le 14 janvier suivant, le curé nomme Philipp lors du remariage de sa veuve Elisabeth Santer. En janvier 1662, le mari de Catharina Perger est dit fils de feu Philipp Mang. L’identité de ce fils reste à préciser. L
+2 CONC e mariage de 1631 figure à Umhausen. Le registre de Längenfeld passe du 3 mars au 9 juin. Le mariage de Marcus à Wadgassen donne Philipp Mang pour père du marié.
 1 SOUR @SSFT68@
 1 SOUR @SMNG68@
+1 SOUR @SMNG71@
 1 SOUR @SSFT212@
 1 SOUR @SSFT215@
 1 SOUR @SSFT205@
@@ -25227,6 +25235,7 @@
 1 SOUR @SSF3856@
 1 SOUR @SSF3823@
 1 SOUR @SVRG13@
+1 SOUR @SSFT73@
 0 @I5409@ INDI
 1 NAME Elisabeth /SANTER/
 2 GIVN Elisabeth
@@ -25239,11 +25248,13 @@
 1 FAMS @F964298@
 1 FAMS @F2704@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le 29 avril 1631, le prêtre d’Umhausen dit Elisabeth Santerin originaire de Längenfeld. On ignore où elle est née. Cinq baptêmes la nomment auprès de Philipp Mang, de Barbara en 1632 à Georg en 1643. Veuve de Philipp, elle épou
-2 CONC se Abraham Schöpff, lui aussi veuf, le 14 janvier 1655. Elle meurt le 1ᵉʳ février 1665, cinq jours après Abraham. En 1662, au mariage de Jacob, fils de feu Philipp Mang, un Abraham Schöpff est cité comme témoin. Il existe au moi
-2 CONC ns deux hommes de ce nom dans le registre. Le mariage de Marcus à Wadgassen donne Elisabeth pour mère. Son nom de naissance, Santer, se lit au baptême du Tyrol.
+1 NOTE Le 29 avril 1631, le prêtre d’Umhausen dit Elisabeth Santerin originaire de Längenfeld. On ignore où elle est née. Cinq baptêmes la nomment auprès de Philipp Mang de 1632 à 1643. Un sixième en 1644 donne le prénom de Barbara u
+2 CONC ne nouvelle fois. Le nom de la mère semble se lire Elsa Santerin. Veuve de Philipp, elle épouse Abraham Schöpff, lui aussi veuf, le 14 janvier 1655. Elle meurt le 1ᵉʳ février 1665, cinq jours après Abraham. En 1662, au mariage d
+2 CONC e Jacob, fils de feu Philipp Mang, un Abraham Schöpff est cité comme témoin. Il existe au moins deux hommes de ce nom dans le registre. Le mariage de Marcus à Wadgassen donne Elisabeth pour mère. Son nom de naissance, Santer, se li
+2 CONC t au baptême du Tyrol.
 1 SOUR @SSFT68@
 1 SOUR @SMNG68@
+1 SOUR @SMNG71@
 1 SOUR @SSFT212@
 1 SOUR @SSFT241@
 1 SOUR @SSFT205@
@@ -25261,6 +25272,7 @@
 1 SOUR @SVRG13@
 1 SOUR @SVRG40@
 1 SOUR @SSFT215@
+1 SOUR @SSFT73@
 0 @I5410@ INDI
 1 NAME Joes Georg /LÖW/
 2 GIVN Joes Georg
@@ -50222,18 +50234,17 @@
 2 DATE 28 JUN 1844
 2 PLAC Friedrichweiler, Sarre, Allemagne
 2 SOUR @SJTR4@
-2 SOUR @SJGT9@
-2 SOUR @SJGT8@
-2 SOUR @SJTR11@
+2 SOUR @SJTR32@
 1 DEAT
 2 DATE 17 NOV 1917
 2 SOUR @SJTR4@
-2 SOUR @SJGT9@
-2 SOUR @SJGT8@
-2 SOUR @SJTR11@
+2 SOUR @SJTR32@
+1 FAMC @F974339@
+2 STAT challenged
 1 FAMS @F964247@
 1 NOTE Fille de Peter Lorson et de Barbara Lorson selon Peter Burg. Les recherches à Petite-Rosselle donnent à la mère des trois filles la forme Anne Marie Lorsong, avec un g final.
 1 SOUR @SJTR4@
+1 SOUR @SJTR32@
 1 SOUR @SJGT9@
 1 SOUR @SJGT8@
 1 SOUR @SJTR11@
@@ -50398,6 +50409,8 @@
 1 NOTE Probablement la veuve Maria Trunzler au n° 67 à Friedrichweiler en 1927. Le nom du mineur inscrit au même numéro est aussi celui de son gendre Albert Louis selon le relevé de Peter Burg.
 1 SOUR @SJTR4@
 1 SOUR @SJTR33@
+1 SOUR @SJTR45@
+1 SOUR @SJTR44@
 1 SOUR @SJTR35@
 1 SOUR @SJTR37@
 0 @I965750@ INDI
@@ -50598,6 +50611,7 @@
 1 NOTE Le même relevé donne le 25 avril 1959 chez les Trunzler et le 5 chez les Remark. Date de naissance, parents et mariage concordent. La veuve Anna Remark du n° 68 en 1927 pourrait être elle. Vérifier le registre des décès.
 1 SOUR @SJTR4@
 1 SOUR @SJTR32@
+1 SOUR @SJTR46@
 1 SOUR @SJTR36@
 1 SOUR @SJGT8@
 0 @I965759@ INDI
@@ -50615,8 +50629,9 @@
 2 SOUR @SJTR4@
 2 SOUR @SJTR32@
 1 OCCU Mineur
-2 SOUR @SJTR4@
 2 SOUR @SJTR32@
+1 FAMC @F974342@
+2 STAT challenged
 1 FAMS @F964252@
 1 NOTE Le relevé le dit fils de Peter Remark et Anna Burg. Il meurt cinquante-quatre jours après Johann Josef, le dernier des trois enfants de son ménage.
 1 SOUR @SJTR4@
@@ -73762,10 +73777,11 @@
 2 PLAC Umhausen, Tyrol, Autriche
 2 SOUR @SSFT55@
 1 FAMC @F2704@
-1 NOTE Baptisée l’année suivant le mariage de ses parents. Le registre ne nomme aucune des deux filles de Philipp Mang mortes en 1635.
+1 NOTE Baptisée l’année suivant le mariage de ses parents. Le prénom paraît une seconde fois en 1644. Le registre ne nomme aucune des deux filles de Philipp Mang mortes en 1635.
 1 SOUR @SSFT55@
 1 SOUR @SSFT205@
 1 SOUR @SSFT238@
+1 SOUR @SSFT73@
 0 @I965847@ INDI
 1 NAME Jacob /MANG/
 2 GIVN Jacob
@@ -73810,6 +73826,21 @@
 1 SOUR @SSFT107@
 1 SOUR @SSFT111@
 1 SOUR @SSFT121@
+0 @I974281@ INDI
+1 NAME Barbara /MANG/
+2 GIVN Barbara
+2 SURN MANG
+1 SEX F
+1 BAPM
+2 DATE 1644
+2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT73@
+1 FAMC @F2704@
+2 STAT challenged
+1 NOTE Première inscription à droite, vue 73. On lit Barb., Philipp Mang et, semble-t-il, Elsa Santerin. Le 11 est visible, le mois manque. Ce deuxième baptême ne permet pas de dater le décès de Barbara baptisée en 1632.
+1 SOUR @SSFT73@
+1 SOUR @SSFT55@
+1 SOUR @SSFT238@
 0 @I965849@ INDI
 1 NAME Georg /MANG/
 2 GIVN Georg
@@ -82731,10 +82762,11 @@
 1 FAMC @F964249@
 2 STAT challenged
 1 FAMS @F974302@
-1 NOTE Le relevé le donne pour fils de Nikolaus et Maria Baltus. Dans l’index du récit de Pierre Lorson il est le beau-frère de l’auteur.
+1 NOTE Le relevé le donne pour fils de Nikolaus et Maria Baltus. Dans l’index du récit de Pierre Lorson il est le beau-frère de l’auteur. Le Johann de la Neustraße en 1953 n’est pas identifié avec certitude.
 1 SOUR @SJTR34@
 1 SOUR @SJTR33@
 1 SOUR @SJTR30@
+1 SOUR @SJTR48@
 0 @I974206@ INDI
 1 NAME Margarethe /LORSON/
 2 GIVN Margarethe
@@ -82767,8 +82799,12 @@
 2 SOUR @SJTR33@
 1 FAMC @F964249@
 2 STAT challenged
-1 NOTE Sœur probable de Johann. Le relevé la donne pour épouse d’Albert Louis. Un mineur de ce nom est inscrit au même numéro que la veuve Maria Trunzler en 1927.
+1 NOTE Sœur probable de Johann. Elle a vingt-trois jours quand meurt son frère aîné, selon le relevé. Son mari et son fils portent le nom d’Albert Louis. L’annuaire de 1953 donne deux mineurs de ce nom au 5 de la Neustraße, sans cite
+2 CONC r Barbara.
 1 SOUR @SJTR33@
+1 SOUR @SJTR44@
+1 SOUR @SJTR45@
+1 SOUR @SJTR47@
 1 SOUR @SJTR35@
 1 SOUR @SJTR37@
 0 @I974208@ INDI
@@ -82795,6 +82831,125 @@
 2 STAT challenged
 1 NOTE Deuxième des trois enfants dans le relevé de Friedrichweiler.
 1 SOUR @SJTR4@
+0 @I974282@ INDI
+1 NAME Nikolaus /TRUNZLER/
+2 GIVN Nikolaus
+2 SURN TRUNZLER
+1 SEX M
+1 BIRT
+2 DATE 8 JAN 1896
+2 SOUR @SJTR33@
+1 DEAT
+2 DATE 8 JUL 1899
+2 SOUR @SJTR33@
+1 FAMC @F964249@
+2 STAT challenged
+1 NOTE Le premier enfant du relevé meurt à trois ans et demi, vingt-trois jours après la naissance de Barbara.
+1 SOUR @SJTR33@
+0 @I974283@ INDI
+1 NAME Maria /TRUNZLER/
+2 GIVN Maria
+2 SURN TRUNZLER
+1 SEX F
+1 BIRT
+2 DATE 25 SEP 1902
+2 SOUR @SJTR33@
+1 DEAT
+2 DATE 12 MAR 1958
+2 SOUR @SJTR33@
+1 FAMC @F964249@
+2 STAT challenged
+1 FAMS @F974334@
+1 NOTE Le relevé distingue Maria, mariée en février 1924, de la dernière enfant du couple, Maria Agnes.
+1 SOUR @SJTR33@
+0 @I974284@ INDI
+1 NAME Johann Joseph /LORSON/
+2 GIVN Johann Joseph
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 15 SEP 1898
+2 SOUR @SJTR33@
+1 DEAT
+2 DATE 7 NOV 1978
+2 SOUR @SJTR33@
+1 FAMS @F974334@
+1 NOTE Époux de Maria Trunzler, fils de Johann Lorson et de Margarethe Reinstädtler d’après Peter Burg.
+1 SOUR @SJTR33@
+0 @I974285@ INDI
+1 NAME Joseph Nikolaus /TRUNZLER/
+2 GIVN Joseph Nikolaus
+2 SURN TRUNZLER
+1 SEX M
+1 BIRT
+2 DATE 24 DEC 1907
+2 SOUR @SJTR33@
+2 SOUR @SJTR34@
+1 EVEN
+2 DATE FROM 1 APR 1914 TO 31 MAR 1922
+2 SOUR @SJTR34@
+2 TYPE Scolarité
+1 FAMC @F964249@
+2 STAT challenged
+1 NOTE Le relevé donne son entrée à l’école le 1ᵉʳ avril 1914 et sa sortie le 31 mars 1922.
+1 SOUR @SJTR33@
+1 SOUR @SJTR34@
+0 @I974286@ INDI
+1 NAME Nikolaus /TRUNZLER/
+2 GIVN Nikolaus
+2 SURN TRUNZLER
+1 SEX M
+1 BIRT
+2 DATE 30 MAR 1905
+2 SOUR @SJTR33@
+1 FAMC @F964249@
+2 STAT challenged
+1 NOTE Le prénom du premier enfant réapparaît en 1905. Mariage indiqué à Bisten en 1930. L’annuaire de 1953 ne donne pas l’âge du Nikolaus de la Neustraße.
+1 SOUR @SJTR33@
+1 SOUR @SJTR48@
+0 @I974287@ INDI
+1 NAME Anna /TRUNZLER/
+2 GIVN Anna
+2 SURN TRUNZLER
+1 SEX F
+1 BIRT
+2 DATE 27 OCT 1906
+2 SOUR @SJTR33@
+1 FAMC @F964249@
+2 STAT challenged
+1 NOTE Sixième enfant dans le relevé. Sa tante Anna Maria, épouse Remark, est née en 1884.
+1 SOUR @SJTR33@
+0 @I974288@ INDI
+1 NAME Viktor /TRUNZLER/
+2 GIVN Viktor
+2 SURN TRUNZLER
+1 SEX M
+1 BIRT
+2 DATE 17 OCT 1909
+2 SOUR @SJTR33@
+2 SOUR @SJTR34@
+1 EVEN
+2 DATE 1 APR 1916
+2 SOUR @SJTR34@
+2 TYPE Entrée à l’école
+1 FAMC @F964249@
+2 STAT challenged
+1 NOTE Entrée à l’école le 1ᵉʳ avril 1916 selon le relevé. Le serrurier de mine de 1953 porte le même nom. L’annuaire ne cite pas les parents.
+1 SOUR @SJTR33@
+1 SOUR @SJTR34@
+1 SOUR @SJTR48@
+0 @I974289@ INDI
+1 NAME Maria Agnes /TRUNZLER/
+2 GIVN Maria Agnes
+2 SURN TRUNZLER
+1 SEX F
+1 BIRT
+2 DATE 15 OCT 1913
+2 SOUR @SJTR33@
+1 FAMC @F964249@
+2 STAT challenged
+1 NOTE La neuvième enfant de la liste est donnée pour épouse de Friedrich Theodor Bersin en 1936.
+1 SOUR @SJTR33@
 0 @I974210@ INDI
 1 NAME Johann Josef /REMARK/
 2 GIVN Johann Josef
@@ -82810,6 +82965,434 @@
 2 STAT challenged
 1 NOTE Le plus jeune des trois enfants du foyer Remark et Trunzler. Son père meurt moins de deux mois plus tard selon le même relevé.
 1 SOUR @SJTR4@
+0 @I974400@ INDI
+1 NAME Clemens /LORSON/
+2 GIVN Clemens
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 1695
+2 SOUR @SJTR50@
+1 DEAT
+2 DATE 30 SEP 1760
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR50@
+1 FAMC @F974345@
+2 STAT challenged
+1 FAMS @F974335@
+1 NOTE Clément chez Nicolas Motte, qui lui attribue la première maison du village en 1726. Quatre enfants du foyer sont situés dans la forêt avant cette date.
+1 SOUR @SJTR50@
+1 SOUR @SJTR54@
+0 @I974401@ INDI
+1 NAME Anna Maria /REMARQUE/
+2 GIVN Anna Maria
+2 SURN REMARQUE
+1 SEX F
+1 BIRT
+2 DATE 1698
+2 SOUR @SJTR50@
+1 DEAT
+2 DATE 19 DEC 1763
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR50@
+1 FAMS @F974335@
+1 NOTE Fille de Johannes Remark et de Maria Georgia Bourbon selon Peter Burg. Le relevé fait naître ses quatre premiers enfants dans la forêt.
+1 SOUR @SJTR50@
+0 @I974402@ INDI
+1 NAME Johannes Nikolaus /LORSON/
+2 GIVN Johannes Nikolaus
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE OCT 1725
+2 SOUR @SJTR50@
+2 SOUR @SJTR51@
+1 DEAT
+2 DATE 27 DEC 1763
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR50@
+2 SOUR @SJTR51@
+1 FAMC @F974335@
+2 STAT challenged
+1 FAMS @F974336@
+1 NOTE Son parrain et sa marraine sont eux aussi indiqués dans la forêt. Le relevé donne le 15 octobre dans le foyer des parents et le 16 dans le sien.
+1 SOUR @SJTR50@
+1 SOUR @SJTR51@
+0 @I974403@ INDI
+1 NAME Barbara /DREYSTADT/
+2 GIVN Barbara
+2 SURN DREYSTADT
+1 SEX F
+1 BIRT
+2 DATE 4 APR 1722
+2 PLAC Differten, Sarre, Allemagne
+2 SOUR @SJTR50@
+2 SOUR @SJTR51@
+1 DEAT
+2 DATE 31 DEC 1781
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR50@
+2 SOUR @SJTR51@
+1 FAMS @F974336@
+1 NOTE Dreystat chez Peter Burg, Dreistadt dans le contrat de 1768. La veuve de Johannes Nikolaus pourrait être la femme qui a fait une croix, mais le nom de son époux manque.
+1 SOUR @SJTR50@
+1 SOUR @SJTR51@
+1 SOUR @SJTR54@
+1 SOUR @SJTR55@
+0 @I974404@ INDI
+1 NAME Johannes Martin /LORSON/
+2 GIVN Johannes Martin
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 18 APR 1756
+2 PLAC Differten, Sarre, Allemagne
+2 SOUR @SJTR51@
+2 SOUR @SJTR52@
+1 DEAT
+2 DATE 3 NOV 1820
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR51@
+2 SOUR @SJTR52@
+1 OCCU Cultivateur
+2 SOUR @SJTR52@
+1 FAMC @F974336@
+2 STAT challenged
+1 FAMS @F974337@
+1 NOTE Le mari de Margarethe Zang serait le septième enfant. Le forgeron de Differten, son aîné de six ans, porte les mêmes prénoms.
+1 SOUR @SJTR51@
+1 SOUR @SJTR52@
+1 SOUR @SJTR53@
+0 @I974405@ INDI
+1 NAME Margarethe /ZANG/
+2 GIVN Margarethe
+2 SURN ZANG
+1 SEX F
+1 BIRT
+2 DATE 24 AUG 1755
+2 PLAC Schaffhausen, Sarre, Allemagne
+2 SOUR @SJTR52@
+1 DEAT
+2 DATE 23 DEC 1825
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR52@
+1 FAMS @F974337@
+1 NOTE Fille de Peter Zang et Anna Renckes, citée comme mère de Jakob au foyer L1.4.7.
+1 SOUR @SJTR52@
+0 @I974406@ INDI
+1 NAME Jakob /LORSON/
+2 GIVN Jakob
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 9 FEB 1792
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR52@
+2 SOUR @SJTR53@
+1 DEAT
+2 DATE 21 NOV 1841
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR52@
+2 SOUR @SJTR53@
+1 OCCU Cultivateur
+2 SOUR @SJTR52@
+1 FAMC @F974337@
+2 STAT challenged
+1 FAMS @F974338@
+1 NOTE Jakob est associé à Anna Maria Remarque au mariage du 28 décembre 1815. Cet acte permettrait de comparer les noms des deux couples de parents.
+1 SOUR @SJTR52@
+1 SOUR @SJTR53@
+1 SOUR @SJTR32@
+0 @I974407@ INDI
+1 NAME Anna Maria /REMARQUE/
+2 GIVN Anna Maria
+2 SURN REMARQUE
+1 SEX F
+1 FAMC @F974340@
+2 STAT challenged
+1 FAMS @F974338@
+1 NOTE Même mariage et mêmes parents, mais le relevé hésite entre Überherrn le 22 septembre 1791 et Friedrichweiler en 1792. Les deux indications sont à contrôler.
+1 SOUR @SJTR52@
+1 SOUR @SJTR53@
+1 SOUR @SJTR32@
+0 @I974408@ INDI
+1 NAME Peter /LORSON/
+2 GIVN Peter
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 13 NOV 1817
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR32@
+2 SOUR @SJTR53@
+1 DEAT
+2 DATE 23 DEC 1879
+2 SOUR @SJTR32@
+2 SOUR @SJTR53@
+1 OCCU Cultivateur, mineur
+2 SOUR @SJTR32@
+1 FAMC @F974338@
+2 STAT challenged
+1 FAMS @F974339@
+1 NOTE Fils de Jakob et d’Anna Maria Remark. Les deux époux de 1843 portent le même nom de famille.
+1 SOUR @SJTR32@
+1 SOUR @SJTR53@
+0 @I974409@ INDI
+1 NAME Barbara /LORSON/
+2 GIVN Barbara
+2 SURN LORSON
+1 SEX F
+1 BIRT
+2 DATE 7 APR 1817
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR32@
+2 SOUR @SJTR53@
+1 DEAT
+2 DATE 12 JUL 1878
+2 SOUR @SJTR32@
+2 SOUR @SJTR53@
+1 FAMS @F974339@
+1 NOTE Fille de Nikolaus Lorson et d’Elisabeth Renkes. Une mention de départ aux États-Unis reste à vérifier.
+1 SOUR @SJTR32@
+1 SOUR @SJTR53@
+0 @I974410@ INDI
+1 NAME Johannes /REMARK/
+2 GIVN Johannes
+2 SURN REMARK
+1 SEX M
+1 BIRT
+2 DATE 21 FEB 1761
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR52@
+1 DEAT
+2 DATE 11 MAR 1841
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR52@
+1 FAMS @F974340@
+1 NOTE Peter Burg le dit fils de Johannes Michael Remark et de Katharina Zipp. Les deux époux de 1906 pourraient descendre de lui.
+1 SOUR @SJTR52@
+0 @I974411@ INDI
+1 NAME Anna Elisabeth /FETICK/
+2 GIVN Anna Elisabeth
+2 SURN FETICK
+1 SEX F
+1 BIRT
+2 DATE 22 AUG 1770
+2 PLAC Überherrn, Sarre, Allemagne
+2 SOUR @SJTR52@
+1 DEAT
+2 DATE 15 JAN 1827
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR52@
+1 FAMS @F974340@
+1 NOTE Le nom de la mère s’écrit aussi Fetique au mariage de sa fille avec Jakob Lorson.
+1 SOUR @SJTR52@
+1 SOUR @SJTR53@
+0 @I974412@ INDI
+1 NAME Bernhard /REMARK/
+2 GIVN Bernhard
+2 SURN REMARK
+1 SEX M
+1 BIRT
+2 DATE 10 SEP 1803
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR52@
+2 SOUR @SJTR53@
+1 DEAT
+2 DATE 11 SEP 1842
+2 SOUR @SJTR52@
+2 SOUR @SJTR53@
+1 FAMC @F974340@
+2 STAT challenged
+1 FAMS @F974341@
+1 NOTE Neuvième enfant du foyer R1.6.5. Le relevé place son décès le lendemain de ses trente-neuf ans.
+1 SOUR @SJTR52@
+1 SOUR @SJTR53@
+0 @I974413@ INDI
+1 NAME Katharina /RENKES/
+2 GIVN Katharina
+2 SURN RENKES
+1 SEX F
+1 BIRT
+2 DATE 29 DEC 1807
+2 PLAC Schaffhausen, Sarre, Allemagne
+2 SOUR @SJTR53@
+2 SOUR @SJTR32@
+1 FAMS @F974341@
+1 NOTE Le relevé donne Bernhard Remark pour premier mari et Paul Ahr pour second.
+1 SOUR @SJTR53@
+1 SOUR @SJTR32@
+0 @I974414@ INDI
+1 NAME Peter /REMARK/
+2 GIVN Peter
+2 SURN REMARK
+1 SEX M
+1 BIRT
+2 DATE 26 FEB 1836
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR32@
+2 SOUR @SJTR53@
+1 FAMC @F974341@
+2 STAT challenged
+1 FAMS @F974342@
+1 NOTE Le foyer R1.6.5.9.4 le dit fils de Bernhard Remark et de Katharina Renkes.
+1 SOUR @SJTR32@
+1 SOUR @SJTR53@
+0 @I974415@ INDI
+1 NAME Anna /BURG/
+2 GIVN Anna
+2 SURN BURG
+1 SEX F
+1 BIRT
+2 DATE 19 OCT 1836
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR32@
+1 DEAT
+2 DATE 12 MAR 1907
+2 SOUR @SJTR32@
+1 FAMS @F974342@
+1 NOTE Fille de Michel Burg et de Margarethe Dreystadt. Le relevé lui donne Johann pour huitième enfant.
+1 SOUR @SJTR32@
+0 @I974416@ INDI
+1 NAME Johannes Martin /LORSON/
+2 GIVN Johannes Martin
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 17 APR 1750
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR51@
+2 SOUR @SJTR52@
+1 DEAT
+2 DATE 25 OCT 1819
+2 PLAC Differten, Sarre, Allemagne
+2 SOUR @SJTR51@
+2 SOUR @SJTR52@
+1 OCCU Forgeron
+2 SOUR @SJTR52@
+1 FAMC @F974336@
+2 STAT challenged
+1 FAMS @F974343@
+1 NOTE Jumeau de Maria selon le relevé. Il épouse Anna Katharina Müller en 1779. Son frère homonyme se marie en 1784.
+1 SOUR @SJTR51@
+1 SOUR @SJTR52@
+0 @I974417@ INDI
+1 NAME Anna Katharina /MÜLLER/
+2 GIVN Anna Katharina
+2 SURN MÜLLER
+1 SEX F
+1 BIRT
+2 DATE 1755
+2 SOUR @SJTR51@
+2 SOUR @SJTR52@
+1 FAMS @F974343@
+1 NOTE Le foyer L1.4.3 la distingue de Margarethe Zang, épouse de l’autre Johannes Martin.
+1 SOUR @SJTR51@
+1 SOUR @SJTR52@
+0 @I974420@ INDI
+1 NAME Angelika /KLEIN/
+2 GIVN Angelika
+2 SURN KLEIN
+1 SEX F
+1 BIRT
+2 DATE 10 JUN 1747
+2 PLAC Hostenbach, Sarre, Allemagne
+2 SOUR @SJTR52@
+2 SOUR @SJTR51@
+1 DEAT
+2 DATE 21 MAR 1816
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR52@
+2 SOUR @SJTR51@
+1 FAMS @F974344@
+1 NOTE Le décès de Bernhard Lorson en janvier 1789 et le remariage d’Angelika avec Jean Mohr en 1792 en font une candidate pour la veuve Bernard Lourson du cahier de doléances. La liste omet son prénom et son nom de naissance.
+1 SOUR @SJTR52@
+1 SOUR @SJTR51@
+1 SOUR @SJTR54@
+0 @I974421@ INDI
+1 NAME Bernhard /LORSON/
+2 GIVN Bernhard
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 9 FEB 1704
+2 PLAC Avril
+2 SOUR @SJTR50@
+1 FAMC @F974345@
+2 STAT challenged
+1 NOTE Frère de Clément et parrain de son neveu Bernhardinus en 1728. Le relevé situe son décès à Felsberg sans en donner l’année.
+1 SOUR @SJTR50@
+0 @I974422@ INDI
+1 NAME Gaspard /LORSON/
+2 GIVN Gaspard
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 2 FEB 1661
+2 PLAC Mettet (Belgique)
+2 SOUR @SJTR50@
+1 DEAT
+2 DATE 12 OCT 1720
+2 PLAC Avril
+2 SOUR @SJTR50@
+1 FAMS @F974345@
+1 NOTE Caspar ou Gaspard dans le relevé de Peter Burg. Père présumé de Clément et de Bernhard, né à Avril en 1704.
+1 SOUR @SJTR50@
+0 @I974423@ INDI
+1 NAME Marie /LHUILIER/
+2 GIVN Marie
+2 SURN LHUILIER
+1 SEX F
+1 BIRT
+2 DATE ABT 1666
+2 SOUR @SJTR50@
+1 FAMS @F974345@
+1 NOTE Fille de Jean Lhuilier et d’Anne Barbier selon le relevé. La date de mars 1720 suit le nom de sa mère et reste à vérifier.
+1 SOUR @SJTR50@
+0 @I974419@ INDI
+1 NAME Bernhard /LORSON/
+2 GIVN Bernhard
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 29 NOV 1748
+2 SOUR @SJTR51@
+2 SOUR @SJTR52@
+1 DEAT
+2 DATE 21 JAN 1789
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR51@
+2 SOUR @SJTR52@
+1 FAMC @F974336@
+2 STAT challenged
+1 FAMS @F974344@
+1 NOTE Le neveu du Bernhard né en 1728. Son parrain est appelé Bernhard Lorsong dans le relevé. À son mariage avec Angelika Klein le 15 mai 1769, le relevé cite un témoin nommé Caspar Louis.
+1 SOUR @SJTR51@
+1 SOUR @SJTR52@
+0 @I974418@ INDI
+1 NAME Bernhardinus /LORSON/
+2 GIVN Bernhardinus
+2 SURN LORSON
+1 SEX M
+1 BIRT
+2 DATE 15 JUN 1728
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR50@
+2 SOUR @SJTR51@
+1 DEAT
+2 DATE 15 SEP 1796
+2 PLAC Friedrichweiler, Sarre, Allemagne
+2 SOUR @SJTR50@
+2 SOUR @SJTR51@
+1 FAMC @F974335@
+2 STAT challenged
+1 NOTE Le premier des enfants de Clément et d’Anna Maria situé à Friedrichweiler. En février 1762 il a trente-trois ans et son neveu homonyme treize. Entre les deux, l’âge favorise l’oncle. Le parrain de ce dernier est aussi un Bernh
+2 CONC ard Lorson. La croix de 1768 reste à identifier.
+1 SOUR @SJTR50@
+1 SOUR @SJTR51@
+1 SOUR @SJTR54@
+1 SOUR @SJTR57@
+1 SOUR @SJTR58@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -88855,6 +89438,13 @@
 1 WIFE @I965749@
 1 CHIL @I974205@
 1 CHIL @I974207@
+1 CHIL @I974282@
+1 CHIL @I974283@
+1 CHIL @I974285@
+1 CHIL @I974286@
+1 CHIL @I974287@
+1 CHIL @I974288@
+1 CHIL @I974289@
 1 MARR
 2 DATE 24 OCT 1895
 2 SOUR @SJTR4@
@@ -94537,6 +95127,116 @@
 1 SOUR @SJTR34@
 1 SOUR @SJTR30@
 1 SOUR @SJTR29@
+0 @F974334@ FAM
+1 HUSB @I974284@
+1 WIFE @I974283@
+1 MARR
+2 DATE 5 FEB 1924
+2 SOUR @SJTR33@
+1 SOUR @SJTR33@
+0 @F974335@ FAM
+1 HUSB @I974400@
+1 WIFE @I974401@
+1 CHIL @I974402@
+1 CHIL @I974418@
+1 MARR
+2 DATE 29 AUG 1719
+2 SOUR @SJTR50@
+1 SOUR @SJTR50@
+0 @F974336@ FAM
+1 HUSB @I974402@
+1 WIFE @I974403@
+1 CHIL @I974404@
+1 CHIL @I974416@
+1 CHIL @I974419@
+1 MARR
+2 DATE 21 FEB 1746
+2 SOUR @SJTR50@
+2 SOUR @SJTR51@
+1 SOUR @SJTR50@
+1 SOUR @SJTR51@
+0 @F974337@ FAM
+1 HUSB @I974404@
+1 WIFE @I974405@
+1 CHIL @I974406@
+1 MARR
+2 DATE 9 NOV 1784
+2 SOUR @SJTR51@
+2 SOUR @SJTR52@
+1 SOUR @SJTR51@
+1 SOUR @SJTR52@
+0 @F974338@ FAM
+1 HUSB @I974406@
+1 WIFE @I974407@
+1 CHIL @I974408@
+1 MARR
+2 DATE 28 DEC 1815
+2 SOUR @SJTR52@
+2 SOUR @SJTR53@
+1 SOUR @SJTR52@
+1 SOUR @SJTR53@
+0 @F974339@ FAM
+1 HUSB @I974408@
+1 WIFE @I974409@
+1 CHIL @I965743@
+1 MARR
+2 DATE 20 NOV 1843
+2 SOUR @SJTR32@
+2 SOUR @SJTR53@
+1 SOUR @SJTR32@
+1 SOUR @SJTR53@
+0 @F974340@ FAM
+1 HUSB @I974410@
+1 WIFE @I974411@
+1 CHIL @I974407@
+1 CHIL @I974412@
+1 MARR
+2 DATE 10 NOV 1789
+2 PLAC Bisten, Sarre, Allemagne
+2 SOUR @SJTR52@
+1 SOUR @SJTR52@
+0 @F974341@ FAM
+1 HUSB @I974412@
+1 WIFE @I974413@
+1 CHIL @I974414@
+1 MARR
+2 DATE 25 FEB 1829
+2 SOUR @SJTR52@
+2 SOUR @SJTR53@
+1 SOUR @SJTR52@
+1 SOUR @SJTR53@
+0 @F974342@ FAM
+1 HUSB @I974414@
+1 WIFE @I974415@
+1 CHIL @I965759@
+1 MARR
+2 DATE 14 JAN 1863
+2 SOUR @SJTR32@
+1 SOUR @SJTR32@
+0 @F974343@ FAM
+1 HUSB @I974416@
+1 WIFE @I974417@
+1 MARR
+2 DATE 9 NOV 1779
+2 SOUR @SJTR51@
+2 SOUR @SJTR52@
+1 SOUR @SJTR51@
+1 SOUR @SJTR52@
+0 @F974344@ FAM
+1 HUSB @I974419@
+1 WIFE @I974420@
+1 MARR
+2 DATE 15 MAY 1769
+2 SOUR @SJTR51@
+2 SOUR @SJTR52@
+1 SOUR @SJTR51@
+1 SOUR @SJTR52@
+0 @F974345@ FAM
+1 HUSB @I974422@
+1 WIFE @I974423@
+1 CHIL @I974400@
+1 CHIL @I974421@
+1 SOUR @SJTR50@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -100303,6 +101003,7 @@
 1 SOUR @SSF3823@
 1 SOUR @SSF3824@
 1 SOUR @SMNG68@
+1 SOUR @SMNG71@
 1 SOUR @SSFB283@
 1 SOUR @SSFW4@
 1 SOUR @SSFW2@
@@ -101900,14 +102601,17 @@
 2 DATE 12 FEB 1668
 2 PLAC Wadgassen, Sarre, Allemagne
 2 SOUR @SMNG68@
+2 SOUR @SMNG71@
 2 SOUR @SSFB283@
 2 SOUR @SSFB260@
 2 SOUR @SSF3823@
 2 SOUR @SSF3824@
 2 SOUR @SSFW4@
-2 NOTE Le 12 février 1668 est la date des relevés. Sur la copie de Wadgassen, le mois se lit en bas de l’acte, le jour est pâle. La date de janvier concerne les fiançailles. Le mariage ne donne pas la filiation de Michael.
+2 NOTE Le mariage a été recopié dans un registre ouvert en 1708. Le 12 février 1668 est la date des relevés. Sur la copie de Wadgassen, le mois se lit en bas de l’acte, le jour est pâle. La date de janvier concerne les fiançailles. L
+3 CONC e mariage ne donne pas la filiation de Michael.
 1 SOUR @SSFT68@
 1 SOUR @SMNG68@
+1 SOUR @SMNG71@
 1 SOUR @SSFB283@
 1 SOUR @SSFB260@
 1 SOUR @SSFT55@
@@ -101925,6 +102629,8 @@
 1 SOUR @SSFTY@
 1 SOUR @SSFW6@
 1 SOUR @STJ1352@
+1 SOUR @SSFT73@
+1 SOUR @SMNG72@
 1 SOUR @SSFB26@
 1 SOUR @SSF3824@
 1 SOUR @SSF3857@
@@ -103236,6 +103942,7 @@
 1 CHIL @I965846@
 1 CHIL @I965847@
 1 CHIL @I965848@
+1 CHIL @I974281@
 1 CHIL @I965849@
 1 CHIL @I2704@
 1 MARR
@@ -103247,6 +103954,7 @@
 2 NOTE Le jour semble être le 29, sur la page de droite, à la fin de la série de 1631. Plusieurs arbres donnent le 26 avril. Cette inscription est placée après celle du mois d’août.
 1 SOUR @SSFT68@
 1 SOUR @SMNG68@
+1 SOUR @SMNG71@
 1 SOUR @SSFT212@
 1 SOUR @SSFT215@
 1 SOUR @SSFT205@
@@ -103269,6 +103977,7 @@
 1 SOUR @SSF3856@
 1 SOUR @SSF3823@
 1 SOUR @SVRG13@
+1 SOUR @SSFT73@
 1 SOUR @SSFT246@
 1 SOUR @SSFB379@
 1 SOUR @SVRG40@
@@ -126948,13 +127657,13 @@
 1 TITL Pierre Lorson • Franco-Sarrois. Histoire d’une vie, édition de Peter Burg, sommaire de l’autobiographie publiée sous le nom de René Baltus
 1 NOTE https://peter-burg.de/wordpress/pierre-lorson-sj-texte/histoire-d-une-vie
 0 @SJTR32@ SOUR
-1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 5, foyer Peter Remark et Anna Burg, huitième enfant, 5 avril 1959
+1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 5, L1.4.7.5.2, Peter et Barbara Lorson, et R1.6.5.9.4, Peter Remark et Anna Burg, huitième enfant, 5 avril 1959
 1 NOTE https://peter-burg.de/wordpress/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-friedrichweiler-5
 0 @SJTR33@ SOUR
-1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 7, L1.4.7.5.2.1.1, Barbara, Johann et leurs parents Nikolaus Trunzler et Maria Baltus
+1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 7, L1.4.7.5.2.1.1, neuf enfants du couple Trunzler et Baltus, et L1.6.4.4.1.2.2.8, les deux Albert Louis
 1 NOTE https://peter-burg.de/wordpress/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-friedrichweiler-7
 0 @SJTR34@ SOUR
-1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 8, L1.4.7.5.2.1.1.3, Johann Trunzler, Margareta Lorson et leurs quatre enfants
+1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 8, L1.4.7.5.2.1.1, nos 3, 7 et 8, Johann et Margareta, scolarité de Joseph Nikolaus et de Viktor
 1 NOTE https://peter-burg.de/wordpress/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-8
 0 @SJTR35@ SOUR
 1 TITL CompGen • Annuaire de la Sarre, 1927, Differten, p. 750, index de Friedrichweiler, Maria Trunzler, veuve, n° 67 · e2925e6d-bc9f-4981-b200-e33dbfe959df
@@ -127002,7 +127711,7 @@
 1 TITL Bistumsarchiv Trier • Répertoire de mars 2026, Wadgassen, Maria Heimsuchung, décès Kb 13, 1863–1909, p. 436
 1 NOTE https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf#page=438
 0 @SMNG68@ SOUR
-1 TITL Wadgassen • Registre paroissial des mariages, première inscription de 1668 sous le titre, Marcus Mang et Maria Löw, février, copie photographique de la page, cote et folio à retrouver
+1 TITL Wadgassen • Registre des mariages ouvert en 1708, première inscription de 1668 sous le titre, Marcus Mang et Maria Löw, photographie de la transcription ancienne, cote et folio à retrouver
 0 @SMNG69@ SOUR
 1 TITL Diocèse de Trèves • Als Wadgassen noch kein Ort war, la paroisse d’Oberkirch zu Wadgassen avant la Révolution
 1 NOTE https://www.bistum-trier.de/news/aktuell/news/artikel/Als-Wadgassen-noch-kein-Ort-war-00001/
@@ -127219,4 +127928,62 @@
 0 @SPLU69@ SOUR
 1 TITL SULB • Einwohnerbuch der Stadt und des Kreises Saarlouis, 1953, p. 4, vue 6, liste des rues, première colonne
 1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/184335764X_1953/6/-/
+0 @SMNG71@ SOUR
+1 TITL Michael Tritz • Geschichte der Abtei Wadgassen, 1901, p. 380, vue 407, titre des mariages, ouverture du registre en 1708 et reprise des actes de 1668, SULB
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1757099107/files/images/00000407.tif/177,880,1810,933/1200,/0/default.jpg
+0 @SMNG72@ SOUR
+1 TITL Patrimoine de Neuwiller-lès-Saverne • Les chronogrammes, addition des lettres et équivalence de U et V
+1 NOTE https://patrimoine-neuwiller.fr/les-archives-de-patrimoine/les-chronogrammes/
+0 @SSFT73@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, Taufbuch, MF 0793-5, vue 73, première inscription à droite sous le millésime 1644, Barb., Philipp Mang et lecture probable Elsa Santerin
+1 NOTE https://matriken.tirol.gv.at/view/699374
+0 @SJTR44@ SOUR
+1 TITL SULB • Annuaire de la Sarre, Differten, 1927, p. 749, vue 779, col. 3, Albert Louis, Bergmann, Friedrichweiler 67
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000779.tif/1634,1546,767,124/767,/0/default.jpg
+0 @SJTR45@ SOUR
+1 TITL SULB • Annuaire de la Sarre, Differten, 1927, p. 750, vue 780, col. 3, les six Trunzler dont Maria, Wwe., Friedrichweiler 67
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000780.tif/1653,2226,761,238/761,/0/default.jpg
+0 @SJTR46@ SOUR
+1 TITL SULB • Annuaire de la Sarre, Differten, 1927, p. 750, vue 780, col. 1, Anna Remark, Wwe., Friedrichweiler 68
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000780.tif/96,2982,722,129/722,/0/default.jpg
+0 @SJTR47@ SOUR
+1 TITL SULB • Annuaire de 1953, Friedrichweiler, p. 323, vue 333, col. 1, Louis Albert sen. et jun., Bergm., Neustr. 5
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000333.tif/18,2061,635,108/635,/0/default.jpg
+0 @SJTR48@ SOUR
+1 TITL SULB • Annuaire de 1953, Friedrichweiler, p. 323, vue 333, col. 3, Johann, Michel, Nikolaus et Viktor Trunzler
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000333.tif/1384,1394,723,248/723,/0/default.jpg
+0 @SJTR49@ SOUR
+1 TITL SULB • Der Saar-Freund, 1ᵉʳ janvier 1921, n° 1, p. 6, col. 1, éboulement à Werbeln, Johann Trunzler et Michel Beck
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1902516699_1921/files/images/saarfreund_1902516699_1921_0006.tif/84,1736,1150,159/1150,/0/default.jpg
+0 @SJTR50@ SOUR
+1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 1, L1, Clemens Lorson et Anna Maria Remarque, les enfants nés dans la forêt puis au village
+1 NOTE https://peter-burg.de/wordpress/saarland/friedrichweiler/einwohnerschaft-friedrichweiler
+0 @SJTR51@ SOUR
+1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 2, L1.4 et L1.5, Barbara Dreystat, les deux Johannes Martin et leur oncle Bernhard
+1 NOTE https://peter-burg.de/wordpress/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-friedrichweiler-2
+0 @SJTR52@ SOUR
+1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 3, L1.4.2, L1.4.3, L1.4.7 et R1.6.5, les deux Johannes Martin et les enfants du couple Remark et Fetick
+1 NOTE https://peter-burg.de/wordpress/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-friedrichweiler-3
+0 @SJTR53@ SOUR
+1 TITL Peter Burg • Einwohnerschaft Friedrichweiler 4, L1.4.7.5 et R1.6.5.9, Jakob Lorson et Anna Maria Remarque, Bernhard Remark et Katharina Renkes
+1 NOTE https://peter-burg.de/wordpress/saarland/friedrichweiler/einwohnerschaft-friedrichweiler/einwohnerschaft-friedrichweiler-4-2
+0 @SJTR54@ SOUR
+1 TITL Peter Burg • Quellen und Dokumente zur Dorfgeschichte, 16 octobre 1725 (Landesarchiv Saarbrücken, Abt. 22, Nr. 2417, acte 131), Nicolas Motte sur 1726 et 1761, contrat du 21 janvier 1768 (dernière page du registre, 232) et marques, c
+2 CONC ahier de Friedrichweiler de 1789, N. Dorvaux et P. Lesprand, 1908, p. 100–102, transcription
+1 NOTE https://peter-burg.de/wordpress/saarland/friedrichweiler/quellen
+0 @SJTR55@ SOUR
+1 TITL Michael Tritz • Geschichte der Abtei Wadgassen, 1901, p. 417, vue 444, contrat de Friedrichweiler avec la paroisse d’Oberkirch, 21 janvier 1768, SULB
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1757099107/files/images/00000444.tif/142,720,1796,1865/1160,/0/default.jpg
+0 @SJTR56@ SOUR
+1 TITL Michael Tritz • Geschichte der Abtei Wadgassen, 1901, p. 152, vue 179, procès-verbal des 25, 26 et 27 février 1762, SULB
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1757099107/files/images/00000179.tif/full/1350,/0/default.jpg
+0 @SJTR57@ SOUR
+1 TITL Michael Tritz • Geschichte der Abtei Wadgassen, 1901, p. 153, vue 180, les cinq noms de Friedrichweiler et Joannes Mang à Schaffhausen, SULB
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1757099107/files/images/00000180.tif/full/1350,/0/default.jpg
+0 @SJTR58@ SOUR
+1 TITL Michael Tritz • Geschichte der Abtei Wadgassen, 1901, p. 154, vue 181, les quatre lièvres et la remise du droit de chasse, SULB
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1757099107/files/images/00000181.tif/full/1350,/0/default.jpg
+0 @SJTR59@ SOUR
+1 TITL Dictionnaire de l’Académie française • 5ᵉ édition, 1798, « sou », unité de compte de douze deniers
+1 NOTE https://www.dictionnaire-academie.fr/article/A5S1075
 0 TRLR

@@ -575,6 +575,27 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .cassini-pair details summary{color:var(--link);cursor:pointer}
 .cassini-pair details p{margin:10px 0;font:inherit}
 @container(max-width:480px){.cassini-maps{grid-template-columns:1fr}}
+.mang-dates{margin:26px 0;padding:20px 0 12px;border-block:1px solid var(--line);font:400 16px/1.45 Barlow,Arial,sans-serif;color:var(--ink);text-align:left}
+figure.mang-dates figcaption{font:600 25px/1.05 var(--big);margin:0 0 10px;color:inherit}
+.mang-dates>div{margin-bottom:16px}
+.mang-dates details{border-top:1px solid var(--line)}
+.mang-dates summary{display:grid;grid-template-columns:16px 1fr auto;align-items:center;gap:0 8px;padding:12px 0;cursor:pointer;color:var(--link)}
+.mang-dates summary::-webkit-details-marker{display:none}
+.mang-dates summary:before{content:'+';grid-row:1/3;font-size:22px}
+.mang-dates details[open] summary:before{content:'−'}
+.mang-dates summary span{color:var(--muted);font:500 14px/1.4 Barlow,Arial,sans-serif}
+.mang-dates summary b{grid-column:2;font:400 clamp(18px,4.9vw,24px)/1.3 var(--read);word-spacing:.08em}
+.mang-dates summary strong{grid-column:3;grid-row:1/3;font:600 32px/1 var(--big)}
+.mang-dates details div{font-variant-numeric:tabular-nums;margin:0 0 16px 24px}
+.mang-dates small{display:block;color:var(--muted);font:400 14px/1.45 Barlow,Arial,sans-serif;border-top:1px solid var(--line);padding-top:12px}
+.mang-dates .under{color:var(--link)}
+.local-tree.contrat-1768>a::before,.local-tree.contrat-1768>a::after{content:none}
+.local-tree.contrat-1768>a{display:block;padding:14px 0 6px}
+.contrat-1768 ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,218px),1fr));gap:0 24px;padding:0;list-style:none;margin:14px 0}
+.contrat-1768 li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line);font:500 16px/1.35 Barlow,Arial,sans-serif}
+.contrat-1768 li b{font:600 22px/1.2 var(--big);color:var(--link)}
+.contrat-1768>div{color:var(--muted);text-align:left}
+.contrat-1768>div a.under{display:inline}
 .deux-sources dl{margin:12px 0;text-align:left}
 .deux-sources dl>div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:12px;padding:13px 0;border-top:1px solid var(--line)}
 .deux-sources dt{font-weight:600;color:var(--link)}

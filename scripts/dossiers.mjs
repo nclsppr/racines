@@ -203,6 +203,14 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(chambreHuppert().includes(e(S.RUG4.url))&&chambreHuppert().includes(e(S.RUG5.url)));
     assert(dossiers.sarre.sections[215][2].includes('RUGV6'));
     assert(dossiers.originesbreyer.sections[157][2].includes('JTR43'));
+    assert(dossiers.originesbreyer.sections[165][1].includes('quarante-six jours'));
+    assert.equal((Date.UTC(1789,2,8)-Date.UTC(1789,0,21))/86400000,46);
+    assert.equal(((12*12+6)/(4*12+6)).toFixed(1),'2.8');
+    assert(contratFriedrichweiler().includes('5 croix pour 9 habitants'));
+    assert.equal(new Set(marquesFriedrichweiler.map(([who])=>who)).size,9);
+    assert.deepEqual(lignesWadgassen.map(([,letters])=>[...letters].reduce((n,c)=>n+valeursWadgassen[c],0)),[1708,1708,1668]);
+    assert(article.includes(datesWadgassen())&&article.includes(e(S.MNG71.url)));
+    assert(dossiers.sarre.sections[138][2].includes('SFT73'));
     const lenzen=metiersLenzen();
     assert(lenzen.includes(images.lenzen1800)&&lenzen.includes('47 habitants')&&lenzen.includes('>45</b>'));
     assert.equal(lenzen.split('<dt>').length-1,5);
@@ -311,7 +319,8 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     christinaboschert:'SWN20',nocesarmbruster:'SWN17',magdalena1845:'SWN15',actearmbruster:'SWN27',mairesuhm:'GSU22',ecoleohlsbach:'GSU24',contratssuhm:'GSU29',permis1866:'GCH2',
     registredomicile:'RXE3',mohr1930:'MND1',neudorf1883:'MND4',dossier23834:'MND2',
     wehrden1738:'JGT1',bousdifferten:'JGT4',lorsong:'JTR11',saintcharles:'JTR5',noceslorson:'JTR4',georgtrunzler:'JGT11',
-    coffre1798:'RUG5',cahiersrug:'RUGA3',marrainerug:'RUG1',veuvesdifferten:'JTR35',retourlorson:'JTR28',placetrunzler:'JTR39',
+    coffre1798:'RUG5',cahiersrug:'RUGA3',marrainerug:'RUG1',seldefriedrichweiler:'JTR59',lievreslorson:'JTR58',maisonlorson:'JTR50',chevaldifferten:'JTR55',frereslorson:'JTR51',nocesremark:'JTR53',albertlouis:'JTR47',ecoletrunzler:'JTR49',
+    veuvesdifferten:'JTR35',retourlorson:'JTR28',placetrunzler:'JTR39',
     legionjoeuf:'JTR2',victorinekrebs:'JTR10',pierreemile:'JTR4',declarations1928:'R8X1',declarations8x:'R8X2',
     fratriespath:'BWJ12', josephhaigerach:'HSF3', kreszentiaspath:'HSF1', jakobinaspath:'HSF5', bansnordrach:'HSF8', franziskawussler:'HSF10', benediktnordrach:'HSF12', ameriquespath:'HSF16', emilemineur:'MND1', questionnaire1926:'ELC13', domicile1918:'ELC7', livresainte:'ELC1', successionjean:'LY26',
     jacquesanne:'MLE1', quatreenfantsmoyeuvre:'MLE2', edouardmoyeuvre:'MLE7', montreedmond:'MLE8', citesaintrobert:'MLE10', irenejeannine:'MLE27', albertjacques:'MLE14', marcellereifer:'MLE16',
