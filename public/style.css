@@ -1712,3 +1712,38 @@ main :focus:not(:focus-visible){outline:none}
 .mc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:370px){.bc-1898{padding:11px}.bc-1898 table{font-size:12px}.mc-1936 ol{gap:4px}}
 @media(min-width:1181px){.h-leaf>.bc-1898:has(.bc-pages){margin-inline:-34px}}
+
+/* Les trois dates de l’acte de naissance de Maria. */
+.heritage .maria-marge{margin:1.75rem 0 2rem;padding:clamp(15px,3vw,26px);border-block:1px solid #beab8c;background:#faf6ec;color:#253843;text-align:left}
+.heritage .maria-marge figcaption{display:grid;gap:6px;margin:0;color:inherit;font:600 clamp(21px,3vw,26px)/1.2 Georgia,serif;text-align:left}
+.maria-marge figcaption span,.maria-marge time{font:600 15px/1.35 Barlow,Arial,sans-serif;color:#7a4d23;font-variant-numeric:tabular-nums}
+.heritage .maria-marge ol{list-style:none;padding:0;margin:20px 0 16px}
+.heritage .maria-marge li{display:grid;grid-template-columns:6.25rem 1fr;gap:16px;margin:0;font:400 16px/1.45 Barlow,Arial,sans-serif}
+.maria-marge li>div{position:relative;padding:0 0 20px 20px;border-left:1px solid #beab8c}
+.maria-marge li:last-child>div{padding-bottom:0}
+.maria-marge li>div::before{content:"";position:absolute;inset:6px auto auto -5px;width:9px;height:9px;border-radius:50%;background:#915422;box-shadow:0 0 0 4px #faf6ec}
+.maria-marge b{display:block;font:600 18px/1.25 Georgia,serif;margin:0 0 4px}
+.maria-marge>div{border-top:1px solid #dacdb9;padding-top:14px;display:flex;flex-wrap:wrap;gap:10px 24px;font:600 15px/1.35 Barlow,Arial,sans-serif}
+.heritage .maria-marge a{color:#75461c}
+@media(max-width:480px){
+ .heritage .maria-marge li{grid-template-columns:1fr;gap:2px;border-top:1px solid #dacdb9;padding-top:12px;margin-top:12px}
+ .maria-marge li>div{padding:0;border:0}
+ .maria-marge li>div::before{display:none}
+}
+
+.merc-sarre{margin:24px auto;text-align:left;color:var(--ink);font:400 16px/1.4 Barlow,Arial,sans-serif}
+.merc-sarre figcaption{font:inherit;text-align:left;color:inherit}
+.merc-sarre strong{display:block;font:600 23px/1.2 Georgia,serif;margin:0 0 7px;text-wrap:balance}
+.merc-images,.merc-comptes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+.merc-images a{display:block;text-decoration:none}
+.merc-images a+a{margin-top:12px}
+.merc-images span{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-weight:600}
+.merc-images svg{width:15px;height:15px}
+.merc-images img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:3px}
+.merc-comptes span{float:right;font-variant-numeric:tabular-nums}
+.merc-comptes>div>div{display:flex;gap:3px;margin-top:8px}
+.merc-comptes i{flex:1;background:var(--line);height:13px;border-radius:1px}
+.merc-comptes .veuve{background:var(--link)}
+.merc-sarre p,.merc-sarre small{display:block;color:var(--muted);font:400 15px/1.4 Barlow,Arial,sans-serif;text-align:left;margin:10px 0}
+.merc-sarre summary{cursor:pointer;color:var(--link);font-weight:600}
+@media(max-width:540px){.merc-images{grid-template-columns:1fr}.merc-comptes{gap:12px;font-size:14px}}

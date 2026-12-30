@@ -69,6 +69,9 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       if(a.id)assert(P[a.id]);
       if(a.dossier)assert(dossiers[a.dossier[0]].sections[a.dossier[1]],a.q);
     }
+    assert(suitePieper[66]&&pieperVoyages(66).includes('Keuth'));
+    assert(suitePieper[65]&&pieperVoyages(65).includes('433 pas-'));
+    assert(received.get(3)==='PSG1'&&!openRequests.some(r=>r[0]===3));
     assert.equal(openRequests.length,requests.length-received.size);
     for(const [i,src] of received)assert(!openRequests.some(r=>r[0]===i)&&S[src]);
     assert.equal(asks.filter(a=>a.on).map(a=>a.id).join(','),'7,12');
@@ -231,6 +234,13 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(pontBliesbruck().includes(images.pontBliesbruck)&&pontBliesbruck().includes('CC BY-NC'));
     assert(dossiers.liliane.sections[3][2].includes('JFL8'));
     assert(poidsNoel().includes('550')&&jouetsSarrelouis.some(([id,nom])=>id===650&&nom==='H. Donnevert'));
+    for(const {noms,veuves,source} of merceriesSarre){
+      assert(S[source]&&noms.length===8&&noms[5]==='Pieper');
+      assert.equal(new Set(noms).size,8);
+      assert(veuves.every(n=>noms.includes(n)));
+    }
+    assert.deepEqual(merceriesSarre.map(a=>a.veuves.length),[2,3]);
+    assert(merceriesPieper().includes('6 noms de famille en commun'));
     assert.equal(new Set(jouetsSarrelouis.map(r=>r[0])).size,5);
     assert.deepEqual([2,3].map(i=>jouetsSarrelouis.reduce((kg,row)=>kg+row[i],0)),[1700,1599]);
     assert.deepEqual(jouetsSarrelouis.find(row=>row[0]===657).slice(2),[750,706]);
@@ -261,6 +271,8 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.equal(m1936.split('class="mc-v').length-1,13);
     assert.equal(m1936.split('mc-marie')[0].split('<li ').length-1,46);
     assert(m1936.includes('cinq enfants à 32 femmes, six à 12 et sept à 10'));
+    assert(article.includes('href="#heritage-maria"')&&article.includes('id="heritage-maria"'));
+    assert.equal((article.match(/<time datetime="(1901-12-10|1921-08-21|1966-12-24)"/g)||[]).length,3);
     const maldenBook=dossiers.originesleydinger.sections;
     const pompiers=pompiersSchwarzenholz();
     assert.equal(pompiers.split('<li ').length-1,29);
@@ -352,8 +364,8 @@ for(const [alias,keys] of Object.entries({
   uhlipetersbach:['PET13','PKE1'],parentskling:['PKF1','PKF4'],deuxjeankling:['PKE1','PKE2'],
   deuxsecretaires:['FKU3','BMP6'],medaillemarguerite:['FKU4','FKU5','DU4'],
   noelpieper1926:['PLU75','PLU83','PLU84'],aventpieper:['PLU81'],susanne1964:['PLU78','PLU79'],
-  bishoprock:['PLU88','PLU89','PLU91','PLU92'],capnord:['PLU32','PLU100','PLU101'],
-  jeannepieper:['PJE19','PJE2'],jeannot:['CRE02'],paulakreuz:['PJE7'],mariabechtel:['PJE16','VS73'],
+  bishoprock:['PLU88','PLU89','PLU91','PLU92'],capnord:['PLU32','PLU100','PLU101','PLU102','PLU104','PLU107'],
+  jeannepieper:['PJE19','PJE2'],jeannot:['CRE02'],paulakreuz:['PJE7'],mariabechtel:['PSG5','PSG6','PJE16','VS73'],signaturespieper:['PSG1','PSG2','PSG5'],organisteweber:['PSG2','PSG7'],demijournee:['PLU112','PLU117','PLU118'],
   pieper1916:['PJE11','PJE12','PJE13'],elisemerlebach:['PJE10'],deuxfoltz:['BTF6','BTF7','BTF10'],
   apprentiferblantier:['PPM1','PPM18','PPM19'],assesseur:['PPM25','PPM27'],
   cinemakraemer:['PPM20','PPM23'],toitsmerlebach:['PPM29'],

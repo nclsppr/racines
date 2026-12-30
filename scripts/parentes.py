@@ -3059,14 +3059,14 @@ people.extend([
  (974485, None, False, 'Jean Jules', 'MENEGHETTI', 'M', ('ABT 1910', ''), None, '', 'PJE1 PJE2 PJE3 PJE4 PJE19 D WRF2 WRF3 WRF4 WRF5 WRF8', 'Jean Jules dans W06 et Hans dans W12. Le relevé d’un autre mariage donne un Jean Jules né en Allemagne en 1910. Cette identification, celle de l’apprenti et celle du marchand de radios restent à vérifier séparément.'),
  (974486, 974369, True, 'Liliane Brigitte Jeanne', 'MENEGHETTI', 'F', ('26 OCT 1936', 'Merlebach'), ('17 SEP 2002', 'Cocheren'), '', 'PJE4 CRE02 C D', 'Le tableau familial situe Liliane parmi les enfants du premier mariage de Jean Jules. Dates identiques dans le fichier des décès. Cocheren n° 44.'),
  (974487, 974369, True, 'Jean Jacques Alexandre', 'MENEGHETTI', 'M', ('24 JUN 1939', 'Merlebach'), ('18 MAR 2002', 'Freyming-Merlebach'), '', 'CRE02 C D', 'Jeannot dans la famille. Le jour de naissance et l’année du décès concordent avec le fichier Insee, acte n° 88. Son père reste à vérifier dans l’acte.'),
- (974488, None, False, 'Charles', 'BECHTEL', 'M', ('1894', 'Bas-Rhin'), None, '', 'PJE8 PJE9 PJE16 PJE17 PJE19 D VS73', 'Karl pour la famille. Un arbre avance un mariage dans le Bas-Rhin et un décès dans les Vosges. Un Charles né le 5 novembre 1894 à Mothern meurt le 27 février 1973 à Boulay-Moselle, n° 16. Lieu de décès en désaccord. Ne pas attribuer ce décès sans preuve.'),
+ (974488, None, False, 'Charles', 'BECHTEL', 'M', ('1894', 'Bas-Rhin'), None, '', 'PSG5 PJE8 PJE9 PJE16 PJE17 PJE19 D VS73', 'Karl pour la famille, Charles dans la mention de mariage de Maria. L’année 1894 vient d’un arbre qui le dit mort dans les Vosges. Un Charles né le 5 novembre 1894 à Mothern meurt le 27 février 1973 à Boulay-Moselle, n° 16. Vérifier la naissance de l’époux dans l’acte du 21 août 1921 avant de lui attribuer ce décès.'),
 ])
 unions.extend([
  (974366, 974482, 974478, None, None, 'BTF7 BTF8 BTF18'),
  (974367, 974483, 901004, None, None, 'PJE5 PJE6 PJE19 D'),
  (974368, 974485, 901006, None, None, 'PJE1 PJE2 PJE19 D'),
  (974369, 974485, None, None, None, 'PJE4 C D'),
- (974370, 974488, 901001, None, None, 'PJE8 PJE16 PJE17 PJE19 D'),
+ (974370, 974488, 901001, '21 AUG 1921', 'Mothern (Bas-Rhin)', 'PSG5'),
 ])
 
 # Les enfants d’Elisabeth Truntzler, de Werbeln aux bords de l’Avre.

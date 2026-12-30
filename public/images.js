@@ -83,3 +83,6 @@ images.parentsCure="assets/malden-1950-parents.jpg";
 images.celinaCamus="assets/camus-1898.jpg";
 images.charlesBarbier="assets/barbier-1898.jpg";
 images.mansuy1896="assets/barbier-1896.jpg";
+images.mercerieMaria="assets/mercerie-pieper-1905.jpg";
+images.confiserieMaria="assets/confiserie-pieper-1905.jpg";
+images.mercerieLouis="assets/mercerie-pieper-1911.jpg";

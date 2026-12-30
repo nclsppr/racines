@@ -19,7 +19,7 @@ ppl = {int(n):p for n,p in data['people'].items()}
 src = data['sources']
 # Marriage of the parents is recorded in the child's record in the local database.
 marriage_refs = {
-    1:['LV1','J1'], 2:['BR3','B'], 3:['L9'], 4:['D'], 6:['LY1','LY2'],
+    1:['LV1','J1'], 2:['BR3','B'], 3:['L9'], 4:['PSG1','PSG2','PSG3','PSG4','D'], 6:['LY1','LY2'],
     5:['BR4','BR5'], 11:['BR14','BR15'], 22:['KP4','KP5'], 45:['KP6','KP7'], 91:['KP8','KP9'],
     7:['CF61','CJ1','CH1','DIE41','L8','H8','CH8'], 8:['P1','PLU5'], 9:['MD2'], 14:['CJ2','CJ3'],
     15:['CH9','CH10','H1'], 16:['P2'], 18:['M7'], 19:['M9'], 30:['CH19','H6'], 31:['CH12','H3'],
@@ -300,8 +300,8 @@ assert aschild[14] == 14 and 14 in links[28,29]
 # individuel citent leur tableau familial et conservent les divergences.
 # numéro, prénoms, nom, sexe, naissance, commune, décès, commune, références, note
 pieper = [
-    (901001,'Marie Marguerite','PIEPER','F','10 DEC 1901','Sarreguemines','','','C D BR9',
-     'Dite Maria, épouse de Karl Bechtel dans le tableau familial, qui lui donne 61 ans à sa mort. Le mariage de Charles Bechtel et de Marie Marguerite est à chercher à Mothern. Une légende situe Maria devant le magasin de Willy.'),
+    (901001,'Marie Marguerite','PIEPER','F','10 DEC 1901','Sarreguemines','24 DEC 1966','Freyming','PSG5 PSG6 C D BR9 W07',
+     'Maria Margaretha dans l’acte n° 439. Née à dix heures, déclarée le lendemain. Dans la marge, la commune du mariage est corrigée en « lisez Mothern ». Elle y épouse Charles Bechtel le 21 août 1921. Décédée à Freyming à 65 ans et 14 jours, et non à 61 ans comme dans le tableau familial. Sur la photo de la devanture, la légende la situe aux côtés de son frère Willy.'),
     (901002,'Pierre Auguste','PIEPER','M','23 JAN 1903','Sarrelouis (Saarlouis)','7 JUL 1990','Freyming-Merlebach','C D PP8 PP2 PPM16 PPI90',
      'Dit Auguste. Le fichier Insee porte SAARLOUIS en toutes lettres. Décès n° 204.'),
     (901003,'Frédéric','PIEPER','M','23 JAN 1903','Sarrelouis (Saarlouis)','23 JAN 1903','Sarrelouis (Saarlouis)','C D',
@@ -583,6 +583,9 @@ birth_refs.update({3084:['FK125','FK126','FK140'],3098:['FK121'],6168:['FK127'],
 death_refs.update({6168:['FK127'],6169:['FK128'],12336:['FK131'],12337:['FK132'],12338:['FK137']})
 marriage_refs.update({3084:['FK126','FK125'],6168:['FK129']})
 
+birth_refs[8]=['PSG1','D']
+birth_refs[9]=['MD3','PSG1']
+
 def extra_unions(n):
     for a,b,first,second,ref in parentes.relations:
         if n==a:association(b,first,ref.split())
@@ -634,7 +637,16 @@ for n in sorted(ppl):
         raw('2 PLAC Merlebach')
         text_line(2,'NOTE','Le Républicain Lorrain situe le retour au jour à 13 h 55. La durée varie selon les récits. Le Luxemburger Wort nomme les deux mineurs et signale les conduites restées intactes.')
         cite(['R1','R2','R4','R7','R8','R9','R14'],2)
-    if n==8:occupation('Plombier',['D'])
+    if n==8:
+        occupation('Ferblantier',['PSG1'],'8 FEB 1901','Sarreguemines')
+        occupation('Compagnon ferblantier',['PSG5'],'11 DEC 1901','Sarreguemines')
+        occupation('Plombier',['D'])
+    if n==16:
+        occupation('Forgeron',['PSG1'])
+        text_line(2,'NOTE','Lecture de Schmiedes sur le mariage de son fils en 1901, après le décès de Wilhelm.')
+    if n==17:event('RESI','8 FEB 1901','Sarrelouis (Saarlouis)',['PSG1'])
+    if n in (8,9):event('RESI','8 FEB 1901','Sarreguemines',['PSG1'])
+    if n in (18,19):event('RESI','8 FEB 1901','Merlebach',['PSG1'])
     if n==694:event('BAPM','16 DEC 1725','Völklingen (Sarre)',['SRX5','SRX6'])
     if n==1389:event('BAPM','18 FEB 1691','Völklingen (Sarre)',['SRX5','RSRP41'])
     if n in (694,695,1389,1391):
@@ -958,7 +970,7 @@ for n in sorted(ppl):
         occupation('Meunier',['WR3'],'5 FEB 1805','Seingbouse')
         occupation('Charpentier',['WR1','WR5'],'1811','Seingbouse')
     if n==18:
-        for title,dates in [('Cloutier', [('1872','MD2'),('1873','MD3')]),
+        for title,dates in [('Cloutier', [('1872','MD2'),('1873','MD3'),('8 FEB 1901','PSG1')]),
                             ('Mineur', [('1882','MD4 MD5'),('1888','MD10'),('1890','MD6')])]:
             for year,refs in dates:occupation(title,refs.split(),year,'Merlebach')
     if n in (462,924,1848,1852,3708):occupation(p["occupation"],p["sources"])
@@ -1804,12 +1816,16 @@ for i,first,last,sex,birth,town,death,where,refs,note in pieper:
     person(i,first,last,sex,private=False)
     # Les portraits, la succession commerciale et les bulletins de décès ne datent pas la naissance.
     dates=[c for c in codes if not c.startswith(('ECO','PPV','PPMOUS'))]
+    if i==901001:dates=['PSG5','PSG6']
     if i==901005:dates=['C','D']
     if i==901007:dates=['BR9','PPI83']
     event('BIRT',birth,town,dates)
     if i==901005:
         event('DEAT',death,where,['PPM17','PJE10'])
         text_line(2,'NOTE','Identification probable d’après le faire-part et le relevé de décès.')
+    elif i==901001:
+        event('DEAT',death,where,['PSG5'])
+        text_line(2,'NOTE','Mention portée le 29 décembre 1966 en marge de la naissance.')
     elif death:event('DEAT',death,where,dates+[c for c in codes if c.startswith('PPV')])
     if i==901008:
         raw('1 EVEN')
@@ -1943,7 +1959,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==960474:text_line(1,'NOTE','Date et lieu à vérifier. Le 6 février à Daxlanden selon Badische Heimat, le 6 août à Flaxlanden selon la notice alsacienne.')
     if f==960472:text_line(1,'NOTE','Le père est identifié par son métier et son hameau. Les deux actes de 1667 ne nomment pas la mère. Rien ne permet de déduire une autre union.')
     if f==964308:event('MARR',location=parentes.SEE,refs=ref.split())
-    if f in (974366,974367,974368,974370,974379,974380,974381):
+    if f in (974366,974367,974368,974379,974380,974381):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Union proposée à vérifier dans le registre. Jour et lieu non établis.')
     if f==974369:text_line(1,'NOTE','Enfants attribués au premier mariage de Jean Jules, mère à rechercher.')
@@ -1980,6 +1996,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if when or f in (972003,972008,972011,960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303,969420):event('MARR',when,where,ref.split())
     if 974359<=f<=974365:text_line(2,'NOTE','Union proposée sur relevé. Vérifier les conjoints et les filiations dans le registre.')
     if 974330<=f<=974332:text_line(2,'NOTE','Mariage à confirmer dans le registre. Date d’après un arbre publié.')
+    if f==974370:text_line(2,'NOTE','Mention marginale du 1er septembre 1921 sur la naissance de Maria Margaretha Pieper. Lire Mothern après correction du lieu.')
     if when and (971700<=f<=971761 or f in (964287,964288)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les relevés de Sarre.')
     if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311) or 969421<=f<=969423):
@@ -2292,6 +2309,12 @@ assert '2 STAT challenged' not in records['@I185@'] and '2 DATE 21 MAY 1783' in 
 assert '2 STAT challenged' not in records['@I370@']
 assert '2 SOUR @SEYW5@' in records['@F185@'] and '2 SOUR @SEYW1@' in records['@F92@']
 assert '2 PLAC Sarreguemines' in records['@F960050@'] and '2 DATE 8 APR 1931' in records['@F960037@']
+# L’acte de Maria donne les deux événements en marge. L’homonyme de Boulay reste séparé.
+assert '2 DATE 24 DEC 1966' in records['@I901001@'] and '2 PLAC Freyming' in records['@I901001@']
+assert '1 DEAT' not in records['@I974488@']
+assert '2 SOUR @SPSG1@' in records['@F4@'] and '2 SOUR @SPSG2@' in records['@F4@']
+assert records['@F974370@'].count('1 MARR')==1 and '2 DATE 21 AUG 1921' in records['@F974370@']
+assert '2 PLAC Mothern, Bas-Rhin, France' in records['@F974370@'] and '2 SOUR @SPSG5@' in records['@F974370@']
 assert '1 MARR' not in records['@F13@']
 for n in (205,411,412,415,823,824,1648,678,685,694,1389,1390,2710):
     assert '2 STAT challenged' in records[f'@I{n}@']

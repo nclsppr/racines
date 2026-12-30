@@ -546,10 +546,10 @@ Bien cordialement,
 Nicolas Pieper`);
 // Conserver les numéros des anciens renvois pour les favoris.
 const received=new Map([
- [0,'CIV28Y'],[17,'CIV28I'],[21,'CIV28G'],[23,'CIV28A'],[38,'CIV28J'],[41,'CIV28M'],[43,'CIV28P'],[44,'DIE31']
+ [3,'PSG1'],[0,'CIV28Y'],[17,'CIV28I'],[21,'CIV28G'],[23,'CIV28A'],[38,'CIV28J'],[41,'CIV28M'],[43,'CIV28P'],[44,'DIE31']
 ]);
 const openRequests=requests.filter(([i])=>!received.has(i));
-function letter(i){if(received.has(i))return modal('Réponse reçue le 28 décembre 2026',ref(received.get(i)));let [,where,t,why,contact,url]=requests.find(r=>r[0]===i);modal(t,`<div class="eyebrow">${where}</div><p class="mt">${glue(why)}</p><p class="mt"><b>${contact}</b> · <a href="${url}" target="_blank" rel="noreferrer">Service ${ic('external')}</a></p><textarea id="model" rows="15" class="mt" aria-label="Demande modifiable">${e(data.letters[i]).replace(/\u00a0/g,' ')}</textarea><div class="row"><button class="btn" data-act="copy">Copier le texte</button><small>À compléter · aucun envoi automatique</small></div>`)}
+function letter(i){if(received.has(i))return modal(i===3?'Mariage retrouvé à Sarreguemines, n° 16':'Réponse reçue le 28 décembre 2026',i===3?ref('PSG1')+ref('PSG2'):ref(received.get(i)));let [,where,t,why,contact,url]=requests.find(r=>r[0]===i);modal(t,`<div class="eyebrow">${where}</div><p class="mt">${glue(why)}</p><p class="mt"><b>${contact}</b> · <a href="${url}" target="_blank" rel="noreferrer">Service ${ic('external')}</a></p><textarea id="model" rows="15" class="mt" aria-label="Demande modifiable">${e(data.letters[i]).replace(/\u00a0/g,' ')}</textarea><div class="row"><button class="btn" data-act="copy">Copier le texte</button><small>À compléter · aucun envoi automatique</small></div>`)}
 // Une ligne par filiation contestée dans le GEDCOM. La dernière personne du
 // chemin reste accessible quand on retire ses parents, on ne la compte donc pas.
 const upstreamPaths=Object.values(paths).map(routes=>routes.map(path=>path.slice(0,-1)));
