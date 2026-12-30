@@ -7165,6 +7165,10 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | PLU25 | [SULB • Annuaire de la Sarre, 1927, p. XI, vue 15, légende de l’astérisque (détail)](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000015.tif/1540,3150,1063,375/760,/0/default.jpg) | 0 |
 | PLU26 | [Roland Geiger • Relevé des Restitutionsakten de Sarrebruck, n° 1124, Y 136/48, bail de 1925 et plan de Dillingen vers 1950](https://hfrg.de/index.php?id=572#:~:text=Y%20136%2F48) | 0 |
 | PLU27 | [Bundesarchiv • Wiedergutmachung, § 4.11.2, p. 177 du PDF, fonds du Landgericht Saarbrücken, LG.SB, Restitutionsakten](https://www.bundesarchiv.de/assets/bundesarchiv/de/Downloads/Erklaerungen/wiedergutmachung-dokumentation.pdf#page=177) | 0 |
+| BXF7 | [Hermann Franz • Die Kirchenbücher in Baden, 3ᵉ édition, Karlsruhe, 1957, p. 72, Bräunlingen, registres de 1640 et desserte de Bubenbach](https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil2_Seite68-147.pdf#page=5) | 2 |
+| BXF8 | [Hermann Franz • Die Kirchenbücher in Baden, 3ᵉ édition, Karlsruhe, 1957, p. 76, Bubenbach, rattachement en 1727 et registres à partir de 1790](https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil2_Seite68-147.pdf#page=9) | 2 |
+| BXF9 | [Hermann Franz • Die Kirchenbücher in Baden, 3ᵉ édition, Karlsruhe, 1957, p. 255, Urach, Schollach et registres du XVIIIᵉ siècle](https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil4_Seite228-296.pdf#page=28) | 2 |
+| BXF10 | [Landesarchiv Baden-Württemberg • LEO-BW, Bubenbach, les verriers de St. Peter et les deux paroisses avant 1789](https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/8171/Bubenbach%2B-%2BAltgemeinde~Teilort) | 2 |
 
 ## Pistes annexes
 

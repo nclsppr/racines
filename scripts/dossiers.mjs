@@ -131,6 +131,8 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(sarrelouis.includes('4 fois')&&sarrelouis.includes('sur 6 lignes')&&sarrelouis.includes(e(S.PLU20.url)));
     for(const ref of ['PLU22','PLU23','PLU24','PLU25','PLU26','PLU27'])assert(dillingen.includes(e(S[ref].url)));
     assert(dillingen.includes('Y 136/48')&&dillingen.includes('une seule source'));
+    const verrerie=paroissesBubenbach();
+    for(const ref of ['BXF7','BXF8','BXF9','BXF10'])assert(verrerie.includes(e(S[ref].url)));
     const lea=leaCourteau();
     assert(lea.includes('<b>193</b>')&&lea.includes('23 jours après elle'));
     for(const ref of ['APC1','GEN37M','LEA40','GEN36','LIV16','PPI00'])assert(lea.includes(e(S[ref].url)));
@@ -401,6 +403,11 @@ for (const [anchor,ref] of Object.entries({"neuvechapelle1914": "VLW3", "hostenb
   assert(dossiers[key].paths.some(([,rows])=>rows.some(([n])=>n===index)),anchor);
 }
 assert.equal(people[392].mother,785);
+assert.equal(people[392].birth,'');
+for(const ref of ['BXF7','BXF8','BXF9','BXF10']){
+  assert(people[392].sources.includes(ref));
+  assert(dossiers.originesleydinger.sections[passagesDirects.bubenbach[1]][2].includes(ref));
+}
 assert.equal(people[25088].death,'BEF 1583');
 const numbers = new Set(requests.map(r=>r[0]));
 assert.equal(numbers.size, requests.length);

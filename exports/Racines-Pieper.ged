@@ -9770,7 +9770,8 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE En 1822 il assiste à la noce de son fils Charles. Une histoire de la famille relève aussi les métiers de commerçant et de boucher et mentionne l’achat d’un moulin à Merlebach en 1776. Le métier de meunier reste incertain. Sou
 2 CONC s la graphie Eguenet, il est dit veuf en troisièmes noces de Marguerite Schmitt. Le registre du 1ᵉʳ juin donne sa mort la veille à treize heures, à 66 ans. Le tableau propose une naissance le 4 avril 1754 à Bubenbach. Eugène aura
-2 CONC it alors eu 72 ans à sa mort. Le même tableau donne pour mère Gertrud Koerner. Le baptême reste à lire.
+2 CONC it alors eu 72 ans à sa mort. Le même tableau donne pour mère Gertrud Koerner. Le baptême reste à lire. Si les 66 ans sont exacts, la naissance se situe entre le 1ᵉʳ juin 1759 et le 31 mai 1760. Pour les deux dates possibles, che
+2 CONC rcher d’abord à Bräunlingen, puis à Urach. Les registres propres à Bubenbach répertoriés par Hermann Franz commencent en 1790.
 1 SOUR @SSC33@
 1 SOUR @SVSO6@
 1 SOUR @SVSO1@
@@ -9786,6 +9787,10 @@
 1 SOUR @SGSU16@
 1 SOUR @SVSG21@
 1 SOUR @SDHM1@
+1 SOUR @SBXF7@
+1 SOUR @SBXF8@
+1 SOUR @SBXF9@
+1 SOUR @SBXF10@
 0 @I393@ INDI
 1 NAME Marguerite /SCHMITT/
 2 GIVN Marguerite
@@ -14233,7 +14238,8 @@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Maître verrier et aubergiste à Bubenbach. Il achète en 1759 les deux cinquièmes de Verrerie-Sophie, près de Forbach. Il se marie deux fois et a dix enfants connus. Les dates viennent du tableau de Christian Schmitt, repris par plusi
-2 CONC eurs arbres. Son fils Martin le dit pourtant originaire de Bräunlingen. Ses parents viennent du même tableau et aucun baptême n’a encore été lu.
+2 CONC eurs arbres. Son fils Martin le dit originaire de Bräunlingen, dont dépendait aussi Bubenbach. Le lieu de naissance reste à vérifier. Ses parents viennent du même tableau et aucun baptême n’a encore été lu. En 1727, année prop
+2 CONC osée pour sa naissance, des verriers venus de St. Peter s’installent à Bubenbach. La notice historique ne donne pas leurs noms. Chercher le baptême de Martin à Bräunlingen.
 1 SOUR @SVSO6@
 1 SOUR @SVSO1@
 1 SOUR @SVSO4@
@@ -14249,6 +14255,9 @@
 1 SOUR @SVSO19@
 1 SOUR @SDHM1@
 1 SOUR @SLCT1@
+1 SOUR @SBXF7@
+1 SOUR @SBXF8@
+1 SOUR @SBXF10@
 0 @I785@ INDI
 1 NAME Gertrud /KOERNER/
 2 GIVN Gertrud
@@ -14266,7 +14275,8 @@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Première épouse de Martin. Un tableau plus récent du même auteur écrit Kirner. Elle meurt à Verrerie-Sophie à 43 ans, cinq ans après le départ de la Forêt-Noire. Martin se remarie dix semaines plus tard. Sous les formes Kirne
-2 CONC r ou Koemer, la compilation Dancourt–Boudry la rattache à un couple mort à Schollach. Vérifier son baptême à Urach avant de retenir cette ascendance. Les cinq fiches plus anciennes reprennent une même compilation.
+2 CONC r ou Koemer, la compilation Dancourt–Boudry la rattache à un couple mort à Schollach. Vérifier son baptême à Urach avant de retenir cette ascendance. Les cinq fiches plus anciennes reprennent une même compilation. Schollach relev
+2 CONC ait alors de la paroisse d’Urach. Les registres répertoriés par Hermann Franz pour cette paroisse couvrent la période du baptême proposé en 1722.
 1 SOUR @SVSG21@
 1 SOUR @SDB77201@
 1 SOUR @SDB77202@
@@ -14274,6 +14284,7 @@
 1 SOUR @SVSO15@
 1 SOUR @SVSO17@
 1 SOUR @SDHM1@
+1 SOUR @SBXF9@
 0 @I786@ INDI
 1 NAME Jean Thibaut /SCHMITT/
 2 GIVN Jean Thibaut
@@ -96827,6 +96838,10 @@
 1 SOUR @SGSU16@
 1 SOUR @SVSG21@
 1 SOUR @SDHM1@
+1 SOUR @SBXF7@
+1 SOUR @SBXF8@
+1 SOUR @SBXF9@
+1 SOUR @SBXF10@
 1 SOUR @SVSG22@
 1 SOUR @SDB77185@
 1 SOUR @SDB77186@
@@ -98309,10 +98324,14 @@
 1 SOUR @SVSO19@
 1 SOUR @SDHM1@
 1 SOUR @SLCT1@
+1 SOUR @SBXF7@
+1 SOUR @SBXF8@
+1 SOUR @SBXF10@
 1 SOUR @SVSG21@
 1 SOUR @SDB77201@
 1 SOUR @SDB77202@
 1 SOUR @SVSG18@
+1 SOUR @SBXF9@
 0 @F393@ FAM
 1 HUSB @I786@
 1 WIFE @I787@
@@ -125383,4 +125402,16 @@
 0 @SPLU27@ SOUR
 1 TITL Bundesarchiv • Wiedergutmachung, § 4.11.2, p. 177 du PDF, fonds du Landgericht Saarbrücken, LG.SB, Restitutionsakten
 1 NOTE https://www.bundesarchiv.de/assets/bundesarchiv/de/Downloads/Erklaerungen/wiedergutmachung-dokumentation.pdf#page=177
+0 @SBXF7@ SOUR
+1 TITL Hermann Franz • Die Kirchenbücher in Baden, 3ᵉ édition, Karlsruhe, 1957, p. 72, Bräunlingen, registres de 1640 et desserte de Bubenbach
+1 NOTE https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil2_Seite68-147.pdf#page=5
+0 @SBXF8@ SOUR
+1 TITL Hermann Franz • Die Kirchenbücher in Baden, 3ᵉ édition, Karlsruhe, 1957, p. 76, Bubenbach, rattachement en 1727 et registres à partir de 1790
+1 NOTE https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil2_Seite68-147.pdf#page=9
+0 @SBXF9@ SOUR
+1 TITL Hermann Franz • Die Kirchenbücher in Baden, 3ᵉ édition, Karlsruhe, 1957, p. 255, Urach, Schollach et registres du XVIIIᵉ siècle
+1 NOTE https://www.landesarchiv-bw.de/sixcms/media.php/120/INA4_Franz_KirchenbuecherBaden_Teil4_Seite228-296.pdf#page=28
+0 @SBXF10@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • LEO-BW, Bubenbach, les verriers de St. Peter et les deux paroisses avant 1789
+1 NOTE https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/8171/Bubenbach%2B-%2BAltgemeinde~Teilort
 0 TRLR
