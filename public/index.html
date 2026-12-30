@@ -58,7 +58,12 @@
 <link rel="preload" href="assets/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/barlow-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css"></head>
+<link rel="stylesheet" href="style.css">
+<script>
+// A tap made while the site is still loading is answered as soon as it is ready, and nothing scrolls under the reader's finger.
+for(const kind of ['wheel','touchmove','keydown','mousedown'])addEventListener(kind,()=>window.moved=true,{passive:true,once:true});
+addEventListener('click',window.tap=ev=>{const b=ev.target.closest('button');if(b)window.tapped=b},true);
+</script></head>
 <body>
 <button class="skip btn" data-act="skip">Aller au contenu</button>
 <header><div class="wrap hbar">
@@ -70,11 +75,12 @@
 <div id="sky" data-page="0"><script>
 // The scene keeps its place from the first paint, so nothing jumps when the 3D arrives a second later.
 // On a direct link to another page, the home stays out of sight until that page is ready.
-(()=>{const sky=document.getElementById('sky'),key=location.hash.slice(1),art=x=>sky.style.setProperty('--art','url("assets/'+x+'")');
+(()=>{const sky=document.getElementById('sky'),key=location.hash.slice(1)||document.documentElement.dataset.page||'',art=x=>sky.style.setProperty('--art','url("assets/'+x+'")');
  if(key&&!/^(personne-|arbre|film$)/.test(key)){document.documentElement.classList.add('opening');sky.hidden=/^(heritage|lucien$)/.test(key);sky.dataset.page='';return}
  if(location.protocol==='file:')return;
- art('v/mine.webp');
- if(window.WebGL2RenderingContext&&!matchMedia('(prefers-reduced-motion:reduce)').matches)sky.classList.add('descent')})()
+ // The small picture only holds the place of the 3D scene. Without the scene, the sharp one stays.
+ const deep=window.WebGL2RenderingContext&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
+ if(deep)sky.classList.add('descent');art(deep?'v/mine.webp':'v/mine-scene.webp')})()
 </script><div class="view"><div class="wrap"><h1 id="title">La famille de Gérard et Chantal Pieper</h1><div id="sub"></div><div id="launch"><button class="btn" data-act="descend"><i data-i="lamp"></i>Descendre dans le temps</button><button class="pill" data-act="tree">Voir l’arbre</button><button class="pill" data-act="film" aria-label="Le film"><i data-i="play"></i><span>Le film</span></button><button class="pill" data-album="0" aria-label="Lire les récits de famille"><i data-i="book"></i>Nos histoires</button></div></div>
 <div id="hud"></div><div id="ride"><button class="pill" data-act="tree">Passer à l’arbre</button><button class="ib" data-act="motion" aria-pressed="false" aria-label="Arrêter l’animation" title="Arrêter l’animation"><i data-i="pause"></i></button></div></div></div>
 <main class="wrap"><div id="tree">

@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 const read=f=>readFileSync(new URL('../public/'+f,import.meta.url),'utf8');
 const elements={};
 const document={
- querySelector:key=>elements[key]??={innerHTML:'',focus(){},showModal(){},querySelector:()=>({focus(){}})},
+ querySelector:key=>elements[key]??={innerHTML:'',dataset:{},focus(){},showModal(){},querySelector:()=>({focus(){}})},
  querySelectorAll:()=>[]
 };
 const script=['data','images','icons','main','pages','branches','archive','proches','familles'].map(k=>read(k+'.js')).join('\n');

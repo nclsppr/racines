@@ -857,10 +857,14 @@ const kinSections={
  mohr:[940010,960001,960002,960003,960004,960005],
  alfred:[940009],fratrierose:[940006,940007,940008,940009]
 };
+let kinAt;
 function expandKin(key,i){
- const found=Object.entries(kinSections).find(([name])=>passagesDirects[name]?.[0]===key&&passagesDirects[name][1]===i);
+ if(!kinAt){
+  kinAt=new Map();
+  for(const [name,ids] of Object.entries(kinSections)){const at=passagesDirects[name]?.join();if(at&&!kinAt.has(at))kinAt.set(at,ids)}
+ }
  // Une ancienne copie de proches.js peut manquer une fiche au moment de la publication.
- const ids=found?.[1].filter(kinName);
+ const ids=kinAt.get(key+','+i)?.filter(kinName);
  if(!ids?.length)return '';
  const names=ids.map(n=>nameOf(kinName(n)));
  return '<div class="kin-jumps">'+ids.map((n,j)=>{
@@ -1104,7 +1108,7 @@ function relativeBody(id){
   ${id===930022?`<a class="under mt" href="${e(S.PI3.url)}" target="_blank" rel="noopener noreferrer">Voir le portrait dans le bulletin de Spicheren ${ic('external')}</a>`:''}
   ${lineage(id)}${kinLinks(id)}${context}
   <details class="mt"><summary>Sources (${refs.length})</summary>${refs.map(ref).join('')}</details>
-  <div class="kin-jumps"><button data-kin="2" class="under">${ic('people')} Tous les proches</button><a class="under" href="#proche-${id}">Lien vers la fiche ${ic('external')}</a></div>`;
+  <div class="kin-jumps"><button data-kin="2" class="under">${ic('people')} Tous les proches</button>${shareLink('proche-'+id,'Partager cette fiche')}</div>`;
 }
 // Relatives take the colour of the branch they belong to.
 const toneOf=id=>color[P[id]?sideOf(sosaFor(id)):branches[familyTrail.get(id).anchor]];

@@ -77,7 +77,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(dieuze.includes('data-id="7"')&&received.has(44));
     const latest=newsBlock();
     assert(!latest.includes('undefined')&&news.length===6);
-    for(const [,title,,to] of news)assert(to==='questions'||P[to]||passagesDirects[to],title);
+    for(const [,title,,to] of news)assert(newsPages[to]||P[to]||passagesDirects[to],title);
     const mothers=tableauFreyming();
     assert.equal(new Set(meresFreyming.map(row=>row[0])).size,14);
     assert.equal(meresFreyming.length,14);

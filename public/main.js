@@ -55,7 +55,8 @@ const ic=x=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none
 const FOUR='Nicolas, Elisabeth, Emilie et Magali',who=p=>p.id===1?FOUR:short(p);
 $$('[data-i]').forEach(i=>i.innerHTML=ic(i.dataset.i));
 const menu=[['tree','Arbre'],['people','Famille'],['atlas','Atlas'],['clock','Chronologie'],['book','Album'],['file','Archives']];
-$('#nav').innerHTML=menu.map(([i,l],n)=>`<button data-nav="${n}">${ic(i)}${l}</button>`).join('');
+const menuButtons=menu.map(([i,l],n)=>`<button data-nav="${n}">${ic(i)}${l}</button>`).join('');
+$('#nav').innerHTML=menuButtons;
 // Cool tones on Gérard's side, warm tones on Chantal's side. The same palette as the engravings.
 const color=['','#f3cf86','#6ea6cf','#dd9a4e','#5f9ed0','#8fd1d6','#eeb24a','#dd8459'];
 const pics={4:'0-1',8:'3-0',9:'2-2'}, initials=p=>[p.given[0],p.surname[0]].join(''),img=(src,alt,att='')=>`<img src="${lite[src]||images[src]}" alt="${e(alt)}" decoding="async" ${att}>`;
@@ -83,10 +84,30 @@ function watchLists(){
  nearEnd.disconnect();$$('[data-rest]').forEach(b=>nearEnd.observe(b));
 }
 const ref=k=>{let s=S[k];return `<div class="ref"><b>${k}</b><div>${s.url?`<a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)} ${ic('external')}</a>`:e(s.title)}${s.url.includes('mail.google')?'<small>Gmail privé · compte du destinataire requis</small>':''}</div></div>`};
+// A passage can cite thirty records, and a story four hundred passages: each list is written when someone opens it.
+const sourceList=refs=>`<details data-refs="${refs.join(' ')}"><summary>Sources · ${refs.join(' · ')}</summary></details>`;
+function openSources(list){
+ const refs=list?.dataset.refs;if(!refs)return;
+ delete list.dataset.refs;list.insertAdjacentHTML('beforeend',refs.split(' ').map(ref).join(''));
+}
+// Every story has a page of its own at /recits/…, so a link sent to someone shows its title and its picture.
+// The publication writes these pages (scripts/recits.mjs) and marks the site. Without the mark, offline for instance, addresses stay behind the #.
+const hasPages=document.documentElement?.dataset.recits!==undefined;
+const pageNames={heritage:'willy',dossiers:''};
+const storyOf=key=>Object.hasOwn(passagesDirects,key)?passagesDirects[key][0]:/^livret-\d$/.test(key)?'livret':key.startsWith('heritage-')?'heritage':key;
+const isStory=key=>key==='lucien'||Object.hasOwn(pageNames,key)||Object.hasOwn(dossiers,key);
+function linkTo(key){
+ const story=storyOf(key);
+ if(!hasPages||!isStory(story))return key&&'#'+key;
+ const name=pageNames[story]??story;
+ return 'recits'+(name&&'/'+name)+(story===key?'':'#'+key);
+}
+const shareLink=(key,label,cls='')=>`<a class="under ${cls}" href="${linkTo(key)}" data-share="${key}"><span>${label}</span> ${ic('share')}</a>`;
 const A=$('#modal'), box=$('#dialogwrap'), small=()=>innerWidth<=800,stacked=()=>innerWidth<=980;
 let tab=0,mode=0,root=1,selected=1,depth=small()?4:6,pistes=true,hist=[],album=0,archive=0;
 const allowed=id=>id&&(pistes||!P[id]||!uncertain(P[id]));
-function modal(label,content,cls=''){A.className=cls;box.innerHTML=`<div class="mhead line"><h2>${label}</h2><button class="ib" data-act="close" aria-label="Fermer">${ic('x')}</button></div><div class="mbody">${content}</div>`;if(!A.open)A.showModal();A.scrollTop=0;address(null,true)}
+const sheet=(label,content,tools='')=>`<div class="mhead line"><h2>${label}</h2>${tools}<button class="ib" data-act="close" aria-label="Fermer">${ic('x')}</button></div><div class="mbody">${content}</div>`;
+function modal(label,content,cls='',tools=''){A.className=cls;delete A.dataset.dossier;box.innerHTML=sheet(label,content,tools);if(!A.open)A.showModal();A.scrollTop=0;address(null,true)}
 const fact=(ico,k,desc,note)=>`<div class="fact">${ic(ico)}<div><small>${e(k)}</small><b>${e(desc)}</b>${note?'<small>'+e(note)+'</small>':''}</div></div>`;
 // The four children come first and on equal footing.
 function kinProfile(){

@@ -88,7 +88,7 @@ function heritagePage(){
  <div class="h-deck">
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
- <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Copier le lien</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
+ <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
  <div role="navigation" class="h-picks h-digital" aria-label="Six histoires à découvrir">
  <a href="#heritage-valentin"><span>1759</span>Les cent ducats du peintre de Saint-Avold ${ic('arrow')}</a>
  <a href="#heritage-rosa"><span>1796</span>Sœur Rosa et l’abbaye épargnée ${ic('arrow')}</a>
@@ -271,17 +271,14 @@ function heritagePage(){
  <p class="h-finish">Merlebach, 1931.<br>Cherchez Guillaume. C’est Willy.</p>
  ${heritageProof('Le livret, les mariages parisiens, les registres militaires et les onze élus','LV1 J1 L9 FAMR1 CF29 CF69 CPR6 BR3 PP1 PPM1 PPM18 DIE31 GRM12 GRM13 GRM14 ICR14 JFL1 JFL5 JFL6 JFL7 GEN36 GEN37M APC1 LEA40 LIV16 PPI00 FFI52A FFI52M DEF2 CJA1 CJA2 CIV29G CIV29P CIN1996')}
  <div class="h-end"><button data-dossier="livret" data-section="0">Le mariage de Gérard et Chantal ${ic('arrow')}</button><button data-nav="0">Retrouver l’arbre ${ic('tree')}</button></div>
- <div class="h-imprint">Racines · Photographies du fonds familial Pieper · <a href="https://racines.pieper.fr/#heritage">racines.pieper.fr/#heritage</a></div>
+ <div class="h-imprint">Racines · Photographies du fonds familial Pieper · <a href="https://racines.pieper.fr/recits/willy">racines.pieper.fr/recits/willy</a></div>
  </section></div></div></article>`;
 }
 
 function heritageAction(button){
  const d=button.dataset;
  if('heritageCopy' in d){
-  const url=siteUrl+(location.hash.startsWith('#heritage-')?location.hash:'#'+pageKey()),status=$('#h-status');
-  const manual=()=>{status.innerHTML=`<a href="${e(url)}">${e(url)}</a>`};
-  if(navigator.clipboard?.writeText)navigator.clipboard.writeText(url).then(()=>{status.textContent='Lien copié.'},manual);
-  else manual();
+  sendLink(wanted().startsWith('heritage-')?wanted():pageKey(),text=>{$('#h-status').textContent=text});
   return true;
  }
  const behavior=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';

@@ -3817,9 +3817,18 @@ const passagesDirects={
   hewener:['originesleydinger',14], emilepierre:['originesleydinger',15], teterchen:['originesleydinger',16],
   erick:['fratries',14], alfred:['fratries',16], truntzler:['originesbreyer',27], glasdell:['bonhomme',12], mariejeanne:['atelier',8], associes:['atelier',9]
 };
+// The first address given to each passage, listed once: the longest story opens 424 passages.
+let addresses;
+function addressOf(key,i){
+  if(!addresses){
+    addresses=new Map();
+    for(const [alias,at] of Object.entries(passagesDirects))if(!addresses.has(at.join()))addresses.set(at.join(),alias);
+  }
+  return addresses.get(key+','+i);
+}
 function passageLink(key,i){
-  const found=Object.entries(passagesDirects).find(([,v])=>v[0]===key&&v[1]===i);
-  return found?`<a class="under to-lineages" href="#${found[0]}">Lien vers ce passage ${ic('external')}</a>`:'';
+  const alias=addressOf(key,i);
+  return alias?shareLink(alias,'Partager ce passage','to-lineages'):'';
 }
 function dossierMembers(ids) {
   const members=list=>list.map(id=>member(P[id])).join('');
@@ -5158,9 +5167,45 @@ function familleDieuze(){
     <div class="dieuze-question"><span>Ces trois enfants avaient-ils pour sœur</span> <button class="under" data-id="7">Liliane Marguerite Crouvoisier ?</button></div>
   </figure>`;
 }
+// Family photographs are shown whole, on a blurred copy of themselves.
+function storyBanner(key){
+  const cover=covers[key]||'lorraine',print=!/^(metier|mine|lorraine|gravure|reumaux)/.test(cover);
+  return `<figure class="banner${print?' print':''}">${print?img(cover,'','class="haze" aria-hidden="true"'):''}${img(cover,'')}<figcaption>${coverCredit(cover)}</figcaption></figure>`;
+}
+// The column beside a story: what remains to be proved, the branches it follows, its passages.
+function storyAside(key){
+  const d=dossiers[key];
+  return `
+    ${d.research?`<p class="alert mt">${e(d.warning||'Parentés à vérifier. Les rapprochements proposés restent distincts des liens établis.')}</p>`:''}
+    ${!d.research&&d.ids.some(id=>P[id].hyp)?'<p class="alert mt">Les actes documentent ces familles. Leur rattachement à Liliane Crouvoisier reste à confirmer.</p>':''}
+    ${['originesbreyer','breyer'].includes(key)?dossierLink('sarre','Les parents de Guillaume et la famille Trunzler'):''}
+    ${key==='originesbreyer'?dossierLink('pfeiffer','Les familles d’Anne Catherine, Jacques et Georges'):''}
+    ${key==='pfeiffer'?dossierLink('originesbreyer','Le mariage de Nicolas et Marguerite en 1871',41):''}
+    ${key==='pfeiffer'?'<button class="btn mt" data-branch="23">Remonter les Pfeiffer et les Reeb</button>':''}
+    ${key==='sarre'?'<button class="btn mt" data-branch="21">Explorer la branche de Joséphine</button>':''}
+    ${key==='originesleydinger'?'<button class="btn mt" data-branch="192">De Falck à Téterchen</button>':''}
+    ${key==='originesleydinger'?dossierLink('verriers','Des verriers venus de Suisse'):''}
+    ${key==='verriers'?dossierLink('originesleydinger','La suite à Verrerie-Sophie et à Stiring'):''}
+    ${key==='originesleydinger'?'<button class="btn mt" data-branch="6">Voir la branche de Lucien</button>':''}
+    ${['originesleydinger','fratries','walter'].includes(key)?dossierLink('parentsrose','Georges Walter et Anne Wussler, parents probables de Rose'):''}
+    ${key==='parentsrose'?'<button class="btn mt" data-branch="13">Voir l’arbre de Rose</button>':''}
+    ${key==='siersthal'?'<button class="btn mt" data-branch="44">Explorer la famille d’André Kupper</button><button class="btn mt" data-branch="354">Continuer avec les Huth et Meyer</button>':''}
+    ${['originesbreyer','bonhomme'].includes(key)?dossierLink('siersthal','Du moulin de Seingbouse au pays de Bitche'):''}
+    ${['originesleydinger','chantal','walter'].includes(key)?dossierLink('fratries','Les deux fratries et leurs descendants'):''}
+    ${key==='originesbreyer'?'<button class="btn mt" data-branch="5">Voir les sept premières générations</button>':''}
+    ${key==='originesbreyer'?dossierLink('bonhomme','Continuer jusqu’aux verriers vers 1590'):''}
+    ${key==='bonhomme'?'<button class="btn mt" data-branch="183">Voir l’arbre des Bonhomme</button>':''}
+    ${lineageGuide(d)}
+    <details class="contents mt" ${small()?'':'open'}><summary>Dans ce dossier · ${d.sections.length} passages</summary>
+      ${d.sections.map(([t],i)=>`<button data-jump="${i}">${e(t)} ${ic('down')}</button>`).join('')}</details>
+    `;
+}
+// A story can hold four hundred passages. The first ones open at once, the others follow while the reader begins.
+let moreOfStory=()=>{};
+const whenIdle=globalThis.requestIdleCallback||(f=>setTimeout(f,30));
 function dossier(key,section) {
   const d=dossiers[key];
-  const body=d.sections.map(([label,body,refs,photos],i)=>
+  const passage=([label,body,refs,photos],i)=>
     `<section id="passage-${i}" class="passage">
        <h3>${e(label)}</h3><p>${e(body)}</p>
        ${key==='yvette'&&i===1?portraitsDeClasse():photos?`<div class="prints">${photos.map(j=>`<button data-photo="${j}" data-from="${key}" data-passage="${i}">${img(gallery[j][0],gallery[j][1],'loading="lazy"')}<small>${e(gallery[j][1])}</small></button>`).join('')}</div>`:''}
@@ -6273,9 +6318,10 @@ function dossier(key,section) {
        ${key==='riedseltz'&&i===0?dossierLink('liliane','Les sept Crouvoisier du train n° 55',10):''}
        ${expandKin(key,i)}
        ${iconography(key,refs)}
-       <details><summary>Sources · ${refs.join(' · ')}</summary>${refs.map(ref).join('')}</details>
+       ${sourceList(refs)}
        ${d.paths?`<div class="line"><button class="under to-lineages" data-index>↑ ${['civray','livret','journaux','chantal'].includes(key)?'Revenir au sommaire':'Revenir aux générations'}</button>${passageLink(key,i)}</div>`:''}
-     </section>`).join('');
+     </section>`;
+  let written=Math.min(d.sections.length,(+section||0)+10);
   const neighbours={
     verriers:['originesleydinger','bonhomme','walter'],
     sarrelouis:['peintre','pieper','muller'],    peintre:['sarrelouis','muller','pieper'],    livret:['famille','chantal','yvette','walter'],
@@ -6284,46 +6330,33 @@ function dossier(key,section) {
     breyer:['originesbreyer','yvette','atelier'],walter:['originesleydinger','chantal','civray'],
     riedseltz:['liliane','juvelize','hubsch'],liliane:['riedseltz','crouvoisier','juvelize'],beauraing:['originesleydinger','fratries'],civray:['originesbreyer','originesleydinger'],yvette:['originesbreyer','famille','atelier'],atelier:['famille','memoire','pieper'],famille:['yvette','atelier','chantal'],memoire:['atelier','pieper','yvette'],chantal:['walter','liliane','famille'],pieper:['sarrelouis','peintre','muller','memoire']};
   const related=neighbours[key]||Object.keys(dossiers).filter(k=>k!==key&&dossiers[k].ids.some(i=>d.ids.includes(i))).slice(0,3);
-  // Family photographs are shown whole, on a blurred copy of themselves.
-  const cover=covers[key]||'lorraine',print=!/^(metier|mine|lorraine|gravure|reumaux)/.test(cover);
-  modal(e(d.title),`<figure class="banner${print?' print':''}">${print?img(cover,'','class="haze" aria-hidden="true"'):''}${img(cover,'')}<figcaption>${coverCredit(cover)}</figcaption></figure>
-   <div class="reader"><div class="aside">
-    ${d.research?`<p class="alert mt">${e(d.warning||'Parentés à vérifier. Les rapprochements proposés restent distincts des liens établis.')}</p>`:''}
-    ${!d.research&&d.ids.some(id=>P[id].hyp)?'<p class="alert mt">Les actes documentent ces familles. Leur rattachement à Liliane Crouvoisier reste à confirmer.</p>':''}
-    ${['originesbreyer','breyer'].includes(key)?dossierLink('sarre','Les parents de Guillaume et la famille Trunzler'):''}
-    ${key==='originesbreyer'?dossierLink('pfeiffer','Les familles d’Anne Catherine, Jacques et Georges'):''}
-    ${key==='pfeiffer'?dossierLink('originesbreyer','Le mariage de Nicolas et Marguerite en 1871',41):''}
-    ${key==='pfeiffer'?'<button class="btn mt" data-branch="23">Remonter les Pfeiffer et les Reeb</button>':''}
-    ${key==='sarre'?'<button class="btn mt" data-branch="21">Explorer la branche de Joséphine</button>':''}
-    ${key==='originesleydinger'?'<button class="btn mt" data-branch="192">De Falck à Téterchen</button>':''}
-    ${key==='originesleydinger'?dossierLink('verriers','Des verriers venus de Suisse'):''}
-    ${key==='verriers'?dossierLink('originesleydinger','La suite à Verrerie-Sophie et à Stiring'):''}
-    ${key==='originesleydinger'?'<button class="btn mt" data-branch="6">Voir la branche de Lucien</button>':''}
-    ${['originesleydinger','fratries','walter'].includes(key)?dossierLink('parentsrose','Georges Walter et Anne Wussler, parents probables de Rose'):''}
-    ${key==='parentsrose'?'<button class="btn mt" data-branch="13">Voir l’arbre de Rose</button>':''}
-    ${key==='siersthal'?'<button class="btn mt" data-branch="44">Explorer la famille d’André Kupper</button><button class="btn mt" data-branch="354">Continuer avec les Huth et Meyer</button>':''}
-    ${['originesbreyer','bonhomme'].includes(key)?dossierLink('siersthal','Du moulin de Seingbouse au pays de Bitche'):''}
-    ${['originesleydinger','chantal','walter'].includes(key)?dossierLink('fratries','Les deux fratries et leurs descendants'):''}
-    ${key==='originesbreyer'?'<button class="btn mt" data-branch="5">Voir les sept premières générations</button>':''}
-    ${key==='originesbreyer'?dossierLink('bonhomme','Continuer jusqu’aux verriers vers 1590'):''}
-    ${key==='bonhomme'?'<button class="btn mt" data-branch="183">Voir l’arbre des Bonhomme</button>':''}
-    ${lineageGuide(d)}
-    <details class="contents mt" ${small()?'':'open'}><summary>Dans ce dossier · ${d.sections.length} passages</summary>
-      ${d.sections.map(([t],i)=>`<button data-jump="${i}">${e(t)} ${ic('down')}</button>`).join('')}</details>
-    </div><article>
+  modal(e(d.title),`${storyBanner(key)}
+   <div class="reader"><div class="aside">${storyAside(key)}</div><article>
     <p class="lead">${e(d.subtitle)}</p>
-    ${body}
+    ${d.sections.slice(0,written).map(passage).join('')}<span id="story-end" hidden></span>
     ${key==='chantal'||key==='walter'?'<button class="btn mt" data-act="story">Le sauvetage de Lucien</button>':''}
     ${related.length?'<h3>Dans la même famille</h3>'+related.map(k=>dossierLink(k)).join(''):''}
     <h3>Dans l’arbre</h3>${dossierMembers(d.ids)}
     ${d.letters.some(i=>!received.has(i))?'<h3>Retrouver les actes</h3>':''}
     ${d.letters.filter(i=>!received.has(i)).map(i=>`<button class="member" data-letter="${i}">${ic('file')}${e(requests.find(r=>r[0]===i)[2])}${ic('next')}</button>`).join('')}
     <div class="line mt"><button class="pill" data-act="dossiers">Tous les dossiers</button>
-    <a class="under" href="#${key}">Lien direct ${ic('external')}</a></div></article></div>`,'story');
+    ${shareLink(key,'Partager ce récit')}</div></article></div>`,'story',shareLink(key,'Partager','pill'));
   A.dataset.dossier=key;
-  address(Object.keys(passagesDirects).find(k=>passagesDirects[k][0]===key&&passagesDirects[k][1]===Number(section))||key,true);
+  document.title=d.title+' · Racines';
+  address(section===undefined?key:addressOf(key,section)||key,true);
+  moreOfStory=all=>{
+    const end=$('#story-end'),from=written;
+    if(!end||A.dataset.dossier!==key||from>=d.sections.length)return;
+    written=all?d.sections.length:Math.min(d.sections.length,from+20);
+    end.insertAdjacentHTML('beforebegin',d.sections.slice(from,written).map((s,i)=>passage(s,from+i)).join(''));
+    for(let i=from;i<written;i++)passageWatch?.observe($('#passage-'+i));
+    whenIdle(()=>moreOfStory());
+  };
+  const title=A.querySelector('.mhead h2');
+  title.tabIndex=-1;title.focus({preventScroll:true});
   if(section!==undefined)jumpToPassage(section);
   followPassages();
+  whenIdle(()=>moreOfStory());
 }
 
 // The side menu shows where the reader is. It opens the right chapter and marks the passage on screen.
@@ -6349,6 +6382,7 @@ function followPassages(){
 }
 
 function jumpToPassage(i){
+ if(!$('#passage-'+i))moreOfStory(true);
  const el=$('#passage-'+i);
  if(!el)return;
  if(small())A.querySelector('.contents').open=false;

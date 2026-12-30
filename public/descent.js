@@ -60,31 +60,43 @@ function mountSky(){
  const shader=(o,u={})=>new T.ShaderMaterial({...o,uniforms:{uTime:time,uLamp:lamp,...u},fragmentShader:glsl+o.fragmentShader,vertexShader:'uniform float uTime;\n'+o.vertexShader});
  let page=0,paused=false,running=false,last=0,w=1,h=1,full=1,half=90,wide=140,y=64,aim=64,slow=0,frames=0,home=null,banner=null,pointer=null;
 
- /* Banner of the inner pages */
+ /* Banner of the inner pages. The light rests where the engraving has its own: the lanterns, the river, the sun, the album, the flame. */
+ const lights=[,[.73,.4],[.83,.3],[.8,.2],[.8,.47],[.865,.46]],rest=new T.Vector2;
  function buildBanner(){
-  const scene=new T.Scene(),u={uMap:{value:null},uSize:{value:new T.Vector2(1,1)},uView:{value:new T.Vector2(1,1)},uMouse:mouse,uFocus:{value:.5}};
+  const scene=new T.Scene(),u={uMap:{value:null},uSize:{value:new T.Vector2(1,1)},uView:{value:new T.Vector2(1,1)},uMouse:mouse,uBox:{value:new T.Vector4(0,0,1,1)},uAt:{value:new T.Vector2(.5,.5)},uFade:{value:0}};
   const quad=new T.Mesh(new T.PlaneGeometry(2,2),shader({depthTest:false,vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`
-   uniform sampler2D uMap;uniform vec2 uSize,uView,uMouse;uniform float uFocus;varying vec2 vUv;
+   uniform sampler2D uMap;uniform vec2 uSize,uView,uMouse,uAt;uniform vec4 uBox;uniform float uFade;varying vec2 vUv;
    void main(){
-    float va=uView.x/uView.y,ia=uSize.x/uSize.y;vec2 k=va>ia?vec2(1.,ia/va):vec2(va/ia,1.);k*=.965;
-    vec2 uv=(vUv-.5)*k+.5;uv.y=clamp(vUv.y*k.y+(1.-k.y)*(1.-uFocus),0.,1.);
+    // Same frame as the still picture: its box, the part it shows, the edge that fades.
+    vec2 at=(vUv-uBox.xy)/uBox.zw;
+    float va=uView.x/uView.y,ba=va*uBox.z/uBox.w,ia=uSize.x/uSize.y;vec2 k=ba>ia?vec2(1.,ia/ba):vec2(ba/ia,1.);
+    vec2 uv=clamp((at*k+(1.-k)*uAt-.5)*.965+.5,0.,1.);
     float lum=dot(texture2D(uMap,uv).rgb,vec3(.3,.59,.11));
     uv+=uMouse*vec2(-.011,.008)*(1.-lum*.8);
     vec3 c=texture2D(uMap,uv).rgb;lum=dot(c,vec3(.3,.59,.11));
     vec2 d=(vUv-uLamp.xy)*vec2(va,1.);float near=exp(-dot(d,d)*3.2);
     float flick=.94+.06*noise(vec2(uTime*5.,3.));
-    c*=.62+near*.85*flick;c+=GOLD*near*.10*(.4+lum);
+    // Where the light is strongest, the amber of the engraving stays amber.
+    c*=.62+near*.8*flick;c+=GOLD*near*.10*(.4+lum);c/=max(1.,max(c.r,max(c.g,c.b)));
     // Coal dust drifting through the beam
     vec2 q=vUv*vec2(va,1.)*26.+vec2(uTime*.22,uTime*.13);vec2 id=floor(q);float s=hash(id);
     float mote=smoothstep(.09,.0,length(fract(q)-vec2(.3+.4*hash(id+3.),.3+.4*hash(id+8.))))*step(.86,s);
     c+=PALE*mote*near*(.5+.5*sin(uTime*1.7+s*40.));
+    if(uFade>0.)c=mix(vec3(.039,.090,.141),c,clamp(at.x/uFade,0.,1.)*step(0.,at.y));
     gl_FragColor=vec4(c,1.);}`},u));
   quad.frustumCulled=false;scene.add(quad);
   const cache={};
   return {scene,show(n){
-   const src=banners[n],t=cache[src]??=texture(src,x=>{if(page===n)u.uSize.value.set(x.image.width,x.image.height)});
-   u.uMap.value=t;if(t.image)u.uSize.value.set(t.image.width,t.image.height);u.uFocus.value=.5},
-   ready:()=>!!u.uMap.value?.image,resize(){u.uView.value.set(w,h)}};
+   const src=banners[n],t=cache[src]??=texture(src,x=>{if(page===n){u.uSize.value.set(x.image.width,x.image.height);resize()}});
+   u.uMap.value=t;if(t.image)u.uSize.value.set(t.image.width,t.image.height)},
+   ready:()=>!!u.uMap.value?.image,resize(){
+    const still=getComputedStyle(view,':before'),px=side=>parseFloat(still[side])||0,[x,y]=still.backgroundPosition.split(' ').map(parseFloat);
+    u.uView.value.set(w,h);
+    u.uBox.value.set(px('left')/w,1-(px('top')+px('height'))/h,px('width')/w,px('height')/h);
+    u.uAt.value.set(x/100,1-y/100);
+    u.uFade.value=(/([\d.]+)%\)$/.exec(still.maskImage)?.[1]||0)/100;
+    const {uBox:{value:b},uAt:{value:a},uSize:{value:s}}=u,r=w*b.z/(h*b.w)/(s.x/s.y),kx=Math.min(1,r),ky=Math.min(1,1/r),[lx,ly]=lights[page]||[.5,.5];
+    rest.set((b.x+(lx-(1-kx)*a.x)/kx*b.z)*2-1,(b.y+(1-ly-(1-ky)*a.y)/ky*b.w)*2-1).clampScalar(-.92,.92)}};
  }
 
  /* Tree page */
@@ -370,7 +382,7 @@ function mountSky(){
   // Lower the resolution once if the device struggles.
   if(last&&frames++>20&&now-last>30&&++slow>40&&ratio>1){ratio=1;slow=-1e9;resize()}
   last=now;if(!paused)time.value+=dt;
-  const px=pointer?pointer[0]:Math.sin(time.value*.5)*.28,py=pointer?pointer[1]:Math.cos(time.value*.37)*.2,ease=1-Math.exp(-dt*5);
+  const px=pointer?pointer[0]:page?rest.x+Math.sin(time.value*.5)*.05:Math.sin(time.value*.5)*.28,py=pointer?pointer[1]:page?rest.y+Math.cos(time.value*.37)*.08:Math.cos(time.value*.37)*.2,ease=1-Math.exp(-dt*5);
   mouse.value.x+=(px-mouse.value.x)*ease;mouse.value.y+=(py-mouse.value.y)*ease;const m=mouse.value;
   if(page===0&&home){
    aim=yFor(Math.max(0,Math.min(1,-$('#sky').getBoundingClientRect().top/Math.max(1,span()))));y+=(aim-y)*(1-Math.exp(-dt*8));if(Math.abs(aim-y)<.02)y=aim;

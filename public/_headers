@@ -1,0 +1,7 @@
+# Les images et les polices restent un jour dans le navigateur, qui vérifie ensuite sans faire attendre.
+# Les pages, les scripts et le style sont contrôlés à chaque visite. Le film aussi, car ses morceaux doivent rester ensemble.
+/assets/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=2592000
+/assets/film/*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate

@@ -7,3 +7,6 @@ Fonds-Racines.7z*
 /.cloudflare/
 /node_modules/
 /public/assets/film/
+# Pages écrites à la publication par scripts/recits.mjs
+/public/recits/
+/public/recits.html

@@ -60,12 +60,14 @@ const lite={
 };
 // One banner per page: tree, families, atlas, timeline, album, archives.
 const banners=[
-  "assets/v/mine.webp",
+  "assets/v/mine-scene.webp",
   "assets/banner-famille.webp",
   "assets/banner-atlas.webp",
   "assets/banner-chronologie.webp",
   "assets/banner-album.webp",
   "assets/banner-archives.webp"
 ];
+// A phone gets the same banners, three times lighter.
+if(globalThis.matchMedia?.('(max-width:700px)').matches)for(let n=1;n<banners.length;n++)banners[n]=banners[n].replace(/^assets\/(?!v\/)/,'assets/v/');
 images.source="assets/source.webp";
 images.lichtenthal="assets/lichtenthal-1833.jpg";

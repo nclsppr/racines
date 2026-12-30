@@ -52,8 +52,8 @@ function rescuePage(){
  <section class="r-front">
  <div class="h-deck">
  <h1 id="r-title">${rescueTitle}</h1>
- <p>Le 10 avril 1962, au puits Reumaux de Merlebach, un éboulement enferme Lucien Leydinger et René Pfeiffer au fond d’une galerie. Lucien a vingt-cinq ans.</p>
- <div class="h-tools"><button class="btn" data-down>Descendre ${ic('down')}</button><button data-heritage-copy>Copier le lien</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
+ <p>Le 10 avril 1962, au puits Reumaux de Merlebach, un éboulement enferme Lucien Leydinger et René Pfeiffer au fond d’une galerie. Lucien a vingt-cinq&nbsp;ans.</p>
+ <div class="h-tools"><button class="btn" data-down>Descendre ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
  </div>
  <figure>${img('galerie','Deux mineurs poussent un wagonnet de charbon dans une galerie boisée','width="1280" height="853" fetchpriority="high"')}<figcaption>Illustration. Les silhouettes sont imaginaires.</figcaption></figure>
  </section>
@@ -65,7 +65,7 @@ function rescuePage(){
  <ol>${rescueStops.map(rescueStop).join('')}</ol></div>
  </section>
  <section class="r-day">
- <figure>${img('mine','Deux silhouettes devant le chevalement de la mine, dans la lumière','loading="lazy"').replace(lite.mine,banners[0])}</figure>
+ <figure>${img('mine-scene','Deux silhouettes devant le chevalement de la mine, dans la lumière','loading="lazy"')}</figure>
  <div><small>Mercredi 11 avril 1962</small><h2>13 h 55</h2><p>Après presque vingt-six heures, Lucien et René retrouvent le jour.</p></div>
  </section>
  <section class="r-notes">
@@ -74,7 +74,7 @@ function rescuePage(){
  <section class="r-last"><p class="h-finish">Lucien est mort le 2 février 2022, à 85 ans. Après ce mercredi d’avril, il a vécu encore cinquante-neuf ans. Deux de ses cinq enfants sont nés après le sauvetage.</p>
  ${heritageProof('Les sources du récit','R1 R4 R7 R8 R9 R10 R11 R12 R13 R14 R2 LY3 L9 LY49 MH14 LMP3 LMP5 LY23 BLB16 PXR8 PXR3 PXR1 LMW6 WUS2 MIN6 MIN5 MIN2 MIN3 R5 R6')}
  <div class="h-end"><button data-branch="6">Les ancêtres de Lucien ${ic('tree')}</button><button data-nav="6">${heritageTitle} ${ic('arrow')}</button></div>
- <div class="h-imprint">Racines · <a href="https://racines.pieper.fr/#lucien">racines.pieper.fr/#lucien</a></div></section>
+ <div class="h-imprint">Racines · <a href="https://racines.pieper.fr/recits/lucien">racines.pieper.fr/recits/lucien</a></div></section>
  </section></article>`;
 }
 

@@ -1,6 +1,7 @@
-const homepageTitle=document.title, siteUrl=$('link[rel=canonical]').href;
+const homepageTitle=document.documentElement.dataset.home||document.title, siteUrl=new URL('/',$('link[rel=canonical]').href).href;
 let extra='';
 const titles=['La famille de Gérard et Chantal Pieper','Les familles','L’atlas familial','Au fil du temps','L’album de famille','Le carnet de recherche',heritageTitle,rescueTitle];
+const pageTitle=()=>tab?titles[tab]+' · Racines':homepageTitle;
 function go(n){
  tab=n;A.close();if(n){expand(false);$('.film video[controls]')?.pause()}
  $$('#nav button').forEach((el,i)=>{const on=i===(n>5?4:n);el.classList.toggle('active',on);el.setAttribute('aria-current',on?'page':'false')});
@@ -8,10 +9,13 @@ function go(n){
  const reading=n>5;
  $('#sky').hidden=reading;
  document.body.classList.toggle('reading-heritage',reading);
- if(!reading)$('#sky').style.setProperty('--art','url("'+banners[n]+'")');
- $('#title').textContent=titles[n];document.title=n?titles[n]+' · Racines':homepageTitle;
+ if(!reading)$('#sky').style.setProperty('--art','url("'+(n||!$('#sky').matches('.descent')?banners[n]:lite.mine)+'")');
+ $('#title').textContent=titles[n];document.title=pageTitle();
  $('#sub').innerHTML=[`<span>L’arbre de</span>${kinOrder.map(i=>`<button data-family="${i}">${family[i][0]}</button>`).join('')}`,familyTab===2?thousands(kinList.length)+' proches à découvrir':familyTab?'Récits de famille et pistes de recherche':'Nicolas, Elisabeth, Emilie, Magali et leurs familles',Object.keys(towns).length+' lieux dans l’histoire familiale','L’ascendance et les proches, des dates les plus récentes aux plus anciennes','Récits, métiers et photographies',thousands(Object.keys(S).length)+' références et '+requests.length+' modèles de demandes'][n]||'';
- $('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives,heritagePage,rescuePage][n]():'';
+ // The publication may have written this story in the page already: it stays, and so does the reader's place.
+ const written=$('#page').dataset.written===pageKey();
+ delete $('#page').dataset.written;
+ if(!written)$('#page').innerHTML=n?[null,familyPage,atlas,chrono,albumPage,archives,heritagePage,rescuePage][n]():'';
  if(n===0){renderTree();if(!extra){extra=`<div class="stats"><button data-act="search"><b>${thousands(people.length)}</b> fiches</button><button data-kin="2"><b>${thousands(kinList.length)}</b> proches</button><button data-act="about"><b>18</b> générations</button><button data-nav="2"><b>${Object.keys(towns).length}</b> lieux</button><button data-act="dossiers"><b>${Object.keys(dossiers).length}</b> dossiers</button><a href="${siteUrl}noms"><b>${new Set(people.map(p=>p.surname).filter(Boolean)).size}</b> noms</a></div><div class="today">${newsBlock()}${comingBlock()}</div><figure class="film"><button class="tile feature" data-act="film"><picture><source media="${tall}" srcset="${lite['film-portrait']}">${img('film','','loading="lazy"')}</picture><span class="cap"><b>Le film de la famille</b><span>Une goutte de pluie tombe sur Merlebach et descend jusqu’en 1410. Deux minutes cinquante, en trois dimensions.</span><span class="btn">${ic('play')}Regarder</span></span></button></figure><div class="trailers">
  <button class="tile" data-act="story">${img('metier-13','','loading="lazy"')}<span class="cap"><b>${rescueTitle}</b><small>Lucien Leydinger · Avril 1962</small></span></button>
  <button class="tile" data-album="1">${img('metier-2','','loading="lazy"')}<span class="cap"><b>Les métiers</b><small>${jobs.length} fiches, du verrier à l’ingénieur</small></span></button>
@@ -21,7 +25,7 @@ function go(n){
  <p class="sm mt">Les 18 générations comptent les pistes. Les rattachements d’Émile Leydinger, de Rose Walter, de Liliane Crouvoisier et de Mayeten Breinings restent à vérifier. <button data-archive="2" class="under">Voir les incertitudes</button></p>`;$('#extra').insertAdjacentHTML('afterbegin',extra);filmPreview()}}
  watchLists();
  if(n===2)mapInit();
- if(!reading)skyPage(n);window.scrollTo(0,0);address(pageKey());
+ if(!reading)skyPage(n);if(!written)window.scrollTo(0,0);address(pageKey());
  heritageStart();rescueStart();
 }
 const clip='assets/film/', tall='(max-width:570px)';
@@ -87,6 +91,20 @@ function gap(id,sex){
   return modal('Hypothèse masquée',`<p>${e(info.why)}</p><button class="btn mt" data-branch="${id}">Voir la branche avec les hypothèses</button>`);
  }
  let i=({12:12,13:12,34:4,35:4,64:9,65:9})[id];modal(missingOne[sex]+' à identifier',`<p>La filiation de ${e(nameOf(P[id]))} reste à établir. ${id===12||id===13?'Lire le mariage n° 50 du 22 août 1928 à Freyming et la naissance de Lucien, n° 116 de 1936 à Merlebach.':'Chercher en priorité une naissance ou un mariage citant les deux parents.'}</p>${member(P[id])}${id===13?dossierLink('parentsrose'):id===12?dossierLink('originesleydinger'):''}<button class="btn mt" ${i!==undefined?'data-letter="'+i+'"':'data-nav="5"'}>Voir les démarches</button>`)}
+// On a phone the share sheet opens. Elsewhere the link is copied, or shown when the browser refuses.
+function sendLink(key,say){
+ const url=siteUrl+linkTo(key),copy=()=>navigator.clipboard?.writeText?navigator.clipboard.writeText(url).then(()=>say('Lien copié'),()=>say(url)):say(url);
+ if(navigator.share&&matchMedia('(pointer:coarse)').matches)navigator.share({title:document.title,url}).catch(err=>{if(err.name!=='AbortError')copy()});
+ else copy();
+}
+document.addEventListener('click',ev=>{
+ const a=ev.target.closest?.('[data-share]');
+ if(!a||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
+ ev.preventDefault();
+ const text=a.firstElementChild,before=a.dataset.label??=text.textContent;
+ text.setAttribute('role','status');
+ sendLink(a.dataset.share,said=>{text.textContent=said;a.classList.add('said');clearTimeout(a.wait);a.wait=setTimeout(()=>{text.textContent=before;a.classList.remove('said')},said.startsWith('http')?12000:2600)});
+});
 document.addEventListener('click',ev=>{
  let b=ev.target.closest('button,[data-gap],[data-id],[data-relative],[data-more],[data-town],[data-family]');if(!b)return;
  let d=b.dataset;
@@ -116,8 +134,8 @@ document.addEventListener('click',ev=>{
  if(d.depth)return sky3.dive(+d.depth);
  if(d.jump!==undefined){
    const key=A.dataset.dossier;
-   const link=Object.entries(passagesDirects).find(([,v])=>v[0]===key&&v[1]===+d.jump);
-   if(link)address(link[0],true);
+   const alias=addressOf(key,d.jump);
+   if(alias)address(alias,true);
    return jumpToPassage(d.jump);
  }
  if(d.side!==undefined){
@@ -210,12 +228,19 @@ document.addEventListener('click',ev=>{
  case 'in':scaleBy(1.34);break; case 'out':scaleBy(1/1.34);break;case 'fit':fit();break;case 'expand':expand(!document.body.classList.contains('expanded'));break
  }
 });
+window.addEventListener('beforeprint',()=>moreOfStory(true));
+document.addEventListener('click',ev=>openSources(ev.target.closest?.('summary')?.parentElement),true);
+document.addEventListener('toggle',ev=>{if(ev.target.open)openSources(ev.target)},true);
+// The button that does the same thing, once a page has been drawn again.
+function twinOf(b){
+ const key=[...b.attributes].filter(a=>a.name.startsWith('data-')).map(a=>`[${a.name}="${CSS.escape(a.value)}"]`).join('');
+ return key&&[...$$('button'+key)].find(x=>x.offsetParent);
+}
 // A tab that redraws its page drops the focus. From the keyboard, it goes back to the same button, or to the start of the page.
 document.addEventListener('click',ev=>{
  const b=ev.target.closest?.('button');
  if(!b||ev.detail||b.isConnected||document.activeElement!==document.body)return;
- const key=[...b.attributes].filter(a=>a.name.startsWith('data-')).map(a=>`[${a.name}="${CSS.escape(a.value)}"]`).join('');
- const twin=key&&[...$$('button'+key)].find(x=>x.offsetParent);
+ const twin=twinOf(b);
  if(twin)twin.focus({preventScroll:true});else{const page=$(tab?'#page':'#workspace');page.tabIndex=-1;page.focus({preventScroll:true})}
 });
 let timeDelay;
