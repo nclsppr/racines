@@ -320,7 +320,7 @@ for(const [alias,keys] of Object.entries({
   jeanpierre1685:['WYP2','WYP4'],marraineweyer:['WYP8','WYP9','WYP10'],deuxoswalt:['WYP15','WYP14'],
   bansjoeuf:['JTR15','JTR16'],emilejoeuf:['JTR17','JTR18','JTR19'],charlesdonnelay:['DNE1','DNE7','DNE2'],
   pauloucharles:['DNE4','DNE5','CIN1977','CIN1982','CIN2022','DNE6'],
-  horlogersavre:['AVS1','AVS2'],temoindessin:['AVS2','AVS4','AVS10'],troiscorbeil:['AVS3','AVS5'],
+  horlogersavre:['AVS1','AVS2'],temoindessin:['AVS2','AVS4','AVS10','AVS13','AVS14'],troiscorbeil:['AVS3','AVS5'],
   nocesavre:['AVR1','AVF1','AVF2'],trouzler:['AVF5','AVF8'],neuffritz:['AVR6','AVR7'],cousinsavre:['AVF11','AVF12'],
   corbeilfritz:['AVF21','AVR12'],amelieleger:['AVF17','AVF27'],parrainmarcus:['SFT61','SFT68'],
   farst:['FAR3','FAR5'],mariagesumhausen:['SFT200','SFT201'],oetztal:['FAR6','FAR7'],
