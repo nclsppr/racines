@@ -61563,13 +61563,15 @@
 2 SOUR @SPLU3@
 2 SOUR @SPLU12@
 2 SOUR @SPLU14@
+2 SOUR @SPLU20@
 1 FAMC @F8@
 2 STAT challenged
 1 FAMS @F902108@
 1 NOTE La maison Pieper situe en 1885 la fondation du commerce par Ludwig et son épouse Johanna. Le tribunal de Sarrelouis inscrit la maison Ludwig Pieper sous le n° A 396 le 21 août 1911 et nomme son propriétaire Ludwig, commerçant. L’a
-2 CONC nnuaire de 1911 donne un Louis Pieper au 2 Schlächterstraße et celui de 1927 un Ludwig Pieper au 4 General-Wildstraße. À Noël 1935 et 1936, le chausseur Hecker situe sa boutique en face de la maison Pieper. En janvier 1938, Johann
-2 CONC a Pieper née Fuhrmann annonce la mort de son mari à la suite d’un accident. Le cortège est annoncé au départ du 4 General-Wildstraße. Le personnel du magasin rend hommage à son fondateur. La fraternité avec Auguste proposée pa
-2 CONC r sichel57 reste à établir.
+2 CONC nnuaire de 1911 donne un Louis Pieper au 2 Schlächterstraße. En 1927, le commerçant Ludwig Pieper du 4 General-Wildstraße est très probablement le fondateur, vu le point de départ des obsèques. Il existe aussi un Ludwig le jeune
+2 CONC , associé en 1920. À Dillingen, le relevé d’un bail de 1925 nomme la firme Ludwig Pieper et Eugen Levy. En 1927, l’annuaire inscrit au 59 Stummstraße Eugen Levy et un commerce de linge au nom de Franz Pieper. Il reste à compare
+2 CONC r les inscriptions des deux entreprises au registre du commerce. À Noël 1935 et 1936, le chausseur Hecker situe sa boutique en face de la maison Pieper. En janvier 1938, Johanna Pieper née Fuhrmann annonce la mort de son mari à la su
+2 CONC ite d’un accident. Le cortège est annoncé au départ du 4 General-Wildstraße. Le personnel du magasin rend hommage à son fondateur. La fraternité avec Auguste proposée par sichel57 reste à établir.
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
 1 SOUR @SPMH48@
@@ -61588,6 +61590,14 @@
 1 SOUR @SPLU16@
 1 SOUR @SPLU17@
 1 SOUR @SPLU18@
+1 SOUR @SPLU20@
+1 SOUR @SPLU21@
+1 SOUR @SPLU22@
+1 SOUR @SPLU23@
+1 SOUR @SPLU24@
+1 SOUR @SPLU25@
+1 SOUR @SPLU26@
+1 SOUR @SPLU27@
 1 SOUR @SPADR1@
 1 SOUR @SPADR2@
 1 SOUR @SPADR3@
@@ -121237,7 +121247,7 @@
 1 TITL Maison Pieper • Historisch wie Saarlouis, chronique illustrée dans le programme du Theater am Ring de Sarrelouis, automne 2023, p. 2
 1 NOTE https://www.saarlouis.de/media/yoyfogxp/theaterprogrammheft_2023_herbst_ly6_kl.pdf#page=2
 0 @SPLU10@ SOUR
-1 TITL Saarland-Lese • Kaufhaus Pieper, Ludwig, maître ferblantier, et son épouse Johanna à Sarrelouis
+1 TITL Florian Russi • Kaufhaus Pieper, le poêle de Johanna et Ludwig, l’ascenseur et les mères de ses camarades, Saarland-Lese
 1 NOTE https://www.saarland-lese.de/vorgestellt/unternehmen/kaufhaus-pieper/
 0 @SSMR2@ SOUR
 1 TITL Brian J. Smith • Relevé partiel des passagers du Franklin, Le Havre–New York, 12 mai 1835, famille Brauner
@@ -125349,4 +125359,28 @@
 0 @SLIV16@ SOUR
 1 TITL Service historique de la Défense • Dossiers administratifs de résistantes et résistants, lettre C, p. 844 du PDF, GR 16 P 147743, Livier Courteau, Marsal, 23 février 1912, colonne FFI
 1 NOTE https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_C.pdf#page=844
+0 @SPLU20@ SOUR
+1 TITL SULB • Annuaire de la Sarre, 1927, Sarrelouis, p. 915, vue 945, les six inscriptions nominatives Pieper (détail)
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000945.tif/32,2145,781,455/760,/0/default.jpg
+0 @SPLU21@ SOUR
+1 TITL SULB • Annuaire de la Sarre, 1927, Dillingen, p. 780, vue 810, l’astérisque devant le commerce de blanc de Franz Pieper (détail)
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000810.tif/110,2706,800,195/760,/0/default.jpg
+0 @SPLU22@ SOUR
+1 TITL SULB • Annuaire de la Sarre, 1927, Dillingen, p. 777, vue 807, Eugen Levy, négociant en gros de bétail (détail)
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000807.tif/838,663,813,167/760,/0/default.jpg
+0 @SPLU23@ SOUR
+1 TITL SULB • Annuaire de la Sarre, 1927, Dillingen, p. 1374, vue 1410, rubrique du linge, Franz Pieper au 59 (détail)
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00001410.tif/70,448,743,320/760,/0/default.jpg
+0 @SPLU24@ SOUR
+1 TITL SULB • Annuaire de la Sarre, 1927, Dillingen, p. 1471, vue 1509, marchands de bétail, Eugen Levy au 59 (détail)
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00001509.tif/40,2800,744,303/760,/0/default.jpg
+0 @SPLU25@ SOUR
+1 TITL SULB • Annuaire de la Sarre, 1927, p. XI, vue 15, légende de l’astérisque (détail)
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000015.tif/1540,3150,1063,375/760,/0/default.jpg
+0 @SPLU26@ SOUR
+1 TITL Roland Geiger • Relevé des Restitutionsakten de Sarrebruck, n° 1124, Y 136/48, bail de 1925 et plan de Dillingen vers 1950
+1 NOTE https://hfrg.de/index.php?id=572#:~:text=Y%20136%2F48
+0 @SPLU27@ SOUR
+1 TITL Bundesarchiv • Wiedergutmachung, § 4.11.2, p. 177 du PDF, fonds du Landgericht Saarbrücken, LG.SB, Restitutionsakten
+1 NOTE https://www.bundesarchiv.de/assets/bundesarchiv/de/Downloads/Erklaerungen/wiedergutmachung-dokumentation.pdf#page=177
 0 TRLR

@@ -63,7 +63,7 @@ assert.equal(kinship.get(6169).get(960450).role,'Fratrie');
 assert(disputed.has(960450));
 assert(disputed.has(960382)&&kinship.get(960373).get(960382).possible);
 assert(relatives[901007].sources.includes('PPM37'));
-for(const [slug,ref] of [['noelpieper','PLU19'],['alfredsaintrambert','ICR5'],['albertmichel','PPM37']]){
+for(const [slug,ref] of [['noelpieper','PLU19'],['pieperdillingen','PLU21'],['ludwigpieper','PLU10'],['alfredsaintrambert','ICR5'],['albertmichel','PPM37']]){
   assert(familyDocument(...passagesDirects[slug]).includes(data.sources[ref].url),slug);
 }
 for(const spouse of [960455,960456])assert.equal(kinship.get(960448).get(spouse).role,'Union');

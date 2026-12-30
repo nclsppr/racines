@@ -6,7 +6,7 @@
 - [Reumaux, dix minutes entre le téléphone et le jour. Ce que disent les journaux d’avril 1962](Reumaux-1962.md)
 - [Les deux sœurs de Göttelborn, leurs sept enfants et la piste Langenfeld](Deux-soeurs-de-Goettelborn.md)
 - [La succession de Willy et les décès des Pieper](Pieper-Merlebach-2026.md) · [Retrouver Micheline et Yvette sur deux photos](Pieper-portraits.md)
-- [Les avis de Sarrelouis en 1938](Pieper-Sarrelouis-1938.md) · [Joachim et les registres du Brandebourg](Pieper-Lenzen.md) · [La naissance de Jean-Marie à Creutzwald](Dieuze-1931-1941.md#jean-marie-à-creutzwald)
+- [Le magasin de Sarrelouis et le bail de Dillingen](Pieper-Sarrelouis-1938.md) · [Joachim et les registres du Brandebourg](Pieper-Lenzen.md) · [La naissance de Jean-Marie à Creutzwald](Dieuze-1931-1941.md#jean-marie-à-creutzwald)
 
 - [Les dix baptêmes de Heimsbrunn](Heimsbrunn.md) · [Deux Jacob à Umhausen](Umhausen-2026.md)
 - [Trois décrets en Moselle](Moselle-2026-12-28.md) · [Vérification des filiations et des dates du 28 décembre 2026](Controles-2026-12-28.md)

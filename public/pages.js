@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['30 décembre 2026','La petite étoile devant Franz Pieper','À Dillingen, un marchand de linge et un négociant en bétail ont la même adresse. Un bail de 1925 cite la maison Ludwig Pieper. Le lien avec Willy reste ouvert.','pieperdillingen'],
  ['30 décembre 2026','Une page pour chaque récit','Envoyez une histoire à quelqu’un. Son titre et son image apparaissent dans le message.','dossiers'],
  ['30 décembre 2026','Léa et sa nièce, 193 jours d’écart','Deux vendeuses du même âge ou presque, à la même adresse à Paris. Trois mariages racontent leur parenté.','leacourteau'],
  ['30 décembre 2026','Joseph, le 45ᵉ ou le 425ᵉ ?','Un mot en tête de la liste des prisonniers de 1918 aide à départager les deux régiments.','flandre1918'],
  ['29 décembre 2026','Vingt minutes après le retour de Lucien','Le 11 avril 1962, les sauveteurs remontent. Les hommes de quatorze heures refusent de descendre.','apresreumaux'],
- ['29 décembre 2026','Sept enfants, les mêmes quatre grands-parents','Deux sœurs épousent deux frères à Illingen. Leur lien avec Yvette reste à vérifier.','hackenspiel'],
- ['29 décembre 2026','À la douane d’Apach','Le registre de Kirsch-lès-Sierck situe Nicolas Manck au poste des douanes dès la naissance de Victoire en 1821.','douaneapach']];
+ ['29 décembre 2026','Sept enfants, les mêmes quatre grands-parents','Deux sœurs épousent deux frères à Illingen. Leur lien avec Yvette reste à vérifier.','hackenspiel']];
 const newsPages={questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);
 const newsBlock=()=>`<section><h2 class="coming">Du nouveau</h2><div class="timeline soon">${news.map(([day,title,line,to])=>`<button ${newsAction(to)} style="--tone:var(--accent)"><span class="when">${day}</span><span><b>${glue(title)}</b><small>${glue(line)}</small></span>${ic('next')}</button>`).join('')}</div></section>`;

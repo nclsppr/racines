@@ -124,6 +124,13 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.equal(finsMaquis.map((fin,i)=>fin==='09-13'?i+1:null).filter(Boolean).join(','),'1,2,4,6,7,9,10,11,12,13');
     assert(maquis.includes('10 lignes sur 16')&&maquis.includes('eugene">11</li>')&&maquis.includes('Courvoisier'));
     for(const ref of ['FFI52A','FFI52M','FFI52G','FFI52S'])assert(maquis.includes(e(S[ref].url)));
+    const sarrelouis=pieperSarrelouis(),dillingen=bailDillingen();
+    assert.equal(pieper1927.length,6);
+    assert.equal(new Set(pieper1927.map(row=>row[2])).size,4);
+    assert.equal(pieper1927.filter(([nom])=>nom==='Friedrich').length,2);
+    assert(sarrelouis.includes('4 fois')&&sarrelouis.includes('sur 6 lignes')&&sarrelouis.includes(e(S.PLU20.url)));
+    for(const ref of ['PLU22','PLU23','PLU24','PLU25','PLU26','PLU27'])assert(dillingen.includes(e(S[ref].url)));
+    assert(dillingen.includes('Y 136/48')&&dillingen.includes('une seule source'));
     const lea=leaCourteau();
     assert(lea.includes('<b>193</b>')&&lea.includes('23 jours après elle'));
     for(const ref of ['APC1','GEN37M','LEA40','GEN36','LIV16','PPI00'])assert(lea.includes(e(S[ref].url)));
@@ -291,7 +298,7 @@ for (const [anchor,ref] of Object.entries({joachimpieper:'PLJ5',baptemelenzen:'P
     valeriemichel:'ROS2',mariemichel:'ROS63',stanislaskieffer:'ROS66',michelriche:'ROS52',
     briestiel:'ROS19',charlottegoussier:'PLG4',reinegoussier:'GOU2',nicolashentz:'GOU3',
     anneparis:'GOU51',demorlant:'GOU50',annemetz:'GOU39',poinsignon:'GOU38',
-    ferdinandpoinsignon:'GOU54',annamariamuller:'PLS1',louismercerie:'PLU2',ludwigannuaire:'PLU3'})){
+    ferdinandpoinsignon:'GOU54',annamariamuller:'PLS1',louismercerie:'PLU2',ludwigannuaire:'PLU3',pieperdillingen:'PLU26'})){
   const [key,index]=passagesDirects[anchor];
   assert.equal(key,'sarrelouis');
   assert(dossiers[key].sections[index][2].includes(ref),anchor);

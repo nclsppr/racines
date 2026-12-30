@@ -1,6 +1,6 @@
 # Ludwig Pieper et Johanna Fuhrmann à Sarrelouis
 
-Recherche du 28 décembre 2026 · [Ouvrir le dossier de Ludwig dans Racines](https://racines.pieper.fr/#ludwigpieper)
+Recherche du 28 au 30 décembre 2026 · [Ouvrir le dossier de Ludwig dans Racines](https://racines.pieper.fr/#ludwigpieper)
 
 **Trois annonces de janvier 1938 relient le fondateur de la maison Pieper à son épouse Johanna, née Fuhrmann, et au 4 de la General-Wildstraße.** Aucune ne nomme ses parents ou Auguste. Pour établir la fraternité proposée par [sichel57](https://gw.geneanet.org/sichel57?lang=fr&n=pieper&p=wilhem+guillaume), il reste à comparer les actes de naissance de Ludwig et d’Auguste, à chercher à Sarrelouis en février 1856 et mars 1866.
 
@@ -36,6 +36,36 @@ L’âge de **82 ans** annoncé par Johanna semble arrondi. Né le 12 février 1
 - **21 août 1911.** Sous le numéro A 396, le tribunal de Sarrelouis inscrit la maison Ludwig Pieper et le commerçant Ludwig Pieper comme propriétaire. Deux journaux rapportent la même inscription. Le [*Deutscher Reichsanzeiger*, 1ᵉʳ septembre, n° 206, p. 12, avis 49070](https://ub-backup.bib.uni-mannheim.de/iipsrv/iipsrv.fcgi?FIF=/reichsanzeiger/film/110-9518/0016.jp2&RGN=0.276,0.267,0.112,0.053&WID=1097&CVT=JPEG) est suivi de la [*Südwestdeutsche Wirtschaftszeitung*, 15 septembre, n° 37, vue 413](https://digital.sulb.uni-saarland.de/viewer/!image/1924821567_1911/413/-/), colonne gauche, juste avant « Amtsgericht Sulzbach ». La page imprimée porte **408**, la [notice de la vue](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1924821567_1911/manifest/) indique 406.
 - **23 janvier, dans un avis publié en 1920.** La [*Saar-Wirtschaftszeitung*, 17 avril 1920, n° 16, p. 228, vue 238](https://digital.sulb.uni-saarland.de/viewer/!image/1913860582_1920/238/-/), colonne droite sous « Amtsgericht Saarlouis », [deuxième avis](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1913860582_1920/files/images/saarwirtschaftszeitung_1913860582_1920_0238.tif/0,415,2358,1300/1660,/0/default.jpg), reprend **A 396** et nomme « Franz Pieper, Jakob Pieper, Ludwig Pieper der Jüngere » comme associés personnellement responsables. Le texte porte « am 23. 1. » sans répéter l’année. La distinction *der Jüngere*, « le jeune », oblige à vérifier de quel Ludwig il s’agit dans chaque source. Elle ne prouve aucune filiation.
 - **30 septembre 1938.** La [*Saarpfälzische Wirtschaftszeitung*, n° 39, p. 706, vue 729](https://digital.sulb.uni-saarland.de/viewer/!image/1919524088_1938/729/-/), colonne gauche, rattache explicitement Jakob Pieper au grand magasin Ludwig Pieper, Kaiser-Friedrich-Ring 8 à Saarlautern. C’est l’adresse de l’entreprise. Le [relevé de 1927](https://adressbuecher.genealogy.net/search?name=Pieper&placeName=Saarlouis) distinguait déjà plusieurs commerçants Pieper dans la ville.
+
+## Quand les enfants venaient pour l’ascenseur
+
+[Florian Russi, *Kaufhaus Pieper*](https://www.saarland-lese.de/vorgestellt/unternehmen/kaufhaus-pieper/) rapporte deux souvenirs de nature différente. Celui du poêle à charbon que Johanna et Ludwig emportaient au marché lui vient d’une habitante de Sarrelouis. Celui de l’ascenseur, dans les années qui ont suivi la Seconde Guerre mondiale, est le sien. Il se souvient de l’attente, de l’homme aux cheveux gris qui annonçait les étages et des mères de ses camarades qui travaillaient au magasin. Rien ne permet d’attribuer un nom aux trois femmes de la [photographie ancienne publiée par le magasin](https://www.saarlouis.de/media/yoyfogxp/theaterprogrammheft_2023_herbst_ly6_kl.pdf#page=2).
+
+## Les six inscriptions de Sarrelouis en 1927
+
+La [page 915, vue 945](https://digital.sulb.uni-saarland.de/viewer/!image/870582461_1927/945/-/) donne **quatre mentions de Kaufmann sur six inscriptions nominatives**. L’encart de la firme W. A. Pieper est exclu. [Revoir les six lignes](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000945.tif/32,2145,781,455/760,/0/default.jpg) ou [ouvrir le tableau dans Racines](https://racines.pieper.fr/#ludwigannuaire).
+
+Le même prénom Friedrich revient chez l’électricien du 13 Weißkreuzstraße et le commerçant du 27 Markt. Peter, maître serrurier, est aussi au 13. Pour Franz et Jakob, le *Kaiser-Friedrich-Ring* est suivi du mot *Neubau*, bâtiment neuf, sans numéro. Les deux prénoms et les métiers concordent avec l’[avis de 1920](https://digital.sulb.uni-saarland.de/viewer/!image/1913860582_1920/238/-/). Ne pas reporter en 1927 le n° 8 que l’[avis de 1938](https://digital.sulb.uni-saarland.de/viewer/!image/1919524088_1938/729/-/) donne pour le magasin de Jakob. Aucune de ces mentions ne livre la filiation de Ludwig.
+
+## À Dillingen, un astérisque au 59 de la Stummstraße
+
+[Lire le récit](https://racines.pieper.fr/#pieperdillingen) · *Annuaire de la Sarre*, 1927, exemplaire numérisé par la Saarländische Universitäts- und Landesbibliothek, identifiant 870582461_1927.
+
+| Nom et activité | Liste alphabétique de Dillingen | Liste par métier |
+| --- | --- | --- |
+| Franz Pieper, commerce de blanc | [p. 780, vue 810, colonne de gauche](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000810.tif/110,2706,800,195/760,/0/default.jpg) | [p. 1374, vue 1410, quatrième des cinq inscriptions](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00001410.tif/70,448,743,320/760,/0/default.jpg) |
+| Eugen Levy, négociant en gros de bétail | [p. 777, vue 807, colonne centrale](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000807.tif/838,663,813,167/760,/0/default.jpg) | [p. 1471, vue 1509, même numéro de téléphone 214](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00001509.tif/40,2800,744,303/760,/0/default.jpg) |
+
+Les quatre lignes donnent le **59 Stummstraße**. Il s’agit d’un seul annuaire avec deux classements. D’après la [légende p. XI, vue 15](https://digital.sulb.uni-saarland.de/viewer/api/v1/records/870582461_1927/files/images/00000015.tif/1540,3150,1063,375/760,/0/default.jpg), l’astérisque devant Pieper signale une entité inscrite au registre du commerce. Il ne donne ni le numéro de l’inscription ni la résidence personnelle de Franz.
+
+Après la guerre, Johanna et Eugen Levy, à Metz, demandent la restitution de deux biens situés au 1 Kelkelstraße et au 59 Stummstraße, à Dillingen. La défenderesse est Susanne née Kunde, veuve de Franz Pieper. Le [relevé de Roland Geiger](https://hfrg.de/index.php?id=572#:~:text=Y%20136%2F48) renvoie au livre foncier de Dillingen, volume 9, feuillet 439. Il distingue deux pièces à consulter.
+
+- Une copie du bail du **27 mai 1925** entre Eugen Levy et la **firme Ludwig Pieper**, p. 30–31. La notice ne situe pas précisément les locaux loués. L’annuaire de 1927 donne le prénom **Franz** au 59.
+- Un plan plié d’environ format A2, vers **mai 1950**, au croisement de la Stummstraße et de la Hüttenwerkstraße. Des photographies en noir et blanc y documentent les constructions voisines, dont celle désignée comme Pieper.
+
+**Cote à demander** · Landesarchiv Saarbrücken, Landgericht Saarbrücken, LG.SB, Restitutionsakten, n° 1124, ancien numéro Y 136/48, mai 1948 à novembre 1950. Le [Bundesarchiv, § 4.11.2, p. 177 du PDF](https://www.bundesarchiv.de/assets/bundesarchiv/de/Downloads/Erklaerungen/wiedergutmachung-dokumentation.pdf#page=177) décrit le fonds. Les détails et les deux numéros proviennent du relevé de Geiger. La [notice d’Eugen Levy au Livre commémoratif de Sarrebruck](https://gedenkbuch.saarbruecken.de/en/memorial_book/person_details/person-5988) cite ce même relevé.
+
+Le dossier lui-même, le plan et les photos n’ont pas été consultés. L’issue de la procédure reste inconnue. Pour comparer le Franz de Dillingen, le mari de Susanne et l’associé du magasin de Sarrelouis, rechercher l’inscription du commerce de blanc, la confronter à A 396 et contrôler le mariage. Aucun lien familial ajouté sur cette base.
 
 ## Quels documents consulter pour Joachim et ses parents ?
 
