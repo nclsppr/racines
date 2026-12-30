@@ -798,8 +798,8 @@ for n in sorted(ppl):
         raw('2 TYPE Capture par les Français')
         raw('2 DATE BET 19 SEP 1918 AND 15 NOV 1918')
         raw('2 PLAC Flandre')
-        text_line(2,'NOTE','Les dates encadrent les captures de toute la liste. La liste prussienne du 14 mars 1919 place Josef Crouvoisier sous la 1ʳᵉ compagnie de mitrailleuses du 425ᵉ. La liste française P 53898 et la fiche qui en dérive portent 45. La compagnie, la naissance et le rapprochement de trois autres noms du 425ᵉ sur les deux listes font préférer le 425ᵉ. Le 17 février 1919 est la date de la liste n° 603. Jour de capture et date de libération inconnus.')
-        cite(['ICR1','ICR2','ICR3','ICR14','ICR15','ICR16'],2)
+        text_line(2,'NOTE','Les dates encadrent les captures de toute la liste. La liste prussienne du 14 mars 1919 place Josef Crouvoisier sous la 1ʳᵉ compagnie de mitrailleuses du 425ᵉ. La liste française P 53898 et la fiche qui en dérive portent 45. La compagnie, la naissance et le rapprochement de trois autres noms du 425ᵉ sur les deux listes font préférer le 425ᵉ. La 38ᵉ division de Landwehr, à laquelle les Américains rattachent le 425ᵉ en 1918, est en Flandre. La 221ᵉ, celle du 45ᵉ, est vers Saint-Quentin et Wassigny en octobre. Le 17 février 1919 est la date de la liste n° 603. Jour de capture et date de libération inconnus.')
+        cite(['ICR1','ICR2','ICR3','ICR14','ICR15','ICR16','JFL1','JFL2','JFL3','JFL4','JFL5','JFL6','JFL7'],2)
         occupation('Garde républicain, peloton 91',['DIE31'],'5 MAR 1931','Dieuze')
         text_line(2,'NOTE','La famille se souvient de Joseph à cheval. Dès mai 1930, la presse parle du peloton à cheval n° 91 de Dieuze. Rien ne dit si Joseph participait à ses fêtes.')
         cite(['GRM1','GRM10','GRM11','GRM12','GRM13'],2)
@@ -1260,10 +1260,14 @@ relative_birth_refs[902122]=['PMH47']
 relative_death_refs[902121]=['PMH46','PLU11','PLU12','PLU13']
 relative_death_refs.update({960055:['CF4','CRE46','CRE02'],968032:['PPI99']})
 relative_birth_refs.update({
+    965487:['LEA40','PPI00'],972010:['LEA40','LIV16','PPI00'],
+    965471:['GEN37M','EG10'],972007:['GEN37M'],
     965077:['CJ9','DEF2','FFI52M'],965949:['CIN1996'],965466:['CIV29P','CIN1977'],
     965473:['CIV29V','CJ9','CF4'],965683:['CIV29J','LY8'],
 })
 relative_death_refs.update({
+    965487:['PPI00'],972010:['PPI00'],
+    965471:['EG10','APC6'],
     965077:['CIN1995','CF4'],965949:['CIN1996'],965466:['CIV29P','CIN1977'],
     965473:['CIV29V','CF4'],965683:['CIV29J','EML14','LY8'],
 })
@@ -1370,13 +1374,29 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Hospitalisation')
         text_line(2,'NOTE','Hôpital mixte, fracture du troisième orteil droit. P 23019 donne le numéro 25 et P 13806 le 251.')
     if job:occupation(job,{
-        965453:['GLZ1'],
+        965469:['APC1','GEN37M'],965470:['APC1','GEN36','GEN37M','LEA40'],965471:['GEN36','GEN37M'],
+        965487:['GEN36','LEA40'],972010:['LEA40'],965482:['APC2','POU31'],965483:['APC2'],965453:['GLZ1'],
         965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48','PLU3','PLU12','PLU14'],
         960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
         968028:['ROS28'],968031:['ROS31'],968201:['GOU22'],968203:['GOU26'],
         968217:['GOU33'],968225:['GOU38'],967030:['CH28','CH14','CH15'],
         969004:['BWJ1','RWG30'],969006:['RWG7'],969008:['GWB8']
     }.get(i,refs))
+    if i in (965487,965470):
+        event('RESI','23 APR 1940','Paris 19ᵉ',['LEA40'])
+        text_line(2,'ADDR','148, avenue Jean-Jaurès')
+    if i==972010:
+        raw('1 EVEN')
+        text_line(2,'TYPE','Homologation au titre des Forces françaises de l’intérieur')
+        text_line(2,'NOTE','GR 16 P 147743. Période et unité à vérifier dans le dossier.')
+        cite(['LIV16'],2)
+    if i in (965469,965470,965471):
+        event('RESI','1 APR 1937','Paris 19ᵉ',['GEN37M'])
+        text_line(2,'ADDR','148, avenue Jean-Jaurès')
+    if i in (965482,965483):
+        for year,source in [('1931','POU31'),('1936','POU36')]:
+            event('RESI',year,'Paris 14ᵉ',[source])
+            text_line(2,'ADDR','43, rue de la Tombe-Issoire')
     if i in (966048,966049):
         event('RESI','16 JUN 1934','Sainte-Marie-aux-Chênes',['MZMPARIS'])
         text_line(2,'NOTE','Domicile déclaré au mariage à Paris.')
@@ -1423,7 +1443,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==965077:
         event('EVEN','FROM 30 AUG 1944 TO 13 SEP 1944','Haute-Marne',['FFI52M','DEF2'])
         text_line(2,'TYPE','Services homologués, maquis Max et Vivay')
-        text_line(2,'NOTE','Le groupe d’Auberive inscrit un adjudant du même nom du 28 août au 30 septembre 1944. Rapprochement probable.')
+        text_line(2,'NOTE','Groupe d’Auberive, n° 1633 bis, 28 août au 30 septembre 1944. Le nom de l’adjudant semble écrit Courvoisier. L. Fontaine le rattache à Juvelize. Identification probable, sans cumul des périodes.')
         cite(['FFI52A','APC22'],2)
     if i==902122:
         event('EVEN','12 JAN 1938','Sarrelouis (Saarlouis)',['PLU11'])
@@ -1780,7 +1800,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'PLAC',place('Hülzweiler (Sarre)' if f==966101 else 'Thalexweiler (Sarre)'))
         cite(['RSRT374'],2)
     extra_children(f)
-    if when or f in (972003,960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303,969420):event('MARR',when,where,ref.split())
+    if when or f in (972003,972008,972011,960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303,969420):event('MARR',when,where,ref.split())
     if when and (971700<=f<=971761 or f in (964287,964288)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les relevés de Sarre.')
     if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311) or 969421<=f<=969423):
@@ -1848,8 +1868,14 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','Acte n° 1147 du 15ᵉ arrondissement, à 11 h 20.')
         event('DIV',refs=['MZMPARIS'])
         text_line(2,'NOTE','Mention marginale du mariage. La date reste à déchiffrer.')
+    if f==972010:
+        text_line(2,'NOTE','Acte n° 522 à 11 h 05. Témoins, Léon Genin, boulanger, et Jean Chaduc, facteur. Les époux déclarent ne pas avoir fait de contrat de mariage.')
+    if f==972007:
+        text_line(2,'NOTE','Acte n° 343 à 11 h 55. La signature de la mariée se lit Marie Genin. Témoins, Georges Égasse et Michel Pougetoux.')
+        event('MARC','19 MAR 1937','Houdan (Yvelines)',['GEN37M'])
+        text_line(2,'NOTE','Contrat reçu par Mᵉ Pierre Denize, mentionné dans l’acte de mariage.')
     if f in (964145,964149,964150):
-        text_line(2,'NOTE',{964145:'Acte n° 1515 à 11 h 15.',964149:'Acte n° 435 à 10 h.',964150:'Acte n° 436 à 10 h 05.'}[f])
+        text_line(2,'NOTE',{964145:'Acte n° 1515 à 11 h 15. Les époux et les deux témoins résident au 20, rue Bénard. Le cuisinier porte la médaille militaire et la croix de guerre. Marius Genin est voyageur.',964149:'Acte n° 435 à 10 h.',964150:'Acte n° 436 à 10 h 05.'}[f])
     if f==964150:
         event('DIV','JUN 1936','Tribunal civil de la Seine',['APC2'])
         text_line(2,'NOTE','Mention marginale du mariage. Transcription le 4 février 1937.')
@@ -2264,7 +2290,10 @@ assert {'1 BAPM','2 DATE 30 JAN 1851','2 SOUR @SBWF3@'} <= set(records['@I969002
 for child in range(965707,965710):
     assert not any(line.startswith('1 FAMC') for line in records[f'@I{child}@'])
     assert '1 ASSO @I965699@' in records[f'@I{child}@']
-for child,family,proof in [(965683,960003,'CIV29J'),(965473,964144,'CIV29V'),(965466,964143,'CIV29P')]:
+assert {'1 HUSB @I972007@','1 WIFE @I965471@','2 DATE 1 APR 1937','1 MARC','2 DATE 19 MAR 1937','2 SOUR @SGEN37M@'} <= set(records['@F972007@'])
+assert {'1 HUSB @I972010@','1 WIFE @I965487@','2 DATE 23 APR 1940','2 SOUR @SLEA40@'} <= set(records['@F972010@'])
+assert '2 SOUR @SLIV16@' in records['@I972010@']
+for child,family,proof in [(965487,964144,'LEA40'),(972010,972011,'LEA40'),(965471,964145,'GEN37M'),(972007,972008,'GEN37M'),(965683,960003,'CIV29J'),(965473,964144,'CIV29V'),(965466,964143,'CIV29P')]:
     record=records[f'@I{child}@']
     assert {'1 FAMC @F%d@'%family, '2 SOUR @S%s@'%proof} <= set(record)
     assert '2 STAT challenged' not in record and f'1 CHIL @I{child}@' in records[f'@F{family}@']

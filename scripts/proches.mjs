@@ -595,12 +595,15 @@ assert(!kinship.get(930008).has(930006));
 assert(!kinship.get(930024).has(930023));
 for(const [id,father,mother] of [[920001,10,11],[920002,12,13],[960038,12,13],[930004,12,13],
  [972001,960001,960027],[972002,26,27],[972004,960026,940006],[960036,972005,972006],
- [965679,960005,960007],[965685,965683,965684],[965683,960002,960012],[965473,965467,965468],[965466,965462,965463]]){
+ [965679,960005,960007],[965685,965683,965684],[965487,965467,965468],[972010,972011,972012],[965471,965470,965469],[972007,972008,972009],[965683,960002,960012],[965473,965467,965468],[965466,965462,965463]]){
  assert.deepEqual(parentsOf(id),[father,mother]);
  assert(!disputed.has(id));
 }
 assert(disputed.has(13)&&disputed.has(12));
-assert(disputed.has(965077)&&disputed.has(965487));
+assert.equal(kinship.get(965471).get(972007).role,'Union');
+assert(relatives[965471].sources.includes('GEN37M'));
+assert(disputed.has(965077));
+assert.equal(kinship.get(965487).get(972010).role,'Union');
 assert.equal(kinship.get(965466).get(965949).role,'Union');
 assert(!kinship.get(965466).has(965487));
 assert.equal(relatives[965949].marriedName,'CROUVOISIER');

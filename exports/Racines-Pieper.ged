@@ -1146,13 +1146,21 @@
 2 DATE BET 19 SEP 1918 AND 15 NOV 1918
 2 PLAC Flandre
 2 NOTE Les dates encadrent les captures de toute la liste. La liste prussienne du 14 mars 1919 place Josef Crouvoisier sous la 1ʳᵉ compagnie de mitrailleuses du 425ᵉ. La liste française P 53898 et la fiche qui en dérive portent 45. La co
-3 CONC mpagnie, la naissance et le rapprochement de trois autres noms du 425ᵉ sur les deux listes font préférer le 425ᵉ. Le 17 février 1919 est la date de la liste n° 603. Jour de capture et date de libération inconnus.
+3 CONC mpagnie, la naissance et le rapprochement de trois autres noms du 425ᵉ sur les deux listes font préférer le 425ᵉ. La 38ᵉ division de Landwehr, à laquelle les Américains rattachent le 425ᵉ en 1918, est en Flandre. La 221ᵉ, c
+3 CONC elle du 45ᵉ, est vers Saint-Quentin et Wassigny en octobre. Le 17 février 1919 est la date de la liste n° 603. Jour de capture et date de libération inconnus.
 2 SOUR @SICR1@
 2 SOUR @SICR2@
 2 SOUR @SICR3@
 2 SOUR @SICR14@
 2 SOUR @SICR15@
 2 SOUR @SICR16@
+2 SOUR @SJFL1@
+2 SOUR @SJFL2@
+2 SOUR @SJFL3@
+2 SOUR @SJFL4@
+2 SOUR @SJFL5@
+2 SOUR @SJFL6@
+2 SOUR @SJFL7@
 1 OCCU Garde républicain, peloton 91
 2 DATE 5 MAR 1931
 2 PLAC Dieuze
@@ -1187,11 +1195,12 @@
 1 NOTE Joseph Jean-Baptiste naît à deux heures du matin à Geistkirch, aujourd’hui Juvelize. Son père déclare la naissance le jour même. L’acte n° 6 désigne Johann Baptist Crouvoisier et Félicie Robert. En marge, le mariage avec Él
 2 CONC ise Hubsch à Riedseltz est daté du 22 mai 1923. Décès à Freyming-Merlebach, n° 10. La table de Riedseltz confirme la date du mariage sous les prénoms Jean Baptiste, acte n° 6. Les Français le font prisonnier en Flandre à l’au
 2 CONC tomne 1918. La liste allemande donne Josef Crouvoisier, 425ᵉ régiment, et la liste française Joseph Crowoisier, 45ᵉ. Même date de naissance, même village et même indication de compagnie. Le 425ᵉ est le plus probable. La list
-2 CONC e prussienne le nomme en toutes lettres sous la 1ʳᵉ compagnie de mitrailleuses de ce régiment. La fiche de la Croix-Rouge reprend la liste française. La famille se souvient de lui comme gendarme à cheval à Dieuze. Le 5 mars 1931
-2 CONC , Joseph déclare la naissance de sa fille Marie-Thérèse Élisabeth. Après son nom, l’officier d’état civil écrit « garde républicain, peloton 91 ». En mai 1930, la presse de Dieuze avait annoncé la remise d’un fanion à c
-2 CONC e peloton à cheval. En novembre 1933, il déclare la naissance de François Laurent dans le même quartier Boussat. Le Messin félicite le garde Crouvoisier quelques jours après. En juillet 1941, sous le nom de Josef Johann Baptist, i
-2 CONC l déclare la naissance de Roland Alfred. Le registre de Duss le dit gendarme. Le détail de ses affectations pendant la guerre reste inconnu. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents
-2 CONC , domiciliés à L’Hôpital. Joseph y est dit garde.
+2 CONC e prussienne le nomme en toutes lettres sous la 1ʳᵉ compagnie de mitrailleuses de ce régiment. La fiche de la Croix-Rouge reprend la liste française. En octobre 1918, la 38ᵉ division de Landwehr, où le renseignement américain cl
+2 CONC asse le 425ᵉ, combat en Flandre. La 221ᵉ, à laquelle le 45ᵉ est affecté depuis juin, se trouve alors dans le nord de la France, du côté de Saint-Quentin et de Wassigny. Les historiques situent les divisions. Le lieu exact de l
+2 CONC a capture de Joseph reste inconnu. La famille se souvient de lui comme gendarme à cheval à Dieuze. Le 5 mars 1931, Joseph déclare la naissance de sa fille Marie-Thérèse Élisabeth. Après son nom, l’officier d’état civil écri
+2 CONC t « garde républicain, peloton 91 ». En mai 1930, la presse de Dieuze avait annoncé la remise d’un fanion à ce peloton à cheval. En novembre 1933, il déclare la naissance de François Laurent dans le même quartier Boussat. Le M
+2 CONC essin félicite le garde Crouvoisier quelques jours après. En juillet 1941, sous le nom de Josef Johann Baptist, il déclare la naissance de Roland Alfred. Le registre de Duss le dit gendarme. Le détail de ses affectations pendant la g
+2 CONC uerre reste inconnu. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y est dit garde.
 1 SOUR @SDIE31@
 1 SOUR @SDIE33@
 1 SOUR @SDIE41@
@@ -1237,6 +1246,13 @@
 1 SOUR @SCRE46@
 1 SOUR @SGRM12@
 1 SOUR @SGRM13@
+1 SOUR @SJFL1@
+1 SOUR @SJFL2@
+1 SOUR @SJFL3@
+1 SOUR @SJFL4@
+1 SOUR @SJFL5@
+1 SOUR @SJFL6@
+1 SOUR @SJFL7@
 0 @I15@ INDI
 1 NAME Élise /HUBSCH/
 2 GIVN Élise
@@ -31721,6 +31737,45 @@
 1 FAMS @F972005@
 1 NOTE Père de Marie Rose selon le service d’état civil de Carling.
 1 SOUR @SCIV28M@
+0 @I972007@ INDI
+1 NAME André Paul Émile /GRAFFARD/
+2 GIVN André Paul Émile
+2 SURN GRAFFARD
+1 SEX M
+1 BIRT
+2 DATE 19 FEB 1913
+2 PLAC Houdan (Yvelines)
+2 SOUR @SGEN37M@
+1 OCCU Charcutier en 1937
+2 SOUR @SGEN37M@
+2 SOUR @SGEN37X@
+1 FAMC @F972008@
+1 FAMS @F972007@
+1 NOTE Domicilié à Houdan avec ses parents, tous trois charcutiers. Le mariage parisien donne son lieu et son jour de naissance. Le contrat est passé le 19 mars 1937 chez Mᵉ Denize à Houdan.
+1 SOUR @SGEN37M@
+1 SOUR @SGEN37X@
+0 @I972008@ INDI
+1 RESN privacy
+1 NAME Alexandre Émile /GRAFFARD/
+2 GIVN Alexandre Émile
+2 SURN GRAFFARD
+1 SEX M
+1 OCCU Charcutier en 1937
+2 SOUR @SGEN37M@
+1 FAMS @F972008@
+1 NOTE Père d’André. Le mariage de son fils le donne domicilié à Houdan avec son épouse.
+1 SOUR @SGEN37M@
+0 @I972009@ INDI
+1 RESN privacy
+1 NAME Désirée Juliette Georgette /ÉGASSE/
+2 GIVN Désirée Juliette Georgette
+2 SURN ÉGASSE
+1 SEX F
+1 OCCU Charcutière en 1937
+2 SOUR @SGEN37M@
+1 FAMS @F972008@
+1 NOTE Mère d’André. Au mariage de son fils, la mention « charcutiers » désigne ensemble Désirée et Alexandre. Le témoin Georges Égasse porte le même nom. Son lien avec elle reste inconnu.
+1 SOUR @SGEN37M@
 0 @I972006@ INDI
 1 RESN privacy
 1 NAME Rose Catherine /DIBO/
@@ -34281,13 +34336,14 @@
 2 SOUR @SFFI52M@
 2 SOUR @SDEF2@
 2 TYPE Services homologués, maquis Max et Vivay
-2 NOTE Le groupe d’Auberive inscrit un adjudant du même nom du 28 août au 30 septembre 1944. Rapprochement probable.
+2 NOTE Groupe d’Auberive, n° 1633 bis, 28 août au 30 septembre 1944. Le nom de l’adjudant semble écrit Courvoisier. L. Fontaine le rattache à Juvelize. Identification probable, sans cumul des périodes.
 2 SOUR @SFFI52A@
 2 SOUR @SAPC22@
 1 FAMC @F14@
 2 STAT challenged
-1 NOTE Naissance n° 7. Le dossier GR 16 P 151738 et la liste du maquis Max et Vivay donnent le 17 octobre 1911. Du 30 août au 13 septembre 1944, ses services sont homologués. Le registre d’Auberive porte le même nom au n° 1633 bis, ave
-2 CONC c une période plus longue et sans date de naissance. L. Fontaine identifie l’adjudant à l’homme de Juvelize. Le sergent-chef Eugène Hubert né en 1905 est un autre homme. Décès n° 1289. Le lien avec Joseph reste à confirmer.
+1 NOTE Naissance n° 7. Le dossier GR 16 P 151738 et la liste du maquis Max et Vivay donnent le 17 octobre 1911. Du 30 août au 13 septembre 1944, ses services sont homologués. Au n° 1633 bis du registre d’Auberive, on croit lire Courvoisie
+2 CONC r Eugène. La période va du 28 août au 30 septembre. La date de naissance manque. L. Fontaine identifie l’adjudant à l’homme de Juvelize. Le sergent-chef Eugène Hubert né en 1905 est un autre homme. Décès n° 1289. Le lien ave
+2 CONC c Joseph reste à confirmer.
 1 SOUR @SCJ9@
 1 SOUR @SDEF2@
 1 SOUR @SFFI52M@
@@ -44374,6 +44430,7 @@
 2 SOUR @SFTD2@
 2 SOUR @SVPT12@
 2 SOUR @SCIV29V@
+2 SOUR @SLEA40@
 1 DEAT
 2 DATE 7 AUG 1950
 2 PLAC Juvelize
@@ -44398,6 +44455,7 @@
 2 SOUR @SFTD2@
 2 SOUR @SVPT12@
 2 SOUR @SCIV29V@
+2 SOUR @SLEA40@
 1 OCCU Journalier en 1900, ouvrier de saline en 1921, journalier en 1925
 2 SOUR @SAPC1@
 2 SOUR @SAPC2@
@@ -44420,11 +44478,12 @@
 2 SOUR @SFTD2@
 2 SOUR @SVPT12@
 2 SOUR @SCIV29V@
+2 SOUR @SLEA40@
 1 FAMC @F28@
 2 STAT challenged
 1 FAMS @F964144@
-1 NOTE Le mariage n° 1 du 29 octobre 1895 avec Appoline Demange précède de moins de trois mois celui de Jean-Baptiste et de Marie-Félicie. En 1921, il consent au mariage de sa fille Marie par acte authentique. En 1925, sa signature figure a
-2 CONC u mariage d’Eugénie à Paris. Son lien de frère avec Jean-Baptiste et son jour de naissance, identique à deux ans près, restent à vérifier.
+1 NOTE Au mariage d’Apolline Léa en avril 1940, il est retraité à Juvelize. Le mariage n° 1 du 29 octobre 1895 avec Appoline Demange précède de moins de trois mois celui de Jean-Baptiste et de Marie-Félicie. En 1921, il consent au mari
+2 CONC age de sa fille Marie par acte authentique. En 1925, sa signature figure au mariage d’Eugénie à Paris. Son lien de frère avec Jean-Baptiste et son jour de naissance, identique à deux ans près, restent à vérifier.
 1 SOUR @SAPC1@
 1 SOUR @SAPC2@
 1 SOUR @SAPC3@
@@ -44446,6 +44505,7 @@
 1 SOUR @SFTD2@
 1 SOUR @SVPT12@
 1 SOUR @SCIV29V@
+1 SOUR @SLEA40@
 0 @I965468@ INDI
 1 NAME Appoline /DEMANGE/
 2 GIVN Appoline
@@ -44468,6 +44528,7 @@
 2 SOUR @SAPC28@
 2 SOUR @SAPC29@
 2 SOUR @SCIV29V@
+2 SOUR @SLEA40@
 1 DEAT
 2 DATE 14 AUG 1943
 2 PLAC Muret, Haute-Garonne, France
@@ -44485,6 +44546,7 @@
 2 SOUR @SAPC28@
 2 SOUR @SAPC29@
 2 SOUR @SCIV29V@
+2 SOUR @SLEA40@
 1 OCCU Ménagère en 1921, journalière en 1925
 2 SOUR @SAPC1@
 2 SOUR @SAPC2@
@@ -44500,6 +44562,7 @@
 2 SOUR @SAPC28@
 2 SOUR @SAPC29@
 2 SOUR @SCIV29V@
+2 SOUR @SLEA40@
 1 FAMS @F964144@
 1 NOTE Elle signe Appoline à son mariage. Les actes parisiens des filles emploient Apolline. Lors du mariage d’Eugénie, elle signe de son nom de naissance, Demange. Deux relevés situent son décès à Muret après l’expulsion des famille
 2 CONC s de Juvelize. L’acte reste à vérifier.
@@ -44517,6 +44580,7 @@
 1 SOUR @SAPC28@
 1 SOUR @SAPC29@
 1 SOUR @SCIV29V@
+1 SOUR @SLEA40@
 0 @I965469@ INDI
 1 NAME Marie /CROUVOISIER/
 2 GIVN Marie
@@ -44526,6 +44590,8 @@
 2 DATE 29 APR 1896
 2 PLAC Juvelize
 2 SOUR @SAPC1@
+2 SOUR @SGEN36@
+2 SOUR @SGEN37M@
 2 SOUR @SDGC38@
 2 SOUR @SCJC4@
 2 SOUR @SCJC6@
@@ -44535,23 +44601,29 @@
 2 DATE 28 FEB 1981
 2 PLAC Clamart
 2 SOUR @SAPC1@
+2 SOUR @SGEN36@
+2 SOUR @SGEN37M@
 2 SOUR @SDGC38@
 2 SOUR @SCJC4@
 2 SOUR @SCJC6@
 2 SOUR @SCF4@
 2 SOUR @SGHC38@
-1 OCCU Ménagère en 1921. Cultivatrice selon Dominique Graffard
+1 OCCU Ménagère en 1921, boulangère en 1937
 2 SOUR @SAPC1@
-2 SOUR @SDGC38@
-2 SOUR @SCJC4@
-2 SOUR @SCJC6@
-2 SOUR @SCF4@
-2 SOUR @SGHC38@
+2 SOUR @SGEN37M@
+1 RESI
+2 DATE 1 APR 1937
+2 PLAC Paris 19ᵉ
+2 SOUR @SGEN37M@
+2 ADDR 148, avenue Jean-Jaurès
 1 FAMC @F964144@
 1 FAMS @F964145@
 1 NOTE Le 2 mai 1896, Victor déclare la naissance de Marie, fille d’Appoline Demange. À 25 ans, elle épouse Léon Joseph Genin, pâtissier, le 9 juillet 1921 à 11 h 15 dans le XIVᵉ arrondissement. La mention du Xᵉ dans un arbre est un
-2 CONC e erreur. Ses parents ont consenti par acte authentique. Décès n° 180.
+2 CONC e erreur. Ses parents ont consenti par acte authentique. Marie, Léon et les deux témoins, un cuisinier décoré et Marius Genin, voyageur, indiquent tous le 20, rue Bénard. En 1937, le mariage de leur fille les dit boulangers, domicil
+2 CONC iés au 148, avenue Jean-Jaurès. Décès n° 180.
 1 SOUR @SAPC1@
+1 SOUR @SGEN36@
+1 SOUR @SGEN37M@
 1 SOUR @SDGC38@
 1 SOUR @SCJC4@
 1 SOUR @SCJC6@
@@ -44567,24 +44639,44 @@
 2 PLAC Culoz (Ain)
 2 SOUR @SAPC1@
 2 SOUR @SAPC2@
+2 SOUR @SGEN36@
+2 SOUR @SGEN37M@
+2 SOUR @SLEA40@
 2 SOUR @SGHC38@
 2 SOUR @SGHC38_36@
 1 DEAT
 2 DATE 10 SEP 1953
 2 SOUR @SAPC1@
 2 SOUR @SAPC2@
+2 SOUR @SGEN36@
+2 SOUR @SGEN37M@
+2 SOUR @SLEA40@
 2 SOUR @SGHC38@
 2 SOUR @SGHC38_36@
-1 OCCU Pâtissier à Paris en 1921
+1 OCCU Pâtissier en 1921, boulanger en 1936 et 1937
 2 SOUR @SAPC1@
-2 SOUR @SAPC2@
-2 SOUR @SGHC38@
-2 SOUR @SGHC38_36@
+2 SOUR @SGEN36@
+2 SOUR @SGEN37M@
+2 SOUR @SLEA40@
+1 RESI
+2 DATE 23 APR 1940
+2 PLAC Paris 19ᵉ
+2 SOUR @SLEA40@
+2 ADDR 148, avenue Jean-Jaurès
+1 RESI
+2 DATE 1 APR 1937
+2 PLAC Paris 19ᵉ
+2 SOUR @SGEN37M@
+2 ADDR 148, avenue Jean-Jaurès
 1 FAMC @F964155@
 1 FAMS @F964145@
-1 NOTE Fils de Joseph François Genin, charron, et de Marie Rey, ménagère. Le 9 mai 1925, un Léon Genin, pâtissier à Malakoff, est témoin au mariage de sa belle-sœur Constance. Le rapprochement est probable.
+1 NOTE Fils de Joseph François Genin, charron, et de Marie Rey, ménagère. Le 9 mai 1925, un Léon Genin, pâtissier à Malakoff, est témoin au mariage de sa belle-sœur Constance. Le rapprochement est probable. En 1936, le recensement retro
+2 CONC uve Léon, né dans l’Ain en 1893, boulanger dans le XIXᵉ arrondissement de Paris. En 1940, Léon Genin, boulanger à la même adresse, est témoin au mariage de sa belle-sœur Apolline Léa.
 1 SOUR @SAPC1@
 1 SOUR @SAPC2@
+1 SOUR @SGEN36@
+1 SOUR @SGEN37M@
+1 SOUR @SLEA40@
 1 SOUR @SGHC38@
 1 SOUR @SGHC38_36@
 0 @I965471@ INDI
@@ -44595,29 +44687,30 @@
 1 BIRT
 2 DATE 18 JAN 1915
 2 PLAC Juvelize
-2 SOUR @SAPC6@
-2 SOUR @SAPC12@
-2 SOUR @SGHC38@
-2 SOUR @SGHC38_36@
-2 SOUR @SGHC38_37@
+2 SOUR @SGEN37M@
+2 SOUR @SEG10@
 1 DEAT
 2 DATE 18 APR 2003
 2 PLAC Dreux
+2 SOUR @SEG10@
 2 SOUR @SAPC6@
-2 SOUR @SAPC12@
-2 SOUR @SGHC38@
-2 SOUR @SGHC38_36@
-2 SOUR @SGHC38_37@
-1 OCCU Charcutière selon l’arbre
-2 SOUR @SAPC6@
-2 SOUR @SAPC12@
-2 SOUR @SGHC38@
-2 SOUR @SGHC38_36@
-2 SOUR @SGHC38_37@
+1 OCCU Vendeuse en 1936, boulangère en 1937
+2 SOUR @SGEN36@
+2 SOUR @SGEN37M@
+1 RESI
+2 DATE 1 APR 1937
+2 PLAC Paris 19ᵉ
+2 SOUR @SGEN37M@
+2 ADDR 148, avenue Jean-Jaurès
 1 FAMC @F964145@
-2 STAT challenged
-1 NOTE Le fichier des décès confirme sa naissance à Juvelize et son décès à Dreux, n° 245. Née avant le mariage des époux Genin, elle leur est rattachée par Dominique Graffard. Le mariage avec André Graffard donné au 1ᵉʳ avril 19
-2 CONC 37 à Paris XIVᵉ reste à retrouver.
+1 FAMS @F972007@
+1 NOTE Le fichier des décès confirme sa naissance à Juvelize et son décès à Dreux, n° 245. En 1936, elle figure très probablement chez ses parents comme vendeuse, sous les prénoms Marie Émilie. Le domicile, le couple parental, l’ann
+2 CONC ée et le département de naissance concordent. Le mariage n° 343 du 1ᵉʳ avril 1937 à Paris XIXᵉ confirme sa filiation et son mariage avec André Paul Émile Graffard. Marie Amélie signe Marie Genin. Elle et ses parents, tous tro
+2 CONC is dans la boulangerie, résident au 148, avenue Jean-Jaurès. Le XIVᵉ est l’arrondissement du mariage de ses parents en 1921.
+1 SOUR @SGEN37M@
+1 SOUR @SGEN36@
+1 SOUR @SGEN37X@
+1 SOUR @SEG10@
 1 SOUR @SAPC6@
 1 SOUR @SAPC12@
 1 SOUR @SGHC38@
@@ -44874,6 +44967,8 @@
 2 SOUR @SAPC7@
 2 SOUR @SCF4@
 2 SOUR @SDGC55@
+2 SOUR @SPOU31@
+2 SOUR @SPOU36@
 1 DEAT
 2 DATE 20 APR 1974
 2 PLAC Paris 14ᵉ
@@ -44882,21 +44977,32 @@
 2 SOUR @SAPC7@
 2 SOUR @SCF4@
 2 SOUR @SDGC55@
-1 OCCU Domestique à Paris en 1925
+2 SOUR @SPOU31@
+2 SOUR @SPOU36@
+1 OCCU Domestique en 1925, concierge en 1931
 2 SOUR @SAPC2@
-2 SOUR @SAPC3@
-2 SOUR @SAPC7@
-2 SOUR @SCF4@
-2 SOUR @SDGC55@
+2 SOUR @SPOU31@
+1 RESI
+2 DATE 1931
+2 PLAC Paris 14ᵉ
+2 SOUR @SPOU31@
+2 ADDR 43, rue de la Tombe-Issoire
+1 RESI
+2 DATE 1936
+2 PLAC Paris 14ᵉ
+2 SOUR @SPOU36@
+2 ADDR 43, rue de la Tombe-Issoire
 1 FAMC @F964144@
 1 FAMS @F964149@
-1 NOTE Née à Juvelize, acte n° 2, elle travaille à Paris et réside rue de Rennes. Victor et Apolline, journaliers à Juvelize, signent à son mariage. L’acte de décès n° 1504 la dit épouse de Michel Pougetoux. Elle résidait à Fonte
-2 CONC nay-aux-Roses et meurt à Paris à 12 h 20.
+1 NOTE Née à Juvelize, acte n° 2, elle travaille à Paris et réside rue de Rennes. Victor et Apolline, journaliers à Juvelize, signent à son mariage. En 1931, Eugénie est concierge au 43, rue de la Tombe-Issoire. En 1936, le couple y ré
+2 CONC side encore. La case de sa profession est vide. L’acte de décès n° 1504 la dit épouse de Michel Pougetoux. Elle résidait à Fontenay-aux-Roses et meurt à Paris à 12 h 20.
 1 SOUR @SAPC2@
 1 SOUR @SAPC3@
 1 SOUR @SAPC7@
 1 SOUR @SCF4@
 1 SOUR @SDGC55@
+1 SOUR @SPOU31@
+1 SOUR @SPOU36@
 0 @I965483@ INDI
 1 NAME Michel /POUGETOUX/
 2 GIVN Michel
@@ -44909,6 +45015,9 @@
 2 SOUR @SAPC3@
 2 SOUR @SAPC5@
 2 SOUR @SDGC55_37@
+2 SOUR @SPOU31@
+2 SOUR @SPOU36@
+2 SOUR @SGEN37M@
 1 DEAT
 2 DATE 28 AUG 1978
 2 PLAC Clamart
@@ -44916,19 +45025,33 @@
 2 SOUR @SAPC3@
 2 SOUR @SAPC5@
 2 SOUR @SDGC55_37@
+2 SOUR @SPOU31@
+2 SOUR @SPOU36@
+2 SOUR @SGEN37M@
 1 OCCU Employé d’autobus en 1925
 2 SOUR @SAPC2@
-2 SOUR @SAPC3@
-2 SOUR @SAPC5@
-2 SOUR @SDGC55_37@
+1 RESI
+2 DATE 1931
+2 PLAC Paris 14ᵉ
+2 SOUR @SPOU31@
+2 ADDR 43, rue de la Tombe-Issoire
+1 RESI
+2 DATE 1936
+2 PLAC Paris 14ᵉ
+2 SOUR @SPOU36@
+2 ADDR 43, rue de la Tombe-Issoire
 1 FAMC @F964156@
 1 FAMS @F964149@
-1 NOTE Il vit à Montrouge à son mariage. Ses parents, Jean Baptiste Pougetoux et Marie Coudert, sont cultivateurs à Saint-Exupéry. L’acte de mariage et le fichier des décès donnent le seul prénom Michel et le 16 mars 1898. Décès n
+1 NOTE Il vit à Montrouge à son mariage. En 1931 et en 1936, il habite avec Eugénie au 43, rue de la Tombe-Issoire à Paris. Même nom, même adresse et même secteur d’activité pour le témoin de Marie Amélie, sa nièce par alliance, e
+2 CONC n 1937. Identification très probable. Ses parents, Jean Baptiste Pougetoux et Marie Coudert, sont cultivateurs à Saint-Exupéry. L’acte de mariage et le fichier des décès donnent le seul prénom Michel et le 16 mars 1898. Décès n
 2 CONC ° 707.
 1 SOUR @SAPC2@
 1 SOUR @SAPC3@
 1 SOUR @SAPC5@
 1 SOUR @SDGC55_37@
+1 SOUR @SPOU31@
+1 SOUR @SPOU36@
+1 SOUR @SGEN37M@
 0 @I965484@ INDI
 1 NAME François /CHAMBOURG/
 2 GIVN François
@@ -45037,22 +45160,83 @@
 1 BIRT
 2 DATE 9 JUL 1914
 2 PLAC Juvelize
-2 SOUR @SCF4@
-2 SOUR @SDGC52@
-2 SOUR @SDGC48@
+2 SOUR @SLEA40@
+2 SOUR @SPPI00@
 1 DEAT
 2 DATE 3 FEB 2000
 2 PLAC Mallemort, Bouches-du-Rhône, France
-2 SOUR @SCF4@
-2 SOUR @SDGC52@
-2 SOUR @SDGC48@
+2 SOUR @SPPI00@
+1 OCCU Boulangère en 1940, très probablement vendeuse en 1936
+2 SOUR @SGEN36@
+2 SOUR @SLEA40@
+1 RESI
+2 DATE 23 APR 1940
+2 PLAC Paris 19ᵉ
+2 SOUR @SLEA40@
+2 ADDR 148, avenue Jean-Jaurès
 1 FAMC @F964144@
-2 STAT challenged
-1 NOTE Le fichier de décès donne Apolline Léa, acte n° 4. Dominique Graffard inverse les prénoms et propose un mariage Courteau. Sa filiation reste à vérifier. L’élue de Guéblange de 1953 est très probablement une autre femme, Appol
-2 CONC ine Deprez, épouse Crouvoisier.
+1 FAMS @F972010@
+1 NOTE Le 23 avril 1940, le mariage n° 522 nomme ses parents Victor Crouvoisier et Apolline Demange, domiciliés à Juvelize. Elle épouse Livier Courteau. Elle réside au 148, avenue Jean-Jaurès, tout comme le témoin Léon Genin, son beau-f
+2 CONC rère. La vendeuse du même foyer en 1936, Léa, est née en Moselle en 1914. Sa nièce Marie Amélie a 193 jours de moins. Décès n° 4, vingt-trois jours avant celui de Livier. À distinguer d’Appoline Deprez, épouse de Paul Victor
+2 CONC .
+1 SOUR @SLEA40@
+1 SOUR @SGEN36@
+1 SOUR @SGEN37M@
+1 SOUR @SAPC1@
+1 SOUR @SPPI00@
 1 SOUR @SCF4@
 1 SOUR @SDGC52@
 1 SOUR @SDGC48@
+0 @I972010@ INDI
+1 NAME Livier /COURTEAU/
+2 GIVN Livier
+2 SURN COURTEAU
+1 SEX M
+1 BIRT
+2 DATE 23 FEB 1912
+2 PLAC Marsal (Moselle)
+2 SOUR @SLEA40@
+2 SOUR @SLIV16@
+2 SOUR @SPPI00@
+1 DEAT
+2 DATE 26 FEB 2000
+2 PLAC Mallemort, Bouches-du-Rhône, France
+2 SOUR @SPPI00@
+1 OCCU Maréchal des logis aux armées en 1940
+2 SOUR @SLEA40@
+1 EVEN
+2 TYPE Homologation au titre des Forces françaises de l’intérieur
+2 NOTE GR 16 P 147743. Période et unité à vérifier dans le dossier.
+2 SOUR @SLIV16@
+1 FAMC @F972011@
+1 FAMS @F972010@
+1 NOTE Domicilié à Viterne, il se marie à Paris avec l’autorisation du conseil d’administration de son régiment. Le dossier GR 16 P 147743 porte son prénom, sa date et son lieu de naissance. L’inventaire indique une homologation au t
+2 CONC itre des Forces françaises de l’intérieur. Formation et période à vérifier. Décès n° 10.
+1 SOUR @SLEA40@
+1 SOUR @SLIV16@
+1 SOUR @SPPI00@
+0 @I972011@ INDI
+1 NAME Jules /COURTEAU/
+2 GIVN Jules
+2 SURN COURTEAU
+1 SEX M
+1 DEAT
+2 DATE BEF 23 APR 1940
+2 SOUR @SLEA40@
+1 FAMS @F972011@
+1 NOTE Père de Livier, décédé au moment du mariage de son fils.
+1 SOUR @SLEA40@
+0 @I972012@ INDI
+1 NAME Marie /MARC/
+2 GIVN Marie
+2 SURN MARC
+1 SEX F
+1 DEAT
+2 DATE BEF 23 APR 1940
+2 SOUR @SLEA40@
+1 FAMS @F972011@
+1 NOTE Mère de Livier, décédée au moment du mariage de son fils.
+1 SOUR @SLEA40@
 0 @I965488@ INDI
 1 NAME Magdeleine /CROUVOISIER/
 2 GIVN Magdeleine
@@ -64019,15 +64203,21 @@
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
 2 SOUR @SSMR2@
+2 SOUR @SFB35A@
+2 SOUR @SFB35B@
 1 DEAT
 2 DATE 30 JUL 1883
 2 PLAC Sheldon, État de New York
 2 SOUR @SSMR1@
 2 SOUR @SSMR2@
+2 SOUR @SFB35A@
+2 SOUR @SFB35B@
 1 FAMS @F968507@
-1 NOTE Fils de Nicolas Brauner et de Madelaine Heintz. Il débarque à New York avec sa famille le 12 mai 1835.
+1 NOTE Fils de Nicolas Brauner et de Madelaine Heintz. Un Nicolas Brauner figure sur le manifeste du Franklin à New York le 12 mai 1835. Le village d’origine manque et l’âge du petit Ferdinand pose question.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
+1 SOUR @SFB35A@
+1 SOUR @SFB35B@
 0 @I968419@ INDI
 1 NAME Ferdinand /BRAUNER/
 2 GIVN Ferdinand
@@ -64055,11 +64245,13 @@
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
 2 SOUR @SSMR2@
+2 SOUR @SFB35B@
 1 FAMC @F968507@
 2 STAT challenged
-1 NOTE Quatre ans et demi sur la liste des passagers du Franklin.
+1 NOTE Sur le Franklin, une passagère de quatre ans et demi pourrait être cette enfant. Le manifeste ne précise pas les filiations.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
+1 SOUR @SFB35B@
 0 @I968421@ INDI
 1 NAME Madelaine /BRAUNER/
 2 GIVN Madelaine
@@ -64070,11 +64262,13 @@
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
 2 SOUR @SSMR2@
+2 SOUR @SFB35B@
 1 FAMC @F968507@
 2 STAT challenged
-1 NOTE Deux ans sur la liste des passagers du Franklin.
+1 NOTE Sur le Franklin, une passagère de deux ans pourrait être cette enfant. Le manifeste ne précise pas les filiations.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
+1 SOUR @SFB35B@
 0 @I968422@ INDI
 1 NAME Ferdinand /BRAUNER/
 2 GIVN Ferdinand
@@ -64085,11 +64279,13 @@
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
 2 SOUR @SSMR2@
+2 SOUR @SFB35B@
 1 FAMC @F968507@
 2 STAT challenged
-1 NOTE Il porte le prénom de son frère mort dix mois plus tôt. La liste du Franklin lui donne six mois.
+1 NOTE Il porte le prénom de son frère mort dix mois plus tôt. Le 12 mai 1835, il aurait neuf mois révolus. Le Ferdinand du Franklin est donné pour six mois. Identification incertaine.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
+1 SOUR @SFB35B@
 0 @I969004@ INDI
 1 NAME Anton /WALTER/
 2 GIVN Anton
@@ -84113,6 +84309,45 @@
 1 WIFE @I972006@
 1 CHIL @I960036@
 1 SOUR @SCIV28M@
+0 @F972007@ FAM
+1 HUSB @I972007@
+1 WIFE @I965471@
+1 MARR
+2 DATE 1 APR 1937
+2 PLAC Paris 19ᵉ
+2 SOUR @SGEN37M@
+2 SOUR @SGEN37X@
+2 NOTE Acte n° 343 à 11 h 55. La signature de la mariée se lit Marie Genin. Témoins, Georges Égasse et Michel Pougetoux.
+1 MARC
+2 DATE 19 MAR 1937
+2 PLAC Houdan (Yvelines)
+2 SOUR @SGEN37M@
+2 NOTE Contrat reçu par Mᵉ Pierre Denize, mentionné dans l’acte de mariage.
+1 SOUR @SGEN37M@
+1 SOUR @SGEN37X@
+0 @F972008@ FAM
+1 HUSB @I972008@
+1 WIFE @I972009@
+1 CHIL @I972007@
+1 MARR Y
+2 SOUR @SGEN37M@
+1 SOUR @SGEN37M@
+0 @F972010@ FAM
+1 HUSB @I972010@
+1 WIFE @I965487@
+1 MARR
+2 DATE 23 APR 1940
+2 PLAC Paris 19ᵉ
+2 SOUR @SLEA40@
+2 NOTE Acte n° 522 à 11 h 05. Témoins, Léon Genin, boulanger, et Jean Chaduc, facteur. Les époux déclarent ne pas avoir fait de contrat de mariage.
+1 SOUR @SLEA40@
+0 @F972011@ FAM
+1 HUSB @I972011@
+1 WIFE @I972012@
+1 CHIL @I972010@
+1 MARR Y
+2 SOUR @SLEA40@
+1 SOUR @SLEA40@
 0 @F960001@ FAM
 1 HUSB @I940010@
 1 WIFE @I960006@
@@ -86277,12 +86512,14 @@
 2 SOUR @SCJC4@
 2 SOUR @SGHC38@
 2 SOUR @SGHC38_36@
-2 NOTE Acte n° 1515 à 11 h 15.
+2 SOUR @SGEN37M@
+2 NOTE Acte n° 1515 à 11 h 15. Les époux et les deux témoins résident au 20, rue Bénard. Le cuisinier porte la médaille militaire et la croix de guerre. Marius Genin est voyageur.
 1 SOUR @SAPC1@
 1 SOUR @SDGC38@
 1 SOUR @SCJC4@
 1 SOUR @SGHC38@
 1 SOUR @SGHC38_36@
+1 SOUR @SGEN37M@
 0 @F964146@ FAM
 1 HUSB @I965473@
 1 WIFE @I965474@
@@ -106901,7 +107138,7 @@
 1 TITL Insee • Fichier des décès de 1989, Louis Leydinger n° 142
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184929/deces-1989.txt
 0 @SEG10@ SOUR
-1 TITL Insee • Fichier des décès de 2003, Anne Leydinger n° 316 et Anne Barbe Mohr, Sarrebruck 21 décembre 1914, Paris 15ᵉ n° 2364
+1 TITL Insee • Décès 2003, Marie Amélie Genin, Dreux n° 245 (ligne 188890), Anne Leydinger n° 316 et Anne Barbe Mohr, Sarrebruck 21 décembre 1914, Paris 15ᵉ n° 2364
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190755/deces-2003.txt
 0 @SBE1@ SOUR
 1 TITL Généalogie Demoulin et Mormont • Henri Jean Joseph DEFESCHE et Elisabeth LEIDINGER
@@ -112811,7 +113048,7 @@
 1 TITL Geneanet • Dominique Graffard, Michel Pougetoux
 1 NOTE https://gw.geneanet.org/domnaute?lang=en&n=pougetoux&p=eugene+michel
 0 @SAPC1@ SOUR
-1 TITL Archives de Paris • XIVᵉ, mariage Genin–Crouvoisier du 9 juillet 1921, n° 1515, en bas à droite, 14M 272, vue 24 de la tranche du 27 juin au 7 juillet
+1 TITL Archives de Paris • XIVᵉ, mariage Genin–Crouvoisier du 9 juillet 1921, n° 1515, les mariés et les deux témoins au 20, rue Bénard, en bas à droite, 14M 272, vue 24 de la tranche du 27 juin au 7 juillet
 1 NOTE https://archives.paris.fr/_recherche-images/show/449269/image/326390/23/full/full/0/default.jpg
 0 @SAPC2@ SOUR
 1 TITL Archives de Paris • VIᵉ, mariages Pougetoux–Crouvoisier et Chambourg–Crouvoisier du 9 mai 1925, n° 435 et 436, 6M 260_B, vue 3, folio 66
@@ -124648,7 +124885,7 @@
 1 TITL Insee • Fichier des décès de 1999, ligne 8 106, Marie Marguerite Michel, décédée le 1ᵉʳ octobre 1998, n° 34
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190038/deces-1999.txt
 0 @SPPI00@ SOUR
-1 TITL Insee • Fichier des décès de 2000, ligne 84 912, Adrien Victor Raymond Thomas, décédé le 30 décembre 1999, n° 363
+1 TITL Insee • Décès de 2000, Mallemort, Apolline Léa Crouvoisier n° 4 (ligne 242829), Livier Courteau n° 10 (ligne 263101), ligne 84 912, Adrien Victor Raymond Thomas, décédé le 30 décembre 1999, n° 363
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190504/deces-2000.txt
 0 @SPPI06@ SOUR
 1 TITL Insee • Fichier des décès de 2006, ligne 79 640, Paula Jeanne Pieper, n° 61
@@ -124774,10 +125011,10 @@
 1 TITL Insee • Décès de 1996, ligne 154435, Appoline Deprez, naissance à Guéblange-lès-Dieuze et décès à Dieuze, n° 21
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185847/deces-1996.txt
 0 @SFFI52M@ SOUR
-1 TITL SHD • GR 19 P 52/7, ORA, maquis Max et Vivay, vue 2 sur 12, 11ᵉ ligne, services homologués d’Eugène Crouvoisier, né le 17 octobre 1911
+1 TITL SHD • GR 19 P 52/7, ORA, maquis Max et Vivay, vue 2 sur 12, 16 lignes dont Geneviève Aubertin à la 3ᵉ et Louis à la 4ᵉ. À la 11ᵉ, services homologués d’Eugène Crouvoisier, né le 17 octobre 1911
 1 NOTE https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e006175bb7195990/6175bb719986b.fiche=arko_fiche_669eccf931fc0.moteur=arko_default_66b0ec7881abb
 0 @SFFI52A@ SOUR
-1 TITL SHD • GR 19 P 52/1, Haute-Marne, vue 575 sur 637, p. 84, groupe d’Auberive, 3ᵉ ligne, n° 1633 bis, adjudant Eugène Crouvoisier
+1 TITL SHD • GR 19 P 52/1, Haute-Marne, vue 575 sur 637, p. 84, groupe d’Auberive, 3ᵉ ligne, n° 1633 bis, adjudant Eugène, lecture probable « Courvoisier », Chaumont
 1 NOTE https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e00614f8d569ef2c/614f8d5ac129a.fiche=arko_fiche_669eccf90252a.moteur=arko_default_66b0ec7881abb
 0 @SGRM12@ SOUR
 1 TITL Le Messin, 14 mai 1930, p. 4 • Dieuze, Grande fête militaire, remise du fanion le 25 mai et polo, texte indexé
@@ -125061,4 +125298,55 @@
 0 @SMLD13@ SOUR
 1 TITL St. Joseph Parish, Malden • Histoire de la paroisse, Maplewood dès mars 1902 et église actuelle de 1962
 1 NOTE https://www.stjosephparishmalden.com/about-us
+0 @SJFL1@ SOUR
+1 TITL War Department • Histories of Two Hundred and Fifty-One Divisions of the German Army, Washington, 1920, p. 433, le 425ᵉ dans la 38ᵉ division de Landwehr en 1918
+1 NOTE https://www.gutenberg.org/cache/epub/55620/pg55620-images.html#Page_433
+0 @SJFL2@ SOUR
+1 TITL War Department • Histories of Two Hundred and Fifty-One Divisions of the German Army, Washington, 1920, p. 435, § 5, repli en Flandre en octobre et novembre
+1 NOTE https://www.gutenberg.org/cache/epub/55620/pg55620-images.html#Page_435
+0 @SJFL3@ SOUR
+1 TITL War Department • Histories of Two Hundred and Fifty-One Divisions of the German Army, Washington, 1920, p. 696, le 45ᵉ dans la 221ᵉ division en 1918
+1 NOTE https://www.gutenberg.org/cache/epub/55620/pg55620-images.html#Page_696
+0 @SJFL4@ SOUR
+1 TITL War Department • Histories of Two Hundred and Fifty-One Divisions of the German Army, Washington, 1920, p. 698, § 4 à 6, de Dallon à l’est de Vervins
+1 NOTE https://www.gutenberg.org/cache/epub/55620/pg55620-images.html#Page_698
+0 @SJFL5@ SOUR
+1 TITL Ruhmeshalle unserer alten Armee • Tome I, 5ᵉ édition, p. 361, 221ᵉ division, 45ᵉ régiment à partir du 4 juin 1918
+1 NOTE https://denstorekrig1914-1918.dk/wp-content/uploads/2021/05/Ruhmeshalle_unsere_alten_Armee_5_Aufl_Bd-1_s_342-497s.pdf#page=22
+0 @SJFL6@ SOUR
+1 TITL Ruhmeshalle unserer alten Armee • Tome I, 5ᵉ édition, p. 451, 221ᵉ division, entre Cambrai et Saint-Quentin puis à Wassigny
+1 NOTE https://denstorekrig1914-1918.dk/wp-content/uploads/2021/05/Ruhmeshalle_unsere_alten_Armee_5_Aufl_Bd-1_s_342-497s.pdf#page=112
+0 @SJFL7@ SOUR
+1 TITL Ruhmeshalle unserer alten Armee • Tome I, 5ᵉ édition, p. 420, 38ᵉ division de Landwehr, Flandre puis Yser et Lys
+1 NOTE https://denstorekrig1914-1918.dk/wp-content/uploads/2021/05/Ruhmeshalle_unsere_alten_Armee_5_Aufl_Bd-1_s_342-497s.pdf#page=81
+0 @SFFI52G@ SOUR
+1 TITL SNCF Patrimoine • 19 mars 2025, portraits de deux cheminotes résistantes, Geneviève Aubertin, née le 3 janvier 1921, et Suzanne Bret épouse Lamy, mortes le 22 août 1944
+1 NOTE https://patrimoine.sncf.com/2025/03/19/la-sncf-rend-hommage-aux-cheminotes-resistantes/
+0 @SFFI52S@ SOUR
+1 TITL Musée de la Résistance en ligne • Stèle de la chapelle Saint-Rémy, photographie et notice historique sur les deux agentes de liaison du maquis de Vivey
+1 NOTE https://www.museedelaresistanceenligne.org/media.php?expo=&media=10038
+0 @SGEN37T@ SOUR
+1 TITL Archives de Paris • XIVᵉ, table annuelle des mariages, V12E 581, 1937, section G à Q, vue 2, entre Geneix et Genisson puis entre Goy et Graingeot
+1 NOTE https://archives.paris.fr/_recherche-images/show/5193/image/5123/1/full/full/0/default.jpg
+0 @SGEN37X@ SOUR
+1 TITL Archives de Paris • XIXᵉ, table annuelle des mariages, V12E 801, 1937, vue 9. Génin et Graffard renvoient au même n° 343
+1 NOTE https://archives.paris.fr/_recherche-images/show/5995/image/5925/8/full/full/0/default.jpg
+0 @SGEN37M@ SOUR
+1 TITL Archives de Paris • Paris XIXᵉ, 19M 347_A, vue 23 sur 31, mariage n° 343 du 1ᵉʳ avril 1937 à 11 h 55, André Paul Émile Graffard et Marie Amélie Génin, en bas à droite
+1 NOTE https://archives.paris.fr/_recherche-images/show/448118/image/325239/22/full/full/0/default.jpg
+0 @SGEN36@ SOUR
+1 TITL Archives de Paris • Recensement 1936, XIXᵉ, D2M8 686, vue 217, à droite, 148 avenue Jean-Jaurès, ménage n° 4, Léon et les deux Marie Genin, Léa Crouvoisier
+1 NOTE https://archives.paris.fr/_recherche-images/show/21712/image/21643/216/full/full/0/default.jpg
+0 @SPOU31@ SOUR
+1 TITL Archives de Paris • Recensement 1931, XIVᵉ, D2M8 416, vue 244, à gauche, 43 rue de la Tombe-Issoire, Michel Pougetoux et Eugénie, concierge
+1 NOTE https://archives.paris.fr/_recherche-images/show/21202/image/21132/243/full/full/0/default.jpg
+0 @SPOU36@ SOUR
+1 TITL Archives de Paris • Recensement 1936, XIVᵉ, D2M8 621, vue 272, les deux premières lignes de droite, Michel et Eugénie Pougetoux au 43 rue de la Tombe-Issoire
+1 NOTE https://archives.paris.fr/_recherche-images/show/21577/image/21507/271/full/full/0/default.jpg
+0 @SLEA40@ SOUR
+1 TITL Archives de Paris • Paris XIXᵉ, 19M 355_B, vue 7 sur 31, f. 89, mariage n° 522 du 23 avril 1940, à 11 h 05, Livier Courteau et Apolline Léa Crouvoisier, au milieu à droite
+1 NOTE https://archives.paris.fr/_recherche-images/show/448164/image/325285/6/full/full/0/default.jpg
+0 @SLIV16@ SOUR
+1 TITL Service historique de la Défense • Dossiers administratifs de résistantes et résistants, lettre C, p. 844 du PDF, GR 16 P 147743, Livier Courteau, Marsal, 23 février 1912, colonne FFI
+1 NOTE https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_C.pdf#page=844
 0 TRLR

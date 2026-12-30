@@ -33,7 +33,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     // The story is written for every reader, and its chapters keep their place in the list.
     assert(!/votre (grand|fratrie)|Nico,|Maga\\b/.test(article),'La chronique s’adresse à tous les lecteurs');
     for(let i=0;i<heritageChapters.length;i++)assert(article.includes('id="chapitre-'+i+'"')&&article.includes('data-chapter="'+i+'"'),'chapitre '+i);
-    for(const key of ['valentin','rosa','trevisse','lucien']){
+    for(const key of ['valentin','rosa','soeurs','lea','trevisse','lucien']){
       assert(article.includes('href="#heritage-'+key+'"'));
       assert(article.includes('id="heritage-'+key+'"'));
     }
@@ -117,6 +117,18 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(notices.includes('8,8 m'));
     for(const ref of ['WRF1','BMP8','RFB11','RFB12'])assert(notices.includes(e(S[ref].url)));
     const flandre=flandre1918();
+    for(const ref of ['JFL1','JFL2','JFL3','JFL4','JFL5','JFL6','JFL7'])assert(flandre.includes(e(S[ref].url)));
+    const maquis=registresEugene();
+    assert.equal(finsMaquis.length,16);
+    assert.equal(finsMaquis[2],'08-22');
+    assert.equal(finsMaquis.map((fin,i)=>fin==='09-13'?i+1:null).filter(Boolean).join(','),'1,2,4,6,7,9,10,11,12,13');
+    assert(maquis.includes('10 lignes sur 16')&&maquis.includes('eugene">11</li>')&&maquis.includes('Courvoisier'));
+    for(const ref of ['FFI52A','FFI52M','FFI52G','FFI52S'])assert(maquis.includes(e(S[ref].url)));
+    const lea=leaCourteau();
+    assert(lea.includes('<b>193</b>')&&lea.includes('23 jours après elle'));
+    for(const ref of ['APC1','GEN37M','LEA40','GEN36','LIV16','PPI00'])assert(lea.includes(e(S[ref].url)));
+    const genin=actesGenin();
+    for(const ref of ['GEN36','POU31','POU36','APC1','GEN37M','GEN37X','GEN37T','EG10'])assert(genin.includes(e(S[ref].url)));
     const feuillets=Array.from(flandre.matchAll(/>P (5389[789]|5390[01]) · (\\d+) noms/g));
     assert.equal(feuillets.map(m=>m[1]).join(','),'53897,53898,53899,53900,53901');
     assert.equal(feuillets.reduce((total,m)=>total+Number(m[2]),0),53);
@@ -162,7 +174,7 @@ for(const [alias,keys] of Object.entries({
   soldatteterchen:['TE43','TE44','TE45'],
   gardemoscou:['GRM5','GRM6','GRM7','CJ1','CF61'],
   garderepublicain:['GRM12','GRM13','GRM14','CPR9','CPR10','CF2','GRM2','GRM3','GRM4'],
-  flandre1918:['CJ1','ICR1','ICR14','ICR2','ICR3','ICR15','ICR16','ICR17','ICR18','ICR19','ICR20'],julesthionville:['GLZ1','GLZ2','GLZ3','APC19'],
+  flandre1918:['CJ1','ICR1','ICR14','ICR2','ICR3','ICR15','ICR16','ICR17','ICR18','ICR19','ICR20','JFL1','JFL2','JFL3','JFL4','JFL5','JFL6','JFL7'],julesthionville:['GLZ1','GLZ2','GLZ3','APC19'],
   zoufftgen:['GLZ1','GLZ4','KTC11','APC19'],evade1928:['GLZ1','EVD1','EVD2'],
   pictor:['MZ14','MZ16','MZ1'],annamariamenzinger:['MZ14','MZ15','MZ16','MZ18'],
   testamentvalentin:['MZ16','MZ2','MZ19'],jardinvalentin:['MZ19','MZ20','MZ21'],
@@ -358,7 +370,9 @@ for(const [anchor,refs] of Object.entries({
 // Les journaux identifient les lieux et les événements. Les parentés restent à vérifier.
 for(const [anchor,refs] of Object.entries({
   quatrestoll:['CJT1','CJT2','CJT3','KTC20','KTC21','CF63'],
-  maquislasalle:['FFI52A','FFI52M','DEF2'], apolline1953:['CJA1','CJA2','CIV29G','CIV29P','CIN1996','CF4'], tombolafalck:['CJF1','CJF2','EVD1'], noeldieuze:['GRM8','GRM9'], polodieuze:['GRM11','GRM10','CPR9']
+  leacourteau:['GEN36','LEA40','APC1','GEN37M','LIV16','PPI00'],
+  genin:['GEN36','POU31','POU36','APC1','APC12','GEN37T','GEN37M','GEN37X','EG10'],
+  maquislasalle:['FFI52A','FFI52M','DEF2','FFI52G','FFI52S'], apolline1953:['CJA1','CJA2','CIV29G','CIV29P','CIN1996','CF4'], tombolafalck:['CJF1','CJF2','EVD1'], noeldieuze:['GRM8','GRM9'], polodieuze:['GRM11','GRM10','CPR9']
 })){
   const [book,i]=passagesDirects[anchor];
   assert.equal(book,'crouvoisier');
