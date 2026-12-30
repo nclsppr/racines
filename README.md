@@ -30,7 +30,7 @@ Le registre nomme Elisabeth Mohr, mère de Jacob, et confirme les parents d’An
 
 [La médaille de papier de Willy Pieper](https://racines.pieper.fr/#heritage) · Une histoire en sept chapitres. La photographie de la devanture se rapproche du détail dont parle le texte, au fil de la lecture. Chaque chapitre renvoie à ses pièces. « Imprimer » prépare une version A4.
 
-[Vingt-six heures sous terre](https://racines.pieper.fr/#lucien) · En avril 1962, Lucien Leydinger et René Pfeiffer restent prisonniers du puits Reumaux, à Merlebach. L’horloge avance au fil de la lecture, du premier craquement de la roche jusqu’à la remontée. Chaque tronçon de conduite représente une heure.
+[Vingt-six heures sous terre](https://racines.pieper.fr/#lucien) · En avril 1962, Lucien Leydinger et René Pfeiffer restent prisonniers du puits Reumaux, à Merlebach. L’horloge avance au fil de la lecture, du premier craquement de la roche jusqu’à la remontée. Chaque tronçon de conduite représente une heure. Le récit s’écoute aussi, en trois minutes. La page descend alors au rythme de la voix.
 
 Le [palmarès de 1931](https://racines.pieper.fr/#apprentiferblantier) et son rectificatif du 15 septembre expliquent ce que recevaient les lauréats. À lire aussi, [le cinéma Kraemer](https://racines.pieper.fr/#cinemakraemer), [les artisans de Merlebach](https://racines.pieper.fr/#assesseur), [le magasin face au marché](https://racines.pieper.fr/#toitsmerlebach), [les treize minutes du concours de pigeons](https://racines.pieper.fr/#treizeminutes) et [la fête de Rose Walter](https://racines.pieper.fr/#medaillerose).
 
@@ -195,6 +195,8 @@ Le dossier `public` contient tout le site. Aucun service applicatif, outil de co
 Chaque récit a sa page, comme [racines.pieper.fr/recits/lucien](https://racines.pieper.fr/recits/lucien). Un lien envoyé à quelqu’un montre ainsi le titre et l’image de ce récit, et le texte se lit avant l’arrivée des scripts. La publication écrit ces pages avec `node scripts/recits.mjs public`, dans sa propre copie. Dans le dépôt et hors ligne, le site garde ses adresses derrière le `#`. Elles restent valables partout. Les récits qui nomment des proches en vie se partagent sans être proposés aux moteurs de recherche. `node scripts/recits.mjs --liste` montre lesquels.
 
 L’image de partage d’un récit réunit son titre et sa couverture. Quand l’un des deux change, lancer `node scripts/cartes.mjs` et enregistrer la nouvelle image. Il faut Google Chrome. En attendant, le lien montre l’illustration de la famille.
+
+Le sauvetage de Lucien s’écoute. Le son est dans `public/assets/voix/lucien.m4a`, et `public/listen.js` indique à quelle seconde commence chaque phrase. Les bruits de la mine sont reconstitués. Quand une phrase de la page change, la voix ne raconte plus la même chose. `node scripts/dossiers.mjs --check` s’arrête alors et le dit. Il compare la page à `scripts/lucien-lu.txt`, le texte du jour de l’enregistrement. Rétablir la phrase, ou refaire la voix, ses temps et ce fichier.
 
 Le bloc « Du nouveau » de l’accueil vient de la liste `news` dans `public/pages.js`. À chaque publication, ajouter la nouveauté en tête et garder six lignes.
 

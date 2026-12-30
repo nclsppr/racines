@@ -7,7 +7,7 @@ const base = new URL('../public/', import.meta.url);
 const read = file => readFileSync(new URL(file,base),'utf8');
 const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,evacuation,evacPeriod,evacPage,evacMatches,personBySosa,sosaNumbers,sosaFor,sideOf} = runInNewContext([
   read('data.js'),read('images.js'),read('icons.js'),read('main.js'),
-  read('pages.js'), read('branches.js'), read('archive.js'), read('questions.js'), read('proches.js'), read('familles.js'), read('heritage.js'), read('rescue.js'),
+  read('pages.js'), read('branches.js'), read('archive.js'), read('questions.js'), read('proches.js'), read('familles.js'), read('heritage.js'), read('rescue.js'), read('listen.js'),
   `{
     const records={
       1:{father:8,mother:9,wedding:'1er janvier 1900 à Merlebach'},
@@ -152,6 +152,13 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(!/undefined|votre |Nico,/.test(rescue),'Le sauvetage s’adresse à tous les lecteurs');
     rescueStops.forEach(([at,hours],i)=>assert(Math.abs(at+hours-(rescueStops[i+1]?.[0]??25+55/60))<.001,'étape '+i));
     for(const k of ['R7','R8','R10','R11','R14'])assert(rescue.includes(e(S[k].url)),k);
+    // La voix suit la page phrase par phrase. Le fichier lucien-lu.txt garde le texte du jour de l’enregistrement.
+    const lu=[rescue.slice(rescue.indexOf('<h1'),rescue.indexOf('<div class="h-tools">')),...rescueStops.map(stop=>stop[3]),rescue.slice(rescue.indexOf('<section class="r-day">'),rescue.indexOf('<section class="r-notes">'))]
+      .map(part=>Array.from(part.matchAll(/<(h1|h2|p|small)( id="r-title")?>([^]*?)<.(h1|h2|p|small)>/g),m=>sentences(m[3].replace(/<[^>]+>/g,''))).flat());
+    const changed=' La voix ne dit plus le même texte que la page. Rétablir la phrase, ou refaire la voix (voir README).';
+    assert.equal(lu.map(part=>part.length).join(','),rescueVoice.said.map(part=>part.length).join(','),changed);
+    const words=text=>text.replace(/&nbsp;/g,' ').split(/[^0-9a-zà-ÿœ]+/i).join(' ').trim();
+    assert.equal(words(lu.flat().join(' ')),words(${JSON.stringify(readFileSync(new URL('lucien-lu.txt',import.meta.url),'utf8'))}),changed);
     assert(article.includes(e(S.R7.url))&&article.includes('data-section="195"'));
     const times=Array.from(rescue.matchAll(/datetime="1962-04-11T([0-9]{2}):([0-9]{2})"/g),m=>Number(m[1])*60+Number(m[2]));
     assert.equal(times.join(','),'825,835,855');

@@ -85,7 +85,7 @@ export function page(r){
   html=tag(html,kind,ns+':image',site+card);
   html=tag(html,kind,ns+':image:alt',r.title);
  }
- html=swap(html,/(?<=<script type="application\/ld\+json">).*?(?=<\/script>)/s,JSON.stringify({'@context':'https://schema.org','@type':r.name?'Article':'CollectionPage',...(r.name?{headline:r.title}:{name:r.title}),description:about,url,image:site+card,inLanguage:'fr-FR',isPartOf:{'@type':'WebSite','@id':site+'#website',url:site,name:'Racines'}}).replace(/</g,'\\u003c'));
+ html=swap(html,/(?<=<script type="application\/ld\+json">).*?(?=<\/script>)/s,JSON.stringify({'@context':'https://schema.org','@type':r.name?'Article':'CollectionPage',...(r.name?{headline:r.title}:{name:r.title}),description:about,url,image:site+card,inLanguage:'fr-FR',...(r.name==='lucien'?{audio:{'@type':'AudioObject',name:r.title,contentUrl:site+'assets/voix/lucien.m4a',encodingFormat:'audio/mp4',duration:'PT2M46S',inLanguage:'fr-FR'}}:{}),isPartOf:{'@type':'WebSite','@id':site+'#website',url:site,name:'Racines'}}).replace(/</g,'\\u003c'));
  html=swap(html,'<a href="">Réessayer</a>',`<a href="${path}">Réessayer</a>`);
  html=swap(html,'<div id="tree">','<div id="tree" hidden>');
  html=swap(html,'<div id="extra">','<div id="extra" hidden>');
