@@ -576,7 +576,8 @@
 1 FAMC @F8@
 1 FAMS @F4@
 1 NOTE Plombier. Selon le tableau familial, en France depuis 1884, installé à Merlebach le 3 juin 1903. Son mariage de 1901 et sa naissance à Sarrelouis sont à rechercher. L’arbre de sichel57 lui donne un frère, Ludwig, commerçant à Sa
-2 CONC rrelouis. Les actes de naissance des deux hommes restent à comparer. Au 1ᵉʳ décembre 1904, l’annuaire inscrit à Merlenbach un ferblantier « Pieber J. ». Le b et l’initiale J. empêchent de l’identifier à Auguste.
+2 CONC rrelouis. Les actes de naissance des deux hommes restent à comparer. Au 1ᵉʳ décembre 1904, l’annuaire inscrit à Merlenbach un ferblantier « Pieber J. ». Le b et l’initiale J. empêchent de l’identifier à Auguste. Les table
+2 CONC aux nomment sept enfants. À Merlebach, un relevé de 1916 sous les critères des deux parents fait apparaître une enfant mort-née. Le registre reste à vérifier.
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
 1 SOUR @SPWR4@
@@ -608,6 +609,9 @@
 1 SOUR @SPP13@
 1 SOUR @SPADR1@
 1 SOUR @SPADR4@
+1 SOUR @SPJE11@
+1 SOUR @SPJE12@
+1 SOUR @SPJE13@
 0 @I9@ INDI
 1 NAME Marguerite /MULLER/
 2 GIVN Marguerite
@@ -628,7 +632,7 @@
 1 FAMS @F4@
 1 NOTE Margaretha Müller naît le 20 juillet 1873 à 23 h. Son père déclare sa naissance le lendemain à 11 h. Le registre tranche en faveur du 20 et corrige le 22 d’une fiche familiale. La mention marginale confirme son décès le 8 janvi
 2 CONC er 1951 à Merlebach, classé sous Muller et Pieper dans la table, n° 9. Le faire-part signé Pieper-Muller donne rendez-vous au 11, rue de Forbach pour les obsèques du 11 janvier. Il la dit dans sa 77ᵉ année. Elle avait déjà 77 a
-2 CONC ns révolus.
+2 CONC ns révolus. Les tableaux nomment sept enfants. À Merlebach, un relevé de 1916 sous les critères des deux parents fait apparaître une enfant mort-née. Le registre reste à vérifier.
 1 SOUR @SW02@
 1 SOUR @SW04@
 1 SOUR @SW11@
@@ -661,6 +665,9 @@
 1 SOUR @SENT7@
 1 SOUR @SPP13@
 1 SOUR @SWRF1@
+1 SOUR @SPJE11@
+1 SOUR @SPJE12@
+1 SOUR @SPJE13@
 0 @I10@ INDI
 1 NAME Guillaume /BREYER/
 2 GIVN Guillaume
@@ -2429,8 +2436,12 @@
 1 FAMC @F36@
 1 FAMS @F18@
 1 NOTE Le relevé des mariages de Loupershouse retrouve en janvier 1850 François Muller, cloutier, veuf de Catherine Foltz, son épouse du 27 avril 1842. La seconde épouse est Marie Anne Nousse. Deux reconstitutions situent le mariage au 7 ja
-2 CONC nvier. Le décès de François, à 72 ans, le dit veuf d’une Marie. Au mariage de Pierre en 1872, père et fils sont dits Nagelschmied, cloutier.
+2 CONC nvier. Le décès de François, à 72 ans, le dit veuf d’une Marie. Au mariage de Pierre en 1872, père et fils sont dits Nagelschmied, cloutier. Distinguer sa première femme de Catherine Foltz née en 1810, associée à Nicolas Mulle
+2 CONC r dans les relevés.
 1 NOTE Liste Muller, numéro d’origine 52. Filiation familiale à vérifier par les actes.
+1 SOUR @SBTF8@
+1 SOUR @SBTF9@
+1 SOUR @SBTF10@
 1 SOUR @SPMH4@
 1 SOUR @SPMH5@
 1 SOUR @SPMH6@
@@ -2450,21 +2461,37 @@
 2 SURN FOLTZ
 1 SEX F
 1 BIRT
-2 DATE 8 DEC 1806
+2 DATE ABT 1808
 2 PLAC Betting-lès-Saint-Avold
+2 SOUR @SE@
+2 SOUR @SBTF6@
+2 SOUR @SBTF15@
+2 SOUR @SM8@
 1 DEAT
 2 DATE 10 OCT 1849
 2 PLAC Saint-Avold
+2 SOUR @SM8@
+2 SOUR @SM13@
 1 FAMC @F37@
+2 STAT challenged
 1 FAMS @F18@
-1 NOTE Jacobs donne 1806, contre 1808 dans la liste familiale. À vérifier dans le registre de Betting. Elle est dite décédée au mariage de Pierre en 1872.
+1 NOTE La liste familiale donne 1808. Le relevé de Betting avec les critères Jean Foltz et Catherine Davalion fait ressortir une Catherine née en 1808 et une en 1810. Cette dernière apparaît avec Nicolas Muller. La première pourrait êtr
+2 CONC e l’épouse de François Muller. Vérifier la naissance indiquée au mariage de 1842 à Saint-Avold. Le 8 décembre 1806 donné par Jacobs reste une autre lecture.
 1 NOTE Liste Muller, numéro d’origine 53. Filiation familiale à vérifier par les actes.
+1 SOUR @SE@
+1 SOUR @SBTF6@
+1 SOUR @SBTF7@
+1 SOUR @SBTF9@
+1 SOUR @SBTF10@
+1 SOUR @SBTF14@
+1 SOUR @SBTF15@
+1 SOUR @SBTF16@
+1 SOUR @SBTF17@
 1 SOUR @SPMH4@
 1 SOUR @SPMH5@
 1 SOUR @SPMH12@
 1 SOUR @SPMH13@
 1 SOUR @SMD2@
-1 SOUR @SE@
 1 SOUR @SM8@
 1 SOUR @SM13@
 0 @I38@ INDI
@@ -3618,14 +3645,25 @@
 1 BIRT
 2 DATE 22 NOV 1778
 2 PLAC Betting-lès-Saint-Avold
+2 SOUR @SM13@
+2 SOUR @SM1@
+2 SOUR @SBTF4@
+2 SOUR @SBTF5@
 1 DEAT
 2 DATE 26 FEB 1827
 2 PLAC Betting-lès-Saint-Avold
+2 SOUR @SM13@
+2 SOUR @SBTF4@
 1 FAMC @F74@
+2 STAT challenged
 1 FAMS @F37@
-1 NOTE Maçon. Joubert donne le même jour et lieu de naissance. Filiation à confirmer par le mariage de 1805. Un relevé de mariage de 1805 donne un Jean Foltz né en 1778, avec Catherine pour prénom de l’épouse et Michel Foltz et Marguer
-2 CONC ite Brun comme critères de recherche pour ses parents.
+1 NOTE Maçon. Le mariage de 1805 et le décès de 1827 renvoient à un Jean Foltz né en 1778 avec les critères Davalion pour son épouse, Michel et Brun pour ses parents au mariage. Comparer les signatures du mariage et des déclarations d
+2 CONC e naissance.
 1 NOTE Liste Muller, numéro d’origine 106. Filiation familiale à vérifier par les actes.
+1 SOUR @SBTF1@
+1 SOUR @SBTF4@
+1 SOUR @SBTF5@
+1 SOUR @SBTF11@
 1 SOUR @SE@
 1 SOUR @SM13@
 1 SOUR @SM1@
@@ -3636,14 +3674,27 @@
 2 SURN TAVAILLON
 1 SEX F
 1 BIRT
-2 DATE ABT 1769
+2 DATE ABT 1774
 2 PLAC Henriville
+2 SOUR @SM14@
+2 SOUR @SBTF1@
+2 SOUR @SBTF2@
+2 SOUR @SBTF3@
 1 DEAT
 2 DATE 4 AUG 1843
 2 PLAC Betting-lès-Saint-Avold
+2 SOUR @SM14@
+2 SOUR @SBTF2@
 1 FAMS @F37@
-1 NOTE Aussi Davailon. La table de Betting 57-073 couvre le mariage attribué au 2 pluviôse an XIII, le 22 janvier 1805. Vérifier les noms de ses parents avant de chercher leur union à Henriville.
+1 NOTE Tavaillon dans la liste familiale, Davalion dans l’index du mariage de Betting. Chercher aussi Davailon. Le mariage de 1805 et le décès de 1843 renvoient à 1774 avec le filtre Henriville. La date de travail antérieure, vers 1769, r
+2 CONC este à contrôler. Les trois renvois peuvent reprendre une même reconstitution. Les parents ne sont pas établis.
 1 NOTE Liste Muller, numéro d’origine 107. Filiation familiale à vérifier par les actes.
+1 SOUR @SBTF1@
+1 SOUR @SBTF2@
+1 SOUR @SBTF3@
+1 SOUR @SBTF4@
+1 SOUR @SBTF20@
+1 SOUR @SBTF21@
 1 SOUR @SPRBET@
 1 SOUR @SPRHEN@
 1 SOUR @SE@
@@ -84389,6 +84440,220 @@
 1 FAMS @F974365@
 1 NOTE Épouse proposée de Joseph Mercy.
 1 SOUR @SBIS21@
+0 @I974476@ INDI
+1 NAME Anne /FOLTZ/
+2 GIVN Anne
+2 SURN FOLTZ
+1 SEX F
+1 BIRT
+2 DATE 1805
+2 SOUR @SBTF11@
+1 FAMC @F37@
+2 STAT challenged
+1 NOTE Naissance signalée en 1805 avec les critères Jean Foltz et Davalion à Betting. Vérifier le registre.
+1 SOUR @SBTF11@
+0 @I974477@ INDI
+1 NAME Jean Nicolas /FOLTZ/
+2 GIVN Jean Nicolas
+2 SURN FOLTZ
+1 SEX M
+1 BIRT
+2 DATE 1806
+2 SOUR @SBTF11@
+1 FAMC @F37@
+2 STAT challenged
+1 NOTE Ne pas confondre avec Nicolas, signalé en 1812.
+1 SOUR @SBTF11@
+0 @I974478@ INDI
+1 NAME Catherine /FOLTZ/
+2 GIVN Catherine
+2 SURN FOLTZ
+1 SEX F
+1 BIRT
+2 DATE 1810
+2 SOUR @SBTF6@
+1 FAMC @F37@
+2 STAT challenged
+1 FAMS @F974366@
+1 NOTE Épouse possible de Nicolas Muller. La Catherine de 1808 pourrait être sa sœur. Comparer les deux actes de naissance et les deux mariages.
+1 SOUR @SBTF6@
+1 SOUR @SBTF7@
+1 SOUR @SBTF18@
+0 @I974479@ INDI
+1 NAME Anne Marie /FOLTZ/
+2 GIVN Anne Marie
+2 SURN FOLTZ
+1 SEX F
+1 BIRT
+2 DATE 1811
+2 SOUR @SBTF11@
+1 FAMC @F37@
+2 STAT challenged
+1 NOTE Filiation à vérifier au registre. L’index signale une naissance en 1811.
+1 SOUR @SBTF11@
+0 @I974480@ INDI
+1 NAME Nicolas /FOLTZ/
+2 GIVN Nicolas
+2 SURN FOLTZ
+1 SEX M
+1 BIRT
+2 DATE 1812
+2 SOUR @SBTF12@
+1 DEAT
+2 DATE 1812
+2 SOUR @SBTF12@
+1 FAMC @F37@
+2 STAT challenged
+1 NOTE Deux mentions sous les mêmes filtres, naissance et décès en 1812. Un seul enfant compté ici sous réserve du contrôle des actes.
+1 SOUR @SBTF11@
+1 SOUR @SBTF12@
+0 @I974481@ INDI
+1 NAME Suzanne /FOLTZ/
+2 GIVN Suzanne
+2 SURN FOLTZ
+1 SEX F
+1 BIRT
+2 DATE 1814
+2 SOUR @SBTF13@
+1 FAMC @F37@
+2 STAT challenged
+1 NOTE Un mot suit le prénom dans l’index. Il faut relire l’acte avant d’en tirer une conclusion sur son métier ou son nom.
+1 SOUR @SBTF11@
+1 SOUR @SBTF13@
+0 @I974482@ INDI
+1 NAME Nicolas /MULLER/
+2 GIVN Nicolas
+2 SURN MULLER
+1 SEX M
+1 BIRT
+2 DATE 1812
+2 SOUR @SBTF8@
+1 FAMS @F974366@
+1 NOTE Un mariage ressort avec le filtre Catherine Foltz. Aucune parenté établie avec François Muller.
+1 SOUR @SBTF7@
+1 SOUR @SBTF8@
+0 @I974483@ INDI
+1 NAME Jean Jacques /KREUZ/
+2 GIVN Jean Jacques
+2 SURN KREUZ
+1 SEX M
+1 BIRT
+2 DATE 1900
+2 PLAC Allemagne
+2 SOUR @SPJE6@
+1 FAMS @F974367@
+1 NOTE Jacob dans la famille. Un mariage avec le critère Pieper renvoie à Jean Jacques. Vérifier son lieu de naissance et ses prénoms sur l’acte.
+1 SOUR @SPJE6@
+1 SOUR @SPJE5@
+1 SOUR @SPJE19@
+1 SOUR @SD@
+0 @I974484@ INDI
+1 NAME Madeleine Charlotte /KREUZ/
+2 GIVN Madeleine Charlotte
+2 SURN KREUZ
+1 SEX F
+1 BIRT
+2 DATE 18 FEB 1927
+2 PLAC Merlebach
+2 SOUR @SBREI2011@
+2 SOUR @SPJE18@
+1 DEAT
+2 DATE 20 DEC 2011
+2 PLAC Sarralbe
+2 SOUR @SBREI2011@
+2 SOUR @SPJE18@
+1 FAMC @F974367@
+2 STAT challenged
+1 NOTE La famille nomme Madeleine. Le relevé avec Jean Jacques et Pieper pour parents donne les deux prénoms et l’année. Vérifier la filiation au décès n° 89 de Sarralbe.
+1 SOUR @SPJE7@
+1 SOUR @SBREI2011@
+1 SOUR @SPJE18@
+1 SOUR @SC@
+1 SOUR @SD@
+0 @I974485@ INDI
+1 NAME Jean Jules /MENEGHETTI/
+2 GIVN Jean Jules
+2 SURN MENEGHETTI
+1 SEX M
+1 BIRT
+2 DATE ABT 1910
+2 SOUR @SPJE3@
+1 FAMS @F974368@
+1 FAMS @F974369@
+1 NOTE Jean Jules dans W06 et Hans dans W12. Le relevé d’un autre mariage donne un Jean Jules né en Allemagne en 1910. Cette identification, celle de l’apprenti et celle du marchand de radios restent à vérifier séparément.
+1 SOUR @SPJE1@
+1 SOUR @SPJE2@
+1 SOUR @SPJE3@
+1 SOUR @SPJE4@
+1 SOUR @SPJE19@
+1 SOUR @SD@
+1 SOUR @SWRF2@
+1 SOUR @SWRF3@
+1 SOUR @SWRF4@
+1 SOUR @SWRF5@
+1 SOUR @SWRF8@
+0 @I974486@ INDI
+1 NAME Liliane Brigitte Jeanne /MENEGHETTI/
+2 GIVN Liliane Brigitte Jeanne
+2 SURN MENEGHETTI
+1 SEX F
+1 BIRT
+2 DATE 26 OCT 1936
+2 PLAC Merlebach
+2 SOUR @SCRE02@
+2 SOUR @SC@
+1 DEAT
+2 DATE 17 SEP 2002
+2 PLAC Cocheren
+2 SOUR @SCRE02@
+2 SOUR @SC@
+1 FAMC @F974369@
+2 STAT challenged
+1 NOTE Le tableau familial situe Liliane parmi les enfants du premier mariage de Jean Jules. Dates identiques dans le fichier des décès. Cocheren n° 44.
+1 SOUR @SPJE4@
+1 SOUR @SCRE02@
+1 SOUR @SC@
+1 SOUR @SD@
+0 @I974487@ INDI
+1 NAME Jean Jacques Alexandre /MENEGHETTI/
+2 GIVN Jean Jacques Alexandre
+2 SURN MENEGHETTI
+1 SEX M
+1 BIRT
+2 DATE 24 JUN 1939
+2 PLAC Merlebach
+2 SOUR @SCRE02@
+2 SOUR @SC@
+1 DEAT
+2 DATE 18 MAR 2002
+2 PLAC Freyming-Merlebach
+2 SOUR @SCRE02@
+2 SOUR @SC@
+1 FAMC @F974369@
+2 STAT challenged
+1 NOTE Jeannot dans la famille. Le jour de naissance et l’année du décès concordent avec le fichier Insee, acte n° 88. Son père reste à vérifier dans l’acte.
+1 SOUR @SCRE02@
+1 SOUR @SC@
+1 SOUR @SD@
+0 @I974488@ INDI
+1 NAME Charles /BECHTEL/
+2 GIVN Charles
+2 SURN BECHTEL
+1 SEX M
+1 BIRT
+2 DATE 1894
+2 PLAC Bas-Rhin
+2 SOUR @SPJE16@
+1 FAMS @F974370@
+1 NOTE Karl pour la famille. Un arbre avance un mariage dans le Bas-Rhin et un décès dans les Vosges. Un Charles né le 5 novembre 1894 à Mothern meurt le 27 février 1973 à Boulay-Moselle, n° 16. Lieu de décès en désaccord. Ne pas attr
+2 CONC ibuer ce décès sans preuve.
+1 SOUR @SPJE8@
+1 SOUR @SPJE9@
+1 SOUR @SPJE16@
+1 SOUR @SPJE17@
+1 SOUR @SPJE19@
+1 SOUR @SD@
+1 SOUR @SVS73@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -86085,8 +86350,14 @@
 2 SOUR @SC@
 2 SOUR @SD@
 2 SOUR @SBR9@
+1 SOUR @SPJE8@
+1 SOUR @SPJE9@
+1 SOUR @SPJE16@
+1 SOUR @SPJE17@
+1 SOUR @SPJE19@
+1 FAMS @F974370@
 1 FAMC @F4@
-1 NOTE Dite Maria, épouse de Karl Bechtel. Une légende la situe devant le magasin de son frère Willy.
+1 NOTE Dite Maria, épouse de Karl Bechtel dans le tableau familial, qui lui donne 61 ans à sa mort. Le mariage de Charles Bechtel et de Marie Marguerite est à chercher à Mothern. Une légende situe Maria devant le magasin de Willy.
 1 SOUR @SC@
 1 SOUR @SD@
 1 SOUR @SBR9@
@@ -86160,8 +86431,13 @@
 2 SOUR @SD@
 2 SOUR @SPP8@
 2 SOUR @SPPI97@
+1 SOUR @SPJE5@
+1 SOUR @SPJE6@
+1 SOUR @SPJE15@
+1 SOUR @SPJE19@
+1 FAMS @F974367@
 1 FAMC @F4@
-1 NOTE Dite Paula, épouse de Jacob Kreuz. Le relevé du décès donne une naissance le 9, les tableaux familiaux le 7.
+1 NOTE Dite Paula. Marie Pauline dans le tableau et au mariage, Pauline Marie au décès. Son mari Jacob Kreuz pourrait être Jean Jacques. Le fichier des décès donne le 9 octobre, les tableaux le 7.
 1 SOUR @SC@
 1 SOUR @SD@
 1 SOUR @SPP8@
@@ -86176,9 +86452,14 @@
 2 PLAC Merlebach
 2 SOUR @SC@
 2 SOUR @SD@
+1 DEAT
+2 DATE 1954
 2 SOUR @SPPM17@
+2 SOUR @SPJE10@
+2 NOTE Identification probable d’après le faire-part et le relevé de décès.
+1 SOUR @SPJE10@
 1 FAMC @F4@
-1 NOTE Dite Élise. Le décès d’une Élisabeth Pieper à 46 ans en 1954 est une piste à vérifier.
+1 NOTE Dite Élise. Un relevé de décès en 1954 sous les critères Auguste et Muller renvoie à Joséphine Elisabeth née vers 1907. L’avis du 28 janvier donne 46 ans. Le jour reste à vérifier.
 1 SOUR @SC@
 1 SOUR @SD@
 1 SOUR @SPPM17@
@@ -86203,9 +86484,14 @@
 2 SOUR @SPPI06@
 1 SOUR @SWRF2@
 1 SOUR @SWRF3@
+1 SOUR @SWRF8@
+1 SOUR @SPJE1@
+1 SOUR @SPJE2@
+1 SOUR @SPJE19@
+1 FAMS @F974368@
 1 FAMC @F4@
-1 NOTE Dite Jeanne ou Jeannelé. Le tableau familial nomme son mari Hans Meneghetti et précise que deux enfants sont issus du premier mariage de celui-ci. Le marchand Jean Meneghetti, au 11, rue de Forbach en 1951 et 1953, pourrait être son m
-2 CONC ari. Il reste à comparer les prénoms de leur acte de mariage.
+1 NOTE Dite Jeanne ou Jeannelé. W06 nomme son mari Jean Jules Meneghetti, W12 l’appelle Hans. Les relevés du mariage recoupent les prénoms. Les deux enfants du premier mariage de son époux ont un foyer séparé. Pour le marchand du 11, ru
+2 CONC e de Forbach, il reste à établir le métier de Jean Jules.
 1 SOUR @SC@
 1 SOUR @SD@
 1 SOUR @SPP8@
@@ -96443,6 +96729,67 @@
 2 SOUR @SBIS21@
 2 NOTE Union proposée sur relevé. Vérifier les conjoints et les filiations dans le registre.
 1 SOUR @SBIS21@
+0 @F974366@ FAM
+1 HUSB @I974482@
+1 WIFE @I974478@
+1 MARR Y
+2 SOUR @SBTF7@
+2 SOUR @SBTF8@
+2 SOUR @SBTF18@
+2 NOTE Union proposée à vérifier dans le registre. Jour et lieu non établis.
+1 SOUR @SBTF7@
+1 SOUR @SBTF8@
+1 SOUR @SBTF18@
+0 @F974367@ FAM
+1 HUSB @I974483@
+1 WIFE @I901004@
+1 MARR Y
+2 SOUR @SPJE5@
+2 SOUR @SPJE6@
+2 SOUR @SPJE19@
+2 SOUR @SD@
+2 NOTE Union proposée à vérifier dans le registre. Jour et lieu non établis.
+1 CHIL @I974484@
+1 SOUR @SPJE5@
+1 SOUR @SPJE6@
+1 SOUR @SPJE19@
+1 SOUR @SD@
+0 @F974368@ FAM
+1 HUSB @I974485@
+1 WIFE @I901006@
+1 MARR Y
+2 SOUR @SPJE1@
+2 SOUR @SPJE2@
+2 SOUR @SPJE19@
+2 SOUR @SD@
+2 NOTE Union proposée à vérifier dans le registre. Jour et lieu non établis.
+1 SOUR @SPJE1@
+1 SOUR @SPJE2@
+1 SOUR @SPJE19@
+1 SOUR @SD@
+0 @F974369@ FAM
+1 HUSB @I974485@
+1 NOTE Enfants attribués au premier mariage de Jean Jules, mère à rechercher.
+1 CHIL @I974486@
+1 CHIL @I974487@
+1 SOUR @SPJE4@
+1 SOUR @SC@
+1 SOUR @SD@
+0 @F974370@ FAM
+1 HUSB @I974488@
+1 WIFE @I901001@
+1 MARR Y
+2 SOUR @SPJE8@
+2 SOUR @SPJE16@
+2 SOUR @SPJE17@
+2 SOUR @SPJE19@
+2 SOUR @SD@
+2 NOTE Union proposée à vérifier dans le registre. Jour et lieu non établis.
+1 SOUR @SPJE8@
+1 SOUR @SPJE16@
+1 SOUR @SPJE17@
+1 SOUR @SPJE19@
+1 SOUR @SD@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -97240,9 +97587,12 @@
 1 MARR
 2 DATE 27 APR 1842
 2 PLAC Saint-Avold
-2 SOUR @SM7@
 2 SOUR @SPMH4@
-2 SOUR @SPMH5@
+2 SOUR @SBTF9@
+2 SOUR @SBTF10@
+1 SOUR @SBTF8@
+1 SOUR @SBTF9@
+1 SOUR @SBTF10@
 1 SOUR @SPMH4@
 1 SOUR @SPMH5@
 1 SOUR @SPMH6@
@@ -97256,6 +97606,12 @@
 1 SOUR @SM11@
 1 SOUR @SSAVM2@
 1 SOUR @SSAVM3@
+1 SOUR @SBTF6@
+1 SOUR @SBTF7@
+1 SOUR @SBTF14@
+1 SOUR @SBTF15@
+1 SOUR @SBTF16@
+1 SOUR @SBTF17@
 1 SOUR @SM8@
 1 SOUR @SM13@
 0 @F19@ FAM
@@ -97756,17 +98112,33 @@
 0 @F37@ FAM
 1 HUSB @I74@
 1 WIFE @I75@
+1 CHIL @I974476@
+1 CHIL @I974477@
+1 CHIL @I974478@
+1 CHIL @I974479@
+1 CHIL @I974480@
+1 CHIL @I974481@
 1 CHIL @I37@
 1 MARR
 2 DATE 22 JAN 1805
 2 PLAC Betting-lès-Saint-Avold
 2 SOUR @SM13@
-2 SOUR @SGHM58@
-2 NOTE Le relevé de mariage recoupe l’année 1805. Le jour et les noms des parents restent à contrôler sur le registre.
+2 SOUR @SM14@
+2 SOUR @SBTF1@
+2 SOUR @SBTF5@
+2 NOTE Le mariage de 1805 est indexé sous Davalion. Le jour et la filiation sont à contrôler sur l’acte.
+1 SOUR @SBTF1@
+1 SOUR @SBTF4@
+1 SOUR @SBTF5@
+1 SOUR @SBTF11@
 1 SOUR @SE@
 1 SOUR @SM13@
 1 SOUR @SM1@
 1 SOUR @SGHM58@
+1 SOUR @SBTF2@
+1 SOUR @SBTF3@
+1 SOUR @SBTF20@
+1 SOUR @SBTF21@
 1 SOUR @SPRBET@
 1 SOUR @SPRHEN@
 1 SOUR @SM14@
@@ -109999,7 +110371,7 @@
 1 TITL Nomistoria • Décès de Jean-Louis Schmitt, né le 27 juillet 1949 à Moyeuvre-Grande, d’après les données agrégées de l’Insee
 1 NOTE https://www.nomistoria.com/personne/schmitt-jean-louis-1949-1998-0744ff61/
 0 @SVS73@ SOUR
-1 TITL Insee • Fichier des décès de 1973, Léopold Schmitt, Metz, n° 1425 (fichier texte annuel)
+1 TITL Insee • Fichier des décès de 1973, Léopold Schmitt, Metz, n° 1425 (fichier texte annuel) • Charles Bechtel, ligne 255 748, Boulay-Moselle n° 16
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt
 0 @SVS75@ SOUR
 1 TITL Insee • Fichier des décès de 1975, François Schmitt, Rosselange, n° 9 (fichier texte annuel)
@@ -113255,7 +113627,7 @@
 1 TITL Insee • Fichier des personnes décédées en 2015, Mathilde Rauschenberger, Saint-Avold n° 320
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192119/deces-2015.txt
 0 @SBREI2011@ SOUR
-1 TITL Insee • Fichier des personnes décédées en 2011, Alphonsine Françoise Martine, Grostenquin n° 14
+1 TITL Insee • Fichier des personnes décédées en 2011, Alphonsine Françoise Martine, Grostenquin n° 14 et Madeleine Charlotte Kreuz, ligne 525 348, Sarralbe n° 89
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191745/deces-2011.txt
 0 @SBREI2004@ SOUR
 1 TITL Insee • Fichier des personnes décédées en 2004, Zina Cavallini, Moyeuvre-Grande n° 66
@@ -128310,7 +128682,8 @@
 1 TITL SULB • Annuaire de 1911, Sarrelouis, p. 28, Peter Pieper, serrurier, vue 37
 1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/37/-/
 0 @SCRE02@ SOUR
-1 TITL Insee • Fichier des décès de 2002, ligne 258 633, Jean Marie Crouvoisier, Freyming-Merlebach, n° 146
+1 TITL Insee • Fichier des décès de 2002, ligne 258 633, Jean Marie Crouvoisier, Freyming-Merlebach, n° 146 • Jean Jacques Alexandre Meneghetti, ligne 157 549, Freyming-Merlebach n° 88 et Liliane Brigitte Jeanne Meneghetti, ligne 444 51
+2 CONC 3, Cocheren n° 44
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190702/deces-2002.txt
 0 @SCIV29P@ SOUR
 1 TITL Vandœuvre-lès-Nancy • Décès de Paul Victor Crouvoisier, 10 mars 1977, n° 308, épouse et parents
@@ -129489,4 +129862,242 @@
 0 @SJFL9@ SOUR
 1 TITL 790th Ordnance Light Maintenance Company • Historique, vues 18–19, école de Bouzonville, et dédicace, vue 4
 1 NOTE https://www.90thdivisionassoc.org/90thDivisionFolders/mervinbooks/790/790Ord.pdf#page=18
+0 @SBTF1@ SOUR
+1 TITL Filae • Betting, 1805, Catherine Davalion. Index de l’état civil et relevé du mariage, filtre Jean Foltz. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Dava*&fn=Catherine&pln=Foltz&pfn=Jean&sy=1805&ey=1805&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF2@ SOUR
+1 TITL Filae • Betting, 1843, décès de Catherine Davalion née en 1774, relevé associatif. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Dava*&fn=Catherine&sy=1843&ey=1843&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF3@ SOUR
+1 TITL Filae • Henriville, 1774, Catherine Davalion avec Jean Foltz. Trois renvois dans les relevés de Moselle. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Davalion&fn=Catherine&pln=Foltz&pfn=Jean&sy=1774&ey=1774&lon=6.85556&lat=49.09812&gid=3013507&fc=PPL&di=2991627&ri=11071622&pn=Henriville%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF4@ SOUR
+1 TITL Filae • Betting, 1827, décès de Jean Foltz né en 1778, conjointe Davalion en critère. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Jean&pln=Davalion&pfn=Catherine&sy=1827&ey=1827&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF5@ SOUR
+1 TITL Filae • Betting, 1805, mariage de Jean Foltz, filtres Michel, Brun et Davalion. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Jean&ffn=Michel&mln=Brun&pln=Davalion&sy=1805&ey=1805&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF6@ SOUR
+1 TITL Filae • Betting, les deux Catherine Foltz de 1808 et 1810, critères Jean et Catherine Davalion. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Catherine&ffn=Jean&mfn=Catherine&mln=Davalion&sy=1805&ey=1844&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF7@ SOUR
+1 TITL Filae • Betting, Catherine Foltz née en 1810, mariage et décès, filtre Nicolas Muller. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Catherine&pln=Muller&pfn=Nicolas&ffn=Jean&mln=Davalion&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF8@ SOUR
+1 TITL Filae • Betting, mariages, Nicolas et François Muller, conjointe Catherine Foltz en critère. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Muller&pln=Foltz&pfn=Catherine&sy=1827&ey=1851&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF9@ SOUR
+1 TITL Filae • Saint-Avold, 1842, mariage de François Muller, filtre Catherine Foltz. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Muller&pln=Foltz&pfn=Catherine&sy=1842&ey=1842&lon=6.70402&lat=49.10465&gid=2981492&fc=PPL&di=2991627&ri=11071622&pn=Saint-Avold%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF10@ SOUR
+1 TITL Filae • Saint-Avold, 1842, Catherine Foltz, critères François Muller, Jean et Tavaillon. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Catherine&ffn=Jean&mfn=Catherine&pln=Muller&pfn=François&mln=Tavaillon&sy=1842&ey=1842&lon=6.70402&lat=49.10465&gid=2981492&fc=PPL&di=2991627&ri=11071622&pn=Saint-Avold%2C+Moselle%2C+Grand+Est%2C
+2 CONC +France&pf=1
+0 @SBTF11@ SOUR
+1 TITL Filae • Betting, les naissances de 1805 à 1815, filtres Jean Foltz et Davalion. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&ffn=Jean&mln=Davalion&sy=1805&ey=1815&yf=4&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF12@ SOUR
+1 TITL Filae • Betting, Nicolas Foltz, naissance et décès en 1812, filtres Jean et Davalion. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Nicolas&ffn=Jean&mln=Davalion&sy=1812&ey=1812&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF13@ SOUR
+1 TITL Filae • Betting, Suzanne Foltz née en 1814, naissance et décès, libellé à vérifier. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Suzanne&ffn=Jean&mln=Davalion&sy=1814&ey=1875&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF14@ SOUR
+1 TITL Filae • Recherche de contrôle en 1806, Betting, Catherine Foltz avec Jean et Catherine Dava*. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Catherine&ffn=Jean&mfn=Catherine&mln=Dava*&sy=1806&ey=1806&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF15@ SOUR
+1 TITL Filae • Recherche de contrôle en 1808, Betting, Catherine Foltz avec Jean et Catherine Davalion. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Catherine&ffn=Jean&mfn=Catherine&mln=Davalion&sy=1808&ey=1808&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF16@ SOUR
+1 TITL Filae • Contre-épreuve à Waldwisse en 1808 avec Jean et Catherine Dava*. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Catherine&ffn=Jean&mfn=Catherine&mln=Dava*&sy=1808&ey=1808&lon=6.52923&lat=49.41363&gid=2967497&fc=PPL&di=2991627&ri=11071622&pn=Waldwisse%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF17@ SOUR
+1 TITL Filae • Contrôle sur le prénom François avec les critères de parents Jean et Davalion à Betting. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Catherine&ffn=Jean&mfn=Catherine&pln=Muller&pfn=François&mln=Davalion&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF18@ SOUR
+1 TITL Filae • Betting, Catherine Foltz et Nicolas Muller, filtre 1810. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Catherine&pln=Muller&pfn=Nicolas&sy=1810&ey=1810&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF19@ SOUR
+1 TITL Filae • Betting, 1808 à 1811, homonymes dans les index des naissances. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Foltz&fn=Catherine&sy=1808&ey=1811&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBTF20@ SOUR
+1 TITL Cercle généalogique de la Moselle • Liste des microfilms, vue 5, Betting-lès-Saint-Avold et Betting et Gongelfang, 1 859 863 et 1 882 492
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=5
+0 @SBTF21@ SOUR
+1 TITL Cercle généalogique de la Moselle • Liste des microfilms, vue 20, Henriville, registres paroissiaux, 625 586 et 1 423 065
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=20
+0 @SPJE1@ SOUR
+1 TITL Filae • Paula Jeanne Pieper, naissance en 1917, mariage et décès, filtre Meneghetti. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Pieper&pln=Meneghetti
+0 @SPJE2@ SOUR
+1 TITL Filae • Jean Jules Meneghetti, mariage et mention au décès, filtre Paula Jeanne Pieper. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Meneghetti&fn=Jean+Jules&pln=Pieper&pfn=Paula+Jeanne&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE3@ SOUR
+1 TITL Filae • Jean Jules Meneghetti, mariage antérieur possible à Merlebach, naissance en 1910 en Allemagne. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Meneghetti&fn=Jean+Jules&sy=1934&ey=1936&yf=5&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE4@ SOUR
+1 TITL Filae • Liliane Brigitte Jeanne Meneghetti, filtre Jean Jules comme père. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Meneghetti&ffn=Jean+Jules&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE5@ SOUR
+1 TITL Filae • Marie Pauline au mariage et Pauline Marie comme mère, filtre Kreuz. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Pieper&pln=Kreuz
+0 @SPJE6@ SOUR
+1 TITL Filae • Jean Jacques Kreuz au mariage, né en 1900, et comme père, filtre Pieper. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Kreuz&pln=Pieper
+0 @SPJE7@ SOUR
+1 TITL Filae • Madeleine Charlotte Kreuz, née en 1927, critères Jean Jacques et Pieper. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Kreuz&ffn=Jean+Jacques&mln=Pieper
+0 @SPJE8@ SOUR
+1 TITL Filae • Marie Marguerite Pieper née en 1901, arbre Birg.Gerard57200, filtre Mothern et Bechtel. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Pieper&fn=Marie+Marguerite&ffn=Auguste&mln=Muller&pln=Bechtel&lon=8.15378&lat=48.93265&gid=2991606&fc=PPL&di=3034720&ri=11071622&pn=Mothern%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1
+0 @SPJE9@ SOUR
+1 TITL Filae • Même arbre, Charles Bechtel né en 1894, filtre Pieper et 1973. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Bechtel&fn=Charles&pln=Pieper&sy=1973&ey=1973&yf=5
+0 @SPJE10@ SOUR
+1 TITL Filae • Joséphine Elisabeth Pieper, vers 1907, décès relevé en 1954, filtres Auguste et Muller. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Pieper&fn=Jos%C3%A9phine+Elisabeth&ffn=Auguste&mln=Muller&sy=1954&ey=1954&yf=5&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE11@ SOUR
+1 TITL Filae • Relevé de naissance en 1916, entrée Pieper, critères Auguste et Marguerite Muller. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Pieper&ffn=Auguste&mln=Muller&mfn=Marguerite&sy=1916&ey=1916&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE12@ SOUR
+1 TITL Filae • Même index de 1916, Auguste Pieper né vers 1866, rôle de père. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Pieper&fn=Auguste&pln=Muller&pfn=Marguerite&sy=1916&ey=1916&yf=5&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE13@ SOUR
+1 TITL Filae • Même index de 1916, Marguerite Muller, rôle de mère. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Muller&fn=Marguerite&pln=Pieper&pfn=Auguste&sy=1916&ey=1916&yf=5&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE14@ SOUR
+1 TITL Filae • Comparaison des entrées Pieper de 1914 à 1917 dans la commune de Freyming-Merlebach. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Pieper&ffn=Auguste&mln=Muller&mfn=Marguerite&sy=1914&ey=1917&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE15@ SOUR
+1 TITL Filae • Marie Pauline Pieper née en 1905, critères Auguste et Marguerite Muller. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Pieper&ffn=Auguste&mln=Muller&mfn=Marguerite&fn=Pauline&sy=1905&ey=1905&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE16@ SOUR
+1 TITL Filae • Arbre Birg.Gerard57200, mariage dans le Bas-Rhin et décès dans les Vosges pour Charles Bechtel. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Bechtel&pln=Pieper
+0 @SPJE17@ SOUR
+1 TITL Filae • Marie Marguerite Pieper, même arbre, mariage de la fille née en Moselle en 1901. Résultats publics, détails de l’acte à vérifier
+1 NOTE https://www.filae.com/search?ln=Pieper&pln=Bechtel
+0 @SPJE18@ SOUR
+1 TITL Fichier des décès de l’Insee • Madeleine Charlotte Kreuz, Merlebach, 18 février 1927, Sarralbe, 20 décembre 2011, acte n° 89, index MatchID
+1 NOTE https://deces.matchid.io/id/WKPYUeg5R-Y6
+0 @SWRF4@ SOUR
+1 TITL Limédia • Metzer freies Journal, 27 avril 1928, p. 4, résultats, électriciens, Jean Meneghetti chez Mertin · texte indexé, image à contrôler
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d1w20n1zsnsffwsr/p4
+0 @SWRF5@ SOUR
+1 TITL Limédia • Le Messin, 28 avril 1928, p. 4, même liste d’électriciens · texte indexé, image à contrôler
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dwzqsj6gx4g9gv9v/p4
+0 @SWRF6@ SOUR
+1 TITL Limédia • Le Lorrain, 26 août 1932, p. 5, prix des électriciens, maison Mertin · texte indexé, image à contrôler
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d2zwmpcq74t2bl0v/p5
+0 @SWRF7@ SOUR
+1 TITL Limédia • Thionville, foire de 1934, p. 4, maison Mertin, 12 place de la République · texte indexé, image à contrôler
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dspk1jpndg7p9dl9/p4
+0 @SWRF8@ SOUR
+1 TITL Limédia • Le Républicain lorrain, 15 décembre 1951, p. 4, Ducretet-Thomson, annonce P-9380, Meneghetti et Mertin Radio · texte indexé, image à contrôler
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d47zvr233z32dj8f/p4
+0 @SWRF9@ SOUR
+1 TITL Limédia • Le Républicain lorrain, 28 octobre 1954, p. 7, six appareils Radiola et seize distributeurs
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dgc33c3g6wsms2c0/p7
+0 @SWRF10@ SOUR
+1 TITL Limédia • Le Républicain lorrain, 28 novembre 1954, p. 10, Radiola 474 A, en haut à droite
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d4c8wqcqm8kdk8z3/p10
+0 @SPLU70@ SOUR
+1 TITL SULB • Saarwirtschaftszeitung, 1926, 4 septembre, p. 607, répartition provisoire et délai des réclamations
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1913860582_1926/670/-/
+0 @SPLU71@ SOUR
+1 TITL SULB • Saarwirtschaftszeitung, 1926, 4 septembre, p. 612, jouets et décorations de Noël, début de la liste
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1913860582_1926/675/-/
+0 @SPLU72@ SOUR
+1 TITL SULB • Saarwirtschaftszeitung, 1926, 4 septembre, p. 613, suite et n° 657
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1913860582_1926/676/-/
+0 @SPLU73@ SOUR
+1 TITL SULB • Saarwirtschaftszeitung, 1926, 25 septembre, p. 655, décision après examen des réclamations
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1913860582_1926/718/-/
+0 @SPLU74@ SOUR
+1 TITL SULB • Saarwirtschaftszeitung, 1926, 25 septembre, p. 661, jouets et décorations de Noël, début de la liste
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1913860582_1926/724/-/
+0 @SPLU75@ SOUR
+1 TITL SULB • Saarwirtschaftszeitung, 1926, 25 septembre, p. 662, suite et n° 657
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1913860582_1926/725/-/
+0 @SPLU76@ SOUR
+1 TITL SULB • 4 septembre 1926, p. 613, détail de la colonne, contingent provisoire de Ludw. Pieper
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1913860582_1926/files/images/saarwirtschaftszeitung_1913860582_1926_0676.tif/979,1743,1278,560/1070,/0/default.jpg
+0 @SPLU77@ SOUR
+1 TITL SULB • 25 septembre 1926, p. 662, détail de la colonne, contingent définitif de Ludw. Pieper
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1913860582_1926/files/images/saarwirtschaftszeitung_1913860582_1926_0725.tif/1106,2401,1244,650/1039,/0/default.jpg
+0 @SPLU78@ SOUR
+1 TITL SULB • Adreßbuch des Kreises Saarlouis 1964, centre, p. 24, vue 32, les six lignes Pieper
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1843358085_1964/files/images/00000032.tif/1715,3000,789,238/1000,/0/default.jpg
+0 @SPLU79@ SOUR
+1 TITL SULB • Même annuaire, p. 466, vue 474, commerces de textile à Sarrelouis
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1843358085_1964/files/images/00000474.tif/73,884,805,1407/600,/0/default.jpg
+0 @SPLU80@ SOUR
+1 TITL SULB • Annuaire professionnel de la Sarre, 1956, p. 471, vue 485, enseignes Franz et Ludwig
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1877463558_1956/files/images/1956+Branchen-Adressbuch+des+Saarlandes_Seite_485.tif/1555,913,749,276/873,/0/default.jpg
+0 @SPLU81@ SOUR
+1 TITL SULB • Nach der Schicht, 6 décembre 1953, n° 49, p. 787, les bougies et les trois dimanches de Dillingen
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1867446553_1953/files/images/Nach_der_Schicht_166489573_1953_0787.tif/124,2002,2664,1340/1044,/0/default.jpg
+0 @SPLU82@ SOUR
+1 TITL SULB • Nach der Schicht, 15 février 1953, n° 7, p. 116, rideaux et tissus chez Fr. Pieper
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1867446553_1953/files/images/Nach_der_Schicht_166489573_1953_0116.tif/48,2820,694,688/464,/0/default.jpg
+0 @SPLU83@ SOUR
+1 TITL Société des Nations • Recueil des traités, vol. 73, n° 1711, accord du 5 août 1926, p. 117. Liste A, ex 646 et 646 bis, jouets et articles pour arbres de Noël
+1 NOTE https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2073/v73.pdf#page=117
+0 @SPLU84@ SOUR
+1 TITL Société des Nations • Recueil des traités, vol. 73, n° 1711, accord du 5 août 1926, p. 111. Article 4, certificats de la douane de Sarrebruck
+1 NOTE https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2073/v73.pdf#page=111
+0 @SPLU85@ SOUR
+1 TITL Société des Nations • Recueil des traités, vol. 73, n° 1711, accord du 5 août 1926, p. 113. Durée initiale de l’accord
+1 NOTE https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2073/v73.pdf#page=113
+0 @SPLU86@ SOUR
+1 TITL Société des Nations • Protocole du 16 février 1927, n° 1465, art. 2, prolongation et augmentation des contingents
+1 NOTE https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2062/v62.pdf#page=196
+0 @SPLU87@ SOUR
+1 TITL Bremer Zeitung • Schiffsbewegungen, Norddeutscher Lloyd, 11 juillet 1936, n° 191, départ du Bremen, vue 4
+1 NOTE https://brema.suub.uni-bremen.de/download/pdf/2207457.pdf#page=4
+0 @SPLU88@ SOUR
+1 TITL Bremer Zeitung • Schiffsbewegungen, Norddeutscher Lloyd, 12 juillet 1936, n° 192, Bremen à Bishop Rock, vue 16
+1 NOTE https://brema.suub.uni-bremen.de/download/pdf/2207459.pdf#page=16
+0 @SPLU89@ SOUR
+1 TITL Bremer Zeitung • Schiffsbewegungen, Norddeutscher Lloyd, 17 juillet 1936, n° 197, p. 3, arrivée du Bremen le 15, vue 4
+1 NOTE https://brema.suub.uni-bremen.de/download/pdf/2211602.pdf#page=4
+0 @SPLU90@ SOUR
+1 TITL Bremer Zeitung • Schiffsbewegungen, Norddeutscher Lloyd, 15 juin 1938, édition du soir, Europa devant Douvres, vue 9
+1 NOTE https://brema.suub.uni-bremen.de/download/pdf/2230187.pdf#page=9
+0 @SPLU91@ SOUR
+1 TITL Bremer Zeitung • Schiffsbewegungen, Norddeutscher Lloyd, 16 juin 1938, édition du soir, Europa à Bishop Rock, vue 9
+1 NOTE https://brema.suub.uni-bremen.de/download/pdf/2230189.pdf#page=9
+0 @SPLU92@ SOUR
+1 TITL Bremer Zeitung • Schiffsbewegungen, Norddeutscher Lloyd, 22 juin 1938, n° 169, arrivée de l’Europa le 20, vue 12
+1 NOTE https://brema.suub.uni-bremen.de/download/pdf/2229799.pdf#page=12
+0 @SPLU93@ SOUR
+1 TITL Trinity House • Bishop Rock Lighthouse, à l’ouest des îles Scilly, dimensions du rocher
+1 NOTE https://www.trinityhouse.co.uk/lighthouses-and-lightvessels/bishop-rock-lighthouse
+0 @SPLU94@ SOUR
+1 TITL Encyclopædia Britannica, 11e éd., t. XVI, 1911 • Lighthouse, p. 631, fig. 13. Coupe de Bishop Rock, Project Gutenberg, domaine public
+1 NOTE https://www.gutenberg.org/files/41472/41472-h/41472-h.htm#page631
+0 @SPLU95@ SOUR
+1 TITL National Archives • RG 85, T715, inventaire, vue 46, pistes à consulter, bobines 5831, volumes 12542 et 12543, juillet 1936
+1 NOTE https://www.archives.gov/files/research/microfilm/t715.pdf#page=46
+0 @SPLU96@ SOUR
+1 TITL National Archives • RG 85, T715, inventaire, vue 48, pistes à consulter, bobines 6170, volumes 13281 et 13282, juin 1938
+1 NOTE https://www.archives.gov/files/research/microfilm/t715.pdf#page=48
+0 @SPLU97@ SOUR
+1 TITL National Archives • RG 85, T612, inventaire, vue 9, pistes à consulter, bobines 723 et 768, répertoires alphabétiques du North German Lloyd
+1 NOTE https://www.archives.gov/files/research/microfilm/t612.pdf#page=9
+0 @SPLU98@ SOUR
+1 TITL Die Umschau in Wissenschaft und Technik • 1938, n° 41, p. 948, rubrique Seereisen, trajet du Steuben annoncé pour août 1939
+1 NOTE https://dbc.wroc.pl/Content/21180/PDF/023214.pdf#page=22
+0 @SPJE19@ SOUR
+1 TITL Famille • W06, les prénoms de Maria, Paula et Jeanne, le nom de Jean Jules Meneghetti. Comparer W12
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/fonds/Famille/familles.md#w06
+0 @SPLU99@ SOUR
+1 TITL Bremer Zeitung • 9 août 1939, n° 217, vue 15, départ du Steuben le 7 août pour Thorshaven
+1 NOTE https://brema.suub.uni-bremen.de/download/pdf/2238070.pdf#page=15
+0 @SPLU100@ SOUR
+1 TITL Vestfinmarken • 22 août 1939, n° 58, p. 1, bas de troisième colonne, « 421 av 428 besteg Nordkapp »
+1 NOTE https://www.nb.no/items/0637516c5f4be1aaedab38733e2bc119?page=1&searchText=Steuben
+0 @SPLU101@ SOUR
+1 TITL Tromsø • 21 août 1939, n° 191, p. 4, « Årets siste turistskib », 448 touristes au passage du Steuben
+1 NOTE https://www.nb.no/items/66dd05d651f73750395621adec44d830?page=3&searchText=Steuben
 0 TRLR

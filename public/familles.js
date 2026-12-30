@@ -164,6 +164,9 @@ const kinSections={
 
  enfantsmathieu:[902123,902124,902125,902126,902127,902128],
  henrichemont:[902106,902112,902110,902115,902129,902130,902131,902132,902133,902134],
+ jeannepieper:[901006,974485],paulakreuz:[901004,974483,974484],jeannot:[974485,974486,974487,901006],mariabechtel:[901001,974488],elisemerlebach:[901005],
+ davalion:[75,74,37],deuxfoltz:[37,36,974478,974482],enfantsfoltz:[74,75,974476,974477,37,974478,974479,974480,974481],
+ noelpieper1926:[902121,902122],
  loupershouse:[902101,902102,902103,902104,902105],
  deuxdor:[902116,902117,902120,902118,902119],
  fratriefrancois:[902106,902107,902108,902114,902109,902110,902111],
@@ -991,6 +994,8 @@ const parentReviews=new Map([
  [7,{grade:'Possible',story:'liliane',section:0,why:'Trois arbres proposent Joseph Crouvoisier et Élise Hubsch. Leur mariage est documenté. Il reste à lire un acte nommant Liliane comme leur fille.'}],
  [3078,{grade:'Possible',story:'originesleydinger',section:186,why:'Le mariage de Jean nomme son père Jean Adam. L’étape suivante vers Georges Eblinger et Jeanne Chatel repose sur un arbre dont il reste à retrouver les sources.'}],
  [6156,{grade:'Possible',story:'originesleydinger',section:187,why:'La piste de 1618 est antérieure au début du registre numérisé de Valmunster. Les parents de Georges restent à vérifier.'}],
+ [37,{grade:'Probable',story:'muller',section:30,why:'Le relevé de Loupershouse identifie la première épouse du cloutier. Son année de naissance reste à vérifier au mariage de 1842.'}],
+ [75,{grade:'Probable',story:'muller',section:29,why:'Les index de 1805 et de 1843 emploient Davalion. Le registre de Betting doit confirmer le lien avec Catherine Tavaillon et ses parents.'}],
  [454,{grade:'Probable',story:'juvelize',section:17,why:'Le registre de Bisping confirme le jour et les parents. Il faut relier cet enfant à l’époux de Catherine Florentin par un mariage filiatif.'}],
  [227,{grade:'Possible',story:'juvelize',section:18,why:'Lire le mariage Mercy à Donnelay en 1796 et comparer les parents avec ceux du mariage Humbert en 1806.'}],
  [235,{grade:'Possible',story:'juvelize',section:18,why:'Si les deux actes nomment les mêmes parents, la branche du père et celle de la mère de Joseph se rejoignent ici.'}],

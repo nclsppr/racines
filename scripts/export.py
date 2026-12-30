@@ -301,16 +301,16 @@ assert aschild[14] == 14 and 14 in links[28,29]
 # numéro, prénoms, nom, sexe, naissance, commune, décès, commune, références, note
 pieper = [
     (901001,'Marie Marguerite','PIEPER','F','10 DEC 1901','Sarreguemines','','','C D BR9',
-     'Dite Maria, épouse de Karl Bechtel. Une légende la situe devant le magasin de son frère Willy.'),
+     'Dite Maria, épouse de Karl Bechtel dans le tableau familial, qui lui donne 61 ans à sa mort. Le mariage de Charles Bechtel et de Marie Marguerite est à chercher à Mothern. Une légende situe Maria devant le magasin de Willy.'),
     (901002,'Pierre Auguste','PIEPER','M','23 JAN 1903','Sarrelouis (Saarlouis)','7 JUL 1990','Freyming-Merlebach','C D PP8 PP2 PPM16 PPI90',
      'Dit Auguste. Le fichier Insee porte SAARLOUIS en toutes lettres. Décès n° 204.'),
     (901003,'Frédéric','PIEPER','M','23 JAN 1903','Sarrelouis (Saarlouis)','23 JAN 1903','Sarrelouis (Saarlouis)','C D',
      'Jumeau mort-né de Pierre Auguste. Prénom de mémoire familiale. Le tableau simplifié précise qu’il n’avait pas reçu de prénom à la naissance.'),
     (901004,'Pauline Marie','PIEPER','F','OCT 1905','Merlebach','5 OCT 1997','Freyming-Merlebach','C D PP8 PPI97',
-     'Dite Paula, épouse de Jacob Kreuz. Le relevé du décès donne une naissance le 9, les tableaux familiaux le 7.'),
-    (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','','','C D PPM17','Dite Élise. Le décès d’une Élisabeth Pieper à 46 ans en 1954 est une piste à vérifier.'),
+     'Dite Paula. Marie Pauline dans le tableau et au mariage, Pauline Marie au décès. Son mari Jacob Kreuz pourrait être Jean Jacques. Le fichier des décès donne le 9 octobre, les tableaux le 7.'),
+    (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','1954','','C D PPM17','Dite Élise. Un relevé de décès en 1954 sous les critères Auguste et Muller renvoie à Joséphine Elisabeth née vers 1907. L’avis du 28 janvier donne 46 ans. Le jour reste à vérifier.'),
     (901006,'Paula Jeanne','PIEPER','F','22 SEP 1917','Merlebach','16 FEB 2006','Freyming-Merlebach','C D PP8 PPI06',
-     'Dite Jeanne ou Jeannelé. Le tableau familial nomme son mari Hans Meneghetti et précise que deux enfants sont issus du premier mariage de celui-ci. Le marchand Jean Meneghetti, au 11, rue de Forbach en 1951 et 1953, pourrait être son mari. Il reste à comparer les prénoms de leur acte de mariage.'),
+     'Dite Jeanne ou Jeannelé. W06 nomme son mari Jean Jules Meneghetti, W12 l’appelle Hans. Les relevés du mariage recoupent les prénoms. Les deux enfants du premier mariage de son époux ont un foyer séparé. Pour le marchand du 11, rue de Forbach, il reste à établir le métier de Jean Jules.'),
     (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','Merlebach','21 FEB 1983','Freyming-Merlebach','BR9 PP2 PP3 PP9 PPM16 PPI83 PPM37 PPM38 YKM7','En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Le père de Madeleine reste à identifier par sa naissance ou son mariage, n° 19 en 1927. Le décès du mari de Marie Catherine Bernecker en 1937 ne suffit pas à établir la filiation.'),
     (901008,'Micheline Catherine Madeleine Augustine','PIEPER','F','18 MAR 1928','Merlebach','6 MAY 2026','Freyming-Merlebach','PP4 PP8 PP12 BR9 D2 ECO1 ECO2 PPI26 PPV26',
      'Camarade de classe puis nièce par alliance d’Yvette Breyer. Naissance n° 66 et décès n° 87.'),
@@ -499,6 +499,7 @@ death_refs[266]=['SAL4','PAU11']
 marriage_refs[133]=['SAL4','PAU7','PAU9','PAU10']
 marriage_refs[266].extend(['PAU12','PAU13','PAU14','PAU15'])
 uncertain_parentage = {
+    37,74,  # Les deux Catherine Foltz de Betting et la filiation de Jean.
     113,117,227,235,454,455,  # Les deux chemins proposés vers le couple Caps et Florentin.
     7207,  # Catherine Prieur, née vers 1603, mariage des parents proposé en 1605.
     1538,1539,3078,6156,  # Pistes Schneider et Eblinger à confirmer.
@@ -532,6 +533,10 @@ birth_refs.update({454:['BIS1'],455:['C1','C3','BIS14'],227:['C1','C3'],235:['C3
 death_refs.update({454:['C1','C3','BIS15','BIS16'],227:['C1','C3'],235:['C3','BIS15'],908:['C3','BIS7'],909:['C3','BIS7']})
 marriage_refs[113]=['C1','C3','BIS21','BIS22']
 marriage_refs[117]=['C3','BIS15']
+birth_refs.update({37:['E','BTF6','BTF15','M8'],74:['M13','M1','BTF4','BTF5'],75:['M14','BTF1','BTF2','BTF3']})
+death_refs.update({37:['M8','M13'],74:['M13','BTF4'],75:['M14','BTF2']})
+marriage_refs[37]=['M13','M14','BTF1','BTF5']
+marriage_refs[18]=['PMH4','BTF9','BTF10']
 birth_refs[118].append('MNC2')
 birth_refs[119].append('MNC2')
 death_refs[451]=['JRF2','JRF12']
@@ -1328,6 +1333,8 @@ for num,key in {974424: 'SF3833', 974425: 'SWG27991', 974426: 'SWG27990', 974427
 relative_death_refs[974204]=['RUGS1','RUGP','RUGA4']
 relative_birth_refs.update({974453:['BIS8'],974465:['BIS10'],974467:['BIS11'],974468:['BIS14','BIS16']})
 relative_death_refs.update({974453:['BIS8'],974465:['BIS10'],974468:['BIS14','BIS16']})
+relative_birth_refs.update({974478:['BTF6'],974480:['BTF12'],974481:['BTF13'],974482:['BTF8'],974483:['PJE6'],974484:['BREI2011','PJE18'],974485:['PJE3'],974486:['CRE02','C'],974487:['CRE02','C'],974488:['PJE16']})
+relative_death_refs.update({974484:['BREI2011','PJE18'],974486:['CRE02','C'],974487:['CRE02','C'],974480:['BTF12']})
 relative_birth_refs[965758]=['JTR4']
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
@@ -1752,9 +1759,13 @@ for i,first,last,sex,birth,town,death,where,refs,note in pieper:
     person(i,first,last,sex,private=False)
     # Les portraits, la succession commerciale et les bulletins de décès ne datent pas la naissance.
     dates=[c for c in codes if not c.startswith(('ECO','PPV','PPMOUS'))]
+    if i==901005:dates=['C','D']
     if i==901007:dates=['BR9','PPI83']
     event('BIRT',birth,town,dates)
-    if death:event('DEAT',death,where,dates+[c for c in codes if c.startswith('PPV')])
+    if i==901005:
+        event('DEAT',death,where,['PPM17','PJE10'])
+        text_line(2,'NOTE','Identification probable d’après le faire-part et le relevé de décès.')
+    elif death:event('DEAT',death,where,dates+[c for c in codes if c.startswith('PPV')])
     if i==901008:
         raw('1 EVEN')
         raw('2 TYPE Communion solennelle')
@@ -1763,7 +1774,12 @@ for i,first,last,sex,birth,town,death,where,refs,note in pieper:
         cite(['ECO2'],2)
     if i==901009:occupation('Couverture, plomberie et zinguerie',['ENT3','ENT7','PP9'])
     if i==901011:occupation('Viticulture',['ENT4','PP13','PPMOUS'],'1991','Moussy (Marne)')
-    if i==901006:cite(['WRF2','WRF3'])
+    if i==901001:cite(['PJE8','PJE9','PJE16','PJE17','PJE19'])
+    if i==901004:cite(['PJE5','PJE6','PJE15','PJE19'])
+    if i==901005:cite(['PJE10'])
+    if i==901006:cite(['WRF2','WRF3','WRF8','PJE1','PJE2','PJE19'])
+    for f,dad,mum,*_ in parentes.unions:
+        if i in (dad,mum):raw(f'1 FAMS @F{f}@')
     if i==901012:cite(['ENT5'])
     if i in origin:raw(f'1 FAMC @F{origin[i]}@')
     for f in unions[i]:raw(f'1 FAMS @F{f}@')
@@ -1882,6 +1898,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==960474:text_line(1,'NOTE','Date et lieu à vérifier. Le 6 février à Daxlanden selon Badische Heimat, le 6 août à Flaxlanden selon la notice alsacienne.')
     if f==960472:text_line(1,'NOTE','Le père est identifié par son métier et son hameau. Les deux actes de 1667 ne nomment pas la mère. Rien ne permet de déduire une autre union.')
     if f==964308:event('MARR',location=parentes.SEE,refs=ref.split())
+    if f in (974366,974367,974368,974370):
+        event('MARR',refs=ref.split())
+        text_line(2,'NOTE','Union proposée à vérifier dans le registre. Jour et lieu non établis.')
+    if f==974369:text_line(1,'NOTE','Enfants attribués au premier mariage de Jean Jules, mère à rechercher.')
     if f==974333:event('MARR',refs=['MLD14','MLD15'])
     if f==974320:
         event('MARR',refs=['SM1831'])

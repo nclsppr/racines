@@ -230,6 +230,13 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const k of ['ICR24','ICR1','ICR25','ICR26'])assert(cartesJoseph().includes(S[k].url));
     assert(pontBliesbruck().includes(images.pontBliesbruck)&&pontBliesbruck().includes('CC BY-NC'));
     assert(dossiers.liliane.sections[3][2].includes('JFL8'));
+    assert(poidsNoel().includes('550')&&jouetsSarrelouis.some(([id,nom])=>id===650&&nom==='H. Donnevert'));
+    assert.equal(new Set(jouetsSarrelouis.map(r=>r[0])).size,5);
+    assert.deepEqual([2,3].map(i=>jouetsSarrelouis.reduce((kg,row)=>kg+row[i],0)),[1700,1599]);
+    assert.deepEqual(jouetsSarrelouis.find(row=>row[0]===657).slice(2),[750,706]);
+    assert(article.includes('href="#heritage-noel"')&&article.includes('id="heritage-noel"'));
+    assert(article.includes('44,2 %')&&article.includes(images.douaneSept)&&article.includes(images.douaneDebut));
+    assert(pieperVoyages(62).includes(images.annonceNoel)&&pieperVoyages(64).includes(images.coupeBishop));
     const maldenBook=dossiers.originesleydinger.sections;
     const pompiers=pompiersSchwarzenholz();
     assert.equal(pompiers.split('<li ').length-1,29);
@@ -308,6 +315,10 @@ for(const [alias,keys] of Object.entries({
   jeanpierre1685:['WYP2','WYP4'],marraineweyer:['WYP8','WYP9','WYP10'],deuxoswalt:['WYP15','WYP14'],
   bansjoeuf:['JTR15','JTR16'],emilejoeuf:['JTR17','JTR18','JTR19'],charlesdonnelay:['DNE1','DNE7','DNE2'],
   pauloucharles:['DNE4','DNE5','CIN1977','CIN1982','CIN2022','DNE6'],
+  noelpieper1926:['PLU75','PLU83','PLU84'],aventpieper:['PLU81'],susanne1964:['PLU78','PLU79'],
+  bishoprock:['PLU88','PLU89','PLU91','PLU92'],capnord:['PLU32','PLU100','PLU101'],
+  jeannepieper:['PJE19','PJE2'],jeannot:['CRE02'],paulakreuz:['PJE7'],mariabechtel:['PJE16','VS73'],
+  pieper1916:['PJE11','PJE12','PJE13'],elisemerlebach:['PJE10'],deuxfoltz:['BTF6','BTF7','BTF10'],
   apprentiferblantier:['PPM1','PPM18','PPM19'],assesseur:['PPM25','PPM27'],
   cinemakraemer:['PPM20','PPM23'],toitsmerlebach:['PPM29'],
   alfred:['LYG1','LYG2','LYG3','LYG4','WA1'],tailleurschirmeier:['NOB1','NOB2'],

@@ -72,3 +72,7 @@ if(globalThis.matchMedia?.('(max-width:700px)').matches)for(let n=1;n<banners.le
 images.source="assets/source.webp";
 images.lichtenthal="assets/lichtenthal-1833.jpg";
 images.pontBliesbruck="assets/bliesbruck-pont.jpg";
+images.douaneSept="assets/noel-pieper-1926.jpg";
+images.douaneDebut="assets/noel-pieper-provisoire.jpg";
+images.annonceNoel="assets/avent-pieper-1953.jpg";
+images.coupeBishop="assets/phare-bishop-rock-1911.jpg";

@@ -431,7 +431,7 @@ dossiers.altenstadt = {
 
 dossiers.pieper = {
   title: 'Les frères et sœurs de Willy',
-  subtitle: 'Les sept enfants d’Auguste Pieper et de Marguerite Muller, entre 1901 et 1917.',
+  subtitle: 'Les sept enfants nommés dans les tableaux familiaux et une mention à vérifier en 1916.',
   ids: [4,5,8,9],
   sections: [
     ['Maria et le magasin',
@@ -450,11 +450,17 @@ dossiers.pieper = {
      'Les surnoms permettent de distinguer deux sœurs. Pauline Marie, appelée Paula, épouse Jacob Kreuz. Le relevé du décès la fait naître le 9 octobre 1905 et mourir le 5 octobre 1997, acte n° 296. Le tableau familial place sa naissance le 7 octobre. La benjamine, Paula Jeanne, dite Jeanne ou Jeannelé, naît le 22 septembre 1917 et meurt le 16 février 2006, acte n° 61.',
      ['C','D','PP8','PPI97','PPI06']],
     ['Paula, Élise, Willy et Jeanne',
-     'Après les jumeaux viennent Paula en 1905, Joséphine Élisabeth, dite Élise, en 1907, Willy en 1914 et Jeanne en 1917. Paula épouse Jacob Kreuz. Le tableau précise que les deux enfants cités auprès de Jeanne sont issus du premier mariage de son mari, Hans Meneghetti. La table de 1914 inscrit Willy sous les prénoms Friedrich Wilhelm, suivis d’un troisième prénom abrégé, le 9 janvier, n° 4.',
+     'Dans les tableaux, après les jumeaux viennent Paula en 1905, Joséphine Élisabeth, dite Élise, en 1907, Willy en 1914 et Jeanne en 1917. Paula épouse Jacob Kreuz. Le tableau précise que les deux enfants cités auprès de Jeanne sont issus du premier mariage de son mari, appelé Hans dans un tableau et Jean Jules dans l’autre. La table de 1914 inscrit Willy sous les prénoms Friedrich Wilhelm, suivis d’un troisième prénom abrégé, le 9 janvier, n° 4.',
      ['C','D','PP1']],
     ['Un décès, deux noms',
-     'Marguerite, la mère des sept enfants, meurt à Merlebach le 8 janvier 1951. Les entrées Muller et Pieper conduisent toutes les deux à l’acte n° 9. On retrouve le même mode de classement à la ligne de Marie Muller, inscrite également à Breyer.',
-     ['D','PP6','PP7','BR17']]
+     'Marguerite, la mère de Willy, meurt à Merlebach le 8 janvier 1951. Les entrées Muller et Pieper conduisent toutes les deux à l’acte n° 9. On retrouve le même mode de classement à la ligne de Marie Muller, inscrite également à Breyer.',
+     ['D','PP6','PP7','BR17']],
+  ["Jeanne et les deux prénoms de son mari", "Dans la famille, on l’appelle Jeannelé. Sur les papiers, elle est Paula Jeanne. Pour son mari aussi, il faut passer d’un prénom à l’autre. Si on lit seulement la fiche W12, on trouve Hans Meneghetti. La fiche W06 donne Jean Jules. Une recherche de Pieper avec Meneghetti pour conjoint fait ressortir Paula Jeanne, née en 1917. En retournant la question, qui a épousé Paula Jeanne Pieper, on retrouve Jean Jules.", ["PJE19", "D", "PJE1", "PJE2", "PPI06"]],
+  ["Paula et sa fille Madeleine", "L’autre Paula, la sœur aînée, porte les prénoms Marie Pauline au mariage et Pauline Marie dans l’index du décès. Son époux s’appelle Jacob dans le tableau. La recherche de Kreuz avec une épouse Pieper fait apparaître un Jean Jacques né en 1900 en Allemagne. Les deux prénoms ouvrent une autre piste. Avec Jean Jacques et Pieper pour parents, le relevé renvoie à Madeleine Charlotte Kreuz, née en 1927. La famille l’appelait Madeleine.", ["PJE5", "PJE6", "PJE7", "PJE15", "PJE18", "BREI2011", "PPI97", "PJE19", "D"]],
+  ["Deux enfants du premier mariage", "Les tableaux font une distinction importante. Liliane et Jean-Jacques, dit Jeannot, sont les enfants du premier mariage du mari de Jeanne. Pour Liliane, le jour de naissance et le jour du décès concordent avec le fichier national. Pour Jeannot, c’est le jour de naissance et l’année du décès. On peut ainsi retrouver deux actes de 2002. Ils permettraient de vérifier les noms des deux parents.", ["C", "D", "PJE2", "PJE3", "PJE4", "CRE02"]],
+  ["Où chercher le mariage de Maria ?", "À côté de Willy sur la photo du magasin, Maria. La famille appelle son mari Karl Bechtel. Un arbre donne un Charles Bechtel né dans le Bas-Rhin en 1894. En limitant la recherche à Mothern, le mariage de Marie Marguerite Pieper reste visible. Mais l’arbre indique un décès dans les Vosges. Le Charles né à Mothern le 5 novembre 1894 est mort en Moselle, à Boulay, le 27 février 1973. Il manque le nom de l’épouse dans l’acte n° 16 pour trancher.", ["BR9", "PJE19", "D", "PJE8", "PJE9", "PJE16", "PJE17", "VS73"]],
+  ["Une ligne entre Willy et Jeanne", "Sur les deux tableaux de la famille, après Willy né en 1914, on passe à Jeanne en 1917. Dans l’index des naissances de la commune, entre ces deux noms, il y a une ligne de 1916. Le relevé porte « Mort-Née » à la place du prénom. Il pourrait s’agir d’une petite sœur de Willy. Le registre de Merlebach reste à lire. Nous n’avons ajouté ni prénom ni nouvelle filiation à l’arbre.", ["PJE14", "PJE11", "PJE12", "PJE13", "C", "D", "PP1"]],
+  ["Élise dans le journal", "Le journal du 28 janvier 1954 annonce la mort d’Élisabeth Pieper à Merlebach, à quarante-six ans. Pour cette année et cette commune, avec Auguste et Muller comme parents, un relevé de décès donne Joséphine Elisabeth, née vers 1907. C’est le prénom double de la sœur de Willy. La famille l’appelait Élise. L’identification est probable. Seule l’année a été retenue en attendant l’acte.", ["PPM17", "PJE10", "C", "D"]]
   ], letters: [3,5]
 };
 
@@ -508,7 +514,7 @@ dossiers.atelier = {
 dossiers.muller = {
   title: 'Les quatorze enfants Muller',
   subtitle: 'Un enfant reconnu au mariage, un père cloutier puis mineur et deux jumeaux nés à douze heures d’intervalle.',
-  ids: [9,18,19,36,37,38,39,72,73,76,77,78,79,144,145,157,146,147,292,584,1168,1169,154,155,310,311,620,621,1240,1241,1242,1243,2486,2487,4972,4973,9944,9945,9946,9947,19888,19889,19890,19891,19892,19893,19894,19895,39776,39777,39778,39780,39781],
+  ids: [9,18,19,36,37,38,39,72,73,74,75,148,149,76,77,78,79,144,145,157,146,147,292,584,1168,1169,154,155,310,311,620,621,1240,1241,1242,1243,2486,2487,4972,4973,9944,9945,9946,9947,19888,19889,19890,19891,19892,19893,19894,19895,39776,39777,39778,39780,39781],
   sections: [
     ['Pourquoi la table appelle Marie « Jacques »',
      'Le 21 juin 1845 à neuf heures, Victorine Manque donne naissance à un enfant. À dix heures, son mari Jacques Dor, maçon de vingt ans, se présente à la mairie. Dans la table de 1845, on chercherait Marie en vain. Le registre a inscrit un garçon prénommé Jacques. Le tribunal de Sarreguemines ordonne en septembre 1872 de remplacer « masculin » par « féminin » et « Jacques » par « Marie ». La correction est portée en marge le 16 octobre, deux jours avant le mariage de Marie. Elle occupe aussi une place à part dans le registre de 1872, au numéro 34. La table annuelle conserve le premier prénom.',
@@ -580,7 +586,10 @@ dossiers.muller = {
  ["Deux années pour retrouver le couple", "En 1808, le registre du 22ᵉ de ligne décrit Pierre Muller, un cloutier de Morsbach né en 1789. Sept ans plus tard, un relevé de mariage de Moselle donne précisément cette année de naissance pour un Pierre Muller. En cherchant cette fois Catherine Mathieu avec Pierre pour époux, on retrouve une mariée née en 1787, comme la Catherine de Saint-Avold. Les deux recherches pourraient mener au même acte. La question décisive tient à un nom. Le 29 avril 1815, l’officier d’état civil a-t-il inscrit Élisabeth Muller, comme le secrétaire du régiment, ou Marguerite Wielf, comme le propose un arbre ? Le tome 2 des tables de Saint-Avold couvre 1815 et le tome 3, le mariage du fils en 1842. À Morsbach, les tables commencent en 1794, cinq ans après la naissance de Pierre.", ["PMH1", "GHM35", "GHM51", "GHM36", "M18", "PRMOR", "PRSA2", "PRSA3"]],
   ["Les deux Merchen de Hombourg-Haut", "Le nom de la femme d’Ebert Schmitt se lit deux fois dans l’index de Bous. De petits chiffres romains permettent de distinguer ses deux mariages. La première épouse, Merchen Copp, est morte avant 1633. La seconde porte elle aussi le prénom de Merchen, mais son nom de famille est Manck. Pour retrouver Simon, que la liste familiale donne pour fils d’Ebert, on peut partir de son épouse Suzanne Gries. L’index les réunit à Hombourg-Haut. La question du père de Simon reste entière. Vincent Vion et André Schmitt ont étudié les habitants de la ville à cette époque.", ["GHM1", "E", "GHM2", "GHM3", "GHM4", "GHM5", "GHM45"]],
   ["Trois mariages à Béning", "Dans la famille de Jean Pierre Hamann, les dates de décès permettent de distinguer trois ménages. Selon une reconstitution, Marie Schwartz meurt à Seingbouse le 29 décembre 1703. Au printemps suivant, le laboureur épouse Catherine Brandt à Béning. Celle-ci serait morte le 1ᵉʳ mai 1712. Moins de deux mois plus tard, le 29 juin, Anne Barbe Edert devient sa troisième épouse. Où placer Anne Haman, l’ancêtre de Willy ? Si l’année 1711 donnée par la famille est exacte, elle serait née durant le deuxième mariage. Son baptême devrait permettre de vérifier le nom de sa mère.", ["GHM13", "E", "GHM14", "GHM15", "GHM16", "GHM55", "GHM59"]],
-  ["Le moulin de Deutschwiller", "Une note en allemand situe Barthélémy Muller au moulin de Deutschwiller. Ce détail rejoint la mention du moulin de Ditschwiller, près de Cocheren, dans un autre arbre. Les deux récits donnent aussi le même jour pour son mariage avec Anne Marie Hamann, le 23 janvier 1702 à Seingbouse. Le nom de la mariée pourrait réunir deux branches de la famille. Le couple que la reconstitution lui donne pour parents, Pierre Hamann et Anne Becker, serait aussi celui de Jean Pierre, le laboureur de Seingbouse. La référence B026a/S177 permet de reprendre la recherche du côté de la mariée.", ["GHM62", "BG24", "BG25", "GHM63", "GHM19", "GHM13"]]
+  ["Le moulin de Deutschwiller", "Une note en allemand situe Barthélémy Muller au moulin de Deutschwiller. Ce détail rejoint la mention du moulin de Ditschwiller, près de Cocheren, dans un autre arbre. Les deux récits donnent aussi le même jour pour son mariage avec Anne Marie Hamann, le 23 janvier 1702 à Seingbouse. Le nom de la mariée pourrait réunir deux branches de la famille. Le couple que la reconstitution lui donne pour parents, Pierre Hamann et Anne Becker, serait aussi celui de Jean Pierre, le laboureur de Seingbouse. La référence B026a/S177 permet de reprendre la recherche du côté de la mariée.", ["GHM62", "BG24", "BG25", "GHM63", "GHM19", "GHM13"]],
+  ["Davalion, le nom sous lequel chercher Catherine", "Dans la liste familiale de 2013, le n° 107 s’appelle Catherine Tavaillon. Cherchons son mariage à Betting en 1805 avec Jean Foltz. Sous Davalion, on retrouve la mariée. Au décès de 1843, la même graphie revient. Les deux relevés lui donnent 1774 comme année de naissance. Le filtre Henriville retrouve aussi cette année dans une mention comme épouse au décès de Jean. On cherchait jusqu’ici vers 1769.", ["E", "BTF1", "BTF2", "BTF3", "BTF4", "BTF5", "BTF20", "BTF21", "PRBET", "PRHEN", "GHM58", "M13", "M14"]],
+  ["Deux Catherine Foltz, deux maris Muller", "Une naissance en 1808, une autre en 1810. Les deux enfants portent le nom de Catherine Foltz quand on cherche Jean et Catherine Davalion comme parents. Il serait tentant de supposer que la première est morte avant la naissance de la seconde. Pourtant, en suivant les maris, on découvre une autre possibilité.", ["E", "BTF6", "BTF7", "BTF8", "BTF9", "BTF10", "BTF14", "BTF15", "BTF16", "BTF17", "BTF18", "BTF19", "M8", "PMH4"]],
+  ["Au lieu de Catherine, Jean Nicolas", "L’arbre d’Édouard Jacobs donne le 8 décembre 1806 pour Catherine. En cherchant les enfants Foltz à Betting avec Jean et Davalion dans les champs réservés aux parents, c’est un Jean Nicolas que l’on trouve en 1806. On voit aussi une Anne en 1805, Anne Marie en 1811, Nicolas en 1812 et Suzanne en 1814. Il faut relire les actes avant de faire de tous ces enfants une seule fratrie.", ["BTF11", "BTF12", "BTF13", "BTF14", "BTF15", "BTF20", "M8", "E"]]
   ], letters: [5,49]
 };
 
@@ -2451,6 +2460,7 @@ dossiers.sarrelouis={
   ["Des forges de Rosselange aux familles de Rombas", [[19, "Trois fois Valérie"], [20, "Marie Michel à Ravensbrück"], [21, "Le matricule 7078"], [22, "Le mariage de Riche"], [23, "Catherine et Pauline"]]],
   ["De Valognes à Thionville, les trois mariages d’Anne Hentz", [[24, "Charlotte à Valognes"], [25, "Reine Françoise, cinq mois"], [26, "Deux Nicolas à Thionville"], [27, "La veuve de Pierre Marie"], [28, "Une naissance à Souilly"], [29, "La pièce lue à Metz"], [30, "Le frère du marié"], [31, "De Thionville au Sig"]]],
   ["Les Pieper dans les registres et les annuaires de Sarrelouis", [[32, "La mère d’Auguste"], [33, "La boutique de 1911"], [34, "Les habitants de 1927"], [53, "Le 59 de la Stummstraße"]]],
+  ["Les vitrines et les voyages", [[61,"Les jouets de Noël"],[62,"Trois dimanches de l’Avent"],[63,"Susanne au numéro 2"],[64,"Le phare de Bishop Rock"],[65,"Les passagers du cap Nord"]]],
   ["Du magasin de Sarrelouis aux paquebots de Brême", [[54, "Le prénom de Meta"], [55, "Deux voyages de Jakob ?"], [56, "Le diplôme de 1939"], [57, "Les deux distinctions de Hans"], [58, "Les cinq lignes de 1953"], [59, "Jeanne et Eugène Levy"], [60, "Les cartes postales"]]],
   ["Les parents d’Anna Maria Müller et la ville de 1846",[[35,"Le mariage de 1821"],[36,"Christina et Gertrude Bommersbach"],[37,"Ludwig en 1896"],[38,"La liste des habitants"]]],
   ["Sur les traces du père de Joachim Pieper", [[39, "Deux registres pour 1793"], [40, "Le mariage du cordonnier"], [41, "Une mariée et une mère à Köpernitz"], [42, "Les changements de volume"]]],
@@ -2516,7 +2526,12 @@ dossiers.sarrelouis={
  ["Deux distinctions pour le petit-fils du fondateur", "La parenté des fondateurs avec Willy reste à prouver. Pour Hans Pieper, la chambre de commerce de la Sarre donne un lien précis. Le jeune homme entre en 1957 dans le magasin que son grand-père a fondé en 1885. Douze ans plus tard, il en prend seul la direction. La notice ne dit pas de quel enfant du fondateur il est le fils. Elle le montre en photo et lui attribue deux distinctions personnelles.", ["PLU52", "PLU53", "PLU54", "PLU9"]],
  ["Une veuve à la tête d’un commerce", "La parenté de Susanne avec Willy reste inconnue. Dans l’annuaire de Sarrelouis de 1953, lisez la colonne du milieu jusqu’en bas. Le nom Pieper est imprimé une seule fois, suivi de quatre lignes avec des guillemets. Jakob et Ludwig, tous deux commerçants, sont au 8 Pasteurring. Pour les deux femmes, Luise et Susanne, on lit « Wwe. », veuve. La ligne de Susanne continue. « Geschäftsinhaberin » signifie qu’elle est propriétaire d’un commerce. C’est la seule des cinq lignes Pieper à le préciser. Mais de quel commerce s’agit-il ?", ["PLU38", "PLU26", "PLU39", "PLU40", "PLU41", "PLU44", "PLU45", "PLU46", "PLU47", "PLU48", "PLU49", "PLU21", "PLU24", "PLU20", "PLU11", "PLU37", "PLU68", "PLU69"]],
  ["Jeanne et Eugène, un numéro dans la marge", "Ce couple croise l’histoire des magasins Pieper par un bail à Dillingen. Nous ne connaissons aucun lien de parenté. En 1927, le négociant en bétail Eugen Levy et la maison de linge Franz Pieper ont la même adresse professionnelle. Le 30 novembre 1934, en France, deux décrets de naturalisation portent en marge le même numéro, 32215 X 34. Au bas du feuillet 43 du premier, on lit « Eugène ». Tout en haut du feuillet 14 de l’autre, « Jeanne ». À Sarrebruck, le livre commémoratif l’appelle Johanna.", ["PLU57", "PLU58", "PLU59", "PLU62", "PLU63", "PLU55", "PLU56", "PLU60", "PLU61", "PLU22", "PLU26", "PLU27"]],
- ["Le nom imprimé sous l’écriture", "Au recto d’une carte de Sarrelouis, une école de jeunes filles et le monument aux morts. Au dos, quelqu’un écrit en français qu’il a retrouvé son régiment après trois nuits et un jour de voyage. En plein milieu du texte, une ligne imprimée se lit de bas en haut. « Verlag Ludwig Pieper, Saarlouis ». Le même éditeur est crédité pour une vue du couvent franciscain. Le lien du fondateur du magasin avec Willy reste à prouver.", ["PLU64", "PLU65", "PLU66", "PLU8", "PLU15"]]
+ ["Le nom imprimé sous l’écriture", "Au recto d’une carte de Sarrelouis, une école de jeunes filles et le monument aux morts. Au dos, quelqu’un écrit en français qu’il a retrouvé son régiment après trois nuits et un jour de voyage. En plein milieu du texte, une ligne imprimée se lit de bas en haut. « Verlag Ludwig Pieper, Saarlouis ». Le même éditeur est crédité pour une vue du couvent franciscain. Le lien du fondateur du magasin avec Willy reste à prouver.", ["PLU64", "PLU65", "PLU66", "PLU8", "PLU15"]],
+  ["Sept cent six kilos pour Noël", "Le lien du fondateur de la maison Ludwig Pieper avec Willy reste à prouver. À Sarrelouis, le 4 septembre 1926, on peut lire son nom au milieu des marchands de jouets. En face du numéro 657, le journal imprime 750 kilos. Trois semaines plus tard, le même numéro réapparaît. Le chiffre a changé.", ["PLU75", "PLU72", "PLU76", "PLU77", "PLU70", "PLU71", "PLU73", "PLU74", "PLU83", "PLU84", "PLU85", "PLU86", "PMH45", "PLU9"]],
+  ["Trois dimanches pour les cadeaux", "Sur une autre piste de la famille Pieper, l’annonce de Franz tient dans le coin droit de la page. Pour le trouver, cherchez les bougies de l’Avent sur la gauche. Le 6 décembre 1953, le magasin conseille de venir de bonne heure. La ville de Dillingen publie juste en dessous les horaires pour acheter les cadeaux.", ["PLU81", "PLU82", "PLU47", "PLU48"]],
+  ["Une commerçante au numéro 2", "De quelle boutique Susanne Pieper était-elle propriétaire en 1953 ? Onze ans après, l’annuaire la dit commerçante et donne le 2 de la Französische Straße. C’est exactement l’adresse qu’imprimait la maison Franz Pieper dans ses annonces. Son identification à Susanne née Kunde, veuve de Franz, reste une hypothèse. Son lien avec Willy aussi.", ["PLU78", "PLU79", "PLU38", "PLU48", "PLU80", "PLU49", "PLU30", "PLU68"]],
+  ["Au large du même phare", "Ludwig et Jakob Pieper, deux négociants de Sarrelouis dont le lien avec Willy reste à établir, ont laissé leur nom sur deux listes de passagers. À deux ans d’intervalle, les journaux de Brême permettent de suivre les deux paquebots jusqu’à New York. Entre l’Europe et l’Amérique, un point commun tient sur un rocher de 46 mètres sur 16.", ["PLU30", "PLU31", "PLU87", "PLU88", "PLU89", "PLU90", "PLU91", "PLU92", "PLU93", "PLU94", "PLU95", "PLU96", "PLU97"]],
+  ["Les sept qui ne sont pas montés", "Sept passagers du Steuben ne seraient pas montés au cap Nord. En août 1939, le journal norvégien Vestfinmarken en compte 421 qui auraient gravi le promontoire, sur 428 passagers. Un Jakob Pieper de Sarrelouis figure sur la liste du départ. Est-ce le même Jakob que sur l’Europa ? Était-il de ceux qui sont montés ? Les journaux ne donnent pas les noms. Sa parenté avec Willy n’est pas établie.", ["PLU32", "PLU98", "PLU99", "PLU100", "PLU101", "PLU31"]]
  ]};
 
 dossiers.journaux={
@@ -2639,7 +2654,7 @@ dossiers.journaux={
   ["Les artisans au cinéma Kraemer", "À Merlebach, du 15 au 24 août 1931, l’exposition où concourt Willy occupe la salle Kraemer. La presse annonce plus de 700 objets, dont le mobilier d’un logement de cinq pièces. À l’ouverture, des artisans vont chercher les invités à la gare. Le chef de cabinet du préfet prend la parole en allemand. Dans la nuit du 17 au 18, des voleurs entrent par une fenêtre du cinéma. Ils ne trouvent pas d’argent dans le tiroir-caisse et emportent des billes et une montre de billard. Les deux journaux reprennent la même brève. Aucun des deux ne mentionne de pièce de l’exposition parmi les objets volés.", ["PPM1", "PPM20", "PPM21", "PPM22", "PPM23", "PPM24"]],
   ["Treize minutes entre le premier et le dernier", "Le 18 septembre 1936, le journal rapporte les résultats du vol de Sainte-Menehould. Les pigeons ont été lâchés à 8 heures par vent de nord-ouest, à 145 kilomètres de l’arrivée. Le premier est rentré à 10 h 28 et le dernier à 10 h 41. Breyer, de Merlebach, figure en deuxième position. Il manque le prénom et l’heure de son pigeon. L’orthographe Brayer apparaît aussi dans la liste. On ne peut pas attribuer ce prix avec certitude au vainqueur du vol de Bordeaux.", ["BMP21", "BMP1"]],
   ["Deux faire-part au 11, rue de Forbach", "Le jeudi 11 janvier 1951, la famille Pieper-Muller invite les proches à se retrouver au 11 avant la messe de 9 h 30 à l’église de Merlebach. Marguerite, la mère de Willy, est morte le 8. Le faire-part égrène quatre noms de lieux, Merlebach, Freyming-Hochwald, Hombourg-Haut et Sarrelouis. Sur son âge, le registre corrige le journal. Née le 20 juillet 1873, elle avait 77 ans révolus, alors que le journal la dit dans sa 77ᵉ année. Trois ans plus tard, l’avis d’Élisabeth Pieper donne le même numéro et la même rue. Voilà un indice de plus pour y reconnaître Élise, la sœur de Willy. Il faudrait l’acte de décès pour en avoir le cœur net.", ["WRF1", "MD3", "PP6", "PP7", "PPM17", "BR9"]],
-  ["La musique en mallette", "Au 11, rue de Forbach, on cherche des couvreurs en juillet 1951. En décembre, à la même adresse, la réclame de Radiola propose un poste à crédit sur douze mois. Deux ans plus tard, la marque dessine un tourne-disques qui se referme comme une valise. Prix de la mallette, 12 150 francs. Dans les deux annonces, le distributeur de Merlebach s’appelle Jean Meneghetti. Le tableau familial donne à Jeanne, la petite sœur de Willy, un mari nommé Hans Meneghetti. Hans est une forme de Johann, l’équivalent de Jean. L’adresse et le nom concordent. Un acte de mariage ou un annuaire donnant le métier de l’époux permettrait de vérifier cette piste.", ["WRF2", "WRF3", "PPM11", "PPM12", "WRF1", "D"]],
+  ["La musique en mallette", "Au 11, rue de Forbach, on cherche des couvreurs en juillet 1951. En décembre, à la même adresse, la réclame de Radiola propose un poste à crédit sur douze mois. Deux ans plus tard, la marque dessine un tourne-disques qui se referme comme une valise. Prix de la mallette, 12 150 francs. Dans les deux annonces, le distributeur de Merlebach s’appelle Jean Meneghetti. Le tableau W12 appelle le mari de Jeanne, la petite sœur de Willy, Hans Meneghetti. Dans W06, il s’appelle Jean Jules. L’adresse et le nom concordent. Un acte de mariage ou un annuaire donnant le métier de l’époux permettrait de vérifier cette piste.", ["WRF2", "WRF3", "PPM11", "PPM12", "WRF1", "D", "PJE19", "PJE2", "WRF4", "WRF5", "WRF6", "WRF7", "WRF8", "WRF9", "WRF10"]],
  ["François et Jean, les deux frères de Merlebach", "Le 5 juin 1934, le journal coupe Leidinger en deux à la fin de la ligne. Le mot juste avant les prénoms de François et Jean est pourtant précieux. Le rédacteur les appelle frères. Le 22 juillet, les trois noms de la brève reparaissent ensemble dans la chronique de Sarreguemines. François a 25 ans et Jean 29. Ce sont exactement les âges de François Adam né à Roncourt en août 1908 et de Johann né à Sainte-Marie-aux-Chênes en août 1904. Le journal ne donne pas les parents et ne nomme pas Émile.", ["AMW104", "AMW105", "LY22", "LY25", "LY23", "AMW106"]],
  ["Le lavabo du puits Simon", "Le 11 mars 1927, Le Messin situe une scène au lavabo du puits Simon. Il y nomme Jean Leydinger, mineur de vingt-deux ans originaire de Sainte-Marie-aux-Chênes. La coupure du nom en fin de ligne rend l’article difficile à retrouver. Le métier, l’âge et la commune concordent avec la piste de Johann. En septembre de la même année, la mention en marge de la naissance de Johann le donne pour époux de Sophie Porta à Schœneck.", ["AMW111", "LY25", "EMJ1", "JFB1", "JFB2", "JFB5"]],
  ["Le prénom de Rose entre deux éditions", "Le 11 août 1938, une ligne du Républicain lorrain ne donnait que le nom de famille et la commune. Le 12 août, dans la première colonne de la page 6 du Lorrain, le nom de naissance, le prénom de Rose, celui d’Émile et le nombre de six enfants apparaissent ensemble. Le Messin reprend la nouvelle le 13 août. Les différents journaux parlent de la même médaille annoncée au Journal officiel du 10 août.", ["AMW107", "EMV2", "JO3", "LMP8"]],
@@ -2655,6 +2670,7 @@ dossiers.journaux={
 
 function dossierLinks(id) {
   const section=({
+    37:'deuxfoltz',74:'davalion',75:'davalion',148:'davalion',149:'davalion',
     454:'bisping',455:'florentin',908:'bisping',909:'bisping',113:'deuxchemins',117:'deuxchemins',227:'deuxchemins',235:'deuxchemins',
     25:'schwarzenholz',50:'schwarzenholz',51:'schwarzenholz',101:'schwarzenholz',102:'schwarzenholz',103:'schwarzenholz',
     785:'bubenbach',1570:'bubenbach',1571:'bubenbach',3140:'bubenbach',3141:'bubenbach',6280:'bubenbach',
@@ -2829,6 +2845,9 @@ function lineageGuide(d){
 const passagesDirects={
   soldatteterchen:['originesleydinger',193],
   noelpieper:['sarrelouis',52],pieperdillingen:['sarrelouis',53],
+  noelpieper1926:['sarrelouis',61],aventpieper:['sarrelouis',62],susanne1964:['sarrelouis',63],bishoprock:['sarrelouis',64],capnord:['sarrelouis',65],
+  jeannepieper:['pieper',7],paulakreuz:['pieper',8],jeannot:['pieper',9],mariabechtel:['pieper',10],pieper1916:['pieper',11],elisemerlebach:['pieper',12],
+  davalion:['muller',29],deuxfoltz:['muller',30],enfantsfoltz:['muller',31],
   bremen:['sarrelouis',54], europapieper:['sarrelouis',55], diplomepieper:['sarrelouis',56], hanspieper:['sarrelouis',57], susannepieper:['sarrelouis',58], jeannelevy:['sarrelouis',59], cartespieper:['sarrelouis',60],
   ernestcambrai:['sarrelouis',51],
   alfredsaintrambert:['sarrelouis',50],
@@ -3970,9 +3989,68 @@ function photoBremen(){
 const suitePieper={
   54:['Les deux voyages de Jakob',55],55:['Le diplôme de 1939',56],
   56:['Les deux distinctions de Hans',57],57:['La propriétaire de 1953',58],
-  58:['Jeanne et Eugène Levy',59],59:['Le bail de Dillingen',53],60:['Les deux Ludwig de Sarrelouis',8]
+  58:['Jeanne et Eugène Levy',59],59:['Le bail de Dillingen',53],60:['Les deux Ludwig de Sarrelouis',8],
+  61:['Trois dimanches pour les cadeaux',62],62:['Quelle boutique pour Susanne ?',63],63:['Les cinq lignes de 1953',58],
+  64:['Le cap Nord en 1939',65],65:['Les deux voyages de Jakob',55]
 };
+// Numéros de la liste définitive, rubrique des jouets. Donnevert passe du n° 550 au n° 650.
+const jouetsSarrelouis=[
+ [492,'L. Marx',40,37],[520,'Becker-Grenier',60,57],[650,'H. Donnevert',500,470],
+ [655,'Veuve C. Diedenhofen',350,329],[657,'Ludw. Pieper',750,706]
+];
+function poidsNoel(){
+ const somme=col=>jouetsSarrelouis.reduce((kg,row)=>kg+row[col],0);
+ const total=somme(3),pieper=jouetsSarrelouis.find(row=>row[0]===657)[3];
+ return `<figure class="poids-noel h-digital">
+   <div class="deux-listes">${[['douaneDebut','PLU76','4 septembre',750,1070,469],['douaneSept','PLU77','25 septembre',706,1039,543]].map(([key,ref,day,weight,w,h])=>`<a href="${e(S[ref].url)}" target="_blank" rel="noopener noreferrer"><strong>${day} · ${weight} kg ${ic('external')}</strong>${img(key,'Ligne 657, Ludw. Pieper à Saarlouis, '+weight+' kg.',`width="${w}" height="${h}" loading="lazy"`)}</a>`).join('')}</div>
+   <figcaption>Le numéro 657 dans la <i>Saarwirtschaftszeitung</i> de septembre 1926, p. 613 et 662. Extraits de la bibliothèque de la Sarre (SULB), domaine public.</figcaption>
+   <table><caption>Jouets et décorations de Noël · Sarrelouis</caption>
+    <thead><tr><th scope="col">Maison</th><th scope="col">4 sept.</th><th scope="col">25 sept.</th></tr></thead>
+    <tbody>${jouetsSarrelouis.map(([n,nom,a,b])=>`<tr${n===657?' class="maison-pieper"':''}><th scope="row"><small>${n}</small> ${e(nom)}</th><td>${a}</td><td>${b}</td></tr>`).join('')}</tbody>
+    <tfoot><tr><th scope="row">Total en kg</th><td>${somme(2).toLocaleString('fr-FR')}</td><td>${total.toLocaleString('fr-FR')}</td></tr></tfoot>
+   </table>
+   <div class="part-noel" aria-hidden="true">${jouetsSarrelouis.map(([n,,,b])=>`<span style="flex:${b}" class="${n===657?'chez-pieper':''}"></span>`).join('')}</div>
+   <figcaption><strong>${(100*pieper/total).toFixed(1).replace('.',',')} % pour la maison Pieper.</strong> On ne compte qu’une fois chacune des cinq lignes portant la mention « Saarlouis » dans cette rubrique de la liste définitive. Les kilos indiquent le poids que chaque maison pouvait importer en franchise. Les ventes restent inconnues.</figcaption>
+   <details class="preuve-noel"><summary>Pourquoi le numéro 550 devient-il 650&nbsp;?</summary>Le tableau suit les numéros du 25 septembre. Dans la première liste, H. Donnevert porte le numéro 550. Dans la seconde, on lit 650. Les deux fois, on retrouve la même maison au 11 de la Französische Straße, juste avant Joh. Malter. On ignore la raison du changement.</details>
+ </figure>`;
+}
+function phareBishop(){
+ return `<figure class="phare-bishop h-digital">
+  <a href="${e(S.PLU94.url)}" target="_blank" rel="noopener noreferrer">${img('coupeBishop','Coupe du phare de Bishop Rock, de la citerne jusqu’à la lanterne.', 'width="491" height="1433" loading="lazy"')}</a>
+  <figcaption><strong>À l’ouest des îles Scilly</strong>En remontant les étages du phare anglais, on trouve la réserve d’eau, les magasins d’huile, la pièce où vivent les gardiens, puis la chambre et, tout en haut, la lanterne.<small>Encyclopædia Britannica, 1911, t. XVI, p. 631, fig. 13. Project Gutenberg · domaine public.</small></figcaption>
+ </figure>`;
+}
 function pieperVoyages(i){
+  if(i===61)return poidsNoel()+deuxSources('Le trajet d’un jouet allemand',[
+    ['5 août','PLU83','Lire la liste A, p. 117','L’accord réserve à la Sarre entière 60 tonnes de jouets et d’articles pour arbres de Noël en provenance d’Allemagne.'],
+    ['4 septembre','PLU70','La première répartition','La chambre de commerce publie les chiffres provisoires. Les commerçants ont un délai pour réclamer.'],
+    ['25 septembre','PLU73','Après examen des réclamations','Le contingent de la maison Pieper baisse de 44 kg. On ignore si elle a elle-même présenté une réclamation.'],
+    ['À la frontière','PLU84','Lire l’article 4','La douane inscrit sur le certificat la quantité qui vient de passer et ce qu’il reste à importer. Le certificat peut alors servir de nouveau.']
+  ],'Pour savoir combien de jouets ont réellement franchi la frontière, il faudrait retrouver le certificat de la maison Pieper avec les annotations des douaniers.');
+  if(i===62)return `<figure class="h-landscape h-digital"><a href="${e(S.PLU81.url)}" target="_blank" rel="noopener noreferrer">${img('annonceNoel','Les bougies de l’Avent, la publicité de Franz Pieper et les horaires du dimanche à Dillingen.','width="1044" height="525" loading="lazy"')}</a><figcaption>« Venez de bonne heure, on vous servira avec attention. » Traduction du conseil de la maison Franz Pieper. <i>Nach der Schicht</i>, 6 décembre 1953, p. 787. SULB · domaine public.</figcaption></figure>`+deuxSources('Douze heures de plus pour les emplettes',[
+    ['15 février','PLU82','Les rideaux de Franz Pieper','En février, on vantait déjà les tissus et les rideaux du magasin.'],
+    ['6, 13 et 20 décembre','PLU81','Lire l’encadré sous la réclame','Trois dimanches, de 14 à 18 heures. Ces douze heures sont celles annoncées pour les magasins de Dillingen.']
+  ],'L’annonce commune ne nous dit pas qui a travaillé ces dimanches-là.');
+  if(i===63)return deuxSources('Remonter la rue à rebours',[
+    ['1964','PLU78','Les six lignes Pieper de l’annuaire','Susanne porte la mention Kauffrau. Deux Ludwig ont la même adresse au Pasteurring. Meta est dans la même rue, sans numéro. Six lignes peuvent désigner à la fois des personnes et des enseignes.'],
+    ['1956','PLU80','Les maisons Franz et Ludwig','On trouve Franz Pieper au 2 de la Französische Straße et Ludwig Pieper au 8 du Pasteurring.'],
+    ['1953','PLU38','Susanne dans le premier annuaire','À côté du prénom de Susanne on lit déjà Geschäftsinhaberin, propriétaire de commerce.']
+  ],'La rubrique du textile de 1964 cite Ludwig. L’absence de Franz dans cette rubrique ne suffit pas à dater une fermeture.');
+  if(i===64)return phareBishop()+deuxSources('Deux jours jusqu’au phare, puis quatre jusqu’à New York',[
+    ['9 juillet 1936','PLU30','Ludwig sur le Bremen','Bremerhaven. Ludwig Pieper donne pour contact à New York l’hôtel New Weston.'],
+    ['11 juillet','PLU88','Bishop Rock, vue 16','Le Bremen passe le phare. Les noms des navires se suivent dans la chronique maritime.'],
+    ['15 juillet','PLU89','New York, vue 4','La chronique donne le Bremen arrivé à New York.'],
+    ['14 juin 1938','PLU31','Jakob sur l’Europa','Deux ans plus tard, Jakob Pieper figure sur la liste de l’Europa. Le lendemain, le navire est signalé devant Douvres.'],
+    ['16 juin','PLU91','Bishop Rock, vue 9','Le même nom de phare apparaît dans la rubrique du Lloyd.'],
+    ['20 juin','PLU92','New York, vue 12','L’Europa arrive à son tour à New York.']
+  ],'Ces intervalles se lisent sur le calendrier. Pour retrouver les deux hommes à l’arrivée, il reste à ouvrir les manifestes américains du port de New York, série T715, bobines 5831 et 6170.');
+  if(i===65)return deuxSources('Combien étaient-ils sur le Steuben ?',[
+    ['7 août','PLU99','La rubrique maritime de Brême','Le paquebot part pour les îles Féroé. Le programme prévoit l’Islande, puis le nord de la Norvège.'],
+    ['Au départ','PLU32','Jakob, feuille 9, ligne 19','Sur les quinze feuilles transcrites à Brême, on compte 439 inscriptions différentes. Huit portent la mention gestrichen, rayé. Il reste 431 inscriptions, dont celle de Jakob, né le 27 février 1894.'],
+    ['21 août','PLU101','Le passage à Tromsø','Le journal de Tromsø évoque 448 touristes au passage du samedi 19 août.'],
+    ['22 août','PLU100','La brève du Vestfinmarken','Cette fois, le journal compte 428 passagers et 421 ascensions. Le récit tient en quelques lignes.']
+  ],'On ne sait pas si les deux journaux ont compté les mêmes personnes. La liste du départ contient plusieurs itinéraires et ne permet pas de choisir entre les deux chiffres.');
+
   if(i===54)return photoBremen()+deuxSources('Le numéro 8, à deux ans d’intervalle',[
     ['9 juil. 1936','PLU30','Ligne 2-10, ouvrir « mehr » si besoin','À côté du nom de Meta Pieper, la transcription indique le 8 Kaiser-Friedrich-Ring à Saarlautern. Ludwig a payé son billet lui-même. Il déclare ne jamais être allé aux États-Unis.'],
     ['Été 1936','PLU35','L’annonce de l’hôtel, en bas de page','Son contact à New York est l’hôtel New Weston. À l’angle de Madison Avenue et de la 50ᵉ Rue, l’hôtel vante sa salle à manger climatisée. La chambre simple est annoncée à quatre dollars. Rien ne dit que Ludwig y a dormi.'],
@@ -6887,6 +6965,41 @@ function dossier(key,section) {
        ${key==='juvelize'&&i===2?dossierLink(key,'Marie Sophie et ses sœurs',16):''}
        ${key==='juvelize'&&i===6?dossierLink(key,'Les dix enfants du charron',15):''}
        ${key==='juvelize'&&i===10?dossierLink(key,'Les trois filles de Marguerite',16):''}
+       ${key==='sarrelouis'&&(i===54||i===55)?dossierLink(key,'Les deux navires devant le même phare',64):''}
+       ${key==='sarrelouis'&&i===58?dossierLink(key,'Susanne au numéro 2',63):''}
+       ${key==='sarrelouis'&&i===8?dossierLink(key,'La maison Pieper à Noël',61):''}
+       ${key==='pieper'&&i===0?dossierLink(key,'Maria, de Mothern à Boulay ?',10):''}
+       ${key==='pieper'&&i===4?dossierLink(key,'Paula et sa fille Madeleine',8):''}
+       ${key==='pieper'&&i===5?dossierLink(key,'Jeanne et Jean Jules',7)+dossierLink(key,'Une mention en 1916',11)+dossierLink(key,'Élise dans le journal',12):''}
+       ${key==='pieper'&&i===7?dossierLink(key,'Les enfants du premier mariage',9)+dossierLink('journaux','Une mallette de musique rue de Forbach',97):''}
+       ${key==='pieper'&&i===8?deuxSources('D’une génération à l’autre',[
+         ['1905','PJE15','Les parents de Marie Pauline','Auguste et Muller dans les champs des parents distinguent l’aînée de sa jeune sœur Paula Jeanne.'],
+         ['1927','PJE7','La recherche par les parents','Le prénom usuel de Madeleine est le premier de ses deux prénoms.'],
+         ['2011','BREI2011','Fichier Insee, ligne 525 348','Madeleine Charlotte est née le 18 février 1927 à Merlebach et morte le 20 décembre 2011 à Sarralbe.']
+       ],'Les prénoms des parents de Madeleine, sur l’acte de décès n° 89, permettraient de vérifier cette lecture.'):''}
+       ${key==='pieper'&&i===9?deuxSources('Deux registres à comparer',[
+         ['Cocheren','CRE02','Fichier Insee, ligne 444 513','Liliane Brigitte Jeanne, née le 26 octobre 1936 à Merlebach, morte le 17 septembre 2002. Acte n° 44.'],
+         ['Freyming-Merlebach','CRE02','Fichier Insee, ligne 157 549','Jean Jacques Alexandre, né le 24 juin 1939 à Merlebach, mort le 18 mars 2002. Acte n° 88.']
+       ],'Le fichier national ne donne pas les parents. Dans l’arbre, la place de leur mère reste libre.')+dossierLink(key,'Le mari de Jeanne',7):''}
+       ${key==='pieper'&&i===11?deuxSources('Trois lectures de la même ligne',[
+         ['L’enfant','PJE11','Le relevé sous Pieper','Une naissance en 1916, avec les critères Auguste et Marguerite Muller.'],
+         ['Le père','PJE12','La recherche sous Auguste','Le relevé donne une naissance vers 1866. Auguste, le père de Willy, est né le 10 mars 1866.'],
+         ['La mère','PJE13','La recherche sous Muller','On retrouve Marguerite comme mère.']
+       ],'Ces recherches interrogent un seul relevé. Il faudra comparer le domicile et la profession des parents dans le registre de 1916 avec les actes de Willy et de Jeanne.'):''}
+       ${key==='journaux'&&i===97?deuxSources('L’apprenti et son maître ?',[
+         ['Avril 1928','WRF4','Le premier des sept électriciens','Jean Meneghetti, chez M. Mertin à Thionville, ouvre la liste des apprentis électriciens admis à l’examen de compagnon. Deux journaux reprennent la même liste.'],
+         ['1934','WRF7','Chercher Mertin à la foire','La maison Mertin est au 12, place de la République, à Thionville.'],
+         ['Décembre 1951','WRF8','Annonce Ducretet-Thomson, p. 4','Vingt-trois ans après, les deux noms reparaissent dans la même publicité. Maison Mertin Radio à la même adresse à Thionville et Jean Meneghetti au 11, rue de Forbach à Merlebach. Ces trois lectures viennent du texte indexé, à contrôler sur les pages.'],
+         ['Octobre 1954','WRF9','Les six appareils Radiola, p. 7','La mallette coûte encore 12 150 francs. Dans la liste des seize distributeurs, on lit Meneghetti au numéro 11, sans prénom.']
+       ],'Il manque encore le métier de Jean Jules au mariage pour relier ces publicités à Jeanne. Le nom seul ne suffit pas non plus à identifier l’apprenti de Thionville.')+dossierLink('pieper','Les prénoms du mari de Jeanne',7):''}
+       ${key==='muller'&&i===17?dossierLink(key,'Deux Catherine Foltz à Betting',30):''}
+       ${key==='muller'&&i===29?dossierLink(key,'Les deux Catherine Foltz',30):''}
+       ${key==='muller'&&i===30?deuxSources('À chaque Catherine son acte de mariage',[
+         ['Betting','BTF7','La recherche avec Nicolas Muller','En demandant Nicolas comme mari on trouve, au mariage et au décès, une Catherine née en 1810.'],
+         ['Saint-Avold','BTF10','La recherche avec François Muller','Au mariage de 1842, le prénom de Jean et le nom de Tavaillon pour les parents font ressortir Catherine avec François. La liste familiale donne 1808.'],
+         ['Betting','BTF8','La recherche dans l’autre sens','En demandant Catherine Foltz comme épouse, on voit deux Muller. Nicolas est né en 1812 et François en 1816.']
+       ],'L’enfant de 1808 pourrait donc être notre Catherine, celle qui a épousé François le 27 avril 1842. Pour savoir si les deux femmes sont sœurs, il faut comparer les âges, les parents et les lieux de naissance sur les deux actes de mariage.')+dossierLink(key,'La date concurrente de 1806',31):''}
+       ${key==='muller'&&i===31?dossierLink(key,'Catherine, leur mère présumée',29):''}
        ${key==='juvelize'&&i===0?dossierLink(key,'Deux chemins jusqu’à Joseph',18):''}
        ${key==='juvelize'&&i>=17?pageBisping(i):''}
        ${key==='crouvoisier'&&i===72?pontBliesbruck()+dossierLink('journaux','Le peloton à Dieuze',47):''}

@@ -8,9 +8,15 @@ Les dates et noms à rechercher viennent de l’arbre de travail. Les catalogues
 
 ### Betting et Henriville · Catherine Tavaillon, n° 75
 
+**Nouvelle piste** · Sous la graphie **Davalion**, [le mariage de 1805](https://www.filae.com/search?ln=Dava*&fn=Catherine&pln=Foltz&pfn=Jean&sy=1805&ey=1805&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1) et [le décès de 1843](https://www.filae.com/search?ln=Dava*&fn=Catherine&sy=1843&ey=1843&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1) renvoient à une Catherine née vers 1774. [Les mentions à Henriville](https://www.filae.com/search?ln=Davalion&fn=Catherine&pln=Foltz&pfn=Jean&sy=1774&ey=1774&lon=6.85556&lat=49.09812&gid=3013507&fc=PPL&di=2991627&ri=11071622&pn=Henriville%2C+Moselle%2C+Grand+Est%2C+France&pf=1) peuvent dériver du même relevé. Comparer les signatures et les âges dans les registres.
+
 1. Rechercher Jean Foltz et Catherine Tavaillon dans la [table de Betting, référence 57-073](https://moselle-genealogie.net/boutique/?95,fr_betting). Elle recense 272 mariages de 1793 à 1941. Chercher aussi la graphie **Davailon**. La date de travail, le 22 janvier 1805, correspond au **2 pluviôse an XIII**.
 2. Sur le mariage, relever l’âge, le lieu d’origine et les parents de Catherine, ainsi que l’existence éventuelle d’une union antérieure. Comparer au décès du 4 août 1843 à Betting.
-3. Vérifier le baptême vers 1769 à Henriville, puis rechercher le mariage des parents identifiés dans la [table de Henriville, 57-316, 1731–1941](https://moselle-genealogie.net/boutique/?372,fr_henriville). Le lieu de naissance de leur fille est un premier indice pour localiser leur union.
+3. Vérifier le baptême à Henriville autour de 1774 et contrôler aussi l’ancienne piste de 1769, puis rechercher le mariage des parents identifiés dans la [table de Henriville, 57-316, 1731–1941](https://moselle-genealogie.net/boutique/?372,fr_henriville). Le lieu de naissance de leur fille est un premier indice pour localiser leur union.
+
+### Betting et Saint-Avold · Catherine Foltz, n° 37
+
+[Deux Catherine](https://www.filae.com/search?ln=Foltz&fn=Catherine&ffn=Jean&mfn=Catherine&mln=Davalion&sy=1805&ey=1844&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1) ressortent en 1808 et 1810 avec les critères Jean Foltz et Catherine Davalion. Comparer [le mariage avec Nicolas Muller](https://www.filae.com/search?ln=Foltz&fn=Catherine&pln=Muller&pfn=Nicolas&ffn=Jean&mln=Davalion&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1), qui renvoie à 1810, et [celui avec François Muller](https://www.filae.com/search?ln=Foltz&fn=Catherine&ffn=Jean&mfn=Catherine&pln=Muller&pfn=François&mln=Tavaillon&sy=1842&ey=1842&lon=6.70402&lat=49.10465&gid=2981492&fc=PPL&di=2991627&ri=11071622&pn=Saint-Avold%2C+Moselle%2C+Grand+Est%2C+France&pf=1) le 27 avril 1842 à Saint-Avold. La liste familiale propose 1808 pour la seconde. Contrôler aussi le 8 décembre 1806 proposé par Édouard Jacobs. L’index signale cette année-là un Jean Nicolas. Relever les témoins et vérifier les décès avant de conclure à deux sœurs.
 
 ### Saint-Avold et Morsbach · Pierre Muller, n° 72
 

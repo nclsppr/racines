@@ -3045,6 +3045,30 @@ relations.extend([
  (974465, 908, 'Frère possible', 'Sœur possible', 'BIS6 BIS10 BIS13'),
 ])
 
+# Les Foltz de Betting et les familles des sœurs de Willy. Le premier mariage de Jean Jules reste distinct.
+people.extend([
+ (974476, 37, True, 'Anne', 'FOLTZ', 'F', ('1805', ''), None, '', 'BTF11', 'Naissance signalée en 1805 avec les critères Jean Foltz et Davalion à Betting. Vérifier le registre.'),
+ (974477, 37, True, 'Jean Nicolas', 'FOLTZ', 'M', ('1806', ''), None, '', 'BTF11', 'Ne pas confondre avec Nicolas, signalé en 1812.'),
+ (974478, 37, True, 'Catherine', 'FOLTZ', 'F', ('1810', ''), None, '', 'BTF6 BTF7 BTF18', 'Épouse possible de Nicolas Muller. La Catherine de 1808 pourrait être sa sœur. Comparer les deux actes de naissance et les deux mariages.'),
+ (974479, 37, True, 'Anne Marie', 'FOLTZ', 'F', ('1811', ''), None, '', 'BTF11', 'Filiation à vérifier au registre. L’index signale une naissance en 1811.'),
+ (974480, 37, True, 'Nicolas', 'FOLTZ', 'M', ('1812', ''), ('1812', ''), '', 'BTF11 BTF12', 'Deux mentions sous les mêmes filtres, naissance et décès en 1812. Un seul enfant compté ici sous réserve du contrôle des actes.'),
+ (974481, 37, True, 'Suzanne', 'FOLTZ', 'F', ('1814', ''), None, '', 'BTF11 BTF13', 'Un mot suit le prénom dans l’index. Il faut relire l’acte avant d’en tirer une conclusion sur son métier ou son nom.'),
+ (974482, None, False, 'Nicolas', 'MULLER', 'M', ('1812', ''), None, '', 'BTF7 BTF8', 'Un mariage ressort avec le filtre Catherine Foltz. Aucune parenté établie avec François Muller.'),
+ (974483, None, False, 'Jean Jacques', 'KREUZ', 'M', ('1900', 'Allemagne'), None, '', 'PJE6 PJE5 PJE19 D', 'Jacob dans la famille. Un mariage avec le critère Pieper renvoie à Jean Jacques. Vérifier son lieu de naissance et ses prénoms sur l’acte.'),
+ (974484, 974367, True, 'Madeleine Charlotte', 'KREUZ', 'F', ('18 FEB 1927', 'Merlebach'), ('20 DEC 2011', 'Sarralbe'), '', 'PJE7 BREI2011 PJE18 C D', 'La famille nomme Madeleine. Le relevé avec Jean Jacques et Pieper pour parents donne les deux prénoms et l’année. Vérifier la filiation au décès n° 89 de Sarralbe.'),
+ (974485, None, False, 'Jean Jules', 'MENEGHETTI', 'M', ('ABT 1910', ''), None, '', 'PJE1 PJE2 PJE3 PJE4 PJE19 D WRF2 WRF3 WRF4 WRF5 WRF8', 'Jean Jules dans W06 et Hans dans W12. Le relevé d’un autre mariage donne un Jean Jules né en Allemagne en 1910. Cette identification, celle de l’apprenti et celle du marchand de radios restent à vérifier séparément.'),
+ (974486, 974369, True, 'Liliane Brigitte Jeanne', 'MENEGHETTI', 'F', ('26 OCT 1936', 'Merlebach'), ('17 SEP 2002', 'Cocheren'), '', 'PJE4 CRE02 C D', 'Le tableau familial situe Liliane parmi les enfants du premier mariage de Jean Jules. Dates identiques dans le fichier des décès. Cocheren n° 44.'),
+ (974487, 974369, True, 'Jean Jacques Alexandre', 'MENEGHETTI', 'M', ('24 JUN 1939', 'Merlebach'), ('18 MAR 2002', 'Freyming-Merlebach'), '', 'CRE02 C D', 'Jeannot dans la famille. Le jour de naissance et l’année du décès concordent avec le fichier Insee, acte n° 88. Son père reste à vérifier dans l’acte.'),
+ (974488, None, False, 'Charles', 'BECHTEL', 'M', ('1894', 'Bas-Rhin'), None, '', 'PJE8 PJE9 PJE16 PJE17 PJE19 D VS73', 'Karl pour la famille. Un arbre avance un mariage dans le Bas-Rhin et un décès dans les Vosges. Un Charles né le 5 novembre 1894 à Mothern meurt le 27 février 1973 à Boulay-Moselle, n° 16. Lieu de décès en désaccord. Ne pas attribuer ce décès sans preuve.'),
+])
+unions.extend([
+ (974366, 974482, 974478, None, None, 'BTF7 BTF8 BTF18'),
+ (974367, 974483, 901004, None, None, 'PJE5 PJE6 PJE19 D'),
+ (974368, 974485, 901006, None, None, 'PJE1 PJE2 PJE19 D'),
+ (974369, 974485, None, None, None, 'PJE4 C D'),
+ (974370, 974488, 901001, None, None, 'PJE8 PJE16 PJE17 PJE19 D'),
+])
+
 # Deux Elisabeth possibles. Seul l’acte de 1831 attribue des parents à l’enfant.
 people.extend([
  (974220,974320,False,'Elisabeth','MOHR','F',('16 MAY 1831','Schwarzenholz (Sarre)'),None,'','SM1831','Née à neuf heures du matin, déclarée à quinze heures par son père. Elle aurait eu 27 ans et 18 jours à la naissance de Jacob, dont la mère est dite âgée de 26 ans. Identité possible, à vérifier.'),

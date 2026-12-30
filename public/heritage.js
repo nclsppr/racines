@@ -90,7 +90,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Treize histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Quatorze histoires à découvrir">
+ <a href="#heritage-noel"><span>1926</span>Combien pèse Noël chez les Pieper&nbsp;? Une piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-bisping"><span>1740</span>Trois Christophe et une signature sur une piste de Liliane ${ic('arrow')}</a>
  <a href="#heritage-hebams"><span>1858</span>La sage-femme qui relierait Lucien et Yvette ${ic('arrow')}</a>
  <a href="#heritage-marcus"><span>1668</span>Deux dates cachées dans un titre, une piste côté Yvette ${ic('arrow')}</a>
@@ -139,12 +140,20 @@ function heritagePage(){
  <p class="h-digital">Elles ont quatre ans quand la mairie fait paraître une annonce pour une école de huit classes à Sainte-Barbe. Dans le journal du 29 juin 1932, descendez tout en bas de la page, au ${heritagePassage('ecolesaintebarbe','lot n° 12')}. Quelqu’un va devoir livrer et installer le mobilier des écoliers.</p>
  <p>Le <button class="h-link" data-photo="8">9 juin 1941</button>, les deux filles se retrouvent en blanc, à treize ans, sur la photo de communion de Merlebach. Cette fois, la date est écrite en gros, sur un panneau posé aux pieds du premier rang.</p>
  <p>Onze ans après, un mercredi d’août, Yvette épouse Willy. Or le père de Micheline, Auguste, est le grand frère de Willy. À vingt-quatre ans, Yvette devient donc la tante de sa camarade de classe. Quelqu’un dans la famille a tenu à le préciser, entre parenthèses, sous les deux noms de la photo de classe.</p>
+ <h3 class="h-digital" id="heritage-noel" tabindex="-1">Combien pèse Noël chez les Pieper&nbsp;?</h3>
+ <p class="h-digital">Le 4 septembre 1926, Noël tient déjà une colonne dans le journal du commerce. Willy fête ses douze ans cette année-là. À Sarrelouis, le grand magasin fondé par Ludwig Pieper, ${heritagePassage('ludwigpieper','son oncle présumé')}, figure en plein milieu de la liste.</p>
+ <p class="h-digital">Pour savoir ce que la maison pourra faire venir d’Allemagne sans payer de droits de douane, descendez la colonne jusqu’au numéro <strong>657</strong>. Puis reprenez le même numéro trois samedis plus tard.</p>
+ ${poidsNoel()}
+ <p class="h-digital">Entre les deux samedis, la maison a perdu 44 kilos sur le papier. Combien de boîtes sont arrivées au magasin&nbsp;? La réponse a peut-être tenu dans la poche d’un transporteur. À chaque passage, ${heritageLink('PLU84','le douanier inscrivait sur un certificat')} le poids qui venait de passer et ce qu’il restait à importer.</p>
+ <p class="h-digital">${heritagePassage('noelpieper1926','Retrouver les listes et l’accord de 1926')} · ${heritagePassage('aventpieper','Feuilleter les réclames de l’Avent de 1953')}</p>
  <h3 class="h-digital" id="heritage-bremen" tabindex="-1">Quel Ludwig Pieper part pour New York&nbsp;?</h3>
  <p class="h-digital">Le 9 juillet 1936, sur la liste du paquebot <i>Bremen</i>, on lit le nom d’un négociant de Sarrelouis, Ludwig Pieper. Serait-ce ${heritagePassage('ludwigpieper','le fondateur du grand magasin')}, l’oncle présumé de Willy&nbsp;?</p>
  ${photoBremen()}
  <p class="h-digital">À la ${heritageLink('PLU30','ligne 2-10')}, le voyageur a 36 ans. Dans la case réservée à sa famille, un prénom, <strong>Meta</strong>. C’est sa femme. Or le fondateur, lui, a environ 80 ans et sa femme s’appelle Johanna.</p>
  <p class="h-digital">Pour joindre Meta, Ludwig donne le 8 Kaiser-Friedrich-Ring. Deux ans plus tard, ${heritageLink('PLU37','le journal imprime cette même adresse')} à côté du nom du grand magasin Ludwig Pieper. Après la guerre, le boulevard change de nom. On retrouve ${heritagePassage('susannepieper','deux commerçants Pieper au numéro 8')}, Jakob et Ludwig. Et si notre voyageur était ${heritagePassage('bremen','celui que le registre de 1920 appelle «&nbsp;Ludwig le jeune&nbsp;»')}&nbsp;?</p>
  <p class="h-digital">Comme point de contact à New York, Ludwig a donné l’hôtel New Weston. Cet été-là, à l’angle de Madison Avenue et de la 50ᵉ Rue, on propose ${heritageLink('PLU35','la chambre à quatre dollars')}. La réclame vante la salle à manger climatisée. Reste à savoir si Ludwig y est descendu.</p>
+ <p class="h-digital">Le 11 juillet, la chronique maritime situe le <i>Bremen</i> au large de ${heritageLink('PLU88','Bishop Rock')}. Deux ans plus tard, l’<i>Europa</i>, sur la liste duquel figure un Jakob Pieper de Sarrelouis, passe devant ${heritagePassage('bishoprock','le même phare')}. Les deux fois, il reste quatre jours de mer jusqu’à New York.</p>
+ <p class="h-digital">Pour retrouver Jeanne, la petite sœur de Willy, il suffit de revenir ${heritagePassage('jeannepieper','aux prénoms de son mari')}. La famille l’appelle Hans. À Merlebach, un Jean du même nom vend ${heritagePassage('radiola','un tourne-disques en forme de valise')}. Un détail rapproche ce marchand d’un apprenti électricien de Thionville.</p>
  <p class="h-digital">À Sarrelouis, le souvenir qu’une habitante a gardé des fondateurs est celui d’un petit poêle à charbon. Elle a raconté à Florian Russi que Johanna et Ludwig l’emportaient au marché pour s’y réchauffer tous les deux.</p>
  <p class="h-digital">${heritagePassage('cartespieper','Au dos d’une carte de l’école de filles')}, entre les mots d’un message en français, on peut encore lire le nom de l’éditeur, Ludwig Pieper.</p>
  <p class="h-digital">À Sarrebruck, le ${heritagePassage('ludwigpieper','fonds Schleiden')} signale une photo de groupe prise vers 1920. Les propriétaires du magasin et leurs employés, peut-être. La légende ne donne aucun nom. Il reste à voir le cliché.</p>
