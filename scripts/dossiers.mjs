@@ -69,6 +69,14 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       if(a.id)assert(P[a.id]);
       if(a.dossier)assert(dossiers[a.dossier[0]].sections[a.dossier[1]],a.q);
     }
+    assert.deepEqual(dossiers.muller.sections[passagesDirects.bernardprintz[1]][2].slice(0,3),['PMT1','PMT2','PMT3']);
+    assert(suitePieper[67]&&pieperVoyages(67).includes('47 fois sur 48'));
+    assert.deepEqual(vente1939.map(r=>r[0]),[1,2,3,4,5,6,7,8,9,10,12,14]);
+    assert(vente1939.every(r=>r.length===9&&r.every(Number.isInteger)));
+    assert.deepEqual(vente1939[0],[1,165,150,165,150,154,140,143,130]);
+    const écarts=vente1939.flatMap(r=>[1,3,5,7].map(c=>[r[0],(c+1)/2,r[c],r[c+1]]));
+    assert.deepEqual(écarts.filter(([, ,m,f])=>10*m!==11*f),[[14,2,340,310]]);
+    assert(pieperVoyages(66).includes(e(S.PLU127.url)));
     assert(suitePieper[66]&&pieperVoyages(66).includes('Keuth'));
     assert(suitePieper[65]&&pieperVoyages(65).includes('433 pas-'));
     assert(received.get(3)==='PSG1'&&!openRequests.some(r=>r[0]===3));
@@ -127,6 +135,10 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.equal(finsMaquis.map((fin,i)=>fin==='09-13'?i+1:null).filter(Boolean).join(','),'1,2,4,6,7,9,10,11,12,13');
     assert(maquis.includes('10 lignes sur 16')&&maquis.includes('eugene">11</li>')&&maquis.includes('Courvoisier'));
     for(const ref of ['FFI52A','FFI52M','FFI52G','FFI52S'])assert(maquis.includes(e(S[ref].url)));
+    assert(article.includes('href="#heritage-bernard"')&&article.includes('id="heritage-bernard"'));
+    assert(article.includes(e(S.PMT1.url))&&article.includes(e(S.PMT2.url)));
+    assert(article.includes('href="#heritage-comptoir"')&&article.includes('id="heritage-comptoir"'));
+    assert(article.includes('82,50')&&article.includes(e(S.PLU125.url)));
     assert(article.includes('href="#heritage-bremen"')&&article.includes('id="heritage-bremen"'));
     assert(article.includes(images.bremen1929)&&article.includes('Bild 102-01055'));
     for(const [name,section,ref] of [['bremen',54,'PLU30'],['europapieper',55,'PLU32'],['diplomepieper',56,'PLU51'],
@@ -391,7 +403,7 @@ for(const [alias,keys] of Object.entries({
   deuxsecretaires:['FKU3','BMP6'],medaillemarguerite:['FKU4','FKU5','DU4'],
   noelpieper1926:['PLU75','PLU83','PLU84'],aventpieper:['PLU81'],susanne1964:['PLU78','PLU79'],
   bishoprock:['PLU88','PLU89','PLU91','PLU92'],capnord:['PLU32','PLU100','PLU101','PLU102','PLU104','PLU107'],
-  jeannepieper:['PJE19','PJE2'],jeannot:['CRE02'],paulakreuz:['PJE7'],mariabechtel:['PSG5','PSG6','PJE16','VS73'],signaturespieper:['PSG1','PSG2','PSG5'],organisteweber:['PSG2','PSG7'],demijournee:['PLU112','PLU117','PLU118'],
+  jeannepieper:['PJE19','PJE2'],jeannot:['CRE02'],paulakreuz:['PJE7'],mariabechtel:['PSG5','PSG6','PJE16','VS73'],signaturespieper:['PSG1','PSG2','PSG5'],organisteweber:['PSG2','PSG7'],demijournee:['PLU112','PLU117','PLU118','PLU127'],bareme1939:['PLU122','PLU123','PLU124','PLU125','PLU126'],
   pieper1916:['PJE11','PJE12','PJE13'],elisemerlebach:['PJE10'],deuxfoltz:['BTF6','BTF7','BTF10'],
   apprentiferblantier:['PPM1','PPM18','PPM19'],assesseur:['PPM25','PPM27'],
   cinemakraemer:['PPM20','PPM23'],toitsmerlebach:['PPM29'],

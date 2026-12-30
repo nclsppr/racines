@@ -1301,6 +1301,13 @@ relative_death_refs.update({965909:['TYS18'],965920:['TYS30']})
 relative_birth_refs.update({960055:['CRE46','CF3','CRE02'],968032:['ROS32','PPI99']})
 relative_birth_refs[974280]=['PLU53']
 relative_death_refs[974280]=['PLU52','PLU53']
+# Les dates des déclarations parisiennes suivent les décès d’un jour.
+relative_birth_refs[902107]=['PMH17','PMH18','M11']
+relative_birth_refs[902136]=['PMH64','PMH17','PMH50']
+relative_birth_refs[902113]=['PMH19','PMH20']
+relative_death_refs[902107]=['PMT2']
+relative_death_refs[902136]=['PMT1']
+relative_death_refs[902113]=['PMH20']
 relative_birth_refs[902122]=['PMH47']
 relative_birth_refs[960138]=['PFD23','PFD22']
 relative_death_refs[960138]=['PFD23','PFD4']
@@ -1561,6 +1568,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Hospitalisation')
         text_line(2,'NOTE','Hôpital mixte, fracture du troisième orteil droit. P 23019 donne le numéro 25 et P 13806 le 251.')
     if i==974452:occupation(job,['BIS1'],'6 SEP 1740')
+    elif i==902107:
+        occupation('Cloutier',['PMH17','PMH18'])
+        occupation('Journalier',['PMT1','PMT2'],'','Paris 20ᵉ')
+    elif i==902136:occupation(job,['PMT1'],'1891','Paris 20ᵉ')
     elif i==974264:occupation(job,['MLD19','MLD20'])
     elif i==974562:occupation(job,['MLD47'],'1950')
     elif i==974563:occupation(job,['MLD43'],'1950')

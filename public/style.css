@@ -1817,3 +1817,22 @@ main :focus:not(:focus-visible){outline:none}
  .jo-meres>a{gap:7px 5px}
  .jo-points{gap:4px}
 }
+/* Sarrelouis, 1939 */
+.heritage .h-comptoir,.vente-1939{margin:24px auto;color:var(--ink);font:400 16px/1.45 Barlow,Arial,sans-serif;font-variant-numeric:tabular-nums;text-align:left}
+.heritage .h-comptoir{background:var(--raised);border-radius:8px;padding:clamp(12px,3vw,24px)}
+.heritage .h-comptoir figcaption,.heritage .h-comptoir small{display:block;color:var(--muted);font:400 15px/1.4 Barlow,Arial,sans-serif;margin:0}
+.heritage .h-comptoir strong{display:block;margin:16px 0 6px}
+.heritage .h-comptoir>div{display:grid;grid-template-columns:4.7em 1fr 3em;gap:6px;align-items:center;padding:2px 0}
+.heritage .h-comptoir i{height:11px;background:var(--muted);border-radius:0 2px 2px 0}
+.heritage .h-comptoir>div:nth-last-of-type(-n+2) i{background:var(--link)}
+.heritage .h-comptoir b{text-align:right}
+.heritage .h-comptoir small{margin-top:16px}
+.vente-1939 figcaption strong{display:block;font:600 30px/1.2 var(--big);color:var(--link);margin-bottom:6px}
+.vente-1939 details{border-top:1px solid var(--line);margin:0}
+.vente-1939 summary{color:var(--link);cursor:pointer;padding:12px 0;font-weight:600}
+.vente-1939 table{width:100%;border-collapse:collapse;font:inherit;margin:0 0 12px}
+.vente-1939 td,.vente-1939 th{text-align:right;border-top:1px solid var(--line);padding:4px 0}
+.vente-1939 th:first-child{text-align:left}
+.vente-1939 .exception>*{background:var(--raised);color:var(--link);font-weight:600}
+.vente-1939>a{display:inline-flex;align-items:center;color:var(--link);gap:6px;min-height:44px}
+@media(max-width:390px){.vente-1939 table{font-size:14px}.heritage .h-comptoir{font-size:15px}}

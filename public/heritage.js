@@ -10,6 +10,18 @@ const heritagePassage=(key,label)=>{
  return `<button class="h-link" data-dossier="${book}" data-section="${i}">${label}</button>`;
 };
 
+function premierSalaire(){
+ const [,,,homme,femme]=vente1939[0];
+ const ligne=(libellé,n)=>`<div><span>${libellé}</span><i aria-hidden="true" style="width:${100*n/homme}%"></i><b>${String(n/2).replace('.5',',50')}</b></div>`;
+ return `<figure class="h-digital h-comptoir">
+   <figcaption>Sarrelouis en 1939 · En reichsmarks</figcaption>
+   <strong>Allocation commune aux filles et aux garçons</strong>
+   ${ligne('1ʳᵉ année',40)}${ligne('2ᵉ année',60)}${ligne('3ᵉ année',80)}
+   <strong>Première année à la vente ou à la caisse</strong>
+   ${ligne('Femmes',femme)}${ligne('Hommes',homme)}
+   <small>Le barème du commerce de détail, groupe A. Un ${heritageLink('PLU126','accord particulier')} pouvait abaisser le minimum pour éviter un licenciement après l’apprentissage. Les salaires versés chez Pieper restent inconnus.</small>
+ </figure>`;
+}
 // A child's wedding field describes their parents. Sosa slots can repeat.
 // Reject imprecise dates, invalid calendar days and inconsistent duplicates.
 function heritageWeddings(records){
@@ -90,7 +102,7 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Vingt-deux histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Vingt-quatre histoires à découvrir">
  <a href="#heritage-freres"><span>1934</span>La médaille de Joseph et les neuf enfants du palmarès, une piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-tramway"><span>1950</span>Le grand-père de l’étage au-dessus, une piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-roue"><span>1906</span>Le moulin, la grande roue et les poupées, une piste côté Yvette ${ic('arrow')}</a>
@@ -108,9 +120,11 @@ function heritagePage(){
  <a href="#heritage-rosa"><span>1796</span>Sœur Rosa et l’abbaye épargnée ${ic('arrow')}</a>
  <a href="#heritage-coffre"><span>1798</span>Le coffre et le jeu du rideau, une piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-soeurs"><span>1887</span>Deux sœurs épousent deux frères, une piste côté Yvette ${ic('arrow')}</a>
+ <a href="#heritage-bernard"><span>1891</span>Les deux Bernard du 4 rue de la Chine, une piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-bremen"><span>1936</span>Quel Ludwig Pieper part pour New York&nbsp;? Une piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-lea"><span>1936</span>La tante et la nièce, 193 jours d’écart. Une piste côté Liliane ${ic('arrow')}</a>
 
+ <a href="#heritage-comptoir"><span>1939</span>Le premier salaire d’une vendeuse à Sarrelouis, une piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-august"><span>1944</span>Les 90 000 bouchons d’August, une piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-lucien"><span>1962</span>Lucien remonte. Ses camarades refusent de descendre ${ic('arrow')}</a>
  <a href="#heritage-trevisse"><span>1982</span>Le pinceau noir de Trévisse ${ic('arrow')}</a>
@@ -140,6 +154,11 @@ function heritagePage(){
  <p class="h-digital">Suzanne Michel, l’arrière-grand-mère de Willy du côté des Pieper, était couturière à Sarrelouis. Son père Antoine était cordonnier. Et Christian, le père présumé de son mari Joachim Pieper&nbsp;? Les généalogistes en font un autre cordonnier, à Lenzen sur l’Elbe. On espérait le reconnaître à son métier. Puis on a ouvert un livre de 1804 et lu, au milieu d’une longue liste, ${heritagePassage('christianpieper','«&nbsp;45 Schuster&nbsp;»')}. Quarante-cinq cordonniers pour 2&#8239;095 habitants.</p>
  ${heritageProof('La couturière et les cordonniers de Lenzen','SAL1 P1 P2 PLZ1 PLZ2 PLZ15 PLZ13 PLZ14')}
  ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM32 PPM33 PPM2 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
+ <h3 class="h-digital" id="heritage-bernard" tabindex="-1">Un mot de quatre lettres</h3>
+ <p class="h-digital">Du côté de Marguerite Muller, la mère de Willy, une piste nous mène à Paris. François Muller, le grand-père de Marguerite, avait vraisemblablement un frère prénommé Bernard. En 1891, Bernard et son fils habitaient tous deux rue des Amandiers. Le père était journalier, le fils vernisseur. Ils s’appelaient tous les deux Bernard Muller.</p>
+ <p class="h-digital">En haut à droite du ${heritageLink('PMT1','registre de 1891')}, le 24 décembre, le nom du fils. En haut à gauche de celui ${heritageLink('PMT2','de 1898')}, le 25 août, le nom du père. Dans les deux actes, on retrouve Saint-Avold, leur ville natale, et la même adresse de décès, le 4 rue de la Chine. C’était ${heritageLink('PMT3','l’hôpital Tenon')}.</p>
+ <p class="h-digital">Dans chaque acte, juste après l’adresse, on lit «&nbsp;hier&nbsp;». Il a fallu reculer d’un jour ${heritagePassage('bernardprintz','les deux dates dans l’arbre')}. Le vernisseur est mort le 23 décembre 1891, son père le 24 août 1898.</p>
+ ${heritageProof('Le père et le fils à Paris','PMT1 PMT2 PMT3 PMH17 PMH18 PMH19 PMH20 PMH64 M11')}
  </section>
 
  <section class="h-leaf" id="chapitre-1">
@@ -168,6 +187,13 @@ function heritagePage(){
  <p class="h-digital">${heritagePassage('cartespieper','Au dos d’une carte de l’école de filles')}, entre les mots d’un message en français, on peut encore lire le nom de l’éditeur, Ludwig Pieper.</p>
  <p class="h-digital">À Sarrebruck, le ${heritagePassage('ludwigpieper','fonds Schleiden')} signale une photo de groupe prise vers 1920. Les propriétaires du magasin et leurs employés, peut-être. La légende ne donne aucun nom. Il reste à voir le cliché.</p>
  <p class="h-digital">À Sarrelouis, le magasin servait même d’adresse aux voisins. Pour Noël, un chausseur proposait des chaussons bien chauds. Où aller les essayer&nbsp;? Dans ${heritagePassage('noelpieper','deux réclames à un an d’intervalle')}, la ville change de nom. Le magasin d’en face reste le même.</p>
+ <h3 class="h-digital" id="heritage-comptoir" tabindex="-1">Après trois ans à égalité</h3>
+ <p class="h-digital">Ludwig Pieper, le fondateur du grand magasin de Sarrelouis, était peut-être l’oncle de Willy. Le 14 février 1939, un certain ${heritageLink('PLU116','J. Pieper')}, probablement Jakob, assiste à une réunion de commerçants à Sarrebruck. Peut-on donner à tout le personnel le ${heritagePassage('demijournee','mercredi après-midi')} libre&nbsp;?</p>
+ <p class="h-digital">Quatre jours plus tôt, le journal du commerce soulevait ${heritageLink('PLU127','une objection très pratique')}. Si toutes les boutiques ferment ensemble, où les vendeuses feront-elles leurs courses&nbsp;?</p>
+ <p class="h-digital">Dans le numéro de janvier, il suffit de tourner une page pour voir ce qui attend une jeune fille au bout de son apprentissage. Page 34, ${heritageLink('PLU124','une seule colonne')} pour elle et son camarade. Page 33, pour le même travail à la caisse, ${heritageLink('PLU125','deux colonnes')}.</p>
+ ${premierSalaire()}
+ <p class="h-digital">Ces sept marks cinquante d’écart, on les retrouve aussi à Sarrebruck. En tout, ${heritagePassage('bareme1939','47 des 48 comparaisons')} donnent exactement 10&nbsp;% de plus aux hommes. La seule exception se cache tout en bas du tableau, dans la catégorie de Sarrelouis.</p>
+ ${heritageProof('Les deux colonnes et la demi-journée de repos','PLU122 PLU123 PLU124 PLU125 PLU126 PLU112 PLU16 PLU113 PLU116 PLU127 PLU117')}
  <p class="h-digital">En 1939, plus d’un an après la mort du fondateur, ${heritagePassage('diplomepieper','le grand magasin reçoit un diplôme du régime nazi')}. Le document désigne l’entreprise. Il ne permet pas de savoir qui était présent à la cérémonie.</p>
  <p class="h-digital">Un bail de 1925 entre la maison Ludwig Pieper et un négociant de Dillingen, Eugen Levy, a laissé une autre trace. Après la guerre, ${heritagePassage('jeannelevy','Eugen et sa femme Johanna')} demandent la restitution de deux biens. Face à eux, ${heritagePassage('susannepieper','Susanne, la veuve de Franz Pieper')}. Nous n’avons pas encore la décision.</p>
  <p class="h-digital">Après la guerre, le jeune ${heritageLink('PLU10','Florian Russi')} allait parfois chez Pieper rien que pour prendre l’ascenseur. Il fallait faire la queue. Un monsieur aux cheveux gris actionnait les leviers, appuyait sur les boutons et annonçait les étages. Le magasin faisait vivre bien des familles de sa classe. Plusieurs pères y travaillaient, et plus de mères encore.</p>

@@ -610,8 +610,8 @@ dossiers.muller = {
      'Les arbres de Roland Berthe et d’Édouard Jacobs donnent à Pierre Muller et Catherine Mathieu sept enfants nés à Saint-Avold de 1816 à 1828. Après François viennent Magdeleine, Bernard, Marguerite, Gaspard, Marie Anne, puis une seconde Marguerite. La première, née en 1822, aurait épousé le maçon Jean Besier en 1854. La plus jeune serait morte le 31 octobre 1831, quatre jours avant ses trois ans. Les deux actes de naissance restent à comparer.',
      ['M11','PMH3','PMH14','PMH17','PMH21','PMH22','PMH23','PMH24','PMH27']],
     ['Deux Bernard Muller à Paris',
-     'Le cloutier Bernard Muller, né en 1820, aurait épousé Marguerite Printz à Saint-Avold le 27 janvier 1857. Les généalogies leur attribuent dix enfants. Le deuxième porte le prénom du père. À Paris, les décès proposés pour les deux Bernard sont séparés de près de sept ans. Celui du 24 décembre 1891 concernerait le fils, né en 1858, celui du 25 août 1898 le père. Vérifier les filiations dans les deux actes. Deux filles du couple portent aussi le même prénom, Marie. La première serait née et morte le 23 janvier 1873, la seconde aurait vécu de 1876 à 1879.',
-     ['PMH17','PMH18','PMH19','PMH20','PMH50','PMH63','PMH64','PMH65','PMH66','PMH67','PMH68','PMH69','PMH70','PMH71','PMH72']],
+     'Le 24 décembre 1891, à Paris, on déclare la mort de Bernard Muller. Le 25 août 1898, même quartier, même nom, même adresse de décès. Dans les deux actes, un mot nous fait reculer d’un jour sur le calendrier. C’est « hier ». Le premier Bernard était vernisseur, le second, son père, journalier. Tous deux étaient nés à Saint-Avold. En 1891, ils habitaient rue des Amandiers. Le 4 rue de la Chine, où ils sont morts, était l’adresse de l’hôpital Tenon.',
+     ['PMT1','PMT2','PMT3','PMH17','PMH18','PMH19','PMH20','PMH50','PMH63','PMH64','PMH65','PMH66','PMH67','PMH68','PMH69','PMH70','PMH71','PMH72']],
   ["De Pierre Louis à Philipp Luy","Quand Marie Louis épouse Jean Kieffer à Hestroff en 1796, sa mère Anne Gelminger est déjà morte selon les arbres. Son père Pierre, couvreur de paille, aurait été baptisé le 10 février 1733 à Kerprich, aujourd’hui Hemmersdorf. Le père de ce Pierre est appelé Pierre Philippe Louis par Jean-Pierre Conter, Philipp Luy par Jean-Marie Stourm. La naissance à Rammelfangen le 9 décembre 1705 et le baptême à Ihn le lendemain permettent de les rapprocher. Une généalogie qui cite les familles 851 et 853 du livre de Hans-Gerd Dauster propose Paul Ludwig et Barbara Lanio comme parents. Pour contrôler le passage d’un village à l’autre, il faut lire le mariage de Pierre et Anne du 11 mai 1756 à Hestroff.",["PRHL42","PRHL1","PRHL3","PRHL8","PRHL5","PRHL9","PRHL10","PRHG4","PRHG7","PRHG9"]],
   ["Une dette de quatre ans à Vaudrevange","Du côté d’Anne Catherine Grevers, épouse de Philipp Louis, une piste mène à Anna Maria Geel. Veuve de Ludwig Hardt, elle aurait épousé Leonhard Graeber en 1704 à Großhemmersdorf. Les arbres donnent à son père Anton un père nommé Philipp Gehl et un grand-père nommé Peter. Ce dernier apparaît sous la forme Peter Geel dans un extrait du tabellionage du 12 octobre 1624. Boucher et bourgeois de Wallerfangen, aujourd’hui Vaudrevange en français, il reconnaît avec plusieurs autres personnes une dette de 473 francs. Des parcelles de Lisdorf sont engagées pour quatre ans. Hans-Martin Rupp et Stefan Graf reproduisent le même extrait, tome II, n° 1655. Il éclaire le métier de Peter. Pour vérifier le lien avec Philipp, il faudra consulter d’autres pièces.",["PRHL2","PRHL6","PRHL11","PRHL12","PRHL13","PRHL16","PRHL22","PRHL23","PRHL24","PRHL30","PRHG6"]],
   ["Deux générations de tonneliers à Lisdorf","Les livres de familles cités par Hans-Martin Rupp et Stefan Graf suggèrent que Peter Gehl était fils de Ruprecht, tonnelier et maire de Lisdorf, et d’Anna Altmaier. Le père présumé de Ruprecht, Hans, aurait participé le 25 février 1557 à la fondation de la corporation des tonneliers. La notice le nomme Gelen Hans. Un autre Hans, mort en 1526, est donné pour son père. Les dates de naissance proposées, vers 1490 et vers 1500, les sépareraient de dix ans seulement. Ce dernier lien reste hors de l’arbre.",["PRHL23","PRHL24","PRHL31","PRHL32","PRHL33","PRHL37","PRHL43","PRHL45"]],
@@ -2530,7 +2530,7 @@ dossiers.sarrelouis={
   ["Des forges de Rosselange aux familles de Rombas", [[19, "Trois fois Valérie"], [20, "Marie Michel à Ravensbrück"], [21, "Le matricule 7078"], [22, "Le mariage de Riche"], [23, "Catherine et Pauline"]]],
   ["De Valognes à Thionville, les trois mariages d’Anne Hentz", [[24, "Charlotte à Valognes"], [25, "Reine Françoise, cinq mois"], [26, "Deux Nicolas à Thionville"], [27, "La veuve de Pierre Marie"], [28, "Une naissance à Souilly"], [29, "La pièce lue à Metz"], [30, "Le frère du marié"], [31, "De Thionville au Sig"]]],
   ["Les Pieper dans les registres et les annuaires de Sarrelouis", [[32, "La mère d’Auguste"], [33, "La boutique de 1911"], [34, "Les habitants de 1927"], [53, "Le 59 de la Stummstraße"]]],
-  ["Les vitrines et les voyages", [[61,"Les jouets de Noël"],[62,"Trois dimanches de l’Avent"],[63,"Susanne au numéro 2"],[64,"Le phare de Bishop Rock"],[65,"Les passagers du cap Nord"],[66,"La demi-journée de repos"]]],
+  ["Les vitrines et les voyages", [[61,"Les jouets de Noël"],[62,"Trois dimanches de l’Avent"],[63,"Susanne au numéro 2"],[64,"Le phare de Bishop Rock"],[65,"Les passagers du cap Nord"],[66,"La demi-journée de repos"],[67,"Le salaire d’une vendeuse"]]],
   ["Du magasin de Sarrelouis aux paquebots de Brême", [[54, "Le prénom de Meta"], [55, "Deux voyages de Jakob ?"], [56, "Le diplôme de 1939"], [57, "Les deux distinctions de Hans"], [58, "Les cinq lignes de 1953"], [59, "Jeanne et Eugène Levy"], [60, "Les cartes postales"]]],
   ["Les parents d’Anna Maria Müller et la ville de 1846",[[35,"Le mariage de 1821"],[36,"Christina et Gertrude Bommersbach"],[37,"Ludwig en 1896"],[38,"La liste des habitants"]]],
   ["Sur les traces du père de Joachim Pieper", [[39, "Deux registres pour 1793"], [40, "Le mariage du cordonnier"], [41, "Une mariée et une mère à Köpernitz"], [42, "Les changements de volume"]]],
@@ -2602,7 +2602,8 @@ dossiers.sarrelouis={
   ["Une commerçante au numéro 2", "De quelle boutique Susanne Pieper était-elle propriétaire en 1953 ? Onze ans après, l’annuaire la dit commerçante et donne le 2 de la Französische Straße. C’est exactement l’adresse qu’imprimait la maison Franz Pieper dans ses annonces. Son identification à Susanne née Kunde, veuve de Franz, reste une hypothèse. Son lien avec Willy aussi.", ["PLU78", "PLU79", "PLU38", "PLU48", "PLU80", "PLU49", "PLU30", "PLU68"]],
   ["Au large du même phare", "Ludwig et Jakob Pieper, deux négociants de Sarrelouis dont le lien avec Willy reste à établir, ont laissé leur nom sur deux listes de passagers. À deux ans d’intervalle, les journaux de Brême permettent de suivre les deux paquebots jusqu’à New York. Entre l’Europe et l’Amérique, un point commun tient sur un rocher de 46 mètres sur 16.", ["PLU30", "PLU31", "PLU87", "PLU88", "PLU89", "PLU90", "PLU91", "PLU92", "PLU93", "PLU94", "PLU95", "PLU96", "PLU97"]],
   ["Un mot coupé en deux au cap Nord", "La parenté de Jakob Pieper avec Willy reste à établir. Pour suivre le bateau sur lequel ce négociant de Sarrelouis est inscrit en août 1939, ouvrez le Nidaros du 24 août. Dans la sixième colonne, la fin du mot « passagers » se lit avant son début. Remettez les deux lignes dans l’ordre et vous obtenez vraisemblablement 433 passagers. Deux autres journaux norvégiens ont chacun leur chiffre.", ["PLU32", "PLU98", "PLU99", "PLU100", "PLU101", "PLU31", "PLU102", "PLU103", "PLU104", "PLU105", "PLU106", "PLU107", "PLU108", "PLU109", "PLU110", "PLU111"]],
-  ["Le lundi matin ou le mercredi après-midi ?", "La parenté de Willy avec les Pieper du grand magasin reste à prouver. Le 14 février 1939, à Sarrebruck, les commerçants discutent du repos de leurs employés. Faut-il se relayer ou fermer tous ensemble, par exemple le lundi matin ou le mercredi après-midi ? Parmi les dix-sept membres consultatifs présents, on lit « J. Pieper ». Il s’agit probablement de Jakob, nommé au conseil de la chambre de commerce l’année précédente. Le procès-verbal ne lui attribue aucune prise de parole.", ["PLU112", "PLU16", "PLU113", "PLU114", "PLU115", "PLU116", "PLU117", "PLU118"]]
+  ["Le lundi matin ou le mercredi après-midi ?", "La parenté de Willy avec les Pieper du grand magasin reste à prouver. Le 14 février 1939, à Sarrebruck, les commerçants discutent du repos de leurs employés. Faut-il se relayer ou prendre tous la même demi-journée, par exemple le lundi matin ou le mercredi après-midi ? Parmi les dix-sept membres consultatifs présents, on lit « J. Pieper ». Il s’agit probablement de Jakob, nommé au conseil de la chambre de commerce l’année précédente. Le procès-verbal ne lui attribue aucune prise de parole.", ["PLU112", "PLU16", "PLU113", "PLU114", "PLU115", "PLU116", "PLU127", "PLU117", "PLU118"]],
+  ["Sept marks cinquante de différence", "À Sarrelouis, le grand magasin Pieper porte le nom de Ludwig, qui était peut-être l’oncle de Willy. Que pouvait espérer gagner une apprentie du quartier en 1939 ? Autant qu’un garçon pendant les trois ans de sa formation. Pour ses débuts à la vente ou à la caisse, le minimum prévu pour elle est de 75 reichsmarks. À la même place et au même échelon, celui d’un homme est de 82,50. Nous ignorons ce que la maison Pieper versait à son personnel.", ["PLU122", "PLU124", "PLU123", "PLU125", "PLU126"]]
  ]};
 
 dossiers.journaux={
@@ -2938,7 +2939,7 @@ const passagesDirects={
   soldatteterchen:['originesleydinger',193],
   noelpieper:['sarrelouis',52],pieperdillingen:['sarrelouis',53],
   noelpieper1926:['sarrelouis',61],aventpieper:['sarrelouis',62],susanne1964:['sarrelouis',63],bishoprock:['sarrelouis',64],capnord:['sarrelouis',65],
-  signaturespieper:['pieper',13],organisteweber:['pieper',14],demijournee:['sarrelouis',66],
+  signaturespieper:['pieper',13],organisteweber:['pieper',14],demijournee:['sarrelouis',66],bareme1939:['sarrelouis',67],
   jeannepieper:['pieper',7],paulakreuz:['pieper',8],jeannot:['pieper',9],mariabechtel:['pieper',10],pieper1916:['pieper',11],elisemerlebach:['pieper',12],
   davalion:['muller',29],deuxfoltz:['muller',30],enfantsfoltz:['muller',31],
   bremen:['sarrelouis',54], europapieper:['sarrelouis',55], diplomepieper:['sarrelouis',56], hanspieper:['sarrelouis',57], susannepieper:['sarrelouis',58], jeannelevy:['sarrelouis',59], cartespieper:['sarrelouis',60],
@@ -4101,7 +4102,7 @@ const suitePieper={
   56:['Les deux distinctions de Hans',57],57:['La propriétaire de 1953',58],
   58:['Jeanne et Eugène Levy',59],59:['Le bail de Dillingen',53],60:['Les deux Ludwig de Sarrelouis',8],
   61:['Trois dimanches pour les cadeaux',62],62:['Quelle boutique pour Susanne ?',63],63:['Les cinq lignes de 1953',58],
-  64:['Le cap Nord en 1939',65],65:['Les deux voyages de Jakob',55],66:['Le diplôme de 1939',56]
+  64:['Le cap Nord en 1939',65],65:['Les deux voyages de Jakob',55],66:['Le salaire d’une vendeuse',67],67:['Le diplôme de 1939',56]
 };
 // Numéros de la liste définitive, rubrique des jouets. Donnevert passe du n° 550 au n° 650.
 const jouetsSarrelouis=[
@@ -4169,7 +4170,51 @@ function phareBishop(){
   <figcaption><strong>À l’ouest des îles Scilly</strong>En remontant les étages du phare anglais, on trouve la réserve d’eau, les magasins d’huile, la pièce où vivent les gardiens, puis la chambre et, tout en haut, la lanterne.<small>Encyclopædia Britannica, 1911, t. XVI, p. 631, fig. 13. Project Gutenberg · domaine public.</small></figcaption>
  </figure>`;
 }
+// SULB, 13 janvier 1939, p. 33. Année, puis hommes et femmes en demi-RM
+// dans l’ordre des colonnes imprimées (I à IV). Garder le 170 de la dernière ligne.
+const vente1939=[
+  [1,165,150,165,150,154,140,143,130],
+  [2,176,160,176,160,165,150,154,140],
+  [3,198,180,187,170,176,160,165,150],
+  [4,220,200,209,190,198,180,187,170],
+  [5,242,220,231,210,220,200,209,190],
+  [6,264,240,253,230,242,220,231,210],
+  [7,286,260,275,250,264,240,253,230],
+  [8,297,270,286,260,275,250,264,240],
+  [9,319,290,308,280,297,270,286,260],
+  [10,330,300,319,290,308,280,297,270],
+  [12,341,310,330,300,319,290,308,280],
+  [14,352,320,340,310,330,300,319,290]
+];
+function barèmeVente(){
+  const montant=n=>String(n/2).replace('.5',',50');
+  const catégories=['I · Sarrebruck','II · Sarrelouis','III · Dillingen','IV · Autres communes'];
+  const groupes=catégories.map((titre,i)=>({
+    titre,lignes:vente1939.map(r=>[r[0],r[2*i+2],r[2*i+1]])
+  }));
+  const paires=groupes.flatMap(g=>g.lignes),dix=(f,h)=>h*10===f*11;
+  const total=paires.filter(([,f,h])=>dix(f,h)).length;
+  return `<figure class="vente-1939">
+    <figcaption><strong>${total} fois sur ${paires.length}</strong>Le minimum des hommes dépasse de 10&nbsp;% celui des femmes. On compare chaque échelon dans chacune des quatre catégories de communes du groupe A.</figcaption>
+    <p>La seule exception imprimée tombe dans la catégorie de Sarrelouis. À la 14ᵉ année, on lit 170 en face de 155. Dix pour cent de plus auraient donné 170,50.</p>
+    <p>Choisissez une catégorie pour lire les douze échelons publiés, en reichsmarks. Les villes citées servent d’exemples.</p>
+    ${groupes.map(({titre,lignes})=>`<details${lignes.some(([,f,h])=>!dix(f,h))?' open':''}>
+      <summary>${titre}</summary>
+      <table aria-label="Groupe A · ${titre} · montants en reichsmarks">
+        <thead><tr><th scope="col">Année</th><th scope="col">Femmes</th><th scope="col">Hommes</th><th scope="col">Écart</th></tr></thead>
+        <tbody>${lignes.map(([an,f,h])=>`<tr${dix(f,h)?'':' class="exception"'}><th scope="row">${an}${an===1?'ʳᵉ':'ᵉ'}</th><td>${montant(f)}</td><td>${montant(h)}</td><td>${montant(h-f)}</td></tr>`).join('')}</tbody>
+      </table>
+    </details>`).join('')}
+    <a href="${e(S.PLU125.url)}" target="_blank" rel="noopener noreferrer">Comparer avec le tableau de 1939 ${ic('external')}</a>
+  </figure>`;
+}
 function pieperVoyages(i){
+  if(i===67)return deuxSources('Avant le premier salaire',[
+    ['Les villes','PLU122','Le classement du 13 janvier 1939','Le journal classe Sarrelouis, alors appelée Saarlautern, dans la deuxième catégorie. À quelques kilomètres de là, Dillingen appartient à la troisième.'],
+    ['Trois ans','PLU124','Les six montants','L’allocation des filles et des garçons passe de 20 à 30, puis à 40 reichsmarks à Sarrelouis. À Dillingen, elle passe de 15 à 25, puis à 35.'],
+    ['À la caisse','PLU123','Les métiers du groupe A','On y trouve la vente et la tenue d’une caisse simple. La personne qui a la responsabilité de sa caisse relève du groupe supérieur.'],
+    ['Après l’apprentissage','PLU126','Lire le paragraphe 10','La première année, la maison qui garde son apprenti peut convenir avec lui d’un salaire inférieur au minimum pour éviter de le licencier. Elle doit en informer l’autorité du travail.']
+  ],'Le règlement met aussi à la charge du patron les frais d’école professionnelle et les trajets nécessaires pour y aller.')+barèmeVente();
   if(i===61)return poidsNoel()+deuxSources('Le trajet d’un jouet allemand',[
     ['5 août','PLU83','Lire la liste A, p. 117','L’accord réserve à la Sarre entière 60 tonnes de jouets et d’articles pour arbres de Noël en provenance d’Allemagne.'],
     ['4 septembre','PLU70','La première répartition','La chambre de commerce publie les chiffres provisoires. Les commerçants ont un délai pour réclamer.'],
@@ -4207,6 +4252,7 @@ function pieperVoyages(i){
     ['Septembre 1938','PLU112','Le huitième nom','Jakob est le huitième des onze membres nommés. La page suivante le rattache au grand magasin Ludwig Pieper, au 8 Kaiser-Friedrich-Ring.'],
     ['Octobre','PLU114','Deux conseils','Les membres de la chambre issus du commerce de détail siègent également au conseil de leur branche. Le procès-verbal du 12 octobre cite J. Pieper de Saarlautern.'],
     ['1ᵉʳ janvier 1939','PLU115','La semaine de 48 heures','Le règlement prévoit une demi-journée libre par semaine pour les employés du commerce de détail de plus de dix-huit ans. Les heures peuvent être réparties sur les autres jours ouvrables.'],
+    ['10 février','PLU127','Et les courses ?','Si tous les magasins fermaient ensemble, où les employés feraient-ils leurs propres courses ? Les directives publiées ce jour-là recommandent de se relayer. Chaque employé devrait avoir au moins un après-midi libre par mois.'],
     ['14 février','PLU117','Le cinquième point de la réunion','Le Dr Keuth expose les deux possibilités. La question reste ouverte.'],
     ['25 juin','PLU118','Une fois toutes les trois semaines','La même clause est remplacée. La demi-journée est désormais prévue toutes les trois semaines. Elle peut encore être supprimée pendant quatre semaines en décembre et avant Pâques et la Pentecôte.']
   ],'Ces textes décrivent les règles du commerce. Ils ne donnent ni les horaires du magasin Pieper ni le choix du personnel.');
@@ -7366,6 +7412,11 @@ function dossier(key,section) {
          ['Décembre 1951','WRF8','Annonce Ducretet-Thomson, p. 4','Vingt-trois ans après, les deux noms encadrent une liste de sept distributeurs dans cinq villes. Jean Meneghetti ouvre la marche, au 11, rue de Forbach à Merlebach. Maison Mertin Radio la ferme, au 12, place de la République à Thionville.'],
          ['Octobre 1954','WRF9','Les six appareils Radiola, p. 7','La mallette coûte encore 12 150 francs. Dans la liste des seize distributeurs, on lit Meneghetti au numéro 11, sans prénom.']
        ],'Il manque encore le métier de Jean Jules au mariage pour relier ces publicités à Jeanne. Le nom seul ne suffit pas non plus à identifier l’apprenti de Thionville.')+dossierLink('pieper','Les prénoms du mari de Jeanne',7):''}
+       ${key==='muller'&&i===20?deuxSources('D’un Bernard à l’autre',[
+         ['23 décembre 1891','PMT1','Acte n° 4480, en haut à droite','À sept heures du soir, le vernisseur meurt à 33 ans. Son père Bernard, journalier, est en vie. Sa mère Marguerite est déjà morte. L’acte donne 72 ans au père, un an de plus que ne le laisserait attendre sa naissance proposée en octobre 1820.'],
+         ['24 août 1898','PMT2','Acte n° 3542, en haut à gauche','Le journalier meurt à une heure de l’après-midi, à 77 ans. Le nom de sa femme Marguerite semble écrit Pratz. Ses parents, Pierre Muller et Catherine Mathieu, sont aussi ceux de François, l’arrière-grand-père maternel de Willy, d’après les généalogies.'],
+         ['4 rue de la Chine','PMT3','Le guide des archives de l’AP-HP','L’hôpital de Ménilmontant a ouvert en novembre 1878. Trois mois plus tard, il a pris le nom du chirurgien Jacques Tenon.']
+       ],'Les arbres proposent un mariage de Bernard et Marguerite Printz à Saint-Avold le 27 janvier 1857 et dix enfants, dont deux Marie. La première serait née et morte le 23 janvier 1873, la seconde aurait vécu de 1876 à 1879. Reste à vérifier le nom de Marguerite dans le mariage et la naissance du fils.'):''}
        ${key==='muller'&&i===17?dossierLink(key,'Deux Catherine Foltz à Betting',30):''}
        ${key==='muller'&&i===29?dossierLink(key,'Les deux Catherine Foltz',30):''}
        ${key==='muller'&&i===30?deuxSources('À chaque Catherine son acte de mariage',[

@@ -174,6 +174,10 @@ for(const id of [72,120,126,204]){
  const child=P[id].child;
  assert(P[child].wedding_comment && $('#profile').innerHTML.includes(e(P[child].wedding_comment)),id);
 }
+assert.equal(relatives[902136].died,'23 décembre 1891');
+assert.equal(relatives[902136].occupation,'Vernisseur');
+assert.equal(relatives[902107].died,'24 août 1898');
+assert.equal(relatives[902107].occupation,'Cloutier · Journalier');
 const bernards=expandKin(...passagesDirects.bernardprintz);
 for (const n of [902107,902136,902142,902144]){
  assert(bernards.includes('data-relative="'+n+'"'));

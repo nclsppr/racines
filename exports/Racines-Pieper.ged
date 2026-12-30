@@ -61859,19 +61859,24 @@
 2 SOUR @SPMH18@
 2 SOUR @SM11@
 1 DEAT
-2 DATE 25 AUG 1898
-2 PLAC Paris
-2 SOUR @SPMH17@
-2 SOUR @SPMH18@
-2 SOUR @SM11@
+2 DATE 24 AUG 1898
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT2@
 1 OCCU Cloutier
 2 SOUR @SPMH17@
 2 SOUR @SPMH18@
-2 SOUR @SM11@
+1 OCCU Journalier
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT1@
+2 SOUR @SPMT2@
 1 FAMC @F36@
 2 STAT challenged
 1 FAMS @F902104@
-1 NOTE Le père et un fils portent le même prénom. Le décès parisien de 1898 est attribué au père, celui de 1891 au fils né en 1858.
+1 NOTE À Paris, il est journalier en 1891 et en 1898. Son acte de décès le dit né à Saint-Avold, fils de Pierre Muller et de Catherine Mathieu, veuf de Marguerite. Le nom de celle-ci semble écrit Pratz. Mort le 24 août à une heure du so
+2 CONC ir, déclaré le 25. La date de naissance exacte vient des arbres.
+1 SOUR @SPMT2@
+1 SOUR @SPMT1@
+1 SOUR @SPMT3@
 1 SOUR @SPMH17@
 1 SOUR @SPMH18@
 1 SOUR @SM11@
@@ -61994,12 +61999,14 @@
 1 DEAT
 2 DATE 31 JAN 1891
 2 PLAC Paris
-2 SOUR @SPMH19@
 2 SOUR @SPMH20@
 1 FAMS @F902104@
-1 NOTE Les deux arbres indiquent le 17 novembre 1834 et un mariage à Saint-Avold en 1857.
+1 NOTE Les deux arbres indiquent le 17 novembre 1834 et un mariage à Saint-Avold en 1857. L’acte du fils donne sa mère Marguerite pour décédée dès décembre 1891. Dans l’acte du père, le nom de son épouse défunte semble écrit Prat
+2 CONC z. Le décès attribué à Marguerite le 31 janvier reste à vérifier.
 1 SOUR @SPMH19@
 1 SOUR @SPMH20@
+1 SOUR @SPMT1@
+1 SOUR @SPMT2@
 0 @I902114@ INDI
 1 NAME Jean /BESIER/
 2 GIVN Jean
@@ -62588,14 +62595,20 @@
 2 SOUR @SPMH17@
 2 SOUR @SPMH50@
 1 DEAT
-2 DATE 24 DEC 1891
-2 PLAC Paris
-2 SOUR @SPMH64@
-2 SOUR @SPMH17@
-2 SOUR @SPMH50@
+2 DATE 23 DEC 1891
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT1@
+1 OCCU Vernisseur
+2 DATE 1891
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT1@
 1 FAMC @F902104@
 2 STAT challenged
-1 NOTE Son décès à Paris précède de sept ans celui de son père, lui aussi prénommé Bernard.
+1 NOTE Vernisseur de 33 ans, né à Saint-Avold. Il habite rue des Amandiers, comme son père Bernard, journalier. Sa mère Marguerite est déjà morte. Son décès au 4 rue de la Chine le 23 décembre à sept heures du soir est déclaré le 24
+2 CONC . Sa date de naissance précise vient des généalogies.
+1 SOUR @SPMT1@
+1 SOUR @SPMT2@
+1 SOUR @SPMT3@
 1 SOUR @SPMH64@
 1 SOUR @SPMH17@
 1 SOUR @SPMH50@
@@ -133813,4 +133826,31 @@
 0 @SBCM18@ SOUR
 1 TITL Archives de la Meuse • 1 R 590, vue 12 · Table de la classe 1908 à Bar-le-Duc, Legrand Marc Auguste, registre 4
 1 NOTE https://archives.meuse.fr/ark:/52669/bvxm63f514kp/90d78361-589a-4fcd-b6be-e9699731496e
+0 @SPLU122@ SOUR
+1 TITL SULB • Saarpfälzische Wirtschaftszeitung, 13 janvier 1939, n° 2, p. 31, vue 47, règlement du commerce de détail du 8 décembre 1938 et classement des villes, § 1 et 2
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1919524088_1939/files/images/saarpfaelzische_wirtschaftszeitung_1919524088_1939_0047.tif/25,1180,1064,1790/1064,/0/default.jpg
+0 @SPLU123@ SOUR
+1 TITL SULB • Saarpfälzische Wirtschaftszeitung, 13 janvier 1939, n° 2, p. 33, vue 49, les métiers du groupe A
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1919524088_1939/files/images/saarpfaelzische_wirtschaftszeitung_1919524088_1939_0049.tif/1104,535,1057,438/1057,/0/default.jpg
+0 @SPLU124@ SOUR
+1 TITL SULB • Saarpfälzische Wirtschaftszeitung, 13 janvier 1939, n° 2, p. 34, vue 50, allocation commune aux apprentis et apprenties
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1919524088_1939/files/images/saarpfaelzische_wirtschaftszeitung_1919524088_1939_0050.tif/107,345,1049,296/1049,/0/default.jpg
+0 @SPLU125@ SOUR
+1 TITL SULB • Saarpfälzische Wirtschaftszeitung, 13 janvier 1939, n° 2, p. 33, vue 49, salaires du groupe A, douze échelons dans quatre catégories de communes
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1919524088_1939/files/images/saarpfaelzische_wirtschaftszeitung_1919524088_1939_0049.tif/1104,1750,1057,822/1057,/0/default.jpg
+0 @SPLU126@ SOUR
+1 TITL SULB • Saarpfälzische Wirtschaftszeitung, 13 janvier 1939, n° 2, p. 33, vue 49, § 10, frais de scolarité et maintien dans la maison après l’apprentissage
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1919524088_1939/files/images/saarpfaelzische_wirtschaftszeitung_1919524088_1939_0049.tif/38,824,1050,760/1050,/0/default.jpg
+0 @SPLU127@ SOUR
+1 TITL SULB • Saarpfälzische Wirtschaftszeitung, 10 février 1939, n° 6, p. 144, vue 160, directives sur la demi-journée de repos, points 2 à 4, les courses et le roulement des équipes
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1919524088_1939/files/images/saarpfaelzische_wirtschaftszeitung_1919524088_1939_0160.tif/114,1509,1065,1201/1065,/0/default.jpg
+0 @SPMT1@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 8014, acte n° 4480 du 24 décembre 1891, lot 4409 à 4566, vue 10, en haut à droite, Bernard Muller fils
+1 NOTE https://archives.paris.fr/_recherche-images/show/397748/image/274869/9/full/3160,/0/default.jpg
+0 @SPMT2@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 10758, acte n° 3542 du 25 août 1898, lot 3342 à 3574, vue 27, en haut à gauche, Bernard Muller père
+1 NOTE https://archives.paris.fr/_recherche-images/show/411140/image/288261/26/full/3190,/0/default.jpg
+0 @SPMT3@ SOUR
+1 TITL Archives de l’AP-HP • Guide des fonds de l’hôpital Tenon, p. 1, le 4 rue de la Chine et le nom de l’hôpital depuis 1879
+1 NOTE https://blogs.aphp.fr/wp-content/blogs.dir/113/files/2024/06/Tenon.pdf
 0 TRLR
