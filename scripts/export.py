@@ -426,7 +426,7 @@ other_children = [
     (940020,10,'Johann','BREYER','M','13 JUN 1887','Wadgassen (Sarre)','KG7 KG8 KG14',True,'Le premier Johann meurt en août 1887. Un second enfant reçoit le même prénom en 1888.'),
     (940021,10,'Johann','BREYER','M','6 APR 1888','Wadgassen (Sarre)','KG7 KG8 KG15',True,'Second Johann dans la notice n° 4596. La naissance de Karl Johann à Falck en 1903 est distincte.'),
     (940001,10,'Karl Johann','BREYER','M','13 JUN 1903','Falck','BR29 BR30',False,'Déclaré le 19 juin. Le père Christian, mineur, signe.'),
-    (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','MGS0 MGS2 MGS6 NL1 MGS15 MGS10 BR44 BR45 FI29 LB1 LB2',False,'Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen, volume 33, vue 127. La cité comptait 24 logements. La correspondance du n° 183 avec la numérotation ultérieure reste inconnue. Christian, 48 ans, mineur, signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.'),
+    (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','MGS0 MGS2 MGS6 NL1 MGS15 MGS10 MGS25 MGS26 MGS27 MGS29 MGS31 MGS32 BR44 BR45 FI29 LB1 LB2',False,'Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen, volume 33, vue 127. La cité comptait 24 logements. Le même registre donne pour deux enfants nés à Morgenster le 19 septembre les numéros 181 et 176. Ces numéros sont probablement ceux du quartier. La correspondance avec les adresses ultérieures reste inconnue. Christian, 48 ans, mineur, signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.'),
     (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','BR37 LB1 FI24 BR41 BR42 FI31 BRR8 BRR9 BRR20 BRR22 BRR23 BREI2000 BR7',True,'Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer.'),
     (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24 BR31 BRR3 BRR10 BRR11 BRR15 BRP13 BRP14',True,'Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. En 1937 et 1939, il figure parmi les assesseurs du comité. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer.'),
     (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','BR38 LB1 FI24 MID1 BR31 BRR4 BRR5 BRR16 BRR17 BR7 BREI1994',True,'Naissance n° 115 dans la table de Freyming. Les deux mariages avec Elfriede Hildegarde Schmitt puis Alphonsine Françoise Martine ressortent avec le nom Trunzler pour sa mère. La filiation reste à contrôler dans les actes.'),
@@ -1257,6 +1257,10 @@ for i,refs in [(960474,['MZ7','MZ34']),(960476,['MZ35','MZ34']),(960477,['MZ43']
 relative_death_refs.update({965909:['TYS18'],965920:['TYS30']})
 relative_birth_refs.update({960055:['CRE46','CF3','CRE02'],968032:['ROS32','PPI99']})
 relative_birth_refs[902122]=['PMH47']
+relative_birth_refs[960138]=['PFD23','PFD22']
+relative_death_refs[960138]=['PFD23','PFD4']
+relative_birth_refs.update({960223:['PFD47','PFD67','PFD12'],960168:['PFD46','PFD47']})
+relative_death_refs.update({960223:['PFD67','PFD12'],960168:['PFD46'],975001:['PFD67'],975002:['PFD67']})
 relative_death_refs[902121]=['PMH46','PLU11','PLU12','PLU13']
 relative_death_refs.update({960055:['CF4','CRE46','CRE02'],968032:['PPI99']})
 relative_birth_refs.update({
@@ -1365,6 +1369,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         event('EVEN','22 JAN 1944','Natzweiler-Struthof (Bas-Rhin)',['ROS66','ROS67'])
         text_line(2,'TYPE','Immatriculation au camp de Natzweiler')
         text_line(2,'NOTE','Matricule 7078 sous le prénom Lucien.')
+    if i==960223:text_line(2,'NOTE','Acte n° 1175, décès à 9 h 45. Jeanne, épouse d’Auguste Rufin, habitait Saint-Ouen.')
     if i==968228:text_line(2,'NOTE','Décès à 17 h à l’hôpital. Acte n° 186 du 29 novembre 1858.')
     if i==968031:
         event('EVEN','SEP 1916','Saint-Rambert-sur-Loire (Loire)',['ICR4','ICR5'])
@@ -1374,6 +1379,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Hospitalisation')
         text_line(2,'NOTE','Hôpital mixte, fracture du troisième orteil droit. P 23019 donne le numéro 25 et P 13806 le 251.')
     if job:occupation(job,{
+        960138:['PFD26','PFD22'],960156:['PFD23','PFD26','PFD22','PFD47'],960157:['PFD46','PFD22'],
+        960223:['PFD47'],975001:['PFD47'],975002:['PFD47'],960168:['PFD26','PFD47'],
         965469:['APC1','GEN37M'],965470:['APC1','GEN36','GEN37M','LEA40'],965471:['GEN36','GEN37M'],
         965487:['GEN36','LEA40'],972010:['LEA40'],965482:['APC2','POU31'],965483:['APC2'],965453:['GLZ1'],
         965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48','PLU3','PLU12','PLU14','PLU20'],

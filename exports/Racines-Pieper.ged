@@ -1473,8 +1473,9 @@
 1 FAMS @F10@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le baptême de Wilhelm à Hamborn le présente comme mineur originaire de Holz près de Sarrebruck. La famille habite alors Fahrn. En 1903, Christian signe la naissance de son fils Karl Johann à Falck. Le registre le donne encore mineur
-2 CONC . Le 27 février 1907 à Heerlen, Christian, 48 ans, déclare la naissance de Josephina Maria au n° 183 à Morgenster. Le registre écrit Breijer, lui signe Breyer. Comme les deux témoins, il est mineur et habite Heerlen. À la mort d
-2 CONC ’Aloyse Rauschenberger en juillet 1933, la presse parle de sa belle-mère comme de la veuve Breyer. Si cette femme est Joséphine Sabine, Christian serait donc mort avant cette date.
+2 CONC . Le 27 février 1907 à Heerlen, Christian, 48 ans, déclare la naissance de Josephina Maria au n° 183 à Morgenster. Le registre écrit Breijer, lui signe Breyer. Le n° 183 est probablement un numéro de quartier, comme les n° 181 e
+2 CONC t 176 relevés à Morgenster dans le même registre. Comme les deux témoins, il est mineur et habite Heerlen. À la mort d’Aloyse Rauschenberger en juillet 1933, la presse parle de sa belle-mère comme de la veuve Breyer. Si cette fem
+2 CONC me est Joséphine Sabine, Christian serait donc mort avant cette date.
 1 SOUR @SMGS0@
 1 SOUR @SMGS2@
 1 SOUR @SMGS6@
@@ -1520,6 +1521,11 @@
 1 SOUR @SBVL21@
 1 SOUR @SBVL22@
 1 SOUR @SDU6@
+1 SOUR @SMGS25@
+1 SOUR @SMGS27@
+1 SOUR @SMGS29@
+1 SOUR @SMGS31@
+1 SOUR @SMGS32@
 0 @I21@ INDI
 1 NAME Joséphine Sabine /TRUNZLER/
 2 GIVN Joséphine Sabine
@@ -1568,9 +1574,10 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Le baptême de Wilhelm à Hamborn nomme sa mère Josephine Sabine Trunzler et la dit originaire de Wadgassen, dans le secteur de Sarrelouis. Le second prénom peut aussi se lire Sabina. C’est aussi la graphie des relevés de Moselle e
 2 CONC t du Limbourg. Le 27 février 1907, l’acte de naissance de Josephina Maria la dit épouse de Christian et domiciliée à Heerlen, sans profession déclarée. Les maisons de Morgenster avaient alors quatre pièces. Dans la cuisine, la t
-2 CONC able servait de plan de travail. On ignore quelle maison correspondait au n° 183 de la naissance. Des recueils allemands écrivent Truntzler. Le lieu de décès est donné comme Emmersweiler chez Jacobs et Emweiler chez Grathwohl. Si l
-2 CONC a première lecture est exacte, le registre à consulter pour 1953 est celui de Ludweiler, conservé aux archives de Völklingen. Aucune des deux localités n’est encore retenue sur la fiche. Cinquième des huit enfants recensés de Pa
-2 CONC ul Truntzler et de Margaretha Karolina Forster. Son frère Nikolaus naît dix-huit jours après la mort de leur père.
+2 CONC able servait de plan de travail. Deux autres naissances de septembre 1907 portent les numéros 181 et 176 à Morgenster. Le 183 relève vraisemblablement de l’ancienne numérotation du quartier. Sa correspondance avec les 24 logement
+2 CONC s de la cité reste à vérifier. Des recueils allemands écrivent Truntzler. Le lieu de décès est donné comme Emmersweiler chez Jacobs et Emweiler chez Grathwohl. Si la première lecture est exacte, le registre à consulter pour 195
+2 CONC 3 est celui de Ludweiler, conservé aux archives de Völklingen. Aucune des deux localités n’est encore retenue sur la fiche. Cinquième des huit enfants recensés de Paul Truntzler et de Margaretha Karolina Forster. Son frère Nikola
+2 CONC us naît dix-huit jours après la mort de leur père.
 1 SOUR @SMGS0@
 1 SOUR @SMGS2@
 1 SOUR @SMGS6@
@@ -1620,6 +1627,11 @@
 1 SOUR @SBVL33@
 1 SOUR @SSAW40@
 1 SOUR @SBVL34@
+1 SOUR @SMGS25@
+1 SOUR @SMGS27@
+1 SOUR @SMGS29@
+1 SOUR @SMGS31@
+1 SOUR @SMGS32@
 0 @I22@ INDI
 1 NAME Nicolas /KUPPER/
 2 GIVN Nicolas
@@ -31172,15 +31184,21 @@
 2 SOUR @SLB1@
 2 SOUR @SNL1@
 1 FAMC @F10@
-1 NOTE Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen, volume 33, vue 127. La cité comptait 24 logements. La correspondance du n° 183 avec la numérotation ultérieure reste inconnue. Christian, 48 ans, mineur
-2 CONC , signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance q
-2 CONC ue Josephina Maria. L’identité de la mariée reste à confirmer.
+1 NOTE Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen, volume 33, vue 127. La cité comptait 24 logements. Le même registre donne pour deux enfants nés à Morgenster le 19 septembre les numéros 181 et 176. Ce
+2 CONC s numéros sont probablement ceux du quartier. La correspondance avec les adresses ultérieures reste inconnue. Christian, 48 ans, mineur, signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béni
+2 CONC ng donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.
 1 SOUR @SMGS0@
 1 SOUR @SMGS2@
 1 SOUR @SMGS6@
 1 SOUR @SNL1@
 1 SOUR @SMGS15@
 1 SOUR @SMGS10@
+1 SOUR @SMGS25@
+1 SOUR @SMGS26@
+1 SOUR @SMGS27@
+1 SOUR @SMGS29@
+1 SOUR @SMGS31@
+1 SOUR @SMGS32@
 1 SOUR @SBR44@
 1 SOUR @SBR45@
 1 SOUR @SFI29@
@@ -52153,37 +52171,27 @@
 1 BIRT
 2 DATE 10 FEB 1902
 2 PLAC Paris 15e
-2 SOUR @SEP960138@
-2 SOUR @SPFD4@
-2 SOUR @SPFD21@
-2 SOUR @SPFD22@
 2 SOUR @SPFD23@
-2 SOUR @SPFD26@
+2 SOUR @SPFD22@
 1 DEAT
 2 DATE 7 MAY 1973
 2 PLAC Le Kremlin-Bicêtre
-2 SOUR @SEP960138@
-2 SOUR @SPFD4@
-2 SOUR @SPFD21@
-2 SOUR @SPFD22@
 2 SOUR @SPFD23@
-2 SOUR @SPFD26@
+2 SOUR @SPFD4@
 1 OCCU Garçon zingueur puis couvreur
-2 SOUR @SEP960138@
-2 SOUR @SPFD4@
-2 SOUR @SPFD21@
-2 SOUR @SPFD22@
-2 SOUR @SPFD23@
 2 SOUR @SPFD26@
+2 SOUR @SPFD22@
 1 FAMC @F960045@
 1 FAMS @F960035@
-1 NOTE Le registre du 18ᵉ arrondissement de Paris le nomme comme époux de Joséphine Augustine Pfeiffer. Son décès porte le n° 561 au Kremlin-Bicêtre.
+1 NOTE Au 5 allée des Violettes, le recensement de 1936 semble donner 1908 pour un fils André. Le lien avec André Jules reste à vérifier. Son acte de naissance et son mariage donnent 1902. Le registre du 18ᵉ arrondissement de Paris le no
+2 CONC mme comme époux de Joséphine Augustine Pfeiffer. Son décès porte le n° 561 au Kremlin-Bicêtre.
 1 SOUR @SEP960138@
 1 SOUR @SPFD4@
 1 SOUR @SPFD21@
 1 SOUR @SPFD22@
 1 SOUR @SPFD23@
 1 SOUR @SPFD26@
+1 SOUR @SPFD68@
 0 @I960139@ INDI
 1 NAME Georgette Anna /KISTNER/
 2 GIVN Georgette Anna
@@ -52498,18 +52506,18 @@
 2 SURN RUFIN
 1 SEX M
 1 OCCU Plombier, ouvrier zingueur puis couvreur
-2 SOUR @SPFD22@
 2 SOUR @SPFD23@
 2 SOUR @SPFD26@
-2 SOUR @SPFD46@
+2 SOUR @SPFD22@
 2 SOUR @SPFD47@
 1 FAMS @F960045@
-1 NOTE Son fils André Jules exerce lui aussi le métier de couvreur à Paris.
+1 NOTE Son fils André Jules exerce lui aussi le métier de couvreur à Paris. Le Louis du recensement de 1936 au 5 allée des Violettes est probablement le même homme que celui de 1926, à la même adresse avec Blanche.
 1 SOUR @SPFD22@
 1 SOUR @SPFD23@
 1 SOUR @SPFD26@
 1 SOUR @SPFD46@
 1 SOUR @SPFD47@
+1 SOUR @SPFD68@
 0 @I960157@ INDI
 1 RESN privacy
 1 NAME Blanche Amélie Louise /BINAUD/
@@ -52517,12 +52525,8 @@
 2 SURN BINAUD
 1 SEX F
 1 OCCU Brocheuse puis ménagère
-2 SOUR @SPFD23@
-2 SOUR @SPFD22@
-2 SOUR @SEP960138@
-2 SOUR @SPFD26@
 2 SOUR @SPFD46@
-2 SOUR @SPFD47@
+2 SOUR @SPFD22@
 1 FAMS @F960045@
 1 NOTE Le registre du mariage de son fils André porte la variante Binard. Celui de son fils Auguste en 1930 donne Binaud, comme la signature de Blanche et l’acte de naissance d’Auguste de 1906.
 1 SOUR @SPFD23@
@@ -52531,6 +52535,7 @@
 1 SOUR @SPFD26@
 1 SOUR @SPFD46@
 1 SOUR @SPFD47@
+1 SOUR @SPFD68@
 0 @I960158@ INDI
 1 NAME Jean Henri /BERG/
 2 GIVN Jean Henri
@@ -52645,18 +52650,14 @@
 1 BIRT
 2 DATE 16 NOV 1906
 2 PLAC Paris 14e
-2 SOUR @SPFD26@
 2 SOUR @SPFD46@
 2 SOUR @SPFD47@
 1 DEAT
 2 DATE 12 JAN 1982
 2 PLAC Laillé (Ille-et-Vilaine)
-2 SOUR @SPFD26@
 2 SOUR @SPFD46@
-2 SOUR @SPFD47@
 1 OCCU Journalier puis photograveur
 2 SOUR @SPFD26@
-2 SOUR @SPFD46@
 2 SOUR @SPFD47@
 1 FAMC @F960045@
 1 FAMS @F960066@
@@ -52664,6 +52665,8 @@
 1 SOUR @SPFD26@
 1 SOUR @SPFD46@
 1 SOUR @SPFD47@
+1 SOUR @SPFD22@
+1 SOUR @SPFD67@
 0 @I960180@ INDI
 1 NAME Henry /REEB/
 2 GIVN Henry
@@ -53358,11 +53361,51 @@
 2 DATE 2 JUN 1902
 2 PLAC Laillé (Ille-et-Vilaine)
 2 SOUR @SPFD47@
+2 SOUR @SPFD67@
+2 SOUR @SPFD12@
+1 DEAT
+2 DATE 13 JUN 1978
+2 PLAC Paris 18e
+2 SOUR @SPFD67@
+2 SOUR @SPFD12@
+2 NOTE Acte n° 1175, décès à 9 h 45. Jeanne, épouse d’Auguste Rufin, habitait Saint-Ouen.
 1 OCCU Domestique
 2 SOUR @SPFD47@
+1 FAMC @F975001@
 1 FAMS @F960066@
-1 NOTE Née dans la commune où son mari Auguste mourra en 1982.
+1 NOTE Comme sa belle-sœur Joséphine Augustine Pfeiffer, Jeanne est domestique à son mariage. Le 23 août 1930, elle et Auguste déclarent la même adresse, 5 allée des Violettes à Paris. Son acte de décès, n° 1175, la dit retraitée, d
+2 CONC omiciliée à Saint-Ouen et épouse d’Auguste Rufin. Il confirme les noms de ses parents.
 1 SOUR @SPFD47@
+1 SOUR @SPFD67@
+1 SOUR @SPFD12@
+0 @I975001@ INDI
+1 NAME Edmond /ROUAULT/
+2 GIVN Edmond
+2 SURN ROUAULT
+1 SEX M
+1 DEAT
+2 DATE BEF 13 JUN 1978
+2 SOUR @SPFD67@
+1 OCCU Cultivateur
+2 SOUR @SPFD47@
+1 FAMS @F975001@
+1 NOTE Domicilié à Laillé avec son épouse Clémentine Bellamy au mariage de leur fille Jeanne en 1930. L’acte de décès de Jeanne le dit déjà décédé.
+1 SOUR @SPFD47@
+1 SOUR @SPFD67@
+0 @I975002@ INDI
+1 NAME Clémentine /BELLAMY/
+2 GIVN Clémentine
+2 SURN BELLAMY
+1 SEX F
+1 DEAT
+2 DATE BEF 13 JUN 1978
+2 SOUR @SPFD67@
+1 OCCU Ménagère
+2 SOUR @SPFD47@
+1 FAMS @F975001@
+1 NOTE Le mariage de sa fille Jeanne en 1930 la situe à Laillé. L’acte de décès de Jeanne à Paris en 1978 confirme son nom de naissance et la dit déjà décédée.
+1 SOUR @SPFD47@
+1 SOUR @SPFD67@
 0 @I960224@ INDI
 1 NAME Charles Albert /THOLÉ/
 2 GIVN Charles Albert
@@ -88211,7 +88254,15 @@
 2 DATE 23 AUG 1930
 2 PLAC Paris 14e
 2 SOUR @SPFD47@
+2 SOUR @SPFD67@
 1 SOUR @SPFD47@
+1 SOUR @SPFD67@
+0 @F975001@ FAM
+1 HUSB @I975001@
+1 WIFE @I975002@
+1 CHIL @I960223@
+1 SOUR @SPFD47@
+1 SOUR @SPFD67@
 0 @F960067@ FAM
 1 HUSB @I960231@
 1 WIFE @I960230@
@@ -93679,6 +93730,11 @@
 1 SOUR @SBVL21@
 1 SOUR @SBVL22@
 1 SOUR @SDU6@
+1 SOUR @SMGS25@
+1 SOUR @SMGS27@
+1 SOUR @SMGS29@
+1 SOUR @SMGS31@
+1 SOUR @SMGS32@
 1 SOUR @SJGT1@
 1 SOUR @SMGS15@
 1 SOUR @SMGS10@
@@ -108571,7 +108627,7 @@
 1 TITL Insee • Fichier des personnes décédées en 1971, Marthe Pfeiffer, décès n° 1 à Saverne (fichier texte annuel)
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-182944/deces-1971.txt
 0 @SPFD12@ SOUR
-1 TITL Insee • Fichier des personnes décédées en 1978, Aloise Pfeiffer, décès n° 349 à Saverne (fichier texte annuel)
+1 TITL Insee • Fichier des décès de 1978, Aloise Pfeiffer à Saverne, acte n° 349, et Jeanne Marie Louise Rouault à Paris XVIIIᵉ, acte n° 1175, ligne 130247
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183422/deces-1978.txt
 0 @SPFD13@ SOUR
 1 TITL AD Moselle • Merlebach, table des mariages, Léon Alfred Pfeiffer le 15 octobre 1932, n° 53 · 9 NUM /8E462, vue 313
@@ -121353,7 +121409,7 @@
 1 TITL Marcel J. M. Put • Het Land van Herle, 1993, n° 4, p. 96, l’arrivée de l’électricité puis de l’eau courante dans les maisons de Morgenster
 1 NOTE https://www.landvanherle.nl/editie/1993/199310.pdf#page=16
 0 @SMGS23@ SOUR
-1 TITL Marcel J. M. Put • Het Land van Herle, 1993, n° 4, p. 103, les animaux de Morgenster en 1920, note 15, d’après les archives des mines Oranje-Nassau, RAL, N. 21
+1 TITL Marcel J. M. Put • Het Land van Herle, 1993, n° 4, p. 103, notes 14 et 15, les quatre logements différents et le bétail en 1920, RAL, Oranje-Nassau Mijnen, N. 21
 1 NOTE https://www.landvanherle.nl/editie/1993/199310.pdf#page=23
 0 @SMGS24@ SOUR
 1 TITL Frans Vaessen • Le premier logement raccordé à Heerlen le 1er juin 1908, Natuurhistorisch Maandblad, juillet 2022, p. 165
@@ -125414,4 +125470,31 @@
 0 @SBXF10@ SOUR
 1 TITL Landesarchiv Baden-Württemberg • LEO-BW, Bubenbach, les verriers de St. Peter et les deux paroisses avant 1789
 1 NOTE https://www.leo-bw.de/web/guest/detail-gis/-/Detail/details/ORT/labw_ortslexikon/8171/Bubenbach%2B-%2BAltgemeinde~Teilort
+0 @SMGS25@ SOUR
+1 TITL Historisch Centrum Limburg • Heerlen, 12.038, vol. 33, vue 186 sur 499, actes n° 302 et 303, deux naissances le 19 septembre 1907 à Morgenster
+1 NOTE https://historischcentrumlimburg.nl/components/com_maisinternet/maisi_ajax_proxy.php?mivast=1540&mizig=210&miadt=38&miaet=918&micode=12.038-33&minr=24636043&milang=nl&misort=last_mod%7Cdesc&miview=viewer2&mipart=record&mipart=records
+0 @SMGS26@ SOUR
+1 TITL Limburger koerier • 21 septembre 1907, état civil de Heerlen, article n° 39, deux naissances à Morgenster
+1 NOTE https://www.delpher.nl/nl/kranten/view?identifier=MMKB23:001152127:mpeg21:a00039&coll=ddd
+0 @SMGS27@ SOUR
+1 TITL Th. Janssen • Het Land van Herle, 1954, n° 2, p. 43, les quartiers et les adresses dans les registres de Heerlen
+1 NOTE https://www.landvanherle.nl/editie/1954/195403.pdf#page=23
+0 @SMGS29@ SOUR
+1 TITL Th. Janssen • Het Land van Herle, 1954, n° 2, p. 45, numéros peints et intervention du 12 juillet 1912 au conseil municipal
+1 NOTE https://www.landvanherle.nl/editie/1954/195403.pdf#page=25
+0 @SMGS30@ SOUR
+1 TITL Marcel J. M. Put • Het Land van Herle, 1993, n° 4, p. 99, les glaneuses de Morgenster, le moulin et la coopérative Glück Auf
+1 NOTE https://www.landvanherle.nl/editie/1993/199310.pdf#page=19
+0 @SMGS31@ SOUR
+1 TITL Marcel J. M. Put • Het Land van Herle, 1993, n° 4, p. 104, notes 21 et 26, huit carnets de la cité, et note 28, témoignage de 1992
+1 NOTE https://www.landvanherle.nl/editie/1993/199310.pdf#page=24
+0 @SMGS32@ SOUR
+1 TITL Historisch Centrum Limburg • Heerlen, 016-NT2, carnets des contrôleurs de population, 1912–1958
+1 NOTE https://historischcentrumlimburg.nl/bronnen/archieven/archieven-heerlen?mivast=1540&mizig=210&miadt=62&miview=inv2&milang=nl&micode=016-NT2
+0 @SPFD67@ SOUR
+1 TITL Archives de Paris • 18D 524, vue 18, n° 1175, décès de Jeanne Marie Louise Rouault, épouse Rufin, le 13 juin 1978
+1 NOTE https://archives.paris.fr/_recherche-images/show/427270/image/304391/17/1630,1941,1355,451/1290,/0/default.jpg
+0 @SPFD68@ SOUR
+1 TITL Archives de Paris • D2M8 620, zone de Montrouge, 1936, vue 3, bas du feuillet 1535, ménage au 5 allée des Violettes
+1 NOTE https://archives.paris.fr/_recherche-images/show/21575/image/21505/2/167,1870,1350,309/1350,/0/default.jpg
 0 TRLR

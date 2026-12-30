@@ -601,6 +601,13 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .gardens li i{border-radius:9px;height:auto;aspect-ratio:1}
 .gardens li strong{text-align:right;font-variant-numeric:tabular-nums}
 .passage .gardens p{font:400 16px/1.45 Barlow,Arial,sans-serif;text-align:left;margin:12px 6px 0}
+.morgenster-rang{display:grid;grid-template-columns:repeat(6,1fr);gap:10px 6px;margin:17px auto 12px;max-width:440px;color:var(--link)}
+.morgenster-rang svg{display:block;width:100%;height:auto}
+.morgenster-rang .variante{color:#ae5d2f}
+.local-tree.morgenster-maisons>a{flex-direction:row;justify-content:center;gap:6px;min-height:44px}
+.local-tree.morgenster-maisons>a::before,.local-tree.morgenster-maisons>a::after{content:none}
+.morgenster-maisons>a svg{width:15px;height:15px;vertical-align:middle}
+.morgenster-maisons p{font-size:15px;line-height:1.45;text-align:left}
 .walter-news ol{list-style:none;padding:0 6px;margin:12px 0 4px}
 .walter-news li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;padding-top:12px;border-top:1px solid var(--line);overflow-wrap:anywhere}
 .walter-news li b{font:600 20px/1.1 var(--big);color:var(--muted)}

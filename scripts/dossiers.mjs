@@ -133,6 +133,14 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(dillingen.includes('Y 136/48')&&dillingen.includes('une seule source'));
     const verrerie=paroissesBubenbach();
     for(const ref of ['BXF7','BXF8','BXF9','BXF10'])assert(verrerie.includes(e(S[ref].url)));
+    const adresses=adresseMorgenster(),maisons=maisonsMorgenster();
+    for(const ref of ['MGS0','MGS25','MGS27','MGS29','MGS31','MGS32'])assert(adresses.includes(e(S[ref].url)));
+    assert.equal([...adresses.matchAll(/<li><b>([0-9]+)<[/]b>/g)].map(m=>m[1]).join(','),'183,181,176');
+    assert.equal(maisons.split('class="courant"').length-1,10);
+    assert.equal(maisons.split('class="variante"').length-1,2);
+    assert(maisons.includes('20 logements sur 24')&&maisons.includes(e(S.MGS15.url)));
+    const nocesRufin=mariagesRufin();
+    for(const ref of ['PFD26','PFD22','PFD47','PFD46'])assert(nocesRufin.includes(e(S[ref].url)));
     const lea=leaCourteau();
     assert(lea.includes('<b>193</b>')&&lea.includes('23 jours après elle'));
     for(const ref of ['APC1','GEN37M','LEA40','GEN36','LIV16','PPI00'])assert(lea.includes(e(S[ref].url)));
@@ -199,7 +207,8 @@ for(const [alias,keys] of Object.entries({
   soeurrosa:['MZ36','MZ35','MZ34','MZ37','MZ38','MZ25','MZ11'],ferblanc:['MZ41','MZ44','PPM1'],
   mariemelling:['MZ30','MZ31'],maisonmarguerite:['WRF1','MD3','PPM17'],radiola:['WRF2','WRF3','D'],
   trevisse:['VSO9','VSO22','VSO23'],metzinger:['MZ17','MZ6'],
-  decrets:['JBV2','JBV3','JBV4','JBV7'],pompesmorgenster:['MGS10','MGS22','MGS23','MGS24'],
+  decrets:['JBV2','JBV3','JBV4','JBV7'],pompesmorgenster:['MGS10','MGS22','MGS23','MGS24','MGS30'],
+  morgenster:['MGS0','MGS25','MGS26','MGS27','MGS29','MGS32'],binaud:['PFD22','PFD26','PFD47','PFD67','PFD12'],
   foyerheerlen:['MGS0','MGS20','MGS21','JBV8','ELC7'],
   deuxnocesanne:['WYP13','WYP14','WYP5'],troisnocesschalbach:['WYP5','WYP6','WYP7'],
   jeanpierre1685:['WYP2','WYP4'],marraineweyer:['WYP8','WYP9','WYP10'],deuxoswalt:['WYP15','WYP14'],

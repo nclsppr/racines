@@ -63,8 +63,8 @@ assert.equal(kinship.get(6169).get(960450).role,'Fratrie');
 assert(disputed.has(960450));
 assert(disputed.has(960382)&&kinship.get(960373).get(960382).possible);
 assert(relatives[901007].sources.includes('PPM37'));
-for(const [slug,ref] of [['noelpieper','PLU19'],['pieperdillingen','PLU21'],['ludwigpieper','PLU10'],['alfredsaintrambert','ICR5'],['albertmichel','PPM37']]){
-  assert(familyDocument(...passagesDirects[slug]).includes(data.sources[ref].url),slug);
+for(const [slug,ref] of [['morgenster','MGS0'],['pompesmorgenster','MGS30'],['binaud','PFD67'],['zingueurs','PFD68'],['noelpieper','PLU19'],['pieperdillingen','PLU21'],['ludwigpieper','PLU10'],['alfredsaintrambert','ICR5'],['albertmichel','PPM37']]){
+  assert(familyDocument(...passagesDirects[slug]).includes(e(data.sources[ref].url)),slug);
 }
 for(const spouse of [960455,960456])assert.equal(kinship.get(960448).get(spouse).role,'Union');
 assert(relatives[960448].sources.includes('FK144'));
@@ -537,6 +537,10 @@ assert.equal(P[60].born,'5 novembre 1801');
 assert.equal(P[185].birth,'21 MAY 1783');
 assert.equal(relatives[960001].born,'19 février 1906');
 assert.equal(relatives[960157].surname,'BINAUD');
+assert.equal(relatives[960223].died,'13 juin 1978');
+assert(relatives[960223].sources.includes('PFD67'));
+assert.equal(relatives[975002].surname,'BELLAMY');
+for(const id of [975001,975002,960168])assert(kinship.get(960223).has(id));
 for(const [child,parent] of [[960094,46],[960117,960091],[960125,960094],[960124,960215],[960216,960217],[960200,960222]]){
  const edge=kinship.get(child).get(parent);
  assert.equal(edge.role,'Parents');
